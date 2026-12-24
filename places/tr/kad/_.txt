@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_64_72 3_58_82 3_75_82 3_81_82 3_58_75 3_58_81 3_68_75 3_54_76 3_78_79 3_73_75 3_54_79 3_53_77 3_53_76 3_52_78 3_52_79 3_64_75 3_52_80 3_65_79 3_54_81 3_63_73 3_82_75 3_53_79 3_53_78 3_53_83 3_53_82 3_52_82 3_58_73 3_56_73 3_57_73 3_59_72 3_59_73 3_61_73 3_57_81 3_56_82 3_69_77 3_71_77 3_59_81 3_60_72 3_70_84 3_62_82 3_59_80 3_54_74 3_55_76 3_62_73 3_67_81 3_65_72 3_64_73 3_67_72 3_66_73 3_68_73 3_69_73 3_70_74 3_55_80 3_61_77 3_57_82 3_70_73 3_57_80 3_54_75 3_55_75 3_54_73 3_56_75 3_56_79 3_58_77 3_74_74 3_55_82 3_74_73 3_87_79 3_54_77 3_54_78 3_54_80 3_55_74 3_61_79 3_61_82 3_72_73 3_76_76 3_55_77 3_55_78 3_56_74 3_65_75 3_57_76 3_56_76 3_55_79 3_57_75 3_61_75 3_56_80 3_55_81 3_58_74 3_77_74 3_58_80 3_58_79 3_65_80 3_57_79 3_57_74 3_54_82 3_55_83 3_54_83 3_81_74 3_78_81 3_79_81 3_63_81 3_75_81 3_69_81 3_70_77 3_61_80 3_59_74 3_60_75 3_79_82 3_61_74 3_60_74 3_63_75 3_59_75 3_58_76 3_60_76 3_59_78 3_58_78 3_59_76 3_62_77 3_60_79 3_63_82 3_62_78 3_62_76 3_60_78 3_63_76 3_64_76 3_64_79 3_60_77 3_64_77 3_65_76 3_80_75 3_61_76 3_66_74 3_69_74 3_65_77 3_68_76 3_69_75 3_69_76 3_71_73 3_71_74 3_70_76 3_68_77 3_67_77 3_68_78 3_66_78 3_68_79 3_70_79 3_70_78 3_69_78 3_71_78 3_71_79 3_67_79 3_69_79 3_74_82 3_60_80 3_59_82 3_60_81 3_61_81 3_62_80 3_63_80 3_64_80 3_71_80 3_66_80 3_68_80 3_66_81 3_69_80 3_68_81 3_71_81 3_60_82 3_62_81 3_65_82 3_64_81 3_66_82 3_67_82 3_68_82 3_70_82 3_72_72 3_70_81 3_73_72 3_72_74 3_72_82 3_72_80 3_72_75 3_72_78 3_73_80 3_73_74 3_71_82 3_71_83 3_73_73 3_73_79 3_73_81 3_73_82 3_73_76 3_74_79 3_74_81 3_74_76 3_64_83 3_68_83 3_75_73 3_64_82 3_75_74 3_76_73 3_75_75 3_76_75 3_76_78 3_77_75 3_78_76 3_79_74 3_79_75 3_78_77 3_78_75 3_79_76 3_86_76 3_75_80 3_76_81 3_65_83 3_80_78 3_80_77 3_81_77 3_82_77 3_82_76 3_82_74 3_77_79 3_77_81 3_78_80 3_77_82 3_78_82 3_80_80 3_80_81 3_81_81 3_82_79 3_82_82 3_83_75 3_86_81 3_82_78 3_86_79 3_84_77 3_84_75 3_84_74 3_86_78 3_88_79 3_86_77 3_84_82 3_88_75 3_83_82 3_85_82
+Kadikale Resort	Mevkii Turgutreis, Gümüşlük Cd. No:297, Bodrum	2724670	3703430	4	9
+Burritos De Kadas	1450. Sk. No:18 /A, Konak	2714241	3843641	1	4
+Kadiroğlu Ciğercisi	1587. Sk no2 D:6B, Konak	2717978	3844425	1	4
+Avis Kadıköy	Feneryolu Mahallesi Bağdat Caddesi No:145/1A, İstanbul	2904931	4097678		9
+Kadim Meyhane	Şehbender Sk. No:14, Beyoğlu	2897409	4102981	1	9
+Kadı Lokantası	Halitağa Cd. No:44, Kadıköy	2903011	4099300	1	9
+Alan Kadıköy	Muhittin Üstündağ Caddesi 2/1, Kadıköy	2903688	4100542		9
+Suflör Kadıköy	Nihal Sk. No:5/a, Kadıköy	2902983	4098920	33	9
+Hane Kadıköy	Mimar Çk No: 7, Kadıköy	2902830	4098965	1	9
+Aylak Kadıköy	Tellalzade Sk. No:13, Kadıköy	2902574	4098943		9
+SoliBar Kadıköy	Hacı Şükrü Sokak 11, Kadıköy	2902746	4098674	2	9
+Çiçekişleri Kadıköy	Moda Cd. No:44, Kadıköy	2902517	4098767	33	9
+Muhit Kadıköy	Sarraf Ali Sk. 30/A, Kadıköy	2902387	4098818		9
+Neva Kadikoy	Dumlupınar Sk. No: 23/a, Kadıköy	2902408	4098910	1	9
+Corner Kadıköy	Misbah Muhayyeş Sok. 6D, Kadıköy	2902256	4098901		9
+Espressolab Kadıköy	Muvakkıthane Cd. No:7, Kadıköy	2902371	4099041	2	9
+Kızılkayalar Kadıköy	Mühürdar Cd. No:16/A, Kadıköy	2902476	4099031	3	9
+Dizzy Kadıköy	Kırtasiyeci Sk. No:32, Kadıköy	2902797	4099023		9
+Muaf Kadıköy	Kırtasiyeci Sk. No:13, Kadıköy	2902707	4099031		9
+Kadıköy Kaymakamlığı	Kuzu Kestane Sokak 1, Kadıköy	2902851	4098614		9
+Kadim Kahve	Hakimiyeti Milliye Cd. No:3, Üsküdar	2901570	4102625	2	9
+Kadıoğlu Hastanesi	Aytekin Kotil Caddesi 25, Şişli	2899451	4106291	5	9
+Kadınlar Pazarı	Aziziye Cd. No:48, Karatay	3250139	3786848	33	9
+Kebapçı Kadir	Kutlubey Mahallesi 121. Cadde, Kebapçılar Arastası Hükümet Meydanı, Isparta	3055600	3776334	1	9
+Kadim Döner	Bosna Blv No:102/GB, Üsküdar	2907874	4103937	1	9
+Assos Kadırga Koyu	Kadırga Mevkii No: 14, Ayvacık	2636782	3948492	4	9
+Dogan Kaymakli Kadayif	Turgut Özal Blv. No:76 D:C, Çukurova	3530637	3704601	33	9
+KadİR OrtaÇ GayrİMenkul	1. Hürriyet Cd. No:1 90 İç kapı : 3, Osmangazi	2898320	4023207		9
+Kadir Has Üniversitesi	Kadir Has Cd, Fatih	2895886	4102499	11	9
+Kadirga Antik Hotel	Katip Sinan Sok. No:16, Fatih	2897054	4100587	4	9
+Kadıköy Rıhtım Otel	Rıhtım Caddesi 62, Kadıköy	2902471	4099527	4	9
+Kadıköy Lahmacun Dükkanı	Bayramyeri Sok, Kadıköy	2903008	4099137	33	9
+Kadıköy Saray Muhallebicisi	Rıhtım Cd. No:20 D:20, Kadıköy	2902503	4099306	1	9
+Kadıköy Boa Sahne	Gen. Asım Gündüz Caddesi No:35, Kadıköy	2902851	4098728		9
+Müjgan Meyhane Kadıköy	Ziya Bey Sk. 7/A, Kadıköy	2902813	4098911	1	9
+British Time Kadıköy	Gen. Asım Gündüz Caddesi No:18, Kadıköy	2902880	4098963	10	9
+Kadim Çorba Kebap	Serasker Cd. No:50, Kadıköy	2902640	4098974	1	9
+Coffee Manifesto Kadıköy	Kadıköy Muhit No.30, Sarraf Ali Sokak	2902424	4098916	2	9
+Kadikoy Body Art	Sakız Sk. No:12/A, Kadıköy	2902661	4098835		9
+Kadikoy Veteriner Klinigi	Mühürdar Cd. No:101, Kadıköy	2902165	4098647	33	9
+Kadıköy Tarantula Roof	Mühürdar Cd. No:43, Kadıköy	2902367	4098883		9
+Shine Terrace Kadıköy	Misbah Muhayyeş Sok. No:9/4, Kadıköy	2902193	4098916	2	9
+Viyana Kahvesi Kadıköy	Caferağa mah. Neşet Ömer sok Kadıköy İş Merkezi No: 1/B307	2902340	4099032	2	9
+Ayla Tantuni Kadıköy	Mühürdar Caddesi 9, Kadıköy	2902473	4099050	3	9
+Beyaz Fırın Kadıköy	Yasa Cd. No:23, Kadıköy	2902475	4099084	33	9
+Asi Künefeleri Kadıköy	O-1, Yasa Cd. No:38, Kadıköy	2902473	4099084	33	9
+Ağaç Ev Kadıköy	No: 34104, Osmancık Sk. No:13 B, Kadıköy	2902781	4099022		9
+Saloon Burger - Kadıköy	Söğütlüçeşme Cad. No:19, Kadıköy	2902674	4099104	3	9
+VakıfBank Kadıköy Şubesi	Osmanağa Mahallesi Söğütlüçeşme Caddesi No:5 Kadıköy/İstanbul	2902486	4099139	12	9
+Hookah Place Kadikoy	Yoğurtçu Şükrü Sk. No:13, Kadıköy	2902580	4099229		9
+Acıbadem Kadıköy Hospital	Tekin Sk. No:8, Kadıköy	2904311	4100717	5	9
+Burmalım Gaziantep Kadayıfları	Emirhan Cd. no:54, Beşiktaş	2900290	4105636	33	9
+Dogan cream Kadayif	Mehmet Nuri Sabuncu Blv 60/A, Seyhan	3531832	3699744	33	9
+Kadir Has İlkokulu	Küçükyalı Merkez Mahallesi, Şale Sk. No:2, Maltepe	2910172	4094918	10	9
+Sahrakent Otel Kadıköy	50. Yıl Cd. No : 9, Ataşehir	2908470	4098980	4	9
+Dönerci Kadir Usta	Elalmış Cd. No:50/1, Ümraniye	2913056	4100357	1	9
+Senpilic Kadirli Kesimhane	Kadirli Osb	3606332	3742997	33	9
+Kadirli Adliye Sarayı	Adalet Cd. No:2, Kadirli	3607581	3737303		9
+Kastamonu Kadıoğlu Konak	Kırkçeşme Cd. No:1, Kastamonu	3378078	4137757	4	9
+Miroğlu Kadayıf Dondurma	Ulubatlı Bulvar Apartmanı, Emniyet Cd. 17B, Haliliye	3881155	3717230	33	9
+Adanalı Kadir usta	YENİKENT MAH 22.CADDE NO:1/A:1, Kızıltepe	4063446	3723552	1	9
+Kadayıfçı Saim Usta	Sur Mah Gazi Cad. Kılıçlı Pasajı 13/B	4023701	3791542	33	9
+Çanakkale Helvacısı Kadir Usta	Arap İbrahim Paşa Cd. No:24, Çanakkale	2640427	4014530	33	9
+Kadriye Kemal Gürel İlkokulu	Plevne, Altıeylül	2789236	3962160	11	9
+Kadı Konağı Butık Termal	Sok, Cami Aralığı No:2 D:2, Osmangazi	2902094	4020210	4	9
+Op. Dr. Kadir Yücebaş	Gülderen Sokak 9, Bakırköy	2886825	4099479	6	9
+Kadriye Moroğlu High School	Bozdoğan Cd. No:94 No:94, Küçükçekmece	2878302	4101625	10	9
+Kadıkoy Verem Savası Dispanseri	Kızılay Sokak 7, Kadıköy	2903323	4099292	6	9
+Kadikoy Sosyal Guvenlik Merkezi	Fahrettin Kerim Gökay Cd No:161, Kadıköy	2905487	4098507		9
+Holiday Inn Istanbul Kadikoy	Egitim Mahallesi, Poyraz Sk. No:6, Kadıköy	2904325	4099266	4	9
+Tavuk Dünyası Altıyol Kadıköy	Osmanağa Mahallesi Çilek Sokak No:21, İstanbul	2903050	4099040	1	9
+İdis İşitme Cihazları - Kadıköy	14 Kuşdili Caddesi, Kadıköy	2903114	4098955	33	9
+Kadikoy Dayıoğlu Dental Clinic	Mühürdar Caddesi 20, Kadıköy	2902442	4099039	6	9
+Kovan Fırın Kadıköy Çarşı	Yasa Cd. No:17, Kadıköy	2902460	4099081	1	9
+YDS Academy Kadıköy Şubesi	Vahapbey Sok. No:2-4, Kadıköy	2902700	4099129	10	9
+Tarhan Kebap ve Kadayıf Salonu	Tarhan kebap ve kadayıf salonu, Örnek Sk. No:15 D:c, Melikgazi	3547441	3872097	1	9
+Özel HRS Kadın Hastanesi	Güneş Sk. No:14, Çankaya	3285733	3989925	5	9
+Kadifeli Konak Boutique Hotel	Biberya Sk. No:8, Kartepe	3012742	4069642	4	9
+Sanlıurfa Tapu Kadastro Mudurlugu	Cumhuriyet Caddesi 77, Haliliye	3880138	3715998		9
+Miroglu Plus Kadayif ve Dondurma	Mehmet Hafız Blv. No:31, Karaköprü	3879953	3720528	33	9
+Mustafa Patar Tel Kadayıf	Fatih Cd. No:21/B, Giresun	3838385	4091664	33	9
+Diyar Künefe Kadayıf Salonu	Atatürk Cad Karayolları Karşısı Mesul Özel Apt, No 29, Siirt	4193578	3793079	33	9
+Doğan Kaymakli Kadayif Izmir Bayrakli	Islam Kerımov Cd no:8, Bayraklı	2718228	3845159	33	9
+Yaşar Usta Burma Kadayıf ve Baklava	Mahallesi, Alemdağ Cd No:470, Ümraniye	2911992	4102101	33	9
+Yaşar Usta Burma Baklava Kadayıf	Mevlana Cd. No:52, Zeytinburnu	2890492	4100669	33	9
+Istanbul Kadiköy Halk Eğitimi Merkezi	Caferağa Mahallesi Asım Gündüz Caddesi, Bahariye Cd. No: 39, Kadıköy	2902850	4098692		9
+Türkiye İş Bankası Rıhtım Kadıköy Şubesi	Söğütlüçeşme Cad. No:1, Kadıköy	2902473	4099138	12	9
+Kadıköy İlçe Milli Eğitim Müdürlüğü	Kuzu Kestane Sk. No:5, Kadıköy	2902912	4098603		9
+İstanbul Kadıköy Semih Şakir İlkokulu	Şair Arşi Cd. No:59, Kadıköy	2907404	4098977	10	9
+Otorapor Kadıköy Kozyatağı Oto Ekspertiz	Sahrayıcedit Mah. Müminderesi Yolu Rüstemoğlu D:Apt. No:42, Kadıköy	2908809	4098572	27	9
+Ziraat Bankasi Kadirli Osmaniye Subesi	Atatürk Cd. No:226, Kadirli	3609712	3737488	12	9
+Bilge Ink Kadıköy Dövme Piercing Studio	Rasimpaşa mahallesi Karakolhane caddesi, Duatepe Sk. No:40A, Kadıköy	2902959	4099561		9
+Kadikoy Motor & Piaggio Vespa Yetkili Servisi	Poyraz Sk. No: 22/B, Kadıköy	2904194	4099176		9
+Ziraat Bankası Hasanpaşa-Kadıköy/İstanbul Şubesi	Hasanpaşa Mahallesi Fahrettin Kerim Gökay Caddesi No: 3 34722 Kadıköy, İstanbul	2903811	4099399	12	9
+Yaykoop Kadıköy Kitabevi/Antika Kitap Kafe	Caferağa, Tellalzade Sk.,Kadıköy	2902627	4098924	2	9
+Kadıköy Barış Manço Kültür Merkezi-BMKM	Caferağa, Nailbey Sokak 27, Kadıköy	2902575	4098867		9
+Kadınhanı Refik Saime Koyuncu Devlet Hastanesi	Konya Caddesi 15, Kadınhanı	3223326	3823808	6	9
+Kadıköy Belediyesi Dr. Rana Beşe Sağlık Polikliniği	Eğitim Mahallesi Fahrettin Kerim Gökay Caddesi, Patika Yol Sk. No:16, Kadıköy	2904822	4098800		9
+Istanbul Kadikoy Faik Resit Unat Secondary School	Fahrettin Kerim Gökay Cd No:164, Kadıköy	2906086	4098349	10	9
+Op Dr Egemen Koyuncu Kadın Hastalıkları Doğum ve Tüp Bebek Uzmanı	Bağdat Cad. No:189 D:7, Kadıköy	2905371	4097495	6	9
+Kadirsinas	1507. Sokak 23A, Muratpaşa	3074284	3685783	1	9
+Kadırgalı	3 Mall Of, Küçükçekmece	2880811	4106222	1	9
+Kadayıfhane	Bahçeşehir 2.kısım tayfun caddesi, Süzer Blv. no:47 D:I, Başakşehir	2868386	4106904	33	9
+kadikoyhobisanat	Nabizade Sokak 10-12, Kadıköy	2903845	4099418	21	9
+Diyarbakır Kadayıfçısı	Atatürk Bulvarı 277, Batman	4112996	3789496	33	9
+Cezeryeci Kadir	141. Cadde 35, Akdeniz	3465051	3682124	33	9
+Kadioglu Otomotiv	Atatürk Cd. No:331, Bandırma	2798560	4034108	33	9
+Köfteci Kadir	Tuna Cd. No:123, Nilüfer	2898735	4022225	1	9
+Kadırgalı Restaurant	Prof. Muammer Aksoy Cad. No:30, Zeytinburnu	2890975	4099578	1	9
+Kadayıfzade Cevizlibağ	Yedikule Çırpıcı Yol Sokak 8, Zeytinburnu	2891122	4101798	33	9
+Kadırga Park	Kadırga Limanı Cd, Fatih	2896884	4100460	20	9
+Novusklinik Kadıköy	Fahrettin Kerim Gökay Cd 135/2, Kadıköy	2904653	4098692	6	9
+Kadıkoy Somuncubabada	Pembeköşk Sokak 1, Kadıköy	2904593	4099277	33	9
+Kafe S - Kadıköy	Kıvanç Sokak 4, Kadıköy	2902859	4099218	2	9
+Kadıkoy Mobile	Söğütlüçeşme Cad. No:174, Kadıköy	2903275	4099174	33	9
+Aktiffelsefe Kadıköy	Gen. Asım Gündüz Caddesi No:37-5, Kadıköy	2902849	4098708		9
+ikincikat kadıköy	Atabey Sk. No:9, Kadıköy	2904176	4099545		9
+Kadıköy Çikolatacısı	Nihal Sokak 7A, Kadıköy	2902988	4098936	2	9
+KaDıköy - BAhariye	İsTAnbUL, Kadıköy	2902870	4098928	2	9
+Rebel Kadıköy	Kazasker Sk. No:13, Kadıköy	2902719	4099006		9
+Çalakaşık Kadıköy	Serasker Cd. No:53, Kadıköy	2902749	4098961	1	9
+Kadıköy Simit	İstanbul Avm Outlet, Söğütlüçeşme Caddesi 35, Kadıköy	2902789	4098957	2	9
+Kadıkoy Ruhha	Güneşlibahçe Sokak 41C, Kadıköy	2902451	4098945	1	9
+Kadıköy Pilavcısı	Moda Cd. No:4, Kadıköy	2902547	4098941	1	9
+Oblomov Kadikoy	Nailbey Sok. No:46/A, Kadıköy	2902567	4098876		9
+Yakın Kadıköy	Piri Çavuş Sokak 48, Kadıköy	2902759	4098881	2	9
+11 Kadıköy	Arayıcıbaşı Sk. No:11, Kadıköy	2902699	4098807		9
+Freedom Kadikoy	Sakızgülü Sok. No:19, Kadıköy	2902678	4098756	33	9
+DUNIA Kadikoy	Kadife Sokak 19, Kadıköy	2902669	4098667		9
+Kimyon Kadıköy	Kadife Sk. No:17 D:C, Kadıköy	2902674	4098675	1	9
+Kadıköy Midyecisi	Sarraf Ali Sk. 22/b, Kadıköy	2902415	4098799	1	9
+Kebo Kadıköy	Albay Faik Sözdener Cd. No:2 No: 9, Kadıköy	2902265	4099018	3	9
+The Best Kadıköy	Nüshetefendi Sok. No:34, Kadıköy	2902652	4099253	4	9
+IDEA Kadikoy	Küçükmoda Burnu Sok. No:4, Kadıköy	2902787	4098021	2	9
+Taksav Kadıköy	Bademaltı Sokak 31, Kadıköy	2902415	4098559		9
+Morn Kadıköy	Yoğurtçu Parkı Cd 62/A, Kadıköy	2903305	4098437	1	9
+Kadıköy Belediyesi	Atatürk Caddesi 37, Yalova	2922897	4061877		9
+Topal Kadir	Pamukkale	2909486	3774572	33	4
+Kadim Etliekmek	Yeni şehir mahallesi Gazze Caddesi Çarşı meram no:13/R	3247222	3785416	1	9
+Kadaifçioğlu Restaurant	İzmir Karayolu 5. Km, Afyonkarahisar	3048908	3878033	1	9
+Kadayıfçı Abdullah	Dikmen Cd No:365 D:10, Çankaya	3282923	3987085	2	9
+Kadıobası Köyü	Kadıobası Köyü, Sereflikochisar	3370965	3890207	4	9
+Kadiroglu Hotel	732. Sk. Anıt İş Merkezi No:1, Kırşehir	3416093	3914637	4	9
+Bingöl Kadayıfçısı	Lise Cd. No:70, Yozgat	3481507	3982340	33	9
+Kadim Döner	Çanakkale Cd. No:45A, Kartal	2917513	4090431	1	9
+Kader Pastanesi	No:570-A Sahil Caddesi, Fatsa	3751058	4102721	33	9
+Ağababa Kadayıf	Tavukçuyolu Cd No 76/A, Ümraniye	2913432	4101367	33	9
+Kadakoglu Ticaret	Tornacılar Sk. No:55, Sungurlu	3441063	4017650	33	9
+KADAS PETROL	Aslanlı Mahallesi Gaziantep Bulvarı No:99 3.km. 4/7, Nurdağı	3677180	3716393	14	9
+Zanaat Kadayif	Hoca Ahmet Yesevi Cd. No:42, Şehitkamil	3733926	3709145	33	9
+Osmanlıoğlu Kadayıf	10, Yeşilvadi Blv, Şahinbey	3734791	3703657	33	9
+Kadayıfçı Ali	86001. Cd. No:28/A, Şahinbey	3735046	3703840	33	4
+Kadoğlu Kuyumculuk	93016 No'lu Cd No:116, Şahinbey	3740010	3704317	33	4
+Kadim Kafe	Mahabad Blv, Kayapınar	4016375	3794878	2	9
+Kadim Cafe	Demokrasi Bulvarı 37E, Batman	4113456	3791918	2	9
+Kadıbey Konağı	Kadıoğlu Sk. No:3, Yakutiye	4127340	3990371	2	9
+Kadama Konak	Toprak Tabya Sk, Yakutiye	4127885	3990429	1	9
+Kadagan Suites Ayasaranda	3014. Sk. No:115, Çeşme	2629047	3834197	4	4
+B'mod Kadıköy Kuaför	75. Yıl Cumhuriyet Cd. No:123/B, Urla	2676665	3833023	33	9
+Kadirga Athena Kamp	Duha Assos Restaurant, Kadırga Köyü Yolu 55/36, Ayvacık	2637184	3949344	1	9
+Dogan Kaymakli Kadayif	Aliya İzzet Begoviç Blv No:25/B, Seyhan	3526120	3702171	33	9
+Kadir Reis Balıkçılık	4010. Sk. No:12/A, Bodrum	2725841	3700635	1	4
+Meyhane Kadıköy Bitez	Adliye Cad No:157, Bodrum	2737267	3703069	1	9
+Son Kadeh Meyhane	Cemal Bülbül Sk. No:10/A, Karşıyaka	2709760	3845876	1	9
+Kadir Ünlü Lastik	1675 Sok. No:151/a Alaybey Alaybey Tersane Karşısı, Bayraklı	2712795	3846262	28	9
+Kadıoğlu Kebap Evi	871. Sk. No:89, Konak	2713309	3841985	1	4
+Kadalar İstikbal Akhisar	787. Sk. Novada AVM No:2, Akhisar	2783513	3894422	33	9
+Kadılar Paşazade Konağı	İmam Birgivi Sk. no:19, Ödemiş	2806784	3825817	4	9
+Kadıoglu Hotel Gonen	Şht. Zeki Aydemir Cd. No:20, Gönen	2765251	4011153	4	9
+Kadri Uğur İöo	Mansur Özlüer Cd. No:10, Orhaneli	2897997	3990897	10	9
+Kadir Haır Desıgn	kadir hair desıgn, Kartaltepe, mah incirli cad, Ülkü Sk. 16 A, Bakırköy	2887364	4098857	33	9
+Kadıoğlu emlak & inşaat	Gaziosmanpaşa Cd. No:6/1, Arnavutköy	2874513	4118135		9
+Haseki Kadın Vakfı	Haseki Kadın Sk. No:1, Fatih	2894250	4100876		9
+Chapel Pub Kadıköy	Yurttaş Sk. 2/ 1 A D:B, Kadıköy	2902980	4099465		9
+Design Atolyesi Kadikoy	Duatepe Sk. No:61, Kadıköy	2903093	4099580		9
+Özel Kadıköy Hastanesi	Sarayardı Caddesi 24, Kadıköy	2903309	4099753	6	9
+Medicana Kadıköy Hospital	Recep Peker Cd. No:11, Kadıköy	2903806	4098526	5	9
+Yargı Akademi Kadıköy	Bayraktar İş Merkezi, Hasırcıbaşı Caddesi 2, Kadıköy	2902818	4099133	11	9
+Lavinia Beauty Kadıköy	Palmiye Apartmanı, Söğütlüçeşme Cad. No:107/2, Kadıköy	2903216	4099171	33	9
+Kadıköy Kooperatifi Dükkânı	Halil Ethem Sk. No:15, Kadıköy	2902985	4098632		9
+Kadıköy Saray Muhallebicisi	Bahariye Cd. No:60,34710, Kadıköy	2902838	4098767	1	9
+Kadıköy Karikatür Evi	Kurbağalıdere Caddesi 69, Kadıköy	2903794	4099453	21	9
+Kadıköy Ülkü Ocakları	Kurbağalıdere Caddesi 52, Kadıköy	2903753	4099477	10	9
+Kadikoy Bilgiyol College	Uzunçayır Cd. No:12, Kadıköy	2904519	4099575	10	9
+Out Pub Kadıköy	Mimar Çk No:3, 34714, Kadıköy	2902833	4098967		9
+Arda Büfe Kadıköy	Sakız Sk. No:5, Kadıköy	2902648	4098832	1	9
+Kadıköy Şifa Hastanesi	Nailbey Sokak 7, Kadıköy	2902655	4098884		9
+Hiç Pub Kadıköy	Sakızgülü Sok. No:14, Kadıköy	2902655	4098749		9
+Dip Disco Kadıköy	Güneşlibahçe Sok. 53/A, Kadıköy	2902386	4098866		9
+Kadikoy Guzel Sanatlar	Çetintaş İş Merkezi, Albay Faik Sözdener Caddesi 13, Kadıköy	2902219	4098984	10	9
+Kadıköy Metro İstasyonu	Kadıköy	2902139	4099075		4
+Majo Waffle kadikoy	gratis karsisi, Muvakkithane sokak koton yani, Kadıköy	2902407	4099020	2	9
+Şampiyon Kokoreç Kadıköy	Yasa Cd. No:26, Kadıköy	2902448	4099091	3	9
+Derya kuruyemis kadikoy	Yağlıkçı İsmail Sok. No:3, Kadıköy	2902543	4099067	33	9
+Ala Kadıköy Meyhane	Yasa Cd. 58/A, Kadıköy	2902543	4099031	1	9
+Şarlo Bar Kadıköy	Kırtasiyeci Sk. No:15, Kadıköy	2902722	4099030		9
+Garanti Kadıköy Şube	Söğütlüçeşme Cad. No: 41, Kadıköy	2902777	4099084	12	9
+Dilko English Kadıköy	Vahapbey Sokak 14, Kadıköy	2902759	4099154	10	9
+Kadıköy 4. Noter	Rıhtım Cd. No:4, Kadıköy	2902460	4099187		9
+Kawaii Cafe Kadıköy	Şair Latifi Sokak 27A, Kadıköy	2902862	4098430	2	9
+The Gate Kadıköy Downtown	Göztepe, Çimenzar Sk. no:27, Kadıköy	2906481	4098233	4	9
+Ottoman Palace Kadayıfı	Sevinç Cd. No:5, Eyüpsultan	2894692	4107516	2	9
+Kadı İzzettin Cami	Şerafettin Cd. No:90, Karatay	3249471	3787683	8	9
+Kadir Boylu Ortaokulu	4576. Sk. No:23, Isparta	3053674	3779045	10	4
+Kadioglu Et Urunleri	FATİH MAH 5.TOPTANCI SOKAK NO:8, Uşak	2939260	3863433	33	9
+Hünkar Katmer ve Kadayıf	Org. Asım Gündüz Cd. No:11, Kütahya	2998284	3941811	33	9
+Dogan cream Kadayif	Bakımyurdu Cd. 105/A, Seyhan	3531440	3698737	33	9
+Emek Kadayıf Künefe	Yaşar Kemal Cd. No:133/A, Sincan	3257118	3994601	33	9
+Kadife Ağda Salonu	77165. Sk. Özgün Apt. Alti D:4, Çukurova	3527862	3703942	33	9
+Kademoğlu Şehzade Camii	Turgut Özal BLV, Çukurova	3530184	3704770	8	9
+Kadıncık Ana Türbesi	Üçpınar Sk, Hacıbektaş	3455989	3894553	21	9
+Daniel's Coffee Kadikoy	Akyol Premium Plus Sitesi, Yalova	2923722	4064157	2	9
+Sabire Kadir Mosque	Ümraniye	2908420	4103685	8	4
+Kadıköy Alüminyum Doğrama	Şerifali Mahallesi Yunus Sokak No: 17, Ümraniye	2914761	4100469		9
+Asiloğlu Baklava ve Kadayıf	Yenişehir Mahallesi Selçuklu Caddesi Helenium Boutique Sitesi, No.1 B, Pendik	2928391	4093504	33	9
+Kadilli Koyu Gebze	3813. Sokak 6/2, Gebze	2948108	4092841	4	9
+Kadıoğlu Şehzade Sofrası	8 Arasta Sok, Safranbolu	3269233	4124539	1	9
+Safranbolu Kadiefendi Restaurant	Kastamonu yolu üzeri, Safranbolu	3276599	4121656	1	9
+VakıfBank Kadirli Şubesi	Savrun Mahallesi Atatürk Caddesi No:53/A/Z+1 Kadirli/Osmaniye	3609744	3736959	12	9
+Kadirli Öğretmen Evi	Kadirli	3609459	3736982	4	4
+Lezzet Tavukçuluk Kadirli	Kamil Kara Blv. No:185, Kadirli	3607807	3736386		9
+Kadriye Kanbur İlkokulu	KADIN DOĞUM VE ÇOCUK HASTANESİ, 48041. Sk. NO 9/A D:100 m BATISI, Onikişubat	3688098	3759430	10	9
+Doğan Dondurma Kadayıf	216. Nolu cadde no30/B, Şahinbey	3732298	3703176	33	9
+Karadeniz Yufka Kadayıf	Meydan Cd. No:30, Tokat	3655453	4031774	33	9
+Kadayıfçı Murat Usta	Hürriyet Cd. no.24.b, Elazığ	3922586	3867436	33	9
+Kadayıfçı Murat Usta	İkiz Kuleler, Cumhuriyet Mahallesi Beyzade Efendi Bulvarı İkiz, Elazığ	3917684	3866730	33	9
+Kadayıfçı Murat Usta	Şht. Korg. Hulusi Sayın Blv. No:6, Elazığ	3916536	3867454	2	9
+Meşhur Kahvaltıcı Kadri	Dabanoğlu Mahallesi.Gazi Caddesi.Hasan Paşa Hanı, Sur	4023717	3791286	1	9
+Meşhur Kahvaltıcı Kadri	Diclekent Blv. 86 B, Kayapınar	4018079	3794691	1	9
+Kadayıfçı Sıtkı Usta	Gevran Caddesi 20C, Yenişehir	4021951	3792189	33	9
+Kadayıfçı Hanifi Usta	Taşhan Karşısı, Cennet Çeşmesi Cad, Cennet Çeşme Cd. No:8 No:1 25000, Palandöken	4127280	3990810	1	9
+Konyaaltı Tapu ve Kadastro Müdürlüğü	901. Sk. No:1, Konyaaltı	3064202	3687585		4
+Tommy Kuaför Kadir Saraç	1604. Sokak 2, Muratpaşa	3072281	3688250	33	9
+Volkan Şişçi Kadirin Yeri	Yeni Toptancı Hal, Altınova Cd. No:840, Kepez	3074541	3692191	1	9
+Kadıoğlu Ekmek Ve Unlu Mamulleri	Saim Çıkrıkçı Cd. No:226, Karabağlar	2711814	3839051	33	9
+Kadir Demir İnternational Transport	10303. Sokak 16, Çiğli	2699376	3850133		9
+Bayraklı Tapu ve Kadastro Müdürlüğü	286/3. Sk. No:16, Bayraklı	2718789	3845193		4
+Celal Usta Burma Kadayiflari	özkanlar, Haşim İşcan Cd. 41/b, Bayraklı	2719860	3845895	33	9
+Mehmet Kadir Barber's Club	Bostan Sk. No:13/1, Mudanya	2888538	4037498	33	9
+Tandır Kadayıf & Künefe Göztepe	İstasyon Avm, Fahrettin Kerim Gökay Caddesi 228A, Kadıköy	2906545	4097745	2	9
+Murat Kebap Kadıköy Kebapçı	Ömerpaşa Sok. No:29 D:1, Kadıköy	2906858	4097241	1	9
+Bir Kadın Bir Erkek	Çandarlızade İbrahim Paşa Cd. No:72 D:b, Süleymanpaşa	2755412	4098857	33	9
+Kadir Caymaz Hair&Studio	ataköy 7-8-9-10 kısım mahallesi açıkdeniz sokak, Bakırköy	2884690	4098500	33	9
+Yaşar Usta Burma Kadayıf	Şanlı Asker Sk. No:5 D:C, Bakırköy	2887708	4098417	33	9
+Kadir Alkan Hair Artist	Göktürk merkez mahallesi camii sokak nef 04, Eyüpsultan	2889060	4117876	33	9
+Kadir Alkan Hair Artist	6090. Sk. No:1/10, Pamukkale	2909945	3774820	33	4
+Kadıköy Florence Nightingale Hastanesi	Bağdat Cad. No:63, Kadıköy	2904155	4098159	5	9
+Western Union Kadikoy Boga	Osmanağa Mah. Bestekar Dilhayat Sok., Ekşioğlu Kardeşler İşhanı, Kadıköy	2902827	4099040		9
+Kadıköy Kuşdili Cd. İBB	Osmanağa Mh. Kuşdili Cd Kadıköy/İSTANBUL	2902989	4099000	13	9
+Çinili Taş Fırın Kadıköy	Serasker Cd. Eren Apt No: 23/A, Kadıköy	2902576	4098990	1	9
+İski Kadıköy Şube Müdürlüğü	Mühürdar Caddesi 98, Kadıköy	2902108	4098688		9
+Küp Saklı Bahçe Kadıköy	Güneşlibahçe Sok. no 47, Kadıköy	2902383	4098856	1	9
+Tavuk Dünyası Mühürdar Kadıköy	Caferağa Mahallesi Mühürdar Caddesi No:41/B, İstanbul	2902374	4098916	33	9
+Üçüncü Binyıl Akademi Kadıköy	Mühürdar Cd. No:50, Kadıköy	2902373	4098933	10	9
+Atlantis Fun City Kadikoy	Neşet Ömer Sk. 3 / B, Kadıköy	2902309	4098986		9
+Denizbank Kadikoy Rihtim Subesi	Albay Faik Sözdener Cd. No:13, Kadıköy	2902228	4098984	12	9
+Kadıköy İlçe Nüfus Müdürlüğü	Nakil Sk. No:2, Kadıköy	2902764	4099251		9
+Çanak Beyran Ciğer Kadayif	Acıbadem Cd. No:109/A, Kadıköy	2904523	4100502	1	9
+Altay Kadıköy Futbol Okulu	D100 No:98/2, Kadıköy	2906213	4099611		4
+Topal Kadir Unlu Mamülleri	497. Sk. No:30, Merkezefendi	2908332	3778259	33	4
+Ala Kadayif ve Kunefe Salonu	Gazi Cd. No:72 D:H, Çumra	3278493	3756823	2	9
+Kadayıfçı Olcay 2. Şube	Bahar Caddesi 17, Seyhan	3532838	3700168	33	9
+TIK TIK Kadın Emeği	Ürgüp	3490916	3862988	1	4
+Valedam Kadın & Erkek Kuaför	Kızılırmak mahallesi, Erol Yaşar Türkalp Cd 30/d, Çankaya	3280912	3990103	33	9
+Meşhur Yılmaz Burmalı Kadayıf	Kabil Cd. No:64 D:C, Çankaya	3282862	3988527	33	9
+Kadirin Yeri Et Mangal	Karamürsel Cd	2968469	4070510	1	9
+Idealtepe Kadriye Hatun Camii	Avcılar Sk. No:58, Maltepe	2912356	4094538	8	9
+Pilot Garage Ümraniye Kadosan	Kadosan-1 Sk B Blok No:26, Ümraniye	2918538	4099622	27	9
+Yenimahalle Tapu ve Kadastro Müdürlüğü	Barış Cd. No:10, Yenimahalle	3279675	3996884		9
+Kadir'in Yeri Balık Restoranı	Gazi Paşa Cd. No:12/A, Zonguldak	3178797	4145632	1	9
+Kadirli Paşam Döner and Börek	Devirpaşa Cd. No:22, Kadirli	3609695	3737034	3	9
+Yapı Kredi - Kadirli Şubesi	Savrun Mahallesi Atatürk Caddesi No:74 Osmaniye	3609779	3737133	12	9
+7 Mart Degirmeni Kadirli	Andırın Cd No:133, Kadirli	3610627	3736847	17	9
+Kadriye Çalık Anadolu Lisesi	Doktor Sadullah Caddesi, Dulkadiroğlu	3693427	3756557	10	9
+Köz Antep Künefe - Kadayıf	Ali Nadi Ünler Blv. No:116/A, Şehitkamil	3734977	3708113	33	9
+Kadir Usta Kebap ve Lahmacun	Eblehan Cd. No:25, Şahinbey	3737571	3706121	1	9
+Imren Dondurma Kadayif Salonu	Nizip Cd. No:17, Şehitkamil	3738234	3707106	2	9
+Nizip Hacıbaba Kadayıf ve Dondurma	Kardelen Sk. No:34, Nizip	3780948	3701437	33	9
+Mdk Kadayif Künefe Baklava	Fahri Kayahan Blv, Yeşilyurt	3828136	3833437	2	9
+Salıcı Kadın Doğum Kliniği	5085. Sokak 13G, Kahta	3860541	3779732	6	9
+Kadıralak Aile Çay Bahçesi	Büyük Liman Cd, Tonya	3929325	4088919	1	9
+Doğan Kaymaklı Kadayıf Antalya Konyaaltı	350. Sokak 15, Konyaaltı	3062408	3686395	33	9
+Yildiz kardesler baklava&kadayif cesitleri	562. Sokak 26, Muratpaşa	3070365	3689658	2	9
+Op.Dr.Atıl AKTAŞ Kadın Sağlığı Merkezi	İstiklal Cd. Turgutreis Mh. Armoni İş Merkezi Akdeniz/MERSİN	3461446	3679404		9
+Manavgat Yaşam Hastanesi Kadın Doğum	Kavaklı Mah, Manavgat	3142258	3679142	6	9
+Efeler Diyarı Kadın Girişim Kooperatifi	Devlet Karayolu Altı, Sultanhisar	2820046	3788406	1	9
+Misi Kadinlari Kultur ve Yardimlasma Dernegi	Misi Cd, Nilüfer	2897008	4017714		9
+Tapu Ve Kadastro 18 Bolge Mudurlugu	51. Sokak 18, Merkezefendi	2904409	3777890		9
+Yaşar Usta Burma Kadayıf ve Baklava	Zafer Mahallesi, Ahmet Yesevi Cd. No:13, Bahçelievler	2883860	4099374	33	9
+Yaşar Usta Burma Baklava & Kadayıf	İzzettin Çalışlar Cd. 10/2, Bahçelievler	2887107	4100413	33	9
+Kadı Asker Mehmet Efendi Cami	Safran Sokak 24, Fatih	2894179	4101748	8	9
+Fatih Kadınlar Pazarı-Doğal Gıda	İtfaiye Caddesi 19B, Fatih	2895481	4101721	33	9
+Bedriye Ipci-Kadin Bakim Sanati	Mahallesi, Mütercim Asım Sok. No:4 Daire:1, Fatih	2894463	4102205	33	9
+Easy Point Express - Parktürk Kadıköy	Parktürk Otoparkı Giriş Katı Rasimpaşa Mahallesi Söğütlüçeşme Caddesi, KADIKÖY	2903395	4099223		9
+Kadikoy Florence Nightingale Tip Merkezi	Bağdat Cad. No:69, Kadıköy	2904225	4098084		9
+Aris Ezgi Doğan Kadıköy VIP	Bestekar Dilhayat Sokak 1, Kadıköy	2902843	4099052	33	9
+Ak Parti Kadıköy İlçe Başkanlığı	Kurbağalıdere Cd. No:31, Kadıköy	2903612	4099361		9
+BKM Mutfak Comedy Club Kadıköy	Kadife Sokak 27, Kadıköy	2902672	4098645	1	9
+Carmelo Coffee Kadıköy Mühürdar Caddesi	Mühürdar Cd. No:41, Kadıköy	2902371	4098915	2	9
+Ziraat Bankası Kadıköy/İstanbul Şubesi	Osmanağa Mahallesi Rıhtım Caddesi, İstanbul	2902483	4099197	12	9
+Kadıköy Anadolu İmam Hatip Lisesi	Uzunçayır Cd. No:36, Kadıköy	2905390	4099867	10	9
+Kadıköy Pide Lahmacun Kebap Salonu	Mandıra Cd. No:150, Kadıköy	2905681	4099142	1	9
+Bruksel Tup Bebek ve Kadın Sağlığı	Sağlam Fikir Aralığı Sk. No:4, Şişli	2900633	4106988	6	9
+Bedriye ve Kadir Uysal Ilkogretim Okulu	1. Lale Sk. No:9, Uşak	2939836	3867097	10	9
+Kadi Konagi Ciborek and Manti Evi	Kemal Zeytinoğlu Cd. No:48, Odunpazarı	3052437	3976346	1	9
+Ziraat Bankası Kadınhanı/Konya Şubesi	Turgutlu Mahallesi Konya Caddesi No: 195 / 1 42800 Kadınhanı Konya	3221035	3824022	12	9
+Ziraat Bankası Kadınana/Afyonkarahisar Şubesi	Cumhuriyet Mahallesi Kurtuluş Caddesi No: 157 A / A 03080, Afyonkarahisar	3054929	3874928	12	9
+Kadir Alkan Hair Artist Ankara	Ufuk Ünv. Cd No:11 A 9/b, Çankaya	3281044	3990824	33	9
+Kadir Has Olimpik Yuzme Havuzu	Göksu Apt., Gülhan Sokak 9, Kocasinan	3542199	3873317	24	9
+Kadir Has Kongre Ve Spor Merkezi	Zümrüt Mah. Kadir Has Cad. KAYSERİ, Kocasinan	3549229	3875002	24	9
+RE/MAX Arena Kadir Birol	Avrupa Konutları ve Limonlu Bahçe Konakları karşısında, Alemdağ Cd, Ümraniye	2911381	4102236		9
+50. Yıl Besim Kadırgan İlkokulu	Nadire Cd. No:65, Maltepe	2916518	4092603	10	9
+Salon Sirius Kadın & Erkek Kuaförü	Tülin Sk. No:4/A, Sancaktepe	2922829	4098627	33	9
+Keçiören Kadınlara Özel Spor Merkezi	Şht. Hakan Turan Cd. 12-C, Keçiören	3286055	3999873	24	9
+Kadışehri İlçe Milli Eğitim Müdürlüğü	Cumhuriyet Blv, Kadışehri	3579165	3999839		9
+Dr. A. Kadir Canik So	Adapazarı	3040410	4078085	5	4
+Kadir Yiğit Özel Öğretim Kursu	Çark Caddesi 53, Adapazarı	3039714	4077766	10	9
+Bokeoglu Katmer Kadayif Ali Usta	Gatem, Erdoğan Ergönül Cd. Nakliyeciler Sitesi No:3 H Blok, Şehitkamil	3744458	3708477	33	9
+Ali Fuat Kadirbeyoglu Anadolu Lisesi	Emniyet Sk. No. 17, Gümüşhane	3948764	4045975	10	9
+Adil Usta Kadayif Ve Kunefe Salonu	Halit Paşa Cd. No:50/B, Erzincan	3949134	3974825	33	9
+Başak Tel Kadayıf Beyrancı Kadir Usta	Söğütlü Çeşme Caddesi & Mahmut Baba Sokak 15/A, Kadıköy	2903397	4099153	33	9
+King House Dünya Mutfağı :Kadıköy Restaurant	Nazmibey Sokak 1, Kadıköy	2902803	4098815	1	9
+British Time Kadıköy Caferağa İngilizce Kursu	Mühürdar Cd. No:40, Kadıköy	2902401	4098971	10	9
+In Style Kadin Erkek Cocuk Kuafor ve Güzellik	Eski Bağlar Cd. 11/A, Etimesgut	3263821	3989674	33	9
+Tarihi Caferpaşa Beylik Hanı Kadınlar Çarşısı	Belediye Meydanı Sokak 22, İnegöl	2951069	4007856	33	9
+Kadıköy 3 No'lu Aile Sağlığı Merkezi	19 Mayıs Mah. Kaptan Arif Sok. No:70 Kat:2 Zilimiz Ayrı, Kaptan Arif, Kadıköy	2908336	4096931	6	9
+Kadikoy Anadolu Imam Hatip Lisesi Gozcubaba	İmam Ramiz Sokağı no:16, Kadıköy	2907637	4098637	10	9
+Zonguldak Kadın Doğum ve Çocuk Sağlığı Hastanesi	Değirmenbaşı Sk. No:145, Zonguldak	3181148	4146008	5	9
+Diyarbakir Kadın Hastalıkları Doğum ve Çocuk Hastanesi	Diyarbakır-Şanlıurfa Yolu, Kayapınar	4015563	3792220	5	9
+Muammer Usta Cağ Kebap ve Kadayıf Dolması	Terminal Cd. No: 39, Yakutiye	4125395	3990965	1	9
+Doç. Dr. Ayla Üçkuyu -Kadın Doğum Uzmanı	Atatürk Blv. 167 / 7, Konyaaltı	3063378	3686486		9
+Op. Dr. İpek Demir, Kadın Hastalıkları ve Doğum	Gazi Mah. Önder Cad. 13-1, No:5 Daire:202, Önder Cd. No: 5, Gaziemir	2712714	3832148		9
+Erkek Kuaförü Kadir Alkan Hair Artist İzmir	Mehmetçik Blv. 35/A D:F, Karabağlar	2706978	3839513	33	9
+Limon Ağacı Restoran Kadınlar Denizi Cafe & Bar	Muharrem Candaş Sokak 8, Kuşadası	2724359	3784454	2	9
+Kadıköy Abdülhamid Han Mesleki ve Teknik Anadolu Lisesi	Efeler	2781183	3782284	10	4
+Op Dr Mehmet Pehlivan Kadın Hastalıkları ve Doğum	Kervan Yolu no280, Turgutlu	2769720	3849177		9
+Prof. Dr. Osman Balcı Kadın Doğum Muayenehanesi	Enntepe Mall Office, Ali Ulvi Kurucu Cd. B Blok Kat 10 No:117/1002, Karatay	3250069	3788724		9
+Op. Dr. Selen Ecemiş Kadın Hastalıkları ve Doğum	Çukurambar Mah. 1480 Sk. Besa Kule A Blok Kat:11 No:A/41, Çankaya	3280329	3990903		9
+Dr. Jade Gurel Kadın Hastalıkları ve Doğum Uzmanı	Muhsin Yazıcıoğlu Cd. No:8/27, Çankaya	3280634	3990738	6	9
+Kadın Dogum ve Cocuk Hastalıkları Ek Hizmet Binası	İbn-i Sina Caddesi 16, Altınordu	3788359	4097752	5	9
+Cevre Ve Sehircilik Bakanligi Tapu Ve Kadastro Genel Mudurlugu	Kayışdağı Cd, Ataşehir	2912485	4097881		9
+Hakan Huseyin Kuaför Kadın Erkek Güzellik Merkezi	bordo life residance, şehit osman avcı mahallesi, 1404. Sk. 6/A, Etimesgut	3265770	3997120	33	9
+Zonguldak Özel Eğitim Uygulama Okulu 3. Kademe	Bülent Ecevit Caddesi 102, Zonguldak	3180818	4145016	10	9
+Ozel Irenbe Tup Bebek Ve Kadin Hastaliklari Dal Merkezi	1436. Sk. No:6, Konak	2714511	3843541		4
+Op. Dr. Zehra İnce Kadın Hastalıkları ve Doğum Kliniği	Kültür Mah, Plevne Blv. Beşerler Apt No:1 K:2 D:3, Konak	2714072	3843482		9
+Hasanağa Şehit Piyade Er Kadir Çavuşoğlu İlkokulu ve Ortaokulu	Kanatlı Sokak No 4, Nilüfer	2880659	4019904	10	9
+Dr. Ali Kemal Belviranlı Kadın Doğum ve Çocuk Hastanesi	Yeni İstanbul Cd. No:30, Selçuklu	3250095	3791078		9
+Tarihi Kadınana Konağı Antika Hediyelik Eşya Kafe Restaurant	Zaviye Sultan Mahallesi. Can Baba Yokuşu. NO.42, Afyonkarahisar	3053328	3875367	2	9
+Prof. Dr. Ahmet Cantuğ Çalışkan Kadın Hastalıkları ve Doğum Uzmanı	Büyükdere Mahallesi Ertuna Sokak İçev Apartmanı, no:13 / 5-6, Odunpazarı	3049208	3975602		9
+50. Yil Sehit Uhud Kadir Isik MTAL ve Anadolu Lisesi	Kirazlı Sk, Çankaya	3286649	3991670	10	9
+Op. Dr. Bulent Kahraman Tup Bebek ve Kadin Dogum Poliklinigi	Ayıntaplı Mehmet Bey Cd. No:24, Şehitkamil	3734327	3706936		9
+Dr. Deniz Güleryüz Çakmak Bursa Tüp Bebek ve Kadın Doğum Uzmanı	Bulvar Kasabı, Tuna Caddesi 169, Nilüfer	2897901	4022373	6	9
+Mezitli Özel Eğitim Uygulama Okulu 1 Kademe, 2 Kademe, 3 Kademe	61410. Sokak 2, Mezitli	3449123	3674255	10	9
+Op. Dr. Alİ ÖNer ErdoĞDu Kadin Hastaliklari TÜP Bebek Ve DoĞUm Uzmani	Çamlı Apartmanı, 1389. Sk. NO:1/A, Konak	2714188	3843237	6	9
+Enterprise Rent-A-Car - İstanbul Kadıköy Tepe Nautilus Acıbadem Araç Kiralama	Acibadem Mah Onur Sk Cicek Apt No 12A Kadikoy, Istanbul	2903168	4099957		9
+Kadrobisikletmersin	30004. Sokak 11, Mezitli	3455397	3676338	33	9
+Kadoil	Cebeci Cd, Gaziosmanpaşa	2889300	4108207	14	9
+Kadayıfçım	Okullar Cd. No:26, Altınordu	3789030	4097913	33	9
+Kuaför Kadir	Barbaros Cd. No:18, Alanya	3208766	3649667	33	9
+Kuaför Kadir	Şahinbey Cd. No: 11, Çekmeköy	2919040	4101562	33	9
+Kadriye Akın	Şht. Fethi Bey Cd. 99 Basamak İş Merkezi Zemin Kat No: 43/A-B, Konak	2713306	3842494	33	9
+ehli kadayıf	Çandarlızade İbrahim Paşa Cd. No:103 D:A, Süleymanpaşa	2755754	4099011	33	9
+Kadim Restaurant	Lefkoşe Caddesi 104, Nilüfer	2899065	4019848	1	9
+Kadir Sobaları	Uğur Mumcu Cd. No: 25, Çerkezköy	2799892	4128470	33	9
+Kadimehmet Cami	İbadullah Sk. No:5, Beyoğlu	2896351	4103490	8	9
+Kadırga İlkokulu	Şehsuvar Bey Mh. Kadırga Meydanı Sk. No:2 Pk:34126 Fatih/istanbul	2896868	4100428	10	9
+AromaniaMarket Kadıköy	Reşitefendi Sok. No:55/A, Kadıköy	2902848	4099287		9
+Kadıkoy Fikirtepe	Kadıköy	2905534	4099006	4	4
+Kadıköy Kanatçısı	Kıvanç Sk. No:2/B, Kadıköy	2902868	4099213	1	9
+Lukka Kadıköy	Halit Ağa Caddesi 15A, Kadıköy	2902835	4099146	2	9
+Dips Kadıköy	Nevzemin Sokak 14A, Kadıköy	2902955	4098737	3	9
+Kadıköy Cinema	Bahariye Cd. Kadıköy Pasajı No:25	2902873	4098838	25	9
+Kadikoy Municipality	Fahrettin Kerim Gökay Cd No:2, Kadıköy	2903689	4099365		9
+Kadıköy Outdoor	Osmanağa Mah. Kuşdili Cad. No:12 Efes İş Merkezi Kat:1 No:101, Kadıköy	2903088	4098969	33	9
+Kült Kadıköy	Moda Cd. 28/a, Kadıköy	2902490	4098832		9
+Kadife İstanbul	Kadife, Kadife Sokak 2, Kadıköy	2902696	4098730		9
+V Kadıköy	Kırtasiyeci Sk. 18/A, Kadıköy	2902704	4099025		9
+Defne Kadıköy	Osmancık Sk. No:9/A, Kadıköy	2902777	4099010		9
+Hosta Kadıköy	Söğütlüçeşme Cad. No:6, Kadıköy	2902436	4099125	3	9
+Inizio Kadıköy	Moda Caddesi 145, Kadıköy	2902322	4098204	1	9
+Kaset Kadıköy	Dr. Esat Işık Caddesi 5, Kadıköy	2902573	4098621		9
+Kadıköy Atölye	Kadife Sk. No:40, Kadıköy	2902620	4098591		9
+BBS Kadıköy	İleri Sk. No:1/D, Kadıköy	2902802	4098532	2	9
+Kadem Denizli	"Demokrasi Meydanı 2603 Sok, No:2 Kat:3 D:4", Pamukkale	2909041	3775465		9
+Kadir Usta	İbrahim Tahtakılıç Cd. Cad No:146, Uşak	2938711	3866932	1	9
+Kaditler Camii	Tahılpazarı Sk. No:13, Kütahya	2997485	3942053	8	9
+Kadesh Travel	Sıralı Mah. Elhacı Mahmut Cad. 17/D NİĞDE, HOTEL ŞAHİNER Altı	3467815	3797124		9
+Kadim Döner	Erol Kaya Cd No:183 D:B, Pendik	2923725	4087740	1	9
+Özgür Kadan	Çiftlikli Sokağı no:7A, Maltepe	2914071	4093849	33	9
+Kadim Sigorta Ltd. Şti.	Atatürk Mah. Karanfil Sokak Ümraniye İş Merkezi No:2 Kat:3 Daire 21	2909152	4102522		9
+Kader Ticaret	Atatürk Blv. özlem apartmanı NO:15/B, Çankırı	3362049	4059935	33	9
+Kadirli Stadyumu	Tevfik Pampal Cd. No:54, Kadirli	3607612	3736791		9
+Kadhirga Restaurant	Atatürk Bulvarı 39, Atakum	3617343	4141640	1	9
+Samsun Kadıköyspor	Aras Sokak 23, İlkadım	3632113	4128661	24	9
+Taskent Kadayiflari	Ordu Cd. No:10/A, Şahinbey	3736435	3706078	33	9
+Kadim OTEL	Şar Mahallesi 1.Cad, 239. Sk. No:18, Artuklu	4073724	3731364	4	9
+Urla Kadıköy Kahvaltı	622 Sokak No: 2, Urla	2673981	3832619	1	9
+Kadir Batu Shoes	Yeni Mahalle. Dr. Derviş Eroğlu Dörtyol Bulvarı. No: 52/A Batu Apt, Kemer	3055012	3660057	33	9
+Sedef Restaurant Kadriye	Dinler Bahçesi Karşısı Anadolu Hastanesi Yanı, Alan Cd, Serik	3101203	3686983	1	9
+Tapu Kadastro Aksu	Aksu Tapu Kadastro Müdürlüğü	3084715	3694733		9

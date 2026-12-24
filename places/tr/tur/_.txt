@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_61_73 3_64_73 3_54_76 3_55_75 3_61_75 3_59_78 3_65_79 3_69_79 3_86_76 3_56_73 3_63_73 3_69_73 3_54_75 3_55_76 3_55_78 4_114_164 4_115_164 4_114_165 3_55_82 3_56_82 3_58_82 3_63_75 3_60_79 3_61_79 3_65_76 3_70_73 3_63_81 3_59_81 3_60_81 3_65_82 3_73_80 3_74_74 3_64_83 3_77_74 3_81_74 3_82_75 3_84_74 3_53_83 3_59_72 3_58_73 3_67_72 3_64_72 3_53_79 3_54_80 3_55_81 3_58_75 3_64_75 3_68_75 3_69_75 3_70_77 3_58_80 3_58_81 3_72_73 3_80_75 3_78_80 3_86_79 3_88_79 3_86_81 3_60_72 3_54_74 3_57_80 3_69_77 3_70_74 3_72_74 3_64_82 3_76_81 3_54_81 3_55_80 3_62_77 3_72_82 3_82_74 3_53_77 3_53_78 3_54_77 3_56_75 3_57_81 3_55_83 3_65_75 3_58_79 3_61_77 3_66_74 3_71_74 3_59_80 3_65_80 3_69_81 3_73_75 3_74_76 3_79_78 3_79_82 3_74_82 3_80_80 3_81_82 3_82_79 3_82_82 3_57_73 3_59_73 3_65_73 3_71_77 3_62_81 3_63_82 3_71_83 3_73_81 3_78_82 3_84_76 3_66_73 3_56_79 3_54_82 3_54_83 3_75_74 3_56_76 3_78_77 3_62_73 3_57_76 3_74_79 3_56_80 3_56_74 3_76_76 3_83_82 3_88_75 3_68_78 3_67_82 3_75_82 3_58_78 3_53_76 3_62_76 3_61_74 3_77_75 3_52_79 3_54_78 3_55_74 3_55_77 3_63_74 3_58_77 3_59_76 3_63_76 3_64_79 3_60_76 3_66_78 3_59_82 3_61_81 3_60_82 3_62_82 3_70_82 3_72_72 3_74_73 3_72_80 3_73_82 3_70_81 3_76_75 3_78_75 3_81_75 3_79_76 3_69_82 3_80_77 3_75_81 3_82_77 3_83_75 3_84_75 3_86_78 3_87_75 3_85_82 3_67_81 3_55_79 3_68_73 3_70_78 3_65_72 3_58_74 3_86_80 3_53_82 3_71_81 3_68_80 3_52_80 3_54_79 3_66_80 3_71_80 3_80_73 3_76_80 3_86_77 3_80_81 3_52_77 3_68_76 3_60_78 3_51_80 3_73_73 3_59_77 3_83_80 3_52_78 3_52_81 3_52_83 3_60_75 3_79_81 3_55_73 3_73_72 3_61_82 3_58_72 3_67_75 3_79_79 3_57_75 3_60_74 3_70_83 3_64_74 3_61_72 3_78_79 3_66_79 3_66_72 3_63_80 3_67_73 3_68_83 3_68_72 3_84_78 3_64_76 3_72_75 3_71_73 3_54_73 3_71_78 3_79_74 3_67_79 3_57_77 3_56_78 3_57_78 3_58_76 3_57_79 3_57_74 3_60_80 3_87_78 3_78_74 3_72_77 3_62_78 3_67_77 3_74_80 3_76_78 3_79_80 3_67_76 3_69_83 3_77_81 3_84_77 3_65_83 3_59_74 3_59_75 3_62_74 3_65_74 3_68_77 3_59_79 3_61_78 3_66_82 3_62_79 3_63_78 3_63_77 3_64_78 3_60_77 3_61_76 3_66_75 3_67_74 3_69_74 3_68_74 3_65_77 3_66_76 3_84_80 3_69_76 3_70_76 3_67_78 3_65_78 3_68_79 3_70_79 3_69_78 3_71_79 3_61_80 3_62_80 3_64_81 3_64_80 3_67_80 3_66_81 3_68_81 3_69_80 3_81_79 3_81_77 3_65_81 3_68_82 3_71_82 3_71_72 3_72_71 3_72_81 3_73_76 3_72_76 3_73_74 3_87_79 3_73_79 3_74_81 3_74_75 3_74_77 3_63_83 3_75_73 3_76_74 3_76_73 3_75_75 3_75_77 3_74_78 3_75_79 3_76_77 3_77_76 3_75_76 3_77_78 3_77_79 3_78_76 3_77_73 3_80_74 3_78_73 3_79_75 3_77_77 3_78_78 3_79_77 3_80_76 3_75_80 3_67_83 3_66_83 3_66_84 3_70_84 3_81_78 3_77_80 3_78_81 3_77_82 3_80_79 3_80_82 3_81_81 3_82_81 3_76_79 3_83_74 3_83_77 3_83_76 3_83_79 3_84_79 3_85_80 3_85_78 3_87_77 3_85_79 3_87_80 3_88_80 3_85_74 3_86_74 3_85_76 3_84_81 3_83_81 3_85_81 3_83_83 3_84_82 3_85_83
+TürkRestaurant	Merkez, Erfelek girişi, Esat Türkmen Cd. 17/D	3490678	4188155	1	9
+Türk Telekom	Cumhuriyet Cd. No:14, Muratpaşa	3070620	3688713		9
+Türk Telekom	Şevket Tokuş Cd. No:10/C, Alanya	3200471	3654745		9
+Türk Telekom	Kazım Dirik Cd. No:44, Torbalı	2736162	3815275		9
+Türk Telekom	İnönü Cd. No:167/D, Karabağlar	2712033	3840526		9
+Türk Telekom	Adnan Menderes Blv. No:4/B, Efeler	2784355	3784722		9
+Türk Telekom	Iyaşpark Shopping Center, Ertokuş Cd. No:3, Isparta	3054422	3778131		9
+Türk Telekom	Cumhuriyet Cd. No:17/A, Kütahya	2998328	3941870		9
+Türk Telekom	Tunalı Hilmi Cd. No:111, Çankaya	3286050	3990441		9
+Türk Telekom	Medrese Mah. Meydanyeri Cad. No:23/A, Yozgat	3480762	3982177		9
+Türk Telekom	Giresun Cd. No:13, Keçiören	3284016	3997209		9
+Türk Telekom	Cumhuriyet Caddesi 108/B Bahçıvan Mahallesi, İpekyolu	4339377	3849907		9
+Wilusa Tur	Yalı Cd. 4/A, Çanakkale	2640154	4014965		9
+Kuveyt Turk	Meriç Sk No: 25, Bahçelievler	2884337	4099236	12	9
+Kuveyt Turk	44/ Mehmet Altınsoy Cd. No:25, Aksaray	3402788	3837217	12	9
+Kuveyt Turk	11 Nisan Bulv No: 4/1, Eyyübiye	3879092	3715607	12	9
+Turay hotel	Tufan Cd. No:61, Ortaca	2863756	3683897	4	9
+Türkeli Pansiyon	Hayıtbükü Sk No:46, Datça	2757157	3668370	4	9
+Türkay Otel	Atatürk Blv. No:154, Konyaaltı	3063367	3686533	4	9
+DAZE Türkbükü	Göltürkbükü mah. Keleşharım Cad. 104. Sok. No, D:6, Bodrum	2737861	3713529	1	9
+Ketchup Turkey	Setur Marina AVM, Kuşadası	2726326	3786790	1	9
+Bellima Tur	Girne Blv No:115/A, Karşıyaka	2710763	3846055		9
+İzmir Turbo	352. Sk. No:3/A, Bornova	2719394	3844474	27	4
+Turgutlu Belediyesi	Akçay Yolu Üzeri, 7. Eylül Yolu Sk. No:25, Turgutlu	2770602	3849799		9
+Türkün Yapı A.Ş.	Kükürtlü Mah. 4, 4. Keklis Sk. Tan İş Merkezi No:3 A Blok Daire 5, Osmangazi	2903327	4020283		9
+Turkuaz Plus	Sapanca Sk No:4/1, Nilüfer	2893975	4026599	32	9
+Op.Dr.İhsan Türkmen	Bağdat Cad. No:270/11, Kadıköy	2906331	4096946	6	9
+Türk Sofrası	Ertuğrul Gazi Cd. No :82, Söğüt	3018031	4002426	1	9
+Ebrar Turizm	Selmani Pak Cd. Alptekin İş Hanı No:21 D:21/2, Üsküdar	2901721	4102537		9
+Turgut Vidinli	Şht. Asım Cd. No:25, Beşiktaş	2900431	4104383	1	9
+KPMG in Turkey	İş Kuleleri, Kule 3, Kat:2-9, Beşiktaş	2901285	4108243		9
+Güvenç Turizm	Esarizade 2. Sk. No:15, Karatay	3250232	3787217		9
+Turan Kebap	Orhan Dengiz Blv. No:33, Uşak	2940636	3866356	1	9
+Mevsim Turizm	Cengiz Topel Cd. 13/B, Tepebaşı	3051707	3977817		9
+Stella Tur	Cengiz Topel Cd. 13/B, Tepebaşı	3051686	3977879		9
+Literatur Turizm	Konutkent Mahallesi 3035 cadde No:74/B Blok, D:61, Suittower, Çankaya	3264684	3987236		9
+Diva Türkmenbaşı	Huzurevleri Mahallesi Türkmenbaşı Bulvarı No :70/A, Türkmenbaşı Blv., Çukurova	3527240	3704525	33	9
+Türkerler Holding	Mustafa Kemal Mahallesi, Dumlupınar Bulvarı,274-7 B Blok, No:67 Mahall, Çankaya	3275319	3990829		9
+Gömü Tur	Necatibey Caddesi 21, Çankaya	3285146	3992455		9
+Turkuaz Seramik	Organize San. Bölgesi 6. Cad. No:15, Melikgazi	3537370	3873468		9
+Türkkonut Anaokulu	131. Sokak 10, Etimesgut	3263234	3999658	10	9
+Karacasu Turizm	Seyit Efendi Sk. No:17/4 Mücavir, Bolu	3160998	4073074		9
+Turan Otel	Camikebir Mahallesi 659. bulvarı, Düzce	3115411	4083949	4	9
+Titus Turizm	Dönmezoğlu Residencence, 47. Sk. 5/C, İskenderun	3617363	3658911		9
+Kesmen Turizm	Ferah Sk. No:10/1, İlkadım	3633286	4129338		9
+Buhara Turizm	Nail Bilen Caddesi 18, Şehitkamil	3737062	3707021		9
+Gundonumu Turizm	Güven Apartmanı, Ticaret Mektep Sk. No:7 Kat:1, Ortahisar	3972787	4100539		9
+Turabdin Hotel	Manastır Caddesi 6, Midyat	4138329	3741382	4	9
+Turkcell İletişim Merkezi	SEMT OTOGAR IS MERKEZI, NO:7, Fethiye	2913242	3662395		9
+Turkcell İletişim Merkezi	OZMENLER ISHANI, Menderes Sk ZEMIN KAT NO:1-2, Erdemli	3431008	3660629		9
+Turkcell İletişim Merkezi	SEMT, İnönü Cd. NO:213/B-C, Karabağlar	2710691	3840128	33	9
+Turkcell İletişim Merkezi	İnönü Cd. No:10, Büyükçekmece	2858074	4102148		9
+Turkcell İletişim Merkezi	35.Cad No:101, Ataşehir	2908073	4099560		9
+ÇOMÜ Turizm Fakültesi	Prof. Dr. Sevim Buluç Sk. Fen Bilimleri Enstitüsü, Sosyal Bilimler, Çanakkale	2641501	4011160	10	9
+Turkcell Ege IletiSiM	Demircioğlu Caddesi 28, Çanakkale	2640686	4014708	33	9
+Turunc Premium Hotel	Cumhuriyet Cd. No.1, Marmaris	2824746	3677594	4	9
+Turunç Dream Hotel	27. Sk. No:12, Marmaris	2824763	3677231	4	4
+Turkuaz Beach Bistro	Hotelgölmar Önü No:71, Marmaris	2823839	3679960	1	9
+Türk Telekom Müdürlüğü	715. Sk. No:4/A, Aksaray	3402874	3837239		4
+Türk Telekom Müdürlüğü	Mukaddime Sokağı No:4, Pendik	2922808	4088130		9
+Türk Telekom Müdürlüğü	Şht. Mesut Birinci Cd. No:109, Canik	3635234	4126460		9
+Turan Hill Lounge	Fethiye	2912750	3646303	4	4
+Hanuman Paragliding Turkey	Denizpark Cd. No: 11 B, Fethiye	2912519	3654480		9
+Turkmen Tree Houses	Yazır Mahallesi No:21 Olimpos, Kumluca	3046595	3638976	4	9
+Smile Centre Turkey	Mescit Sokak 19, Muratpaşa	3070662	3688544	5	9
+Türkler Cleopatra INK	Türkler Mah. Akdeniz Bulvarı No 61 C/E, Alanya	3178148	3660880		9
+Hotel Villa Turka	Kargı Sk No:7, Alanya	3199713	3653471	4	9
+Cigerci TURAN USTA	Güllerpınarı Mahallesi Emiroğlu Sokak Güven Apartmanı 16 / B, Alanya	3201735	3654545	1	9
+Kuveyt Türk ATM	Yeditepe Cd. No:115/C, Ataşehir	2916868	4098774	13	9
+MADO Bodrum Turgutreis	Atatürk meydani no:12, Bodrum	2725629	3700681	1	9
+Sunger Pizza Turgutreis	Gazi Mustafa Kemal Blv. 45/A, Bodrum	2725885	3700269	1	9
+Garanti Turgutreis Şubesi	Mehmet Hilmi Cd. No: 41, Bodrum	2726103	3700796	12	9
+Panorama Hotel Turkbuku	190. Sk, Bodrum	2737417	3712444	4	4
+Dr. Oetker Turkey	Bekir Saydam Cd. No:68, Torbalı	2724516	3820220		9
+Turkish-American Association	Cinnah Caddesi 20, Çankaya	3285832	3989849	10	9
+Yenisehir Turk Telekom	Bağlar Caddesi 212, Çankaya	3287331	3990114		9
+Oba Yörük Türkmen	İstanbul Otoyolu Cd. No:131, Bornova	2727527	3851408	2	9
+Turgutlu Devlet Hastanesi	Son Sokak 19, Turgutlu	2769039	3849141		9
+TEB Turgutlu Şubesi	Atatürk Blv. No:163, Turgutlu	2770757	3849877	12	9
+Kahve Deryası Turgutlu	Savaş Sk. No:10 D:1A, Turgutlu	2770332	3849428	2	9
+Turgutlu Hanedan Steakhouse	Şehit Tahsin Tireli sokak Ergenekon Mahallesi Turgutlu	2772591	3848837	1	9
+Turkcell Keskindağ Teknoloji	Saracoğlu Caddesi 44/1A, Ödemiş	2797585	3823098		9
+Turkuaz Dis Poliklinigi	Caddebostan Mahallesi Bağdat Caddesi Park Ap, D:242/A, Kadıköy	2905861	4097194	6	9
+Alparslan Türkeş Parkı	37. Sk. No:3 70100, Karaman	3321766	3718568	20	4
+Asya İletişim Turkcell	Bağlar Cd. No:42A, Küçükçekmece	2879300	4100092	33	9
+Kuveyt Türk Yenibosna	Yıldırım Beyazıt Cd. No: 106, Bahçelievler	2883390	4100315	12	9
+Les Arts Turcs	İncili Çavuş Sokak 19, Fatih	2897749	4100824	21	9
+FHS Turizm & Event	Koşuyolu Cd. No:142, Kadıköy	2903422	4100693		9
+Kuveyt Türk Eminönü	Ankara Cd. No: 51, Fatih	2897511	4101419	12	9
+The Must Turkish Restaurant	Alemdar Cd. No:9, Fatih	2897857	4100961	1	9
+Kuveyt Türk Osmanbey	Meşrutiyet Osmanbey, Halaskargazi Cd. No:100/B, Şişli	2898730	4105455	12	9
+Latife Turkish Coffee	Yeni Hamam Sk. No:11/A, Beşiktaş	2900355	4104343	2	9
+Turk Kalp Vakfı	19 Mayıs Caddesi 8, Şişli	2899244	4105893	5	9
+MacKenzie-Childs Turkey	Narmanlı Apartmanı, Harbiye mahallesi, Maçka Cd. No:26, Şişli	2899465	4104846	33	9
+Maruf Türbeönü Lokantası	Şht. Nazım Bey Cd. No:13, Karatay	3250462	3787172	1	9
+Ali Göde Turnip	Kurtuluş Cd. No:3, Seyhan	3532088	3698972	33	9
+Dr. Tural Fatullayev	Mustafa Kemal Mah. 2118. Cad. No: 4 Maidan İş Merkezi, C Blok Kat:7, Çankaya	3276519	3990962		9
+Kuveyt Türk Çukurambar	Muhsin Yazıcıoğlu Cd. No:17, Çankaya	3281019	3990282	12	9
+Turhan Feyzioğlu İlkokulu	761. Cd, Çankaya	3284028	3987555	10	4
+Pastannecim Turan Güneş	Turan Güneş Blv. No:36 D:19, Çankaya	3286205	3987358	33	9
+Türk Eğitim Derneği	Kocatepe Kadayıf, Kızılırmak Caddesi 39/C	3285807	3991418		9
+3 Gen Turizm	Cinnah Cd. 12/B, Çankaya	3285870	3989940		9
+Jale Turk Muftagi	Bülten Sk. No:1 D:C, Çankaya	3285926	3990718	1	9
+Yeşilçam Turquoise Garden	Sarıkadı Sk. 30 A, Altındağ	3286690	3993192	2	9
+Nevazen Türk Mutfağı	301. Sokak No:13, Ümraniye	2916399	4100134	1	9
+Karaoğlu Zikir Turizm	Doktor Mecit Barlas Cd. No:5, Şahinbey	3738043	3706308		9
+Hasan Gazi Türbesi	Yanık Tepe Sk, Malatya	3749746	3856652	9	9
+Renault Turgut Özkaya	Diyarbakır Bingöl yol ayrımı. Kekliktepe mevkii Renault & Dacia Bayii, Elazığ	3925724	3863620	27	9
+Türkeli Şen Mobilya Ltd. Şti.	Belediye Arkası No: 6, Türkeli	3433748	4194598	33	9
+Cosandere Turistik Tesisleri	Cosandere Koyu Kinali Kopru Dere Mevkii No:57, Sumela Yolu 5. Km, Trabzon	3960703	4076373	4	9
+Turizm Ve Otelcilik Ml	Bolaman Yolu, Perşembe	3777168	4107328	10	9
+Kuveyt Türk Katılım Bankası	Tavukçuyolu Cd No:252A, Ümraniye	2915346	4100291	12	9
+Kuveyt Türk Katılım Bankası	Cevdet Sunay Caddesi 35, Osmaniye	3624968	3707434	12	9
+Kuveyt Türk Katılım Bankası	Fevzi Paşa Caddesi 37/3, Erzincan	3949642	3974626	12	9
+Kuveyt Türk Antalya Şubesi	Tahılpazarı Mah. Adnan Menderes Bulv. No: 19/C-D, Muratpaşa	3070486	3689416	12	9
+Türkan Şoray Kültür Merkezi	1455. Sk. No:8, Muratpaşa	3072483	3686974		4
+Laura Dental Center Turkey	Çağlayangil Cad No:19B, Muratpaşa	3078444	3686164	6	9
+Kuveyt Türk - Serik Şubesi	Atatürk Cd. No:170A, Serik	3109807	3691570	12	9
+Ali Baba Turku Bar	İzzet Azakoğlu Cd, Alanya	3199830	3654075		9
+Kuveyt Türk - Mersin Şubesi	Kuvayi Milliye Cd. No:10B, Akdeniz	3462961	3679826	12	9
+Kuveyt Türk Gaziemir Şubesi	Akçay Cd. No: 167, Gaziemir	2713646	3832758	12	9
+Burger King - Turgut Reis	7006. Sk. No:3, Bodrum	2725666	3700672	3	4
+D-Marin Turgutreis Marina	Gazi Mustafa Kemal Blv. No:24, Bodrum	2725808	3700186		9
+Kuveyt Turk Pinarbasi Subesi	Kemalpaşa Cd. No: 353, Bornova	2725540	3843924	12	9
+Latife Türk Kahvesi Aydın	Gençlik Caddesi 4, Efeler	2784334	3784932	2	9
+Kuveyt Türk Manisa Şubesi	Mustafa Kemal Paşa Cd. No: 30/A, Şehzadeler	2743122	3861404	12	9
+Brew Mood Coffee Turgutlu	Cumhuriyet Mah. Akçakmak Yolu Cad, NO:82/A, Turgutlu	2770439	3849635	2	9
+Turgutlu Odak TIP Merkezi	Raşit Akan Sk No:26, Turgutlu	2770517	3849042	5	9
+Turgutlu Ticaret Ve Sanayi Odasi	Fatih Cd. No:2, Turgutlu	2772178	3849403		9
+Kuveyt Türk Özlüce Şubesi	Altınşehir Mah. Ahmet Taner Kışlalı Cad. No: 34/C-B, Nilüfer	2891510	4022199	12	9
+Turhan Tayan High School	Bademli mah : Mavi cad :, Mudanya	2892826	4029731	10	9
+Kuveyt Türk Nilüfer Şubesi	Karaman Mah. İzmiryolu Cad. Nilpark AVM & Ofis No: 90 Daire: 11, Nilüfer	2899364	4021252	12	9
+Op. Dr. Turgut Türkel	Operatör Sokak 6/2, Nilüfer	2899285	4020602	6	9
+Dede Türkü Evi sahne	Dede turku evi, Marmara Sahil Sokağı No:15/A, Avcılar	2871370	4097253		9
+Kuveyt Türk Florya Şubesi	Şenlikköy Mah. Florya Cad. A Blok No: 70 Daire: 1, Bakırköy	2879514	4098326	12	9
+Kuveyt Türk - Çorlu Şubesi	Ali Paşa Cd. No:2C, Çorlu	2780730	4115821	12	9
+Cerrah Mehmet Paşa Türbesi	Cerrahpaşa Camii Sk, Fatih	2894515	4100772	8	9
+Kuveyt Türk Fındıkzade Şubesi	Turgut Özal Millet Caddesi 86, Fatih	2893970	4101233	12	9
+Yavuz Sultan Selim Türbesi	Debbağ Yunus Sok, Fatih	2895167	4102627	32	9
+Kuveyt Türk Tahtakale Şubesi	Tahtakale Cd. Menekşe Han No:21 No: 21, Fatih	2896877	4101637	12	9
+Turkey İş Bank Museum	Bankacılar Sk. No:2, Fatih	2897258	4101612	21	9
+Sarnic Spa and Turkish Bath	Küçük Ayasofya Cd. No:26/A, Fatih	2897551	4100381	33	9
+Turk Art Terrace Restaurant	Tevkifhane Sk. no:12, Fatih	2897997	4100625	1	9
+Ziya sark turski restoran	Hocapaşa Camii Sok. 15/A, Fatih	2897577	4101386	1	9
+Kuveyt Turk Acibadem Subesi	Acıbadem Cd. No:160/B, Üsküdar	2905005	4100821	12	9
+Turkish-German Bookstore Cafe	İstiklal Cd. No:237, Beyoğlu	2897512	4102910	2	9
+Kuveyt Türk Topçular Şubesi	Topçular Mah. Rami Kışla Cad. Gündoğar 1 İş Merkezi, No: 84, Eyüpsultan	2891928	4104205	12	9
+Kuveyt Türk Merkez Şubesi	Büyükdere Cd, İstanbul	2900715	4106833	12	9
+Kuveyt Türk Alaaddin Şubesi	Mevlana Cd. No:3, Karatay	3249462	3787267	12	9
+Kuveyt Türk - Aziziye Şubesi	Mevlana Cd. No:38, Karatay	3250078	3787134	12	9
+Kuveyt Türk Gülkent Şubesi	Süleyman Demirel Cd. No:52, Isparta	3054997	3777401	12	9
+Kuveyt Türk Isparta Şubesi	Cumhuriyet Cd. No: 25-27/B, Isparta	3055142	3776451	12	9
+Kuveyt Türk Uşak Şubesi	Barbaros Cd. No: 9/A, Uşak	2940416	3867859	12	9
+Kuveyt Türk Kütahya Şubesi	Saat Kulesi Sk. No: 2, Kütahya	2997797	3941841	12	9
+Harmancık Eko Turizm Tesisleri	Akkus Dede Mevkii, Harmancık	2914935	3967906	4	9
+Şehit Mustafa Türker İlkokulu	Ünalmış Sk. No:62, Tepebaşı	3049574	3980081	10	9
+Trip Savvy Travel Turkey	Çavuşin Köyü Yolu evleri No: 21/1, Avanos	3483871	3867091		9
+Turkish Cave House Hotel	Mizanoğlu Ali Bey Sokak 9, Ürgüp	3486621	3862255	4	9
+Kuveyt Turk Cukurova Subesi	Toros Mah. Turgut Özal Bulv. İlsu, Civan Apt No:163/A, Çukurova	3529556	3704810	12	9
+Kuveyt Türk Kayseri Şubesi	Vatan Cd. No: 25, Melikgazi	3548822	3871821	12	9
+Paşam İşkembe ve Türk Mutfağı	Dikmen Cd No:259 D:f, Çankaya	3283895	3988016	1	9
+Kuveyt Türk Timko Şubesi	Macun Mah. 177. Cad. B8 Blok No:19, Yenimahalle	3276872	3995010	12	9
+Metropol Turkce Ogretim Merkezi	İller Caddesi 4, Çankaya	3283652	3993235	10	9
+Kuveyt Türk Gürsu Şubesi	Şht. Cüneyt Yıldız Cd. No: 26/A, Gürsu	2918779	4021725	12	9
+Kuveyt Türk - Kurtköy Şubesi	Ankara Cd, Pendik	2928441	4090576	12	9
+Esenyalı Turgut Reis İlkokulu	Esenyalı Mahallesi, Necmettin Erbakan Cad, Metehan Sk. No:3, Pendik	2929257	4085886	10	9
+Cemil Türker İlköğretim Kurumu	Süleymaniye Bulvarı 2, Tuzla	2939261	4090683		9
+Kuveyt Türk Kozyatağı Şube	Saniye Ermutlu Sk. No: 6/B, Kadıköy	2909796	4097509	12	9
+Turkan Saylan Tip Merkezi	Vedat Günyol Cd. No:4, Ataşehir	2910398	4098007		9
+Kuveyt Türk Çayırova Şubesi	Fatih Cd. No:57, Çayırova	2937116	4082050	12	9
+Turker Inanoglu Ilkogretim Okulu	Fatih Cd. No:123, Beykoz	2914588	4106522	10	9
+Kuveyt Türk Kavacık Şubesi	Özbek Sk. No: 16, Beykoz	2908894	4109322	12	9
+Hafele Turkey General Directorate	Dudullu OSB Mah. 1. Cad, OSB, Ümraniye	2916949	4099861	33	9
+Kuveyt Turk Sancaktepe Subesi	Hükümet Cd. No: 2 D:H, Sancaktepe	2921037	4100968	12	9
+Kuveyt Türk Ostim Şubesi	100. Yıl Blv No: 51, Yenimahalle	3274577	3996824	12	9
+Kuveyt Türk Adapazarı Şubesi	Atatürk Blv. No: 25, Adapazarı	3040211	4077604	12	9
+Kuveyt Türk - Karabük Şubesi	Kıbrıs Şehitleri Cd. No:7, Karabük	3261597	4119654	12	9
+Turgut Reis Konak Otel	Akpınar sok No: 27, Safranbolu	3269285	4124201	4	9
+Ergüllü Baba Türbesi, Safranbolu	Safranbolu	3270377	4126174	9	4
+Sirinyer Restaurant Otelcilik Turizm	Akdeniz Caddesi 17/a, Arsuz	3610781	3656523	1	9
+Turk Telekom Il Mudurlugu	Orhan Gazi Caddesi 136, Tokat	3654573	4033812		9
+Renault Giray Turizm Kahramanmaraş	Batı Çevre Yolu, Onikişubat	3691320	3756926	33	9
+Kuveyt Turk Kahramanmaras Subesi	Trabzon Blv. No: 33 D:1A, Dulkadiroğlu	3693073	3757813	12	9
+Kuveyt Türk Gaziantep Şubesi	Prof. Muammer Aksoy Blv. Safir İş Merkezi No: 28/C, Şehitkamil	3737062	3706900	12	9
+AK İletişim Turkcell Telekom	Ruspazarı Durak yanı, Atatürk Blv. 458 / 1, Altınordu	3791308	4097589	33	9
+Turkeli Orman Isletme Mudurlugu	Cumhuriyet Cad no:41, Türkeli	3433411	4194717		9
+Kuveyt Türk Yakutiye Şubesi	Saraybosna Cad No: 20/B, Yakutiye	4127044	3990229	12	9
+Erzurum Türk Telekom Binası	Cumhuriyet Cad, Yakutiye	4126754	3990536		9
+Kuveyt Türk Van Şubesi	Cumhuriyet Cd. No: 116/C, İpekyolu	4339380	3849840	12	9
+Türk Kızılayı Kan Bağışı Merkezi	Kemal Köker Cd, Şahinbey	3737120	3706379		9
+Sanctuary Day Spa and Turkish Bath	Downstairs of Tonoz Beach Hotel (Accessed via Escalator, Çarşı Street, Fethiye	2912378	3654673	33	9
+Skyline Travel Maviyesil Antalya Turizm	Fabrikalar Mah. Namık Kemal Bul.No:7 Kepez Otomotiv Sitesi Kat:2	3068105	3690749		9
+Kuveyt Türk Antalya Ticari Şubesi	Aspendos Blv. No: 69/E, Muratpaşa	3074135	3688931		9
+Kuveyt Türk Alanya Sanayi Şubesi	Keykubat Blv. No:222/B, Alanya	3202577	3654468	12	9
+LÖSEV Bodrum Turgutreis Tatil Köyü	Şevket Sabancı Cd. No:7, Bodrum	2725029	3702307	4	9
+İzmir İl Kültür ve Turizm Müdürlüğü	1334. Sk. No:2, Konak	2713164	3842419		4
+Akşam Güneşi Gıda Turizm Otelcilik	Yalı Cd. NO:136/B, Aliağa	2706117	3888777	1	9
+Kuveyt Türk - Bursa Osmangazi Şubesi	Fevzi Çakmak Cd. No:67, Osmangazi	2905972	4019330	12	9
+Türk Telekom Bursa Bölge Müdürlüğü	İstanbul Caddesi 6, Osmangazi	2906172	4019851		9
+Kuveyt Turk Demirtas Bursa Subesi	İstanbul Cd No:455 D:g, Osmangazi	2906343	4024851	12	9
+Turquoise Oral and Dental Health Clinic	Beşevler Cd. No:76, Nilüfer	2897672	4020633	6	9
+TUV TURK Arac Muayene Istasyonu	Adile Naşit Blv. No:35, Esenyurt	2868339	4101862	27	9
+Doyuran Köftecisi Turgutbey Koyu / Lüleburgaz	Turgutbey Cami, D-565 163, Lüleburgaz	2738947	4146096	1	9
+Kuveyt Turk Fatih Akdeniz Subesi	Akdeniz Cd. No: 5, Fatih	2894719	4101947	12	9
+Kuveyt Türk Merter Çarşı Şubesi	Nar Sk. No: 14/A, Güngören	2889030	4101093	12	9
+Türk Telekom Prime Espressolab Roastery	General Ali Rıza Gürcan Cd. No: 2, Güngören	2889873	4101063	2	9
+Türkan Sabancı Görme Engelliler Ortaokulu	Denizmen Sk. No:25 No:25, Üsküdar	2903127	4101242	10	9
+Esnan Dental Clinics in Turkey - Skyland	Azerbaycan Caddesi, Sariyer	2898598	4110265	6	9
+Magic Talk Turkish Education Center	Büyükdere Caddesi No: 77 Çınarlı Apartmanı Kat: 2 Daire: 5, Şişli	2899904	4106677	10	9
+Turk Egitim Vakfi Anadolu Lisesi	Mimar Sinan Cd, Pamukkale	2912451	3772987	10	9
+Dort Mevsim Hotel Pamukkale Turkey	Hasan Tahsin Cd. No:19, Pamukkale	2911927	3791121	4	9
+Turkmenoglu Plaza Dugun Ve Kongre Merkezi	Ortaköy Sk. No:6, Selçuklu	3252608	3799006		9
+Michelin - Türktaş Otomotiv - Ereğli Euromaster	Talatpaşa Mahallesi Şehit Ömer Halisdemir Caddesi, Konya	3407538	3752597	28	9
+Turk Telekom Adana Bolge Mudurlugu	64019. Sokak, Seyhan	3532014	3700248		9
+Kahve Dünyası Turgut Özal Restoran	Turgut Özal Blv. No: 102, Çukurova	3529818	3704842	2	9
+Caribou Coffee Turgut Özal Blv.	81047. Sk, Çukurova	3531546	3703861	2	4
+Türk Japon Vakfı Kültür Merkezi	Ferit Recai Ertuğrul Caddesi 2, Çankaya	3282769	3984798		9
+Kıyam Turizm Hac ve Umre Organizasyonu	Hunat Mahallesi Yenisu Sokak Dünya İş Merkezi, Kocasinan	3549482	3872244		9
+Turgut Alp Anatolian High School	Okullar Bölgesi No18, İnegöl	2950609	4007021	10	9
+Albaraka Türk İnegöl Bursa Şubesi	No:, Atatürk Blv. No:12, İnegöl	2950946	4007893	12	9
+TEV İnanç Türkeş Özel Lisesi	4126. Sokak 25, Gebze	2948304	4078078	10	9
+Kuveyt Türk Ümraniye Santral Şubesi	Sütçü İmam Cd. No:35/A, Ümraniye	2908746	4102404	12	9
+Gaziantep Üniversitesi Turizm Uygulama Oteli	Mahmut Tevfik Atay Bulvarı No 8, Şahinbey	3729276	3702542	4	9
+Kuveyt Türk Gaziantep-Karagöz Şubesi	Karagöz Cd. No: 4/A, Şahinbey	3738283	3706335	12	9
+Turkmen Konak Boutique Hotel Restaurant	1272. Sk. No:26, Eyyübiye	3878595	3714852	4	4
+Ziraat Bankası Turgutreis-Bodrum/Muğla Şubesi	Bahçelievler Mahallesi Mehmet Hilmi Caddesi No: 65 A / 48960 Bodrum, Muğla	2726322	3700869	12	9
+Türk Balıkadamlar Spor Kulübü Sahil Tesisleri	Caddebostan Mah. Çetin Emeç Bulvarı, Mendirek İçi, Kadıköy	2906733	4096284		9
+Kuveyt Turk Zafer Sanayi Konya Subesi	Selçuklu Cd. No: 35 D:37	3251478	3794157	12	9
+Kayseri ve Civarı Elektrik Türk Anonim Şirketi	Nuh Naci Yazgan Caddesi 33, Melikgazi	3549833	3872050		9
+Sakarya Uygulamalı Bilimler Üniversitesi Turizm Fakültesi	Kemer Cd. No:15, Sapanca	3026783	4069085		9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+OD Clinic Turkey / Orthodontics and Dental Clinic Alanya	ALKÜ Hastane cad NO 8/5, Alanya	3204111	3654036	6	9
+Ziraat Bankası 7 Eylül-Turgutlu/Manisa Şubesi	Subaşı Mahallesi Bahçeciler Sokak No: 13 45400 Turgutlu Manisa	2770082	3849028	12	9
+Prof. Dr. Mumtaz Turhan Sosyal Bilimler Lisesi	Fatih Cd. No:2, Bahçelievler	2883204	4099528	10	9
+ISMEK Bağlarbaşı Türk İslam Sanatları Ihtisas Okulu	Gazi Cd. No:12, Üsküdar	2903318	4102391	10	9
+Yağmur Tur Kurumsal Organizasyonlar Benderli Seyahat Acentası	Arcan Ap, Ayhan Işık Sk. No:16 K:5 D:5, Beyoğlu	2898019	4103409		9
+Rhinoplasty Turkey I Assoc. Prof. Dr. Güncel Öztürk	Nişantaşı, Abdi İpekçi Cd. No: 45 Kat:1 Daire:1, Şişli	2899285	4104872		9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Türkev - Dede Efendi Evi - Türkiye Tarihi Evleri Koruma Derneği	Ahırkapı Caddesi 17, Fatih	2897972	4100319	21	9
+Turkcell	Ragıp Tüzün Caddesi 139B, Yenimahalle	3280958	3996620	33	9
+Türkkızılayı	Ergene Mahallesi, 8 Sokak, Taşdemirler Işhanı, No: 1, Bornova	2722070	3846596		9
+TurkKizilayi	Eski Hükümet Cad./kızılay Sok. 10 No:2, Kütahya	2998301	3941702		9
+Turas	5003. Sk. No: 8, Silivri	2832644	4106689		4
+Turob	Cumhuriyet Caddesi 34, Şişli	2898688	4104131		9
+TurkNet	2 Esentepe Mahallesi Büyükdere Caddesi Ercan Plaza No:121, İstanbul	2900521	4106796		9
+Turasan	Tevfik Fikret Cd. No:44, Ürgüp	3490428	3863310	33	9
+Türksat	40. KM, Ankara-Konya Yolu Yanyolu	3280848	3963995		9
+Turkmenoglu	Cumhuriyet Caddesi 76A, İpekyolu	4339415	3849791	33	9
+Türk Telekom	Z02 TEPE MAH. ULUSAL EGEMENLİK CAD. RODOSLU KEMAL İŞ MERKEZİ, MUĞLA	2827095	3685603	33	9
+Türk Telekom	Alaaddin Keykubat Blv No:6, Alanya	3186430	3659105		9
+Türk Telekom	Şevket Tokuş Cd. No:61/C, Alanya	3199548	3654719		9
+Türk Telekom	1. Cd. No:120, Yenişehir	3458799	3678568		4
+Türk Telekom	Cengiz Topel Cd. No:4 D:C, Tarsus	3489225	3691651		9
+Türk Telekom	Menderes Cd. No:4, Buca	2717338	3838816		9
+Türk Telekom	Eski İzmir Cd. No:190, Karabağlar	2712555	3839201		9
+Türk Telekom	B ESENLİK MAH. ORDU CAD. YEŞİLYURT, İZMİR	2711353	3839704	33	9
+Türk Telekom	ALTINDAĞ, Kemalpaşa Cd. No: 74 No: A, Bornova	2719750	3842577	33	9
+Türk Telekom	A RAFETPAŞA MAH. ABDİ İPEKÇİ CAD, İZMİR	2720212	3843753	33	9
+Türk Telekom	Eşrefpaşa Cd. No: 341 D:A, Konak	2712843	3840729	33	9
+Türk Telekom	İstasyon Cd. No:70, Söke	2740687	3775292	33	9
+Türk Telekom	Atatürk Blv. No:137/A, Turgutlu	2770821	3849968		9
+Türk Telekom	A NİHAT DANIŞMAN MAH. ATATÜRK CAD, MANİSA	2760612	3918294	33	9
+Türk Telekom	UNKNOWN BARIŞ MAH. SAKARYA CAD. MİGROS AVM, İSTANBUL	2865702	4100669	33	9
+Turk Telekom	Salih Omurtak Caddesi 11, Çorlu	2783426	4115030		9
+Türk Telekom	Fevzi Çakmak Cd. No:22, Silivri	2824996	4107521		9
+Türk Telekom	X AKŞEMSETTİN MAH. AKDENİZ CADDESİ, İSTANBUL	2894568	4101871	33	9
+Türk Telekom	1 MİMAR SİNAN MAH. TAVUKÇUBAKKAL SOKAK TÜRK TELEKOM, İSTANBUL	2901751	4102195	33	9
+Türk Telekom	Antalya Cd No:21/A, Beyşehir	3172633	3767880		9
+Türk Telekom	A YENİ MAH. İSMET İNÖNÜ CADDESİ, BİLECİK	3004139	3990577	33	9
+Türk Telekom	14 ESKİ BAĞLAR MAH. ÜNİVERSİTE CAD, ESKİŞEHİR	3051112	3978379	33	9
+Türk Telekom	Osmanlı Cd. No:3, Selçuklu	3252320	3801041		9
+Türk Telekom	1 SAKARYA MAH. TURHAN CEMAL BERİKER BULVARI, ADANA	3530436	3699333	33	9
+Türk Telekom	X SARIÇAM MAH. GİRNE BULVARSİ, ADANA	3534504	3698897	33	9
+Türk Telekom	C ATAKENT MAH. ŞEHİT MURAT ÜÇÖZ CAD, ANKARA	3261218	3995175	33	9
+Türk Telekom	Ceyhun Atuf Kansu Cd. No:25/B, Çankaya	3281644	3990386		9
+Türk Telekom	111 GAZİ MAH.MEVLANA BLV. KONYA DEVLET YOLU ANKAMALL AVM, ANKARA	3283138	3995234	33	9
+Türk Telekom	Kızılay Mah. Atatürk Blv, AVM No:96, Çankaya	3285371	3992147		9
+Türk Telekom	X KARAÇAYIR MAH. AYDIN SOKAK, BOLU	3160685	4073072	33	9
+Türk Telekom	UNKNOWN ÖMERAĞA MAH. CUMHURİYET CAD, KOCAELİ	2992910	4076343	33	9
+Türk Telekom	C TIĞCILAR MAH. ATATÜRK BLV, SAKARYA	3040224	4077598	33	9
+Türk Telekom	A BAYIR MAH. KEMAL GÜNEŞ CAD, KARABÜK	3261621	4119608	33	9
+Türk Telekom	TOKAT	3655188	4031926	33	4
+Türk Telekom	76 YAPRAK MAH. İSTASYON CAD. FORUM AVM, GAZİANTEP	3738054	3706928	33	9
+Türk Telekom	155. Cd. No:4/B, Bartın	3233746	4163057		4
+Türk Telekom	X SELHATTİN EYYUBİ MAH. RECEP TAYİP ERDOĞAN BUL, ŞANLIURFA	3880046	3716695	33	9
+Türk Telekom	A YENİ MAH. ATATÜRK BLV. DÜNDARLAR SİT, MARDİN	4058478	3719180	33	9
+Türk Telekom	A KÜLTÜR MAH. TURGUT ÖZAL BLV. KALKAN APT. A BLOK, BATMAN	4113012	3789706	33	9
+Türk Telekom	UNKNOWN ŞAH MAH. ORHAN DOĞAN CAD, ŞIRNAK	4218877	3732799	33	9
+Turkuaz Group	Nalbantlar Sokak 8, Çanakkale	2640372	4014411		9
+Turkuaz Optik	Hacımimi Mah Kemeraltı Cad, Kanaryalı Sok. 3/A, Beyoğlu	2897879	4102581		9
+TURAN Market	Kervansaray Sokak 17A, Çekmeköy	2918467	4102696	17	9
+Bora Turizm	İnönü Caddesi Çirozlar Apartmanı. No 96 Kat, 1, Keşan	2663201	4085169		9
+Salda TurİZm	Muhittin Günel İş Merkezi Dış Dükkanla, Edirne	2655623	4167592		9
+Sedan Turizm	Atatürk Blv No:122 D:17, Edirne	2656330	4167201		9
+Turkuaz Mobilya	Yıldız Mah. Batı Sok. No: 2 Emniyet Müdürlüğü Karşısı, Boyabat	3477811	4146301	33	9
+Kuveyt Türk	Teomanpaşa Mahallesi, Yeşilırmak Caddesi, No:34/B KEPEZ / Antalya	3071508	3692027	12	9
+Kuveyt Türk	Merkez Mahallesi Alparslan Türkeş Bulvarı No:262A ERDEMLİ / Mersin	3431213	3660674	12	9
+Kuveyt Türk	Eski Hisar Mah. Demokrasi Bulvarı No:73/1 MANAVGAT / Antalya	3143777	3677993	12	9
+Kuveyt Türk	Cumhuriyet Mah. Atatürk Bulvarı No:234/A TURGUTLU / Manisa	2770427	3849418	12	9
+Kuveyt Türk	Üçevler Mahallesi 2.Dilan Sokak No:6A NİLÜFER / Bursa	2894879	4020148	12	9
+Kuveyt Türk	Atatürk Cd. No: 94/A, Osmangazi	2906078	4018371	12	9
+Kuveyt Türk	Menderes Blv. No: 89, Merkezefendi	2906891	3780810	12	9
+Kuveyt Türk	Yakuplu Mah. Hürriyet Bulvarı No:1/Z BEYLİKDÜZÜ / İstanbul	2866105	4100708	12	9
+Kuveyt Türk	Gazi Mustafa Kemal Paşa Mah. Nar Sokak No:6/A ÇERKEZKÖY / Tekirdağ	2799984	4128570	12	9
+Kuveyt Türk	İkitelli OSB Mah. Tümsan 2.Kısım B Blok No:12 BAŞAKŞEHİR / İstanbul	2879243	4109600	12	9
+Kuveyt Türk	Adnan Kahveci Mah. Erenler Caddesi Cad. No : E Blok Dış Kapı No:11/E, BEYLİKDÜZÜ	2863218	4100331	12	9
+Kuveyt Türk	Fatih Cad. No:22 GÜNGÖREN / İstanbul	2888352	4101336	12	9
+Kuveyt Türk	İskenderpaşa Mah. Sofular Cad. No : 4 FATİH / İstanbul	2894824	4101248	12	9
+Kuveyt Türk	Balat Mah. Sultan Selim Cad. Bina No: 31/33, D: 1 Fatih/İstanbul	2894949	4102668	12	9
+Kuveyt Türk	Camiikebir Mah. Bahriye Cad. No:37 BEYOĞLU / İstanbul	2896851	4103264	12	9
+Kuveyt Türk	Osmanağa Mah. Vahapbey SK No:14A Kadıköy/İstanbul KADIKÖY / İstanbul	2902625	4099120	12	9
+Kuveyt Türk	Mahir İz Cad. No:8/A ÜSKÜDAR / İstanbul	2904191	4102173	12	9
+Kuveyt Türk	Atışalanı Cad. No:52/A ESENLER / İstanbul	2888151	4104066	12	9
+Kuveyt Türk	Mecidiyeköy Mah. Büyükdere Cad. Nadide Apt. No:73/B ŞİŞLİ / İstanbul	2899889	4106672	12	9
+Kuveyt Türk	Cumhuriye Mah. Sakarya-1 Cad. Kapı No:1/A TEPEBAŞI / Eskişehir	3051961	3977620	12	9
+Kuveyt Türk	Konya Organize Sanayi Bölgesi Büyük Kayacık Mah. Kırım Cad. No:22, SELÇUKLU	3260241	3798551	12	9
+Kuveyt Türk	Bahçekapı Mah. 2488. Cad. No:16/A ETİMESGUT / Ankara	3271262	3994016	12	9
+Kuveyt Türk	Cumhuriyet Meydanı Ahipaşa Mah. Murat Zeren Cad. Grant Niğde Hotel, MERKEZ	3467733	3796946	12	9
+Kuveyt Türk	Cemalpaşa Mah. Atatürk Cad. No:44/A SEYHAN / Adana	3532439	3699918	12	9
+Kuveyt Türk	Ankara Cd. No:67A, Gölbaşı	3280711	3979449	12	9
+Kuveyt Türk	Kayseri O.S.B. 11. Cad. No:9/L MELİKGAZİ / Kayseri	3536653	3873555	12	9
+Kuveyt Türk	Duaçınarı Mah. Kırkpınar Cad. No:23 YILDIRIM / Bursa	2910377	4019557	12	9
+Kuveyt Türk	Orhan Tepe Mahallesi Üsküdar Caddesi No:204/B KARTAL / İstanbul	2916154	4090610	12	9
+Kuveyt Türk	Şemsettin Günaltay Cad. No:244/A KADIKÖY / İstanbul	2907863	4097792	12	9
+Kuveyt Türk	Kozyatağı Mah. Şemsettin Günaltay Cad. No:112/A KADIKÖY / İstanbul	2908727	4096633	12	9
+Kuveyt Türk	Güzeltepe Mah. Bosna Bulvarı (Natoyolu) No:145/C ÜSKÜDAR / İstanbul	2907614	4104921	12	9
+Kuveyt Türk	Altay Çeşme Mah. Atatürk Cad. No:41/D MALTEPE / İstanbul	2913159	4092551	12	9
+Kuveyt Türk	Yamanevler Mah. Alemdağ Cad. No: 171AD, Ümraniye / İSTANBUL, ÜMRANİYE	2910822	4102427	12	9
+Kuveyt Türk	Atatürk Mah. Sütçü İmam Cad. No : 127/A ÜMRANİYE / İstanbul	2909454	4102361	12	9
+Kuveyt Türk	Erenler Mah. Sakarya Cad. No:316/2 ERENLER / Sakarya	3041478	4074876	12	9
+Kuveyt Turk	Şahinbey Cd. No: 65-67 D:C, Çekmeköy	2919251	4102035	12	9
+Kuveyt Türk	Yavuz Selim Mah. Atatürk Cad. No : 31/A ÇUBUK / Ankara	3303101	4023895	12	9
+Kuveyt Türk	Gazi Paşa Cd. No: 42/A, Zonguldak	3178896	4145427	12	9
+Kuveyt Türk	Bağcılar Mahallesi Urfa Bulvarı Özkılıç Plaza No:190A İç Kapı No:1, BAĞLAR	4019358	3793327	12	9
+Kuveyt Türk	Sanayi Mahallesi, Devlet Karayolu Caddesi, No:95/C ORTAHİSAR / Trabzon	3975273	4099797	12	9
+Kuveyt Türk	Kültür Mah. Atatürk Bulvarı No:16/2 MERKEZ / Muş	4149099	3873436	12	9
+Dragoman Turizm	Uzun Çarşı Sokak 15, Muratpaşa	2964113	3619902		9
+Turkis Eczanesi	Yeni Mah, Elmalı	2993799	3673170		9
+Albaraka Turk	No:, Namık Kemal Bl. No:7, Kepez	3068100	3690749	12	9
+Albaraka Türk	Milli Egemenlik Cd. No: 36, Muratpaşa	3070229	3689028	12	9
+Turdomes Kamping	Alınca (KRA) sok no :55, Fethiye	2914252	3643699	4	9
+Acardent Turkey	Barış Manço Cd. No:164 D:B, Kepez	3068145	3693461	6	9
+Pamukkale Turizm	İnönü Cd. 103/B, Konak	2712156	3840572		9
+Pamukkale Turizm	Denizli Otogar Sigorta, 630. Sokak 19E, Pamukkale	2909109	3778532		9
+Turkuaz Köy	Tekzeytinli Sok., Orta Mahalle, Finike	3017109	3633086		9
+Turquoise Restaurant	Mevkii Rixos Premium Belek, Serik	3109716	3684250	1	9
+Turkcell Superonline	Mustafa Kemal Atatürk Caddesi 1, Maltepe	2911053	4094612	33	9
+Aquasun Turizm	1385. Sk. Metin Kasapoğlu Apt. No:20 D:4, Muratpaşa	3071661	3688062		9
+Turyap Antalya	Kırcami Mah. Perge Bulvarı Emine Melli İş Merk. C Blok No:71/201, Muratpaşa	3073574	3687736		9
+Turkuaz Cafe	İnönü Cd, Yeşilyurt	3829094	3834711	2	9
+Turkuaz Cafe	Gazi Caddesi 2, Giresun	3838937	4091639	2	9
+GGG Turizm	İsmet Paşa Caddesi 6, Muratpaşa	3070747	3688759		9
+TurkDent Clinic	Adnan Menderes Blv. No:61/A, Muratpaşa	3071041	3689633	6	9
+Turtle's Pizza	Bardacık Sk. No:68 D:C, Çankaya	3286375	3991038	1	9
+Hocaoğlu Turizm	Merkez Mahallesi Celil Kiya Sokak Şenler 4 Apt. Altı Sultan Akın, Erdemli	3430960	3660412		9
+Apart Turgutreis	4043. Sk. No:3, Bodrum	2726385	3700638	4	4
+Türkoğlu Restaurant	Yalıkavak Mh Gür Sokak Yalıkavak İş Merkezi No:1, Bodrum	2729204	3710521	1	9
+Has Turizm	Hermias Cd. No:11, Milas	2759759	3723764		9
+Club Türkbükü	Çamtepe Cd. No:83, Bodrum	2736707	3712715	4	9
+Matiz Türkbükü	Çamtepe No.33 Menemene Mevkii, Bodrum	2737869	3712577	4	9
+Atilay Türkbükü	Liman Cd. 81B, Bodrum	2737618	3712985	1	9
+Turuncu Anaokulu	Yeni Mahalle Sokak 11, Altınordu	3585938	3936828	10	9
+Turuncu Koleji	İzmir Aydın Cd. No:171, Torbalı	2736488	3815760	10	9
+Cafe Turco	Atatürk Mahallesi Meryem Ana mevkii Küme Evler No:20, Selçuk	2733282	3791221	1	9
+Turşu Durağı	6418. Sk. 92/A, Karşıyaka	2709163	3846806	2	4
+Alsancak Turizm	İzmir Cumhuriyet Meydanı 6, Konak	2713478	3842793		9
+Kuafor Turan	Atılgan Apt, 1746. Sk. No:8, Karşıyaka	2710894	3845106	33	9
+Tatillendin Turizm	Dede İş Hanı, Akdeniz Cd. No:10 D:303, Konak	2713402	3842713		9
+Vertigo Tur	Şht. Nevres Blv. No:1 / 1 - B, Konak	2713545	3842889		9
+Köfteci Turgay	1456. Sokak 92B, Konak	2714464	3843649	1	9
+Nilufer Turizm	Ümraniye	2914643	4099716		4
+Ege Turbo	2823. Sk. 1.sanayi Sitesi No:1, Konak	2718049	3843264	33	9
+CESA Turizm	1376. Sk. NO: 2 A, Konak	2716935	3843057		4
+Turta Pastanesi	İstasyon Cd. 57/a, Söke	2740637	3775268	33	9
+Türkay Yeniyaka	301. Sk. No:2, Biga	2724828	4022306	2	4
+Turkkuyusu Mosque	Külcü Sk. No:5, Bodrum	2743064	3703864	8	9
+Turunc Pansiyon	Atatürk Cd. No:3, Bodrum	2743245	3703530	4	9
+Turistik Park	1953. Sk. No:6, Efeler	2784335	3784649	2	4
+Turunç Sofrası	312. Sokak 10/b, Nazilli	2832553	3791599	1	9
+Türkcan Mobilya	Yeşillik Cd. No:294/A, Karabağlar	2713457	3838253	33	9
+Turgutalp İlkokulu	Atatürk Cd. Pk:45500, Soma	2758497	3918718	10	9
+Altıeylül Turizm	Sandıkçıoğlu İşhanı, Tevfik Sağlam Paşa Sk, Karesi	2788113	3964700		9
+JOLLY TUR	Fevzi Çakmak Caddesi 118, Tuzla	2931031	4082520		9
+Miratus Tur	Abdi İpekçi Caddesi No:44/A, Nilüfer	2891793	4022896		9
+Turkish-i Sushi	Kükürtlü, Zübeyde Hanım Cd. No:32, Osmangazi	2901881	4020760	1	9
+Gonca Turizm	Kükürtlü Cd. No 39/A, Osmangazi	2902690	4020513		9
+Nilsin Turizm	Kükürtlü Cd. No: 64/A, Osmangazi	2903292	4020197		9
+Beyce Turizm	Dr. Sadık Ahmet Cd. No: 390, Osmangazi	2904606	4020283		9
+İkra Tur	Reşadiye Esnafı Sk. No:1 D:E, Odunpazarı	3051651	3977176		9
+Tursa Zuccaciye	Yeni Yiğit Cad, Gökçen İşhanı No:5, Osmangazi	2906419	4018609	33	9
+Tezdoğan Turizm	Hükümet Cd. No: 22/30, Süleymanpaşa	2751349	4097842		9
+Hayal Turizm	İhsaniye Sk. Yüksel Apt No:1 D:2, Süleymanpaşa	2751294	4097763		9
+Turkuaz Plaza	Turkuaz, Menderes Blv. No:290, Merkezefendi	2905191	3783035	33	9
+Türkmen Sofrası	Fatih Cd. No:78, Esenyurt	2866404	4100862	1	9
+ARAS Turizm	Hürriyet Bulvarı 129A, Beylikdüzü	2866893	4099556		9
+Flyzone Turkey	Torium Avm Kat 3, Esenyurt	2868824	4100322	24	9
+Flyzone Turkey	İstiklal Cd. İstiklal AVM No:50-54 Kat: -2, Beyoğlu	2898036	4103500	24	9
+Migros Turkey	1597. Cadde 3, Çankaya	3275898	3988375	17	9
+Zanir Türkmutfaği	Fatih Cd. No:53, Bahçelievler	2883065	4100340	1	9
+Gürsel Turizm	Gülbahar Cd. No:32, Bağcılar	2881474	4103267	4	9

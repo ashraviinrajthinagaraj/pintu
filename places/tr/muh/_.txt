@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_55_79 3_58_75 3_64_75 3_58_81 3_59_81 3_62_81 3_77_74 3_54_75 3_57_81 3_58_80 3_57_82 3_74_74 3_57_80 3_71_77 3_76_76 3_55_82 3_60_75 3_68_75 3_65_79 3_60_81 3_86_76 3_65_76 3_64_73 3_58_82 3_83_75 3_72_82 3_61_73 3_69_73 3_54_76 3_55_75 3_61_75 3_61_79 3_70_74 3_69_77 3_54_80 3_53_77 3_53_76 3_78_77 3_52_79 3_52_80 3_56_74 3_79_81 3_61_77 3_86_77 3_78_74 3_80_82 3_54_77 3_59_78 3_69_75 3_70_77 3_66_79 3_78_79 3_76_81 3_63_73 3_53_81 3_54_74 3_57_76 3_57_75 3_80_77 3_60_73 3_56_75 3_64_82 3_51_80 3_59_74 3_62_73 3_73_75 3_68_73 3_60_79 3_69_78 3_75_77 3_75_82 3_53_79 3_56_82 3_72_73 3_53_78 3_56_80 3_52_81 3_53_83 3_53_82 3_79_78 3_52_82 3_52_83 3_56_73 3_55_73 3_54_82 3_57_73 3_59_72 3_59_73 3_58_72 3_67_81 3_72_78 3_69_81 3_76_80 3_58_73 3_65_75 3_71_74 3_63_80 3_82_79 3_80_80 3_70_73 3_80_75 3_63_82 3_55_77 3_78_82 3_60_72 3_64_72 3_65_82 3_65_72 3_65_73 3_66_72 3_67_72 3_62_76 3_64_79 3_68_72 3_66_73 3_61_82 3_75_81 3_70_78 3_79_82 3_55_76 3_71_73 3_60_76 3_55_78 3_65_80 3_75_74 3_55_81 3_66_80 3_69_74 3_68_78 3_67_82 3_70_81 3_54_79 3_54_81 3_54_78 3_55_80 3_81_82 3_82_75 3_55_74 3_71_81 3_73_80 3_58_74 3_56_76 3_57_77 3_56_77 3_57_78 3_56_78 3_56_79 3_57_79 3_57_74 3_58_78 3_64_74 3_58_79 3_55_83 3_54_83 3_73_79 3_79_80 3_70_76 3_59_75 3_69_79 3_72_72 3_68_76 3_61_74 3_77_82 3_60_74 3_62_74 3_63_75 3_63_74 3_62_75 3_61_81 3_58_77 3_59_77 3_59_76 3_59_79 3_61_76 3_62_77 3_62_78 3_63_78 3_63_77 3_63_76 3_64_76 3_66_78 3_64_78 3_60_77 3_66_74 3_68_74 3_67_74 3_67_75 3_65_77 3_67_76 3_69_76 3_72_74 3_63_81 3_68_77 3_67_77 3_67_78 3_68_79 3_70_79 3_71_78 3_67_79 3_75_75 3_59_80 3_74_79 3_60_80 3_61_80 3_59_82 3_85_78 3_64_80 3_68_80 3_70_80 3_68_81 3_71_80 3_69_80 3_60_82 3_62_82 3_65_81 3_64_81 3_66_82 3_68_82 3_69_82 3_70_82 3_64_83 3_71_72 3_73_72 3_73_73 3_74_73 3_71_79 3_72_80 3_72_75 3_72_77 3_72_76 3_73_81 3_73_76 3_71_83 3_73_74 3_74_76 3_73_82 3_74_82 3_74_81 3_74_80 3_74_77 3_63_83 3_65_83 3_75_73 3_76_73 3_76_78 3_76_74 3_76_75 3_77_78 3_77_77 3_77_75 3_77_73 3_78_76 3_79_74 3_80_73 3_78_73 3_78_75 3_80_74 3_81_74 3_79_79 3_79_76 3_68_83 3_67_83 3_66_83 3_66_84 3_69_83 3_70_84 3_70_83 3_81_78 3_77_79 3_78_80 3_77_81 3_78_81 3_80_81 3_81_80 3_81_81 3_82_81 3_76_79 3_82_82 3_82_74 3_82_77 3_82_76 3_83_77 3_83_78 3_83_79 3_84_76 3_84_75 3_84_74 3_86_78 3_86_79 3_87_80 3_88_79 3_88_78 3_87_78 3_85_76 3_86_81 3_83_82 3_88_75 3_85_82 3_86_82
+Muhtesem Ajans	Aspendos Blv. No:139D, Muratpaşa	3075865	3689587		9
+Muhtelif Meyhane	Suat Gürbüzer Sk. No:9/a, Karşıyaka	2709487	3845603	1	9
+Saray Muhallebicisi	Galleria Avm Şubesi Ataköy 1.Kısım Mah, Rauf Orbay Cd. No:6-11/1, Bakırköy	2886950	4097480	33	9
+Saray Muhallebicisi	2660 Sk No:19, 34218, Bağcılar	2880908	4104912	33	4
+Saray Muhallebicisi	Harbiye Teşvikiye Caddesi SADUN APT. Apt Harbiye No: 19 B Harbiye No:, Şişli	2899351	4104955	33	9
+Saray Muhallebicisi	Koru Sk. 2 2, Beşiktaş	2901626	4106604	33	9
+Saray Muhallebicisi	Suadiye Mah Bağdat Caddesi No: 397 /1 / 21 SELCUK D:B Apt, Kadıköy	2907831	4096159	1	9
+Durak Muhallebicisi	Çekirge Cd. No: 183, Osmangazi	2902328	4020181	1	9
+Durak Muhallebicisi	Durak Muhallebicisi, İzmir Yolu Cd No:66, Nilüfer	2899903	4021272	1	9
+Muhabbet Ocakbaşı	38 Skyport 1 Beylikdüzü İstanbul TR 34640, Hürriyet Blv	2866062	4100750	1	9
+Selimiye Muhallebicisi	7 B Arena Park AVM 1, Çiçekli Vadi Cd, Küçükçekmece	2879130	4105509	1	9
+Selimiye Muhallebicisi	Istanbul Homes Cevizlibağ Office, Yedikule Çırpıcı Yol Sokak 2, Zeytinburnu	2891151	4101770	33	9
+Rumeli Muhasebe	Axis Office, Maltepe Cd. Axis AVM No:4/1 Kat:6 Ofis:111, Eyüpsultan	2892060	4103595		9
+Kıztaşı Muhallebicisi	Sofular Cd. No:51/A, Fatih	2894923	4101618	33	9
+Sütçüoğulları Muhallebicisi	Vardar Blv. No:6/b, Eyüpsultan	2894603	4107627	33	9
+Muhit Kadıköy	Sarraf Ali Sk. 30/A, Kadıköy	2902387	4098818		9
+Murat Muhallebi	Ihlamurdere Cd. No:10, Beşiktaş	2900346	4104381	1	9
+Muhsin Kitap	Boğazkesen Cd. 43/A, Beyoğlu	2897987	4102842	33	9
+Göreme Muhallebicisi	Kurtuluş Cd. No:60 D:B, Şişli	2898284	4105087	33	9
+İlkon Mühendislik	Çağ Sk. No:5A, Maltepe	2911281	4094669		9
+Ekici Mühendislik	Belediye Sk. Belediye İşhanı Kat:1 No: 106, Akçaabat	3957066	4102201		9
+Cumhuriyet Mahallesi Muhtarligi	Mavi Sk. No:7, Nilüfer	2897281	4022183		9
+Bodrum Yalçın Mühendislik	Turgut Reis Cd.,Eskiçeşme Mahallesi, 48400 Bodrum/Muğla	2741626	3703818		9
+AltikulaÇ HarİTa MÜHendİSlİK	Barış Cd. No:6/1, Milas	2778333	3730987		9
+Kanatçı Muhtar'ın Yeri	Ginza Lavinya Park Sitesi Barış Mahallesi Belediye Caddesi No : 302, Beylikdüzü	2865324	4101049	1	9
+Kamıloğlu Mahallesi Muhtarlığı	Bim Market Yanı, Selanik Cd, Büyükçekmece	2843529	4104306		9
+Çukuryurt Mahallesi Muhtarlığı	Çukuryurt Mahallesi, Saray	2788391	4142761		9
+Tarihi Cemberlitas Muhallebici	mahhallesi, Peykhane Sok. no:2, Fatih	2897152	4100787	1	9
+Kadıköy Saray Muhallebicisi	Rıhtım Cd. No:20 D:20, Kadıköy	2902503	4099306	1	9
+Anitec Teknoloji ve Mühendislik A.Ş.	2142. Cadde 7, Çankaya	3277171	3991265	33	9
+Muhabbet Cafe and Bistro	Şht. Adem Yavuz Sk. No:4/A, Çankaya	3285217	3992088	2	9
+Muhtarın Yeri Kazancı	Bursa	2934972	4015385	1	4
+Muhsine zeynep ortaokulu	15, Mektep Cd, Maltepe	2910867	4094872	10	9
+BOLU Muhtarin YERİ	Izzet Baysal devlet hastanesi karsisi kalici konutlar üstü, Bolu	3156478	4074994	1	9
+Muhabbet Pub Restorant	Çarşı Cad. Taşkın Sk. No:27 / A Ragıp Tüzün Mah, Yenimahalle	3281087	3996545	1	9
+Fava Meze Muhabbet	Baltürk Hotel Altı, Şht. Ergün Köncü Sk. No:38, İzmit	2997147	4077433	1	9
+Kuzeytepe Muhtarın Yeri	Arsuz	3603701	3653002	1	4
+Toyota Plaza Muhittinoğlu	Havuzlu Kavşağı, Zübeyde Hanım Blv. No:38, Şehitkamil	3736860	3706894	33	9
+Ciğerci Muharrem Usta	Akkoyunlu 4.sk, Kayapınar	4015147	3792876	1	9
+Cennet Ayağı Mahallesi Muhtarlığı	Dramalı Ali Cd. No:3, Edremit	2702486	3958709		9
+Nazilli Zafer Mahallesi Muhtarlıgı	90. Sk. No:31, Nazilli	2832031	3791980		4
+Ali Muhiddin Hacı Bekir	Muvakkıthane Cd. 6/A, Kadıköy	2902356	4099035	33	9
+Ali Muhiddin Haci Bekir	İstiklal Cd. No:83, Beyoğlu	2898140	4103502	33	9
+Osmangazi Belediyesi Hocahasan Muhtarligi	Rusçuklu Mustafa Cd, Osmangazi	2905707	4019382		9
+Alacati Muhallebicisi Arenapark AVM	Atakent & İstanbul Alt Çarşı Lezzet Sokağı, Atakent Mahallesi Çiçekli, Küçükçekmece	2879036	4105386	2	9
+Prof. Muharrem Ergin Ortaokulu	69. Sk. No:19, Bayrampaşa	2889865	4105643	10	4
+Ziraat Muhendisleri Ilkogretim Okulu	"Mahalle Lokantası, 486. Sokak 11", Çankaya	3287047	3987030	10	9
+Michelin - Muharrem Korkmaz Otomotiv Euromaster	Beşevler Mah. Alim Sok, Bursa	2895377	4020530	28	9
+Ali Muhiddin Hacı Bekir Lokumları	1, Zahire Borsası Sk, Fatih	2897344	4101577	33	9
+Muhittin Usta Adana Kebap Salonu	Bahçelievler, Üstad Necip Fazıl Kısakürek Blv. no 23, Nevşehir	3471079	3863575	3	9
+Muhsin Bey Konak Butik Otel	Cumhuriyet Cd. No:44, Safranbolu	3268547	4124863	4	9
+Izmir Serbest Muhasebeci Mali Musavirler Odasi	1456. Sk. No:15, Konak	2714479	3843995		4
+Acar Muhendislik Sanayi ve Ticaret Limited Sirketi	Nazif Balkan Cd. 57/1 A, Lüleburgaz	2736329	4139268		9
+Şehit Muharrem Kerem Yıldız İmam Hatip Ortaokulu	Altın Ordu Cd. No:42, Sarıyer	2905234	4112453	10	9
+Natural Garden Kirkpinar Muhafazakar Alkolsuz Villa Oteli	İpek Yolu Cd. No: 154, Sapanca	3023107	4069580	4	9
+The Muhtar	Ihlamur Blv. no:3 D:238, Ataşehir	2910456	4099195		9
+Muhlama	Cumhuriyet Cd. No:131, Beykoz	2910680	4109293	1	9
+Alaçatı Muhallebicisi	Uğur Mumcu Cd. No: 16/B, Çeşme	2637490	3828648	1	9
+Alaçatı Muhallebicisi	209. Sk. No:26, 10100, Altıeylül	2789175	3961226	2	4
+Alaçatı Muhallebicisi	Adnan Menderes Bulvarı No: 185, Merkezefendi	2905738	3781868	2	9
+Alacati Muhallebicisi	Kent Plaza Avm, Ataseven Cd. No:2, Selçuklu	3249405	3790534	2	9
+Alaçatı Muhallebicisi	Marinturk İstanbul City Port, Pendik	2923444	4087142	2	9
+Alaçatı Muhallebicisi	Ahlat Sk. No:2C D:3, Ataşehir	2909966	4099755	33	9
+Alacati Muhallebicisi	Rauf Orbay Sk. No:21, İzmit	2993337	4076300	2	9
+Alaçatı Muhallebicisi	Kültür mahallesi Spor sokak No:29/A Düzce / Merkez	3115451	4084144	1	9
+Alacati Muhallebicisi	Beşyıldız İlhan İnşaat Altı, Mehmet Hafız Blv. No:47/BE, Karaköprü	3880011	3721001	1	9
+Muhtarın Yeri	Kale Cd. No:40, Alanya	3199165	3653180	1	9
+Muhtarın Yeri	Milas Söke Yolu, Didim	2733650	3750215	2	9
+muhtarın yeri	İnkılap Caddesi 71, Menemen	2707623	3860841	2	9
+Muhtarın Yeri	Çengel Cd. No:88, Karesi	2790477	3966693	2	9
+Bayer Mühendislik	Asaf Paşa Caddesi 67, Çanakkale	2640747	4014676		9
+Macaron Muhallebicisi	Barbaros Cd. no:108, Ayvalık	2669225	3931494	33	9
+Antmak Mühendislik	Fatih Caddesi 53E, Muratpaşa	3069897	3690778		9
+Saray Muhallebicisi	KOSEM Apt, Feneryolu, Operatör Cemil Topuzlu Cd. No: 10 / 1, Kadıköy	2904838	4097340	33	9
+Saray Muhallebicisi	Çelebi Mehmet Caddesi 33, Esenyurt	2865781	4101026	33	9
+Saray Muhallebicisi	Giriş Kat Ziya Gökalp Mahallesi Süleyman Demirel Bulvarı Mall Of, Başakşehir	2880717	4106383	33	9
+Saray Muhallebicisi	Emaar Square Spx, Libadiye Caddesi 82, Üsküdar	2907212	4100291	1	9
+Saray Muhallebicisi	İstiklal Cd. NO:107, Beyoğlu	2898032	4103469	1	9
+Saray Muhallebicisi	Siteler Yolu No:28, Maltepe	2912120	4095196	33	9
+Saray Muhallebicisi	Demokrasi Cd. 2 B Z15, Ataşehir	2908628	4098829	33	9
+Tirilye Muhallebicisi	Halitpaşa Cd. 91-93, Mudanya	2888825	4037419	1	9
+Cinel Mühendislik	Tuna Sk. No:2, Bahçelievler	2886012	4101068		9
+Muhasebeciler Derneği	Fatih Cad Lüleburgaz	2735263	4140743		9
+Muhabbet Bağı	İstanbul Cd. No:29/2, Çorlu	2785891	4114466	1	9
+Muharrem Usta	Maraş Cad, Hüsnü Aybay Sk. No: 4 D:C, Ortahisar	3972793	4100623	1	9
+Chief Muhallebici	SOFA BAHÇEŞEHİR, Avni Akyol Blv. NO:7/9 B Blok, Başakşehir	2868823	4107111	33	9
+Cunda Muhallebicisi	Neyire Neyir Sk. No:1, Bahçelievler	2887086	4100106	33	9
+Ayhan Mühendislik	10. Sokak 13A, Sultangazi	2886293	4109502		9
+Çarşı Muhallebicisi	Nuru Osmaniye Cad, Cağaloğlu Yokuşu Sok. No:28, Fatih	2897368	4101030	33	9
+Murat Muhallebicisi	Büyükdere Cd. 51/A, Şişli	2899669	4106686	2	9
+Netes Muhendislik	Oymak Çıkmazı Sokak 3, Üsküdar	2905246	4101862		9
+Baran MuhendİSlİK	Demirciler 3. Cadde 1, Zeytinburnu	2890167	4100652		9
+Erikin Mühendislik	Ömer Hayyam Cd. No: 80, Beyoğlu	2897439	4103836		9
+Beylerbeyi Muhallebicisi	Emlak Konut Toki No:8, Ataşehir	2912396	4099374	2	9
+Muhtelif Design	Şakayık Sokak 29A, Şişli	2899494	4105021	33	9
+Kaçkar Muhallebicisi	Bebek Mah, Nisbetiye Cd No:144/B, Beşiktaş	2904321	4108479	33	9
+Kafe MÜHendİS	Köyceğiz Cd. No:16, Meram	3242466	3786905	2	9
+Asaf Mühendislik	Nişantaş Mahallesi Şehit Ömer Taşar Sokak No: 10/C Office Center, Selçuklu	3247971	3787553		9
+Faslı Muhabbet	Konya TR, Ahmet Hilmi Nalçacı Cd, Selçuklu	3249395	3788718	2	9
+Mazlumlar Muhallebicisi	Haller Gençlik Merkezi, Üniversite Cad D:23, Tepebaşı	3051333	3978133	33	9
+Ünal Mühendislik	Ünal Office Center, Safranbolu	3268108	4124762		9
+İHD Mühendislik	İstiklal Konya Caddesi, Belediye Arkası No:124100 Sk D:3/1, Kadınhanı	3220917	3824089		9
+Pilavcı Muhsin	Osmanlı Cd. Bosna İş Merkezi, Selçuklu	3252339	3801064	1	9
+Meşk-ü muhabbet	Kazakistan Caddesi (4. Cadde) No:157/A Çankaya Emek (Yukarı	3282435	3991829	1	9
+Zeynel Muhallebicisi	Kadıköy	2908804	4098125	33	4
+BuLGurLu MuHtArLıĞı	Bulgurlu Caddesi 91, Üsküdar	2907710	4101662		9
+Arnavutköy Muhallebicisi	Beykoz Cd. D:no 33	2918814	4115161	33	9
+Birleşim Mühendislik	1. Cadde 3, Ümraniye	2916889	4099937		9
+Adabı Muhabbet	2164. Cd. No:3, Yenimahalle	3270801	3998050		4
+Alfer Muhendislik	Oğuz Caddesi, Ankara Sincan 1. Organize Sanayi Bölgesi No:15	3254583	3996702		9
+Usteknik Muhendislik	D-130 karayolu No:99, Gölcük	2986893	4070555		9
+Tesbihci Muharrem	Giresun Cad.Kasalar Saat Kulesi Karşısı 47/C, Keçiören	3283602	3997051	33	9
+Çalıkuşu Muhammet	İstiklal Cd. No:116, İlkadım	3633717	4128300	1	9
+Özdişli Mühendislik	Körükçü Hafız Sk. No:49 D:1, 27010, Şahinbey	3737155	3706075	33	9
+Muharremşah İlkokulu	Muharremşah, Çaycuma	3219829	4136092	10	9
+Fatsa Muhendislik	Sahil caddesi No:482/A, Fatsa	3750553	4102875		9
+SGM Elektrik ve Mühendislik	Erdoğan Ker Cd. No:14, Urla	2676393	3832843	33	9
+Vargel MÜHendİSlİK FethİYe	Adnan Menderes Blv. No:18/A, Fethiye	2913228	3662720		9
+Fetel Mühendislik Elektrik San Tic Ltd Şti	Süleyman Demirel Bulvarı 54/a, Fethiye	2913757	3662717		9
+Kızıltoprak Mahallesi Muhtarlığı	957. Sk. No:5, Muratpaşa	3072541	3688889		4
+Muhammet Erkek Kuaförü	Akbaba sokak, Çerkezköy	2800161	4129106	33	9
+Bahçelievler Mahallesi Muhtarlığı	490. Sk. No:2, Karabağlar	2711897	3840406		4
+Bahçelievler Mahallesi Muhtarlığı	Terme Cad Kasaplar Çarşısı D:6, Kütahya	2995612	3942957		9
+Bahçelievler Mahallesi Muhtarligi	274. Sk, Gölbaşı	3280707	3978977		4
+Esenyali Mahallesi Muhtarligi	52/72. Sk. No:1/1, Karabağlar	2708913	3839338		4
+Cumhuriyet Mahallesi Muhtarligi	Esatpaşa Cd. No:12, Üsküdar	2908114	4101432		9
+Muhtarın Yeri Restoran	Bahçelievler Cd. No:118, Bodrum	2725478	3701445	1	9
+Muhtarın yeri restoran	Şht. Necati Aydın Sk. no 19, Altınordu	3788704	4097808	1	9
+Gul-Tekin Muhendislik	İnönü Cd. NO:61/D, Bodrum	2731770	3710746	33	9
+Tuna Mahallesi Muhtarligi	1693 Sok No:24, Karşıyaka	2712099	3845840		9
+Erzene Mahallesi Muhtarlığı	8. Sk. 25-4, Bornova	2722203	3846809		4
+Makina Muhendisleri Odasi	Saltak Cd. No:83, Merkezefendi	2908215	3777792		9
+Sekiz Mimarlık Mühendislik	Fevzi Çakmak Caddesi 10A, Nazilli	2832748	3791455		9
+Hisarici Mahallesi Muhtarligi	Sümerbank Arkası Sk. No:2, Karesi	2788145	3964852	33	9
+Altinsehir Mahallesi Muhtarligi	Muammer Aksoy Cd. No:20/5, Nilüfer	2891804	4022542		9
+DoĞTes MÜHendİSlİK Ltd.ŞTİ.	İzmir Yolu Caddesi 266, Nilüfer	2892448	4021306		9
+Çekirge Mahallesi Muhtarlığı	Lami Sk. No:14, Osmangazi	2902328	4020182		9
+Hocaalizade Mahalle Muhtarligi	Beğendi Sk. No:9, 16010, Osmangazi	2906754	4018132		9
+Hurriyet Mahallesi Muhtarligi	Mahmutbey Cd. No:39, Bahçelievler	2884278	4099545		9
+Fenerbahçe Mahallesi Muhtarlığı	Ahmet Mithat Cd. 57/2, Kadıköy	2904310	4097495		9
+Başaran Mahalle Muhtarlığı	1. Hakan Cd. No:100, Osmangazi	2907118	4021048		9
+Muhtar Halis Restaurant	Cumhuriyet Mahallesi Hilal Cd, Spotçular Çarşısı No:111, Büyükçekmece	2861913	4102612	1	9
+Sultaniye Mahallesi Muhtarlığı	659. Sk. No:12, Esenyurt	2868405	4103661		4
+Alacati Muhallebicisi Perlavista	Yavuz Sultan Selim Blv. No:116, Beylikdüzü	2862764	4101585	2	9
+Siyavuspaşa Mahallesi Muhtarlığı	Barbaros Cd. No:11, Bahçelievler	2885206	4099930		9
+Kavram Otomasyon Mühendislik	İkitelli Deposite AVM Arkası Giyim Sanatkarları Sitesi 2. Ada A Blok, Başakşehir	2880836	4107071		9
+Akincilar Mahallesi MuhtarlIgI	Taşçılar Sk. No:77, Güngören	2886976	4101672		9
+Gökalp Mahallesi Muhtarlığı	44. Sokak 7, Zeytinburnu	2890813	4099310		9
+Feneryolu Mahallesi Muhtarlığı	Dostane Sk. No:12, Kadıköy	2904858	4098450		9
+Kadıköy Saray Muhallebicisi	Bahariye Cd. No:60,34710, Kadıköy	2902838	4098767	1	9
+Feriköy Mahallesi Muhtarlığı	Gediz Sk. No:35, Şişli	2897853	4105025		9
+Menderes Mahallesi Muhtarlığı	365. Sk No:9/A, Esenler	2887981	4104226		4
+Bozkurt Mahallesi Muhtarligi	Türkbeyi Sk. No:36, Şişli	2898408	4105130		9
+Karayolları Mahallesi Muhtarlığı	Osman Bey Caddesi 70, Gaziosmanpaşa	2889889	4108527		9
+Sütlüce Mahallesi Muhtarlığı	Talip Paşa Sk. No:46, Beyoğlu	2894674	4105193		9
+Fulya Mahallesi Muhtarligi	Bahçeler Sokağı No:4, Şişli	2899607	4106556		9
+Mecidiyekoy Mahallesi Muhtarligi	Şht. Er Cihan Namlı Cd 16/A, Şişli	2899851	4106901		9
+Huzur Mahallesi Muhtarlığı	Güner Sk. No:12, Ümraniye	2916071	4102363		9
+Konaklar Mahallesi Muhtarlığı	Faruk Nafız Çamlıbel Sk. No:1, Beşiktaş	2901030	4108906		9
+Yeniköy Mahallesi Muhtarlığı	Gazipaşa Cd. No:79, Tirebolu	3881256	4100599		9
+Levent Mahallesi Muhtarı	Gonca Sk. No:7, Beşiktaş	2901595	4107751		9
+Saray Muhallebicisi Vanikoy	Kandilli Cd. 39/1, Üsküdar	2905729	4106920	1	9
+Saraylar Mahallesi Muhtarlığı	Cumhuriyet Cd. No:28, Merkezefendi	2908642	3778693		9
+Yeşilova'lı Muhtarın Yeri	Isparta Burdur Yolu Gökçebağ Köyü Çıkışı	3038478	3779607	1	9
+Sarayaltı Mahallesi Muhtarlığı	1 Yalçın Sk 11/A, Uşak	2941322	3867915		9
+Eksen Harita Mühendislik	Alemdar Cd. No:123A, Selçuklu	3244540	3789584		9
+Türkay Mekanik Mühendislik	Mehmet Topaç Blv. 44/A, Uşak	2939260	3867246		9
+Yeşiltepe Mahallesi Muhtarlığı	"Yaşargil Sok, Eskişehir Merkez", Tepebaşı	3049888	3979821		9
+Visnelik Mahallesi Muhtarlığı	Erkan Sk. No:39, Odunpazarı	3050469	3976684		9
+Köşkönü Köyü Muhtar'lığı	Köşkönü Köyü /ulukışla /NİĞDE	3465574	3752546		9
+Armutlu Mahallesi Muhtarlıgı	Armutlu Mahllesi, Bor	3456224	3789521		9
+Yurt Mahallesi Muhtarlığı	Barış Manço Blv, Çukurova	3528848	3704354		9
+Guzelyali Mahallesi Muhtarligi	Uğur Mumcu Blv. 8 A, Çukurova	3530190	3704841		9
+Gürış Inşaat ve Mühendislik	Ankara Caddesi No:222, Gölbaşı	3280432	3974207		9
+Lale Mahallesi Muhtarlığı	406. Cad. No:63, Yenimahalle	3279015	3996289		9
+Bektaşlı köyü Muhtarlığı	bektaşlı köyü, Yozgat	3509236	3921106		9
+Mühye Vadi Konutları	Doğukent Caddesi 737, Çankaya	3286261	3986310		9
+Muhammed Ali GYM	Çankaya	3283723	3993441	24	4
+Orman Mühendisleri Odası	31. Sk. No:3, Yenimahalle	3280552	3992342		4
+Çevre Mühendisleri Odası	Hatay Sk. No:24, Çankaya	3285883	3991716		9
+Sancak Mh. Muhtarlığı	Tiflis Cd. No:57, Çankaya	3286176	3986914		9
+Maltepe Mahalle Muhtarlığı	Ark Sk. No:4, Yıldırım	2910256	4018014		9
+Mevlana Mahallesi Muhtarlığı	Kiraz Sokağı No:21, Sancaktepe	2925835	4100873		9
+Muhtar Bey Restaurant	Samanlı Cd. 80-92, Yıldırım	2911085	4019717	1	9
+Muhabbet Cafe Restaurant	Onat Sk. No:11 D:B, Kartal	2917212	4091096	2	9
+İlke Mühendislik Pimapen Ltd. Şti.	İhsan Sokak 1, Kartal	2920910	4090308		9
+Bati Mahallesi Muhtarligi	Vişne Sok. No:21, Pendik	2923062	4087777		9
+Muhteşem Sultan Sarayı	Yeni Bağdat Cd. No:306, Gebze	2941999	4079533		9
+Muhlama Karadeniz Mutfağı	Şerifali Cd. No:60/A, Ataşehir	2912427	4098320	1	9
+Ilkyerleşim Mahallesi Muhtarlığı	1902. Sk. No:26, Yenimahalle	3273021	3997216		4
+Cavuscu Koyu Muhtarligi	Merkez, Çavuşcu Köyü, Sungurlu, Çorum	3420133	4033515	4	9
+Cigdemtepe Mahallesi Muhtarligi	Selim Cd. No:103, Yenimahalle	3279355	3999273		9
+Avcilar Mahallesi Muhtarligi	1008. Sk. No:7, Yenimahalle	3278567	3998669		4
+Muhsin Yazicioglu Stadium	Erzincan-Erzurum Çevre Yolu, Sivas	3702600	3973344	24	9
+Hızmalı Mahallesi Muhtarlığı	Bostancılar Caddesi 45, Haliliye	3878406	3715813		9
+Cemre Proje Mühendislik Ltd. Şti.	Harran Üniversitesi Caddesi No:46, Haliliye	3879649	3715619	33	9
+Alaçatı Muhallebicisi Elazığ	Gakkoşlar Sk. No:19/A, Elazığ	3918135	3866341	2	9
+Muhittin Amcanın Yeri	Reyhani Is Merkezi, Yenişehir Mahallesi, Gençlik Sk, Kuba Camii Yanı, Artuklu	4072243	3731959	1	9
+Muhammet Erkan Clınıc	Gazipaşa mah uzun sokak. Kızılay Sk. 5-1, 61000, Ortahisar	3972955	4100458		9
+Çambaşı Mahalle Muhtarlığı	Çambaşı mahallesi, Trabzon	4024679	4069497		9
+Yeşilköy Köyü Muhtarlığı	Güneysu Yeşilköy	4059585	4095893		9
+Alipasa Mahalle Muhtarligi	Suvaroğlu Cd, İpekyolu	4337893	3850544		9
+Muhammet çelik saç atölyesi	Kır Sokak 14/1, Malkara	2689940	4089161	33	9
+Mühendis Oto Yedek Parça	2832. Sk. No: 6, Konak	2718013	3843166	33	4
+Truva Proje Mühendislik Danışmanlık	Efekent Bulvarı 30, Efeler	2781555	3784925		9
+YENİKAZANCI Mühendislik HVAC Endüstriyel	Mimar Sinan Bulvarı 122/a, Yunusemre	2741285	3861731		9
+Ahmet Muharrem Ugur Anaokulu	Park Sk. 3/1, Nilüfer	2890963	4023880	10	9
+Mehmet Akif Mahallesi Muhtarlıgı	Mahallesi İsmek, Akasya Sokak 38, Çekmeköy	2918479	4101910		9
+Biberoğlu Mimarlık Mühendislik Müşavirlik	Bedesten Sokak 2, Süleymanpaşa	2751402	4097768		9
+Dr. Trafo. Etm Mühendislik	3075. Sokak 20, Merkezefendi	2903076	3782937		9
+Muhammet Gül Esnaf Lokantasi	Cumhuriyet Mahallesi Nazım Hikmet Bulvarı Metropol Center C Blok, Esenyurt	2864900	4101946	1	9
+Halkalı Merkez Mahallesi Muhtarlığı	Okul Sokak 15, Küçükçekmece	2879079	4103456	24	9
+Kocasinan Merkez Mahalle Muhtarlığı	K. Sinan, Kocasinan Bağcılar Yolu Cd. No:2, Bahçelievler	2884238	4101853		9
+Muhsin Yazıcıoğlu Sports Complex	Ziya Taşkent Sk. No:4, Bahçelievler	2882792	4101646	24	9
+Ali Kuscu Mahallesi Muhtarlığı	Başimam Sk. No:17, Fatih	2894781	4102075		9
+Yahya Kahya Mahallesi Muhtarligi	Mahallesi, Sipahi Fırını Sk. No:2, Beyoğlu	2897059	4103302		9
+Tavuk Dünyası Mühürdar Kadıköy	Caferağa Mahallesi Mühürdar Caddesi No:41/B, İstanbul	2902374	4098916	33	9
+Kucuk Camlica Mahalle Muhtarligi	Sabırtaşı Sk. No:12, Üsküdar	2906449	4101011		9
+Şişli Eskişehir Mahalle Muhtarlığı	Eskişehir Mahallesi Muhtarlığı, Değirmen Sokak 29/A, Şişli	2897966	4104599		9
+TMMOB Elektrik Muhendisleri Odasi	Şair Fuzuli Cd. No:36, Odunpazarı	3051578	3977543		9
+Muhtarın yeri aile restorant	Burdur Fethiye Yolu	3017157	3767085	1	9
+TMMOB Jeoloji Muhendisleri Odasi	Hatay Sk. No:21, Çankaya	3285867	3991764		9
+Daikin Famir Muhendislik Ve Iklimlendirme	Cevat Yurdakul Cad. No:39 D:B, Seyhan	3532444	3700355		9
+Cukurova Universitesi Jeoloji Muhendisligi	Sarıçam	3535257	3706136	11	4
+Şehit Muhammet Oruç Anaokulu	TOKİ Konutları No:55, Sarıçam	3540891	3707092		9
+Ziraat Mühendisleri Odası Lokali	Karanfil Sk. No:2819, Çankaya	3285528	3991745	1	9
+Gülen Muharrem Pakoğlu Ortaokulu	Emek Mahallesi, Bişkek Cd. No:9, Çankaya	3281831	3992719	10	9
+Çamçeşme Muhsin Yazıcıoğlu Ortaokulu	Misakı Milli Cd 26/1, Pendik	2927333	4087369	10	9
+Muhammed-ül Emin Camii	Arkaltı Cd, Orhangazi	2930932	4049944	8	9
+Muhteşem Börek ve Pide Evi	Atatürk Cd. 33 B, Maltepe	2913057	4092385	33	9
+Ugur Mumcu Mahalle Muhtarlıgı	Şeyh Şamil Caddesi, Kartal	2921297	4093151		9
+Mercan Otomasyon Makina Mühendislik	7. Sokak 10, Arifiye	3040600	4074779	33	9
+Bolu Dağı Muhtarın Yeri	Bolu Düzce Yolu, Kaynaşlı	3138316	4074920	1	9
+Zonguldak MADEN Mühendisleri Derneği	Fener Caddesi 27, Zonguldak	3178720	4146432	1	9
+Karakopru Akpıyar Mahalle Muhtarlıgı	4063 Sok, Karaköprü	3879317	3720829	24	9
+Akçakale Otel el muhtar	7002 sk no 17, Akçakale	3895759	3670863	4	4
+Doksallar Hırdavat Tarım Mühendislik	Kızıltepe Sanayi Sitesi	4061818	3721385	33	9
+Michelin - Şengün Mühendislik Euromaster	Güzelyalı Mah., Çolakoğlu Sok, Giresun	3818921	4093726	28	9
+Pak Metal Müh. Mim. İnş. Ltd. Şti.	Kepez mahallesi İnşaat Malzemecileri Sitesi No:12, 5074. Sk	3064228	3693125		9
+ŞAhİN Et Mangal Muhtarin Yerİ	Konya Manavgat Yolu, Antalya	3158821	3672849	1	9
+Yigit Yazilim Gelistirme Teknoloji ve Muhendislik	1367. Sk. No:18 Kat:2 D:205 35340, Konak	2714147	3842332		9
+75.Yıl Vali Muharrem Göktayoğlu Ortaokulu	Şerbetçi Cd. No:20, Efeler	2783090	3785732	10	9
+Muhtarın Yeri Aile Çay Bahçesi	Denizli-Muğla Karayolu Üzeri Ortatepe Köyü, Kale	2877304	3737941	1	9
+Muhtarın Bahçesi - Çorlu Erdal Dağlı	Çorlu Seymen Köyü İstikameti E-5 Yolu Üzeri (Topçu Kışlası Karşısı)	2795208	4109658	17	9
+Şehit Muhammed Eymen Demirci Ilkokulu	10. Cd. No:2012, Başakşehir	2880376	4109032	10	4
+Carmelo Coffee Kadıköy Mühürdar Caddesi	Mühürdar Cd. No:41, Kadıköy	2902371	4098915	2	9
+Gazi Ahmet Muhtar Pasa Anaokulu	İÇ KAPI, KARADENİZ MAH. HAMİDİYE CAD. G.AHMET MUHTAR PAŞA ORTAOKULU, Gaziosmanpaşa	2887991	4107700	10	9
+Muhteşem Kebap & Çorba & Balık Restorant	Erkmen Yolu Sokak 57, Bolvadin	3103498	3871005	1	9
+Jeoloji Mühendisleri Odası Eskişehir Şubesi	Hoşnudiye Mahallesi İsmet İnönü 1 Bulvarı 732. Sokak Noora Plaza, Tepebaşı	3050234	3978395		9
+Muhsin Yazıcıoğlu İmam Hatip Ortaokulu	1422. Sk. No:11, Keçiören	3282280	3999192	10	4
+ODTÜ Bilgisayar Mühendisliği A Blok	Çankaya	3278351	3989173		4
+Gazi Suleyman Pasa Mahallesi Muhtarligi	Mahallesi, Pazarköy Cd. No:17, Akyazı	3062603	4068019		9
+Gala Sahne Sistemleri Müh Mim Tic San Ltd Şti	1265. Cadde 15, Yenimahalle	3275586	3997578		9
+Çeki Demiri Montajı Üçel Mühendislik	Kadosan Oto Sanayi Sitesi 13.Sok. M Blok No 10 - 12 - 14, Ümraniye	2918630	4099430		9
+Fatih Sultan Mehmet Mahalle Muhtarlığı	311. Sk, Ceylanpınar	4004716	3685902		4
+Gokce Harita Emlak Muhendislik Musavirlik	Kağızman Cd. No:50/2, Ağrı	4305141	3972339		9
+Kayıp Cennet Restaurant Saklıkent / Muhtarın Yeri	Saklıkent Sok No:24, Kaş	2940225	3647177	1	9
+Mersin Serbest Muhasebeci Mali Musavirler Odası	Bahçeler Caddesi 59, Akdeniz	3461651	3680085		9
+Dokuz Eylül Üniversitesi Çevre Mühendisliği Bölümü	Doğuş Cd. No:207 D:H, Buca	2720993	3836781	11	9
+Bursa Uludag Universitesi Tekstil Muhendisligi Bolumu	Özlüce, Nilüfer	2887604	4022570	11	9
+Serbest Muhasebeci Mali Müşavir Hasan Güler	Dalgıç Sk. No:17, Nilüfer	2895239	4019866		9
+Bursa Serbest Muhasebeci Mali Müşavirler Odası	Akademi Caddesi 8, Nilüfer	2899735	4020723		9
+Ayyapı Mutfak ve Banyo Dekorasyon Mimarlık Mühendislik Ltd. Şti.	Ibrahim Cengiz Cd. 38 B, Merkezefendi	2905178	3774807	33	9
+Namık Kemal Universitesi Corlu Muhendislik Fakultesi	Üniversite 1. Sokak 13, Çorlu	2781764	4118138	11	9
+TMMOB Jeofizik Mühendisleri Odası Eskişehir Şube	Yalaman Sokak 2, Odunpazarı	3051510	3977501		9
+Eskisehir Serbest Muhasebeci Mali Musavirler Odasi	Maide Bolel Huzurevi Cd. No:17 D:1, Odunpazarı	3053404	3976516		9
+Konya Teknik Üniversitesi Endüstri Mühendisliği Bölümü	Selçuklu	3250676	3802624		4
+TMMOB Makina Mühendisleri Odası Adana Şube	GÜZELYALI MAHALLESİ ADNAN KAHVECİ BULVARI, EMRE APARTMANI ALTI NO:37/A, Çukurova	3531832	3703342		9
+Adana Bilim Ve Teknoloji Üniversitesi Mühendislik Fakültesi	No:201/5 Sarıçam	3538536	3703925	11	9
+TMMOB Elektrik Mühendisleri Odası Ankara Şubesi	Ihlamur Cd. NO: 10/2, Çankaya	3285342	3992412		9
+Çınar Mühendislik Isıtma Soğutma Klima Sistemleri	Şehit Erdem Kayaklı sokak, Kartal	2921080	4093581	33	9
+Fsm Mühendislik Doğalgaz Mak.İnş.Isı Sis.San. ve Tic.Ltd.Şti	Merkez Sk. No:20/A, Sancaktepe	2922621	4098502		9
+Gaziantep Doğa Koleji Muhammed Ağanın Yeri	Şehitkamil	3731946	3706442		4
+Şiran Şehit Muhammet Fazlı Demir Anaokulu	30 Ağustos Cd. No:37, Şiran	3912645	4019267	10	9
+Reta Mühendislik Depo Raf Sistemleri Sanayi ve Ticaret AŞ	Muradiye Organize Sanayi Bölgesi 10 sokak No:30 Muradiye, Yunusemre	2733977	3864157		9
+Atakon Mimarlik-Muhendislik-Gayrimenkul Degerleme Limited Sirketi	Mehmetcik Sk. No:37/2, Selçuklu	3247976	3787477		9
+Şehit Muhammed Fatih Safitürk İmam Hatip Ortaokulu	Malkoç Bey Sk. no:6, Tepebaşı	3047851	3978932	10	9
+Yalova Gümrük Muhafaza Kaçakçılık ve İstihbarat Bölge Amirliği	Yalova-Kocaeli Yolu Cad No:4/1, Çiftlikköy	2943246	4068916		9
+T.C Izmir Valiligi Konak Ilcesi Atamer Mahallesi Muhtarligi	Konak	2717883	3841087		4
+Pamukkale Belediyesi Muhammet Serter Anadolu İmam Hatip Lisesi	2015. Sk. No:41, Pamukkale	2910824	3778050	10	4
+Şehit Muhammed İslam Altuğ Anadolu İmam Hatip Lisesi	Çiftlikköy	2933463	4065977	9	4
+Sakarya Alfa Muhendislik Su Arıtma Hyundai Su Arıtma Sistemleri	Kavaklar Cd. No:25/B, Adapazarı	3040548	4077766		9
+Mühürkent	1940. Cadde 64, Yenimahalle	3272241	3998238		9
+Alacati Muhallebicisi	Atatürk Blv. No:101, Kuşadası	2726320	3786773	2	9
+Alaçatı Muhallebicisi	Fişekhane Cd. No:5, Bakırköy	2887323	4097817	2	9
+Alacati Muhallebicisi	3. Yan Sk. No:1, 16050, Osmangazi	2905968	4018694	2	9
+Alacati Muhallebicisi	Sakarya Cd. Migros Avm No:1/1, Beylikdüzü	2865820	4100710	2	9
+Alaçatı Muhallebicisi	Marmara Cd. No:4 D:No D:1A, Avcılar	2872107	4097845	1	9
+Alaçatı Muhallebicisi	Çobançeşme Koşuyolu Cd. Marmara Forum AVM No: 3, Bakırköy	2888689	4099741	2	9
+Alaçatı Muhallebicisi	Kemerburgaz Cd. 1 / A, Sarıyer	2898654	4110690	1	9
+Alaçatı Muhallebicisi	Mahallesi, Kule Cd. No:8, Selçuklu	3249318	3788941	2	9
+Alaçatı Muhallebicisi	Şehitler Cd. No:20, Tuzla	2931688	4081596	1	9
+Alacati Muhallebicisi	Ömer Türkçakal Blv. No: 7, İzmit	2994941	4075679	2	9
+Alaçatı Muhallebicisi	Sanko Park Durumle, Mareşal Fevzi Çakmak Bulvarı 27, Şehitkamil	3736102	3706307	2	9
+Mühendislik Fakültesi	Terzioğlu Yerleşkesi, Çanakkale	2642175	4011327		9
+Muhtarın Yeri	Avcılar	2871906	4101115	1	4
+Ceylan Mühendislik Ltd. Şti.	Barbaros mah, Akasya Sk. No:19/B, Çanakkale	2640558	4013705		9
+Kav Mühendislik	Hüsnü Kılkış Sk. No:17, Çanakkale	2641072	4013598		9
+Hero Mühendislik	29 Mayıs Caddesi 226, Ayvalık	2671673	3932006		9
+Pınarbası Muhtarlıgı	Pınarbaşı Mah. 704 Sok. Park İçi Muhtarlık Bürosu, Konyaaltı	3065016	3688108		9
+Muhittin Usta	2370. Sokak 145, Muratpaşa	3076261	3685317	1	9
+Eylül Mühendislik	M. Fevzi Çakmak Bulvarı 601, Urla	2681484	3835864		9
+Mekay MÜHendİSlİK	Mithatpaşa Cd. No:353/A, Konak	2711281	3840920		9
+Atagaz Muhendislik	173/1. Sk. No:1 D:1A, Nazilli	2832552	3791337		4
+Saray Muhallebicisi	Büyükdere Cd. No:185 D:169, Şişli	2901274	4107778	33	9
+Saray Muhallebicisi	İstinye Park 11, Sarıyer	2903249	4110971	1	9
+Saray Muhallebicisi	BARBAROS Mah. HALK Cad. PALLADIUM ATAŞEHİR AVM (B BLOK) Apt. No: 8 /	2910040	4098552	33	9
+Elektron Mühendislik	Nilüfer Ticaret Merkezi, 66. Sk. No:16	2893530	4020898	33	9
+Can Mühendislik	Gazcılar Sokak 21, Osmangazi	2906921	4018933		9
+ESP Mühendislik	Melih Pabuçcuoğlu Bulvarı 50, Burhaniye	2899269	4020430		9
+Baleks Mühendislik	215. Sokak, Esenyurt	2869185	4101740		9
+Muhammediye Cami	Yalova	2928100	4064986	8	4
+Turgutreis Muhtarlığı	Esenler	2886409	4105834		4
+Muharrem Usta	General Ali İhsan Türkkan Cd. no:1, Silivri	2825321	4107642	1	9
+Karaalp Muhasebe	HADIMKÖY MAH. ZİYA MERİÇ CAD, Ahievran Sk. No:1 D:7, Arnavutköy	2862471	4115542		9
+Göçmen Mühendislik	2095. Sk. No:34, Sultangazi	2886755	4109224		4
+Balakar Muhallebicisi	Akşemsettin Cd. no:3/A, Fatih	2894330	4102132	33	9
+Karaköy Muhallebicisi	İstiklal Caddesi 261, Beyoğlu	2897458	4102849	1	9
+Kuzguncuk Muhayyer	İcadiye Cd. No:59/A, Üsküdar	2903063	4103480	33	9
+Kuruçeşme Muhtarlığı	Kuruçeşme Mahallesi Muhtarlığı, Kırbaç Sokak 40, Beşiktaş	2903524	4106064		9
+Kuaför Muharrem	Bağlar Caddesi mavi durak, migros jet üstü, Serdivan	3036055	4076456	33	9
+Ayazağa Muhtarlığı	AYAZAĞA MUHTARLIĞI\nMustafa Karaman, Sarıyer	2900146	4111696		9
+İnşaat Mühendisliği	Pamukkale	2909820	3773920	11	4
+Demirciköy Muhtarlığı	Demirciköy Cd. 36/A, Sarıyer	2905602	4123531		9
+İroni Mühendislik	Kükürt mahallesi Küçük sanayi sitesi F Blok No:3, Keçiborlu	3030115	3791536		9
+minik_muhendisler	Hüsamettin çelebi mahallesi kurucuova sokak Gaziveren caddesi, Selçuklu	3252742	3795057		9
+Temek Mühendislik	Oto Sanayiciler Sitesi, 11229. Sok No:48-50-52, Odunpazarı	3062190	3972982	33	9
+Şen Mühendislik	YENİ SANAYİ SİTESİ, 12. Sk. NO:51, Kütahya	2997577	3943082	27	9
+Gursoy Muhendislik	Yavuz Cd. No:6 D:3, Başiskele	2993517	4071397		9
+Özümüz Muhabbet	Yasin Sk, Selçuklu	3252074	3801089	2	9
+Güçlü Mühendislik	Gazlıgöl Cd. No:36/B, Afyonkarahisar	3053987	3876078		9
+Saytek Muhendislik	Türkmenbaşı Blv. Ata 1 Apt Bina No:74/C No:23, Çukurova	3527191	3704620		9
+Atay Mühendislik	Mutlukent Mahallesi, Beysu Villakent Sitesi, 2010 Cadde No:1 Beysukent, Çankaya	3271826	3988964		9
+Altınoran Mühendislik	şehit oğuzkaan usta cad 19/A, Gölbaşı	3280920	3979636		9
+Prota Mühendislik A.Ş.	Galip Erdem Caddesi 27, Çankaya	3285390	3985386		9
+Fides Mühendislik	Muhsin Yazıcıoğlu Caddesi 39, Çankaya	3281393	3992712		9
+Muhacirler Lokantası	Şalvarlı Sk. No:1, Yenişehir	2964966	4026179	3	9
+Özcanlar Mühendislik	Şeyda Cd. No: 1, Körfez	2978391	4077558		9
+Polymak Mühendislik	Eryılmaz Sk. No:31, Ümraniye	2916528	4101077		9
+Erha Mühendislik	Erha Mühendislik Eyüp Sultan Eyüpsultan Mah. İmam Rabbani Cad, Sancaktepe	2921222	4098327		9
+Pios Mühendislik	1500 Cd No: 18H, Kahramankazan	3262251	4005917		4
+Pasakoy Muhtarligi	Paşaköy, Bolu	3157769	4072730		9
+Muhtarlık (Gülabibey)	Çorum	3495244	4053589		4
+Eski Muhit	Soğuksu Sokak 1, Serdivan	3035742	4076170	2	9
+Yildizhan Muhendislik	Aşık Mahsuni Şerif Cd. No:139 D:A, Şahinbey	3736989	3704784		9
+Atalay Mühendislik	Şht. İdris Doğan Cd. 43/c, Elazığ	3921719	3867058		9
+Ismetpaşa Mahallesi Muhtarliği	Hamdi Uzunalioğlu Caddesi 1/1, Bulancak	3823811	4093794		9
+Cevatpaşa Mahallesi Muhtarlığı	Nazım Demircioğlu Sk. No:17, Çanakkale	2641394	4015536		9
+Sultanice Koyu Muhtarligi	Enez	2615432	4062490	4	4
+Boztepe Koyu Muhtarligi	Merkez, Boztepe Köyü, Keşan, Edirne	2652024	4084179	4	9
+ReSAdIYe MahallesI MuhtarliGI	Çarşı Sokak 20, Datça	2766504	3675465		9
+Faralya Mahallesi Muhtarlıgı	Faralya Mahallesi̇ Muhtarliği, Fethiye	2913567	3649498		9
+Muhsin Yazıcıoğlu Parkı	Soylular 1. Sk. No:28, Talas	3554191	3869073	20	9
+Üçkuyular Mahallesi Muhtarlığı	65. Sokak 4, Karabağlar	2707288	3839428		9
+Kibar Mahallesi Muhtarlığı	Karabağlar	2710899	3837708		4
+Cumhuriyet Mahallesi Muhtarligi	Cumhuriyet Mh. Karayolu Sk. Pk:41100 İzmit/kocaeli	2987637	4076196		9
+İzkent Mahalle Muhtarlığı	1308. Sk. No:6, Buca	2718945	3839889		4
+Bilgisayar Mühendisliği Bölümü	Buca	2720942	3836928	11	4
+Maden Mühendisliği Bölümü	Buca	2721028	3836965		4
+Kültür Mahalle Muhtarlığı	Şevket Özçelik Sk. No:13, Konak	2714124	3843332		9
+Yeşilova Mahallesi Muhtarlığı	Selimiye Cd, Sincan	3260534	3996478		9
+Carsı Mahallesi Muhtarlıgı	Çarşı Mah. Türkkuyusu Cad, Bodrum	2743110	3703425		9
+İstiklal Mahallesi Muhtarlığı	İstiklal Caddesi 114, Pamukkale	2909464	3776655		9
+Resatbey Mahalle Muhtarligi	189. Sokak 79, Akhisar	2782915	3892733		9
+Alacati Muhallebicisi Altieylul	100. Yıl Teknik Lisesi Cd. 9A, Altıeylül	2788837	3963811	2	9
+Kepekler Mahallesi Muhtarlığı	Kepekler köyü muhtarlığı / Susurluk	2816203	4008546		9
+Yuzuncuyil Mahallesi Muhtarligi	415. Sk. No:22, Nilüfer	2890762	4022391		4
+Dikkaldırım Mahallesi Muhtarlığı	2. Hoş Sk. 2/1, Osmangazi	2900533	4020379		9
+Soganlı Mahallesi Muhtarlığı	14. Pınar Sk. No:4, Osmangazi	2904269	4020813		9
+Soganli Mahallesi Muhtarligi	Mustafa Kemal Paşa Cd. No:101, Bahçelievler	2885551	4101102		9
+BRC-Nira Mühendislik	Yunus Emre Caddesi 22, Osmangazi	2906326	4024461	27	9
+Gelişim Doğalgaz Mühendislik	Ara Sk. 3A D:B, Nilüfer	2895687	4020427		9
+Akgün Elektrik & Mühendislik	3126. Sokak 1F, Merkezefendi	2903829	3783246		9
+Akgün Elektrik & Mühendislik	3126. Sokak 1F, Merkezefendi	2905264	3780201		9
+Sahil Mahallesi Muhtarlığı	Yeşilkent Sitesi, Beylikdüzü	2864055	4096458		9
+Ambarli Mahallesi Muhtarligi	Ihlamur Yolu, Avcılar	2871612	4097322		9
+Turgut Elektrik Mühendislik	2630. Sokak 10, Merkezefendi	2906940	3780696	33	9
+Yenişehir Mahallesi Muhtarlığı	Pendik	2930170	4092500		4
+Yeniçiftlik Mahallesi Muhtarlığı	Mustafa Kemal Atatürk Caddesi No:130, Marmaraereğlisi	2785005	4101004		9
+Yenkent Muhtarligi Esenyurt	"ŞOK, 669. Sokak 17", Esenyurt	2868859	4103642		9
+Vaillant Çataş Mühendislik	Malazgirt Cd. No:18/A, Bağcılar	2883481	4102314		9
+Çobançeşme Mahalle Muhtarlığı	Celal Atik Sk. No:6, Çorlu	2779756	4115039		9
+Yayla Mahallesi Muhtarlığı	Cengiz Topel Caddesi 38, Tuzla	2930812	4083162		9
+Yayla Mahallesi Muhtarlığı	Kadizade Rumİ Cd. No:1, Keçiören	3282910	3999146		9
+Başakşehir Mahallesi Muhtarlığı	Prof. Dr. Necmettin Erbakan Cd No:25, Başakşehir	2879185	4110640		9
+Duble Muhabbet Meyhane	Moda Caddesi 90, Kadıköy	2902511	4098578	1	9
+Alaçatı Muhallebicisi Üsküdar	Balaban Cd. No:2, Üsküdar	2901459	4102533	2	9
+Murat Muhallebicisi Altunizade	Kısıklı Cd. No:9, Üsküdar	2903899	4102371	1	9
+Kartaltepe Mahallesi Muhtarligi	Kültür Sokagi No:8, Bayrampaşa	2890405	4105586		9
+Zeytinkoy Mahallesi Muhtarlıgı	Zeytin Caddesi 1, Pamukkale	2912122	3774173		9
+Istinye Mahallesi Muhtarligi	İstinye Park Sokak No:3, Sarıyer	2905057	4111871		9
+Işık Elektrik Mühendislik	Ahi Sinan Cd. No:2, Merkezefendi	2908536	3778750	33	9
+MİSİ Kuaför Muhammet	Emek Caddesi 91A, Pamukkale	2908564	3776567	33	9
+Atalar Mahallesi Muhtarlığı	Halit Paşa Cd. No:58, Kartal	2917130	4090474		9
+Cevizli Mahallesi Muhtarlıgı	Çarşı içi Musa Çetin cd, Akseki	3176422	3719477		9
+Natur Tekstil Muhasebe	M. Feridun Alpat Caddesi 20/1, Honaz	2924867	3779985	33	9
+Muhsin Köfte Kokoreç	Karaman Cd, Karatay	3251644	3782933	1	9
+Ucay Muhendislik Dogalgaz	105. Cadde 52, Isparta	3054792	3776728	33	9
+Ayazmana Mahallesi Muhtarlığı	Ayazmana Cd. No:107, Isparta	3057969	3775124		9
+Selçuklu Mühendislik Ltd.Şti.	Kosgeb Caddesi 54, Karatay	3253260	3792174	33	9

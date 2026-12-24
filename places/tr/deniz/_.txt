@@ -1,0 +1,401 @@
+#2_26_38 2_26_40 2_38_40 2_30_36 2_28_40 2_29_40 2_27_40 2_32_39 2_27_38 2_27_41 2_34_36 2_30_39 2_37_40 2_36_37 2_41_41 2_31_41 2_37_41 2_27_37 2_30_41 2_32_36 2_31_36 2_35_36 2_29_37 2_26_39 2_29_41 2_28_41 2_34_37 2_32_41 2_38_37 2_29_36 2_27_39 2_37_37 2_28_37 2_33_38 2_42_38 2_43_38 2_30_37 2_40_40 2_26_41 2_31_38 2_36_40 2_32_38 2_41_38 2_34_38 2_40_38 2_41_37 2_28_39 2_29_39 2_33_37 2_35_37 2_35_38 2_31_40 2_30_40 2_35_41 2_35_42 2_40_41 2_44_39 2_39_41 2_36_36 2_38_41 2_25_40 2_28_36 2_36_41 2_37_36 2_28_38 2_39_37 2_39_38 2_37_39 2_34_41 2_40_37 2_27_36 2_33_41 2_32_37 2_32_40 2_34_40 2_33_36 2_42_37 2_39_40 2_38_38 2_34_39 2_35_40 2_33_40 2_29_38 2_37_38 2_31_37 2_30_38 2_31_39 2_33_39 2_35_39 2_36_38 2_38_36 2_40_36 2_39_39 2_33_42 2_41_40 2_40_39 2_41_39 2_42_39 2_43_39 2_43_40 2_42_40 2_44_38 2_44_37 2_43_37 2_42_41
+Denizbank	58. Bulvar Cd. No:55, Zeytinburnu	2890384	4099094	13	9
+Deniz Restorant	M.zorlu bedesteni, Aşıklar Cd. Z:1-2, Foça	2675395	3866946	1	9
+Denizaltı Port	İskele Cd. No:75, Urla	2676805	3836554	1	9
+Deniz Pastanesi	İzzet Baysal Cd. 9/7, Bolu	3160142	4073058	33	9
+Deniz Kapısı	Kayabal Cd, Marmaris	2823684	3680022	1	9
+Deniz Hotel	Orgeneral Şahap Gürler Cd. No:2, Kadıköy	2902492	4099604	4	9
+Denizden Restaurant	Adnan Menderes Blv. no:25, Yenişehir	3459511	3677957	1	9
+Deniz Müzik	Mehterçeşme Mahallesi Hacı Bayram Veli Cad. &, 1871. Sk. 2/A, Esenyurt	2866474	4102070	10	9
+Deniz Lokantası	Çaydanlık Sk. No:2, Beyoğlu	2896630	4103255	1	9
+Halikarnas Deniz	Eski Parmakkapı Sk. No:17 Karaköy, Beyoğlu	2897783	4102576	33	9
+Cemil Denizli	6015. Sk. NO 12, Pamukkale	2908800	3774634		4
+Denizkızı Meyhanesi	Merkez Balıkçılar Çarşısı, Cami Arkası Sk. No:7, Sarıyer	2905766	4116858	1	9
+Denizli Konağı	Meserret Yolu No:34, Merkezefendi	2908546	3777098	1	9
+Avis Denizli	Kayalık Cd. No:94/A, Pamukkale	2909237	3777627		9
+Denizaltı Balık	Sistem Emlak Karşısı, Gürselpaşa Mahallesi, Ali Bozdoğanoğlu Bulvarı, Seyhan	3528456	3701736	1	9
+Denizatı Eskihisar	3024. Sk. No:14, Gebze	2942802	4076972	1	4
+Denizcilik Fakültesi	Atatürk Cd. No:4, Karamürsel	2961988	4069557	11	9
+Denizci Hotel	Kurtuluş Caddesi 13, Sinop	3514904	4202448	4	9
+Denizaltı Cafe & Restaurant	İskele Tanju Okan Parkı No:56, Urla	2676848	3836522	2	9
+Cunda Deniz Restaurant	Ayvalık	2665827	3933172	1	4
+Elit Deniz Palamutbükü	Palamutbükü sok No:92, Datça	2750734	3667371	4	9
+Delikyol Deniz Restaurant	Turgutköy Köyü 7. Sok No:158, Marmaris	2813016	3672617	1	9
+Denizkızı Restaurant Pansiyon	CUMHURİYET KÜME EVLERİ NO331/1A, Marmaris	2809537	3664380	1	9
+Adrasan Deniz Hotel	Adrasan Mh. İbrahim Kaptan Cd, 114 Sk No:62, Kumluca	3045934	3631012	4	9
+DenizBank Fener Şubesi	Barınaklar Blv. No:14, Muratpaşa	3076366	3685148	12	9
+Deniz Yıldızı Restaurant	No:9, Kara Sk, Üsküdar	2905233	4105051	1	9
+Derin Deniz Otel	Karataş	3537690	3655647	4	4
+Deniz Otel Sığacık	162. Sk. No:6, Seferihisar	2678201	3818928	4	4
+Mavi Deniz Pide	Meryem Ana Cd. 165/A, Menderes	2701144	3806096	1	9
+Deniz Kızı Gümüldür	Meryem Ana Cd. No:35, Menderes	2703478	3805589	1	9
+Bitez Deniz Hotel	1308. Sk, Bodrum	2737991	3702758	4	4
+Ziraat Bankası Denizbostanlı	Cemal Gürsel Cd. No:99A, Karşıyaka	2709625	3845800	12	9
+Deniz Erkek Kuaförü	Hisariçi Mahallesi Gözen Sokak, Karesi	2788161	3965049	33	9
+Bodrum Denizciler Derneği	Barış Meydanı No:44, Bodrum	2742913	3703255	2	9
+DenizBank Saruhanlı Şubesi	7 Eylül Cd. No:17/A, Saruhanlı	2757357	3873513	12	9
+Gönen Deniz Pide	Başçeşme Cd, Gönen	2765387	4010221	3	9
+TED Denizli Koleji	Saruhan Mahallesi 1/1 Sokak No:5/A No:5/A 1, Merkezefendi	2897960	3779125	10	9
+Saklı Deniz Restaurant	Marmara Cd. No:160 D:A, Beylikdüzü	2864462	4096331		9
+Denizli İstek Okulları	737. Sk. No:13, Merkezefendi	2903060	3778815	10	4
+Deniz Kafe Muratli	Feyyaz Caglayan sokak no 15 c - 15/d- 17/a, Muratlı	2749730	4116953	1	9
+Hatay Ocakbaşı Denizli	Ulubatlı Hasan Cd. No:2/a, Pamukkale	2912291	3774118	1	9
+Lavin Otel Denizli	Lavin Otel, Atatürk Blv. No:33, Pamukkale	2915264	3773099	4	9
+Denizli Vergi Dairesi	Gazi Mustafa Kemal Bulvarı 82, Merkezefendi	2908486	3777881		9
+American Life Denizli	Sırakapılar Mah. 1583. Sk. Şafak iş merkezi, No:13/A, Merkezefendi	2908393	3777806	10	9
+Kartal Yuvası Denizli	1603. Sokak 20A, Merkezefendi	2908551	3777385	33	9
+Denizli American Culture	835. Sk. No:10 D:1-9, Merkezefendi	2908586	3777406	10	4
+Çamlık Denizli Kebapçısı	Çamlık Blv. no:62a, Pamukkale	2908658	3774753	1	9
+Papaganli Kunefe Denizli	Çamlık Blv. ada apt No 23 / A, Pamukkale	2908674	3774768	33	9
+Anadolubank Denizli Şubesi	İzmir Blv. No:51/B, Merkezefendi	2908932	3778706	12	9
+Denizli Çamlıca Restaurant	6616. Sk. no1/A, Pamukkale	2910781	3774828	1	4
+North Point Denizli	Fevzi Çakmak Blv. Yanyolu No:129, Pamukkale	2910044	3776615	4	9
+Avis Denizli Havalimanı	Cumhuriyet SB Mahallesi Denizli Çardak Havaalanı	2969012	3777370		9
+Park Dedeman Denizli	2394 Sok No: D:4, Pamukkale	2911835	3781408	4	9
+AKM Mobilya Denizli	Irlıganlı Cd. no:28, Pamukkale	2914670	3784896	33	9
+Deniz - Hakimin Yeri	Güvenlik Cd. No:87, Çankaya	3285353	3990015	1	9
+DenizBank Yenişehir Şubesi	İzmir-1 Cd. 24B, Çankaya	3285270	3992253	12	9
+Deniz Kalbi Restaurant	Batı, Sahil Blv. L iskelesi, İstanbul	2923935	4086803	1	9
+Çolaklar Deniz Mutfağı	Kılıç Cd. No:46, Tuzla	2930361	4081556	1	9
+Bostancı Deniz Restaurant	Altıntepe Mahallesi, Eski Bağdat Cd. Kasaplar Çarşısı No:4 D:4/A, Maltepe	2909673	4095271	1	9
+Deniz Konak Otel	Eski Rize Hopa Yolu No:94, Pazar	4088104	4118008	4	9
+Foca Denizkent Hotel & Cafe	140. Sokak 8, Foça	2674858	3865918	4	9
+Ayvalık Deniz Yıldızı Restaurant	A, Karantina Sk. No:5, Ayvalık	2669221	3932063	1	9
+Denizhan Rent A Car	incik Pinari Cad, Pınar Cd. No:19 no 19 No.19, Antalya	3082181	3692293		9
+Gümüldür Mavi Deniz Otel	Deniz Cd. No:28, Menderes	2701165	3805827	4	9
+Mavi Deniz Tip Merkezi	Şirinyer Nato Kavşağı, Mehmet Akif Cd. No:101, Buca	2714159	3839345	5	9
+Aras kargo Denizli TM	Denizli, Merkezefendi	2904770	3783250		9
+Özel Denizli Tekden Hastanesi	Karcı Yolu Caddesi 57, Merkezefendi	2906975	3778071	6	9
+VakıfBank Bereketli Denizli Şubesi	Adalet Mahallesi 10043 Sokak No:6/B Merkezefendi/Denizli	2903219	3777895	12	9
+Derya Deniz Balık Lokantası	Atlas Sk. No:27, Üsküdar	2901608	4102451	1	9
+Big Chefs - Denizli Şubesi	Çamlık Blv. No:76A, Pamukkale	2908713	3774568	1	9
+ProCut's Hair Art Denizli	Kınıklı mahallesi Bursa caddesi 6090 20100 Pamukkale/Denizli	2910305	3774735	33	9
+Vakıfbank Kınıklı Denizli Branch	Süleyman Demirel Cd. No: 52A, Pamukkale	2910924	3774433	12	9
+Denizli Özel Egekent Hospital	Sırakapılar, 495. Sk. No:27, Merkezefendi	2908165	3778110	5	9
+Tavuk Dünyası Denizli Forum	Doğan Demircioğlu Cd. No: 2 D:13, Pamukkale	2909081	3775397	1	9
+Denizli Corba ve Izgara Salonu	1925. Sk. No:1, Pamukkale	2909970	3777336	1	4
+Denizli Yaşam Bakım Merkezi	2045. Sokak 18, Pamukkale	2910093	3778902		9
+Ozel Denizli Hayvan Hastanesi	Pamukkale Blv. 13/A, Merkezefendi	2912370	3783071	33	9
+ÖZre Marine Services DenİZcİLİK A.Ş.	Akgül Sk. No:4/A, Tuzla	2929395	4084365		9
+Meşhur Denizli Kuzu Tandir	Çavuşbaşı Cumhuriyet Cd. No:78, Beykoz	2915837	4107334	1	9
+Mekvin Hotels Deniz Feneri Lighthouse	Çukurbağ Yarımadası Beyhan Cenkci Cad, Metin, Toker Sk No:54, Kaş	2958760	3619012	4	9
+Denizli Çamlık Özel Eğitim Okulu	Bahçeli Evler Caddesi 10, Merkezefendi	2903215	3777550	10	9
+Denizli İl Milli Eğitim Müdürlüğü	29 Ekim Blv. No:174/1, Merkezefendi	2904165	3777841		9
+Denizli Lider Arti Ozel Ogretimevi	Tuna Cd. No : 27/A, Merkezefendi	2902950	3778214	10	9
+Analog Plak & Kahve Evi Denizli	Kınıklı Cd. No:5, 20160, Pamukkale	2909321	3774591	2	9
+Yapı Kredi - Denizli Kınıklı Şubesi	Yunus Emre Mahallesi Süleyman Demirel Bulvari No:30/A Denizli	2910775	3774733	12	9
+Türkiye İş Bankası Sanayi Denizli Şubesi	İzmir Blv. No:135/1, Merkezefendi	2908118	3779408	12	9
+Garanti BBVA Denizli Sanayi Subesi	Garanti Bankası Sitesi Garanti Bankası Apartmanı, İzmir Blv. No: 181, Merkezefendi	2907961	3779615	12	9
+Ziraat Bankası Çınar/Denizli Şubesi	15 Mayıs Mahallesi Gazi Mustafa Kemal Bulvari No: 133 A 20150, Denizli	2908648	3777533	12	9
+Ziraat Bankası İstasyon/Denizli Şubesi	Topraklık Mahallesi Gazi Mustafa Kemal Bulvari No: 17 / 0 20010, Denizli	2908909	3778582	12	9
+Denizli Oto Ekspertiz Oto Kontrol	25. Sk. No:21/A, Merkezefendi	2908903	3779548	27	4
+Ziraat Bankası Çamlık/Denizli Şubesi	Mehmetçik Mahallesi Muammer Aksoy Caddesi No: 93 A 20150 Pamukkale, Denizli	2909078	3775547	12	9
+ADM Elektrik Dağıtım AŞ Denizli Bölge Müdürlüğü	Hasan Gönüllü Blv. No:17, Merkezefendi	2902323	3777761		9
+ODTÜ Geliştirme Vakfı Özel Denizli Okulları	4001. Sk. No:36, Merkezefendi	2901978	3777397	10	4
+Cleopatra Ink Tattoo and Piercing Denizli Studio	6037. Sk. No:1, Pamukkale	2909183	3774344		4
+Garanti BBVA Saltak Cad. Denizli Şubesi	Saltak Cd. No: 77/A, Merkezefendi	2908232	3777839	12	9
+Türkiye İş Bankası Saltak Caddesi Denizli Şubesi	Saltak Cd. No:46A, Merkezefendi	2908221	3778058	12	9
+DenİZlİ Modern İŞ MakİNelerİ OperatÖRlÜK Kursu	1546. Sk. No:5 D:1A, Merkezefendi	2907978	3777566	10	4
+Denizli Binbirbaskı Ozalit ve Dijital Baskı Merkezi	836. Sk. No:3/B, Merkezefendi	2908627	3777403		4
+Cundalı Yeşilköy - Balık Restaurant - Deniz Ürünleri - Meyhane	Yeşilköy Mahallesi, Çamözü Sok, Balıkçılar Çarşısı No:1, Bakırköy	2882148	4095761	1	9
+Deniz Otopark - Çukurova Havalimanı Otopark - Çukurova Havalimanı Otopark Ücreti	Cemal Gürsel Blv, Tarsus	3507500	3697740	16	9
+Denizbank	Aspendos Bulvarı Erüst İş Merkezi B Blok No.74/5, Muratpaşa	3074098	3688879	12	9
+Denizbank	509. Sk. No:2/11, Efeler	2784590	3783607	12	4
+DenizBank	Cumhuriyet Cd. No:33/A, Şehzadeler	2743164	3861631	12	9
+DenizBank	Kıbrıs Şehitleri Cd. No:57, Osmangazi	2906640	4019418	12	9
+DenizBank	"No 59A İÇ Kapı, No 1 K", Küçükçekmece	2877959	4099187	12	9
+DenizBank	Emrullah Efendi Cd. No:10, Lüleburgaz	2735473	4140632	12	9
+Denizbank	Yunus Emre Cd. No:97 /1, Odunpazarı	3052392	3977423	12	9
+DenizBank	Atatürk Blv No:103/A, Çankaya	3285449	3991940	12	9
+DenizBank	Yeni Bağdat Cd. No:605, Gebze	2943346	4080126	12	9
+DenizBank	Karabük Belediyesi Apartmanı, Menderes Cd. No:4/A	3261797	4119516	12	9
+DenizBank	Emniyet Cd. No:80, Haliliye	3881145	3717195	12	9
+Denizbalikevi	Hal Caddesi 12, Erdemli	3431091	3660930		9
+Denizciler	Uygunluk Sk. No:8, Altınordu	3787530	4098779	33	9
+Deniz Sitesi	İskele Mah.117.Sok. Burhaniye, Giresun	3843014	4090936	4	9
+Deniz Restaurant	Turizm Bulvarı Ekizoğlu İşhanı A Blok No:, D:5, Kemer	3055501	3654278	1	9
+Deniz Restaurant	Zafer Caddesi 6A, Alanya	3176774	3662308	1	9
+Deniz Restaurant	Marina Teos 4/15, Seferihisar	2678334	3819198	1	9
+Deniz Restaurant	Mareşal Fevzi Çakmak Sk. No:8, Yumurtalık	3579346	3677268	1	9
+Deniz Restaurant	Atatürk Caddesi 242, Konak	2713584	3843122	1	9
+Deniz Restaurant	Hürriyet Cd. no17, Pamukkale	2909695	3777603	1	9
+Meyhane Deniz	3053. Sokak 42, Çeşme	2629979	3832697	1	9
+Otel Deniz	Cunda Adası, Mevlana Cd. 2. Sk, Ayvalık	2666379	3933041	4	9
+Otel Deniz	Orta Asya Cd No:1, Pendik	2926095	4087658	4	9
+Deniz Cafe	Saray Yolu Sokak 4B, Sivas	3701620	3974812	2	9
+Deniz Cafe	İskele başı mevkii, Bulancak	3823338	4094033	2	9
+Deniz Pastanesi	Hastane Cd. NO:1, Keşan	2663217	4085147	33	9
+Deniz Pastanesi	103 Sk, Bolu	3157953	4074013	2	4
+Deniz simit	3805. Sk. No:44 D:b, Kepez	3065562	3690285	33	4
+Deniz Kafe	Fevzi Çakmak Cd. No:44, Fethiye	2909077	3661983	2	9
+Deniz Fotoğrafçılık	Fevzi Çakmak Blv. 25-27, Kırklareli	2722200	4173381		9
+Deniz Kuyumculuk	Hisar Caddesi 24, Manavgat	3144557	3678413	33	9
+Deniz İletişim	Necatibey Cd. Balıkçıoğlu İş Hanı 4/60, Çankaya	3285456	3992675	33	9
+Deniz Invest	225. Sokak 6, Alanya	3209824	3648629		9
+Denizhan Tantuni	Menderes mahallesi barboros hayrettin paşa cad Denizhan 2 Sitesi, Mezitli	3452828	3673827	1	9
+Deniz Restoran	Hürriyet Cd. No:274, Aliağa	2697779	3880973	1	9
+Deniz Restoran	Uğur Mumcu Cad No:3 Sokak:6, Dikili	2692981	3893660	1	9
+Denizkizi Pastaneleri	Toros Pasajı, Akdeniz Caddesi No:18	3462854	3679592	33	9
+Denizbank ATM	Mithatpaşa Cd. No:101, Salihli	2813669	3848509	13	9
+Denizkızı Anaokulu	Şht. Feridun Pözüt Cd. 27 A, Gaziemir	2713353	3831992	10	9
+Deniz Tattoo	Mehmet Akif Cd. Eroğlu İş Merkez No:6 no 4, Buca	2714809	3839324		9
+Deniz Dükkanı	Anadolu Cd. No: 548, Karşıyaka	2709641	3847807	33	9
+Denizspor Tesisleri	"Anafartalar Polis Merkezi Amirliği, Eşrefpaşa Caddesi 10", Karşıyaka	2709039	3845867		9
+Deniz Kıraathanesi	İnönü Caddesi 49, Çan	2705913	4002161	1	9
+Deniz Kırtasiye	Barbaros Cd. No:82/A, Küçükçekmece	2877833	4099139	33	9
+Deniz Akademi	Mevlana Mahallesi 832. sokak. no:28 kat:1-2-3, Gaziosmanpaşa	2891260	4108469	10	9
+Salon Deniz	Güneş Sk. No:77, Turgutlu	2770488	3849384	33	9
+Deniz Kebap	Salacak Mh Harem İskelesi Caddesi, Çiçekçi Sk. No:22, Üsküdar	2901587	4101281	1	9
+Ay Deniz	Kula	2864231	3854038	10	4
+Deniz Bahçe	Aktoprak Cd. No: 26/1, Beylikdüzü	2863509	4096417		9
+Farukgüllüoğlu Denizli	Menderes Bulvarı 87, Merkezefendi	2907006	3780743	33	9
+Route Denizli	Fatih Sultan Mehmet Bulvarı 12A, Merkezefendi	2904565	3775684	2	9
+Route Denizli	Fatih Sultan Mehmet Bulvarı 12A, Merkezefendi	2905273	3775476	2	9
+Denizkent Gayrimenkul	234. Sk. no:7, Esenyurt	2868891	4102147		4
+Deniz Börek	Cemil Meriç Sk. 29/A, Üsküdar	2903423	4102723	33	9
+Deniz Lokantasi	Akbaba Cd. 6 1/A, Beykoz	2908816	4114841	1	9
+İstikbal Denizli	Süleyman Demirel Bulvarı 42, Pamukkale	2910845	3774543	33	9
+Denizli Çarşısı	Gazi Mustafa Kemal Blv, Merkezefendi	2908578	3777747		9
+Yaşamevim Denizli	Saraylar Mahallesi 2.Ticari Yol No:22 Merkezefendi Denizli	2908580	3778440		9
+Denizli Defterdarlığı	1583. Sk. No:7, Merkezefendi	2908378	3777846		4
+Denizli Reklam	Altıntop, 1324. Sk. No:18, 20010 Denizli Merkez, Merkezefendi	2908496	3777132		9
+Timeout denizli	2584. Sokak 41A, Pamukkale	2908982	3775279	2	9
+Modalife Denizli	3376. Sk. No:2, Pamukkale	2910492	3775276	33	4
+Tespo Denizli	Çal Cd. No:111, Merkezefendi	2910293	3779816	33	9
+Denizati Cicekcilik	Ahmet Hilmi Nalçacı Cd. 63/C, Selçuklu	3249237	3788568	33	9
+Denizli----baklan	Baklan	2960507	3797736		4
+Deniz Butik	Bağdat Caddesi 165/c, Maltepe	2910089	4095292	33	9
+Deniz Kozanlı	Balgat Mah Ceyhun Atuf Kansu Cd. &, 1368. Sk. No:4, Çankaya	3281869	3989806	1	9
+Atagem Denizcilik	Mustafa Kemal Cd. NO: 10 KAT: 2, Tuzla	2929550	4084420		9
+Denizkaya Turizm	Sanayi Caddesi 11, Çiftlikköy	2943346	4068397		9
+Denizatı Konutları	2407. Sk. No:13, Çayırova	2941525	4082615		4
+Deniz Tesisleri	Set Yolu Cd, Samandağ	3597240	3603185	4	9
+Deniz Kulübü	100. Yıl Gezi Yolu Sk. No:51, Zonguldak	3179224	4146581	1	9
+Port Villa Deniz	8000 Sk Port Evleri D:34/43, Çeşme	2637684	3826163	4	9
+Denizkabuğu Hotel Alaçatı	12080. Sokak 6, Çeşme	2637096	3827787		9
+DenİZ Cafe Beach	Sarımsaklı Sahil, Ayvalik	2667365	3926746	2	9
+Askeri Deniz Müzesi	Fetvane Sokak 31, Çanakkale	2639915	4014848	21	9
+DenizBank Ezine Şubesi	Atatürk Cd. No:29, Ezine	2634006	3978646	12	9
+Deniz Veteriner Kliniği	Mustafa Kemal Atatürk Cd No:150/A, Tepebaşı	3051091	3977567	33	9
+Hotel Mavi Deniz	60 Evler Cd, Marmaris	2824832	3677805	4	9
+Ozel Marmaris Denizcilik	170. Sk. No:25, Marmaris	2825529	3684958	10	4
+Datça Deniz Otel	Atatürk Caddesi 4, Datça	2768732	3672358	4	9
+Mavi Deniz Selimiye	Sığliman sokak NO:12 Kapı NO:A, Marmaris	2808608	3671554	4	9
+Deniz Restaurant Cafe	Kömürlük Cd, Demre	2997747	3622097	1	9
+DenizBank Uncalı Şubesi	Gazi Mustafa Kemal Blv. No:78, Konyaaltı	3062607	3688408	12	9
+Mavi Deniz Otel	Bülent Ecevit Cd. no : 9, Kemer	3055058	3666971	4	9
+Bay Deniz Kokoreç	Deniz Cd. No: 54/A, Kemer	3056731	3659880	3	9
+Denizbank Branch Yüzüncüyıl	Yener Ulusoy Blv. 11/C, Muratpaşa	3069629	3689150	12	9
+Deniz Büber Kuyumculuk	Bülent Ecevit Blv. 127/C, Muratpaşa	3077015	3685766	33	9
+Deniz Kuvvetleri Komutanlığı	"İnönü Bul, Kızılay, Çankaya, Ankara"	3284692	3991359		9
+DenizBank Kepez Şubesi	Yeşilırmak Cd. No:11A, Kepez	3071498	3691510	12	9
+DenizBank Alanya Şubesi	Atatürk Blv. No:89A, Alanya	3199047	3654572	12	9
+Murat Deniz Malzemeleri	72. Sk. Atay Apt No:4 C B blok, Silifke	3393668	3638043	33	9
+Deniz Yildizi Restaurant	Serasker Cd. no:6, Kadıköy	2902500	4099013	1	9
+Deniz Yıldızı Restaurant	Sahil Parkı, sahil parkı D:9, Arsin	3993891	4095641	1	9
+Deniz Balık Evi	1501. Sk. No:1, Manavgat	3145103	3678024	1	4
+Deniz Balık Evi	D010 No:59, Ordu	3754280	4102161	1	4
+Deniz Sürücü Kursu	54. Sk. No:8/D, Gaziemir	2712628	3832016	10	4
+DenizBank Gaziemir Şubesi	Akçay Caddesi 216, Gaziemir	2713623	3832646	12	9
+Deniz Anaokulu Narlıdere	Edipbey Sokak 21, Narlıdere	2700005	3839391	10	9
+DenizBank Güzelyalı Şubesi	Mithatpaşa Cd. No:1032/A, Konak	2708693	3839768	12	9
+Denizatı Holiday Village	Meryem Ana Cd. No:19, Menderes	2703869	3805543	4	9
+Yeni Denizkızı Sitesi	Adnan Kahveci Caddesi 107, Kuşadası	2726429	3775573	4	9
+DEU Denizcilik Fakültesi	Buca	2720163	3836903		4
+DenizBank Bostanlı Şubesi	Şht. Cengiz Topel Cd. No:24A, Karşıyaka	2709313	3845918	12	9
+Deniz Kent Restaurant	2043. Sk. No:9, Karşıyaka	2707663	3846748	1	4
+Denizpark Cafe ve Restaurant	Hasan Ali Yücel Blv. No:39, Karşıyaka	2709707	3845294	2	9
+DenizBank Aliağa Şubesi	Kültür Mah. Demokrasi Meydanı No:1 35800, Aliağa	2697322	3880144	12	9
+Çandarlı Deniz Restaurant	Cumhuriyet meydanı, Cumhuriyet Myd. no.1, Dikili	2692982	3893666	1	9
+Deniz Güzellik Merkezi	Pamukçu Apart, Işık Cd. D:5, Artuklu	4071838	3732576	33	9
+Deniz Tatar Borekcisi	Birleşmiş Milletler Cd. 46-1, Konak	2712786	3841136	1	9
+Deniz Elektrik Bodrum	Türkkuyusu Caddesi 11, Bodrum	2743281	3703879	33	9
+Kuaför Kubilay Deniz	Mimar Sinan Cd. No:32/D, Nazilli	2832776	3791800	33	9
+Özel Deniz Anaokulu	270. Sk. No:29, Akhisar	2784921	3892655	10	4
+DenizBank Ödemiş Şubesi	Kayalı Sk. No:2, Ödemiş	2797034	3822769	12	9
+DenizBank Sarayköy Şubesi	Şht. Astsubay Ömer Halisdemir Cd No:3, Sarayköy	2892542	3792339	12	9
+Amatör Denizcilik Federasyonu	İstasyon Cad. No:16/A Kat:2, Yeşilyurt-Bakırköy	2883656	4096404		9
+DenizPark Kır Bahçesi	Toygar Mahallesi, Karesi	2788973	3966367	2	9
+Denizgülü Balık Restaurant	Halitpaşa Cd. No:37, Mudanya	2888522	4037671	1	9
+Deniz Kabuğu Anaokulu	Sedat Simavi Sokak 28, Bakırköy	2887376	4099185	4	9
+Denizatı Camping - Plaj	Kapaklı Köyü, Armutlu Gemlik Yolu Üzeri, Yalova	2900240	4047043		9
+Citroen Coşkunlar Denizli	Menderes Blv. No:224, Merkezefendi	2906251	3781468	33	9
+yogakioo institute denizli	52. Sk. no19, Merkezefendi	2903149	3776691		4
+Denizli Adalet Sarayı	D:No:1, 29 Ekim Blv. Denizli Adalet Sarayı, Merkezefendi	2903483	3777804		9
+Limon Gayrimenkul Denizli	Limon Gayrimenkul, 51. Sk. No:23 kat 1 daire 2, Merkezefendi	2904461	3777832		9
+Denizli Diva Konutları	Denizli Diva Konutları, 3131. Sokak 23, Merkezefendi	2904803	3780040		9
+Denizbank Kırklareli Şubesi	Kalender Apartmanı, Fevzi Çakmak Blv. No:30A, Kırklareli	2722116	4173403	12	9
+DenizBank Silivri Şubesi	Piri Mehmet Paşa Başkomutan Caddesi 43/A, İstanbul Cd. No:8/A, Silivri	2824409	4107491	12	9
+Yalıköy Deniz Otel	Kumsal Sokak No.22/1, Çatalca	2830583	4148140	4	9
+Deniz Houses Hotel	Çayıroğlu Sk. No:16, Fatih	2897419	4100276	4	9
+DenizBank Kocamustafapasa Subesi	Yeni Camii Cd. No:24, Fatih	2897185	4101556	12	9
+Denizciler İş Merkezi	Ord. Prof. Dr. Fahrettin Kerim Gökay Cd. No:18, Üsküdar	2904367	4102074		9
+Deniz İş İlkokulu	Alaattin Yavaşça Sk. 7/2, Üsküdar	2903231	4101377	10	9
+İstanbul Deniz Müzesi	Cezayir Caddesi 3, Beşiktaş	2900564	4104176	21	9
+Katılımevim Denizli Şube	Cumhuriyet Cd. No: 8, Merkezefendi	2908755	3778588		9
+Holly Stone Denizli	Çamlık Blv. No:41/A, Pamukkale	2908738	3774564	1	9
+Denizli Beyaz Kalem	Hüseyin Yılmaz Cd. No:84, Pamukkale	2909449	3774136	10	9
+Denizli Çamlık Parkı	Pamukkale	2908908	3774051	20	4
+Denizli Devlet Tiyatrosu	Pamukkale Üniversitesi Kınıklı Yerleşkesi	2909905	3774009		9
+Chef Döner Denizli	6061. Sokak 3, Pamukkale	2909612	3774384	2	9
+Kızgın Döner Denizli	6059. Sk. No: 4B, Pamukkale	2909659	3774366	1	4
+Denizli Alo 124	Yeniyol Bulvari No 72 Bağbaşı/ Denizli Denizli, Pamukkale	2911034	3774368	1	9
+ZeytİNkÖY Mahallesİ (DenİZlİ)	Yıldırım Beyazıt Caddesi 14, Pamukkale	2912180	3773986		9
+Denizbank Genel Müdürlük	Büyükdere Caddesi 141, Şişli	2901071	4106951		9
+Yeniköy Deniz Restaurant	Köybaşı Caddesi 7/a, Sarıyer	2907078	4112188	1	9
+KOSGEB Denizli Müdürlüğü	Merkez Efendi Cd. No:30, Merkezefendi	2907924	3778573		9
+Denizli Ticaret Borsasi	Kayalık Cd. Uluçarşı İş Merk D:3, Pamukkale	2908632	3778253		9
+Paribu Cineverse Denizli	Sanat Merkezi, Merkezefendi	2908603	3777494	25	9
+Denizli Kent Müzesi	Denizli Kent Müzesi, Merkezefendi	2908515	3778004	21	9
+DenizBank Saltak Şubesi	Şht. Şükrü Sk. No:10A, Merkezefendi	2908320	3777972	12	9
+Armoni Çiçekçilik/Denizli	Lise Caddesi 75A, Merkezefendi	2908275	3776860	33	9
+Adal Eğitim Denizli	854. Sokak 12, Merkezefendi	2908546	3777336		9
+Denizli Büyükşehir Belediyesi	Lise Caddesi 2, Merkezefendi	2908679	3777335		9
+Denizli Değişim Kurs	837. Sk. No :10 Kat :5, Merkezefendi	2908672	3777438	10	9
+Denizli Ptt Basmudurlugu	Çınar Sokak, Merkezefendi	2908661	3777605	23	9
+Grand Denizli Otel	Cumhuriyet Cd. No:6, Merkezefendi	2908793	3778553	4	9
+Denizli Express Bilişim	767. Sokak 1A, Pamukkale	2908894	3777501	33	9
+Meşhur Denizli Kebapçısı	Halk Cd. No:22, Pamukkale	2908985	3778328	1	9
+Denizli Ugur Kurs	6212. Sk. 25/B, Pamukkale	2909440	3775166	10	4
+Luuq Coffee Denizli	Ulus Cd. No: 120 Zemin Kat, Pamukkale	2909210	3775237	2	9
+AVVA Denizli Çamlık	Mehmetçik Mahallesi Doğan Demircioğlu Caddesi No:2, Denizli	2909111	3775440	33	9
+Denizli Arma Restoran	3375. Sk. 32/A, Pamukkale	2909169	3775679	1	4
+Balkon Cafe Denizli	Çınar Sokak 7A, Merkezefendi	2909597	3777786		9
+Denizli Gelişim Koleji	Saruhan Mahallesi 12200 Sokak Numara 2, Pamukkale	2912403	3778775	10	9
+Denizli Detay Yapı	2464. Sokak No:7,Sümer Mahallesi, 20020 Denizli Merkez, Merkezefendi	2909634	3779298	33	9
+Fadul Deniz Sofrası	Söylemez Sk. no:2, Meram	3248961	3786522	1	9
+Denizli İhracatçılar Birliği	246. Sokak 8, Pamukkale	2915181	3781140		9
+Denizli Seviye Okulları	108. Sokak, Merkezefendi	2911375	3781628	10	9
+Denizli Laodikya Kilisesi	Servergazi, Sümbül Sk. No:1, 20040 Denizli Merkez/Denizli, Merkezefendi	2911118	3783484	9	9
+Ruuby Club Denizli	Korucuk, 20180, Pamukkale	2914734	3784970		9
+Beyrani Denizli Kebabı	Pamukkale	2911906	3791951	1	4
+DenizBank Isparta Şubesi	Hacı İbrahim Parlar Cd. No:14, Isparta	3055145	3776601	12	9
+DenizBank Konya Şubesi	Ahmet Hilmi Nalçacı Cd. No:96, 42060, Selçuklu	3249623	3788924	12	9
+DenizBank Eskişehir Şubesi	no:, Cengiz Topel Cd. No:8, Tepebaşı	3051818	3977725	12	9
+DenizBank Etimesgut Şubesi	İstasyon Cad. 3/A, Etimesgut	3266765	3994787	12	9
+Ankara Deniz Yıldızı	2753. Cd. No:37, Çankaya	3269524	3987288	1	4
+DenizBank Barkal Şubesi	Yeşiloba Yeşiloba Mah. Turan Cemal Beriker Bulvarı Adana İş Merkezi A, Seyhan	3525305	3699653	12	9
+DenizBank Gölbaşı Şubesi	Bahçelievler Mahallesi Ankara Cad, 277. Sk. No:1-A D:B, Gölbaşı	3280713	3979156	12	9
+Deniz Spor Kulübü	Şht. Gönenç Cd. 16/B, Çankaya	3284572	3992472	24	9
+Denizatı Cafe & Pub	Hasanağa caddesi, Gemlik	2911428	4045825		9
+Delta Marin Denizcilik	Tersaneler Caddesi Nuh Sanayi Sitesi No:31/1, Tuzla	2928120	4083239	33	9
+DenizBank Orhangazi Şubesi	Garaj Sk. No:26/A, Orhangazi	2931013	4048970	12	9
+Turgut Reis Denizcilik	Sahil Blv No:191, Tuzla	2929491	4084851	10	9
+Deniz Köşkü Darıca	Bayraktepe Otobüs Durağı, Eski Hükümet Cd, Darıca	2938824	4075430	1	9
+DenizBank Küçükyalı Şubesi	Bağdat Cad. No:183A, Maltepe	2911260	4094436	12	9
+Denizin İncileri Anaokulu	No:, Dumlupınar Sk. No:11, Ataşehir	2911658	4098251	10	9
+DenizBank Keçiören Şubesi	Nuri Pamir Cd. No:8/13 Gazino, Keçiören	3286622	3999873	12	9
+Yenimahalle Deniz Restoran	İpsi̇z Recep Caddesi̇, Karasu	3065000	4112661	1	9
+Ballıbaba Dondurma Denizevleri	206. Sk. No:3, Atakum	3629542	4132991	33	4
+Samsu Börek Denizevleri	Alaçam Cd. No:8/1, Atakum	3630799	4132610	1	9
+Gaziantep Deniz Çiçek	102234 Nolu Cd Güneykent 500 Evler Yenişehir Sitesi Onkoloji kavşağı, Şahinbey	3731823	3702573	33	9
+Denizci Cafe & Restaurant	Liman Sokak 18, Ayancık	3460112	4194626	1	9
+Denizkuşu Kır Düğün Salonu	Kore Kahramanlar Cd. No:125, Gelibolu	2665416	4041192		9
+Denizkızı Restaurant & Butik Pansiyon	Karaburun Caddesi 19A	2651308	3863660	1	9
+Kaynarpınar Deniz Restaurant Cafe	Kaynarpınar, Karaburun	2656844	3856089	1	9
+Deniz Yıldızı Ada Evi	Uğurlu Küme Evler 203, Gökçeada	2570633	4012531	4	9
+Denizbank Çanakkale Barbaros Şubesi	Atatürk Cd. No:194/1, Çanakkale	2640812	4013863	12	9
+2 Deniz Suites Restaurant	Kızılyer Sok. 123/1, Marmaris	2808381	3665990	1	9
+Deniz Yıldızı Pansiyon Selimiye	Bük Sokak, Marmaris	2810080	3670521	4	9
+Derya Deniz Balık Evi	1342. Sk. 4/B, Muratpaşa	3071360	3688646	1	4
+Denizbank Antalya Pazar Şubesi	Ali Çetinkaya Cd. No:9, Muratpaşa	3070845	3688789	12	9
+Denizim Et Balık Evi	Yunus Emre Caddesi 83, Muratpaşa	3072477	3690044	1	9
+Kuaför Mert Deniz Yılmaz	Yenişehir	3457383	3677464	33	4
+Deniz Er Eğitim Taburu	Karabağlar	2708172	3839034		4
+Bodrum Denizcilik Meslek Yüksekokulu	Bodrum	2735477	3703191		4
+Deniz Beach Restaurant and Bar	Şah Cd, Bodrum	2737428	3702731	1	9
+Denizbank Girne Bulvari Subesi	Girne Blv No:195/D, Karşıyaka	2710936	3846664	12	9
+Deniz Çadır Karavan Kamp	Bademli 38. Sokak No:16, Dikili	2682445	3903785		9
+Arkas Deniz Tarihi Merkezi	80. Sk. No:28, Bornova	2722005	3846351	21	4
+VakıfBank Sarayköy Denizli Şubesi	Turan Mahallesi Cumhuriyet Caddesi No:7/A, Sarayköy	2892312	3792463	12	9
+Deniz Yıldızı Balık Restoran	Şht. Birol Koç Cd. 109 A, Altıeylül	2788744	3962506	1	9
+Daksar Denizde Arama Kurtarma	Münir Nurettin Selçuk Cd. No:34726 no 21, Kadıköy	2904020	4097825		9
+Mavi Deniz Kafe ve Atölye	Trakya Apartmanı Dış Kapı (dükkan) Mavi Deniz Kafe, Uğur Mumcu Cd., Süleymanpaşa	2749408	4096997	2	9
+Denizli Harmony Düğün Salonları	Denizli Aydın Yolu No:14, Merkezefendi	2904081	3783994		9
+Akbank Denizli Sanayi Şubesi	Akçeşme Mahallesi Menderes Bulvari No:93, Denizli	2907063	3780748	12	9
+Denizli Lider Çocuklar Anaokulu	55. Sk. No:4, Merkezefendi	2904468	3776090	10	4
+Denizli Özel Sağlık Hastanesi	3007. Sokak 23, Merkezefendi	2904417	3777428	5	9
+Denizli Bereketli Hafız İHO	Şehit Er Ali Fuat Us Caddesi, Merkezefendi	2904439	3777919	10	9
+Deniz Kızı Balık Restaurant	Çakmaktaşı Sk. No:5 No:3, Fatih	2896500	4100409	1	9
+Uzm. Dr. Deniz Heppekcan	Fener Kalamış Cd. No:14 Kat:6 Daire:11, Kadıköy	2904122	4098059	6	9
+Bilimsel Denizcilik Eğitim Merkezi	Hasanpaşa Mahallesi KURBAĞLI DERE CAD, Şair Sururi Sk. No:14, Kadıköy	2903614	4099379	10	9
+Denizbank Kadikoy Rihtim Subesi	Albay Faik Sözdener Cd. No:13, Kadıköy	2902228	4098984	12	9
+Deniz Nadide Duru Breakfast	Gürbüztürk Sok. No:29/B, Kadıköy	2902266	4098436	1	9
+Deniz Temiz Derneği Turmepa	Aziz Bey Sk. No:1, Üsküdar	2903723	4103167		9
+Fatima 1932 Deniz Müzesi	Beşiktaş Cd	2900541	4104160	1	9
+Denizli Orman Bölge Müdürlüğü	Hüseyin Yılmaz Cd. No:108, Pamukkale	2909075	3773652		9
+Gül Residence Plus Denizli	6073. Sokak 1, Pamukkale	2909545	3774517	32	9
+Denizli Final Kurs Kampüs	Yunus Emre Caddesi 111, Pamukkale	2910938	3774294	11	9
+Denizli İl Sağlık Müdürlüğü	Şehit Albay Karaoğlanoğlu Caddesi 2, Tavas	2907790	3778279		9
+VakıfBank Saltak Denizli Şubesi	Sırakapılar Mahallesi Saltak Caddesi No:42/A, Merkezefendi	2908250	3778082		9
+Güven Sürücü Kursu Denizli	15 Mayıs Mh. 560. Sok. Ft İş Merkezi B Blok Kat 2, Pamukkale	2908617	3777796	10	9
+YDS Academy Denizli Şubesi	Merkez Bankası Karşısı, Gazi Mustafa Kemal Bulvarı Evran Urhan İş, Pamukkale	2908570	3777731	10	9
+Karaca Denizli Çarşı Mağazası	Selçuk Cd. No:5A/1, Merkezefendi	2908350	3778417	33	9
+Denizli Sorisa Spor Merkezleri	Çaybaşı Cd. No:32, Merkezefendi	2908468	3777453	24	9
+Denizli İl Halk Kütüphanesi	892. Sk. No:3 D:3, Merkezefendi	2908924	3777237	26	4
+BBP Denizli il başkanlığı	3370. Sokak 6, Pamukkale	2909338	3775974		9
+GSB Denizli Gençlik Merkezleri	İstiklal Caddesi 164, Pamukkale	2910032	3776415	24	9
+Denizli Çal Devlet Hastanesi	Çal	2939246	3808170		4
+Denizbank Baraj Yolu Subesi	Sümer Mah. Bülent Angın Blv, Baraj Cad. No:85A, Seyhan	3531485	3702295	12	9
+Dicle ve Fırat Deniz Ürünleri	BALIKÇILAR ÇARŞISI, Turgut Özal Blv. NO:74/B, Kartal	2918967	4088691	1	9
+Denizbank ATM - Ostim Şubesi	100. Yıl Blv No:58, Yenimahalle	3274646	3996796	12	9
+Keçiören Belediyesi Deniz Dünyası	Dr. Besim Ömer Cd. 54. Sk, Keçiören	3287344	3997570	32	9
+Denizbank Bosna Caddesi Şubesi	Yeni Bosna Cd. NO:21, Adapazarı	3039400	4077525	12	9
+Arsuz Deniz Aile Pansiyonu	31. Sk. No:15, Arsuz	3589741	3641522	4	4
+Denizbank Samsun Ellialtılar Branch	İstiklal Cd. No:158A D:1, İlkadım	3634082	4128063	12	9
+Denizbank Batman Diyarbakır Caddesi	Turgut Özal Bulvarı 287, Batman	4113016	3789869	12	9
+Ala Deniz Butik Otel Saros	Gökçetepe Mevkii, Saros Körfezi, Keşan	2662551	4066723	4	9
+Ozel Doga Denizcilik ve Gemiadamlari Kursu	4706. Sk. No:19, Akdeniz	3462808	3679807	10	4
+Denizbank Mersin Serbest Bölge Branch	Adres, Karaduvar Mah. Serbest Bölge 3, Cad No:9/E, Akdeniz	3466767	3681536	12	9
+Deniz Tuzzu Balık Restaurant Mersin	Adnan Menderes Bulvarı 24, Mezitli	3454897	3675834	1	9
+Bademli Mehmet Ertugrul Denizolgun Ilkokulu	11. Sk. No:28/2, Dikili	2682122	3902637	10	4
+Deniz Cafe Aile ve Çay Bahçesi	Şehzadeler	2742873	3861515	2	4
+Ziraat Bankası Kale/Denizli Şubesi	Cumhuriyet Mahallesi İstiklal_1 Bulvari No: 20 20570 Kale Denizli	2884496	3744378	12	9
+Arap Sukru Deniz Tabagi Restaurantlari	Sakarya Cd. no:17, Osmangazi	2905650	4018848	1	9
+DenizBank Bursa Küçük Sanayi Şubesi	Nilüfer Cd. No:4/3	2893899	4021046	12	9
+Denizli İl Sosyal Güvenlik Müdürlüğü	Hasan Gönüllü Caddesi No:9, Merkezefendi	2903057	3777770		9
+Ziraat Bankası Bereketli/Denizli Şubesi	Adalet Mahallesi Hasan Gönüllü Bulvari No: 30 20040 Merkezefendi, Denizli	2902637	3777879	12	9
+Denizli Bahcesehir Koleji Ilkogretim Okulu	4030 Sk No:1, Merkezefendi	2901542	3777233	10	4
+Ziraat Bankası Çameli/Denizli Şubesi	Yeni Mahallesi Cumhuriyet Meydanı No: 31 / 1 20980 Çameli Denizli	2934458	3707613	12	9
+Ziraat Bankası Acıpayam/Denizli Şubesi	Aşağı Mahallesi Atatürk Bulvari No: 11 / 1 20800 Acıpayam Denizli	2935054	3742737	12	9
+Denizli Gençlik ve Spor İl Müdürlüğü	Hüseyin Yılmaz Caddesi 53, Pamukkale	2909831	3774359		9
+Alaçatı Garden Denizli Düğün Salonları	Acıpayam Blv. No:46, Pamukkale	2912306	3773350		9
+QNB Finansbank Denizli Sanayi Şubesi	Örnek Cd. No:169, Merkezefendi	2907874	3779721	12	9
+Denizli HDC Saç Protez Merkezi	Gazi Mustafa Kemal Bulvarı 112, Merkezefendi	2908659	3777528	33	9
+Denizli Limit Özel Öğretim Kursu	Çalışkan İş Merkezi, Gazi Mustafa Kemal Blv. No:135, Merkezefendi	2908656	3777522	10	9
+Denizli Esnaf Ve Sanatkarlar Odaları Birliği	Esnaf Sarayı, K:4, 832. Sk. No:2, Merkezefendi	2908675	3777490		9
+Denizli Ata Sigorta Aracılık Hizmetleri	Cumhuriyet Cd, Merkezefendi	2908678	3778741		9
+Garanti BBVA Camlik Denizli Subesi	İncilipınar Cd. No:8/A D:1/B, Pamukkale	2909271	3775489	12	9
+AK Parti Denizli İl Başkanlığı	Fevzi Cakmak Bulvarı 98, Pamukkale	2909796	3777708		9
+Ziraat Bankası Çivril/Denizli Şubesi	Saray Mahallesi Cumhuriyet Caddesi No: 79 20600 Çivril Denizli	2973853	3829672	12	9
+Deniz Lazer Epilasyon ve Guzellik Salonu	İsmet Paşa Cd. No:36/1, Karaman	3321487	3718317	33	9
+DenizBank Adana Ticari Merkez Subesi	Atatürk Cad. Semih Rüstem İş Merkezi B Blok No:18/1 D:301, Seyhan	3532450	3699570	12	9
+Dr. Dt. Seda Deniz Kalkan	Mercan Apt, 1441. Cd. No:5/13, Çankaya	3281059	3990800	6	9
+DenizBank Kayseri Eski Sanayi Subesi	Osman Kavuncu Blv. No:82, Kocasinan	3547356	3872297	12	9
+Çankaya Emlakçı Re/Max Deniz	Nenehatun Cd No:124 No:4, Çankaya	3286835	3989339		9
+Denizyildizi Ozel Egitim ve Rehabilitasyon Merkezi	Güleryüz Sk. NO:23 KAT.1, Ümraniye	2910635	4102423	10	9
+Deniz Nadide Duru Alacati Boutique Hotel	Cumhuriyet cd No:24/A, Çeşme	2637592	3828307	4	9
+Denizkızı Pet Market & Shop Mersin Mezitli	Cengiz Topel Cd. hilal sitesi altı a blok, Mezitli	3453978	3674809	33	9
+Caferli Koyu N. Deniz Kahvaltı Evi	Mahallesi Cami, Davutlar Caddesi 25A, Yunusemre	2731738	3775806	1	9
+Deniz Sound Oto Aksesuar ve Ses Sistemleri	Ünal Toksöz Cd. No:28A, Yatağan	2813666	3733981		9
+Ziraat Katılım Bankası - Sanayi Denizli Şubesi	Akçeşme Mahallesi 2002. Sokak No:1, Denizli	2907226	3780627	12	9
+Hermosa Spa Servergazi - Denizli Masaj Salonu	Fatih Sultan Mehmet Blv. No: 17, Merkezefendi	2905016	3775491	33	9
+Kalabalik Et Balik Deniz Urunleri Restorani	658. Sk. No:3 D:1A, Merkezefendi	2902749	3779449	1	4
+Op. Dr. Fahri Karaca - Denizli Sünnet	6016. Sk. no:10 Kat:1, Pamukkale	2908847	3774515	6	9
+Özel Safir Denizli Kız Öğrenci Yurdu	Yunus Emre Cd. No. 111/A, Pamukkale	2910927	3774303	4	9
+ITU Gemi Insaati ve Deniz Bilimleri Fakultesi	İTÜ Ayazağa Kampüsü Maslak Gemi İnşaat, Sarıyer	2902729	4110275	11	9
+Denizli Organize Sanayi Bolgesi Sanayicileri Vakfi	Yaşar Özcan Cd. No:1, Honaz	2924592	3780635		9
+Denizli Gumruk Mudurlugu Organize 2. Kisim	Ali Rıza Öztürk Cd. No:3, Honaz	2924327	3780410		9
+Special Eryetişir Reis Denizcilik Meslek Lisesi	E-5 Yanyolu No:10, Pendik	2924099	4088620	10	9
+Limon Ağacı Restoran Kadınlar Denizi Cafe & Bar	Muharrem Candaş Sokak 8, Kuşadası	2724359	3784454	2	9
+Özel Deniz Yıldızı Özel Eğitim ve Rehabilitasyon Merkezi	372/14. Sk. No:20, Bornova	2721198	3844844		4
+Bursa Osmangazi Öğretmen Mehmet Ali Deniz İlkokulu	2. Derman Cd. No:169, Osmangazi	2907378	4024988	10	9
+Su Dünyası Spor Kulübü Denizli Yüzme Kursu	Fatih Sultan Mehmet Blv. No:17/1, Merkezefendi	2905013	3775488	24	9
+Ahmet Yesevi Denizli Anadolu Imam Hatip Lisesi	Fatih Sultan Mehmet Caddesi 12, Merkezefendi	2902761	3777756	10	9
+Özel Mercan Denizcilik ve Gemi Adamları Eğitim Merkezi	Kemankeş Cad., Karaköy Murat Han 15/B, Beyoğlu	2897636	4102214	10	9
+Aras Kargo Akdeniz Bölge Müdürlüğü Denizli Lokasyonu	Saraylar Mahallesi Durmuş Çoban İş Merkezi No:1 Kat 5 Merkez/Denizli	2908600	3778490		9
+Fitgoo Dijital Medya - Denizli Sosyal Medya Ajansı	Sırakapılar 1521. Sokak Bermant İş Merkezi No:43/2 Kat:3, Merkezefendi	2908327	3777657		9
+Denizli İl Gida Tarim Ve Hayvancilik Müdürlüğü Lokali	Denizli Tarim Il Mudurlugu, İncilipınar Caddesi 2, Pamukkale	2909861	3776414		9
+Denizli Çivril Şehit Hilmi Öz Devlet Hastanesi	Yukarı Mah. Cumhuriyet_6 Cad. No:383 Çivril/ DENİZLİ	2974067	3830875	5	9
+Deniz Edirne Tava Ciger Sari Et Hamburger Restorant	Büyük Cami Mahallesi Zanatkarlar Caddesi Efes Bulvarı No:50 iç kapı, Keşan	2662033	4085840	1	9
+Özel Denizkızı Akademi Bilim Sanat ve Dil Eğitim Merkezi	Şht. Feridun Pözüt Cd. No:26/A, Gaziemir	2713453	3831984	10	9

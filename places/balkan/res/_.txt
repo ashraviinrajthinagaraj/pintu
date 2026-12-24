@@ -1,0 +1,401 @@
+#3_38_80 3_39_80 3_39_79 3_40_79 3_42_85 3_36_87 3_37_84 3_40_80 3_41_80 3_38_82 3_39_82 3_40_81 3_41_84 3_42_84 3_38_81 3_38_83 3_31_89 3_39_81 3_41_81 3_42_81 3_40_82 3_40_84 3_41_82 3_42_82 3_43_82 3_42_83 3_39_83 3_39_84 3_41_85 3_38_84 3_35_88 3_45_84 3_43_85 3_35_86 3_37_89 3_36_85 3_35_87 3_34_87 3_38_88 3_34_89 3_38_85 3_37_85 3_39_85 3_37_87 3_44_82 3_43_83 3_41_83 3_36_89 3_36_88 3_40_85 3_36_84 3_39_86 3_33_89 3_36_90 3_45_82 3_43_84 3_38_87 3_38_89 3_44_84 3_40_83 3_44_83 3_31_90 3_45_83 3_34_86 3_35_85 3_37_86 3_38_86 3_34_88 3_33_88 3_32_90 3_34_90 3_41_86 3_42_86 3_36_86 3_37_88 3_32_88 3_32_89 3_35_89 3_33_90 3_33_87 3_35_90 3_37_90
+Artur Restaurant	Rruga Taulantia, Durrës	1943648	4131074	1	9
+Diamma Resort	Rruga Kompleksit, Kavajë	1951932	4126640	4	9
+Restaurant Porat	Becicka Plaza 54, Budva	1888192	4227916	1	9
+Kole Restaurant	12 Bulevar Crnogorskih Junaka, Cetinje	1892168	4239201	1	9
+Restoran Mustuluk	Ćurilac bb, Opština Danilovgrad	1911619	4253111	1	9
+Restoran Niagara	Restoran Niagara Kuce Rakica, Podgorica	1927925	4238408	1	9
+Gardenland Resort	Barbullush, Bushat	1954558	4193894	4	9
+Restaurant Aleksandrija	Коста Абраш 3, Охрид	2079808	4111213	4	9
+Restaurant Centar	1-ви Мај, Струга	2068012	4117830	1	9
+Murano Restaurant	Regent Porto Montenegro, Porto Montenegro Village, Tivat	1869334	4243368	1	9
+Restaurant Mangal	4. Proleterske, Budva	1885045	4229111	1	9
+Pella Restaurant	Живко Брајкоски 1230, Гостивар	2090507	4179020	1	9
+Restaurant Aktiva	Jадранска Магистрала, Скопје	2139022	4204398	1	9
+Restaurant Dubrovnik	Jane Sandanski 116, Тетово	2097371	4200978	1	9
+Fish Restaurant	Skupi 5a, Скопје	2141178	4201303	1	9
+Restoran Domini	Улица Пролет 25, Скопје	2144098	4199082	1	9
+La Terrazza Restaurant	Plostad Makedonija, Скопје	2143174	4199508	1	9
+Four Restaurant	Str. 1732 No. 4 Skopje Skopje MK, Скопје	2142699	4200617	1	9
+Restaurant Odiseja	MK, Todor Changov 61, Скопје	2148681	4198433	1	9
+Restoran Caruso	Mosha Pijade 93, Куманово	2172564	4213248	1	9
+Restaurant Luboteni	Isak Lika , Rruga për Tetovë, Straza	2119292	4221180	1	9
+ANTIKA Restaurant	Kej Boris Kidric br34 Struga MK, Струга	2067860	4117650	1	9
+Restaurant Adenia	R1208 6330, Струга	2069833	4117099	1	4
+Restaurant Trebjesa	Trebjesa, Niksic	1895871	4276861	1	9
+Restoran Radobolja	Kraljice Katarine 11a, Mostar	1780294	4333950	1	9
+Restorante KULLUK	Ulica Kurluk br 1, Mostar	1781546	4333841	1	9
+Restaurant Šadrvan	Jusovina 11, Mostar	1781417	4333715	1	9
+Restoran Prestige	Kardinala Stepinca b.b, Mostar	1780473	4334824	1	9
+Residence Inn	Skenderija 43, Sarajevo	1842138	4385574	4	9
+Restoran Amerikanac	Branilaca Sarajeva 5, Sarajevo	1841826	4385828	1	9
+Falafel Restoran	Đulagina čikma 2, Sarajevo	1842982	4385952	1	9
+Restoran Tavola	Maršala Tita 50, Sarajevo	1842019	4385841	1	9
+Restaurant REUFF	Aleja Bosne Srebrene 24, Sarajevo	1833805	4384161	1	9
+Restoran Nacional	16. Krajiške brigade 2a, Gradiška	1725796	4513932	1	9
+Sunset Club Restaurant	t.n. Pretor, Ресен	2106052	4097189	1	9
+Restorant Rimini Durrës	Rruga Taulantia, Durrës	1943920	4131048	1	9
+Epidamn Restaurant and Garden	Blv. Epidamn, Durrës	1944651	4131151	1	9
+Flower Hotel and Resort	Rruga Ahmet Caci Golem Kavaja, Kavajë	1952276	4124729	4	9
+Hotel & Restaurant Kapri	Mali Robit, Kavajë	1951650	4123545	4	9
+Passerella Cafe and Restaurant	13 Ulica Branka Calovica, Bar	1909172	4209798	1	9
+Plavnica Eco Resort	Golubovci Urban Municipality, Podgorica	1920119	4227221	1	9
+Elit Restoran Bar	Šeika Zajeda bb, Podgorica	1924377	4244064		9
+Philia Hotel Restaurant	Bb Cetinjski Put, Podgorica	1922322	4243245	4	9
+Prestige Hotel and Restaurant	Prestige Hotel, Rr.”Panorama” (prapa shkolles “Harry Fultz”), Tirana, Tiranë	1981055	4133579	4	9
+PORTA - Restaurant & lounge	Kosta Abras, Охрид	2079836	4111221	1	9
+Resto Bar Taraca	556 Tabacina, Kotor	1877181	4242721	1	9
+Atva Residence Hotel	Dobrenoec, Долно Добреноец	2089736	4148273	4	9
+Admiral Cafe and Restaurant	Gradska luka Skver, Herceg Novi	1853292	4244969	1	9
+Dukley Hotel & Resort	Jadranski Put, Zavala Peninsula, Budva	1885901	4228183	4	9
+Restaurant Bure (Barrel)	Bulevar Partizanski Odredi 62 A/1 -8 C5, Скопје	2140038	4200306	1	9
+Bushi Restaurant & Yard	Samoilova, Скопје	2143634	4200149	1	9
+Cotto Brasserie Restaurant	Ahmet Kaçiku, Ferizaj	2114907	4237237	1	9
+Princesha Gresa Restaurant	77 Rrugë Fehmi Agani, Prishtinë	2115996	4266394	1	9
+Swissotel Resort Kolasin	Ski Centar 1600, Opština Andrijevica	1963951	4284314	4	9
+Bianca Resort and Spa	Mirka Vešovića, Kolasin	1951714	4282431	4	9
+Aldi - Sweet & Resto	Ulica Dubrovačka 134a, Mostar	1779520	4335141	2	9
+Hotel Restoran Argentum	M17, Mostar	1783062	4331111	4	4
+Tema Coffe Restaurant	Srpskih ratnika, Pale	1857011	4381703	1	9
+Restaurant Kibe Mahala	Vrbanjuša 106, Sarajevo	1842775	4387143	1	9
+Resort Una Park	Ćukovi, Bihać	1606398	4465942	4	9
+Sunce Restoran Motel	Kaonik bb, Busovaca	1787388	4413092	1	9
+Aleja Restaurant and Coffee	Mala aleja 28, Ilidža	1830685	4382998	1	9
+Caffe Restaurant Soho	Nikole Tesle 53A, Istočno Novo Sarajevo	1836921	4382676	1	9
+Lakeview Hotel & Resort, Otesevo	Otesevo	2092078	4098536	4	4
+Sandy Beach Resort Golem	Bulevardi i Pishave, Golem	1952157	4125334	4	9
+Radisson Resort Ruza Vjetrova	Veliki pijesak bb, Bar	1914177	4203148	4	9
+Eco Resort and Winery Cermeniza	Boljevici village	1909435	4223560	4	9
+Nacionalni Restoran Stara Kuca	5 Iva Andrića, Podgorica	1928022	4245694	1	9
+Azul Beach Resort Montenegro	Velika Plaža, Ulcinj	1924722	4191238	4	9
+Ujvara Resto Lounge & Gourmet	Pranë stadiumit Dinamo, Rruga Gjin Bue Shpata, Tiranë	1981172	4132022	1	9
+Riva Concept Restaurant & Bar	Slovenska obala bb, Budva	1883799	4228122	1	9
+Hotel Aristocrat & Fish Restaurant	Elisie Popovski Marko 59, Скопје	2141394	4199061	4	9
+Star Ocean Chinese Restaurant	Лермонтова 19, Скопје	2142714	4199582	1	9
+Amigos Mexican Restaurant & Bar	Македонија 11, Скопје	2143010	4199328	1	9
+Staro Skupi (Skopje) Restaurant	Naum Naumovski Borce 86, Скопје	2142386	4200296	1	9
+Hotel and Resort Bon Bon	MK, Aleksandar Urdarevski 33, Скопје	2142724	4204831	4	9
+Padam Boutique Hotel & Restaurant	Rruga Papa Gjon Pali II, Tiranë	1982284	4132210	4	9
+Caffe Restaurant Pizzeria Happy	Trg heroja 10, Sarajevo	1838422	4384886	1	9
+Taj Mahal Indian Restaurant	Paromlinska 48A, Sarajevo	1837764	4385400	1	9
+Tarcin Forest Resort and Spa	Vilovac B B, Općina Hadžići	1810479	4378805	4	9
+Hotel Vivid Blue Serenity Resort	Reževići bb, Budva	1890387	4224054	4	9
+Ananti Resort, Residences and Beach Club	Drobnići BB	1890856	4223118	4	9
+Hyatt Regency Kotor Bay Resort	Donji Stoliv bb, Kotor	1873365	4246525	4	9
+Tony's American Restaurant and Coffee Shop	Rr. Sami Frashëri, Tiranë	1981558	4131432	1	9
+Mövenpick Hotel & Residences Teuta Kotor Bay	Carine bb, Risan, Kotor	1869035	4251662		9
+Restoranti MaxolasDream	Orikum Vlore	1945589	4032704	1	9
+Tirana Resort	Radhime, SH8, Vlorë	1948384	4034361	4	9
+Natyra Restaurant	Sarandë	2002970	3986463	1	4
+Dimitris Restaurant	Livadh, Himarë	1972238	4010985	1	9
+Piazza Restaurant	SH8, Himarë	1974514	4010118	1	4
+Veranda Restaurant	QEPARO qender, 9416, Himarë	1982168	4005803	1	9
+Resort Kerculla	Rruga Bashkim Kokona, Gjirokastër	2013207	4007311	4	9
+Mapo Restaurant	Sheshi Çerçiz Topulli 5, Gjirokastër	2013948	4007454	1	9
+Rrapi Restaurant	Rruga Alqi Kondi, Gjirokastër	2013874	4007492	1	9
+Borzilok Restaurant	Rruga Skënderbeu, Sarandë	2000957	3987449		9
+Denta Restaurant	SH8, Orikum	1948523	4035328	1	4
+Restaurant Ostrovo	southeast side of Lake Ohrid, near the monastery of St. Naum Ohridski, Љубаништа	2074246	4091412	1	9
+Adriatik Restoran	Kumrovec BB (Ilco Stojanovski), Битола	2134626	4100573	1	9
+Milenium Restoran	Широк Сокак, Улица Рузвелтова 1А, Битола	2133545	4102925	1	9
+Restaurant Dion	Кеј 13-ти Ноември, Скопје	2143349	4199573	1	9
+Restaurant Garten	Rruga Currila 86, Durrës	1943410	4131255	1	9
+Restorant Tirona	Ura e Dajlanit, Durrës	1947050	4131477	1	9
+Restorant Niku	Rruga Brigada IX Sulmuese 9301, Fier	1955293	4072676	1	9
+Shkodra Residence	Sh4, Shkembi i Kavajes, Durrës	1951984	4126759	4	9
+Restorant Miami	Golem, Durrës	1952064	4126182	1	9
+Resort Elesio	Golem, Kavajë	1951704	4123939	4	9
+Restoran Aria	Madžarica, bb, Bar	1909081	4210531	1	9
+Restoran Kaldrma	Ulica 9. Januar, Starobarska Čarsija	1913394	4209387	1	9
+Restoran BB	br 34 IV Crnogorske Proleteterske Brigade, Bar	1908458	4211261	1	9
+Restaurant Konak	Prijestolnica Cetinje	1893301	4235178	1	4
+Restoran Gošović	Zlatica bb, Podgorica	1929505	4246421	1	9
+Restoran Radovče	81000, 18 Balšića, Podgorica	1926521	4244066	1	9
+Restoran Galerija	Bulevar Revolucije 5, Podgorica	1924977	4243958	1	9
+Hotel Resurs	b.b Đoka Miraševića, Podgorica	1923754	4245215	4	9
+Restoran Garden	9 Bulevar Mihaila Lalića, Podgorica	1924497	4244376	1	9
+Restoran Lazaro	Ulica 13. Jula 19, Podgorica	1925259	4244671	1	9
+Restoran Troja	2 Ulica Vuksanlekaj 1, Opština Tuzi	1933173	4235002	1	9
+Restaurant Arbri	Shiroke, Shkodër	1947783	4205426	1	9
+Fisi Restaurant	4001, Bulevardi Skënderbeu, Shkodër	1951664	4206474	1	9
+Delfin Resort	KM 1, Rruga Shëngjin - Kune	1960177	4179828	4	9
+Sunset Restaurant	Shirokë, Shkodër	1944501	4206130	1	9
+The Rooms Restaurant	Rr. Sami Frashëri, Tiranë	1981403	4132003	1	9
+Valentino Restaurant	Jane Sandanski 56, Охрид	2081063	4111378	1	9
+Restaurant Antico	Tsar Samoil, Охрид	2079757	4111246	1	9
+Restaurant Kajche	Restaurant Kajche, Улица Илинденска 22, Охрид	2079475	4111157		9
+Restoran Papagaj	Djenovici b.b, Herceg Novi	1861831	4243875	1	9
+Restoran Mirišta	Luštica b.b, Herceg Novi	1857927	4239502	1	9
+Restoran Šebelj	E65, Budva	1880161	4230828	1	4
+The Grand Restaurant	Гостивар	2091026	4179761	1	4
+Restaurant Morea	Rruga e, Istog	2047793	4278424	1	9
+Restaurant Promenada	Bečići BB, Budva	1886631	4228158	1	9
+Tivoli Restaurant	Булевар Илирија 19, Тетово	2097383	4200856	4	9
+Restaurant Garden	Скопје	2133276	4200692	1	9
+Restaurant Delfina		2109355	4201924	1	4
+Restoran LAKI	Д-Р Конески, Улица Битолска 29, Прилеп	2152219	4134370	1	9
+Restoran Biser	Teritorijalne odbrane, Bihać	1588215	4485495	1	9
+Restaurant Life	ul.2 br.6, 2nd floor, Saraj, Скопје	2133132	4200354	1	9
+Kancona Restaurant	Улица Миле Попјорданов 9, Скопје	2139889	4199525	1	9
+Dojrana Restaurant	16-ta Makedonska Brigada, Скопје	2146009	4199786	1	9
+Restaurant National	Boulevard Phillip the Second of Macedon, Скопје	2143513	4199338	1	9
+Restaurant Costarica	Risto Shishkov, Скопје	2142389	4200282		9
+Restoran Marakana	Basketball Club Rabotnichki, Скопје	2142306	4200617	1	9
+Restaurant Edeka	Vtora Makedonska Brigada, Скопје	2143230	4202251	1	9
+Restaurant Galaxy	Скопје	2142911	4202642	1	4
+Restaurant The Yard	Narodna Revolucija 77, Куманово	2171859	4213073		9
+PalmaNova Resort	Autostrada e re, Tirana–Elbasan Hwy km 6, Bërzhitë	1990299	4124820	4	9
+Eklips Resort	Rruga E Elbasanit 5, Tiranë	1985439	4127934	4	9
+Restaurant Bachilo	MK, R1302, Берово	2284056	4170782	1	4
+Restoran MRS	Restaurant, Marshal Tito 130, Берово	2285712	4170459	1	9
+Gzona Restorant	Murat Toptani St, Tiranë	1982234	4132572	1	9
+Restoran Nota	Marshal Tito, Дојран	2272334	4118295	1	9
+URA Restaurant	nr. 48 Musa Zajmi, Gjakovë	2043382	4237959	1	9
+Oslo Restaurant	134 Rrugë Lepenci, Hani I Elezit	2129351	4215115	1	9
+Restorant Alteo	Rruga Kujtim Laro 30, Tiranë	1984087	4133818	1	9
+Restaurant Përmaja	Ujz, Komuna e Gjakovës / Opština Ðakovica	2054029	4233121	1	9
+Panorama Restaurant	Panorama, Prizren	2075630	4220456	1	9
+Restoran Galija	Струга	2065112	4115120	1	4
+Restoran Čardak	Ulica 1. Marta 3 Cazin Unsko-sanski kanton Federacija Bosna i	1594454	4497000	1	9
+Restaurant Matador	Струга	2069975	4117122	1	4
+Kaneo Restaurant	Kocho Racin 43, Охрид	2079036	4111117	1	9
+Restaurant Liqeni	125, Podujevë	2132588	4281775	1	4
+Ballkan Restaurant	Rrugë Dëshmorët E Kombit, Ferizaj	2114888	4237083	1	9
+Restaurant Baresha	Xhamia e Fshatit Bresalc, Opština Novo Brdo / Komuna e Novobërdës	2142016	4248125	1	9
+HOME Restaurant	Migjeni, Prishtinë	2116049	4266476	1	9
+Restoran Mimoza	Carice Milice, Graçanicë	2119974	4259731	1	9
+Restaurant MERO	Uglarë XK, Fushë 12000, Fushë Kosovë	2110786	4263467	1	9
+Restaurant Rron	Veternik, Prishtinë	2115758	4262903	1	9
+Restaurant METROPOL	Bulevardi Nënë Tereza, Prishtinë	2116342	4266247	1	9
+Senses Restaurant	Ahmet Krasniqi, Prishtinë	2114592	4265699	1	9
+Restaurant Trattoria	Agim Ramadani, Prishtinë	2116947	4264814	1	9
+Restaurant Humsko	Stari grad bb, Trebinje	1834756	4271114	1	9
+Restoran MG	Majke Jugovića 11, Trebinje	1834550	4271254	1	9
+Gaia Restaurant	Bernica e Eperme, Komuna e Prishtinës / Opština Priština	2117509	4272010	1	9
+Restoran Laguna	Kralja Tomislava 26, Neum	1761377	4292429	1	9
+Restoran Laguna	Trg Prvog K.P.O, Čelinac	1731794	4472345	1	9
+Restoran RAJ	Moracko Trebaljevo Bb, Opština Kolašin	1952728	4287237	1	9
+Restaurant Vigu	M2, Komuna e Mitrovicës / Opština Kosovska Mitrovica	2079956	4287279	1	4
+Restoran Neretva	Trg 1. maj 2, Mostar	1781369	4333974	1	9
+Restoran Labirint	Stari Most, Mostar	1781539	4333779	1	9
+Restoran Libro	Ulica Ilićke bojne, Mostar	1776173	4335215	1	9
+Restaurant Goranci	Goranci 1, Mostar	1774018	4341566	1	9
+Restoran Sofra	Baščaršija 31, Sarajevo	1843124	4385952	1	9
+Restoran Sofra	Bosanska, Bihać	1586845	4481381	1	9
+Restoran Đulbašča	Streljačka 58, Sarajevo	1844613	4387303	1	9
+Restoran Pećina	Čelebići bb, Konjic	1788324	4367713	1	9
+Restoran Bosna	Butmirska cesta 8, Ilidža	1830961	4383132	1	9
+Restoran Obala	Šamac	1847048	4506215	1	4
+IN caffe restoran	Knjaza Miloša 10a, Banja Luka	1720664	4479155	1	9
+Restaurant exEMPORIO	Kamberovića čikma, Zenica	1791279	4420390	1	9
+Boss restoran	Kranjčevićeva 31, Sarajevo	1840351	4385760	1	9
+Restoran Brajlović	Samira Ćatovića Kobre 6, Ilidža	1830361	4382995	1	9
+Restoran AEMS	Emira Bogunića Čarlija 65, Ilidža	1830488	4383185	1	9
+Restoran SOVA	Srpskih velikana 47, Prijedor	1670868	4497221	1	9
+Car restoran	Cara Dušana 129, Laktaši	1724136	4485719	1	9
+Restoran Viktorija	Cara Dušana 53, Laktaši	1723064	4484769	1	9
+Prima Restoran	Trg dr Milan Jelic, Modriča	1830133	4495596	1	9
+Palmera Villa Resort	Palmera Resort, Sarandë	2002083	3984713	4	9
+Empire Beach Resort	Pranë Vilës Qeveritare, Himarë	1962736	4014569	4	9
+Vela e Bardhe Restaurant	Rruga Plazhi Dhermi, Himarë	1963750	4014313	1	9
+Rondos Hotel and Restaurant	Rruge Vangjel Zoto 112b, Himarë	1975336	4009766	4	9
+Restaurant Ruci • Teriaxates •	Terihat,Gjirokaster,Albania	2022278	3998470	1	9
+Britannia Resort and SPA	SH8, Vlorë	1948574	4041604	4	4
+Paradise Beach Restaurant	Paradise Beach Restaurant, Rruga Murat Tërbaçi, Vlorë	1949570	4043869	1	9
+Restorant Hotel Luli	Barbullinje, Rruga Lushnje Berat km 7, Fier Shegan	1977271	4088367	4	9
+Bar Restaurant Natyra	200 metra larg qendres se Gjinarit ne ngjitje te malit Bukanik	2020682	4101562	1	9
+Restaurant Kaj Mestono	Охрид	2080967	4101582	1	4
+Hotel Restorant Ajka	Gorice Berat	1995003	4070291	4	9
+Vertigo Bar Restorant	Rruga Currila, Durrës	1943475	4131228	1	9
+Restorant Piceri Belvedere	Rruga Taulantia, Durrës	1943734	4131083	1	9
+Bar Restorant Zanzi	Shetitorja e Plazhit, Durrës	1948836	4130688	1	9
+Edart Hotel & Restorant	Rruga Pavarsia, Sektori Apollonia, Plazh, Durrës	1947778	4131292	4	9
+Rifat Peshkatari Restaurant	Lagja 13 Plazh Rruga Pavaresia, Durrës	1947067	4131562	1	9
+Vinea Resort and SPA	Xhafzotaj, Rashbull	1953416	4131497	4	9
+Bonita Luxury Resort	Rruga e Detit Golem, Kavajë	1952309	4124778	4	9
+VM Resort & SPA	Bulevardi i Pishave, Golem	1952068	4125360	4	9
+Fllad Resort & SPA	Bulevardi i Pishave, Golem	1952081	4125610	4	9
+Higo Restaurant and Lounge	Steva Đakonovića Čiče, Ulcinj	1921410	4191894	1	9
+Boat Restaurant Silistria	Virpazar, Bar	1909088	4224585	1	9
+Casa Mia Restaurant	Rezevici bb, Budva	1891234	4222451	1	9
+Maestral Resort & Casino	Sveti Stefan, Budva	1889369	4226801	4	9
+Terminal Cafe-Restoran	Ćemovsko polje bb, Podgorica	1926324	4241425	2	9
+Sumica Bistro and Restoran	Baku, Podgorica	1923747	4244506	1	9
+Restoran 100 Manira	Vaka Đurovića bb, Podgorica	1926385	4244424		9
+Nacionalni restoran ,,Stefan"	Vranjske njive bb, Podgorica	1925643	4246812	1	9
+Prince Adriatic Resort	Shengjin, 4503, Rana e Hedhun	1955751	4182409	4	9
+Boga Alpine Resort	Boge, Shkoder 4305, Shkrel	1964830	4239982	1	9
+Hotel Restorant MOLLA	lagjja fran ivanaj zona kadastrale nr.1986 AL, Shëngjin	1960272	4179399	4	9
+Rooms and Restaurant Emiliano	Rruga Kala, Krujë	1979526	4150735	1	9
+Nirvana Resort & Spa	SH1, Krujë	1971163	4148077	4	4
+Bar Restorant BABAJ	Fushë-Krujë, Albania Fushë	1972411	4148249	1	9
+Starmar Bar Restaurant	Valamar Residences Hamallaj Sukth, Durrës	1951356	4149363	1	9
+Restorant Met Çyrbja	Rruga Çyrbja, Katundi i Ri	1952120	4141378	1	9
+Te Stela Resort	Autostrada Tiranë - Durrës, km 7	1974542	4135608	4	9
+Habitat Restaurant Tirana	Kompleksi Delijorgji, Kavaja St, Tiranë	1979344	4132256	4	9
+Restaurant Ana Marija	MK, Boulevard Saint Naum of Ohrid, Охрид	2081428	4109865	1	9
+Unique Resort & Spa	Studenchishta, Охрид	2081021	4110542	4	9
+Pizzeria and Restaurant Luna	Dimche Malenko, Охрид	2080012	4111596	1	9
+Conte Hotel and Restaurant	bb Ul. Marka Martinovića, Kotor	1869813	4248615	1	9
+Armonia Perast Restaurant	Perast, Kotor	1869700	4248724	2	9
+Limoneto Restaurant and Beach	Jadranska magistrala, Jošice	1867356	4246345	1	9
+Bocasa Beach and Restaurant	Kamenari bb Kamenari, Herceg Novi, Jošice	1867336	4246319	1	9
+Hotel and Restaurant Montenegrino	9 21.Novembra, Tivat	1869812	4242936	4	9
+Waikiki Beach Resort	Tivat	1868656	4244080	31	4
+Klinci Village Resort	Klinci, Lustica	1857013	4242223	4	9
+Escape Beach and Restaurant	Jadranski put bb, Zavalsko poluostrvo, Budva	1885796	4227946	1	9
+Restoran "ARENA" - Tetovo	Ul.braka Miladinovci bb, Тетово	2097153	4199686	1	9
+Restaurant Swiss Palace	Улица Вардарска 90, Тетово	2096592	4198698	1	9
+Hotel & Restaurant Emka	41.987683, 20.958875, Тетово	2095857	4198635	1	4
+Restaurant Javor Mrzenci	Ul. Skupi 3A, Скопје	2140998	4201268	1	9
+Garden Inn Residence	Arhiepiskop Dositej 2, Скопје	2137093	4200993	32	9
+Restaurant Oreov Lad	Скопје	2133213	4200341	1	4
+Restaurant Sidro 2	Nikola Rusinski 21, Скопје	2139476	4200454	1	9
+Botanika Urban Restaurant	Orce Nikolov 166, Скопје	2141296	4200499	1	9
+Restaurant Fitness House	Blvd. Partizanski Odredi 40, Скопје	2141468	4200051	1	9
+Seafood Restaurant Sidro	Atinska 21, Скопје	2140985	4199744	1	9
+Restaurant Skopski Merak	Debarca St 51, 1000, Скопје	2141997	4200107	1	9
+Nano Resort & Biofood	Daias, Petrelë	1990329	4128632	1	9
+Bar Restorant Ullishtja	Rruga Alajdin Frashëri, Dajt	1988464	4132189	1	9
+Royal East Resort	Tirana–Elbasan Hwy, Farkë	1985298	4128614	4	9
+Aurora Resort & Spa	MK Ul. 3 bb, Berovo Lake MK, Берово	2289428	4167277	4	9
+Bastion Restaurant Berovo	Cvetan Dimov, Берово	2285798	4170578	1	9
+Hotel Restaurant Dreri	Rruga Gjeneral Nikols mbrapa Fakultetit Gjeologji Miniera), Nd. 24, Tiranë	1983072	4131437	4	9
+Restaurant Berlin by Kosherja	Rruga Jul Variboba, Tiranë	1982424	4132322	1	9
+Segafredo Bar Restorant	Murat Toptani St 1001, Tiranë	1982185	4132662	1	9
+Caffe & Restoran Timm	Racina, Plav	1994039	4259785	2	9
+Hotel Restorant Geshtenja	Rruga Dielli, Delovce	2091670	4228878	1	9
+Fish Town Restaurant	Tower Bridge, Rruga E Dibrës 3, Tiranë	1984090	4134437	1	9
+Kukesi Resort Aldo	Lin, Udenisht	2064600	4105234	4	9
+La Vita Pizza Restaurant	Kliment Ohridski St 53, Струмица	2264969	4144110	1	9
+Fish Restaurant Riviera	Partizanska 29 a, Струга	2069328	4117152	1	9
+Restorant Burimi Gurrës	Rruga Burimit 46, Prizren	2066817	4217828	1	9
+Restorant Sharr Mount	Sheshi i Lidhjes, Komuna e Prizrenit / Opština Prizren / Prizren Belediyesi	2090958	4217679	1	9
+Carshia- Marigona residence	marigona residence, Prishtinë	2110869	4258553		9
+Restoran Taunita Fish	Ahmet Krasniqi, Prishtinë	2115091	4266129	1	9
+Sunny Hill Restaurant	Xheladin Hana, Bregu i diellit, Prishtinë	2118072	4265584	2	9
+Hotel and Restaurant Antika	Zeke Berdynaj, 372, Komuna e Pejës / Opština Peć	2032275	4269905	4	9
+Tabak Museum and Restaurant	Fra Nikole Ivankovića 18, Ljubuški	1755367	4318612	1	9
+Restaurant Te Ilka	Zenullah Begu 22, Vushtrri	2096349	4282079	1	9
+Nacionalni Restoran MM	Mostarskog bataljona 11	1780954	4334386	1	9
+Hotel and Restaurant Montanaro	Mostar	1791122	4330853	4	4
+Mlinica Restaurant Blagaj	Blagaj BB, Mostar	1790303	4325692	1	9
+Restoran Bijela Tabija	Poddžebhana 21, Sarajevo	1844523	4386101	1	9
+Restoran Pod Lipom	Ulica Prote Bakovića 4, Sarajevo	1843055	4385967	1	9
+Restoran Careva Ćuprija	Kundurdžiluk 10, Sarajevo	1842968	4385840	1	9
+Wisa Restaurant and Lounge	Svetog Save, Teslić	1785505	4460749	1	9
+Restoran-Pizzeria Di Casa	Oborci bb, Donji Vakuf	1743887	4420203	1	9
+Etno restoran Bardak	Podgajevii bb. Đurđevik, Živinice	1866920	4438318	1	9
+Central Restoran Tešanj	TC Madi Bukva, Tešanj	1800324	4463052	1	9
+Restoran ETNA Čaršija	22. divizije, Gračanica	1831108	4470609	1	9
+Favoris Coffee and Restaurant	Ismeta Mujezinovića 48, Tuzla	1870289	4453272	1	9
+Golf Klub Restaurant	Slatina, Sarajevo	1840946	4388506	1	9
+Heljdaeko Restoran Sinija	Safeta Zajke 199, Sarajevo	1831431	4386519	1	9
+Restoran Almanas Sarajevo	Ulica Kurta Schorka 18, Sarajevo	1832177	4384726	1	9
+Restoran Bedem Krajina	Bosanska 31, Bihać	1586881	4481667	1	9
+ADvantage Club and Restaurant	Mala Lisa bb, Cazin	1590764	4496532	1	9
+Restoran i Prenoćište Šedrvan	Kasima Ljubijankića, Cazin	1591887	4496513	1	9
+Motel & Restaurant Aladin	Cazin	1595218	4500867	4	4
+Bougainville Bay Resort & Spa	Rr. Butriniti, Sarandë	2001888	3986356	4	9
+Hotel Bar Restaurant Kodra	40.075680, 20.138497, Gjirokastër	2013872	4007567	4	4
+Priam Hotel Luxury Resort	Rruga Aleksandër Moisiu 2, Vlorë	1949077	4042477	4	9
+Cuba Libre Restaurant Drim	St. Naum MK, Љубаништа	2074306	4091478	1	9
+Bar Restorant Camping Fabio	Rruga e Drilonit, Buçimas	2069821	4090045		9
+Gent's Inn Beach and Restaurant	Rruga Pavaresia, Durrës	1947457	4131406	4	9
+Kamenovo Restaurant & Beach Bar	Kamenovo parking, Budva	1888714	4227548	31	9
+Perla Residence Hotel and Spa	70 Vlada Ćetkovića, Podgorica	1923587	4245395	4	9
+Marley Beach and Restaurant Bar	bb Velika plaza, Ulcinj	1924460	4190886		9
+Bar Restorant Piceri Dardha	E762, Kastrat	1944101	4230827	1	4
+Hotel Verzaci bar and restaurant	Rinas, SH60, Krujë	1971216	4142447	4	9
+Restaurant Real Te Hilmia	Zogaj, Shkodër	1943527	4206440	1	9
+Egoist Beach Bar and Restaurant	Aparthotel Park Ohrid, Охрид	2079919	4109002		9
+Hunguest Hotel Sun Resort	Sveta Bubala, Herceg Novi	1852677	4245468	4	9
+Le Marc Cafe and Restaurant	XVI Ulica Br. 14, Budva	1884199	4229262	1	9
+Merit Starlit Hotel and Residence	4 Mediteranska, Budva	1883632	4228091	4	9
+Splendid Conference and Spa Resort	Bečići bb, Budva	1886608	4228218	4	9
+Restaurant Ana Kristi Bigorski	Лептокарија, Скопје	2139937	4200316	1	9
+Hotel & Restaurant Super 8	Булевар Крсте Мисирков 57, Скопје	2143848	4199929	4	9
+Buenos Días - Restaurante Mexicano	Kej 13 Noemvri, Скопје	2143413	4199579	1	9
+Restoran Lotos / Ресторан Лотос	Улица Кочо Рацин 36, Свети Николе	2193661	4186557	1	9
+Oriental City Chinese Restaurant	Rruga Themistokli Gërmenji, Tiranë	1982530	4132096	1	9
+ABA 21 Fine Restaurant	Rr. “Papa Gjon Pali II”, ABA Business Center, Kati 21, Tiranë	1982308	4132018	1	9
+Bitter Bistro Bar and Restaurant	Bulevardi Zogu I, Godina 13, Zona Kadastrale 8350, Nr. Pasurie, Tiranë	1981698	4133250	1	9
+Restoran & Bar Kristal,Gjilan	17 Shkurti, Gjilan	2147010	4246341	1	9
+Domano restaurant & wine bar	Trg Ante Starčevića 4, Široki Brijeg	1759163	4338211	4	9
+Hotel Blanca Resort and Spa	Babanovac bb Vlašić, Travnik	1757297	4431168	4	9
+Blue Star Cafe Restoran	Šujica bb, Mjesna zajednica Šuica	1717337	4384178	1	9
+Motel - Restoran Bella Italia	Ulica Rustem Pašina 38, Ilidža	1830580	4383077	1	9
+Motel - Restoran Bella Italia	Ulica Rustem Pašina 38, Ilidža	1830996	4383307	1	9
+Ulica Restoran Bar Igraonica	Kozarska, Prijedor	1671953	4498230	1	9
+Maritim Marina Bay Resort & Casino	Rruga Aleksandër Moisiu 9405, Vlorë	1948397	4041505	4	9
+Park Lakeside Ohrid Apartment Resort	Naum Ohridski 10a, Охрид	2079902	4109004	4	9
+Kineski Restoran HONG KONG - Budva	Ulica Vuka Karadzica 1, Budva	1883840	4227866	1	9
+National Restaurant Makedonska Kukja Laki	Joska Jordanoski br.4, Прилеп	2155701	4134732	1	9
+Mr. Crab Seafood Restaurant and Bar	Rr.Universiteti 36/1, Prishtina XK, Prishtinë	2116306	4266006	1	9
+MEGI Le Petit Restaurant - Mostar	Kralja Tomislava 29, Mostar	1780082	4335016	1	9
+Mosko 1972 Hotel i Restoran ( Моско Хотел и Ресторан )	Mosko bb, Trebinje	1839936	4276915	4	9
+Olives Residence	Rruga Perivolo, Himarë	1962256	4015600	4	9
+Summer restaurant	Rruga Jonianet, Sarandë	2000755	3987377	1	9
+Restaurant Isufi	Road, Sarandë	2001038	3987524	1	9
+La Luna Restaurant	SH81, Sarandë	2000436	3977113	1	4
+Mandarine Restaurant	Rruga Aleksandër Moisiu 9405, Vlorë	1948409	4041502	1	9
+Ecuador Resort	Vlorë	1941951	4050077	1	4
+Restorant Titanic	Vlorë	1949564	4043762	1	4
+Restorant Joni	Rruga Murat Terbaci Vlorë	1949551	4043826	1	9
+Restaurant Bujar	Rruga Murat Tërbaçi, Vlorë	1949548	4043789	1	9
+Oazi Restorant	Sami Frasheri, Belsh, Albania	1989483	4098161	1	9
+Restorant Berti	Rruga e Divjakes	1953754	4093793	1	9
+Restaurant Niko	Kravarski Pat, Кравари	2138002	4099545	1	9
+Restoran Epinal	Битола	2133612	4102771	1	4
+Restoran KIKO	Булевар 1-ви Мај 26, Битола	2131910	4103272	1	9
+Restorant Poçerina	Rruga Dëshmorët e Pojskës 7300, Pogradec	2066913	4090098	1	9
+Bleta Resort	Pylli i Xhepit, Rrogozhinë	1946058	4108804	4	9
+Cela Restorant	Karin, Karinë	1971165	4105892	4	9
+Restaurant KORALI	41.052619, 19.651963, Tërbuf	1965170	4105246	1	4
+Restorant San Nikola	Rruga Ura e Dajlanit, Durrës	1947051	4131591	1	9
+Marea Resort	Kavaje	1951518	4122547	4	4
+Prestige Resort	Mali i Robit, Rruga e Fshatrave Turistike, Kavajë	1951387	4123133	4	9
+North Restaurant	F2, Ulica Jovana Tomasevica, Bar	1909614	4209610	1	9
+Gradski Restoran	41 Ulica Jovana Tomasevica, Bar	1909451	4209825	1	9
+Restaurant Šas	Opština Ulcinj - Komuna e Ulqinit	1933755	4198006	1	4
+Restoran Jezero	Bilecki Put BB, Општина Билећа / Opština Bileća	1841882	4286609	1	9
+Restoran Plaža	Ðenovići bb, Herceg Novi	1861388	4243731	1	9
+Restoran Bankada	Blizikuce, Budva	1890243	4224400	1	9
+Restaurant TULIP	Obala bb, Budva	1887872	4228075	1	9
+Maruska Restaurant	25 Serdara Jola Piletića, Podgorica	1925956	4245187	1	9
+Restorant Detari	Bulevardi Nënë Tereza, Lezhë	1959493	4181272	1	9
+Aroma Restorant	Bulevardi Skënderbeu, Shkodër	1951531	4206570	1	9
+Restaurant Begu	Rruga Vaini, Shëngjin	1960438	4174846	1	9
+Garden Restaurant	Rruga Abaze, Krujë	1978667	4152548	1	9
+Xhogu restaurant	Armathe, manez durres Manez	1956257	4146752	1	9
+Restorant Flamengo	Rruga nacionale Durres-Shijak AL, Xhafzotaj	1954566	4135577	1	9
+Terracotta Restorant	AL, Rruga Komuna E Parisit, Tiranë	1980909	4132032	1	9
+Restaurant Čardak	Partisan's 2b, Македонски Брод	2121506	4150650	1	9
+Adriatica Restaurant	Kamenari bb, Jošice	1867572	4246018	1	9
+Restaurant Cattaro	230 Put prvoboraca, Kotor	1877047	4242113	1	9
+Restaurant Babino	Babino, Demir Hisar	2108617	4129850	1	9
+Restaurant Avenue	Boulevard Osloboduvanje, Кичево	2096185	4151267	1	9
+Theodorus Restaurant	6 Culture Square, Tivat	1869612	4243122	1	9
+Movida Restaurant	Solila bay, Tivat	1870435	4239336	1	9
+Restoran Centar	Muniba Kučevića, Bijelo Polje	1974638	4303447	1	9
+Avala Restaurant	Svetog Save, Zvornik	1910439	4438471	1	9
+Restaurant Mergimi	Restaurant Mërgimi, Cajlane	2124600	4197709	2	9
+Restaurant Mergimi	Restaurant Mërgimi, Cajlane	2125143	4197830	2	9
+Restaurant Guri2	R1106, Студеничани	2148121	4192261	1	4
+Restaurant Kotle	Hristo Tatarchev 43 B, Скопје	2144469	4197578	1	9
+Sirena Restaurant	Marsal Tito, Тетово	2097499	4200774	1	9
+Restaurant Garden	Ilindenska 1220, Тетово	2096114	4199777	1	9
+Restaurant Garden	Magjistralja, Opština Novo Brdo / Komuna e Novobërdës	2144088	4246882	1	9
+Restorant Ritual	Trubarevo	2152532	4198127	1	9
+Restaurant Skadarlija	Orce Nikolov, Скопје	2141470	4200457	1	9
+Restaurant Bien	Улица 11-ти Октомври 23А, Скопје	2145234	4199170	1	9
+Restaurant Merkez	Old Bazaar, Скопје	2143717	4200049	1	9
+Restorant Morea	Казанџиска, Скопје	2143678	4199959	1	9
+Restaurant Zurich	John Kennedy 9b, Skopje 1000, Скопје	2143819	4201324	1	9
+Restaurant Drini	MK, JNA 18, Куманово	2170434	4213137	1	9
+Restaurant Korner	Dragan Stoparevikj, Куманово	2173181	4212354	1	9
+Restaurant Pomodoro	Oktomvriska Revolucija, Куманово	2172815	4213337	1	9
+Jurgen Resort	SH54, Dajt	1987981	4134833	1	4
+AquaBella Resort	Dr. Slobodan Jovanovski bb, Штип	2218760	4174340	24	9
+Restoran Brvnara	Rade Radica, Banja Luka	1726935	4474937	1	9
+Restaurant Cream	Marshal Tito 192, Гевгелија	2249934	4113784	1	9

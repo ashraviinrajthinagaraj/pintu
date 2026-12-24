@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_64_73 3_75_74 3_53_77 3_60_80 3_53_76 3_58_82 3_52_79 3_52_80 3_51_80 3_53_79 3_60_72 3_81_82 3_76_76 3_55_76 3_69_73 3_53_78 3_65_75 3_52_78 3_52_81 3_53_83 3_53_82 3_55_75 3_58_80 3_56_77 3_52_82 3_58_81 3_56_76 3_70_77 3_70_73 3_56_74 3_74_82 3_61_73 3_55_80 3_71_78 3_81_77 3_56_73 3_54_80 3_57_82 3_54_76 3_59_81 3_72_73 3_55_79 3_55_73 3_57_73 3_59_72 3_59_73 3_58_72 3_59_78 3_67_82 3_58_73 3_65_79 3_72_72 3_55_78 3_62_81 3_88_79 3_75_81 3_77_74 3_54_77 3_76_73 3_59_80 3_54_75 3_66_73 3_55_82 3_73_82 3_62_73 3_57_81 3_56_80 3_60_81 3_56_75 3_68_76 3_61_79 3_57_76 3_54_81 3_61_74 3_68_79 3_63_73 3_71_74 3_68_75 3_60_75 3_64_72 3_72_78 3_84_74 3_58_79 3_81_74 3_68_73 3_65_72 3_78_75 3_65_73 3_61_75 3_66_72 3_68_72 3_67_72 3_87_79 3_59_77 3_71_73 3_59_76 3_58_75 3_54_74 3_58_78 3_69_75 3_62_82 3_61_77 3_63_78 3_63_74 3_66_76 3_72_82 3_80_75 3_89_74 3_68_81 3_54_78 3_66_74 3_54_79 3_63_82 3_57_80 3_74_74 3_71_83 3_72_80 3_80_74 3_64_74 3_77_82 3_66_75 3_55_74 3_55_77 3_63_75 3_69_78 3_67_79 3_68_78 3_66_79 3_83_75 3_80_82 3_57_77 3_56_78 3_57_78 3_58_77 3_63_81 3_57_75 3_59_74 3_58_76 3_56_79 3_56_82 3_55_81 3_60_74 3_57_79 3_86_81 3_70_84 3_62_76 3_73_80 3_54_82 3_57_74 3_76_80 3_54_83 3_55_83 3_80_73 3_70_74 3_69_79 3_58_74 3_67_81 3_62_78 3_62_74 3_64_75 3_65_76 3_59_75 3_65_74 3_67_75 3_60_76 3_60_77 3_63_80 3_59_79 3_60_79 3_61_76 3_62_77 3_61_78 3_62_79 3_63_77 3_63_76 3_67_83 3_64_76 3_63_79 3_64_79 3_64_77 3_60_78 3_65_78 3_64_78 3_65_77 3_70_81 3_69_74 3_68_74 3_71_81 3_67_76 3_69_76 3_67_77 3_69_77 3_66_80 3_70_76 3_70_75 3_71_77 3_79_82 3_71_76 3_66_77 3_68_77 3_67_78 3_66_78 3_70_79 3_70_78 3_69_81 3_71_79 3_75_82 3_78_81 3_61_80 3_65_80 3_59_82 3_61_81 3_62_80 3_65_82 3_64_80 3_64_81 3_73_81 3_68_80 3_67_80 3_69_80 3_70_82 3_60_82 3_61_82 3_64_82 3_68_83 3_64_83 3_65_81 3_66_81 3_66_82 3_68_82 3_71_82 3_70_80 3_71_80 3_71_72 3_72_71 3_73_72 3_73_73 3_74_73 3_72_74 3_72_77 3_72_79 3_72_81 3_72_76 3_72_83 3_73_74 3_73_75 3_82_79 3_74_75 3_73_78 3_73_79 3_73_76 3_74_76 3_74_79 3_74_81 3_74_77 3_75_73 3_75_75 3_74_78 3_76_78 3_76_77 3_76_74 3_76_75 3_80_80 3_75_76 3_77_76 3_77_77 3_77_75 3_77_73 3_78_76 3_78_77 3_78_74 3_78_73 3_79_74 3_79_73 3_78_79 3_79_79 3_80_77 3_81_75 3_79_77 3_79_76 3_82_75 3_75_79 3_75_80 3_76_81 3_82_74 3_66_83 3_66_84 3_69_83 3_70_83 3_69_82 3_81_76 3_82_76 3_77_79 3_77_81 3_78_80 3_79_81 3_79_80 3_78_82 3_80_79 3_80_81 3_81_81 3_81_79 3_82_82 3_82_77 3_83_77 3_82_78 3_83_79 3_84_75 3_84_76 3_84_77 3_85_75 3_83_74 3_85_74 3_85_79 3_84_78 3_85_78 3_86_79 3_86_80 3_87_80 3_89_79 3_86_76 3_86_77 3_85_80 3_85_81 3_83_82 3_85_82 3_87_77 3_88_75 3_87_75 3_84_82 3_83_81 3_86_82 3_87_81
+Tarsu	Adana Blv. No:57, Tarsus	3490442	3692028	19	9
+Tarla Alaçatı	7152. Sokak NO. 145, Çeşme	2636312	3827583	1	9
+Tarçın Kafe	4226 sok No: 37/A, Çeşme	2631553	3835700	2	9
+Tarçın Cafe	Beş Ocak Cd. No:28/A, Seyhan	3532797	3699327	2	9
+Tarsus Ocakbaşı	Elmadağ Cd. no:6/A, Beyoğlu	2898596	4104204	1	9
+Tarsus Hal	Gazipaşa Blv, Tarsus	3487311	3690512	33	9
+Anı Tarım	Serpil Köyü Çaltı Arası Sokak No:10, Eğirdir	3088192	3772526	33	9
+Espressolab Tarabya	Haydar Aliyev Cd. No: 178/A, Sarıyer	2905492	4113937	2	9
+MADO Tarabya	Yeniköy Tarabya Cd. No:1, Sarıyer	2905420	4113828	1	9
+Tarhana Baba	Atatürk Bulv.İzmir Yolu Üzeri No:43 UŞAK	2939972	3867109	1	9
+HMS Tarım	101. Cadde No:5, Selçuklu	3258887	3795940		9
+Tarçın Bistro	1481. Sokak 4/1, Gebze	2942503	4078512	2	9
+Tarakli Kaymakamligi	Ulucami Mah. Ankara Cad. No:198, Taraklı	3049763	4039832		9
+Pınarlar Tarım	Yeşilova Cd. 15/1, İzmit	2997312	4078666	20	9
+İzmir Tarım Ve Bahçe	Ahmet Besim Uyal Caddesi 4, Urla	2674907	3832507	20	9
+Tarihi Karaköy Pilavcısı	Ortabahçe Cd. No:3, Beşiktaş	2900473	4104209	1	9
+Ceyhanoğlu Tarihi Fırın	Değirmenci, Cumhuriyet Cd. No:15, Uzunköprü	2668534	4126908	33	9
+Tarihi Diyarbakir Cigercisi	Küçük Pazar Cd. No:29, Fatih	2896378	4101972	1	9
+Tarsus Vergi Dairesi	Şehitler Cd. No:2, Tarsus	3488363	3691699		9
+Tarsus American College	Cengiz Topel Cd. No:44, Tarsus	3489573	3691381	10	9
+Tarihi Bafra Pidesi	Söğütözü Caddesi 1B, Çankaya	3280444	3991237	1	9
+Tarihi Pideci Cenk	ziraat bankasi karsisi, Mustafa Kemal Paşa Cd, Mudanya	2888082	4037887	1	9
+Tarihi Iskender Kebapcisi	Gülbahar Cd. No:88/A, Bağcılar	2881386	4103816	1	9
+Tarihi Iskender Kebapcisi	Yenidoğan Mahallesi Hüsnüniyet Sk, Demirkapı Cd. No:7, Bayrampaşa	2891057	4103569	1	9
+Tarihi Aytaç Çorbacısı	İstanbul Cad, Kubbeler Altı Sk. No:1, Lüleburgaz	2735146	4140812	1	9
+Tarihi İstanbul Sofrası	İstanbul Cd. No:77/A, Bakırköy	2887878	4097872	1	9
+Tarihi Şamlar Köftecisi	İstiklal Cd. No:414, Başakşehir	2875909	4113251	1	9
+Tarihi Cumhuriyet Meyhanesi	Kamer Hatun Sahne Sokak, Kamer Hatun Cd. No:27, Beyoğlu	2897692	4103483	1	9
+Tarcinci Dugun Salonu	Dedepaşa Sok. No:5, Fatih	2894193	4101177		9
+Tarihi Paşahan Konağı	kadınlar pazarı, İtfaiye Cd. No:7, Fatih	2895442	4101678	1	9
+Tarihi Vezneciler Hamamı	Bozdoğan Kemeri Caddesi 2, Fatih	2896101	4101127	33	9
+Tarihi Cemberlitas Muhallebici	mahhallesi, Peykhane Sok. no:2, Fatih	2897152	4100787	1	9
+Tarihi Güler Köfte	Kurbağalıdere Cd. No:74, Kadıköy	2904119	4099483	1	9
+Kadıköy Tarantula Roof	Mühürdar Cd. No:43, Kadıköy	2902367	4098883		9
+Çay Tarlası Cafe	Dr. Esat Işık Cd. No:34/D, Kadıköy	2902669	4098492	2	9
+Tarihi Kısıklı Fasulyecisi	Kısıklı Cd. No:136, Üsküdar	2906385	4102174	1	9
+Tarihi Bulgurlu Hamamı	Bulgurlu Caddesi 47C, Üsküdar	2907102	4101868	32	9
+Tarihi Galatasaray Hamamı	Turnacı Başı Caddesi 24, Beyoğlu	2897987	4103295	33	9
+Tarihi Kalkanoglu Pilavcisi	Ayhan Işık Sk. 16/A, Beyoğlu	2898024	4103411	1	9
+Tarihi Unkapanı Pilavcısı	Hasfırın Cd. No:4 D:B, Beşiktaş	2900645	4104320	1	9
+Yüksel Balık Tarabya	Tarabya Mah. Sahil Yolu, Haydar Aliyev Cd. No:208 34457, Sarıyer	2905357	4113869	1	9
+MM Bahcecik Tarabya	Şakacı Sk. No:2, Sarıyer	2905293	4113786	33	9
+Kolejist - Torch Tarabya	Adnan Kahveci Caddesi 140, Sarıyer	2904985	4112962		9
+Tarihi Meydan Tiritçisi	Eşarizade 1. Sokak No:4, 42030, Karatay	3250366	3787140	1	9
+Ozdoken Tarim Makinalari	Fatih Bayram Paşa Cad, Güvençli Sk. No:5, Karatay	3252048	3792140		9
+Tarihi Medrese Kahvehanesi	No:4, Belh Cd. No:1, Selçuklu	3249857	3789328	2	9
+Taru Cave Suites	Aksakal Sk. No:9, Ürgüp	3490460	3863458	4	9
+Tarihi Tepebağ Ocakbaşı	Süleyman Demirel Blv. No:8, Çukurova	3529501	3705272	1	9
+Tarihi Talas Çorbacısı	Atatürk Blv. No:60 D:G, Talas	3555265	3869006	1	9
+Tarihi Çiçek Lokantası	Necatibey Cd. No:15, Çankaya	3285221	3992490	1	9
+Tarihi Yeşilçam Konağı	Eti Zafer Sokak 14, Altındağ	3285605	3994231	3	9
+Tarihi Şengül Hamamı	Hacı Bayram Mah. Denizciler Cad, Acıçeşme Sk. No: 3, Altındağ	3286042	3993638	33	9
+Tarihi Erzurum Kebapçısı	Yanyol Cd. no:67, Tuzla	2929095	4085627	1	9
+Tarzz Bar Büyükada	Çiçekli Yalı Sk. 2C, Adalar	2912996	4087470		9
+Tartolet Pasta Cafe	Baraj Yolu Cad. 36/A, Ataşehir	2913612	4099392	2	9
+Tarihi Kahve Köşkü	Kutucular Sk. No:35, Bolu	3160271	4072940	2	9
+Tarif Cağ Kebap	Adnan Menderes Blv. No:3, İzmit	2995920	4076373	1	9
+Tarihi Gar Kafe	Devlet Demiryolları Cd. No:10, Tekkeköy	3645778	4121506	2	9
+Tarihi Muşta Lokantası	Atatürk Bulvarı No:42, 19 Mayıs	3610474	4147034	1	9
+Sanliurfa Tarim ve Hayvancilik	İmambakır Mahallesi 702. Sokak No: 6 Haliliye, 702. Sk. No: 6	3881882	3716222		9
+Tarihi Kalkanoğlu Pilavı	Tophane Cami Sk. No:3, Ortahisar	3972112	4100816	1	9
+Tarsus Aşiyan Düğün Salonu	Yavuz Donat Bulvarı 50B, Tarsus	3488991	3693016		9
+Garanti BBVA Tarsus Çarşı	İsmet Paşa Bulvarı 11A, Tarsus	3489497	3691622	12	9
+Usta Dönerci - Tarsu Avm	Adana Blv. Tarsu Alışveriş Merkezi No:57 D:132, Tarsus	3490460	3692033	3	9
+Tarihi Karataş Hoşgör Hamamı	Mithatpaşa Cd. No:360, Konak	2712082	3840979	33	9
+Michelin - Tarhanlar Otomotiv Euromaster	Yokuşbaşı mah. Emin Anter Blv, Bodrum	2744165	3704398	28	9
+Alaşehir Tarım Kredi Kooperatifi	Atatürk Blv. Pk:45600 Alaşehir/manisa	2851675	3835337		9
+Tarihi Saray Pide Evren	15 Temmuz Mah. İstiklal Cad, 1490. Sk. No:3A, Bağcılar	2881980	4103393	1	9
+Arnavutköy Tarım ve Orman Müdürülüğü	Yıldırım Beyazıt Caddesi 41, Arnavutköy	2874256	4118890		9
+Tarihi Demirci Doner Lokantasi	Halıcılar Cd. No:98/1, Fatih	2894357	4101507	1	9
+Tarihi Karaköy Balıkcısı Grifin	Kardeşim Sokak 45, Beyoğlu	2897302	4102223	1	9
+Hisart Canlı Tarih Müzesi	Dr. Cemil Bengü Cd. No:21, Kağıthane	2898353	4107131	21	9
+Özel Tarkmancas Ermeni İlkokulu	Taş Basamak Sk. No:44, Beşiktaş	2902323	4104974	10	9
+Tarihi OKTAY KURABiYE FIRINI	Yaverağa Sk. 1/A, Beşiktaş	2900292	4104597	33	9
+Tarihi Taşhan Alem-i Çarşı	Taşhan Sk No:6, Afyonkarahisar	3053658	3875517	19	9
+Tarihi Seki Cesme Hamami	Doktor Mehmet Armutlu Caddesi 1, Karaman	3322190	3717997	33	9
+Tarihi Yeni Uğur Helvacısı	23012. Sk. Bakırcılar Çarşısı İçi No:13/A, Seyhan	3533018	3698315	33	9
+Tarihi Nuri Has Kebapçısı	28007. Sk. No:10, Seyhan	3532501	3698532	1	4
+T.C. Tarım ve Orman Bakanlığı	Dumlupınar Bulvarı 161, Çankaya	3275154	3990583		9
+Tarhan Kebap ve Kadayıf Salonu	Tarhan kebap ve kadayıf salonu, Örnek Sk. No:15 D:c, Melikgazi	3547441	3872097	1	9
+Trabzon Tarihi Avrasya Pazarı	Avrasya Pazarı No:10, Ortahisar	3971811	4101144	19	9
+Çanakkale İl Tarım ve Orman Müdürlüğü	Atatürk Caddesi 33, Çanakkale	2641059	4014880		9
+Antalya İl Tarım ve Orman Müdürlüğü	Tarım Kampüsü, Vatan Blv. 2 A, Muratpaşa	3068666	3690260		9
+Tarihi Adil Müftüoğlu Uğur Lokantası	Mithatpaşa Cd. No: 159, Balçova	2705027	3839386	1	9
+VakıfBank Cetvel Tarsus/Mersin Şubesi	Şehit İshak Mahallesi Atatürk Bulvari No:108A, Tarsus	3488016	3692080	12	9
+Issız Han Tarihi Butik Otel	Gölkıyı Mah.(Köyü) No:582, Bursa	2847766	4022017	4	9
+Tarihi Süleymaniye Kurufasülyecisi Beydağı Lokantası	Süleymaniye Camii Karşısı, Prof. Dr. Sıddık Sami Onar Cd. No:23-27, Fatih	2896299	4101562	1	9
+İslam Bilim Ve Teknoloji Tarihi Müzesi	Gülhane Park Restaurant, Nöbethane Caddesi 1, Fatih	2897937	4101315	21	9
+Tarihi Meşhur Eyüp Sultan Güveççisi	Mahallesi, Fahri Korutürk Cd. No:10, Eyüpsultan	2893230	4104806	1	9
+The Grand Tarabya Hotel Managed by Accor	Haydar Aliyev Cd. No:154, Sarıyer	2905759	4113958	4	9
+Şakalak Tarım Mak. A.Ş (Genel Merkez)	Kos Bölgesi Büyük Kayacık Mah. Evrenköy Cad No :1 Sokak no 4Selçuklu	3260917	3798185		9
+Hacı Ömer Tarman Anadolu Lisesi	Hoşdere Caddesi 111y, Çankaya	3284743	3989188	10	9
+Beypazarı Tarihi Taşkıran Konağı Otel	Lale Sk. No:8, Beypazarı	3191703	4016949	4	9
+Otokoç Tarsus Volvo Yetkili Satıcı ve Servis	4572 Sk No:2, Tarsus	3486861	3690162	33	4
+Tarihi Meşhur Eyüp Sultan Güveç Pidecisi	Mareşal Fevzi Çakmak Cd. No:8 D:A, Bahçelievler	2884569	4099272	1	9
+Suadiye Haci Mustafa Tarman Anadolu Lisesi	Emin Ali Paşa Cd. No:35, Kadıköy	2908862	4096202	10	9
+Osmaniye Il Gida Tarim ve Hayvancilik Mudurlugu	Kadirli Yolu Otoban Girişi, Osmaniye	3624517	3709924		9
+Tarihi Ozel Bahce Sebze Meyve Selamet Subesi	Gazi Cd. No:152, Osmangazi	2907291	4020482	33	9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Türkev - Dede Efendi Evi - Türkiye Tarihi Evleri Koruma Derneği	Ahırkapı Caddesi 17, Fatih	2897972	4100319	21	9
+Taryatur	Atatürk Blv. No 194, Ayvalık	2669306	3932049		9
+Tarihi Uzunköprü	Mimar Muslihittin Sk, Uzunköprü	2668344	4126983	21	9
+Tart cafe	Akdeniz Üniversitesi Yakut AVM, Konyaaltı	3065345	3689811	2	9
+Tart Cafe	Fındıklı Sk. no:8/B, Kadıköy	2906684	4098107	2	9
+Tarla Fethiye	Cahit Gündüz Cd. No:19/A, Fethiye	2912130	3663537	1	9
+ÇOban Tarim	Cumhuriyet Cd, Finike	3013455	3634963	33	9
+Taraftar Büfesi	Metin Kasapoğlu Cd, Muratpaşa	3072653	3686619	1	9
+Kekova Tarım	Şelale Sokak 325/1, Kepez	3076704	3693655	17	9
+Tarık Dondurma	akıllı Apartmanı, Yakar Sk. 1 C, Alanya	3199164	3655502	33	9
+Tarsus Anaokulu	3365. Sk. No:2, Tarsus	3488240	3692661	10	4
+HLC Tarım	Çanakkale Asfaltı Caddesi 6, Menemen	2707036	3858263		9
+Cafe Tarçın	Bostanlı Mahallesi Aşık Veysel Sokak, No:6349 16/B, Aşık Veysel Sk 14, Karşıyaka	2709161	3846140	2	9
+Tara kuafor	Mozaik Çarşı No:12, Ataşehir	2913594	4099035	33	9
+Seç Tarım	1573. Sk, Konak	2717090	3844004	33	4
+IPSO Tarım	Soke-Bagarasi Yolu Sagi	2743477	3773744		9
+Tarla Pide	Aydın Cd, Söke	2741262	3776076	1	9
+Özgür Tarım AŞ	Kuvayi Milliye Cd No: 7, Saruhanlı	2758418	3872497	33	9
+Sadiçlar Tarım	Kırkağaç	2767480	3910592		4
+Köseoğlu Tarım	Yamaçlı Mah. Karataş Cad, Yüreğir	3533913	3697965		9
+Alagöz Tarım	Lefkoşe Cd. No:184, Nilüfer	2898555	4019247	33	9
+Tarihi Eminönü	Yıldırım Beyazıt Cd. NO:177, Bahçelievler	2883082	4100949	33	9
+Tarih Vakfı	Ragıp Gümüş Pala Caddesi 10, Fatih	2896873	4101894		9
+Tarihci Kitabevi	Moda Cd. 104/A, Kadıköy	2902482	4098532	33	9
+Tarkan Otomotiv	Demirciler Sitesi 10. Cad. No:40, Zeytinburnu	2889601	4100364	33	9
+Tarkan Otomotiv	Kayışdağı Cd. No:167c, Ataşehir	2914006	4097868	33	9
+Tarihi Çınaraltı	Çengelköy Mah. Çengelköy Cad, Çınarlı Cami Sk. No:4, Üsküdar	2905279	4105028	2	9
+Hatipoğlu Tarım	abdurrahmanlar gebiz yolu 1. km, Serik	3092785	3695401		9
+Önal Tarım	948. Sk. No:20/A, Bucak	3059213	3745493		4
+ersoz tarım	Özkafa Sk. 12-30, Karatay	3253813	3790673		9
+Atak Tarım	Bayır Sanayi, Milenyum Cd. Sitesi No:36N, Karatay	3255774	3792633		9
+Tarhan Petrol	ESKİ KAYMAKAMLIK KARŞISI, Beş Temmuz Cd. no:16, İskenderun	3617290	3658981	14	9
+SariÇİÇEk Tarim	Dinar yolu üzeri Pazarağaç ksb, Çay	3093471	3857042	33	9
+Tarkan Optik	TARKAN OPTİK, Emek Mah. Ertaş Cad. No: 211 A/B ODUNPAZARI ESKİŞEHİR	3057349	3974883	33	9
+HSM TARIM	Balsu Bulvarı 9B, Odunpazarı	3057125	3975687		9
+Tarım Camii	Yenimahalle	3280295	3996222	8	4
+Tarabya Balık	Attar Sk. NO:8, Çankaya	3286703	3989793	1	9
+Kabaca Tarim	Eski İstanbul CaddesiNo:8/A, Gebze	2949324	4088688		9
+Taraklı Belediyesi	Hacı Murat Mah Cumhuriyet Meydanı No:19, Taraklı	3049365	4039709		9
+Şıracı Tarım	Zübeyde Hanım Cd, İskilip	3447368	4073276		9
+Tarantino Pub	Yavuz Sk. No:18, İzmit	2992347	4076256		9
+HS Tarım	Sk:108 No:2 Duk:4, Kızıltepe	4056967	3719008	33	9
+Tarcin Alacati Otel	5006. Sk. no:2, Çeşme	2637243	3829269	4	4
+Alaçatı Zeytin Tarla	14015. Sk No1, Çeşme	2636488	3828497	1	4
+Tarihi Adıyaman Çiğköfte	Seyfettin İnce 7. Sk. no: 51/A, Dalaman	2880901	3677056	2	9
+Tarhun Restaurant & Bar	Skopea Inn Hotel, Turgut Özal Cd. No:1/B, Fethiye	2893941	3675513	1	9
+Tarihi Eminönü kahvecisi	Yalı Köşkü Cd. No:8, Fatih	2897378	4101648	2	9
+Tarihi Eminönü Kahvecisi	Selmani Pak Cd. No:28, Üsküdar	2901645	4102551	2	9
+Mdt Denge Tarim	1757. Sokak 6, Yenişehir	3459972	3679565		9
+Tarsuslu Murat Usta	Kiremithane mah Eraslan apt, 4406. Sk. 16/B, Akdeniz	3462333	3679543	1	9
+Tarihi Beyoğlu Kokoreççisi	İstiklal Cd. 118/A, Akdeniz	3462389	3679647	3	9
+Keskinler Tarım Makinaları	Karataş Cad, Yüreğir	3535526	3691850	33	9
+Tarsus Derece Koleji	2971. Sk. No: 11/A, Tarsus	3486123	3689969	10	4
+Renault Çayan Tarsus	Sait Bolat Bulvarı 74, Sait Polat Blv. No:74, Tarsus	3487374	3690367	33	9
+Tarsus Ticaret Borsası	3294 Sok No:1, Tarsus	3492834	3691969		9
+Tariş İncir Birliği	Gazi Bulvarı No:16 Vural İş Merkezi Kat:7 Da:14, Konak	2713318	3842430		9
+Tarihi Alsancak Pilavcısı	1479. Sk. No:13 D:B, Konak	2714414	3843988	1	4
+Tarihi Kemeralti Borekcisi	Anafartalar Cd. No:93, Konak	2713194	3841837	33	9
+TARHAN SiGORTA AR.HİZM.	Uğur Mumcu Cd. No:23 D:11, Biga	2724249	4022778		9
+Tarihi Sarioglu Lokantasi	Aydın Muğla Yolu No:9, Efeler	2783857	3781688	1	9
+MTS Çalı Tarim	Mahallesi, Akhisar Cd. No: 37/A, Şehzadeler	2743847	3862413		9
+Tarihi kavaklı köyü	Kavaklı Mahallesi Sultanhisar	2814307	3792865		9
+Tarihi Abacıoğlu Hanı	Anafartalar Caddesi 226, Konak	2713453	3841854	1	9
+KÖYMAK Tarım Makineleri	KARATOPRAK MEVKİİ KARATOPRAK MEVKİİ No:94, Baldırma	2788168	4033065		9
+ÇElmak Tarim MakİNalari	İbirler Mah. Tavşan Tepe Sk. No:14 A-1, Balıkesir	2796660	3972785		9
+Tarihi Bursa Simitçisi	Mustafa Sk. No:2 D:1, Osmangazi	2902273	4020166	33	9
+Tarihi çınar kebapçısı	Cumhuriyet Cd. No:151, Osmangazi	2906076	4018599	1	9
+Tarihi Kınalıada Fırını	Kınalı Çarşı Caddesi 38, Adalar	2905516	4090794	33	9
+Tarihi Menekşe Balıkçısı	Tarihi Balıkçılar Çarşısı, Basınköy Mahallesi İstanbul Cad, Florya Cd, Bakırköy	2877788	4097564	1	9
+Tarihi Çemberlitaş Börekçisi	Tonguç Baba Cd. No:44/A, Esenyurt	2869038	4100502	1	9
+Tarihi Osmanlı İşkembecisi	Yıldırım Beyazıt Cd. No:245a, Bahçelievler	2882588	4101289	1	9
+Tarihi Kayıkçıoğlu Fırın	Reyhan Cd. 38 B, Küçükçekmece	2879089	4099308	33	9
+Tarihi Iskender Kebapcisi	Yayla, Ferit Selimpaşa Cd No:67, Bahçelievler	2885888	4100804	1	9
+Tarihi Eminönü Balikçisi	Ragıp Gümüşpala Cd. No:27c, Fatih	2896531	4101905	1	9
+Tarihi Kastamonu Pastanesi	674. Sk No:36, Bağcılar	2886065	4103347	33	4
+Catalca Tarım Market	Münif Sevi Cd, Çatalca	2846172	4114491		9
+Tarihi Satır Kebapçısı	Bakırköy	2887695	4098356	1	4
+Tarhan Uygur Restoranı	Adnan Menderes Vatan Blv. 29-1 D:A, Fatih	2894518	4101292	1	9
+Tarihi Cerrahpaşa Fırını	Koca Mustafapaşa Cd. No:16, Fatih	2894319	4100758	33	9
+Tarihi Haliç Fırını	Yavuz Sultan Selim Mh.haliç cad:Şair nabi sokak:no:47/a fatih istanbul	2895213	4102425	33	9
+Tarihi Haliç İşkembecisi	Abdülezelpaşa Cd. No:117, Fatih	2895194	4102963	1	9
+Tarihi Beyazıt Kahvecisi	Vezneciler Caddesi 25, Fatih	2896004	4101170	2	9
+Tarihi Çeşme Hamamı	Bankalar Cd. No:21, Beyoğlu	2897264	4102420	33	9
+Tarihi Vefa Salepçisi	Vefa Cd. 69a, Fatih	2895879	4101560	2	9
+Tarihi Temiz Köftecisi	Sururi Mahallesi Hacı Küçük Camii Sokak Bina No: 6/B, Fatih	2897063	4101408	1	9
+Tarihi Beyoğlu Pilavcısı	Tarlabaşı Blv No:61, Beyoğlu	2897924	4103612	1	9
+Tarihi Kuzguncuk Fırını	İcadiye Cd. :15/A, Üsküdar	2902981	4103593	1	9
+Tarihi Safranbolu Fırını	Merdivenköy Cd No:55, Kadıköy	2906921	4098610	33	9
+Tarihi Safranbolu Fırını	Mustafa Mazharbey Sok. No:79, Kadıköy	2905757	4098176	33	9
+Tarihi Göztepe Fırını	Tütüncü Mehmetefendi Cd. No:75, Kadıköy	2906688	4097931	33	9
+Aslanlar Tarim Ürünleri	Yaş, Bayrampaşa Meyva-Sebze Hali No:389	2888891	4104840	33	9
+Salon kırık tarak	Küçükpınar Cd. no 4A, Pamukkale	2915571	3773143	33	9
+Mer Balık Tarabya	Haydar Aliyev Caddesi 10, Beşiktaş	2902348	4108119	1	9
+Rota Tarım Seracılık	Fettahlı 18002 Sokak, Aksu Cd. No:14	3081262	3698964		9
+Tarabya Vet Life	Adnan Kahveci Cd. No:31, Sarıyer	2903955	4113371	33	9
+Tarabya Final Okullari	Nuri Paşa Cd. No:34457, Sarıyer	2904786	4112870	10	9
+Tarabya İngiliz Okulları	No:, Sait Halim Paşa Cd. No:10, Sarıyer	2906782	4112056	10	9
+Çamlık Garden Tarabya	Kireçburnu Prof Aykut Barka cad, Çam Yolu Sk. No:49, Sarıyer	2905062	4114472	3	9
+Emirgan Tarihi Çınaraltı	Doğru Muvakkithane Caddesi 4, Sarıyer	2905624	4110495	1	9
+Tarihi Kapu Camii	Esenlerli Sokak 15, Meram	3249940	3786988	8	9
+Tarihi Bedesten Dönercisi	Yusufağa Sk. No:6 D:1, Karatay	3250097	3787080	1	9
+Tarihi Nargileciler Konağı	aziziye mahallesi sokullu mehmet paşa sokak, Mengüc Cd. 10/A, Karatay	3250475	3786890	2	9
+Taspinar Tarim Ticaret	Yaş Meyve Sebzeciler Sitesi, 10515. Sk. No:4, Karatay	3252261	3791348		9
+Önallar Tarım Aletleri	Konya Organized Industrial Zone, Evrenköy Cd. No:3 D:4, Selçuklu	3261945	3796392		9
+Tarık Bugra Ilkokulu	Mahallesi Muhtarlığı, Doğancı Sokak 41, Akşehir	3142218	3835118	10	9
+Tarihi Odunpazarı Kahvecisi	Işıklar Sk, Odunpazarı	3052322	3976495	2	9
+Turan Tarım Makinaları	2. Cd. No:7, Odunpazarı	3062396	3974730		4
+Tarımöz Tarım Makinaları	Büyükkayacık Mahallesi, Vali İhsandede Caddesi 12 nolu sokak no : 18, Selçuklu	3261530	3798552		9
+Özduman Tarım Makinaları	512 Nolu Sk No:4, Konya	3263224	3799922		9
+Torunoglu Tarim Makine	2. Sk. No:3, Karaman	3329190	3720567		4
+Tara Kuaför Çayyolu	3343. Cadde 19, Çankaya	3268713	3986382		9
+Baha Tarım Market	Ebul Feyiz Elçibey Caddesi 62D, Çumra	3278871	3755507		9
+Sinop Tarihi Cezaevi	Sinop	3514359	4202529	32	4
+Seta Tarım Market	Eski Sanayi Cd. No:11, Yahyalı	3535838	3810155	17	9
+Tarım Kredi Lojistik A.Ş.	2185. Cadde No:20F İç Kapı No: 14, Çankaya	3278902	3991635		9
+Tabiat Tarihi Müzesi	"Eskişehir Yol, Balgat", Çankaya	3279859	3990229	21	9
+Taraça Bar & Restaurant	Willy Brand Sokak 1A, Çankaya	3285512	3989057	1	9
+Tarım-iş Sendikası	Bankacı Sokak 10, Çankaya	3285897	3991443		9
+Tarihi Çeşnigir Köprüsü	köprüköy, Karakeçili	3342960	3958098	32	9
+Tarihi Mutfak Lokantası	Mithatpaşa Cd. No:64 D:B, Çankaya	3285956	3991883	1	9
+Tarihi Beykoz Corbacisi	AŞAĞI NOHUTLU, Lise Cd. NO 17B, Yozgat	3481030	3982265	1	9
+Tarihi Tuzla Tesisleri	Mustafa Kemal Cd, Tuzla	2929543	4084484	1	9
+Tarihi Karacabey Hamamı	Talatpaşa Blv No:101, Altındağ	3286594	3993373	33	9
+Tarihi Karaköy Fırını	607/1. Sk. 17-17/A, Gebze	2942305	4079168	33	4
+Tarihi Şen Lokantası	Vukela Cd. No:10, Kadıköy	2909433	4095509	1	9
+Tarihi Maltepe Çorbacısı	Rıhtım Cd. no:11, Maltepe	2912740	4092260	1	9
+Fatih Otomotiv Tarim	Mimar Sinan Mahallesi Üsküdar caddesi No: 1, E caddesi Yedpa Ticaret, Ataşehir	2916424	4098331		9
+Tarko Hijyen Market	Nil cad, Sinem Sk. 32/A, Maltepe	2914930	4094104	33	9
+Tarz-ı Hayal Kafe	Saraç Sokak 1, Bilecik	2998128	4014253	2	9
+Taraklı Süt Ürünleri	Taraklı Avdan Köyü Yolu	3051648	4039794	33	9
+Tarihi Han Börekçisi	100. Yıl Blv 18/A, Yenimahalle	3274726	3996587	33	9
+Sermak Tarım Makinaları	Karacaağaç Mah. Uluyol Sok. No:1/4B, 14100 BOLU - Merkez	3166745	4073857		9
+Tarihi Beyoğlu Ankara	Nuri Pamir Cd. No:2, Keçiören	3286438	3999892	2	9
+Ercanlar Gida Tarim	Kotko toptancilar sitesi. eski hal önü, İzmit	2994549	4075933	33	9
+Güven Tarım Aletleri	Kamil Kara Blv. No:220, Kadirli	3608311	3736490	33	9
+Tarihi Çarşamba Pide	Samsun - Ordu Yolu, Çarşamba	3663051	4121812	1	9
+Koray Tarım Ürünleri	Ekin Pazarı Sk, Merzifon	3546201	4086078		9
+Tarihi Bakircilar Kahvesi	Çamurcu Sk. No:28, Şahinbey	3738208	3706531	2	9
+Gürkan Tarim Makinalari	E-90 Karayolu Ş.Urfa Yönü Sokak 72, Nizip	3780488	3699944		9
+Tarihi Manifaturacılar Sitesi	Erzincan	3949104	3974591	33	4
+Maristan Tarihi Konak	94 şirin sokak no: 10, Artuklu	4073939	3731192	4	9
+Tarihi Bulancak Hamamı	Hamam Sk. No:8, Bulancak	3823211	4093875		9
+Dikmen Tarım Ve Hayvancılık	Süleyman Demirel Cd. No:36, Taşköprü	3421527	4151331	33	9
+Tarihi İnebolu Dönercisi	Hacı Numan Cd. No:9, İnebolu	3376083	4197807	1	9
+Tarihi Yalı Kahvesi	Kurtuluş Cd, Sinop	3514965	4202448	2	9
+Tarihi Divan Konağı	Tarihi Divan Konağı, Orta Karataş Sk. No:14, Sur	4024004	3791399	2	9
+Cıngıroğlu Tarım Market	Karadeniz Cd. No:15, Altınordu	3789439	4097814	33	9
+Tarihi Hasır Ocakbaşı	Mareşal Fevzi Çakmak Cd. No:43, Ardahan	4270333	4111205	1	9
+Tarihi Balkan Köfte Evi	Bülent Baratalı Blv. no:66/a, Urla	2676681	3832595	1	9
+Opet Tarihe Saygı Ortaokulu	Ahmet Meriç Sk. No: 43, Eceabat	2635674	4017941	10	9
+Altın Fide Mestaş Tarım San ve Tic Ltd Şti	Burunucu Sokak 19-1, Kumluca	3021868	3635258		9
+Tarsim Antalya Bölge Müdürlüğü	Atatürk Bul, Konyaaltı	3062481	3685894		9
+Tarık Uysal Fotoğraf Stüdyosu	Saray Mh. Kıbrıs Cd. Köşekonak Ap. No:27, Anamur	3283273	3607769		9
+Öz kılıçsan tarım makinaları	merkez mahallesi türbe caddesi, Erdemli	3430811	3660855		9
+Metalab Tarımsal Analiz Laboratuvarı	5001. Sokak 40, Akdeniz	3462719	3680765		9
+Kuşadası Tarihi Osmanlı Dürümcüsü	Ülgen Sokak 1, Kuşadası	2726187	3786219	3	9
+Mega Egitim Kurumlari Tarsus	Nene Hatun Cd. No:31, Tarsus	3488308	3692373	10	9
+Tarsus Maya Goz Merkezi	2903. Sk. No:9, Tarsus	3488358	3691470	6	4
+Kuveyt Türk Tarsus Şubesi	Adana Blv. No: 3 D:B, Tarsus	3489614	3691701	12	9
+Tarsus Ticaret Ve Sanayi Odası	3416. Sokak 37, Tarsus	3489631	3691553		9
+Ege Tarimsal Arastirma Enstitusu	Çanakkale Asfaltı Cd. No: 138, Menemen	2705284	3856631	11	9
+Izmir Sanat ve Tarih Muzesi	Kültürpark, Konak	2714312	3842748	21	9
+Arkas Deniz Tarihi Merkezi	80. Sk. No:28, Bornova	2722005	3846351	21	4
+Manisa Tıp Tarihi Müzesi	2504. Sokak, Şehzadeler	2742643	3861111	21	9
+Darkale Köyü Trakhoula -Tarhala	Darkale Köyü, Soma	2759660	3915946		9
+Meşhur Tarihi Agora Söğüşçüsü	Eşrefpaşa Caddesi Güzelyurt mah Mahallesi No:36A, Eşrefpaşa Cd. 36A, Konak	2713675	3841929	3	9
+Muğla Tarım ve Orman Müdürlüğü	Hasat Sokak 1/7, Menteşe	2835616	3721506		9
+Gönen Tarım İlçe Müdürlüğü	Kızılay Cd, Gönen	2765499	4010748		9
+Tarzım Erkek Kuafor Salonu	Sekine Evren Caddesi 103A, Alaşehir	2851303	3834941	33	9
+Tarık demir gayrimenkul otomotiv	Mehmetçik Caddesi 129, Bandırma	2796203	4034602	1	9
+Tarihi Hasan Çavuş Helvacısı	Mehmetçik Caddesi 5, Bandırma	2796811	4035163	33	9
+Tarihi Ortakoy Kumpircisi Bandirma	Hükümet Caddesi No:5/a, Bandırma	2797141	4035512	1	9
+Tarihi Merinos Tren İstasyonu	Dr. Sadık Ahmet Cd. No:191, Osmangazi	2904919	4020193	2	9
+Tarihi Osmanlı Tulumbacısı Bursa	2. Er Sk. No:19/A, Nilüfer	2898335	4021623	33	4
+Sezer Tarim ve Sagim Teknolojileri	Sırabademler Mah., Karacabey - Bursa Karayolu Kümeevler No:14	2836386	4018211		9
+Ayfa Tarım Urunleri Limited Sti.	Turan Özek Caddesi 16A, Karacabey	2835620	4021387		9
+Tarihi Saray Pide Kirazlı	Mahmutbey Cd. No:126, Bağcılar	2883395	4103306	1	9
+Tarhan Koleji Başakşehir Kampüsü	Muhsin Ertuğrul Caddesi 4, Başakşehir	2877789	4106751	10	9
+Tarihi Cinaralti Piknik Alani	Dr. Çeşme Caddesı No:133, Çatalca	2843430	4116419	1	9
+Kol Köfte Tarihi Sofram	Malazgirt Sk. No:18 D:1a, Bayrampaşa	2890183	4103725	1	9
+Panorama 1453 Tarihi Müzesi	Topkapı Kültür Park İçi Yolu, Zeytinburnu	2892027	4101822	21	9
+Tarihi Merkezefendi Koftecisi Capa	Başvekil Caddesi 17, Fatih	2893310	4101422	1	9
+Tarihi Kasımpaşa Börekçisi 1947	Kasımpaşa Cami Sk. No:15, Beyoğlu	2896815	4103281	33	9
+Elibol Tarihi Yeşildirek Hamamı	Tersane Caddesi 124, Beyoğlu	2896905	4102567	33	9
+Tarihi Kapalicarsi Onder Koftecisi	Halaskargazi Caddesi, Ayla Algan Sok. No: 22/A, Şişli	2898873	4105079	1	9
+Paşam Tarım Turizm Gıda San. Ve Tic. Ltd. Şti.	Solak mah. 4007 sok, Aksu	3088556	3695936		9
+Tarabya Çözüm Akademi Okulları	Avşar Sk. No:9, Sarıyer	2904384	4112811	10	9
+Tarabya Çilingir Profesyonel Anahtarci	Hacıosman'dan 700 metre içerde, Araba Yolu Cd. No:71, Sarıyer	2903441	4114635		9
+Beyşehir Tarihi Eşrefoğlu Hamamı	Kahvehane Sk. No:4, Beyşehir	3171794	3768421	8	9
+Özel Tarabya İngiliz Okulları Tic. A.Ş.	Şalcıkır Cd. No:44, Sarıyer	2905049	4113914	10	9
+Konya Gıda ve Tarım Üniversitesi	Beyşehir Caddesi 9, Meram	3247425	3787628	11	9
+Tarihi Pideci Hasan Şendağlı	Karaman Caddesi 41, Karatay	3250089	3786825	1	9
+Kılınç Makina Tarım San. Tic. Ltd.Şti.	Vatan Sanayi Hasmavi Sokak No. 43, Karatay	3256746	3787113		9
+Tarihi Mimar Sinan Camii	Mimar Sinan Cd. No:24, Isparta	3055479	3776440	8	9
+Polatlı İlçe Tarım Müdürlüğü	Nasrettin Hoca Blv. No:12, Polatlı	3214053	3957497		9
+Anil Yataganli Tarim Makinalari	Büyük Kayacık O.S.B.Mahallesi, 8. Sk. No: 12, Selçuklu	3261211	3798092		9
+Türk Tarih Müzesi ve Parkı	Kızılelma Caddesi No:1, Etimesgut	3264045	3990304	21	9
+Evcen Tarim Market ve Fidancilik	45. Sk. No:14 D:b, Karaman	3322147	3718176	33	4
+Karaman Yeşildere TOKİ Tarımköy	SAFA SOKAK, Karaman	3341518	3725771		9
+Taranta Babu Sahaf ve Cafe	Mahallesi, Öğretmen Okulu 1. Sk. No:5/15, Niğde	3467289	3796698	2	9
+Tarihi Kazancılar Asmaaltı Kebap	75364. Sokak 38, Seyhan	3527274	3702063	1	9
+Tarihi Atmaca Mangal Keyfi	Adnan Menderes Blv. No:107, Çukurova	3529053	3706288	1	9
+Ilce Tarim ve Orman Mudurlugu	Gemlik	2918056	4042629		4
+Özdemirhan Döküm ve Tarım Makinaları	Adana Osmaniye Yolu, Ceyhan	3577913	3705241		9
+Doç. Dr. Tarık Çavuşoğlu	Muhsin Yazıcıoğlu Caddesi 31, Çankaya	3281001	3989951	6	9
+TRT Yayıncılık Tarihi Müzesi	Turan Güneş Bul, Çankaya	3284193	3984575	21	9
+Tarhan Filo Araç Kiralama	Bekir Yıldız Blv No:106 D:C, Kocasinan	3549419	3875090		9
+Tarihi Adana Kebapcisi Kosk	Köşk Cd. 84/A, Melikgazi	3551948	3872002	1	9
+Tarihi Adana Kebapçısı Mehmet	Tavlusun Mahallesi,gaffar okkan bulvarı,no 30/c D300, Melikgazi	3558301	3872952	1	9
+Öz-Ay Tarım Market	Kestel	2921570	4020447	17	4
+Recep Tarik Cevikel Ilkokulu	448. Sk. Pk:16245, Osmangazi	2910307	4027433	10	4
+Yozgat Tarim Il Mudurlugu	Hüzni Sk. No:35, Yozgat	3481542	3982470		9
+Tarihi Prinkipo Dondurma&Waffle	Şht. Recep Koç Cd. No:1 A, Adalar	2912849	4087430	33	9
+Tarihi Sarıyer Börekçisi Erenköy	Erenköy Mah.Şemsettin Günaltay Cad.No:172/A, Kadıköy	2908301	4097296	33	9
+Tarihi osmanli pilavci cafe	Hilal Cd. No:14, Sancaktepe	2923192	4098565	1	9
+Osmanli Padisahları Tarih Seridi	A. Refik Öztürk Cd. No:85, Bilecik	2998637	4014333	21	9
+Tarakli Termal Tatil Köyü	sakarya, Taraklı	3047886	4039974	4	9
+Taraklı Toplum Sağlığı Merkezi	Kozcağız Sk. No:1, Taraklı	3049543	4039759		9
+Beypazarı Kent Tarihi Müzesi	Cumhuriyet Cd. no:79, Beypazarı	3192085	4017038	21	9
+Tarcanlar Tuning Oto Ekspertiz	KDS-2 SOK NO:27 B BLOK, Ümraniye	2918619	4099653	27	9
+Hacı Mustafa Tarman İlkokulu	Mecit Sk. No:4, Keçiören	3282718	3997110	10	9
+Taç Tarim Doğal Park	Düzce	3107338	4076937	20	4
+Kdz.Ereğli Beşiktaş Taraftarları Derneği	Süleyman Seba Sokak No:9 Kat:2, Ereğli	3142033	4128020	24	9
+İslam Bilim Tarihi Müzesi	Yeşil Cami Cd. No:5, Şahinbey	3736336	3705697	21	9
+Doksallar Hırdavat Tarım Mühendislik	Kızıltepe Sanayi Sitesi	4061818	3721385	33	9
+Mardin Tarihi Emir Hamamı	Cumhuriyet Caddesi No:185, Artuklu	4074186	3731384		9
+Tarihi Ortaköy Kumpircisi Trabzon	2 no. lu Beşirli Mh. Tenis kompleksi karşısı 61040, Ortahisar	3967384	4099607	1	9
+Silifke İlçe Tarım ve Orman Müdürlüğü	Abdi İpekçi Caddesi 19, Silifke	3392904	3637965		9
+Sofioğlu Fındık Lahmacun & HUMUS TARSUS	Abacı İş Hanı, 3403. Sk, Tarsus	3489548	3691518	1	9
+Tarsus Selale Has Bahce Restaurant	25135 sokak no : 11/A, Tarsus	3489725	3693315	1	9
+Tarsus Selale Ruya Balo Salonu	Kemalpaşa mahallesi mimar sinan bulvarı no:98 Şelale civarı Tarsus	3490089	3693437		9
+Tarsus Üç Kalem Eğitim Kurumları	Tarsu AVM Arkası Fatih Konutları Yanında, 1515. Sk. No:2, Tarsus	3490327	3692299	10	9
+Tarsus Belediyesi Meclis Ve Toplanti Salonu	Tarsus	3492127	3692643		4
+Tarihi Havagazı Fabrikası Kültür Merkezi	Umurbey Mahallesi, Konak	2715178	3844018		9
+İzmir Tarım ve Orman il Müdürlüğü	Sanayi Caddesi 34, Bornova	2719713	3844932		9
+Topcuomer Konagi Tarihi Konak Lokantasi	Mahallesi, Sodra Sk. No:13, Milas	2777953	3731364	1	9
+Kız Kalesi - Tarihi Pelit Kafe	Toptepe, Tire	2774241	3808228	2	9
+Soma İlçe Tarım ve Orman Müdürlüğü	Soma	2761213	3918382		4
+Bandirma Ilçe Tarim ve Orman Müdürlüğü	Paşakonak Mah, Bandırma	2796549	4034086		9
+Yigiter Tarim Tohum Ilac Gubre	Belediye Caddesi 8, Süleymanpaşa	2749156	4097537	33	9
+TarİHİ TaŞ Firin GÜRsel Kavan	Abdal Cd. No:39/A, Osmangazi	2906796	4018687	33	9
+Tarihi Sultanahmet Koftecisi Selim Usta	Bağdat Cad. No:159 D:A, Kadıköy	2905102	4097596	1	9
+İstanbul İl Tarım ve Orman Müdürlüğü	Bağdat Cad. 309/12, Kadıköy	2906903	4096683		9
+Altan Yildiz Tarim Sanayi ve Ticaret A.S.	ÇINARLI MAH. HÜKÜMET CADDESİ NO:216 SÜLEYMANPAŞA/TEKİDAĞ	2749991	4097626		9
+Tarihi Ekmek İçi Sokak Köftecisi	Çimen Sk. No:14/B, Küçükçekmece	2879597	4099496	1	9
+Tarihi Merkezefendi Köftecisi Ahmet Usta	Dere Sokak 14, Zeytinburnu	2891964	4101521	1	9
+Tarihi Hocapaşa İlkcan Çeşme Evi	Hocapaşa Camii Sok. No:19, Fatih	2897556	4101387	2	9
+Tarık Zafer Tunaya Kültür Merkezi	Beyoğlu	2897510	4102853		4
+Tarihi Rumeli Iskembe Salonu Caglayan	Vatan Caddesi 38, Kağıthane	2898095	4107389	1	9
+İsmail Tarman İmam Hatip Ortaokulu	Levent, Muhtar Oya Çolpan Akyüz Sk. No:2, Beşiktaş	2900906	4108607	10	9
+Tarabya Tenıs Eskrım Dagcılık Klubu	Tarabya Yol Caddesı, Sarıyer	2902769	4114067	24	9
+Tarihi Çırçır Suyu Et Mangal	Özdereiçi Cd. No:153, Sarıyer	2904008	4117424	1	9
+Konya İl Tarım ve Orman Müdürlüğü	Larende Cd. No:14, Meram	3248044	3786295		9
+Çayırova Römork ve Tarım Makine Ekipmanları	Büyükkayacık mahallesi 3. OSB 3. Sk No:3 Selçuklu/KONYA	3262012	3796449		9
+Eskişehir İl Tarım ve Orman Müdürlüğü	Süleyman Çakır Cd. No:26, Odunpazarı	3051833	3976922		9
+Emirdağ İlçe Tarım ve Orman Müdürlüğü	Eskişehir Caddesi, Emirdağ	3115231	3902198		9
+Aykut Kalemogullari Tarim Hayvancilik Merkezi	Gülbahçe Sk. No: 1 / C, Karapınar	3355135	3771511		9
+Aksaray İl Tarım Orman Müdürlüğü	Kurtuluş Caddesi 8, Aksaray	3404545	3835558		9
+Tarihi Lezzet Inegol Köfte ve Piyaz	Hoşdere Cd. No:102, Çankaya	3284703	3989317	1	9
+Ankara İl Tarım ve Orman Müdürlüğü	Şehit Cem Ersever Caddesi 14, Yenimahalle	3281391	3995761		9
+Uluslararası Tarımsal Eğitim Merkezi - UTEM	Fatih Sultan Mehmet Bulvarı 36A, Yenimahalle	3281342	3995443		9
+Tarihi Develi Döner Ulus Samanpazarı	Anafartalar Caddesi 72C, Altındağ	3286080	3993643	1	9
+Yozgat İl Tarım ve Orman Müdürlüğü	Mevlana Caddesi 5, Yozgat	3481507	3982451		9
+Demirkaya Terazi Endüstriyel Tartım Sistemleri	Anadolu Cd. No:11/b, Çayırova	2938974	4086316	33	9
+Tarihi Beş Çeşmeler Simit Fırını	Beşçeşmeler Sk. No:12, Maltepe	2912909	4092207	33	9
+Tarihi Çınaraltı Aile Çay Bahçesi	Belediye Meydanı, Göynük	3078527	4039809	2	9
+Sakarya Tarim ve Orman Il Mudurlugu	Sakarya Cd No:373, Erenler	3041580	4074438		9
+Amasya İl Tarım ve Orman Müdürlüğü	Kirazlıdere Mahallesi, Kirazlıdere Sokak No:25 Merkez, Kirazlı Dere, Amasya	3584425	4066172		9
+Tarihi Mehmet Ali Bey Hamamı	Akdeğirmen Mah, Kepenek Cd. No:33, Sivas	3701974	3975399	24	9
+Malatya İl Tarım ve Orman Müdürlüğü	Turgut Özal Bulvarı 157/1, Yeşilyurt	3824787	3833795		9
+Şanlıurfa Tarihi Han Konuk Evi	1251. Sk. No:2, Eyyübiye	3878790	3714955	4	4
+Trabzon İl Tarım ve Orman Müdürlüğü	Mimoza Sokak 4, Ortahisar	3970291	4100294		9
+Muesser Aktas Tarih ve Etnografya Tarih Evi	Unnamed Road, Karaburun	2659920	3851820	21	9
+Muratpaşa Kaymakamlığı İlçe Tarım ve Orman Müdürlüğü	Abdi İpekçi Cd. No:51, Muratpaşa	3069497	3689846		9
+İklim Fide Arif Güvenç Tarim Ltd.Şti.	CALKAYA MAH. Bahar Sokak No:14A CALKAYA MAH, Aksu	3087294	3691431		9
+Mersin Zaza Dil Kültür ve Tarih Derneği	118. Cd, Akdeniz	3463412	3680088		4
+Tarim ve Orman Bakanligi Nazilli Ilce Mudurlugu	Sağlık Cd. Nazilli Kaymakamlığı İlçe Tarım Müdürlüğü	2831934	3791745		9
+Ödemiş Gıda Tarım ve Hayvancılık İlçe Müdürlüğü	Cumhuriyet Caddesi 23, Ödemiş	2797433	3822673		9
+Tarihi Yesil Pideli Köfte ve Izgara Salonu	Ulubatlı Hasan Blv. No:11, Osmangazi	2905830	4019779	1	9
+Tarihi Aynalı Çarşı Pide ve Çantik Salonu	Kapalı Çarşı, Başlıkçılar Sok Eski Aynalı Çarşı İçi No: 19, Osmangazi	2906277	4018437	1	9
+Bursa Buyuksehir Belediyesi Tarihi Belediye Binasi	No:, 6. Uçak Sk. No:3, Osmangazi	2906455	4018377		9
+Büyükçekmece İlçe Tarım Orman ve Hayvancılık Müdürlüğü	İstanbul Cd, Beylikdüzü	2862201	4100617		9
+Tarihi Edirne Tava Ciğer Cihan Usta	Atatürk Cd. No:13 /2, Silivri	2824372	4107369	1	9
+Tarihi Taş Fırın Evin Unlu Mamulleri	Vodina Cd. 82/A, Fatih	2894887	4103131	33	9
+Tarihi Ali Baba Balik Lokantasi Otoparki	Haydar Aliyev Cd. No: 7 D:1, Sarıyer	2904602	4114828	1	9
+Odunpazarı Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Kütahya Yol Üzeri, Odunpazarı	3047950	3976768		9
+Doğan Buyruk Tarım Makineleri Otomotiv Petrol	Güldiken Mahallesi Ortaköy Caddesi No:82 Merkez Kırşehir	3416170	3908640	14	9
+Tarihi Caferpaşa Beylik Hanı Kadınlar Çarşısı	Belediye Meydanı Sokak 22, İnegöl	2951069	4007856	33	9
+Bilecik Il Gıda Tarım Ve Hayvancılık Mudurlugu	Ertuğrulgazi Caddesi 38, Bilecik	2998434	4013611		9
+Cankırı Gıda Tarım Ve Hayvancılık Il Mudurlugu	Yapraklı Bul, Çankırı	3363148	4060377		9
+Sahinbey İlce Gıda Tarim ve Hayvancılık Müdürlüğü	Üniversite Bulvarı 136/a, Şahinbey	3734225	3705676		9
+Cahit Sitki Taranci House Cultural Museum	Cahit Sıtkı Tarancı Sk No:3, Sur	4023555	3791324	21	9
+BAYDER - Bayburt Tarih-Kültür ve Edebiyat Derneği	Gençosman, Genç Osman Mahallesi Akşemseddin Caddesi, Muteber Sk., Bayburt	4022980	4025167		9
+Denizli İl Gida Tarim Ve Hayvancilik Müdürlüğü Lokali	Denizli Tarim Il Mudurlugu, İncilipınar Caddesi 2, Pamukkale	2909861	3776414		9
+Kütahya Valiliği İl Gıda Tarım ve Hayvancılık Müdürlüğü	Adnan Menderes Blv. Köyişleri İl Tarım Müdürlüğü, Kütahya	2996532	3942793		9
+Keskinbiçak Petrol Inşaat Nakliyat Tarim Aletleri Santicltdşti	ŞANLIURFA MARDİN YOLU ÜZERİ 10. KM PARK GÖBEKLİTEPE AKARYAKIT, DEV	3893114	3715968	33	9
+Gap Uluslararasi Tarimsal Arastirma Ve Egitim Merkezi Mudurlugu	Sur	4025675	3794217	6	4
+Seyrek Tarım Ürünleri (Seyrek Kuru Meyve - Seyrek Food)	Çağlayan Sokak No:8, Germencik	2761608	3786946	33	9
+Tarihi Kadınana Konağı Antika Hediyelik Eşya Kafe Restaurant	Zaviye Sultan Mahallesi. Can Baba Yokuşu. NO.42, Afyonkarahisar	3053328	3875367	2	9
+Karayolları 10 Bolge Mudurlugu Hopa YKDI Deniz Tarafı	Çamlıköy, Hopa	4136583	4137765		9

@@ -1,0 +1,401 @@
+#2_100_5 2_99_6 2_116_6 2_100_6 2_101_3 2_101_2 2_103_1 2_110_1 2_116_5 2_102_6 2_102_2 2_100_4 2_113_3 2_115_5 2_103_2 2_111_1 2_111_2 2_103_3 2_114_4 2_102_5 2_100_3 2_115_3 2_102_3 2_101_4 2_103_5 2_101_5 2_101_6 2_102_4 2_104_1 2_102_1 2_104_2 2_103_4 2_113_4 2_112_2 2_109_1 2_114_3 2_117_4 2_115_4 2_117_5 2_118_5 2_118_4
+Jabatan Kimia Malaysia Negeri Perak	Jabatan Kimia Malaysia Negeri Perak, Ipoh	10111922	459617		9
+Perbadanan Perpustakaan Awam Negeri Selangor	Jalan Kelab Golf 13/6, Seksyen 13, Shah Alam	10153329	308930	26	9
+Klinik Al-Farabi Masjid Negeri	Klinik Al Farabi Masjid Negeri, Masjid Sultan Ahmad, 1, Jalan Masjid, Kuantan	10332814	380702	5	9
+Perpustakaan Negeri Sabah, Cawangan Tawau	Perpustakaan Cawangan Tawau	11789088	424240	26	9
+Masjid Negeri	Jalan Dato Hamzah, Seremban	10194244	272216	8	9
+Dewan Negeri Selangor	Persiaran Sultan, Shah Alam	10151598	308305		9
+PTPTN Negeri Sembilan	No. 1-L2, Seremban Gateway, Off, Jalan Sungai Ujong	10191923	271641		9
+Muzium Negeri Kedah	Lebuhraya Darul Aman, Alor Setar	10036909	613581	21	9
+MARA Negeri Melaka	TIngkat 3-5, Plaza Usahawan, Jalan Hang Tuah, Melaka	10224631	220449		9
+Jabatan Pertanian Negeri	JABATAN PERTANIAN NEGERI KELANTAN, BEG BERKUNCI NO. 22, Lundang	10226527	610094		9
+Perbendaharaan Negeri Kelantan	Perbendaharaan Negeri Kelantan,, Blok 4, Kota Darulnaim	10223969	611095		9
+Jabatan Pendidikan Negeri	Bandar Indera Mahkota, Kuantan	10328503	382715		9
+Muzium Negeri Terengganu	Bukit Losong, Paluh	10310252	531910	21	9
+Pustaka Negeri Sarawak	Jalan Pustaka, Kuching	11034951	158329	26	9
+Pustaka Negeri Sarawak	Pustaka Miri, Jalan Kipas	11399338	440380	26	9
+PETRONAS - Jalan Masjid Negeri	427, Jln Masjid Negeri, George Town	10030405	538859	14	9
+Lembaga Hasil Dalam Negeri	Menara Hasil, 1, Jalan Padi Emas 1, Johor Bahru	10370679	149732		9
+Lembaga Hasil Dalam Negeri	Wisma Ting Pek Khiing, Aras 2-4, 6-8, 10-12A, ., No.1, Jalan, Kuching	11035214	155678		9
+Jabatan Kesihatan Negeri Perlis	Lot 217, Jalan Raja Syed Alwi, Mukim Utan Aji	10020014	640862		9
+Jabatan Kesihatan Negeri Selangor	1 Jalan Tengku Ampuan Zabedah J 9/J, Shah Alam	10152430	308369		9
+Lembaga Hasil Dalam Negeri Malaysia	Cawangan Muar, Wisma Tiam Lock, No. 19-4Jalan Sungai Abong	10258332	205858		9
+Aurelius Hospital Negeri Sembilan	PT 13717, Jalan BBN 2/1, Nilai	10177312	281182	5	9
+Lembaga Muzium Negeri Sembilan	Jalan Sungai Ujong, Seremban	10192047	271796	21	9
+Bangunan Yayasan Negeri Sembilan	Jalan Yam Tuan, Seremban	10194043	272392		9
+Wisma Persekutuan Negeri Sembilan	Jalan Dato Abdul Kadir, Seremban	10194217	272496		9
+Jabatan Imigresen Malaysia Negeri Perak	Aras 2-4, Kompleks KDN, Jabatan Imigresen Negeri Perak, Persiaran, Ipoh	10107159	467227		9
+Kompleks Kementerian Dalam Negeri	63 Jalan Sri Hartamas 1, Kuala Lumpur	10166785	316814		9
+Jabatan Pendidikan Negeri Johor	Wisma Pendidikan, Jalan Tun Abdul Razak, Johor Bahru	10372855	149125		9
+Pejabat Perbendaharaan Negeri Johor	Aras 2, Bangunan Dato’ Abdul Rahman Andak, Iskandar Puteri	10365278	141899		9
+Mahkamah Syariah Negeri Melaka	Kompleks Mahkamah Syariah Melaka, Jln Ayer Keroh Lama	10228920	226733		9
+Jabatan Kesihatan Negeri Melaka	JKNM, Ayer Keroh	10228865	227357		9
+Dewan Undangan Negeri Sarawak	Jalan Istana, Kuching	11034779	156164		9
+Jabatan Pendidikan Negeri Sarawak	Jalan Diplomatik, Off, Jalan Bako, Kuching	11037184	158749	10	9
+Pustaka Negeri Sarawak, Sibu	Pustaka Negeri Sarawak, Sibu, Jalan Tun Tuanku Bujang, Sungai Merah	11184335	233714	26	9
+Masjid Besar Negeri Sabah	Muis, Kota Kinabalu	11606712	595999	8	9
+Jabatan Imigresen Negeri Sabah	Block B, Federal Government Administrative, Jalan UMS, Kota Kinabalu	11611910	602892		9
+Jabatan Pendidikan Negeri Pulau Pinang	Jalan Bukit Gambir, Gelugor	10029140	534708		9
+Jabatan Perkhidmatan Veterinar Negeri Perlis	3 Jalan Raja Syed Alwi, Utan Aji	10020018	641283		9
+Jabatan Perkhidmatan Veterinar Negeri Sembilan	Lot 1504 Mukim Pantai Batu, 6, Jln Jelebu, Ampangan	10199493	275720		9
+Perbadanan Perpustakaan Awam Negeri Sembilan	Jalan Dato Sheikh Ahmad, Seremban	10193775	272355	26	9
+Perbadanan Perpustakaan Awam Negeri Perak	Perbadanan Perpustakaan Awam Negeri Perak, 17, Jalan Raja Dihilir, Ipoh	10109351	459238	26	9
+Jabatan Kerja Raya Negeri Perak	Jalan Panglima Bukit Gantang Wahab, Ipoh	10107643	460433	32	9
+Jabatan Pengangkutan Jalan Negeri Melaka	Jabatan Pengangkutan Jalan Negeri Melaka, Kompleks JPJ, Jalan Bukit, Bukit Katil	10229790	223144		9
+Kolej Komuniti Jempol, Negeri Sembilan	Taman Industri Mahsan, Serting Ilir	10240684	284609	11	9
+Perbadanan Perpustakaan Awam Negeri Pahang	Jalan Kemunting, Kuantan	10332112	379630	26	9
+Jabatan Kesihatan Negeri Sarawak (Rasmi)	Jabatan Kesihatan Negeri Sarawak, Kuching	11037208	158916		9
+Kementerian Hal Ehwal Dalam Negeri	jln james pearce, bandar seri begawan	11494173	489105		9
+Wisma Jabatan Pendidikan Negeri Sabah	Jabatan Pendidikan Negeri Sabah, Jalan Punai Tanah, Kota Kinabalu	11609769	598211	10	9
+Jabatan Kebudayaan Dan Kesenian Negara Negeri Sembilan	Kompleks Jabatan Kebudayaan Dan Kesenian Negara Negeri Sembilan, Rasah	10192015	271682		9
+Ibu Pejabat Bomba dan Penyelamat Negeri Johor	Jalan Kangkar Tebrau, Johor Bahru	10375948	152345		9
+Ibu Pejabat Jabatan Bomba dan Penyelamat Malaysia Negeri Perak	Persiaran Meru Utama, Ipoh	10107266	467561		9
+Restoran Negeri	Jalan Tuanku Munawir, Seremban	10193758	272438	1	9
+SK Seri Negeri	Jalan Ayer Hangat, Langkawi	9973453	631782	10	9
+Taman Seri Negeri	Jalan Penarak, Taman Seri Negeri, Kuah	9985491	631745	20	9
+RISDA Negeri Sembilan	Jalan Mufti Ahmad, Seremban	10194955	271782		9
+Perpustakaan Negeri Sabah	Pekan Donggongon, Penampang	11610321	591343	26	9
+Lembaga Hasil Dalam Negeri	Tingkat 9, Wisma Hasil, Jalan Tuanku Abdul Rahman, Kota Kinabalu	11607333	596757		9
+Majlis Sukan Negeri Perlis	Majlis Sukan Negeri Perlis, Kompleks Sukan Tuanku Syed Putra, 01000, Sena	10020025	644903		9
+Pejabat Perkeso Negeri Perlis	6a Lorong 8A, Sungai Pasir	10019327	643810		9
+Jabatan Pelajaran Negeri Sembilan	Jabatan Pelajaran Negeri Sembilan Jalan Dato Hamzah, 70604 Seremban	10194190	272532		9
+Jabatan PASTI Negeri Perak	5a Jalan Meru Bestari A4/1, Ipoh	10107668	467283	11	9
+Dewan Undangan Negeri Perak	Bangunan Perak Darul Ridzuan, Jalan Panglima Bukit Gantang, Ipoh	10107877	460552		9
+Kompleks Kementerian Dalam Negeri	Jalan Kompleks KDN, Kuantan	10329509	383497		9
+Jabatan Kimia Malaysia Negeri Perak	Jabatan Kimia Malaysia Negeri Perak, Ipoh	10111631	461806		9
+Pejabat PTPTN Negeri Johor	17, Jln Padi Emas 1/5, Johor Bahru	10370906	149377		9
+Jabatan Imigresen Malaysia Negeri Johor	Jalan Setia Tropika, Johor Bahru	10371206	154340		9
+Jabatan Imigresen Negeri Melaka	Aras 1-3, Jabatan Imigresen Malaysia Negeri Melaka, Jalan Seri Negeri, Ayer Keroh	10229671	226605		9
+Taman Negeri Rompin Pahang	Jalan Selendang, Kuala Rompin	10333191	262212		9
+Jabatan Mufti Negeri Kelantan	Kompleks Islam, Lundang, Jalan Sultan Yahya Petra, 15200, Kota Bharu	10226265	610267		9
+Majlis Sukan Negeri Kelantan	D3, Wisma Sukan, Kubang Kerian	10225450	610791		9
+Jabatan Mufti Negeri Terengganu	Cabang Tiga	10313604	531116		4
+Jabatan Kesihatan Negeri Kelantan	Wisma Persekutuan, Tingkat 5, Jalan Bayam, Kelantan, Kubang Kerian	10224637	612246		9
+Jabatan Imigresen Malaysia Negeri Pahang	Kuantan	10329454	383489		4
+Kompleks Akuatik Negeri Terengganu	Pantai Batu Burok, Batu Buruk	10315287	532470		9
+Pejabat FAMA Negeri Sarawak	Medan Niaga Satok, Kuching	11032076	155460		9
+Majlis Sukan Negeri Pulau Pinang	Jalan Sultan Azlan Shah, Gelugor	10031205	535725		9
+Negeri Sembilan Chinese Maternity Hospital	Lot 3900, Jalan Tun Dr Ismail, Seremban	10193119	273767	5	9
+Perbadanan Perpustakaan Awam Negeri Sembilan	Perbadanan Perpustakaan Awam, Persiaran S2 B2, Rasah	10191354	269920	26	9
+Jabatan Penerangan Malaysia Negeri Pulau Pinang	Komtar, Menara Komtar, Tingkat 38 & 40, Jalan Penang, Pulau Pinang, George Town	10032981	541476		9
+Dewan Undangan Negeri Pulau Pinang	Lebuh Light, George Town	10034309	541954		9
+Perbadanan Pembangunan Pertanian Negeri Perak	3 Jalan Taman Kinta, Ipoh	10109331	458748		9
+Majlis Agama Islam Negeri Johor	Aras 5 Blok 'B' Pusat Islam Iskandar Johor, Jalan Masjid Abu Bakar, Johor Bahru	10375024	145817		9
+Maahad Tahfiz Turath Negeri Pahang	Maahad Tahfiz Turath Negeri Pahang, Jalan Masjid, Balok	10337479	393213	10	9
+Jabatan Belia dan Sukan Negeri Pulau Pinang	Jabatan Belia dan Sukan Negeri Pulau Pinang, Jalan Sultan Azlan Shah, Gelugor	10031151	535897		9
+Pusat Pakar Pergigian Negeri Sembilan - PPPNS	Pusat Pakar Pergigian Negeri Sembilan, Seremban	10194312	270811	6	9
+Pusat Pakar Pergigian Negeri Sembilan - PPPNS	Pusat Pakar Pergigian Negeri Sembilan, Seremban	10194458	271753	6	9
+Pejabat Setiausaha Kerajaan Negeri Pulau Pinang	Pejabat Pos Besar Pulau Pinang (GPO), George Town	10032981	541479		9
+Jkr Cawangan Kejuruteraan Mekanikal Negeri Kedah	Jalan Emas, Alor Setar	10035470	612870		9
+Bahagian Teknologi Pendidikan Negeri Pulau Pinang	Pokok Sena, Tasek Gelugor	10046234	548969		9
+Glory Beach Resort, Port Dickson, Negeri Sembilan, Malaysia	2 Jalan Seremban, Port Dickson	10180682	255357	4	9
+Jabatan Ketua Pengarah Tanah dan Galian Negeri Kelantan	Bandar Baru Tunjong, Lebuhraya Kota Bharu - Pasir Mas, 15050 Kota	10223533	607734		9
+Jabatan Hal Ehwal Agama Islam Negeri Pulau Pinang	Leboh Pantai Penang 10300 Malaysia Georgetown Penang, George Town	10034373	541848		9
+Sri Anjeneyar Temple, Jalan Pantai, Port Dickson, Negeri Sembilan Malaysia	Official facebook page of Anjaneyar . Anjaneya . Hanuman Alayam Trust, Si Rusa	10185429	246277	9	9
+Wisma Negeri	Lorong Khalsa, Seremban	10194199	272596		9
+FAMA Negeri Perlis	KM. BEHOR TEMAK,, 2, Jalan Kangar - Alor Setar	10018560	643010		9
+LKIM Negeri Selangor	No. 15, Pusat Dagangan Shah Alam, Persiaran Damai, Seksyen 11	10152588	307146		9
+Perpustakaan Negeri Melaka	bukit baru, Bukit Baru, Bukit Piatu	10226919	221607	26	9
+AADK Negeri Kelantan	AGENSI ANTIDADAH KEBANGSAAN NEGERI KELANTAN, TINGKAT 1, MENARA, Kota Bharu	10223595	612833		9
+PTPTN Negeri Pahang	No. 48, Malay Town Jalan Putra Square 1, Putra Square, Kuantan	10332503	381557		9
+Perpustakaan Negeri Sabah	perpustakaan Cawangan Beaufort, Peti Surat 174	11573943	535109	26	9
+Masjid Negeri Pulau Pinang	Jln Masjid Negeri, George Town	10030159	540676	8	9
+Lembaga Hasil Dalam Negeri	Jln Tuanku Abdul Halim, Batu	10167429	317430		9
+Lembaga Hasil Dalam Negeri	Wisma Hasil, Jalan Sultanah Zainab, Kota Bharu	10223669	613028		9
+Kompleks Dewan Undangan Negeri	Persiaran Wawasan, Seriab	10018877	641489		9
+Lembaga Hasil Dalam Negeri Malaysia	59, Jalan Dagangan 2, Kepala Batas	10044915	551641		9
+Invest NS - Negeri Sembilan	5th Floor, Block B, Wisma Negeri, Seremban	10194225	272569		9
+Jabatan Pertanian Negeri Sembilan	Tingkat 3, Blok D, Wisma Negeri, Seremban	10194257	272591		9
+Lembaga Muzium Negeri Perak	Lembaga Muzium Negeri Perak d/a Muzium Darul Ridzuan, Ipoh	10107871	460425		9
+Pejabat MARA Negeri Kedah	Jalan Stesen, Alor Setar	10036892	611559		9
+FELCRA Berhad Negeri Perak	Lot, W.D. 678, 143052, Jalan Sultan Azlan Shah, Ipoh	10111472	462150		9
+Tadika Tahfiz Negeri Pahang	Pahang Tua	10338193	356345	9	3
+Jabatan Pendidikan Negeri Melaka	Jalan Istana, Bukit Beruang, Bukit Baru	10228524	224075		9
+Pejabat PASTI Negeri Johor	Jalan Berlian 5, Simpang Renggam	10332836	183732		9
+Kolej Yayasan Negeri Sembilan	Kolej Yayasan, Ulu Muar	10224016	275701	11	9
+Pejabat MARA Negeri Kelantan	Jalan Dato Pati, Kota Bharu	10223891	612552		9
+Bomba & Penyelamat Negeri Pahang	Jalan Bomba, Bandar Indera Mahkota, Kuantan	10330264	383262		9
+Bomba & Penyelamat Negeri Pahang	Jalan Bomba, Bandar Indera Mahkota, Kuantan	10330504	382423		9
+Pejabat PERKESO Negeri Sarawak	Wisma Perkeso, Lot 436, Seksyen 54, No.52, Travilion Commercial, Kuching	11036105	155510		9
+Masjid Jamek Negeri Sarawak	Kuching	11034339	158120		3
+Taman Ular Dan Reptilia Negeri Perlis	Sungai Batu Pahat, Perlis, Kurong Batang	10017558	650961	32	9
+Taman Ampangan, Seremban, Negeri Sembilan	1366 Jalan Cengal 3/1, Ampangan	10199960	272628	32	9
+SJK Tamil Nilai,Negeri Sembilan	Jalan Besar Nilai	10179720	280247	10	9
+Pejabat Risda Negeri Pulau Pinang	Jalan Teluk Air Tawar, Butterworth	10038331	545149		9
+Pejabat Kewangan dan Perbendaharaan Negeri Kedah	Wisma Darul Aman, Pejabat Kewangan Dan Perbendaharaan Negeri Kedah, Alor Setar	10037241	614645		9
+Jabatan Pelajaran Negeri Wilayah Persekutuan	Persiaran Duta, Batu	10167473	317003		9
+Lembaga Hasil Dalam Negeri Perak	128 Jalan Tambun, Taman Ipoh Selatan	10112054	460377		9
+Jabatan Belia dan Sukan Negeri Perak	Jalan Ghazali Jawi, Ipoh	10110119	460912		9
+Lembaga Pertubuhan Peladang Negeri Perak	1 Jalan Tawas Baru 3, Ipoh	10110583	465311		9
+Bahagian Teknologi Pendidikan Negeri Johor	1 Jalan Hang Jebat, Skudai	10364946	151708		9
+Jabatan Kerja Raya Negeri Johor	Tingkat 3-5, Bangunan Dato’ Abdul Rahman Andak, C3S, Iskandar Puteri	10365276	141899		9
+Lembaga Pertubuhan Peladang Negeri Johor	Jalan Pandan, Johor Bahru	10378619	153752		9
+Suruhanjaya Komunikasi Multimedia Malaysia Negeri Melaka	Lot 26-3, Aras 3, Kota Cemerlang, Ayer Keroh	10229465	226928		9
+Terminal Bas Ekspress Antara Negeri	Muar	10257010	205072	30	3
+Kompleks Mahkamah Syariah Negeri Kelantan	Bandar Baru Tunjung, Kota	10223023	607270		9
+Jabatan Kebajikan Masyarakat Negeri Kelantan	1 Jalan Kota Darulnaim	10223808	610944		9
+Perbadanan Kemajuan Iktisad Negeri Kelantan	Bahagian Pembangunan Usahawan, Tingkat 7-11, Bangunan PKINK, Kota Bharu	10224085	612943		9
+Jabatan Belia dan Sukan Negeri Terengganu	Jalan Pasir Panjang, Kuala Terengganu	10313987	531169		9
+Kompleks Belia dan Sukan Negeri Kelantan	Kompleks Belia dan Sukan Negeri Kelantan, Panji	10227804	612467	24	9
+Kompleks Belia dan Sukan Negeri Kelantan	Kompleks Belia dan Sukan Negeri Kelantan, Panji	10227955	612341	24	9
+Bahagian Teknologi Pendidikan Negeri Kelantan	Jalan Maktab, Kemumin	10228878	615986		9
+Jabatan Akauntan Negara Malaysia Negeri Sarawak	Bangunan Tun Datuk Patinggi Tuanku Haji Bujang, Kuching	11036002	153239		9
+Perpustakaan Negeri Sabah Cawangan Papar	Peti Surat 450, Papar	11593179	573384	26	9
+Laman Rasmi Jabatan Perhutanan Negeri Perlis	18 Jalan Bukit Lagi, Kangar	10019401	643544		9
+Pejabat Negeri Pertahanan Awam Wilayah Persekutuan	Menara Seri Wilayah, Jalan P2a, Putrajaya	10168821	292973		9
+Seri Nilai Hotel,nilai Negeri Sembilan	Jalan BBN 1/7D, Nilai	10178744	281890	4	9
+Ibu Pejabat Jabatan Kesihatan Negeri Sembilan	Jalan Rasah, Seremban	10193974	271021		9
+JKR Cawangan Kejuruteraan Elektrik Negeri Pahang	Jalan Sri Kemunting 2, Kuantan	10331660	379158		9
+Bahagian Penguatkuasa, Jabatan Imigresen Malaysia Negeri Sarawak	Jalan Pending, Kuching	11037024	154931		9
+Jabatan Perancang Bandar dan Wilayah Negeri Sabah	Tingkat 3,4 & 5, KM 2.4, Jalan Tuaran, Kota Kinabalu	11607451	596807		9
+Pantai Sri Purnama, Port Dickson, Negeri Sembilan.	9 Jalan Pantai, Si Rusa	10185442	246257	31	9
+Taman Sri Pulai 3, Seremban, Negeri Sembilan	seremban	10194786	274869	4	3
+Seri Negeri Ayer Keroh, Jabatan Ketua Menteri	Jabatan Ketua Menteri, Ayer Keroh	10230005	226903		9
+Majlis Agama Islam Negeri Johor Batu Pahat	Jalan Perak, Batu Pahat	10294526	185571		9
+Sri Anjeneyar Temple, Jalan Pantai, Port Dickson, Negeri Sembilan Malaysia	Official facebook page of Anjaneyar . Anjaneya . Hanuman Alayam Trust, Si Rusa	10184586	248524	9	9
+Negeri Sembilan, Malaysia	Jalan Seremban, Labu	10191853	266731	32	9
+LPPKN Negeri Perlis	Tingkat 1, Bangunan Persekutuan Kangar, Persiaran Jubli Emas, Sena	10020389	644339		9
+Kementerian Luar Negeri	Wisma Putra, No 1, Jalan Wisma Putra, Putrajaya	10169263	292625		9
+JKR Negeri Sembilan	Cawangan Kejuruteraan Mekanikal, Seremban	10195351	270407		9
+Kompleks Sukan Negeri	Seremban	10197919	272685	24	3
+JKMN Negeri Sembilan	Jabatan Kebajikan Masyarakat Negeri Negeri Sembilan Darul Khusus, Seremban	10191945	275084		9
+JKMN Negeri Sembilan	Jabatan Kebajikan Masyarakat Negeri Negeri Sembilan Darul Khusus, Seremban	10194244	272584		9
+Mesjid Negeri, Seremban	Masjid Negeri Sembilan, Seremban	10194458	272094	8	9
+CIDB Negeri Melaka	No. 31-1, Jalan TU 49A, Kompleks Komersial Boulevard, Ayer Keroh	10227715	227899		9
+KEMAS Negeri Terengganu	JABATAN KEMAJUAN MASYARAKAT (KEMAS) NEGERI TERENGGANU, Kuala Terengganu	10314260	532842		9
+Lembaga Hasil Dalam Negeri	PJ Trade Centre, Petaling Jaya	10161292	316759		9
+Jabatan Pendidikan Negeri Selangor	Jalan Jambu Bol 4/3E, Shah Alam	10151383	307750		9
+Lembaga Hasil Dalam Negeri Malaysia	Cyberjaya	10165137	291182		3
+Lembaga Hasil Dalam Negeri Malaysia	Tingkat Bawah & Mezzanine 6-10, Menara Kausar, Jalan 3/27A, Seksyen, Setapak	10173261	320181		9
+Pejabat MARA Negeri Sembilan	Pejabat MARA Negeri, Negeri Sembilan, Bangunan Seremban Plaza, Jalan	10195465	271892		9
+Kolej Matrikulasi Negeri Sembilan	Taman Bukit Intan, Kuala Pilah	10224217	271730	11	9
+Suruhanjaya Syarikat Malaysia, Negeri Sembilan	Wisma Perkeso, Seremban	10193916	272119		9
+Jabatan Pertanian Negeri Perak	Tingkat 6, Bangunan Seri Perak, Jalan Panglima Bukit Gantang Wahab, Ipoh	10107696	460658		9
+JKKP/DOSH Negeri Kedah	Aras 5, Zon A, Anak Bukit	10037763	618399		9
+Jabatan Perangkaan Malaysia Negeri Kedah	Aras 1 & 5, Wisma Persekutuan, Kompleks Kerajaan Persekutuan, Bandar, Anak Bukit	10037817	618536		9
+Jabatan Mufti Negeri Melaka	Pusat Islam Palah, Imarah A, Peringgit	10226383	221514	10	9
+Masjid Cina Negeri Melaka	Jalan Solok Hilir, Paya Rumput, Krubong	10223009	229604	8	9
+Jabatan Kesihatan Negeri Terengganu	Tingkat 5, Wisma Persekutuan, Jalan Sultan Ismail, Kuala Terengganu	10314260	532842		9
+Padang C,Stadium Negeri.	Jalan Diplomatik, Kuching	11035918	158618	24	9
+Perbadanan Baitulmal Negeri Sabah	Kota Kinabalu	11606953	596138		3
+Mahkamah Anak Negeri Sandakan	Sandakan	11805428	587834		3
+Jabatan Perkhidmatan Veterinar Negeri Perlis	3 Jalan Raja Syed Alwi, Utan Aji	10019887	641830		9
+Jabatan Tenaga Kerja Negeri Kedah	Aras 5, Zon A, Wisma Persekutuan, Pusat Pentadbiran Kerajaan, Anak Bukit	10037744	618478		9
+Wadah Pencerdasan Umat Malaysia, Negeri Perak	Ipoh	10112047	463786	8	3
+Pejabat Pilihan Raya Negeri Johor	Wisma Persekutuan, PEJ PILIHAN RAYA NEGERI JOHOR TINGKAT 6 BLOK B, Johor Bahru	10375865	146004		9
+Angkatan Pertahanan Awam Malaysia Negeri Melaka	Pejabat Negeri Pertahanan Awam Melaka, Kompleks Kementerian Dalam, Ayer Keroh	10229794	226457		9
+Majlis Keselamatan Negara Negeri Kelantan	TINGKAT 2, LOT AG-02-13 HINGGA LOT AG-02-16 AL-WAQF GARDEN BOULEVARD, Kota	10223889	606855		9
+Jabatan Pengangkutan Jalan Negeri Pahang	Bandar Indera Mahkota, Kuantan	10328717	383636		9
+Pejabat Negeri Pertahanan Awam Pulau Pinang	Lot 277 & 278, Lrg Ayer Itam, George Town	10030741	541200		9
+Jabatan Perancang Bandar dan Desa Negeri Selangor	Bangunan Darul Ehsan, Aras 6 & 7, No. 3, Jalan Indah, Shah Alam	10151791	307489		9
+Kamar Penasihat Undang-Undang Negeri Selangor	Tingkat 4, Podium Utara, Shah Alam	10151549	308362		9
+Jabatan Sukarelawan Malaysia Kementerian Dalam Negeri D9	Jabatan Sukarelawan Malaysia, Putrajaya	10170410	294058		9
+Jabatan Akauntan Negara Malaysia Negeri Pulau Pinang	Tingkat 42, KOMTAR, 10000, George Town	10032977	541413		9
+Lembaga Zakat Negeri Kedah Darul Aman	Menara Zakat, Jalan Teluk Wanjah, Alor Setar	10037957	612210		9
+Sekolah Agama Negeri - SAN Kg. Kuala Papar	S.A.N Kg. Kuala Peti Surat 583, Jln. Pantai Manis, 89600 Papar Sabah	11591122	574056	10	9
+Perpustakaan Negeri Sabah Cawangan Semporna - Rasmi	Semporna	11861087	447806	26	3
+Jabatan Ketua Pengarah Tanah dan Galian Negeri Perak	Tingkat 4, Bangunan KWSP, Jalan Greentown, Ipoh	10109380	460239		9
+Kompleks Kementerian Dalam Negeri Ayer Keroh Melaka	Jalan Seri Negeri, Ayer Keroh	10229679	226605		9
+Perpustakaan Pendeta Za'ba - Kolej Matrikulasi Negeri Sembilan	Kolej Matrikulasi Negeri Sembilan, Kuala Pilah	10224317	271618	26	9
+Kementerian Perdagangan Dalam Negeri dan Hal Ehwal Pengguna Sarawak	No. 41, 51, Jalan Tun Jugah, Kuching	11035777	152771		9
+Sj 2/1 Taman Seremban Jaya, Negeri Sembilan, Malaysia Barat	Rantau	10197382	268122		3
+Perbadanan Perpustakaan Awam Negeri Perlis Cawangan Padang Besar Utara	Jalan Kampung Melayu, 02100 Padang Besar (U), Perlis	10031874	665449	26	9
+Seri Mutiara - Kediaman Rasmi TYT Yang Di-Pertua Negeri Pulau Pinang	Jalan York, George Town	10030714	541500		9
+KPDNHEP-Negeri Sembilan	Rasah	10191067	269966		3
+Ptg Wisma Negeri	Seremban	10194235	272586		3
+Balai Seni Negeri	05000 Alor Setar, Kedah	10036557	611878		9
+PTPTN Negeri Kedah	Tingkat GL-11, FL-12-1 & SL-12-1, Kompleks Ukir Mall, Jalan Sultan, Alor Setar	10037075	612260		9
+Istana Negeri Melaka	Jalan Persiaran Istana Melaka, Bukit Baru	10228381	224062	4	9
+AADK Negeri Melaka	Ayer Keroh	10229631	226601		3
+Masjid Negeri Pahang	Jalan Mahkota, Kuantan	10332790	380774	8	9
+Wisma Kastam Negeri Perlis	Sena	10020548	645357		3
+Yayasan Islam Negeri Perlis	Yayasan Islam Negeri Perlis, No. 29 & 31, Kompleks Perniagaan Pkenps, Sena	10020670	644633		9
+Pejabat Perikanan Negeri Selangor	Tingkat 7, WISMA PKPS, Persiaran Perbandaran, Shah Alam	10152284	307304		9
+Majlis Kebudayaan Negeri Selangor	Kompleks Belia dan Kebudayaan, Tingkat 3, Seksyen 7, Shah Alam	10149303	307993		9
+Unit Perancang Ekonomi Negeri	Bangunan Mahkamah Tinggi Sultan Salahuddin Abdul Aziz Shah, 40503, Shah Alam	10151511	308364		9
+Lembaga Hasil Dalam Negeri Malaysia	Blok H, Lot 68, Peti Surat 1721, Kompleks Perniagaan Adika, 72, Jalan, Keningau	11615009	533552		9
+Uitm Rembau, Negeri Sembilan	Rembau	10203378	252844	11	3
+Perpustakaan Islam Masjid Negeri	Bangunan Masjid Negeri, Seremban	10194275	272199	26	9
+Stadium Negeri Pulau Pinang	Jalan Bukit Tambun	10043606	526069	24	9
+Majlis Sukan Negeri Kedah	Kompleks Sukan Muadzam Shah, Persiaran Hijau Kuning, Alor Setar	10036554	610761	24	9
+Pejabat Kewangan Negeri Perak	Aras G, Bangunan Perak Darul Ridzuan, Jalan Panglima Bukit Gantang, Ipoh	10107872	460628		9
+Dewan Undangan Negeri Kedah	Wisma Darul Aman, Alor Setar	10037170	614614		9
+Akademi Badminton Negeri Johor	Taman Perling, Johor Bahru	10368567	148368	24	9
+Jabatan Perangkaan Negeri Johor	Tingkat 14, Menara Tabung Haji, Jalan Ayer Molek, Johor Bahru	10375930	145777		9
+Pejabat MARA Negeri Pahang	Tingkat 3 , Arked Gambut, Jalan Gambut, Kuantan	10332521	380808		9
+Maahad Tahfiz Negeri Pahang	Kampus Maahad Tahfiz Negeri Pahang, Jalan Tanjung Lumpur, Kuantan	10332503	378282	9	9
+Pejabat Perikanan Negeri Terengganu	Jalan Pelabuhan Simpang Empat, Rusila	10318236	526568		9
+Jabatan Pelancongan Negeri Terengganu	Tingkat 1, Bangunan Marina, Duyong Marina & Resort , Pulau Duyong, Kuala Nerus	10312943	533814		9
+Jabatan Kimia Malaysia Negeri Sarawak	Lot 3148, Blok, 14, Jalan Sultan Tengah, Kuching	11034592	162761		9
+Pusat Bahasa Arab Negeri Selangor	Institut Latihan Murabbi, Klang	10146065	303024		9
+Jabatan Pertahanan Awam Negeri Selangor	139 Jalan Raya Barat, Kawasan 6, Klang	10144218	303921		9
+Pejabat Penasihat Undang-Undang Negeri	Jalan Campbell, Seremban	10193952	273054		9
+Perbadanan Perpustakaan Awam Negeri Perak	17 Jalan Raja, Ipoh	10106863	461403		9
+Jabatan Kerja Raya Negeri Kedah	Tingkat 5, Bangunan Sultan Abdul Halim, Jalan Sultan Badlishah, Alor Setar	10036857	611962		9
+Jabatan Pengairan Dan Saliran Negeri Kedah	Tingkat 7, Bangunan Sultan Abdul Halim, Jalan Sultan Badlishah, Alor Setar	10036848	611950		9
+Jabatan Belia Dan Sukan Negeri Melaka	Jabatan Belia dan Sukan Negeri Melaka Jalan Tasek, 75450, Ayer Keroh	10229890	227256		9
+Jabatan Pengairan dan Saliran Negeri Kelantan	Jalan Sultan Yahya Petra, Lundang	10226089	610644		9
+Pejabat Pembangunan Persekutuan Negeri Pahang	Wisma Sri Pahang, Tingkat 7, Kuantan	10332697	380958		9
+Pejabat Kewangan dan Perbendaharaan Negeri Pahang	Pejabat Kewangan dan Perbendaharaaan Negeri Pahang Tingkat 6, Wisma, Kuantan	10332748	380946		9
+Masjid Maahad Tahfiz Negeri Pahang	Kampus Maahad Tahfiz Negeri Pahang, 26060, Kuantan	10332393	378196	8	9
+Lembaga Pertubuhan Peladang Negeri Terengganu	Tingkat 2 Wisma Peladang Terengganu,Lot 994 Jalan Sultan Mohamad, Bukit Besar	10312974	530982		9
+Pusat Pertahanan Awam Negeri Sarawak	Angkatan Pertahanan Awam Malaysia, Jalan Diplomatik, Off, Jalan Bako, Kuching	11036666	159750		9
+Ibu Pejabat JPBM Negeri Sarawak	Jalan Setia Raja, Kuching	11039103	153361		9
+Sekolah Menengah Agama Rantau Negeri Sembilan	Rantau	10195362	263211	10	3
+Giant Hypermarket Mall, Nilai, Negeri Sembilan	Nilai	10179130	281207	19	3
+Institusi Pemulihan Dadah Jelebu Negeri Sembilan	INSTITUSI PEMULIHAN DADAH JELEBU, Glami Lemi	10206828	304232		9
+Ibu Pejabat Kontinjen Polis Negeri Sembilan	Jalan Campbell, Seremban	10194131	272989	22	9
+Parking Awam Jabatan Kesihatan Negeri Johor	Johor Bahru	10371382	151871		3
+Istana Negeri, Kubang Kerian, Kota Bharu	Lundang	10227832	608262		3
+Nilai 3 Negeri Sembilan - Gedung Beli Belah	Nilai 3 Negeri Sembilan	10180444	285405	33	9
+Pejabat Pembangunan Persekutuan Negeri Terengganu (ICU JPM)	Tingkat 10, Wisma Darul Iman, Kuala Terengganu	10314103	533007		9
+Ibu Pejabat Jabatan Bomba dan Penyelamat Negeri Pulau Pinang	Jalan Batu Kawan, Simpang Ampat	10043478	526466		9
+Nayla Beauty SPA Best Manicure Pedicure in Nilai Negeri Sembilan	54, Jln Melati Square 1, Nilai	10176237	281279	33	9
+Sj 2/1 Taman Seremban Jaya, Negeri Sembilan, Malaysia Barat	Rantau	10197568	267866		3
+Kementerian Dalam Negeri Malaysia	Kompleks Kerajaan Parcel D, Persiaran Sultan Salahuddin Abdul Aziz, Putrajaya	10170522	293922		8
+Taman Negeri Ampangan	Ampangan	10197799	272273		3
+Taman Negeri Kenaboi	Taman Negeri Kenaboi	10198391	311556		8
+LPPKN Negeri Sembilan	Persiaran S2/B3, Rasah	10191006	269370		8
+Giatmara Negeri Perak	9 Pesara Istana, Ipoh	10108128	460625	11	8
+Pasti Negeri Kelantan	1298, D1, Kota Bharu	10223510	612098	10	3
+CIDB Negeri Sabah	Lot 19 - 22, Blok F, Padimas Point 2 Jalan Pintas Penampang, Kota Kinabalu	11607417	598157		8
+Istana Negeri Sabah	Kota Kinabalu	11607737	597517		3
+Politeknik Nilai Negeri Sembilan	Labu	10179549	272033	11	3
+Jabatan Mufti Negeri Perak	5 Jalan Sultan Azlan Shah, Ipoh	10107747	460272		8
+Pejabat FAMA Negeri Kedah	Jalan Perak, Alor Setar	10035385	613076		8
+Pejabat FAMA Negeri Johor	Lot 6313, Jalan Taruka, Johor Bahru	10373283	150602		8
+Pejabat Pembangunan Negeri Johor	65, Jalan Trus, Johor Bahru	10376299	146033		8
+Jabatan Perhutanan Negeri Kelantan	Blok 5 Kompleks Kota, Kota Bharu	10223804	611174		8
+Pertubuhan Peladang Negeri Pahang	20 Jalan Bukit Ubi 25200 Kuantan Kuantan Pahang	10332552	380615		8
+Pejabat Imigresen Negeri Kelantan	Aras bawah, Kompleks Yakin, Jalan Gajah Mati, Kota Bharu	10223730	612538		8
+Jabatan Kimia Malaysia Negeri Terengganu	Wakaf Beruas, Cabang Tiga	10312161	529940		8
+Jabatan Pelajaran Negeri Terengganu	Jalan Bukit Kecil, Cabang Tiga	10313634	531750		8
+Jabatan Imigresen Malaysia Negeri Terengganu	Jalan Sultan Ismail, Kuala Terengganu	10314243	532842		8
+Jabatan Kimia Malaysia Negeri Kelantan	Lot 2436, Jalan Kg. Telok, Panji	10228805	612738	11	8
+Pertubuhan Peladang Negeri Sarawak	Wisma Pertubuhan Peladang, Dusun Road, Off Jalan Ong Tiang Swee, Kuching	11034542	152825		8
+Mahkamah Anak Negeri Sabah	Papar	11593085	573445		3
+Pejabat Mahkamah Anak Negeri	Lorong Donggongon 2, Penampang	11610808	591523		8
+Jabatan Kerja Raya Negeri Selangor	Bangunan Sultan Salahuddin Abdul Aziz Shah, Shah Alam	10151530	308375		8
+Pejabat Pilihan Raya Negeri Selangor	Lot G8, IDCC Shah Alam	10151736	307151		8
+Takaful IKHLAS Negeri Sembilan Branch (Official)	538, Ground & 1st Floor, Pejabat Wilayah Negeri Sembilan, Jln Bandar, Ampangan	10199234	270690		8
+The Institution of Engineers, Malaysia Negeri Sembilan Branch	Lorong Haruan 5/3, Rasah	10191950	270494		8
+Jabatan Tenaga Kerja Negeri Johor	Wisma Persekutuan, Johor Bahru	10376259	146036		8
+Pasar Besar Tampin Negeri Sembilan	Tampin	10223026	246649	33	3
+Lembaga Kemajuan Ikan Malaysia Negeri Sarawak	Lot 329,Seksyen 9,KTLD, Jalan Satok, Kuching	11033384	155296		8
+Perpustakaan Negeri Sabah - Laman Rasmi	Ibu Pejabat Perpustakaan Negeri Sabah, Kota Kinabalu	11607848	595792	26	8
+Jabatan Perkhidmatan Awam Negeri Sabah	Tingkat 12-15, Menara Kinabalu, Kota Kinabalu	11611065	601516		8
+Lembaga Hasil Dalam Negeri Cawangan Seremban	Menara MAA, Tingkat 15-23, No.1, 06-766 5000 Jalan Lintang, Seremban	10193581	272180		8
+Jabatan Perkhidmatan Veterinar Negeri Pulau Pinang	IbuPejabat Perkhidmatan Veterinar, Bukit Mertajam	10044180	533647	33	8
+Galeri Automotif Muzium Negeri Pulau Pinang	57, Jln Macalister, George Town	10032564	541542	21	8
+Pejabat Perdagangan Dalam Negeri Koperasi Dan Kepenggunaan	No. 23A & 25, Jalan Jubli Mutiara, Sarikei	11152487	213204		8
+Unit Kejuruteraan Jabatan Kesihatan Negeri Kedah	Darul Aman Hwy, Alor Setar	10037086	614351		8
+Pejabat Kementerian Pelancongan Dan Kebudayaan Malaysia Negeri Johor	Aras 2 Kiri, Wisma PERKESO, Susur 5 Off Jalan Tun Abdul Razak, Johor, Johor Bahru	10374558	148755		8
+SJAM Kawasan Melaka Tengah, Negeri Melaka	No.15 & 15-1, Jalan PNBBU 3, Pusat Niaga Bukit Baru Utama	10226661	221554		8
+Lembaga Hasil Dalam Negeri Kuala Krai	Jalan Kuala Krai-Gua Musang	10221047	553272		8
+Unit Pendakwaan Pejabat Imigresen Negeri Kelantan	Jalan Telipot, Kota Bharu	10224721	610886		8
+Jabatan Hal Ehwal Anak Negeri Sabah	Ground Floor, Blok A, Wisma Tun Fuad Stephens, Karung Berkunci No., Kota Kinabalu	11607473	596850		8
+Lembaga Kemajuan Perhutanan Negeri Sabah, SAFODA	Wisma Perkasa, Kota Kinabalu	11607928	598912		8
+Madrasah Tsanawiyah Negeri 4 Flores Timur	KompleksTerpadu MIS & MTSN Witihama Desa Pledo Kec. Witihama, Kota Kinabalu	11610278	596312	10	8
+Institut Latihan Islam Dakwah Negeri Selangor (ILDAS)	Sungai Lang Parit Baru, Bagan Nakhoda Omar	10082113	381913		8
+LKTP Felda Bukit Jalor (Gemenceh, Negeri Sembilan)	LKTP Felda Bukit Jalor, Ayer Kuning	10253738	251067	4	8
+Jabatan Hal Ehwal Agama Islam Negeri Sabah	6818, Jalan Kuhara, Tawau	11789661	426726		8
+Koperasi Pegawai - Pengawai Kerajaan Negeri Pahang Darul Makmur Berhad	Tingkat 1 Wisma KPKP, Jalan Gambut 2, Kuantan	10332931	381142		8
+Sri Maha Mariamman Temple (Railways), Bukit Tembok, Seremban, Negeri Sembilan	Sri Maha Mariamman Temple, Railway Tracks, Seremban	10193707	271995	9	8
+Masjid Negeri	5, Ipoh, Perak	10107584	459606	8	8
+Masjid Negeri	5, Ipoh, Perak	10108125	459772	8	8
+Masjid Negeri	5, Ipoh, Perak	10107034	462747	8	8
+GIATMARA Negeri Sembilan	Pejabat GIATMARA Negeri Sembilan, Lot 10240, Jalan Dato Muda Linggi, Seremban	10194215	271526		8
+JKPTG Negeri Kelantan	Bandar Baru Tunjong, Kota	10223592	607722		8
+Lembaga Hasil Dalam Negeri	Jalan Hentian 2, Taman Tenaga, Bandar Baru Bangi	10179183	295714		8
+Jabatan Penerangan Negeri Selangor	Bangunan Darul Ehsan, Shah Alam	10151794	307466		8
+Dewan Pekerti,Negeri Sembilan	Seremban	10194871	272251		3
+Pajam, Mantin Negeri Sembilan	Pajam	10184246	287512		8
+Jabatan Kimia Malaysia Negeri Kedah	Jalan Suka Menanti, Alor Setar	10036567	614916		8
+kompleks kdn negeri perak	Persiaran Meru Utama, Ipoh	10107184	467230		8
+FAMA Negeri PERAK - page	TINGKAT 1 PUSAT TRANSFORMASI LUAR BANDAR (RTC), KAWASAN PERINDUSTRIAN, Sungai Raya	10114783	449170		8
+FELCRA Berhad Negeri Johor	NO, 10, Jalan Padi Mahsuri 1, Johor Bahru	10372158	149109		8
+Majlis Kebudayaan Negeri Johor	JKR 296, Jalan Petri, Johor Bahru	10374551	147295		8
+Pertubuhan Peladang Negeri Johor	Jalan Selat Tebrau, Johor Bahru	10376519	145630		8
+Perbadanan Kemajuan Negeri Pahang	Tingkat 16, Kompleks Teruntum, Jalan Mahkota, Kuantan	10332375	380332		8
+Jabatan Pertanian Negeri Pahang	Tingkat 7, Kompleks Tun Razak, Kuantan	10329163	382992		8
+Majlis Sukan Negeri Terengganu	Majlis Sukan Negeri Terengganu, Gerbang Sukan Negeri Terengganu, Kuala Nerus	10310023	537230		8
+Jabatan Kimia Malaysia Negeri Kelantan	Lot 2436, Jalan Kg. Telok, Panji	10229752	612369	11	8
+Majlis Sukan Negeri Sarawak	Jln Stadium (Ring), Kuching	11035889	159056		8
+Sekolah Agama Negeri (sembulan)	Sembulan, Kota Kinabalu	11606664	596148	10	8
+Pejabat Mara Negeri Sabah	Tingkat 1,2&3, Lot 1&2, Blok J, Ruang Singgah Mata 4, Asia City, Peti, Kota Kinabalu	11607397	597591		8
+Jabatan Belia dan Sukan Negeri Selangor	Plaza Perangsang, Tingkat 5, Persiaran Perbandaran, Shah Alam	10151832	307304		8
+Taman Seremban Jaya, Negeri Sembilan, Malaysia	2401 Jalan SJ 2/3, Rantau	10197372	268268	4	8
+Bandar Enstek, Labu, Negeri Sembilan	Labu, Negeri Sembilan, Malaysia	10183396	269798	4	8
+Bandar Sri Sendayan, Negeri Sembilan.	Bandar sri sendayan, Labu	10187883	265997	32	8
+Jabatan Pertanian Negeri Pulau Pinang	Jalan Kulim Cherok Tok Kun, Bukit Mertajam	10048138	534989		8
+Jabatan Bomba dan Penyelamat Malaysia Negeri Kedah		10035966	617008		3
+Pejabat Setiausaha Kerajaan Negeri Perak	Jalan Panglima Bukit Gantang Wahab, Ipoh	10107880	460587		8
+Jabatan Perkhidmatan Veterinar Negeri Kedah	Jalan Datuk Kumbar, Alor Setar	10039182	612050		8
+Pejabat Setiausaha Kerajaan Negeri Melaka	Blok Bendahara Seri Negeri, Jalan Seri Negeri, Ayer Keroh	10229931	226851		8
+Institut Latihan Makkamah Anak Negeri	Jalan Minintod - Bantayan, Penampang	11611313	593398		8
+Bahagian Teknologi Pendidikan Negeri Labuan	Labuan	11518970	530463		3
+Jabatan Kehakiman Syariah Negeri Pulau Pinang	3, Jalan Batu Gantung, George Town	10030191	541331		8
+Lembaga Hasil Dalam Negeri Bandar Perda	Ground Floor, Blok C, Jalan Tun Razak, Rumah Pangsa Perkans, Bukit Mertajam	10043449	536756		8
+Pejabat Pengarah Tanah Dan Galian Negeri Kedah	Darul Aman Hwy, Alor Setar	10036707	612068		8
+Institut Tahfiz Al-Quran Negeri Sembilan	Institut Tahfiz Al-Quran Negeri Sembilan, Gemencheh	10238876	253187	11	8
+Jabatan Pembangunan Sumber Manusia Negeri Sabah	Bangunan Wisma Bandaraya, Tingkat Bawah, 4 & 5, Jalan Masjid Lama, Kota Kinabalu	11607616	597871		8
+Jabatan Hal Ehwal Agama Islam Negeri Sembilan	Jabatan Hal Ehwal Agama Islam, Jalan Yam Tuan, Seremban	10194157	272305		8
+Jabatan Hal Ehwal Agama Islam Negeri Sabah	Blok A, Tingkat 3,4, 9 dan 10, 88100, Jheains Ibu Pejabat, Wisma, Kota Kinabalu	11606857	596118		8
+Taman Vista Jaya Lukut Port Dickson Negeri Sembilan	Port Dickson	10185738	257412	20	3
+IPG Kampus Pendidikan Teknik, Bandar Enstek, Negeri Sembilan	Labu	10179889	273211	10	3
+Sj 2/1 Taman Seremban Jaya, Negeri Sembilan, Malaysia Barat	Rantau	10198574	269287		3
+Suruhanjaya Perkhidmatan Awam Negeri Kedah Darul Aman - SPA Kedah	Suruhanjaya Perkhidmatan Awam Negeri Kedah (SPA), Blok E, Tingkat 1, Alor Setar	10036720	612200		8
+Zakat Majlis Agama Islam Negeri Pulau Pinang (Zakat MAINPP) - Ibu Pejabat	4, Jalan Perda Selatan, Bukit Mertajam	10043521	536643		8
+Pusma Negeri Sembilan	06, Jalan Dato Muda Linggi, Seremban	10195438	271911	10	8
+Taman Sri Negeri	Ampangan	10197854	272011	20	3
+Klinik Negeri Sembilan	25, Jalan MSJ 1, Ampangan	10198640	268822		8
+BTP Negeri Melaka	Ayer Keroh	10230756	222831		3
+JPJ Negeri Sarawak	12 Lorong Batu, Kuching	11032700	142730		8
+Aadk Negeri Sarawak	Kuching	11033987	155565		3
+Jabatan Penerangan Malaysia Negeri Perlis	Aras Bawah & 1, Bangunan Tun Haji Abdul Razak, Jalan Tun Abdul Razak, Kangar	10019356	643981		8
+Pekan Lenggeng Negeri Sembilan		10194209	285573		3
+Lppkn Negeri Pulau Pinang	267 Lengkok Burma, George Town	10031639	542677		8
+Pejabat MAQIS Negeri Perlis	Kompleks Kuarantin MAQIS, Padang Besar	10031635	664806		8
+Yayasan Islam Negeri Kedah	56A, Jalan Teluk Wanjah, Alor Setar	10037619	612265		8
+Akademi Kenegaraan Malaysia Negeri Selangor	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip, Shah Alam	10145772	317139		8
+Akademi Kenegaraan Malaysia Negeri Selangor	D/A Pusat Latihan Kenegaraan Meru, Kampung Bukit Cerakah, Jalan Paip, Shah Alam	10146948	316534		8
+Taman Negeri Royal Belum	Tingkat 1, Kompleks Bangunan Kerajaan Negeri Perak, Gerik	10112793	542848		8
+Jabatan Kesihatan Negeri Johor	Pejabat T.Pengarah Kesihatan Negeri (Farmasi B, Wisma Persekutuan, Johor Bahru	10375906	146068		8
+PTAR Cawangan Negeri Sembilan	Perpustakaan Tun Abdul Razak, Universiti Teknologi MARA Cawangan, Kuala Pilah	10221793	279389	26	8
+PTAR Cawangan Negeri Sembilan		10221619	279005	26	3
+Kpdnhep Melaka, Wisma Negeri	Ayer Keroh	10228881	227355		3
+Pejabat FAMA Negeri Kelantan	Lot 3309, Batu 4, Lebuhraya Pasir Mas, Kota	10223185	607553		8
+Pejabat Risda Negeri Pahang	Jalan Haji Junid, Kuantan	10331718	381109		8
+Sekolah Agama Negeri (SAN) Kepayan	Sebelah Balai Polis Kontinjen, Jln. Pahlawan, Kota Kinabalu	11605564	593257	9	8
+Jabatan Keretapi Negeri Sabah	No.1 Jalan Aeropod, Off Jalan Kepayan, Kota Kinabalu	11605959	594754		8
+Kementerian Kewangan Negeri Sabah	Blok C, Menara Kinabalu, Jalan Teluk Likas, Kota Kinabalu	11611137	601457		8
+Pejabat Perikanan Negeri Pulau Pinang	Jalan Akuarium, Gelugor	10031282	537108		8
+Jabatan Kehakiman Syariah Negeri Perlis	2, Jalan Pegawai, Kangar	10019907	644255		8
+Jabatan Pengairan dan Saliran Negeri Perlis	Kompleks JPS Perlis, Wang Bintong	10018240	643572		8
+Taman Ular Dan Reptilia Negeri Perlis	Sungai Batu Pahat, Beseri	10016810	654607	20	8
+Angkatan Pertahanan Awam Negeri Selangor	WISMA PERSEKUTUAN KLANG, Persiaran Bukit Raja 1, Kapar	10146909	305838		8
+Jabatan Kerja Raya Negeri Selangor	Shah Alam	10150661	304778		3
+Jabatan Insolvensi Malaysia - Cawangan Negeri Selangor	45 Jalan Pahat H15/H, Shah Alam	10152728	306482		8
+Jabatan Kehakiman Syariah Negeri Sembilan	Jalan Felda Sendayan, Labu	10184982	268970		8
+Bandar Sri Sendayan, Negeri Sembilan.	Bandar sri sendayan, Labu	10187915	265551	32	8
+Surau Jabatan Pendidikan Negeri Kedah	JABATAN PENDIDIKAN NEGERI KEDAH, KOMPLEKS PENDIDIKAN, DARULAMAN, Alor Setar	10037843	613629	8	8
+Ibu Pejabat Bomba Negeri Perak	Jalan Kompleks Sukan, Ipoh	10110538	461123		8
+Jabatan Kebajikan Masyarakat Negeri Melaka	Wisma Kebajikan, MITC, Ayer Keroh	10229478	226904		8
+Jabatan Pendaftaran Pertubuhan Malaysia Negeri Terengganu	No. 4-9, Tingkat 1, Wisma Peladang Terengganu, Jalan Sultan Mohamad, Cabang Tiga	10312949	530933		8
+Bahagian Teknologi Pendidikan Negeri Terengganu	Bandar Marang, 21600 Marang, Rusila	10319860	520691		8
+Jabatan Audit Negara Negeri Pahang	Kuantan	10330492	383250		3
+Perpustakaan Negeri Sabah Kota Belud	Kota Belud	11643098	635288	26	3
+Majlis Agama Islam Negeri Pulau Pinang	Jln Macalister, George Town	10032513	541593		8
+Pusat Pakar Pergigian Negeri Sembilan - PPPNS	Pusat Pakar Pergigian Negeri Sembilan, Seremban	10194102	271986	6	8
+Pejabat Pengarah Tanah Dan Galian Negeri Sembilan	Tingkat 4 Wisma Negeri, Seremban	10194235	272581		8
+Lembaga Perumahan Negeri Pulau Pinang - LPNPP	Komtar Walk, 1 Jalan Penang, George Town	10032222	541724		8
+Lembaga Perumahan Negeri Pulau Pinang - LPNPP	Komtar Walk, 1 Jalan Penang, George Town	10032986	541454		8
+Kompleks Kementerian Dalam Negeri Anak Bukit	Kompleks Kementerian Dalam Negeri Anak Bukit	10037655	618554		8
+Jabatan Perancang Bandar dan Desa Negeri Terengganu	Jabatan Perancangan Bandar Dan Desa Terengganu, Tingkat 4, Wisma, Kuala Terengganu	10314256	532916		8
+Pusat Kokurikulum Negeri Sarawak, Kem Santubong	Kuching	11031892	172533		3
+Depoh Kinarut Jabatan Keretapi Negeri Sabah	Kg Lengkuas, Papar	11604931	582888	30	8
+Kompleks Pentadbiran Kerajaan Persekutuan Negeri Sabah	Jalan UMS, Kota Kinabalu	11616272	604688		8
+Klinik Negeri Sembilan 22 Jam Dataran Senawang	51 Jalan Taman Komersial Senawang 7, Ampangan	10198763	270364	6	8
+Masjid Kg Penajis, Rembau, Kota, Negeri Sembilan	Rembau	10211594	251819	8	3
+Perbadanan Perpustakaan Awam Negeri Perlis Cawangan Simpang Empat	Jalan Padang Benta, Kampung Berjaya, 02700 Simpang Empat, Perlis	10019068	634335	26	8
+Bahagian Teknologi Pendidikan Negeri Sembilan, Telok Kemang Port Dickson	Pasir Panjang	10186712	244244		3

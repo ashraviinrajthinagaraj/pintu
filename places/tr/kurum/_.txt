@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_36_41 2_26_39 2_29_41 2_28_41 2_30_38 2_32_39 2_32_36 2_26_41 2_37_37 2_42_38 2_36_36 2_39_41 2_30_36 2_34_38 2_41_37 2_28_36 2_28_37 2_37_40 2_31_36 2_28_39 2_36_37 2_31_40 2_29_36 2_37_36 2_30_40 2_30_37 2_27_38 2_27_37 2_33_41 2_28_40 2_29_40 2_33_36 2_34_36 2_33_37 2_40_37 2_41_39 2_35_36 2_35_38 2_30_39 2_27_39 2_32_37 2_38_38 2_38_37 2_28_38 2_27_40 2_43_40 2_29_37 2_27_41 2_39_40 2_31_37 2_29_38 2_29_39 2_31_38 2_34_37 2_32_38 2_35_37 2_33_38 2_32_40 2_34_39 2_33_39 2_35_39 2_33_40 2_34_40 2_35_40 2_30_41 2_31_41 2_32_41 2_36_40 2_35_41 2_36_38 2_37_39 2_37_41 2_38_36 2_37_38 2_39_38 2_39_37 2_39_39 2_38_40 2_35_42 2_34_41 2_40_38 2_38_41 2_40_40 2_40_39 2_40_41 2_43_38 2_42_37 2_43_39 2_44_39 2_41_41 2_42_41
+Rekabet Kurumu	1597. Cd. No:9, Çankaya	3275390	3988322		4
+Yön Eğitim Kurumları	2. İstasyon Cd. No:23, Karaman	3321474	3718562	10	9
+Elit Eğitim Kurumları	2004. Sokak 15, Yenişehir	3458633	3678205	10	9
+YEK Eğitim Kurumları	İzmir Yolu Caddesi 166, Nilüfer	2896959	4021278	10	9
+Pema Eğitim Kurumları	Yazma Sk. No:3, Selçuklu	3247491	3794536	10	9
+Mizaç Eğitim Kurumları	Şair Seyfi Sk. No:20/A, Selçuklu	3247711	3788472	10	9
+Dostlar Eğitim Kurumları	Siner Mah. OSB Yolu Üzeri, Kütahya	3006287	3938837	10	9
+Türkiye İş Kurumu-İŞKUR	Konya Yolu 42, Yenimahalle	3282519	3994005		9
+Anabilim Eğitim Kurumları	Çakmak Mahallesi Şenol Güneş Bulv. İkbal Cad, Kahraman Sk. No:1, Ümraniye	2912149	4100138	10	9
+Eyüboğlu Eğitim Kurumları	Dr. Rüstem Eyüboğlu Sokak 8, Ümraniye	2908779	4101717	10	9
+Gökyüzü Eğitim Kurumları	Nadire Caddesi 57, Maltepe	2916343	4092561		9
+TAB Eğitim Kurumları	Yeni Batı Mahallesi 2026. Caddesi, Mesa Çarşısı Karşısı, 2361. Sk., Yenimahalle	3269857	3996696	10	9
+Kipaş Eğitim Kurumları	Hanefi Mahçiçek Bulvarı 151, Onikişubat	3683878	3759856	10	9
+Yeni Ümit Eğitim Kurumları	Yeni Ümit Kompleks, Bağcılar Cd. No:114 Giriş Kat, Güngören	2886241	4101497	11	9
+Özel Etkin Eğitim Kurumu	İncirli Cd. No:25 D:5, Bakırköy	2887226	4098450	10	9
+Ozel Bogazhisar Egitim Kurumlari	Vakıf Sk. No:1, Sarıyer	2904603	4117776	10	9
+VakıfBank Ankara Kurumsal Şubesi	Atatürk Blv No: 207, Çankaya	3285800	3990650	12	9
+Özel Göktürk Eğitim Kurumları	Hızır Reis Sk. No:4, Maltepe	2915557	4091201	10	9
+Cemil Türker İlköğretim Kurumu	Süleymaniye Bulvarı 2, Tuzla	2939261	4090683		9
+Özel Günhan Eğitim Kurumları	Mareşal Fevzi Çakmak Cd. No:53, Maltepe	2914056	4091504	10	9
+Erenay Eğitim Kurumları Şerifali	Turgut Özal Bulvarı 54, Ümraniye	2913208	4100589	10	9
+Nazilli MRC Güvenlik Egitim Kurumu	19 Mayıs Bulvarı 16, Nazilli	2833072	3791683	10	9
+Ziraat Bankası Kayseri Kurumsal Şube	Gevhernesibe Mahallesi Tekin Sokak, Kayseri	3548557	3872389	12	9
+İzmir İl Emniyet Müdürlüğü Kurum Tabipliği	Milli Kütüphane Cd. No:10, Konak	2712940	3841774	22	9
+Özel İzmit Bilgi Köprüsü Eğitim Kurumları	Konak Sokak 13, İzmit	2996644	4076517	10	9
+Yağmur Tur Kurumsal Organizasyonlar Benderli Seyahat Acentası	Arcan Ap, Ayhan Işık Sk. No:16 K:5 D:5, Beyoğlu	2898019	4103409		9
+T.C. Sosyal Güvenlik Kurumu İstanbul İl Müdürlüğü Şişli Sosyal Güvenlik Merkezi	Küçük Bahçe Sk. No:10, Şişli	2898819	4105689		9
+Kurumsalhediyeci	Mahmutbey Mahallesi İstoç 29.Yok Sokak 26.Ada No:121, Bağcılar	2882046	4106900		9
+Kurumsalkiraci.com	Gelincik Sokak 4, Ataşehir	2911075	4099466		9
+Hector Kurumsal	İÇ KAPI, TOMTOM MAH. İSTİKLAL CAD. BEYOĞLU IŞ MERKEZI NO: 187, NO: 152	2897622	4103153		9
+Türkiye İstatistik Kurumu	Necatibey Caddesi 114, Çankaya	3284482	3991624		9
+Açı Eğitim Kurumları	29/A Sk. No:1, Bağcılar	2885593	4103106	10	4
+Polinom Eğitim Kurumları	Mert Sk No:4, Edirne	2659726	4166870	10	9
+Sosyal Guvenlik Kurumu	Süleyman Demirel Caddesi 17/1, Marmaris	2825157	3685585		9
+Sosyal Güvenlik Kurumu	Ziyabey Caddesi 6, Çankaya	3282140	3991278		9
+Türk Hava Kurumu	Cumhuriyet Cd. no :80 kat 3, Kilis	3711563	3671657		9
+Bilbaşar Eğitim Kurumları	Aras Bedesteni, Hüsnü Karakaş Cd. No:5 B:118, Muratpaşa	3071019	3688655	10	9
+Göksu Eğitim Kurumları	Saray Caddesi 1A, Silifke	3393462	3638137	10	9
+İdeal Eğitim Kurumu	4079. Sk. No: 8/B, Manavgat	3145508	3678941	10	4
+No. 10 Eğitim Kurumları	1716. Sk. No: 3, Karşıyaka	2711659	3845808	10	4
+Gökkuşağı Eğitim Kurumu	Vali Mithat Paşa Cd. No.3/A, Aliağa	2696695	3879529	10	9
+Murat Egitim Kurumlari	Fethiye Cad, Latif Bey Sk. No:5/0, İzmit	2992683	4076295	10	9
+Masalkent Eğitim Kurumlari	37. Sokak 2, Mustafakemalpaşa	2837930	4003395	10	9
+Tasarı Eğitim Kurumları	Söğütlüçeşme Caddesi 7, Kadıköy	2902523	4099132	10	9
+Basın İlan Kurumu	Platform Taksi, General Ali Rıza Gürcan Caddesi 27, Güngören	2889444	4100732		9
+Basin Ilan Kurumu	Kıbrıs Caddesi 26G, Şehitkamil	3737306	3706910		9
+İhlas Eğitim Kurumları	Fatih Cd. No:1, Bahçelievler	2883082	4099556	10	9
+Net Eğitim Kurumları	Yalıncak İstiklal Caddesi 9, Ortahisar	3981773	4098268	10	9
+Şahin Eğitim Kurumları	Naci Kasım Sk. No:7, Şişli	2899871	4106755	10	9
+Gauss Eğitim Kurumları	Sivastopol Sk. No:7, Kadıköy	2902415	4098693	10	9
+Çetinler Eğitim Kurumları	Bereket Han Mimar Sinan Mah, Üsküdar	2901648	4102463	10	9
+Kampüs Eğitim Kurumları	Atatürk Cd. No : 42, Seydişehir	3184499	3742195	10	9
+Kartopu Eğitim Kurumları	Kartopu Cd. No:61, Odunpazarı	3052987	3974467	10	9
+Tuzkaya Eğitim Kurumları	2528. Sokak 9, Çankaya	3269733	3989383	10	9
+Kutbilge Eğitim Kurumları	Aşağı Kayabaşı Mahallesi Gazeteci İsmet Sayın Caddesi, Yılmaz Sk., Niğde	3465108	3796531	10	9
+Türk Akreditasyon Kurumu	2125. Sokak, Çankaya	3276642	3991125		9
+Kamu İhale Kurumu	Mevlana Blv. No:186, Çankaya	3281220	3989009		9
+Kamu Denetçiliği Kurumu	Zeytin Dalı Cd No:4, Çankaya	3285483	3990874		9
+Biryön Eğitim Kurumları	Maltepe Mah. GMK Bulvarı, Şht. Danış Tunalıgil Sk. No: 2/1, Çankaya	3284688	3992645	10	9
+Tecrübe Eğitim Kurumları	Kızılay Mahallesi Gazi Mustafa Kemal Bulvarı No : 18 / Kat:4 No:7 -, Çankaya	3285035	3992291	10	9
+MATFEN Eğitim Kurumları	Korkutreis Mahallesi Sezenler Caddesi, Sıhhıye No:14, Çankaya	3285148	3992712	10	9
+İMGE Eğitim Kurumları	Tekin Sokak 20, Kocasinan	3548378	3872729		9
+Monopol Eğitim Kurumları	2-3-4 Kızılay Ziya Gökalp Caddesi, Damar Arıkoğlu İşhanı No:21, Çankaya	3285857	3992159	11	9
+Olimpiyat Eğitim Kurumu	Yavuz Selim Caddesi 2, Kırıkkale	3350598	3984277	10	9
+Gözde Eğitim Kurumları	Eğitim Kurumları, Eşref Dinçer Mahallesi Özkan Sokak Zeytuni Plaza, Gemlik	2916071	4043176	10	9
+Aydil Egitim Kurumları	Ay Sk. No:15, Üsküdar	2907837	4105392	10	4
+Şehzade Eğitim Kurumları	Türkistan Cd. No:108, Amasya	3579791	4065758	10	9
+Ses Eğitim Kurumları	niziplioğlu kuyumcular çarşısı, İskenderun	3619388	3658660	10	9
+Aday Eğitim Kurumları	Kavaklık Sokak 8, Bafra	3588689	4155206	10	9
+Zorlu Eğitim Kurumları	657. Sokak 1, Atakum	3628306	4129607	10	9
+Ezgili Egitim Kurumlari	1728. Sokak No : 6, İlkadım	3628636	4128396	10	9
+Marjinal Egitim Kurumlari	22014. Sk. No:24, Şehitkamil	3734888	3707836	10	4
+Orijin Egitim Kurumlari	KARAKÖPRÜ | MUTLU EĞİTİM	3880260	3719711	10	9
+Orijin Egitim Kurumlari	KARAKÖPRÜ | MUTLU EĞİTİM	3880159	3720333	10	9
+Ufuk Eğitim Kurumları	Mehmet Hafız Bulvarı 73, Karaköprü	3880210	3721267	10	9
+Ovacık Belediyesi Kurumsal	Belediye Caddesi 1, Ovacık	3921633	3935757		9
+Kültür Eğitim Kurumları	Gültepe Mahallesi Eflatun Caddesi No:20 ESF Center Kat:2, Batman	4113600	3791523		9
+Mihra Egitim Kurumlari	Ömer Nasuhi Bilmen Mahallesi Spor Sokak Edu City Altı No: 3D, Yakutiye	4126388	3991805	10	9
+A&D Kids Eğitim Kurumları	308. Sokak 14, Konyaaltı	3063326	3686211	10	9
+Pozitif Bilimler Eğitim Kurumu	467. Sk. no:4, Muratpaşa	3070360	3689207	10	4
+Anamur Kredi Ve Yurtlar Kurumu	Mahallesi Yarma Camii, Fatih Sultan Mehmet Caddesi 19, Anamur	3278708	3604403		9
+Mersin Kültür Eğitim Kurumları	52040. Sokak 15, Mezitli	3452629	3674942	10	9
+Bilge Tercih Eğitim Kurumu	1003. Sk. 11/A, Manavgat	3145029	3678687	10	4
+Bayar Eğitim Kurumları VIP	Millet Cd. No:36 / A, Gaziemir	2712893	3832479	10	9
+Yeni Hedef Eğitim Kurumları	Menderes Cd. No:13, Kuşadası	2729475	3773362	10	9
+Söke Tak Eğitim Kurumları	İsmet İnönü Caddesi 7, Söke	2735793	3776066	10	9
+Ege Hekimoğlu Eğitim Kurumları	Gaziemir/Gaziemir İzmir TR, 1194. Sk. No:12	2716976	3831292	10	9
+Mega Egitim Kurumlari Tarsus	Nene Hatun Cd. No:31, Tarsus	3488308	3692373	10	9
+TEB Ege Kurumsal Şubesi	Cumhuriyet Blv No:66, Konak	2713198	3842395	12	9
+Rota Egitim Kurumlari Aliaga	Hükümet Cd. No:10, Aliağa	2697190	3880282	10	9
+Tepe Noktası Eğitim Kurumları	150. Sk. No:7, Bornova	2721840	3846537	10	4
+Bodrum Rota Eğitim Kurumları	Cevat Şakir Mahallesi, Kıbrıs Şehitleri Cd. No:307, Bodrum	2740769	3704160	10	9
+Ege Alfa Eğitim Kurumları	Taşlıboğaz Blv, Efeler	2782305	3785521		9
+Samyeli Özel Eğitim Kurumları	Postane Yanı, Hacı Bayram Veli Cd No: 49-53, Esenyurt	2866492	4102364	10	9
+Avcılar Tasarı Eğitim Kurumları	Çiğdem Cd. No:38, Avcılar	2872145	4098241	10	9
+Bahçelievler Açı Eğitim Kurumları	Ferit Selimpaşa Cd No:22, Bahçelievler	2885967	4100319	10	9
+Çorlu Yükselen Eğitim Kurumları	Salih Omurtak Cd. no:136/1, Çorlu	2780953	4115723	10	9
+Sosyal Sigortalar Kurumu Kirklareli	Sungurbey CAD, Kırklareli	2721678	4173461		9
+Çerkezköy Çözüm Eğitim Kurumu	Cefa Sk. No:5, Çerkezköy	2799887	4129305	10	9
+Sadik Yamanoğlu Eğitim Kurumlari	Happy Market Üstü, Başak Başak Mh. Ertuğrul Gazi Cd. No:20/1 Kat 1 ve, Başakşehir	2880416	4110061	10	9
+Gaziosmanpaşa Tasar Eğitim Kurumları	Merkez Mah. Salihpaşa Cad, Yüksek Sk No:2, Gaziosmanpaşa	2891097	4105431	10	9
+Sultangazi Açı Eğitim Kurumları	İsmet Paşa Cd. No:41, Sultangazi	2889814	4110206	10	9
+Kemerburgaz Eyuboglu Egitim Kurumlari	Kemerburgaz, Eyüpsultan	2890255	4116148	10	9
+Neşe Erberk Eğitim Kurumları	Hüsrev Gerede Caddesi 50, Beşiktaş	2899733	4104734	10	9
+3E Kurumsal Bilişim Danışmanlık	Lati Lokum Sk. 2. Meriç Sitesi No: 30, Şişli	2899454	4107010	33	9
+Altınkale Modern Eğitim Kurumları	1709 sokak no:1O/1, Döşemealtı	3062422	3703142	10	9
+Türmak Özel Eğitim Kurumları	Ordu Sk, Selçuklu	3251073	3795658	10	9
+Başarı İstasyonu Eğitim Kurumları	Şafak Cd. No: 9/A, Selçuklu	3251209	3797465	10	9
+Nesibe Aydın Eğitim Kurumları	15 Temmuz Mah. 148063. Cadde No:15, Şehitkamil	3731173	3705803	10	9
+Türk Hava Kurumu Üniversitesi	Okul Caddesi 11, Etimesgut	3268900	3994487	10	9
+Ereğli Format Eğitim Kurumları	90165 Sokak No:1, Ereğli	3405217	3751432	10	9
+Eregli Zafer Egitim Kurumları	Kazım Karabekir Caddesi 74, Ereğli	3406219	3751886	10	9
+Alfa Grup Eğitim Kurumları	1860. Cadde 30B, Yenimahalle	3266207	3998623	10	9
+Orkun Bilişim Eğitim Kurumları	Karahan Kitapevi Üstü, 1 Kayalıbağ Mahallesi Atatürk Caddesi İnönü, Seyhan	3532581	3699097	10	9
+Adana Adli Tıp Kurumu	"Ziyapaşa Bul, Fatih Terim Sok", Seyhan	3532357	3699432		9
+Kisisel Verileri Koruma Kurumu	Nasuh Akar Mahallesi, Ziyabey Cd, 1407. Sk. No:4 No:4, Çankaya	3282305	3991236		9
+Kariyer Yolu Eğitim Kurumları	Özkök İş Hanı, Konur Sok. No: 18 D:15, Çankaya	3285611	3991813	10	9
+Türk Patent ve Marka Kurumu	Hipodrom Caddesi 13, Yenimahalle	3282818	3994765		9
+Makine Kimya Endustrisi Kurumu	Dögol Caddesi 6, Yenimahalle	3283610	3993546		9
+Kırıkkale Açı Eğitim Kurumları	Zafer Cd. No:118, Kırıkkale	3350435	3984857	10	9
+Özel Ayrıntı Eğitim Kurumları	Zafer Cd. no: 117/ A, Kırıkkale	3350441	3984807	10	9
+Özel Azra Eğitim Kurumlari	19 Mayıs Mahallesi, 23 Nisan Sokak, Tüccarbaşı sokağı No: 5/C, Kadıköy	2908414	4097668	10	9
+5 Yildiz Egitim Kurumlari	Yeşilvadi Sk. No:4, Ataşehir	2910471	4096707	10	9
+Şener Çakmak Eğitim Kurumları	Turgut Özal Mahallesi 2102. Cadde, Batıkent Blv. No:27, Yenimahalle	3271575	3999041	10	9
+Umut Çınarları Eğitim Kurumları	454/1. Sokak 9, Altındağ	3297160	3997142	10	9
+Özel Öyküm Eğitim Kurumları	Aşıkpaşa Cd. 117/A, Keçiören	3286342	4000909	10	9
+Düzce Kültür Eğitim Kurumları	2328. Sokak 7, Düzce	3118064	4084595	10	9
+SONUÇ Başarı Eğitim Kurumları	Atatürk Mahallesi. Cumhuriyet Caddesi. Bereket Günay Apt. Noter Üstü, Samandağ	3597979	3608371	10	9
+Zeliha Güzel Eğitim Kurumları	Hasan Çenet Cd. No:9, Osmaniye	3624440	3707568	10	9
+DRC Ozel Ogretim Kurumlari	9004. Sk. No:1, Şehitkamil	3733779	3707116	10	4
+Mavi Yasam Egitim Kurumlari	Nergiz Sokak 5/1, Yeşilyurt	3827290	3833900	10	9
+Doğru Karar Eğitim Kurumları	Atatürk Bv no:255, Adıyaman	3827497	3776377	10	9
+6 Sigma Egitim Kurumlari	Şelale Sk. No:29, Elazığ	3917682	3866533	10	9
+Ordu Sosyal Guvenlik Kurumu	Karşıyaka Merkez, Adalet Cd. No:81, Altınordu	3791951	4097428		9
+Gümüşhane Final Eğitim Kurumları	Cumhuriyet Caddesi 68, Gümüşhane	3947369	4046115	10	9
+Sihirli Annem Eğitim Kurumlari	Çağrı Sokak 12, Ortahisar	3967008	4098974	10	9
+Çözüm Dershanesi ve Eğitim Kurumlari	İncedayı Sk. No:1 D:A, Giresun	3838460	4091715	10	9
+Baki Hoca Eğitim Kurumları	Mado Yanı, Çevik Sk. No : 33/A, Cizre	4219122	3733073	10	9
+Baki Hoca Eğitim Kurumları	Baki Hoca Eğitim Kurumları, Şah Mah. Özalp Sk. No : 16 CSA Spor, Cizre	4218680	3732613	10	9
+Bilgi Özel Eğitim Kurumları İpsala	Belediye Sk. No:7/1, İpsala	2638525	4092168	10	9
+Tarsus Üç Kalem Eğitim Kurumları	Tarsu AVM Arkası Fatih Konutları Yanında, 1515. Sk. No:2, Tarsus	3490327	3692299	10	9
+Dardanel Özel Güvenlik Eğitim Kurumu	Ataşehir, Anadolu Cd. 8001/3 sok. No:17 D:aire:307, Çiğli	2706807	3849007	10	9
+Radikal Eğitim Kurumları Torbalı Şube	İbrahim Kesici Cd. No: 5/B, Torbalı	2735653	3814966	10	9
+Burhaniye Uygulamalı Bilimler Fakültesi Kurumsal	Balıkesir Üniversitesi, Burhaniye	2694948	3950152		9
+Özel Aydın Pusula Eğitim Kurumları	Yörük Ali Efe Bulvarı 3, Efeler	2782112	3785294	10	9
+Gönen Experix Kurumsal Oto Ekspertiz	Gönen Experix Oto Ekspertiz \nGündoğdu Mahallesi 3046 sokak No:1/L	2766584	4009696		9
+Özel Bursa Meltem Eğitim Kurumları	Esentepe İstiklal Caddesi Meltem Sokak No:3, Nilüfer	2898525	4022828	10	9
+MED Eğitim Kurumları Halkalı Şubesi	Çatalçeşme Sk. no:1-3 34303, Küçükçekmece	2879532	4103431	10	9
+Enerji Eğitim Kurumları (Anaokulu-İlkokul)	Çifte Kumrular Sk. no:10-18, Fatih	2894803	4101629	10	9
+Turk Hava Kurumu Fatih Subesi	Yeşil Tekke Kuyulu Sk. No:24, Fatih	2895021	4101524		9
+Gop Açi Vip Eğitim Kurumlari	Eski Edirne Asf. No:86, Gaziosmanpaşa	2890165	4106310	10	9
+Ozel Levent Final Egitim Kurumlari	EMNİYET EVLERİ MAHALLESİ ÖZCAN SOKAK NO:1, METRO ÇIKIŞI- TEB BANKASI, Kağıthane	2900550	4108804	10	9
+4 Mevsim Eğitim Kurumları Anaokulu	Merkezefendi mahallesi Mısır Sokak No:4 Merkezefendi/DENİZLİ	2937051	3787866	10	9
+Ziraat Bankası Konya Kurumsal Şube	Fevziçakmak Mahallesi Kosgeb Caddesi No: 1 / A 42050 Karatay Konya	3252817	3792466	12	9
+Experix Kurumsal Oto Ekspertiz Sanayi	Emek Mah. 2, Arabacılar Blv. No101, Odunpazarı	3055668	3975901		9
+Akarçay Afyonkarahisar Özel Eğitim Kurumu	1758. Sokak 3, Afyonkarahisar	3052963	3878495	10	9
+Özel Ayhan Işık Eğitim Kurumları	Etimesgut Blv. No:31	3264935	3990969	10	9
+Bilgi Teknolojileri ve İletişim Kurumu - BTK	Dumlupınar Bulvarı 276, Çankaya	3275209	3990839		9
+Üçyiğit Özel Güvenlik Eğitim Kurumu	Vakıfbank Üstü, Kozan Cad. no:226 kat:2, Yüreğir	3535381	3699463	10	9
+Adana Gelecek Özel Öğretim Kurumları	81119. Sk. No:3, Çukurova	3530402	3704810	10	4
+T.C. Enerji Piyasası Düzenleme Kurumu	2078. Sk. No:4, Çankaya	3274141	3990743		4
+Profen Akademi Eğitim Kurumları Kızılay	Atatürk Blv No:111, 06420, Çankaya	3285468	3991838	10	9
+TEB Orta Anadolu Kurumsal Subesi	Çankaya Mah. Simon Bolivar Bulv. No: 17 K: 1-3	3285676	3988364	12	9
+Tek Tercih Akademi Eğitim Kurumu	Cumhuriyet Mah. Bayındır 1 Sk. No:20/13 Selçuk İş Merkezi, Kat 5, Çankaya	3285682	3992212	10	9
+Özel Necdet Çam Eğitim Kurumları	Kartal Cd. No:61	2921693	4091175	10	9
+Ozel Elma Agaci Egitim Kurumlari	Süreyyapaşam cad, Site Sk. No: 7, Maltepe	2910910	4094468	10	9
+Üçer Özel Güvenlik Eğitim Kurumları	Hacı Halil Mahallesi Hükümet Caddesi No:102 D:9 K:3, Hükümet Cd., Gebze	2943792	4079731	10	9
+Özel Ay Yıldız Eğitim Kurumları	Yumak Sokak 13, Keçiören	3284408	3997959	10	9
+Experix Kurumsal Oto Ekspertiz Corum	Ankara Yolu 3. Cd. No:29, Çorum	3491777	4051975	27	9
+Çınar İzmit Özel Öğretim Kurumları	Akarca Caddesi 48, İzmit	2997631	4077562	11	9
+Ozel Tek Yon Egitim Kurumlari	Mahir Ünal Cd. Kozanoğlu Sitesi 42A No:42/A, Türkoğlu	3684369	3738055	10	9
+İlk İlke Özel Öğretim Kurumu	Adıyaman	3827404	3776142	10	4
+Özel Fatma Baş Eğitim Kurumları	Cumhuriyet Bulvarı No:22, Akçaabat	3959572	4101287	10	9
+Özel Soma Hedef 12 Eğitim Kurumları	Atatürk Cd. NO: 43, Soma	2760818	3918469	10	9
+Erdinç Özdemir Eğitim Kurumları Merkez Ofis	Sıla 1. Sk. no:1, Lüleburgaz	2735514	4140497	10	9
+Src PsİKoteknİK ŞUbesİ - KoÇ EĞİTİM Kurumlari	METRO, ORUÇREİS MAH. MAHMUTPAŞA CAD, ÇIKIŞI - PETROL OFİSİ YANI, Esenler	2886858	4107190	10	9
+Doğulu Müzik Bale Eğitim Kurumları Beylikdüzü	Çiftlik Cd. Adakent Villaları No:58-59, Beylikdüzü	2864591	4099706		9
+Renkli Vadi Okul Oncesi Egitim Kurumlari	Yorum Sk No:1, Bayrampaşa	2889342	4104644	10	9
+Sosyal Güvenlik Kurumu Burdur İl Müdürlüğü	Özgür, Ahmet Taner Kışlalı Cd. No:2, Burdur	3029010	3772279		9
+Usak Malkocoglu Ilkogretim Kurumları Ilkokul Ortaokul	1. Dadaş Sokak 5/1, Uşak	2943336	3868112	10	9
+Eskisehir Karahan Ozel Guvenlik Egitim Kurumu	Başarılı Sk. No:7 D:3, Odunpazarı	3051619	3977634	10	9
+My Okulları Murat Yıldırım Egitim Kurumu	Çevre Yolu Bulvarı 778/1, Tepebaşı	3040973	3980843	10	9
+Calisma Ve Is Kurumu AfyonkarahiSar Il Mudurlugu	Hamm Şehri Bulvarı 17A, Afyonkarahisar	3054247	3877343		9
+Saglık Bakanlıgı Ilac Ve Tıbbi Cihaz Kurumu	İnönü BLV, Çankaya	3279861	3991000		9
+Ziraat Bankası Çukurambar/Ankara Kurumsal Şube	Kızılırmak Mahallesi Dumlupınar Bulvari No: 3 C / 4 06530 Çankaya, Ankara	3281070	3990926	12	9
+T C Enerji Piyasası Duzenleme Kurumu	Özel Yüzüncü Yıl Hastanesi, Muhsin Yazıcıoğlu Caddesi 54, Çankaya	3281104	3989267		9
+Kırıkkale Çalışma ve İş Kurumu İl Müdürlüğü	Şair Nedim Cd. NO: 10, Kırıkkale	3351958	3984013		9
+Derya Öncü Eğitim Kurumları Çekmeköy Kampüsü	Okul Sk. N:7, Çekmeköy	2926168	4104244	10	9
+Etken Eğitim Kurumları (Sınavlara Hazırlık-Yahyakaptan)	Gazi Mustafa Kemal Blv. No:148 D:13, İzmit	2996610	4076762	10	9
+Özel Nefes Anaokulu & Kreş Eğitim Kurumları	Ali Gaffar Okkan Bulvarı 23, Kars	4309969	4058064	10	9
+Esenler SRC Kursu Subesi - Koc Egitim Kurumlari	Giyimkent Metro Çıkışı, Mahmutpaşa Cd. GİYİMKENT SİTESİ NO:92/A, Esenler	2886854	4107205	10	9
+Konya Çalışma ve İş Kurumu İl Müdürlüğü (İŞKUR)	Mürşit Pınar Sokak 4, Selçuklu	3249676	3788777		9
+Gebze Batı Kültür Yabancı Dil ve Kariyer Kurumları	Körfez Caddesi 17, Gebze	2943343	4079386	10	9
+Okul Türk Eğitim Kurumları Kreş ve Gündüz Bakımevi	50-5. Sk. No:4, Sivas	3703882	3974258	10	4
+Konya Fark Akademi Eğitim Kurumları Çocuk Kulübü Etüt	Aşkan Mahallesi Yaka Caddesi No:67, Meram	3244542	3787004		9
+Turan Akademi Eğitim Kurumlari Etüt Merkezi Cocuk Kulubu	Elmalılı Hamdi Yazır Caddesi Çiçek Konutları No:22/B Zemin Kat, Selçuklu	3250201	3796058	10	9
+Bozüyük Ceza İnfaz Kurumu Zeki Bayrak Sosyal Tesisleri	Atatürk Caddesi 224, Bozüyük	2999220	3992598	1	9
+Libadiye Final Eğitim Kurumları - YKS (TYT/AYT) ve LGS Hazırlık	Libadiye Cd. no:64, Üsküdar	2907300	4100695	10	9
+Ozel Figen Egitim Kurumlari Yenimahalle Ozel Okul Yenimahalle Kolej	1322. Sk. No:4/A, Yenimahalle	3276678	3998593	10	4
+Kocaeli 2 Nolu T Tipi Kapalı Ceza Infaz Kurumu	Kandıra Yol Üzeri 22 Km Çal Mevkii	3007848	4091555		9
+Fixnet Kurumsal	İnönü Arka Sk. No:2, Edirne	2655663	4167318		9
+Makbul Kurumsal	3125. Sokak 14-16, Esenyurt	2862830	4105236	17	9
+Kurum Emlak	Ziya Gökalp Cd. No:1/D, Kulu	3308000	3909065		9
+Idol Eğitim Kurumları	Tata Ahmet 3. Sokak 4, Gelibolu	2667384	4040770	10	9
+Polinom Eğitim Kurumları	Akdeniz Cd. Doğan İş Merkezi No:107/2, Fatih	2894324	4101712	10	9
+Sosyal Güvenlik Kurumu	368. Sk. No:17, Nazilli	2833524	3791519		4
+Çağdaş Eğitim Kurumları	Recep Peker Caddesi 10, Muratpaşa	3071016	3688542	10	9
+Yenilik Eğitim Kurumları	2012. Sk. No:13, Yenişehir	3458490	3678183	10	4
+Yeryüzü Eğitim Kurumu	87022. Sk, Toroslar	3461790	3681614	10	4
+BİLİMİZ EĞİTİM Kurumlari	Mithatpaşa Cd. No:1133A, Konak	2707400	3839814	10	9
+İNDEM Eğitim Kurumları	Limon Sokak 1, Balçova	2706050	3838393	10	9
+Everest Eğitim Kurumları	Forbes Sokak 153, Buca	2716133	3838837	10	9
+Çözüm Eğitim Kurumları	Kaptanağa Sokak 14, İlkadım	3633097	4129050	10	9
+İŞKUR - Türkiye İş Kurumu	Alo 170, Torbalı	2736251	3814825		9
+Hasekioğlu Eğitim Kurumları	Mustafa Kemal Caddesi 14, Bornova	2718155	3843044		9
+Egeçınar Eğitim Kurumları	121. Sk. No. 40, Bornova	2724290	3846344	10	4
+Dörtgen Eğitim Kurumları	2375. Sk. No:38, Efeler	2780592	3785641	10	4
+Maral Eğitim Kurumları	Beyazıtlar Küme Evler 5, Ödemiş	2803853	3824693	10	9
+Eylül Eğitim Kurumları	Vasıf Çınar Cd. No:75/A, Karesi	2789124	3964902	10	9
+Şahinkaya Eğitim Kurumları	Eğridere Sokak 29A, Nilüfer	2879637	4017275	10	9
+İspat Eğitim Kurumları	Mudanya Caddesi 13, Osmangazi	2896767	4021309	10	9
+Dönence Eğitim Kurumları	Ali Dartanel Cd. 71. Sk, Merkezefendi	2904527	3777114	10	9
+İnka Eğitim Kurumları	Atatürk Bulvarı 31, Beylikdüzü	2864112	4101045	11	9
+Dilek Eğitim Kurumları	Erdal Sokak 3, Bahçelievler	2882449	4101308	10	9
+Arar Eğitim Kurumları	Florya Cd. nO:5 Daire:1, Bakırköy	2879262	4097947	10	9
+Kariyer Egitim Kurumları	Fişekhane Caddesi 4, Bakırköy	2887403	4097832	10	9
+Kariyer Eğitim Kurumları	Halaskargazi Mahallesi Rumeli Caddesi Bağdat İş Hanı No:47, Kat:5-6-7, Şişli	2898944	4105297	10	9
+Yıldırım Eğitim Kurumları	Alemdar Caddesi 2, İzmit	2992874	4076323	10	9
+Darüşşafaka Eğitim Kurumları	Darüşşafaka Cd. No:14, 34457, Sarıyer	2902774	4112572	10	9
+Aybir Eğitim Kurumları	559. Sk. No:11, Pamukkale	2908610	3777848	10	4
+Güzide Eğitim Kurumlari	Eski Meram Cd. No:94	3244173	3785580	10	9
+V.i.p eğitim kurumları	Nalan Sk. No:6, Selçuklu	3248624	3788054	10	9
+Pera Egitim Kurumlari	Dr. Ahmet Özcan Cd. No:100 C, Meram	3249000	3785275	10	9
+Kurumis Kuruyemiş Kahve	Fevziçakmak Mahallesi Karakayış Caddesi No:299 İç Kapı No:1, Karatay	3252598	3790825	33	9
+Büyükoturak Eğitim Kurumları	Büyükoturak Köyü, Banaz	2992469	3883106	10	9
+Ideal Egitim Kurumlari	Kalpaklıoğlu Cd. No:6, Melikgazi	3549172	3872189	10	9
+Pusula Eğitim Kurumları	Kadınana Cd. No:35, Afyonkarahisar	3054402	3875523	10	9
+Ortadoğulular Eğitim Kurumları	Mutlukent Mahallesi, 1966. Cd. No:3, Çankaya	3271063	3989725	10	9
+Altınyıldız İlköğretim Kurumu	Güzelyurt Mahallesi Eski Avanos Yolu Küme Evleri, No.2-3-4, Nevşehir	3475651	3863429	10	9
+Altınyıldız İlköğretim Kurumu	Ürgüp Caddesi 2A, Nevşehir	3473232	3863044	10	9
+Derecebir Eğitim Kurumları	Ankara Cd. No : 23/C, Sincan	3258216	3996161	10	9
+Erkan Eğitim Kurumları	Mahfesığmaz 79019 Sok. Sargut Apartmanı, D:4, Çukurova	3531270	3703288	10	9
+LEM Eğitim Kurumları	75422 sk no:7, Seyhan	3527762	3702110	10	4
+Rönesans Eğitim Kurumları	81029. Sokak 3/101, Çukurova	3531548	3703732	10	9
+Sentez Eğitim Kurumları	Adnan Menderes Blv. No:47, Ceyhan	3582378	3702023	10	9
+KampusVİP Eğitim Kurumları	İlker Caddesi 16-18, Çankaya	3283671	3987469		9
+Nükleer Düzenleme Kurumu	85. Cd. No: 5, Çankaya	3283985	3991808		4
+Bilirkişi Eğitim Kurumları	Meşrutiyet Mah, Karanfil Sk. No:41, Çankaya	3285564	3991703	10	9
+Türk Tarih Kurumu	Kızılay Caddesi 1, Altındağ	3285605	3993097		9
+Ozeliz Egitim Kurumlari	Atatürk Bulvarı No:79-81 Türk Residence Business Center Floor 4, Çankaya	3285443	3992249	10	9
+ÜniFen Eğitim Kurumları	Mithatpaşa Cd. 37/5, Çankaya	3285815	3992195	10	9
+ÜÇGEN Eğitim Kurumları	İskenderun Sokak 10, İlkadım	3631707	4131310	10	9
+Kartal Eğitim Kurumları	Tecerdağı Caddesi 2, Kartal	2918463	4090048	10	9
+Bilgidağı Eğitim Kurumları	Kayışdağı Caddesi 204, Ataşehir	2913685	4097837	10	9
+Marmara Eğitim Kurumları	Maltepe	2915720	4095384	11	4
+Inci Eğitim Kurumları	Ümraniye	2913835	4100945	10	4
+Ardıç Eğitim Kurumları	41. Sk. No:32, Ataşehir	2917994	4098286	10	4
+Limit Eğitim Kurumları	Siirt	4194133	3793423		4
+Gülnihal Eğitim Kurumları	Ostim Mahalle Muhtarlığı, 1304. Sokak 2, Yenimahalle	3275989	3998530	10	9
+Figen Eğitim Kurumları	1322. Sokak 4A, Yenimahalle	3276478	3998288	10	9
+M.A Eğitim Kurumları	Kavukçu Sokak 68, Çorum	3496216	4055151	10	9
+KÜBİK EĞİTİM Kurumu	Filtepe Sk. No:26, Ereğli	3142658	4127468	10	9
+Hazerbey Eğitim Kurumları	Üstün Sk, Kastamonu	3377344	4142242	10	9
+Arf Eğitim Kurumları	Mehmet Dinç Sk No:5, Battalgazi	3834229	3834341	10	9
+Masal Eğitim Kurumu	1086. Sk. no:6, Bağlar	4018497	3792435	10	4
+Yalçınkoc Eğitim Kurumları	2. Cadde 1, Silopi	4246875	3724741	10	9
+Silifke Yediiklim Eğitim Kurumları	1. Sk. ince apartmanı no:21/a, Silifke	3392527	3638205	10	9
+Elçin Tün Eğitim Kurumları	Akçay Cd. NO.153, Gaziemir	2713622	3832871	10	9
+Serkan Okcu Eğitim Kurumları	Mithatpaşa Caddesi 1164A, Konak	2707721	3839912	10	9
+Soke Ceza Infaz Kurumu	"Günbatımı Güllübahçe Restoran, Samsun Caddesi 1", Söke	2728335	3765318		9
+Zübeyde Hanım Eğitim Kurumları	265/8. Sk. No:2, Buca	2716045	3837878	10	4
+Bertan Çatak Eğitim Kurumları	3032. Sk. no:4/A, Torbalı	2735773	3816066		4
+Yeni Nesil Eğitim Kurumları	Ünügür Sk. NO:14, Odunpazarı	3052065	3976832	10	9
+Basin Ilan Kurumu Izmir	Şair Eşref Blv. 3-2 A, Konak	2713871	3842541		9
+Kıvanç Dağ Eğitim Kurumları	762. Sk, Edremit	2702721	3958509	10	4
+Fen Bilimleri Eğitim Kurumları	Yörük Ali Efe Blv. No:1, Efeler	2782157	3785307	11	9
+A Kadro Eğitim Kurumları	Mor Sümbül Sk. No:25, Bakırköy	2887574	4097660		9
+Minör Majör Eğitim Kurumları	19 Mayıs Mah. Tutku Cad. No:1 Ofis-17, Nilüfer	2889114	4022097	10	9
+Kampüs16 Özel Eğitim Kurumları	Bursa Caddesi 21, Karacabey	2835939	4021633	10	9
+İdeal Bilimler Eğitim Kurumları	19 Mayıs Blv. No:12, Esenyurt	2867772	4103391	10	9
+Bera Vip Eğitim Kurumları	Barbaros Hayrettin Paşa Mahallesi 1993.Sokak No:43 ( Metrobüs, Esenyurt	2864059	4101773	10	9
+Vadi Vera Eğitim Kurumları	Dış Kapı, Adnan Kahveci Mahallesi Konak Caddesi, Engin Sk. No:1/2, Beylikdüzü	2863324	4101112	10	9
+Sivrikaya SRC Eğitim Kurumları	Mahmutbey Caddesi 15, Küçükçekmece	2879055	4103595	10	9
+Genç Değişim Eğitim Kurumları	Selami Şaşmaz Caddesi 21, Lüleburgaz	2734440	4139552	10	9
+Sinan Tanrıverdi Eğitim Kurumları	Sinan Tanrıverdi Eğitim Kurumları, Yeşilvadi Cd. Terasium yanı, Başakşehir	2880304	4110820	10	9
+İncirli Psikoteknik Eğitim Kurumları	Zuhuratbaba Haksever Sokak No:2 Ofis:10, Paşa İş Merkezi, Bakırköy	2886956	4099263		9
+Mavi Umut Eğitim Kurumları	İmdat Toraman Caddesi 1, Zeytinburnu	2891025	4100456	10	9
+Makina ve Kimya Endüstrisi Kurumu	İnönü Cd. No:44, Beyoğlu	2899251	4103713		9
+UltraMail - Kurumsal E-Posta Servisi	Mecidiyeköy Yolu Cd. Trump Tower Kat:4 No:12/A, Şişli	2899263	4106776		9
+Kredİ Yurtlar Kurumu PaÜ	Hüseyin Yılmaz Caddesi 55, Pamukkale	2909875	3774166	4	9
+Denizli Adli Tıp Kurumu	Zeytinköy Mahallesi Barbaros Bulvarı, Pamukkale	2911782	3773110		9
+Türk Hava Kurumu Ortaokulu	BAĞLAR MAH 14027 SK VALİ DOKTOR SÜLEYMAN OĞUZ İLKÖĞRETİM OKULU BLOK, Burdur	3028166	3772641	10	9
+MEK Meridyen Eğitim Kurumları	Sefir Sokak 33, Sarıyer	2905492	4116855	11	9
+Konya Inci Egitim Kurumlari	Serinyol Sk. No:3, Meram	3243882	3787504	10	9
+Konya Sınav Eğitim Kurumları	Selbasançayı Sokak 44, Meram	3244507	3784398	10	9
+Osman Avcıoğlu Eğitim Kurumu	Özduman Sk. No:9, Selçuklu	3248960	3793707	10	9
+Uşak Açı Eğitim Kurumları	Hakkı Yağcı Cd. No:22/A, Uşak	2940352	3867606	10	9
+Eflin Kurumsal İş Elbiseleri	Toptan Manifaturacılar Sitesi, Uludağ Sk. No:39, Selçuklu	3250455	3789821	33	9
+Özel Envar Eğitim Kurumları	Gülsoylu Sk. No:2, Selçuklu	3251364	3798031	10	9
+Daşcı Bilişim Ltd. Şti. Kurumsal Çözümler	2005. Sokak 4, Etimesgut	3264092	3994798	33	9
+Güzelyurt Başarıcı Eğitim Kurumları	80. Yıl Blv. no:33, Nevşehir	3473693	3863706	10	9
+Deha Vip Eğitim Kurumları	Cemalpaşa Mahallesi Ordu Caddesi Barış Apartmanı B Blok 90, D:10, Seyhan	3533151	3700179	10	9
+ESAS AKADEMİ Eğitim Kurumu	Türkmenbaşı Blv, Çukurova	3527235	3704567	10	9
+Yüzde Yüz Eğitim Kurumları	no:8, 81106. Sk. No:01170, Çukurova	3530892	3704668	10	4
+Rota Başarı Eğitim Kurumları	Kabil Cd. No:158, Çankaya	3282935	3987185	10	9
+ATB ET Borsasi Kurumsal	Gimat, Yenimahalle	3276827	3995443		9
+Ankara Ticaret Borsası Kurumsal	171. Cadde 4, Yenimahalle	3277150	3994735		9
+ACAR Eğitim Kurumları / KOLEJ	Gaziler Sokak 4, Yalova	2923898	4064488	10	9
+Dört İşlem Eğitim Kurumları	Yakacık Cd. 4/2, Kartal	2919139	4088934	10	9
+Elit Grup Eğitim Kurumları	Yaren Sokak 3, İnegöl	2949854	4007087	10	9
+Hasan Ağca Eğitim Kurumları	Çamlı Sok. 21 4, Kadıköy	2908366	4096101		9
+Özel Altın Eğitim Kurumları	305. Cadde No:19, Etimesgut	3261586	3996984	10	9
+Metin Çelik Eğitim Kurumları	Başak Cd. No:104, Gölcük	2980011	4070835	10	9
+Ahmet Duran Eğitim Kurumları	Maliye 3. Sk. No:8, Çorum	3496025	4055117		9
+Özel Pınar Eğitim Kurumları	19. Sok No:10, Çorum	3496703	4057623	10	9
+Dündar Bilim Eğitim Kurumları	Demokrasi Cd. No: 24, İzmit	2996798	4076576	10	9
+Özel Seymen Eğitim Kurumları	Şht. Ergün Köncü Sk. No:81, İzmit	2997131	4077441	10	9
+Zonguldak AÇI Eğitim Kurumları.	Meşrutiyet Mah Gazi Paşa Cad No:21 sinerji Plaza Kat:1-2-3-4-5-6, Zonguldak	3179550	4145757	10	9
+Delta Eğitim Kurumları İskenderun	Kurtuluş Mah.Şehit Pamir Cad, 79. Sk. 29/A, İskenderun	3617066	3658849	10	9
+Tokat Çalışma Ve İş Kurumu	Osmangazi Caddesi 25, Tokat	3652358	4032221		9
+Pratik Vip Eğitim Kurumları	Yeşíldere Sk No:17, Elazığ	3922200	3867370	10	9
+Rekabet Kurumu Anadolu Lisesi	Elazığ Bulvarı 176, Yenişehir	4017894	3796379	10	9
+Trabzon Limit Eğitim Kurumlari	Zorlu Grand otel yanı, Hüseyin Kazazoğlu Sk, Ortahisar	3972845	4100563	10	9
+Sihirli Annem Eğitim Kurumlari	Çağrı Sokak 10, Ortahisar	3967276	4099437	10	9
+Sarmal Vip Eğitim Kurumları	1408. Sk. No: 4, Siirt	4193727	3793406	10	4
+Son Hamle Eğitim Kurumları	Yanı, Medrese Karşısı Narmanlı Cami, Yakutiye	4127971	3990604	10	9
+Kültür Kurumu Ilköğretim Okulu	Yakutiye	4126839	3990309	10	4
+ÖZel ÇEŞMe ÇÖZÜM EĞİTİM Kurumlari	3166. Sk. NO:29, Çeşme	2630472	3833612	10	4
+Altinay Özel Güvenlik Eğitim Kurumu	47. Sk. No:29/1, Muratpaşa	3070198	3688874	10	4
+Türk Hava Kurumu Alanya Şubesi	Şekerhane ATATÜRK CAD. ŞADİ ​​EFENDİ APT. NO:, Eczacılar Sk. No:3, Alanya	3199982	3654413		9
+Metropol Egitim Kurumlari Mersin Subesi	1939. Sk. No:18, Yenişehir	3458507	3678543	10	4
+Özel Tarsus SEV İlköğretim Kurumları	Şehit Cengiz Topel Caddesi 44, Tarsus	3489528	3691436	10	9
+Et Ve Balik Kurumu KarŞIyaka MaĞAzasi	Doç. Dr. Bahriye Üçok Bulvarı 9/4, Karşıyaka	2711419	3846059	33	9
+Karsiyaka Dogru Cevap Egitim Kurumlari	1710. Sk. NO:34, Karşıyaka	2711984	3845673	10	4
+Zeliha Güzel Eğitim Kurumları Aliağa	Gazeteci Hasan Tahsin Cd. No:13/12, Aliağa	2697623	3879686	10	9
+Türk Hava Kurumu İlköğretim Okulu	5121. Sk. No:5, Yunusemre	2739655	3862132	10	4
+Kemalpaşa Final Özel Eğitim Kurumları	Öğretmen Tahir Tunca Cd. 43 B, Kemalpaşa	2741887	3842883	10	9
+Yakaköy İlköğretim Kurumları - Eko Okul	Yakaköy-Gördes, Manisa	2816495	3885490	10	9
+BeŞ YÜZ EĞİTİM Kurumlari Merkez	Örnek Sk. No:10-A, Altıeylül	2789175	3963331	10	9
+Bakirkoy Limit Ozek Oegretim Kurumu	Beyaz Zambak Sk. No:14, Bakırköy	2887659	4097796	10	9
+Halkbank Avrupa Kurumsal Istanbul Subesi	Ataköy 7-8-9-10. Mah. Çobançeşme E-5 Yan Yol Cad. No:8/2, D:39, Bakırköy	2882861	4099229	12	9
+Canım Eğitim Kurumları Merkez Şube	Palmiye Apartmanı, Erdal İnönü Cd. No:65B, Çorlu	2781945	4115852	10	9
+Özel Hadımköy Birebir Eğitim Kurumları	Balkanlar Sk. no:15/1, Arnavutköy	2862180	4115231	10	9
+İdeal Özel Güvenlik Eğitim Kurumu	Mecidiyeköy mh. Büyükdere cd. Hürmet keçeli iş merkezi No:53 Kat:5, Kağıthane	2896932	4106325	11	9
+Tasari Egitim Kurumlari Mecidiyekoy Subesi	Garanti Bankası Üstü, Fulya Mahallesi Büyükdere Caddesi No:42, Şişli	2899457	4106542	10	9
+Turkiye Istatistik Kurumu Istanbul Bolge Mudurlugu	Barbaros Blv. No:53, Beşiktaş	2900745	4104658		9
+Birebir Cocuk Kulubu ve Egitim Kurumu	Ahmet Yesevi Cd. No:43/A, Selçuklu	3247264	3795857	10	9
+Park Medya Kurumsal Ajanslık Hizmetleri	Mahallesi, Babür Sk. No:1/D, Selçuklu	3249834	3789124		9
+Vip Eğitim Kurumları Anaokulu ve Kreş	Koçubey Sk. NO:4/B, Selçuklu	3247667	3788573	10	9
+FKB Alfa Akademi Eğitim Kurumları	1. İstasyon Cd. 15. Sokak No:6, Karaman	3321391	3718410	10	9
+Gemlik Özel Güvenlik Eğitim Kurumu	Hamidiye Mahallesi Orhangazi Caddesi Nu:85, Gemlik	2916197	4042824	10	9
+Aybars Ozel Guvenlik Egitim Kurumu	Ankara Yolu Cd Tüze Plaza No: 36 Kat:9, Osmangazi	2907532	4019242	10	9
+Kurtköy Boğaziçi VIP Eğitim Kurumları	Ankara Caddesi 323A, Pendik	2929849	4091149	10	9
+Kurtköy Boğaziçi VIP Eğitim Kurumları	Boğaziçi VIP Eğitim Kurumları, Ankara Cd. No:428 D:28, Pendik	2930240	4091468	10	9
+Sincan Ceza Infaz Kurumlari Kampusu	"Yenikent, Adalet Mahallesi, Adalet Caddesi", Sincan	3256170	4002844		9
+Sincan Ceza Infaz Kurumlari Kampusu	"Yenikent, Adalet Mahallesi, Adalet Caddesi", Sincan	3255881	4002068		9
+Özel Bolu Ufkum Eğitim Kurumları	126 Sk No:10, Bolu	3157570	4073957	10	4
+Özel Keçiören Birey Eğitim Kurumları	Bağlarbaşı, Bursa Cd, Goncagül Sk. no:2, Keçiören	3287687	3999223	10	9
+Ozel Mustafa Ilbas Egitim Kurumlari	Kulaksız 1. Sk. no:4-6, Çorum	3495903	4055001	10	9
+Pınar Eğitim Kurumları Yenimahalle Kampüsü	Yeşilay Cd. No:36, Yenimahalle	3277763	3996637	10	9
+Yeni Nesil Özel Öğretim Kurumu	Talimhane Cd. No:29, 55030, İlkadım	3633563	4128641	10	9
+Türkiye İş Bankası Gaziantep Kurumsal Şubesi	Vali Muammer Güler Blv No:16-A O.S.B. 2. Bölge, Şehitkamil	3729223	3716148	12	9
+Türkiye İstatistik Kurumu Trabzon Bölge Müdürlüğü	Atatürk Meydanı, İskele Cd. No:3, Ortahisar	3973059	4100572		9
+Erzurum Tek Ekol Eğitim Kurumları	Prof. Dr. Recep Akdağ Caddesi 15, Yakutiye	4128619	3988979	10	9
+4 Mevsim Eğitim Kurumları Anaokulu Kampüsü	Mısır Sk. No: 4, Merkezefendi	2905139	3776816	10	9
+Basin Ilan Kurumu Istanbul Sube Mudurlugu	Dr. Eminpaşa Sk. No: 14, Fatih	2897528	4100875		9
+Nazmi Arıkan Fen Bilimleri Eğitim Kurumları	Yoğurtçu Şükrü Sk. No:50, Kadıköy	2902770	4099232	10	9
+Fazilet Egitim Kurumları Ozel Uskudar Anaokulu	Fazilet Çıkmazı Sokak 1/2, Üsküdar	2903281	4102572	10	9
+Atatürk Kültür Dil ve Tarih Yüksek Kurumu	Toplum Cd. No.:5, Çankaya	3274298	3990131		9
+Özel Bilge Bilim Vip Eğitim Kurumları	Ferruha Güpgüp Caddesi 9A, Kocasinan	3552466	3873484		9
+Yalova Calisma ve Is Kurumu Il Mudurlugu	İsmetpaşa Mah. Atatürk Bulvarı, İzmit Yolu Üzeri No:118, Yalova	2929640	4065874		9
+Bayramoglu Basın Ilan Kurumu Tatil Koyu	Bayramoğlu, Darıca	2934996	4079248		9
+Nesibe Aydin Egitim Kurumlari Diyarbakir Kampusu	Kent Meydanı Bitimi, Mezopotamya Mah. 301.Sok, Mezopotamya Cd No:8, Kayapınar	4016198	3794099	10	9
+Ortaca Çağdaş Can Özel Güvenlik Eğitim Kurumu	74. Sk. No:2, Ortaca	2876868	3683736	10	4
+Eskişehir 1 Nolu Açık Ceza İnfaz Kurumu	Güvenir Sokak 3, Tepebaşı	3054009	3979760		9
+Isfen Egitim Kurumlari Golcuk Kisisel Gelisim Kursu	Turgut Özal Cd. No:35 D:1, Gölcük	2982818	4070271	10	9
+Cell Net Plaza Turkcell Kurumsal Cozum Merkezi	Yenişehir Mah, İzmit	2995171	4076379		9
+Tarim ve Kirsal Kalkinmayi Destekleme Kurumu Burdur Il Koordinatörlüğü	Güzelleştirme Cd. No:14, Burdur	3028393	3772327		9
+Erzurum Altın Küre Eğitim Kurumları Kreş ve Gündüz Bakım Evi	Halit Paşa Caddesi 18, Palandöken	4127939	3989043	10	9
+Folklor Kurumu	Yeni Orta Sk. no:12, Fatih	2894967	4101285	10	9
+As Eğitim Kurumları	Sivas Caddesi, Melikgazi	3552526	3873262	10	9
+Fenomen Eğitim Kurumları	Fenomen Eğitim Kurumları, 144. Sk. No:9, Fethiye	2912295	3662134	10	9
+Cagdas Egitim Kurumlari	Uluç Mahallesi 24. Cadde 1151 Sokak Çetin İş Merkezi, No:2 Kat:2, Konyaaltı	3062625	3687349	10	9
+Aybis Egitim Kurumlari	Milli Egemenlik Caddesi 10B, Muratpaşa	3069746	3688953		9
+Tunç Eğitim Kurumları	Sinan Mahallesi 1254 Sokak Ay İşhanı, No:16/21, Muratpaşa	3070985	3688605	10	9
+Bilbasar Egitim Kurumlari	Bayındır-1 Sk. Aksoy Çarşısı No: 27/44-45-46-47, Çankaya	3285735	3992165	10	9
+İdrak Eğitim Kurumları	Akçay Cd. No:119, Gaziemir	2713482	3833294	10	9
+Sınav Eğitim Kurumları	Buca	2716266	3838780		3
+Tayfa Eğitim Kurumları	Tepekule Mahallesi Hasan Bağıra Caddesi Ciritoğlu Paçoti Sitesi A, Bayraklı	2718334	3846912	10	9
+Murat Eğitim Kurumları	Ordu Caddesi 11, Gaziosmanpaşa	2891470	4105828		9
+Murat Eğitim Kurumları	No:, 54100 Adapazarı/Sakarya, Türkiye, Milli Egemenlik Cd. No:7	3040139	4077468	10	9
+Akademi Eğitim Kurumları	mahallesi, Karesi Kaymakamlığı karşı arası, Muzaffer Uzkur Sokak No:4	2788547	3964614	10	9
+Mega Eğitim Kurumları	Yıldırım Cd. No:339, Nilüfer	2895381	4021043	10	9
+BilgiYazan Eğitim Kurumları	Düzova Sokak 1, Nilüfer	2895112	4021194	10	9
+İmer Eğitim Kurumları	Namik Kemal Sk. No:6, Osmangazi	2900580	4022005	10	9
+Birey Eğitim Kurumları	3142. Sk. No:4, Ümraniye	2909965	4100764	10	3
+SinanTanrıverdi Eğitim Kurumları	Yeşil Vadi Caddesi 5J, Başakşehir	2880353	4110548	10	9
+Karacan Eğitim Kurumları	886. Sk. No: 9A D:46, Pamukkale	2909029	3777316	10	3
+Gökmen Eğitim Kurumları	Fuar Sk. No:6, Selçuklu	3245914	3795773	10	9
+Pusula Eğitim Kurumu	Dede Hasan Sk, Uşak	2940439	3867450		9

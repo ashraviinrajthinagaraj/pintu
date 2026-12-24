@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_65_79 3_53_76 3_52_80 3_51_80 3_53_79 3_53_78 3_59_81 3_54_81 3_54_77 3_57_82 3_58_81 3_58_77 3_54_76 3_61_79 3_63_73 3_56_73 3_52_79 3_52_81 3_55_81 3_60_81 3_58_75 3_58_73 3_64_75 3_53_82 3_53_81 3_61_73 3_78_82 3_72_74 3_56_82 3_53_83 3_60_74 3_75_81 3_61_75 3_69_73 3_60_77 3_55_73 3_76_75 3_57_73 3_55_80 3_65_75 3_54_78 3_55_79 3_59_74 3_70_81 3_59_73 3_58_82 3_74_74 3_74_75 3_55_78 3_56_78 3_65_72 3_72_82 3_69_75 3_79_81 3_60_79 3_56_74 3_58_80 3_73_82 3_77_74 3_54_82 3_60_72 3_60_73 3_57_80 3_59_80 3_57_81 3_70_83 3_76_81 3_72_72 3_60_75 3_57_76 3_73_73 3_69_81 3_65_80 3_56_80 3_82_79 3_63_75 3_55_82 3_65_82 3_64_72 3_64_73 3_62_73 3_66_72 3_67_72 3_84_75 3_83_79 3_73_80 3_72_73 3_68_72 3_68_75 3_66_73 3_68_73 3_61_77 3_55_74 3_71_83 3_58_74 3_74_76 3_79_82 3_75_75 3_62_82 3_54_80 3_71_72 3_78_77 3_62_77 3_61_81 3_70_73 3_56_76 3_66_74 3_84_78 3_64_83 3_54_74 3_54_75 3_54_73 3_70_84 3_73_76 3_73_81 3_69_77 3_68_77 3_70_74 3_71_74 3_56_75 3_55_77 3_86_81 3_53_77 3_80_81 3_78_79 3_77_81 3_79_79 3_83_81 3_54_79 3_55_75 3_81_74 3_69_79 3_68_76 3_55_76 3_80_77 3_67_82 3_62_76 3_64_79 3_73_75 3_80_75 3_59_76 3_86_77 3_74_73 3_56_77 3_57_78 3_57_77 3_72_75 3_82_82 3_56_79 3_76_76 3_57_75 3_60_76 3_57_79 3_63_81 3_78_80 3_86_79 3_75_74 3_54_83 3_55_83 3_54_84 3_70_77 3_81_82 3_61_74 3_64_74 3_63_74 3_65_76 3_59_75 3_69_78 3_61_82 3_86_76 3_59_77 3_59_78 3_58_79 3_59_79 3_68_79 3_62_78 3_63_76 3_64_78 3_60_78 3_64_76 3_82_75 3_69_74 3_67_75 3_67_76 3_70_76 3_74_79 3_71_77 3_68_78 3_66_79 3_67_78 3_70_79 3_67_79 3_64_81 3_63_82 3_63_80 3_64_80 3_66_80 3_68_80 3_67_81 3_69_80 3_68_81 3_71_81 3_59_82 3_60_82 3_84_76 3_62_81 3_68_82 3_70_82 3_71_79 3_72_80 3_72_78 3_75_82 3_85_82 3_74_82 3_74_81 3_64_82 3_75_73 3_76_74 3_77_75 3_78_76 3_78_75 3_78_78 3_80_80 3_79_78 3_79_76 3_81_75 3_75_80 3_67_83 3_79_80 3_66_83 3_68_83 3_69_83 3_71_82 3_81_77 3_77_80 3_78_81 3_77_82 3_81_81 3_82_81 3_82_80 3_81_79 3_82_74 3_82_77 3_83_77 3_83_75 3_84_74 3_83_80 3_84_80 3_85_80 3_85_78 3_86_78 3_88_79 3_84_81 3_83_82 3_85_81 3_84_82
+Caglayan Restaurant	Kemer	3043073	3644967	1	4
+Skoda - Çağ	Serik Cd. No:103, Kepez	3079019	3692259	33	9
+Cağaloğlu Hamam	Prof. Kazım İsmail Gürkan Cd. No:24, Fatih	2897531	4101057	33	9
+Çağlayan Restoran	Antalya Denizli Yolu, Acıpayam	2936898	3741130	1	9
+Cagfen Koleji	Aydınlar Sk. No:46, Tepebaşı	3045384	3978676	10	9
+Çağıl Restoran	Şht. Ali Usta Sk. No:5D, Tepebaşı	3044193	3979284	1	9
+Çağlar Restaurant	Haymana Yolu Blv. no: 127, Gölbaşı	3279134	3978755	1	9
+Çağdaş Ocakbaşı	400. Sk. No:1 Tepecan Apt, Haliliye	3880681	3717350	1	9
+Çağlayan Anadolu Lisesi	Tevfik Fikret Caddesi 22, Kepez	3068122	3691423	10	9
+Çağdaş Matbaa Reklam	Gazi Osman Paşa Cd. No: 79, Bergama	2719304	3910738		9
+Erzurum Cağ Kebap	2/B Aydıntepe İbrahim Koray Sk, Aydınlı Yolu Cd. Üzeri No:1, Tuzla	2929973	4085016	1	9
+Çınar Cağ Kebap	Yanı, İstasyon Cd. Migros MMM - Erzurum Şb. No:6, Yakutiye	4127003	3991456	1	9
+Caglayan Pide Salonu	B.Menderes cd no:17/B, Yenipazar	2819570	3782428	1	9
+Çağlar Av Malzemeleri	863. Sk. No:1/C, Konak	2713225	3841986	33	4
+Çağrı Düğün Salonu	Katlı Otopark Üstü, Fevzi Çakmak Cd. Kat:9 No:56, Osmangazi	2906100	4019043		9
+Çağrışan Et Mangal	Eski Mudanya Cd. No:130, Osmangazi	2893907	4030193	1	9
+Hekimoglu cağ Doner	1. Hürriyet Cd. No:168, Osmangazi	2898363	4023183	1	9
+Ptt Çağrı Merkezi	Şht. Teğmen Kalmaz Posta Cd No:2, Altındağ	3285468	3993988	23	9
+Oltu CaĞ Kebap	Şehitler Cd. No:13/13, Bolu	3160922	4074053	1	9
+Cağaloğlu Anadolu Lisesi	Cağaloğlu Yokuşu 13, Fatih	2897322	4100920	10	9
+Park Çağlayan Hotel	Ekim Sokağı No:1, Kağıthane	2898113	4107409	4	9
+Çağrı Alışveriş Merkezi	İstasyon Caddesi 33A, Bor	3456218	3788831	19	9
+Çağrı Dil Okulu	Atatürk Blv No:137, Çankaya	3285444	3991594	10	9
+Avukat Çağrı Toprak	Kayseri Boşanma Avukatı Kayseri Ağır Ceza Avukatı Kayseri Deport, Kocasinan	3548565	3872486		9
+Çağdaş Sanat Merkezi	Selanik Caddesi 41, Çankaya	3285754	3991828	10	9
+Bursa Cağ Döner	Şht. Cüneyt Yıldız Cd. No:259/A, Gürsu	2918335	4019921	1	9
+Kuaför Çağlar Çamlica	Bağdat Caddesi 425, Kadıköy	2908172	4096294	33	9
+Edo Cağ Kebap	No:, Marmara Nakliyeciler Terminali No:6, Gebze	2946850	4079871	1	9
+Tarif Cağ Kebap	Adnan Menderes Blv. No:3, İzmit	2995920	4076373	1	9
+Özel Çağsu Hastanesi	D100, Düzce	3118249	4083233	5	4
+Bellona Çağlayan Mobilya	Adnan Menderes Blv, Elbistan	3720220	3820693	33	9
+ŞEnyurt CaĞ Kebap	Şenyurt cağ kebap, Kazım Karabekir paşa mahallesi, yunus kaya sokak, Palandöken	4127944	3991539	1	9
+Aksu Cağ Kebap	Kazım Karabekir Paşa Mahallesi, Kongre Cd, Kilise Sk. No:5, Palandöken	4127554	3991348	1	9
+Marmaris Çağdaş Bilim Koleji	245. Sokak 38, Marmaris	2826672	3686046	10	9
+Konyaaltı Ayten Çağıran Ortaokulu	Anadolu Caddesi 162, Konyaaltı	3063693	3689428	10	9
+Akhisar Çağlak Anadolu Lisesi	21. Orhan İlker Caddesi, Akhisar	2783477	3892657	10	9
+Bado Babadostu Cag kebap	Mahallesi, Mahmutbey Cd. No:204, Bahçelievler	2884190	4101355	1	9
+Erzurum Cağ Kebap Tesisi	Tayakadın-Yassıören Cd No: 209 A, Arnavutköy	2867119	4126526	1	9
+Çağrı Restaurant ve Cafe Bar	Aksaray Cd. No:49, Fatih	2895390	4100686	1	9
+Ziraat Bankası Cağaloğlu Şubesi	Ankara Cd. No:4, Fatih	2897501	4101124	12	9
+Palandoken Erzurum Cag Kebabi	Poligon Cd No:65 D:C, Gaziosmanpaşa	2889743	4107502	1	9
+Cağistan Erzurum Cağ Kebabı	Eyüp Sultan Blv No:81, Eyüpsultan	2892744	4104101	1	9
+Dönerci Celal Usta Çağlayan	Dr. Cemil Bengü Cd, Şişli	2898279	4106960	1	9
+Ye Gör Cağ Kebap	Menderes Cd. No:23, Palandöken	4127332	3990925	1	9
+Koç Cağ Kebap Ankara	Demir Cd. No:72, Altındağ	3285239	3994805	1	9
+Çağdaş Kokoreç Şırdan Mumbar	Ankara Yolu Cd üzeri no:217/b, Yıldırım	2910205	4019167	1	9
+Rota Erzurum Cağ Kebap	Rauf Orbay Cd. No:34/A, Tuzla	2929534	4083763	1	9
+Erzurum Sofrası Cağ Kebap	Rıhtım Cd. No:41, Maltepe	2912971	4091977	1	9
+Köz Evi Kebap Cağ	2386. Cadde, Yenimahalle	3268879	3997831	1	9
+Özel Çağın Göz Hastanesi	Demokrasi Cd. No:38, İzmit	2996744	4076447	5	9
+Imam Cagdas Kebap Ve Baklava	Uzun Çarşı Caddesi No:49, Şahinbey	3738520	3706344	1	9
+Kosor Cağ Kebap KARS	POLİSEVİ (eski emn.mud, No:, Faikbey Cd, Kars	4309329	4060207	1	9
+Bado Babadostu Erzurum Cag Kebabi	Yarköy Sk. No:1, Süleymanpaşa	2754914	4097953	1	9
+Büyük Usta Erzurum Cağ Kebabı	187. Cadde 55, Yenimahalle	3276373	3994988	1	9
+Özçelik Cağ Döner & Et Dünyası	Cumalıkızık Cd. No:43, Yıldırım	2917619	4019569	1	9
+Erzurum Cag Kebabı Celal Usta	Varan Cd. No:51, Ümraniye	2912290	4101593	1	9
+Yeşil Çağlayan Aile Piknik Alanı	Der, Riva Cd, Beykoz	2917762	4117215	4	9
+Samsun 112 Acil Cagri Merkezi	İstiklal Mah. Recep Tayyip Erdoğan Bulvarı, 919.Sk No:20, Atakum	3625788	4132825		9
+Özel Çağlayan Ağız Ve Diş Sağlığı Polikliniği	Taşocağı Caddesi 50A, Kağıthane	2898444	4107655	6	9
+STM Cagdas Otomotiv Bosch Car Service	2. Dilan Sk. No: 4, Nilüfer	2894858	4020149	27	9
+Sair Behcet Kemal Caglar Ilkogretim Okulu	Yeşilay Sokak 3, Beşiktaş	2902670	4107940	10	9
+Değirmen Tepe Çağ Kebap, Pide, Köfte	Söğütözü Cd. 17/A-B, Çankaya	3280212	3991402	1	9
+Yıldız Köşk Meşhur Erzurum Cağ Kebap	Anadolu Cd. No:15, Çayırova	2939022	4086343	1	9
+Özel Çağdaş Yaşam Ağız ve Diş Sağlığı Polikliniği	Konak Mah, Nilüfer	2898124	4020932	6	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Koc Cag Kebap Ankara Mustafa Kemal- Cag Kebabi Ankara	Şht. Öğretmen Şenay Aybüke Yalçın Cd. No:7/C, Çankaya	3276623	3991058	1	9
+Cagdas	Tunalı Hilmi Cd. No:54 D:17, Çankaya	3286177	3990951	17	9
+Çağdaş Büfe	1787/1. Sk. no:35d, Karşıyaka	2709928	3845795	33	4
+Çağdaş Market	İsmet İnönü-2 Blv No:71 D:1, Tepebaşı	3048617	3978984	17	9
+Çağdaş Market	Porsuk Blv Eğri Sk No:3, Tepebaşı	3051710	3977675	17	9
+Çağdaş Market	Akarbaşı Mahallesi Vali Ali Fuat Güven Cad. 58/A-B, Lale Sk. No:5, Odunpazarı	3050061	3976573	17	9
+Çağdaş Market	Cengiz Topel Cd. No:52, Tepebaşı	3051614	3977936	17	9
+Çağdaş Market	Şehit Yüzbaşı, Şht. Yüzbaşı Tuncer Güngör Cd. No:94/A, Odunpazarı	3051299	3975944	17	9
+Çağdaş Market	Vatan Cd. No:27, Odunpazarı	3053043	3976927	17	9
+Çağdaş Market	Borsa Blv No:27, Odunpazarı	3055646	3976503	17	9
+Çağdaş Market	2120. Cd. No:0, Çankaya	3263799	3986487	17	4
+Çağdaş Market	Güvenevler Mah. Kuveyt. Cad, Hüseyin Onat Sk. No:1, Çankaya	3285162	3989965	17	9
+Çağdaş Market	406. Cd. No:16/2, Yenimahalle	3273458	3995697	17	4
+Çağdaş Market	Bilgi Sk. No:1, Keçiören	3285951	3998155	17	9
+Çağlarsoy SüperMarket	33. Sk. No:4, Konyaaltı	3061417	3685221	17	4
+Caglayan Restaurant	358. Sokak No:26, Merkezefendi	2909031	3777234	1	9
+Çağlayan Emlak	Çağlayan Cd. No:42/A, Osmangazi	2902117	4029599		9
+Kuaför Çağrı	Laleli Sk. No:4 D:c, Erdemli	3430917	3660563	33	9
+Çağlar Büfe	Eğri Boyun Cd. NO:6, Beykoz	2908875	4117386	3	9
+Çağdas Optik	Sakarya Caddesi 56B, Sinop	3514607	4202596	33	9
+Çağdaş Elektronik	Sıtkı Koçman Cd No:106, Menteşe	2838613	3716413	33	9
+Çağlayan Lokantası	Devlet Karayolu Cd No:72, Ortahisar	3974896	4099738	1	9
+Çağrı Pansiyon	fıstıklı köyü iskele sokak No:37A, Armutlu	2888029	4048579	4	9
+Cağ Döner	Narin Cd, Çerkezköy	2800160	4129180	1	9
+Çağdaş İnvest	Yavuz Sultan Selim Blv. Beyaz Plaza No:1 no:6 K:2 D:23, Büyükçekmece	2862572	4101545		9
+Çağla Garden	Hürriyet Mahallesi Küme Evler Edirne Bayırı Mevkii, Lüleburgaz	2733136	4140392		9
+Çağlar Yufka	No:, Zengin Cd. No:33, Kapaklı	2798148	4132927	33	9
+CAĞ BEYİ	Kazım Karabekir Cd. No:127, Arnavutköy	2872087	4119031	1	9
+Çağan Kuaför	Hakkı Manço Sk. no11/A, Kadıköy	2904492	4098851	33	9
+Çağlar Koleji	Hanımseti Sok. No:21, Üsküdar	2906924	4102142	10	9
+Çağlayan Optik	Vatan Cd. No:9 D:H, Kağıthane	2898022	4107276	33	9
+Çağlayan optik	Annaç Sk. 4/A, Uşak	2940600	3867639	33	9
+Çağlar pide	Vatan Bulvarı 126A, Pamukkale	2912991	3773724	2	9
+Caglar Tost	Zeytinoğlu Cd. No:25/F, Beşiktaş	2902706	4108019	33	9
+Çağdaş Yaşatan A.Ş.	Organize Sanayi Bölgesi 3. Kısım 31. Cadde No:14, Kepez	3062036	3706166		9
+Cag Elektronik	Çamurcu Sk. No: 16, Şehitkamil	3738158	3706454	33	9
+ÇAĞLI Otomotiv	Ankara Caddesi 22, Karatay	3251416	3790305	33	9
+Çağlar Dondurma	Mehmet Topaç Blv. No:136, Uşak	2939631	3866651	33	9
+Çağlayan Otel	Oylat Kaplıcaları, Oylat Caddesi No:28, İnegöl	2958565	3992744	4	9
+Çağdaş Tunalı	Prof. Dr. Orhan Oğuz Cd. No:2, Tepebaşı	3051749	3978858	17	9
+Çağlayancerit Ortaokulu	Fatih Mah, Kahramanmaras	3374993	3771859	10	9
+Çağdaş Bölme	Adalet Cd. No:4, Yıldırım	2913613	4019806		9
+Çardak Cağ	Muhsin Yazıcıoğlu Cd. no:107, Çayırova	2938021	4086465	1	9
+Çağsan Merdiven	Meric Cad No:1, Gebze	2949954	4080180		9
+Çağatay OCAKBAŞI	1408. Cadde 35, Etimesgut	3264712	3996608	1	9
+Çağdaşkent Sitesi	3145. Sk, Atakum	3624426	4133683	4	4
+Çağın Koleji	Movapark, Mardin Caddesi 416, Kızıltepe	4063858	3723973		9
+Cag Otel	Çağ Hotel, Millet Bahçe Sokak 15, Yakutiye	4127016	3990994	4	9
+Çağkent Educational Institutions	Bankalar Cd. Ziraat Bankası Yanı, Tel: (0286) 77 000 77, Çanakkale	2640178	4014655	10	9
+Yeni çağ evleri	Eğitim sokak no:3, Ezine	2634105	3978328	32	9
+Dr. Çağnur Özcanlı	Arden Plaza, 563. Sk. 7 Kat:4, Konyaaltı	3064296	3687411		9
+Yayla Gözleme Çaglarcaköyü	Antalya	3045315	3687018	1	4
+Koç Çağ Kebap	Alya Avm, Bülent Ecevit Blv, Muratpaşa	3076749	3685777	1	9
+Erzurum Cağ Kebabı	Muhsin Yazıcıoğlu Blv. no:69/b, Serdivan	3037659	4076888	1	9
+DİMÇAyi ÇAĞLar PİKnİK	Baraj Cd. No:18, Alanya	3213442	3654905	1	9
+Çağdaş Yapı Market	Fatih İnönü Caddesi No:31, Sincan	3258572	3998871	33	9
+Çağdaş Hair Design	1820/1. Sk. 16/A, Karşıyaka	2709903	3846007	33	4
+Dadaşlar Cağ Kebap	7400/1. Sk. No:13, Karşıyaka	2711459	3849083	1	4
+Erzurum Cağ Kebap	Hisar Cd. No:24/A, Efeler	2782600	3785076	1	9
+Umudum Cağ Kebap	178. Sk. No:6, Kemalpaşa	2741997	3842713	1	4
+Has Cağ Kebap	Stad Cd. No:37, Osmangazi	2900886	4020701	1	9
+Çağdaş Öncü Kurs	110. Volkan SK No : 5, Nilüfer	2897793	4021586	10	9
+Ustam Cağ Kebap	2. Nilüfer Cd. No:33A, Osmangazi	2898562	4023314	1	9
+Cavit Çağlar Ortaokulu	Okul Cd, Nilüfer	2898722	4021974	10	9
+Bado Cag Kebap	E5 üzeri no 75, Büyükçekmece	2855049	4101532	3	9
+Çağdaş Bilimler Koleji	2310. Sk, Küçükçekmece	2879729	4100787	10	4
+Çağrı Market Şirinevler	Şht. Yarbay Cesur Cd. No:20, Bahçelievler	2884861	4099773	17	9
+Özel Çağrı Polikliniği	Maslak Çeşme Caddesi 92, Küçükçekmece	2879703	4102134	6	9
+Cage Performance Hall	Babaeski Yolu No:39, Kırklareli	2721700	4172174		9
+Çağla Et Lokantası	Hamam Sk. No:11, Bakırköy	2887546	4097889	1	9
+Çağrı Market Fıstıkağacı	Cumhuriyet Cd. No:58, Üsküdar	2903311	4102676	17	9
+Şelale Cağ Kebapçısı	Orhangazi Cd No:13, Sultangazi	2887028	4108887	1	9
+Tempo Hotel Caglayan	Tümleç Caddesi 2, Kağıthane	2897379	4106767	4	9
+Caglayan Yeni Mosque	Vatan Cd. 10/1, Kağıthane	2898011	4107215	8	9
+Caglayan Adliye Sarayi	Kağıthane	2897970	4106912		4
+Çağdaş Game Arena	İstiklal Caddesi 34B, Pamukkale	2909081	3777174	32	9
+Özel Çağdaş Okulları	Görsem Sokak 1, Tepebaşı	3046898	3977174	10	9
+Polatlar Çağ Kebap	1682. Cd. No:3/A, Etimesgut	3264923	3995069	1	4
+Adana Cagla Koleji	84239. Sk. No:4, Çukurova	3525908	3704939	10	4
+Çağdaş Çocuklar Kreş	1508. Sk. No: 57, Çankaya	3280312	3989365	10	4
+Kök Çağ Kebap	Cevizlidere Cd. No:21/A, Çankaya	3281885	3989023	1	9
+Kök Çağ Kebap	Atatürk Blv. 258 /A, Altınordu	3789080	4098112	1	9
+Enfes Cağ Döner	Eğitim Cd. No:9, Yıldırım	2910887	4018853	1	9
+Cavit Çağlar Ilkokulu	3. Cadde 2, Osmangazi	2908845	4024394	10	9
+Candan Cağ Kebap	D:5, Yıldırım	2912228	4019172	1	4
+Çağrı Market Aydınlı	İzzet Kabadayı Sk. No:2, Tuzla	2932610	4087068	17	9
+Polat Cağ Kebap	İstasyon Cd. No:539, Darıca	2941111	4078197	1	9
+Cagrı Hipermarket Icerenkoy	Royal Düğün Salonu, Karslı Ahmet Caddesi 19, Ataşehir	2911185	4097063	17	9
+Çağrı Market Bostancı	Küçük Yol Sk. No:9, Kadıköy	2909582	4095493	17	9
+Çağlayan Enerji Sitesi	"Pendik, Gül Sok, Yenişehir"	2930331	4092747		9
+Özel Çağrı Okulları	Şehit Savaş Bıyıklı Caddesi 27, Keçiören	3285962	3997530	10	9
+Çağlar Spor Kulübü	HASKÖY MAHALLESİ BAKIRLI SOKAK 2A HASKÖY MERKEZ CAMİİ ALTI, Keçiören	3287986	3997621	24	9
+Çağrı Eğitim Vakfı	Gazi Cad, Kerebi Gazi 1. Sk. No: 9/1, Çorum	3495490	4055057		9
+Özel Çağla Anaokulu	575/1. Sk, İskenderun	3615597	3656872	10	4
+Çağşak Köyü, Osmaniye	Çağşak Köyü, Merkez / OSMANİYE	3635829	3714194	4	9
+Çağdaş Spor Kompleksi	Haliliye	3880340	3716681	24	4
+Çağla Tuncay Beauty	Çukur Mahalle Fatihsultan Mehmet Caddesi, Kazancı Tepe Sk. No:5A, Çermik	3945005	3813305	33	9
+Çağ Urfa Sofrası	SSK Cd. No:4, Artuklu	4072413	3732033	1	9
+Çağlayan gül restaurant	çağlayan beldesi atatürk mah, Erzincan	3949705	3974939	1	9
+Eywan Cağ Kebap	75. Yıl Cd. No:3, Muş	4149242	3873559	1	9
+Agmiller Cag Kebap	Menderes Cad, Yakutiye	4127367	3990728		9
+E.Koç Cağ Kebabı	Hotel Gold Karşısı, Dr. Sadık Ahmet Cd, Iğdır	4404466	3992474	1	9
+Tortum Cağ Kebap	Büyük migros karşısı, Faikbey Cd. No:20	4309439	4060300	1	9
+Cagdas Yasami Destekleme Dernegi	Çürükoğlu Sk. No:37, Odunpazarı	3052235	3976349		9
+Halis Erzurum Cağ Kebap	5009. Sk. No:81, Kepez	3063911	3692221	1	4
+Manavgat çağdaş yüzme kursları	Şelale Yolu Küme Evler 120/3, Manavgat	3144998	3679935	24	9
+Halil Usta Cağ Kebabı	6. Sk. No:6A/B, Gaziemir	2712941	3832147	1	4
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2726615	3783945	10	9
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2727052	3783812	10	9
+Cağ Kebap Salonu Aydin	Hisar Caddesi 24A, Efeler	2782594	3785067	1	9
+Erzurum Oltu Cağ Kebap	İstanbul, Eski Edirne Cd. No:41, Arnavutköy	2874547	4118025	1	9
+Çağrı Otomotiv Opel Chevrolet	Üçevler mah.48(220)Sk. No:66 Parkoop Yedek Parçacılar Sitesi, Nilüfer	2893783	4020771	33	9
+Serden Erzurum Cag Kebabı	Bayburt Sk. No:10, Bahçelievler	2884835	4099595	1	9
+Hancı Cağ Kebap ve Döner	İsdök Sosyal Tesis Sokak 2, Başakşehir	2879379	4109274	1	9
+Çağatay Sanat Eğitim Merkezi	İstanbul Caddesi 1, Bakırköy	2887650	4097864	10	9
+ÖZ Erzurum CaĞ Kebap	Nenehatun mahallesi Kıbrıs Caddesi 2A Arnavutköy Fatih caddesi	2872867	4120448	1	9
+Arnavutköy Erzurum Cağ Kebabı	Fatih Cd. No:240, Arnavutköy	2872923	4119585	3	9
+Çağlar Balık Et Restaurant	Nevizade Sk. No:4/B, Beyoğlu	2897744	4103468	1	9
+Cagri Borek - Pide - Pasta	Rami Kışla Cd. Emintaş Aktoker Sanayi Sitesi No:67, Bayrampaşa	2891192	4104886	33	9
+Garanti BBVA Çağlayan Şubesi	Vatan Cd. 2/A, Kağıthane	2898032	4107135	12	9
+Cagdas Borek ve Pide Salonu	Halaskargazi Cd. No:67, Şişli	2898742	4105151	33	9
+Diş Hekimi Çağrı Altuntaş	Teşvikiye Cd. No:17, Şişli	2899347	4104934	6	9
+Beşiktaş Çağdaş Sanat Galerisi	Uğur Mumcu Cd. No:8, Beşiktaş	2902769	4109244	21	9
+Çağlayan Gıda Pastacılık Malzemeleri	2002/3. Sokak 6, Pamukkale	2909973	3778146	17	9
+Çağlarlar Oto Cam Ltd.Şti.	154 cadde Sanayi Sitesi 5.Blok No:11, Isparta	3055297	3777642		9
+Cagri Dugun ve Toplanti Salonlari	1. Dere Sk. No:46, Uşak	2940847	3867569		9
+Yavuz Usta Cağ Kebabı	Etimesgut Blv. Penta İş Merkezi No: 50 G	3264921	3991069	1	9
+Çağan Et Mangal Restoran	O-51, Tarsus	3476965	3695518	1	4
+Sizin Oltu Cağ Kebap	Cevizlidere Cd. No:41 D:B, Çankaya	3281823	3988622	1	9
+Bizim Oltu Cağ Kebabı	1242. Cd. 22/B, Çankaya	3281845	3989021	1	4
+Assistt Halkbank Çağrı Merkezi	Fabrikalar Mah, Kırıkkale	3350498	3983929		9
+Haci Hacer Caglar Ortaokulu	Osmangazi	2908437	4025149	10	4
+Saray Erzurum Cağ Kebabı	Mustafa Akyol Sokağı No:97, Pendik	2930752	4092773	1	9
+Ataşehir Erzurum Cağ Kebap	Turgut Özal Blv. NO:40/A, Ataşehir	2913958	4099597	1	9
+Nedim Usta Cağ Kebap	Cevizli Mah Tugayyolu Cad No:20BA, Maltepe	2916595	4091826	1	9
+Mor Koyun CaĞ Kebap	Ayaş Yolu No:452A, Sincan	3253261	3999982	1	9
+Livane Cağ Kebap YDA	Anadolu Blv 42/3, Yenimahalle	3277149	3996904	1	9
+Çağdaş Pet Veteriner Kliniği	Topçu Konağı Caddesi 79, Bartın	3234021	4163561	33	9
+Nurbaba Lokanta&Cağ Kebap	Yukarı Mumcu Çad. Lalapaşa Mah, Yakutiye	4127105	3990656	1	9
+Oltu Cağ Kebab Salonu	Erselimoğlu Gıda, Kongre Caddesi 1, Yakutiye	4127621	3991309	1	9
+Hacıbey Cağ Kebap and Köfte	Mahallesi, Ayazpaşa Cd. No: 4, Yakutiye	4127379	3990922	1	9
+Antalya Çağdaş Özel Öğretim Kursu	Recep Peker Cd. No:10 D:101, Muratpaşa	3071016	3688542	10	9
+Özel İzmir Çağdaş Eğitim Koleji	Atatürk Caddesi 186A, Buca	2722977	3835749	10	9
+Çağdaş Drama Derneği İzmir Şubesi	Niyazi Ersoy İş merkezi, Çağdaş Drama Derneği İzmir Şubesi, Hürriyet, Konak	2713914	3842602		9
+Çağrı Şengül & Serdar Yüzer Couture	Kültür Mahallesi, Cumhuriyet Blv No:180 Kat:2/3, Konak	2713997	3843443	33	9
+Manisa 112 Acil Çağrı Merkezi	Tarzan Bulvarı 101, Yunusemre	2738990	3862843	6	9
+Cagdas Oncu Okullari - Ozluce Subesi	Side Cd. No: 73/1, Nilüfer	2890483	4022905	10	9
+Muğla 112 Acil Çağrı Merkezi	Hanımeli Sok, Menteşe	2837041	3720929		9
+Karagozler Et Izgara Cag Kebabi	Fatih Sultan Mehmet Cd. 49/51, Esenyurt	2867209	4102319	1	9
+Ibb Alo 153 Cagrı Merkezi	Yeni Bosna, Bahçelievler	2881885	4101332		9
+Sofa Erzurum Cağ Kebabı Bağcılar	8. Sk. NO:19 D:21A, Bağcılar	2881953	4102843	1	4
+Cagrısım Ozel Egitim Ve Rehabilitasyon Merkezi	Mimar, Silivri	2820734	4107972	10	9
+Harun Usta Çağ Kebap Salonu	Kazım Karabekir Cd, Arnavutköy	2872087	4119241	1	9
+Op Dr Bahar Çağlar Muayehane	Bedrettin Sokağı 21/19, Kadıköy	2903324	4099737		9
+Çağdaş Drama Derneği İstanbul Şubesi	Güven İnşaat, Halk Caddesi 41, Üsküdar	2901451	4102006		9
+Tarihi Rumeli Iskembe Salonu Caglayan	Vatan Caddesi 38, Kağıthane	2898095	4107389	1	9
+Çağdaş Akyol Saç Tasarım Merkezi	Atatürk Bulvarı 209/1A, Odunpazarı	3049892	3976112	33	9
+Çağdaş Yapı Market - Eryaman Şube	1429. Sk. No:11, Etimesgut	3266196	3996332	33	4
+Dadaslar Tortum Cag Et Evi	1324. Cadde 20/a, Çankaya	3282542	3989195	1	9
+Yalova 112 Acil Çağrı Merkezi	Yalova Çinarcik yolu	2922901	4064970		9
+Kebap 25 Sevgi Cağ Kebap Salonu	Şht. Er İsa Türkmen Cd. No:9, Kemalpaşa	2741033	3843095	1	9
+Ziraat Bankası Çağlak-Akhisar/Manisa Şubesi	Hürriyet Mahallesi 15.(Şehit Polis Cemal Ilgaz) Caddesi No: 86 45200, Manisa	2783684	3891610	12	9
+Özel Bandırma Çağrı Canbay Alp Anaokulu	722. Sk. No:6, Bandırma	2798765	4034623	10	4
+Artvin Çağ Kebap Pide ve Çorba Salonu	Güzelyalı Eğitim Mahallesi, Kazım Karabekir Cd. (Feribot iskelesi, Mudanya	2892844	4035477	1	9
+Cagdas Cam A.S - Glass For Industrial Appliances	Sanayi Bölgesi No:19 Kuyucak / Aydın / Turkey	2847187	3790847		9
+Sultangazi 50. Yıl Mah.karaca Cağ Kebap	B Caddesi 46, Sultangazi	2887041	4108979	1	9
+İstanbul 112 Acil Çağrı Merkezi Müdürlüğü	15 Temmuz Şehitler Cd No:17, Eyüpsultan	2894815	4109404		9
+Çağdaş Yaşam Eşref ve Sadullah Kıray Anaokulu	Haliç Cd No:9, Kağıthane	2897165	4109530	10	9
+Ümraniye Şerifali Özel Çağın Anadolu Lisesi	Aziz Blv no:25, 34775, Ümraniye	2913679	4100556	10	9
+Cagdas Yasam Turkan Tutumluer Ilkogretim Okulu	Gündüz Cd. 34920 Sultanbeyli İstanbul	2928148	4097486	10	9
+Muammer Usta Cağ Kebap ve Kadayıf Dolması	Terminal Cd. No: 39, Yakutiye	4125395	3990965	1	9
+Özel Aktif Çağrışım Özel Eğitim ve Rehabilitasyon Merkezi	Feyyaz Altınorak Caddesi 90, Silivri	2824091	4107921	10	9
+Özel Aktif Çağrışım Özel Eğitim ve Rehabilitasyon Merkezi	Feyyaz Altınorak Caddesi 90, Silivri	2818827	4107787	10	9
+Erzurum Oltu Cağ Kebap Murat Usta Restaurant	Boğazköy İstiklal Mahallesi Eski Edirne Asfaltı Kümbet Sokak 1242, Arnavutköy	2878765	4115351	1	9
+Özdil çağlı Fortik Ali et ve balık teisisi	özdil mahallesi çağlı yomra trabzon	3979413	4083926	1	9
+Çağın Restoran	çağın çiftliği, Ayvalık	2672417	3929678	1	9
+ÇAĞLar TİCaret	Toptancılar Sİtesi--Edirne	2661302	4169510	33	9
+Çağlar Teknoloji	Ulusal Egemenlik Caddesi 77B, Marmaris	2827185	3686096	33	9
+Çagdaş otomotiv	Barış Manço Caddesi (2. Cd.) No:65, Çankaya	3282129	3989904	33	9
+Çağdaş Market	5315. Sok Beytepe Mah.Kanuni Sultan Süleyman Blv, 5315. Sok B-1, Çankaya	3270993	3986663	17	9
+Çağdaş Market	Ankara Cd. No:10/A, Gölbaşı	3280475	3980131	18	9
+Çağdaş Market	Güvenlik Cd. No:8, Çankaya	3285270	3990453	17	9
+Çagdaş market	Gayret Aden Plaza, İstiklal Cd. No:8/17, Yenimahalle	3279984	3995581	17	9
+Çağdaş Market	İran Cd. No:6, Çankaya	3286250	3989959	17	9
+Çağdaş Market	Sincan	3256422	3998378	17	4
+Çağrı Emlak	İrfan Sk. No:5, Sarıgöl	2869540	3823935		9
+Çağan Otomotiv	Gazi Mustafa Kemal Blv. No:93/13, Giresun	3842692	4091138	33	9
+Çağan Otomotiv	Sivas Caddesi 111, Giresun	3844292	4091108	33	9
+Çağlayan camii	7517. Sk. no:5, Manavgat	3144202	3679282	8	4
+Çağlayan Elektrik	Şeref Sk no:7-1 D:5, Pendik	2927168	4087104		9
+Çağdaş Holding	Badrum Cad, Bodrum	2733728	3706385		9
+Caglar Iletisim	İstiklal Cd. No:130 D:A, Pamukkale	2909686	3776613	33	9
+Çağdem Sigorta	100. Yıl Teknik Lisesi Cd. No: 68F, Altıeylül	2789606	3963219		9
+Cagri Makina	Mısır Sk. No:16, Arnavutköy	2863345	4112690	33	9
+Cagdas Borek	Sıraselviler Cd. No:85, Beyoğlu	2898348	4103246	33	9
+Çağdaş Börek	Tarlabaşı Blv No:20 /A, Beyoğlu	2898399	4103772	33	9
+Çağatay Kablo	Silivri	2800108	4109087	33	4
+Çağla Dondurma	88, 1425. Sk, Sultangazi	2889154	4109907	33	4
+Çağla Dondurma	873. Sk. No:16, Gaziosmanpaşa	2891224	4108598	33	4
+Çağ Optik	Eski Edirne Asf. No:602, Sultangazi	2886325	4109885	33	9
+Çağ Emlak	Viyana Cd No:3/B, Yozgat	3484400	3983007		9
+Çağteks Gelinlik	Balıklı Kazlıçeşme Yolu Sok. No:4, Zeytinburnu	2891564	4099824	33	9
+Çağ Koleji	Tarsus	3507561	3697554	11	4
+Çağlar Restaurant	Dr. Ziya Kaya Blv. No:6, Gemlik	2915398	4043204	1	9
+Çağlayan Kebap	Ahi Emir Cd, Sivas	3702290	3974643	3	9
+Renault Çağlayanlar	Kayseri Kırşehir Yolu 8 Kındam Mahallesi Ankara	3419632	3912061		9
+Çağan İskender	İçerenköy MAH, Prf Necmettin Erbakan Cad, Ataşehir	2911647	4096969	1	9
+Çağlayan Alabalık	Çağlayan Şelalesi, İskenderun	3621213	3656394	1	9
+Çağdaş Bilişim	Talimhane Cd. no: 36/3, İlkadım	3633525	4128624		9
+Cağaloglu otel	218. Sk. No:16, Atakum	3630137	4132788	4	4
+Çağrı Otel	Tokat	3655209	4031664	4	4
+Çağla Tantuni	Hoca Ahmet Yesevi Cd. No:18, Sivas	3701574	3974707	3	9
+Çağsa Mutfak	52075. Sk, Şehitkamil	3736599	3707541	1	4
+Çağlar Ambalaj	Yalı Atatürk Caddesi No:17, Arsin	3996925	4095996		9
+Çağlayan EKMEK Firini	ALİÇO PEHLİVAN KÖYÜ, İpsala	2644009	4084108	1	9
+Çağdaş Akademi Anaokulu	Marmaris	2826734	3686627	10	4
+Çağrı İletişim TURKCELL	2022. Cd. No:20/B, Etimesgut	3264039	3994848		4
+Çağdaş Eğitim Kurumları	Recep Peker Caddesi 10, Muratpaşa	3071016	3688542	10	9
+Koç Cağ Kebap	Palandöken Belediyesi Karşısı, Yavuz Sultan Selim Blv. Solakzade, No:	4127012	3989360	1	9
+Erzurum Cağ Kebabi	120. Sk. No:22, Beylikdüzü	2866948	4099537	1	4
+Erzurum Cağ Kebabı	Yıldırım Beyazıt Cd. No:211, Bahçelievler	2882770	4101174	1	9
+Çağlar Kurs Merkezi	Barbaros Blv. No:54/A, Yenişehir	3457973	3678312	10	9
+Babadan Cağ Kebap	7033. Sk. No:1, Bornova	2726462	3842801	1	4
+Hayal Çağı Anaokulu	110. Sk. 5-1, Buca	2717142	3838745	10	4
+Caglar ve Mustafa Kuyumculuk	8001. Sk. No.58/A, Çiğli	2706215	3849353	33	4
+Dadaş Çağ Kebap	Kemal Paşa Cd. No:163/A, Karşıyaka	2711585	3845761	1	9
+Çağrı Yapı Malzemeleri	Emintaş İş Merkezi, Başçavuş Sokak 3, Kadıköy	2902546	4099202	33	9
+Çağrı Spor Merkezi	509/11. Sk. No:10/A, Karabağlar	2712287	3839980		4
+Erzurum Cağ Kebap	Mahallesi, Kızılay Cd. No:18, Efeler	2783820	3784938	1	9
+Çağatay Uluçay Ortaokulu	3512. Sk. No:7, Yunusemre	2741843	3861010	10	4
+Çağdaş Erkek Kuaförü	Fevzi Paşa Cd. No:40, Giresun	3839132	4091763	33	9
+Çağlayan kuruyemiş sarayı	Uzunçarşı Caddesi 10, Osmangazi	2906463	4018476		9
+Arzum Cag Kebap	İstiklal Cd. No:8, Nilüfer	2898537	4022903	1	9
+Cagla Cafe Buffet	Soğanlı Botanik Parkı, Osmangazi	2903976	4021939	2	9
+Ibrahim Husniye Caglayan	Şht. Metin Özdemir Sk. No:1, Orhaneli	2898592	3990254	10	9
+Efendioğlu Cağ Döner	Barış Cd. No:8/A, Yıldırım	2911140	4019220	1	9
+Çağdaş Atılım Koleji	48. Sk. No : 27, Merkezefendi	2904416	3776239	10	4
+Çağrı Market Fikirtepe	Mandıra Cd. No: 66, Kadıköy	2905261	4099252	17	9
+Şehzade Cağ Kebap	Hocapaşa Camii Sok. No:6 D:4, Fatih	2897524	4101401	1	9
+Çağ Oto Aksesuar	Eski Edirne Asf. No 324/A-B, Gaziosmanpaşa	2888421	4107463	33	9
+McDonald's Çağlayan Şubesi	Atiye Sk. No:1/2, Kağıthane	2897931	4107061	3	9
+Caglayan Orta Cami	Cami 2 Sk. 1a, Kağıthane	2898096	4107599	8	9
+Çağdaş Uluslararası Çiçekçilik	cumhuriyet caddesi mehmet akıncı iş merkezi no 26 zemin 3, 3908. Sk, Bucak	3059287	3745722	33	9
+Tokgöz Cağ Kebap	Hasanköy Caddesi 128, Meram	3249066	3782971	1	9
+Çağrı Etli Ekmek	Düz Yayla Sk. No:5, Selçuklu	3249711	3788786	1	9
+çağrı etüt merkezi	64013. Sk. 12-2, Seyhan	3531661	3700054	10	4
+Çağrı Dental Klinik	Vefa Küçük Cd. No:77/A, Nevşehir	3473584	3865297	6	9
+Arnavut Börekçi Çağla	Şehitler Bulvarı no:108, Çukurova	3529818	3704993	2	9
+Canbolat Çağrı Usta	Ziyabey Cd. 30/A, Çankaya	3281906	3991059	3	9
+Mevlana Cağ Kebap	Samanlı Cd. no :226, Yıldırım	2911340	4020482	1	9
+Tuzla Çağrıbey ortaokulu	İstasyon Cd. No:69, Tuzla	2930720	4082119	10	9
+Cagribey High School	342. Cd. No:46, Mamak	3289437	3991663	10	4
+Çağdaş Sigorta Aracılık	Paşazade Sk. No:1, Kadıköy	2909908	4097075		9
+Çağrı Market Fındıklı	Gazi Mustafa Kemal Cad. No:44, Maltepe	2912761	4097118	17	9
+Çağrıbey Anadolu Lisesi	Detay Sk. No: 4, Üsküdar	2907979	4101965	10	9
+Ekşioğlu Çağdaşkent Sitesi	Araç Sk. No:10, Üsküdar	2908348	4101374		9
+Çağdaş Işığım Anaokulu	Ören Sk. No:26, Ümraniye	2911071	4101789	10	9
+Bizim Cağ Kebap	Site Yolu Cd Deniz Sanayi Sitesi C blok no:6 / 10C, Ümraniye	2911572	4102427	1	9
+Çağrıbey Primary School	Yeni Çamlıca Mh Çağrıbey Sok, Acarlar Sitesi Yanı, Ataşehir	2915788	4099310	10	9
+Çağset HOME Design	Sakarya Caddesi 49, Erenler	3041510	4075443	33	9
+Molla Cağ Kebap	Gazze Caddesi 4B, Keçiören	3282719	3997248	1	9
+Çağdaş Yeni Pazar	Gıda Toptancılar Sitesi No:4, 41040, İzmit	2994422	4076121	17	9
+Özel Çağla Kreş	Ergenekon mahallesi nilüfer sokak no: 2/A Kule Park Karabük	3262135	4120568	10	9
+Çağrı İnternet Cafe	Şehitler Cd. No:19/B, Kadirli	3608356	3736914	2	9
+Çağrı Yaprak Döner	73002. Cd. No:6, Dulkadiroğlu	3695313	3756423	1	4
+Niksar Çağlayan Müzikhol	Kayapaşa Mah. Küme Sk. Gülbayır Köyü Sapağı, Niksar	3699057	4058468	1	9
+Çağlar veteriner kliniği	Çağlar Veteriner Kliniği Tecde mah. ismetpaşa cad. No 279/D, Yeşilyurt	3823912	3833467	33	9
+Çağlar veteriner kliniği	Çağlar Veteriner Kliniği Tecde mah. ismetpaşa cad. No 279/D, Yeşilyurt	3831986	3834889	33	9
+Çagıra Baba Turbesi	Tekke Koyu, Gümüşhane	3959129	4041775		9
+Çağdaş Kitap Kafe	Uzun Sk. No:23, Ortahisar	3972868	4100497	2	9
+Midyat Çağ Sofrası	Cumhuriyet Blv, Midyat	4134103	3742417	1	9
+Nezih Cağ Kebap	Kombina Caddesi 54/1, Yakutiye	4125266	3993169	1	9
+Asrın Cağ Kebap	Kongre Cd. No:22, Palandöken	4127580	3991314	1	9
+Patron Çağ Kebap	Kethuda, Pasinler, Erzurum, Türkiye transit cad, E80, No:8	4166723	3997696	1	9
+Teona Çağlayan Bungalov	2. Cadde 9, Fındıklı	4123999	4125427	4	9
+Kardeşler Cağ Kebap	D-955, Oltu	4199524	4054596	1	4
+Palandöken Çağ Kebağ	Terzioğlu Cd. No:1, İpekyolu	4337021	3849277	1	9
+Çağla Kubat Windsurf Academy	Akçakaya Mevkii, Liman Karşısı, Çeşme	2639386	3825829		9
+Çağlayan karaman ck klinik	563. Sokak, Konyaaltı	3064376	3687397	6	9
+Manavgat Çağdaş MÜZİK Akademisi	Şelale Yolu Küme Evler 120/3, Manavgat	3145175	3680107		9
+Ciğerci emin usta çağdaşkent	232. Cadde 51, Toroslar	3461045	3683681	1	9
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2726410	3782436	10	9
+Beğendik çağ kebap salonu	Kubilay Caddesi 19A, Bayraklı	2713939	3847562	1	9
+Palandoken cag kebap salonu	Hastane Cd. No:1, Oltu	4199269	4054536	1	9
+Cağzadem Döner ve Cağ Kebabı	Adnan Menderes Cd. No:75 C, Menemen	2707089	3860841	1	9
+Ulvi Usta Cağ Kebabı	44, 538. Sk. Hüseyin İsabey Cami No:44, Bornova	2721868	3846748	1	9
+Op. Dr. Çağhan Baytekin	372/23 Sk. NO: 3, Bornova	2720925	3844809		4
+112 Acil Çağrı Merkezi	Adliye Cd, Niğde	3467579	3796987		9
+Diş Hekimi Çağlar Atasever	starbucks Cafe üst katı Gül rezidans, Girne mahallesi 2229 sokak, Efeler	2782067	3785056	6	9
+25 Cağ Kebap & Kahvaltı	Sarısazlık Mevki, Milas	2769226	3722768	1	9
+Ozel Cagdas Surucu Kursu	Atabarut Çarşısı 127. Sok, Akhisar	2784188	3892046	10	9
+Erzurum Oltu Cağ Kebap	Şht. Hasan Öztürk Cd, Etimesgut	3264951	3994374	1	9
+Ayhan Çağlar Müzik Merkezi	Evyapan Sokak 15, Bandırma	2797037	4035291	10	9
+Cağ Kebapçı Metin Usta	3. Hasat Sk. No:10, Osmangazi	2900966	4020536	1	9
+Koç Cağ Kebap BURSA	Kıbrıs Şehitleri Cd. No:23, Osmangazi	2906882	4019337	1	9
+Mehmet Cagdas Hair Artist	Cinkaya Blv. Irmak Kent Sitesi No:104 C/22, Merkezefendi	2904325	3779757	33	9
+Cagri Pastanesi Cay Bahcesi	Müjdat Gürsu Cd. No:7, Silivri	2825450	4107792	33	9
+Eck Erzurum Cag Kebap	Adnan Menderes Vatan Blv. No: 22/A, Fatih	2894268	4101571	1	9
+Çağlar Balık Dr. Fish	Kennedy Caddesi 5a, Fatih	2896020	4100206	1	9
+Op. Dr. Çağrı Sade	Harbiye Mahallesi Abdi İpekçi Cad. Reasürans Han 2 Kat :6 No:61, Şişli	2899316	4104795		9
+Çağbil Bilgisayar ve Bilişim Sistemleri	KARAMAN MAHALLESİ DUMLUPINAR CADDESİ TUNA APARTMANI ZEMİN KAT NO:11, Merkezefendi	2907932	3776772	33	9
+Çağrı Mangal ızgara etliekmekKobisan	10762. Sk No:9/A, Karatay	3256736	3793722	1	4
+Erhan Usta Cağ Kebap	Gürağaç Sk. no:36, Selçuklu	3249332	3788751	1	9
+ÇAĞDaŞ Market Yunusemre ŞUbesİ	Yunus Emre Caddesi 51, Odunpazarı	3052507	3977058	17	9
+Çağ Kırtasiye Ofis Market	Gazlıgöl Cd. 90/A, Afyonkarahisar	3054207	3876423	33	9
+Çağdaş Yangın Söndürme Sistemleri	Yetsan İş Merkezi, 46257 Sok 3/AZ, Seyhan	3524126	3698768		9
+Çağlar Kuaför & Güzellik Salonu	Ankara Caddesi 31, Sincan	3258280	3996135	33	9
+Özel Adana Çağdaş Anaokulu	Kurttepe Mahallesi (Kurttepe İMKB ilkokulu ilerisi), 83100 Sokak No, Çukurova	3526815	3705804	10	9
+Yeni Çağrı Sürücü Kursu	Osman Kavuncu Blv. No:3, Melikgazi	3548153	3872053	10	9
+Ankara Çağdaş Sanat Tiyatrosu	Gençlik Cd. No:24/C, Çankaya	3284280	3992285		9
+Osmangazi Cavit Çağlar İlkokulu	2. Avlu Sk. No:3, Osmangazi	2908523	4025123	10	9
+Hancı 77 Cağ Kebap	İsmet Acar Caddesi 5, Yalova	2926850	4065657	1	9
+Çağrı Kuaför ve Güzellik Salonu	Palmiye Sk. No:11, Maltepe	2912820	4093427	33	9
+Muhtarin Yeri Cag Kebabi	Sanayi Mah	2983466	4071661	1	9
+Paşa Oltu Cağ Evi	1368. Cd 63/135, Yenimahalle	3274627	3999166	1	4
+Çağlar Rent A Car	İstanbul Cd. No:81/B, Gümüşova	3093713	4084473		9
+Dadaşın Yeri Cağ Kebabı	Eski Küçük Sanayi Sitesi, Kastamonu	3377840	4139512	1	9
+Çağrı Kır Düğün Salonu	Dörtyol Dörttaş Sahili, Deniz caddesi no: 63	3618904	3680475		9
+Fırnız Çağrı dinlenme Tesisleri	Suçatı Mahallesi Fırnız Oniki Şubat, Onikişubat	3668622	3775695	1	9
+Fırnız Çağrı dinlenme Tesisleri	Suçatı Mahallesi Fırnız Oniki Şubat, Onikişubat	3669231	3778227	1	9
+Salih Muhlise Çağlayan Camii	Muş	4150635	3875484	8	4
+Palan Tortum Cağ Kebap	Marketler Dış Kapı, Yavuz Sultan Selim Blv. No:1 No : 52, Palandöken	4126494	3988984	1	9
+Koç Cağ Kebabı Salonu	Kongre Cad, Nazik Çarşısı Daire: 8, Erzurum, Palandöken	4127699	3991385	1	9
+Çağlıyan Köyü, Şavşat, Artvin	Çağlıyan Köyü, Savsat	4219545	4138630	4	9
+Sağlık Bakanlığı MHRS Çağrı Merkezi	Şükrüpaşa Mah, Edirne	2657274	4166935		9
+Çağnur Özel Eğitim Ve Rehabilitasyon Merkezi	İzmir-Çanakkale Asfaltı Cd. No. 266, Menemen	2707373	3858833	10	9
+Doc. Dr. Halil Huseyin Cagatay	Yalı Mahallesi, 6523 sokak. Park Yaşam İş Merkezi. No 32/A Kat:1 D:110, Karşıyaka	2708062	3847826	6	9
+Öz Dadaşlar Çağ Kebap Salonu	7370. Sk. no:36 /A, Bayraklı	2712928	3848191	1	4
+Çağdaş Perde - Dikim Evi / Burhaniye	Ali Çetinkaya Caddesi 2, Burhaniye	2697972	3950186	33	9
+Op Dr Süleyman Çağlar Ertekin	Eminoğlu Plaza, Islam Kerımov Cd no:14, 4A, Bayraklı	2718110	3845134	6	9
+25 Mart Oltu Cag Kebap	372. Sk. No:95, Bornova	2720823	3844852	1	4
+Can Babadan Plus Çağ Kebap	Mimar Sinan Blv. No: 217/A, Yunusemre	2736919	3861126	1	9
+Zck Cag Kebap ve Izgara Salonu	Örnekköy Örnekköy mah. kemalpaşa cad, merkez ışıklar no:30/D	2746732	3841747	1	9
+Özel Cag-Tek Sürücü Kursu	Gazi Blv. No:2 No:28, Karesi	2788629	3964869	33	9
+Türkan Saylan Çağdaş Yaşam Merkezi	Orhaniye Mah, Menteşe	2837107	3721274		9

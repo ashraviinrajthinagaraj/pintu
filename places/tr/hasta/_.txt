@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_32_37 2_28_41 2_26_39 2_25_40 2_32_39 2_27_37 2_30_37 2_37_37 2_33_41 2_27_38 2_31_41 2_30_39 2_27_39 2_39_41 2_26_41 2_27_41 2_28_36 2_27_36 2_30_36 2_29_36 2_34_39 2_29_40 2_39_38 2_42_38 2_41_41 2_33_36 2_35_38 2_29_37 2_32_40 2_28_40 2_37_39 2_31_36 2_30_38 2_32_36 2_40_37 2_34_36 2_38_38 2_40_41 2_32_41 2_38_40 2_36_40 2_33_37 2_37_40 2_34_37 2_35_36 2_41_37 2_38_37 2_35_37 2_28_38 2_27_40 2_29_41 2_42_37 2_36_41 2_31_37 2_36_37 2_28_37 2_30_40 2_33_39 2_28_39 2_29_38 2_30_41 2_43_38 2_36_36 2_44_39 2_31_38 2_29_39 2_39_40 2_31_39 2_32_38 2_33_38 2_34_38 2_35_39 2_31_40 2_40_38 2_33_40 2_34_40 2_35_40 2_39_39 2_34_41 2_35_41 2_36_35 2_35_42 2_37_36 2_36_39 2_36_38 2_37_41 2_37_38 2_38_36 2_38_39 2_39_36 2_39_37 2_40_36 2_40_39 2_41_39 2_41_38 2_40_40 2_38_41 2_41_40 2_43_37 2_42_40 2_42_39 2_43_39 2_44_38 2_43_40 2_44_37 2_42_41
+Telefon Hastanesi	Adakale Sk. No:32, Çankaya	3285892	3992204	33	9
+Ahu Hastanesi	167. Sk. No:3, Marmaris	2825569	3684816	5	4
+Su Hastanesi	Sait Çiftçi Cd, Akdeniz	3461822	3680807		9
+Sarıkız Hastanesi	Kurtuluş Caddesi 13, Alaşehir	2852418	3835502	6	9
+Amerikan Hastanesi	Güzel Bahçe Sok. No:20, Şişli	2899555	4105298	5	9
+Florya Hastanesi	İskeçe Cd. No:64, Avcılar	2874756	4097977	5	9
+Erdem Hastanesi	Sezer Sokak 3, Ümraniye	2911986	4102164	5	9
+Başarı Hastanesi	Hekimsuyu Caddesi 53, Gaziosmanpaşa	2890679	4107980	5	9
+Kadıoğlu Hastanesi	Aytekin Kotil Caddesi 25, Şişli	2899451	4106291	5	9
+Öztan Hastanesi	Atatürk Bulvarı 140, Uşak	2938572	3867715	5	9
+İnova Hastanesi	Pınar Mahallesi Bediüzzaman Caddesi, 4005. Sk. No:1, Aksaray	3404045	3835883	5	9
+Hüma Hastanesi	Seyyid Burhaneddin Bulvarı 58, Melikgazi	3549526	3871346	6	9
+Güzelyalı Hastanesi	81119. Sk. No:2, Çukurova	3530447	3704786	5	4
+Bayındır Hastanesi	Kızılırmak Mahallesi, 1443. Cd. No:17, Çankaya	3281118	3991064	5	9
+Güven Hastanesi	Şimşek Sk. No:25, Çankaya	3285435	3990445	5	9
+Hayat Hastanesi	Ankara Yolu Cd No:44, Osmangazi	2907717	4019174		9
+Eren Hastanesi	Kayışdağı Cd. 57/A, Ataşehir	2911080	4097918	5	9
+Atlas Hastanesi	Tabib Sk, Ümraniye	2910420	4102415	5	9
+Medibafra Hastanesi	Hastane Sk. No:27, Bafra	3591461	4156210	5	9
+Anka Hastanesi	99 Nolu Cd. No:162, Şehitkamil	3739602	3708696	5	9
+Mardinpark Hastanesi	13 mart mahallesi yenişehir, Artuklu	4072093	3732442	20	9
+Diyarlife Hastanesi	Ali Emiri Cd. No:1, Yenişehir	4023374	3791660	5	9
+Sigorta Hastanesi	İnönü Mahallesi, Ortahisar	3972100	4100165	6	9
+Urla Devlet Hastanesi	Özbek Yolu Cd. No:15, Urla	2674572	3833047	5	9
+Özel Keşan Hastanesi	Zanaatkarlar Caddesi 7, Keşan	2662005	4085952		9
+Özel Trakya Hastanesi	Talat Paşa Cd. No:168, Edirne	2655765	4167563	5	9
+Yozgat Şehir Hastanesi	Adnan Menderes bulvarı, Yozgat	3484638	3983076		9
+Akdeniz Universitesi Hastanesi	Akdeniz Ünv, Kepez	3066146	3689860	5	9
+Konyaaltı Hayvan Hastanesi	Gazi Mustafa Kemal Blv. No:110/A, Konyaaltı	3062680	3687264	33	9
+Antalya Hayvan Hastanesi	Bahçelievler Mh. 138 sk .Nihat ege apt 9/A, Muratpaşa	3068829	3688693	33	9
+Avrupa Hayvan Hastanesi	Barınaklar Blv. No:122/C, Muratpaşa	3078024	3685524	33	9
+Kepez Devlet Hastanesi	15 Temmuz Şehitler Caddesi 132/1A, Kepez	3072613	3693238	6	9
+Erdemli Devlet Hastanesi	Yavuz Sultan Selim Bulvarı 70B, Erdemli	3430154	3661029	5	9
+Manavgat Devlet Hastanesi	Şelale Cd. Üzeri, Manavgat	3144055	3679602	5	9
+Mersin Şehir Hastanesi	Korukent Mah. 96015 Sok. Mersin Entegre Sağlık Kampüsü, Toroslar	3460939	3685635	5	9
+Vizyon Göz Hastanesi	İstiklal Caddesi 163, Akdeniz	3461504	3679361	6	9
+Acıbadem Bodrum Hastanesi	Gölbaşı Sk. No:11, Bodrum	2734890	3705518	5	9
+Bodrum Hayvan Hastanesi	Seyit Onbaşı Caddesi 33E, Bodrum	2738731	3705042	33	9
+Kuşadası Devlet Hastanesi	Kuşadası	2726713	3787837	5	4
+Özel Tınaztepe Hastanesi	Ahmet Piriştina Bulvarı 51, Buca	2719358	3837021	5	9
+Bazekol Sada Hastanesi	İzmir-Çanakkale Asfaltı Cd. Üzeri, Menemen	2707420	3859161	5	9
+Özel Medifema Hastanesi	Kocatepe Caddesi 1, Torbalı	2727547	3824126	5	9
+Tınaztepe Hastanesi Torbalı	Aydın Caddesi 336/1, Torbalı	2736647	3814268	5	9
+Torbalı Devlet Hastanesi	İzmir Aydın Cd. No:81, Torbalı	2735793	3817558	5	9
+İzmir Can Hastanesi	8019/16. Sokak 18, Çiğli	2705824	3848318	5	9
+Özel Karataş Hastanesi	336. Sk. No:26, Konak	2712307	3841151	5	4
+EMOT Plus Hastanesi	1418. Sk. No:18, Konak	2715100	3842575	5	4
+Dünyagöz İzmir Hastanesi	Ali Çetinkaya Blv No:79, Konak	2714872	3843328	6	9
+Özel Çınarlı Hastanesi	Anadolu Caddesi 14, Konak	2717271	3844062	5	9
+Gözde Hastanesi - İzmir	Gaziler Caddesi 353, Konak	2716812	3842456		9
+Yenice Devlet Hastanesi	Kıbrıs Sk, Yenice	3230561	4120981	5	9
+Bodrum Amerikan Hastanesi	Mars Mabedi Cd. No:33 D:35, Bodrum	2742912	3704002	5	9
+Özel Medinova Hastanesi	Dr. Serkan Kurnaz Cd No:13, Efeler	2782845	3784335	5	9
+Manisa Şehir Hastanesi	Manisa Bld. Asri Mezarlığı, Şehzadeler	2746198	3861185		9
+Kemalpasa Devlet Hastanesi	KIROVASI KÜME BULVARI /8/1 SK, Kemalpaşa	2740970	3843633	5	9
+Turgutlu Devlet Hastanesi	Son Sokak 19, Turgutlu	2769039	3849141		9
+Köyceğiz Devlet Hastanesi	Fevzi Çakmak 1.Sokak No:1, Köyceğiz	2867996	3698021		9
+Ödemiş Devlet Hastanesi	Ortaç Sk. No:10, Ödemiş	2798711	3823059	5	9
+Salihli Devlet Hastanesi	Şühada Cad. No:4, Salihli	2814059	3847837	5	9
+Özel Salihli Hastanesi	Menderes Caddesi 48, Salihli	2815055	3848333	5	9
+Sarayköy Devlet Hastanesi	Hastane Cd. No: 26, Sarayköy	2892836	3792787	5	9
+Acıbadem International Hastanesi	Yeşilköy İstanbul Cd. No:82, Bakırköy	2883533	4095898	5	9
+Medicana Ataköy Hastanesi	Rauf Orbay Cd. 2/1Z, Bakırköy	2885626	4097608	5	9
+Acıbadem Bakırköy Hastanesi	Halit Ziya Uşaklıgil Cd. No:1, Bakırköy	2887276	4097760	5	9
+Dünyagöz Ataköy Hastanesi	Rauf Orbay Cd. No:8, Bakırköy	2887276	4097409	5	9
+Armilla Hayvan Hastanesi	Ertuğrul Mahallesi Uğur Mumcu Bulvarı Biaport, Nilüfer	2891636	4022052	33	9
+Mudanya Devlet Hastanesi	Sarı Cd. No: 2, Mudanya	2892928	4032275	5	9
+Dursunbey Devlet Hastanesi	Taşköprü Cd. No:2, Dursunbey	2863128	3959130	5	9
+Menteşe Devlet Hastanesi	Haluk Özsoy Cd, Menteşe	2836989	3721335		9
+Dünyagöz Bursa Hastanesi	Emir Abdulkadir Caddesi 58, Osmangazi	2903517	4020064	6	9
+Acıbadem Bursa Hastanesi	Sümer Sk. 1-7, Nilüfer	2897643	4021279		9
+Özel Pembemavi Hastanesi	Ulu Cd. No:1, Nilüfer	2898010	4023292		9
+Nev Esentepe Hastanesİ	Esentepe Mh Mudanya Yolu Cd. No: 169 (Esentepe Metro İstasyonu Karşısı, Osmangazi	2898446	4022968	6	9
+Özel Gözakademi Hastanesi	Merkezefendi Denizli TR, 438. Sk. No:15	2906058	3778029	5	9
+Esenyurt Devlet Hastanesi	19 Mayıs Blv. No:59, Esenyurt	2866800	4102887	5	9
+Medipol Sefaköy Hastanesi	Maslak Çeşme Caddesi 30, Küçükçekmece	2879804	4101488	6	9
+Bahçelievler Medicalpark Hastanesi	Kültür Sokak 1, Bahçelievler	2886316	4099582	6	9
+A Plus Hastanesi	Mahallesi, Mahmutbey Cd. No:373 D:375, Bağcılar	2883919	4102211	5	9
+Hayrabolu Devlet Hastanesi	Hayrabolu	2709988	4121261		4
+Trakya Hayvan Hastanesi	Atatürk Blv. No:96, Çorlu	2779309	4115791	33	9
+Pınarhisar Devlet Hastanesi	92. Sk. NO:28, Pınarhisar	2751664	4163006	5	4
+Silivri Devlet Hastanesi	Nedim Beyazgül Sk. No:4, Silivri	2824993	4107793	5	9
+Başakşehir Devlet Hastanesi	Yunus Emre Cd. No:35/A, Başakşehir	2880864	4111853	5	9
+Özel Yaşar Hastanesi	İncirli Caddesi 22, Bakırköy	2887268	4098376	5	9
+İstanbul Göz Hastanesi	Bahçelievler Mahallesi İzzettin Çalışlar Caddesi, Neyire Neyir Sk.	2887105	4100102	5	9
+Bayrampaşa Devlet Hastanesi	Kenar Sokağı No:22, Bayrampaşa	2890306	4104176	5	9
+Arnavutköy Devlet Hastanesi	Eski Edirne Asfaltı Caddesi 1165, Arnavutköy	2874626	4117757	5	9
+Acıbadem Kozyatağı Hastanesi	Begonya Sk. No:12, Kadıköy	2909284	4097636	5	9
+Özel Moodist Hastanesi	Çeçen Sok. No:52, Üsküdar	2905348	4100214		9
+Üsküdar Devlet Hastanesi	Üsküdar Devlet Hst	2903840	4101569	5	9
+Memorial Şişli Hastanesi	Kaptan Paşa Mah. Piyale Paşa Bulv, Okmeydanı Cd. No: 4, Şişli	2897237	4106150	5	9
+Acıbadem Altunizade Hastanesi	Yurtcan Sokak 1, Üsküdar	2904560	4101905	5	9
+Acıbadem Taksim Hastanesi	Nizamiye Cd. No:1-9, Şişli	2898254	4104161	5	9
+Özel Duygu Hastanesi	Cengiz Topel Caddesi 167, Gaziosmanpaşa	2890110	4107151	5	9
+Eyüpsultan Devlet Hastanesi	Silahtarağa Cd. No:53-57-57/1, Eyüpsultan	2894081	4105724	5	9
+Özel Bilge Hastanesi	56. Sk. No: 2, Gaziosmanpaşa	2890740	4106955	5	4
+Medicana Zincirlikuyu Hastanesi	Büyükdere Cd. No:165, Şişli	2901528	4107145	5	9
+Dünyagöz Etiler Hastanesi	Yanarsu Sokak 2/1, Beşiktaş	2903708	4108232	5	9
+Bucak Devlet Hastanesi	2919. Sk. No: 2 D:70, Bucak	3056493	3747171	5	4
+ortoPATİ HAYVAN HASTANESİ	İnönü Cd. no:154/A, Pamukkale	2908567	3776090	33	9
+Özel Odak Hastanesi	İzmir Bulvarı 18, Merkezefendi	2909334	3778493		9
+Başmakçı Devlet Hastanesi	Başmakçı	3000781	3788783	5	4
+Konya Şehir Hastanesi	Adana Çevre Yolu Cd. No:135/1, Karatay	3255043	3785797	5	9
+Konya Göz Hastanesi	Ünlüer Sokak 13, Selçuklu	3251712	3796550	6	9
+Acıbadem Eskişehir Hastanesi	Yön Avm, Hamam Yolu Caddesi 82, Odunpazarı	3049524	3978494	5	9
+Özel Gürlife Hastanesi	Akınsel Sk. No:1, Tepebaşı	3053510	3979525	5	9
+Polatlı Devlet Hastanesi	Tevfik Mah. Anıttepe Cad, Polatlı	3212617	3958618	5	9
+Özel Ömür Hastanesi	Ova Sokak 3, Seyhan	3527449	3698803		9
+Dünyagöz Sincan Hastanesi	24. Sokak 23, Sincan	3258527	3995990		9
+İbni Sina Hastanesi	Çankaya	3285918	3993171	5	4
+Acıbadem Kayseri Hastanesi	Mustafa Kemal Paşa Bulvarı 1, Melikgazi	3549957	3871563	5	9
+Özel Koru Hastanesi	1450. Sk. No:13, Çankaya	3281216	3990249	5	4
+29 Mayıs Hastanesi	Dikmen Cd No:312, Çankaya	3283452	3987570	5	9
+Özel Bilgi Hastanesi	Batı Blv No:99, Yenimahalle	3271624	3995024	5	9
+19 Mayis Hastanesi	761. Cadde 2, Çankaya	3284027	3987534	5	9
+Yerkoy Devlet Hastanesi	Bekir Bozdağ Bulvarı no : 112, Yerköy	3446221	3964168	5	9
+Sorgun Devlet Hastanesi	Ş. Cemal Şimşek Caddesi 28AZ, Sorgun	3514825	3981646		9
+Sarikaya Devlet Hastanesi	680 Nolu Sk. No:10, Sarıkaya	3538275	3949138	5	9
+Kayseri Devlet Hastanesi	Atatürk Blv. No:87, Kocasinan	3547807	3872847	5	9
+Petcode Hayvan Hastanesi	Reşit Galip Caddesi 111, Çankaya	3287006	3988998	33	9
+Gemlik Devlet Hastanesi	Cihatlı Sk No:207, Gemlik	2918624	4043319	5	9
+Özel Natomed Hastanesi	Natoyolu Caddesi 55, Mamak	3290805	3991988	5	9
+Özel Atakent Hastanesi	Mahallesi, Ufuk Sk. No:7, Yalova	2925813	4064276	5	9
+Çınarcık Devlet Hastanesi	Gazi Tevfiköz Sk. No:1, Çınarcık	2911884	4064323	5	9
+Okan Üniversitesi Hastanesi	Aydınlı Yolu Cd. No:2, Tuzla	2930172	4084937	5	9
+Avicenna Umut Hastanesi	Üsküdar Cd. No:45, Kartal	2917780	4089068	5	9
+Dünyagöz Pendik Hastanesi	Ortanca Caddesi 79, Pendik	2923628	4087882	5	9
+Tuzla Devlet Hastanesi	Piri Reis Cd. No:74, Tuzla	2930346	4084445	5	9
+Pendik Devlet Hastanesi	Pendik	2922927	4087709		4
+Pendik Bölge Hastanesi	Nevbahar Sokak 2, Pendik	2924697	4088275	5	9
+Anatolia Hayvan Hastanesi	Nurettin Ali Berkol Sokağı No:43, Kadıköy	2907840	4096455	33	9
+Yeditepe Üniversitesi Hastanesi	Hastane Sokak No: 2/ C, Ataşehir	2910278	4096938	5	9
+NPİSTANBUL Beyin Hastanesi	Ahmet Tevfik İleri Caddesi 18, Ümraniye	2911418	4102882	5	9
+Maltepe Devlet Hastanesi	Seri Sk. No:28, 34843, Maltepe	2913524	4093731	5	9
+İstanbul Hayvan Hastanesi	Gökdoğan Sk. No:12, 34779, Ataşehir	2913283	4099619	33	9
+Medar Hastanesi Ataşehir	Medar Atasehır, Raci Caddesi 1	2914438	4098782	5	9
+Dünyagöz Sultanbeyli Hastanesi	Fatih Bulvarı 41, Sultanbeyli	2925287	4096854		9
+Çekmeköy Devlet Hastanesi	Saray Cd. No:105, Çekmeköy	2923533	4103768	5	9
+Koru Sincan Hastanesi	Huzur Sk. No:1, Sincan	3258759	3996511	5	9
+Vena Hayvan Hastanesi	GÖKSU MAHALLESİ 5352 CADDE NO:1F, D:2, Etimesgut	3264220	3999089	33	9
+Suluova Devlet Hastanesi	Yunus Emre Sk. No:1, Suluova	3565135	4082631	5	9
+Özel Beyhekim Hastanesi	Beyhekim Sk. No:10, Adapazarı	3041382	4076696	5	9
+Dünyagöz Sakarya Hastanesi	Mehmet Akif Ersoy Caddesi 7A, Serdivan	3036383	4077318	5	9
+Safranbolu Devlet Hastanesi	Safranbolu	3268486	4125288		4
+Özel Çağsu Hastanesi	D100, Düzce	3118249	4083233	5	4
+Dünyagöz Samsun Hastanesi	Dr. Kamil Caddesi 6, İlkadım	3633811	4128702	6	9
+Nurdağı Devlet Hastanesi	Halide Edip Adıvar Cd, Nurdağı	3673198	3718747	5	9
+Özel Emek Hastanesi	Şakir Sabri Cd. no:13, Şehitkamil	3735063	3707413	5	9
+Çarşamba Devlet Hastanesi	Çarşamba	3674880	4121021	5	4
+Sivas Numune Hastanesi	Şifa Cd No:4, Sivas	3704013	3974069	5	9
+Korgan Devlet Hastanesi	Tepe, Korgan	3734368	4083191	5	9
+MMT Amerikan Hastanesi	Emir Sk. 3 / A, Şahinbey	3737341	3705982	5	9
+Taşköprü Devlet Hastanesi	Saim Tokatlı Cd. No:29/1 29/2 29/3, Taşköprü	3421327	4150397	5	9
+Özel Deva Hastanesi	Tüfekçi Yusuf Bulvarı 98, Şahinbey	3739466	3706420	5	9
+Nizip Devlet Hastanesi	Nizip	3780220	3700821		4
+gözde kışla hastanesi	Atatürk Caddesi 43, Battalgazi	3832293	3834912	5	9
+Hayat Hastanesi Malatya	Atatürk Caddesi 47, Battalgazi	3832257	3834913		9
+Balıklıgöl Devlet Hastanesi	SSK Cd. No:1, Eyyübiye	3877588	3715530	5	9
+Özel Meydan Hastanesi	Atatürk Mah. Şehit Nusret Cad. Haliliye, Eyyübiye	3879064	3715987		9
+Özel Şanmed Hastanesi	Yunus Emre Caddesi 76, Haliliye	3881351	3717369	5	9
+Özel Academia Hastanesi	Prof. Selçuk Atilla Cad No 4 D:1, Karaköprü	3881286	3717996	5	9
+Akçakale Devlet Hastanesi	Abdullah Gül Bulvarı 288, Akçakale	3894717	3674761	5	9
+Memorial Diyarbakir Hastanesi	Fırat Blv. No: 12, Kayapınar	4018775	3793596	5	9
+Karakocan Devlet Hastanesi	Hastane Caddesi 14, Karakoçan	4004941	3894732	6	9
+Memorial Dicle Hastanesi	Fırat Mah. Urfa Yolu 3. Km, 507. Sk. No: 150, Kayapınar	4016197	3792532	5	9
+Özel Sultan Hastanesi	Turgut Özal Blv. No:50, Bağlar	4020468	3793119	5	9
+Özel Bağlar Hastanesi	Nükhet Coşkun Cd. 89/A, Bağlar	4020783	3791845	5	9
+Yaglidere Devlet Hastanesi	Doktor Selçuk Kayaalp Cd. No : 34, Yağlıdere	3862587	4085936	5	9
+Torul Devlet Hastanesi	Atatürk Cd. No:95, Torul	3929596	4056121	5	9
+Vakfıkebir Devlet Hastanesi	vakfıkebir devlet hastanesi	3926899	4104735	5	9
+Rize Devlet Hastanesi	Atatürk Cd, Rize	4051437	4102830	5	9
+Askale Ilce Hastahanesi	Aşkale Merkez	4068160	3991856	6	9
+Eleşkirt Devlet Hastanesi	Hükümet Konağı Arkası, Eleşkirt	4267918	3979959	5	9
+Kagızman Devlet Hastanesi	Şahindere Mah. İmam Hasan Acara Cad, Kağızman	4311715	4015543	5	9
+Keşan Devlet Diş Hastanesi	Necati İşcan Cd. No:7, Keşan	2663832	4084922	5	9
+Özel Opera Yaşam Hastanesi	629. Sokak 16, Muratpaşa	3069874	3690168	5	9
+Özel Mersin Akademi Hastanesi	Menteş, Menteş Mah. Barbaros Cd, 140.Sk, No:105, Yenişehir	3458249	3679227	5	9
+Özel Mersin Yenişehir Hastanesi	Güvenevler Mah. 20.Cad No:4 Forum Karşısı, Yenişehir	3459193	3678302	5	9
+Mersin Toros Devlet Hastanesi	Akdeniz	3463455	3680569	5	4
+Özel Mersin Ortadoğu Hastanesi	Vali Şenol Engin Caddesi 11, Mezitli	3454819	3676376	5	9
+Özel Kuşadası Gözde Hastanesi	Kuşadası	2726520	3786627		4
+Özel Egemed Kuşadası Hastanesi	No:21, Ant Sk, Kuşadası	2726800	3786010	5	9
+Acıbadem İzmir Kent Hastanesi	8229/1. Sk. No:56, Çiğli	2705211	3848990	5	4
+Yeni Malkara Devlet Hastanesi	Pınar Cd. No : 3, Malkara	2692992	4088526	5	9
+İzmir Eğitim Diş Hastanesi	Fevzi Paşa bulvarı akıncı mah.No:172/2, Basmane Garı, Konak	2714173	3842232	6	9
+Medicana International İzmir Hastanesi	İşçiler Cd. No:126, Konak	2715698	3842952	5	9
+Izan Ozel Saglik Hastanesi	Hayıtlı Sk. Mah N:21, Milas	2778138	3730745	5	9
+Aydın Atatürk Devlet Hastanesi	Efeler	2783920	3784035	5	4
+Ozel Aydın Goz Hastanesi	Muğla Bulvarı 40, Efeler	2784332	3782996	5	9
+Alaşehir Manisa Devlet Hastanesi	Sarısu Caddesi Ulupınar Bağ Yolu Küme Evleri No:9, Alaşehir	2853337	3834152	5	9
+Özel Denizli Tekden Hastanesi	Karcı Yolu Caddesi 57, Merkezefendi	2906975	3778071	6	9
+Özel Şafak Hastanesi Bağcılar	Velioğlu Caddesi 77, Bağcılar	2884614	4104647	6	9
+Kırklareli Lüleburgaz Devlet Hastanesi	İstanbul Caddesi 172, Lüleburgaz	2737583	4139739	5	9
+Özel Çorlu Vatan Hastanesi	Esentepe, Deva Sokak 11/A, Çorlu	2784917	4114852	5	9
+Yeditepe Universitesi Kosuyolu Hastanesi	Koşuyolu Cd. No: 168, Kadıköy	2903172	4100402	5	9
+Üsküdar Aktif International Hastanesi	Otopark Arkası Sokak 18, Üsküdar	2901739	4102305	6	9
+Hospitadent Camlica Dis Hastanesi	Kısıklı Mah, Alemdağ Cd No:77, Üsküdar	2907437	4102277	6	9
+Gaziosmanpasa Egitim ve Arastirma Hastanesi	Osmanbey Cd. 621 Sokak, Gaziosmanpaşa	2889789	4108646	5	9
+Hospitadent Mecidiyekoy Dis Hastanesi	Akıncı Bayırı Sk. No:8, Şişli	2899733	4106598	6	9
+Ozel Yaylali Goz Hastanesi	No 21, 495. Sk, Merkezefendi	2908167	3778140	5	4
+Ozel Denizli Hayvan Hastanesi	Pamukkale Blv. 13/A, Merkezefendi	2912370	3783071	33	9
+Uşak Eğitim ve Araştırma Hastanesi	Gazi Blv. Yanyolu No:50, Uşak	2944902	3867696	5	9
+Konya Başkent Üniversitesi Hastanesi	Saray Caddesi 1, Selçuklu	3245656	3788468	6	9
+Eskisehir Oz Anadolu Hastanesi	Kıbrıs Şehitleri Cd. No: 55, Odunpazarı	3051386	3976738	5	9
+Akşehir Park Hayat Hastanesi	İstasyon Blv. No:119, Akşehir	3143220	3836510	6	9
+Özel Kütahya Anadolu Hastanesi	Fatih Sultan Mehmet Bulvarı 9, Kütahya	2999310	3941644	5	9
+Özel Parkhayat Kütahya Hastanesi	Dumlupınar Blv. No:26, Kütahya	3002881	3939493	5	9
+Özel Karaman Selçuklu Hastanesi	860. Sokak 4, Karaman	3322264	3717330	6	9
+Özel Medline Adana Hastanesi	Turgut Özal Blv. No:234, Çukurova	3525439	3705316	5	9
+Aksaray Ozel Devlet Hastanesi	Hacılar Harmanı Mh. E-90 Karayolu Üzeri, Aksaray	3397776	3835739	6	9
+Medical Park Seyhan Hastanesi	Mustafa Kemal Paşa Blv. No:15, Seyhan	3531529	3700455	5	9
+Nigde Cocuk Hastanesi Acil	Fertek Yolu Üzeri Merkez, Niğde	3464521	3796985	5	9
+Medical Park Adana Hastanesi	61033 Sok No: 1, Seyhan	3532412	3699427	5	9
+Acıbadem Adana Ortopedia Hastanesi	Döşeme Mahallesi Cumhuriyet Caddesi No:64, Seyhan	3531540	3699530		9
+Adana Terapi Hayvan Hastanesi	71503. Sokak, Çukurova	3528460	3704880	33	9
+Cat Hospital Kedi Hastanesi	Güvenlik Cd. No:45/A, Çankaya	3285297	3990556	33	9
+Dünyagöz Ankara Tunus Hastanesi	Tunus Caddesi 28, Çankaya	3285707	3991045	5	9
+Özel HRS Kadın Hastanesi	Güneş Sk. No:14, Çankaya	3285733	3989925	5	9
+Ozel Medicabil Yildirim Hastanesi	Ankara Yolu Cd No: 324-1, Yıldırım	2911508	4019141	5	9
+Aktif International Çiftlikköy Hastanesi	Çiftlik mahallesi Kemer caddesi No:5 Çiftlikköy	2932066	4066324	5	9
+Medipol Üniversitesi Pendik Hastanesi	Pendik Belediyesi, Adnan Menderes Blv. Pendik Belediyesi No: 31 D:33	2923544	4088451	5	9
+Özel Pendik Bölge Hastanesi	Nevbahar Sk No:1, Pendik	2924596	4088278	5	9
+Atasehir Florence Nightingale Hastanesi	Şenlik Sokağı No:11, Ataşehir	2910874	4098479	5	9
+Bilecik Egitim ve Arastirma Hastanesi	Adapazarı Bilecik Yolu	2996811	4018447	5	9
+Medical Park Ankara Hastanesi	Kent Koop Mah 1868. Sok, Batıkent Blv. No:15, Yenimahalle	3270967	3996639	5	9
+Özel Fatma Hatun Hastanesi	Gövem Sk, Bolu	3160218	4073283		9
+Çorum Göğüs Hastalıkları Hastanesi	Cemilbey Cd. No:81, Çorum	3495371	4053853	5	9
+Özel Çağın Göz Hastanesi	Demokrasi Cd. No:38, İzmit	2996744	4076447	5	9
+Ozel Inci Goz Hastanesi	15 Temmuz Blv. No:8, Adapazarı	3040527	4077259	5	9
+Kocaali Ilce Devlet Hastanesi	Yayla Düzce, Akçakoca Karasu Yolu üzeri, Kocaali	3086198	4107166	5	9
+Cankiri Cerkes Devlet Hastanesi	Reis İsmail Yenigün Cd. No:17, Çerkeş	3289980	4081895	5	9
+Düzce Atatürk Devlet Hastanesi	Uzunmustafa Mah, Düzce	3113717	4084291	5	9
+Kastamonu Anatolia Özel Hastanesi	Hakkı İnan Cd. 36-1, Kastamonu	3376963	4136635	5	9
+Özel İskenderun Gelişim Hastanesi	Dr. Sadık Ahmet Cd. No:89, İskenderun	3615944	3656494	5	9
+Reyhanlı MMT Amerikan Hastanesi	Yenişehir, 31500 Reyhanlı/Hatay	3655719	3624183	6	9
+Özel Yeni Hayat Hastanesi	Atatürk Cd. No:395, Osmaniye	3623900	3706175	5	9
+Özel İbn-i Sina Hastanesi	7520. Sk. No:1, Osmaniye	3626276	3708105	5	4
+Samsun Eğitim Ve Araştırma Hastanesi	İlkadım	3629783	4127145	5	4
+Özel Kemal Bayındır Hastanesi	23 Nisan Mah. 34. Sok. No: 35, Şahinbey	3733221	3704781	5	9
+25 Aralık Devlet Hastanesi	Maraşal Fevzi Çakmak Blv. No:38, Şehitkamil	3736183	3706551	5	9
+Gözde Hastanesi Malatya - Sıtmapınarı	İnönü Caddesi 145, Battalgazi	3830490	3834771	5	9
+Şanlıurfa Eğitim ve Araştırma Hastanesi	Yenice Yolu No:1, Eyyübiye	3882360	3711547	5	9
+Elazığ Özel Hayat Hastanesi	Tatlı Sokak 1, Elazığ	3922421	3867622	6	9
+Mardin Eğitim ve Araştırma Hastanesi	Mardin Training and Research Hospital, Vali Ozan Blv. No:4 Sk No:3, Artuklu	4070697	3733674	5	9
+Savur Ilce Devlet Hastanesi	Savur	4087983	3754508	5	4
+Özel Ordu Umut Hastanesi	Zübeyde Hanım Cd. No:218, Altınordu	3789372	4097210	5	9
+Bingöl Genç Devlet Hastanesi	Kültür Mah. Bingöl Genç Yolu Üzeri Genç	4055216	3874857	6	9
+Duzkoy Ilce Devlet Hastanesi	Düzköy	3942531	4087361	5	4
+Köse İlçe Devlet Hastanesi	Köse	3965842	4020798	5	4
+Kanuni Eğitim ve Araştırma Hastanesi	Topal Osman Sokak 16, Yomra	3982002	4095532	6	9
+Medical Park Ordu Hastanesi	Şht. Ali Gaffar Okkan Cd. No:9, Altınordu	3790510	4097828	5	9
+Ishakoglu Cayeli Devlet Hastanesi	S.Sabit İshakoğlu Cd, Çayeli	4072709	4109020	5	9
+Özel Muş Şifa Hastanesi	Kültür Mh 168. Sokak, 168. Sk. No:2, Muş	4149426	3873716	5	9
+Siirt Eğitim ve Araştırma Hastanesi	Yeni mah. Güres Cad. Hastane Sok, Güres Cd, Siirt	4193642	3794095	5	9
+Van Başkale Devlet Hastanesi	Van Başkale Devlet Hastanesi Ayniyat	4402082	3803711	6	9
+Antalya Ağız ve Diş Sağlığı Hastanesi	75. Yıl Cd. No:148, Kepez	3064690	3691576	5	9
+VM Medical Park Mersin Hastanesi	Gazi Mustafa Kemal Blv. No: 676, Mezitli	3454454	3675924	5	9
+Dr. Behçet Uz Çocuk Hastanesi	Sezer Doğan Sokağı No:11, Konak	2713889	3842785	5	9
+Edremit Devlet Hastanesi Acil Servis	Edremit	2704339	3957645		4
+Akhisar Mustafa Kirazoğlu Devlet Hastanesi	Kirazoğlu Sağlık Kompleksi, 213 Sk. No:2, Akhisar	2783048	3891423	5	9
+Ahmetli Yeni Ilçe Devlet Hastanesi	Atatürk Caddesi 60, Ahmetli	2793415	3852244		9
+Bigadiç Devlet Hastanesi Acil Servis	Gazi Blv. No: 4, Bigadiç	2812730	3939975		9
+Yalova Armutlu İlçe Devlet Hastanesi	Karşıyaka Mahallesi. Hastane Caddesi. Armutlu/YALOVA	2882920	4052499	6	9
+Özel Tekirdağ Star Medica Hastanesi	Cengiz Topel Meydanı No:10, Süleymanpaşa	2751177	4097851	5	9
+Tekirdağ Namık Kemal Üniversitesi Hastanesi	Namık Kemal Mahallesi Kampüs Caddesi 1/14, Süleymanpaşa	2758732	4099747	5	9
+Servergazi Devlet Hastanesi Acil Servis	Merkezefendi	2901902	3777731		4
+Avcılar Murat Kölük Devlet Hastanesi	Yeni Yuva Sk. No:4, Avcılar	2873147	4098461	5	9
+Bahçelievler Devlet Hastanesi Çocuk Acil	Ordu Cd. No:1-7, Bahçelievler	2884481	4100662	5	9
+Bağcılar Ağız ve Diş Sağlığı Hastanesi	Velioğlu Cd. No:93, Bağcılar	2884192	4105034	5	9
+Silivri Anadolu Hastanesi Hemodiyaliz Merkezi	Mimar Sinan Cd. No:72, Silivri	2822474	4108231	6	9
+Çatalca İlyas Çokay Devlet Hastanesi	İstanbul Cd, Çatalca	2846657	4113540	5	9
+İstanbul Kent Üniversitesi Diş Hastanesi	Sıraselviler Cd. No:71, Beyoğlu	2898406	4103343	6	9
+مستشفى أنصار التخصصي Ensar Hastanesi	835. Sokak 2, Esenler	2887572	4104984	6	9
+Van Bölge Eğitim Ve Araştırma Hastanesi	Edremit	4334185	3846094	5	4
+İstanbul Okan Üniversitesi Diş Hastanesi	Oya Sk. 23/A, Şişli	2900242	4106937	5	9
+Burdur devlet hastanesi acil servis	Burdur	3023062	3771302	5	4
+Kütahya Ağız ve Diş Sağlığı Hastanesi	Hayme Ana Caddesi 26, Kütahya	3001431	3940968	5	9
+Alacaatlı Veteriner - Westvet Hayvan Hastanesi	Dükkan Alacaatlı, Şht. Eren Bülbül Cad. no:1/2, Çankaya	3267513	3985992	33	9
+Gürses Dental Kayseri Diş Hastanesi	Atatürk Blv. No:49/A, Kocasinan	3548084	3872419	6	9
+Gürsu Cüneyt Yıldız Devlet Hastanesi	Zafer Mehmet Müezzinoğlu Cad No:52, Mehmet Müezzinoğlu Cad No:52, Gürsu	2917330	4022531	5	9
+Ulucanlar Goz Egitim ve Arastirma Hastanesi	Ulucanlar Cd. No:59, Altındağ	3287035	3993739	5	9
+Alpi Ağız ve Diş Sağlığı Hastanesi	Akdeniz Caddesi 46, Pendik	2925764	4087952	6	9
+Memorial Ataşehir Hastanesi Göz Merkezi	Vedat Günyol Cd. No: 28-30 Kat No: -1, Ataşehir	2910707	4098426	6	9
+Söğüt Devlet Hastanesi Acil Servis	Söğüt	3017605	4003059	5	4
+Sağlık Bakanlığı Karasu Devlet Hastanesi	350. Sokak 27, Karasu	3073812	4108993	5	9
+Özel Echomar Hastanesi Acil Servis	Şht. Ömer Halisdemir Blv Yan Yolu No:18, Ereğli	3143154	4127358	6	9
+Samsun Ağız Ve Diş Sağlığı Hastanesi	Lise Cd. No:83, İlkadım	3633558	4127621	6	9
+Kahramanmaraş Necip Fazıl Şehir Hastanesi	Mamaraş Mahallesi Kapıçam Civarı Karaküçük Eczane Karşısı, Dulkadiroğlu	3700226	3750543	5	9
+Karaköprü Ağız ve Diş Sağlığı Hastanesi	Atatürk Blv. No:59, Karaköprü	3880602	3722046	5	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+Hafsa Sultan Celal Bayar Üniversitesi Hastanesi	Celal Bayar Ünv, Yunusemre	2737777	3861064	5	9
+Ataturk Devlet Hastanesi Ek Hizmet Binası	Kaymakam Muammer Kutlu Sokak 1, Germencik	2759239	3787432	6	9
+Mercedes Benz Hastalya Otomotiv Yatirim ve Pazarlama	Menderes Blv. No:260, Merkezefendi	2905758	3782265	33	9
+Tekirdag Ismail Fehmi Cumalioglu Sehir Hastanesi	Yemen Sokak No: 13, Süleymanpaşa	2752600	4100844	5	9
+İstanbul Pediatri Çocuk Sağlığı ve Hastalıkları Merkezi	Talatpaşa Caddesi 2, Bahçelievler	2886486	4099649	5	9
+Bahcelievler Dentopia Dis Hastanesi - Cocuk Dis	No:, Ömür Sk. No:1, Bahçelievler	2887065	4099843	5	9
+Bağcılar Eğitim ve Araştırma Hastanesi Radyasyon Onkolojisi	Dr. Sadık Ahmet Cd, Bağcılar	2887124	4102983		9
+Özel İstanbul Medipol Hastanesi Acil Servisi	Özel İstanbul Medipol Hst. No:1, Kadıköy	2903395	4100488	6	9
+Yeditepe Universitesi Goz Hastalıkları Arastırma ve Uygulama	Gazi Umur Paşa Sokak 28, Beşiktaş	2901222	4106025	6	9
+Özel Elifana Çocuk Sagligi ve Hastaliklari Merkezi	Atatürk Blv. No:161, Odunpazarı	3050962	3976448	5	9
+Yunus Emre Devlet Hastanesi Çocuk Acil	Salih Bozok Cd. No:25/4, Tepebaşı	3048806	3978554	5	9
+Özel Oldcitydent Ağız Ve Diş Sağlığı Hastanesi	Yüceler Sokak 9, Tepebaşı	3052333	3977641	6	9
+Kadınhanı Refik Saime Koyuncu Devlet Hastanesi	Konya Caddesi 15, Kadınhanı	3223326	3823808	6	9
+A Life Sağlık Grubu - Ankara Hastanesi	1934. Sk. No:4, Etimesgut	3262837	3995406	5	4
+Inegöl Yeni Devlet Hastanesi KBB Polikliniği	İnegöl	2949769	4008139		4
+Pendik Devlet Hastanesi Kaynarca Semt Polikliniği	Kaynarca Mah., Aydınyolu Cad., Setur Sok., İbni Sina Cd. No:107, Pendik	2925331	4087337	5	9
+Tokat Gaziosmanpasa Universitesi Arastirma Ve Uygulama Hastanesi	Muhittin Fisunoğlu Cd. Poliklinikler Binası, Tokat	3654612	4032446	5	9
+Bursa İlker Çelikcan Fizik Tedavi ve Rehabilitasyon Hastanesi	1. Murat Cd, Osmangazi	2901847	4020123	5	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Kocaeli Derince Eğitim Ve Araştırma Hastanesi Acil Servis	Derince	2981274	4076133	6	4
+Şanlıurfa Mehmet Akif İnan Eğitim ve Araştırma Hastanesi	Ertuğrul Gazi Mah., 308. Sok., No:2/A Haliliye, Şanlıurfa	3881199	3718321		9
+Metin Sabancı Baltalimanı Kemik Hastalıkları Hastanesi Acil Servisi	Baltalimanı Hisar Cd. 56-1, Sarıyer	2905360	4109655	6	9
+Yunus Emre Devlet Hastanesi Iki Eylul Hizmet Binasi	Mustafa Kemal Atatürk Cd No:56, Odunpazarı	3051199	3977258	5	9
+Konya Sağlık Bilimleri Üniversitesi Beyhekim Eğitim ve Araştırma Hastanesi	Devlethane Sokak No:2/C, Selçuklu	3248357	3798866	5	9
+Op Dr Egemen Koyuncu Kadın Hastalıkları Doğum ve Tüp Bebek Uzmanı	Bağdat Cad. No:189 D:7, Kadıköy	2905371	4097495	6	9
+Prof. Dr. Ziya Kapran, Tugrul Altan ve Nur Acar Goz Hastaliklari Klinigi	Valikonağı Caddesi No:85 Kat:1 D:1Nişantaşı, Şişli	2899106	4105151	6	9
+Vitale Hastanesi	Halide Edip Cd. No:5, Kepez	3067531	3691779	5	9
+Koltuk Hastanesi	Hacı Yunus Koç Cami, Doğan Taşdelen Blv. No:38/A Altı, Çankaya	3270564	3989877	33	9
+Eşrefpaşa Hastanesi	Gaziler Cd No:315, Konak	2716057	3842352	5	9
+Egepol Hastanesi	İller Bankası Halide Edip Adıvar Bulvarı, 507. Sk. No:3, Konak	2712691	3840179	5	9
+Trafik Hastanesi	Bornova	2725013	3845944	5	4
+Fermuar Hastanesi	Atlas Çk. Üsküdar Kapalı çarşı no 215	2901758	4102406	33	9
+Avrasya Hastanesi	Hekimsuyu Cd. 26/34, Gaziosmanpaşa	2890670	4107695	5	9
+PARKHAYAT Hastanesi	Afyon-İzmir Karayolu 2.km AFYONKARAHİSAR	3057644	3864447	6	9
+Ses Hastanesi	10. Sokak 22, Kütahya	2997356	3943006	33	9
+Bayındır Hastanesi	Atatürk Blv No:201, Çankaya	3285758	3990728	5	9
+Jant Hastanesi	Seçim Sk. No:34, Altındağ	3284162	3995186	33	9
+Dünyam Hastanesi	Kenarcık Sokak 10, Kocasinan	3548038	3872284	5	9
+Romatem Hastaneleri	7. Sk. no:35, Canik	3635090	4127420	5	4
+Mercan Hastanesi	Ali İhsan Paşa Cd. No:52, Tuzla	2930775	4082837	5	9
+Merkez Hastanesi	İbrahim Ağa Caddesi 4, Gebze	2943165	4080109	5	9
+F S M Hastanesi	İbrahim Müteferrika Caddesi 24, Ataşehir	2910407	4096964	6	9
+Göllüce Hastanesi	Şehitkamil	3740534	3707309		4
+Batı Hastanesi	Kayapınar Cd. No:100	4017639	3794584	5	9
+İmperial Hastanesi	Devlet Sahil Yolu Caddesi 5, Ortahisar	3972755	4100812	5	9
+7M Hastanesi	Samsun Caddesi No: 5, Akçaabat	3955989	4103259	5	9
+Of Devlet Hastanesi	Sanayi Cd. No:39, 61830, Of	4027064	4094134	5	9
+Urlavet Hayvan Hastanesi	Ahmet Besim Uyal Caddesi 54C, Urla	2675569	3831849	33	9
+Balkan Onkoloji Hastanesi	Tıp Fakültesi Otobüs Durağı, Hasan Ali Yücel Blv, Edirne	2661351	4163999	5	9
+Marmaris Devlet Hastanesi	Marmaris	2825841	3685934		4
+Datça Devlet Hastanesi	Eski Datça Mahallesi Yüksek Okul Caddesi No:8	2767008	3674357	5	9
+Korkuteli Devlet Hastanesi	Hastane Caddesi 71, Korkuteli	3019226	3706956	5	9
+Finike Devlet Hastanesi	Akdeniz Cd. NO:302, Finike	3015009	3630304	5	9
+Seydikemer Devlet Hastanesi	Korkuteli yolu üzeri, Seydikemer	2939054	3663920	5	9
+Özel Medikum Hastanesi	Merkez Sokak No:2, Kumluca	3027715	3636772	5	9
+Kumluca Dis Hastanesi	Kumluca	3028137	3633396	6	4
+Kumluca Devlet Hastanesi	Kumluca	3030665	3636523	5	4
+Kemer Yaşam Hastanesi	Akdeniz Caddesi 26, Kemer	3055816	3659910		9
+Kemer Devlet Hastanesi	Dedeler Mevkii, Kemer	3055036	3661532	5	9
+Memorial Antalya Hastanesi	Zafer Mah. Yıldırım Beyazıt Cad. No: 91, Dokuma, Kepez	3069358	3691764	5	9
+Bianca Hayvan Hastanesi	Bulvar Lara, Bülent Ecevit Blv. 45/A, Muratpaşa	3075488	3685798	33	9
+Antlara Hayvan Hastanesi	2056. Sokak 29, Muratpaşa	3077044	3685167	33	9
+Akdeniz Hayvan Hastanesi	Havaalanı Caddesi 62B, Muratpaşa	3079100	3686100	33	9
+Serik Devlet Hastanesi	2026. Sk, Serik	3108894	3691986	5	4
+Bozyazı Devlet Hastanesi	Bozyazı	3297250	3611541		4
+Alanya Anadolu Hastanesi	Stad Caddesi 28A, Alanya	3199059	3655548		9
+Gündoğmuş Devlet Hastanesi	15 Temmuz Demokrasi Caddesi No:15, Gündoğmuş	3199966	3680654	5	9
+Anamur Devlet Hastanesi	Sağlık Mahallesi Dr. Abdullah Çelik Cad No:22, Anamur	3284115	3607889	5	9
+Silifke Devlet Hastanesi	6014. Sokak Hastane Caddesi No: 1, Silifke	3391617	3634297		9
+Alanya Yaşam Hastanesi	Refik Bakalım Sokak 3, Alanya	3200174	3654778	5	9
+Erdemli Bilgisayar Hastanesi	Atatürk Cd. No:124 D:E, Erdemli	3430587	3660489		9
+Gazipaşa Devlet Hastanesi	Hastane Cd, Gazipaşa	3230399	3627405	5	9
+Petical Hayvan Hastanesi	Güvenevler 2. Çevre yolu, H. Okan Merzeci Bulvarı No:532, Yenişehir	3458344	3678693	33	9
+Özel Akdeniz Hastanesi	1571. Sokak, Manavgat	3141290	3678518	5	9
+Özel Akdeniz Hastanesi	8151 Sok No:10, Manavgat	3143988	3677013	5	9
+Toros Devlet Hastanesi	Yeni Mah. Cemal Paşa Cad, Mezitli	3453775	3675634	5	9
+Karataş Devlet Hastanesi	Karataş Sokak 2	3538205	3658829	6	9
+Yücelen Hayvan Hastanesi	Uğur Mumcu Cd. no:42/A, Buca	2717133	3838655	33	9
+Menemen Devlet Hastanesi	1249. Sokak 11, Menemen	2708743	3860695	6	9
+Tınaztepe Hastanesi Torbalı	Aydın Caddesi 336/1, Torbalı	2733693	3820757	5	9
+Karşıyaka Göz Hastanesi	Bostanlı, Caher Dudayev Blv No:71, Karşıyaka	2708449	3847228	33	9
+Aliağa Devlet Hastanesi	Rumeli Cd. No:7, Aliağa	2697614	3878705	5	9
+Burhaniye Devlet Hastanesi	Ali Kemal Deveciler Blv. No:276, Burhaniye	2696530	3949763	5	9
+Ümraniye Devlet Hastanesi	Adem Yavuz Caddesi 64, Ümraniye	2910213	4103231	5	9
+Özel Sağlık Hastanesi	Işılay Saygın Sokağı no:23, Konak	2714913	3843248	5	9
+Bandırma Devlet Hastanesi	Bandırma	2793524	4033924	5	4
+Pegasos Hayvan Hastanesi	Üniversite Cd. No: 79/1, Bornova	2718556	3844481	33	9
+Biga Kombi Hastanesi	Çeşme Sokaği No:27/a, Biga	2724293	4022892		9
+Akhisar devlet hastanesi	8f3f6540ca9bc41, Köprübaşı	2838926	3874006	5	4
+Egegoz Goz Hastanesi	Cumhuriyet Cd. No:74/A, Şehzadeler	2743548	3861886		9
+Çine Devlet Hastanesi	Adnan Menderes Blv, Çine	2806010	3760759	5	9
+Kırkağaç Devlet Hastanesi	No:1 58. Sokak, Kırkağaç	2767493	3911245	5	9
+Yatağan Devlet Hastanesi	Yatağan	2813887	3733821	5	4
+Yatağan Devlet Hastanesi	Atatürk Mah. Mustafa Kemal Atatürk Bul.. No:82, Yatağan	2815842	3735282		9
+Medigün Akhisar Hastanesi	374. Sokak 2, Akhisar	2783440	3892848	6	9
+Salihli Can Hastanesi	Avar Caddesi 123, Salihli	2816177	3847883	6	9
+Demirci Devlet Hastanesi	Demirci, MANİSA	2864190	3902773		9
+Eşme Devlet Hastanesi	Gülmezoğlu Cd. No:106, Eşme	2898967	3839614	5	9
+Guney Entegre Hastanesi	20460 Güney Yeni Mahalle	2906496	3815912	6	9
+Sındırgı Devlet Hastanesi	Sındırgı	2817690	3924613		4
+Dörtçelik çocuk Hastanesi	Nilüfer	2891939	4021929		4
+Mustafakemalpaşa Devlet Hastanesi	Kır Yolu Sok No:6, Mustafakemalpaşa	2836356	4002936	5	9
+Nev Anadolu Hastanesi	Acar Sokak, İzmir Yolu Cd No:105, Nilüfer	2897553	4021102	5	9
+Özel Medicabil Hastanesi	Mudanya Yolu, Küre Sokak 1/A, Nilüfer	2897899	4023354	5	9
+Retina Göz Hastanesi	Sanayi Cd. No:171, Osmangazi	2898444	4023007	5	9
+Medicana Bursa Hastanesi	İzmir Yolu Cd No: 41, Nilüfer	2899854	4021162	5	9
+Orhaneli Devlet Hastanesi	Zafer Caddesi 15, Orhaneli	2898685	3991032	5	9
+Akademi Hayvan Hastanesi	Mihraplı Cd. No:12, Nilüfer	2899467	4020635	33	9
+Bezmialem Dragos Hastanesi	Kennedy Cad No: 16, İstanbul	2913744	4090971		9
+Özel Denipollife Hastanesi	Merkezefendi Mahallesi, 29 Ekim Blv. No:156	2905662	3777883	5	9

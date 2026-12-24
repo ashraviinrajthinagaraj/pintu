@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_53_78 3_65_79 3_57_81 3_58_81 3_64_75 3_61_73 3_57_82 3_53_79 3_55_75 3_67_82 3_81_74 3_69_73 3_82_75 3_52_81 3_53_81 3_55_82 3_53_83 3_56_73 3_57_73 3_59_72 3_61_77 3_54_77 3_56_76 3_54_83 3_83_75 3_56_75 3_63_81 3_54_76 3_80_75 3_78_75 3_74_74 3_72_82 3_57_76 3_55_80 3_58_80 3_59_80 3_74_79 3_58_73 3_57_80 3_58_82 3_74_82 3_81_77 3_59_81 3_76_76 3_86_76 3_60_72 3_62_73 3_70_74 3_54_81 3_72_72 3_56_80 3_72_73 3_73_75 3_63_73 3_64_72 3_65_72 3_64_73 3_67_72 3_66_73 3_68_73 3_54_75 3_54_74 3_60_79 3_55_79 3_61_75 3_84_77 3_58_75 3_54_79 3_54_80 3_54_78 3_82_82 3_82_79 3_55_77 3_55_74 3_55_76 3_55_78 3_56_74 3_57_78 3_58_78 3_56_78 3_56_79 3_59_74 3_55_81 3_57_75 3_64_83 3_54_82 3_56_82 3_79_81 3_55_83 3_68_77 3_65_80 3_69_81 3_58_74 3_60_75 3_61_74 3_60_74 3_63_74 3_63_75 3_68_76 3_70_77 3_65_75 3_58_77 3_77_74 3_60_76 3_59_78 3_59_76 3_59_79 3_58_79 3_62_77 3_61_79 3_62_78 3_60_78 3_62_76 3_63_76 3_64_79 3_64_78 3_60_77 3_64_77 3_65_76 3_66_74 3_67_74 3_68_75 3_69_74 3_68_74 3_70_73 3_67_76 3_69_75 3_69_77 3_64_82 3_69_76 3_70_76 3_71_77 3_71_74 3_71_73 3_68_78 3_67_79 3_69_79 3_81_81 3_70_79 3_70_78 3_72_74 3_66_79 3_73_81 3_75_81 3_59_82 3_60_81 3_61_81 3_64_80 3_66_80 3_68_80 3_67_81 3_71_81 3_61_82 3_62_82 3_63_82 3_65_82 3_62_81 3_66_81 3_68_82 3_76_81 3_70_82 3_70_80 3_71_72 3_73_72 3_74_73 3_71_75 3_87_75 3_73_80 3_71_83 3_73_74 3_81_75 3_75_75 3_73_82 3_73_76 3_74_76 3_70_81 3_73_79 3_74_77 3_66_82 3_75_73 3_75_74 3_76_75 3_77_75 3_78_77 3_79_74 3_79_79 3_70_84 3_69_82 3_71_82 3_80_77 3_77_79 3_78_81 3_78_80 3_79_80 3_78_79 3_77_82 3_78_82 3_79_82 3_84_82 3_75_82 3_80_80 3_80_81 3_81_82 3_80_82 3_82_76 3_83_76 3_83_77 3_82_77 3_84_76 3_83_74 3_84_74 3_85_77 3_87_77 3_86_78 3_86_79 3_85_79 3_87_79 3_88_79 3_85_76 3_86_77 3_83_81 3_86_81 3_83_82 3_88_75 3_85_82
+KolejIN	2800. Cadde No:5/B, Gölbaşı	3277619	3982326	24	9
+Koluman	Ankara Caddesi 201, Gölbaşı	3280563	3974264	33	9
+Koluman	Ehlibeyt Mahallesi, Mevlana Blv. No:199, Çankaya	3281332	3988947	33	9
+AÇI Koleji	Türkel Minibaş caddesi, 9. Sk. No:3, Ayvalık	2672326	3932476	10	9
+Kolin Hotel	Atatürk Cd. No:2, Çanakkale	2640612	4011258	4	9
+Bahçeşehir Koleji	Tuna Cd. No:107 -109, Afyonkarahisar	3058633	3876166	10	9
+Doga Koleji	3. Avcı Sokak 2, Osmangazi	2898047	4024902	10	9
+Doğa Koleji	4. Cd. No:3C, Küçükçekmece	2877472	4104956	10	4
+Doğa Koleji	SİNAN DERNEK, Edebali Cd. No;67, Tuzla	2929659	4085939	10	9
+Enerji Koleji	Kırçiçeği Cd. No:07320, Kepez	3073995	3694637	10	9
+Koleksiyon Mobilya	Hacı Osman Bayırı Cd. No:25, Sarıyer	2903150	4115088	33	9
+Sinav Koleji	200/17. Sk. No:45-47, Buca	2717486	3837078	10	4
+Basari Koleji	3134. Sk. No:18/Z01, Manavgat	3141069	3679824	10	4
+Bati Kolejİ	Sorgun Mah. Hüseyin Avni Cad. Nu:93/Z1, Manavgat	3143533	3677700	11	9
+Rota Koleji	Refik Cesur Caddesi 32, Gaziemir	2713387	3832988	10	9
+Okyanus Koleji	Atakent 230. Sokak Soyak Olimpiakent Sitesi No:1, Küçükçekmece	2877982	4104523	10	9
+Kupkok Kolej	Sevgi Sk. No:6, Nilüfer	2889673	4022219	10	9
+ERA Koleji	Hacer Hanım Sk. No:11, Bahçelievler	2886516	4099746	10	9
+Aka Koleji	Öğretmenler Cd. No:15, Süleymanpaşa	2755803	4098412	10	9
+Aka Koleji	Radyum Sk. No:21, Bahçelievler	2886314	4100665	10	9
+Vildan Koleji	Stad Cd. No:59, Merkezefendi	2905648	3781381	10	9
+Kültür Koleji	Nilüfer Sk. No:2 D:1, Bakırköy	2884485	4099013	10	9
+Florya Koleji	Florya Caddesi 11, Bakırköy	2879348	4098123	10	9
+Kolici.com İstoç	2432. Sokak No:115, Bağcılar	2882297	4106676	33	9
+AREL Koleji	Selahattin Pınar Sk. No:3, Bahçelievler	2882425	4101864	10	9
+Çizgi Koleji	Dr. Cemal Kozanoğlu Cd No:95, Silivri	2827549	4106901	11	9
+mavigün koleji	Mehmet Akif Cd. No : 163, Gaziosmanpaşa	2889224	4108229	10	9
+Cent Koleji	Şalcıkır Cd. No: 94, Sarıyer	2904146	4114227	10	9
+Etkin Kolej	Balsu Blv No:2/1, Odunpazarı	3057190	3975787	11	9
+Cagfen Koleji	Aydınlar Sk. No:46, Tepebaşı	3045384	3978676	10	9
+Büyük Kolej	Bağlar Cd. No:184, Çankaya	3287176	3990332	10	9
+Yenisen Koleji	Küçük Bölcek Cd, Aksaray	3399858	3837962	10	9
+Anadolu Koleji	Ülkü Sokak 9, Melikgazi	3549469	3870938	10	9
+Adana Koleji	Nursultan Nazarbayev Blv No:15, Seyhan	3531618	3702248	10	9
+Onur Koleji	İnönü Mahallesi 1777. Cadde, Batıkent Blv. No: 11, Yenimahalle	3272234	3995493	10	9
+Koliba Cafe	Karanfil Sk. 38/A, Çankaya	3285544	3991647	2	9
+Mesafe Koleji	Uludağ Caddesi 18, Kestel	2919974	4019290	11	9
+Çevre Koleji	19 Mayıs Mahallesi, Çevre Sk. No:2, Kadıköy	2908225	4097632	10	9
+Koliva Bilgisayar	Marmara Cd. 9 B, Ümraniye	2909621	4102281	33	9
+Yükselen Koleji	Özal Bulvarı No:30, Pursaklar	3291424	4004118	10	9
+Kolağası Otel	İnönü Cd. No:97, Çorum	3495002	4054375	4	9
+Kolağası Konak	Hükümet Sk. No:2, Safranbolu	3269193	4124556	4	9
+Keşan Bahçeşehir Koleji	Dumlupınar Cad No:11, Keşan	2665585	4084003	10	9
+Nevzat Kahraman Koleji	Keşan	2665045	4084369	10	4
+Ortaca Çözüm Koleji	410. Cadde 45, Ortaca	2877733	3685236	10	9
+Antalya Birey Koleji	Termesos Blv. No:55, Muratpaşa	3073435	3690357	10	9
+Öztürk Kolcuoğlu Restaurant	Kaleyolu Cd. No:74, Alanya	3199595	3653931	1	9
+Güney Gelişim Koleji	Gökçebelen Mahallesi, Yenişehir	3454690	3679932	11	9
+Yenişehir Merkez Koleji	19. Cadde No:56, Yenişehir	3455391	3680617	10	9
+Lisan Fen Koleji	İstemihan Talay Cd. No:2/A, Yenişehir	3455568	3678226	10	9
+Güzelbahçe Doğa Koleji	Kahramandere Mithat Ünal Caddesi, 784. Sk. No: 2, Güzelbahçe	2688076	3835368	10	9
+Bodrum Bahçeşehir Koleji	Kavaklı Sarnıç Caddesi No:26, Bodrum	2739536	3704006	10	9
+İzmir Şehir Koleji	Erdem Cd. No: 76, Buca	2717779	3838601	10	9
+Karşıyaka Sınav Koleji	Anadolu Cd. Balatçık Mevkii No:1325, Çiğli	2704281	3851498	10	9
+Bergama Doğa Koleji	Dumlupınar Caddesi 110B, Bergama	2716351	3909993	10	9
+MOD Koleji Bodrum	Sadi Irmak Cd. No:32, Bodrum	2740921	3703565	10	9
+Ödemiş Sınav Koleji	Kirazyolu Cad No:7, Ödemiş	2800157	3822495	10	9
+Soma Açı Koleji	Açı Koleji, Rüzgar Sk. No:13 D:45500, Soma	2763000	3918242	10	9
+Akın Ertürk Koleji	2071. Sokak 4, Bandırma	2794026	4035533	10	9
+Balıkesir Sınav Koleji	225. Sk. No:58, Karesi	2788940	3967044	10	4
+Bursa Fen Koleji	19 Mayıs Mah. Meyan Sok. No:4, 100. Yıl Metro İstasyonu Karşısı, Nilüfer	2889628	4022223	10	9
+Bursa Çözüm Koleji	Alaaddinbey Mahallesi İzmir Yolu Atilla Tatveren Caddesi No:24, Nilüfer	2890490	4021293	10	9
+Özel Altınşehir Koleji	Tutku Caddesi 1, Nilüfer	2892477	4021984	10	9
+TED Denizli Koleji	Saruhan Mahallesi 1/1 Sokak No:5/A No:5/A 1, Merkezefendi	2897960	3779125	10	9
+Avcılar Doğa Koleji	Zakkum Sokak 13, Avcılar	2871247	4099583	10	9
+TED Atakent Koleji	221. Sk No:17, Küçükçekmece	2876251	4105063	10	4
+Sinerji Kız Koleji	Bahçetepe Hobi Bahçeleri Üstü Kayaşehir, Mahallesi, Başakşehir	2877021	4110022	10	9
+Beykent Okyanus Koleji	"Okyanus Koleji Beykent Kampüsü, Deniz Aktaş Cad, Beykent", Beylikdüzü	2862883	4099154	10	9
+Modern Eğitim Koleji	Deniz Aktaş Caddesi 18, Beylikdüzü	2863477	4098695	10	9
+Ozel Akasya Koleji	Molla Gürani Mahallesi Molla Gürani Caddesi, Fındıkzade Sok. No:37, Fatih	2894206	4101324	10	9
+Saray Koleksiyonlari Muzesi	Dolmabahçe Cd, Beşiktaş	2900414	4104126	21	9
+TED Üsküdar Koleji	Engin Cd. No:29, Üsküdar	2907175	4105621	10	9
+Antalya Toplum Koleji	Palmiye Cd. No 10/A, Döşemealtı	3064556	3701868	10	9
+TBE Bucak Koleji	Alparslan Türkeş Bulvarı No:268-270/1, Bucak	3055777	3744851	10	9
+Kolejist - Torch Tarabya	Adnan Kahveci Caddesi 140, Sarıyer	2904985	4112962		9
+Isparta Bahçeşehir Koleji	Turan Mahallesi Şehit Üsteğmen Kemal Karabaş, Eski Sümerbank) Caddesi, Isparta	3055397	3775827	10	9
+Konya Boğaziçi Koleji	Denizli Sk. No:76, Selçuklu	3247087	3788795	10	9
+Anka Bilim Koleji	Kızılcaşar Mah, 4200. Cad No:39/G, Gölbaşı	3271160	3980313	11	9
+Adana Doga Koleji	84033. Sokak, Çukurova	3525825	3703444	10	9
+Ankara Sınav Koleji	2080. no:, 1257. Sk, Çankaya	3273939	3991041	10	4
+Ideal Egitim Koleji	Yenidoğan Mh. 6136. Sok, Toki Küme Evleri No : 1, Talas	3555149	3870667	10	9
+Era Teknik Koleji	Esentepe Mah Milangaz Caddesi, Aydos Sk. No:15, Kartal	2919799	4090491	10	9
+Migros - Kolej Şubesi	Kültür, Libya Cd. No: 11/B, Çankaya	3286286	3992025	17	9
+Doga Koleji Yakacık	Takdir Sokak 34, Kartal	2922624	4091185	10	9
+TED Rönesans Koleji	Kaptan Rıfat Sk. No:13, Maltepe	2911969	4095453	10	9
+Üsküdar Sınav Koleji	MEHMET AKİF ERSOY CAD. BOSNA BULVARI NO:61 ÜSKÜDAR / İSTANBUL (ASYA	2907882	4103516	10	9
+Doğa Koleji Çekmeköy	Üsküdar Cd. No: 65 - 69, Çekmeköy	2916182	4103624	10	9
+Kahramankazan Kocatepe Koleji	Fevzi Çakmak Caddesi 51, Kahramankazan	3267420	4019733	10	9
+Sakarya Teksen Koleji	Eyüp Sultan Caddesi No:50/A, Serdivan	3035412	4078812	10	9
+Ordu Bahçeşehir Koleji	Kazım Türkmen Cd. No:203, Altınordu	3796176	4098071	10	9
+Özel Güneş Koleji	Adnan Menderes Mahallesi 89.Sokak No:57, Güneş Koleji, Palandöken	4124512	3988588	10	9
+TED Van Koleji	2901, Erciş Yolu No: 372, Van	4331905	3855280	10	9
+Van Bahçeşehir Koleji	Van, Edremit	4334586	3846802	10	9
+Özel Çeşme Bilgiç Koleji	3092. Sk, Çeşme	2630949	3833201	10	4
+Dr. Özge Kolkesen Şahin	Mustafa Muğlalı Cad. Çavuşoğlu Apt, No:50/2, Marmaris	2826521	3685408	6	9
+Marmaris Çağdaş Bilim Koleji	245. Sokak 38, Marmaris	2826672	3686046	10	9
+MEV Ozel Guzelbahce Koleji	Müzeyyen Senar Cd. No:42, Güzelbahçe	2688487	3836550	10	9
+İYTEV Yücel Tonguç Koleji	No:11, 3037. Sk, Urla	2682249	3836298	10	4
+İzmir Bahçeşehir Koleji Anaokulu	Kazımdirik Mahallesi 364 Sok. No:21 D:21/A, 364/1. Sk. No:1, Bornova	2720108	3844492	10	9
+Mektebim Koleji Bornova Kampüsü	1237/4 sokak no:2 Naldöken mah, Bornova	2725657	3845944	10	9
+Muğla Teknoloji ve Kültür Koleji	37 Nolu Sok No:4, Menteşe	2836811	3719851	10	9
+Güler Koltuk Döşeme ve Tamir	Dereboyu Cd. No:11, Başakşehir	2875027	4106551		9
+Murat Kölük Primary School	Yaşar, 1. Kemal Sk. No:2, Bakırköy	2878796	4098478	10	9
+Özel Sultan Fatih Koleji	Yahyazade Sk. No:7, Fatih	2894385	4102795	10	9
+Doğa Koleji Çamlıca Kampüsü	Kısıklı Mah. Alemdağ caddesi, Çamlıca Tepesi yl No:39, Üsküdar	2906863	4102238	10	9
+Era Koleji Gaziosmanpaşa Kampüsü	Eski Edirne Asf. No:44, Gaziosmanpaşa	2890535	4105898	10	9
+Biltes Koleji Gokturk Kampusu	Belediye Cd. No:15, Eyüpsultan	2888609	4117947	10	9
+Özel Konya Formkampüs Koleji	Selçuklu, İsmail Kaya caddesi, Sille parsana Mahallesi, Şehit Celal	3246955	3794104	10	9
+Eskişehir Özel Şehir Koleji	Ender Sk No:33, Odunpazarı	3055523	3973367	10	9
+Bahçeşehir Koleji Kütahya Kampüsü	Dumlupınar Mahallesi Afyonkarahisar Yolu Bulvarı, 69. Sokak No:51, Kütahya	3002328	3940981	10	9
+Mektebim Koleji Karaman Kampüsü	Esentepe Mah. No:202/B Çakırbağ Köyü, Karaman	3314334	3717036	10	9
+Adana Gündoğdu Koleji (AGK)	Turgut Özal Bulvarı 21/1, Çukurova	3527284	3704856	10	9
+Dr Özgür Koldaş Polikliniği	Tunalı Hilmi Cd. No:88 D:114, Çankaya	3286050	3990536	6	9
+Sınav Koleji Doğu Kampüsü	Çavuşoğlu Sk. No:1, Kestel	2919788	4019888	10	9
+ERA Koleji Pendik Kampüsü	Şht. Fethi Cd. No:20, Pendik	2923386	4088332	10	9
+Pendik Rasyonel Teknoloji Koleji	E-5 Yanyolu No:12, Pendik	2924176	4088557	10	9
+Bahçeşehir Koleji Ataşehir 2	Kibele Evleri, Yanı Site Atay Caddesi, Soyak Yenişehir Palmiye Evleri, Ümraniye	2910880	4100806	10	9
+Dragos Amerikan Kültür Koleji	Piri Reis Cd. No:2, Maltepe	2914283	4091616	10	9
+HKC Çocuk Koleji Anaokulu	Yurtyapan Sk. No:22, Darıca	2935260	4078647	10	9
+Mektebim Koleji Gebze Kampüsü	Yeni Bağdat Cd. No:273, Gebze	2939993	4079615	10	9
+Ataşehir Oxford Doğa Koleji	3. Cadde 6, Ataşehir	2913605	4099159	10	9
+Mektebim Koleji Çekmeköy Kampüsü	Cumhuriyet Cd. No:2, Çekmeköy	2922155	4102278	10	9
+Eryaman Rasyonel Teknoloji Koleji	Prof. Dr. Necmettin Erbakan Cd No:13, Etimesgut	3260770	3996593	10	9
+Bahçeşehir Koleji Sivas Kampüsü	Esenyurt Mah, Sivas	3699882	3969763	11	9
+Ozel Malatya Bahcesehir Koleji	Aslanağı sokak, Yeşilyurt	3827726	3831521	10	9
+Bahçeşehir Koleji Şanlıurfa Kampüsü	606. Sokak No:11, Karaköprü	3881464	3723767	10	9
+Bahçeşehir Koleji Doğubayazıt Kampüsü	Karataş Sokak 21/10, Doğubayazıt	4408706	3955865	10	9
+Bursa Buyuk Kolej Camlica Kampusu	Mert Sk. No:4, Nilüfer	2898055	4019528	10	9
+Avcılar Murat Kölük Devlet Hastanesi	Yeni Yuva Sk. No:4, Avcılar	2873147	4098461	5	9
+Bahçeşehir Koleji Bosphorus City Anaokulu	İstanbul Caddesi 54, Küçükçekmece	2875981	4105101	10	9
+Adanalı Hasan Kolcuoğlu Kebap Çiğer	Prof dr ahmet taner kışlalı mahallesi, 2852. Sk. No:2, Çankaya	3268796	3987099	1	9
+Doga Koleji Ankara Baglica Kampusu	Bağlıca Blv. No: 69, Etimesgut	3263749	3989690	10	9
+Doga Koleji Ankara Batikent Kampusu	Kent Koop. Mah. 1868 Sok. No: 11 (Andora İş Merkezi karşısı), Yenimahalle	3270918	3996547	10	9
+Bahcesehir Koleji Mus 1071 Kampusu	Bahçeşehir Koleji, Muş	4149497	3874729	10	9
+Özel Adem Ceylan Final Teknik Koleji	Yıldırım Cd. No:2, Gebze	2943285	4083522	10	9
+İTÜ Eta Vakfı Ordu Doğa Koleji	Turnasuyu, Gülyalı	3799696	4097712	10	9
+Saraçlar Tır Kamyon Çekici Oto Koltuk Döşeme İmalatı	Uzman Sanayi Sitesi, Selçuklu Cd. No: 204/A	3252361	3793721	33	9
+Kolburano's	6019. Sokak 3, Çeşme	2641805	3831501	1	9
+Bahcesehir Koleji	Hürriyet Mah. Namık Kemal Cad, 9. Sk. No:11, Dalaman	2880610	3677481	10	9
+Bahçeşehir Koleji	2147. Sk. No:1, Güzelbahçe	2687298	3834635	10	4
+Bahçeşehir Koleji	Çanakkale Asfaltı Cd. No:53, Menemen	2705360	3856973	10	9
+Bahçeşehir Koleji	96 sokak no:77, Salihli	2808794	3847754	10	9
+Bahçeşehir Koleji	Babaeski Yolu No:77, Kırklareli	2721496	4171729	10	9
+Bahçeşehir Koleji	Simpaş, Çankaya	3271106	3982993	10	9
+Antalya Koleji	331. Sokak 6/8, Muratpaşa	3066880	3689949	10	9
+Koleksiyon Mobilya	2719. Cad. No: 14, Etimesgut	3267595	3989362	33	9
+Koleksiyon Mobilya	Atatürk Caddesi 97A, Seyhan	3532104	3700302	33	9
+Sınav Koleji	İzmir Yolu Cd No:388, Nilüfer	2890399	4021561	10	9
+Yedibilim Koleji	54. Sk. No:17, Alanya	3204150	3653623	10	4
+Cebir Koleji	5321. Sk, Akdeniz	3463077	3680632	10	4
+FARK Koleji	Hatipler Yol Kavşağı, Manavgat	3140932	3679685	10	9
+Rota Koleji	9241. Sk. No:8, Karabağlar	2710290	3839081	10	4
+Tekfen Koleji	342. Sk. No:20, Gaziemir	2713585	3833383	10	4
+Bilimsev Koleji	16009. Sokak No:8, İzmir	2681205	3830236	10	9
+Koltuk Hastanesi	Hacı Yunus Koç Cami, Doğan Taşdelen Blv. No:38/A Altı, Çankaya	3270564	3989877	33	9
+Kolektif Akademi	265/8. Sk. 19/A-B, Buca	2716230	3837843	24	4
+AY Koleji	1058. Sokak 40, Gaziosmanpaşa	2889352	4107853	10	9
+İzfen Koleji	10001. Sk, Menemen	2703289	3854060	10	4
+Turuncu Koleji	İzmir Aydın Cd. No:171, Torbalı	2736488	3815760	10	9
+Boğaziçi Koleji	Süleyman Demirel Cd. No:125, Isparta	3054537	3778608	10	9
+Boğaziçi Koleji	Ahmet Arif Blv, Batman	4113627	3788660	10	9
+Öncü Koleji	6779/3. Sk No:1, 35570, Çiğli	2707625	3848771	10	4
+Okyanus Koleji	Meşrutiyet Caddesi 70, Avcılar	2870074	4098594	10	9
+MEV Koleji	Rafet Paşa Mahallesi 5372/1 Sok. No:1 Çamdibi, Bornova	2719843	3843734	10	9
+Mev Koleji	Basınköy Valikonağı Cad, Emre Sokağı No: 8, Bakırköy	2878084	4097942	10	9
+Hedef Koleji	Deniz Feneri Caddesi 19, Aziziye	4119997	3990930	10	9
+Kocaturk Koleji	Ankara Asfalti Uzeri, Turgutlu	2775839	3849583	11	9
+Akhisar Koleji	17 Süslü Sok, Akhisar	2778522	3889036	10	9
+Modeko Koltuk	12. Sokak, Karabağlar	2713674	3837439	33	9
+Üstek Koleji	Denizli Yolu No:420, Alaşehir	2851979	3836353	10	9
+Pusula Koleji	Çayırhisar Mah. İzmir Yolu 4. Km Ordu Donatım Okulu Karşısı, Altıeylül	2790468	3960622	11	9
+Uludağ Koleji	Nilüfer	2889808	4021569	10	4
+Uludağ Koleji	29 Ekim Mahallesi, Bursa	2953125	3716026	10	9
+Kolej 16	Ümit Kaftancıoğlu Cd. No:6A, Nilüfer	2890204	4021590	10	9
+Özgün Koleji	Atatürk Caddesi No:74, Osmangazi	2893834	4029442	10	9
+Ataevler Koleji	Çalı Kavşağı Üçevler Mahallesi Aysel Sokak No:28, Nilüfer	2895207	4021192	10	9
+Coffee Kolf	Bedri Rahmi Eyüboğlu Sk. No: 2 A, Kadıköy	2904214	4097804	2	9
+Odak Koleji	Toydemir Sokak 1, Silivri	2830720	4106702	10	9
+Odak Koleji	Toydemir Sokak 1, Silivri	2826230	4107127	10	9
+Oğuzkaan Koleji	Burnaz Cd. No:175, Avcılar	2871948	4098675	10	9
+Oğuzkaan Koleji	Şişhane Cd. No:4 / 1, Beylikdüzü	2862680	4099303	11	9
+Beyfen Koleji	Ergun Sk. No:4 34528, Beylikdüzü	2863372	4100998	10	9
+İlmek Koleji	428. Sk. No.6, Bağcılar	2885552	4103302	10	4
+Petek Koleji	Şamlar Mah, Kayaşehir, 30 Ağustos Cd. no:13/A, Başakşehir	2875192	4112551	10	9
+turkuaz koleji	Fetih Cd. No:8, Çatalca	2845373	4114775	10	9
+İlkem Koleji	Çatalca	2846212	4114890	10	4
+Bilgenç Koleji	94. Sokak 2, Sultangazi	2884926	4111195	10	9
+Sevinc Koleji	Tekel Cad, Kayapınar	4012943	3792428	10	9
+Çağlar Koleji	Hanımseti Sok. No:21, Üsküdar	2906924	4102142	10	9
+Bayrampaşa Koleji	Uluyol Cd. no:2, Bayrampaşa	2891109	4104534	10	9
+Devran Koleji	Devran Sk. No:17, Esenler	2887760	4105488	10	9
+Dimari Koleji	Ordu Cd. No:83A, Gaziosmanpaşa	2892051	4105807	10	9
+Teknobil Koleji	1201. Sk. No:1, Pamukkale	2921100	3769426	10	4
+Sistem Koleji	bayavşar sok, Beyşehir	3180050	3758020	10	9
+Gundogdu Koleji	Yeni Meram Cd. No:180	3244492	3786224	10	9
+Mis Koleji	Atılgan Sk. No:18, Selçuklu	3245678	3795050	10	9
+Ataçağ Koleji	Ilıman Sk. No:40, Odunpazarı	3053118	3977332	10	9
+Radyo Kolaylı	Süleyman Gönçer Caddesi 6, Afyonkarahisar	3054028	3875647		9
+Zafer Koleji	2716. Cadde No: 10A, Etimesgut	3267950	3989755	10	9
+Duru Koleji	Bağlıca Blv. No:1, Etimesgut	3265879	3989586	10	9
+Beysukent Koleji	Mutlukent Mah Angora Bulv, 2687. Sk No:7, Çankaya	3270705	3988408	10	9
+Büyük Kolej	30 Ağustos Cd. No: 61, Gölbaşı	3271445	3981921	10	9
+Akdeniz Koleji	Kıyıboyu Cad No:239, Seyhan	3529342	3700999	10	9
+Erkan Koleji	Balcalı Hastanesi Arkası Sarıçam	3537957	3709088	10	9
+Kayseri Koleji	Güllük mahallesi Yunus Emre Caddesi Göllü sokak, No:5, Melikgazi	3548193	3871896	10	9
+Istem Koleji	Melikgazi	3551247	3870830	11	4
+Gazi Koleji	Ali Suavi Sk. No:13, Çankaya	3284517	3993129	10	9
+Ayşeabla Koleji	1550. Cadde, Çankaya	3280723	3988215	11	9
+Tunafen Koleji	855. Cadde 6, Gölbaşı	3280888	3979930	10	9
+Çözüm Koleji	Muradiye Beldesi Fatih Cad. No:7, Rize	4054385	4094655	10	9
+Sağnak Koleji	Saadet Cd. No:7, Kocasinan	3550055	3873190	10	9
+Kavaklıdere Koleji	Atatürk Bulvarı 197, Çankaya	3285704	3990805	10	9
+Massfit Kolej	Cevher Sokak 6A, Çankaya	3286758	3992550	24	9
+Bilinç Koleji	Tıp Fakültesi Caddesi 165, Mamak	3289938	3992521	10	9
+Eğitmen Koleji	Yalıboyu Cd. No:54, Tuzla	2929109	4081955	10	9
+Fen Koleji	Halis Bey Sk, Tuzla	2929435	4081861	10	9
+Kolin Insaat	Horasan Sokak 14, Çankaya	3287239	3989832		9
+Bilimsel Kolej	Plevne Caddesi 44, Mamak	3288103	3994178	10	9
+Balkanlar Koleji	Çamlık Sk No:7, Pendik	2924525	4087894	10	9
+Özelsin Koleji	Ahmet, Ahmet Pembegüllü Blv. No:79/1, Gebze	2944210	4078942	10	9
+Pikare Koleji	Kocasinan Cd No:7, Ataşehir	2912005	4098204	10	9
+Bilgi Koleji	Yenişehir Mh. Yanyol Cd, Çağlayan Sk. No: 22, Ataşehir	2914162	4099556	10	9
+Bilgiçağı Koleji	Tavukçuyolu Cd No:66, Ümraniye	2915108	4100424	10	9
+Maltepe Koleji	Tınaztepe Sokak 4, Maltepe	2914869	4092433	10	9
+Nasuhbey Koleji	Sevindik Sk. No:8-10, Ataşehir	2909733	4098985	10	9
+Bilgecihan Koleji	Enes Sokak 2, Sultanbeyli	2926015	4097429	10	9
+Uçan Kolej	Eryaman, 700. sk, Etimesgut	3260172	3999187	10	9
+Mıknatıs Koleji	Etimesgut	3260750	3996769	10	4
+ABC Koleji	2. Cadde 4, Etimesgut	3261872	3997282	10	9
+NAR Koleji	2005 Sok Batıkent	3272245	3997434	10	9
+Turkuvaz Koleji	Mudurnu Caddesi 20/1, Bolu	3156475	4071098	10	9
+Biltem Koleji	1236. Sk. No:6, Keçiören	3285614	4001516	10	4
+Yükselen Koleji	Güldarpı Mh. 06760 Çubuk	3301672	4017493	11	9
+Atabey Koleji	Osmaniye	3623764	3704714	11	4
+Canik Koleji	Kocuklu Sokak 31, Terme	3717815	4114350	11	9
+Çamlıca Koleji	�İlköğretim Kampusü: Fahri Kayahan Kavşağı TSK lojmanları girişi /, Yeşilyurt	3826178	3834438	10	9
+Mercan Koleji	Mercan Eğitim Kampüsü, Saraybosna Caddesi No:20/1, Yeşilyurt	3823887	3831918	10	9
+Çağın Koleji	Movapark, Mardin Caddesi 416, Kızıltepe	4063858	3723973		9
+Candan Koleji	Alim Sk. No:5, Ortahisar	3971689	4099495	10	9
+Karadeniz Koleji	Soğuksu Mah.Ata Cad. No:6 Ortahisar/Trabzon	3972762	4100406	10	9
+Elitsen Koleji	Aziziye	4116529	3992016	10	4
+Bahcesehir Koleji Anaokulu	Yeni Sk No 261, Efeler	2777801	3784825	10	9
+TED Çanakkale Koleji	Armutlu Mevkii 19. Sokak No:1, Çanakkale	2637469	4007180	10	9
+Kesan Batı Koleji	Tekirdağ -Malkara yolu üzeri, Keşan	2663021	4086175	10	9
+Kesan Batı Koleji	Tekirdağ -Malkara yolu üzeri, Keşan	2662771	4085204	10	9
+Demre Bil Koleji	Demre	2997309	3624270	10	4
+Antalya Bilim Koleji	3818. Sk. No:4, Kepez	3065845	3690207	10	4
+Bahçeşehir Koleji Kampüsleri	Kasapçayırı Mahallesi 1017 Sokak No:4, Kumluca	3030286	3637493	10	9
+Özel Envar Koleji	1601. Sokak 28, Muratpaşa	3073857	3688591	11	9
+Cenap Düzgün Koleji	921. Sk. No:32, Muratpaşa	3073261	3688774	10	4
+Antalya Vizyoner Koleji	Kızılarık Mahallesi 2816 Sokak No: 1A/A, Muratpaşa	3071927	3691317	10	9
+Mavİ AkdenİZ Kolejİ	Düden Cd. No:42, 07210, Kepez	3071301	3694968	10	9
+Serik Sinav Koleji	Belek Cd. 69/1, Serik	3108029	3690663	10	9
+Anamur Sınav Koleji	Alparslan Türkeş Blv. No:248, Anamur	3283118	3606775	10	9
+Modern Erişim Koleji	Akbelen bulvarı Gözne (otoban) yolu Toroslar/MERSİN	3458952	3683446	10	9
+Ozel Icel Koleji	1731. Sk. No:15, Yenişehir	3460297	3679724	10	4
+Elit Koleji Manavgat	5044. Sk. No: 4, Manavgat	3143748	3678020	10	4
+Emkogsd Emlak Kolektif	Atatürk Blv. No:146, Menderes	2709251	3802190		9
+izmir_ozgurluk_koleji	Zafer mahallesi 800 sokak, Gaziemir	2710509	3833510	10	9
+Bademler Köyü Koleji	15003. Sk. No:21, Urla	2682899	3827805	10	4
+Tarsus Derece Koleji	2971. Sk. No: 11/A, Tarsus	3486123	3689969	10	4
+İzmir Dalton Koleji	Çanakkale Asfaltı Cd. No: 47/B, Menemen	2705957	3857277	10	9
+Karsıyaka Bahcesehir Koleji	Mavişehir, Karşıyaka	2706779	3847200	10	9
+Torbalı Doğa Koleji	4566/1. Sokak No:3, Torbalı	2736963	3813707	10	9
+TED Aliağa Koleji	Aliağa	2695317	3877863	10	4
+İzmir Bil Koleji	5500/3. Sk. No: 8, Bornova	2718269	3843140	10	4
+Özel Saygın Koleji	129/26. Sk No:4, Bornova	2725448	3846541	10	4
+Fen Bilimleri Koleji	21. Sk, Yunusemre	2732983	3864602	10	4
+MY Kolej Manisa	Mehmet Akif Ersoy Cd. No:71, Yunusemre	2738313	3862256	10	9
+Aydın Bil Koleji	Aydın, Efeler	2783914	3784077	10	9
+Aydın Bil Koleji	Aydın, Efeler	2784193	3784078	10	9
+Aydın Rehber Koleji	Mimar Sinan Blv. No:83/1, Efeler	2781230	3786012	10	9
+Nezihe Koloğlu İlkokulu	Saçlı Efe Sk, Kırkağaç	2767754	3910385	10	9
+Balıkesir Simya Koleji	Kırağlı Sk. No:9, Altıeylül	2788549	3964106	10	9
+Yeşilyurt Geleceğim Koleji	Sahil Yolu Cadddesi Yeşilyurt Spor Kulübü, Bakırköy	2884096	4096209	10	9
+Bandirma Doga Koleji	21001. Sk. No:14, Bandırma	2794076	4034033	10	4
+Bademli Bilfen Koleji	Hürriyet Sokak 33, Mudanya	2892706	4028351	10	9
+Sınav Koleji Bademli	Eski Mudanya Cd. No:6	2893148	4028403	10	9
+Muğla Sınav Koleji	15. Sk. NO: 7/1, Menteşe	2836209	3720556	10	4
+3GEN Kolej Kurs	İzmir Yolu Caddesi 115, Nilüfer	2897246	4021126	10	9
+Tekirdağ Bilgi Koleji	Fatih Sultan Mehmet Blv. No:32, Süleymanpaşa	2753664	4097895	10	9
+Modern Bursa Koleji	Konak Mh. Yıldırım Cd, Kartopu Sk. No: 7, Nilüfer	2898574	4020886	10	9
+Eryetenek Eğitim Koleji	Merkezefendi Mahallesi Ali Dartanel Caddesi, KZ/6. Sk. No:83	2905324	3777554	10	9
+Elit Grup Koleji	Erengül Sokak 6, Merkezefendi	2905701	3776945	10	9
+Özel istek koleji	732. Sk No:7, 20030, Merkezefendi	2903065	3778804	10	4
+Özel Haseki Koleji	Sanayi Sk. No:37, Avcılar	2870425	4099155	10	9
+Mimaroba Okyanus Koleji	Londra Asfaltı Cad., Damgacı Sok, Büyükçekmece	2854644	4101360	10	9
+Esenyurt Kavram koleji	Okurlar Cd. 46 C, Esenyurt	2869928	4102475	10	9
+Çağdaş Bilimler Koleji	2310. Sk, Küçükçekmece	2879729	4100787	10	4
+Bil Koleji Bahçelievler	Yeşilada Sk. No:53, Bahçelievler	2884900	4101548	10	9
+Era Koleji Florya	1, Akasya Sk. No:26/2, Küçükçekmece	2879425	4098925	10	9
+Beylikdüzü Kolan Hastanesi	Osmanlı Caddesi, Beylikdüzü	2862967	4100670	5	9
+İstanbul Bilim Koleji	Cihan Sokak 17, Küçükçekmece	2878570	4103703	10	9
+Güneşli Doğa Koleji	Yalçın Koreş Cd, Bağcılar	2881430	4102372	10	9
+Çorlu Açı Koleji	Ahmet Priştina Cd. No:36, Çorlu	2781712	4115026	10	9
+Kolektif Kütüphane Kafe	Nursel Açıkgöz apt, İstasyon Altı Cd. No:6/12, Kırklareli	2721175	4173165	2	9
+Gökkuşağı koleji girişi	1652. Sk. No:2, Esenyurt	2865134	4107339	10	4
+Bahçeşehir TAC Koleji	Turgut Özal Blv No:9, Başakşehir	2866237	4107578	10	9
+Arnavutköy Sınav Koleji	Bayraktepe Sk. No:2, Arnavutköy	2873116	4119188	10	9
+Beylikdüzü Key Koleji	Harbiye Caddesi 12, Beylikdüzü	2863134	4099271	10	9
+Fatih Sınav Koleji	Şeyhülislam Sk. No:28/1, Fatih	2892928	4102252	10	9
+Ünal Yılmaz Koleji	Osman Ağa Mahallesi Söğütlü Çeşme caddesi Bulvar İş Merkezi647113, Kadıköy	2902760	4099065	10	9
+Bayrampaşa Okyanus Koleji	Atışalanı Caddesi 2, Bayrampaşa	2891172	4103877	11	9
+Bayrampaşa Sınav Koleji	Abdi İpekçi Cd. No:82/1, Bayrampaşa	2891249	4104590	10	9
+Atakent Koleji Bayrampaşa	Özgür Sokak 5, Bayrampaşa	2891217	4103791	10	9
+Bil Koleji Kağıthane	Onaran Sk. no 11, Kağıthane	2897427	4108099	10	9
+Kolan International Hospital	Darülaceze Cd. No:14, Şişli	2898032	4106466	5	9
+Özel Yıldız Koleji	Akağaç Sokak 20, Beşiktaş	2901334	4108698	11	9
+Sarıyer Doğa Koleji	Sarıyer	2904764	4118932	10	4
+Özel Başak Koleji	Afacanlar Sk, Meram	3243042	3787984	10	9
+Denizli Gelişim Koleji	Saruhan Mahallesi 12200 Sokak Numara 2, Pamukkale	2912403	3778775	10	9
+Isparta Düşünür Koleji	102. Cadde 153, Isparta	3054141	3779403	10	9
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3058195	3775340	10	9
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3057489	3775472	10	9
+Safak Oncu Koleji	Karakuyu 1093 Sokak No:1, Uşak	2936805	3860875	10	9
+Gelisim Koleji Anaokulu	997. Sokak 36, Tepebaşı	3044559	3980286	10	9
+Emirdağ Yavuzoğlu Koleji	Eskişehir Caddesi Yeni Otogar Yanı, Emirdağ	3115963	3903080	10	9
+Boğaziçi Şehir Koleji	Eskişehir karayolu no 65, Kütahya	2996583	3942529	10	9
+Boğaziçi Şehir Koleji	Eskişehir Karayolu Bulvarı 68, Kütahya	3001052	3944857	10	9
+Akşehir Birey Koleji	Seyran mah. 33120 sok Tornacı Erol cumbul Saglik meslek lisesi karşısı, Akşehir	3143323	3835737	10	9
+Yeni Rota Koleji	Nilüfer Cd. No:75/A, Odunpazarı	3053970	3974361	10	9
+Germiyan Bilge Koleji	Zafer Caddesi 94, Kütahya	3004870	3939241	10	9
+Kırdar Bilgiören Koleji	Zafertepe Mah.1.OSB yolu. 9.Sokak No:72, Kütahya	3006452	3938970	10	9
+Ereğli Simya Koleji	Ereğli	3406734	3751824	10	4
+Angora Sınav Koleji	Mutlukent Mah. Yıldızlı Cad, Angora Evleri NO:2, Çankaya	3271380	3987990	10	9
+Beşgen VIP Koleji	Mutlukent Mahallesi 2073.Sokak, Ümitköy No:8, Çankaya	3270691	3989897	10	9
+Okyanus Koleji Adana	Adana-Mersin Otoyolu Batı Çıkışı, Çukurova	3517160	3703252	10	9
+Adana Cagla Koleji	84239. Sk. No:4, Çukurova	3525908	3704939	10	4
+Adana Yeni Kolej	ziyapaşa mah. Baraj cad 67005 sok, KOLEJ no:5, Seyhan	3532406	3701064	11	9
+Nevşehir Simya Koleji	Saklı Vadi Sokak 21, Nevşehir	3472525	3864495	11	9
+Yapracık Bil Koleji	4471. Cd No:12, Etimesgut	3253876	3983990	10	4
+Ozel Asiyan Koleji	Söğütözü Cd. No: 31, Çankaya	3280148	3991644	10	9
+Açılım Koleji - Cevizlidere	1246/1. Sokak 5, Çankaya	3281176	3988726	10	9
+Kırşehir Sınav Koleji	2434. Sokak No:13, Kırşehir	3415325	3917589	10	9
+Özel Kırşehir Koleji	Ortaköy Yol Ayrımı, Kırşehir	3419468	3911452	10	9
+Kayseri Bahçeşehir Koleji	Salkım Söğütler Caddesi 85, Melikgazi	3556158	3872627	10	9
+Data Koleji Bursa	Yunus Emre Bulvarı, Yunuslar Sk No: 1, Yıldırım	2910424	4020364	10	9
+Başarı NET Koleji	11 Eylül Blv. No:18/1, Yıldırım	2909254	4022025	10	9
+Bursa Bilim Koleji	Şüheda Cd A/10, Yıldırım	2909229	4021514	10	9
+Ugur Dagaslan Koleji	Anadolu Cd. No:122, Mamak	3291259	3992646	10	9
+Yeni Bilim Koleji	Tıp Fakültesi Caddesi 321, Mamak	3291034	3992615	10	9
+Yeni Bilim Koleji	609/1. Sk No:17, Mamak	3291362	3992706	10	4
+Selimoglu Koltuk ve Mobilya	Süleymaniye Mah., Babacan Cad. No:17, İnegöl	2948675	4009324	33	9
+Koleksiyonist Sanat Galerisi	Atpazarı Sk. No:7, Altındağ	3286470	3993745	33	9
+Jale Tezer Koleji	Açın Cd. No:7, Çankaya	3288100	3989900	10	9
+Karamürsel Birey Koleji	Amiral Cd. No:415, Karamürsel	2957408	4068750	10	9
+Karamürsel Sınav Koleji	Amiral Cd. No:312, Karamürsel	2957607	4068874	10	9
+Özel Atacan Koleji	Cemil Akdoğan Sokak 3, Kadıköy	2909747	4097092	10	9
+Şenol Kolcuoğlu Restaurant	Küçükyalı Sahil yolu Çınar Mah Küçükyalı, Turgut Özal Blv. No:75, Maltepe	2911134	4094077	1	9
+Gebze Hisar Koleji	1997. Sk. No.1, Gebze	2943847	4082225	10	4
+Ataşehir Okyanus Koleji	Hasgül Sokak 26, Ataşehir	2910083	4098917	10	9
+Adanalı Hasan Kolcuoglu	Trugo, 1. Terminal Caddesi 57, Yakutiye	4125156	3991176	1	9
+Boğaziçi DİMA Koleji	Şerifali Mah Turcan Cad. &, Kızkalesi Sk. No:14, Ümraniye	2914112	4099738	10	9
+Çekmeköy Sınav Koleji	Hoşbağ Sokak 2, Çekmeköy	2917564	4104759	10	9
+Doga Koleji Sancaktepe	Güzelbahçe Sokak 1, Sancaktepe	2922639	4098872	11	9
+Bilecik Açı Koleji	Şeyh Edebali Bulvarı No:68, Bilecik	2997586	4016996	10	9
+BATI KOLEJİ (Ankara)	Yenibatı Mahallesi, 5412. Cd No:170/1E, Yenimahalle/Ankara	3266469	3998014	10	9
+Özel Metod Koleji	Şht. Kaymakam Fatih Safitürk Bulvarı 126/1, Yenimahalle	3270270	3999834	10	9
+Batıkent Sınav Koleji	Turgut Özal Mahallesi 2209. Cad. 2297. Sk. No:1, Çakırlar /Batıkent, Yenimahalle	3270223	3999822	10	9
+Batıkent BİL Koleji	Batıkent, 2203. Sk. No: 5/B, Yenimahalle	3270011	3998890	10	9
+TED Kocaeli Koleji	Galip Erenoğlu Cd. No:10, Başiskele	2996502	4070951	10	9
+Açı Koleji Derince	Hürriyet Cd. No:325, Derince	2981046	4075642	10	9
+İlk Anahtar Koleji	Adnan Kahveci Cd. No: 14, Keçiören	3287902	3999469	10	9
+Keçiören Kavram Koleji	Şht. Hakan Turan Cd. No:24, Keçiören	3285853	3999991	10	9
+Çorum Doğa Koleji	Söğütlüevler Cd. No:4, Çorum	3494497	4056283	10	9
+VİP Selçuklu Koleji	985. Sk No:2, Yenimahalle	3277780	3998011	10	4
+Özel Anka Koleji	Profesör Doktor Sabahattin Zaim Bulvarı 62, Adapazarı	3036967	4079806	10	9
+Özel Anka Koleji	Profesör Doktor Sabahattin Zaim Bulvarı 62, Adapazarı	3039004	4077628	10	9
+Özel İzmit Koleji	Mızrak Sk. NO:12, İzmit	2995868	4076434	10	9
+My Kolej Karabük	Barış mah. 70. Sokak, Safranbolu	3267305	4124095	10	9
+Düzce Teknokent Koleji	Düzce	3117265	4083501	10	4
+TED Düzce Koleji	5615 Cd. No:360, Düzce	3118612	4081198	10	4
+İskenderun Simya Koleji	27. Sokak, Belen	3615046	3652835	10	9
+Bahcesehir Koleji Kutuphanesi	Belen	3614841	3653094	26	4
+Üstün Derece Koleji	İbrahim Karaoğlanoğlu Cd. No: 142, İskenderun	3615647	3655972	10	9
+Defne Koleji Okulları	E5 Karayolu Caddesi 166, Antakya	3618296	3626178	10	9
+Tekno kent koleji	akyar köyü, Osmaniye	3619588	3705597	10	9
+Mektebim Koleji TOKAT	Vali Zekai Gümüşdiş Bulvarı 38, Tokat	3652886	4033337	10	9
+Bafra Çözüm Koleji	Bafra	3592748	4154854	10	4
+Gençlerin Koleji Okulları	Musa Cevher Dudayev Bulvarı 11-13, Bafra	3591890	4156230	10	9
+özel atakum koleji	Siteler Cd. No:3, Atakum	3627180	4133565	10	9
+Samsun Sınav Koleji	899. Sk. NO:22, Atakum	3626176	4132828	10	4
+Gaziantep Sempati Koleji	22024. Sokak, Cemil Alevli Cd. No:60, Şehitkamil	3734800	3708103	10	9
+Gaziantep Lider Koleji	Adnan İnanıcı Caddesi 1, Şehitkamil	3732414	3703940	10	9
+Gaziantep Lider Koleji	Adnan İnanıcı Caddesi 1, Şehitkamil	3731567	3704672	10	9
+Taylan Doğan Koleji	68002. Cd. no 19, Şehitkamil	3732260	3709430	10	4
+Erbaa SINAV Koleji	Kelkit Sokak 5, Erbaa	3656893	4067325	10	9
+Mektebim Koleji Çarşamba	TOKİ Blokları, Kirazlık Çay mah. Değirmenbaşı Caddesi, Karşısı No:168, Çarşamba	3671402	4118251	10	9
+Özel Karaoglan Koleji	34004. Sk. No: 11/1, Afşin	3696852	3821745	10	4
+Sivas Batı Koleji	71-Güzide Sk. 7-11, Sivas	3699939	3969989	10	9
+Gözde Koltuk Döşeme	Hal Cd. Belediye Sitesi No:1, Kilimli	3184095	4149030	20	9
+Adıyaman Teknokent Koleji	Altınşehir mahallesi, 3080 Sokak No:2/1, Adıyaman	3822173	3774663	10	9
+Viranşehir Yıldızlar Koleji	özal mah.120.cadd.No:250, Viranşehir	3977343	3722687	11	9
+Elazığ Bahar Koleji	Malatya Cd. no: 148, Elazığ	3912525	3864447	10	9
+Mardin Kültür Koleji	Kültür Caddesi 17, Artuklu	4071527	3733017	10	9
+Diyarbakır Ortadoğu Koleji	Barış Mahallesi Talay Tepe Caddesi, Kayapınar	4012313	3791903	11	9
+Ted Diyarbakır Koleji	Fırat, 583. Sk. No:3, Kayapınar	4013098	3793848	10	9
+Ozel Basut Koleji	Adalet Cd. No:11, Batman	4112374	3789811	10	9
+Diyarbakır Hürriyet Koleji	Hürriyet Koleji, 593 Sk No:7, Kayapınar	4014939	3793109	11	9
+Namık Altaş Koleji	687. Sk. No:2, Altınordu	3789875	4097027	10	4

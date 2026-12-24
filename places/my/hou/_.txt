@@ -1,0 +1,401 @@
+#3_200_10 4_406_12 4_407_13 4_407_12 4_406_13 3_201_9 3_202_8 3_207_3 3_202_5 3_200_12 3_200_11 3_202_11 3_199_12 3_201_11 3_201_10 3_204_4 3_202_9 3_205_3 3_230_10 3_206_7 3_202_6 3_203_5 3_207_2 3_227_8 3_204_12 3_200_13 3_220_2 3_204_8 3_205_4 3_206_4 3_220_3 3_236_11 3_206_10 3_228_8 3_232_11 3_203_7 3_223_4 3_222_4 3_203_4 3_204_5 3_206_9 3_231_10 3_200_9 3_201_7 3_201_8 3_202_7 3_225_4 3_226_6 3_229_9 3_201_12 3_204_6 3_202_10 3_206_2 3_203_11 3_203_12 3_203_9 3_203_8 3_204_10 3_204_11 3_204_9 3_230_9 3_206_3 3_235_8 3_208_3 3_208_2 3_205_7 3_205_5 3_204_7 3_206_5 3_206_6 3_205_11 3_207_5 3_207_4 3_205_9 3_205_10 3_208_5 3_206_8 3_233_11 3_221_2 3_222_2 3_223_2 3_221_3 3_232_12 3_222_3 3_224_5 3_219_3 3_227_9 3_227_7 3_226_5 3_231_11 3_232_10 3_233_12 3_228_9 3_230_7 3_234_11 3_234_8 3_234_9 3_235_11 3_235_10 3_236_8 3_237_8 3_236_10 3_234_13 3_233_13 3_233_14
+The Brew House	Paragon Mall, 163D-1-31 & A3A, Gurney, Gurney Dr, George Town	10031096	543610	1	9
+The Brew House	Ground Floor No.6A&7A, Jalan USJ 10/1h, Subang Jaya	10158679	304835	1	9
+The Brew House	No. 27, Jalan Rodat 2/KU5, Kapar	10144308	308624	1	9
+The Brew House	Unit SPWG 002-003, Ground Floor, Sunway Pyramid West, Jalan PJS 11/15, Subang Jaya	10160494	307314		9
+The Brew House	29-G, Jalan Puteri 1/6, Puchong	10161730	302671	1	9
+The Brew House	16G, Jalan Kenari 8, Puchong	10162266	304692	1	9
+The Brew House	31, Jalan Batu Nilam 4, Klang	10143523	300760	1	9
+The Brew House	No. 1G, Jalan Flora 1/2 Bandar Rimbayu Flora, Jenjarom	10154630	293354	1	9
+The Brew House	Lot 2-01-01, Aurora Place, 1, Persiaran Jalil 1, Petaling	10167015	305395	1	9
+The Brew House	7 & 9, Jalan Kuchai Maju 11, Petaling	10168881	309025	1	9
+The Brew House	Lot No. LG-03A, LG-05 & LG-06, Lower Ground Floor, Jln Cheras, Kuala Lumpur	10173940	309305	1	9
+The Brew House	Unit V-02-01-03A, Sunway Velocity, Cheras, Jln Cheras, Kuala Lumpur	10172396	312882		9
+The Brew House	No.22, Jalan Pandan Indah 4/6	10175523	313046	1	9
+The Brew House	8-1 & 9-1 (GF, Pusat Komersial Anggun City, Jalan Anggun City 1, Rawang	10153577	331793	1	9
+The Smith House	Lot. 297, HSM. 772, Bandar, Padang Matsirat	9973081	635025	4	9
+Q House	4, Jalan Serampang, Johor Bahru	10376696	148387	2	9
+House of Hops	104, Jalan SS 24/2, Petaling Jaya	10161213	311352	1	9
+Chicken House	255 Upper Thomson Rd, Singapore	10383358	135342	1	9
+House of Grill	Jln Diplomatik, Putrajaya	10172470	294627	1	9
+House of Kambing	Jalan MAEPS 4/1, Seri Kembangan	10169920	297865	1	9
+In House Signature	47, Jalan Kuchai Maju, Petaling	10168941	308877	1	9
+House of Kendal	D-08-02, Level 2, Plaza Kelana Jaya, Jalan SS 7/13a, Petaling Jaya	10159867	309410	2	9
+Moontree House	No. 6, 1st Floor, Jalan Panggong, Bandar Kuala Lumpur	10169720	314196	2	9
+Open House	2, Jalan Stonor, Bandar Kuala Lumpur	10171693	315068	1	9
+The Hour Glass	Lot 2.40 - 2.41 Level 2, Shopping Mall, Pavilion KL, 168, Jln Bukit, Bandar Kuala Lumpur	10171393	314885	33	9
+The Hour Glass	320 Orchard Rd, Singapore	10383303	130502	33	9
+The Hour Glass	1 HarbourFront Walk,  01-24 to 27 VivoCity, Singapore	10382230	126409	33	9
+Muntri House	No 48, Muntri Street, George Town	10033562	542014	4	9
+Heritage House	1140, Lor 10, Bau	11013906	141024	1	9
+Carnarvon House	28, Lorong Carnarvon, George Town	10033521	541437	4	9
+Steak House	Ground Floor, 11-12, Jalan Permatang Gedong, Sungai Pasir	10048273	561317	1	9
+Hyatt House	G-2 Arcoris, 10, Jalan Kiara, Kuala Lumpur	10165202	316755	4	9
+Yun House	145, Jln Ampang, Bandar Kuala Lumpur	10171369	315832	1	9
+Cafe:In House	Unit 1-01, Mercu, 8, Jalan Cendana, Bandar Kuala Lumpur	10170502	315879	2	9
+Cozy House	Ampang Park Shopping Centre, 2-86/2-89, Jalan Ampang, Bandar Kuala Lumpur	10173723	316057	1	9
+Minang House	304 Orchard Rd,  02-66/67 Lucky Plaza, Singapore	10383379	130456	1	9
+Regency House	121 Penang Rd, Singapore	10384192	129962		9
+Euro House	51, Jalan Hussein, Ipoh	10108464	458911		9
+Sago House	37 Duxton Hl, Singapore	10384279	127849		9
+House of Hung	545 Orchard Rd, Singapore	10382999	130570	33	9
+Beaulieu House	Sembawang Park, Singapore	10383688	146338	16	9
+The Public House	42 Circular Rd, Singapore	10384927	128631		9
+The Ramen House	6 Short St, Singapore	10385036	130208	1	9
+McDonald's Hougang	Kovan City, 208 Hougang St 21, Singapore	10388638	135843	3	9
+Ohana House	34, Jalan Jawa, Melaka	10225063	219770	4	9
+Hougang Mall	Hougang Mall, 90 Hougang Ave 10, Singapore	10389385	137259	19	9
+Saturday House	55 Ubi Ave 3,  01-05, Singapore	10389722	133392	1	9
+The Baboon House	No. 89, Jalan Tun Tan Cheng Lock, Melaka	10224594	219573	3	9
+Dawn House	22, Jalan Repok, Sarikei	11152120	213187	2	9
+Dubin Art House	182 Persiaran Gurney, George Town	10030872	543972	4	9
+Royal Sporting House	9 Bishan Place 8 Shopping Centre, Singapore	10384921	135041	33	9
+Saigon House Cuisine	77, Jalan Sri Bahari, George Town	10033158	542155	1	9
+Houses Lightings Enterprise	No. 33-35, Jalan BPU 6, Bandar Puchong Utama	10161995	299121	33	9
+Zok Noodle House	Ground Floor, G07 & G13A, Pinnacle Sri Petaling Mall, Jalan Radin	10169416	306842	1	9
+Noble House Seafood	7 Jalan Temoh, Kapar	10144417	305126	1	9
+GO Noodle House	Unit 100.G.007, THE SCHOOL BY, 72A, Jln Profesor Diraja Ungku Aziz, Petaling Jaya	10163515	311774	1	9
+Kanna Curry House	29, Jalan 17/45, Petaling Jaya	10162982	311974	1	9
+AK Noodles House	Lot J2-12, Level 2, Johor Bahru	10376343	146196	1	9
+Cinnamon Coffee House	Lebuh Bandar Utama, Petaling Jaya	10161721	314777	1	9
+42 House Cafe	42, Jln Besar, Sepang	10171684	264252	2	9
+Luther House Chapel	37, Jalan SS 4c/5, Petaling Jaya	10160339	311111	9	9
+Maboro Steak House	9898 Jalan BBN 1/3H, Nilai	10179161	282082	1	9
+Basil Pasta House	21 Jalan Kuchai Maju 6, Petaling	10168594	308975	1	9
+Little Heritage House	23 Jalan 17/56, Petaling Jaya	10163799	312656	1	9
+Ah Gong House	29, Jalan Goh Boon Hong, Kuala Lumpur	10173605	308886	2	9
+Fish & Noodle House	77, Jalan SS 20/11, Petaling Jaya	10162901	313468	1	9
+Porkees Noodle House	3A-G, Jalan Perubatan 4, Pandan Indah	10175096	312816	1	9
+The Upper House Hotel	Vervea, Aspen Vision City, 22A, Jalan Vervea 10, 14110, Lebuhraya, Simpang Ampat	10044064	523992	4	9
+The Begins Western House	B1, 3732, 1, Lorong Selasih, Kulim	10053825	537684	1	9
+McDonald's Birch House	73, Jalan Dato Keramat, George Town	10032597	541293	3	9
+Komichi Tea House	6, Lebuh Clarke, George Town	10033116	542072	2	9
+Lekker Claypot House	121 Jalan Gan Chai Leng, Perai	10038853	538569	1	9
+The Public House KL	G7 & G8, The Sphere, Jalan Kerinchi, Kuala Lumpur	10166739	311025		9
+De Cafe & Rest House	35, Jalan Sultan Iskandar, Ipoh	10107802	459506	2	9
+Hermitage Boutique House	1196 & 1197, Lorong Merdeka 1, Taiping	10075131	484592	4	9
+The Brew House Taiping	No.30B, Jalan Peng Loong, Tupai	10074564	484994	1	9
+Wasalfa Rest House	Jalan Lintang, Jalan Khailani, Jeram	10131168	319678	4	9
+House Dental Clinic	G-15, RESIDENSI KEPONGMAS No.7, Jalan Metro Perdana Barat Taman, Batu	10164200	321989	6	9
+Tan Coffee House	Parking Masjid Al-Hidayah, Jalan J 9, Melawati	10175372	321283	2	9
+House of Peranakan Petit	42 Eng Hoon St, Singapore	10383437	128374	1	9
+Red House Seafood	392 Havelock Rd, Level 2 Grand Copthorne Waterfront Hotel Singapore	10383508	129039	1	9
+Red House Seafood	8 Raffles Ave.,  01-14 / 16 Esplanade Mall City Hall, Singapore	10385569	128936	1	9
+Angus Steak House	391 Orchard Rd,  04-25 Takashimaya Shopping Centre, Singapore	10383533	130280	1	9
+NUS Baba House	157 Neil Rd, Singapore	10383734	127722	21	9
+The Brew House Ipoh	10, Jln Dato Seri Ahmad Said, Ipoh	10108827	459995	1	9
+Siri House Dempsey	Dempsey Cluster (Tanglin Village), 8D Dempsey Rd, Singapore	10380938	130372		9
+The Roti Prata House	246 Upper Thomson Rd,  246 M 246, Singapore	10383423	135382	1	9
+Eastern House of Seafood	37 Jalan Peminpin, Mapex, Jln Pemimpin, B1-02, Singapore	10384085	134870	1	9
+White House Kopi	23, Jalan Bestari 1/2, Iskandar Puteri	10366633	148024	1	9
+Roxy Disc House	1 Coleman St,  03-41/42 The Adelphi, Singapore	10385126	129095	33	9
+Qi - House of Sichuan	8A Marina Blvd,  02-01, Singapore	10385445	127972	1	9
+Alex's Eating House	Beach Rd,  01-01 Chye Sing Building, 87, Singapore	10385669	129720	1	9
+QQ Noodle House	231 Victoria St, Singapore	10385499	129989	1	9
+Steakgrill Steak House	408 Ang Mo Kio Ave 10,  01-783, Singapore	10385455	136218	1	9
+Beerthai House Restaurant	155 Kitchener Rd,  01-01, Singapore	10385696	131008	1	9
+R.K. Eating House	1 Kensington Park Rd, Singapore	10386604	136449	1	9
+My Briyani House	1000 ECP,  01-04 Marine Cove, Singapore	10391293	130143	1	9
+MICRO red house	63 E Coast Rd,  01-06, Singapore	10390364	130525	33	9
+Wanton Noodle House	312 Bedok Road, Bedok Market Place (Simpang, Singapore	10394850	133097	1	9
+Hougang Swimming Complex	95 Hougang Ave 4, Singapore	10388708	137004	24	9
+The Nest House Malacca	No 7 Banda Hilir, Melaka	10225478	218907	4	9
+Sofea Guest House	6, Jalan Dahlia 4, Pasir Gudang	10390016	147587		9
+Saizeriya - Hougang Mall	90 Hougang Ave 10,  03-10/10A Hougang Mall, Singapore	10389380	137251	1	9
+Mamee Jonker House	46 & 48, Jalan Hang Jebat, Melaka	10224738	219598	2	9
+Cinnamon Pastry House	No. 4, Jln Idaman 1, Kluang	10331590	202804	33	9
+Yummy Rojak House	2437, Jalan Boulevard 2a/1, Miri	11401087	441571	1	9
+Lokka house 落腳處	Ground floor ,lot 66, 67 ,block D2, Jalan Saradise, Kuching	11036212	150427	2	9
+Food House Eatery	No.6, Bangunan Majid Mohammad, Simpang 235-7, Darussalam, Jalan Pasar, Bandar Seri Begawan	11491791	490159	1	9
+Hou Mei Yuen 好味园	Block F-G-6, P227 Jalan Bukit Gambir, Bayan Lepas	10028793	533533	1	9
+Xiang Yun Vegetarian House	12 Medan Kampung Relau, Bayan Lepas	10029417	533318	1	9
+Tong Seng Roasted House	8-G-1 & 8-1-1, I-Santorini, Jalan Seri Tanjung Pinang 1, Tanjong Tokong	10030791	545443	1	9
+Shanghai Ding House Of Dumplings	Blok H, 4-G, Persiaran Bayan Indah, Bayan Lepas	10030748	533607	1	9
+Sunset Valley Holiday Houses	Sunset Valley, Lot 2220, Jalan Makam Mahsuri, Ulu Melaka	9979519	634266	4	9
+Hing Ket Grill House	Kampung Jawa, Shah Alam	10147773	303183	1	9
+Restoran Penang Asam House	Summit, LG 31 & 32, Subang Jaya	10159353	306025	1	9
+Wong Zhi Noodle House	5, Jln Kenari 7, Puchong	10162173	304707	1	9
+Pun Chun Noodle House	10, Jalan Anggerik Vanilla Ac 31/Ac, Shah Alam	10153526	300579	1	9
+Choon Prawn Mee House	13 Jalan 20/14, Petaling Jaya	10162534	310687	1	9
+Blue Hour Tea house	Jalan Jalil Perkasa 14, Petaling	10167641	306205	2	9
+Little Jungle Coffee House	79, Jalan Rukun 4, Petaling	10168130	308800	1	9
+Thean Hou Temple Malaysia（雪隆海南会馆天后宫）	Thean Hou Temple, 65 Jalan Persiaran Endah, Bandar Kuala Lumpur	10168774	312194	9	9
+The Brew House BMC Mall	21 Jalan Temenggung 21/9, Cheras	10178764	305491	1	9
+Restaurant Jaipur Curry House	32, Jalan Tun Mohd Fuad 1, Kuala Lumpur	10162926	314126	1	9
+The Brew House Life Centre	G-06, Ground Floor, 20, Jln Sultan Ismail, Bandar Kuala Lumpur	10170844	315367		9
+Lim Kee Noodles House	210, Jalan Youth, Pandan Indah	10176358	313726	1	9
+Luk Yu Tea House	LG03, The Starhill, 181, Jln Bukit Bintang, Bandar Kuala Lumpur	10171402	314764	1	9
+Xing Fu Noodle House	97, Lorong Selamat, George Town	10032509	541730	1	9
+Jawi House Cafe Gallery	85, Lbh Armenian, George Town	10033660	541565	2	9
+Bao Teck Tea House	25, Lebuh Melayu, George Town	10033525	541330	1	9
+Sitiawan Dindings Tea House	Jalan Lumut, 1, Taman Sitiawan 2	10068916	421417	2	9
+Beato Steak House Bangsar	No. 24-1, Jalan Telawi 3, Bangsar Baru, Kuala Lumpur	10167088	313096	1	9
+Pak Enche's Coffee House	8, Jalan Pengkalan, Sungai Petani	10048776	564154	1	9
+Numeral Eight Curry House SDN BHD	No.8A, Jalan Lumpur, Off, Jln Tunku Abdul Rahman Putra, Alor Setar	10036174	612501	1	9
+STG Tea House Cafe	2 Jalan Taman Kinta, Ipoh	10109391	458795	2	9
+House of Patin Lipis di KL	No 5 , Jalan Liew Weng Chee, Off, Jalan Yap Kwan Seng, Bandar Kuala Lumpur	10171495	316456	1	9
+Miss Ellie Tea House	7, Jalan H 3, Melawati	10174454	322760	2	9
+Cameron aa Curry House	Jalan Besar, Tanah Rata	10137721	447050	1	9
+East Coast Coffee House	No 27, Pusat Perniagaan, Raub	10185612	379046	2	9
+Coco-Ro Learning House	Devonshire Rd,  01-01/02 20, Singapore	10383794	129823	10	9
+Tong Ah Eating House	35 Keong Saik Rd, Singapore	10384148	128013	1	9
+A-One Claypot House	B2-45 Hillion Mall Petir Road 678278,  17, Singapore	10376321	137826	1	9
+A One Claypot House	133 New Bridge Rd, Singapore	10384484	128521	1	9
+A-One Claypot House	Kallang Wave Mall, 1 Stadium Pl, Singapore	10387295	130347	1	9
+Shamrock Guest House II	23, Jln Dato Seri Ahmad Said, Ipoh	10108734	459985	4	9
+The Robertson House by The Crest Collection	1 Unity St, Singapore	10384229	129160	4	9
+Kushiya Japanese Grill House	3 Gateway Dr,  B2-K4 to K5, Singapore	10374265	133434	1	9
+SBCD Korean Tofu House	7 Wallich St, B1 - 01 / 02 Guoco Tower, Singapore	10384538	127702	1	9
+Zhong Pin Noodle House	163 Bukit Merah Central,  02-04, Singapore	10381723	128343	1	9
+Enjoy Eating House and Bar	30 Stevens Rd,  01-07, Singapore	10382830	131374	1	9
+Enjoy Eating House and Bar	383 Jalan Besar, Singapore	10385983	131314		9
+Nami Korean Grill House	18 Greenwood Ave, Singapore	10380681	133141	1	9
+House Of Traditional Javanese Massage	717 E Coast Rd, Singapore	10392270	131221		9
+Two Men Bagel House	103 Irrawaddy Rd,  01-04 Royal Square, Singapore	10384309	132074	33	9
+Two Men Bagel House	16 Enggor St,  01-12 Icon Village Altez, Singapore	10384435	127441	33	9
+Brew House Sports Bar	56 Sembawang Road,  01-01/02, Hong Heng Mansions, Singapore	10381824	140303	24	9
+Sembawang Eating House Seafood	500 Gambas Ave, Singapore	10382331	143450	1	9
+Chiew Kee Noodle House	30 Upper Cross St, Singapore	10384511	128413	1	9
+Chew Kee Eating House	8 Upper Cross St, Singapore	10384563	128372	1	9
+Hanjip Korean Grill House	3C River Valley Rd,  01 - 11 Clarke Quay, Singapore	10384595	129025	1	9
+Red House Seafood Nanyang	3C River Valley Rd,  01-02/03 CQ @ Clarke Quay, Singapore	10384593	129085	1	9
+Super Loco Customs House	70 Collyer Quay,  01-04 Customs House, Singapore	10385344	128246	1	9
+Blanco Prawn Noodle House	235 Jln Kayu, Singapore	10387293	139608	1	9
+Rice House Vegetarian 谷王栈粥大王	129 Geylang East Ave 1,  01-102, Singapore	10388826	131691	1	9
+Restoran Kassim Beriani House	1, Jalan Dedap 19, Johor Bahru	10380223	154151	1	9
+Chin Heng Noodle House	20 Marsiling Ln, Singapore	10377677	144353	1	9
+Anytime Fitness Hougang CC	35 Hougang Ave 3,  02-01, Singapore	10389237	136458	24	9
+MOS Burger (Hougang Mall)	90 Hougang Ave 10,  04-10 Hougang Mall, Singapore	10389373	137259	3	9
+Toast Box @ Hougang Mall	90 Hougang Ave 10, B1-26, Singapore	10389394	137239	2	9
+Layang Layang Guest House	26, Jalan Tukang Besi, Melaka	10224844	219608	4	9
+Thong Shui House Cheng	86, Jalan Cheng Baru 1	10221696	227119	33	9
+Foo Chow Noodle House	Lot 118, Jalan Air Putih, Kuantan	10333583	382635	1	9
+The Marian Boutique Lodging House	25, Wayang St, Kuching	11034783	155714	4	9
+English Tea House and Restaurant	2002, Jalan Istana, Sandakan	11811673	584231	1	9
+Winter Warmers Coffee and Tea House	3A-G-17 3A-G-18, Straits Quay, Lorong Seri Tanjung Pinang, Tanjong Tokong	10031329	545788	2	9
+Bamboo House Korean BBQ Restaurant	21, Jln PJS 8/17, Petaling Jaya	10161298	307765	1	9
+Victoria Beer House Lounge and Cafe	No 3&5, Lrg Batu Nilam 21C, Klang	10144206	299870		9
+Sum Hou Bak Kut Teh	7 Jalan 22A/70A, Kuala Lumpur	10165214	316303	1	9
+Old Western Cowboy Steak House	30g Jalan 9/125D, Petaling	10170338	308245	1	9
+Jia Li Mian Noodle House	19, Jalan Pandan 2/2, Pandan Indah	10173994	313474	1	9
+Seven Village Noodle House 七廊粿條湯	10 Lorong Ceri 4, Butterworth	10038057	542147	1	9
+Yun Shan Ge Vegetarian House	16, Penang St, George Town	10034164	541965	1	9
+好運咖啡Good Luck Coffee House	46, Lorong Teras Jaya 9, Taman Perindustrian Teras Jaya, 13400, Butterworth	10038882	543387	1	9
+Restoran Ulu Yam Mee House	37, Jalan Ambong 3, Batu	10164558	320978	1	9
+鸡煲之家 Chicken Hotpot House Arkadia	Plaza Arkadia-Hutton Entrance, B-G-6, Batu	10163453	318699	1	9
+NUSS Kent Ridge Guild House	9 Kent Ridge Dr, Singapore	10377305	129329		9
+Ambience Tea House & Veggie Cafe	74, Jalan Raja Ekram, Ipoh	10108645	459951	1	9
+S-11 Bukit Batok Food House	640 Bukit Batok Central  1,  40, Singapore	10375158	134934		9
+Good Chance Popiah Eating House	149 Silat Ave, Block 149, Singapore	10383184	127731	1	9
+Yi Jia Bakery House Cafe	229 Upper Thomson Rd, Singapore	10383438	135291	33	9
+Swee Sian Yuen Eating House	101 Yishun Ave 5,  01-03, Singapore	10382822	143067	1	9
+Audi Singapore House of Progress Showroom	18 Cross Street, Singapore	10384673	128381		9
+Old Chang Kee Coffee House	19/21/23 Mackenzie Rd,  01-01, Singapore	10384971	130459	1	9
+Old Chang Kee Coffee House	1 Tampines Walk,  01-105 Our Tampines Hub, Singapore	10394122	135382	1	9
+Sik Bao Sin Eating House	592 Geylang Rd, Singapore	10388782	131407	1	9
+Beach Road Prawn Noodle House	370 E Coast Rd, Singapore	10391112	130856	1	9
+Lucky House Cantonese Private Kitchen	267 Upper E Coast Rd, Singapore	10393514	131445	1	9
+Chai Chee 29 Food House	29B Chai Chee Av, Singapore	10392372	132404	1	9
+Beng Poh Eating House 明宝海鲜小厨	17 Tampines Avenue, Singapore	10392641	136667	1	9
+Lui Chiu Family Coffee House	21, Jalan KPKS 3, Melaka	10223106	219752	1	9
+Goh Lim Hua Eating House	309 Hougang Ave 5,  01-285, Singapore	10389533	136611	1	9
+Seng Huat Coffee House @ Hougang	811 Hougang Central, Singapore	10389370	137184	2	9
+Sun May Hiong Satay House	50/52, Jalan Kota Laksamana 1/1, Melaka	10224408	219193	1	9
+Tc Theme Park Guest House	3, Jalan Sim Lim, Kuantan	10337029	381310	4	9
+Medovik Coffee House by Cream Caramel	Level 8 Bay 21 Jalan Bayu 21 Off, Jalan Istiadat, Kota Kinabalu	11609249	599237	2	9
+Hougang fried oyster & Char Kway Teow	435 Hougang Ave 8, Singapore	10389368	137778	1	9
+Face To Face Noodles House Malacca	4 Jalan Kota Laksamana, Melaka	10223972	219810	1	9
+Coffee House	105, Jln Canning Estate, Ipoh	10110928	461134	2	9
+The Brew House	65, Jln SS 15/4E, Subang Jaya	10158780	307802		9
+The Brew House	No.55, Pusat Perniagaan Olive Hill, 56G, Jln BS 1/1, Seri Kembangan	10169695	301301	1	9
+The Brew House	119-G, Jalan Dataran Cheras 8, Dataran Perniagaan Cheras, Balakong	10176376	303475	1	9
+The Brew House	G03A-05, MKH Boulevard, Jalan Changkat, Kajang	10179314	299021	1	9
+The Brew House	Eco Majestic, 50, Jalan Eco Majestic 10/1D, Beranang	10183556	289855	1	9
+The Brew House	103-G, Jln Pusat Komersial Saujana 6, Rasah	10188851	270900	1	9
+The Brew House	Sunway Carnival Shopping Complex, GF-26 & 27 (Upper Ground, Seberang Jaya	10039764	539896	1	9
+The Brew House	48-G Jalan 3/33A, Off, Jln Kepong, Batu	10164400	321242	1	9
+The Brew House	No.2079-A, 1617, Jalan Genting Kelang, Setapak	10171908	320154	1	9
+Jungle House	1 Utama Shopping Centre, 1 Lebuh Bandar Utama, Petaling Jaya	10161597	314968	1	9
+Jungle House	LG-076, The Boulevard Office Mid Valley City, Bandar Kuala Lumpur	10167764	311739	33	9
+Olive House	3 Jalan Dividen Dua 23/6B, Shah Alam	10152557	304366	33	9
+Q House	36, Jln Austin Heights 3/2, Tebrau	10378111	155842	1	9
+Padi House	63000, Nadayu 99, Cyberjaya	10163811	292065	1	9
+Padi House	Galeria PjH, Putrajaya	10168436	291234	1	9
+House Of Petai	22-1, Jalan Puteri 2/5, Puchong	10161613	302306	1	9
+House of Pok	S121B, Second Floor, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161496	314747	1	9
+Chicken House	17 Lor Kilat, Singapore	10377444	134091	2	9
+Taiwanese House	6, Jalan Kaskas 2, Kuala Lumpur	10174139	309963	1	9
+Noble House	19, Jalan Delima, Bandar Kuala Lumpur	10172013	314492	1	9
+The Hour Glass	The Gardens Mall, Lot G-225/226, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167593	311850	33	9
+York House	Lot S111, 2nd Floor, West Wing, Bangsar Shopping Centre, 285, Jalan, Kuala Lumpur	10166752	314277	33	9
+Bamboo House	G , Bangunan Sarawak House , Jalan Kampung Nyabor , 96000 Sibu 	11183051	228902	1	9
+Arlene House	18, Jalan Dato Maharajalela, Ipoh	10107729	459687	32	9
+Satay House	Ground Floor, 21, Sultanah Bahiyah Hwy, Alor Setar	10036539	614296	1	9
+Deco Houze	Irdeco Group, Lot 1551, Alor Setar	10039099	613744		9
+House of Ingredients	13A, Jalan Gangsa SD 5/3f, Petaling Jaya	10161436	320222	1	9
+K'Seena House	Lot 3035, Lorong Teratai, Kuang	10154213	323161		9
+The Seavoy House	28, Jalan Titiwangsa, Bandar Kuala Lumpur	10170822	318224		9
+Maccha House	181 Orchard Road, Mall, B1-40 Orchard Central, Singapore	10383925	130086	1	9
+Noodle House	2b Lorong Laichee, Sibu	11182912	229152	1	9
+House Downstairs	170 Ghim Moh Rd,  01-03 Ulu Pandan CC, Singapore	10378905	131207	2	9
+The Corner House	721, Jalan Teo Kang Sui Dalam, Pontian	10339101	148970	4	9
+Sushi House	LOT L1 , KUBOTA SENTRAL, Jalan Chong Thien Vun, Tawau	11791399	425647	1	9
+Quay House	51 Circular Rd, Singapore	10384962	128577		9
+Indian House	49 Boat Quay, Singapore	10384943	128698	1	9
+The Vermilion House	6 Raffles Blvd,  02 - 03 / 04 Marina Square, Singapore	10385618	129142		9
+The Beef House	217 Syed Alwi Rd, Singapore	10385822	130736	1	9
+Aroi House	17, Jalan Molek 2/1, Johor Bahru	10379291	152833	1	9
+The Red House	The Red House, 63 East Coast Rd, Singapore	10390363	130523	32	9
+House Of Samosas	470 MacPherson Rd, Singapore	10388271	133206	1	9
+Seng House	214 Tg Katong Rd, Singapore	10389549	130782	2	9
+Hougang Polyclinic	Hougang Polyclinic, 89 Hougang Ave 4, Singapore	10388840	136943	6	9
+Kazi House	Kompleks Perniagaan, 12, Jalan KPKS 6, KAWASAN BANDAR VI, Melaka	10222832	219849	1	9
+Hougang Rivercourt	377 Hougang St. 32, Singapore	10389483	136277	19	9
+YB HOUSE	A6322, Lorong Seri Kuantan 19	10333276	381841	4	9
+The Village House	Lot 633-634, Santubong Village, Off, Jalan Pantai Puteri, Kuching	11031596	172241	4	9
+Farm House Cafe	617F, Jln Balik Pulau, Air Hitam	10027701	540210	1	9
+Vijaya Curry House	64, Lintang Angsana, Air Hitam	10028188	538934	1	9
+Oon Noodle House	Southbay Plaza, Changkat Batu Maung 1	10028883	528489	1	9
+Soluna Guest House	Lot 1560, Lorong Tok Ariffin, Jalan Bohor Tempoyak, Langkawi	9972417	629939	4	9
+The Little House Kochabi	195, Jalan Bunga Cempaka, Gelugor	10030492	538142	1	9
+Suffolk House Restaurant	250, Jalan Air Itam, George Town	10030546	541079	1	9
+Royal Sporting House	No. 1 Woodlands Sq, Singapore	10378622	143586	24	9
+Lang Cafey House	F1-04, KOMPLEKS KILIM, JALAN AIR HANGAT, Kuah	9986259	638823	2	9
+Amigo Pets House Sdn Bhd	9, Jalan Pekan Baru 30A/KU1, Kapar	10145476	306528	33	9
+Zok Noodle House	Lot 3-51 & 3-52, Level 3, Central i-City 1, Persiaran Multimedia, Shah Alam	10148181	306222	1	9
+Zok Noodle House	11, Jalan Kenari 4, Puchong	10162106	304546	1	9
+Zok Noodle House	Store T2C - 36, Bentong	10179386	342397	1	9
+Papadums Curry House	13, Jalan Sepadu C 25/C, Shah Alam	10154245	302557	1	9
+Gulati's Silk House	162 & 164, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169614	315549	33	9
+Go Noodle House	Lot B-29C & D, Basement 1, Sunway Velocity Mall, Lingkaran Sunway, Bandar Kuala Lumpur	10172419	312714	1	9
+Go Noodle House	L2-043 Level 2, MyTOWN Shopping Centre, 6, Jalan Cochrane, Bandar Kuala Lumpur	10172251	313485	1	9
+Go Noodle House	Lot L1-18, Level 1, Avenue K, Shopping Mall, 156, Jln Ampang, Bandar Kuala Lumpur	10171352	315932	1	9
+Go Noodle House	Lot L1.13, Level, 1, Jalan Putra, Bandar Kuala Lumpur	10169238	316657	1	9
+Jujube Vegetarian House	MY Kuala Lumpur Kepong, No. 85, Jln 1/17, Batu	10165256	321561	1	9
+In House Coffee Roastery	D3A 8-G, Jalan PJU 1a/46, Petaling Jaya	10158418	311119	2	9
+Taiwan Tea House	20-1, Jalan Prima Setapak 3, Off Jalan Genting Klang, 53300	10171248	319795	1	9
+House of Groomers Academy	55, Jalan SS 14/2, Subang Jaya	10159271	306400	33	9
+Richfield Curry House	2, Jalan USJ 1/1b, Subang Jaya	10160470	305573	1	9
+Enchanting Beauty House	18, Jalan PJS 11/28, Subang Jaya	10160971	307261	33	9
+Kanna Curry House	45 Jalan 3/62 B, Batu	10163850	319183	1	9
+Moonlight Cake House	1, Jalan Gaya 25, Ulu Tiram	10380032	156901	33	9
+Rathaa Curry House	22, Jalan Puteri 1/5, Puchong	10161909	302584	1	9
+Thai Hou Sek	Lot S132, 2nd Floor, 1 Utama Shopping Centre, No.1, Lebuh Bandar, Petaling Jaya	10161559	314795	1	9
+Lotus Curry House	22 Jalan PJU 1/45, Petaling Jaya	10159583	312088	1	9
+Baba Nyonya House	Lot F140A, 1st, Lebuh Bandar Utama, Petaling Jaya	10161543	315077	2	9
+SS2 Durian House	PT1967, Jalan SS 2/61, Petaling Jaya	10162087	311827	33	9
+ATS Curry House	6, Jalan 22/49, Petaling Jaya	10162491	309923	1	9
+Anies Bake House	Cassia Garden Residence, Cyberjaya	10166090	292342	33	9
+Shabu Shabu House	33, Jalan PSK 1, Seri Kembangan	10169731	301481	1	9
+Iron House Cafe	Pusat Perniagaan Olive Hill Sek 1, 48G & 49G, Jln BS 1/2, Seri Kembangan	10169704	301346	1	9
+Farich Food House	68, Jalan Warisan Megah 1/4, Dengkil	10170739	282459	1	9
+Roselle Coffee House	15, Jalan Kia Peng, Wilayah Persekutuan Kuala Lumpur	10171626	315287	1	9
+傳誠熟食栈 In Noodle House	135 Jalan Dataran Cheras 8	10176401	303423	1	9
+FR Steak House	51, Jalan Bandar Senawang 4, Ampangan	10199014	270395	1	9
+Sakura Curtain House	5, Jalan SL 1/12, Bandar Sg Long, Kajang	10179148	304187	33	9
+Ajmeer Curry House	Jalan 52/18, Petaling Jaya	10164539	309878	1	9
+Jang Salai House	29 Jalan 8A, 133, Jalan Klang Lama, Petaling Jaya	10165340	307329	1	9
+Desa Golf House Sdn Bhd	26, Jalan 2/109e, Kuala Lumpur	10167780	309781	33	9
+Seremban Toast House	86, Jalan S2 B19, Rasah	10190357	269341	33	9
+Leong Noodle House	630, Jalan 19, Kajang	10177614	299058	1	9
+Austin Steak House	Bangi 55 GF, Jalan Kajang Impian 2/1, Taman Kajang Impian, Seksyen 7, Bandar Baru Bangi	10177124	297343	1	9
+Korean BBQ House Malaysia	Viva Home, Bandar Kuala Lumpur	10171853	312323	1	9
+President Curry House	No.5, Jalan Melayu, Bandar Kuala Lumpur	10169535	315160	1	9
+Lee Optical House	G39, Campbell Complex, Jalan Dang Wangi, Bandar Kuala Lumpur	10169822	315663		9
+Sister Noodle House	62A-GF, Jalan Mawar 17 (Dataran Mestika ) Jalan Kuari, Pandan Indah	10175520	311231	1	9
+Daging Salai House	Hulu Langat	10180791	310558	1	4
+Frenchie's Breakfast House	5 Jalan Harapan 17/47, Petaling Jaya	10162848	312301	2	9
+HGV Print House	No 8, Lorong Perda Utama 2, Bukit Mertajam	10042684	536726		9
+Travelogue Guest House	118B, Wilayah Persekutuan, 55100, Jln Bukit Bintang, Bandar Kuala Lumpur	10171098	314670	4	9
+Old House Cuisine	24-25, 149, Jalan Bukit Tambun, Simpang Ampat	10044959	527316	1	9
+Fayas Curry House	21, Jln Sungai Besi, Bandar Kuala Lumpur	10171216	313108	1	9
+Houhou Sandwich Bar	46, Jalan Lembah Permai 4, Bukit Mertajam	10045684	534872	1	9
+Porkees Noodle House	BCG11, Ground Floor, Puncak Sentul, Sentul Point, Jln Sentul Pasar, Batu	10168854	320180	1	9
+Simple Vege House	31, Jalan Stesen, Bukit Mertajam	10046116	536187	1	9
+Old House Cafe	Lot 3489 ground floor block 3,MCLD, Miri	11400440	443812		9
+Assoda Curry House	143, Jalan Kampung Pandan, Ampang	10173481	314459	1	9
+Fumi Honey House	19, Jalan Jentayu, Simpang Ampat	10047663	527726	2	9
+Maritime Guest House	Jelutong	10032722	539574		4
+Kelantan House Hotel	27, Jalan Kelantan, George Town	10032881	541873	32	9
+Campbell House Penang	106, Lebuh Campbell, George Town	10033357	541815	4	9
+Khoon Pastry House	29, Jalan Argyll, George Town	10033179	542045	2	9
+Sam's Batik House	183,185, Jln Penang, George Town	10033239	541972	33	9
+Rare Heritage House	107, Victoria St, George Town	10033666	541212	4	9
+Neko Vegan House	6 Lebuh Ah Quee, George Town	10033861	541567	1	9
+22 House Cafe	56, Jalan Bandar Timah, Ipoh	10107777	459562	2	9
+Thanks Lighting House	No.21, 23, 25, Jalan Masjid, Ipoh	10108179	459322	33	9
+AJ Bakar House	502, lorong cengal kuning, taman bersatu, Kulim	10054167	535902	1	9
+Nagaria Steak House	61, Jalan Pasar, Taiping	10074184	485302	1	9
+Smoke House Restaurant	No. Lot 713, Jalan Lunas, Mukim	10053555	542842	1	9
+Chennai Curry House	132 Jalan Lagenda 14, Sungai Petani	10050079	565909	1	9
+Saujana Curry House	Taiping No.52, Ground Floor, Jalan Medan Saujana 8, Asam Kumbang	10072744	487477	1	9
+Akmal guest house	lorong 5, taman seri meranti, Temin	10043532	643513	4	9
+Banana Curry House	Publika Shopping Gallery, 1, Jln Dutamas 1, Batu	10166621	317150	1	9
+Pokemon Noodle House	39, Jalan 6/38d, Batu	10165269	318948	1	9
+HR Steak House	56, Jln Raja Alang, Bandar Kuala Lumpur	10170479	316393	1	9
+Fatah Steak House	No. 25, Jalan Bahtera 1B, Taman Bahtera, Ulu Bernam	10153130	367350	1	9
+Mori House at Templer	Lot20, Jalan3/2, Persiaran Bukit Takun 1, Rawang	10163746	330055		9
+Assam House • Greentown	29, Persiaran Greentown 4, Ipoh	10109335	459885	1	9
+My Biryani House	LG03, KL Trillion, Jln Tun Razak, Bandar Kuala Lumpur	10171773	316339	1	9
+Orchid House Restaurant	02, Lorong Raja Uda 1, Bandar Kuala Lumpur	10171232	316728	1	9
+Broasted Chicken House	379A, Ampang	10174745	315835	1	4
+Taiwan House Restaurant	Ampang Point Shopping Centre, Lot F31, 1st Floor, Jalan Mamanda 3	10175116	315794	1	9
+CC Nail House	35A, Lebuh Bercham Selatan 1, Ipoh	10113247	462510	33	9
+Ipoh Glass House	27f, Jalan Raja Musa Mahadi, Ipoh	10112319	456802		9
+Taiyo Bento House	7, 9, Jln Medan Ipoh 1D	10111779	461818	1	9
+Tasty Noodle House	44, Jalan Medan Ipoh 1e	10111710	462028	1	9
+Little House Kafe	5, Jalan Stesen, Batang Padang	10125834	419798	1	9
+Father's Guest House	"4, Jalan Mentigi", Tanah Rata	10137686	446709	4	9
+Pane Barista House	Jalan Camelia, Tanah Rata	10137511	446956	2	9
+Eating House 815	815 Jurong West Street 81,  01-210, Singapore	10369601	134539	2	9
+S-11 Food House	51 Ang Mo Kio Ave 3,  01-03 Big Mac Center, Singapore	10384738	136923		9
+Korean House Singapore	87 Killiney Rd, Singapore	10383910	129846	1	9
+Content House Reflexology	57 & 59, Jalan Sultan Abdul Jalil, Ipoh	10108709	459736	33	9
+Brighton Accessories House	32 New Market Rd,  02-1168, Singapore	10384254	128510	33	9
+BK Eating House	21 South Bridge Rd, Singapore	10384888	128798	1	9
+House of Anli Bistro	Tanglin Mall, 163 Tanglin Rd, Singapore	10382392	130508	33	9
+Thai Noodle House	5 Coronation Rd, Unit 01-03 Coronation Arcade, Singapore	10381044	132341	1	9
+White House Residences	67 Stevens Rd, Singapore	10382523	131777		9
+Rochor Beancurd House	733 Geylang Rd, Singapore	10389051	131486	1	9
+Splat Paint House	207a Upper Thomson Rd, Singapore	10383522	135201		9
+Rubicon Steak House	200 Upper Thomson Rd,  01-04 Thomson Imperial Court, Singapore	10383590	135185	1	9
+Indian Curry House	805 Bukit Timah Rd,  01-03 Sixth Avenue Center, Singapore	10379510	133135	1	9
+Meet House Cafe	1, Jalan Indah 22/3, Iskandar Puteri	10365419	147027	2	9
+WW Laksa House	NO:36A1, Jalan Kolam Air, Johor Bahru	10373660	147150	1	9
+Bindu Curry House	55,56 & 57, Jalan Sultan Abdul Samad, Johor Bahru	10374323	146652	1	9
+Mee Rebus House	8, Jalan Balau, Johor Bahru	10376208	148943	1	9
+Sembawang Lighting House	602 Sembawang Rd, Singapore	10382470	144110	33	9
+Roslin Beriani House	14, Jalan Rebana, Johor Bahru	10376025	149563	1	9
+Treatment House by B.E	50, Jalan Molek 1/28, Johor Bahru	10378706	152603	33	9
+Rainbow Rice House	43 N Canal Rd, Singapore	10384682	128715	1	9
+AP House Specialty	Asia Square Tower 2, 12 Marina Vw, Singapore	10385084	127836	33	9
+Turkish Lezzet House	3 Temasek Boulevard  B1-105, Mall, Tower 3 Suntec City, Singapore	10385970	129499	1	9
+G3 House Homestay	3, Jalan Napoh, Johor Bahru	10376050	148473	4	9
+Nobelle Nail House	G12, Jalan Dato Sulaiman, Johor Bahru	10375945	148851	33	9
+Shahab Beriani House	70, Jalan Pendidikan 4, Skudai	10362907	154491	1	9
+Burger D House	218, Jalan Sekolah, Johor Bahru	10378559	149825	1	9
+Shennon Nail House	Jalan Austin Perdana 3, MY johor Johor Bahru，Johor ，Malaysia 10-12, Tebrau	10378710	154667	33	9
+YOLO Live House	37-01, Jalan Austin Heights 8/3, Tebrau	10377743	156244		9
+834 Eating house	834 Woodlands St 83, Singapore	10379090	143989	1	9
+Raimah Eating House	56 Jalan Kembangan, Singapore	10391387	132242	2	9
+Springleaf Eating House	69 Bedok South Ave 3,  01-468, Singapore	10394385	131951	2	9
+Village Residence Hougang	1 Hougang St 91, Singapore	10387935	137574		9
+Starbucks Hougang One	1 Hougang Street 91,  01-41 Hougang 1 Hougang 1, Singapore	10387994	137541	2	9
+Hougang Secondary School	2 Hougang Street 93, Singapore	10388253	137766	10	9
+Chiderful Eating House	810 Geylang Rd,  02-73 City Plaza, Singapore	10389334	131496	1	9
+Red House Kopitiam	243, Jln Parameswara, Melaka	10226031	218915		9
+Wasabi Sushi House	Batu Berendam	10224130	225287	1	4
+Kano Noodle House	13, Jalan Rahmat 1, Bachang	10223309	224104	1	9
+Hougang Community Club	Hougang Community Club, 35 Hougang Ave 3, Singapore	10389232	136459		9
+Jacqueline Decoration House Sdn Bhd	Pasir Gudang	10388968	148475	33	4
+Mr Steak House	32 Jalan Lagenda 8, Taman, Jalan Lagenda 1, Peringgit	10224541	221908	1	9
+Pezzo @ Hougang Mall	90 Hougang Ave 10,  B1-24, Singapore	10389394	137245	1	9
+Mister Minit Hougang	B1-16, 90 Hougang Avenue 10,  B1-16, Singapore	10389360	137270		9
+The Eight Immortals House	22, Jalan Laksamana, Melaka	10224975	219505	2	9
+Hash House Hotel	G20, Jalan PM7, Melaka	10224553	218940	4	9
+San Yuan Gourmet House	2, Jalan Aman 3, Kluang	10333439	203715	1	9
+Kluang Curry House	52, Jalan Kinabalu, Kluang	10334158	203492	1	9
+Patin Claypot House	No 47, Jln KJ 72, Krubong	10223717	229046	1	9
+A In D' House	344b, Jalan Pelangi 1, Tangkak	10253338	227018	1	9
+Muar Soup House	47, Jalan Sisi, Muar	10256646	204550	1	9
+Tunjung Guest House	Petronas, Batu 6, Belakang, Pendek	10223853	604919	4	9

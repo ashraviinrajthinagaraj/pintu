@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_55_77 3_53_77 3_53_76 3_65_79 3_53_79 3_52_78 3_52_79 3_52_80 3_70_79 3_59_80 3_55_73 3_58_82 3_54_80 3_70_73 3_61_73 3_68_73 3_55_75 3_55_79 3_54_79 3_62_73 3_56_75 3_64_75 3_61_77 3_54_75 3_51_80 3_62_77 3_53_78 3_56_73 3_52_81 3_74_74 3_53_83 3_53_82 3_75_82 3_69_77 3_70_84 3_57_82 3_58_75 3_63_74 3_54_74 3_55_78 3_57_73 3_70_74 3_59_72 3_60_72 3_59_73 3_58_72 3_58_73 3_54_76 3_55_74 3_56_74 3_57_80 3_57_81 3_59_75 3_65_75 3_58_81 3_65_80 3_73_82 3_72_82 3_73_80 3_74_73 3_80_75 3_81_74 3_76_81 3_79_81 3_82_79 3_64_73 3_60_73 3_63_80 3_72_74 3_68_72 3_61_79 3_82_75 3_67_72 3_62_76 3_62_78 3_63_73 3_64_72 3_65_72 3_61_75 3_66_72 3_66_73 3_64_83 3_54_81 3_69_73 3_68_76 3_58_80 3_69_81 3_80_81 3_77_74 3_73_75 3_54_73 3_71_73 3_54_77 3_82_74 3_65_82 3_78_77 3_76_73 3_54_78 3_63_76 3_60_81 3_88_79 3_55_76 3_62_81 3_68_78 3_57_76 3_78_75 3_55_80 3_57_77 3_56_77 3_56_76 3_57_78 3_56_78 3_79_76 3_55_81 3_56_80 3_57_74 3_71_77 3_59_81 3_57_75 3_56_82 3_60_79 3_54_82 3_74_79 3_55_82 3_67_82 3_65_77 3_70_82 3_79_82 3_69_75 3_54_83 3_55_83 3_81_82 3_69_79 3_62_82 3_77_75 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_61_82 3_63_75 3_74_82 3_67_76 3_76_76 3_58_77 3_60_76 3_59_78 3_58_78 3_59_77 3_59_76 3_71_81 3_58_79 3_59_79 3_63_78 3_60_78 3_64_76 3_64_79 3_60_77 3_65_76 3_66_74 3_65_74 3_68_75 3_68_74 3_67_75 3_66_76 3_70_77 3_70_76 3_71_76 3_70_75 3_71_74 3_66_78 3_67_78 3_68_79 3_70_78 3_69_78 3_63_82 3_65_78 3_66_79 3_67_79 3_68_80 3_72_73 3_59_82 3_60_80 3_61_81 3_63_81 3_62_80 3_67_81 3_60_82 3_64_81 3_68_82 3_71_72 3_72_72 3_73_72 3_71_80 3_72_80 3_72_76 3_72_78 3_73_81 3_71_83 3_73_73 3_73_74 3_70_81 3_73_79 3_68_83 3_75_73 3_64_82 3_75_74 3_76_75 3_78_76 3_77_73 3_80_73 3_81_75 3_79_74 3_78_79 3_75_81 3_67_83 3_69_83 3_70_83 3_80_77 3_81_77 3_78_80 3_77_82 3_78_82 3_80_82 3_83_75 3_84_77 3_84_75 3_84_74 3_85_79 3_86_78 3_86_77 3_86_76 3_82_82 3_86_81 3_83_82 3_88_75 3_84_82 3_85_82
+Motorall	Adnan Menderes Blv. No: 240, Fethiye	2913221	3665117	33	9
+Motoratel	8281 Sokak No:11 Kipa Çiğli Yanı	2705504	3848113	33	9
+Moto20	Fevzi Çakmak Blv. No:264, Pamukkale	2910543	3776054		9
+Motodium	Mehmet Şevkipaşa Sokak 30A, Kadıköy	2910231	4096002	33	9
+Motto Garden	Mithatpaşa Cd. No:34, Urla	2677217	3834423	1	9
+Montenegro Motel	Hisar Cd. No:30, Fethiye	2913582	3649455	4	9
+Zorlu Motor	Begüm apartmanı, 629. Sk. no:4/A, Muratpaşa	3070028	3690076	33	9
+Keskin Motor	İstiklal Cd. no: 31/a, Pendik	2928391	4086301	33	9
+Eda Motel	Liman Cd. no:61, Bodrum	2737705	3712867	4	9
+Pinar Motel	Atatürk Caddesi no. 108, Aydıncık	3333656	3615221	4	9
+Bells Motel	Akarca Cad, 2120. Sk. No : 29, Seferihisar	2681669	3816290	4	9
+Motorcu Göçmen	1397. Sk. No:28A, Konak	2714857	3842544	27	4
+Moto Mekhan	Şehitler Cd. No:102, Konak	2715898	3843793	33	9
+Bey Moto	Mithatpaşa Cd. Maki Evleri Sitesi No:31, Nilüfer	2894255	4022133	33	9
+Motor Asin	Aşin Plaza Atatürk Mah. İkitelli Cad, Ikitelli Cd. No: 44, Küçükçekmece	2880189	4104810	33	9
+Kılıç Motel	barış sokak no 18, Arnavutköy	2868395	4134118	4	9
+Berlin Motors	Serinpınar Cd. No:42, Beylikdüzü	2861785	4098624	33	9
+Zeren Motor	Esenler Cd. No:71 D:B, Bağcılar	2887014	4103673	33	9
+Moto Akira	Uğurelli Sk Sadıkoğlu 1 İş Merkezi no:1 E, Kadıköy	2904134	4099254	33	9
+Motto Sahne	Miralay Nazım Sk. No:26/A, Kadıköy	2902773	4098775		9
+Yasam Motor	Mahallesi, Vatan Cd. No:118, Tepebaşı	3052979	3977512	33	9
+Atilla Motorsiklet	Saydam Cd. No:208, Seyhan	3532277	3697527	33	9
+Akdeniz Motors	69156. Sk. No:24, Seyhan	3531985	3701405	33	4
+Ironstar Motors	1742. Sk. NO:28, Yenimahalle	3272187	3994684		4
+capri Motel	Okul Cad, Mutlu Sk. 2/A, Termal	2916886	4060998	4	9
+İpekkoza Motel	Dolmabahçe Cd. No:6, Şile	2984993	4112358	4	9
+Himalayan Motel	Ağva Merkez Mahallesi Yakuplu Cad, Ateş Çiçeği Sk No:3, Şile	2984708	4113593	4	9
+Poyraz Motel	Poyraz Hotel, ATATÜRK CAD No 411, Çaykara	4029182	4062038	4	9
+Motto Premium Hotel	Kemal Seyfettin Elgin Blv. :59/1, Marmaris	2825400	3684423	4	9
+Ağca Motors Plaza	Gazi Blv. No:369 D:A, Muratpaşa	3072553	3691352	33	9
+Honda Motosiklet Nitko	İstanbul Cd. No:13/A, Çorlu	2784860	4114819	33	9
+7 Moto Shop	Vatan Cd. No:142, Kağıthane	2898325	4107967	33	9
+Özmert Motor Suzuki	Cengiz Topel Caddesi 39A, Tepebaşı	3051583	3977940	33	9
+Mototema Motorcycle and Accessories	Konrad Adenauer Cd. No:62/A, Çankaya	3285799	3986390	33	9
+Kocaslanlar Motorlu Araclar	6 Eylül Caddesi, Ankara-Bursa Karayolu 2.Km, İnegöl	2950290	4009033	33	9
+Yıldırım Motor Pamukova	Cihadiye Sk, Pamukova	3017401	4050663	24	9
+Motali Life Hotel	Kartepe Cad. Çınarlı Mah. No:38	3013068	4069213	4	9
+Gemcioğlu Motorlu Araçlar	2009. Sk. NO:91/A, Onikişubat	3687674	3759904	33	4
+MS Motors Servis Hizmetleri	M.kemal Paşa Bulvarı No:73, Altınordu	3794633	4097768	27	9
+TUVTURK Motorcycle Inspection Station	Adnan Menderes Blv. No: 45F, Fethiye	2913165	3662983	27	9
+Tirilye Çınar Motel Restaurant	Tirilye Mudanya Bursa	2879485	4039228	1	9
+Michelin Polat Motorlu Araclar	Ayazma Cd. No:17/A, Üsküdar	2906410	4099811	28	9
+Asil Motorlu Araçlar Akaryakıt	ZİNCİRLİKUYU MAH. ÇEVREYOLU NO:642/B TEPEBAŞI / ESKİŞEHİR	3043206	3980173	27	9
+Ağva Carpe Diem Motel	Rıhtım Cd No:1e, Şile	2985615	4113908	4	9
+Mercedes-Benz Motor Mengerler Bursa	İstanbul Cd. No:438, Osmangazi	2906442	4024193	33	9
+Michelin - 3E Motorlu Araçlar Euromaster	Zafer Mah. Yeni sanayi Sit. Bakım Onarım, Tekirdağ	2783891	4114753	28	9
+Feyizoglu Motosiklet Giyim Ve Aksesuar Magazasi	Taşkızak Sokak 4, Şişli	2896614	4105792	33	9
+Mercedes-Benz Nefesogullari Motorlu Araclar	Ahi Evran Cad. Ata Center İş Merkezi No:9 C-D, Sarıyer	2902051	4111225	33	9
+Mitsubishi Motors Yetkili Servisi - Güleç	Diyarbakır Elazığ Yolu No: 52	3925528	3861428	33	9
+Volta Motor Çiğli Fabrika Satış Mağazası	Anadolu Cd. No:855, Çiğli	2707137	3848862	33	9
+Kadikoy Motor & Piaggio Vespa Yetkili Servisi	Poyraz Sk. No: 22/B, Kadıköy	2904194	4099176		9
+Laşet Motel Restoran Bungalov Tatil Köyü	Ardahan Yolu Caddesi 25, Şavşat	4242978	4123220	4	9
+Rüya Motel Assos Beach Restoran & Butik Otel	Assos, Yolu, Ayvacık	2645869	3952100	4	9
+Motrio Servisi Sadrettin Şengül Otomotiv Renault & Dacia Özel Servisi	İzmir Yolu Cd No:329, Nilüfer	2891277	4021347	27	9
+Motoroom	1675. Sk. No: 126 D:C, Karşıyaka	2712713	3846159	33	4
+Motolastik	6244. Sk. No:109/A, Bornova	2720951	3843695	33	4
+MotoGarage	Durak Arkası Sk. No:21, Karesi	2788937	3964951		9
+MotoProf	208.Sk. No:21, Esenyurt	2866757	4100522	33	4
+Motokent	Dereboyu Cd. No:15 D:1A, Bahçelievler	2884764	4099692	33	9
+MotoHAL	Hızırbey Cd. No:98 / B, Kadıköy	2905281	4099056	33	9
+Motoaras	Nabizade Sk. 84/A, Kadıköy	2903958	4099217	33	9
+Motokolik	Balmumcu Mahallesi, Mustafa İzzet Efendi Sk, Beşiktaş	2902132	4105465		9
+Motomek	5. Bozkırlı Sk. no:2/A, Uşak	2938913	3867410	33	9
+Motopeak	Küçükbakkalköy mah. koca sinan cd Uzay Sokak no:56 D:ükkan, D:2, Ataşehir	2912546	4098090	33	9
+MotoGarage52	İsmet Paşa Cd. 161/A, Altınordu	3789628	4097780	33	9
+Asuf Motor	Troya Cd. :113/1, Çanakkale	2641409	4014018	33	9
+İDatur Motel	Akgün Albayrak Caddesi 74, Ayvacık	2661777	3954877	4	9
+Atila Motel	Akgün Albayrak Cd. Mıhlı Mah No:82, Ayvacık	2661973	3954958	4	9
+Tunan Motel	Mustafa Kemal Atatürk Bulvarı No 190A, Ayvalık	2664864	3926891	4	9
+Oktem Motel	Büyük Kuyu Mevki, Assos, Ayvacık, Çanakkale	2639771	3950034	4	9
+Troas Motel	Yalı Mevkii altı No: 11, Ayvacık	2640794	3950285	4	9
+Ege Motel	Sokakağzı Mah Koyunevi Köyü, 17860 Ayvacık/Çanakkale	2620970	3946875	4	9
+Kristal Motel	Maraş Caddesi 21, Ortaca	2864062	3683193	4	9
+Erol Motel	Orhaniye mahallesi Aşşağıkeçibükü Küme Evleri, no 97, Marmaris	2813271	3676318	4	9
+Ilhan Motor	Abdi İpekçi Cd. No:191, Seyhan	3530474	3701317	33	9
+Yildirim Motors	Kumluca	3028155	3635119	33	4
+Yılmaz Motor	644. Sk. No:20, Muratpaşa	3069493	3690252	33	4
+Demir Motor	30, Fatih Cd, Muratpaşa	3070014	3690607	33	9
+HSN Moto	Burhanettin Onat Cd. No: 55/A, Muratpaşa	3071877	3688261	33	9
+Motto Grow	921. Sokak 38A, Muratpaşa	3073327	3688787	2	9
+Moto Life	Kızılırmak Cd. No:43, Muratpaşa	3071600	3690161	33	9
+Harput Motorcycle	Kızılırmak Caddesi 53, Muratpaşa	3071605	3690290	33	9
+Parlatan Motor	İnönü Blv. No:91, Silifke	3393433	3637591	33	9
+ZK Motorss	Karacaoğlan Cd. No:8, Mut	3344165	3664270		9
+Hayat Motel	Hayat Motel, Manastır Cd. No:50, Marmara	2749543	4050687	4	9
+Aspendos Motel	Erdal Koç Sk, Erdemli	3418303	3649739	4	9
+Taş Motel	Sümbül Sk. No:24, Manavgat	3139092	3676664	4	9
+Motiv Otomotiv	677/28. Sk. D:1, Buca	2713797	3834917	27	4
+Moto Garaj	İhsan Alyanak Blv No:66/B, Karabağlar	2709447	3838905	33	9
+Moto Garaj	Platin Sk. No:10 61100, Ortahisar	3975063	4099874	33	9
+Kaptan Motel	162. Sk. No:11, Seferihisar	2678171	3818924	4	4
+Akyarlar Motel	Akyarlar Mahallesi Barış Manço Caddesi, 4251. Sok, No:7, Bodrum	2729470	3696817	4	9
+Erkal Motel	Pomelan Sk, Bodrum	2733653	3701893	1	9
+Comez Motel	Şah Cd. No:12, Bodrum	2737583	3702832	4	9
+Motoroom Bodrum	atatürk bulvarı çırkan mah no:4/a, Bodrum	2740395	3704405	33	9
+Patron Motor	1675. Sokak 139, Karşıyaka	2712717	3846199	33	9
+Motorcu Aziz	Kahramanlar Bozkurt Cad. 50/B 46/1A-52-50/A, Bozkurt Cd. No:50 D:B, Konak	2714732	3842532	33	9
+Velit Motor	Yeşillik Cd. No:107 D:A, Konak	2713213	3839762	33	9
+hasan motel	30751 sk no19, Bodrum	2753045	3699224	4	4
+Nitro Motors	eski emniyet müdürlüğü yanı, Kethüda mahallesi 21 sokak 6 Orhan İlker, Akhisar	2783418	3892728	33	9
+Cafe Motto	Mustafa Irmak Sk, Simav	2897827	3909113	2	9
+Meis Motors	1300. Sk. Sanayi Sitesi No: 24, Bandırma	2799691	4032173	27	9
+Motorcu erkan	Aslan Sk. No:14, Altıeylül	2790008	3964511	33	9
+Kanuni Motosiklet	Hıfzı Aydan Sk, Karesi	2789173	3965097	33	9
+Serhat Motel	Ortayol Çayırönü, Yalı Mahallesi, Armutlu	2888225	4048299	4	9
+Baran Motel	Belediyesi, Koç Sk, Marmara	2749721	4050804	4	9
+Sato Motel	Uskumru Sk. No:1, Marmara	2755272	4058547	4	9
+Çakıroğlu Motor	İzmir Yolu Cd No:227 D:C, Nilüfer	2894533	4021191	33	9
+Ek Motors	Ata Blv No:31, Nilüfer	2895955	4022577	33	9
+Özahioğlu Motor	Prestij Plaza, Eski Cami-Orta, Muratlı Cd. No:146, Süleymanpaşa	2751361	4098754	33	9
+Özen Motor	Süleyman Bey Cd. No:51, Bozüyük	3004284	3990463	33	9
+Özen Motor	Pazar Mahallesi, Eczane Sokak No:20 Şuhut, Afyonkarahisar	3054530	3853246		9
+Efor Motor	Tevfik Fikret Cd. No:4, Bahçelievler	2885047	4099303	33	9
+Ersin Motors	İnönü Cd. No: 171, Kırklareli	2721734	4174229	33	9
+Kral Motor	İkitelli O.S.B. YUKİ PLAZA, Süleyman Demirel Blv, Başakşehir	2879674	4106964	33	9
+Oktay Motor	Bedrettin Dalan Blv İşbatı Ticaret Merkezi No:1 D:50, Başakşehir	2881333	4106945	33	9
+Dag Motel	Balkaya Köyü Vize	2797370	4160384	4	9
+GKN Motors	Kasap İsmail Sk, Kadıköy	2904171	4099281	33	9
+Ömür Motor	2 Bahçelievler Merkez Bahçelievler Mahallesi İzzettin Çalışlar Cd.	2887056	4099999	33	9
+Vatan Motor	Yavrukurt Sk. 26/A, Keçiören	3284530	3997341	33	9
+Lion Motors	Koşuyolu Cd. No:11, Kadıköy	2903130	4100180	33	9
+Mr. Moto	Fatih Sk. 4-D, Kadıköy	2903267	4099848		9
+Motoplex Istanbul	Kadıköy	2903574	4100523	33	4
+Uçar Motor	Kısıklı Cd. No :75, Üsküdar	2905033	4102344	33	9
+Acar Motors	Nuhkuyusu Cd No:68 D:b, Üsküdar	2903289	4101859	33	9
+Mototal Motosiklet	Fehmı Tokay Caddesı No: 14A, Ataşehir	2907436	4099438	33	9
+Bebek Motor	Silahtarağa Caddesi 251, Eyüpsultan	2894562	4107381	33	9
+Moto yıldızlar	Prof. Dr. Beynun Akyavaş Cd. No:17/A, Üsküdar	2906120	4105032	33	9
+Peker Motor	Galata Deresi Cd. 92/A-B, Kağıthane	2899357	4107669	33	9
+Prestij Motor	Şht. Er Cihan Namlı Cd No:52 / A, Şişli	2899627	4107142	33	9
+Es Motor	30. Sk. no:1177-1178, Sarıyer	2902103	4111877	33	4
+Data Motosiklet	MASLAK MAH A.O.S Sitesi 51.SK N0:18/A, Sarıyer	2902254	4111792		9
+Likya Motors	Burdur	3030681	3773696	33	4
+Yeniköy Motors	Köybaşı Cd. No:90, Sarıyer	2906956	4112082	33	9
+İkiler Motor	Ulus Cd. No : 46/A, Pamukkale	2910081	3775473	33	9
+Ulus Motor	Vatan Cd. No:51, Selçuklu	3247883	3787394	33	9
+Ulus Motor	Hacı bayram Mah. Çankırı Cad. no:45/133 Yiba Çrş. K: Giriş, Altındağ	3285514	3994802	33	9
+SD Motors	1122. Sk, Pamukkale	2909792	3776981	24	4
+Raven Motocafe	Söğütlü Sk. No:64A, Meram	3248478	3786009	2	9
+Yalçın Motor	10533. Sk. no:2, Karatay	3252811	3790933		4
+Karatas Motor	1. Köme Sk. No:1, Uşak	2940815	3868008	33	9
+Rotakeyf Motocafe	Görsem Sokak 6A, Tepebaşı	3046984	3977229	2	9
+Motifsa Mobilya	2. Sk, Aksaray	3400546	3826001	33	4
+Çakmakçı Motors	Eski Sanayi Cd. No:20, Yahyalı	3535800	3810165	33	9
+Hayta Motors	Bağdat Cd. A Blok A-1, Yenimahalle	3276938	3996092	33	9
+Lifos Motor	6004. Cad No:93, Kocasinan	3547694	3872823	33	9
+Haca Motors	Osman Kavuncu Blv. no:47/a, Melikgazi	3547586	3872203	33	9
+Kilicarslan Motel	Vali Akı Cd. No:99, Çınarcık	2910901	4064347	4	9
+Eroglu Motors	H.AHMET YESEVİ CAD NO 67/A, Yozgat	3482364	3983056	33	9
+Salman Motorss	Gülbeyaz Sok, Kartal	2922096	4089412		9
+İz Motors	Akabe Sok. No:2/1, Pendik	2923813	4088694	33	9
+İz Motors	Mostar Blv. No:8/AA, Pendik	2923982	4088281	33	9
+Camlik Motel	Kutalmışoğlu Süleyman Şah Cad No:9/11, İznik	2971273	4042817	4	9
+Trakya Motors	Güney Yanyol Caddesi 224A, Gebze	2942745	4079296	33	9
+Yurt Motorsport	Doğanbey Caddesı No:29, Ataşehir	2911023	4096414	27	9
+Hacıpaşaoğlu Motors	Armağanevler Mahallesi Mithatpaşa Caddesi, Sancaktar Sok. No:4/B, Ümraniye	2911477	4102198	33	9
+Moto Neo	toğan apart, Alemdağ Cd No:334 D:a, Ümraniye	2911034	4102371	33	9
+Özkaraoğlan Motorsiklet	Ethem Nejat Cd. No:3 D:A, Ümraniye	2915645	4102920	33	9
+DRD Motorbikes	Kızıl Begonya Sokak 9, Ataşehir	2909897	4099490	33	9
+Garanti Motosiklet	Çınar Sk. No:6, Çorum	3495065	4055551	33	9
+RED MOTORS	Mehmet akif ersoy mahallesi 349. Sokak no:1AC, Yenimahalle	3277045	3996483	33	9
+Elrio Motel	Baharat Yolu Sokak 1, Şile	2984960	4112405	4	9
+Parantez Motel	Dolmabahçe Cd No:8/1, Şile	2984999	4112331	4	9
+Adaşen Motor	Adnan Menderes Cd. No:143, Adapazarı	3039365	4076288	33	9
+NYZ Motor81	Topçular Mahallesi D 100 Karayolu, Caddesi 862/A, Çilimli	3105200	4085019	33	9
+Dilek Motorsiklet	Horozoğlu Sk. No:4, Kastamonu	3378047	4138689	33	9
+Engiz Motorize	sanai sit no:43, 19 Mayıs	3606944	4149591	33	9
+Power motors	Ali Nadi Ünler Blv. no:99, Şehitkamil	3734956	3707927	33	9
+Onal Motel	uzungöl mahallesi atatürk caddesi merkez camii karşısı, Çaykara	4029017	4061992	4	9
+enez_balci_motel	Atatürk Caddesi 38 Nolu Sokak, Enez	2606938	4066043	4	9
+Uysal Motel Beach	Armutalan mah 100. Sok, Turban Kavşağı No:1, Marmaris	2824302	3682923	4	9
+Oran Motor Fethiye	Adnan Menderes Bulvarı 73A, Fethiye	2913128	3663356	33	9
+Yapıcı Gayrimenkul&motors	132.SOKAK, Finike	3015835	3630771		9
+BlueBay motel adrasan	Bluebay otel, Sahil cad No:1, Kumluca	3046591	3630196	4	9
+TTA Motosiklet RENT	saray mah. atatürk blv. çangal sok. TTA MOTOSİKLET NO: 5431212, Alanya	3199308	3654557	24	9
+Harman Motors Manavgat	8032. Sk. 1/B, Manavgat	3142777	3677377	33	4
+Kardeşler Motel &Restaurant	4275 sokak no 42, Bodrum	2729933	3697192	4	9
+Yat Camping Motel	Atatürk Blv. No:90, Kuşadası	2726464	3786793	4	9
+ToNe motel & cafe	Yaya Caddesi 40/2, Gömeç	2683899	3938725	4	9
+Motolife Beach Club	Cumhuriyet mah inönü cad sevgi yolu no 10 Pilaj yönü deniz yanı, Şarköy	2711959	4061110	31	9
+Şahin Motel restaurant	Mumcular-Bodrum Yolu No:33	2753102	3699256	1	9
+Motto V Lounge	Milas	2759980	3724191		4
+Güler Bisiklet ve Motosiklet	230. Sk. No:15, Çine	2805936	3761346	33	4
+Candaş Motor Mondial	Talatpaşa Cd. No:14/2, Ödemiş	2797973	3822678		9
+Yamaha Motor Beydag	Mahallesi, Ordu Cd. 23/A, Ödemiş	2796643	3822730	33	9
+Magic Touch Mototech	Mihraplı Köprü Cd. No:21, Nilüfer	2900319	4021709	33	9
+Batuhan Motorlu Araçlar	Eski Halkalı Cd. No: 3 D:15 Ofis Florya, Bakırköy	2879719	4098752	33	9
+FX Motors Club	Florya Cd. No:26/2, Bakırköy	2879222	4097832		9
+EFE MOTOR Yamaha	Kocasinan Cd. No:25, Bahçelievler	2885002	4099501	33	9
+Demirköy Motif Cafe	Hamdibey mah. Igneada cad. Motif Büfe üstü. Demirköy	2776430	4186591	2	9
+Demirköy Motif Cafe	Hamdibey mah. Igneada cad. Motif Büfe üstü. Demirköy	2777214	4182393	2	9
+Moto Life-B	Fildamı Sokak 28A, Bakırköy	2888486	4099339	33	9
+DRD Honda Motorbikes	Poyraz Sokak 28A, Kadıköy	2904119	4099158	33	9
+Motto lounge bar	Göktürk Merkez Mah. İstanbul Cad Arcadium Life 2 sitesi No 26-27, Eyüpsultan	2888572	4117748		9
+Erturk Motorlu Araclar	Kilyos Caddesi 7/a, Sarıyer	2904040	4118631		9
+Best Motto Cafe	Atatürk cad No 13/A, Seydişehir	3184463	3742254	2	9
+Kanuni Gürler Motorsiklet	Sultan Veled Cd. No:30, Karatay	3249878	3787707	33	9
+Çelik Motorlu Araçlar	Ankara Yolu Üzeri 4.Km. Büsan Sanayi Girişi No:222, Karatay	3252769	3792379	33	9
+Motor Sanayi Ticaret	10. Sokak 11, Kütahya	2997249	3942973	33	9
+Ulusan Motor - Rider Ltd şti	Kanuni Sultan Süleyman Blv No:118, Çankaya	3270862	3983264	33	9
+MotİF KÜLtÜR Merkezİ	Nevşehir Caddesi 28/1, Ürgüp	3485119	3862595		9
+Arena Motors Kayseri	1768. Sokak 32A, Melikgazi	3555976	3874271	33	9
+Star Oto Ve Motosiklet	Dereboyu Caddesi 26A, Mamak	3290139	3992014	27	9
+Yamaha Mototaş Ataşehir	Ayşe Hatun Çeşme Sk. No:8, Ataşehir	2910630	4097999	33	9
+Şahin Motor Yatakları	2252. Sokak, Gebze	2937048	4080915		9
+Torunoğlu Motorlu Araçlar	Sakarya Cd 347/A, Erenler	3041527	4075089	33	9
+Turanoğulları 3M Motor	Orhan Gazi Cd. No:49, Adapazarı	3038490	4075109	33	9
+Şişman Motosiklet YAMAHA	Atatürk Blv. 83 / A, İzmit	2994734	4076534	33	9
+Ozturk Bisiklet Motorsiklet	Saatçigil Cd. 13/A, Düzce	3115744	4083714	33	9
+Moto Stop Gaziantep	Mona, Roza Caddesi No: 5F, Şehitkamil	3733071	3706543	33	9
+Ünye Motto Restoran	Devlet Sahil Yolu No:32, Ünye	3728695	4113248	2	9
+Arm Karabulut motors	Şeyh Şamil Bulvarı 72, Elazığ	3923040	3866697	33	9
+Motoshow Cevdet Usta	Yeni Kumru Cd. No:116 D:B, Fatsa	3749278	4103017		9
+Motto Restoran Fatsa	Motto Sokak No:12, Fatsa	3749986	4103252	1	9
+Rize Motosiklet Derneği	Serin Sk. No:3, Rize	4050985	4103284	33	9
+Anadolu Motor ve Bisiklet	Menekşe 1. Sk. No:55, İpekyolu	4339643	3849493	33	9
+Gelibolu Guneyli Marti Motel	Guneyli koyu sahili, Gelibolu	2669364	4050424	4	9
+Okan Motel Sivrice Assos	Sivrice Koyu, Bektaş Köyü, Ayvacık	2624313	3946579	4	9
+Solü Kıyı Apart Motel	Atatürk Cd, Erdemli	3418209	3649529	4	9
+Cosan Motor Yamaha Mersin	1634. Sokak 2, Yenişehir	3460601	3678716	33	9
+Serdal Ticaret Motosiklet&Bisiklet	Cengiz Topel Cd. No:128, Akdeniz	3461435	3679797	33	9
+Tepecik Motor Meslek Lisesi	Gaziler Caddesi 187, Konak	2715470	3842299	10	9
+Motrio Servisi Cotech Car	İnönü Cad. No.104, Osmangazi	2907240	4019091	27	9
+Tirilye Çınar Motel Restaurant	Tirilye Mudanya Bursa	2879767	4039308	1	9
+Artı Grup Motorlu Araçlar	Yeni Yol Ara Sokak 6, Beyoğlu	2896788	4103611	33	9
+TÜVTÜRK Motosiklet Muayene İstasyonu	Atatürk Sanayi Sitesi 1. Kısım 45. Sk. No:40 D:1078, Sarıyer	2901897	4111646	27	9
+Pazarbaşı Motor Honda Yeniköy	Köybaşı Caddesi 186A, Sarıyer	2906259	4111595	33	9
+Koyuncu Motorlu Araçlar Fiat	Ankara Cd. Büsan Sanayi Girişi No:216 N 0:216, Karatay	3252630	3792284	33	9
+Massive Motors Jeep Servis	2553. Sk No:12, Etimesgut	3271391	3993278	27	4
+Surat Motor Bilal Usta	Manolya Caddesi 35, Yüreğir	3535664	3700733	33	9
+Motel Heksapolis Restaurant Spa	735. Sk. No:56, Dilovası	2951987	4077124	4	4
+StatİK Motors ÖZel ServİS	İçerenköy, Bostancı Oto Sanayi Sitesi, Zambak Sk. A Blok, No: 2, Ataşehir	2910890	4096445	33	9
+Mind Motion Pilates Studio	Karslı Ahmet Cd. no81, Ataşehir	2911498	4097741		9
+Dadaş Motor Yamaha Düzce	Fevzi Çakmak Mah Küçükler Sok, D-100 Yanyol Cd No:157, Düzce	3117919	4083289	33	9
+Barbaros Motor Makina Sanayi	yeni mah.sinop cad.no 165, Gerze	3517433	4181209	33	9
+Macha Motors Marmaris Oto Galeri	Ayhanlar Cd. No:24, Marmaris	2824895	3684608	33	9
+ÇİTa Motor Hs Group Yazilim	52067. Sk. No:3, Mezitli	3452202	3675056	33	4
+Mercedes-Benz Koluman Motorlu Araçlar	Dağılgan Küme Evleri No:40, Akdeniz	3480435	3687534	33	9
+Mercedes-Benz Koluman Motorlu Araclar	Bağdat Cad. 243/A, Kadıköy	2906122	4097094	33	9
+İmpo Motor Pompa Sanayi ve Ticaret A.Ş.	Zeki Öztaş Caddesi 58, Torbalı	2726806	3822576		9
+Albay Motor Motosiklet Yedek Parça	Küçük Sanayi Sitesi F Blok 110 Sk. No:29, Turgutlu	2771275	3849191	33	9
+Heveş Motors Rent A Car	Petrol, Üniversite Mahallesi Firuzköy Bulvarı, İlayda Sk Plaza, Avcılar	2871844	4099092		9
+Gizli Bahçe Balık Restaurant ve Motel	İÇ KAPI, BARIŞ SK NO: 11 NO: 1, Arnavutköy	2868388	4134137	4	9
+Akguns Motors Car Rental & Yatch	Hoşsohbet Sokaği çelik apt c blok no:16, Beşiktaş	2900867	4106130		9
+Mitsubishi Motors Yetkili Servisi - Tekbaş	Mersin Yolu Üzeri 9. Km, Seyhan	3521611	3699526	33	9
+Topselvi Motorlu Taşıtlar Sürücü Kursu	Ayberk Sk. No:20/A, Kartal	2921668	4089899	10	9
+Ali Uğurlu Motorlu Araçlar Pazarlama A.Ş	Plevne Caddesi 170, Mamak	3289447	3994676	33	9
+Sevpa Motosiklet Servis Ve Bakım Hizmetleri	Gülpınar Sk. No:5, Ataşehir	2909645	4098289	33	9
+Önder Motor - Hero İstanbul Showroom	Bosna Bulvarı 29, Üsküdar	2908047	4102801	33	9
+Elkar Dış Ticaret Motorlu Araçlar	İlham Sokak 68-70, Sultanbeyli	2927673	4098587	33	9
+Dodo Motors Kawasaki Yetkili Servis	Gezi Cd. 24-a, İlkadım	3633260	4130656	33	9
+Michelin - Delbes Motorlu Araçlar Euromaster	No:22/C Göktürk Mah. 4. Organize Sanayi Bölgesi 150099 Nolu Cadde, Gaziantep	3738546	3714067	28	9
+Kale Pratt&Whitney Ucak Motoru Fabrikası	Çamlık Sokak, Gaziemir	2712405	3834460		9
+S.S Eskişehir İli Motorlu Taşıyıcılar Kooperatifi	MAHALLESİ NO: ESKİŞEHİR No:7 75. Yıl (Sultandere) Mh, Selami Vardar, Odunpazarı	3061106	3973776		9
+Motrio Servisi Kenan Auto Service Gebze	Ragıp Demirkol Blv. no:80/A, Çayırova	2940475	4082335	33	9
+Özel Salem Motorlu Taşıtlar Sürücü Kursu	Kışla Sk. No:23, İlkadım	3633324	4128429	10	9
+Motto Agiz ve Dis Sagligi Poliklinigi Lara Sube	1543. Sk. No : 1, Muratpaşa	3073671	3685777	6	4
+Mitsubishi Motors ve Fuso Yetkili Servisi Oto Klinik	Sanayi Sitesi 2. Nolu Sk. No:14 Blok Daire: 15, Biga	2725275	4023511	33	9
+MotoLastikcim MotoExhaust Motosiklet Lastik Satış Montaj ve Balans	74. Sokak 6A, Esenler	2885560	4106959	33	9
+Ümraniye Motorlu Taşıt Sahipleri ve Şoförleri Esnaf Odası	Mert İş Merkezi, Mithatpaşa Caddesi 5, Ümraniye	2909895	4102459	22	9
+Özel Yeşil Bafra Motorlu Taşıt Sürücüleri Kursu	Cumhuriyet Meydanı Meydan İşhani No:9, Bafra	3590309	4156744	10	9
+Zirhli Motor Premium Yuki Voge Benda Yetkili Bayi-Yetkili Servis	ZIRHLI MOTOR, 87. Sk. No : 2 D:6A, Zeytinburnu	2891549	4099868	33	9
+Motopay	Kızılırmak Cd. No:59, Muratpaşa	3071605	3690350	33	9
+Motoled	Köroğlu Blv. No: 14, Muratpaşa	3071886	3690425		9
+MotorTurkiye	1136. Sokak 2A, Yenişehir	3461224	3678696	33	9
+Mottoria	Girne Blv 192 A, Karşıyaka	2710981	3846716	33	9
+MotoStop	1396. Sk. No:57/A, Konak	2714793	3842616	33	4
+Mototech	1527. Sk, Konak	2715819	3843751		4
+Motosun	1. Gündoğdu Sokak, Osmangazi	2906995	4018977	33	9
+Motoser	Salih Tozan Sk. Yavuz Apt No:7/A, Şişli	2900382	4106831	33	9
+MotoREF	Kışla Cd. No:1, Bağcılar	2885176	4105612	33	9
+motoruma.com	Sarayardı Caddesi 44, Kadıköy	2903472	4099708	33	9
+Motocity.kadıköy	Kadıköy	2903492	4098819	33	4
+Motoek	Zühtüpaşa Ömer Efendi Sokak 2a2 D:ükkan, Kadıköy	2903959	4098653	33	9
+MotoAvm	Piri Reis Sk. No:9, Fatih	2897523	4101551	33	9
+Motogezer	Kasımpaşa Yönü, Piyalepaşa Blv. No:65 D, Şişli	2896793	4104761	33	9
+Mototarz	Altınkapı Sokak 2A, Selçuklu	3249749	3789418	33	9
+MotoCrazy	Anadolu Blv, Timko Sk 20 H/6, Yenimahalle	3277271	3994988	33	9
+Motomekanik	Konrad Adenauer Cd. 46/A, Çankaya	3286012	3986558	33	9
+Motosenkron	Diyar Sk. 6A, Sancaktepe	2922239	4100903		9
+ANTİK MOTEL	3069 Sokak No:4 (Belediye Karsisi) Alaçatı Çeşme	2637558	3828727	4	9
+Yıldız Motel	Fatih Cd. No:44, Karaburun	2662587	3851602	4	9
+Ergul Motel	Yeşilyurt Sokak No:13/A, Ayvacık	2659026	3954490	4	9
+Tekinler Motor	Çanakkale	2641191	4014492	27	4
+Kartalkaya Motel	sokakağzı mahallesi, Ayvacık	2620659	3946366	4	9
+Sokakagzi Motel	Ayvacık	2620781	3946587	4	4
+Atılgan Motor	Şht. Astsubay Coşkun Tezelli Sk No:5A, Keşan	2663022	4085443	33	9
+Gebece motor	Atatürk Cd, Finike	3013198	3635298		9
+Yılmaz Motor	Gazi Yakup Satar Caddesi 95A, Tepebaşı	3052547	3978268	33	9
+Güven motor	Petrol Cd. No:18, Batman	4111763	3787467	33	9
+Motopark 07	Fatih Cd. 14 B, Muratpaşa	3070096	3690390	33	9
+Kasapoğlu MotorS	751. Sk. 5-3, Muratpaşa	3070027	3690742	33	4
+Zorlu Motors	Tarım, Perge Blv. No:63, Muratpaşa	3073747	3687908	33	9
+Oğuz Motor	Kızılırmak Cd. No:41, Muratpaşa	3071573	3690137	33	9
+Kızkalesi Motel	Site Sk, Erdemli	3414537	3646271	4	9
+Yüksel Motel	Ayaş Yemişkumu Mahallesi, Erdemli	3418089	3649207	4	9
+Gursoy Motor	Müftüler Sk, Erdemli	3430849	3660853	33	9
+MotİVa EĞİTİM	Limonluk mah. 2417 sokak, 36. Cadde Motiva iş merkezi D:1. Kat, Yenişehir	3459548	3679893	10	9
+Motocabbaz Plus	34. Cadde 68/B, Yenişehir	3454582	3678266	33	9
+Hrp Motor	SİTELER MAH. G.M.K BULVARI NO:34/B OTOGAR KARŞISI, Akdeniz	3464316	3681609	33	9
+Derya Motel	Begonya Sk. No:2, Manavgat	3139284	3677381	4	9
+Bykara Motel	Begonya Sokak 20, Manavgat	3139531	3677685	4	9
+Motor Dünyasi	Manavgat	3144209	3679494	33	4
+MotİF DÖŞEme	Emek mahallesi Barbaros caddesi 3073 sokak no3, MOTİF DÖŞEME MOTİF, Manavgat	3146648	3679000		9
+Motorcu Serkan	Sarıpınar Sokak 71J, Balçova	2705601	3837546		9
+Ozge Motel	435. Sokak 41, Didim	2727339	3735721	4	9
+Kaptan Motor	Buca	2715299	3836546		4
+Teknik Motor	Üniversite Blv. no:239/A, Şahinbey	3733305	3704979	33	9
+Aksiyon Motor	A, Ağalar Cd. No:24, Torbalı	2736454	3815015	33	9
+Motto döner	Cemal Bülbül Sokak 17B, Karşıyaka	2709760	3845803	1	9
+Koru Motel	Gelibolu	2681916	4057175	4	4
+Motto Ören	Enver Güreli Cd. No:178, Burhaniye	2693741	3949736	2	9
+Cantürk Motel	Etiler Cd. No:52, Edremit	2693808	3957352	4	9
+CS Motors	İnkılap Cd. no:130, Menemen	2707499	3860962	33	9
+Motoplus İzmir	1396. Sk. No: 51/A, Konak	2714816	3842636	33	4
+Altan Motor	Atatürk Bulvarı 97, Bergama	2716777	3910579	33	9
+Ata Motor	20036 Sokak 8/A, Karesi	2785827	3965503	33	9
+Ege Motor	5303. Sk. No:52, Yunusemre	2737730	3861362	33	4
+Durak Motor	5339. Sk. No:4/A, Yunusemre	2738160	3862083	33	4
+HB Motors	Meşrutiyet Blv. No:24, Efeler	2782961	3785033	33	9
+Power Motor	Kubilay Cd. 5J, İncirliova	2771651	3785155		9
+Erkan Motor	Mehmet Akif Cd, Bayındır	2765457	3821911	33	9
+Hero Motor Türkiye	4518 (ASFALT, 1124. Sk. No:27, Nazilli	2829328	3789565		9
+Ertekin Motors	Barış Mahallesi Osman Akça Tüccarlar Sitesi 6 Nolu Sok. 34/5, Alaşehir	2854274	3835533	33	9
+Profesör Motor	Dr. Ahmet Toprak Cd. No:111 D:B, Karesi	2787440	3965243		9
+Gökhan Motors	KARESİ, Galericiler Sitesi 186 sk, Karesi Sokağı No:20	2784915	3965837	33	9
+Rüyam Motel	Erdek	2778535	4040795		4
+Arda Motel	Piri Reis Cd. No:68, Erdek	2778222	4041169	4	9
+Boncuk Motel	Aba Mevkii Marmara Adası	2756724	4058042	4	9
+Favori Motor	İstanbul Cd. no:112, Osmangazi	2906114	4020341	33	9
+Yenkar Motosiklet	Gri Cadde No : 2, Nilüfer	2893817	4022347	33	9
+Polat Motor	Dereağzı Cd. No:6, Süleymanpaşa	2755046	4098002	33	9
+Özen Motor	Dereboyu Cd No:6 Beysan Sanayi Sitesi, Beylikdüzü	2868010	4100304	33	9
+ZS Motors	Gökevler Mah. Autopia Galericiler Sitesi B49 / Z.KAT, Esenyurt	2863428	4101950	33	9
+Cengiz Motor	Adnan Kahveci Blv. no : 59 / B, Bahçelievler	2886752	4100421	33	9
+Hiv Motors	Bestekar Rakim El Kutlu Sk. 2/a, Bakırköy	2886797	4098120		9
+Cetinkaya Motors	Anadolu Cd. 111c, Esenler	2886740	4106093	33	9
+motorcu erol	Sanayi 1. Sk. No:31, Lüleburgaz	2734446	4140701	33	9
+Cesur Motor	Kanarya Sk. No:7/b, Saray	2791440	4144690	33	9
+Bozkuş Motors	Ulubatlı Hasan Caddesi 1, Başakşehir	2876936	4109842		9
+Tuncez Motors	Çerkezköy	2798921	4128182	33	4
+Gölpınar Motors	Ziyagökalp Mahallesi İOSB Bağcılar Güngören San. Sit 12. Blok No:36, Başakşehir	2880700	4107931	27	9
+Sakirtaş Motors	Parkönü Cd, Bakırköy	2887809	4098380	33	9
+Necat Motor	Oğuzhan Cd. No:4 D:a, Fatih	2894038	4101494	33	9
+Motto Kampüs	Bahar Sitesi A8 Blok D:22, Kadıköy	2903269	4100771	10	9
+Zenn Motor	Açıkgöz Sokak 6A, Kadıköy	2904251	4099265	33	9
+Moto Master	Ömer Efendi Sk. no:3/1/b, Kadıköy	2903945	4098670	33	9
+Uçar Motor	İnci Çıkmazı Sokak 7, Üsküdar	2904836	4102291	33	9
+Uçar Motor	İnci Çıkmazı Sokak 7, Üsküdar	2904570	4102259	33	9
+Motto Akademi	Cendere Yolu 64, Eyüpsultan	2893856	4114119	10	9
+RSA Motorsports	Merdivenköy Yolu Cd. No:29/a, Ataşehir	2911189	4098217		9
+YYK Motor	Barbaros blv, Eski Yıldız Cd. 26/A, Beşiktaş	2900767	4104365	33	9
+Ercan Motors	Ayazmadere Cd. & Pazar Sok. & Otim Yolu 2/4 D:1, Beşiktaş	2900734	4106097	33	9
+Moto Guven	Talatpaşa Cd. No:339, Kağıthane	2898989	4108263	33	9
+Denizli Motor	Fevzi Çakmak Blv. Yanyolu No:196, Pamukkale	2909947	3776622	33	9
+Gerezlİ Motor	Karaman Caddesi 431, Karatay	3251953	3781668	33	9
+Fix Motors	Favzi Çakmak Mh. Oto Galericiler sitesi 10436. Sk. NO:3D, Karatay	3251858	3790729	33	9
+Moto Has	Meydan Cd. No.14/A, Kütahya	2997658	3942156	33	9
+Tşof Motel	TŞÖF-Sivrihisar Tesisleri	3155957	3943764	4	9
+Mevlana Motor	Vatan Cd. No:129, Tepebaşı	3052964	3977521	33	9
+Şahin Motorsiklet	Yeni Çarşı Sk, Kadınhanı	3221250	3823959	33	9
+CB Motors	Göreme Sk. No:3 D:F, Odunpazarı	3061543	3973817	33	9
+Motus Otomotiv	Konya Organized Industrial Zone, 9. Sk. NO:37, Selçuklu	3262469	3797995		9
+Nazlı Motor	Kemal Kaynaş Cd. no:90/C, Karaman	3321154	3718536	33	9
+Motaysan Ayna	Recep Tayyip Erdoğan Cad./2 Sok. D:3, Aksaray	3400278	3826597		9
+KYS Motors	Farabi Cd. No:45/A, Melikgazi	3551057	3871907	33	9
+motto Children	Yukarı, Hoşdere Cd. No:10/A, Çankaya	3284972	3990410	10	9
+Görkem Motors	Kulu	3307215	3908981	33	4
+Motor Plus	Osman Bey Cd. No:51, İnegöl	2951704	4007648	33	9
+Uyar Motors	Gençlik Cd. No:31/A, Pendik	2924591	4089606	33	9
+Motley Kuaför	Halay Sk. No:3, Kadıköy	2908649	4096363	33	9
+Quick Motosiklet	Şemsettin Günaltay Cd. No:5A, Kadıköy	2909666	4095800		9
+Anadolu Motor	Albayrak Sk. No:4, Çayırova	2940793	4087758		9
+Zen Motor	Cevizli Mahallesi, Bağdat Cd.Hasanbey Apt No 490-492 Dükkan 2, Maltepe	2914456	4091689	33	9
+Sideway Motor	Namık kemal mahallesi Sütçü İmam caddesi, Tek Selvi Sk. No:8, Ümraniye	2908731	4102354	33	9
+Tepe Motor	Fatih Caddesi 130A, Pamukova	3016574	4050478	33	9
+Baysal Motel	Sarialan Yaylasi, Kartalkaya Yolu Üzeri, Bolu	3179164	4064777	4	9
+Akademi Motosiklet	Ömer Türkçakal Bulvarı, Fırat Sk. No:41, İzmit	2994918	4075012	10	9
+Motali Restaurant	Köy Konağı Restoran, Kartepe Caddesi 25	3013063	4069216	3	9
+Mekanik Motor	Esendal Sk. No:9/A, İzmit	2994894	4076672	33	9
+Fertan Motor	Muhsin Yazıcıoğlu Blv. No: 108, Serdivan	3037966	4077064	33	9
+Motobike 37	Alparslan Türkeş Blv. Altınşehir sitesi no :7-C, Kastamonu	3378111	4139091	33	9
+Milano Motors	46042. Sokak, Dulkadiroğlu	3693601	3757380	33	9
+Business Motors	İpekyol Blv. Yanyolu 60 A, Haliliye	3878626	3716491	33	9
+VertigoBeach Motel _ Foça	Büyük Deniz Sahil Caddesi 91, Foça	2674536	3866426	2	9
+Ayvalık Sözer Motel	İnönü Caddesi 60, Ayvalık	2666699	3930673	4	9
+Sokakağzı Özlem Motel	Sokakağzı Ayvacık Çanakkale	2620793	3946509	4	9
+Sivrice Cicek Motel	Balaban Koyu, Ayvacık	2623283	3947333	4	9
+Sivrice Rıhtım Motel	İskele Mevki Sivrice sahili Bektaş Köyü, Ayvacık	2624822	3947200	4	9
+Enez Altun Motel	Gaziömerbey Mahallesi Kışlaaltı Mevkii İnci Sokak Enez-Edirne	2606582	4065580	4	9
+Aydogan Apart Motel	Aşağı Keçibükü küme evleri No 154, Marmaris	2813136	3676792	4	9
+Akkum Gezer Motel	Sığliman sok, Marmaris	2808535	3671837	4	9
+Akdeniz Motor Yenileme	Kepez	3064176	3692446	33	4
+Moto Adv Garage	Zeytindalı Şehitleri Cd. No: 56/4D B2 Blok 24, Kepez	3065577	3694469	33	9
+Gölhisar Motorlu Araçlar AŞ	Adnan Menderes Blv. No: 84/A, Fethiye	2913139	3663478	33	9
+Candle Light Motel	Candle Light Otel & Apart, Ovacık Mah, Fethiye	2915535	3658394	4	9
+Akbulut Motor Kumluca	Adnan Menderes Bulvarı 56, Kumluca	3029287	3636445	33	9
+Adrasan YAVUZ MOTEL	Sahil Caddesi 116, Kumluca	3046303	3631020	4	9
+Yamaha Motor Dadaş	Serik Cd. Yan Yolu no 78, Kepez	3078104	3691571	33	9
+Kumsal Pansiyon/Motel	Orhan Veli Kanık Caddesi 6, Silifke	3413144	3645980	4	9

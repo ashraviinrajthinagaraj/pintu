@@ -1,0 +1,401 @@
+#2_26_38 2_29_40 2_29_41 2_26_39 2_26_40 2_25_40 2_27_38 2_26_41 2_27_36 2_28_36 2_29_36 2_30_36 2_31_36 2_34_36 2_28_40 2_30_40 2_28_41 2_35_37 2_32_36 2_33_36 2_35_36 2_27_37 2_36_41 2_38_37 2_27_39 2_32_39 2_27_40 2_30_37 2_28_37 2_28_38 2_28_39 2_32_41 2_27_41 2_29_37 2_40_40 2_31_41 2_35_42 2_36_36 2_31_37 2_32_37 2_39_38 2_29_38 2_29_39 2_30_39 2_31_38 2_30_38 2_32_38 2_33_37 2_34_37 2_33_38 2_34_38 2_37_37 2_39_39 2_35_38 2_34_39 2_33_39 2_38_40 2_32_40 2_31_40 2_34_40 2_35_40 2_30_41 2_37_40 2_40_37 2_33_40 2_36_40 2_36_37 2_36_39 2_35_41 2_36_38 2_37_39 2_37_41 2_37_38 2_33_41 2_38_38 2_38_39 2_38_36 2_40_36 2_40_38 2_41_37 2_34_41 2_39_40 2_39_41 2_40_41 2_41_41 2_41_38 2_42_38 2_41_39 2_42_37 2_43_39 2_44_39 2_43_38 2_41_40 2_43_40 2_44_37 2_43_37 2_42_41
+Saade Kahvaltı	Darussaade otel, Akbıyık Cd. No:90, Fatih	2897889	4100392	1	9
+Bal Kahvaltı	Adalar Sk. No: 23/A, Odunpazarı	3051548	3977581	1	9
+Kahvaltım Sarkuteri	Naci Topçuoğlu Bulvarı 23D, Şehitkamil	3733012	3707691		9
+Kahvaltıcı Mustafa	Peyas Mahallesi 61 Tekel Cad. Yanyolu Çeysa Diyarpark Sitesi Altı, Kayapınar	4016361	3794787		9
+Çeşme Sedir Kahvaltı	Sokak No:4 Fahrettinpaşa Mahallesi, 2234, Çeşme	2632961	3832064	1	9
+Cevizli Bahçe Kahvaltı	Edirne Karaağaç mahallesi, Bosnaköyü yolu sokak no:30, Bosnaköyü yolu	2655389	4165918	1	9
+Mola Kahvaltı Salonu	Sabuni, Eski Cami Altı Bedesten Çarşısı Yanı, Kuyumcular Sk. No:6, Edirne	2655461	4167620	2	9
+Van Kahvalti Salonu	İstiklal Cd. 17A, Akdeniz	3463292	3680161	1	9
+Sarı Demlik Kahvaltı	Tekin Apartmanı, 1501. Sk, Muratpaşa	3073986	3685802	1	9
+Van Kahvalti Bahcesi	Türkmenbaşı Cd. No:7, Alanya	3198146	3655071	1	9
+Çatıaltı Köy Kahvaltısı	İstiklal Caddesi No:9/A, Manavgat	3145168	3680864	1	9
+Van Kahvaltı Evi	Defterdar Yokuşu Sok. 52/A, Beyoğlu	2898241	4103050	1	9
+Zeytindalı Kahvalti Mangal	Buca	2727037	3832590	1	4
+Mavrova Kahvaltı Salonu	Foça	2689714	3871230	1	4
+Parkozak Kahvalti EVİ	Kozak Yaylası, Bergama	2715369	3917430	1	9
+Amigo Kahvaltı Evi	Çiçekli Mahallesi Çiçekli Caddesi no:36 Çiçekliköy, Çiçekli Cd. No:36, Bornova	2728598	3849893	1	9
+Aktuğ Köy Kahvaltısı	Çiçekliköyü, Akasya Sk No:23, Bornova	2728988	3849667	1	9
+Papara Koy kahvaltisi	Bodrum	2748980	3703440	1	4
+Cumhuriyet Kahvaltı Kafe	Muammer Aksoy Cd. 28/C-B, Nilüfer	2891383	4022542	1	9
+Vişne Bademli Kahvaltı	27. Arda Sok No: 1/A, Mudanya	2892085	4029150	1	9
+Banicka Kahvaltı Salonu	Hamidiye Cd. No:94, Osmangazi	2899186	4024270	1	9
+Van Kahvalti Lounge	Dr. Sadık Ahmet Cd. 248/B, Avcılar	2871711	4097266	1	9
+Ortaköy Cafe Kahvaltı	Eski Bahçe Sk. No:31 D:33, Beşiktaş	2902505	4104984	2	9
+Hadika Kahvaltı Evi	Ebe Kızı Sok. No: 16/40, Şişli	2898984	4105584	1	9
+Zeytin Kahvaltı Salonu	Org. Kıvrıkoğlu Cd. No:70, Tepebaşı	3044288	3979652	2	9
+Doyuran Kahvaltı Salonu	Demirciler Sk. No:7/C, Odunpazarı	3051564	3977176	1	9
+Halim Et Kahvaltı	75. Yıl Cd. No:24, Beykoz	2921261	4111408	1	9
+Çınaraltı Künefe & Kahvaltı	Demokrasi Cd. No:76, İzmit	2996173	4076340	2	9
+Sürmene Kahvaltı Dünyası	Çarşı Mahallesi, Trabzon Rize Yolu, 61600 Sürmene/Trabzon	4011678	4091356	1	9
+Maruf Kahvaltı & Unlu Mamülleri	Pr. Ahmet Taner Kışlalı Sokak 24, Çanakkale	2641349	4013726	1	9
+Bizim Bahçe Kahvaltı Salonu	Lozan Cd. No:21, Edirne	2653557	4165849	1	9
+Def'i Gam Cafe Kahvaltı	Akkum Cd. No:5, Seferihisar	2678464	3819105	2	9
+Gün ışığı kahvaltı evi	Kahramanlar Cd, Söke	2730486	3766149	1	9
+Asmalı Çardak Kahvaltı Evi	No:52 48400, Kayacık Cd, Bodrum	2729468	3709701	2	9
+Çitlembik Gözleme ve Kahvaltı Evi	Atatürk Cd. No:39, Buca	2728019	3836460	1	9
+Badem Kahvaltı ve Gözleme Evi	küme evler yolu no:333, Foça	2689358	3871866	1	9
+Kirazlı Bahçe Kahvaltı Evi	Çamlık Cd. No:12, Bornova	2728102	3850105	1	9
+Hasköy Kahvaltı Evi - Çiçekliköy	Yaka Caddesi 60, Bornova	2731419	3850945	1	9
+Değirmen Yaka Kahvaltı ve Restoran	Ekin Sk. No:3, Bornova	2732600	3851255	1	9
+Çavuşoğlu Kahvalti Gözleme EVİ	MİLAS, Muğla	2771779	3726259	1	9
+De Gidim Dee Restaurant & Kahvaltı	Muğla - Bodrum Karayolu Üzeri, Beypınarı Mevkii, Milas	2789708	3730635	1	9
+Cakmak Gonenli Sarkuteri Kahvalti	İzzettin Çalışlar Cd. No:26, Bahçelievler	2887066	4100209		9
+Faralya Mutfak Kahvaltı Kafe	Hoşnudiye Mahallesi Kızılcıklı Mahmut Pehlivan Cad, Altın Sk. no: 9/A, Tepebaşı	3051107	3977749	1	9
+Kampçı Kahvaltı Yemek Cafe	Koz Beytepe Sitesi, Beytepe Mah. Kanuni Sultan Süleyman Blv 5365., Çankaya	3271313	3985945	1	9
+Canbazoğlu Et Mangal Kahvaltı	Ziya Gökalp Mahallesi, Adana Caddesi, No:223 D330 229, D:227, Ereğli	3405981	3752719	1	9
+Gubate Restaurant ve Kahvaltı Evi	Mehmet Akif Ersoy Cd. Aydın Sit D:22/C, Talas	3555307	3870082	1	9
+Kayseri Acuka Kahvalti Evi	Elçibey Cd. No:38, Talas	3555563	3870223	1	9
+Esma Sultan Köy Kahvaltısı	4. Pınar Sk. No:18, Yıldırım	2917178	4017763	1	9
+Müptela Kahvaltı Brunch Restaurant	Lale Sk. No:4, Ataşehir	2911015	4099031	1	9
+Markabahce Et Mangal Kahvaltı	Ömerli Cd. No:153, Çekmeköy	2934060	4108728	1	9
+Farfara Kahvalti ve Sinirsiz Kanat	Şht. Hakan Turan Cd. No:28, Keçiören	3285815	3999996	2	9
+Keyf-i Tıkır Kafe ve Kahvaltı	Yakuplu Cd. No:182, Şile	2984171	4113109	2	9
+Serpmeköy Trabzon Köy Kahvaltısı	Demokrasi Cd. 68/A, İzmit	2996327	4076328	1	9
+Eylul Kahvalti Evi and Cafe	32. Sokak No:45, Arsuz	3591860	3644269	1	9
+Karlısu Karaca Kahvaltı Salonu	Hatay karaca kahvalti & et, Antakya	3611175	3626544	1	9
+Kültür Cafe ve Kahvaltı Restoranı	kültür kafe, no 52 a, Kemaliye	3849677	3926147	2	9
+Cinar Et Kavurma ve Kahvalti	Malatya	3873386	3839521	1	4
+Sutcu Kenan Kahvalti Salonu	Cumhuriyet Cd, İpekyolu	4339511	3850143	1	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606257	3982609	4	9
+Has Bahçe 22.5 Kahvaltı Cafe	Ferahiye Cd. No:37, Edirne	2651907	4165417	1	9
+Begonvil Plus Gozleme ve Van Kahvaltisi	Cad No:124, Konyaaltı	3052898	3686503	1	9
+Gelincik 75 Kahvaltı Mantı Evi	poligon sokak no 37/4 Yakaköy/, Bornova	2732274	3849419	1	9
+ÇINAR Restaurant Kahvalti & Kırdüğün Salonu	Kızılcaköy Mahallesi Kızılcaköy Sokak No:695, Efeler	2777150	3786000	1	9
+Etrim Doğa Restaurant & Köy Kahvaltısı	Etrim Doğa Restaurant, Bodrum	2759118	3705476	1	9
+Zehra'nın Mutfağı Kahvaltı-Gözleme-Yemek	Moil Sel-Ra Petrol, Kafacakaplancık Mahallesi 272, Yatağan	2814764	3739537	1	9
+Taş Köprü Cafe Kahvaltı & Restaurant	Birgi Mahallesi İnönü Sokak No:4, Ödemiş	2806223	3825116	1	9
+Ethem Efendi Kahvaltı Bağdat Caddesi	Tütüncü Mehmetefendi Cd. No:1/1, Kadıköy	2906063	4097163	1	9
+Samatya Cafe and Van Kahvalti Salonu	Sahil Şeridi, Kocamustafapaşa Mahallesi Kennedy Cad, Narlıkapı Cd. No, Fatih	2893306	4099926	1	9
+Eyup Sultan Van Kahvalti Salonu	Defterdar Cd. No:8, Eyüpsultan	2893726	4104290	1	9
+Kardeşler Restoran, Kahvaltı & Kebap Salonu	Tiyatro Yanı, Taşpazar Adese Yolu, Ebulfeyz Elçibey Cd, Aksaray	3401770	3836785	1	9
+Şirin Bahçem Kahvaltı ve Gözleme Evi	2.DİNÇ ÇIKMAZI NO:4, Yıldırım	2917123	4017508	1	9
+Garipce Aydin Kahvalti ve Balik Restaurant	Garipçe Cd. No:78, Sarıyer	2910923	4121358	1	9
+ERN Atasehir Van Kahvalti Salonu	Ataturk mahallesi meric caddesi, turkuaz plaza no:5/6, Ataşehir	2912225	4099082	1	9
+Mumi Kaş Nargile Cafe & Kaş Kahvaltı	Liman Sk. No:28 D:B, Kaş	2963892	3619870	2	9
+Yeşil Vadi Kahvaltı Salonu ve Restaurant-Yakaköy	Özbek Sokak 1A, Bornova	2731681	3851443	1	9
+Bizim Ora Kahvaltı Evi, Cafe ve Restaurant	Yeniköy Küme Evleri No:393, Bodrum	2767792	3708342	1	9
+Gölyazı Gönül Sofrası Et Balık Kahvaltı	Cumhuriyet Cd No:52, Nilüfer	2868003	4017003	1	9
+Beyzade Ateşbaşı (Kebap Künefe Baklava Kahvaltı)	Salih Omurtak Sk. No: 103, Kadıköy	2903637	4100593	1	9
+Ağva Kendine Has Cafe, Kahvaltı, Restaurant	Mahallesi, Yakuplu Cd. No:176, 34990, Şile	2984156	4113119	2	9
+Tereci Yöresel Bakkal - Mavişehir Mağazası & Kahvaltı Salonu	Caher Dudayev Bulvarı 9/a, Çiğli	2706704	3847721	33	9
+Farkı Şahane Organik Gurme Şarküteri ve Kahvaltı Salonu	Muratpaşa Mahallesi, Haşıl Efendi Caddesi No;14, Yakutiye	4127158	3990369	1	9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Hoşgeldiniz Kebap evi kilo ile Kahvaltı & Meze Döner Kafe	Şevket Tokuş Cd. No:22, Alanya	3200286	3654732	1	9
+Kahvaltıdayım	Paşa Mandıra Caddesi 41A, Beykoz	2923218	4118942	1	9
+Frida Kahvaltı	Dardanos, Çanakkale	2636585	4007667	1	9
+Narlıbahçe Kahvaltı	Eski Mimoza Düğün salonu, prina fabrikası arkası, Ayvalık	2675607	3933637	1	9
+Gönlübol Kahvaltı	Atatürk Cd. No:76, Silifke	3410608	3644902	1	9
+PınarBaşı Kahvaltı	Pınarbaşı Elvanlı Erdemli	3436534	3670574	1	9
+Filozof Kahvaltı	1735. Sk. no 179, Karşıyaka	2709776	3845916	1	4
+Keyfince Kahvalti	Mehmetalan, 1.sokak No:2, Edremit	2695520	3963071	1	9
+Öyküm Kahvaltı	1001. Cd, Didim	2740842	3741568	1	4
+Zeytin Kahvaltı	Efeler	2776354	3786946	1	4
+Canevim Kahvaltı Ve	MEŞELİK MAHALESİ, MERKEZ SOKAK NO:138, D:4, Milas	2759385	3714895	1	9
+Bi Kahvalti	Sinanpaşa Mahallesi Ihlamurdere Cad, Çelebi Oğlu Sk. No:21-23/B, Beşiktaş	2900285	4104340	1	9
+Cumbalı Kahvaltı	Ihlamurdere Caddesi 7, Beşiktaş	2900396	4104387	2	9
+Değirmenci Kahvaltı	4. Pınar Sk. No:21, Yıldırım	2917340	4017574	1	9
+Ada Kahvaltı	Büyükada Avm, Özdemir Sokak 5/1B, Adalar	2913230	4087375	1	9
+Sahanda Kahvaltı	Baykal Sk. No:10, Ataşehir	2915399	4097589	1	9
+Kahvaltı Sofrası	Pazar Cd, Giresun	3844240	4090777	2	9
+Kahvaltıcı Edip	Çiftehan Sk, Sur	4023726	3791213	1	9
+Istasyon Kahvalti	Fatsa-Ordu karayolu üzeri 1.km Shell Akaryakıt istasyonu içi	3752946	4102199	1	9
+Köşe Bahçe Kahvaltı	12038 Sk No.37, Çeşme	2637362	3827928	1	4
+Zeytuni Meyhane & Kahvaltı	194. Sk. No:2, Foça	2675453	3866876	1	4
+Çakır Kahvaltı Evi	Yeşilyurt Köyü İç Yolu, Ayvacık	2657023	3955758	1	9
+Karaagac Nehir Kahvaltı	Karaağaç A101 Yanı, Edirne	2652315	4165288	1	9
+Van Kahvalti Salonu	Kennedy Caddesi 81, Bakırköy	2888407	4097842	1	9
+Balıkesir Peynir & Kahvaltı	Eczacılar Sk. No:11, Alanya	3199984	3654506	2	9
+Günbeyi Kahvaltı Salonu	Şevket Tokuş Cd. No:21, Alanya	3200228	3654699	1	9
+Palet Kahvaltı Evi	4153. Sk. No: 20, Urla	2683661	3837001	1	4
+Zeytinaltı Kahvaltı ve Mangal	İhsaniye Küme Evleri No:44, İzmir	2681141	3827309	1	9
+Ata Kahvaltı Evi	Kuşadası	2725987	3785439	1	4
+Kupula Kahvaltı ve Restaurant	Bodrum	2727070	3701973	1	4
+Çetilik Köy Kahvaltısı	Kavakderesi Caddesi No:22, Bodrum	2728653	3704527	1	9
+Dirmil Köy Kahvaltısı	Bodrum	2732260	3710846	1	4
+Kozalak Kahvaltı Evi	Çiçekli Cd. No:15, Bornova	2728440	3849923	1	9
+Quzine Kahvaltı Evi	Aşık Veysel Cd. 17/A, Bodrum	2734094	3712659	1	9
+Tirali Kahvalti&Izgara	Unnamed Road, Söke	2734422	3774054	1	9
+Hanbağı Et Kahvaltı	Atatürk Cd. No:177 D:35395, Buca	2726157	3835650	1	9
+Sade Kahvalti ve Cikolata	Yalı Mahallesi, Ahmet Kemal Baysak Bulv, 6500. Sokak No:14-C, Karşıyaka	2708502	3847536	2	9
+İskele Kahvaltı cafe	1807/1 sokak, İsmail Sivri Sk. no 6A, Karşıyaka	2709809	3845674	1	9
+Morisi Kahvaltı Bostanlı	Nebil Susup Sk. no:159/A, Karşıyaka	2710062	3845613	1	9
+Firuze Kahve Kahvaltı	Savran Sk No:19, Foça	2683865	3873898	1	9
+Yandı Kahvaltı Gözleme	Eski Foça Yolu Sk. No:11, Menemen	2701192	3867762	1	9
+Kızılkardeşler Kahvaltı Salonu	Çanakkale Asfaltı-Türkelli Cd. No:48, Menemen	2702471	3866828	1	9
+80ler Kahvaltı Alsancak	Yüzbaşı Şerafettin Bey Sokak 52, Konak	2714523	3843768	2	9
+Yıldız Köy Kahvaltısı	Belevi İzmir-Aydın otoyolu Selkçuk gişeleri çıkışında, Kale, Selçuk	2743415	3801111	1	9
+VATAN KahvaltI Restaurant	Nazarköy mh savanda kurudere yolu no 102/4, Kemalpaşa	2744822	3838898	1	9
+Bella Kahvaltı Diyari	Belediye meydanı, 133. Sk. No:26, Nazilli	2832563	3791668	1	9
+Hanedan Kahvaltı & Kafe	Fatih Mehmet Bey Cd, Ödemiş	2806705	3825535	2	9
+Gözde Şarküteri Kahvaltı	Broyt Suites, Bağdat Caddesi 290, Kadıköy	2906529	4096824	1	9
+Alaçatı Kahvaltı ve Kafe	Garanti Bankası yanı, Gazi Mustafa Kemal Paşa Mahallesi Şeker Sok, Çerkezköy	2800178	4128707	1	9
+Uzundere Piknik ve Kahvaltı	Subaşı Mah, Çatalca	2845093	4121184	1	9
+Moda Van Kahvaltı	Moda Cd. No:163 D:A, Kadıköy	2902403	4098045	1	9
+Limon Kahvaltı - Galata	Tatar Beyi Sk. no:19, Beyoğlu	2897544	4102609	1	9
+Pişi Pişi Kahvaltı	Nova Plaza, Recep Paşa Cd. Crystal Ap No:7/1, Beyoğlu	2898542	4104005	1	9
+Beşiktaş Zeytindalı Kahvaltı	Çelebi Oğlu Sk, Beşiktaş	2900283	4104357	1	9
+Akyayla Kahvalti Evi	1523. Sk. No:14, Merkezefendi	2908127	3777893	1	4
+Yaşam Kahvaltı Bahçesi	Ataturk Blv No:33, 64000, Uşak	2938625	3862938	1	9
+Aysegul Kahvaltı Evi	Demirciler Sk. No:4 D:A, Odunpazarı	3051542	3977155	1	9
+Otantik Kahvalti Evi	Cumalıkızık Mahallesi 2, Orta Sokak No: 24/2, Yıldırım	2917251	4017423	1	9
+Birçe Kahvaltı Bahçe	Safran Yolu Caddesi 119/1, Yalova	2923956	4061117	1	9
+Afyon Kahvaltı Sofrası	18C-18D, Ataşehir Blv	2912597	4099271	1	9
+Kum Saati Kahvaltı	Çevre Yolu Osmangazi Cd No:49, Hendek	3074014	4079213	1	9
+Katık Kahvaltı Salonu	Bastoncular çarşısının hemen arkasındayız, Eski Cami Sk. aprt. No:49, Devrek	3195408	4122070	1	9
+Capa Balik ve Kahvalti	Samandağ	3594863	3607661	1	4
+Betüş Sıkma ve Kahvaltı	cemil cahit güzel bey cad 23/B, Şehitkamil	3735012	3707521	1	9
+Etipak Kebap Kahvaltı	Adnan İnanıcı Cd. no:43, Şehitkamil	3733124	3707905	1	9
+Pişi Kahvaltı&Cafe	Eski Garajlar Sokak 5D, Sivas	3702620	3974419	1	9
+Eskici Bistro & Kahvaltı	Halilye Şanlıurfa, Haliliye	3879698	3716517	2	9
+ALâ Kahvaltı-Cafe	Balık Ayağı Bulvarı 35A, Karaköprü	3879392	3721145	2	9
+Meşhur Kahvaltıcı Kadri	Dabanoğlu Mahallesi.Gazi Caddesi.Hasan Paşa Hanı, Sur	4023717	3791286	1	9
+Meşhur Kahvaltıcı Kadri	Diclekent Blv. 86 B, Kayapınar	4018079	3794691	1	9
+Diyarbakirevi Kahvaltı ve Cafe	Dörtayaklı minare yanı, Dicle Sk. No:20, Sur	4023783	3791087	2	9
+Saraykapı Cafe & Kahvaltı	Sur	4023898	3791526	1	4
+Rıhtım Kahvalti Evi & Restorant	Çeşmealtı Balık Restoran, Yalı Caddesi 197, Urla	2674833	3839338	1	9
+Cilek Kahvalti Salonu ve Manav	Cennetdere caddesi no: 24, Ayvacık	2646916	3952379	1	9
+Makara Kahvaltı Et ve Balık	Atatürk Caddesi No 76, Ezine	2615241	3976671	1	9
+Karaağaç SARI Cafe&Kahvaltı	Ressam Hasan Rıza Caddesi 16, Edirne	2652524	4165467	2	9
+Güneş Büfe Kahvaltı Evi	İskele Mahallesi Atatürk Caddesi No:13AD, Datça	2768640	3672654	1	9
+Tabiat Ana Kahvaltı Bahçesi	sağlık sok100 A, Fethiye	2906765	3669207	1	9
+Renkli Bahce Kahvaltı Evi	Akdamlar Mah, Konyaaltı	3051841	3687040	2	9
+Serde-SİN Kahvalti & Mangal	Yalı Cd, Muratpaşa	3073890	3686908	1	9
+Narlıkuyu Yoruk Kahvaltı Salonu	Mersin-Antalya Karayolu Üzeri, Silifke	3410557	3644766	1	9
+Lezzet Sofrasi Kahvalti Salonu	Silifke Cd, Erdemli	3421785	3652757	1	9
+Gülsüm Hanım Kahvaltı Evi	Kuşadası Söke Yolu	2732339	3777832	1	9
+Bodrum Hayat Kahvaltı Evi	Aşık Veysel Caddesi 1, Bodrum	2734385	3712635	1	9
+Ruhi Bey Kahvaltı Evi	Namık Kemal Cd, Söke	2733340	3773458	1	9
+Daşdibi Kahvaltı & Kafe Bodrum	2143 Sok No:17/1, Bodrum	2739067	3703941	1	9
+Konya Mandırası Kahvaltı Salonu	1138 sk. No:10/A Yenidoğan Mah, Konak	2715447	3842179	1	9
+Keyfi Seyir Kahvaltı Evi	Kozbeyli köyü mahallesi No:14, Foça	2689656	3871269	1	9
+Akin Ova Kahvalti Bahcesi	3091. Sk. No:43, Edremit	2696114	3958042	1	4
+Aklan Cafe Ve Kahvaltı Salonu	1470. Sokak, Konak	2714667	3843987	2	9
+Börülce Restaurant Kahvaltı Izgara	Börülce Restaurant, Yaka Cd. No : 29/1, Bornova	2731198	3850776	1	9
+Barış Alanı Cafe ve Kahvaltı	5731. Sk. 9/A, Yunusemre	2739185	3862678	2	4
+Manolya Ağacı Villa - Kahvaltı	Hasan Tahsin Cd. No:128, Beylikdüzü	2860311	4097103	1	9
+Beyzade Izgara Ve Kahvaltı Salonu	Bayramdere mahallesi Yeniköy-Boğaz yolu no 353 BURSA	2839050	4038029	1	9
+Akbatı Van Kahvaltı Salonu	Koza Mahallesi, 1638. Sokak Babacan Yapi,Crown Delux No: 1b D13, Esenyurt	2866835	4106068	1	9
+Van Kahvaltı Lounge Beylikdüzü	Sağlam Residence No: 20D, Esenyurt	2864052	4101784	1	9
+ES menemen ve kahvaltı salonu	Adaş Sk. 17/A, Arnavutköy	2874152	4118161	1	9
+Mirra Kahvaltı ve Bazlama Tostlar	Vezir Cd. No:51 D:B, Fatih	2893148	4100982	1	9
+Urartu Van Kahvaltı Cafe	Yavuz Türk Sokak 10, Kadıköy	2903063	4099300	2	9
+Yigit Sofram Gozleme ve Kahvalti	Kılıçalipaşa Mahallesi Sıraselviler Caddesi, Yeni Yuva Sk. 31 A, Beyoğlu	2898329	4103147	1	9
+Binbasi Cesmesi Kahvaltı & Restaurant	Zümrüt Sk. No:31, İstanbul	2893186	4116504	1	9
+Alsancak Unlu Mamuller Kahvaltı	Karun Avm No:50, Uşak	2940052	3866690	2	9
+Kahva Nargile Kafe&Bistro	Mesaj Caddesi 41, Selçuklu	3252131	3801299	2	9
+Van Kahvaltı Sarayı Nevşehir	Esentepe mahallesi Ürgüp caddesi pfhorzaim parkı yanı Nevşehir merkez	3473575	3863025	1	9
+Park Pide Izgara Kahvalti	Tavlusun Mahallesi, Gaffar Okkan Bulvarı, Malatya Karayolu No: 14/A, Melikgazi	3557943	3873148	1	9
+HSB Sariyer Borekçisi ve Kahvalti	Mustafa Kemal Cd. 22/A, Kartal	2917186	4091243	33	9
+MamİKler Kahvalti & KÜNefe & Dondurma	607/1. Sk. No:38, Gebze	2942409	4079185	33	4
+Havva Hanım Erenköy Kahvaltı	Şemsettin Günaltay Cd. No:232, Kadıköy	2907908	4097735	1	9
+Ceviz Altı Gozleme ve Kahvaltı	Tavşanlı Atatürk Caddesi 101, Gebze	2951165	4082025	1	9
+Kokoz Ev Yemekleri - Kahvalti	Üsküdar Cd, Şile	2961002	4117611	1	9
+Melodi cafe kahvaltı salonu	Ankara Cd. 81-79 D:81-79, Pamukova	3017180	4050782	2	9
+Kartepe Belediyesi Kahvaltı Evi	Meleksuyu Cd, Kartepe	3011924	4069910	1	9
+Ziyafet pide ve kahvaltı konsepti	Necip Fazıl Cd. No:3, Amasya	3581209	4065104	1	9
+Asmaaltı Pide ve Kahvaltı Salonu	Büyükoyumca Mahallesi, Şentepe Cd, Atakum	3620530	4135539	1	9
+Kablan Tost & Kahvalti Salonu	No:, 49-Irmak Sk. No:30, Sivas	3703351	3974711	1	9
+Melodi Van Kahvaltı Cafe	280. Sokak 3, Haliliye	3880139	3717673	2	9
+Tatvera Kahvalti Kunefe Kebap	Recep Tayyip Erdoğan Blv. No: 148, Haliliye	3881943	3716286	33	9
+Sur içi kahvaltı cafe	Mahallesi, Melik Ahmet Cd. No:20, Sur	4023425	3791113	1	9
+Zinciriye Konagi Kahvalti Ve Cafe	zinciriye konağı kahvaltı cafe, ulu cami arkası, Sur	4023526	3791246	2	9
+Botanik Yöresel Kahvaltı Bahçesi	Kayabaşı Mah. Çiftlik Mevki, Altınordu	3793921	4095699	2	9
+Şahane Yöresel Kahvaltı Bahçesi	Çiftlik Mevki Sokak 1, Altınordu	3793797	4095036	1	9
+Safak Kahvalti ve Yemek Salonu	Cami Nebi Mahallesi Kıbrıs Cad. Dağkapı, D:25, Sur	4023448	3791547	1	9
+Saray Kofte Haslama Kahvalti	Nefsipulathane Mah. Buket Sok. Hamamçimeni İş Merkezi, No:55/J, Akçaabat	3956514	4102525	1	9
+Bulut Pastanesi ve Kahvaltı Salonu	Midyat	4137135	3741535	2	4
+Sütçü Kız Kahvaltı Cafe	Halkbankası Yanı, Cumhuriyet Cd. Baran İş Merkezi Teras Kat, Tatvan	4228804	3849336	1	9
+Ararat Restaurant ve Kahvaltı Salonu	İshak Paşa Sk. No:60, Doğubayazıt	4410094	3953539	1	9
+Çeşmekeş Butik Otel & Kahvaltı Bahçesi	1132. Sokak 9, Çeşme	2628426	3831501	4	9
+Fener Butik Otel Cafe&Kahvaltı	1112. Sk. No:54, Çeşme	2628148	3832082	4	4
+Carpe Diem Kahvalti ve Balik Restaurant	3053. Sk No:22, Çeşme	2630151	3832598	1	4
+Seher Teyzenin Gözleme ve Kahvaltı Bahçesi	2051. Sk. 22 K D:1, Çeşme	2630868	3832316	1	4
+Yörükbeyi Kardeşler Doğal Köy Kahvaltısı	Karabel Sokak No:43/3, Seydikemer	2950395	3680639	1	9
+Cakirlar Kardelen Et Mangal Kahvalti	1992 sokak No:6/A, Konyaaltı	3055885	3687874	1	9
+Kahvaltıcı Ömer Usta ve Kebap Salonu	Güllük Cd. Toprak Pasajı, Muratpaşa	3069563	3688978	1	9
+Green Garden Kahvaltı Et Mangal	bahçe evi, Yalı Cd. no 140, Muratpaşa	3074669	3686786	1	9
+Dutlu Bahçe Köy Kahvaltısı ve Mangal	1907. Sk. No: 55/1, Muratpaşa	3075417	3686158	1	4
+Tursucu Baba Kahvalti Salonu-At Ciftligi	Ortaköy Mevkii No:106, Mersin	3342106	3667415	1	9
+Altinoluk Kahvalti Cafe Et Balik	Mareşal Fevzi Çakmak Blv. no: 228, Urla	2683158	3836836	1	9
+Nar Çiçeği Yalıkavak Kahvaltı Evi	Kayacık Caddesi 18, Bodrum	2729392	3709942	1	9
+Hatay Sultan Sofrasi Kahvalti Evi	Karaçay 2 sk no:39, Arsuz	3582893	3635778	1	9
+Yeşil Bahçe Kahvaltı ve Et Mangal	Türkeli yıldırım mah, Eski Foça Yolu Sk. no 12, Menemen	2701126	3867783		9
+Taşev Kuyu, Tandır ve Kahvaltı Salonu	YENİ ÇAMKÖY MAH. SU ÇIKAN MEVKİİ, NO: 7, Şehzadeler	2738612	3871907	1	9
+İnciraltı Kahvaltı ve Kır Düğün Salonu	Karabağ Mah.Yolu Üzeri, İncirliova	2771288	3786981		9
+Efe Köy Kahvaltisi Ve Cay Bahcesi	köprü başı, Efeler	2784295	3788400	1	9
+Kucuk Azmak Aplangec Kahvalti ve Caybahcesi	Aplangec Sk. No 15, Yatağan	2812778	3729713	1	9
+Gul Bahcesi Kahvalti ve Yemek Salonu	Atatürk Mah. Samanyolu Sokak. No: 8/B, Boğaziçi Temel Lisesi Karşısı, Tire	2772545	3810056	1	9
+Yiğithan Sofrasi ve Yöresel Van Kahvaltı	Halkalı, Hürriyet Cd. No:33, Küçükçekmece	2880268	4104690	1	9
+Turkuaz Havuzbaşı Düğün ve Kahvaltı Salonu	PAZARCIK MAHALLESİ ESKİ İSTANBUL YOLU ÜZERİ 2.KM, SULTAN KÜME EVLER, Saray	2795654	4144658		9
+Van Ahtamara Beyoğlu Kahvaltı Evi	Van Ahtamara Beyoğlu Kahvaltı Evi, Mis Sk. no:26 iç kapı no: 2	2898149	4103645	1	9
+Hacıoğlu Izgara Etliekmek Serpme Kahvaltı	Opet Petrol İçi, Yeni İstanbul Cd, Selçuklu	3251688	3796801	1	9
+Narli Bahce Cumalikizik Kahvalti Evi	Ferdağ Sokak No:8, Yıldırım	2917275	4017588	1	9
+Asma Altı Gözleme ve Kahvaltı Evi	Cumalıkızık Mahallesi,Eğrek sok No3/A Cumalıkızık Köy Meydanı, Yıldırım	2917230	4017633	1	9
+Ormanika Kahvaltı Alabalık ve Kamp Tesisi	1. Cd No: 260, Yalova	2922884	4057108		4
+Eylül Yöresel Van Kahvaltı Sarayı	Uğur Mumcu Cad. Koza Sok No:118 D:15, Çankaya	3288036	3989713	1	9
+Havva Hanım Trabzon Köy Kahvaltısı	Şemsettin Günaltay Cd, Kadıköy	2908805	4096473	1	9
+Riva Hilal Köy Kahvaltısı & Mangal	Riva Yolu Sokak 24, Beykoz	2917587	4116392	1	9
+Hammuşun Yeri Yağmur Kahvaltı Salonu	Döver Mah. Döver Sokak Köy Meydanı Türbe Yanı, Defne	3612457	3611507	1	9
+Peri Konağı Kahvaltı ve Yemek Evi	Gaziosmanpaşa Blv. No:214/a D:850, Tokat	3655196	4031180	1	9
+Taş Ev Balık Et ve Kahvaltı Salonu	Gülbahçe Mahallesi Karapınar CaddesiNo:17/A, Urla	2663996	3837663	1	9
+Cınaraltı Kafe Kahvaltı Urla Yagcılar Koyu	Demircili Yolu Üzeri, Urla	2670046	3824154	2	9
+SCS Bag Bozumu Kahvalti Cafe Restaurant	No: 155, Keşan	2645590	4063219	2	4
+Caferli Koyu N. Deniz Kahvaltı Evi	Mahallesi Cami, Davutlar Caddesi 25A, Yunusemre	2731738	3775806	1	9
+Aden Bahçesi Kozbeyli Kahvaltı / Çi Börek	Küme Evler No:78, Foça	2689262	3871532	1	9
+Çiçekli Köy Kahvaltı Şelale Restoran Cafe	Yaka Caddesi 2, Bornova	2729323	3849874	2	9
+New Saray CSZE Nazarköy Kahvaltı ve Restaurant	Kemalpaşa mahallesi Nazar köy savanda kuru dere yolu küme evler no	2743920	3838691	1	9
+Golyazi Golgoren Et Balik Kahvalti ve Pansiyon	GÖLYAZI MAHALLESİ MUSTAFA KEMAL ATATÜRK BULVARI NO:25/A, Nilüfer	2868334	4016795	1	9
+Kiziloren Kuzuhan Et Mangal ve Koy KahvaltIsI	Konya - Beyşehir Yolu 28.km Kızılören Mevki, Beyşehir Cd. No:514, Meram	3215660	3789671	1	9
+Visneli Dogal Kahvalti Restoran ve Keyif Bahcesi	2.gökdemir sk no 9/a, Uşak	2939703	3864135	1	9
+Eğriçimen İncek Izgara Kahvaltı Et Restaurant	Turgut Özal Blv. No: 73, Gölbaşı	3269066	3979206	1	9
+Hamzaoğlu Akçaabat Köfte & Balık & Kahvaltı Salonu	MEŞRUTİYET MAH SELANİK CAD NO 50:A/B, Çankaya	3285707	3991873	1	9
+Cumhuriyetkoy Gul Park Kahvaltı Ve Et Mangal	Beykoz Caddesi 44/1	2925532	4112319	1	9
+Bambu Garden Kahvaltı &Fast food Cafe	Muhsin Yazıcıoğlu Caddesi no 80, Sungurlu	3437949	4016435	1	9
+Amasra Kahvalti Restoran Turgut Reis Cafe	Gen. Mithat Ceylan Cd, Amasra	3239021	4174905	2	9
+Niyazi Usta Hamsiköy Sütlacı Köy kahvaltısı	Hamsiköy Mh, Maçka	3947955	4068820	1	9
+Şahin Mangal/Şahin Çiftlik Kahvaltı Yeri	Oylat Tahtaköprü Yolu 14. km. İnegöl Bursa	3757688	4103003	1	9
+Çiçekli Köy Asmalı Kahvaltı Evi & Kır Düğünü	Çiçekli Köy, Bornova	2731639	3851364	1	9
+Havuzlu Bahçe Kilo ile Et ve Kahvaltı Bahçesi	Akhisar Cd, Şehzadeler	2744168	3863194	1	9
+Çemrek büfe köy Kahvaltı gözleme köy ürünleri	Milas Yatağan karayolu üzerinde	2792250	3730423	1	9
+Tatlıcı Kenan Kahvaltı salonu - Restaurant - Kafe - pastane	Baklacı Sokak No:377, Alaşehir	2852930	3837342	1	9
+Akbaşlar Kasabi Köfte Izgara Çorba Ve Kahvalti Salonu	Akhisar Gölmarmara Yolu	2787792	3882140	1	9
+Huzur park otel Pide Kebap Izgara-Serpme kahvaltı	çukur mah.gökçebey cad.no:165 yenice yolu üzeri 2.km, Yenice yolu	3212904	4129559	4	9
+Midyat Beyaz Konak Yoresel Serpme Kahvalti Kafe Restoran ve Tarihi Konak	Akçakaya mah. Cumhuriyet cad. No:40Midyat 111 Sokak	4137675	3741697	2	9
+Günaydın Kahvaltı	Bağlar Cd. No:2, Serdivan	3036217	4077126	1	9
+Konak Kahvaltı	Hasan İkiz Cd. 8/A, Dörtyol	3622612	3683523	1	9
+Çeşme Bazlama Kahvaltı	18000/1. Sokak 4, Çeşme	2638301	3825460	1	9
+Avluda Kahvaltı Alaçatı	11005/1. Sk No:6, Çeşme	2637449	3828348	1	4
+Bonjour Da Kahvaltı	3182 sokak no:2 sakarya mah, Çeşme	2631768	3833063	1	9
+Urla Kadıköy Kahvaltı	622 Sokak No: 2, Urla	2673981	3832619	1	9
+Bi İkramcık Kahvaltı	Fevzipaşa vehbibey mahallesi, Cami Sk. no:7, Ayvalık	2669399	3931928	2	9
+Fabrika Kahvalti Evi	Çanakkale	2637595	4008361	1	4
+Kahvaltı Dünyası-Waiter	Ayvacık	2640458	3960051	1	4
+Pisi Kahvalti Kas	Hükümet Cd. No:3, Kaş	2964196	3619910	1	9
+Misa Kahvalti Evi	Fethiye	2905180	3672298	1	4
+Fesleğen Kahvaltı & Mangal	Fethiye	2909376	3658110	1	4
+Albatros Kahvaltı Salonu	Adnan Menderes Cd. No:11 No: 7, Anamur	3286422	3606897	1	9
+Kahvaltı Keyf-i Manzara	Atatürk Cd. No:46, Kuşadası	2729548	3778160	1	9
+CanCan Gurme Kahvaltı	4009. Sk. No:6, Bodrum	2725827	3700588	1	4
+Zirve Kahvaltı Salonu	Atatürk Caddesi 87A, Buca	2727561	3836639	1	9
+Vanar Yemek ve Kahvaltı	3015. Sk. No: 02, Buca	2728082	3831545	1	4
+Luca's Kahvaltı Evi	Lucas Cafe, 6497. Sokak 12A, Karşıyaka	2708597	3847184	1	9
+1912 Kahvalti Firin	7447/13. Sk. no:22b, Karşıyaka	2711337	3849506	33	4
+Deniz kahvaltı bahçesi	Okul 3. Sk. 2A, Aliağa	2703452	3885358	1	9
+Serenti Kahvalti cafe	Şht. Sami Akbulut Cd. No:89 D:87, Dikili	2688660	3906754	2	9
+Herdan Gurme Kahvaltı	Mustafa Kemal Blv, Edremit	2695066	3960284	1	9
+Yeni Gün Kahvaltı	Değirmen Sk. No:4, Bergama	2718158	3912294	1	9
+Ardahan Kahvaltı Evi	Sevgi Sk. No:9, Bornova	2732071	3851074	1	9
+Dağmaran Kahvaltı Evi	Ekin Sk. No:8, Bornova	2732669	3851225	1	9
+Masal Kahvaltı Evi	2509 Sokak No: 12, Efeler	2779457	3784050	2	9
+Geçit Kahvaltı ve Restoran	Kemalpaşa	2761396	3833509	1	4
+tarihi köyüm kahvaltı	Kumbağ Köyü İç Yolu, Süleymanpaşa	2745835	4087700	1	9
+Salkim Koy Kahvalti	"Esençay köyü doyurum restaurant yanı 09370, Esençay, Karacasu	2858321	3779551	1	9
+Ayanoglu Mandira ve Kahvalti	Barbaros Cd, Nilüfer	2897853	4021320	1	9
+Seyir Kahvaltı & Izgara	Vize	2777580	4157773	1	4
+Kanyon Kahvaltı&Izgara	Saray	2796948	4147897	1	4
+Dülger Et & Kahvaltı	Dr. Çeşme Caddesı no:126, Çatalca	2843678	4116290	1	9
+Beyzade Künefe & Kahvaltı	Maliye Cd. NO:10/A, Beyoğlu	2897716	4102362	33	9
+Çakır kahvaltı 50.yıl	B Caddesi 56, Sultangazi	2887209	4109048	3	9
+Semt kahvaltıcısı & Cafe	Sinanpaşa Mahallesi, Ihlamurdere Caddesi, Çelebi Oğlu Sk. No 22, Beşiktaş	2900283	4104373	2	9
+Lazoğlu Kahvaltı Salonu	Esenlerli Sk. No:19, Meram	3249882	3787016	1	9
+Palize Kahvaltı Mandıra	Tarihi Buğday Pazarı, Sahibiata Cd, Karatay	3249969	3786776	1	9
+Bucaklıoğlu Köy Kahvaltısı	Antalya	3025131	3703935	1	4
+Eskihan Kahvaltı Evi	Erciyes Blv, Melikgazi	3551622	3863172	1	9
+Kızlarağası Kahvaltı Salonu	Fidan Apartmanı, Barış Manço Cd. No:34, Kocasinan	3548363	3873670	1	9
+İzot Diyarbakır Kahvaltısı	Rabindranath Tagore Cd. No:5, Çankaya	3286147	3987751	1	9
+Cumalıkızık Konağı Kahvaltı	4. Pınar Sk. No:8, Yıldırım	2917074	4017864	1	9
+Posus Cafe ve Kahvaltı	Namık Kemal Cd, Kartal	2919715	4089098	2	9
+Roke Balık ve Kahvaltı	Rumelifeneri Liman içi mevkii No:1, Sarıyer	2911550	4123376	1	9
+Reçine Kahvaltı ve Izgara	Emek Cd. No:300, Maltepe	2916714	4095929	1	9
+KÜNefecİ Ahmet & Kahvalti	Abdullah Ateş Sk. No:2, Pamukova	3017030	4050642	2	9
+Altınköy Kahvaltı Evi	2044. Sokak 5A, Altındağ	3295629	3997420	1	9
+Antakya Kahvalti Evi	Kocabdi Mh. Kurtuluş Cd. Beyazıt Sk. No:5, Antakya	3616628	3620150	1	9
+Adalar Kahvaltı Balık	Adalar Köyü Yolu, Kırıkhan	3649867	3650327	1	9
+Ada Kahvaltı Restoranı	siteler caddesi gölkent sitesi karşısı, Dörtyol	3609563	3689792	1	9
+Bulvar Sarkuteri ve Kahvalti	3417. Cd. No:108 D:A, Atakum	3623617	4134317	2	4
+Koçak Kahvaltı Sarayı	Milli Egemenlik Bulvarı 47, Şehitkamil	3734897	3706966	2	9
+Sürmelim Cafe ve Kahvaltı	Sanayi, D885, Sivrice	3929493	3847278	1	9
+Peynircim kahvalti Şarküteri	Hamdi Uzunalioğlu Caddesi 2, Bulancak	3823679	4093762		9
+Tepe Piknik ve Kahvaltı	No:86A, Ayancık	3467652	4194135	1	4
+Kırıntı Kahvaltı Salonu	Atatürk Mahallesi. Fevzipaşa Caddesi.Büyük Çarşı, No.44, Erzincan	3949682	3974696	1	9
+Doğal Annem Kahvaltı Evi	Kuşcular Cd. no:33/A, Urla	2675177	3829295	1	9
+Cafe doguş kahvaltı salonu	yesılyurt/agora mevkıı, Karabağlar	2657693	3955523	2	9
+Lezize Van Kahvaltı Sofrası	Yenibademli Yol, Gökçeada	2590224	4022829	1	9
+Efsane Köy Kahvaltısı ve Restaurant	Efsane Köy Kahvaltısı Göynük Mahallesi Antalya Kemer Anayol Üzeri, Konyaaltı	3064376	3686575	1	9
+Alaçam Kahvalti ET Mangal	2272. Sokak 63, Muratpaşa	3080832	3686020	1	9
+Saklı Cennet Kahvaltı Mangal	Sera Sk. no:6, Balçova	2703514	3839121	1	9
+Bademler Köylüm Kahvaltı Salonu	Seferihisar Caddesi 25, Urla	2684071	3827948	1	9
+Kuşpınarı Gözleme ve Kahvaltı Salonu	İzmir	2691475	3832827	1	4
+Gölbaşı Kahvaltı Gözleme Evi	Atatürk Cd. No:178, Kuşadası	2729100	3775953	2	9
+Zay Yalıkavak Kahvaltı Evi	Kayacık Cd. No:67, Bodrum	2729609	3709031	1	9
+İrme Köy Kahvaltı Evi	Dağbelen Mahallesi Bodrum Cad 6774 Sokak No: 3, 2 Yalıkavak Yolu Üzeri	2733200	3707992	1	9
+SAKLI BAHÇE Kahvaltı EVİ	Ağaçlı köyü, Söke	2734455	3774064	1	9
+Vera Kır Kahvaltı İzmir	2256/1. Sk No:1, Buca	2725845	3834831	1	4
+Beyaz Papatya Kahvaltı Salonu	Hürriyet Cd. No:149, Buca	2727080	3832436	1	9
+Duman Kahvaltı Fırın ve Cafe	Yeni Girne, 7610. Sk. no/55, Bayraklı	2711734	3848145	2	9
+Magiras Et Mangal Kahvaltı	Köy Yolu Sokak No 244, Malkara	2680910	4086409	1	9
+Seyir Kahvaltı & Restaurant & Cafe	dede cad No 13, Edremit	2698907	3960814	1	9
+Mayroka Kahvaltı ve Peynir Evi	Şair Ömer Blv. No:36/B, Efeler	2781292	3784855	1	9
+Çaydibi Gözleme ve Kahvaltı Evi	Köyiçi Sk No:46, Efeler	2784585	3789159	1	9
+Sultan Ana Koy Kahvaltisi	Dereağzı Köyü İç Yolu No:224/B, İncirliova	2773832	3787427	1	9
+25 Cağ Kebap & Kahvaltı	Sarısazlık Mevki, Milas	2769226	3722768	1	9
+Lökler Bal Kahvaltı Yeri	Yatağan	2798871	3730364	1	4
+Kardeşler Börek ve Kahvaltı Salonu	Denizciler Sk. No:12/C, Ödemiş	2797758	3823248	1	9
+Alaaddinbey Konağı Köy Kahvaltısı	Alaaddinbey Cd. No:65, Nilüfer	2891816	4019442	1	9
+ON6 Et Mangal and Kahvaltı	Lefkoşe Cd. No: 78, Nilüfer	2897234	4017737	1	9
+Günbatımı Et Mangal & Kahvaltı	Günbatımı Kahvaltı & Restaurant, Gökçeören mah. Gökçeören köy cad., Osmangazi	2898566	4017181	1	9
+Günbatımı Et Mangal & Kahvaltı	Günbatımı Kahvaltı & Restaurant, Gökçeören mah. Gökçeören köy cad., Osmangazi	2898762	4015360	1	9
+Doburca Park Şelale - Kahvaltı	413. Sokak No:12, Osmangazi	2899981	4019415	1	9
+İyi Huylu Kahvaltı Salonu	Kazım Kaynak Caddesi 73, Merkezefendi	2906377	3777007	1	9
+Cakmak Gonenli Sarkuteri Kahvalti	Talatpaşa Cd No:10, Bahçelievler	2886734	4099912		9
+Defne Bahcesi Kahvalti Mangal	Cebeci Sk. NO:13/A, Başakşehir	2871951	4109088	1	9
+Ala Cafe ve Kahvaltı Salonu	Veliköy Belediyesi, Çerkezköy	2793859	4126138	2	9
+İrem Kahvaltı ve Gözleme Evi	sultanbahçe caddesi no 45, Saray	2804859	4154607	1	9
+Peçka Et Mangal Kahvaltı	Çatalca	2845225	4116691	1	4
+Sahra Kahvalti ve Kahve Evi	Halide Edip Adıvar Cd. No:23/A, Burdur	3027369	3771593	1	9
+Sille Kemeraltı Cafe&Kahvaltı	Hacı Aliağa Sokak 39, Selçuklu	3241908	3792773	2	9
+Senturk Kahvalti Ve Borek Salonu	Gediz	2939344	3898834	1	4
+Suvari Binicilik Brunch Kahvaltı	Balcalı Arkası Erkan Kolejine Varmadan Sağ Tarafta, Seyhan	3526085	3702229	1	9
+Gümüş Bahçe Kahvaltı salonu	5. Sokak 25, Niğde	3475665	3799746	1	9
+Dirilis Konagi Köy Kahvaltisi	Saldede Sokak No:7, Yıldırım	2917373	4017448	1	9
+Vitalen Han Kafe & Kahvaltı	Kestane Cd. No:55, Altındağ	3287175	3993591	1	9
+Herdem Kahvaltı ve Ev Yemekleri	Ümraniye	2911585	4102539	1	4
+Çarşı Börek & Kahvaltı Kafe	Güneş Sokak 5, Ümraniye	2909010	4102562	2	9
+Simitiz Cafe and Kahvaltı Salonu	Cumhuriyet Cd. No:54, İzmit	2992319	4076250	1	9
+Balı Beyi Kahvaltı & Brunch	İrfan Erdem Cad Balı Camii Karşısı, Ereğli	3146108	4132388	1	9
+Begonvil kahvalti ve kır bahçesi	6006 sokak No13, Defne	3611436	3612757	1	9
+Yusuf Dayı Kahvaltı Salonu	Hatay /Defne ilçesi	3613239	3611945	1	9
+Amanos Kahvaltı Ve Kır Bahçesi	31000, Gülderen Köyü Yolu, Antakya	3612987	3627979	1	9
+Hayal Kahvaltı ve Ev Yemekleri	Muhittin Özkefeli Blv. No:22, İlkadım	3634724	4127921	1	9
+Babadağ Cafe Ve Kahvaltı Salonu	Peyami Sefa Sokak 19, İlkadım	3634003	4127908	2	9
+Van Kahvaltı Sarayı Elazığ	İmam Efendi Blv, Elazığ	3918063	3866380	1	9
+Beyzade Konağı Kahvaltı & Cafe	Artuklu	4074381	3731437	2	4
+Moral Kafe ve Kahvaltı Salonu	Elmas 8 Sitesi Mezopotamya Mah Musa Anter Caddesi A, No : 15, Kayapınar	4016477	3793938	2	9
+Van Kahvaltı Sarayı Diyarbakır	611/2 sokak Çeysa pilatinum sitesi no:6 BA B blok, Kayapınar	4015528	3794400	1	9
+Tarihi İnciraltı Kahvaltı Kafe	Nebioğlu Sk. 36-3, Sur	4023798	3791508	2	9
+Van Kahvaltı Sarayı Bingöl	Bayarsa Apartmanı, Zeki Ergezen Bulvarı 23/A, Bingöl	4049294	3889549	1	9
+Otel Saracoglu Kahvaltı Salonu	Cumhuriyet Caddesi 21, Bayburt	4022700	4025967	1	9
+Özden Bal&Kahvaltı Salonu	1. Kazımkarabekir Caddesi 48, Yakutiye	4127134	3991027	33	9
+Edremit Ahtamara Organik Kahvaltı	EDREMİT yazısı Karşısı Ahtamara Organik Kahvaltı, sahil cad Eski	4326031	3842574	1	9
+Asude Pasta Gevrek Ve Kahvaltı Salonu	Atatürk Blv, Çeşme	2637994	3828890	33	9
+Manzara Kahvaltı/Kebap İntepe/canakkale	İzmir Sokak 20, Çanakkale	2632789	4001376	1	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606710	3983208	4	9
+Altin Portakal Kahvalti Mangal Evi	Konyaaltı	3053033	3686377	1	4
+Âlâ teras Cafe & Kahvaltı Salonu	İstemihan Talay Caddesi 26A, Yenişehir	3458579	3679622	2	9
+Palmiye Kır Düğün ve Kahvaltı Salonu	Ülkü Yolu, Edremit	2699429	3958528	1	9
+Şenyuva Şelale Kahvaltı Evi ve Restoran	Efeler	2784394	3788617	1	4
+Çamlı Köşk Kahvaltı Evi ve Cafe	tren yolu üstü sok no 19, Efeler	2775566	3785284	2	9
+Özbahadır Künefe Tatlı ve Kahvaltı Salonu	Irlamaz Yolu Cd NO: 2A, Turgutlu	2770155	3848865	33	9
+Seyir Tepe Çay ve Kahvaltı Evi	Selvili Köyü Yolu, Akhisar	2775666	3902597	2	9
+Bursa Meşhur Kahvaltıcı Kadri Usta	"Ertuğrul, Ahmet Taner Kışlalı Bul", Nilüfer	2891468	4022575	1	9
+Saklı Bahçe Botanik ve Kahvaltı Evi	Kemer Botanik, Koru Cd. No:1, Eyüpsultan	2891079	4116223	1	9
+Tas Degirmen Kahvalti ve Canli Alabalik	Elektrik Cd. No:313, Meram	3237262	3785461	1	9
+Şener Açık Büfe Kahvaltı Salonu	260. Sokak 3B, Karaman	3321946	3718407	1	9
+Çamaltı Aile Restaurant ve Kahvaltı Salonu	Durmuşlu Mah . Merkez Sokak No:3 Dagilcak, Kozan	3583517	3755158	1	9
+Çamaltı Aile Restaurant ve Kahvaltı Salonu	Koza Sokak 3, Kozan	3583506	3751008	1	9
+Cumalıkızık Köy Kahvaltısı Baba Ocağı	Orta Sokak no:8, Yıldırım	2917294	4017448	1	9
+Cumalıkızık Sefa Osmanlı Kahvaltı Evi	Yunus Aralığı Sokak 6, Yıldırım	2917175	4017573	2	9
+Nida-i İkram Kahvaltı ve Gözleme Evi	Eğrek Sk No:5, Yıldırım	2917213	4017600	1	9
+Mis Başak Kahvaltı Salonu Ostim	Yenimahalle	3274699	3996674	1	4
+Pınaraltı Kır Bahçesi ve kahvaltı salonu	Defne	3612461	3611564	1	4

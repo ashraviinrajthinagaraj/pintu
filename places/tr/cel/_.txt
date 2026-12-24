@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_66_73 3_52_80 3_80_75 3_57_82 3_68_83 3_58_81 3_76_81 3_51_80 3_53_78 3_52_79 3_54_76 3_82_75 3_82_79 3_70_73 3_65_79 3_64_72 3_59_72 3_55_79 3_58_75 3_58_77 3_71_83 3_55_78 3_52_81 3_72_82 3_63_73 3_53_81 3_56_82 3_53_82 3_69_77 3_53_83 3_59_80 3_56_73 3_57_73 3_59_73 3_62_73 3_61_73 3_58_73 3_57_81 3_55_75 3_58_80 3_58_72 3_60_72 3_54_81 3_79_77 3_65_75 3_58_82 3_56_76 3_69_73 3_65_82 3_65_72 3_64_73 3_65_73 3_66_72 3_71_74 3_72_72 3_86_76 3_70_74 3_72_74 3_67_72 3_64_83 3_68_73 3_71_81 3_61_75 3_62_81 3_54_75 3_54_74 3_55_74 3_60_81 3_57_80 3_66_83 3_54_77 3_73_82 3_76_76 3_55_76 3_69_81 3_73_75 3_74_74 3_53_79 3_54_79 3_54_80 3_69_79 3_54_78 3_56_77 3_55_77 3_60_80 3_59_81 3_70_77 3_73_81 3_56_74 3_56_75 3_57_76 3_70_82 3_55_80 3_57_77 3_57_78 3_57_75 3_56_78 3_56_80 3_56_79 3_57_79 3_79_81 3_80_81 3_55_81 3_65_80 3_57_74 3_55_82 3_84_76 3_61_74 3_60_77 3_54_82 3_67_79 3_68_78 3_60_75 3_59_78 3_74_82 3_54_83 3_81_82 3_64_79 3_61_79 3_60_78 3_64_75 3_58_74 3_67_77 3_59_75 3_59_74 3_60_74 3_63_74 3_63_75 3_60_76 3_58_78 3_59_76 3_58_79 3_60_79 3_61_76 3_62_76 3_62_77 3_68_76 3_61_77 3_62_78 3_83_75 3_63_82 3_63_78 3_63_76 3_64_76 3_63_77 3_78_75 3_65_76 3_66_74 3_69_75 3_69_74 3_81_74 3_67_75 3_65_77 3_69_76 3_71_77 3_68_77 3_71_73 3_86_79 3_70_76 3_88_75 3_71_75 3_66_78 3_66_79 3_67_78 3_70_79 3_70_78 3_71_79 3_61_80 3_59_82 3_61_81 3_64_80 3_63_80 3_63_81 3_66_80 3_68_80 3_67_81 3_68_81 3_69_80 3_64_82 3_70_80 3_61_82 3_72_73 3_62_82 3_64_81 3_68_82 3_85_79 3_67_82 3_70_81 3_73_72 3_74_73 3_71_80 3_72_80 3_72_77 3_72_78 3_73_80 3_72_76 3_73_74 3_74_75 3_74_76 3_74_79 3_66_82 3_75_73 3_75_74 3_82_74 3_76_73 3_77_74 3_75_75 3_76_75 3_77_75 3_78_76 3_78_77 3_80_73 3_78_73 3_80_74 3_75_81 3_79_78 3_78_79 3_81_75 3_79_76 3_79_75 3_80_76 3_75_80 3_74_81 3_67_83 3_65_83 3_69_83 3_78_82 3_70_84 3_70_83 3_69_82 3_80_77 3_81_76 3_77_81 3_79_79 3_79_82 3_75_82 3_82_82 3_83_78 3_82_78 3_83_74 3_85_78 3_86_77 3_86_78 3_88_79 3_87_77 3_84_81 3_85_80 3_86_81
+Celay Hotel	42. Sk. no:9, Fethiye	2915856	3657819	4	4
+Köfteci CELAL	Şehitler Mahallesi Şehitler Sokak No:459, İnegöl	2943171	4012761	1	9
+Celebrity Etiler	Nisbetiye Cd No:96, Beşiktaş	2903356	4108020	1	9
+Celebi Restaurant	Esenboğa Havalimanı Yolu 22. Km, Akyurt	3296578	4007910	1	9
+Çelebi Otel	Hürriyet Cd. 15 Sok No:2, Siverek	3931905	3775377	4	9
+Çelik Perde Sarayı	Sarıkız Mah, Cumhuriyet Blv. No:36/B, Edremit	2692587	3958725	33	9
+Gusto Celepoğlu Konağı	Yayla Cd. No:50, Kırklareli	2722275	4173828	1	9
+Donerci Celal Usta	Ankara Cd. No: 30/A, Fatih	2897489	4101360	1	9
+Dönerci Celal Usta	Reşit Paşa Cd. 75/B, Ümraniye	2910359	4101462	1	9
+Celalettin Gozusulu Ilkokulu	Rauf Denktaş Cd. No41, Zeytinburnu	2890391	4100179	10	9
+Celons Bear Cafe	Selahattin Pınar Cd. Diley Pasajı D:2/14, Şişli	2899752	4106691	2	9
+Çelebi Sütlü Künefe	Doç. Dr. Halil Ürün Cd. 8/A, Selçuklu	3250562	3794903	33	9
+Celal Eskici Kuaför	Sağın Sk. No:25, Tepebaşı	3051096	3977896	33	9
+Celal Yardımcı İlkokulu	Kayışdağı Caddesi, Yavuz Bey Sk. No:1 No: 1, Ataşehir	2915076	4097727	10	9
+Fatma Celebi Cami	Lefke Sk. No:6, Maltepe	2915436	4092622	8	9
+Dr. Bilge Çelikkol	İç Kapı, Yahyakaptan Mahallesi Şehit Ali İhsan Çakmak Sokak No:10 Kat, İzmit	2996814	4076847	6	9
+Suleyman Celebi Anadolu Lisesi	2. Ahmet Sk. No:12, Osmangazi	2905853	4018110	10	9
+Celtic Irish Pub Istanbul	Asmalımescit Mah. İstiklal Cad. No: 180 Narmanlı Han, İstiklal Cd, Beyoğlu	2897456	4102921		9
+Celine Hotel Ottoman Mansion	Peykhane Sok. No:28, Fatih	2897316	4100599	4	9
+Dönerci Celal Usta Çağlayan	Dr. Cemil Bengü Cd, Şişli	2898279	4106960	1	9
+Çelebiler Sigorta Aracılık Hizmetleri	368. Sk. No:1, Merkezefendi	2908218	3778496		4
+Mesut Çelik Veteriner Muayenehanesi	İstiklal Cd. No:51/B, Yalova	2927915	4065789	33	9
+Merve Çelik Güzellik Merkezi	Osmangazi Cd no:32A, Sancaktepe	2921577	4100597	33	9
+Çelik Halat Ve Tel Sanayii A.Ş	Şehitler Caddesi 2, Kartepe	3004320	4075125		9
+Ziraat Bankası Çeltikçi/Burdur Şubesi	Konak Mahallesi Atatürk Caddesi No: 5 C 15070 Çeltikçi Burdur	3048295	3753395	12	9
+Erzurum Cag Kebabı Celal Usta	Varan Cd. No:51, Ümraniye	2912290	4101593	1	9
+Safranbolu Celik Palas Hotel Restaurant	Arap Hacı Cd. No:1, Safranbolu	3268307	4124875	4	9
+Hafsa Sultan Celal Bayar Üniversitesi Hastanesi	Celal Bayar Ünv, Yunusemre	2737777	3861064	5	9
+Celal Sonmez Guzel Sanatlar Ve Spor Lisesi	Veysel Karani Mah. Btso Egitim Ve Spor Vadisi, Osmangazi	2908528	4020824	10	9
+Bursa İlker Çelikcan Fizik Tedavi ve Rehabilitasyon Hastanesi	1. Murat Cd, Osmangazi	2901847	4020123	5	9
+TFF Meral Celal Aras High School Sports	Riva Cd. No:5, İstanbul	2921733	4120372	10	9
+Hilal Metalurji Demir Celik ve Madencilik Enerji Sanayi Ticaret	Resul Sk. No:10, Karatay	3254717	3789612		9
+Celep Restaurant	Reha Midilli Caddesi 48, Foça	2675600	3867267	1	9
+Celtik Köyü	Çeltik Köyü	2655758	4068401		9
+Çelebi Dental	İsmet Kamil Öner Cd. NO:15, Marmaris	2825487	3684739	6	9
+Çelik Mağazacılık	KONYAALTI TR, Akdeniz Blv. No:286	3060789	3684720	33	9
+Celebi Sigorta	Osmanoğlu Sk. No:7/3, Beyoğlu	2895974	4105244		9
+Celine Hotel	Atatürk Blv, Alanya	3197154	3655474	4	9
+Çelik Optik	Damlataş Cd. 67-A, Alanya	3199041	3654359	33	9
+Kebapçı Celal	Atatürk Blv. No: 77/D, Alanya	3199192	3654524	1	9
+Çelik Kardeşler	Menderes-İzmir-Aydın Yolu No:16, Gaziemir	2714298	3828827	33	9
+Remzi Cell	19 Mayıs Sk. 15/17/1, Germencik	2760094	3787072	33	9
+Celikbas Restaurant	Mumcular, Bodrum	2766502	3710546	1	9
+Çelebi İletişim	Çanaklı mahallesi saathane meydanı no:33, Vezirköprü	3545749	4114383	33	9
+Çelebi Group	Gazi Osman Paşa Cd. No: 1G D:A, Nilüfer	2895532	4021942		9
+Çelebi Group	Sanayi Caddesi 51, Arsin	3996935	4095307		9
+Çeltikçi Belediyesi	Atatürk Cd, Çeltikçi	3048173	3753405		9
+Çelikkayalar Market	Hatip Cd. No:73, Meram	3245533	3784407	17	9
+Çelikkayalar Süpermarket	Kemerli Cd. No:15, Selçuklu	3248575	3787790	17	9
+Sarraf Celiksurer	Tevfikiye Cd. No:13, Karatay	3249966	3787077	33	9
+Çelebi Konağı	Mengüç Caddesi 48, Karatay	3250357	3786763	2	9
+Çello Restaurant	Sanayi Sokak 14, Ataşehir	2910985	4096619	1	9
+Adana Cell	Kuruköprü Mahallesi Çakmak Cad. Çakmak Plaza Z kat No:81, Seyhan	3532480	3698882	33	9
+Çelebihan Cafe	İnce Ar. Sk. 15 A, Yıldırım	2907542	4018214	2	9
+Çelikler Pastanesi	Seçilay Apt, Bahabey Cd. No:138/A, Çorum	3497254	4053934	33	9
+Çelik Apart	Çilingiroğlu Cd. No:1, Atakum	3623170	4136152	4	9
+Çelen Pastanesi	Süleyman Kamçı Cd. No: 31, Şehitkamil	3733729	3708238	33	9
+Vonalı Celal	Ramazan mah. Yalı sok no:10, Karadeniz Bölgesi	3773769	4111619	1	9
+Ayvalık Celil Pansiyon	Cumhuriyet Caddesi 244, Ayvalık	2669637	3932542	4	9
+Keyif by Celal Çakır	Mehmet Gemici Cad, Keşan	2665421	4084650	1	9
+Sule Celebi Mosque	Süle Çelebi Fırın Sk. No:19, Edirne	2656533	4166672	8	9
+Dr Caner Çelik	Babataşı mah Mustafa Kemal Bulvar No 130 Kat: 1 Daire: 8, Fethiye	2912426	3664033		9
+Concordia Celes Hotel	Alara Turizm Mevkii Karaburun Mevkii, Alanya	3165572	3666170	4	9
+Cello Cafe Bar	Çello Cafe Bar, İskele Cd. No:36, Alanya	3199806	3654018		9
+Celsus Butik Otel	1051. Sk. NO : 2, Selçuk	2736747	3795092	4	4
+Edremit Çelik Taekwondo	Spor Kulübü, Dramalı Ali Caddesi 12, Edremit	2689315	3958651	24	9
+Kardemir Çelik Sanayi A.Ş.	Yeni Foça Yolu Üzeri, 19. Cadde No:3, Aliağa	2693860	3873697		9
+ÇElmak Tarim MakİNalari	İbirler Mah. Tavşan Tepe Sk. No:14 A-1, Balıkesir	2796660	3972785		9
+Suleyman Celebi Tomb	Çekirge Cd, Osmangazi	2902896	4020148		9
+Çelebi Mehmet Lisesi	İpekçilik Caddesi 66, Yıldırım	2906761	4017712	10	9
+Çelikiş Bıçak ve çelik tic san ltd şti	Kayhan Bıçakçılar Çarşısı, Kayhan Caddesi 79-83, Osmangazi	2907107	4018402		9
+Çeltik Et Mangal	Yeniceabat Cd, Osmangazi	2902421	4024102	1	9
+Eurosafe Celik Kasa	Bağdat Cad. No:308 D:7, Kadıköy	2906768	4096716	33	9
+Kaptan Demir Celik	Seymen Yolu 4. Km, Marmaraereğlisi	2795339	4101204		9
+Çelebi Nargile Cafe	Büyükçekmece Kültürpark	2857549	4102162	2	9
+Celalin Yeri 44	Firuzköy Mah Gölyolu Cad, Yediveren Sk. No:49/1, Avcılar	2871803	4101067	1	9
+evliya Çelebi ilkokulu	Bağcılar Asf Cd 157-1	2884607	4104321	10	9
+Evliya Celebi Ilkokulu	Akçay Sk. No:4, Altındağ	3284530	3995111	10	9
+Dönerci Celal Usta	Muhittin Üstündağ Cd. No:1 No:77, Kadıköy	2904074	4100970	1	9
+Dönerci Celal Usta	ÖZDİLEK AVM KARŞISI, Büyükdere Cd. No: 164/1, İstanbul	2901371	4107785	1	9
+Dönerci Celal Usta	Yenişehir Mh. Mustafa Akyol Sk. No:13/228 Kurtköy-Pendik (MVK	2930862	4092659	3	9
+Dönerci Celal Usta	Bayraktar Blv. No: 52/A, Ümraniye	2914566	4099770	1	9
+Donerci Celal Usta	Osmangazi Cd No: 20-24, Sancaktepe	2921545	4100683	3	9
+Abdi Celebi Mosque	Marmara Cd. No:49, Fatih	2893255	4100143	8	9
+Iskender Celebi Cami	Haj, piri sk, Fatih	2892523	4100307	8	9
+Molla Çelebi Mosque	Meclis-i Mebusan Cd. No:26, Beyoğlu	2899052	4103212	8	9
+Çelikiz School Of English	Libadiye caddesi, Soyak Göztepe Sitesi No:15 D:284, İstanbul	2907315	4099886	10	9
+ÇElİK Yapi GayrİMenkul	1003. Sk. no: 1 A, Esenler	2887683	4104469		4
+Çelebi Kebap Restaurant	Şht. Muhtar Bey Cd. No:18, Beyoğlu	2898442	4103907	1	9
+Boss Çelik Kapı	Eyüp Sultan Blv No:59 D:B, Eyüpsultan	2892634	4103937		9
+Villa Cello Istanbul	Güzin Sk. No:13, Sarıyer	2904392	4118092	1	9
+Katip Çelebi İlkokulu	1490/3. Sk. No:1, Merkezefendi	2907667	3776527	10	4
+Celen Granit ve Quartz	3. Sanayi Sitesi 39. Sokak No: 4, Merkezefendi	2909186	3779341		9
+Çelikkakayalar Genel Merkez	Şeyhülema Yahşi Caddesi 167, Karatay	3254217	3787457	33	9
+Çelik Motorlu Araçlar	Ankara Yolu Üzeri 4.Km. Büsan Sanayi Girişi No:222, Karatay	3252769	3792379	33	9
+Uzman Çelik Kapi	Elmalı Cd. No:148, Selçuklu	3250070	3789733	33	9
+Celalettin Sayhan İlkokulu	62010. Sk. 28 C, Seyhan	3532547	3700132	10	4
+Tuna Çelik Kapı	Organize Sanayi Bölgesi, 24. Sk, Melikgazi	3534624	3872763		9
+The Celt Irish Pub	Prof. Muammer Aksoy Cd No:29, Çankaya	3282698	3992915		9
+Çelebi Endüstriyel Mutfak	Dalbastı Sk. No:1A, Yıldırım	2910049	4019327		9
+Abaklı Demir Çelik A.Ş.	11 Eylül Blv. No:12, Osmangazi	2909141	4022075	2	9
+Sardoğan Demir Çelik A.Ş	Sanayi Çetin Sokak No:19, Pendik	2930478	4090398		9
+Çeltik Kebab and Lahmacun	Bağlarbaşı mh Bağdat Cad. 370/A maltepe/ist	2913312	4092352	1	9
+Çelik Otomotiv Ticaret	Tamirciler 1. Sk. No:40, Beypazarı	3191602	4015827	33	9
+Karabey çelik kapi	Ay Sokak 24A, Sincan	3253039	4000736	33	9
+Çelen Diş Kliniği	Ahmet Yesevi Cd, Adapazarı	3038763	4079031	6	9
+Çelik İş Ortaokulu	Atatürk Mah. Sorgun cad. Okul Sok. No :1, Karabük	3260754	4120252	10	9
+Celfi Yapı Market	Düzce	3110721	4084834	33	4
+Yazıcı Demir Çelik	Osb, İskenderun	3620407	3668633		9
+Celal Doğan Parkı	Gazi Ali Düşün Cd. No:14, Şehitkamil	3735056	3707710	20	9
+Kuaför burak çelik	İbrahimli batıkent mah. 74 nolu cadde berzan apt altı no 37, Şehitkamil	3733678	3707077	33	9
+Atomcu Celal Usta	Adnan Menderes Bulvarı 8, Şahinbey	3731955	3703354		9
+Çelebi Spor Kompleksi	Mevlana Caddesi 14, Palandöken	4126947	3988889	24	9
+Çelik Maxas Beauty Salon	Beldibi Cd, Marmaris	2826651	3687109	33	9
+Şentürk Elektronik Celal Şentürk	Kavaklıkuyu Cd. No:4/b, Kumluca	3028844	3636685	33	9
+Şahin Çelik Kapı Antalya	Fatih Caddesi 34, Muratpaşa	3070031	3690500	33	9
+Dr. Ayşe Çakır Çelik	İsmail Cem Cd No:18/E, Muratpaşa	3072787	3688082	6	9
+Mehmet Çelik Spor Salonu	Mehmet Çelik Spor Salonu, İkizler Sk, Alanya	3199471	3655304	24	9
+Op. Dr. Vasfi Çelik	1937. Sk. No: 1, Yenişehir	3458805	3678723		4
+Izmir Katip Celebi University	Havaalanı Şosesi Cd. No:33/2, Çiğli	2703123	3851541	11	9
+Çelikiş Dişli Otomotiv Sanayi	10032. Sk. No:14, Çiğli	2704029	3850029		4
+Celsus terrace Cafe Bar	Selçuk, İzmir, Türkiye	2737060	3795066		9
+Cella Boutique Hotel & Spa	1079. Sk. No:21, Selçuk	2736441	3794376	4	4
+Muhammet çelik saç atölyesi	Kır Sokak 14/1, Malkara	2689940	4089161	33	9
+Celal Atik Sports Hall	Basmane Fuariçi Cad, Konak	2714328	3842599	24	9
+Uzman Dr. Gülcan Çelik	Işılay Saygın Sokağı, Konak	2714772	3843269	6	9
+Celal Usta Burma Kadayiflari	özkanlar, Haşim İşcan Cd. 41/b, Bayraklı	2719860	3845895	33	9
+İnan Çelik Kalıp Montaj	Manisa OSB 4. Kısım Keçiliköy Mahallesi İsmailsarıgözoğlu Caddesi No:9, Yunusemre	2731879	3862317		9
+Salihli Celik Ticaret Magazasi	Kurudere Cd. no:24, Salihli	2813905	3848439	33	9
+Safia Osman Çeliker İlkokulu	İncirli Sk. No: 5, Süleymanpaşa	2749375	4097649	10	9
+Evliya Celebi Primary School	14. Sk. No:1, Beylikdüzü	2867562	4098567	10	4
+Çelik Pati Veteriner Klinigi	İsmet Paşa Blv. 7/A, Çorlu	2782188	4115054	33	9
+Cadirci Ahmet Celebi Cami	Fatih	2896573	4100518	8	4
+Suleyman Celebi Ilkogretim Okulu	Çambaba Sk. No:11, Selçuklu	3248540	3791777	10	9
+Sizin Bahçe Çiftliği Çeltikçi	Adnan Menderes Blv, Çeltikçi	3050630	3752539	1	9
+Celal Bey Etli Ekmek	Türbe Cad. 37a, Karatay	3250060	3787021	1	9
+Uşak Star Çelik Kapı	Çağrı Düğün Salonu, İslice 1.dere sokak, Yan Sk. no:42, Uşak	2940879	3867616	33	9
+Çelikhan Thermal Hotel & Spa	Cumhuriyet Mah. Çiftehan Kasabası Ulukışla	3476751	3751260	4	9
+Diamond Çelik kapı AKSARAY	35, Büyük Bölcek Cd. 68/A, Aksaray	3401334	3837354	33	9
+Diş Hekimi Serdal Çelik	Karadayı Apt, Cemalpaşa Mh. Gazipaşa Blv. 01120 No.20, Kat:3 No:3, Seyhan	3532633	3699978	6	9
+Orbone Cell and Tissue Bank	1835. Cd. No:39, Çankaya	3274308	3983404		4
+celal bayar anadolu lisesi	Kadir Has Blv. No:107, Melikgazi	3559100	3876729	10	9
+Kroman Çelik İlköğretim Okulu	1044/3. Sk, Gebze	2944279	4080370	10	4
+Celal Avşar Middle School	Altıntepe Mahallesi, İnce Yol Sk. No:1, Maltepe	2911068	4095497	10	9
+Celal Aras Anadolu Lisesi	Ağlayan Gelin Sokagi No:14, Beykoz	2909475	4109563	10	9
+Chef Cello Cafe & Lounge	Tunahan Mahallesi Dumlupınar 30 Ağustos Caddesi Metromall AVM D:No:, Etimesgut	3261033	3998376	2	9
+Celal Yardımcı High School	2095. Sk, Yenimahalle	3271014	3998071	10	4
+Erkan Celik Hair Saloon	Sarı Mimoza Cd. No:9, İzmit	2997627	4076870	33	9
+Çemsan Çelik Servis Merkezi	Sanayi Sk. No:30, Ereğli	3143419	4124873		9
+Nayir Demir Celik Payas	Ahi Evran Blv. No:10, Payas	3622100	3678065		9
+Sivas Çelik Ofis Mobilyaları	Yahya Bey Cd. No:29/A, Sivas	3701939	3974392	33	9
+Çelebi Sultan Mehmet Cami	Cumhuriyet Cd. No:126, Merzifon	3546184	4087420	8	9
+Fatih Demir Çelik & Sera Malzemeleri	Gödene Caddesi 291, Kumluca	3029239	3639075	33	9
+Börekçi TEFİK Dede - Celal Usta	Sinanoğlu Caddesi 41A, Muratpaşa	3074196	3686463	33	9
+Içdaş Demir Çelik Biga-Çanakkale	icdas, Biga	2713490	4043890		9
+Yusuf Celik Et Kuzu Doner	Aklan Sk. 6/A, Yıldırım	2912353	4020171	3	9
+Süleyman Çelebi İmam Hatip Ortaokulu	2. Ahmet Sk. No:12, Osmangazi	2905894	4018161	10	9
+Buyukkaynaklar Merkez Celik Servis Merkezi	10758. Sk. No:8, Karatay	3256322	3793557		4
+Eskişehir Raf Sistemleri - Ümit Çelik	M. K. Atatürk Caddesi 152C, Odunpazarı	3051089	3977576	33	9
+Ziraat Bankası Çelebi/Kırıkkale Şubesi	Fatih Mahallesi Şehit Saffet Kuzucu Caddesi No: 7 71810 Çelebi, Kırıkkale	3352542	3946389	12	9
+Donerci Celal Usta - Tuzla Subesi	Tahaffuzhane Cd. No: 60/A, Tuzla	2929812	4081760	1	9
+Mediha Hayri Çelik Fen Lisesi	Fen Sk. No:2, İnegöl	2949216	4008107	10	9
+Akcelik Demir Celik Sanayi ve Ticaret AS	Taysad OSB, 4. Cd. No:10, Çayırova	2941047	4086164		9
+Gölcük NECATİ ÇELİK DEVLET HASTANESİ	Amiral Kemal Kayacan Cd. No:1, Gölcük	2979552	4071980	5	9
+Ahmet Celik Sanat Atolyesi Cafe	2510. Sokak 22, Batman	4113387	3789865	21	9
+Op. Dr. Mehmet Çelik and Aesthetic Surgery	uygun center şekerhane mh. yaylayolu cd. çon sk. 6. blok no:13, Alanya	3200299	3654470	6	9
+Cella Akademia Sports , Fitness & Wellness Center	Lena Park Residence, Kuşadası	2727149	3786718	24	9
+Dermatoloji Uzmanı Dr. Ayşe Naren Çelik	Fakülte Cd. No:13 Daire:1, Pamukkale	2908838	3774751		9
+Eregli Demir Ve Celik Fabrikaları T A S	Ereğli	3142317	4127052	33	4
+Salıpazarı Hasan Celebi Cok Programlı Lisesi	Bereket Mah, Salıpazarı	3682378	4108391	10	9
+Celep Memiş Kıl - Kurbanlık Adaklık Satış Yeri	Kurtlar Cd. No:37, Fethiye	2916839	3664849	33	9
+Manisa Şehzadeler Celalettin Ökten İmam Hatip Ortaokulu	Mahallesi, 1522. Sk. No:4 D:45020, Şehzadeler	2743359	3862265	10	9
+Haci Nazif Çelebi Yükseköğretim Erkek Öğrenci Yurdu	4230. Sk. No:4, Yüreğir	3535107	3701020	4	4
+Umraniye Celaleddin Okten Hoca Imam Hatip Ortaokulu	Nato Yolu Caddesi, 2/1, Karaçam Sk, Ümraniye	2917158	4100618	10	9
+Celikel CPA & Accounting Firm - SMMM Yiğit Çelikel	Saraylar Caddesi No:6, Maltepe	2915852	4091297		9
+OmÜ YeŞİLyurt DemİR ÇElİK Meslek YÜKsek Okulu	Tekkeköy	3643441	4123975		4
+Mahmut Celalettin Ökten Anadolu İmam Hatip Lisesi	Mimar Sinan Cd. No:32, Ortahisar	3979073	4098796	10	9
+Op. Dr. Bahadır Çelik Estetik ve Plastik Cerrahi Uzmanı	Şenol Çimen apartmanı, Tekelioğlu Cd. No:9 D:2. Kat Daire 6, Muratpaşa	3074707	3685621		9
+İlim Yayma Cemiyeti Mevlana Celalettin Yükseköğretim Erkek Yurdu	Yeni Yapı Sk. No:3, Selçuklu	3251291	3796980	4	9
+İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi B.Plt	Adres : Atatürk Eğitim ve Araştırma Hastanesi Basın Sitesi - İZMİR, Konak	2688724	3835728	6	9
+Celikkayalar	Ebu Suud Efendi Cd. No:43/A, Meram	3247028	3786302	17	9
+Çelik Ticaret	Abdi İpekçi Caddesi 28, Bornova	2720400	3842637	33	9
+Celeste Hotel	224. Sk. no:3/1, Fethiye	2912290	3654791	4	4
+Çelik Mağazacılık	Yeni İstanbul Cd. No:57A, Selçuklu	3250295	3791368	33	9
+Celkan Antik	Şht. Binbaşı Cengiz Toytunç Cd. No:84/B, Muratpaşa	3070126	3688816	33	9
+Çelik Aquaculture	Nebiler köyü değirmendere mevkii 30 parsel no:2, İzmir	2689441	3916343		9
+Çelikler Holding	Nenehatun Cd No:104, Çankaya	3286855	3989534		9
+CAFE Çelebi	Çelebi Mehmet Bulvarı 23, Yıldırım	2907341	4018034	2	9
+Kasap Celal	Ali Galip Yaldız Cd. No:108, Osmangazi	2907272	4021597	33	9
+Celly's Estetic	Tekira AVM Çaprazı Köprübaşı Mevkii Süleymanpaşa	2751263	4097610	33	9
+Celo restaurant	Oğuzhan Cd. No:22, Beylikdüzü	2865644	4098027	1	9
+Celayir Eczanesi	Nazif Balkan Cd. No:42, Lüleburgaz	2735874	4139278	7	9
+Çelenk Market	İcadiye Bağlarbaşı Cd. No:1, Üsküdar	2903683	4102411	33	9
+Çelebi Selçuklu	Şeyh Şamil Mah. Eminönü Cad. Selçuklu Park, No:23/202	3250201	3794455	2	9
+Paşa Çelik	Kosgeb Caddesi 59, Karatay	3254812	3791415	3	9
+Çelik Yemek	Hoca Ahmet Yesevi Caddesi 122A, Kapaklı	2913375	3898988	1	9
+Çelikler Lokantası	Kozan Cad. No:68/A, Sarıçam	3538921	3701749	1	9
+Çelemli Ocakbaşı	Gülhatmi Cd. Devlet Hastanesi Karşısı Otobüs İşletmesi Yanı No 2, Yüreğir	3535310	3700824	1	9
+Celenusagı Mahallesi	Çelenuşağı, Kozan	3573849	3769305	4	9
+Kırıkkale çelebi	Çelebi	3352544	3946431		4
+Hür Çelik	4417 Sokak No:30, Gebze	2944212	4084823		9
+Ortas Celik	4476 Sokak No: 29, Gebze	2947048	4084583		9
+Celayir İlkokulu	508. Cd. No:34, Yenimahalle	3279047	3997192	10	4
+Celen Pastanesi	Şahinbey	3735651	3706130	33	4
+Çelebihan Baklava	Karacaahmet Mah. 38004 Cad. No:8 (Matbacılar Koop. E Blok Otogar, Şehitkamil	3739932	3710886	33	9
+Çelebi Otel	Camikebir 4. Sokak 1, Siverek	3878952	3715078	4	9
+Çelebi Mahallesi	ÇELEBİ MAHALLESİ VAKFIKEBİR/TRABZON	3934570	4102489		9
+Çelebi Mahallesi	ÇELEBİ MAHALLESİ VAKFIKEBİR/TRABZON	3934456	4103259		9
+Sezerler Çeltik Fabrikası	Enez İpsala Yolu	2630053	4083913	33	9
+Anadolu Demir Çelik	5043. Sk. No:2, Kepez	3064277	3692568		4
+Concordia Celes Hotel	Alara Turizm Mevkii,, 07415 Alanya/Antalya	3167466	3665258	4	9
+Concordia Celes Hotel	Alara Turizm Mevkii,, 07415 Alanya/Antalya	3167238	3665369	4	9
+Soğuksu Çelebi Restaurant	Yenikaş Mahallesi, Merkez Sk. No 3, Aydıncık	3329515	3613617	1	9
+Çelebi Cafe Bar	134. Sk, Seferihisar	2678438	3819392	2	4
+Kusadası Celikkol Sitesi	Çelikkol Sitesi, Kuşadası	2725205	3784460	4	9
+Çelebi İletişim Vodafone	220. Sk. No:2/6A, Buca	2717620	3838146	33	4
+Ayrancılar Çelik Ticaret	Barış Manço Caddesi 59, Torbalı	2728201	3824193	33	9
+Torbalı Çelik ticaret	Kazım Dirik Caddesi 29, Torbalı	2736153	3815224	33	9
+Sur Çelik Kapı	Efeler	2798495	3786769	33	4
+Apaydın Demir Çelik	Adnan Menderes Blv, Bergama	2719636	3911645	33	9
+Çamdibi Çelik ticaret	5181.Sk.No:30, Bornova	2720069	3844092	33	4
+Çelikkol Dinlenme Tesisleri	D550, Çine	2811891	3749100	1	4
+Meşhur Söğüşçü Celal	Eşrefpaşa Cd. No:24 D:A, Konak	2713679	3841949	3	9
+Vefa Çelik Kapı	Yıldırım Cd. No:145/A, Nilüfer	2897654	4021005		9
+GSD Çelik Yapi	BEYLERBEYİ MAH.DENİZLİ AYDIN KARAYOLU, 1 CAD NO:1, Sarayköy	2897347	3789214		9
+Suleyman Celebi Cami	Damla Sk. 15a, Avcılar	2871453	4098663	8	9
+Salon Gül Çelik	Fettahoğlu Apt, Onur Sk. D:3, Bahçelievler	2884335	4099535	33	9
+Doktor Mehmet Çeliktan	Sedef Sokak 33A, Bahçelievler	2883877	4099472	6	9
+Dönerci Celal Usta	Avrupa Konutları TEM2 Çarşı, Hekimsuyu Cd. No:118 V1, Gaziosmanpaşa	2890814	4108720	1	9
+Celina Coffee & Bistro	Tersane Cd. No:24, Beyoğlu	2897371	4102284	2	9
+Celsan Celik Halat	Tikveşli Sk. No:1, Eyüpsultan	2892122	4103934		9
+Evliya Celebi Cami	Hatboyu Cd. No:113, Tuzla	2930644	4084052	8	9
+Celal Koç Eczanesi	Devlet Hastanesi Karşısı, Korkuteli	3020326	3708190	7	9
+Uşak Oto Çelik Ltd. Şti.	Fevzi çakmak mahallesi Bireylül Sanayi Sitesi 5.Sokak No:25, Uşak	2942657	3866780	27	9
+Uşak Oto Çelik Ltd. Şti.	Fevzi çakmak mahallesi Bireylül Sanayi Sitesi 5.Sokak No:25, Uşak	2943919	3867287	27	9
+Mehmet Çelebi Turizm	Düzyazı Sokak 5, Selçuklu	3249784	3788807		9
+Çelikoğlu Otel Emirdağ	Atatürk Cd. No: 68, Emirdağ	3114605	3901901	4	9
+Bosna Çelikkayalar Market	Osmanlı Cd. No:10, Selçuklu	3252517	3800955	17	9
+YelkenoĞLu ÇElİK Kapi	25. Sk. No:11 , 38210, Melikgazi	3533886	3871474	33	4
+Rem Çelik Yapı	419. Cadde 22, Gölbaşı	3276083	3975642		9
+Kulce Celik Kapi	24. Cadde No:19, Melikgazi	3534777	3872383		9
+Çelikay Mutfak Eşyaları	Plevne Caddesi 92, Mamak	3288964	3994271	33	9
+Çelik & Çesa Grup	Cemal Gürsel Cd. No:32/2, Pendik	2924212	4088636	33	9
+Çelebioğlu Emlak Gayrimenkul	1721. Sk. No:1/b, Gebze	2942185	4081340		4
+ÇEltİK Ette Lezzet	Nil Caddesi 2-1, Maltepe	2914407	4094197	1	9
+Kroman Çelik Sanayii A.Ş.	Aşıroğlu Cad, No: 155, Darıca	2937307	4080236		9
+Bülbüloğlu Çelik Endüstrisi San. Tic. AŞ	Necip Fazıl Bulvarı 38, Sincan	3254079	4002213		9
+Çelikay Tarım Ürünleri	Çorum Çankırı Yolu 13. Km, Bayat	3430890	4056491	33	9
+Kuafor Can Celik	Bağlar Cd. No:141, Serdivan	3037162	4075778	33	9
+Çelik Elektrik Avize	Sakarya Cd. no 183, Adapazarı	3041203	4076517	33	9
+Yıldız Demir Çelik	Atatürk Caddesi 80, İzmit	3004405	4078683		9
+Kayikci Demir Celik	Mevki, Karabük	3264293	4115736		9
+Çeltek Balık Restaurant	Samsun	3534625	4120990	1	4
+Tandırcı Celal Usta	Medrese Aralığı Sokak 9, Bafra	3590320	4156733	1	9
+✏ ÇElebİ KİTap KirtasİYe	Beko Bayii Çaprazı, Zeylan Cd, Erciş	4335902	3902985	33	9
+Çelik Başarı Koleji	Kurban Ali Çelik Caddesi 134, Kars	4307883	4058369	10	9
+Marmaris Çelik Kapı Dünyası	Süleyman Demirel Cd. No:15B, Marmaris	2825179	3685655		9
+Çelebi Sultan Mehmed Camii	Kepez	3070216	3692515	8	4
+Izmir Katip Celebi Universitesi	Çiğli	2707844	3848939	11	4
+İzmir Demir Çelik Sanayi	Mahallesi, Şair Eşref Blv. No:23 D:3, Konak	2713974	3842667		9
+Celal Toraman Anadolu Lisesi	Saip Hoca Blv. No:28, Burhaniye	2697200	3950298	10	9
+Hacı Celal Oto İlkokulu	Doğu Aydın Blv. No:37, Efeler	2785130	3783453	10	9
+Celal usta pide döner	Şht. Hasan Demirkol Sk. No:1 D:1, Süleymanpaşa	2750302	4097681	3	9
+Askon Demir Çelik Merkez	No:, Akça Cd. No:149, Merkezefendi	2904279	3782998		9
+Hazarfen Ahmet Celebi Camii	Bakırköy	2882319	4098071	8	4
+Çelebi Travel Seyahat Acentası	Atatürk Blv. 50 A D:0, Çorlu	2780044	4115646		9
+Arakiyeci Ahmet Çelebi Camii	Alay İmamı Sk. No:89, Fatih	2892510	4100592	8	9
+Saat Kulesi - Çelik Saat	Manyasizade Caddesi 34, Fatih	2894692	4102680	33	9
+Ahi Ahmet Çelebi Camii	Ragıp Gümüşpala Cad Eminönü, Fatih	2896840	4101884	9	9
+Davut Çelenk Spor Kulübü	100. Yıl Cd D:no 38, Bayrampaşa	2888782	4106978	24	9
+Op. Dr. Muzaffer Celik	Abdi İpekçi Cd. No:6-8, Şişli	2899097	4105042	5	9
+Dr. Başak Namdar ÇELİKKAN	Fulya mah. Hakkı Yeten Cad, Yeşilçimen Sokağı Polat Tower Residence, Şişli	2899920	4105649	6	9
+Prof. Dr. Şaban Çelebi	Teşvikiye Cd. No:51/9 Kat:5, Şişli	2899216	4105096	6	9
+Süleyman Çelebi İlk ve Ortaokulu	İbrahim Karaoğlanoğlu Cd, Kağıthane	2899575	4109932	10	9
+Celaleddin Berberoglu Kece Atolyesi	Eflakidede Sokak 8, Karatay	3250619	3787096	21	9
+Renault Çelik Motor Konya	Büsan Girişi, Ankara Cd, 4. Km No:222, Karatay	3252760	3792381	33	9
+Çelikkayalar AVM Kılınçarslan Şubesi	Manzum Sk. No:22, Selçuklu	3248296	3788613	17	9
+Sehit Selman Celik Ilkokulu	Okmeydanı, Kütahya	2994977	3941827	10	9
+Sehit Selman Celik Ilkokulu	Okmeydanı, Kütahya	2996272	3942283	10	9
+Dr. Bülent Çelik Muayenehanesi	Konsept Çayyolu, Çankaya	3268898	3987339	6	9
+Çelen Kız Öğrenci Yurdu	Prof. Muammer Aksoy Cd No:37, Çankaya	3282724	3992838	4	9
+Mustafa Celalettin Beyzadeoglu Anaokulu	Kanarya Sk, Pendik	2926102	4090543	10	9
+Alper ÇElİK A.Ş. İDarİ BİNa	MAH. 29. SOK NO:4/A, Dilovası	2954534	4083412	33	9
+Haskar Celik Boru ve Profil	8. Sk Fabrika binası No:13/2, Dilovası	2956951	4084853		9
+Celepoğlu İnşaat Gayrimenkul Danışmanlığı	Sülün Cd. No:18 D:1B, Ataşehir	2913489	4098428		9
+Fırat Çelik Kapı Üreticisi	Hilal Caddesi 82, Sancaktepe	2924043	4098799	33	9
+Pamukova Otel Çelik Saray	Fatih Cd. No:179, Pamukova	3015967	4050318	4	9
+Metin Çelik Eğitim Kurumları	Başak Cd. No:104, Gölcük	2980011	4070835	10	9
+Gamze Celik Guzellik Salonu	Ragıp Tüzün Cd. 203/A, Yenimahalle	3280443	3996581	33	9
+Öz-Ulu Çelik Kapı	Şehit Bilal, Arabacıalanı Mah. Çark Cad, Soybilgiç Sok No:17, Serdivan	3038232	4077546		9
+Rıdvan Çelikel Fen Lisesi	NO/41, Havza Sk, Kavak	3603154	4107633	10	9
+Çelimli Özel Öğretim Kursu	164. Sokak 3A, Atakum	3627373	4133081	10	9
+Moda Optik Veli Çelik	Alparslan Bulvarı 34, Atakum	3627085	4133347		9
+Celebihan Komurde Kadayıf & Kunefe	Selçuklu Mah, Onikişubat	3689618	3759341	33	9
+Ahmet Celebi Ilkogretim Okulu	İnönü Cd. No:293/1, Şahinbey	3739367	3705707	10	9
+Çelikerler Çelik Konstrüksiyon İnşaat	Terkehatipler Köyü Yağcı Mah Çelikerler Fabrikası No:8, Bartın	3234476	4154676		9
+Celal Altun Teknoloji Koleji	Fidancılar caddesi No:2 A, Eyyübiye	3880028	3714553	10	9
+Nuriye Çelebi Eser İlkokulu	820. Sk. No:32, 21080, Bağlar	4020247	3792035	10	4
+Reşit Çelik Ilkokulu/ Erciş	Erciş	4340012	3899951	10	4
+Reşit Çelik Ilkokulu/ Erciş	Erciş	4339799	3900515	10	4
+Emrah Çelik Kuaför & Güzellik Merkezi	İsmet Gökşen Caddesi 37A, Muratpaşa	3073225	3686024	33	9
+Izmir Narlidere Ihsan Celikten Ortaokulu	Metin Oktay Sk. No:19, Narlıdere	2700739	3838952	10	9
+Çelik Pen / Çelik Grup Doğ.İnş.Ltd.Şti	1165. Sk, Didim	2728916	3737915		4
+Celeste Bella Luxury Hotel & Spa	Hortma Caddesi 2773, Sok No:6/A, Bodrum	2733835	3702518	4	9
+Şenkaya Çelik Döküm Sanayi ve Ticaret AŞ	Kemalpaşa OSB mah. Ansızca Sanayi sitesi sok	2739039	3845942		9
+Simya Metal Demir Celik Insaat	129/10 Sok. No:76 4. Sanayi sitesi, Bornova	2725787	3846111		9
+Bakırköy Çilingir - Çelik Kasa Çilingir	Terakki Caddesi 48A, Bakırköy	2887624	4098703		9
+Çelikler Rot Balans ve Lastik Servisi	Ordu Cd. No:177, Bayrampaşa	2889931	4105266	33	9
+TEV Celalettin Bulug Primary School	Okullar Cad No:80, Sarıyer	2899784	4110650	10	9
+Uzm. Dr. Tuba Çelebi Kayhan	Çınar Sokak 8, Merkezefendi	2909191	3774459		9
+İlke Çelik Metal Sanayi ve Ticaret AŞ	Cafer Sadık Abalıoğlu Blv. No:124, Pamukkale	2914687	3781236		9
+Erdem Mobilya Dekorasyon Celik Kapi	Sivrihisar-1 Cd. No:61/B, Tepebaşı	3052365	3977591	33	9
+Lütfiye Ali Şadi Çelik Ortaokulu	Kozan	3581204	3746281		4
+Bolat Demir Celik Sanayi Ticaret	1568. Cd. No:45, Yenimahalle	3274957	3995859		4
+Celebiler Surucu ve Is Makineleri Kursu	Hürriyet Cd. No:8, Kartal	2918662	4088920	10	9
+İstanbul-Maltepe Evliya Çelebi İlkokulu	Girne Mah Mutlu Sok., Narlıdere Cad No No:2, Narlıdere Cd. No:15, Maltepe	2914143	4094308	10	9
+Gölcük Necati Çelik Devlet Hastanesi	Amiral Kemal Kayacan Cd. No:1, Gölcük	2984056	4070583	5	9
+Çelik Akü Yağmur Rot Balans	7. Sk, Arifiye	3038198	4073114	27	4
+Suluova Toki Çelebi Mehmet İlkokulu	Suluova	3564452	4082448		4
+Sembol Çelik Para Kasaları Depo	Sanayi Mah. 60038, 60011. Cd. No:65, Şehitkamil	3743676	3707164	33	9
+Fatma Nur Çelik İmam Hatip Ortaokulu	2228. Sokak 5, Kepez	3072365	3691600	10	9
+Kepez Şehit Celal Özcan Anadolu Lisesi	Muammer Aksoy Cd, Kepez	3072508	3695018	10	9
+Izmir Hatay Katip Çelebi Üniversite Hastanesi	Konak	2711114	3840345		4
+Manisa Celal Bayar Üniversitesi Tıp Fakültesi	MCBÜ Sağlık Bilimleri kampüsü, Mimar Sinan Blv. No: 173, Yunusemre	2737700	3861103	6	9
+Melek Çelik Özel Eğitim ve Rehabilitasyon Merkezi	787 Sk No:20, Yatağan	2816398	3734975	10	4
+Celal Bayar Üniversitesi Kula Meslek Yüksekokulu	299. Sk, Kula	2863041	3854737	11	4
+Özel Çelikkaya Ağız ve Diş Sağlığı Polikliniği	Bozcaada Cd No:7/1, Başakşehir	2878164	4113221	6	9
+Istanbul University Rıdvan Çelikel Archeology Museum	Ordu Cd, Fatih	2896006	4100977	21	9
+İBB Şehir Tiyatroları Musahipzade Celal Sahnesi	Halk Cd. No:84, Üsküdar	2901298	4101958		9
+ALCATRAZ ÇELİK KAPI VİLLA KAPI MODELLERİ	Kazım karabekir mahallesi Hekimsuyu Caddesi 815. Sk no:78, Gaziosmanpaşa	2891023	4108019		9
+Aykar Çelik Kapı & Cam Balkon Sistemleri	2. Vatan Caddesi 204A, Yıldırım	2909575	4020706	33	9
+Faik Celik Mesleki ve Teknik Anadolu Lisesi	3. Güleç Sk. No:2, Osmangazi	2908896	4020485	10	9
+Mahmut Celalettin Ökten İmam Hatip Ortaokulu	Lise Sk. No:7, Rize	4050042	4103952	10	9
+Akgul Celik End. Hiz. San. Ticaret Limited Sti.	Sultan, Gebze	2945778	4080883	4	9
+Ağrı Hüseyin Celal Yardımcı Fen Lisesi	1697.Sok. (Et Balık Kurumu Yanı) No:49, Ağrı	4308506	3971494	10	9
+Kale Çelik Kapı İzmir Bayi Ergörler Yapı	Gazi Osman Paşa Bulvarı 1, Konak	2713529	3842885	33	9
+Manisa Celal Bayar Universitesi Spor Bilimleri Fakultesi	Akhisar Cd, Şehzadeler	2744049	3862241		9
+Aşkar İzmir Prefabrik Ev - Çelik Villa Ev	İzmir Ankara Asfaltı 32 KM Çambel Mevki No: 376, Ankara Asfaltı Cd., Kemalpaşa	2750376	3844882		9
+Celik Palas Hotel Convention Center and Thermal Spa	Çekirge Cd. No:79, Osmangazi	2903848	4019625	4	9
+Celalettin Adıyaman Adaklık Kurban Toptan Satış ve Kesimi	Lalebahçe Mahallesi İlkokul Sokak No :18/ A, Meram	3243214	3784140		9
+GENÇ Demir Doğrama, Ferforje ve Çelik Çatı Atölyesi	Ortaköy	3418929	3868124		4
+Beypazarı Evliya Celebi Mesleki ve Teknik Anadolu Lisesi	EVLIYA ÇELEBI MTAL, Şht. Ümit Bölükoğlu Cd. BLOK NO 23, Beypazarı	3191253	4015701	10	9
+İzmit Evliya Çelebi Anadolu İmam Hatip Lisesi	Hatip Sk. Pk:41060, İzmit	2994789	4077145	10	9
+Cell Net Plaza Turkcell Kurumsal Cozum Merkezi	Yenişehir Mah, İzmit	2995171	4076379		9
+Kepez Mahmut Celalettin Ökten Anadolu İmam Hatip Lisesi	3858. Sk. No:3, Kepez	3065646	3690794	10	4
+Bodrum Çelik Yapı Market - İnşaat Demiri, Boru- Profil	Gürece Mahallesi Cumhuriyet Bulvarı 2794 sok, Özveren depoları 2/b, Bodrum	2730611	3703916		9
+Ege Çelik Halat Hırdavat Sanayi ve Ticaret Limited Şirketi	Yenişehir Mah. 1145/7 Sok. No:3U, Konak	2716677	3842603	33	9
+Op.Dr. Esra Çelik Şenel Estetik Ve Plastik Cerrahi Kliniği	Teşvikiye Cd. no:24 D:6, Şişli	2899188	4105148		9
+Celik Poligon Atesli Silahlar Sanayi ve Ticaret Anonim Sirketi	1193 SOKAK NO:6, Altınordu	3792915	4096597		9
+Gölcük Necati Çelik Devlet Hastanesi Fizik Tedavi ve Rehabilitasyon Merkezi	2010. Sokak 5, Gölcük	2974974	4071682	6	9
+Mersin - Mut Özel Akin Çelik Kamu Personeli Seçme Sinavi Kursu	Mut	3343941	3664227	10	4
+Acar Motor Hero Kuba Asya Lıfan Arora Yuki Benelli Celik Yetkili Bayii Ve Servis	Yeniyol Cad Üstgecit. Yani, Artuklu	4073845	3731055	33	9
+Cellohisa	Altınkum Sokak No:31/1, Marmaris	2813182	3678945	4	9
+Celık Market	Kıbrıs Cd. No:142, Uşak	2938168	3868148	17	9
+Celik Magazacilik	No:/a, Dr. Sadık Ahmet Cd. No:90, Selçuklu	3251293	3794751	33	9
+Cuts By Celal	İskele Cd. Cimrin İş Hanı No:24/C, Alanya	3199756	3654316	33	9
+Çelikler Tarim	Serinler Cd. no:35E, Erdemli	3430382	3660585		9
+Cut By Celal	Menderes Caddesi 94A, Buca	2716422	3839016	33	9
+Çelik Group A.Ş	Ankara Cd. No:58/1, Bornova	2718670	3845003		9
+Tantuni Cell	Atatürk Blv. No:27, Nazilli	2826290	3790409	3	9
+Çelikoğlu Ticaret	5. Sk, Akhisar	2784128	3892021		3
+Çelebi Group	Bayburt Cd. No:84, Araklı	4005056	4092653	33	9
+Dönerci Celil	Marmara Un Fabrikası Karşısı, Şaraphane Cd. No:18, Süleymanpaşa	2750181	4097615	1	9
+Celaliye Camii	Terim Cd. No:12, Büyükçekmece	2841916	4105164	8	9
+Celikel Otomotiv	Kartaltepe Mahallesi aksu caddesi B23/G, Aksu Cd. 23/B, Zeytinburnu	2888423	4098714	27	9
+Moto By Celik	Eski Edirne Asf. No:500 D:B, Sultangazi	2886532	4108935	33	9
+Celebi Kuyumculuk	Kurtuluş Cd. No:31, Şişli	2898355	4105141	33	9
+Celikoglu Hali	Çelik Sk. no:13, Burdur	3028650	3772084	33	9
+Dev Çelik	Kosgeb Caddesi 68, Karatay	3253356	3792101		9
+Hakan Celik	Aslım Cad Metal Sanayi Sitesi, Karatay	3257498	3793076	33	9
+Çelik Kuyumculuk	Şeyh El Hazin Cd. No:24/a, Siirt	4194416	3792771	33	9
+Çeltik Kaymakamlığı	Atatürk Bulvarı 10, Çeltik	3179471	3902513		9
+Çelebi Petrol	Şanlıurfa - Diyarbakır Karayolu. 20	3915443	3761669	14	9
+Şırdancı Celal	Şakirpaşa Cd. No:141, Seyhan	3527348	3698735	1	9
+Çelik Garaj	Düzce Cd. No:24/A, Akçakoca	3117709	4108195		9
+Celik Auto	"Aydınlar Mh. Şehit Ömer Halis Demir Bulvarı, Oto Center B Blok No:52", Şehitkamil	3740088	3709256		9
+Çelebioğulları Baklava	Gazi Muhtar Paşa Blv. No:25 D:C, Şehitkamil	3736721	3706938	33	9
+Cellalar Koyu	Celallar köyü bardaklı mah no 4, Çatalzeytin	3421648	4195342	4	9
+Celaponi Park	Çamlıhemşin	4102096	4108036	20	3
+Çelebir Pastanesi	Serhat Sk. No:7, Selim	4278964	4046671	33	9
+Çelikler Erkek Kuaförü	447. Sk. No:27, Konyaaltı	3063092	3686912	33	3
+Çeliktürk Elektronik Multimedya	676. Sk. No:11, Muratpaşa	3069397	3690515	33	3
+Celtikci Ilkogretim Okulu	Anamur	3284822	3609089	10	3
+Ephesus & Celsus Club	Barlar Sk. No:25, Kuşadası	2725875	3785798		9
+Tatlıcı Celal Usta	Köprüağzı Cd. No:17, Battalgazi	3832986	3835868	33	9
+Celsa Metal Plastik Ltd. Şti.	4212. Sokak 20, Bornova	2720264	3842943		9
+Efor Çelik Kapı	No: 81, 1629. Sk, Efeler	2783902	3785254	33	3
+Çelik Ticaret Tire	Gümüş Pala Cd. no:38, Tire	2773480	3808727	33	9
+İbrahim Çelebi camii	2800. Sk. No:5, Şehzadeler	2742354	3861018	8	3
+Güveçci Celal Usta	Soma	2750591	3917235	1	3
+Vedat Çeliker Anaokulu	Gazi Hasan Paşa Cd, Süleymanpaşa	2749016	4095099	10	9
+Ataş Çelik yapı	Alabalık Sokak 17, Süleymanpaşa	2764533	4099730		9
+Celaliye Halk Akademisi	Büyükçekmece	2842588	4104932		3
+Celal Erkek Kuaforu	İstiklal Cd. No:140, Avcılar	2870294	4100251	33	9
+Taşyapar çelik kapı	1851 Sokak 31/A, Bağcılar	2884074	4105276		9
+Evliya Celebi Ilkokulu	Özdere Sk. no:11, Tuzla	2931143	4083450	10	9
+Mete Vasıflı Çelik A.Ş	3053. Sokak No:7, Esenyurt	2862763	4106765		9
+Ilyas Celebi Cami	İlyas Çelebi Sk. No:32, Beyoğlu	2898463	4102922	8	9
+Geredeli Celebi Mosque	Üsküdar	2901453	4102428	8	3
+Süleyman Çelebi Mosque	Yalı Sk. No:3, Eyüpsultan	2892137	4108367	8	9

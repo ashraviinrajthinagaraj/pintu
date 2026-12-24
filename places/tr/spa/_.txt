@@ -1,0 +1,401 @@
+#3_52_76 3_53_76 3_58_82 3_52_80 3_53_78 3_52_78 3_53_81 3_64_73 3_53_83 3_56_73 3_65_79 3_55_73 3_57_73 3_56_74 3_59_72 3_61_73 3_58_72 3_58_73 3_60_73 3_60_72 3_62_73 3_61_72 3_70_73 3_69_78 3_60_79 3_67_72 3_63_73 3_65_72 3_66_73 3_68_72 3_68_73 3_54_77 3_64_72 3_69_73 3_65_75 3_57_82 3_69_77 3_81_74 3_54_76 3_61_74 3_54_75 3_55_75 3_54_74 3_54_73 3_53_77 3_53_79 3_55_79 3_54_79 3_88_75 3_54_80 3_55_74 3_55_76 3_55_77 3_56_78 3_56_76 3_57_75 3_57_80 3_55_80 3_57_81 3_58_81 3_56_79 3_54_81 3_58_80 3_55_81 3_58_75 3_56_82 3_86_76 3_54_83 3_55_82 3_54_82 3_55_83 3_70_74 3_58_77 3_75_81 3_60_75 3_61_75 3_63_75 3_64_75 3_60_76 3_59_78 3_58_78 3_59_76 3_59_79 3_61_79 3_62_78 3_63_78 3_62_77 3_60_78 3_63_76 3_61_77 3_60_77 3_65_76 3_68_75 3_68_74 3_69_75 3_71_77 3_79_81 3_68_78 3_70_79 3_70_78 3_70_77 3_59_81 3_59_82 3_60_81 3_65_80 3_62_81 3_61_81 3_61_80 3_62_80 3_63_81 3_64_80 3_69_81 3_71_81 3_60_82 3_62_82 3_65_82 3_66_81 3_63_82 3_72_72 3_70_81 3_72_73 3_72_74 3_72_82 3_71_83 3_73_75 3_74_74 3_73_80 3_73_79 3_73_82 3_74_79 3_74_82 3_64_83 3_64_82 3_74_77 3_76_76 3_77_74 3_78_77 3_80_73 3_80_75 3_82_75 3_76_81 3_70_84 3_69_83 3_80_77 3_77_81 3_81_81 3_79_82 3_75_82 3_80_82 3_80_81 3_81_82 3_82_82 3_82_74 3_82_77 3_83_75 3_82_79 3_84_75 3_85_80 3_88_79 3_86_77 3_84_82
+Zenn Spa	Tower Residence, Sadullahoğlu Sk, Alanya	3203172	3653960	33	9
+Livera spa	Yeşilköy Halkalı Cd. 95/6, Bakırköy	2880149	4096333	33	9
+Bahçelievler SPA	İzzettin Çalışlar Cd. No:34, Bahçelievler	2887047	4100137	33	9
+Spago Istanbul	The St. Regis Istanbul, Mim Kemal Öke Cd. No:35, Şişli	2899268	4104776	1	9
+Soliport Hotel & Spa	18000 Sk No:17, Çeşme	2638231	3825315	4	4
+Bc Spa Hotel	Şehit Adil Büyükcengiz Sok No:7, Ortaca	2863949	3683717	4	9
+Acroter Hotel and SPA	sok No:537, Datça	2777171	3676232	4	9
+Hipokampüs Coworking Space	Mustafa Kemal Bulvarı 173B, Fethiye	2912336	3664928		9
+Flamingo Hotel & Spa	236. Sokak 6/3, Fethiye	2912502	3655358	4	9
+Garcia Resort & Spa	Dikmen Küme Evleri Cd No:4, Fethiye	2913705	3655713	4	9
+Falez Hamam & SPA	Atatürk Bulvarı 187, Konyaaltı	3063041	3686260	33	9
+Wise Hotel and Spa	1512. Sk. No:6, Muratpaşa	3074288	3685560	4	4
+Peramis Hotel & Spa	2299. Sk. No:7, Muratpaşa	3080433	3685123	4	4
+ME Spa by L'Occitane	Nirvana Cosmopolitan Hotel, Yaşar Sobutay Bulvarı No:32, Muratpaşa	3085797	3685690	33	9
+Mukarnas Spa Resort	Tourism Center, Alanya	3166015	3665840	4	9
+Alexia Resort & Spa	İnönü Blv. No:2/B, Manavgat	3139104	3678190	4	9
+The Sansa Hotel & Spa	Yukarı Pazarcı Mah.Kordon Cad, Mahallesi No:11, Manavgat	3144764	3678939	4	9
+Fes Spa Bornova	Ankara Cd. Yanyolu No:108, Bornova	2720064	3845524	33	9
+Bodrium Hotel and SPA	Büyük İskender Cd. No:13, Bodrum	2741189	3703709	4	9
+Aymira Hotel & Spa	Denizli Blv. No:124, Efeler	2789439	3784482	4	9
+Skalion Hotel & SPA	Çifte Gelinler Cd. No:6, Fatih	2896478	4100499	4	9
+Levni Hotel & Spa	Mahallesi, Ankara Cd. No:12, Fatih	2897570	4101283	4	9
+Orient Express and Spa	Old City Sirkeci, Hüdavendigar Cd. No:24, Fatih	2897761	4101317	4	9
+The Westist Hotel and Spa	Balyoz Sok. No:14, Beyoğlu	2897478	4103096	4	9
+Sagalassos Lodge & Spa	Yaylakent 1. Sk. No:12, Ağlasun	3052598	3765944	4	9
+Yagona Termal & Spa	Alaaddin Keykubat cad No:1, Kütahya	2984123	3949200	4	9
+Lova Hotel Spa	Termal Yolu 3/1, Yalova	2923255	4064484	4	9
+Metropol Hamam ve Spa	Keşif Sk. No:1/C, Ümraniye	2908631	4102375	33	9
+Talya Spa Ataşehir	Radisson Blu Otel / Atatürk mahallesi Yakut caddesi No:8 Kat:B-3, Ataşehir	2911584	4099092	33	9
+Melek Baby Spa	Selçuklu Cd. No:24/A D:24, Pendik	2929041	4092387	33	9
+Kule Hotel & Spa	400. Cd. NO:8, Şahinbey	3733987	3702105	4	4
+Beytom Fitness & SPA	Kapuz Cd. No:15, Zonguldak	3179556	4146454	24	9
+Radisson Blu Resort & Spa	3435. Sk. No:25, Çeşme	2634526	3831588	4	4
+Lokal - Coworking Space in Fethiye	Mustafa Kemal Blv. No:158/A, Fethiye	2912462	3664463		9
+B Business Hotel and Spa	Namık Kemal Bl. No : 63, Kepez	3067202	3691908	4	9
+Babel Palace SPA & WELLNESS	Akdeniz Cd. No:39, Kemer	3054457	3659447	33	9
+Laren Family Hotel Spa	2054. Sk. No: 21, Muratpaşa	3076985	3685025	4	4
+Litore Resort Hotel & Spa	Şarburun Merkez Cad No:5, Alanya	3167765	3664910	4	9
+Mersin Princess Hotel&spa	Alparslan Türkeş Bulvarı. Bozyazı Yat Limanı Karşısı BOZYAZI MERSİN	3294285	3610349	4	9
+Tac Premier Hotel & Spa	Atatürk Blv. No:158, Alanya	3198158	3654894	4	9
+Ozgur Bey Spa Hotel	14. Sk. No: 5, Alanya	3203706	3653483	4	4
+Avena Resort & Spa Hotel	Avena Resort & Spa Hotel, Fatih Cd. No: 20, Alanya	3203653	3653659	4	9
+Sey Beach Hotel & Spa	Sahil Caddesi 121, Alanya	3207296	3650911	4	9
+Crystal Waterworld Resort & Spa	Boğazkent Mah. 33 / 1, Serik	3115861	3683403	4	9
+Mary Palace Resort and Spa	Cumhuriyet Cd. No:2/1, Manavgat	3130539	3682212	4	9
+Aydinbey King's Palace and Spa	24.Sok No: 6, Manavgat	3134366	3680744	4	9
+Luna Blanca Resort & Spa	Luna Blanca Resort & Spa otel , 283. Sokak, Kumköy Cd, Manavgat	3135242	3680677	4	9
+Seaden Quality Resort and Spa	656. Sk. No:4, Manavgat	3137251	3679267	4	4
+Riolavitas Resort ve Spa Oteli	Boğaz Mevki 35/1, Manavgat	3146139	3675384	4	9
+J'adore Deluxe Hotel & Spa	Kumeevler Mevkii, Titreyengöl Cd. No:35, Manavgat	3146098	3675300	4	9
+Lavista Boutique Hotel and Spa	Güvercinada Cd. No:26, Kuşadası	2724756	3785770	4	9
+Batıhan Beach Resort & Spa	Batıhan Otel, Karaovaplajı Kümesi No:2, Kuşadası	2727183	3780950	4	9
+Olira Boutique Hotel and SPA	Yalı Mevki Gündoğan No:66, Bodrum	2733927	3713276	4	9
+Kuum Hotel and SPA Bodrum	Atatürk Cd. No:150, Bodrum	2738518	3712386	4	9
+ofuro world hotel spa	sarnıc, Ege Cd. No:10, Gaziemir	2716087	3830812	4	9
+Çiğli Ege Spa Hamam	6779. Sokak 13, Çiğli	2707868	3848797	33	9
+Carrera Mistral Fitness & SPA	Ankara Cd. Yanyolu 28-4, Bornova	2717850	3844802	24	9
+Delfi Hotel Spa & Wellness	Dere Sokak 43, Bodrum	2743798	3703489	4	9
+Hillstone Bodrum Hotel and Spa	Yokuşbaşı Mah., 1836 Sokak No:8, 1836 Sokak No:8, Bodrum	2744197	3704926	4	9
+The Spa at Mandarin Oriental Bodrum	Cennet Koyu, Çomça Mevkii, Bodrum	2741009	3712675	4	9
+Sarpedor Boutique Hotel and SPA	Heredot Bulvarı No:9, Bodrum	2748316	3709143	4	9
+Bodrum Holiday Resort & Spa	İçmeler Koyu, Kızılağaç Mevkii, Bodrum	2746199	3700561	4	9
+Elif Hanım Hotel&Spa	Koyuncu Sk, Ula	2833055	3705466	4	9
+Görükle Oruç Hotel & Spa	İskele Sk. No:13, Nilüfer	2884349	4022669	4	9
+Marigold Thermal and Spa Hotel	1.murat Cad.57 16070, Osmangazi	2901866	4020104	4	9
+Blue Vista Hotel and Spa	Orkide Cd. No:14, Esenyurt	2869150	4100768	4	9
+Eser Premium Hotel & Spa	Gazi Mustafa Cd No:11, Büyükçekmece	2858748	4101895	4	9
+Class Suit Hotel & Spa	Kahramanlar Cd. No:4/-3, Küçükçekmece	2878454	4098613	33	9
+İğneada Resort Hotel & Spa	Sahil Caddesi No:3, Demirköy	2798750	4187645	4	9
+Bekdas Hotel Deluxe & Spa	Derinkuyu Sok. No: 4, Fatih	2896032	4100843	4	9
+Pell Palace Hotel & SPA	Gedikpaşa Camii Sok. NO: 37, Fatih	2897011	4100745	4	9
+Antea Palace Hotel & Spa	Kucuk Ayasofya, Cinci Meydanı Sok. no:16, Fatih	2897055	4100346	4	9
+Sarnic Spa and Turkish Bath	Küçük Ayasofya Cd. No:26/A, Fatih	2897551	4100381	33	9
+The Parma Hotel & Spa Taksim	Abdülhak Hamit Caddesi 22, Beyoğlu	2898380	4103883	4	9
+Özeren Grand Hotel and Spa	Namık Kemal Cd. No:5, Burdur	3028088	3771905	4	9
+Doga Thermal Health & Spa	147 Seyir Sokak No:9-1, Pamukkale	2910131	3796290	4	9
+Spanish Culture and Mucho Gusto	Yenilik Sk. No:46, Tepebaşı	3051177	3978391	2	9
+Es Termal Otel and Spa	Yoncalı Mah.2, Konuralp Sokak No: 35, Kütahya	2983117	3949659	4	9
+Afbel Termal & Spa Otel	2150. Sokak No:4, Afyonkarahisar	3047261	3878823	4	9
+Fika City&Spa Otel	90560. SOK NO 7, Ereğli	3404651	3751289	4	9
+Kapadokya Hill Hotel and Spa	Niğde Yolu 4.km Göre, Niğde Cd. No1, Nevşehir	3471826	3859426	4	9
+Suhan Cappadocia Hotel and Spa	Kızılırmak Cd. No:10, Avanos	3483698	3871458	4	9
+City One Hotel & SPA	Eski Sanayi Bölgesi, 2. Cd. No : 11, Kocasinan	3547746	3872402	4	9
+Radisson Blu Hotel & Spa	Camlibelde Sitesi Hasan Tokatli Sokak 13, Yolu Cd No: 34, Tuzla	2931636	4087608	4	9
+Sarikonak Boutique & SPA Hotel	Mehmet Paşa Cd. No:31/33, Amasya	3583567	4065745	4	9
+Diva Relax Masaj ve Spa	Mete Aslan Blv No:15/D, İskenderun	3617538	3658760	33	9
+Fatsa Termal & Spa Otel	Zafer Caddesi No:20, Fatsa	3761100	4097276	4	9
+Babillon Hotel Spa Restaurant	3.Küme Küme Evleri No: 79/1, İyidere	4035906	4101233	4	9
+Pırıl Hotel Thermal Beauty Spa	Çevre Karayolu, Çeşme	2631178	3832207	4	9
+Casa Solada Cunda Resort & Spa	Mithatpasa Mah., 15 Eylul Cad., 10400 Ayvalık/Balıkesir	2669367	3934408	4	9
+Casa De Maris Spa & Resort Hotel	100. Sokak 2, Marmaris	2824245	3682948	4	9
+Sunset Marmaris Boutique Hotel and Spa	Barbaros Cd. No:39, Marmaris	2827394	3685009	4	9
+Hilton Dalaman Sarigerme Resort & Spa	Tourism Center, Ortaca	2872317	3671021	4	9
+Pacco Sea & City Hotel Spa	Akdeniz Blv. No:90, Konyaaltı	3065356	3687197	4	9
+Sanctuary Day Spa and Turkish Bath	Downstairs of Tonoz Beach Hotel (Accessed via Escalator, Çarşı Street, Fethiye	2912378	3654673	33	9
+Cornelia Diamond Golf Resort & Spa	Turizm Cd. No: 2/A, Serik	3103655	3685747	4	9
+Rubi Platinum Spa Resort & Suites	İncekum Cd. No:38, Alanya	3176476	3662321	4	9
+Quattro Beach Spa & Resort Hotel	Sahil Sk. No:4, Alanya	3188625	3657955	4	9
+Grand Alanya Hamam & Spa Center	Özmüftüoğlu Sk. No:3/D, Alanya	3198536	3655198	33	9
+Crystal Admiral Resort Suites & Spa	Kızılot Mevkii, Side, Manavgat	3159641	3669396	4	9
+Altın Orfoz Hotel Resort & Spa	Atakent, 33990, Silifke	3410059	3642940	4	9
+Crystal Paraiso Verde Resort & SPA	36. Sk. No:2, Serik	3116357	3683441	4	4
+Side Prenses Resort Hotel & Spa	İnönü Blv. No:29, Manavgat	3138859	3678469	4	9
+Doğan Beach Resort & Spa Hotel	8025. Sokak 1, Menderes	2705498	3804484	4	9
+Royal Asarlik Beach Hotel and Spa	Ethem Kaptan Sk. No: 4, Bodrum	2739840	3703125	4	9
+KoruMar Ephesus Beach and Spa Resort	Pamucak Mevkii No:16, Selçuk	2727857	3793636	4	9
+Ramada Resort Kazdağları Thermal and Spa	Yolu, Edremit	2689246	3960202	4	9
+Movenpick Bursa Hotel and Thermal Spa	Çekirge Cd. No:81, Osmangazi	2903779	4019688	4	9
+Hilton Bursa Convention Center & Spa	İstanbul Cd. No:347, Osmangazi	2906197	4022796	4	9
+Ramada Hotels O2 Spa & Fitness	Güven Mah, Güngören	2887786	4101399	24	9
+Hierapark Thermal and Spa Hotel Deluxe	Karahayıt Mahallesi 127 Kızılseki Sok No:15, Pamukkale	2909994	3795819	4	9
+Dadak Thermal Spa Wellness & Hotel	Kaplıca Cd. No:198, Kozaklı	3486323	3920671	4	9
+Royal Derm Beauty Salon & Spa	Ferruha Güpgüp Cd. no: 11/A, Kocasinan	3552451	3873475	33	9
+Mirart Hotel Boutique & SPA Yalova	Sema Sk. No:7, Yalova	2926731	4065717	4	9
+Çam Thermal Resort and Spa Hotel	soğuksu caddesi no 68, Kızılcahamam	3262658	4046462	4	9
+Ilica Hotel Spa and Wellness Thermal Resort	3443. Sk, Çeşme	2634776	3831551	4	4
+Dalaman Lykia Resort & Termal SPA Hotel	Kenan Evren Bulvarı 1, Dalaman	2880419	3674966	4	9
+Opcar Opel and Chevrolet Service and Spare Parts	5006. Sk. No:103, Kepez	3064211	3692278	27	4
+Port Nature Luxury Resort Hotel & Spa	Boğazkent Mahallesi 40.Sokak No:4 BELEK, Serik	3116185	3683379	4	9
+Crystal Sunset Luxury Resort and Spa Hotel	Süleyman Demirel Blv. No:9 D:1, Manavgat	3137998	3679072	4	9
+Euphoria Aegean Resort Thermal & Thalasso Spa	Akkum Caddesi 20, Seferihisar	2677523	3819695	4	9
+Erkanlı Country Resort Spa & Riding Club	Ortaköy Merkez Mahallesi Damlıca Caddesi, Zirve Sokak No:4, Çatalca	2839083	4110399	4	9
+Dosso Dossi Hotels & SPA Golden Horn	Sütlüce İmrahor Cad, Dutluk Sk. No:3, Beyoğlu	2894935	4105369	4	9
+Lavanta Tepesi Hotel, Spa ve Kamp Merkezi	İstiklal Yerleşkesi, Burdur	3033323	3768726	4	9
+Grand Ozgul Termal Spa Tatil Koyu	Çakmak Sok No:10, İhsaniye	3051345	3893421	4	9
+Safa Sorgun Thermal Hotel Wellness & Spa	Sivas Bulvari no : 112, Sorgun	3520754	3980333	4	9
+Caresse, a Luxury Collection Resort & Spa, Bodrum	Adnan Menderes Caddesi 87, Bodrum	2739090	3702190	4	9
+Ocean Club Fitness & Spa / Hilton Istanbul Maslak	Büyükdere Cd. No:233, Sarıyer	2902304	4110904	33	9
+SpaghettiCi	Öztürk Sk, Kaş	2964118	3619981	1	9
+Parion Spa	Demircioğlu Cd. NO:132, Çanakkale	2641377	4014532	33	9
+Tusan Spa	Tusan Caddesi 85, Çanakkale	2633824	4003374	33	9
+Spa Marin	Bucak Denizi Mevkii, Kaş	2962951	3620598	33	9
+Spaghetto Lara	Özdemir apartmanı, 1968. Sk. no:11B, Muratpaşa	3075871	3685313	1	9
+Latanya Spa	Latanya City Hotel, Aspendos Blv. No:36, Muratpaşa	3073533	3688755	33	9
+Suncity Spa	4. Sokak 12B, Erdemli	3442783	3666720	33	9
+Muazzam Spa	19 Mayıs Bulvarı 9G, Yunusemre	2739096	3862947	33	9
+Bloom spa	Enver Adakan Caddesi, Beylikdüzü	2865112	4100795		9
+Mia Spa	Mehmet Şevki Paşa Cad. No:20/A Zemin Kat, Mehmet Şevki Paşa Cd. No:20, Kadıköy	2910214	4095948	33	9
+SPADA Coffee	Av. Süreyya Ağaoğlu Sok. No:8/E, Şişli	2899563	4104994	2	9
+Rise SPA	Vidinli Tevfikpaşa cd, Fatih	2895741	4101197	33	9
+eforea Spa	Silahşör Cd. No:42, Şişli	2897959	4105827	33	9
+Sparkle Hotel	Harzemşah Sk. no:30, Şişli	2898488	4105900	4	9
+HAN Spaces	Nisbetiye Cd No:24, Beşiktaş	2901797	4107517		9
+Sparta Tattoo	1002. Sk. no:5 kat:1, Isparta	3055570	3776497		9
+Marin Spa	Anadolu Blv No: 26, Yenimahalle	3277193	3995929	33	9
+Sansai Spa	Mor Leylak Sokak 2, Ataşehir	2910601	4099050	33	9
+Genesis Hotel and Spa	3005. Sk. no:4, Çeşme	2637671	3828370	4	4
+Letoile Spa & Fitness	Kenan Evren Blv, Marmaris	2823247	3680275	24	9
+Sirena Apart & SPA	7. Cadde 17, Konyaaltı	3065292	3687514	4	9
+Nevada Hotel & Spa	1049. Sokak, Cahit Beğenç Blv, Fethiye	2911085	3666716	4	9
+Esilay Hamam ve Spa	1077. Sk. No:3a, Fethiye	2910901	3666260	33	4
+Spacevet Veteriner Kliniği	Mustafa Kemal Blv. No53/A, Fethiye	2912371	3663011	33	9
+Harman Spa & Hamam	Mustafa Kemal Bulvarı 3, Fethiye	2912358	3662494	33	9
+Lidya Hotel and Spa	577. Sk. NO:2, Fethiye	2912650	3662404	4	4
+Nur & Hakan Spa	At Elixir hotel, Kalamar yolu, Kaş	2940379	3626579	33	9
+Karmir Resort & Spa	Kemer	3055754	3666224	4	4
+Viking Star spa	viking apart spa & viking star spa �, Kemer	3056025	3660326	33	9
+Spayk Tattoo Studio	1541. Sk 2/1, Muratpaşa	3073844	3685733		4
+Sanitas Spa and Wellness	Bilkent Hotel, İhsan Doğramacı Blv No:9 No:9, Çankaya	3276286	3987482	33	9
+Leslion Luxury Spa	1262. Sk. No:7, Muratpaşa	3071023	3688810	4	4
+Saphir Resort & Spa	Okurcalar mah İlifos Caddesi No: 28, Alanya	3167136	3665199	4	9
+Riviera Hotel & Spa	Güzelyalı Cd. No:32, Alanya	3198520	3654601	4	9
+Lion Gold Spa	Hacıhamdioğlu Cd. NO:11/A, Alanya	3198774	3654532		9
+Gul Hamam and Spa	3008. Sk. no 10A D:32, Erdemli	3432246	3660904	33	4
+Space Travel Agency	Gazipaşa Cd. No:18/A, Alanya	3211923	3646598		9
+Bella Resort & Spa	Cumhuriyet Cad. No:11, Cumhuriyet Cad No:11, Manavgat	3130247	3681771	4	9
+Monachus Hotel ve Spa	Evrenseki mahallesi 20. Sk. No:3, Park No:15, Manavgat	3133949	3680936	4	9
+Olive Spa Center	37. Sokak No: 7 B - C, Manavgat	3134405	3681190	33	9
+Alessia Hotel & Spa	1133. Sk. N:26, Manavgat	3138398	3678954	4	4
+La Blanche Resort and Spa	Bahçelievler Cd. No:119, Bodrum	2725444	3701498	4	9
+Elista Hotel & Spa	Liman Cd. No:65 D:1, Bodrum	2737675	3712916	4	9
+Çaba Otel ve Spa	Gazeteci Yazar İsmail Sivri Blv No:184-B, Buca	2716392	3837371	4	9
+Carrera Fitness and Spa	5-6-7 Adalet Mahallesi Manas Bulvarı A kule Folkart Towers No:47, Bayraklı	2717649	3845446	24	9
+Withco Coworking Space	1572/1. Sk. No:33, Konak	2717182	3844177		4
+Befine Sports & Spa	Titanic Business Kartal, Kaptanı Derya Caddesi 37	2920206	4091113	24	9
+Elite Car Spa	Yeşilköy Cd. 25/2, Bakırköy	2880486	4097450		9
+Angel Baby Spa	Akdeniz Caddesi 8, Beylikdüzü	2865794	4100515	33	9
+Han Spa Fitness	Necip Fazıl Kısakürek Caddesi 2, Esenyurt	2864625	4102039	24	9
+Sarissa Hotel Spa	Sokullu Mehmet Paşa Sk. no: B3, Beylikdüzü	2864322	4101099	4	9
+World Spa Merkezi	Fortis Istanbul, Malazgirt Cd. no:10, Küçükçekmece	2880858	4100711	33	9
+La Quinta by Wyndham Spa	Bahar Caddesi 61, Bağcılar	2881217	4103576	33	9
+Lapis Inn and Spa	Ticarethane Çk. No.:3, Fatih	2897612	4100837	4	9
+Parkhouse Hotel & Spa	Mühürdar Fuat Sokak 12, Kadıköy	2902630	4099186	4	9
+Fashion Kuaför Spa	Moda Caddesi 93A, Kadıköy	2902498	4098536	33	9
+Safira Spa & Fitness	İnönü Cd. No: 8, Beyoğlu	2898829	4103517	33	9
+Talya Spa & Fitness	Suadiye Park, Plaj Yolu Sokak 18/2, Kadıköy	2908084	4095744	33	9
+HAN Spaces Piyalepaşa	İstiklal Mahallesi Piyalepaşa Bulvarı 22/1 Ticari, B Blok, Beyoğlu	2896773	4104224		9
+Mass Spa Nişantaşı	Teşvikiye Cd. 39/3, Şişli	2899276	4105048	33	9
+Jasmin Lotus Spa	6031. Sk. No:16, Pamukkale	2909217	3774448	33	4
+Veyron Hotels & Spa	Sağlam Fikir Sk. No:1/1, Şişli	2900593	4107027	4	9
+Sagalassos Lodge & Spa	Barbaros 1 Sok No: 9, Ağlasun	3052562	3766091	4	9
+Lara Form Spam	1593. Sk. 4/1, Merkezefendi	2908327	3777485		4
+S Fitness Club and Spa	Hacı Sabancı Blv. No:7, Yüreğir	3533982	3699361	24	9
+Loop Fitness and Spa	Safi Espadon Residence Soğanlık, Soğanlik D-100 Kuzey Yanyol üzeri, Kartal	2920131	4091029	24	9
+Miramar Day Spa	Ethemefendi Cad. Merve Safa Sitesi Safa Blok Girişi No:110, Kadıköy	2907714	4097761	33	9
+Palestra Fitness Spa	Marriott Hotel Asia, Kayışdağı Cd. No:1 D:1, Ataşehir	2910475	4098205	24	9
+Bostancı Crocus Spa	Bağdat Cad. No:524 D:B, Kadıköy	2909352	4095395	33	9
+The Nowness Luxury Hotel & Spa	16 Eylül Mahallesi 3014 Sokak No: 99 Ayasaranda, Çeşme	2629440	3833563	4	9
+Boyalık Beach Hotel and Spa	Mevkii, 3200. Sk. No:1, Çeşme	2632461	3832581	4	9
+Spa Mass Center Edirne	istasyon mahallesi nane sokak Avantaj22 b blok dükkan no:9, Edirne	2658508	4165287		9
+Turunc Otel Resort & Spa	Turunc Koyu, Marmaris	2825326	3677010	4	9
+Dalyan Live Spa Fitness	Kıydan Sk. No:26, Ortaca	2863543	3682465	33	9
+Sertil Deluxe Hotel & Spa	Fethiye Ölüdeniz	2913425	3656479	4	9
+Voyage Belek Golf and Spa	Günübirlik Cd. No: 2, Serik	3107240	3684830	4	9
+City Club Spa & Fitness	Ramada Plaza Hotel, Fevzi Çakmak Cd. No:22, Muratpaşa	3070819	3687672	33	9
+Leyla Inanır Cosmetics SPA	Şirinyalı Mahallesi, İsmet Gökçen Caddesi 1497 Sok. Aynalılar Apt, Muratpaşa	3073578	3686022	33	9
+Lara World Spa & Hamam	Güzeloba Mahallesi 2295 Sk, Lara Cd. No: 21, Muratpaşa	3080185	3685163	33	9
+Aska Lara Resort and Spa	Yaşar Sobutay Bulvarı No:397, Aksu	3089558	3685896	4	9
+Vikingen Infinity Resort & Spa	Akdeniz Bulvarı No: X, Alanya	3179520	3660547	4	9
+Alaiye Resort & Spa Hotel	ALAİYE RESORT & SPA HOTEL, AKDENİZ BULVARI NO:71, Alanya	3177943	3661002	4	9
+Eflina Resort Hotel & Spa	Akdeniz Bulvarı 41, Alanya	3177551	3661437	4	9
+Aria Resort & Spa Hotel	Konaklı Mah. Kulak Cad. No:26, Alanya	3188976	3657629	4	9
+Çenger Beach Resort and Spa	Noterler Sitesi Yanı 273/1, Antalya	3161742	3668369	4	9
+Sultan of Dreams Hotel and Spa	Mevki Manavgat	3156640	3671241	4	9
+Selge Beach Resort & Spa	Yeni Yerleşim Alanı Sokak No: 175, Turizm Merkezi No:19 Z01 - PK:, Manavgat	3152550	3673017	4	9
+Lavinia Apart Hotel & Spa	Oba Cd. No:21, Alanya	3202081	3654424	4	9
+Crystal Family Resort & Spa	50. Sk. No:1, Serik	3114870	3683459	4	4
+Elfida Masaj Sauna Spa	1207. Sk. No:43, Yenişehir	3460638	3678254	33	4
+Diamond Elite Hotel & SPA	Çolaklı Mah, Baybaros Hayrettin Paşa Cad No:8, Manavgat	3132512	3681516	4	9
+Royal Atlantis Spa & Resort	ROYAL ATLANTİS SPA & RESORT, Sahil Sk. 3.Sokak No:1, Manavgat	3129319	3681947	4	9
+Side Story Resort & Spa	22_2. Sokak No:3, Manavgat	3134098	3680861	4	9
+Side Sunport Hotel and Spa	18. Sk. No:4, Manavgat	3133762	3681035	4	4
+Sun Beach Park&Spa	611. Sokak 5, Manavgat	3139211	3677851	4	9
+Merve Sun Hotel & Spa	Yalı Mah. S. No: 290-1, Süleyman Demirel Blv, Manavgat	3137505	3679490	4	9
+Side Demirhan Hamam & Spa	Cennetler Cd. no:7, Manavgat	3140341	3678019	33	9
+Victoria Princess Hotel & Spa	Mevkii, Side Mahallesi Cennetler.527 Sk Manavgat, 07330	3140378	3677717	4	9
+Diamond Premium Hotel & Spa	Manavgat	3146335	3675229	4	4
+Blue Sea Hotel and Spa	Mahallesi, 11. Sk. 7a, Kuşadası	2724389	3784169	4	9
+Venosa Beach Resort & Spa	İnönü Blv. No:463/1, Didim	2732774	3735099	4	9
+Allium Bodrum Resort & Spa	Çökertme Cd. No:68 L/1, Bodrum	2727073	3709729	4	9
+Sezz Hotels Spa Wellness	6844 Sk No 23, Bodrum	2729397	3710892	4	4
+Palmalife Bodrum Resort & Spa	Şendoğan Caddesi 47/103, Bodrum	2731191	3713227	4	9
+Zest Exclusive Hotel & Spa	Asma Sk. No: 32, Bodrum	2734293	3702060	4	9
+Cella Boutique Hotel & Spa	1079. Sk. No:21, Selçuk	2736441	3794376	4	4
+Dikili Termal Resort & SPA	Hayitli Koyu, Dikili	2680359	3899211	4	9
+Kazdağı Thermal Resort and Spa	Bardakçılar Köyü İç Yolu, Çan	2697571	3991606	4	9
+Lucky Baby Spa Bodrum	Kıbrıs Şehitleri Cd. No:35, Bodrum	2743612	3704158	33	9
+The Fortyfive Business Hotel & Spa	Atatürk Cd No:7 D:1, Yunusemre	2736638	3861634	4	9
+Kaynesia Hotel Spa & Wellness	Avşar Caddesi 1251, Turgutlu	2775451	3849527	4	9
+Kaynesia Hotel Spa & Wellness	Avşar Sokak, Turgutlu	2776394	3849503	4	9
+Onhann Thermal&Spa Hotel	Bengi Cad No:39, Altıeylül	2790562	3952032	4	9
+Fitcity Gym Wellness Spa	Fişekhane Caddesi 7, Bakırköy	2887141	4097777	24	9
+Gold Spa & Masaj Bahçeşehir	Koza Mh, 1638 Sokak A Blok No: D:1B, 34538 Esenyurt/İstanbul: 9	2866837	4106065	33	9
+Body Form FİTness Spa	Ekici 24 Mall, Merkez Cd. No: 33/1, Küçükçekmece	2879828	4100502	24	9
+Navitas Spa Hilton MOİ	Süleyman Demirel Bulvarı 7, Başakşehir	2880462	4106393	33	9
+Thrace Konak Hotel & Spa	Yayla Mahallesi Yayla Caddesi, Mektep Sk. No:18 -20, Kırklareli	2722283	4173882	4	9
+Tulipa Spa Health Club	My Club Binası, Ziya Gökalp Mah, Muhsin Ertuğrul Cad, My World Europe, Başakşehir	2877488	4106799	24	9
+Highline Fitness Club&SPA	Tekstilkent Cd Koza Plaza C blok no 12, Esenler	2886485	4106866	24	9
+Milano Hotel&SPA Istanbul	Telli Odalar Sk. No:48, Fatih	2896281	4100468	4	9
+Malakat Istanbul Hotel & Spa	Çadırcı Camii Sok. No:19, Fatih	2896622	4100502	4	9
+Miss Istanbul Hotel and Spa	Darüssade Sk. No:3, Fatih	2897835	4101336	4	9
+Orka Royal Hotel & Spa	Hoca Paşa Nöbethane Caddesi No:6 Sirkeci Old City, Fatih	2897818	4101426	24	9
+Hotel Morione& Spa Center	Kemankeş Karamustafa Paşa Mh. Maliye caddesi, Demirciler Sk. No:8, Beyoğlu	2897706	4102345	4	9
+Ilmisimya Cafe Art Space	Akçe Sokak 6A, Beyoğlu	2897875	4102510	2	9
+Hallmark Hotel and Spa Istanbul	Matbaacı Osmanbey Sok. No:30, Şişli	2898846	4105423	4	9
+Supra Spa Wellness Mashattan	Akasya Sokak No:2 Mashattan Sitesi T-133, Sarıyer	2901525	4111336	33	9
+Efe Termal Otel & Spa	kütahya caddesi	2984320	3949248	4	9
+Yoncalı Thermal and Spa Hotel	yoncalı mahallesi no:45, Kütahya	2983331	3949385	4	9
+Ikbal Thermal Hotel and Spa	Afyonkarahisar-Kütahya Yolu No:2/3	3045694	3879283	4	9
+Sarayhan Termal Hotel Spa	Valiler Cd. No:19, Ulukışla	3476660	3751463	4	9
+Çelikhan Thermal Hotel & Spa	Cumhuriyet Mah. Çiftehan Kasabası Ulukışla	3476751	3751260	4	9
+Tantan Cappadocia House and Spa	Musluk Sk. No: 17, Nevşehir	3483202	3864888	4	9
+Signature Hotels & SPA Ortahisar	Selimbey Cd, Ürgüp	3486222	3862400	4	9
+Most Spa ve Güzellik Merkezi	Mustafa Kemal Kentpark AVM 7. km No.164/2B, D:41, Çankaya	3277634	3990995	33	9
+Akdeniz Spa - Hamam - Havuz	Onur Sokak 28, Melikgazi	3542657	3873442	33	9
+Taies Güzellik ve Spa Merkezi	Akgol Apt, Şht. Yzb. Levent Çetinkaya Sk. No:8/A, Kocasinan	3552524	3873340	33	9
+Tuzla Garden Hotel & Spa	Galip Ağa Sk. No: 22, Tuzla	2930442	4081636	4	9
+Double Bond Hotel Spa	100. Yıl Mah, Bağlar Cd. No: 230, Çankaya	3287527	3989961	33	9
+Motel Heksapolis Restaurant Spa	735. Sk. No:56, Dilovası	2951987	4077124	4	4
+Inn House Loft Spa	381. Sk. No:9, Çankaya	3288982	3988324	4	4
+Neşe Canlı Beauty Spa	Yunus Apt, Kozyatağı, İnönü Cd. No:61, Kadıköy	2908839	4097960	33	9
+Bluuh Baby Spa Maltepe	Altayçeşme Mah. Saldıray Sok. No:8 Newada B Blok K: 5 D: 35, Maltepe	2912552	4093656	33	9
+Ocean Club Fitness & Spa	Soğanlik D-100 Kuzey Yanyol No:72, 34880, Kartal	2917548	4091846	24	9
+Hypnos Sapanca Glamping & Spa	İstanbuldere Cd. No:18, Sapanca	3025206	4068048	4	9
+Naskon Sapphire Resort & Spa	güdül kavşağı No:65, Ayaş	3224241	4003344	4	9
+Richmond Nua Wellness Spa	Sahil Yolu Mevkii, Vakıf Caddesi, Sapanca	3026558	4069852	4	9
+Bath Fit Spa Kocaeli	Demokrasi Cd. No:31, İzmit	2996295	4076282	24	9
+Safran City Hotel & SPA	Ünsal Tülbentçi sok No:5/2, Safranbolu	3267687	4125502	4	9
+Hilas Thermal Resort & SPA	Hamamayağı 4, Ladik	3578670	4097075	4	9
+Eform Spor&SPA Merkezi	Tayfur Sökmen Cd Steel Towers A Blok Kat 4, İskenderun	3617474	3658584	24	9
+Fit Joy Spa Fitness	Ekinci Yolu Üzeri Antik Kent Villaları Elittowers Sitesi B Blok, Antakya	3614708	3623255	24	9
+Samsun Mes Hotel and Spa	1390. sokak no:3, İlkadım	3629400	4127112	4	9
+Club Artuk Fitness & Spa	Diyarbakır Mardin Yolu, Artuklu	4067030	3734689	24	9
+Ridos Thermal Hotel & Spa		4060873	4078360	4	4
+Royal Uzungol Hotel and Spa	Serçe Sk. No:91, Çaykara	4030961	4061764	4	9
+The D Hotel Cesme Spa Resort	2303. Sokak 5, Çeşme	2633402	3831731	4	9
+Musho Spa Wellness Center BEHU	Sarımsaklı Blv 6. Sk No:1, Ayvalık	2667785	3926864	33	9
+Hilton Dalaman Sarıgerme Resort & Spa	Sarıgerme Tourism Center, Ula	2846542	3701527	4	9
+Savana Spa Wellness and Turkish Bath	Belcekız Beach otel Ölüdeniz Mahallesi,227 sok Dışkapı, no:2A, Fethiye	2912387	3654572	33	9
+Sahra Su Holiday Village & Spa	Gızelen Caddesi 9/1, Fethiye	2914415	3658436	4	9
+Papillon Ayscha Hotel Resort and SPA	İleribaşı Mevkii, Belek Turizm Yolu, Serik	3108423	3684393	4	9
+Long Beach Resort Hotel & Spa	Alanya-antalya Yolu	3180402	3660086	4	9
+Senza The Inn Resort & Spa Hotel	Cumhuriyet Cd, Alanya	3181217	3660097	4	9
+Perre Delta Hotel Resort and Spa	Alparslan Türkeş Blv No:281, Manavgat	3165149	3666514	4	9
+Seaden Sea World Resort & Spa	Kızılagaç Mevkii, Manavgat	3154672	3672052	4	9
+Grand Uysal Beach & Spa Hotel	İbrahim Bilgen Cd No:16, Alanya	3204810	3652868	4	9
+Seamelia Beach Resort Hotel and Spa	Evren Mahallesi, 24. Sokak No:9, Manavgat	3134408	3680672	4	9
+Seher Kumkoy Star Resort and Spa	Kumköy mevkii, Manavgat	3136315	3679980	4	9
+Lake & River Side Hotel & Spa	Antalya	3145432	3676036	4	4
+Aria Claros Beach & Spa Resort	Cumhuriyet Mh, İzmir Cd. No:104, Menderes	2713832	3799053	4	9
+Palm Wings Beach Resort & Spa	Adnan Kahveci Cd, Kuşadası	2726066	3775924	4	9
+Grand Belish Beach Resort & Spa	Özgürcan Gözmen Cd. No:5, Kuşadası	2726149	3776386	4	9
+Hotel Vita Bella Resort & Spa	25. Sk. No:1, Bodrum	2734985	3712998	4	4
+Kazdağları Allia Termal Sağlık ve Spa	Çanakkale Bulvari No:277, Edremit	2689152	3958539	4	9
+Crystal Green Bay Resort & Spa	"Meşelik Köyü, Güvercinlik", Milas	2755547	3715808	4	9
+Le Luxe Suites Hotel and Spa	Konuk Sk. NO:7, Nilüfer	2899441	4021242	4	9
+Umut Thermal Spa and Wellness Hotel	Kokarhamam mevkii, Sokak No:117, Denizli	2882912	3792204	4	9
+Radisson Blue Spa & Fitness Center	Radisson Blu Hotels & Resorts, Kartaltepe Yan Yolu 20, Küçükçekmece	2880198	4100074	24	9
+Ramada Navitas Spa and Masaj Salonu	3. İnönü Caddesi 96, Küçükçekmece	2880809	4106018	33	9
+Dosso Dossi Hotels Spa Downtown	Adnan Menderes Vatan Bulvarı 46-48, Fatih	2894109	4101700	4	9
+Akgün Hotel Spa Wellness Center	Fatih	2893082	4102288	24	4
+Root Karaköy Bosphorus Hotel & Spa	Necatibey Cd. No:95, Beyoğlu	2897930	4102593	4	9
+Orion Part Automotive Spare Parts	Koza Sk. N:5, Selçuklu	3250398	3791234	33	9
+Gülümser Hatun Termal Otel ve Spa	Afşinbey Cad No:30, Kütahya	2983017	3950240	4	9
+Cherry Garden City&Spa Hotel	Belceağaç Sokak 415, Ereğli	3409446	3747669	4	9
+Divaisib Termal Resort & Spa Kozaklı	248. Sokak 3, Kozaklı	3486392	3921198	4	9
+Karinna Hotel Convention Center & Spa	Uludağ 2. Bölge, Osmangazi	2914628	4010954	4	9
+Dragos island otel Restaurant spa	Sahilyolu Cd. 24/A, İstanbul	2913890	4090942	4	9
+Derma Defne Güzellik ve Spa Merkezi	Gürpinar Cd 56 1/B, Tuzla	2932569	4087273	33	9
+GYM Fitness Pilates Spa Havuz	"Firdevs Konutları, Onur Sokak 6", Pendik	2927617	4092741	24	9
+Abant Aden Boutique Hotel & Spa	abant yolu 9 km, aksu mevki no:43, Bolu	3140733	4065958	4	9
+West City SPA Masaj Merkezi	Batıkent Blv. No: 255/44, Yenimahalle	3271708	3996848	33	9
+Prestige Thermal Hotel Spa ve Wellness	Şht. Yzb. Yusuf Ziya Ertem Cd. No:01, Ayaş	3233601	4001993	4	9
+Aplus Estetik & Güzellik & SPA Merkezi	Bahçelievler 2. Sokak 4, Çorum	3496458	4055129	33	9
+İskenderun Masaj Salonu Relax Spa	Yenişehir Mahallesi 33 Sokak No:8/B, Iskenderun	3616781	3658984		9
+Elazig Windy Hill Hotel & Spa	"Evren Cad, No:105", Elazığ	3921553	3870105	4	9
+Gelevera Park Hotel Spa Restaurant	Küme Evleri No: 16/1, Espiye	3874089	4093100	4	9
+Yasin Trading Auto Spare Parts	2.sanayi sokak no:25, Yakutiye	4128210	3992428	33	9
+Talya Baby Spa ve Anne Bebek Akademisi	dream house, Siteler mah. Şehit polis memuru muhammet oğuz kılınç sk, Konyaaltı	3062920	3689043	33	9
+Old Town Point Hotel & Spa Antalya	Güllük Cd. No: 63, Muratpaşa	3069528	3688995	4	9
+Sunis Hotels Kumköy Beach Resort & SPA	Sahil Caddesi 27/1, Manavgat	3136107	3680056	4	9
+Marin A Hotel & Spa Turgutreis/BODRUM	Gazi Mustafa Kemal Bulvarı 45, Bodrum	2725891	3700251	4	9
+Dedeman Güre-Nurhayat Thermal Resort & Spa	Kaplıcalar Caddesi 1, Edremit	2688599	3959131	4	9
+Hermosa Spa Servergazi - Denizli Masaj Salonu	Fatih Sultan Mehmet Blv. No: 17, Merkezefendi	2905016	3775491	33	9
+Erkanlı Country Resort, Spa & Riding Club	Çatalca, Silivri	2830182	4122765	4	9
+Victory Spa Istanbul – Luxury Spa & Hammam	Mimar Kemalettin Mahallesi, Mithatpaşa Sokak, Numara:1 A Blok, Kat: -1, Fatih	2896420	4100904	33	9
+Pera Rose Hotel & SPA Special Category	Meşrutiyet Cd. No:87, Beyoğlu	2897352	4103046	4	9
+GLK Premier Sea Mansion Suites and Spa	old city, Mustafapaşa Çk. No:9, Fatih	2897587	4100299	4	9
+Payitaht Hamam Havuz Fitness Spa Sauna	Uğur mumcu Atatürk bulvarı, Sultangazi	2887321	4110647	24	9
+Acapulco Resort Convention Spa Girne KKTC	"6,5 Mil"	3283032	3993096		9
+Boreas Hotel & Spa, Trademark Collection By Wyndham	Kuleli Sokağı No:22, Çankaya	3287273	3989589	4	9
+Miracle Istanbul Asia Airport Hotel and Spa	Harmandere Mahallesi Dedepaşa Caddesi, Site Sk. No:8, Pendik	2932724	4093377	4	9
+Estesite Spaterapi – Masaj ve Cilt Bakımı Merkezi	Narlı Sk. No:3/A, Çekmeköy	2917290	4103219		9
+Bolu Sultan Hamamı ve Spa Güzellik Merkezi	Süreyya Sk. No:2, Bolu	3160987	4073254	32	9
+Sunis Hotels Efes Royal Palace Resort & SPA	İzmir Cd. No:11, Menderes	2713400	3799046	4	9
+Işıltı Masaj Salonu Terapi & Spa Merkezi Konya	Deresuyu Sokak 41A, Selçuklu	3245761	3789307	33	9
+Sandıklı Thermal Park Resort Spa & Convention Center	Hüdai Kaplıcaları Mevkii, Sandıklı	3019576	3843693	4	9
+Aqua Marinn Hotel - Aqua Park - Spa - Wellness	Devlet Yolu Altı Cad No: 16/1, Altınova	2954955	4068600	4	9
+Konfor İskenderun Masaj Salonu Hamam, Spa & Sauna	Pınarbaşı Hikmet Kimyon Pınarbaşı Caddesi Apt. No:82C, İskenderun	3616716	3657705		9
+Alis Farm Boutique Hotel & SPA Sivrice Koyu-ASSOS	Sivrice koyu, Assos, Ayvacık	2623104	3947706	4	9
+Dr Ayten Bozkaya Spastik Cocuklar Hastanesi Ve Rehabilitasyon Merkezi	Yolgör Sokak 20, Osmangazi	2906751	4021450	5	9
+Kapadokya Emin Kocak Termal Hotel Hotel & Restaurant & Spa	"Mustafa Paşa Köyü, Turizm Cad, No: 10", Ürgüp	3491569	3862935	4	9
+Spazzo	1671. Sk. No: 189, Karşıyaka	2710367	3846009	1	4
+Spago	Nisbetiye Caddesi 54, Beşiktaş	2902687	4107679	1	9
+Spatula Bakery	2014/1. Sk. No.16/B, Karşıyaka	2709559	3845604	33	4
+Space Spa	Caddebostan Mah. Bağdat Cad. No:333 Çubukçu, Apt. Kat:3, Kadıköy	2907277	4096481	33	9
+Mandala Spa	Sundance Hotel, Botel Kablo Bobin Fabrikası 35, Bağcılar	2881269	4105894	33	9
+Nolm Spa	Eski Edirne Asf. 654/656 -7, Sultangazi	2886201	4110344	33	9
+Buka Spaces	Yurttaş Sk. No:19/A, Kadıköy	2903054	4099497	2	9
+Pürovel Spa	Acısu Sk. No:19, Beşiktaş	2899727	4104092	33	9
+Iridium Spa	Mim Kemal Öke Cd. No:35, Şişli	2899265	4104774	33	9
+Raffles Spa	Raffles Istanbul, Zorlu Center, Beşiktaş	2901716	4106664	33	9
+Aden Spa	Haktanır Sk. No:4, Odunpazarı	3052362	3975887	33	9
+Belm'art Space	Tunalı Hilmi Cd. No:112, Çankaya	3286014	3990299	21	9
+Regnum Spa	52063. Sk, Şehitkamil	3737066	3707557	33	4
+Sky Spa & Fitness	Kemal Seyfettin Elgin Bulvarı 59/1, Marmaris	2825408	3684411	33	9
+Begonville SPA Hamam	Begonville otel, çıldır mahallesi kemal seyfettin elgin bulvarı, 170., Marmaris	2825648	3684834	4	9
+Falez Vip Spa	802. Sk. 4 B, Konyaaltı	3064600	3687780	33	4
+Renka Hotel and SPA	Fethiye	2894529	3675727	4	4
+Flamingo Hotel & Spa	236. Sokak 6/3, Fethiye	2912414	3654757	4	9
+Palm Spa Oludeniz	Fethiye	2912500	3655364	33	4
+Transatlantik Hotel and Spa	Göynük Göynük Bld, Kemer	3055919	3666411	4	9
+Fore Resort and Spa	Atatürk Blv. No:36, Kemer	3055709	3661430	4	9
+Hedef Resort and SPA	202. Sk. No:2, Alanya	3187189	3658580	4	4
+Bulutbey Hotel ve Spa	Hükümet Cd, Mut	3343810	3664317	4	9
+Crystal Spa Center	Ahmet Tokuş Bulvarı 111, Alanya	3201464	3654367	33	9
+Adalya Resort and Spa	Adalya Bliss, 22/2 Sokak No: 9, Manavgat	3133701	3680922	4	9
+Ojo Spa and Wellness	tana whalen caddesi no:50, Kuşadası	2724026	3784106	33	9
+The Sport Space Fitness	Değirmendere mah. Aldaş Gediği Cd No:2AF, Kuşadası	2726007	3783704	24	9
+Gliss Hotel & Spa	Farilya Cd. No:1, Bodrum	2735587	3714164	4	9
+İra Spa Wellness	Gazi Beğendi Sk. No:7, Kuşadası	2726492	3787486	33	9
+Levana Spa and Fitness	Bakırköy	2885665	4097647	33	4
+Befine Sports & Spa	Titanic Business, Bayrampaşa	2891362	4104361	24	9
+Mugwort Hotel & Spa	Nazım Hikmet Blv. No 71, Esenyurt	2865135	4101874	4	9
+The Gym Fitness & Spa	Cumhuriyet Mahallesi E-5 Yanı Vetro City Residence Kat No:7, Esenyurt	2864007	4101645	33	9
+Sporcity Fitness & Spa	Spor City, Kırlangıç Sokak 4, Küçükçekmece	2878641	4105654	24	9
+Corlu spa center	aslanlar sitesi, Taşkent Cd. 2/A, Çorlu	2782252	4114602		9
+Trakya Hamam Spa	Cumhuriyet Blv. 9 T-1, Çorlu	2783285	4114494	33	9
+Element Masaj ve Spa	Kışla Sk. 7/ B D:1, Lüleburgaz	2735750	4140652	33	9
+Wellness Hamam ve Spa	Kırklareli	2722938	4173351	33	4
+Atlantis Royal Spa	Sığırtmaç Sokak 21, Bakırköy	2888509	4099516	24	9
+Sögüt Hotel & Spa	Bukalidede Sokak, Şehzadebaşı Cd. No:11, Fatih	2895528	4101273	4	9
+IMOGA Art Space	İcadiye Cd, Üsküdar	2903022	4103524	21	9
+LASUA Spa Wellbeing	Atatürk Bulvarı 39, Pamukkale	2915270	3773090	33	9
+Sanda Spa Etiler	Tepecik Yolu 92, Beşiktaş	2903158	4108781	33	9
+Elysium Spa Masaj	Uğur Mumcu Cd. No:109A, Uşak	2939403	3865103		9
+Oylat Spa Sugesam	2. Oylat Sk. No: 3 D:1, İnegöl	2958678	3992757	33	9
+Fırın Art Space	Fırın Sokak 1, Odunpazarı	3052204	3976393	21	9
+Fırın Art Space	Fırın Sokak 1, Odunpazarı	3052730	3976428	21	9
+Deep Spa Cappadocia	Milli Sk. no:6, Nevşehir	3482869	3864285	33	9

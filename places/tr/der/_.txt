@@ -1,0 +1,401 @@
+#3_53_80 3_54_81 3_52_76 3_53_77 3_58_75 3_54_76 3_58_81 3_60_79 3_54_74 3_57_82 3_61_73 3_61_77 3_55_79 3_70_77 3_67_79 3_79_82 3_59_78 3_63_82 3_72_72 3_63_73 3_76_81 3_56_76 3_59_81 3_55_75 3_55_82 3_72_74 3_84_76 3_53_82 3_87_75 3_57_81 3_80_75 3_86_76 3_86_77 3_78_77 3_55_78 3_70_74 3_53_76 3_54_77 3_54_80 3_55_74 3_56_75 3_57_80 3_54_82 3_61_74 3_69_81 3_53_79 3_52_79 3_52_80 3_69_73 3_58_82 3_61_79 3_60_77 3_65_79 3_56_79 3_70_73 3_65_80 3_64_75 3_58_80 3_73_79 3_77_74 3_51_80 3_80_81 3_59_80 3_65_75 3_53_78 3_63_81 3_60_81 3_56_73 3_53_83 3_73_81 3_52_78 3_52_81 3_53_81 3_66_73 3_68_76 3_54_73 3_55_73 3_57_73 3_71_72 3_59_72 3_59_73 3_58_73 3_73_75 3_78_82 3_61_75 3_69_77 3_56_82 3_58_79 3_70_76 3_65_82 3_71_77 3_62_73 3_60_75 3_73_82 3_58_72 3_64_72 3_60_72 3_60_73 3_65_72 3_64_73 3_67_81 3_68_75 3_70_78 3_78_80 3_67_72 3_67_73 3_68_73 3_75_81 3_79_81 3_54_75 3_69_75 3_74_75 3_81_74 3_83_75 3_84_74 3_64_83 3_71_73 3_69_79 3_75_73 3_58_76 3_54_79 3_75_82 3_54_78 3_54_83 3_55_81 3_58_74 3_76_76 3_88_79 3_55_76 3_67_82 3_86_79 3_78_75 3_58_77 3_68_83 3_72_82 3_55_77 3_71_81 3_59_74 3_58_78 3_61_81 3_56_74 3_74_81 3_57_76 3_68_80 3_55_80 3_57_77 3_56_77 3_57_78 3_71_82 3_57_75 3_56_78 3_62_77 3_56_80 3_57_79 3_74_74 3_82_79 3_81_82 3_55_83 3_56_83 3_68_81 3_68_78 3_59_82 3_60_74 3_63_75 3_63_74 3_62_74 3_64_74 3_59_75 3_70_80 3_59_76 3_60_76 3_59_77 3_59_79 3_62_76 3_62_78 3_60_78 3_63_76 3_64_76 3_64_79 3_65_76 3_61_76 3_66_74 3_68_74 3_69_74 3_67_76 3_67_75 3_69_76 3_63_79 3_71_76 3_71_74 3_67_77 3_66_78 3_68_79 3_67_78 3_69_78 3_70_79 3_66_79 3_82_75 3_71_83 3_80_80 3_88_75 3_74_82 3_76_80 3_61_80 3_60_80 3_62_81 3_62_80 3_65_81 3_64_80 3_70_82 3_63_80 3_66_80 3_67_80 3_70_81 3_69_80 3_60_82 3_61_82 3_62_82 3_64_81 3_64_82 3_68_82 3_72_71 3_72_73 3_73_72 3_73_73 3_74_73 3_71_75 3_71_80 3_72_80 3_72_81 3_72_78 3_72_77 3_73_80 3_73_74 3_73_78 3_74_80 3_74_79 3_74_76 3_83_74 3_75_74 3_76_73 3_74_77 3_76_78 3_76_77 3_76_75 3_75_75 3_77_75 3_77_73 3_79_74 3_80_74 3_80_73 3_78_78 3_79_77 3_79_78 3_78_79 3_79_79 3_81_75 3_75_80 3_66_83 3_65_83 3_69_83 3_70_84 3_70_83 3_69_82 3_81_76 3_80_77 3_81_78 3_82_77 3_82_76 3_77_81 3_78_81 3_77_80 3_79_80 3_77_82 3_80_82 3_81_80 3_81_81 3_82_82 3_82_74 3_83_77 3_84_77 3_84_79 3_85_80 3_84_78 3_86_80 3_87_80 3_89_74 3_86_75 3_85_74 3_85_76 3_83_81 3_86_81 3_83_82 3_87_74 3_88_74 3_84_82 3_82_80
+Dervişan	Mevlevihane Cd. No:23 A Block, Zeytinburnu	2891893	4101427	1	9
+Deraliye	Alemdar Mah. Divanyolu Cad, Ticarethane Sk. No: 10, Fatih	2897608	4100879	1	9
+Derin Alaçatı	12099. Sokak No:8, Çeşme	2637000	3828295	4	9
+Kahve Deryası	İzmir Aydın Cd. 123/A, Torbalı	2727430	3824088	2	9
+Derya Mobilya	Yavuztürk Mah. Bosna Bulvarı 42 Üsküdar İstanbul ra	2908089	4102893	33	9
+Dere Cafe	Selçuk Hatun Sk. No:28 16230, Osmangazi	2907055	4018209	2	9
+Derviş Cafe	Peykhane Sok. No:5, Fatih	2897165	4100806	2	9
+Döner Deryası	Fahri Korutürk Cd. No:1, Eyüpsultan	2893249	4104774	1	9
+Dere Pastanesi	Dereboyu Cd. No:93/A, Beşiktaş	2902452	4105121	33	9
+Dere Pastanesi	Bülbülderesi Cd. No:84, Çankaya	3286738	3991007	33	9
+AS Kurk Deri	İzmir Caddesi 1, Menekşe-1 Sk. No:1, Çankaya	3285314	3992345	33	9
+Derya Meyhane	Bardacık Sk. 82-A, Çankaya	3286480	3990948	1	9
+Derya Kundura	Sütçü İmam Cd. 82/B, Ümraniye	2909144	4102378	33	9
+Derin Balık	Yükçülük Sk. No:3, Altınordu	3788091	4098510	1	9
+Kahve Deryası Ortaca	Fener Sokak 9, Ortaca	2876865	3684348	2	9
+DereBoyu Et & Mangal	Havuzbaşı Sk, Narlıdere	2703658	3839055	1	9
+Dersu Side Restaurant	Side Bulvari No: 63/A, Manavgat	3139756	3678671	1	9
+Derin Deniz Otel	Karataş	3537690	3655647	4	4
+Kahve Deryası Karşıyaka	1671. Sk. 105/3, Karşıyaka	2711619	3845808	2	4
+Derin Restaurant & Club	Cumhuriyet Caddesi 147, Bodrum	2743789	3703202	1	9
+Bodrum Denizciler Derneği	Barış Meydanı No:44, Bodrum	2742913	3703255	2	9
+Kahve Deryası Turgutlu	Savaş Sk. No:10 D:1A, Turgutlu	2770332	3849428	2	9
+Kahve Deryası Beylikdüzü	Delta PlazaA, Sultan Ahmet Cd D:3, Esenyurt	2865611	4101180	2	9
+Dersaadet Hotel Istanbul	Küçük Ayasofya Caddesi, Kapıağası Sk. No:5, Fatih	2897609	4100350	4	9
+Trabzon Kultur Dernegi	5, Fıstıklı Mescit Sk, Üsküdar	2904543	4103613		9
+Derya Öncü College	Bulgurlu Cd. No:69, Üsküdar	2907214	4101774	10	9
+400 Derece Pizza	Av. Süreyya Ağaoğlu Sok. 13/A, Şişli	2899573	4105008	1	9
+Dere Suites Cappadocia	Dereler Sk. No:49, Ürgüp	3490697	3863224	4	9
+Ozel Doskaya Dershanesi	Uğur Mumcu Blv. No: 92/1, Ceyhan	3581568	3701037	10	9
+Ozel Dermiss Poliklinigi	Bahar Cd. Çırağan apartmanı B blok 29/A, Melikgazi	3551521	3872826		9
+Türk Eğitim Derneği	Kocatepe Kadayıf, Kızılırmak Caddesi 39/C	3285807	3991418		9
+Grand Derici Otel	emirgazi sok No : 21/22, Amasya	3585401	4066171	4	9
+Dermatolog Dr. Melda Ozekinci	Atatürk Blv. Gökay Plaza No: 23/11, Konyaaltı	3065163	3687990		9
+Bodrum 1905 Galatasaraylılar Derneği	Şah Cd. No:5, Bodrum	2737370	3702820		9
+Özel Derman Tıp Merkezi	5453. Sk. No:24 Çamdibi, Bornova	2719040	3843325	5	9
+Derimer Dermatoloji Dal Merkezi	Muğla Blv. No:5 Kat:2, Efeler	2784589	3783691	6	9
+Derya Deniz Balık Lokantası	Atlas Sk. No:27, Üsküdar	2901608	4102451	1	9
+Arslan Deri ve Termal Mest	10702. Sk. No: 16, Karatay	3253482	3792976	33	4
+Vakifbank Derbent Nigde Subesi	Dr. Sami Yağız Cd. No: 79A, Niğde	3466876	3796291	12	9
+212 Derece Kocluk Akademisi	1445 Sk. No:2/1 İçkapı no:113, Çankaya	3281310	3990900		9
+Derya Çoban Foot Health	Şht. Mustafa Doğan Cd 34/A, Çankaya	3285707	3987487	6	9
+Riva Deresi Huzur Bahçesi	Demirkapı Cd. No:21/A, Beykoz	2926003	4118383	1	9
+Akbank Derince İzmit Şubesi	İstasyon Caddesi 42, Derince	2983129	4075507	12	9
+Ziraat Bankası Dereli Şubesi	Cemal Müdür Caddesi 24, Dereli	3844934	4073934	12	9
+Pir Sultan Abdal Kültür Derneği	Uysal Sok. No:2 D:4, Ataşehir	2911646	4096889		9
+Biksad Bilim Kultur ve Sanat Dernegi	Mihrabat Cd. No:91, 34810, Beykoz	2907497	4109715	21	9
+Ziraat Bankası Derinkuyu/Nevşehir Şubesi	Esentepe Mahallesi Atatürk Caddesi No: 145 50700 Derinkuyu Nevşehir	3473431	3837846	12	9
+Royal Derm Beauty Salon & Spa	Ferruha Güpgüp Cd. no: 11/A, Kocasinan	3552451	3873475	33	9
+Dereli Vadi Resturant ve Piknik alanı	Beykoz Caddesi 10	2923868	4112376	1	9
+ÖZel Kumlu SÜRÜCÜ Kursu DerİNce	Dernek Sk. No:15 Kat:2, Derince	2983193	4075744	10	9
+Muammer Dereli Anadolu Ogretmen Lisesi	İstanbul Karayolu No:61, İzmit	2989508	4076347	10	9
+Resadiye Zihni Derin İlköğretim Okulu	Zihniderin Sk. No: 6, Rize	4050996	4103026	10	9
+Kickboks, Boks Özel Ders Etiler - Harun Gün	Bliss Hair Design Bayan Kuaförü, Peker Sokak 5, Beşiktaş	2902172	4107546	24	9
+Kocaeli Derince Eğitim Ve Araştırma Hastanesi Acil Servis	Derince	2981274	4076133	6	4
+Türkev - Dede Efendi Evi - Türkiye Tarihi Evleri Koruma Derneği	Ahırkapı Caddesi 17, Fatih	2897972	4100319	21	9
+Derimod	Akçay Cd. No:46, Gaziemir	2713539	3833820	33	9
+Dermalklinik	Halaskargazi Cd. No:210, Şişli	2898751	4106005		9
+DermAsia	Oba Çk. No:7, Maltepe	2912329	4093699	33	9
+Kahve Deryası	No, Reha Midilli Cd. No:110, Foça	2675508	3867184	2	9
+Kahve Deryası	4586. Sokak 49, Karabağlar	2711424	3838404	2	9
+Kahve Deryası	Atatürk Cd. no127/A, Salihli	2814739	3848258	1	9
+Kahve Deryası	Mevlana Cd. No:28, Pendik	2928054	4090974	2	9
+Kahve Deryası	Cumhuriyet Blv. NO:12C D:11, Pendik	2930578	4093061	2	9
+Kahve Deryası	Gölcük Anıtpark, Cumhuriyet Cd. 12/1	2982205	4072027	2	9
+Dereli Makina	Şevketbey Sk. No: 19/A, Çanakkale	2641324	4014745		9
+Dervişan Cafe	Gazipaşa Caddesi 1, Edirne	2655066	4167589	2	9
+Leb-i Derya	İstanbul Çorlu Yolu Üzeri	2788477	4112624	1	9
+Leb-i Derya	Kumbaracı Yokuşu Sokak 57, Beyoğlu	2897633	4102863	1	9
+Derya Beach	Hükümet Cd, Kaş	2964404	3619767		9
+Derya Lokantasi	Bedesten Sk. No:27, Çankırı	3361796	4060201	1	9
+Dergah Sitesi	kuşadası	2725886	3784524	4	4
+Derin Pharmacy	Oktay Cebeci Sağlık Ocağı, Mahmutlar Mah. Atatürk Caddesi, 201. Sk., Alanya	3210289	3648595	7	9
+Dere Piknik	dere piknik, Baraj Cd, Alanya	3206874	3652626		9
+Deren's Kebap	Nevit Kodallı Cd. no:41/B, Yenişehir	3456913	3678053	3	9
+Derya Bilişim	Dumlupınar Cd. No:40/B, Yenişehir	3458493	3678436	33	9
+Derya OTEL	Ayanbey Sokak 18, Karatay	3250312	3787196	4	9
+Derman Dondurma	Hasan Fehmi Boztepe Cd, Manavgat	3142486	3679094	33	9
+Dereköy Lokantası	Dereköy Camii, Dereköy 12. Sokak 9, Bodrum	2728569	3704288	1	9
+Kebap Deryası	Tepeköy, Şht. Erdinç Tekirli Cd. No:2, Torbalı	2736164	3814943	1	9
+Kahve-i Derya	Atatürk Cd, Selçuk	2736757	3794646	2	9
+Dereboyu Dürümcüsü	1811. Sk. no:7/1A, Karşıyaka	2709717	3845868	1	4
+Derin Optik	Dikmen Cd 290/A, Çankaya	3283640	3987726	33	9
+Derya Restaurant	Fevzi Fırat Cd. No:65, Karabük	3261153	4119654	1	9
+Kahve Deresi	Sandık Emini Sokak 26, Tire	2773910	3808010	2	9
+Gün Deri	Kızlarağası Hanı Kemeraltı, 906. Sk. No:19, Konak	2713340	3842109	33	9
+Bursa Dervişan	Ağaçlı Sk. No:4, Osmangazi	2905576	4018640	2	9
+Pide Deryası	İmsan San Sitesi Küçükçekmece İstanbul İkitelli Caddesi E Blk No 13/14	2878852	4106163	1	9
+Dereli Graphic	Merkez mh. Tığlay Cad, Kardelen Sk. No:40, Küçükçekmece	2880545	4103185		9
+Muhasebeciler Derneği	Fatih Cad Lüleburgaz	2735263	4140743		9
+Dersan Koop	Dersan Sanayi Sitesi No:112, Başakşehir	2879154	4108287		9
+Trabzonlular Derneği	Arnavutköy	2874191	4118049		4
+Trabzonlular derneği	Salkım Söğüt Cd, İzmit	2998173	4076630	1	9
+Derman Kebap	Gani Çelebi Sokak 14, Fatih	2896716	4101069	1	9
+Dermatec Polikliniği	Ziyattin Koç İş Merkezi, 3, Rıhtım Cd. No:34, Kadıköy	2902499	4099392		9
+Turkiye Anitlar Dernegi	Söğütlüçeşme Caddesi 133/a, Kadıköy	2903323	4099241	21	9
+Türkiye Hemofili Derneği	Hocapaşa Sokak 33, Fatih	2897590	4101327		9
+Dergah Kebap	Merv Cd. 149/B, Zeytinburnu	2889343	4098773	1	9
+Dereler Mobilya	Fıçıcılar Sokağı No:1 D:1, Eyüpsultan	2892827	4103793	33	9
+Dersaadet Konakları	Yaren Sokak 4, Kağıthane	2896431	4108307		9
+Dermamed Macka	Abdi İpekçi Cd. Nazem Apartmanı No:65, Şişli	2899325	4104721	6	9
+Dermaist Clinic	Torun Center, Büyükdere Cd. A Blok No:74/a İç kapı No:37, Şişli	2899826	4106557		9
+Dercan Lokum	İstiklal Cad, Korkuteli	3019616	3706343	17	9
+Dereli Eczanesi	Binbirevler Mah. 239 Cd. No: 55 Isparta	3051294	3776783	7	9
+Eryılmaz Deri	Uşak Karma Deri Organize Sanayi Bölgesi 1. Cad. No:24	2947630	3862041	33	9
+Hicret Derneği	Esenyazı Sokak 3, Odunpazarı	3057560	3973959		9
+Dere Petrol	Konya Ankara Yol 72 Km	3281871	3843133	14	9
+Dergah Ocakbaşı	Körfez	2978579	4076068	1	4
+Derinkuyu Belediyesi	Atatürk Cd. No: 17, Derinkuyu	3473334	3837534		9
+Türkiye Ormancılar Derneği	Tuna Cd, Çankaya	3285554	3992324		9
+Dereiçi Restaurant	Yalova/Kurtköy	2921892	4056716	1	9
+DervİŞOĞLu Market	Muhsin Yazıcıoğlu Caddesi & Şennur Sokak 2/7, Pendik	2927229	4089379	17	9
+Deren Ambalaj	Turgut Özal Cd. No:27, Çayırova	2936652	4085500		9
+Dermo Clean	Ulubatlı Hasan Cd. No:16, Sancaktepe	2922216	4098454	33	9
+Dereboyu park	Paşa Mandıra Cd. no:75, Beykoz	2924272	4118486		9
+Çözüm Dershaneleri	Muzaffer Işın Cd. no: 25, Bolu	3159628	4073449	10	9
+Modica Deri	Çamlık Mahallesi Uğur Sokak No: 2 Kat: 2, Çekmeköy	2919413	4101394	33	9
+Derindere Otomotiv	Atatürk Bl. No:282, Tekkeköy	3641963	4123101	33	9
+Dergah Cami	Eyyübiye	3878627	3714664	8	4
+Dereboyu Cafe	Haliliye	3883228	3716875	2	4
+Artukbey DERİK	Belediye Meydanı, Derik	4026934	3736404	2	9
+Cengiz Deri	Edip Solmaz Blv, Batman	4112731	3788377	33	9
+Dereli Belediyesi	Cumhuriyet Cd. No:2, Dereli	3844928	4073924		9
+Derepazarı Municipality	Merkez Mahallesi Sadettin Kaynak Bulvarı No:39/2, Derepazarı	4042577	4102514		9
+Dernekpazarı Belediyesi	Belediye Cad No: 15, Dernekpazarı	4024774	4080193		9
+Derebeyi Rafting	derebeyi rafting dere mevkii şenyamaç köyü ardeşen / rize	4101600	4113852		9
+Alaçatı Turizm Derneği	Atatürk Blv. No:12, Çeşme	2637504	3828775		9
+Atatürkçü Düşünce Derneği	Kayalık Cd. No:5, Pamukkale	2908630	3778249		9
+Derya Hanım Konağı	Cumhuriyet Cd. No:30, Ayvalık	2665963	3933290	4	9
+Bayramiçliler Dernek Lokali	Atatürk Cd. No: 244/1, Çanakkale	2640849	4013592	20	9
+Cennet Deresi Restaurant	Antalya Fethiye Yolu, Seydikemer	2935288	3663373	1	9
+Grand Hotel Derin	Başkomutan, Atatürk Cd. no:336, Kemer	3056170	3672016	4	9
+Derin Diving Center	Pirate's Beach Club, Tekirova, Derin Diving Center, Kemer	3053642	3650600		9
+Dere Köfte Gözleme	Büklü mevki no=23, Alanya	3205576	3662405	1	9
+Mersin Fotoğraf Derneği	A, Palmiye Mahallesi, 1207. Sokak No:16, Yenişehir	3460779	3678303		9
+Hyundai Derya Plaza	Gazi Mustafa Kemal Blv. No:623/A, Mezitli	3454483	3675834	33	9
+Kusadasi Derici Otel	1066. Sokak, Kuşadası	2726164	3786319	4	9
+Tarsus Derece Koleji	2971. Sk. No: 11/A, Tarsus	3486123	3689969	10	4
+Pi Gençlik Derneği	1353. Sokak, Konak	2713545	3842595		9
+Kahve Deryası Menemen	Cengiz Topel Cd. No:22, Menemen	2707177	3861102	2	9
+Kahve Deryası Kordon	Atatürk Cd. No:312, Konak	2714159	3843821	2	9
+Atatürk Düşünce Derneği	Şht. Hakan Uysal Cd. No:6, Bayraklı	2716892	3846636		9
+Dericioğulları Et Market	Atatürk Blv. No:86 D:1A, Bergama	2716669	3910531	33	9
+Fen Bilimleri Dershanesi	Özge Sk. No:2/11 D:12, Bergama	2717647	3910350		9
+Biga Fenerbahçeliler Derneği	Kıbrıs Şehitleri Cad Belediye Ticaret Merkezi 123 89, Biga	2727067	4024229		9
+Derya Tandır Rastoran	İzmir Aydın Yolu No:138, Germencik	2761747	3787109	1	9
+Bella Pelle Derimont	İzmir Blv. No:14 A, Efeler	2784088	3783842	33	9
+Dere De Kafe Lounge	Sandıkeimi Sk. No:20, Tire	2773932	3808024	2	9
+Nazarköy Dere Restaurant	Nazarköy, Kemalpaşa	2744361	3838479	1	9
+Suat Dereli Huzurevi	Mustafa Sarı Caddesi 19, Menteşe	2836075	3720935		9
+Tunaboylular Deliormanlılar Derneği	Çelebi Sk, Nilüfer	2899753	4021913		9
+İlk Ders Anaokulu	1.ALDEMİR SK NO:6A/1, Osmangazi	2899903	4025462	10	9
+Leb-i Derya Garden	Gemlik	2905940	4047905		4
+Büyük Mübadele Derneği	Büyükçekmece	2856235	4101461		4
+Çorlu Beşiktaşlılar Derneği	Dr. Nusret Fişek Sk, Çorlu	2782117	4115001	20	9
+Çorlu Fenerbahçeliler Derneği	Baydar Sokak 2, Çorlu	2782888	4115168		9
+Ordu Çaybaşılılar Derneği	2133. Sk. 76a, Sultangazi	2886870	4109496		4
+Derin Orman Çiftliği	Habibler Pirinççi Köyü Yolu no:106/2a, Eyüpsultan	2885387	4116189		9
+Küçük Sanat Derneği	Yeşil Tekke Sk. 23/A, Fatih	2895025	4101428	21	9
+Cihan Derya Balık	Büyük Kuleli Sokak , Samatya No:67, Fatih	2893224	4099959	1	9
+Dervis Cafe & Restaurant	Sultanahmet Mahallesi Kabasakal Sokak 1/2, Fatih	2897849	4100650	2	9
+Seri Derya Cafe	21, Rıhtım Cd. No:21 D:11, Beyoğlu	2897632	4102195	3	9
+Derya kuruyemis kadikoy	Yağlıkçı İsmail Sok. No:3, Kadıköy	2902543	4099067	33	9
+İlmi Etüdler Derneği	Türbe Kapısı Sokak 13, Üsküdar	2901526	4102146		9
+Turkiye Dil ve Edebiyat Dernegi	Mahallesi, Feshane Cd. No:3, Eyüpsultan	2893565	4104713		9
+Kangal Dernekler Federasyonu	Fevzi Çakmak Cd. No:99, Sultangazi	2890952	4109778		9
+AFS Gönüllüleri Derneği	Hrant Dink Sok. 38/9, Şişli	2898779	4105562		9
+Bilim Kahramanları Derneği	Dereboyu 2. Cadde 14, Sarıyer	2902225	4111230		9
+Dergah 2 Restaurant	Şht. Hasan Uzun Sk. No:1, Sarıyer	2904042	4109340	1	9
+Akdeniz Otizm Derneği	Topallı Caddesi 282, Aksu	3081307	3705288		9
+Ufka Doğru Derneği	Nuri Paşa Cd. No:76/B, Sarıyer	2905423	4112316	9	9
+Dervişoğlu Otomotiv Continental	İzmir Asfaltı No: 202, Merkezefendi	2908420	3779158	28	9
+Derekoy Dikilitas Yaylası	Dereköy Mahallesi, Bozkır	3206909	3713725	4	9
+Tahmaz Dil Dershanesi	Yeni Müze Cd. no:28, Afyonkarahisar	3055001	3874746	10	9
+Özel Dermavizyon Polikliniği	dr.salim serçe, 64021. Sk. Apt. Kat:2, Seyhan	3532278	3700234	6	9
+Derinkuyu Doyum Restorant	Baş Mahallesi Şehit Ali Güven CAD, 7020 sokak no 3, Derinkuyu	3473493	3837613	1	9
+Turkiye Bilisim Dernegi TBD	1246. Sk. No:4, Çankaya	3281518	3988522		4
+Anadolu Besiktaslilar Dernegi	Hoşdere Cd. 194/3, Çankaya	3285063	3988507		9
+Elazığ Kültür Derneği	Şht. Barış Kırıcı Sk. No:99/2, Çankaya	3284404	3993102		9
+Sanat Üretim Derneği	Çınar Apartmanı, Kültür Mahallesi, Mithatpaşa Caddesi No:71/10 Çınar, Çankaya	3286019	3991838		9
+Türkiye Emekliler Derneği Misafirhanesi	Dr. Mediha Eldem Sk. No:49, Çankaya	3286048	3991970	4	9
+Selale Dere Park	Saitabat Köyü, Köyü Selale Mevkii, Kestel	2922674	4014907	1	9
+Adalar Kültür Derneği	Çınar Cd. No:86, Adalar	2913233	4087272		9
+İnegöl Posof Derneği	Ali Çilek Sk No:4, İnegöl	2950386	4008046		9
+Kahve Deryası Aydınlı	Turna Sokak 17A, Tuzla	2932334	4087209	2	9
+Dereağzı Çay Bahçesi	Faruk Demirer Cd. No:1, Gölcük	2978179	4072198	2	9
+Kahve Deryası - Çayırova	Yeni Mahalle Cami, Menderes Caddesi 15, Çayırova	2937248	4082277	1	9
+Dervişoğlu Yaşam Sitesi	Orman Sokak 5, Kartal	2922422	4092630	4	9
+Derin Köfte Burger	Kurtköy Mahallesi, Ankara Caddesi, İmza Sokağı No: 11, Pendik	2930172	4091362	3	9
+Atlas Yardım Derneği	3045. Sk. No:12, Ataşehir	2909154	4100281		4
+Sultanbeyli Birikim Dersanesi	Fatih Bulvarı 93, Sultanbeyli	2926021	4096883	10	9
+Açı Koleji Derince	Hürriyet Cd. No:325, Derince	2981046	4075642	10	9
+Garanti Derince Şube	İstiklal Cd. No: 200, Derince	2982979	4075631	12	9
+Efteni Değirmen Dere	Hamam üstü köyü cevizlik mah değirmenin karşısı, Düzce	3105050	4075513	1	9
+Keyf'i Dere Cafe	büyükdere caddesi no:6, Sapanca	3020479	4068479	1	9
+Medisis Hastanesi Dermatoloji	Keçiören	3286757	3997557		4
+Çekmeköy Erzurumlular Derneği	Deniz Sokak 14, Çekmeköy	2919286	4101851		9
+Derince Devlet Hastanesi	Çavdar Cd. No:15, Derince	2981445	4076073	5	9
+Sarıtunç Deri Müzesi	Debbağ Pazarı Sokak 26, Safranbolu	3269111	4124229	21	9
+Öz Derya Pastanesi	Kemalpaşa Cd, Gümüşhacıköy	3521362	4087426	33	9
+Üstün Derece Koleji	İbrahim Karaoğlanoğlu Cd. No: 142, İskenderun	3615647	3655972	10	9
+Crakers Pizza Derebahçe	Çamlıdere Sk. No:6, İlkadım	3633917	4126430	1	9
+Dereli Yıldız Köyü	Giresun Dereli Yıldız Köyü	3847973	4070671		9
+Rize Motosiklet Derneği	Serin Sk. No:3, Rize	4050985	4103284	33	9
+Deremen Garden Cafe	53200 Şairler mahallesi 161/2, Çayeli	4073791	4107405	2	9
+Kahve Deryası PAZAR	KARADENİZ CADDESİ NO.92, Pazar	4088139	4118011	2	9
+Dereboyu Alabalık Restoran	Yurttaş Saraç Cd. No:100, Artvin	4182305	4117253	1	9
+Dergiz Tatil Köyü	Elmalı Mevkii No:11, Artvin	4187468	4119481	1	9
+Cagdas Yasami Destekleme Dernegi	Çürükoğlu Sk. No:37, Odunpazarı	3052235	3976349		9
+Assos Derin Mavi Otel	Kadırga Bay, Ayvacık	2637267	3949762	4	9
+Pure Estetik ve Dermokozmetik Merkezi	167. Sokak 3, Marmaris	2825561	3684779	6	9
+Dermaris Lazer Epilasyon Merkezi	Çıldır mah. 103 sok. Alihan ap. no 15/Z-2, Marmaris	2826312	3685169		9
+Elazıglılar Kultur Ve Dayanisma Dernegi	Yüzüncü Yıl, Muratpaşa	3069521	3689124		9
+Derya Deniz Balık Evi	1342. Sk. 4/B, Muratpaşa	3071360	3688646	1	4
+Oto Derkuş Yedek Parça	Oto Derkuş Yedek Parça, Mezitli Sanayi Sitesi	3453902	3676206	33	9
+Derin Ma Hotel Sorgun	Sorgun Blv. No:44, Manavgat	3142922	3678299	4	9
+Ms İzmir Multipl Skleroz Derneği	No:, Şht. Kubilay Sk. No:20, Narlıdere	2700679	3839547		9
+Dereotu Gourmet Cafe & Restaurant	İstasyonaltı Mahallesi Anadolu Cad. & 8001/1 Sk., No :1/A, Çiğli	2706501	3849167	2	9
+Elazığ Kültür ve Dayanışma Derneği	Bozkurt Cd. 29 A, Konak	2714745	3842429		9
+Dermatolog Dr. Oya Aydın	Plevne Blv. No: 3, Konak	2714074	3843429	6	9
+Izmir Bosna Sancak Dernegi	4214/1. Sokak, Bornova	2720343	3842932	24	9
+Çerkes Derneği Bursa Gençlik	2. Bilginer Sokak 15, Osmangazi	2906082	4019876		9
+Dermatolog Dr. Pınar Koç	Bağdat Cad. No:280, Kadıköy	2906403	4096892		9
+Bayburtlular Kültür ve Yardımlaşma Derneği	Osman Kavrakoğlu Sk, Süleymanpaşa	2750094	4098414		9
+Çorlu Trakyalılar Dernek Lokali	Mandıracı 1. Sokak 22, Çorlu	2779928	4115690		9
+Of Hayrat Kültür Ve Yardımlaşma Derneği	Ahmediye Cd. No:44, Fatih	2894582	4101381		9
+Suriye Nur Dostluk Derneği	No:, Nalbant Demir Sk. No:7/A, Fatih	2895104	4101703		9
+Türkiye Kızılay Derneği İstiklal Şubesi	Tarlabaşı Blv No:79, Beyoğlu	2897858	4103589		9
+Çorbada Tuzun Olsun Derneği	Başkurt Sk. No:14, Beyoğlu	2898554	4103407		9
+Deniz Temiz Derneği Turmepa	Aziz Bey Sk. No:1, Üsküdar	2903723	4103167		9
+Istanbul Kafkas Kultur Dernegi	Nuhkuyusu Cd No: 110, Üsküdar	2903523	4102059		9
+Dermatolog Dr. Neslihan Dolar	Maçka Caddesi 20, Şişli	2899454	4104790		9
+Şişli Gençlik Merkezi Derneği	Mecidiyeköy Dereboyu Cd. 66-68, Şişli	2899573	4107214		9
+Meram Dere Zafer Ortaokulu	Uncular Sk, Meram	3239641	3785840	10	9
+Dervish Rent A Car	Şht. Ömer Taşer Sk. 1/B, Selçuklu	3247906	3787447		9
+Konya Sarraflar Ve Kuyumcular Derneği	Osmanbey Sok Torun İşhani Kat3 No:301, Karatay	3250004	3787202		9
+Varlı Oto Deri Döşeme	Üçgazi Sk. No:48, Selçuklu	3251192	3793333		9
+Afyon Dinamik Bilim Dershanesi	2. Cad Kadayıfçıoğlu İş Merkezi No:5, Afyonkarahisar	3053973	3875608	10	9
+Dermatolog Dr. Ezgi Ünlü	Smk Towers, 3028. Cadde 6, Çankaya	3268381	3986465	6	9
+Derya Etli Pide Salonu	Asım Köksal Cd, Develi	3549401	3838792	1	9
+Zafer Halk Oyunları Derneği	3. Eski Sk. No:28, Osmangazi	2907970	4019274	10	9
+Kas-Der Pendik Şubesi	Milenyum Sokak 10, Pendik	2928728	4088480		9
+Kas-Der Kartal Şubesi	Şerif Ali Sokak 10, Kartal	2918077	4090654	24	9
+Bitlis Mutki Çatalsöğüt Derneği	İnanç Sk. 41/1, Maltepe	2914941	4094162		9
+VİNÇDER - Vinç İşletmecileri Derneği	Natoyolu Caddesi Has Vatan İş Merkezi, No:221/1, Ümraniye	2916575	4100553		9
+Kuveyt Türk Derince Şubesi	Yüksel Sk. No: 4/A, Derince	2983113	4075716	12	9
+Deredüzü köyü derneği kırıkkale	71902 Deredüzü/Sulakyurt/Kırıkkale	3364491	4007202		9
+Keyf-i Derya Balık Evi	OSMANLI CAFE KARŞISI, Cumhuriyet CEYLAN APARTMANI 4/A ŞEHİT, Şht., Çankırı	3361988	4059859	1	9
+Cekmekoy Sinav Kurs Dershane	Refah Sk. No:9, Çekmeköy	2918756	4101483	10	9
+Sakarya Kafkas Kültür Dernegi	Ozanlar Mahallesi, Prof.Dr.Sebahattin Zaim Bulvarı No:3 - Esmer, Serdivan	3037144	4079270		9
+Kdz.Ereğli Beşiktaş Taraftarları Derneği	Süleyman Seba Sokak No:9 Kat:2, Ereğli	3142033	4128020	24	9
+Çarşambalılar Haberleşme ve Yardımlaşma Derneği	Sanat Sk. no:8, İlkadım	3633202	4128873		9
+Zonguldak MADEN Mühendisleri Derneği	Fener Caddesi 27, Zonguldak	3178720	4146432	1	9
+Mavera Ilim ve Kultur Dernegi	Emniyet Cd. Yıldız Apt No:36A Daire:11, Haliliye	3880394	3717168		9
+Derepazarı Sahil Pide Salonu	SOHTORİK CAMİİ YANI, Saadettin Kaynak Bulvarı No:57/C, Derepazarı	4042391	4102457	1	9
+Rize Derepazarı Tersane Mahallesi	Derepazarı	4042135	4102224	4	4
+Çözüm Dershanesi ve Eğitim Kurumlari	İncedayı Sk. No:1 D:A, Giresun	3838460	4091715	10	9
+Türkiye Görme Engellileri Derneği Çanakkale Şubesi	Çanakkale	2640683	4014729		4
+Derin Mavi Suit Butik Otel	Küme Evleri, Cumhuriyet Sk No:353, Marmaris	2809828	3664354	4	9
+Amerikan Kültür Derneği Dil Okulları	Çınar Sk. No:11, Odunpazarı	3051702	3977491	10	9
+Amerikan Kultur Dernegi Dil Okullari	Şaban Yılmaz Cd. No:11A, Talas	3553906	3869743	10	9
+Fethiye Bedensel Engellilerle Dayanışma Derneği	Mustafa Bozbaş Parkı, 312. Sk, Fethiye	2914143	3662069		9
+Beyaz Baston Görme Engelliler Derneği	Cumhuriyet Mh 648.Sok Eratik Apt, No:5, Muratpaşa	3069838	3690075		9
+Dermatoloji Uzmanı Dr. Lütfiye Çoban	Yeşilbahçe mah. Metin Kasapoğlu Cad Ayhan Kadam İş Merkezi, No:48/9, Muratpaşa	3072389	3686791	6	9
+Bil-Fen Dershaneleri Kurs Kuşadası	Devrim Sk. No:15, Kuşadası	2726502	3785604	10	9
+Davutlar Alevi Kültür Derneği ve Cemevi	Zeytin Sk, Kuşadası	2729282	3773196	8	9
+Bucaspor Sevenler Derneği Lokali & Restaurant	Özmen Caddesi 88, Buca	2716847	3838392	1	9
+Derici Mustafa Gürbüz Anadolu Lisesi	Turgut Özal Bulvarı 4. Sokak 1, Kuşadası	2727071	3787994	10	9
+Pir Sultan Abdal Kültür Derneği	No:20, 6. Asker Sk, Yıldırım	2914664	4018693		9
+Çağdaş Drama Derneği İzmir Şubesi	Niyazi Ersoy İş merkezi, Çağdaş Drama Derneği İzmir Şubesi, Hürriyet, Konak	2713914	3842602		9
+Kırım Türkleri Kültür ve Yardımlaşma Derneği	Akkoyunlu Sk. No:48, Fatih	2893738	4101411		9
+Derviş Usta Bol Bol Kokoreç	5372. Sk. 45/A, Bornova	2719950	3843683	1	4
+Dereköy bölge yatılı kuran kursu	Turgutlu	2770244	3848307	9	4
+Derya Kafe Aile Çay Bahçesi	12 Eylül Cd. No:4, Mudanya	2888267	4037909	2	9
+Misi Kadinlari Kultur ve Yardimlasma Dernegi	Misi Cd, Nilüfer	2897008	4017714		9
+Müstakil Sanayici ve İşadamları Derneği - MÜSİAD	Ataköy 7-8-9-10 Mah, Yan Yol No:4, Bahçelievler	2882469	4099243		9
+Kayseri Develi Genç Gazililer Derneği	Fatih Caddesi 24, Bağcılar	2885415	4104185		9
+Kayseri Develi Genç Gazililer Derneği	Fatih Caddesi 24, Bağcılar	2885790	4104073		9
+Başarı Birebir Eğitim Özel Ders	Mevlana Celaleddin Rumi Cd. Zakkum sok No:5 V1K 57, Başakşehir	2880869	4110426	10	9
+Türkiye Kızılay Derneği Sultangazi Şube Başkanlığı	62. Sk. No:15, Sultangazi	2885815	4110980		4
+Fa & Mi Musiki Sanat Dernegi	Fatih Sokak 6, Kadıköy	2903262	4099855		9
+Çağdaş Drama Derneği İstanbul Şubesi	Güven İnşaat, Halk Caddesi 41, Üsküdar	2901451	4102006		9
+Hazar Egitim Kultur ve Dayanisma Dernegi	Yenidershane Sok. No:8, Üsküdar	2903082	4102269		9
+DermaPlus Klinik Dr. Ersin Kaplan	subay orduevi karşısı, 6 Mart Atatürk Cd no:51 Daire:1, Isparta	3055969	3776406	6	9
+Ziraat Bankası Derbent/Konya Şubesi	Camiikebir Mahallesi 81110. Sokak No: 7 / 1 42900 Derbent Konya	3201658	3801361	12	9
+Gölbaşı Kültür, Sanat ve Eğitim Derneği	377. Sokak 11, Gölbaşı	3280508	3979202	21	9
+Önder Ankara İmam Hatipliler Derneği	Ayten Sk. No:21, Çankaya	3283384	3993320		9
+Favori Dans ve Spor Kulübü Derneği	Necatibey Cd. No:51 D:1 B, Çankaya	3284854	3992290	24	9
+Turkiye Dil ve Edebiyat Dernegi Ankara Subesi	Gazi Mustafa Kemal Blv. No:27, Çankaya	3284945	3992323	21	9
+Turkiye Is Bankasi Emekliler Dernegi Lokali	No:, 47. Sk. No:39, Çankaya	3282443	3992522	1	4
+Derma Defne Güzellik ve Spa Merkezi	Gürpinar Cd 56 1/B, Tuzla	2932569	4087273	33	9
+Tuzla Agasarlılar Yard. Ve Day. Dernegi	Şifa Mah, Tuzla	2935713	4083697		9
+Trabzonlu İş Adamları ve Bürokratları Dernegi	Ihlamurkuyu Mah. Çırçırtepe Koru Caddesi, Ümraniye	2913782	4102854		9
+At Köyü Binicilik Spor Kulübü Derneği	şile avcıkoru, Beykoz	2928308	4112936	24	9
+Ziraat Bankası Derince/Kocaeli Şubesi	Çenedağ Mahallesi İstiklal Caddesi No: 198 41900 Derince Kocaeli	2982983	4075627	12	9
+Özel Deren Özel Eğitim ve Rehabilitasyon	Şahin Sokak 6, Çorum	3496403	4053989	10	9
+Special Derince Marmara Medical Center	Denizciler Cd. No:13, Derince	2983733	4075754		9
+Merkez Bankası Derince Anadolu Lisesi	İsmet Paşa Cd. No:35, Derince	2981654	4077396	10	9
+19 Mayis Kültür ve Dayanışma Derneği	19 mayis	3608271	4149454		4
+Dr. Gül Findik Dermatoloji Kliniği	Kat:1, Alparslan Blv. No:23, Atakum	3627141	4133291	6	9
+Sivas İHH İnsani Yardım Derneği	Paşabey Mah.Atatürk Cad.Vakıflar Sok.C BL 1, D:2, Sivas	3702167	3974846		9
+Derin Fikirler Kreatif Reklam Ajansı	Sait Sayın İş Merkezi No:7, Şehitkamil	3737160	3706799		9
+Uzm. Dr. Sevgi Özbaysar & Dermatolog	Fahri Kayahan Blv. No:88/A, Yeşilyurt	3828442	3833178		9
+Dere Otel Restoran Çamlıhemşin / Rize	Behice Küme Evler 14, Çamlıhemşin	4103544	4108395	4	9
+Alevi Kültür Dernekleri Altınoluk Şubesi ve Lokali	Tekçam Cd. No: 149, Edremit	2675555	3956991		9
+Mersin Zaza Dil Kültür ve Tarih Derneği	118. Cd, Akdeniz	3463412	3680088		4
+Mavi Dere Ozel Egitim ve Rehabilitasyon Merkezi	Malazgirt Sk. No:43, Narlıdere	2699898	3839335	10	9
+Ozel Derin Rezidans Kiz Ogrenci Yurdu	Selanik Cd. No:123, Efeler	2785843	3784776	10	9
+Istanbul Lepra Deri ve Zührevi Hastalıkları Hastanesi	Dr. Tevfik Sağlam Cd No:26, Bahçelievler	2885885	4098959	5	9
+LÜLeburgaz AmerİKan KÜLtÜR DerneĞİ DİL Okullari	Acı Çeşme Sokak 8, Lüleburgaz	2735226	4140685	10	9
+Deri Sanayicileri Mesleki Ve Teknik Anadolu Lisesi	Mehmet Akif Ersoy Caddesi 50, Ergene	2777555	4118975	10	9
+DISSİAD - Dis Malzemeleri Sanayici ve Isadamlari Dernegi	Turgut Özal Millet Cd. No:41/A, Fatih	2894145	4101115		9
+Tutuncu Mehmet Efendi Camii Koruma Dernegi	Tütüncü Mehmetefendi Cd. Tütüncü Mehmet Efendi Cami, Kadıköy	2906650	4097895		9
+Yayladere KÖYÜ Sosyal YardimlaŞMa Ve Kalkindirma DerneĞİ	Gümüşhane Cd. No:45/A, Kağıthane	2899402	4108928		9
+Dermatoloji Uzmanı Dr. Ayşe Naren Çelik	Fakülte Cd. No:13 Daire:1, Pamukkale	2908838	3774751		9
+Dryildiz Dermatolojik Hastalıklar ve Lazer Tedavileri Kliniği	Bahtiyar Sk. 5A, Meram	3246976	3786997		9
+Altı nokta körler derneği Afyonkarahisar şubesi	Hacı Mahumut Arap Mescit Sk No:3, Afyonkarahisar	3053615	3875773		9
+AİMSAD - Ağaç İşleme Makine Sanayicileri Derneği	Esentepe Mah. Marmara Kule Kelebek Sok. No:2 Kat: 22 Büro No:, Kartal	2919749	4091048		9
+Istanbul Deri Organize Sanayi Bölgesi / Tuzla	İDOSB, Tuzla	2935236	4087952		9
+Susehri Polat Deresi Kultur Ve Yardimlasma Dernegi	Bereket Sk. No:28, Pendik	2925790	4090657		9
+Kastamonu İli Şenpazar İlçesi Dernekleri Birliği	Şenola Sokağı, Ataşehir	2912332	4097190		9
+İstanbul Rusya ve Komşu Ülkeler Girişimciler Derneği	Atatürk Cd. No:15/A D:1, Maltepe	2914135	4093863		9
+Pusula Otizm Gençlik ve Spor Kulübü Derneği	Zirve Sk. No:14, Kartal	2923305	4091344	10	9
+Derya Öncü Eğitim Kurumları Çekmeköy Kampüsü	Okul Sk. N:7, Çekmeköy	2926168	4104244	10	9
+Derince Ozel Agiz ve Dis Sagligi Poliklinigi	Morgül Cd. No:175/A, Derince	2983065	4075581	6	9
+Ozel Birebir Bilimampusu - Izmit Ozel Dershane	Araç Sk. No:31, İzmit	2996802	4077103		9
+Körleri Eğitim ve Kalkındırma Derneği Samsun Şubesi	100. Yıl Blv. No:78 D:51, İlkadım	3632842	4129311		9
+BAYDER - Bayburt Tarih-Kültür ve Edebiyat Derneği	Gençosman, Genç Osman Mahallesi Akşemseddin Caddesi, Muteber Sk., Bayburt	4022980	4025167		9
+Giresun Sanayicileri ve İş İnsanları Derneği Lokali	Eşref Dizdar Cd. no13, Giresun	3838637	4092024	1	9
+Bursa Turk-Fransiz Alliance Francaise Kultur Dernegi	Sanayi Cd. No:317, Nilüfer	2897667	4023558	10	9
+Bağcılar Derin Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	Mahmutbey, 2. Sk. 21a, 34218 Bağcılar/İstanbul	2882080	4106073	10	9
+Bakırköy Sevinç Kişisel Gelişim Kursu - Sevinç Dershanesi	General Şükrü Kanatlı Cd. No:22, Bakırköy	2887539	4098163	10	9
+Özgen Berkol Doğan Eğitim Kültür ve Dayanışma Derneği	Safa Sk. No:20, Kadıköy	2903087	4098407		9
+Rumeli Türkleri Kültür ve Dayanışma Derneği Bayrampaşa Şubesi	Atışalanı Caddesi 16, Bayrampaşa	2890985	4103896		9
+Prof. Dr. Nazan Yılmaz Nişantaşı Dermatoloji Kliniği	Hıraman Palas, Abdi İpekçi Cd. No:55/3 Kat 3, Şişli	2899308	4104817		9
+Adana Tenis Dağ ve Su Sporları Kulübü Dernegi	Adnan Menderes Blv. No:43 No:43, Çukurova	3532054	3703963		9
+Karadenizli Asci Ustanin Yeri Derya Gözleme Evi	Şile Yol	2940474	4110332	1	9
+Igdir Merkez Cami Yardimlasma Yarisma ve Dayanisma Dernegi	Mehmet Akif Cd, Iğdır	4404552	3992414		9
+Deniz Mobilya Profilo ve Ugur Derin Dondurucu Yetkili Bayi	633. Sk. No:6/A, Pamukkale	2909031	3778379	33	4
+Ordu İli Aybastı İlçesi Kayabaşı Köyü Kültür Sosyal ve Yardımlaşma Derneği	Deniz Sk. No:11, Çekmeköy	2919264	4101863		9
+Derimod	Tekelioğlu Cd. No:55, Muratpaşa	3075697	3685246	33	9
+Derimod	Doğan Demircioğlu Cd. No:2, Pamukkale	2909015	3775406	33	9
+Derimod	87071. Sk. M1 Adana AVM No:5, Seyhan	3524259	3701902	33	9
+Derimod	Eski Gölcük Yolu Üzeri, Ömer Türkçakal Blv. B303, İzmit	2994497	4075389	33	9
+And Deri	28028. Sk. no:4/A, Seyhan	3532834	3698411	33	4
+Dermodern	Kavaklıdere Tunalı Hilmi Cad, Bestekar Cd No:74 D:8, Çankaya	3285966	3990746	33	9
+Dermaline	Kaptan Metin İş Merkezi, Atatürk Cd. No:51 K:6 D:5, Kadıköy	2908612	4098145		9
+Deryayıldızsporcenter	Bardakçıoğlu Sokak 17, Bolu	3159886	4073305	24	9
+DerinSu	912. Cadde 28, Yenimahalle	3278657	3997238	33	9
+Kahve Deryası	Ali İhsan Paşa Blv. No:32/B, Efeler	2781458	3785206	1	9
+Kahve Deryası	Cumhuriyet Blv. Yeliz Apt No:20/B, Çorlu	2783311	4114648	2	9
+Kahve Deryası	Dr. Devlet Bahçeli Blv. No:45, Osmaniye	3624618	3707004	2	9
+Kahve Deryasi	Hayri Sandıkçı Sk. No=50 Kat=6, Tatvan	4228716	3849516	2	9
+Derbentbaşı Köyü	Derbentbaşı köyü Ezine Çanakkale	2633334	3988927		9
+Derin Mavi	895. Sk. No:14/A, Konak	2713247	3842211	33	4
+Derya Lokantasi	Atatürk Blv. No:101, Alanya	3198828	3654622	1	9
+Derya Lokantası	Ereğli	3404848	3751322	1	4
+Derya's Kitchen	5225. Sk. No:7, Akdeniz	3463152	3680262	1	4
+Derya Otel	Mersinli Ahmet Cd. No:27, Akdeniz	3463929	3681059	4	9
+Derya Motel	Begonya Sk. No:2, Manavgat	3139284	3677381	4	9
+Dervisoglu Bakliyat	6428. Sokak, Akdeniz	3472806	3684800	33	9
+Derya Organizasyon	4604. Sk. No:7, Manavgat	3144322	3678532		4
+Derecekolej tamkariyerkurs	Öğretmenler Mahallesi 2971 Sokak No:11AA, Tarsus	3486112	3689967	10	9
+Konyalılar Derneği	Gazi Evrenos Cd. No:22, Bakırköy	2882888	4096086		9
+Derya Optik	206/13. Sk. No: 9/A, Buca	2718022	3837632	33	4
+Dermameg çiğli	DERMAMEG GÜZELLİK SALONU, 8136. Sk. No:1 iç kapı.1, Çiğli	2706573	3849194	33	9
+Zeytin Deryası	Halilbey Blv. No:79 D:1A, Milas	2778153	3729691		9
+Aci Dershaneleri	Ramazan, Hasan Efendi, Kazım Karabekir Cd. No:45, Efeler	2784343	3784859	10	9
+Dervişoğlu Emlak	Yedi Eylül Cd. No: 51/C, Efeler	2784619	3784389		9
+Dergah Meyhane	2301. Sk. No:38, Şehzadeler	2742925	3861553	1	4
+Dereköy İlkokulu	Dereköy Köyü İç Yolu, Akhisar	2765870	3893890	10	9
+Yediiklim Dershanesi	Örücüler Cd. No:26 D:B, Karesi	2788115	3964925	10	9
+Derya Tuğla	Naipköy Mahallesi, Naipköy Köyü Yolu, Tekirdag	2744654	4089030	33	9
+240 Derece	Ethemefendi Cad. No:23, Kadıköy	2907131	4096843	33	9
+Derya Börek	Büyükçekmece	2862641	4101513	1	4
+Serçeşme Dernegi	Kirazlı Sk. No:9, Küçükçekmece	2879772	4100565		9
+Mevsim Deri	Turgut Özal Bulvari NO: 24 K:2/23, Küçükçekmece	2876698	4103465	33	9
+Dermasia Estetik	Oba Sk. No:7, Bağcılar	2884454	4104282	33	9
+Derya Et	Başkomutan Cd no:70/C, Silivri	2824753	4107374	33	9
+Dere Otomotiv	Ziya Gökalp Mahallesi Güngören-Bağcılar Sanayi Sitesi 13,:Blok, No.:, Başakşehir	2880756	4107711	33	9
+Bakırköylüler Derneği	Zuhuratbaba Cad, Mahmut Moralı Sk. No:11-13, Bakırköy	2887108	4098260		9
+Düğün Dernek	Akça Cami Cd. No:62, İzmit	2993138	4076585		9
+Tebessüm Derneği	Küçük Çamlıca Mahallesi Bulgurlu Caddesi, Kartallı Kadın Sk. No:14, Üsküdar	2907152	4101761		9
+Of Yeniköy Derneği	Şehit Er Davut Baş Sokak 17, Zeytinburnu	2889553	4098884	2	9
+Derin Gayrimenkul	İstanbul Cd, Eyüpsultan	2889038	4117636		9
+Galatasaraylılar Dernegi	Çalıkuşu Sokak 7, Beşiktaş	2901820	4107637		9
+Derebucak Belediyesi	Fatih Cd. Pk:42485, Derebucak	3150901	3739402		9
+Dervişler İlkokulu	2265. Sk. 2-2, Yüreğir	3536950	3699650	10	4
+Akyuz Deri	Atatürk Mahallesi Lale Caddesi, Meltem Sk. 5/43, Sincan	3258321	3996347	33	9
+Dereiçi Restaurant	Yalova/Kurtköy	2922405	4057669	1	9
+Derhan Tekstil	Ankara Yolu Cd. D:38, Kestel	2926805	4021165		9
+Bisikletliler Derneği	Derebey Sokak 6, Ataşehir	2910995	4098325	33	9
+Derskur Eğitim	Selçuklu Caddesi 24, Pendik	2929019	4092368	10	9
+Dereli Kuyumculuk	Bosna Cd, Sincan	3259738	3996497	33	9
+Derebalık Yaylası	Aydınpınar Köyü Düzce	3105130	4085506		9
+Zenka Derince	İstiklal Cd. No:192, Derince	2983039	4075632	33	9
+Derbent Anaokulu	Atıf Erkçıkan Cd, Kartepe	3011025	4070835	10	9
+Derbent Ortaokulu	Atıf Erkçıkan Cd. No:53, Kartepe	3011172	4070483	10	9
+Dervişane Sahaf	Mehter Cd. 24-A, Sapanca	3026463	4069471	33	9
+Derince Seyahat	Gülay Sk. No:7/B, Derince	2980200	4075847		9
+Dervişan Tesisleri	Mehmet Aslan Cd. No:222, Samandağ	3594582	3608223	4	9

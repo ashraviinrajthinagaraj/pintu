@@ -1,0 +1,401 @@
+#3_200_10 3_206_7 3_200_12 3_207_2 3_206_10 3_199_12 4_406_12 4_407_12 4_406_13 4_407_13 3_236_11 3_200_13 3_204_12 3_202_9 3_201_10 3_202_5 3_202_6 3_204_5 3_203_5 3_232_11 3_207_4 3_233_13 3_201_11 3_204_4 3_206_9 3_207_3 3_203_7 3_205_4 3_201_8 3_204_11 3_227_8 3_230_9 3_201_9 3_235_8 3_203_4 3_237_8 3_202_7 3_220_3 3_206_4 3_200_11 3_234_11 3_223_4 3_230_10 3_231_10 3_232_10 3_204_7 3_201_7 3_206_2 3_202_8 3_232_12 3_201_12 3_202_11 3_223_5 3_208_3 3_204_6 3_202_10 3_233_11 3_228_9 3_203_12 3_203_11 3_203_9 3_204_9 3_204_8 3_206_3 3_226_6 3_222_2 3_236_10 3_205_3 3_228_8 3_208_2 3_233_12 3_205_7 3_206_5 3_206_6 3_205_5 3_205_6 3_205_11 3_207_5 3_205_10 3_229_9 3_206_8 3_220_2 3_221_2 3_223_2 3_221_3 3_222_5 3_224_5 3_222_3 3_224_4 3_226_7 3_219_3 3_227_7 3_227_5 3_225_4 3_231_11 3_228_7 3_229_8 3_234_13 3_235_11 3_236_8 3_236_9 3_234_14
+Hotel Malaysia	7, Jln Penang, George Town	10033440	542205	4	9
+Hotel Sportfishing	Jalan Nelayan, Mukim 2 Teluk Bahang	10020778	545987	4	9
+AC Hotels	213 Jalan Bukit Gambir, Bayan Lepas	10029185	533628	4	9
+AC Hotels	Jalan Teluk Sisek, Kuantan	10333672	381647	4	9
+U Hotel Penang	676, Jalan Sungai Dua, Gelugor	10029778	535144	4	9
+Seriental Hotel	101, Jalan Tanjung Bungah, Jln Tanjung Tokong, Tanjong Tokong	10030656	545338	4	9
+Wang's Hotel	77 Persiaran Gurney, George Town	10031625	543315	4	9
+Econtel Hotel	64, Persiaran Bayan Indah, Bayan Lepas	10030711	533644	4	9
+Hotel Ventura	Jalan Tuanku Syed Sirajuddin 3, Sena	10022428	644594	4	9
+D'Metro Hotel	10, Jalan Nelayan 19/D, Shah Alam	10153448	305036	4	9
+Geno Hotel	Jalan Subang Mas, Subang Jaya	10155767	305607	4	9
+Z Hotel	18, Jalan Wong Ah Fook, Johor Bahru	10376567	145780	4	9
+De Uptown Hotel	26 Jalan SS 15/8, Subang Jaya	10159057	307561	4	9
+De Uptown Hotel	Plot No, 97, Jalan SS 21/1a, Petaling Jaya	10162090	313369	4	9
+De Uptown Hotel	16, Jalan SS 2/63, Petaling Jaya	10162254	311844	4	9
+Bloommaze Hotel Sdn Bhd	55, Jalan Puteri 2/3, Puchong	10161764	302199	4	9
+GM Hotel	No. 22 23, 24 Taman Teja, Lebuhraya Changlun, Bukit Kayu Hitam, Subang Jaya	10160964	307257	4	9
+Premiere Hotel	Bandar Bukit Tinggi 1/KS6, Jalan Langat, Klang	10144138	300709	4	9
+The Canvas Hotel	Jalan Batu Nilam 16 Bandar Bukit Tinggi 2, Klang	10144353	299387	4	9
+Impress Hotel	33, Lorong Laksamana 19, Klang	10148201	300530	4	9
+Myera Hotel	Jalan Bunga Pekan 9, MY : Jalan Bunga Pekan C-G-21, 22 Selangor, Banting	10150366	281233	4	9
+M Design Hotel	91&93, Jalan 1/91, Kuala Lumpur	10173581	312726	4	9
+H Boutique Hotel	Bukit Jalil, NO 2A, Jalan Radin Bagus 6, Petaling	10169297	307080	4	9
+S Rose Hotel	43, Jalan Warisan Megah 1/5, Dengkil	10170613	282517	4	9
+Hotel Aman	PT12889, Jalan BBN 1/7D, Nilai	10178889	282134	4	9
+RHR Hotel	Lot 17, Selayang 18, Persiaran 3 Selayang, Batu Caves	10165420	325531	4	9
+Bayfront hotel	Port Dickson	10180167	252118	4	4
+Grandpa Hotel	Jalan DS 1/1, Port Dickson	10181512	256123	4	9
+Le'Venue Hotel	No 3, Pusat Perniagaan Bangi Avenue Persiaran Bangi Avenue Taman	10179062	290253	4	9
+MYe Hotel	10, Jalan Pintasan, 2, Jalan Pintasan Muar	10258316	208472	4	9
+Hotel Lolex	24, Jalan Kuchai Maju 10, Petaling	10168822	308966	4	9
+GoodHope Hotel	4A, Jalan SS 6/6, Petaling Jaya	10159813	310589	4	9
+Westree Hotel	142, Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168687	313198	4	9
+Metro Hotel	Jalan Thambypillai, Bandar Kuala Lumpur	10168891	313305	4	9
+Amigo Hotel	LOT 2026,BLOCK 9,MCLD,MARINA PARK, Miri	11397934	438909	4	9
+Hotel Mezzo	532, Batu 3 1, 4, Jln Cheras, Kuala Lumpur	10172857	312045	4	9
+Frenz Hotel	135, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169675	315401	4	9
+Starpoints Hotel	149, Jalan Masjid India, Bandar Kuala Lumpur	10169743	315411	4	9
+Ahyu Hotel	34 Leboh Ampang, Bandar Kuala Lumpur	10169772	314944	4	9
+SongSong HotPot	Cheras, 43, Jalan Kencana 15, Pandan Indah	10174976	311973	1	9
+D'or Hotel	18, Tengkat Tong Shin, Bandar Kuala Lumpur	10170705	314577	4	9
+The Mesui Hotel	9, Jln Mesui, Bandar Kuala Lumpur	10170821	314882	4	9
+MOV Hotel	43 Jalan Berangan, Bandar Kuala Lumpur	10170884	314768	4	9
+Sky Hotel	Lorong Kemajuan, Kota Kinabalu	11607108	597055	4	9
+Prescott Hotel	77, Jln Changkat Thambi Dollah, Bandar Kuala Lumpur	10171126	314054	4	9
+Hotel Imperial	76-80, Changkat Bukit Bintang, Bandar Kuala Lumpur	10170987	314631	4	9
+PICE Hotel	11a, Medan Limau Emas, Bukit Mertajam	10043909	535028	4	9
+Chaos Hotel	179 Jalan Bukit Bintang, Bandar Kuala Lumpur	10171235	314716	4	9
+Twin Hotel	56 & 58, Jalan Jejaka 7, Ampang	10173033	312939	4	9
+Luscious Hotel	2178, Jalan Bukit Minyak, Bukit Mertajam	10046346	531444	4	9
+Galaxy Hotel	42, Lorong Tambun Permai 1, Simpang Ampat	10045865	527597	4	9
+Venice Hotel	32 Lorong Thambi 2, Bandar Kuala Lumpur	10171331	313946	4	9
+Damai Hotel	"Lot 6298, Jalan Taiping", Parit Buntar	10048702	512257	4	9
+KLoe Hotel	227, Jln Bukit Bintang, Bandar Kuala Lumpur	10171789	314718	4	9
+SO Hotel	90, Jalan Siam, George Town	10032069	541516	4	9
+Georgetown Hotel	52 Jalan Larut, George Town	10032584	542260	4	9
+Paramount Hotel	48F Jalan Sultan Ahmad Shah, George Town	10032593	542598	4	9
+Link Hotel	90, Jalan Rangoon, George Town	10032390	541698	4	9
+Link Hotel	Link Hotel Singapore, 50 Tiong Bahru Rd, Singapore 168733, Singapore	10383444	128462	4	9
+iStay Hotel	94, Jalan Rangoon, George Town	10032387	541691	4	9
+Frame Hotel	2F, Lorong Selamat, George Town	10032631	541927	4	9
+Veno Hotel	9, Jln Zainul Abidin, George Town	10032679	541834	4	9
+Hotel Regal Malaysia	6, Jalan Transfer, George Town	10033131	542287	4	9
+Hotel Penaga	Corner of Jalan Hutton & Lebuh Clarke, George Town	10033062	541985	4	9
+Urban H Hotel	Jalan Argyll, George Town	10032991	542215	4	9
+Museum Hotel	76 Jalan A.S Mansoor, George Town	10032948	542145	4	9
+Spices Hotel	5, Lorong Lumut, George Town	10033582	541479	4	9
+SAVV Hotel	39C, Pengkalan Weld, George Town	10034029	541346	4	9
+Aloha Hotel	42, Taman Lumut Indah	10063679	420819	4	9
+Brezza Hotel	4118 &, 4119, Jln Sultan Yussuff Izuddin, Lumut	10063079	423509	4	9
+DCozy Hotel	1 Lebuh Kurau 5, Perai	10039317	538547	4	9
+The Light Hotel	Lebuh Tenggiri 2, Seberang Jaya	10039856	539443	4	9
+The Blanket Hotel	95, Jln Todak 6, Seberang Jaya	10040008	539514	4	9
+De Garden Hotel	7419, Lorong Chempa, Butterworth	10037747	541509	4	9
+Aroma Hotel	11, Butterworth Business City Centre, Jalan Raja Uda	10038184	541619	4	9
+Hotel 19	19, Pengkalan Weld, George Town	10034212	541479	4	9
+The Prestige Hotel	8, Gat Lebuh Gereja, George Town	10034292	541642	4	9
+Royale Hotel	Jalan Pejabat Pos, Batu Gajah	10104162	447160	4	9
+VE Hotel & Residence	The Vertical, 8, Jalan Kerinchi, Kuala Lumpur	10166571	311043	4	9
+WEIL Hotel	292, Jalan Sultan Idris Shah, Ipoh	10109007	459470	4	9
+Seemsoon Hotel	& Off, 2, Regat Dato Mahmud, Jalan Pasir Puteh, Ipoh	10108332	458753	4	9
+Fuller Hotel	50, Jalan Kota Kenari 1, Kulim	10056864	537339	4	9
+Fuller Hotel	Unit 1, Kompleks Perniagaan Pintu 10, Jalan Pintu Sepuluh, Alor Setar	10036488	612460	4	9
+Flemington Hotel	1, Jalan Samanea Saman, Tupai	10075017	484757	4	9
+Beverly Hotel	Lot 1421, Jalan Istana Larut, Taiping	10073064	486507	4	9
+Axis Hotel	64, Jalan Barrack, Taiping	10073978	485339	4	9
+Louis Hotel	129-131, Jalan Pasar, Taiping	10073979	485134	4	9
+Hotel Samila	27, Darul Aman Hwy, Alor Setar	10036684	612251	4	9
+Starcity Hotel	88, Jalan Pintu Sepuluh, Alor Setar	10036417	612457	4	9
+The Bed Hotel	1, Taman Teja Indah, Temin	10042928	644099	4	9
+Rainbow Hotel	Lot 25, Tanah Rata	10138930	449213	4	9
+AST HOTEL	182, Sultanah Bahiyah Hwy, Alor Setar	10035812	608560	4	9
+Valya Hotel	29, Jalan Meru Bistari B4, Ipoh	10107474	467178	4	9
+Hotel Eastana	2, Medan Istana 1, Ipoh	10108078	460817	4	9
+Purest Hotel	No A2, 1, Jalan Indah 2, Sungai Pasir	10048196	561461	4	9
+Hotel ASRC	58, Darul Aman Hwy, Alor Setar	10036873	612951	4	9
+Bayu Hotel	Wisma Ramli , Lot 18, Jalan Pulai, Baling	10091444	566753	4	9
+HNM Hotel	17, Jalan Iskandar, Pengkalan Hulu	10099948	570773	4	9
+Premier Hotel	Sarawak House Complex, Jln Kampung Nyabor, Sibu	11183034	228901	4	9
+Hotel S Damansara	1, Jalan Cempaka SD 12/5, Petaling Jaya	10160641	319783	4	9
+AC Hotel	9 Jalan Lumut off Jalan Ipoh, Bandar Kuala Lumpur	10169593	317147	4	9
+Kepong Hotel	Off Batu 6½, 2, Jalan Kepong Usaha 2	10165305	320816	4	9
+Hotel 77	15-G, Jalan Adenium 2G/13, Pusat Perniagaan Adenium, Sek BB5, Bukit Beruntung	10155623	342171	4	9
+Hotel Kawan	28, 29 and 30, Jln Baldwin 2, Batang Padang	10126348	419715	4	9
+Zermatt Hotel	38, Jalan Besar, Tanah Rata	10137677	447055	4	9
+QAS Hotel	no 80, Jedok	10189867	582922	4	4
+Hotel Indigo	86 E Coast Rd, Singapore	10390442	130492	4	9
+Nostalgia Hotel	77 Tiong Bahru Rd, Singapore	10383347	128515	4	9
+The Warehouse Hotel	320 Havelock Rd, Singapore	10383749	128918	4	9
+Studio M Hotel	3 Nanson Rd, Singapore	10383921	129075	4	9
+Hotel Chancellor	28 Cavenagh Rd, Singapore	10384209	130114	4	9
+Hot Tomato	1 Jurong West Central 2,  03-06/06A/20/20A, Singapore	10370671	133956	1	9
+Hot Tomato	78 Airport Blvd.,  04 - 229, Singapore	10398956	136058	1	9
+Hotel Supreme	15 Kramat Rd, Singapore	10384245	130138	4	9
+MÙ Hotel	18, Jalan Chung On Siew, Ipoh	10108633	459115	4	9
+S Boutique Hotel	NO 4B , PUSAT PERDAGANGAN CANNING 3 ,, PUSAT PERDAGANGAN CANNING, Ipoh	10111390	460111	4	9
+DeParkview Hotel	No.3 & 5, Jalan Lapangan Siber 10, Ipoh	10111031	454362	4	9
+Equarius Hotel	16 Sentosa Gateway, Equarius Hotel, Singapore	10381657	125809	4	9
+Hotel Michael	8 Sentosa Gateway, Hotel Michael, Singapore	10382004	125477	4	9
+The Outpost Hotel	12 Artillery Ave, Singapore	10382005	125202	4	9
+Creator Hotel	Lot 1566, 20, Jln Besar, Kulai	10360272	166168	4	9
+V8 Hotel	2, Jalan Jati 2, Johor Bahru	10365668	149864	4	9
+Mood Hotel	2, Jalan Sutera Tanjung 8/3, Skudai	10366701	151731	4	9
+Hotel U and Me	"48 & 49 jalan Sri Putra 1, Bandar Putra Kulai, 81000 Kulai, Malaysia"	10362248	164185	4	9
+Corsica Hotel	150-151, Jalan Kenanga 29/6, Kulai	10361797	164337	4	9
+The Square Hotel	28-32, Jalan Pendekar 11, Skudai	10365471	151512	4	9
+Hako Hotel	No.17-02,17-03,17, 04, Jalan Austin Heights 8/3, Tebrau	10377685	156200	4	9
+DK Hotel	No.3, Jalan Kedondong, Skudai, Batu 6, Johor Bahru	10369491	150119	4	9
+Millesime Hotel	Taman Kesihatan Afiat, B-01, 1 Jalan Persiaran Afiat, Nusajaya, Iskandar Puteri	10363870	147863	4	9
+Legoland Malaysia Hotel	7, Jalan LEGOLAND, Bandar Medini Iskandar, Iskandar Puteri	10363171	142687	4	9
+Prestigo Hotel	202 , 206 & 208 Jalan Adda 7 Taman, Tebrau	10374876	154564	4	9
+Koho Hotel	99, Jalan Kemunting, Johor Bahru	10376436	149783	4	9
+The Southbridge Hotel	210 S Bridge Rd, Singapore	10384581	128334	4	9
+Amoy Hotel	76 Telok Ayer St, Singapore	10384881	128296	4	9
+Strand Hotel	25 Bencoolen St, Singapore	10384975	129863	4	9
+Hotel Mi	41 Bencoolen St, Singapore	10385011	129880	4	9
+Hotel Bencoolen	47 Bencoolen St,  01-02, Singapore	10385019	129913	4	9
+Oxford Hotel	218 Queen St, Singapore	10385178	129797	4	9
+Penta Hotel	33 Birch Rd, Singapore	10385364	131114	4	9
+Arianna Hotel	83 Syed Alwi Rd, Singapore	10385597	130909	4	9
+Hotel Nuve	11-13 Jln Pinang, Singapore	10385839	130280	4	9
+J8 Hotel	8 Townshend Rd,  01-01, Singapore	10385846	130768	4	9
+Classique Hotel	240 Jln Besar, Singapore	10385812	130942	4	9
+Hotel Clover	769 N Bridge Rd, Singapore	10385970	130361	4	9
+Hotel Boss	500 Jln Sultan, Singapore	10386033	130581	4	9
+Arcadia Hotel	32 Hamilton Rd, Singapore	10386134	131159	4	9
+Hotel Yen	162 Tyrwhitt Rd, Singapore	10386048	131182	4	9
+Amrise Hotel	112 Sims Ave, Singapore	10387784	131404	4	9
+JSL Hotel	93, Jln Rosmerah 2/16, Johor Bahru	10379515	153550	4	9
+The Marion Hotel	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru	10377003	148412	4	9
+Ritzton Hotel	128, Jalan Serampang, Johor Bahru	10377127	148427	4	9
+Vertilex Hotel	4 & 6, Jalan Harmonium 23/13, Johor Bahru	10379556	155576	4	9
+Cappuccino Hotel	53, Jalan Harmonium 35/1, Tebrau	10378961	155611	4	9
+Miico Hotel	33, Jalan Harmonium 33/1, Tebrau	10379151	155274	4	9
+ISA Hotel	Amber Hotel Katong, 40 Amber Rd, Singapore	10390112	130077		9
+Yee Hotel	3 Jalan Permas Utara, Masai	10381685	149734	4	9
+Estadia Hotel	Jln Merdeka, Melaka	10225224	218744	4	9
+La Boss Hotel	363-1, Jalan Melaka Raya 4	10225448	218691	4	9
+Ideals Hotel	NO 5 KOMPLEKS PERNIAGAAN, Jln Merdeka, Melaka	10225587	218758	4	9
+Fairway Hotel	222, Jln Parameswara, Melaka	10225888	218901	4	9
+CK Hotel	83M, Jalan Munshi Abdullah, Melaka	10225084	220038	4	9
+Aurora Hotel	117 & 117A, Jalan Munshi Abdullah, 75100 Melaka, Malaysia, 123, Jalan	10225357	219989	4	9
+Hotel Arissa	2, Jalan Pelanduk, Melaka	10224239	220201	4	9
+TS Hotel	No.17, Jalan Rusa 1, Taman Scientex, Pasir Gudang	10391051	149194	4	9
+Asiatic Hotel	2E, Jln KLJ 4, Melaka	10223275	219758	4	9
+Marvelux Hotel	No. 6, Jalan KLJ 1, Taman Kota Laksamana Jaya, Bandar Melaka	10223341	219754	4	9
+Riverside Hotel	52, Jalan Kampung Hulu, Melaka	10224786	219943	4	9
+Riverside Hotel	74, Jalan Sulaiman, Mersing	10383695	243206	4	9
+Moty Hotel	No. 42, Jalan PM6, Melaka	10224556	218903	4	9
+Riverview Hotel	No. 97, Lot G-2, Riverview Hotel & Business Centre, Jalan Kiara 2, Bahau	10239409	281045	4	9
+Hotel Rembia	Sg Petai, SP 1201 , Jln Seri Pelangi, 1, Mukim, Sungai Petai	10220914	233834	4	9
+Caspari Hotel	630, Jalan Besar, Tampin	10223230	247165	4	9
+Hotel Pintar	2, Jalan Siswa Jaya 1, Parit Raja	10309932	185669	4	9
+Starz Hotel	No.31, 32, 33, Jalan Tasik 1, Kluang	10331243	202254	4	9
+Rail Hotel	20 & 21, Jalan Tasik 1, Kluang	10331211	202341	4	9
+Hotel Anika	No. 1 3 & 5 Jalan Dato Rauf, Kluang	10332127	203400	4	9
+The Imperial Hotel	1, Jln Syed Abdul Hamid Sagaf, Kluang	10332044	203411	4	9
+Hotel Setia	Jalan Setia Indah 1, Kluang	10333439	202483	4	9
+GL Hotel	Jalan Tandek, Kota Marudu	11677401	649538	4	9
+Merrinton Hotel	NO 29 & 31 JALAN DAGANG 1 DYNATON, Perak	10242053	344078	4	9
+Sherwinton Hotel Sdn Bhd	71-73, Jalan Bunga Tanjung, Mentakab	10234881	348222	4	9
+Elegant Hotel	28 & 29, Jln Maju, Batu Pahat	10294228	186807	4	9
+AMES Hotel	Jalan Pkak 2, Ayer Keroh	10229333	227600	4	9
+Pinetree Hotel	36, Jalan Mengkudu, Batu Pahat	10293736	186126	4	9
+The Katerina Hotel	8, Jln Zabedah, Batu Pahat	10293552	185380	4	9
+The Landmark Hotel	1, Jalan Omar, Batu Pahat	10293312	184876	4	9
+Pelican Hotel	181, Jalan Rugayah, Batu Pahat	10292708	185878	4	9
+Streetview Hotel	No 11&13, Jalan Ali, Muar	10256966	204710	4	9
+Hotel Perdana	Lot 365, Jln Punang, Lawas	11540643	485953	4	9
+M Global Hotel	No 30 Bawah, Jalan Sutera 1/6, Jalan Sungai Abong, Jalan Bakri	10260844	205904	4	9
+Hotel Tropicana	1, Jalan Lintang, Gemas	10261101	258119	4	9
+VIP Hotel	Jalan Buloh Kasap, Segamat	10280582	252375	4	9
+Greenleaf Hotel	36 TINGKAT BAWAH JALAN WONG AH JANG, Kuantan	10332202	380943	4	9
+The V Hotel	98, Jalan Sehala, Kuantan	10332468	380522	4	9
+Shahzan Hotel	Lot PT 240, Jalan Al-Sultan Abdullah, Kuantan	10332536	380640	4	9
+ID Hotel	No 1 & 2 Jalan Susur Utama 2/1, Taman Susur Utama, 85000 Segamat 	10281972	250871	4	9
+Azam Hotel	Bangunan KWSP, Jalan Padang Garong, Kota Bharu	10224026	612816	4	9
+Rocana Hotel	Lorong Tun Ismail 8, Kuantan	10332842	381658	4	9
+Rimba Hotel	Lot PT 37818, Blok G, Jalan Gong Pak Damat, Taman Desa Jaya, Kuala Nerus	10310246	534920	4	9
+Permai Hotel	Jalan Sultan Mahmud, Batu Buruk	10315432	531526	4	9
+The Citilite Hotel	87, Jln Teluk Sisek, Kuantan	10333533	381486	4	9
+Skyview Hotel	K-7240, Terengganu, Jalan Jakar, Cukai	10342759	422630	4	9
+Kingwood Hotel	No.12, Lorong Lanang 4, Sibu	11183252	228359	4	9
+The LimeTree Hotel	317, Jalan Abell, Kuching	11035655	155609	4	9
+Padungan Hotel	115, Jln Padungan, Kuching	11035593	155614	4	9
+Abell Hotel	22, Jalan Tunku Abdul Rahman, Kuching	11035401	155720	4	9
+Tanahmas Hotel	Lot 277, 5, Jln Kampung Nyabor, Sibu	11183028	228813	4	9
+RH Hotel	Jln Kampung Nyabor, Sibu	11182563	229173	4	9
+The Paramount Hotel	No. 3, Lorong Kampung DatU 9A, Sibu	11182103	229332	4	9
+Royal Hotel	12, Jln Pedada, Bintulu	11304331	317084	4	9
+Regent Hotel	166-169 Batu, Jalan Tanjung Batu, Bintulu	11304714	319850	4	9
+WIWO Hotel	Sublot 116-124, Lot 7668, Block 31, Bintulu Sentral, Jln Kidurong	11305893	320262	4	9
+Ano Hotel	LOT 1755, BLOCK 9, OFF JALAN PERMAISURI MIRI CONCESSION LAND DISTRICT	11398854	439908	4	9
+Ajang Hotel	Jalan Sri Dagang, Miri	11398569	439765	4	9
+The Room Hotel	Jalan Brooke, Miri	11398880	439456	4	9
+The Waterfront Hotel	68, Jalan Tun Abang Haji Openg, Kuching	11034457	155867	4	9
+The Gem Hotel	Block J, Lot 66-73, Ground Floor,Phase 2 1 Commercial Center, 89808, Beaufort	11573520	534430	4	9
+Inkk Hotel	1 Jln Kepayan, Kota Kinabalu	11605993	594934	4	9
+Grand SH Hotel	Jalan Bintang Jaya 3, Miri	11399545	440017	4	9
+Sento Hotel	Lot 15, 16, 17 & 18, Adnan Shopping Complex, Keningau	11615366	533976	4	9
+Sabindo Hotel	Lot 45 & 46, Yee Shing Commercial Centre, 89008, Keningau	11615270	533656	4	9
+Parkview Hotel	Jalan Pertanian Luahan, Sengkurong	11484143	494369	4	9
+Eminent Hotel	Jalan Pintas, Penampang	11607555	592612	4	9
+The Lanes Hotel	Lot No 9003, Simpang 14, Pekan Tutong	11465484	480542	4	9
+Purnama Hotel	Jalan Buangsiol, Limbang	11500893	475505	4	9
+Stanton Hotel	No.13, Lorong Karamunsing C, Jalan, Kota Kinabalu	11607251	596662	4	9
+Winner Hotel	8 Lorong Pasar Baru 1, Kota Kinabalu	11607446	597985	4	9
+De Galleria Hotel	No. 14, Jalan Sentosa, Kota Kinabalu	11607452	597940	4	9
+Horizon Hotel	Jalan Pantai, Kota Kinabalu	11607533	598238	4	9
+The Klagan Hotel	Warisan Square, Ground Floor, Block D, Jln Tun Fuad Stephens, Kota Kinabalu	11607100	597836	4	9
+The Seraya Hotel	Lot 36 & 38, Jalan Pantai, Kota Kinabalu	11607629	598412	4	9
+HOTEL JSIA	41 Jalan Pantai, Kota Kinabalu	11607632	598369	4	9
+Hotel Gaia	Lot 95, Jalan Gaya, Kota Kinabalu	11607718	598378	4	9
+Hotel Sixty3	71 Jalan Gaya, Kota Kinabalu	11607783	598553	4	9
+SVOK Hotel	39-0 Block G Lorong kubota sentral 4, Jalan Chong Thien Vun, Tawau	11791376	425661	4	9
+Prince Hotel	1st Floor, Prince Hotel, Tawau	11788895	424563	4	9
+De Choice Hotel	"jalan masjid, 91000 Tawau, Malaysia"	11788869	424690	4	9
+Hotel Emas	2103 North Road, Jalan Habib Hussien, Tawau	11788226	424731	4	9
+Astana Hotel	Lot 2, Jalan Dunlop, Tawau	11788225	424455	4	9
+Seafest Hotel	Jalan Seafest Seafest Town ship, Semporna	11861777	447902	4	9
+Hotel Esplanade	Block 31, Lot 2 Mile, 4, Jalan Utara, Sandakan	11807252	585237	4	9
+Hotel D'Northstar	28-33, Jalan Utara, Sandakan	11807294	585692	4	9
+The Elopura Hotel	HS12, Sandakan Harbour Square	11811907	583875	4	9
+The Box Hotel	Asian Highway 150 AH150, Ranau	11653526	600493	4	9
+The Cottage Hotel	Ranau	11657702	599066	4	4
+Ria Hotel	A1, Kudat	11684744	688126	4	4
+Bahang Bay Hotel	15, Jalan Teluk Bahang, Mukim 2 Teluk Bahang	10021806	545962	4	9
+Eureka Hotel Penang	5-2-1,5-3-1,5-4-1, Persiaran Mahsuri, Bayan Lepas	10028198	532505	4	9
+Berjaya Penang Hotel - Malaysia	1-Stop Midlands Park Centre, Burmah Road, George Town	10030657	543310	4	9
+Jazz Hotel Penang	1, Jalan Seri Tg Pinang, Tanjong Tokong	10030956	545781	4	9
+G Hotel Gurney	170 Persiaran Gurney, George Town	10031065	543768	4	9
+Eastern & Oriental Hotel	10, Lebuh Farquhar, George Town	10033581	542322	4	9
+G Hotel Kelawai	2, Lorong Maktab, George Town	10030994	543556	4	9
+AG Hotel Penang	350-E, Jalan Sultan Azlan Shah, Gelugor	10030982	536894	4	9
+Eastin Hotel Penang	Queensbay, 1, Solok Bayan Indah, Bayan Lepas	10030660	533668	4	9
+The Bayou Hotel Langkawi	Lot 119, Jalan Pantai Tengah, Langkawi	9973287	628526	4	9
+Langkawi Seaview Hotel	Lot 40, Jalan Penarak, Kuah	9985591	631480	4	9
+Goldsands Hotel Langkawi	"Lot 557 559 Pekan Kuah, 07000 Pantai Cenang, Malaysia"	9985084	632017	4	9
+Bayview Hotel Langkawi	Jalan Pandak Mayah 1, Kuah	9984915	632297	4	9
+Citin Hotel Langkawi	Lorong Mahsuri 3, Kuah	9984612	632421	4	9
+Langkawi De Bleu Hotel	Lot 144, Langkawi Mall, 146 & 148, Persiaran Bunga Raya, Kuah	9984476	632585	4	9
+Noor Boutique Hotel	Noor Boutique Hotel, Kuala Perlis	10014366	639599	4	9
+EQ Ferringhi Hotel	No. 17, Lorong Sungai Emas, Batu Feringgi	10025303	547579	4	9
+Red Orange Hotel	NO. 13 Jalan Datuk Undang, Johol, Kuala Pilah	10224851	274076	4	9
+Mimilala Boutique Hotel	22, Jalan Keluli AN7/AN Seksyen 7, Shah Alam	10147353	306560	4	9
+Dream Garden Hotel	Lorong Raja Bot, Kapar	10144930	305146	4	9
+Bloommaze Boutique Hotel	33, Persiaran Pegaga, Klang	10143179	302013	4	9
+Mardhiyyah Hotel & Suites	No 5, Persiaran Perbandaran, Shah Alam	10152273	307368	4	9
+Grand Bluewave Hotel	9r Jalan Bukit Meldrum, Johor Bahru	10376913	146070	4	9
+Alami Garden Hotel	1-13, Block 1, Presint Alami, 2, Persiaran Akuatik, Shah Alam	10154269	307371	4	9
+Subang U3 Hotel	29b Jalan Dinar G U3/G, Shah Alam	10154433	314911	4	9
+Subang Park Hotel	143, Jalan SS 15/5a, Subang Jaya	10159029	308165	4	9
+Subang Valley Hotel	1, Jalan SS 15/5a, Subang Jaya	10159271	307885	4	9
+Sunway Lagoon Hotel	Jalan PJS 11/15, Off, Persiaran Lagoon, Subang Jaya	10160446	307301	4	9
+Bespoke Hotel Puchong	No 2A-G, Setiawalk Hotel Block F Setiawalk, Persiaran Wawasan, Puchong	10161755	303236	4	9
+Resort Suites Hotel	B1, Resort Suites Hotel @ Pyramid Tower East, Persiaran Lagoon, Subang Jaya	10160862	307221	4	9
+Sunway Pyramid Hotel	Persiaran Lagoon, Subang Jaya	10160849	307216	4	9
+Mixx Hotel Sunway	Sunway Metro, 5, Jalan PJS 11/28b, Subang Jaya	10160921	307239	4	9
+Artisan Eco Hotel	37-1, Jalan PJS 11/28B Sunway Metro, 37-1, Jalan PJS 11/28b, Subang Jaya	10161048	307217	4	9
+Bayu View Hotel	372, Jalan Melaka Raya 4	10225415	218684	4	9
+Hotel Seri Malaysia Kuantan	Jln Teluk Sisek, Kuantan	10333556	381594	4	9
+Haidilao Hot Pot	Lot 10.104/105.00 & P10.101.00 Level 10, Pavilion Elite, 168, Jalan, Bandar Kuala Lumpur	10171380	314905	1	9
+Haidilao Hot Pot	1 HarbourFront Walk,  03-09 Vivocity, Singapore	10382198	126351	1	9
+Haidilao Hot Pot	103 Irrawaddy Rd,  06-01 to 02 Royal Square, Singapore	10384320	132033	1	9
+Haidilao Hot Pot	201 Victoria St,  04-10 Bugis+, Singapore	10385422	129929	1	9
+Haidilao Hot Pot	6 Raffles Blvd,  01-19 to 25 Marina Square, Singapore	10385651	129079	1	9
+Haidilao Hot Pot	10 Paya Lebar Rd,  03-11/12, Singapore	10389269	131746	1	9
+One World Hotel	City Centre, First Avenue, Lebuh Bandar Utama, Petaling Jaya	10161695	314706	4	9
+One Avenue Hotel	Block F, Lot 139-145 One Avenue Phase 8, Sandakan	11805335	586522	4	9
+Sepang CityView Hotel	29 Jalan 4, Bandar Baru Salak Tinggi	10172403	280679	4	9
+Sri Langit Hotel	2 to, medan 120, 10, Jalan 11, Bandar Baru Salak Tinggi	10172503	280717	4	9
+Sky Star Hotel	Medan 120, 58, Jalan 2, Bandar Baru Salak Tinggi	10172503	280635	4	9
+Green Home Hotel	28 Jalan Saujana KLIA 1/A, Dengkil	10169218	281912	4	9
+Zenith Hotel Putrajaya	Jalan P2a, Putrajaya	10168754	292990	4	9
+Tenera Hotel & Suites	Persiaran Kemajuan, Bandar Baru Bangi	10175855	294896	4	9
+DGateway Perdana Hotel	Plaza Bangi Perdana, Jalan Gerbang Wawasan 1, Bandar Baru Bangi	10176482	293225	4	9
+Sri Enstek Hotel	61, Jln Timur 6/1B, Labu	10176432	274805	4	9
+Royal City Hotel	No 18, 1, Jalan Gemilang 2, Bandar Baru Salak Tinggi	10169687	280751	4	9
+Pulse Grande Hotel	Taman Putra Perdana, Jalan Putra Perdana, Putrajaya	10169984	294310	4	9
+The Gardens Hotel & Residences	The Gardens, Mid Valley City, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167554	311893	4	9
+Putrajaya Marriott Hotel	Ioi Resort City, Seri Kembangan	10170679	296987	4	9
+Golden Star Hotel	1 Jalan Besar Serdang Lama, Seri Kembangan	10172387	300910	4	9
+Paradise Spa Hotel	PT 1483, Batu 2, Jalan Seremban, Tanjung Gemok, Port Dickson	10180094	254851	4	9
+TSR Seafront Hotel	KM13, Jalan Pantai Teluk Kemang, Si Rusa	10185673	245258	4	9
+Hotel Lavender Senawang	Pusat Perniagaan, 136, Jalan Lavender Heights 3, Ampangan	10200149	271184	4	9
+Seri Rembau Hotel	No. 31, Jalan RS2, Rembau	10209925	258876	4	9
+Yootel Boutique Hotel	Jln Puteri 2A/8, Bangi	10179556	288156	4	9
+Green World Hotel	SA51, Semporna	11860677	447545	4	4
+Avenue Bangi Hotel	32A, Jalan Bangi Avenue 1/8	10179204	290004	4	9
+Oriental Crystal Hotel	13 10, 3, Jalan S10/1, Kajang	10179066	299025	4	9
+Iris Hotel Kajang	No.29, Jalan Metro Avenue 1, Kajang	10178972	299542	4	9
+Gold Boutique Hotel	C-1-1 Templer Business Park, Jalan Tun Dr Ismail, Seremban	10193168	273587	4	9
+Woco Boutique Hotel	35G, Jalan BK 5a/2, Puchong	10164459	304652	4	9
+Six Seasons Hotel	Lrg 1/137C, Petaling	10167111	308438	4	9
+Suite Dreamz Hotel	87, Jalan Radin Bagus, Petaling	10169446	307109	4	9
+Armada Hotel PJ	"Lot 6, Lorong Utara C, Section 52", Petaling Jaya	10164078	310425	4	9
+Crystal Crown Hotel	16 Lorong Utara, Petaling Jaya	10164316	310935	4	9
+Uptown Hotel Seremban	238, Jalan S2 B10, Rasah	10191215	269392	4	9
+One Heritage Hotel Sdn Bhd	NO 13&14, MATRIX COURT, Jalan Tan Sri Manickavasagam, Seremban	10193270	273168	4	9
+Valenza Hotel & Cafe	LOT 118, BATU 3, Old Klang Rd, Kuala Lumpur	10167830	311318	4	9
+De Elements Business Hotel	30, Jln Tasik Utama 10, Petaling	10170993	306152	4	9
+Bayview Hotel Melaka	Jalan Bendahara, Melaka	10225290	220180	4	9
+City Central Hotel	80 & 82, Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168834	313338	4	9
+Rain Forest Hotel	122, Jalan Petaling, Bandar Kuala Lumpur	10169801	314189	4	9
+The 5 Elements Hotel	Chinatown, 243, Jalan Sultan, Bandar Kuala Lumpur	10169871	314385	4	9
+Tian Jing Hotel	1st Floor, 66-68, Jalan Sultan, Bandar Kuala Lumpur	10169857	314388	4	9
+Arenaa Star Hotel	57, Jalan Hang Lekiu, Bandar Kuala Lumpur	10169873	314878	4	9
+1000 Miles Hotel	17 & 19, Jalan Tun H S Lee, Bandar Kuala Lumpur	10169799	314902	4	9
+A&R Boutique Hotel	Jalan Cheras, 167, Jln Lanchang, Kuala Lumpur	10173655	310083	4	9
+Le Quadri Hotel	1, Jalan Mandarina Damai 1, Cheras (Kuala Lumpur)	10173218	307750	4	9
+Swiss Garden Hotel	117 Jalan Pudu, Bandar Kuala Lumpur	10170566	314419	4	9
+Hotel Signature International	19, Jalan Pudu Lama, Bandar Kuala Lumpur	10170092	314670	4	9
+Flora by Crossroads Hotel	66, Jln Ampang, Kuala Lumpur	10170139	315483	4	9
+Hotel Twenty 8B	28, Jalan Berangan, Bandar Kuala Lumpur	10170835	314813	4	9
+The Yard Boutique Hotel	51 D, Tengkat Tong Shin, Bandar Kuala Lumpur	10170826	314613	4	9
+Impiana KLCC Hotel	Impiana KLCC Hotel, 13, Jalan Pinang, Bandar Kuala Lumpur	10171143	315356	4	9
+Sunway Velocity Hotel	Lingkaran SV, Kuala Lumpur	10172363	312729	4	9
+Grand Millennium Hotel	160, Jln Bukit Bintang, Bandar Kuala Lumpur	10171220	314794	4	9
+Hotel Sentral Pudu	310, Jln Pudu, Bandar Kuala Lumpur	10171000	313885	4	9
+Leo Express Hotel	65, Jln Sungai Besi, Bandar Kuala Lumpur	10171225	312915	4	9
+The Upper House Hotel	Vervea, Aspen Vision City, 22A, Jalan Vervea 10, 14110, Lebuhraya, Simpang Ampat	10044064	523992	4	9
+KurauBay hotel 古楼港湾酒店	124 Bagan Seberang, Kuala Kurau	10042878	500738	4	9
+Nabe Hotpot and Sukiyaki	B1-028 Mytown Shopping Center, Jalan Cochrane, Bandar Kuala Lumpur	10172299	313437	1	9
+Hotel Pudu Plaza	1, Jalan 1/77C, off, Jln Pudu, Bandar Kuala Lumpur	10171339	313745	4	9
+Festival Boutique Hotel	32 JALAN 9/23E, OFF, Jalan Genting Kelang, Setapak	10172108	320651	4	9
+InnB Park Hotel	102, Jln Imbi, Bandar Kuala Lumpur	10171393	314492	4	9
+J-Hotel by Dorsett	7, Jalan Jati, Bandar Kuala Lumpur	10171723	314692	4	9
+Penang Marriott Hotel	53 Persiaran Gurney, George Town	10031750	543166	4	9
+Hotel Royal Penang	14 Jalan Larut, George Town	10032522	542211	4	9
+Mei Hotel Penang	50 Lorong Abu Siti, George Town	10032330	541769	4	9
+Garden Inn Hotel	41, Jalan Anson, George Town	10032275	541834	4	9
+Macalister Hotel by PHC	3, Lebuh Nanning, George Town	10032314	541637	4	9
+The RuMa Hotel and Residences	7, Jalan Kia Peng, Bandar Kuala Lumpur	10171437	315278	4	9
+Red Rock Hotel	202a Jalan Macalister, George Town	10032324	541676	4	9
+Hotel Sentral Georgetown	12 Lorong Kinta, George Town	10032702	541556	4	9
+Hotel NEO+ Penang	68, Jalan Gurdwara, George Town	10032851	541215	4	9
+Macallum Central Hotel	59, Lebuh Macallum, George Town	10032935	540961	4	9
+The Granite Luxury Hotel	191, Jalan Magazine, George Town	10032951	541332	4	9
+WOW Hotel Penang	406, Jln Penang, George Town	10032925	541580	4	9
+Areca Hotel Penang	5 Jalan Khoo Sian Ewe, George Town	10033009	541743	4	9
+Nam Keng Hotel	17, Lebuh Cintra, George Town	10033405	541874	4	9
+Kimberley Hotel Georgetown	Jalan Sungai Ujong, George Town	10033187	541583	4	9
+Oriental Hotel Penang	105, Jln Penang, George Town	10033287	542036	4	9
+Modern Hotel Georgetown	Muntri St, George Town	10033361	542070	4	9
+Hotel Continental Penang	5, Jln Penang, George Town	10033448	542212	4	9
+The Journey Hotel Penang	60-60A, Jalan Transfer, George Town	10033095	542166	4	9
+Yeng Keng Hotel	World Heritage, 362 & 366, Lbh Chulia, George Town	10033499	541915	4	9
+Chulia Heritage Hotel	380, Lbh Chulia, George Town	10033482	541942	4	9
+Chulia Mansion Hotel	413 Lebuh Chulia, George Town	10033485	541879	4	9
+Broadway Budget Hotel	35f Jalan Masjid Kapitan Keling, George Town	10033862	541790	4	9
+CYC Heritage Hotel	171, Jalan C.Y. Choy, George Town	10033141	540871	4	9
+Hotel Orchard Inn	Manjung Hotel near Ikan Bakar Villa Lumut, 15, 8 m, Persiaran Lumut	10064202	422680	4	9
+G Star Hotel	No 1, Jalan Medan Makmur Jaya 1, Pengkalan Baharu	10062830	445382	4	9
+Hotel PRAI JAYA	2784 Jalan Chain Ferry, Perai	10038622	538582	4	9
+Pearl View Hotel	Jln Baru, Perai	10039228	538251	4	9
+Ixora Hotel Penang	3096 Jalan Baru, Perai	10039858	537802	4	9
+Grand Orient Hotel	No. 3079, Jalan Laguna 1, Perai	10040659	537240	4	9
+Apple Suites Hotel	1B, Lorong Tok Perdana, Sitiawan	10069646	421492	4	9
+Brezza Hotel Sitiawan	42, Jalan Mohamad, Sitiawan	10069444	421739	4	9
+Oscar Suites Hotel	Jalan Lumut, Sitiawan	10068597	421309	4	9
+Masson Hotel Butterworth	24, Jalan Todak 2, Seberang Jaya	10039889	539749	4	9
+Marina Oriental Hotel	4907, Jalan Kampung Benggali, Butterworth	10037193	540960	4	9
+Value Inn Hotel	2725, Lorong Kubur, Butterworth	10037496	540826	4	9
+Hotel KOMP1T	Hotel KOMP1T, Wisma Haji Bahari, Jalan Persekutuan, 5, Sungai Besar	10099625	366983	4	9
+Palm Hotel Ipoh	3, Persiaran Menglembu Suria, Ipoh	10106274	457927	4	9
+Manhattan Hotel Ipoh	PUSAT PERNIAGAAN PENGKALAN PUTRA (MANHATTAN BUSINESS CENTER, Jalan, Ipoh	10107509	455253	4	9
+Hotel Ipoh City	18, Jalan Dass, Ipoh	10108250	459950	4	9
+Hotel Seri Malaysia Kulim	No 2, Kulim	10056123	537120	4	4
+Knight Alley Hotel	224, Jalan Chung Thye Phin, Taiping	10074235	484761	4	9
+Hotel Seri Malaysia Taiping	Jln Sultan Mansor, Taiping	10074992	486093	4	9
+Sense Hotel Taiping	67, Taiping Centre Point, Jalan Istana Larut	10072954	486557	4	9
+SSL Traders Hotel	43, Jalan Medan Perwira, Lorong 1, Kamunting	10073708	488633	4	9
+Blue Eyes Hotel	3, Jln Dagangan 5, Kepala Batas	10045130	551779	4	9
+Hotel Darulaman Jitra	Naga	10042329	623737	4	4
+38PC Boutique Hotel	38, Jalan Tunku Yaakub, Alor Setar	10036340	611762	4	9
+Royale Signature Hotel	Jalan Lumpur, Alor Setar	10036244	612575	4	9
+Hotel Grand Crystal	40, Jalan Kampung Perak, Alor Setar	10036256	612202	4	9
+The Leverage Business Hotel	50, Jalan Kuala Kedah, Alor Setar	10035685	609697	4	9
+D'village Hotel & Villas	Lot 1380 Karai, Kota Lama Kanan	10096450	483730	4	9
+T Hotel Changlun	1A Canglun MY, Temin	10042857	642857	4	9

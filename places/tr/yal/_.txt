@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_55_74 3_58_73 3_61_73 3_57_82 3_60_75 3_75_82 3_80_81 3_53_77 3_52_79 3_52_80 3_54_76 3_58_81 3_51_80 3_54_74 3_57_73 3_80_82 3_54_82 3_58_82 3_53_79 3_64_83 3_56_73 3_75_81 3_55_80 3_53_76 3_57_81 3_60_79 3_53_78 3_59_72 3_55_82 3_54_75 3_52_78 3_52_81 3_60_72 3_53_81 3_53_83 3_53_82 3_54_81 3_72_73 3_55_75 3_81_74 3_59_78 3_67_75 3_72_74 3_55_73 3_61_81 3_64_72 3_57_80 3_61_79 3_65_79 3_58_72 3_74_82 3_68_73 3_61_82 3_63_73 3_65_72 3_64_73 3_66_72 3_67_72 3_68_72 3_66_73 3_54_78 3_69_77 3_58_75 3_72_82 3_55_83 3_69_73 3_73_75 3_62_73 3_63_82 3_70_73 3_57_75 3_59_80 3_76_81 3_60_81 3_56_82 3_62_82 3_54_73 3_88_79 3_69_79 3_54_77 3_67_79 3_69_83 3_58_80 3_67_83 3_54_79 3_64_75 3_70_84 3_54_80 3_82_82 3_55_76 3_63_81 3_55_77 3_56_75 3_55_78 3_56_74 3_55_81 3_57_76 3_56_76 3_59_77 3_62_77 3_55_79 3_56_79 3_56_80 3_57_79 3_66_83 3_59_76 3_79_81 3_59_81 3_76_75 3_54_83 3_67_81 3_77_82 3_81_82 3_59_74 3_61_74 3_60_74 3_61_75 3_63_75 3_64_74 3_63_74 3_65_75 3_74_74 3_59_75 3_58_77 3_58_79 3_61_76 3_62_76 3_66_74 3_61_77 3_62_78 3_63_76 3_63_79 3_64_79 3_64_76 3_65_76 3_69_74 3_70_74 3_66_77 3_68_76 3_68_77 3_69_75 3_69_76 3_70_77 3_71_74 3_67_77 3_68_78 3_66_78 3_68_79 3_70_78 3_71_77 3_66_79 3_70_79 3_68_81 3_59_79 3_60_80 3_65_80 3_62_79 3_64_81 3_73_81 3_69_80 3_69_81 3_71_81 3_71_80 3_60_82 3_65_82 3_62_81 3_65_81 3_68_82 3_69_82 3_72_72 3_67_82 3_74_73 3_72_81 3_73_82 3_73_80 3_73_74 3_74_79 3_70_81 3_74_81 3_74_76 3_65_83 3_76_73 3_77_74 3_76_76 3_75_75 3_75_74 3_77_78 3_78_76 3_78_77 3_79_74 3_80_74 3_77_73 3_78_75 3_79_79 3_78_79 3_80_76 3_82_75 3_80_75 3_75_80 3_78_82 3_68_83 3_70_83 3_81_77 3_82_77 3_77_81 3_77_80 3_79_82 3_80_79 3_82_80 3_83_76 3_83_77 3_82_79 3_84_74 3_86_79 3_86_75 3_86_77 3_86_81 3_85_81 3_85_82 3_84_82 3_87_75
+Yalova Restaurant	Gümrük Sk. No:7, Çanakkale	2640044	4014936	1	9
+Yalı Balık	Mithatpaşa Cd. No 172, Güzelbahçe	2686687	3837408	1	9
+Yalı Restaurant	8. Sk, Marmaris	2824846	3677579	1	4
+Yalı Restaurant	Gümüşlük Cd. No:20, Bodrum	2724950	3703154	1	9
+Yalıçapkını Restorant	Plaj Caddesi Yolu, 151. Sokak No:1, Ortaca	2863599	3681480	1	9
+Yalihan Una	Fuğla Caddesi No:2/A, Alanya	3177179	3661708	4	9
+La Local Yalıkavak	Sanatçı Evleri Caddesi 7, Bodrum	2729368	3712125	4	9
+YALI Restorant	Karadeniz Sahil Yolu, Hopa	4141785	4139382	1	9
+YALI Bahçe	Güzelyalı Sahili, Mudanya	2892185	4035710	2	9
+Yale Bistro	Prof. Dr. Yılmaz Büyükerşen Cd. No:51, Süleymanpaşa	2758010	4098474		9
+Kebapçı Yalçın	Mithat Enç Caddesi 13, Şehitkamil	3736369	3707022	1	9
+Yalaman Mosque	Yalaman Sk. No:17, Odunpazarı	3051440	3977618	8	9
+Yalvaç Optik	Taşpazar Mahallesi, Ebulfeyz Elçibey Cd. B No:38, Aksaray	3401937	3836898	33	9
+Sporium Yalova	Nehir Sk. No:17, Yalova	2925674	4064577		9
+Avis Yalova	Fatih Cd. No:92A, Yalova	2925887	4065626		9
+Yalova Sütlüsü	Cengiz Koçal Cad. 9/A, Yalova	2927061	4065837	33	9
+Yalova Belediyesi	Cumhuriyet Caddesi 3, Yalova	2927475	4065753		9
+Yalı Butik Pansiyon	İskele Cd. No:31, Karaburun	2651326	3864707	4	9
+Yalıbaşı Yasemin Restaurant	Marmaris	2809554	3664427	1	4
+Yalin Dental Clinic	Öğretmenevleri Mah. Çamlık Cad. Çamlık Apt. No:40/A, 460. Sk. 40/A, Konyaaltı	3063430	3687033	6	9
+Avantgarde Refined Yalıkavak	Otobüs Durağı, Küdür Cd, Bodrum	2728050	3712124	4	9
+Yalikavak Balikci Hasan	Çökertme Cd. No:46, Bodrum	2727535	3709880	1	9
+Blue Point Yalikavak	Plaj Cd. No:14, Bodrum	2729343	3710891	4	9
+Yalicapkini Kitchen and Cafe	Balıkçı barınağı, Yalıkavak mahallesi, çarşı içi caddesi, Çarşı içi, Bodrum	2729307	3710703	2	9
+Elite Hotel Yalıkavak	Plaj Caddesi 68, Bodrum	2729095	3711670	4	9
+SEPHORA YALIKAVAK MARINA	Çökertme Caddesi, Muğla	2728411	3710215	33	9
+Yalikavak Akdeniz sitesi	"Kızılburun mevkii Gökçebel, Yalıkavak", Bodrum	2731498	3713707	4	9
+Akbank Yalıkavak Şubesi	Dirmil Mahallesi İnönü Caddesi No:101, Muğla	2732377	3711294	12	9
+Bodrum Yalçın Mühendislik	Turgut Reis Cd.,Eskiçeşme Mahallesi, 48400 Bodrum/Muğla	2741626	3703818		9
+Yalaz Otomotiv Nilüfer	70. Sk. No:139/1, Nilüfer	2893692	4020527	33	4
+Dr. Yalçın Handemir	Erbay Plaza, Yaşar Doğu Caddesi 1, Kapaklı	2797629	4132703	6	9
+Koru Restaurant, Yalıköy	Çatalca Yalıköy	2829819	4148459	1	9
+Pembe Yalı Restaurant	Toplarönü Sk No:4/1, Beykoz	2906639	4108242	1	9
+Çamlık yalı çiçek	Zübeyde Hanım Cd. No:172, Pamukkale	2909139	3775676	33	9
+Türkiye İş Bankası Yalvaç	Gazi Paşa Cd. No:32, Yalvaç	3117941	3829650	12	9
+Vadi Yalova Restaurant	Üvezpınar Mah. 15 Temmuz Cad. No:54, Termal	2916816	4059370	1	9
+Yalova Sezon Otel	Bahcelievler mahallesi. Fatih caddesi, Yavuz Sultan Selim Sk. No:25/1, Yalova	2925236	4065602	4	9
+Yalova Organica Restaurant	40°36'34. 29°16'03, Karatepe Mevkii 50. Sokak No:7, Yalova	2926744	4060928	1	9
+VakıfBank Yalova Şubesi	Rüstempaşa Mahallesi Cumhuriyet Caddesi No:54/A Merkez/Yalova	2927054	4065602	12	9
+Ramada by Wyndham Yalova	Yeni Bursa Yolu No:4, Yalova	2928321	4065617	4	9
+Yalova Kent Konseyi	Gazi Paşa Caddesi 27, Yalova	2926742	4065775		9
+Yalova Dental Park	Gazi Paşa Cd. No:14/2, Yalova	2926837	4065804	6	9
+Yalova Kent Müzesi	Taksım Doner, Cumhuriyet Caddesi 6, Yalova	2926958	4065831	21	9
+Özdilek Yalova AVM	Yalova - İzmit Karayolu, Sahil Mahallesi, No:85 Çiftlikköy	2932291	4066433	19	9
+Yalihan Ari Hotel	Devlet Sahil Yolu No: 443, Ünye	3728730	4113414	4	9
+Gümüldür Yalı Castle Aquapark	Sahil Cd. No:47, Menderes	2700340	3806448	4	9
+Sandıma Bar Yalıkavak Bodrum	Çarşı Caddesi 76, Bodrum	2729296	3710643		9
+İkon Happy Moon's Yalıkavak	Çökertme Cd. Marina Sitesi No: 6 E G İç Kapı No: 11, Bodrum	2728717	3710349	1	9
+Yapı Kredi - Yalıkavak Şubesi	Merkez Mahallesi Bodrum Caddesi No:9/A Muğla	2730963	3709877	12	9
+Nezihe Yalvaç Uygulama Oteli	Süleyman Demirel Blv. No:32, Çukurova	3529056	3705351	4	9
+Crowne Plaza Yalova by IHG	Kadı Cd. No: 96/A, Yalova	2923510	4063617	4	9
+Garanti BBVA Yalova Çarşı	Cumhuriyet Cd. No: 50, Yalova	2927061	4065625	12	9
+Hilton Garden Inn Yalova	Bursa Yolu No:92/1, Yalova	2928253	4064618	4	9
+Tavuk Dünyası Yalova Cadde	Gazi Paşa Cd. No:34/5, Yalova	2926725	4065804	1	9
+Beyaz Yalı Cafe Restaurant	Oramiral Salim Dervişoğlu Cd. No:62, İzmit	2991959	4076086	1	9
+Sandima 37 Suites Hotel Yalıkavak	Atatürk Cd. No:37, Bodrum	2730297	3710248	4	9
+Eylül Resort Yahşi Yalı Bodrum	Yalı Cd, Bodrum	2734457	3702069	4	9
+Yalova Armutlu İlçe Devlet Hastanesi	Karşıyaka Mahallesi. Hastane Caddesi. Armutlu/YALOVA	2882920	4052499	6	9
+Mirart Hotel Boutique & SPA Yalova	Sema Sk. No:7, Yalova	2926731	4065717	4	9
+Yalı Kanat Kebap Steak Restoran	Merkez Mahallesi, Süreyyapaşa Sokağı No:1, Maltepe	2910803	4094463	1	9
+Diş Hekimi Hatice Yağmur Dilek Yalkın	İbrahim Gökçen Blv. Cihan Apt No:60/2, Şehzadeler	2742759	3861667	6	9
+Park Inn by Radisson Yalova City Center	Fahri Tuna Cadessi No. 2, Yalova	2927001	4062888	4	9
+Yalcin Hotel	1002. Sk. No:14, Çeşme	2630437	3832282	4	4
+Yalı Cami	Çanakkale	2640038	4014865	8	4
+Yalı Cami	Fatih Cd. No:2, Altınordu	3787911	4098586	8	9
+Yalova Restaurant	Gürsel Sokak 21, Bozcaada	2606976	3983737	1	9
+Yalı Restaurant	Atatürk Blv, Kaş	2963970	3619995	1	9
+Yalı Restaurant	68. cad No 15/A, Çerkezköy	2791922	4125319	1	9
+Yali Suites	Palamutbükü Sokak No:297, Datça	2750430	3667131	4	9
+Yalçın Kuaför	İnönü Cad, Konak	2708250	3839362	33	9
+Yalıkavak Marina	Çökertme Cd. No:6, Bodrum	2728410	3710207		9
+Fiko Yalıkavak	Çökertme Cd. No:48, Bodrum	2727522	3709867	1	9
+Melia Yalıkavak	Şeyhül İslam Ömer Lütfi Cd. No:36/1, Bodrum	2729028	3710298	1	9
+Yalipark Hotel	Plaj Cd. NO:20/B, Bodrum	2729351	3710983	4	9
+Yalıkavak Cookshop	Çökertme Caddesi 105/1, Bodrum	2728679	3710334	1	9
+Kavanoz Yalıkavak	Barış Cd. No:3, Bodrum	2730405	3710045		9
+SafİYe Yalikavak	Dirmil Mahallesi, Frank Azmağı Cd. No: 15, Bodrum	2732293	3711435	1	9
+Adres Yalıkavak	Yalıkavak Mah. Şendoğan Cad. No:28, Bodrum	2731942	3712313	32	9
+Yalım Hotel	Akdeniz Cd. No:44, Bodrum	2739400	3711892	4	9
+Yalı Cafe	Bodrum	2752819	3699289	2	4
+Yaldız Kuaför	Merkez mah. Kaplıca Cad No:14 D:5, Edremit	2688430	3958748	33	9
+Yalı Çapkını	1478. Sokak 5A, Konak	2714368	3844021	1	9
+Yalçın Cafe	Kayhan Mah Ünlü Cad. &, 2. Sarı Sk. No:8, Osmangazi	2906865	4018212	2	9
+Yalıköy Çiftliği	Yüzüncü Yıl Mahallesi, Prof. Dr. Erdal İnönü Cd. No:47, Nilüfer	2890856	4022704	33	9
+Yalikoy Cifligi	Fethiye Mahallesi Fatih Sultan Mehmet Bulv, Ateş Sk. No:157, Nilüfer	2898079	4022905		9
+Yalçınay Gayrimenkul	Namık Kemal Cd. No:74, Esenler	2889757	4102810		9
+Yalçın Motor	10533. Sk. no:2, Karatay	3252811	3790933		4
+Yalvac Museum	müze müdürlüğü, Yalvaç	3117850	3829799	21	9
+OrmanPark Yalvaç	Isparta, Yalvaç	3117592	3831712	2	9
+Budget Yalova	Fatih Cd. No:82/B, Yalova	2926025	4065628		9
+Yalova Huzurevi	Paşakent Mah, Aydın Cad No.10, Yalova	2926632	4059246		9
+Yalova Itfaiyesi	Bihacarettin Sokak 5, Yalova	2928591	4065304		9
+McDonald's Yalova	Gazi Paşa Cd. No:85/9, Yalova	2926861	4065808	3	9
+Yalova Döner	Cumhuriyet Cd. No:6, Yalova	2927005	4065796	1	9
+Yalova Balıkçısı	Doğu Sahil Bandı No:1, Yalova	2927133	4066000	1	9
+Tike Yalova	Setur Yalova Marina	2927801	4066138	1	9
+Palm Yalova	TİGEM No:2, Yalova	2923343	4065764	1	9
+Yalova Öğretmenevi	tigem, Yalova	2924507	4065770	4	9
+Yali Cicek	Bağdat Cad. No: 124, Maltepe	2910796	4094677	33	9
+Yalcin Oto	1. Cd. KDS 7, No:18, Ümraniye	2918237	4099545	27	9
+Yalı Mahallesi	Yalı Mahallesi Cahit Övet Caddesi, Ayancık	3459037	4194608		9
+Ar Yalıtım	Tac, Cumhuriyet mahallesi 91.sokak, Mahal Evleri no 14/A, Atakum	3626303	4133214	33	9
+Tamam Meyhane YALI	10013. Sok NO:3, Ayvalık	2669148	3931982	1	9
+Yalçınkayalar Apart Otel	Halide edip adıvar caddesi no:11, Datça	2768324	3672745	4	9
+Park Yalcin Hotel	Mersinli Ahmet Cd. No:33, Akdeniz	3463879	3681111	4	9
+Coiffeur Yalçın & Uğur	Şht. Kemal Cd. 121/B, Güzelbahçe	2688274	3836263	33	9
+Yalı cafe Gümüşlük	1120. Sk, Bodrum	2723559	3705457	2	4
+Yalıkavak Yelken Kulübü	Plaj Cd, Bodrum	2728395	3711985		9
+Yalinn Boutique Hotel	Plaj Cd. No:22, Bodrum	2729359	3711027	4	9
+Tangiers Hotel Yalıkavak	Çarşı Cd. No:42, Bodrum	2729345	3710750	4	9
+Arka Pizzeria Yalıkavak	Çarşı Cd. No:52-1 D:1, Bodrum	2729298	3710695	1	9
+Miços Yalıkavak Restaurant	Çankaya Sk, Bodrum	2730269	3711560	1	9
+TEB Yalıkavak Şubesi	İnönü Cd. No:101/A D:E, Bodrum	2732335	3711258	12	9
+MMK Yeldeğirmeni Yalıkavak	Bodrum	2732137	3708757	1	4
+Yalı Cafe&Restoran	yalı Atatürk cad, Milas	2797218	3702857	2	9
+Molumer Yalıtım Boya	İnönü Mh Fatih Sultan Caddesi No:40 Ayrancılar, Torbalı	2726856	3823259		9
+Turyap Karşıyaka-Yalı	Yalı Blv. no:302 K:1 D:2, Karşıyaka	2711617	3845279		9
+Saime Sultan Yalısı	1649. Sk. No:79, Bayraklı	2714767	3846486		4
+Gülyapan Yapı Yalıtım A.Ş.	422. Sk. No:2, Bornova	2718499	3844806	33	4
+Bodrum Yalı Apart	Yalıçiftlik Mah. Yalı Cad. No:29, Bodrum	2753081	3699368	4	9
+Hakan ve Yalçın Kuaför	Denizköşkler Cd. No:21, Avcılar	2872529	4097738	33	9
+Sonner Yalnizoglu Ilkokulu	İstiklal Mh Cumhuriyet Cad Müfredat Sokak No:18 Kıraç, Esenyurt	2865354	4103627	10	9
+Yalçinlar Self Servis	Ahmet Kocabıyık Sk. No:9, Küçükçekmece	2879588	4100541	1	9
+Kofteci Yalcin 2	Çetin Emeç Blv. No63/B, Çorlu	2782282	4115028	1	9
+Yalıköy Deniz Otel	Kumsal Sokak No.22/1, Çatalca	2830583	4148140	4	9
+Yalçın Çiftçioğlu İlkokulu	Aktay Cd, Büyükçekmece	2853719	4099270	10	9
+Yalçındağ Et Ve Entegre	Güneşlibahçe Sok, Kadıköy	2902531	4099049	33	9
+Kuaför Mithat ve Yalçın	1-2, Derya Sk, Üsküdar	2904973	4101207	33	9
+Yalın Evler Göktürk	İstanbul Cd. No:56, Eyüpsultan	2888019	4118589		9
+Yalvac Abi Kitabevi	Tunaman Çarşısı, Teşvikiye Valikonağı Caddesi, Akkavak Sok. D:24, Şişli	2899307	4105136	33	9
+Abdullah Ağa Yalısı	Albay Hüsamettin Ertürk Sokak 7, Üsküdar	2905237	4105010	1	9
+Sezen Hanım Yalısı	Beylerbeyi İskele Cd. No:14, Üsküdar	2904418	4104453		9
+Ankar Yalıtım Dekorasyon	1. Cadde 13, Döşemealtı	3060972	3708394	33	9
+Fuat Pasa Yalisi	Çayırbaşı Cd. No:148, Sarıyer	2904558	4116125	4	9
+Mavi Yalı Restorant	Beyşehir	3172097	3767659	1	4
+Gümüş Yalı Restaurant	Anadoluhisarı Mah. Toplarönü sk.2, Beykoz	2906656	4108260	1	9
+Güveççi Veli Yalçınkaya	Tavşanlı	2949173	3954480	1	4
+Yalvaç Gündüz Optik	Gazi Paşa Cd. No:24/A, Yalvaç	3117969	3829600	33	9
+Memişoğlu Emlak Yalvaç	Yeşil Çınar Blv. No : 17/B, Yalvaç	3117963	3829749		9
+Yalıpark Balo Davet	İstasyon Cd. No:8-10/A, Tepebaşı	3050893	3977967		9
+YALVAÇ Cafe Cadde	Yalvaç	3118114	3829759	2	4
+Yalçın Sevim Akademi	Kutsal Sk. No:1 Daire:4, Sincan	3258100	3996290	10	9
+Bitez Yalısı Restaurant	Sahil Caddesi, Ankara Konya Yolu, Gölbaşı	3280379	3978508	1	9
+Yalova Thermal Palace	Killi Orman Sk No:23, Termal	2918945	4061867	4	9
+Green Garden Yalova	Yeşilyurt Sokak no3, Termal	2920810	4060642	4	9
+Yalova Atatürk Stadyumu	Evliya Çelebi Sk. No:1, Yalova	2926083	4065276	24	9
+Yalova Anadolu Lisesi	Fatih Cad., Spor Sok. No:7, Yalova	2926326	4065403	10	9
+Yalova Şehit Gazi	Sanat Sokak 1, Yalova	2926415	4065199		9
+Hacı Şerif Yalova	Fatih Cd. 34 A, Yalova	2926756	4065631	33	9
+Tezcan Pide Yalova	Hürriyet Sk 9/A, Yalova	2926978	4065683	1	9
+TEB Yalova Şubesi	Çeşme Sk. No: 2 D:1, Yalova	2927053	4065582	12	9
+Yalova İcra Müdürlüğü	Yalova	2927275	4065668		4
+Beydağı Elektrik Yalova	İstanbul Cd. No:111/B, Yalova	2927880	4065643	33	9
+Yalova Uygulama Oteli	Şehit Ömer Faydalı Caddesi 38, Yalova	2927898	4065472	4	9
+Artukbey Kahve Yalova	Gazi Paşa Caddesi 37, Yalova	2926694	4065767	2	9
+Helvacı Ali Yalova	Yalova	2926979	4065784	33	4
+Yalova City Museum	Cumhuriyet Cd. No:1, Yalova	2927002	4065878	21	9
+Yalova OLTA BALIK	Olta Balık, Amfi tiyatro karşısı, Cadde uzeri Belediye dukkanlari, Yalova	2927576	4065865	1	9
+Yalova Seyahat Terminali	Yalova	2927752	4065974		4
+yali et mangal	Ankara Cd. No:7 D:A, Tuzla	2930210	4084765	1	9
+Vatan Bilgisayar Yalova	A Gazi Osman Paşa Mahallesi, Atatürk Blv. No:88, Yalova	2929242	4065804	33	9
+Yalova Adalet Sarayı	Hakim Sadeddin Berki Küme Evler 12, Yalova	2930136	4066372		9
+Gold's Gym Yalova	125. Sokak 37, Sultangazi	2930714	4066456	24	9
+Yalova Güney Çiçekçilik	Fatih Mahallesi Atatürk caddesi Topcular, Altınova	2944380	4068750	33	9
+Yalova Bahce Market	Ankara Caddesi 192, Kartal	2921037	4088248	20	9
+Yalcinkaya Insaat Malzemeleri	Cemil Karakadılar Cd. 23/A, İzmit	2993039	4076326	33	9
+Tarihi Yalı Kahvesi	Kurtuluş Cd, Sinop	3514965	4202448	2	9
+Faroz Yalı Cami	Yalı Mahallesi. Faroz, Arsin	3970822	4100632	8	9
+Yalıkavak Cafe restaurant	1002. Sk, Ağrı	4302041	3971621	2	4
+Yalı Hanı Han Kahvesi	Fetvane Sokak 28, Çanakkale	2640066	4014892	32	9
+Yali Balik ve Kumpir Evi	Çarşı Cd. No:2, Çanakkale	2640002	4014893	1	9
+Cactus Club Yali & Resort	Sahil Cd. No:51-53, Menderes	2700095	3806643	4	9
+Yalı Kıyı Balık Restaurant	No: 37, İskele Cd, Bodrum	2729222	3710652	1	9
+Fuoco Beach & Lounge Yalıkavak	Yalıkavak Mah Plaj Cad, Baysal Sk. NO:20, Bodrum	2729326	3710970	1	9
+Opet Menemen Fuel Yalcinlar	Çanakkale Asfaltı Cd. No:167, Menemen	2707428	3859101	14	9
+Çine Yüksel Yalova Stadyumu	Adnan Menderes Blv, Çine	2805923	3760682	24	9
+Helvacı Ali Yalova Armutlu	İskele Meydanı Aliş Apt No.15B, Armutlu	2883789	4050969	2	9
+Durak Köfte Yalcın Usta	Düldül Sk. No:20, Arnavutköy	2873975	4118447	1	9
+Ahmet Emin Yalman İlkokulu	Bahriye Cd. No:44, Beyoğlu	2897000	4103446	10	9
+Yalı Konak Adana Kebapçısı	Merdivenköy Yolu Sokak, Gözcübaba No:37, Kadıköy	2906683	4098718	1	9
+Yalçın Lostra Tamir ve Bakım	Acıbadem caddesi No:161 Dükkan:A, Acıbadem Cd. No:161, Üsküdar	2905268	4101171		9
+Prof. Dr. Ilgaz Yalvaç	Torun Center, Büyükdere Cd. 74/A, Şişli	2899803	4106557	6	9
+Yalıer 1 Balık Restaurant	Köybaşı Caddesi 145, Sarıyer	2906575	4111775	1	9
+Yalçın Babaoğlu Çiftlik restoran	Karahayit 1 km Haytabey mah.Pamukkake, Denizli	2910602	3798023	1	9
+Kütahya Yalçın Sürücü Kursu	Alipaşa Mah. Sevgi Yolu Karagözpaşa İş Hanı, No: 2, Kütahya	2998124	3941854	10	9
+Yalı Atış Poligonu Adana	No: 220 1B, Kozan Cad, Yüreğir	3535348	3699452		9
+Yalova İl Özel İdaresi	Şehit Ömer Faydalı Caddesi 202, Yalova	2925766	4065244		9
+GSB Yalova Gençlik Merkezleri	Stadyum Caddesi 33, Yalova	2926173	4065455		9
+GSB Yalova Gençlik Merkezleri	Stadyum Caddesi 33, Yalova	2926256	4065332		9
+Yalova Uzman SRC Kursu	Huzur Sk. No:33 Kat:6, Yalova	2926871	4065690	10	9
+Grace Nail Studio Yalova	Hürriyet Sk No:32/1, Yalova	2926978	4065639	33	9
+Yalova Abdülhamid Han Ortaokulu	Yalova	2928759	4065540	10	4
+Özel Yalova Birey Okulları	Çam Sokak 36, Çiftlikköy	2931985	4066324	10	9
+Kahve Dünyası-Yalova Marina	Yat Limanı, Cengiz Koçal Cad. No:45 D:14, Yalova	2927817	4066084	2	9
+Yalova Bölge Liman Başkanlığı	Yalı Caddesi No:64, Yalova	2928061	4065848		9
+Renault MB Renpaş Yalova	Yalova İzmit Karayolu Cd No:356/1, Çiftlikköy	2935232	4067773	33	9
+Deprem Aniti Yalova Sahili	Gazi Paşa Caddesi, Yalova	2925328	4065756	32	9
+Darıca Servet Yalçın Ortaokulu	Zakkum Sokak 11, Darıca	2936643	4078606	10	9
+bakku Coffee Roastery Yalı	6002. Sk. No:6, Atakum	3621787	4138055	2	4
+Yalı Aile Sağlık Merkezi	Devlet Sahil Yolu 455/A, Ünye	3728790	4113467	6	9
+Yalçin ET VE Balik Lokantasi	Sivrice Hazar Gölü (Belediye Kampı Karşısı)	3929549	3847315	1	9
+Kalecik Yalı Balık Evi	Hisarüstü Köyü Yolu No:1, Keşap	3861166	4096386	1	9
+YeŞİL Yali KÖFte Salonu	Hüseyin avni aker cad, Vakfıkebir	3934067	4106701	1	9
+Lokma Yalıncak Cafe Restaurant	Yalıncak Mh. Rize Cd. No:124, Ortahisar	3982768	4098305	2	9
+Raw Coffee Roaster - Yalım Park	1450. Sk. No:29, Muratpaşa	3071937	3686893	2	4
+Nar Çiçeği Yalıkavak Kahvaltı Evi	Kayacık Caddesi 18, Bodrum	2729392	3709942	1	9
+Ziraat Bankası Armutlu/Yalova Şubesi	Karşıyaka Mahallesi Armutlu Meydanı No: 1 A 77500 Armutlu Yalova	2882767	4051926	12	9
+Yalova 112 Acil Çağrı Merkezi	Yalova Çinarcik yolu	2922901	4064970		9
+Yalova Universitesi Yalova Meslek Yuksekokulu	Mehmet Durmam Cad. Safran Yolu, Yalova	2926471	4064437	11	9
+Yalova dondurmacısı& Kervan Dondurma & Tatli	Cumhuriyet Cd. 112/B, Yalova	2927119	4065327	33	9
+Özel Yalova Çınar Sürücü Kursu	Yalı Cad. No:18, Yalova	2927129	4065827	10	9
+Yalova İl Kültür ve Turizm Müdürlüğü	Kurtuluş Sk. No:3, Yalova	2927183	4065790		9
+Karaarslan Et & Steak House Bodrum Yalıkavak	Şeyhül İslam Ömer Lütfi Cd. No:17, Bodrum	2729424	3710435	33	9
+Yalova 75 Yıl Ziya Gokalp Ilkokulu	Kadıköy Beldesi, Yalova	2926296	4065635	10	9
+Yalova Ozel Elif Kiz Ogrenci Yurdu	DERE MAHALLESİ VATAN CADDESİ, Nar Sk. No:5, 77200, Yalova	2926414	4064379	4	9
+Esenler Şehit Yalçın Aran Spor Kompleksi	Rifat Ilgaz Cd No:18, Pendik	2927276	4088041	24	9
+Yalident Kavacik Agiz ve Dis Sagligi Poliklinigi	Rüzgarlıbahçe mah, Cumhuriyet Cd. Gülsan Plaza No:22/A, Beykoz	2909997	4109470	6	9
+Ati Balık Restoran-Atinin Yeri/Yalıköy	Yalıköy Mah, Fatsa	3761293	4105360	1	9
+Şehit Öğretmen Şenay Aybüke Yalçın Anadolu Lisesi	Şht. Hüsnü Elçin Yıldırım Cd. No:2, Edremit	2701776	3959272	10	9
+Yalçınpınar - Albert Genau Cam Balkon Aydın Bayi	1516. Sk. No:62/3, Efeler	2781677	3784344	33	4
+Goztepe Prof. Dr. Suleyman Yalcin Sehir Hastanesi	Fahrettin Kerim Gökay Cd No:161, Kadıköy	2905589	4098681	5	9
+Eskişehir Es Yalçın İş Makineleri Operatörlük Kursu	İki Eylül Cd. Kızılay İş Merkezi Kat: 4 No: 5 B, Odunpazarı	3051789	3977575	10	9
+Yalvac Sehit Latif Kececi Anadolu Ogretmen Lisesi	Yalvaç	3118914	3829433	10	4
+Ziraat Bankası Süleyman Bey Mahallesi/Yalova Şubesi	Süleyman Bey Mahallesi Mimar Sinan Caddesi No: 25 77100 Yalova	2927261	4065659	12	9
+Yalova Gümrük Muhafaza Kaçakçılık ve İstihbarat Bölge Amirliği	Yalova-Kocaeli Yolu Cad No:4/1, Çiftlikköy	2943246	4068916		9
+Doç. Dr. Yalçın Bayram Estetik ve Plastik Cerrahi Kliniği	Bostan Sk. No: 2, Şişli	2899300	4105006		9
+Yalçınlar	Dibek Sk. No : 2 / D, Çanakkale	2640336	4014915		9
+YALOVA	Süleyman Bey Mahallesi İstanbul Caddesi No:3 Merkez/Yalova	2927158	4065659	13	9
+Yalteks	Pelitli Yolu 35, Gebze	2946533	4086830		9
+Yalı Restoran	Fatsa	3750124	4103085	1	4
+Yalı Restoran	yalı KÖFTE, 904 nolu sok, Sürmene	4019909	4091983	1	9
+Yalı Restaurant	68. Sokak 14B, Çerkezköy	2792275	4128188	1	9
+Yalova 1940	kazanlar Sokak No:51, Bozcaada	2606984	3983820	1	9
+Yalcin Market	Datça Yolu/48. Sok. No:2, Marmaris	2827206	3685645	17	9
+Yalı Pansiyon	Yalı Pansiyon, Necipbey Cd. No:11, Kaş	2963869	3619913	4	9
+Yalı Pansiyon	Mürefte-Barbaros Yolu, Şarköy	2724909	4067031	4	9
+Yalçın Mobilya	Marmara Cd. No:23, Karapürçek	3053934	4064270	33	9
+Yalvaç Tarım	Altınova, Kepez	3076133	3694256	33	9
+Yalçınlar Züccaciye	Hasan Akçalıoğlu Cad. Menderes Apt. Altı, Alanya	3200264	3655233	19	9
+Onur YALDIZ	Ali Önder Cd. 21/A baf2 apartmanı, Silifke	3393553	3637997	33	9
+Yalı Konakları	Güzelyalı Merkez Cami, Güzelyalı Merkez Sokak 1, Ünye	3786673	4100733		9
+Noola Yalıkavak	Çökertme Caddesi, Ali Çavuş Sk. No:1, Bodrum	2728268	3710093	1	9
+Yalıkavak Pazarı	Tahsildar İbrahim Efendi Cd, Bodrum	2729435	3710184	33	9
+Envy Yalıkavak	Çökertme Caddesi 33, Bodrum	2728786	3710310		9
+Lilith Yalıkavak	Çökertme Caddesi 29C, Bodrum	2730944	3711626	33	9
+Yalı Eczanesi	Posta kodu: 48400, Şah Cd. No : 25 / C, Bodrum	2737667	3702857	7	9
+Yalin Balik	Yalı Blv. No:522/A No:522/A, Karşıyaka	2709651	3845810	1	9
+Yalım Garden	Sarmaşık Sk. No:12, Bornova	2721822	3850515		9
+Yalcinkaya Balikcilik	Muğla Milas Güllük mah Balıkçılar Barınağı no, D:1	2759535	3723737		9
+Dinamik Yalıtım A.Ş.	Tire Organize Sanayi Bölgesi 3	2770780	3812255		9
+Puantur Yalcinkayalar	Dr. Mehmet Kiper Sokak 14, Akhisar	2783795	3891964		9
+Yalı Otel	1296. Sk. No:18, Konak	2714107	3842172	4	4
+Yalçın Otel	Cumhuriyet Cd, Azdavay	3330121	4164201	4	9
+Yaldiz Gayrimenkul	Adnankahveci mah yavuz sultan selim bulvarı parlamenterler st. 11 a, Beylikdüzü	2862683	4100942		9
+Yaldız Otel	Edirne Cd. No:49, Lüleburgaz	2734908	4140833	4	9
+Yalçınkaya restaurant	Recep Yazıcıoğlu Sk. no5, Fatih	2894871	4100879	1	9
+Yalta Hotel	Azimkar Sk. No:25, Fatih	2895558	4100770	4	9
+Yalvaç Belediyesi	Yalvaç	3118001	3829749		4
+Alya Yalova	YALOVA CADDESİ ÇİÇEK SOKAK	2924636	4060854		9
+Ciğerzade Yalova	Manolya Sokak 6, Yalova	2925892	4064689	3	9
+Artukbey Yalova	Sema Sokak 11, Yalova	2926754	4065663	2	9
+Yalı Home	Muhtar Arif Turan Cad. No: 19/A, Altındağ	3291479	3996336	33	9
+Yalova Kokoreç	Şht. Ömer Faydalı Cd. No: 83/B, Yalova	2927554	4065399	1	9
+Yalova Ceylin	Tuna Cd. No:26, Yalova	2928893	4065368	33	9
+Yalçınkaya Sitesi	Yesari Asım Arsoy Sk, Kadıköy	2907636	4097373		9
+Otantik Yalı	Rüştü Sarp Caddesi 18, Maltepe	2911647	4095071	33	9
+Yalı Hamamı	Hamam Sk. No:2, Maltepe	2913001	4092002	33	9
+Yalçınkaya Restoran	Kale Cd. No:13, Sarıyer	2910853	4123539	2	9
+Yalvac Holding	Halk Cd. No:37, Ataşehir	2909839	4098588		9
+Yalçın Büfe	Ankara Bartın Yolu, Amasra	3254074	4178502	18	9
+Yali Pansiyon Ilica	5152. Sk. No:94, Çeşme	2637803	3830744	4	4
+Yalıhan Aspendos Hotel	Fuğla Caddesi No:84, Alanya	3177058	3661804	4	9
+Kuaför İsa Yalçın	Hasan Akçalıoğlu Cd. No:67/A, Alanya	3201603	3654699	33	9
+Yalinayak Ilkogretim Okulu	102002. Sk. No:25, Toroslar	3463811	3684158	10	4
+Yalı Veteriner Kliniği	Emin Anter Blv No:34 D:1, Bodrum	2744221	3704427	33	9
+Yalıköy İlköğretim Okulu	Yalıköy, Çatalca	2829715	4147484	10	9
+Yalıkavak deniz veteriner	Şeyhülislam Ömer Lütfü Caddesi 91, Bodrum	2728091	3709961	33	9
+Yalıkavak deniz veteriner	Şeyhülislam Ömer Lütfü Caddesi 91, Bodrum	2730944	3711626	33	9
+Yalıkavak İskele Cafe	Çökertme Cd. No : 2 / A, Bodrum	2729100	3710556	2	9
+Ada Restaurant Yalıkavak	Şeyhülislam Ömer Lütfi Caddesi No:22 Koray Yılmaz İş Merkezi D Blok, Bodrum	2729277	3710407	1	9
+Gürkan Şef Yalıkavak	Çökertme Cd. No:1 D:b, Bodrum	2729165	3710523	3	9
+Kivanc Suites Yalikavak	Cumhuriyet Cd. No : 51, Bodrum	2729426	3711198	4	9
+Marin Yalıkavak Hotel	Yenilmez Sk. No 6, Bodrum	2729257	3711528	4	9
+Watsons Yalikavak Marina	Merkez Mah. Çökertme Cad. No:6 D:153 Bodrum Palmarina	2728785	3710338	7	9
+Palmarına Bodrum Yalıkavak	Port Bodum Yalıkavak Marina, Bodrum	2728737	3710366		9
+Arts Hotel Yalıkavak	Demirci Sokak 7, Bodrum	2730117	3711531	4	9
+Cape Yalıkavak Bodrum	Dirmil Mah, Bodrum	2731890	3712433	4	9
+Koca Yaligiyi Restaurant	Çökertme Cd. 106/A, Bodrum	2737577	3702798	1	9
+Yalı Spor Kids	Kent Ocakbasi-Mavisehir, Caher Dudayev Bulvarı 33, Çiğli	2707514	3847332	33	9
+Yalı Cafe and Restaurant	Yalı Cd, Burhaniye	2687277	3947403	1	9
+Yalıçapkını Boutique Hotel	Boğaziçi Köyü Village Center, D:18-1, Milas	2758611	3720120	4	9
+HuQQabaz Yalı Ataköy	Yeni, Zeytinlik Mah, Rauf Orbay Cd. 4/1, Bakırköy	2886105	4097586	2	9
+Erikli Yaylası Yalova	"Erikli Şelalesi, Çınarcık", Gaziosmanpaşa	2891605	4106673		9
+Ali Yalkın Ortaokulu	Arnavutköy Yolu No:16, Beşiktaş	2903246	4107625	10	9
+Yalçıntaş Oto Döşeme	Fatih Mahallesi Parçacılar Sitesi, Koray Sk. No:11, Selçuklu	3250384	3791226		9
+Yalvaç Fen Lisesi	Yalvaç	3117933	3828551	10	4
+YalvaÇ Sultan Sofrasi	Hükümet Cd, Yalvaç	3118000	3829527	1	9
+Şekerbank Yalvaç ATM	Yeşil Çınar Blv. No:70, Yalvaç	3118084	3829476	13	9
+Yalçın et market	Ulus Cd. NO: 20 A, Odunpazarı	3053800	3976935	33	9
+Ode Yalıtım Eskisehir	33. Cadde 12, Odunpazarı	3069519	3975729		9
+Lüks Yalova Seyahat	Setur Marina, Yalova	2927749	4065968		9
+Yalçın Eskiyapan İlkokulu	Doğançay Sk. No:3, Keçiören	3284005	3997021	10	9
+Savorya Steakhouse Yalova	Köyiçi Mevkii Yalova Yolu Cad No:87, Termal	2920311	4060801	1	9
+Yalova Universitesi Kutuphanesi	Yalova	2922071	4065207	26	4
+Yalova Üniversitesi Kütüphanesi	Yalova Üniverisitesi Çınarcık Yolu 3.Km Merkez Yerleşke	2927130	4065201		9
+Watsons Vega Yalova	Şht. Ömer Faydalı Cd. No:233 D:20-21 Vega, Yalova	2925422	4065366	7	9
+T.C. Yalova Valiliği	Şht. Ömer Faydalı Cd. No:205, Yalova	2926173	4065132		9
+Yalova Diş Hastanesine	Merkez, Sağlık Kompleksi, Koşuyolu Sk, Yalova	2926353	4065334	5	9
+Yalovaink Tattoo & Piercing	Rüstem Paşa Gürelman psj, Huzur Sk. No: 25F, Yalova	2926899	4065710		9
+Yalova Uğur Kurs	Şehit Ömer Faydalı Caddesi 147, Yalova	2926992	4065229	10	9
+Yalova Doğa Koleji	Eski Bursa Caddesi 138, Yalova	2927208	4064162	10	9
+Yalçın Orman Ürünleri	Çamlıtepe Caddesi 208, Altındağ	3290863	3995893	33	9
+Yalova Veteriner Klinigi	Mimar Sinan Cd. 43/C, Yalova	2927431	4065659	33	9
+Yalova Terminal Müdürlüğü	Yalova-Bursa Yolu Caddesi 140	2927370	4063390		9
+Yalova Akü Market	17.sokak No:23, Yalova	2927367	4062473	33	9
+Yalova Galericiler Sitesi	G.O.P MAHALLESİ TÜV TÜRK YANI, Yalova	2927606	4063345		9
+Yalova Laminat L.S.	Demir Caddesi 77, Altındağ	2927518	4062774	33	9
+Peçko Fırın Yalova	İstanbul Caddesi 122, Yalova	2927915	4065646	33	9
+Yalova M.k.p Mahallesi	Mustafa Kemal paşa mah, Yalova	2929175	4065126		9
+American Life Yalova	Rüstempaşa Mh. Huzur Sk. Şenler Plaza No: 4/3-4-5-6 Merkez, Yalova	2926963	4065783	10	9
+Yıldız Pide Yalova	İstiklal Caddesi 36A, Yalova	2927463	4065738	1	9
+Yalova Star Mall	Süleymanbey Mah Merkez, Cengiz Koçal Cad, Yalova	2927720	4065850	33	9
+Yalova Harbiş Otel	Çiftlik Fırın, Cumhuriyet Caddesi 114/A, Yalova	2932739	4066058	4	9
+Yalova Bahçeşehir Koleji	Mehmet Akif Ersoy Mah,, Şehit Piyade Astsubay Kıdemli Başçavuş Ömer, Çiftlikköy	2931282	4065501	11	9
+Royal Blue Yalova	ISMETPASA MAH.125-2 SK, Yalova	2930702	4066467		9
+Yalova İstif Makinaları	Havuzdere Köyü Altı, Üstü No:4 No:2, Altınova	2946285	4068887		9
+Yaldızlar Cafe Bistro	Topselvi Cd, Kartal	2921825	4089971	1	9
+Yalı Teras Davet	Altayçeşme Mahallesi, Saldıray Sk. No : 9, Maltepe	2912502	4093643		9
+Yalçınkoc Eğitim Kurumları	2. Cadde 1, Silopi	4246875	3724741	10	9
+Yalçinlar Yapi Market	Hopa	4144345	4138713	33	4
+Op. Dr. Sultan Yalçın	Tekelioğlu Cd. Tevfik Çimen sitesi B blok, No:17 K:3 D:5, Muratpaşa	3074840	3685500		9
+Spektr Boutique Hotel Yalikavak	Geriş Mah, 6026. Sokak NO:5/A B-C-D, Bodrum	2727390	3709388	4	9
+Yalıkavak Beykoz Pet Shop	Çökertme Cad. Çınar İş Merkezi No:110 Yalıkavak Yalıkavak Belediye, Bodrum	2729127	3710514	33	9
+Onur Boutique Hotel Yalıkavak	Cumhuriyet Cd. No:43, Bodrum	2729480	3711118	4	9
+Zay Yalıkavak Kahvaltı Evi	Kayacık Cd. No:67, Bodrum	2729609	3709031	1	9
+Şehit Anıl Yalap İlkokulu	Kırklareli Kofçaz Yolu	2715789	4194287	10	9
+Hasan Yalnızoğlu Spor Kulübü	Sekibağ Sokağı No:3-b, Şişli	2897713	4106396	24	9
+Oğuz Yalçın Hair Design	Prof. Dr. Beynun Akyavaş Cd. 19/A, Üsküdar	2906133	4105037	33	9
+Yalım Garden Park Hotel	Gazi Bulvarı 258A, Sivaslı	2967571	3850858	4	9
+Yalvac Imkb Ilkokulu Ortaokulu	"Diyanet Cad, Yalvaç, İ"	3117510	3830328	10	9
+Kenan Yalcin High School	Kenan Yalçın Anadolu Lisesi,Uluönder Mah. No:3 Tepebaşı26190, Nezih	3049074	3978731	10	9
+Yalvaç Halk Eğitim Merkezi	Selviler Sokak 22, Yalvaç	3118530	3830015	10	9
+Yalova Üniversitesi Hukuk Fakültesi	Yalova Armutlu Yolu	2921611	4065083	11	9
+Uğur Okulları Yalova Kampüsü	Ahmet Yesevi Caddesi 56C, Yalova	2923977	4064283	10	9
+Yalova Kipa AVM Cinemapink	Kazım Karabekir Şehit Ömer Faydalı Cad. Termal Yolu Kipa Alışveriş, Yalova	2925457	4065302	25	9
+Yalova Bellis Güzellik Salonu	Esin Sk. No:5, Yalova	2925559	4065010	33	9
+Asie Beauty Palace Yalova	Şehit Yaşar Kuş Caddesi 45B, Yalova	2925821	4064438	33	9
+Yalova Kapalı Yüzme Havuzu	Yalova	2926061	4065404	24	4
+Yalova Tapu Kadastro Müdürlüğü	Rahmi Üstel Caddesi 10, Yalova	2926129	4064967		9
+Yalova Gençlik Hizmetleri ve Spor	Stadyum Cd. No:32, Yalova	2926185	4065332	24	9
+CHP Yalova İl Başkanlığı	İsmet Acar Cd. No:10, Yalova	2926849	4065705		9
+Isler Kitabevi Yalova Sube	Hürriyet Sk No:25 D:B, Yalova	2926996	4065610	33	9
+Sez Duyu İşitme Yalova	İstanbul Cd. No:18, Yalova	2927212	4065572	6	9
+More Life Pilates Yalova	Fırın Sokak 1, Yalova	2927444	4065519	24	9
+bad godesberg park yalova	Gazi Paşa Cd. No:26, Yalova	2926773	4065853	20	9
+Yalova İl Halk Kütüphanesi	Yalı caddesi, Kurtuluş Sk. No: 3, Yalova	2927153	4065789	26	9
+Yalova Il Emniyet Mudurlugu	Yalova	2927352	4065791	22	4
+Yalova Esnaf ve Sanatkarları Odası	NO:6, Sefabey Cd, Yalova	2927389	4065749		9
+Yalova Özdilek Kafe Safahat	Yalova Özdilek, Çiftlikköy	2932199	4066516	2	9
+Yalova Atlı Spor Kulübü	Gacık Yolu, Gacık, Çiftlikköy /, Yalova	2933670	4062498	33	9
+Neşet Yalçın Orta Okulu	Şimşek Sk. No:25, Darıca	2939647	4077566	10	9
+Yalçın Akbaba Hair Designer	Çolak İsmail Sk. No:40 D:1A, Kadıköy	2908282	4096223	33	9
+Suzan Ahmet Yalkın İlkokulu	Sanayi Caddesi Soydan Sokak No:4/1, Maltepe	2912571	4094812	10	9
+Beypan Isı Yalıtım Sistemleri	istiklal caddesi - türkoğlu/kahramanmaarş	3686049	3739351	33	9
+Izomir Yalitim ve Yapi Malzemeleri	28047. Sk, Onikişubat	3691021	3756390	33	4
+Tatuta Yalçıner Çiftliği / Kemaliye	Bağlar Sokak 4, Karataş	3850317	3924048	1	9
+Kuğu Yalısı Vanilya Cafe	Ayancık	3454821	4194826	1	4
+Yalıncak Köyü Merkez Cami	Ortahisar	3981816	4097053	8	4
+Yalıköy Köftecisi Burhan Ay	Asfalt Caddesi, Fatsa	3755862	4102479	1	9
+Yali Piknik Camp Çaka	Çaka plajı, Perşembe	3771378	4111303	31	9
+Derepazarı Yalı Cafe & Restaurant	Derepazarı	4042917	4102645	1	4
+Yörük müzesi & resturant (Enver yalçın)	Kargi Enver Yalcin Yöruk Müzesi, Fethiye	2907920	3671098	21	9
+Yalı Ağız ve Diş Sağlığı Polikliniği	İnönü Cd. No: 867 A, Karabağlar	2707215	3839628	6	9
+Özel Aliağa Yalı Kuzey Anaokulu	151. Sokak No:1, Aliağa	2697412	3878843	10	9
+Yalı Kent Tatil Köyü Selimpaşa	Selimpaşa Merkez Mah. Altınkök Cad, Silivri	2834833	4105985	4	9
+Yalıköy Dolunay Aile Çay Bahçesi	Kumsal Sokak 1, Çatalca	2829587	4147739	2	9
+Yalıköy Dolunay Aile Çay Bahçesi	Kumsal Sokak 1, Çatalca	2830166	4148359	2	9
+Mehmet Rifat Yalman Primary School	Sultan Selim Sultan Selim Cad, Beyzade Sk. No:17, Kağıthane	2899679	4109266	10	9
+Yalın Petrol Total Akaryakıt İstasyonu	Termessos Bulvarı 3, Döşemealtı	3062391	3695273	14	9
+Konya Ozel Yalcin Surucu Kursu	Mimar Muzaffer Cd. No:30/1, Meram	3249173	3787026	10	9
+Yalova kübra kuaför ve ağda Salonu	Asude Sk. melih apt no2 /a, Yalova	2925208	4065539	33	9
+Yalova İl Tarım ve Orman Müdürlüğü	Cengiz Koçal Caddesi, Yalova	2928470	4065360		9
+Yalova İl Tarım ve Orman Müdürlüğü	Cengiz Koçal Caddesi, Yalova	2927197	4065845		9
+Yalova KIYI BALIK Gemi Restorant	Rüstem Paşa Mahallesi 15 Temmuz Demokrasi ve Cumhuriyet Meydanı eski, Yalova	2927014	4065967	1	9
+Yalova Tatil Park - Tigem Kamp	"Dere Ağzı Mevkii Tigem Kampları Kamp 1, Merkez", Yalova	2923850	4065769	4	9
+Darıca Ülkün Yalçın Anadolu Lisesi	Özhan Sokak 13, Darıca	2937727	4078626	10	9
+Marsan Yedek Parça Yalıtım Otomotiv Petrol	Çilek Mah. Tırmıl San. Sit. Karş. 63128 Sok. No:5, Akdeniz	3466623	3683261	33	9
+Gumuscay Sehit Mehmet Yalcin Ilk ve Ortaokulu	Alaşehir	2864871	3836262	10	4
+Diş Hekimi Dr. Dt. Hazar Yaldız	Defterdar Yokuşu Sok. No:48, Beyoğlu	2898234	4103032	6	9
+Göztepe Prof.Dr. Süleyman Yalçın Şehir Hastanesi	Fahrettin kerim Gökay cad, Kadıköy	2907133	4098083	6	9
+YalÇIn ÖZel ÖĞRetİM Kursu Meram ŞUbe	Peri Sk. NO:2 D:105, Meram	3247202	3785353	10	9
+Dr. Tarik Yalcin Dogal Hayat Poliklinigi	Ceyhun Atuf Kansu Caddesi, 1370. Sk. No:12, Çankaya	3281704	3989895	6	9
+Yalova Serbest Muhasebeci ve Mali Müşavirler Odası	Cumhuriyet Cd. Karizma Alışveriş Merkezi NO:3/27, Yalova	2927045	4065792		9
+Yalova Calisma ve Is Kurumu Il Mudurlugu	İsmetpaşa Mah. Atatürk Bulvarı, İzmit Yolu Üzeri No:118, Yalova	2929640	4065874		9
+Şehit Şenay Aybüke Yalçın Fen Lisesi	641 Sk No:4, Kozluk	4150864	3817771	10	4
+Özel Yalova Huzur Evi ve Yaşlı Bakım Merkezi	Ali Şener Cd. No:37, Yalova	2925632	4064941	28	9
+Yalıpark	Derin Boğaz Ağzı Sk. No:9, Sinop	3514674	4202481	2	9
+YALI DÖNER	Gürsel Aksel Bulvarı 24, Karabağlar	2707443	3839448	1	9
+Yalı Restaurant	kocaorman mevki no 1 D:1, Didim	2742502	3747361	1	9
+Yalı Spor	Müze Bulvarı, Orta Mahalle, GF Blok No: 37, Efeler	2786096	3784636	33	9

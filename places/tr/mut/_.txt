@@ -1,0 +1,401 @@
+#3_53_80 3_57_82 3_52_76 3_52_77 3_53_77 3_53_76 3_61_73 3_65_79 3_52_80 3_51_80 3_55_82 3_53_79 3_58_82 3_53_78 3_61_75 3_57_80 3_86_76 3_55_79 3_61_77 3_52_79 3_53_81 3_70_77 3_59_80 3_86_81 3_53_82 3_54_82 3_80_75 3_52_81 3_53_83 3_82_79 3_56_73 3_55_73 3_57_73 3_71_74 3_59_72 3_70_74 3_65_75 3_59_78 3_58_81 3_65_80 3_64_75 3_58_73 3_64_72 3_63_81 3_68_75 3_79_74 3_58_72 3_60_72 3_62_73 3_54_75 3_66_78 3_60_75 3_63_73 3_64_73 3_66_73 3_65_72 3_69_73 3_60_80 3_67_72 3_73_82 3_67_73 3_68_72 3_68_73 3_66_74 3_54_83 3_54_76 3_66_80 3_60_81 3_54_74 3_54_73 3_54_77 3_58_75 3_57_81 3_54_79 3_54_80 3_62_82 3_54_78 3_71_77 3_55_74 3_74_79 3_55_75 3_55_76 3_68_76 3_62_81 3_55_77 3_56_75 3_72_82 3_55_78 3_56_78 3_56_74 3_57_76 3_55_80 3_57_77 3_56_76 3_57_78 3_57_75 3_56_80 3_55_81 3_56_79 3_54_81 3_57_79 3_58_80 3_70_73 3_77_74 3_56_82 3_81_82 3_61_74 3_79_82 3_55_83 3_59_81 3_64_82 3_60_79 3_78_77 3_70_84 3_59_77 3_59_74 3_58_74 3_60_74 3_63_75 3_63_74 3_59_75 3_58_77 3_60_76 3_70_79 3_64_83 3_59_79 3_58_79 3_61_79 3_62_76 3_60_78 3_64_77 3_68_74 3_69_74 3_65_77 3_66_76 3_67_76 3_69_75 3_73_75 3_69_76 3_69_77 3_70_76 3_74_74 3_71_73 3_67_77 3_68_78 3_69_79 3_67_79 3_60_82 3_59_82 3_61_81 3_61_80 3_63_80 3_66_79 3_67_81 3_68_81 3_69_80 3_69_81 3_71_81 3_61_82 3_63_82 3_65_82 3_68_82 3_67_82 3_71_72 3_72_72 3_72_73 3_73_72 3_72_74 3_73_80 3_72_76 3_72_77 3_71_83 3_73_81 3_74_80 3_75_81 3_81_77 3_70_81 3_74_82 3_74_76 3_66_82 3_68_83 3_75_73 3_75_74 3_76_73 3_76_76 3_75_76 3_76_75 3_77_77 3_78_75 3_81_74 3_78_79 3_81_75 3_79_77 3_74_81 3_76_81 3_82_75 3_67_83 3_66_83 3_70_83 3_80_77 3_77_79 3_78_81 3_78_80 3_79_79 3_79_81 3_75_82 3_80_82 3_81_81 3_82_81 3_82_82 3_76_80 3_82_74 3_83_76 3_83_77 3_84_76 3_84_80 3_86_78 3_86_79 3_87_79 3_88_79 3_86_77 3_83_82 3_87_75 3_83_81
+Konya Mutfağı	Fatih mahallesi 201 cadde, 4555. Sk. No:2 kat 1, Isparta	3054200	3778655	1	9
+Betül'ün Mutfağı	Hasan Efendi Caddesi, Hasan Efendi Cd 4/B, Datça	2768663	3672672	1	9
+Mutado Hotel	Gazi Bulvarı, 3927. Sk. No:6 D:1, Muratpaşa	3070090	3691255	4	9
+Mutfak Rapito	269. Sk, Güzelbahçe	2687549	3836718	1	4
+Mutlu Ocakbaşı	Kazakistan Cd. No:99, 06490, Çankaya	3282265	3992337	1	9
+Badem Mutfak	6446/1. Sk. No:8/A, Karşıyaka	2708908	3846732	10	4
+Mardin Mutfagi	Nazmi İlker Sk. No:5, Maltepe	2914129	4093749	1	9
+Muteber Meyhane	arpacılar sok no 6, Tire	2772395	3806871	1	9
+Pişi Mutfak	Ağabey Sk. No: 3/A, Kadıköy	2902512	4098461	1	9
+Mutlu Akvaryum	Akıncılar Mahallesi Akıncılar Caddesi No :3/ A, Selçuklu	3246568	3790268	33	9
+Otel Mütevelli	Cumhuriyet Cd. No:46, Kastamonu	3377618	4137723	4	9
+Melahat'ın Mutfağı	Anasu Sk. No:3, Sinop	3515754	4202131	2	9
+Tonic Bar ve Mutfak	Ata Cd. No:7, Fethiye	2913437	3657155		9
+VakıfBank Mut Şubesi	Atatürk Blv. No: 23A, Mut	3343799	3664485	12	9
+Royal Mut Otel	Hükümet Konağı Karşısı, Atatürk Blv. No:67 D:1, Mut	3344040	3664249	4	9
+Bodrum Mutfak Mobilya	Atatürk Bulvarı Yahya Çavuş Cad. No.4 Konacık, Bodrum	2738618	3704933	33	9
+MUTES Yazilim Evi	2084/8. Sk. no:39/A, Bayraklı	2717909	3846489		4
+Mutlu Erkek Kuaförü	Talatpaşa Cd. No:195 D:2, Kağıthane	2899538	4107923	33	9
+Yeşim Hanımın Mutfağı	Bodrum karayolu üzeri Kemkler mevkii Opet istasyon içi, Milas	2764689	3720719	1	9
+Müco Mutfak ve Kahve	Hasan Ercan Cd. No:23, Menteşe	2835909	3721394	1	9
+Gar Kahve & Mutfak	Cumhuriyet Cd. No:15, Bandırma	2796966	4035389	1	9
+Muradiye Osmanlı Mutfağı	2. Murat Cd. No:36, Osmangazi	2904693	4019127	1	9
+HAS Konya Mutfağı	Süvari Cd. No:21, Küçükçekmece	2880015	4100025	1	9
+Doci Boşnak Mutfağı	222. Cadde 3, Küçükçekmece	2878296	4104540	2	9
+Nalia Karadeniz Mutfağı	Halkalı Cd B Blok, No:130A, Bağcılar	2881489	4104551	1	9
+Nalia Karadeniz Mutfağı	Caddesi, Prof. Dr. Ali Nihat Tarlan Cd No:103, Ataşehir	2910690	4096745	1	9
+Nalia Karadeniz Mutfağı	Flora Park, Eşref Bitlis Blv. No:15, Pendik	2929396	4093767	1	9
+Nalia Karadeniz Mutfağı	Menderes Blv. No:57/1D İç Kapı No:1, Rize	4051886	4102891	1	9
+Pirpirim Gaziantep Mutfağı	Tercüman Sitesi, Zeytinburnu	2890878	4101323	1	9
+BKM Mutfak Uniq	Maslak Ayazağa Caddesi 4C, Sarıyer	2900762	4110915		9
+Murat Mutlu Restoran	Adana Çevre Yolu Cd. NO:128A, Karatay	3254463	3785329	1	9
+Muttalip Atatürk İlkokulu	Orta Mh. Cumhuriyet Cd. Pk:26555 Tepebaşı/eskişehir	3054765	3983568	10	9
+Mutlu Çocuk Anaokulu	Ayşe Çavuş Caddesi, Kavisli Sk. No:31/A, Kadıköy	2908672	4096553	10	9
+Esat Mutlu Lokantası	Esat Cd. No:125 D:B, Çankaya	3286702	3990637	1	9
+Tepeli Konya Mutfagi	D-100 Güney Yanyolu No:12, Kartal	2921639	4090237	1	9
+Çolaklar Deniz Mutfağı	Kılıç Cd. No:46, Tuzla	2930361	4081556	1	9
+Mecitin Antakya Mutfağı	Şemsettin Günaltay Cd. no 175, Kadıköy	2908062	4097477	1	9
+Nevazen Türk Mutfağı	301. Sokak No:13, Ümraniye	2916399	4100134	1	9
+Mia Mutfak&Izgara	Serdivan	3037714	4076696	1	4
+Mutfak Sanatları Merkezi	Zübeyde Hanım Blv. No:39, Şehitkamil	3735124	3706429	1	9
+Omaç Gaziantep Mutfağı	Bozağa Sk. No:14/1, Şehitkamil	3738292	3706433	1	9
+Mutlular Oto Ekspertiz	Dolunay Mahallesi 15.Sokak, Büyük Sanayi Sitesi No:12/14, Fatsa	3745116	4107029	27	9
+Tablacı Güney-Doğu Mutfağı	Demir Lavida, Alkent 2000 Mah. Hadımköy Yolu, Doğa Evler No:149 D:1A, Büyükçekmece	2862247	4107359	1	9
+Jash Balık • Herman’ın Mutfağı	Alsancak Caddesi 27, Adalar	2905488	4091103	1	9
+Gözde Kebap Gaziantep Mutfağı	İzzettin Çalışlar Cd. no 30/A, Bahçelievler	2887062	4100171	1	9
+Mylos Ayvalik Cunda Mutfagi	Acıbadem Cd. Hukukçular Sitesi Çarşısı Blok 140/I, Kadıköy	2904627	4100548	1	9
+Boğazköy Veysel Mutlu Ortaokulu	Boğazköy Köyü, Bucak	3050266	3726613	10	9
+Chef's Table Mutfak Akademisi	AOS 54. Sokak 11, Sarıyer	2902311	4111801	10	9
+Faralya Mutfak Kahvaltı Kafe	Hoşnudiye Mahallesi Kızılcıklı Mahmut Pehlivan Cad, Altın Sk. no: 9/A, Tepebaşı	3051107	3977749	1	9
+Paşam İşkembe ve Türk Mutfağı	Dikmen Cd No:259 D:f, Çankaya	3283895	3988016	1	9
+Öncü Endüstriyel Mutfak Malzemeleri	Alemdağ Cd No:512, Ümraniye	2912621	4102097	33	9
+Özgül Endüstriyel Mutfak ve Otel Ekipmanları	Şehit Er Serkan Altınkaynak cad No:1/B, Kuşadası	2725896	3784686	33	9
+Zehra'nın Mutfağı Kahvaltı-Gözleme-Yemek	Moil Sel-Ra Petrol, Kafacakaplancık Mahallesi 272, Yatağan	2814764	3739537	1	9
+Alsancak Unlu Mamuller Mutfak Balıkesir	Teknik Lise Caddesi 100, Altıeylül	2789694	3963153	33	9
+AL HAYAAL (Geleneksel Mardin Mutfağı)	kasım tugmaner camii, 1. cadde, karşısı No:242, Artuklu	4073829	3731329	1	9
+Özel Mutlu Gelişim Özel Eğitim Rehabilitasyon Merkezi	Kazım Karabekir Caddesi 11, Alaşehir	2850384	3835540	10	9
+Yaşar USTA ET DÖNER , KAVURMA , BEĞENMEDİĞİNİZ YEMEK OLURSA MUTLAKA DEĞİŞTİRELİM	Binali Yıldırım Cd. No : 4/B, Refahiye	3876811	3989996	1	9
+Mutfakkitap	Erdemler Sokak 1/1E, Kadıköy	2902639	4099169	1	9
+Mutlukent	Yenikent Mahallesi Mutlukent Konutları, Gebze	2942057	4082973	20	9
+Mutfakkoz	Kaya Sultan Sokağı No:27-B, Kadıköy	2909116	4096590	1	9
+Aqua Mutfak	Çanakkale	2636559	4009663	2	4
+Konya Mutfağı	23 Nisan Mahallesi 75. Yıl Bulvarı Rızvanoğlu Paçacı İş Merkezi No:, Nilüfer	2895108	4022099	1	9
+Mutlu Optik	Sivas Blv. 24/1, Melikgazi	3549646	3872311	33	9
+Antik Mutfak	Şht. Emniyet Müdürü Ertan Nezihini Turan Cd. No:38, Edirne	2657054	4166521	3	9
+Dudu Mutfak	Süleyman Sandıkçı Sk. No:1/3, Kaş	2964234	3619872	1	9
+Mutaş İnşaat A.Ş.	5070. Sk. No:6, Kepez	3064493	3693165		4
+Hotel Mutlu	1078. Sk. No:3, Fethiye	2911043	3665852	4	4
+Mutlu Emlak	Soğuksu Mahallesi 300. Sokak Salih Köle Apt, D:11/A, Muratpaşa	3067883	3689919		9
+Mutlu DÖNer ®	Güvenlik Cd. 59/A, Çankaya	3285315	3990403	1	9
+Mut Öğretmenevi	Sıtkı Soylu Sk. no:2, Mut	3343993	3663742	4	9
+Muteber Ocakbaşı	Adnan Menderes Blv. No:33110, Yenişehir	3460791	3678147	1	9
+Mutlu Otomotiv	419. Sk. No:21, Bornova	2718391	3844729	33	4
+Galiptos Mutfak	Şendoğan Cd, Bodrum	2731963	3712148	1	9
+Mutlu Ocakbaşı	171. Sokak 19, Menemen	2703834	3854467	1	9
+Mutfak By Nazlı	153. Sk, Menemen	2703810	3854820	1	4
+Mutfağım Restoran	Camiatik Mahallesi 14 Kasım Caddesi Beyaz Köşk Apartmanı Altı No:94, Malkara	2689889	4089037	1	9
+Osmanlı Mutfağı	Otagar Tesisleri Üstü, Atatürk Blv, Malkara	2690827	4089130	1	9
+Osmanlı Mutfağı	Yeni Sanayi Sitesi Sosyal Tesisleri, Malkara	2692615	4088452	1	9
+Nosta Mutfak	1382. Sk. Gül Sokak No:31/A, Konak	2714165	3843114	1	9
+Mutfak Girit	1388. Sk. 10A, Konak	2714206	3843319	1	4
+Martı Mutfak	Tümen Cd. No: 6, Şehzadeler	2743351	3861792	2	9
+Fakülte Mutfak	No:18, Efeler	2785741	3785394	1	4
+Mutfak Kafe	Eğitimciler Cd. No:145 D:A, Nilüfer	2897898	4020122	1	9
+Mutlular Pastanesi	Hürriyet Caddesi No:26, Beylikdüzü	2866607	4100346	33	9
+Kayseri Mutfağı	Beylikdüzü	2865906	4100965	1	4
+Kayseri Mutfağı	Küçükyalı, Siteler Yolu No:28 No:1 B2-272, Maltepe	2912070	4095232	1	9
+Sevgi Mutfağı	Hasan Saka Caddesi 22D, Ortahisar	3970262	4100274	1	9
+Mutluluk Kat	Cefa Sk. No:4/A, Çerkezköy	2799885	4129296	33	9
+Mutlusan Electricity	Ikitelli Organize Sanayi Bölgesi Mah.,Enkoop Cad. No:7, Başakşehir	2879589	4110255		9
+Mersan Mutfak	Fazıl Paşa Cd Fazıl Paşa Sanayi Sitesi No: 12/31-32, Zeytinburnu	2891205	4102327		9
+Zeynep'in Mutfağı	Atabey Sk. No:2-A, Odunpazarı	3049438	3975334	1	9
+Bereket Mutfak	Kumral Sk. No:1, Kağıthane	2896962	4109161	2	9
+Nevale Mutfak	Mecit Ali Sk. No:12/A, Beşiktaş	2900365	4104534	1	9
+Mutlu Dişler	Akkavak Sok. No:13, Şişli	2899254	4105167	6	9
+Loft Mutfak	Leventloft, Büyükdere Caddesi 201, Şişli	2901030	4108088	1	9
+Şinas Mutfak	Maden Mh. Kilyos Cd, Gediz Sk. No:3, Sarıyer	2904204	4118624	3	9
+Aliya Mutfak	Çünür Mahallesi, Süleyman Demirel Üniversitesi Doğu Yerleşkesi 102., Isparta	3053478	3783022	1	9
+MutfakS Restaurant	Gülsarayı Sk. No:21, Selçuklu	3249204	3798325	1	9
+Mutlu Tohum	406 Nolu Sokak 8, Selçuklu	3259945	3797293	3	9
+Oz Mutlu	Alan Sk. No:3/A, Etimesgut	3266769	3994710	1	9
+Tatar Mutfağı	Esertepe Cd. No:26 a, Gölbaşı	3270193	3981546	1	9
+Şefin Mutfağı	Bahar Sokağı No:12, Maltepe	2910398	4095101	1	9
+Gökçen Mutfakta	Cemal Gürsel Cd. 131 B, Gölbaşı	3282621	3978589	1	9
+Mutlu Firin	Şht. Yzb. Levent Çetinkaya Sk. No:13/A, Kocasinan	3552741	3873427	33	9
+Pizzabulls Mutlukent	Veysel Karani Cd. No:84/A, Çayırova	2941312	4082735	1	9
+Şirin mutfak	Ural Sokak 25A, Maltepe	2914876	4092915	1	9
+Amaseia Mutfagi	Hazeranlar Sk. No:3, Amasya	3583027	4065231	1	9
+Mutlu Antika	Paşa Cd. 58 / B, İzmit	2996490	4076703	33	9
+Mutlu Melemen	Çakallı Mevki, Samsun Ankara Karayolu 35.Km, Kavak	3612094	4113960	1	9
+Şahinoğlu Mutfak	Çarşamba Cd. No:34, Terme	3696943	4121048	33	9
+Mutlu Makarna	2.Org.San.Bölgesi, Vali Muammer Güler Blv No:44, Gaziantep	3730926	3717103		9
+Elaziz Mutfağı	şehit idris dogan cad.(ahmet aytar meydanı), Elazığ	3921426	3867472	1	9
+Çeşka Anne Mutfagi	3042. Sk. No:9, Çeşme	2630607	3832774	1	4
+Sempati Türk Mutfağı	Uzun carsı gürsoy sokak no 11, Kaş	2964193	3619950	1	9
+Muti Diving Center	Andifli mahallesi iskele caddesi, Liman Sk, Kaş	2964185	3619713		9
+Atu Mutfak Atolyesi	Çatalköprü Cd. Uysal İş Hanı No:12/101, Muratpaşa	3070336	3689447	10	9
+osmanlı türk mutfağı	Altınova Cd. deepo avm, Kepez	3078394	3692197	1	9
+Mut Çınaraltı Parkı	Cumhuriyet Cd. No:19, Mut	3343649	3664518	20	9
+Ekincioğlu Pastanesi Mut	Orman İşletme Sk, Mut	3343991	3664267	33	9
+Mut Deveci Otel	Doğancı Mahallesi Atatürk Bulvarı mut mersin	3343929	3664323	4	9
+Semazen Konya Mutfağı	İstiklal Cd. no:2, Kırklareli	2721904	4173265	1	9
+Mutlu Apart Otel	4. Sk. NO: 2/A, Didim	2727603	3735779	4	4
+İstanbul Mutfak Mobilya	Muğla Bodrum Yolu	2730035	3703093	33	9
+A Mutfak Mobilya	Cumhuriyet Bulvarı No:341, Bodrum	2730770	3703647	33	9
+İncir Ege Mutfağı	133. Sk. No:3A, Buca	2716813	3838536	1	4
+Mutlu Çocuk Dünyası	1286. Sk. No:15, Menemen	2708106	3860120	2	4
+Fafuly Karadeniz Mutfağı	Cevdet Bilsay Caddesi 13B, Karşıyaka	2712628	3846547	1	9
+Arascan Türk Mutfağı	1471. Sk. Kenet Sitesi No: 5/A, Konak	2714451	3843982	1	9
+Pilita Karadeniz Mutfağı	1593/1. Sk. No:2 D:B, Bayraklı	2717993	3845171	1	4
+Cici Şirince Mutfağı	Şirince Köyü, Selçuk	2743309	3794299	1	9
+Mütevelli Düğün Salonu	Unnamed Rd, Saruhanlı	2758280	3868275		9
+Tadım Türk Mutfağı	Paşaalanı Mahallesi Sevgi Hastanesi karşısı, Karesi	2790891	3966372	1	9
+Mutlu An Fotoğrafçısı	Mahallesi, Kaşif Acar Cd. No:34 Kat 1, Bandırma	2797248	4035387		9
+Fmd Mutfak Mobilya	Yeni Sanayi Sitesi 1. Blok No:12, D:B, Susurluk	2816785	3990978	33	9
+Passan Mutfak Sanayii	Takunyacılar Sk, Osmangazi	2906328	4019381	1	9
+Mutlukent çay bahçesi	Atatürk Blv. No:23, Süleymanpaşa	2751806	4097580	2	9
+Gaşık Konya Mutfağı	Mimarsinan Merkez Mahallesi, E5 üzeri Londra Asfaltı No:70, E-5, Büyükçekmece	2855101	4101541	1	9
+Doyum mutfak lokantası	Dr. Tevfik Sağlam Cd No:17, Bakırköy	2886806	4099315	1	9
+Nasyonel Endüstriyel Mutfak	Ali Osman Çelebi Blv. NO=8 D:1A, Çorlu	2778621	4116122	1	9
+Eurofaz Endüstriyel Mutfak	21. Sk. İstoç Ticaret Merkezi , 28. Ada No: 91, Bağcılar	2881952	4106781	1	9
+ALFA mutfak malzemeleri	2444 Sk. Bağcılar	2882247	4106929	4	9
+Maşa Gaziantep Mutfağı	Kartaltepe Mah. İncirli Cad, Ülkü Sk. No: 2, Bakırköy	2887212	4098852	1	9
+Kekik Ege Mutfağı	Kuşdili Caddesi Karadut Sokak No:28, Kadıköy	2903064	4099007	1	9
+Avliya Boşnak Mutfağı	Avasköy Yolu Cd. 83/A, Bayrampaşa	2889030	4105977	1	9
+BKM Mutfak Sahne	Sinanpaşa Mah Has Fırın Cad, Kazan Sk. No:3, Beşiktaş	2900574	4104317		9
+Mutlu Ağaç Anaokulu	Ak Zambak Sk. No:7, Sarıyer	2901682	4120647	10	9
+Nezih Konya Mutfağı	Aziziye Cd. No:24, Karatay	3250153	3787114	1	9
+Mutlu Hukuk Bürosu	Yapı Kredi Bankası Üstü, İsmet Paşa Cd. No:30, Karaman	3321503	3718314		9
+Mutfak Cafe ve Restoran	Derecik Sk. No:25/A, Uşak	2940781	3867654	2	9
+Guru Anadolu Mutfağı	1341. Sk. No:14, Afyonkarahisar	3050338	3877946	1	4
+Yoresel Turk Mutfagi	1459. Cd. 2/A, Çankaya	3280488	3989446	1	4
+Mutlu Günler Fırını	Şht. Mehmet Çavuş Sk. No:13, Etimesgut	3265350	3997166	2	9
+Şeker Anadolu Mutfağı	Karanfil Sk. No:59, Çankaya	3285596	3991549	1	9
+Kulu Konya Mutfagi	Ankara Caddesi 2098C, Kulu	3307376	3909228	1	9
+Mutlu Kayalar Lokantasi	16 Lale Apt 15 Akay Cad, Bakanlıklar, Çankaya	3285746	3991343	1	9
+Tarihi Mutfak Lokantası	Mithatpaşa Cd. No:64 D:B, Çankaya	3285956	3991883	1	9
+Çelebi Endüstriyel Mutfak	Dalbastı Sk. No:1A, Yıldırım	2910049	4019327		9
+Zafer Türk Mutfağı	Adnan Menderes Bulvarı Adliye Sarayı Karşısı, Yozgat	3479745	3981831	1	9
+Maide Türk Mutfağı	13. Cd. No:1, Tuzla	2940721	4088153	1	4
+Uzay Mutfak Banyo	Çiçek sepeti yanı, 1207. Sk. No:13 /B, Gebze	2943481	4079562	33	9
+Mutlukent Montessori Anaokulu	2426. Sk No:7, Gebze	2941831	4082113	10	4
+Muhlama Karadeniz Mutfağı	Şerifali Cd. No:60/A, Ataşehir	2912427	4098320	1	9
+Elifce Şirin Mutfak	23 Nisan Cd. No:170, Ümraniye	2910800	4100858	1	9
+Hanegan Türk Mutfağı	Millet Bahçesi, Ümraniye	2911823	4104226	1	9
+Mutlu Dügün Sarayı	Şoförler Odası Üst Katı, Sakarya Cd, Erenler	3041503	4075492		9
+Sisore Karadeniz Mutfağı	Orhan Veli Kanık Cd. No:84, Beykoz	2908906	4109455	1	9
+Kaefdecor Mutfak Banyo	Reşadiye Cd. No:26/B, Çekmeköy	2923978	4104987	33	9
+Limos Cafe Mutfak	Şht. Hakan Turan Cd. No:5 A, Keçiören	3286161	3999783	2	9
+Mizuna Kafe Mutfak	Karaseller Sk. No:33, Devrek	3195356	4122060	1	9
+Kelebek Mobilya Mutfak	Atatürk Blv. No:69, Düzce	3116393	4084405	33	9
+Antakya Hatay Mutfağı	32057. Sk. no:12/B, Onikişubat	3686343	3758876	1	4
+Yesemek Gaziantep Mutfağı	Hamdi Kutlar Cd. No:51/1-B, Şahinbey	3738536	3706329	1	9
+Pîya Mutfak&Cafe	249. Sokak 25, Kayapınar	4017904	3794498	2	9
+Esra'nın Mutfağı / Sinop	Okullar Cd. Valilk İş Geliştirme Merkezi 34/46 Kat:2 No:21, Sinop	3515722	4202848	1	9
+Kafkas Endüstriyel Mutfak	Ömer Nasuhi Bilmen Mah. 1, İstanbul Kapı Cd. No:28/A, Yakutiye	4126339	3991186		9
+Sini Türk Mutfağı	Mng Avm, Terminal Cd, Yakutiye	4125068	3991252	1	9
+GÜRBÜZLER Ahşap Hazır Mutfak	737. Sk. no:34, Fethiye	2913562	3663812	33	4
+Mutlu Rent A Car	Alizeybek Apartmanı, Burhanettin Onat Caddesi, 1387. Sk. No:19/a, Muratpaşa	3071721	3687839		9
+Mut Grand Taş Otel	KARŞIYAKA MAH.MUSTAFA KEMAL BLV.NO:121 /MERSİNKARŞIYAKA MAH.MUSTAFA, Mut	3342433	3665315	4	9
+Mut Endüstri Meslek Lisesi	İkizler Cd. No:1, Mut	3343559	3665019	10	9
+Mut Halk Egitim Merkezi	Meydan Mahallesi, Mut	3343841	3664682		9
+Mutlu Dunya Cocuk Evi	5349. Sk. No:11, Yunusemre	2738319	3861485	10	4
+Pidem 59 Konya Mutfağı	Atatürk Blv. A Blok No:158 D:1, Süleymanpaşa	2749016	4096119	1	9
+Rıza Yıldız Türk Mutfağı	Ertuğrul Cd, Nilüfer	2894890	4020863	1	9
+Mutfağım Konya Pide Tekirdag	Tepe Başı Caddesi 18, Süleymanpaşa	2756642	4098704	1	9
+Enderun Osmanli Turk Mutfagi	Barış Mahallesi Migros Yanı Total Petrol Arkası Keleşoğlu Plaza Altı, Beylikdüzü	2866016	4100507	1	9
+Beylikdüzü Mutlu Çocuklar Anaokulu	Çiftlik Cd. Anaokulu No:56/1, Beylikdüzü	2864604	4099635	10	9
+Chef's Istanbul Mutfak Atölyesi	Süren Apartmanı, Mete Cd. No:8 Kat 3 Daire 9, Beyoğlu	2898776	4103732	1	9
+Necati Akar Türk Mutfağı	Fatih mahallesi mehmet akif ersoy caddesi ege apartmanı altı no 8, Kütahya	2999710	3941515	1	9
+Mutluköy Sitesi Yürüyüş Parkı	Çankaya	3270608	3989578	20	4
+Bizim Ev Türk Mutfağı	CEMALPAŞA MAHALLESİ TOROS CADDESİ GALLERİA ALT GEÇİT YANI YONCESET, Seyhan	3533265	3700250	1	9
+Baba Ocağı Türk Mutfağı	Adnan Menderes Blv. No:42, Yozgat	3480682	3982074	1	9
+Mutlu Aydınlı Düğün Salonu	Nihavent Sokak 1, Tuzla	2933067	4087105		9
+Karakus Endustriyel Mutfak Ekipmanlari	Plevne Caddesi 78B, Mamak	3288607	3994238	33	9
+Mutlu Lastik - Lastikpark Performans	Prof. Dr. Ali Nihat Tarlan Cd No:91-A, Kadıköy	2910299	4096230	28	9
+Çırağan Teras Mekan Mutlukent	Veysel Karani Cd. No:150 Kat:2, Çayırova	2941538	4082174		9
+Suat Usta Tantuni Mutlukent	Serdem Evler, 2407. Sk. 17E D:24 B Blok, Çayırova	2941474	4082806	3	9
+1999 Atasehir Esinin Mutfagi	Atatürk Mahallesi, Mozaik Çarşı Avm, Turgut Özal Blv, Ataşehir	2913552	4098979	1	9
+Özel Mutlu Arı Anaokulu	Günbatımı Sokak 16, Ümraniye	2917071	4102520	10	9
+Bitlis Mutki Çatalsöğüt Derneği	İnanç Sk. 41/1, Maltepe	2914941	4094162		9
+Bolu Mengen Turk Mutfagi	Elmalık Mevkii Ankara İstanbul Otoyolu 227. Km. Highway Outlet D:Zd85, Bolu	3146583	4072283	1	9
+Muti Copy Center Kırtasiye	Ptt Sk. no:11/A, Tekkeköy	3645538	4122184		9
+Modisan Mutfak Orman Ürünleri Ltd Şti	Niksar Sanayi Sitesi, Bosna Cad No: 547	3691467	4058911	33	9
+Şehit Cemal Mutlu İlkokulu	Okul Cd. 9. Sk. 6a, Ünye	3728045	4111816	10	9
+Leyli Muse Mutfak restoran	Şar mahallesi 239.bademci sokak no:17 Cumhuriyet meydanı 239.bademci, Artuklu	4073441	3731369	1	9
+Han Mutfak Sanatları Restaurant	1.Cadde Şar Mah. No:351 Şahkulubey Konağı Karşısı Şahım Pasajı, Artuklu	4073653	3731349	1	9
+Madame Mutlu Cafe & Bistro	Düzköy	3942569	4087374	2	4
+Hakki Akyuz Mutfak Esyalari	Semerciler Cd. No:44/A, Ortahisar	3972486	4100738	33	9
+Türkiye İş Bankası Mut Mersin Şubesi	Prof. Hüseyin Gezer Cd. No:1, Mut	3343705	3664553	12	9
+Ada Plus+ Endüstriyel Mutfak Ekipmanları	Hacıfeyzullah Mahallesi İnönü Caddesi Öztaş Plaza No:38, Kuşadası	2726057	3785258	33	9
+Dennas Mutfak Restaurant Ev Yemekleri	Cumhuriyet mah. Demiroğlu sok. Küçükler iş merkezi D:No : 6/A, Kuşadası	2726337	3785777	1	9
+Mutfak Yapım Dijital Reklam Ajansı	Ali Çetinkaya Blv Uğur Apt No:58 K:6 D:13, Konak	2714800	3843327		9
+Alsancak Unlu Mamuller Mutfak Manisa	Hükümet Caddesi 71, Şehzadeler	2743334	3861470	33	9
+Mutlu Patiler Kedi Köpek Oteli	Ulusoy Sk. No:6, Nilüfer	2891947	4019128	33	9
+BKM Mutfak Comedy Club Kadıköy	Kadife Sokak 27, Kadıköy	2902672	4098645	1	9
+Mutlucan Otomotiv Akademi Eğitim ve Danışmanlık	Cumhuriyet Mahallesi Arabayolu Caddesi No: 120 / A - Sarıyer	2902082	4111950	33	9
+Şükran Hanım Mutfağı (KONYA/MERAM)	Meram	3246234	3786806	1	4
+Dessoni Mutfak ve Banyo Cayyolu Magazasi	Şht. Eren Bülbül Cad. 4912 sok No: 1/3, Çankaya	3267513	3985962	33	9
+MUTLU SPOR GIYIM (merkez/KARABÜK)	Albay Karaoğlanoğlu Caddesi 36, Karabük	3261829	4119580	33	9
+Şehit Pilot Üstegmen Erdem Mut Ortaokulu	2779. Sk, Burhaniye	2696512	3950650	10	4
+Özel Mutlu Özel Eğitim Rehabilitasyon Merkezi	Celal Atik Cd. No:65, Bandırma	2798767	4034991	10	9
+Ayyapı Mutfak ve Banyo Dekorasyon Mimarlık Mühendislik Ltd. Şti.	Ibrahim Cengiz Cd. 38 B, Merkezefendi	2905178	3774807	33	9
+King House Dünya Mutfağı :Kadıköy Restaurant	Nazmibey Sokak 1, Kadıköy	2902803	4098815	1	9
+Mosse Koleji - Özel Mutlu İlkokulu/Ortaokulu	Etimesgut Blv. No:76 D:1	3264725	3990611	10	9
+YağlaMantı (Geleneksel Kayseri Mutfağı) Yağlama ve Mantı	Mehmet Akif Ersoy Cd. 26/D, Talas	3555298	3870154	1	9
+Engin Ticaret Mutlu Akü & Oto Klima Servisi	601. Sk, Salihli	2813855	3849039	33	4
+Özel Mutluluğun Adresi Özel Eğitim ve Rehabilitasyon Merkezi	Şirin Sk. No:58, Sarıyer	2904709	4110284	10	9
+Mutlucan Özel Öğrenme Güçlüğü Destek Eğitim Merkezi	Şehit Cemalettin Caddesi 57, Altındağ	3287434	3995905		9
+Erva Mutlu Yuzler Ozel Egitim ve Rehabilitasyon Merkezi	Çiftlik mah.Atatürk Bulvarı.325, Gölcük karayolu üzeri	2984614	4070884	10	9
+MUTLUMAR	1702. Sokak 42A, Bornova	2723627	3844777	18	9
+Mutahitoglu	Kasinhani Kasabası Shell Petrol Karşısı, Meram	3258126	3769267		9
+Mutlucity	Cumhuriyet Bulvarı 4, Pendik	2929996	4093052	32	9
+Mutlu Balik	Ildır Köyü No:4, Çeşme	2647560	3838409	1	9
+Konya Mutfağı	Şht. Yusuf Ertürk Sk. No:20/1, Çanakkale	2640186	4009680	1	9
+Mutlu Emlak	90454.SOKAK ESNAF SİTESİ ARKASI NO 5:F, Ereğli	3404989	3751031		9
+Gülümseyen Mutfak	Toroslar Cd. SAADET APT D:84 B, Muratpaşa	3067076	3689708	1	9
+Nerminin Mutfağı	1988. Sk. 10/A, Muratpaşa	3075659	3685379	1	4
+Mutlu Döner	36 Z/1, İsmaıl Ogan Cd, Aksu	3084577	3695014	2	9
+Canan'ın Mutfağı	Cengiz Topel Cd. Tankut Apartmanı No:5 A, Akdeniz	3462244	3678949	1	9
+Mutfak Bahcesi	4114. Sk. Çarşı Plaza No: 49/18, Akdeniz	3461368	3679341	1	9
+Mutlu Kasap	Cengiz Topel Cd. Atay Sitesi altı b blok, Mezitli	3454228	3675075	33	9
+Girit Mutfagi	38. Sk. No:24/B, Konak	2708222	3839675	1	4
+Ömür Mutfak	85. Sk, Bodrum	2737593	3712797	1	4
+Pitahaya Mutfak	Liman Cd. No:71, Bodrum	2737644	3712942	1	9
+TOZAN Muteahhitlik Ltd Sti	Hürriyet Caddesi 26B, Saruhanlı	2756983	3873359		9
+Mütevelli Belediyesi	Cumhuriyet Meydanı 8, Saruhanlı	2758266	3868239		9
+Çine Mutaflar	Mutaflar Mahallesi Çine	2808691	3761328	25	9
+MUTSO Zeytinpark	800. Sk. No:2/1, Yatağan	2815714	3734424	33	4
+Mutaf Ambarı	Yaylada Arkası, Altıeylül	2790852	3965736		9
+Tolganin Mutfagi	18 Eylül Cd No:14/B, Erdek	2779156	4039643	33	9
+Mut Palas	110 SOKAK NO:4, Susurluk	2816246	3991624		9
+Mütareke İlkokulu	No:7 16940, Marmara Cd, Mudanya	2891329	4035602	10	9
+MutluNet Bilişim	13. Çakmak Sokak 5A, Osmangazi	2906288	4019413	33	9
+Mutlu Kuyumculuk	Tevfikiye Cd. No:31, Meram	3249963	3787055	33	9
+Keyfim Mutfak	İzmir Yolu Cd Nilpark AVM, Nilüfer	2899311	4021314	1	9
+Kayseri Mutfagı	Ankamall, Mevlana Bulvarı 2, Yenimahalle	3283110	3995036	1	9
+Koyum Mutfak	Ferhatpaşa Ataturk Cad. Elit Sitesi A Blok No: 5, D:F, Çatalca	2846142	4114283	1	9
+Neseli Mutfak	Tulumoğlu Sk, Gökçebey	3214352	4130432	1	9
+Mutluluk Noktası	Bayram Yeri Sk. No:16, 34440, Beyoğlu	2896948	4103488	2	9
+Mutlu Sünnet	Akbank Karşısı, Fahri Korutürk Cd. No: 16, Eyüpsultan	2893107	4104904	6	9
+Tasarımhane Mutfak	Maslak, aos 33 sok no:1376, 33. Sk, Sarıyer	2902021	4111947	1	9
+Dut Mutfaksever	6017. Sk. No:6/A, Pamukkale	2908783	3774421	3	4
+Akdeniz Mutfagi	1599. Cad. Bilkent Otel No:6, Çankaya	3276300	3987511	1	9
+Nish Mutfak	Orgeneral Kıvrıkoğlu Caddesi 71/2A, Tepebaşı	3044257	3979517	33	9
+Dama mutfak	Yayla Sk. No:3 no4 kat daire 22, Çankaya	3284740	3992384	1	9
+Muteber Pide	Namık Kemal Cd. No:36, Pendik	2923492	4087842	1	9
+Mutlukent Çiçekçilik	Veysel Karani Cd. No:80/A, Çayırova	2941309	4082750	33	9
+Ayşegül MUT	Alemdağ Cd, Çeşme Sk. No: 3/A Kat: 5, Ümraniye	2909097	4102530	33	9
+Sirke Mutfak	Başyurt Sokak No:2, İstanbul	2933401	4098810	1	9
+Mutlu Balıkçılık	Bağdat Cd. No:185 D:A, İzmit	2995105	4076733	33	9
+Leydi Mutfak	Şabanoğluosb Mahallesi, Vali Mehmet Erdoğan Cebeci Bulv. No:32, D:1, Tekkeköy	3642764	4123857	1	9
+Viva Mutfak	Çarşamba Cd, Terme	3696891	4121056	33	9
+Çağsa Mutfak	52075. Sk, Şehitkamil	3736599	3707541	1	4
+Gazi Mutfak Ltd Şti	60023. Cadde, Şehitkamil	3743353	3708650	2	9
+Neşve Mutfak	Merkez, Güney Çevreyolu Cd, Yeşilyurt	3826264	3834449	1	9
+Vodafone M-M Mutlu	İsmet Paşa Cd. No: 61/A, Altınordu	3788789	4098033		9
+Gelibolu Osmanlı Mutfağı	Atatürk Cd. No:34, Gelibolu	2667279	4040657	1	9
+Lal Girit Mutfağı	Ayvalık Cd. No:20	2665796	3933268	1	9
+Mutlu Orman Apart	Küçükköy, 10410 Ayvalık/Balıkesir	2664451	3926806		9
+Feraye Mutfak Ayvalık	Cumhuriyet Cd. 7/A, Ayvalık	2669323	3931919	1	9
+Ertürk Endüstriyel Mutfak	150 Evler Mahallesi izmir Çanakkale Asfaltı, yeni garaj karşısı No: 15, Ayvalık	2671723	3931042	1	9
+Çınar Mutfak Dekorasyon	Karaağaç Çeşme Sk. No:277, Keşan	2662504	4086305	33	9
+Mutlu Yapı Market	Mahallesi, Efes Bulvarı No 78/1, Keşan	2662179	4084732	33	9
+Fethiye Ilce Mutfulugu	Atatürk Cd. No:72, Fethiye	2911425	3662182	9	9
+mut tapu müdürlüğü	Karacaoğlan Cd. No:11, Mut	3343943	3664186		9
+Mut Kozlar Yaylası	Kozlar Yaylası, Mut	3351012	3673545		9
+Çayeli Karadeniz Mutfağı	İstasyonaltı Mahallesi 8229/1 Sokak A BLOK 17-B, Çiğli	2705358	3848765	1	9
+Roka Mutfak Atölyesi	35540, 6345. Sk. No:5, Karşıyaka	2709393	3845934	10	4
+Egeli Endüstriyel Mutfak	4026. Sk. No:36 D:B, Karabağlar	2713271	3837686	2	4
+Kırkağaç Mobilya & Mutfak	Edremit Caddesi 40, İvrindi	2748421	3958263	33	9
+Çetin Mutfak Mobilya	64 No'lu Sokak No:15, Mustafakemalpaşa	2838516	4003116	33	9
+Ceylanlar Mutfak Mobilya	Gümüşpala, eski londra asfalti caddesi no 126/B, Avcılar	2873507	4097864	33	9
+Doci Boşnak Mutfağı	222. Cadde 3, Küçükçekmece	2878869	4104928	2	9
+Ziyafe Kayseri Mutfağı	Tuzla	2935056	4091956	1	4
+Tibet Mutfak Eşyaları	Siyavuşpaşa Sok. no:8/1, Fatih	2896609	4101530	33	9
+Sonay Mutlu Kindergarten	2510. Sk. No:76 D:2 Kat 1, Sultangazi	2886942	4111362	10	9
+Kayseri Mutfağı Beylerbeyi	Ziraat Bankası, Abdullahağa Caddesi 2, Üsküdar	2904420	4104367	1	9
+Mutfak Sanatları Akademisi	Maslak Meydan Sk. No: 1 No:123-134, 136, Sarıyer	2902066	4110981	10	9
+Murat Mutlu Restoran	Adana Çevre Yolu Cd. No: 138/A, Karatay	3254373	3785002	1	9
+Rabia Mutlu Kuaför	Ece Mah, Sandıklı	3026708	3845947	33	9
+Mutfak Cafe&Bistro	Mükerrem Sarol Cd, Gediz	2939348	3898927	2	9
+Mutlu Optik 1	Hoşnudiye Kızılcıklı M. Pehlivan Caddesi, Tepebaşı	3051387	3977851	33	9
+Kaktüs Mutfak Coffee	kuşçu mahallesi iplikçi sokak no:4B Rüştü Bey işhanı, Akşehir	3141309	3835814	2	9
+Chef Ali Mutlu	Ebru Sokak 18C, Selçuklu	3252380	3797926	33	9
+Mutlu Pide Kebap	Ümit Mah 2432.cad, 2496. Sk No:1/f, Çankaya	3270134	3989586	1	9
+Kardeşler Uygur Mutfağı	Bankacı Sokak 3A, Çankaya	3285938	3991505	1	9
+Mutlu Günler Fırını	Yukarı Öveçler Mahallesi Lizbon Caddesi, 1277. Sk. 11/A, Çankaya	3282188	3988491	33	9
+Siyez Türk Mutfağı	Mahallesi, 1324. Cd. No:18 D:2B, Çankaya	3282531	3989168	1	9
+Konya Mutlu Lokantası	Sümer-1 Sk. No:7/22, Çankaya	3285201	3992336	1	9
+Btso Mutfak Akademi	Osmangazi	2908264	4026651	10	4
+Çelikay Mutfak Eşyaları	Plevne Caddesi 92, Mamak	3288964	3994271	33	9
+Mutluol Proje Gayrimenkul	Bağdat Cad. No : 425 k: 3, Kadıköy	2908100	4096022		9
+Anadolu Endüstriyel Mutfak	Tavukçuyolu Cd No:90 D:b, Ümraniye	2913573	4101260	33	9
+Mirabelle Fırın Mutfak	Uzay Çağı Cd. No:144/A, Yenimahalle	3274910	3998212	1	9
+Özgür Mobilya Mutfak	Göllü Bağları Amasya, Kara Yolu 1. Km	3582930	4067268	33	9
+Michelin Mutaflar Otomotiv	Kocaeli Plaza, Süreyya Sok No:111/D, İzmit	2994153	4076279	28	9
+Korkmaz Mutfak Mobilyaları	Mithatpaşa Mahallesi No:, Şemsi Denizer Sk. No:14, Zonguldak	3179095	4145306		9
+Bedesten Osmanlı Mutfağı	Taşhan Sok Bedesten Binası, Merzifon	3546444	4087248	1	9
+Urfa'da Mutfak Müzesi	1344. Sokak 5, Eyyübiye	3878954	3715080	21	9
+Casablanca Cafe&Mutfak	Atatürk Blv. No:134 D:A, Altınordu	3787843	4098658	2	9
+Şefin Mutfağı Muş	istasyon cad ataturk parki karsisi, Muş	4150056	3874553	1	9
+Hanımeli Kars Mutfağı	Atatürk Cd. No.:61, Kars	4309422	4060757	1	9
+Lezzet ovası osmanlı mutfağı	Sürekovası Mevkii, Gelibolu	2667688	4044349	3	9
+PRESTIGE KUAFÖR MUTLU (Erkek )	ARTI ÇARŞI, NO:9/D, Keşan	2663300	4085234	33	9
+Yöresel Alanya Ev Mutfağı	Uysal Apt, Galatasaray Cd. no:56, Alanya	3198669	3655097	1	9
+Mut Halk Egitim Merkezi	Atatürk Bulv./çiğdem Sok. No:2, Mut	3344025	3665123	10	9
+Ekool alışveriş merkezi mut	Karakozak Sokak 6A, Mut	3344033	3664479	19	9
+Özel Mutlu Çocuk Anaokulu	Ertan Cd. No : 18, Mut	3344432	3663905	10	9
+Mut Imam Hatip Ortaokulu	Bulgurcular Sk. No:55, Mut	3345704	3664947	10	9
+Kuşadası Mutlu Dünyam Anaokulu	Turgut Özal Bulvarı 84, Kuşadası	2727227	3787633	10	9
+MİLA Maestro Mutfak Kafe	Cumhuriyet Caddesi 106, Milas	2778552	3729078	2	9
+Kayseri Mutfagi Korupark Avm	Mudanya Caddesi Mudanya Yolu 9. Km Korupark AVM No:2, Osmangazi	2895833	4025076	1	9
+Domino Soğutma ve Endüstriyel Mutfak	OSB Yeşil cd no 33 Nilüfer bursa, Osmangazi	2906555	4021894		9
+Üç Açı Mutfak Mobilya	Konak Mh Yıldırım Cd. No: 128/F, D:C, Nilüfer	2898008	4020945	33	9
+Mutlukent Öğretmenler Çay Bahcesi	Hurriyet Mah, Süleymanpaşa	2755377	4098486		9
+By Beyran Yoresel Antep Mutfagi	Cumhuriyet Cd No:124 D:A, Esenyurt	2865927	4103369	1	9
+GENCİNOKS Endüstriyel Mutfak Ekipmanları	İSTOÇ 22. ada no:47-49-51-53, Başakşehir	2881699	4106370		9
+2d1 Kayseri Mutfagi	Palmiye Sokaği No:1 D:4, Üsküdar	2905423	4101348	1	9
+Mutlu Makina Mermer Makinalari	Adnan Menderes Blv. No:12/14, Bucak	3055135	3741264		9
+Dazkırı Mutfak Pide Pizza	Zübeyde Hanım Cd. No:55, Dazkırı	2986267	3791631	1	9
+Mutlu Pati Pet Market	2767. Sk. No:10, Isparta	3054718	3776491	33	4
+Mutluerler Ekmek ve Unlu Mamülleri	Baba Nimetullah Sk. No:18, Karatay	3250389	3789021	33	9
+Sehit Mutlu Yildirim Ortaokulu	Akçağ Sk, Tepebaşı	3051128	3980344	10	9
+Kütahya Otogar Türk Mutfağı	Yeni Terminal, Kütahya	3000593	3944261	1	9
+Niğde 3D Cam ve Mutfak	Yıldıray apt, Efendibey Mah Suat Baykal caddesi, Tomurcuk Sk. no 2, Niğde	3468372	3797659		9
+Özgür Endüstriyel Mutfak Ekipmanları	İstiklal Cd. No:38/a, Seyhan	3531512	3698925	33	9
+Mutlukent Aile Sağlığı Merkezi	&, 1920. Cadde, 2008. Sk. No:28, Çankaya	3271761	3988880		9
+Mutlu ÇAKIR Sokak Lezzetleri	Ziyabey Cd. No:12/B, Çankaya	3282050	3991140	1	9
+Öz Mutlu İnegöl Köftecisi	Fatih Sultan Mehmet Blv No:318, Yenimahalle	3273901	3994745	1	9
+Terradan Vegan Pub Mutfak	Paris Cd. 49/AA, Çankaya	3285758	3990134	1	9
+Şehit Erdem Mut Ortaokulu	623. Sk. No:9, Kırıkkale	3350718	3984856	10	4
+Ibrahim Muteferrika Kagit Museum	Şht. Ömer Faydalı Cd. No:203 D:b, Yalova	2926262	4065159	21	9
+Modizza Mutfak & Banyo Dekorasyon	İstiklal Cd. No:8, Yalova	2927210	4065731	33	9
+Mutlu Karınca Anaokulu (Pendik)	Öztürk Sokak 34, Pendik	2923286	4088349	10	9
+Kayseri Mutfağı Brandıum İstanbul	Dudullu Yolu Cad Brandium Alışveriş Ve Yaşam Merkezi No:25-27, Ataşehir	2913247	4098270	1	9
+Kardesler Mutfak & Ray Dolap	Seymen Caddesi 42, Başiskele	2990892	4071112	33	9
+Sayarlar Mutfak İç Dekorasyon	410. Sk. 2/D, Yenimahalle	3279155	3996582	33	4
+Özel Mutlu Bakım Merkezi	Atatürk Bl. no:173, Atakum	3620021	4139274	28	9
+Kimo Dizayn Mutfak Dolabi	Cumhuriyet Cd. No:100 D:5506, İlkadım	3634039	4128565	20	9
+Fıstık Restorant dunya Mutfagı	Üniversite Bulvarı 14, Şahinbey	3734190	3705818	2	9
+Mut Şehirler Arası Otobüs Terminali	Mut	3343544	3664581	30	4
+Erkunt traktör MUT yetkili servisi	Sanayi sitesi E/2 Blok Mut Mersin	3475984	3684857		9
+Mutluluk Sanat Atölyesi Yetenek Kursu	114. Sk. No:25, Bornova	2723629	3846861	21	4
+Burgazada Sahil / Ayvalık Cunda Mutfağı	Burgazada, Adalar	2906980	4088071	1	9
+Şehit Mutlucan Kılıç Spor Lisesi	Babaeski Yolu 5, Kırklareli	2721803	4172519	10	9
+S2000 Endüstriyel Mutfak Soğutma Sistemleri	Erciyes Sk. No:12, Arnavutköy	2877243	4119468		9
+Müteks Endüstriyel Parça Yıkama Makinaları	Fevzi Çakmak Mahallesi Elit Sanayi Sitesi 10757 Sokak No:6/O, Karatay	3256155	3794069		9
+Hafele Kalite Noktası - Queens Mutfak	Aşık Veysel Bulvarı 20, Melikgazi	3552653	3872500	33	9
+Vanucci Mutfak ve Banyo Sistem ART	Nato Yolu Cd No:169, Ümraniye	2915930	4100827	33	9
+Mutlu Günler Fırını - Yeni Batı	Necip Fazıl Caddesi 13F, Yenimahalle	3266315	3998070	1	9
+Diktaş Endüstriyel Mutfak ve Soğutma Sanayi	1232. Cadde 55, Yenimahalle	3274376	3997742		9
+Akkurtoğlu Endüstriyel Mutfak ve Mobilya Tasarım	Karadenizliler Mah D-130 Yanyolu No :284, Başiskele	2996178	4075449	2	9
+Mutlu Yıldızlar Anaokulu ve Çocuk Kulübü	Oğuzlar Sk. No:168, Yenimahalle	3280872	3996749	10	9
+Mutlak Reklam Tanıtım ve Web Hizmetleri	Şht. Selim Çelikel Sk. No:8/A, Çankırı	3362600	4059999		9
+Hafele Kalite Noktasi Arte Mutfak Banyo	Milli Egemenlik Cd. No:2, Ortahisar	3975810	4099810	33	9
+Lidya Konservecilik Muteahhitlik Insaat Turizm Sanayi ve Ticaret	Kemalpaşa Yl. Cd No.18, Turgutlu	2769496	3847846		9
+Halas Balık Restaurantcılık Leb-i Derya Balık Mutfağı	Halit Ziya Uşaklıgil Caddesi 9, Bakırköy	2887257	4097631	1	9
+Mutlu Günler Fırını Kafe Restoran - Başak Şehir	Şht. Levent Öztürk Cd. No:3 D:E, Yenimahalle	3265893	3998748	1	9
+Mutlu Oto Renault Dacia ve Nissan Ozel Servisi	1234 nolu yol no:2, Erenler	3040998	4074425	27	9
+Aksoy Mutfak Banyo Kapı Dekorasyon Proje ve Imalat	Saraybosna Cad No: 51, Adapazarı	3039539	4077179	33	9
+Tam Mutfak Mobilya Aksesuar Sanayi ve Ticaret Limited Sirketi	Demokrasi Blv. No: 16/1, Şahinbey	3739796	3705668	33	9
+Mersin - Mut Özel Akin Çelik Kamu Personeli Seçme Sinavi Kursu	Mut	3343941	3664227	10	4
+Mutebakiyen	Muallim Naci Cd. No:45/1, Beşiktaş	2902766	4104879	1	9
+EGE Mutfağı	3808. Sokak 13A, Muratpaşa	3066908	3689100	1	9
+Kelebek Mutfak	Talat Paşa Cd. No:74, 22030, Edirne	2657578	4166485	33	9
+Sankara Mutfak	Marmaris	2809334	3670613	1	3
+Muti Usta	İstiklal Cad. Hal yolu üzeri Hacı ince pasajı a101 yanı, Alanya	3186131	3659142	1	9
+Mutlay Market	1202. Sk, Anamur	3284774	3607764	17	3
+Mini Mutfak	Kalgidim Sk, Alanya	3199784	3654217	1	9
+Derinçay, Mut	Derinçay Mah, Mut	3332464	3672446		9
+Daş Mutfak	Seyyit Onbaşı Cd. 40/C, Bodrum	2738648	3705105	1	9
+Mutlu Yünler	1748. Sk. no:106/C, Karşıyaka	2710895	3845551	33	3
+Hane Mutfak	1586/13. Sk. No1/B, Bayraklı	2717989	3845266	1	3
+Mutasyon gym	Bahtiyar Tosunbaş Cd. No:22/A, Yunusemre	2741415	3861860	24	9
+ZeybekoĞLu Mutfak	Yeni san. Mah, 533. Sk. No:53 D:55, Nazilli	2831680	3789795	33	9
+Artizan Mutfak	Lale Sk. 5A,Eski Kuyumcular, 10010 Balıkesir Merkez, Karesi	2788066	3964589	1	9
+Dzalıt mutfak	1319. Sokak 8, Bandırma	2799335	4032382	33	9
+Yenişeker Mutfak	İzmir Yolu Caddesi 433, Nilüfer	2889238	4021608		9
+Gurme Mutfak	Ekincioğlu Sk, Ataşehir	2913379	4098496	1	9
+Dadlı Mutfak	2. Er Sk. Agora Kapalı Çarşısı No:8A/22, Nilüfer	2898346	4021508	1	9

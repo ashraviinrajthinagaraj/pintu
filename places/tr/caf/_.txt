@@ -1,0 +1,401 @@
+#3_53_81 3_54_76 3_84_77 3_53_80 3_52_76 3_54_79 3_65_82 3_52_79 3_56_82 3_67_83 3_63_76 5_231_328 5_231_329 5_230_328 5_230_329 4_114_164 4_115_165 4_114_165 4_116_163 4_117_163 4_117_162 4_116_162 3_57_81 3_55_80 3_58_75 3_58_82 3_55_75 3_67_79 3_54_74 3_61_79 3_70_74 3_53_77 3_76_75 3_73_75 3_82_75 3_60_81 3_76_81 3_53_76 3_55_79 3_56_73 3_62_82 3_69_82 3_86_77 3_78_80 3_59_81 3_53_78 3_61_73 3_58_73 3_59_78 3_58_80 3_65_79 3_52_80 3_62_81 3_73_72 3_54_75 3_56_76 3_61_81 3_54_82 3_53_83 3_57_76 3_70_77 3_74_73 3_81_74 3_81_82 3_62_73 3_55_74 3_68_76 3_63_73 3_55_81 3_68_82 3_57_73 3_53_79 3_60_74 3_81_77 3_52_77 3_55_82 3_88_75 3_87_75 3_58_72 3_57_80 3_63_82 3_71_72 3_67_72 3_79_82 3_74_76 3_68_72 3_76_76 3_56_75 3_54_80 3_71_74 3_64_75 3_55_73 3_69_73 3_84_76 3_57_78 3_65_73 3_78_81 3_80_75 3_70_84 3_52_78 3_51_80 3_55_77 3_71_77 3_80_81 3_72_82 3_74_74 3_62_77 3_68_73 3_65_72 3_74_82 3_73_73 3_71_81 3_54_81 3_64_83 3_82_76 3_66_78 3_59_80 3_60_79 3_79_81 3_71_73 3_79_78 3_64_81 3_77_74 3_70_83 3_69_81 3_55_76 3_84_75 3_65_80 3_54_77 3_82_79 3_63_81 3_64_72 3_57_77 3_65_83 3_78_79 3_80_77 3_67_82 3_70_73 3_69_77 3_85_82 3_68_78 3_81_75 3_83_77 3_64_79 3_88_79 3_64_73 3_68_79 3_60_75 3_61_75 3_85_78 3_83_82 3_74_79 3_60_80 3_56_74 3_78_82 3_67_81 3_72_73 3_58_74 3_84_78 3_78_77 3_83_79 3_59_76 3_86_76 3_75_82 3_82_82 3_58_77 3_72_72 3_66_83 3_56_80 3_83_75 3_73_82 3_61_82 3_68_83 3_73_81 3_60_82 3_69_83 3_59_82 3_88_76 3_82_77 3_62_76 3_52_81 3_54_83 3_65_75 3_66_76 3_78_75 3_82_74 3_58_78 3_75_74 3_61_74 3_78_78 3_72_74 3_53_82 3_84_74 3_60_76 3_69_74 3_59_75 3_85_80 3_86_81 3_71_78 3_75_81 3_75_75 3_54_73 3_61_77 3_54_78 3_60_78 3_56_78 3_80_82 3_59_79 3_73_74 3_70_82 3_55_78 3_59_77 3_89_74 3_59_72 3_60_72 3_74_81 3_65_77 3_59_73 3_80_78 3_86_78 3_83_74 3_73_79 3_70_81 3_69_79 3_67_78 3_66_74 3_71_79 3_59_74 3_60_73 3_73_80 3_63_75 3_66_79 3_57_75 3_61_72 3_83_81 3_71_83 3_70_76 3_71_80 3_80_73 3_72_80 3_79_74 3_66_72 3_86_79 3_66_73 3_73_76 3_64_76 3_76_73 3_65_74 3_83_78 3_84_82 3_69_75 3_56_79 3_77_75 3_70_79 3_61_78 3_77_81 3_76_80 3_78_76 3_79_77 3_56_83 3_62_78 3_65_81 3_79_79 3_65_76 3_85_77 3_72_81 3_84_79 3_75_73 3_70_78 3_55_83 3_63_80 3_68_75 3_77_78 3_67_75 3_81_79 3_68_77 3_58_76 3_57_79 3_85_74 3_80_74 3_69_80 3_67_76 3_80_80 3_57_74 3_62_80 3_56_77 3_62_75 3_66_80 3_82_80 3_84_80 3_87_78 3_66_82 3_70_75 3_58_79 3_86_80 3_69_78 3_87_77 3_68_74 3_87_80 3_75_80 3_81_81 3_64_82 3_63_74 3_60_77 3_64_74 3_79_80 3_63_78 3_63_79 3_63_77 3_64_77 3_65_78 3_61_76 3_67_74 3_66_75 3_69_76 3_71_76 3_67_77 3_79_76 3_76_78 3_61_80 3_77_82 3_64_80 3_68_80 3_66_81 3_68_81 3_70_80 3_72_71 3_77_80 3_71_75 3_72_78 3_72_76 3_72_75 3_72_77 3_71_82 3_72_83 3_74_80 3_74_75 3_74_77 3_75_76 3_74_78 3_76_77 3_77_76 3_78_73 3_77_73 3_80_76 3_75_79 3_82_78 3_81_76 3_77_79 3_80_79 3_82_81 3_76_79 3_83_76 3_85_75 3_83_80 3_85_79 3_88_77 3_87_79 3_88_78 3_89_79 3_84_81 3_85_81 3_87_74 3_85_83 3_86_82
+Caffenux	Kıbrıs Sk. No:13, Çankaya	3285530	3989742	2	9
+CafeModern	Altınsoy Cd. No:3, Altındağ	3284932	3993170	21	9
+Cafetelli	Fevzi Paşa Cd. No:17, Erzincan	3949297	3974670	1	9
+BAŞAK CAFE	Mektupçu Sokak 2, Bakırköy	2887540	4098112	2	9
+Travelers Cafe	Porsuk Bulv. No:7, Odunpazarı	3051660	3977687	2	9
+Hayal Cafe	Martı Sokak 21A, Boyabat	3477902	4146388	2	9
+Rota Cafe	Kevser Sk, Nilüfer	2894825	4019779	2	9
+Neco Cafe	Reha Midilli Cd. No:46, Foça	2675510	3866924	2	9
+Cafe Palmiye	Susanoğlu tatil sitesi altı cafe palmiye, Silifke	3408131	3641556	2	9
+Yakamoz Cafe	İskele Cd. No:79, Urla	2676781	3836578	1	9
+Kuyulu Cafe	Zafer Cd. No:58/A, Urla	2676475	3832203	2	9
+Şelale Cafe	Adakale Sk. No:24 D:b, Çankaya	3285836	3992288	2	9
+Assos Cafe	Mehmetçik Blv. No:2, Çanakkale	2640446	4015126	2	9
+Yelken Cafe	Mücahitler Sk. no:2, Bandırma	2797068	4035580	2	9
+Mojo Cafe	İnciraltı Cd. No:66, Balçova	2703564	3840727	2	9
+Caffè Nero	İzmir Agora AVM, Mithatpaşa Cd. No: 1450 D:A, Balçova	2705272	3839480	2	9
+Caffè Nero	Ata Cd. No:52 A-C104 B, Güzelbahçe	2687463	3835827	2	9
+Caffè Nero	Kemer Mevkii, Bodrum Midtown AVM, Cumhuriyet Cd. No:6	2735675	3705815	2	9
+Caffè Nero	İzmir Dış Hatlar Terminali Gidiş katı ID, D:1704, Gaziemir	2714846	3829350	2	9
+Caffè Nero	Alisveris Merkezi Hilltown, 6522. Sk. No:3 GF.L12, Karşıyaka	2707434	3847931	2	9
+Caffè Nero	Sipahioğlu Cd No: 13/A, Bakırköy	2883828	4096421	1	9
+Caffè Nero	Bursa İli Osmangazi İlçesi, Turgut Özal Cd. No: 2 No: 458	2895739	4025211	2	9
+Caffè Nero	Bağdat Cad. No:298, Kadıköy	2906564	4096810	2	9
+Caffè Nero	Çelebi Mehmet Cad. No:33A, Esenyurt	2865962	4100940	2	9
+Caffè Nero	Adnan Kahveci Blv. 6.Kısım ZK2/60, Bakırköy	2885016	4097871	2	9
+Caffè Nero	Gen. Asım Gündüz Caddesi Dilemer İş Merkezi No:80/A-B, Kadıköy	2902798	4098647	2	9
+Caffè Nero	Moda Cd. Ufuk Apt No: 159 Daire No: 3, Kadıköy	2902376	4098071	2	9
+Caffè Nero	Asmalı mescit mahallesi İstiklal caddesi No 180 Narmanlı hanı zemin, Beyoğlu	2897499	4102918	2	9
+Caffè Nero	Koçak Plaza, Meşrutiyet Cd. No:12/A, Beyoğlu	2897694	4103389	2	9
+Caffe Nero	Capitol AVM, Mahir İz Cd. No:99, Üsküdar	2903906	4102069	2	9
+Caffè Nero	Unalan Mahallesi Ayazma Cad No:78 Kat: Reatil -2 Ic Kapi No:B4-S-178, Üsküdar	2906941	4100234	2	9
+Caffè Nero	Veziroğlu Apt, Vali Konağı Cd. No:28/1-2, Şişli	2899112	4105127	2	9
+Caffè Nero	Halaskargazi Mahallesi 26-36, Şişli	2898777	4105127	2	9
+Caffè Nero	Vişnezade Mah. Süleyman Seba Caddesi, D Blok No: 30 Akaretler, Beşiktaş	2900205	4104221	2	9
+Caffè Nero	Mecidiyeköy Yolu Cd. Trump Alışveriş Merkezi No: 12 Bağımsız Bölüm: 3, Şişli	2899242	4106799	2	9
+Caffè Nero	Koru Sk. No:2, Beşiktaş	2901676	4106643	2	9
+Caffè Nero	Eski Boyner'in Yeri, Büyükdere Cd. Noramin İş Merkezi No: 237 Zemin, Sarıyer	2902449	4111012	2	9
+Caffè Nero	İdari Bilimler Fakültesi, CASB07 Sınıfı-Ön Teras, Sarıyer Rumeli	2907442	4120573	2	9
+Caffe Nero	Köybaşı Cd. No:167, Sarıyer	2906350	4111674	1	9
+Caffè Nero	Eskişehir Yolu 7. Km Mustafa Kemal Mahal No:164, Kentpark AVM 1B D:38, Çankaya	3277631	3991021	2	9
+Caffè Nero	Bostancı Mahallesi Kadıköy Maltepe, Sahil Yolu	2909258	4095234	2	9
+Caffè Nero	Siteler Yolu No:1, Maltepe	2912245	4095214	2	9
+Caffè Nero	Balkan Cd, Ümraniye	2912666	4102328	2	9
+Caffè Nero	Mustafa Akyol Sokağı No:5, Pendik	2930737	4092987	2	9
+Caffè Nero	Ankara Caddesi 1, Pendik	2915762	4092095	2	9
+Caffè Nero	Orman Sk. Öğrenci Merkezi No: 13, Çekmeköy	2925940	4103140	2	9
+Acelya Cafe	Atatürk Blv. No:06 Mevkii no:98, Ayvalık	2669022	3931513	1	9
+Petit Café	Çınar Çarşı Caddesi, Cumhuriyet Mahalleni No 42, Bozcaada	2607027	3983504	2	9
+Loca Cafe	merkez sokak, Toroslar	3457621	3686473	1	9
+Traliçem Cafe	Turan Dursun Cd. No:58, Edirne	2658324	4167815	2	9
+Tarçın Cafe	Beş Ocak Cd. No:28/A, Seyhan	3532797	3699327	2	9
+Anne Cafe	Kayabal Cd. No:45/A, Marmaris	2823155	3679906	2	9
+Emek Cafe	Köybaşı Cd. No:57, Sarıyer	2907074	4112236	2	9
+Lynch Cafe	Kemal Seyfettin Elgin Blv. No:47, Marmaris	2825659	3684552	2	9
+Cafe Inn	Kumluk Yolu :32/B, Datça	2768643	3672389	1	9
+By Marrakech Cafe	3805. Sk. No:23/B, Kepez	3065858	3690278	2	4
+Cafe Soul	1054. Sk. No:48, Fethiye	2910909	3666130	1	4
+Değirmen Cafe	Alişan Engin Sokak 30, Kiğı	4034596	3932051	2	9
+Apple Cafe	Çarşı Caddesi 35/b, Fethiye	2910939	3662056	2	9
+Mezgit Cafe	Tuzla Mahallesi Cahit Gündüz Caddesi, Dsi Fethiye Tesisleri Karşısı	2911556	3662524	1	9
+Mimossa Cafe	Yalı Cd. No 47, Küçükçekmece	2876279	4099765	2	9
+Hoşbeş Cafe	A 101, 814 Nolu Sokak 11A, Ortahisar	3968156	4099553	2	9
+Cafe Mabell	Liman Mahallesi 31. Sokak Çalık Residence No:9/21, Konyaaltı	3061492	3685146	2	9
+Engelsiz Cafe	Yaprak Sk. No:3, Çiftlikköy	2931383	4066877	2	9
+The House Cafe	Dr. Mustafa Enver Bey Cd. No: 3 D:B, Konak	2713968	3843286	2	9
+The House Cafe	Ortaköy Salhanesi Sk. No:1, Beşiktaş	2902517	4104762	2	9
+The House Cafe	Kanyon AVM No:185, Şişli	2901092	4107833	2	9
+The House Cafe	Ataşehir Blv	2912442	4099403	1	9
+Balcon Cafe	4032. Sk. No:51, Tokat	3655195	4033099	2	4
+Bartelo Cafe	1253. Sk. 13 A, Muratpaşa	3070904	3688694	1	4
+Enberi Cafe	göl Mahallesi, Oer- Erkenschwick Cd No:2, Alanya	3204126	3653109	1	9
+Beyoğlu Cafe	Hatay Sk. no:24/1, Çankaya	3285870	3991715	2	9
+Desperado Cafe	Kumyol Cd. no:36/A, Çorlu	2780120	4115955	2	9
+Köşk Cafe	4517. Sk. No:32, Manavgat	3144690	3678046	2	4
+Balkon Cafe	Çelebi Oğlu Sk. No:18, Beşiktaş	2900287	4104364	2	9
+Balkon Cafe	Kumbaba Cd. No:119, Şile	2957725	4116676	3	9
+Cafe Şölen	Mustafa Kemal Cd. 11 A, Bornova	2721780	3846554	33	9
+Tagi Cafe	65/17. Sk. No:1, Balçova	2706908	3839437	2	4
+Caffé Nodo	Mithatpaşa Cd. No:44/Z-40, Balçova	2704373	3839529	1	9
+Lost Cafe	Vali Hüseyin Öğütçen Cd 21/A, Balçova	2703819	3839285	2	9
+Riccio Cafe	128. Sk. No:28, Seferihisar	2678613	3819446	2	4
+Göksu Cafe	Riyaziyeci, Toplarönü Sokak, Yalçın Çk. No:5, Beykoz	2906655	4108174	2	9
+Ay Cafe	Abdi İpekçi Cd, Antakya	3616893	3624621	2	9
+Friends Cafe	Mahellesi, Uğur Mumcu Cd. No:171, Arsuz	3610876	3656175	2	9
+Maride Cafe	Adliye caddesi , Adalet İş Merkezi c blok 17 /6, Bodrum	2738254	3704812	33	9
+MADO CAFE	Akbatı Avym, Esenyurt	2866793	4105803	1	9
+Dejavu Cafe	Gençler Cad. 50/A, Bakırköy	2886946	4098030	2	9
+Gülce Cafe	Atatürk Cd. No:16, Ulus	3263995	4158467	2	9
+İstasyon Cafe	Ressam Şeref Akdik Sokağı 20a, Kadıköy	2902594	4098536	2	9
+Cukutala Cafe	Bostanlı Şehit Cengiz Topel Caddesi No: 46 D:1-D, Karşıyaka	2708914	3846154	33	9
+Zaz cafe	2040. Sk. No:3, Karşıyaka	2708015	3846834	2	4
+Cafe Quartet	1765. Sk. No:2, 35600, Karşıyaka	2711281	3846011	2	4
+Mandolin Cafe	Kazımdirik Mah., 372 Sok Forum Bornova AVM F Blok, No: 40/A	2720903	3845040	1	9
+Cafe Plaza	Dr. Mustafa Enver Bey Cd. No:3/A, Konak	2713949	3843287		9
+Venezia Cafe	Atatürk Cd. No:210/A, Konak	2713875	3843431		9
+Garden Cafe	Fulya Mahallesi Ortaklar Caddesi, Bahçeler Sokağı Somay İş Merkezi, Şişli	2899525	4106479	2	9
+Doruk Cafe	Nene Hatun Cd. No:8-A, Osmangazi	2899511	4024222	2	9
+Cafe Renk	No:, 17. Sk. No:13, Dikili	2688862	3907018	33	4
+Tepe Cafe	Kahraman Cd 29/2, Nazilli	2826469	3791148	2	9
+Tepe Cafe	Rumeli Feneri Cd No:9/A, Sarıyer	2904840	4118515	2	9
+Cafe Wien	& Milli Reasürans Pasajı, Abdi İpekçi Cd. No:62, Şişli	2899357	4104825	2	9
+Moreno Cafe	Dario Moreno Sk. No:4 Asansör, Konak	2711734	3840917	2	9
+Caffe Di Pietra	333. Sk. 11/a, Konak	2712248	3841151	2	4
+Z Cafe	5381. Sk. no:30, Bornova	2719869	3843644	2	4
+Cafe Antre	Melek Girmez, Tahsinağa Sk. No:30, Ürgüp	3491226	3863101	2	9
+Hedera Cafe	174. Sk. 9 A, Bornova	2721218	3846216	2	4
+Penguen Cafe	Cumhuriyet Cd. No:122, Bodrum	2743641	3703264	2	9
+Mia Cafe	5503. Sk. No:2, Yunusemre	2739051	3861311	2	4
+Üzüm Cafe	207. Sk no:7, Selçuk	2743231	3794193	2	4
+Dere Cafe	Selçuk Hatun Sk. No:28 16230, Osmangazi	2907055	4018209	2	9
+Elmas cafe	Atatürk cad No:25, Yenipazar	2819861	3782373	1	9
+No 7 Cafe	159. Sk. No:14, Nazilli	2832754	3791520	2	4
+Emel Cafe	906. Sk, Konak	2713347	3842104	2	4
+Cafe Gool	Bahçelievler, 5171. Sk. No:29, 10050 Balıkesir Merkez/Balıkesir, Altıeylül	2789355	3961647	2	9
+Cafe Zone	Kuyumcu İrfan Sk. 3/B, Şişli	2899005	4105125	1	9
+Falez Cafe	Köyü Girişi, Bursa	2883046	4038339	1	9
+Divan Cafeteria	Davutpaşa Cd. No:4, Zeytinburnu	2891790	4102347	1	9
+Divan Cafeteria	Güzel Bahçe Sok. No:20, Şişli	2899493	4105326	2	9
+Çingene Cafe	Ömer Naci Sk. No:28, Bakırköy	2887455	4097612	2	9
+BizBize Cafe	Yeni mah, Silivri	2824996	4107705	2	9
+Cafe Myrleia	Bilgi Sk. no:3, Mudanya	2888157	4037925	2	9
+Cafe De Amor	Turan Dursun Cd. No:3b/a, Nilüfer	2891212	4022131	2	9
+Guverte Cafe	Ferit Tek Sok. 21/A, Kadıköy	2902203	4098152	1	9
+Kayabaşi cafe	2. İnan Sokak 1, Osmangazi	2901570	4018196	2	9
+No359 Cafe	Aktürk Cad. no: 5, Osmangazi	2897427	4025062	2	9
+Cafe Pi	1296. Sokak 4A, Pamukkale	2908398	3775707	33	9
+Tiger Cafe	Gülpark Yaşam Evleri, Orhangazi Cd, Esenyurt	2866864	4100975	2	9
+Papyon Cafe	Papyon Cafe, Taştan Sönmez Cd. no: 110, Merzifon	3544603	4087383	2	9
+Coast Cafe	Halaskargazi Cd, Silivri	2837546	4105269	2	9
+Taşbahçe Cafe	Selvi Sk. No:17, Avcılar	2871695	4099086	2	9
+Ardıç Cafe	Ardıçlıevler Sitesi, İstanbul	2868286	4104699	2	9
+Festival Cafe	Kordonboyu Cd. No:78, Büyükçekmece	2859872	4101158	2	9
+Şato Cafe	Şirinevler Şirinevler mahallesi Nil Sokağı No:8:D, Bahçelievler	2884470	4099369		9
+Kozalak Cafe	Mareşal F. Çakmak Mahallesi, Taşoluk Mesire Alanı, Arnavutköy	2872203	4121547	2	9
+Harvard Cafe	Ahular Sk. No:1, Beşiktaş	2903374	4108159	1	9
+Cafe Mecmua	Beylikdüzü	2862543	4100432	2	4
+Cafe Hollywood	Adnan Kahveci Blv. No: 87, Bahçelievler	2886376	4100196	2	9
+The Vagonn Cafe	Conk Bayırı Cd. 2-3/1, Bakırköy	2886184	4097971	2	9
+Caffè Vergnano	Uniq Center, Maslak Ayazağa Cd. No:4, Sarıyer	2900744	4110759	2	9
+Cafer cafe	732.sokak no 22, Kırklareli	2722175	4173688	2	9
+Cafe Sultanahmetli	Ortaçgil Sk No:2, Başakşehir	2878428	4110230	2	9
+Bambi Cafe	Fahri Korutürk Cd. No:14 D:1A, Bakırköy	2887454	4097931	3	9
+Bambi Cafe	Büyükdere Cd. 47/10, Şişli	2899631	4106687	3	9
+Cafe Balia	Naci Kasım Sok. No:31, Bahçelievler	2887408	4099908	2	9
+BY Sanat Cafe	Atatürk kültür ve sanat merkezi, Cumhuriyet Cd. altı no 26, Beylikdüzü	2864179	4100146	2	9
+Meşgul Cafe	Ayşıl Sk. No:40/A, Arnavutköy	2874329	4118278	2	9
+Vera Cafe	Akkaya Sk, Çankırı	3361973	4059888	2	9
+Beirut Café	At Pazarı Meydanı Sk. No:7, Fatih	2895262	4101833	1	9
+Velvet Cafe	Çimen Sk. No:8a, Fatih	2894867	4103106	2	9
+Nev-i Cafe	Yavuz Sultan Selim Mahallesi Abdulezelpaşa cad, Haraççıbaşı Sk., Fatih	2895646	4102783	2	9
+Cafe Obscura	Yıldırım Cd. No:22, Fatih	2895103	4103013	2	9
+Bahch Cafe	Köprülü Mehmet Paşa Sk. No:21, Fatih	2893358	4101440	2	9
+La Lune Cafe	İlk Belediye Caddesi 7, Beyoğlu	2897371	4102791	2	9
+Derviş Cafe	Peykhane Sok. No:5, Fatih	2897165	4100806	2	9
+Cafe Amedros	Hoca Rüstem Sk. No:3, Fatih	2897398	4100847	1	9
+Ceneviz Cafe	Fırçacı Sk. No:4, Beyoğlu	2897455	4102571	2	9
+Zerina Cafe	Cemalettin Efendi Sk. No:2/A, Fatih	2896087	4102302	2	9
+Zeyrek Cafe	Atatürk Blv. No:23/1, Fatih	2895894	4102057	2	9
+Giriftar Cafe	Yüksekler Sk. No:4, Fatih	2896598	4101704	1	9
+Cafe Lokum	Şeftali Sk. No:14, Fatih	2897760	4100838	2	9
+Cafe Rumist	Akbıyık Cd. No:5, Fatih	2898108	4100617	1	9
+Cafe Benazio	Karakolhane Caddesi 48A, Kadıköy	2902939	4099530	2	9
+Cafe Cambridge	Kıvanç Sk. 10/A, Kadıköy	2902837	4099229	2	9
+Firuze Cafe	Acıbadem Cd. No:104/21-22, Kadıköy	2903931	4099995	2	9
+Parole Cafe	İstiklal Cd. No:166/C, Beyoğlu	2897532	4103006	1	9
+Karlık Cafe	Selvi Kökü Sk. 1/A, Üsküdar	2901285	4101068	2	9
+Susam Cafe	Susam Sk. No:11, Beyoğlu	2898511	4103070	2	9
+Hemhal Cafe	İmam Nasır Sokak 12, Üsküdar	2901438	4102483	2	9
+Esmer Cafe	İstiklal Cd. No:40, Beyoğlu	2898139	4103528	2	9
+Escape Cafe	Şehit Muhtar Mahallesi İstiklal Caddesi, Bekar Sk. No10/A, Beyoğlu	2898232	4103590	2	9
+Ispanak Cafe	Tel Sk. No:7, Beyoğlu	2898257	4103449	2	9
+Caffè Soske	Arpa Suyu Sk. No:18/b, Şişli	2898438	4105530	2	9
+Menbat Cafe	İmrahor Cd, Sivaseli Sk No:1, Beyoğlu	2895085	4105900	2	9
+Bubble Cafe	Mevlana mah. Hekimsuyu Cd Avrupa Konutları TEM 2 Gaziosmanpaşa - Eyüp, Sultangazi	2890801	4108766	2	9
+Timboo Cafe	Vadistanbul Shopping Mall, Cendere Cad. 109C D:167, Sarıyer	2898643	4110692	3	9
+Timboo Cafe	2432. Cd Arcadium Alışveriş Merkezi No: 192/28, Çankaya	3268586	3988237	2	9
+Timboo Cafe	Çankaya Mahallesi, Çankaya Caddesi, No: 1B/29, Atakule	3285579	3988622	2	9
+Timboo Cafe	Piazza Alışveriş Merkezi, Cevizli Mahallesi, Tugay Yolu Caddesi, No:, Maltepe	2916638	4091885	1	9
+Timboo Cafe	Makarnam Metromall, Dumlupınar Bulvarı 30, Etimesgut	3261011	3998301	2	9
+Neron Cafe	Lale Sk. No:5B, Şişli	2898557	4106782	2	9
+limos cafe	Çelebi Oğlu Sk. No:11, Beşiktaş	2900309	4104346	1	9
+Cafe Carmenta	Çelebi Oğlu Sk. No:12, Beşiktaş	2900308	4104345	2	9
+Mayk Cafe	Ortaklar Cd. 10/A, Şişli	2899582	4106510	2	9
+Çaykovski Cafe	Abide-i Hürriyet Pasajı, Büyükdere Cd. No:3, Şişli	2898841	4106191	2	9
+Symbol Cafe	Vali Konağı Cd. No:40, Şişli	2899173	4105191	2	9
+La Vie Cafe	Maçka Cd. No:53, Şişli	2899438	4104819	2	9
+Müzelik Cafe	Kerime Hatun Cami Sk. No:9a, Üsküdar	2905412	4105063	2	9
+Cafe Juniper	Sarıyer	2901499	4111252	1	4
+La Pianta Cafe	42 Maslak AVM Ofis Sokağı, Havuzbaşı Ofis 1.Blok, D:3 İstanbul TR, Sarıyer	2902016	4111313	2	9
+Haora Cafe	Nalbant Çeşme Cd. No:45, Sarıyer	2904715	4117400	2	9
+Locca Cafe	Kastamonu Yolu, Karabük	3266401	4121756	2	9
+De Lluvia Cafe	Fatih Cd. No:114/C, Meram	3244937	3787558	2	9
+Gramofon Cafe	Ülkü Sk. No:1, Isparta	3055824	3776540	2	9
+Cafe Botanica	5/1, Billur Sk, Çankaya	3286218	3990466	2	9
+Cafe Villa	İnönü mahallesi rajiv gandi caddesi 1696.sokak, Batıkent Blv. 2/15, Yenimahalle	3273801	3994844	2	9
+Cafe De Graff	Afyon İzmir Karayolu 10 km, Afyonkarahisar	3045654	3878965	2	9
+Antelope Cafe	Akif Sk. Kat3, Selçuklu	3252174	3800882	2	9
+DeLuna Cafe	Mutlukent, Mutluköy Sitesi 1950. Sokak, Ümitköy No:12, Çankaya	3270561	3989555	2	9
+Yebs Cafe	Gençlik Cd, Talas	3556337	3869006	2	9
+Bonus Cafe	Cemil Baba Caddesi 52A, Talas	3556847	3870221	2	9
+Koliba Cafe	Karanfil Sk. 38/A, Çankaya	3285544	3991647	2	9
+Kim7 Cafe	Sezenler Sk. 10/b, Çankaya	3285168	3992672	3	9
+Çatı Cafe	Davut Fırıncıoğlu Cd. No:28, Bartın	3233680	4163116	2	9
+Cafe Eclair	İran Cd. No:17 D:32, Çankaya	3286192	3990132	2	9
+Soha Cafe	Ener Sk. No:5/1, Pendik	2928131	4086044	2	9
+Cappello Caffe	Mütevazi Sokak 8, Kartal	2917613	4090593	2	9
+Elişi Cafe	Aksiyon macera parkı, 3006. Sk, Gebze	2943582	4077230	2	9
+hitit cafe	Kayacık Ara Sk. No:8, Şahinbey	3737827	3706249	2	9
+Balyanoz Cafe	Kastel Tatil Köyü No:314, Darıca	2934465	4078962	2	9
+The MOOD CAFE	Gürpinar Cd No:59, 34953, Tuzla	2932535	4087238	2	9
+Georgian Cafe	1212. Sk. 4B, Gebze	2943626	4079709	1	4
+Balk10 Cafe	2, Menteşoğlu Cd, Ümraniye	2908620	4102538	2	9
+Otağtepe Cafe	Otağtepe Caddesi 117, Beykoz	2907547	4108724	1	9
+Cafe de Solis	Kayışdağı Cd. No:316/B, Ataşehir	2915134	4097602	2	9
+O2 Cafe	Ahlat Sk, Ataşehir	2909804	4099853	2	9
+Rokethane Cafe	Kumbaba Cd. No:17, İstanbul	2956761	4117282	1	9
+Cafe Sote	cafe sote, Bereket Sk. No:15 D:1, Bilecik	2998375	4015318	2	9
+Cafe İkon	Şahinbey Caddesi 95A, Çekmeköy	2919354	4102248	2	9
+Cafe Tramway	Pertev Paşa Cd.,Karabaş Mahallesi, 41040 İzmit/Kocaeli	2993109	4076220	2	9
+Koru Cafe	Ziya Gökalp Cd, İskenderun	3616998	3659133	2	9
+Karabiber Cafe	Yalçın Cd. no:68/A, Kastamonu	3378125	4138964	2	9
+Eles Cafe	Hakkı İnan Cd. Osman Bey Apt No:7/A, Kastamonu	3376999	4136749	2	9
+Café de Limon	Bartın	3233037	4162550	1	4
+Akçay Cafe	A. Kutay Sk. 6/A, Kozlu	3172946	4143267	1	9
+Cafe Karisik	Bartın	3233334	4162837	2	4
+Cafe de Puga	Atatürk Blv. No:89, Giresun	3837508	4091344	1	9
+Marenda Cafe	Plaj Sk. No:5, Akçaabat	3960266	4101545	3	9
+Cafe Nişantaşı	Milli Egemenlik Cd. No:20, Ortahisar	3976215	4099825	2	9
+Paleni cafe	Trafo Cd. No:15, Hopa	4141781	4138813	2	9
+Retro Cafe Bar	GESTAŞ KARŞISI, İSKELE MEYDANI NO:1, Lapseki	2668458	4034755		9
+Miço Cafe and Bar	Reha Midilli Cd. No:50, Foça	2675504	3866941		9
+Denizaltı Cafe & Restaurant	İskele Tanju Okan Parkı No:56, Urla	2676848	3836522	2	9
+Serinyer Cafe and Bungalow	Küçükçetmi Köyü Yolu, Ayvacık	2659037	3955516	1	9
+Meydani Cafe & Pastane	Cumhuriyet Blv. No:59, Çanakkale	2640293	4014962	33	9
+Helles Cafe and Bar	Kayserili Ahmet Paşa Cd. No:23, Çanakkale	2640428	4015120	2	9
+Cafe Du Port	İzmir Caddesi No:320, Çanakkale	2634664	4004453		9
+Zeytin Cafe Küçükkuyu	Liman İçi Küçükkuyu, Ayvacık	2660232	3954602	2	9
+Saklıgöl Restaurant ve Cafe	Küçükköy Mahallesi Yonca 1 Mevki, No:11, Ayvalık	2667601	3927285	1	9
+Doruk Cafe Otel	Doruk cafe otel, Çarşı Cd. No:4, Ayvalık	2665909	3933165	2	9
+Cafe Le Petit	Gazinolar Cd. 9/4 C, Ayvalık	2669120	3931922	2	9
+Whynot Cafe and Bar	Barbaros Cd. No:183, Marmaris	2827555	3685211		9
+Aktaş Cafe & hotel	Maraş Cd. No.: 44, Ortaca	2863838	3683041	1	9
+Ceri Cafe Selimiye	Buruncuk mevkii, sahil yolu üzeri, Marmaris	2809382	3670690	2	9
+Marina Restaurant Cafe	Cumhuriyet Meydanı, Kaş	2964142	3619936	1	9
+Linckia Roastery Cafe	Necipbey Cd. 36c, Kaş	2963713	3619933	2	9
+Cadde Fırın&Cafe	Zeki Plaza, Atatürk Blv. No: 96/A, Konyaaltı	3064150	3687265	33	9
+EY's Cafe Bistro	1054. Sk. No:80, Fethiye	2910672	3666535		4
+Village Cafe&Restaurant	Kaş	2942707	3631490	1	4
+Veranda Cafe&Bistro	304. Sk. No:50, Konyaaltı	3063218	3685962	1	4
+Saide Cafe & Restaurant	Sahil, Deniz Cd. No:150, Kumluca	3046700	3629944	1	9
+Balamir Cafe & Restaurant	Molla Musa Cd. No:26/1, Kemer	3055995	3673563	1	9
+Varuna Gezgin Cafe	Hamam Sk. 2/1, Muratpaşa	3070741	3688288	2	9
+Varuna Gezgin Cafe	Kumbaracı Yokuşu Sok. No:79, Beyoğlu	2897561	4102937	1	9
+Varuna Gezgin Cafe	Fabrikalar Sk 1/A, Tepebaşı	3050967	3978262	2	9
+Varuna Gezgin Cafe	Hoşnudiye Mah. 770. Sok. No: 4, D:1, Tepebaşı	3049929	3978371	1	9
+Varuna Gezgin Cafe	Abay Kunanbay Cd. No:14, Çankaya	3286221	3990397	2	9
+Teras Cafe ve Restaurant	Bektaş Cd. no:47, Alanya	3200859	3656028	1	9
+Hashtags and Hookah Cafe	Alaatinoğlu Sk. No:3, Alanya	3199010	3654411		9
+Şehzade Cafe Restaurant	Cerrah Paşa Mahallesi HEKİMOĞLU ALİPAŞA, Park İçi Yolu NO:121, Fatih	2893375	4100581	2	9
+Sofa Nargile Cafe	Saray mah.Ataturk Cad, Akmanlar Sk. No:12, Alanya	3199233	3654486		9
+Yengeç Cafe&Restaurant	112_1 sokak No:14/A, Silifke	3393116	3637695	1	9
+Konak Cafe ve Restaurant	Alanya	3199731	3653488	3	4
+Caffe Della Via	1100. Sk. Ortaklar İş Mrk D:7/D, Alanya	3200059	3654319	2	9
+Berlin Cafe & Bar	Selanik Cd No:67/A, Çankaya	3285828	3991632		9
+Magellan Cafe Bistro	Eski Gazipaşa Cd. No:3, Alanya	3204055	3654035	2	9
+Eiffel Cafe Restaurant	Polis Evi yanında, Çeşmeli Mahallesi, Milli Egemenlik Caddesi, Erdemli	3443930	3667969	1	9
+EDE CAFE & Restaurant	Çopurlu, Toroslar	3457987	3686017	1	9
+Nefes Cafe Restaurant	Orman Parkı, Feshane Cd. No:3, Sancaktepe	2921881	4097548	3	9
+Valerio Cafe & Bistro	Fatih Mahallesi, Adnan Menderes Bulvarı, 30016 Sokak, No :224, Mezitli	3455031	3675954	2	9
+Vaveyla House Cafe	Manavgat	3144783	3678590	2	4
+Basel Fırın & Cafe	Abdülhamit Yavuz Cd. No:11, Gaziemir	2712722	3832043	33	9
+1881 Cafe&Lounge	Kazım Dirik Cd. 46 A, Güzelbahçe	2688818	3835970		9
+Daraldım Beach Cafe	6282. Sk. NO:11, Seferihisar	2694667	3807555	2	4
+Petiko Shop & Cafe	221. Sokak No:7, Bodrum	2729456	3710288	33	9
+Yalicapkini Kitchen and Cafe	Balıkçı barınağı, Yalıkavak mahallesi, çarşı içi caddesi, Çarşı içi, Bodrum	2729307	3710703	2	9
+Bodrum Mantı & Cafe	İstanbul Cd. No:40, Eyüpsultan	2888291	4118035	2	9
+Waffle king cafe	Erguvan Sk. No 3, Bodrum	2740285	3703453	33	9
+Emona Cafe & Patisserie	220. Sk. No.254/A, Buca	2716709	3836934	2	4
+Balcon Bistro Cafe	Atatürk Blv. No:5, Kuşadası	2726096	3786268		9
+Pan Kitabevi Ve Cafe	Tiyatro Sk, Karşıyaka	2711835	3845663	2	9
+Dante Cafe Bar	Cemal Gürsel Caddesi 35, Karşıyaka	2711165	3844917	2	9
+Cafe Brownie Plus	Şevket Özçelik Sk. No: 57-1 A, Konak	2713684	3842657	2	9
+HALL Cafe&Bistro	Camivasat Mahallesi İnönü Caddesi, 5030 sokak No:2/12, Edremit	2702149	3959298	2	9
+Kent cafe fırın	15018 sokak, Edremit	2701143	3959019	33	9
+Port Cafe and Bistro	Cumhuriyet meydanı no:11/A, Şarköy	2711654	4061069	2	9
+Home Cafe and Hub	1424. Sk. No:13 A, Konak	2715157	3842875	2	4
+Loccake Cafe & Cakes	1440. Sk. 20B, Konak	2714415	3843590	2	4
+Mantis Cafe Bar	1464. Sk. No:7A, Konak	2714429	3843846		4
+Qule Lounge & Cafe	Folkart Towers, Adalet Mah. Manas Bulvarı 1600/4 Sok. No 2B/1, Bayraklı	2717606	3845393	1	9
+Bizim Fırın & Cafe	Yüzbaşı İbrahim Hakkı Cd, Bayraklı	2717887	3846330	33	9
+Cafe Du Levant	161. Sokak 5, Bornova	2721455	3846083	2	9
+Bahce Cafe&Restaurant	Gezi Boyu Caddesi 70, Pendik	2923200	4087403	1	9
+Blest Cafe & Restaurant	2340. Sk, Efeler	2781234	3785102	2	4
+Cafe Sade Bistro	Manastır Cd. No:8, Milas	2759769	3723915	1	9
+Lotus Cafe Bistro	Hasköy Mah. Volkan Cad Cafeterya Apt. 1, D:1, Altındağ	3288400	3997599	2	9
+Ehli Keyf Cafe	Hocapaşa Camii Sok. no 7, Fatih	2897556	4101377	2	9
+Hangar cafe ve restoran	Fevzi Çakmak Cd. No:42, Nazilli	2833072	3791456	1	9
+Bodrum cafe izmir	906. Sokak 4, Konak	2713296	3842093	2	9
+Kukla Cafe and Pub	Sıtkı Koçman Cd No:62, Menteşe	2838326	3716777		9
+West Cafe Bistro	İnişdibi Cd. No:56, Ula	2834049	3705476	1	9
+CocoWalk Cafe & Nargile	M. Topçu Sk. No:1/A, Soma	2760680	3918348	2	9
+Vira Port Cafe	1. Sokak, Salihli	2813136	3848666	2	9
+Bigados Cafe Restaurant	Gonca Sk. No:4, 10440, Bigadiç	2812879	3940011	3	9
+Safir Cafe & Bistro	Doruk Sitesi Kurtuluş Mahallesi Ulus Caddesi D:1E/1, Nilüfer	2882228	4021627	2	9
+Balkon Cafe and Restaurant	Sipahioğlu Cd no:19/2, Bakırköy	2883964	4096333	1	9
+Darling Cafe & Restaurant	Ebuziya Cd. No: 17, Bakırköy	2887489	4097718	2	9
+Noir Cafe & Kitchen	Mahallesi, Bandırma	2796960	4035340	1	9
+Mysia pasta cafe	Mysia pasta cafe, Okul Cd. No:186 D:A, Karesi	2789039	3966849	33	9
+Öykü Cafe Erdek	Hükümet Cd. No:1, Erdek	2779183	4039565	2	9
+Mekan Cafe Burgaz	Feribot İskelesi girişi, Mudanya	2892621	4035543	2	9
+Avangart Café Restaurant	Atatürk Kordonu No:2, Köyceğiz	2868777	3695611	1	9
+Monalisa Cafe restoran	Atatürk Kordonu no:1, Köyceğiz	2868799	3695602	2	9
+Mavera Cafe & Lounge	Uludağ Cd. No:240, Osmangazi	2901618	4017523	2	9
+Tepe Cafe ve Restaurant	Uludağ Cd. 9.km No: 444, Osmangazi	2901773	4016693	2	9
+Cekirge Manzara Café	1. Murat Cd. No:6, Osmangazi	2902177	4020304	2	9
+Kervan Cafe Restorant	Albay Bekir Sami Cd. 14/D, Osmangazi	2906460	4018270	1	9
+Grit Pastane & Cafe	Mithatpaşa Cd. no:19/D, Nilüfer	2894256	4022160	2	9
+Numnum Café & Restaurant	Nilüfer Hatun Cd. No : 114/I D:12	2897134	4022606	1	9
+Fern Cafe & Eatery	Lalezar Sk. No:14, Kadıköy	2904717	4097462	2	9
+Vakıf Tenis Cafe	Caddebostan Mahallesi, Operatör Cemil Topuzlu Caddesi No:100 D:1/a, Kadıköy	2905876	4096476	2	9
+Tost Most Cafe	Hamam Sk. No:33/B, Kadıköy	2907060	4096844	2	9
+Bahçeli Cafe Restaurant	Dr. Sadık Ahmet Cd. no:41, Avcılar	2873727	4097283	1	9
+Brooklyn Cafe and Bar	Avcılar	2872132	4097110		4
+Saklıbahçe Cafe Bistro	Öğretmenler Cd. No:49/A, Avcılar	2872035	4097586	2	9
+Maryco Cafe Restaurant	Barış mah ,Samsun CAD. -B4 blok no:14/4 iç kapı no:14/4, Kır Sk., Beylikdüzü	2865436	4100491	1	9
+Ginza Bilardo & Cafe	Barış Mahallesi Necip Fazıl Kısakürek Caddesi, F30 No:419 (E-5, Beylikdüzü	2865398	4100969		9
+Mahsun Cafe and Hookah	Dizdariye Mah.Kervansaray Sokak, Kültürpark, Rumeli Yöre Evi No:31, Büyükçekmece	2857531	4102167		9
+Kupa Cafe Restaurant	2/A Esenyurt İş Merkezi, 19 Mayıs Blv	2867911	4103422	2	9
+Life Station Cafe	Merkez Cami Sk. No:1, Avcılar	2871999	4097858	2	9
+Brawwo Cafe Lounge	1993. Sk. No:29, Esenyurt	2864638	4101867	2	4
+Lagun Mangalbasi Cafe	İskeçe Cd. NO:58, Avcılar	2874594	4098232	2	9
+Pardi Cafe Restaurant	Uğur Mumcu Bulvarı , Hanımeli Çiçeği Sokak 1/2, Bakırköy	2884049	4098547	2	9
+Yasinoğlu Pasta Cafe	Mustafa Kemal Paşa Cd. No:139, Bahçelievler	2885715	4101382	33	9
+Ünver Pasta ve Cafe	Ferit Selimpaşa Cd No:87/A D:34183, Bahçelievler	2885954	4101002	33	9
+Mesale Cafe and Restaurant	Başak Sokak 4, Beylikdüzü	2864503	4100739	2	9
+Kafia Bistro Cafe	Ali Rıza Kuzucan Sk. No:2, Bahçelievler	2886728	4100979	2	9
+N10 CAFE Restaurant	Adnan Kahveci Blv. No:73, Bahçelievler	2886531	4100290	2	9
+Mantar Cafe ve Bistro	Ataköy 2-5-6. Mahallesi, Güney Çarşısı No:47, Bakırköy	2885425	4097924		9
+Yeşil Mavi Cafe	Fethipaşa Korusu Alt Girişi No:102, Üsküdar	2902716	4103476	2	9
+KITap Cafe Park	Çorlu Kitap Park	2781636	4115585	2	9
+Flory Restaurant & Cafe	Özgürlük Cad 23 A, Lüleburgaz	2736086	4138630	2	9
+Minder Cafe Garden	Minder Garden, Lüleburgaz	2732945	4141040	20	9
+Efendy Beer Cafe	No:, Şükrü Naili Cd. No:12, Kırklareli	2722417	4173487		9
+Moody's Cafe & Restaurant	Atatürk Cd. No:35, Silivri	2824380	4107249	2	9
+Loja Cafe and Restaurant	Piri Mehmet Paşa Mahallesi, Mustafa Oğuzhan Sk. No:54 A Eski Festival, Silivri	2823776	4107704	2	9
+Pera Cafe & Restaurant	Çakallar Cd. No:133, Amasya	3582072	4064714	2	9
+Çetinoğulları Cafe Restaurant	Bahçeşehir 2. Kısım,Mustafa Kemal Atatürk Bulvarı, Pazartürk Kapalı, Başakşehir	2867884	4108032	1	9
+Pilita Fırın Cafe	Pınar Blv No:26, Kapaklı	2798153	4132122	33	9
+Tepe Cafe & Restaurant	Şehir Parkı Caddesı No12, Bayrampaşa	2889573	4104943	2	9
+Sultan Cafe Restaurant	At Meydanı Cd 3/A, Fatih	2897696	4100682	1	9
+Kiyikoy Cadde Cafe	Cumhuriyet Cd No:37, Vize	2809582	4163380	2	9
+Vatra Cafe Restaurant	Başakşehir Mah Sabahattin Zaim Cad. A26-A27	2878898	4109815	2	9
+San Marco's Caffe Shop	Türkçü Sk. NO:9 C D:1, Bakırköy	2887237	4097889	2	9
+Mundo Cafe and Pub	Hüsreviye Sk. 32/A, Bakırköy	2887481	4098041		9
+Hadiqa Cafe & lounge	Kartaltepe Mah. Pelinli sokak, Park İçi Yolu, Bakırköy	2887276	4099636	2	9
+Şellale Cafe Restaurant	Mehmet Akif Ersoy Cd. İBB Merter Park No:1, Bakırköy	2888375	4100299	2	9
+Cafe Teras Zeytinburnu	58. Bulvar Cd. No:149, Zeytinburnu	2890445	4098613	2	9
+Son Osmanlı Cafe	Adnan Menderes Vatan Blv. No:65, Fatih	2894189	4101551	2	9
+Luxury Lounge Cafe	Mevlana Caddesi 77, Zeytinburnu	2890472	4100806	2	9
+Rumeli Cafe & Restaurant	Fevzipaşa Cd. No:13, Fatih	2894931	4101767	2	9
+gen antik cafe	Hızır Çavuş Köprübaşı Sk. no:11b, Fatih	2894807	4103239	33	9
+Cafe Naftalin K	Yıldırım Cd. No:27/A, Fatih	2895101	4102999	2	9
+The Haliç Bosphorus Cafe	Ayrancı Sk. No:9, Fatih	2896322	4101886	1	9
+Nova Santiye Cafe	Siyavuşpaşa Sok. No: 24, Fatih	2896612	4101651	2	9
+Marbella CAFE Restaurant	Çayıroğlu Sokak 32, Fatih	2897481	4100269	1	9
+Semaver Cafe Hookah	Kennedy Cad. No:26, Fatih	2897821	4100222	2	9
+Fuego Cafe and Restaurant	İncili Çavuş Sk. 15A, Fatih	2897725	4100826	1	9
+Sebil Cafe Sultanahmet	Ayasofya Meydanı 5, Fatih	2897957	4100754	2	9
+Aum Pasta&Cafe	Acıbadem Cd. No:144 D:A, Kadıköy	2904665	4100598	33	9
+Ortak Cafe & Pub	Karadut Sk. no15/A, Kadıköy	2903069	4099052	2	9
+Zahter Cafe & Pub	Ziya Bey Sk. No:11, Kadıköy	2902807	4098909		9
+İlkvapur Cafe Bar	Güneşlibahçe Sokak 52A, Kadıköy	2902372	4098857		9
+Maya's Corner Cafe	Yerebatan Cd. No:25, Fatih	2897681	4100939	2	9
+Antik Cafe Gülhane	Antik Cafe, Güzelsanatlar Sk. NO:15, Fatih	2897825	4101032	1	9
+Gülhane Sur Cafe	Soğuk Çeşme Sk. No:30/B, Fatih	2897933	4101015	2	9
+Dürbün Cafe Restaurant	Yalı Köşkü Cd. No:22 Kat:4, Fatih	2897603	4101633	1	9
+Tribu Caffe Artigiano	Moda Caddesi Ağabey Sokak Gül Ap No:6/A Moda, Ağabey Sk. M., Kadıköy	2902493	4098457	2	9
+Kirpi Cafe Koşuyolu	Mehmet Akfan Sokağı No:31, Kadıköy	2904050	4100900	2	9
+MiniPark Cafe & Restaurant	Uzunçayır Cd. Konak İş Mrk No 30 Dukkan 7, Kadıköy	2904809	4099686	1	9
+Çay Tarlası Cafe	Dr. Esat Işık Cd. No:34/D, Kadıköy	2902669	4098492	2	9
+Böğürtlen Butik Cafe	Yoğurtçu Parkı Cd 68/A, Kadıköy	2903303	4098417	2	9
+Galata Lily Cafe	Lüleci Hendek Cd. no:69/A, Beyoğlu	2897512	4102540	1	9
+Cafe Del Sarto	Meşrutiyet Cd. 7a, Beyoğlu	2897692	4103379	2	9
+Kuzguncuk Cinaralti Cafe	Kuzguncuk Çarşı Cd 3/A, Üsküdar	2902956	4103658	2	9
+Suppa Cafe & Lounge	No:, Beylerbeyi İskele Cd. No:3, Üsküdar	2904542	4104477	2	9
+Bay Mantı & Cafe	No:68 / A, İcadiye Cd. No:68, Üsküdar	2903121	4103394	1	9
+Mavera Cafe&Restaurant	Kısıklı Büyük Çamlıca Cd. No:50, Üsküdar	2906481	4102609	1	9
+Asterya Nargile Cafe	Ayhan Işık Sokak 8, Beyoğlu	2897998	4103439	2	9
+Vosvos Cafe Bar	Gazeteci Erol Dernek Sok. 11/A, Beyoğlu	2898011	4103395		9
+Etlioğulları Cafe&Restaurant	Laleli Cd. No:42, Gaziosmanpaşa	2891463	4105898	1	9
+Trend Cafe Lounge	Millet Cd. No:2-4, Sultangazi	2889995	4109941	1	9
+GÖLET CAFE & Restaurant	Avrupa konutları tem, Sultangazi	2890456	4108921	2	9
+eGZOZ Lounge & Cafe	34406, Ayazma Cad. No:16, Kağıthane	2898168	4108247	2	9
+The House Cafe Akaretler	Süleyman Seba Cd. No:16, Beşiktaş	2900284	4104219	1	9
+Shishly Cafe and Bistro	Abide-i Hürriyet Cd No:122, Şişli	2898771	4106240	2	9
+Hakan Cafe and Patisserie	Barbaros Blv. No:1, Beşiktaş	2900661	4104258	2	9
+Epope Cafe & Restaurant	Değirmen Sok, Muallim Naci Cd. No:5, Beşiktaş	2902629	4104815	2	9
+Ortaköy Cafe Kahvaltı	Eski Bahçe Sk. No:31 D:33, Beşiktaş	2902505	4104984	2	9
+Adeks Internet Cafe	Barbaros Blv. No:59, Beşiktaş	2900748	4104675	2	9
+The House Cafe Corner	Teşvikiye Cd. 2/A, Şişli	2899426	4104884	1	9

@@ -1,0 +1,401 @@
+#2_100_5 2_100_6 2_110_1 2_101_2 2_99_6 2_117_4 2_101_4 2_101_3 4_415_5 4_414_5 3_207_3 3_206_2 3_206_3 2_103_2 2_111_2 2_102_5 2_103_5 2_116_5 2_102_4 2_102_1 2_102_2 2_116_6 2_100_4 2_100_3 2_114_4 2_103_3 2_115_5 2_102_6 2_113_4 2_118_5 2_115_4 2_104_1 2_102_3 2_103_4 2_111_1 2_112_2 2_113_3 2_109_1 2_117_5 2_118_4 2_117_6
+Chenang Clinic	Jalan Pantai Cenang Pulau Langkawi	9972301	630235	6	9
+Osel Clinic	72A Jalan Prof Diraja Ungku Aziz, Petaling Jaya	10163590	311853	5	9
+Yuri Clinique	C-1-01 Sunsuria Forum.1, Jalan Setia Dagang AL U13/AL Setia Alam, Shah Alam	10146848	310611		9
+Bright Clinic	A-02-09 Sunway Geo Avenue, Bandar Sunway, Subang Jaya	10160996	306790	33	9
+The Smile Clinic	No. 86, Jalan Burhanuddin Helmi, Kuala Lumpur	10162115	315249	6	9
+Clique Clinic	4 Jalan 19/36, Petaling Jaya	10162648	311825	6	9
+Pulse Clinic	61A, Jln Sultan Ismail, Bandar Kuala Lumpur	10171095	314718		9
+Pulse Clinic	118A Neil Rd, Level 2, Singapore	10384178	127900		9
+Clinic Amcen	43, Jalan Lim Cheng Chuan, Taman Tempua, Simpang Ampat	10047710	527110		9
+Astute Clinic	Lot L2-18, 2nd Floor, DC Mall, Plaza DC, Damansara City, 6, Jalan, Kuala Lumpur	10166150	314663		9
+Tulips Clinic	32a Jalan PJU 8/5G, Petaling Jaya	10160651	316638	5	9
+The DRx Clinic	302 Orchard Rd,  16-01 Tong Building, Singapore	10383471	130401		9
+Newcastle Clinic	541 Orchard Road, 14-02 Liat Towers, Singapore	10383051	130524	6	9
+The Arcadia Clinic	Acacia Court, 2 Pandan Vly, Singapore	10377925	132056	5	9
+The Animal Clinic	109 Clementi Street 11,  01-17/19, Singapore	10377070	132224	33	9
+Biomedicare Clinic	2 Jalan Ekoperniagaan 1, Tebrau	10372438	157748	5	9
+The Clifford Clinic	50 Raffles Pl,  01-01 Singapore Land Tower	10385199	128475		9
+Aspen Clinic	283 Bishan Street 22,  01-185, Singapore	10384472	135895	6	9
+Liang Clinic	55 Siglap Rd,  B1-15/16 Siglap Centre, Singapore	10392311	131276		9
+Tanamera Clinic	73 Bedok South Ave 3, Singapore	10394424	131981	6	9
+PrimeCare Dental Clinic	First Floor, Kuchai Lama, 7, Jalan Kuchai Maju 1, Petaling	10168923	309101	6	9
+Primecare Dental Clinic	19-G, Jalan Temenggung 21/9, Cheras	10178722	305410	6	9
+Primecare Dental Clinic	28A, Jalan 2/16, Bandar Baru Selayang, Batu Caves	10165736	325688	6	9
+Gill's Veterinary Clinic	10-A, Jalan Bagan Jermal, George Town	10030520	543669	33	9
+1st Dental Clinic	2-1-01 D'vida Jalan Bazar U8/101, Shah Alam	10153584	309762	6	9
+Ardent Dental Clinic	Eco Ardence, No. 29 (Ground Floor), Jalan Eco Ardence D U12/36D, Shah Alam	10147752	308787	6	9
+Smileworks Dental Clinic	A-2-05 Oasis Ara Damansara, Jalan PJU 1A/7A, Petaling Jaya	10157550	311339	6	9
+USJ Animal Clinic	Jln USJ 8/2B, Subang Jaya	10159013	304370	33	9
+Medissa Dental Clinic	No. 139 (Ground Floor, Jalan SS 15/5a, Subang Jaya	10159042	308167	6	9
+Animal Clinic SS14	68 Jalan SS 14/2, Subang Jaya	10158994	307282	33	9
+Q&M Dental Clinic	6, Jalan SS 2/66, Petaling Jaya	10161968	311845	6	9
+Lumiere Dental Clinic	19, Jalan Puteri 2/1, Puchong	10161631	302461	6	9
+Voon Dental Clinic	No 75, 0, Jalan Batu Nilam 4, Klang	10143688	300768	6	9
+Claws Veterinary Clinic	2-1, Jalan Ramin 3, Klang	10145472	298860	33	9
+Oralis Dental Clinic	50, Jalan SS 23/11, Petaling Jaya	10161294	311774	6	9
+Circle Dental Clinic	108-A (First Floor, Jalan SS 24/2, Petaling Jaya	10161233	311355	6	9
+Pearlfect Dental Clinic	Pusat perdagangan, 103, Jln Perdagangan 1, Grisek	10266135	221687	6	9
+Smiles Dental Clinic	67a, Jalan Anggerik Vanilla N 31/N, Shah Alam	10153821	300409	6	9
+Paramount Dental Clinic	108 Hougang Ave 1,  01-1275, Singapore	10389043	135261	6	9
+BioSmile Dental Clinic	No. 18A, Tingkat Satu, Jalan SS 2/24, Petaling Jaya	10162041	311323	6	9
+The Clinic at Ara Damansara	7-G, Pusat Dagangan NZX Jalan PJU 1A/41B, PJU 1A, Petaling Jaya	10159063	311399	5	9
+Dr Jane Clinic	13 Persiaran Tropicana, Petaling Jaya	10159503	313707	33	9
+Avident Dental Clinic	10-1, Jalan Kuchai Maju 1, Off Kuchai Lama, Petaling	10168767	309051	6	9
+Clarity Dental Clinic	20 Jalan Universiti, Petaling Jaya	10163600	311835		9
+Da Vinci Clinic	15-2, The Boulevard Office, Mid Valley City, 59200 Kuala Lumpur, Bandar Kuala Lumpur	10167776	311744	6	9
+Catnest Veterinary Clinic	No 2A & 3A, Jln Suarasa 8/7, Cheras	10175777	304703	33	9
+Pang Dental Clinic	43-1, Jalan Sri Permaisuri 8, Kuala Lumpur	10170801	310163	6	9
+Berkat Sentral Clinic	G12 , Ground Floor, Block C, Platinum Sentral, Jalan Stesen Sentral 2, Bandar Kuala Lumpur	10168887	313599	5	9
+Blanc Dental Clinic	2F-35, 2nd Floor, Bangsar Village II, No.2, Jalan Telawi 1, Kuala Lumpur	10167154	313071	6	9
+Pulse Clinic Bangsar	Ground floor, 11, Jln Telawi 3, Kuala Lumpur	10167108	313244		9
+Halina Dental Clinic	7A, Tingkat, Klinik Pergigian Halina, 1, Lorong Ara Kiri 1, Kuala Lumpur	10166988	312853	6	9
+LS Dental Clinic	35A, Susunan Stesen 18, Ipoh	10107111	454338	6	9
+Clinic Dr. Quak	35A, Jalan Bakar Arang, Sungai Pasir	10047995	562656	5	9
+Nadia Veterinary Clinic	52, Jalan Nova U5/N, Shah Alam	10154776	317682	33	9
+Damai Veterinary Clinic	P011, Jalan PJU 10/3, Petaling Jaya	10159285	319530	33	9
+Medic Clinic 天恩家醫專科診所	Plaza Menjalara, 29 Jalan 4/62A, Batu	10163000	319407	5	9
+C&D Veterinary Clinic	15, Jalan 9/62a, Batu	10163209	319446	33	9
+iFloss Dental Clinic	Unit G-1-1, First Floor, Block G of Plaza Arkadia, Jalan Residen 3, Batu	10163570	318571	6	9
+MyCity Dental Clinic	150, Jalan Selingsing 5, Off, Jln Kuching, Batu	10167056	319650	6	9
+Everglow Dental Clinic	A-G-2, Boulevard Business Park, Jalan Kepayang, Off, Jln Kuching, Batu	10167002	319880	6	9
+NURMI Veterinary Clinic	26 Jalan 5/1A, Rawang	10148799	328063	33	9
+Carewell Dental Clinic	Menara KLH, 2 Jalan Kasipillay, Bandar Kuala Lumpur	10168568	317696	6	9
+Tooth and Co. Dental Clinic	61-G, Jalan Bandar Rawang 2	10157761	332421	6	9
+Selayang Veterinary Clinic	21-G, 21-G, Jalan Paragon Utama 1, Batu Caves	10164124	323433	33	9
+House Dental Clinic	G-15, RESIDENSI KEPONGMAS No.7, Jalan Metro Perdana Barat Taman, Batu	10164200	321989	6	9
+Daddy Dental Clinic	No 21-LG, Jalan Melati Utama 4, Setapak	10172986	322425	6	9
+Klebang Veterinary Clinic	18, Jalan Lintasan PPK 2, Chemor	10111967	468670	33	9
+Dental Designs Clinic	4 Robinson Rd, Level 3 The House Of Eden, Singapore	10385103	128232	6	9
+Vincere Aesthetics Clinic	111 Somerset Rd,  03-20, Singapore	10383715	130006		9
+Killiney Medical Clinic	61 Killiney Rd, Singapore	10383947	129897		9
+DTAP Clinic - Robertson	Robertson Walk, 11 Unity St, Singapore	10384160	129216	5	9
+Island Veterinary Clinic	114 Jurong E St 13, Block 114 01-404, Singapore	10373469	133924	33	9
+International Medical Clinic	1 Orchard Boulevard, Singapore	10382400	130303		9
+Apex Veterinary Clinic	462 River Valley Rd, Singapore	10382658	129356	33	9
+Cove Aesthetic Clinic	501 Orchard Rd,  04-07, Singapore	10383067	130443	6	9
+Greenlife Dental Clinic	446, 01-193 Clementi Ave 3, Singapore	10376512	131261	6	9
+Greenlife Dental Clinic	Blk 185 Toa Payoh Central,  01-334, Singapore	10385002	133276	6	9
+Greenlife Dental Clinic	210 New Upper Changi Rd,  01-733, Singapore	10393159	132489	6	9
+Central Clinic & Surgery	Blk 450 Clementi Avenue 3, Singapore	10376554	131349	6	9
+Oasis Veterinary Clinic	15 Venus Rd, Singapore	10382767	135841	33	9
+United Veterinary Clinic	107 Ang Mo Kio Ave 4,  01-148, Singapore	10383746	137149	33	9
+Liberty Orthopaedic Clinic	3 Mount Elizabeth,  14-14 Medical Centre, Singapore	10383545	130540		9
+My Braces Clinic	Chip Bee Gardens, 43 Jalan Merah Saga, Singapore	10379645	131024		9
+T Dental Clinic	5 & 7, Jalan Pendekar 15, Skudai	10365553	151482	6	9
+MediSpring Dental Clinic	7508, Jln Enggang 19, Kulai	10363818	165981	6	9
+Medini Dental Clinic	14-01, Jln Padi Emas 1/2, Johor Bahru	10370848	149375	6	9
+Light Dental Clinic	22, Jalan Eko Botani 3/2, Iskandar Puteri	10361848	144056	6	9
+T Medical Clinic	5 Upper Boon Keng Rd,  01-14, Singapore	10387216	131231		9
+Genesis Veterinary Clinic	Yishun Central 1,  01-43, Singapore	10383677	142531	33	9
+Sozo Aesthetic Clinic	1 Raffles Pl,  05-12/13, Singapore	10385097	128422		9
+Rochor Dental Clinic	175 Bencoolen St,  01-54/50/51, Burlington Square, Singapore	10385226	130269	6	9
+Kensington Family Clinic	14D Kensington Park Rd, Singapore	10386617	136536		9
+C&K Dental Clinic	320, Jalan Dato Sulaiman, Johor Bahru	10376434	148725	6	9
+Dental Clinic C.H.Tee	35-1,37-1, 37, Jalan Sutera, Johor Bahru	10376869	149309	6	9
+Puteri Dental Clinic	G-168, 1, Jalan Tanjung Puteri, Johor Bahru	10376904	146008	6	9
+TAG Dental Clinic	Suite 20-17, Austin 18 Versatile Business Suites, Jalan Austin, Tebrau	10378735	154690	6	9
+Oasis Family Clinic	56 New Upper Changi Rd,  01-1322 Bedok Ixora, Singapore	10394115	132512		9
+MySmile Dental Clinic	Ground & First Floor, Lot 3, Block B1, Saradise, Jalan Stutong, Kuching	11035842	150532	6	9
+O2 Medical Clinic	527D Pasir Ris Street 51,  1-05, Singapore	10394820	136956		9
+Zenith Medical Clinic	266C Punggol Wy,  01-374, Singapore	10389754	140517		9
+GeBuu Veterinary Clinic	24, Persiaran Idaman, Kluang	10331379	202699	33	9
+Loh Child Specialist Clinic	Jln Tan Sri Teh Ewe Lim, Jelutong	10030820	539249	5	9
+Dr. Boo Clinic and Surgery	NO24 Tingkat Bawah, Jalan Persiaran Putra, Bandar Baru Baron, Kuah	9985076	631705	6	9
+Hello Dental Clinic Subang	Level 2-02, Wisma Conlay, 1, Jalan USJ 10/1a, Subang Jaya	10158635	304843	6	9
+Smileway USJ Dental Clinic	No 77-2 (1st Floor, Jalan USJ 21/10, Subang Jaya	10158197	302694	6	9
+Super Pawers Animal Clinic	21, Jalan Setia Perdana BD U13/BD, Shah Alam	10146931	312295	33	9
+Izzu Child Specialist Clinic	NO. 3-G, 06, Jalan Bazar U8/101, Shah Alam	10153653	309865	6	9
+TGGD Medical and Dental Clinic	Level 1, Top Glove Tower, No.16, Persiaran Setia Dagang,, Setia Alam, Shah Alam	10145898	310797	6	9
+Little Pets Veterinary Clinic	31, Jalan Eco Ardence D U12/36D Ardence Crest, Shah Alam	10147754	308767	33	9
+Dr Izzi Dental Clinic	8, Jalan Bola Tampar 13/14, Shah Alam	10154003	308309	6	9
+All Smile Dental Clinic	4G, Jalan Puteri 2/2, Puchong	10161578	302415	6	9
+Yeoh Veterinary Clinic & Surgery	126 Jalan SS 24/2, Petaling Jaya	10161286	311407	33	9
+Happykids Child Specialist Clinic	No. 86, Jalan SS 24/2, Petaling Jaya	10161153	311319	6	9
+Vetology Veterinary Clinic and Surgery	Zenith Corporate Park, G-02, Pinnacle Kelana Jaya, Jalan SS 7/26, Petaling Jaya	10159346	310377	33	9
+L and M Dental Clinic PJ	21 Jalan 20/14, Petaling Jaya	10162527	310709	6	9
+Dr. Smile Dental Clinic	443 Clementi Ave 3,  01-81, Singapore	10376431	131437	6	9
+Chin and Wong Dental Clinic	65-1, Jalan Dataran Cheras 3	10176360	303507	6	9
+Valley Pets Veterinary Clinic	10-G, Jalan SL 1/13, Cheras	10179114	304215	33	9
+Mr. Dentiste Dental Clinic	16A, Jalan Awan Hijau, Petaling	10167024	308180	6	9
+Gan and Ding Dental Clinic	6, Jalan Lazat 2, Petaling	10168077	307789	6	9
+We Smile Dental Clinic	No 7-1-4, Jalan 3/109f, Danau Business Centre, Kuala Lumpur	10168695	310036	6	9
+Lau Dental Clinic and Surgery	77 & 75, 85-1, Jalan Radin Tengah, Petaling	10169133	306876	6	9
+Smile Partners Dental Clinic	A-7-5 (5th Flr) Block A, The Suites, Jaya One, 72 A, Jln Profesor, Petaling Jaya	10163521	311853	6	9
+Kitty's Care Veterinary Clinic	100, Jalan Dwitasik, Kuala Lumpur	10171358	310205	33	9
+Ardent Care Dental Clinic	8, Jalan Midah 3, Kuala Lumpur	10173270	310227	6	9
+White Perfect Dental Clinic	34-5, Jalan 5/101C, Off, Jln Kaskas, Kuala Lumpur	10174004	310102	6	9
+Usmile Ismail Dental Clinic	The Soho Suites KLCC, Building B1 Floor, 3A, Jalan Perak, Bandar Kuala Lumpur	10170999	315396	6	9
+Ting Skin Specialist Clinic	136, Jln Imbi, Bandar Kuala Lumpur	10171474	314558		9
+Damansara Heights Veterinary Clinic	79, Jalan Medan Setia 1, Kuala Lumpur	10165402	315024	33	9
+Bangsar Veterinary Clinic and Surgery	94, Lrg Maarof, Kuala Lumpur	10167313	313246	33	9
+123 Child Specialist Clinic	36, Jalan Metro Perdana 8, Batu	10164252	321488	6	9
+Sparkle Care Dental Clinic	Block Bellamy, Level 1, Unit B-1-3, Plaza Arkadia, Batu	10163467	318685	6	9
+Dental K Dental Clinic	No 22-2 (Above BurgerKing, Jalan 24/70a, Kuala Lumpur	10165110	316318	6	9
+Firststep Child Specialist Clinic	Unit No B2-3A Plaza Damas 3, Batu	10165718	316319	6	9
+RE Plastic Surgery Clinic	A4-UG1-03, Jalan Dutamas 1, Kuala Lumpur	10166659	317051		9
+Km Animal Clinic And Surgery Sdn. Bhd	No.5, Jalan Industri Batu Caves 1/1	10168832	323273	33	9
+Zaara at Platinum Dental Clinic	22, Plaza Crystalville Setapak	10171749	320193	6	9
+Dr. Chua's Family Clinic	638 Jurong West Street 61,  02-04, Singapore	10369760	134183	6	9
+Shenton Family Medical Clinic	The Pinnacle@Duxton, 1 Cantonment Rd, Singapore	10384097	127557	6	9
+Shenton Family Medical Clinic	Blk 160 Yishun St 11, Singapore	10383330	143232		9
+Pets Avenue Veterinary Clinic	8 Empress Rd,  01-11, Singapore	10380560	131660	33	9
+Tanjong Pagar Medical Clinic	1 Tanjong Pagar Plz,  01-06, Singapore	10384317	127604		9
+Singapore Veterinary Animal Clinic	768 Woodlands Ave 6,  01-11 Woodlands Mart, Singapore	10379840	144555	33	9
+Dr. Care Medical Clinic	Blk 18 Jln Membina,  02-11, Singapore	10382679	128548	6	9
+Town Vets Animal Clinic	22 Havelock Rd, Singapore	10382857	128889	33	9
+Icare Medical and Wellness Clinic	22 Havelock Rd, Singapore	10382875	128871		9
+Healthway West Coast Clinic	Blk 727 Clementi West St 2, Singapore	10376324	130574	6	9
+SBCC Baby and Child Clinic	721 Ang Mo Kio Ave 8,  01-2805, Singapore	10384783	137216	6	9
+EGA Juice Clinic FORUM	583 Orchard Rd,  B1-11 Forum Shopping Mall, Singapore	10382861	130602		9
+Parkway Shenton Medical Clinic	1 Jelebu Road, Bukit Panjang Plaza 03-02, Singapore	10376456	137972	6	9
+Care Plus Dental Clinic	26A, Jalan Jati 1, Iskandar Puteri	10365590	149921	6	9
+BestMed Family Clinic & Homecare	Blk 126 Canberra St,  01-04 Multistorey Car Park, Singapore	10383411	144597		9
+Healthway Toa Payoh Clinic	Blk 177 Toa Payoh Central 1, Singapore	10384876	133390	6	9
+SmiLings Dental Clinic JB	54, Jalan Serampang, Johor Bahru	10376871	148405	6	9
+Teo Orthopaedic Specialist Clinic	No. 22, Ground Floor Block B, Wisma Maria, Jalan Ngee Heng, Johor Bahru	10375941	146639		9
+Curamed Medical & Aesthetic Clinic	1187 Upper Serangoon Rd, Singapore	10388722	136171	6	9
+Teng & Ho Dental Clinic	6, Jalan KPMB 1, Bukit Piatu	10226889	220604	6	9
+Kaseh Animal Clinic & Surgery	46 & 46-1, JALAN IMPIAN 2, TAMAN PENGKALAN IMPIAN, Bukit Lintang	10231747	222666	33	9
+Calrose Medical Family Clinic	231A Sumang Ln,  01-05, Singapore	10389207	140232	5	9
+Amd Clinic Pasir Gudang	71, Jalan Serangkai 4, Pasir Gudang	10388823	148471		9
+V Care Animal Clinic	Lot 4634, Jalan Dusun Muda, Kubang Kerian	10224704	611728	33	9
+Dr Christina's Dental Clinic	No. 37, Lot 5387, RH Plaza, Lorong Lapangan Terbang 1, Kuching	11034948	150376	6	9
+D. Dentist Dental Clinic	Ground Floor, Lot 2582, Block 10, Kuching Central Land District No.	11033884	152273	6	9
+A and L Dental Clinic	Lot 13013 (Ground Floor), Block 16, KCLD, Gala City Commercial Shops, Kuching	11035297	151305	6	9
+Sunriz Veterinary Clinic and Surgery	Lot. No. 61, 5, Jalan Benoni, Papar	11593497	570324	33	9
+Gomez Smiles Dental Clinic Cyberjaya	Ground Floor, MCMC Tower 2, Jalan Impact, Persiaran Multimedia, Cyberjaya	10166254	292279	6	9
+Kitty's Care Veterinary Clinic Putrajaya	no 18, Jalan P8G1, Putrajaya	10167855	292564	33	9
+Grace Dental Clinic Seri Kembangan	Ground Floor, 1503B, Jalan Besar, Seri Kembangan	10170525	302152	6	9
+Edge Clinic @ Old Klang Road	G-3A, Avantas Residence, Jln Klang Lama, Kuala Lumpur	10167669	310045		9
+Nazirin Skin Clinic (DRN Wellness Sdn Bhd)	59-1, Mid Valley Megamall, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167738	311944		9
+Dr Kamsiah Dental Specialist Clinic	19, Jalan Wan Kadir 2, Kuala Lumpur	10162891	313925		9
+Penang X-Ray Specialist Clinic	316-H, Jalan Dato Keramat, George Town	10032078	541250	6	9
+Bright Star Baby and Child Clinic	Lot G-3A, Condo, Jln Tandok, Kuala Lumpur	10167522	312588	6	9
+Dr M Dental Clinic Ipoh 怡保牙医牙科诊所	2, Jalan Pusat Perniagaan Falim 3, Ipoh	10106525	458283	6	9
+Dr. Chin's Children Specialist Clinic	Kepong, 3-18A, Jalan Desa 2/2	10161535	320933	6	9
+Kitty's Care Veterinary Clinic Setapak	NO 6-G, Jalan Suria Setapak	10170215	320584	33	9
+Great Wall TCM Family Clinic	75D Redhill Rd,  01-106 &  01-114, Singapore	10381577	128837		9
+AAVC Animal & Avian Veterinary Clinic	716 Yishun Street 71,  01-254, Singapore	10382755	142640	33	9
+A Line Dental Braces Clinic	1 Coleman St,  03-01, The Adelphi, Singapore	10385146	129129		9
+Atlas Medical Derma Regen Clinic	9 Temasek Boulevard,  11-03, Tower Two Suntec, Singapore	10385904	129556		9
+57 Medical Clinic - Geylang Bahru	Geylang Bahru Ville, 57, Singapore	10386897	132352	6	9
+PEP HV Treatment Clinic Anteh	1 Lor 22 Geylang, Singapore	10388230	131284	6	9
+SG Dental Clinic Johor Bahru	24, Jalan Perang, Johor Bahru	10377387	148157	6	9
+Astute Medical Aesthetics and Laser Clinic	252 Tembeling Rd,  01-08 Tembeling Centre, Singapore	10390519	130664		9
+K L Tay Clinic and Surgery	632 Bedok Reservoir Rd, Singapore	10391477	133228		9
+Light of Life Veterinary Clinic and Services	703 Bedok Reservoir Rd, Singapore	10391995	133707	33	9
+Healthway Medical Clinic - Compassvale Link	Multi Storey Car Park, 267 Compassvale Link, Singapore	10389713	138321	6	9
+Smile Makers Dental Clinic at Setia Alam	NO 63-GF & 1F, Persiaran Setia Utama, Shah Alam	10146939	312573	6	9
+Smile Doctor Dental Clinic Ara Damansara	H-1, 1, Jalan PJU 1a/20e, Petaling Jaya	10157885	312004	6	9
+Tooth Family Dental Clinic - Petaling Jaya	11 Jalan Sri Manja 2A, Petaling Jaya	10164937	307460	6	9
+Inspired Dental Clinic (Invisalign Platinum Provider)	4, Jalan Tun Mohd Fuad, Kuala Lumpur	10162812	313966	6	9
+Lagenda Medical Clinic (Laser Kulit Estetik)	56, Jalan Lagenda 3, Sungai Petani	10049998	565726		9
+K-Smile Dental Clinic Mont Kiara	17, Jalan Solaris 3, Batu	10165923	317509	6	9
+Official: Singapore Sports and Orthopaedic Clinic (SSOC) 新加坡运动与骨科外科诊所	6 Napier Road, Singapore	10382021	130722		9
+Dr Izzi Dental Clinic (Klinik Pergigian Dr Izzi)	39- AAB (Menara C) Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah	10175298	312803	6	9
+Bright Smile Times Square Dental Clinic - Invisalign Provider	Miri	11398493	439405	6	4
+Neo Smile Dental Clinic 新微笑美学牙医诊所 Sri Petaling Kuala Lumpur Malaysia	2 Jalan Radin Bagus, Petaling	10169163	307080	6	9
+Teeth Care Dental Clinic (Certified Invisalign & Angel aligner provider)	No :9-1 (First Floor), Block A, Plaza KLTS, Jln Gombak, Setapak	10170248	320383	6	9
+Just Dental Clinic - Jalan Dato Lim Hoe Lek Branch	34 Jalan Dato Lim Hoe Lek, Kuantan	10332722	382304	6	9
+Clinic365	191, Jln Pudu, Bandar Kuala Lumpur	10170976	313857		9
+H Clinic	24, Jalan Sultan Abdullah, Taiping	10074263	485207	33	9
+IG Clinic	7509 Lorong Mesra Permai 6, Butterworth	10039580	543090	6	9
+A.M clinic	88-N, Jln Masjid Negeri, George Town	10030321	538904		9
+iCARE Clinic	No.7 Lorong Tiram 2 Kelibang Pusat Mas, Kuah	9983632	632795	6	9
+Annura Clinic	58, Persiaran Putra, Utan Aji	10019743	642197	5	9
+CLEO Clinic	14, Jalan 30/70a, Kuala Lumpur	10164875	316338	6	9
+The Retreat Clinic	26, Ground Floor, Jln Setia Dagang AK U13/AK, Shah Alam	10146895	310738		9
+Revine Clinic	No 23A-3A, Level 1 @ Tower 8, UOA Business Park, 1, Jalan, Shah Alam	10158859	308574	6	9
+Wai Clinic	A-1-40, Block A, First Floor, IOI Boulevard, Jalan Kenari 5, Puchong	10162135	304681		9
+Glowmedics Clinic	No G-01, The Cruise Residence, Jalan Puteri 7/1, Puchong	10162285	302335	6	9
+AssuranZ Clinic	33 Lorong Batu Nilam 21C, Klang	10144241	299846	6	9
+The Urban Clinic	321 Orchard Road, Orchard Shopping Centre,  03-00, Singapore	10383796	130156		9
+Ozhean Clinic	GF, 1-37, Residensi Park Bukit Jalil Persiaran Jalil Utama Bandar, Petaling	10167191	305272		9
+Ozhean Clinic	156, Jalan Maarof, Kuala Lumpur	10166919	314242		9
+MediHome Clinic	32, Ground Floor, Jalan Jalil 1, Bumi Bukit Jalil, Lebuhraya, Petaling	10167002	304962		9
+BeauLife Clinic	10 Jalan Jalil Jaya 4, Petaling	10167348	305896	33	9
+DentalFirst Clinic	No.1-3, Blok 6, Jalil Link, Jalan Jalil Jaya 7, Petaling	10167374	305893	6	9
+LeeVet Clinic	Kuchai Lama, 35 & 37, Jalan Kuchai Maju 1, Petaling	10168822	309097	33	9
+Elegant Clinic Malaysia	39 Jalan 2/116B, Petaling	10168928	308903	33	9
+Elegant Clinic Malaysia	39 Jalan 2/116B, Petaling	10169310	308564	33	9
+Alainn Clinic	G-6, Infinity Tower, 28, Jalan SS 6/3, Petaling Jaya	10159972	310679		9
+Acts Clinic	Pusat Komersial, 338-G, Jalan Haruan 5/8, Rasah	10191994	270187	5	9
+HS Clinic	54g Jalan Prima 5, Batu	10163557	321352	33	9
+HS Clinic	54g Jalan Prima 5, Batu	10164077	321404	33	9
+Union Clinic	No. 52, Jalan Temenggong Salau, Bau, Bau	11015576	141716	6	9
+Caring Clinic	10 Lorong Tanjung Aman 2, Butterworth	10038649	542838	6	9
+D&A Clinic	Unit D-G-8, Perdana, Plaza Arkadia, 3, Jalan Intisari, Batu	10163560	318743		9
+Biogenesis Clinic	1 Jalan Sri Hartamas 1, Kuala Lumpur	10165515	316347	33	9
+Rampai Clinic	No.13-3, Jalan Seri Rejang Rampai Business Park, South, Setapak	10172765	319626		9
+Rexults Clinic	302 Orchard Rd,  17-01 Tong Building, Singapore	10383465	130395		9
+DTAP Clinic	10 Sinaran Dr,  08-31 Medical Centre, Singapore	10384424	132106		9
+Kinder Clinic	290 Orchard Rd,  07-02/03 Paragon, Unit, Singapore	10383567	130355	5	9
+The Orthodontic Clinic	No. 9 Scotts Road, Scotts Medical Center  08-02, Singapore	10383207	130659		9
+The Veterinary Clinic	476 Tampines Street 44,  01-201, Singapore	10395303	136114	33	9
+Biomedicare Clinic	2 Jalan Ekoperniagaan 1, Tebrau	10372349	158475	5	9
+M-Aesthetic Clinic	10 Sinaran Dr,  11-07/08 Novena Medical Center, Singapore	10384422	132122		9
+Ong's Clinic	175 Bencoolen St,  01-44 Burlington Square, Singapore	10385278	130223	6	9
+Zest Clinic	80 Marine Parade Road  05-04/05 Parkway Parade Medical Centre, Singapore	10390516	130148	6	9
+Shim Clinic	168 Bedok South Ave 3,  01-473 HIV PEP Singapore	10394466	132002	6	9
+Seasons Clinic	844 Tampines St 82, Singapore	10393654	135192	6	9
+Ryna Clinic	B-54, Lorong IM 5/2, Persiaran Sultan Abu Bakar, Kuantan	10329256	382327		9
+Uni Clinic	Unisquare Commercial Centre, Sublot 23, Kuching - Samarahan Expressway, Kota Samarahan	11041782	146559	5	9
+Borneo Clinic	No 56, Lot 3557, Ground Floor, Tabuan Tranquility, Off, Jalan Canna, Kuching	11039176	151290		9
+Unicare Clinic	Lor Akalifa 3B, Kuching	11032114	156092		9
+Country Clinic	679, Synergy Square, Jalan Matang, Kuching	11029691	157364	5	9
+Nazren's Clinic	Lot 1406 Ground Floor, Jalan Kubu,Centre Point Phase 2, Miri	11398348	438663	5	9
+Ting Clinic	13, Jalan P Ramlee, Kuching	11034127	155669	6	9
+L Dental Clinic	17A, Jln Angsana, Air Hitam	10028419	538874	6	9
+AcuVet Veterinary Clinic	25E, Jalan Gottlieb, George Town	10030007	543064	33	9
+PrimeCare Dental Clinic	7A, Jalan Bunga Melur 2/18, Shah Alam	10150809	307111	6	9
+Primecare Dental Clinic	56, Jalan SS 21/58, Petaling Jaya	10162137	313727	6	9
+A.M clinic - Penang	88-N Jalan Masjid Negeri Taman Greenview, George Town	10030221	539059		9
+Teethtime Dental Clinic	399, Jalan Burma, George Town	10031110	543172	6	9
+Cenang Animal Clinic	jalan pandak mayah 6, Kuah	9985014	632201	33	9
+Chenang Clinic,kuah	Jalan Pandak Mayah 5, Kuah	9984928	632134	5	9
+Tejani Medical Clinic	547M, Jalan Wee Hein Tze, Tanjong Bungah	10028397	546584	5	9
+Cosmic Dental Clinic	38, Jalan BPU 1, Puchong	10162035	299417	6	9
+LD Dental Clinic	111, First Floor, Jalan Mahogani 5/KS07, Klang	10144689	299302	6	9
+Primer Cherang Clinic	Emporis, Persiaran Surian, Petaling Jaya	10157133	315711		9
+Dental Care4u Clinic	No. 12, Jalan Pinggiran USJ 1/8, Taman Pinggiran USJ, Subang Jaya	10155582	305250	6	9
+1st Dental Clinic	2-1-01 D'vida Jalan Bazar U8/101, Shah Alam	10152818	310005	6	9
+1st Luxe Clinic	Jalan Bazar U8/101a, Shah Alam	10153594	309808	6	9
+Wah Dental Clinic	15-G, Jalan Setia Indah X U13/X, Shah Alam	10146101	309897	6	9
+iCare Dental Clinic	70, Jln Temenggung 17/9, Cheras	10178863	305305	6	9
+Subang ENT Clinic	29b Jalan SS 15/5A, Subang Jaya	10159268	307976	5	9
+Q & M Dental Clinic	First Floor, 6, Jalan Puteri 1/1, Puchong	10161604	302538	6	9
+Q & M Dental Clinic	No.106, 1, Jalan 2/23a, Setapak	10171828	320015	6	9
+Q&M Dental Clinic	14, groundfloor, Jalan Muar, Tangkak	10253856	226560	6	9
+Q&M Dental Clinic	230-1, Jalan Gajah Berang, Melaka	10224272	220669	6	9
+Q&M Dental Clinic	37, Jalan Persiaran Flora Utama, Batu Pahat	10294906	186788	6	9
+Lumiere Dental Clinic	No.114, Jalan PUJ 3/2, Taman Puncak Jalil, Seri Kembangan	10167499	302016	6	9
+32T Dental Clinic	17-1, Jalan Merbah 3, Puchong	10161794	304166	6	9
+GC Dental Clinic	46, 1st floor, Jalan PJS 8/6, Mentari Plaza, Petaling Jaya	10161127	307629	6	9
+Dr. Kyo Clinic	13-1, The Boulevard Mid Valley City, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167609	311745		9
+Qualiteeth Dental Clinic	21-1, Jalan Pusat Bch 1a, Rawang	10152601	332401	6	9
+Qualiteeth Dental Clinic	4, Persiaran Mergastua, Batu	10164439	320293	6	9
+Qualiteeth Dental Clinic	61, Jalan Seri Bintang 2, Batu	10164315	318740	6	9
+Qualiteeth Dental Clinic	7, Jalan BRP 7/2, Sungai Buloh	10155792	322931	6	9
+Anna Hoo Clinic	Anna Hoo Clinic, D-1-51, Block Dahlia, 10 Boulevard Jalan Kenanga, Petaling Jaya	10161336	313203		9
+Lai Dental Clinic	2E(1st floor, 2E, Jalan SS 22/25, Petaling Jaya	10161790	312793	6	9
+Paramount Dental Clinic	no.9, Jln 20/16, Petaling Jaya	10162401	310776	6	9
+JC Dental Clinic	11, Jalan 21/11b, Petaling Jaya	10162254	311050	6	9
+Elysian Dental Clinic	8-05A Persiaran Multimedia, Cyberjaya	10163599	292123		9
+Kindlehouse Dental Clinic	RA-G-3 & RA-1-3 Eve Suite, Jalan PJU 1A/41, Petaling Jaya	10159122	311285	6	9
+Petcare Veterinary Clinic	9145 & 9146, Jalan Bandar 4, Melawati	10175146	321096	33	9
+I-Teeth Dental Clinic	38, Jalan PJU 5/9, Dataran Sunway, Petaling Jaya	10159377	315087	6	9
+InSmile Dental Clinic	9-1, Jln BS 10/6, Seri Kembangan	10169724	303867	6	9
+Dentreat Dental Clinic	B-G-05, Street Mall Bangi Gateway Jalan Gerbang Wawasan 1, Bangi, Bandar Baru Bangi	10176485	293158	6	9
+Jhan Veterinary Clinic	No 35, Jalan 7/7c, Bandar Baru Bangi	10177465	296957	33	9
+Casa Dental Clinic	3343, Jalan 18/32, Seri Kembangan	10171416	300938	6	9
+Vertex Veterinary Clinic	26, Jalan 52/4, Petaling Jaya	10164572	310006	33	9
+Resident Dental Clinic	353, Jalan 5/57, Petaling Jaya	10165776	308617	6	9
+Dentalogy Dental Clinic	9 Jalan Desa Jaya, Kuala Lumpur	10168295	310206	6	9
+Toof Dental Clinic	45-B, Jalan Desa Bakti, Kuala Lumpur	10168390	310306	6	9
+Smileage Dental Clinic	78, (TINGKAT BAWAH, Jalan Sutera Tanjung 8/3, Skudai	10366862	151499	6	9
+Clinic Family Soo	65g Jalan Kuchai Maju 1, Petaling	10168710	309076		9
+Avenue Specialist Clinic	Level 3, Block C Mahsa Avenue Jalan Ilmu, Off, Jln Profesor Diraja, Kuala Lumpur	10164925	311750	6	9
+Philos Veterinary Clinic	925, Jalan 17/38, Petaling Jaya	10163598	312831	33	9
+Family Clinic Seventeen	923A, Jalan 17/38, Petaling Jaya	10163614	312834	6	9
+SW Dental Clinic	25, Jln Rasah Prima 2, Seremban	10193518	268901	6	9
+Nadia Dental Clinic	Wisma Leopad, No.1, First Floor Lobby B, No.5, Lengkok Tun Sambanthan, Bandar Kuala Lumpur	10168314	312802	6	9
+Livingwell Dental Clinic	Menara CIMB Suite 3A-2, Level 3A, Jalan Stesen Sentral 2, Bandar Kuala Lumpur	10168803	313645	6	9
+Tiho Dental Clinic	Wisma Lau Chung No. 11&13, 2nd Floor, Jalan Tun Perak, Bandar Kuala Lumpur	10169676	314892	6	9
+HBM Family Clinic	A-G-1, Glomac Damansara, Jalan Damansara, Taman Tun Dr Ismail, Kuala Lumpur	10162984	313518	6	9
+Manis Dental Clinic	NO 25-00 ( GROUND FLOOR, Jln Damai Perdana 6/1B, Cheras	10173766	305342	6	9
+I'Raffles Dental Clinic	Suite 1, Level 1, Pines Clubhouse, Jalan Sultan Abdul Samad, Kuala Lumpur	10170558	314473	6	9
+Venice Veterinary Clinic	43 Jalan Perniagaan Gemilang 1, Bukit Mertajam	10043982	535090	33	9
+Hello Dental Clinic	V06-02-05, Signature Retail Lot Lingkaran SV, Sunway Velocity, Jalan, Bandar Kuala Lumpur	10172186	312938	6	9
+Hello Dental Clinic	475, Jln Sultan Azlan Shah, Bandar Kuala Lumpur	10168256	318099	6	9
+Smileworks and Co. Dental Clinic	V03A-01-05, Menara Sunway Visio, Lingkaran SV, Bandar Kuala Lumpur	10172318	313037	6	9
+Idramawar Dental Clinic	32-1, Jalan Awf 1, Ampang	10176987	314585	6	9
+Lim Animal Clinic	2, Lorong Sepakat 4, Bukit Mertajam	10048000	534868	33	9
+Clinic RX Bangsar	43, Jalan Maarof Wisma TTGU (Ground Floor, Bandar Kuala Lumpur	10167447	312842		9
+Dentasmile Dental Clinic	42, Jalan Pengkalan Putra 1, Ipoh	10107497	455203	6	9
+LittleFoot Animal Clinic	98C, Jln. Kuala Kangsar, Ipoh	10108128	462446	33	9
+Millennium Dental Clinic	66-1 (Ground Floor, Jln PJU 8/5B, Petaling Jaya	10160524	316581	6	9
+Smile Dental Clinic	Wisma Shore Services, Lot C26-0, Ground Floor, block c, Jalan Ujong, Labuan	11524040	528101	5	9
+Skyhill Clinic HQ	24, Jalan Elektron F U16/F, Shah Alam	10151303	316162		9
+PUTEH Dental Clinic	16-1, Jalan 31/70a, Kuala Lumpur	10164855	316272	6	9
+Perfect32 Dental Clinic	Plaza Crystalvile, 25-2, Jalan 23/70a, Kuala Lumpur	10165144	316295	6	9
+Smileshop Dental Clinic	Kuala Lumpur	10165614	316417	6	4
+He Medical Clinic	Publika, D3-G4-3, Jalan Dutamas 1, Solaris Dutamas, Batu	10166555	317158	6	9
+NURMI Veterinary Clinic	26 Jalan 5/1A, Rawang	10148409	327611	33	9
+Alam Medic Clinic	24 Jalan 14/48A, Bandar Kuala Lumpur	10169212	318470	6	9
+Clinical Research Centre	Clinical Research Centre, Sarawak General Hospital, Jalan Hospital, Kuching	11034038	154324	6	9
+Cheang Dental Clinic	101, Jalan Bandar Rawang 2	10157905	332421	6	9
+Astana Dental Clinic	16 Lorong Dataran Wangsa, Setapak	10174165	320771	6	9
+Aesthetic & Medical Clinic	435 Orchard Road,  17-04/05 Wisma Atria Office Tower, Singapore	10383287	130375		9
+LSC Eye Clinic	290 Orchard Road,  16-01/02 Paragon Medical Tower 1 via Lift Lobby F, Singapore	10383617	130431	6	9
+Shiro Aesthetic Clinic	Mandarin Gallery, 333A Orchard Rd, Singapore	10383656	130208	6	9
+EHA Clinic - Jurong	492 Jurong West St 41, Singapore	10372523	135004	6	9
+Physio And Sole Clinic	21 Jurong Gateway Rd,  03-07, Singapore	10373977	133522		9
+Physio And Sole Clinic	170 Upper Bukit Timah Rd,  09-02 Shopping Centre, Singapore	10377593	134306		9
+Physio and Sole Clinic	1 Tampines Central 5,  07-09, Singapore	10394379	135298		9
+Family Care Clinic	415 Bukit Batok West Ave 4,  01-272, Singapore	10374667	136317		9
+Harmony Family Clinic	235 Choa Chu Kang Central,  B1-25, Singapore	10374850	137984	6	9
+Greenlife Dental Clinic	624 Choa Chu Kang Street 62,  02-228, Singapore	10374722	139832	6	9
+Greenlife Dental Clinic	727 Ang Mo Kio Ave 6,  01-4270, Singapore	10384628	137238	6	9
+Greenlife Dental Clinic	14 Beach Rd,  01-4661, Singapore	10386304	130352	6	9
+EyeWise Vision Clinic	6 Napier Rd,  06-04, Singapore	10381973	130730	6	9
+Oaklife Family Clinic	592G Balestier Rd, Singapore	10384246	132674		9
+ACJ Women's Clinic	820 Thomson Rd,  07-63 Mount Alvernia Medical Center D, Singapore	10383839	134178		9
+KIN Veterinary Clinic	780 Upper Bukit Timah Rd, Singapore	10376330	137267	33	9
+B & F Dental Clinic	11 Anamalai Ave, Singapore	10379459	133118	6	9
+Ensoul Medical Clinic	360 Orchard Rd,  08-01 International Building, Singapore	10383107	130622	6	9
+Terra Medical Clinic	Pacific Plaza, 9 Scotts Rd, Singapore	10383209	130647		9
+XD Aesthetic Clinic	9 Scotts Road, Pacific Plaza  06-07 Scotts Medical Centre, Singapore	10383210	130657	6	9
+Victory Clinic & Surgery	Blk 21 Ghim Moh Rd,  01-205, Singapore	10378854	131062		9
+Doctor W Clinic	8 Empress Rd,  01-09, Singapore	10380563	131666		9
+Dr.W Family Clinic	Farrer Gardens, 8 Empress Rd, Singapore	10380524	131633	6	9
+Alpha Dental Clinic	No. 26, Jalan Indah 16/5, Iskandar Puteri	10366419	148131	6	9
+Famicare Medical Clinic	55, Jalan Indah 16/12, Taman Bukit Indah, Nusajaya, Iskandar Puteri	10366489	147892		9
+Yap Dental Clinic	18, Jalan Indah 15/3, Iskandar Puteri	10365754	148050	6	9
+i-Dental Clinic Kulai	235a, Jln Kenanga 29/8, Kulai	10361754	164232	6	9
+Loke Skin Clinic	10 Sinaran Dr,  09-13 Novena Medical Center, Singapore	10384373	132085		9
+Comfort Dental Clinic	67a, Jln Mutiara 1/9, Skudai	10363172	151398	6	9
+Medini Dental Clinic	7-01 & 9, 01, Jalan Setia Tropika 1/28, Tebrau	10371130	154433	6	9
+Fuji Dental Clinic	13-1, Jalan Delima, Rimba Terjun	10339118	147875	6	9
+KidsHealth Paediatric Clinic	235 Yishun Street 21,  01-462, Singapore	10383818	143468	6	9
+Kindred Family Clinic	63 Kallang Bahru  01-435 Kallang Bahru Ville, Singapore	10386867	132113		9
+Kindred Family Clinic	494 Tampines Street 45,  01-02, Singapore	10395575	136281		9
+Physio & Sole Clinic	807 Yishun Ring Rd,  01-4199, Singapore	10383147	141642		9
+Clinic RX Johor	01-03, Block F, Komersial, Southkey Mozek, Persiaran Southkey 1, Johor Bahru	10377676	149671		9
+Kowayo Aesthetic Clinic	B1-29 Citylink Mall, Singapore	10385585	129200		9
+Lim Clinic & Surgery	109 Lorong 1 Toa Payoh, Toa Payoh N,  01-312 Precinct, Singapore	10384635	134108		9
+Voon Eye Clinic Pte Ltd	35 Selegie Rd,  04-08, Singapore	10384936	130061	6	9
+Mind Care Clinic	1 Farrer Park Station Rd,  10-19 Farrer Park Medical Centre, Singapore	10385413	131217		9
+Amaris B. Clinic	140 Arab St, Singapore	10385805	130251		9
+Low Medical Clinic	Jln Salim, Sibu	11186340	226624	6	9
+Tripod Dental Clinic	5 Upper Boon Keng Road, Kallang Rd,  01-18, Singapore	10387209	131247	6	9
+Chen Family Clinic	153 Serangoon North Avenue 1,  01-490, Singapore	10387230	137017	6	9
+Pallx Dental Clinic	15 A, Jalan Harimau Tarum, Johor Bahru	10376378	147905	6	9
+Dr Wee Clinic	87, Jalan Harimau Tarum, Johor Bahru	10376527	148447	6	9
+DC Dental Clinic	57, Jalan Tanjong 2, Ulu Tiram	10380927	156079	6	9
+Hauz Dental Clinic	35, Jln Tanjong 3, Ulu Tiram	10380737	156246	6	9
+Lifestyle Dental Clinic	34 & 36, Ground Floor, Jalan Gaya 28, Ulu Tiram	10380145	156835		9
+Idea Dental Clinic	77, Jalan Mutiara Emas 2A, Tebrau	10378522	155294	6	9
+Southern Medical Clinic	20, Jln Sri Pelangi 4, Johor Bahru	10377267	148375	6	9
+Chan Family Clinic	865 Mountbatten Rd,  02-81H, Singapore	10390102	130376		9
+Raintree Dental Clinic	107 E Coast Rd, Singapore	10390441	130573	6	9
+Frontier People's Clinic	123 Bedok North Street 2,  01-152, Singapore	10393719	132936	6	9
+Furiends Veterinary Clinic	58 Yio Chu Kang Rd, Singapore	10387563	135726	33	9
+PanHealth Family Clinic	932B Hougang Ave 9,  01-02, Singapore	10388215	137509		9
+Dr Chan Clinic Pte Ltd	212 Hougang St 21,  01-327, Singapore	10388796	135930	6	9
+Niks Maple Clinic	825 Tampines Street 81,  01-64, Singapore	10393285	134937		9
+Katong Family Clinic	206 Tanjong Katong Rd, Singapore	10389522	130769		9
+FA Veterinary Clinic	16, Jalan Di 2/1, Duyong	10229498	220345	33	9
+Maju Animal Clinic	25, Jalan Kanan 1, Batu Berendam	10225413	225242	33	9
+Emmanuel Medical Clinic	272 Tampines Street 22, Singapore	10395002	134897		9
+Street 11 Clinic	Blk 139 Tampines Street 11,  01-18, Singapore	10394479	134673	6	9
+Karri Family Clinic	866A Tampines Street 83, Tampines Central,  03-05 Community Complex, Singapore	10393463	135524	6	9
+AllHealth Family Clinic	872C Tampines Street 86,  01-01, Singapore	10393147	135500		9
+Etern Medical Clinic	70 Punggol Central,  01-05 Punggol MRT Station Exit D, Singapore	10390164	140417		9
+Fauna Veterinary Clinic	No. 50 & 51, Blok B, Jalan 4, Kluang	10329842	202658	33	9
+Flora Dental Clinic	25, Jln Bintang 18, Batu Pahat	10294685	185927	6	9
+Goh Dental Clinic	3603, Jalan Ismail, Kota Bharu	10223806	612648	6	9
+Berkat Kemaman Clinic	Bangunan Tabung Haji Wisma Serangkai, Jalan Sulaimani, Cukai	10342548	423286		9
+PMG Medical Clinic	LOT 640, GROUND FLOOR, NEW BAZAAR, Saratok	11133563	174130	5	9
+J&A Dental Clinic	9 Jalan Batu Kawa, Kuching	11027596	150805	6	9
+Kang Family Clinic	Ground Floor, Phase 6, Plot No 23, Survey Lot 5578,, Jalan Datuk, Kuching	11030101	149502		9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_60_81 3_67_77 3_54_78 3_64_73 3_61_79 3_53_77 3_55_78 3_71_77 3_60_82 3_57_82 3_62_76 3_59_81 3_53_76 3_52_79 3_52_80 3_62_82 3_65_80 3_64_72 3_68_73 3_58_81 3_55_75 3_83_75 3_51_80 3_72_74 3_72_82 3_53_79 3_65_79 3_57_78 3_53_78 3_52_81 3_53_81 3_53_83 3_55_76 3_67_72 3_74_76 3_67_81 3_53_82 3_52_82 3_58_77 3_78_77 3_69_75 3_73_75 3_83_82 3_56_73 3_80_77 3_76_76 3_79_78 3_56_75 3_59_80 3_70_74 3_55_73 3_56_74 3_60_76 3_58_73 3_57_73 3_59_72 3_59_73 3_61_73 3_80_80 3_58_75 3_79_81 3_55_80 3_60_72 3_74_74 3_55_82 3_62_73 3_63_73 3_65_72 3_66_73 3_65_73 3_66_72 3_69_73 3_57_80 3_61_75 3_54_76 3_67_75 3_82_79 3_58_82 3_70_73 3_54_74 3_54_75 3_54_77 3_80_75 3_54_79 3_54_80 3_54_81 3_60_75 3_72_72 3_71_79 3_55_74 3_68_76 3_73_80 3_74_79 3_75_79 3_83_80 3_79_74 3_64_78 3_77_77 3_69_77 3_55_77 3_57_74 3_58_80 3_67_78 3_56_76 3_57_77 3_55_79 3_56_77 3_58_78 3_57_76 3_56_78 3_56_79 3_57_81 3_56_80 3_57_79 3_57_75 3_70_79 3_55_81 3_56_82 3_72_73 3_68_82 3_64_75 3_54_82 3_55_83 3_54_83 3_77_74 3_65_76 3_59_74 3_63_75 3_61_74 3_60_74 3_63_74 3_65_75 3_64_74 3_59_75 3_58_76 3_59_78 3_59_77 3_59_76 3_58_79 3_60_79 3_62_77 3_61_77 3_62_78 3_64_76 3_64_79 3_60_78 3_60_77 3_66_74 3_68_75 3_68_74 3_67_74 3_65_77 3_66_76 3_67_76 3_79_82 3_69_76 3_70_77 3_70_76 3_71_74 3_68_77 3_68_78 3_66_78 3_66_79 3_67_79 3_69_78 3_68_79 3_70_78 3_82_82 3_69_79 3_82_78 3_59_79 3_60_80 3_59_82 3_61_81 3_61_80 3_62_80 3_63_81 3_64_81 3_66_80 3_68_80 3_68_81 3_69_81 3_71_81 3_70_81 3_71_80 3_84_74 3_61_82 3_62_81 3_63_82 3_64_82 3_65_82 3_70_82 3_67_82 3_71_72 3_72_71 3_73_72 3_86_76 3_73_73 3_74_73 3_72_78 3_72_80 3_72_77 3_72_81 3_73_81 3_73_76 3_72_76 3_71_83 3_72_83 3_73_74 3_74_75 3_73_79 3_73_82 3_74_81 3_74_80 3_74_82 3_63_83 3_64_83 3_66_82 3_68_83 3_75_74 3_76_73 3_75_75 3_74_77 3_74_78 3_76_78 3_76_75 3_75_76 3_77_75 3_78_76 3_81_74 3_78_73 3_77_73 3_80_73 3_78_75 3_80_74 3_79_75 3_78_79 3_78_78 3_79_77 3_79_79 3_81_75 3_79_76 3_88_79 3_82_75 3_75_81 3_76_81 3_65_83 3_66_83 3_67_83 3_66_84 3_69_83 3_70_83 3_70_84 3_69_82 3_81_77 3_81_79 3_82_77 3_82_76 3_77_79 3_77_80 3_77_81 3_78_81 3_78_80 3_79_80 3_77_82 3_78_82 3_75_82 3_80_79 3_80_81 3_81_82 3_81_81 3_76_80 3_82_74 3_83_79 3_84_76 3_84_77 3_83_74 3_84_80 3_85_80 3_85_79 3_84_78 3_85_78 3_85_77 3_87_77 3_86_77 3_86_78 3_87_78 3_86_79 3_86_80 3_89_74 3_86_75 3_85_74 3_83_81 3_86_81 3_84_82 3_88_77 3_88_76 3_88_75 3_87_75 3_85_82
+DEMRE Öğretmenevi	Büyükkum Mahallesi Kömürlük Caddesi, Demre	2999484	3622754	4	9
+Antalya Öğretmenevi	3801. Sk. No:2, Kepez	3066354	3690305	4	4
+aydın öğretmenevi	Atatürk Bulvarı 21, Efeler	2783513	3785164		9
+Gönen Öğretmenevi	Kurtuluş Mah, Gönen	2765711	4010974	4	9
+Bursa Öğretmenevi	18. Okul Sok. No:4, Osmangazi	2905988	4018735	4	9
+Beyoglu Ogretmenevi	Meşrutiyet Cd. No:58, Beyoğlu	2897314	4103001	4	9
+Mevlana Öğretmenevi	Şht. Mehmet Gökhan Sk. No:63, Karatay	3253110	3786551	4	9
+Aksaray Öğretmenevi	Cumhuriyet Bulvarı 141, Aksaray	3402564	3837993	4	9
+Başkent Öğretmenevi	Abant 2.Sokak No:8, Çankaya	3281858	3993420	4	9
+Gölcük Öğretmenevi	9. Sokak 4, Gölcük	2981455	4071804	4	9
+Trabzon Öğretmenevi	Gölcük Cd. No:1, Ortahisar	3972255	4100444	4	9
+Ordu Öğretmenevi	Süleyman Felek Caddesi 33, Altınordu	3787732	4098691	4	9
+Yamanturk Ogretmenevi	Çamlıhemşin	4100349	4104923	4	4
+Ogretmen Evi Gelibolu	Tuğsavul Caddesi 48, Gelibolu	2667618	4040501		9
+Keşan Öğretmenevi ve ASO	Cumhuriyet Caddesi 14, Keşan	2663176	4085069	10	9
+Pöyem Öğrenim Atölyesi	Abdi İpekçi Cd. No:63-65, Bayrampaşa	2891219	4103768	10	9
+Isparta Öğretmen Evi	6 Mart Ataturk Cad No: 21 Milli Egitim Mud. Yani, Isparta	3055657	3776591	4	9
+Ogretmen Evi Tesisleri	Yurt Mh. Süleyman Demirel Blv, Çukurova	3529068	3705361	4	9
+Elazığ Sivrice Öğretmenevi	Gölbaşı Mah. Gazino Kümevleri No: 8, Sivrice	3930931	3845092		9
+Giresun Öğretmen Evi	Kaymak Sk. No:10, Giresun	3839085	4091785		9
+Hopa Ogretmen Evi	Cumhuriyet Meydanı, Hopa	4142069	4139379	4	9
+Suphi Öner Öğretmenevi ve ASO	Dumlupınar Mahallesi Eski Öğretmenokulu Yanı Yenişehir İlçe Emniyet	3458176	3677737	4	9
+Ege Üniversitesi Öğrenci Köyü	Ege Üniversitesi 16, Bornova	2721674	3845237	4	9
+Bayindir Öğretmenevi - aso Müdürlüğü	Albay Alpat Caddesi 19, Bayındır	2764602	3821763		9
+Ödemiş Öğretmenevi ve ASO Müdürlüğü	Saracoğlu Caddesi 10, Ödemiş	2797545	3822954	2	9
+Metropol Turkce Ogretim Merkezi	İller Caddesi 4, Çankaya	3283652	3993235	10	9
+Öğretmen İbrahim Öztürk İlkokulu	Eğitim Sokak 10, Pendik	2922422	4089250	10	9
+Van Sisli Ogretmen Evi	Kazım Karabekir Blv. No:46, İpekyolu	4338857	3849994	4	9
+Çanakkale Ayperi Kız Öğrenci Yurdu	Deniz Binbaşı Nazmi Bey sokak No.1, Çanakkale	2641723	4014807	4	9
+Şehit Öğretmen Neşe Alten İöo	Yirmibeş Ahmet Sk. No:44, Şarköy	2711110	4061774	10	9
+Dr. Öğr. Üyesi Ayşe Konaç	Ak Apartman, Fişekhane Cd. No:34 Kat:5, Bakırköy	2887193	4097824		9
+Muğla Açı Özel Öğretim Kursu	Hacı Şerif Ağa Sk. NO:19, Menteşe	2836647	3721585	10	9
+Denizli Lider Arti Ozel Ogretimevi	Tuna Cd. No : 27/A, Merkezefendi	2902950	3778214	10	9
+Öğretmen Yusuf Kardeş İlköğretim Okulu	Evliya Çelebi Cd. No:3, Küçükçekmece	2879405	4103258	10	9
+Elit Kiz Ogrenci Yurdu Kütahya	Öğretmenler Caddesi 24, Kütahya	2999066	3942275	10	9
+Afyon Bilgiseli Kiz Ogrenci Yurdu	Cevat Ahmet Paşa Cd. No:49, Afyonkarahisar	3055077	3875542	4	9
+Zahide Hanım Kız Öğrenci Yurdu	Necatibey Cd. No:55, Çankaya	3284824	3992257	4	9
+Özel Fırat Kız Öğrenci Yurdu	Karacabey Sk. No:12, Altındağ	3286921	3993205	4	9
+Yarımca Artı Özel Öğretim Kursu	Mehmet Akif Ersoy Cd. No:131a, Körfez	2975391	4076986	10	9
+Şehit Öğretmen Nuriye Ak Anaokulu	Şerifali Cd. No:45, Ataşehir	2912329	4098369	10	9
+Sehit Ogretmen Ahmet Onay io	Hanlı Caddesi 49, Ümraniye	2908611	4106306	10	9
+Sehit Ogretmen Mehmet Fidan Ilkokulu	19 Mayıs Cd. No:64/1, Ataşehir	2913524	4097578	10	9
+Sehit Ogretmen Sevda Aydogan Ilkokulu	Dudullu, Ümraniye	2916279	4102000	10	9
+Muammer Dereli Anadolu Ogretmen Lisesi	İstanbul Karayolu No:61, İzmit	2989508	4076347	10	9
+Özel Düzce Oyna ve Öğren Anaokulu	Prestij Konutları, Site İçi No:29, Düzce	3117422	4086541	10	9
+Beşikdüzü IMKB Anadolu Öğretmen Lisesi	Metin Arpacık Caddesi, Beşikdüzü	3923914	4104958	10	9
+Özel Çanakkale İnci Kız Öğrenci Yurdu	Teoman Alpay Cd. NO:2/1, Çanakkale	2641501	4016120	4	9
+Özel Arya Deluxe Kız Öğrenci Yurdu	Doğu Gazi Bulvarı 202, Efeler	2785781	3784785	4	9
+Eskişehir Odunpazarı Öğretmen Esra Akkaya Anaokulu	Necdet Yıldırım Sk. No:18, Odunpazarı	3051706	3974927	10	9
+Özel Erdem Yükseköğretim Kız Öğrenci Yurdu	Efsa Nur Sokak 1, Karabük	3264762	4121997	4	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+Lapseki Öğretmenevi	Atatürk Cd. No:13, Lapseki	2668502	4034698	4	9
+Bayramiç Öğretmenevi	Atatürk Caddesi 7, Bayramiç	2661139	3980978	4	9
+Ogretmen Kirtasiye	Yıldız 512. Sokak No:7 D:B, Çankaya	3286348	3987312	33	9
+Mut Öğretmenevi	Sıtkı Soylu Sk. no:2, Mut	3343993	3663742	4	9
+Kuşadası Öğretmenevi	Cephane Sokak 12, Kuşadası	2725785	3786067	4	9
+Bodrum Ogretmenevi	Paşatarlası Sk, Bodrum	2744073	3702947	4	9
+Kemalpaşa Öğretmenevi	Belediye Caddesi 1, Kemalpaşa	2741618	3842717	4	9
+Öğretmenler Parkı	Niğde	3467376	3796749	20	4
+Balıkesir Öğretmenevi	12121. Sokak 24, Altıeylül	2789751	3961552		9
+Mudanya Öğretmenevi	İpar Caddesi 3, Mudanya	2888220	4037790	4	9
+Bahçelievler Öğretmenevi	Bahçelievler Abidin Pak Öğretmenevi ve Akşam Sanat Okulu, Talatpaşa	2886554	4100511		9
+Kırklareli Öğretmenevi	Mehmet Akif Caddesi 01, Kırklareli	2722053	4173677	4	9
+Eskişehir Öğretmenevi	Akarbaşı Mahallesi, Remzi Korkut Sokak D:1, Odunpazarı	3051171	3976585	4	9
+Kütahya öğretmenevi	Abdurrahman Kara Bulvarı 5, Kütahya	2998790	3941949		9
+Nigde Ogretmenevi	Öğretmen Ali Sokak 12, Niğde	3467659	3797093	4	9
+Bor Ogretmenevi	Mahallesi, Doğan Baran Cd. No:2/1, Bor	3456417	3790749	4	9
+Develi Ogretmenevi	İbn-i Sina Caddesi 8, Develi	3548587	3838412	4	9
+Gölbaşı Öğretmenevi	Sahil Cd. NO:2, Gölbaşı	3280429	3979026	4	9
+Kırıkkale Ogretmenevi	Fabrikalar Mah, Kırıkkale	3350266	3983994	20	9
+Yalova Öğretmenevi	tigem, Yalova	2924507	4065770	4	9
+Gebze Ogretmenevi	ÖĞRETMEN EVİ, Muallim Köy Cd. D:50, Gebze	2949150	4079483	4	9
+Karabük Öğretmenevi	Özgür Sokak 1, Karabük	3262702	4120316	4	9
+Gümüşhacıköy Öğretmenevi	İmren Sokak 2, Gümüşhacıköy	3521772	4088073		9
+Kavak Öğretmenevi	Adnan Menderes Cd, Kavak	3603918	4107629	4	9
+Samsun Ogretmenevi	İstiklal Caddesi 29, İlkadım	3633111	4128919	4	9
+Sivas Ogretmenevi	Sivas	3702098	3974635	4	4
+Merzifon Ogretmenevi	Taştan Sönmez Cd. No:64, Merzifon	3545071	4087387	4	9
+Ünye Öğretmenevi	Devlet Sahil Yolu Caddesi 358, Ünye	3725604	4114368	4	9
+Amasra Ogretmenevi	Mustafa Cengiz Cd. No:3, Amasra	3238710	4174773		9
+Sanlıurfa Öğretmenevi	Haliliye	3880107	3717634	4	4
+Batman Öğretmenevi	Turgut Özal Bulvarı 249, Batman	4113039	3789391	4	9
+çatalzeytin öğretmenevi	Yeni Sanayi Sitesi Cd. 18/A, Çatalzeytin	3422673	4195085	4	9
+Karlıova Öğretmenevi	Fatih Cd, Karlıova	4101128	3929686	4	9
+Çarşıbaşı Öğretmenevi	Avni Akkan Caddesi 2, Çarşıbaşı	3937524	4108129		9
+Fatsa Ogretmenevi	Hükümet Cd No:25, Fatsa	3749921	4103288	4	9
+Arsin Öğretmenevi	Şht. Haydar Arslan Cd. 16/a, Arsin	3993556	4095287	4	9
+Arakli Ogretmenevi	Sefa Sk. No:17, Araklı	4006609	4093435	4	9
+Rize Öğretmenevi	Menderes Bulvarı 175, Rize	4058261	4104488	4	9
+Erzurum Öğretmenevi	Çaykara Cd, Yakutiye	4126778	3990698	4	9
+Sarıkamış Öğretmenevi	İnönü Sarıkamış Öğretmenevi	4259325	4032876	4	9
+Ardes Öğrenci Yurdu	Terzioğlu Kampüsü Yurtlar Bölgesi, Çanakkale	2642339	4011293	4	9
+Kayseri Sofrası Öğretmenevleri	899. Sk. H.İbrahim okur apt No:60/B, Konyaaltı	3064473	3687665	1	9
+Anemon Öğrenci Rezidansı	Hükümet Cd. no:71, Şehzadeler	2743380	3861499	4	9
+Akasya Öğrenci Yurdu	4802. Sk. No: 1, Yunusemre	2740945	3861690	4	4
+Ali Şefik Öğretmenevi	15. Cadde 8, Akhisar	2783665	3892123	4	9
+Mustafakemalpasa Ogretmen Evi	Bursa Caddesi 65, Mustafakemalpaşa	2840727	4003768	2	9
+Birey Ozel Ogretimevi	Öğretmenler Cd. No:32/A, Süleymanpaşa	2756523	4098488		9
+Beylikdüzü Atatürk Öğretmenevi	Derviş Eroğlu Cd. No : 5, Beylikdüzü	2863679	4100917	4	9
+Cankurtaran Öğretmenevi ve ASO	Pub Crawl Istanbul, Akbıyık Caddesi 28, Fatih	2898226	4100424		9
+Sabancı Öğretmen Evi	Küçüksu Caddesi 10, Beykoz	2906570	4108042	1	9
+Toprak Özel Öğretim	Keykubat Sokak 7, Meram	3248888	3786988	10	9
+Afyon Sandıkli Ogretmenevi	Afyon Caddesi 113, Sandıklı	3026927	3847406		9
+Bolvadin Ogretmen Evi	İstasyon Cad Bolvadin	3104816	3870666		9
+Nevşehir Öğretmen Evi	Mahallesi Muhtarlığı, 5. Sokak 7, Nevşehir	3475653	3867365	4	9
+Avanos Öğretmen Evi	Avanos	3485437	3871988	4	4
+Öğretmenevleri Primary School	Kalyon Sk. No:21, Pendik	2926648	4086919	10	9
+KDZ Eregli Ogretmenevi	Meydan Başı Caddesi 30A, Ereğli	3142456	4127779	4	9
+Kadirli Öğretmen Evi	Kadirli	3609459	3736982	4	4
+Ada Özel Öğretim	Divitçioğlu Caddesi 81, İlkadım	3633579	4128260	10	9
+Kahkey Ciğer Öğretmenevi	Hamidiye mah. Abdulkadir Karahan cad. Öğretmenevi yanı, Haliliye	3880225	3717659	1	9
+Keşap Öğretmenevi ve A.S.O	Atatürk Caddesi 2, Keşap	3851184	4091558	4	9
+Beşbinaz Şeker Öğretmenevi	19 Mayis Cad Belediye Sitesi, Şiran	3912609	4018675	4	9
+Madenler Ogrenci Yurdu	Fatsa	3747736	4104415	4	4
+Oltu öğretmen evi	aslanpaşa mah, Oltu	4199521	4054441	10	9
+Kars Öğretmen Evi	Şht. Yusufbey Caddesi 28, Kars	4309545	4060169	4	9
+18mart kız öğrenci yurdu	Bahriye Üçok Caddesi 7, Çanakkale	2641426	4015701	4	9
+Çınar erkek öğrenci yurdu	Kepez	3064083	3690765	4	4
+Rota Özel Öğretim Kursu	Çınarlı Cd. No:36, Muratpaşa	3073303	3686920	10	9
+Erdemli KYK Ogrenci Yurdu	Erdemli Çamlığı Karşısı	3428516	3659223	10	9
+İnciraltı Atatürk Öğrenci Yurdu	İnciraltı Cd. NO:69, Balçova	2703025	3841285	4	9
+Pelin Kız Öğrenci Yurdu	8/5. Sk. No:11, Buca	2718344	3838406	4	4
+Özel Güven Öğrenci Yurtları	4. Sokak 18, Buca	2718285	3838315	4	9
+Analiz Özel Öğretim Kursu	6507/1. Sk. No:12, Karşıyaka	2708530	3847462	10	4
+Bodrum Final Ozel Ogretimevi	Kıbrıs Şehitleri Cd. No: 275, Bodrum	2740921	3704074	10	9
+Elit Kız Öğrenci Yurdu	Garaj Caddesi 15, Efeler	2784209	3783874	4	9
+Aydın Erkek Öğrenci Yurdu	mah no19, Efeler	2784475	3784874	4	9
+Fakülte Erkek Öğrenci Yurdu	205. Sk. No:57, Efeler	2785114	3784735	4	4
+Nazilli Öğretmenevi Ve ASO Müdürlüğü	286. Sokak 1, Nazilli	2833043	3791127	4	9
+Mathane Özel Öğretim Kursu	Mehmet Zekai Özbek Sk. No:57/1, Menteşe	2835491	3721128	10	9
+Öğretmen Işıl İpek İlkokulu	Damla Sk. No:7, Gönen	2765565	4010997	10	9
+Simav Öğretmenevi ve ASO Müdürlüğü	Osman Bey Caddesi 49, Simav	2897518	3908882	4	9
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Cd. No:93, Nilüfer	2884891	4022467	4	9
+Baycan Özel Öğretim Kursu	Eski Kuyumcular Akkuyu Sokak No:3-5 İç Kapı No:1, Karesi	2788538	3964723	10	9
+Özel Hale Öğretmen Anaokulu	Sıla Caddesi 5, Nilüfer	2889921	4022745	10	9
+Özel Hale Öğretmen Anaokulu	Sıla Caddesi 5, Nilüfer	2890570	4023110	10	9
+Dursunbey Ogretmenevi Aso Mudurlugu	Cumhuriyet Cd, Dursunbey	2862583	3958285	4	9
+Tan Kiz Ogrenci Aparti	Hürriyet Mahallesi, Çay Sk No:4, 59020 Tekirdağ Merkez, Süleymanpaşa	2757477	4098783	4	9
+Kul Erkek Öğrenci Yurdu	Su Yolu Cd. No:5, Esenyurt	2869826	4100313	4	9
+Bayraktar Erkek Ogrenci Yurdu	Deniz Gezmiş Cd. No:8-10, Esenyurt	2868631	4101977	4	9
+Eduka Erkek Öğrenci Yurdu	Cami Sokak 17B D:1, Küçükçekmece	2879520	4099328	4	9
+Sınav Özel Öğretim Kursu	Cengiz Topel Caddesi No:6/A, Çerkezköy	2800219	4127769	10	9
+Trabzon Erkek Öğrenci Yurdu	Şair Mehmet Emin Sk. No: 30, Fatih	2893773	4101080	4	9
+Öğretmen Harun Reşit İlkokulu	Şair Arşi Cd. No:2, Kadıköy	2907080	4098158	10	9
+Santral Kız Ögrenci Yurdu	Mehtap Cd. No:15-17, Eyüpsultan	2894754	4106754	4	9
+Onder Ozel Ogretim Kursu	Sultan Cem Cd. No:16, Selçuklu	3248487	3787158		9
+Kent Ozel Ogretim Kursu	Kadı İzzettin Sk. No:4, Meram	3248705	3786906		9
+Uşak Öğretmenevi Ve A.S.O. Müdürlüğü	Doğan Özkaraman Caddesi 13, Uşak	2940220	3867385		9
+Karabulut Özel Öğretim Kursu	Anadolu Cd. 37/A, Selçuklu	3245692	3790204	10	9
+Aykanat Özel Öğretim Kursu	Bilgiç Sokak 5, Odunpazarı	3051836	3976885	10	9
+Kütahya Güzelyurt Öğrenci Köyü	Pilot Cd. 1-3, Kütahya	2999042	3941426	4	9
+Erciyes ERKEK Öğrenci YURDU	Talas Bulvarı 79, Melikgazi	3553350	3869842		9
+Argüman Özel Öğretim Kursu	SEĞMENLER MAH.CEMAL GÜRSEL CAD, 943. Sk. NO:4, Gölbaşı	3281174	3979031	10	9
+Ardiclar Erkek Öğrenci Yurdu	Ziyabey Caddesi, 1415. Sk. No: 26, Çankaya	3281606	3990583	4	9
+Farsça Öğretim ve Araştırma Merkezi	Atatürk Blv No:151, Çankaya	3285463	3991422	10	9
+Tuana Kız Öğrenci Yurdu	İvedik Caddesi 20, Yenimahalle	3281860	3995717	4	9
+Ardıçlar Kız Öğrenci Yurdu	19. Sk. No:63, Çankaya	3282236	3992684	4	4
+Ogretmen Zekeriya Gucer Ilkokulu	Yukarı Mh., Fatih Caddesi, Işıl Sokak No:2, Kartal	2918552	4089356	10	9
+Kavram ÖZEL Öğretim KURSU	Doğanevler Caddesi 8, Ümraniye	2913827	4101600	10	9
+Uluçınar Erkek Öğrenci Yurdu	Çankaya	3287209	3993487	4	4
+Kavacik Ilk Ogretim Okulu	Otağtepe Caddesi 2, Beykoz	2907854	4108775	10	9
+Öğretmen Semiha Yıldırım İlkokulu	Köroğlu Cd. No.1, Çekmeköy	2917714	4104138	10	9
+gülensu ilk ögretim okulu	gülensu mah okulsokak, Maltepe	2916435	4093578	10	9
+KYK Akyazı Ogrenci Yurdu	Batakköy Caddesi 196, Akyazı	3059650	4066290	4	9
+Sila Kiz Ogrenci Yurdu	Koru Sk, Adapazarı	3039054	4075488	4	9
+Ogretmen Kubilay Ilkogretim Okulu	Sapanca Sokağı No:1, Yenimahalle	3280213	3996638	10	9
+Asyalı Kız Öğrenci Yurdu	708. Sokak 11, Serdivan	3036779	4075991	4	9
+Sonuc Erkek Ogrenci Yurdu	İnönü Caddesi 314, İzmit	2993442	4076696	4	9
+Öztürk Erkek Öğrenci Yurdu	100. Yıl Mahallesi 1022. Sokak 14 A, Karabük	3265711	4121740	11	9
+Zonguldak Kyk Ogrenci Yurdu	Milli Egemenlik Caddesi 81, Zonguldak	3176052	4145284	4	9
+Safranbolu Sunal Tülbentçi Öğretmenevi	Posta Sokak 8, Safranbolu	3267846	4125554	4	9
+Ova Kız Öğrenci Yurdu	merkez park karşısı, Kızıltan Ulukavak Caddesi, Elif Sk. No:4, Safranbolu	3268112	4125330	4	9
+Palmiye Apart öğrenci yurdu	574. Sokak 1, İskenderun	3616039	3657203	4	9
+Doğankent Kız Öğrenci Yurdu	İsmet İnönü Cd. No : 50, Atakum	3624928	4134015	4	9
+DRC Ozel Ogretim Kurumlari	9004. Sk. No:1, Şehitkamil	3733779	3707116	10	4
+Olgu Özel Öğretim Kursu	Cumhuriyet Cd. Arslanlar İş Merkezi No:6 D:2, Kastamonu	3377759	4137983		9
+Adnan Demirtürk Öğrenci Yurdu	Nihat Tahmazoğlu Cd. No:36, Vakfıkebir	3927816	4103890	4	9
+Özel Serdar Kız Öğrenci Yurdu	Malazgirt Sk. no:47, Çanakkale	2642080	4014592	4	9
+Ayvalık Ata Özel Öğretim Kursu	29 Mayıs Cd. 2. Sk. No:6/1/3 A Blok, Ayvalık	2671214	3933127	10	9
+Keşan Açı Özel Öğretim Kursu	Köy Garajı Karşısı, Fevzi Çakmak Cd. No:8, Keşan	2663210	4085507	10	9
+Antalya Alya Kiz Öğrenci Yurdu	707. Sk, Antalya	3065537	3688449	4	4
+Omer Ozyer Anadolu Ogretmen Lisesi	Üzümlü Road, Fethiye	2916448	3666993	10	9
+Fethiye Pozitif Özel Öğretim Kursu	Ali, Gaffar Okkan Cd. No: 18, Fethiye	2911533	3662362	10	9
+Antalya Çağdaş Özel Öğretim Kursu	Recep Peker Cd. No:10 D:101, Muratpaşa	3071016	3688542	10	9
+Manavgat Elit Ozel Ogretime Kursu	21-17, Fevzi Paşa Cd, Manavgat	3145070	3678643	10	9
+Manavgat Metabilim Ozel Ogretim Kursu	Gülveren Cd. No:26, Manavgat	3144357	3678460	10	9
+Asal Bilim Özel Öğretim Kursu	Ortanca Sk. No:10, Balçova	2704811	3839322	10	9
+Gazi Ayşe Hanım Öğrenci Yurdu	203/38. Sk. No:57, Buca	2718654	3837231	4	4
+Doğru Cevap Özel Öğretim Kursu	İkiz Çeşme Sk. No:75 D:59, Menemen	2707024	3860721	11	9
+Yunus Emre Ilk Ogretim Okulu	Evka2, Çiğli	2708515	3850241	10	9
+50.yıl yıl ilk öğretim okulu	Gümüşpala Hizmet, 7239. Sokak 27, Bayraklı	2712997	3846975	10	9
+Özel Birebir Özel Öğretim Kursu	Yeni Sk. NO: 1A, Aliağa	2697096	3879539		9
+Ogr Mah Kapalı Pazar Yeri	Öğretmenler Mah, Burhaniye	2694085	3948727	17	9
+Çakırbeyli İlk Öğretim Ve Orta Okulu	Koçarlı	2782317	3773091	10	4
+Sirinyer Kavram Ozel Ogretim Kursu	İnkılap Mahallesi Akdoğan No:1 Şirinyer, Buca	2714107	3839357	10	9
+Demirci Sabanci Ogretmenevi ve ASO Mudurlugu	Pazar Mah.İbrahim Ethem Akıncı Cad. No:41, Hüseyin Ağa Cami Sk. No:18, Demirci	2865182	3904447	4	9
+Özel Uludağ Kiz Öğrenci Yurdu	Atatürk Bulvarı 40D, Nilüfer	2884072	4022773	4	9
+Öğretmen Mediha Mehmet Tetikol Ortaokulu	100.YIL MAHALLESİ, EKREM TANTI CAD., BURHAN FELEK SOKAK NO 22, Mehmet, Süleymanpaşa	2749520	4096743	10	9
+NKÜ Kampüs Kız Öğrenci Yurdu	Süleymanpaşa	2758460	4099513	24	4
+Mod 5 Özel Öğretim Kursu	Ofis Artı Plaza, Lefkoşe Cd. No:10 D:G, Nilüfer	2899244	4021041	10	9
+Avcılar Açı Özel Öğretim Kursu	Akbank Üstü, Merkez Mah. Reşitpaşa Cd, Talimhane Sokağı No:16 Kat:3, Avcılar	2872387	4097927	10	9
+Besyol Aci Ozel Ogretim Kursu	Belli Sk. 11 A, Küçükçekmece	2879447	4099424		9
+İlhan Koca Özel Öğretim Kursu	Atatürk Blv. Bizimkent ADM İş Merkezi no 8 Kat2-3, Beylikdüzü	2864010	4100925	10	9
+Güneşli Birey Özel Öğretim kursu	Bağlar mahallesi, Atatürk Cd. No:6, Bağcılar	2882699	4103078	10	9
+Bağcılar Öğretmenevi ve Akşam Sanat Okulu	Yavuz Selim Mahallesi 1024 Sokak Numara, D:2, Bağcılar	2885170	4103524	4	9
+Başakşehir Birey Özel Öğretim Kursu	İkitelli osb Mah. Enkoop Sanayi, Site 1. Sk. No:1/C, Başakşehir	2879443	4110320	10	9
+Bakırköy Açı Özel Öğretim Kursu	Fişekhane Cd. no 14, Bakırköy	2887341	4097845	10	9
+Sentez Butik Özel Öğretim Kursu	Yurt Sahibi Sk. No:2, Bakırköy	2887931	4097830		9
+Murat Mecidiyekoy Acik Ogretim Kurslari	Büyükdere Cad.Hürmet Keçeli İs merkezi Kat.3 no.53 Mecidiyeköy, Şişli	2899634	4106691	10	9
+Cihan Demirtaş Özel Öğretim Kursu	6017. Sk. No:9/1, Pamukkale	2908847	3774477	10	4
+Pusula Mbm Özel Öğretim Kursu	Atatürk Blv. No:430, Döşemealtı	3060176	3702111	10	9
+Mehmet Cadil Anadolu Öğretmen Lisesi	2704. Sk. No:2, Bucak	3057625	3745671	10	4
+Denizli Limit Özel Öğretim Kursu	Çalışkan İş Merkezi, Gazi Mustafa Kemal Blv. No:135, Merkezefendi	2908656	3777522	10	9
+Özel Tuğra Özel Öğretim Kursu	Gökmenoğlu Sk. No:20, Beyşehir	3172627	3768061	10	9
+Mavi Kule Ozel Ogretime Kursu	Abdül Ezel Paşa Cd. No:55/D, Selçuklu	3248572	3787197	10	9
+Genc Hedef Ozel Ogretim Kursu	Beyhekim Sk. No:4/1, Selçuklu	3248978	3787172	10	9
+Konya Alesta Özel Öğretim Kursu	Şanlı Sokak 6B, Selçuklu	3251160	3795732	10	9
+Marka Egitim - Ozel Ogretim Kursu	Atik Müftü Sk. 3/B, Selçuklu	3246228	3788474	10	9
+Kampüs Anadolu Kız Öğrenci Yurdu	Okan Sokak 62, Tepebaşı	3049876	3979539	11	9
+Doğan Soyiç Erkek Öğrenci Yurdu	Zübeyde Hanım Blv No:13, Tepebaşı	3051570	3978149	4	9
+Mukrime Hatun Kız Ogrenci Yurdu	Nimet Sokak 14, Tepebaşı	3051671	3979200		9
+Karaman Merkez Öğretmenevi ve ASO Müdürlüğü	Kazım Karabekir Paşa Cd. No:29, Karaman	3321928	3718633	4	9
+Şehit Öğretmen Dilay Turan Ortaokulu	Toki Yapracık Konutları 102 F, Etimesgut	3253709	3983504	10	9
+Adana Gelecek Özel Öğretim Kurumları	81119. Sk. No:3, Çukurova	3530402	3704810	10	4
+Adana Cebir Özel Öğretim Kursu	78033. Sk. NO:5, Çukurova	3530745	3703413	10	4
+Atalay Emek Kız Öğrenci Yurdu	4. Sk. No: 9, Çankaya	3281592	3991804	4	4
+Dikmen Ogretmen Necla Kizilbag Ortaokulu	Sinan Cd. No:10, Çankaya	3284018	3987911	10	9
+Hayat Boyu Ogrenme Genel Mudurlugu	Emniyet Mahallesi Boğaziçi Caddesi sokak No:23 Teknikokullar, Yenimahalle	3282003	3993518		9
+KYK Gazi Kız Öğrenci Yurdu	Emnıyet Mahallesı, Yenimahalle	3282438	3993909		9
+Anakent Bahcelievler Kiz Ogrenci Yurdu	Azerbaycan Cd. No:83, Çankaya	3282826	3992382	4	9
+Öğretmen Yusuf Ziya İlköğretim Okulu	Yaşar Okuyan Bulv. Mehmet Durmam Cad. No:1, Yalova	2926671	4065216	10	9
+Şehit Öğretmen Mahmut Çatalkaya Ortaokulu	Devrengeç Cd. No:21, Yıldırım	2907899	4017239	10	9
+TEGV Semiha Şakir Öğrenim Birimi	KÖPRÜBAŞI CAD, Ergenekon Sk. NO: 5/A, Kartal	2916673	4090289		9
+Özel Piyano Kız Öğrenci Yurdu	Libya Cd. No:38, Çankaya	3286278	3991820	4	9
+Tuzla Kavram ÖZel ÖĞRetİM Kursu	Tahaffuzhane Caddesi 14, Tuzla	2930330	4081770	10	9
+Ogretmen Necla Kizilbag Anadolu Lisesi	Seyran Cd. No:80, Çankaya	3287173	3990889	10	9
+Farklı Bakış Özel Öğretim Kursu	Bağlar Cd. No: 25/A, Körfez	2975028	4077267	10	9
+Gebze Birey Ozel Ogretim Kursu	Hacıhalil mahallesi Atatürk caddesi, 1204. Sk. no:2, Gebze	2942994	4079500	10	9
+Zübeyde Hanim Öğretmenevi Ve Kültür Merkezi	Küçükbakkalköy, Ataşehir	2910770	4098253		9
+Vali Muammer Guler Ogreci Yurdu	Atatürk Mah, Ataşehir	2913722	4098555	4	9
+Kurtköy Birey Özel Öğretim Kursu	Ankara Cd. No:307, Pendik	2929783	4091310	10	9
+Ayyıldız Park Erkek Öğrenci Yurdu	Kabaoğlu Mahallesi Kocaeli Üniversitesi Umuttepe Kampüsü B Kapısı, kocaeli/İzmit	2992457	4082421	11	9
+Çınar İzmit Özel Öğretim Kurumları	Akarca Caddesi 48, İzmit	2997631	4077562	11	9
+Çınar İzmit Özel Öğretim Kursu	Akarca Cd. No:48, İzmit	2997658	4077599	10	9
+Kadir Yiğit Özel Öğretim Kursu	Çark Caddesi 53, Adapazarı	3039714	4077766	10	9
+Özel Akademi Kız Öğrenci Yurdu	Kastamonu	3377120	4142264	4	4
+Bafra Öğretmenevi Akşam Sanat Okulu	Bakırpınar Sk. No:18, Bafra	3591876	4156709	4	9
+Bafra Açı Özel Öğretim Kursu	Barış Manço Cd. No.55, Bafra	3590840	4155888	10	9
+MG Yaşam Kız Öğrenci Yurdu	5033. Sk. No:6, Atakum	3622819	4136896	4	4
+Samsun Limit Özel Öğretim Kursu	145. Sk. No:10/c, İlkadım	3633393	4128783	10	4
+Bartın Elif Kız Öğrenci Yurdu	Atatürk Sokak 44, Bartın	3231961	4162215	4	9
+Özel Hazar Kız Öğrenci Yurdu	Özel Hazar Kız Öğrenci Yurdu, Orduzu, Ankara Gaziantep Karayolu, Battalgazi	3837825	3834968	4	9
+İlk İlke Özel Öğretim Kurumu	Adıyaman	3827404	3776142	10	4
+Öğretmen Mehmet Sabri Güzel Ortaokulu	Rızvan Ağa Cd. No:37, Yenişehir	4022289	3792273	10	9
+Tirebolu Öğretmenevi ve Akşam Sanat Okulu	Gazi Paşa Caddesi 141/1, Tirebolu	3881636	4100590	4	9
+Vakfıkebir Öğretmenevi ve Akşam Sanat Okulu	Gülbahar Hatun Cd, Vakfıkebir	3927329	4104836	4	9
+Trabzon of Ogretmen Evi Sanat Okulu	Petrol Sokak 5, Of	4027691	4095156	32	9
+Ağrı Burçin Uysal Öğretmen Evi	934. Sokak 2/1, Ağrı	4303073	3971783	4	9
+Ozel Birey Lara Ozel Ogretim Kursu	1968. Sk. No:29, Muratpaşa	3076127	3685305	10	4
+Kuşadası Fen Bilimleri Özel Öğretim Kursu	Zeki Aydınlı Sk. No:11, Kuşadası	2726333	3785867	10	9
+İzmir Hoca Ahmet Yesevi Öğrenci Yurdu	Buca	2718949	3837270	4	4
+İzmir Ulusoy Kız ve Erkek Öğrenci Yurdu	1746/1. Sokak 11, Bornova	2723132	3844898	4	9
+Ozel Derin Rezidans Kiz Ogrenci Yurdu	Selanik Cd. No:123, Efeler	2785843	3784776	10	9
+Kyk Erkek Ogrenci Yurdu Kotekli Mugla	Kötekli Mahallesi, Menteşe	2837611	3717175	4	9
+Bursa Özel Akın Kız Öğrenci Apartı	Kamelya Caddesi 33, Nilüfer	2884970	4022994	4	9
+Kızılay Yüksek Öğrenim Kız Öğrenci Yurdu	3. Bağış Sk. No:1/1, Osmangazi	2904796	4019042	4	9
+Özel Açı Şirinevler Özel Öğretim Kursu	3.sok, Mareşal Fevzi Çakmak Cd. No:3, Bahçelievler	2884580	4099332	10	9
+Validebag Mustafa Necati Bey Ogretmenler Huzurevi	Öğretmenevi Kültür Mrk. No:19, Üsküdar	2904299	4101442		9
+Özel Safir Denizli Kız Öğrenci Yurdu	Yunus Emre Cd. No. 111/A, Pamukkale	2910927	3774303	4	9
+Diyanet Vakfı Konya Erkek Öğrenci Yurdu	Tahran Cd. No:85, Selçuklu	3249077	3791453	4	9
+TSK Egitim Vakfi Eskisehir Ogrenci Yurdu	Dr. Sadık Ahmet Blv No:13, Odunpazarı	3050175	3976214	4	9
+Yalova Ozel Elif Kiz Ogrenci Yurdu	DERE MAHALLESİ VATAN CADDESİ, Nar Sk. No:5, 77200, Yalova	2926414	4064379	4	9
+Çengelköy Final VIP Özel Öğretim Kursu	Bosna Blv No:144, Üsküdar	2907664	4104854	10	9
+Ataşehir Şehit Öğretmen Hasan Akan İlkokulu	34750, Yakut Cd. No:6, Ataşehir	2911585	4098925	10	9
+Şehit Öğretmen Hamit Sütmen Orta Okulu	Sarısu Sokak 3, Sultanbeyli	2926862	4098204	10	9
+Sakarya Altigen Vip Ozel Ogretim Kursu	Tül Sk. No:29 D:101, Adapazarı	3039445	4077927	10	9
+Yeni Nesil Açı Özel Öğretim Kursu	Mako İşhanı, Kemal Güneş Cd. Kat:5, Karabük	3261639	4119621	10	9
+Serife Baci Ogretmenevi Doga Kultur Koyu	Budamis Mah, Kastamonu	3376606	4131627	1	9
+Özel İnci Yükseköğretim Kız Öğrenci Yurdu	Üstün Sk. No:12, Kastamonu	3377320	4142325	4	9
+Ozel Atakent Final Ozel Ogretim Kursu	3091. Sk. No:22, Atakum	3624389	4134529	10	4
+Vip Vektör Özel Öğretim Kurs Merkezi	Büyük Hüseyinbey kat:5, mahallesi saltoglu is merkezi, Atatürk Cd, Battalgazi	3832377	3834893	10	9
+Samsun Alaçam Öğretmenevi ve Akşam sanat Okulu	Geyikkoşan Caddesi 188, Alaçam	3560906	4162664	4	9
+Fevzi Atac Ogretmenevi Ve Aksam Sanat Okulu	İnönü Caddesi 46, Gümüşhane	3949041	4045568	4	9
+Fatsa Artı Hedef Özel Öğretim Kursu	Plevne Cd, Fatsa	3749951	4103017	10	9
+Erciş Doğru Cevap Özel Öğretim Kursu	Ebubekir Çiftçi Blv, Erciş	4335793	3902973	10	9
+İSMET TAN Yüksek öğrenim Kız öğrenci Yurdu	Hasanpaşa Sokak 25, Çanakkale	2641287	4015820	4	9
+Şehit Öğretmen Şenay Aybüke Yalçın Anadolu Lisesi	Şht. Hüsnü Elçin Yıldırım Cd. No:2, Edremit	2701776	3959272	10	9
+Manisa Öğretmen Evi Ve Akşam Sanat Okulu Müdürlüğü	1713. Sokak 20, Şehzadeler	2742872	3862081	4	9
+Bursa Osmangazi Öğretmen Mehmet Ali Deniz İlkokulu	2. Derman Cd. No:169, Osmangazi	2907378	4024988	10	9
+Özel İBB Bayrampaşa Yükseköğrenim Kız Öğrenci Yurdu	Akpınar Cd. No:97-99, Bayrampaşa	2889840	4104102	4	9
+Özel Bilgi Dünyası Yaka Özel Öğretim Kursu	Serdar Sk, Meram	3244931	3787145	10	9
+Yalvac Sehit Latif Kececi Anadolu Ogretmen Lisesi	Yalvaç	3118914	3829433	10	4
+Haci Nazif Çelebi Yükseköğretim Erkek Öğrenci Yurdu	4230. Sk. No:4, Yüreğir	3535107	3701020	4	4
+Şehit Öğretmen Kubilay Mesleki ve Teknik Anadolu Lisesi	Kervan Cd. No:4, Yıldırım	2912620	4019081	10	9
+Öğretmen Füsun Erdemir Mesleki ve Teknik Anadolu Lisesi	Sokullu Cd. No:154, Darıca	2938622	4077734	10	9
+Mutlucan Özel Öğrenme Güçlüğü Destek Eğitim Merkezi	Şehit Cemalettin Caddesi 57, Altındağ	3287434	3995905		9
+Ozel Amasya Akademik Kiz Ogrenci Apartlari ve Yurtlari	Akbilek Köprüsü No:24, Amasya	3580499	4065216	4	9
+Diyarbakır Büyükşehir Öğretmenevi ve Akşam Sanat Okulu Müdürlüğü	Elazığ Bulvarı 103, Yenişehir	4019606	3794955		9
+Iyc Mersin Katipoğlu Munise Hanim Erkek Öğrenci Yurdu	81001. Sokak 34, Toroslar	3461704	3681086		9
+İstanbul Aydın Üniversitesi Kız Öğrenci Yurdu ve Yaşam Merkezi	1012. Sk. 4-6, Küçükçekmece	2879060	4098895	4	4
+Professor Dr. Cevat Aksit Erkek Ogrenci Yurdu KJC	Vatan Caddesi 106, Pamukkale	2912620	3773964	4	9
+Kutahya Ozel 19 Mayis Yuksekogretim Erkek Ogrenci Yurdu	Gazi Kemal, 2, Banka Sk. No:5, Kütahya	2997968	3941716	4	9
+Kız Teknik Ogretim Olgunlasma Enstitusu Anadolu Kız Meslek	Kıbrıs Şehitleri Caddesi 55, Odunpazarı	3051626	3976838	10	9
+Şehit Öğretmen Hüseyin Ağırman Mesleki ve Teknik Anadolu Lisesi	Eski Üsküdar Cad, Kartal	2917633	4089324	10	9
+Dr. Ogretim Uyesi Murat Kalayci - Genel Cerrahi Uzmani	Işıklar Cad. Sahil Sk. No:2 Kat:1 D:3, Gülibrişim Cd, Ataşehir	2911322	4098454	6	9
+Duzce Rota Egitim Kisisel Gelisim Ozel Ogretim Kursu	Mimar Sinan Cd. No:75, Düzce	3116612	4083465	10	9
+Öğretmen Evi	Semerciler Mah, Adapazarı	3039009	4077303	1	9
+Ayvalık öğretmenevi	Atatürk Blv. No:52, Ayvalık	2668728	3931180	4	9
+Fethiye Ogretmenevinde	Barış Manço Bulvarı, Fethiye	2911754	3666045	24	9
+Tarsus Öğretmenevi	Mersin, Tarsus	3489989	3691957	4	9
+Milas Öğretmenevi	Cemil Menteşe Caddesi 22, Milas	2778454	3731466		9
+Tire Öğretmenevi	Cumhuriyet Meydanı No:2, Tire	2773140	3808869	4	9
+Turgutlu Öğretmenevi	Eski Manisa Yolu No:72, Turgutlu	2770255	3849996	4	9
+Soma Öğretmenevi	Soma	2761065	3918697	4	4
+Karacabey Ogretmenevi	Park Cd. No:34, Karacabey	2835628	4021646	4	9
+Babaeski Ogretmenevi	Fatih Cd. No:97, Babaeski	2709224	4142979	4	9
+Bucak Öğretmenevi	1278. Sk. No:1, Bucak	3058001	3745136	4	4
+ÖĞRencİ Kahvesİ	Zembil Sk. No:1, Serdivan	3036207	4076291	2	9
+Yenicaga Ogretmenevi	Hükümet Meydanı No:7 No:7, Yeniçağa	3203224	4077110	4	9
+Mardin Ogretmenevi	11. Sokak 5, Artuklu	4072511	3732341	4	9
+Yuksekova Ogretmenevi	Milli Egemenlik Cd. No:7, Yüksekova	4428034	3757051	4	9
+Kordon Öğretmenevi Lokali	Kayserili Ahmet Paşa Cd. No:19, Çanakkale	2640409	4015104	2	9
+Gazipaşa Öğretmen Evi	gazipaşa	3231101	3627076	4	4
+Camlik Ogrenci Yurdu	3112 SOK NO:3, Manavgat	3141672	3679881	10	9
+Canım Öğretmenim Parkı	Bornova	2722416	3846405	20	4
+Ogretmen Davut Ilkokulu	Karamüdür Sk. No:20, Mustafakemalpaşa	2840812	4003609	10	9
+Ataturk Ogrenci Yurdu	Plevne Caddesi 5, Altındağ	3287790	3993620	4	9
+Öğrenci İşleri Atölye	6092. Sk. No:2/A, Pamukkale	2909619	3774512	2	4
+Bahçeköy Öğrenci Yurdu	No:26, Sarıyer	2902629	4114177	4	4
+Karapınar Ogretmen Evi	Konya Caddesi 17, Karapınar	3354516	3771479	4	9
+Beş Öğretmen Akademisi	Atatürk Cd. No:134 D:4, Kartal	2920349	4091498	10	9
+Gölpazarı Öğretmen Evi	Leylak Sk. No:49, Gölpazarı	3031165	4028334	4	9
+Ertuğrulgazi Öğrenci Yurdu	Hilmi Mercimekoğlu Caddesi 47, Bilecik	2998658	4015334	4	9
+alaçam geyikkoşan Öğretmenevi	alaçam, Alacham	3560885	4163403		9
+Duzkoy Ogretmen Evi	Çamlık Caddesi 10, Düzköy	3942414	4087298		9
+Öğretmen Çocuk Klubü	288. Sk. No:2, Altınordu	3789305	4098200		4
+Eksioglu Kiz Ogrenci Yurdu	İsmetpaşa Mah Demircioğlu Cad, Belediye Karşısı No:105, Çanakkale	2641392	4014553	4	9
+Açı Özel Öğretim Kursu	Süleymaniye Cd. No:27, İlkadım	3633627	4128606	10	9
+Eylül Kız Öğrenci Yurdu	100. Yıl Caddesi 77, Çanakkale	2640710	4013382	4	9
+Eylül Kız Öğrenci Yurdu	Ahmet Çark Cd. No:25, Demirci	2866146	3905284	4	9
+Çınar Erkek Öğrenci Yurdu	Eski Ptt Geçidi No:3, İlkadım	3633162	4129721	4	9
+Bumerang Özel Öğretim Kursu	Atatürk Cd. No:40/1, Muratpaşa	3070908	3688427	11	9
+Kampüs Özel Ögretim Kursu	İstiklal Cd. No:25, İlkadım	3633096	4128978	10	9
+Birey Özel Öğretim Kursu	Sinan Mh. Hüsnü Karakaş Cd. 1264 Sk, Muratpaşa	3071015	3688691	11	9
+Batı Özel Öğretim Kursu	4074. Sk. numara:2/A, Manavgat	3145088	3678804	10	9
+Denizhan Kız Öğrenci Yurdu	Mahallesi No:, Dalya Sk. No:6, Narlıdere	2702540	3839211	4	9
+Çiğli Münevver Öğretmen İlkokulu	8809. Sokak 20, Çiğli	2705557	3851521	10	9
+Çiğli Münevver Öğretmen İlkokulu	8809. Sokak 20, Çiğli	2705029	3851728	10	9
+Batu Özel Öğretim Kursu	6482. Sk. No:5/A, Karşıyaka	2709008	3847202	10	4
+Aliağa Belediyesi Öğretmenler Lokali	Ord. Prof. Sebastiana Logana Cd. 6-16, Aliağa	2697278	3880500	1	9
+Hasan Saglam Ogretmen Evi	431. Sokak 2, Konak	2713121	3841345	4	9
+Pusula Özel Öğretim Kursu	Bayındırlık Bulvarı 2B, Efeler	2782171	3785069	10	9
+Düşüm Kız Öğrenci Yurdu	Muğla Blv. No:7 D:1 B Blok, Efeler	2784598	3783680	4	9
+Emlek Erkek Öğrenci Yurdu	123. Sk. No:3/1, Efeler	2784848	3785107	4	4
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Caddesi 93, Nilüfer	2883843	4023226	4	9
+Özel Şeyda Öğretmen Anaokulu	Dumlupınar Mh. Akdeniz cd. Nurhayat evleri c/blok Görükle /BURSA, Nilüfer	2883952	4022327	10	9
+Pusula Ozel Ogretim Kurslari	Yuvam Sk. No:8, Altıeylül	2790019	3963045	10	9
+Bandırma Anadolu Öğretmen Lisesi	1213. Sokak 28, Bandırma	2798849	4034054	10	9
+Bandırma öğretmenevi ve aso müdürlüğü	Ortaokul Caddesi 13, Bandırma	2796919	4035237	4	9
+Sezon Özel Öğretim Kursu	Mor Sümbül Sk. No.17, Bakırköy	2887574	4097699	10	9
+Edim Özel Öğretim Kursu	4, CEVİZLİK MAHALLESİ İSKELE CADDESİ, KARTOPU SOKAK NO 35, Bakırköy	2887782	4097661	10	9
+Uludağ İlahiyat Öğrenci Temsilciliği	Kırlangıç Sokak 4, Nilüfer	2897733	4022978	11	9
+Beyaz Özel Öğretim Kursu	İzmir Yolu Cd No:85, Nilüfer	2898426	4021142		9
+Mutlukent Öğretmenler Çay Bahcesi	Hurriyet Mah, Süleymanpaşa	2755377	4098486		9
+Çapa Anadolu Öğretmen Lisesi	Selim Sabit Sk. No:31, Fatih	2893716	4101429	10	9
+İstanyurt Kız Öğrenci Yurdu	Şair Nedim Sk. No:7, Avcılar	2872886	4098272	4	9
+Öğrenciden Armağan Anadolu Lisesi	Anafartalar Caddesi 4, Başakşehir	2880415	4112339	10	9
+Bakirkoy Kiz Ogrenci Yurdu	Belediye Hekimi Sok. No:8, Bakırköy	2887475	4098111	4	9
+Pera Kız Öğrenci Yurdu	Cerrahpaşa Fırını, Koca Mustafapaşa Caddesi 16/A, Fatih	2894361	4100810	4	9
+Baglarbası Ilkokulu ogrencileri - uskudar	Yeni Dershane Sokak 12, Üsküdar	2903100	4102230	10	9
+İDA Kız Öğrenci Yurdu	Çakırbeyler Sokak 24, Beyoğlu	2895163	4104826	4	9
+şehit öğretmenler ilköğretim okulu	EMEK STREET NO: 5, Eyüpsultan	2892307	4108649	10	9
+Atalay Özel Öğretim Kursu	Abdül Ezel Paşa Cd. No:24, Konya	3248707	3787254	10	9
+Doruk Kız Öğrenci Yurdu	3. Ural Sk. no:9, Uşak	2938669	3867715	4	9
+Kılıçarslan Özel Öğretim Kursu	Manzum Sk. No:9/A, Selçuklu	3248109	3788562		9
+Çivril KYK Öğrenci Yurdu	Denizli Cd. No:3, Çivril	2973125	3828711	4	9
+Yenisehir Ozel Ogretim Kursu	Abdullah Ulubay Sk. No:4B, Selçuklu	3251304	3798140	10	9
+hatuniye kız öğrenci yurdu	Karaman	3325362	3718162	4	4
+İvriz Anadolu Öğretmen Lisesi	Gaybi Köyü Ereğli Merkez	3412224	3744234	10	9
+Başak Özel Öğretim Kursu	Cemalpaşa Mahallesi, 63005 Sk. Sabancı Apt. D Blk. Asma Kat.1, Seyhan	3532391	3700338	10	9
+Ogrenci Secme Ve Yerlestirme Merkezi	"Çankaya, Bilkent Kampüsü, Ortadoğu"	3276278	3987946		9
+Teoman Ozturk Ogrenci Evi	295. Sk. No:6, Yenimahalle	3276617	3996404		4
+Yunus Emre Öğrenci Yurdu	Çankırı Caddesi 33, Altındağ	3285448	3994472	4	9
+Çelen Kız Öğrenci Yurdu	Prof. Muammer Aksoy Cd No:37, Çankaya	3282724	3992838	4	9
+Bilim Kız Öğrenci Yurdu	Tuna Cd. No 3, Çankaya	3285525	3992325	4	9
+Çaka Özel Öğretim Kursu	966. Sk, Kırıkkale	3350460	3985017		4
+Ozel Altinkure Ogretim Kursu	Altınküre Kurs Dershane, Altınküre Kurs, 2. Dalyan Sk. No:2, Yıldırım	2910872	4017889	10	9
+Kavram Özel Öğretim Kursu	Yeşil Çayır Caddesi 77, İnegöl	2950630	4007393	10	9
+Boğaziçi Özel Öğretim Kursu	Cumhuriyet Cd. No:13/A, Gebze	2943486	4079957	10	9
+Mimoza Kız Öğrenci Yurdu	Ataşehir	2912086	4097997	4	4
+Kocaeli Gölcük Öğrenci Yurdu	Davutpaşa Cd. No:36, Gölcük	2981410	4070158	4	9
+Ogretmen Salim Akaydin Ortaokulu	Şenyurt 2. Cd. No:10, Çorum	3497108	4055050	10	9
+Gizem Kız Öğrenci Yurdu	Hilmi Sönmez Cd. No:53, Düzce	3116239	4090434		9
+Safranbolu Eski Öğretmen Evi	Safranbolu	3268590	4124945		4
+Özel Modüler Öğretim Kursu	Park Sk. No:13, Dörtyol	3622447	3683592	10	9
+Entalpi Özel Öğretim Kursu	3075. Sk. Kapı No:17 A, Atakum	3624051	4135090	10	9
+Çelimli Özel Öğretim Kursu	164. Sokak 3A, Atakum	3627373	4133081	10	9
+Formül Özel Öğretim Kursu	Ümraniye Sk. No: 23, İlkadım	3633805	4128282	10	9
+Kültür Özel Öğretim Kursu	400 Nolu Cad No:19A, Şahinbey	3734549	3701656		9
+Sistematik Özel Öğretim Kursu	Baki Sokak 8/a, Afşin	3691946	3824218	10	9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_52_80 3_63_81 3_53_79 3_62_82 3_55_79 3_53_78 3_79_81 3_63_82 3_67_82 3_65_75 3_54_76 3_61_73 3_54_75 3_54_74 3_60_81 3_53_81 3_53_83 3_54_83 3_56_82 3_55_82 3_56_74 3_55_75 3_56_76 3_52_81 3_53_82 3_58_81 3_58_80 3_83_77 3_84_76 3_56_73 3_57_73 3_59_72 3_59_73 3_58_73 3_69_81 3_65_80 3_77_74 3_58_72 3_60_72 3_62_73 3_71_83 3_75_81 3_58_77 3_81_82 3_72_82 3_54_82 3_78_77 3_74_79 3_58_82 3_57_80 3_61_82 3_55_76 3_71_77 3_55_81 3_58_75 3_81_74 3_59_78 3_63_73 3_64_72 3_65_72 3_68_73 3_64_73 3_57_82 3_69_73 3_55_74 3_73_80 3_70_73 3_68_83 3_84_80 3_85_79 3_61_75 3_69_77 3_54_77 3_69_82 3_83_75 3_65_79 3_54_79 3_54_78 3_74_77 3_74_74 3_54_80 3_80_75 3_61_79 3_80_80 3_54_81 3_57_75 3_55_77 3_56_75 3_57_76 3_55_78 3_55_80 3_62_81 3_59_81 3_57_78 3_58_76 3_56_78 3_57_81 3_65_82 3_66_79 3_56_80 3_57_79 3_57_74 3_68_80 3_87_78 3_82_79 3_64_75 3_69_75 3_80_81 3_70_77 3_82_75 3_68_76 3_75_82 3_72_73 3_59_80 3_68_82 3_61_74 3_64_79 3_59_74 3_58_74 3_60_75 3_63_75 3_82_77 3_63_74 3_62_76 3_60_76 3_69_79 3_73_82 3_65_77 3_58_79 3_59_79 3_60_79 3_86_78 3_62_77 3_61_77 3_71_79 3_62_78 3_63_78 3_60_77 3_65_78 3_64_76 3_65_76 3_66_74 3_74_82 3_74_81 3_70_74 3_65_74 3_68_75 3_69_74 3_67_75 3_67_76 3_80_77 3_73_74 3_73_75 3_71_74 3_68_77 3_67_77 3_68_78 3_66_78 3_70_78 3_69_78 3_67_79 3_77_80 3_59_82 3_61_81 3_63_80 3_64_81 3_66_80 3_67_81 3_68_81 3_71_81 3_60_82 3_82_74 3_70_82 3_73_81 3_76_81 3_70_80 3_72_72 3_73_72 3_74_73 3_71_80 3_72_80 3_72_74 3_72_75 3_80_76 3_72_79 3_72_78 3_76_76 3_74_76 3_70_81 3_73_79 3_64_83 3_64_82 3_75_73 3_75_74 3_75_75 3_76_75 3_77_75 3_86_77 3_78_74 3_78_73 3_79_74 3_80_73 3_77_73 3_78_75 3_79_78 3_78_79 3_79_79 3_79_77 3_79_76 3_75_80 3_67_83 3_79_82 3_70_84 3_70_83 3_81_77 3_82_78 3_78_81 3_78_80 3_77_82 3_78_82 3_82_82 3_83_78 3_86_76 3_83_76 3_87_77 3_84_77 3_85_75 3_84_75 3_84_74 3_84_79 3_85_80 3_85_78 3_88_79 3_83_81 3_86_81 3_83_82 3_88_75 3_87_75 3_85_82
+Kipa AVM	Akçay Caddesi 253, Gaziemir	2714353	3831284	19	9
+Kipa AVM	Mithatpaşa Caddesi 1462, Balçova	2704188	3839507	19	9
+Kipa avm	Kurşunlu Cad Denizer İş Merkezi No. 2/29, Hacıtuğrul, Edremit	2697437	3959815	33	9
+EdirnePark AVM	Talatpaşa Cad. Çamlık Parkı Karşısı, Edirne	2657037	4166814	19	9
+Özdilek AVM	İstanbul Caddesi 345, Osmangazi	2906165	4022714	33	9
+Oasis avm	OASİS ALIŞV.KÜL.VE EĞL.MRK, Kıbrıs Şehitleri Cd. NO:83, Bodrum	2741070	3704059	19	9
+Teira AVM	Atatürk Cd. No:20, Tire	2773352	3808723	19	9
+Beylicium Avm	E-5 Yanyolu No:22, Beylikdüzü	2864913	4101152	33	9
+Güneşlipark AVM	Fevzi Çakmak Cd No:2, Bağcılar	2882503	4103185	19	9
+Historia AVM	Adnan Menderes Vatan Blv. No:2, Fatih	2894511	4101416	19	9
+Novada AVM	Orta Mah, Çarşamba	3673062	4120178	25	9
+Akar A.V.M	Yeni Sille Cd. 108/B, Selçuklu	3246315	3790400	33	9
+Nissara AVM	Lale Cd. No:29, Nevşehir	3471534	3862458	19	9
+Özpa Avm	Oğuz Yılmaz Cd. No:36, Sincan	3258392	3995787	17	9
+Kentpark AVM	Eskişehir Yolu 7. Km, Kentpark AVM No:82 No:164 Kat:1, Çankaya	3277629	3991017	19	9
+Taurus AVM	1204. Cd No:21, Çankaya	3281208	3988847	19	4
+ACity AVM	Fsm Bulv. 5.Km, Yenimahalle	3276243	3994588	19	9
+Kızılay AVM	Kızılay, Atatürk Blv, AVM, Çankaya	3285331	3992129	19	9
+KUMSmall AVM	5062. Cadde 44, Kocasinan	3542692	3877860	19	9
+Almer Avm	İstasyon Caddesi 3, Kocasinan	3548587	3872289	19	9
+İpeksaray Avm	İpeksaray AVM, Melikgazi	3552588	3873219	19	9
+365 AVM	428. Cadde No:41, Çankaya	3287013	3987572	19	9
+Hedef AVM	Fatih Sultan Mehmet Cd. No:15, Beykoz	2908924	4109357	33	9
+Canpark AVM	Alemdağ Cd No:169, Ümraniye	2910661	4102503	19	9
+Brandium AVM	Dudullu Cd. No:23-25, Ataşehir	2913241	4098215	19	9
+Piazza AVM	Haydar Aliyev Blv. No:5, Onikişubat	3692198	3757053	19	9
+Besmar AVM	PARLA CAD NO:7, Geyve	3029522	4053542	17	9
+Ncity AVM	Ncity AVM İç Yolu, İzmit	2993407	4076046	19	9
+Krempark AVM	Merkez No:116, İstanbul Cd, Düzce	3115266	4084059	19	9
+Barutcuoglu Avm	Yalçın Cd. Barutçuoğlu Alışveriş Merkezi D:5, Kastamonu	3377943	4138264	19	9
+Üniport AVM	Üniport Avm, Ünye	3728846	4112802	25	9
+Erzincanpark AVM	Halitpaşa Caddesi 141, Erzincan	3946673	3974789	19	9
+Kalevium AVM	Menderes Blv, Rize	4050892	4103545	19	9
+Van AVM	Van Alışveriş Merkez, Cumhuriyet Cd. No:147, İpekyolu	4339346	3849301	19	9
+Bamboo AVM Urla	Samanyolu Sk. No:6, Urla	2677061	3833572	19	9
+Troy Park AVM	Troya Cd. No:2, Çanakkale	2641065	4012793	19	9
+Antalya Migros Avm	Atatürk Blv. NO:249, Antalya	3065885	3688312	19	9
+Erasta Avm Fethiye	Ölüdeniz Caddesi 14, Fethiye	2913213	3662291	19	9
+MediaMarkt Terracity AVM	Terracity AVM, Tekelioğlu Cd. No:55, Muratpaşa	3075712	3685229	33	9
+Soli Center Avm	Zeytinli Cd No:6, Mezitli	3451580	3673649	19	9
+İzmir Park AVM	Eşrefpaşa Cd. No:408, Konak	2712918	3840355	19	9
+Özdilek İzmir AVM	İnciraltı Cd. No:67, Balçova	2703134	3841076	33	9
+Hilltown Karşıyaka AVM	6522. Sokak 1, Karşıyaka	2707467	3847944	19	9
+Pakt Plus AVM	Turgut Özal Sokak No:1 D:3, Biga	2724757	4022597	19	9
+Manisa Meydan AVM	5515. Sk, Yunusemre	2738366	3861098	19	4
+Alphard Çarşı AVM	Turgutlu	2770700	3849074	19	4
+Rüya Park AVM	Menteşe	2836971	3719289	19	4
+Luna Salihli AVM	Park Cd. No:63, Salihli	2812490	3848283	33	9
+Migros Galleria Avm	Sahil Yolu Ataköy 1. Kısım Mah.Ataköy, Bakırköy	2887078	4097371	17	9
+MediaMarkt Capacity AVM	Fişekhane Cd, Kısım Mah No:7, Bakırköy	2887134	4097781	33	9
+MediaMarkt Korupark AVM	Mudanya Yolu Korupark AVM 9 Km, Osmangazi	2895895	4025042	33	9
+MediaMarkt Nilpark AVM	İzmir Yolu Cd Nilpark Alışveriş Merkezi No:90, Nilüfer	2899370	4021294	33	9
+Sinpaş Aquamall AVM	Menderes Blv. No:185, Merkezefendi	2905803	3781903	19	9
+MADO 212 Avm	Mahmutbey Taşocağı Cad, 212 İstanbul Power Outlet AVM No:5 D:109, Bağcılar	2881144	4104786	1	9
+Vega AVM Silivri	General Ali İhsan Türkkan Cd. No:7, Silivri	2825159	4107749	33	9
+White Corner Avm	Beylikdüzü	2864504	4100016	19	4
+Gratis Avlu34 AVM	Merkez Mahallesi Avlu34 Alışveriş Merkezi Zemin Kat 13-A, Arnavutköy	2873474	4118357	33	9
+Güngören Park AVM	Org. Eşref Bitlis Cd, Esenler	2888375	4103179	19	9
+Tepe Nautilus AVM	Fatih Sk. No:1, Kadıköy	2903184	4100001	19	9
+Akasya Acibadem Avm	Çeçen Sokak 46, Üsküdar	2905478	4100168	19	9
+MADO Vialand Avm	Vialand AVM Yeşilpınar Mahallesi Girne Caddesi, Şht. Metin Kaya Sk., Eyüpsultan	2892269	4107337	1	9
+Espressolab Vadistanbul AVM	Vadistanbul AVM, Cendere Cad. No:109, Sarıyer	2898672	4110754	2	9
+SEPHORA CEVAHIR AVM	136/22 Büyükdere Caddesi, Şişli	2899345	4106262	33	9
+Beyaz Saray Avm	İstasyon Cd. No:1, Muş	4149644	3874040	33	9
+Isparta Meydan AVM	Cumhuriyet Cd. No:5, Isparta	3055092	3776475	19	9
+Özdilek Uşak AVM	Halil Kaya Gedik Blv. No:2, Uşak	2942594	3867198	19	9
+Sbarro - Novada Avm	Novaland Outlet Shopping Mall, Veysel Karani Cd. No:6, Selçuklu	3252454	3794893	1	9
+Özdilek Eskişehir AVM	Doğruer Sk. No:1, Tepebaşı	3049755	3978402	19	9
+Özdilek Afyon AVM	Çevre Yolu Bulvarı 2, Afyonkarahisar	3045437	3879208	19	9
+Sarnıç Park Avm	Ahmet Taner Kışlalı Mah. 2902. sokak çayyolu sarnıç park avm çayyolu, Çankaya	3268755	3988000	19	9
+MADO Arcadıum Avm	Koru Mahallesi, 8. Cad Arcadium Avm D:192, Giriş Kat Z01, Çankaya	3268533	3988223	1	9
+MediaMarkt Kentpark AVM	Kentpark AVM No:164, Çankaya	3277653	3990919	33	9
+Mado Armada Avm	Söğütözü Cd. No:6, Yenimahalle	3280901	3991291	33	9
+MediaMarkt Kızılay AVM	Atatürk Blv, AVM No:96, Çankaya	3285354	3992158	33	9
+Özdilek Yalova AVM	Yalova - İzmit Karayolu, Sahil Mahallesi, No:85 Çiftlikköy	2932291	4066433	19	9
+MediaMarkt Brandium AVM	23-25 Dudullu Caddesi, İstanbul	2913231	4098225	33	9
+Hedef AVM Paşabahçe	Barbaros Cd. No:9, Beykoz	2909423	4111529	33	9
+Espressolab Piazza AVM	Tugay Yolu Cd. No:69 C Blok, Maltepe	2916655	4091966	2	9
+MediaMarkt Metrogarden AVM	Alemdağ Cd. Metrogarden AVM Apt No:940, Ümraniye	2917848	4101554	33	9
+MediaMarkt Viaport AVM	19 Dedepaşa Cad, İstanbul	2932547	4093737	33	9
+Poli Mobilya Avm	Gülbahçe Sk. No:2, Sultanbeyli	2930760	4094821	33	9
+MediaMarkt Metromall AVM	6-2 Dumlupınar 30 Ağustos Caddesi, Ankara	3261078	3998325	33	9
+Kazan Et AVM	3120. Sk. No:9, Kahramankazan	3269388	4023591	19	4
+MediaMarkt Atlantis AVM	224 Başkent Bulvarı, Ankara	3271510	3997015	33	9
+Özdilek Avm Berber	Karayolu Sokak 5, İzmit	3006317	4074554	19	9
+14 Burda AVM	Burda Avm No:14, Bolu	3156308	4073228	19	9
+Özdilek AVM Bolu	Rauf Denktaş Bulvarı No : 30, Bolu	3157054	4073416	33	9
+Sbarro - Forum Avm	Yozgat Blv. No:99, Keçiören	3282168	4001763	1	9
+Yunus AVM / Çankırı	Çarşamba Pazarı Caddesi 4, Çankırı	3362098	4059845	19	9
+Amasya Park AVM	Mustafa Kemal Paşa Cd. No:154, Amasya	3582103	4065008	19	9
+ÖzdilekPark M Düzce AVM	1247. Sk. No:7, Düzce	3116466	4085314	33	4
+Sbarro - Sankopark Avm	Maraşal Fevzi Çakmak Blv. No:23, Şehitkamil	3735991	3706306	1	9
+Sanko Park AVM	Mareşal, Fevzi Çakmak Blv, Şahinbey	3736298	3706339	19	9
+Adıyaman Park AVM	2819. Sokak 70, Adıyaman	3823877	3775047	19	9
+Sanlıurfa Piazza AVM	Karakoyunlu Mh. 11 Nisan Fuar Cad. No:42, Şanlıurfa, Eyyübiye	3878167	3715739	19	9
+Batman Park Avm	Turgut Özal Blv, Batman	4113137	3790388	19	9
+Metropol a.v.m sinop	sakarya caddesi no 29, Sinop	3514886	4202614	19	9
+Rize Şimal Avm	Müftü Mah, Rize	4053311	4102425		9
+Siirt Park AVM	1757. Sk. No:10 D:30, Siirt	4192581	3793685	19	4
+Siirt City Avm	Bahçeli Evler Mah. Güres Cad. Kızılay Binası Kat:1-2-3, No:1, Siirt	4194172	3793035	17	9
+Tatvan Yasam AVM	Bitlis, Tatvan	4228633	3849607	19	9
+Mng Erzurum Avm	Mng Avm, Yakutiye	4125174	3991160	19	9
+Burger King - Kipa Avm	Çiçek Cd. Kipa Alışveriş Merkezi No:3, Salihli	2812481	3848268	3	9
+Usta Dönerci - ErUsta Avm	Abdurrahman Mah. Talat Paşa Cad. No:59 D:155 Erasta AVM, Edirne	2657096	4166663	3	9
+MediaMarkt Antalya MarkAntalya AVM	84 Abdi İpekçi Caddesi, Muratpasa	3070336	3689238	33	9
+Sütbeyaz Brasserie TerraCity AVM	Tekelioğlu Cd. No:61, Muratpaşa	3075828	3685198	2	9
+MediaMarkt Mersin Forum AVM	1 20. Cad, Mersin	3458837	3678645	33	9
+Burger King - Marina Avm	Mersin Marina, Adnan Menderes Blv. No:33, Yenişehir	3456856	3677056	3	9
+MediaMarkt Mersin Sayapark AVM	Sayapark AVM, H. Okan Merzeci Bulvarı No:107, Yenişehir	3455311	3676816	33	9
+TEFALSHOP İzmir - Optimum AVM	101 Akçay Caddesi, Gaziemir	2713488	3833809	33	9
+Popeyes - İstinye Park Avm	Şehit Binbaşı Ali Resmi Tufan Cd No:3, Balçova	2706751	3839846	1	9
+Burger King - Kuşadası Avm	Yavansu Mah. Karaova Sok, Yavansu Yolu Cd. No:8/7, Kuşadası	2727912	3781098	3	9
+Usta Dönerci - Tarsu Avm	Adana Blv. Tarsu Alışveriş Merkezi No:57 D:132, Tarsus	3490460	3692033	3	9
+MediaMarkt İzmir Park AVM	Eşrefpaşa Cd. Park AVM No:408, Konak	2712897	3840363	33	9
+Burger King - Forum Avm	AVM, Forum Aydın, Efeler	2786078	3784549	3	9
+Burger King - Forum Avm	Gaziantep TR, İstasyon Cd. No: 76, Şehitkamil	3738126	3707016	3	9
+Altınbaş 10 Burda AVM	Gaziosmanpaşa Mah. 381. Sok. No:3 İç Kapı No:136, Altıeylül	2789377	3961408	33	9
+Kahve Dunyasi - Korupark AVM	Korupark 9 Km, Osmangazi	2895878	4025048	2	9
+Usta Dönerci - As Merkez Avm	Sönmez Plaza Tesisleri, Yeni Yalova Yolu, As Merkez AVM 9. Km, Osmangazi	2906238	4025564	3	9
+MediaMarkt İstanbul Torium AVM	50 E-5 Yanyolu, İstanbul	2868835	4100390	33	9
+Alacati Muhallebicisi Arenapark AVM	Atakent & İstanbul Alt Çarşı Lezzet Sokağı, Atakent Mahallesi Çiçekli, Küçükçekmece	2879036	4105386	2	9
+Tavuk Dünyası 212 Avm	Mahmutbey Mahallesi Taşocağı Yolu Caddesi No:5, İstanbul	2881100	4104780	1	9
+MediaMarkt Güneşli 212 AVM	5 Taşocağı Yolu, İstanbul	2881021	4104778	33	9
+Swatch Marmara Forum AVM	3 Çobançeşme Koşuyolu Caddesi, Bakırköy	2888621	4099675	33	9
+Tavuk Dünyası Olivium Avm	Beştelsiz Mahallesi Profesör Doktor Muammer Aksoy Caddesi No:30, İstanbul	2890965	4099480	1	9
+Axis Istanbul Ofis Avm	Maltepe Cd, Eyüpsultan	2892126	4103444	19	9
+MediaMarkt İstanbul Zorlu AVM	2 Koru Sokağı, Beşiktaş	2901691	4106704	33	9
+Swatch ÖzdilekPark Istanbul AVM	181 Büyükdere Caddesi, Şişli	2901270	4107773	33	9
+Tavuk Dünyası Özdilek Avm	Büyükdere Cd. No:181, Şişli	2901205	4107759	1	9
+Yuvam Avm Spotcu Sarıyer	Şht. Mithat Yılmaz Cd. No:21, Sarıyer	2905606	4116842	33	9
+Burger King - Pekdemir Avm	Pekdemir AVM, Süleyman Demirel Cd. No: 20, Pamukkale	2910638	3774939	3	9
+Usta Dönerci - İyaş Avm	IyaşPark Alışveriş ve Yaşam Merkezi, Ertokuş Cd. No: 156 D:13, Isparta	3054496	3778194	3	9
+MediaMarkt Isparta Meydan AVM	118 Cumhuriyet Caddesi, Isparta	3055083	3776624	33	9
+Usta Dönerci - Novada Avm	Veysel Karani Cd, Selçuklu	3252438	3794936	3	9
+MediaMarkt Konya Kulesite AVM	Simit Sarayı Konya Kule Site AVM, Kule Cd. Konya Kule Site AVM No:8, Selçuklu	3249301	3788972	33	9
+Burger King - Outlet Avm	Vega Outlet, Çamlıca Mah. Gülperi Sok. No:1, Tepebaşı	3047814	3978070	3	9
+Usta Dönerci - Sera Avm	Akkent Mah.Eskişehir Yolu Üzeri 1. Km No:1 K:1 D:37 Sera Kütahya AVM	2999539	3943549	3	9
+MediaMarkt Ankara Panora AVM	3 Kudüs Caddesi, Çankaya	3283266	3984801	33	9
+Usta Dönerci - Almer Avm	Almer Alışveriş Merkezi, İstasyon Cd. No:3, Kocasinan	3548619	3872318	3	9
+Burger King - Podıum Avm	Bağdat Cd. No:2, Yahşihan	3348248	3985552	3	9
+MediaMarkt Kartal İstMarina AVM	52-53 Ankara Caddesi, Kartal	2918780	4088866	33	9
+Anpa Gross Kartal Avm	Yalnız Selvi Cd. No:6, Kartal	2921097	4091242	17	9
+Burger King - İnegöl Avm	Osmaniye Mah. Altay Cad, AVM No:2, İnegöl	2951024	4008549	3	9
+Tavuk Dünyası İnegöl Avm	Osmaniye Mahallesi Bursa Eskişehir Yolu No:2	2951070	4008650	1	9
+Alemdar AVM Beko Bayi	Topselvi Cd. No:12, Kartal	2921818	4089125	33	9
+MADO Küçükyalı Hılltown Avm	Siteler Yolu No:1, Maltepe	2912285	4095232	2	9
+Burger King - Hilltown Avm	Siteler Yolu No:1, Maltepe	2912291	4095257	3	9
+Burger King - Brandıum Avm	Dudullu Cd. Brandium AVM No:23-25, Ataşehir	2913238	4098196	3	9
+Tavuk Dünyası Rings Avm	Veysel Karani Mahallesi Çolakoğlu Sokak No:1, İstanbul	2924029	4097406	1	9
+MADO Bolu Hıghway Avm	Elmalık Köy Yolu, Bolu	3146569	4072271	2	9
+Burger King - Beresten Avm	İzmit Cd. No:100, Sapanca	3023819	4068902	3	9
+MediaMarkt Ankara Antares AVM	1/48 Halil Sezai Erkut Cad, Keçiören	3282064	3996989	33	9
+MediaMarkt AHL Park AVM	Kerebi Gazi 1. Sokak, Çorum Merkez	3494743	4054459	33	9
+The Hunger Izmit Arastapark AVM	ArastaPark AVM No:24, İzmit	2997589	4076694	1	9
+Burger King - Norapark Avm	Emirefendi Mah. Samsun Cad. No: 38 Çelik Park AVM, Bafra	3591003	4155708	3	9
+Burger King - Bulvar Avm	19 Mayıs Blv. Bulvar AVM Yaşam ve Alışveriş Merkezi No:17, İlkadım	3633433	4128876	3	9
+MediaMarkt Kahramanmaraş Piazza AVM	3 Haydar Aliyev Bulvarı, Kahramanmaraş	3692255	3757031	33	9
+MediaMarkt Gaziantep Forum AVM	Forum avm, İstasyon Cd. No:76, Şehitkamil	3738037	3706999	33	9
+Malatya City Outlet AVM	Buhara Caddesi 15, Battalgazi	3836370	3834811	19	9
+MediaMarkt Şanlıurfa Piazza AVM	Şanlıurfa Piazza, 11 Nisan Fuar Cd. No:42, Eyyübiye	3878035	3715706	33	9
+Burger King - Pıazza Avm	11 Nisan Fuar Cd. No:42, Eyyübiye	3878075	3715712	3	9
+MADO Diyarbakır Forum Avm	Forum Diyarbakır AVM, Yenişehir	4018430	3795793	1	9
+Burger King - Mng Avm	Somunoğlu Cd. No: 83, Yakutiye	4125271	3991110	3	9
+MADO Çanakkale 17 Burda Avm	Atatürk Cd. No:207, Çanakkale	2641060	4012383	2	9
+Migros AVM Nike Store I Sportinn	Yil Bulv No155/A D:14-15, Antalya	3065958	3688303	33	9
+Burger King - Saya Park Avm	Kipa AVM, Hüseyin Okan Merzeci Blv No:759, Yenişehir	3455300	3676828	3	9
+Tavuk Dünyası Agora İzmir Avm	İzmir-Çeşme Otoyolu No:1446, Balçova	2705277	3839489	1	9
+Burger King - Özdilek Park Avm	Özdilek Park AVM, Alaaddinbey Cd. No: 307 Kat: 2, Nilüfer	2891848	4021253	3	9
+MediaMarkt Bursa Kent Meydanı AVM	64 Kıbrıs Şehitleri Caddesi, Osmangazi	2906072	4019659	33	9
+Tavuk Dünyası Bursa Marka Avm	Mihraplı Cd. 6/A, Nilüfer	2899651	4020657	1	9
+Burger King - Flat Ofis Avm	Flatofis Haliç, Otakçılar Cd. No:78, Eyüpsultan	2893237	4103802	3	9
+Tavuk Dünyası Konya Kentplaza Avm	Bedir Mahallesi Ziya Ülhak Caddesi No:2, Konya	3249480	3790580	1	9
+Decathlon Konya Kent Plaza AVM	Ataseven Cd. No:2 Kat:1, Selçuklu	3249457	3790489	33	9
+MediaMarkt Ankara Çankaya Gordion AVM	2 Ankaralılar Caddesi, Çankaya	3269126	3990057	33	9
+Burger King - Nora Cıty Avm	Atatürk Blv. Efor Alışveriş Merkezi No: 106, Aksaray	3403105	3836879	3	9
+Tavuk Dünyası Kayseri Park Avm	Mustafa Kemal Paşa Blv. No:24, Melikgazi	3551732	3872657	1	9
+Tavuk Dünyası Meydan Ümraniye Avm	Fatih Sultan Mehmet Mahallesi Balkan Caddesi No:62, İstanbul	2912610	4102420	2	9
+Tavuk Dünyası Ankara Optımum Avm	Etiler Mahallesi Ayaş Ankara Yolu Bulvari No:93	3263180	3996560	33	9
+Usta Dönerci - Ahl Park Avm	Kerebi Gazi 1. Sk. No:7, Çorum	3494840	4054469	3	9
+Media Markt Antakya Primemall AVM	Şükrü Balcı Cd. Primemall AVM No:203, Antakya	3613686	3622908	33	9
+Tavuk Dünyası Samsun Piazza Avm	Yenimahalle Mahallesi Ulus Caddesi No:52, Samsun	3635289	4127713	1	9
+Usta Dönerci - Ünye Üniport Avm	UNIPORT SHOPPING AND LIFE CENTER, Kaledere Mah. Belediye Cad. 68/B, Ünye	3728846	4112804	3	9
+Media Markt Malatya Park AVM	Park AVM, İnönü Cd. No:178, Yeşilyurt	3829672	3834858	33	9
+MediaMarkt Diyarbakır Kayapınar-Ceylankaravil AVM	Urfa Bulvarı 130 Fırat Mah. Ceylan Karavil AVM Sit, Kayapınar	4017061	3792860	33	9
+Görele Nebioğlu AVM - Nebioğlu Grup	Şht. Yzb. Temel Kuğuoğlu Blv. No: 67/A, Görele	3898544	4103454	33	9
+Tavuk Dünyası Mavi Bahçe Avm İzmir	Mavişehir Mahallesi 2040/3. Sokak No:B/319, İzmir	2707470	3847470	1	9
+Tavuk Dünyası İzmir Bornova / Forum Avm	Kazımdirik Mahallesi Sanayi Caddesi No:75, İzmir	2721050	3845000		9
+MMM Migros - Forum Magnesia AVM Şubesi	Ali Rıza Efendi Cd. No:4 Z01, Yunusemre	2739958	3861657	17	9
+TEFALSHOP İstanbul - Ataköy A Plus AVM	3 Adnan Kahveci Bulvarı, Bakırköy	2885030	4097848	33	9
+MM Migros - Kırıkkale Podium AVM Şubesi	Kırıkkale Kırşehir Yolu No:6, Yahşihan	3348257	3985623	17	9
+Tavuk Dünyası Viaport Marina Tuzla Avm	Cami Mh. Şehitler Cd, Balıkçılar Sk. No:20 D:108, Tuzla	2931674	4081666	1	9
+MMM Migros - Samsun Piazza AVM Şubesi	Çarşamba Cd. No:42, Canik	3635418	4127639	17	9
+MMM Migros - Sanko Park AVM Gazıantep Şubesi	61002 Nolu Cd No:3, Şahinbey	3736067	3706307	17	9
+Kipa AVM	Fikri Erten Cd. No:10/1 D:117, Kepez	3067508	3690927	19	9
+Kipa AVM	Süleyman Demirel Bulvarı 224, Kuşadası	2728154	3781207	19	9
+Kipa AVM	Cumhuriyet Cd. No:284, Didim	2728995	3738159	19	9
+Paragon Avm	"Ali Çetinkaya Mahallesi, Atatürk Caddesi No:77", Ayvalık	2671809	3933316	19	9
+Doğanspot A.V.M	Kepezaltı Fatih Mahallesi	3065070	3694421	33	9
+Esme AVM	Şarampol Cd No:127/A, Muratpaşa	3070103	3689383	33	9
+Akkapark Avm	Aksu	3086896	3685690	19	4
+Tunç Avm	Akdoğan Cd, Kızıltepe	4057854	3718031	19	9
+Güçkar Avm	Orta Mahalle İşler Caddesi, 1033. Sk. No:3, Serik	3109961	3691499	33	9
+Palmiye Avm	Mithat Paşa Caddesi 34, Balçova	2704872	3839395	19	9
+Demirler AVM	Başer sok No:11, Söke	2740966	3775093	33	9
+Zücem Avm	Kıbrıs Cd. No:8, Nazilli	2832577	3791541	33	9
+Evşen Avm	İsmail Bahri Bey Cd, Akhisar	2783919	3891909	19	9
+Liman AVM	bandırma	2798116	4034376	19	4
+Carousel Avm	Halit Ziya Uşaklıgil Cad. No:1 Bakırköy 34000 İstanbul	2887267	4097783	13	9
+Akugur Avm	Haşim İşcan Cd. No:1, Osmangazi	2906133	4018896	17	9
+Carrefour AVM	İzmir Yolu Orhaneli Kavşağı No: C/147, Bursa	2899465	4021053	3	9
+Torium AVM	Torium AVM, Turgut Özal Mahallesi E-5 Üzeri, Haramidere Yolu, 34903, Esenyurt	2868793	4100398	19	9
+Paradise Avm	Paradise, Yavuz Sultan Selim Bulvarı 16, Beylikdüzü	2862550	4100410	19	9
+AİRPORT AVM	Londra Asfaltı Atatürk Havalimanı Kavşağı Çoban Çeşme Mevkii Kültür	2883081	4099139	13	9
+Istanbul AVM	Ümraniye	2909339	4102561	19	4
+EMAR AVM	ünalan mahallesi libadiye caddesi emaar avm, Üsküdar	2907137	4100346	2	9
+Demirören AVM	İstiklal Caddesi No: 50-54, İstanbul Avrupa	2898010	4103492	3	9
+Emirağa Avm	Cumhuriyet Meydanı No:7, Gaziosmanpaşa	2891332	4105863	19	9
+Homevim AVM	Çamlıbel Cd. no:12 /A, Sarıyer	2903012	4111236	33	9
+Kravkaz Avm	No:, 115. Cd. No:124, Isparta	3056849	3777174	17	4
+Selçuklu AVM	Saltuklu, Prof. Dr. Necmettin Erbakan Bulv No: 74A, 25700, Aziziye	4119392	3991078	33	9
+Yaparlar Avm	Atatürk Blv. No:68, Karaman	3321887	3718072	19	9
+Koçaklar AVM	İnönü Cd. No:21 /C, Karapınar	3354768	3771580	17	9
+Kule AVM	Fatih, 68100 Aksaray Merkez/Aksaray	3403224	3835642	17	9
+Dipa Avm	80. Yıl Blv. Öz Güzelkent Sitesi, Nevşehir	3473726	3863694	17	9
+EVS AVM	Kültür Cd. No:77/A, Bingöl	4049865	3888571	33	9
+Armada AVM	Ataturk Orman Ciftligi Mh.Eskişehir Yolu 6/B Blok Yenimahalle/ANKARA	3280969	3991229	13	9
+Aybimaş AVM	588. Sk. No:1, Kırıkkale	3350426	3984106	19	4
+Selçuk AVM	Kıbrıs Cd. No:20, Yıldırım	2911837	4019060	33	9
+Klas AVM	Rifat Ilgaz Cd no:6, Pendik	2927267	4087947	33	9
+Marinturk AVM	Sahil Bulvarı 6, Pendik	2923275	4087123	19	9
+İnegöl Avm	Bursa Eskişehir Yolu No:2, İnegöl	2951063	4008550	19	9
+BUYAKA AVM	Fatih Sultan Mahallesi, Balkan Caddesi, No:56 Buyaka AVM Ümraniye /	2912741	4102630	13	9
+Sermin Avm	Unnamed Rd, Nallıhan	3167194	4009430	33	9
+Envay Avm	Yavuz Sultan Selim Cd. No:79, Şahinbey	3734224	3704930	33	9
+Winmar Avm	400. Cd. No:38, Şahinbey	3733920	3702170	17	4
+Proma Avm	Elbistan	3719380	3819692	19	4
+Şirehan Avm	İtfaiye Gç. No:2, Şahinbey	3738577	3705834	19	9
+Mardin AVM	13 Mart Mh Vali Ozan Cd Diyarbakır Yolu Üzeri No:3 Artuklu/MARDİN	4071102	3733164	13	9
+Surpriz AVM	Akçaabat Cd. No:17	3957871	4101973	33	9
+Migros Avm	Altınordu	3789913	4097850	19	4
+Doğubayazıt AVM	Doğubayazıt	4408237	3954744	19	4
+İStanbulbazaar Avm	Dr.Alper Temur Cad, Kemalpaşa	4153351	4149219	19	9
+AVM Mobilya Idas	Atatürk Blv. No:1, Çeşme	2637019	3828693	33	9
+Mado Erasta AVM	Erasta Mado, Talat Paşa Cd. No:59, Edirne	2657124	4166621	2	9
+AVmaniA Av Market	Adnan Menderes Blv. No: 9/A, Fethiye	2913198	3662603	33	9
+Gratis Markantalya AVM	Tahılpazarı mah. Şarampol Cad. No: 84, Mark Antalya AVM TAHILPAZARI, Muratpaşa	3070443	3689284	33	9
+Kundu Bazaar A.V.M.	Yeni Turizm Yolu Gaye sitesi Karşısı, Aksu	3088642	3685781	33	9
+Agora Antalya AVM	Çağdaş Sokak 5, Kepez	3077226	3691469	19	9
+Gürmar Gaziemir AVM	Akçay Cd. No:176, Gaziemir	2713478	3833120	17	9
+Selway AVM Outlet	Çetin Emeç Mh Kıvanç Sk, Balçova	2707442	3837680	19	9
+Torbalı Kipa Avm	Metropolis Blv. No: 43, Torbalı	2735169	3818328	19	9
+Point Bornova AVM	4174. Sk No: 84, Bornova	2721061	3843047	19	4
+Tire Park AVM	Faik Toğluoğlu Blv. No:7, Tire	2772826	3809604	19	9
+İstanbul Çarşı AVM	Mevlana Celaleddin Rumi Cd. D:İ, Başakşehir	2881050	4110062	33	9
+Sığla Park Avm	Köyceğiz	2868929	3696535	19	4
+Novada Outlet AVM	787. Sk. No:2, Akhisar	2783504	3894238	19	4
+Uygun Avm BURSA	Köroğlu Cd. 251.sok no:9, Nilüfer	2894516	4021807	33	9
+First Avenue AVM	Cumhuriyet, Gürpinar Caddesi No:1658, Beylikdüzü Osb/Büyükçekmece	2862717	4102016	19	9
+MADO Metroport Avm	Kültür Sk. Metroport AVM D:2.Kat, Bahçelievler	2886288	4099559	2	9
+Mall of Istanbul AVM	Giriş Başakşehir Mall Of, Küçükçekmece	2880735	4106264	19	9
+39 Burda AVM	İstasyon Caddesi 151, Lüleburgaz	2734867	4138537	19	9
+Altınbaş Akasya AVM	Çeçen Sok. D:131, Üsküdar	2905459	4100203	33	9
+Grand Pera AVM	İstiklal Cd. No:56/58, Beyoğlu	2897963	4103473	19	9
+Forum istanbul avm	İKEA Bayrampaşa-Forum İstanbul	2889770	4104548	2	9
+Bronco Vadistanbul AVM	Ayazağa Cendere Cd, Sarıyer	2898622	4110529	3	9
+Tahtakale Yesilbayır Avm	Yeşilbayır Mah, Döşemealtı	3060676	3698119	33	9
+UŞAK FESTIVA AVM	SARAYALTI MAH GAZİ BULVARI NO 173, UŞAK	2944169	3867794	13	9
+Popeyes - Novada Avm	Veysel Karani Cd. Novada AVM No:6, Selçuklu	3252474	3794880	1	9
+Tchibo Espark AVM	Espark Shopping Mall, Üniversite Caddesi Yılmaz Büyükerşen Bulvarı, Tepebaşı	3051044	3978262	2	9
+ESKİŞEHİR KANATLI AVM	Hoşnudiye mah. İsmet İnönü cad. No 57, Eskişehir	3051370	3977913	3	9
+Konya Forum Avm	Osmanlı Cd. No:4, Selçuklu	3252135	3800953	33	9
+Hmbrgr Arcadium AVM	Arcadium Avm, Çankaya	3268518	3988282	3	9
+Tchibo Kentpark AVM	Mustafa Kemal Mah. Dumlupınar Bulvarı, Kentpark AVM Blok No:164/1, Çankaya	3277657	3990944	2	9
+One Tower AVM	Kudüs Caddesi 6A, Çankaya	3283508	3984923	19	9
+Kuzu Effect Avm	Zülfü Tigrel Caddesi 1A, Çankaya	3282779	3984563	19	9
+Ankara Podium AVM	Mehmet Akif Ersoy Mh. Bağdat Cd. No:60/B Yenimahalle/ANKARA	3277083	3996185	13	9
+KASSERİA AVM/KAYSERİ	ALPASLAN MAH. SİVAS CAD. NO: 94 000000 MELİKGAZİ / KAYSERİ	3550868	3872736	13	9
+Grati̇s Nata AVM	Nata Vega Outlet, Mamak	3293179	3988711	33	9
+Parkur Bursa AVM	Demirtaş Cumhuriyet Mh. Demirtaş Yolu Cd. No:63 Osmangazi/BURSA	2908859	4024399	13	9
+İmotim Mobilya AVM	Bursa Karayolu 4.km, İnegöl	2945215	4011295	33	9
+Rossmann İnegöl AVM	İnegöl Alışveriş Merkezi Osmaniye Mah. Altay Cad. No:2 Mağ. No: GZ04	2951104	4008556	33	9
+Kozyatagi Carrefour Avm	İçerenköy Mah. Çayır Cad.No:1, Kadıköy	2909991	4097986	19	9
+Espressolab Mesa AVM	Bağdat Cad. Mesa AVM No: 286 Daire: 90, Maltepe	2912742	4093220	2	9
+Camper Meydan AVM	62 Balkan Caddesi, Istanbul	2912189	4102678	33	9
+Samsung Meydan AVM	Fatih Sultan Mahallesi Balkan Caddesi No: 62, İstanbul	2912560	4102380	33	9
+Meydan İstanbul AVM	Balkan Caddesi 66, Ümraniye	2912646	4102386	19	9
+MALTEPE PIAZZA AVM	Cevizli Mah.Tugay Yolu Cd. No:71, 34846 Maltepe/İstanbul	2916810	4091880	13	9
+Nar Point AVM	Ataşehir Blv. No:7	2913593	4099112	19	9
+UMRANIYE METROCORNER AVM	Yukarı Dudullu Mahallesi Alemdağ Caddesi Metro Corner AVM 34775, İstanbul	2916282	4101607	13	9
+Istanbul Avm - Sultanbeyli	Fatih Bulvarı 173A, Sultanbeyli	2926939	4096637	19	9
+Palladium Ataşehir AVM	Halk Cd. No:8 D:B, Ataşehir	2909983	4098586	19	9
+Hedef AVM Yenidoğan	Bahçelievler Cd. No:46, Sancaktepe	2924170	4100928	33	9
+Sarıgazi Yiğit Avm	Atatürk Mah, Sancaktepe	2921428	4100848	33	9
+GRATİS Metromall AVM	Metromall AVM Eryaman Mahallesi 46510 Ada Parsel 81 nolu bağımsız, Etimesgut	3261130	3998347	33	9
+Arasta Avm Sincan	Ayaş Caddesi 13, Sincan	3257844	3996862	19	9
+Ozsut Antares AVM	Afra Cd Antares AVM D:1/Z, Keçiören	3282158	3996964	2	9
+Hedef AVM Çekmeköy	Şahinbey Cd. No:34, Çekmeköy	2919227	4101903	33	9
+PlayPark Arasta Avm	Akasyalar Caddesi 22, İzmit	2997673	4076665		9
+Ada Çarşi Avm	Kökçü Çk Sk. No:5, Adapazarı	3040151	4078101	33	9
+Osmaniye Park Avm	Park 328, Adnan Menderes Bulvarı 17, Osmaniye	3623434	3706482	20	9
+Watsons Piazza AVM	Piazza Alışveriş Merkezi, Kılıçdede Mah. Çarşamba Cad. Eski Otogar, Canik	3635420	4127663	33	9
+Cinepink Urfacity Avm	Osmangazi Cd, Karaköprü	3880729	3718209	25	9
+Petrol City Avm	Oğuzcan Otomotiv, Demokrasi Bulvarı 401, Batman	4113629	3792028	19	9
+Park Ardeşen AVM	Atatürk Caddesi 227, Ardeşen	4098658	4119139	19	9
+CİZREPARK AVM/ŞIRNAK	Cumhuriyet Mah., Silopi Cd. No:57, 73200 Cizre/Şırnak 000000 CİZRE /	4221415	3732653	13	9
+MediaMarkt Van AVM	119 Cumhuriyet Bulvarı, İpekyolu	4339364	3849296	33	9
+Burger King - Kipa Avm	Barbaros Mah. Atatürk Cad, Kipa AVM No:245, Çanakkale	2640903	4011341	3	9
+SEPHORA LAND OF LEGENDS AVM	104 Atatürk Caddesi, Serik	3100450	3687784	33	9
+Tavuk Dünyası Alanyum Avm	Cumhuriyet Mahallesi Keykubat Bulvari No:219, Antalya	3203205	3654350	19	9
+Palm Cıty Mersın Avm	İsmet İnöni Bulvarı Limaonluk Mah. 36.Cadde No:2 / 144 Yenişehir, Mersin	3459513	3680134	13	9
+Hatemoğlu Forum Mersin AVM	1. Cd. 120-133, Yenişehir	3458887	3678540	33	4
+Burger King - Pasaj Avm	Camiikebir Mah. Kahramanlar Cad. Akdoğan Pasajı Kat: 1 No: 44, Kuşadası	2725888	3785887	3	9
+Fors Avm Genel Merkez	692/1. Sk. NO:4, Gaziemir	2714540	3831546	33	4
+Sbarro - Poınt Bornova Avm	Yeşilova Mah. 4174. Sok. No:84 Point, Bornova	2721041	3843126	1	9
+MİLAS POMELON AVM/MUĞLA	Cumhuriyet Mah. 23 Nisan Blv. No:117 000000 MİLAS / MUĞLA	2778773	3730737	13	9
+Burger King - Forum Avm	Fabrika Elazığ Blv Forum AVM No:, 155. Sk, Yenişehir	4018377	3795793	3	9
+MADO Bandırma Liman Avm	Atatürk Cd, Bandırma	2798133	4034369	2	9
+MediaMarkt Bandırma Liman AVM	2/1 Gönen Yolu Caddesi, Bandırma	2798113	4034384	33	9
+Sbarro - Kent Meydanı Avm	Kıbrıs Şehitleri Cd. No:64, Osmangazi	2906015	4019696	1	9
+ÖzdilekPark M Bursa Geçit AVM	Mudanya Yolu 6.km, Osmangazi	2894962	4026749	19	9
+Lescon Tekirdağ Tekira Avm	Hükümet Cd. No:186 İç Kapı No:231, Süleymanpaşa	2750428	4097785	24	9
+Saloon Burger - Marka AVM	Akademi Cd No:6/A, Nilüfer	2899633	4020803	3	9
+M&S Sur Yapı Marka AVM	Mihraplı Cd. 6 / A, Nilüfer	2899650	4020761	19	9
+Samsung - Akbatı AVM Mağazası	Koza Mahallesi 1655. Sokak No:6, İstanbul	2866886	4105625	33	9
+MediaMarkt Bahçeşehir Migros AVM	1/1 Şehit Polis Gaffar Okkan Caddesi, Başakşehir	2868778	4106197	33	9
+Kfc Perlavista Avm Istanbul	Alemdağ Caddesi 1, Beylikdüzü	2862702	4101527	1	9
+Pronail Marmara Forum AVM	Marmara Forum, Çobançeşme Koşuyolu Cd. no:3 Zemin Kat, Bakırköy	2888717	4099673	33	9
+Tavuk Dünyası Axis Avm	Topçular Mahallesi No:28, İstanbul	2892120	4103500	1	9
+MediaMarkt Üsküdar Nevçarşı AVM	39 Çavuşdere Caddesi, Üsküdar	2901983	4102046	33	9
+The Hunger Emaar Square Avm	Libadiye Cd. No:88, İstanbul	2907079	4100225	1	9
+Tavuk Dünyası Venezia Avm	Eski Edirne Asf. No:408, Gaziosmanpaşa	2887809	4108070	1	9
+Yön Avm Genel Merkez	Eski Edirne Asfaltı Caddesi 24, Gaziosmanpaşa	2890786	4105689	19	9
+Espressolab Sultangazi Vega AVM	Vega AVM, Lütfi Aykaç Blv. No: 80, Sultangazi	2890496	4109316	2	9
+Eyup Park Resedent & Avm	Eyüpsultan	2892751	4108039	20	4
+Hatemoğlu Forum Çamlık AVM	Doğan Demircioğlu Cd. Forum Çamlık Alışveriş Merkezi No:2 Kat:1 No:104, Pamukkale	2909002	3775388	33	9
+Altınbaş Forum Çamlık AVM	Doğan Demircioğlu Cd. No:2, Pamukkale	2909023	3775375	33	9
+MADO Konya Selçuker Avm	Zümrütova Sk. No:1, Selçuklu	3249190	3794858	2	9
+Tekinleroğlu Tahtakale Çeyizcim AVM	tekinleroglu alisveris ve yasam merkezi, 1 Eylül Cd. no:57, Uşak	2940444	3867694	19	9
+Iyaş Avm Jolly Park	Dinar	3014518	3805653	20	4
+Usta Dönerci - Novada Avm	Adnan Menderes Blv. No:184A, Yozgat	3482161	3982388	1	9
+Usta Dönerci - Novada Avm	Şarkiye Mah. Kazım Karabekir Cad. No:46 D:2002 Novada, Altınordu	3788212	4098422	3	9
+Usta Dönerci - Park Avm	Güvenevler Mah. Mareşal Fevzi Çakmak Blv, Park No:2, Afyonkarahisar	3055486	3875504	3	9
+Usta Dönerci - Park Avm	Park AVM, Orgeneral Eşref Bitlis Blv. No: 10 D:319, Melikgazi	3551835	3872686	3	9
+Tavuk Dünyası Arcadium Avm	Koru Mahallesi Doğan Taşdelen Bulvari No:192, Ankara	3268616	3988269	33	9
+Koçtaş Ankara - Gordion AVM	SONY, Ankaralılar Caddesi 2, Çankaya	3269130	3989966	33	9
+Samsung - Armada AVM Mağazası	Beştepe Mahallesi Dumlupınar Bulvari No:6, Ankara	3280849	3991245	33	9
+The Hunger Kuzu Effect Avm	Oran Mah. Zülfü Tiğrel Cad. No:1/5 İç Kapı No:124, Çankaya	3282801	3984526	1	9
+Gönül Kahvesi Neomarin Avm	Neomarin Pendik AVM E5 Yolu Üzeri Kaynarca Mah. Tersane Kavşağı, Elka	2927401	4086429	2	9
+MediaMarkt Bursa İnegöl AVM	2B Altay Caddesi, İnegöl	2950961	4008487	33	9
+Cinebonus Gebze Center Avm	Tatlıkuyu Mah. Gebze Center AVM No: 310	2944250	4079539	25	9
+Pelit Pastanesi Kozzy AVM	Buket Sk. No:2071, Kadıköy	2909184	4096970	33	9
+Usta Dönerci - Kozzy Avm	Buket Sk. No: 14, Kadıköy	2909151	4096942	1	9
+The Hunger Meydan İstanbul Avm	Balkan Cd. MEYDAN İSTANBUL AVM No:62, Ümraniye	2912653	4102476	1	9
+Saloon Burger - Viaport AVM	Dedepaşa Cd No:19, Pendik	2932533	4093750	3	9
+Elif Mobilya Beko AVM	Gün Cd. 10/B, Sultanbeyli	2926954	4096543	33	9
+Orjin Fitness Palladium AVM	Gant, Halk Caddesi 8B, Ataşehir	2909974	4098577	24	9
+Burger King - Metromall Avm	Metromall, Dumlupınar 30 Ağustos Cd. No: 2, Etimesgut	3261123	3998347	3	9
+Tavuk Dünyası Metromall AVM	Tunahan Mahallesi Dumlupınar 30 Ağustos Caddesi No:2, Ankara	3261040	3998340	1	9
+El PASO Atlantıs Avm	Başkent bulvarı Atlantis Avm, Batıkent Blv. No:9 No:213/C, Yenimahalle	3271459	3996881	1	9
+Kırk Fırın Atlantis Avm	Kentkoop Mh., Başkent Bulvarı Atlantis AVM D:213/C-10, Yenimahalle	3271547	3996864	1	9
+Tavada tavuk krempark avm	Kültür Mah.İstanbul Cad.No: 1/Z -20-Merkez, Düzce	3115305	4084084	3	9
+Ereylin Avm. Kahve Dükkanı	Ereylin Avm. Kahve Dükkanı, Ereğli	3143670	4127192	2	9
+Optizen Optik Barutçuoğlu Avm	Barutcuoğlu Alışveris Merkezi, Yalçın Cd, Kastamonu	3377993	4138620	33	9
+SAMSUN BAFRA NORAPARK AVM	Emir Efendi Mahallesi Emir Efendi 1. Sokak, Samsun	3590985	4155690	3	9
+Lovelet avm gokart pisti	Canik	3638063	4126489		4
+Burger King - Yeşilyurt Avm	Atatürk Bl. Yeşilyurt Avm No:154, Atakum	3629110	4133079	3	9
+Usta Dönerci - Sankopark Avm	Maraşal Fevzi Çakmak Blv. No:23, Şehitkamil	3735995	3706304	3	9
+MediaMarkt Forum Diyarbakır AVM	165 Elazığ Caddesi, Yenişehir	4018350	3795791	33	9
+MADO Trabzon Forum Avm	Ortahisar	3976106	4100021	2	4
+Hatemoğlu Forum Trabzon AVM	Yıl Parkı Yanı, Forum Trabzon Alışveriş Merkezi, Devlet Sahil Yolu, Ortahisar	3976017	4099972	33	9
+ŞİMal Avm Mondİ Home	Rize	4053304	4102366	33	4
+Tavuk Dünyası Özdilek Avm Antalya	Fabrikalar Mahallesi Aslı Çakır Alptekin Caddesi No:2/232, Antalya	3067803	3691051	1	9
+Usta Dönerci - The Land Of Legends Avm	Atatürk Cd. No:1 D:104, Serik	3100031	3687760	3	9
+Lc Waikiki Mersin Kipa Avm	34. Cadde, Yenişehir	3455313	3676785	33	9
+Kahve Diyarı Yanında- Optimum Avm	Akçay Cd. OPTİMUM AVM BLOK NO: 101, Gaziemir	2713385	3833864	2	9
+Tavuk Dünyası Kipa Avm İzmir	Bahçelerarası Mahallesi Mithatpaşa Caddesi No:1462, İzmir	2704201	3839475	1	9
+Pasaport Pizza Menemen Novada AVM	Novada Menemen AVM, Çanakkale Asfaltı-Türkelli Cd. No:46 No:46	2701451	3867884	1	9
+Burger King - Ege Perla Avm	Ege Perla AVM, Çınarlı Mah.Ozan Abay Cad. No: 8 İç Kapı No: 313, Konak	2717421	3844754	3	9
+Mini City Manisa 45 Avm	5737. Sokak, Yunusemre	2738884	3862557	2	9
+JoyPark Carousel AVM Eğlence Merkezi	Fişekhane Cd. No:5, Bakırköy	2887367	4097792		9
+Kfc Kent Meydani Avm Bursa	Uluyol Caddesi 64, Osmangazi	2906079	4019650	1	9
+Jolly Tur Bursa Anatolium AVM	Alaşarköy Mah. İstanbul Cad. Anatolium AVM B Blok Sitesi No:487, Osmangazi	2905432	4026771		9
+Pelit Pastanesi Pelikan Mall AVM	Pelikan Mall AVM Z 50 - Z 50A Üniversite Mh. E5 Yanı, Avcılar	2871396	4099129	33	9
+Tavuk Dünyası Kıyı İstanbul Avm	2. Kordon Boyu Caddesi No:6F, Büyükçekmece	2858030	4101775	1	9
+Degisim Kuafor Beycity AVM Beylikduzu	Cumhuriyet Beycity Avm, Beylikdüzü	2864387	4101169	33	9
+Halis Dürüm Sefaköy Torkam AVM	Süvari Caddesi 10, Küçükçekmece	2879948	4099997	1	9
+Blue Diamond - Forum Çamlık AVM	Doğan Demircioğlu Cd. Forum Çamlık AVM No: F-057, Pamukkale	2908937	3775349		9
+Köfteci Ramiz Kulesite AVM Sube	Feritpaşa Mah Gökler Sok.KulesiteAVM No:3/118, Selçuklu	3249299	3789016	1	9
+Tavuk Dünyası Kütahya Sera Avm	Akkent Mahallesi Eskişehir Karayolu Bulvari No:1, Kütahya	2999490	3943620	33	9
+Günaydın Kasap & Steakhouse Armada AVM	Dumlupınar Blv. 26-29, Yenimahalle	3281001	3991292	1	9
+Akbank Özdilek Kaplıkaya Avm ATM	Kanuni Caddesi 52-60, Yıldırım	2912208	4017720	19	9
+Bursa Kebap Evi Symbol AVM	Ovacık, Adapazarı No:34, İzmit Cd. Symbol Avm, Başiskele	2997939	4075935	1	9
+Usta Dönerci - Adapazarı Agora Avm	Eski Kazım Paşa Cd No:10, Serdivan	3038088	4077559	3	9
+Usta Dönerci - Prime Mall Avm	Farabi Cd. No:22, Sivas	3699263	3972993	3	9
+TEFALSHOP Gaziantep - Sanko Park Avm	28 Mareşal Fevzi Çakmak Bulvarı, Şehitkamil	3736100	3706319	33	9
+Burger King - Ninova Park Avm	Selahattin Eyyubi Mah. Şanlıurfa Yolu, No:21 Ninova Park Alışveriş, Bağlar	4020251	3793484	3	9
+Burger King - Andera Park Avm	Cengiz Topel Cd. No:63, Siirt	4194332	3793827	3	9
+Burger King - The Land Of Legends AVM Şubesi	Atatürk Cd. No: 104/5, Serik	3100302	3687857	3	9
+Anpa Gross Mega Toptan Market AVM	38. Sk. No:6 E-5, Esenyurt	2867436	4100685	19	4
+Big Chefs - Mall Of İstanbul AVM Şubesi	Süleyman Demirel Bulvarı No:7/402 Kat:2, Küçükçekmece	2880831	4106210	1	9

@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_57_81 3_58_81 3_55_80 3_53_77 3_53_76 3_52_79 3_52_80 3_65_79 3_53_79 3_60_81 3_56_79 3_58_80 3_57_76 3_59_80 3_53_83 3_58_73 3_58_82 3_62_76 3_51_80 3_71_77 3_72_82 3_54_76 3_56_80 3_57_80 3_55_82 3_74_74 3_53_78 3_54_82 3_69_73 3_58_77 3_73_82 3_60_75 3_69_79 3_57_82 3_65_80 3_55_73 3_70_73 3_75_81 3_54_81 3_59_81 3_55_76 3_62_81 3_57_79 3_76_81 3_79_81 3_86_76 3_88_76 3_52_78 3_55_74 3_52_81 3_54_75 3_72_73 3_53_81 3_53_82 3_73_75 3_56_73 3_85_78 3_57_73 3_68_72 3_59_72 3_59_73 3_61_73 3_80_80 3_58_75 3_54_77 3_55_79 3_70_74 3_72_72 3_54_74 3_74_81 3_69_77 3_64_83 3_61_79 3_58_72 3_60_72 3_55_75 3_81_74 3_60_73 3_78_79 3_62_82 3_62_73 3_71_81 3_61_77 3_74_79 3_63_73 3_64_72 3_87_80 3_82_82 3_65_72 3_55_83 3_79_82 3_56_75 3_56_74 3_67_75 3_54_79 3_64_73 3_68_78 3_65_73 3_66_73 3_67_72 3_61_81 3_63_74 3_66_72 3_68_73 3_80_75 3_71_83 3_65_82 3_68_76 3_71_73 3_61_75 3_64_79 3_64_81 3_54_80 3_66_79 3_64_80 3_75_82 3_56_82 3_82_75 3_54_78 3_76_75 3_63_81 3_55_77 3_69_76 3_59_76 3_55_78 3_69_81 3_57_75 3_56_76 3_60_80 3_57_77 3_86_81 3_56_77 3_57_78 3_83_75 3_58_78 3_58_76 3_56_78 3_60_79 3_55_81 3_82_79 3_76_76 3_72_74 3_84_74 3_61_82 3_57_74 3_65_75 3_64_75 3_64_76 3_54_83 3_58_79 3_56_83 3_80_81 3_69_82 3_59_78 3_59_74 3_58_74 3_83_82 3_59_75 3_61_74 3_65_83 3_60_74 3_63_75 3_62_74 3_64_74 3_62_75 3_73_80 3_66_74 3_81_77 3_86_79 3_60_76 3_60_77 3_60_78 3_70_84 3_64_82 3_78_77 3_59_77 3_59_79 3_62_77 3_61_78 3_62_78 3_63_78 3_63_79 3_63_76 3_62_79 3_65_76 3_80_77 3_61_76 3_65_74 3_68_75 3_68_74 3_69_74 3_66_75 3_67_76 3_65_77 3_66_76 3_69_75 3_68_77 3_73_74 3_71_74 3_67_81 3_70_76 3_70_77 3_71_76 3_70_75 3_70_81 3_66_77 3_67_77 3_67_78 3_66_78 3_67_79 3_68_79 3_70_79 3_70_78 3_69_78 3_71_79 3_71_78 3_63_80 3_59_82 3_62_80 3_67_82 3_65_81 3_66_80 3_63_82 3_68_80 3_69_80 3_68_81 3_71_80 3_70_80 3_60_82 3_88_79 3_73_78 3_66_81 3_68_82 3_70_82 3_66_82 3_71_72 3_73_72 3_73_73 3_74_73 3_72_80 3_72_76 3_72_75 3_81_82 3_72_81 3_73_81 3_72_77 3_73_76 3_74_75 3_74_80 3_73_79 3_74_82 3_74_76 3_68_83 3_75_73 3_75_74 3_76_74 3_74_77 3_74_78 3_75_76 3_75_75 3_76_78 3_77_78 3_77_77 3_77_76 3_77_74 3_78_76 3_77_75 3_78_73 3_77_73 3_79_75 3_80_73 3_78_74 3_78_75 3_80_74 3_81_75 3_79_77 3_79_78 3_79_76 3_80_76 3_75_79 3_76_80 3_67_83 3_66_83 3_66_84 3_70_83 3_69_83 3_82_77 3_82_76 3_77_80 3_77_81 3_78_81 3_78_80 3_79_80 3_79_79 3_77_82 3_78_82 3_80_79 3_80_82 3_81_80 3_81_81 3_76_79 3_82_74 3_83_74 3_83_79 3_84_76 3_84_77 3_84_75 3_85_74 3_85_80 3_85_79 3_85_77 3_86_77 3_86_78 3_86_80 3_87_77 3_86_75 3_82_81 3_84_80 3_83_81 3_85_81 3_88_75 3_87_75 3_84_82 3_85_82 3_87_81
+BAŞAK CAFE	Mektupçu Sokak 2, Bakırköy	2887540	4098112	2	9
+Başkanın yeri	Ahmet Piriştina Caddesi 62/1, Çiğli	2695184	3849157	1	9
+Basar Hotel	Dalyan Şavkar Sok No:26-27, Ortaca	2864351	3682982	4	9
+Başak Pastanesi	Sırrıpaşa Caddesi 1, Altınordu	3787585	4098745	33	9
+Base Bungalows	Olympos Sok No:19 Olympos, Kumluca	3046453	3638992	4	9
+Başakkent Sitesi	Ahmet Özkan Bulvarı 150 Sokak, Torbalı	2726323	3823753	2	9
+Basari Koleji	3134. Sk. No:18/Z01, Manavgat	3141069	3679824	10	4
+Başkent Üniversitesi	Bağlıca Bulvarı 19A, Etimesgut	3265437	3988765		9
+Başöğretmen İlkokulu	Sağra Fabrikası Arkası, Altınordu	3795949	4097472	10	9
+Başarı Yem	Akevler Caddesi 85, Kemalpaşa	2745042	3846378		9
+Başdurak Mosque	873. Sk. No:113, Konak	2713334	3841860	8	4
+Baş Helvacı	Lonca Cd. No:2, Bigadiç	2813347	3939455	33	9
+Başaran İlkokulu	2. Bey Sk. No:1, Osmangazi	2907187	4020888	10	9
+Basınkent 1	Prof. Dr. Muammer Aksoy Cd, Silivri	2821638	4107526	2	9
+BaŞAk Gurme	Kayaşehir Bulvarı 61, Başakşehir	2877201	4112625	17	9
+Basaksehir Kaymakamlıgı	Kanuni Sultan Süleyman Caddesi 12, Başakşehir	2880152	4110483		9
+Ciğerhane Başakşehir	İkitelli OSB Mh. Enkoop San. Sit, Hürriyet Bulvari No:74 Giriş, Başakşehir	2879399	4110365	1	9
+Basın Muzesi	Divanyolu Caddesi 84, Fatih	2897226	4100835	21	9
+Başarı Hastanesi	Hekimsuyu Caddesi 53, Gaziosmanpaşa	2890679	4107980	5	9
+Nişantaşı Başköşe	Bronz Sk. No:5/1, Şişli	2899362	4104715	1	9
+Basak Hotel	Şerafettin Cd. No:45, Karatay	3249574	3787325	4	9
+Volkswagen Başaran	Fatih Mah. Süleyman Demirel Blv. 102. Cad. No: 157/A-B, Isparta	3054056	3779486	33	9
+Basak Basim	Hacı Bayram Cd. No: 40, Karatay	3252603	3790519		9
+Baş Aşçı	Gimart Outlet, 171. Sk. no:2, Yenimahalle	3276925	3994634	1	9
+Başkent Öğretmenevi	Abant 2.Sokak No:8, Çankaya	3281858	3993420	4	9
+Başgimpa Merkez	Yeşil Kuşak Cd. No:49, Altındağ	3297190	3995844	17	9
+İzmit Baskı	Akçacami Caddesi 104/a, İzmit	2993207	4076604		9
+Başak Market	1018. Sk. No:1, Silopi	4246540	3724377	17	4
+Cunda Basel Hotel	15 Eylül Cd. No:75 Cunda, Ayvalık	2666403	3933881	4	9
+Basoglu Balik Restaurant	Atatürk Blv. 126/A, Konyaaltı	3063583	3686678	1	9
+Volkswagen Başaran Otomotiv	Serik Cd. No:161, Kepez	3080201	3692908	33	9
+Göktepe Belediye Başkanlığı	Asar Sk. No:5, Sarıveliler	3262598	3662902		9
+Başkan'ın Yeri Mersin	Başkan'ın Yeri Mersin, Emirler, 33110, Yenişehir	3453085	3683016	1	9
+Basel Fırın & Cafe	Abdülhamit Yavuz Cd. No:11, Gaziemir	2712722	3832043	33	9
+Hatay Ocak Başı	Mahallesi, İnönü Cd. özgür apt No:207, Karabağlar	2711578	3840275	1	9
+Izmir Liman Baskanlıgı	Atatürk Caddesi 178A, Konak	2713494	3843027		9
+Akşam Lisesi Başer	Muştu Sokak 11, Bahçelievler	2882934	4100890	10	9
+İstanbul Liman Başkanlığı	Rıhtım Cd. No:33, Beyoğlu	2897701	4102217		9
+Köşebaşı Basın Ekspres	No:80 Mimar Sinan Caddesi, Bağcılar	2881447	4102680	1	9
+Center Clinic Başakşehir	Kuzeyyaka Plaza, Adnan Menderes Bulvari A4/3, Başakşehir	2877413	4111894		9
+BahÇEŞEhİR - BaŞAkŞEhİR / İStanbul	2. Cadde, Başakşehir	2866617	4107251	33	9
+İnci Diş Başakşehir	Başakşehir Mh Yeşilvadi Cad. Metrokent AVM D:1 3/2F	2880345	4110688	6	9
+English Time Başakşehir	Hürriyet Bulvari No:76 K:3, Başakşehir	2879422	4110409	10	9
+Başakşehir Devlet Hastanesi	Yunus Emre Cd. No:35/A, Başakşehir	2880864	4111853	5	9
+Harput Ocak Basi	İncirli Cd. 104/4, Bakırköy	2887008	4099552	1	9
+İnkılâb Basım Yayım	Fevzi Paşa Caddesi Şehitkubilay sok. no: 6/A-B, Fatih	2894912	4101728	33	9
+Hollanda Baskonsolosluğu Istanbul	İstiklal Caddesi 197, Beyoğlu	2897605	4103084		9
+Baskent Iletisim Akademisi	Büyükdere Caddesi 15A, Şişli	2898928	4106262		9
+Yeni Başkent Simit	İstiklal Cd No:30, Korkuteli	3019530	3706280	33	9
+Başmakçı Devlet Hastanesi	Başmakçı	3000781	3788783	5	4
+Renault Baştaş Kütahya	Kütahya - Eskişehir Yolu 138/1 Çalca Mh. 8. Km	3003555	3947988	33	9
+Başkent Aspava - Yaşamkent	3207. Cad. No:15, Çankaya	3264524	3986972	1	9
+Başak Kuaför Çayyolu	Hekimköy Sit, 1929. Sk. No:1, Çankaya	3270441	3989193	33	9
+Başak Öz sarraf	Kazancılar Cd. No:39/B, Melikgazi	3548795	3871957	33	9
+Yargıtay Cumhuriyet Başsavcılığı	1242. Cadde 34, Çankaya	3281596	3988803		9
+Başarsoft Information Technology	Ehlibeyt Mh. Tekstilciler Cd. 17A Bayraktar Center A Blok Kat:12 No:41, Çankaya	3281515	3989266		9
+VakıfBank Başkent Şubesi	Atatürk Blv No: 87, Çankaya	3285429	3992206	12	9
+İznik Belediye Başkanlığı	Hekim Sokak 1/2, İznik	2971805	4042084		9
+Şile Belediye Başkanlığı	Üsküdar Caddesi 1, Şile	2961145	4117817		9
+Başak Termal Hotel	Namık Kemal Cd. No:39, Kızılcahamam	3264358	4046908	4	9
+Başoğlu Bulancak Otel	Barbaros Hayrettin Paşa Cd. No:31, Bulancak	3821395	4093767	4	9
+Duroğlu Belediye Başkanlığı	Sütlaçoğlu Caddesi No:31-37, Giresun	3847113	4083981		9
+Antalya Bölge Liman Başkanlığı	Liman Cd. No:20, Konyaaltı	3061313	3684267		9
+Zihni Başaran Otomotiv Traktör	1218. Sokak, Serik	3109282	3691232		9
+Mersin Vergi Dairesi Başkanlığı	Kuvayi Milliye Caddesi 78, Akdeniz	3462381	3680458		9
+M.K Adana Ocak Başı	Yalıkavak mah tahsildar ibrahim sok Yalıkavak iş merkezi no:1/10, Bodrum	2729193	3710496	1	9
+Aralık Sonu Ocak Başı	1788. Sk. No:3/A, Karşıyaka	2709976	3845607	1	4
+Ziraat Bankası 1.Bölge Başkanlığı	Gazi Bulvarı 10, Konak	2713315	3842428	12	9
+Aliağa Bölge Liman Başkanlığı	Aliağa	2697589	3880682		4
+Renault Gürses Basın Ekspres	BASIN EKSPRES YOLU, Cemal Ulusoy Caddesi 9, Cemal Ulusoy Cd. NO:45, Bahçelievler	2881150	4101317	33	9
+TÜGVA Başakşehir İlçe Temsilciliği	Süleyman Çelebi Cd No:17/1, Başakşehir	2878821	4109964		9
+Başakpazar Fuar ve Sergi Alanı	Yunus Emre Caddesi 17, Başakşehir	2880978	4111143	19	9
+Basta Street Food Bar	Sakız Sk. No:1, Kadıköy	2902623	4098779	3	9
+Ekopi Dijital Baskı Merkezi	Nişantaş Mh. Dr. Mehmet Hulisi Baykal Cd. Sehavet St. Selçuklu Konya	3248422	3787934		9
+Konya Başkent Üniversitesi Hastanesi	Saray Caddesi 1, Selçuklu	3245656	3788468	6	9
+Ak Parti İlçe Başkanlığı	Yunus Emre Cd. No:74, Odunpazarı	3052496	3977151		9
+Mahir Baser Ilkogretim Okulu	Etimesgut Blv	3263264	3994553	10	9
+Yeni Baskent Veteriner Klinigi	Etlik Cd Yeni Ziraat Mah 10/A, Altındağ	3285276	3995610	33	9
+Burhan Basu Hair Club	Karslı ahmet caddesi, Aydın Sk. no:33, Ataşehir	2911730	4097220	33	9
+Allstars Istanbul Basketbol Akademisi	Fatih Sultan Mehmet Cd. no: 13, Kartal	2921012	4093108		9
+Başiskele Milli Eğitim Müdürlüğü	Serdar Mahallesi, İzmit	2993868	4071226	10	9
+Pegasus Profesyonel Baskı Çözümleri	Çarşı Yapı AVM, Kozalı Cd, İzmit	2995326	4075447		9
+Van Başkale Devlet Hastanesi	Van Başkale Devlet Hastanesi Ayniyat	4402082	3803711	6	9
+Antalya Ozalit Dijital Baski Merkezi	Milli Egemenlik Cd. No:53, Muratpaşa	3070193	3689103		9
+Tişört Baskı İzmir Tshirt Atölyesi	Konak, 918. Sk. No:1/A	2713287	3841731		9
+Türkiye İş Bankası Basmane İzmir Şubesi	Anafartalar Cd. No:765, Konak	2714354	3842178	12	9
+Ramada Encore Istanbul Basin Express	5. İnönü Cad. 96/1, Küçükçekmece	2880816	4106032	4	9
+TRYP by Wyndham Istanbul Basin Ekspres	Ordu Cd. No:13, Bağcılar	2882296	4105194	4	9
+Rota Bayrak Dijital Baskı Merkezi	Kocasinan Merkez Mah. Yenibosna Karayolu Cad. No:19/5 Bahçelievler	2883743	4101865		9
+Ziraat Bankası Başmakçı/Afyonkarahisar Şubesi	Fatih Mahallesi İsmet Atilla Caddesi No: 14 03450 Başmakçı, Afyonkarahisar	3000827	3789660	12	9
+Mustafa Başyiğit Gayrimenkul Emlak Yatırım	Selçuklu Mahallesi Atatürk Caddesi No: 58 Kat:1/4 Aygın, Ereğli İş	3404927	3751212		9
+Özel Başak Çocuk Tıp Merkezi	Cumhuriyet Blv. No:152 D:A, Aksaray	3402779	3838039	5	9
+Icisleri Bak Egitim Dairesi Bask	122. Sk. No:2, Yenimahalle	3278894	3995605		4
+Başkent Bağdat Kebap ve Baklava Sarayı	Sümer-1 Sk. No: 6/A, Çankaya	3285230	3992382	1	9
+Ak Parti Yıldırım İlçe Başkanlığı	Ankara Yolu Caddesi 164, Yıldırım	2908890	4019142		9
+Başol Et Kasap Steak House	Meşale Sokak 5, İzmit	2994391	4073986	1	9
+Ziraat Bankası Başiskele/Kocaeli Şubesi	Mahmutpaşa Mahallesi Karamürsel Caddesi No: 411 A / 1 41140 Başiskele, Kocaeli	2995233	4072359	12	9
+AK Parti Çekmeköy İlçe Başkanlığı	Şahinbey Caddesi 103, Çekmeköy	2919417	4102343		9
+GAP Bölge Kalkınma İdaresi Başkanlığı	Doğukent Mah. 104. Cad, 1155. Sk. No: 2, Karaköprü	3881113	3720065		9
+Başkent İletişim Bilimleri Akademisi İzmir Şubesi	Kristal-1 İş Merkezi, Kıbrıs Şehitleri Cd. No:136/1 Kat:6, Konak	2714401	3844019	10	9
+Elite World Grand İstanbul Basın Ekspres	Basın Ekspres Cd. No:4, Küçükçekmece	2880958	4102901	4	9
+Istanbul Kultur Universitesi Basın Ekspres Kampüsü	Bağcılar	2881024	4103608	11	4
+Dentaliva Basaksehir Agiz ve Dis Sagligi Poliklinigi	Hürriyet Bulvari 131/A, Başakşehir	2879124	4109813		9
+Denizli Binbirbaskı Ozalit ve Dijital Baskı Merkezi	836. Sk. No:3/B, Merkezefendi	2908627	3777403		4
+Ali Fuat Basgil Sosyal Bilimler Lisesi	Ali Fuat Başgil Sosyal Bilimler Lisesi Pk:41320, Kartepe	3012133	4072128	10	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+Ozel Eryaman Baskent Agiz ve Dis Sagligi Poliklinigi	1419. Cd. No:18, Etimesgut	3265761	3996892	6	4
+Reyhanlı Belediyesi Basın Yayın ve Halkla İlişkiler Müdürlüğü	Reyhanlı/Hatay	3656712	3626384		9
+Selamet Kitap Kırtasiye Oyuncak Promosyon Dijital Baskı	Necip Bey Cd. No:55/A, İlkadım	3633117	4129642	33	9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Basınkent	Basınkent Sokak 1, Büyükçekmece	2839870	4104937		9
+Basınkent	Basın Sokak 4, Silivri	2821112	4107407		9
+Basbousa	Hoşdere Cd. No:29 D:B, Çankaya	3284948	3990113	33	9
+Başgimpa	Vedat Ali Özkan Cd. No:31, Devrek	3195555	4121688	17	9
+Başarır Hotel	Fethi Akay Cd. No:71, 17900 No:71, 17900, Eceabat	2636112	4017681	4	9
+Başak Konukevi	Bozcaada,Çanakkale	2606783	3983445	4	9
+Başak Pastanesi	Bosna Sk. No:1/1, Kumluca	3028718	3636629	33	9
+Başka Ol	Akra V, İsmet Gökşen Cd. no:1, Muratpaşa	3072795	3686519	2	9
+Başak Akademi	919. Sk. 23/B, Muratpaşa	3073171	3688844	10	4
+Almanya Başkonsolosluğu	Havuzbaşı Sk. No:1, Balçova	2703733	3838972		9
+Başkent Üni̇versi̇tesi̇	Karşıyaka	2708629	3847171	11	4
+Baştak Ticaret	278. Sk. 30/D, Aliağa	2697392	3880119	33	4
+Türkiye Basketbol Federasyonu	"10 Yıl Cad, Abdi İpekçi Spor Salonu", Fatih	2891988	4099575	24	9
+Türkiye Basketbol Federasyonu	Hipodrom Cd. No:3, Altındağ	3284317	3993679	24	9
+Baston Restaurant	Cumhuriyet Cd. No:151, Bodrum	2743810	3703180	1	9
+Simav Başdeğirmenler:	Başdeğirmenler Mevkii, Simav	2898873	3906325	1	9
+Başkent Bilgisayar	Çekirge Cd. No:171, Osmangazi	2902444	4020177	33	9
+Basaran Mosque	3. Boncuk Sk. No:2, Osmangazi	2907301	4020860	8	9
+Başkarcı Pastanesi	Cumhuriyet Blv. No:20, Merkezefendi	2900626	3777744	33	9
+Başakşehir Belediyesi	Şehit Polis Gaffar Okkan Caddesi 5, Başakşehir	2868453	4106242		9
+Başakşehir Belediyesi	Temmuz Sokak 15, Başakşehir	2877139	4112127		9
+Başkule Plaza	İnönü Cd. No:122, Bağcılar	2883362	4106234		9
+Başaran Büfe	Atatürk Blv, Çorlu	2780449	4115559	3	9
+SGK Başakşehir	No:, Mevlana Celaleddin Rumi Cd. No:5, Başakşehir	2880569	4109368		9
+Pizzaci Basaksehir	sabahattin zaim caddesi life park evleri a53 8 p, Başakşehir	2878835	4109661	1	9
+DİLEK Başakşehir	ATLASÇARŞISI, Başakşehir	2881051	4110075	33	9
+Başvekil Extra	Başvekil Cd. No:6/B, Fatih	2893337	4101469	3	9
+Başpınarlar Pastanesi	Aslangazi Cd. No:1 D:B, Kağıthane	2896796	4106359	33	9
+Basak Aluminyum	32/A Taşocağı Cad., Yunus Emre Camii Altı, Kağıthane	2898324	4107537	33	9
+Basko Sitesi	Mehmet Akif Ersoy Mah, Üsküdar	2907353	4104056	32	9
+PTT Başmüdürlüğü	Eşref Bitlis Caddesi 8, Yenimahalle	3282317	3995673	23	9
+Başdil Eczanesi	Dokuzkavaklar Semt Polikliniği YANI, 2049/5. Sk. No:6/C, Pamukkale	2910314	3779118	7	9
+Hotel Basmacıoğlu	Isparta	3055235	3776839	4	4
+Başak Otel	Sahipler Sultan Türbesi Sokak 15, Afyonkarahisar	3053925	3875398	4	9
+Başkan Döner	Esnaf Sitsi, Atatürk Cd B Blok No:70/E, Ereğli	3405035	3751084	1	9
+Başayar Otomotiv	2488. Cadde 9, Etimesgut	3271249	3994338	33	9
+Basın Villaları	Mehmet Fuat Diblan BLV. . Sok, Seyhan	3523623	3702933		9
+Başaran Group	48049. Sk. 12 A, Seyhan	3527344	3699642		4
+Başkent İşkembecisi	Bağdat Cd. 30/B, Yenimahalle	3278996	3995833	1	9
+Başkent Konukevi	Tuncer Sk. No:21, Çankaya	3283957	3993052	4	9
+Baskent Otogaz	Yiğitler Sk, Yıldırım	2916532	4019244	27	9
+Başparmak Anaokulu	Durmaz Sk. No:21, Osmangazi	2909148	4020930	10	9
+Başak Istasyonu	Üsküdar caddesi üzeri, Kartal	2917718	4089066	30	9
+Başaroğlu Matbaacılık	Köktaş Sitesi, Adalı Sokağı 22/A, Maltepe	2913305	4092810		9
+Ege Basım	Esatpasa Mahallesi, Ziya Paşa Caddesi, Ataşehir	2908747	4099625		9
+Başlantı Turizm	Çayır Caddesi 27, Beykoz	2908683	4113970		9
+Başer Optik	4. Sk. No:5, Sincan	3258126	3996465	33	4
+Basiskele Kaymakamligi	Başiskele	2992956	4071096		4
+Basari Teknik	1450. Sk. no:77, Yenimahalle	3273472	3999068		4
+Başkent Çorbacısı	Bağlar Cd, Safranbolu	3268270	4125297	1	9
+Belediye Başkanligi	Bakkaloğlu Cd, Zonguldak	3178937	4145060		9
+Başak The Coffee	102221. Cd. No:3, Şahinbey	3731933	3703343	2	4
+Fıstıkcı Basri	Yeşilsu, Atatürk Blv. No:16/G, Şahinbey	3737747	3706313	17	9
+Başalağan Yaylası	Köyü Cami, Yağcılar Küme Evler 26, Koyulhisar	3807175	4047724		9
+Başkan Mobilya	Mevlana Cd. 30/A, Beşikdüzü	3922720	4105044	33	9
+Ayvalık Liman Baskanlıgı	Belediye Sokak 5, Ayvalık	2669138	3931830		9
+Marmaris Liman Başkanlığı	Kordon Cd. No:2, Marmaris	2827337	3685152		9
+Tıka Basa Ekspresi	3840. Sokak 11, Kepez	3065799	3690280	3	9
+İtfaiye Dairesi Başkanlığı	Mimar Sinan Blv. No:99, Yunusemre	2741232	3861664		9
+Fethiye Liman Başkanlığı	Karagözler Cami, Fevzi Çakmak Caddesi 83, Fethiye	2910504	3662193		9
+Finike Liman Başkanlığı	Şerbetçi Blv. No:59, Finike	3014756	3629436		9
+Kemer Liman Başkanlığı	Yalı Cd. No:7/B, Kemer	3057117	3659910		9
+Başkent Iphone Servisi	Yener Ulusoy Blv. No:19/f, Muratpaşa	3069765	3689187	33	9
+Comfort BaŞAran Otel	561. Sk. No: 12 A, Muratpaşa	3070284	3689516	4	4
+Başak Pide Lahmacun	564. Sk. 38/A, Muratpaşa	3070342	3689801	33	4
+Base Functional Training	no:4, 2058. Sk, Muratpaşa	3078050	3685184	24	4
+Başar Kasap Çiftlik	1, 105. Sk, Aksu	3084821	3694735	33	4
+Basturk Surucu Kursu	101, Menderes Cd. Eroğlu İş Merkez, Buca	2714915	3839320	10	9
+Başak Unlu Mamüller	1919. Sk. NO:10, Efeler	2784301	3784901	33	4
+Başarı Kurs Merkezi	Torbalı	2736314	3815261	10	4
+Başçeşme Merkez Lokantası	Kurtuluş Cd. No:36/A, Malkara	2690541	4089288	1	9
+Halkbank Basmane Şubesi	Fevzi Paşa Blv No: 131/A, Konak	2714055	3842254	12	9
+Basmane Tren Garı	Etiler Mah, Konak	2714364	3842252	30	9
+İzmir Gümrük Başmüdürlüğü	Atatürk Cad, Konak	2714686	3844025		9
+Bodrum Liman Başkanlığı	Müftü Yakup Önes Cd, Bodrum	2742931	3703328		9
+Başkent Kuaför Metin	Akşemseddin Cd. no: 9, Tire	2773066	3809528	33	9
+Kırkağaç Belediye Başkanlığı	46. Sk. No:4/b, Kırkağaç	2767210	3910702		4
+Baş Optik Kemeralti	Anafartalar Cd. No:150 D:2, Konak	2713282	3841801	33	9
+Gozde Ocak Basi	Siirt	4194156	3793468	1	4
+Kemal Başaran Endüstri	Organize Sanayi Bölgesi 4, Karesi Cd. No:15, Altıeylül	2785011	3958101		9
+Basko büro mobilyalar	Cumhuriyet Cd. No:11, Karesi	2788389	3964845	33	9
+Baştaş Hyundai Plaza	1056 Sokak No:1, Bandırma	2797737	4034153	33	9
+Mudanya Liman Baskanligi	Halitpaşa Cd. No:81, Mudanya	2888715	4037521		9
+Bursa Barosu Başkanlığı	Hacıilyas Mah. Adalet Sarayı G Blok Kat 1, Osmangazi	2907015	4019276		9
+Basın İlan Kurumu	Platform Taksi, General Ali Rıza Gürcan Caddesi 27, Güngören	2889444	4100732		9
+Basin Ilan Kurumu	Kıbrıs Caddesi 26G, Şehitkamil	3737306	3706910		9
+Başaran Mahalle Muhtarlığı	1. Hakan Cd. No:100, Osmangazi	2907118	4021048		9
+Seda Başdil Eczanesi	Tekden Hastanesi Kafeterya YANI, 29 Ekim Blv. No:6/A, Merkezefendi	2907036	3778060	7	9
+Narlı Bahçe Başkarıcı	1040. Sk. No:24, Merkezefendi	2898797	3777174	2	4
+Kuaför Hayri Başar	222. Cadde No:200, Küçükçekmece	2878264	4104528	33	9
+Beylikduzu Basketbol Akademi	Hüseyin Yıldız Anadolu Lisesi Spor Salonu Büyükşehir Mah., 19 Mayıs, Beylikdüzü	2864660	4100719	24	9
+İFA Basketbol Sahası	Küçükçekmece	2880402	4103032	24	4
+Başarı Sürücü Kursu	Çeçenistan Caddesi No:81/D, Çeçenistan Cd. 81/D, Meram	3248389	3785125	10	9
+Üsküp Belediye Başkanlığı	Hükümet Caddesi 1, Kırklareli	2740142	4173678		9
+Başakşehir Spor Parkı	Mimar Kemalettin Cd. No:32, Başakşehir	2878094	4110534	24	9
+Başakşehir Ayazma İlkokulu	Avrupa Yakası, Başakşehir	2877889	4106933	10	9
+Lezzet-i Şark Başakşehir	Atatürk Bulvarı bankalar caddesi, No 98/A, Başakşehir	2880465	4108522	1	9
+BAŞAK CENTER/BAŞAKŞEHİR	BAŞAKŞEHİR 5. ETAP 2. KISIM ERTUĞRUL GAZİ CAD. 000000 BAŞAKŞEHİR /, İSTANBUL	2880536	4109765	13	9
+VakıfBank Başakşehir Şubesi	Başakşehir/İstanbul	2879248	4109609	12	9
+Catalca Basarır At Ciftligi	Bentler sokak, Çatalca	2851252	4116651	1	9
+Bayrampaşa Belediye Başkanlığı	Abdi İpekçi Cd. No:2, Bayrampaşa	2891216	4103482		9
+Cemil Baskı Çözümleri	Mühürdar Fuat Sk. No:10, Kadıköy	2902604	4099187		9
+Base Gastro Pub	Mahallesi, İmam Adnan Sk. 11/A, Beyoğlu	2898116	4103575		9
+UV Baski Merkezi	Park Sk. 7/A, Bayrampaşa	2891154	4103747		9
+Bastet Veteriner Kliniği	Eyüp Sultan Blv No:68/A D:8, Eyüpsultan	2892849	4104224	33	9
+Çek Cumhuriyeti Başkonsolosluğu	Abdi İpekçi Caddesi 71, Şişli	2899324	4104667		9
+Denizli Ptt Basmudurlugu	Çınar Sokak, Merkezefendi	2908661	3777605	23	9
+Özel Başak Koleji	Afacanlar Sk, Meram	3243042	3787984	10	9
+Başak Düğün Salonu	3586. Cadde 9, Yenimahalle	3277262	4002956		9
+Kontartı terazi baskül	Kavakaltı Sk. No:77, 42110, Selçuklu	3251721	3793831	33	9
+Özel Başak Anaokulu	Uşak	2939778	3864761	10	4
+Basaran Unal Pastanesi	Başaran Cd, Banaz	2975280	3873859	33	9
+Aslanapa Belediye Başkanlığı	Cumhuriyet Myd. No:4, Aslanapa	2987009	3921421		9
+Başbörekçi Hacı Nuri	Taşbaşı Cd. No:46, Odunpazarı	3051870	3977369	1	9
+Akören Belediye Başkanliği	Akören kasabasi sinanpaşa afyonkarahisar	3037101	3877555		9
+Başaranlar Termal Hotel	Eskişehir Caddesi 20, İhsaniye	3050672	3893183	4	9
+CHP İl Başkanlığı	Yüzbaşı Bayburtlu Agah Caddesi No42, Afyonkarahisar	3054383	3875616		9
+Base Life Club	Angora Caddesi, Beysupark No 209 / 10, Çankaya	3270626	3987770	24	9
+Başkent Ankara Tava	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:282, Gölbaşı	3271309	3981371	2	9
+T.C. Danıştay Başkanlığı	Üniversiteler Mahallesi Dumlupınar Bulvarı No:149, Eskişehir Yolu 10., Çankaya	3275339	3990591		9
+Köprü Başı Cami	Çankaya, 47 Sok, 10, Oğuzlar	3281509	3990215	8	9
+Çankaya Tofaş Basketbol	Güzeltepe Mah, Hoşdere Cd. No:154, Çankaya	3284608	3988838		9
+Göç İdaresi Başkanlığı	122. Cadde, Yenimahalle	3278769	3995542		9
+Optimum Başarı Kızılay	Optimum Başarı Kursları Kızılay, İzmir 2. Cadde 43, Çankaya	3285136	3992141	11	9
+İtfaiye Daire Başkanlığı	Bozantı Cd, Kocasinan	3551016	3873781		9
+Şükrü Başyazıcıoğlu Ortaokulu	Uzay Cd. No:32, Melikgazi	3553097	3872565	10	9
+Özelleştirme Dairesi Başkanlığı	Boncuk Sk. No:2, Çankaya	3286586	3992633		9
+Başkent Üniversitesi Hastaneleri	Şht. H.Temel Kuğuoğlu Sk No:45, Çankaya	3283154	3992521	5	9
+Başkent Night Club	Esat Cd. No:33/E, Çankaya	3285959	3991312		9
+Baskent Park Evleri	Kırıkkale Kırşehir Yolu, Yahşihan	3348149	3984918		9
+Minimoo Baskı Organizasyon	16. Cami Sk. 25 A, Yıldırım	2909660	4017484		9
+Başarı NET Koleji	11 Eylül Blv. No:18/1, Yıldırım	2909254	4022025	10	9
+Base Coffee & Cookies	Millet Mahallesi Derya Caddesi Sentiya, Park Sitesi No:67, Osmangazi	2909179	4021180	2	9
+Başarı VIP Kurs	İstasyon Cd. No:495/2, Darıca	2940576	4077897	10	9
+Başçarşıja Börek Evi	Başkent Cd. No:5, Pendik	2922813	4089117	1	9
+Kocaeli Liman Baskanlıgı	Sahil Caddesi 26, Körfez	2973433	4077227		9
+Dr. Dilek Başaran	Şemsettin Günaltay Cd. No:211, Kadıköy	2907815	4097780	6	9
+DGS Baskı Teknolojileri	Filiz Sk. No:19, Maltepe	2914458	4093996		9
+Basoglu Kablo ve Profil	İçerenköy Yolu Cad. Keyap San. Sit. E-2 Blok No.82 Yukarı Dudullu, Ümraniye	2915618	4100436		9
+Başoğlu Kablo ve Profil	105. Sokak No:32, Bolu	3171756	4073689		9
+Emek Baskı Çözümleri	Yahya Bey Sk. 15-1, Bilecik	2997852	4014348		9
+Şile Liman Başkanlığı	Kayıkhane Sk. No:7, Şile	2960951	4117926		9
+Başak Tıp Merkezi	Ayaş Caddesi 60A, Sincan	3258008	3997104	5	9
+Demir Emlak Başiskele	Adem Yavuz Caddesi 7, İzmit	2993285	4071418		9
+T.C. Başiskele Müftülüğü	Mermerciler Sk. 15-2, Başiskele	2992647	4071163		9
+Dicle Pide Basınevleri	A. Yılmaz Çolpan Sk. 1/A, Keçiören	3285076	3997243	1	9
+Başkent Aspava Restorant	Necip Fazıl Cd. No:7/C, Amasya	3581173	4065078	1	9
+Ereğli Liman Başkanlığı	İstasyon Cd. No:14, Ereğli	3140965	4129013		9
+Başkanın Çay Evi	İstiklal Caddesi 3, Düzce	3116512	4083848	1	9
+Botaş Liman Başkanlığı	28/1, Ceyhan	3594955	3689165		4
+Tekkekoy Kızılay Baskanlıgı	Tekkeköy Kızılay Başkanlığı	3640744	4123835		9
+Başkent Aspava Tokat	Yeşilırmak, Vali Zekai Gümüşdiş Blv. No:9/C, 60000 Tokat Merkez/Tokat	3655213	4033016	1	9
+Kuafor Dogan Basilgan	Şeyh Adil Cd. No:60/B, Dulkadiroğlu	3693269	3757827	33	9
+Nur Ocak Basi	Lefkoşe Caddesi 150, Şehitkamil	3736774	3708457	1	9
+Yeşim Baskı Merkezi	Uğur Plaza, Nail Bilen Cd. No:5/32 altı, Şehitkamil	3736865	3707084		9
+Mardin Meydan Basi	Meydan Başı, Artuklu	4075540	3731577	4	9
+Ozel Basut Koleji	Adalet Cd. No:11, Batman	4112374	3789811	10	9
+Alucra Belediye Başkanlığı	Hürriyet Cd. No:161, Alucra	3876568	4031957		9
+Of Ziraat Odası Başkanlığı	Cumhuriyet Cd. 40-1, Of	4027148	4094883		9
+Başkale İlçe Müftülüğü	Cumhuriyet 215.Cad Blok No 9 / B, Başkale	4401632	3804723		9
+Çanakkale Ziraat Odası Başkanlığı	Setbaşı Sokak 23, Çanakkale	2640589	4014505		9
+CHP Kepez İlçe Başkanlığı	Namık Kemal Bl, Kepez	3067729	3691311		9
+Başkent Cam Balkon Sistemleri	Anadolu Caddesi 55, Konyaaltı	3063577	3686705		9
+Bayraklar Iletişim Hüseyin BAŞKAN	Cumhuriyet Caddesi 9, Kemer	3055045	3666742		9
+CHP Antalya İl Başkanlığı	İbni Sina Caddesi 85, Muratpaşa	3069166	3689570		9
+06 Baskent Kokorec Ucler	Tevfik Fikret Cd no 70/A, Kepez	3068488	3691665	1	9
+Başaran Koltuk Döşeme Tasarım	1474. Sk. No:8, Muratpaşa	3073151	3686773	33	4
+Turuncu Digital Baskı Merkezi	Bülent Ecevit Blv. No:18, Muratpaşa	3075035	3685803		9
+İzmir Büyük Baskı Merkezi	1188/1 sok/b sarnıç, Gaziemir	2716712	3830889		9
+Başak Geleneksel Türk Şarküterisi	İnönü Cd. No:230/B, Konak	2711702	3840355	17	9
+St. Jean Basilica Kilisesi	İsabey Mah, Selçuk	2736778	3795250	9	9
+Basmane PTT Merkez Mudurlugu	Akıncı, Fevzi Paşa Blv 170-A, Konak	2714094	3842236	23	9
+Fon Dijital Baskı Merkezi	1472. Sk. 20 B, Konak	2714573	3843977		4
+Basari Cimnastik Spor Salonu	5490/1. Sk. No:1/1, Bornova	2720057	3843473	24	4
+EFM Dijital Ofset Baskı	Şht. Fethi Bey Cd. No:6, Konak	2713188	3842224		9
+Başak Koleji Anadolu Lisesi	4. Sokak, Efeler	2781294	3783960	10	9
+Başak Koleji Anadolu Lisesi	Zeybek Mahallesi 1535 Sokak No.4, Efeler	2781517	3784361	10	9
+Aydın Smaç Basketbol Okulu	Hürriyet Blv. No:17, Efeler	2782926	3784523		9
+İncirliova Ziraat Odası Başkanlığı	İnkılap Cd. No:28A, İncirliova	2772214	3785201		9
+Başka Kasap Steak House	Avşar Mah No:1190, İzmir Ankara Asfaltı Üzeri, Turgutlu	2775879	3849541	1	9
+CHP Sarıgöl İlçe Başkanlığı	Demirciler Sok, Sarıgöl	2869673	3823878		9
+Hasan Basri Çantay İlkokulu	Okul Sk. No:16, Altıeylül	2787316	3963427	10	9
+T.C. Güney Belediye Başkanlığı	5 Nolu Sokak 8, Güney	2906425	3815360		9
+Baskılı Islak Mendil - FayPack	Ertuğrul Mahallesi 112. Sokak No:9, Nilüfer	2892972	4021391	18	9
+Tekirdağ Vergi Dairesi Başkanlığı	Müjgan Kalelioğlu Caddesi 18, Süleymanpaşa	2755860	4099023		9
+CHP Küçükçekmece İlçe Başkanlığı	Kirazlı Sk. 9-3, Küçükçekmece	2879788	4100542		9
+Mhp Kucukcekmece Ilce Baskanlıgı	Tan Sokak 5, Küçükçekmece	2878685	4099556		9
+Doğa Koleji Başakşehir Kampüsü	Süleyman Demirel Bulvarı Organize Sanayi Bölgesi Demirciler Sanayi, Başakşehir	2880807	4106554	10	9
+Hakki Başar Spor Tesisi	Hakkı Başar Sk. No:16, Esenler	2886635	4104523	24	9
+Yücel Usta Mangal Başı	37. Sk. 6B, Bağcılar	2885700	4102331	1	4
+Bas-Kent Emlak Hizmetleri A.S	NO, Atatürk Blv. No:48, Çorlu	2780063	4115638		9
+Basari Kisisel Gelisim Kursu	Cenan Apt, Sanatkarlar Cd. No:24/A, Silivri	2824555	4107650	10	9
+Birikim Okulları Başakşehir Kampüsü	Ulubatlı Hasan Cd No:9 D:1 D blok, Başakşehir	2876797	4110411	10	9
+Tarhan Koleji Başakşehir Kampüsü	Muhsin Ertuğrul Caddesi 4, Başakşehir	2877789	4106751	10	9
+Kuveyt Türk Başakşehir Şubesi	Uğur İş Merkezi, Başakşehir Ertuğrulgazi Cad. 5.Etap 2.Kısım, No:23	2880556	4109738	12	9
+Merhaba Pastaneleri Mavera Basaksehir	Başakşehir Mahallesi Mehmet Akif Ersoy Caddesi Mavera Başakşehir C	2878989	4110799	33	9
+Başakşehir Fatih Terim Stadyumu	4.Etap Fatih Teri̇m Stadı Başakşehir, Yunus Emre Cd	2880871	4112278	24	9
+Yenidoğu Okulları Başakşehir Kampüsü	Mevlana Celaleddini Rumi Cd No:26, Başakşehir	2880959	4110466	10	9
+CHP Güngören İlçe Başkanlığı	İnönü Cd. No:36 Kat:5, Güngören	2887347	4101018		9
+Marina Vize Başvuru Merkezi	Teceddüt Sk. No:19 D:3, Fatih	2895240	4100900		9
+Başkent Üniversitesi İstanbul Hastanesi	7, Kısıklı Caddesi, Oymacı Sk, Üsküdar	2904119	4102471	5	9
+İBB Sağlık Daire Başkanlığı	Hacıahmet Mahallesi Kasımpaşa, Muhsin Yazıcıoğlu Cd No : 1, Beyoğlu	2897162	4103922		9
+Fenerbahçe Kağıthane Basketbol Okulu	Merkez Mahallesi Çobançeşme Caddesi, Lise Sk. No:8, Kağıthane	2896581	4108282	10	9
+Özel İstanbul Başarı Koleji	Dr. Suphi Ezgü Sokak 6, Şişli	2898793	4106815	10	9
+TBMM Başkanlık İstanbul Ofisi	Serencebey Yokuşu Sokak 60, Beşiktaş	2901065	4104860		9
+Prodigital Dijital Baskı Makineleri	Çınarlı Sk. No: 7, Kağıthane	2900000	4109869		9
+Başak Saygın Eyebrow Studio	Küçük Bebek Cd. No:24, Beşiktaş	2904490	4107976	33	9
+BBP Denizli il başkanlığı	3370. Sokak 6, Pamukkale	2909338	3775974		9
+MHP Selçuklu İlçe Başkanlığı	Nişantaş Mah.Dr.Hulusi Baybal Cad.Demirci İş Merkezi No:4 B Blok, Selçuklu	3248320	3787686		9
+Konya Vergi Dairesi Baskanlıgı	Babalık Mah, Selçuklu	3248504	3787568		9
+Başkent İşitme Cihazları Merkezi	Kültür Mahallesi, Meşrutiyet Cd. Kültür Apartmanı D:38 /2, Çankaya	3286011	3991880	6	9
+Ak Parti Il Baskanlıgı	Sakarya Cad, Sinop	3514589	4202561		9
+Emirdağ Ziraat Odası Başkanlığı	Eskişehir Caddesi No:12, Emirdağ	3115106	3902075		9
+Başkent Dinlenme Tesisleri Aksaray	Gençosman Köyü İlerisi, Sivrihisar	3156848	3944375		9
+Ziraat Odası Baskanlıgı Kutahya	Adnan Menderes Bulvarı 96/1, Kütahya	2996642	3942755		9
+Eskişehir Vergi Dairesi Başkanlığı	Muratcan Sk. No:42, Odunpazarı	3056185	3976756		9
+Başarı İstasyonu Eğitim Kurumları	Şafak Cd. No: 9/A, Selçuklu	3251209	3797465	10	9
+Karaman Özel Başarı Koleji	Çakırbağ Köyü Küme Evler No:76 / Karaman	3313699	3719518	10	9
+Baskent Universitesi Seyhan Hastanesi	Baraj Cad. No:5, Seyhan	3532385	3700795	5	9
+Adana Vergi Dairesi Baskanlıgı	Anı Tour, Sefa Özler Caddesi 5, Seyhan	3532484	3698578		9
+Adana İtfaiye Daire Başkanlığı	Serinevler Mahallesi, Yüreğir	3536153	3700774		9
+Başkent SPOR Eğitim Merkezi	1690. Sokak 26A, Etimesgut	3263660	3994799	24	9
+Ankara Itfaiye Daire Baskanlıgı	Turgut Özal 1. Bulvar 9, Altındağ	3283741	3995359		9
+Basak Aktay Beauty Center	başkent emlak konutları, Doğukent Cd. 733 C D:H, Çankaya	3285473	3985954	33	9
+Sleepnice Yatak Baza Baslik	5083.SOK NO3, Kocasinan	3543319	3877474		9
+Spor Toto Teşkilat Başkanlığı	Koza Sk. No:34, Çankaya	3287365	3988947		9
+Halkbank Başkent Ticari Şubesi	Arjantin Cd. No:13/A Kat:1, Çankaya	3286535	3989839	12	9
+Baskent Iletisim Bilimleri Akademisi	Adakale Sokak 27, Çankaya	3285914	3992201	10	9
+Şahin Başol Spor Kompleksi	13. Yayla Sk. No:28, Yıldırım	2910744	4020641	24	9
+MHP Mamak İlçe Başkanlığı	Mamak Caddesi 37	3291206	3993293		9
+Yalova Bölge Liman Başkanlığı	Yalı Caddesi No:64, Yalova	2928061	4065848		9
+Basak Et Ve Balik Restaurant	Ayyıldız Cd. 26/A, Adalar	2910067	4087680	3	9
+Tüccar Başı Böcekli Cami	Bayar Cd. No:8, Kadıköy	2908455	4097853	8	9
+Maltepe Askerlik Şube Başkanlığı	Bağdat Cad. No:34843, Maltepe	2912788	4093179		9
+Vergi Denetim Kurulu Başkanlığı	Ardıç Sokak 10, Ataşehir	2910564	4099535		9
+CHP Ümraniye İlçe Başkanlığı	Alemdağ Caddesi 66, Ümraniye	2908903	4102479		9
+CHP Sancaktepe Ilce Baskanligi	Osman Gazi Cd. No:1 D:2, Sancaktepe	2921450	4100810		9
+Birikim Okulları Başiskele Kampüsü	Murat Sokak 57, Başiskele	2991800	4068185	10	9
+Kızılcahamam Başkan Mangal Restoran	Kazım Karabekir Cd, Kızılcahamam	3264256	4046959	1	9
+Başiskele Ilçe Saglik Müdürlügü	Kaymakamlık Binası, Selahattin Eyyubi Cd. No: 3 Kat: 1, Başiskele	2993635	4071462		9
+Basiskele Halk Egitimi Merkezi	Preveze Cd. No:2, Başiskele	2990825	4071194		9
+Bilgiçler Et Köfte - Başiskele	Körfez mah. D-130 Karayolu cad. No: 119, Başiskele	2991057	4071193	1	9
+Başiskele Belediyesi Evlendirme Memurluğu	Atatürk Cd. No:23, Başiskele	2992961	4071119		9
+İSU Başiskele Şube Müdürlüğü	İmar Sk. No:11, Başiskele	2993488	4071076		9
+Başkent Örnek Okulları & Koleji	1492. Sk. No:27, Keçiören	3282833	3999802	10	4
+Özel Başar Fen Koleji	Bademlik Yolu Cd. No:104, Keçiören	3286440	4001798	10	9
+Cekmekoy CHP Ilce Baskanlıgı	Madenler Mah, Çekmeköy	2919095	4101669		9
+Ankara Başak Kır Pidesi	357 Caddesi 10/C, Yenimahalle	3278432	3996852	1	9
+MahİR BaŞKaya Sanat AkademİSİ	Trafo Sk. KORUPARK SİTESİ NO:2, Derince	2980606	4078161	10	9
+SONUÇ Başarı Eğitim Kurumları	Atatürk Mahallesi. Cumhuriyet Caddesi. Bereket Günay Apt. Noter Üstü, Samandağ	3597979	3608371	10	9
+Zonguldak Bölge Liman Baskanligi	Ömer Karahasan Sk No:3, Zonguldak	3178840	4145789		9
+Yağız Ozalit Digital Baskı	Seheryeli Sk. No:3/B, Kastamonu	3378112	4138463		9
+İskenderun Bölge Liman Başkanlığı	Beş Temmuz Cd. No:43, İskenderun	3618177	3659043		9
+Başkanın Yeri Duba Restourant	Atatürk Caddesi 17, Halfeti	3786691	3724652	1	9
+Şanlıurfa Ziraat Odası Başkanlığı	Necip Fazıl Kısakürek Caddesi 31A, Haliliye	3880869	3718044		9
+Korgeneral Ahmet Basyurt Stadyumu	Stad Cd, Zara	3774481	3988747	24	9
+Canakkale Kepez Chp Belde Baskanlıgı	Meydan Sokak 21, Çanakkale	2639412	4009502		9
+Mahalli İdare Başkanlığı Sosyal Tesisleri	Çınarlı Çarşı Cd. No:116, Bozcaada	2606769	3983351	1	9
+Beyaz Baston Görme Engelliler Derneği	Cumhuriyet Mh 648.Sok Eratik Apt, No:5, Muratpaşa	3069838	3690075		9
+Du Bastion Fine Dining Restaurant	Hesapçı Sokak 31A, Muratpaşa	3070684	3688381	1	9
+Yaren Kırtasiye ve Dijital Baskı Merkezi	Alparslan Türkeş Blv, Erdemli	3431382	3660824	33	9
+Ofis Kırtasiye ve Dijital Baskı Merkezi	35210 FEVZİPAŞA BUL. NO:151, D:N, Konak	2714206	3842262		9
+Ak Parti Efeler İlçe Başkanlığı	1951. Sk. No:4, Efeler	2784320	3784697		4
+Başka Bahçe Kır Düğün Salonu	Salihli	2812252	3848436		4
+Yeni Parti Mudanya İlçe Başkanlığı	İpar Cd. Bina No 42, Kat:1 D:1, Mudanya	2888468	4037557		9
+Ozel Basari Parki Etud Merkezi	216. Sk. No:24, Nilüfer	2892690	4022005	10	4
+Ak Parti Osmangazi İlçe Başkanlığı	Haşim İşcan Cad Tuğsa İş Merkezi Kat:4, Osmangazi	2906384	4018871		9
+Tekirdağ Büyükşehir Itfaiye Daire Başkanlığı	100 Yıl Mah Itfaiye Sok, Süleymanpaşa	2749411	4097261		9
+AK Parti Süleymanpaşa İlçe Başkanlığı	Şabanoğlu Sokak 5, Süleymanpaşa	2750913	4097699		9
+Çamlıca Design Basın Express Showroom	Bahariye Cd. No: 75, Küçükçekmece	2880993	4105640	33	9
+VakıfBank Basınekspres Yolu İstanbul Şubesi	Halkalı Merkez Mahallesi Basın Ekspres Caddesi No:23/A, Bagcilar	2880979	4103835	12	9
+Başakşehir Şehit Orhun Göytan İlkokulu	İshakpaşa Sokağı No:4 D:4, Başakşehir	2877147	4109398	10	9
+AK Parti Kapaklı İlçe Başkanlığı	Vatan Caddesi 25, Kapaklı	2797455	4132915		9
+Basaksehir Malatyalılar Pide Ve Lahmacun Salonu	Hüdavendigar Caddesi 1, Başakşehir	2881083	4109027	33	9
+Ziraat Bankası Başakşehir/İstanbul Şubesi	İkitelli Osb Tümsan 2 Kısım C Blok Sokak No: 21 34490 Başakşehir, İstanbul	2879244	4109687	12	9
+Başakşehir Birey Özel Öğretim Kursu	İkitelli osb Mah. Enkoop Sanayi, Site 1. Sk. No:1/C, Başakşehir	2879443	4110320	10	9
+Başakşehir Belediyesi Fen İşleri Müdürlüğü	Akşemseddin Caddesi 3, Başakşehir	2880714	4111773		9
+Başarı Birebir Eğitim Özel Ders	Mevlana Celaleddin Rumi Cd. Zakkum sok No:5 V1K 57, Başakşehir	2880869	4110426	10	9
+Türkiye Kızılay Derneği Sultangazi Şube Başkanlığı	62. Sk. No:15, Sultangazi	2885815	4110980		4
+AK Parti Fatih İlçe Başkanlığı	Albay Cemil Sakarya Sk. No. 3 Kat 3, Fatih	2894185	4101675		9
+Golden Reklam Serigrafi ve Baskı Merkezi	Cemal Yener Tosyalı Cd. Esenler İş Hanı D:7/318, Fatih	2895705	4101579		9
+Ak Parti Kadıköy İlçe Başkanlığı	Kurbağalıdere Cd. No:31, Kadıköy	2903612	4099361		9
+Ak Parti Üsküdar İlçe Başkanlığı	Ayarbaşı Sok. A BLOK No:1, Üsküdar	2903633	4102475		9
+T C Basbakanlık Osmanlı Arsivi	Başbakanlık Osmanlı Arşivleri, Kağıthane	2896510	4106910		9
+Ulku Ocaklari Kagithane Ilce Baskanligi	Çobançeşme Cd. No:11, Kağıthane	2897133	4108175	10	9
+Kuzey Piliç Başoğlu Kızarmış Tavuk	İstiklal Cd. No:152 D:A, Pamukkale	2909897	3776482	1	9
+AK Parti Denizli İl Başkanlığı	Fevzi Cakmak Bulvarı 98, Pamukkale	2909796	3777708		9
+Sıtkı Başaran Hortum Ve Rakor İmalatı	Güven Cd. No:63, Selçuklu	3252032	3793765		9
+Ülkü Ocakları Eskişehir İl Başkanlığı	Reşadiye Caddesi 2, Odunpazarı	3051713	3977230		9

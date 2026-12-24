@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_72_82 3_55_83 3_75_81 3_72_74 3_68_73 3_62_73 3_57_82 3_58_75 3_52_79 3_52_77 3_53_77 3_52_80 3_54_77 3_55_73 3_59_81 3_74_74 3_74_82 3_61_73 3_64_75 3_68_76 3_54_80 3_55_79 3_58_81 3_60_81 3_54_81 3_54_74 3_60_79 3_61_79 3_59_78 3_58_80 3_65_79 3_54_78 3_66_80 3_61_81 3_64_73 3_59_80 3_73_80 3_55_82 3_73_81 3_53_79 3_55_77 3_53_76 3_72_72 3_67_83 3_55_78 3_60_80 3_64_82 3_61_82 3_60_72 3_62_76 3_68_83 3_56_82 3_72_78 3_60_76 3_55_75 3_58_73 3_65_75 3_57_81 3_72_73 3_61_77 3_69_81 3_54_79 3_58_74 3_54_82 3_54_83 3_76_81 3_58_82 3_76_78 3_66_81 3_81_82 3_70_77 3_58_77 3_69_73 3_68_78 3_67_79 3_79_81 3_51_80 3_54_76 3_65_83 3_63_80 3_63_81 3_78_82 3_56_80 3_53_78 3_78_77 3_80_75 3_82_79 3_57_77 3_78_79 3_70_82 3_67_77 3_76_76 3_81_74 3_73_75 3_55_80 3_78_75 3_52_81 3_82_75 3_70_73 3_64_81 3_71_83 3_57_80 3_70_81 3_74_79 3_57_78 3_63_82 3_81_81 3_54_75 3_74_73 3_67_72 3_73_73 3_58_79 3_52_78 3_75_75 3_63_73 3_69_77 3_70_76 3_53_83 3_55_76 3_61_75 3_64_83 3_56_75 3_60_78 3_53_82 3_75_82 3_86_81 3_63_75 3_65_76 3_65_82 3_71_74 3_65_80 3_62_77 3_68_75 3_52_82 3_52_83 3_64_72 3_69_75 3_70_84 3_77_74 3_55_81 3_71_77 3_66_79 3_67_75 3_56_74 3_71_81 3_57_75 3_69_82 3_73_76 3_73_74 3_65_77 3_80_81 3_56_76 3_77_82 3_78_81 3_56_73 3_86_76 3_62_81 3_70_74 3_59_73 3_60_82 3_59_79 3_77_81 3_65_81 3_59_72 3_72_71 3_57_73 3_58_72 3_78_80 3_58_78 3_82_74 3_72_80 3_77_75 3_67_76 3_60_73 3_61_72 3_63_74 3_62_82 3_55_74 3_66_74 3_67_81 3_79_78 3_67_82 3_64_79 3_66_78 3_79_82 3_73_79 3_85_77 3_75_76 3_75_74 3_65_72 3_66_72 3_65_73 3_66_73 3_61_74 3_57_76 3_70_83 3_73_82 3_69_79 3_68_72 3_82_77 3_67_73 3_83_81 3_88_79 3_79_80 3_81_75 3_60_75 3_59_74 3_82_82 3_59_75 3_87_79 3_76_75 3_63_76 3_76_80 3_84_76 3_59_77 3_79_79 3_80_77 3_86_77 3_80_80 3_68_80 3_71_80 3_74_81 3_74_76 3_84_74 3_87_75 3_58_76 3_68_82 3_64_74 3_83_75 3_89_74 3_57_79 3_54_73 3_81_77 3_83_77 3_71_73 3_71_72 3_69_74 3_77_73 3_60_77 3_59_82 3_84_75 3_70_78 3_68_77 3_60_74 3_59_76 3_66_83 3_63_77 3_61_76 3_79_74 3_83_82 3_68_79 3_85_80 3_69_78 3_62_78 3_56_78 3_56_79 3_77_80 3_75_79 3_56_77 3_57_74 3_70_79 3_64_76 3_62_75 3_72_83 3_61_78 3_84_80 3_54_84 3_56_83 3_63_78 3_69_76 3_65_78 3_62_74 3_62_79 3_86_79 3_63_79 3_83_80 3_74_80 3_81_80 3_65_74 3_67_74 3_68_74 3_66_75 3_66_76 3_73_72 3_70_75 3_71_75 3_71_76 3_64_80 3_67_78 3_71_79 3_61_80 3_62_80 3_67_80 3_68_81 3_69_80 3_71_82 3_66_82 3_70_80 3_72_79 3_72_81 3_72_76 3_72_75 3_72_77 3_74_75 3_74_78 3_74_77 3_63_83 3_75_73 3_76_73 3_75_77 3_77_77 3_77_76 3_78_76 3_78_73 3_86_78 3_80_73 3_78_74 3_80_74 3_77_78 3_77_79 3_78_78 3_79_77 3_79_76 3_80_76 3_75_80 3_80_82 3_66_84 3_69_83 3_81_76 3_81_78 3_82_76 3_80_79 3_82_81 3_82_80 3_81_79 3_83_74 3_83_76 3_83_78 3_84_77 3_85_74 3_83_79 3_84_79 3_85_79 3_85_78 3_84_78 3_86_80 3_87_80 3_88_78 3_87_78 3_85_76 3_84_82 3_85_81 3_88_75 3_85_83 3_85_82 3_87_81
+Camper	Fener Cd, Muratpaşa	3075666	3685240	33	9
+Camper	372. Sokak Forum, Bornova	2721066	3845091	33	9
+Camper	Bağdat Caddesi 308/A Dilek Aptartment No:1, Kadıköy	2906747	4096702	33	9
+Fatih Cami	Çanakkale	2640129	4014656	8	4
+Çamlık Dondurmacısı	Mahallesi, İnönü Cd. No: 84, Ayvalık	2666480	3929988	33	9
+Duru Camping	Limanbaşı Mevkii No:123, Marmaris	2812943	3679919		9
+Harnup Camping	Harnup camping, Büyük Çakıl Cd. No:11, Kaş	2965355	3619087		9
+Çamköy Ortaokulu	Fethiye	2918539	3666367	10	4
+Kas Camping	Necipbey Cd. No:3, Kaş	2963228	3619923		9
+Camp Geyik	Geyikbayırı 3601sk no:10, Geyikbayırı Köyü Yolu Üzeri, Konyaaltı	3047760	3687666		9
+Hicret Camii	Cihangir Sk. No:3, Akçaabat	3961536	4100948	8	9
+Kargi Cam	Fığla Mah. Bağcı Cad, Alanya	3202194	3654648		9
+Salt Cam	Akbelen Blv. No:177/A, Toroslar	3459109	3682848		9
+Müftü Cami	Kahramanmaraş Cd. No:64, Ortahisar	3972308	4100648	8	9
+Çamlıca Emlak	Mertler Cd. No:20/E, Gaziemir	2713434	3832243		9
+Ulu Cami	Fevzi Çakmak Cd. No:29, Karabük	3261065	4119735	8	9
+Ulu Cami	Melikşah Sk. No:2, Bingöl	4049751	3888474	8	9
+Çamlı Keyif	Seferihisar caddesi No: 157, Güzelbahçe	2685883	3831464	1	9
+Kurtuluş Camii	Buca	2718057	3837946	8	4
+Mevlana Cami	Öğretir Sk. No:5, Maltepe	2913230	4092869	8	9
+Çamaltı Restoran	Çamlık Cd. No:6, Bornova	2727826	3850185	1	9
+Azmakbasi Camping	Menteşe	2809581	3703276	4	4
+Camera Museum	İskele Cd. No: 25, Bakırköy	2887778	4097747	21	9
+Çamlık Pastanesi	Mustafakemalpaşa	2839716	4003373	33	4
+Camper Bursa	Korupark, Osmangazi̇	2895875	4025050	33	9
+Cambaziye Cami	Eski Cami Sk. No:9, Fatih	2892810	4100528	8	9
+Cafe Cambridge	Kıvanç Sk. 10/A, Kadıköy	2902837	4099229	2	9
+Moda Camii	Şair Nefi Sk. No:28, Kadıköy	2902589	4098276	8	9
+Garden Çamlıca	Kısıklı Büyük Çamlıca Caddesi 54, Üsküdar	2906600	4102894	2	9
+Teras Çamlıca	Çamlıca Tepesi Sk. No:48, Üsküdar	2906554	4102859	1	9
+Çamlıca Restaurant	İnönü Sanat Sokağı, İnönü Cd. No:1, Yeşilyurt	3829183	3834792	1	9
+Forum Çamlık	Doğan Demircioğlu Cd. No:2, Pamukkale	2908970	3775372	19	9
+Tepe Camping	Merkez Denizli TR	2913963	3794207		9
+Tevhid camii	54 Sk. No:1, Düzce	3122852	4086044		4
+Kabaklık Camping	küme evler no 215, Adana	3515418	3729458		9
+Cicekciler Camii	Ediz Sk. 23/2, Tuzla	2931808	4082755	8	9
+Çınar Cami	634. Sk. No:1 D:1, Gebze	2942312	4079057	8	4
+Fava Camping	Ova Yolu Sokak 3/2, Beykoz	2927668	4112479		9
+Camlicesme Hotel	D-100 Karayolu üzeri, Gölköy Üniversite Kavşağı No:62, Bolu	3154634	4072938	4	9
+Meydanbaşı Cami	Erdemir Cd. 16 A, Ereğli	3142831	4127612	8	9
+Akarsu Camping	Bartın/Amasra/Akkonak Köyü/Akarsu Camping	3250125	4179399		9
+Dabakhane Camii	C, 1203. Sk. No:9, Eyyübiye	3879132	3714801	8	4
+Livera Camping	Düzler Mezrası No: 1, Akçaabat	3963709	4077836		9
+Danzi Camping	Yeşil Vadi/4. Sokak 2A, Ardeşen	4097057	4117504		9
+Ayvalık Şehitler Camii	Şehitler Cami Caddesi 2. Sokak 12, Ayvalık	2670519	3933079	8	9
+Dolmuş Camping Geyikli	Dalyan Köyü Yolu, Ezine	2615335	3976752		9
+Dalyan Doğa Camping	1107 sokak No: 1, Ortaca	2866992	3683775		9
+Medusa Bar & Camping	Kaş	2931834	3627500		4
+Gonca Camping Adrasan	Sarıkavak Cd no:76, Kumluca	3046030	3631389		9
+Olympos Camlik Pension	olympos, No:4 Çamlık Pansiyon, Kumluca	3046012	3638829	4	9
+Güney Camp&Outdoor	Perge Bulvarı 74B, Muratpaşa	3073273	3687532	33	9
+Çamlık Et Mangal	Birlik Sk. No:92, Muratpaşa	3081313	3686472	1	9
+Camlik Et Mangal	Misi Köyü Piknik Alani, Bursa Keles Yolu	2897771	4016870	1	9
+Camaltı Balık Restoran	İstiklal Caddesi 136/b, Söke	2739083	3772429	1	9
+Biga Çamlık Otel	İnönü Cd. No:17, Biga	2724340	4022849	4	9
+Camper Capacity Istanbul	Fişekhane Caddesi, Bakırköy	2887162	4097781	33	9
+Mediha Cambaz Bridal	Çekirge Caddesi 63, Osmangazi	2904264	4019344	33	9
+Soğanlı Merkez Camii	Sevinç Sk. no 11/a, Bahçelievler	2885821	4101274	8	9
+Sinasi Yurek Camii	Park Cd. No:9, Nilüfer	2894340	4022219	8	9
+Nilüfer Mevlana Camii	Arda Sokak 1, Nilüfer	2895974	4019844	8	9
+İhsaniye Merkez Camii	Cami Sk. No:1, Nilüfer	2898673	4022033	8	9
+Çamlıca Anadolu Lisesi	Ata Cd, Nilüfer	2897432	4019776	10	9
+Camper Akbati Istanbul	1655. Sokak, İstanbul	2866775	4105666	33	9
+Şirinevler Ulu Camii	Şehit Yarbay Cesur Caddesi 20-28, Bahçelievler	2884879	4099763	8	9
+Camper Mall of Istanbul	Süleyman Demirel Bulvarı, Istanbul	2880777	4106248	33	9
+Bağcılar Hz.Ebubekir Camii	Ebubekir Kuran Kursu, Esenler Caddesi 50, Bağcılar	2886748	4103507	8	9
+Selcuk Sultan Cami	İmam Mesut Sk. Selçuk Sultan Cami No:2 D:4, Fatih	2894430	4101109	8	9
+Murat Pasa Camii	Adnan Menderes Vatan Blv. No:1, Fatih	2894889	4101019	8	9
+Camper Akasya Istanbul	1 Akasya Avm, Üsküdar	2905571	4100121	33	9
+Sembol Ocakbaşı Çamlıca	Çamlıca Tepesi Sk. no:40, Üsküdar	2906977	4102941	1	9
+Çamlıca Final Ortaokulu	Turistik Çamlıca Cd. No:55, Üsküdar	2907091	4102655	10	9
+Camper Capitol Istanbul	67 Mahir İz Caddesi, Üsküdar	2904020	4102089	33	9
+Çamlıca Sevgi Bahçesi	Üç Pınarlar Caddesi 41, Üsküdar	2906347	4101129	2	9
+Çamtepe Restoran Ve Kafe	O Ağacın Altı Restoran ve Cafe, Üç Pınarlar Caddesi 25, Üsküdar	2905956	4101542	2	9
+Mövenpick Living Çamlıvadi	İhlas Sokak 13, Kağıthane	2896308	4110120	4	9
+Camper City's Istanbul	12 Teşvikiye Caddesi, Şişli	2899273	4105097	33	9
+Camper Zorlu Istanbul	2 D Koru Sokak, Beşiktaş	2901740	4106741	33	9
+Camper Kanyon Istanbul	Kanyon, Büyükdere Cd. No:185, Şişli	2901139	4107823	33	9
+Camper Istinye Istanbul	İstinye Park, Sarıyer	2903079	4111007	33	9
+Çamlık Beyaz Kafe	Çamlık Blv. No:49, Pamukkale	2908546	3775227	2	9
+Çamlık Denizli Kebapçısı	Çamlık Blv. no:62a, Pamukkale	2908658	3774753	1	9
+Denizli Çamlıca Restaurant	6616. Sk. no1/A, Pamukkale	2910781	3774828	1	4
+Çamlık yalı çiçek	Zübeyde Hanım Cd. No:172, Pamukkale	2909139	3775676	33	9
+Tepecik Çolak Camii	Kütahya/Tavşanlı/Tepecik Kasabası Çolak Camii ( Aşağı Camii )	2945916	3952447	8	9
+Kutahya Camlıca et	Eyüpler Sokak 1, Kütahya	2991024	3943930	1	9
+Kurşunlu Cami ve Külliyesi	Mücellit Sk, Odunpazarı	3052580	3976302	8	9
+Hakkı Oğuz Cami	Kağıthane Sk. No:112, Odunpazarı	3055469	3976693	8	9
+Kütahya Laleli Camii	Hacı Hıfzı Emer Caddesi 2, Kütahya	2998949	3942387	8	9
+Camper Cepa Ankara	2 2123. Cd, Cankaya	3277675	3991057	33	4
+Camper Panora Ankara	Ürdün Caddesi, Turan Güneş Blv. Panora Avm No:3 No:182 Bağımsız Bölüm, Çankaya	3284149	3984864	33	9
+Kartal Merkez Cami	Ankara Cd. No:1, Kartal	2918624	4088894	8	9
+Kuaför Çağlar Çamlica	Bağdat Caddesi 425, Kadıköy	2908172	4096294	33	9
+Fatma Celebi Cami	Lefke Sk. No:6, Maltepe	2915436	4092622	8	9
+Camper Palladium Istanbul	151 Palladium AVM Otoparkı, Ataşehir	2910014	4098615	33	9
+Çamlık Tıp Merkezi	Muhsin Yazıcıoğlu Cd. No:16, Çekmeköy	2919616	4101398	5	9
+Abant Çamlık Restoran	Abant Gölü, Mudurnu	3128768	4061217	1	9
+Güneşevler Merkez Camii	135. Sk. Güneşevler Cami, No:25, Altındağ	3288535	3997374	8	9
+Green Park Camping	Yolu, Şile	2982312	4114096		9
+Çamaşır Yıkama Merkezi	Büklüm Sokak 3, Safranbolu	3267480	4125214		9
+Campus Driving Course	216. Cd. No:1, Şahinbey	3731833	3703476	10	4
+Lezzetçi Çamlık Restaurant	Sivas Yozgat Karayolu Caddesi 57	3691267	3972357	1	9
+Divriği Ulu Cami	Divriği	3812108	3937105	8	4
+Mardin Ulu Camii	91. Sk. No:26, Artuklu	4073953	3731275	8	4
+Kabak Lost Forest Camping	Kabak Koyu, Fethiye	2912996	3646175		9
+El Camino Hostel & Pub	Fethiye	2910282	3662141	4	4
+Olimpos Keçi Cafe Camping	Keçi Camping, Olympos cd No:16, Kumluca	3046303	3638997		9
+Kuyulu Cami Kur'an Kursu	Rüzgarlı Sk. No:14, Güngören	2886678	4101365	8	9
+Molla Semsettin Gurani Cami	Tirendaz Sk. 1/2, Fatih	2896033	4101628	8	9
+Camlıca Cocuk Akademisi Anaokulu	Evliya Çelebi Sk. No:1, Üsküdar	2905411	4103284	10	9
+Hospitadent Camlica Dis Hastanesi	Kısıklı Mah, Alemdağ Cd No:77, Üsküdar	2907437	4102277	6	9
+Doğa Koleji Çamlıca Kampüsü	Kısıklı Mah. Alemdağ caddesi, Çamlıca Tepesi yl No:39, Üsküdar	2906863	4102238	10	9
+MBA Okulları Çamlıca Kampüsü	Libadiye Cd. No:30, Üsküdar	2907493	4101209	10	9
+Tütüncü Mehmet Efendi Camii	Tütüncü Mehmetefendi Cd. No:71, Kadıköy	2906633	4097871	8	9
+El Camino Food and Drinks	Prof. Dr. Muuammer Aksoy cad. No: 31/B Bahçelievler, Çankaya	3282708	3992881		9
+Medipol University Camlica Hospital	Alemdağ Cd No:102, Üsküdar	2908202	4102358	5	9
+Cam Dunyasi cam dunyasi	No:, Ay Çk. No:1, Beykoz	2909227	4109544	33	4
+Polonezköy Cam Sanat Merkezi	75. Yıl Caddesi 12, Beykoz	2921166	4111295	33	9
+Köprülü Mehmet Paşa Camii	Vezirköprü	3545985	4114074	8	4
+Patara Green Park Restaurant & Camping	Plajı Seydikemer/	2922716	3632894		9
+Yedigun Medical Center Camdibi Subesi	5454. Sk. 23/3, Bornova	2719234	3843476	5	4
+Çam & Et Mangal Uludag Yolu	Uludağ caddesi, Osmangazi	2902386	4018036	1	9
+Bursa Buyuk Kolej Camlica Kampusu	Mert Sk. No:4, Nilüfer	2898055	4019528	10	9
+Denizli Çamlık Özel Eğitim Okulu	Bahçeli Evler Caddesi 10, Merkezefendi	2903215	3777550	10	9
+Yesil Vadi Restaurant Pension Camping	Aydınlar Mah. Çığlık Kasabası Termessos Döşemealtı	3051559	3702400	4	9
+Ziraat Bankası Çamlık/Denizli Şubesi	Mehmetçik Mahallesi Muammer Aksoy Caddesi No: 93 A 20150 Pamukkale, Denizli	2909078	3775547	12	9
+Vega Cam Ayna Cerceve Dekorasyon	Kadıfekale Sk. No:38, Selçuklu	3250203	3790342		9
+Special Çamlıca Dent Diş Kliniği	Hacı Arif Bey Sk. No:41, Üsküdar	2908003	4102713	6	9
+Çamlıca Özel Eğitim ve Rehabilitasyon Merkezi	Alemdağ Yan Yolu 16, Üsküdar	2908007	4102391	11	9
+Ömer Çam Anadolu Din Lisesi	Yenişehir Mah. Cumhuriyet Bulvarı, Gökay Sk. No13, Pendik	2929604	4093206	10	9
+Çam Thermal Resort and Spa Hotel	soğuksu caddesi no 68, Kızılcahamam	3262658	4046462	4	9
+Bahçeşehir College Kdz. Ereğli Campus	Kdz. Ereğli Gökhasan Köyü, Doğan Tepesi Mevkii No:95/A	3144373	4120123	10	9
+Altınşehir Fırını Merkez Şube (Barla Cami)	Altyapı Sitesi, Muammer Aksoy Cd. No:20/15, Nilüfer	2891942	4022594	33	9
+Çamlıca Şehit Onur Ensar Ayanoğlu İlkokulu	Hamal Sk. No:1, Üsküdar	2906721	4102085	10	9
+Cam Ocağı Vakfı / The Glass Furnace Foundation	Seniye İsmail Hanım Caddesi 72A, Beykoz	2926612	4117667	33	9
+Çamlıca Tesisleri Restoran Cafe ve Düğün Salonu	520, Nolu Sokak No:9, Karabük	3262230	4117693	1	9
+Faruk Nafiz Çamlıbel Anadolu İmam Hatip Lisesi	Orta Mahallesi, Sait Halim Paşa Cad No:5, Pendik	2924131	4089042	10	9
+Çamurevi	134. Sk, Marmaris	2825981	3685463	21	4
+Camel	Zafer Sk. No:13, Muratpaşa	3070683	3688322	4	9
+Camglass	Mehmet Deniz Kopuz Cd No:21, Esenyurt	2863599	4105539		9
+Camgözdemir	Güven Cd. D:53 Numara, Selçuklu	3252004	3793834		9
+Cambo	Rabindranath Tagore Cd. 15/A, Çankaya	3286043	3987539	1	9
+Çamlık Market	Nizamettin Cd. No:68, Altınordu	3787192	4097831	17	9
+TCDD camp	Yalı Cd. No:1, Urla	2676024	3837740	10	9
+Orta Cami	Altı, Adapazarı	3040146	4077959	8	9
+Fatih Camii	Sönmez Sk. No:51, Giresun	3835452	4090209	8	9
+Çamlik Kamping	çamlık camping / Ayvalik	2666471	3929574		9
+Yalı Cami	Çanakkale	2640038	4014865	8	4
+Yalı Cami	Fatih Cd. No:2, Altınordu	3787911	4098586	8	9
+Saatli Camii	Muradiye Çarşı Aralığı 68, Ayvalık	2669381	3931911	8	9
+Yeni Cami	33019. Sk. 4 A, Seyhan	3532379	3698835	8	4
+Yeni cami	Kazım Hoca Sk. No:4, Elazığ	3922594	3867620	8	9
+Alaybey Cami	Erbagcı Tuhafıye, Gaziler Caddesi 31, Şahinbey	3738317	3706078	8	9
+Ada Camping	Davutlar, Kuşadası, Aydın, Türkiye	2725117	3774251		9
+Elibol Camping	Kadirga Koyu, Ayvacık	2636806	3948825		9
+Seher Camp	Kadırga Koyu( Troy Otel, Karşısı, Ayvacık	2636783	3948787	1	9
+Erikli Camping	erikli sahili çamlık mevkii, Keşan	2647499	4061538		9
+Eski Cami	Sabuni, Edirne, Türkiye	2655438	4167621	8	9
+Camlı Kahve	Biga Cd. No:15, Yenice	2725729	3992950	2	9
+Mevlana Camii	Çamlık Sk. No:27, Kapaklı	2798580	4133118	8	9
+Çamlık Restaurant		3059658	3689420	1	4
+Çamlık restaurant	Çamlık Restaurant, Lüleburgaz	2754621	4129329	1	9
+Merkez Camii	Merkez Mah, Espiye	3870790	4094907	8	9
+Camlıca Konakları	Rauf Paşa Hanı Sok, Üsküdar	2905164	4101545	4	9
+Mandala Camping	Kabak (Frl) Sokak 124, Fethiye	2912174	3646588		9
+Lilith Camping	Fethiye Muğla TR	2912593	3646203		9
+Süleymaniye Cami	Sakarya Blv, Kepez	3068357	3691903	8	9
+Tokgöz Camii	Fethiye	2912184	3662955	8	4
+Furkan Camping	Antalya Kumluca Karaöz	3040930	3625504		9
+zeytin camping	Deniz Cd. No:278, Kumluca	3045878	3630263		9
+Adrasan Camping	Kumluca	3046461	3631074		4
+ULU CAMii	Fatih Cd. No:10, Muratpaşa	3070117	3690308	8	9
+Ulu Camii	Serdar Sokak 16A, Kağıthane	2897197	4109333	8	9
+Demircikara Cami	1373. Sk. No:1, Muratpaşa	3071842	3688472	8	4
+Çaybaşı Cami	Muratpaşa	3071718	3688793	8	4
+Pullu Camping	Anamur	3291063	3608731		4
+Çamlı Restaurant	Kargıpınarı Mahallesi, Çakmak Sk No:75A, Erdemli	3440933	3667395	1	9
+Merkez Cami	Malazgirt Cd. No:2, Maltepe	2916247	4092526	8	9
+Kavaklı Camii	Kavaklı Mahallesi, Manavgat	3142817	3679277	8	9
+Ulu Cami	Kızılay Caddesi, 25020. Sokak 6, Seyhan	3533083	3698500	8	9
+Ulu Cami	Als Alısverıs Merkez, Osmancık Caddesi 14, Çorum	3495281	4055123	8	9
+Ulu Cami	Atatürk Cd. No:55, 19 Mayıs	3608853	4148800	8	9
+Ulu Cami	715. Sk. No:1, Batman	4112060	3787931	8	4
+Ulu Cami	İpekyolu	4339623	3850019	8	4
+Wanderheaven Camping	Kilimci Sokak 32, Bodrum	2723742	3705323		9
+Çamlık Mangal	Ege Cd. No:4, Didim	2727032	3735051	1	9
+Esentepe Cami	Ok Sokagi No:12, Silivri	2825557	4106956	8	9
+Camgöz Bodrum	Yalıkavak mahallesi iskele caddesi no:45/A, Bodrum	2729157	3710577	1	9
+Mandalin Camping	Atatürk Cd. No:126/3, Bodrum	2738503	3712033		9
+Çamlıkule İlkokulu	254. Sokak 165A, Buca	2716815	3837213	10	9
+Medcezir Camping	Küçük Yumurtalık	3573141	3676529		9
+Mevlana Cami	Bahçelievler	2883919	4100934	8	4
+Mevlana Cami	Dağ Sk, Fatsa	3746408	4106543	8	9
+Zincirlikuyu Camii	İstanbul	2900868	4107307	8	4
+Carsi Camii	Sarayköy	2892313	3792449		4
+Çarşı Camii	Hamam Yolu Cd No:20, Odunpazarı	3051920	3977396	8	9
+Şentürkler Camii	Çıkrıkçı Caddesi No: 3, Edremit	2701834	3958548	8	9
+Ağa Cami	Adsız Şehitler Caddesi No:106, Şahinbey	3738908	3705904	8	9
+Akşemseddin Cami	Nilüfer	2896357	4020224	8	4
+Bedestan Çamcı	camcı mahallesi, Edremit	2705037	3961716	1	9
+Sultan Cami	Atatürk Blv. Yanyolu No:281, Atakum	3627739	4133480	8	9
+ÇAmlica Restorant	Dulkadiroğlu	3693214	3759945	1	4
+Küçük Camii	11. Sk. No:4, Bornova	2722054	3846649	8	4
+Cumhuriyet Camii	326. Sk. No:49, Salihli	2815169	3848124	8	4
+Kaya Camping	Güvercinlik Mevki Bodrum Milas Karayolu 20. Km	2757765	3713349		9
+Külliye Camii	2192. Sk. No:6, Efeler	2782022	3784908	8	4
+Çamlık Cafe	"Bandırma Osgb, Martı Sokak 10/A"	2795666	4033983	2	9
+Çamlık Cafe	Beyazevler Mah. Muhendislik Cd, Çukurova	3532443	3702905	2	9
+Çınarlı Cami	İnönü Cd. No:316, İzmit	2993446	4076701	8	9
+Akabe Camii	Akhisar	2782931	3890699	8	4
+Valide Cami	Bandırma	2797502	4035811	8	4
+Valide Cami	859. Cd. No:29, Gaziosmanpaşa	2891226	4108132	8	4
+Avşa Camping	Büyükyol Küme Evleri, Marmara	2752063	4049524		9
+Nicespresso CampusPlus	İbrahim Yazıcı Plaza, Ersan Sk. D:2, Nilüfer	2893447	4021177	2	9
+Şeyh Cami	Zihni Derin Caddesi 6, Rize	4051680	4102499	8	9
+Çamlıdere KÖYÜ	Bozdoğan, Aydın	2843728	3761634	4	9
+Pekmezci Cami	541. Sk, Osmangazi	2895556	4026991	8	4
+Ebubekir Cami	Doğacı Cd No:72, Maltepe	2912583	4094180	8	9
+Gaziler Cami	330. Sk. No:3, Osmangazi	2895714	4026521	8	4
+Merve Camii	Defne Sokak 4, Nilüfer	2896464	4021435	8	9
+Merve Camii	Hisar Sk. No:46, Darıca	2940194	4076998	8	9
+Burgazada Cami	Gezinti Yolu Cd. No:29, Adalar	2906845	4088304	8	9
+Mihraplı Cami	Arabayolu Sokak 6, Osmangazi	2900509	4020302	8	9
+Durak Cami	Rahmi Özcan Blv. No:65, Marmaraereğlisi	2794728	4097393	8	9
+Albayrak Cami	Mevlana Mah. Hasan Kerim Cad. Bina no:1/2, Esenyurt	2865385	4101565	8	9
+Osmanlı Cami	Atatürk Cd. No:41, Çerkezköy	2799920	4128604	8	9
+Yeşiltepe Cami	152. Sk. No:11, Sarıyer	2900067	4112148	8	4
+Darüselam Cami	Düz Sk. No:23, Küçükçekmece	2877821	4099644	8	9
+Hiranur Cami	8/A Sk. No:3, Bağcılar	2886393	4103245	8	4
+Turan camii	Kestel	2934849	4020585	8	4
+Çalışkan cami	Bağlariçi 3. Sk. No:27, Çorlu	2780983	4115084	8	9
+Fatih Cam	Gazi Mustafa Kemalpaşa Mahallesi Öztrak Cad. izbul sok, no:16/B, Çerkezköy	2800179	4128434	33	9
+Çamlıca Gayrimenkul	Kavaklı Mahallesi Orhangazi Caddesi, Çekmece Sokak, No:8, Dükkan :1, Beylikdüzü	2863996	4098346		9
+Taş Camii	Taş Camii Sok. No:3, Zeytinburnu	2890252	4099096	8	9
+Cambaziye Cami	Kargı Sk. No:1, Fatih	2894325	4100738	8	9
+Ussaki Cami	İmrahor İlyasbey Cd. No:90, Fatih	2892738	4099653	8	9
+Kürkçübaşı CAMİİ	Kürkçübaşı Çeşmesi Sokak 2, Fatih	2894556	4100713	8	9
+Dulgerzade Cami	Macar Kardeşler Cd. 45/a, Fatih	2895150	4101607	8	9
+Yakupaga Cami	Ordu Cad, Fatih	2896078	4100914	8	9
+Bayezid Camii	Darülfünun Cad, Fatih	2896450	4100974	8	9
+Dizdariye Cami	Dizdariye Çeşmesi Sk. No:26, Fatih	2897161	4100617	8	9
+Atlamataşı camii	Atlamataşı Cd. No:21 D:25, Fatih	2896072	4102060	8	9
+Hobyar Cami	Aşirefendi Cd. 12/1, Fatih	2897342	4101440	8	9
+Burhaniye Camii	Düzce	3116327	4084063	8	4
+Yeşilbostan Cami	Kaynak Sk. No:16, Üsküdar	2905247	4103583	8	9
+Camlıca Mosque	Ferah Yolu Sokak 57, Üsküdar	2907055	4103404		9
+Camlicaspor Kulubu	Sarıgazi Cd. No:1, Üsküdar	2906883	4102034		9
+Çamlıca Kulesi	Çilehane Sokak 5, Üsküdar	2906541	4101628	32	9
+Camlibahce Konaklari	Çamlı Bahçe Evleri, Kısıklı Caddesi 94, Üsküdar	2905883	4102235		9
+C.A.M. Galeri	Çukur Cuma Cd. 38/A, Beyoğlu	2898034	4103147	21	9
+Çamlıca Köşk	Üçpınarlar Cd. No:3 D:5, Üsküdar	2906057	4101391		9
+Ebulfazl Camii	Defterdar Yokuşu Sok, Beyoğlu	2898199	4102861	8	9
+Çilekli Camii	Odabaşı Sk. No:6, Gaziosmanpaşa	2892117	4105573	8	9
+Hediye Camii	Zübeyde, Sultangazi	2890588	4110049		9
+Selamet Cami	Kuzulu Sk. No:8, Kağıthane	2897204	4106740	8	9
+Çamlıtepe Sitesi	Ahmet Adnan Saygun Caddesi 56, Beşiktaş	2902952	4106445	4	9
+İzzetpaşa Cami	Vefa Poyraz Cd. No:37, Şişli	2898749	4107005	8	9
+Küplüce Cami	Şemsi Bey 1. Sokak 30, Üsküdar	2904844	4103958	8	9
+Çamlıtepe Restaurant	Saraybosna Cd. No:3, Pamukkale	2920345	3768335	1	9
+Etiler Camii	Tepecik Yolu No:36, Beşiktaş	2903137	4108303	8	9
+Çamlık Ocakbaşı	İhsan Aksoy Sk. No:6 D:B, Beşiktaş	2903593	4108048	1	9
+Camsut Mangal	Aytar Cd. No 10, Beşiktaş	2901684	4107325	1	9
+Çamlıca Pastanesi	Kazım Karabekir Cd. No:4, Selçuklu	3248940	3787077	33	9
+Çamlık / Dalayman	Çamlık / Dalayman, Derebucak	3163796	3735020	24	9
+Ensar camii	924. Sokak 46, Altınordu	3790790	4097556	8	9
+İğdeli Cami	Çuha Sk. No:2, Meram	3248741	3784410	8	9
+Erenler Cami	Yıldırım	2911096	4019732	8	4
+Ecdat Cami	Öztekinler Sk. No:40, Selçuklu	3250060	3795621	8	9
+Dilek Cami	Keçiören	3283864	3999662	8	4
+Civril Camlık	Iğdir Tepesi, Çivril	2974104	3832741	2	9
+Alem Cami	Ercan Sk. No:11, Odunpazarı	3050867	3977347	8	9
+Yayla Camii	Yaylapınar Sokak 47, Tepebaşı	3048703	3979580	8	9
+Çamkirazı Kereste	Çandar Sk. No:26, Tepebaşı	3046480	3978774		9
+Kaymaz Camii	Sivrihisar	3118280	3951574	8	4
+Çamlıca Kebap	Tahta Sk. No:57, Tepebaşı	3046643	3977593	1	9
+Dablak Cami	H. R. Gürpınar Sk. No:28, Kütahya	2997930	3942513	8	9
+Musalla Cami	Desdi Sk. No:20, Kütahya	2998970	3942770	8	9
+Afium Cami	İkbal Tesisleri, Afyonkarahisar	3045884	3879065	8	9
+Araboğlu Cami	Karaman	3321855	3718079	32	4
+Hacıbeyler Cami	1. İstasyon Cd. No:2, Karaman	3321349	3718349	8	9
+Çamlıyayla Belediyesi	Cuma Yakası Cd. Pk:33580, Çamlıyayla	3459296	3716645		9
+Polat Cam	İbrahim Tevfik Kutlar Cd no:100/a D:1, Şahinbey	3740967	3705575		9
+Altınsoy Cambalkon	Atatürk Blv. 46C, Aksaray	3401655	3836388		9
+Kemeraltı Cami	Abidinpaşa Cd. No:2, Seyhan	3532575	3698636	8	9
+Karacabey Camii	İsmet İnönü Cad, Yeşilhisar	3508740	3835801	8	9
+Yeşilbağlar Cami	Seyhan	3531050	3701995	8	4
+Camlıca Cafe	Halef Hoca Caddesi 20A, Talas	3556291	3869558	2	9
+Tarım Camii	Yenimahalle	3280295	3996222	8	4
+Çamsarı köyü	Çamsrı köyü, Kırıkhan	3644809	3657161	4	9
+Fit Camp	Esat Cd. 112/A, Çankaya	3286663	3990627	24	9
+Seyranbağları Cami	Bağlar Cd. No:88 D:C, Çankaya	3286869	3991299	8	9
+Beşevler Camii	Çavuşoğlu Sk. No:4, Kestel	2921570	4019962	8	9
+Evliya Cami	Gülay Sk. No:44, Derince	2980257	4076095	8	9
+Evliya Cami	Kars	4309191	4061055	8	4
+Hicret Cam	Tezcan Sk. No: 38 / 5-6, Altındağ	3290981	3995555		9
+Karatas Cam	Çalım Sk. No:19, Altındağ	3290150	3995813		9
+Yüklü Cam	11 Eylül Blv. NO:199, Osmangazi	2907794	4022442		9
+Çamlık Beach	Çamlık Mevkii, Metin Aslan Cd. No:57, Çınarcık	2913431	4064794	31	9
+Mora Cam	Pendik Kurtkoy	2928030	4090266		9
+Çamlıca Döner	Eyüp Sultan Cd No:10, Pendik	2928245	4086020	1	9
+Mina Camii	Şelale Sokak 17, Darıca	2937633	4077488	8	9
+Oluşum Cam	5.Caddesi No:19, İnegöl	2955602	4016024		9
+Camlik Motel	Kutalmışoğlu Süleyman Şah Cad No:9/11, İznik	2971273	4042817	4	9
+Ayvaz Camping	Ayvazpınar Köyü, Gölcük	2974237	4061740		9
+Suadiye Camii	Suadiye Cami Sokak 1, Kadıköy	2907944	4096236	8	9
+Topagaci Cami	Doğu Cd. No:4, Ümraniye	2910181	4104692	8	9
+Alvarlızade Camii	Sevgi Sk. No:7, Üsküdar	2907534	4101969	8	9
+Camlica Mezarligi	Alemdağ Cd No:65, Üsküdar	2907573	4102331		9
+Çamlica Home	Bulgurlu Mah. Bağcılar Cad. No:41/HB, Üsküdar	2907815	4101805	33	9
+Libadiye cami	Udi Hasan Bey Sk. No:18, Ataşehir	2907857	4099355	8	9
+Yesildere Camiisi	Yeşildere Şener Sok Demir Çıkmazı, Beykoz	2910679	4111510		9
+Çamlıca Duşakabin	İstanbul, Ataşehir	2914009	4098199	33	9
+Camlık Ismek	Cahit Zarifoğlu Caddesi 8, Pendik	2927580	4092984		9
+İmes Camii	Muzaffer Uzuner Parkı, Ümraniye	2916168	4100218	8	9
+Taslica Cami	Çavuşbaşı Cd. No:78, Çekmeköy	2917772	4104546	8	9
+Yedpa Cami	İstanbul	2916238	4098520	8	4
+Campus Nursery	5. Cd. No:6, Ümraniye	2917708	4100362	10	4
+Gamame Cami	Ümraniye	2909768	4102186	8	4
+Alaattin Camii	Sakarya Cad, Sinop	3514815	4202649	9	9
+Çamlıdere Kaymakamlığı	Cumhuriyet Cad Hükümet Konağı, Çamlıdere	3247631	4049169		9
+Çamlıca garden	Gölcük	2983020	4069861	2	4
+Refah Cami	Mimar Sinan Cd. No:2, Çekmeköy	2918144	4103177	8	9
+Hidayet Camii	Göl Sk. No:16, Adapazarı	3042253	4078282	8	9
+Hasanağa Cami	Hacı Osman Sk. No:93, İzmit	2995870	4076860	8	9
+İsmailbey Cami	Aşağı İmaret Sk. 42-1, Kastamonu	3377718	4138396	8	9
+Çamlıkevler Sitesi	Çamlıkevler Mah. Çamlıkevler Sitesi, Toprakkale	3617595	3704987		9
+Dergah Cami	Eyyübiye	3878627	3714664	8	4
+Çivisiz Cami	Gökçeli Mezarlık Mevkii, Çarşamba	3674313	4119815	8	9
+Cam Mobilya	Ant Cad No:5/b, Fatsa	3749832	4102908	33	9
+Karagöz Cami	Eski Saray Cd. No:4, Şahinbey	3738381	3706338	8	9
+Çamlıca Koleji	�İlköğretim Kampusü: Fahri Kayahan Kavşağı TSK lojmanları girişi /, Yeşilyurt	3826178	3834438	10	9
+Rizvaniye Camii	Eyyübiye	3878488	3714772	8	4
+Miskinler Camii	Eyübiye Mah, Eyyübiye	3879090	3714228	8	9
+H.Özlek Camii	Veysel Karani Mh, Haliliye	3881667	3717054	8	9
+Nebi Cami	Gazi Cd. No:10, Sur	4023650	3791509	8	9
+Hz.Süleyman Camii	Yenişehir	4024190	3791491	8	4
+Çamburnu Restaurant	Ordu	3777542	4111233	1	4
+Kemaliye Cami	Hasan Bey Cd. No:28, Gümüşhane	3947923	4045956	8	9
+Pazarkapı Cami	Kalkanoğlu Cd. No:5, Ortahisar	3972065	4100783	8	9
+Yenicuma Camii	Cami Sk. No:48, 61030, Ortahisar	3972231	4100106	8	9
+Çamlık Kahvesi	Kırlangıç Sokak 24, Akçaabat	3956067	4101840	2	9
+Cambo Künefe	Devlet Sahil Yolu Cd. No:455, Ortahisar	3967833	4099743	33	9
+Ortabüyük Camii	Fatsa	3750016	4102919	8	4
+Topaloğlu Cami	Vişne Sk. No:1, Fatsa	3750195	4102965	8	9
+Çamarası Köyü	Ordu, Perşembe	3783762	4101863		9
+Çivisiz Camii	Mehmetçik Blv. No:3, Altınordu	3788698	4098435	8	9
+Hurmalık Cami	Çaykara	4024105	4074377	8	4
+Balhatun Camii	Suşehri	3809216	4016252	8	4
+Çam Kır Bahçesi	Behram Caddesi No:8 Küçükkuyu, Ayvacık	2658729	3954417		9
+Assos Rüya Camping	namazgah mevkii Ahmetçe Altı Ayvacık-Çanakkale	2650079	3952754		9
+Assos Kayıkçı Camping	Köy Sokağı NO: 17, Ayvacık	2643182	3951159		9
+Ayvalık Çamlık Anaokulu	Mahallesi, Begonya Sk. No:15, Ayvalık	2667925	3931071	10	9
+Ayvalık Hayrettinpaşa Camii	Hayrettinpaşa Mh. 13 Nisan Cd. 20. Sk, Ayvalık	2669320	3931420	8	9
+Neverland Camping Assos	Bademli Köyü, Sahil Yolu, Ayvacık	2615098	3945949		9
+Çamlıca Düğün Salonu	Aşık Seyrani Caddesi, Develi	3548022	3838742		9
+Hacılar Ezanı Cami	1. Sk. No:5, Edirne	2658554	4165831	8	4
+Merkez Yeni Cami	Kanuni Sk. No:19, Vakfıkebir	3927840	4104712	8	9
+Kerimoğlu Camping and Caravan	Değirmenyanı DURANTEPE SOKAK KÜME EVLERİ NO:36, Marmaris	2815646	3683110		9
+Palmira Bungalow & Camping	Buk Mevkii, No:47, Marmaris	2810174	3670369	4	9
+Kabak Shiva Camp	Kabak (Frl) Sokak 41, Fethiye	2912295	3646663	4	9
+Full-Moon Camp	Faralya, Fethiye	2912713	3646735	4	9
+Arapsuyu Merkez Cami	Konyaaltı	3065080	3687748	8	4
+Ispartalı Çam Restaurant	Pınarbaşı Cd No:9 D:9/1, Konyaaltı	3064797	3688435	1	9
+Ispartalı Çam Restaurant	2431. Sokak 50, Kepez	3070694	3692340	1	9
+Nomade Caravan Camping	Kuyubaşı Gemiler Cad No:19, Fethiye	2909197	3657859	4	9
+Fethiye Yeni Cami	Atatürk Caddesi 74, Fethiye	2911465	3662205	9	9
+Kanyon Restaurant Camping	gökbük mah. gökbük sok. no : 135 /a, Finike	3011946	3645549	1	9
+Adrasan Gönül Camping	229. Sk. No: 58, Kumluca	3046502	3630515		4
+adrasan_ayyildiz_camping	Kumluca Adrasan mahallesi deniz caddesi	3046436	3630624	4	9
+ROBINSON Club Çamyuva	No:2, Turizm Blv, Kemer	3055636	3654151	4	9
+Asilay Camping Olympos	Olympos SK No:13, Kumluca	3046208	3638972		9
+Hz osman cami	Eyüpsultan	2888473	4118562	8	4
+H.Mehmet Cicek Camii	Metin Kasapoğlu Caddesi 8A, Muratpaşa	3071820	3687217	8	9
+Ibrahim Saracoglu Cami	Çınarlı Cd. No:14, Muratpaşa	3072780	3686874	8	9
+Türbeli Mezarlık Cami	1568. Sk. No:20, Muratpaşa	3072951	3688168	8	4
+Çamlık Et Mangal	Kızılcahamam Soğuksu Milli Parkı	3263096	4046887	1	9
+Yunus Emre Cami	Kağıthane	2899259	4108798	8	4
+Yunus Emre Cami	Atatürk Mah, Tunceli	3953139	3907265	8	9
+Mer. Andızlı Cami	Tophane, Helvacı Cd, Alanya	3199725	3653534	8	9
+Akçakıl Camping & Restaurant	Mersin, Taşucu, Silifke	3384752	3629742		9
+Alanya Kristal Cam	Hasan Akçalıoğlu Caddesi 72, Alanya	3201615	3654671		9
+Ebubekir Sıddık Cami	Atatürk Blv. No:100, Süleymanpaşa	2749491	4096365	8	9
+Çamaltı Kafe Escom	Necip Fazıl Cd. No:60, Erdemli	3432449	3661145	2	9
+Mahmutlar Merkez Camii	Alanya	3210361	3648328	8	4
+Emir Sultan Cami	Etimesgut	3261252	3999155	8	4
+Hazreti Ebubekir Cami	Karesi Sk. 22-1	2789198	3966891	8	9
+Mescidi Aksa Camii	33194. Sk. No:5, Mezitli	3452831	3675583	8	4
+Mimar Sinan Cami	Emniyet Cd. No:62, Yıldırım	2912504	4018164	8	9
+Hatice Hanım Camii	Sobucalı Sok, Kuşadası	2725949	3785814	8	9
+Veysel Karanı Camii	Şair Ahmet Kutsi Tecer Cd. No:57, Güngören	2888707	4100839	8	9
+Yat Camping Motel	Atatürk Blv. No:90, Kuşadası	2726464	3786793	4	9
+Camlık Tren Muzesi	"Çamlık Köyü, Selçuk, İzmir, Türkiye"	2738098	3788515	21	9
+Besikcioglu Merkez Camii	Bostanlı Sahil Blv, Karşıyaka	2708502	3846350	8	9
+Çamlık Düğün Salonu	Çamlık Blv, Pamukkale	2908668	3774731		9
+Yavuz Selim Cami	Rifat Ilgaz Cd No:96, Pendik	2927296	4088778	8	9
+Yavuz Selim Cami	İpek Yolu Sk. No:7, Kartal	2917981	4089895	8	9
+Hz. Ömer Camii	No:, Uhut Sk. No:32, Amasya	3579731	4065468	8	9
+Bahçelievler Merkez Camii	Aşkabat Cd. No:27, Çankaya	3282652	3992162	8	9
+Alsancak Hocazade Camii	Şair Eşref Blv. No:63, Konak	2714440	3843397	8	9
+Çamdibi Sancak Meyhane	4212. Sk. No:5, Bornova	2720213	3842953	1	4
+Aktar Cam Ayna	526. Sk. No:32 D:C, Konak	2712744	3840110		4

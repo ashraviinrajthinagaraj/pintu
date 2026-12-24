@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_56_78 3_84_76 3_57_78 3_53_76 3_52_80 3_53_79 3_58_80 3_75_74 3_55_80 3_55_82 3_82_76 3_59_81 3_53_78 3_52_79 3_52_78 3_72_73 3_52_81 3_53_83 3_53_82 3_54_76 3_81_74 3_56_73 3_57_73 3_56_82 3_59_72 3_61_73 3_58_73 3_58_75 3_59_73 3_60_72 3_60_81 3_55_75 3_72_78 3_64_75 3_58_81 3_65_79 3_65_82 3_57_82 3_59_78 3_68_78 3_69_81 3_72_82 3_63_73 3_54_81 3_74_74 3_64_73 3_65_73 3_65_72 3_67_72 3_70_73 3_72_74 3_68_72 3_68_73 3_69_73 3_65_75 3_64_72 3_62_73 3_55_77 3_78_82 3_65_80 3_56_77 3_57_80 3_55_76 3_71_77 3_58_82 3_76_76 3_54_75 3_54_74 3_70_83 3_57_81 3_54_77 3_73_75 3_68_75 3_62_82 3_73_74 3_61_77 3_53_77 3_56_75 3_54_79 3_54_80 3_54_78 3_55_74 3_56_74 3_70_74 3_55_78 3_55_79 3_56_76 3_57_76 3_77_74 3_56_80 3_80_73 3_74_79 3_55_81 3_57_79 3_86_76 3_61_79 3_54_82 3_59_82 3_55_83 3_75_81 3_54_83 3_76_81 3_70_78 3_58_74 3_60_75 3_61_74 3_62_74 3_59_76 3_60_77 3_72_72 3_61_75 3_64_79 3_58_77 3_59_77 3_58_79 3_60_79 3_62_78 3_82_79 3_65_76 3_64_82 3_60_76 3_61_76 3_66_74 3_68_74 3_69_74 3_67_75 3_68_76 3_69_75 3_66_80 3_69_76 3_69_77 3_82_75 3_70_77 3_71_74 3_67_77 3_69_79 3_67_79 3_71_81 3_59_80 3_62_81 3_61_81 3_63_81 3_66_81 3_68_81 3_79_78 3_63_82 3_64_81 3_67_81 3_70_80 3_70_81 3_73_73 3_74_73 3_73_80 3_71_83 3_74_75 3_73_81 3_73_79 3_74_82 3_63_83 3_64_83 3_82_74 3_75_75 3_76_75 3_79_77 3_78_79 3_79_79 3_80_75 3_74_81 3_67_83 3_68_83 3_69_82 3_79_81 3_77_82 3_79_82 3_80_80 3_80_81 3_81_82 3_84_77 3_84_74 3_85_80 3_84_78 3_88_79 3_85_74 3_86_77 3_83_82 3_86_81 3_83_81
+Erenkoy Petshop	Erenköy Tuhafiye, Hatboyu Sokak 16, Kadıköy	2907714	4097128	33	9
+Eren Hastanesi	Kayışdağı Cd. 57/A, Ataşehir	2911080	4097918	5	9
+Eretna Hotel	Atatürk Blv. No:36, Sivas	3702201	3974826	4	9
+Garanti Erenköy Şube	Caddebostan Mah, Bağdat Cad. No:323/A, Kadıköy	2907150	4096542	12	9
+Divan Pub Erenköy	Bağdat Cad. No:333, Kadıköy	2907269	4096491	1	9
+Eresin yaşam merkezi	Cumhuriyet Caddesi 10a, Beylikdüzü	2862878	4101907		9
+Eresin Hotels Express	Dullar Çk. No: 11, Fatih	2892723	4101920	4	9
+Eresin Hotel Sultanahmet	Küçük Ayasofya Cd. No: 40, Fatih	2897474	4100359	4	9
+Erenler Hotel and Hostel	Taya Hatun Sk No:9, Fatih	2897884	4101363	4	9
+Cemal Ererdi Anaokulu	batıkent bağ sokak, Tepebaşı	3044389	3979167	10	9
+Erenbey Cave Hotel	Kazım Eren Sk. No:19, Nevşehir	3482762	3864128	4	9
+Eretna Fitness Club	Hafız Seyfullah Sk. No:3, Rize	4051774	4102343	24	9
+Eresin Hotels Taxim Premier	Topçu Cd. No: 16, Beyoğlu	2898361	4103986	4	9
+Batikent Orhan Eren İlkokulu	1772. Sk, Yenimahalle	3272015	3995341	10	4
+Hacibasar Kebap Katmer Erenkoy	şemsettin günaltay Cad, Kamiller Sokağı No:1, Kadıköy	2908268	4097238	1	9
+Fitness Form Club Erenköy	Erenköy Mh Ethem Efendi Cad. Kemer Apt. D:127, 1/2. Sk. No:3, Kadıköy	2907718	4097833	24	9
+Erenay Eğitim Kurumları Şerifali	Turgut Özal Bulvarı 54, Ümraniye	2913208	4100589	10	9
+Soma Beko Bayii Betül Eren	Fatih Cd. NO:26 A, Soma	2760741	3918191	33	9
+Eren Corba Izgara and Pide Salonu	Yeni sanayi sitesi ekblok no21, Isparta	3055213	3777574	1	9
+Michelin - Türktaş Otomotiv - Ereğli Euromaster	Talatpaşa Mahallesi Şehit Ömer Halisdemir Caddesi, Konya	3407538	3752597	28	9
+Ziraat Bankasi Erenler Sakarya Subesi	Sakarya Cd No: 308, Erenler	3041475	4075018	12	9
+Bahçeşehir College Kdz. Ereğli Campus	Kdz. Ereğli Gökhasan Köyü, Doğan Tepesi Mevkii No:95/A	3144373	4120123	10	9
+Ziraat Bankası Ereğli Zonguldak Şubesi	Devrim Blv. No:1, Ereğli	3142123	4127968	12	9
+Ereğli Teknik Ve Endüstri Meslek Lisesi	Atatürk Bulvarı 48, Ereğli	3141315	4128539	10	9
+Zonguldak Ereğli Ağız Ve Diş Sağlığı Merkezi	Kaynarca Caddesi 305, Ereğli	3145681	4126798	6	9
+Kumrucu Eren	3057. Sk. no:4, Çeşme	2630195	3832545	3	4
+Eren Hotel	Barbaros Caddesi 22, Edremit	2674633	3956662	4	9
+Eren Optik	15. Temmuz Şehitler Cd A/125D, Kepez	3072539	3693335	33	9
+Eren GSM	Karasoku Sk, Seyhan	3532491	3698419	33	9
+Eren Otomotiv	No:, Akçay Cd. No:43, Gaziemir	2713452	3835515	33	9
+Eren Otomotiv	2818. Sk, Konak	2717208	3843111	28	4
+Eren Otomotiv	Saracalar Mah. Özal Bulvarı Otonomi B1 Blok, No: 18, Akyurt	3296376	4007955	33	9
+EREN Kuyumculuk	Başkomutan Cd No:20/A, Silivri	2824534	4107434	33	9
+Eren Büfe	1809. Sk. no: 16 A, Karşıyaka	2709656	3845859		4
+Eren Büfe	Pazaryolu Sk. No:2/B, Karatay	3251025	3785137	18	9
+Erenler Mahallesi	Erenler Mahallesi	3039770	4075839		9
+Erena Plaza	6166. Sk. no:32, Bornova	2722423	3843838		4
+Eren Balata	13. Sokak 6, Kemalpaşa	2736702	3845723	33	9
+Kirpi Erenköy	Bağdat Caddesi No.325 A 1-2, Kadıköy	2907183	4096531	2	9
+Eren Raf	No:7, 9. Sk, Kapaklı	2796972	4130119	33	4
+Erenler Vakfı	Kovacı Camii Sok. No:17, Fatih	2894688	4102568		9
+Erenler Cami	Yıldırım	2911096	4019732	8	4
+Midtown Erenler	2755. Sokak No:9A, Afyonkarahisar	3054066	3881483	2	9
+Ereğli Lisesi	90312. Sokak, Ereğli	3405482	3750825	10	9
+Ereğli Lisesi	Lise Sk. No:9, Ereğli	3142670	4127669	10	9
+Eren Usta	ŞAŞMAZ OTO SANAYİ SİTESİ 2551 CADDE, 2532. Sk. NO:2 NO:2, Etimesgut	3271381	3993529	33	9
+Erenler Sofrasi	Prof. Dr. Ali Nihat Tarlan Cd No:10, Kadıköy	2909512	4095518	1	9
+Erenika Restaurant	World Atlantis, Osmanlı Bulvarı 10, Pendik	2931096	4092772	1	9
+Eren Nalbur	Eren Nalbur, Şehit Mehmet Ali Şener Caddesi 45, Beykoz	2922217	4122506	33	9
+Erenler Ortaokulu	No:6 4021. Sk, Erenler	3041201	4076244	10	4
+KebapçıBey - Erenler	Atatürk Blv. No: 87, Erenler	3038887	4074083	1	9
+Erenkent Sitesi	Erken Sitesi, Erenler	3040917	4075486	32	9
+Ereğli İlkokulu	Kemer, Ereğli	3140854	4129950	10	9
+Erer Ambalaj	Şehit Hüseyin Kıl Mah. Düzce Cad. No:73	3114732	4090132	33	9
+EREZA OTEL	Gökçebey Çukur mahallesi Karabük asfalt üzeri EREZA OTEL, Zonguldak	3178498	4145112	4	9
+Eren gym	Muhittin Cami Sk. no:8, Ortahisar	3972375	4100410	24	9
+TEB Erenköy Şubesi	Ethemefendi Cad. No: 13, Kadıköy	2907068	4096749	12	9
+Mehmet Tatlı Erenköy	Bağdat cad çubukçu apartmanı no:333/1, Kadıköy	2907258	4096501	33	9
+Erenköy Kız Lisesi	Ömerpaşa Sokak 82, Kadıköy	2907350	4097718	10	9
+Marmara Ereğlisi Adliyesi	Rahmi Özcan Blv. No:47, Marmaraereğlisi	2794960	4097271		9
+Grand Eren Otel	Yunus Emre Caddesi NO: 1/A, Ergene	2776768	4118744	4	9
+Eresin Hotels Topkapı	Turgut Özal Millet Cd. No:186, Fatih	2892639	4101904	4	9
+Eren Et Göztepe	Hızırbey Cd. Ekşioğlu Apt No:140/B, Kadıköy	2906052	4098577	33	9
+Henry Jones Ereğli	Dr. Rauf Denktaş Cd. No:16/A, Ereğli	3404744	3750941	2	9
+Ereğli Gülbahçe Parkı	Ereğli	3404309	3750431	20	4
+Ereğli Simya Koleji	Ereğli	3406734	3751824	10	4
+Eren Optik ve Lens	Kızılırmak Cd. No:33/B, Melikgazi	3550557	3872291	33	9
+Salon Eren Yılmaz	Üsküdar Caddesi 170A, Kartal	2916566	4090271	33	9
+Aqua Erenköy Sitesi	Kadıköy	2908420	4097375		4
+Eren Ofis Kırtasiye	Bayar Gold, Bağdat Caddesi 272, Kadıköy	2909820	4097160	33	9
+Erenkoy Gümrük Müdürlüğü	Kayışdağı Yolu Cd, Ataşehir	2913457	4098239		9
+Şefin Yeri Erenler	Uluyol Cd. NO:13, Erenler	3040369	4074073	1	9
+Rüstem Eren Kafeterya	Cemilbey Caddesi 109, Çorum	3495148	4053459	2	9
+Ereğli Liman Başkanlığı	İstasyon Cd. No:14, Ereğli	3140965	4129013		9
+Vatan Bilgisayar Ereğli	Şht. Ömer Halisdemir Blv Yan Yolu No:45-2, Ereğli	3143312	4127304	33	9
+Grand Eregli Hotel	Devrim Blv. Hükümet Binası Karşısı No:17/d, Ereğli	3142256	4127948	4	9
+KDZ Eregli Ogretmenevi	Meydan Başı Caddesi 30A, Ereğli	3142456	4127779	4	9
+Diş Hekimi Eren Uslu	Nokta Sokak 1A, Keşan	2663160	4085258	6	9
+Eren Kültür ve Sanat Merkezi	1403. Sokak 2A, Buca	2718239	3836821	21	9
+Eremiz Isıtma Soğutma Ltd.Şti	6174. Sokak 9, Bornova	2721992	3843428		9
+Prof Dr Eren Ozek	Operatör Cemil Topuzlu Caddesi 30, Kadıköy	2905065	4097240	6	9
+Özel Eyüboğlu Erenköy Anaokulu	Dr. Neşet Usman Sk. No:1, Kadıköy	2906772	4097001	10	9
+Can Erenler Arsa Ofisi	Firuzköy Blv. No:79, Avcılar	2871208	4100069		9
+Erenler Düğün ve Yemek Organizasyonu	Gürbudak Sk. No:5, Selçuklu	3249417	3789280		9
+TEB Konya Ereğli Şubesi	Selçuklu Mah. Atatürk Cad. Necip Pala İş Hanı, No: 44/D, Ereğli	3405046	3751125	12	9
+KOMEK Ereğli Kurs Merkezi	Dr. Derviş Okay Sokak 20, Ereğli	3405403	3751167		9
+Ereğli Format Eğitim Kurumları	90165 Sokak No:1, Ereğli	3405217	3751432	10	9
+Eregli Zafer Egitim Kurumları	Kazım Karabekir Caddesi 74, Ereğli	3406219	3751886	10	9
+Ereğli Türkmen İlkokulu- Ortaokulu	Türkmen mahallesi, Eregli	3406861	3757674	10	9
+Kuaför İsmail Eren Dallı	Reşatbey Mh. Yunusbey Ap. K1 D2, Gazipaşa Blv, Seyhan	3532613	3699855	33	9
+Erenler Pasta Börek Cafe	A Block 217/D, 2. Vatan Cd, Yıldırım	2909645	4020740	33	9
+Havva Hanım Erenköy Kahvaltı	Şemsettin Günaltay Cd. No:232, Kadıköy	2907908	4097735	1	9
+Ozel Erenkoy Isik Anaokulu	Sinan Ercan Cd. No:19, Kadıköy	2908766	4097183	10	9
+Tarihi Sarıyer Börekçisi Erenköy	Erenköy Mah.Şemsettin Günaltay Cad.No:172/A, Kadıköy	2908301	4097296	33	9
+Pepa Boşnak Böreği Erenköy	Şemsettin Günaltay Cd. No: 168 D:170, Kadıköy	2908328	4097237	33	9
+Diyar Burma Tatlıcısı - Erenköy	Şemsettin Günaltay Cd. 153/A, Kadıköy	2908276	4097248	33	9
+VakıfBank Erenler-Sakarya Şubesi	Erenler Mahallesi Sakarya Caddesi No:308/Z3	3041475	4075015	12	9
+Op. Dr. Öznur Eren	Mehmet Akif Ersoy Cd. Enver Şükür İş Merkezi D:23/1-102, Serdivan	3036387	4077751	6	9
+Karadeniz Ereğli Devlet Hastanesi	Kaynarca Cd. No:309, Ereğli	3149213	4128142	5	9
+Kdz Ereğli Karakavuz Köyü	Kdz Ereğli Karakavuz Köyü, Karadenizereglisi	3166663	4113442	4	9
+Ereğli Mela Rossa Restaurant	Uzunkum Caddesi 15, Ereğli	3142549	4127397	1	9
+KDZ. Ereğli Telekom Müdürlüğü	Filtepe Sokak 11, Ereğli	3142731	4127457		9
+Ozel Eregli Surucu Kursu	Finansbank üstü, Aycity AVM Kat:2, Meydanbaşı Cd, Ereğli	3142399	4127818	10	9
+Vakıfbank Karadeniz Ereğli Şubesi	Kaneri Cad No: 3, Ereğli	3142096	4127995	12	9
+Büyük Anadolu Ereğli Hotel	Büyük Anadolu Ereğli oteli	3142389	4125299	4	9
+Ereylin Avm. Kahve Dükkanı	Ereylin Avm. Kahve Dükkanı, Ereğli	3143670	4127192	2	9
+Kdz Ereğli Doğa Koleji	Akmanoğlu Raşit Sk. No:94 D:1, Ereğli	3144755	4126855	10	9
+Eren Üniversitesi Hüsrevpaşa Yerleşkesi	Hüsrevpaşa Mahallesi, Bitlis	4213524	3843338	6	9
+Erenköy Ağız ve Diş Sağlığı Polikliniği	Şht. Üsteğmen Gökhan Korkut Cd No:14/A, Kepez	3067138	3692751	6	9
+Turkiye Is Bankasi Erefpasa Izmir Subesi	Eşrefpaşa Cd. No:292, Konak	2712822	3840764	12	9
+Salon damat Hamza Eren Kay	salon damat, Vezir Cd. No:7, Fatih	2893151	4101214	33	9
+Ziraat Bankası Ereğli/Konya Şubesi	Hacımutahir Mahallesi Atatürk Caddesi No: 61 42300 Ereğli Konya	3404954	3751173	12	9
+Eregli Devlet Hastanesi Anestezi Klinigi	Yurt Caddesi 1, Ereğli	3405706	3747142	6	9
+Ereğli İlçe Milli Eğitim Müdürlüğü	Atatürk Cd. No:18, Ereğli	3405550	3750776		9
+Ehli Antep ereğli Künefe & katmer	91662 Sokak No:3-A, Ereğli	3406335	3751758	33	9
+Ziraat Bankası Erenköy/İstanbul Şubesi	Erenköy Mahallesi Şemsettin Günaltay Caddesi No: 161 / B3 34738, İstanbul	2908212	4097339	12	9
+Ziraat Katilim Erenkoy Istanbul Subesi	Şemsettin Günaltay Cd. No: 213, Kadıköy	2907797	4097809	12	9
+Işık Lisesi-Fen Lisesi Erenköy	Sinan Ercan Caddesi 17, Kadıköy	2908632	4097326	10	9
+Ozel Erenler Sirin Surucu Kursu	Sakarya Cd No:238/2, Erenler	3041521	4075644	10	9
+Kdz Eregli Genclik Merkezi Kemer	Kemer, Ereğli	3141274	4130457		9
+Yapı Kredi - Ereğli Bulvar Şubesi	Müftü Mahallesi Amiral Çetinkaya Apatay Bulvari No:39 Zonguldak	3143229	4127350	12	9
+Kinay Eregli Isitme Cihazlari Merkezi	Nimet Hoca Sk. no:2/B, Ereğli	3142448	4127851	6	9
+Garanti BBVA Karadeniz Ereglisi Subesi	Yalı Cd. No: 2, Ereğli	3142080	4127986	12	9
+Karadeniz Eregli Ilce Emniyet Mudurlugu	İsmail Sidal Sokak 3, Ereğli	3142376	4127785	22	9
+Kdz Ereğli Meslek Yüksek Okulu	Hacı Eyüp Sk. 1 A, Ereğli	3148172	4126456		9
+Istanbul Erenkoy Ruh Ve Sinir Hastaliklari Hastanesi	Sinan Ercan Cd. No:23, Kadıköy	2908879	4097366	5	9
+Studio Kuaför Eltes güneşi Eren Temel	Ağaoğlu eltes güneşi sitesi, Baraj Yolu no:17 sosyal tesis D:3 No:2, Ümraniye	2917824	4100871	33	9
+Bülent'in Yeri Ereğli Yolu Üzeri/Akçakoca	Keskin Sokak 4, Akçakoca	3115412	4108637	1	9
+Eregli Demir Ve Celik Fabrikaları T A S	Ereğli	3142317	4127052	33	4
+Kdz. Ereğli Atatürk Şehirlerarası Otobüs Terminali	Sanayi Caddesi 5, Ereğli	3148767	4127482	30	9
+Kdz. Ereğli Ağız ve Diş Sağlığı Merkezi	Kaynarca Cd. No:299, Ereğli	3149179	4127942	6	9
+Konya Eregli Pmyo Polis Meslek Yuksek Okulu	"Yurt Sok, No: 15", Ereğli	3404219	3747153	10	9
+Necmettin Erbakan Universitesi Konya Eregli Kemal Akman Meslek Yuksekokulu	Toros, Üniversite Cd. No:6, Ereğli	3405775	3746710	11	9
+Ereklam	23 Nisan Cd. No:8, Tire	2773772	3808992		9
+Eren Hotel	Turan Güneş Caddesi 110, İzmit	2994140	4076855	4	9
+Eren Tesbihçilik	142. Cadde 18A, Akdeniz	3464670	3682404	33	9
+Erenler Cemevi	Okurlar Cd. No:11, Esenyurt	2869585	4101788	9	9
+Erenler Cemevi	k.maraserenlerdernegi@hotmail.com, 43012. Sk. No: 12 /A, Onikişubat	3692052	3759492		9
+Eren elektronik	Yeni Sanayi Cd. No:109, Selçuklu	3249319	3789755	33	9
+Eren Kırtasiye	Gazi Osman Paşa Cd. 30-32/b, Kapaklı	2797367	4132257	33	9
+Eren Müzik	Abdül Ezel Paşa Cd. No:37, Konya	3248739	3787247		9
+Erenler Cami	Lojman Sk. No:2, Pendik	2926672	4086973	8	9
+Erenler Cami	Yeşilay Sk, Darıca	2941058	4078001	8	9
+Eren restorant	Ahmetcik Caddesi 23, Çivril	2975487	3829781	1	9
+Ereğli Belediyesi	Anıt Caddesi 54, Ereğli	3404632	3751775		9
+Erem Akademi	85112. Sk. No:51, 01170, Çukurova	3525329	3703907	10	4
+ErengÜL TurİZm	Entek Otomasyon Ürünleri Gebze, Begonya Sokak 2, Çayırova	2938051	4085834		9
+Dozze ErenkÖY	Hatboyu Sk. No:40, Kadıköy	2907704	4097099	2	9
+Erenköşk Anaokulu	13, Bahçeli Sk, Kadıköy	2908248	4097775	10	9
+Erenler Sofrasi	Atatürk Cad. Tecer İş Merkezi No:5, Sivas	3702077	3974887	1	9
+Eren Börek	İnönü Caddesi 20, Maltepe	2913639	4092387	1	9
+Erem Group	16. Sk. No:23, Ataşehir	2916949	4098793		4
+Eren Cami	Cengiz Topel Cd. No:2, İzmit	2993871	4076487	8	9
+Ereğli Shipyard	Çengelburnu, Gülüç, Ereğli	3140266	4123454		9
+Erentürk Bilgisayar	Büyükkütah Mahallesi Cumhuriyet Caddersi, KADI CAMİ KARŞISI No:35/C, Kilis	3711558	3671669	33	9
+Erenler Süpermaket	Tokat	3655249	4029734	17	4
+Op.Dr. Mustafa EREN	Mehmet Erden, Kemal Seyfettin Elgin Blv. No:32 Apt. D:6, Marmaris	2825962	3684843		9
+Eren Çiftliği Düğün	2205. Sokak 32, Buca	2728006	3831162		9
+Eren Kardeşler Pastanesi	Yeşillik Cd. 2/D, Konak	2713004	3840176	33	9
+Bursa Eren Turizm	Ahmet Taner Kışlalı Bulvarı 331.Sk. F/B No:2 D:1, Nilüfer	2891549	4022197		9
+Erenköy Sahil Sitesi	Dr. Abdul Kadir Noyan Sok, Kadıköy	2907067	4096334		9
+Mood Coffee - Erenköy	Ethemefendi Cad. No:58, Kadıköy	2907437	4097256	2	9
+Ereğli Bilgisayar Tamircisi	İzleme Sk, Marmaraereğlisi	2794848	4097028	33	9
+Eren Bilişim Teknolojileri	Edirne Cd. NO:52/B, Lüleburgaz	2734938	4140857	33	9
+Eren Endüstri Rulman	Barbaros Caddesi 65A, Çerkezköy	2798509	4128724		9
+Ismail Erez Ilkokulu	O-1, Safa Sk. No:1, Kağıthane	2897643	4108895	10	9
+Ereser Reklam Ajansı	Havzan Mahallesi Merasim Sokak Dinekli Apt. No:11, Meram	3247019	3786756		9
+Eren Sürücü Kursu	Yazır Mh. Sultan Cd. Reyhan İş Merkezi, No: 34/413, Selçuklu	3250922	3795773	10	9
+Erenköy Sağlık Kabini	Yeni Sille Cd. No:140D, Selçuklu	3245702	3790878		9
+Erenköy Merkez Cami	Kırbaşı Cd. No:38, Odunpazarı	3054930	3975671	8	9
+Tekbirkoç Beko Ereğli	90555. Sokak 4A, Ereğli	3404756	3751310	33	9
+PARK SİTE/EREĞLİ	SÜMER MAH. RASİM EREL CAD. ECZACI SAMİ SOK. NO: 3 000000 EREĞLİ/KONYA	3404970	3750753	13	9
+PASTACIMM konya eregli	Yunus Emre Myd, Ereğli	3405279	3750905	33	9
+Yıldız Otomotiv Ereğli	Ziya Gökalp Mah. Şehit Ömer Halis Demir Cad. Otogalericiler Sitesi, Ereğli	3407061	3752584	33	9
+Vizyon Otocam Ereğli	91447 sokak no:17, Ereğli	3407579	3752785		9
+Erenköy Villaları, Kayseri	Erenköy Mah. Meteoroloji Cad, Melikgazi	3550283	3867834		9
+Erenkoy Sehitler Ilkokulu	Nurettin Ali Berkol Sokağı No:24, Kadıköy	2907544	4096579	10	9
+Erenköy Profiterol ve Ekler	Sinan Ercan Cd. No:37, Kadıköy	2909142	4097271	2	9
+By Boşnak Börekçisi Erenler	Atatürk Bulvarı 85, Erenler	3038891	4074034	1	9
+Erenler Atatürk Stadyumu	65. Sk. No:25, Erenler	3041877	4075066	24	4
+Erenler Merkez Cami	Erenler	3040763	4075659	8	4
+Erenler Düğün Salonu	Erenler	3041220	4076322		4
+Medicalpark Eregli Hastanesi	Erdemir Cd. No:52 Z-01, Ereğli	3143057	4127565		9
+Ereğli Athletic Club	No:15, Uzunkum Cd. No:1, Ereğli	3142522	4127413	24	9
+Karadeniz Ereğli Müzesi	Yalı Cd. No:96, Ereğli	3141666	4128206	21	9
+Erektaş kargo erbaa	Spor Cd. 47/49, Erbaa	3657420	4067234		9
+Eren Camasir Dunyasi	Eren Toptan, 47014. Cd. No:10, Şahinbey	3740785	3705476	33	9
+Piraziz Eren Mahallesi	Piraziz Eren Mahallesi, Gülyalı	3811670	4095587	33	9
+Erenoğlu düğün salonu	Bahçıvan, Küçük Cami Sk. No:36, 65130 Van Merkez, İpekyolu	4339139	3850112		9
+Fzt Gül Eren Buya	Burhanettin Onat Caddesi 69B, Muratpaşa	3071827	3688043		9
+Erenler İnşaat Emlak Otomotiv	6518. Sk. 5/1, Kepez	3071382	3692767		4
+Eren Yiğit Gentlemen's Barber	Yıldız Konakları, Şht. Rüştü Ökeler Cd. No:27 B Blok, Süleymanpaşa	2755207	4098473	33	9
+Ereğli Umut Özel Eğitim	Yaren Sokak 52, Marmaraereğlisi	2795297	4097638	10	9
+Eren Tasdelen REES Gayrimenkul	Şafak Sk. No:1-3 Kat:2, Şişli	2899035	4105181		9
+Konya Ereğli Devlet Hastanesi	Şehit Metin Düzgün Caddesi 1A, Ereğli	3404409	3746946	5	9
+Konya Ereğli kokoreççi engin	Akbel Süt, Konya Ereğli Caddesi 2061	3406661	3752722	1	9
+Eren 2 Erkek Kuaförü	1865. Sk. Anıt İş Merkezi D:5/D, Yenimahalle	3271696	3996747	33	9
+Erenler Halk Eğitimi Merkezi	Sakarya Caddesi 172, Erenler	3041197	4076394	10	9
+Kdz Eregli Sakallar Koyu	Zonguldak K.D.Z Ereğli Sakallar Köyü	3182521	4122604	4	9
+Kaya Çiftliği Ereğli Şube	MÜFTÜ MAH, MEYDANBAŞI CAD, UNPAZARI SOK NO:15, Ereğli	3142326	4127928		9
+TEB Karadeniz Eregli Subesi	Yalı Cd. No:36, Ereğli	3141932	4128061	12	9
+EreĞLİ Yelken Spor KulÜBÜ	37, Atatürk Blv, Ereğli	3141126	4128639		9
+Kdz. Ereğli Kavaklık Ilkokulu	Akmanoğlu Raşit Sk, Ereğli	3144480	4126902	10	9
+Tepeoren koyu Kdz Eregli	Tepeören köyü / Kdz Ereğli	3163146	4138015	4	9
+Eren Baba Pide Salonu	kadı zade mah Cumhuriyet Cad. Saat Kule Meydanı No:11, Bayburt	4022749	4026068	1	9
+Fethiye Eren Dağı Kar Şerbeti	Süleyman Demirel Blv, Fethiye	2915492	3663365	1	9
+Ilker Eren Çevik Anadolu Lisesi	ilker eren çevik anadolu lisesi, Silifke	3394794	3639182	10	9
+GALİP PAŞA CAMİİ -1899 - Erenköy	Bağdat Caddesi 324, Kadıköy	2906912	4096627	8	9
+Dondurmacı Yaşar Usta Erenköy Şubesi	Network, Bağdat Caddesi 328, Kadıköy	2907273	4096449	33	9
+Beşiktaş JK Erenköy Spor Okulları	Ömerpaşa Sok. No:82, Kadıköy	2907265	4097772	10	9
+Erenköy Mehmet Sait Aydoslu Ortaokulu	Bilim Sk. No:13, Kadıköy	2907497	4096516	10	9
+Erenköy Physical Therapy and Rehabilitation Hospital	Ressam Salih Erimez Cad No:21, Kadıköy	2906620	4098515	5	9
+Ereğli Aris Istanbul Güzellik Merkezi	Hacı Mütahir Mah. Üçgöz Cad. Latif Dirik İş Merkezi Kat:2, Ereğli	3404865	3751271	33	9
+Konya Eregli Halk Egitimi Merkezi	Köroğlu Sk. No:10, Ereğli	3405973	3750963	10	9
+Kocasinan Ahmet Eren Anadolu Lisesi	Abdullah Gül Ünv. Sk, Kocasinan	3547976	3873715	10	9
+Erenler Mesleki ve Teknik Anadolu Lisesi	Arkaltı Cd. NO:21, Orhangazi	2931003	4049701	10	9
+Computest Sakarya Oto Ekspertiz - Erenler	Köfteci Yusuf Yanı, Erenler Mahallesi 1193. Sokak No:47 Meydan 54	3041059	4074078	27	9
+Ereğli Birey Özel Öğretim Kursu	İbrahim Efe Caddesi 32C, Ereğli	3142798	4127406	11	9
+Ada iletişim - Ali Ulvi EREN	Hürriyet (Meydan) Cad No:6, Nurdağı	3692464	3717365	33	9
+Zonguldak Eren Enerji Termik Santrali	Bakacak Sok No:1 Çatalağzı, Kilimli	3190994	4151531	33	9
+Süleymanpaşa Belediyesi Ahmet Erensoy Gençlik Merkezi	Namık Kemal Caddesi 1, Süleymanpaşa	2757684	4099054		9
+Eren Keser Ağız ve Diş Sağlığı Muayenesi	Hürriyet Blv. No : 11/A, Beylikdüzü	2866269	4100577	6	9
+Gaziantep Eren Kebap Lahmacun ve Pide Salonu	Ahmet Pembegüllü Blv. 1A, Gebze	2943415	4079206	1	9
+Naneli Tantuni - Kadıköy Erenköy Tantuni & Dürüm	Erenköy İstasyon Cd. No:8, Kadıköy	2907724	4097157	1	9
+Arabica Coffee House Karadeniz Ereğli Şubesi	Şht. Ömer Halisdemir Blv No:8, Ereğli	3142928	4127532	2	9
+Zonguldak Ereğli Erdemir Güzel Sanatlar Lisesi	Ereğli	3142013	4124448	10	4
+Özel Ereğli Yaşam Özel Eğitim ve Rehabilitasyon Merkezi	Türbe Cd. No:19, Ereğli	3405537	3750237	6	9
+Özel Erenköy Amerikan Kültür Yabancı Dil Kursu	Şemsettin Günaltay Cd. No:109, Kadıköy	2908654	4096678	10	9
+KDZ. Ereğli Yeni Yaşam Özel Eğitim Merkezi	Kolsuzoğlu Sokak 20, Ereğli	3147420	4126992	11	9
+Sehit Buyukelci Ismail Erez Mesleki ve Teknik Anadolu Lisesi	Gökhan Sokağı No:8, Bayrampaşa	2888621	4107104	10	9
+Fizyoterapist Özge Güleç-Heal Up G-Therapy Erenköy	Ferit Bey Sk. Avrupa Plaza 1-3 Kat:3 Daire:7, Kadıköy	2907891	4097755		9
+Yüce Erek Türk Dünyası Fikir Kültür Araştırma Dergisi Yayınevi Sahaf	Bayındır-1 Sk. 27/3, Çankaya	3285738	3992159	33	9
+Erenimspor	Selimiye Mahallesi İnönü Caddesi, Külliyesi Çarşı İçi No:8/9, Karapınar	3354736	3771542	33	9
+Erendira Hotel	Kemalpaşa Cd. No:25, Çeşme	2637379	3828489	4	9
+Erenleraltı Parkı	Ezine	2633561	3978148	20	3
+EREN İletişim	Gazipaşa Caddesi 33, İncirliova	2772292	3785166	33	9
+Erem Teknoloji	Mevlana Cd. No:64, Muratpaşa	3071540	3689425	33	9
+Erenler Camii	2. Kanal Cd. No:32, Osmangazi	2904781	4020438	8	9
+Erenköy Kidsaloud	Kantarcı Rıza Sokak 26, Kadıköy	2907421	4096746	10	9
+Eren Mobilya	Uzun 3. Sk. No:10, İpekyolu	4339248	3849707	33	9
+Enis Erengül	2. Kısım Mahallesi Avni Akyol Bulvarı 3/8 Loca Çarşı-Bahçeşehir/, Başakşehir	2868574	4107016	33	9
+Erenoğlu Lokantası	Kurtuluş Cd, Alpu	3095968	3976788	1	9
+Eren Kokorec	Taşoluk Köyü İç Yolu, Sinanpaşa	3035604	3859716	1	9
+Eregli Adliyesi	Otogar yanı, Ereğli	3403800	3752444		9
+Ereğli Optik	Yukarı Çarşı No:45, Ereğli	3142229	4127950	33	9
+Eredem Dondurmaları	İnönü Cd. No:87, Ereğli	3405568	3750716	33	9
+Klinik Erenköy	Gürsoylu Sokağı NO:32-34/40, Kadıköy	2908519	4097473	6	9
+Eren Akvaryum	Adnan Menderes Blv. No:111 /B, İzmit	2995427	4077196	33	9
+Erenler Belediyesi	Sakarbaba Cd. no:28, Erenler	3040439	4075846		9
+Erek Optik	Ali Haydar Öner Cd No:46, Erbaa	3656907	4067204	33	9
+Eşraf Erenköy Restoran	Erenköy merkez mevkii 18 Mart Sokak No.42 Çanakkale Merkez, 18 Mart	2633403	4001442	1	9
+Eren Emlak Danışmanlığı	Cumhuriyet Cd. No:41/3, Fethiye	2913325	3657188		9
+Erendiz Garden Hotel	263. Sk. No:5, Kemer	3053844	3659224	4	3
+Ali Erentürk İlkokulu	11. Sk. No:6, Konak	2707233	3839531	10	3
+Eren Optik Lens	Gürz Sk. No:46, Selçuklu	3249660	3789317	33	9
+Sevinc Eren Kuafor	ÇAKAR AP, 373. Sk. No:2 D:1, Aliağa	2696905	3879899	33	9
+Eren Bilgisayar ve Bilişim	Noter, CUMHURİYET MEYDANI ŞENLER İŞ MERKEZİ K:1 D:120 (Beyoğlu, Edremit	2702067	3959385		9
+Eren Banaz Otel	Milli egemenlik cad no:42, Banaz	2975099	3873861	4	9
+Erenoğlu İnci Restorant	438. Sk. No:39, Çivril	2975416	3829718		3
+Ereglikapi Mahallesi Muhtarligi	Aksaray	3402624	3836147		3
+Gül Eren Tekstil	1. Mercan Sk, Yıldırım	2908777	4019300	33	9
+Eren Kır Bahçesi	14. Metal Sk no:4, İnegöl	2951383	4009401		9
+Erel Dil Kursu	Cami Mah. İstasyon Cad. Eker İş Merkezi 106/3134 Kat:4, 34940, 34940, Tuzla	2930978	4082170	10	9
+Erenköy Tren Istasyonu	Kadıköy	2907710	4097155	30	3
+Erengazi Sürücü Kursu	Prof. Dr. Necmettin Erbakan Cd 48-1 B, Ataşehir	2911986	4097340	10	9
+T.C. Erenler Kaymakamlığı	Sakarya Caddesi 369, Erenler	3041525	4074589		9
+DenizBank ERENLER ATM	Sakarya Caddesi 274, Erenler	3041502	4075430		9
+Eren Grup Enerji	İvedik Caddesi 1, Yenimahalle	3276817	4002037	33	9
+Eregez - Gürpınar- Mahallesi	çankırı şabanözü gürpınar mahallesi	3330261	4051377	4	9
+green erek otel	Erek Caddesi, Tayyip Erdoğan Bulvarı, Erbaa	3655293	4068159	4	9
+Eren Av Bayii	Küçükminare Mahallesi Saitpaşa(Dikilitaş)Cad. Kangal İş Hanı No:26, Sivas	3702244	3975024	33	9
+Eren Auto Sivas	Gültepe Mah. Galericiler Cad. Galericiler Sit. No:5/2H Sivas/Merkez	3698687	3972066	33	9
+Erenler Kur'an Kursu		3994561	4074987	9	3
+Bitlis Eren University	Beş Minare Mah., Rahva Yerleşkesi, Tatvan	4216338	3847875	11	9
+Uzm. Dr. Elif Eren	Fener Mah. Falez Cad. Bulvar, Lara 27/C, Muratpaşa	3075560	3685860	6	9
+Can Erenler & İnşaat Emlak	Yunus Cd. no:3/A, Didim	2727408	3735506		9
+Eren Şahin Eronat Ortaokulu	6528 sk No 1, Karşıyaka	2707781	3848000	10	3
+Erenler Aile Saglıgı Merkezi	Malkara	2689013	4089630	6	3
+Eren emlak ofisi izmir	Yeşillik Cd. No:26, Konak	2713060	3839960		9
+Erenler Aile Çay Bahçesi	Bursa Orhaneli Yolu	2889548	4004473	1	9
+Erenkoy Zeki Altindag Ortaokulu	İkmal Sokak 7, Selçuklu	3246798	3791236	10	9
+Simit Teknesi Konya Ereğli	Atatürk CD no.128/b, Ereğli	3404712	3751711	33	9
+KONYA Ereğli kaplan taksi	Halkbank çimen et maydanoz döner karşısı Akdeniz manav yanı, Atatürk, Ereğli	3404784	3751322		9
+Eren Durmuş Kuyumculuk ve Mücevherat	Anafartalar Cd No:38, Altındağ	3285915	3993917	33	9
+Doç. Dr. Eren Taştan	Halıcı Sokak 2, Çankaya	3286490	3989833	6	9
+Erenköy Halk Eğitim Merkezi	Kadıköy	2907739	4097199		3
+Yapı Kredi - Erenköy Şubesi	Erenköy Mahallesi Ethem Efendi Caddesi No:93 Kadıköy/İst. İstanbul	2907537	4097474	12	9
+Agahoğlu Mantı Evi Erenköy	Ethemefendi Cad. No: 101 / C, Kadıköy	2907565	4097570	1	9
+UAO Erenköy Aikido Okulu	Fehmi Ekşioğlu Ortaokulu, Ethemefendi Cad. No:88, Kadıköy	2907607	4097515		9
+Santral Coffee House Erenköy	Şemsettin Günaltay Cd. No:179, Kadıköy	2907999	4097530	2	9
+Erenler Aykut Ekmek Pasta	1206. Sokak, Erenler	3040565	4074923	33	9
+Yapi Kredi - Erenler Subesi	Murat Soğancıoğlu Cd No:1A, Erenler	3041462	4074892	12	9
+Colombia Coffee Zonguldak Ereğli	Erdemir Cd. No:54 C, Ereğli	3143086	4127550	2	9
+Kuveyt Türk Ereğli Şubesi	Uzun Çarşı Sk. No: 22, Ereğli	3142182	4127987	12	9
+Şirin Ereğli Balık Evi	Balıkçı Barınağı Sk. No:44, Ereğli	3141191	4128290	1	9
+Prof. Dr. Tamer Erel Muayenehanesi	Güzel Bahçe Sok. No:33 Kat:3, Daire:10, Şişli	2899513	4105382	6	9
+Konya Ereğli Cumhuriyet Anadolu Lisesi	92563. Sokak 10, Ereğli	3252680	3800686	10	9
+Göksu Kır Düğün Salonu Ereğli	Yeni Hastane Yolu Üzeri Arpacı Mandıra Kavsağı 800 metre ilerisi, Ereğli	3404741	3751548		9
+Göksu Kır Düğün Salonu Ereğli	Yeni Hastane Yolu Üzeri Arpacı Mandıra Kavsağı 800 metre ilerisi, Ereğli	3404869	3750405		9
+Başarı İlkokul Kurs Merkezi Ereğli	Hacı Mütahir Mah. Üçgöz Cad. Pelin Apt, No:51/G, Ereğli	3404602	3750976	10	9
+Özel Ereğli Büyük Zafer Ortaokulu	Kazım Karabekir Cd, Ereğli	3406220	3751888	10	9
+Mehmet Ali Eren İlköğretim Okulu	2311. Sk. No:4, Kırıkkale	3353667	3983359	10	3
+Istanbul Pendik Ozel Eren Anaokulu	Akdeniz Cd. No:31, Pendik	2925690	4087787	10	9
+Isık Okulları Erenkoy Gunes Kampusu	Sinan Ercan Caddesi 17, Kadıköy	2908607	4097347	10	9
+Karadeniz Ereğli Ticaret ve Sanayi Odası	Meydanbaşı Cd. No:62, Ereğli	3142487	4127625		9
+Eren Enerji Zetes2 İdari Ofis	Kilimli	3188722	4150201		3
+Sehid Eren Bulbul Kabri Serifi	Trabzon	3954840	4076910		3
+Nurullah Eren Anadolu Öğretmen Lisesi	Bitlis Tatvan Yolu 13000 Merkez Bitlis	4215306	3846413	10	9
+Sehit Cavus Haydar Arda Erertingi Ortaokulu	Atatürk Mah., Sokak 1611 D:41, Torbalı	2737192	3814914	10	9
+Ziraat Bankası Marmara Ereğlisi/Tekirdağ Şubesi	Bahçelievler Mahallesi Yeşim Sokak No: 2 / 2 59740 Marmaraereğlisi, Tekirdağ	2794923	4097144	12	9
+Sema Eren Serbest Muhasebeci Mali Müşavir	Fahrettin Kerim Gökay Cd Yonca Apt No:259 Kat:3 Daire:8, Kadıköy	2907254	4098095		9
+Kdz. Ereğli Arçelik Beko Yetkili Servisi	No:33, Şht. Rıdvan Sk, Ereğli	3142508	4128069	33	9
+Tavuk Dünyası Zonguldak Ereylin Alışveriş Merkezi	Müftü Mahallesi Erdemir Caddesi No:160, Zonguldak	3143676	4127214	33	9
+Ereğli Borsa İstanbul Atatürk Anadolu Lisesi	1 Nolu Kayalık Sk. No:67, 67300, Ereğli	3147495	4126265	10	9
+HASEV Concept Karaca AVM Kdz. Ereğli	Erdemir Caddesi 65A, Ereğli	3178478	4145080	2	9
+Erenköy Fizik Tedavi ve Rehabilitasyon Hastanesi Ünalan Poliklinigi	Ressam Salih Erimez Cad No:21, Kadıköy	2906480	4098494	5	9
+Özel Ereğli Hacettepe Özel Eğitim Ve Rehabilitasyon Merkezi	91105. Sokak 12, Ereğli	3404828	3751986	11	9
+EREN nefis tereyağlı Su Böreği ve ıspanaklı pide	84282. Sokak 7A, Çukurova	3527237	3699811	1	9
+EREN nefis tereyağlı Su Böreği ve ıspanaklı pide	84282. Sokak 7A, Çukurova	3526873	3705007	1	9
+Kdz. Ereğli İbrahim Süheyla İzmirli Fen Lisesi	Dr. Nefi Eraslan Cd. No:117, Ereğli	3141179	4130244	10	9
+Özel klinik ereğli ağız ve diş sağlığı polikliniği	Süheyla Erel Sokak 9, Ereğli	3142442	4127742	6	9
+Erekehliyet	Erek Caddesi 36A, Erbaa	3656974	4067333	10	9
+Op.Dr.Ünal Eren	Yalı Apart, İbrahim Zağar Caddesi Koca Sinan Mahallesi, Cami Karşısı, Edirne	2659959	4165361		9
+Erenköy Evleri	Konyaaltı	3063089	3689771	4	3
+Eren Optik	Kuş Sk. Lilyum Evleri No:2/B, Kütahya	2999328	3941639	33	9
+Eren Ticaret	İstoç 1. Cadde 11, Bağcılar	2885926	4103445	17	9
+Erenler Gayrimenkul	2022. Sk. 15/ B, Edremit	2694443	3957363		3
+Eren Vinc	Gümüşler Blv, Merkezefendi	2906761	3781295		9
+Eren Mobilya	34, Dolantı Sk. Siteler, Altındağ	3290384	3995957	33	9
+Erenler Kuyumculuk	Karadeniz Sk. No:4/3, Küçükçekmece	2879648	4099207	33	9
+Eren spot	Halk Cd. no31/b, Pamukkale	2909026	3778315	33	9
+Erenler Cami	4834. Sk, Isparta	3050678	3781752	8	3
+Erel Elektronik	Dr. Ziya Erbay Sokak 16/c, Çınarcık	2911579	4064518		9
+Erensoy Market	Sultan Beyazıt Cd. No:63, Kartepe	3014926	4073502	17	9
+Erel Iletisim	Mustafa Kemal Paşa Cd. no:116/A, Amasya	3582456	4064984	33	9
+Erenkaya İnşaat	Ankara karayolu üzeri no 175, İzmit	2995836	4076315		9
+Erek Otomotiv	Gazi Blv. No:49, Erbaa	3657223	4067727	33	9
+Erenköy Mahallesi Muhtarlığı	4854. Sk. No:21, Kepez	3066942	3692992		3
+Butik Eren Otel	6213. Sokak, Menderes	2701039	3806052	4	9
+EREZ Yapı Gayrimenkul	2014. Sk. 36/A, Efeler	2784334	3784361		3
+Doç.Dr.Umut Eren Erdoğdu	52. Sokak 12, Nilüfer	2898143	4021026	6	9
+Eren Diş Deposu AŞ	Hüseyinağa Hamalbaşı Caddesi, Dudu Odaları Sokak D:1, Beyoğlu	2898389	4103447		9
+Nezahat Eren Anaokulu	Eyüpsultan	2889093	4117651	10	3
+Eren Av Spor	Beyşehir Cd. No:104/j, Selçuklu	3245652	3787966	33	9
+Erenköy Ulu Camii	Tosun Sokak 25, Odunpazarı	3055296	3975390	8	9
+Ereğli Fen Lisesi	EREĞLİ-KONYA YENİ TOKİ ALTI	3404741	3751548	10	9
+Tugrul Cicek Eregli	Rasim Erel Caddesi 24, Ereğli	3404926	3750825	33	9
+Ereğli Yükseliş Koleji	94468. Sokak, Ereğli	3405613	3746039	10	9
+Busem Pilates Eregli	Kazancı mah 90310 sk Bülbül Park ap (Ereğli lisesi arkası)	3405442	3750937	24	9
+Ereğli Simya Koleji	Talatpaşa mahallesi 91662. sokak, Ereğli	3405956	3751655	10	9
+Karabıyıklar Hurdacılık ereğli	Ereğli	3407467	3752591		9
+Erenköy World Gym	Fahrettin Kerim Gökay Caddesi 286D, Kadıköy	2907670	4097955	24	9
+Kaşıbeyaz Baklava Erenköy	Atatürk Caddesi 36B, Kadıköy	2908222	4098113	2	9
+Erenköy Dans Akademi	Bayar Cd. No:97 kat 4 daire 9, Kadıköy	2909887	4097129		9
+Kamil Eren Academy	Dörtler Sok, Maltepe	2913436	4094012		9
+Mehmet Mosque Erensoy	Trafo Çk. 4/6, Maltepe	2915417	4095865	8	9
+Eryaman Erenkoy Villaları	1716. Sokak, Etimesgut	3260580	3999306	4	9
+Erenler İlçe Müftülüğü	2097. Sk. No: 2/1, Erenler	3041548	4074378		3
+Eren Grup Enerji	İvedik Caddesi 1, Yenimahalle	3277868	4001108	33	9
+Kuafor Eren Keskin	Şenyurt 4. Sk. 21/A, Çorum	3496800	4054957	33	9
+Rüstem Eren Parkı	Cemilbey Cd. No:48, Çorum	3495139	4053453	20	9
+Ereğli Orduevleri Müdürlüğü	Kavakdibi Cad, Ereğli	3140999	4128831	1	9
+Kızılcapınar Ereğli Zonguldak	Kızılcapınar Köyü 1-2 Devrek Ereğli Yolu, Zonguldak	3161718	4123247	17	9
+Ereğli Merkez Işhanı	İlhami Soysal Caddesi Müftü Mahallesi Şehi̇t Er Asım Çömeten Sokak, Ereğli	3143637	4127046		9
+Kdz. Ereğli Otogar	Ereğli	3148758	4127489	30	3
+Tokat Erenler Mahallesi	Tokat	3654065	4031537	4	3
+Eren Kaya KuafÖR	Akkent millet caminin giriş kapısının karşısı Eren Kaya Kuaför, Şahinbey	3736678	3701836	33	9
+Erenbirlik Baked Goods	Recep Tayyip Erdoğan Blv, Bayburt	4023153	4024861	33	9
+Eren İnşaat Satış Ofisi	Cumhuriyet, Cezaevi Yolu, No:12, Eren Evler Sitesi, Uzunköprü	2667807	4125278		9
+Gümüldür Hasan Eren İlkokulu	İzmir Cd. Pk:35480, Menderes	2701702	3807588	10	9
+Erenköy Pera Deluxe Perde	Ethemefendi Cad. No:51/B, Kadıköy	2907362	4097203	33	9
+Konya Eregli Sumer Ortaokulu	Gwangjin Caddesi, Ereğli	3405060	3750399	10	9
+Vetplus Veteriner Kliniği Ereğli	Tura apartmanı, Alparslan Türkeş caddesi 79/A, Ereğli	3404495	3749063	33	9
+Ereğli İlçe Emniyet Müdürlüğü	Meydanbaşı Cd. No:33, Ereğli	3405534	3751816	22	9
+Ziya Eren Eğitim Fakültesi	Talas	3553852	3870485		3
+Eren Öztaş Batıkent Boks	Batikent, Yenimahalle	3272198	3996400	24	9
+Eren Öztaş Batıkent Boks	Batikent, Yenimahalle	3273896	3995990	24	9
+Erenay Center Güzellik Merkezleri	Strazburg Caddesi 26, Çankaya	3285066	3992772	33	9
+Erenler Camii Genclik Merkezi	Fevzi Çakmak Mahallesi Yeşilay Sokak, Darıca	2938963	4075932		9
+Re/max City Erenköy	Şemsettin Günaltay Cd. No:213 Kat:1, Kadıköy	2907796	4097808		9
+Erenler Rehberlik ve Araştırma Merkezi	Sakarya Caddesi No:371/2 Erenler Caddesi Yeni Mahalle	3041632	4074570	10	9
+Muzipo Kids Zonguldak Ereğli	Şehit Güven Keskin Sokak 8/b, Ereğli	3140575	4129194	24	9
+Eminevim Karadeniz Ereğli Şube	Erdemir Cd. No: 117B, Ereğli	3143196	4127548		9
+Yuvam Emlak Karadeniz Ereğli	Abdi İpekçi Caddesi 6, Ereğli	3142869	4127560		9
+Ereğli İlçe Nüfus Müdürlüğü	Bağlık Mahallesi Tacettin Halatçı Sokak No2 Kat4 Kdz, Hacı Eşref Sk., Ereğli	3142352	4127766	22	9
+T.C. Kdz Ereğli Kaymakamlığı	Tacettin Halatçı Sokak 2, Ereğli	3142395	4128099		9
+Kdz Ereğli Beyçayır Stadında	Beyçayır, Ereğli	3142393	4128332	24	9
+Kdz. Ereğli Duru Yapı	Kdz Ereğli/ Zonguldak	3147063	4126630		9
+Kdz. Eregli High School	Alemdar Cd. No:6, Ereğli	3144255	4127032	10	9
+Eren Üniversitesi Teknik Bilimler	Hüsrevpasa Mah, Bitlis	4213884	3843432	11	9
+ÖZEL EREN Sürücü KURSU	Beş Minare Mah. Ahmet Eren Bul. 334/8 Eren Üniversitesi Karşısı, Bitlis	4214088	3844268	10	9
+Gelibolu Saroz Erenler Tatil Sitesi	Erenler Tatil Köyü, Gelibolu	2671966	4052185	4	9
+Aras Kargo Marmara Ereğlisi Şubesi	Cedit Ali Paşa Mahallesi Dostlar Sokak No: 18/1, Tekirdağ	2795350	4097300		9
+Modern Eregli Psikoteknik Degerlendirme Merkezi	Atatürk Cad Tuna Apt No:146/A, Ereğli	3404680	3752015		9
+Konya Eregli Atlas Harita Muhendislik	Nakışçı Sk. Özgür İş Hanı Kat:2, No:4, Ereğli	3404694	3751162		9
+Ereğli YETİŞ Baymak Yetkili Servisi	Otel Sürmeli, Kaymakam Nail Memik Caddesi 2, Ereğli	3405054	3751269	33	9
+Eregli Bakım Ve Rehabilitasyon Merkezi Mudurlugu	Yurt Caddesi 23, Ereğli	3405231	3747221		9
+Pilot Garage Ereğli Oto Ekspertiz	Ziya Gökalp mahallesi .şehit ömer Halisdemir caddesi, 91433 sokak, Ereğli	3406887	3752559	27	9
+Ereğli İlçe Tarım ve Orman Müdürlüğü	91278. Sokak No: 17, Ereğli	3405539	3752958		9
+KDZ. Ereğli Orman İşletme Müdürlüğü	Ereğli	3142122	4127644		3

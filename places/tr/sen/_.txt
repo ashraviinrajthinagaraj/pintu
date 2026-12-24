@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_59_81 3_72_75 3_53_76 3_52_80 3_54_76 3_78_82 3_57_73 3_64_74 3_67_72 3_56_75 3_60_79 3_55_82 3_69_77 3_55_74 3_57_82 3_51_80 3_53_79 3_55_75 3_72_82 3_54_77 3_69_73 3_55_77 3_57_81 3_54_83 3_53_78 3_65_82 3_52_79 3_52_81 3_53_81 3_58_75 3_65_76 3_53_83 3_53_82 3_65_79 3_70_73 3_77_74 3_56_73 3_55_73 3_59_73 3_61_73 3_58_73 3_59_78 3_64_82 3_58_80 3_72_74 3_60_81 3_65_80 3_57_80 3_58_72 3_60_72 3_68_76 3_61_81 3_62_73 3_63_82 3_65_75 3_58_81 3_73_75 3_62_81 3_75_81 3_55_76 3_63_73 3_79_74 3_64_72 3_72_73 3_56_77 3_59_77 3_73_82 3_64_73 3_66_72 3_68_72 3_66_73 3_68_73 3_54_82 3_58_82 3_61_79 3_82_79 3_54_74 3_54_75 3_58_76 3_54_81 3_54_73 3_54_79 3_76_81 3_55_79 3_61_77 3_70_77 3_82_75 3_54_78 3_54_80 3_67_79 3_67_77 3_55_78 3_56_74 3_78_80 3_55_80 3_73_74 3_56_76 3_57_76 3_58_79 3_57_77 3_64_83 3_78_79 3_86_81 3_72_72 3_57_78 3_61_74 3_56_78 3_77_81 3_56_79 3_56_80 3_55_81 3_57_74 3_57_75 3_61_82 3_75_82 3_56_82 3_55_83 3_59_80 3_81_82 3_69_81 3_60_74 3_60_78 3_79_81 3_59_74 3_60_75 3_63_75 3_63_74 3_64_75 3_70_74 3_61_75 3_62_82 3_58_77 3_60_76 3_58_78 3_59_76 3_59_79 3_61_76 3_62_76 3_62_78 3_63_78 3_63_76 3_64_79 3_61_78 3_60_77 3_66_74 3_65_74 3_68_75 3_68_74 3_66_80 3_69_74 3_67_75 3_65_77 3_66_76 3_67_76 3_69_75 3_74_82 3_69_76 3_70_79 3_76_75 3_70_76 3_71_77 3_71_76 3_71_74 3_70_75 3_71_73 3_68_78 3_66_78 3_68_79 3_69_78 3_74_74 3_66_79 3_75_74 3_69_79 3_78_77 3_60_80 3_59_82 3_61_80 3_63_80 3_64_80 3_63_81 3_64_81 3_69_80 3_71_81 3_60_82 3_66_82 3_68_82 3_70_82 3_67_82 3_71_72 3_73_72 3_74_73 3_71_75 3_71_79 3_71_80 3_72_80 3_72_78 3_73_80 3_72_76 3_71_83 3_73_81 3_73_76 3_74_79 3_70_81 3_74_81 3_74_76 3_68_83 3_75_73 3_76_73 3_74_77 3_76_76 3_75_76 3_77_75 3_77_76 3_78_76 3_77_73 3_78_74 3_78_75 3_80_75 3_81_74 3_79_79 3_81_75 3_79_77 3_79_76 3_66_83 3_65_83 3_67_83 3_69_83 3_70_84 3_69_82 3_81_76 3_80_77 3_81_77 3_82_76 3_78_81 3_79_80 3_77_82 3_79_82 3_80_80 3_80_81 3_81_81 3_82_81 3_82_82 3_82_74 3_83_76 3_82_77 3_83_77 3_83_75 3_84_77 3_84_76 3_84_75 3_84_74 3_84_78 3_86_79 3_85_74 3_86_77 3_82_80 3_84_81 3_85_81 3_83_82 3_86_76 3_88_75 3_87_75 3_84_82 3_85_82 3_86_82
+Şenmar	Şenmar Market, Ankara Cd. No: 113, Pamukova	3016905	4050742	17	9
+Senapastanesi	Fatih Cd. 127/b, Keçiören	3286497	3998694	2	9
+Şenyıldız Hotel	İsmet paşa mah, Reha Midilli Cd. No :66, Foça	2675510	3867038	4	9
+Senol Cicekcilik	CKM'nin sokağı, Haldun Taner Sk. No:16 F, Kadıköy	2906398	4096796	33	9
+Kia Şentürk	İstanbul Caddesi 401, Osmangazi	2906353	4025036	33	9
+Sendeo Beyoğlu	Hüseyinağa Mahallesi Ekrem Tur Sokak No:1A, İstanbul	2897770	4103540	12	9
+The Sense De Luxe Hotel	Bingeşik Mevkii, Manavgat	3137556	3679126	4	9
+Senses Hotel Bodrum	Atatürk Cd. No:179, Bodrum	2744290	3702148	4	9
+Six Senses Kaplankaya	Merkez Sokak No:198, Milas	2741031	3731157	4	9
+Berber Recai Şenel	Arzu Apt, Tanzimat Sk. D:20, Kadıköy	2906415	4097197	33	9
+Zühtü Şenyuva İlkokulu	Atatürk Mh İkitelli cad 10. Sokak Parseller, Küçükçekmece	2879933	4105268	10	9
+Sensus Wine Boutique	Kuledibi, Büyük Hendek Cd. No:5, Beyoğlu	2897386	4102574		9
+Karisma Sen balık	Kennedy Cad. No:10, Fatih	2898199	4100370	1	9
+Şen Balık Lokantası	Derecik Sok No:2, Çengelköy Mahallesi Üsküdar Çengelköy	2905333	4105016	1	9
+Sena düğün salonu	Ereğli Yolu, Karaman	3325132	3720059		9
+Sensiz Olmaz Meyhane	Paris Cd. No:76, Çankaya	3285715	3990104	1	9
+Tarihi Şengül Hamamı	Hacı Bayram Mah. Denizciler Cad, Acıçeşme Sk. No: 3, Altındağ	3286042	3993638	33	9
+Pamukova Şener Otel	ŞENER OTEL PAMUKOVA, Fatih Cd	3016840	4050514	4	9
+Şentepe Sürücü Kursu	Karaballı Caddesi 45, Yenimahalle	3280399	3998252	10	9
+Şengül Çiftliği Restaurant	NEHİRBOYU CADDESİ NO:5, Şile	2983926	4113413	1	9
+SEN Kültür Sanat	544. Sokak No:5/A, Serdivan	3036581	4078005	21	9
+Senpilic Kadirli Kesimhane	Kadirli Osb	3606332	3742997	33	9
+Salon Sena Bolat	8010. Sk. no: 10, Osmaniye	3623992	3706153	33	4
+Shell Senol'un Yeri	Anadolu Caddesi 184, İlkadım	3627182	4129175	1	9
+Türkeli Şen Mobilya Ltd. Şti.	Belediye Arkası No: 6, Türkeli	3433748	4194598	33	9
+Şen Cafe ve Bistro	Gazi Cd. No:53, Sinop	3515652	4202187	1	9
+ŞEnyurt CaĞ Kebap	Şenyurt cağ kebap, Kazım Karabekir paşa mahallesi, yunus kaya sokak, Palandöken	4127944	3991539	1	9
+Senza Garden Holiday Club	Mustafa Kemal Bulvarı No:152 B D:C, Alanya	3190050	3657331	4	9
+Six Senses Kocatas Mansions	Meserburnu Cd. No: 5, Sarıyer	2905400	4116537	4	9
+Şen Oto Ekspertiz Kütahya	Yeni Sanayi Sitesi, 12. Sk. No:51, Kütahya	2997576	3943076	27	9
+Sendogan Kebap ve Lahmacun Salonu	Subaşılar Sitesi, 71181. Sk. No:29/D Altı, Seyhan	3530209	3702767	1	9
+Şener Birsöz İlköğretim Okulu	Atatürk Cad, Kireçhaneler Sk. No.6, Kadıköy	2908590	4098283	10	9
+Senfoni Garden Kır Düğünü	Senfoni Garden Kır Düğünü, Polonezköy Yolu no:3, Beykoz	2918014	4110966		9
+Şener Music And Dance Course	fatih sultan mehmet caddesi, Yayabeyi Sk. no:30/1, Beykoz	2908879	4109405	10	9
+Sapanca Şenler Butik Otel	Şenbayrak Sk. No:4, Sapanca	3027981	4069284	4	9
+Ahmet Sen Tavukculuk ve Kumes Hayvanlari	Ahmet şen tavukçuluk, Çifte Gazinolar Sk. No:74, Kırklareli	2722449	4173972	33	9
+Meta-Sentez Kurs ve Kocluk Merkezi	Gen. Asım Gündüz Caddesi No:42 D:4.Kat, Kadıköy	2902847	4098859	10	9
+Çetin Şen Bilim ve Sanat Merkezi	Boyluca Sk. No:19, Melikgazi	3547982	3872025	10	9
+Ziraat Bankasi Senesenevler Istanbul Subesi	Suadiye Mh. Şemsettin Günaltay C, No:75A, Kadıköy	2908933	4096338	12	9
+Şen Kardeşler Erkek Kuaför Salonu	Çayır Cd. No:182/D, Beykoz	2908733	4114649	33	9
+Özel Şenova 2 Sürücü Kursu	Sarayönü Cd. 63/4, Eyyübiye	3879079	3715333	10	9
+Hakan Şendağlı 1939 Yağ Somunu Pideci	Şerafettin Cd. 25k, Karatay	3249829	3787289	1	9
+Motrio Servisi Sadrettin Şengül Otomotiv Renault & Dacia Özel Servisi	İzmir Yolu Cd No:329, Nilüfer	2891277	4021347	27	9
+By Şensaray	887. Sk. 5/A, Konak	2713507	3842070	33	4
+SentobyNuup	Köybüşü Sk No:5/A, Marmaris	2827177	3696861	1	9
+Sensus	Kızılcıklı Mahmut Pehlivan Caddesi 21, Tepebaşı	3051228	3977790		9
+Senfoni	24014 Cadde No:40/1, Şehitkamil	3734797	3706286	2	9
+Şen Kamping	Aydıncık Plajı, Gökçeada	2594081	4012829		9
+Şen Cafe	106. Sk. No:630, Efeler	2780272	3783459	2	4
+Sen Elektrik	Cumhuriyet Cd. No:4, Keşan	2663147	4085134		9
+Senbay Restaurant	170. Sk. No:1 D:1, Marmaris	2825737	3684719	1	4
+Şenay Kuaför	Bahri Kılınçarslan Caddesi Bimin Karşısı, Gökçebey	3214550	4130655	33	9
+Şen Kardeşler	19. Sk. No:48, Akhisar	2783997	3892070	1	4
+Şen İletişim	Adnan Menderes Cd. No:12, Banaz	2975428	3873891	33	9
+Oto Sen	Oto Şen, 15. Sanayi sokak No:4, Yakutiye	4128402	3992825	27	9
+Şenol Otomotiv	K.E.S.S, 5311. Sk. no:23/A, Yunusemre	2738030	3861553	33	4
+Sena Iletisim	Sütçü İmam Caddesi 143, Ümraniye	2909584	4102339		9
+Şentürkler Camii	Çıkrıkçı Caddesi No: 3, Edremit	2701834	3958548	8	9
+Şensan Sandalye	Yeşillik Cd. no 498, Karabağlar	2713505	3837210	33	9
+Şenşah Cafe	Balya Cd. No:23/B, Gönen	2765232	4010216	2	9
+Senal Metal	N. 312. Sk. No:6, Nilüfer	2893356	4023376		4
+Hamit Şenocak	Yıldırım Cd. No:48, Nilüfer	2898842	4020805		9
+Sena Eczanesi	Tekden Hastanesi Kafeterya YANI, 29 Ekim Blv. No:12, Merkezefendi	2907041	3778052	7	9
+Şen Izgara	85. Sokak 11, Karacabey	2835802	4021525	1	9
+Şenlikköy Mezarlığı	Yavuz Selim Cd. No:23, Küçükçekmece	2878685	4098862		9
+Şentürk Kirtasiye	Kereviz Sk. No:9, Lüleburgaz	2735273	4140574	33	9
+Sentez Merter	Mehmet Akif Caddesi Kasım Sokak No:1 Merter, Kasım Sok. no:1/1, Güngören	2888260	4100853	33	9
+Senatus Hotel	Akbıyık Cd. No:40, Fatih	2898035	4100576	4	9
+Senator Hotel	Abdülhak Hamit Cd. No:9, Beyoğlu	2898397	4103829	4	9
+Sena Doner	Zeytinoğlu Cd. No:23, Beşiktaş	2902715	4108005	3	9
+Sensuswine Eskişehir	770. Sokak 4C, Tepebaşı	3049972	3978396	1	9
+Seneller Tourism	Açıkgözoğlu Sokak No:7/A, Afyonkarahisar	3054130	3875420		9
+Sena Hotels	İsmet Aksoy Sk. no11, Ürgüp	3491679	3863077	4	9
+Şen Yapı A.Ş.	İstanbul Cd. No:66, Altındağ	3284283	3994584	33	9
+Sensus Ankara	Konur Sok. no 60, Çankaya	3285687	3991385		9
+Sena Kuyumculuk	Postane mah.istasyon cad.No : 23 (TUZLA ÇARŞI)	2930368	4081652	33	9
+Alifuatpaşa Şenpilic	Alifuatpaşa, Geyve	3030601	4054907		9
+Şenlik İlkokulu	Düz Sk. No:21, Keçiören	3287024	3999467	10	9
+Senem Property	1206. Sk. No:22, Keçiören	3285868	4001388		4
+Sen Otel	Sanayi Cd. No:16, Serdivan	3037975	4077208	4	9
+Şenler Otel	Çölemerk Cd, Hakkari	4373400	3757837	4	9
+Senar Naz Otel	Yunus Emre Cd. No:28, Ayvalık	2670291	3933839	4	9
+TUI BLUE Seno	2077 Cad No: 11, Ortaca	2868921	3670082	4	9
+Şengöz Elektrik & Otomotiv	Güzelbağ yol üzeri konaklı sanayi sitesi girişi karşısı, Alanya	3186562	3659948		9
+Sena Bayan Kuaförü	Ziya Ülhak Caddesi 132, Sultanbeyli	2926523	4095621	33	9
+Şenol un Yeri	Didim	2727867	3748739	1	4
+Dr. Tolga Senturk	Işılay Saygın Sokağı no:12 kat:4, Konak	2714697	3843288	6	9
+Sena Microblading Studio	225. Sk. 2 C, Bornova	2720166	3845815	33	4
+SİMav Otel Sena	Süleyman Sami Sokak 1, Simav	2897831	3908939	4	9
+Tostçu Erkan Şen	Burçak Sk. Oruç Plaza, Nilüfer	2895079	4021042	3	9
+Özel Sen Anaokulu	Yenişehir Mahallesi 53. Sokak. Servergazi Konutları NO:58/A, Merkezefendi	2904141	3776087	10	9
+Fatma Sensoy Ilkokulu	Oğuzhan Cd. No:18, Beylikdüzü	2865565	4097981	10	9
+Şeneroto Yedek Parça	Ekin Cd. No: 9, Esenyurt	2868787	4100864	33	9
+Senbol Suite Hotel	Boncuk Sk. No:1/1, Avcılar	2870808	4099350	4	9
+Pelit Pastanesi Şenlikköy	Florya Cd. No:84, Bakırköy	2879646	4098568	33	9
+Şentürk City Hotel	Fetfane Sk. No:5, Lüleburgaz	2735235	4140727	4	9
+Yusuf Şenel Ortaokulu	Turgut Sokak 6, Çerkezköy	2800875	4128450	10	9
+SENFONi CAFE Restoran	Kışla Cd. NO:36, Beylikdüzü	2863684	4100137	1	9
+Senkop Müzik Aletleri	Şahkulu Mahallesi ilk belediye cad, Şişhane Sk. No:23, Beyoğlu	2897363	4102735	33	9
+Sentire Hotels and Residences	İstiklal Caddesi, Mis Sk. No:1 Taksim, Beyoğlu	2898179	4103556	4	9
+Espressolab Alibeyköy Sennapark	Mustafa Kemal Bulv A Blok No: 2-16A, Eyüpsultan	2892655	4107924	2	9
+Şen Kardeşler Lokantası	Sadabad Cd. No:42, Kağıthane	2897313	4108110	1	9
+Şentürk Sürücü Kursu	Abide-i Hürriyet Cd No:171, Şişli	2898755	4106245	10	9
+Berber İsa Şenel	Güvercin Sk. No:9, Beşiktaş	2902085	4107738	33	9
+Berber Orhan Şensoy	Gürkan Apt Altı Berber Orhan ŞENSOY, Lozan Cd. 107/b, Merkezefendi	2907577	3777035	33	9
+İsmet Şen İöo	Seydişehir	3185420	3741767	10	4
+Dr. Sener Tasdemir	Güvence Sk. No:2/A, Selçuklu	3248808	3788607	6	9
+Senirkent Meslek Yüksekokulu	Ertuğrul Dokuzoğlu Blv, Senirkent	3056086	3810678	11	9
+Şenbayrak Oto Değerlendirme	Sakarya Mah. T.Cemal Beriker Blv. Trafik Karşısı No: 184/B, Seyhan	3529890	3699378	33	9
+Bor Şen Mobilya	D330 No:113, Bor	3457557	3791421	33	4
+Otel Şenbayrak City	Sefa Özler Cd. No:14, Seyhan	3532409	3698794	4	9
+Şentürk Vestel - Develi	Cumhuriyet Caddesi 6A, Develi	3549219	3838770	33	9
+Şen Halı Saha	606. Cd. no:5, Gölbaşı	3278122	3978268		4
+Enerji Bir-Sen	Sebze Bahçeleri Cd. No:86 Kat:9, Altındağ	3284628	3994500		9
+Tarım-iş Sendikası	Bankacı Sokak 10, Çankaya	3285897	3991443		9
+Senses Muzik Market	Prof. Dr. Mehmet Ali Altın Blv. No:49, Kırşehir	3415834	3914671	33	9
+Şenel Plastik Cerrahi	Suadiye, Bağdat Cad. Mine Apt. No:450 / 2, Kadıköy	2908518	4095798	6	9
+Akbank Şenesenevler Şubesi	Kozyatağı Mahallesi Şemsettin Günaltay Caddesi No:82, İstanbul	2908864	4096476	12	9
+Şenol Kolcuoğlu Restaurant	Küçükyalı Sahil yolu Çınar Mah Küçükyalı, Turgut Özal Blv. No:75, Maltepe	2911134	4094077	1	9
+Sentez Grup Ambalaj	Demirciler Köyü Mah 5. Cad, Makine Organize Sanayi Bölgesi 9/2, Dilovası	2955434	4083669		9
+Tarihi Şen Lokantası	Vukela Cd. No:10, Kadıköy	2909433	4095509	1	9
+Şentepe Final Ortaokulu	Kızılcahamam Cd. No:70, Yenimahalle	3280553	3998038	10	9
+Şentepe Hamam Ve Sauna	734. Cadde 12, Yenimahalle	3280171	3998114	4	9
+Fatihler Petrol - Şentürkler	Cumhuriyet Caddesi 91, Gölyaka	3099459	4078151	14	9
+Sen Auto Accessories	60011. Cd. No:10, Şehitkamil	3743545	3707666	33	4
+Şenses Kırtasiye Batman	Turgut Özal Bulvarı 284/a, Batman	4113133	3790006	33	9
+Türkeli Şen Mobilya Ltd. Şti.	Belediye Arkası No: 6, Türkeli	3434273	4194727	33	9
+Şenkaya Kuzu Döneri	6. Sk. No:13, Palandöken	4126505	3989103	1	4
+Şen Şakrak Şenol'un Yeri	Cumhuriyet Cd. No:36/1, Ayvalık	2669366	3931948	1	9
+Sende Duy İşitme Cihazları	Akarca Mah. Yerguzler Cad. 893 Sokak No : 17A, Fethiye	2911998	3665403	6	9
+Şentürk Elektronik Celal Şentürk	Kavaklıkuyu Cd. No:4/b, Kumluca	3028844	3636685	33	9
+Şen Baba Kebap Salonu	Milli Egemenlik Cd. No:13, Muratpaşa	3069836	3688987	1	9
+SENZA Grand Santana Hotel	Cumhuriyet Caddesi, Alanya	3209748	3648560	4	9
+Kaya Şenel Sürücü Kursu	Dalya Sk, Balçova	2705663	3839103	10	9
+Didim Sensation Beach Club	Yalı Cd, Didim	2728370	3735698		9
+Senem Kıy Estetik ve Güzellik	HALİME APT, Cumhuriyet Cd. NO : 39BD, Didim	2726126	3737511	33	9
+Le Sener Balik Restaurant	belediye balık hali, Atatürk Blv. no.23, Kuşadası	2725629	3786120	1	9
+Şenay saç tasarım ve güzellik	1765. Sk. 5a, Karşıyaka	2711263	3846034	33	4
+Sendiller Fiat Yetkili Bayii	Mimar Sinan Blv. 203/A, Yunusemre	2737407	3861206	33	9
+Şen Baykal Çay Evi	Mekik Sk. 10 B, Karesi	2788258	3964642	2	9
+Şengül Çardaklı Güzellik ve Bakım	9. Sk. No:5, Merkezefendi	2903644	3776415	33	4
+Şirinevler Mehmet Şen İlkokulu	Kazım Karabekir Cd. No:5, Bahçelievler	2884678	4099565	10	9
+KŞU Konyalı Şenol Usta	Hayrabolu	2710379	4121463	1	4
+Seyfi Şengül Beauty Lounge	Kosuyolu A Plus Dıs, Mehmet Akfan Sokak 11, Kadıköy	2904027	4100874		9
+Beşiktaş Berberi Şenol Çapan	Eski Yıldız Cd. 6-8 D:1, Beşiktaş	2900785	4104303	33	9
+Tarihi Pideci Hasan Şendağlı	Karaman Caddesi 41, Karatay	3250089	3786825	1	9
+Hasan Şendağlı Yağ Somunu	Ali Ulvi Kurucu Cd. No:4, Karatay	3251492	3787156	1	9
+Çukurova Devlet Senfoni Orkestrası	Çukurova Devlet Senfoni Orkestrası Adana Büyükşehir Belediyesi Konser, Seyhan	3532576	3699319		9
+Şükrü Şenol İlköğretim Okulu	Alemdar Cd. No:82, Gemlik	2915749	4043789	10	9
+Şener Çakmak Eğitim Kurumları	Turgut Özal Mahallesi 2102. Cadde, Batıkent Blv. No:27, Yenimahalle	3271575	3999041	10	9
+Garanti Kurs Merkezi Şentepe	Çiğdemtepe Mahallesi Karahöyük Caddesi No:175 Şentepe, Yenimahalle	3279876	3999060	10	9
+Senay&Unsal Bayan Kuafor	Gazipaşa Cad Hüseyin Erdoğan İş Hanı Kat:3, Zonguldak	3178978	4145285	33	9
+Şenol Optik ve Lens 2	Kırıkhan Devlet Hastanesi, İsmail Turan Bulvarı 1	3633748	3648733	33	9
+Cemil Şensoy Kültür Merkezi	Kızılay Cad Çarşamba	3672721	4119917		9
+Michelin - Şengün Mühendislik Euromaster	Güzelyalı Mah., Çolakoğlu Sok, Giresun	3818921	4093726	28	9
+TUI BLUE Sensatori Akra Fethiye	Manolya (Krg) Sokak 4/1, Fethiye	2907547	3668310	4	9
+Koop-İş Sendikası Antalya Şubesi	Kızılırmak Caddesi 30, Muratpaşa	3070521	3690013		9
+Senza The Inn Resort & Spa Hotel	Cumhuriyet Cd, Alanya	3181217	3660097	4	9
+Otium Senses Very Chic Bodrum	Zengin Hüseyin Sokak 9, Bodrum	2740031	3703341	4	9
+Çağrı Şengül & Serdar Yüzer Couture	Kültür Mahallesi, Cumhuriyet Blv No:180 Kat:2/3, Konak	2713997	3843443	33	9
+İkitelli Şen Evler Merkez Cami	1. Kırlangıç Sokak 58, Küçükçekmece	2880116	4105493	8	9
+Sentez Butik Özel Öğretim Kursu	Yurt Sahibi Sk. No:2, Bakırköy	2887931	4097830		9
+Yol-İş Sendikası İstanbul Konukevi	Gureba Hastanesi Cd. No:8, Fatih	2893934	4101602	4	9
+Hasan Şendağlı Etliekmek Ve Pide Salonu	Ali Ulvi Kurucu Caddesi 4, Karatay	3251491	3787158	33	9
+Şendağlı Etliekmeği Ve Meşhur Yağ Somunu	Karakayış Cd. No:190 D:B, Karatay	3251601	3789584	1	9
+Ziraat Bankası Senirkent/Isparta Şubesi	Hamidiye Mahallesi Dr. Tahsin Tola Caddesi No: 13 32600 Senirkent, Isparta	3055028	3810688	12	9
+Pirelli Lastikleri - Senkal Oto Lastik	Opet Yakını, Bahçekapı Mah. Oto Sanayi Sitesi 2546. Sok. D: 4, Etimesgut	3271381	3993382	28	9
+Türk Metal Sendikası Genel Merkezi	Söğütözü, 4. Sk. No:3, 06560, Yenimahalle	3280794	3991356		9
+Şentepe 2 Nolu Sağlık Ocağı	Şentepe Televizyon Cad, Yenimahalle	3280523	3998029	5	9
+Ziraat Bankası Şentepe/Ankara Şubesi	Burç Mahallesi Seval Caddesi No: 113 B 06210 Yenimahalle Ankara	3280060	3998867	12	9
+Dr. Hakan Sen Izmirde Cocuk Doktoru	Yeşillik Caddesi, Seferihisar	2684572	3819734	6	9
+Ozel Sentez Agiz ve Dis Sagligi Poliklinigi	Atatürk Blv. 3 A, Beylikdüzü	2864296	4101222	6	9
+Kastamonu İli Şenpazar İlçesi Dernekleri Birliği	Şenola Sokağı, Ataşehir	2912332	4097190		9
+Hafiz Hasan Sen Imam Hatip Ortaokulu	54 Sk. No:1, Düzce	3122833	4086057	10	4
+Sena Kayalı Özel Eğitim Uygulama Okulu	Tutku Sk, Osmaniye	3625433	3710179	10	9
+Fatsa Kurtulus Hatice Bahaettin Sener Ilkokulu	Kurtuluş Mh. Öner Seyfettin Cd. Fatsa/Ordu	3751568	4102494	10	9
+Hair Stylist Senay Gok Kuafor ve Güzellik Salonu	Mustafa Kemal Blv. No: 238/A, Fethiye	2911592	3665593	33	9
+Şehit Öğretmen Şenay Aybüke Yalçın Anadolu Lisesi	Şht. Hüsnü Elçin Yıldırım Cd. No:2, Edremit	2701776	3959272	10	9
+Ufuk Şengün Sigorta - Allianz Yetkili Acentesi - Manisa	Abdil Turan Cd. No:1, Alaşehir	2851680	3835080		9
+Turk Egitim-Sen Bursa 2 Nolu Sube	Doğanbey Cd. No:13, Osmangazi	2906178	4018931		9
+Sen Değilim Özel Eğitim Rehabilitasyon ve Yaşam Merkezi	Ürgüp Caddesi 1, Beylikdüzü	2866113	4098870		9
+Sena Bant Ve Ambalaj Ticaret Sanayi Limited Sirketi	Revani Çelebi Sokak 2, Fatih	2895683	4101606	33	9
+Op. Dr. Numan Bayazit Sens Ureme Sagligi	Hakkı Yeten Cd. Unimed Center No:19, Şişli	2899824	4105577	6	9
+Eskişehir Tepebaşı Şehit Mehmet Şengül Fen Lisesi	Bursa Yolu Çukurhisar Mahallesi Yol Ayrımı, Hisar Mah. 58. sok. No:17, Eskişehir	3033818	3982824	10	9
+Yenimahalle Sehit Mehmet Sengul Mesleki ve Teknik Anadolu Lisesi	İvedik Cd. No:21, Yenimahalle	3281266	3996140	10	9
+Şenmar	3. Sk, Buca	2718417	3838412	17	4
+Senguloglu	Yıldırım Cd. D:7B, Nilüfer	2898946	4020782	33	9
+Şenlik	Başak Caddesi 66, Karatay	3252325	3789734	33	9
+Senrot	Ulus Sk. No:11, Selçuklu	3251324	3793489	28	9
+Sentinusmall	Sarıgazi mah.Atatürk cd, Sancaktepe	2919902	4100798	20	9
+Sendagez	Şht. Binbaşı Ömer Aktuğ Cd, Çamlıhemşin	4110265	4095229	2	9
+Şen Algül A.Ş.	Öykü 1. Sokak 3, Çanakkale	2641623	4014145		9
+Şenkol Tarım	ŞENKOL TARIM, Enez Cd. No:4, İpsala	2638377	4092236	33	9
+ŞEN APART	Merkez mah, Cumhuriyet Cd. No: 14, Marmaris	2824692	3677572	4	9
+Sentop Sigorta	24. Sk. No:5 D:1, Marmaris	2827580	3685566		4
+Şener Elektronik	Aspendos Blv. Kardelen İş Merkezi D:129/B, Muratpaşa	3075650	3689450	33	9
+Sena Turizm	Gazi Bulvarı 802, Muratpaşa	3076111	3689986		9
+Şendur Çiçek	Ali Rıza, Altınova Sinan mah. Kaşlılar Sok, Turan apt No:40 A D:1, Kepez	3077970	3692702	33	9
+Senovia Couture	Atatürk Bulvarı 67, Alanya	3199342	3654488	33	9
+Şen Palace	Heseoğlu Sk. No:6, 07460, Alanya	3206189	3653829		9
+Sentido Bellazure	Barış Manço Cd. No: 4-A, Bodrum	2729210	3697089	4	9
+Şensa Yapı	Muğla Bodrum Yolu No:101	2730749	3703502	33	9
+Kumrucu Şenol	Kumrucu Şenol, 205/3. Sk. No:5A, Buca	2719330	3836846	3	9
+Senerler Tabut	1620/14. Sk. 29/B, Bayraklı	2716405	3847111	33	4
+Senturk Otomotiv	Dedeoğlu Cd. No:64/D, Beykoz	2909299	4110712	27	9
+Şen Mobilya	Zübeyde Hanım Caddesi 28A, Kelkit	3943527	4012622	33	9
+Alaşehirli'misin Sen?	Cihangir Caddesi 36, Alaşehir	2851223	3835676		9
+Kuaför ŞENAY	Camikebir mahallesi ziraat odası üstü CHP lokali karşısı sol daire 1, Sındırgı	2817730	3923915	33	9
+Şenol Zeytinoğlu	Capacity Alışveriş Merkezi Ataköy 1.Kısım Mah, Fişekhane Cd. No:7, Bakırköy	2887124	4097803	33	9
+Kasap Şenol	2. Nilüfer Cd. No:122, Osmangazi	2895103	4028366	33	9
+Sentez Egitim	Mektep Arkası Sk. No:3 Kat:1, Bakırköy	2887853	4097881	10	9
+Sentinel Hotel	Yüksek Kaldırım Caddesi 51, Beyoğlu	2897453	4102402	4	9
+Sensus Piyalepaşa	Piyalepaşa Blv. No:24A, Beyoğlu	2896745	4104269	1	9
+Sena Aluminyum	Atalay Sokağı No:1, Beyoğlu	2897288	4104037		9
+Şengör KBB	Akmerkez Residence, Ahmet Adnan Saygun Cd. No:3, Beşiktaş	2902687	4107611		9
+Sencer Grup	Sultanşah Caddesi 46, Selçuklu	3248460	3787548		9
+Şenerler Pide	Ahmet Tural Sk. No:20, Hisarcık	2923150	3925056	1	9
+Şen Mühendislik	YENİ SANAYİ SİTESİ, 12. Sk. NO:51, Kütahya	2997577	3943082	27	9
+Sena Bilgisayar	Esnaf Sitesi B Blok Kat:2, Ereğli	3404622	3751709	33	9
+Sencam Koftecisi	Dumlupınar Blv, Çankaya	3277864	3991025	1	9
+Şenbayrak Plaza	Dr. Sadık Ahmet BLV, Çukurova	3525564	3703437	32	9
+Şenyüz Tarım	Çaybaşı mahallesi, 73255 sokak C blok 9I/ticaret, Çumra	3278805	3755513		9
+Türkiye Kamu-sen	Talatpaşa Bulv. No:160, Çankaya	3287470	3993425		9
+Şen Kokoreç	Tülin Sk. No:2, Yenimahalle	3280927	3997051	1	9
+Sena Market	Dikmen Cd No:298, Çankaya	3283594	3987678	17	9
+Sağlık-Sen	Sebze Bahçeleri Caddesi 86, Altındağ	3284652	3994490		9
+Senorita Chocolate	Prof. Muammer Aksoy Cd No:76, Çankaya	3282804	3992538		9
+Şengül Hamamı	Acı Çeşme Sokak 3, Altındağ	3286044	3993637	33	9
+Şener Gayrimenkul	Prestij Plaza, Evliya Çelebi Mahallesi Hatboyu Caddesi, Koşar Sk., Tuzla	2930347	4084154		9
+Şenol Emlak	No:39 15, Cumhuriyet Cd, Bolu	3160328	4072979		9
+Senam Pastanesi	301. Sk. 16/A, Keçiören	3283634	3999613	33	4
+Sen Nalbur	Akar Stadyum Sk. no:79, Düzce	3115442	4084702	33	9
+şen döner	Sanayi çarşısı, Erzincan	3949651	3974446	1	9
+Antalya Sağlık-Sen	Kazım Karabekir Caddesi 5, Muratpaşa	3067985	3689038		9
+Kristal-Is Sendikasi	Fındıklı Sk, Lüleburgaz	2735437	4140790		9
+Dr. Alp Şen	Sorgun Mahallesi, Terminal Caddesi, 8059. Sk. No:5, Manavgat	3142603	3677714	6	9
+Sen Yuva Emlak	679. Sk. No:26, Buca	2715058	3836431		4
+Dr. Senay Aycan	Yalı Mahallesi, 6523. Sk. Park Yaşam Ticaret Merkezi No:32/B Kat:3, Karşıyaka	2708101	3847830		9
+Şenköy Zeytin Ormanları	Milas	2758689	3744296		4
+Tekgida-Is Sendikasi	Faruk Nafız Çamlıbel Sk. No:5, Beşiktaş	2901381	4108793		9
+Hakan Şengün Optik	Cumhuriyet Cd. NO:167, Turgutlu	2770566	3849846	33	9
+Şentürk Otomotiv Grup	İstanbul Cd. No:397, Osmangazi	2906250	4023816	33	9
+Şenel Elektronik Ticaret ve San. Ltd. Şti	Hazine Sokak 1A, Avcılar	2874144	4098147	33	9
+Nurettin ŞEN Parkı	Posta Sk. 5 A, Küçükçekmece	2878324	4103551	20	9
+Şengün Ekler ve Profiterol	842. Sk. No:17/B, Bağcılar	2886016	4103627	33	4
+Şentürk Oto Servis	Yeni sanayi sitesi C4 Blok No:68, Lüleburgaz	2738137	4140074	27	9
+Senso cafe restaurant	Tez Sokak 4/2, Bakırköy	2888180	4098985	2	9
+Belediye Is Sendikası	Atatürk caddesi meydanda, Rize	4051731	4102506		9
+Sena Tıp Merkezi	Sultan Selim Cd. NO:59, Kağıthane	2900037	4109062	5	9
+Senkron Dans Akademi	Konevi, Kazım Karabekir Cd. No:21 D:101, Selçuklu	3248433	3787067		9
+Sen Pide Salonu	ŞEN PİDE SALONU, Hürriyet Çarşısı 7. Sk. No:5, Yalvaç	3117880	3829556	1	9
+Şengöz Baklava - Merkez	İki Eylül Cd. No:30/D, Odunpazarı	3051737	3977322	33	9
+T.C. Senirkent Belediyesi	Mehmet Akif Caddesi 2, Senirkent	3054879	3810788		9
+Senirkent Devlet Hastanesi	Senirkent Devlet Hst. Pk:32610	3055577	3810527	5	9
+Şen Börek Salonu	Ereğli, Aksaray	3402767	3836747	1	9
+Cappadocia Senza Restaurant	Karlık Sk. no:6, Nevşehir	3480395	3862974	1	9
+Petlas Senler Lastik	TERMİNAL KARŞISI, Niğde Cd. NO:52, Derinkuyu	3473482	3837120	28	9
+Sentez Eğitim Kurumları	Adnan Menderes Blv. No:47, Ceyhan	3582378	3702023	10	9
+O Ses Sensin	Konur Sok. No: 41/ C, Çankaya	3285691	3991657		9
+Senli Benli Meyhane	Arjantin Cd. No.21/A, Çankaya	3286568	3989776	1	9
+Medya İşçileri Sendikası	Ata Sokak 4, Çankaya	3284066	3992361		9
+Şenay Duran Okulları	Battal Gazi Cd. No:2, Darıca	2937881	4077504	10	9
+Turk Buro-Sen	Türkiye Kamu Sen Genel Merkezi, Talatpaşa Blv No:160 D:4.KAT, Çankaya	3287474	3993430		9
+Dr. Melih Şengül	Suadiye Mahallesi, Bağdat Caddesi, Saffet Apartmanı. No:369 D:8, Kadıköy	2907599	4096285	6	9
+Şensac Yassı Metal	Komürcüoğlu Cd. No: 23, Gebze	2949167	4081376		9
+Şenyurt Butik Fırın	Basın Cd. 57/A, Keçiören	3285152	3997102	33	9
+Şener Halı Ve Mobilya	Piri Cd. No:132, Yenimahalle	3279686	3998790	33	9
+Şentepe Fatih Mosque	Piri Cd. No:125, Yenimahalle	3279840	3998700	8	9
+X Fit Şentepe	Piri Cd. No:28 D:B, Yenimahalle	3280080	3998570	24	9
+Şengöz Ankastre Merkezi	Bağdat Cd. No:241, İzmit	2995488	4076542	33	9
+Eğitim Sen Tokat	Gülbaharhatun Mahallesi Gazi Osman Paşa Bulv, Sok İmamoğlu Apt No:9 A, Tokat	3655205	4032050		9
+Şen Oto Döşeme	60011. Cd. Küçük San. Sit No:10/A 27110 B Blok 60033, Şehitkamil	3743532	3707644		9
+Senator Computer Technology	Turgut Özal Blv. No:212, Batman	4112952	3789085	33	9
+Şens Cafe Bar	no:8 mahat magandi bulvarı kültür mahllesi, Batman	4112841	3789682		9
+Tur-Şen Petrol	Trabzon Cad, Keşap	3852005	4091683	14	9
+Kokoreççi Şenol Şarkiye	Kulluk Sk. No:5 D:A, Altınordu	3788308	4098423	1	9
+Sağlık-Sen Çanakkale Şubesi	Demircioğlu Cd. Bayar Premium Sitesi Kapı No: 130/2 B Blok Daire: 24, Çanakkale	2641308	4014559		9
+Eğitimiş Sendikası Antalya Şubesi	422. Sokak 9, Muratpaşa	3070707	3688959	10	9
+Sensitive Premium Resort & Spa	Alparslan Cd No: 23/1, Serik	3113807	3684058	4	9
+Senatör Saadettin Demirayak Parkı	155 Sok, Sultanhisar	2820903	3788529	20	9
+Zeytinlik Sabahattin Şenocak Ortaokulu	Ödemiş	2800502	3827103	10	4
+Turk Metal Sendika Salonu	Kültür Park Karşısı, Osmangazi	2904518	4019962		9
+Şehit Mehmet Şengül Ortaokulu	Anadolu Sk, Süleymanpaşa	2754903	4098427	10	9
+Renna Kuafor Sencan Ozturk	Arpalık 2. Sk. No:35, Çorlu	2779728	4115642	33	9
+Şen Besicilik Et & Mangal	Eski Edirne Asfaltı Caddesi 1671, Arnavutköy	2867666	4118753	1	9
+Şenakar Yemek Üretim - İkram	Murat Paşa Caddesi 9, Güngören	2887955	4101715		9
+Şener Büfe Tavuk Döner	Esenler Cd. 83/A, Bayrampaşa	2890268	4103429	3	9
+Şenay Öztürk Denizli Anaokulu	Pamukkale	2908684	3775726	10	4
+Diyanet-Sen Konya Subesi	Şemsi Tebrizi Mahallesi Şerafettin Caddesi Zengin Han İş Merkezi, Karatay	3249569	3787368		9
+Sule Yuksel Senler Anaokulu	Selçuklu	3250483	3792674	10	4
+Senturk Kahvalti Ve Borek Salonu	Gediz	2939344	3898834	1	4
+Resul Usta - Şen Otogaz	Yukarı Sanayi Cd. no:19, Kütahya	2997226	3942844	27	9
+Şeneller Sigorta Limited Şirketi	Marulcu Mahallesi, Kadınana Cd.(Ambaryolu Cd.) Açıkgözoğlu Sk., Afyonkarahisar	3054171	3875476		9
+Şençam Köfte Kokoreç Döner	Şaşmaz Sanayi Sitesi Oto Sanayi Parkı içi, Etimesgut	3270945	3993948	3	9
+Veysel Şengül Balans Servisi	Yeşiloba Mah. Yeni Sanayi Sitesi, Seyhan	3525557	3698580	33	9
+Professor Dr. Levent Sennaroğlu	Platin Tower İş Merkezi, 2176. Sk. 7/93, Çankaya	3279738	3991011	6	9
+Şenol Kayısı Spor Akademisi	385. Cad. 19/A D:2, Gölbaşı	3280515	3979388	24	9
+Öz Taşıma İş Sendikası	1290. Sokak 10, Çankaya	3282102	3989378		9
+Ankara Sens Erotik Shop	Kızılay Mahallesi, Kumrular Caddesi, Menekşe-2 Cd. Münire Koloğlu İş, Çankaya	3284990	3992037		9
+Senkatur Turizm Seyahat Acentasi	HACI BAYRAM MAH. HÜKÜMET CAD. NO:8 P/33, Altındağ	3285725	3994224		9
+Emir Sencer İlköğretim Okulu	Demokrasi Cad, Istıranca Sk. No:18, Kartal	2921302	4088955	10	9
+İdis İşitme Cihazları - Şenesenevler	22-24D Şemsettin Günaltay Caddesi, Kadıköy	2909462	4096004	33	9
+Şengül Koçak Gelinlik ve Kuaför	Aşıroğlu Cd. No:98, Darıca	2937314	4078857	33	9
+Exp. Dr. Şenay Doğan	İstiklal Mahallesi Çark Caddesi Rasim Başiş İş Merkezi No:273 Kat:1, Serdivan	3037339	4077266	6	9
+Şampiyon midyeci Şenol usta	Atatürk Bulvarı 40A, Ereğli	3141429	4128355	1	9
+Aybastı Türk Eğitim Sen	İlhan Cd. No:7, Aybastı	3739872	4068549		9
+Memur-Sen Trabzon Temsilciliği	Sarayatik Cami Sk. No:9, Ortahisar	3972102	4100505		9
+Özel Şen Yabancı Dil	Cumhuriyet Cd. No:25, Of	4027435	4095046	10	9
+Ozel Sen Arilar Kres Anaokulu	Dokuz Eylül Mahallesi 332 Sokak Palmiye Park Sitesi No:20/A, Gaziemir	2713794	3832893	10	9
+Özel Nur-Şen Sürücü Kursu	Eşrefpaşa Cd. No:306, Konak	2712815	3840673	10	9
+Şenkaya Çelik Döküm Sanayi ve Ticaret AŞ	Kemalpaşa OSB mah. Ansızca Sanayi sitesi sok	2739039	3845942		9
+Şenyuva Şelale Kahvaltı Evi ve Restoran	Efeler	2784394	3788617	1	4
+Şehit Yüzbaşı Necdi Şentürk Anaokulu	260/1. Sk. No:35, Akhisar	2784874	3891873	10	4
+Şen Anı Düğün ve Organizasyon Salonu	Arda Cd. No:18, Nilüfer	2894761	4019348		9
+Sen biçak bursa Aziz şen	Kayhan Cd, Osmangazi	2906971	4018411	33	9
+DemİRyol-İŞ SendİKasi HaydarapaŞA ŞUbesİ	Macit Erbudak Sk. No:2, Kadıköy	2902601	4099679		9
+Şenli Parti Malzemeleri Uçan Balon	Libadiye Cd. 113 A, Ataşehir	2907432	4099659	33	9
+Senkron Oral and Dental Health Polyclinic	Şair Arşi Cd. 14A, Kadıköy	2907187	4098330	6	9
+Istanbul Alibeykoy Ozel Sentez Lisesi	Yayla Sk, Eyüpsultan	2894474	4107705	10	9
+Mehmet Şen Topal Hoca Camii	Ekinciler Sk. No:4, Karatay	3251502	3786672	8	9
+Şen Pide Izgara ve Çorba Salonu	Yeni Köy Garajı, Davraz mahallesi 136. Cadde, Kasaplar Arastası no:8/9, Isparta	3057366	3776596	1	9
+Şener Açık Büfe Kahvaltı Salonu	260. Sokak 3B, Karaman	3321946	3718407	1	9
+Türk Eğitim Sen Nevşehir Şubesi	350 Evler Mahallesi, Milli İrade Caddesi No:50 Apt. A/Blok Kat:4/12, Nevşehir	3472322	3862774		9
+Serkan Şener Fonksiyonel ve Sağlıklı Yaşam	Alexsander Dubçek Cd. No:5 D:9, Çankaya	3285389	3986470	6	9
+Hürriyetçi Eğitim Sen Genel Merkezi	Zübeyde Hanım Caddesi 34, Yenimahalle	3281382	3992732	10	9
+Eğitim-İş Sendikası Genel Merkez	Ataç 2. Sokak 43, Çankaya	3286023	3992221		9
+Koop İş Sendikası Sakarya Şubesi	Papuççular Mahallesi Değirmenhan Sokak Pilavlar Apt, D:4, Adapazarı	3040226	4077252		9
+Tekgida-Is Sendikasi - Kocaeli Subesi	İpek, Şahabettin Bilgisu Cd. No:87 Apt. Kat:5, İzmit	2992743	4076205		9
+Sağlık-Sen Tokat Şube Başkanlığı	30. Sokak no: 22 60030, Tokat	3655077	4031145		9
+Suna Dumankaya Podyum Park - Sense of Beauty	Cumhuriyet Mah. Cumhur Cad. Selin Ata Apt. No:4 Kat 1 Podyum Park Yanı, Nilüfer	2897139	4022500	33	9
+Bem-BİR-Sen İStanbul İL BaŞKanliĞI	Kakmacı Sk. No:8 D:3, Fatih	2895050	4101084		9
+Kurtuluş Şehit Nuri Şener Secondary School	Kuyulubağ Sk. No:94, Şişli	2897996	4105031	10	9
+Op Dr Süreyya Şeneldir Burun Estetiği	Teşvikiye Cd. No:63, Şişli	2899156	4105151		9
+Türk Tarım Orman Sendikası Genel Merkezi	160, Talatpaşa Blv, Çankaya	3287463	3993434		9
+Sick Sensorler Ve Ileri Cihazlar Kontrol A S	Bayraktar Bulvarı 23, Ümraniye	2914868	4100142		9
+Beyhan Şenyuva Imam and Preacher Middle School	Veysel Karani Mh Zaloğlu Rüstem Cad, Çolakoğlu Sokağı No.1, Sancaktepe	2924266	4097186	10	9
+Ozcelik Is Sendikasi Sakarya Sube Baskanligi	15 Temmuz Blv. No:48 D:203, Adapazarı	3040841	4077333		9
+Hatay Turk Egitim Sen Il Merkezi	Fatih Cad, Antakya	3615543	3620517		9
+Samsun Büro Memur-Sen Şube Başkanlığı	Kale Mahallesi, İlkadım	3633032	4129024		9
+Şehit Şenay Aybüke Yalçın Fen Lisesi	641 Sk No:4, Kozluk	4150864	3817771	10	4
+Şenel Şen İş Güvenliği Eğitim, Danışmanlık ve Uzmanlık	70. Sokak 4, Nilüfer	2893424	4020994	6	9
+Öz Orman-İş Sendikası Isparta Bölge Başkanlığı	Modernevler Mah.Adarlar Sitesi A Blok nNo:4, Isparta	3054605	3778755		9
+Öz Orman-İş Sendikası Isparta Bölge Başkanlığı	Modernevler Mah.Adarlar Sitesi A Blok nNo:4, Isparta	3054168	3777820		9
+Öz Sağlık İş Sendikası Van Şube Başkanlığı	Maraş City Center, Hafıziye Mah.Kazım Karabekir Bulvarı,124 iç kapı, İpekyolu	4338169	3850024		9
+Sehit Er Selahattin Sener Anadolu Imam Hatip Lisesi	Nevvar Salih İşgören Caddesi 30, Gaziemir	2713497	3830892	10	9
+Op.Dr. Esra Çelik Şenel Estetik Ve Plastik Cerrahi Kliniği	Teşvikiye Cd. no:24 D:6, Şişli	2899188	4105148		9
+Saloon Sentez/ Konya KuafÖR/Konya En İYİ Bayan KuafÖRÜ/RabİA KİRemİTÇİ	Şahin Ağa Sk. No:2/A, Selçuklu	3248837	3788177	33	9
+Şener	Kasımpaşa Zincirlikuyu Cd. No:100 D:C, Beyoğlu	2896828	4103406	33	9
+Şentürk Reklam	Şentürk Reklam, Marmaris	2825337	3686078		9
+Şengöz GIDA	Hal Cd. 5/1, Fethiye	2921185	3664064	17	9
+Şen Ticaret	Kurtlar köyü Kaptaş pazaryeri karşısı, Zonguldak	3178506	4145003	33	9
+Senlik Isi	Şelale Cd. no:57/a, Kepez	3068766	3692257		9
+Tuba Sentut	1812. Sk. Oktay Sitesi ABlok Kat 3 Daire 7, Yenişehir	3459756	3678421	6	9
+Şennur Kuaför	Gültekin Turhan Caddesi 7, Gönen	2793444	3971262	33	9
+Sendag Zeytinyagi	Atatürk Blv No:327/1, Tarsus	3484251	3694075		9
+Şengöz Mandıra	Atatürk Caddesi 29, Menemen	2707413	3861118	33	9
+Kuafor Senol	1714. Sk. No : 28/A, Şehzadeler	2743080	3861696	33	3
+Şen Oto	2. Canan Sk. No:6, Osmangazi	2906147	4020103	27	9
+Köfteci ŞENCAN	İstiklal Cd. Belediye İş Mrk No:68, Biga	2724358	4022768	1	9
+Sencey Kalip	14. Sokak 17, Yunusemre	2733376	3864136	33	9
+Şengel Residence	Eren Yildirim Sk. No:14, Söke	2741518	3775359	32	9
+Sena pastanesi	Kadırga Limanı Cd. No:69, Fatih	2896909	4100511	33	9
+Senguloglu Baklava	Çekirge Cd. No:126 D:130, Osmangazi	2902369	4020191	33	9
+Sennin School	205. Sokak 44, Nilüfer	2891866	4022458	10	9
+Sennin School	205. Sokak 44, Nilüfer	2893324	4021833	10	9
+Sena Kablo	7016. Sokak 12, Merkezefendi	2906676	3783001	4	9
+Sena Eczanesi	Ada Caddesi 249B, Akyazı	3062392	4067952	7	9
+Sena flowers	Adalet Mh. Tuna Cd. No: 33 Merkezefendi	2902954	3778286	33	9
+Sentinus Cafe	Mahallesi, Eski Çınar Sk. No:1326, Bakırköy	2884927	4098427	2	9
+Sense Güzellik	58. Bulvar Cd. NO:123 /1, Zeytinburnu	2890419	4098759	33	9
+Sentina Tekstil	Şehnameci Sokak & Koska Caddesi , Laleli 24/3, Fatih	2895898	4100817	33	9
+Şenöz Otomotiv	Akan Sokağı No:13/3, Pendik	2923494	4089111	27	9
+Senfit Spor	Arı Cd. No:2 A D:1, Kağıthane	2896437	4108009	24	9
+Şenpazar Travel	Engin Sokağı No:67, Kağıthane	2898561	4108757		9
+Şenay FEYZİOĞLU	Yıldız Posta Cd, İstanbul	2900741	4106596	33	9
+Sena Baharat	Selahattin Pınar Cd. 29/A, Şişli	2899968	4106873	17	9
+Sena Bilgisayar	Esnaf Sitesi B Blok Kat:2, Ereğli	3403799	3749884	33	9
+Şenbayrak Petrol	Turhan Cemal Beriker Bulvarı 192, Seyhan	3529962	3699360	14	9
+Sense Tanıtım	Beştepe Mahallesi Yaşam Caddesi Neorama İş Merkezi Kat: 6 No: 25, Yenimahalle	3280510	3991277		9
+Sen Fishing	Ceyhun Atuf Kansu Cd. 10/A, Çankaya	3281658	3990598	1	9
+Şenortaklar CAM	15 Nolu Sokak, Gemlik	2918213	4042403		9
+Senesenevler Manolya	Şemsettin Gunaltay Caddesi, Kadıköy	2909148	4096228	33	9
+Automotive Senel	Alemdağ Cd No:51 D:2, Ümraniye	2908200	4102541	33	9
+Senamed Medikal	Yeni Bağdat Caddesi 126, Gebze	2939723	4079610	6	9
+Sena Petshop	Ahlat Ağacı Sk. No:16, Kartal	2920439	4091682	33	9
+Sendeo Soğanlık	Gümüşpınar Mahallesi Zühre Sokak No:12C, İstanbul	2920280	4091600		9
+Şenlik Tesisleri	Ömerli Merkez Mah. Eski Şile Yolu, Ümraniye	2915723	4103533	1	9
+Şenlioğlu mobilya	3004. Sk. no:66, Kahramankazan	3269571	4021471	33	3
+Şentepe Groos	Ünsal Cad, Yenimahalle	3279290	3998279	19	9
+Şenol Mobilya	Düzce	3116302	4083699	33	3
+Senpazar Belediyesi	Cumhuriyet Cad, Şenpazar	3323142	4180974		9
+Şenocak Gıda	M. Kemal Cad No::94, Altınordu	3794688	4097640	33	9
+Şengüller Otomotiv	İpek Yolu Cd. No:148, İpekyolu	4336486	3848624	33	9
+Şenkal Taş Fırın	130. Sk. No:10, Seferihisar	2678489	3819346	33	3
+Şenol Motor Showroom	Şht. Rıdvan Çakır Cd. No:13, Didim	2726810	3737385	33	9
+Elim Sende Anaokulu	3091. Sokak 2/1, Torbalı	2735740	3815992	10	9
+Şen Koruk Şurubu	1. Sk. No:109, Dikili	2682327	3902788	2	3
+Şener Çağlar Phone	Fevzi Paşa Blv no : 98, Konak	2713599	3842239	33	9
+Havranli Sen Kokorec	Yılmaz Akpınar Blv, Havran	2709661	3955527	1	9
+İzmir Sağlık Sen	Hürriyet Bulvarı 3/1, Konak	2714054	3842515	6	9

@@ -1,0 +1,401 @@
+#3_58_80 3_53_80 3_56_75 3_53_81 3_52_76 3_71_81 3_57_81 3_74_74 3_54_76 3_65_79 3_53_76 3_53_77 3_54_75 3_52_77 3_55_79 3_55_76 3_54_77 3_56_79 3_60_77 3_53_79 3_52_79 3_52_80 3_69_81 3_58_73 3_57_82 3_58_82 3_59_81 3_53_83 3_64_75 3_69_77 3_70_77 3_57_80 3_51_80 3_58_75 3_78_77 3_61_73 3_67_82 3_55_75 3_53_78 3_61_75 3_64_72 3_78_75 3_62_73 3_58_81 3_65_80 3_55_81 3_63_75 3_75_74 3_72_73 3_54_78 3_60_76 3_58_77 3_69_73 3_55_80 3_70_74 3_59_80 3_65_75 3_60_81 3_54_79 3_65_82 3_62_82 3_88_75 3_73_82 3_55_74 3_72_72 3_71_74 3_63_82 3_56_74 3_58_74 3_60_79 3_70_73 3_68_73 3_52_78 3_52_81 3_82_75 3_55_77 3_76_75 3_66_74 3_72_74 3_56_80 3_70_76 3_68_78 3_86_78 3_59_78 3_81_82 3_72_78 3_73_81 3_78_80 3_53_82 3_69_79 3_76_73 3_52_82 3_52_83 3_83_81 3_74_73 3_57_76 3_65_76 3_80_75 3_75_81 3_55_82 3_76_81 3_79_82 3_73_75 3_72_82 3_56_73 3_55_73 3_57_73 3_59_72 3_81_75 3_54_74 3_61_74 3_59_73 3_58_72 3_61_77 3_62_78 3_62_77 3_61_79 3_56_76 3_62_81 3_58_78 3_71_80 3_66_80 3_57_77 3_73_80 3_60_72 3_76_79 3_62_76 3_74_79 3_77_74 3_74_77 3_60_73 3_71_77 3_80_80 3_69_75 3_63_81 3_80_79 3_54_81 3_54_82 3_68_76 3_76_80 3_64_73 3_83_75 3_81_74 3_56_82 3_86_79 3_63_73 3_65_72 3_66_72 3_65_73 3_68_72 3_67_72 3_68_75 3_54_80 3_73_72 3_67_73 3_66_73 3_76_76 3_82_82 3_67_76 3_86_76 3_61_82 3_64_79 3_74_82 3_57_75 3_88_79 3_77_75 3_72_80 3_82_74 3_63_78 3_74_81 3_82_79 3_70_81 3_59_75 3_54_73 3_71_72 3_68_83 3_61_81 3_54_83 3_58_79 3_86_77 3_84_76 3_59_76 3_55_78 3_73_76 3_66_79 3_64_83 3_75_75 3_63_76 3_68_79 3_56_77 3_83_82 3_84_74 3_78_82 3_79_77 3_60_78 3_74_80 3_68_77 3_70_84 3_81_81 3_59_74 3_77_81 3_70_82 3_67_83 3_84_81 3_79_74 3_68_81 3_67_81 3_60_75 3_78_79 3_58_76 3_57_74 3_75_82 3_73_74 3_71_83 3_60_74 3_69_76 3_57_78 3_56_78 3_79_80 3_57_79 3_67_79 3_70_79 3_70_83 3_63_74 3_82_76 3_84_77 3_83_77 3_86_81 3_55_83 3_74_76 3_65_74 3_56_83 3_73_79 3_78_81 3_83_79 3_79_81 3_69_82 3_60_80 3_66_76 3_65_81 3_80_81 3_64_74 3_64_82 3_62_75 3_67_77 3_59_77 3_69_78 3_77_73 3_59_79 3_78_76 3_79_79 3_61_78 3_62_79 3_63_79 3_63_77 3_79_78 3_80_77 3_74_75 3_64_76 3_64_78 3_65_77 3_67_74 3_68_74 3_69_74 3_67_75 3_68_82 3_71_73 3_70_75 3_71_76 3_71_75 3_65_78 3_66_77 3_67_78 3_66_78 3_70_78 3_71_79 3_71_78 3_69_83 3_75_73 3_59_82 3_61_80 3_62_80 3_64_81 3_64_80 3_63_80 3_66_81 3_67_80 3_68_80 3_70_80 3_69_80 3_60_82 3_66_82 3_72_71 3_73_73 3_72_76 3_72_75 3_72_81 3_82_77 3_72_83 3_74_78 3_63_83 3_76_74 3_76_78 3_77_76 3_75_76 3_78_74 3_78_73 3_80_73 3_81_76 3_80_74 3_81_77 3_84_78 3_77_77 3_78_78 3_79_76 3_79_75 3_80_76 3_75_79 3_66_83 3_65_83 3_66_84 3_82_78 3_77_79 3_77_80 3_77_82 3_80_82 3_81_80 3_82_81 3_82_80 3_81_79 3_83_76 3_85_75 3_84_75 3_83_74 3_86_80 3_83_80 3_84_80 3_85_80 3_85_79 3_85_78 3_85_77 3_87_80 3_89_74 3_87_78 3_87_77 3_85_74 3_85_81 3_84_82 3_88_76 3_87_75 3_88_74 3_85_83 3_85_82
+Salonİzmir	Koşuyolu Cd. no:15/a, Salihli	2816155	3847718	33	9
+Salve	Emirbeyazıt Mahallesi 28 Sokak No: 8A/4 Mola City Avm, Menteşe	2836859	3719563	2	9
+Saltator	Plaj Yolu Sokak Suadiye Park A Blok No:18 Kat:3, 34740, Kadıköy	2908019	4095677	1	9
+Salonika 1881	Süleyman Yılmaz Cd. No:9, Kaş	2941581	3626392	1	9
+Saloon Ayss	Cumhuriyet Cd, Kemer	3053328	3659723	33	9
+Salman patisserie	Haşimişcan Mah. Fevzi Çakmak Cd. Uluç Apt. No: 7/1-A, Muratpaşa	3070834	3688103	33	9
+Salt Cam	Akbelen Blv. No:177/A, Toroslar	3459109	3682848		9
+Salkım Burgaz	Fatma Günhan Sk No:6/B No:6/B 1, Selçuk	2738962	3784427	1	9
+Saloon Burger	E5 üzeri 5m Migros, Barış Mah. Sakarya Cad, Avm, Beylikdüzü	2865751	4100772	3	9
+Saloon Burger	Mevkii, Köyaltı, Değirmenbahçe Cd. No:34, Bahçelievler	2881561	4101165	3	9
+Saloon Burger	Selmani Pak Cd. No:30, Üsküdar	2901732	4102515	3	9
+Saloon Burger	Eski Edirne Asf. 408 F Blok, Gaziosmanpaşa	2887722	4107999	3	9
+Saloon Burger	Cendere Cad. No:28 D:164, Kağıthane	2898191	4108613	3	9
+Saloon Burger	Mecidiyeköy Yolu Cd. No:12, Şişli	2899195	4106765	3	9
+Saloon Burger	Atatürk Cd. No:41 D:G, Maltepe	2913173	4092571	3	9
+Saloon Burger	Fatih Sultan Mehmet Cd. 34-1, Beykoz	2909144	4109374	3	9
+Saloon Burger	Alemdağ Cd. No:940, Ümraniye	2917859	4101536	3	9
+Saloon Burger	Tugay Yolu Cd. No:67, Maltepe	2916355	4091854	3	9
+Mabolla Saloon	Mola City Avm, Emirbeyazıt Mahallesi Uğur Mumcu Bulvarı 28. Sokak No:, Menteşe	2836882	3719594		9
+Salon Isilay	Ortanca Cd. No:70, Pendik	2923598	4087864		9
+Salon Kalamış	Fener Kalamış Cd. 91/A, Kadıköy	2903828	4097016		9
+Tatar Salim	Küçükbakkalköy Atilla İlhan Cd &, Efe Sk. No:4, Ataşehir	2910969	4098616	1	9
+Saltbae Burger	Caddebostan Mah, Bağdat Caddesi, Mengüç Apt. NO:311/1, Kadıköy	2906956	4096641	3	9
+Salon Elit	Abdurman Gazi Mah. Bosna Bulvarı, Sezgin Sk. No 5 Kat 4, Sultanbeyli	2926258	4096907		9
+Salon ARYA	Adnan Menderes Caddesi 102, Adapazarı	3039721	4076672		9
+Salon Galata	Bankalar Cd. No:3 D:A, Beyoğlu	2897465	4102367	1	9
+Salt Galata	Bankalar Cd. No:11, Beyoğlu	2897348	4102391	21	9
+Salpa Bar	Piri Çavuş Sk. No:3, Kadıköy	2902746	4098905	20	9
+Salt Beyoğlu	İstiklal Cd. No:136, Beyoğlu	2897615	4103213	21	9
+Salon Figaro	Dr. Cemil Bengü Cd. No:15 Kat:6, Kağıthane	2898313	4107118		9
+Salon sanat	Beşiktaş	2903033	4108148	33	4
+Saltat Clinic	Lale Sokağı No:16, Beşiktaş	2901696	4107799	33	9
+Salon Hakan	Elmalı Hamdi Hoca Cd. No:16 D:H, Selçuklu	3250467	3796074	33	9
+Saltanat tesisleri	aksaray çevreyolu kavşağı no 4, Karatay	3255564	3794948		9
+Saloon HY	Capella Park, Gençlik Bulvari No:41, Odunpazarı	3049619	3975046	33	9
+Salon Sarmasik	Merkez/Kütahya, Karayolu Blv No:62, 43100	3005106	3937751		9
+Salaş Meyhane	Bestekar Cd 22/B, Çankaya	3285793	3991111	1	9
+Salon İpek	Ankara Yolu Caddesi 579, Yıldırım	2914687	4019336		9
+Salon 1001	Açelya Sk. No:2-6 A Kat:4, Sultanbeyli	2924988	4097116		9
+Salep Evi	Bayramarımı Cd. 25/2, 19 Mayıs	3609147	4151564	2	9
+Salon Medo	Gap Cd. Gap apt no 7, Haliliye	3881013	3717266	33	9
+Saltukhan kahve	1. Cadde no:230, Artuklu	4073837	3731329	2	9
+Müdavim Pide Salonu	11048 Sk No:2-A, Çeşme	2637514	3828651	1	4
+Salkım Söğüt Alacatı	11043 Sk No:4, Çeşme	2637527	3828500	1	4
+Kordon Çorba Salonu	Ziveriye Sk. No:15/A, Çanakkale	2640663	4015187	1	9
+sude güzellik salonu	değirmenönü mah meserret sokak, sevgi yolu 44/a, Merkezefendi	2908506	3777032	33	9
+Ceren çorba salonu	Eski Havra Sk. no:18/A, Çanakkale	2640578	4014598	1	9
+Teras Düğün Salonu	Ovaeymir, Çine Cd. No: 7 , 09020, Giriş Arkadan, Efeler	2783853	3781749		9
+Masal Düğün Salonu	Şht. Mehmet Kopar Cd. No:11, Kırşehir	3416482	3917378		9
+Mola Kahvaltı Salonu	Sabuni, Eski Cami Altı Bedesten Çarşısı Yanı, Kuyumcular Sk. No:6, Edirne	2655461	4167620	2	9
+Okyanus Güzellik Salonu	103. Sk. No:25, Edirne	2658137	4166846	33	4
+Ugurlu Dugun Salonu	Eğitim Cd. No:5, Yıldırım	2910916	4018848		9
+Salkım Sahil Evi	Hanım Pınarı mevkii no 11, Marmaris	2808956	3670796	4	9
+Saliha Sultan Pastanesi	Çarşı Yolu Cd. No:6 D:1, Fethiye	2894265	3675344	33	9
+Ustalar Pide Salonu	Üzümlü köy girişi Kalkan Antalya, Kaş	2940027	3631790	1	9
+Baia Salima Kemer	Göynük Mah, Atatürk Cd. No:147-1 D:1, Kemer	3057018	3670634	4	9
+Van Kahvalti Salonu	İstiklal Cd. 17A, Akdeniz	3463292	3680161	1	9
+Kebap 32 Salih	Fatih Cd. No:12, Muratpaşa	3070100	3690348	1	9
+Almore Hair Saloon	Şekerhane mah Atatürk cd, Alaaddin Gaybi Sk. 18 c, Alanya	3199967	3654359	33	9
+Hayal Düğün Salonu	Akyazı Cd No:33, Ataşehir	2914251	4098125		9
+Nil Pasta Salonu	Mithatpaşa Cd. gurbet apt 325/A, Narlıdere	2700497	3839436	33	9
+Çınar Düğün Salonu	1. Tan Sk. No:11/A, Uşak	2940392	3868225		9
+Kent Düğün Salonu	Dernek Cd. No:4 D:3, Kağıthane	2899593	4107940		9
+Burcu Düğün Salonu	Mahmutbey Cd. No:10, Küçükçekmece	2879177	4103557		9
+Bahçelievler Kebap Salonu	Ali Rıza Avni Bulvarı 10A, Karabağlar	2711787	3840184	1	9
+Perestan Pide Salonu	1005. Sk. No: 16 D:C, Selçuk	2737058	3794947	1	4
+Anıl Pide Salonu	1851. Sk. No: 43/A, Karşıyaka	2712195	3846455	1	4
+Mavrova Kahvaltı Salonu	Foça	2689714	3871230	1	4
+Kervan Kebap Salonu	159. Sk. No:1, Nazilli	2832643	3791518	1	4
+Çiçek Düğün Salonu	Manas Blv. No: 91, Bayraklı	2717420	3845895		9
+Sevgi Güzellik Salonu	Altıntaş, 459. Sk. no:14A, Konak	2712431	3840657	33	9
+İmza Düğün Salonları	2108/13. Sk. No:1, Bayraklı	2717977	3846828		4
+The Saloon Ege Perla	Ege Perla, Adalet Mahallesi Ozan Abay Caddesi No:8 D:8, Ozan Abay Cd., Konak	2717422	3844753	33	9
+Nisa Güzellik Salonu	789. Sk. No:9/b, Sincan	3253014	4001133	33	4
+Safir Düğün Salonu	Aydın - Muğla Karayolu üzeri 1.km, Efeler	2783856	3781599		9
+Güney Kebap Salonu	1700. Sokak 10A, Şehzadeler	2742798	3861591	1	9
+Yıldız Dugun Salonu	77. Sokak 10, Palandöken	4124658	3987691		9
+Caglayan Pide Salonu	B.Menderes cd no:17/B, Yenipazar	2819570	3782428	1	9
+Doyuran Pide Salonu	Çarşı, Büyük Menderes Cd. no 11, Yenipazar	2819565	3782343	1	9
+Epila Güzellik Salonu	Atatürk Blv. No: 7 Kat: 1, Nazilli	2832680	3791825	33	9
+Keskinel Kebap Salonu	Akdeniz Cd. No:1, Ödemiş	2797194	3822816	1	9
+Ozan Düğün Salonu	1. Okul Sk. No:4, Dinar	3016191	3806803		9
+Luna Salihli AVM	Park Cd. No:63, Salihli	2812490	3848283	33	9
+Salihli Devlet Hastanesi	Şühada Cad. No:4, Salihli	2814059	3847837	5	9
+Kula pide Salihli	mt ilerisi, Sağlık mahallesi şüheda caddesi;78 Sağlık mh. Şüheda cd., Salihli	2813842	3847979	3	9
+Özel Salihli Hastanesi	Menderes Caddesi 48, Salihli	2815055	3848333	5	9
+Karadeniz Pide Salonu	Halkalı Cd No:105, Küçükçekmece	2879716	4100068	1	9
+Çağrı Düğün Salonu	Katlı Otopark Üstü, Fevzi Çakmak Cd. Kat:9 No:56, Osmangazi	2906100	4019043		9
+Çilli Döner Salonu	30. No-, Fevzipaşa Cd. No:1, Mustafakemalpaşa	2839860	4003368	1	9
+Özaylar Izgara Salonu	Mustafakemalpaşa	2839854	4003392	3	4
+Şirin Pide Salonu	Çarşı İçi Taksi Durağı Arkası, Mustafa Kemal Paşa Caddesi, Karacasu	2860714	3772939	1	9
+Nuray kuaför salonu	Tahtakale mahallesi sabuncuoğlu apartmanı Çelebiler Caddesi no16/11, Osmangazi	2905997	4018343	33	9
+Sultan Wedding Salons	Selamet Ulubatlı Hasan Bulvarı No:81-97, Ulubatlı Hasan Blv. 81-97, Osmangazi	2907000	4019493		9
+Tofas Spor Salonu	Nilüfer Hatun Cd. No:133	2897195	4022728	24	9
+Emma Beauty Salon	Hisar Sok. Selova 1, Apt. No:2, Nilüfer	2897410	4021666	33	9
+Banicka Kahvaltı Salonu	Hamidiye Cd. No:94, Osmangazi	2899186	4024270	1	9
+Davetce Düğün Salonu	306. Sk. No: 7, Osmangazi	2904064	4021174		4
+Saloon Alp Ardıç	Çandarlızade İbrahim Paşa Cd. No:111 A Blok D:9, Süleymanpaşa	2756060	4099093	33	9
+Can Düğün Salonu	İstasyon Cd. No:29, Lüleburgaz	2733504	4135774		9
+Koc Dugun Salonu	Eren Sokak 28B, Bayrampaşa	2889481	4105918		9
+Salon Mehmet Erkan	Fatih Mah Kordon Boyu Cad, Ereke Sk. Beyaz Yalı Konakları C Blok 6/1, Büyükçekmece	2859221	4101722	33	9
+İpek Düğün Salonu	Köşk Sokak 19, Küçükçekmece	2879671	4101098		9
+Apaydın Düğün Salonu	Mercan Sk. No:17 Kat:3, Küçükçekmece	2879994	4104960		9
+Öznur Düğün Salonu	Namık Kemal Caddesi 61, Bağcılar	2885294	4105485		9
+CeyCey Güzellik Salonu	No:12, Azcanlar Sk. no :12, Çerkezköy	2799916	4129198	33	9
+Altınsaray Düğün Salonu	Kuruçay Caddesi 10, Şişli	2896317	4105369		9
+Süsen Güzellik Salonu	İncirli Cd. No:76, Bakırköy	2887083	4099054	33	9
+Bahar Düğün Salonu	Ihlamurkent Mahallesi Kartopu Caddesi No:75, Odunpazarı	3053156	3974062		9
+Tarcinci Dugun Salonu	Dedepaşa Sok. No:5, Fatih	2894193	4101177		9
+Kristal Düğün Salonu	Cerrahpaşa Cd. No:24, Fatih	2894646	4100852		9
+Lemar Düğün Salonu	Turabi Baba Cd. No:107, Beyoğlu	2896651	4103151		9
+Fiba Salon İKSV	İstanbul Kültür Sanat Vakfı Nejat Eczacıbaşı Binası Bereketzade, Beyoğlu	2897190	4102837		9
+Salute Pub and Restaurant	Saffeti Paşa Sokağı 4/A, Fatih	2897693	4101308		9
+Saloon Burger - Kadıköy	Söğütlüçeşme Cad. No:19, Kadıköy	2902674	4099104	3	9
+Saltbae Burger Galataport	Kılıçali Paşa Mahallesi Meclis-i Mebusan Caddesi Dış Kapı No:8 İç, Beyoğlu	2898623	4102741	3	9
+Cumhuriyet Sergi Salonu	İstiklal Caddesi 2, Beyoğlu	2898482	4103609	21	9
+Simge Düğün Salonları	Fatih Sultan Minberi Cd. No:98, Beyoğlu	2895871	4104909		9
+Guler Dugun Salonu	Buhara Caddesi 1C, Sincan	3256700	3995884		9
+Yurdakul Dugun Salonu	Ordu Cd. No:270 A, Gaziosmanpaşa	2893156	4105894		9
+Salt Fried Chicken	Şair Nedim Cd. No:46/A, Beşiktaş	2900098	4104433	1	9
+Saltbae Burger Nişantaşı	Reasürans Han 1, Abdi İpekçi Caddesi 57, Şişli	2899312	4104812	1	9
+Hotel Lago Di Salda	1.Küme Evleri Mevkii No:55, Yeşilova	2968697	3751487	4	9
+Saltbae Burger Kanyon	Esentepe MAHALLESI Büyükdere Caddesi, Kanyon AVM No:185, Şişli	2901132	4107809	1	9
+Sarıyer Düğün Salonu	Boğazkent Konakları, Tuğrul Sokak 12, Sarıyer	2904508	4117882		9
+Öncü Düğün Salonu	Yaka Cd, Meram	3243525	3786846		9
+İncilipınar Fitness Salonu	İncilipınar Cd, Pamukkale	2909782	3775903	24	9
+Şehzade Düğün Salonları	Atatürk Bulvarı 144, Pamukkale	2915228	3781149		9
+Deda Düğün Salonları	Ankara Asf. 5. km, Merkezefendi	2912123	3781759		9
+Ferah Kebap Salonu	Kutlubey Mah. 120. Cad, Atatürk Parkı İçi No:13, Isparta	3055777	3776443	1	9
+Gülçin Pide Salonu	Dede Hasan Sk, Uşak	2940446	3867474	1	9
+Ersoz Pide Salonu	Değergeç Sk. No:5, Uşak	2940636	3867721	1	9
+Gözdeluxe Güzellik Salonu	yazır mahallesi sultan caddesi İkonia iş merkezi no:27/U, Selçuklu	3250869	3795707	33	9
+Zeytin Kahvaltı Salonu	Org. Kıvrıkoğlu Cd. No:70, Tepebaşı	3044288	3979652	2	9
+Fuar Dugun Salonu	Fuar Alanı İçi, İsmet Atilla Cd, Afyonkarahisar	3056348	3876290		9
+Doyuran Kahvaltı Salonu	Demirciler Sk. No:7/C, Odunpazarı	3051564	3977176	1	9
+GYMini Cimnastik Salonu	Gündüz Ökçün Blv, Tepebaşı	3045722	3978640	24	9
+Salon Lidya Park	Karadağ Sk. No:37 Z02, Odunpazarı	3049116	3975708		9
+Havuzbası Dugun Salonu	Vefa Mah, Kütahya	3000221	3943366		9
+Yeşilay Düğün Salonu	Defne Sk. No:19, Kütahya	3001861	3940972		9
+Mavi Düğün Salonları	1904. Sk. no:19/D, Etimesgut	3263925	3993433		4
+Sena düğün salonu	Ereğli Yolu, Karaman	3325132	3720059		9
+Düveroğlu Kebap Salonu	Mutlukent Mahallesi, 2432. Cadde & 1924 Sk. 117-119-121, Çankaya	3270213	3989144	1	9
+Salon Gökhan Çeklü	Nazım Hikmet Cd Serapark Sitesi D:50/H, Seyhan	3528117	3702349	33	9
+Brush and Co Hair Saloon	İncek, İncek Vista Avm, Çankaya	3273460	3983027	33	9
+Saray Balo Salonu	Gazi Sk. No:12, Kozan	3581600	3744743		9
+Ezgi Dugun Salonu	Küçüksu Caddesi 10, Ümraniye	2910096	4102550		9
+Livane Döner Salonu	Orhangazi Cd. No:97, Gemlik	2916293	4042812	3	9
+Hassoylu Kebap Salonu	Manastır Yolu No:92, Tuzla	2928664	4081730	1	9
+Merkez Pide Salonu	Cami Pasajı, Merkez 305. sokak D:33, Ortahisar	3975563	4099979	1	9
+Hisar Döner Salonu	Şebboy Cd. no1, İnegöl	2950732	4008125	1	9
+Lider Balo Salonu	Ankara Caddesi 3, İnegöl	2957057	4006447		9
+Altinpark Dugun Salonu	yeni havalimanı kavşağı, Kamışlı Blv, Bağlar	4017229	3791276		9
+Royal Salon Isletmeciligi	Üsküdar-İçerenköy Yolu Cd. No:48, Ataşehir	2911149	4097113		9
+Vedat İşkembe Salonu	Bağdat Cad. No:271, Maltepe	2912238	4093687	1	9
+Suleymaniye Dugun Salonu	Tülay Sokak 21, Maltepe	2913060	4093985		9
+Saz Düğün Salonu	No:160, Aydos Cd, Pendik	2926780	4091940		9
+Arslan Dugun Salonu	Ferhatpaşa Mah Karadeniz Cad G101 Sok. No:56, Ataşehir	2917335	4099012		9
+Pretty Güzellik Salonu	Abdurrahmangazi Mahallesi Emir Caddesi 21/3 Sultanbeyli Kaymakamlık	2926015	4097035	33	9
+Subaşı ızgara salonu	Atatürk Blv. No:26, Bilecik	2997900	4014384	1	9
+Parlaten Güzellik Salonu	Sakızağacı Caddesi 76, Keçiören	3286110	3999908	33	9
+Altın Spor Salonu	Şehit Süleyman Efe Caddesi 21A, Keçiören	3285276	4000815	24	9
+Mamikler Düğün Salonu	Kurnaz Sk. No:5 D:7, Derince	2983454	4075743		9
+Cati Dugun Salonu	Hürriyet Cd. No:55, Derince	2984396	4075874		9
+Salash Kebap Dürüm	Bağlar Cd. No:49/A, Serdivan	3036109	4076625	1	9
+Ozturkler Düğün Salonu	highway Öztürkler junction, Kültür, D100, Düzce	3115374	4084813		9
+Salaş Bahçe Restaurant	şirin caddesi no:60/A, Arsuz	3611598	3655951	1	9
+Salon Sena Bolat	8010. Sk. no: 10, Osmaniye	3623992	3706153	33	4
+Yağız Düğün Salonu	Hacı Murat Cd. 15/A, İlkadım	3633734	4127170		9
+Özterme Pide Salonu	19 Mayıs Cumhuriyet Caddesi No:34, İlkadım	3633649	4128852	1	9
+İstasyon Dügün Salonu	Tren Gari, Dulkadiroğlu	3693049	3756451		9
+Cevizaltı Düğün Salonu	Mah.Kartalkaya Bulv No:308, Pazarcık	3731367	3749681		9
+Sevgi Ciger Salonu	Şehitlik Mahallesi İpekyol Bulvarı Trafo yanı .Gayberi apartmanı altı, Haliliye	3878449	3716341	1	9
+İkiler Ciğer Salonu	Meşarkiye Cd. No:2, Eyyübiye	3879047	3714910	1	9
+Movapark Düğün Salonu	Movapark, Kızıltepe	4063919	3723717		9
+Şatopark Düğün Salonu	Bağcılar Mahallesi Yeni Hal 3. Cadde No 11, Bağlar	4016719	3792352		9
+Onur Düğün Salonu	Kilise Sk. No:1, Palandöken	4127589	3991327		9
+Arena Fitness Salonu	Ordu Cd. No:71, Erzincan	3949195	3975696	24	9
+Aşgana Düğün Salonu	Dere Mevkii Küme Evler 16/1, Espiye	3887191	4101036		9
+Sahil Pide Salonu	Sahil Caddesi, Dr. Erdem Dülger Blv. 30/A, Görele	3900486	4103231	1	9
+Glory Düğün Salonu	1. Sokak 47, Altınordu	3782560	4100985		9
+Bizim Bahçe Kahvaltı Salonu	Lozan Cd. No:21, Edirne	2653557	4165849	1	9
+Thai Rose Massage Saloon	1967/1. Sk. No:19, Muratpaşa	3076113	3685266	33	4
+So Nice Salon Concept	Çağlayan Mah. 2017 Sk. Bakgör Sitesi, A Blok 21/B, Muratpaşa	3076772	3685306	33	9
+Gölgen Hair Beauty Saloon	Atatürk Blv. No:93, Alanya	3199015	3654576	33	9
+MK Hair Saloon Alanya	106. Sk. 30/D, Alanya	3202472	3654699	33	4
+Salim Yılmaz Anadolu Lisesi	4203 Sok, Akdeniz	3462018	3679079	10	9
+Moss Estetik & Güzellik Salonu	Gülveren Caddesi 29, Manavgat	3144398	3678164	33	9
+MOR BEYAZ Güzellik Salonu	Atatürk Blv. No:31/A, Uşak	2940140	3867072	33	9
+Tarsus Aşiyan Düğün Salonu	Yavuz Donat Bulvarı 50B, Tarsus	3488991	3693016		9
+Bedii Usta Kebap Salonu	3415. Sk. No:1, Tarsus	3489699	3691697	1	4
+Şeref Usta Kebap Salonu	Ali Rıza Avni Blv No: 15 A, Karabağlar	2711903	3840168	1	9
+Karadeniz Pide Ve Lahmacun Salonu	Cumhuriyet Mah. Kazımpaşa Cad. No:88/A (Askerlik Şubesi Yanı), Şarköy	2711805	4061111	1	9
+Ceylan Kır Düğün Salonu	mugla karayayolu 3 km no 63, Efeler	2783937	3781307	1	9
+Cemre Pide Pizza Salonunu	Arpacılar Cd. No:11/A, Koçarlı	2770450	3776077	1	9
+gümüş garden düğün salonu	Kooperatif Durağı, Kemalpaşa	2744526	3842437		9
+Köfteci Kasap Bülent Salcı	D550, Çine	2795840	3769151	1	4
+Bozdoğan Pide Salonu Nazilli	NAZİLLİ EVRANLI MEZARLIĞI ÇAPRAZI, Ordu Cd. NO:164/1A D:1B	2830236	3790966	1	9
+Thor Gym Spor Salonu	Atatürk Blv. No: 33/B, Nazilli	2832954	3791832	24	9
+Türkiye İş Bankası Salihli Şubesi	Mithatpaşa Cd. No:155, Salihli	2813967	3848635	12	9
+Yenİ Beyzade Kebap Salonu	ERTUĞRUL MAH HÜKÜMET CAD, Şükran Sk. NO: 9/A, Süleymanpaşa	2751265	4097755	1	9
+Konya Pide Lahmacun Salonu	F. Rüştü Zorlu Cd. No:5, Dursunbey	2862789	3958600	1	9
+Çekirge Kapalı Spor Salonu	1. Kadife Sk, Osmangazi	2902413	4020411	24	9
+Fatih Düğün Salonu Bursa	2. Karahan Sokak 17, Osmangazi	2905649	4021646		9
+Valide Sultan Kebap Salonu	İhsaniye Sk. No:14, Süleymanpaşa	2751312	4097749	1	9
+Havalim Hair Saloon and Makeup	Mehmet Akif Ersoy Mahallesi Albayrak Meydanı 10021 Sokak Meydan, Merkezefendi	2903903	3778639	33	9
+Saltbae Burger Aqua Florya	93 Yeşilköy Halkalı Caddesi, Bakırköy	2879730	4096564	3	9
+Hanzade Corba & Kebap Salonu	Firuzköy Blv. No:76/A, Avcılar	2871353	4099888	1	9
+Nukhet Kuafor ve Guzellik Salonu	Fatih mahallesi Turgut Özal Bulvarı İnan Ap.No.29/A, Büyükçekmece	2859805	4101757		9
+Esin Kına Davet Salonu	İnönü Mahallesi Kemal Paşa Caddesi 355. Sokak No:21/1 A İç Kapı No, Esenyurt	2868971	4102339		9
+Sarihan iskembe salonu(cennet)	E5 yolu Üzeri 58/A, Bakırköy	2878778	4098679	1	9
+Onurum Davet ve Düğün Salonları	Onur Plaza, Osmanlı Cd. NO:25 KAT:3, Beylikdüzü	2862939	4100625		9
+Dejavu Saloon Bayan Kuaförü	1. İkitelli Cad. No:164/B, Küçükçekmece	2879436	4105487	33	9
+Asya Düğün Davet Salonu	Güneşli, Bağlar Mahallesi Atatürk Caddesi 29.sok, Bağcılar	2882776	4102992		9
+Beyaz Saray Düğün Salonu	Hasköy	4168322	3868422		4
+Ersin Düğün Salonu Lüleburgaz	Acı Çeşme Sokak 44, Lüleburgaz	2734956	4140620		9
+gold wedding düğün salonu	kavaklı yolu üzeri royal bilginç hotel karşısı kale seramik kat, D:2, Kırklareli	2721613	4172047		9
+Oz Urfa Kebap Salonu	Namık Kemal Cd. No:13, Pendik	2923491	4087877	1	9
+Asiller Kebap ve Lahmacun Salonu	İncirli Caddesi & Asiller Sk. 2/B, Bakırköy	2887185	4098555	1	9
+Saltbae Burger Istanbul Airport	Istanbul Arpt, IGA, Dış Hatlar Terminali, Terminal Caddesi No:1, Arnavutköy	2874501	4126212	1	9
+Yıldızlar Düğün & Davet Salonu	114. Sokak 2, Zeytinburnu	2890369	4099766		9
+Ercan Prestij Düğün Salonu	Nine Hatun Mh Çinçindere Cad, 149. Sk. No:6 D:A, Esenler	2887595	4103452		9
+Yunus 3 Düğün Salonu	1102. Sokak 1A, Esenler	2888514	4103716		9
+29 Ekim Iskembe Salonu	Dudu Odaları Sk. no:13, Beyoğlu	2897720	4103437	1	9
+Reset Hair Salon Acibadem	Acıbadem Caddesi 230A, Üsküdar	2905540	4101412	33	9
+Çınar Karadeniz Pide Salonu	Ana Çeşmesi Sk. No:9, Beyoğlu	2898361	4103697	1	9
+CevizAltı Köfte Salonu KARTALTEPE	Fatih Cd. No:26, Bayrampaşa	2890401	4105458	1	9
+Besler Plaza Düğün Salonu	Çamlıca Mahallesi Gazi Caddesi,1725. Sokak, No:5, Bucak	3058085	3745029		9
+Denizli Corba ve Izgara Salonu	1925. Sk. No:1, Pamukkale	2909970	3777336	1	4
+Cristal kına ve düğün salonu	Karşehir Ulu Cami, Saydamlar Sokak 9, Karatay	3254418	3787226		9
+Crystal Gold Düğün Salonu	Öztekinler Sk. no:39, Selçuklu	3249551	3795565		9
+Salih Zeki Anadolu Lisesi	Okçular Sk. No:3, Odunpazarı	3051269	3974815	10	9
+Abdüsselam Balaban Kebap Salonu	Özger Sk. No:12 D:B, Odunpazarı	3051931	3977147	1	9
+Kordon Pide Ve Kebap Salonu	MİGROS MARKET VE ŞOK MARKET YANI, Nilüfer Cd. No:22/C, Odunpazarı	3054053	3973790	1	9
+Hanzade Düğün Salonları Organizasyon	Kütahya	3002570	3940998		4
+Zafertepe Ozdilek Düğün Salonu	Taç Mahal Cd, Kütahya	3004979	3939005		9
+Hisar Pide ve Kebap Salonu	Yzb. Bayburtlu Agah Cd. No:13, Afyonkarahisar	3054076	3875581	1	9
+For Infinity Hair Saloon	3158. Cd, Çankaya	3265175	3985629	33	4
+Diyar Burma Künefe Salonu	1. İstasyon Cd, Karaman	3321363	3718550	33	9
+Salih Usta Full Service	İstanbul Yolu 12. Km Ergazi Mah.Başkent Oto Sanayi Sit 1808. Cadde, Yenimahalle	3271132	3994819	27	9
+VİP VENÜS Güzellik Salonu	Köşk Caddesi 62A, Melikgazi	3551329	3871950	33	9
+Yeni Seyhan Paça Salonu	Bakımyurdu Cd. No:16, Seyhan	3532040	3698841	1	9
+Şelale Park Düğün Salonu	Çimşit Muhtarlığı Yanı, Çimşit Küme Evleri No: 346/346 B, Sincan	3255340	3994826		9
+Sendogan Kebap ve Lahmacun Salonu	Subaşılar Sitesi, 71181. Sk. No:29/D Altı, Seyhan	3530209	3702767	1	9
+Elit Balo Salonu Kozan	Alptuğ Sokak 4, Kozan	3581877	3746215		9
+Dikmen Royal Düğün Salonu	HIlker mah, İlker Cd, 792. Sk. No:165/11-A, Çankaya	3283689	3986324		9
+Aliye Dundar Guzellik Salonu	Kızılay, Kızılay, Tümer apt 18/26, Şht. Adem Yavuz Sk, Çankaya	3285139	3991993	33	9
+Altıntepe Düğün ve Ziyafet Salonları	Abacıoğlu sokak No:170, Kocasinan	3544046	3881663		9
+Mega Belsin Dugun Salonu	Anafartalar, anafartalar mah pazaryeri karsisı, Postahane Sk, Melikgazi	3539111	3874263		9
+Tarhan Kebap ve Kadayıf Salonu	Tarhan kebap ve kadayıf salonu, Örnek Sk. No:15 D:c, Melikgazi	3547441	3872097	1	9
+Düvenönü Merkez Pide Salonu	Atatürk Blv. No:19, Kocasinan	3548186	3872213	1	9
+Dikbaşer Kelle Paça Salonu	Eski Postane Gç. No:9, Melikgazi	3548599	3872062	1	9
+Ezgim Düğün Salonu Bursa	Kurtuluş Cd. 26 /A, Yıldırım	2907688	4018573		9
+Düğün Salonu Royal VIP	Atalar, Kartal	2916729	4089715		9
+Kenan Corba Ve Izgara Salonu	Atatürk Cd. No:93, İznik	2971970	4042915	1	9
+Aşk - I Hüma Düğün Salonu	1231. Sk. no 6, Gebze	2943544	4080057		4
+Aytaç Kuaför ve Güzellik Salonu	Cemil Akdoğan Sok. No:18/B, Kadıköy	2909639	4096964	33	9
+Beykoz Pide ve Börek Salonu	Hacı Alibey Sk. No:1, Beykoz	2909264	4113419	1	9
+Pinar Aile Iskembe Salonu	Atatürk Cd. No:134 D:B, Kartal	2920359	4091496	1	9
+HAN SARAY Düğün salonu	Millet Caddesi 16E, Kartal	2920241	4091436		9
+Hayat 1 Düğün Salonu	Sakızağacı Cd. No:38, Kartal	2920627	4092210		9
+Çekmeköy Saray İşkembe Salonu	Çekmeköy	2917257	4103114	1	4
+Asmina Davet ve Balo Salonları	Sütçü İmam Cd. no:88, Ümraniye	2909231	4102366		9
+The Salaş Ciğer Şeftali Kebabı	3022. Sk. No:3, Ümraniye	2909650	4100678	1	4
+Karadeniz Tadal Pide Salonu	Yeşil Cd. No:8, Sultanbeyli	2926120	4096805	1	9
+Ala Davet ve Düğün Salonu	Atatürk Cd. No: 333 Kat: 2, Sancaktepe	2924072	4100824		9
+Terrasse Dugun ve Toplanti Salonu	BORAZANLAR MH D100 CD.ARDIHAN PLAZA NO:26, Bolu	3158397	4073441		9
+Tek Taş Düğün Salonları	Serhat mahallesi 1307 sokak No :7 ( Huzur Cami yanı ) Yenimahalle /	3275967	3998494		9
+Validem Islama Köfte Salonu	Plaj Cd. No:117 D:A, Karasu	3069256	4110815	1	9
+Tan Yildiz Wedding Salon	Cumhuriyet Cd. Metropol iş merkezi, İzmit	2992056	4076231		9
+Emre Ayyıldız Hair Salon	Eski Kazım Paşa Cd 209 - B, Serdivan	3036824	4077972	33	9
+Karlısu Karaca Kahvaltı Salonu	Hatay karaca kahvalti & et, Antakya	3611175	3626544	1	9
+Melodi Düğün Salonu & Organizasyon	Ertan Yülek bulvarı · Erzin	3621952	3693311		9
+Salih Bahçeli İlköğretim Okulu	15520 Nolu Sokak 7, Osmaniye	3623766	3707755	10	9
+Saglam Pide ve Alabalik Salonu	Fiskobirlik Cd No6 /B, Terme	3697114	4120855	1	9
+Adıyaman ELİT DÜĞÜN Salonu	Atatürk BLV, Adıyaman	3831551	3776821		9
+Kervan 1453 İskender Salonu	Atatürk Bulvarı Atakent Mh. 6070. sk, Mehmet Güneş 2 Apt No: 12, Karaköprü	3879912	3722445	3	9
+Grand Siverek düğün salonu	Unnamed Road, Siverek	3929772	3775385		9
+Siverek Paris Düğün Salonu	Esmerçayır Mh, Siverek	3933383	3776016		9
+Teyze'nin Yeri Mantı Salonu	Gazi Cd. 49 A, Sinop	3515627	4202205	1	9
+Kent Düğün Salonu Trabzon	Seragölü Cd.,Demirtaş Mahallesi, 61170, Akçaabat	3960198	4097099		9
+Mavi Kiyi Kofte Salonu	Samsun Cd. No:71/1, Beşikdüzü	3922124	4105803	1	9
+Yetimogullari Kebap Ve Pide Salonu	Köprülü Han Sok 1/E, Giresun	3838494	4091755	1	9
+Diyar Künefe Kadayıf Salonu	Atatürk Cad Karayolları Karşısı Mesul Özel Apt, No 29, Siirt	4193578	3793079	33	9
+Armada Düğün ve Kongre Salonu	5. Sk. No:17, Palandöken	4124479	3988775		4
+Sutcu Kenan Kahvalti Salonu	Cumhuriyet Cd, İpekyolu	4339511	3850143	1	9
+Loresima Soguk Sandvic ve Salata Evi	Tekke Sk. 56 A, Çanakkale	2640209	4014824	2	9
+Yeşil Bursa İskender Kebap Salonu	İspat Cami Hayribey Sokak, Cumhuriyet Meydanı 4/3, Keşan	2663153	4085583	1	9
+Seydi Bahçe Kır Düğün Salonu	39/2 Sokak No:13, Gaziemir	2711988	3831964		9
+ÇINAR Restaurant Kahvalti & Kırdüğün Salonu	Kızılcaköy Mahallesi Kızılcaköy Sokak No:695, Efeler	2777150	3786000	1	9
+Şehir Kebap Salonu Rüstünün Yeri	Ticaret Odası Altı, Efeler	2784340	3785096	1	9
+ÖZEL Salihli CAN Sürücü KURSU	20/1. Sokak 12, Salihli	2813748	3848598	10	9
+Salon Cevdet Eroğlu Bayan Kuaför	Kaymakamlık Karşısı, Enver Paşa Cd. No.23, Büyükçekmece	2857714	4102142	33	9
+Sahra Düğün Davet ve Balo Salonları	Başak Mahallesi Hürriyet Bulvarı, Yiğitler Sk No:1, Başakşehir	2879409	4110236		9
+Samatya Cafe and Van Kahvalti Salonu	Sahil Şeridi, Kocamustafapaşa Mahallesi Kennedy Cad, Narlıkapı Cd. No, Fatih	2893306	4099926	1	9
+Royal Sports Bayrampasa Spor Salonu	Büyük Çınar Sk. 6/A, Bayrampaşa	2891336	4103473	24	9
+Riyaziyeci Salih Zeki Ilkogretim Okulu	Dinibütün Sok, Fatih	2895411	4102588	10	9
+Gaziantep Közde Künefe Kebap Salonu	Şeyhülislam Hayriefendi Cad. No:4, Fatih	2897285	4101564	1	9
+Eyup Sultan Van Kahvalti Salonu	Defterdar Cd. No:8, Eyüpsultan	2893726	4104290	1	9
+Vezirogulları Börek Ve Baklava Güveç Salonu	Muhtar Camii Sokak 4, Eyüpsultan	2891795	4107519	33	9
+Bulut 3 Vip Düğün Salonu	merkez mah emirgan cad no:5, imarbilokları, Eyüpsultan	2894362	4108230		9
+Beşiktaş Çıtır Pide Lahmacun Salonu	Altıntaş Sk. No:34, Beşiktaş	2900345	4104465	1	9
+Mecidiyeköy Tilia Plus Güzellik Salonu	Fulya, Garaj Sk. Andsoy Apt No:4 Kat:5 Daire:9, Şişli	2899644	4106617	33	9
+Havzan Çiftlik Tantuni Kokoreç Salonu	Derbent Sk. No:11, Meram	3246872	3786301	1	9
+Eren Corba Izgara and Pide Salonu	Yeni sanayi sitesi ekblok no21, Isparta	3055213	3777574	1	9
+Hacıbenlioğlu Kebap Helva ve Pide Salonu	Hasan Fehmi Cd. No:4, Isparta	3055583	3776316	1	9
+Haci Baba Firin Kebab Salonu	Mah Elmalı Caddesi No:113, Selçuklu	3250230	3789853	1	9
+Ada Düğün Salonu Cafe Restaurant	Ada Stadı Mesire Alanı Çardaklı Yolu, Tavşanlı	2948538	3953394		9
+Buzz Atesi Balo Davet Salonu	İsmet İnönü-1 Blv No:120, Tepebaşı	3050312	3978461		9
+Tozman Düğün Salonu Ve Eğlence Merkezi	Değirmen Sokak 13, Odunpazarı	3052075	3977440		9
+Kardeşler Restoran, Kahvaltı & Kebap Salonu	Tiyatro Yanı, Taşpazar Adese Yolu, Ebulfeyz Elçibey Cd, Aksaray	3401770	3836785	1	9
+Ilhan Kul Kuaför ve Güzellik Salonu	63005. Sk. No:19, Seyhan	3532467	3700185	33	4
+Royal A Class Düğün Salonu	Milli İrade Cad No:79, Nevşehir	3472591	3862990		9
+Muhittin Usta Adana Kebap Salonu	Bahçelievler, Üstad Necip Fazıl Kısakürek Blv. no 23, Nevşehir	3471079	3863575	3	9
+Öz Adana Patlıcan Kebap Salonu	2351. Sk No:15, Yüreğir	3536274	3698762	1	4
+Armonia Deluxe Balo & Kongre Salonu	Çakır Sk. No:11, Talas	3554758	3869782		9
+Royal Derm Beauty Salon & Spa	Ferruha Güpgüp Cd. no: 11/A, Kocasinan	3552451	3873475	33	9
+Has Yaprak Döner Pide Salonu	Mah Bursa Caddesi No:32 / C, Kestel	2921093	4019994	1	9
+Hareketli Yaşam Merkezi Spor Salonu	Atatürk Cd. No: 176, Gürsu	2918977	4020879	24	9
+Şen Kardeşler Erkek Kuaför Salonu	Çayır Cd. No:182/D, Beykoz	2908733	4114649	33	9
+ERN Atasehir Van Kahvalti Salonu	Ataturk mahallesi meric caddesi, turkuaz plaza no:5/6, Ataşehir	2912225	4099082	1	9
+Karadeniz Pide Ve Kebap Salonu BOLU	İdil Sk. No:1, Bolu	3159944	4073825	1	9
+Amade Botanik Balo ve Nikah Salonu	Altınpark-19 Mayıs Kapısı girişi, Altındağ	3288280	3996816		9
+Temizler Pide Lahmacun ve Pizza Salonu	Kısmet Cd. No:16, Taşova	3632367	4075788	1	9
+Burak Usta Pide Lahmacun Salonu	Atatürk Blv. 55, Bafra	3590540	4156423	1	9
+Mücahit Etli Pide ve Lahmacun Salonu	27-Müftülük Sk, Sivas	3702074	3974961	1	9
+Gala Garden Kir Dugun Salonu	Orduzu Mahallesi Fuarcılık ve Tabiat Parkı Yolu, Battalgazi	3837358	3835043		9
+Kral Palace Dugun ve Konferans Salonu	153, Malatya Cd, Elazığ	3914880	3865269		9
+Yeni Bayburt Pide ve Lahmacun Salonu	Semerciler Cd. No:3, Bayburt	4022654	4026142	1	9
+Ali Baba Pide ve Kebap Salonu	tuzcuzade mah. val, nihat üç yıldız caddesi 1/1, Bayburt	4022598	4025283	1	9
+Borçka Gözde Toplantı & Düğün Salonu	Hopa yolu üzeri küme evleri, Borçka	4166976	4136481		9
+Tayanç GYM │ Fitness │ Spor Salonu │ Antalya	Atatürk Blv. No:25 D:F, Konyaaltı	3065097	3687971	24	9
+Mustafa Kemal Atatürk Karşıyaka Spor Salonu	Caher Dudayev Bulvarı 42, Karşıyaka	2707594	3847371	24	9
+Alyans Garden Plus Kir Dügün Salonlari	7033. Sk. No:15, Bornova	2726099	3842812		4
+Yeşil Vadi Kahvaltı Salonu ve Restaurant-Yakaköy	Özbek Sokak 1A, Bornova	2731681	3851443	1	9
+Buyuksehir Belediyesi Vali Enver Salihoglu Ortaokulu	Süleymanpaşa	2755302	4099147	10	4
+EVA KUAFÖR & Güzellik salonu ( Dilek ÖZ )	Fevzi Çakmak Gç. No:29, Kırklareli	2722210	4173431	33	9
+Garanti BBVA Saltak Cad. Denizli Şubesi	Saltak Cd. No: 77/A, Merkezefendi	2908232	3777839	12	9
+Türkiye İş Bankası Saltak Caddesi Denizli Şubesi	Saltak Cd. No:46A, Merkezefendi	2908221	3778058	12	9
+Eskişehir Düğün Salonu - Umutoğlu Düğün Sarayı	Ertaş Blv. No:69, Odunpazarı	3056247	3975512		9
+Bfit Kartal Çarşı Pilates ve Fitness Salonu	Kadıyoran Sk. No:2, Kartal	2918919	4089169		9
+Kasr-i Sultan Dugun Davet Balo Salonu	Sultan Orhan Mahallesi.Kışla Caddesi, 1130/2. Sk. No:18/A, Gebze	2944591	4079987		9
+Çamlıca Tesisleri Restoran Cafe ve Düğün Salonu	520, Nolu Sokak No:9, Karabük	3262230	4117693	1	9
+Samsun 55 Kuaför Salonu Selçuk Atabey	Muradiye Sokak 84, İlkadım	3633472	4128189	33	9
+Gölbaşı - Adıyaman Kıyı Restaurant & Düğün Salonu	Malatya Yolu Üzeri, Yavuz Selim Mahallesi, No:145/A, Gölbaşı/Adıyaman	3766095	3779749	1	9
+Akman Aile Kebap Salonu Öz Burdur Şiş	Sakarya Bulvarı 42, Kepez	3067513	3692117	1	9
+Tereci Yöresel Bakkal - Mavişehir Mağazası & Kahvaltı Salonu	Caher Dudayev Bulvarı 9/a, Çiğli	2706704	3847721	33	9
+Farkı Şahane Organik Gurme Şarküteri ve Kahvaltı Salonu	Muratpaşa Mahallesi, Haşıl Efendi Caddesi No;14, Yakutiye	4127158	3990369	1	9
+Afyon Emir Murat Ozdilek Uygulama Oteli ve Dugun Salonu	Atatürk Blv. no:6, Afyonkarahisar	3055339	3875695	4	9
+Salonwoman	İnönü Cd. No:5, Çanakkale	2641330	4015656	33	9
+SalonBarbizon	216. Sokak 21A, Bornova	2720377	3846080	33	9
+Salonelvanözdemir	Ören Sokak 7, Kemalpaşa	2758898	3840866	33	9
+_salongold	Atatürk Bulvarı 13, Nazilli	2832750	3791798	33	9
+Salones	Altay Mah, Gönen	2764585	4010810		9
+Saloonmushat	SALOONMUSHAT, 675. Sk. No:13A, Bağcılar	2885820	4103318	33	9
+Salonwhitesirkeci	Hobyar Mah. Hamidiye Caddesi Türbe Sokak Uğur Han Apt. D:1, Fatih	2897417	4101530	33	9
+SalonÖzgülSarıkaya	Yahya Kemal Cad, Selvi Sk. No: 3, Bayrampaşa	2890510	4104010	33	9
+Salutem	Prof. Dr. Nusret Fişek Sokak 4D, Tepebaşı	3044949	3979019	24	9
+Salmanav	Çelik Caddesi 38A, Altındağ	3285168	3994733	33	9
+Green Salads	Akçay Cd. No:103, Gaziemir	2713431	3833804		9
+Green Salads	Çelebi Mehmet Cad. No:33A, Esenyurt	2865967	4101084		9
+Green Salads	Halkalı Cd No:130, Küçükçekmece	2879712	4100703		9
+Green Salads	Derin Sok. No:8, Üsküdar	2905452	4100087		9
+Green Salads	Vadi Cd No:2, Beşiktaş	2901703	4106640		9
+Green Salads	Symbol AVM, D100 No:34, Başiskele	2997887	4075804		9
+Salon Mek	Gazi Blv. 11/A, Çanakkale	2641124	4015756	33	9
+Saloni Mobilya	Palmo Mobilya, Karacakaya Caddesi 107, Altındağ	3290186	3995746	33	9
+Salhane Bozcaada	Bozcaada	2606989	3983823		4
+Salda TurİZm	Muhittin Günel İş Merkezi Dış Dükkanla, Edirne	2655623	4167592		9
+Salon Marmaris	22, Parlar Sk, Güngören	2887362	4100980		9
+Salon Mel's	105. Sk. no:33/1, Marmaris	2826494	3685222	33	4
+Salman Pastanesi	3822. Sk. No:1, Kepez	3065881	3690145	33	4
+Salon Veysel	gazihan işmerkezi Tahılpazarı Adnan Menderes Bulvarı No:11, Muratpaşa	3070471	3689412	33	9
+Salon Veysel	Adnan Saygun Cad Güzel Konutlar Sitesi G Blok No:1, Beşiktaş	2902973	4107151	33	9
+Salon Mert	Bağcılar Asf Cd 45 D	2883502	4104504	33	9
+Ba'balik salas	Perge Blv. üzeri, Muratpaşa	3073957	3688118	1	9
+SALON istanbul	Aydıntepe Mah. Yüzyıl Cd. No:72 İçmeler-Tuzla	2929830	4085362		9
+Salas Cafe	Yıldız Cd. No:25/A, Gebze	2943000	4079585	2	9
+Saloon first	Çimen Otel, Ahmet Tokuş Bulvarı 83, Alanya	3201130	3654556	33	9
+Kebapçi Salih	Kazım Karabekir Cd, Erdemli	3430211	3661141	1	9
+S. Özkan Şalgam	4114. Sk. No:2, Akdeniz	3461736	3679065	3	4
+Sali Restaurant	1106. Sk, Yenişehir	3461525	3678498	1	4
+Seyhan Salgam	4701. Sk. No:11/A, Akdeniz	3462823	3679661	1	4
+Saloon Fenomen	Pamukkale	2908441	3776924	33	4
+Saloon Erdi	İsmet Paşa Blv, Tarsus	3488996	3691111	33	9
+Saloon Sergen	Abdi İpekçi Cd. No:37, Tarsus	3489808	3691322	33	9
+Saloon Samet	Gazi Osman Paşa Cad 191, 5. Sokak No:158/A, Buca	2717872	3839391	33	9
+Saloon Burger	İstasyon Cd. No:153, Lüleburgaz	2734861	4138550	3	9
+Saloon Burger	Küçükbakkalköy Mahallesi Dudullu Caddesi No:23-25/207, İstanbul	2913210	4098230	3	9
+peynirci salih	1690. Sk. No:44, Karşıyaka	2711892	3845613	33	4
+Saloon Ebruli	6408. Sk. 10A, Karşıyaka	2709209	3846765	33	4
+Salon Ufuk	Nebil Susup Cad, 1738. Sk. 134/A, Karşıyaka	2710356	3845548	33	9
+Salon Yasemin	Burç Apt, 1732. Sk. No:5 D:1, Karşıyaka	2711524	3845760	33	9
+Salman Gayrimenkul	1847. Sk. No:22A, Karşıyaka	2711351	3847490		4
+Salon Kaya	Akçay Yolu Üzeri 3. Km, Edremit	2697853	3959758		9
+Salih Emlak	Mühürdar Sk. No:72, Bahçelievler	2883840	4100795		9
+Saloon Oktay	İnönü Cd. No:87, Konak	2712379	3840694	33	9
+Saloon Locca	Mustafa Kemal Cd. No:65 K1 D1, Bornova	2721164	3846322	33	9
+Salon Abdullah	Tarzan Bulvarı 101, Yunusemre	2739031	3862865	33	9
+Salih'in Yeri	Kerme Havacılar Sitesi, Milas	2784501	3701975	1	9
+Salon Aysim	304. Sokak 17, Kemalpaşa	2741924	3842614	33	9

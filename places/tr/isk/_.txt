@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_53_77 3_53_76 3_64_73 3_54_74 3_53_78 3_58_81 3_57_82 3_56_78 3_60_79 3_75_81 3_62_73 3_53_79 3_51_80 3_52_80 3_58_72 3_57_73 3_55_81 3_71_81 3_54_77 3_68_72 3_62_82 3_52_79 3_54_76 3_57_81 3_68_79 3_58_82 3_81_74 3_52_78 3_78_82 3_52_81 3_53_83 3_56_73 3_55_73 3_57_80 3_65_79 3_56_82 3_68_78 3_64_75 3_59_72 3_58_73 3_61_73 3_79_81 3_60_72 3_63_73 3_59_81 3_69_73 3_55_75 3_58_80 3_61_75 3_61_79 3_59_78 3_69_77 3_71_77 3_70_77 3_60_81 3_67_81 3_74_74 3_65_80 3_70_74 3_81_82 3_60_77 3_80_75 3_65_72 3_67_72 3_54_83 3_58_75 3_67_82 3_55_79 3_73_75 3_62_81 3_74_82 3_68_73 3_64_72 3_54_75 3_54_73 3_71_73 3_71_72 3_59_75 3_65_76 3_54_81 3_54_80 3_55_74 3_56_74 3_55_77 3_55_76 3_56_75 3_59_80 3_55_78 3_54_79 3_55_80 3_56_76 3_56_80 3_85_78 3_56_79 3_76_76 3_55_82 3_54_82 3_56_83 3_55_83 3_69_79 3_70_79 3_72_73 3_63_82 3_61_74 3_60_74 3_62_75 3_63_75 3_65_75 3_58_77 3_63_78 3_62_76 3_64_79 3_61_77 3_66_74 3_68_75 3_70_73 3_68_76 3_69_75 3_70_76 3_71_74 3_65_77 3_67_79 3_59_82 3_63_80 3_63_81 3_66_80 3_68_81 3_69_81 3_61_82 3_61_81 3_80_81 3_65_82 3_68_82 3_72_72 3_73_72 3_74_73 3_72_80 3_72_74 3_72_78 3_72_82 3_73_80 3_73_76 3_73_74 3_71_83 3_80_76 3_73_81 3_73_82 3_74_79 3_64_83 3_64_82 3_75_74 3_75_77 3_77_75 3_76_75 3_77_74 3_78_77 3_79_74 3_78_75 3_79_78 3_81_75 3_76_81 3_82_75 3_67_83 3_69_83 3_70_84 3_70_83 3_81_77 3_80_78 3_80_77 3_78_81 3_77_82 3_79_82 3_75_82 3_80_80 3_82_82 3_76_80 3_82_74 3_82_77 3_84_76 3_82_79 3_84_77 3_84_74 3_85_77 3_86_77 3_88_79 3_86_74 3_85_76 3_86_76 3_86_81 3_83_82 3_83_81
+Iskur	Açıkgöz Sokak 34, Kadıköy	2904172	4099348		9
+İskender	Süleyman Seba Cd. No:10, Beşiktaş	2900313	4104194	1	9
+İskender	Şakayık Sok. park palas ap no 67, Şişli	2899299	4105210	1	9
+San Iskender	Mesa Plaza Alışveriş Merkezi, Ihlamur Cd. D:29, Çankaya	3267891	3989399	1	9
+Şan İskender	Balgat Eskişehir Yolu 7. Km, Kentpark AVM No:164, Çankaya	3277633	3990995	1	9
+İskenderpaşa Konağı	Fetvane Sk. No: 4, Çanakkale	2640248	4014979	1	9
+İskele Restaurant	Selçuk Mah No:29, Muratpaşa	3070210	3688528	1	9
+İskele Restaurant	İskele Cd. No:2, Büyükçekmece	2856251	4101523	1	9
+HD İskender	Çayır Cd No:1, Kadıköy	2910055	4097892	1	9
+Lara İskendercisi	Metin Kasapoğlu Cd. No: 28, Muratpaşa	3071960	3687043	1	9
+Kebapci Iskender	Albay Faik Sözdener Cd. No:3, Kadıköy	2902288	4099026	1	9
+Murat Iskender	Hamam Sk. 35/D, Kadıköy	2907096	4096825	1	9
+Beylik İşkembe	Ali Çebi Cd. Keleşoğlu Plaza D:06/11, Beylikdüzü	2865941	4100494	1	9
+Lale İşkembecisi	Tarlabaşı Blv No:5, Beyoğlu	2898311	4103700	1	9
+Gürem İşkembe	Albay Yunus Dirik Cd. No: 42/A, Silivri	2824744	4107675	1	9
+D.D. İŞKembe	İncirli Caddesi 95A, Bakırköy	2886991	4099431	1	9
+Diva Iskembe	Yavuz Selim Cd No:18, Bayrampaşa	2889416	4103545	1	9
+Alem Iskembe	Bağdat Cad. 47/B, Kadıköy	2904061	4098294	1	9
+Zekibey İskender	Tavukçu Bakkal Sk. No:1, Üsküdar	2901681	4102182	1	9
+Beyoğlu İşkur	Gümüşsuyu Mah., Selime Hatun Cami Sokak Abisa İş Merkezi C Blok No:3, Beyoğlu	2898837	4103305		9
+Onur İşkembe	Cengiz Topel Cd. 49/a, Tepebaşı	3051522	3977984	1	9
+Garden Iskender	Meşrutiyet Mh. Halaskargazi Cd. Ebe Kızı Sk., No:2 Osmanbey, Şişli	2898734	4105528	1	9
+Asiyan Iskembe	Abdullahağa Cd. No:11, Üsküdar	2904373	4104340	1	9
+Sait Iskender	Poligon Mh, İbrahim Cevahir Sokak No: 2, Sarıyer	2903848	4111177	1	9
+King İskender	Maden mahallesi bogazkent caddesi no :38 sariyer	2904300	4118336		9
+İskele Yaşam	Gölyolu Caddesi No:79/1, Orhangazi	2933681	4046886	1	9
+Burak Iskender	ERENKÖY MARMARAYIN KARŞISI, Hatboyu Sk. No:19, Kadıköy	2907719	4097208	1	9
+Seyithan İşkembe	Kozyatağı O2 Bağlantısı No:80, Kadıköy	2909130	4098089	1	9
+Yavuzbey İskender	Belediye ve Nikah Sarayı Yanı, Enderun CaddesiNo:6, Sancaktepe	2923109	4099352	1	9
+İskandil Restaurant	Fener Cd. No:11, Şile	2961558	4117791	1	9
+Çoşkun İşkembe	Atatürk Blv. No:12, İzmit	2993966	4076516	1	9
+Iskur Tekstil	Gaziantep Yol 4 Km, Dulkadiroğlu	3696099	3755384		9
+İskele Balık Pişiricisi	Lara Cd. No:199, Muratpaşa	3074070	3685680	1	9
+Iskele Marin Restaurant	mersin marina, Yenişehir	3457130	3677159	1	9
+İskelem Butik Otel	Atatürk Cd. No: 68 / 70, Ula	2831065	3705140	4	9
+İskele Rum Meyhanesi	Süleymanpaşa	2748575	4093770	1	4
+Bursa İskender Kebabı	Bulvar, İhsaniye Mah. Fatih Sultan Mehmet Bulvarı, 224 Sitesi No:38 D, Nilüfer	2897824	4021961	1	9
+Memnun Bursa İskender	D-100 Güney Yan Yolu No:257, Avcılar	2871035	4099237	1	9
+Yeni Mese Iskembe	Cumhuriyet Mahallesi,34520 Beylikdüzü/İstanbul	2864347	4101247	1	9
+Ayvaz Döner İskender	Fetih Cd. No:47/A, Bahçelievler	2884742	4099525	1	9
+Tarihi Iskender Kebapcisi	Gülbahar Cd. No:88/A, Bağcılar	2881386	4103816	1	9
+Tarihi Iskender Kebapcisi	Yenidoğan Mahallesi Hüsnüniyet Sk, Demirkapı Cd. No:7, Bayrampaşa	2891057	4103569	1	9
+Kınacı İşkembe Cennet	Kahramanlar Cd. No 2, Küçükçekmece	2878452	4098594	1	9
+Alioglu Bursa Iskender	Mustafa Kemal Blv. Colorist Sitesi A Blok No:4/13, Büyükçekmece	2853600	4100918	1	9
+ŞEf DÖNer İSkender	Düldül Sk. No:13/A, Arnavutköy	2873960	4118462	3	9
+Ünsal Kardeşler İşkembecisi	Eski Edirne Asf. No:248, Gaziosmanpaşa	2889077	4107122	1	9
+Paşa Kokoreç ve İşkembe	Çengelköy Cd. No:53, Üsküdar	2905449	4104910	1	9
+Rumelihisarı İskele Restaurant	Yahya Kemal Cd. No:1, Sarıyer	2905683	4108815	1	9
+Peçenek Döner İskitler	Seçim Sk. No: 69, Altındağ	3284461	3994971	1	9
+Türkiye İş Kurumu-İŞKUR	Konya Yolu 42, Yenimahalle	3282519	3994005		9
+İskender Yavuz İskenderoğlu	İmam Aslan Dinlenme Tesisleri, Gemlik	2921505	4042306	3	9
+Köroğlu İşkembecisi gop	Koza Sk. No:116, Çankaya	3288052	3989696	1	9
+Vedat İşkembe Salonu	Bağdat Cad. No:271, Maltepe	2912238	4093687	1	9
+Bursa Park İskender	Şht. Ömer Halisdemir Blv No:85, Keçiören	3287513	3996863	1	9
+Iskilip Dolma Evi	Söğütlüevler Cd. 1/A, Çorum	3494532	4056215	1	9
+Köroğlu Işkembecisi YDA	Anadolu Blv 42/4, Yenimahalle	3277159	3996880	1	9
+İskenderun Millet Park	İskenderun	3616379	3658733	20	4
+Ramada by Wyndham Iskenderun	Beş Temmuz Cd. No:42, İskenderun	3617784	3658932	4	9
+İsmet’in Yeri İskele Restaurant	Liman Caddesi 10, Karaburun	2652119	3863961	1	9
+İskele Hicaz Meyhanesi Alsancak	Atatürk Cd. No:340/A, Konak	2714210	3843946	1	9
+Sarihan iskembe salonu(cennet)	E5 yolu Üzeri 58/A, Bakırköy	2878778	4098679	1	9
+Elit Class Iskender Kebapcisi	ELİT LİFE, Cumhuriyet Blv. No:10 D:12 A, Çorlu	2783378	4114787	1	9
+Altinkapi Iskender Et Lokantasi	Turgut Özal Millet Cd. No:139 D:B, Fatih	2893250	4101546	1	9
+29 Ekim Iskembe Salonu	Dudu Odaları Sk. no:13, Beyoğlu	2897720	4103437	1	9
+Paşam İşkembe ve Türk Mutfağı	Dikmen Cd No:259 D:f, Çankaya	3283895	3988016	1	9
+İskele Et Balık Restorant	1322. Cd (6. Cd.) No:77, Çankaya	3282433	3989423	1	4
+Efe İskele Kalıp Sistemleri	Kibar Sokak 5, Tuzla	2936597	4090799	33	9
+Pinar Aile Iskembe Salonu	Atatürk Cd. No:134 D:B, Kartal	2920359	4091496	1	9
+Çekmeköy Saray İşkembe Salonu	Çekmeköy	2917257	4103114	1	4
+Guven Kebap Iskender Lahmacun	Denizciler Cd. no:126, Derince	2982790	4075720	1	9
+Özel İskenderun Gelişim Hastanesi	Dr. Sadık Ahmet Cd. No:89, İskenderun	3615944	3656494	5	9
+İskenderun Şehirlerarası Otobüs Terminali	Sanayi Caddesi 68, İskenderun	3617978	3658086	30	9
+Kervan 1453 İskender Salonu	Atatürk Bulvarı Atakent Mh. 6070. sk, Mehmet Güneş 2 Apt No: 12, Karaköprü	3879912	3722445	3	9
+Yeşil Bursa İskender Kebap Salonu	İspat Cami Hayribey Sokak, Cumhuriyet Meydanı 4/3, Keşan	2663153	4085583	1	9
+Yıldız 2 Pide Kebap İskender	Yalova izmit karayolu No:72, Çiftlikköy	2931858	4066325	1	9
+Michelin - Zeki Oto Lastik - İskenderun Euromaster	Dumlupınar Mah. Sanayi Sitesi Sanayi Cad. Belediye Dükkanları, Hatay	3617971	3658144	28	9
+İskender	Mudanya Yolu Caddesi Korupark Alışveriş Merkezi 9. Km, Osmangazi	2895759	4025152	1	9
+Iskule	Meltem Sok, Beşiktaş	2901180	4108220		9
+San Iskender	Mevlana Blv. No:2, Yenimahalle	3283199	3995221	1	9
+İskele Balıkçısı	çökertme merkez caddesi no:58, Bodrum	2727395	3709803	1	9
+iskele Cafe	İskele Sk, Kaş	2941435	3626306	2	9
+İskele Cafe	15 Temmuz Meydanı No:3/A, Yalova	2926943	4065960	2	9
+İskandil Balık	Vatan Cd. No:12, Datça	2768469	3672670	1	9
+İskele Balık	Ahmet Taner Kışlalı Bulvarı D16/1, Nilüfer	2891506	4021858	1	9
+İskele Balık	CEBECİ, Cemal Gürsel Cad. no: 52, Çankaya	3287055	3992872	1	9
+Iskele Restaurant	Beylerbeyi İskele Cd. 9/A, Üsküdar	2904517	4104458	1	9
+HD İskender	Güvenevler Mahallesi 20 Cadde Forum Avm S-Blok No:1, 1. Cd. 120-133, Yenişehir	3458791	3678525	1	9
+HD İskender	Akçay Cd. No:101, Gaziemir	2713503	3833791	3	9
+Hd İskender	Kıbrıs Şehitleri Cd. No:18, Konak	2714294	3843594	3	9
+Hd Iskender	Orta Mahalle, Merkez, Müze Blv. Aydın 64 Merkez No:1, Efeler	2786109	3784691	1	9
+HD Iskender	Fişekhane Cd. Capacity Avm No:12 No:2/K, Bakırköy	2887144	4097780	1	9
+HD Iskender	Cemal Nadir Cd. No: 22-28/11, Osmangazi	2905969	4018758	1	9
+HD İskender	Değirmendere Caddesi Starcity Outlet Avm No:34 D:1, Bahçelievler	2881586	4101085	1	9
+HD İskender	Çobançeşme Koşuyolu Cd. No:3 R Blok 005 Kat:4, Bakırköy	2888530	4099688	1	9
+HD İskender	Fatih Caddesi, Tepe Nautilus Avm No:1 D:103, Kadıköy	2903224	4100017	1	9
+HD Iskender	Capitol AVM, Mahir İz Cd, Üsküdar	2903920	4102111	1	9
+HD İskender	Şht. Metin Kaya Sk. STREET NO: 11 STORE NO: D:232, Eyüpsultan	2892412	4107469	1	9
+HD İskender	Trump Avm Mecidiyeköy, Mecidiyeköy Yolu Cd. No:12, Şişli	2899271	4106798	1	9
+HD İskender	Büyükdere Cd. No:22 D:377, Şişli	2899279	4106289	1	9
+HD İskender	ÖzdilekPark AVM, Büyükdere Cd, Şişli	2901083	4107740	1	9
+HD Iskender	Bahçelievler Mahallesi, Ertokuş Cd. No : 3, Isparta	3054467	3778173	1	9
+HD Iskender	Yılmaz Büyükerşen Blv No:21 D:2F121, Tepebaşı	3051001	3978232	1	9
+HD İskender	İsmet İnönü 1 Cd. No:41/B, Tepebaşı	3051571	3977822	1	9
+HD Iskender	Akkent Mahallesi Eskişehir-Kütahya Yolu Üzeri 1.KM Sera Kütahya AVM	2999529	3943563	1	9
+HD İskender	Nissara AVM Merkez, Milli İrade Cad No 2/102-103, Nevşehir	3471538	3862457	1	9
+HD İskender	Söğütözü Cd. No:6 Block 183, Yenimahalle	3280893	3991263	1	9
+HD Iskender	Alparslan Mahallesi Eşref Bitlis Bulvarı, Alpaslan, Avm No:1112-A, Melikgazi	3551809	3872692	1	9
+Hd İskender	428. cad. No:41, 365 AVM No:2 D:24, Çankaya	3286993	3987595	1	9
+HD İskender	Doğukent Cd. Anatolium AVM No: 215/94, Mamak	3293208	3988868	1	9
+HD Iskender	53, Güney Yanyol Cd. GEBZE CENTER AVM NO:2 K-5	2944211	4079622	1	9
+HD İskender	67, Dudullu Cd. No:23-25, Ataşehir	2913207	4098140	1	9
+HD İskender	Viaport Asya Outlet Alışveriş Merkezi, Yenişehir Dedepaşa Bulvarı, Pendik	2932369	4093881	3	9
+HD Iskender	Ankara Çevre Yolu No:93, Etimesgut	3263120	3996601	1	9
+HD İskender	Ayvalı Mahallesi Afra Caddesi 1/A, 06010 Keçiören/Ankara 58	3282090	3996978	1	9
+Rumeli İşkembecisi	Bayındır-1 Sk. 25/A, Çankaya	3285725	3992182	1	9
+Gündoğdu İskender	Gazi Mustafa Kemal Blv. 5 A, Mezitli	3452531	3674589	1	9
+Iskur Mersin	5212. Sokak 7, Akdeniz	3463125	3679985		9
+Kukla İskender	H, Sayapark Avm, Hüseyin Okan Merzeci Blv No:2 D:kat, Yenişehir	3455377	3676781	1	9
+Günaydın İskender	Bahçelerarası Mh Şehit Binbaşı Ali Resmi Tufan Sok. No:3, Balçova	2706781	3839848	3	9
+Urla Iskele	Urla	2677545	3835931	31	4
+Bursa İskender	Çiğdem Cd. No:43/A, Avcılar	2872192	4098196	1	9
+Bursa İşkembe	Kükürtlü Cd. No:26, Osmangazi	2902423	4020603	1	9
+Kebapçı İskender	Meridyen AVM Otopark Girişi, Kayhan Sk, Osmangazi	2906920	4018263	1	9
+İskender İskenderoğlu	Oksijen Muratlı O122, Karacabey	2860094	4027234	1	9
+İskender AsMerkez	İstanbul Yolu Cd. 9. Km As Merkez AVM Bahçe bölümü, Osmangazi	2906143	4025588	1	9
+İskarmoz Restaurant	Ulusum Cd. No:34, 34524, Beylikdüzü	2865231	4096324	1	9
+Sofram İskender	54/A1 İş Merkezi, 64. Sk, Beylikdüzü	2868023	4098786	1	9
+Aydınlar İskender	Halkalı Cd No:185/A, Küçükçekmece	2879645	4100610	1	9
+Vip İşkembe	Adnan Kahveci Blv. No:89 D:B, Bahçelievler	2886352	4100183	1	9
+Mem'o İşkembe	Atatürk Cd. No: 8/A, Bağcılar	2882714	4103056	1	9
+Bakırköy İskender	İstanbul Cd. 20/A, Bakırköy	2887567	4097845	1	9
+Sarıhan İşkembe	Talatpaşa Cd. no:75b, Kağıthane	2900325	4107858	1	9
+Sarıhan İşkembe	Alemdağ Cd 538/A-B, Ümraniye	2912877	4102045	1	9
+Fatih İşkembecisi	Macar Kardeşler Cd. no:21, Fatih	2895206	4101579	1	9
+Fenerbahce Iskembe	Üsküdar Cd, Kartal	2916762	4090073	1	9
+Bayrampasa Iski	Papatya Sokak 2, Bayrampaşa	2888476	4107380		9
+Sayan24 Iskembe	Yıldız Posta Cd. Ayyıldız Sitesi No:28 D:46-47, Beşiktaş	2900710	4106627	1	9
+Sultan İskender	1. İstasyon Cd. No:12, Karaman	3321359	3718443	1	9
+Başkent İşkembecisi	Bağdat Cd. 30/B, Yenimahalle	3278996	3995833	1	9
+Ege İşkembecisi	Osmangazi Cd No:138, Keçiören	3286071	4002455	1	9
+Keskinler Iskender	Tunalı Hilmi Cd. 108/A, Çankaya	3286025	3990337	1	9
+Kahve Iskelesi	2. Dalyan Sk. 18/A, Yıldırım	2910835	4017801	2	9
+İskorpit Restoran	İskele No:10, Şile	2960690	4118140	1	9
+İskilip Belediyesi	İskilip Belediyesi İskilip Belediyesi	3447264	4073311		9
+Akdeniz İşkembecisi	Demetgül İvedik Caddesi 59/B, Eski 89/B, Yenimahalle	3279562	3996573	1	9
+Maçka İşkembe	Demokrasi Bulvarı 74, İzmit	2996205	4076336	1	9
+Buhara İskender	Çark Cd. No:7, Adapazarı	3039947	4077782	1	9
+DemİRbey İSkender	Bayır Kıbrıs Şehitleri Caddesi Kares Avm, Karabük	3261758	4119667	1	9
+Müzeyyen İskenderun	Arsuz	3609808	3655763	2	4
+Fitbox iskenderun	Prof. Muammer Aksoy Cd, İskenderun	3617653	3658842	24	9
+İskenderun Yatçılık	Balıkçı Barınağı, İskenderun	3617652	3659135		9
+İskenderun Lisesı	Şehit Pamir Caddesi 53, İskenderun	3617063	3658858	10	9
+İskenderun Belediyesi	Mareşal Fevzi Çakmak Caddesi 11, İskenderun	3616936	3659090		9
+İskenderun Sanayi	İskenderun	3617964	3657900		4
+Paşa İşkembe	Sıtkı Ulaşoğlu Cd. Mevlana sitesi No:25/A, Tokat	3654857	4033164	1	9
+Orjin İskender	Malatya Cd. No:75/A, Elazığ	3916919	3866192	1	9
+Bulancak İskelesi	Hürriyet Cd, Bulancak	3823141	4094196		9
+İskele meyhanesi	Şht. İbrahim Karaoğlanoğlu Cd. No:40, Ortahisar	3973432	4100594	1	9
+Urla İskele Berlin's	2112. Sk. No5, Urla	2676987	3836496		4
+Gözde Kafe İskele	2114. Sk. no4, Urla	2676983	3836419	2	4
+Cunda İskele Cafe	ALİ ÇETİNKAYA MEYDANI NO:11, Ayvalık	2665699	3933197	2	9
+Iskele BALIK Restaurant	Atatürk Cd. No:23, Dikili	2688754	3907211	1	9
+İskele Balık Restaurant	Liman Cd No:4, Sarıyer	2907421	4118162	1	9
+İskandil Apart Hotel	Palamutbükü Yaka mh. no:227, Datça	2750396	3667430	4	9
+İskele Balık Pişiricisi	Necip Hablemitoğlu Cd. D:3 AC, Nilüfer	2889863	4021604	1	9
+Mersin Iskele Restuarant	Adnan Menderes Blv, Yenişehir	3457556	3677521	1	9
+İskele Balık Side	606. Sk. no:2, Manavgat	3139017	3677986	1	4
+İskele Kahvaltı cafe	1807/1 sokak, İsmail Sivri Sk. no 6A, Karşıyaka	2709809	3845674	1	9
+Iskele Badem Kafeterya	Iskele Mah Kordonboyu Cd, Burhaniye	2691909	3948109	2	9
+İskele Nar Cafe	Kordon Boyu Cd. No:229, Burhaniye	2691049	3947891	2	9
+İskele Restaurant-Mürefte	Yalı Caddesi 16/1, Şarköy	2724570	4066675	1	9
+Ido Bandırma Iskelesi	M. Akif Ersoy Cad, Bandırma	2796831	4035251		9
+Hacıoğlu Kebap ve İskender	Sıtkı Yırcalı Cd. No 37/a, Karesi	2790101	3965921	1	9
+İskender Efendi Konağı	Soğanlı Botanik Parkı No:1, Osmangazi	2904190	4021844	1	9
+Süleymanpaşa Rumeli İskelesi	Cumhuriyet Mahallesi Atatürk Bulvarı, Gülsin Onay Sk, Süleymanpaşa	2751679	4097301	2	9
+Kervansaray İşkembe Salonu	A, Firuzköy Blv. No:184, Avcılar	2870291	4100883	1	9
+SERAY Iskender parseller	Mareşal Cd. No:50, Avcılar	2871042	4099977	1	9
+Bursa Iskender Kebapçisi	1357. Cd. No:36, Esenyurt	2867042	4104342	1	4
+Bursa Iskender Kebapcisi	Turgut Özal Millet Cd. No:62, Fatih	2894213	4101146	1	9
+Kervancı İşkembe Restaurant	603. Sk. No:2, Esenyurt	2867774	4104020	1	4
+Kervan İşkembe Kebab	Beyzade Caddesi 1, Beylikdüzü	2862735	4101606	33	9
+Olgun Palet Iskender	Kartaltepe Mahallesi, 2, Namık Kemal Cd. No:25A, Küçükçekmece	2879966	4100212	1	9
+Tarihi Osmanlı İşkembecisi	Yıldırım Beyazıt Cd. No:245a, Bahçelievler	2882588	4101289	1	9
+Tarihi Iskender Kebapcisi	Yayla, Ferit Selimpaşa Cd No:67, Bahçelievler	2885888	4100804	1	9
+Şanlıurfa İskender Kebapçısı	Atatürk Cad. Köşe Sok. No:8/10, Atatürk Cd. No:41, Çerkezköy	2799926	4128495	1	9
+Lalezar İŞKembe Salonu	Değirmen Sk. No:8, Çatalca	2845928	4114289	1	9
+Paşa İskender Kebap	İstanbul Cd. No:13, Çatalca	2845897	4114246	1	9
+Köyüm İşkembe Salonu	Düldül Sk. No:1 D:A, Arnavutköy	2873801	4118426	1	9
+Iskender Celebi Cami	Haj, piri sk, Fatih	2892523	4100307	8	9
+Grand İska palace	Aksaray Mahallesi Namık Kemal Caddesi, Manastırlı Rıfat Sk. No:4, Fatih	2894983	4100763	4	9
+Meşhur Fetih İşkembe	Leblebiciler Sk. No:6, Fatih	2894647	4103344	1	9
+Tarihi Haliç İşkembecisi	Abdülezelpaşa Cd. No:117, Fatih	2895194	4102963	1	9
+Sait İskender Kasımpaşa	Dörtkuyu Cd. No:16, Beyoğlu	2896764	4103413	1	9
+İskele Balık Evi	Beyoğlu	2897343	4102204	1	4
+Anteplioğlu Kebap İskender	Merkez Mahallesi Küçükköy Yolu, Şafak Hastanesi Yanı No:7, Gaziosmanpaşa	2891292	4105943	1	9
+Öz Meydan İşkembe	Pamuk Sk. No:6, Eyüpsultan	2891654	4108195	1	9
+İSKİ Genel Müdürlüğü	Alibey Caddesi 1/1, Eyüpsultan	2896288	4108621		9
+Iskenderun Doner Sarayi	1739. Sk. No: 16/1, Isparta	3055273	3776511	1	4
+Santral Iskembe Salonu	Cumhuriyet Cd. No:20, Kütahya	2998351	3941898	1	9
+KCB Aspava İskender	Gordion Cd. 68/A, Polatlı	3214298	3957634	1	9
+Köroğlu işkembecisi Çukurambar	Kuveyt Türk-Çukurambar Şubesi, Muhsin Yazıcıoğlu Caddesi 15, Çankaya	3280998	3990298	1	9
+Öz Hanedan İskender	Dögol Cd. No:25, Çankaya	3283324	3993389	1	9
+İntek Kalıp İskele	Dr. Zeki Acar Cd. No:8, Gebze	2944201	4078866	1	9
+İskilipli Alimler Müzesi	Eski Kadınlar Pazarı Sk, İskilip	3447258	4073430	21	9
+Ensar İşkembe Salonu	Gündoğdu Sk. No:13, Derince	2983313	4075743	1	9
+Bursa Kent İskender	İzmit	2992533	4076311	1	4
+Akçakoca İskele Balık	Yalı mah. Santral Cad, Liman Sk. No:1, Akçakoca	3112211	4108926	1	9
+Bereket Döner Iskender	Kemal Güneş Cd. No:147 D:a, Karabük	3261763	4119569	3	9
+İskenderun Simya Koleji	27. Sokak, Belen	3615046	3652835	10	9
+Hyundai Arslanoglu Iskenderun	Antakya yolu üzeri 7.Km. Karapelit mevki, Belen	3614703	3653540	33	9
+ING - İskenderun Şubesi	Savaş Mahallesi Şehit Pamir Caddesi No:6, Hatay	3617131	3659089	12	9
+İskenderun Lalezar Çiçekçilik	Şehit Pamir Caddesi 62, İskenderun	3616975	3658604	33	9
+İskenderun Botanik Çiçek	İsmet İnönü Cd. no:57/B, İskenderun	3616740	3658421	33	9
+TCDD iskenderun gar	Hatay, İskenderun	3618117	3658748	30	9
+Özcan İskender Salonu	Hızarhane Cd. No:5, Tokat	3655254	4031593	1	9
+İskele Kafe Restoran	Elazığ Pertek Yolu	3927177	3882969	2	9
+İskender Paşa Konağı	Telgrafhane Sok:63, Sur	4023244	3791293	1	9
+Cinaralti Iskele Cafe	/Bozkurt- Kastamonu, İnebolu	3390939	4197308	2	9
+İskenderpaşa Köfte Salonu	İskenderpaşa Meydan Cami yanı, Atatürk Bul. 22B, Ortahisar	3973222	4100476	1	9
+Üzüm İskelesi Butik Otel	Mordoğan Mah Cumhuriyet Meydanı No:9, Karaburun	2662698	3851827	4	9
+Ali Efendi Döner ve İskender	Tıflı Sk. No:2, Çanakkale	2640281	4014614	3	9
+Karacasöğüt Sahil Restaurant iskele	Karacasöğüt Köyü Marmaris	2818770	3694138	1	9
+Ottoman Nargile Atölyesi / İskele	Osman Ağa Caddesi 9, Burhaniye	2692812	3948344		9
+Özev İskender Döner Kebap	853. Sk. no.8, Konak	2713151	3841911	1	4
+Bodrum Iskele Cafe Restaurant	Dr. Alim Bey Cd. No:38, Bodrum	2743091	3703295	1	9
+Ömür Usta İskender Salonu	Şht. Fikret Cd. No:2/A, Susurluk	2815609	3991648	3	9
+Dagyolu Iskembe ve Yaprak Ciger	Uludağ Cd. 11/B, Osmangazi	2901746	4019917	1	9
+Iski Kucukcekmece Sube Mudurlugu	Kule Caddesi 8, Küçükçekmece	2877993	4100284		9
+Polat İşkembe Kelle Paça	Dilek Sk. No:66, Bakırköy	2878701	4098650	1	9
+Konak Iskembe Kelle Paca	Osmangazi Cd. No:34 D:36, Bağcılar	2885897	4103753	1	9
+Bahceli Bursa Iskender Kebapcisi	Karakaş Mahallesi 1. Nolu, 2. Nolu Fırın Gç. Sk. No:10, Kırklareli	2722126	4173335	1	9
+Sait İskender Laleli Şubesi	Aksaray Cd. No:17, Fatih	2895495	4100868	1	9
+İski Kadıköy Şube Müdürlüğü	Mühürdar Caddesi 98, Kadıköy	2902108	4098688		9
+Karaköy Sarıhan Kebap & İşkembe	Kemeraltı Cd. No:22, Beyoğlu	2897660	4102448	1	9
+Rami İskender Pastanesi 1971	Mazharbey Cd. No:1 D:B, Eyüpsultan	2891762	4105159	33	9
+Hünkar İskender & Kebap Lahmacun	Vardar Blv. 53A, Eyüpsultan	2894250	4107540	1	9
+Iskele Livar Balık Evi	Bebek Arnavutköy Caddesi 40, Beşiktaş	2904333	4106722	1	9
+Elmacıoğlu İskender - Çarşı Şube	Çarşı, Millet Cd. No:5, Melikgazi	3549013	3872031	1	9
+Elmacıoğlu İskender - Cadde Ekspres	Sivas Blv. 10 L, Kocasinan	3549296	3872291	1	9
+Elmacıoğlu İskender - Gültepe Şube	Şehit Üsteğmen, Şht. Üst. Mustafa Şimşek Blv. No:56, Melikgazi	3550155	3872003	1	9
+Meşhur Mithatpaşa İşkembecisi ve Kebapçısı	Mithatpaşa Cd. 21/A, Çankaya	3285722	3992355	1	9
+Akkoc Iskender Doner Kebap	Karaman Çiftliği Yolu Cd. 41/B, Ataşehir	2910746	4097580	1	9
+Cadde İşkembe Kebap ve Pide	Bağdat Cad. No 529, Kadıköy	2909435	4095384		9
+Iskur - Umraniye Hizmet Merkezi	Alemdağ Cd No:372 D:1, Ümraniye	2911303	4102289		9
+Tepeüstü Kervansaray İşkembe Salonu	Alemdağ Cd No:532, Ümraniye	2912823	4102089	1	9
+Tasdelen Kervansaray Iskembe Salonu	Havuz Sk. No:7, Çekmeköy	2921649	4102196	1	9
+Palanin Konagi Iskembecisi & Lokantasi	Basın Cd. No:26, Keçiören	3285590	3996711	1	9
+Paşa İskender Kebap Salonu	Gazi Cd. No:15, Çorum	3495552	4055040	1	9
+Avlu İşkembe Garip Usta	Kadeş 1. Sk No:2, Çorum	3496181	4055208	1	9
+İskenderun Bölge Liman Başkanlığı	Beş Temmuz Cd. No:43, İskenderun	3618177	3659043		9
+Türkiye Işkurumu Malatya Il Mūdurlüğü	Turgut Temelli Caddesi, Battalgazi	3831413	3835219		9
+Tatvan Grand İskender Hotel	Fuar Alanı İçi, Tatvan	4229737	3848682	4	9
+Sahil Balıkcılık iskele Güverte Restaurant	iskele mahallesi, Burhaniye	2692090	3948207	1	9
+Yazgülü Kelle Paça Ve İşkembe Salonu	İzmir Çanakkale Yolu No:40, 10300, Edremit	2688134	3958604	1	9
+Kinaci Sefakoy - Iskembe Kokorec Midye	Halkalı Cd no 201, Küçükçekmece	2879494	4100805	1	9
+Köroğlu İşkembecisi İstanbul-Karaköy Şubesi	Müeyyedzade Mah. Kemeraltı Cad. No: 20, PK:34425, Beyoğlu	2897634	4102421	1	9
+Gungor Iskembe Kokorec Kelle Paca	Rami Kışla Cd. No:166, Gaziosmanpaşa	2891079	4105293	1	9
+Tarihi Rumeli Iskembe Salonu Caglayan	Vatan Caddesi 38, Kağıthane	2898095	4107389	1	9
+İskele Çınaraltı Aile Çay Bahçesi	Çengelköy Cd. No:4, Üsküdar	2905250	4105093	2	9
+Beyoğlu İskender Et Balık Restaurant	İpek Gelinlik & Abiye Sarayı, Sivas Bulvarı 26, Sorgun	3519997	3980895	1	9
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3613810	3656581	10	9
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3616443	3659211	10	9
+İskenderun Uğur Anadolu ve Fen Lisesi	Eyüp Sultan Cd. No:19, İskenderun	3615686	3657196	10	9
+Özel İskenderun MDPark Tıp Merkezi	İbrahim Karaoğlanoğlu Cd. No:101 D:A, İskenderun	3615745	3656526		9
+İskenderun Palmiye Tüp Bebek Merkezi	720. Sk. No:16, İskenderun	3615745	3655583		4
+Mustafa Kemal Mahallesi Iskenderun Hatay	548 Sk, İskenderun	3615009	3656329	4	4
+İskenderun Masaj Salonu Relax Spa	Yenişehir Mahallesi 33 Sokak No:8/B, Iskenderun	3616781	3658984		9
+Iskenderun Yasam Ortopedi Ortez Protez	Berber Muhsin, Barıştepe Mahallesi, 360 sokak, 333. Sk. No: 34, İskenderun	3617407	3657475		9
+Ender İskender Pide ve Kebap Salonu	İnönü Cd. No:12, Şebinkarahisar	3842258	4028844	1	9
+Naim Usta Kelle Paça & İşkembe ve Kebap	Büyükçekmece	2859847	4101406	1	4
+İskom Makine - Silaj Paketleme Makineleri ve Ambalaj	Sitesi, Fevzi Çakmak Mahallesi Konsan Sanayi, 10727. Sk. No:33/1, Karatay	3255225	3794045		9
+İskenderun Devlet Hastanesi Dahiliye Yoğun Bakım	İskenderun	3617400	3658173	5	4
+Doç. Dr. Cavit Meclisî - Kas-İskelet Ağrıları	Terrace Fulya, Hakkı Yeten Caddesi 13, Şişli	2899852	4105481	6	9
+Konya Çalışma ve İş Kurumu İl Müdürlüğü (İŞKUR)	Mürşit Pınar Sokak 4, Selçuklu	3249676	3788777		9
+Iskenderun Dis Dunyasi Agiz ve Dis Sagligi Poliklinigi	Yılmaz Plaza, Kanatlı Cd. No:33 Kat:1 Daire : 4, İskenderun	3617146	3658848	6	9
+Konfor İskenderun Masaj Salonu Hamam, Spa & Sauna	Pınarbaşı Hikmet Kimyon Pınarbaşı Caddesi Apt. No:82C, İskenderun	3616716	3657705		9
+PASDO pastanesi&PASDO Döner İskender &PASDO Pide Lahmacun	Kızılay Meydanı Caddesi 1, Beyoğlu	2896648	4103416	33	9
+İşkur	Karakaş Mahallesi Sungurbey Caddesi, Kırklareli	2721670	4173449		9
+Iskur	Çal Caddesi 18, Merkezefendi	2909028	3778926		9
+İŞKUR	Huzur Cd. No:2, Altınordu	3790177	4097763		9
+Iska	Adnan Menderes Blv. 73C, Efeler	2784525	3784111	33	9
+Iski	Atatürk Caddesi 2, Kartal	2919382	4091277		9
+Iskur Fethiye	Mustafa Kemal Bul, Fethiye	2912453	3662683		9
+HD İskender	Tekelioğlu Cd. No:55, Muratpaşa	3075713	3685231	1	9
+HD Iskender	NEIGHBORHOOD, Halkalı Cd STREET NO: 132 FLOOR.2 NO: BB 84, Küçükçekmece	2879772	4100726	1	9
+HD İskender	Süleyman Demirel Blv No:7, Başakşehir	2880746	4106279	1	9
+HD İskender	Prof. Muammer Aksoy Cad. Olivium AVM Kat.2 No: D:132, Zeytinburnu	2890991	4099560	1	9
+HD İskender	FORUM İSTANBUL KOCATEPE MAHALLESİ PAŞA CADDESİ NO:3 56 SF, BLOK 79 B, Bayrampaşa	2889653	4104609	1	9
+HD İskender	Taurus Shopping Centre, Mevlana Blv. No:190, Çankaya	3281170	3988862	3	9
+HD İskender	Fatih Sultan Mehmet Blv No:244-230 Kat:2, Yenimahalle	3276231	3994623	1	9
+HD Iskender	Sivas Blv. No:24 D:1, Melikgazi	3549710	3872290	1	9
+HD İskender	Kızılay, Ziya Gökalp Cd. No: 18 / 2, Çankaya	3285778	3992109	1	9
+HD İskender	KAYNARCA MAHALLESİ TERSANE KAVŞAĞI NO:9, J06 YEMEK KATI, Neomarin AVM, Pendik	2927376	4086377	1	9
+HD İskender	Yaman Evler Mahallesi Alemdağ Caddesi No:169, 34768 Ümraniye/İstanbul	2910625	4102507	1	9
+HD İskender	Serdivan Avm - Jumbo, Mert Sokak 25/A	3036673	4077704	1	9
+Pasaport İskelesi	Pasaport İskelesi 75 B, Konak	2713225	3842893		9
+MADO İskele	Fabrika Caddesi 20B, Burhaniye	2693027	3948388	2	9
+Iskele Burhaniye	Burhaniye	2692809	3948365	31	4
+Murefte Iskelesi	Mürefte, Şarköy	2724574	4066680	24	9
+Aydöner İskender	novada, Söke	2742734	3776620	1	9
+İskenderiye Ocakbaşı	Merkez, Raşit Akan Sk No:16, Turgutlu	2770390	3849001	1	9
+Nazilli İşkur	2/1. Sokak, Nazilli	2832572	3791554		9
+Divan Iskender	Hükümet Caddesi No:4, Bandırma	2797291	4035625	3	9
+Bursa Iskembe	Bursa İstanbul Karayolu, Orhangazi	2929926	4047129	1	9
+Kebapçı İskender	Mudanya Caddesi 152/2C, Osmangazi	2893858	4030407	1	9
+Iskele Cardak	Yalı Cd. No:18, Adalar	2906967	4088071	1	9
+Biget Iskender	Mustafa Kemal Paşa Mahallesi E-5 Karayolu, Ambarlı Kavşağı No:168, Avcılar	2870101	4099848	1	9
+Kazancı İskembe	Pazaryolu Cd. No:2, Esenyurt	2866722	4102820	1	9
+Bahçesaray İşkembe	Gazi Caddesi 48, Esenyurt	2865262	4103085	1	9
+Selviler İşkembe	E-5 Karayolu Muharrem Saltık İş Merkezi 44/A no:6, Büyükçekmece	2858439	4102215	1	9
+Aydinlar Iskender	Fikri Sönmez Cd, Esenyurt	2867454	4104562	1	9
+Garaj İskender	Turna Sokak 8, Küçükçekmece	2879418	4105283		9
+Hansaray İskender	No:, İnönü Cd. No:121, Bağcılar	2883198	4106065	1	9
+Boolpaça İşkembe	Fatih Cd. No.23/A, Küçükçekmece	2879521	4103428	1	9
+İskender ocakbaşı	İstanbul Cd. 137 b, Lüleburgaz	2736637	4140273	1	9
+İskenderpaşa Minihal	Değnekçi Sk. No:2 D:1A, Fatih	2894754	4101558	17	9
+İSK Havalandırma	Taşocağı Cd. No:2, Kağıthane	2898324	4107453	33	9
+Besiktas Iskelesi	Çiğdem Sok. No: 29, Beşiktaş	2900710	4104100		9
+Kandilli Iskelesi	Kandilli Cd, Üsküdar	2905840	4107422		9
+Cengelkoy Iskelesi	Saraybahçe Evleri, 221. Sokak	2905198	4105101		9
+Cengelkoy Iskelesi	Saraybahçe Evleri, 221. Sokak	2910381	4107267		9
+İskender Kebapçısı	Mecidiyeköy, Şişli	2899987	4106965	1	9
+İskenderiye Gondol	Atatürk Cad. Özel Sancak İşhanı D:4/E, Seyhan	3532570	3699125	1	9
+Sonteknik İskele	30. cad No:23, Melikgazi	3534281	3871552		9
+Şurba İşkembecisi	Sultan Fatih Caddesi 18A, Mamak	3292913	3989433	1	9
+Keleşoğlu İskandinav	Kartalcık Sk. No:5, Altındağ	3289611	3995863	33	9
+K.kumla İskele	İskele Cd, Gemlik	2910172	4046711		9
+Arzu Iskender	Ihlamur Sk. no42/A, Pendik	2923421	4087968	1	9
+Çağan İskender	İçerenköy MAH, Prf Necmettin Erbakan Cad, Ataşehir	2911647	4096969	1	9
+Lezzet İskender	Çark Cd. No:69, 54100, Adapazarı	3039603	4077756	3	9
+Seçkin İşkembe	Uzunçiftlik - Sapanca Yolu No:8, Kartepe	3004481	4074955	1	9
+İskele Restoran	İstasyon Caddesi 10, Sapanca	3022324	4069267	1	9
+Tuğra İskender	30/B, Mimar Sinan Cd, Pursaklar	3289961	4003651	1	9
+Cafem iskenderun	beşen plaza sahil, İskenderun	3616534	3659326	2	9
+Dentapark_iskenderun	Osman Gazi Caddesi 1, İskenderun	3617502	3658578	6	9
+Iskenderun Neselifırcalar	Hüriyet Mah Kanatlı Cd İskenderun Neselifırcalar	3616394	3659109	21	9
+Tenedos İskele Hotel	Yeşim Sokak No:12, Ezine	2617185	3981511	4	9
+İskele Apart Datça	demir sakin, İskele Mahallesi Atatürk caddesi, Yılmaz sokak no 8, Datça	2768798	3672310	4	9
+İdeal Invest İskele	İnönü Cad 15/9, Anamur	3286772	3607111		9
+Kodal İskele Şube	Çarşı Mah. İskele Cad, Alanya	3199808	3653915	33	9
+Tat Döner ve İskender	ABY Star, Zeytinli Cd Apt.No:13, Mezitli	3451214	3673746	1	9
+Karantina Vapur Iskelesi	Mustafa Kemal Sahil BLV, Konak	2710889	3840840	24	9
+Karantina Vapur Iskelesi	Mustafa Kemal Sahil BLV, Konak	2710596	3840778	24	9
+Yalıkavak İskele Cafe	Çökertme Cd. No : 2 / A, Bodrum	2729100	3710556	2	9
+İŞKUR - Türkiye İş Kurumu	Alo 170, Torbalı	2736251	3814825		9
+Bostanlı Vapur Iskelesi	Cemal Gürsel Cad, Karşıyaka	2709846	3845275	24	9
+Kültürpark İskele Café	Zafer Mah, Ödemiş	2799475	3823085		9
+Tekirdağ Feribot İskelesi	Barbaros Cd. No:9, Süleymanpaşa	2750243	4096573		9
+Saray İskender Kebap	S.Mehmet Caddesi 91 F, Esenyurt	2867467	4102102	1	9
+Kizilirmak Doner and Iskender	Yarımburgaz Cd. No: 20, Küçükçekmece	2876816	4102976	1	9
+Bağdat İskender Kebapçısı	674. Sk No:4 D:A, Bağcılar	2885695	4103370	1	4
+Türkiye Işkur Çorlu Merkezi	Hismar, Kumyol Caddesi 55, Çorlu	2779876	4116000		9
+İskele Balık Evi	Turgut Özal Blv. No:1, Maltepe	2909498	4095195	1	9
+Harem Iskele Caddesi	Kavak İskele Caddesi 26, Üsküdar	2901352	4100942	4	9
+Yesilpınar Iski Blokları	Şok, Feyzullah Efendi Sokak 8/A, Fatih	2892208	4108277		9
+Bursa Iskender Besiktas	Yıldız Caddesi 4A, Beşiktaş	2900602	4104797	1	9
+Arnavutköy İskele Balık	Arnavutköy Dere Sokak 42, Beşiktaş	2904337	4106729	1	9
+Arnavutkoy Vapur Iskelesi	Bebek Arnavutköy Cd No:38, Beşiktaş	2904336	4106688	4	9
+Çengelköy İskele Restaurant	Çengelköy Kuyu Sokak 4A, Üsküdar	2905225	4105073	1	9
+Lale Döner ve İskender	Şükran, Civarı, Kömürcüler Sokak, Kapı Cami Sk, Meram	3249866	3786972	3	9
+Efsane Döner - İskender	İstanbul Cd. No:54, Karatay	3250127	3787344	3	9
+Iskele CAFE & Resteurant.	Feke Caddesi 9, Kozan	3582581	3746796	2	9
+Iskele Balik Restoran	Barboros Cd. 4 C, Çınarcık	2911847	4064660	1	9
+Merkez İşkembe Salonu	Cengiz Koçal Cad. No:17, Yalova	2927132	4065839	1	9
+Saray Iskembe Salonu	Spor Cd. No:22/c, Kartal	2919164	4089174	1	9
+Sahbey Doner & Iskender	Kartal Caddesi 64	2921798	4091327	3	9
+iskur Bilecik Merkez	Atatürk Blv. 68 B, Bilecik	2997719	4014697		9
+Bursa Park Iskender	Atatürk Blv. No:18, Ereğli	3142129	4127444	1	9
+İskilip Ülkü Ocakları	Çorum Cd, İskilip	3447357	4073237		9
+Bilfen İskenderun Okulları	Tmo Cd 15/C, Arsuz	3613224	3657425	11	9
+İskenderun Simya Koleji	Simya Koleji, 331.Sokak No:4-4/1, Belen	3614795	3652108	11	9
+İskenderun Çiçek Dünyası	Gassaloğlu Suit, çiçek dünyası Gürsel mahallesi, Eyüp Sultan Cd. no, İskenderun	3615560	3657166	33	9
+İskenderun Meteoroloji Müdürlüğü	Atatürk Bulvarı 99/a, İskenderun	3615841	3659251		9
+Iskenderun Yeni KYK	Karaağaç Yol Üzeri, İskenderun	3615072	3657095	4	9
+Kral Künefe İskenderun	Şht. Pamir Cd. 9/A, İskenderun	3617104	3658990	33	9
+Eğitimsen İskenderun Şubesi	50. Sokak 14, İskenderun	3616937	3658907		9
+Iskenderun Kardelen Çiçekçilik	Fener Caddesi, İskenderun	3616267	3659151	33	9
+Ptt Merkez Iskenderun	İbrahim Karaoğlanoğlu Caddesi 40, İskenderun	3616386	3658072	23	9
+Efesos İskenderun Döner	Kürşat Tüzmen Blv. No:18/C, Şehitkamil	3733589	3707480	1	9
+Destan Iskenderun Doner	123. Sk. 1 A, Haliliye	3879441	3716560	3	4
+İskele Kafe Restaurant	Hürriyet Cd, Bulancak	3823169	4094017	2	9
+Şefim Döner İskender	No:, Eflatun Cd. No:1, Batman	4113951	3791160	1	9
+Odunluk iskele balıkçı mustafa	odukluk iskele, Geyikli	2615785	3978281	1	9
+Alanya İskele Balıkçılar Lokali	Alanya, İskele Caddesi 39	3200217	3654160	2	9
+İskele Sancak Balık Pişiricisi	Mithatpaşa Cd. No:50, Güzelbahçe	2689496	3837856	1	9
+Iskele Sahil barınak cafe	iskele mahallesi kordon boyu fabrika karşısı, Burhaniye	2692862	3948370	2	9
+İskender Tarihi Ahşap Dükkan	Ünlü Cd. No:7, Osmangazi	2906878	4018243	1	9
+İskele Balık Kıyı İstanbul	Fatih 1. Cadde 8, Büyükçekmece	2858256	4101688	1	9
+Enbey İskender Pide Lahmacun	Cumhuriyet Cd. No:10, Beylikdüzü	2864331	4100943	1	9
+İSKİ Bağcılar Şube Müdürlüğü	Mevlana Cd. No:98, Bağcılar	2884136	4103841		9
+Iski Bagcılar Sube Mudurlugu	Cumhuriyet Caddesi 2, Bağcılar	2883369	4103193		9
+ISKI Silivri Sube Mudurlugu	Kartal Sokak 41, Silivri	2825753	4107077		9
+Cevre Iskender Kebap Lahmacun	Zeytinlik mahallesi Fişekhane caddesi, Milliyetçi Sk. No:9 D:A, Bakırköy	2887155	4097921	1	9
+Laleli İskender Kebap Salonu	Gençtürk Cd. 70 A, Fatih	2895619	4101252	1	9
+Moda İskelesi Vapur Kafe	Moda Cd. No:175, Kadıköy	2902506	4097896	2	9
+İski Eyüp Şube Müdürlüğü	Silahtarağa Caddesi 179, Eyüpsultan	2894229	4106919		9
+Denizli Altan İskele Kalıp	Atatürk Bulvarı 37, Pamukkale	2913984	3781548	33	9
+Bursa Emir Sultan Iskender	Efor Alışveriş ve Yaşam Merkezi, Atatürk Bulvarı 106, Aksaray	3403102	3836886	3	9
+Mim Reklam - İskitler Sube	Sebze Bahçeleri Cd. No:103/8, Altındağ	3284516	3994636		9
+01 Servis Doner ve Iskender	Orhan Ekinci Blv, Ceyhan	3582804	3701189	2	9

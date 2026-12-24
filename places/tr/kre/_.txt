@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_53_77 3_53_76 3_52_79 3_52_80 3_53_79 3_54_74 3_55_75 3_55_81 3_57_82 3_58_82 3_74_82 3_75_81 3_69_73 3_55_80 3_58_80 3_60_76 3_70_77 3_59_80 3_80_81 3_56_73 3_65_79 3_58_81 3_73_82 3_56_82 3_53_78 3_61_73 3_54_76 3_57_81 3_60_75 3_68_76 3_71_74 3_59_81 3_72_82 3_77_74 3_75_82 3_56_80 3_72_74 3_73_75 3_79_74 3_77_81 3_54_82 3_58_74 3_58_75 3_61_77 3_70_73 3_86_77 3_55_79 3_53_83 3_62_73 3_63_76 3_55_74 3_56_74 3_81_82 3_55_78 3_55_82 3_56_79 3_60_81 3_73_72 3_57_79 3_54_78 3_74_74 3_78_77 3_52_81 3_54_80 3_55_76 3_57_76 3_61_74 3_70_74 3_68_78 3_67_79 3_71_81 3_63_82 3_70_84 3_54_83 3_61_79 3_72_73 3_83_75 3_86_76 3_65_82 3_71_77 3_59_72 3_63_73 3_54_75 3_54_77 3_57_80 3_64_75 3_65_75 3_66_74 3_62_82 3_73_81 3_86_81 3_66_78 3_73_80 3_55_73 3_59_73 3_57_73 3_58_73 3_65_72 3_63_74 3_61_75 3_60_79 3_68_75 3_69_75 3_69_77 3_69_79 3_65_80 3_69_81 3_72_71 3_72_72 3_74_75 3_74_79 3_74_76 3_67_82 3_76_75 3_81_74 3_79_76 3_80_75 3_76_81 3_79_82 3_75_80 3_86_78 3_82_82 3_53_82 3_59_78 3_62_81 3_58_72 3_60_72 3_64_72 3_64_73 3_65_73 3_67_72 3_66_72 3_66_73 3_68_73 3_56_75 3_71_72 3_54_79 3_54_81 3_55_77 3_57_77 3_56_78 3_56_77 3_56_76 3_57_75 3_82_79 3_57_74 3_55_83 3_59_74 3_60_74 3_63_75 3_59_75 3_58_77 3_59_77 3_59_76 3_58_79 3_62_76 3_62_77 3_61_78 3_62_78 3_62_79 3_63_77 3_64_76 3_63_78 3_64_79 3_68_79 3_64_77 3_60_78 3_60_77 3_65_76 3_68_74 3_67_75 3_66_76 3_67_76 3_70_76 3_65_78 3_67_77 3_70_79 3_70_78 3_68_77 3_66_79 3_85_78 3_59_82 3_60_80 3_61_81 3_63_80 3_63_81 3_66_80 3_67_81 3_69_80 3_68_81 3_60_82 3_61_82 3_70_82 3_71_80 3_74_73 3_72_78 3_72_79 3_72_80 3_72_81 3_71_83 3_73_74 3_73_78 3_73_76 3_70_81 3_73_79 3_64_83 3_64_82 3_75_74 3_74_77 3_76_76 3_77_76 3_77_75 3_78_73 3_78_75 3_79_78 3_78_79 3_82_75 3_68_83 3_67_83 3_69_83 3_70_83 3_80_77 3_81_77 3_82_76 3_79_80 3_78_80 3_79_79 3_77_82 3_78_82 3_79_81 3_80_79 3_81_79 3_82_74 3_82_77 3_83_77 3_84_76 3_84_80 3_86_79 3_88_79 3_85_81 3_83_82 3_85_82 3_87_81
+Yapı Kredi	Uğur Mumcu Cd. No:85 D:1A, Buca	2716648	3838265	12	9
+Yapı Kredi	Ağalar Cd. No:12A, Torbalı	2736378	3815015	12	9
+Yapı Kredi	Kurtuluş Cd. No:17-19B, Biga	2724234	4022660	12	9
+Yapı Kredi	Atatürk Blv. No:173, Turgutlu	2770749	3849830	12	9
+Yapı Kredi	Sekine Evren Cd. No:20A, Alaşehir	2851596	3835349	12	9
+Yapı Kredi	Yıldırım Beyazıt Cd. No:83A, Bahçelievler	2883401	4100281	12	9
+Yapi Kredi	Akdeniz Cd. No:99A, Fatih	2894370	4101744	12	9
+Yapi Kredi	Kazım Karabekir Cd. No:2, Esenler	2887931	4104400	12	9
+Yapı Kredi	1228. Sk. No:1, Bucak	3058396	3745610	12	4
+Yapı Kredi	Kozan Cad. No:376, Yüreğir	3536475	3700116	12	9
+Yapı Kredi	Cacabey Cd. No:7, Kırşehir	3416194	3914507	12	9
+Yapi Kredi	Atatürk Blv No:93, Çankaya	3285437	3992113	12	9
+Yapi Kredi	Cumhuriyet Cd. No:26, Kırıkkale	3350740	3984136	12	9
+Yapı Kredi	Ziya Paşa Blv. No:25, Amasya	3583134	4065174	12	9
+Yapı Kredi	15 Temmuz Blv. No:2/1, Adapazarı	3040471	4077254	12	9
+Yapı Kredi	Gazi Paşa Cd. No:50, Zonguldak	3178904	4145412	12	9
+Yapı Kredi	Gazi Ethem Paşa Blv. No:40A D:1, İlkadım	3632654	4127288	12	9
+Yapı Kredi	Alpaslan Türkeş Blv. No:33/B, Onikişubat	3688911	3758794	12	9
+Yapı Kredi	Sakarya Cd. No:17A, Sinop	3514959	4202635	12	9
+Kremlin Palace	Tesisler Cd No:440/1, Aksu	3091379	3685678	4	9
+Corlu Kres	Muhittin Mah. Füsunoğlu Paşa Cd, Mehtap Sk. No:4, Çorlu	2781448	4115168	10	9
+Kremon Hotel	Muhsin Yazıcıoğlu Cd No:20, Uşak	2940936	3867010	4	9
+Krempark AVM	Merkez No:116, İstanbul Cd, Düzce	3115266	4084059	19	9
+Yapı Kredi Bank	Çarşı Cd. No:72, Çanakkale	2640121	4014774	12	9
+Yapi Kredi Bank	Mehmet Hilmi Cd. No:50, Bodrum	2726159	3700796	12	9
+Yapi Kredi Bank	Kıbrıs Şehitleri Cd. No:42, Bodrum	2743626	3704185	12	9
+Yapi Kredi Bank	İzmir Blv. No:20, Efeler	2784355	3783863	12	9
+Yapi Kredi Bank	Hükümet Cd. No:28, Süleymanpaşa	2751332	4097819	12	9
+Yapi Kredi Bank	Cumhuriyet 5. Cd No:4A, Büyükçekmece	2858023	4102264	12	9
+Yapı Kredi Bank	2422. Sk No:23-25-27-29, Bağcılar	2882765	4106486	12	4
+Yapi Kredi Bank	Heybeli Cd. No:9A, Güngören	2887126	4100845	12	9
+Yapı Kredi Bank	Şair Ahmet Kutsi Tecer Cd. No:47, Güngören	2888749	4100751	12	9
+Yapi Kredi Bank	Çengelköy Cd. No:49A, Üsküdar	2905447	4104925	12	9
+Yapi Kredi Bank	Bağarası Sk. No:1, Beşiktaş	2904340	4107751	12	9
+Yapi Kredi Bank	Hükümet Cd. No:18, Ünye	3728652	4113006	12	9
+Yapi Kredi Bank	Süleyman Felek Cd. No:75, Altınordu	3788055	4098455	12	9
+Yapı Kredi Bankası	Fevzipaşa - Vehbibey Mh, Atatürk Blv. No:121, Ayvalık	2669197	3931843	12	9
+Yapı Kredi Bankası	Atatürk Blv. No:219, Konyaaltı	3063650	3686671	12	9
+Yapı Kredi Bankası	2825. Sk. No:30, Konak	2717504	3843172	12	4
+Yapı Kredi Bankası	538. Sk. No:6A, Bornova	2721898	3846663	12	4
+Yapı Kredi Bankası	Süzer Blv. No:11, Başakşehir	2868697	4106244	12	9
+Yapı Kredi Bankası	Matbaacılar Cd. No:225/1, Bağcılar	2884917	4105726	12	9
+Yapı Kredi Bankası	58. Bulvar Cd. No:53, Zeytinburnu	2890382	4099117	12	9
+Yapı Kredi Bankası	Tersane Cd. No:44, Beyoğlu	2897268	4102287	12	9
+Yapı Kredi Bankası	Ortabahçe Caddesi 15, Beşiktaş	2900448	4104381	12	9
+Yapı Kredi Bankası	Mah. No:, Otopazarı Sk. No:7, Burdur	3028598	3771862	12	9
+Yapı Kredi Bankası	Turizm Cd. No:14A, Aksaray	3402667	3837156	12	9
+Yapı Kredi Bankası	Irmak Cd No:9, Kozan	3581637	3744792	12	9
+Yapı Kredi Bankası	Cumhurbaşkanı, Turgut Özal 2 Blv No:42, Altındağ	3284129	3995430	12	9
+Yapı Kredi Bankası	Dr. Sadık Ahmet Cd. No:55A, Tuzla	2929650	4085148	12	9
+Yapı Kredi Bankası	Ankara Cd. No:57, Kartal	2918852	4088861	12	9
+Yapı Kredi Bankası	Ihlamur Sk. No:23, Pendik	2923284	4087926	12	9
+Yapı Kredi Bankası	İnönü Cd. No:83A, Kadıköy	2909120	4097900	12	9
+Yapı Kredi Bankası	Şht. Cahar Dudayev Cd. No:36, Ataşehir	2907864	4099558	12	9
+Yapı Kredi Bankası	Amiral Sağlam Caddesi&nbsp No:13, Gölcük	2982052	4071863	12	9
+Yapı Kredi Bankası	Aşıkpaşa Cd. No:50A, Keçiören	3286494	3999863	12	9
+Yapı Kredi Bankası	Fethiye Cd. No:18, İzmit	2992644	4076347	12	9
+Yapı Kredi Bankası	Gazi Cd. No:19, İlkadım	3633178	4129168	12	9
+Yapı Kredi Bankası	Kadri Eroğan Cd. No:4A, Haliliye	3879235	3715946	12	9
+Yapı Kredi Bankası	Reşadiye Caddesi 51A, Fatsa	3750286	4102958	12	9
+Yapı Kredi ATM	No:, İnönü Cd. No:87, Akçaabat	3957079	4102161	13	9
+Yapı Kredi Halikarnas	Kale Cd. No:18, Bodrum	2743013	3703411	12	9
+Yapı Kredi Yayınları	İstiklal Caddesi 161, Beyoğlu	2897693	4103314	26	9
+Yapı Kredi bomontiada	Tarihi Bomonti Bira Fabrikası, Merkez Mah Silahşör Cad, Birahane Sk., Şişli	2898085	4105818		9
+Yapı Kredi Düvenönü	Osman Kavuncu Blv. No:6, Kocasinan	3548190	3872069	12	9
+Yapı Kredi Akyazı	7004. Sk. No:4, Akyazı	3062257	4068114	12	4
+Yapı Kredi Foça Şubesi	Reha Midilli Cd. No:11, Foça	2675469	3866722	12	9
+Yapı Kredi Ezine Şubesi	Seferşah Cd. No:49/A, Ezine	2633695	3978610	12	9
+Yapı Kredi - Ortaca Şubesi	Gazi Sk. No:6, Ortaca	2876468	3683841	12	9
+Yapı Kredi Kalkan Subesi	Şehitler Cd. No:43, Kaş	2941394	3626612	12	9
+Yapı Kredi Fener Şubesi	Barınaklar Blv. No:50, Muratpaşa	3076801	3685122	12	9
+Yapı Kredi Seferihisar Şubesi	Atatürk Cd. No:7, Seferihisar	2683872	3819529	12	9
+Yapi Kredi Bank ATM	Fatih Sultan Mehmet Blv. No:61A, Nilüfer	2897805	4022192	12	9
+Yapı Kredi - Yalıkavak Şubesi	Merkez Mahallesi Bodrum Caddesi No:9/A Muğla	2730963	3709877	12	9
+Yapı Kredi - Dikili Şubesi	İsmetpaşa Mahallesi Adnan Menderes Caddesi No:21/A-B-C-D-E-F İzmir	2689041	3907228	12	9
+Yapı Kredi - Akhisar Şubesi	Ragıpbey Mahallesi Tahirün Caddesi No: 148 Manisa	2783632	3892179	12	9
+Yapı Kredi - Konak Şubesi	Anafartalar Caddesi No:8 İzmir	2712997	3841840	12	9
+Alaşehir Tarım Kredi Kooperatifi	Atatürk Blv. Pk:45600 Alaşehir/manisa	2851675	3835337		9
+Yapı Kredi - Soma Şubesi	Kurtuluş Mahallesi Atatürk Caddesi Zemin Kat. No: 18-D Manisa	2760651	3918328	12	9
+Emlak Kredi Bankası Ortaokulu	19 Mayıs Cd No:14, Bakırköy	2885315	4097821	10	9
+Yapı Kredi - Bandırma Şubesi	İsmet İnönü Cd. No:45, Bandırma	2797081	4035378	12	9
+Yapı Kredi Mudanya Şubesi	Halitpaşa Cd. No:70A, Mudanya	2888650	4037550	12	9
+Yapı Kredi Mustafakemalpaşa Şubesi	Gazhane Sk. No:67, Mustafakemalpaşa	2840694	4003806	12	9
+Yapi Kredi Garajlar Subesi	Ulubatlı Hasan Blv. No:59A, Osmangazi	2906405	4019704	12	9
+Yapı Kredi - Esenyurt Şubesi	İnönü Mahallesi Doğan Araslı Bulvari No:90 İstanbul	2868615	4102356	12	9
+Yapı Kredi - Sefaköy Şubesi	Tevfikbey Mahallesi Kirazlı Sokak No:11/A Küçükçekmece / İstanbul	2879774	4100559	12	9
+Yapı Kredi - Florya Şubesi	Şenlik Mahallesi Florya Caddesi No:58 İstanbul	2879443	4098252	12	9
+Luleburgaz Yapi Kredi Bankasi	Yapı Kredi Bankası, Turgutbey Caddesi 24, Lüleburgaz	2735278	4140790	13	9
+Yapı Kredi Rami Branch	Rami Kışla Cd. No:87G, Bayrampaşa	2891591	4104575	12	9
+Papatyam Kreş ve Gündüz Bakımevi	Üstad Sk. No:5 D:A, Selçuklu	3249082	3793722	10	9
+Yapı Kredi Sincan Şubesi	Ankara Cd. No:15A, Sincan	3258107	3996207	12	9
+İşsever Kids Anaokulu ve Kreş	İller bankası kavşağı, Adnan Kahveci Blv. no:13, Çukurova	3531240	3703241	10	9
+Yapı Kredi - Cevizlidere Şubesi	Ceyhun Atıf Kansu Caddesi Gözde İş Merkezi No:130/19-20 Ankara	3281587	3988865	12	9
+Yapı Kredi - Öveçler Şubesi	Şehit Cengiz Özdemir Mahallesi Kabil Caddesi No:85/A Ankara	3282804	3988124		9
+Yapı Kredi - Orhangazi Şubesi	Muradiye Mahallesi Hükümet Caddesi No:10 Bursa	2930950	4049115	12	9
+Yapı Kredi Bankası Dolayoba	Akseki Sokağı No:1, Pendik	2924710	4089504	12	9
+Karamursel Masal Dunyam Kres	Mehmet Tören Sk. No:7, Karamürsel	2958965	4068273	10	9
+Yapı Kredi - Bayarcaddesi Şubesi	Şht. Mehmet Fatih Öngül Sk. No:1A, Kadıköy	2910163	4096799	12	9
+Yapı Kredi Beykoz Şubesi	Fevzi Paşa Cd. No:64A, Beykoz	2908988	4113496	12	9
+Yapı Kredi - Tavukçuyolu Şubesi	Şerifali Mahallesi Barbaros Caddesi No:2A, İstanbul	2915230	4100332	12	9
+Yapi Kredi - Serdivan Subesi	Çark Cd. No:239A, Serdivan	3037708	4077311	12	9
+Yapi Kredi - Alapli Subesi	Hükümet Cd. No:5, Alaplı	3138648	4118018	12	9
+Yapı Kredi Bartın Şubesi	Yukarı Çarşı Cd. No:18, Bartın	3233666	4163447	12	9
+Yapı Kredi - Çaycuma Şubesi	Yeni Mahalle Atatürk Bulvari No:8 Zonguldak	3207333	4142698	12	9
+Yapi Kredi - Sanliurfa GAP	Adalet Cd. No:9, Haliliye	3880081	3715757	12	9
+Yapı Kredi - Elazığ Şubesi	Hürriyet Caddesi No:18 Elazığ	3922540	3867451	12	9
+Yapı Kredi - Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:1B, Mardin	4059153	3719422	12	9
+Renklinurlar Kres ve Gunduz Bakimevi	Dolunay Mahallesi Gökçem Sokak No:4, Fatsa	3747807	4105274	10	9
+Yapı Kredi - Giresun Şubesi	S.Selim Mahallesi Gazi Caddesi No:6 Merkez/Giresun Giresun	3838528	4091740	12	9
+Yapı Kredi - Erzurum Şubesi	Ayazpaşa Mahallesi No:2 Yakutiye/Erzurum Erzurum	4127363	3990913	12	9
+Yapı Kredi - Çanakkale Anafartalar Şubesi	İsmetpaşa Mahallesi Atatürk Caddesi No:66/A Çanakkale	2640771	4014557	12	9
+Yapı Kredi Akdeniz Sanayi Şubesi	5007. Sk. No:52, Kepez	3064153	3692120	12	4
+Yapi Kredi Antalya Sanayicarsi Subesi	678. Sk. No:9, Muratpaşa	3069351	3690644	12	4
+Yapı Kredi Bankası Söke Şubesi	Basmacılar Cd. No: 7B, Söke	2740444	3775290	12	9
+Yapı Kredi - İzmir Hatay Şubesi	İnönü Caddesi No:231 İzmir	2711338	3840224	12	9
+Yapi Kredi Bank - Branch Milas	Gümüşlük Cd. No:12, Milas	2777897	3731676	12	9
+Yapı Kredi Bankası - Tire Şubesi	İsmail Taşlı Cd No:3, Tire	2773526	3808771	12	9
+Yapı Kredi Sanayi Sitesi Şubesi	Altıeylül	2792800	3967148	12	4
+Özel Gönül Meyveleri Kreş ve Anaokulu	1. Ak Sk. No:10, Osmangazi	2897592	4024253	10	4
+Yapı Kredi - Nilüfer Bursa Şubesi	İhsaniye Mahallesi İzmir Yolu Caddesi No:120, Bursa	2898160	4021174	12	9
+Yapı Kredi Bursa Beşevler Şubesi	Yıldırım Cd. No:18A, Nilüfer	2899041	4020764	12	9
+Yapı Kredi - Avcılar-Çarşı Şubesi	Merkez Mahallesi Çiğdem Caddesi No:30 İstanbul	2872286	4098178	12	9
+Yapi Kredi Çerkezköy Çarsi Subesi	Öztrak Cd. No:61A, Çerkezköy	2800103	4128789	12	9
+Yapı Kredi - Zeytinburnu Bulvar Şubesi	Yenidoğan Mahallesi Zübeyde Hanım Caddesi No:3, İstanbul	2890475	4098566	12	9
+Yapı Kredi - Denizli Kınıklı Şubesi	Yunus Emre Mahallesi Süleyman Demirel Bulvari No:30/A Denizli	2910775	3774733	12	9
+Yapı Kredi Bank Etiler Şubesi	Nisbetiye Cd No:95, Beşiktaş	2903453	4108079	12	9
+Yapı Kredi Bankası Genel Müdürlük	Çamlık Cd. No:1, Beşiktaş	2901399	4108152	12	9
+Fark Cocuk Akademisi Kres ve Anaokulu	Dalyan Sk. No:13, Meram	3243351	3787260	10	9
+Yapı Kredi - Konya Mesnevi Şubesi	Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi No:128/1 Konya	3249799	3789288	12	9
+Yapı Kredi - Ankara Bahçelievler Şubesi	Aşkabat Caddesi 61.Sokak No:26/A Ankara	3282619	3992193	12	9
+Yapı Kredi Tunalı Hilmi Şubesi	Tunalı Hilmi Cd. No:93A, Çankaya	3286092	3990592	12	9
+Yapı Kredi Çorum Bahabey Caddesi	Bahabey Cd. No:19A, Çorum	3496456	4055026	12	9
+Yapı Kredi Bankası Hendek Şubesi	Şehit Ali Gaffar Okkan Cd NO: 21C, Hendek	3074291	4079657	12	9
+Yapı Kredi Bankası Bafra Şubesi	Ferah Sk. No:7A, Bafra	3590469	4156944	12	9
+Yapı Kredi Manisa Sanayi Sitesi Şubesi	Bahri Sarıtepe Cd. No:63A, Yunusemre	2738195	3861581	12	9
+Yapı Kredi Bankası Beylikdüzü E-5 Şubesi	Sakarya Cd. No:4, Beylikdüzü	2865667	4100920	12	9
+Yapi Kredi Bank Eyup Bazaar Subesi	Salih Paşa Cd No:41-43, Gaziosmanpaşa	2891181	4105730	12	9
+Ozel Canparem Anaokulu ve Etimesgut Anaokul Kres	1633. Sk, Etimesgut	3261168	3993624	10	4
+Yapı Kredi Bankası - Merter Tekstil Merkezi Şubesi	Fatih Cd. D:19 Keresteciler Sitesi, Güngören	2888412	4101211	12	9
+Yapı Kredi Bankası - Esentepe Büyükdere Caddesi Şubesi	Büyükdere Cd. No:111A, Şişli	2900381	4106730	12	9
+Yapi Kredi Ibrahim Aga Caddesi Gebze Subesi	İbrahim Ağa Cd. No:56, Gebze	2943089	4080468	12	9
+Yapı Kredi Gebze Zübeyde Hanım Caddesi Şubesi	Zübeyde Hanım Cd. No:30, Gebze	2943377	4079897	12	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Yapı Kredi - Samsun 100. Yıl Bulvarı Şubesi	Ulugazi Mahallesi 100. Yıl Bulvari No:127 Samsun	3632916	4128822	12	9
+Yapı Kredi	Reşadiye Mahallesi Atatürk Bulvarı No:69 ÇORLU/TEKİRDAĞ	2780350	4115559	12	9
+Yapı Kredi	Kocahıdır Mahallesi Cumhuriyet Meydanı No:22 MERKEZ/KIRKLARELİ	2722470	4173560	12	9
+Yapı Kredi	Eski Edirne Asfaltı No: 143 SULTANGAZİ/İSTANBUL	2886280	4109990	12	9
+Yapı Kredi	Kıvırcık Sok. No:15, Güngören	2888089	4101995	12	9
+Yapi Kredi	Tarlabaşı Blv No:8, Beyoğlu	2898479	4103804	12	9
+Yapı Kredi	Deliklitaş Mahallesi Sıcaksular Sokak No:2 ODUNPAZARI/ESKİŞEHİR	3051920	3977449	12	9
+Yapı Kredi	Şeyhli Mahallesi Ankara Caddesi No:380D PENDİK/İSTANBUL	2929350	4090799	12	9
+Yapı Kredi	BOSTANCI MAH. BAĞDAT CAD. NO:469 İÇ KAPI NO:2 KADIKÖY İSTANBUL	2908523	4095813	12	9
+Yapı Kredi	İÇERENKÖY MAHALLESİ ÇAYIR CADDESİ CARREFOUR APT. NO:1/87, İSTANBUL	2909940	4097929	12	9
+Yapı Kredi	İnönü Mahallesi Kayışdağı Caddesi 26 Ağustos Yerleşkesi Sosyal, İSTANBUL	2915300	4097160	12	9
+Yapı Kredi	ÇAY MAH. KANATLI CAD. ÖZÇAĞAN APT. NO:31/A İSKENDERUN/HATAY	3617209	3658847	12	9
+Yapı Kredi	Yeni Mahallesi Hazreti Fakirullah Caddesi No:2, Siirt	4194198	3793105	12	9
+Yapı Kredi	Bahçıvan Mahallesi Kazımkarabekir Bulvarı No:76 İPEKYOLU/VAN	4338540	3849979	12	9
+Dogakent Kres	1.Meşrutiyet cad. Doğakent konutları no:62, Etimesgut	3261742	3997821	10	9
+Üstüngel Kreş	Bülent Ecevit Cd. No:37, Zonguldak	3179236	4145117	10	9
+Gülbahar kreş	249. Sk. No:22, Kayapınar	4018078	3794377	10	4
+Gözde Kreş	917. Sk. No:11, Ortahisar	3967079	4099339	10	4
+Yapi Kredi Bank	Hal Mh. Turgut Özal Blv. No:20A1, Akdeniz	3465468	3682489	12	9
+Yapi Kredi Bank	Hüseyin Tümer Cd. No:46, Gönen	2765217	4010921	12	9
+Yapi Kredi Bank	Fevzi Çakmak Cd. No:52, Osmangazi	2906129	4018946	12	9
+Yapi Kredi Bank	İstasyon Cd. No:26A, Sandıklı	3027197	3846414	12	9
+Yapı Kredi Bank	Kızılay Cd. No:4A, Melikgazi	3548927	3871936	12	9
+Yapı Kredi Bankası	Şarampol Cd No:3, Muratpaşa	3070543	3688744	12	9
+Yapı Kredi Bankası	Bandırma Cd. No:4-5-6, Karacabey	2835851	4021592	12	9
+Yapı Kredi Bankası	Firuzköy Blv. No:65A, Avcılar	2871300	4099936	12	9
+Yapı Kredi Bankası	Atatürk Caddesi 316, Osmaniye	3624716	3707177	12	9
+Yapı Kredi Bankası	Azerbaycan Bulvarı 6A, Onikişubat	3692707	3758156	12	9
+Yapı Kredi Bankası	Viranşehir	3976141	3723103	12	4
+Yapı Kredi Bankası	Kemal Şahan Cd. No:4, Espiye	3870656	4094876	12	9
+Yapı Kredi - Konyaaltı	Anafartalar Caddesi 127. Sokak No:1 Antalya	3069660	3688739	12	9
+Irmak Kreş Alanya	323. Sokak 3A, Alanya	3201823	3654872		9
+Karsiyaka Yapi Kredi	Karşıyaka	2711962	3845552	12	4
+23 Nisan Kres	601/1. Sk. No:1 D:101, Nazilli	2830678	3791082	10	4
+Miniköy Kreş ve Anaokulu	Çınar Sokak 7, Avcılar	2871054	4099352	10	9
+Rengarenk Kres ve Anaokulu	6023. Sk. No:1, Pamukkale	2909023	3774686	10	4
+Kremna Antik Kenti	Bucak Çamlık Kremna	3068244	3749498	32	9
+Rengin Kreş & Anaokulu	Ortaırmak Sokak 25, Meram	3244657	3786628	10	9
+Çocuk Adası Kreşi	5215. Sk. No : 2, Isparta	3057679	3775268	10	4
+Susam Pizza Krep	Mevlana Mah Yavuz Sultan Selim cad. Metehan sok, Çarşı kampüs apt 18/B, Talas	3555404	3870075	1	9
+Tarım Kredi Lojistik A.Ş.	2185. Cadde No:20F İç Kapı No: 14, Çankaya	3278902	3991635		9
+Çağdaş Çocuklar Kreş	1508. Sk. No: 57, Çankaya	3280312	3989365	10	4
+Sümer Akademi Kreş	Turgut Reis Caddesi 24/a, Kocasinan	3547150	3874157	10	9
+Aydınlık Evler Kreşi	Çevreli Cd. No:5, Altındağ	3287350	3996452	10	9
+Neslim Kreş ve Anaokulu	1002. Sk. No:150, Düzce	3113282	4083789	10	4
+Yapı Kredi - Çeşme Şubesi	16 Eylül Mahallesi 3001.Sokak No:8 İzmir	2630652	3832687	12	9
+Yapı Kredi - Edirne Şubesi	Saraçlar Caddesi No:19 Edirne	2655326	4167438	12	9
+Yapi Kredi Marmaris Subesi	Ulusal Egemenlik Cd. No:24B, Marmaris	2827103	3685722	12	9
+Tiriktrak Kreş ve Gündüz Bakımevi	231. Sokak, Marmaris	2826900	3686246	10	9
+Yapi Kredi Finike Subesi	Şerbetçi Blv. No:52, Finike	3014721	3629448	12	9
+Yapı Kredi - Teomanpaşa Şubesi	Bahçelievler Mahallesi Hızır Reis Caddesi Dış Kapı NO:8B Muratpaşa /, Antalya	3068730	3688635	12	9
+Yapı Kredi - Perge Şubesi	Kızıltoprak Mahallesi Aspendos Bulvari No:35, Antalya	3073453	3688754	12	9
+Yapı Kredi - Aksu Şubesi	Macun Mahallesi Fabrika Caddesi No:13/1 Antalya	3084587	3695182	12	9
+Anamur Kredi Ve Yurtlar Kurumu	Mahallesi Yarma Camii, Fatih Sultan Mehmet Caddesi 19, Anamur	3278708	3604403		9
+Yapı Kredi - Silifke Şubesi	Mukaddem Mahallesi İnönü Bulvari No:10/A Mersin	3392611	3637617	12	9
+Yapı Kredi - Mahmutlar Şubesi	Cumhuriyet Mahallesi Barbaros Caddesi No:185C/A-B-C-D-E Antalya	3210818	3647750	12	9
+Yapı Kredi Manavgat Şubesi	Antalya Cd. No:66, Manavgat	3144133	3678709	12	9
+Yapı Kredi - Menderes Şubesi	Kemalpaşa Mahallesi Atatürk Caddesi No:20 İzmir	2713247	3825231	12	9
+Yapı Kredi - Balçova Şubesi	Eğitim Mahallesi Ata Caddesi No:29A Balçova/İzmir İzmir	2705807	3839304	12	9
+Yapı Kredi - Üçkuyular Şubesi	Muammer Akar Mahallesi İnönü Caddesi No:759/A İzmir	2707916	3839384	12	9
+Yapı Kredi Bankası ATM	Akdeniz Mahallesi Gazi Bulvari No:3A, İzmir	2713240	3842469	12	9
+Yapı Kredi - Alsancak Şubesi	Kültür Mahallesi Cumhuriyet Bulvar No:176 A Konak / İzmir İzmir	2713962	3843419	12	9
+Yapı Kredi - Edremit Şubesi	Soğanyemez Mahallesi Menderes Bulvari No.8 Balıkesir	2702031	3959377	12	9
+Yapı Kredi - Burhaniye Şubesi	Kocacami Mahallesi Hürriyet Caddesi No:21A-B Balıkesir	2697914	3950290	12	9
+Yapı Kredi - Menemen Şubesi	Mermerli Mahallesi Mithatpaşa Caddesi No:58 İzmir	2706922	3860995	12	9
+Yapı Kredi - Bayraklı Şubesi	Bayraklı Mahallesi 1916 Sokak No:6/1A Bayraklı / İzmir İzmir	2716696	3846331	12	9
+Yapı Kredi - Dokuzeylül Ticari	Kemalpaşa Mahallesi Kemalpaşa Caddesi No:288A, İzmir	2725277	3843892	12	9
+Yapı Kredi - Özkanlar Şubesi	Manavkuyu Mahallesi Mustafa Kemal Caddesi No:150/A İzmir	2719831	3846060	12	9
+Yapı Kredi - Aydın Şubesi	Ramazanpaşa Mahallesi Hükümet Bulvari No:8 Merkez/Aydın Aydın	2784381	3784903	12	9
+Yapi Kredi Manisa Subesi	Mustafa Kemal Paşa Cd. No:5A, Şehzadeler	2743336	3861412	12	9
+Yapi Kredi Nazilli Subesi	Uzun Çarşı Sk. No:3, Nazilli	2832679	3791478	12	9
+Yapı Kredi - Karabağlar Şubesi	Aydın Mahallesi Yeşillik Caddesi No:459, İzmir	2713577	3837085	12	9
+Yapı Kredi Sarayköy Şubesi	Şht. Astsubay Ömer Halisdemir Cd No:10A, Sarayköy	2892527	3792337	12	9
+Yapı Kredi - Yeşilköy Şubesi	Yeşilköy Mahalles Bostan Sokak No:9 İstanbul	2882264	4095987	12	9
+Side Kreş ve Gündüz Bakımevi	Muammer Aksoy Caddesi 6/1, Nilüfer	2892487	4022762	10	9
+Yapı Kredi - Muğla Şubesi	Emirbeyazıt Mahallesi Özer Türk Caddesi No:6 Muğla	2836224	3721407	12	9
+Afacan Kreş ve Gündüz Bakımevi	4. Dar Sokak 3, Osmangazi	2905667	4018350	10	9
+Saklambaç Kasabası Kreş Anaokulu	Limon Sk. No:27, Merkezefendi	2905391	3776974	10	9
+Yapı Kredi - Sefaköy Ticari	Beşyol Mahallesi 1. İnönü Caddesi No:4, İstanbul	2879712	4099603	12	9
+Yapı Kredi - Halkalı Şubesi	Atatürk Mahallesi İkitelli Caddesi No:124/A İstanbul	2879657	4105132	12	9
+Yapı Kredi - Muratlı Şubesi	Muradiye Mahallesi 100. Yıl Caddesi No:45 Tekirdağ	2749848	4117040	12	9
+Yapı Kredi - Silivri Şubesi	Alibey Mahallesi Aziz Sokak No:1/2 Silivri/İstanbul İstanbul	2824834	4107414	12	9
+Yapı Kredi - Çatalca Şubesi	Naci Çam Sokak No: 4 İstanbul	2846382	4114218		9
+Yapı Kredi - İncirli Şubesi	Zuhuratbaba Mahallesi İncirli Caddesi No:23A İstanbul	2887229	4098473	12	9
+Yapı Kredi - Bakırköy Şubesi	Fahri Korutürk Caddesi No:16/4 İstanbul	2887420	4097940	12	9
+Yapı Kredi - Arnavutköy Şubesi	Arnavutköy Merkez Mahallesi Fatih Caddesi No:37, İstanbul	2873918	4118625	12	9
+Bayrampaşa Yapı Kredi Bankası	Bankalar Cad. Bayrampaşa, Zeytinburnu	2891258	4103402	12	9
+Yapı Kredi - Karagümrük Şubesi	Karagümrük Mahallesi Fevzipaşa Caddesi No:255 Fatih / İstanbul	2893983	4102600	12	9
+Yapı Kredi - Bomonti Şubesi	Cumhuriyet Mahallesi Abide-i Hürriyet Caddesi No:23/A İstanbul	2898527	4105550	12	9
+Yapı Kredi - Eyüp Şubesi	Eyüp Merkez Mahallesi Fahri Korutürk Caddesi No:16 İstanbul	2893193	4104839	12	9
+Yapı Kredi - Konya Şubesi	Şems-i Tebrizi Mahallesi Mevlana Caddesi No: 37 Konya	3249940	3787183	12	9
+Yapı Kredi Mevlana Şubesi	İstanbul Cd. No:19, Meram	3250055	3786936	12	9
+Yapı Kredi Busan Sube	F. Çakmak mah. Ankara yolu üzeri no 208/A	3252444	3792090		9
+Yapı Kredi - Uşak Şubesi	2. Burçak Sk. No:56, Uşak	2940511	3867782	12	9
+Özel Neşeli Saatler Kreş	Zembilli Caddesi 52/a, Selçuklu	3247727	3790220	10	9
+Yapı Kredi - Akşehir Şubesi	Selçuk Mahallesi 24 Ağustos Bulvari No:40/A Konya	3141603	3835979	12	9
+Yapı Kredi - Kütahya Şubesi	Servi Mahallesi Atatürk Bulvar No:43 A Kütahya Kütahya	2998740	3942207	12	9
+Yapı Kredi - Etimesgut Şubesi	30 Ağustos Mahallesi Hikmet Özer Caddesi 46-A Ankara	3266079	3994534	12	9
+Yapı Kredi - Çayyolu Şubesi	Prof. Dr. Ahmet Taner Kışlalı Mahallesi S.Saltoğlu Caddesi No:35/3, Ankara	3268870	3987377	12	9
+Yapı Kredi - Ümitköy Şubesi	Ümit Mahallesi 2494/4 Sokak No:11 Ankara	3270193	3989269	12	9
+Yapı Kredi Ihlara Şubesi	Atatürk Blv. No:72A, Aksaray	3402245	3836499	12	9
+Ankara Üniversitesi Kreiken Rasathanesi	İncek BLV	3277787	3984373		9
+Yapı Kredi - Gimat Şubesi	Çamlıca Mahallesi Anadolu Bulvari No:28/15 Ankara	3277178	3996016	12	9
+Yapı Kredi - Yıldız Şubesi	Hilal Mahallesi Turan Güneş Bulvari No:62/B Ankara	3286028	3987035	12	9
+Minik Arılar Kreş Ve Anaokulu	Dr. Mediha Eldem Sk. No:67, Çankaya	3286118	3991795	10	9
+Yapı Kredi - Kestel Şubesi	Vani Mehmet Mahallesi Pazaryeri Sokak No:11 Bursa	2921299	4019971	12	9
+Yapı Kredi Siteler Şubesi	Demirhendek Cd. No:86, Altındağ	3289835	3995638	12	9
+Yapı Kredi - Büyükada Şubesi	Nizam Mahallesi Gülistan Caddesi No:4, İstanbul	2912837	4087474	12	9
+Yapı Kredi - Cebeci Şubesi	Fakülteler Mahallesi Cemal Gürsel Caddesi No:55B Çankaya / Ankara	3287334	3992997	12	9
+Yapı Kredi - Aydınlıkevler Şubesi	Aydınlıkevler Mahallesi Çevreli Caddesi No:18-18/A Ankara	3287342	3996323	12	9
+Yapı Kredi - Maltepe Şubesi	Altayçeşme Mahallesi Çağlayan Sokak No:1A İstanbul	2913124	4092543	12	9
+Yapı Kredi - Kavacık Şubesi	Cumhuriyet Caddesi Acarlar Sitesi B Blok No:6 İstanbul	2909814	4109499	12	9
+Yapı Kredi - Çayırova Şubesi	Çayırova Mahallesi Fatih Caddesi No:120, Kocaeli	2937137	4082067	12	9
+Yapı Kredi - Yakacık Şubesi	Yakacık Yeni Mahallesi Samandıra Caddesi No:12 İstanbul	2922474	4091997	12	9
+Yapı Kredi - Kartepe Şubesi	İstasyon Mahallesi Ankara Caddesi No:107 Kocaeli	3002543	4075292	12	9
+Yapı Kredi - Bolu Şubesi	Tabaklar Mahallesi Cumhuriyet Caddesi Eflatun Sokak No: 7-9 Bolu	3160456	4072977	12	9
+Yapı Kredi Huseyingazi Subesi	Orhan Kemal Cd. No:339/A, Altındağ	3294588	3996722	12	9
+Yapı Kredi - Ufuktepe Şubesi	Osmangazi Mahallesi Osmangazi Caddesi No:42C, Ankara	3285717	4001164	12	9
+Yapı Kredi - Kocaeli Ticari	Körfez Mahallesi Ahmet Ergüneş Sokak No:13, Kocaeli	2994719	4076396	12	9
+Yapı Kredi - Düzce Şubesi	Kültür Mahallesi İstanbul Caddesi No:110 Düzce	3115783	4083973	12	9
+Tavada tavuk krempark avm	Kültür Mah.İstanbul Cad.No: 1/Z -20-Merkez, Düzce	3115305	4084084	3	9
+Yapı Kredi - Kadirli Şubesi	Savrun Mahallesi Atatürk Caddesi No:74 Osmaniye	3609779	3737133	12	9
+Yapı Kredi - Şahinbey Şubesi	Akyol Mahallesi Atatürk Bulvari No:65/A Gaziantep	3737477	3706222	12	9
+Yapı Kredi - Malatya Şubesi	İnönü Caddesi No:58 Malatya	3831327	3834826	12	9
+Yapı Kredi Batman Şubesi	Atatürk Blv. No:27A, Batman	4112766	3788251	12	9
+Yapi Kredi Diyarbakir Subesi	Peyas Mh. Urfa Blv. No:94AA, Kayapınar	4017521	3792857	12	9
+Yapı Kredi - Trabzon Şubesi	Kemerkaya Mahallesi Kahramanmaraş Caddesi No:27 Trabzon	3972726	4100600	12	9
+Yeni Dunya Kres ve Anaokulu	Söğütlü Mah. Barbaros Hayrettin Paşa Sok. No: 49 Doktor Evleri Sit, Akçaabat	3961559	4101132	10	9
+Yapı Kredi - Değirmendere Şubesi	Sanayi Mahallesi Devlet Karayolu Caddesi No:91 / D Trabzon	3975388	4099800	12	9
+Yapı Kredi - Rize Şubesi	Yeniköy Mahallesi Tevfik İleri Caddesi No:4 Rize	4051988	4102471	12	9
+Yapı Kredi - Midyat Şubesi	Ulucami Mahallesi Seyfettin Güneştan Caddesi No:47 Mardin	4133957	3742694	12	9
+Doga Kreş ve Gündüz Bakım Evi	Ufuk Sk. no:14, Çanakkale	2640144	4010281	10	9
+US Kreatif Reklam ve Tasarım Ajansı	Org. Mustafa Muğlalı Cd. No:84 D:2, Marmaris	2826219	3685186		9
+Ulu Panorama Kreş ve Gündüz Bakımevi	Mazıdağı/6375 Sokak, Kepez	3067486	3693847	10	9
+Yapı Kredi Bankası - Üçkapılar Şubesi	Atatürk Cd. No:33A, Muratpaşa	3070951	3688491	12	9
+Ozdogan Emlak Kredi ve Yatirim Danismanligi	Göksu Cd. no:104, Kepez	3070732	3693817		9
+Yapı Kredi - Alanya Oba Şubesi	Cumhuriyet Mahallesi Keykubat Bulvari No:209 Antalya	3202866	3654409	12	9
+Yapı Kredi - Mersin Yenimahalle Şubesi	Yeni Mahallesi Çakmak Caddesi No:48B, Mersin	3462914	3680616	12	9
+Yapı Kredi - Manavgat Sanayi Şubesi	Örnek Mahallesi Zübeyde Hanım Caddesi No:70 Antalya	3145994	3678051	12	9
+Yapı Kredi - Kuşadası Çarşı Şubesi	Cumhuriyet Mahallesi Adnan Menderes Bulvari No:44 Aydın	2726312	3785704	12	9
+Yapı Kredi - Bodrum Ortakent Şubesi	Müskebi Mahallesi Düzalan Caddesi No:59A, Muğla	2735372	3705319	12	9
+Mavi Cizgi Bodrum Kres ve Anaokulu	Mehmet Akif Ersoy Cd. No:1 No:19, Bodrum	2738881	3705476	10	9
+Cici Melekler Kreş ve Gündüz Bakımevi	5/A Şahan Apt 24, 525. Sk, Edremit	2701453	3959237	10	9
+Ozel Ilkem Kres ve Gunduz Bakimevi	Rüştiye Mektebi Sk. No:8, Mudanya	2888295	4037629	10	9
+Yapı Kredi - Bursa Niltim Şubesi	Üçevler Mahallesi Ersan Sokak No: 14C Bursa	2893653	4021161	12	9
+Yapı Kredi - Tekirdağ Çarşı Şubesi	Aydoğdu Mahallesi Hükümet Caddesi No:150 Tekirdağ	2750803	4097706	12	9
+Özel Maşalacı Kreş ve Gündüz Bakımevi	Mehmet Maşalacı Sk, Silivri	2826868	4106452	10	9
+Yapı Kredi - Güneşli Çarşı Şubesi	Bağlar Mahallesi Atatürk Caddesi No:4 İstanbul	2882685	4103119	12	9
+Yapı Kredi - Güneşli Metro Şubesi	15 Temmuz Mahallesi Gülbahar Caddesi No:9B Bağcılar/İst. İstanbul	2881487	4103121	12	9
+Yapı Kredi - Sefaköy İnönü Mahallesi	İnönü Mahallesi Maslak Çeşme Caddesi No:121A, İstanbul	2879701	4102101	12	9
+Kids Education Academy Kreş ve Anaokulları	Ada Caddesi 8, Çorlu	2787831	4115668	10	9
+Kids Education Academy Kreş ve Anaokulları	Ada Caddesi 8, Çorlu	2787738	4115080	10	9
+Yapi Kredi Bank - Branch Karatay	Çobandede Sk. No:2-4-6, Selçuklu	3250269	3790583	12	9
+Yapı Kredi - Eskişehir Bağlar Şubesi	Yenibağlar Mahallesi Üniversite Caddesi No:112/A-B Eskişehir	3050932	3978616	12	9
+Odtülüler Kids İncek Kreş ve Anaokulu	Kanuni Sultan Süleyman Bulvarı 114, Çankaya	3270866	3983310	10	9
+Özel Minik Balarısı Anaokulu ve Kreş	A. Yaşar Bayboğan Cd, Seyhan	3525713	3700959	10	9
+Yapı Kredi - Adana Kızılay Caddesi	Karasoku Mahallesi Kızılay Caddesi No:49A, Adana	3532925	3698506	12	9
+Yapi Kredi - Kuzey Adana Subesi	Turgut Özal Blv. No:65A, Çukurova	3531272	3704200	12	9
+Harikalar Dünyası Kreş ve Gündüz Bakımevi	1726. Sk. No:14/A, Gebze	2942017	4081683	10	4
+Yapı Kredi - Batı Ataşehir Şubesi	Barbaros Mahallesi Şen Sokak No:1 İstanbul	2909917	4098689	12	9
+Eryaman Ozel Filizler Anaokulu ve Kres	1419. Cd. No:2/B D:2-3-4, Etimesgut	3265870	3996807	10	4
+Yapı Kredi - Ereğli Bulvar Şubesi	Müftü Mahallesi Amiral Çetinkaya Apatay Bulvari No:39 Zonguldak	3143229	4127350	12	9
+Yapı Kredi Bankası Atakum Şubesi	Alparslan Blv. No:42A, Atakum	3627000	4133200	12	9
+Derin Fikirler Kreatif Reklam Ajansı	Sait Sayın İş Merkezi No:7, Şehitkamil	3737160	3706799		9
+Yapı Kredi - Malatya Sanayi Şubesi	Çavuşoğlu Mahallesi Kömür Tevzi Yolu Sokak No:53 Malatya	3829861	3835319	12	9
+Renkli Hayatlar Montessori Anaokulu ve Kreş	Ali baba mahallesi İbrahim kolsuzoğlu bulvarı Selçuk Polat sitesi iç, Karaköprü	3879855	3720046	10	9
+Akıl Küpü Kreş ve Gündüz Bakımevi	Atatürk Blv, Giresun	3834338	4091275	10	9
+Yapı Kredi - Buca Menderes Caddesi Şubesi	Menderes Mahallesi 120 Sokak No:1/1 İzmir	2716900	3838956	12	9
+Ozel Kucuk Melekler Kres ve Gunduz Bakimevi	1461. Sk. No:1/11, Efeler	2782581	3783680	10	4
+Gülenyüz Kreş, Gündüz Bakımevi ve Eğitim Hizmetleri	Tepe Başı Caddesi 18, Süleymanpaşa	2756631	4098700	10	9
+Yapı Kredi - Eskişehir Atatürk Bulvarı Şubesi	Akarbaşı Mahallesi Atatürk Bulvari No:65/A Eskişehir	3051869	3976514	12	9
+Yapı Kredi - Bursa Vişne Caddesi Şubesi	Duaçınarı Mahallesi Vişne Caddesi No:152, Bursa	2910330	4019580	12	9
+4 Mevsim Çocuk Kreş ve Gündüz Bakımevi	Yalova Merkez, Kadı Cd. No:182	2923980	4064760	10	9
+Yapı Kredi - Gaziosmanpaşa Uğur Mumcu Şubesi	Uğur Mumcu Caddesi No:73 Ankara	3287745	3989436	12	9
+Gebze Eliz Kreş ve Gündüz Bakım Evi	1205. Sk. no:4/A, Gebze	2943112	4079549	10	4
+Başak Pınar Kreş Gündüz Bakım Evi	Billur Sk. NO:10/1, Çubuk	3303519	4023468	10	9
+Bilge Cocuk Kres ve Gunduz Bakim Evi	Bornova Cd. No:59, Atakum	3628679	4132191		9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3671389	4117756	10	9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3672698	4118964	10	9
+Yapı Kredi - Emniyet Caddesi Mobil Şube	413. Sk. No:8, Haliliye	3881231	3717211	12	4
+Özel Nefes Anaokulu & Kreş Eğitim Kurumları	Ali Gaffar Okkan Bulvarı 23, Kars	4309969	4058064	10	9
+Yapı Kredi - Manisa Organize Sanayi Ticari Şube	Keçiliköy OSB Cumhuriyet Bulvari No:18, Manisa	2736476	3861636	12	9
+Yapı Kredi - Yeşilyurt Özel Bankacılık Merkezi Şubesi	Yeşilyurt Mahallesi Sipahioğlu Caddesi No:11, İstanbul	2883791	4096439	12	9
+Yapı Kredi - Caddebostan Özel Bankacılık Merkezi Şubesi	Caddebostan Mahallesi Bağdat Caddesi No:263A, İstanbul	2906337	4096960	12	9
+Gulenyuz Kres ve Gunduz Bakimevi Ozel Egitim Hizmetleri	Tepebaşı Cd No:12, Süleymanpaşa	2756608	4098682	10	9
+Yapı Kredi Bankası ATM - Korkuteli Şubesi 1	Kiremitli Mah. Mehmet Akif Ersoy Bulv. No: 35, Korkuteli	3019954	3706902	13	9
+Özel Sardunya Anaokulu-Kreş ve Gündüz Bakım Evi	Ravza Caddesi 15, Sancaktepe	2923021	4100179	10	9
+Okul Türk Eğitim Kurumları Kreş ve Gündüz Bakımevi	50-5. Sk. No:4, Sivas	3703882	3974258	10	4
+Kreş	2028. Sk. No:52, Muratpaşa	3077926	3685577	10	4
+Kredim	Derem Sk. A Apt No: 9 /2/2, Üsküdar	2905996	4100298		9
+Bizim Kres	Çanakkale	2641314	4015263	10	4
+Bahar Kres	Bahriye Üçok Cd. No:16, Çanakkale	2641537	4015631	10	9
+Yapı Kredi	BALABANAĞA MAHALLESİ ORDU CADDESİ WYNDHAM İSTANBUL OLD CITY APT.	2895820	4100970	12	9
+Yapı Kredi	Eski Edirne Asf. No:245A, Bayrampaşa	2889519	4106861	12	9
+Yapı Kredi	Sakarya-1 Cd. No:46A, Tepebaşı	3051943	3977880	12	9
+Yapı Kredi	Şht. Cüneyt Yıldız Cd. No:31-33A, Gürsu	2918811	4021687	12	9
+Yapı Kredi	Osmaniye Mahallesi Altay Caddesi No:2/G iç kapı no:10 İNEGÖL/BURSA	2951140	4008469	12	9
+Yapı Kredi	BAYIR MAH. MENDERES CAD. CEBİOĞLU TWİN TOWERS BLOK DIŞ KAPI NO:2J, KARABÜK	3261680	4119540	12	9
+Ilkimce Kres	3005. Sk. No:7, Kepez	3067990	3690749	10	4
+Kolon Kreasyon	Serik Caddesi 14, Aksu	3081507	3693540		9
+Güçlü Kreş	süftlife karşısı, Korkusuz Sk. no: 2/A, Turgutlu	2771553	3849563	10	9
+Burcugül Kreş	Uğur Mumcu Cd, Süleymanpaşa	2749431	4097196	10	9
+Pizza Krema	Türkçü Sk. BEYAZLAR PASAJI No:13/B, Bakırköy	2887227	4097928	1	9
+İkizler Kreş	Billur Bağları Caddesi 3, Melikgazi	3551376	3869355	10	9
+Seçil Kreş	15525. Sk. No:19, Osmaniye	3624147	3707596	10	4
+Bal Köpüğü Kreş	Kaya Sk. No:63, Çanakkale	2641120	4015598	10	9
+Yapı Kredi Bank	Cuma Mh. 1, Tabakhane Sk. No:6, İnegöl	2951078	4007794	12	9
+Yapi Kredi Bank	Şahinbey Cd. No:49A, Çekmeköy	2919200	4101912	12	9
+Yapı Kredi Bank	Barbaros Cd. No:7A, Of	4026728	4094545	12	9
+Yapı Kredi Bankası	Mithatpaşa Cd. No:191A, Narlıdere	2701425	3839388	12	9
+Yapı Kredi Bankası	Gazi Bulvarı 63A, Konak	2713964	3842261	12	9
+Yapi Kredi Bankasi	Hürriyet Cd. No:22, Erdek	2779159	4039722	12	9
+Yapı Kredi Bankası	Alpullu Caddesi 45A, Hayrabolu	2710740	4121608	12	9
+Yapı Kredi Bankası	Moda Cd. No:217, Kadıköy	2902379	4098305	12	9
+Yapı Kredi Bankası	Gümrük İskelesi Cd No:40D, Bayrampaşa	2889117	4105378	12	9
+Yapı Kredi Bankası	Atatürk Blv No:28A, Acıpayam	2935125	3742613	12	9
+Yapı Kredi Bankası	164. Sk. No:13, Merkezefendi	2908549	3778968	12	4
+Yapi Kredi Bankasi	Gazi Mustafa Kemal Blv. No:155E, Pamukkale	2908710	3777403	12	9
+Yapı Kredi Bankası	Dumlupınar 2. Cd. No:9, Afyonkarahisar	3053983	3875611	12	9
+Yapı Kredi Bankası	Şinasi Efendi Caddesi 8, Seyhan	3532527	3699322	12	9
+Yapı Kredi Bankası	Cumhuriyet Cd. No:84A, İpekyolu	4339444	3850074	12	9
+Yapı Kredi Dokuma	Namık Kemal Bl. No:4A, Kepez	3068250	3690735	12	9
+Cingöz Kreş ve Anaokulu	370. Sokak 8, Konyaaltı	3062719	3687005	10	9
+Çizmeli Kedi Kreş	32-13, 27230. Sk. No:24, Yenişehir	3456474	3680577	10	4
+Yapı Kredi ATM	Side Mh, Yalı Cd, Manavgat	3139799	3677728	13	9
+Temmuz Kreş ve Gbe	Adnan Kahveci Cd, Süleymanpaşa	2748635	4096534	10	9
+Düş Bahçesi Kreş	Ragıp Bey Cd, Menteşe	2836856	3721656	10	9
+Krispy Kreme Doughnuts	Çelebi Mehmet Caddesi 33A, Esenyurt	2865976	4100954	33	9
+Narçiçeğim Kreş ve Anaokulu	Yalçın Koreş Cd, Bahçelievler	2882509	4102023	10	9
+Dolapoğlu Kreş ve Anaokulu	Eski Meram Cd. No:251	3243443	3785114	10	9
+Bilge Kreş ve Anaokulu	Davraz mah. 3987 sok. No:19, Isparta	3056011	3776587	10	9
+Emlak Kredi İlkokulu	Büyük Bölcek Mh., Banka Evleri Yanı, Aksaray	3400445	3837172	10	9
+Elzem Anaokulu ve Kres	1712. Sok No:19, Sincan	3257293	3994206	10	9
+Kremlin Davet & Organizasyon	Kremlin Davet & Organizasyon, Çukurova	3531317	3704858		9
+Kuspy Kreme Doughnuts	Çayır Cad No:1, Kadıköy	2910020	4097966	33	9
+Gölcük Anakucağı Kreş	Donanma Cd. No:11, Gölcük	2981794	4072103	10	9
+Günışığı Kreş Ve Anaokulu	Sümbüllü Sk. no:29, Keçiören	3284186	3997985	10	9
+Dolunay Kreş Ve Gündüzbakımevi	Eski Kazım Paşa Cd No:110, Serdivan	3036220	4077933	10	9
+Özel Çağla Kreş	Ergenekon mahallesi nilüfer sokak no: 2/A Kule Park Karabük	3262135	4120568	10	9
+Umut Kreş ve Anaokulu	Keresteciler Sk. No:16, Rize	4051224	4102612	10	9
+Yapi Kredi Demre Subesi	Eynİhal Cad No:11, Demre	2998590	3624227	12	9
+Sobe Kres ve Gunduz Bakimevi	549. Sk. no:4, Fethiye	2912281	3663094	10	4
+Yapı Kredi Özgürlük Şubesi	Bülent Ecevit Blv. No:101B, Muratpaşa	3076502	3685784	12	9
+Yapı Kredi Gazipaşa Şubesi	Mehmet Oğuz Blv. No:4, Gazipaşa	3231601	3626906	12	9
+Papatya Kreş ve Gündüz Bakımevi	51. Sk. No:3, Silifke	3393623	3638148	10	4
+Pıtırcık Kreş ve Dil okulu	93055. Sk, Toroslar	3461802	3683866	10	4
+Karataraklı Kreş ve Gündüz Bakımevi	537 Sokak No:5, Güzelbahçe	2689156	3836316	10	9
+Yapı Kredi Selçuk Şubesi	Atatürk Cd. No:160C, Selçuk	2736955	3795051	12	9
+Gülsün Çocuklar Kreş ve Anaokulu	116. Sk. No:20, Bornova	2723503	3846930	10	4
+Yapı Kredi Salihli Şubesi	Mithatpaşa Cd. No:113, Salihli	2813756	3848518	12	9
+Yapı Kredi - Beyazıt Şubesi	Mimar Hayrettin Mahallesi Yeniçeriler Caddesi No:51, İstanbul	2896688	4100890	12	9
+Yapı Kredi - Karaköy Ticari	Müeyyetzade Mahallesi Kemeraltı Caddesi No:2, İstanbul	2897534	4102315	12	9
+Kredİ Yurtlar Kurumu PaÜ	Hüseyin Yılmaz Caddesi 55, Pamukkale	2909875	3774166	4	9
+Meral Tugan Kreş ve Anaokulu	Bayramoğlu Sk. No:11, Selçuklu	3247832	3792202	10	9
+Özel Rengin Kreş ve Anaokulu	Yazır mahallesi Dr.Sıddık Özmerzifonlu cd Natura Ticaret Merkezi, Selçuklu	3250870	3797299	10	9
+Kardelen Kreş Ve Gündüz Bakımevi	458. Sokak 11, Karaman	3319949	3718225	10	9
+Rota Çocuklar Kreş ve Anaokulu	Ümit Mah. 2502 Sok, Ümitköy No:1, Çankaya	3270081	3989460	10	9

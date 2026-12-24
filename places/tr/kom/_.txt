@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_54_74 3_58_81 3_58_82 3_57_81 3_57_82 3_53_77 3_53_76 3_57_73 3_61_73 3_68_73 3_62_73 3_54_76 3_55_81 3_65_75 3_70_77 3_71_77 3_65_79 3_68_78 3_67_78 3_69_81 3_82_79 3_52_80 3_56_73 3_63_73 3_64_72 3_54_75 3_58_80 3_57_80 3_58_75 3_58_77 3_70_74 3_59_81 3_62_82 3_72_82 3_73_80 3_58_73 3_54_78 3_56_75 3_55_80 3_63_75 3_64_75 3_65_82 3_77_74 3_55_76 3_55_79 3_54_81 3_59_76 3_65_76 3_60_80 3_60_81 3_81_74 3_80_81 3_84_74 3_84_82 3_55_82 3_61_79 3_60_79 3_67_76 3_62_81 3_72_80 3_73_81 3_78_82 3_56_74 3_59_75 3_62_76 3_65_80 3_63_81 3_68_80 3_71_81 3_61_81 3_64_81 3_68_82 3_63_82 3_73_75 3_74_79 3_64_83 3_53_78 3_56_79 3_68_77 3_67_81 3_64_82 3_81_79 3_57_78 3_56_82 3_61_74 3_61_77 3_67_79 3_72_81 3_70_81 3_60_72 3_55_75 3_54_77 3_55_77 3_61_75 3_68_76 3_70_78 3_70_82 3_71_83 3_74_74 3_53_79 3_54_79 3_66_79 3_61_82 3_82_74 3_59_73 3_66_74 3_67_82 3_72_72 3_59_78 3_69_77 3_59_80 3_77_81 3_86_80 3_76_81 3_80_75 3_68_75 3_72_74 3_76_76 3_79_81 3_69_73 3_54_80 3_70_79 3_72_78 3_86_76 3_78_79 3_78_80 3_80_80 3_69_78 3_85_77 3_79_78 3_53_81 3_58_72 3_64_73 3_63_77 3_64_79 3_66_78 3_72_73 3_78_75 3_79_82 3_84_75 3_86_77 3_51_80 3_81_82 3_83_82 3_56_78 3_71_80 3_75_81 3_71_74 3_63_74 3_67_77 3_74_81 3_73_82 3_70_76 3_74_76 3_54_82 3_88_79 3_66_73 3_52_79 3_52_78 3_52_81 3_67_80 3_53_83 3_53_82 3_52_82 3_55_73 3_59_72 3_60_73 3_60_74 3_65_72 3_67_72 3_65_73 3_71_79 3_56_76 3_60_82 3_72_76 3_68_72 3_66_72 3_70_73 3_71_73 3_64_76 3_55_74 3_56_80 3_55_78 3_57_76 3_57_77 3_56_77 3_57_75 3_58_76 3_57_79 3_57_74 3_54_83 3_55_83 3_56_83 3_59_74 3_58_74 3_60_75 3_62_75 3_74_73 3_64_74 3_60_76 3_58_78 3_60_78 3_59_77 3_58_79 3_61_78 3_62_78 3_63_78 3_63_76 3_59_79 3_60_77 3_64_78 3_65_78 3_65_74 3_68_74 3_69_74 3_67_75 3_65_77 3_66_76 3_69_75 3_69_76 3_71_76 3_71_75 3_66_77 3_71_78 3_69_79 3_61_80 3_59_82 3_63_80 3_64_80 3_62_80 3_66_80 3_68_81 3_70_80 3_71_72 3_72_71 3_73_72 3_73_73 3_73_76 3_73_74 3_73_79 3_74_78 3_74_82 3_74_80 3_74_77 3_75_73 3_75_74 3_76_73 3_75_75 3_74_75 3_75_77 3_76_77 3_76_75 3_77_76 3_75_76 3_77_78 3_77_75 3_78_76 3_78_77 3_79_74 3_79_75 3_80_73 3_80_74 3_77_79 3_79_79 3_81_75 3_80_77 3_79_76 3_80_76 3_82_75 3_75_80 3_67_83 3_66_83 3_65_83 3_68_83 3_70_84 3_70_83 3_71_82 3_80_78 3_80_79 3_81_77 3_82_78 3_81_76 3_77_80 3_76_80 3_78_81 3_79_80 3_77_82 3_75_82 3_81_81 3_82_80 3_82_76 3_83_75 3_82_77 3_83_77 3_83_76 3_84_76 3_83_74 3_85_80 3_85_79 3_85_78 3_84_78 3_86_78 3_86_79 3_89_74 3_87_78 3_85_74 3_82_82 3_86_81 3_84_81 3_88_77 3_88_75 3_87_75 3_87_74 3_85_82 3_83_81
+Komşu Kahve	1447. Sk. No:8, Konak	2714266	3843547	2	4
+The Komana Binbirdirek	Işıltı Sk. No: 6, Fatih	2897417	4100770	4	9
+Kommagene Hotel	Mustafa Kemal Caddesi 5, Kahta	3861543	3778809	4	9
+Enes Spor Kompleksi	Yeni Sokak 1, Aksu	3079700	3693890		9
+Güleç Demir Kömür	Hüseyin Okan Merzeci Bulvarı 345, Toroslar	3460894	3681918		9
+Kral Pestil Köme	Gümüşhane	3936401	4052524	33	4
+Matya Kömürde Balık Restaurant	Gümüş Yüksük Sk. No:8B, Fatih	2893204	4099977	1	9
+TSK Ozdere Ozel Egitim Merkezi Komutanligi	Menderes	2707143	3803227		4
+Körfez Belediyesi Yüzme Havuzu ve Spor Kompleksi	Yunus Emre Cd. No:18, Körfez	2976816	4077499	24	9
+Komagene	Atatürk Cad. NO:21, Dalaman	2880177	3676655	1	9
+Komagene	Gençlik Mh. Işıklar Cd. Kendiroğlu Apt, Muratpaşa	3070951	3687952	1	9
+Komagene	Sabahattin Çakmakoğlu Cd. No 19/A, Erdemli	3431219	3660387	1	9
+Komagene	Barbaros Cd. No:22 Z02, Manavgat	3146647	3678983	1	9
+Komagene	İnönü Cd. No:240/A, Konak	2711613	3840317	3	9
+Komagene	Köyiçi Caddesi 1, Çiğli	2706241	3849406	1	9
+Komagene	Tepebaşı Cd No:21 D:2B, Süleymanpaşa	2756486	4098805	1	9
+Komagene	Ergenekon Cd. No:77/B, Şişli	2898313	4105322	1	9
+Komagene	Sultan Caddesi 31/e, Selçuklu	3250868	3795832	1	9
+Komagene	Fırat Cd. No: 65/D, Melikgazi	3546484	3871824	1	9
+Komagene	Cemil Baba Cd. 3 B, Talas	3556287	3870750	1	9
+Komagene	OPET Yanı, Dikmen Cd No:220/B/B, Çankaya	3283940	3988395	1	9
+Komagene	AŞIKPAŞA BLV, LİSE CD NO: 16, Kırşehir	3416148	3914656	1	9
+Komagene	Terme Cd. 176 Sokak, Kırşehir	3416001	3914339	1	9
+Komagene	Atatürk Cd. 21a, Kaman	3372447	3935900	1	9
+Komagene	Fatih Cd. NO:44/A, Yalova	2926605	4065638	3	9
+Komagene	Aydınlıkevler Mahallesi Çevreli Cd. &, Şht. Bülent Ay Sk. 42/A, Altındağ	3287561	3996242	1	9
+Komagene	Sütçü İmam Cd. 74 A, Ümraniye	2909064	4102393	3	9
+Komagene	Celal Esat Arseven Cd. 183 B, Altındağ	3289364	3997287	1	9
+Komagene	Gazi Caddesi 7A, Çorum	3495501	4055042	3	9
+Komagene	MAH . KAYAKYOLU CD NO:13, Palandöken	4127311	3988584	1	9
+Komposto	861. Sk. No:46, Konak	2713199	3842102	1	4
+Komagene hurma	Bileydiler Cd. No:14/A, Konyaaltı	3060842	3685378	1	9
+Komşu Restaurant	Atatürk Blv. No:60, Kuşadası	2726262	3786432	1	9
+Komün Pub	Süvari Cd. No:32A, Bornova	2721476	3846295		9
+Komsu Bodrum	Kaymakam Sokak 21, Bodrum	2743454	3703374	1	9
+Kompiturk Bilgisayar	Plaza İş Merkezi, Belediye Caddesi 18	2864523	4101352	33	9
+Komurluk Bar	Veliköy, Çerkezköy	2794123	4125985		9
+Akaydın Kombi	Şevket Dağ Cd. 66/A, Güngören	2887052	4101159		9
+Komagene Afyon	AMBARYOLU CD NO:49/D, Afyonkarahisar	3054642	3875526	2	9
+Komshu Restaurant	Seyhan	3533656	3699745	1	4
+Komşu Restoran	Farabi Sokak 32B, Çankaya	3285705	3989671	1	9
+Komşu Kahvesi	Müftü Salim Cd. No:41, Afşin	3691434	3824238	2	9
+Kömürhan Kavurma	ELAZIĞ MALATYA KARAYOLU 50.KM, Baskil	3884969	3845574	1	9
+Komagene Meydan Çiğköfte	Burhanettin Onat Cd. 5c, Muratpaşa	3072075	3688803	1	9
+Deniz Kuvvetleri Komutanlığı	"İnönü Bul, Kızılay, Çankaya, Ankara"	3284692	3991359		9
+Komagene Çiğ köfte	İstiklal Caddesi, İsmail Hakkı Özgen Cd. No:48/c, Şarköy	2710932	4061421	1	9
+KosseStone Panel ve Kompozit	Yeni Geri Kazanımcılar Sitesi, Işıkkent, 6016/2 Sk. No: 14/1, Bornova	2723602	3841935		9
+Komün Pub Myvia	Sanayi Caddesi 31, Bornova	2720116	3845100		9
+Biga Kombi Hastanesi	Çeşme Sokaği No:27/a, Biga	2724293	4022892		9
+Renco Kompozit Akhisar	Kemiklidere Yolu Girişi, Saruhanlı	2769835	3881494		9
+Hünkar Kömürde Döner	Karesi	2788254	3964737	1	4
+Mayın Filosu Komutanlığı	Kahraman Sokak 13, Erdek	2779283	4039788		9
+Bahçelievler Maliye Kompleksi	Barbaros Cd. No:3, Bahçelievler	2885153	4099925		9
+Siyavuspasa Spor Kompleksi	Oğuzhan Sk. No:9, Bahçelievler	2884989	4100388	24	9
+Kemiksiz Et Kombinası	İlkyuva Cd. No:7, Güngören	2886711	4101165	33	9
+Türkiye Milli Olimpiyat Komitesi	Olimpiyatevi 4. Kısım Sonu Ataköy, Bakırköy	2885345	4098684	22	9
+Gelişim Spor Kompleksi	Bağcılar Caddesi 118	2885752	4102216	24	9
+Komyuniti Yotelair Lounge	Istanbul Airport (Airside, Terminal Caddesi No:1, Arnavutköy	2873907	4126079		9
+Beylikdüzü Spor Kompleksi	Büyükşehir mahallesi Gonca sokağı, Alp Sk, Beylikdüzü	2864431	4100277	24	9
+Fatih Spor Kompleksi	Kaleboyu Caddesi 111, Fatih	2893154	4102549	24	9
+Acıpayam komagene serdar	Cumhuriyet Caddesi 9, Acıpayam	2934955	3742628	1	9
+Kömür Karası Ocakbaşı	Kilyos Caddesi 29, Sarıyer	2903535	4124687	1	9
+Sahil Güvenlik Komutanlığı	Merasim Sk. No:11/1, Çankaya	3284638	3991157		9
+İl Jandarma Komutanlığı	Çamlık Blv, Pamukkale	2908360	3775671		9
+Mega Spor Kompleksi	Alaaddin Kap Cd. No:128, Karatay	3253547	3786662	24	9
+FSM Spor Kompleksi	Selçuklu, Şht. Murat Saraç Cd, Afyonkarahisar	3050848	3877315	24	9
+Fanus Komünite Kafe	84. Cd 34/A, Çankaya	3284048	3992084	2	4
+Hava Dünyası Kompresör	Yakacık Cd. 95/B, Kartal	2920094	4089738		9
+Kartal Maliye Kompleksi	Yakacık D-100 Kuzey Yanyol 47A, Kartal	2923012	4089435		9
+Kervansaray Spor Kompleksi	Atatürk Cd. No:18-B, Sultanbeyli	2925348	4097217	24	9
+Çekmeköy spor kompleksi	Ulubatlı Hasan Caddesi 16, Çekmeköy	2918559	4102340	24	9
+Komagene Atakum Atakent	Ali Gaffar Okkan Cd. No:34, Atakum	3624338	4134251	1	9
+ARICI Spor Kompleksi	2110. Sk. No:7, Haliliye	3877573	3716966	24	4
+Çağdaş Spor Kompleksi	Haliliye	3880340	3716681	24	4
+DALYAN&Odun&kömürcülük	1094. Sokak 16, Haliliye	3880634	3715321	4	9
+Sporıum23 Spor Kompleksi	Fatih Ahmet Baba Blv, Elazığ	3915870	3866222		9
+Komaroğlu Köfte Salonu	Orta Cad No:9, Akçaabat	3956898	4102180	1	9
+Çelebi Spor Kompleksi	Mevlana Caddesi 14, Palandöken	4126947	3988889	24	9
+Komşu Düşler Bakery and Cafe	Dr. Ahmet Zafer Sk. No:28, Edirne	2659254	4165653	2	9
+Komaş Döner Nazım Usta	Burhanettin Onat Cd. 92 c, Muratpaşa	3071734	3687809	3	9
+Mersin İl Jandarma Komutanlığı	Merkez Bankası Yanı, İstiklal Cd. 21/A D:2, Akdeniz	3463158	3680085	22	9
+Gain Spor Kompleksi Burhaniye	Obus Cd. No:14A, Burhaniye	2697231	3950087	24	9
+Bodrum İlçe Jandarma Komutanlığı	Çırkan Cd. No: 5, Bodrum	2740561	3704552		9
+Kemalpaşa İlçe Jandarma Komutanlığı	Hükümet Cd. No:4, Kemalpaşa	2741754	3842535		9
+AYDIN İL JANDARMA KOMUTANLIĞI	ATA MAHALLESİ JANDARMA CADDESİ NO2 İL JANDARMA KOMUTANLIĞI, AYDIN	2787099	3784560	13	9
+Izmir Emlak Komisyoncuları Odası	Gazi Osman Paşa Blv. Koçaş İş Merkez No:87 303-304, 35250, Konak	2713774	3842099		9
+Balıkesir İl Jandarma Komutanlığı	Yakup Şevki Paşa Cd. 2-18, Altıeylül	2788132	3962512		9
+Hasan Doğan Spor Kompleksi	Kemal Sunal Cad, Bahçelievler	2884827	4101890	24	9
+Hasan Doğan Spor Kompleksi	Karlıktepe Mahallesi İBB Hasan Doğan Spor Kompleksi, Kartal	2918983	4089206	24	9
+Spor A.S. Beyoglu Spor Kompleksi	Sipahi Fırını Sokak 2, Beyoğlu	2897082	4103293	24	9
+Ismmmo Sosyal Etkinlikler Komitesi	Kurtuluş Caddesi 114, Şişli	2898152	4104927		9
+Hüyük KOMEK Kurs Merkezi	Hükümet Cd. No:24, Hüyük	3159646	3794979	10	9
+Yunak KOMEK Kurs Merkezi	Yeni Mahalle, Uğur Sokak, No:4, Yunak	3173710	3881155	10	9
+Topcu Ve Fuze Okulu Komutanlıgı	Topcu Ve Füze Okulu, Polatlı	3214972	3958404	10	9
+KOMEK Ereğli Kurs Merkezi	Dr. Derviş Okay Sokak 20, Ereğli	3405403	3751167		9
+Kompedan Kayseri Düvenönü Mağazası	İnönü Blv. No: 16/a, Melikgazi	3548310	3871959	33	9
+KAYSERİ İL JANDARMA KOMUTANLIĞI	KİÇİKÖY MAH HOCA AHMET YESEVİ CAD İL JANDARMA KOMUTANLIĞI, KAYSERİ	3555656	3869650	13	9
+Jandarma Genel Komutanlığı Bakanlıklar	İsmet İnönü Blv. No:6, Çankaya	3285052	3991476		9
+Şahin Başol Spor Kompleksi	13. Yayla Sk. No:28, Yıldırım	2910744	4020641	24	9
+Hamid Aytac Spor Kompleksi	Atatürk Caddesi 6, Pendik	2925575	4089545	24	9
+İstanbul Hamamı Spor Kompleksi	Cumhuriyet Cd. No:123/B, Beykoz	2910489	4109238	24	9
+Atahan Binicilik&AtlıSporlar Kompleksi	Atahan Atlı Orman Çiftliği, Çorum	3490520	4054292		9
+Malatya İl Jandarma Komutanlığı	D300, Malatya	3840499	3834537		4
+Mardin İl Jandarma Komutanlığı	Diyarbakırkapı Mh. Yeni Yol Cd. No:9ARTUKLU ARTUKLU/MARDİN	4072712	3731141	13	9
+Doğa Pestil Köme Merkez	Atatürk Cd. PTT Karşısı No:27/C, Gümüşhane	3948206	4045895	33	9
+Altınordu İlçe Jandarma Komutanlığı	Ziya Gökalp Cd, Altınordu	3795337	4097843		9
+Skylife Fitness World Spor Kompleksi	Lise Cd. No:5, Çanakkale	2640518	4014917	24	9
+Antalya İl Jandarma Alay Komutanlığı	Muratpaşa	3066666	3689742		4
+Bornova Belediyesi Atatürk Spor Kompleksi	4174. Sk No:35080 no 22, Bornova	2720973	3842915	24	4
+Aydın BBSK Atatürk Spor Kompleksi	1757. Sokak 2/2, Efeler	2782294	3786236	24	9
+Şehit Mustafa Özel Spor Kompleksi	Yıldırım Beyazıt Caddesi 74, Bahçelievler	2883318	4099704		9
+Komşu Burger Steak House and Kebap	Akçam Cd No:17 D:H, Beşiktaş	2901007	4108689	3	9
+Kompen Pvc Merkez Bölge Müdürlüğü	Fatih Mahallesi Yeni İstanbul Yolu Caddesi No: 26, Selçuklu	3249962	3790993	33	9
+Governor Sami Sonmez Spor Kompleksi	Yararlar Sk. No:56, Odunpazarı	3047723	3976408	24	9
+Mamak Yüzme Havuzu ve Spor Kompleksi	398. Cadde 4, Mamak	3289392	3990992	24	9
+Arena Hali Saha ve Spor Kompleksi	TOKAT, Ortahisar	3971557	4099715	24	9
+Aliağa Belediyesi Çok Amaçlı Sosyal Kompleks	Lozan Cd. No:47, Aliağa	2696932	3880376		9
+Fenerbahce D G Mesaha Istasyon Komutanlıgı	ŞOK, Fener Kalamış Caddesi 59, Kadıköy	2903256	4096751	1	9
+Kütahya Hava Er Eğitim Tugay Komutanlığı	Alayunt Sk, Kütahya	3002237	3941310	10	9
+Tepebasi Belediyesi Yunus Emre Spor Kompleksi	Şirintepe Mahallesi, Tepebaşı	3048170	3980003	24	9
+Yaşar Ticaret Tüp Ve Atakaş Kömürleri Bayii	PTT Caddesi 46, Ceyhan	3580995	3702284	33	9
+Esenler Şehit Yalçın Aran Spor Kompleksi	Rifat Ilgaz Cd No:18, Pendik	2927276	4088041	24	9
+Istanbul Buyuksehir Belediyesi Beykoz Spor Kompleksi	Sultaniye Cd. No:60, Beykoz	2910060	4112481	24	9
+İstanbul Rusya ve Komşu Ülkeler Girişimciler Derneği	Atatürk Cd. No:15/A D:1, Maltepe	2914135	4093863		9
+Sports Istanbul Taha Akgül Spor Kompleksi	Yüzbaşı Sokak, Özdemir Cd. No:5, Sancaktepe	2923282	4097832	24	9
+ADA KRC YAPI "Kombi Batarya Market"	Yeğenler Caddesi 40, Adapazarı	3041033	4078033		9
+Erzincan 59'uncu Topçu Eğitim Tugay Komutanlığı	59’uncu Topçu Eğt. Tug. K.lığı, Erzincan	3947684	3976985		9
+Yeşilyurt Şehit Komando Er Fatih Özcan Ilkokulu	Karabağlar	2711289	3839876	10	4
+Şehit Jandarma Komando Er Ramazan Okur Ortaokulu	6. Güçlü Sk. No:6, Osmangazi	2903065	4020829	10	9
+Sehit Jandarma Komando Er Bahri Avci Mesleki Egitim Merkezi	Yıldırım	2916296	4019054	10	4
+Komagene	1. Cadde 26, Çanakkale	2635968	4018333	2	9
+Komagene	İÇ KAPI, Hasan Işık Cd. NO: 9 NO: D, Marmaris	2826416	3685220	1	9
+Komagene	Yorgancıoğlu Sitesi, Metin Kasapoğlu Cd. 29/B, Muratpaşa	3072024	3687011	1	9
+Komagene	Şevket Tokuş Cd. No:48-C, Alanya	3199916	3654745	1	9
+Komagene	Mehmet Çakır Caddesi 11B, Alanya	3210684	3648061	1	9
+Komagene	Abdülhamit Yavuz Cd. 38 A, Gaziemir	2713092	3831673	1	9
+Komagene	İnönü Blv. 6/C, Kuşadası	2726101	3786246	3	9
+Komagene	Beş Beşlik Arkası Manavın Yanı, 8061. Sk. No:1/B, Çiğli	2706393	3849554	1	9
+Komagene	1851. Sokak 19B, Karşıyaka	2712196	3846385	1	9
+Komagene	İstiklal Cd. No: 21/B, Aliağa	2697330	3880149	1	9
+Komagene	Hüdavendigar 3, Demet Sk. 20/A, Osmangazi	2900817	4020305	1	9
+Komagene	23 Nisan Mahallesi Yunusemre Caddesi Tuğtaş Sitesi, D:5B/A, Nilüfer	2893958	4021653	1	9
+Komagene	Cumhuriyet Mah. Nilüfer Hatun Cd. Erçağın Sit. C Blok No:38 - 1A	2896903	4021703	3	9
+Komagene	İhsaniye Mh. F. Sultan Mehmet Blv, Tuna Cd. No:167 /B, Nilüfer	2898078	4022447	3	9
+Komagene	834. Sk. NO: 11 B, Merkezefendi	2908539	3777395	1	4
+Komagene	İsmet Paşa Cd. 68 c, Uşak	2940517	3867696	1	9
+Komagene	Bahçelievler Mahallesi Mevlana Cad. Avcıl Sitesi B Blok 28/A, Talas	3554441	3868853	1	9
+Komagene	şehit polis Volkan çay Bulvari, Sarıçam	3539787	3701999	1	9
+Komagene	sözgeçen sokak, Kocasinan	3546561	3873486	3	9
+Komagene	Gesi Fatih Mahallesi, Gün Sazak Caddesi No:32 D:B, Melikgazi	3559970	3878805	1	9
+Komagene	İstiklal Cd. No:50, Pendik	2928797	4086357	1	9
+Komagene	Bağdat Cad. No:451 A D:20, Maltepe	2913501	4092251	1	9
+Komagene	Yüzbaşılar Mah. No: 6/A, Gölcük	2979200	4072200	1	9
+Komagene	357 Caddesi No: 10/B, Yenimahalle	3278437	3996865	1	9
+Komagene	İskele Cd. No:21/A, Alaplı	3138570	4118159	3	9
+Komagene	100. Yıl Blv. No:6/1, İlkadım	3632959	4130174	1	9
+Komagene	Orhangazi Cd. D-52 G, Tokat	3655232	4033386	3	9
+Kompedan	Kuvayi Milliye Cd. No:22, Akdeniz	3462854	3679920	33	9
+Kompedan	Gaziler Cd. No:41, Şahinbey	3738213	3706096	33	9
+Kompen	Sanayi Cd. No:4 Sitesi 129 No: 9, Bornova	2725209	3846358	33	9
+Koma	Derici Zeynel Sk. No:15A, Kadıköy	2903427	4099196		9
+Komşu Kahve	15 Temmuz Mah Prof. Dr. Necmettin Erbakan Cad Primemall AVM No:71, Şehitkamil	3731972	3705168	2	9
+Alkın Kompresör	Bekir Saydam Cd. No:94/1, Torbalı	2725800	3821518		9
+Urcanlar Kömür	Eşrefpaşa Cd. No:385/A, Konak	2712857	3840575	3	9
+Komagene Akhisar	3. Sk. No:35/1, Akhisar	2784071	3891988	1	4
+Komşum Market	Nihatbey Cd, Giresun	3842185	4091068	18	9
+Kombassan Siteleri	Kombassan İş Merkezi, Karatay	3252514	3791655		9
+Sinan Kompresör	34. Sk. NO:12, Kütahya	2997741	3943460		4
+Komagene ÖVeÇLer	Kabil Cd. 19/A, Çankaya	3282941	3989100	1	9
+Yenimahalle Komagene	Ragıp Tüzün Cd. 81/B, Yenimahalle	3281456	3996406	1	9
+Komagene Ceyhan	Seyit Ahmet Arvasi Sk No: 42/1, Ceyhan	3582375	3701330	1	9
+Komşu Ocakbaşı	708. Cadde 15, Çankaya	3286057	3987397	1	9
+Komşu Çiçek	ist. (Opet istasyon içinde, Yakacık Cd. no:81, Pendik	2925288	4090684	33	9
+Ozkomp Kompresor	Çamlıtepe Cd. No:71/5, Altındağ	3289559	3996333	33	9
+Kömürde Kanat	İnebolu Cd. No:35/A, Kastamonu	3377957	4139564	1	9
+Pekşen KÖMÜR	Çarşamba Caddesi 124, Terme	3696443	4121137	33	9
+Kömürcü Giyim	Alaybey mahallesi gaziler caddesi 25019 nolu sokak, Gaziler Cd., Şahinbey	3738587	3706084	33	9
+Daima Spor Kompleksi	Kiriş mahallesi Sahil Caddesi, Kemer	3057343	3656615	4	9
+Kompedan Alanya Mağazası	Atatürk Blv. Aksu Çarşı B Blok No: 3789, Alanya	3199928	3654354	33	9
+Söke Garnizon Komutanlığı	Söke - Didim Arası	2739701	3773282		9
+Tadında Kömürde Sandviç	Ali Rıza Avni Blv 42/A, Karabağlar	2712068	3840053	3	9
+Manisa Hal Kompleksi	Yeni Sebze Hali, Şehzadeler	2744323	3863441	33	9
+Nku Spor Kompleksİ	SPOR KOMPLEKSİ, Süleymanpaşa	2758172	4099460	24	9
+Komur Turkish Restaurant	Bedrettin Dalan Blv No:17, Başakşehir	2879894	4107566	1	9
+Tezkom Kompozit Teknolojileri	Organize Sanayi Bölgesi 19 Cadde No:36, Odunpazarı	3068505	3976361	1	9
+Sancar Komisyon Tarım ltd şti	Vedat Dalokay Hal 2, Seyhan	3524722	3699619		9
+Onur Isi Kombİ	Atatürk Bulvarı 144D, Aksaray	3403241	3837509		9
+Kara Kuvvetleri Komutanligi	Çankaya	3283692	3991943		4
+Ankara Merkez Komutanlığı	Celal Bayar Blv. 75 A, Yenimahalle	3283213	3993978		9
+Molu Et Kombinası	Zafer Caddesi 14, Melikgazi	3537370	3875832		9
+Battaloğlu Et Kombinası	Karpuz Atan Cd. No:5, Kocasinan	3544743	3877507	1	9
+UNESCO Türkiye Milli Komisyonu	Gaziosmanpaşa Mahallesi, Reşit Galip Cd, Gökçek Sk. No:11, Çankaya	3286992	3990264		9
+Komatsu - Teknik Merkez	10. Sokak 7, Gebze	2949228	4080722	27	9
+Kömen Dijital Baskı	İvedik osb mah, 1375. Sk. Ağaç İşleri Sanayi Sitesi No: 4, Yenimahalle	3275520	3998871		9
+Düzce Komagene Çiğköfte	LC Waikiki, İstanbul Caddesi 116, Düzce	3115401	4084055	1	9
+Kömbecim Lezzet Köşesi	Bulvarı Üngüt Mahallesi Batı Çevre Yolu D:No:260/B, Onikişubat	3683421	3758900	1	9
+Padisah Pestil Köme	İkisu Köyü İkisu Mevkii, No:26, Gümüşhane	3937322	4052436	33	9
+Görele Jandarma Komutanlığı	Aydınlık Evler, Görele	3898972	4103359	22	9
+Aygünler Pestil Kome	Ptt Cd. no4, Şebinkarahisar	3842340	4028849	33	9
+Komagene Etsiz Çiğ Köfte	Ismail Saraç Cd NO:4, Keşan	2663045	4085367	3	9
+Komagene Etsiz Çiğ Köfte	Bediüzzaman Cd. No: 13/A/A, Aksaray	3402834	3836943	1	9
+Komagene Etsiz Çiğ Köfte	Kepenek Cd. No:23F, Sivas	3701896	3975368	3	9
+Datça Sahil Güvenlik Komutanlığı	Datça Limanı	2768987	3672233		9
+Kumköy Jandarma Karakol Komutanlığı	610. Sk. No:17, Manavgat	3138963	3677924	22	4
+Özdere Jandarma Karakol Komutanligi	Atatürk Blv, Menderes	2708664	3802460		9
+Didim İlçe Jandarma Komutanlığı	Güvenlik Cd, Didim	2726541	3736882		9
+Yumurtalık İlçe Jandarma Komutanlığı	Hüseyin Baykara Cd. No:49, Yumurtalık	3579056	3676829		9
+Evka-4 Spor Kompleksi	1027. Sk. No:24, Bornova	2721396	3848948	24	4
+Milas Ilce Jandarma Komutanligi	Eski Aydın Cd. 4/A, Milas	2778724	3732103		9
+Akhisar İlçe Jandarma Komutanlığı	Merkez, Hürriyet, Akhisar	2782406	3891164		9
+Komando Av Headquarters & Offices	A. Gaffar Okkan Caddesi 67, Karesi	2791244	3966341	33	9
+Bursa İl Jandarma Komutanlığı	İstanbul Cd No:487, Osmangazi	2905807	4026373		9
+Sarayköy İlçe Jandarma Komutanlığı	Kardelen Sk. Nu:3/1, Sarayköy	2892425	3791744		9
+havsa ilçe jandarma komutanlığı	Cumhuriyet Mah, Havsa	2684329	4153903		9
+Komagene Kayaşehir Merkez AVM	DeFacto, Kayabaşı Mah. Rabia Cad, Karşısı No:70, Başakşehir	2875758	4110777	1	9
+Esenler Belediyesi Spor Kompleksi	939. Sokak 22, Esenler	2887945	4105376	24	9
+Burdur İl Jandarma Komutanlığı	Karasenir Cd, Burdur	3027765	3771307		9
+Çardak Hava Meydan Komutanlığı	Çardak	2967614	3782447		4
+Komek Mensuplari ve Mezunlari Dernegi	ABDULEZEL PAŞA CAD NO:2, Selçuklu	3249009	3787571	21	9
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003305	3990234		4
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003466	3990596		4
+Eskişehir İl Jandarma Komutanlığı	Devtepesi Sok, Odunpazarı	3051966	3975975		9
+Ankara İl Jandarma Komutanlığı	Şehit Cem Ersever Cd. No:4, Yenimahalle	3279319	3995601		9
+Yeşilbağlar Novipazar Spor Kompleksi	Şht. Fethi Cd. No:91, Pendik	2922954	4089077	24	9
+Kral Pestil Köme Pendik	Zümrüt Cd. No:5F, Pendik	2923643	4088438	33	9
+Dilovası İlçe Jandarma Komutanlığı	Şahin Cd, Dilovası	2957175	4083150		9
+Kömürcü Toprak Sanayi ve Ticaret	Çevre Yolu Blv. No:193, Çorum	3493738	4055748		9
+Beycuma Jandarma Karakol Komutanlığı	Merkez, Beycuma, Zonguldak	3196872	4132743		9
+Oruçlar Özel Et Kombinası	Gaziosmanpaşa Caddesi amasya Tokat karayolu, Gaziosmanpaşa Cd, Turhal	3609959	4036637		9
+Feyzadayız Çiğköfte ve Kömbe Evi	Mareşal Fevzi Çakmak Caddesi No:74/A, Osmaniye	3625750	3706431	33	9
+Celebihan Komurde Kadayıf & Kunefe	Selçuklu Mah, Onikişubat	3689618	3759341	33	9
+Hakkari İl Jandarma Komutanlığı	Merkez, Hakkari	4374098	3757765		9
+Yenişehir Spor Kompleksi Özgecan Tesisleri	Barboros Mah, Yenişehir	3456202	3677655		9
+Uzman Ekip Kombi ve Klima Servisi	Ziya Gökalp Cd. 34 A, Bornova	2720750	3847278	33	9
+Ban Ban Kömürde Kumru Ve Sandiviç	Saatçiler Cd 42/A, Bandırma	2797132	4035453	1	9
+Doğanhisar ASEM ve KOMEK Kurs Merkezi	Doğanhisar	3167980	3814887	10	4
+Kayseri Beyaz Eşya Kombi Servisi	Kocatepe Caddesi 145B, Melikgazi	3540721	3874262	33	9
+Yüceller Tüp Gaz & Kömür Ofisi	Emniyet Caddesi 10, Elbistan	3718929	3820298		9
+Bartin Deniz Komutanligi Askeri Gazino	108. Sk. No:1, Bartın	3233139	4162849	1	4
+Gatem Sebze Ve Meyve Hal Kompleksi	Gatem Sebze Hali No 48, Şehitkamil	3743975	3708723	17	9
+narlıdere askeri gazino ve spor tesisleri komutanlıgı	sahil evleri, Narlıdere	2699215	3840300		9
+Komando Sehit Samet Seleker Anadolu Lisesi	4. Tabak Sk. No:17, Osmangazi	2904630	4021063	10	9
+Özel Eğitim Merkez Komutanlığı Askeri Kampı	Marmara Ereğlisi, Marmaraereğlisi	2788551	4096643		9
+Istanbul 112 Avrupa Komuta Kontrol Merkezi	E5 Karayolu, Bahçelievler	2885882	4099112	6	9
+Gül Erkek Öğrenci Yurdu Spor Kompleksi	Çaykent Sokak 8, Melikgazi	3555214	3872540	4	9
+Rıza Kayaalp ve Taha Akgül Spor Kompleksi	984/1. Sk. 8/1, Yenimahalle	3270372	3997659	24	4
+Batman Toptancı ve Sebze Meyve Hal Kompleksi	Pazaryeri, Batman	4110180	3790417	17	9
+Çakırsöğüt 1. Jandarma Komando Tugay Komutanlığı	Şırnak	4244260	3753259		4
+Titanic Mardan Palace Personel Lojmanı & Spor Kompleksi	Aksu	3089393	3690669		9
+Davutağa Tekel Gıda Kömür Ofisi Pet Shop	Fevzi Paşa Cd. No:68, Aliağa	2697434	3879976	33	9
+Şehit Komiser Muhsin Kiremitçi İmam Hatip Ortaokulu	Adnan Menderes Blv. No:105, Isparta	3056574	3776094	10	9
+AĞRI SAYGI Mühendislik Isıtma&Sogutma/Doğalgaz/Kombi/Proje/Tesisat/Radyatör	Yavuz mahallesi yüzüncü yıll cadesi Bayram apartmanı B blok /1, Ağrı	4305092	3972207	33	9
+Komagene	Atatürk Cd. No:60/D, Fethiye	2911143	3662199	1	9
+Komagene	Konyaaltı Cd. No:30/A, Muratpaşa	3069436	3688550	1	9
+Komagene	Fener Mah.Bülent Ecevit Blv Saraçoğlu Sit. B Blk No:7, Muratpaşa	3074768	3685844	1	9
+Komagene	Fener Cd. No:47 A D:C, Muratpaşa	3076404	3686108	3	9
+Komagene	Aşağı, Hisar Cd. No:45, Manavgat	3144603	3678141	2	9
+Komagene	İnönü Cd. No:351, Karabağlar	2710506	3840141	1	9
+Komagene	Mehmet Hilmi Cd. No:112, Bodrum	2726767	3700993	1	9
+Komagene	1593/1. Sokak 26C, Bayraklı	2718078	3845392	1	9
+Komagene	Atatürk Blv. no10, Bergama	2717415	3911323	1	9
+Komagene	Ziya Gökalp Cd. no:81, Nazilli	2833037	3791560	1	9
+Komagene	Ordu Cd. NO:74/A, Bandırma	2796866	4034760	1	9
+Komagene	Paşa Caddesi 23, Gemlik	2888359	4037657	2	9
+Komagene	Kızılelma Caddesi 46B, Fatih	2893745	4100913	1	9
+Komagene	Hisarüstü Sk, Beşiktaş	2904755	4108567	1	9
+Komagene	Evsat, Ali Akkanat Cd. NO: 26, Beyşehir	3172753	3767946	1	9
+Komagene	Zübeyde Hanım Cd. No:67/1, Pamukkale	2909230	3775966	3	9
+Komagene	Şeyh Şamil Doktor Halil Ürün Cad. Kızılkaya Alışveriş Merkezi No:23/M, Selçuklu	3249772	3794772	1	9
+Komagene	Fatih Sultan Mehmet Bulvarı 60, Talas	3544008	3869775	1	9
+Komagene	Muhsin Yazıcıoğlu Blv. No: 70 B, Kocasinan	3541312	3876884	3	9
+Komagene	Şht. Teğ. Oksan Altanay Caddesi 19, Yıldırım	2907734	4017498	1	9
+Komagene	Ankara Cd. No:406/B, Pendik	2929896	4091369	1	9
+Komagene	Kent Koop Mh. 1864.Sk. No:5 /D Anıt İş Merkezi, İlk Umut 90 Sitesi, Yenimahalle	3271844	3996704	1	9
+Komagene	Taşkent Cd. No:42, Karabük	3262644	4120393	1	9
+Komagene	Emniyet Cd. No:55/B, Haliliye	3881142	3717221	1	9
+Kompedan	Hoca Ahmet Yesevi Blv, Kocasinan	3549371	3872309	33	9
+Komşufırın	Bayar Caddesi 21, Kadıköy	2908700	4097702	33	9
+KOMÜT	Gazze Caddesi 33, Meram	3249645	3784990		9
+Komsuanne	Ömerli mah bi mola REŞADİYE DİNLENME tesisi, Çekmeköy	2929019	4110233		9
+Komur Limanı	Değirmendüzü Köyü, Gelibolu	2651083	4045535	31	9
+Komşu Meyhane	Ayvalık	2669530	3932545	1	3
+Komşu Kahve	Kent Plaza AVM, Ataseven Cd. No:2, Selçuklu	3249405	3790553	2	9
+Seven kömürcülük	Seven kömürcülük, Biga	2721423	4014291		9
+komagene bahçelievler	100. Yıl Teknik Lisesi Cd. 94-96, Altıeylül	2789719	3963100	3	9
+Ozbay Komisyon	Osmanli Halı Showroom, Yeşilköy Caddesi 73, Merkezefendi	2905165	3782276		9
+KOMŞU KAFE	Darülaceze Caddesi 9-1, Şişli	2898020	4106443	2	9
+Komşu Kuruçeşme	Kuruçeşme Cd. No:7, Beşiktaş	2903615	4105949		9
+Özen Kompresör	20. Sk. No:4, Selçuklu	3261295	3799396		3
+Komite Pub	Tunus Cd 88/A, Çankaya	3285929	3990448		9
+Gürsu Komagene	Şehit Selahattin Çırak Caddesi 3A, Gürsu	2919078	4021864		9
+GP Kompozit	Hızır Reis Cd. NO:6, Pendik	2929685	4090862	33	9
+Komagene YDA	Yeşilay Cd. No:35, Yenimahalle	3277270	3996646	3	9
+Komagene Bağçeşme	Devran Cd. No:54, İzmit	2993135	4077995	1	9
+Komşu Cafe	Uğur Sokak 4, Kozlu	3176080	4144192	2	9
+Kömürcüler Gıda San. ve Tic A.Ş.	Aydınlar Mah. 6 nolu Cadde No:10, Şehitkamil	3740582	3709381	33	9
+Sanlıurfaspor Kompleksi	Ertugrul, Haliliye	3881845	3717405	24	9
+Cingöz Kömür Ticaret	Sütçüler Caddesi 90/1, Kepez	3072433	3694192		9
+Hava Eğitim Komutanlığı	Mustafa Kemal Sahil BLV, Konak	2707546	3839917		9
+Eylül Kömürde Sandviç	Buca	2716758	3837265	33	3
+Komagene Etsiz Çiğköfte	1671. Sk. 832/A, Çiğli	2705323	3849928	1	3
+Sercan Kömürcülük bergama	Okul Caddesi 38, Bergama	2718259	3911610	33	9
+Mangal Kömür Bandırma	Mehmetçik Caddesi 71B, Bandırma	2796585	4034959		9
+Mangal Kömür Bandırma	Mehmetçik Caddesi 71B, Bandırma	2796423	4034819		9
+Bahçelievler Spor Kompleksi	Oğuzhan Sokak 3, Bahçelievler	2884848	4100562	24	9
+Kömür Karası Ocakbaşı	Kilyos Caddesi 29, Sarıyer	2905212	4117495	1	9
+İl Jandarma Komutanlığı	Konya Cd. No:46, Aksaray	3399984	3836335		9
+Aşkan Spor Kompleksi	Hafız Ahmet Sk. No:7, Meram	3245232	3786992	24	9
+Arçelik AS Kompresör Isletmesi	Odunpazarı	3061527	3974617		3
+Kocatepe Spor Kompleksi	Yakutiye	4126966	3992635	24	3
+Aktay Komisyon Evi	50-72 Yüreğir Sebze Hali	3534851	3699064		9
+Su yaşam kompleksi	8043. Sokak 15, Akyazı	3062182	4068365	33	9
+Gölcük Merkez Komutanlığı	Gölcük, Kocaeli, Türkiye	2982069	4071903		9
+Soysal Spor Kompleksi	Karaçayır Mahallesi. Ali Rıza Tekemen cad., 2900 Villa Sokak No:5, Bolu	3160351	4072165	24	9
+Mavera Spor Kompleksi	133391 nolu sk no:4, Şahinbey	3733646	3701646	24	9
+Altınzade Pestil & Köme	Samsun Terme	3697525	4121183	33	9
+ASIR Pestil & Köme	Atatürk Caddesi 62A, Gümüşhane	3948224	4045886	33	9
+Komagene Etsiz Çiğ Köfte	Karadeniz Cd. No:27, Pazar	4088744	4118081	3	9
+Komagene Etsiz Çiğ Köfte	Vehbi Alparslan Cd. No:2, Borçka	4167766	4136084	1	9
+Aymeyo Capoarena Spor Kompleksi	Ayvalık	2671458	3933294		3
+Behram Jandarma Karakol Komutanlığı	Merkez, Behram Köyü	2632303	3949504	22	9
+Edirne Ilhan Koman Evi	Maarif caddesi, Edirne	2655166	4167538		9
+Gazipaşa Jandarma Karakol Komutanlığ		3244352	3617275		3
+Muradiye Jandarma Karakol Komutanlığı	Muradiye, Manisa	2733488	3866927		9
+Bayındır İlçe Jandarma Komutanlığı	Bayındır	2764804	3821967		3
+Sanra Kombi Yedek ParÇA	Hürriyet Bulvarı 71, Beylikdüzü	2866902	4100034		9
+Resos Kombi Klima Servisi	Piri Reis Mahallesi 2059 Sokak No:6, Esenyurt	2864960	4101966		9
+Nihat Yuceur Spor Kompleksi	3. Güven Sk. No:22, Küçükçekmece	2879072	4099986		9
+Haydar Aslan Spor Kompleksi	2103. Sk, Küçükçekmece	2878742	4100372	24	3
+Essa Kombi Yedek Parça	Bedrettin Dalan Bulvarı 39, Başakşehir	2879631	4107802		9
+Arnavutkoy Ilce Jandarma Komutanligi	Osmangazi Cad. No:1, 34275, Arnavutköy	2873583	4118440		9
+Hamza Yerlikaya Spor Kompleksi	Necip Fazıl Cd, Sultangazi	2887033	4108683	24	9
+Bucak İlçe Jandarma Komutanlığı	Cumhuriyet Cd, Bucak	3059298	3745647		9
+Isparta İl Jandarma Komutanlığı	Isparta	3056894	3778354		3
+Ozdal Kompost Uretim Tesisleri	Küçükköy Korkuteli Caddesi 8	3021013	3705116	4	9
+Akşehir KOMEK Kurs Merkezi	Akşehir	3141810	3834911	10	3
+Metropol Dogalgaz Kombi Market	Anafartalar Mahallesi, Rüzgarlı Caddesi Katar İşhanı No:20/45, Altındağ	3285041	3994312		9
+Ülkü Bora Spor Kompleksi	Soğanlık, Atatürk Caddesi 124A, Kartal	2920054	4091705	24	9
+Akyazı İlçe Jandarma Komutanlığı	No:, Alay Cd. No:18, Akyazı	3062388	4066993		9
+Maltepe Mahallesi Spor Kompleksi	521. Sk. No:7 D:1, Adapazarı	3037945	4074096	24	3
+ADA ArenA Spor Kompleksi	İbrahim Kangal Cd. No:10, Adapazarı	3038169	4075482	24	9
+Bolu İl Jandarma Komutanlığı	Bolu	3164745	4073659		3
+KOMEK Umuttepe Kurs Merkezi	Kabaoğlu Mah. Prof.Baki Komşuoğlu Cad. No:520 İzmit/Kocaeli, Kocaeli	2992603	4082400	10	9
+Kompedan Hatay Merkez Magazasi	Meydan Sk. No:10, Antakya	3616559	3620306	33	9
+Samsun Il Jandarma Komutanlığı	Atatürk Blv. Yanyolu No:23, Atakum	3625278	4134358		9
+Kompedan Samsun Merkez Magazasi	Gazi Cd. No:41 No: 39, İlkadım	3633239	4129068	33	9
+Rota Teknik Kombi Servisi	Kazancılar Caddesi 26D, Sivas	3702324	3975510		9
+Doğanşar İlçe Jandarma Komutanlığı	Cinci Mah, Doğanşar	3754187	4021150		9
+15 Temmuz Spor Kompleksi	15 Temmuz Spor Komplexi, Giresun	3839706	4091829		9
+Kurtalan İlçe Jandarma Komutanlığı	Jandarma Caddesi No:28, Kurtalan	4169543	3792065		9
+Bitlis İl Jandarma Komutanlığı	Bitlis	4212891	3842926		3
+Görendoruk Jandarma Karakol Komutanlığı	Görendoruk Köyü	4228215	3767994		9
+Kiremitçiler Madencilik Kırköy Kömür İşletmeleri	Kırköy Köyü / Uzunköprü / Edirne	2669516	4109057	3	9
+Mersin Hal Kompleksi Sebze Meyve	toptancılar hal kompleksi turgut özal bulvarı akdeniz MERSİN	3465745	3683195		9
+İzmir Merkez Komutanlığı - Askeri İnzibat	İzmir Merkez Komutanlığı - Askeri İnzibat, Buca	2715467	3839307		9
+AKS Teknik Kombi Klima Servisi	5169 Sokak No:3/B, Torbalı	2734787	3817035	33	9
+İzmir Bakım Onarım ve İstihkam Komutanlığı	Bayraklı	2715044	3846778		3
+Eli Derekoy Komur Paketleme Tesisi	Dereköy, Soma	2751566	3911968		9
+Şehit Komiser Abdullah Ortanca Ortaokulu	4276. Sk. No:18, Karabağlar	2713357	3836994	10	3
+Kömürde Kokoreç Hüseyin Usta'nın Yeri	Doğanbey Cd. No:96, Güngören	2887148	4103669	1	9
+Cemal Kamacı Spor Kompleksi Belnet	Beyoğlu	2895956	4105312		3
+Komşu Kapisi Maçka Dayanişma Derneği	Ömer Rüştü Paşa Sokak, Şişli	2899755	4104868		9
+Komodo Treyler Sanayi ve Ticaret Ltd.Şti.	Büyükkayacık OSB Mahallesi 416.Sokak No:4A, D:1, 42160, Karatay	3253790	3789430		9
+Çukurova 5 Ocak Spor Kompleksi	Türkmenbaşı Bulvarı 16, Çukurova	3527375	3703138	24	9
+Mavi Plus Doğalgaz Kombi Dünyası	Rüzgarlı Cd. No:18, Altındağ	3285072	3994315	33	9
+Hizir Game E Spor Oyun Kompleksi	Şair Nabi Sk. No:11/a, Şahinbey	3736542	3706208	2	9
+Side Jandarma Özel Eğitim Merkez Komutanliği	Manavgat	3132544	3681279		3
+BCS İzmir Teknik Klima ve Kombi Servisi	Rakım Elkutlu Sk. 5/B, Balçova	2705849	3839352		9
+Yeni Foca Yerel Egitim Merkez Komutanlıgı	Yeni Foça	2683718	3875250	4	9
+Şimşek Teknik Klima Kombi Tamir Servisi	Kemalettin mahallesi yeldeğirmeni Sokak no 16/D Tekirdağ / Çorlu	2780499	4116078		9
+Bengi Kombi Mühendislik Isıtma Soğutma Sistemleri	Demirciler Sitesi 2. Cadde 76, Zeytinburnu	2890112	4100660	4	9
+Sahil Güvenlik Marmara ve Boğazlar Bölge Komutanlığı	Çayırbaşı, Sarıyer	2903624	4115547		9
+Kütahya Hava Er Eğitim Tugay Komutanlığı	tugay komutanlığı, Kütahya	2995834	3940437		9
+Komagene Mahfesığmaz-Damar Arıkoğlu Bulvarı Şb.	Damar Arıkoğlu Blv. No:22/A, Çukurova	3530883	3703884	1	9
+I B B Spor As Kurtkoy Spor Komplesi	Reyhan Caddesi 60, Pendik	2931989	4093067	24	9
+Tatilya Queen Bayanlara Özel Spor Kompleksi	Bahçıvan Sk. No: 60 Kat: 1, Adapazarı	3039641	4078060	24	9
+Batman İl Merkez Jandarma Karakol Komutanlığı	Hilâl Mah, Batman	4109301	3789812		9
+Et ve Sut Kurumu Denizli Et Kombinasi Mudurlugu	8000. Sk. No: 6, Merkezefendi	2909607	3781381		3
+Nou İç Mimarlık Dekorasyon, Mobilya ve Komple tadilat	Güzelyalı Mahallesi Ayçiçek Sokak No:3 Daire:3, Pendik	2926664	4089872		9
+Altinkum Özel Eğitim Merkez Komutanliği 82/1	SARIYER RUMELİ KAVAĞI	2908021	4118779		9
+Sehit Ogretmen Ergin Komut Mesleki Ve Teknik Anadolu Lisesi	Turnaoğlu Cd. No:76, İzmit	3003078	4077525	10	9
+Etimesgut Belediyesi Yari Olimpik Kapali Yuzme Havuzu ve Spor Kompleksi	Alparslan Türkeş Cd. No:29, Etimesgut	3266518	3994542	24	9
+Komagene	Polat Cd. 211/A, Karabağlar	2709564	3838946	3	9
+Komagene	3. Sokak 32A, Buca	2718367	3838547	3	9
+Komagene	Gazi Osman Paşa Caddesi 233A, Buca	2718121	3839047	2	9
+Komagene	Faik Tokluoğlu Bulvarı 20A, Tire	2773074	3809659	3	9
+Komagene	Vasıf Çınar Cd. 25 B, Altıeylül	2788360	3964399	1	9
+Komagene	Adnan Kahveci Cd. No:1 D:C, Süleymanpaşa	2748861	4096583	1	9
+Komagene	Okul Cd. No:73/D, Nilüfer	2898794	4022070	1	9
+Komagene	1027. Sk. 9 a, Merkezefendi	2902750	3780227	1	3
+komagene	Bahçeköy Cd. NO:90/B, Sarıyer	2902399	4115765	1	9
+Komagene	Zembilli Cd No:7/A, Selçuklu	3248489	3790120	3	9
+Komagene	Rauf Denktaş Cd. No:31/B, Selçuklu	3248282	3788544	1	9
+Komagene	Hükümet Cd. NO:14 A, Çivril	2973905	3829838	3	9
+Komagene	Osmanlı Caddesi 5D, Selçuklu	3252365	3801077	1	9
+Komagene	Ziyabey Caddesi 67A, Çankaya	3281732	3990835	2	9
+Komagene	Nasip Sokak 10, Kartal	2921613	4093546	1	9
+Komagene	Ertuğrul Gazi Cd. No:26/D, Söğüt	3018108	4001683	3	9
+Komagene	Kızılcahamam Cd. 42/C, Yenimahalle	3281027	3997630	3	9
+Komagene	Camili Mh. 1634 Ada İşmerkezi Sitesi 338. Blok 3, Adapazarı	3031786	4085386	2	9

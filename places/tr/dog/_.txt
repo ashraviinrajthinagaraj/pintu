@@ -1,0 +1,401 @@
+#3_57_82 3_52_76 3_53_80 3_53_77 3_53_76 3_60_81 3_65_79 3_58_73 3_53_79 3_64_75 3_52_80 3_82_82 3_65_82 3_71_81 3_76_76 3_53_83 3_67_81 3_51_80 3_58_77 3_70_73 3_82_74 3_82_79 3_54_83 3_63_82 3_60_79 3_70_81 3_86_80 3_55_83 3_57_73 3_80_81 3_56_82 3_52_81 3_72_73 3_75_81 3_56_74 3_53_81 3_58_82 3_53_78 3_55_82 3_58_80 3_74_74 3_74_76 3_71_74 3_69_73 3_80_80 3_58_81 3_62_82 3_59_80 3_57_80 3_61_73 3_52_79 3_52_78 3_55_74 3_65_72 3_54_76 3_62_73 3_66_74 3_67_82 3_86_77 3_57_81 3_74_79 3_55_77 3_59_81 3_58_75 3_70_77 3_70_83 3_69_75 3_80_75 3_79_82 3_53_82 3_52_83 3_69_81 3_55_75 3_73_82 3_56_73 3_60_72 3_63_73 3_58_78 3_73_75 3_78_80 3_61_79 3_55_73 3_59_72 3_74_81 3_59_73 3_73_79 3_54_75 3_74_82 3_81_77 3_54_77 3_86_76 3_58_72 3_60_73 3_54_79 3_74_73 3_75_75 3_54_82 3_54_80 3_70_74 3_71_83 3_82_75 3_86_81 3_81_82 3_61_75 3_84_74 3_78_77 3_76_81 3_79_78 3_76_75 3_55_80 3_57_76 3_60_75 3_59_76 3_72_72 3_69_77 3_56_79 3_77_74 3_56_75 3_61_77 3_59_78 3_64_72 3_61_81 3_70_76 3_81_75 3_64_73 3_65_75 3_66_73 3_62_78 3_67_72 3_68_73 3_68_72 3_73_80 3_62_77 3_54_78 3_72_74 3_88_79 3_77_75 3_55_76 3_63_75 3_54_74 3_73_81 3_69_79 3_68_75 3_62_81 3_57_75 3_54_73 3_71_77 3_79_81 3_71_72 3_66_80 3_79_80 3_56_80 3_54_81 3_70_79 3_73_74 3_84_77 3_78_82 3_55_78 3_72_80 3_55_79 3_68_76 3_64_82 3_76_78 3_56_76 3_76_73 3_56_77 3_56_78 3_57_78 3_57_77 3_67_79 3_67_83 3_58_76 3_63_81 3_75_74 3_81_74 3_55_81 3_57_79 3_72_82 3_57_74 3_83_81 3_59_74 3_65_80 3_68_82 3_58_74 3_65_76 3_60_77 3_71_73 3_69_80 3_85_82 3_71_80 3_84_82 3_82_77 3_56_83 3_75_76 3_68_77 3_64_83 3_59_75 3_61_74 3_60_74 3_62_74 3_62_75 3_63_74 3_60_76 3_70_84 3_64_74 3_65_74 3_59_77 3_58_79 3_59_79 3_62_76 3_61_78 3_62_79 3_63_78 3_63_77 3_60_78 3_63_76 3_64_79 3_68_74 3_69_74 3_65_77 3_67_76 3_67_75 3_69_76 3_63_80 3_71_76 3_85_79 3_68_78 3_66_78 3_67_78 3_68_79 3_77_81 3_70_78 3_69_78 3_72_75 3_71_79 3_66_79 3_88_75 3_59_82 3_60_80 3_61_80 3_64_81 3_64_80 3_62_80 3_61_82 3_68_80 3_60_82 3_65_81 3_66_81 3_66_82 3_70_82 3_71_82 3_70_80 3_73_72 3_71_75 3_72_81 3_71_78 3_72_76 3_72_78 3_72_83 3_73_73 3_73_76 3_74_80 3_74_77 3_63_83 3_65_83 3_75_73 3_74_75 3_74_78 3_77_78 3_77_76 3_78_76 3_79_74 3_77_73 3_78_75 3_80_74 3_77_77 3_78_78 3_79_77 3_78_79 3_79_79 3_79_76 3_80_76 3_75_80 3_66_83 3_66_84 3_69_83 3_68_83 3_69_82 3_80_77 3_82_78 3_82_76 3_78_81 3_77_82 3_75_82 3_80_79 3_80_82 3_81_81 3_82_81 3_81_80 3_83_77 3_83_75 3_84_76 3_84_75 3_82_80 3_83_79 3_85_80 3_85_78 3_86_78 3_87_79 3_86_79 3_89_74 3_88_78 3_87_78 3_87_77 3_85_75 3_83_82 3_84_81 3_87_76 3_88_74 3_87_75 3_86_82 3_87_81
+DoğadaKal	DoğadaKal Yolu No:37, 53480, Ardeşen	4108912	4122288	4	9
+Doğan pastanesi	Yeni Kordon Doğan Pastanesi, Melis Sokak 2, Çanakkale	2640617	4013226	33	9
+Doğa Restaurant	Subaşı Cd. No: 90, Edremit	2671454	3957670	1	9
+Doğan Restaurant	Mah. Balıkçılar Çarşısı, Kennedy Cad. No:5/H C Blok, Fatih	2896086	4100193	1	9
+Doga Koleji	3. Avcı Sokak 2, Osmangazi	2898047	4024902	10	9
+Doğa Koleji	4. Cd. No:3C, Küçükçekmece	2877472	4104956	10	4
+Doğa Koleji	SİNAN DERNEK, Edebali Cd. No;67, Tuzla	2929659	4085939	10	9
+Doğan Hotel	Mermerli Banyo Sk. No:5, Muratpaşa	3070491	3688383	4	9
+Doğu Garajı	Muratpaşa	3071226	3688819	32	4
+Hungry Dog	110. Sk. No:1, Buca	2717240	3838827		4
+Doğafen Anaokulu	Talatpaşa Cd No:45, Bahçelievler	2886505	4100480	10	9
+Doğan Holding	Eski Kısıklı Caddesi 65, Üsküdar	2904854	4102374		9
+Doğacıyız Gourmet	Akarsu Ykş. Sok. No: 41A, Beyoğlu	2898299	4103071	1	9
+Dogaya donus	Ahmet Fetgeri Sok. 18/a, Şişli	2899587	4104864	1	9
+Tekno Doğa	Zafer Cd. No:61 D:13, Sultandağı	3123560	3852849	33	9
+Balıkçı DOĞAN	Mehmet Akif Ersoy Caddesi 3, Yenimahalle	3277125	3996885	1	9
+Dogan Kavi	Turhan Cemal Beriker Blv. No:404/A, Seyhan	3526990	3699570		9
+Doğan Gökay	Uğur Mumcu Bulvarı Güzelyalı Mah. 81134 Sk. No:2 (Burgerking arası, Çukurova	3529967	3705094	33	9
+Parze Doğaltaş	Güvenlik Caddesi 65A, Çankaya	3285294	3990342	33	9
+Kahveland Doğubayazıt	Rıfkıbaşkaya Caddesi Doğubeyazıt Avm Kahveland, Doğubayazıt	4408572	3954551	2	9
+Dalyan Doğa Camping	1107 sokak No: 1, Ortaca	2866992	3683775		9
+Dogan Kaymakli Kadayif	Turgut Özal Blv. No:76 D:C, Çukurova	3530637	3704601	33	9
+Doğru Statü Okulları	342. Sk. No:14, Gaziemir	2713610	3833244	10	4
+Güzelbahçe Doğa Koleji	Kahramandere Mithat Ünal Caddesi, 784. Sk. No: 2, Güzelbahçe	2688076	3835368	10	9
+Bergama Doğa Koleji	Dumlupınar Caddesi 110B, Bergama	2716351	3909993	10	9
+Emsal Doğan Bursa	Yağmur Sk. No:14/C Kat:6, Daire:11, Nilüfer	2897741	4022036	33	9
+Avcılar Doğa Koleji	Zakkum Sokak 13, Avcılar	2871247	4099583	10	9
+Doğa Kır Lokantası	Terkos Yolu Üzeri Tayakadın Piknik Alanı, Arnavutköy	2870059	4123304	1	9
+DoĞAn Jant LastİK	Çiftegöl Sk. No:27, Selçuklu	3250376	3790137	28	9
+Adana Doga Koleji	84033. Sokak, Çukurova	3525825	3703444	10	9
+Dogan cream Kadayif	Mehmet Nuri Sabuncu Blv 60/A, Seyhan	3531832	3699744	33	9
+Grand Doğan Otel	Mimar Sinan Cd. No:10, Kırıkkale	3350689	3984025	4	9
+Şelale Doğa Restaurant	Atatürk Cd, Kestel	2922602	4014856	1	9
+Doğuşlu Binicilik Kulübü	Gemlik Yolu Üzeri, Dürdane Mevkii, 16. Km No:843, Osmangazi	2909830	4033815	24	9
+Doga Koleji Yakacık	Takdir Sokak 34, Kartal	2922624	4091185	10	9
+Doğa Koleji Çekmeköy	Üsküdar Cd. No: 65 - 69, Çekmeköy	2916182	4103624	10	9
+Çekmeköy Doğal Cafe	Mimar Sinan Mahallesi, Çekmeköy	2919043	4103065	2	9
+Antakya Doğa Okulları	Defne/Hatay, Antakya	3612276	3621769	10	9
+Pokut Doğa Konukevi	Pokut Yaylasi Camlihemsin	4102264	4096296	4	9
+Ayder Doga Resort	ayder yaylası merkezi, Çamlıhemşin	4110159	4095235	4	9
+Doğa Otel Ardeşen	Ardeşen	4107412	4122417	4	4
+Tablacı Güney-Doğu Mutfağı	Demir Lavida, Alkent 2000 Mah. Hadımköy Yolu, Doğa Evler No:149 D:1A, Büyükçekmece	2862247	4107359	1	9
+Balıkçı Doğan'ın Yeri Bostanlı	1802. Sokak 1A, Karşıyaka	2709875	3845807	1	9
+Bornova Doğa Veteriner Polikliniği	220. Sk. 7/A, Bornova	2720405	3845774	33	4
+Ata Ciftligi Dogal Yasam	Elmalı Sk. No:18, Bursa	2887625	4025372	1	9
+Doğa Okulları Tekirdağ Kampüsü	Bilal Sk, Süleymanpaşa	2766255	4100470	10	9
+Doğancam Mamulleri Sanayi ve Ticaret	Ali Gülmez Cd. No:6, Avcılar	2870119	4101225		9
+Doğa Koleji Çamlıca Kampüsü	Kısıklı Mah. Alemdağ caddesi, Çamlıca Tepesi yl No:39, Üsküdar	2906863	4102238	10	9
+Doga Thermal Health & Spa	147 Seyir Sokak No:9-1, Pamukkale	2910131	3796290	4	9
+Doga Bisiklet Tamir Atolyesi	Şehitler Bulvarı, Çukurova	3530863	3703403	33	9
+Porsche Doğuş Oto Ankara	İşçi Blokları Mah, Mevlana Blv. No:182 D:A, Çankaya	3281217	3989179	33	9
+Sınav Koleji Doğu Kampüsü	Çavuşoğlu Sk. No:1, Kestel	2919788	4019888	10	9
+Ataşehir Oxford Doğa Koleji	3. Cadde 6, Ataşehir	2913605	4099159	10	9
+Doğa Et ve Tavuk Şarküteri	Karabük	3261523	4119649	33	4
+Ulus Doğa Park Otel	Ulus	3264385	4158046	4	4
+Sinop Doğa Apart Otel	Sarıgüzel Mevkii No:54/1, Sinop	3511740	4201063	4	9
+Dogus Cay Ilkogretim Okulu	Atatürk Caddesi 234, Rize	4051021	4103194	10	9
+Bahçeşehir Koleji Doğubayazıt Kampüsü	Karataş Sokak 21/10, Doğubayazıt	4408706	3955865	10	9
+Babalık Doğal Yaşam Konağı	Yalı Mahallesi No:48, Fındıklı	4121556	4129671	4	9
+Edirne Çiçekçi Doğa Çiçek Galerisi	Orhaniye Cd. No:13, Edirne	2655225	4167530	33	9
+Doğan Beach Resort & Spa Hotel	8025. Sokak 1, Menderes	2705498	3804484	4	9
+Doğan Kaymakli Kadayif Izmir Bayrakli	Islam Kerımov Cd no:8, Bayraklı	2718228	3845159	33	9
+Milas Doga Petshop Av Bayii	Milas	2778014	3730291	33	4
+Etrim Doğa Restaurant & Köy Kahvaltısı	Etrim Doğa Restaurant, Bodrum	2759118	3705476	1	9
+Doga Koleji Ankara Baglica Kampusu	Bağlıca Blv. No: 69, Etimesgut	3263749	3989690	10	9
+Reynata Ev Yemekleri ve Dogal Icecekler	Şht. Adem Yavuz Sk. No:13/B, Çankaya	3285157	3991998	1	9
+Doga Koleji Ankara Batikent Kampusu	Kent Koop. Mah. 1868 Sok. No: 11 (Andora İş Merkezi karşısı), Yenimahalle	3270918	3996547	10	9
+Doğa Ağız ve Diş Sağlığı Polikliniği	Şahinbey Cd. 97/a, Çekmeköy	2919361	4102251	6	9
+Mustafa Azmi Doğan Anadolu Lisesi	Yeşilay Cd. 24/A, Yenimahalle	3277314	3996619	10	9
+Almaci Pazari Dogal Gida Urunleri	Değirmiçem Mh Ali Fuat Cebesoy Bulv, Çınar Apt No:58, Şehitkamil	3736474	3707335		9
+Doğa Restaurant Afrodisias & Kır Düğün Bahçesi	dandalaz mevki, Karacasu	2864359	3773006	1	9
+ITU ETA Foundation Beykent Doga College	Beykent, Büyükdere Cd. No:12, Beylikdüzü	2863040	4099446	10	9
+Ditas Dogan Yedek Parca Imalat ve Teknik A.S.	Kayseri Yolu No:3, Niğde	3470512	3797662		9
+Emret Et Tavuk Ve Dogal Koy Ürünleri	2 Nolu Abalı Sokak No: 18/C, Ereğli	3142669	4128645	33	9
+İTÜ Eta Vakfı Ordu Doğa Koleji	Turnasuyu, Gülyalı	3799696	4097712	10	9
+Op Dr Egemen Koyuncu Kadın Hastalıkları Doğum ve Tüp Bebek Uzmanı	Bağdat Cad. No:189 D:7, Kadıköy	2905371	4097495	6	9
+DOĞTAŞ	Mithatpaşa Cd. No:1460, Balçova	2704876	3839550	33	9
+Dogtas	Bandırma Cd. 5. Km, Biga	2728625	4024701	33	9
+DOĞTAŞ	Armadora Apt, Dr. Sadık Ahmet Blv, Çukurova	3525661	3703449	33	9
+Dogadan	Çankırı Bulvarı 10, Akyurt	3303004	4008197	33	9
+Doğu	Kızıltepe Yolu Üzeri, 3. km, Tüvtürk Araç Muayene İstasyonu Bitişiği, Mardin	4071158	3729337	33	9
+Doğa Cafem	Gelibolu	2666910	4040607	2	4
+Doğan Pastanesi	Kayserili Ahmet Paşa Caddesi 31, Çanakkale	2640445	4015141	33	9
+Doga Restaurant	No:129, Vize	2769968	4160610	1	4
+Doğa Beach	Liman Caddesi, Yayla-Sahil, Keşan	2638160	4060822		9
+Doğa sofrasi	Belediye Cd, Konyaaltı	3065271	3687428	1	9
+Doğan Apart	Doğan apart otel, no.4, Fethiye	2893726	3675716	4	9
+Doğanspot A.V.M	Kepezaltı Fatih Mahallesi	3065070	3694421	33	9
+Doğa Parkı	Doğa Parkı, Gölbaşı	3765151	3778650	20	9
+Doğa Aktar	İsmet Gökşen Cd. 102 - D, Muratpaşa	3074213	3685839	33	9
+Doğa Okulları	Çağlayangil Caddesi 42, Muratpaşa	3078852	3686166	10	9
+CİĞErcİ DoĞAn	Alparslan Türkeş Blv. NO:166, Anamur	3283565	3607249	1	9
+Doğanlar Mobilya	Çiftçiler Cd. No:225, Toroslar	3463469	3683061	33	9
+Doğu İklimlendirme	ITOB OSB. 10010 Sok. No:4 Tekeli, Menderes	2720248	3820201		9
+Noble Doğaltaş	Anadolu Caddesi 490A, Karşıyaka	2709886	3847745		9
+Doğan Kitabevi	1440. Sk. No:3 D:F, Konak	2714318	3843555	33	4
+Doğa Cafe	Kıbrıs Şehitleri Caddesi 60, Konak	2714328	3843728	2	9
+Doğuş Çay	Cihadiye Caddesi 94, Maltepe	2911097	4095805	2	9
+Doğruer Hotel	52 Nolu Sk. No:8, Milas	2797273	3703024	4	9
+Doğa Kafe	Nilüfer	2891660	4022665	2	4
+Doğa Şarküteri	Nispetiye Mahallesi, Nisbetiye Cd 34/3, Beşiktaş	2902046	4107598		9
+Dogan Cafe	Marmara Denizi, Marmaraereğlisi	2795590	4097336	2	9
+Doğaköyü Çatalca	Cevizlik Sk No:41 D:1 D1, Çatalca	2844549	4118967	1	9
+Doğal Lezzetler	Kamil Cd. No:151/1, Bayrampaşa	2890532	4105187	1	9
+Doga Baharat	Vatan Cd. No:76/A, Kağıthane	2898166	4107633	17	9
+Doğancık Köyü	Afyonkarahisar - Sultandağı - Doğancık Köyü	3100958	3859204	4	9
+Doganbey Et	Nişantaş Mah. Dr. M. Hulusi Baybal Cad. Kutluay Sitesi 32/B, Selçuklu	3248551	3788131	33	9
+Doğatepe Bahçe	Türkkonut Bulvarı 41, Çankaya	3266764	3983958	1	9
+Doğaner Perde	Konya Cd. 92/A, Cihanbeyli	3292371	3865669	33	9
+Dogus College	27. Sk, Kocasinan	3545221	3880258	10	4
+AOÇ Doğata	Silahtar Caddesi No: 3 Atatürk Orman Çiftliği Ankara / TURKIYE, Yenimahalle	3279573	3993962	1	9
+Dogakent Kres	1.Meşrutiyet cad. Doğakent konutları no:62, Etimesgut	3261742	3997821	10	9
+Doğada View	Yukarı 2 sok No:12/1, Sapanca	3029562	4067301		9
+Doğuş Otel	Horasan Sk. NO 11 D:101, Elazığ	3922105	3867567	4	9
+Renault Doğumak	Erzurum-Tortum Yolu Edip Somunoğlu Mh Üzeri	4128506	3993873		9
+Doğubayazıt AVM	Doğubayazıt	4408237	3954744	19	4
+Doğa Bağ Evi	Kuşçular Caddesi 146, Urla	2671431	3825734	1	9
+Doğan Güneş Teknesi	Marmaris	2827146	3685281		4
+Yuvarlakçay Doğa Restaurant	uzuncabük 3 sokak no:1/1, Köyceğiz	2880235	3692325	1	9
+Doğa Hotel Ölüdeniz	Ovacık Caddesi 71, Fethiye	2915252	3657454	4	9
+Doğan Pet Shop	Petrol Ofisi, Altındağ Mah. Güllük Caddesi, karşısı No:89/A-B, Muratpaşa	3069347	3689292	33	9
+Yüksel Doğal Taş	561. Sk. No:9/B, Muratpaşa	3070210	3689473	33	4
+Ortodontist Kemal Doğan	Metin Kasapoğlu Caddesi 65, Muratpaşa	3072626	3686644	6	9
+Doğa Veteriner Kliniği	Alemdağ Caddesi 118, Ümraniye	2909431	4102497	33	9
+Doğa Veteriner Kliniği	Özgür Sk. no:36, Safranbolu	3267800	4125796	33	9
+Doğanay Beach Club	Alanya	3191567	3656768		4
+Dogan Kaymakli Kadayif	Aliya İzzet Begoviç Blv No:25/B, Seyhan	3526120	3702171	33	9
+Ciğerci Doğan Toroslar	Kuvayi Milliye Cd. No:241/A, Toroslar	3461535	3681592	1	9
+Dogus Elektrik Elektronik	5113. Sk. No:42 D:C, Akdeniz	3462589	3680299	33	4
+Doğtaş Exclusive Manavgat	Sorgun Blv. No:10, Manavgat	3143097	3678699	33	9
+Canifornia Dog Hotel	İstikbal Cd. No:92, Güzelbahçe	2689197	3836837	33	9
+Kuzey Dog Club	İzmir-Aydın Otoyolu Üzeri, Menderes	2722891	3824658		9
+Torbalı Doğa Koleji	4566/1. Sokak No:3, Torbalı	2736963	3813707	10	9
+Delice Doğa Evi	zeytinköy küme evleri no:34, İzmir	2682375	3868042	4	9
+Dogus Hidrolik Pnomatik	DOĞUŞ HİDROLİK PNÖMATİK SAN.TİC.LTD.ŞTİ, 1443. Sok. 3/F KEREMOĞLU İŞ, Konak	2716963	3842961	33	9
+Saloon Yunus&Doğuş	Türk Ocağı Caddesi 1, Kemalpaşa	2741767	3842708	33	9
+Agora Doğa Sporları	871. Sokak 4, Konak	2713228	3842170	33	9
+Doğuş Veteriner Kliniği	SEKA SİNEMASI KARŞISI, NİHAT KANTARCI CAD. 84/A (ESKİ SGK BİNASI, Çaycuma	3207573	4142039	33	9
+Dogan Real Estate	Ordu Sk. No:2/a, Soma	2760473	3918230		9
+Dr. Aysun Doğanay	Sahil Yolu Caddesi 3, Bakırköy	2883947	4096086	6	9
+Bandirma Doga Koleji	21001. Sk. No:14, Bandırma	2794076	4034033	10	4
+Yeditepe Dogaltas ve Maden	9. Cd. No: 19, Nilüfer	2877546	4017043		4
+DoĞTes MÜHendİSlİK Ltd.ŞTİ.	İzmir Yolu Caddesi 266, Nilüfer	2892448	4021306		9
+Doğa Izgara Döner	24. Gül Sk. No:30/A, Osmangazi	2905852	4020304	1	9
+Pop Dog Caddebostan	Kiraz Çk. Sk. No: 2, Kadıköy	2906339	4096701	33	9
+Audi Doğuş Oto	İstanbul Cd. No:327, Osmangazi	2906115	4022006	33	9
+Doğancı Köy Sofrası	Doğancı Köyü İç Yolu, Bursa	2896296	4013199	1	9
+Doğancı Köy Sofrası	Doğancı Köyü Orhaneli yolu üzeri 8. Km, Nilüfer	2897720	4018296	1	9
+Denido Doğal Dondurma	Mustafa Kemal Aykurt Cd. No:7, Merkezefendi	2905598	3775058	33	9
+Skoda - Doğuş Oto	Adile Naşit Bulvarı 55, Esenyurt	2868245	4100842	33	9
+Doğtaş Exclusive Avcılar	E-5 Karayolu Üzeri, Hat Üstü Sk. 52/a, Avcılar	2871337	4099136	33	9
+Doğuş Tıp Merkezi	Ahmet Taner Kışlalı Cd. & Fatih Sok. 12/4, Avcılar	2872262	4097907	5	9
+Doğulu Müzik Mimaroba	Zümrüt 2. Sokak 28, Büyükçekmece	2853345	4101209	10	9
+Güneşli Doğa Koleji	Yalçın Koreş Cd, Bağcılar	2881430	4102372	10	9
+Doğan Çocuk Evi	899. Sk. NO:9, Bağcılar	2885451	4103649	10	4
+Çorlu Doğay Restaurant	Hürriyet Cd. No:6 D:1, Çorlu	2780464	4114335	1	9
+Ebruli Doğal Bakkal	Bahçeşehir 1. Kısım mah. ⁷Vaditepe gölevleri sitesi no : 50CC, Başakşehir	2869280	4107307	17	9
+Emsal Doğan Bakırköy	Erçetin Plaza, Yakut Sokak No/24 Kat4 Daire/20, Bakırköy	2887251	4097907	33	9
+Saraç Doğan Cami	Turgut Özal Millet Cd. No:109, Fatih	2893455	4101439	8	9
+Acıbadem Doğa Okulları	Ord. Prof. Fahrettin Kerim Gökay Caddesi 74, Üsküdar	2905677	4101595	10	9
+Doga Restaurant Kirazliyayla	Kirazliyayla mahallesi no 178 Kirazliyayla mah no 178, Çameli	2920368	3697746	1	9
+Doğuş Yayın Grubu	Ahi Evran Caddesi 4, Sarıyer	2902147	4111475		9
+Sarıyer Doğa Koleji	Sarıyer	2904764	4118932	10	4
+Ufka Doğru Derneği	Nuri Paşa Cd. No:76/B, Sarıyer	2905423	4112316	9	9
+Dogal Isitme Cihazlari	495. Sk. No:15, Merkezefendi	2908177	3778180	6	4
+Doğa Kasabı ve Besicilik	Akşemsettin Cd. No:17/:A, Selçuklu	3247158	3790660	33	9
+Dogan Driving Course	Yenişehir Mah.istiklal cad gurup apt. No:91 Merkez Gurup Ap, İstiklal, Haliliye	3880708	3716912	10	9
+Doğanhisar Devlet Hastanesi	Hastane Cd, Doğanhisar	3168498	3814186	5	9
+marina pizza doğukışla	Tabduk Emre Mah.Şht.Hakan Yılmaz Cad.No:31/A, Karaman	3324351	3717257	1	9
+Dogan cream Kadayif	Bakımyurdu Cd. 105/A, Seyhan	3531440	3698737	33	9
+Doğan Gökay Türkmenbaşı	Pınar Mah. 74111. Sok. No:12 Smart Life Apartmanı Zemin Kat (Burger, Seyhan	3528506	3701954	33	9
+Doğa Koruma Merkezi	1594. Sk. No: 3, Çankaya	3279567	3988963		4
+Kayseri Doğu Terminali	Doğu Terminali, Kocasinan	3554171	3874586	30	9
+Gülhan Doğan Huzurevi	No:, Turan Güneş Blv. No:63, Çankaya	3285851	3986532	28	9
+Emsal Doğan Ankara	Attar Sk. No 9 D:7, Çankaya	3286635	3989735	33	9
+Doga Residence Hotel	Ataç-1 Sk. No:11, Çankaya	3285809	3992509	4	9
+Doğan Royal Otel	Sağlık 1 Sokağı No:29, Çankaya	3285840	3992582	4	9
+Doğakent Spor Merkezi	Doğukent Cd. No:326, Mamak	3293663	3989900	24	9
+Doğu Saraçoğlu Boya	Ereğli Cd. No:5/C-D, Altındağ	3290529	3995831	33	9
+Doğa Camping karavan	Göllüce Köyü İç Yolu, İznik	2957894	4038314	2	9
+Doğa Camping karavan	Göllüce Köyü İç Yolu, İznik	2959320	4038248	2	9
+Jack's Dog Cafe	uğur apartmanı, Kitapçı Sk. no:3/B, Kadıköy	2908405	4096012	33	9
+Dr. Soner Doğanyılmaz	Küçükbakkalköy Soylu İş Merkezi Cengizhan Sokak no:3 D:Kat 1 D, D:3, Ataşehir	2910937	4097940		9
+Scania - Doğuş Otomotiv	Sakarya Caddesi 14, Gebze	2949753	4080524	33	9
+Oz Dogal Firin	Cumhuriyet Cd. No:30, Beykoz	2909719	4109491	33	9
+Bayramoglu Doga Park	Fatih Sultan Mehmet Caddesi 188, Darıca	2936283	4078831	1	9
+Doğa Grill House	Çizgi Sokak 66, Silivri	2922635	4092806	1	9
+Kadıköy Alüminyum Doğrama	Şerifali Mahallesi Yunus Sokak No: 17, Ümraniye	2914761	4100469		9
+Beykoz Doğal Fide	Mahmut Şevket Paşa Cd. No:22, İstanbul	2919048	4115570		9
+Emsal Doğan Çekmeköy	Merkez mahallesi Oğuzhan caddesi No:3 Doğa İş Merkezi Kat:3 Daire:8, Çekmeköy	2917499	4103508	33	9
+Koray Doğan Akademi	Uğur Mumcu Mahalle Muhtarlığı, Şeyh Şamil Caddesi 23, Kartal	2921378	4093116	10	9
+Dogan Is Makinalari	Yakacık Cad. No:19, Sancaktepe	2920553	4096215		9
+Doga Koleji Sancaktepe	Güzelbahçe Sokak 1, Sancaktepe	2922639	4098872	11	9
+Doğancılı Camping Şile	Çiğtanesi sokak No:6/1, Şile	2943672	4119653		9
+Dog Sports İstanbul	Satmazlı Mah. Aydın Cad. No: 63 Eski İstanbul Şile Yolu	2952109	4112418	33	9
+Sizmari Doğa Evleri	Candarlı Köyü İç Yolu No:72, Bursa	2983115	4053520	4	9
+Abant Doğa Köşkü	Abant Yolu Üzeri 12.km Mehel Köyü Mevkii No:58, 14030 Merkez, Bolu	3137912	4065225	4	9
+Doğa Country Club	Adapazarı - Akyazı yolu üzeri - D, 100 Karayolu	3053905	4075283	1	9
+Doğa Park Cafe	Doğa Parkı, Hamidiye Mahallesi, Şahinbey Caddesi, İç yolu, Çekmeköy	2919428	4102775	2	9
+Çorum Doğa Koleji	Söğütlüevler Cd. No:4, Çorum	3494497	4056283	10	9
+DoĞRamacİ Hotel CİTy	100. Yıl Cd. No:12, Tosya	3403924	4101551	4	9
+Yeşil Doğa Anaokulu	Saraçlar Mahallesi, Doğa Sokak, Doğakent Sitesi P Blok AVM, Kastamonu	3376998	4135329	10	9
+Hatay Doğuş Okulları	Aşağı Okçular Köy Yolu, 31160 Aşağıokçular, Defne, Türkiye	3613923	3617815	10	9
+Kuafor Dogan Basilgan	Şeyh Adil Cd. No:60/B, Dulkadiroğlu	3693269	3757827	33	9
+Celal Doğan Parkı	Gazi Ali Düşün Cd. No:14, Şehitkamil	3735056	3707710	20	9
+Doğan Dondurma Kadayıf	216. Nolu cadde no30/B, Şahinbey	3732298	3703176	33	9
+Taylan Doğan Koleji	68002. Cd. no 19, Şehitkamil	3732260	3709430	10	4
+Güven Metal Doğrama	42053. Cd, Şehitkamil	3736537	3708323		4
+Doğuş Auto 27	Şahinbey Oto Galericiler Sitesi Mavikent Mah 135 Nolu Cadde No: D, D:4	3737938	3699748	33	9
+Giresun Doğa Koleji	Giresun	3844751	4091144	10	4
+Doğal Dükkan - Tirebolu	Plaj Sk. No:8, Tirebolu	3880592	4100273	1	9
+Doğubayazıt Balık Evi	İsa Geçit Cd. No:31, Doğubayazıt	4408036	3954618	1	9
+Doğa Kır Lokantası Keşan	Bahçeköy köyü no : 7, Keşan	2667463	4078476	1	9
+Doğuş Yapı Market Marmaris	507. Sokak 1, Marmaris	2825407	3685787	33	9
+Doğal Anne Eli Kaş	Pınarbaşı Mah. Kartın Küme Evleri No:20Kaş, Antalya	2969456	3623639	1	9
+Doğtaş Exclusive Mersin - Anamur	Alparslan Türkeş Blv. No:113/1, Anamur	3284286	3607743	33	9
+Doğan Emlak & Gayrimenkul Danişmanliği	Bilgi Sk, Mut	3343931	3664471		9
+Izmir Dogal Yasam Parkı	Ahmet Piriştina Cad, İzmir	2695865	3848977		9
+Sehit Dogan Sakarya Ortaokulu	752. Sk, Menderes	2714550	3826759	10	4
+Izmir Doganlar Akademi Koleji	1534. Sk. No:2, Bornova	2724912	3845163	10	4
+Doga Güzellik ve Epilasyon Salonu	Menderes Blv. no:113/5, Bodrum	2765660	3711090	33	9
+BOSCH Doğanlar Day.Tük Malları Ltd Şti.	PEKER MAH. İBRAHİM GÖKÇEN BULVARI YARHASANLAR CAMİİ KARŞISI, Şehzadeler	2742751	3861614		9
+Sehit Dogan Sevinc Ortaokulu	Gazi Sk. No:15, Osmangazi	2906216	4020399	10	9
+Axa Sigorta-Doğancan Sigorta	Sanayi Cd. no 79, Nilüfer	2899645	4022022		9
+Doğan Cüceloğlu Fen Lisesi	Halkalı Stadı, 4. Cd, Küçükçekmece	2877421	4105316	10	9
+Florya Doga School Campus	İnönü Cd. No: 50, Küçükçekmece	2879783	4099068	10	9
+Doğa Koleji Başakşehir Kampüsü	Süleyman Demirel Bulvarı Organize Sanayi Bölgesi Demirciler Sanayi, Başakşehir	2880807	4106554	10	9
+Hasan Doğan Spor Kompleksi	Kemal Sunal Cad, Bahçelievler	2884827	4101890	24	9
+Hasan Doğan Spor Kompleksi	Karlıktepe Mahallesi İBB Hasan Doğan Spor Kompleksi, Kartal	2918983	4089206	24	9
+Doğa Okulları Lüleburgaz Kampüsü	Hükümet Caddesi 10, Lüleburgaz	2737475	4139114	10	9
+DoĞRu TercİH SİGorta AcentelİĞİ	Kızıltoprak İstasyon Cd. No:26, Kadıköy	2904585	4098366		9
+Doğu Karadeniz Pide Sarayı	Hasdal Cd. No:23, Kağıthane	2896844	4109263	1	9
+Dogu Karadeniz Pide Sarayi	Şair Nedim Cd. 50/A, Beşiktaş	2900055	4104458	1	9
+Beylerbeyi Doğa Balık Restaurant	Yalıboyu Caddesi 30, Üsküdar	2904907	4104705	1	9
+Doğa Sigorta Genel Müdürlük	Büyükdere Caddesi 243, Sarıyer	2902328	4111096		9
+Doğan Yatağanlı Unlu Mamulleri	Ebu Suud Efendi Cd. 18/A, Meram	3247188	3786219	33	9
+Doğan Yatağanlı Unlu Mamulleri	Gümüşören Sk. No:21, Selçuklu	3248354	3789740	33	9
+Çamlık Doğa Restaurant&Cafe	Denizli Caddesi 50, 20700, İsmailler, Çal/Denizli, Türkiye	2939033	3808056	2	9
+Doğan Src ve Psikoteknik Merkezi	Taşköprü Caddesi 30B, Odunpazarı	3050454	3976942	10	9
+Hacı Hulusi Doğruyol Camii	Sarper Cad, Odunpazarı	3053563	3977100	9	9
+Doğal Yeşil Fırın Pasta	Abidin Dino Blv, Seyhan	3526041	3702563	33	9
+Özel Çukurova Doğuş Anaokulu	82059. Sk. No:10, Çukurova	3529250	3705886	10	4
+Doğa Koleji Ankara Çukurambar	Çiğdem Mah, 1550. Cd. No: 4, Çankaya	3280645	3988342	10	9
+Safran Doğal Yaşam Köyü	Safran Köyü Yolu No:25/1, Yalova	2925954	4060645	4	9
+Doğuş Kasap Steak House	Çiftlik Mh Atatürk Cd, Gonca Sk. No:1, Çiftlikköy	2932315	4066353	1	9
+İnegöl Belediyesi Doğu Garaji	Ankara Caddesi 23, İnegöl	2951881	4007915	30	9
+Op. Dr. Ahmet Dogan	Sıraevler Sokağı no:1, Ataşehir	2911717	4098354	6	9
+Doğal Dükkan Cafe Restaurant	Kavacık Mah. Mehmet Ali Birand Cad, Orhan Veli Kanık Parkı NO:47, Beykoz	2908409	4109292	1	9
+Kurtköy Oxford Doğa Koleji	Yahya Kemal Beyatlı Caddesi 26, Pendik	2928419	4092876	10	9
+Doga Restaurant Mahmutsevketpasa Koyu	Zerzevatçı Köyü, Beykoz	2917451	4114467	1	9
+Daxom Doğalgazlı Hermetik Şofben	Marmara Caddesi 74, Ümraniye	2909693	4101711		9
+Bolelli Doğa Park Evleri	Şahinbey Cad Çekmeköy	2919515	4102358	4	9
+Doga Tatil Koyu Sile	Ağva Caddesi 2, Şile	2962784	4115409	4	9
+Sopeli Doğal Yaşam Köyü	Dereiçi Caddesi 61, Sapanca	3021622	4066125	1	9
+Yayla Mocamp Doğa Evi	Ankara Caddesi 108, Kartal	3243362	4063364		9
+Doğal Yaşam Spor Merkezi	Gün Sazak Cd. No:161, 06290, Keçiören	3285342	4000035	24	9
+Büşra DOĞAN Güzellik Merkezi	787 Nolu Sokak, Adapazarı	3039401	4077679	33	9
+Taç Tarim Doğal Park	Düzce	3107338	4076937	20	4
+Kdz Ereğli Doğa Koleji	Akmanoğlu Raşit Sk. No:94 D:1, Ereğli	3144755	4126855	10	9
+Doga Okullari Osmaniye Kampusu	45039. No:, 3015. Sk, Osmaniye	3622980	3704633	10	4
+Doğankent Kız Öğrenci Yurdu	İsmet İnönü Cd. No : 50, Atakum	3624928	4134015	4	9
+Mrş Maraş Paça Doğukent	Vezir Hoca Bulvarı 66/b, Dulkadiroğlu	3696968	3758169	1	9
+Naime Durdu Doğmuş Anaokulu	Mehmet Bedir İncetahtacı Sk. No:12 D:16, Şahinbey	3736747	3705978	10	9
+Doganbey Konagi Butik Otel	6003 Nolu Sk. No:34, Şahinbey	3737663	3705970	4	9
+Salıcı Kadın Doğum Kliniği	5085. Sokak 13G, Kahta	3860541	3779732	6	9
+Doğru Karar Eğitim Kurumları	Atatürk Bv no:255, Adıyaman	3827497	3776377	10	9
+Özel Şanlı Doğuş Ortaokulu	Atakent Mah 6059. Sk, Orman Yolu Cd. No:7, Şanlıurfa	3879719	3723183	10	9
+Ozel Dogu Anadolu Hastanesi	Malatya Cd. No:103, Elazığ	3915710	3865653	5	9
+Doğa harikası Alabalık tesisi	Erfelek Tatlıca Şelalesi Üzeri, Ayancık	3477544	4184824	33	9
+Doğankaya Hazal Süper Market	Doğankaya/Düzköy/Trabzon	3935362	4085363	17	9
+Doğa Pestil Köme Merkez	Atatürk Cd. PTT Karşısı No:27/C, Gümüşhane	3948206	4045895	33	9
+Doğu Karadeniz Kalkınma Ajansı	Nemlioğlu Sokak 3, Ortahisar	3973088	4100283		9
+Trabzon Dogu Karadeniz Yurdu	Trabzon	3977255	4098858	4	9
+Doga Kreş ve Gündüz Bakım Evi	Ufuk Sk. no:14, Çanakkale	2640144	4010281	10	9
+Kapıkule Döğme Hotel ve Dinlenme Tesisleri	kapikule yolu uzeri londra camping tesisleri, Edirne	2636926	4171385	4	9
+Yörükbeyi Kardeşler Doğal Köy Kahvaltısı	Karabel Sokak No:43/3, Seydikemer	2950395	3680639	1	9
+Doğan Kaymaklı Kadayıf Antalya Konyaaltı	350. Sokak 15, Konyaaltı	3062408	3686395	33	9
+Ozel Doga Denizcilik ve Gemiadamlari Kursu	4706. Sk. No:19, Akdeniz	3462808	3679807	10	4
+Manavgat Yaşam Hastanesi Kadın Doğum	Kavaklı Mah, Manavgat	3142258	3679142	6	9
+Yangın Ve Doğal Afet Eğitim Merkezi	Şehit Er Mehmet Çadırcı Caddesi 50, Buca	2719153	3840565		9
+Doğru Cevap Özel Öğretim Kursu	İkiz Çeşme Sk. No:75 D:59, Menemen	2707024	3860721	11	9
+Dogan Opel Chevrolet Yedek Parca	8780/23 Sokak, Ata Sanayi Sitesi No27, Çiğli	2704681	3850188	33	9
+Doğan Yapı İnşaat ve Emlak Dekorasyon	Cumhuriyet mah. Vatan cad. Gökdağ sok. No:135/A, Vatan Cd. No:124, Kapaklı	2798703	4133736		9
+Fatih Kadınlar Pazarı-Doğal Gıda	İtfaiye Caddesi 19B, Fatih	2895481	4101721	33	9
+Aris Ezgi Doğan Kadıköy VIP	Bestekar Dilhayat Sokak 1, Kadıköy	2902843	4099052	33	9
+Doğa Koleji Şişli Bomonti Kampüsü	Kazım Orbay Cd. No: 21, Şişli	2898285	4105799	10	9
+Doğan Kardeşler Börek ve Pide Salonu	Mezarlık Sk. No:16, Sarıyer	2899882	4111552	33	9
+Özel Nilgün Doğay Anadolu Lisesi	No:13, Kore Şehitleri Cd, Şişli	2901411	4107126	10	9
+Dogan Demircioglu Emsan Ilkogretim Okulu	"İncilipınar Cad,, Denizli Merkez", Pamukkale	2908718	3775318	10	9
+Ahmet Melih Dogan Anadolu Lisesi	3997. Sk. No:16, Isparta	3056886	3777621	10	4
+Doğan Soyiç Erkek Öğrenci Yurdu	Zübeyde Hanım Blv No:13, Tepebaşı	3051570	3978149	4	9
+Şehit Selçuk Doğan İlkokulu ve Ortaokulu	Aşağı Dinek - Köprü Köyleri kavşağı, Sarkikaraagac	3145950	3807849	10	9
+Doğuş pastanesi gokmeydan ulus şube	Ulus Cd. No:68, Odunpazarı	3054362	3976920	33	9
+Doğuş Özel Eğitim ve Rehabilitasyon Merkezi	7447. Sokak, Aksaray	3398349	3840426	10	9
+New Jersey Coffee House - Doğukent	Sultan Fatih Cd. No:153 Kapı: 30K, Mamak	3293467	3989153	2	9
+Abhaz Kafe Inegol Dogu Garajı	Ankara Caddesi 42, İnegöl	2951884	4007920		9
+Pendik Doğru Cevap Anadolu Lisesi	Mukaddime Sokak 3, Pendik	2922801	4088121	10	9
+DoguDent Agiz ve Dis Sagligi Poliklinigi	23 Nisan Cd. No:7, Ümraniye	2911680	4102081	6	9
+Şehit Adil Doğan İlköğretim Okulu	Sedef Çk. No:29, Beykoz	2908909	4115117	10	9
+Michelin - Doğanlar Group Otomotiv Euromaster	96/1 Osmangazi Mah, Kuştepe Cad No:, Kocaeli	2936878	4079360	28	9
+Polonez City Doğa ve Yaşam Alanı	Beykoz Cd	2918303	4110616	1	9
+Doğapark Yiğitler Pide Cafe & Restaurant	çukurçayır mahallesi ipekyolu caddesi, yağcıoğlu sokak no.6, Ortahisar	3973437	4098256	1	9
+Ozel DogaicI Ozel Egitim ve Rehabilitasyon Merkezi	Fatih Mahallesi Yekta Sokak No:8 Ambardere Mevkii, Çerkezköy	2803171	4128344	10	9
+Doğulu Müzik Bale Eğitim Kurumları Beylikdüzü	Çiftlik Cd. Adakent Villaları No:58-59, Beylikdüzü	2864591	4099706		9
+Aris Ezgi Dogan Konya Guzellik Merkezi	Sivaslı Ali Kemal Cd. No:3 D:A, Meram	3245909	3786660	33	9
+Visneli Dogal Kahvalti Restoran ve Keyif Bahcesi	2.gökdemir sk no 9/a, Uşak	2939703	3864135	1	9
+Özel Doğuş Koleji - Anaokul - İlkokul - Ortaokul	Bağlıca Mahallesi Mermeroğlu Caddesi, Necibe Hanım Sk. No:1, Etimesgut	3264687	3989364	10	9
+Doğal Park-2 / Sakıp Sabancı Parkı	100. Yıl Mahallesi Çukurova	3524995	3705238	20	9
+Botas Dogal Gaz Isletmeleri Bolge Mudurlugu	Eskişehir Yol 25 Km Yapracık Mevkii, Etimesgut	3258975	3984594		9
+Doğan Buyruk Tarım Makineleri Otomotiv Petrol	Güldiken Mahallesi Ortaköy Caddesi No:82 Merkez Kırşehir	3416170	3908640	14	9
+Fsm Mühendislik Doğalgaz Mak.İnş.Isı Sis.San. ve Tic.Ltd.Şti	Merkez Sk. No:20/A, Sancaktepe	2922621	4098502		9
+Serife Baci Ogretmenevi Doga Kultur Koyu	Budamis Mah, Kastamonu	3376606	4131627	1	9
+Gaziantep Doğa Koleji Muhammed Ağanın Yeri	Şehitkamil	3731946	3706442		4
+Zonguldak Kadın Doğum ve Çocuk Sağlığı Hastanesi	Değirmenbaşı Sk. No:145, Zonguldak	3181148	4146008	5	9
+Büyük Doğu Bay-Bayan Spor Merkezi	Döner Sk. No:6/B, Elazığ	3921606	3867681	24	9
+Elazığ Doğa Koleji Güvenli Yaşam Kulübü	malatya yolu, Elazığ	3913354	3864867	10	9
+Diyarbakir Kadın Hastalıkları Doğum ve Çocuk Hastanesi	Diyarbakır-Şanlıurfa Yolu, Kayapınar	4015563	3792220	5	9
+Erciş Doğru Cevap Özel Öğretim Kursu	Ebubekir Çiftçi Blv, Erciş	4335793	3902973	10	9
+Oz Yildirim Kardeşler Plastik Dograma Isi Cam	Sanayi Sitesi 20. Sk, Edirne	2657918	4166069	33	9
+Doç. Dr. Ayla Üçkuyu -Kadın Doğum Uzmanı	Atatürk Blv. 167 / 7, Konyaaltı	3063378	3686486		9
+Op. Dr. İpek Demir, Kadın Hastalıkları ve Doğum	Gazi Mah. Önder Cad. 13-1, No:5 Daire:202, Önder Cd. No: 5, Gaziemir	2712714	3832148		9
+Op Dr Mehmet Pehlivan Kadın Hastalıkları ve Doğum	Kervan Yolu no280, Turgutlu	2769720	3849177		9
+Özgen Berkol Doğan Eğitim Kültür ve Dayanışma Derneği	Safa Sk. No:20, Kadıköy	2903087	4098407		9
+Prof. Dr. Osman Balcı Kadın Doğum Muayenehanesi	Enntepe Mall Office, Ali Ulvi Kurucu Cd. B Blok Kat 10 No:117/1002, Karatay	3250069	3788724		9
+Şehit Fazıl Doğruöz Mesleki ve Teknik Anadolu Lisesi	Sanayi Bulvarı No:41, Niğde	3470679	3797041	10	9
+Op. Dr. Selen Ecemiş Kadın Hastalıkları ve Doğum	Çukurambar Mah. 1480 Sk. Besa Kule A Blok Kat:11 No:A/41, Çankaya	3280329	3990903		9
+Dr. Jade Gurel Kadın Hastalıkları ve Doğum Uzmanı	Muhsin Yazıcıoğlu Cd. No:8/27, Çankaya	3280634	3990738	6	9
+Kadın Dogum ve Cocuk Hastalıkları Ek Hizmet Binası	İbn-i Sina Caddesi 16, Altınordu	3788359	4097752	5	9
+Bafra Yeniden Dogus Ozel Egitim Ve Rehabilitasyon Merkezi	Cevher Çk. No:3, Bafra	3591933	4156240		9
+Op. Dr. Zehra İnce Kadın Hastalıkları ve Doğum Kliniği	Kültür Mah, Plevne Blv. Beşerler Apt No:1 K:2 D:3, Konak	2714072	3843482		9
+Ozel Corlu Doga Dent Agiz Ve Dis Sagligi Poliklinigi	Çetin Emeç Blv. No:124 D:126A, Çorlu	2782957	4114885	6	9
+Kayasu Doğalgaz Baca Sistemleri ve Modüler Su Deposu İmalatı	10670. Sokak, Karatay	3254472	3789959		9
+Dr. Ali Kemal Belviranlı Kadın Doğum ve Çocuk Hastanesi	Yeni İstanbul Cd. No:30, Selçuklu	3250095	3791078		9
+Prof. Dr. Ahmet Cantuğ Çalışkan Kadın Hastalıkları ve Doğum Uzmanı	Büyükdere Mahallesi Ertuna Sokak İçev Apartmanı, no:13 / 5-6, Odunpazarı	3049208	3975602		9
+Op. Dr. Bulent Kahraman Tup Bebek ve Kadin Dogum Poliklinigi	Ayıntaplı Mehmet Bey Cd. No:24, Şehitkamil	3734327	3706936		9
+Dr. Deniz Güleryüz Çakmak Bursa Tüp Bebek ve Kadın Doğum Uzmanı	Bulvar Kasabı, Tuna Caddesi 169, Nilüfer	2897901	4022373	6	9
+Op. Dr. Alİ ÖNer ErdoĞDu Kadin Hastaliklari TÜP Bebek Ve DoĞUm Uzmani	Çamlı Apartmanı, 1389. Sk. NO:1/A, Konak	2714188	3843237	6	9
+DOĞTAŞ	Muğla Bulvarı 114, Efeler	2783851	3781367	33	9
+Dogtas	İzmit Yalova Yolu No:18, Çiftlikköy	2931215	4066201	33	9
+Dogtas	Ankara Cd No:29, Sancaktepe	2920894	4101173	33	9
+Dogtas	Çark Cd. No:120, Serdivan	3038277	4077483	33	9
+Dogtas	Samsun Cad, Samsun Sinop Yolu No:42-44, Bafra	3589894	4155893	33	9
+Doğa	Osmanağa Rıhtım Caddesi, Başçavuş Sk. No:1/B, Kadıköy	2902498	4099207	1	9
+Doğan	Deniz Sitesi, Selçuklu	3248791	3788483	33	9
+Dogtasexclusiveeskisehir	Bademliyol Sokak 25, Tepebaşı	3045684	3979372	33	9
+Hotel Doga	2032. Sk. No:17, Çeşme	2630726	3831993	4	4
+Doğa Çiçekçilik	Kayın Sk. no:1, Adapazarı	3039731	4077840	33	9
+Doğa Restaurant	merkez sok no:22, Dalaman	2883444	3678581	1	9
+Doğa Restaurant	Çaykara	4029093	4062004	1	4
+Doğan Apartmanı	Serdar-ı Ekrem Cd. No:31, Beyoğlu	2897585	4102734	32	9
+Doğan Sitesi	Prof. Dr. Erdal İnönü Cd. 47-1, Nilüfer	2890768	4022789		9
+Doğtaş Exclusive	Belek Cd. 18 A, Serik	3108219	3691236	33	9
+Doğtaş Exclusive	Süleyman Demirel Blv, Başakşehir	2880307	4106450	33	9
+Doğtaş Exclusive	Cedit, 321. Sk. 135/A, Karaman	3322418	3717509	33	9
+Dogtas Exclusive	Rauf Denktaş Cd. No:42, Kastamonu	3378590	4139841	33	9
+Dogan Cicekcilik	Çekirdek Apt, Bahabey Cd. No:43/b, Çorum	3496666	4054753	33	9
+Doğan Market	İzmir Blv. no:125/B, Efeler	2782738	3784327	18	9
+Doğan Market	Çarşamba	3670833	4119960	17	4
+Doğan Petshop	2 Şahin Sk No:6, Küçükçekmece	2880420	4105301	33	9
+Doga koleji	İstanbul, Üsküdar	2901889	4101204	10	9
+Doğusoy Metal	Çiftlikköy 21, Havza	2913992	3662548	33	9
+Doğrusöyler Mobilya	Atatürk Cd. no:313/1, Döşemealtı	3059714	3699858	33	9
+Doga Eczanesi	Anadolu Cd. No:9 D:A, Selçuklu	3245877	3790445	7	9
+Adres DoĞAlgaz	795. Sk. No:32/B, Muratpaşa	3070954	3690613		4
+Doğan Mobilya	Yeldeğirmeni Sk. No: 41, Çorlu	2780628	4116060	33	9
+Doğa Pansiyon	Çınarcık	2907141	4064378	4	4
+DOĞAM Çiçekçilik	Mithat Paşa Caddesi 1, Urla	2713159	3832609	33	9
+Doğaç Emlak	Sema Apartman, İnönü Cd. No:364/A, Karabağlar	2710003	3840178		9
+Doğanay Iletişim	kabak apt, Kurtuluş Cd. D:16A, Didim	2726734	3737596	33	9
+Doga Sitesi	Eymir Mah, Gölbaşı	3284340	3979601		9
+Dogus Cay	Karakan Apt, Cumhuriyet Cd. No:5 No:5, Rize	4052276	4102473	2	9
+Dogan Fotografcilik	Cumhuriyet Cd, Sorgun	3518654	3981018		9
+Akınoğlu Doğaltaş	Gençlik Caddesi 26, İncirliova	2771529	3785276		9
+Doğuş Hastanesi	151. Sokak 41B, Akhisar	2783069	3891378	5	9
+Aksa Dogalgaz	İnönü Caddesi 169A, Giresun	3836681	4090644		9
+Melekler ve Doga	E. Bursa Asfaltı Cd, Mudanya	2890786	4034880	10	9
+Doğanköy İlkokulu	Doğanköy Köyü Doğanköy İç Yolu Pk:16940 Nilüfer/bursa	2892602	4025705	10	9
+Doğru Cam	3180 Sokak No:4, Merkezefendi	2904619	3784345		9
+Doğan Cafe	Kumlu Sk, Yenişehir	4023874	3792321	2	9
+Doga Hospital	Doğan Araslı Bulvarı 4, Esenyurt	2869641	4101283	5	9
+Doğal Köyüm	Sayacı, Çadırcılar Çeşmesi Sokak 10A, Fatih	2862852	4100814	33	9
+Doğa Gayrimenkul	No:, Ali Rıza Tekemen Cd. No:8, Bolu	3160017	4072887		9
+Doğu Elektrik	Demir Caddesi 1, Karatay	3253916	3792287		9
+Doğubank iletişim	Marmara Cd, Güngören	2887350	4101001	33	9
+Doğu Karadeniz	Doğu Karadeniz Trabzon Araklı	2886920	4101655	1	9
+Berr Doğal	Misvak Sokak 16B, Fatih	2894974	4102180	33	9
+Doğuş Otomotiv	Anadolu Caddesi 22, Çayırova	2939550	4086642	27	9
+Doğu Pazarı	Fatih Sultan Cd. Mısır Çarşısı No:21 D:21	2897083	4101670	17	9
+Dogan Koleji	Uzun Sokak, Ortaköy	3405997	3872708	10	9
+Doğatepe Parkı	Hisarüstü Nispetiye Cad, Rumelihisarı, Sarıyer, İstanbul	2904930	4108647	20	9
+Doğan Yatağanlı	Veysel Karani Cd. No:6 D:n, Selçuklu	3252353	3795037	33	9
+Batuhan Doğan	Ferhuniye Mh.Ahmet Hilmi Nalçacı Caddesi, Nalçacı caddesi No:18/B, Selçuklu	3248814	3787894	33	9
+Doğan simit	Esenlerli Sk. No:19, Meram	3249903	3787018	33	9
+Doğuş konakları	Gündüzköy Sk. No:6, Karatay	3251757	3786565		9
+Dogtas Konya	A.Hilmi, Ahmet Hilmi Nalçacı Cd. No: 76/1, Selçuklu	3249429	3788668	33	9
+DOĞAN Ticaret LTD. ŞTİ.	İbo Osman Caddesi 145, Seyhan	3531371	3702126	17	9
+Doğanay Avm	İstasyon Cd. No:81, Ceyhan	3581240	3702409	33	9
+Doğankent Belediyesi	8f2d11a040d8b0b, Sorgun	3542569	3968343		4
+Doğa Garden	Küçüksu Cd. No:263, Ümraniye	2911823	4105447	1	9
+Doga Huzurevi	Manolya Sokak 1, Kartal	2916889	4090471	6	9

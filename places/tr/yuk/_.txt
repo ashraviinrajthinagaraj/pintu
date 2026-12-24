@@ -1,0 +1,401 @@
+#3_66_83 3_55_76 3_65_82 3_56_74 3_55_80 3_53_80 3_58_77 3_68_83 3_70_83 3_52_76 3_59_76 3_53_77 3_53_76 3_52_80 3_65_76 3_54_76 3_58_80 3_61_75 3_61_77 3_69_77 3_55_75 3_63_82 3_61_73 3_60_79 3_79_81 3_65_79 3_65_72 3_64_72 3_73_82 3_51_80 3_53_79 3_52_79 3_52_81 3_53_81 3_53_83 3_53_82 3_56_73 3_55_73 3_57_73 3_59_73 3_59_72 3_67_76 3_74_73 3_75_81 3_55_79 3_58_73 3_67_81 3_60_75 3_60_72 3_58_74 3_62_73 3_63_73 3_64_73 3_66_73 3_65_73 3_88_75 3_66_72 3_67_72 3_68_72 3_68_73 3_56_80 3_69_73 3_64_82 3_81_82 3_57_76 3_54_82 3_54_75 3_79_78 3_54_74 3_54_73 3_76_73 3_56_75 3_71_73 3_60_81 3_55_74 3_54_77 3_55_81 3_57_82 3_78_77 3_70_82 3_53_78 3_54_78 3_54_79 3_54_80 3_73_75 3_64_79 3_65_80 3_54_81 3_58_81 3_57_81 3_70_74 3_73_80 3_70_77 3_55_77 3_55_78 3_63_81 3_79_80 3_56_79 3_66_74 3_72_80 3_79_82 3_56_76 3_57_77 3_56_77 3_57_78 3_58_78 3_56_78 3_57_80 3_57_79 3_57_75 3_57_74 3_59_81 3_82_77 3_63_74 3_65_75 3_61_79 3_62_76 3_58_75 3_70_73 3_55_82 3_64_75 3_68_81 3_72_74 3_55_83 3_56_82 3_54_83 3_73_74 3_58_82 3_72_73 3_59_74 3_59_75 3_60_74 3_61_74 3_63_75 3_64_74 3_58_76 3_60_76 3_85_81 3_59_78 3_59_77 3_60_78 3_59_79 3_58_79 3_61_76 3_62_77 3_61_78 3_62_78 3_63_78 3_63_77 3_63_76 3_64_76 3_59_80 3_60_77 3_64_78 3_65_74 3_68_74 3_69_74 3_74_74 3_67_75 3_65_77 3_66_76 3_80_75 3_68_76 3_69_76 3_68_75 3_69_75 3_77_74 3_70_76 3_71_77 3_71_76 3_71_74 3_67_77 3_68_78 3_66_78 3_65_78 3_67_79 3_67_78 3_68_79 3_70_79 3_70_78 3_62_82 3_69_78 3_71_78 3_66_79 3_69_79 3_62_81 3_60_80 3_62_80 3_61_80 3_61_81 3_63_80 3_64_81 3_64_80 3_66_80 3_68_80 3_69_80 3_69_81 3_71_81 3_71_80 3_60_82 3_61_82 3_74_82 3_65_81 3_66_82 3_68_82 3_69_82 3_67_82 3_71_72 3_72_72 3_72_71 3_70_81 3_73_72 3_73_73 3_71_79 3_72_82 3_72_81 3_72_77 3_72_76 3_72_78 3_73_81 3_73_76 3_71_83 3_72_83 3_73_79 3_74_76 3_74_79 3_74_81 3_74_80 3_74_77 3_64_83 3_65_83 3_75_73 3_75_74 3_75_75 3_74_78 3_75_77 3_76_78 3_76_76 3_75_76 3_77_79 3_77_75 3_78_75 3_79_74 3_80_73 3_78_73 3_78_74 3_81_74 3_77_77 3_77_78 3_78_79 3_79_79 3_79_77 3_81_75 3_82_75 3_75_80 3_76_81 3_67_83 3_69_83 3_70_84 3_81_76 3_80_77 3_81_77 3_81_78 3_82_76 3_77_81 3_78_81 3_78_80 3_77_82 3_80_81 3_78_82 3_80_79 3_80_80 3_80_82 3_81_81 3_82_81 3_81_79 3_76_80 3_82_82 3_83_75 3_82_79 3_84_77 3_84_76 3_84_75 3_84_74 3_83_80 3_85_80 3_85_79 3_85_78 3_84_78 3_86_78 3_86_79 3_86_80 3_88_79 3_89_75 3_89_74 3_87_78 3_88_78 3_86_76 3_86_77 3_83_81 3_86_81 3_85_82 3_84_81 3_88_74 3_87_75 3_84_82 3_83_82 3_85_83 3_86_82
+Yüksel Balık	İskele Cd. No: 18, Bakırköy	2882204	4095716	1	9
+Yüksek Rakım	6015. Sk. No:14, Pamukkale	2908806	3774636	1	4
+Yükselen Koleji	Özal Bulvarı No:30, Pursaklar	3291424	4004118	10	9
+Didim Meslek Yüksekokulu	Didim	2737999	3740928	10	4
+İstikbal Yüksek Ticaret	Kurtuluş Mah. Bahçeli Sok. No: 2/A, Alaşehir	2852056	3836123	33	9
+Yüksel Düğün Sarayı	Atışalanı Cd. No:143 / 1, Esenler	2887534	4105076		9
+Yüksel Balık Tarabya	Tarabya Mah. Sahil Yolu, Haydar Aliyev Cd. No:208 34457, Sarıyer	2905357	4113869	1	9
+Geyve Meslek Yüksekokulu	Yüksek Okul Sokak 12, Geyve	3028933	4051166		9
+Düzce Meslek Yüksekokulu	Uzun Mustafa Cd No:13, Düzce	3114866	4084476	10	9
+Michelin - Yuke Lastik Euromaster	20 Şaşmaz San. Sitesi, Bahçekapı, 2474. Cd No:, Etimesgut	3271439	3993976	28	9
+Garanti BBVA Yukarı Acıbadem	Acıbadem Cd. No:178/A, Üsküdar	2905090	4100928	12	9
+Prof. Dr. Yüksel Totan	1071 Usta Plaza, Kızılırmak Mh, 1443. Cd. B Blok, Kat: 16, No: 120, Çankaya	3281263	3990667	6	9
+Trabzonlu Yuksel Ustanin Yeri	(Marmara Kağıt Fab. Karşısı), Bilecik	3002075	4025812	1	9
+Michelin - Yüksel Otomotiv Euromaster	D100 No: 255, Bolu	3164504	4073631	28	4
+Yükseloğulları Süt Ürünleri - Ezine Peyniri	Ali Saim Kayaalp Bulvarı 3, Ezine	2634378	3978527	33	9
+Aksaray Üniversitesi Güzelyurt Meslek Yüksekokulu	Necdet Sağlam Cd, Güzelyurt	3437055	3827773	11	9
+Sinop Üniversitesi Gerze Meslek Yüksekokulu	Sinop Üniversitesi Gerze Meslek Yüksekokulu	3518382	4180783	11	9
+Ziraat Bankası Yüksekova/Hakkari Şubesi	Yeni Mahallesi Cengız Topel Caddesi No: 2 / 1 30300 Yüksekova Hakkari	4427855	3757039	12	9
+Muğla Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu	Ulusal Egemenlik Cd. No:23, Marmaris	2827014	3685619	11	9
+Dokuz Eylül Üniversitesi Bergama Meslek Yüksekokulu	eski sümerbank dokuma fabrikası, Dokuz Eylül Üniversitesi Bergama	2719030	3910927	11	9
+Özel Erdem Yükseköğretim Kız Öğrenci Yurdu	Efsa Nur Sokak 1, Karabük	3264762	4121997	4	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+Giresun Üniversitesi Tirebolu Mehmet Bayrak Meslek Yüksekokulu	Mehmet Bayrak Meslek Yüksekokulu, Giresun Üniversitesi, Mevki, Tirebolu	3884411	4100675	11	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+Uskudar Ahmet Yuksel Ozemre Agiz ve Dis Sagligi Merkezi	Prof. Dr. Beynun Akyavaş Cd. No:94, Üsküdar	2906844	4105251	6	9
+Kocaeli Üniversitesi Hereke Asım Kocabıyık Meslek Yüksek Okulu	Hereke Asım Kocabıyık MYO, Cumhuriyet cad No:47, Körfez	2961993	4078443	10	9
+Yüksel Kuaför	1524. Sk. No:49, Çankaya	3279790	3989924	33	4
+Yükseller Market	Bursa Cd. 69/3A-B, Mustafakemalpaşa	2840649	4003845	17	9
+Yuko Ocakbaşı	Ali Kaya Mutlu Caddesi No 35CE, Yenişehir	3458150	3679959	1	9
+Yükseliş Hyundai	Anadolu Cd. No:29, Bayraklı	2717049	3845177	33	9
+Yuksel Optik	Üniversite Cd No:38 D:4, Isparta	3055272	3776182	33	9
+Yukarı Park	Dokuma Pazarı Caddesi 21, Buldan	2882681	3804667	2	9
+Yüksel Lokantası	Koca Mustafapaşa Cd. No:196, Fatih	2893202	4100402	1	9
+Yeni Yukseller	Nevşehir Ürgüp Yolu	3485281	3862592	4	9
+Yükseköğretim Kurulu	1600. Cd. No:10, Çankaya	3276049	3987676		4
+Yüklü Cam	11 Eylül Blv. NO:199, Osmangazi	2907794	4022442		9
+Galeri Yükseller	Kayışdağı Cd. NO:81, Ataşehir	2911420	4097899	33	9
+Yukarısoku İlkokulu	Karadere Cd. No:171, Bolu	3163303	4075661	10	9
+Yükselen Koleji	Güldarpı Mh. 06760 Çubuk	3301672	4017493	11	9
+Yüksekova Kaymakamlığı	Cengiz Topel Cad, Yüksekova	4428157	3757235		9
+Yabancı Diller Yüksekokulu	Selçuklu	3250772	3802756	10	4
+Yüksel Yeşil İlkokulu	6. Sk. No:5, Edirne	2658883	4165719	10	4
+Yüksel Teknoloji & İletişim	Yıldız Cd. No:45/A, Muratpaşa	3068266	3689245	33	9
+Yüksel Doğal Taş	561. Sk. No:9/B, Muratpaşa	3070210	3689473	33	4
+Husnu Yuksel Kuafor	Şevket Tokuş Cd. Hacı İnce Apt No:59 D:4, Alanya	3199589	3654714	33	9
+Yüksel Davarcı Kuyumculuk	Tarsus	3489327	3691582	33	4
+Torbalı Meslek Yüksekokulu	5562. Sokak 9, Torbalı	2736549	3818306	11	9
+Çan Meslek Yüksekokulu	Çan	2705379	4001091		4
+Yuksel Oto Elektrik	Tornacılar Cd. No:10, Dulkadiroğlu	3695634	3756254	27	9
+Milas Meslek Yüksekokulu	Muğla Sıtkı Koçman Üniversitesi Milas Yerleşkesi	2777927	3728377	11	9
+Yenipazar Meslek Yüksekokulu	Yenipazar	2820477	3782545	11	4
+YÜKsekkum GayrİMenkul İNŞAat	Aydın Alay Sk, Köyceğiz	2868900	3695722		9
+Orhaneli Meslek Yuksekokulu	Prf. Dr. Mustafa Yurtkuran Cd. No:24, Orhaneli	2899330	3990366	10	9
+Yüksel İstanbul Yenikapı	Küçük Langa Cd. No:70, Fatih	2894720	4100692	4	9
+Yüksel Uygur Restaurant	Turgut Özal Millet Cd. No:21, Fatih	2894595	4100996	1	9
+Acıpayam Meslek Yüksekokulu	İnönü Bulvarı 24, Acıpayam	2935894	3741715	11	9
+Yuke Servis - Euromaster	Atatürk Oto Sanayi Sitesi, Istanbul	2902353	4111919	28	9
+Bucak Sağlık Yüksekokulu	Oğuzhan Kampüsü, Bucak	3060444	3746171	10	9
+Emet Meslek Yüksekokulu	Dumlupınar Üniversitesi, Emet	2926804	3933716		9
+Afyon Meslek Yüksekokulu	Ahmet Nejdet Sezer Yerleşkesi, Afyonkarahisar	3054158	3881305		9
+Senirkent Meslek Yüksekokulu	Ertuğrul Dokuzoğlu Blv, Senirkent	3056086	3810678	11	9
+Adana Yükselhan Hotel	Cevat Yurdakul Caddesi 15, Seyhan	3532806	3700417	4	9
+Yüksel Elem Ocakbaşı	64019. Sk No:17/A, Seyhan	3532192	3700177	1	4
+Yüksek İhtisas Üniversitesi	1505. Cd. NO:18/A, Çankaya	3280064	3988987	6	4
+Yuksek Ihtisas Universitesi	Bağlum Blv No:1, Keçiören	3284215	4004948	10	9
+Yüksek Seçim Kurulu	Ihlamur Cd. No:4, Çankaya	3285366	3992510		9
+Yukarı Mahmutlar Cami	Kırıkkale Merkez	3364191	3987086	8	4
+Yukarı Rahman Camıi	Keşif Sk. No:6, Kartal	2918464	4090071	8	9
+Yuksel Hali Yikama	Karlıktepe mahellesi İnönü cd, Mareşal Fevzi Çakmak Sk. No:10, Kartal	2918567	4090033	33	9
+Erol Yuksel Ortaokulu	Turgut Reis, No:, Mehter Sk. No:18, Sultanbeyli	2928419	4096709	10	9
+Sapanca Meslek Yüksekokulu	İstanbuldere Cd. No:85, Sapanca	3024941	4067857	10	9
+Dr. Gulcan Yuksekal	Şht. Mehmet Karabaşoğlu Cd. No:65/3, Serdivan	3035528	4077528		9
+Yüksel Mobilya Devrek	Karaseller Sokak 9, Devrek	3195316	4121976	33	9
+Yüksel düğün salonu	Akşemsettin Caddesi 55, Kadirli	3608816	3736488		9
+Yüksel Torun Anaokulu	Mahallesi, Bekirağlar Sk. No:3, Erzin	3620314	3695498	10	9
+Akçadağ Meslek Yüksekokulu	Milli Egemenlik Caddesi 40, Akçadağ	3797980	3835869	11	9
+Beşikdüzü Meslek Yüksekokulu	Vardallı Mahallesi Aydın Dumanoğlu Bulvarı, Beşikdüzü	3924361	4104818		9
+Fatsa Meslek Yüksekokulu	Ordu Üniversitesi, Fatsa	3748587	4104468	11	9
+Dominos Pizza Yuksekova	İpekyolu Cd, Hakkari Yüksekova Yolu No:287	4427818	3757065	1	9
+Yüksekova Adalet Sarayı	Yüksekova	4427981	3757056		4
+Lapseki Meslek Yuksek Okulu	Lapseki	2664126	4031498	11	4
+Dr. Neslihan Üstün Yüksel	Metin Kasapoğlu Cd. Nermin Kıray Apt D:37/1, Muratpaşa	3072138	3686898	6	9
+Ozel Antalya Yukselis Koleji	1672. Sk. no:3, Muratpaşa	3075699	3689331	11	4
+Yukseller Kebap ve Pide Evi	Gücüoğlu Sk No:17, Alanya	3200123	3654813	1	9
+Bodrum Denizcilik Meslek Yüksekokulu	Bodrum	2735477	3703191		4
+Söke Meslek Yüksek Okulu	Hilmi Meydan Caddesi 1, Söke	2739569	3776091	11	9
+Buca Yukselis Egitim Merkezi	340. Sk. No:3, Buca	2715575	3839107	10	4
+Çine Yüksel Yalova Stadyumu	Adnan Menderes Blv, Çine	2805923	3760682	24	9
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Cd. No:93, Nilüfer	2884891	4022467	4	9
+Yuksek Rota Cocuk Kulubu	672. Sk. 1 B, Merkezefendi	2902705	3779211		4
+Çorlu Yükselen Eğitim Kurumları	Salih Omurtak Cd. no:136/1, Çorlu	2780953	4115723	10	9
+Michelin - YUKE Lastik Euromaster	NO:9 Maltepe, Yılanlı Ayazma Yolu, İstanbul	2890601	4101780	28	9
+Op. Dr. Ali Yuksel	Sırakapılar Mah.Hastane Caddesi Nur İş Merkezi, No:3 Kat:2, Merkezefendi	2908374	3778096	6	9
+Doctor Sedat Yuksel Ilkokulu	Aksay Öncel Sk No:18, Meram	3250449	3785812	10	9
+DPÜ Yabancı Diller Yüksekokulu	DPÜ Evliya Çelebi Yerleşkesi, Kütahya Tavşanlı Yolu 10. km	2989237	3947846		9
+Aksaray Polis Meslek Yüksekokulu	Aratuğ Bahçeli Ahmet davutoğlu caddesi No:142, Aksaray	3395157	3834455	10	9
+Bogazliyan Meslek Yuksek Okulu	Çandır Boğazlıyan Yolu No:86, Boğazlıyan Belediyesi	3526126	3920264	10	9
+KIRIKKALE YÜKSEK İHTİSAS HASTANESİ	bağlarbaşı mah. Hastane cad. yahşihan/kırıkkale	3348136	3986109	13	9
+Yüksel Usta Bizim Pide	Abdi İpekçi Cd, Pendik	2928135	4087275	1	9
+Karamürsel Meslek Yüksek Okulu	Kocaeli Üniversitesi, Hereke Atatürk Caddesi 31, Körfez	2955771	4068073		9
+Yukarı Kirazca İlköğretim Okulu	Adapazarı	3040301	4077794	10	4
+Merzifon Meslek Yüksek Okulu	Kolordu Sk. No:25, Merzifon	3546158	4088104	11	9
+Abdulkadir Yuksel Devlet Hastanesi	Havaalanıyolu Cd. No:302, Şahinbey	3741700	3705656	5	9
+Kırkpınar Beden Egitimi ve Spor Yuksekokulu	Balkan Yerleşkesi, Edirne	2661136	4164062	10	9
+Akdeniz Üniversitesi Yabancı Diller Yüksekokulu	Konyaaltı	3064273	3689314	11	4
+Mersin Üniversitesi Yabancı Diller Yüksekokulu	Mersin Ünv. No:30, Yenişehir	3452808	3678339	11	9
+Yüksel Jant Lastik ''rim fashion''	8780/30. Sokak 31, Çiğli	2704886	3850142	28	9
+Ali Yüksel Art Tattoo Studio	Üçkuyular Cd. no:7/c, Bodrum	2743552	3703326		9
+Uludag Universitesi Mustafakemalpasa Meslek Yuksekokulu	Cumhuriyet Caddesi No : 4 / 1, Mustafakemalpaşa	2839714	4004185	10	9
+Yukselen Oto SWM Otomobil Bayisi	Kımız Sokaği NO:16 B, Bahçelievler	2882907	4099313	33	9
+Şişli Meslek Yüksekokulu Maslak Binası	55 sk No:8, Sarıyer	2901943	4111402	11	4
+Anadolu University Porsuk Meslek Yuksekokulu	Basın Şehitleri Cd. No:152, Odunpazarı	3049008	3977304	11	9
+Yuksek Ihtisas Universitesi - Tip Fakultesi	Oğuzlar Mahallesi, 1375. Sk. No:8, Çankaya	3281572	3989992	11	9
+Yalova Universitesi Yalova Meslek Yuksekokulu	Mehmet Durmam Cad. Safran Yolu, Yalova	2926471	4064437	11	9
+Sehit Murat Yuksel Ilkogretim Okulu	Lalahatun Sk No:53, Adalar	2912771	4086938	10	9
+Yüksel - İlhan Alanyalı Fen Lisesi	Güneş Sk. No:1, Kartal	2918936	4089771	10	9
+Kocaeli Üniversitesi Yabancı Diller Yüksekokulu	İzmit	2992041	4081269	11	4
+Üsküdar Çengelköy Yükseköğrenim Kız Yurdu	Goncalar Sokak 1, Üsküdar	2907686	4105022	4	9
+Ziraat Bankası Yükseltepe/Ankara Şubesi	Sancaktepe Mahallesi 1610 Caddesi No: 6 A 06220 Keçiören Ankara	3281298	3999591	12	9
+Duzce Universitesi Colyaka Meslek Yuksekokulu	Gölyaka	3098536	4079497	10	4
+Düzce Üniversitesi Akçakoca Meslek Yüksekokulu	Akçakoca	3115640	4107249	11	4
+Karabük Üniversitesi Yabancı Diller Yüksekokulu	Yabancı Diller Yüksekokulu Demir-Çelik Yerleşkesi, Karabük	3265310	4121302	11	9
+Kastamonu Üniversitesi Tosya Meslek Yüksekokulu	H. Şht. Tğm. Y. Eracar Cd. No:9 D:9, Tosya	3406218	4100743	11	9
+Kdz Ereğli Meslek Yüksek Okulu	Hacı Eyüp Sk. 1 A, Ereğli	3148172	4126456		9
+Yüksel Grand Düğün Salonu Havza	Boyalıca mahallesi Mithatpaşa caddesi, Havza	3566209	4095700		9
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3613810	3656581	10	9
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3616443	3659211	10	9
+Gaziosmanpasa Universitesi Erbaa Meslek Yuksekokulu	Alişan Diktaş Cd. No:24, Erbaa	3657444	4067515	11	9
+Ulubey Meslek Yüksek Okulu Kantini	Ulubey	3775879	4087267	2	4
+Şiran Mustafa Beyaz Meslek Yüksekokulu	Numanağa Cd, Şiran	3913238	4019483		9
+Abdullah Kanca Meslek Yüksek Okulu	Sürmene	4020386	4092093	11	4
+Yüksekova Devlet Hastanesi Acil Servis	Yüksekova	4422731	3756823	5	4
+Onsekiz Mart Universitesi Gokceada Meslek Yuksekokulu	Gökçeada	2590730	4020260	11	4
+Serik Gülsün Süleyman Süral Meslek Yüksekokulu	Akdeniz Üniversitesi Serik Yerleşkesi	3109316	3691945		9
+Dokuz Eylül Üniversitesi İzmir Meslek Yüksekokulu	Uğur Mumcu Cd. 135. Sokak, Buca	2716685	3838808	11	9
+Ege Üniversitesi Havacılık Meslek Yüksek Okulu	1099. Sk. No:114, Gaziemir	2716698	3830144	11	4
+Uludağ Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Uludağ Üniversitesi Teknik Bilimler MYO, Nilüfer	2887718	4022540	11	9
+Kızılay Yüksek Öğrenim Kız Öğrenci Yurdu	3. Bağış Sk. No:1/1, Osmangazi	2904796	4019042	4	9
+Kırklareli Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Kırklareli Teknik Bilimler MYO İç Yolu	2719269	4172040	11	9
+Selcuk Universitesi Sosyal Bilimler Meslek Yuksekokulu	Selçuk University, Sosyal Bilimler Meslek Yüksekokulu, Selçuklu	3250806	3802279	10	9
+Yükselen Yeni Nesil Sınav ve Destek Merkezi	Kenan Evren Bulvarı, 78032. Sk. No:12, Çukurova	3530714	3703384	10	9
+Adnan Yüksel ASM Aile Sağlığı Merkezi	No:, Adnan Yüksel Caddesi No:26, Keçiören	3282937	3997769	5	9
+Özel İnci Yükseköğretim Kız Öğrenci Yurdu	Üstün Sk. No:12, Kastamonu	3377320	4142325	4	9
+Ercis Yukarı Toki Adnan Menderes Mahlesi	Yukarı Toki, Erciş	4340731	3901610		9
+İSMET TAN Yüksek öğrenim Kız öğrenci Yurdu	Hasanpaşa Sokak 25, Çanakkale	2641287	4015820	4	9
+Namık Kemal Üniversitesi Şarköy Meslek Yüksek Okulu	Şarköy	2710247	4061164	11	4
+Adnan Menderes Universitesi Kosk Meslek Yuksek Okulu	Köşk	2805277	3786219	11	4
+Namık Kemal Üniversitesi Beden Eğitimi ve Spor Yüksekokulu	Değirmenaltı Yerleşkesi Namık Kemal Mahallesi Kampüs Caddesi No.1, Süleymanpaşa	2757951	4099312		9
+Özel İBB Bayrampaşa Yükseköğrenim Kız Öğrenci Yurdu	Akpınar Cd. No:97-99, Bayrampaşa	2889840	4104102	4	9
+Emin Gülmez Meslek Yüksek Okulu Konferans Salonu	Oğuzhan Kampüsü, Bucak	3060416	3746221	11	9
+Konya Eregli Pmyo Polis Meslek Yuksek Okulu	"Yurt Sok, No: 15", Ereğli	3404219	3747153	10	9
+Haci Nazif Çelebi Yükseköğretim Erkek Öğrenci Yurdu	4230. Sk. No:4, Yüreğir	3535107	3701020	4	4
+Uludağ Üniversitesi Yenişehir İbrahim Orhan Meslek Yüksekokulu	İznik - Yenişehir Yolu No:57	2965680	4028378	10	9
+Kartal Kosuyolu Yuksek Ihtisas Egitim ve Arastirma Hastanesi	2, Denizer Caddesi, Cevizli Kavşağı, Kartal	2917191	4091529	5	9
+OmÜ YeŞİLyurt DemİR ÇElİK Meslek YÜKsek Okulu	Tekkeköy	3643441	4123975		4
+Giresun Üniversitesi, Görele Uygulamalı Bilimler Yüksek Okulu	Melahat Gürel Sokak 1, Görele	3898868	4103475	11	9
+Giresun Üniversitesi Sosyal Bilimler Meslek Yuksek Okulu	Gazi Paşa Sk, Giresun	3838924	4091491	11	9
+Muğla Sıtkı Koçman Üniversitesi Ortaca Meslek Yüksek Okulu	Ortaca	2874360	3684793	11	4
+Kutahya Ozel 19 Mayis Yuksekogretim Erkek Ogrenci Yurdu	Gazi Kemal, 2, Banka Sk. No:5, Kütahya	2997968	3941716	4	9
+İlim Yayma Cemiyeti Mevlana Celalettin Yükseköğretim Erkek Yurdu	Yeni Yapı Sk. No:3, Selçuklu	3251291	3796980	4	9
+Diyanet Akademisi İstanbul Haseki Dini Yüksek İhtisas Merkezi	Şht. Fethi Cd. No:3, Pendik	2923358	4088199	9	9
+Necmettin Erbakan Universitesi Konya Eregli Kemal Akman Meslek Yuksekokulu	Toros, Üniversite Cd. No:6, Ereğli	3405775	3746710	11	9
+Rize Recep Tayyip Erdogan Universitesi Teknik Bilimler Meslek Yuksekokulu	Rize	4051119	4101644	10	4
+Zirhli Motor Premium Yuki Voge Benda Yetkili Bayi-Yetkili Servis	ZIRHLI MOTOR, 87. Sk. No : 2 D:6A, Zeytinburnu	2891549	4099868	33	9
+Yüksektepe	Hasan Gönüllü Blv, Merkezefendi	2903036	3777867	17	9
+Yüksel Sitesi	Ziyabey Cd. No:5, Çankaya	3282430	3991419	4	9
+Yüksel Motel	Ayaş Yemişkumu Mahallesi, Erdemli	3418089	3649207	4	9
+Yüksel Hotel	Turizm Sk, Kuşadası	2726558	3785798	4	9
+Yüksel Optik	Hükümet Cd, Altınordu	3787822	4098533	33	9
+Yükseliş Madencilik	Akhisar	2788876	3884506		4
+Yüksel Pandizot	5. Kaplan Sk. No:16, Osmangazi	2906084	4019890	33	9
+Yüksel Et	İstasyon Cd. no :75 D:1, İslahiye	3663648	3702850	1	9
+Yuka Dükkan	Yuka Dükkan, Ruşen Ağa Sk. No.10/1, Kadıköy	2902632	4098481	33	9
+Yüksektepe Market	Acıpayam Blv. No:32, Pamukkale	2911847	3773551	18	9
+Yükseller Süpermarket	Muammer Aksoy Caddesi 29, Pamukkale	2908615	3775864	19	9
+Yüksek İşler	Ayabakan Sk. No: 17, Kartal	2919354	4090094		9
+Yukarikarderesi KÖYÜ	Yukarikarderesi köyü, Bahçe	3664651	3722820	32	9
+Yukarikarderesi KÖYÜ	Yukarikarderesi köyü, Bahçe	3663794	3722739	32	9
+Yuksekova Ogretmenevi	Milli Egemenlik Cd. No:7, Yüksekova	4428034	3757051	4	9
+Anamur Meslek Yüksekokulu	Mersin Üniversitesi Anamur Meslek Yüksekokulu	3278857	3604520	11	9
+Yüksek Performans Koleji	Mithatpaşa Cd. No:289, Güzelbahçe	2689934	3837854	10	9
+Yuksel Boutique Hostel	Plaj Cd. No:58, Bodrum	2729321	3711340	4	9
+YüksekÇıta Kurs Buca	Fevzi Çakmak Caddesi 41, Buca	2715570	3839412	10	9
+Aydın Meslek Yüksekokulu	Aydın Adnan Menderes Üniversitesi Merkez Kampüs, Efeler	2784997	3785623	10	9
+Yüksel Yapı Alüminyum	5709/11. Sk. No:10, Karabağlar	2713332	3838771		4
+Isuzu-Yükseliş Plaza	649. Sk. No:149/1, Salihli	2813361	3849050	33	4
+Yüksel16 Kitap-Kırtasiye	Kubilay Sk. Geylani Apt No:34/B-C, Nilüfer	2896688	4021474	33	9
+Yükselen Otel Restorant	Önay Life Residence, 1880. Sokak 60, Esenyurt	2865962	4102428	4	9
+Yüksel Pastanesi Yayla	Yayla, Ferit Selimpaşa Cd No:42 D:A, Bahçelievler	2885921	4100533	33	9
+Yükselsan Treyler Ekipmanları	Gümüşsuyu Cad. , Çiftehavuzlar sok. Mutlu Aksu Sanayi Sitesi No:24, Zeytinburnu	2890610	4102735	33	9
+Yüksel Teknik Soğutma A.ş.	Irmak Cd. No:36A, Beyoğlu	2897986	4104115		9
+Özel Yüksel Anaokulu	Çakmak Sk. No:35, Eyüpsultan	2892646	4108249	10	9
+Yüksel-iş Motor	Yeni Sille Caddesi 29/d, Selçuklu	3245477	3790940	33	9
+Bolvadin Meslek Yuksekokulu	Bolvadin	3105000	3866958	11	4
+Yuksel Emlak Aksehir	Selçuk Mahallesi Aksehir	3141455	3835798		9
+Yüksek Rakım Afyon	atatürk bulvarı no:63/14, Afyonkarahisar	3048560	3878028	1	9
+Çiçekdağı Meslek Yüksekokulu	Turan Sokak 20, Çiçekdağı	3441186	3960994	11	9
+Mucur Meslek Yüksekokulu	Sanayi Caddesi Mucur / KIRŞEHİR (PK: 40500)	3438744	3906190	11	9
+Kayalar Kumaş - Yuka	Tevfik İleri Caddesi 51/1, Pendik	2924413	4088520		9
+Yüksek Denizcilik Okulu	Manastır Yolu Caddesi 1, Tuzla	2929192	4081374	11	9
+Seda Yüksel Eczanesi	Orhan Bey Cd. no:1 D:117, Etimesgut	3263601	3996719	7	9
+Tarihi Yukarı Carsı	Büyük cami, Bolu	3160999	4073360	33	9
+Yükseliş koleji Batıkent	2113. Sokak, Yenimahalle	3272355	3998605	10	9
+Arifiye Meslek Yüksekokulu	Fatih Cd, Arifiye	3036350	4071085	10	9
+Vezirköprü Meslek Yüksekokulu	Üniversite Caddesi 5, Vezirköprü	3545630	4113539		9
+Bafra Meslek Yüksekokulu	Bafra	3590090	4156541	11	4
+Nurdağı Meslek Yüksekokulu	Atatürk Mah. Eski Belediye Binası Nurdağı / Gaziantep	3673476	3718194		9
+Yukari Donurlu Koyu	Donurlu, Çarşamba	3674063	4117937		9
+Yukari Donurlu Koyu	Donurlu, Çarşamba	3674933	4117672		9
+Pazar Yeri Yukarıbayır	Turan, Şahinbey	3736842	3704710	17	9
+Yukaritascili Ilkokulu Ortaokulu	Yukarıtaşçılı Mevkii No:5/1, Çaycuma	3200267	4140700	10	9
+Yukarı Karavaiz Ortaokulu	Gaziantep	3781170	3745859	10	4
+Özel Yüksel Koleji	9138.Sokak Blok No:14/1, Kızıltepe	4063073	3723684	11	9
+Boyabat Meslek Yüksekokulu	Fakülte Cd. Esentepe Mah, Boyabat	3479612	4146099		9
+Yukarı Akpınar Köyü	Yukarı Akpınar Köyü Saraydüzü/Sinop	3476510	4132079	4	9
+Bingöl Üniversitesi Yüksekokulları	Bingöl	4048240	3890449		4
+Torul Meslek Yüksekokulu	Torul	3928939	4056186		4
+Yüksel Spor Kulübü	844. Sk. no:11, Altınordu	3791339	4097913	24	4
+Grand Yüksel Otel	Güroymak	4201954	3857665	4	4
+Hopa Meslek Yüksekokulu	Hopa	4141691	4139025		4
+Sosyal Bilimler Meslek Yüksekokulu	Muratpaşa	3067991	3690436		4
+Sosyal Bilimler Meslek Yüksekokulu	Osmangazi	2906227	4025566		4
+Yüksel Gayrimenkul İnşaat Otomotiv	Fener Mahallesi 1941 Sokak No: 9 A1 blok no:9 kat:11/23, Muratpaşa	3075024	3685682		9
+Yukarıbey Köyü Bergama/İzmir	Yukarıbey Köyü Bergama	2709147	3925163		9
+İzmir Konak Meslek Yüksekokulu	İzmir Konak Meslek Yüksekokulu, 1251/2. Sk. No:8	2715074	3842313	10	9
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Caddesi 93, Nilüfer	2883843	4023226	4	9
+Uzman Diyetisyen Serenay Yuksel	221. Sokak 39, Küçükçekmece	2876165	4105531		9
+KLÜ Lüleburgaz Meslek Yüksekokulu	Kırklareli Üniversitesi Lüleburgaz Meslek Yüksekokulu	2739416	4138194	11	9
+NKÜ Saray Meslek Yüksekokulu	baglar mevkii yerleskesi, Saray	2791916	4142439	11	9
+İÜC Yabancı Diller Yüksekokulu	İstanbul Üniversitesi-Cerrahpaşa Büyükçekmece Kampüsü	2861974	4109066	11	9
+Yukari Pazar Uzun Carsi	Yukari Pazar Uzun Çarşı, Burdur	3028614	3771807	28	9
+ISUBÜ Gönen Meslek Yüksekokulu	Gönen	3051432	3796128	11	4
+Isparta Yükselen oto kurtarma	3309. Sokak 49, Isparta	3056336	3778746		9
+ISUBÜ Atabey Meslek Yüksekokulu	atabey, Isparta	3054532	3778334		9
+Sule Yuksel Senler Anaokulu	Selçuklu	3250483	3792674	10	4
+Yüksel İmza Sürücü Kursu	Yunus Emre Blv. No:106, Sandıklı	3026900	3845782	10	9
+Yükseller lider gıda market	Defne Cd. No:102, Seyhan	3529723	3700745	17	9
+İstikbal Mobilya - Yüksel Ticaret	Hazer Sokak 21, Kozan	3581651	3744975	33	9
+Yukselis Kolejleri Ankara - Kocatepe	Kızılırmak Cd. No:53, Çankaya	3286065	3991822	10	9
+AIBU Yabanci Diller Yuksekokulu	Bolu	3151023	4071383		4
+Turizm ve Otelcilik Meslek Yüksekokulu	Gaziantep Üniversitesi, Şahinbey	3729184	3702557	11	9
+Ege Üniversitesi Ödemiş Meslek Yüksekokulu	Fakülte Cd. No:22, Ödemiş	2796496	3822053	10	9
+Paü Kale Meslek Yüksek Okulu	Cumhuriyet Bulvarı 24, Kale	2884482	3744204	11	9
+Selçuk Üniversitesi Ilgın Meslek Yüksekokulu	Selçuk Üniversitesi, Ilgın Meslek Yüksekokulu Yerleşkesi Konya -	3198363	3828863	11	9
+Çukurova Üniversitesi Meslek Yüksek Okulu	Çukurova	3532333	3702708		4
+Çukurova Üniversitesi Kozan Meslek Yüksekokulu	Şht. Şefik Uçak Sk, Kozan	3580220	3746590	11	9
+Bursa Yuksek Ihtisas Hastanesi Kardiyoloji	"Saray Börekçisi, Samanlı Caddesi 8/B", Yıldırım	2912952	4018390		9
+Kocaeli Dini Yuksek Ihtisas Merkezi	Ü.Diş Fakültesi Karşısı, Hastane Cd. No:112 K, Başiskele	2997683	4070522	10	9
+Şehit Öğretmen İzzet Yüksel Ortaokulu	Selim Dede Cd. No:43, Çekmeköy	2918093	4103366	10	9
+Karabuk Universitesi Safranbolu Meslek Yuksekokulu	Posta Sk, Safranbolu	3267782	4125501	11	9
+Malatya Polis Meslek Yüksek Okulu	Yeşilyurt	3823731	3833635	11	4
+Diyarbakır Dini Yüksek İhtisas Merkezi	Şehitlik Caddesi 135, Yenişehir	4022410	3789828	9	9
+Sitki Kocman Saglik Meslek Yuksek Okulu	Fethiye	2922581	3664060	10	4
+Ege Üniversitesi Ege Meslek Yüksek Okulu	Ege Ünv. No:172, Bornova	2722982	3845102	11	9
+Celal Bayar Üniversitesi Kula Meslek Yüksekokulu	299. Sk, Kula	2863041	3854737	11	4
+Özel Has Yükseköğrenim Kız Öğrenci Yurdu	Cumhuriyet Caddesi 22, Karesi	2788126	3964875	4	9
+Ozel Mayra Yuksekogrenim Kiz Ogrenci Yurdu	MAYRA KIZ ÖĞRENCİ YURDU, Atmaca Sk. NO:1, Beyoğlu	2894184	4105007	4	9
+Adile Sadullah Mermerci Polis Meslek Yüksekokulu	Sarı Çiçek Sk. No: 60/A, Sarıyer	2899021	4124562	10	9
+Konya Selçuk Dini Yüksek İhtisas Merkezi	Uluyayla Caddesi 103, Selçuklu	3248984	3791581	10	9
+Selcuk Universitesi Saglik Hizmetleri Meslek Yuksekokulu	Akademi Mh. Yeni İstanbul Cad. Selçuk Üniversitesi Sağlık Hizmetleri, Selçuklu	3250961	3802291	10	9
+Mersin Üniversitesi Tarsus Meslek Yüksek Okulu	Tarsus	3484932	3695479	11	4
+Atatürk Kültür Dil ve Tarih Yüksek Kurumu	Toplum Cd. No.:5, Çankaya	3274298	3990131		9
+Yuksek Hali Empera Hali Satis Noktasi	Üsküdar-İçerenköy Yolu Cd. No: 95-A, Ataşehir	2911608	4096965	33	9
+Özel Süleymaniye Yükseköğretim Erkek Öğrenci Yurdu	Tülay Sk. No:21, Maltepe	2913064	4093985	4	9
+Dr. Engin Pak Cumayeri Meslek Yüksekokulu	Cumhuriyet Cd. No:57/1, Cumayeri	3095054	4087918	10	9
+Antakya Yüksel Kemal Behzetoğlu Anadolu Lisesi	Çekmece ulus cad No:15, 31040, Defne	3613517	3620840	10	9
+Sivas Pmyo - Polis Meslek Yüksek Okulu	Erhan Üstündağ Cad, No: 17, Merkez, Sivas	3704356	3971048	11	9
+Rasit Yuksel Anadolu Imam Hatip Lisesi	No: 43, Elazığ Cd, Çemişgezek	3891381	3905788	10	9
+Hüdâyi Eminder Yükseköğretim Erkek Öğrenci Yurdu	Hüseyin Avni Ulaş Mahallesi, 220. Sokak No :2, Palandöken	4124070	3987882	4	9
+Balikesir Bilge Hatun Yuksekogretim Kiz Ogrenci Yurdu	Yeni İzmir Cd No:23 No:50/1, Altıeylül	2788303	3963832	4	9
+Istanbul Turkuaz Yüksek Öğrenim Kız Öğrenci Yurdu	Esentepe Mahallesi Gazeteciler Sitesi Sağlam Fikir Sokak Esenpalas, Şişli	2900611	4107005	4	9
+Kayseri Üniversitesi Tomarza Mustafa Akıncıoğlu Meslek Yüksekokulu	Cumhuriyet Şehit Uz. Çvş. Deniz Aydın Cad. No:5, Tomarza	3580973	3845819	10	9
+SBÜ Bursa Yüksek İhtisas EAH Kalp Merkezi	Yıldırım	2912982	4018409	5	4
+Aydınlıkevler Ayan Yüksek Öğrenim Erkek Öğrenci Yurdu	Firuze Sk. No:34/A, Altındağ	3287886	3996170	4	9
+TDV Gaziantep Zennup Çağdaş Yükseköğretim Erkek Yurdu	81022. Sk. No:71, Şehitkamil	3732989	3705001	4	4
+Hacı Ahmet Ziylan Dini Yüksek İhtisas Merkezi	Şehitkamil	3743834	3709790	10	4
+Mugla Sitki Kocman Universitesi Marmaris Turizm Meslek Yuksekokulu	Marmaris	2822136	3679022	11	4
+Özel Hacı Muharrem Yüksek Öğrenim Erkek Öğrenci Yurdu	Ali Şir Nevai Sokak 3, Fatih	2893169	4100782	4	9
+İlim Yayma Cemiyeti Hicret Yükseköğretim Erkek Öğrenci Yurdu	Mahallesi, Ankara Cd. No:63, Karatay	3249944	3788783	4	9
+Selcuk Universitesi Kadınhanı Faik Icil Meslek Yuksek Okulu	Ali İçil Cad, Kadınhanı	3222931	3824543	10	9
+S.S. 61 No'lu Orhangazi Karayolu Yük Taşıma Kooperatifi	1. Sokak 13, Orhangazi	2929933	4046850		9
+S.S. 61 No'lu Orhangazi Karayolu Yük Taşıma Kooperatifi	1. Sokak 13, Orhangazi	2929626	4046553		9
+Istanbul Ozel Turkuaz Yuksek Ogretime Kiz Ogrenci Yurdu	Selçukbey Cd. No:44, Maltepe	2912835	4095051	4	9
+Acar Motor Hero Kuba Asya Lıfan Arora Yuki Benelli Celik Yetkili Bayii Ve Servis	Yeniyol Cad Üstgecit. Yani, Artuklu	4073845	3731055	33	9
+Yüksel Restoran	Atatürk Caddesi 22, Marmaris	2826618	3685198	1	9
+Yukseller Iletisim	işbank ve hancı cafe karşısı, istiklal caddesi, Alanya	3186267	3659087	33	9
+Yukser Hostel	Lale Sk. No:10, Manavgat	3138976	3676653	4	9
+Yüksel Plastik	Egemenlik Blv. No:41/A, Efeler	2784674	3784720	33	9
+Yükcell İletişim	Demokrasi Meydanı Karşısı, Salihli	2813882	3848603	33	9
+Yukarıyapıcı Göleti		2789709	4045897		3
+Yuksel Pharmacy	Cumhuriyet Cd. No:20 D:7, Isparta	3055187	3776438	7	9
+Yüksel Hidrolik	1. Sk. No:7, Çorlu	2784488	4114740		3
+Yüksel Dijital	Şht. İbrahim Aydın Sk. No: 10/C, Uşak	2940600	3867739	33	9
+Yuke Lastik	2474. Cd No:20, Etimesgut	3271435	3993976	28	3
+Kuafor Yuksel	6. Sokak 5, İzmit	2992878	4076463	33	9
+Yükseloğlu Unları	Nalan Sk. No:7/8, Yenimahalle	3281207	3992247		9
+Yukselen Koleji	Özal Bulvarı 31, Pursaklar	3290228	4003434	10	9
+Yuksel Un	Ankara Yolu 4. Km., Çorum Merkez, Çorum	3491445	4052134		9
+Yukarıbayır Cami	73006. Sk. No:112, Şahinbey	3736679	3704926	8	3
+Yukselhan Hotel	740. Sokak 1, Viranşehir	3977300	3722788	4	9
+Yükseliş Dershanesi	Rize	4051751	4102723	11	3
+Yüksekova Koleji	Yüksekova	4425990	3756047	10	3
+Yüksel Ajans Küçükkuyu	Ayhan Özerden Cd 26/C, Ayvacık	2660386	3954775		9
+Ayvacık Meslek Yüksekokulu	Atatürk Cd. No:2, Ayvacık	2640524	3961132	11	9
+Ortaca Meslek Yüksekokulu	Dalyan Yolu Üzeri Ortaca Meslek Yüksekokulu	2874429	3684839	11	9
+Efes Meslek Yüksekokulu	14 Mayıs Mah 4103 Sok No: 2, Selçuk	2738117	3794727	11	9
+Yukseltan Bagevi Konaklamali	no: 6, Gelibolu	2682539	4054077		3
+Milas Meslek Yüksekokulu	Muğla Sıtkı Koçman Üniversitesi Milas Yerleşkesi	2779097	3727709	11	9
+Milas Tarihi yuksekkahve	Kızılay Cd. No:38, Milas	2778065	3731620	2	9
+Yükselen Pide Kebap	Atatürk Cd, Ödemiş	2798253	3822792	3	9
+Buldan Meslek Yüksekokulu	Buldan	2884247	3804316	11	3
+Bigadiç Meslek Yüksekokulu	Bigadiç MYO	2812757	3939824	11	9
+Savarona Balıkçı Yüksel	Eski Mudanya Yolu Cad No:35	2892620	4028650	1	9
+Muğla Meslek Yüksekokulu	Papatya Sk. 25/ 1, Menteşe	2837077	3720844	10	9
+Diş Hekimi Yüksel Şan	Yunusemre Cd. 255.Sk No:1/16 Ofis Tuğtaş, Nilüfer	2893867	4021642	6	9
+Havsa Meslek Yüksekokulu	Havsa	2685379	4153619	11	3
+Muratlı Meslek Yüksekokulu	Muratlı	2749556	4115424		3
+Gölhisar Meslek Yüksekokulu	Burdur Mehmet Akif Ersoy Üniversitesi Gölhisar Meslek Yüksekokulu	2951898	3715079	11	9
+Yuksel Et Mangal	Şehir Cd. No:27/A, Meram	3246361	3786340	1	9
+Sivaslı Meslek Yüksekokulu	Nehar Ahmetçioğlu Caddesi 68, Sivaslı	2969391	3850073		9
+Tavşanlı Meslek Yüksekokulu	Dumlupınar Caddesi 15, Tavşanlı	2945805	3956797		9
+Yunak Meslek Yüksekokulu	Yunak	3173910	3879929		3
+Yukarı Kızılca Ortaokulu	Yukarı Kızılca Köyü, Hadim	3281683	3698022	10	9
+Yukarı Gozne Yaylası	Yukarı Gözne Mahallesi	3455194	3702127	4	9
+Cemal Yüksel İlkokulu	1608. Sk. No:2, Sincan	3256001	3995922	10	3
+Adana Meslek YÜKsekokulu	Adana Beyazevler, Seyhan	3532354	3702669	11	9
+Yüksan Tarım Makinaları	Beyaz Sok No:6, İznik	2973010	4042515		9
+Yüksel Unlu Mamülleri	Çömlekçiler Cd, Bolu	3161386	4075133	33	9
+Yukseltepe Veteriner Klinigi	2107. Cadde no 12/c, Keçiören	3280906	4000515	33	9
+Ferizli Meslek Yuksekokulu	Göçmen Konutları, Ferizli	3049849	4095468	11	9
+Yukarı Guney Koyu	Yukarı Güney Köyu, Araç	3300668	4116569	4	9
+Samandağ Yükseliş Koleji	Cumhuriyet Mah. 37. Sokak, Antakya	3615417	3620293	10	9
+Yükseliş Çocuk Anaokulu	23 Nisan Caddesi no:66/2, Arsuz	3613390	3656612	10	9
+Samsun Yükselim Koleji	İnce Sokak 13, İlkadım	3633337	4128770	10	9
+Yuksekkaya Oto Kiralama	Mevlana Celaleddin-i Rumi Bulvarı No:209/A, Siverek	3931456	3776682		9
+Aybastı Meslek Yüksekokulu	Karamanlı Mahallesi, Numara 110, Aybastı	3739822	4067272	10	9
+Yüksel 5 Gold	Fatih Cd, Bağlar	4020821	3791727	33	9
+Alaçam Meslek Yüksekokulu	No:, Bafra Cd. No:103, Alaçam	3560426	4161206		9
+Araklı Meslek Yüksekokulu	Maçka Haber, Gazi Sokak 15, Ortahisar	3971656	4100115	10	9
+Silopi Meslek Yüksekokulu	Tki Yanı, Silopi	4246208	3724551	11	9
+Yuksekova Oslo Otel	Cengiz Topel Caddesi 63, Yüksekova	4428309	3757127	4	9
+DoubleTree by Hilton Yuksekova	İpek Yolu Caddesi 373, Yüksekova	4426083	3756599	4	9
+Yüksekova Sanayi Sitesi	Yüksekova	4428954	3758410		3
+Yüksel Gayrimenkul İnşaat Otomotiv	Bülent Ecevit Bulvarı 3D, Muratpaşa	3076453	3685798		9
+Yüksel Motor Cemal Yüksel	Yunus Emre Caddesi 15A, Alanya	3199277	3654720	33	9
+Veli Yüksel Tarım Ürünleri	Aşşağıkırıklar Mahallesi Aşşağıkırıklar Sokak Bergama/İzmir	2703057	3901815		9
+Bergama Meslek Yüksek okulu	Bergama	2719054	3910840	11	3
+Palladium Park Yükselen Group	Kemer Mah, Efeler	2782685	3785766		9
+Mugla Yatagan Yukarı Yayla	Yukarı Yayla Mahallesi, Yatağan	2828303	3747193	24	9
+Yüksel Satranç Eğitim Merkezi	1. Hür Sk. No.34, Osmangazi	2897603	4024235	10	9
+Vize Meslek Yüksek Okulu	Spor Sokak 33, Vize	2777094	4156533	11	9
+Professor Dr. Fuat Yüksel	Fener Kalamış Cd. No:12 Apartmanı No:16/18 Daire:12 Kat:6, Kadıköy	2904145	4098038	6	9
+Acıbadem Erdoğan Yüksel Anaokulu	Kadıköy	2904777	4100360	10	3
+Yukarıkaraman Perge Rotary Ortaokulu	Düzlerçamı Mah Düzlerçamı, Döşemealtı	3056912	3698206	10	9
+Keçiborlu Meslek Yüksek Okulu	Keçiborlu	3030439	3794907	11	3
+Eşme Meslek Yüksek Okulu	Yaylak mevkii, Uşak	2940604	3867959	11	9
+Yuksel Varli Ilkogretim Okulu	269. Sk, Afyonkarahisar	3054932	3873456	10	3
+Öz Yüksel Çatı Market	46003. Sk. 12/A, Seyhan	3525191	3699177	33	3
+Ç.Ü. Yabanci Diller Yüksekokulu	Sarıçam	3535807	3705734		3
+Yükseliş Kişisel Gelişim Merkezi	Sümer-1 Sk. No: 11/7, Çankaya	3285169	3992310		9
+T.C. Yukarı Bahçelievler Muhtarlığı	Aşkabat Cd. No:27, Çankaya	3282646	3992152		9
+Yuksek Ev Tekstil ve Zuccaciye	Üsküdar-İçerenköy Yolu Cd. No:88, Ataşehir	2911540	4096973	33	9
+SUBU Yabancı Diller Yüksekokulu	Serdivan	3033728	4074311	11	3
+Yuksel Otomotiv Orjinal Yedekleri	1334. Sk, Yenimahalle	3276538	3999261	33	3
+Karasu Meslek Yüksek Okulu	Aşağı Aziziye Mahallesi/Çiflik Sokak, Karasu	3072210	4109758	11	9
+Yukarı Mahalle Yöresel Pazarı	Mualim Aziz Sokak 10, Akçakoca	3111264	4108267	19	9
+Yukarı Zeytin Köyü Camii		3483439	4116820	8	3
+Yüksel Lokanta Çorba Salonu	İzettin Çağpar Cd. No:67, Erbaa	3657091	4067062	1	9
+Sinop Üniversitesi Meslek Yüksekokulu	Osmaniye Küme Evler 50, Sinop	3509410	4198420	11	9
+Güzelbahçe Yukarı Çarşı Merkez Cami	714. Sk. No:5, Güzelbahçe	2688785	3835699	8	3
+Ege Üniversitesi Aliağa Meslek Yüksekokulu	İnönü Bulvarı 3, Aliağa	2696663	3879232		9
+Bolukbası Restaurant Yanı Yuksel Pirina	Milas Bafa	2753888	3744632	1	9
+Yüksel Yalova Güzel Sanatlar Lisesi	2326. Sk. 3 A, Efeler	2781479	3785291	10	3
+Uludağ Üniversitesi Orhaneli Meslek Yüksekokulu	Prof. Dr. Mustafa Yurtkuran Caddesi 16, Orhaneli	2898760	3990162	11	9
+Denizli Dini Yüksek İhtisas Merkezi	Kz/6. Sokak 36, Merkezefendi	2905783	3777325		9
+Denizli Dini Yüksek İhtisas Merkezi	Mehmet Akif Ersoy Mh. 51/6. Sk. No:16 Merkezefendi	2903645	3778092		9
+Namik Kemal Universitesi Meslek Yuksekokulu	Bozoğlu Sk No.1, Hayrabolu	2711109	4121986	11	9
+Yüksek GYO Inşaat Anonim Şirketi	Soğanlı Cd. No:36 Kat1 D:2, Güngören	2886435	4101855		9
+Faruk Saraç Tasarım Meslek Yüksekokulu	No:2, Fatih	2898439	4100563	11	3
+Hasanpaşa Yükseköğretim Erkek Öğrenci Yurdu	Alibey Sokak 25, Kadıköy	2903957	4099557	11	9
+Yüksek Ticaretliler ve Marmara Mezunları Derneği	İstiklal Caddesi 163C, Beyoğlu	2897662	4103267		9
+T.C. İstanbul Şişli Meslek Yüksekokulu	Sarıyer	2902092	4111597	11	3
+Pamukkale Üniversitesi Denizli Meslek Yüksekokulu	Pamukkale	2909085	3774920	10	3
+Dumlupınar Üniversitesi Pazarlar Meslek Yüksekokulu	Pazarlar	2912387	3899768	11	3
+Uşak Üniversitesi Banaz Meslek Yüksekokulu		2972046	3871779	11	3
+Kayseri Üniversitesi Yeşilhisar Meslek Yüksekokulu	Korkmaz Sk. Pk:38800, Yeşilhisar	3509156	3833917	11	9
+Hacettepe Üniversitesi Yabancı Diller Yüksekokulu	Hacettepe Beytepe Kampüsü 35c, Çankaya	3273526	3986513		9
+Kırıkkale Yuksek Ihtisas Hastanesi Acil	BağlarBaşı Mahallesi, Kırıkkale	3350684	3984282		9
+Yüksel Güzellik ve Kişisel Bakım Salonu	Atatürk Cd. İş Merkezi No:11/2, Gebze	2943196	4079858	33	9
+Kocaeli Universitesi Izmit Meslek Yuksekokulu	Kocaeli Ünv. Arslanbey Yerleşkesi, Kartepe	3002604	4070842	11	9
+Ankara Universitesi Kalecik Meslek Yuksekokulu	73, İstasyon Cd, Kalecik	3341282	4009338	11	9
+Düzce Üniversitesi Kaynaşlı Meslek Yüksekokulu	Kaynaşlı	3131605	4077284	11	3
+Ordu Universitesi Ünye Meslek Yüksekokulu	Sami Soysal Cd. No:19, Ünye	3728375	4114022		9
+Gümüşhane Üniversitesi Kürtün Meslek Yüksekokulu	Gümüşhane Üniversitesi Kürtün Yerleşkesi	3914227	4067237		9
+Akdeniz Üniversitesi Saglik Hizmetleri Meslek Yuksekokulu	Akdeniz Ünv. No:21, Konyaaltı	3065953	3689117	11	9
+Adnan Menderes Universitesi Davutlar Meslek Yuksekokulu	Unnamed Road, Kuşadası	2730346	3774971	11	9
+Ozel Egelim Yuksekogrenim Kiz Ogrenci Yurdu	259. Sk. No: 12, Bornova	2720124	3845895	4	3
+İstanbul Gelişim Üniversitesi Uygulamalı Bilimler Yüksekokulu	Cihangir mahallesi Şehit jandarma komando er Hakan Öner Sokak no:1, Avcılar	2869926	4099816	11	9
+TDV Istanbul Yuksekogretim Erkek Ogrenci Yurdu	29 Ekim Cd. No:28, Bahçelievler	2881837	4101272	4	9
+Gölhisar Sağlık Hizmetleri Meslek Yüksek Okulu	Atatürk Cd No:136, Gölhisar	2952995	3714138	11	9

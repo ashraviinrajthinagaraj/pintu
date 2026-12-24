@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_29_40 2_26_39 2_25_40 2_39_38 2_27_38 2_40_37 2_30_36 2_44_39 2_26_41 2_28_36 2_27_36 2_29_36 2_32_37 2_31_36 2_33_38 2_32_36 2_33_36 2_34_36 2_35_36 2_27_41 2_27_37 2_39_37 2_37_37 2_32_39 2_29_41 2_27_39 2_39_40 2_29_39 2_27_40 2_30_41 2_38_37 2_31_40 2_41_37 2_28_37 2_32_40 2_28_38 2_28_39 2_29_38 2_28_40 2_29_37 2_36_41 2_28_41 2_35_37 2_41_41 2_34_37 2_34_39 2_31_41 2_33_41 2_40_41 2_30_37 2_36_37 2_31_37 2_30_38 2_30_40 2_30_39 2_31_38 2_31_39 2_40_40 2_38_38 2_32_38 2_33_37 2_33_39 2_34_38 2_37_39 2_35_38 2_42_38 2_35_39 2_34_41 2_34_40 2_33_40 2_35_40 2_32_41 2_35_41 2_36_36 2_37_36 2_36_39 2_36_40 2_36_38 2_37_38 2_37_41 2_37_40 2_39_41 2_38_36 2_38_39 2_39_36 2_39_39 2_40_38 2_42_37 2_44_37 2_38_40 2_35_42 2_40_39 2_41_39 2_41_38 2_38_41 2_41_40 2_42_40 2_42_39 2_43_38 2_43_39 2_43_40 2_43_37 2_42_41 2_44_38 2_43_41
+Zeytinpark Tesisleri	Manisa Cd. No:151, Yunusemre	2735586	3865014		9
+Vezirspor Tesisleri	Hacı Reşitpaşa Sokağı No:8, Üsküdar	2905070	4102437		9
+Saltanat tesisleri	aksaray çevreyolu kavşağı no 4, Karatay	3255564	3794948		9
+Ada Tesisleri	Çiğdem Sk. No:20, Pendik	2922808	4087389	1	9
+Aşiyan Tesisleri	478. Sokak 5, Gölcük	2982317	4070915	1	9
+Tunatan Tesisleri	Bağlar Cd. No:122/A, Serdivan	3036512	4075906	1	9
+Yeas Sosyal Tesisleri	Tek Sosyal Tesisleri, Yatağan	2815426	3734063		9
+Dobruca Sosyal Tesisleri	3. Zümrüt Sk, Bursa	2900732	4018436	1	9
+Dobruca Degirmenpark Tesisi	Bent Cd. No:102, Osmangazi	2900233	4019573	1	9
+Tellioğlu Spor Tesisi	Karlıbayır Mh. Muhtarlığı, Arnavutköy	2870940	4118288	24	9
+Zigana Spor Tesisleri	Hacı Piri Sk. No:3, Fatih	2892315	4099902	24	9
+Cihangir Sosyal Tesisleri	Sanatkarlar Caddesi, Kamacı Ustası Sk. No: 1, Beyoğlu	2898247	4102852	1	9
+Özdoğanlar Dinlenme Tesisi	Abide Köyü/Gediz Kütahya TR, No:261	2930228	3892049	1	9
+Yıldız Dinlenme Tesisleri	ANKARA KARAYOLU 10.KM AFYON, Afyonkarahisar	3063239	3880661	1	9
+Ogretmen Evi Tesisleri	Yurt Mh. Süleyman Demirel Blv, Çukurova	3529068	3705361	4	9
+Hazal Spor Tesisleri	Cami Cd. No:33, Ümraniye	2916310	4101952	24	9
+Altındere Alabalık Tesisleri	Bıçkıdere Sk. no:63, Akyazı	3070241	4068228	1	9
+Tufan Usta Tesisleri	Adana-şanlıurfa Otoyolu, Osmaniye	3620628	3709225	10	9
+Cosandere Turistik Tesisleri	Cosandere Koyu Kinali Kopru Dere Mevkii No:57, Sumela Yolu 5. Km, Trabzon	3960703	4076373	4	9
+İlktan Petrol Dinlenme Tesisi	Kayapa Köyü Kayapa Küme Evleri No:85/1 Merkez/EDİRNE	2668673	4178786	14	9
+Akdeniz Üniversitesi Sosyal Tesisler	Dumlupınar Blv, Konyaaltı	3066172	3689225		9
+Aziz Ağa Tesisleri / ÇAKIRLAR	Hacısekililer Caddesi 3802 sokak, Konyaaltı	3053616	3685734	1	9
+İBB Florya Sosyal Tesisleri	İtfaiye Cad. No:1 Yeşilköy Halk Pazarı Yanı Yeşilköy İtfaye Arkası, Bakırköy	2880753	4096051	1	9
+Erzurum Cağ Kebap Tesisi	Tayakadın-Yassıören Cd No: 209 A, Arnavutköy	2867119	4126526	1	9
+İBB Haliç Sosyal Tesisleri	Abdülezel Paşa Cad. Kadir Has Üniversitesi Karşısı Fatih	2895705	4102817	1	9
+Donmez Pide Dinlenme Tesisi	Antalya Yolu Üzeri 728. Sk, Acıpayam	2935217	3743589	1	9
+Kızılhisar Kalesi Dinlenme Tesisleri	Denizli Muğla Yolu, Serinhisar	2927980	3756670	4	9
+Harmancık Eko Turizm Tesisleri	Akkus Dede Mevkii, Harmancık	2914935	3967906	4	9
+Aksaray Kampus Dinlenme Tesisleri	Aksaray - Adana Yolu	3397531	3833018	1	9
+Gelen Kırma ve Eleme Tesisleri	Oğuz Cd. No: 31, Sincan	3253413	3996034		9
+Kayseri Karayolları Sosyal Tesisleri	"Kofte Vızyon, Türbe Sokak 4", Kocasinan	3550714	3873906		9
+Centilmen Piknik & Binicilik Tesisi	1897. Sokak 79, Mamak	3299106	3990656	2	9
+BJK Nevzat Demir Tesisleri	Nevzat Demir Cd. No:5, Ümraniye	2913804	4103340	24	9
+Hisar Garden Sosyal Tesisleri	Fulya Sk, Gölcük	2985436	4068794		9
+Metin BÜYÜK Spor Tesisleri	Gümüşpinar Köyü, Düzce	3121060	4082118	24	9
+BK Dinlenme Tesisleri Ve Otel	Dadaloğlu Bulvarı 3, Pınarbaşı	3640268	3872704	4	9
+Sırt Aile Dinlenme Tesisleri	Akpınar Mah. Sırt Mezraası, Düzköy	3953324	4089760	1	9
+Onbir Kardeşler Dinlenme Tesisi	Mescitli Köyü Yolu, Gümüşhane	3942287	4050623	1	9
+Ayder Pınar Alabalık Tesisleri	Çamlihemsin Yolu Uzeri 9. Km Pinar Alabalik Tesisleri, Ardeşen	4102511	4113298	1	9
+Ertugrul Dilek Halisaha Spor Tesisleri	5307. Sk, Yunusemre	2737306	3861594	24	4
+Aydın Jandarma Sosyal Tesisler Müdürlüğü	Aydın Merkez, Efeler	2785582	3785029		9
+Gumruk Ve Ticaret Bakanlıgı Egitim Tesisleri	Balıkhisar Köy İçi Küme Evleri No:792 Akyurt	3298240	4009909		9
+Kumköy Çınaraltı Et ve Balık Tesisleri	Samsun-Amasya İl Sınırı Taşova Yolu	3667344	4108489	1	9
+Uysallar Geminderesi Alabalık Dinlenme Tesisi	Selimler Köyü, Suşehri	3804160	4004443	1	9
+Goztepe Adnan Suvari Spor Tesisleri Urla .	Urla	2670586	3831906	24	4
+Türk Balıkadamlar Spor Kulübü Sahil Tesisleri	Caddebostan Mah. Çetin Emeç Bulvarı, Mendirek İçi, Kadıköy	2906733	4096284		9
+SGK Uskudar Sosyal Tesisi ve Egitim Merkezi	Sgk üsküdar sosyal tesisi ve eğitim merkezi, Paşalimanı Cad. no 19	2901820	4102999	1	9
+Çamlıca Tesisleri Restoran Cafe ve Düğün Salonu	520, Nolu Sokak No:9, Karabük	3262230	4117693	1	9
+Kavlak Zeytin Gemlik Oksijen Tesisleri Bursa Istikameti	1 Nolu Engürücük Sokak 12, Gemlik	2913990	4039006	17	9
+Dabakoğlu Tesisleri	Aziziye Cd. No:48, Çanakkale	2640455	4013544	2	9
+Denizspor Tesisleri	"Anafartalar Polis Merkezi Amirliği, Eşrefpaşa Caddesi 10", Karşıyaka	2709039	3845867		9
+Asude Tesisleri	Ayvalık Yolu 10.Km, Burhaniye	2688470	3945428	1	9
+Altınpark Tesisleri	Eski Orhaneli Yolu 6. km, Bursa	2897553	4015371		9
+Saklıbahçe Tesisleri	İstiklal Cd. No: 255/A, Başakşehir	2874782	4112304	1	9
+uğurlu tesisleri	Gökçeali Cd. no85, Çatalca	2845071	4118379		9
+Bakırkoyspor Tesisleri	Çolak İbrahim Sok, Bahçelievler	2888096	4099745	24	9
+Susamlık Tesisleri	Susamlık Tesisleri no:1, Burdur	3029367	3771458	1	9
+Gökmenoğu Tesisleri	41179 sokak No 9A, Beyşehir	3173183	3770029		9
+Eriş Tesisleri	Çakırcaali Mahallesi Mantarcılar Mevkii No.22, Kandıra	3023436	3827267		9
+Sakaryabaşı Tesisleri	Eskişehir - Konya Yol, Emirdağ	3105790	3935276	1	9
+Refika Tesisleri	Kütahya-Eskişehir Karayolu 5. Km	3001150	3945098	1	9
+Gölbahçe Tesisleri	Dutluca Yolu 253/1, Bursa	2937098	4041295	1	9
+Deniz Tesisleri	Set Yolu Cd, Samandağ	3597240	3603185	4	9
+Asya Tesisleri	Uzun kavak mevkii No:28, Osmancık	3477237	4097695	1	9
+Sogukpinar Tesisleri	D 400 Karayolu Sokak 6/1, Bahçe	3661159	3718905	1	9
+Seyirtepe Tesisleri	Gaziantep Üniversitesi	3730406	3703473	1	9
+Sivasspor Tesisleri	Gültepe Mah. Erzincan Karayolu Üzeri, Vali Lütfullah Bilgin Sivasspor	3698093	3971962		9
+Turpol Tesisleri	Diyarbakır Yolu 25.km, Hazar Gölü, 23900 Sivrice/ Elazığ, Elazız	3931227	3848206	4	9
+Çobandere Tesisleri	Mardin Yol 51 Kö, Viranşehir	3930821	3722539	1	9
+Taşkonak Tesisleri	Yeni Araştırma Hastanesi Karşısı, Yahya Kemal Cd. No: 66, Elazığ	3920709	3868200	1	9
+Yeşilvadi Tesisleri	No:, Mustafa Bozkurt Cd. No:54, Türkeli	3433981	4194306	1	9
+Gül Tesisleri	Yıldızlı Beldesi Sera Gölü Mevkii, Ortahisar	3961795	4098797	1	9
+Aydınlar Tesisi	İpekyolu Üzeri No:51, Nusaybin	4120131	3709239	1	9
+Hotel Ağadayı Tesisleri	Efes Yolu Üzeri Ağadayı Dinlenme Tesisleri, Keşan	2662124	4085602	4	9
+Şafak Dinlenme Tesisi	Seydikemer	2972613	3692759	1	4
+Akdeniz Konaklama Tesisi	Ünal Özgödek Cd, Elmalı	2991295	3673392	4	9
+Form Endustri Tesisleri	Kazım Karabekir Mahallesi Pancar Organize Sanayi Bölgesi 7. Cadde No:, Torbalı	2724834	3821421		9
+Koç Termal Tesisleri	Unnamed Road, Bayramiç	2677982	3979944	4	9
+Afrodit Termal Tesisleri	Güre, İzmir Çanakkale Yolu No:20, Edremit	2688348	3958839	4	9
+Liva Sosyal Tesisleri	Sokak No:203, Bergama	2714912	3916281		9
+Nazar Adası Tesisleri	Torbalı Caddesi 102, Kemalpaşa	2744811	3838878	1	9
+Timsaha Spor Tesisleri	SUİTE EV ARKASI, 2. Nur Sokak No:17/1, Nilüfer Cd. ÜZERİ, Mudanya	2893776	4029150	24	9
+Erdener Turistik Tesisleri	100. yıl Mahallesi, İsmet İnönü Bulvarı, Tekirdağ-Malkara Karayolu, Süleymanpaşa	2747379	4095044	1	9
+Söğütlü Dinlenme Tesisi	Orhaneli Harmancık Yol 15 Km Büyükorhan Yol Kavşağı	2900847	3980397	1	9
+Ufuk Spor Tesisleri	Soğanlı Mahallesi Yeni Yalova Yolu 5, 5. Akgün Sk. No:11 D:1, Osmangazi	2906039	4022491		9
+Tekirdağ Yapı Tesisat	Şevket Cicioğlu Cd. No:1/D, Süleymanpaşa	2751991	4098249		9
+AfrodİSİAs DİNlenme TesİSlerİ	Dortyol Mevkii Geyre Kasabasi, Aydın	2873223	3771320	1	9
+Yakuplu Sosyal Tesisleri	Liv Marmara, Fatih Sultan Mehmet Caddesi 73, Beylikdüzü	2867323	4098423	1	9
+Olimpik Spor Tesisleri	Mimar Sinan Caddesi 47, Bahçelievler	2884957	4101379	24	9
+Selçuklu Sosyal Tesisleri	Malazgirt Cad Sutek Blokları Karşısı, Küçükçekmece	2879709	4104488	1	9
+Pınarhisar Havuz Tesisleri	Dere Mahallesi, Festival Alanı, Pınarhisar	2751489	4162162	24	9
+Akplas AŞ. Üretim Tesisi	5. sokak, Sanayi Sitesi No:2, Kapaklı	2796968	4130807		9
+Karadeniz Spor Tesisleri	Eski Edirne Asfaltı Caddesi 933-2, Sultangazi	2883926	4112720	24	9
+Özer Spor Tesisleri	Eski Edirne Asfaltı Caddesi 828, Sultangazi	2885086	4111670	24	9
+Best Spor Tesisleri	Mehmet Akif Bulvarı 11, Bahçelievler	2888127	4100575		9
+Gülmahal Sosyal Tesisleri	Eski Edirne asfaltı orman girişi, Arnavutköy	2878623	4115313	1	9
+Lider Spor Tesisleri	Çinçindere Cd. No:22, Güngören	2887447	4103556	24	9
+İsmetpaşa Sosyal Tesisleri	İsmet Paşa Caddesi, İsmet Paşa Parkı, Bayrampaşa	2890769	4104177	2	9
+Nurtepe Sosyal Tesisleri	Kağıthane	2896289	4107444	1	4
+Arnavutkoy Sosyal Tesisleri	Bebek Arnavutköy Cd No:72, Beşiktaş	2904476	4106754	1	9
+Şahin Spor Tesisleri	Beybostanı Sokak 4, Üsküdar	2904356	4104065		9
+Gunaydin Dinlenme Tesisleri	Petrol Ofisi, Seydişehir	3186281	3745250	10	9
+Duranlar Et Tesisleri	Çayır Küme Evler 58, Pamukkale	2913974	3782547		9
+Akdeniz Dinlenme Tesisleri	Afyon Denizli Yolu, Dinar	3012035	3804963	1	9
+Sümela Dinlenme Tesisi	D-100 Karayolu Üzeri Bağdat Mh. No.40 Uzuntarla, Kartepe	3012578	4073236	1	9
+Karafırın Alabalık Tesisleri	Karasu Değirmenler Mevkii Türbin Mesire Bölgesi, Bozüyük	2998388	3985413	1	9
+Arcelik Sosyal Tesisleri	Arçelik Buzdolabı İşletmesi, Odunpazarı	3061999	3974796		9
+Çakırel Alabalık Tesisi	İvriz Köyü, Halkapınar	3417361	3741164	1	9
+Kardeşler Dinlenme Tesisi	Konya Yolu Üzeri Kardeşler Dinlenme Tesisi Sultanhanı/Aksaray	3353371	3824911	1	9
+Seyhan Gucu Tesisleri	89. Sokak 3, Yüreğir	3532875	3696029	24	9
+Atakent Sosyal Tesisleri	ŞOK, Fabrika Caddesi 11, Etimesgut	3261005	3994911	24	9
+Rüya Park Tesisleri	Adnan Menderes Blv. No:24, Çukurova	3529793	3706366		9
+Gülbahçe Sosyal Tesisleri	KUMARLI TRAMVAY DURAĞI, Sivas Blv. NO:332, Kocasinan	3556020	3875805	1	9
+JMO Sosyal Tesisleri	Bayındır-1 Sk. No:3, Çankaya	3285575	3992427	1	9
+Pinarcik Alabalik Tesisleri	Pınarcık Köyü İç Yolu, Bursa	2923190	3999385	1	9
+Uludağ Zirve Tesisleri	Uludağ 2. Oteller Bölgesi Kurbağa Kaya Teleferik Tesisleri, Osmangazi	2913667	4011666	2	9
+Tarihi Tuzla Tesisleri	Mustafa Kemal Cd, Tuzla	2929543	4084484	1	9
+Duduzar Turistik Tesisleri	Fatih Cd. No:4, Pendik	2925289	4089762	1	9
+Yunus Spor Tesisleri	Sarıkaya Cd. No:8, Beykoz	2909698	4111159		9
+Şelale Alabalık Tesisi	Yuvacık barajı kirazlı dere mevkii yuvacık/başiskele/kocaeli	2994206	4064286	4	9
+Şerefiye Alabalik Tesisi	sakarya / akyazı / şerefiye köyü	3067446	4061964	1	9
+Şerefiye Alabalik Tesisi	sakarya / akyazı / şerefiye köyü	3067667	4061677	1	9
+Şimşirlidere Alabalık Tesisleri	Abant Yolu 7. Km, Taşkesti	3110686	4057892	1	9
+Karaaslan Kamping Tesisleri	Aşağı Alartı Mevkii Küme Evler 7, Başiskele	2996442	4068393	4	9
+IslaKöfte Dinlenme Tesisleri	Kıvrımlı Sokak 68, Erenler	3043269	4071907	1	9
+Batıkent Spor Tesisi	1777 Umut 3 Sitesi no:13, Yenimahalle	3272644	3996628	24	9
+Elmalık Dinlenme Tesisi	Bolu	3146603	4072485		4
+Yedigöller Dinlenme Tesisi	Yedigöller Park Dinlenme Tesisleri, Dörtdivan	3185972	4074370	1	9
+Küçük Kaplıca Tesisleri	İzzet Baysal Cd. No:9/D, Bolu	3161756	4068401	4	9
+Maşukiye Alabalık Tesisleri	Çınarlı Mahallesi, Alabalık Sokak, Kartepe	3012689	4069298		9
+Eyupoglu Yol Tesisleri	Mahallesi, Ankara Cd. NO: 52/A, Çankırı	3361779	4057806	1	9
+Allar Dinlenme Tesisi	Gerede	3229409	4081804	10	4
+Palmira Tesisleri ve Aquapark	Çevlik Sahil Yolu, Samandağ	3593802	3609598		9
+Cengel Dinlenme Tesisleri	Amasya Turhal Karayolu 50. Km, Amasya Merkez	3614696	4051109	1	9
+Tekir Alabalık Tesisleri	Tekir Mahallesi, Hacıveliler Değirmenönü Mevkii 46170, Onikişubat	3662447	3788379	1	9
+Paşa Alabalık Tesisleri	Kayaköprü mevki No: 21, Samsun	3682593	4107521	1	9
+Gölpınar Alabalık Tesisleri	Göksun-elbistan Yolu, Kahramanmaraş	3706366	3819574	1	9
+Kayadibi Sosyal Tesisleri	Yurt Sk. 5/1, Kumru	3727244	4087458		9
+Emmos Bucak Tesisleri	Şanlıurfa Gap Havaalanı Yol Uzeri	3885811	3738744	1	9
+Poyraz Sosyal Tesisleri	"Yemişli Mahallesi, Altınordu, Ordu"	3786459	4093237	1	9
+Dostlar Alabalık Tesisleri	Bafra Kavak Yolu, Samsun	3580947	4142247	1	9
+Pervanoğlu Dinlenme Tesisleri	Hamsiköy Köyü Bekçiler Mevkii, Maçka	3942005	4067450	1	9
+Mollaoglu Dinlenme Tesisi	Trabzon Gümüşhane Yolu No:267	3949239	4070558	1	9
+Güney Alabalık Tesisleri	Gümüşhane Yolu Üzeri 8. Km Ünlüpınar /kelkit	3943542	4022357	1	9
+Karadeniz Dinlenme Tesisleri	"Hacıköy Mahallesi, Vakfıkebir/Trabzon"	3930021	4105357	33	9
+Gürpınar Alabalık Tesisi.	gurpinar mahallesi of trabzon	4028167	4084396	1	9
+Hancıoglu Camburnu Tesisleri	Sahil Yolu, Trabzon	4021283	4092428	10	9
+Rize Kafdagı Tesisleri	Derepazarı Sandıktaş Köyü	4040025	4101284	1	9
+Aytaç Sosyal Tesisleri	Taşlıdere mahallesi, Sevgi caddesi, Gündoğdu, Rize	4059481	4104689	2	9
+Aytaç Sosyal Tesisleri	Taşlıdere mahallesi, Sevgi caddesi, Gündoğdu, Rize	4061534	4105250	2	9
+Saklikent Alabalik Tesisleri	Bahar mah, Hemşin	4090012	4103287	1	9
+Nusaybin Aydin Tesisleri	Nusaybin	4120142	3709248	1	4
+Biçen Sosyal Tesisleri	sokak no 28, Midyat	4128680	3719008	4	9
+Olimpiyat Sosyal Tesisi	Olimpiyat Parki, Yakutiye	4124537	3991496	2	9
+İnci Alabalık Tesisi	8f2c2203002bb25	4144616	4017873	1	4
+Özefendioğulları Dinlenme Tesisi	Erzurum Pasinler Karayolu Üzeri 23.km	4152826	3998981	1	9
+Is Bankası Dinlenme Tesisleri	Boyalık Mah, Çeşme	2631955	3832922	4	9
+Selim Ay Spor Tesisleri	Yeşilova Mah. Demokrasi Kavşağı Aspendos Blv. Muratpaşa, Antalya	3076168	3690110	24	9
+Ayşe Mayda Spor Tesisleri	59. Sk, Güzelbahçe	2689997	3837769	24	4
+Cemil Seboy Bucaspor Tesisleri	Özmen Cd. No:73, Buca	2717287	3838271	24	9
+İsmail Sütçü Spor Tesisleri	Ziya Gökalp Blv, Dr. Mustafa Enver Bey Cd, Konak	2714549	3843253		9
+Beşyıldız Kozak Sosyal Tesisleri	İncecikler mahallesi Bergama İzmir	2715179	3916305		9
+Üner Petrol Dinlenme Tesisi	MALKARA YOLU 20.KM NUSRATFAKI, Süleymanpaşa	2731071	4094302	1	9
+Yıldırım Demirören Spor Tesisleri	523. Sk. No:1, Nazilli	2831691	3790107		4
+Soma Nakliyeciler Sosyal Tesisi	Atatürk Caddesi 174, Soma	2762301	3919747		9
+Armutlu Belediyesi Sosyal Tesisleri	Bayram mahalle, Armutlu	2882872	4051923	1	9
+Bursaspor İbrahim Yazıcı Tesisleri	Nilüfer	2891236	4021725	24	4
+Konak Olimpik Yuzme Tesisleri	Balcı Sokak 6, Nilüfer	2897696	4021829	24	9
+TCDD Fenerbahçe Sosyal Tesisleri	Atlıhan Sk. 28-30, Kadıköy	2903812	4096901	1	9
+İBB Avcılar Sosyal Tesisleri	Dr. Sadık Ahmet Cd. Eski İETT kampı No:7, Avcılar	2874375	4097654	1	9
+Bahcelievler Belediyesi Sosyal Tesisleri	Avrupa Yakası, Bahçelievler	2885111	4099741	1	9
+Sport City spor tesisleri	Civan Sk. No:13, Büyükçekmece	2854482	4100741	24	9
+Hakki Başar Spor Tesisi	Hakkı Başar Sk. No:16, Esenler	2886635	4104523	24	9
+Ergene Vadisi Sosyal Tesisleri	Ergene Vadisi Sosyal Tesisleri, Çorlu	2784668	4115428	1	9
+İstanbul Üniversitesi Sosyal Tesisleri	Baltalimanı Hisar Cd. No:58, Sarıyer	2905349	4109724	1	9
+Şelale Park Sosyal Tesisi	Süzer Bulvarı 2, Başakşehir	2868102	4106973	1	9
+Borsa Istanbul Spor Tesisleri	Yaşar Doğu Bv No:10, Başakşehir	2880589	4108692	24	9
+İBB Kasımpaşa Sosyal Tesisi	Evliya Çelebi Cd. No:4, Beyoğlu	2896669	4102998	1	9
+Arda Turan Spor Tesisleri	Uygur Caddesi 2, Bayrampaşa	2890668	4103827	24	9
+Karayolları Ortaköy Sosyal Tesisleri	No:, Muallim Naci Cd. No:34, Beşiktaş	2903104	4104966	1	9
+Kocayusuf Restaurant Dinlenme Tesisleri	Antalya Denizli Yolu, Çavdır	2968250	3715642	1	9
+Pamukkale Üniversitesi Sosyal Tesisler	Çamlaraltı, Hüseyin Yılmaz Cd. 65 A, Pamukkale	2909426	3773981	11	9
+Yenikoy Spor Kulubu Tesisleri	Yeniköy mah Köybaşı Cad, Yalı Sk. No:3, Sarıyer	2906529	4111725	3	9
+İBB İstinye Sosyal Tesisleri	No:, Emirgan Koru Cd. No:108, Sarıyer	2905493	4111476	1	9
+Oğuzlar Gözlütepe Alabalık Tesisleri	uzunpınar mah. yolu üzeri karahayıttan 7 km uzaklıkta, Denizli	2913005	3800427	1	9
+Midas Restauran & Dinlenme Tesisi	Dinar/Denizli yol üzeri Denizli Kumkısık Mahallesi	3011942	3804988	3	9
+Başkent Dinlenme Tesisleri Aksaray	Gençosman Köyü İlerisi, Sivrihisar	3156848	3944375		9
+Can Osman Dinlenme Tesisleri	Ankara Eskişehir Yolu, Sivrihisar	3156364	3943975	1	9
+Rota Parking Dinlenme Tesisleri	ROTA PARKING, Sivrihisar	3165326	3953558	1	9
+Kütahya Belediyesi Sosyal Tesisleri	Şehit Harun Kahya Sokak 6A, Kütahya	2999216	3941404	2	9
+Gökkuşağı Aile Dinlenme Tesisleri	Konya Caddesi 42, Sarayönü	3240038	3820345	1	9
+Yildirim Spor Tesisleri & Halısaha	D330 No:90, Ereğli	3404813	3752692	24	4
+Karakuş Restoran Dinlenme Tesisleri	Sarıhamzalı Turhan Cemal Beriker Bulvarı, 47101 sokak Nakliyacılar, Seyhan	3520998	3698632	1	9
+Çukurova Üniversitesi Sosyal Tesisleri	Sarıçam	3534344	3704722	11	4
+Ahal Teke Binicilik Tesisleri	Alparslan Türkeş Cd. No: 12, Yenimahalle	3281298	3993207		9
+Vakıfköy Orhan Özselek Tesisleri	Yıldırım	2915725	4021298		4
+Pendik Belediyesi Sosyal Tesisleri	PTT-Pendik, Akasya Sokak 19	2923255	4087878	2	9
+Çayırova Belediyesi Sosyal Tesisleri	364/2. Sokak 1, Çayırova	2938568	4084110	2	9
+Camlık Cafe Sosyal Tesisleri	Cemal Güngör parkı, Çekmeköy	2923105	4103537	1	9
+Kemaliye Yıldırım Alabalık Tesisleri	kemaliye köyü pamukova sakarya	3001023	4053189	1	9
+Inozu Kelebek Vadisi Tesisleri	Beypazarı-Karaşar Yolu No:40, 06730, Ankara	3191188	4018926	1	9
+Yıldız Entegre Kartepe Tesisi	Yıldız Entegre Fbr, Kartepe	3005020	4071516		9
+Korfez Belediyesi Sosyal Tesisleri	Tütünciftlik Sahili, Körfez	2978994	4074582	1	9
+Sapanca Gole Divan Tesisleri	Aşağıdereköy Mahallesi Azim Sokak No: 19 Serdivan/SAKARYA, Sapanca	3028573	4073759	1	9
+Berceste 5 Dinlenme Tesisi	Göl Mahallesi Okumuş Sokak Tem Otoyolu İstanbul İstikameti, Sapanca	3028296	4069211	1	9
+55 Samsun Leblebi Tesisi	SAMSUN YOLU ÜZERİ, Çorum	3488070	4047244	1	9
+The Life Serdivan Spor Tesisleri	İstiklal mahallesi M, Altınışık Sk. no:43/A, Serdivan	3035541	4077291	24	9
+Koroglu Tepe Dinlenme Tesisleri	Ankara Bolu Yolu	3192027	4075757	1	9
+Demrek Andı Alabalık Tesisleri	Demrek Andı Alabalık Tesisleri, Demrek Köyü Yolu, Hassa	3642439	3667683	1	9
+Arpaci Tesisleri Dugun Salonlari	Fakıuşağı Mahallesi, Kazım Tulucu Blv. Pk:80000 Osmaniye Merkez	3623128	3705350		9
+Samsunspor Nuri Asan Tesisleri	Samsunspor Nuri Asan Tesisleri, Atatürk Bl. No:7/7, Canik	3635481	4127737		9
+Tekir Gözükara Dinlenme Tesisleri	Kahramanmaraş Göksun Yol	3659120	3790634	1	9
+Çakırtepe Sami Soysal Tesisi	Pelitlik Sk. No:28, Ünye	3728659	4113965	1	9
+Cumhuriyet Parkı Sosyal Tesisleri	Mardin Yol Üzeri Haliliye	3884497	3716487	20	9
+Capo Arena Spor Tesisi	1127. Sokak 14, Altınordu	3792225	4097446	24	9
+Doğa harikası Alabalık tesisi	Erfelek Tatlıca Şelalesi Üzeri, Ayancık	3477544	4184824	33	9
+Parkyıldız Tesisleri - Bektaşağa Göleti	bektaşağa göleti SİNOP parkyıldız tesisleri	3498689	4194030	4	9
+Espiye Kamyoncular Dinlenme Tesisi	Espiye devlet karayolu	3873301	4095985	2	9
+Çanakçı Belediyesi Anapark Tesisleri	Merkez, İnönü Cd. No:228, Çanakçı	3900864	4091296	2	9
+Çavuşlu Dinlenme Tesisleri- Restaurant	sahil caddesi no 8, Görele	3907108	4104242	1	9
+Karamese et tesisleri arakli	Yetimoğlu Küme Evler 10, Araklı	3990630	4064109	1	9
+Koza Dinlenme Tesisi Ve Petrol	Aşkale Yol Üzeri	4100779	3998215		9
+Ardeşen Belediyesi Sosyal Tesisleri	d10, Sahil Cd, Ardeşen	4101640	4120228	2	9
+Öz Karatay Dinlenme Tesisi	İpek Yol Üzeri Habur Cad	4249454	3718981	24	9
+B B Erzurumspor Tesisleri	Havaalanı Yol 8 Km, Yakutiye	4124302	3991623	24	9
+Dumlu Baba Alabalık Tesisi	Kırkgöze Köyü Yolu, Erzurum	4138748	4011044	1	9
+Mahalli İdare Başkanlığı Sosyal Tesisleri	Çınarlı Çarşı Cd. No:116, Bozcaada	2606769	3983351	1	9
+Kapıkule Döğme Hotel ve Dinlenme Tesisleri	kapikule yolu uzeri londra camping tesisleri, Edirne	2636926	4171385	4	9
+Muratpaşa Belediyesi Oyak Spor Tesisleri	937. Sk. No:12, Muratpaşa	3073453	3689197	24	4
+Tibaş Vakfı İnciraltı Spor Tesisleri	Berrak Sk. No:10/1, Balçova	2702849	3841157	24	9
+İzmir Atlı Spor Kulübü Tesisleri	Uğur Mumcu Caddesi 126, Buca	2716115	3838272	24	9
+T.C. Şarköy Belediyesi Sosyal Tesisleri	Barbaros Hayrettin Paşa Cd. NO: 12, Şarköy	2709977	4060833	4	9
+Perfetti Van Melle Uretim Tesisi	3125. Sokak, Esenyurt	2862945	4105014	33	9
+Küçükçekmece Belediyesi Soğuksu Sosyal Tesisleri	Aşık Veysel Cd. No:117, Küçükçekmece	2877146	4100282	1	9
+İstanbul Büyükşehir Belediyesi Sosyal Tesisleri	Küçükçekmece Sosyal Tesisi, Altın Sokak 18	2876516	4099996	1	9
+Guzel Masal Dugun Tesisleri ve Havuzbasi	Merkez Mah., Yıldırım Beyazıt Cad, Neval Sk. No:9, Bahçelievler	2882865	4101219		9
+Fatih Belediyesi Catladikapi Sosyal Tesisleri	Kennedy Cad. No:8, Fatih	2897330	4100187	1	9
+Yıldırım Bosna Spor Kulübü Tesisleri	Şehir Parkı Caddesı, Bayrampaşa	2889098	4105885	2	9
+Albayrak spor halı saha tesisleri	karayolları mah. hekimsuyu caddesi, Sultangazi	2890824	4108799	33	9
+Meram Belediyesi Ladikli Spor Tesisleri	Küçük Kovanağzı Cd. Meram Belediyesi Ladikli Spor Tesisleri No:65	3246893	3784591	24	9
+Ankara Basketbol Kulübü Spor Tesisleri	1290. Sk. 1/C, Çankaya	3282270	3989425		4
+Ormanika Kahvaltı Alabalık ve Kamp Tesisi	1. Cd No: 260, Yalova	2922884	4057108		4
+Darıca Belediyesi Sancaktepe Sosyal Tesisi	Gazanfer Sokak 4, Darıca	2939130	4077406	2	9
+Şişecam Sosyal Tesisleri Pixnix Cafe	Cumhuriyet mahallesi Şişecam yolu Sokak No: 21 Gebze/KOCAELİ, Darıca	2934789	4079903		9
+İBB Bostancı Sahil Spor Tesisi	Çetin Emeç Blv. no:4/1A, Kadıköy	2908885	4095419	24	9
+FENERBAHCE SK Topuk Yaylasi Tesisleri	"Bolu Dagi, Duzce", Maltepe	2909779	4095147	24	9
+I B B Cubuklu Sosyal Tesisleri	Şehit Ersin Güner Cad, Beykoz	2908341	4110651	2	9
+Sancaktepe Belediyesi Pasakoy Sosyal Tesis	Nahide Sk. No:6, Sancaktepe	2927511	4101862	2	9
+Hipodrom Arena Go-Karting Tesisleri	75.yıl Hipodrom Fuar Alanı 18 İstanbul Cd, Batıkent, Etimesgut	3267770	3996568		9
+İzmit İçme Suyu Arıtma Tesisi	Cumhuriyet Cd. 235 A, Başiskele	2998183	4070900		9
+Ako Turbo Aku Uretim Tesisleri	Ankara, Çankırı	3350969	4036900	33	9
+Gözde Restaurant & Cafe & Sosyal Tesis	Çorum Caddesi 5, İskilip	3449079	4069236	1	9
+Onur Park Plus Tesıslerı(TOSYA)	Atatürk Caddesi 212, Tosya	3400181	4097935	3	9
+Kahraman Dinlenme Tesisi Ve Et Lokantasi	Mehmetbey Köyü, Afşin	3647016	3809673	1	9
+Cemilusta Et ve Et Ürünleri Tesisi	Düzköy Cd. No:88, Akçaabat	3958802	4100827	33	9
+Giresun Belediyesi Sosyal Tesisleri Kale	Mesiresi, Hasan Ali Yücel Cd. No:98, Giresun	3838995	4092192	1	9
+Alanya Meteoroloji Mudurlugu ve Uluslararasi Egitim Tesisleri	Meteoroloji Sk. No:3, Alanya	3198036	3655043		9
+Gaziemir Gücü Halı Saha Spor Tesisleri	Cengizhan Caddesi 40, Gaziemir	2712356	3831841		9
+Lezita - Abalıoglu Et Entegre Tesisi Subesi	Ankara Caddesi 1, Kemalpaşa	2761611	3848281		9
+Pınar Su Madran Tesisleri Bozdogan Aydın	Yazıkent Yolu üzeri Bozdoğan	2833324	3767000	1	9
+Yesil Yıldırım Hunkar Kosku Sosyal Tesisleri	4. Vakıf Sokak 1, Yıldırım	2906551	4017419	1	9
+Yıldız Petrol Dinlenme Tesisleri Afyon / Dazkırı	Denizli - Ankara Karayolu Dazkırı - Ankara Istikameti 2.Km	2987772	3793309		9
+SÇ Park Yöresel Ürünler Ve Dinlenme Tesisleri	Uşak Caddesi No:6, Sinanpaşa	3039593	3879577	1	9
+Ali Baba'nın Çifliği / Ladik Opet Tesisleri	Cumhuriyet Caddesi 30, Sarayönü	3241024	3827060	1	9
+Kozanoğlu Kamyoncu Konağı / Mucur Dinlenme Tesisi	Ankara Kayseri Yolu, Hacıbektaş Yol Ayrımı No:48, Mucur	3443594	3905350	1	9
+Tuzla Belediyesi Ay Yildiz Sosyal Tesisleri	Şehitler Cd. No:14, Tuzla	2931252	4081542	1	9
+Çayırova Erişler Şelale Park Sosyal Tesisleri	Uğur Mumcu Caddesi 72, Çayırova	2938196	4082403	2	9
+Boyner Depo Ekol Lojistik Sakura Tesisi	Çayırova	2940593	4085583		4
+Green Paradise ~ YeŞİL Cennet TurİStİK TesİSlerİ	Ferhatpaşa yolu Büyükbakkalköy Maltepe	2919637	4096737	1	9
+Mahdumlar Koyu Alabalık Uretim Tesisi Ve Restaurant	Mahdumlar köyü, Taraklı	3056449	4044790	1	9
+Arslan Bey Konağı Özel Konaklama Tesisi	Hızırfakı mahallesi Ankara caddesi, Büyükkapı Sk. No:253, Mudurnu	3121906	4045587	4	9
+Reyhanlı Belediyesi Sosyal Tesisler - Göl Gazinosu	Yenişehir Mah., Abdurrezzak Alkan Cad., Reyhanlı/hatay	3657005	3623640	1	9
+Samsun İlkadım Belediyesi Gazi Sosyal Tesisleri	Fevzi Çakmak Mah. Gazi Ethempaşa Bulvarı Bandırma sokak, İlkadım	3632520	4127185		9
+Mavi Ay Alabalik Uretim Ve Dinlenme Tesisleri	Borçka	4157061	4138334	1	4
+Turistik Elmas Dinlenme Tesisleri & Su Dünyasi Aquapark	Karakol Sokak 3, Sarıgöl	2866751	3823867	4	9
+Tekno Kauçuk Sanayii Anonim Şirketi GOSB Tesisi	Doğan Lastik Fabrikası, İhsan Dede Cd. No:126, Gebze	2942416	4086499		9
+Şile Belediyesi Çamlık Mercan Köşk Sosyal Tesisi	Ortanca Sk, Şile	2961412	4117147	1	9
+Bozüyük Ceza İnfaz Kurumu Zeki Bayrak Sosyal Tesisleri	Atatürk Caddesi 224, Bozüyük	2999220	3992598	1	9
+Özkorkmaz Sıhhi Tesisatçı Su Arıza Kaçak Tespiti Çeşmeci Konya	Tatlıcak Mahallesi Üçkuyulu Sokak No 1/2/N Karatay/KONYA	3255570	3787223	33	9
+Solmaz Tesisat	Atatürk Cd. 3. Sk. No11, Edremit	2674614	3956823		9
+Koyuncuoğlu Tesisat	Cumhuriyet mahallesi hamidiye caddesi.22, Hamidiye Cd. no:22A, Çanakkale	2639531	4009596		9
+Susurlukmetro tesisleri	Bursa Balıkesir Yolu, Susurluk	2816088	3993652	1	9
+Sonmez Tesisleri	Bucak Antalya Karayolu Üzeri 6 Km	3054337	3740877	1	9
+Konservatuar Tesisleri	Talatpaşa Bulvarı 167, Mamak	3287694	3993525	1	9
+ÇAKAR Tesisleri	Sakarya, Eskişehir Yolu Karaçam, Geyve	3034663	4064992	1	9
+Dolunay Tesisi	Garaşlar Sok No:27 Geyve	3032829	4057038	1	9
+Gölcükspor tesisleri	Namık Kemal Cd. No:36, Gölcük	2983874	4072106		9
+Dervişan Tesisleri	Mehmet Aslan Cd. No:222, Samandağ	3594582	3608223	4	9
+Mese Tesisleri	Toptepe, Canik	3636718	4126194	2	9
+Buzluk TesİSlerİ	Alayaprak mah:no 33 anguzu baba yolu üzeri 11. km, Elâzığ	3929418	3873482	1	9
+Orduspor Tesisleri	Durugöl Mah, Altınordu	3792305	4098179	24	9
+Dsi Sosyal Tesisleri	Bornova	2719645	3844920	1	4
+Asparan Gölmar Tesisleri	Asparan mevkii, Datça yolu üzeri İçmeler, Marmaris	2818976	3682154	1	9
+Dağlarbaşı Dinlenme Tesisleri	Seydikemer, Antalya Fethiye Yolu, 48860 Seydikemer/Muğla	2973297	3692662	1	9
+Oflaz Futbol Tesisleri	Kemer	3055324	3661489		4
+Valet Et Tesisi	Paşa Kemeri Caddesi 26, Serik	3101241	3688766		9
+Valet Et Tesisi	Paşa Kemeri Caddesi 26, Serik	3101026	3689240		9
+Yanıslı Agaclı Tesisleri	Aydıncık	3348296	3615706	1	4
+Tepe Sosyal Tesisleri	TEPE SOSYAL TESİSLERİ, Su Deposu Mevkİ No 5, Menemen	2707173	3860473	1	9
+Organize Spor Tesisleri	Çiğli Atatürk Organize Sanayi Bölgesi	2703941	3849318	24	9
+Kemalpasa Spor Tesisleri	Kirazlı Caddesi 60, Kemalpaşa	2741076	3843201	24	9
+Kayalıoglu Sosyal Tesisleri	Kayalıoğlu Sosyal Tesisler, Akhisar	2776533	3888449	1	9
+Çelikkol Dinlenme Tesisleri	D550, Çine	2811891	3749100	1	4
+Kıyak Dinlenme Tesisi	Ulucami 374 Sok, Akhisar	2783587	3893981	1	9
+Uzun Alabalık Tesisi	Mustafakemalpaşa	2839236	3992669	1	4
+İhsaniyespor Sosyal Tesisi	Gonca Sk. No 13, Nilüfer	2898963	4021933		9
+Sarikavak dinlenme tesisi	Muğla Yolu Üzeri, Kale	2885124	3744062	1	9
+Dsi Dinlenme Tesisleri	Seyhan baraj, Çukurova	3533098	3704171		9
+Hafa Dinlenme Tesisleri	avrupa otoyolu, 59850, Çorlu	2801105	4120435	1	9
+Çatalcaspor Futbol Tesisleri	Çatalca Subaşı Yolu No:65	2845231	4118097		9
+Erbabı Sosyal Tesisleri	91. Sokak 4, Sultangazi	2885014	4111249	1	9
+Boğazköy Aden Tesisleri	Aden Boğazköy Tesisleri, Arnavutköy	2877533	4116216	1	9
+Boğazköy Aden Tesisleri	Eski Edirne Asfaltı Caddesi 1266, Arnavutköy	2876758	4118538	1	9
+Zeytinburnu Sosyal Tesisler	Gratis Zeytinburnu 58 Bulvar Caddesi, 58. Bulvar Caddesi 145/A	2890507	4099129		9
+Belgradkapı Sosyal Tesisleri	Belgradkapı Yolu 5, Zeytinburnu	2891783	4100000		9
+Halic Sosyal Tesisler	Yavuz Sultan Selim Mah, Fatih	2895716	4102825		9
+Altıpas Spor Tesisleri	Emek Mahallesi, Osman Gazi Cd, Burdur	3025638	3771648		9
+Etmola dinlenme tesisleri	kusura köyü sandıklı antalya karayolu 12.km	3022736	3836548		9
+Baskan Ulupınar Tesisleri	"Güney Kasabası, İzmir BLV. No:111"	3010008	3879515	1	9
+KDS Tepepark Tesisleri	Ulusal Sk. 31 a, Selçuklu	3251380	3796384	4	9
+KUMALAR dinlenme tesisi	Cumhuriyet Caddesi No:121, Çay	3099511	3859629	24	9
+DİNÇLer Sihhİ TesİSat	Yıldırım, Zafer Cd, Sultandağı	3122879	3853271		9
+ILGIN Termal Tesisleri	ılgın kaplıcaları	3188894	3827818	33	9
+İNSU Dinlenme Tesisleri	Cumhuriyet Caddesi 49, Sarayönü	3237505	3820841	1	9
+Akademi Bilardo Tesisleri	711. Sk. 3 A, Aksaray	3403065	3837273		4
+Vatan Dinlenme Tesisi	Vatan Dinlenme Tesisleri, Ereğli	3399457	3754284		9
+Kahya sosyal tesisleri	Örentepe Caddesi 20, Develi	3546191	3836941	24	9
+TSOF Kulu Tesisleri	Ankara - Adana Yolu 84. Km, Gölbaşı	3296899	3927006		9
+Sırcalı Alabalık Tesisi	Sırçalı Kasabası, Boğazlıyan	3514159	3932827	24	9
+Yildirimlar DİNlenme TesİSlerİ	Ankara Kırıkkale Yolu 58. Km, Yahşihan	3339907	3993120	1	9
+Ulusoy Dag Tesisleri	Ulusoy Dinlenme Tesisi, Sungurlu	3462115	4025885	1	9
+ÖZyildiz DİNlenme TesİSlerİ	Kırıkkale - Samsun yolu 35. Km, Balıseyh	3388274	3994044	1	9
+Tesvikiye Spor Tesisleri	Tesvikiye Koyu, Çınarcık	2907928	4063454		9
+Uludağ Zirve Tesisleri	Uludağ 2. Oteller Bölgesi Kurbağa Kaya Teleferik Tesisleri, Osmangazi	2914173	4011870	2	9
+Çamlık Spor Tesisleri	Erguvan Sokak 2, Pendik	2928063	4092844	24	9
+Yakacık Spor Tesisleri	Vatansever Caddesi 3, Kartal	2922211	4091442	24	9
+Dolunay Spor Tesisleri	Ulucan Cd. No:16, Sancaktepe	2923643	4098719		9
+Alemdağ SPOR Tesisleri	126. Sokak 13, Çekmeköy	2923557	4104797	24	9
+Aytepepark & Turistik Tesisleri	Servetiye Cami Köyü, Aytepe Mah. No:25, Başiskele	2994353	4059998	4	9
+İlhan tan tesisleri	Eskişehir yolu üzeri, Geyve	3027531	4052103	1	9
+Elli4 Park Tesisleri	Yağcılar Cd. No:270, Akyazı	3065349	4068009		9
+VadiZir Sosyal Tesisi	Yenikent zir vadisi, Sincan	3252445	3998914		9
+Yazlık Kadırga Tesisleri	Yazlık kadırga tesisleri , Kocaeli, Türkiye, Gölcük	2987152	4069504	1	9
+Guleryuz Turistik Tesisleri	Çevre Yolu Blv. No:5, Çorum	3501868	4057670	1	9
+Derince Birlikspor Tesisleri	Sırrıpaşa Mah, Derince	2982093	4075943		9
+Cenesuyu Dolum Tesisleri	Ertuğrul Gazi Bulvarı 40, Derince	2983631	4077197		9
+Kelebek Spor Tesisleri	Salim Dervişoğlu Caddesi 6, İzmit	2988955	4076143	32	9
+Pınar Alabalık Tesisi	Kavak Köyü. Kavak Köyü, Arhavi	4129636	4131156	1	9
+Derindere Dinlenme tesisleri	Osmancık Istanbul karayolu 10.km	3469982	4097090	1	9
+Kucuk Melen Tesisleri	D-100 Karayolu üzeri Çerkez Taşköprü mevki Düzce-Merkez	3111061	4084887	1	9
+Park Ganita Tesisleri	İstanbul Samsun Yolu, Osmancık	3454340	4105580	4	9
+Bil Sosyal Tesisleri	Haydar Aliyev Ceyhan Deniz Terminali Gölovası Mevkii Ceyhan	3590646	3688499		9
+Doğanlar Dinlenme Tesisi	Sivas-Yozgat Karayolu, Akdağmadeni Girişi	3586976	3967256	1	9
+Onur Sıhhi Tesisat	Karanfil Sk. 3 A, Tekkeköy	3645871	4121870		9
+Yolspor Samsun Tesisleri	Alaçam Cd. No:48, Atakum	3630705	4132320		9
+Ulu Dinlenme Tesisleri	Narlı mahallesi 31.sokak bar-gün petrol no 2/z1, Pazarcık	3713493	3739597		9
+Terme Ulusoy Tesisleri	Samsun-Ordu Yolu No:61, Terme	3705561	4116964	1	9
+Gölpinar Dinlenme Tesisleri	Pembe Gül Sokak 5/1, Gürün	3725990	3872225	10	9
+Pirsultan Sosyal Tesisi	59113. Cd, Şehitkamil	3736531	3708894		4
+Beybahçe Sosyal Tesisi	Beybahçe Mahallesi 14 nolu sokak no : 1, Şahinbey	3739432	3704241		9
+Baha Spor Tesisleri	765. Sk, Haliliye	3880564	3716079		4
+Emmoş Bucak Tesisleri	Selahattin-i Eyyubi Blv No:4 63600 D:l, Siverek	3930614	3774122	1	9
+Geçgeller Dinlenme Tesisleri		4015295	3720755	24	4
+Şeyhan Dinlenme Tesisleri	Artuklu	4063783	3744452	1	4
+Güneşli Bahçe Tesisleri	Samsun	3585548	4144611	1	4
+Alucra Alabalık Tesisleri	Bayburt- Şebinkarahisar Yolu, Alucra	3878815	4030523	1	9
+Hamsiköy Kardak Tesisleri	Bekçiler Mevkii, Hamsiköy, Maçka	3942607	4067432	1	9
+Yanıkoglu Alabalık Tesisi	Trabzon	3945591	4094136	1	4
+Kazıklı Dağ Tesisi	kazıklı yaylası, Trabzon	3975068	4065614	2	9
+Özmen Dinlenme Tesisi	Taşlıburç Köyü	4130231	3719229	1	9
+Sosyal Tesisler Dsi Fethiye	Fethiye	2911627	3662555		4
+Koçubaba Narenciye Paketleme Tesisi	Hal Caddesi 37, Finike	3021159	3633821		9
+Uyaroğlu Muz Sarartma Tesisi	kestel, Alanya	3208917	3650647		9
+Cigli Atıksu Arıtma Tesisi	Çiğli Atıksu Arıtma Tesisi	2700771	3847870		9
+Kıvanç Dağ Spor Tesisleri	33. Sokak No:6, Edremit	2704099	3957210	24	9
+Aydın Mola Dinlenme Tesisleri	Devlet Karayolu, Sultanhisar	2822951	3788866	1	9
+Eksidere Dag Ilicasi Tesisleri	Gönen	2756312	4002962	4	4
+Narlıbahçe Kır Düğün Tesisleri	Salihli	2811421	3845591		4
+Baştur Petrol & Dinlenme Tesisleri	Bandırma Caddesi 18, Biga	2744455	4028180	14	9
+Nilufer Belediyesi Spor Tesisi	Ahıska Cd, Nilüfer	2893810	4019697	24	9
+Deniz Koskler Sosyal Tesisi	Dr. Sadık Ahmet Cad Eski İett Kampı Avcılar	2874461	4097725	33	9
+L'oreal Istanbul Uretim Tesisleri	İstiklal Caddesi 2, Beylikdüzü	2864336	4103972	33	9
+IBB Kucukcekmece Sosyal Tesisleri	Fatih Mahallesi Yalı Caddesi, Altın Sk. No:16, Küçükçekmece	2876526	4099984	1	9
+Mavipark Turizm Dinlenme Tesisi	İstanbul Cd. No:53, Eyüpsultan	2882361	4122837	1	9
+Taksim Süleyman Seba Tesisleri	Çobanoğlu Sk. No:84, Şişli	2897948	4105085		9
+Rami Park Sosyal Tesisleri	Reşadiye Cd. No:6, Eyüpsultan	2891972	4104908	1	9
+Yesilpınar Yaglıdere Sosyal Tesisleri	Girne Cad, Gaziosmanpaşa	2891639	4107157	24	9
+Beyaz Cafe Sosyal Tesisleri	Kağıthane	2896701	4108339	2	4
+Balmumcu Jandarma Sosyal Tesisleri	Şakir Kesebir Cd. No:1, Beşiktaş	2901386	4106207		9
+Çamlaraltı Dinlenme Tesisleri - Seydiköy	Burdur-antalya Yolu, Ağlasun	3055935	3749091	1	9
+Aglasun Onur Alabalık Tesisleri	Yeşilbaşköy-Eynazlı Mah. Burdur Cad. Ağlasun	3047651	3765060	1	9
+Atlıhan Aile Dinlenme Tesisi	Beyşehir Caddesi 1, Meram	3207611	3787352	1	9
+Biriz Ayçekirdeği Eleme Tesisleri	Çal	2947291	3793239	33	4
+Dinarelli Lavanta Dinlenme Tesisleri	Dinar Küme Evler 7	3019241	3814244	1	9
+Aksehir Ceylanlar Dinlenme Tesisleri	Akşehir Caddesi 2KM	3142058	3838021	1	9
+Mevlana MolaPark Dinlenme Tesisleri	Altuntaş, 42581 Akşehir/Konya yakınında	3152570	3833861	1	9
+Özyurt Alabalık Tesisi Niğde	ÖZYURT KÖYÜ, Polatlı	3206882	3921079	1	9
+Babaoglu Petrol Dinlenme Tesisi	Polatlı	3228000	3970710	4	4
+Zığra Mahallesi Sosyal Tesisi	Merkez, Kütahya	3004600	3940805	2	9
+Afyon Seripek Dinlenme Tesisi	Afyon-Antalya Karayolu Küme Evler 16, Sinanpaşa	3038610	3879330	1	9

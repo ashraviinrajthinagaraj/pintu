@@ -1,0 +1,401 @@
+#3_53_80 4_117_162 4_117_163 4_116_163 4_116_162 3_63_81 3_65_79 4_116_164 4_117_164 3_65_80 3_52_76 3_63_80 3_77_75 3_54_76 3_53_83 3_73_81 3_65_72 3_52_79 3_54_79 3_54_82 3_64_75 3_54_74 3_58_77 3_55_80 3_84_76 3_59_80 3_74_73 3_61_73 3_63_73 3_54_77 3_56_82 5_231_328 5_230_328 5_230_329 5_231_329 4_114_164 4_114_165 4_115_165 3_58_75 3_70_84 3_77_82 3_80_81 3_60_72 3_53_81 3_55_76 3_55_79 3_62_77 3_72_74 3_79_82 3_81_82 3_56_73 3_53_79 3_57_81 3_59_78 3_58_80 3_69_81 3_63_82 3_76_75 3_76_81 3_86_76 3_83_82 3_53_82 3_62_73 3_71_74 3_72_82 3_79_81 3_61_79 3_67_79 3_72_72 3_74_82 3_67_82 3_74_74 3_80_75 3_88_79 3_55_74 3_54_75 3_55_75 3_56_80 3_70_74 3_70_77 3_60_81 3_61_81 3_59_81 3_64_82 3_75_74 3_66_74 3_67_77 3_76_76 3_82_79 3_68_73 3_53_77 3_60_76 3_63_77 3_74_76 3_66_82 3_73_73 3_77_81 3_66_78 3_71_77 3_76_80 3_83_75 3_86_77 3_60_82 3_60_75 3_61_82 3_72_73 3_78_75 3_86_79 3_69_73 3_59_75 3_59_77 3_70_73 3_68_79 3_73_75 3_72_80 3_74_79 3_61_75 3_53_78 3_52_80 3_57_73 3_59_72 3_59_73 3_58_73 3_65_73 3_67_72 3_66_73 3_53_76 3_54_81 3_54_78 3_54_80 3_56_75 3_55_77 3_56_74 3_55_78 3_57_77 3_56_77 3_57_78 3_56_76 3_57_80 3_57_79 3_55_81 3_55_82 3_55_83 3_54_83 3_59_74 3_61_74 3_63_75 3_65_75 3_59_76 3_58_79 3_60_79 3_62_78 3_62_76 3_63_76 3_64_79 3_68_75 3_69_74 3_65_77 3_67_76 3_68_76 3_69_75 3_69_77 3_70_76 3_68_78 3_67_78 3_69_79 3_70_79 3_66_79 3_59_82 3_66_80 3_67_81 3_71_81 3_69_80 3_64_81 3_65_82 3_62_81 3_68_82 3_62_82 3_71_72 3_73_72 3_72_78 3_73_80 3_71_83 3_73_74 3_73_76 3_70_81 3_73_82 3_74_77 3_64_83 3_76_73 3_75_75 3_75_77 3_75_76 3_77_74 3_77_76 3_79_74 3_81_74 3_78_77 3_79_78 3_78_79 3_80_77 3_81_75 3_82_75 3_75_79 3_75_80 3_66_83 3_67_83 3_68_83 3_81_77 3_82_77 3_82_76 3_77_80 3_78_81 3_79_80 3_78_80 3_78_82 3_75_82 3_80_80 3_82_80 3_82_74 3_83_77 3_83_78 3_84_75 3_83_74 3_84_74 3_83_80 3_84_80 3_85_80 3_85_78 3_84_78 3_86_78 3_86_80 3_87_80 3_82_82 3_86_81 3_85_81 3_87_75 3_84_82 3_85_82 3_64_72 3_78_73 3_58_72 3_58_78 3_58_74 3_63_74 3_61_77 3_60_78 3_70_78 3_70_82 3_75_73 3_76_74 3_77_73 3_79_79 3_69_82 3_57_76 3_59_79 3_67_75 3_68_80 3_75_81 3_81_76 3_60_74 3_65_76 3_60_80 3_57_75 3_52_81 3_52_83 3_55_73 3_61_72 3_64_73 3_56_78 3_56_79 3_69_78 3_57_74 3_85_77 3_81_81 3_72_83 3_61_76 3_62_79 3_63_78 3_64_76 3_60_77 3_65_78 3_67_74 3_68_74 3_69_76 3_68_77 3_61_80 3_64_80 3_65_81 3_66_81 3_68_81 3_71_79 3_71_80 3_71_82 3_71_78 3_72_76 3_72_81 3_72_79 3_72_75 3_73_79 3_73_78 3_74_78 3_74_80 3_75_78 3_76_78 3_76_77 3_77_78 3_78_76 3_80_73 3_77_79 3_79_77 3_79_76 3_80_76 3_74_81 3_69_83 3_70_83 3_80_79 3_82_81 3_81_79 3_83_79 3_84_77 3_85_79 3_85_74 3_88_77 3_83_81 3_87_81
+İstikbal	Konyaaltı	3059838	3684444	33	4
+Istikbal	Keykubat Blv. No:63, Alanya	3199970	3655713	33	9
+İstikbal	Balatçık Mah. Anadolu Caddesi No: 1271 35620 Çiğli İzmir manmaraş	2704731	3850775	33	9
+İstikbal	Kaleiçi Mah. Karadeniz Caddesi 50 Çatalca İstanbul : 54 Merkez	2845400	4114731	33	9
+İstikbal	İkizler Sk. No:53, Bayrampaşa	2889322	4106442	33	9
+Istikbal	Halk Cd. No:56, Pamukkale	2909179	3778111	33	9
+İstikbal	Mithatpaşa Cd. No:116, Ümraniye	2911399	4102178	33	9
+İstikbal	Erol Kaya Sk. No:36, Yenimahalle	3279657	3998362	33	9
+İstikbal	Yeni Mah.Dr. Ahmet Örs Cad. No: 9/A 57010 Merkez Sinop amonu	3515320	4202426	33	9
+İstikbal	Körliman Mah. Amiral Şükrü Okan Caddesi No: 33 28500 Tirebolu Giresun	3884116	4100573	33	9
+İstikbal	Yavuz Selim Cd. No:29/A, Of	4025891	4094138	33	9
+Istanbulimpro	Şadırvan Pasajı, Halitağa Cd. No:28, Kadıköy	2902934	4099219		9
+Iston	Istanbul Chamber of Commerce Palace, Oruç Reis Mh. Vadi Cd, Giyimkent, Esenler	2887173	4106911		9
+İstiklal İlkokulu	Zafer Mh. Mevlevihane Cd. Pk:55060 İlkadım/samsun	3633787	4128657	10	9
+İstanbul Pastanesi	Belediye Cd. No:88, Salihli	2813640	3848531	33	9
+İstinyePark İzmir	BAHÇELERARASI MH ŞEHİT BİNBAŞI ALİ RESMİ TUFAN SOK. NO:3, Balçova	2706829	3839924		9
+İstanköy Pastaneleri	Avcı Sokak 3, Kuşadası	2726176	3785614	33	9
+İstanköy Balıkçısı	Atatürk Blv. No:19, Kuşadası	2725624	3786123	1	9
+İstasyon Cafe	Ressam Şeref Akdik Sokağı 20a, Kadıköy	2902594	4098536	2	9
+Gents Istanbul	Suadiye Mah. Kazım Ozalp Sk Alp Yalman Plaza B Blok No.60/1, D:2, Kadıköy	2907273	4095913	33	9
+Istanbul Akvaryum	Şenlikköy Mah, Bakırköy	2880000	4096416	32	9
+Westside İstanbul	Mehmetçik Caddesi 10, Beylikdüzü	2865157	4100721		9
+360 Istanbul	İstiklal Cd. No:163 Kat:8, Beyoğlu	2897667	4103267	1	9
+Istinye Park	Katar Cd No:11, Sarıyer	2903330	4111039	19	9
+Tema Istanbul	Küçükçekmece	2876533	4105233	32	4
+Mall of Istanbul	Süleyman Demirel Blv No:7, Küçükçekmece	2880755	4106250	19	9
+Kolici.com İstoç	2432. Sokak No:115, Bağcılar	2882297	4106676	33	9
+Kasap İstanbul	İstanbul Cd. No:2, Çatalca	2849729	4122956	1	9
+İstinye Üniversitesi	Tayyareci Sami Sokak 3, Zeytinburnu	2890908	4101620	11	9
+Adahan Istanbul	General Yazgan Sokak 14, Beyoğlu	2897315	4102921	4	9
+Istanbul BALIK	Galata Köprüsü, Fatih	2897423	4102129	1	9
+Matiate İstanbul	Hisaraltı Cd. no:11, Fatih	2896038	4102349	3	9
+Forum Ístanbul	Yorum Sk, Bayrampaşa	2889615	4104567	33	9
+The Peninsula Istanbul	Kemankeş Cd. No:34, Beyoğlu	2897790	4102304	4	9
+Richmond Istanbul	İstiklal Cd. No:227 Tünel, Beyoğlu	2897562	4102981	4	9
+Ada İstiklal	İstiklal Cd. Aznavur Pasajı No:110 No:108 Kat:7, Beyoğlu	2897673	4103326	1	9
+1924 Istanbul	Olivya Geçidi Sok. 7-A, Beyoğlu	2897605	4103283	1	9
+Jash Istanbul	Cihangir Cd. No:9, Beyoğlu	2898652	4103122		9
+Roxy Istanbul	Sıraselviler Caddesi 1, Beyoğlu	2898436	4103365		9
+Oligark İstanbul	Muallim Naci Cd. No:58, Beşiktaş	2903466	4105623		9
+Batard istanbul	Cumhuriyet Mahallesi, Gökkuşağı Sok, Silahşör Cd. 15D, Şişli	2898109	4105641	1	9
+Zula istanbul	Harbiye Çayırı Sk. 101a, Şişli	2898476	4104544	3	9
+Divan İstanbul	Asker Ocağı Cd. No:1, Şişli	2898707	4104099	4	9
+Nice Istanbul	Mevlana mah. hekimsuyu cad. avrupa konutları tem2 çarşı niceistanbul, Gaziosmanpaşa	2890807	4108749	3	9
+Istanbul Agac A.S.	Fatih Sultan Mehmet Blv 26 G, Eyüpsultan	2892634	4109316	20	9
+InterContinental Istanbul	Asker Ocağı Cd. No:1, Beyoğlu	2898784	4104008	4	9
+IST TOO	Hayrettin İskelesi Sk. No:1, Beşiktaş	2900535	4104033	1	9
+Madhu's Istanbul	Acısu Sk. No:19, Beşiktaş	2899818	4104064	1	9
+Chanel Istinye	Katar Cd No: L D:407 34460, Sarıyer	2903420	4111137	33	9
+Ekinciler İstanbul	Abide-i Hürriyet Caddesi 159, Şişli	2898748	4106194	33	9
+Hobo Istanbul	Vapur İskelesi Sokak 17, Beşiktaş	2902536	4104760		9
+Cipriani Istanbul	Maçka Cd. No:33 D:c, Şişli	2899436	4104752	1	9
+Spago Istanbul	The St. Regis Istanbul, Mim Kemal Öke Cd. No:35, Şişli	2899268	4104776	1	9
+Nobu Istanbul	Askerocağı caddesi, Elmadağ Cd. Süzer Plaza No:6, Şişli	2899254	4104010	1	9
+Prada Istanbul	No:2, Koru Sk. No:2, Beşiktaş	2901701	4106629	33	9
+Isokyo Istanbul	Zorlu Center - Shopping Mall, Vadi Caddesi, Beşiktaş	2901783	4106675	1	9
+Sakhalin Istanbul	Koru Sk, Beşiktaş	2901770	4106739	1	9
+Korto Istanbul	Kuruçeşme Mahallesi Muallim Naci Caddesi, ÖksüzÇocuk Sk No: 7, Beşiktaş	2903531	4105941	1	9
+Zaaf İstanbul	Dereboyu Caddesi, Ambarlıdere Sk. No: 17/A, Beşiktaş	2902263	4105651	1	9
+Jain İstanbul	Bebek Arnavutköy Cd No:87, Beşiktaş	2904375	4106754	1	9
+Korupark İstanbul	Bahçeköy Cd. No:81, Sarıyer	2901623	4116150		9
+Uniq ıstanbul	Ayazağa Cendere Caddesi 4h, Sarıyer	2900747	4110795		9
+Novart İstanbul	Yeşilce, Kağıthane Barbaros Cd. No:41 D:1, 34418 Kağıthane/İstanbul	2900427	4109676		9
+Beymen İstinyePark	İstinyepark AVM, İstinye Bayırı Cd AVM No:476-477-481, Sarıyer	2903067	4110979	33	9
+Zuma Istanbul	İstinye Mahallesi Bayır Çıkmazı, park No:461, Sarıyer	2903134	4111004	1	9
+Padoca Istanbul	Emirgan Sk. No:6/B, Sarıyer	2904658	4110546	2	9
+Spicy İstinye	Poligon Cd. No:1, 34460, Sarıyer	2904005	4111503	3	9
+Herise İstanbul	Kongre Cd. No:15/A, Sarıyer	2904056	4110917	1	9
+Efendy İstanbul	Nisbetiye Caddesi 13, Beşiktaş	2901971	4107589	1	9
+Avis İstinye	İstinye Mahallesi Sarıyer Caddesi No:70/A, İstanbul	2904715	4112103		9
+Köşebaşı İstinye	28 A İstinye Caddesi, Sarıyer	2905892	4111458	1	9
+Istinye Lostra	İstinye Mahallesi Çayır Caddesi, Dere Sk. No:12, Sarıyer	2905354	4111443		9
+İstikbal Kartal	Cevizli D-100 Güney Yanyol 15/6, Kartal	2919719	4091068	33	9
+Tike İstMarina	İSTMarina AVM, Ankara Cd. No: 147/8, Kartal	2920817	4088434	1	9
+Beacon IST	Ülkü Sk. No:8 A, Kadıköy	2907678	4096117	2	9
+Sapa İstanbul	Rüya Sk. No:12 D:18A, Ataşehir	2910728	4098132	1	9
+Wynhouse Istanbul	Halk Cd. No:85, Ataşehir	2910376	4098786	24	9
+Efrouz İstanbul	Batman Sk. No:4, Kadıköy	2908576	4098720	1	9
+TED Istanbul	No, 9. Cd. No:7, Beykoz	2912330	4111035	10	4
+istek Börek	Yalnız Selvi Cd. No:8/b, Kartal	2920976	4091332	33	9
+Exen istanbul	Paksoy Sokak No:24, Ümraniye	2909122	4103230	32	9
+Bazlama İstasyonu Çarşı	No:7, Fethiye	2911107	3662128	3	4
+MediaMarkt İzmir İstinyePark	3 Ş. B. Ali Resmi Tufan Caddesi, Balçova	2706811	3839923	33	9
+İSTEK İzmir Okulları	2040. Sk. No:13, Karşıyaka	2707148	3846897	10	4
+Halkapınar Metro İstasyonu	1561 Sokak, Halkapınar, Konak	2716894	3843513	30	9
+İstikbal Yüksek Ticaret	Kurtuluş Mah. Bahçeli Sok. No: 2/A, Alaşehir	2852056	3836123	33	9
+Galeri İstanbul Bebe	Müftü Şevket Cd. No:9/a, Gönen	2764964	4010610	33	9
+İstanbul Kır Pidesi	Yapı Kredi Karşısı, İstanbul Cd. No:23, Düzce	3115763	4083972	1	9
+İstanbul Kır Pidesi	Süleyman Felek Cd. No:94, Altınordu	3788133	4098355	1	9
+Akira Back Istanbul	Rauf Orbay Caddesi 2/1, Bakırköy	2885667	4097545	1	9
+Camper Capacity Istanbul	Fişekhane Caddesi, Bakırköy	2887162	4097781	33	9
+Osmangazi Metro İstasyonu	Santral Garaj, Osmangazi	2905618	4019616		9
+Istanbul Yelken Kulubu	Fener Kalamış Yolu No:12 No:12, Kadıköy	2903545	4096934		9
+İstanbul Yıldız Hotel	Kumsal cad no:19/1, Marmaraereğlisi	2792220	4097078	4	9
+West Istanbul Marina	Ulusum Cd. No:28, Beylikdüzü	2865958	4096368		9
+Denizli İstek Okulları	737. Sk. No:13, Merkezefendi	2903060	3778815	10	4
+ibis Istanbul Esenyurt	Haramidere E-5 Karayolu, Esenyurt	2866437	4100732	4	9
+İstanbul Kültür Üniversitesi	E5 Karayolu Üzeri Ataköy Yerleşkesi, Bahçelievler	2883213	4099130	11	9
+Almina Tower İstanbul	1059. Sk. No:8-10, Esenyurt	2867919	4101878		4
+Camper Akbati Istanbul	1655. Sokak, İstanbul	2866775	4105666	33	9
+Sheraton Istanbul Esenyurt	1638. Sokak 4, Esenyurt	2866465	4105658	4	9
+The Hunger Kıyı İstanbul	2. Kordon Boyu Caddesi No:4E, Büyükçekmece	2858142	4101748	1	9
+Rush Hotel Istanbul	Doğan Araslı Blv. No:189, Esenyurt	2867516	4104426	4	9
+Medicana International Istanbul	Beylikdüzü Cd. No:3	2864534	4101297	5	9
+Ataköy Metro Istasyonu	Ataköy, Şirinevler, Bahçelievler	2884566	4099152	30	9
+Istanbul Gonen Hotel	Mahallesi, Değirmenbahçe Cd. No:15, Bahçelievler	2881704	4101075	4	9
+Gorrion Hotel Istanbul	Sanayi Cd. No:9, Bahçelievler	2882170	4100264	4	9
+Atakent - KÜÇÜKÇEkmece / İStanbul	Saraybahçe Evleri, 221. Sokak	2876246	4104448	33	9
+İstanbul Liman Başkanlığı	Rıhtım Cd. No:33, Beyoğlu	2897701	4102217		9
+Bahcelievler Metro Istasyonu	Yan Yol 1, Bahçelievler	2886349	4099559		9
+Hilton Mall of Istanbul	Süleyman Demirel Blv No:7, Başakşehir	2880443	4106384	4	9
+Camper Mall of Istanbul	Süleyman Demirel Bulvarı, Istanbul	2880777	4106248	33	9
+Wanda Vista İstanbul	2664.Sokak 25 B, Küçükçekmece	2881050	4105469	4	9
+MediaMarkt Mall of Istanbul	Süleyman Demirel Bulvarı, İkitelli No: 7E1, Başakşehir	2880736	4106290	33	9
+Swatch Mall of Istanbul	No:7 Süleyman Demirel Bulvarı, İstanbul	2880645	4106263	33	9
+İstikbal Outlet Mahmutbey	İnönü Cd. No:87, Bağcılar	2882850	4105443	33	9
+Watsons 212 Istanbul	Mahmutbey Merkez Mah. Taşocağı Cad. No:5, 212 İstanbul Power Outlet, Bağcılar	2880891	4104791	7	9
+Mövenpick Living Istanbul	1500. Sk. No:12, Bağcılar	2881308	4103382	4	4
+ibis Istanbul West	Halkali Merkez Mahallesi Fatih Caddesi, Tokel Sk. No:1, Küçükçekmece	2880563	4102917	4	9
+BahÇEŞEhİR - BaŞAkŞEhİR / İStanbul	2. Cadde, Başakşehir	2866617	4107251	33	9
+Parla Beauty İstanbul	İstanbul Cad. Pelin İş Hanı No:3 Kat:2 Bakırköy	2887464	4097855	33	9
+Tarihi İstanbul Sofrası	İstanbul Cd. No:77/A, Bakırköy	2887878	4097872	1	9
+Mercure Istanbul Bakirkoy	İstanbul Cd. No71, Bakırköy	2887852	4097881	4	9
+Sotto pizza istanbul	Ülkü Sk. No:13, Bakırköy	2887399	4098875	1	9
+İstanbul Göz Hastanesi	Bahçelievler Mahallesi İzzettin Çalışlar Caddesi, Neyire Neyir Sk.	2887105	4100102	5	9
+Hermès Istanbul Airport	Terminal Caddesi, Arnavutkoy	2874283	4126219	33	9
+Hilton Istanbul Airport	Tayakadin Mahallesi, Terminal CaddeArnavutkoy, Istanbul	2874168	4125550	4	9
+Ibis Istanbul Airport	Kazım Karabekir Cd. No:221, Arnavutköy	2872082	4118441	4	9
+Novotel Istanbul Zeytinburnu	Kennedy Cad. No:56, Zeytinburnu	2890170	4098021	4	9
+Regus - Istanbul, Merter	8 Eski Çırpıcı Yolu, İstanbul	2890253	4101314		9
+Carlton Hotel İstanbul	Fevziye Cd. No:6, Fatih	2895716	4101235	4	9
+Istanbul Dental Academy	Seyitnizam Mah. Mevlana Cad No: 81-83 Kat:4, Zeytinburnu	2890649	4100930	10	9
+Esenler Metro Istasyonu	Esenler	2888850	4103726	30	4
+The Meretto Hotel Istanbul	Selimpaşa Sok. No:25, Fatih	2895395	4101058	4	9
+Glorious Hotel İstanbul	Kemal Paşa, Kemal Paşa Ordu Caddesi, Yeşiltulumba Sok. No:9, Fatih	2895448	4101003	4	9
+Istanbul Royal Hotel	Aksaray Cd. No:12, Fatih	2895473	4100862	4	9
+İstanbul Emniyet Müdürlüğü	Adnan Menderes Vatan Bulvarı 58, Fatih	2893858	4101897		9
+Kent Hotel Istanbul	Mimar kemallettin mahallesi, Ordu Cd. No:29, Fatih	2896073	4100927	4	9
+Hotel Zurich Istanbul	Vidinli Tevfikpaşa Cd. No:14, Fatih	2895817	4101175	4	9
+Antik Hotel Istanbul	Mimar Kemalettin Mahallesi, Sekbanbaşı Sk. No:6, Fatih	2896300	4100867	4	9
+Hotel Niles Istanbul	Beyazıt, Grand Bazaar Area, Mimar Kemalettin Mahallesi, Ordu Caddesi, Fatih	2896478	4100807	4	9
+Alpinn Hotel İstanbul	Tiyatro Cd. No:19, Fatih	2896584	4100824	4	9
+Soho House Istanbul	Meşrutiyet Cd. No:56, Beyoğlu	2897310	4103027		9
+Fine Dine İstanbul	İmran Öktem Cd. No:4, Fatih	2897368	4100685	1	9
+Istanbul Comfort Hotel	Göktaş Sk. no 7, Fatih	2897129	4100632	4	9
+Orient-Institut Istanbul	Galip Dede Cd. No:65, Beyoğlu	2897458	4102706	26	9
+The Bank Hotel Istanbul	Bankalar Cd. No:5 D:1, Beyoğlu	2897438	4102364	4	9
+The Galata Istanbul Hotel	Bankalar Cd. No:21, Beyoğlu	2897266	4102415	4	9
+Imagine Istanbul Hotel	Emin Sinan Hamamı Sokak 57, Fatih	2896974	4100534	4	9
+Stone Hotel Istanbul	Şht. Mehmetpaşa Ykş. No:34, Fatih	2897274	4100501	4	9
+Hotel Amira Istanbul	Mustafapaşa Sok. No:43, Fatih	2897392	4100309	4	9
+Istanbul Anatolian Cuisine	Cami Sk. No:7, Fatih	2897225	4100333	1	9
+Istanbul Ticaret Borsası	Zahire Borsası Sokak 3, Fatih	2897352	4101560		9
+Romantic Hotel Istanbul	Mimar Mehmet Aga Cad, Amiral Taftil Sok. No:17, Fatih	2897987	4100426	4	9
+Dersaadet Hotel Istanbul	Küçük Ayasofya Caddesi, Kapıağası Sk. No:5, Fatih	2897609	4100350	4	9
+Elisa Hotel Istanbul	Gelinlik Sokağı No:10, Fatih	2897515	4100335	4	9
+Poiká Coffee İstanbul	Sultan Büfe, Divanyolu Caddesi 2, Fatih	2897506	4100829	2	9
+Genius Hotel İstanbul	Kutlugün Sk. No: 9, Fatih	2898120	4100686	4	9
+Henna Hotel Istanbul	Akbıyık Cd. No:9, Fatih	2898091	4100602	4	9
+JYSK Nautilus, Istanbul	1 Fatih Sokak, Kadıköy	2903183	4099986	33	9
+Kudret Eye Istanbul	Sarayardı Cd. No:3, Kadıköy	2903281	4099792	5	9
+Istek Acıbadem Lisesi	Bağ Sk. No:6, Kadıköy	2903644	4100211	10	9
+Miniature Hotel Istanbul	Molla Fenari Sok. No:22, Fatih	2897510	4100999	4	9
+Mercure Istanbul Sirkeci	Muhzirbaşı Sk. No6, Fatih	2897510	4101450	4	9
+İstanbul Demiryolu Müzesi	Gar Pub Restaurant, Muradiye Caddesi 7, Fatih	2897676	4101506	21	9
+Barbera Hotel, Istanbul	Hocapaşa Sokak 17, Fatih	2897822	4101443	4	9
+Romance Istanbul Hotel	Hüdavendigar Cd. No:5, Fatih	2897801	4101266	4	9
+Ünalan Metro Istasyonu	Derem Sokak, Üsküdar	2906075	4099799		9
+Camper Akasya Istanbul	1 Akasya Avm, Üsküdar	2905571	4100121	33	9
+Vans Store Istanbul	İstiklal Caddesi 229, Beyoğlu	2897543	4102957	33	9
+Museum of Illusions Istanbul	İstiklal Cd. No:180 D:4B, Beyoğlu	2897486	4102921	21	9
+Rixos Pera Istanbul	Meşrutiyet Cd. No:44, Beyoğlu	2897508	4103342	4	9
+İstanbul Araştırma Enstitüsü	No:, Meşrutiyet Cd. No:47, Beyoğlu	2897509	4103284	6	9
+Galeri Nev İstanbul	Mısır Apt. İstiklal Cad. No: 163 Kat:4, Beyoğlu	2897662	4103268	21	9
+Hollanda Baskonsolosluğu Istanbul	İstiklal Caddesi 197, Beyoğlu	2897605	4103084		9
+Union Church of Istanbul	İstiklal Mahallesi, İstiklal Caddesi, Postacılar Sokak, Beyoğlu	2897622	4103044	9	9
+Novotel İstanbul Bosphorus	Kemankeş Cd. No:57-59, Beyoğlu	2898016	4102471	4	9
+Volley Hotel Istanbul	Nuh Kuyusu Cad Barbaros Mahallesi Nuh Kuyusu Caddesi, Seyit Ahmet, Üsküdar	2902884	4101389	4	9
+Soi Hotel İstanbul	Kolçak Sokak 3, Beyoğlu	2898847	4103397	4	9
+Sofitel Istanbul Taksim	Sıraselviler Cd. No:13, Beyoğlu	2898505	4103606	4	9
+Regus - Istanbul, Altunizade	28 Kısıklı Caddesi, Üsküdar	2904220	4102317		9
+Mercure Istanbul Altunizade	Altunizade Mah. Kisikli Cad, Oymacı Sk. No:9, Üsküdar	2904181	4102490	4	9
+Camper Capitol Istanbul	67 Mahir İz Caddesi, Üsküdar	2904020	4102089	33	9
+İstikbal Yatak Libadiye	Libadiye Cd. No:74, Üsküdar	2907270	4100630	33	9
+Hermès Emaar Istanbul	82/1 Libadiye Caddesi, Üsküdar	2907079	4100300	33	9
+Regus - Istanbul, Nidakule	1 Bora Sokağı, Kadıköy	2907497	4099068		9
+Burj Al Istanbul	Fuat Uzkınay Sok. No:2/1, Beyoğlu	2897982	4103439	4	9
+MACFit Demirören Istiklal	İstiklal Caddesi 52, Beyoğlu	2898028	4103499	24	9
+Escape Club İstanbul	istiklal Caddesi, Bekar Sk. No:10, Beyoğlu	2898233	4103596		9
+Instituto Cervantes Istanbul	Tarlabaşı Blv No:9, Beyoğlu	2898271	4103683	10	9
+Moxy Istanbul Taksim	Büyük Parmakkapı Sk. 11A D:1, Beyoğlu	2898248	4103488	4	9
+Hilton Istanbul Bakirkoy	Kennedy Cad. No:103, Bakırköy	2888665	4097971	4	9
+ibis Istanbul Zeytinburnu	Kennedy Cad. N56, Zeytinburnu	2890212	4098043	4	9
+Novotel Istanbul Bomonti	Silahşör Cd. No:46, Şişli	2897696	4105857	4	9
+Yorum İstanbul Evleri	İKEA Bayrampaşa-Forum İstanbul	2889389	4104605	4	9
+Mercure Istanbul Bomonti	Ergenekon Cd. 62 A, Şişli	2898213	4105434	4	9
+Barcelo Hotel Istanbul	Abdülhak Hamit Cd. No:25, Beyoğlu	2898354	4104112	4	9
+Midtown Hotel Istanbul	Lamartin Cd. No:13, Beyoğlu	2898510	4103901	4	9
+Lionel Hotel Istanbul	Abdi İpekçi Cd. No:84, Bayrampaşa	2891282	4104579	4	9
+Ramada Istanbul Alibeykoy	Mareşal Fevzi Çakmak Cd. 156-158, Eyüpsultan	2895135	4107920	4	9
+Hilton Istanbul Bosphorus	Cumhuriyet Cd. No:50, Şişli	2898917	4104448	4	9
+Grand Hyatt Istanbul	Taşkışla Cd. No:1, Şişli	2898869	4104069	4	9
+The Westin Istanbul Nisantasi	Halaskargazi Mahallesi, Halaskargazi Caddesi No 38-66A Sisli	2898772	4105154	4	9
+Lasagrada Hotel Istanbul	Halaskargazi Cd. No: 96, Şişli	2898758	4105421	4	9
+Istanbul Dental Center	Rumeli Caddesi No:71 4th Floor, Şişli	2898766	4105355	6	9
+Shangri-La Bosphorus, Istanbul	Hayrettin İskelesi Sokak 1, Beşiktaş	2900497	4104068	4	9
+Ibis Istanbul Sisli	Abide-i Hürriyet Cd No:179, Şişli	2898750	4106281	4	9
+Symbola Bosphorus Istanbul	Portakal Ykş. Cd. No:17, Beşiktaş	2902858	4105230	4	9
+Conrad Istanbul Bosphorus	Saray Cd No:5, Beşiktaş	2900917	4104713	4	9
+Modus Hotel İstanbul	Ferah Sokak 10, Şişli	2899694	4105409	4	9
+İstanbul Moda Akademisi	Teşvikiye Caddesi 10/1, Şişli	2899292	4105058	10	9
+Camper City's Istanbul	12 Teşvikiye Caddesi, Şişli	2899273	4105097	33	9
+Istanbul Aesthetic Center	Bestekar Şevki Bey Sk. No:16-18, Beşiktaş	2901444	4105856		9
+Istanbul Dj Academy	Prof. Dr. Bülent Tarcan Cd No:25 D:1, Beşiktaş	2900130	4105983	10	9
+The St. Regis Istanbul	Mim Kemal Oke Cad No 35, Nisantasi Sisli	2899280	4104783	4	9
+CHANEL Boutique in Istanbul	Abdi İpekçi Caddesi 45, Şişli	2899285	4104874	33	9
+Fairmont Quasar Istanbul	Büyükdere Caddesi 76B, Şişli	2900065	4106487	4	9
+Occidental Istanbul City	Büyükdere Cd. No:84, Şişli	2900262	4106611	4	9
+Dedeman İstanbul Hotel	Yıldız Posta Cd. No:50, Beşiktaş	2901002	4106413	4	9
+Camper Zorlu Istanbul	2 D Koru Sokak, Beşiktaş	2901740	4106741	33	9
+Pasha Club İstanbul	Muallim Naci Cd. No:58/A, Beşiktaş	2903453	4105607		9
+Çikolata Kahve İstanbul	Albay Hüsamettin Ertürk Sk. No:8, Üsküdar	2905311	4104995	2	9
+Poligon Club İstanbul	Mecidiye Kuyu Sokak 42A, Şişli	2899462	4106952		9
+Hotel Boursier Istanbul	Oya Sk. No: 21, Şişli	2900263	4106907	4	9
+Somerset Maslak Istanbul	Maslak 1453 Maslak Distict, Taşyoncası Sok. No:1 C15 Maslak Distict, Sarıyer	2900883	4112023	4	9
+Tamirane Uniq İstanbul	Giris Huzur Mahallesi Maslak Ayazağa Caddesi, Sarıyer 4C, D:109	2900793	4110813	1	9
+Sheraton Istanbul Levent	Büyükdere Cd. 3-4 4, Beşiktaş	2900654	4108670	4	9
+Camper Kanyon Istanbul	Kanyon, Büyükdere Cd. No:185, Şişli	2901139	4107823	33	9
+Camper Istinye Istanbul	İstinye Park, Sarıyer	2903079	4111007	33	9
+Watsons Istinye Park	Pınar Mah. Katar Cad. No:11 D:55 K:-2, İstinye Park AVM, Sarıyer	2903222	4110998	33	9
+Swatch Istinye Park	73 Katar Caddesi, Sarıyer	2903253	4111025	33	9
+Cafe Di Dolce İstinyepark	Pınar Mahallesi, Katar Caddesi, İstinye Park AVM No:11, Sarıyer	2903312	4111056	33	9
+Prada Istanbul Istinye	Katar Cd No:11, Sarıyer	2903333	4111024	33	9
+Regus - Istanbul, Zincirlikuyu	4 Yüzbaşı Kaya Aldogan Sokak, Şişli	2901371	4107172		9
+İstinye Kahvecisi Istanbul	İstinye Bayırı Caddesi, Pazaryeri İstinye Park AVM No:11 P18 No:152, Sarıyer	2903487	4111105	2	9
+Istinye Anadolu Lisesi	No:, Çağdaş Sk. No:3, Sarıyer	2903238	4112488	10	9
+İstanbul Lale Vakfı	Koru Yolu Sokak 2, Sarıyer	2905530	4110686		9
+Istinye State Hospital	İstinye Cd. No:98, Sarıyer	2905563	4111506	5	9
+Borsa İstanbul Ortaokulu	Itır Sk. No:12, Selçuklu	3251020	3796448	10	9
+Istikbal Zirve Magazalari	Fatih Mah. Beyşehir Çevreyolu Cad. Harputlu Sok. No:120/A, Selçuklu	3248770	3789878	33	9
+Evimin Yönü İstikbal	1729. Sk. No:1, Yenimahalle	3273374	3994575	33	4
+Duaçınarı Metro İstasyonu	Ankara Yolu Caddesi 191A, Yıldırım	2909947	4019163		9
+Hacıvat Metro Istasyonu	Hacivat, Yıldırım	2914162	4019227		9
+JYSK Neomarin, Istanbul	33 Elka Sokak, İstanbul	2927419	4086410	33	9
+İstanbul Kahve Merkez	Sanayi Mah, Bilim Sk. No:43, Pendik	2930113	4090791	2	9
+İstanbul Gedik Üniversitesi	İlkbahar Sokak 1, Kartal	2921946	4090160	11	9
+Yenisahra Metro İstasyonu	Kadıköy	2908992	4098488		4
+İstasyon Cafe & Roastery	Bostancı Camii Sk No:48, Maltepe	2909574	4095402	2	9
+Istanbul Tekden College	Küçükyalı Tekden Koleji, Gökçe Sokak 1, Maltepe	2911902	4095356	10	9
+Küçükyalı Metro İstasyonu	Küçükyalı, Maltepe	2912327	4094802	30	9
+Bist Bahçe İstanbul	Ardıç Sk. No:2, Maltepe	2912925	4091962	1	9
+Hilton Istanbul Kozyatagi	Batman Sk. No:4, Kadıköy	2908612	4098706	4	9
+Huzurevi Metro İstasyonu	Maltepe	2914572	4092978		4
+İstanbul Diş Akademisi	Hanımeli Cd. No:3/B, Maltepe	2914068	4093513	6	9
+Mercure İstanbul Ümraniye	Alemdag Cad, Site Yolu Cd No:20, Ümraniye	2911657	4102918	4	9
+İstanbul Hayvan Hastanesi	Gökdoğan Sk. No:12, 34779, Ataşehir	2913283	4099619	33	9
+Çarşı Metro Istasyonu	Ümraniye	2909711	4102589		4
+Regus - Istanbul, Palladium	8A Halk Caddesi, Ataşehir	2909973	4098588		9
+Camper Palladium Istanbul	151 Palladium AVM Otoparkı, Ataşehir	2910014	4098615	33	9
+Intercity İstanbul Park	İstanbul Park F1 Pisti, Göçbeyli Bulvarı, Tuzla	2940500	4095166	20	9
+Ramada Istanbul Sile	Turan Aziz Beler Cd. No:43, Şile	2958856	4116676	4	9
+Istanbuldere Alabalik Evi	istanbuldere cad, Sapanca	3023331	4064268	1	9
+İstikbal Eryaman Alpak	Ayaş Kavşağı 206, Etimesgut	3264236	3996473	33	9
+İstasyon Dügün Salonu	Tren Gari, Dulkadiroğlu	3693049	3756451		9
+İstek 1915 Çanakkale Okulları	55. Sokak 2/1, Çanakkale	2644016	4014730	10	9
+TÜVTÜRK Araç Muayene İstasyonu	Atikhisar Cad. No: 112, Çanakkale	2643941	4014982	27	9
+TÜVTÜRK Araç Muayene Istasyonu	19317. Sok No:7, Ayvalık	2670703	3929466	27	9
+Tüvtürk Araç Muayene İstasyonu	Atatürk Blv No: 81/1, Edirne	2662240	4162620	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Kocaan Mevki Merkez Mah. 122/1 Parsel, Göl Cd. No:11, Kaş	2933282	3630319	27	9
+Tüvturk Araç Muayene İstasyonu	Belen Karadere Mah. No:18, Antalya	3037287	3636265	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Baraj Mah. Prof. Dr. Necmettin Erbakan Cad. No:79, Kırçiçeği Cd. No:9, Kepez	3074508	3694772		9
+TÜVTÜRK Araç Muayene İstasyonu	Konaklı Mah. Cevdet Atilla Cad. No: 14, Alanya	3186945	3658889	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Yeni Mah. Malazgirt Bulv. No:180, Silifke	3394358	3636005	27	9
+TÜVTÜRK Araç Muayene İstasyonu	4119. Sk. No:26 D:1, Serik	3112054	3691298	33	4
+TÜVTÜRK Araç Muayene İstasyonu	Gaz Deresi Cd. No:18, Bodrum	2738330	3705987	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Fatih Mah. 1203. Sok. No:11, Gaziemir	2716434	3831245	27	9
+TÜVTÜRK Araç Muayene İstasyonu	İnönü Blv. No:18/A, Akdeniz	3481637	3687988	27	9
+TÜVTÜRK Araç Muayene İstasyonu	1671. Sk. No: 1002, Çiğli	2704342	3851132		4
+TÜVTÜRK Araç Muayene İstasyonu	60. Sok No: 4, Edremit	2696442	3959769		9
+TÜVTÜRK Araç Muayene İstasyonu	Çevre Yolu Sok No:63, Çan	2706570	4003571	27	9
+Tüvtürk Araç Muayene İstasyonu	DSİ Cad No:1, Bergama	2719980	3911567	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Muğla Bodrum Yolu No:116, Milas	2776035	3728251	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Ova Evleri No:6, Akhisar	2775967	3888360	27	9
+TÜVTÜRK Araç Muayene Istasyonu	4271. Sok No: 4, Nazilli	2827297	3789716	27	9
+TÜVTÜRK Arac Muayene Istasyonu	1341. Sk. No:1, Ödemiş	2799755	3823066	27	4
+TÜVTÜRK Araç Muayene İstasyonu	Emir Sok. Cumhuriyet Mah No:3 D:2, Soma	2763128	3918791	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Uşak Cad No:27, Simav	2902542	3908436	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Ankara Asfaltı Cad. No:99, Salihli	2808475	3847919	27	9
+TÜVTÜRK Araç Muayene İstasyonu	8165. Sok No:40, Altıeylül	2792220	3965493	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Canbalı Mah. Çakıllıkuyu Mevki Küme Evler No:36, Bursa	2835423	4016797	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Hacı Eyüplü 3204 No:, 2. Sk, Merkezefendi	2903944	3784372		9
+TÜVTÜRK Araç Muayene İstasyonu	207. Sok No: 5, Ergene	2784724	4120715	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Selanik Cd. No:29 D:29, Silivri	2831731	4106744	27	9
+TUVTURK Arac Muayene Istasyonu	Candarlı Sok No: 3, Silivri	2821508	4109600	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Merkez Mah. Güney Girişi Cad. No:16, Çatalca	2850677	4109152	27	9
+TÜVTÜRK Araç Muayene İstasyonu	413. Sk. No: 7, Acıpayam	2936218	3741687	27	4
+TÜVTÜRK Araç Muayene İstasyonu	Bağlar Mah. Şeker Plajı Cad, No: 84, Burdur	3025675	3773298	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Akdeniz Blv. No:151, Döşemealtı	3062567	3698606	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Bilge Kağan Cad No:7, Seydişehir	3185515	3743435	27	9
+Tüvtürk Araç Muayene İstasyonu	Hamidiye Mah. Isparta Çevreyolu Cad. No:649, Beyşehir	3174861	3766935	27	9
+Tüvtürk Araç Muayene İstasyonu	Atatürk Blv. No: 155, Isparta	3058983	3781225		9
+TÜVTÜRK Araç Muayene İstasyonu	Adana Çevre Yolu Cd. No:77, Karatay	3253914	3789603	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Antalya Cad No:271, Sandıklı	3022819	3840857	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Özgüney Sok No: 2, Yalvaç	3117917	3826770	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Ankara Cad No:31, Afyonkarahisar	3061892	3879743		9
+Tüvturk Araç Muayene İstasyonu	Yeni İstanbul Cd. No:1804, Ilgın	3187211	3828300	27	9
+TUVTURK Arac Muayene Istasyonu	Muttalip Emirler Mah. Sarıcakaya Yolu No:234, Tepebaşı	3058728	3984556		9
+TÜVTÜRK Araç Muayene İstasyonu	Afyonkarahisar Karayolu Bulv No: 75, Kütahya	3005513	3937617	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Büyükdikili Mah. Otoban Giriş Yolu Sok. No: 22/A, Adana	3517877	3700256	27	9
+TÜVTÜRK Araç Muayene Istasyonu	Çaybaşı Mah. 73257. Sok. No: 4, Çumra	3278820	3755360		9
+TÜVTÜRK Araç Muayene İstasyonu	Kayseri Yolu No: 296, Niğde	3472213	3798783	27	9
+Tüvturk Araç Muayene Istasyonu	Ziya Gökalp Mah. Adana Cad. No:255 D:1, Ereğli	3406617	3752845	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Adnan Menderes Bulv No: 29, Nevşehir	3466561	3858403	27	9
+TÜVTÜRK Araç Muayene İstasyonu	1792. Sk. No: 11, Yüreğir	3537126	3698346	27	4
+TÜVTÜRK Araç Muayene İstasyonu	3800 Bulv No: 392, İncesu	3523743	3868487	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Varsaklar Mah. Adana Cad. No:283/A, Kozan	3579012	3742660	27	9
+Tüvturk Araç Muayene İstasyonu	Büyükmangıt Mah. Özdemir Sabancı Bulv. No: 8, Ceyhan	3580487	3703251	27	9
+Tüvtürk Araç Muayene İstasyonu	Atalay Yörükoğlu Cad No:8, Yozgat	3478584	3980530	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Atatürk Blv. No:163, Boğazlıyan Belediyesi	3522837	3916489	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Yunus Emre Bulv No: 35, Kırşehir	3418872	3910790	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Şehit Veren Cad. No:71, Kocasinan	3567659	3885777	27	9
+Tüvturk Araç Muayene İstasyonu	Kılıçlar Beldesi Seyitali Mah. 376 Ada 1 Nolu Parsel No:51, Yahşihan	3337836	3992507	27	9
+TUVTURK Arac Muayene Istasyonu	Gazi Osman Paşa Mah. Yalova Bursa Yolu 3. Km, Sanayi 1. Giriş Sok No:	2927608	4063382	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Gençali Köy Hizmetleri Caddesi 1 No: 407 Daire, Gemlik	2913149	4040046	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Okul Sk. No:8, Pendik	2927483	4090117	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Muradiye Mah. Bursa-Yalova Yolu Cad. No:36 D:1, Orhangazi	2931671	4051565	27	9
+TÜVTÜRK Araç Muayene İstasyonu	70.Sk. No: 4, İnegöl	2944647	4011908	27	4
+TÜVTÜRK Araç Muayene İstasyonu	Mayıs Sk. No:5, Tuzla	2933289	4086280	27	9
+Tüvtürk Araç Muayene İstasyonu	1968. Sk. No:19, Gebze	2944023	4081910		4
+TÜVTÜRK Araç Muayene İstasyonu	Nato Yolu Cd No:261, Ümraniye	2917305	4100294	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Çırak Sok Şile Merkez No:6	2963623	4115507	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Kozluk Cd. No: 41, Erenler	3043678	4074373		9
+Tüvtürk Araç Muayene İstasyonu	D100 No: 93/A, Bolu	3169395	4073856	27	4
+TÜVTÜRK Araç Muayene İstasyonu	Ezgi Cd. No:5, Kartepe	2999499	4073821	27	9
+TÜVTÜRK Araç Muayene İstasyonu	İvedik Mah. 1502. Cad. 99. Sok. No: 9, Yenimahalle	3277407	4000113	27	9
+TÜVTÜRK Araç Muayene Istasyonu	Çevre Yolu Blv. No:157 D:157, Çorum	3488154	4047297	27	9
+TÜVTÜRK Araç Muayene Istasyonu	Düzce Akçakoca Yolu 3. Km No: 228	3116607	4086717	27	9
+TUVTURK Arac Muayene Istasyonu	Merkez Mevkii, Yunuslar Köyü, Köy Yolu Küme Evleri No: 34, Gerede	3233953	4082516	27	9
+TÜVTÜRK Araç Muayene İstasyonu	İsmail Hakkı Koç Cd. No:68, Vezirköprü	3545382	4115171	27	9
+TUVTURK Arac Muayene Istasyonu	Elma Tepe Mah, Ereğli	3144103	4126315	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Çiftikler Mah. Gökbel Bağlar Küme Evleri 29/4, Osmancık	3485255	4096982	27	9
+TUVTURK Arac Muayene Istasyonu	Meriç Sk. No:3, Kastamonu	3379894	4142510	27	9
+TUVTURK Arac Muayene Istasyonu	Narlıca Mah. Süleyman Demirel Cad. No: 32, Antakya	3621195	3624219	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Yenişehir Mah. Recep Tayip Erdoğan Cad. No:51, Reyhanlı	3656054	3624158	27	9
+TUVTURK Arac Muayene Istasyonu	Güzelçay Mah. Şehit P.Tğm. Cahit Tütüncü Cad. No: 4, İskenderun	3620061	3660445		9
+TÜVTÜRK Araç Muayene İstasyonu	Ekrem Çetin Mah. Küme Evler No:10, Islahiye Cd, Kilis	3707241	3673918	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Sivas Cad. No: 301, Gemerek	3612453	3922858	27	9
+Tüvtürk Araç Muayene İstasyonu	Kadıoğlu Sok No: 44, Turhal	3609530	4038140	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Narlıkışla Cd. No:251, Kadirli	3606779	3735323	27	9
+TÜVTÜRK Araç Muayene İstasyonu	E-5 Karayolu No:62, Dörtyol	3618612	3684384	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Mah. 10. Cad No: 22, Tokat	3649526	4033427	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Fevzi Çakmak Mah. Hatay Bulv. No:271, İslahiye	3662316	3700641	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Karacaoglan Cad. No:6, Pazarcık	3713446	3738283	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Kahramanmaraş Blv. No: 109/1, Elbistan	3713098	3820258	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Sultan Şehir Blv No: 190, Sivas	3708280	3976818	27	9
+TÜVTÜRK Araç Muayene İstasyonu	No:17 TüvTürk - Merzifon Şb	3542372	4086359		9
+TÜVTÜRK Araç Muayene İstasyonu	Şht. Arif Çakır Cd. No:64, Kilimli	3185804	4148409		9
+TUVTURK Arac Muayene Istasyonu	Kazım Karabekir Cd. No:79, Bartın	3237036	4161732	27	9
+TÜVTÜRK Araç Muayene İstasyonu	İstasyon Mah. E-90 Karayolu Gaziantep Yönü No:142, Nizip	3775102	3698286	27	9
+TUVTURK Arac Muayene Istasyonu	Cumhuriyet Mah. Yeni, Gaziantep - Şanlıurfa Yolu No:83	3800420	3703257	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Fide Sok No: 5, Battalgazi	3837599	3834653	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Adnan Menderes Mah. Abdullah Gül Bulv. No:164, Akçakale	3894831	3672926	27	9
+TÜVTÜRK Araç Muayene Istasyonu	1. Cad No:2, Artuklu	4071137	3729379	27	9
+Tüvtürk Araç Muayene İstasyonu	Cengiz Topel Mah, İmam Rıza Cad No:29, Erzincan	3952144	3972680	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Merkez Zümrüt Kent Cad No:74, Bağlar	4015359	3791817		9
+TÜVTÜRK Araç Muayene İstasyonu	No:, Yasemin Sk. No:11, Sinop	3511942	4201727	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Azakçayı Mevki, Martı Sk. D:14, Boyabat	3477824	4146891	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Kale Önü Mah. Kemer Sok. No:2, Bingöl	4053654	3890913	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Sanayi Cd. No:14, Ortahisar	3974961	4098807	27	9
+TUVTURK Araç Muayene Istasyonu	Dolunay Mah. 2. Sok. No: 49/A, Fatsa	3744385	4107199	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Suşehri Erzincan Karayolu 7. Km	3817020	4014469	27	9
+Tüvtürk Araç Muayene İstasyonu	İpek Yolu E-92, Nusaybin	4128891	3708586	27	9
+TÜVTÜRK Arac Muayene Istasyonu	Çevre Yolu Bulv TüvTürk - Erzurum Şb. No: 1, Yakutiye	4129395	3995738	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Ahmet Eren Bulv. 1. Sok No: 169, Bitlis	4214833	3845546	27	9
+TÜVTÜRK Arac Muayene Istasyonu	Nusaybin Yolu 6. Km. Yeşilyurt Köyü Yol Ayrımı, Cizre	4216098	3729693	27	9
+TÜVTÜRK Araç Muayene İstasyonu	Erciş Yolu No: 205, Tuşba	4331289	3855853	27	9
+Tüvturk Araç Muayene İstasyonu	Seyitler Köyü Ayrancı Sok. No: 39 D:, D:1, Artvin	4184350	4118414	27	9
+TÜVTÜRK Araç Muayene İstasyonu	284. Sok No: 2, Ardahan Merkez	4268111	4112414	27	9
+Istek Antalya Konyaalti Okullari	1257. Sokak No:4, Konyaaltı	3062201	3688558	10	9
+İstanbul Cafe Bar Pizza	Rafet ünal parkı karşısı, Manavgat	3135617	3680612	2	9
+Hyatt Regency Izmir IstinyePark	Bahcelerarasi, Sehit Binbasi Ali Resmi Tufan Sk. No:7 / A, Balçova	2706795	3840037	4	9
+Grand Hyatt İzmir İstinyepark	Şehit Binbaşı Ali Resmi Tufan Caddesi 7A, Balçova	2706863	3840065	4	9
+Ferdi Baba İstinyepark İzmir	Şehit Binbaşı Ali Resmi Tufan Caddesi 1, Balçova	2706882	3839939	1	9
+Popeyes - İstinye Park Avm	Şehit Binbaşı Ali Resmi Tufan Cd No:3, Balçova	2706751	3839846	1	9
+İstikbal Dönmezler Mobilya Buca	Menderes Caddesi Barış Mahallesi No:172/A Buca İzmir amonu	2715776	3839129	33	9
+İstanbulluoğlu Sosyal Bilimler Lisesi	Cihat Bilgehan Cad, Karesi	2785812	3965782	10	9
+Renaissance Polat Istanbul Hotel	Sahil Yolu Caddesi 2, Bakırköy	2883937	4095970	4	9
+Hyatt Regency Istanbul Ataköy	Ataköy 2-5-6. Kısım, Rauf Orbay Caddesi, Kennedy Cad. No:2/1, Bakırköy	2885684	4097598	4	9
+Bursa İstanbul Kurs Merkezi	Cemal Nadir Caddesi 30, Osmangazi	2905893	4018766	10	9
+Bağlarbaşı - Esentepe Metro İstasyonu	Bağlarbaşı, Osmangazi	2898650	4022934	30	9
+Crowne Plaza Istanbul - Florya	Şenlikköy Mahallesi Yeşilköy Halkalı Cad 95 Florya, Bakırköy	2880210	4096387	4	9
+TEFALSHOP İstanbul - Beylikdüzü Migros	Sakarya Caddesi, Beylikdüzü	2865743	4100740	33	9
+Ciragan Palace Kempinski Istanbul	Çırağan Cd. No:32, Beşiktaş	2901609	4104403	4	9
+MediaMarkt İstanbul Torium AVM	50 E-5 Yanyolu, İstanbul	2868835	4100390	33	9
+Days Hotel Istanbul Esenyurt	Adile Naşit Blv. 6 10, Esenyurt	2868529	4102044	4	9
+DoubleTree by Hilton Istanbul - Avcılar	D-100 Güney Yan Yolu No:289, Avcılar	2870678	4099413	4	9
+Ramada Encore Istanbul Avcilar	Firuzkoy BulvarÄ± No:42 /A AvcÄ±lar, Avcılar	2871567	4099556	4	9
+İstanbul Dünya Ticaret Merkezi	Atatürk Havalimanı 10, Bakırköy	2883067	4098562		9
+Elite World İstanbul Florya	Şehit Zafer Kızıltaş Sokak 1, Küçükçekmece	2879142	4098899	4	9
+Ramada by Wyndham Istanbul Florya	Birlik Cd. No:10, Küçükçekmece	2879569	4099099	4	9

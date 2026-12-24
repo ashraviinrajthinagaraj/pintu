@@ -1,0 +1,401 @@
+#3_53_81 3_54_76 3_70_77 3_54_74 3_54_79 3_64_75 3_78_79 3_55_80 3_70_74 3_52_76 3_58_81 3_65_79 3_53_78 3_73_80 3_55_79 3_57_82 3_56_73 3_55_73 3_65_82 3_53_76 3_54_77 3_54_75 3_58_82 3_56_82 3_67_82 3_57_81 3_72_82 3_58_73 3_63_81 3_62_81 3_52_80 3_53_79 3_52_79 3_53_83 3_53_82 3_59_72 3_61_73 3_64_82 3_72_73 3_56_75 3_69_75 3_55_82 3_61_79 3_82_79 3_79_81 3_58_72 3_60_72 3_62_73 3_63_73 3_65_72 3_64_73 3_65_73 3_67_72 3_66_72 3_66_73 3_68_73 3_69_73 3_65_77 3_71_81 3_61_75 3_70_73 3_53_77 3_54_81 3_54_80 3_71_77 3_54_78 3_57_80 3_55_74 3_55_75 3_55_76 3_55_77 3_55_78 3_65_75 3_56_74 3_57_74 3_57_73 3_57_76 3_57_77 3_56_77 3_56_76 3_76_76 3_58_78 3_57_75 3_56_79 3_58_75 3_56_80 3_60_79 3_58_80 3_55_81 3_64_81 3_54_82 3_55_83 3_59_81 3_54_83 3_73_75 3_77_74 3_60_81 3_86_76 3_59_74 3_58_74 3_60_75 3_61_74 3_62_74 3_63_74 3_63_75 3_59_75 3_74_74 3_84_76 3_72_72 3_59_76 3_58_77 3_60_76 3_60_77 3_59_77 3_59_79 3_58_79 3_62_76 3_61_76 3_62_77 3_61_77 3_76_81 3_63_82 3_60_78 3_59_78 3_62_78 3_63_77 3_63_76 3_64_76 3_64_79 3_61_78 3_65_78 3_64_78 3_65_76 3_70_84 3_66_74 3_68_74 3_69_74 3_67_75 3_68_76 3_67_76 3_68_75 3_69_76 3_69_77 3_69_79 3_66_78 3_71_73 3_62_79 3_71_74 3_68_78 3_70_79 3_70_78 3_69_78 3_67_79 3_66_79 3_59_80 3_65_80 3_61_80 3_62_80 3_60_80 3_63_80 3_64_80 3_81_82 3_61_81 3_65_81 3_66_80 3_68_80 3_67_81 3_66_81 3_69_81 3_61_82 3_62_82 3_66_82 3_69_82 3_70_82 3_71_82 3_71_80 3_73_72 3_73_73 3_74_73 3_71_75 3_72_79 3_72_80 3_72_76 3_72_75 3_72_74 3_72_81 3_72_78 3_73_76 3_73_74 3_71_83 3_73_81 3_73_82 3_73_79 3_74_79 3_70_81 3_74_81 3_74_82 3_74_77 3_64_83 3_67_83 3_75_73 3_75_74 3_76_74 3_88_76 3_74_75 3_75_77 3_76_78 3_76_75 3_77_78 3_77_75 3_77_76 3_78_76 3_78_77 3_77_73 3_79_74 3_79_75 3_80_75 3_80_73 3_78_75 3_81_74 3_79_77 3_80_76 3_82_75 3_75_81 3_66_83 3_65_83 3_70_83 3_69_83 3_68_82 3_80_78 3_77_79 3_77_81 3_78_81 3_79_80 3_77_82 3_79_82 3_78_82 3_75_82 3_80_79 3_80_80 3_80_81 3_80_82 3_81_81 3_82_82 3_82_74 3_83_75 3_83_77 3_83_76 3_83_78 3_83_79 3_84_75 3_84_74 3_85_74 3_82_81 3_83_80 3_84_80 3_84_78 3_85_78 3_86_78 3_86_79 3_85_79 3_87_80 3_88_79 3_88_78 3_87_77 3_86_75 3_86_77 3_86_81 3_83_82 3_88_75 3_87_75 3_88_74 3_85_82 3_87_81
+Eli Bolca	Alemdağ Cd No:159, Ümraniye	2910238	4102485	3	9
+Bolu Reklam	Çıkınlar Mah. D-100 Karayolu, Mevkii 4. Cadde No: 542, Bolu	3165668	4073685		9
+Bolu Viento	Mehmet Akif Ersoy Blv. No:11 B blok, Bolu	3158822	4073353	1	9
+Bolulu Hasan Usta	Alsancak, Cumhuriyet Blv No: 99, Konak	2713264	3842725	1	9
+Bolulu Hasan Usta	4174. Sokak, Bornova	2720996	3843107	33	9
+Bolulu Hasan Usta	Tunalı Hilmi Cd. 80A D:80A, Çankaya	3286102	3990681	2	9
+Bol Bol Döner	Önder Cd. No:81, Gaziemir	2713355	3832450	3	9
+Orman Bolge Mudurlugu	Fuzuli Cd. No:19, Seyhan	3533133	3699337		9
+Yeşilpınar Bölge Parkı	Yeşilpınar Mah, Eyüpsultan	2892111	4108125	20	9
+Bolu Mangal Keyfi	BOLU MANGAL EVİ, Fatih Cd. :189/A, Keçiören	3286338	3999445	1	9
+Bolulu Mehmet Usta	Hoca Cihan Tekke Cd. No:46, Selçuklu	3247068	3787857	1	9
+Bolu Akın Lokantası	No:, 187. Cd. No:8, Yenimahalle	3276441	3994675	1	4
+Bolu Akın Lokantası	Etlik Garajı No:85, Keçiören	3284736	3996218	1	9
+Minnettar Bolulu Haşlamacı	Hacı Bayram Veli Cd. 33/43, Altındağ	3285766	3994323	1	9
+Pendik Bölge Hastanesi	Nevbahar Sokak 2, Pendik	2924697	4088275	5	9
+Yıldız Elektronik Bolu	Karaçayır Sk. no17, Bolu	3160739	4072856	33	9
+Bolu Fen Lisesi	Güvercin Sokak 11, Bolu	3157922	4073306	10	9
+Bahçe Cafe Bolu	Dar Sk. No:6, Bolu	3160052	4073104	2	9
+Hampton by Hilton Bolu	Eski İstanbul Cd. No:73, Bolu	3156895	4073143	4	9
+Özdilek AVM Bolu	Rauf Denktaş Bulvarı No : 30, Bolu	3157054	4073416	33	9
+BOLU Muhtarin YERİ	Izzet Baysal devlet hastanesi karsisi kalici konutlar üstü, Bolu	3156478	4074994	1	9
+Salon Sena Bolat	8010. Sk. no: 10, Osmaniye	3623992	3706153	33	4
+DSI 13. Bölge Müdürlüğü	Sakarya Blv. No:85, Kepez	3067755	3692188		9
+Antalya Bölge Liman Başkanlığı	Liman Cd. No:20, Konyaaltı	3061313	3684267		9
+Antalya Orman Bölge Müdürlüğü	714. Sk. No:11, Muratpaşa	3068982	3690054		4
+Mavisehir Soyak A Bolgesi	Caherdudayev Bul Soyak A Bölgesi, Karşıyaka	2707758	3847736		9
+Aliağa Bölge Liman Başkanlığı	Aliağa	2697589	3880682		4
+Michelin - Bölasko Lastik - Euromaster	No:69/A Kazımdirik, Üniversite Cd, İzmir	2718694	3844579	28	9
+Bolulu Hasan Usta Aydın	Adnan Menderes Bulvarı 105A, Efeler	2784565	3783860	2	9
+Bursa Vakiflar Bolge Mudurlugu	F. Korutürk Cd. No: 129/4, Osmangazi	2905816	4019554		9
+Vakıfbank Trakya Bölge Müdürlüğü	Cennet Sk, Süleymanpaşa	2754874	4097906	12	9
+Eskişehir Orman Bölge Müdürlüğü	Mustafa Kemal Atatürk Caddesi 62, Odunpazarı	3051696	3976912		9
+DSİ 6. Bölge Müdürlüğü	Neighborhood, Ordu Street No: 96, Seyhan	3533106	3700432		9
+Özel Pendik Bölge Hastanesi	Nevbahar Sk No:1, Pendik	2924596	4088278	5	9
+MADO Bolu Hıghway Avm	Elmalık Köy Yolu, Bolu	3146569	4072271	2	9
+Ziraat Bankası Bolu Şubesi	İzzet Baysal Cd. No:89, Bolu	3160734	4073220	12	9
+Ekol Sürücü Kursu Bolu	İzzet Baysal Caddesi, Vaysal Sokak No:3, Kat:1, Sapmazlar İş Merkezi, Bolu	3160169	4073065	10	9
+Otorapor Bolu Oto Ekspertiz	Kınacı Sk. No: 4, Bolu	3163036	4073817	27	9
+Trabzon Orman Bölge Müdürlüğü	715. Sk. No:8, Ortahisar	3968312	4099863		4
+Erzurum Orman Bolge Mudurlugu	Erzurum orman bölge müdürlüğü Lojmanları, Yakutiye	4125900	3991767		9
+Halkbank İzmir 2. Bölge Koordinatörlüğü	Fevzi Paşa Blv No:15/A, Konak	2713242	3842300	12	9
+Türk Telekom Bursa Bölge Müdürlüğü	İstanbul Caddesi 6, Osmangazi	2906172	4019851		9
+Aras Kargo Trakya Bölge Müdürlüğü	Cumhuriyet Mh. Gürpınar Yolu Cd. No:2 Kat:12 Kaya Millenium Alışveriş, Büyükçekmece	2862750	4101920		9
+DSİ 14. Bölge Müdürlüğü İstanbul	Libadiye Caddesi 54k, Üsküdar	2907205	4100860		9
+Van Bölge Eğitim Ve Araştırma Hastanesi	Edremit	4334185	3846094	5	4
+Vakıfbank İç Anadolu Bölge Müdürlüğü	Ankara Cd. No:232/1, Karatay	3252856	3792558	12	9
+Turk Telekom Adana Bolge Mudurlugu	64019. Sokak, Seyhan	3532014	3700248		9
+Etlik DSİ 5. Bölge Müdürlüğü	2151. Cd. No:1168, Çankaya	3278189	3991026		4
+TEİAŞ 5. Bölge Müdürlüğü Sakarya	Orhangazi Caddesi, Adapazarı	3038500	4074578		9
+Bolu Dağı Manzara Et Mangal	Bolu Dağı Manzara Et Mangal, D100, Kaynaşlı	3136992	4075694	1	9
+Uçar Et Mangal Bolu Dağı	Kaynaşlı	3138272	4074725	1	4
+Karadeniz Pide Ve Kebap Salonu BOLU	İdil Sk. No:1, Bolu	3159944	4073825	1	9
+GAP Bölge Kalkınma İdaresi Başkanlığı	Doğukent Mah. 104. Cad, 1155. Sk. No: 2, Karaköprü	3881113	3720065		9
+Garanti BBVA Ege Serbest Bölge Şubesi	Yalçın Yolu Sk, Gaziemir	2712641	3833601	12	9
+ADM Elektrik Dağıtım AŞ Denizli Bölge Müdürlüğü	Hasan Gönüllü Blv. No:17, Merkezefendi	2902323	3777761		9
+Türkiye İş Bankası Kartal Sanayi Bölgesi Şubesi	Başkent Cd. No:37, Pendik	2922775	4089441	12	9
+VakıfBank Tuzla Organize Sanayi Bölgesi Şubesi	Aydınlı-Birlik Osb Mahallesi 1 Nolu Caddesi No:1/1 Tuzla İstanbul	2938835	4087764	12	9
+Acıbadem Sigorta Kocaeli Şube Bölge Müdürlüğü	İnkılap Caddesi 8, İzmit	2988680	4076426	33	9
+İnegöl Mobilya ve Ağaç İşleri İhtisas Organize Sanayi Bölge Müdürlüğü	İnegöl	2953240	4014952		4
+Bollente	26. Sk. No:38, Gaziemir	2713238	3832545	2	4
+bolukbasiyumurta15	Yaman Caddesi 104B, Osmangazi	2900594	4024933	33	9
+BOLÇİ	Organize Sanayi Bölgesi No: 111/3, Bolu	3157940	4074019	33	9
+BOLU	Karaçayır Mahallesi İzzet Baysal Caddesi No:102/1 Merkez/Bolu	3160764	4073196	12	9
+Bolkepçe Lokantası	Akarca mahallesi Yerguzler caddesi, 893. Sk. No:25, Fethiye	2912069	3665408	1	9
+Bolu Lokantası	Aziziye Cd. no:25/E, Karatay	3250171	3787105	1	9
+Çağdaş Bölme	Adalet Cd. No:4, Yıldırım	2913613	4019806		9
+Bölge Gayrimenkul	Yıldırım Sokak 1, Darıca	2940233	4077448		9
+Lezzet-i Bolu	Mithatpaşa caddesi 43/A köseköy kocaeli izmit, Kartepe	3002378	4075244	1	9
+Şehri Bolu	Mehmet Akif Ersoy Blv. No:45/A, Bolu	3158907	4072861	33	9
+Bolu Çorbacısı	Türkiye Petrolleri İçi, Mehmet Akif Ersoy Blv. No: 43/A, Bolu	3158972	4072908	1	9
+Kablonet Bolu	İbni Sina Cd. NO:9, Bolu	3160090	4072956		9
+BolDoy Bolu	Mehmet Akif Ersoy Bulvarı 40B, Bolu	3158885	4072987	1	9
+Bolu Anıtpark	Bolu	3159987	4073132	32	4
+Bolu Otogar	kalıcı konutlar, Bolu	3156878	4073424	30	9
+Bolu Hotel	Kuruçay Mah. Güldeste Sok. No:7 D-100 Karayolu Kenarı, Bolu	3163501	4073588	4	9
+Bolkur Kuruyemiş	Akgüvercin Cd No:1/A, Yenimahalle	3279387	3998904	17	9
+Bolat Binicilik	aslantaş sokak, Osmaniye	3620021	3714037		9
+Bolulu Hasan Usta	Önder Cd. No:75, Gaziemir	2713307	3832431	33	9
+Bolulu Hasan Usta	372. Sk. No:10 K:06, Bornova	2721131	3845070	33	4
+Bolulu Hasan Usta	899. Sokak 18-20, Konak	2713332	3842198	33	9
+Bolulu Hasan Usta	Bandırma Cd. No : 19, Karesi	2789446	3965257	1	9
+Bolulu Hasan Usta	Yayla, Adnan Kahveci Blv. No:60, Bahçelievler	2886212	4100126	33	9
+Bolulu Hasan Usta	Bağdat Cad. No:392 no 392/c, Maltepe	2913517	4092210	33	9
+Meteoroloji Bölge Müdürlüğü	Hacı Sabancı BLV, Yüreğir	3534313	3700364		9
+Bolkepce Paca Salonu	Çakmak Cd. No:70 D:7, Akdeniz	3462836	3680724	1	9
+Tepecik Bol Kepce	1140. Sokak 2D, Konak	2716738	3842216	1	9
+Orman Bölge Müdürlüğü	Çamlık Mahallesi, 1743. Sk. No: 29, Karşıyaka	2711174	3845371		9
+Muradiye Villalar Bolgesi	Muradiye Mahallesi, Yunusemre	2734799	3864321		9
+Bolu Lezzet Lokantası	Konuk Sk. No:18, Odunpazarı	3051643	3977294	1	9
+Kayaşehir 22. Bölge	Kınalıada Caddesi 12C, Başakşehir	2877595	4113107		9
+Esenler Bölge Parkı	Havaalanı Mah, Esenler	2887259	4105827	20	9
+Müzik Eğitimi Bölümü	Pamukkale Üniversitesi	2909967	3773984	10	9
+Vakıflar Bölge Müdürlüğü	Muammer, Şehitkamil	3737581	3706664		9
+Göller Bölgesi Teknokenti	Isparta	3052889	3784375		4
+Bolvadin Kocatepe İlkokulu	Kocataş Sokak 89, Bolvadin	3104208	3870839	10	9
+VakıfBank Bolvadin Şubesi	Bekir Ağa Mahallesi Santral Caddesi No:15, Bolvadin	3104557	3871109	12	9
+Bol-sut Selimoglu	Bolvadin	3104752	3871141		4
+Bolvadin Ogretmen Evi	İstasyon Cad Bolvadin	3104816	3870666		9
+Bolkepçe Kebap Restoran	Sevkiye Cad No: 19, Yüreğir	3539965	3698029	1	9
+Karayolları Bölge Müdürlüğü	Ankara Yolu Cd No:286, Yıldırım	2910210	4019036		9
+Bolge Hospital International	Nevbahar Sokak 1, Pendik	2924574	4088250	5	9
+Doruk Kaya Bolu	Anadolu Otoyolu, Geredeh	3225322	4060846	4	9
+Bolu Spor Lisesi	Zerdali Sk. No:260, Bolu	3162132	4072462	10	9
+Bolu Er Elektronik	İzzet Baysal Cd. No:160/A, Bolu	3161092	4073320		9
+Grand Kebap Bolu	Osmanlı konakları, Mehmet Akif Ersoy Blv. 12C, Bolu	3158779	4073352	1	9
+kuafor ilhan BOLU	Mehmet Akif Ersoy Blv. No:24 D:C, Bolu	3158853	4073209	33	9
+Siemens Bolu Bayi	Akıncı Sk. No:23/A, Bolu	3161088	4073094	33	9
+Meşhur Bolu Gözlemecisi	İzzet Baysal Cd. no 76/a, Bolu	3160558	4073047	1	9
+Bolu Suit Otel	Güzey Sk. No 6, Bolu	3160245	4073003	4	9
+Bolu Halloween Coffee	Tabaklar Mahallesi Börekçiler Sokak Numara:3, Bolu	3160286	4073093	2	9
+Ot Kafe Bolu	Burda Avm, D100 üzeri D:14, Bolu	3156321	4073239	1	9
+Bolu Final Okulları	157 Sk No:11, Bolu	3156949	4073845	10	4
+KALICI KONUTLAR/BOLU	Kılıçarslan Mah. İzzet Baysal Devlet Hastanesi Blv. No:46 000000 BOLU	3157731	4074081	13	9
+Bolu Olimpik HalıSaha	Bolu	3157262	4071500	24	4
+Termal Otel Bolu	Karacasu, Bolu	3161971	4068542	4	9
+Bolu Kardeşler Lokantası	Bahadır Yalçın Cd. No:3, Akçakoca	3112232	4108875	1	9
+Bolçi Çikolata ve Kahve	Gültepe Mah.Eflatun Cad.Gültepe Kavşağı TetraCity D Blok 20/B, Batman	4113535	3791535		9
+Bolulu Hasan Usta Marmaris	Kubilay Alpugan Sk. No:3, Marmaris	2827214	3685540	33	9
+Tarsim Antalya Bölge Müdürlüğü	Atatürk Bul, Konyaaltı	3062481	3685894		9
+5. Bölge Karayolları Müdürlüğü	Akbelen Blv. No:2, Toroslar	3461691	3680943		9
+Bolulu Hasan Usta Sığacık	Akkum Cd. No: 4/7, Seferihisar	2678388	3819167	33	9
+Bolulu Hasan Usta Didim	Aydın Caddesi 49, Didim	2727269	3736159	1	9
+Manisa Vakıflar Bolge Mudurlugu	Fevzipaşa Bulvarı 4, Konak	2713138	3842238		9
+TCDD 3. Bölge Müdürlüğü	Atatürk Cd. 121 B, Konak	2714790	3843814		9
+Op. Dr. Hülya Bolu	İslam Kerimov Cad Lider Centrio C Blok K:2 D:16, Bayraklı	2718157	3845205	6	9
+Çitlembik Balık Evi Boliva	Boliva Center, Cengiz Han Cd No:1 D:105, Bornova	2722758	3846448	1	9
+Turgutlu Organize Sanayi Bölgesi	1299 cadde no:3, Turgutlu	2765546	3848340		9
+DSİ Balıkesir Bölge Müdürlüğü	Bandırma Caddesi 55/1, Karesi	2790038	3965525		9
+Muğla Orman Bölge Müdürlüğü	Cumhuriyet Cd. No:8 D:1, Menteşe	2836590	3721205		9
+Bursa Bolge Adliye Mahkemesi	11 Eylül Blv. No:9, Osmangazi	2906837	4022499		9
+İstanbul Bölge İdare Mahkemesi	2459. Sokak 6, Bağcılar	2882945	4106246		9
+Bolluca İREM PASTA EVİ	Ceyda Sk. No:19, Arnavutköy	2876546	4120466	33	9
+Toki Kayasehir Yeni Bolge	Kayaşehir Fenertepe Bölgesi, Başakşehir	2878074	4113114		9
+Bayrampaşa Bedaş Bölge Müdürlüğü	Abdi İpekçi Caddesi 1, Bayrampaşa	2891158	4104356		9
+Denizli Orman Bölge Müdürlüğü	Hüseyin Yılmaz Cd. No:108, Pamukkale	2909075	3773652		9
+Uşak Organize Sanayi Bölgesi	Uşak Organize Sanayi Bölgesi No:365	2922005	3867716		9
+Vakıfbank Eskişehir Bölge Müdürlüğü	Nazif Yörükçü Sk. No:1, Tepebaşı	3051283	3978238	13	9
+Kütahya Organize Sanayi Bölgesi	2. Cadde 3, Kütahya	3055265	3880770		9
+Konya Organize Sanayi Bölgesi	Evrenköy Caddesi 12, Selçuklu	3260922	3797680		9
+Bolu Et Mangal Aksaray	KAVŞAĞI AĞAÇLI KARŞISI, Aksaray Nevşehir Yolu	3399487	3838434	1	9
+Bolu mangal evi Sincann	Sıra Sk. 3 A, Sincan	3258572	3996058	1	9
+Hacettepe Üniversitesi Biyoloji Bölümü	Hacettepe Beytepe Kampüsü, Çankaya	3273540	3987143	11	9
+Ilbank Ankara Bolge Mudurlugu	Anadolu Bulvarı 24A, Yenimahalle	3277173	3995528		9
+Kırşehir Bolu Et Mangal	Ankara Kayseri Cd. 86/A, Kırşehir	3415817	3916234	1	9
+DSI 1. Bolge Mudurlugu	Ankara Yolu Cd No:221, Yıldırım	2910505	4019227		9
+Sütaş Bursa Bölge Müdürlüğü	İnönü Cad. No:509, Osmangazi	2908590	4021812	17	9
+Yalova Bölge Liman Başkanlığı	Yalı Caddesi No:64, Yalova	2928061	4065848		9
+Aras Kargo Orhanlı Bolge	Tuzla	2937395	4087741		4
+A101 Pendik Bolge Mudurlugu	Deri Organize Sanayi Bölgesi 9, Tuzla	2936834	4088261	33	9
+Ilbank Istanbul Bolge Mudurlugu	Begonya Sk. No:9, Ataşehir	2910205	4100192		9
+Teias 4 Bolge Misafirhanesi	Namık, Ümraniye	2908443	4102208	4	9
+Bolelli Doğa Park Evleri	Şahinbey Cad Çekmeköy	2919515	4102358	4	9
+Sakarya Orman Bölge Müdürlüğü	Adnan Menderes Caddesi 289, Adapazarı	3038739	4075653		9
+Bolu Dağı Muhtarın Yeri	Bolu Düzce Yolu, Kaynaşlı	3138316	4074920	1	9
+Bolu Mengen Turk Mutfagi	Elmalık Mevkii Ankara İstanbul Otoyolu 227. Km. Highway Outlet D:Zd85, Bolu	3146583	4072283	1	9
+Bolu Veteriner Tıp Merkezi	Mahallesi, Şht. Selen Paşa Cd. NO:46, Bolu	3160519	4072702	33	9
+Bolu Orman Bölge Müdürlüğü	Hastane Cad, Bolu	3160291	4073330		9
+Kuveyt Türk Bolu Şubesi	İzzet Baysal Cd. No:118A, Bolu	3160906	4073267	12	9
+Yapı Kredi - Bolu Şubesi	Tabaklar Mahallesi Cumhuriyet Caddesi Eflatun Sokak No: 7-9 Bolu	3160456	4072977	12	9
+Et Evi - Bolu Çiftliği	Hürriyet Cd. No:120, Bolu	3158788	4073068	1	9
+Bolu Eskioğlu Düğün Salaonları	İğnesi Caddesi 3/a, Bolu	3162975	4075087		9
+Bolu Yıldız Termal Otel	KARACASU, Bolu	3161631	4068398	4	9
+Amasya Orman Bölge Müdürlüğü	Fatih Sk. No:2, Amasya	3584384	4066428		9
+TÜİK Kocaeli Bölge Müdürlüğü	Orduevi Sokak No:129, İzmit	2994535	4076338		9
+Zonguldak Bölge Liman Baskanligi	Ömer Karahasan Sk No:3, Zonguldak	3178840	4145789		9
+Kastamonu Orman Bölge Müdürlüğü	Kastamonu Orman Bölge Md. 7 K	3376550	4136846		9
+İskenderun Bölge Liman Başkanlığı	Beş Temmuz Cd. No:43, İskenderun	3618177	3659043		9
+Kilis Organize Sanayi Bölgesi	Kilis OSB	3722152	3672651		9
+Halkbank Samsun Bölge Koordinatörlüğü	Kaptanağa Sk. No: 24, İlkadım	3633217	4129026	12	9
+Karayolları 7. Bölge Müdürlüğü	Atatürk Bl. No:39, Atakum	3630440	4132511		9
+Sivas Bölge Veteriner Kliniği	ahıemir cad kaptanlar sitesi altı no:19 B-C, Sivas	3702405	3974501	33	9
+Orman Bölge Müdürlüğü Lokali	Elazığ	3919923	3867288		4
+K.T.Ü. İç Mimarlık Bölümü	KTÜ No:25, Ortahisar	3977390	4099457		9
+14. Bölge Müdürlüğü TEIAS	Pelitli Mah. Havaalanı Karşısı PK. 24, Ortahisar	3978931	4099178		9
+Batman OrganIZe SanayI BOLgesI	Batman Siirt Çevre yolu üzeri Beşiri kiradağı Mezrasi No 1	4124586	3789569		9
+Artvin Orman Bölge Müdürlüğü	Çarşı Mah.İnönü cad, Artvin	4181959	4118089		9
+DSİ Van Bölge Müdürlüğü	Erdemkent Mahallesi Erdemkent 8.Sokak No:10 Edremit/VAN	4329483	3841294		9
+Bolulu Hasan Usta Süt Tatlıları	İnönü Cd. No: 573/B No: 573/B, Karabağlar	2709358	3839560	2	9
+Bolulu Hasan Usta Sut Tatlilari	853. Sk. No:13, Konak	2713153	3841879	1	4
+Bolulu Hasan Usta Süt Tatlıları	Sivas Blv. No:12/A D:18, Kocasinan	3549269	3872284	1	9
+Izmir Teknoloji Gelistirme Bolgesi Iztekgeb	İzmir Teknoloji Geliştirme Bölgesi A.Ş. A4 Binası İYTE Kampusü, Urla	2663425	3831416		9
+DSİ 11. Bölge Müdürlüğü Edirne	LONDRA ASFALTI, Edirne	2657264	4166666		9
+Karayolları 13. Bolge Mudurlugu Antalya	Kgm 13.bölge Müd, Muratpaşa	3067024	3690382		9
+Sütaş Alanya Bölge Satış Yöneticiliği	Akyalı Sok No:862-1A, Manavgat	3164737	3667421		9
+Denizbank Mersin Serbest Bölge Branch	Adres, Karaduvar Mah. Serbest Bölge 3, Cad No:9/E, Akdeniz	3466767	3681536	12	9
+Acibadem Sigorta Ege Bolge Mudurlugu	Vali Kazım Dirik Cd. No: 32/A, Konak	2713485	3842554		9
+Tekirdağ Malkara Organize Sanayi Bölgesi	Tekirdağ Malkara Osb	2701252	4088472		9
+Aselsan Net İzmir Bölge Müdürlüğü	Irmak Plaza, 5500/3. Sk. No:2, Bornova	2718090	3843054		9
+Derviş Usta Bol Bol Kokoreç	5372. Sk. 45/A, Bornova	2719950	3843683	1	4
+İller Bankası A.Ş. İzmir Bölge Müdürlüğü	Karabağlar	2712723	3839986		4
+Dereköy bölge yatılı kuran kursu	Turgutlu	2770244	3848307	9	4
+Bolge Trafik Denetleme Subesi Mudurlugu	İstanbul Cd. 424-1, Osmangazi	2906388	4023782	22	9
+Tapu Ve Kadastro 18 Bolge Mudurlugu	51. Sokak 18, Merkezefendi	2904409	3777890		9
+A101 Istanbul Avrupa Bolge Mudurlugu	"Fevzi Çakmak Cad, Sevgi Sok, Kıraç", Esenyurt	2863489	4104575	17	9
+Mapfre Sigorta Istanbul Bolge Mudurlugu	Eğitim Vadisi Bul, Beylikdüzü	2864752	4098905		9
+Istanbul Anadolu Vakıflar Bolge Mudurlugu	Cumhuriyet Caddesi 10, Üsküdar	2902575	4102754		9
+5. Bölge Konya Eczacı Odası	Yaka Caddesi 111, Meram	3243792	3786969		9
+Sare Özkaşıkcı Yatılı Bölge Ortaokulu	Temizciler Sokak, Meram	3244812	3787518	10	9
+Burdur 2 Organize Sanayi Bolgesi	Gökçebağ, Burdur	3038141	3780643		9
+Kompen Pvc Merkez Bölge Müdürlüğü	Fatih Mahallesi Yeni İstanbul Yolu Caddesi No: 26, Selçuklu	3249962	3790993	33	9
+InnoPark Konya Teknoloji Geliştirme Bölgesi	101.Cd No:2, Selçuklu	3259076	3795649		4
+bolvadin özen eğitim rehabilitasyon merkezi	çevre yolu üzeri bolova konutları karşısı, Bolvadin	3104578	3873708	10	9
+Tam Nokta Eskişehir Bölge Temsilciliği	Atatürk Blv. No: 233/A, Odunpazarı	3049682	3975815		9
+Kuveyt Turk Konya Bolge Mudurlugu	Yazır Mah. Dr. Sıddık Özmerzifonlu Cad. Naturapark Sitesi I Blok 47, Selçuklu	3250917	3797186	12	9
+Hacı Sabancı Organize Sanayi Bölgesi	Ceyhan Yolu 25. Km, Sarıçam	3559395	3697369		9
+Teiaş 18. Iletim Bölge Müdürlüğü	kışla mahallesi, Çukurova	3534262	3703488		9
+Ceyhan Devlet Hastanesi Acil Bölümü	Ceyhan	3581939	3702604		4
+Ziraat Bankası Göynük/Bolu Şubesi	Yenice Mahallesi Selim Çapar Caddesi No: 26 / A 14780 Göynük Bolu	3078512	4039901	12	9
+Ziraat Bankası Mudurnu/Bolu Şubesi	Seyrancık Mahallesi Bolu Caddesi No: 1 14800 Mudurnu Bolu	3121116	4046619	12	9
+Bolu Dagi Et Mangal Restaurant	Highway Hotel, Anadolu Otoyolu Highway Otel İçinde 227. Km, Bolu	3146600	4072291	1	9
+British Street Bolu Dil Okulu	Şirin Sk, Bolu	3160459	4072860	10	9
+Opet/Aygaz Bolu Karsu Petrol	D100 No:87, Bolu	3159580	4073735	14	4
+Bolu Gençlik ve Spor İl Müdürlüğü	Konuralp Caddesi, Bolu	3160678	4073717		9
+Kuaför Burhan Bolu. Burhan özçağlar	Canip Baysal Sk. Tepe İş Merkezi, Bolu	3157360	4074366	33	9
+Bolu Ağız Ve Diş Sağlığı Merkezi	Bolu Devlet Hst. Yolu	3156767	4075055	6	9
+Bolu Çimento Genel Müdürlük - Fabrika	Çimento Fabrikası Yanı Küme Evler 1/16, Bolu	3178217	4075620	33	9
+Ziraat Bankası Gerede/Bolu Şubesi	Seviller Mahallesi Atatürk (Üst Yol) Bulvari No: 3 / 1 14900 Gerede, Bolu	3219666	4080121	12	9
+Tufanbeyli Atatürk Yatılı Bölge Ortaokulu	Kızıltepe Caddesi 63/1, Tufanbeyli	3621487	3825935	10	9
+Osmaniye Organize Sanayi Bölgesi OOSB	B.Tüysüz Mh.E.Ayhan Tosyalı cad. No:22 Tüysüz - Toprakkale/Osmaniye	3611017	3700840		9
+AXA Sigorta Karadeniz Bölge Müdürlüğü	Kale Mahallesi Şükrü Efendi Sokak No:2 İlkadım Samsun	3633370	4129093		9
+Kalkanca Bolge Yatili Kuran Kursu	Kalkanca mahallesi Funda sokak, İlkadım	3631489	4131955	10	9
+DSİ 20. Bölge Müdürlüğü Kahramanmaraş	Erkenez Mah. Recep Tayyip Erdoğan Bulv, Dulkadiroğlu	3697990	3753818		9
+Birleşmiş Emlakçilar AŞ Güneydoğu Bölge Acentesi	Kürşat Tüzmen Bulvarı 2A, Şehitkamil	3734034	3707322		9
+Anadolu Ajansı Gaziantep Bölge Müdürlüğü	Muammer Aksoy Bul, Şehitkamil	3737438	3706775		9
+Şanlıurfa Organize Sanayi Bölge Müdürlüğü	1281. Sokak 16, Eyyübiye	3862853	3709360		9
+Türk Telekom Diyarbakır Bölge Müdürlüğü	Yenişehir	4023007	3791323		4
+Diyarbakır A 101 Bolge Mudurlugu	Elazığ Bulvarı 22, Yenişehir	4003687	3807374	24	9
+Eski Trabzon Ssk Bölge Hastanesi	TRABZONSPOR BULVARI, Ortahisar	3969913	4100136	6	9
+Hüseyin Turgut Bölge Eğitim Merkezi	Tortum Yol Üzeri Sağlık Meslek Lisesi Yanı, Yakutiye	4128173	3992034		9
+Erzurum Bolge Egitim ve Arastırma Hastanesi	Yakutiye	4124025	3988912	5	4
+DSİ 8. Bölge Müdürlüğü Erzurum	Lalapaşa Mahallesi İstanbul Kapı Caddesi, Yakutiye	4125639	3990710		9
+Mustafa Istemihan Talay Yatili Bolge Ortaokulu	0208. Sk. No:2, Tarsus	3486115	3692418	10	4
+Dokuz Eylül Üniversitesi Çevre Mühendisliği Bölümü	Doğuş Cd. No:207 D:H, Buca	2720993	3836781	11	9
+Devlet Su İşleri 2. Bölge Müdürlüğü	Sanayi Cd. No:37, Bornova	2719728	3844895		9
+Halkbank Kemalpaşa Organize Sanayi Bölgesi Şubesi	Kemalpaşa OSB Mah, Ankara Cd No: 44/4	2736031	3846302	12	9
+Dsi 25. Bölge Makina İkmal Müdürlüğü	Balıkesir - Uşak Yol Üzeri, Altıeylül	2791319	3959817		9
+Bursa Uludag Universitesi Tekstil Muhendisligi Bolumu	Özlüce, Nilüfer	2887604	4022570	11	9
+Bursa Uludag Gumruk Ve Ticaret Bolge Mudurlugu	"Organize Sanayi Bölgesi, Sarı Cadde, No: 1 / A", Nilüfer	2896877	4023608		9
+Bolu Yore Evi Havva Hanimin Yeri	Kültürpark Bolu Yöre Evi, Büyükçekmece	2857513	4102173	1	9
+Türk Kızılayı Avrupa Bölge Kan Merkezi	İnönü Caddesi 86, Bağcılar	2882968	4105588	5	9
+Bolluca Turk Tekstil Vakfı Ilkogretim Okulu	"Bolluca, Yıldırım Beyazıt Caddesi 222B", Arnavutköy	2876150	4120694	10	9
+Denizli Organize Sanayi Bolgesi Sanayicileri Vakfi	Yaşar Özcan Cd. No:1, Honaz	2924592	3780635		9
+Konya Teknik Üniversitesi Endüstri Mühendisliği Bölümü	Selçuklu	3250676	3802624		4
+Botas Dogal Gaz Isletmeleri Bolge Mudurlugu	Eskişehir Yol 25 Km Yapracık Mevkii, Etimesgut	3258975	3984594		9
+Ankara Üniversitesi Fen Fakültesi Matematik Bölümü	Çankaya	3283170	3993443		4
+Davut Panel Adana Organize Sanayi Bolgesi	Haci Sabanci Organize Sanayi Bolgesi Bakkali Yolu No:22, Sarıçam	3562780	3698644	4	9
+Istanbul Deri Organize Sanayi Bölgesi / Tuzla	İDOSB, Tuzla	2935236	4087952		9
+Aras Kargo Batı Karadeniz Bölge Müdürlüğü	Başyiğit Cd. No:224, Başiskele	2995846	4073534		9
+Bolu Sultan Hamamı ve Spa Güzellik Merkezi	Süreyya Sk. No:2, Bolu	3160987	4073254	32	9
+Bolu Abant Izzet Baysal Tip Fakultesi	Gölköy Yerleşkesi, Bolu	3152586	4071986	6	9
+Mavi Ocak - Sabahattin'in Yeri Bolu Otoban	Gümüşova Gerede Otoyolu Yeniköy Mevkii Bolu Otoban	3163916	4076571	1	9
+53. Bölge Oto Bakım ve Yıkama Merkezi	Akşemsettin Cd. No:53, Ardeşen	4099720	4119392		9
+T.C. Ulastırma ve Altyapı Bakanlıgı 3. Bolge Mudurlugu	Atatürk Caddesi 99, Konak	2714646	3844091		9
+Aras Kargo Akdeniz Bölge Müdürlüğü Denizli Lokasyonu	Saraylar Mahallesi Durmuş Çoban İş Merkezi No:1 Kat 5 Merkez/Denizli	2908600	3778490		9
+Türk Kızılayı İç Anadolu Bölge Kan Merkezi	Iç Anadolu Bölge Kan Merkezi Talas Yol	3553568	3869714	6	9
+Bolbi Kumru Ayvalik Tantuni Kumrucu Sami Karapurcek	381. Cadde 14A, Altındağ	3296429	3996352	3	9
+Yalova Gümrük Muhafaza Kaçakçılık ve İstihbarat Bölge Amirliği	Yalova-Kocaeli Yolu Cad No:4/1, Çiftlikköy	2943246	4068916		9
+Bolu Izzet Baysal Ruh Sagligi ve Hastaliklari Hastanesi	İzzet Baysal Devlet Hst. Blv. No:70, Bolu	3156487	4074925	5	9
+Bolu Belediyesi Ressam Mehmet Yuceturk Sanat Merkezi	Atatürk Blv. No:2, Bolu	3160015	4073150	21	9
+Ulvi Saime Kaya Yatili Ilkogretim Bolge Okulu	Şht. Ayhan Yıldırım Sk. No:11, Niksar	3694358	4058929	10	9
+Manisa Organize Sanayi Bolgesi Mesleki ve Teknik Anadolu Lisesi	Organize Sanayi Bölgesi İsmail Tiryaki Cad.No:12 Manisa, Yunusemre	2733048	3862640	10	9
+Turkiye Is Bankasi Demirtas Organize Sanayi Bolgesi Bursa Subesi	Mustafa Karaer Cd. No:18/5, Osmangazi	2906737	4026784	12	9
+Bağcılar Mesleki ve Teknik Anadolu Lisesi Uçak Bakım Bölümü	201. Sk. No:11, Bağcılar	2883940	4102495	10	4
+Bolu Bahcelievler Spot Ikinci El Esya Alim Satim	Hürriyet Cd. Murat Sitesi A Blok D:15/H, Bolu	3159672	4073071	33	9
+Karayolları 10 Bolge Mudurlugu Hopa YKDI Deniz Tarafı	Çamlıköy, Hopa	4136583	4137765		9
+Eskişehir DSİ 3. BÖLGE Müdürlüğü ve Destek Hizmetleri. Şube Müdürlüğü	Taşköprü Caddesi 4, Odunpazarı	3050926	3977039		9
+Standard Bolt	AOSB, 10002. Sk. No: 12, Çiğli	2704488	3848633	33	9
+Bolero Çorap	Dolmabahçe Caddesi 12, Arnavutköy	2870005	4118142		9
+Bolkan Center	Abide-i Hürriyet Caddesi 211C, Şişli	2898727	4106479		9
+The Bold Hotel	Selahattin Pınar Cd. No:28, Şişli	2899962	4106836	4	9
+Bolll Kepce	pazar mah.kibyra işhanı no:5, Gölhisar	2951163	3715088	3	9
+Boltsan Civata	10643. Sokak Büsan Sanayi Sitesi No: 1, Karatay	3253785	3791705	33	9
+Bol Kepce	Güzelevler Mah, Yüreğir	3539956	3698027	1	9
+Bolu Tansel	Organize Sanayi Bölgesi, Bolu	3171224	4073555		9
+Bol As Lokantasi	İsmet Paşa Cd. No:42, Bolu	3160750	4073408	1	9
+Birmilyonavm bolu	Albay Sokak 11, Bolu	3160374	4073109	33	9
+Bolu As Otomotiv	Mert Sk. No: 5, Bolu	3163070	4073788	27	9
+Bolu Anaokulu	Ertürk Sk. No:14, Bolu	3159814	4074560	10	9
+Bolulu Hasan Usta	Atatürk Caddesi 1, Marmaris	2824173	3682533	1	9
+Bolulu Hasan Usta	Atatürk Cd. No:88, Datça	2768707	3672281	33	9
+Bolulu Hasan Usta	Bostanlı Mahallesi Cemal Gürsel Caddesi, No: 476/5A, Karşıyaka	2709980	3845547	33	9
+Bolulu Hasan Usta	4174. Sokak, Bornova	2720152	3843017	33	9
+Bolulu Hasan Usta	Azerbaycan Cd. 6/a, Çankaya	3282578	3993116	33	9
+Bolulu Hasan Usta	Sadri Artunç Cd. No: 11, Safranbolu	3267859	4125296	33	9
+Bolca Ana Yemekhanesi	Edirne	2661968	4164487	2	4
+Meteoroloji Bölge Müdürlüğü	Yakutiye	4125510	3990606		4
+Be Bold Hostel	Haşim İşcan Mah. 1291 Sk, Ahmet Hamdi Tanpınar sk No:12/1, Muratpaşa	3071028	3688493	4	9
+Bilgisayar Mühendisliği Bölümü	Buca	2720942	3836928	11	4
+Maden Mühendisliği Bölümü	Buca	2721028	3836965		4
+Meyhane 1960 Boliva	İstanbul Cd. No:1 D:103, Bornova	2722796	3846461	1	9
+Bolu Özler Lokantası	Fevzi Paşa Cd. No:2, Alaşehir	2851747	3835342	1	9
+Fadime Bolkan İlkokulu	149. Sk. No:5, Salihli	2813589	3847897	10	4
+Bolt Baglanti Elemanlari	Çalı Sanayi Bölgesi Karaali Mah, Geyveli Cd. No:16, Nilüfer	2892696	4017635		9
+Bolu lezzet lokantası	Namık Kemal Cd. No:19, Eyüpsultan	2894778	4107713	1	9
+Bolulu Cengiz Usta	Terkos-Karaburun Cd, Arnavutköy	2868003	4134029	1	9
+Bolu 1 Restaurant	Uskumru Cd. No:294, Sarıyer	2903277	4122040	1	9
+Bolkepçe Kebap Salonu	Hastane Cd. No:44, Yalvaç	3117755	3829617	1	9
+Bolvadin Meslek Yuksekokulu	Bolvadin	3105000	3866958	11	4
+Bolvadin Heybeli Termal	Afyon Konya Yol, Bolvadin	3103671	3871194	24	9
+Bolvadin Anadolu Lisesi	Bilen Sk. No:109, Bolvadin	3104541	3870090	10	9
+Bolvadin Alkaloid Fabrikası	Afyon Alkolit Fabrikasi, Bolvadin	3101262	3871883		9
+Bolu Et Mangal	Necip Fazıl Kısakürek Blv, Nevşehir	3472427	3863175	1	9
+Bolu Doğancı Köyü	Bolu Merkez Doğancı Köyü	3161288	4058189	4	9
+Bolu Dağı Polisevi	Bolu Düzce Yolu	3142670	4073537	4	9
+Vatan Bilgisayar Bolu	Elmalık Mevkii Highway Alışveriş Merkezi 5/95, Bolu	3146832	4072240	33	9
+Bolu Hanzade Restaurant	Yöresel Lezzetler Noktası, Şht. Selen Paşa Cd. 48/A, Bolu	3160499	4072709	1	9
+Bolu Karacasu Belediyesi	Karacasu, Bolu	3159881	4073044		9
+Bolu Gölcük Manavı	Taşhancılar Cd. No:5/E, Bolu	3160912	4073121	17	9
+Bolu GREEN SUIT	Şht. Kani Cd. BİNA NO 60, Bolu	3161346	4073564	4	9
+Bolu Sanayi Sitesi	Sanayi Sitesi Sokak 6, Bolu	3162590	4073793		9
+Bolu Et Dünyasi	İdil Sk. No:2, Bolu	3159925	4073833	1	9
+Schafer Bolu Bulvar	Karamanlı, Atatürk Blv., 14030 Bolu Merkez/Bolu	3160609	4073817	33	9
+Alaçatı Muhallebicisi Bolu	Özgecan Aslan Parkı, Muhsin Yazıcıoğlu Blv. No:14, Bolu	3156558	4073985	2	9
+Bolu Yenicepinar Koyu	Bolu	3175002	4074614		4
+Bolu Tapu Müdürlüğü	Şehitler Cd. No:58, Bolu	3160638	4074630		9
+Bolu Dağ Evi	No:169, Bolu	3167557	4069414	4	4
+Bolu Sakarya Otoyolu	Bolu Sakarya Arası, Kaynaşlı	3126257	4078666		9
+Bolu muratlar Koyu	"Çaydurt,Muratlar Köyü", Bolu	3186595	4076682	4	9
+Samsun Bölge Telekom	Öcal Sokak 56, İlkadım	3633988	4127817		9
+TokI 5 BOLge	Fırat Mahallesi, Battalgazi	3833930	3833963		9
+Peyzaj Mimarlığı Bölümü	Milli Egemenlik Cd. No:48, Ortahisar	3977508	4099099	11	9
+Körfez pide bolaman	sahil mah, Fatsa	3759351	4103678	1	9
+Çanakkale Orman Bölge Müdürlüğü	İnönü Caddesi 12, Çanakkale	2641183	4015602		9
+Migros Ticaret A.Ş. M/S Bölge Müd.	Bilgin Sok, Kepez	3076457	3690970	33	9
+Manavgat Yorukoglu Bolge Mudurlugu	1096 Sok, Manavgat	3147979	3677535	33	9
+Black Bolt Dövme Stüdyosu	Mithatpaşa Cd. No:246-E, Narlıdere	2700479	3839472		9
+Neutron Ege Bolge Mudurlugu	Gaziler Caddesi 478G, Konak	2717013	3842496	33	9
+Pablo Artisan Coffee -Bölge	Haşim İşcan Caddesi 8E, Bayraklı	2719961	3845687	2	9
+Muradiye Organize Sanayi Bölgesi	Manisa Caddesi 1, Yunusemre	2733999	3865756		9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762924	3848934		9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762456	3849278		9
+Salihli Organize Sanayi Bölgesi	Salihli Uşak yolu 16.km	2813807	3848811		9
+Balıkesir Orman Bölge Müdürlüğü	Karesi	2788598	3964630		4
+Ozsoy Unlu Mamuller Bolca	Karadeniz Mah, Süleymanpaşa	2749492	4099071	2	9
+Kırklareli Üniversitesi Tarih Bölümü	Kırklareli	2716093	4179045	11	4
+Askoop Özel Endüstri Bölgesi	Şeker Caddesi 73/1, Arnavutköy	2864833	4111678		9
+Uğur Okulları Bolluca Kampüsü	Kıbrıs Caddesi 301, Arnavutköy	2875191	4119865		9
+Medipol Acıbadem Bölge Hastanesi	Şht. Emin Çölen Sokağı No:18, Kadıköy	2904568	4100234	5	9
+Bolahenk By VasİLİS Rum Meyhanesİ	Bolahenk Sk. No:8-10-B, Beyoğlu	2898783	4103344		9
+Erpilic Konya Bolge Mudurlugu	Fevzi Çakmak Mahallesi Aslım Caddesi Atiker 1 Sanayi Sitesi No: 36/T, Karatay	3255922	3791864	12	9
+Karayolları 3. Bölge Müdürlüğü	Ankara Caddesi 151, Selçuklu	3251382	3790792		9
+Dinar Pancar Bölge Şefliği	Pancar Mah, Dinar	3015917	3806279		9
+Bölme Doğal Lezzet Çiftliği	Uşak	2937609	3861068	1	4
+Bolvadin Uzman Surucu Kursu	Çocuk Esirgeme Kurumu Karşısı, Afyon TR, Stad Yanı, Bolvadin	3104705	3872414	10	9
+Bolvadin Hasan Gemici Ortaokulu	Afyon TR, Emirdağ Cd. 133 / B, Bolvadin	3104679	3872264	10	9
+Bolvadin Milli Eğitim Müdürlüğü	PTT Sk. No:5, Bolvadin	3104827	3870694		9
+Meteoroloji 3. Bolge Mudurlugu	Cumhuriyet Blv, Odunpazarı	3055032	3976550		9
+Aksigorta Adana Bölge Müdürlüğü	Ziyapaşa Bul Emin Kara İş Merkezi Kat:6 No:8, Seyhan	3532291	3699186		9
+Adana SGK Bölge Müdürlüğü	Dr. Ali Menteşoğlu Caddesi 8, Seyhan	3532170	3699112		9
+Bolkepce Kebap 2 Salonu	3130. Sk. No:3, Sarıçam	3539889	3702025	1	4
+Kayseri Vakıflar Bölge Müdürlüğü	Kocasinan	3548872	3872407		4
+Kayseri Orman Bölge Müdürlüğü	Mustafa Kemal Paşa Blv. No:163, Kocasinan	3548780	3874540		9
+Tuik Bursa Bolge Mudurlugu	Ankara Yolu Caddesi 226, Yıldırım	2909429	4019127		9
+Kizik KÖYÜ (Seben/Bolu)	Kızık Köyü	3152516	4051397		9
+Ostim Organize Sanayi Bölgesi	100. Yıl Blv No:101 D:A, Yenimahalle	3274554	3997341		9
+Bolu İl Sağlık Müdürlüğü	Hattat Emin Barın Caddesi 32, Bolu	3158890	4072760	5	9
+Bolu İl Sağlık Müdürlüğü	Hattat Emin Barın Caddesi 32, Bolu	3159786	4072898	5	9
+ZONE Fit Club Bolu	Migros Çaprazı, Şirin Sk. No:10/3, Bolu	3160381	4072842	24	9
+Bolu Yücel Spot Bolu	Bolu, Türkiye	3160258	4072919	33	9
+Rahmet Turizm BOLU Şubesi	Aktaş Mahallesi İhtiyaroğlu Sokak No:16/5 BOLU	3161022	4073286		9
+Bolu Altın Güzellik Salonu	Hürriyet Cd. No: 18/2, Bolu	3159606	4073091	33	9
+Bolu Hanımeli Yemek Salonu	Aşağı Mahalle Sokak 2, Bolu	3162793	4074268	1	9
+Bolu Lagoon City Otel	Leylak Sk. No:33, Bolu	3159826	4073627	4	9
+Yapımaks Yapı Market - BOLU	D100 No:253, Bolu	3161844	4073717	33	4
+Bolu Vetport Veteriner Kliniği	Ustaoğlu Apartmanı, İzzet Baysal Devlet Hst. Blv. No:49 D:c, Bolu	3157870	4074003	33	9
+Gölcük Milli Parkı - Bolu	Gölcük milli parkı-bolu	3018907	4081447	20	9
+TEIAS Bolucek Trafo Merkezi	Bölücek ereğli	3145020	4123385		9
+Bolu Mengen Cubuk Koyun De	Bolu Mengen Çubuk Köyü	3207975	4099402		9
+Bolu Mengen Kavacık Köyü	Kavacık köyü, Mengen	3216835	4097474		9
+Bolu Mengen Çubuk Köyü	Bolu Mengen Yukarı Çubuk Köyü	3208048	4099365	4	9
+Samsun Meteoroloji Bolge Mudurlugu	"Atatürk Bul, Atakent", Atakum	3625457	4134372		9
+DKMP 11. Bölge Müdürlüğü	Ağabali Caddesi 13/a, İlkadım	3633633	4128731		9
+Zonguldak Orman Bolge Mudurlugu	Kapuz Cd, Zonguldak	3179704	4146432		9
+Bolge Emlak Gayrimenkul Danismanligi	Aşağı Cami Sk. No:13, Bartın	3233889	4163145		9
+Arcelik Elazıg Bolge Mudurlugu	Diyarbakir Yolu, Elazığ	3925458	3858420	32	9
+Mabel Gayrimenkul Bolge Mudurlugu	MSK Plaza, 117. Sk. no: 18 kat 3/ 302, Giresun	3836378	4090789		9
+Trabzon Vakıflar Bölge Müdürlüğü	Pertevpaşa Sk. No:19, Ortahisar	3971931	4100393		9
+Bölge Veteriner Kliniği Mardin	Cumhuriyet Blv. NO:221B, Midyat	4137129	3741568	33	9
+Bolulu hasan usta erzurum	kervansaray sitesi (avm no: G19, Palandöken	4124320	3987969	1	9
+Bolulu Hasan Usta Sut Tatlilari	Ortakent Cumhuriyet Cad Midtown, No:6 No:6, Bodrum	2736011	3705732	1	9
+Bolulu Hasan Usta Süt Tatlıları	Garanti Bankası Yanı, Yılmaz Akpınar Blv. NO: 2/A, Edremit	2702003	3959217	33	9
+Karayolları 13 bolge Mudurlugu Misafirhanesi	Mahallesi Muhtarligi, Konyaaltı Caddesi 30/1, Muratpaşa	3068256	3688611		9
+Yurtiçi Kargo Akdeniz Bölge Müdürlüğü	Serik Caddesi 82, Kepez	3076370	3691151		9
+Bol Bol Döner BAYIR ŞUBESİ	Remzi Güven Cd. No:173/2, Manavgat	3146685	3679269	1	9
+Bolulu Hasan Usta Güzelbahçe Şubesi	Mithatpaşa Cd. No: 164-166A, Güzelbahçe	2688688	3837750	33	9
+İzmir Atatürk Organize Sanayi Bölgesi	Mustafa Kemal Atatürk Bulvarı, Çiğli	2703714	3849200		9
+Yurtiçi Kargo Ege Bölge Müdürlüğü	Mert Plaza, Atatürk Cd. No: 376, Konak	2714349	3844211		9
+Kayalar Tumosan Manisa Bolge Bayi	535. Sk. No:17/a, Salihli	2813935	3848967	33	4
+Uludağ Üniversitesi Bilgisayar Mühendisliği Bölümü	Özlüce, Nilüfer	2887514	4022577	11	9
+Ulaştırma Bakanlığı İstanbul Bölge Müdürlüğü	Atatürk Havalimanı Cad, B Kapısı Karşısı, Yeşilköy, Bakırköy	2881999	4098516		9
+Bol Bol Çiğköfte ve Sokak lezzetleri	Pınar Blv 82/b, Kapaklı	2797560	4132821	1	9
+Bolluca Mesleki Teknik Ve Anadolu Lisesi	Sertaç Sokak 1, Arnavutköy	2875296	4119973	10	9
+Turkiye Istatistik Kurumu Istanbul Bolge Mudurlugu	Barbaros Blv. No:53, Beşiktaş	2900745	4104658		9
+KOP Bölgelerarası Kalkınma İdaresi Başkanlığı	Ferit Paşa Cd. No: 18, Meram	3248386	3786737		9
+Nakliyat-İş Konya Bölge Temsilciliği	Şeyh Ziya Sokak 5, Karatay	3249626	3787270		9
+Toki Sehit Emre Bolat Ortaokulu	1585. Sokak 2, Tepebaşı	3044383	3981976	10	9
+Aras Kargo Eskişehir Bölge Müdürlüğü	Organize Sanayi Bölgesi Lojistik MRK. Kargo Ofisleri, Odunpazarı	3065666	3973765		9
+Afyonkarahisar Organize Sanayi Bolgesi Camii	Afyonkarahisar	3056134	3879163	8	4
+Anadolu Organize Sanayi Bölgesi Müdürlüğü	29 Ekim Cd. No:6, Sincan	3240479	3979455		9
+Anadolujet Thy Bolgesel Ucuslar Baskanlıgı	Kentpark Ofis Kat 4	3277557	3990918		9

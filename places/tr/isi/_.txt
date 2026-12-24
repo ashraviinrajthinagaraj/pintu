@@ -1,0 +1,401 @@
+#3_52_76 3_63_78 3_53_77 3_53_76 3_52_80 3_54_79 3_53_79 3_53_78 3_76_81 3_85_75 3_54_74 3_57_81 3_65_79 3_52_79 3_52_81 3_53_81 3_57_82 3_69_81 3_61_73 3_53_83 3_53_82 3_55_75 3_56_75 3_58_80 3_68_78 3_55_79 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_58_81 3_58_73 3_57_80 3_54_81 3_67_79 3_61_76 3_60_79 3_67_82 3_86_77 3_60_81 3_54_75 3_54_76 3_60_72 3_63_81 3_59_76 3_72_82 3_58_75 3_78_77 3_64_75 3_59_80 3_58_82 3_55_81 3_54_82 3_55_82 3_56_77 3_56_76 3_61_75 3_62_73 3_63_73 3_64_72 3_65_72 3_64_73 3_67_72 3_73_80 3_62_81 3_73_75 3_74_74 3_76_76 3_68_72 3_66_73 3_68_73 3_65_80 3_69_73 3_59_81 3_70_73 3_60_75 3_54_73 3_61_79 3_71_72 3_56_74 3_54_77 3_62_76 3_68_76 3_55_78 3_54_80 3_74_81 3_54_78 3_55_74 3_61_77 3_72_72 3_55_76 3_54_83 3_71_83 3_81_74 3_57_76 3_55_77 3_58_77 3_57_75 3_55_80 3_57_77 3_56_78 3_57_78 3_80_80 3_81_82 3_80_77 3_82_79 3_56_80 3_56_79 3_57_79 3_79_82 3_69_77 3_79_76 3_56_82 3_69_75 3_78_82 3_61_74 3_72_78 3_71_74 3_59_74 3_59_75 3_60_74 3_64_74 3_63_74 3_85_82 3_63_75 3_82_75 3_83_75 3_70_77 3_65_75 3_68_75 3_58_76 3_60_76 3_58_78 3_59_78 3_59_77 3_59_79 3_58_79 3_62_77 3_62_78 3_83_82 3_63_77 3_63_76 3_63_79 3_64_79 3_60_77 3_66_74 3_65_74 3_69_74 3_70_74 3_67_75 3_66_76 3_67_76 3_71_77 3_65_77 3_70_76 3_65_83 3_66_78 3_66_79 3_75_81 3_70_82 3_86_81 3_72_73 3_65_82 3_59_82 3_60_80 3_65_81 3_61_81 3_63_80 3_66_80 3_68_80 3_66_81 3_67_81 3_69_80 3_71_81 3_60_82 3_61_82 3_78_81 3_62_82 3_63_82 3_74_73 3_72_74 3_72_81 3_73_74 3_73_81 3_73_82 3_74_79 3_70_81 3_73_79 3_74_82 3_74_76 3_63_83 3_64_83 3_64_82 3_75_74 3_75_75 3_77_75 3_76_75 3_77_74 3_79_74 3_80_73 3_80_74 3_78_75 3_78_79 3_79_79 3_80_76 3_80_75 3_67_83 3_68_83 3_70_83 3_70_84 3_69_82 3_81_77 3_81_76 3_77_81 3_78_80 3_77_82 3_79_81 3_75_82 3_80_81 3_80_82 3_81_81 3_82_82 3_82_74 3_82_76 3_83_77 3_83_79 3_84_76 3_84_75 3_85_78 3_86_78 3_86_79 3_88_79 3_87_79 3_86_76 3_88_75 3_87_75 3_85_83 3_83_81
+Isimidye	Şht. Barış Akay Cd. 28/B, Bodrum	2740160	3704346	1	9
+Işık Kıraathanesi	Batı Gazi Blv. No:91, Efeler	2783432	3785365	2	9
+Salon Isilay	Ortanca Cd. No:70, Pendik	2923598	4087864		9
+Işıksoy Tekstil	Yasemin Sk. No:7, Osmangazi	2907295	4027449		9
+İsimsiz Gözleme	Cumhuriyet Cd, Bolu	3160247	4072951	1	9
+Yenikent İşitme	Mehmet Cahit Kıraç Caddesi No:16/105, Adapazarı	3034187	4085093	6	9
+Işıkaltın Otel	Küçük Liman Cad./çamlık Sok. Işıkaltın Otel No:4, Amasra	3238482	4174720	4	9
+Küçük Ev Işıklar	Babademirtaş, 9, Mimar Sinan Cd. No:7, Edirne	2655751	4167826	1	9
+Işık Apart Datça	Ahmet Taner Kışlalı Bulvarı 13, Datça	2768594	3672927	4	9
+Kulak Isitme Cihazlari	135 D:1 2 Kıllıoğlu Apt, Güllük Cd, Muratpaşa	3069065	3689775	6	9
+Yıldızses İşitme Cihazları	Güllük Cd. Vatan Apt No 137 Zemin, Muratpaşa	3069029	3689822	6	9
+Garanti BBVA Işıkkent	Egemenlik Mah. 6118. Sok. No: 30, Işıkkent Ayakkabıcılar Sitesi, Bornova	2723839	3842651	12	9
+Işıkkent Eğitim Kampüsü	6240/5. Sokak 3, Bornova	2721393	3843990	10	9
+Orpava İşitme Cihazları	Kurşunlu Sk. No:1/2, Nilüfer	2899101	4020747	6	9
+Maxtone İşitme Cihazları	Söğütlüçeşme Cad. No:102, Kadıköy	2903031	4099096	6	9
+Galeri Işık Teşvikiye	Teşvikiye Caddesi 63B, Şişli	2899349	4104991	21	9
+Kuaför Levent Işimtekin	80154. Sk, Çukurova	3531578	3704047	33	4
+Güven İşitme Cihazları	Mithatpaşa Cd. No:65 / 1 Zemin Kat, Çankaya	3285970	3991902	6	9
+Burger King - Antalya Işıklar	Fevzi Çakmak Cd. No:11, Muratpaşa	3070850	3688079	3	9
+İdis İşitme Cihazları-Antalya	48 Metin Kasapoğlu Cd, Muratpaşa	3072381	3686782	33	9
+İdis İşitme Cihazları - Mersin	387/C Gazi Mustafa Kemal Bulvarı, Yenisehir	3459345	3678246	33	9
+Gün ışığı kahvaltı evi	Kahramanlar Cd, Söke	2730486	3766149	1	9
+İdis İşitme Cihazları-Bodrum	345/A Kıbrıs Şehitleri Caddesi, Bodrum	2740470	3704325	33	9
+İdis İşitme Cihazları - Karşıyaka	11C Doçent Doktor Bahriye Üçok Bulvarı, Karşıyaka	2711428	3846089	33	9
+İdis İşitme Cihazları - Alsancak	37/A Talatpaşa Bulvarı, Konak	2714359	3843520	33	9
+Ozel Kutup Isiklari Anaokulu	214. Sk. No: 09, Nilüfer	2892990	4021979	10	4
+İdis İşitme Cihazları-Bursa	38 Altıparmak Caddesi, Osmangazi	2905442	4018961	33	9
+İdis İşitme Cihazları - Avcılar	33 Merkez Cami Sokak, Avcılar	2872123	4098249	33	9
+Şafak IŞIKLAR Gayrimenkul Danışmanlığı	Mehmet Yeşilgül Blv Pelican Hill Residence No:2O D2, Büyükçekmece	2861962	4106928		9
+İdis İşitme Cihazları- Bakırköy	64 İncirli Caddesi, Bakırköy	2887161	4098941	33	9
+İdis İşitme Cihazları - Fındıkzade	73/C Turgut Özal Millet Caddesi, Fatih	2893852	4101211	33	9
+İdis İşitme Cihazları - Kadıköy	14 Kuşdili Caddesi, Kadıköy	2903114	4098955	33	9
+İdis İşitme Cihazları - Göztepe	183/B Fahrettin Kerim Gökay Caddesi, Kadıköy	2906197	4098360	33	9
+İdis İşitme Cihazları - Şişli	No:196A Halaskargazi Caddesi, Şişli	2898739	4105935	33	9
+İdis İşitme Cihazları - Levent	20 Nispetiye Caddesi, Beşiktaş	2901762	4107489	33	9
+Omnikel Isı Ve Enerji Sistemleri	Deri, 6. Cadde No : 55, Uşak	2947684	3861478		9
+İdis İşitme Cihazları - Eskişehir	9 Kızılcıklı M. Pehlivan Cd, Tepebaşı	3051357	3977829	33	9
+İdis İşitme Cihazları - Ümitköy	37/3 Ümitköy, Çankaya	3270657	3989911	33	9
+İdis İşitme Cihazları - Hoşdere	138A Hoşdere Caddesi, Çankaya	3284672	3988979	33	9
+İdis İşitme Cihazları - Mithatpaşa	23 Mithatpaşa Caddesi, Çankaya	3285766	3992334	33	9
+Isırgan Çorba Pide Kebap	Doğukent Cd. 58/Cd, Mamak	3293753	3990551	1	9
+İdis İşitme Cihazları- Pendik	52-A Ortanca Caddesi, Pendik	2923443	4087796	33	9
+İdis İşitme Cihazları - Altıntepe	86 Bağdat Caddesi, Maltepe	2910431	4094993	33	9
+İdis İşitme Cihazları-Ümraniye	254 Alemdağ Caddesi, Ümraniye	2910448	4102456	33	9
+Med-Ses İşitme Cihazları	Tek Selvi Sokak 1, Ümraniye	2908770	4102388	6	9
+İdis İşitme Cihazları-Ataşehir	Ataşehir Bulvarı	2912210	4099243	33	9
+Işıl Bozca Spor Merkezi	Aydınlar Sokak 23, Derince	2980801	4075560	24	9
+İdis İşitme Cihazları - Samsun	216 100. Yıl Bulvarı, İlkadım	3633569	4127974	33	9
+BarbersTown Erkek Kuaförü Isiklar Antalya	barbaros mah. atatürk cad. alioğuz konuk işhanı, no:40 D:110, Muratpaşa	3070850	3688575	33	9
+İdis İşitme Cihazları - İzmir-Hatay	344/A İnönü Caddesi, Konak	2710180	3840187	33	9
+Işılay Saygın Güzel Sanatlar Kısmı	3. Sk. No:48/A, Buca	2718383	3838305	10	4
+İdis İşitme Cihazları-Bursa FSM	34B/D Fatih Sultan Mehmet Blv, Nilüfer	2897812	4021805	33	9
+İdis İşitme Cihazları - Bağdat Caddesi	366/368 Bağdat Caddesi, Kadıköy	2907486	4096310	33	9
+MD Ses Işık Görüntü Sistemleri	Giyimkent 18. Sk. 15 a, Esenler	2887299	4107221	33	9
+İdis İşitme Cihazları-Adana-Seyhan	35 Cevat Yurdakul Caddesi, Seyhan	3532562	3700376	33	9
+İdis İşitme Cihazları - Adana-Çukurova	9B Turgut Özal Bulvarı, Çukurova	3531340	3703334	33	9
+İdis İşitme Cihazları İzmit - Kocaeli	147 Hürriyet Caddesi, İzmit	2993160	4076421	33	9
+Işık Uysal Men Hair Studio	Köseoğlu Sk. No:24, İzmit	2993410	4076287	33	9
+Kök İşitme Cihazı Satış ve Uygulama Merkezi	Oba Mh. Fidanlık Caddesi Ofis 2020 No :3 Kat1 Daire 3, Alanya	3204105	3654038	6	9
+İdis İşitme Cihazları - Beşiktaş Barbaros Caddesi	Barbaros Bulvarı, Beşiktaş	2900700	4104482	33	9
+Ülkem Isitme Cihazlari Satis ve Uygulama Merkezi	Baraj Cad. 8/A, Seyhan	3532442	3700786		9
+DoubleTree by Hilton Bodrum Isil Club Her Şey Dahil Tatil Köyü	Kaynar Mevkii No:11, Bodrum	2747723	3708550	4	9
+Isık Hotel	Talat Paşa Cd. No:234, Edirne	2654710	4167706	4	9
+Chicky Işıklar	Işıklar Caddesi 36A, Muratpaşa	3071099	3687693	3	9
+Işıklar OcakBaşı	Şebboy Cd. No:79, 16400, İnegöl	2950882	4008652	1	9
+Küçük Işıklar	kültür mah., ismet inönü bulvarı şevket bey apt., No:1/A, Akdeniz	3462948	3679943		9
+Işık Polikliniği	Meydan İş Merkezi, Abdullah Arda Myd. No:34 Kat:2, Gaziemir	2712690	3832137	33	9
+Işık Lokantası	Mehmet Akif Cd. No:19, Buca	2714782	3839294	1	9
+Odyova İşitme	1434. Sokak 5/1, Konak	2714599	3843585		9
+Işık Döner	Dumlupınar Cd 18 b, Nilüfer	2894891	4019937	1	9
+Tost İşi	Osman Atilla Cd. No:23/A, Afyonkarahisar	3054264	3875556	3	9
+Leon Işık	DEMİRCİLER SAN. SİTESİ, B1 Blok NO:49/B, Başakşehir	2880541	4106560		9
+İsina Pastanesi	1. Cebeci Yolu No:100 D:A, Sultangazi	2887073	4111003	33	9
+ISIK Mermer	Organize Sanayi Bölgesi Gürlek-Honaz	2926307	3781023	33	9
+Isisag Sarkuteri	Çevreyolu Bulvarı No:123/A, Afyonkarahisar	3056626	3877665	33	9
+Isikogullari Pastaneleri	İsmet Paşa Cd. no:44/B, Karaman	3321455	3718320	33	9
+Işık Villaları	"Gebze, Berkant Sok, Piri Resi", Darıca	2935784	4078686		9
+Işık Pastaneleri	Ordu Cd. 5/1, Sancaktepe	2919379	4100531	33	9
+Ekol Isı	Ankara Cd. No:86, Adapazarı	3040871	4078052	33	9
+Işıklı Gıda	Korgan	3734328	4082833	17	4
+İşıltı Güzellik Salonu	Kalyon Sk. No:2, Avcılar	2870416	4098875	33	9
+Işıklar Unlu Mamulleri	Işıklar unlumamulleri, Ahmet Hilmi Nalçacı Cd. No:33, Selçuklu	3249036	3788330	33	9
+Özel Işıklar Ortaokulu	19 Mayıs Cd. No:26, Muratpaşa	3071262	3687821	10	9
+Isis Beauty Form	Fener Cd. Ayşe Atmaca Apt. D:3, Muratpaşa	3076326	3685561	33	9
+OdyoAlanya İşitme Merkezi	Eski Gazipaşa Cd. NO:44/A K:2 D:7, Alanya	3204415	3653728	6	9
+Işık Grup Estetik	Gazi Mah. Önder Caddesi 45/1 D:1 K:1, D:1, Gaziemir	2713210	3832258	33	9
+Verim İşitme Cihazları	Beyler Caddesi 8/b, Seferihisar	2684625	3819759	6	9
+Medifon İşitme Cihazları	Manas Bulvarı 54/1B, Bayraklı	2717763	3845442	6	9
+31 Noter Isikkent	Ayküsan Merkez Çarşı K:2 No:254 Işıkkent, Bornova	2723958	3842725		9
+Isılay Park Sitesi	Zeybek Mah, Efeler	2782189	3784135	4	9
+Akgündüz Ses Işık	Peugeot Surtaş Yanı, Aydın Muğla Yolu Üzeri D:3.Km, Efeler	2783893	3781475	33	9
+Besmer Isitme Cihazlari	Kükürtlü Cad 3, 3. Onur Sk. No: 1 / B, Osmangazi	2903157	4020397	6	9
+Elit İşitme Cihazları	Hoca Ahmet Yesevi Cd. 108/A, Bağcılar	2884372	4103155	6	9
+Isildak Dugun Evi	Ziraat Bankası Şubesi, Bağcılar Caddesi 43A	2886253	4103337		9
+Hekimoğlu İşitme Cihazları	İncirli Cd. No:85/3, Bakırköy	2886983	4099320	6	9
+Işık Erkek Kuaförü	Bağdat Cad. 51/A, Kadıköy	2904085	4098284	33	9
+Dogal Isitme Cihazlari	495. Sk. No:15, Merkezefendi	2908177	3778180	6	4
+Dijital İşitme Cihazları	İstanbul Cd. 52/B, Karatay	3250125	3787329	6	9
+Teknik Isil Islem	İstikamet Cd. No:20, Selçuklu	3251599	3792102		9
+Işıkcılar Avize ve Aksesuar	Çevre Yolu Cd. No:46 D:A, Selçuklu	3246395	3788883	33	9
+Elitses İşitme Cihazları	Hoşnudiye Mahallesi İsmet İnönü 1 Caddesi No:42/6 Başkurt İş Merkezi, Tepebaşı	3051581	3977829	6	9
+Tetik Isi Market	Doç. Dr. Niyazi Heper Sk No:2/B, Tepebaşı	3052158	3977980		9
+ışın yaman okulları	Polatlı	3210609	3958284	10	4
+Emek İşitme Merkezi	Kırım Cd. 78/A, Çankaya	3281601	3992490	6	9
+Odyoses İşitme Cihazları	Mithatpaşa Cd. No: 55/1, Çankaya	3285918	3991998	6	9
+Teknik Isısan Rezistans	34. Cadde 1, Osmangazi	2907757	4027604		9
+NG Işık Alüminyum	Küçükbalıklı Cd. no:113, Osmangazi	2907614	4020905	33	9
+Karamürsel İşitme Merkezi	Hasan Oktay Sk. No: 27/B, Karamürsel	2961144	4069270	6	9
+Isilsu Guzellik Salonu	Atakent, Reşit Paşa Cd. 33/6 D:6 Apartmanı c blok, Ümraniye	2910700	4102070	33	9
+Elip's İşitme Cihazları	Alemdağ Cd No:16/2 D:2, Ümraniye	2908522	4102443	6	9
+Döksan Isıl İşlem	Uygurlar Caddesi 2/1, Sincan	3254496	3997438		9
+Şahin İşitme Merkezi	GÜLLÜK MAH SAĞLIK CAD NO3J GÜLLÜK MAH SAĞLIK CAD NO3J, Adapazarı	3039023	4075809		9
+UMUT isitme merkezi	566. Sokak 17, İskenderun	3616261	3657009	6	9
+Dörtyol İşitme Cihazları	Ali Adıkutlu Cd, Dörtyol	3621246	3682894	6	9
+Protez işitme merkezi	Alp Sk, Merzifon	3546316	4087376	6	9
+Dt. Isil Erdemir	Şht. Yüzbaşı Fatih Devravut Cd. No:15, Erzincan	3949319	3974558	6	9
+Işıklar Ortamahalle Ortaokulu	Akçaabat	3945781	4089612	10	4
+Işıl Park Hotel	Gazi Ahmet Muhtar Paşa Cd. No:150, Kars	4309439	4060559	4	9
+Sende Duy İşitme Cihazları	Akarca Mah. Yerguzler Cad. 893 Sokak No : 17A, Fethiye	2911998	3665403	6	9
+Ahmet Işık Veteriner Kliniği	Adnan Selekler Cd. No:27 D:3, Kepez	3066180	3691515	33	9
+Odyolab İşitme Cihazları Merkezi	Yıldız Mah. Yıldız Cad. Ayaz Apt, No: 52/2, Muratpaşa	3068161	3689257	6	9
+Belen Isı Güneş Enerjisi	Yıldırım Beyazıt Cd. no:108, Kepez	3069305	3692159		9
+Kabuk Midye Kokoreç Işıklar	KILINÇASLAN MAHALLESİ, Park Sk. No:4 NO 4, Muratpaşa	3070741	3688139	1	9
+Didem Isıklı Ilkogretim Okulu	Cengiz Topel Caddesi 13B, Narlıdere	2694151	3838392	10	9
+Duymer İşitme Cihazları Merkezi	8019/15. Sokak 1/1, Çiğli	2706125	3848539	6	9
+Atiker Isıkar Soğutma Ltd.Şti.	Gazi Bulvarı 87D, Konak	2713988	3842431	33	9
+Eremiz Isıtma Soğutma Ltd.Şti	6174. Sokak 9, Bornova	2721992	3843428		9
+Işıktaş Düğün Salonu & Organizasyon	152. Sokak 14/6, Nazilli	2832463	3792021		9
+İlk Isırık Kokoreç Salonu	Mehmet Akif Cd. No:99, Buca	2714172	3839345	3	9
+Öğretmen Işıl İpek İlkokulu	Damla Sk. No:7, Gönen	2765565	4010997	10	9
+Işık Diş Dental Clinic	Bağdat Cad. No:206/2, Kadıköy	2905369	4097458	6	9
+Beyaz Işık Diş Poliklinikleri	58. Bulvar Caddesi 133, Zeytinburnu	2890446	4098714	6	9
+Nihat Işık İlköğretim Okulu	Prof. Vehbi Sarıdal Sok. No:3, Kadıköy	2903171	4098408	10	9
+Doç. Dr. Işıl Bulur	Tophanelioğlu Caddesi 3, Üsküdar	2910673	4098438	6	9
+Göktürk İşitme Cihazları Merkezi	Belediye Cd. No: 16/5, Eyüpsultan	2888756	4117920	6	9
+GÜLtaŞ Isitma SoĞUtma SİStemlerİ	Karyağdı Sk. no:11, Burdur	3028697	3772353		9
+Başkent İşitme Cihazları Merkezi	Kültür Mahallesi, Meşrutiyet Cd. Kültür Apartmanı D:38 /2, Çankaya	3286011	3991880	6	9
+Işıkoğlu Et ve Et Ürünleri	Azalar Sokak No: 6, Ulubey	2929054	3842017	33	9
+Isilti Gardens Kir Bahcesi	Selvi Sk. No:13, Talas	3555215	3864103		9
+IŞIK Veteriner TIP Merkezi	Saray Caddesi 15E, Kocasinan	3549464	3872890	33	9
+Ozel Erenkoy Isik Anaokulu	Sinan Ercan Cd. No:19, Kadıköy	2908766	4097183	10	9
+Işıl özel eğitim merkezi	Demokrasi Cd. no 107 kat 3, Sultanbeyli	2927124	4096834	10	9
+Balçık Isı Elemanları Rezistans	Turgut Özal Blv. No:50, Kahramankazan	3269493	4023217		9
+Mediton İşitme Cihazları Merkezi	Uzunçarşı Sonu Karaağaç Cad. No:10/B (Bilge Hastanesi, Karşı Sk, Adapazarı	3040068	4078125	6	9
+İtalyan İşi Çark Caddesi	Şal Sk. No:48, Adapazarı	3039666	4077814	1	9
+Ay Işığı Düğün Salonu	Cami 1. Sk, Bafra	3588262	4156369		9
+Sky Ses Isik Goruntu Sistemleri	Ücgen Mahallesi Dolaplıdere Caddesi, 107. Sk. No:22/A/B, Muratpaşa	3069773	3689305	33	9
+Isin Pres Yapi Ve MobİLya Malzemelerİ San.	Akbelen Bulvarı 124, Toroslar	3459259	3682887	33	9
+Sesa Isitme Cihazlari Menderes Subesi	İbrahim Turan Cd. No:135/C, Menderes	2713506	3824048	6	9
+Diş Hekimi Merve Koçak Işık	1372 Sokak No: 13 Kat: 1 Daire: 1, Konak	2713867	3842620	6	9
+Ay Işığı Kır Düğün Salonu	Harıldak küme evleri mevki 189. Sokak, Kemalpaşa	2742145	3843264		9
+Enklinik Odyoloji ve İşitme Cihazları Merkezi	Arslanhan Plaza, Kocayunus sk Kat 3 No 13, Nilüfer	2897313	4021117	6	9
+Odyomed Odyoloji ve Isitme Cihazlari Merkezi	Nilüfer Cd. No:1	2899895	4021703	6	9
+Işıldak Kültür Sarayı Düğün & Davet	Haramidere Caddesi 4, Beylikdüzü	2867241	4100544		9
+Duyu Ritim İşitme ve Tinnitus Merkezi	Dr. Tevfik Sağlam Cd Murat Apt No:5/6, Bakırköy	2886894	4099259	6	9
+Adil Işık Group Genel Merkez	Cendere Cad. No:23, Kağıthane	2898434	4108965	33	9
+Kuafor Isik Hair Home Studio	kuaför IŞIK, Öğretmenler Blv No:76/C, Odunpazarı	3050425	3976759	33	9
+Özel Ayhan Işık Eğitim Kurumları	Etimesgut Blv. No:31	3264935	3990969	10	9
+Seyhan Isitme Engelliler Ilkogretim Okulu	Yeşilyurt Mah. Alpaslan Türkeş Bulv. Karafat Cad, Seyhan	3530401	3701657	10	9
+Işık Lisesi-Fen Lisesi Erenköy	Sinan Ercan Caddesi 17, Kadıköy	2908632	4097326	10	9
+Sudesound Ses Işık ve Görüntü Sistemleri	Bektaş Sk. No:15, Ataşehir	2908578	4099017	33	9
+Dr. Dt. Gozde Isiksal Pekdemir	Ataşehir Blv. No: 11A	2913268	4099139	6	9
+Kinay Eregli Isitme Cihazlari Merkezi	Nimet Hoca Sk. no:2/B, Ereğli	3142448	4127851	6	9
+Gazi Ses İşitme Cihazları Merkezi	Atlas Sk. No:29/1, İlkadım	3633326	4128044	6	9
+Maxtone Gaziantep İdeal İşitme Cihazları	Gazi Muhtar Paşa Blv. No: 10/B, Şehitkamil	3737096	3706329	5	9
+Özel Bartın Soysal İşitme Merkezi	Hendek Yanı Cd, Bartın	3235258	4162753	6	9
+Antalya Isitme Cihazları Merkezi Gulluk Sube	Memurevleri Mah, Muratpaşa	3068951	3689956		9
+Ziraat Bankası Işıklı Kavşağı/Aydın Şubesi	Efeler Mahallesi İzmir Bulvari, Aydın	2782744	3784354	30	9
+Algimer İşitme Cihazları Satış ve Uygulama Merkezi	Ordu Cd. No: 156 /c, Bandırma	2796754	4034311	7	9
+Nilüfer İşitme Cihazları - Bursa İşitme Cihazları	Tuna Cd. Ersa Sit. B blok numara 173 daire 3, Nilüfer	2897930	4022461	6	9
+Özel Işık Ağız ve Diş Sağlığı Polikliniği	1. Sedir Sk, Osmangazi	2898633	4023114	6	9
+Özel Işıl Ağız ve Diş Sağlığı Polikliniği	Cebeci Cd. No: 48/A, Gaziosmanpaşa	2890099	4107670	6	9
+Ahmet Yesevi Isitme Engelliler Ilkogretim Okulu	Cihangül Sk. No:2, Tepebaşı	3046496	3977849	10	9
+Çınar Mühendislik Isıtma Soğutma Klima Sistemleri	Şehit Erdem Kayaklı sokak, Kartal	2921080	4093581	33	9
+Oz Yildirim Kardeşler Plastik Dograma Isi Cam	Sanayi Sitesi 20. Sk, Edirne	2657918	4166069	33	9
+Isik Dental Bornova - Agiz ve Dis Sagligi Poliklinigi	Yüzbaşı İbrahim Hakkı Cd. no:77 k:1 D:1, Bornova	2721800	3846891	6	9
+Zeytin Reklam Işıklı Tabela & Dijital Baskı Merkezi	Çetin Sokak 7B, Avcılar	2870763	4100417		9
+Işıltı Masaj Salonu Terapi & Spa Merkezi Konya	Deresuyu Sokak 41A, Selçuklu	3245761	3789307	33	9
+Avcıoğlu Cam Isıcam ve Egepen Deceuninck Yetkili Üreticisi	241. Sk. No:33, Sincan	3255840	3996204		4
+Kartal Umut Işığı Özel Eğitim ve Rehabilitasyon Merkezi	Kartal	2920006	4089540	10	4
+Corum Hacettepe Isitme Cihazlari Satis ve Uygulama Merkezi	Cenk Apartmanı, Yeniyol mahallesi gazi caddesi cenk apartmanı29/3, Çorum	3495653	4055079	6	9
+Mavi Işıklar Eğitim, Dinlenme ve Rehabilitasyon Merkezi Kampı	186. Sok No:5, Canik	3637348	4127129		9
+Fizyoterapist Ali Işık Özel Sağlık Meslek Hizmet Birimi	Otlukbeli Sk. No: 49/a, Selçuklu	3248011	3788828		9
+50. Yil Sehit Uhud Kadir Isik MTAL ve Anadolu Lisesi	Kirazlı Sk, Çankaya	3286649	3991670	10	9
+İsimsizcafe	Toros Cd, Seyhan	3532874	3700204	1	9
+Işık Otel	Ayvalık	2667160	3926797	4	4
+Işıl Optik	Aşık Veysel Mahallesi, Talat Paşa Cd No:28/C, Esenyurt	2867260	4105774	33	9
+İsinda Kaş	Halk Konutları Sk. no:19, Kaş	2963972	3620220	4	9
+IŞIK cafe	523. Sokak 17/a, Fethiye	2911947	3662566	2	9
+Işitmer antalya	Güllük Caddesi 85, Muratpaşa	3069362	3689257	6	9
+Cukurova Isicam	5789. Sk. No:33, Akdeniz	3463232	3681555		4
+Işıksay Hotel	Erguvan Sk. No:4, Bodrum	2740288	3703445	4	9
+İşidoğru Tatlıcılık	Caminur mahallesi Abdi İpekçi caddesi, ST.klisesi ilerisi Tarsus	3489821	3691291	33	9
+Isı Elektronik	Pakistan Bulvari NO:5 B, Konak	2715951	3842849	33	9
+Işıltı Kuaför	Burakbey Cd. No:26, Tire	2772464	3808947	33	9
+Işıkal Mağaza	Arda Mh. 8 Eylül Cd. Cafe Sera Karşısı, Şehzadeler	2742264	3861428	4	9
+Işıkal Mağaza	Cafe Sera, 8 Eylül Caddesi 51, Şehzadeler	2742053	3861398	4	9
+Alper Isı	Pancar Sokak, Karesi	2788561	3964951		9
+Tost İşi	2. Kanal Cd. 92/D, Osmangazi	2904834	4020764	3	9
+Isıer Rezistans	Saraçlar Sanayi Sitesi Sokak 1, Başakşehir	2878664	4108552	33	9
+Global Isitme	Turgut Özal Millet Cd. Emek Apartman No : 37 D : 2, Fatih	2894207	4101097	6	9
+Aykar Isı	Hatipzade Sokak 10A, Karatay	3251429	3785992	33	9
+Kazan Isı	Çelik Caddesi 55, Karatay	3253114	3792044	33	9
+Cetik Isisan	2. O.S.B. Büyük Kayacık Mahallesi, Reisköy Cd. No: 7, Selçuklu	3260968	3796812		9
+Işıklar Kokoreç	Uluborlu Işıklar	3045699	3807715	3	9
+Gönül Isi	2574. Sk. No:16, Etimesgut	3272182	3993126		4
+Işık Bilgisayar	Hoşdere Cd. no:208, Çankaya	3285269	3988478	33	9
+Işıklar Holding A.Ş.	Eryılmaz Plaza, Çubuklu mahallesi Orhan Veli Kanık Caddesi, Yakut Sk., Beykoz	2909223	4109478		9
+Işık İlkokulu	Yunus Emre Sk. No:16, Düzce	3115597	4083537	10	9
+Işık Asansör	Cemal Gürsel Cd. 31-25, Dörtyol	3622847	3683505		9
+Işıklar Metal	Atatürk Bulvarı 67, Tekkeköy	3639741	4124658		9
+Isik Petshop	Milliegemlik cad No:65, Battalgazi	3831303	3834479	33	9
+Isılux Şömine	ısılux şömine Gelincik Mahallesi, Zübeyde hanım caddesi no.1/B_sinop	3513022	4202009		9
+Işıklı Beach	Işıklı Köyü Merkez Cami, Atatürk Caddesi 240, Ardeşen	4105709	4121616	31	9
+Duyum İşitme Cihazları	Atatürk Blv. Gökay apt no 34 / B, Konyaaltı	3065084	3688009	6	9
+Ulucay Gun Isi	682. Sk. No:14, Muratpaşa	3069219	3690560		4
+Işıklar KİLİM Cafe	Işıklar Cd. No:10, Muratpaşa	3071018	3687822	2	9
+Işıklar Fırın Cafe	19 Mayıs Caddesi 5, Muratpaşa	3071156	3687956	2	9
+Özel Işıklar Akademi	Hacı Abdurrahim Gürbüzler Apartmanı, Avni Tolunay Cd. No:102, Muratpaşa	3073067	3687370	10	9
+İçel İşitme Cihazları	GMK BULVARI EMEL SİTESİ NO:407 A BLOK KAT2/4, Yenişehir	3459147	3678187	6	9
+Sağlam İşitme Cihazları	Kuvayi Milliye Cd. No:165, Akdeniz	3462118	3680875	6	9
+Dore İşitme Cihazları	Ekoten Cd. no 5 D:2, Torbalı	2735770	3817691	6	9
+Adar işitme cihazları	Etiler Cd. no:16/B, Gaziemir	2713585	3832303	6	9
+Cigli Isitme Cihazlari	8762/2. Sk. No: 4/B, Çiğli	2705157	3850019	6	4
+Arçelik Işın Ticaret	8 Eylül Cd. NO : 85/A, Yunusemre	2741877	3861344	33	9
+Işık çiçekçilik ve peyzaj	Sadık paşa mahallesı, Bayındır	2763889	3821800	33	9
+Turgutlu Işıkal Mobilya	Avşar mahallesi Avşar sokak no:1207 Turgutlu Manisa	2775667	3849529	33	9
+Turgutlu Işıkal Mobilya	Avşar mahallesi Avşar sokak no:1207 Turgutlu Manisa	2775888	3849593	33	9
+Balıkesir Işık Optik	Milli Kuvvetler Caddesi 40A, Karesi	2788350	3964753	33	9
+Denge İşitme Cihazı	Gaziosmanpaşa mahallesi 209. Sokak 41/3 Altıeylül	2788950	3961306	6	9
+Ottomer İşitme Sistemleri	Muradiye Mahallesi Çekirge Caddesi, Sönmez 1 Apt. No:5 K:1 D:4, Osmangazi	2904851	4019121	6	9
+Işıl Çiçekçilik ve Organizasyon	Haşim İşcan Cd. No: 66/2, Osmangazi	2906727	4018742	33	9
+İdeal İşitme Merkezi	Fatih Sultan Mehmet Blv. No:47, Nilüfer	2897787	4022058	6	9
+Alper Isil Islem	214. Sk. No:1-9, Esenyurt	2869359	4101742		4
+Net İşitme Cihazları	Dr. Tevfik Sağlam Cd No:7B, Bakırköy	2886879	4099270	6	9
+İsis Mu Akademi	Dilek Apartmanı, İhsan Kalmaz Sk. No: 4/2, Bakırköy	2887295	4098688	10	9
+Nural İşitme Cihazları	Koca Mustafapaşa Cd. No:116A, Fatih	2893759	4100583	6	9
+Reflex İşitme Cihazları	Turgut Özal Millet Cd, Fatih	2894296	4101123	6	9
+Elin işitme Merkezi	Dr. Adnan Adıvar Caddesi 16A, Fatih	2894565	4100878	6	9
+Hamur Isi Cafe	Haraççıbaşı Sk. No:6/A, Fatih	2895541	4102687	2	9
+Isik Erkek Kuaforu	Köyyolu Sok. Köyyolu Apt. 3/A, Kadıköy	2909422	4095346	33	9
+Orion Kamera &Işık	Kumsu Sokak 11, Eyüpsultan	2890583	4115961		9
+Kağıthane İşitme Cihazları	Kemal Atatürk Cd No:1A, Kağıthane	2899876	4109108	6	9
+Kilim-ışık Çarşı	Hoca Ahmet Yesevi Blv, Bucak	3059463	3745877	33	9
+Işık Elektrik Mühendislik	Ahi Sinan Cd. No:2, Merkezefendi	2908536	3778750	33	9
+Isikcilar Mobilya ve Aksesuar	Şeyh Ulema Recep Ağa Cd. No:264, Karatay	3254532	3787846	33	9
+Işıkkent Spor Salonu	No:, 5707. Sk. No:6, Isparta	3052131	3776800	24	4
+CMR İşitme - Gordion	Park Caddesi 104, Çankaya	3265964	3987397	6	9
+Onur Isi Kombİ	Atatürk Bulvarı 144D, Aksaray	3403241	3837509		9
+Ulu İşitme Cihazları	Talatpaşa Blv No:7, Altındağ	3285756	3993371	6	9
+Sono Isitme Cihazlari	Sabahattin Üstem İş Merkezi, Fatih Cd. Kat:1 Daire:2, Yalova	2927048	4065656	6	9
+Fonem İşitme Cihazları	İçmeler mahallesi Zinnur Sokak Lantana Plaza Ofis 10, Tuzla	2930105	4084615	33	9
+Çağdaş Işığım Anaokulu	Ören Sk. No:26, Ümraniye	2911071	4101789	10	9
+Akturkler Isi Cihazlari	Of Sk. No:17, Kartal	2916212	4091549		4
+Ay Işığı Kafe	Atatürk Blv. No:123, Altınordu	3788077	4098657	2	9
+Adaduy İşitme Merkezi	Sakarya Cd. No:10/A, Adapazarı	3040467	4077198	6	9
+Cebeci İşitme Cihazları	Fatma Yılmaz Apartmanı, Mehmet Akif Cd. No.:6/B, Karabük	3262025	4120810		9
+Erbaa İşitme Cihazlari	Erektaş Yazıhanesi, Cumhuriyet Mah Gazi Bulvarı, Karşısı No:142, Erbaa	3657106	4067210	6	9
+Işil Oto Lastik	İnönü Cd. 36A, Kilimli	3183575	4148389	28	9
+Odyoset ISITme MerkezI	Gaziler Caddesi 67, Şahinbey	3738036	3706102	6	9
+Ekol Ses IŞIk	İnönü Caddesi 11, Akçaabat	3957632	4102066		9
+Beyaz Işık Diş Polikliniği	Nadir Sokağı No:1 iç kapı no 14, Esenyurt	2863800	4101434	6	9
+Beyaz Isik Dis Poliklinigi	Rahmi Üstel Cd. 37/A, Yalova	2926000	4064575	6	9
+Duymer İşitme Cihazları Merkezi	8019/15. Sokak 1/1, Çiğli	2705898	3848592	6	9
+Timpaş Isıtma Soğutma Sistemleri	Yunus Emre 7513/2 Sokak No:2E D:Pınarbaşı, Bornova	2722977	3844044	33	9
+Biga Işıklar Sürücü Kursu	316. Sk. No:15, Biga	2725157	4022515	10	4
+Asya işitme cihazları Mustafakemalpaşa	Devlet Hastanesi Karşısı, Mustafakemalpaşa	2836538	4003061	6	9
+Adres Isitme Cihazlari Merkezi	Altıparmak Cd. no:49, Osmangazi	2905280	4018979	6	9
+Özel Çocuk İşi Anaokulu	1700/5 sk No:12, Merkezefendi	2905830	3776887	10	4
+Işık İlkokulu-Ortaokulu Ispartakule	Gaffar Okkan Caddesi 5, Avcılar	2871882	4105555	10	9
+Işık Düğün Davet Sarayı	Mimar Sinan Caddesi 62, Bahçelievler	2885358	4101442		9
+Gönül Işık Güzellik Merkezi	Barbaros Sk. 1 B D:1 B, Küçükçekmece	2880364	4105847	33	9
+Maksimumses Isitme Cihazlari Merkezi	Yüce Tarla Cd. No:63/A D:1, Bakırköy	2886975	4099138	6	9
+Nida Ses İşitme Cihazları	Yüce Tarla Cd. No: 62 /A, Bakırköy	2886979	4099153	6	9
+Odyopark İşitme Cihazları Merkezi	Kuşdili Cd. No:10, Kadıköy	2903059	4098976	6	9
+Prof. Dr. Işık Karakaya	Acıbadem Mah. Çeçen Sok. Akasya Kent Etabı (Akasya AVM üstü Kule, Üsküdar	2905437	4100175	6	9
+Yeşil Işık Sürücü Kursu	Samanlı Cd, Yıldırım	2911061	4019410	10	9
+Doç. Dr. Işıl Bulur	Tophanelioğlu Caddesi 3, Üsküdar	2903144	4101257	6	9
+FMV Nişantaşı Işık Lisesi	Nişantaşı Ihlamur Yolu Sokak 2, Şişli	2899363	4104999	10	9
+FMV Özel Işık Lisesi	Teşvikiye Caddesi 6, Şişli	2899343	4104990	11	9
+Denizli İşitme Engelliler Derneği	571. Sk. No:22 Kat:1, Merkezefendi	2908814	3778258		9
+Salon Işilti Saç Tasarim	İnönü Cd. No:18, Pamukkale	2909334	3776641	33	9
+Betül İşitme Cihazları Merkezi	FERHUNİYE MH. HASTANE CD, Dr. Yusuf Ziya Paşa Sk. Numune İş Merkez 4/C, Selçuklu	3249132	3787785	6	9
+Teksan Isı ve Doğalgaz Mühendislik	İstasyon Cd. No:29, Bolvadin	3104799	3871006		9
+Isiktas Studies Training Center	Atatürk Cd. No: 78, Sincan	3258817	3996284		9
+Çankaya Odyoloji İşitme Cihazları	Esat Cd. 85/4, Çankaya	3286326	3990987	6	9
+Efor Isı Ürünleri Sanayi	4. Gülşen Sokak 9, Yıldırım	2909946	4019504	33	9
+Sez Duyu İşitme Yalova	İstanbul Cd. No:18, Yalova	2927212	4065572	6	9
+Bostancı Odyozen İşitme Cihazları	Şemsettin Günaltay Cd. No:1 Kat:1 D:10, Kadıköy	2909715	4095771	6	9
+İdis İşitme Cihazları - Şenesenevler	22-24D Şemsettin Günaltay Caddesi, Kadıköy	2909462	4096004	33	9
+Maltepe Plus Isitme Cihazlari	Farabi Sk. No:1 K:1 D:9, Maltepe	2913095	4092558	6	9
+Fener Işığı Cafe & Restaurant	Çiftlik Caddesi 23, Sarıyer	2909894	4123225	2	9
+Sancaktepe Neva İşitme Cihazları	Kayalar Cd. 33 A, Sancaktepe	2919569	4100495	6	9
+İlkem İşitme Cihazları Merkezi	Gen. Dr. Tevfik Sağlam Cd NO: 7/D, Keçiören	3284080	3996936	6	9
+Çorum Ses İşitme Cihazları	Camikebir Sk. No:1, Çorum	3495310	4055131	6	9
+Necdet Işılâr İlköğretim Okulu	İskan Sk. No: 26, Adapazarı	3038743	4076015	10	9
+Isiklar Cok Programli Lisesi	Pk:61355, Akçaabat Düzköy Yolu	3946755	4089844	10	9
+Diş Hekimi Hüseyin IŞIK	5020. Sk no:2, Osmaniye	3625448	3707312	6	4
+Beypan Isı Yalıtım Sistemleri	istiklal caddesi - türkoğlu/kahramanmaarş	3686049	3739351	33	9
+Acusis Isitme Cihazlari Merkezi	sankopark avm karşısı, Değirmiçem Maşaral Fevzi Çakmak Bulvarı no:28, Şehitkamil	3736298	3706429	6	9
+Işıklı Kale Alabalık & Motel	Çaykara	4024856	4074437	1	4
+Cizre Deng Işitme Merkezi	234. Cadde, Şırnak	4244468	3751658	6	9
+Işık Bilgisayar / EPSON Yetkili Servisi	100. Yıl Bulvarı 21A, Muratpaşa	3069238	3689032	33	9
+Beyaz Işık Diş Polikliniği Menemen	1028/5. Sk. No: 2/A, Menemen	2708001	3860669	6	4
+Karşıyaka İşitme Engelliler Spor Kulübü	1711. Sk. No. 20/A, Karşıyaka	2711904	3845830		4
+Maxtone İşitme Merkezleri İzmir Alsancak	1408. Sokak 5C, Konak	2714472	3843338	6	9
+Işıldayan Özel Çocuklar Eğitim Merkezi	372/3. Sokak 4, Bornova	2721631	3844876	10	9
+Ege Şömine Isı Sistemleri Dekorasyon	İzmir Blv. No:125, Efeler	2782738	3784326		9
+Mira Isı Sistemleri Mühendislik Makina San. Ltd. Şti	Bursa Yolu Caddesi 177/1, Mudanya	2893080	4028133		9
+Bursa Yeşil Işık Sürücü Kursları	1. Osmangazi Cd. No:19 16160 Osmangazi/Bursa, Türkiye	2898462	4023539	10	9
+Umut Işıkları Özel Eğitim Okulu	Yıldıray Çınar Sk. No: 31/33, Büyükçekmece	2862381	4101921	10	9
+Behiye Dr. Nevhiz Işıl İlkokulu	Reyhan 1. Sokak 3, Bahçelievler	2882948	4100821	10	9
+Polokom Görüntü Ses ve Işık Sistemleri	Perpa Ticaret İş Merkezi B Blok Kat:2 No: 81, Okmeydanı Cd, Şişli	2897070	4106037	33	9
+Şişli Şube - Uzman İşitme Cihazları	Halaskargazi Caddesi 216, Şişli	2898774	4106039		9
+Doç. Dr. Ayhan Işık Erdal	Dilek Apartmanı, Teşvikiye Cd. No:9 D:12, Şişli	2899402	4104886		9
+DUY-KON İşitme Cihazları Merkezi	2. Dinçer Sk. No:1, Uşak	2940745	3867132	6	9
+Erpasan, Isıcam Üretim Malzemeleri & Kimyasalları	Tavşanlı, Darıca	2936985	4078042		9
+Tatlı Ses İşitme Cihazları Merkezi	Divanyolu Cd. Divan APT KAT:3 NO.6, Eyyübiye	3879045	3715106		9
+Trabzon Ses İşitme Cihazları Merkezi	Kunduracılar Cd. No:28, Ortahisar	3972964	4100610	6	9
+Ay Işığı Cafe & Restaurant & Davet Bahçesi	2. Beyazıt Caddesi 32, Edirne	2655151	4168795	2	9
+Işık Diş Ağız ve Diş Sağlığı Polikliniği	Yeşil Adalı Sk. No:1, Bakırköy	2887308	4098505	6	9
+Nena İşitme Cihazları Satış Ve Uygulama Merkezi	Yunus Emre Caddesi 23F, Başakşehir	2881055	4111438	33	9
+Alfaplus İşitme Cihazları Satış ve Uygulama Merkezi	Rıhtım Caddesi 64A, Kadıköy	2902469	4099539	5	9
+Mavi Işıklar Özel Eğitim ve Rehabilitasyon Merkezi	Aziz Mahmut Hudai Cd. no 138, Meram	3244411	3787701	10	9
+Sesduy Işitme Cihazlari Satış ve Uygulama Merkezi	Gazipaşa Bulvarı 41, Seyhan	3532536	3700277		9
+H.R.N Müzik - Ses, Işık ve Görüntü Sistemleri	Mescit Şok. No: 3-b, Yenişehir	2964937	4026387		9
+Abant Isı Mühendislik Doğalgaz Isıtma Sistemleri	Çavuşbaşı Caddesi 17B, Ümraniye	2908827	4102626		9
+Doğa İşitme Cihazları Satış ve Uygulama Merkezi	Yeni Batı 2026. Cadde, 2360. Sk. No: 1 D:C, Yenimahalle	3269847	3996726	6	9
+Zonguldak Isitme Cihazi Satis ve Uygulama Merkezi	Şemsi Denizer Sk. no:6/a, Zonguldak	3179028	4145305	6	9
+İlke İşitme Cihazları Satış ve Uygulama Merkezi	264. Sokak 25, İskenderun	3617265	3658279	6	9
+Özel Yanki İşitme ve Dil Konuşma Merkezi	Mağralı mahallesi, Onikişubat	3692153	3759011	10	9
+Işıklar İnşaat Malzemeleri Karadeniz Bölge Müdürlüğü	Ağdacı Mevkii, Bartın	3233572	4159719	33	9
+İlhan Ticaret ( Gün ısı ) Güneş Enerjisi Sistemleri	Tömük Mahallesi Yunus Emre Caddesi, 204. Sk. No:9, Erdemli	3438395	3665084		9
+Ozdemir Cam Izmir Isicam Sise Cam Bayi	Çiğli A.O.S.B, 10000 Sk No : 12	2704317	3848235		9
+Kılıçoğlu Cam Pazarlama Ve Pvc Isıcam imalat Tic.Ltd.Şti	3. Cadde 34, Karaman	3330790	3721240		9
+Karabük Umut Işığı Özel Eğitim ve Rehabilitasyon Merkezi	Sevinç Sk. No:23, Safranbolu	3267900	4125768	10	9
+Özel Hayat Işığım Özel Eğitim ve Rehabilitasyon Merkezi	Söğütlü Bahar Sokak 10, Akçaabat	3960045	4101464		9
+Biobeyin Egitim ve Acil Durum Ekip Egitimleri Ilkyardim Isig	41°00'02.9N 29°03'16.6E Acıbadem Mahallesi Çeçen sokak Akasya evleri, Üsküdar	2905556	4100048	10	9
+Evren Isitme Cihazlari Satis ve Uygulama Merkezi-Gazipasa Subesi	Gazipaşa Bulvarı Savaş Apt No:8 Kat:1 No:3 Kitapsan Karşısı Onsu, Seyhan	3532646	3699846	6	9
+Himmet Elektronik Profesyonel Ses Işik Ve Görüntü Sistemleri Ltd.şti.	Boğaziçi Cami, 165/1. Sokak 16C, Yenimahalle	3277350	3995811	33	9
+IGNIS TRACE - Endüstriyel Isı İzleme Sistemleri - Heat Trace	Esenyalı Mahallesi Yanyol Caddesi Uygar Sokak No:61 - 148 Pendik, İstanbul	2928930	4085711		9
+Deniz İşitme Cihazları Satış ve Uygulama Merkezi -DEFNE ŞUBE	DEVLET HASTANESİ KARŞISI, DEĞİRMENYOLU CAD NO:33/3, Defne	3612547	3616087	5	9
+Potansiyel Enerji - Sinop Güneş Enerjisi ve Isı Pompası Sistemleri	Sanayi Sitesi Küçük Sanayi Sitesi D:2.Kısım 8/A Blok - No: 56/2, Sinop	3509106	4198965		9
+AĞRI SAYGI Mühendislik Isıtma&Sogutma/Doğalgaz/Kombi/Proje/Tesisat/Radyatör	Yavuz mahallesi yüzüncü yıll cadesi Bayram apartmanı B blok /1, Ağrı	4305092	3972207	33	9
+Uğur İşitme	Kazım Karabekir Caddesi 18B, Muratpaşa	3067990	3688889	6	9
+Senlik Isi	Şelale Cd. no:57/a, Kepez	3068766	3692257		9
+Isik Optik	Işıklar Cd. Manavuşak Apt. D:1/E, Muratpaşa	3070935	3687968	33	9
+Isiklar Veteriner	Işıklar Cd. No:8, Muratpaşa	3070991	3687859	33	9
+Işığın Merkezi	Şirinyalı Mah. İsmet Gökşen Cad.No:89 Savaş apt.Kat:3 D:4 Vakıfbank, Muratpaşa	3074083	3685890		9
+Isık Poliklinigi	Barbaros Caddesi 109A, Bağcılar	2885493	4106279	10	9
+Isık Poliklinigi	Barbaros Caddesi 109A, Bağcılar	2887077	4106048	10	9
+Işıklar Restaurant	Davutlar Yolu 6, Kuşadası	2726500	3776865	1	9
+Isik Cam	1195. Sk. No:3, Gaziemir	2717244	3831421		3
+Işıkelı Tepesi	ÇAnakkale, Biga	2728609	4016596		9
+Ogut Isı	Sipahi Sokak 17, Dursunbey	2862886	3958589		9
+Işık Mobilya	Mehmetçik Sk, Serdivan	3037403	4077034	33	9
+İsikyildiz aydınlatma	Pik Dökümcüler Sanayi Sitesi 5, Başakşehir	2879842	4109229	33	9
+İsikyildiz aydınlatma	Pik Dökümcüler Sanayi Sitesi 5, Başakşehir	2879795	4109079	33	9
+Işık Kumaşçılık	Sultanhamam Meydanı no 1/2, Fatih	2897104	4101476	33	9
+Işık MotoClub	Silahtarağa Cd, Eyüpsultan	2894303	4107231	33	9
+Arnavut İşi	Ambarlıdere Sk. No:1, Beşiktaş	2902288	4105476	1	9
+Klinik İşitme	Şht. Öğretmen Şenay Aybüke Yalçın Cd. No:31/7, Çankaya	3277365	3991130	6	9
+Marsan Isıtma	Balkan Caddesi 13, Kartal	2921829	4088957		9
+Isik Yufka	Şht. Mustafa Baş Cd. No:41/A, Altındağ	3287457	3996140	33	9
+Işık Plastik	İhsan Dede Caddesi 117, Gebze	2942224	4085640		9
+ikev isilam	Zeytin Çk. No:27, Üsküdar	2907680	4102560	10	9
+Işık Teknoloji	Atatürk Bulvarı No:6, Ataşehir	2913599	4098492		9
+Işıltı Aydınlatma	Atatürk Bulvarı 117, Gölcük	2982210	4071685	33	9
+Işıklar Camii	Tepekum Mah, Adapazarı	3042020	4076753		9
+Işıl Market	Şht. Ünal Cd. No:35, Atakum	3629924	4132204	17	9
+Lazer Isı	Menderes Bulvarı 334, Rize	4054281	4102680		9
+Netduy İşitme Cihazları	İnönü Cd. No:78 D:3, Çanakkale	2640673	4014956	6	9
+Duyum İşitme Cihazları	Osman Yılmaz Mahallesi Şehit Hasan Tahsin Büyükçoban Caddesi No:38 D:, Gebze	2941876	4079092		9
+Alternatif Ses & Işık	3844. Sokak 15/1, Muratpaşa	3067050	3689555	33	9
+SÖKER Isıtma Soğutma	Evliya Çelebi Caddesi 28B, Muratpaşa	3070301	3690105		9
+Işıltı Güzellik Salonu	96. Sk. No:26, Muratpaşa	3069470	3689503	33	3
+Yaka İsimlik Firması	32a 81. Sokak, Antalya	3069928	3689064		9
+Bilses İşitme Cihazı	İnönü Cd. No:340/C, Konak	2710227	3840153	6	9
+Işılkent Sitesi Havuzu		2726454	3774099	24	3
+Işıkkent Ay Koop	Nevpar Oto Sanayi, 7419/11. Sokak 5, Bornova	2725107	3842009		9
+Protim İşitme Cihazları	Söke	2740530	3776443	6	3
+Protim Işitme Cihazlari	Afyonkarahisar	3054703	3876217	6	3
+Adali Ses Isik	2018. Sokak 4A, Efeler	2784212	3784472	33	9
+Kırkağaç Işık Spot	72. Sk. No:62/A, Kırkağaç	2767524	3910490	33	3
+Şahterm Elektrikli Isıtıcılar SAN. VE TİC. A.Ş.	Hasanağa Organize Sanayi Bölgesi Hosab Sanayi Caddesi No:55, Nilüfer	2877139	4017591		9
+İSİS Hair Studio	Caddebostan Bağdat caddesi, Noter Sk. şahinler Apt 24C no/24/c, Kadıköy	2907415	4096296	33	9
+Asya İşitme Cihazları	Şok Market Yanı, Bursa Cd. No 83, Karacabey	2835659	4021182	6	9
+Odyolife İşitme Cihazları	Dr. Tevfik Sağlam Cd No:4/C, Bakırköy	2886876	4099305	6	9
+Oktav İşitme Cihazları	Koca Mustafapaşa Cd. No:116A, Fatih	2893766	4100578	6	9
+Bilim İşitme Merkezi	Turgut Özal Millet Cd. No:58 Kat: 1, Fatih	2894238	4101149	6	9
+Işılsu Cam Ticaret	Fatih Cd. No: 78, Kepez	3072135	3698322		9
+Selçuk Işık Barbershop	Bakara Sk. 6/B, Selçuklu	3250441	3792026	33	9
+Kütahya İşitme Cihazları	Fuatpaşa Cd No:6, Kütahya	2998777	3941833	6	9
+Arif ceylan ısı	Karaoğlanoğlu Cd, Eskil	3341060	3840171	33	9
+KBB İşitme Cihazları	Akyüz Apartmanı, Vali Yolu Cd. No:9/3, Seyhan	3532646	3699942	6	9
+Isin Egitim Kurumlari	Seyhan	3532457	3699490	10	3
+Dünyases İşitme Cihazları	mah. 24. Sok No 15 B, Sincan	3258525	3995910	6	9
+İnci İşitme Cihazları	Onur Cd no:10/1, Sincan	3258515	3996270		9
+Modern İşitme Cihazları	Hisar Apartmanı, Karanfil Sk. 28/4, Çankaya	3285517	3991753	6	9
+Yalova Işık Kilisesi	Osmanlı Sokak 2, Bahçelievler	2924967	4065332	9	9

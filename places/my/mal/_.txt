@@ -1,0 +1,401 @@
+#3_200_10 3_206_3 3_204_12 3_200_12 3_201_7 3_202_6 3_206_9 3_206_10 3_199_12 5_812_24 5_813_25 5_812_25 5_813_24 4_407_13 4_406_13 4_407_12 3_207_3 3_232_11 3_207_2 3_201_9 3_204_4 3_236_11 3_202_5 3_202_9 3_203_5 3_200_13 3_201_11 3_203_7 3_201_12 3_235_8 3_227_8 3_203_4 3_204_5 3_201_10 3_205_5 3_206_8 3_203_11 3_206_7 3_204_6 3_201_8 3_203_12 3_207_4 3_202_7 3_202_8 3_220_3 3_200_11 3_205_4 3_204_11 3_202_10 3_206_4 3_206_2 3_203_8 3_203_9 3_204_8 3_229_9 3_208_3 3_208_2 3_204_7 3_205_3 3_205_6 3_205_7 3_206_6 3_205_10 3_205_11 3_208_5 3_220_2 3_221_2 3_222_2 3_223_2 3_222_3 3_222_5 3_233_12 3_223_4 3_224_5 3_226_6 3_222_4 3_225_4 3_223_5 3_219_3 3_226_7 3_227_9 3_228_8 3_231_10 3_231_11 3_232_12 3_232_10 3_232_9 3_233_10 3_233_11 3_233_9 3_228_9 3_230_10 3_230_7 3_230_9 3_234_11 3_234_9 3_235_10 3_237_8 3_236_10 3_236_8 3_236_9 3_234_14 3_234_13 3_233_13
+malts	The Sail at Marina Bay, 6 Marina Blvd, Singapore	10385611	129199		9
+Malthouse	685 E Coast Rd, Singapore	10392170	131173		9
+Cenang Mall	Lot 2605, Cenang, Mukim, Jalan Pantai Chenang, Langkawi	9972777	629073	19	9
+Queensbay Mall	100, Persiaran Bayan Indah, Bayan Lepas	10030652	533319	19	9
+Quayside Mall	Gamuda Kemuning, 25.7, Persiaran Freesia, Shah Alam	10155363	295669	19	9
+Centro Mall	8, Jalan Batu Tiga Lama, Kapar	10146278	305290	19	9
+Mala Cantine	22, Jalan SS 24/13, Petaling Jaya	10161197	311538	1	9
+Sanctuary Mall	8/3, Eco Santuari, Persiaran Eco Sanctuary, Jenjarom	10154153	294507	19	9
+Seventeen Mall	Seksyen 17, Petaling Jaya	10163499	312875	19	9
+BMC Mall	Jalan Temenggung 21/9, Cheras	10178716	305492	19	9
+D Mall	Persiaran SIBC 20, Bota	10097075	435494	19	9
+Selayang Mall	Jalan SU 9, Batu Caves	10164393	323733	19	9
+De Garden Mall	3, Persiaran Medan Ipoh	10111803	461161	19	9
+West Mall	1 Bukit Batok Central, Singapore	10374926	135009	19	9
+The Clementi Mall	3155 Commonwealth Ave W, Singapore	10376439	131503	19	9
+KAP Mall	9 King Albert Prk, Singapore	10377939	133708	19	9
+The Rail Mall	Upper Bukit Timah Rd, Fuyong Estate, Singapore	10376780	135818	19	9
+Rochester Mall	35 Rochester Dr, Singapore	10378814	130555	19	9
+The Malayan Council	10 Winstedt Rd,  01-17, Singapore	10384166	130996	1	9
+The Malayan Council	22 Dunlop St, Singapore	10385404	130459	1	9
+The Malayan Council	The Concourse, 300 Beach Rd, Singapore	10385999	130089	1	9
+Mall of Medini	4, Lebuh Medini Utara, Iskandar Puteri	10363312	142819	19	9
+Wisteria Mall	598 Yishun Ring Rd, Singapore	10384109	141818	19	9
+Zhongshan Mall	20 Ah Hood Rd, Singapore	10384648	132691	19	9
+Bedok Mall	Bedok Mall, 311 New Upp Changi Rd, Singapore	10392926	132452	19	9
+The Seletar Mall	33 Sengkang W Ave, Singapore	10387614	139138	19	9
+ElementX Mall	Jalan Melaka Raya 23	10226260	218262	19	9
+Rosa Malacca	212, Jln Parameswara, Melaka	10225853	218882	4	9
+The Majestic Malacca	188, Jln. Bunga Raya, Melaka	10225208	220207	4	9
+Eastpoint Mall	Eastpoint Mall, 3 Simei St 6, Singapore	10395313	134250	19	9
+Tampines Mall	Tampines Mall, 4 Tampines Central 5, Singapore	10394504	135252	19	9
+HSBC Malacca	777, Jalan Hang Tuah, Melaka	10224524	220541	12	9
+Elias Mall	625 Elias Rd, Singapore	10394184	137833	19	9
+Hougang Mall	Hougang Mall, 90 Hougang Ave 10, Singapore	10389385	137259	19	9
+Rivervale Mall	11 Rivervale Cres, Singapore	10390459	139219	19	9
+Klinik Malaya	52, Jalan Arab, Muar	10257087	204767	5	9
+Mesra Mall	Lot 6490, Jalan Kemaman - Dungun, Kerteh	10344845	444069	19	9
+KTCC Mall	Lot PT4191, Kuala Terengganu	10314996	533356	19	9
+Majma' Mall	41, Jalan P. Ramlee, Kuching	11033988	155516	18	9
+Setia City Mall	Address Setia City Mall, Persiaran Setia Dagang, Petaling, Shah Alam	10145963	310926	33	9
+Evolve Concept Mall	Jalan PJU 1a/4, Petaling Jaya	10158652	311014	19	9
+McDonald's Citta Mall	G-43, Citta Mall, Jalan PJU 1a/48, Petaling Jaya	10157983	311273	3	9
+Megah Rise Mall	4 Jalan SS 24/1, Petaling Jaya	10161150	311447	19	9
+Nando's Paradigm Mall	Paradigm Mall, 1 Jalan SS 7/17, Petaling Jaya	10159560	310584	1	9
+Malaya Optical Optometrist	71, Jalan SS 21/37, Petaling Jaya	10162365	313515		9
+German-Malaysian Institute	Jalan Ilmiah, Kajang	10179798	293315	11	9
+Skechers Palm Mall	Palm Mall, Lot UG-6, UG Floor, Jalan Sungai Ujong, Seremban	10192310	271965	33	9
+McDonald's Leisure Mall	Leisure Mall, LG 16, Lower Ground Floor, No. 6, Jln Cheras, Kuala Lumpur	10174146	309012	3	9
+Indeep at OLD Malaya	29 Persiaran Raja Chulan, Bandar Kuala Lumpur	10170438	315070	1	9
+Malai Thai Cuisine	Fraser Place, Lot 163, 10 Jalan Perak, Kuala Lumpur City Center, Bandar Kuala Lumpur	10170642	315202	1	9
+Pearl City Mall	8936, Jalan Tasek Mutiara 2, Simpang Ampat	10049090	527739	19	9
+Gucci - The Gardens Mall	Unit G-228 & G-229, The Gardens Mall, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167615	311873	33	9
+KL Gateway Mall	Chizu KL Gateway Mall, 2 Jalan Kerinchi, Kuala Lumpur	10166285	311291	1	9
+Alor Star Mall	Mall, Alor Setar	10036150	608121		9
+Institut Memandu Malayan	Lot 2773, Batu 22, Jalan Kuala Selangor	10147997	323678	10	9
+Great Eastern Mall	303, Jln Ampang, Bandar Kuala Lumpur	10173691	316028	19	9
+Malaysian Institute of Art	294-299, Jalan Bandar 11, Melawati	10174620	321044	11	9
+McDonald's Pioneer Mall	638 Jurong West Street 61,  01-01/02 Pioneer Mall, Singapore	10369691	134154	3	9
+Forum The Shopping Mall	583 Orchard Rd, Singapore	10382848	130618	19	9
+Saizeriya - Hillion Mall	17 Petir Rd,  B1-20/21/22 Hillion Mall, Singapore	10376252	137870	1	9
+Wingstop Hillion Mall	17 Petir Rd,  01-40/41 Hillion Mall, Singapore	10376308	137856	1	9
+FairPrice Hillion Mall	17 Petir Rd,  B2-67, Singapore	10376327	137859	17	9
+KFC Medini Mall	Lot G-35 Ground Floor, Medini Lifestyle Mall, Iskandar Puteri	10363242	142772	3	9
+Wingstop Wisteria Mall	598 Yishun Ring Rd,  B1-03 Wisteria Mall, Singapore	10384090	141822	1	9
+Parklane Shopping Mall	35 Selegie Rd, Singapore	10384929	130076	19	9
+City Square Mall	City Square Mall, 180 Kitchener Rd, Singapore	10385615	131143	19	9
+Malay Heritage Centre	Istana Kampong Glam, 85 Sultan Gate, Singapore	10386001	130287	21	9
+Starbucks @ Aperia Mall	12 Kallang Ave Mall, 12 Kallang Ave,  01-26 Aperia, Singapore	10386390	130989	2	9
+Kallang Wave Mall	1 Stadium Pl, Singapore	10387361	130255	19	9
+Pelangi Leisure Mall	Jalan Serampang, Johor Bahru	10377443	148386	19	9
+OWNDAYS Bedok Mall	311 New Upper Changi Rd,  01-60/61, Singapore	10392934	132447	33	9
+OWNDAYS Seletar Mall	33 Sengkang W Ave,  01-43/44/45 The Seletar Mall, Singapore	10387615	139139	33	9
+The Nest House Malacca	No 7 Banda Hilir, Melaka	10225478	218907	4	9
+Sengkang Grand Mall	70 Compassvale Bow,  01-63, Singapore	10389229	138270	19	9
+Saizeriya - Eastpoint Mall	L3, Simei Street 6, East Point Mall, Singapore	10395318	134254	1	9
+FairPrice Tampines Mall	4 Tampines Central 5,  B1 - 12, Singapore	10394448	135240	17	9
+StarHub Tampines Mall	4 Tampines Central 5,  02-16D Tampines Mall, Singapore	10394479	135265	33	9
+Saizeriya - Hougang Mall	90 Hougang Ave 10,  03-10/10A Hougang Mall, Singapore	10389380	137251	1	9
+Sunway Kluang Mall	Jln Rambutan, Kluang	10332057	204008	19	9
+Heritage leisure mall	Jalan Seri Warisan 2, Kota Tinggi	10390478	173425	19	9
+Malaysian Buddhist Meditation Centre	355, Jln Masjid Negeri, George Town	10030391	539583	9	9
+Haagen Dazs Queensbay Mall	Queensbay Mall, GF-103A, Ground Floor, Persiaran Bayan Indah, Bayan Lepas	10030680	533338	33	9
+Under Armour at Queensbay Mall	Lot 1F-120/121/122, 1st floor, 100, Persiaran Bayan Indah, Bayan Lepas	10030697	533324	24	9
+Harvey Norman Quayside Mall	Lot 1F-01, 1F-02, 1F-03, 1F-21, 1F-22, 1F-23, 1F-25, Telok Panglima Garang	10155287	295698	33	9
+Swatch Setia City Mall	7 Persiaran Setia Dagang, Shah Alam	10146021	310958	33	9
+Harvey Norman Citta Mall	Lot S-32 - Lot S-38, No. 1 Jalan PJU 1A/48, PJU 1A, Petaling Jaya	10157951	311284	33	9
+NakNak IOI City Mall	City, LG-248&249, Lower Ground Floor IOI City Mall, 2, Lbh IRC, Dengkil	10171599	296909	1	9
+Malaysian Palm Oil Board	6, Persiaran Institut, Bandar Baru Bangi	10174242	296850		9
+Burger King Evo Mall	Unit No. G.08 & External, Seating (Alfresco) Evo Mall, 9, Jln Medan, Bandar Baru Bangi	10175543	296254	3	9
+TGV Encorp Strand Mall	Pusat Perdagangan, Level 2, Jalan PJU 5/22, Encorp Strand Mall, Petaling Jaya	10159286	315567		9
+Chanel @ IOI City Mall	G-2. Ground Floor, City, IOI City Mall, Lbh IRC, Dengkil	10171353	297014	33	9
+lululemon IOI City Mall	G-202, Ground floor, City, IOI City Mall, Lbh IRC, Dengkil	10171365	297067	24	9
+GSC IOI City Mall	Lot No.AT5, IOI City Mall, Putrajaya, Lbh IRC, Dengkil	10171353	297070	25	9
+Swatch IOI City Mall	SKVE, Serdang	10171337	297050	33	9
+Pearl Point Shopping Mall	1, Old Klang Rd, Petaling	10167364	308466	19	9
+Believe Fitness BMC Mall	Lot F23A & F25, First Floor, BMC Mall Jalan Temenggung 21/9, Cheras	10178661	305492	24	9
+The Brew House BMC Mall	21 Jalan Temenggung 21/9, Cheras	10178764	305491	1	9
+KFC AEON Taman Maluri	Ground Floor, AEON Taman Maluri Shopping Complex, Jalan Jejaka, Bandar Kuala Lumpur	10172829	312523	3	9
+AEON MALL Metro Prima	1 Jalan Metro Prima, Batu	10163889	321303	19	9
+Avenue K Shopping Mall	156, Jln Ampang, Bandar Kuala Lumpur	10171357	315938	19	9
+UNIQLO Sunway Putra Mall	G.15, 100, Jalan Putra, Bandar Kuala Lumpur	10169258	316651	33	9
+Secret Recipe Selayang Mall	Jalan SU 9, Taman Selayang Utama Lot G02 Ground Floor, Selayang Mall, Batu Caves	10164438	323692	1	9
+Harvey Norman Westgate Mall	3 Gateway Drive  B1-38/39 Westgate, Singapore	10374261	133450	33	9
+Mister Minit Tanglin Mall	B1-111, Tanglin Mall, 163 Tanglin Road, Singapore	10382399	130515	33	9
+Genki Sushi Hillion Mall	17 Petir Rd,  01-14, Singapore	10376418	137871	1	9
+67 Pall Mall Singapore	SP Mobility, 1 Scotts Rd, Singapore	10383207	130608	4	9
+Raffles Holland V Mall	118 Holland Ave, Singapore	10379614	131058	19	9
+Perling Mall, Johor Bahru	3 Jalan Persisiran Perling, Johor Bahru	10368084	149690	19	9
+KFC Paradigm Mall JB	Lot No. 4F51 & 52, Paradigm Mall, Skudai Hwy, Johor Bahru	10368530	151644	3	9
+Lot One Shoppers’ Mall	Lot One Shoppers' Mall, 21 Choa Chu Kang Ave 4, Singapore	10374496	138507	19	9
+Burger King Wisteria Mall	598 Yishun Ring Rd,  01-31/32 Wisteria Mall, Singapore	10384090	141830	3	9
+The Mall, Mid Valley Southkey	Persiaran Southkey 1, Johor Bahru	10377731	150127	19	9
+Molly Malone's Irish Pub	56 Circular Rd, Singapore	10384940	128592		9
+Marina Bay Link Mall	8A Marina Blvd, Singapore	10385383	128078	19	9
+KFC (Toa Payoh Mall)	190 Lor 6 Toa Payoh,  01-578, Singapore	10384925	133285	3	9
+Wingstop City Square Mall	180 Kitchener Rd, B1-33/34/K15 CITY SQUARE MALL, Singapore	10385602	131155	1	9
+Saizeriya - City Square Mall	180 Kitchener Road Mall, B2-55/56 City Square, Singapore	10385609	131145	1	9
+OWNDAYS City Square Mall	180 Kitchener Road  02-14 City Square Mall, 180 Kitchener Rd,  02 - 14, Singapore	10385661	131140	33	9
+MALT Craft Beer Bar	302 Beach Rd,  01-07 Concourse Skyline, Singapore	10386208	130116		9
+JB City Shopping Mall	D'Esplanade Residence, Jalan Seladang, Johor Bahru	10376274	148493	4	9
+AEON Mall Tebrau City	G15 & GK20, 1, Jalan Desa Tebrau, Johor Bahru	10379619	154925	19	9
+Burger King Marsiling Mall	4 Woodlands Street 12,  02-01 Marsiling Mall, Singapore	10377972	143340	3	9
+Toast Box (Bedok Mall)	311 New Upper Changi Rd,  B2-25/26 Crochet shop in Bedok mall, Singapore	10392912	132434	2	9
+Hallmark View Hotel Malacca	9380 Bukit Baru, Bukit Piatu	10226807	221663	4	9
+Mister Minit Eastpoint Mall	3 Simei Street 6, B1-K1, Singapore	10395301	134273		9
+Genki Sushi Tampines Mall	4 Tampines Central 5,  03-26/27 Tampines Mall, Singapore	10394514	135255	1	9
+MOS Burger (Hougang Mall)	90 Hougang Ave 10,  04-10 Hougang Mall, Singapore	10389373	137259	3	9
+Toast Box @ Hougang Mall	90 Hougang Ave 10, B1-26, Singapore	10389394	137239	2	9
+Toast Box (Rivervale Mall)	11 Rivervale Cres,  01-15/16 Rivervale Mall, Singapore	10390455	139236	2	9
+GSC Sunway Kluang Mall	Kluang Mall, Lot 2-10, 2nd Floor, Jln Rambutan	10332054	203977	25	9
+Nando's East Coast Mall	Eu Yan Sang, 2 Jalan Putra Square 6, Kuantan	10332632	381811	1	9
+Green Heights Shopping Mall	Lorong Lapangan Terbang 2, Kuching	11034640	150199	19	9
+TGV Cinemas Vivacity Mall	Unit A01, Level 3, Vivacity Megamall, Jalan Wan Alwi, Kuching	11036777	152713	25	9
+Harvey Norman Sunshine Central Mall	8-B1-1, Sunshine Mall @ Sunshine Central, Ayer Itam	10028642	539817	33	9
+Sushi Jiro Setia City Mall	LG-123, Lower Ground Floor, Setia City Mall No. 7, Persiaran Setia, Shah Alam	10145831	310999	1	9
+Harvey Norman IOI City Mall	LG-33, Lebuh IRC, Putrajaya	10171326	297034	33	9
+Aroii Thai KL Gateway Mall	Unit 24, 25 & 26 Ground Floor KL, Gateway Mall, 2, Jalan Kerinchi, Kuala Lumpur	10166326	311429	1	9
+4Fingers Crispy Chicken Amanjaya Mall	Lot G-16, Ground Floor, Amanjaya Mall, Amanjaya, 1, Jalan Badlishah, Sungai Petani	10050877	567394	1	9
+Samsung Experience Store Amanjaya Mall	Lot 6, Ground Floor, 1, Lorong Jati 1, Sungai Petani	10050944	567411	33	9
+Muzium Arkeologi Lembah Bujang - MALB	Merbok	10041448	573807	21	4
+Paradise Dynasty @ Sunway 163 Mall	Lot 1F-19, Sunway 163 Mall, 8, Jalan Kiara, Batu	10165234	316658	1	9
+Nespresso Kiosk, Sunway 163 Mall	Level Lower Ground 1, 163 Retail Park, 8, Jalan Kiara, Batu	10165186	316689		9
+Anytime Fitness Sunway Putra Mall	Level 6, 6-1, 100, Jalan Putra, Bandar Kuala Lumpur	10169196	316660	24	9
+Burger King Quill City Mall	Lot No. LG-08, Quill City Mall, 1018, Jln Sultan Ismail, Bandar Kuala Lumpur	10170028	315945	3	9
+Harvey Norman KL East Mall	823 Jalan Lingkaran Tengah 2 KL East Mall, Lot G2 01-02 & G3 01-02, Setapak	10173084	322427	33	9
+The Soup Spoon Union Hillion Mall	17 Petir Road,  01-05/06 Located, in:, Singapore	10376369	137838	3	9
+XLL Malahotpot Bukit Indah 香辣辣麻辣香锅	28, Jalan Indah 15/3, Iskandar Puteri	10365750	148009	1	9
+ASTONS Specialities @ Kallang Wave Mall	1 Stadium Pl,  02 - 04 Wave Mall, Singapore	10387328	130266	1	9
+Digi Store Express Malim Jaya	128, Jalan Suria 2, Bachang	10223344	223716		9
+Din Tai Fung @ Tampines Mall	4 Tampines Central 5,  02-01 Tampines Mall, Singapore	10394520	135252	1	9
+Pizza Hut Restaurant Digital Mall	Unit No.01-21, Level 1, KMA Digital Mall, Lot 897, Jalan Hang Tuah, Melaka	10224598	220442	1	9
+Masjid Darul Furqan Taman Malihah	Kuching	11024882	155320	8	4
+Teppanya Suria Sabah Shopping Mall	Lot B-4 & B-5 (Lower Ground Floor, Suria Sabah Shopping Mall1, Jln, Kota Kinabalu	11607751	598679	1	9
+Herb Valley BBQ @ IOI Mall Damansara	Lot F3-36, Level 3, Tropicana Gardens, Petaling Jaya	10159553	314906	1	9
+TGV Cinemas AEON Mall Kinta City	2, Jalan Teh Lean Swee, Ipoh	10111806	461392	25	9
+Oldtown White Coffee - Kallang Wave Mall	1 Stadium Pl,  01-18/19 Kallang Wave Mall, Singapore	10387247	130328	1	9
+Hock Kee Kopitiam 福气安康 Toppen Mall	33A Jalan Harmonium, Tebrau	10379886	155285	2	9
+Face To Face Noodles House Malacca	4 Jalan Kota Laksamana, Melaka	10223972	219810	1	9
+Din Tai Fung @ Marina Bay Link Mall	Marina Bay Link Mall, 8A Marina Blvd, Singapore	10385388	128074	1	9
+Level Up Fitness - City Mall, Kota Kinabalu	1 Lorong Lintas Square, Kota Kinabalu	11609711	596127	24	9
+Acqua e Farina - Italian Pizza & Pasta Restaurant . Rail Mall	400 Upper Bukit Timah Rd, The Rail Mall, Singapore	10376779	135809	1	9
+Malingo	401 MacPherson road,  01-14 MacPherson Mall, Singapore	10387929	133155	1	9
+Malibest Resort	Pantai Cenang, Mukim, Langkawi	9972483	629399	4	9
+Anggerik Mall	5, Jalan 14/8, Seksyen 14, Shah Alam	10151994	307140	19	9
+Restoran Malik	U8, 51-G, Komersial Radia, Persiaran Arked, Seksyen, Shah Alam	10153716	310208	1	9
+CITTA Mall	1, Jalan PJU 1a/48, Petaling Jaya	10157898	311227	33	9
+IOI Mall	LG-01, Lower Ground Floor, Lebuh Putra Utama, Kulai	10362644	164816	19	9
+Restoran Malabar	Jln Perdana Jaya, Tawau	11792091	425231	1	9
+Strand Mall	46-G, Jalan PJU 5/22 Encorp Strand Pusat Perdagangan Kota Damansara, Petaling Jaya	10159364	315516	19	9
+Jo Malone	Lot G.087A, Ground, Mid Valley Megamall, Bandar Kuala Lumpur	10167713	311719	33	9
+Regina Mall	Batu ½, Jalan Pantai, Port Dickson	10180161	252417	19	9
+Amerin Mall	Lot 1, 16, Persiaran Impian Indah, Balakong	10175089	302499	19	9
+XLL Malahotpot	2A & 6, Jalan Kuchai Maju 10, Petaling	10168829	309038	1	9
+Digital Mall	Digital Mall, 2, Jalan 14/20, Petaling Jaya	10163639	310925	33	9
+Seventeen Mall	Seksyen 17, Petaling Jaya	10163161	313013	19	9
+Yuan's The Malaya	13, Jalan Temenggung 29/9, Cheras	10178839	305470	1	9
+Klinik Maluri	198, Jalan Mahkota, Ampang	10173208	312962	5	9
+Malindo's Cafe	Bandar Kuala Lumpur	10172736	313276	1	4
+Fiesta Mall	Fiesta Mall, Jalan Cempaka, Pandan Indah	10174711	313669	25	9
+Prangin Mall	33, Jalan Dr Lim Chwee Leong, George Town	10033124	541477	19	9
+Maliia Bakery	114, Jalan Transfer, George Town	10033050	542066	33	9
+Mydin Mall	Mydin Mall, Jln Rinting, Masai	10386685	149066	19	9
+Village Mall	Jalan Legenda 1, Sungai Petani	10050131	565996	19	9
+Amanjaya Mall	Amanjaya, 1, Jalan Badlishah, Sungai Petani	10050925	567437	19	9
+Malaya Grill	107, Jalan Nautika A U20/A, Sungai Buloh	10156914	320890	1	9
+Mali's Corner	Platinum Walk, 2, Jln Langkawi, Setapak	10171933	320707	1	9
+Melawati Mall	UP2-01, Centre Management, Pusat Bandar Melawati, 355, Jln Bandar	10174846	321055	19	9
+Gurney Mall	No. 8, Jln Maktab, Setapak	10172215	317181	19	9
+Mala Hotpot	32 New Market Rd | People', Singapore	10384254	128486	1	9
+Male-HQ	400 Orchard Rd,  04-03 Orchard Towers, Singapore	10382917	130678	33	9
+Yoga Mala	49A Circular Rd, Singapore	10384952	128600		9
+Esplanade Mall	8 Raffles Avenue,  01-02/04 Esplanade Mall Singapore 039802	10385606	128989	2	9
+The Woodleigh Mall	11 Bidadari Park Dr, Singapore	10387186	133868	19	9
+Marsiling Mall	4 Woodlands Street 12, Singapore	10377967	143338	19	9
+The Bliss Malacca	City Center, 8, Jln KSB 19, Melaka	10223469	219303	4	9
+KB Mall	PT101 &102, Jalan Hamzah, Kota Bharu	10224013	611747	19	9
+Aiman Mall	Kota Samarahan (Link)	11044594	145553	19	9
+Medan Mall	Ground Floor 19, Medan Mall, Sibu	11184223	229280	19	9
+Medan Mall	Medan Mall Mukah, Setia Raja Boulevard	11209318	289037	19	9
+Aeroville Mall	Land District, Lot 19923 (Phase 2) Block 11, Jln Stutong Baru, Kuching	11037176	149686	19	9
+La Promenade Mall	La Promenade, No.1, HSL Tower, Lorong La Promenade 2, Kuching -, Kota Samarahan	11040193	149601	19	9
+Matang Mall	73 second floor, Lorong Anggerik 7, Kuching	11029601	157450	19	9
+Putatan Mall	One place mall, Kota Kinabalu	11604773	589185	19	9
+MYY Mall	Jalan Pasar Lutong, Miri	11401074	447082	19	9
+The Mall Cineplex	3rd Floor, The Mall, Bandar Seri Begawan	11491645	490593	25	9
+Starbucks Cenang Mall	Lot GF1a, GF1b & GF1c, Cenang Mall Langkawi, 2605, Jalan Pantai	9972775	629086	2	9
+Tomaz Queensbay Mall	1 F, 19 & 20, Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas	10030651	533305	33	9
+Jo Malone London	Lot 3.64.00, Level 3 Pavilion Kuala Lumpur, 168, Jln Bukit Bintang, Bandar Kuala Lumpur	10171342	314901	33	9
+PUMA Queensbay Mall	Lot 1F 118B, 119, Queensbay Mall, No. 100, Persiaran Bayan Indah, Penang	10030681	533305	33	9
+Smiggle Queensbay Mall	Lg-56, 100, Persiaran Bayan Indah, Bayan Lepas, 11900, Pulau Pinang	10030670	533174	10	9
+IOI City Mall	L2-48, IOI City Tower Two Lebuh IRC, Ioi Resort IOI CITY MALL, Dengkil	10171314	296987	19	9
+Nasi Ayam Malaya	Puchong	10159515	300020	1	4
+Kunyet Kunyet Malaya	No 1, Jalan Medan 8, Petaling Jaya	10163504	307513	1	9
+Main Place Mall	Level 2, Jalan USJ 21/10, Persiaran Kewajipan, Subang Jaya	10158121	302632	19	9
+Lucky Mala Noodle	G-15 & 16, SS15, Courtyard Mall, Subang Jaya	10158648	307810	1	9
+Lucky Mala Noodle	Wilayah Persekutuan, B-15, Basement Floor, Sunway Velocity, Lingkaran, Bandar Kuala Lumpur	10172398	312826	1	9
+The Barn Citta Mall	Ground Floor, Citta Mall, Jalan PJU 1a/48, Petaling Jaya	10157891	311126		9
+Tealive Citta Mall	G-K08A & G-K08B, Ground Floor, Citta Mall.1 Jalan PJU 1A/48, PJU 1A, Petaling Jaya	10157893	311294	2	9
+Sopoong (CITTA Mall)	G-40, Jalan PJU 1a/48, Petaling Jaya	10157938	311305	1	9
+Mala Paradise 麻辣客栈	74 Jalan SS 15/4C, Subang Jaya	10158848	307764	1	9
+XLL Malahotpot Puchong	A-G-36, IOI Boulevard Puchong	10162167	304688	1	9
+LDP Furniture Mall	Lot No. 9, Jalan SS8/1, Petaling Jaya	10161280	309104	33	9
+Starbucks - Paradigm Mall	Paradigm Mall GB, Jalan SS 7/26a Lot No. GB 01A & GB 16, Ground Floor, Petaling Jaya	10159635	310501	2	9
+Gamuda Walk Mall	12 Putrajaya MY, Section 31, Persiaran Anggerik Vanilla, Shah Alam	10153354	300059	19	9
+XLL Mala Hotpot	8, Jalan SS 2/67, Petaling Jaya	10162305	311896	1	9
+IOI Mall Damansara	2A, Persiaran Surian, Tropicana Indah, Petaling Jaya	10159310	314919	19	9
+SmartMaster Alamanda Mall	LG-20, Lower Ground Floor, Alamanda Shopping Centre, Jalan Alamanda, Putrajaya	10171106	293941	33	9
+Malaysian Chinese Museum	Level 1 Lot 15285 0, Wisma Huazong, 7km, Lebuhraya Sungai Besi, Seri Kembangan	10172659	300442	21	9
+Setia EcoHill Mall	Pusat komersial Dataran Ecohill, Jln Ecohill 1/2, Semenyih	10185656	292473	19	9
+Malaya Optical PJ	10, Jalan Yong Shook Lin, Petaling Jaya	10164589	309814		9
+Viva Shopping Mall	Viva Shopping Mall, 85, Jln Loke Yew, Bandar Kuala Lumpur	10171895	312261	32	9
+Sunway Velocity Mall	Lingkaran Sv, Kuala Lumpur	10172413	312753	25	9
+AEON Taman Maluri	Lot.G28, Ground Floor, AEON Taman Maluri, Jalan Jejaka, Taman Maluri, Ampang	10173302	312779	1	9
+Spectrum Shopping Mall	Unit 5.1, 5th Floor, Spectrum Shopping Mall, Jalan Wawasan 4/2, Ampang	10176480	314578	19	9
+Malaysian National Reinsurance	17, 12th Floor, Bangunan Malaysian Re, Lorong, Kuala Lumpur	10166589	315443		9
+Malaya Bicycle Museum	136 Jalan Gurdwara, George Town	10032806	541070	21	9
+Kedai Kopi Malabar	55, Kampong Malabar, George Town	10033235	541918	2	9
+PUMA The Gardens Mall	Lot T222, 3rd Floor, The Gardens Mid Valley City, Lingkaran Syed, Kuala Lumpur	10167619	311827	33	9
+Rakuzen The Gardens Mall	The Gardens Mall, T-201A, 3rd, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167618	311858	1	9
+Restoran A. Malik	Lot 5, Jalan 2a/6, Setapak	10171808	321026	1	9
+Sri Malim Hotel	47/48, Jalan U1, Tanjung Malim	10153005	368306	4	9
+OUM Tanjong Malim	Taman Universiti, Tanjung Malim	10152792	368478		9
+VARIANTE Melawati Mall	355, Jln Bandar Melawati	10174842	321042	33	9
+Asian Food Mall	Lucky Plaza, 304 Orchard Rd, Singapore	10383405	130458	1	9
+OWNDAYS Clementi Mall	3155 Commonwealth Ave W,  03-40/41/42 The Clementi Mall, Singapore	10376441	131511	33	9
+KFC (The Clementi Mall)	3155 Commonwealth Ave W, B1-32/33, Singapore	10376466	131542	3	9
+The Malay Cultural Village	33A, Jalan Petaling, Johor Bahru	10374467	150983		9
+iStudio Funan Mall	107 North Bridge Road Mall 02-07, Funan, Singapore	10385004	129135	33	9
+Masjid Malabar SG	Masjid Malabar, 471 Victoria St, Singapore	10385981	130514	9	9
+Saizeriya - Aperia Mall	119082, Kallang Ave Mall, 号,  02-14/15 Aperia 12, Singapore	10386427	131012	1	9
+OWNDAYS PLQ Mall	10 Paya Lebar Rd,  02-30 PLQ Mall, Singapore	10389290	131740	33	9
+Greendot Bedok Mall	311 New Upper Changi Rd, B2-31 Bedok Mall, Singapore	10392935	132455	1	9
+UNIQLO Bedok Mall	311 New Upper Changi Rd,  B1-26/27/28 Bedok Mall, Singapore	10392873	132421	33	9
+umisushi (The Seletar Mall)	33 Sengkang W Ave,  B1-09 The Seletar Mall, Singapore	10387605	139140	1	9
+Sunshine Inn Malacca	Jalan Melaka Raya 21	10226176	218412	4	9
+Wingstop Eastpoint Mall	3 Simei Street 6,  B1-11 Eastpoint Mall, Singapore	10395279	134263	1	9
+iStudio Tampines Mall	4 Tampines Central 5,  01-18/49 Tampines Mall, Singapore	10394436	135221	33	9
+Rock Bottom Malacca	GF-09 The Shore Shopping Gallery, Melaka	10224973	220296	1	9
+Koufu @ Eastlink Mall	8 Tampines Central 1,  01-18, Singapore	10394421	135446		9
+Pezzo @ Hougang Mall	90 Hougang Ave 10,  B1-24, Singapore	10389394	137245	1	9
+SKS City Mall	Tanjung Surat	10420734	157445	19	4
+Machines Kluang Mall	No G-47 G-48, Ground Floor, Kluang Mall, Jln Rambutan	10332052	203975		9
+Malaysian Flying Academy	No,13617-1, Off, Lapangan Terbang, Batu Berendam	10225233	227014	10	9
+G-Orange Mall	GF-12, Lot 2138, Wisma G-Orange, Batu 4 1/2 Tunjung, Jalan Kuala Krai, Kota	10223861	606584	19	9
+MR.Dakgalbi KTCC mall	Lot 1-02, KTCC MALL, 219, Jalan Sultan Zainal Abidin, Kuala Terengganu	10315004	533390	1	9
+ST3 Shopping Mall	64, Q5A, Kuching	11035575	153603		4
+SugarBun Aeon Mall	16 Jalan Tun Ahmad Zaidi Adruce, Kuching	11033733	152748	1	9
+Eastern Mall, Siburan	Block 6, Lot 1968, Sentah 17th Mile, Segu Land District, Jalan, Siburan	11040244	136365	19	9
+KFC Delta Mall	No. 7, 8, 9 & 10, UG Floor, Delta Mall, Jalan Pedada, Sibu	11184673	231166	3	9
+Malihah Medical Clinic	34, Jalan Belatok, Kuching	11025112	155441		9
+Restoran D' Malindo	Lot 14, Block C, Harbour City, Jalan Sembulan, Kota Kinabalu	11606402	596590	1	9
+Central Mall Tutong	Pekan Tutong	11465600	480654	19	4
+Huaho Mall Manggis	Jln Muara, Bandar Seri Begawan	11496079	494686	19	9
+Watsons Megalong Mall	Lot 134 Island, Lot Ground Floor Megalong Mall Donggongon New, Penampang	11610301	591278	7	9
+Restoran Seri Malindo	No 4 Block 2, Api Api Centre, Lorong Api - Api 1, Kota Kinabalu	11607079	597598	1	9
+Oceanus Waterfront Mall	Jalan Tun Fuad Stephen, Kota Kinabalu	11606891	597702	19	9
+Grand Merdeka Mall	Kota Kinabalu	11618039	606212	19	4
+Bar.B.Q Plaza @ Queensbay Mall	Rotiboy @ Queensbay Mall, 41 Persiaran Bayan Indah, Bayan Lepas	10030644	533328	1	9
+Masjid Al Malik Khalid	Universiti Sains Malaysia, Gelugor	10030193	535371	8	9
+Nasi Dagang Pak Malau	186, Jalan Makam Mahsuri, Ulu Melaka	9977776	633694	1	9
+Langkawi Fair Shopping Mall	Persiaran Putra, Kuah	9985603	630979	19	9
+Kek Malaya Shah Alam	Lot 18-8 & 1-8-9, Ole Ole Shopping Centre, 7, Jalan Pinang A 18/A, Shah Alam	10151704	304366	33	9
+Star Avenue Lifestyle Mall	3, Jalan Zuhal U5/179, Shah Alam	10155370	315458	19	9
+Sushi Zanmai Citta Mall	G-30, Ground Floor, Citta Mall, 1, Jalan PJU 1a/48, Petaling Jaya	10157880	311305	1	9
+Mala JJiang Mala TTang	The Starling Mall, B-012, Level B1, Jalan SS 21/37, Petaling Jaya	10162320	313490	1	9
+Malaysian Green Technology Corporation	2 Jalan 9/10C, Bandar Baru Bangi	10175121	295734		9
+PUMA IOI City Mall	Lot 97 & 99, IOI City Mall, Lebuh IRC, IOI Resort City, 62502, Kuala Lumpur	10171264	297006	33	9
+Malaysian Idol Family Karaoke	2, Jalan Reko Sentral 6, Kajang	10178959	296746		9
+Pasar Malam Sri Petaling	19, Jalan Radin Anum, Petaling	10169141	306946	33	9
+Mydin Mall Seremban 2	31156, Persiaran S2 B7, Rasah	10190408	269560	17	9
+Masjid Kolej Islam Malaya	Pj238, Petaling Jaya	10164083	311884	8	4
+Faculty of Science, Universiti Malaya	Dean's Office, Faculty of Science, Universiti Malaya, Kuala Lumpur	10165170	312265	11	9
+Cuckoo Cheras Leisure Mall	Cheras Leisuremall, 6 Jalan Manis, Kuala Lumpur	10174254	308762	33	9
+Pampas Steakhouse at Old Malaya	Old Malaya, Jalan Raja Chulan, Kuala Lumpur	10170425	315040	1	9
+Levi's Sunway Velocity Mall	G-09, Ground Floor, Sunway Velocity Mall,, 80, Jalan Cheras, Maluri, Kuala Lumpur	10172446	312669	33	9
+Nando's AEON Taman Maluri	15 Jalan Jejaka 2, Bandar Kuala Lumpur	10172839	312615	1	9
+Twin Cafe Taman Maluri	56 & 58, Jalan Jejaka 7, Ampang	10173032	312939	2	9
+Design Village Outlet Mall	733, Jalan Cassia Barat 2, Simpang Ampat	10043812	524434	19	9
+ICT@Komtar Digital Mall	Kompleks Tun Abdul Razak, George Town	10032991	541434	19	9
+KL Eco City Mall	KL Eco City, Bandar Kuala Lumpur	10167429	311915	19	9
+Faculty of Dentistry, Universiti Malaya	Faculty of Dentistry, University of Malaya, Kuala Lumpur	10165321	311121	11	9
+Wisma R&D, Universiti Malaya.	Kuala Lumpur	10166707	311667		4
+Lao Wang Mala Hotpot	179A, Jalan Chung Thye Phin, Taiping	10074222	484807	1	9
+MU optic amanjaya mall	2 FLOOR, Amanjaya Mall, Jalan Badlishah, Sungai Petani	10050925	567413	33	9
+D Laksa Amanjaya Mall	Lot G-16 , Komplexs Amanjaya, 1, Jalan Jati 1, Sungai Petani	10050945	567417	3	9
+TGV Sunway Putra Mall	6th Floor, Lot 6-3, 100, Jalan Putra, Bandar Kuala Lumpur	10169232	316643		9
+Masjid Jamek Tanjong Malim	Jalan Ketoyong, Tanjung Malim	10152119	368257	8	9
+Sushi King Selayang Mall	G.26A & G.26B, Ground Floor, Selayang Mall, 18-19, Jalan SU 9, Batu Caves	10164389	323718	1	9
+NEXT - KL East Mall	43, Jln Lingkaran Tengah 2, Setapak	10173063	322476	33	9
+llaollao KL East Mall	Lot G2K-03, 823 KL, East Mall, Setapak	10173053	322486	33	9
+Aladdin Karaoke Melawati Mall	Unit No. L5-24, Melawati Mall, 355, Jln Bandar Melawati	10174855	321095		9
+AEON Mall Kinta City	2, Jalan Teh Lean Swee, Off, Jalan Sultan Azlan Shah Utara, Ipoh	10111877	461368	19	9
+Tanglin Cookhouse (Tanglin Mall)	01-106 Tanglin Mall 163 Tanglin Road, Singapore	10382383	130531		9
+Common Grill® @ Hillion Mall	17 Petir Rd, B2-66, Singapore	10376315	137838	1	9
+Wang Xing Mala Kitchen	14 Scotts Rd,  05-96/97, Singapore	10383356	130719	1	9
+Womei Cineplex Beletime Mall	1st Floor Beletime Shopping Mall Persiaran Danga Perdana Country, Johor Bahru	10372989	146369	25	9
+UNIQLO City Square Mall	180 Kitchener Rd,  02 - 41 to 49, Singapore	10385631	131127	33	9
+XLL Malahotpot Pelangi 香辣辣麻辣香锅	189, Jalan Sri Pelangi, Johor Bahru	10377163	148328	1	9
+adidas Aeon Mall Johor	Lot F107, First Floor, AEON Mall Tebrau City Shopping Centre, Jalan	10379631	155003	24	9
+R&F Mall Johor Bahru	Jalan Tanjung Puteri, Johor Bahru	10376896	145945	19	9
+Sanook Kitchen (Bedok Mall)	311 New Upper Changi Road  B2-44 Bedok Mall, Singapore	10392927	132455	1	9
+Toast Box (Heartland Mall)	205 Hougang St 21,  01-00 Heartland Mall, Singapore	10388515	135944	2	9
+Sushi Express - Heartland Mall	205 Hougang St 21,  02-18 Heartland Mall, Singapore	10388519	135942	1	9
+Maybank (Taman Malim Jaya)	138-142, Taman Malim Jaya Branch, Jalan Suria 2, Bachang	10223359	223768	12	9
+Hougang Green Shopping Mall	Hougang St 51, Singapore	10388804	137968	19	9
+Square One Shopping Mall	No.36A , Jalan Persiaran Flora Utama, Taman Flora Utama, 83000 Batu, Batu Pahat	10294901	186517	19	9
+Le Maison Cafe Malacca	3, Jalan KP 29, Krubong	10224463	232344	2	9
+Watsons Lotuss KB Mall	Lot No. F10, Lotus's, Lot 1828, Seksyen 17, Kota Bharu	10223155	611505	7	9
+TMG Mall Tanjung Lumpur	Jalan Tanjung Lumpur, Kuantan	10332018	377685	17	9
+Mydin Mall Kuala Terengganu	Lot PT 1547 & 1548, Jalan Sultan Mohamad, Cabang Tiga	10313050	531127	19	9
+Parkson - East Coast Mall	GF, L1, L2 , East Coast Mall , Jalan Putra Square 6 , Putra Square , Kuantan	10332529	381777	33	9
+KFC Kuantan City Mall	L1-15, L1-16, 1st Floor, Kuantan City Mall, 25200	10332834	381769	3	9
+Starbucks - East Coast Mall	Ground Floor, East Coast Mall, Jalan Putra Square 6 No. GF-06, Kuantan	10332613	381835	2	9
+Mydin Mall Gong Badak	Kuala Nerus	10309546	535533	19	4
+Pacific Grocer @ KTCC Mall	KTCC Mall, Jalan Sultan Zainal Abidin, Kuala Terengganu	10315071	533314	17	9
+TGV Cinemas Mesra Mall	MA1, Mesra Mall, 6490, Jalan Kemaman-dungun, Kerteh	10344819	444064	25	9
+Boost Juice @ Mesra Mall	Lot 30, Ground Floor, Mesra Mall, Jalan Kemaman - Dungun, Kerteh	10344816	444137		9
+Secret Recipe @ Summer Mall	G35 & G90, Lot 1396 - 1403 & Lot 108, The Summer Shopping Mall, Block, Kota Samarahan	11045824	145449	1	9
+Sushi King The Summer Mall	Parcel No. G43, Sublot 1396-1402 & Lot 108, The Summer Shopping Mall, Kota Samarahan	11045847	145506	1	9
+AEON Mall Kuching Central	Jalan Tun Ahmad Zaidi Adruce Kuching	11033732	152749	25	9
+HP World VivaCity Mall	No L2/011A & L2/011B, Vivacity Mega Mall, Jalan Wan Alwi, Kuching	11037082	152720	33	9
+Klinik Kesihatan Taman Malihah	Jalan Batu Kawa - Matang, Kuching	11025445	155513	6	9
+Celcomdigi Store Imago Mall	Phase 2, Imago Shopping Mall KK Times Square, Unit 2-60, Second, Kota Kinabalu	11606644	597041		9
+Mali Mali Garden Spa	C02, Warisan Square, C01, 02 2nd Floor, Jln Tun Fuad Stephens, Kota Kinabalu	11607054	597864	33	9
+OLDTOWN White Coffee @ Cenang Mall	Cenang, Mukim, 1st Floor, Ayer Hitam Lot FF3, Cenang Mall, Jalan, Langkawi	9972773	629090	2	9
+4Fingers Crispy Chicken Queensbay Mall	2F-96 & 103, 100, Persiaran Bayan Indah, Bayan Lepas	10030679	533436	1	9
+Diva Karaoke Setia City Mall	7, Persiaran Setia Dagang bandar setia alam, seksyen, Shah Alam	10146154	310902		9
+Ko Hyang Setia City Mall	Typo, 7 Persiaran Setia Dagang, Shah Alam	10146046	310893	1	9
+Boost Juice @ Setia City Mall	LG.K08, Setia City Mall, No. 7, Persiaran Setia Dagang, Shah Alam	10145953	310994		9
+Chatime Aeon Mall Shah Alam	13/64 Jln Akuatik, Shah Alam	10154800	307654	2	9
+ACE Hardware IOI Mall Puchong	Lot S32-S35, 2nd Floor, IOI Mall Puchong, Batu 9, Jalan Puchong	10161842	304602	33	9
+Siti Khadijah IOI City Mall	LOT NO L1-227 FIRST FLOOR IOI CITY MALL 2 ,LEBUH IRC,IOI RESORT CITY, Dengkil	10171126	296811	33	9
+Jac's Optometry @ IOI City Mall	LG-271, IOI City Mall, Dengkil	10171368	297065	33	9
+Texas Chicken IOI City Mall	Lot No. L2-12 & 13, 2nd. Floor, IOI City Mall Lebuh IRC, Lbh IRC, Dengkil	10171448	297058	1	9
+llaollao Pearl Point Shopping Mall	Lot G.46A, Ground Floor, Pearl Point Shopping Mall 5th Mile, Kuala Lumpur	10167310	308449	33	9
+ALL IT Hypermarket at Digital Mall	3rd Floor, Digital Mall, Lot 3-01, 2, Jalan 14/20, Petaling Jaya	10163641	310920	33	9
+Klinik Utama Maluri 24 Jam	Ground Floor, 1, Jalan Jejaka 9, Kuala Lumpur	10173244	312766		9
+KFC AEON Mall Bukit Mertajam	Lot No G01 & G01A, Aeon Mall, Bukit Mertajam	10047748	531952	3	9
+Brands Outlet @ 1st Avenue Mall	1st Floor, 1st Avenue Mall, 182, Jalan Magazine, George Town	10033115	541305	33	9
+CompAsia AEON Mall Seri Manjung	Lot KF-1 , 1st Floor, Pusat Perniagaan, Jalan Manjung Point 3, Lumut	10067100	421941	33	9
+Eight Ounce Coffee Co. The Gardens Mall	F.226C, Level 1, The Gardens Mall, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167615	311845	2	9
+Vivo Pizza AEON Mall Rawang	G65, GF, Aeon Rawang Shopping Centre, 1, Persiaran Anggun	10153664	331652	1	9
+Celgen Clinic (United Point Mall)	Lot 1-23, Level 1 Pusat Perdagangan Berpadu (United Point, 10, Jalan, Batu	10165352	319064	6	9
+Super Saigon Sunway Putra Mall	L1-29, Super Saigon, 100, Jalan Putra, Bandar Kuala Lumpur	10169241	316643	1	9
+Absolute Thai (Sunway Putra Mall)	LG 18, 100, Jalan Putra, Bandar Kuala Lumpur	10169239	316660	1	9
+Anytime Fitness Quill City Mall	First Floor, Quill City Mall, 1018, Jln Sultan Ismail, Bandar Kuala Lumpur	10170093	315937	24	9
+Quill City Mall Kuala Lumpur	1018, Jln Sultan Ismail, Bandar Kuala Lumpur	10170001	315975	19	9
+Poliklinik UKM Kesihatan Tanjung Malim	No.2 Jalan Sri Tanjong Taman Sri Tanjong Tanjong Malim, Tanjung Malim	10152369	369164		9
+Mal-Indah Holidays Travel and Tours	24-B, Jalan SG 1/9, Batu Caves	10169713	323852		9
+CelcomDigi Express Store@Selayang Mall	Selayang Mall, G23, Jalan SU 9, Batu Caves	10164375	323688		9
+Sushi Jiro KL East Mall	Lot LG 35, Lower Ground Floor, KL, East Mall, East Kuala Lumpur MY, Setapak	10173045	322467	1	9
+TGV Cinemas SENTRA MALL @ IPOH	Aeon Mall, TF01, 2nd Floor, Sentra Mall Klebang, Lot 12080, Klebang, Chemor	10112193	467782	25	9
+Curio Sunway Wangsa Walk Mall	G43, Ground Floor, Wangsa Walk Mall, Sunway, Jalan Wangsa Perdana 1, Setapak	10174199	319860	33	9
+Restaurant By Chef Foong - Aperia Mall	9 Kallang Pl, Singapore	10382342	128100	1	9
+Malaysian Hup Kee Fishball Noodle	158 Ang Mo Kio Ave 4,  01-590, Singapore	10383896	137486	1	9
+Verbena Patisserie Shop Sutera Mall	G-550A, Jalan Sutera Tanjung 8/4, Skudai	10367133	151710	33	9
+Xiaomi Store Paradigm Mall JB	Realme Paradigm Mall Johor, 3f Jalan Skudai, Johor Bahru	10368468	151648	19	9
+Aeon Mall Bandar Dato Onn	Jalan Perjiranan 4, Tebrau	10373435	156316	19	9
+Siam Square Mookata - Wisteria Mall	Wisteria Mall, 598 Yishun Ring Rd, Singapore	10384124	141800	1	9
+Food Republic @ City Square Mall	180 Kitchener Rd, B3-04, Singapore	10385643	131148	1	9
+ASTONS Specialities @ City Square Mall	180,  04-14, 16 Kitchener Road,  04-14/16, Singapore	10385707	131146	1	9
+Boost Juice @ KSL City Mall	LG-TC35, LG Floor, KSL City Mall, 33, Jalan Seladang, Johor Bahru	10376212	148606		9
+LUXE Studio KSL City Mall	L2-090&091, KSL City, 33, Jalan Seladang, Johor Bahru	10376241	148594	33	9
+D Laksa KSL City Mall	LG-63&64, KSL City Mall, 33, Jalan Seladang, Johor Bahru	10376289	148569	3	9
+Eu Yan Sang Bedok Mall	311 New Upper Changi Road (Bedok Mall, B2-16, Singapore	10392926	132459	7	9
+Canton Paradise 樂天小香港 at Bedok Mall	311 New Upper Changi Road Bedok Mall, B2-11, Singapore	10392987	132452	1	9
+Din Tai Fung (The Seletar Mall)	33 Sengkang W Ave,  02 - 07, Singapore	10387603	139114	1	9
+Pontian Wanton Noodles (The Seletar Mall)	33 Sengkang W Ave, B1-K9 The Seletar Mall, Singapore	10387594	139145	1	9
+Warung SATAY PAK MALAU Melaka	Melaka	10225247	221071	3	9
+Hjh Maimunah Mini Tampines Mall	Tampines Mall, Singapore	10394468	135245	1	9
+Harvey Norman Punggol Coast Mall	88 Punggol Way, Singapore	10390967	141483	33	9
+Kafe Kiri Kanan BP Mall	G73, Jln Kluang, Batu Pahat	10296214	186377	1	9
+Sushi King Batu Pahat Mall	Batu Pahat Mall, Jalan Kluang	10296179	186377	1	9
+The Chicken Rice Shop KB Mall	KB Mall, Lot G28 & G29, Ground Floor, Jalan Hamzah, Kota Bharu	10223999	611686	1	9
+PIZZA HUT RESTAURANT KB MALL	Lot No.1 Ground Floor, Kota Bahru Mall Section 16 Jalan Hamzah 15050	10224165	611728	1	9
+Maxis Centre Kuantan City Mall	1, Kuantan City Mall, Level 1, L1-25, Jalan Putra Square 6	10332797	381781		9
+Kuching City Mall Methodist Church	1st Flr, Sublot 6, Lot 5022, Phase 5, Block 225, KNLD, City Mall, Kuching	11030267	149518	9	9
+Klinik Kesihatan Taman Malihah (Baru)	Kuching	11025638	155462	6	4
+Permaisuri Mall Miri Tuk Tuk	Tuk Tuk Permaisuri Mall Miri	11399068	440101	1	9
+Sushi King City Mall KK	DBKK No. S-1-1 & S-1-2, City Mall, 1st Floor Block A Lorong City, Kota Kinabalu	11609732	596176	1	9

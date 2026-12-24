@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_53_79 3_52_79 3_52_80 3_55_82 3_63_82 3_58_81 3_67_82 3_69_73 3_51_80 3_56_73 3_56_74 3_65_79 3_63_81 3_55_76 3_53_78 3_53_82 3_80_80 3_55_77 3_54_76 3_54_78 3_58_82 3_71_81 3_54_80 3_52_78 3_52_81 3_75_81 3_55_81 3_57_82 3_61_81 3_76_81 3_53_81 3_54_79 3_59_81 3_72_82 3_56_82 3_62_81 3_70_81 3_65_82 3_59_80 3_64_83 3_69_81 3_70_79 3_74_82 3_82_79 3_52_82 3_53_83 3_55_73 3_58_75 3_61_73 3_57_73 3_54_74 3_64_75 3_61_77 3_54_75 3_68_75 3_59_72 3_60_72 3_59_73 3_79_82 3_72_74 3_55_80 3_58_73 3_71_77 3_56_75 3_77_75 3_57_79 3_54_82 3_58_78 3_70_84 3_58_72 3_80_81 3_70_77 3_62_73 3_61_75 3_70_73 3_63_73 3_63_75 3_78_82 3_57_81 3_64_72 3_65_72 3_64_73 3_74_81 3_69_75 3_65_73 3_76_75 3_74_74 3_67_72 3_68_73 3_66_72 3_70_80 3_68_72 3_66_73 3_70_74 3_57_80 3_88_75 3_83_74 3_69_78 3_80_75 3_72_80 3_55_79 3_73_80 3_58_80 3_86_76 3_54_73 3_65_75 3_73_82 3_71_72 3_54_77 3_54_81 3_72_77 3_55_75 3_75_79 3_60_81 3_64_82 3_84_74 3_55_74 3_73_74 3_76_76 3_69_77 3_86_81 3_57_77 3_65_80 3_58_77 3_55_78 3_57_75 3_57_76 3_56_76 3_56_77 3_57_78 3_58_76 3_56_78 3_56_80 3_77_74 3_56_79 3_68_83 3_82_75 3_57_74 3_78_77 3_72_73 3_55_83 3_54_83 3_59_74 3_60_82 3_73_75 3_60_79 3_58_74 3_65_76 3_59_75 3_60_75 3_61_74 3_65_81 3_60_74 3_62_75 3_63_74 3_64_74 3_68_78 3_59_76 3_59_77 3_67_81 3_65_83 3_60_76 3_60_77 3_60_78 3_65_77 3_59_78 3_81_82 3_58_79 3_59_79 3_61_76 3_62_76 3_62_77 3_61_79 3_61_78 3_62_79 3_62_78 3_63_78 3_63_77 3_63_76 3_64_76 3_64_79 3_64_78 3_66_74 3_65_74 3_67_74 3_69_74 3_68_74 3_67_75 3_66_76 3_67_76 3_68_76 3_88_79 3_69_76 3_70_76 3_71_74 3_70_75 3_71_75 3_71_76 3_68_82 3_71_73 3_66_77 3_68_77 3_67_77 3_66_78 3_66_79 3_67_79 3_68_79 3_67_78 3_69_79 3_70_78 3_71_78 3_71_79 3_71_83 3_61_82 3_75_82 3_60_80 3_61_80 3_59_82 3_85_78 3_63_80 3_62_80 3_64_81 3_64_80 3_66_80 3_67_80 3_68_80 3_66_81 3_68_81 3_71_80 3_62_82 3_66_82 3_69_82 3_70_82 3_71_82 3_69_80 3_72_72 3_73_72 3_74_73 3_72_78 3_72_79 3_72_76 3_72_75 3_86_78 3_73_79 3_72_83 3_73_73 3_74_75 3_73_78 3_73_77 3_73_81 3_73_76 3_74_78 3_74_76 3_74_79 3_74_80 3_74_77 3_67_83 3_75_73 3_75_74 3_76_73 3_76_74 3_75_75 3_75_77 3_75_76 3_76_78 3_76_77 3_77_78 3_77_77 3_77_76 3_78_76 3_78_75 3_78_73 3_77_73 3_79_74 3_79_75 3_80_74 3_80_73 3_78_74 3_79_73 3_81_74 3_78_79 3_78_78 3_79_78 3_79_79 3_80_78 3_80_77 3_81_75 3_79_77 3_79_76 3_75_80 3_66_83 3_66_84 3_69_83 3_70_83 3_80_76 3_81_76 3_81_77 3_81_78 3_82_78 3_81_79 3_82_77 3_82_76 3_77_79 3_77_80 3_77_81 3_78_81 3_79_81 3_78_80 3_79_80 3_84_76 3_77_82 3_80_79 3_80_82 3_81_80 3_81_81 3_82_80 3_76_80 3_82_82 3_76_79 3_82_74 3_83_75 3_83_76 3_83_77 3_83_78 3_83_79 3_84_75 3_83_80 3_84_80 3_85_80 3_85_79 3_84_78 3_84_77 3_85_77 3_86_77 3_87_79 3_86_79 3_86_80 3_87_80 3_89_74 3_87_78 3_87_77 3_86_75 3_83_81 3_85_81 3_83_82 3_84_81 3_88_77 3_88_76 3_87_75 3_87_74 3_88_74 3_84_82 3_85_83 3_85_82 3_86_82
+Kayıkhane	Plaj Yolu Cd. No:28, Sarıyer	2903470	4124759	1	9
+Kaymak Tepesi	Opet Karşısı, İzmir Çanakkale Yolu üzeri, Ayvacık	2659189	3954645	1	9
+Hotel Kayahan	Koza Sokak 9, Kaş	2964483	3619784	4	9
+Bayraklı Kaymakamlığı	Anadolu Cd. No:61, Bayraklı	2716454	3846314		9
+Kayra Ortopedi	Ankara Cd. Yanyolu 231/B, Bornova	2720860	3845842		9
+Sultanhisar Kaymakamlığı	Aydoğdu Sk. No:16, Sultanhisar	2815406	3788545		9
+Kaya Hotel	Molla Gürani Millet Caddesi, Fındıkzade Sok. No: 86, Fatih	2893973	4101244	4	9
+Ahmetli Kaymakamligi	Ata Cd. No:5, Ahmetli	2793276	3851259		9
+Kaybedenler Kulübü	Hürriyet Cd. No:1/1, Erdek	2779069	4039647		9
+Kayabaşi cafe	2. İnan Sokak 1, Osmangazi	2901570	4018196	2	9
+Kayhan Köftecisi	Eker Meydan, Lefkoşe Cd, Nilüfer	2899129	4020272	1	9
+Kaynarca Restaurant	Namık Kemal Cd. No: 128/A, Merkezefendi	2905059	3778624	1	9
+Küçükçekmece Kaymakamlığı	Süvari Cd. No:19, Küçükçekmece	2879957	4100058		9
+Vize Kaymakamligi	Vize	2776400	4157235		4
+Espressolab Kayaşehir	Adnan Menderes Bulvari No: A1, Başakşehir	2877422	4111831	2	9
+Basaksehir Kaymakamlıgı	Kanuni Sultan Süleyman Caddesi 12, Başakşehir	2880152	4110483		9
+Kadıköy Kaymakamlığı	Kuzu Kestane Sokak 1, Kadıköy	2902851	4098614		9
+Beşiktaş Kaymakamlığı	Çırağan Cd. No:77, Beşiktaş	2901309	4104353		9
+Kaya Apartpoint	Nurgül Sokak 6, Beşiktaş	2900223	4105906	4	9
+Kaymaklı Belediyesi	Nevşehir Niğde Yolu No:20	3475023	3845845		9
+Crystal Kaymaklı	Belediye Cad No:114, Nevşehir	3475074	3846306	4	9
+Kayışlı Otomotiv	15. Blok Yeni Sanayi Sitesi No: 10, Nevşehir	3469403	3861320	27	9
+Sincan Kaymakamlığı	155. Cadde, Sincan	3257633	3996551		9
+Espressolab Kayseri	Köşk Mah. Talas Bulv. No: 65/A Erciyes Kültür Merkezi, Melikgazi	3552934	3869912	2	9
+Akpinar Kaymakamligi	Hastane Cd. No: 7, Akpınar	3396224	3945032		9
+Kayseri Metro	1.Cadde Karşısı, Melikgazi	3537059	3875693	19	9
+ibis Kayseri	Kocasinan Blv. No:161 D:2	3549586	3873521	4	9
+Kayseri Biorezonans	Sivas Blv. Dilek Apartmanı D:62/6, Melikgazi	3550284	3872563	6	9
+Gursu Kaymakamligi	Seyran Sk. No:3, Gürsu	2919434	4021720		9
+Umraniye Kaymakamligi	Egemenlik Cd. No:16, Ümraniye	2909113	4103177		9
+Tarakli Kaymakamligi	Ulucami Mah. Ankara Cad. No:198, Taraklı	3049763	4039832		9
+Bafra Kaymakamlığı	Hükümet Caddesi 12E, Bafra	3590314	4156854		9
+Birecik Kaymakamlığı	Meydan Mahallesi Ferit Aydın Mirkelam Caddesi, Hükümet Konağı Kat:2, Birecik	3797235	3701729		9
+Bağlar Kaymakamlığı	Karacadağ Blv No:117, Bağlar	4019711	3792042		9
+Yakakent Kaymakamligi	Şehit Hakkı Batı Sk Hükümet Konağı, Yakakent	3553290	4163298		9
+Kesap Kaymakamligi	Menekşe Sk. No:3, Keşap	3851371	4091662		9
+T.C. Konyaaltı Kaymakamlığı	901. Sokak 7, Konyaaltı	3064188	3687570		9
+Kaya Apart & Pansiyon	Eski Hükümet Sk. No:10, Bodrum	2743134	3703534	4	9
+Adrasan Kayaköy Villaları	Deniz Cd. no: 230/1, Kumluca	3045409	3630922	4	9
+Dogan Kaymakli Kadayif	Turgut Özal Blv. No:76 D:C, Çukurova	3530637	3704601	33	9
+Aksüt Kaynak Su	Aksüt Kaynak Su Batı, Denizli Bulvarı Mevkii No:203, Nazilli	2828192	3789953		9
+Kayhan City Hotel	Kirişçikızı Sk. No:5, Osmangazi	2906926	4018393	4	9
+Kaya Madrid Hotel	Çıngıraklı Bostan Sk. No:44, Fatih	2895260	4101140	4	9
+KayaoĞLu MedİKal Ve Enerjİ San. TİC. Ltd. ŞTİ.	Yüzer Havuz Sk. Perpa Ticaret Merkezi B Blok A blok Kat:5 No:125, Şişli	2896890	4105938	6	9
+Tc Çukurova Kaymakamlığı	85183. Sokak 4, Çukurova	3524648	3705307		9
+KayaKebap&Taşfırın Lahmacun	34006. Sokak, Seyhan	3532004	3698970	1	9
+Burcu Kaya Hotel	Bahçelievler Mah. İsmail Yavuz Cad. 19/1 Ortahisar Kasabası Ürgüp	3486357	3862534	4	9
+Dilek Kaya Hotel	İsmail, Mecit Yavuz Sk. No:55, Ürgüp	3486324	3862514	4	9
+Kayakapi Premium Caves	Kuşçular Sokak No:43, Ürgüp	3490450	3863646	4	9
+Kayseri Ticaret Odası	Kocasinan Bulvarı 155	3549553	3873487		9
+Kayseri Köşk Otel	Uğur Sk. No:12, Melikgazi	3549067	3871945	4	9
+Acıbadem Kayseri Hastanesi	Mustafa Kemal Paşa Bulvarı 1, Melikgazi	3549957	3871563	5	9
+Caffeine Coffee Kayseri	Caffeine Coffee, Boraevler Sk. no:18, Talas	3554115	3869576	2	9
+Kayseri Üniversitesi DİLMER	15 Temmuz Yerleşkesi Kümeevler, Talas	3555375	3871358	11	9
+Aykan Audi Kayseri	Osman Kavuncu Blv. No: 206, Kocasinan	3545100	3872857	33	9
+Newway Hotel Kayseri	Kocasinan Blv. No:84	3547672	3872857	4	9
+Kayseri Devlet Hastanesi	Atatürk Blv. No:87, Kocasinan	3547807	3872847	5	9
+Murat Otel Kayseri	Bozaltı Gç. No:1 No:1 DD:2, Kocasinan	3548085	3872055	4	9
+Wyndham Grand Kayseri	Tekin Sk. No:2, Kocasinan	3548532	3872324	4	9
+Kayserİ Hunat ÇArŞIsi	Uçak Sokak 21, Melikgazi	3549308	3872176	19	9
+Avis Kayseri Havalimanı	Yeşil Mahallesi Mustafa Kemal Paşa Bulvari, Kayseri	3548168	3876509		9
+Kayseri Büyükşehir Belediyesi	Mustafa Kemal Paşa Bulvarı 43, Kocasinan	3549646	3872503		9
+Emirgan Sütiş Kayseri	Tuna Life Center, Mimarsinan Mah. Bağışlı Sok. No: 5 Kat: Zemin, Kocasinan	3551527	3873280	1	9
+The Kayseri Loft Hotel	Germir Mah. Sivas Cad, 1777. Sk No: 39, Melikgazi	3554419	3874233	4	9
+Kayseri Tanzim Satış	Sivas Blv. no:248/B, Kocasinan	3554754	3874667	17	9
+Kaynarca Diyabet Merkezi	Anibal Sk, Pendik	2926702	4087457		9
+Kayı Boyu Anıtı	Aşağıköy köyü, Bilecik	3000899	4011898	21	9
+Kral Kaya Hotel	Hazeranlar Sk. No:15, Amasya	3583002	4065241	4	9
+T.C. Adapazarı Kaymakamlığı	Mahalle Izgara, Parlak Sokak 8, Adapazarı	3041081	4078247		9
+Merkez Lokantası Kaynaşlı	İstanbul Cad No:3, Kaynaşlı	3131918	4077330	1	9
+T.C. Şarkışla Kaymakamlığı	Hükümet Konağı, Cumhuriyet Caddesi 3, Saimbeyli	3641026	3935049		9
+Sivas Altınyayla Kaymakamlığı	Rıfat Öçten Mah. Cumhuriyet Cad. Hükümet Konağı, Altınyayla	3674644	3927317		9
+Kaya Ninova Hotel	239 Bademci sokak NO:1 47100, Artuklu	4073758	3731340	4	9
+Kaya Aile Çay Bahçesi	Barbaros, Kaya Aile Çay Bahçesi, Barbaros mah. Troya Cd, Kayalar Sk., Çanakkale	2641945	4014271	2	9
+Fethiye Kayaköy Misafir Evi	Kaya Caddesi 41, Fethiye	2909854	3658276	4	9
+Beyaz Kayalar Balık Restaurant	Altınkum Cd. 1.Km, Mudanya	2893980	4035629	1	9
+AyşenCem Kayseri ve Yöresel Lezzetler	Caddebostan Mahallesi Bağdat caddesi, Nihat Kızıltan Sk. 350 1/1, Kadıköy	2907310	4096425	2	9
+Nalan Kaynak Anadolu Lisesi	2018. Sk. No:1, Merkezefendi	2902155	3780468	10	4
+Kazım Kaynak Anadolu Lisesi	Fatih Cd. No:17, Merkezefendi	2907448	3778016	10	9
+Kaya Sebati Tuncay İlkokulu	Namık Kemal Cd. No:53/2 D:2, Küçükçekmece	2880222	4100135	10	9
+Hampton by Hilton Istanbul Kayasehir	Şht. Mustafa Bozoklu Cd No:5/1, Başakşehir	2875725	4110729	4	9
+Kuveyt Türk Kayseri Şubesi	Vatan Cd. No: 25, Melikgazi	3548822	3871821	12	9
+Kayseri Acuka Kahvalti Evi	Elçibey Cd. No:38, Talas	3555563	3870223	1	9
+Kayseri Weltew Home Kumsmall	5062. Cadde 44, Kocasinan	3542451	3877850	33	9
+Big Chefs - Kayseri Şubesi	Osman Kavuncu Caddesi, Kenarcık Sk. No:2, Kocasinan	3547963	3872155	1	9
+Holiday Inn Kayseri Duvenonu	Osman Kavuncu Cad, Kenarcık Sk. No2, Kocasinan	3547968	3872161	4	9
+Radisson Blu Hotel Kayseri	Sivas Caddesi No. 24/1, Kocasinan	3549496	3872341	4	9
+Swatch Forum Kayseri Mall	24 Sivas Bulvarı, Melikgazi	3549649	3872271	33	9
+Kayseri Karayolları Sosyal Tesisleri	"Kofte Vızyon, Türbe Sokak 4", Kocasinan	3550714	3873906		9
+Akbank Argıncık/Kayseri Şubesi	Alsancak Mahallesi 6210. Sokak No:4, Kayseri	3551126	3874372	12	9
+Garanti Bankası Kayseri Şubesi	Sivas Blv. No:126/A, Melikgazi	3551876	3873003	12	9
+Mix Kayseri Yaşam Merkezi	Aşık Veysel Blv. No:22, Melikgazi	3552663	3872341	1	9
+Oz Kafeterya Kayseri Mantıcısı	Sakarya Caddesi 19, Çankaya	3285705	3992243	10	9
+Ziraat Bankası Kayaş Şubesi	Kayaş Cd. No:105, Mamak	3297077	3991371	12	9
+Kayseri Cıvıklısı Halilibrahim Sofrası	Şht. Burak Kurtuluş Cd. No:4 D:A, Ümraniye	2913445	4101344	1	9
+Kaymak Donduran Mesire Yeri	Akbaba Köyü Yolu Üzeri Beykoz	2909053	4108871	3	9
+Toyota Plaza Kocaeli Kaya	Karayolu Sk. No:24, İzmit	2996125	4076180	33	9
+Doğan Kaymakli Kadayif Izmir Bayrakli	Islam Kerımov Cd no:8, Bayraklı	2718228	3845159	33	9
+Dobruca Kaya Et Balık Restaurant	Dobruca Cd No:217, Osmangazi	2900530	4018968	1	9
+Kaya Istanbul Fair Convention Hotel	2317. Sk No:1, Esenyurt	2862656	4102294	4	4
+Ziraat Bankası Develi/Kayseri Şubesi	ibrahimağa Mahallesi cumhuriyet Caddesi no: 8 38400 develi kayseri	3549205	3838751	12	9
+Ziraat Bankasi Tomarza Kayseri Subesi	Sarı Mehmetli Cd. No:5, Tomarza	3579810	3844809	12	9
+Kayseri Avukat Duran Hukuk Bürosu	Sümer Hukuk Plaza, Oymak Cd. B blok Kat:10 D:60, Kocasinan	3547278	3873447		9
+VakıfBank Eski Sanayi Kayseri Şubesi	Sanayi Mahallesi 6004. Caddesi No:73 Kocasinan/Kayseri	3547635	3872597	12	9
+QNB Finansbank Kayseri Sanayi Subesi	6. Cd. No: 6, Kocasinan	3547328	3872343	12	4
+Gürses Dental Kayseri Diş Hastanesi	Atatürk Blv. No:49/A, Kocasinan	3548084	3872419	6	9
+Ziraat Bankası Kayseri Kurumsal Şube	Gevhernesibe Mahallesi Tekin Sokak, Kayseri	3548557	3872389	12	9
+Jakamen Kayseri Forum Alışveriş Merkezi	Sivas Blv. 24/1, Melikgazi	3549713	3872345	33	9
+Kayseri Park Alışveriş ve Yaşam Merkezi	Org. Eşref Bitlis Bulvarı 10, Melikgazi	3551819	3872713	19	9
+Tavuk Dünyası Kayseri Park Avm	Mustafa Kemal Paşa Blv. No:24, Melikgazi	3551732	3872657	1	9
+Kaynarca Şevket Sabancı Anadolu Lisesi	Fevzi Çakmak Caddesi 36, Pendik	2926689	4087902	10	9
+Otorapor Pendik Kaynarca Oto Ekspertiz	Kaynarca Mah. E-5 Yanyol Kenarı No: 122/B, Pendik	2926356	4087552	27	9
+Ziraat Bankası Kaynarca/İstanbul Şubesi	Fevzi Çakmak Mahallesi Tevfik İleri Caddesi No: 149 / 1 34899 Pendik, İstanbul	2926434	4087558	12	9
+Ziraat Bankası Kaynarca Sakarya Şubesi	Sakarya Cd. No:14/1, Kaynarca	3030503	4103436	12	9
+Kaymakamlar Gezi Evi Cafe ve Restoran	Kaymakamlar Muze Evi, Hıdırlık Yokuşu No: 6/2, Safranbolu	3269421	4124405	1	9
+MADO Malatya Fahri Kayahan Bulvarı	Fahri Kayahan Blv. no:39, Yeşilyurt	3827289	3833784	1	9
+MediaMarkt Diyarbakır Kayapınar-Ceylankaravil AVM	Urfa Bulvarı 130 Fırat Mah. Ceylan Karavil AVM Sit, Kayapınar	4017061	3792860	33	9
+Crowne Plaza Kayseri, an IHG Hotel	Osman Kavuncu Blv. No: 425, Melikgazi	3540110	3874749	4	9
+Kayseri ve Civarı Elektrik Türk Anonim Şirketi	Nuh Naci Yazgan Caddesi 33, Melikgazi	3549833	3872050		9
+Ziraat Bankası Sivas Caddesi/Kayseri Şubesi	Erciyesevler Mahallesi Sivas Bulvari No: 241 A 38020 Kocasinan Kayseri	3552447	3873238	12	9
+Pendik Devlet Hastanesi Kaynarca Semt Polikliniği	Kaynarca Mah., Aydınyolu Cad., Setur Sok., İbni Sina Cd. No:107, Pendik	2925331	4087337	5	9
+Ramada Plaza by Wyndham Malatya Altın Kayısı	İstasyon Cd. No:24, Yeşilyurt	3828532	3834774	4	9
+Michelin - Güven Rot Balans Kayapınar Euromaster	Şanlıurfa yolu üzeri Bağcılar mahallesi Mega plaza altı no: 175/B-B, Diyarbakır	4014421	3791962	28	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Kayıkhane	Çukurova Ünv. No:492, Sarıçam	3534356	3704729	1	9
+Kayahan AS	21. Sk. No:1, Selçuklu	3262246	3799026		4
+Kayserialtınoluktaksi	Altınoluk mahallesi Veysel caddesi, Melikgazi	3544210	3869964		9
+Serdal & Kaya	İnönü Cd. no: 65/A, Çanakkale	2640918	4015196	33	9
+Kayaoğulları Baklavacısı	17100, Demircioğlu Cd. Cumhuriyet Meydanı No: 49, Çanakkale	2640319	4014937	33	9
+Kayıkhane Restaurant	İşgüzar Sk. No:2, Adalar	2909987	4087775	1	9
+Ipsala Kaymakamlıgı	AKÇİN tarım, İpsala	2638450	4092225		9
+Kaya Ciftligi	İsmet Paşa Cd. No:89, Altınordu	3789006	4097974		9
+Kaymazlaret Kaymazlar	İsmet İnönü Cd. No:35, Keşan	2663162	4085297	33	9
+Marmaris Kaymakamligi	Kordon Cd. No:30, Marmaris	2827249	3685227		9
+Kaya Koruğu	2. Sokak, Kaş	2964188	3619900	1	9
+Kaya Garden	Fethiye	2909212	3657609	1	4
+Kaya Garden	1880. Sk. No:27, Muratpaşa	3077303	3686286	1	4
+Kaymak Dondurma	Hasşener Sok No:2, Amasya	3583033	4065244	2	9
+Kayıkent Sitesi	914. Sk, Muratpaşa	3072433	3689014		4
+Muratpasa Kaymakamligi	Ali Çetinkaya Cd, Muratpaşa	3070895	3688789		9
+Cafe Kaya	10. Sokak 7A, Silifke	3408796	3641668	2	9
+Kaynar Gayrimenkul	Çiflikköy Mah. 32182 sok. Ekinciboyut 34, No: 2/15, Yenişehir	3454438	3678720		9
+Kaya Mobilya	Drama Sokak 2, Nilüfer	2894997	4019572	33	9
+Yenişehir Kaymakamlığı	Gazi Mustafa Kemal Blv, Yenişehir	3457685	3677740		9
+Kayalar Plastik	Kayalar Cd. No:5, Büyükçekmece	2852443	4102386		9
+Mezitli Kaymakamlığı	Fındık Pınarı Caddesi 123, Mezitli	3451154	3675879		9
+Toroslar Kaymakamligi	Toroslar	3461395	3683685		4
+Balçova Kaymakamlığı	Yonca Sokak 19, Balçova	2704791	3839236		9
+Kayıkçılar Et	İnönü Caddesi 597B, Karabağlar	2709157	3839473	33	9
+Didim Kaymakamligi	Ege Cd. No:176, Didim	2726465	3736992		9
+Kayhanbey Otel	Mahmut Esat Bozkurt Caddesi No:17, Kuşadası	2725419	3786073	4	9
+Kaya Balık	Ahmet Piriştina caddesi no:96 sasalı, Çiğli	2694640	3849088		9
+Karabaglar Kaymakamligi	Halide Edip Adıvar Cd. Yanyolu No:110, Karabağlar	2712753	3839948		9
+Otel Kâya	Gazi Osman Paşa Blv. No:45, Konak	2713779	3842294	4	9
+Kaya Prestige	1371. Sk. No:7, Konak	2713884	3842500	4	4
+Kaya Evleri	Kaya Evleri, Hüsnü Elçin Yıldırım Cd. No:21 B Blok / B, Edremit	2701676	3959081		9
+Salon Kaya	Akçay Yolu Üzeri 3. Km, Edremit	2697853	3959758		9
+Menemen Kaymakamligi	Şht. Aycan Aksoy Cd. No:63, Menemen	2707201	3861190		9
+Yenice Kaymakamlığı	Rauf Koymatcık Cd. No:4, Yenice	3232826	4120047		9
+Kaya Camping	Güvercinlik Mevki Bodrum Milas Karayolu 20. Km	2757765	3713349		9
+Kocarli Kaymakamligi	Yeni Cd. No:62, Koçarlı	2770467	3776138		9
+Karpuzlu Kaymakamlığı	No:, Barbaros Cd. No:35, Karpuzlu	2783657	3755630		9
+Balya Kaymakamligi	Enverpaşa Mahallesi , Atatürk caddesi .No:10 Hükümet Konağı, Balya	2757706	3974932		9
+Demirci Kaymakamlığı	Demirci	2866272	3905066		4
+Kestel Kaymakamligi	Pazaryeri Sk. No:9, Kestel	2921330	4019984		9
+Kaygısız Meyhane	Nilüfer	2897107	4022609	1	4
+Mudanya Kaymakamlığı	12 Eylül Cd. No:29, Mudanya	2888268	4037875		9
+Manyas Kaymakamlığı	Hükümet Cd. No:10, Manyas	2796855	4004700		9
+Menteşe Kaymakamlığı	Orhaniye Mah. Yıldıray Çeltiklioğlu Caddesi, Birlik Sk. No:48, Menteşe	2836992	3720642		9
+Kayseriya Mantı	Mudanya Blv. No 9, Osmangazi	2904355	4019951	1	9
+Nilüfer Kaymakamlığı	Cumhuriyet Meydanı No:7A, Nilüfer	2898470	4021788		9
+Kayra Çiçekçilik	Cin Çarşısı Sk. no:2, Bor	3456246	3789449	33	9
+Merkezefendi Kaymakamlığı	Çiğdem Cd. No:64, Merkezefendi	2906034	3779986		9
+Kayacan Group	10004. Sk. No:21A, Merkezefendi	2903922	3778545		4
+Beylikdüzü Kaymakamlığı	Yakuplu No:, Hürriyet Blv. No:18،, Beylikdüzü	2866781	4099085		9
+Kayseri Mutfağı	Beylikdüzü	2865906	4100965	1	4
+Kayseri Mutfağı	Küçükyalı, Siteler Yolu No:28 No:1 B2-272, Maltepe	2912070	4095232	1	9
+Kaycı elektronik	Esen Cd. No:76, Esenyurt	2864632	4104142	33	9
+Avcılar Kaymakamlığı	Hükümet Konağı, Ormanlı Cd. No:55 No:55, Avcılar	2871042	4098717		9
+Hayrabolu Kaymakamligi	No:17, Tekirdağ Cd, Hayrabolu	2710855	4121105		9
+Kayra Hotel	Şehit Pilot İhsan Aksoy Sokak 3, Çorlu	2779683	4116259	4	9
+Kaynarca Ortaokulu	Zübeyde Hanım Sokak 35, Pınarhisar	2747660	4165833	10	9
+Kaynarca Belediyesi	Çarşı Cad No:60, Pınarhisar	2747265	4166011		9
+Kaynarca Belediyesi	"Kaynarca, D020"	3030466	4103314		9
+Çerkezköy Kaymakamlığı	"Hükümet Cad Hükümet Konağı, Gazi Mustafa Kemal", Çerkezköy	2800166	4128178		9
+Turksa Kayis	Başakşehir Sefaköy Sanayi Sitesi &, 15. Blok Sokak No:35 D:36	2880556	4108129	33	9
+Bakırkoy Kaymakamlıgı	İncirli Caddesi 2, Bakırköy	2887120	4098138		9
+Moda Kayıkhane	Caferağa, Moda Cd. No:192-3, 34710 Kadıköy	2902424	4097963		9
+Kagithane Kaymakamligi	Cendere Cad. No:8, Kağıthane	2897606	4107919		9
+Kaytan Lounge	Muallim Naci Cd, Beşiktaş	2902780	4104875	1	9
+Çavdır Kaymakamlığı	Menevşelik Mah, Çavdır	2968871	3715926		9
+Kayışlıoğlu Otel	İsmet İnönü Blv. No:12, Burdur	3028965	3772152	4	9
+Bucak Kaymakamligi	Yahya Kemal Cd. No:23, Bucak	3058707	3745717		9
+Kaynak Havlu	Merkezefendi	2907516	3780331		4
+Kaya Home	Atatürk Caddesi 12, Seydişehir	3184627	3742115	33	9
+Meram Kaymakamligi	Azerbaycan Caddesi No: 68, Meram	3246946	3785605		9
+Kayme Turizm	Ahmet Hilmi Nalçacı Cd. No:39/A, Selçuklu	3249076	3788381		9
+Kaytan Vodafone	Tavşanlı	2948868	3954431	33	4
+Domanic Kaymakamligi	Cumhuriyet Meydanı, Domaniç	2961279	3980157		9
+Bozüyük Kaymakamlığı	Hükümet Cd. No:25, Bozüyük	3003524	3990652		9
+Mahmudiye Kaymakamlığı	18 Eylül Cd. No:43, Mahmudiye	3098430	3949471		9
+Kaymaz Camii	Sivrihisar	3118280	3951574	8	4
+Polatli Kaymakamligi	Atatürk Caddesi 150, Polatlı	3213210	3957972		9
+Kayihan Belediyesi	Fatih Caddesi 2, İhsaniye	3049267	3824318		9
+KAYMAK Eczanesi	Şht. Gaffar Okan Sk. 1/A, Aksaray	3402704	3836954	7	9
+Ulukisla Kaymakamligi	Hükümet Konağı, Ulukışla	3447106	3754998		9
+Çiftlik Kaymakamlığı	"Kurumlar Cad Hükümet Konağı Kat: 3, Özyurt", Çiftlik	3448339	3818494		9
+Seyhan Kaymakamlığı	Yeşilay Cd Eski Vilayet Binası, Yüreğir	3533289	3698311		9
+Kayseri Koleji	Güllük mahallesi Yunus Emre Caddesi Göllü sokak, No:5, Melikgazi	3548193	3871896	10	9
+Kayseri Mahallesi	Setenönü, Melikgazi	3548537	3871579	1	9
+TÜGVA Kayseri	Güllük Mahallesi Leblebici Sokak No:17, Melikgazi	3549237	3871894		9
+Brewmood Kayseri	RECEP TAYYİP ERDOĞAN MİLLET BAHÇESİ Brew Mood, Melikgazi	3550961	3870306	2	9
+Develi Kaymakamlığı	Elbiz Cd. No:9, Develi	3548978	3838921		9
+Dois Kayseri	Atatürk Blv. No:21/C, Talas	3554305	3869481	3	9
+Talas Kaymakamlığı	Hoca Ahmet Yesevi Caddesi 1, Talas	3554985	3869346		9
+Kayadibi Restaurant	Atatürk Blv. No:111, Talas	3555750	3868654	3	9
+Gölbaşı Kaymakamlığı	Bahçelievler Mah Cumhuriyet Cad. 317.Sok. Hükümet Konağı No:2, Gölbaşı	3280908	3978518		9
+Kayın Su	Macun Mahallesi Ankara Ticaret Borsası, I Blok No:257, Yenimahalle	3277011	3994754		9
+Kaman Kaymakamlığı	Atatürk Caddesi 2, Kaman	3371793	3935935		9
+Boztepe Kaymakamlığı	Belediye Cd. No:61, Boztepe	3426206	3926693		9
+Yerköy Kaymakamlığı	Yozgat Cd. No:33, Yerköy	3446938	3964067		9
+Mucur Kaymakamligi	İnönü Cd. No:459, Mucur	3437462	3906356		9
+Kayseri Otagari	Kocasinan	3540304	3874911	30	4
+Dedeman Kayseri	Ahmet Gazi Ayhan Blv. No:161, Melikgazi	3543059	3873301	4	9
+Kaygısız ızgara	Gevher Nesibe Mah. Kurşunlu Sok. 13/A (Kurşunlu Cami Karşısı iş Kur, Kocasinan	3548417	3872215	1	9
+Kayseri Valiliği	Sivas Blv. No D:1, Kocasinan	3548926	3872246		9
+Kayseri Vestel	Sahabiye Mah. Ahi Evran Cad. No:11/A, Kocasinan	3549192	3872407	33	9
+Novotel Kayseri	Yenipervane Mah Kocasinan Bulvari No 161-1 Kocasinan, Kayseri	3549546	3873514	4	9
+Melikgazi Kaymakamlığı	Kızılırmak Cd. No:2, Melikgazi	3550072	3872153		9
+Yıldırım Kaymakamlığı	7. Mercan Sk. No:3, Yıldırım	2908691	4018966		9
+Kaya Uludag	2. Gelişim Bölgesi, Osmangazi Bursa TR, Oteller Mevkii No. 2	2914498	4010941	4	9
+Kaynarca İlkokulu	Anamur Sk. No:14, Pendik	2926561	4087596	10	9
+Kaynarca/İstanbul	Fevzi Çakmak Mahallesi Tevfik İleri Caddesi No:173-A PENDİK, İSTANBUL	2926649	4087313	12	9
+Altındağ Kaymakamlık	Gültepe Cd. No:8, Altındağ	3288841	3995339		9
+Akçal Kaynarca	Aydınlı Yolu Cd No: 136/A, Pendik	2925510	4087518	33	9
+Iznik Kaymakamligi	Kılıçarslan Cad. Eski Tekel Binası, İznik	2972596	4042900		9
+Kaya Clinique	Suadiye Mah. Bağdat Cad. No:372 Ay, Apt. D:16, Kadıköy	2907529	4096305	33	9
+Gebze Kaymakamlığı	Gebze Hükümet Konağı, Hükümet Caddesi 94	2943685	4079731		9
+Ataşehir Kaymakamlığı	Merdivenköy Yolu Cd. No:3 No:9, Ataşehir	2910885	4098226		9
+Maltepe Kaymakamlığı	Oba Çk. No:8 Kat:2, Maltepe	2912391	4093658		9
+Sancaktepe Kaymakamlığı	Demokrasi Caddesi 12, Sancaktepe	2921068	4100922		9
+Mavi Kayalar	Aşağı Alartı Mevkii 22/1, Başiskele	2995058	4063367	1	9
+Çamlıdere Kaymakamlığı	Cumhuriyet Cad Hükümet Konağı, Çamlıdere	3247631	4049169		9
+Ayaş Kaymakamlığı	Süzen 2. Cadde 4, Ayaş	3233172	4001770		9
+Basiskele Kaymakamligi	Başiskele	2992956	4071096		4
+Kayalı Karoser	Artvin Sanayi Sitesi, 53. Sk. No:45, Arifiye	3039017	4073386		9
+Dortdivan Kaymakamligi	Aladağ Sk. No:565, Dörtdivan	3206327	4072069		9
+KayiÖRen KÖYÜ	Çankırı Orta KAYIÖRENKÖYÜ Meydan	3295456	4057809	4	9
+Cubuk Kaymakamligi	Hükümet Cd. No:7, Çubuk	3303201	4024036		9
+Kayra Otel	İnönü Cd. No:43/A, Çorum	3495226	4054713	4	9
+Mecitozu Kaymakamligi	Şht. Nusret Erdem Cd. NO:1, Mecitözü	3529586	4052076		9
+Ferizli Kaymakamlığı	Hükümet Konağı, 19 Mayıs Cd. No:28, Ferizli	3049500	4095024		9
+Gümüşova Kaymakamlığı	"Hürriyet Cad Hükümet Konağı, Gümüşova Merkez"	3093751	4084558		9
+Kaynaşlı Durmuşoğlu	19. Sokak 17, Kaynaşlı	3132187	4077377	1	9
+Kaynasli Belediyesi	Kültür Cd. No:5, Kaynaşlı	3131552	4077300		9
+Kaya Kırtasiye	İnönü Cd. no:1/2, Akçakoca	3112095	4108860	33	9
+Kayıkçı Otomotiv	Ömer Çolakoğlu Cd, Safranbolu	3271089	4121990		9
+Vezirkopru Kaymakamligi	Köprülüler Cd. No:15, Vezirköprü	3545751	4114323		9
+Alaca Kaymakamligi	Can Sk. NO: 01, Alaca	3484292	4017025		9
+Kozlu Kaymakamlığı	Merkez Mahallesi Ertan Şahin Bulvarı No:37, Kozlu	3174253	4143622		9
+Kayabaş Petrol	Kilis	3711127	3670437	14	4
+Sumbas Kaymakamligi	Hükümet Cd. no:55, Sumbas	3602457	3745343		9
+Ilkadim Kaymakamligi	Ziya Paşa Sok. No:1, İlkadım	3633244	4129704		9
+Reşadiye Kaymakamlığı	İbrahim İnan Cd. No:2, Reşadiye	3733858	4039262		9
+Kilimli Kaymakamlığı	Cumhuriyet Cd. No:3, Kilimli	3183994	4149219		9
+OTEL Kaygusuz	Vali Enis Paşa Sk. No: 21, Kastamonu	3377622	4137938	4	9
+Gokcebey Kaymakamligi	Atatürk Cd. Hükümet Konağı No:16/4, Gökçebey	3214158	4130567		9
+Kaynaklar Otomotiv	Gölbaşı karayolu üzeri Yarmakaya köyü, mevki No:173/2, Adıyaman	3818248	3772340	33	9
+Arapgir Kaymakamligi	Sanayi 2 Sokak No: 2, Arapgir	3848671	3904381		9
+Kızıltepe kaymakamlığı	711. Sk, Kızıltepe	4059510	3718510		4
+Kayapınar Belediyesi	Belediye Caddesi 3, Kayapınar	4018140	3793137		9
+Devrekani Kaymakamlığı	Şht. Teğmen Cemal Tepeli Cd, Devrekani	3384057	4160147		9
+Seydiler Kaymakamligi	Şht. Yasin Ölmez Cd. No:26, Seydiler	3372123	4161628		9
+Ayancık Kaymakamlığı	Hakan Ünsal Cd. No:25, Ayancık	3458536	4194832		9
+Cat Kaymakamligi	Erzurum Cd. Hükümet Konağı, Çat	4097692	3961179		9
+Kayra Burger	KAYRA BURGER, 1355 Nolu Sokak 4D, Yomra	3983565	4096457	3	9
+Aydintepe Kaymakamligi	Çaykara Cd. Hükümet Konağı, Aydıntepe	4014707	4039023		9
+Yomra Kayabaşıköyü	Yomra Kayabaşı Ķöyü, Trabzon	3986808	4091681	4	9
+Kurtalan Kaymakamligi	Barış Cd. No:34, Kurtalan	4169691	3792441		9
+Sirvan Kaymakamligi	Hakkı Akyüz Cad. Hükümet Konağı, Şirvan	4203051	3806103		9
+Tatvan Kaymakamlığı	Tatvan	4228539	3849489		4
+Sarıkamış Kaymakamlığı	İnönü Cd. Pk:36520, Sarıkamış	4259007	4033095		9
+Kaya UstaVan	Erciş Yolu Üzeri D:5km, Tuşba	4335017	3852981	1	9
+Yüksekova Kaymakamlığı	Cengiz Topel Cad, Yüksekova	4428157	3757235		9
+Kayezta Otel Alaçatı	Alaçatı Cumhuriyet Caddesi 35, Çeşme	2637638	3828220	4	9
+Kaya Otel Dalyan	4000. Sk. No:77, Çeşme	2631003	3835494	4	4
+Assos Kayıkçı Camping	Köy Sokağı NO: 17, Ayvacık	2643182	3951159		9
+Kaya Güvenlik Sistemleri	Şht. Gürol Cd. No 87, Çanakkale	2641836	4013885	33	9
+Kayra Pide İçmeler	75. Yıl Cd. No:7/1, Marmaris	2822878	3679913	1	9
+Kaya Apart Datca	84. Sk. No:8, Datça	2768880	3672963	4	4
+Kaya Guest House	Gazi Mustafa Kemal Caddesi 13, Datça	2766698	3674028	4	9
+Kayseri Mantı Evi	Nüzhetiye Caddesi 66C, Beşiktaş	2900091	4104940	1	9
+Kayseri Sofrası Öğretmenevleri	899. Sk. H.İbrahim okur apt No:60/B, Konyaaltı	3064473	3687665	1	9
+Pan Restaurant Kayaköy	Keçiler sokak No:63/B, Fethiye	2909420	3658353	1	9
+Turunç House Kayaköy	Hacı Ömer Sk No:17, Fethiye	2908068	3658519	4	9
+Ensoinn Hotel Kayaköy	Kuyubaşı Sokak No:29, Fethiye	2908794	3658284	4	9
+Amynthas Kaya Mezarları	Merkez, Fethiye	2911677	3661855	32	9
+Ulupinar Kayalar Restaurant	Merkez Mah. No:6, Kemer	3042838	3645077	1	9
+Kayagöz Medical Center	İsmet Gökşen Cd. NO:70, Muratpaşa	3073776	3685864		9
+Köfteci Ramiz Kayıkçıoğlu	Kayıkçıoğlu Dinlenme Tesisleri, Gazi Mustafa Kemal Bulvari no 102/b, Erdemli	3435535	3664256	1	9
+Dogan Kaymakli Kadayif	Aliya İzzet Begoviç Blv No:25/B, Seyhan	3526120	3702171	33	9
+T.C. Narlıdere Kaymakamlığı	Mithatpaşa Caddesi 477A, Narlıdere	2699270	3839587		9
+Bitez Kaynak Apart	Bitez mahallesi Şah caddesi, 2132 sokak no:1, Bodrum	2737700	3702869	4	9
+Kaynaklar Masal Cafe	Mah Atatürk Caddesi no: 37, Buca	2728058	3836444	2	9
+Kayalar Group Gayrimenkul	Osman Ağa Cd. No:6/A, Burhaniye	2692850	3948295		9
+T.C. Turgutlu Kaymakamlığı	Cumhuriyet Caddesi 194, Turgutlu	2770451	3849237		9
+T.C. Bozdoğan Kaymakamlığı	ÇARŞI MAHALLESİ HÜKÜMET CAD. HÜKÜMET KONAĞI, Bozdoğan	2831124	3767260		9
+Kaymakcı Odemis Izmir	"Kaymakçı, Ödemiş, Izmir"	2811565	3816517		9
+T.C. Osmangazi Kaymakamlığı	Altıparmak Cd. Hükümet Konağı No:63, Osmangazi	2905129	4019003		9
+6.45 Kaybedenler Kulübü	Fatih Sultan Mehmet Blv. no:147/a D:1, Nilüfer	2898000	4022782		9
+Kale Kayabası Koyu	Denizli, Merkezefendi	2903464	3779723		9
+Namık Kayapınar Hairdresser	Dr. Sadık Ahmet Cd. 182/A, Avcılar	2872538	4097336	33	9
+Kaya Otel Eşkel	Eşkel Sahili, 32.sok No 13/1, Mudanya	2867682	4036353	4	9
+Aydın Kaya Otomotiv	Kördere Sokaği No:10, Büyükçekmece	2854409	4104127		9
+KayaRoyal Weddings and Events	M. Kemal Paşa Cd. No: 8/A, Avcılar	2870815	4100496		9
+Tarihi Kayıkçıoğlu Fırın	Reyhan Cd. 38 B, Küçükçekmece	2879089	4099308	33	9
+Kasap Gokhan Kaya	Eski Edirne Asf. No:890, Sultangazi	2883952	4112820	1	9
+Saç Kaynak Atölyesi	Carousel AVM Ana Kapı Karşısı, Zeytinlik Mahallesi, Fişekhane, Bakırköy	2887241	4097830	33	9
+Ahmet Tuncay Kaya	Şair Ahmet Kutsi Tecer Cd. merter 13/3, Güngören	2888899	4100546	33	9
+Kayaşehir 22. Bölge	Kınalıada Caddesi 12C, Başakşehir	2877595	4113107		9
+T.C. Beyoğlu Kaymakamlığı	Kasımpaşa, Evliya Çelebi Cd. No:10/1, Beyoğlu	2896805	4103124		9
+Dr. Ayça Kaya	Fahrettin Kerim Gökay Cd No:84 D:11, Kadıköy	2904800	4098590	6	9
+Hokka İnsan Kaynakları	Dünya Sağlık Sokak 3, Beyoğlu	2898759	4103502		9
+Sevil Kaynak Ortaokulu	1524. Sk. No:10, Merkezefendi	2908071	3777990	10	4
+Kayas Wine House	Atatürk Caddesi 3, Pamukkale	2911990	3791750	1	9
+Kayalıpark Sürücü Kursu	AKÇEŞME MAH. PİRİ ESAT CAD. NO: 17H, Piri Esat Cd. 17/D, Karatay	3250486	3786631	10	9
+Kayiboyu Balikci Ali	Lütfiye Sk, Bursa	2940674	3994272	1	9
+T.C. Tepebaşı Kaymakamlığı	İsmetinönü-1. Cadde 131, Tepebaşı	3050481	3978295		9
+T.C. Yunak Kaymakamlığı	hükümet caddesi, Yunak	3173192	3881622		9
+T.C. Cukurova Kaymakamlıgı	Mustafa Sağyaşar Caddesi 5, Çukurova	3527708	3705723		9
+Kaymaklı Yeraltı Şehri	Eşref Ayhan Caddesi 46, Nevşehir	3475182	3845995	32	9
+T.C. Yüreğir Kaymakamlığı	Fatih Caddesi 14, Yüreğir	3537638	3699299		9
+Kaya Premium Hotel	Turhan Cemal Beriker Blv. 16/A, Seyhan	3532931	3699179	4	9
+Uçhisar Kaya Otel	Adnan Menderes Caddesi 13/1, Nevşehir	3480440	3862430	4	9
+Eskişehir Kayı Obası	Sarıcakaya Karayolu 24. Km, Eskisehir	3064924	3992751		9
+Kaya Konak Cave	Aydınlı Orta Mah. Hamza Terzi Sok. No: 4 Göreme / Kapadokya, Nevşehir	3482802	3864232	4	9
+Kayata Cave Suites	Dereler Sk. No:61, Ürgüp	3490589	3863248	4	9
+Rossmann Kayseri Cadde	İnönü Blv. No:42/A, Melikgazi	3548484	3871823	33	9
+Kayseri Ziyafet Sofrası	Lise Cd. No: 10/D, Melikgazi	3548809	3871499	1	9
+Melikgazi Kayseri Lisesi	Mh. Kızılırmak Cad, Melikgazi	3548841	3871666	10	9
+Kayseri University Residences	İnönü Blv, Melikgazi	3548909	3871727	4	9
+My Berra Kayseri	Hisarcık Caddesi 134, Hacılar	3549530	3864234		9
+Erciyes Kayak Merkezi	Tekir Yaylası Küme Evler 11, Melikgazi	3552806	3853951	4	9
+American LIFE Kayseri	Şaban Yılmaz Cd. No:4, Talas	3553983	3869629	10	9
+Lotus Kayseri Rezidans	Elçibey Cd. No:20, Talas	3555662	3870004	4	9
+Kayseri Cafe Manzara	Yeni Cami Sk. No: 10, Talas	3556481	3868746	2	9
+Kayseri Organize Sanayi	Organize, Melikgazi	3536497	3873582	33	9
+Kayabaşı Mah Kırşehir	Kırşehir	3415381	3914497	32	4
+Gulsehir Kaya Lunapark	Çevreyolu Caddesi 1/3, Gülşehir	3462263	3875007	32	9
+Antebin İçi Kayseri	Oymaağaç Mh. 5062.Cd. Kumsmall Avm No:44, Z215, Kocasinan	3542987	3877948	1	9
+Kayseri Seker Fabrikası A.S	Fabrika İçi Küme Evler 7, Kocasinan	3541154	3874856		9
+Kayseri Adalet Sarayı	Kocasinan	3548131	3873537		4
+Memorial Kayseri Hastanesi	Örnekevler Mah. Salih Avgun Paşa Cad, Temizel Sk. No: 13, Kocasinan	3547958	3872871	5	9
+Kayseri Çiçek Evi	Atatürk Bulvarı 98/C, Devlet Hastanesi Karşısı, Kocasinan	3547966	3872731	33	9
+Kayseri Oksibar Hiperbarik	Atatürk Bulvarı 84, Kocasinan	3548004	3872633	6	9
+Konak Kayseri Hotel	Osman Kavuncu Blv. No:117, Melikgazi	3546424	3872463	4	9
+Tekden Kayseri Hastanesi	Gür Sk. No:4, Kocasinan	3548246	3872268	5	9
+Maide Restaurant Kayseri	Kocasinan Blv	3548235	3872091	1	9
+Fatih kokoreç kayseri	Kuveyttürk-Düvenönü, Atatürk Bulvarı 34/A, Kocasinan	3548326	3872111	1	9
+JJ Pub Kayseri	Grand Otel İçi, Gevher Nesibe Mah. İstasyon Cad. No:3 Wyndham, Kocasinan	3548532	3872321		9
+KAYSERİ YERALTI ÇARŞISI	Park Blv. 2A Camikebir Melikgazi/Kayseri 000000 MELİKGAZİ / KAYSERİ	3548525	3872148	13	9
+Helvacı Ali Kayseri	Hunat Mh. Sivas Blv. Alemdar İş Mrkz, No.4/C, Melikgazi	3549063	3872222	33	9
+Nur Kebap Kayseri	Mustafa Kemal Paşa Blv. No:125 D:E, Kocasinan	3549039	3874050	1	9
+Kayseri Sanayi Odasi	Kocasinan Bulvarı 161	3549436	3873499		9
+Ufuk Baklava Kayseri	Hasbülbül Sk. No:5/A, Kocasinan	3549458	3872538	33	9
+Watsons Forum Kayseri	Sivas Blv. Forum Alışveriş ve Yaşam Merkezi No:24 D:15, Melikgazi	3549723	3872253	33	9
+Anteplioglu Baklava Kayseri	Kızılırmak Cd. 80/A, Melikgazi	3551074	3872433	33	9
+Gönül Kahvesi Kayseri	Emrah Cd. No:6/A, Melikgazi	3550999	3872641	2	9
+KASSERİA AVM/KAYSERİ	ALPASLAN MAH. SİVAS CAD. NO: 94 000000 MELİKGAZİ / KAYSERİ	3550868	3872736	13	9
+KAYSERİ GALERİCİLER SİTESİ	Yıldızevler Mah.Kocasinan Bulvarı Oto Galericiler Sitesi 38020	3553999	3874744	13	9
+Kayseri Doğu Terminali	Doğu Terminali, Kocasinan	3554171	3874586	30	9
+Kayseri Bahçeşehir Koleji	Salkım Söğütler Caddesi 85, Melikgazi	3556158	3872627	10	9
+Arena Motors Kayseri	1768. Sokak 32A, Melikgazi	3555976	3874271	33	9
+Kayseri Bilim Merkezi	4115. Sk, Kocasinan	3555478	3877009	21	4
+Mutlu Kayalar Lokantasi	16 Lale Apt 15 Akay Cad, Bakanlıklar, Çankaya	3285746	3991343	1	9
+TEB Kaynarca Şubesi	Tevfik İleri Cd No: 111, Pendik	2926230	4087811	12	9
+Leman Kaya Ilkokul	Bahçelerarası Sk. No:55, Kadıköy	2910916	4095869	10	9
+Kayikcilar Balik Restaurant	Mahallesi, Yalı Çk. No:2, Beykoz	2908862	4117373	1	9
+T.C Beykoz Kaymakamlığı	Şht. Bülent Kocabıyık Cd. No:3, Beykoz	2909842	4112670		9
+Domino's Pizza Kayışdağı	İnkilap Cad. no:1 D:3, Ataşehir	2915193	4097633	1	9
+Kayı Cafe Restaurant	Kazım Karabekir Cd. No:42 D:C, Kızılcahamam	3264173	4046967	2	9
+Doruk Kaya Bolu	Anadolu Otoyolu, Geredeh	3225322	4060846	4	9
+Ali Kaya Restaurant	Mevki, Çakallar Cd, Amasya	3582700	4064567	1	9
+SAfranBolu Kaymakamlar Müzesi	Hıdırlık Yokuşu Sokak 6, Safranbolu	3269386	4124434	21	9
+Mehmet Kaya Hair	Ahmet Şireci Blv No:14, Şehitkamil	3733035	3706429	33	9
+Kuaför Erhan Kaya	Adnan Menderes Bulvarı 11, Şahinbey	3731994	3703378	33	9
+T.C. Ulaş Kaymakamlığı	Atatürk Caddesi 31, Ulaş	3703885	3944761		9
+Kayadibi Sosyal Tesisleri	Yurt Sk. 5/1, Kumru	3727244	4087458		9
+İMAM KAYALIOĞULLARI OTOM. TİC. SAN. A.Ş.	MUCAHITLER MH. SANI KONUKOGLU BLV. NO.104 SEHITKAMIL, GAZIANTEP	3737083	3707620	27	9
+Kayıkçılar İlkokulu Ortaokulu	MEVKİİ KATIRCI SK NO: 54, Çaycuma	3210032	4138076	10	9
+Darende Kayısı Market	Vakıfbank Karşısı, Somuncubaba Blv. No:3, Darende	3749080	3855639	33	9
+T.C. İliç Kaymakamlığı	Hükümet Caddesi 15, İliç	3856397	3945615		9
+Akbank Kayapınar Şubesi	Fırat Mahallesi Urfa Bulvari No:162, Diyarbakır	4015668	3792421	12	9
+Nur Ocakbaşı Kayapınar	506. Sk. No:2, Kayapınar	4016529	3792636	1	4
+Kaya fırın kafe	808. Sk, Patnos	4285934	3923528	2	4
+Kaynarpınar Deniz Restaurant Cafe	Kaynarpınar, Karaburun	2656844	3856089	1	9
+Kayalar Blue Beach & Hotel	Assos sahil yolu üzeri Kayalar Köyü mevkii altı, Ayvacık	2645397	3954091	4	9
+Eceabat Kaymakamlığı Kemalpaşa Anaokulu	40, Selahaddin Adil Sk, Eceabat	2635639	4018756	10	9
+Kaya Eagles Golf Club	Üçkum Tepesi Mevki, Serik	3100096	3686312		9
+Serdar Kayra erkek kuaförü	468. Sk. 1/F D:1/F, Muratpaşa	3070205	3689363	33	4

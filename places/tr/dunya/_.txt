@@ -1,0 +1,401 @@
+#2_26_38 2_26_40 2_28_36 2_30_36 2_31_36 2_34_36 2_27_38 2_27_37 2_27_39 2_28_40 2_29_40 2_28_41 2_29_41 2_32_37 2_30_37 2_30_39 2_30_38 2_35_36 2_35_37 2_32_39 2_35_38 2_31_40 2_34_40 2_36_36 2_36_37 2_37_37 2_38_37 2_39_38 2_41_37 2_40_37 2_39_41 2_38_40 2_43_38 2_43_40 2_28_38 2_30_40 2_38_38 2_33_37 2_34_38 2_26_39 2_27_40 2_29_38 2_41_39 2_29_36 2_27_41 2_32_38 2_34_37 2_32_41 2_39_39 2_40_38 2_39_40 2_40_40 2_37_40 2_40_41 2_32_36 2_29_37 2_36_41 2_26_41 2_31_41 2_29_39 2_33_40 2_32_40 2_27_36 2_28_37 2_33_39 2_35_42 2_44_39 2_34_39 2_35_39 2_42_37 2_33_36 2_41_41 2_31_38 2_35_40 2_30_41 2_44_37 2_28_39 2_34_41 2_36_40 2_31_37 2_31_39 2_41_38 2_33_38 2_36_39 2_42_41 2_35_41 2_33_41 2_37_38 2_37_36 2_36_38 2_37_39 2_37_41 2_39_36 2_39_37 2_40_39 2_42_38 2_43_39 2_42_40 2_44_38
+DunyaKoleji	1059. Sokak 6, Ödemiş	2798888	3824806	10	9
+Tavuk Dünyası	1044. Sk. No:11, Çeşme	2637472	3828572	1	4
+Tavuk Dünyası	Cumhuriyet Blv. No:29, Çanakkale	2640382	4014897	1	9
+Tavuk Dünyası	36. Sk. No:35, Marmaris	2827437	3685340	1	4
+Tavuk Dünyası	Atatürk Blv. No:3, Antalya	3066034	3688250	1	9
+Tavuk Dünyası	Tekelioğlu Cd. No:55, Muratpaşa	3075641	3685240	1	9
+Tavuk Dünyası	Atatürk Blv. No:36/B, Alanya	3199692	3654417	1	9
+Tavuk Dünyasi	1. Cd. No:120-133, Yenişehir	3458791	3678545	1	4
+Tavuk Dünyası	8096. Sk No:5/1, Manavgat	3142566	3678087	1	4
+Tavuk Dünyası	Akçay Cd. No:101, Gaziemir	2713473	3833823	1	9
+Tavuk Dünyası	Kıbrıs Şehitleri Cd. No:35, Konak	2714256	3843589	1	9
+Tavuk Dünyası	Westpark Outlet, R. Şevket İnce Mahallesi, 2148/9 Sokak No:4, Bornova	2718000	3848079	1	9
+Tavuk Dünyası	Ali Rıza Efendi Cd. No:4, Yunusemre	2740007	3861636	1	9
+Tavuk Dünyası	Adnan Menderes Blv. 101 A, Efeler	2784574	3783899	1	9
+Tavuk Dünyası	Yeni İzmir Cd No:3 /192, Altıeylül	2789136	3961229	1	9
+Tavuk Dünyası	Atatürk Cd. No:104/E D:E, Nilüfer	2884739	4022538	1	9
+Tavuk Dünyası	Capacity Alışveriş ve Yaşam Merkezi, Fişekhane Caddesi 7, Bakırköy	2887136	4097761	1	9
+Tavuk Dünyası	Cemal Nadir Cd. No:28, Osmangazi	2905960	4018745	1	9
+Tavuk Dünyası	Kıbrıs Şehitleri Cd. No:64, Osmangazi	2906017	4019696	1	9
+Tavuk Dünyası	İstanbul Cd. No:487, Osmangazi	2905447	4026880	1	9
+Tavuk Dünyası	Haramidere Cd. 33/A, Beylikdüzü	2865913	4100953	1	9
+Tavuk Dunyasi	Ataköy 7-8-9-10. Kısım Mh, Yan Yol No:101 E-5, Bahçelievler	2883037	4099131	1	9
+Tavuk Dünyası	Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888535	4099667	1	9
+Tavuk Dünyası	23 Nisan Caddesi, Arnavutköy	2873502	4118391	1	9
+Tavuk Dünyası	Çeçen Sok. No:25, Üsküdar	2905402	4100134	1	9
+Tavuk Dunyasi	Salih Paşa Cd No:37, Gaziosmanpaşa	2891169	4105716	1	9
+Tavuk Dünyası	Akmaz Çeşme Sk. No:3, Beşiktaş	2900616	4104340	1	9
+Tavuk Dunyasi	Kazım Karabekir Cd. No:18/A, Meram	3248724	3787071	1	9
+Tavuk Dünyası	Atatürk Blv. No:73, Isparta	3056564	3778170	1	9
+Tavuk Dünyası	Sancak Mh. Veysel Karani Cd. No:6 PK:42250, Selçuklu	3252467	3794900	1	9
+Tavuk Dünyası	Adnan Menderes Cd. No:8, Selçuklu	3249230	3789024	1	9
+Tavuk Dünyası	Tüt Sk. No:58, Tepebaşı	3051176	3978365	1	9
+Tavuk Dünyası	Güvenevler Mh, 225. Sk. No:1, Afyonkarahisar	3055523	3875497	1	9
+Tavuk Dunyasi	Çınarlı Mah, Atatürk Cad. no:29/A, Seyhan	3532505	3699375	1	9
+Tavuk Dünyası	Hacı Sabancı Blv. No:28, Yüreğir	3533981	3699141	1	9
+Tavuk Dünyası	Ali Bozdoğanoğlu Bulvarı 48, Seyhan	3528012	3702330	1	9
+Tavuk Dünyası	Karanfil Sk. No:25A, Çankaya	3285529	3991808	1	9
+Tavuk Dünyası	Sivas Blv. 24/1, Melikgazi	3549703	3872191	1	9
+Tavuk Dünyası	Han Yolu Sokak 6, Pendik	2927363	4086410	1	9
+Tavuk Dünyası	Kayışdağı Cd. No:2, Kadıköy	2910032	4097892	1	9
+Tavuk Dünyası	Turgut Özal Blv. No:195/3, Maltepe	2912301	4092710	1	9
+Tavuk Dünyası	Alemdağ Caddesi 169, Ümraniye	2910641	4102477	1	9
+Tavuk Dünyası	Dudullu Cd. No:209, Ataşehir	2913092	4098189	1	9
+Tavuk Dünyası	Fatih Sultan Mehmet Cd. No:15, Beykoz	2908870	4109331	1	9
+Tavuk Dünyası	Güngören Mahallesi Turgut Özal Caddesi No:66-70I, İstanbul	2922360	4102774	1	9
+Tavuk Dunyasi	Batıkent Blv. No:225, Yenimahalle	3271706	3996840	1	9
+Tavuk Dünyası	Mareşal Fevzi Çakmak Cd. No:6A, Gölcük	2981924	4072142	1	9
+Tavuk Dünyası	Anadolu Otoyolu No:5, Bolu	3146605	4072266	1	9
+Tavuk Dünyası	Paşaköy Mh. No:8, D:128, Bolu	3156382	4073182	1	9
+Tavuk Dünyası	Necip Fazıl Metrogarden Alışveriş Merkezi, Alemdağ Cd. No:940, Ümraniye	2917909	4101542	1	9
+Tavuk Dünyası	Ahlpark, 1. Sokak 10, Çorum	3494786	4054477	1	9
+Tavuk Dünyası	Hürriyet Cd. No:169, İzmit	2993355	4076450	1	9
+Tavuk Dünyası	Eyüp Sultan Cd. No:1, İskenderun	3616233	3657509	1	9
+Tavuk Dünyası	Vadi Mahallesi Bahçeci Hoca Bulvari No:25G, Kahramanmaraş	3687164	3758276	1	9
+Tavuk Dünyası	Haydar Aliyev Blv. No:3, Onikişubat	3692309	3757006	1	9
+Tavuk Dünyası	Osmangazi Mah., Prof.Dr.Necmettin Erbakan Cad., 33.Sok. No:71, Şehitkamil	3732032	3705169	1	9
+Tavuk Dünyası	Adnan Menderes Blv No:9, Şahinbey	3731954	3703401	1	9
+Tavuk Dünyası	11 Nisan Fuar Cd. No:42/22, Eyyübiye	3878132	3715663	1	9
+Tavuk Dünyası	Gazi Cd. No:9A, Elazığ	3922145	3867481	1	9
+Tavuk Dünyası	Batman	4113110	3790392	1	4
+Tavuk Dünyası	Fabrika Mahallesi, Elazığ Cd. Forum Avm No:155, Yenişehir	4018341	3795749	1	9
+Tavuk Dünyası	Uzun Sk. No:50A, Ortahisar	3972660	4100552	1	9
+Tavuk Dünyası	Fatih Cd. No:14, Giresun	3838380	4091672	1	9
+Tavuk Dunyasi	Cumhuriyet Blv No:147, İpekyolu	4339337	3849278	1	9
+Tavuk Dünyası	Atatürk Cd. No:164/A, Kars	4309655	4060534	1	9
+Kahve Dünyası	Arapsuyu Mh. Atatürk Blv. No:, 07070, Antalya	3065941	3688290	2	9
+Kahve Dünyası	Ölüdeniz Cd. Erasta Alışveriş Merkezi No:14, Fethiye	2913172	3662260	2	9
+Kahve Dünyası	MarkAntalya AVM, Şarampol Cd no:84, Muratpaşa	3070368	3689309	2	9
+Kahve Dünyası	İsmet Gökşen Cd, Muratpaşa	3072876	3686382	2	9
+Kahve Dünyası	Çağdaş Sk. No:5, Kepez	3077116	3691425	2	9
+Kahve Dünyası	Mahallesi, Serik Cd. No:39 Z119, Kepez	3078567	3692242	2	9
+Kahve Dunyasi	Güzelyalı Cd. No:24, Alanya	3198625	3654524	2	9
+Kahve Dünyası	Forum Mersin AVM, 1. Cd. No:120-133, Yenişehir	3458928	3678429	2	9
+Kahve Dünyası	Adnan Menderes Blv. No:33 D:F, Yenişehir	3456862	3677077	2	9
+Kahve Dünyası	Gazi Mustafa Kemal Blv. No:23/A D:42, Bodrum	2725723	3700340	2	9
+Kahve Dünyası	Seturmarinas Yat Limanı Bağımsız Bölüm Atatürk Bulv. Kuşadası Marina	2726339	3786776	2	9
+Kahve Dünyası	6522. Sk. No:3, Karşıyaka	2707455	3847686	2	4
+Kahve Dunyasi	Dr. Mustafa Enver Bey Cd. No:10A, Konak	2713958	3843269	2	9
+Kahve Dünyası	Şehit Nevres Bulvarı 2, Konak	2713638	3842858	2	9
+Kahve Dünyası	Marina Çarşısı, Neyzen Tevfik Cd, Bodrum	2742199	3703462	2	9
+Kahve Dünyası	Cemal Nadir Cd. No:28, Osmangazi	2905973	4018746	2	9
+Kahve Dünyası	Kıbrıs Şehitleri Cd. No:64, Osmangazi	2906064	4019705	2	9
+Kahve Dünyası	Nilüfer Hatun Cd. No:114	2896997	4022572	2	9
+Kahve Dunyasi	Fenerbahçe Doktor Faruk Ayanoğlu Caddesi No:22 D:1-2, Kadıköy	2904575	4097433	2	9
+Kahve Dünyası	Handan Palas Apartment Building, Baghdad Street No: 259, Kadıköy	2905977	4097167	2	9
+Kahve Dünyası	Haldun Taner Sk. No:10, Kadıköy	2906518	4096758	2	9
+Kahve Dunyasi	İstasyon Cd. No:52A, Bakırköy	2882096	4095821	2	9
+Kahve Dünyası	Yeşilkent Mahallesi 1880 Sokak Fly Garden Residence No:71 A / 1, Esenyurt	2866055	4102227	2	9
+Kahve Dünyası	Sanayi Mah 1655 Sok Esenyurt Akbatı Alışveriş ve Yaşam Merkezi, No: 6	2866848	4105806	2	9
+Kahve Dünyası	Dereköy Mevki Süzer Bulv. 3.Cadde, Şehr-i Bazaar AVM D: 1, Başakşehir	2868542	4106255	2	9
+Kahve Dünyası	Cumhuriyet Cd. No:3/2, Beylikdüzü	2864425	4101115	2	9
+Kahve Dünyası	Halkalı Cd ArmoniPark Outlet Center No:132 K:1 D:73, Küçükçekmece	2879665	4100682	2	9
+Kahve Dünyası	Köyaltı Mevki Merkez Mah. Değirmenbahçe Cad. StarCity Outlet Center, Bahçelievler	2881515	4101105	2	9
+Kahve Dünyası	Eski Londra Asfaltı Kültür Sk.No:1 No:50 Bahçelievler, MetroPort	2886256	4099544	2	9
+Kahve Dünyası	Süleyman Demirel Blv No:7, Küçükçekmece	2880792	4106207	2	9
+Kahve Dünyası	Adnan Kahveci Blv. No:3, Bakırköy	2885069	4097864	2	9
+Kahve Dünyası	Orhan Dökümcü İş merkezi, Karanfil Sokağı No: 63/1-A, Bağcılar	2883606	4105897	2	9
+Kahve Dünyası	Erdal İnönü Cd, Çorlu	2782807	4115921	2	9
+Kahve Dünyası	Melis Sok No:6 A, Lüleburgaz	2734683	4140307	2	9
+Kahve Dünyası	Esentepe Mah. Çamlıbel Cad. Adnan Doğu 1. Sok. C Blok Apt. No: 6-1A, Çorlu	2784544	4115715	2	9
+Kahve Dünyası	Çobançeşme Koşuyolu Blv No:3, Bakırköy	2888557	4099595	2	9
+Kahve Dünyası	Nur-u Osmaniye Cd. No:47, Fatih	2897199	4101011	2	9
+Kahve Dunyasi	Balkapanı Sk. No:18, Fatih	2896929	4101754	2	9
+Kahve Dünyası	Çamtepe Sk No:1A, Kadıköy	2905507	4098443	2	9
+Kahve Dünyası	Moda Cd. No:188B, Kadıköy	2902358	4098070	2	9
+Kahve Dunyasi	Akasya Mall, Çeçen Sok, Üsküdar	2905457	4100063	2	9
+Kahve Dünyası	Çavuşdere Cd. No:39-B, Üsküdar	2902046	4102030	2	9
+Kahve Dünyası	Meclis-i Mebusan Caddesi 85A, Beyoğlu	2899082	4103412	2	9
+Kahve Dünyası	Mehmet Akfan Sokağı, Kadıköy	2904155	4100979	2	9
+Kahve Dünyası	Paşa Cd No:68, Bayrampaşa	2889624	4104573	2	9
+Kahve Dunyasi	Muratpaşa Mahallesi Eski Edirne Asfaltı Caddesi, Pashador Cadde No:1, Bayrampaşa	2891024	4105370	2	9
+Kahve Dünyası	Cumhuriyet Cd. No:40 D:A, Şişli	2898669	4104239	2	9
+Kahve Dünyası	Cumhuriyet Cd. No:10, Eyüpsultan	2889102	4117931	2	9
+Kahve Dünyası	Büyükdere Cd. İstanbul Cevahir Alışveriş Ve Eğlence Merkezi No:22 K:6, Şişli	2899268	4106297	2	9
+Kahve Dünyası	Cemal Sahir Sok. No:7-9C, Şişli	2900105	4106776	2	9
+Kahve Dünyası	Ahmet Adnan Saygun Cd. No:19A, Beşiktaş	2902831	4107335	2	9
+Kahve Dünyası	Cevdet Paşa Cd. No:20, Beşiktaş	2904371	4107711	2	9
+Kahve Dünyası	Gonca Sokak 13, Beşiktaş	2901722	4107553	2	9
+Kahve Dünyası	Çayır Cd. No: 65, Sarıyer	2904996	4111577	2	9
+Kahve Dünyası	Doğan Demircioğlu Cd. No:2, Pamukkale	2908923	3775337	2	9
+Kahve Dünyası	Iyaş Park, Ertokuş Cd. No:3, Isparta	3054465	3778213	2	9
+Kahve Dunyasi	Bedir Mah. No:2 Konya Kentplaza Alışveriş ve Yaşam Merkezi, Ataseven, Selçuklu	3249441	3790479	2	9
+Kahve Dünyası	Doğruer Sk. No:1A, Tepebaşı	3049763	3978436	2	9
+Kahve Dunyasi	Akkent Mah. Bağımsız Bölüm Eskişehir Yolu 1. Km., Sera Kütahya	2999515	3943553	2	9
+Kahve Dünyası	Güvenevler Mah. Mareşal Fevzi Çakmak Bulvarı, 2096 sk No:2, Afyonkarahisar	3055457	3875460	2	9
+Kahve Dünyası	M1 Merkez Adana AVM, 87071. Sk. No:5, Seyhan	3524440	3701772	2	9
+Kahve Dunyasi	Ziyapaşa Blv. No:37A, Seyhan	3532109	3699807	2	9
+Kahve Dünyası	Hacı Sabancı Blv. No:28, Yüreğir	3533967	3699075	2	9
+Kahve Dünyası	Dumlupınar Blv. No:6, Yenimahalle	3280894	3991303	2	9
+Kahve Dünyası	Mevlana Blv. No:2/A Kat :3 No:1 Kapı No: z-056, Ankara	3283210	3995089	2	9
+Kahve Dünyası	GF, Hunat mah. Sivas cad, nolu işyeri 24/1 Blok L06, Melikgazi	3549788	3872294	2	9
+Kahve Dünyası	428. Cadde No:41, Çankaya	3286989	3987591	2	9
+Kahve Dünyası	23. Caddesi No:32, Adalar	2912602	4087307	2	9
+Kahve Dünyası	Ankara Cd. No:147/6, Kartal	2920623	4088473	2	9
+Kahve Dünyası	Osmaniye Mah. Altay Cad, AVM No:2, İnegöl	2951071	4008509	2	9
+Kahve Dunyasi	Uğur Mumcu Cd. No:71, Çankaya	3287713	3989418	2	9
+Kahve Dünyası	735. Sk. A Blok, Dilovası	2951926	4077361	2	9
+Kahve Dünyası	Tatlıkuyu mah. Güney yan yol cad. no:310-304 Gebze, Gebze Center AVM	2944205	4079564	2	9
+Kahve Dunyasi	Bağdat Cad. No:462A, Kadıköy	2908705	4095705	2	9
+Kahve Dünyası	Bağdat Cad. No:413, Kadıköy	2908010	4096064	2	9
+Kahve Dünyası	Buket Sk. No:14, Kadıköy	2909157	4096928	2	9
+Kahve Dünyası	Şemsettin Günaltay Cd. No:18/1 D:2, Kadıköy	2909501	4095940	2	9
+Kahve Dünyası	Siteler Yolu No:1, Maltepe	2912287	4095272	2	9
+Kahve Dünyası	Alemdağ Cd No:169, Ümraniye	2910549	4102531	2	9
+Kahve Dünyası	İstiklal Caddesi 2B, Ataşehir	2908537	4098832	2	9
+Kahve Dünyası	Ataşehir Blv	2912139	4099387	2	9
+Kahve Dunyasi	Tugay Yolu Cd. No:71, Maltepe	2916695	4091916	2	9
+Kahve Dunyası	Begonya Sk, Ataşehir	2909967	4099733	2	9
+Kahve Dünyası	Halk Cd. No:8, Ataşehir	2910038	4098591	2	9
+Kahve Dünyası	Sultanbeyli Atlaspark, Fatih Blv. D:67/2	2925569	4096922	2	9
+Kahve Dünyası	Sakarya Cd No:324 Z 25, Erenler	3041395	4074634	2	9
+Kahve Dünyası	İzmit Sanayi Mah. Ömer Türkçakal Bulvarı Eski Gölcük Yolu, B 403	2994552	4075331	2	9
+Kahve Dünyası	Kerebi Gazi 1. Sk. No:7, Çorum	3494855	4054500	2	9
+Kahve Dünyası	Karabaş Mah. Şehabettin Bilgisu Cad. Cabesoy Sok. No:16 Merkez, İzmit	2993231	4076289	2	9
+Kahve Dünyası	Eski Kazım Paşa Cd No:14 Zemin Kat, Serdivan	3038048	4077552	2	9
+Kahve Dunyasi	Akasyalar Cad. No:8 Yahyakaptan, Arastapark AVM, İzmit	2997649	4076665	2	9
+Kahve Dünyası	Alışveriş Merkezi K, Mehmet Akif Ersoy Cd, Serdivan	3036526	4077856	2	9
+Kahve Dünyası	Haydar Aliyev Blv. No:3, Onikişubat	3692354	3757078	2	9
+Kahve Dünyası	İshak Rafet Isıtman Caddesi 23, Şehitkamil	3736133	3706316	2	9
+Kahve Dünyası	İstasyon Cd. No:76, Şehitkamil	3738177	3707007	2	9
+Kahve Dünyası	Çamlıca Cad No:178, Yeşilyurt	3829724	3834925	2	9
+Kahve Dünyası	11 Nisan Fuar Cd. No:42, Eyyübiye	3878106	3715732	2	9
+Kahve Dunyasi	Fabrika Mah. Elazığ Cad. Yeni̇şehi̇r, Diyarbakır Forum AVM	4018372	3795808	2	9
+Kahve Dunyasi	Devlet Sahil Yolu cad. 100. Yıl Parkı Yanı Değirmendere, Forum, Ortahisar	3976056	4099986	2	9
+Kahve Dünyası	Süleyman Felek Caddesi 31, Altınordu	3787675	4098739	2	9
+Kahve Dünyası	Atatürk Cd. No:548, Rize	4053271	4102396	2	9
+Kahve Dünyası	Somunoğlu Cd. No:83/33, Yakutiye	4125038	3991142	2	9
+Simitci Dünyasi	Erzincan Cd. No:8, Pendik	2926297	4087765	2	9
+Ayyıldız Dünyası	45. Sokak 2A, Muratpaşa	3070175	3688912		9
+Balik Dunyasi	Baruthane Cd. No:104, Şişli	2897998	4105277		9
+Dünyagöz Beylikdüzü	Kaya Millenium, Şimşek Sokak 2, Büyükçekmece	2862773	4101898	6	9
+Fitçi Dünyası	Elmalıçeşme Sokak 46A, Kadıköy	2902981	4099271	1	9
+Dünyagöz Hospital	Atatürk Blv. No:2, İzmit	2994307	4076551		9
+Yemek Dünyası	24 Ağustos Blv No:49, Akşehir	3141453	3835899	1	9
+Çorba Dünyası	İstasyon Cd. No:28 D:B, Pendik	2928100	4085944	1	9
+Dünyagöz Adana	Atatürk Cad. No:37, Seyhan	3532417	3699421	6	9
+Pastacılık Dünyası	Bağdat Cd. No:365, Yenimahalle	3275428	3996341	33	9
+Dünyagöz Pendik	Ortanca Cd. No:79, Pendik	2923629	4087881	33	9
+Kahve Dunyasi Algotur	Boğaçay Cd. No:22/1, Konyaaltı	3061700	3685151	2	9
+Kahve Dünyası Algötür	Yeni İzmir Cd, Altıeylül	2789316	3961349	2	9
+Kahve Dunyasi Algotur	Meşrutiyet Cd. No: 64, Beyoğlu	2897289	4102941	2	9
+Kahve Dünyası Algötür	Büyükdere Cd. No: 146, Beşiktaş	2901459	4107658	2	9
+Kahve Dunyasi Algötur	Adnan Menderes Blv No:10, Şahinbey	3731985	3703349	2	9
+Tavuk Dünyası Konyaaltı	Belediye Cd. No:134, Konyaaltı	3063593	3686302	1	9
+Tavuk Dünyasi Kemer	Merkez Şehit Piyade Er, 2246. Sk. No:7, Kemer	3056142	3660277	1	9
+Dünyagöz Hospital Antalya	Yıldırım Beyazıt Cd. No: 93, Kepez	3069356	3691813	5	9
+Neşe ve Çocuk Dünyası	Güzeloba Mah Yaşar Sobutay Bulvarı Ahievran Sitesi No:97/F-1, Muratpaşa	3083838	3686098	10	9
+Çiçek Dünyası Mezitli	msg gündagar apt, 52007. Sk. zemin kat no:25, Mezitli	3452793	3674888	33	9
+Mavi Dünya Anaokulu	63. Sk. No:60, Buca	2718298	3837994	10	4
+Dünyagöz İzmir Hastanesi	Ali Çetinkaya Blv No:79, Konak	2714872	3843328	6	9
+Dünyagöz Ataköy Hastanesi	Rauf Orbay Cd. No:8, Bakırköy	2887276	4097409	5	9
+Dünyagöz Bursa Hastanesi	Emir Abdulkadir Caddesi 58, Osmangazi	2903517	4020064	6	9
+Tavuk Dünyası Torium	66. Sk. No:50 D:1, Esenyurt	2868768	4100331	1	4
+Dünyagöz Optik Çorlu	Umurbey Sk. Gümüş Apt No:2/1, Çorlu	2781647	4115632	6	9
+Orion Tavuk Dünyası	Salih Omurtak Caddesi 11, Çorlu	2783415	4115002	1	9
+Dunyagoz Hospital - Bagcilar	Hoca Ahmet Yesevi Cd. No: 13, Bağcılar	2885358	4103337	5	9
+Kahve Dünyası Fabrika	Aksu Cd. No:3, Bakırköy	2888428	4098290	2	9
+Kahve Dünyası Fabrika	Mithatpaşa Mahallesi, Selanik Bulvarı & İstanbul Cad. No:11, Eyüpsultan	2892018	4114822	2	9
+Tavuk Dünyası Nautilus	Meydan Cd. No:1, Kadıköy	2903223	4099979	1	9
+Dünyagöz Etiler Hastanesi	Yanarsu Sokak 2/1, Beşiktaş	2903708	4108232	5	9
+Dünyagöz Sincan Hastanesi	24. Sokak 23, Sincan	3258527	3995990		9
+Kahve Dunyasi Algötu	5352. Cad. No:1/F Bağımsız Bölüm, No:73, Etimesgut	3264292	3998960	2	9
+Orta Dunya Cafe	Hatay Sk. No:15 D:B, Çankaya	3285854	3991804	2	9
+Tavuk Dünyası Pendik	Erol Kaya Cd No:136 D:1, Pendik	2923615	4087696	1	9
+Dünyagöz Pendik Hastanesi	Ortanca Caddesi 79, Pendik	2923628	4087882	5	9
+Tavuk Dünyası Hılltown	Aydınevler Mahallesi Hilltown Avm İçi Yolu No:28, İstanbul	2912147	4095256	1	9
+Kahve Dünyası Atapark	Fevzi Çakmak Cd. No:26, Ataşehir	2914335	4099031	2	9
+Antep Tatlı Dünyası	Fatih Sultan Mehmet Cd. No:9-A, Beykoz	2908798	4109335	33	9
+Tavuk Dünyası Atlaspark	Abdurrahmangazi Mahallesi Fatih Bulvari No:67, İstanbul	2925560	4096970	1	9
+Dünyagöz Sultanbeyli Hastanesi	Fatih Bulvarı 41, Sultanbeyli	2925287	4096854		9
+Dünyagöz Sakarya Hastanesi	Mehmet Akif Ersoy Caddesi 7A, Serdivan	3036383	4077318	5	9
+Safranbolu TAVUK Dünyası	Adnan Menderes Bulvarı 10, Safranbolu	3268164	4124830	1	9
+Dünyagöz Samsun Hastanesi	Dr. Kamil Caddesi 6, İlkadım	3633811	4128702	6	9
+Sürmene Kahvaltı Dünyası	Çarşı Mahallesi, Trabzon Rize Yolu, 61600 Sürmene/Trabzon	4011678	4091356	1	9
+Tavuk Dünyası Erasta Edirne	Abdurrahman Mahallesi Talat Paşa Caddesi No:59, Edirne	2657057	4166574	1	9
+Beyaz Dünya İş Merkezi	Fener Caddesi 14, Muratpaşa	3076138	3685109	19	9
+Dünya Özel Eğitim Merkezi	Gazeteci Rauf Lütfü Aksungur Sokak 28, Karşıyaka	2712272	3845673	10	9
+Tavuk Dünyası Bursa Özdilek	Alaaddinbey Mahallesi 643. Sokak No:307, Bursa	2891796	4021291	1	9
+Tavuk Dünyası Bursa Korupark	Emek Adnan Menderes Mahallesi Sanayi Caddesi No:2, Bursa	2895850	4025068	33	9
+Kahve Dunyasi - Korupark AVM	Korupark 9 Km, Osmangazi	2895878	4025048	2	9
+Tavuk Dunyası Tekira Tekirdag	Aydoğdu Mahallesi Ulubey Sokak No:186, Süleymanpaşa	2750363	4097779	1	9
+Pet Dünyası Veteriner Kliniği	Cumhuriyet Caddesi 46, Avcılar	2871737	4097499	33	9
+Tavuk Dünyası Akbatı Avym	Koza Mahallesi 1654. Sokak No:6, İstanbul	2866780	4105640	1	9
+İstanbul Dünya Ticaret Merkezi	Atatürk Havalimanı 10, Bakırköy	2883067	4098562		9
+Tavuk Dünyası Armoni Park	Tevfik Bey Mahallesi Halkalı Caddesi No:130, İstanbul	2879680	4100700	1	9
+Tavuk Dünyası 212 Avm	Mahmutbey Mahallesi Taşocağı Yolu Caddesi No:5, İstanbul	2881100	4104780	1	9
+Sırtköy Yaşar Et Dünyası	Yeşilsırt mahallesi girişi, Muratlı	2748390	4112504	1	9
+Tavuk Dünyası Olivium Avm	Beştelsiz Mahallesi Profesör Doktor Muammer Aksoy Caddesi No:30, İstanbul	2890965	4099480	1	9
+Tavuk Dünyası Altıyol Kadıköy	Osmanağa Mahallesi Çilek Sokak No:21, İstanbul	2903050	4099040	1	9
+Kahve Dünyası Algötu Sirkeci	Ankara Cd. No:42A, Fatih	2897531	4101433	2	9
+Tavuk Dünyası Üsküdar Meydan	Molla Eşref Sk. No:17/3, Üsküdar	2901612	4102537		9
+Kahve Dünyası-Merter Migros	General Ali Rıza Gürcan Cd, Zeytinburnu	2889420	4100630	2	9
+Samanyolu Çorba Dünyası 1977	Eski Edirne Asf. No:4, 34245, Gaziosmanpaşa	2891036	4105445	1	9
+Tavuk Dünyası Axis Bayrampaşa	Merkez Mahallesi Axis AVM No:6, İstanbul	2898280	4108620	1	9
+Kahve Dünyası Algötür - Fulya	Hakkı Yeten Cd. No: 16, Beşiktaş	2899902	4105535	2	9
+Tavuk Dünyası Özdilek Avm	Büyükdere Cd. No:181, Şişli	2901205	4107759	1	9
+Kahve Dünyası Algötür Yeniköy	Köybaşı Cd. No:170A, Sarıyer	2906333	4111701	2	9
+Tavuk Dünyası Denizli Forum	Doğan Demircioğlu Cd. No: 2 D:13, Pamukkale	2909081	3775397	1	9
+Tavuk Dünyası Isparta Iyas	Fatih Mahallesi 156. Caddesi No:3, Isparta	3054520	3778280	1	9
+Uyar Jant Kapak Dünyası	Çambalı Sk. No:52, Selçuklu	3250405	3790088	28	9
+Afyon Masal Dunyası Parkı	Masal Parki, Afyonkarahisar	3052972	3878299	32	9
+Tavuk Dünyası Adana Cadde	Mahfesığmaz Mahallesi Turgut Özal Bulvari No:49, Adana	3531491	3703944	33	9
+Dünyagöz Ankara Tunus Hastanesi	Tunus Caddesi 28, Çankaya	3285707	3991045	5	9
+Tavuk Dünyası Yalova Cadde	Gazi Paşa Cd. No:34/5, Yalova	2926725	4065804	1	9
+Tavuk Dünyası Darıca Cadde	İstasyon Cd. No:494, Darıca	2940698	4077976	1	9
+Tavuk Dünyası İnegöl Avm	Osmaniye Mahallesi Bursa Eskişehir Yolu No:2	2951070	4008650	1	9
+Karamursel Masal Dunyam Kres	Mehmet Tören Sk. No:7, Karamürsel	2958965	4068273	10	9
+Değirmendere Dünya Veteriner Kliniği	Kemal İnce Sk. No:6, Gölcük	2978499	4072110	33	9
+Tavuk Dünyası Gebze Cadde	Hacıhalil Mahallesi Adliye Caddesi No:3A, Kocaeli	2943270	4079580	1	9
+Cam Dunyasi cam dunyasi	No:, Ay Çk. No:1, Beykoz	2909227	4109544	33	4
+Tavuk Dünyası Rings Avm	Veysel Karani Mahallesi Çolakoğlu Sokak No:1, İstanbul	2924029	4097406	1	9
+Tavuk Dünyası Düzce Cadde	659. Bulvarı, Düzce	3115416	4083940	1	9
+Tavuk Dünyası Rize Cadde	Osman Karavin Cd No:1B, Rize	4051813	4102600	1	9
+Atlantis Oyun Dünyası & Cafe	106. Sokak 3A, Iğdır	4403898	3992321	32	9
+Tavuk Dünyasi Burda 17 Canakkale	Atatürk Cd. no:207, Çanakkale	2641207	4012336	1	9
+Tavuk Dünyası Agora İzmir Avm	İzmir-Çeşme Otoyolu No:1446, Balçova	2705277	3839489	1	9
+Tavuk Dünyası Bursa Marka Avm	Mihraplı Cd. 6/A, Nilüfer	2899651	4020657	1	9
+Tavuk Dünyası Aqua Florya Avym	Şenlikköy Mahallesi Aqua Florya No:93, İstanbul	2879710	4096619		9
+Kahve Dunyasi - Nisantasi Akkavak Magazasi	Akkavak Sok. No:30, Şişli	2899254	4105186	2	9
+LSV Dükkan ve Akıllı Çocuk Dünyası	Filistin Caddesi 45, Çankaya	3287273	3989698	33	9
+Tavuk Dünyası Konya Kentplaza Avm	Bedir Mahallesi Ziya Ülhak Caddesi No:2, Konya	3249480	3790580	1	9
+Kahve Dünyası Algötür - Osmangazi Üniversitesi	Büyükdere mah. Prof. Nabi Avcı Bulvarı, Osmangazi Ünv. Merkez Çarşı, Odunpazarı	3048112	3975179	2	9
+Halimbey Restoran -Cumhuriyet Lezzet Dünyası	1202/1. Cadde 107/a, Yenimahalle	3270055	3995761	1	9
+Kahve Dünyası Turgut Özal Restoran	Turgut Özal Blv. No: 102, Çukurova	3529818	3704842	2	9
+Tavuk Dunyasi Ankara 7. Cadde	Aşkabat Cd. No:58, Çankaya	3282707	3991952	1	9
+Kahve Dünyası-Ankara 7. Cadde	Aşkabat Cd. No:64 D:B, Çankaya	3282753	3991903	2	9
+Tavuk Dünyası A Cıty Ankara	Macun Mahallesi Fatih Sultan Mehmet Bulvari No:224/A, Ankara	3276230	3994580	1	9
+Tavuk Dünyası Kayseri Park Avm	Mustafa Kemal Paşa Blv. No:24, Melikgazi	3551732	3872657	1	9
+Özçelik Cağ Döner & Et Dünyası	Cumalıkızık Cd. No:43, Yıldırım	2917619	4019569	1	9
+Tavuk Dünyası Meydan Ümraniye Avm	Fatih Sultan Mehmet Mahallesi Balkan Caddesi No:62, İstanbul	2912610	4102420	2	9
+Tavuk Dünyası Ankara Optımum Avm	Etiler Mahallesi Ayaş Ankara Yolu Bulvari No:93	3263180	3996560	33	9
+Tavuk Dünyası Samsun Piazza Avm	Yenimahalle Mahallesi Ulus Caddesi No:52, Samsun	3635289	4127713	1	9
+Tavuk Dünyası 60 Tokat Novada	Yeşilırmak Mahallesi Sıtkı Ulaşoğlu 2. Sokak No:3, Tokat	3655246	4033054	1	9
+Tavuk Dünyası Sivas İstasyon Cadde	İnönü Blv. No:28, Sivas	3701156	3974632	1	9
+Tavuk Dünyası 02 Adıyaman Park	Yeni Sanayi Mahallesi 2890. Sokak No:161, Adıyaman	3823859	3775020	1	9
+Tavuk Dünyası Alanya Cadde 2 Mahmutlar	Mahmutlar Mahallesi Menderes Bulvari No:11/A, Antalya	3209658	3648885	1	9
+Tavuk Dünyası Mavi Bahçe Avm İzmir	Mavişehir Mahallesi 2040/3. Sokak No:B/319, İzmir	2707470	3847470	1	9
+Tavuk Dünyası İzmir Bornova / Forum Avm	Kazımdirik Mahallesi Sanayi Caddesi No:75, İzmir	2721050	3845000		9
+Tavuk Dünyası Bodrum Neyzen Tevfik Cadde	Neyzen Tevfik Cd. No:28, Bodrum	2742906	3703577	1	9
+Tavuk Dünyası Viaport Marina Tuzla Avm	Cami Mh. Şehitler Cd, Balıkçılar Sk. No:20 D:108, Tuzla	2931674	4081666	1	9
+Tavuk Dünyası	Merkez Mahallesi Alpaslan Türkeş Bulvarı No:541/40 Kat:3, MERSİN	3430857	3660484	3	9
+Tavuk Dünyası	Bahçelerarası Mahallesi Deniz Feneri Sokak No:3, İzmir	2706718	3839827	1	9
+Tavuk Dünyası	6522. Sk. No:3, Karşıyaka	2707247	3847810	1	4
+Tavuk Dünyası	Şehitler Mahallesi Park Caddesi No:63, Manisa	2812495	3848383	1	9
+Tavuk Dünyası	Şirinevler Mahallesi Meriç Sokak No:8B, İstanbul	2884483	4099238	1	9
+Tavuk Dünyası	Uğur Mumcu Mahallesi Eski Edirne Asfaltı Caddesi No:594B, İstanbul	2886322	4109819	33	9
+Tavuk Dünyası	Göktürk Mahallesi Belediye Caddesi No:26, İstanbul	2888546	4117983	1	9
+Tavuk Dünyası	Yayla Mahallesi 118. Caddesi No:, Isparta	3055092	3776482	1	9
+Tavuk Dünyası	Dörtyol Mahallesi Turgut Özal Caddesi No:40, Afyonkarahisar	3045788	3879153	1	9
+Tavuk Dünyası	Postane Mahallesi Cumhuriyet Caddesi No:15, İstanbul	2930065	4081660	1	9
+Tavuk Dünyası	Dedepaşa Caddesi 19, Pendik	2932344	4093827	1	9
+Tavuk Dünyası	Kemalpaşa Mahallesi Üniversite Caddesi No:31B, Sakarya	3035213	4074820	1	9
+Tavuk Dünyası	Çevre Sk. No:178, Yeşilyurt	3829686	3834899	1	9
+Tavuk Dünyası	Atatürk Blv No:33, Haliliye	3879469	3716357	1	9
+Simit Dünyası	İbrahim Gökçen Blv. No:36, Şehzadeler	2742763	3861370	33	9
+Simit Dünyası	Cumhuriyet Cd, Bandırma	2797111	4035509	33	9
+Kahve Dünyası	Atatürk Cd. 17 Burda AVM No:207, Çanakkale	2641057	4012402	2	9
+Kahve Dünyası	Marmaris Marina Gönlücek Yolu	2827805	3685374	2	9
+Kahve Dünyası	Dumlupınar Blv. No:49, Kepez	3066465	3690754	2	9
+Kahve Dünyası	Akçay Cd. No:103, Gaziemir	2713507	3833799	2	9
+Kahve Dünyası	Müze Blv. Forum Alışveriş Merkezi F Blok 05/06 İşyeri, Efeler	2786092	3784590	2	9
+Kahve Dünyası	Yaylada AVM İçi Yolu, Karesi	2790603	3965714	2	9
+Kahve Dünyası	İstasyon Cd. No:153, Lüleburgaz	2734852	4138567	2	9
+Kahve Dünyası	Muhittin Mah. Bağlar İçi Sok. A Blok Apt. No:25 / A Çorlu / Tekirdağ	2780861	4115223	2	9
+Kahve Dünyası	Mehmet Akif Ersoy Cd, Başakşehir	2878757	4110663	2	9
+Kahve Dünyası	Mühürdar Cd. No: 4, Kadıköy	2902491	4099088	2	9
+Kahve Dünyası	Acıbadem Mah. Acıbadem Cad. No:168/A, İSTANBUL	2905074	4100883	2	9
+Kahve Dünyası	Eski Edirne Asf. No:408, Gaziosmanpaşa	2887796	4108073	2	9
+Kahve Dünyası	Sütlüce Mah. İstanbul Ticaret Üniversitesi İmrahor Cad. No:9	2895108	4105784	2	9
+Kahve Dünyası	Yeşilpınar Mah. Şehit Metin Kaya Sok, Eyüpsultan	2892387	4107122	2	9
+Kahve Dunyasi	Vardar Blv. Cevahir Avm no:5-11, Eyüpsultan	2894530	4107615	2	9
+Kahve Dunyasi	Şair Nedim Cd. No:13 D:15, Beşiktaş	2900255	4104251	2	9
+Kahve Dünyası	Azerbaycan Cd. No:3, Sarıyer	2898780	4110698	2	9
+Kahve Dunyasi	No:3 Espark AVM, Eski Bağlar Mah, Fabrika Sokak, Tepebaşı	3051040	3978259	2	9
+kahve dunyasi	O-5, Gemlik	2914032	4039051	2	4
+Kahve Dunyasi	Balkan Cd. No:62, Ümraniye	2912638	4102443	2	9
+Kahve Dünyası	Outlet AVM, Ayaş Ankara Yolu Blv. Z38, Etimesgut	3263250	3996568	2	9
+Kahve Dünyası	İskele Evleri, Cumhuriyet Mah. Adnan Menderes Bulvarı, Ömürevleri, 6., Atakum	3626217	4134183	2	9
+Kahve Dünyası	19 Mayıs Bulvarı, Bulvar Samsun Alışveriş Merkezi, No:17 Mağaza G29-A, İlkadım	3633402	4128885	2	9
+Kahve Dünyası	İskenderpaşa Cad. Atatürk Alanı, Trabzon	3973162	4100527	2	9
+Et Dünyası	Gündoğumu Cd. no:7, Üsküdar	2901639	4102121	1	9
+Kebap Dünyası	501. Sk. No: 12/1, Merkezefendi	2908388	3778194	1	4
+Simitçi Dünyası	Karanfil Sk. No:28, Çankaya	3285523	3991768	2	9
+Dünya Döner	Abdi İpekçi Cd. 90a, Muratpaşa	3070223	3689325	3	9
+İPEK Dünyasi	Alaiye Caddesi 46E, Alanya	3200556	3655112	33	9
+Tantuni Dünyası	216. Cd. No:17, Şahinbey	3732168	3703281	1	4
+Bilgisayar Dünyası	Kurtuluş Cd. No:27/A, Didim	2726853	3737669	33	9
+Dünya Kırtasiye	Köşk Cd. 68 A, Melikgazi	3551474	3871999	33	9
+Dünyam Mobilya	Fevzi Paşa Cd. No:76 D:1C, Aliağa	2697412	3879929	33	9
+Dünyagöz Optik	Tebliğ Sk. No:4B/1, Selçuklu	3248461	3789895	33	9
+dondurma dünyası	75. Yıl Cd, Niğde	3464584	3796196	33	9
+Reklam Dünyası	1525. Sokak 11, Şehzadeler	2743835	3862468		9
+Ankastre Dünyası	Mahallesi, Yeşillik Cd. Yanyolu No:231 D:5, Karabağlar	2713500	3838593	33	9
+Dünyagöz Suadiye	Kazım Özalp Sk. No: 25/A, Kadıköy	2907505	4096115	6	9
+Trileçe Dünyası	84. Sk. No:6/1, Beylikdüzü	2867262	4099136	33	4
+Saat Dünyası	Belediye Karşısı, Arif Küçük Ayman Plaza, Salih Omurtak Cd, Çorlu	2780149	4116043	33	9
+Dünyagöz Hospital	Shıbuya Sok. No: 7, Üsküdar	2903858	4102202	5	9
+Dünyagöz Hospital	Sıvalı Sk No:1, Selçuklu	3248506	3789851	33	9
+Dünyagöz Hospital	Sani Konukoğlu Blv. No: 86, Şehitkamil	3736676	3707881	33	9
+Drone Dünyası	Perpa Ticaret Merkezi, Yüzer Havuz Sokak 1, Şişli	2897032	4105997		9
+Dünya Tatlısı	Çiçek Cd. No:52, Yıldırım	2908839	4017253	33	9
+Dünya Tatlısı	Bengisu, Vatan Cd. No: 100/B, Ortahisar	3969117	4097654	33	9
+Eşarp Dünyası	Kebapçılar Sk. No: 39, Karatay	3249981	3786981	33	9
+Pil Dünyası	Leyla Atakan Cd. No:32/A, İzmit	2993495	4076644	33	9
+Dünya Köfte	Afyon Ankara Yol, İscehisar	3074482	3884480	1	9
+Dünya Burger	Yılmaz Büyükerşen Blv No:84/D, Tepebaşı	3051026	3978527	3	9
+Dünyam Hastanesi	Kenarcık Sokak 10, Kocasinan	3548038	3872284	5	9
+Vize Dünyası	Cinnah Cd. No : 31 A D:14, Çankaya	3285765	3989571		9
+Mangal dunyasi	Başıbüyük Yolu Cd No:54, Maltepe	2914038	4096772	1	9
+By Optik Dünyası	DİCLEKENT MH KAYAPINAR CADDESİ RAMAN SİTESİ D BLOK	4017628	3794643	33	9
+Tavuk Dünyası Çeşme	16 Eylül Mahallesi 3003. Sokak No:5, İzmir	2630615	3832626	1	9
+Sevi Çiçek Dünyası	Ahihızır Sk. no:13, Bayramiç	2661439	3980899	33	9
+Altınoluk Kahve Dünyam	İskele Mh.Barbaros Cd, Kordon boyu, Edremit	2674489	3956698	2	9
+Cunda Meze Dünyası	Ayvalık	2665935	3933124	1	4
+Kahve Dünyası Algötür	Gümrük Küme Evler 8, İpsala	2632731	4093424	2	9
+Kahve Dünyası Algötür	Art Next İstanbul Gallery, Eski Büyükdere Caddesi 26, Sarıyer	2901963	4110854	2	9
+Edirne Pasta Dünyası	1. Murat mahallesi Zübeyde Hanım Caddesi büyükkara apt. Zemizn kat, Edirne	2657743	4166743	33	9
+Fethiye Mobilya Dünyasi	Atatürk Blv. No:62, Fethiye	2916293	3663669	33	9
+Kahve altı dünyası	Atatürk Cd. no:63, Mersin	3409301	3645774	1	9
+İstanbul Simit Dünyası	Mithatpaşa Cd. No:11, Narlıdere	2702732	3839256	33	9
+Gsm Dünyası Söke	Saraçlar Cd. no:16, Söke	2740462	3775147	33	9
+Mutlu Çocuk Dünyası	1286. Sk. No:15, Menemen	2708106	3860120	2	4
+Kahve Dünyam Burhaniye	Mithat Paşa Cd. No:2, Burhaniye	2697932	3950189	2	9
+Dünya Döner Bodrum	Cevat Şakir Cd. No:13, Bodrum	2743168	3703530	3	9
+Lokmalate Tatlı Dünyası	Neyzen Tevfik Cd. No:66, Bodrum	2742672	3703644	1	9
+Görükle Simit Dünyası	Atatürk Caddesi, Şaypa Market Yanı 69/2, Nilüfer	2884541	4022725	33	9
+Balık Dünyası Muğla	Hasan Ali Yücel Cd. No:18, Menteşe	2836424	3721095	1	9
+Tavuk Dünyası Downtown	İstiklal Mahallesi Yunuseli Bulvari No:13/1, Bursa	2901291	4022139	1	9
+Bi Dünya Meyhane	Perlavista Avm, Alemdağ Caddesi 2, Beylikdüzü	2862691	4101552	1	9
+Kahve Dünyası Ispartakule	Tahtakale Mahallesi Ispartakule Bulvarı No: 2J, 2K, 2R (Isparta Kule, Avcılar	2871123	4105947	2	9
+Tavuk Dünyasi Bagcilar	897. Sk No:17, Bağcılar	2885529	4103541	1	4
+Sersem Uyku Dünyası	Barbaros Cad. NO:32/C, Çerkezköy	2799407	4128782	33	9
+Tavuk Dünyası Historia	İskenderpaşa Mahallesi Adnan Menderes Bulvari No:2, İstanbul	2894510	4101423	1	9
+Ustam Kebap Dünyası	Cerrahpaşa Cd. No:65c, Fatih	2894407	4100769	1	9
+Yeni Dünya Vakfı	Tülbentçi Muhittin Sokak 7, Eyüpsultan	2893203	4104768		9
+Tavuk Dünyası Vialand	Şht. Metin Kaya Sk. No:11, Eyüpsultan	2892281	4107387	1	9
+Isparta Simitçi Dünyası	Atatürk Blv. 40/1, Isparta	3056062	3777476	33	9
+Konya Çiçek Dünyası	Türkerler Sokak 18B, Selçuklu	3250351	3795253	33	9
+Türk Dünyası Vakfı	Şeyh Şemsettin Sokak No:10, Odunpazarı	3052664	3976339		9
+Meşale Lezzet Dünyası	Osmanlı Cd. osmanlı iş merkezi D:36/H, Selçuklu	3252329	3800950	1	9
+Polatlı Çorba Dünyası	Bağlıca Blv. No:31/C, Etimesgut	3265321	3989682	3	9
+Cumhuriyet Lezzet Dünyası	1464. Cad. No:54, Etimesgut	3261176	3995075	1	9
+Cumhuriyet Lezzet Dunyasi	İstanbul Yolu 30. Km No:216/ABC, Kahramankazan	3261606	4008410	1	9
+Cumhuriyet Lezzet Dünyası	2416. Cd. No:68 D:B, Yenimahalle	3268866	3998140	1	4
+Dünya Çocuk Üniversitesi	Topçu, Ahi Mesut Blv No:96, 06794, Etimesgut	3262035	3994206	10	9
+Kahve Dunyasi Algötu	Yenidoğan Mh. Atatürk Bulvarı, Öztoprak Nefes Sitesi No: 7/C-D, Talas	3554047	3869563	2	9
+Tavuk Dünyası Ankamall	Gazi Mahallesi 77. Sokak No:2/220, Ankara	3283060	3995060	33	9
+Gürsu Simitçi Dünyası	Şht. Cüneyt Yıldız Cd. no:102/A, Gürsu	2918728	4021354	2	9
+Özel Dünya Polikliniği	Üsküdar Cd. No:112, Kartal	2917089	4089819	5	9
+Kitap Dünyası Kartal	Et ve Balık Kurumu, Spor Caddesi 10A, Kartal	2919063	4089083	33	9
+Hava Dünyası Kompresör	Yakacık Cd. 95/B, Kartal	2920094	4089738		9
+Dünyagöz Ataşehir Hastanesi	Işıklar Caddesi 23, Ataşehir	2911159	4098436		9
+Taşdelen Tantuni Dünyası	Sultançiftliği Mah, Özveri Sk. No:1 A1-1, Çekmeköy	2922842	4103018	1	9
+Akyazı Silah Dünyası	Ada Caddesi 229, Akyazı	3062367	4067829	33	9
+Çorba Dünyası Eryaman	Malazgirt 1071. Cd. No:49, Etimesgut	3265505	3998553	1	9
+Sungurlu Kebap-Dünyası	Sunguroğlu Mah, Sungurlu	3437476	4016246	1	9
+Tavuk Dünyası Sungurlu	Örnekevler Mahallesi Ankara Samsun Caddesi No:19300, Çorum	3436390	4015820	1	9
+Çorum simitci dünyası	Gazi Cd. 58 C, Çorum	3495951	4055177	1	9
+Çikolart Çikolata Dünyası	M.K.P. Caddesi, Arasta Sk. 2/C, Amasya	3583203	4065065		9
+Kerpe Dünya Güzeli	Kandıra	3019578	4115813	4	4

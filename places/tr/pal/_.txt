@@ -1,0 +1,401 @@
+#3_58_80 3_53_80 3_56_75 3_52_76 3_58_82 3_56_73 3_53_77 3_55_80 3_68_72 3_58_81 3_54_80 3_61_74 3_82_74 3_61_73 3_68_76 3_54_74 3_60_81 3_77_74 3_54_76 3_60_72 3_53_78 3_53_76 3_66_72 3_57_81 3_74_73 3_55_75 3_64_83 3_55_82 3_60_79 3_64_73 3_70_74 3_81_74 3_52_79 3_52_80 3_51_80 3_53_79 3_52_81 3_53_81 3_53_83 3_53_82 3_72_72 3_61_79 3_74_74 3_54_82 3_65_79 3_54_77 3_55_76 3_57_82 3_79_81 3_54_75 3_55_73 3_54_73 3_57_73 3_59_72 3_58_73 3_58_72 3_62_73 3_59_81 3_73_82 3_63_73 3_76_75 3_65_72 3_73_80 3_67_72 3_66_73 3_68_73 3_81_82 3_55_79 3_65_80 3_69_73 3_64_72 3_56_76 3_58_78 3_58_75 3_64_75 3_70_73 3_59_82 3_82_79 3_66_79 3_68_75 3_83_81 3_54_79 3_54_78 3_54_81 3_69_74 3_55_74 3_56_82 3_55_77 3_55_78 3_56_74 3_57_76 3_57_77 3_57_78 3_56_80 3_56_77 3_57_80 3_55_81 3_86_76 3_56_79 3_57_75 3_61_75 3_84_76 3_82_77 3_72_82 3_62_81 3_54_83 3_55_83 3_56_83 3_61_81 3_72_73 3_60_74 3_62_75 3_63_74 3_65_74 3_60_75 3_65_75 3_62_78 3_58_77 3_60_76 3_58_79 3_59_78 3_63_76 3_60_78 3_61_77 3_66_74 3_69_75 3_66_75 3_67_76 3_69_77 3_73_81 3_70_77 3_71_77 3_70_76 3_71_74 3_79_82 3_78_80 3_68_78 3_66_78 3_70_78 3_71_78 3_70_79 3_59_80 3_61_80 3_60_80 3_63_81 3_67_81 3_71_81 3_60_82 3_61_82 3_62_82 3_63_82 3_65_82 3_65_81 3_64_81 3_71_72 3_69_81 3_72_74 3_73_75 3_73_74 3_74_79 3_70_81 3_75_74 3_76_73 3_76_76 3_77_75 3_70_84 3_78_77 3_78_74 3_78_75 3_80_75 3_80_77 3_79_77 3_82_75 3_75_79 3_75_81 3_76_81 3_67_83 3_69_83 3_70_83 3_69_82 3_81_77 3_77_81 3_78_81 3_78_79 3_77_82 3_78_82 3_75_82 3_80_81 3_82_81 3_81_80 3_82_82 3_83_77 3_83_75 3_84_75 3_84_74 3_88_79 3_86_77 3_85_81 3_86_81 3_83_82
+Palettopizzaburger	İskele Caddesi 44, Urla	2676969	3836455	1	9
+Palukçu	Büyük Saray Meydanı Cd. No:13, Fatih	2893006	4101602	1	9
+Cafe Palmiye	Susanoğlu tatil sitesi altı cafe palmiye, Silifke	3408131	3641556	2	9
+Pink Palace	Nr:25 Hisarönü, Ölüdeniz Cd, Fethiye	2913973	3656668	4	9
+La Paloma Hotel	Kılınçarslan, Tabakhane Sk, Kaleiçi No:3, Muratpaşa	3070611	3688181	4	9
+Kremlin Palace	Tesisler Cd No:440/1, Aksu	3091379	3685678	4	9
+Haydarpasha Palace	Türkler Mevkii / Alanya / TÜRKİYE	3180989	3659820	4	9
+Palmen Restoran	Kumköy Cd. 83a, Manavgat	3135517	3680536	1	9
+Paloma Oceana	Kumköy Cd, Manavgat	3135908	3680231	4	9
+Paloma Perissia	Kumköy Yolu Bingeşik Mevkii Üzeri, Manavgat	3137499	3678986	4	9
+Palmiye Hotel	No:, Ali Fuat Cebesoy Blv, Şehitkamil	3737524	3707198	4	9
+Palmiye Restaurant	Neyzen Tevfik Cd. No:2, Bodrum	2742987	3703469	1	9
+Palmin Hotel	Kuşadası	2724665	3784007	4	4
+Ephesus Palace	4027. Sk. No:15, Selçuk	2737625	3794599	4	4
+Kivi Palas	yalı sokak No 157/A, Çınarcık	2905735	4064611	4	9
+Pala Kebapci	1029 Sk. 7a, Merkezefendi	2903036	3780109	1	4
+Ustun Palmie	Baruthane Cd. 63/A, Şişli	2898208	4105168	33	9
+Cahide Palazzo	Maslak Mah Taş Yoncası Sok, 1453 Cd. No:1-H, Sarıyer	2901000	4111629		9
+Kartal Palace	Tarlabaşı Blv No: 22, Beyoğlu	2898371	4103761	4	9
+The Last Palace	36. Sk. 12-14/C, Bayrampaşa	2889921	4105060		4
+Urfadan Palace	Anadolu Cd. No:28, Kağıthane	2898164	4109322		9
+Palmiye Botanik	Göksu, Göztepe mahallesi, Bent Cd. No:7/1, Beykoz	2907667	4107869	33	9
+Nish Palace	İbrahim Hakkı Sk. No: 40, Ümraniye	2914839	4100186	4	9
+Palmada Hotel	Kırımlı Sk. No:17, Adapazarı	3040933	4077176	4	9
+Mantıka Palas	mah 601. Sokak, Atakum	3629678	4131802	1	9
+Dedeman Palandöken	Kayak Yolu, Palandöken	4128373	3984911	4	9
+Şehr-i Palas	Ali Ravi Caddesi 40, Palandöken	4127436	3990487	2	9
+Paleni cafe	Trafo Cd. No:15, Hopa	4141781	4138813	2	9
+Palas Alacati Otel	1061. Sk. No:11/1, Çeşme	2637130	3828749	4	4
+Palm Beach Hotel	Yatırım Cd No:19, Ayvacık	2661093	3954646	4	9
+Hotel Ayvalik Palas	Gümrük Meydanı Oteller Aralığı No, D:1, Ayvalık	2669119	3931915	4	9
+Hotel Edirne Palace	Vavlı Camii Sk. No:4, Edirne	2655711	4167451	4	9
+Elit Deniz Palamutbükü	Palamutbükü sok No:92, Datça	2750734	3667371	4	9
+Dalyan Palmiye Resort	Gulpinar Mah, Hüsnü Çavuş Sk. No:2, Ortaca	2864951	3684015	4	9
+Mara Palace Hotel	504. Sokak 8, Fethiye	2911396	3662405	4	9
+Bayındır Palme Hotel	Muratpaşa	3067336	3690041	4	4
+Palm Beach Club	Palm Beach Club, Zeytinkayası, Kömürlük Mevkii, Kaş	2941771	3625795	31	9
+Club Med Palmiye	Tatil Koyu Tekerlektepe Mevkii, Antalya	3055555	3663784	4	9
+Delphin Palace Hotel	Yaşar Sobutay Bulvarı No:352, Aksu	3087578	3685525	4	9
+Titanic Mardan Palace	Kundu Mahallesi Yaşar Sobutay Bulvari No: 450/1, Aksu	3092026	3685884	4	9
+Palmera Beach Hotel	368-1 Sk No:46, Silifke	3390926	3631128	4	4
+Royal Alhambra Palace	Manavgat	3130950	3681710	4	4
+Biga Palas Hotel	İstiklal Cd. No:152, Biga	2724114	4022989	4	9
+Bandırma Palas Hotel	Cumhuriyet Cd. No:10, Bandırma	2796951	4035346	4	9
+Boy Davet Palace	Aşık Veysel Mahallesi, Süleyman Demirel Caddesi Sunflower AVM No:85, Esenyurt	2867502	4105953		9
+White Palace Hotel	Mareşal Fevzi Çakmak 2. Sk. No:21, Bahçelievler	2884759	4099316	4	9
+Mert Wedding Palace	Mahmutbey Cd. No:176 D:1, Bahçelievler	2884148	4100916		9
+Yayla Palas Hotel	Koşu Yolu Ara Sokak 26, Kırklareli	2722113	4174128	4	9
+Palazzo Donizetti Hotel	Meşrutiyet Caddesi 85, Beyoğlu	2897037	4103093	4	9
+Sultan Palace Hotel	Katip Sinan Camii Sok. No:38, Fatih	2897194	4100527	4	9
+Seven Hills Palace	Kennedy Cad. No:40/1, Fatih	2897850	4100267	4	9
+Cape Palace Hotel	Çetinkaya Sk. No:10, Fatih	2898095	4100527	4	9
+Aylin Wedding Palace	Avasköy Yolu Cd. 38/A, Bayrampaşa	2889806	4106077		9
+The Central Palace Taksim	Lamartin Cd. No:18, Beyoğlu	2898493	4103954	4	9
+Vialand Palace Hotel	Yeşilpınar Mahallesi Girne Caddesi, Şht. Metin Kaya Sk. No:11/95, Eyüpsultan	2892406	4107428	4	9
+Ağva Palas Otel	Dumlupınar Cd. NO:3, Şile	2984933	4113565	4	9
+Bosphorus Palace Hotel	Yalıboyu Cd. No:64, Üsküdar	2904626	4104518	4	9
+Palm City Antalya	ALTINKALE MAH. PALMİYE CAD. DÖŞEMEALTI	3063744	3701749	32	9
+Mevlana Palace Hotel	Sarı Hafız Sk. No:2, Karatay	3250169	3787476	4	9
+Tera Garden Palace	İPEK MOBİLYA CENTER, Eğirdir yolu, 3.km üzeri, Isparta	3057927	3780002		9
+Cratus Stone Palace	Avcılar mahallesi kuran kursu cad. No:11, Nevşehir	3482905	3864481	4	9
+Hotel Cappadocia Palace	Mektep Sk. no 2, Ürgüp	3491217	3862919	4	9
+Yu Beauty Palace	Ankara Cd. No:285 D, Pendik	2929700	4091081	33	9
+Pendik Palmiye Cafe	Palmiye Garden Düğün Salonu, Erol Kaya Caddesi 30, Pendik	2922474	4087709	2	9
+Palmiye Kocak Mobilya	E-5 Yanyolu No:52, Pendik	2925619	4087980	33	9
+Emsa Palace Hotel	Fatih Sultan Mehmet Cd. No:17, Darıca	2936799	4080128	4	9
+Era Palace Hotel	Alemdağ Cd No:112, Ümraniye	2909373	4102534	4	9
+Pasha Palace Hotel	Ferhatpaşa Yolu Sk. No: 55, Ataşehir	2916920	4097867	4	9
+Regus - Istanbul, Palladium	8A Halk Caddesi, Ataşehir	2909973	4098588		9
+Camper Palladium Istanbul	151 Palladium AVM Otoparkı, Ataşehir	2910014	4098615	33	9
+Palm Beach Şile	Halay Sk. No:5, Şile	2963419	4117060	4	9
+Palmiye Kebap Evi	Zeki Uğur Cd. No:11, Sincan	3257655	3996494	1	9
+İremce Wedding Palace	Muhtar Arif Turan Cad. No:181/A, Altındağ	3292722	3996473		9
+Özel Ada Palmiye	Adnan Menderes Cd. 13/101, Adapazarı	3040290	4077198	6	9
+Pera Palas Hotel	Kahyaoğlu Sokak 4, Şahinbey	3737987	3706436	4	9
+otel Gül Palas	Gül Palas Otel, 916. Sk. No 3, Eyyübiye	3879044	3715501	4	9
+Zara Palas Otel	İsmet Paşa Cd. No:149, Zara	3775513	3989729	4	9
+Palet Pastanesi Yıldızlı	Konakaltı Cd. No: 13A, Akçaabat	3961858	4100723	33	9
+Palm Bungalows Beach Club	Mavi Plaj Cd. 223 Sk. No:14 Çeşmealtı, Urla	2674007	3840588	4	9
+Babel Palace SPA & WELLNESS	Akdeniz Cd. No:39, Kemer	3054457	3659447	33	9
+Star Palace Wedding Halls	5604 NO: Habibler Pazarı ve Kapalı Spor Alanı, Kepez	3072721	3694102		9
+Royalisa Palmiye Beach Hotel	Saray Mahallesi Atatürk Bulvarı, 900. Sk. No:6, Alanya	3198083	3654826	4	9
+Mary Palace Resort and Spa	Cumhuriyet Cd. No:2/1, Manavgat	3130539	3682212	4	9
+Aydinbey King's Palace and Spa	24.Sok No: 6, Manavgat	3134366	3680744	4	9
+Ege Palas Business Hotel	Cumhuriyet Blv No:210, Konak	2714144	3843616	4	9
+Neşe Palamudu Orman Okulu	Çamlık Cd. 2-6, Bornova	2727422	3850407		9
+Hotel Palm City Akhisar	374. Sk. No:82, Akhisar	2783529	3893612	4	4
+Ruba Palace Thermal Hotel	1. Murat Cd. No:37, Osmangazi	2902000	4020155	4	9
+Ciragan Palace Kempinski Istanbul	Çırağan Cd. No:32, Beşiktaş	2901609	4104403	4	9
+Pell Palace Hotel & SPA	Gedikpaşa Camii Sok. NO: 37, Fatih	2897011	4100745	4	9
+Antea Palace Hotel & Spa	Kucuk Ayasofya, Cinci Meydanı Sok. no:16, Fatih	2897055	4100346	4	9
+Fuat Bey Palace Hotel	Dönüş Sk. No: 12 D:14, Fatih	2896914	4100371	4	9
+Best Western Empire Palace	Hüdavendigar Cd. 17/19, Fatih	2897768	4101294	4	9
+Germir Palas Hotel, İstanbul	Cumhuriyet Cd. No 7, Beyoğlu	2898558	4103889	4	9
+Palandoken Erzurum Cag Kebabi	Poligon Cd No:65 D:C, Gaziosmanpaşa	2889743	4107502	1	9
+Hotel Cappadocia Stone Palace	Cad, Müze Yolu, Gerdiş Sk 2/A, Nevşehir	3483279	3864395	4	9
+216 Maltepe Palace Hotel	Başöğretmen Cd No:8/1, Maltepe	2914112	4093792	4	9
+İpek Palas Hotel Şanlıurfa	Kule Cd. No:2/B, Eyyübiye	3879201	3715693	4	9
+Alacati Marina Palace Butik Otel	Alaçatı Mahallesi 18000 Sokak, Liman Mevkii No:39, Çeşme	2638017	3825717	4	9
+King Royal Palace Hotel Ölüdeniz	Ölüdeniz, Ölüdeniz Cd. 21, Sokak No:37, Fethiye	2913048	3656072	4	9
+Swandor Hotels and Resort Topkapi Palace	Yaşar Sobutay Bulvarı No:100, Aksu	3091628	3685693	4	9
+Antique Roman Palace Museum Hotel	Atatürk Cd. No:31, Alanya	3204018	3653185	4	9
+Le Fumoir Bar At Ciragan Palace	Çırağan Palace Kempinski Istanbul, Beşiktaş	2901631	4104403	4	9
+Park Hyatt Istanbul Macka Palas	Bronz Sk. No:4, Şişli	2899386	4104738	4	9
+Safranbolu Celik Palas Hotel Restaurant	Arap Hacı Cd. No:1, Safranbolu	3268307	4124875	4	9
+Kral Palace Dugun ve Konferans Salonu	153, Malatya Cd, Elazığ	3914880	3865269		9
+Dört Mevsim Huzurevi ve Palyatif Bakım Merkezi	460. Sokak 56, Konyaaltı	3063357	3687120		9
+Paluzepastacafe	Üsküdar	2904955	4099823	33	4
+Palmiye Pansiyon	Liman Cd. No:22, Karaburun	2652118	3864156	4	9
+Palmiye Pansiyon	Şht. Zeki Aydemir Cd. No:11 10900, Gönen	2765244	4011176	4	9
+Palmiye Sitesi	120. Sk, Döşemealtı	3060842	3703665		4
+Paleo Ayvalık	33003 sk no 1/A, Ayvalık	2669567	3931589	2	4
+Palmiye Cafe	Gazipaşa Mah, Dikili	2688442	3906686	2	9
+Marmaris palas	Ortanca Sok No:56, Marmaris	2824327	3681967	4	9
+Müdavim Palamutbükü	Cumalı Mahallesi, Palamutbükü Sokak No:50 Palamutbükü / Datça	2750381	3667065	1	9
+Palme hotel	336. Sk. No:12, Ortaca	2864358	3684108	4	4
+Curry Palace	Cumhuriyet Cd. No:17, Fethiye	2913677	3657265	1	9
+Palmiye Ocakbaşı	Mustafa Kocakaya Cd. NO:2 /19, Kaş	2941425	3626501	1	9
+Otto Palace	130.Sokak No:30, Kumluca	3046432	3629496	4	9
+Paloma Grida	İskele Mevkii Serik/Serik Antalya TR	3105708	3685378	4	9
+Palm Restaurant	okurcalar, alara grand baazar batı blok atmler ustu, Alanya	3167167	3665548	1	9
+Serra Palace	Ada Mevkii, Manavgat	3155788	3671574	4	9
+Paloma Orenda	Acısu Mevkii No 22, Manavgat	3144342	3675569	4	9
+Palmiye Otel	1058. Sk. No:23, Menderes	2705502	3804436	4	4
+Palmiye Avm	Mithat Paşa Caddesi 34, Balçova	2704872	3839395	19	9
+Palmiye Restaurant	İnönü Cd. No:12, Biga	2724114	4023099	1	9
+Seda Palabıyık	Şair Eşref Blv. No:62, Konak	2714383	3843244	33	9
+Palm Hotel	Atatürk Bulv, Rıza Saraç Cd. No:1, Kuşadası	2726472	3786650	4	9
+Deveciler Palet	5531. Sokak 6, Torbalı	2735983	3818711	2	9
+Pala Cafe	508. Sk, Edremit	2701959	3959381	2	4
+Palmiye Pastanesi	Hacı Reşitağa Sk. No:2, Çarşamba	3672928	4119633	2	9
+Pala Kebap	Kasapoğlu Cd. No:4, Bergama	2718018	3912226	1	9
+Balıkçım Pala	RAFETPAŞA MAH. BURAKREİS CAD. NO: 204/B ÇAMDİBİ, Bornova	2719714	3843983	1	9
+Nazilli PALAS	Altıntaş Uzun Çarşı Sokak 14, Uzun Çarşı Sk. NO:14, Nazilli	2832679	3791548	4	9
+Palet Restaurant	Atatürk Cd. No:27, Ödemiş	2797898	3822818	1	9
+Palas Kahve	Cumhuriyet Myd. No:1, Bandırma	2797034	4035508	2	9
+Pala'nın Yeri	Süleyman Demirel Cd. No:167, Isparta	3053881	3779823	1	9
+Tuyap Palas	Eski, Hadımköy Yolu Cd No:9 D:2, Büyükçekmece	2862424	4102807	4	9
+Yadran Palace	Eski Edirne Asfaltı Cad, Kepez Sk. No:1, Çatalca	2847081	4122299		9
+Palude Restaurant	Yedimavi Sitesi Safir, Kennedy Cad. A Blok No:54AB, Zeytinburnu	2890475	4098133	1	9
+Bulgur Palace	Kargı Çk. No:3, Fatih	2894386	4100698	32	9
+Kanatçı pala	Mh. Balıkçılar Çarşısı, Atlas Sk. No:23, Üsküdar	2901609	4102452	1	9
+The Palermo Coffee	Toptancılar Cd. No:2, Isparta	3054255	3778435	2	9
+Grand Palace	255. Cd. No:2 D:2, Isparta	3052591	3776964		4
+Pal's Kitchen	Hacı İsmail Efendi Sk. no: 15, Nevşehir	3483027	3864164	2	9
+Pizza La Pala	Hoşdere Cd. No:108 D:C, Çankaya	3284705	3989271	1	9
+Palet Pastanesi	Türk Japon Vakfı Binası, Ferit Recai Ertuğrul Cd. No:2, Çankaya	3282825	3984728	33	9
+Palet Pastanesi	Cumhuriyet Cd. No:2/C, Ortahisar	3972591	4100574	33	9
+Gala Palas	1334. Sk, Kırşehir	3414972	3913528		4
+Palm Yalova	TİGEM No:2, Yalova	2923343	4065764	1	9
+Palladium Tower	Kardelen Sk. Palladium Tower D:2/1, Ataşehir	2910029	4098433		9
+Palladium Residence	Halk Caddesi 6, Ataşehir	2909900	4098507	4	9
+Deluxia Palace	Deluxia Palace, Mor Sümbül Sokak 5, Ataşehir	2910014	4099484	4	9
+Akyol Palace	Cumhuriyet Cd. No:65, Bolu	3160110	4072876	4	9
+Palmyra Hotel	Demokrasi Cd. No:88, Eyyübiye	3878908	3715176	4	9
+Hayat Palas	merkez çarşısı, 5. Sk. no :48, Erzincan	3948916	3974921	4	9
+PalaDede Cafe	Bayramoğlu fikri gürel caddesi No 30, Fatsa	3760943	4104790	2	9
+Palan Otel	Kayak Tesisleri Sokak No:15, Palandöken	4127501	3986217	4	9
+İstedoy Palandöken	Dilek Sokak, Kosova Cd, Palandöken	4124475	3988683	3	9
+Palandöken Municipality	Yavuz Sultan Selim Blv. No:4, Palandöken	4126811	3989365		9
+Rasim Palas Oteli	5066. Sk. No:8 35930, Çeşme	2636143	3830850	4	4
+Palmiye Park Goya	Zafer Cd. No:110, Urla	2675951	3832118		9
+Hotel Kale Palace	Atatürk Cd. No:54, Gökçeada	2590664	4019451	4	9
+Hotel Palmera Resort	Sarımsaklı Blv No:13 SOK. NO:3, Ayvalık	2667912	3926797	4	9
+Palm Beach Edirne	İstasyon 1. Cadde 19, Edirne	2658234	4165703	2	9
+Ottoman Palace Hotel	Karanfiloğlu Cd. No:9, Edirne	2655378	4167922	4	9
+Club ekinci palace	217. Sk, Marmaris	2822595	3679575	4	4
+Sahin palace apartments	19. Sk, Marmaris	2822262	3679940	4	4
+Palamutbükü Arzu Hotel	Palamut Bükü, Datça	2750287	3667434	4	9
+Karia Hotel Palamutbükü	Cumalı Mah. Cumalı Sk. No : 169/ B, Datça	2746991	3668744	4	9
+Blue Palace Otel	200. Sk. No:28, Marmaris	2825161	3684719	4	4
+Hotel Green Palm	Kemal Seyfettin Elgin Blv. No:24, Marmaris	2825202	3684681	4	9
+Sultan Palas Hotel	Köyceğiz	2862335	3684443	4	4
+Palaia Hotel Datca	137/1. Sk. No:4, Datça	2769367	3673226	4	4
+Palmira Bungalow & Camping	Buk Mevkii, No:47, Marmaris	2810174	3670369	4	9
+Juju Premier Palace	Atatürk Cd. No:1/1, Kemer	3056417	3674228	4	9
+Otel Star Palace	567. Sk. No:33, Muratpaşa	3069984	3689595	4	4
+Linda Star Palace	567. Sk. No:35, Muratpaşa	3069983	3689599	4	4
+Saturn Palace Resort	Yaşar Sobutay Bulvarı No : 74, Aksu	3089438	3685699	4	9
+Palmeras Beach Hotel	İskele Cd. 7/a, Alanya	3186429	3658716	4	9
+Palmila Butik Otel	Sahra Sk No:18 /Z01, Silifke	3407483	3639262	4	9
+Palmen Fast Food	APART OTEL, OBA GÖL MEVKII DADAŞLAR CAD PALMEN, Alanya	3203992	3653297	1	9
+Altın Palmiye Sitesi	Meltem Cd. Altın Palmiye Sitesi No:38, Mezitli	3444601	3668972	32	9
+Well Palace Side	Evrenseki Köyü Yolu, Manavgat	3134807	3680944	4	9
+Palet Kahvaltı Evi	4153. Sk. No: 20, Urla	2683661	3837001	1	4
+Palmbeach Restaurant kuşadası	Kadınlar Denizi (Ladies Beach), Kuşadası	2724352	3784523	1	9
+Le Palme Bodrum	85. Sokak 6/3, Bodrum	2737604	3712816	1	9
+Club Paloma Apartment	Gümbet Mahallesi Albay Kemal Topal Caddesi, Nergis sok No:5, Bodrum	2740459	3703680	4	9
+Makas Hair Palace	Buca	2715960	3839070	33	4
+Paloma Marina Suites	1. Sokak 46/9, Kuşadası	2727394	3789150	4	9
+Meşhur Kelleci Pala	7033. Sk. No:10/2, Menderes	2722832	3824656	1	4
+Amazon Petite Palace	1054. Sk. No:33, Selçuk	2736706	3795090	4	4
+Otel Safran Palas	Merkez Cd. No:21, Foça	2683836	3874077	4	9
+Palandız Bungalow City	Küme Evler No:537, Foça	2689303	3871954	4	9
+Palmiye Düğün Salonu	Turgutlu	2769309	3848861		4
+Kerme Ottoman Palace	Koyuncu Sk. no: 32, Ula	2833111	3705492	4	9
+Salihli palmiye çiçekçilik	Kurudere Caddesi 70B, Salihli	2813924	3848174	33	9
+Palermo House Hotel	Derya Sokak 13, Çınarcık	2907363	4064430	4	9
+Green Palmiye Hotel	Green Palmiye Otel, Gümüşpala Mahallesi D-100, Kuzey Yanyol, Zabit, Avcılar	2873091	4098101	4	9
+Olgun Palet Iskender	Kartaltepe Mahallesi, 2, Namık Kemal Cd. No:25A, Küçükçekmece	2879966	4100212	1	9
+Grand Palace Hotel	Hürriyet Mahallesi Hürriyet Caddesi, Altın Sk. No:29, Bahçelievler	2883970	4099419	4	9
+Malatya Pazarı Palancı	Mısır Çarşısı No:44, Fatih	2897043	4101651	17	9
+Hotel Esen Palas	Namık Kemal Cd. No:10, Fatih	2895010	4100842	4	9
+Avcı Palace Hotel	Küçük Langa Cd. No:46, Fatih	2895041	4100702	4	9
+Grand İska palace	Aksaray Mahallesi Namık Kemal Caddesi, Manastırlı Rıfat Sk. No:4, Fatih	2894983	4100763	4	9
+Elit Palace Hotel	Manastırlı Rıfat Sk. No:29, Fatih	2894848	4100751	4	9
+Doruk Palas Hotel	Nazlı Hanım Sk. No:19, Beyoğlu	2897045	4102672	4	9
+Palatium Cafe and Restaurant	Kutlugün Sk. No: 33, Fatih	2898035	4100615	2	9
+The Magnaura Palace Hotel	Dalbastı Sk. NO : 13 / 1, Fatih	2897919	4100557	4	9
+Meserret Palace Istanbul	Ebussuud Cd. No:51, Fatih	2897500	4101365	4	9
+Galata Palace Hotel	Gümrük Sk. No:7, Beyoğlu	2897637	4102296	4	9
+Vardar Palace Hotel	Sıraselviler Cd. No:16 Taksim, Beyoğlu	2898448	4103434	4	9
+Grand Hotel Palmiye	İmam Adnan Sokak 16, Beyoğlu	2898124	4103584	4	9
+PALP Play and Learn	Ofton Elysium Fantastic Residence, İncirli Dede Cd. No: 2E, Şişli	2898063	4105521		9
+Gumus Palace Hotel	Ali Galip Bey Cd. No:20, Gaziosmanpaşa	2891271	4105706	4	9
+Ottoman Palace Kadayıfı	Sevinç Cd. No:5, Eyüpsultan	2894692	4107516	2	9
+Glens Palas Istanbul	Abdi İpekçi Cd. No:12, Şişli	2899116	4105032	4	9
+The Moonly Hair Palace	Süleyman Nazif Sk. No:6, Şişli	2898924	4105056	33	9
+Atik Palace Hotel	Ebe Kızı Sokak 5, Şişli	2898797	4105547	4	9
+La Palace Mecidiyeköy Residence	Şht. Ahmet Sok. No:26, Şişli	2899294	4106971	4	9
+Arda Pala Beko	Gazi Mustafa Kemal Blv. NO:36/A, Merkezefendi	2908768	3778484	33	9
+Ünal Palas Hotel	HACISEYİTALİ MAH. SEYYİD HARUN VELİ CD. NO:26, Seydişehir	3184808	3742066	4	9
+Palto Kitap & Kahve	Havuzlu Sk. No:11/A, Meram	3245583	3786922	2	9
+Elite Wedding Palace	Alptekin Sk. No:1, Selçuklu	3247848	3790931		9
+Asus Palmiye Otel	Türkkuşu Cd. No:6, Seyhan	3533059	3699213	4	9
+Arch Palace Hotel	Gaferli, Ünlü Sk. No:14, Nevşehir	3482999	3864132	4	9
+Palet Kebap Salonu	İbo Osman Cd, Seyhan	3531177	3702672	1	9
+Meyra Palace Hotel	Muhsin Yazıcıoğlu Cd, Çankaya	3281092	3989245	4	9
+Palme Kitabevi Gölbaşı	Cemal Gürsel Caddesi, 275. Sk. No:8/c, Gölbaşı	3280859	3979072	33	9
+Elit Palas Hotel	Bestekar Cd No:26, Çankaya	3285802	3991077	4	9
+Yalova Thermal Palace	Killi Orman Sk No:23, Termal	2918945	4061867	4	9
+Hall Royal Palace	& No:149, Tandoğan Cd, Pendik	2927974	4088929		9
+Princes' Palace Resort	Çankaya Cd. No: 58, Adalar	2912005	4087011	4	9
+Lagun Palas Hotel	22. Sk. NO:19/1, Altınova	2949278	4068277	4	4
+Gebze Palas Hotel	Yeni Bağdat Cd. No:222, Gebze	2941137	4079531	4	9
+Palestra Fitness Spa	Marriott Hotel Asia, Kayışdağı Cd. No:1 D:1, Ataşehir	2910475	4098205	24	9
+Demir Palace Suites	Osmanlı Blv. NO:13, Pendik	2930678	4093051	4	9
+Palladium Ataşehir AVM	Halk Cd. No:8 D:B, Ataşehir	2909983	4098586	19	9
+Utku Wedding Palace	Karapürçek Cd. No:56/A, Mamak	3295532	3996985		9
+Keçiören Wedding Palace	Gün Sazak Cd. 24/A, Keçiören	3285701	3998554		9
+Pasha Palas Hotel	Demokrasi Cd. No:23, İzmit	2996384	4076291	4	9
+Palmira Tesisleri ve Aquapark	Çevlik Sahil Yolu, Samandağ	3593802	3609598		9
+Anadolu Palace Hotel	Mehmet Aslan Cd. Deniz Sitesi no:286/a, Samandağ	3594765	3608163	4	9
+Palmiye Bungalov Otel	İçmeler sok No:45/A, Erzin	3624526	3695297	4	9
+Diyarbakır Ocakbaşı Palace	2. Sk. No:9, Atakum	3625973	4134261	1	4
+Ege Palas Otel	Ahi Emir Cd. No1, Sivas	3702222	3974707	4	9
+Sur Palace Hotel	Camikebir Mahallesi Gazi Caddesi, Han'ı karşısı No:42/A, Sur	4023681	3791302	4	9
+Palu Devlet Hastanesi	Ali Rıza Sertipoğlu Cd, Palu	3992685	3869495	5	9
+Palmiye Dugun Salonlari	150. Sk, Giresun	3833546	4091135		4
+Bulvar Palas Otel	Mareşal Fevzi Çakmak Sokağı No:1, Nusaybin	4121635	3706804	4	9
+Palandöken Copy Center	Emniyet Sk. No:8, Yakutiye	4126789	3990442		9
+Taht Palace Hotel	Bahçıvan Cumhuriyet cad. Park Avm karşısı no 92, İpekyolu	4339405	3849966	4	9
+Royal Palas Hotel	PTT Cd. No:38, İpekyolu	4339365	3850046	4	9
+Palmiye Suit Butik Otel	Manik Ali Caddesi 2, Çanakkale	2640059	4010252	4	9
+Berrak Apart Suite Palamutbükü	Palamutbükü yat limanı mevkii, Datça/Muğla 48900 DATÇA Muğla TR, Yat	2750185	3666921	4	9
+Palmaris Apart - Palamutbükü / Datça	Palamutbükü Sokak / Yaka Mahallesi No : 189, Datça	2750395	3667133	4	9
+Palm Garden Gumbet Hotel	Oramiral Kemal Kayacan Cd. No:27, Bodrum	2739781	3703486	4	9
+SunSea Karaöz - Sülo Palas	Mavikent Mahallesi Karaöz Caddesi Korsankoyu Sokak, Kumluca	3041075	3627294		9
+Dobedan World Palace Kemer	Sahil Cd. No: 5, Kemer	3058036	3657217	4	9
+IC Hotels Green Palace	Kundu Mahallesi Yaşar Sobutay Cad No:432, Aksu	3090707	3685699	4	9
+Dizalya Palm Garden Hotel	Konaklı Mahallesi Kulak Mevki, Alanya	3188716	3658107	4	9
+Kleopatra Royal Palm Hotel	Hasan Şenli Sk. No:3, Alanya	3197422	3655396	4	9
+TUI BLUE Palm Garden	Turizm Merkezi, Manavgat	3153501	3672258	4	9
+Club Calimera Serra Palace	Ada Mevkii, Manavgat	3155895	3671595	4	9
+Palm Cıty Mersın Avm	İsmet İnöni Bulvarı Limaonluk Mah. 36.Cadde No:2 / 144 Yenişehir, Mersin	3459513	3680134	13	9
+Trendy Palm Beach Hotel	TRT Sitesi Yanı, Manavgat	3136892	3679538	4	9
+Three Palm Event & More	Sandal Sk. No:33/5, Balçova	2704035	3840139		9
+Palmalife Bodrum Resort & Spa	Şendoğan Caddesi 47/103, Bodrum	2731191	3713227	4	9
+Bitez Paloma Family Club	Mevkii, Bitez Mahallesi Gündönümü, 2156. Sokak, Bodrum	2738406	3702834	4	9
+The Palm Club Apart Otel	Selçuk Bulvarı No:64, Kuşadası	2727369	3789386	4	9
+Royal Palm Residence Bodrum	Osman Nuri Bilgin Caddesi 60, Bodrum	2741079	3703052	4	9
+Palm City Teras Restaurant	Ordu-Turgutlu, Atatürk Bulvarı 304	2770183	3849074	1	9
+Ege Palace Termal Hotel	Eynal Kaplıca Otelleri, Simav	2899742	3912696	4	9
+Hanedan Palas Davet & Organizasyon	Şehit Ayhan Yıldız Caddesi 78, Osmangazi	2895860	4026254		9
+Vera Palas Resort Hotel	31 Nolu Karacaali Sk No:1, Gemlik	2905276	4047930	4	9
+Pizza Palermo 2 Go	20085, Menderes Blv, Merkezefendi	2905780	3781929	1	9
+Palmiye Sultan Bungalov Istanbul	Taflan Sokak, Silivri	2806405	4106335	4	9
+Kuyumcu Kent Wedding Palace	Bim Yenibosna, Bahçecik Sokak 1, Bahçelievler	2883574	4099233		9
+Harun Kaya Hair Palace	Enver Adakan Cd. Westside1 Çarşı No 5 /10 İç Kapı 18, Beylikdüzü	2864951	4100832	33	9
+Solen Event Wedding Palace	Talatpaşa, Bahçelievler	2886628	4100085		9
+Royal Stay Palace Hotel	7-8-9 No:10, Bahçelievler	2881753	4101970	4	4
+Yeni Palmiye Cafe ve Restaurant	Yoğurthane Cd. No: 6, Büyükçekmece	2851279	4099912	1	9
+Le cafe du palation	Vodina Cd. 116/A, Fatih	2894824	4103204	2	9
+Guler Palas Hotel & Rooftop	Vefa Cd. 54/1, Fatih	2895882	4101584	4	9
+Amiral Palace Boutique Hotel	Bayram Fırını Sk. No:3, Fatih	2898057	4100485	4	9
+Osman Balcı Hair Palace	202. Cd. no :143, Isparta	3052743	3777976	33	4
+Göreme Palace Cave Suite	Harım Sk, Nevşehir	3482738	3864238	4	9
+Sinasos Palace Cave Hotel	Manastır Sokak 14, Ürgüp	3489540	3858115	4	9
+Ankara Palas Devlet Konukevi	Cumhuriyet Caddesi 9, Altındağ	3285235	3994066	32	9
+The Wings Hotels Neva Palas	Esat Cd. No:32, Çankaya	3285916	3991277	4	9
+Palya Teras Balık Restoran	23 Nisan Cd. No:28, Adalar	2912634	4087322		9
+Palmiye Endüstriyel Baca Sistemleri	Ulunay Caddesi 20A, Kartal	2921112	4088981		9
+Palm Cafe and Tea Garden	Erol Kaya Cd no:30 Pk:34890, Pendik	2922491	4087714		9
+Orjin Fitness Palladium AVM	Gant, Halk Caddesi 8B, Ataşehir	2909974	4098577	24	9
+Taksim International Abant Palace	Altus Abant Home, Gerede Caddesi 50, Bolu	3127475	4061095	4	9
+Palanin Konagi Iskembecisi & Lokantasi	Basın Cd. No:26, Keçiören	3285590	3996711	1	9
+Seka Palmiye Cafe & Bistro	seka park, Oramiral Salim Dervişoğlu Cd. D:1. etap No:46, İzmit	2991105	4076067	1	9
+Palmiye Apart öğrenci yurdu	574. Sokak 1, İskenderun	3616039	3657203	4	9
+Kınacı Palas Düğün Salonu	Prof. Haluk Timurtaş Cd. NO:84, Kilis	3709700	3671701		9
+Pala Reis Kebap Salonu	Korutürk Cd. no:41/e, Şehitkamil	3738306	3707782	1	9
+Dunaysır Palace Düğün Salonu	Nusaybin Yolu ÜZERİ, Kızıltepe	4061278	3717886		9
+Grand Yazıcı Club Marmaris Palace	İçmeler mah., Atatürk Cad. No:62, Marmaris	2824300	3681886	4	9
+Malİ MÜŞAvİR Emre Palali (Cpa)	Sadi Pekin Cd. No: 36 D:7, Fethiye	2912278	3663033		9
+Palm Beach Cafe Restaurant Bar	Kadınlar Denizi Cd. No:69, Kuşadası	2724367	3784517	1	9
+Palm Wings Beach Resort & Spa	Adnan Kahveci Cd, Kuşadası	2726066	3775924	4	9
+Palm Wings Ephesus Beach Resort	Efes Antik Şehir Plajı, İzmir	2727901	3792781	4	9
+Royal Palace Butik Otel Buca	202/5. Sokak 24, Buca	2718907	3837410	4	9
+Nazilli Devlet Hastanesi Palyatif Servis	622. Sk. No:15, Nazilli	2833735	3792080	5	4
+MAC/One Göktürk Larus Palas	İstanbul Cd. No:30, Eyüpsultan	2888452	4117918	24	9
+İskenderun Palmiye Tüp Bebek Merkezi	720. Sk. No:16, İskenderun	3615745	3655583		4
+Pala'nın Yeri 01 Adana Kebapçısı	50’lik Yol Otogar Arkası Rıfkı, Kayapınar	4013459	3792443	1	9
+Ziraat Bankası Palandöken/Erzurum Şubesi	Müftü Solakzade Mahallesi Yavuz Sultan Selim Bulvari No: 63 25070, Erzurum	4126214	3988705	12	9
+Otel Mavi Beyaz Palamutbükü Butik Otel	Yakaköyü Palamutbükü, Datça	2751200	3667640	4	9
+Atatürk Devlet Hastanesi Palyatif Bakım Merkezi	Gazi mahallesi, Vali, Recep Yazıcıoğlu Caddesi No:7, itfaiye yanı, Kepez	3071295	3694244	5	9
+Ozel Palali Agiz ve Dis Sagligi Poliklinigi	Çekirge Cd. 44/1, Osmangazi	2903454	4019951	6	9
+Dent Palas Ağız Ve Diş Sağlığı Polikliniği	Osmanlı Cd. No:59, Beylikdüzü	2862955	4099822	6	9
+Palmer&Still Fizik Tedavi ve Rehabilitasyon Merkezi	Mimar Sinan Cd. no:170, Ataşehir	2910204	4099025		9
+Sunis Hotels Efes Royal Palace Resort & SPA	İzmir Cd. No:11, Menderes	2713400	3799046	4	9
+Kaya Palazzo Resort & Residences Le Chic Bodrum	Asarlık Mevki, Yakamoz Sokak, Bodrum	2739403	3702828	4	9
+Pally	Mistral Tower, Ankara Asfaltı Cad No:15/1AG, Konak	2717905	3844818	1	9
+PALEGG	Süngertaşı Sk. EMEK APT NO:7/A, Kadıköy	2902735	4099448	1	9
+Palas Ilıca	5074 Sokak :20 Yildizburnu, Çeşme	2635447	3831068	4	9
+SelİMİYe Palace	Zehrimar Bayırı No:10, Edirne	2656312	4167849	4	9
+Palmiye Evleri	Çukurçayır Mah, Ortahisar	3972666	4098959	32	9
+Moche Palamutbükü	Palamutbükü Sok No: 63, Datça	2750256	3667013		9
+Palamut Restaurant	Söğüt mah. Palamut sok, Marmaris	2810812	3666063	1	9
+Paloma Hotels	Serik Cd. 64/A, Muratpaşa	3077838	3691399	4	9
+Pala Market	Güneş Mahallesi, Mehmet Atay Caddesi No:107/A, Kepez	3073496	3692490	33	9
+Palmiye Emlak	Akif Tığ Cd. No:14 D:f, Erdemli	3414093	3646135		9
+Şen Palace	Heseoğlu Sk. No:6, 07460, Alanya	3206189	3653829		9
+The Ship Palmiye	Adnan Menderes Bul, Yenişehir	3461013	3678259	2	9
+Palmiye Çiçekçilik	İtimat otel, İncilipınar mahallesi Fevzi Çakmak Bulvarı İncilipınar, Pamukkale	2910563	3775545	33	9
+Palmiye Çiçekçilik	Sürücü Sk. No:12/c, Selçuklu	3245857	3788567	33	9
+Paloma Pasha	2100. Sk. No: 11, Menderes	2708792	3801858	4	4
+Palmiye Bar	Malkara	2690472	4089240		4
+Palmin Emlak	Menderes caddesi, Kuşadası	2728769	3773332		9
+Palas Bar	İzmir Çanakkale Yolu No:23, Edremit	2687960	3958585		9
+Fuar Palas	1368. Sk. no:11, Konak	2714218	3842336	4	4
+Çiçek Palas	1368. Sk. No:10 Basmane, Konak	2714212	3842323	4	9
+Palmiye Tohumculuk	1082 Sok. İnşaat İş Merkezi Gıda Çarşısı no:1/D, Yenişehir, Konak	2716943	3842847		9
+Palme Kitabevi	Ankara Cd. No:259/c, Bornova	2721447	3845903	33	9
+Palmiye Kuaför	Millet Caddesi 80, Bayrampaşa	2889338	4106567	33	9
+Palaz Pide	Samsun Cd. No:47, Ödemiş	2797175	3822665	33	9
+Mut Palas	110 SOKAK NO:4, Susurluk	2816246	3991624		9
+Palas Emlak	Tanzimat Sk. Bağdat Palas Apt No:30-32A, Kadıköy	2906466	4097248		9
+Palmiye Birahanesi	Süleymanpaşa	2751207	4097878		4
+Palet Cafe	Hüsrevpaşa Mah, Bitlis	4212995	3842709	2	9
+Caffe Palermo	Öğretmenler Cd. No:45, Avcılar	2872022	4097553	2	9
+Palanın Yeri	ADANA, Pozantı	3487481	3743998	1	9
+Balat Palace	Hızır Çavuş Cami, Hızır Çavuş Mescidi Sokak 30, Fatih	2894636	4103320	4	9
+Pal Coffee	Süleymaniye Cd. No: 7/B, Fatih	2896151	4101365	2	9
+Palto Medya	Archerson Köşkü, Şefikbey Sok. No:3, Kadıköy	2903490	4098750		9
+Palmiye Restoran	İstiklal Cd. No:84, Beyoğlu	2897754	4103366	1	9
+Palmiye Restoran	Akçam Cd No:4 D:32, Beşiktaş	2900768	4108661	1	9
+Palet Okulları	Poligon Cd. No:19, Ümraniye	2912375	4102514	10	9
+Pala Lokantası	Ş. Yzb. T. Güngör Caddesi No:198/B, Odunpazarı	3051453	3975334	1	9
+The Mara Palace	Kırlangıç Sk no 5, Çankaya	3286679	3989661	4	9
+Özdemir Palas	ÖZDEMİR PALAS HOTEL, Bayındır-1 Sk. NO:24, Çankaya	3285722	3992161	4	9
+Palme Yayınevi	A.Adnan Saygun Cd. Sıhhiye No:10/1, Çankaya	3285906	3992769		9
+Palais Büyükada	Yılmaz Türk Cd. No:119, Adalar	2913066	4086158	4	9
+Palmiye Taxi	Migros yanı, Kordon Boyu Mah Turgut Özal Bulvarı, sahil yolu, Kartal	2917510	4089072		9
+Palmira Çiçekçilik	A, Şebboy Cd. No:71, İnegöl	2950898	4008563	33	9
+Cinemaximum Palladium	Gant Palladıum, Halk Caddesi 8, Ataşehir	2909999	4098623		9
+Dizayn Palace	Kayışdağı Ayaz Sokak no :5, Ataşehir	2914558	4097835	4	9
+Nar Palace	Miras Sokak 4, Ümraniye	2914615	4099715	4	9
+Pallet Glamping	Lider Sk. no 19, Şile	2952517	4108275	4	9
+Sarot Palace	Karacasu mandıra köyü, Bolu	3101226	4059035	6	9
+Demirhan PALET LTD ŞTİ	Şah Cihan Caddesi 10, Ümraniye	2919270	4099241	4	9
+Palmira cafe	Çark Cd. No:45, Adapazarı	3039774	4077769	2	9
+Palas Hotel	1. Sokak 6, Canik	3637225	4126994	4	9
+Orkis Palace	Ali Rıza Kısakürek Caddesi No:70/201, Onikişubat	3665950	3755105	4	9
+Palu Belediyesi	9. Cd. No:6, Palu	3992730	3869332		4
+Altın Palace	Pazar Caddesi 1, Giresun	3843850	4091218		9
+Alkan Palace Hotel	İsmet İnönü Cad, Borsa Sk. No:3, Keşan	2663154	4085351	4	9
+Orhaniye Palmiye Restaurant	orhaniye köyü/Marmaris	2813225	3675359	1	9
+Palm Spa Oludeniz	Fethiye	2912500	3655364	33	4
+Otel Çevik Palace	Namık Kemal Bl, Kepez	3068183	3690761	4	9
+Illusion Palm Beach	Emirgan Blv No:1, Alanya	3196835	3655652	31	9
+Palm Garden Beach	Mersin - Antalya Yolu, Alanya	3217340	3640641	1	9
+King's mauntain palace	gözüküçüklü köyü sarıveliler yolu, Alanya	3217817	3650461	2	9
+Side Royal Palace	28. Sk. No:3, Manavgat	3134794	3680841	4	4
+Side Palm Door	1127. Sokak, Manavgat	3138448	3678925	4	9
+Palmarına Bodrum Yalıkavak	Port Bodum Yalıkavak Marina, Bodrum	2728737	3710366		9
+Palmiye Emlak Danışmanlığı	Bağlar Minibüs Durağı İslamhaneleri, 48960, Bodrum	2732710	3700369		9
+Palm Hills Bodrum	Kızılburun Cd. No: 56, Bodrum	2733771	3713258	4	9
+Paloma Marina Suites	İmam Sokak 42, Kuşadası	2725388	3785967	4	9
+Palmiye Park Sole	6700. Sk. No:84, Karşıyaka	2709184	3848347		4
+Times Palace Güre	Kaplıca Caddesi No:344, Edremit	2688505	3958857	1	9
+Akbük Palace Residence	dış kapı, 5895 cadde no 34B, Didim	2744203	3738202	4	9
+Estedore Beauty Palace	Atatürk Blv. Ramazan Ersoy İş Merkezi No: 3 Kat: 2 Daire:8, Nilüfer	2884523	4022680	33	9
+Estedore Beauty Palace	Hamam Sk. No: 21, Kartal	2918720	4088906	33	9
+Ada Palas Otel	Atatürk Cd. NO:27/D, Marmara	2755713	4058617	4	9
+Diamond Palace Hotel	Çekirge Caddesi 45, Osmangazi	2904431	4019295	4	9
+Berlin Wedding Palace	Cumhuriyet Mh, Dr. Sadık Ahmet Cd. No:17, Küçükçekmece	2877606	4099887		9
+Ebru Wedding Palace	Namık Kemal Cd. 18 D, Bağcılar	2885053	4104414		9
+Golden Palas Hotel	Atatürk Cd. No:121, Çerkezköy	2799722	4129541	4	9
+Palm Beach Yeniciftlik	Kaptan 5. Sokak, Marmaraereğlisi	2784712	4098949	2	9
+Beyazit Palace Hotel	Nişanca Mah, Mücellit Çk. No : 4 /1, Fatih	2896054	4100838	4	9
+Deniz Palace Hotel	Bahriye Cd. NO:15, Beyoğlu	2896781	4103200	4	9
+Antusa Palace Hotel	Dr. Eminpaşa Sk. No:7, Fatih	2897505	4100886	4	9

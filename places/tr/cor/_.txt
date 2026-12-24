@@ -1,0 +1,401 @@
+#3_52_76 3_58_82 3_54_75 3_57_82 3_53_77 3_53_76 3_54_76 3_52_80 3_53_79 3_71_81 3_53_78 3_61_73 3_52_79 3_52_81 3_53_81 3_57_80 3_55_75 3_59_81 3_71_77 3_62_81 3_53_83 3_53_82 3_68_73 3_58_81 3_69_81 3_64_83 3_55_73 3_54_77 3_56_73 3_61_75 3_68_76 3_60_72 3_77_81 3_68_78 3_61_77 3_66_79 3_73_81 3_74_82 3_82_79 3_57_73 3_59_72 3_64_73 3_59_73 3_58_73 3_62_82 3_76_76 3_63_81 3_65_79 3_55_76 3_59_78 3_78_82 3_80_80 3_58_72 3_82_75 3_58_80 3_61_74 3_62_73 3_61_72 3_70_76 3_69_73 3_63_82 3_63_73 3_64_72 3_65_73 3_67_72 3_66_73 3_70_81 3_70_74 3_83_75 3_57_81 3_60_75 3_60_79 3_72_74 3_74_74 3_88_79 3_54_74 3_54_73 3_54_83 3_88_75 3_54_80 3_54_82 3_54_81 3_54_78 3_55_74 3_59_80 3_65_75 3_56_75 3_55_77 3_56_74 3_65_76 3_57_76 3_56_76 3_55_78 3_57_77 3_55_80 3_56_77 3_57_78 3_55_79 3_57_75 3_56_78 3_56_80 3_64_81 3_58_77 3_79_81 3_55_81 3_55_82 3_57_79 3_58_75 3_72_72 3_55_83 3_56_82 3_86_76 3_61_79 3_59_74 3_58_74 3_60_74 3_63_75 3_63_74 3_62_74 3_64_75 3_61_81 3_70_83 3_64_74 3_60_76 3_59_77 3_59_76 3_58_79 3_62_77 3_62_78 3_63_78 3_63_77 3_62_76 3_64_79 3_67_75 3_65_82 3_81_77 3_60_78 3_60_77 3_66_74 3_68_75 3_72_82 3_65_77 3_69_75 3_70_73 3_69_76 3_69_77 3_70_77 3_71_74 3_70_75 3_68_77 3_67_77 3_66_78 3_69_79 3_70_79 3_67_79 3_59_82 3_60_80 3_60_81 3_65_80 3_62_80 3_63_80 3_77_74 3_66_80 3_68_80 3_67_80 3_68_81 3_69_80 3_70_80 3_68_82 3_60_82 3_61_82 3_66_81 3_69_82 3_70_82 3_67_82 3_71_72 3_72_73 3_74_73 3_72_80 3_72_78 3_73_80 3_73_82 3_73_74 3_73_75 3_73_76 3_74_79 3_74_81 3_74_76 3_64_82 3_75_75 3_76_78 3_78_77 3_80_75 3_79_77 3_75_81 3_76_81 3_67_83 3_66_83 3_69_83 3_70_84 3_80_77 3_79_80 3_78_80 3_78_79 3_77_82 3_79_82 3_75_82 3_81_80 3_83_82 3_81_82 3_81_79 3_76_80 3_82_74 3_83_77 3_84_76 3_84_74 3_82_81 3_83_79 3_84_80 3_86_78 3_86_79 3_89_74 3_86_77 3_82_82 3_86_81 3_87_75 3_84_82 3_83_81
+Corumgaz	Hürriyet Caddesi 2, Çorum	3495661	4055053		9
+Çorba Konağı	Fazıl Paşa Cd 10/3, Zeytinburnu	2891320	4102323	1	9
+Hakan Çorba	Bahçelerarası Mahallesi Balap İş Mrk, Mithatpaşa Cd. No: 22/22, Balçova	2705595	3839511	1	9
+Sade Çorba	60. Sk. No:2 D:J, Nilüfer	2893447	4021090	1	4
+Bursa Corba	Sanayi Cd. Ceyhan Plaza, Nilüfer	2894431	4027133	1	9
+Corlu Kres	Muhittin Mah. Füsunoğlu Paşa Cd, Mehtap Sk. No:4, Çorlu	2781448	4115168	10	9
+Çorlu Arıfırın	Eski Bağlar Caddesi 18-20, Çorlu	2783282	4114549	33	9
+Divan Çorlu	Salih Omurtak Cd. No:38, Çorlu	2782975	4115303	4	9
+Maya Çorlu	Nova City Tekiş Yapı Maya Restaurant, Çamlıbel Cd, Çorlu	2784640	4115735	2	9
+Il Cortile	Galata Kulesi Sk. No:14 D:20, Beyoğlu	2897344	4102502	1	9
+Şölen Çorba	Kayışdağı Cd. Yanyolu No:126, Ataşehir	2912660	4097866	1	9
+Corner Kadıköy	Misbah Muhayyeş Sok. 6D, Kadıköy	2902256	4098901		9
+Dent Corner	Beşiktaş Cd. No:1	2900368	4104158	6	9
+Çorbacı Muallim	Recep Bilginer Cd. no:4/b, Beyşehir	3172469	3768041	1	9
+Bizim Çorbacı	Defterdar Sk. No:5, Zonguldak	3179069	4145098	1	9
+Maraş Çorbacısı	Şehir Cd. No:29, Meram	3246379	3786322	1	9
+Çorba Diyarı	Plevne Sk. No:2, Karapınar	3353008	3771339	1	9
+Çorba Dünyası	İstasyon Cd. No:28 D:B, Pendik	2928100	4085944	1	9
+Corner in cappadocia	Atatürk Cd. No: 1/1, Ürgüp	3486406	3862579	4	9
+Ortaköy Çorbacısı	Turgut Özal Blv. No:111 D:A, Çukurova	3530614	3704587	1	9
+Han Corba	Özal Bulvarı No:9/a, Pursaklar	3290168	4003210	1	9
+Çorbahane Restaurant	Atatürk Blv. No:378 / A, Altınordu	3790536	4097627	1	9
+Kordon Çorba Salonu	Ziveriye Sk. No:15/A, Çanakkale	2640663	4015187	1	9
+Ceren çorba salonu	Eski Havra Sk. no:18/A, Çanakkale	2640578	4014598	1	9
+The Corner Park Hotel	Akdeniz Blv, 603. Sk. No:2, Konyaaltı	3065705	3687443	4	9
+Meet’n Corner Burger	Yaşar Doğu Cd, 2. Sk, Alanya	3203453	3653898	3	9
+Özaydın Pide ve Çorba	Mithatpaşa Cd. NO:3/A, Narlıdere	2702814	3839264	1	9
+Life Corner Hotel	Etiler mahallesi gaziler caddesi no: 34, Basmane Garı, 1272/2 Sokak, Konak	2714456	3842210	4	9
+Çorbacı Fethi Baba	Gazi Osman Paşa Blv. No:83/A, Konak	2713738	3842126	1	9
+Tezveren Çorba ve Izgara	3. Sk. No:7, Nilüfer	2894109	4020886	1	4
+Corner Health & Fitness	Florya Cd. No: 67, Bakırköy	2879632	4098676	24	9
+Dünyagöz Optik Çorlu	Umurbey Sk. Gümüş Apt No:2/1, Çorlu	2781647	4115632	6	9
+Şirin Kokoreç Çorlu	Çetin Emeç Blv. No:85, Çorlu	2782662	4114968	1	9
+Bira Atölyesi Çorlu	DOMİNOS PİZZA KARŞISI, Bahriye Üçok Blv. NO:63, Çorlu	2782206	4115358	1	9
+Tarihi Aytaç Çorbacısı	İstanbul Cad, Kubbeler Altı Sk. No:1, Lüleburgaz	2735146	4140812	1	9
+Mitsubishi Tufanlar Çorlu	Edirne Caddesi 111, Ergene	2776227	4119096	33	9
+Çorlu Dem Hotel	Salih Omurtak Cd. No:282, Çorlu	2779744	4116283	4	9
+Gym Zone Corner	Gym Zone Corner, Marmara Cd. No:14/B, Güngören	2887119	4100847	24	9
+White Corner Avm	Beylikdüzü	2864504	4100016	19	4
+Green Corner Sultanahmet	Caferiye Sk. No: 14, Fatih	2897882	4100887	1	9
+Kadim Çorba Kebap	Serasker Cd. No:50, Kadıköy	2902640	4098974	1	9
+Maya's Corner Cafe	Yerebatan Cd. No:25, Fatih	2897681	4100939	2	9
+Karaköy Çorba Evi	Mumhane Cd. No:35, Beyoğlu	2897847	4102430	1	9
+Corner Park Suites	Merkez Mahallesi Abide-i Hürriyet Cad, Nakiye Elgün Sok. No:91, Şişli	2898588	4105762	4	9
+The House Cafe Corner	Teşvikiye Cd. 2/A, Şişli	2899426	4104884	1	9
+Tarihi Talas Çorbacısı	Atatürk Blv. No:60 D:G, Talas	3555265	3869006	1	9
+Kervan Çorba ve Kebap	İlyasbey Cd. No:7, Gebze	2944021	4079811	1	9
+Paçacım Ataşehir Çorbacı	Ataşehir Blv. 8 A A	2911983	4099253	1	9
+ŞÖLEN ÇORBA"Sultanbeyli"	Fatih Bulvarı 32, Sultanbeyli	2924955	4097110	1	9
+Bi Çorba Çakırlar	2419. Sk. Batıkent C Blok No:1, Yenimahalle	3268911	3998245	1	9
+Mavi Çorum Otel	Cengiz Topel Cd. No:130, Çorum	3495021	4054237	4	9
+Renault Sima Çorum	İnönü Cd. No:180, Çorum	3492525	4053145	33	9
+Galip Amasya Çörekçisi	Habibi Sk. 10/A, Amasya	3583612	4065434	33	9
+Corner Lounge & Hookah	Prof. Dr. Kazım Tülücü Bulvarı 18/1, Osmaniye	3622838	3705002		9
+Finike Çorbacısı ve Ev Yemekleri	Finike	3014421	3629805	1	4
+Hanzade Corba & Kebap Salonu	Firuzköy Blv. No:76/A, Avcılar	2871353	4099888	1	9
+Evidea Tekirdag Corlu Cadde	Şehitlik Yanı, Salih Omurtak Cd. No:6, Çorlu	2782467	4115422	33	9
+TESKİ Çorlu Şube Müdürlüğü	Çetin Emeç Blv, Çorlu	2783332	4114835		9
+Hilton Garden Inn Corlu	Salih Omurtak Cd. No:2, Çorlu	2783969	4115106	4	9
+Özel Çorlu Vatan Hastanesi	Esentepe, Deva Sokak 11/A, Çorlu	2784917	4114852	5	9
+Çorlu Jüpiter Kitap Kafe	Dr. Sabri Bey Sk, Çorlu	2780285	4116085	2	9
+Kuveyt Türk - Çorlu Şubesi	Ali Paşa Cd. No:2C, Çorlu	2780730	4115821	12	9
+Grand Park Hotel Corlu	Çalışkan Sk. No:9, Çorlu	2779690	4116227	4	9
+Öztaş Çorap Sanayi ve Ticaret A.Ş.	Mercedes Bulvarı 7, Esenyurt	2865226	4107908	33	9
+Burger King - Whıte Corner	Atatürk Blv No:19 D:20, Beylikdüzü	2864474	4100040	3	9
+Samanyolu Çorba Dünyası 1977	Eski Edirne Asf. No:4, 34245, Gaziosmanpaşa	2891036	4105445	1	9
+Denizli Corba ve Izgara Salonu	1925. Sk. No:1, Pamukkale	2909970	3777336	1	4
+The Corner Inn Hotels By Suit	Yıldırımer Sk. No:36, Tepebaşı	3051754	3977850	4	9
+Uzm. Dr. Haşim Çoruk	İsmet İnönü Cad (Doktorlar Cad) Oyman Apt Kat 3 No, Tepebaşı	3051655	3977784	6	9
+My Corner kahve evi	otogar yanı, Ankara Konya Yolu, Cihanbeyli	3291994	3865457	2	9
+Ömür Baba Çorba Kebap	TAŞPAZARI MAH. E. ELÇİBEY CAD, KAFELER CADDESİ NO:41, Aksaray	3401823	3836845	1	9
+Isırgan Çorba Pide Kebap	Doğukent Cd. 58/Cd, Mamak	3293753	3990551	1	9
+Kenan Corba Ve Izgara Salonu	Atatürk Cd. No:93, İznik	2971970	4042915	1	9
+Le Cordon Bleu Istanbul	Orman Sok. No:13, Çekmeköy	2925757	4103283	10	9
+Çorum Göğüs Hastalıkları Hastanesi	Cemilbey Cd. No:81, Çorum	3495371	4053853	5	9
+Cornelia Diamond Golf Resort & Spa	Turizm Cd. No: 2/A, Serik	3103655	3685747	4	9
+Eren Corba Izgara and Pide Salonu	Yeni sanayi sitesi ekblok no21, Isparta	3055213	3777574	1	9
+Çorbacı Hasan Usta Ali'nin Yeri	Esat Cd. 75/A, Çankaya	3286243	3991016	1	9
+Ziraat Bankası Hitit/Çorum Şubesi	Çepni Mahallesi İnönü Caddesi No: 53 19040 Çorum	3495182	4054677	12	9
+Yapı Kredi Çorum Bahabey Caddesi	Bahabey Cd. No:19A, Çorum	3496456	4055026	12	9
+Burger King - Çorum Gazi Caddesi	Gazi Cd. No: 39, Çorum	3495848	4055159	3	9
+Paşahan Çorba ( Eski Mersinli Usta Ciğerci)	Mithatpaşa Cd. No:167, Balçova	2704904	3839396	1	9
+Borusan Oto Corlu Mini Yetkili Servisi	İstanbul Caddesi No:39-41 E-5 Karayolu Üzeri, Çorlu	2786283	4114262	33	9
+Çorum Şehit Abdullah Tayyip Olçok Lisesi	Fatih Cd. No:35, Çorum	3496053	4055729	10	9
+Çorbacızade	Dr. Tayyip Akalın Cd, Keşan	2663266	4085339	1	9
+Çorbacım	seçkin kız yurdu, Modernevler Mahallesi 154. Cadde, Yurtiçi kargo, Isparta	3055028	3777580	1	9
+Çorbacım	Paşacık Cd. No:71, Aksaray	3401998	3836525	1	9
+CorbacİDyz	Ataşehir Blv. ata2/2	2911785	4099240	1	9
+Rumeli Corbacisi	Halitpaşa Cd. No:6, Mudanya	2888445	4037724	1	9
+Corner Restaurant	İbrahim Serin Cd. No:20, Kaş	2964163	3620052	1	9
+Lily's Corner	Öztürk Sk. No:13, Kaş	2964114	3620022	1	9
+Çorbacı Fethiye	Şehit Nihat Oran Caddesi 19A, Fethiye	2912304	3665355	1	9
+Sultan Corbaci	Serik Cd. No:24, Aksu	3081621	3693580	1	9
+Hot Corner	1408. Sk. No:7, Yenişehir	3459174	3678058	1	4
+Kordon Çorba	No: 6/C, Kordon Cd, Manavgat	3144816	3678793	1	9
+ÇOrbaci Erdem	4533. Sk. No:29, Manavgat	3144408	3678339	1	4
+Gönül Çorba	Mehmetçik Blv. no:4B, Balçova	2706948	3839679	1	9
+Cafe The Corner	Kaynaklar Cd. No:37, Menemen	2697042	3858167	2	9
+Çorbacı Cenko	1723. Sk. 5/A, Karşıyaka	2711893	3845529	1	4
+Cem Çorba	Atatürk Cd. No:50, Söke	2754534	3770492	1	9
+Cesur Corba	2. Sk. No:42, Efeler	2784470	3785135	1	4
+Efe Çorba	Kaside Sokak 13d, Karatay	3254344	3785701	1	9
+Nişantaşı Çorbacısı	Atatürk Blv. No:14, Nazilli	2832679	3791766	1	9
+MeŞHur ÇOrbaci	Savaştepe Cd. No:27/A, Altıeylül	2789464	3962103		9
+Meşhur Çorbacı	Adnan Kahveci Cd. No.9, Çayırova	2937679	4082859	1	9
+Güler Çorbacısı	Lise Cd. No:4, Mudanya	2892757	4035390	1	9
+Çorbacı Mesut	YURTİÇİ KARGO YANI, Beşevler küçük sanayi oto yedek parçacılar sit, Nilüfer	2893762	4020792	1	9
+Ömür Çorbacısı	Kemerçeşme Cd. No:123, Osmangazi	2906335	4020633	1	9
+Damak Çorbacısı	Ünlü Cd. 27/b, Osmangazi	2906928	4018135	1	9
+Nbg Corap	3142. Sokak, Esenyurt	2863116	4105483		9
+Corner Mangalbaşı	Mustafa Kemal Paşa Mahallesi Yıldırım Beyazıt Caddesi, Karataş Sokağı, Avcılar	2869944	4100073	1	9
+Çorbacı Aden	Yavuz Sultan Selim Bulvarı 30, Büyükçekmece	2862582	4101170	1	9
+Çorbacı Aden	Paşa Çayırı Cd. No:68, Gaziosmanpaşa	2889829	4106952	1	9
+Çorbacı Müdavim	Bağcılar Caddesi 89A, Bahçelievler	2886346	4101385	1	9
+Çorbacı Çorba	İsmet Paşa Blv, Çorlu	2782113	4115001	1	9
+Mezeci Çorlu	Erim Sk. No:2, Çorlu	2784164	4115854		9
+Çorlu Otogari	Çorlu	2779247	4116104	30	4
+Onuncuköy Çorbacısı	Uzun Sk, Kırklareli	2722024	4173647	1	9
+Kapaklı Cornerpark	Kapaklı	2797907	4131942	25	4
+Corner No:7	Nevizade Sk. No:7, Beyoğlu	2897757	4103480		9
+Pendor Corner	Yeşilçam Sokak 25, Beyoğlu	2897883	4103515		9
+Çorba sarayı	Aşağısoku Mh. Yıldırım Beyazıt Cd Alaoğlu Apt. No: 7/17-B, Bolu	3162009	4073795	1	9
+Corner Hot	Büyükşekerci Sk. No:1, Beşiktaş	2902498	4104860	4	9
+Erkan Çoruh	Sultan Selim Cd. No:93, Kağıthane	2899781	4109076		9
+Corners Optik	Akçam Cd No:5c, Beşiktaş	2900822	4108670	33	9
+Corner Kumpir	834. Sk, Merkezefendi	2908559	3777432	3	4
+Corridor cafe	Beyşehir Cd. No:271/A, Meram	3243080	3787872	2	9
+Çorbacı Zeyrek	Erpolat Apartmanı, Nişantaş Mahallesi Vatan Caddesi, 42060 No:28/B, Selçuklu	3248092	3787392	1	9
+Zemzem Çorba	Ferit Paşa Mahallesi Ulaşbaba Caddesi No:24 D:k, Selçuklu	3249235	3787992	1	9
+Zemzem Corba	Kızılkaya Ticaret Merkezi, Selçuklu	3249870	3794790	1	9
+Zeze Çorba	Nalçacı Cad, Ahmet Hilmi Nalçacı Cd. Tanyeli Apt Altı No: 19/F, Selçuklu	3248895	3788137	1	9
+Zeze Çorba	Mesaj Cad, Selçuklu	3252322	3800929	1	9
+Çorba Diyarı	Çelik Gülersoy Cd. No:28, Safranbolu	3268470	4124992	1	9
+Corner No: 14	Köşk Apartmanı, 62030. Sk. No:14B, Seyhan	3532557	3699754		9
+Çorba Mola	Ankara Caddesi 10, Gölbaşı	3280471	3980159	1	9
+Waffle Corner	Arjantin Caddesi, Turan Emeksiz Sk. No:7, Çankaya	3286496	3989655	2	9
+Hipodrom Çorbacısı	İnönü Cad. 90 B, Osmangazi	2907705	4020007	1	9
+Jimmy's Corner	Kent Plus Ataşehir, Ardıç Sokak 8	2929954	4081689	2	9
+Beyoğlu Çorbacısı	Aydınlı Yolu Cd no: 137/A, Pendik	2925338	4087564	1	9
+Çoruh Pastaneleri	Şinasi Dural Cd. 97/A, Tuzla	2930628	4083873	2	9
+Çorapçılar Kuyumculuk	Arasta sokak no:8, Yenişehir	2965034	4026227	33	9
+Sultanahmet Çorbacısı	Denizer Caddesi 19A, Kartal	2917003	4091496	1	9
+Bolu Çorbacısı	Türkiye Petrolleri İçi, Mehmet Akif Ersoy Blv. No: 43/A, Bolu	3158972	4072908	1	9
+Çorbacı Mülayim	NO:, Atatürk Blv. No:17, Düzce	3116286	4083998	1	9
+Şimarık çorum	Aynalı Sk. No:7, Çorum	3495321	4054771	33	9
+Çorbam Sakarya	Adnan Menderes Cd. no:8/A, Adapazarı	3040302	4077245	1	9
+Çorba Keyfi	Kemal Sunal Cd, İzmit	2997985	4077422	1	9
+Çorbacızade Konuralp	Düzce üniversitesi yaya girişi karşısında, Şok marketin yanında Düzce	3117507	4090085	1	9
+Çorbacı Çiko	Necmi Hoşver Cd. NO:22 C B Blok, Düzce	3116839	4089553	1	9
+Başkent Çorbacısı	Bağlar Cd, Safranbolu	3268270	4125297	1	9
+Çorbacı Suat	Uzun Mehmet Cd. No:8, Zonguldak	3178769	4145452	1	9
+Kurupelit Corbacisi	Atatürk Bl. No:83/A, Atakum	3623131	4136313	1	9
+Vitamin Çorba	Ulus Cd. No:91, Canik	3636012	4126868	1	9
+Varil Çorba	Adnan Menderes Blv No:12, Şahinbey	3732068	3703346	1	9
+Çorbacı Halit	Şoför Ali Cd, Şehitkamil	3738342	3707827	1	9
+Özlem Çorba	Kurtuluş Cd, Sinop	3514950	4202456	1	9
+Çorakyüzü Köyü	Çorakyüzü Köyü, Duragan	3524792	4139703	4	9
+Çorbacı Yasin	Devlet Sahil Yolu Cd. No:591/B, Ortahisar	3966063	4099402	1	9
+Frıendly Corner Restoran	3025. Sk, Çeşme	2630510	3832582	1	4
+Corvet Veteriner Klinigi	Arapsuyu, Arapsuyu Mah. 621.Sokak Aslanlı Villa No:1/3A, 621. Sk, Konyaaltı	3065443	3687593	33	9
+Kültür Çorbacı Restaurant	Bahtılı Köyü Köyü/, 75. Yıl Cd. No:70, Kepez	3064903	3690758	1	9
+Çorbacı Nail Usta	Ahmet Ali Ağa Blv. No:37/A, Kumluca	3028528	3636425	1	9
+Çorbacı Şafak Lokantası	Narenciye Sk, Kumluca	3028560	3636546	1	9
+Corendon Playa Kemer	Başkomutan Atatürk Caddesi 195, Kemer	3057087	3668773	4	9
+Cornelia Golf Club	Belek, Serik	3108305	3684300		9
+Aslan Corner Hotel	SARAY MAHALLESİ ATATÜRK BULVARI, Atatürk Caddesi NO:93, Alanya	3199001	3654578	4	9
+Corner Gastro Pub	Deniz mahallesi Uygur Caddesi, 49308 sk No 19 A, Mezitli	3444387	3668607	1	9
+My Corner Restaurant	Cemal Gürsel Blv, Manavgat	3139874	3678271	1	9
+Gazi Çorba & Köfte	Akçay Cd, Gaziemir	2714194	3831267	1	9
+Corner Boutique Hotel	Yalı Cd. No:52, Didim	2728887	3735805	4	9
+Çorbacı Engin Usta	205. Sk. No:6/A, Buca	2719270	3837152	1	4
+Pusula Corba & KokoreÇ	9 Eylül Cd, Çiğli	2704481	3852258	3	9
+Dede Çorba Bostanlı	Yalı Blv. No:516/A, Karşıyaka	2709699	3845803	1	9
+Köşem Çorba Salonu	İkbal Sk, Malkara	2690358	4089490	1	9
+Tas Çorba Bornova	Mustafa Kemal Cd. No:114/C, Bornova	2720504	3846167	1	9
+Corner Jazzy's Lounge	5515. Sk. 7 A, Yunusemre	2738857	3861094	2	4
+Malabadi Çorba Salonu	İsmet İnönü Cd. No:49, Bodrum	2740749	3703986	1	9
+Çörrek Cafe and Patisserie	Atatürk Blv. 72/A, Efeler	2783316	3784594	33	9
+Çorbaci Osman Usta	Şht. Asteğmen Süleyman Çamlıca Blv, İncirliova	2771604	3785503	1	9
+Corner Sports Bar	27. Sokak 6, Efeler	2784460	3784810	2	9
+Çorbacı Nedim Usta	8 Eylül Cd. No:200/A, Yunusemre	2741221	3861261	1	9
+Ömür Pide Çorba	334. Sk. No:3, Nazilli	2832759	3791492	1	4
+Efsane Rumeli Çorba	İstasyon Blv. no:17/a, Nazilli	2832669	3791451	1	9
+Okyanus Lokanta&Çorba	Atatürk BulvarıNo:31, Menteşe	2835728	3721049	1	9
+Azmak Çorba Salonu	Nergiz Sk. No : 7 D:1, Ula	2832476	3705180	1	9
+Acar Köşe Çorbacısı	İsmet İnönü Cd, Bandırma	2796893	4035220	1	9
+Has Bi Corba	İstanbul Cd No:197 D:A, Osmangazi	2906082	4020896	1	9
+Çörek Otu Fırın	FETHİYE M, Nilüfer	2897636	4023238	33	9
+Silverside Hotel Çorlu	Çorlu Havaalanı karşısı ÇORLU	2791120	4111348	4	9
+Çoruh Et Lokantası	İstiklal Cd. No:59 D:B, Avcılar	2870700	4100003	1	9
+Çorlu İngilizce Anaokulu	Barbaros 2. Sokak 13, Çorlu	2782042	4115641	10	9
+Çorlu Açı Koleji	Ahmet Priştina Cd. No:36, Çorlu	2781712	4115026	10	9
+Çorlu kahve durağı	Tütün Sokak 1, Çorlu	2781475	4115532	2	9
+Çorlu Anadolu Lisesi	Kısmetağacı No:1, Çorlu	2782472	4115926	10	9
+Çorlu Beşiktaşlılar Derneği	Dr. Nusret Fişek Sk, Çorlu	2782117	4115001	20	9
+Hamido Baklava Çorlu	Çetin Emeç Blv. No:142 D:144, Çorlu	2783231	4114853	33	9
+Anadolubank Çorlu Şubesi	Kazımiye Mahallesi Salih Omurtak Caddesi No:26A, Tekirdağ	2783191	4115271	12	9
+Abant kahvecisi çorlu	Orion avm, Çorlu	2783379	4115036	2	9
+Çorlu Fenerbahçeliler Derneği	Baydar Sokak 2, Çorlu	2782888	4115168		9
+Merfa Otomotiv Çorlu	Türgücü kavşağı İstanbul Cad. E-5 üzeri no:36, D:1, Çorlu	2786581	4114021	33	9
+Çorlu Oto Ekspertiz	5. Sk. No:9 D:2, Çorlu	2784575	4114591	27	4
+PepsiCo Çorlu Factory	Sefa Cad No: 39, Ergene	2769323	4133763	33	9
+Çorlu Tren Istasyonu	İstasyon Cad, Çorlu	2777857	4117737	30	9
+Çorlu Thrace College	Cumhuriyet Cd, Çorlu	2787510	4114921	10	9
+Fibabanka Çorlu Şubesi	Eski Hükümet Caddesi 7, Çorlu	2780065	4116152	12	9
+Çorlu Gözlüx Optik	Salih Omurtak Cd. No:128, Çorlu	2781022	4115705	33	9
+Çorlu Final Kurs	İnan Plaza, Fikir Sk. No:27 Kat 5, Çorlu	2781323	4115539	10	9
+Çorlu Doğay Restaurant	Hürriyet Cd. No:6 D:1, Çorlu	2780464	4114335	1	9
+Balat Corner Tekel	Çınçınlı Çeşme Sk. 5 a, Fatih	2894564	4103524	33	9
+Hebun ÇOrba Evİ	HEBUN ÇORBA EVİ, Kemal Atatürk Cd no:3a, İstanbul	2900436	4109465	1	9
+Des Corner Pub	Zambak Sk. No:1, Beyoğlu	2898291	4103657		9
+Cortiletto Pizzeria ve Bar	Ahmet Fetgeri Sok. No:22, Şişli	2899563	4104868	1	9
+CoreLab Pilates Studio	Büyükdere Cad. Ejder Apt. No:63 K:7 D:14, Şişli	2899820	4106682		9
+Memişin Çörotu Gavesi	Cumhuriyet Cd, Gölhisar	2951411	3715539	2	9
+Korkuteli Çorbacım Restaurant	Ziraat Bankası Arkası, 807. Sk. No:3/A, Korkuteli	3019896	3706684	1	9
+Halil Efe Çorbacısı	53. Sk. No:1, 15300, Bucak	3060168	3746254	1	4
+Miss Çorba Restoran	Seyit Harun Blv. NO:42/B, Seydişehir	3184761	3742243	1	9
+Arden Corba ve Kofte	Ahmet Hilmi Nalçacı Cd. NO:71, Selçuklu	3249306	3788628	1	9
+Yusufeli Coruh Doner	Maral Sk. No:14, Odunpazarı	3048997	3976495	1	9
+Meşhur Polatlı Çorbacısı	Hacı Bayram Veli Blv. No:3, Polatlı	3214596	3957692	1	9
+Polatlı Çorba Dünyası	Bağlıca Blv. No:31/C, Etimesgut	3265321	3989682	3	9
+Taş Fırın Çorbacısı	Adalet Mah. Konya Ereğli Cad. No: 1081/A, Karapınar	3351328	3771517	1	9
+Meşhur Çorbacı Kokoreç	Atatürk Blv. No:105, Talas	3555646	3868697	1	9
+Çorbacı Hasan Usta	Gen. Dr. Tevfik Sağlam Cd No:59, Keçiören	3284262	3997194	1	9
+3 Cores Roastery	Sezenler Sk. 10/A, Çankaya	3285179	3992681	2	9
+Katre Corba ve Kebap	Erkilet Blv. No: 137, Kocasinan	3546835	3875436	1	9
+Kemal Koçak Corner	Aşık Veysel Blv. No:22, 38030, Melikgazi	3552672	3872382	1	9
+Tarihi Beykoz Corbacisi	AŞAĞI NOHUTLU, Lise Cd. NO 17B, Yozgat	3481030	3982265	1	9
+Bostanoğlu Çorba Ciğer	Kainat Sk. No:43, Pendik	2927660	4086268	1	9
+Cajun Corner Pendik	Burhan Toprak Cd. 29 B, Pendik	2922812	4087634	1	9
+Cafe Cordon 212	Yazmacı Tahir Sk. Kuroğlu Apt, Maltepe	2909423	4095285	1	9
+Tarihi Maltepe Çorbacısı	Rıhtım Cd. no:11, Maltepe	2912740	4092260	1	9
+Özen Kokoreç ve Çorba	Alemada''g Cd, Ümraniye	2908105	4102367	3	9
+Şölen Çorba Dumankaya	Dedepaşa Cd No:2, Pendik	2930342	4094170	1	9
+Çorba Dünyası Eryaman	Malazgirt 1071. Cd. No:49, Etimesgut	3265505	3998553	1	9
+Corum Ece Holding	Organize Sanayi Bölgesi, Çorum	3484907	4048446	33	9
+Çorum Doğa Koleji	Söğütlüevler Cd. No:4, Çorum	3494497	4056283	10	9
+Çorum Millet Bahçesi	Tarım Caddesi, Çorum	3494011	4054453	20	9
+ÇOrum PİZza WİNgs	Pizza Wings AHL PARK AVM, Çorum	3494783	4054462	1	9
+Kuaför Fatih Çorum	Üçtutlar 3. Sk. No:20/A, Çorum	3495592	4055571	33	9
+Corum Devlet Tiyatrosu	Hamit Kaplan Caddesi 3, Çorum	3496442	4055484		9
+Corum Beyaz Otel	Albayrak 5. Sk. NO:4, Çorum	3495847	4055206	4	9
+Çorum simitci dünyası	Gazi Cd. 58 C, Çorum	3495951	4055177	1	9
+Corum Kafkas Cami	Çorum	3496107	4053347	8	4
+Çorum Hitit-KYK	Çepni Mahallesi Akkent, Çorum	3492928	4053726	4	9
+Çorum Fen Lisesi	Çorum	3492660	4053800	10	4
+Çorum Özel Hastanesi	Buhara 11. Sokak 6, Çorum	3496255	4057223	5	9
+ÖZ OBA Çorba	Şahinbey Caddesi 51, Çekmeköy	2919209	4101943	3	9
+Sivas Kelle Çorbacısı	Kerim Çavuş Cd, Sivas	3702013	3974845	1	9
+MAKAM Çorba & Köftecim	Sivas	3700296	3973095	1	4
+Üstad Çorba Restaurant	Aşağı Bağlar Mah. İsmet Paşa Cad. No:133 Zemin Kat No:2, Yeşilyurt	3829666	3833040	1	9
+Çorbacı Lezzet Kazanı	Atatürk Blv. NO:406/A, Altınordu	3790918	4097604	1	9
+Corylus Cafe & Patisserie	Çıtlakkale MAH. No:129 A-C (Carrefour KARŞISI, İnönü Cd. No:129/J, Giresun	3837109	4090821	2	9
+Meshur Corbaci Yesilkent	Erzincan Kapı Sk, Yakutiye	4127113	3990542	1	9
+Baca Corba Kofte Evi	Fatih mahallesi bin evler sosyal tesisleri no, D:9, Edirne	2658875	4165898	1	9
+Güderler Et Lokantası ve Çorbacı	Gazi Mustafa Kemal Blv, Yenişehir	3457077	3677538	1	9
+Corner Döner Kebab House	Liman Cd. no:90, Manavgat	3138752	3676668	1	9
+Çorbacı Neco Zavallı Kurufasülyeci	5. Sk. no : 78/A, Gaziemir	2713464	3832423	1	4
+Koza Restaurant – Çorba & Izgara	427. Sk. 3/B, Didim	2727509	3735694	1	4
+Erkoclar Corba and Sulu Yemek	Ergene Büyük Çarşısı Merk 538. Sokak, Bornova	2721858	3846751	1	9
+Canbaz Kofte Corba Salonu	Mustafa Aksekili Sk. Ana Apt 40/A, Biga	2724181	4022761	1	9
+Meshur Corbaci Nalbantin Yeri	514. Sk. No:1 D:A, İncirliova	2771940	3785421	1	4
+Corek Otu Bayan Kirathanesi	Batı Aydın Blv. No:31, Efeler	2783937	3783489	2	9
+Köfteci Murat Usta Çorbacı	Tepecik Blv. No:31, Efeler	2785529	3783828	1	9
+Çorbacım Metin Ustanın Yeri	No:, 601. Sk. No:20, Efeler	2785231	3784000	1	4
+Kelebek Izgara Ve Çorba Salonu	Fikir Sokak 15A, Nilüfer	2897396	4023267	1	9
+The Core Coffee Roastery&Eatery	Operatör Cemil Topuzlu Cd. No:7, Kadıköy	2904805	4097389	2	9
+CoreZone Personal Training Studio	Bağdat Cad. No:343, Kadıköy	2907369	4096435	24	9
+AQUA Dental Clinic Corlu	Kazımiye Mah. Salih Omurtak Cad Kılıçoğlu Plaza A Blok Bina No:22/1, Çorlu	2783264	4115250	6	9
+SİMİT Sarayi ÇOrlu OrİOn	Cumhuriyet Blv. No:4, Çorlu	2783416	4114991	33	9
+Akbank Emlakkonut/Çorlu Şubesi	Kazımiye Mahallesi Salih Omurtak Caddesi No:243, Tekirdağ	2783370	4115219	12	9
+Optimed International Corlu Hastanesi	Kılıç Ali Paşa Cd. 36/1, Çorlu	2782979	4115070	5	9
+Mektebim Çorlu Armada Anaokulu	Zafer Mah. Cumhuriyet Bulvarı No : 9 Armada City Plus 1. Etap, Çorlu	2783587	4114512	10	9
+Odak Dil Kursu Çorlu	Eski Bağlar Cd. 13A, Çorlu	2784899	4115858	10	9
+Newarc Vitrifiye Fabrikası Çorlu	Çorlu, Ergene	2767321	4125416		9
+Çorlu Atatürk Uluslararası Havalimanı	Çorlu	2790864	4112690		4
+Corlu Travel Travel Agency	kemalettin mah.salih omurtak cad.tülümenler iş merkezi çorlu travel	2780318	4115964		9
+Çorlu Güler Sürücü Kursu	Kemalettin Mah. Salih Omurtak Cad. Gür İş Merkezi No:180 Kat:5/81, Çorlu	2780421	4115919	10	9
+Çorlu Trakyalılar Dernek Lokali	Mandıracı 1. Sokak 22, Çorlu	2779928	4115690		9
+Çorlu Yükselen Eğitim Kurumları	Salih Omurtak Cd. no:136/1, Çorlu	2780953	4115723	10	9
+AtlantİS Pet Market ÇOrlu	Şeyh Sinan Kervancı City 4, Anafartalar Cd. No:6/4. A D:4 Altı, Çorlu	2778074	4115168	33	9
+Corlu Bilim ve Sanat Merkezi	Gülnihal Sk. No1, 59850, Çorlu	2780051	4113854	10	9
+Terbiyeli Çorba Et Köfte	Atatürk Cd, Silivri	2824370	4107498	1	9
+Çorbada Tuzun Olsun Derneği	Başkurt Sk. No:14, Beyoğlu	2898554	4103407		9
+Efe Çorba 1 ENDER	Piri Esat Cd. No:13 E 42030, Karatay	3250560	3786694	1	9
+Oğuz Baran Lokantası-Çorbacı	Sitesi 3241 no: Yeni Mahallesi Sanayi Caddesi, Isparta	3055293	3777464	1	9
+Varlık Köfte ve Çorba Salonu	Serdar Sk. No: 12, Bozüyük	3005160	3990343	1	9
+Meşhur Çorbacı Koca Usta	Cumhuriyet Mahallesi ipek sok no :2, Sivrihisar	3153878	3944838	1	9
+Natura Corner Cafe Bistro	Yasemin Sk, Selçuklu	3250671	3797169	2	9
+Altıyol Çorbacısı ve Yöresel Yemekler	80003. Sk. No:10A, Çukurova	3531568	3703069	1	4
+Corba Dunyasi Balgat Subesi	Ceyhun Atuf Kansu Caddesi 44B, Çankaya	3281639	3990284	1	9
+Okanta Çorba Kebap Dürüm	25 Mart Mahallesi, Şehit Cem Ersever Caddesi Yenimahalle Beledyesi	3279239	3995730	1	9
+Yakamoz Kebap ve Çorba Salonu	Ekici Mahallesi E-90 karayolu üzeri, Aksaray Ankara Yolu no:17, Şereflikoçhisar	3354095	3893557	1	9
+Çorbacı Bülbül EROL USTA	Menderes Cd. No:84, Kırıkkale	3351431	3984051	1	9
+HOME Garden Tantuni&Corba	264. Sokak, Kırıkkale	3345675	3987132	1	9
+Chef's Corner Bistro Cafe	Tatlıkuyu Mah. Güney Yanyol Cad. No: 310, İç Kapı Gebze Center No: 205	2944278	4079486	2	9
+Mert Yemek Izgara Çorba	Kayışdağı Cd. no 131 D:1, Ataşehir	2912253	4097818	1	9
+Çorba Dünyasi Etlik Keçiören	Ayvalı Mahallesi, Gazze Cd. No:30A, Keçiören	3282158	3997260	1	9
+Arzu Pide Kebap Çorba	Altındağ	3296375	3997398	1	4
+QNB Finansbank Corum Subesi	İnönü Cd. No: 63, Çorum	3495168	4054639	12	9
+Çorum Halk Eğitimi Merkezi	Akpınar Caddesi 2, Çorum	3495009	4055598		9
+Özel Çorum Ada Koleji	Üçtutlar Mah. Gülkent Cad. Binevler Ayarık Mevkii No:83, Çorum	3495326	4055503	10	9
+Çorum Rehberlik ve Araştırma Merkezi	Cemilbey Cd. No:26, Çorum	3495266	4053758	10	9
+Cajun Corner Atakum Marina	Atakum Bulvarı no:21/A	3623014	4137127	1	9
+Varil Çorba Karataş Şubesi	Şahintepe mahallesi 400, Nolu Cd, Şahinbey	3734265	3701592	1	9
+Kalealtı Çorbacısı Mehmet Usta	Kadı Osman Sokak 18, Şehitkamil	3738340	3706825	1	9
+Aşiyan Çorba ve Et Haşlama	Şht. Polis Aydın Güler Sk. No:3, Altınordu	3788514	4098214	1	9
+Çoruh Park Düğün Salonu	Erzurum Cd. No:71, Artvin	4183244	4118779		9
+Özel 2 Çorba Ve Döner Salonu	Fetvane Sk. 9/3, Çanakkale	2640171	4014944	1	9
+Kepcenin Yeri Corba ve Kebap Dunyasi	Atatürk Blv. 226/A, Konyaaltı	3061454	3685022	3	9
+Uysal Antalya Kuyu Tandır Çorbacı	Şht. Binbaşı Cengiz Toytunç Cd. 30/A, Muratpaşa	3070854	3688859	1	9
+Karsiyaka Pide Kebap Corba Salonu	Berin Taşan Sk 28 A, Karşıyaka	2711358	3845997	1	9
+Özgenler Pide Çorba Kebap Lahmacun	Gün Sazak Bulvari N:50/B, Karşıyaka	2711165	3846753	1	9
+Babadan yadigar çorbacı sogukkuyu karşıyaka	1830/2. Sokak 2B, Karşıyaka	2711550	3846712	1	9
+Nazilli Pide Pizza Çorba Kebap	Atatürk Cd. No:67/A, Dikili	2689485	3907830	1	9
+Altın Tat Pide Çorba Salonu	Yıldırım Beyazıt Cd. no 193a, Bornova	2719611	3844131	1	9
+Corendon Iassos Modern Resorts Hotel	Kıyı Kışlacık Köyü Cami, Merkez Sokak 25, Milas	2754237	3726241	4	9
+Efeler ÇOrba Yemek Kebap Salonu	Günebakan Cd. No:8 / A, Efeler	2782633	3784415	1	9
+Demirel Pide Izgara Çorba Salonu	şehit Osman Ergün sokak no 1, Ödemiş	2799063	3823176	1	9
+Günçalı Lezzet Dünyası Çorba Ve Kebap	Şht. Mümin Mutlu Sk. No:7 A Blok, Nilüfer	2897720	4023743	1	9
+Corlu Mimar Sinan Anadolu Lisesi	Bülent Ecevit Blv. No:37/C, Çorlu	2783473	4114110	10	9
+Sun Rent a Car Çorlu	Cahit Sıtkı Tarancı Cd. 5A D:1, Çorlu	2783125	4115329		9
+Tuna Corba Kofte Ciger Salonu	İstanbul Cd. No:13, Lüleburgaz	2735162	4140811	1	9
+Gül Dilek Güzellik Salonu Çorlu	Salih Omurtak Cd. No:36/B, Çorlu	2783037	4115295	33	9
+Çorlu Ticaret Borsası Ve Anadolu Lısesı	Esentepe Mah, Çorlu	2784021	4115344	10	9
+Ozel Corlu Kucuk Seyler Anaokulu	Önerler Mah. Süleyman Çelebi Cad. No:9 (E-5 üzeri Ford Otomotiv Arkası, Çorlu	2786566	4114603	10	9
+Ozel Corlu Yeni Nesil Anaokulu	Ziya Gökalp 4. Sokak 5, Çorlu	2787613	4114482	10	9
+Liva 59 Çorlu Düğün Salonu	Mahallesi, Kantarcı Sk. No:1 D:C, Çorlu	2779976	4116180		9
+Yeni Avrupa Çorlu Sürücü Kursu	Yıldız İş Merkezi, Kumyol Cd. D:11, Çorlu	2780368	4115884	10	9
+Muhtarın Bahçesi - Çorlu Erdal Dağlı	Çorlu Seymen Köyü İstikameti E-5 Yolu Üzeri (Topçu Kışlası Karşısı)	2795208	4109658	17	9
+Ünsal Kardeşler Arnavutköy Çorba Salonu	Fatih Cd. No:3/b, Arnavutköy	2874142	4118361	1	9
+Özmeram Çorba & Izgara sulu yemek	Sultan Cd 1/A, Selçuklu	3250700	3794921	1	9
+Muhteşem Kebap & Çorba & Balık Restorant	Erkmen Yolu Sokak 57, Bolvadin	3103498	3871005	1	9
+Experix Kurumsal Oto Ekspertiz Corum	Ankara Yolu 3. Cd. No:29, Çorum	3491777	4051975	27	9
+Bekiroğlu Konağı Çorum Cafe Bistro	Karakeçili Mah, Çorum	3495469	4055191	2	9
+Çorum Valiliği Ek Bina-1	Gazi Cd. No:55, Çorum	3495939	4055240		9
+Çorum Özel Akar Sürücü Kursu	Çorum Merkez Eski Vergi Dairesi Çaprazında Burger King Yanında	3495849	4055170	10	9
+Umut Çiçekçilik Çorum Bahabey caddesi	Bahabey Cd. No:7/A, Çorum	3496350	4055143	33	9
+Ziraat Bankası Mecitözü/Çorum Şubesi	Tutluk Mahallesi Şht.Mustafa Eker Caddesi No: 40 19700 Mecitözü Çorum	3529591	4052076	12	9
+Ziraat Bankası Alaca/Çorum Şubesi	Denizhan Mahallesi Atatürk Meydanı No: 17 19600 Alaca Çorum	3484143	4016857	12	9
+7/24 Paça Çorba Salonu	Malatya Cd. No:23c, Elbistan	3719292	3820211	1	9
+Kasap Ziya Ocakbaşı Çorba Salonu	Cumhuriyet cad no 48 Cumhuriyet cad no /48, Dereli	3844953	4073696	1	9
+vodafone coruh iletisim-sinan ARSLAN	PTT Cd. no:10, Borçka	4167780	4136322	33	9
+Ayvalık Paşa Çorba Salonu IZZET DURKO	Talatpaşa Caddesi 14, Ayvalık	2669362	3931825	1	9
+Ozenen Pide Kebap Doner Corba Salonu	Evka 1, Gazi Osman Paşa Cd. no 167/A, Buca	2717987	3839332	1	9
+Masal Pide Kebap Çorba Pizza Lahmacun	masal pide, 617. Sk. no 8/a, Bayraklı	2718461	3846573	1	9
+Salihli Divan Odun Köfte ve Çorba Salonu	Çarşı Çimentepe Cad. Çimentepe cad: No:9/1 Manisa eski ptt arkası, Şehzadeler	2743091	3861340	1	9
+Efsane Çorba Salonu - Meşhur Çine Köftesi	394. Sk. No:1, Çine	2805989	3761008	3	4
+Ustam Corba Odun Kofte ve Kebap Salonu	Cumhuriyet Cd. no:50, Alaşehir	2851681	3835310	1	9
+Artvin Çağ Kebap Pide ve Çorba Salonu	Güzelyalı Eğitim Mahallesi, Kazım Karabekir Cd. (Feribot iskelesi, Mudanya	2892844	4035477	1	9
+Necati Usta Çorba & Izgara Salonu Güzelyalı	Atatürk Cd. Arkur Yener Sitesi No:5/A No:5/A, Mudanya	2892799	4035440	1	9
+Dis Hekimi Hamit Coskun Corlu Dent	Salih Omurtak Cd. No:51/3 D:4, Çorlu	2781892	4115479	6	9
+Namık Kemal Universitesi Corlu Muhendislik Fakultesi	Üniversite 1. Sokak 13, Çorlu	2781764	4118138	11	9
+Özel Çorlu Keşif Kişisel Gelişim Kursu	Hasan Ali Yücel Cd. 47/A, Çorlu	2782129	4114779	10	9
+Otorapor Çorlu Yeni Sanayi Oto Ekspertiz	Zafer Bakım Onarım 7. Sokak Yeni Sanayi Sitesi No:25 59860 D:No:25, Çorlu	2783836	4114575		9
+Çorlu General Basra Saran Spor Stadyumu	Salih Omurtak Cd. No:128, Çorlu	2781016	4115815	24	9
+Arif Usta Pide, Çorba ve Izgara Salonu	Çamlaraltı Mahallesi Doğan Demircioğlu Caddesi, Kınıklı Cd. 47/A, Pamukkale	2909255	3775023	1	9
+ÖZKAN USTA ÇORBA KOKOREÇ PiDE ve LAHMACUN SALONU	Ambarcı Cd. No:15A D:B, Datça	2768372	3672456	1	9
+Akbaşlar Kasabi Köfte Izgara Çorba Ve Kahvalti Salonu	Akhisar Gölmarmara Yolu	2787792	3882140	1	9
+Cbsk Arena Corlu Belediyesi Kapalı Spor Salonu	Bulutlu Sokak 38/1, Çorlu	2782178	4114278	24	9
+ÇORLU ÖZEL BÜMED MEÇ Anaokulu, İlkokulu ve Ortaokulu	İstanbul Cd. NO: 50, Çorlu	2787102	4113836	10	9
+Çorlu Nil src 5 Kursu (ADR Kursu)	Salih mutfak caddesi no 164, Çorlu	2780586	4115863	10	9
+Corum Hacettepe Isitme Cihazlari Satis ve Uygulama Merkezi	Cenk Apartmanı, Yeniyol mahallesi gazi caddesi cenk apartmanı29/3, Çorum	3495653	4055079	6	9
+Özel Çorum Algı Özel Eğitim ve Rehabilitasyon Merkezi	Zafer 10. Sk. No:2, Çorum	3497248	4053792	10	9
+Meydan PİDe Davutlar ÇOrba PİZza Lahmacun BozdoĞAn PİDesİ	Atatürk Cd. no60/B, Kuşadası	2729422	3773881	1	9
+Ozel Corlu Doga Dent Agiz Ve Dis Sagligi Poliklinigi	Çetin Emeç Blv. No:124 D:126A, Çorlu	2782957	4114885	6	9
+Çorbabeyi	İlhami Ertem Cd. Esıla Apt Blok No: 21, Edirne	2658328	4166619	1	9
+cornerhotellaleli	Atatürk Bulvarı 30, Fatih	2895378	4100984	4	9
+Corbacimmm	Terminal Cad, Yakutiye	4125486	3990897	1	9
+Çorbadayız	Adres:, Kayışdağı Cd. No:131/B Kat 1, Ataşehir	2912255	4097823	1	9
+Tahtakale Çorbacısı	Tahtakale Caddesi 20, Edirne	2655390	4167340	1	9
+Cork Inn	207. Sk. No:32/A, Marmaris	2826071	3684782	1	4
+Corner lounge	Mustafa Kemal Bulvarı 8, Eyüpsultan	2892789	4107980		9
+Şampiyon Çorbacı	47. Sk. No:50, Muratpaşa	3070308	3688836	1	4
+Corendon Airlines	Güzeloluk Mah, Muratpaşa	3077814	3686729		9
+Kaia Coracesium	Konaklı, Konaklı Köyü Yolu No:07400, 07070, Alanya	3189844	3659282	4	9
+Şefim Çorba	Gazipaşa	3230650	3626736	1	4
+Çorapçıoğlu Kuyumculuk	Şehitler Blv no:9/c, Karşıyaka	2709848	3845754	33	9
+Çorbaci Azizusta	Melis Sk. No:2, Soma	2760509	3918652	1	9
+Çorbacı İsa	30 Ağustos Cd. 3-1, Simav	2897925	3908831	1	9
+Meşhur Çorbacı	Cemal Gürsel Caddesi 37, Gölbaşı	3281035	3979087	1	9
+Olympic Corner	1. Değirmen Sk. No:9, Osmangazi	2905953	4018903	24	9
+Çorbacı Veysel	Dr. Rüştü Özüt Caddesi 12, Karacabey	2835817	4021605	1	9
+Çorbacı Müdavim	Dr. Gürkan Ceylan Cd. 54A, Gaziosmanpaşa	2891410	4108224	1	9
+Corlu Vega	Uğur Mumcu Caddesi 6, Çorlu	2781831	4115611	6	9
+Çorlu Kaymakamlığı	Taşkent Caddesi 28, Çorlu	2782974	4114577		9
+Çorlu Kaymakamlığı	Taşkent Caddesi 28, Çorlu	2783128	4114519		9
+Çorlu Arıfırın	Eski Bağlar Caddesi 18-20, Çorlu	2784793	4115369	33	9
+Corlu Koleji	Çorlu	2782902	4114797	10	4
+Çorlu Herbalife	İstikbal Sokak 26, Çorlu	2787803	4115385	2	9
+Çorlu Cam	Yaşar Doğu Cd. No: 55, Ergene	2777269	4119003		9
+Çorlu Belediyesi	Salih Omurtak Caddesi 139, Çorlu	2780091	4116018		9
+Çorlu Medikal	Salih Omurtak Cd. No:128/B, Çorlu	2781015	4115707	7	9
+Corlu playhouse	Rumeli Mahallesi Emirgan Caddesi White Life Sitesi C Blok No:12, D:1, Çorlu	2781032	4114719	10	9
+Bambi Çorlu	Bülent Ecevit Bulvarı 106/2, Çorlu	2780870	4114858	33	9
+Korkmaz Çorba	KORKMAZ ÇORBA, Yunus Emre Cd. No:15, Çorlu	2779924	4115451	1	9
+Bolero Çorap	Dolmabahçe Caddesi 12, Arnavutköy	2870005	4118142		9
+Alkatek Çorap	Sinan Sokak 7, Bayrampaşa	2889938	4102980	33	9
+Corner Hotel	Çağdaş Sokak 3, İpekyolu	4338867	3849872	4	9
+Şölen Çorba	Bağdat Cad. No:50, Kadıköy	2904033	4098279	1	9

@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_58_75 3_65_79 3_58_82 3_55_81 3_79_82 3_82_81 3_54_75 3_53_77 3_54_76 3_57_81 3_62_73 3_81_82 3_56_73 3_53_76 3_52_80 3_57_80 3_70_74 3_58_77 3_58_81 3_59_81 3_71_81 3_53_79 3_62_82 3_55_79 3_53_78 3_60_81 3_64_75 3_52_79 3_55_76 3_52_78 3_52_81 3_53_83 3_53_82 3_58_80 3_65_72 3_56_75 3_55_73 3_57_73 3_61_73 3_60_79 3_60_75 3_54_83 3_63_81 3_67_76 3_59_72 3_60_74 3_59_73 3_58_73 3_60_72 3_57_82 3_68_73 3_56_74 3_72_73 3_72_82 3_58_72 3_61_79 3_57_76 3_56_80 3_60_73 3_63_73 3_64_73 3_64_72 3_62_81 3_55_75 3_67_72 3_65_80 3_68_72 3_55_74 3_69_73 3_82_82 3_55_82 3_72_74 3_56_82 3_74_74 3_69_81 3_73_75 3_54_77 3_77_74 3_71_77 3_79_81 3_54_74 3_54_78 3_54_73 3_71_73 3_68_78 3_69_75 3_60_76 3_55_83 3_74_79 3_69_77 3_54_79 3_54_80 3_54_81 3_66_81 3_54_82 3_74_73 3_55_77 3_55_78 3_66_74 3_70_77 3_74_82 3_57_75 3_59_80 3_55_80 3_57_77 3_56_77 3_56_76 3_56_79 3_60_82 3_57_79 3_57_74 3_62_76 3_86_79 3_63_82 3_76_75 3_72_72 3_78_75 3_61_82 3_59_78 3_59_74 3_61_74 3_63_75 3_63_74 3_64_74 3_59_75 3_61_75 3_65_75 3_59_76 3_59_77 3_62_77 3_61_77 3_62_78 3_63_77 3_78_77 3_64_79 3_62_79 3_60_78 3_60_77 3_65_77 3_65_81 3_68_75 3_67_75 3_66_76 3_68_76 3_70_73 3_70_76 3_71_76 3_71_74 3_64_81 3_67_78 3_70_78 3_67_79 3_66_79 3_70_79 3_59_82 3_63_80 3_62_80 3_64_80 3_61_81 3_82_79 3_66_80 3_67_80 3_67_81 3_70_80 3_70_81 3_64_82 3_65_82 3_67_82 3_68_82 3_69_80 3_71_72 3_72_71 3_73_72 3_71_79 3_73_82 3_73_80 3_71_83 3_73_73 3_73_81 3_73_76 3_78_81 3_74_81 3_75_81 3_85_80 3_67_83 3_64_83 3_68_83 3_75_73 3_75_74 3_75_79 3_76_76 3_75_75 3_76_78 3_79_74 3_78_79 3_81_74 3_79_76 3_80_76 3_80_75 3_75_80 3_76_81 3_82_75 3_70_83 3_70_84 3_82_76 3_77_80 3_77_81 3_78_80 3_77_82 3_78_82 3_75_82 3_80_79 3_80_80 3_80_81 3_81_81 3_83_77 3_83_75 3_84_74 3_84_80 3_84_78 3_85_77 3_88_79 3_89_74 3_86_77 3_86_76 3_83_82 3_85_81 3_86_81
+Koreli OTEL	Deniz Cd, Kumluca	3047117	3629676	4	9
+Körezli Sigorta	8. Sokak 22, Salihli	2813452	3848535		9
+Korto Istanbul	Kuruçeşme Mahallesi Muallim Naci Caddesi, ÖksüzÇocuk Sk No: 7, Beşiktaş	2903531	4105941	1	9
+Korupark İstanbul	Bahçeköy Cd. No:81, Sarıyer	2901623	4116150		9
+Korukent Restaurant	Konya	3232276	3776607	1	4
+Körfez Emlak	Kıyak Sk. No:9/A, Körfez	2978045	4076280		9
+Köroğlu Konağı	Sarıalan Mevkii, 14100 Merkez, Kartalkaya Yolu, Bolu	3179453	4063264	4	9
+Altın Koru	Şht. Ömer Halisdemir Blv No:144, Keçiören	3287731	3997038	1	9
+Koru Cafe	Ziya Gökalp Cd, İskenderun	3616998	3659133	2	9
+Kornetdo Dondurma	Merkez, Bolu Cd. 29/f, Düzce	3116551	4083776	33	9
+Korgan Belediyesi	Tepe Mahalle, Hükümet Sokak No/08, Korgan	3734359	4082960		9
+Koray Sigorta	Mutaflar Çarşısı Sk. No: 25, Kastamonu	3377480	4137700		9
+Körfez Köfte	Sahil Mevkii, Adnan Menderes Cad No:206, Akçaabat	3956436	4102716	1	9
+KORU by Hünkar	Dolunay Sk, Fatsa	3747874	4106100	2	9
+Kordon Çorba Salonu	Ziveriye Sk. No:15/A, Çanakkale	2640663	4015187	1	9
+Cunda Körfez Restaurant	Namık Kemal Mahallesi Belediye Blk. No 17 Cunda / Ayvalık	2665802	3933249	1	9
+Bozcaada Koreli Restoran	Ayazma Plajı, Bozcaada	2600882	3981303	1	9
+Kordon Balık Pişiricisi	Gazi Mahallesi, 28/30 Sokak, No:13/A, 28/30. Sk. No 13/a, Gaziemir	2713538	3832799	1	9
+Sopung Kore Bakırköy	Mor Sümbül Sk. No:26A, Bakırköy	2887562	4097699	1	9
+MediaMarkt Korupark AVM	Mudanya Yolu Korupark AVM 9 Km, Osmangazi	2895895	4025042	33	9
+Dede Korkut İlkokulu	Çınar Mh. 17. Sk. Pk:34200 Bağcılar/istanbul	2886853	4103662	10	9
+Koru Restaurant, Yalıköy	Çatalca Yalıköy	2829819	4148459	1	9
+Korgan Uygur Sofrası	Maltepe Mah. Avrupa Konutları Kale No: 6/4, Edirne Çırpıcı Yolu Sk, Zeytinburnu	2891232	4101820	3	9
+Koray Varol Okulları	Cendere Cad. No:61, Kağıthane	2898202	4109584	10	9
+Seorabeol Korean Restaurant	Kore Şehitleri Caddesi 57B, Şişli	2901386	4107087	1	9
+Koru Restaurant and Cafe	Pamukkale	2916775	3772924	1	4
+Kör Kamil Restoran	İki Eylül Cd. No:23, Odunpazarı	3051797	3977456	1	9
+Özel Koru Hastanesi	1450. Sk. No:13, Çankaya	3281216	3990249	5	4
+Kore Kültür Merkezi	Paris Caddesi 74, Çankaya	3285715	3990110		9
+Köroğlu İşkembecisi gop	Koza Sk. No:116, Çankaya	3288052	3989696	1	9
+Koray Diş Klinik	Bahçelievler Mah. Aydınlı Yolu Cad, Fulya Sk. No:1 D:1, Pendik	2923893	4088142	6	9
+Akdere Kornet Dondurma	İncitaşı Caddesi 1B, Mamak	3289215	3991831	33	9
+Körfez Sürücü Kursu	Hızır Reis Cd. No:18, Körfez	2978370	4076270	10	9
+Çiğdem Köroğlu Beauty	Ak Zambak Sok. Varyap Meridian Grand Tower 1 No:2 Kat:7 D:82, Ataşehir	2910298	4100089	33	9
+Koru Sincan Hastanesi	Huzur Sk. No:1, Sincan	3258759	3996511	5	9
+Köroğlu Işkembecisi YDA	Anadolu Blv 42/4, Yenimahalle	3277159	3996880	1	9
+Hizmetgaz-köroğlu Petrol	Samsun karayolu 9 km kayadüzü mevkii, Gökçebağ	3558097	4087632	14	9
+Korgan Devlet Hastanesi	Tepe, Korgan	3734368	4083191	5	9
+Koru Butik Otel	Koru Butik Otel, Yeni Mahalle,Orman Yolu,1. Sok No.2, Artvin	4181181	4119311	4	9
+KORAY 5 Tobocco SHOP	Gazi Bulvarı 101A, Kepez	3068925	3690852	33	9
+Körfez Rent A Car	Girne Blv No:189/ C, Karşıyaka	2710916	3846609		9
+Birinci Kordon Balık Restoran	Atatürk Cd. No:196/A, Konak	2713828	3843380	1	9
+Tavuk Dünyası Bursa Korupark	Emek Adnan Menderes Mahallesi Sanayi Caddesi No:2, Bursa	2895850	4025068	33	9
+Kahve Dunyasi - Korupark AVM	Korupark 9 Km, Osmangazi	2895878	4025048	2	9
+Koreköy Korean Restaurant ve Cafe	Reşitefendi Sok. No:68A, Kadıköy	2902833	4099281	1	9
+Konya Korku Evi Musallat	Studio Style, Cevherhan Sk. 4/D, Selçuklu	3251068	3794646		9
+Kordon Pide Ve Kebap Salonu	MİGROS MARKET VE ŞOK MARKET YANI, Nilüfer Cd. No:22/C, Odunpazarı	3054053	3973790	1	9
+Grand Koru Otel Beach	İlkiz Caddesi 4, Çınarcık	2914266	4065242	4	9
+VakıfBank Köroğlu Ankara Şubesi	Büyükesat Mahallesi Uğur Mumcu Caddesi No:58, Çankaya	3287637	3989322	12	9
+Akbank Körfez/Kocaeli Şubesi	Cahit Zarifoğlu Cd. No:23, Körfez	2978808	4076097	12	9
+Garanti BBVA Körfez Şubesi	Cahit Zarifoğlu Caddesi 41, Körfez	2978958	4076047	12	9
+Akçaağaç Koru Lounge and Event	Akçaağaç Küme Evleri No:22/1, Sinop	3508491	4198681	1	9
+KoruMar Ephesus Beach and Spa Resort	Pamucak Mevkii No:16, Selçuk	2727857	3793636	4	9
+Michelin - Muharrem Korkmaz Otomotiv Euromaster	Beşevler Mah. Alim Sok, Bursa	2895377	4020530	28	9
+Korudent Ağız ve Diş Sağlığı Polikliniği	Cennet Mahallesi E 5, D-100 Kuzey Yanyolu No:108, Küçükçekmece	2878115	4098563	6	9
+Arnavutkoy Korkmaz Yigit Anadolu Lisesi	Bebek Arnavutköy Cd No:1, Beşiktaş	2904052	4106434	10	9
+Ziraat Bankasi Korkuteli Antalya Subesi	Mehmet Akif Ersoy Bl No:6, Korkuteli	3019861	3706686	12	9
+Köroğlu Alışveriş Merkezi Polatlı 2	13 Eylül Cd. No:130/A, Polatlı	3212045	3958239	19	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+Körfez Belediyesi Yüzme Havuzu ve Spor Kompleksi	Yunus Emre Cd. No:18, Körfez	2976816	4077499	24	9
+Türkev - Dede Efendi Evi - Türkiye Tarihi Evleri Koruma Derneği	Ahırkapı Caddesi 17, Fatih	2897972	4100319	21	9
+Korupark	Emek Adnan Menderes, Osmangazi	2895807	4025135	19	9
+Korulounge	Ihlamur 3. Sokak 13, Bahçelievler	2881649	4101273	1	9
+Koreteks	Mahmutpaşa Cd. No:88, 34235, Esenler	2886851	4107198	33	9
+Korto Alaçatı	Kemalpaşa Cd. no 59, Çeşme	2637572	3828493	1	9
+Kordon Cafe	Sahil Park İçi Yolu, Kuşadası	2725886	3786226	2	9
+Koral Tourism	Kemal Seyfettin Elgin Blv. 164. Sokak No:2, Marmaris	2825915	3684824		9
+Kordon Restoran	Maraş Cd. no:40/f, Ortaca	2864109	3683366	1	9
+Tenis Kortu	Hatıra Sk. No:18, İzmit	2993782	4075787		9
+Kaya Koruğu	2. Sokak, Kaş	2964188	3619900	1	9
+Kordon Çorba	No: 6/C, Kordon Cd, Manavgat	3144816	3678793	1	9
+Köroğlu Ocakbaşı	Kızılburun Cd, Bodrum	2734102	3714788	1	9
+Korozo Ambalaj	Orhan Veli Cd. No:12, Esenyurt	2862833	4103349		9
+404 Kordon	Atatürk Cd. No:108, Konak	2713221	3842640		9
+Kordonboyu Balık	kordon, Atatürk Cd. No:174 B 1, Konak	2713458	3842989	1	9
+Kordon Otel	Pasaport, Akdeniz Cd. No:2, Konak	2713275	3842740	4	9
+Koraç Meyhanesi	Burak Reis Cd. No:21, Bornova	2718421	3843752	1	9
+Köroğlu Döner	Eşrefpaşa Cd. No:7/A, Konak	2713017	3840234	1	9
+Korkmazlar Market	Karadeniz Caddesi No:27/A, Yalova	2924488	4060798	17	9
+Kordon Restaurant	Azmakboyu Sk. No:2, Ula	2832850	3705217	1	9
+Korubaşı Köyü	Korubaşı Köyü, Nilüfer	2875006	4010836		9
+Korsan Meyhane	Okul Sk. no2, Mudanya	2888050	4037882	1	9
+Koruk Pastanesi	Adnan Menderes Cd. No:68, Kuyucak	2854128	3792253	33	9
+Lacoste Korupark	Converse Korupark, Turgut Özal Caddesi 2, Osmangazi	2895855	4025076	33	9
+Godiva Korupark	88 2 Korupark AVM 2 Mudanya Yolu 9.Kilometre, Osmangazi	2895866	4025027		9
+Korhan Gayrimenkul	Sarı Gül Sk. No:24/1/B, Kadıköy	2906301	4096863		9
+Koru Otel	Otel Sokak 19, Bolu	3143809	4072399	4	9
+İtalyan Kornetto	İstiklal Cd, Avcılar	2870546	4100108	33	9
+Korkmaz Bufe	Moda Cd. 120/8, Kadıköy	2902433	4098442	3	9
+Köroğlu Ortaokulu	Bayrak Cd. No:79, Arnavutköy	2871186	4118174	10	9
+Kör Agop	Ördeklibakkal Sok. No:7, Fatih	2896432	4100400	1	9
+Validebağ Korusu	Üsküdar	2904663	4101406		4
+Korkusuz OTEL	isparta cad. eski garaj civari sarkikaragac, Şarkikaraağaç	3136475	3807822	4	9
+Koru Fırın	Zirve Caddesi 91G, Etimesgut	3264426	3991365	1	9
+Korkmaz Rezidans	Halit Narin Cd. No:9, Melikgazi	3549311	3871285	4	9
+KOR experience	Filistin Cd. No:22, Çankaya	3287129	3989736		9
+Siltaş Korupark	Meşe Sokağı No:14, Pendik	2927818	4092371		9
+Korede Umraniye	Recepağa Sk. No:4, Ümraniye	2909874	4102563	1	9
+Köroğlu Sitesi	Şht. Selen Paşa Cd, Bolu	3160300	4072654	4	9
+Körfez Fitness	Mevlana Cd. No:193/2, Körfez	2980279	4077484	24	9
+Kavanium Korfez	Reyhan Sokak, Körfez	2980486	4077612	2	9
+Köroğlu Konak	Antep Sk. no:17, Safranbolu	3267417	4126090	1	9
+Korkmaz Otel	Cumhuriyet Cd. No:89, Merzifon	3546425	4087097	4	9
+Korgan Optik	TEPE MAHALLE MERKEZ CADDE, Korgan	3734463	4082865	33	9
+Korgan Ortaokulu	Kumru Korgan Asfaltı Cad. 142a	3734615	4082399	10	9
+Mercan Korupark	Sahil Yolu Cd. No:56, Akçaabat	3962339	4100775	1	9
+Korkmaz Yapi Dekorasyon	Adnan Kahveci Caddesi 59A, Kartal	2922631	4090670	33	9
+Körfez Pide Kebap	Mimar Sinan Cd. No:14, Edremit	2674450	3956952	1	9
+Körfez Pide Kebap	Lale Cd No: 163/C, Edremit	2692662	3958965	1	9
+Korkuteli Devlet Hastanesi	Hastane Caddesi 71, Korkuteli	3019226	3706956	5	9
+Körfez Reklam Ltd.Sti.	Gazi Blv. No:21, Kepez	3067937	3690576		9
+Korsan Ada Hotel	Bülent Kalkavan Sk. No:12, Kaş	2959390	3619429	4	9
+Körfez Aşiyan Restaurant	Akdamlar Mahallesi 4224 Sokak N0:27/1, Konyaaltı	3051837	3687825	1	9
+Adrasan Koreli Glamping	Sahil Caddesi 116, Kumluca	3046881	3629419		9
+Olympos Korsan Pansiyon	Olimpos, Kemer	3046802	3639040	4	9
+Redzone Korku Evi	21. Sk. 7/401, Muratpaşa	3070265	3688732		4
+Shehzade Korkut Mosque	Civelek Sk, Muratpaşa	3070581	3688266	8	9
+Alanya Köroğlu Künefe	Dereli Hatip Sok.Çamlıca Orhan Usta Arkası, Alanya	3200259	3655230	2	9
+KoruMar Hotel De Luxe	Gazi Beğendi Sk. No:21, Kuşadası	2726540	3787845	4	9
+Anka Koru Evleri	8930/1. Sk. No:8, Çiğli	2705670	3852299		4
+Kordelya Cafe & BİStro	Cemal Gürsel Caddesi 476/7, Karşıyaka	2709962	3845597	2	9
+Kordon Subay Orduevi	Cumhuriyet Bulvarı 163, Konak	2713763	3843290	1	9
+Kordon Otel Çankaya	Gazi Osman Paşa Blv. No:13, Konak	2713726	3842500	4	9
+Körfez Otel Edremit	Ulugaraj Cd. No:3, Edremit	2702065	3959212	4	9
+Korda Köfte Tahsin	Salimbey mah.15. Sok. No:4/6 Çamlaraltı, Dikili	2688829	3907038	1	9
+Kahve Deryası Kordon	Atatürk Cd. No:312, Konak	2714159	3843821	2	9
+Kordon Yengeç Restaurant	Atatürk Caddesi No:314 Kordon, Konak	2714166	3843830	1	9
+Bodrum Körfez Restaurant	Neyzen Tevfik Cd. No:2, Bodrum	2742922	3703513	1	9
+Körbeyoğlu Petrol BP	Adnan Menderes Blv, Buldan	2883439	3804382	14	9
+Körfez Gayrimenkul Mudanya	Halitpaşa Cd. No:55, Mudanya	2888558	4037643		9
+Uzay Pastanesi Korupark	Mudanya Yolu 9.Kilometre Korupark AVM No.2/101A, Osmangazi	2896028	4024975	33	9
+Kirazlı Koru Evleri	13. Sk. 61-1, Bağcılar	2883246	4103909	32	4
+Korutaş ORMAN Ürünleri	26. Sokak 40, Başakşehir	2878035	4107011	33	9
+BoĞA Steakhouse Koru	Vezirferhat Paşa Caddesi No: 52/1, Çatalca	2845765	4114169	1	9
+Neco Kornet Dondurma	Koca Mustafapaşa Caddesi 218, Fatih	2892996	4100349	33	9
+Koroglu Et Lokantasi	Akşemsettin Cd. 4/A, Fatih	2894281	4102113	1	9
+Koşuyolu Koru Evleri	Koşuyolu Koru Evleridir No:15, Üsküdar	2904441	4101825		9
+Korkuteli Birtat Restaurant	Korkuteli Sögütcük Köyü	3036798	3701721	1	9
+Korkuteli Çorbacım Restaurant	Ziraat Bankası Arkası, 807. Sk. No:3/A, Korkuteli	3019896	3706684	1	9
+Sarıyer Korusu Plato	Eski Sular Cd. No:19, Sarıyer	2904551	4117258		9
+Sokak Lezzetleri Korkuteli	Alpaslan Caddesi, 836. Sk. No:6, Korkuteli	3019579	3706714	3	9
+Şişci Mehmet Korkuteli	861. Sk. No:45, Korkuteli	3019676	3706673	1	4
+Korkuteli Baraj Alabalık	Korkuteli Barajı	3016747	3707882	4	9
+Erbil Koru Lisesi	Naima Sokak 36, Selçuklu	3249411	3791234	10	9
+Korkmaz Beton Group	Cihan Sk, Karatay	3254686	3794724		9
+Dede Korkut Park	Çamlıyayla Sk. No:26140 no 1, Odunpazarı	3049578	3976521	20	9
+Doğa Koruma Merkezi	1594. Sk. No: 3, Çankaya	3279567	3988963		4
+Köroğlu işkembecisi Çukurambar	Kuveyt Türk-Çukurambar Şubesi, Muhsin Yazıcıoğlu Caddesi 15, Çankaya	3280998	3990298	1	9
+İnci Körfez Pastanesi	Çınarcık	2911951	4064685	33	4
+Divan Pastanesi Köroğlu	Uğur Mumcu Cd. No:41/B, Çankaya	3287449	3989215	33	9
+Körfez Türk Kahvesi	Körfez	2972961	4077285	2	4
+İlimtepe Körfez Kocaeli	Körfez	2976247	4080302		4
+Koru Konakları/Otağtepe	Göksu Otağtepe Caddesi Beyzade Sokak Anadolu Hisari Otağtepe/Kavacık, Beykoz	2907708	4108478	4	9
+Koray Doğan Akademi	Uğur Mumcu Mahalle Muhtarlığı, Şeyh Şamil Caddesi 23, Kartal	2921378	4093116	10	9
+Kordon Cafe Bistro	Fatih Cd. 218/A, Keçiören	3286304	3999752	33	9
+American LIFE Körfez	Cahit Zarifoğlu Cd. No:67, Körfez	2979167	4075964	10	9
+Akçakoca Kordon Cafe	Akçakoca	3111382	4108850	2	4
+Körfez Tramvay Durağı	Körfez Mah, Atakum	3622704	4136653		9
+Kori Cafe Restorant	Gazi Cd. No:90, İlkadım	3633455	4128736	1	9
+Korupark Dugun Salonu	Sulu Tarla Küme Evler No:8/A, Onikişubat	3692079	3760817		9
+Koray Tarım Ürünleri	Ekin Pazarı Sk, Merzifon	3546201	4086078		9
+Korgan İlçe Müftülüğü	Merkez Caddesi 100A, Korgan	3734499	4082806		9
+Amasra Koru Aquapark	Çeşmi Cihan 1. Sokak No:3, Amasra	3239002	4173998	24	9
+Sinop Koru Otel	Küme Evleri, Korucuk Mh, Babacan Yolu, Sinop	3510957	4199931	4	9
+KTU Koru Otel	Milli Egemenlik Cd. No:23, Ortahisar	3976580	4099826	4	9
+Körfez Köfte Ordu	Bahçelievler Mah. 298. Sk. No:247/A, Altınordu	3789779	4097839	1	9
+Villa Kore Çeşme Hotel	No:17, 5060. Sk, Çeşme	2635667	3831334	4	4
+Reaxiyon Korku Evi Antalya	1262. Sk. 13/A, Muratpaşa	3071061	3688816		4
+İZmİR ÖZel Koru Anaokulu	6782/5. Sokak 11, Çiğli	2707918	3849187	10	9
+Muzaffer Kebapçgil Koruluğu Mescid-i	Yol, Devlet Hastanesinin Arkasi, Torbalı	2735465	3815446	8	9
+Cadı'nın Evi İzmir Kordon	Atatürk Caddesi 202A, Konak	2713848	3843398	2	9
+Özel Edremit Körfez Hastanesi	Edremit	2699331	3959861		4
+By Burcu Korkmaz Haır Saloon	453. Sokak, Edremit	2701151	3959750	33	9
+Arçelik Burhaniye Korkut Ticaret	Hürriyet Cd. No:23B, Burhaniye	2697679	3950086	33	9
+Op. Dr. Zeynep Korkmaz	Mi'Marin Medical, Ziya Gökalp Blv. No:28 D:3, Konak	2714696	3843326		9
+Aras Kargo Korupark Şubesi	Emek Zekai Gümüşdiş Mahallesi Fevzi Çakmak Caddesi No:23/A, Bursa	2895560	4025359		9
+Toyzz Shop XL Korupark	Turgut Özal Cd. Korupark AVM Kapı no: 2 İç kapı no: 206, Osmangazi	2895931	4025058	33	9
+Dede Korkut Anadolu Lisesi	Mevlana Cd. No:3, Bahçelievler	2884962	4101940	10	9
+Dede Korkut Anadolu Lisesi	Yavuz Sokak 20, Pursaklar	3290469	4004379	10	9
+Koruk Mahmud Aga Camii	Ziya Gökalp Sok. No:84, Fatih	2893172	4101118		9
+Korcan Aile Cay Bahcesi	Harem Sahil Yolu Cd. No:4, Üsküdar	2900855	4101977	2	9
+Eyüp Dede Korkut Ortaokulu	Türkiye, Eyüpsultan	2893405	4104427	10	9
+Şişçi İbo Korkuteli Şubesi	Korkuteli Kiremitli Mah. ŞCengizToytunç Cad. N:3D	3020029	3706641	1	9
+Özel Korkuteli Açı Koleji	Korkuteli	3018189	3705077	10	4
+Küçükağa Mermer-Koral Stone	Afyon Cad. No: 124, Afyonkarahisar	3074297	3884689		9
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3269493	3988545	10	9
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3267966	3989396	10	9
+ETK KORAY Fırın&Restoran	Şht Hüseyin Soydan Cd. No:35, Kozan	3581275	3746113	3	9
+Kisisel Verileri Koruma Kurumu	Nasuh Akar Mahallesi, Ziyabey Cd, 1407. Sk. No:4 No:4, Çankaya	3282305	3991236		9
+Korkmaz Şimşek Spor Merkezi	izmir cad, Sümer-1 Sk. 6/b, Çankaya	3285226	3992381	24	9
+Koroglu Koftecisi Mustafa'nin Yeri	Spor Cd. No:58, Kartal	2919853	4089408	1	9
+Korfez Yesil Vadi Koleji	Atak Sk. No:15, Körfez	2977950	4077929	10	9
+Özel Körfez Marmara Hastanesi	Albay Sokak 7, Körfez	2978771	4076006	5	9
+TOSFED Körfez Yarış Pisti	Fener Sk. No:10, Körfez	2978581	4074397		9
+Korfez Belediyesi Sosyal Tesisleri	Tütünciftlik Sahili, Körfez	2978994	4074582	1	9
+Körfez İlçe Sağlık Müdürlüğü	Mevlana Cd. No:196, Körfez	2979872	4077524	6	9
+Koroglu Tepe Dinlenme Tesisleri	Ankara Bolu Yolu	3192027	4075757	1	9
+Kordon Balik Restaurant&Cafe	Hürriyet mahallesi inönü caddesi, Çay Sk, Karabük	3261790	4119378	2	9
+Köroğlu Aile Çay Bahçesi	Kelaynak Yolu Üzeri, Birecik	3798253	3704114	2	9
+Korgeneral Ahmet Basyurt Stadyumu	Stad Cd, Zara	3774481	3988747	24	9
+Karsiyaka Cihat Kora High School	6323. Sk. No:34, Karşıyaka	2709575	3846486	10	4
+Bilecikli Magazalari Korupark Alisveris Merkezi	Mudanya yolu caddesi, korupark avm, Osmangazi	2895861	4025071	33	9
+Köroğlu İşkembecisi İstanbul-Karaköy Şubesi	Müeyyedzade Mah. Kemeraltı Cad. No: 20, PK:34425, Beyoğlu	2897634	4102421	1	9
+Turkiye Is Bankasi Korkuteli Antalya Subesi	818. Sk. No:10, Korkuteli	3019725	3706544	12	4
+Korgeneral Ozkan Oktu Hava Lojmanları	"Taşer Sok, Sancak", Selçuklu	3253552	3797131		9
+Hüseyin Cahit Korkmaz Sağlık Ml	3200. Sk. No:9, Aksaray	3402235	3839429	10	4
+Ziraat Bankası Korgan/Ordu Şubesi	Dip Mahallesi Camii Sokak No: 1 52700 Korgan Ordu	3734459	4082855	12	9
+Koru Lokal Bilardo & Oyun Salonu	KTÜ No:2, Ortahisar	3976796	4099713		9
+Autobkm - Otomobil Bakım Koruma Merkezi	Taşlıdere Mah. Eski Hopa Yolu Aytemiz Petrol Karşısı, Rize	4059159	4104472	33	9
+Ege Üniversitesi Koruma ve Güvenlik Şube Müdürlüğü	Ege Üniversitesi Kampüsü, Bornova	2722742	3846019	11	9
+Atatürk Spor Ve Yaşam Köyü Tenis Kortlari	Bahçelievler	2888250	4099806	24	4
+Uskudar Children Korkut Ozal University Campus	Yaylalı Sokağı No:5, Üsküdar	2905113	4101714	10	9
+Tutuncu Mehmet Efendi Camii Koruma Dernegi	Tütüncü Mehmetefendi Cd. Tütüncü Mehmet Efendi Cami, Kadıköy	2906650	4097895		9
+Altı nokta körler derneği Afyonkarahisar şubesi	Hacı Mahumut Arap Mescit Sk No:3, Afyonkarahisar	3053615	3875773		9
+Cankaya Garage Arac Yenileme ve Koruma Merkezi	702. Sk. No : 5 / A, Çankaya	3285830	3986998		4
+Gemlik Şehit Mehmet Koray Pinar Ortaokulu	Orhangazi Cd. No:43, 16600, Gemlik	2915893	4042874	10	9
+Can Plastik Koruge Dranaj Boru imalatı	3706. Sokak 43, Yenimahalle	3274038	4001213	33	9
+Yıldırım Otomotiv Japon - Kore Yedek Parça	1341. Cadde No: 43/3, Yenimahalle	3276437	3999448	33	9
+Özel Körfezkent Ağız ve Diş Sağlığı Polikliniği	Körfezkent Diş Hekimi, Yavuz Sultan Selim Mahallesi Bildik Sokak	2979817	4077624	6	9
+Körleri Eğitim ve Kalkındırma Derneği Samsun Şubesi	100. Yıl Blv. No:78 D:51, İlkadım	3632842	4129311		9
+Koroglu Endustri Yapi Proje ve Orman Urunleri	Durdu Yetkin Şekerci Cd. No:18, Şehitkamil	3741261	3708466	33	9
+Özel Imc Hastanesi Koroner Yoğun Bakım Ünitesi	İstiklal Caddesi 198, Akdeniz	3461602	3679412		9
+Dentist Korkut Gürsoy ( Side Smile Dental Clinic)	No: 32 Kat: 1, Kazım Karabekir Caddesi,SİDE, Manavgat	3140210	3678040	6	9
+Akut Kalp Damar Hastanesi Koroner Yoğun Bakım	343/1. Sokak 6, Gaziemir	2713730	3833204	5	9
+Yapı Kredi Bankası ATM - Korkuteli Şubesi 1	Kiremitli Mah. Mehmet Akif Ersoy Bulv. No: 35, Korkuteli	3019954	3706902	13	9
+Halkar Süpermarket PAMUKOVA KORUSU - KİRAZLIYAYLA SU BAYİ	Mehmet Akif Cd. No:6, 54900, Pamukova	3016862	4050784	17	9
+Korfez Emlak Konut Anadolu Imam Hatip Lisesi	Mevlana Cd. No:190 D:190, Körfez	2979709	4077298	10	9
+By Kordon	İskeçe Cd. No:32, Avcılar	2874133	4098346	2	9
+Korusu	Öncü Cd 15/B, Yenişehir	2965008	4027377	18	9
+Koruköy	Kırıkkale Sulakyurt Koru Köyü	3363070	4022495	4	9
+Kordon Cafe	Ord. Prof. Sebastiana Logana Cd, Aliağa	2697204	3880509	2	9
+Kordon Cafe	Atatürk Cd. No: 266/b, Konak	2714098	3843652	2	9
+Körfez Cafe	Tatar Cami Sk. no13, Urla	2676706	3832215	2	9
+Korkmaz Pharmacy	Atatürk Cd. no 39/d, Meram	3248672	3786908	7	9
+Körfez Pizza	Güven Sk. No:5, Ayvacık	2640142	3960186	1	9
+körfez otel	Cumhuriyet Cd. 15 Sk No 3, Marmaris	2824837	3677268	4	9
+korkuteli iletişim	Yener Ulusoy Blv. çamlı ap D:15/h, Muratpaşa	3069721	3689171	33	9
+Korkmaz İletişim	DİYAR DÖNER YANI, ŞEYHSİNAN MAH. ŞHT.TĞM. YAVUZER CAD, KARAKOL, Çorlu	2779968	4115879	33	9
+Aryom Koru	725/2. Sokak No:2, Gaziemir	2711748	3832713		9
+Korkmaz Gayrimenkul	İbrahim Turan Cd. No:2-6/A, Menderes	2713298	3825150		9
+Koruluk Torbalı	Muratbey Mah.Doğan Bursalıoğlu cad. no:30 zemin kat, İzmir	2735265	3815165	17	9
+KordonDent Karşıyaka	Girne Blv No:9/A, Karşıyaka	2710472	3845262	6	9
+Koru Motel	Gelibolu	2681916	4057175	4	4
+Korfez Av	Kurşunlu Cd. 15/A-B, Edremit	2702084	3959454	33	9
+Körfez Esteticadent	İstasyon Caddesi 36A, Edremit	2702576	3958687	6	9
+Mavi Kortejo	941 Sok, Konak	2714521	3842386	4	9
+Mavi Kortejo	941 Sok, Konak	2714008	3841988	4	9
+Moresi Kordon	Atatürk Cd. No:344 D:1, Konak	2714214	3843959	1	9
+Korkmaz Oto	Hacı İdris Sk. No:6, Başiskele	2996120	4074295	27	9
+Koray Kimya	EVRENSEKİZ, Lüleburgaz	2745210	4134576		9
+Koru Villaları	Caybaglari Talas, Melikgazi	3552971	3869024		9
+Koray Optik	846. Sok. Tibaş İş Hanı D:24/b, Konak	2712997	3841746	33	9
+Kore Kafe	Atatürk Cd. 12-1 A, Altıeylül	2788919	3964111	2	9
+Korkmaz Balikcılık	Çengel Cd. No:9, Karesi	2789889	3966316	1	9
+Korsan Cafe	Zafer Sokak 3, Marmara	2749723	4051991	2	9
+Korsan Cafe	Akay sokak no:9, Kandıra	3022688	4116931	1	9
+Little Korea	No:, 2. Otel Sk. No:7, Osmangazi	2905378	4018918	1	9
+Watsons Korupark	Emek Adnan Menderes Mah. Mudanya Yolu 9 Km, Korupark AVM No:2, Osmangazi	2895834	4025076	7	9
+Korece Çeviri	Caddebostan Mahallesi Operatör Cemil Topuzlu Caddesi No: 103, Kadıköy	2906191	4096517		9
+Korozo İlkokulu	2636 Sokak, Esenyurt	2864981	4104839	10	9
+Korusu Yeniçiftlik	Yeniçiftlik mahallesi Atatürk bulvarı no:138 Ece Ticaret, Marmaraereğlisi	2785222	4101643		9
+Korusu Yeniçiftlik	Yeniçiftlik mahallesi Atatürk bulvarı no:138 Ece Ticaret, Marmaraereğlisi	2785051	4101082		9
+Korner Kafe	Namık Kemal Cd. No:67, Avcılar	2871649	4098404	2	9
+Korkmaz Çorba	KORKMAZ ÇORBA, Yunus Emre Cd. No:15, Çorlu	2779924	4115451	1	9
+Koreli Restaurant	İstasyon Caddesi 115, Çatalca	2849769	4118853	1	9
+Kordon Istanbul	Cendere Parkı No:41, Kağıthane	2898342	4109444		9
+Korkuteli Belediyesi	836. Sk. No:2, Korkuteli	3019569	3706666		4
+Koru Apart	Üniversite Caddesi 63, Tepebaşı	3050774	3978742	4	9
+Korkmaz Otomotiv	1763/6. Sk. No:8/F, Yenimahalle	3271466	3994863	27	4
+Korsan ßerber	Hürriyet Sokak 3, Seyhan	3532273	3697366	33	9
+Korykos Tantuni	Mebusevleri, Dögol Cd. 25-A, Çankaya	3283317	3993381	1	9
+Korkmaz Bisiklet	Akıncılar Cd. No:126, Melikgazi	3540986	3874193	33	9
+Gemlik Körfezi	Cumhuriyet Mahallesi Gül Caddesi, Gemlik	2914872	4044029		9
+Zeytinli Koru	Taşcı Cd. No 27, Karamürsel	2959875	4068500		9
+Köroğlu Dondurma	Kayışdağı Nasır Caddesi 21a, Ataşehir	2914229	4098393	33	9
+Sultan Korusu	Battalgazi Mahallesi, Işıklar Sokak, Sultanbeyli	2928796	4098661		9
+Korfez Sahili	Körfez Sahili, İzmit	2994229	4072195	2	9
+Köroğlu Beton	Bolu	3172528	4074298		4
+Korgun Belediyesi	Okul Cd, Korgun	3351791	4073489		9
+Korpesler Anaokulu	Körpeşler, Düzce	3115407	4086282		9
+Koray Kasabi	Hatay Küçük Sanayi Sitesi No:14, Antakya	3617651	3624008	1	9
+Korkutan İletişim	Korkutan İletişim, Murtaza Caddesi 43C, Kilis	3711277	3671767	33	9
+Korulife Evleri	Rasim Tekyıldız Sokak 16A, İlkadım	3632988	4126590	4	9
+Korgan Kaymakamlığı	Mahalle Tahsin Ateş Sokak No: 10, Korgan	3734253	4083193		9
+Korgan İlkokulu	Tepe Mh. Fatsa Korgan Yolu Pk:52700 Korgan/ordu	3734675	4082450	10	9
+Kornapa Koyu	Taşköprü	3427224	4157541	4	4
+Körfez Metin	AKÇATAŞ SİTESİ KARŞISI, Adnan Kahveci Blv, Akçaabat	3960107	4101418	1	9
+Kordelya Butik Otel	Fahrettin Altay Caddesi 57, Çeşme	2637845	3828185	4	9
+Yeni Kordon Cafe	Aziziye Cad 101 B, Çanakkale	2640652	4013150	2	9
+Kordon Öğretmenevi Lokali	Kayserili Ahmet Paşa Cd. No:19, Çanakkale	2640409	4015104	2	9
+Korkmaz Kuaför Mobilyaları	169. Sk. Emre Kaplan Apt. D:19/A, Muratpaşa	3069167	3688964	33	9
+Hasan Korkmaz Emlak	Fener Mah.Tekelioğlu Cad. Astur Sitesi B-Blok No:78/10, Muratpaşa	3075578	3685195		9
+Korkmaz Dondurma Salonu	Osman Yüksel Serdengeçti Cd. No:67, Kepez	3072176	3692139	2	9
+Körükçüoğlu New City	13 Cadde Yenişehir Kültür Merkezi Yanı	3458691	3680341	4	9
+Korkmaz Berber Salonu	Cocuk şube, Bahçe mahallesi 4619 sokak, karşı sokağı, Akdeniz	3462352	3679837	33	9
+Korner Bar - Side	Fatih Sultan Mehmet Blv. 57A, Manavgat	3140745	3677470		9
+Saloon Koray Karaduman	Ali Rıza Avni Blv no:13, Karabağlar	2711886	3840175	33	9
+Körfez Et Shop	509. Sk. No:6, Edremit	2701950	3959280	33	4
+Tuzu Biberi Kordon	1. Kordon, Atatürk Cd. No:376 A, Konak	2714352	3844200	1	9
+Koren Yönetim Sistemleri	Folkart Towers No:39 B Kule, NO: 3803, Bayraklı	2717672	3845359		9
+Köroğlu Market Tekel	456/5. Sk. No:5 D:5, Bornova	2722410	3847490	17	4
+Dr. Düzgün Korkmaz	Ataköy Towers, Ataköy 7-8-9-10. Kısım Mah, Çobançeşme, E-5 Yanyol Cad, Bahçelievler	2886110	4097575	6	9
+Dr. Düzgün Korkmaz	Turyap & Yalı Ataköy, Rauf Orbay Caddesi 4, Bakırköy	2886956	4100809	6	9
+Korhan Apart Motel	Manastır Cd. No:49, Marmara	2749526	4050645	4	9
+FSM Korku Evi	Mudanya Cd. no:166, Osmangazi	2903122	4020471		9
+Korupark Metro İstasyonu	Sanayi Caddesi 2, Osmangazi	2895741	4025050	30	9
+Korupark Oto Yıkama	Korupark Eczanesi, Turgut Özal Caddesi 2, Osmangazi	2895746	4025100		9
+Florya Tenis Kortları	Florya Spor Tesisleri, Bakırköy	2879086	4097495		9
+Montessori Koru Anaokulu	Serçe 2. Sokak 6, Büyükçekmece	2850389	4104094	10	9
+Op.Dr.Ahmet Körmutlu Clinic	Piri Reis Caddesi 14-16, Çorlu	2783578	4115292	6	9
+İtalyan Kornetto Beylikdüzü	Çamlıtepe Caddesi 6, Beylikdüzü	2863007	4099712	33	9
+Sopung-kore Fatih	Kaleboyu Caddesi 49, Fatih	2893249	4102720	1	9
+Sopung Kore Kadıköy	NO:50A Sopung Kore Kadıköy, Kırtasiyeci Sk	2902872	4099005	1	9
+Mermerler gayrimenkul korkuteli	816. Sokak 24C, Korkuteli	3020081	3707058		9
+Hünkar Suyu Korusu	Hünkar Suyu, Merkez Mahallesi Eski Sular Caddesi, Sokak No:13, Sarıyer	2904527	4117206	32	9
+Sumer Korusu Tarabya	Tarabya Sümer Korusu, Sarıyer	2905396	4113361	10	9
+Istinye Korfez Otel	Sarıyer Caddesi 38	2905312	4111397	4	9
+Korkmaz Izgara Dunyasi	Kemerli Cad Makro Avm Zemin Kat, Selçuklu	3248554	3787834	3	9
+Köroğlu Kauçuk Sanayi	Kadızade Sk. No:10, Selçuklu	3251788	3792408		9
+Korkmaz Rot Balans	Selçuklu Cd	3252517	3793348	27	9
+Psk. Alper Korkmaz	Kapucubaşı Mah Millet Caddesi No:4 Kat:1, Nevşehir	3470812	3862185		9
+Dr Koray Ozalp	Tunalı Hilmi Caddesi 4, Çankaya	3286082	3990628	6	9
+Kordonboyu Veteriner Klinigi	Barbaros Cd No:11 D:B, Kartal	2916383	4090024	33	9
+Korkmaz Et Mangal	100. Yıl Cd. No:64/B, Tuzla	2929810	4085315	1	9
+Korupark Spor Okulları	Mutlukent mah. Gaziler Dağı Tabiat Parkı İçi, Korupark SporTesisleri, Gebze	2943060	4079780	10	9
+Koru Cafe Restaurant	Kartal	2917922	4091686	1	4
+Kornet Dondurma Eryaman	Emiryaman Cd No:12/A, Etimesgut	3261576	3997070	33	9
+Türkiye Polifonik Korolar Derneği	1901. Cd. No:100, Yenimahalle	3271626	3997284		4
+Dede Korkut Parkı	Dörtyol	3621221	3683421		4
+Tur Korkmaz Turizm	Çenedağ mahallesi. Hafız Hasan Yılmaz caddesi No: 80/11 Derince	2983076	4075806		9
+Korucuk TOKI İlkokulu	Adapazarı	3029197	4085725	10	4
+Koruköy Restoran ve Kafe	Servet Bucurgat Cd No:2, Düzce	3115428	4085585	1	9
+Marshall Korkmaz Ticaret	Atatürk Cad. No:10 D:1, Arsuz	3595945	3645712	33	9
+Korkmaz Mutfak Mobilyaları	Mithatpaşa Mahallesi No:, Şemsi Denizer Sk. No:14, Zonguldak	3179095	4145306		9
+Koray Çatan Restoran	Yalı Sokak 3, Atakum	3621621	4138109	1	9
+Köroğlu 61 Park	Erbaa	3655025	4068086	1	4
+Korgan Atatürk İlkokulu	Korgan	3733710	4082870	10	4
+Korgan Çiseli Şelalesi	Korgan Beypınarı Mahallesi	3726066	4064610	2	9
+Korkoroğlu Bacon and Sausage	Tahtakale Cd. No:11, Kastamonu	3377503	4137821	17	9
+Korkmazoğlu Sürücü KURSU	Hürriyet Caddesi 10, Siverek	3931842	3775382	10	9
+Köroğlu Alabalik Çiftliği	Ilıca Yolu Üzeri Fatsa/Ordu	3760992	4097281	1	9
+TC Köroğlu Mahallesi	Köroğlu Sokağı, Ordu	3790761	4092840	2	9
+Altıncevre Koru Koyu	Giresun Şebinkarahisar Altınçevre Koru Köyü	3859050	4036511		9
+Körliman mah. muhtarlığı	Mehmet Bayrak Caddesi 42, Tirebolu	3884453	4100641	4	9
+Sopung Kore Trabzon	Farabi Cd. NO:29D D:29E, Ortahisar	3976429	4099559	1	9
+Körfez pide bolaman	sahil mah, Fatsa	3759351	4103678	1	9
+Korucular Köyü / Gevul	Korucular Köyü (Gevul), Murgul	4164298	4130603	4	9
+Korucular Köyü / Gevul	Korucular Köyü (Gevul), Murgul	4164529	4130426	4	9
+Ismet Köroglu High School	GÖKÇEÖREN MAH.GÖKSEKİ SOKAK NO:13, Kaş	2959361	3620839	10	9
+Koru Butik Antalya Villalari	1456. Sokak, Muratpaşa	3061526	3689069	4	9
+Beyoğlu Kokoreç Koray Usta	Gazi Mustafa Kemal Bul Aydınlık Evler Mah Bahar Apt, Mezitli	3453834	3676227	3	9
+Gulen Kora Secondary School	8929. Sk. Pk:35610, Çiğli	2705700	3851851	10	4
+Peynirci Mehmet Güzel Koruluk	Doğan Bursalıoğlu Cd. No:26, Torbalı	2735302	3815185	33	9
+Hisar Balık Pişiricisi Kordon	No: Kültür Mahallesi, Atatürk Cd. 220 C, Konak	2713936	3843476	1	9
+Veli Usta Körfez Restaurant	Atatürk Cd. No:182/A, Konak	2713552	3843086	1	9
+Sir Winston Pub Kordon	Atatürk Cd. No:310/A, Konak	2714156	3843806		9
+Kayseri Mutfagi Korupark Avm	Mudanya Caddesi Mudanya Yolu 9. Km Korupark AVM No:2, Osmangazi	2895833	4025076	1	9
+Koru Garden restorant cafe	Kavak Sk. No:6, Bahçelievler	2881465	4101325	1	9
+Espressolab Göktürk Nefes Koru	İstanbul Cd. No: 2, Eyüpsultan	2887595	4118804	2	9
+Korkuteli Kornova Emlak Inşaat	856. Sk. NO 30, Korkuteli	3019818	3706746		4
+Altı Nokta Korler Vakfı	Tuncay Artun Caddesi 63, Sarıyer	2904429	4110490		9
+Emlak Konut Koru Evler I	Rumelifeneri Caddesi 1, Sarıyer	2905159	4119271	33	9
+Yer6 Konya Korku Evi	ekber sokak, Meram	3250434	3789789	32	9
+Köroğlu Beli Et Mangal	Afyonkarahisar - Ankara Karayolu 34. Km, Bayat	3092421	3898431	1	9
+Arabica Coffee House Koru	Koru Mahallesi 2579. Cadde, Selim Gedik Parkı 1/1 D:1/1A, Çankaya	3268571	3988759	2	9
+Aslı Korur Aile Hekimliği	Ziyapaşa Bulvarı 36, Seyhan	3532057	3699845		9
+Körfez Cafe Turan Usta	Gençlik Park İçi Yolu No:51, Altındağ	3284769	3993618	2	9
+Koru Kanatlı Hayvan Parkı	Koruköy Petrol Ofisi, Hürriyet Mahallesi Yalava armutlu yolu, Karşısı, Çınarcık	2917679	4065160	2	9
+Darıca Dede Korkut İlkokulu	Üsttepe Sk, Darıca	2941198	4077352	10	9
+Dede Korkut Middle School	Yeniyurt Sk No:53, Tuzla	2933878	4085980	10	9
+Lukoil&Akpet Korfez Terminali	Güney Mah. Kabakoz Mevkii Adalart Sokak, Körfez	2977710	4075045		9
+Korfez Imam Hatip Ortaokulu	Tayfun Caddesi 29, Körfez	2978019	4075686	10	9
+Körfez Orhangazi Anadolu Lisesi	Hamit Kaplan Blv. No:119, Körfez	2978421	4076831	10	9
+Koryo Okçuluk Spor Kulübü	Gönül Yolu Sok No 5/1, Sincan	3260583	3997588		9
+Başiskele/Körfez Mahallesi Muhtarlığı	Fetih Sk. No:4, Başiskele	2991647	4071216		9
+Özel Körfezim İlköğretim Okulu	Yavuz Sultan Selim Mahallesi Hamit Akar Sokak, Mevlana Blv, Körfez	2979217	4077676	10	9
+Köroğlu süpermarket Ve Alışveriş Merkezi	Atatürk Bulvarı 13, Gerede	3219609	4080074	19	9
+Korgan İlçe Emniyet Amirliği	Belediye Sk. No:15, Korgan	3734666	4082673	22	9
+Gaziantep Bayraktar Tenis Kortu	Sanko Avm, Değirmiçem mahallesi Mehmet Emin Kılıçkale caddesi, Şehitkamil	3736517	3706446	10	9
+Körfez Mahallesi Muhtarı Erdal ER	Körfez Mahallesi 7382 Sokak ( Göksel Arsoy Parkı), Bayraklı	2713265	3849009		9
+Tire Çiftçi Malları Koruma Başkanlığı	Sakarya Cd. No: 25, Tire	2773429	3808865		9
+Korudis Agiz ve Dis Sagligi Poliklinigi	Zekai Gümüşdiş Mh. Sanayi Cd. No:540 Gündüz Plaza Kt:4 D:10-11, Osmangazi	2895590	4025218	6	9
+Aylin Korkut Estetik ve Güzellik Merkezi	Kervancı 2 Rezidans, Çetin Emeç Blv. No: 89/1 A Blok Kat: 3 Ofis: 29, Çorlu	2782871	4114946	33	9
+Tokyo Japon Kore Yedek Parça	Sebze Bahçeleri Cd. no:56/A, Altındağ	3284344	3994726	33	9
+Ziraat Bankası Körfez/Kocaeli Şubesi	Kuzey Mahallesi Cahit Zarifoğlu Caddesi No: 13 A 41780 Körfez Kocaeli	2978590	4076140	12	9
+İsmet Köroğlu Anadolu Lisesi - Kaş - Antalya	Gökseki Sokak 16A, Kaş	2959361	3620839	10	9
+Karabağlar Belediyesi Basın Sitesi Tenis Kortu	172. Sk. No:56, Karabağlar	2709648	3839759		4
+X Drive Oto Bakım-Koruma Ürünleri	609. Sokak 24, Efeler	2785305	3783894		9
+Izsu Koruma ve Guvenlik Hizmetleri Dairesi Baskanligi	Yeşillik Cd. No:196, Karabağlar	2713313	3839274		9
+Turkcell İletişim Merkezi - Tulukcell Korkuteli Tim	Mehmet Akif Ersoy Bulv No:4/A, Korkuteli	3019843	3706678		9
+Korkuteli Devlet Hastanesi Kadın Doğum Servisi	Korkuteli	3020210	3708232		4
+Özel Körfez Verimli Özel Eğitim Okulu	Hamit Kaplan Blv. No:60, Körfez	2977941	4076891	10	9
+İzzet Baysal Devlet Hastanesi Köroğlu Ünv.	İzzet Baysal Caddesi 62, Bolu	3160933	4074263		9
+Sakarya Universitesi Korucuk Egitim Arastırma Hastanesinde	Korucuk Caddesi, Adapazarı	3029134	4085051		9
+Körfez Anadolu Teknik Ve Endüstri Meslek Lisesi	Bafra	3591655	4157424	10	4
+Dr. Berkay Nazlı - Dr. Koray Nazlı Muayenehanesi	Kültür mahallesi, Dr. Mustafa Enver Bey Cd. onur apt no 5 kat:1, Konak	2713970	3843291	6	9
+Doğa Koruma ve Milli Parklar 5. Bölge Müdürlüğü	Adnan menderes bulvarı, 560. Sk. No:2, Afyonkarahisar	3056026	3873871		9
+Aden Otomotiv Kore Japon Oto Yedek Parça	3. Sezer Sk. No:9, Osmangazi	2907685	4020113	33	9
+Smt Car Wash Boya Koruma Oto KuafÖR DetaİLİNg	Fevzi Çakmak Cd. No:5, Nevşehir	3470368	3861709		9
+Ankara BÜYÜKŞEhİR BeldİYesİ ÇEvre Koruma Ve Kontrol DaİRe BaŞKanliĞI	2185. Cadde No:6, Çankaya	3279561	3991313		9

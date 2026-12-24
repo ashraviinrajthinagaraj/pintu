@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_57_82 3_60_78 3_58_80 3_52_79 3_52_80 3_53_83 3_61_73 3_69_73 3_62_73 3_54_76 3_54_75 3_54_77 3_55_75 3_55_81 3_57_80 3_57_81 3_55_82 3_54_82 3_58_81 3_58_82 3_58_75 3_61_75 3_64_75 3_65_75 3_60_77 3_61_77 3_65_79 3_70_74 3_69_77 3_70_73 3_70_77 3_62_81 3_63_81 3_65_80 3_59_81 3_60_81 3_63_82 3_72_73 3_72_82 3_73_75 3_74_74 3_73_80 3_77_74 3_82_75 3_80_75 3_75_81 3_58_73 3_54_74 3_53_79 3_79_81 3_55_79 3_61_79 3_78_77 3_56_73 3_69_81 3_72_72 3_71_77 3_63_73 3_64_73 3_60_76 3_81_82 3_84_74 3_86_76 3_58_77 3_62_76 3_71_74 3_73_82 3_51_80 3_78_79 3_56_75 3_57_78 3_60_75 3_69_75 3_68_78 3_66_79 3_71_81 3_67_82 3_72_74 3_73_81 3_74_82 3_75_82 3_86_81 3_53_81 3_57_73 3_68_73 3_55_74 3_56_74 3_59_74 3_60_74 3_60_79 3_62_78 3_66_74 3_69_79 3_67_81 3_70_81 3_74_76 3_80_77 3_80_80 3_82_74 3_61_74 3_76_81 3_82_79 3_85_78 3_86_79 3_55_76 3_56_76 3_70_82 3_71_83 3_59_78 3_88_79 3_78_80 3_83_82 3_74_79 3_68_76 3_70_84 3_54_83 3_59_80 3_65_82 3_76_76 3_76_75 3_81_74 3_82_77 3_63_74 3_53_78 3_54_81 3_65_73 3_52_78 3_52_81 3_78_82 3_75_74 3_53_82 3_52_82 3_64_81 3_56_82 3_59_77 3_77_78 3_83_77 3_60_72 3_82_78 3_55_73 3_59_72 3_57_77 3_59_73 3_58_72 3_62_75 3_70_83 3_64_82 3_67_79 3_61_76 3_86_77 3_74_81 3_67_72 3_61_81 3_57_75 3_60_73 3_57_76 3_59_82 3_60_80 3_64_79 3_56_80 3_68_83 3_58_74 3_83_81 3_64_72 3_65_72 3_71_80 3_73_72 3_77_82 3_55_80 3_66_72 3_68_72 3_66_73 3_58_79 3_55_78 3_79_74 3_60_82 3_83_75 3_54_73 3_71_73 3_77_81 3_62_82 3_62_80 3_55_77 3_55_83 3_54_79 3_54_80 3_54_78 3_79_82 3_56_77 3_65_76 3_70_76 3_68_81 3_58_76 3_56_78 3_72_78 3_56_79 3_85_82 3_82_82 3_57_79 3_87_78 3_68_82 3_63_80 3_61_82 3_64_83 3_81_80 3_63_76 3_81_77 3_74_73 3_63_75 3_68_75 3_71_72 3_66_80 3_86_75 3_80_81 3_79_78 3_59_75 3_68_80 3_64_74 3_58_78 3_67_77 3_87_80 3_59_76 3_59_79 3_62_77 3_67_83 3_87_75 3_61_78 3_63_77 3_84_80 3_64_78 3_65_74 3_67_74 3_69_74 3_67_75 3_65_77 3_66_76 3_67_76 3_69_76 3_70_75 3_68_77 3_66_78 3_67_78 3_68_79 3_70_79 3_70_78 3_69_78 3_71_78 3_61_80 3_64_80 3_84_76 3_72_80 3_70_80 3_69_80 3_65_81 3_66_81 3_66_82 3_71_82 3_72_71 3_73_73 3_71_75 3_72_75 3_71_79 3_72_77 3_72_81 3_73_76 3_73_74 3_75_75 3_73_78 3_74_75 3_73_79 3_63_83 3_75_73 3_76_73 3_74_77 3_76_78 3_76_74 3_77_77 3_77_75 3_79_80 3_78_76 3_77_73 3_79_75 3_80_73 3_78_73 3_78_74 3_78_75 3_80_74 3_79_79 3_81_75 3_79_77 3_79_76 3_80_76 3_75_79 3_74_80 3_75_80 3_66_83 3_65_83 3_66_84 3_69_82 3_82_76 3_77_80 3_78_81 3_80_82 3_81_81 3_76_80 3_83_76 3_83_78 3_85_74 3_84_75 3_83_74 3_82_80 3_83_79 3_84_79 3_85_80 3_85_79 3_84_78 3_84_77 3_86_78 3_86_80 3_82_81 3_84_81 3_85_81 3_87_77 3_88_77 3_84_82 3_87_81
+Baydöner	Atatürk Cd. no:207, Çanakkale	2641206	4012334	1	9
+Baydöner	Talat Paşa Cd. No:59, Edirne	2657133	4166690	1	9
+Baydöner	Margi Edirne AVM, Talat Paşa Cd. No:22/a	2658103	4166177	1	9
+Baydöner	Fabrika Mah. Dumlupınar Bulv. No:49, Erasta AVM, K:1 No: 56-57, Kepez	3066500	3690732	1	9
+Baydöner	D:No:2 Fabrika, Özdilekpark Ahatlı, Fikri Erten Cd. D:233, Kepez	3067833	3691077	1	9
+Baydöner	Atatürk Blv. No:3, Konyaaltı	3066029	3688266	1	9
+Baydöner	Tahılpazarı Mh.Şarampol Cd.K:3 No:88//20-C Mark Antalya AVM, Muratpaşa	3070384	3689292	1	9
+Baydöner	MALL OF ANTALYA ,&, Sen Sokak, Serik Cd. No:309, Kepez	3078552	3692216	1	9
+Baydöner	1. Cd. 120-133, Yenişehir	3458801	3678571	1	4
+Baydöner	Sorgun Mahallesi8096 Sokak No:5/SF, Blok No:08, Manavgat	3142525	3678062	1	9
+Baydöner	Akçay Cd. No:101, Gaziemir	2713446	3833792	1	9
+Baydöner	Agora AVM, Mithatpaşa Cd. No:28, Balçova	2705332	3839475	1	9
+Baydöner	Atatürk Blv. 48/1, Kuşadası	2726219	3786386	1	9
+Baydoner	Caher Dudayev Blv No:24, Karşıyaka	2707416	3847266	1	9
+Baydöner	6522. Sk. No:3, Karşıyaka	2707258	3847799	1	4
+Baydöner	Kemal Paşa Cd. no:29 D:29B, Karşıyaka	2711895	3845577	1	9
+Baydoner	1443 Sok, Kıbrıs Şehitleri Cd. No:71, Konak	2714302	3843683	1	9
+Baydöner	4174. Sk No:135, Bornova	2721030	3843110	1	4
+Baydöner	Yargıcı Bornova Foru, 372. Sokak 14	2720976	3844989	1	9
+Baydoner	Ali Rıza Efendi Cd. No:4 D:219, Yunusemre	2739974	3861650	1	9
+Baydöner	Forum Aydın, Müze Blv. No:1 F D:26, Efeler	2786163	3784503	1	9
+Baydöner	ALAŞARKÖY MH. YENİ YALOVA YOLU CD. NO:487 K:1NO:191/192, Osmangazi	2905410	4026893	1	9
+Baydöner	Hükümet Cd. No:304, Süleymanpaşa	2750341	4097779	1	9
+Baydöner	Mihraplı Cd. 6/a, Nilüfer	2899609	4020740	1	9
+Baydöner	Yeşilköy Halkalı Cd. No:93, Bakırköy	2879729	4096626	1	9
+Baydöner	&, Değirmenbahçe Caddesi, Kavak Sk. No:2 D:29, Bahçelievler	2881500	4101154	1	9
+Baydöner	Arena Park AVM, Çiçekli Vadi Cd. No:1, Küçükçekmece	2879051	4105304	1	9
+Baydöner	Alipaşa Mh.Salih Omurtak Cd.No:15, taksim No:65 D:66, Çorlu	2783224	4115115	1	9
+Baydöner	İstasyon Cd. No: 151, Lüleburgaz	2734852	4138531	1	9
+Baydoner	Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888512	4099665	1	9
+Baydöner	Kadıköy Çarşısı, Mühürdar Cd. No:10	2902467	4099082	1	9
+Baydöner	Akasya Avm, Üsküdar	2905527	4100100	1	9
+Baydöner	Forum Çamlık, Doğan Demircioğlu Cd. No:2, Pamukkale	2908908	3775389	1	9
+Baydöner	Iyaş Obelli Mobilya, Bahçelievler Mah. Süleyman Demirel Bulv. Iyaş, Isparta	3054527	3778167	1	9
+Baydöner	Doç. Dr. Halil Ürün Cd. No:20, Selçuklu	3249451	3795037	1	9
+Baydöner	Novada Avm, Dr. Sadık Ahmet Cd. no:4, Selçuklu	3252446	3794907	1	9
+Baydöner	Ataseven Cd, Selçuklu	3249509	3790572	1	9
+Baydöner	Dörtyol Mah Turgut Özal Bulv. 40/11C Merkez, Afyonkarahisar	3045663	3879199	1	9
+Baydöner	2096. Sokak, Afyonkarahisar	3055492	3875524	1	9
+Baydöner	Çankaya	3269173	3989977	1	4
+Baydöner	Öğretmenler Blv. No:15 D:69, Seyhan	3524328	3701915	1	9
+Baydoner	Bahçelievler Mustafa Parmaksız Caddesi No:61 Blok Shop No:59, Nevşehir	3470910	3863584	1	9
+Baydöner	Hacı Sabancı Blv. No:28, Yüreğir	3533941	3699078	1	9
+Baydöner	Sivas Bulvarı 24A, Melikgazi	3549710	3872293	1	9
+Baydöner	Cami Mah Viaport Marin, Şehitler Cd. No:20, Tuzla	2931765	4081623	1	9
+Baydöner	Güney Yanyol Cd. No:310 D:422, Gebze	2944222	4079615	1	9
+Baydoner	Siteler Yolu No:28, Maltepe	2912137	4095195	1	9
+Baydöner	Demokrasi Cd. 10/4, Ataşehir	2908627	4098878	1	9
+Baydöner	Küçüksu Cd. No: 7, Ümraniye	2911279	4103368	1	9
+Baydoner	Buyaka, Balkan Cd, Ümraniye	2912673	4102668	1	9
+Baydöner	Yenişehir Mah. Dedepaşa Cad. Alt Kat No:11 Kurtköy Viaport Outlet, Pendik	2932363	4093891	1	9
+Baydöner	Tugay Yolu Caddesi 65, Maltepe	2916370	4091946	1	9
+Baydöner	Ankara İstanbul Otoyolu Elmalık Mevkii Zemin Kat Zd 41 Highway Outlet, Bolu	3146633	4072259	1	9
+Baydöner	Bolu Düzce Yolu	3156342	4073184	1	9
+Baydöner	Ayvalı, Halil Sezai Erkut Cd. No:1 D:203, Ankara	3282108	3996944	1	9
+Baydöner	Forum Ankara Yasam ve Alışveriş Merkezi No:99, Yozgat Blv, Keçiören	3282295	4001677	1	9
+Baydöner	Salim Dervişoğlu Caddesi 82, İzmit	2993429	4075951	1	9
+Baydöner	Ömer Türkçakal Blv. No:41, İzmit	2994646	4075725	1	9
+Baydoner	Arabacı Alanı Mah. Mehmet Akif Ersoy Cad. Serdivan Alışveriş Merkezi	3036548	4077902	1	9
+Baydoner	Milli Egemenlik Cd. No:130 K:3, Zonguldak	3176423	4145465	1	9
+Baydöner	Prime Mall AVM, Eyüp Sultan Cd. No:1, İskenderun	3616249	3657509	1	9
+Baydoner	Kale Mahallesi 19 Mayıs Bulv. Bulvar Yaşam Ve Alışveriş Merkezi, İlkadım	3633445	4128875	1	9
+Baydöner	Haydar Aliyev Blv. No:3, Onikişubat	3692237	3757065	1	9
+Baydöner	Prof. Dr. Necmettin Erbakan Cd 33.Sok No:71, Şehitkamil	3732047	3705123	1	9
+Baydöner	4032. Sokak, Sıtkı Ulaşoğlu Cd. 2.Sokak, Tokat	3655294	4033027	1	9
+Baydöner	İ, İshak Rafet Isıtman Cd. SANKO PARK AVM No:23, Şehitkamil	3736164	3706329	1	9
+Baydöner	Karakoyunlu 11 Nisan Fuar Caddesi 42 Magaza Zk - 010, Eyyübiye	3878134	3715721	1	9
+Baydöner	Batmanpark avm, Turgut Özal Blv. No:91/317	4113102	3790371	1	9
+Baydöner	Fabrika Forum Diyarbakır Avm No:40 S Blok, Yenişehir	4018398	3795772	1	9
+Baydöner	Kazım Karabekir Cd. No:40-46, Altınordu	3788272	4098432	1	9
+Bayramoğulları	Atatürk Cd, Çerkezköy	2800027	4128348	33	9
+Baylo	Meşrutiyet Cd. 107/A, Beyoğlu	2897307	4102925	1	9
+Baylan	Muvakkıthane Cd. No:9A, Kadıköy	2902372	4099033	33	9
+Baylan	Cevdet Paşa Cd. No:52 D:54, Beşiktaş	2904504	4107843	33	9
+baytatil	Sercan Han, Atatürk Bulvarı 127, Çankaya	3285465	3991684		9
+Baykal Restaurant	Yalı Cd. 6 / A, Kemer	3056812	3659918	1	9
+Bay Doner	Adana Blv. Tarsu Alışveriş Merkezi No:57, Tarsus	3490406	3692025	1	9
+Bay Doner	Liman Mall, Gönen Yolu Cd. No: 2 D:1, Bandırma	2798185	4034383	1	9
+Bay Doner	Haramidere Sanayi Sitesi Karşısı Saadetdere Mah. 137 Sok. Torium AVM, Esenyurt	2868838	4100333	1	9
+Bay Doner	Malatya Park AVM, İnönü Cad, No:192 Belediye Yani No:123 Kat:2, Yeşilyurt	3829707	3834984	1	9
+Bayraktar Otel	Atatürk Cd. No:2, Akçakoca	3112930	4108965	4	9
+Bayraklı Kaymakamlığı	Anadolu Cd. No:61, Bayraklı	2716454	3846314		9
+Baykus Coffee	Özlüce Blv, Nilüfer	2891626	4023087	2	9
+Baykal Hotel	Üsklüplü Cd, Fukara Babası Sk. No:3/a, 34083, Fatih	2896039	4102326	4	9
+Bauhaus Bayrampaşa	Altıntepsi Mah.İstanbul Büyük Otogar Karşısı, Bayrampaşa	2889112	4104031	33	9
+Decathlon Bayrampaşa	Paşa Cd No:3 Kat: -1, Bayrampaşa	2889546	4104610	33	9
+ÖZsÜT BayrampaŞA	Paşa Cd FORUM İSTANBUL AVM G-F, Bayrampaşa	2889664	4104574	33	9
+Peugeot Baykaralar	Uluyol Cd. No:25/B, Bayrampaşa	2891165	4104882	33	9
+Opet Bayrampaşa	Muratpaşa Mah. Fabrikalar Cad, Bereç Yolu No: 18, Bayrampaşa	2890763	4105096	14	9
+Bayram Pastanesi	Fatih Cd. No:114, Meram	3244927	3787520	33	9
+Baykara Hotel	İstanbul Cd. No:133, Karatay	3250129	3787405	4	9
+Bayındır Hastanesi	Kızılırmak Mahallesi, 1443. Cd. No:17, Çankaya	3281118	3991064	5	9
+Bayramoğlu Döner	Cumhuriyet Cd. No:2, Beykoz	2909990	4109497	1	9
+Bayazit Otel	Ulu Camii Caddesi 99, İskenderun	3617168	3658596	4	9
+Bayramefendi Osmanlı Kahvecisi	Kayserili Ahmet Paşa Cd. No: 25/A, Çanakkale	2640432	4015124	2	9
+Bayramefendi Osmanlı Kahvecisi	Mustafa Kemal Paşa Cd. 12/A, Şehzadeler	2743269	3861402	2	9
+Bayramefendi Osmanlı Kahvecisi	312. Sk. No: 26, Nazilli	2832554	3791695	2	4
+Bayramefendi Osmanlı Kahvecisi	Azerbaycan Cd. No:19, Simav	2898007	3908985	2	9
+Bayramefendi Osmanlı Kahvecisi	Tan İş Merkezi, Kükürtlü Cd. A Blok No:67, Osmangazi	2903267	4020245	2	9
+Bayramefendi Osmanlı Kahvecisi	Fevzi Paşa Cd. No:2, Burdur	3028312	3771941	2	9
+Bayramefendi Osmanlı Kahvecisi	Doktor Sami Yağız Cd. Ünal Apt. K:1 No:55/A-B, Niğde	3467083	3796456	2	9
+Bayramefendi Osmanli Kahvecisi	Sahil Sk. No:24, Nevşehir	3471645	3862476	2	9
+Bayramefendi Osmanlı Kahvecisi	57. Sk. Şevket Erdoğan Apt No:16/A, Kırşehir	3416320	3914568	2	9
+Bayramefendi Osmanlı Kahvecisi	Ahmet Paşa Cd. No:1 D:101, Kocasinan	3548739	3872338	2	9
+Bayramefendi Osmanlı Kahvecisi	286. Sk. No:5, Yahşihan	3345811	3987259	2	4
+Bayramefendi Osmanlı Kahvecisi	Namık Kemal Sk, Yalova	2926699	4065654	2	9
+Bayramefendi Osmanlı Kahvecisi	İ. Özbakır Cd. 25/A, Amasya	3580893	4064909	2	9
+Bayramefendi Osmanlı Kahvecisi	Orgeneral Atilla Ateş Paşa Cd. 7/A, Kastamonu	3377384	4142274	2	9
+Bayramefendi Osmanlı Kahvecisi	18. Sk. No:17 D:21, Kadirli	3609656	3737115	2	4
+Bayramefendi Osmanlı Kahvecisi	Adnan Menderes Blv. 20/A, Osmaniye	3623640	3706453	2	9
+Bayramefendi Osmanlı Kahvecisi	LC WAIKIKI, Dr. Ziya Durmuş Cd. 32-34/3, Erbaa	3656849	4067149	2	9
+Bayramefendi Osmanlı Kahvecisi	Fakülte Karşısı, Gölevi Mah. Devlet Sahil Yolu, Güvenevler Sk. No:849, Ünye	3725834	4114439	2	9
+Bayramefendi Osmanli Kahvecisi	sahil cad no 472, Fatsa	3750507	4102889	2	9
+Bayramefendi Osmanlı Kahvecisi	kimlik magazasi yani, Atatürk Cd. No:211, Kars	4309755	4060475	2	9
+Marmaris Bay Resort	Yolu no:47, Marmaris	2831384	3682104	4	9
+Bayındır Palme Hotel	Muratpaşa	3067336	3690041	4	4
+Likya Bay Balık	Koç apartmanı, 1462. Sk. 7/A, Muratpaşa	3071962	3687372	1	9
+Nemrut Bay Otel	Ali Stair Cd. No:137, Foça	2683310	3874387	4	9
+ida bay bungalovs	Pınarbaşı Köyü Yolu no:123 / 1, Edremit	2694559	3964021	2	9
+Bayraklı Sürücü Kursu	1640. Sokak 5, Bayraklı	2716600	3846468	10	9
+Kerem Bayan Kuaför	Anadolu Blv. No:4, Efeler	2782089	3785142	33	9
+Fatih Bayan Kuaförü	Deli Orman Cd. 83-A, Küçükçekmece	2878833	4099360	33	9
+Jaklin Bayan Kuaforu	Kayseri Cd. No:11, Nevşehir	3471684	3862587	33	9
+Makass Bayan Kuaförü	Makascı Sk. NO:10/B, Çerkezköy	2799777	4128932	33	9
+Bayrampaşa Devlet Hastanesi	Kenar Sokağı No:22, Bayrampaşa	2890306	4104176	5	9
+Bay Mantı & Cafe	No:68 / A, İcadiye Cd. No:68, Üsküdar	2903121	4103394	1	9
+Garanti Bayrampaşa Şube	Abdi İpekçi Cd. No:119, Bayrampaşa	2891163	4104207	12	9
+Espressolab Bayrampaşa Yıldırım	Eski Edirne Asf. No: 289, Bayrampaşa	2889273	4107007	2	9
+Bayrampaşa Veteriner Kliniği	Şht. Kamil Balkan Cd. No: 74, Bayrampaşa	2889302	4106371	33	9
+Serdar Bora Bayraktaroğlu	Teşvikiye mah. Maçka Cad. Erhan apt, No:16 D:5, Şişli	2899450	4104809		9
+Üçrenk Bayrak ve Flama	No:, Devrez Sokağı No:11/32, Altındağ	3284616	3994611	33	9
+Bayrak Surucu Kursu	Cumhuriyet Cd. No:24, Kırıkkale	3350716	3984138	10	9
+Ihsan Bayrakci Ilkokulu	Demirci Sok. No:10, Kartal	2921035	4092561	10	9
+Baykuş Coffee Payas	Mustafa Kemal Paşa Caddesi 4, Payas	3620024	3675912	2	9
+Namık Baydar Sofrası	Kürşat Tüzmen Blv. No:21, Şehitkamil	3733428	3707515	1	9
+Bayburt Maydanoz Restaurant	Cumhuriyet Caddesi 26, Bayburt	4022635	4025846	1	9
+Buyuk Bayburt Hotel	Cumhuriyet Caddesi 39, Bayburt	4022614	4025808	4	9
+Gönül Sarayı Bayburt	Ayyıldız Caddesi No:24/c, Bayburt	4022570	4025341	2	9
+Tüvtürk Bayburt Şubesi	No:, Köroğlu Cd. No:9, Bayburt	4020264	4026452	27	9
+Araklı Bayrak Cafe	Atatürk Bulvarı No:65, Araklı	4005531	4094247	2	9
+Alacati Bay C Hotel	Fahrettin Altay Caddesi 50, Çeşme	2637777	3828184	4	9
+Bayramefendi Osmanlı Kahvecisi (Altınoluk)	Barbaros Cd. No:28, Edremit	2674696	3956621	2	9
+Bay Nihat Restoran&Otel	Bay Nihat Lale Otel, Cumhuriyet Cd. No:12, Ayvalık	2665884	3933162	1	9
+Blue Bay Platinum Hotel	Cumhuriyet Blv. No:1, Marmaris	2825115	3684225	4	9
+Erdem Bayazıt Kultur Merkezi	Sakarya Bulvarı 235, Kepez	3070035	3691924		9
+Yelken Bay Beach & Hotel	Küdür Cd. No:39, Bodrum	2727974	3712154	4	9
+Pine Bay Holiday Resort	Camlimani Mevkii, Kuşadası	2726547	3791199	4	9
+Sakarya Caddesi Bayraklı İzmir	Bayraklı	2719074	3845916		4
+Bayside And Tora Boat Trips	Halikarnas Harbour, Bodrum	2743869	3702981		9
+Bayindir Öğretmenevi - aso Müdürlüğü	Albay Alpat Caddesi 19, Bayındır	2764602	3821763		9
+Mustafa Özuçar Bayan Kuaförü	Hal Cd. No:33, Bandırma	2797458	4035404	33	9
+Baycan Beyin Meşhur Kahvesi	Uzunçarşı Cd. Fidan Han NO 40, Osmangazi	2906408	4018493	2	9
+Mehmet Baydar Anadolu Lisesi	Naim Süleymanoğlu Sok. No:37, Avcılar	2871032	4098045	10	9
+Melisa Bay ve Bayan Kuaför	inönü cad, Çamlıbel Sk. no 4/a, Küçükçekmece	2879710	4099446	33	9
+Dejavu Saloon Bayan Kuaförü	1. İkitelli Cad. No:164/B, Küçükçekmece	2879436	4105487	33	9
+Fuat Baymur İlköğretim Okulu	Arifbey Sokak 4, Üsküdar	2903178	4102892	10	9
+Bayrampasa Tuna Anadolu Lisesi	Tuna Cd. No:1, Bayrampaşa	2891093	4104372	10	9
+Golden Tulip Bayrampasa Istanbul	Sahabeler Cd No:13, Bayrampaşa	2891325	4104343	4	9
+Ramada Encore Istanbul Bayrampaşa	Şht. Naci Çakar Sk. No:11, Bayrampaşa	2891454	4104007	4	9
+Tavuk Dünyası Axis Bayrampaşa	Merkez Mahallesi Axis AVM No:6, İstanbul	2898280	4108620	1	9
+Dr. Yetkin Bayer Clinics	Ahmet Adnan Saygun Cd. 69 B, Beşiktaş	2903094	4106476	6	9
+Ahmet Hamdi Bayraktar Ilkokulu	Oymakbaşı Sk. No:5, Odunpazarı	3053703	3974247	10	9
+Renault Yusuf Baysal Adana	Girne Bulvarı, ceyhan Karayolu 6.Km, Yüreğir	3538214	3698405	33	9
+Alemdar AVM Beko Bayi	Topselvi Cd. No:12, Kartal	2921818	4089125	33	9
+Yapı Kredi - Bayarcaddesi Şubesi	Şht. Mehmet Fatih Öngül Sk. No:1A, Kadıköy	2910163	4096799	12	9
+Coşkun Kurban Bayan Kuaförü	Bağdat Cad. No:523/C, Maltepe	2914264	4091818	33	9
+Arçelik Bayi - Ak-Ev	Atatürk 3 Caddesi No:48, Defne	3613031	3618693	33	9
+Özel Kemal Bayındır Hastanesi	23 Nisan Mah. 34. Sok. No: 35, Şahinbey	3733221	3704781	5	9
+Karadeniz hırdavat ve av bayii	Fatih Sultan Mehmet 3. Sk. No:26/A, Ünye	3728729	4112453	33	9
+Şükrü Usta Bayram Lokantası	Haliliye	3881077	3715851	1	4
+ERCAN Erdinç Bayan Kuaförü - balçova	Mithat Paşa Caddesi 61, Balçova	2705608	3839451	33	9
+Hilton Garden Inn Izmir Bayrakli	1597/1. Sk No:6, Bayraklı	2717134	3845021	4	4
+Regus - Izmir, Bayrakli - Folkart Towers	39 Manas Bulvarı, Bayraklı	2717703	3845332		9
+Doğan Kaymakli Kadayif Izmir Bayrakli	Islam Kerımov Cd no:8, Bayraklı	2718228	3845159	33	9
+Mistral Bay Steak & Wine House	Melengeç Sk. No:16 D:16, Bodrum	2740679	3703126	1	9
+Kempinski Hotel Barbaros Bay Bodrum	Hacıgiden Cd No: 33/1, Bodrum	2751053	3699278	4	9
+Milas Doga Petshop Av Bayii	Milas	2778014	3730291	33	4
+Soma Beko Bayii Betül Eren	Fatih Cd. NO:26 A, Soma	2760741	3918191	33	9
+Salon Cevdet Eroğlu Bayan Kuaför	Kaymakamlık Karşısı, Enver Paşa Cd. No.23, Büyükçekmece	2857714	4102142	33	9
+Rota Bayrak Dijital Baskı Merkezi	Kocasinan Merkez Mah. Yenibosna Karayolu Cad. No:19/5 Bahçelievler	2883743	4101865		9
+Royal Sports Bayrampasa Spor Salonu	Büyük Çınar Sk. 6/A, Bayrampaşa	2891336	4103473	24	9
+Holiday Inn Istanbul - Tuzla Bay	Sahil Blv No:72, Pendik	2927980	4085611	4	9
+Kartal Şehit Şükrü Bayrakçı İlkokulu	Yüzyıl Cd. No:58, Kartal	2921930	4090619	10	9
+Haci Hatice Bayraktar Anadolu Lisesi	Uğurmumcu Mh Uğurmumcu Akşemsettin cad Akçay sok No: 2, Akşemsettin, Kartal	2921686	4093175	10	9
+Bay Avcı Balık ve Av Malzemeleri	Gazi Mustafa Kemal Blv. No:131, İzmit	2996286	4076796		9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Yeni Bayburt Pide ve Lahmacun Salonu	Semerciler Cd. No:3, Bayburt	4022654	4026142	1	9
+Bayburt Ağız Ve Diş Sağlığı Merkezi	Vali Nihat Üçyıldız Cd. No:13, Bayburt	4022383	4025383	6	9
+Ayna Bay and Bayan Güzellik Merkezi	793. Sk. 22/A, Altınordu	3790426	4097959	33	4
+Nusr-Et Steakhouse D Maris Bay	D Maris Bay, Hisarönü Mevki, Marmaris Datça Yolu 35. Km No: D:119	2805278	3676624	1	9
+Hafsa Sultan Celal Bayar Üniversitesi Hastanesi	Celal Bayar Ünv, Yunusemre	2737777	3861064	5	9
+Special Yasar Baytak Oral and Maxillofacial Clinic	Fahrettin Kerim Gökay Cd No:154, Kadıköy	2905935	4098386	6	9
+Diş Hekimi Fethi Bayar Dental Clinic	Saltak Cd. Haznedar İş Merkezi No:63 Kt.6-7, Merkezefendi	2908238	3777902	6	9
+Fiat Kastamonu Gozde Otomotiv Ana Bayi	Miralay Halitbey Cd. No:75, Kastamonu	3377605	4141899	33	9
+Emre Ünsal Teknoloji Ürünleri Vodafone Ana Bayii	Demircioğlu Cd. 23/B, Çanakkale	2640668	4014743	33	9
+Yildiz Asya MİRa Bayan KuafÖRÜ Ve GÜZellİK Merkezİ	Hacıkara Mah. Tabaklar Cad Mevlevi Sokak Yasemen Apt, No:10-5/B, Beypazarı	3190929	4015169	33	9
+Giresun Üniversitesi Tirebolu Mehmet Bayrak Meslek Yüksekokulu	Mehmet Bayrak Meslek Yüksekokulu, Giresun Üniversitesi, Mevki, Tirebolu	3884411	4100675	11	9
+Baydöner	Fethiye	2913160	3662318	1	4
+Baydöner	Atatürk Blv. 50/ba D:09270, Didim	2727361	3736108	1	9
+Baydöner	Yeni Havaalanı Cd. no:40, Çiğli	2705644	3848189	1	9
+Baydöner	Sezgin inan caddesi N:104, Edremit	2698166	3959787	1	9
+Baydöner	Westpark Outlet AVM, 2148/9 Sk No:1/219, Bornova	2717859	3848028	1	9
+Baydöner	Hamam Dere Caddesi 77, Başakşehir	2880738	4106198	1	9
+Baydöner	Paşa Cd, Bayrampaşa	2889893	4104710	1	9
+Baydöner	Esentepe Mah. Büyükdere Cad. No.181, İstanbul Avrupa	2901208	4107751	3	9
+Baydöner	Celal Bayar Blv, Çankaya	3284269	3993479	1	9
+Baydöner	Dumlupınar 30 Ağustos Cd, Etimesgut	3261101	3998290	1	9
+Baydöner	Peyas Ceylan Avm Diyarbakır-Şanlıurfa Yolu No:30/2, D:014, Kayapınar	4017117	3792815	1	9
+Baydoner	Selahattin Eyyubi Şanlıurfa Yolu 1. Km Ninova Park No:17, D:32, Bağlar	4020240	3793437	1	9
+Baydöner	Devlet Karayolu Caddesi 100, Ortahisar	3975991	4099961	1	9
+Baykuş	Ziya Bey Sk. No:11, Kadıköy	2902805	4098913		9
+Baykuş	6015. Sk. no14, Pamukkale	2908801	3774629	2	4
+Baykuru	Hoca Ahmet Yesevi Cd. No:15, Bağcılar	2885291	4103321	1	9
+baykuskitapkafe	Karakaş, Mandıra Sk. No:14, 39000 Kırklareli Merkez/Kırklareli	2722001	4173488	33	9
+Baytekin	Necatibey Cd. No:70 D:B, Beyoğlu	2897838	4102507	33	9
+Bayfırın	Akçaabat Trabzon TR	3960656	4101250	33	9
+bayakokorec	Ali Rıza Gürsoy Caddesi 80/1C, Altınordu	3791316	4097745	3	9
+Bayramiç Öğretmenevi	Atatürk Caddesi 7, Bayramiç	2661139	3980978	4	9
+Bayer Mühendislik	Asaf Paşa Caddesi 67, Çanakkale	2640747	4014676		9
+By Baykal Restaurant	VALI KONAGI YANI, Ümran Akkan Cd. No:4, Edirne	2659946	4165450	1	9
+Bay Rıza	Süleyman Sandıkçı Sk. No:10, Kaş	2964245	3619878	1	9
+Bay Makas	Bahçelievler Mah. Tepebağlar Cad. Koza Konutları A Blok No: 33/A, Talas	3554725	3868569	33	9
+Seyda Bayraktaroğlu	Fener Cd. No:52 D:1-2, Muratpaşa	3076348	3685620	6	9
+Bayramoglu Ticaret	Mahallesi, Sanayi Cd. No:89, Bahçelievler	2882322	4101146	28	9
+Baysan Investment	Alanya	3205285	3652565		4
+Baykuş Pub	Cumhuriyet Cd. No:110, İpekyolu	4339346	3849792		9
+Bayraktar Restaurant	Kavakköy Beldesi, Gelibolu	2687931	4060840	1	9
+Bayraklı Çiçekçilik	Folkart Karşısı, Manas Blv. No: 54-1-A, Bayraklı	2717754	3845450	33	9
+Bayrakli Muftulugu	1643/8. Sk. No:12/A, Bayraklı	2717364	3846154		4
+Bayraklı Koçtaş	Manavkuyu Mh. Yüzbaşı İbrahim Hakkı Cd. No: 46/1ABAYRAKLI, İZMİR	2719142	3846527	13	9
+Bayraklı Tower	Ankara Cd. No:81 35030, Bayraklı	2718725	3845122		9
+Bayraklı As Pilates	Brand Office Kent Tıp Merkezi, Mansuroğlu Mahallesi 286/10 Sok, Üzeri, Bayraklı	2718832	3845295	24	9
+Künefezade Bayraklı	Sakarya Caddesi 59C, Bayraklı	2718721	3845773	2	9
+Bayındır Belediyesi	Atatürk Cd. No:32, Bayındır	2764745	3822076		9
+Bayır Ortaokulu	Bayır Ortaokulu, Necmi Yener Cd, Menteşe	2821165	3726852	10	9
+Hotel Baylan	1299. Sk. No:8, Konak	2714262	3842151	4	4
+Baymob Mobilya	Yıldırım Sk. No:8, Karesi	2788315	3964896	33	9
+Baykan and Gurkan	Ümran Sokağı no:18/A, Bakırköy	2882299	4096140	33	9
+BayCura Gayrimenkul	PAŞA ALANI MAHALLESİ.ÇENGEL CADDESİ.NO=117/B, Karesi	2790801	3967050		9
+Peugeot Baykar	İstanbul Cd. No:433, Osmangazi	2906284	4024481	33	9
+Dürümcü Bayram	Güzelyurt, E5 No:5, Esenyurt	2864735	4101423	1	9
+Bayburt Döneri	Mareşal Fevzi Çakmak Cd. No:6, Bahçelievler	2884573	4099247	3	9
+Bayezid Camii	Darülfünun Cad, Fatih	2896450	4100974	8	9
+Cengizhan Baybars	Serasker Cd. no:60/1, Kadıköy	2902659	4098969	33	9
+Baykush Shop	Moda Cd. No:45, Kadıköy	2902524	4098793	33	9
+Bayraktar Mobilya	Prof. Dr. Turan Güneş Cd. No:110, Zeytinburnu	2889401	4098967	33	9
+Bayrampaşa Koleji	Uluyol Cd. no:2, Bayrampaşa	2891109	4104534	10	9
+Bayrampasa Iski	Papatya Sokak 2, Bayrampaşa	2888476	4107380		9
+Baypark Hospital	Ali Fuat Başgil Caddesi 112, Bayrampaşa	2889118	4106298	5	9
+Bayrampasa Anaokulu	Gümrük İskelesi Cd NO:52/1, Bayrampaşa	2889167	4105586	10	9
+Baygem Bayrampaşa	Abdi İpekçi Caddesi 70, Bayrampaşa	2891266	4104322	10	9
+Bay ÇöpŞiş	Fatih Cd. No:83/A, Sarıyer	2900513	4109521	1	9
+Baydil Park	Traverten Sk. no:61, Pamukkale	2912150	3791844	24	9
+Bayrambey Residence	Damlalar Sokak 5, Tepebaşı	3049235	3978212	4	9
+Bayındır Hastanesi	Atatürk Blv No:201, Çankaya	3285758	3990728	5	9
+Bayındır Hospital	Ertaç Sk. No:17, Ataşehir	2911042	4096695	5	9
+Baydarlı Kasabası	Baydarlı, Reşadiye	3749454	4049320		9
+Bayburt Zerda	Unutulmaz Caddesi 5, Bayburt	4022859	4026038	33	9
+Bayburt Pastanesi	No:32/A, Cumhuriyet Cd, Bayburt	4022620	4025803	33	9
+Bayrampaşa Toki	Bayrampaşa Mah, Kars	4310007	4061493	4	9
+Bayramiç ARTI Kırtasiye	CAMİCEDİT MAHALLESİ İSTİKLAL SOKAK NO:20/1, Bayramiç	2660835	3981073	33	9
+Bayramefendi Osmanlı Kahvecisi	Medya Caddesİ No: 1 D:11, Keşan	2663542	4085027	2	9
+Bayramefendi Osmanli Kahvecisi	Tuncay Apt, 1.Murat Mah. Zübeyde Hanım Cd. 28. Sk, Rys Otel Arkası, Edirne	2657639	4166672	2	9
+Bayramefendi Osmanlı Kahvecisi	Atatürk Mah 253. Sokak No:6 D:, Ortaca	2876535	3684003	2	9
+Bayramefendi Osmanlı Kahvecisi	Pınar Cd. 27/A, Muratpaşa	3067333	3689896	2	9
+Bayramefendi Osmanlı Kahvecisi	Nova City AVM Teras Katı, Alparslan Türkeş Blv, Erdemli	3430873	3660497	2	9
+Bayramefendi Osmanlı Kahvecisi	İstemihan Talay Cd. 266/D, Yenişehir	3453834	3677567	2	9
+Bayramefendi Osmanlı Kahvecisi	Halil Bey Bulvarı 38, Milas	2778074	3730404	2	9
+Bayramefendi Osmanli Kahvecisi	Abdi İpekçi Cd. 1/A, Söke	2740914	3775508	2	9
+Bayramefendi Osmanlı Kahvecisi	263. Sk. 34/A, Menteşe	2838149	3716877	2	4
+Bayramefendi Osmanlı Kahvecisi	Çamlık Sk. No:1 No: 3, Menteşe	2836235	3721453	2	9
+Bayramefendi Osmanlı Kahvecisi	Necip Fazıl Kısakürek Cd. No:5, Süleymanpaşa	2755408	4098501	2	9
+Bayramefendi Osmanli Kahvecisi	Park Orman Millet Bahçesi, Kanuni Sk. No: 16, Gölhisar	2950280	3714510	2	9
+Bayramefendi Osmanlı Kahvecisi	15 Mayıs Mh. Gazi Mustafa Kemal Blv Bozkurt İşhanı No:117, D:1, Pamukkale	2908602	3777625	2	9
+Bayramefendi Osmanlı Kahvecisi	836. Sk. No:3/2, Korkuteli	3019570	3706721	2	4
+Bayramefendi Osmanlı Kahvecisi	İsmet Paşa Cd. No: 57/B, Uşak	2940577	3867508	2	9
+Bayramefendi Osmanlı Kahvecisi	Org. Hüseyin Kıvrıkoğlu Cd No: 5/A, Bozüyük	3003526	3990706	2	9
+Bayramefendi Osmanlı Kahvecisi	Eskişehir Caddesi No:31/A, Emirdağ	3115207	3902189	2	9
+Bayramefendi Osmanlı Kahvecisi	Mh. Fabrika Cd, Güllük Sk. No:1, Yalvaç	3118058	3829769	2	9
+Bayramefendi Osmanlı Kahvecisi	Erenler 2772 Sok No: 1/B, Afyonkarahisar	3053688	3881928	2	9
+Bayramefendi Osmanlı Kahvecisi	2. İstasyon Cd. No:15/A, Karaman	3321450	3718472	2	9
+Bayramefendi Osmanlı Kahvecisi	Toros Cd. 32/A, Seyhan	3532732	3700174	2	9
+Bayramefendi Osmanlı Kahvecisi	Kartepe Mah. Hoca Ahmed Yesevi Cad Yimpaş AVM, Yozgat	3481839	3982490	2	9
+Bayramefendi Osmanlı Kahvecisi	Bulgurlu Cd. 105/B, Üsküdar	2907821	4101759	2	9
+Bayramefendi Osmanlı Kahvecisi	Alemdağ Cd No:158, Ümraniye	2909728	4102560	2	9
+Bayramefendi Osmanlı Kahvecisi	Mh. Demirsoy Apt No:1, Çankırı	3361988	4059875	2	9
+Bayramefendi Osmanlı Kahvecisi	Turgut Özal Blv No:104/A, Onikişubat	3683462	3758917	2	9
+Bayramefendi Osmanlı Kahvecisi	Barbaros Cd. Gün Işığı Sitesi A Blok No:49, Onikişubat	3687076	3758353	2	9
+Bayramefendi Osmanlı Kahvecisi	85204. Sk. 66/D, Şahinbey	3731991	3703443	2	4
+Bayramefendi Osmanlı Kahvecisi	1. Sokak 12, Çarşamba	3672707	4119798	2	9
+Bayramefendi Osmanlı Kahvecisi	Taştan Sönmez Cd. 76/2, Merzifon	3544951	4087400	2	9
+Bayramefendi Osmanlı Kahvecisi	Kızılcaoba, Göktürk Cd. 28/30Z1, Elbistan	3719438	3819658	2	9
+Bayramefendi Osmanlı Kahvecisi	Zübeyde Hanım Cd. No: 92/D, Elazığ	3921225	3867594	2	9
+Bayramefendi Osmanlı Kahvecisi	Mikado Oğur Park Evleri, Şehit Mustafa Gündoğdu Mahallesi, Bülent, Bingöl	4049380	3890049	2	9
+Bayramefendi Osmanlı Kahvecisi	Merkez Örnek Sokak No: 41/A, Bayburt	4023047	4025259	2	9
+Bayramefendi Osmanlı Kahvecisi	Petek Sk. 1/25, Nusaybin	4121302	3706967	2	9
+Bayramefendi Osmanlı Kahvecisi	Sofu Baba Cd. Nilüfer Sitesi 102/B D:2, İpekyolu	4337241	3849246	2	9
+Bayramiçliler Dernek Lokali	Atatürk Cd. No: 244/1, Çanakkale	2640849	4013592	20	9
+Değişim Bayan Kuaförü	2023. Sk. No:7 D:A, Efeler	2784379	3784256	33	4
+Inci Bayan Kuaförü	Fatih	2894024	4100939	33	4
+Sude Bayan Kuaförü	Saraçlar Caddesi 29, Edirne	2655362	4167333	33	9
+D Maris Bay	D Maris Bay, Marmaris, Muğla, Turkey, Çubucak Küme Evleri No:80 /	2804829	3676549	4	9
+Bayraktar Konağı Apart	Gökyazı mahallesi Şehit Pilot Üsteğmen hüseyin topkaya cad. no:19/C, Demre	2998700	3624606	4	9
+The Bay Beach Club	Günlüklü koyu, Sığla, Fethiye	2901868	3671613	4	9
+Mehtap Bayan Kuaförü	Lale Caddesi 6, Nevşehir	3471527	3862318	33	9
+Almira Bayan Kuaförü	5 Temmuz Kurtuluş Caddesi 147A, Kepez	3063116	3693365	33	9
+Almira Bayan Kuaforu	Almira Kuaför, Kepeci mah istasyon cad ustam 1apt, Isparta	3055882	3776706	33	9
+Bay Deniz Kokoreç	Deniz Cd. No: 54/A, Kemer	3056731	3659880	3	9
+Bayrams Tree Houses	Olympos, Kumluca	3046896	3639109	4	9
+Numa Bay Exclusive	Numa Bay Exclusive, Alanya	3178126	3660793	4	9
+Kemal Bay Hotel	Mustafa Kemal Bulvarı 145D, Alanya	3190127	3657274	4	9
+Bayram Apart Otel	Alaaddin Sk, Alanya	3198214	3655040	4	9
+Tomuk Vodafone Bayii	Cumhuriyet Meydanı, Mehmet Ali Coşkun Caddesi 10b, Erdemli	3436463	3667419		9
+Bayram Yapi Market	Altınkılıç apt altı, 2166. Sk. NO:4/A, Yenişehir	3457322	3677688	33	9
+Side Bay Hotel	Kiremithane Sk, Manavgat	3139107	3677734	4	9
+Yusuf Bayık İlkokulu	Toroslar	3463214	3683118	10	4
+Elif Bayan Kuaförü	Arda Sk. No:2, İzmit	2995867	4076721	33	9
+Sena Bayan Kuaförü	Ziya Ülhak Caddesi 132, Sultanbeyli	2926523	4095621	33	9
+Özen Bayan Kuaförü	60. Sokak 4B, Gaziemir	2713067	3831828	33	9
+Baylan Su Sayaçları	10032. Sk. No:16, Çiğli	2704054	3850132		4
+Simge Bayan Kuaförü	Karaova mahallesi 8105 sokak mumcular pazar yeri caddesi, Bodrum	2766215	3710517	33	9
+Nergiz Bayan Kuaförü	Cevdet Bilsay Cd. No: 43B, Karşıyaka	2712346	3846559	33	9
+Enra Kebap Bayraklı	Sakarya Caddesi 77, Bayraklı	2718132	3845534	1	9
+B-fit Bayraklı	Bayraklı Mahallesi Haydar Aliyev Cad. Kızılata Apt. A Blok No: 59/E	2718023	3845593	24	9
+İzban Bayraklı İstasyonu	Bayraklı	2716438	3846387		4
+Ateş Ocakbaşı Bayraklı	1587. Sk No:2, Konak	2717976	3844433	1	4
+Osman Baysal Hairdesigner	Kaymakam Kemal Bey Cd. No:59, 35700, Bergama	2717593	3911185	33	9
+Elite Bayan Kuaförü	Fatih Sultan Mehmet Cd. No:70/D, Bayraklı	2719633	3846223	33	9
+Elite Bayan Kuaförü	A.Fazıl Ağanoğlu İ.O Karşısı Elite Bayan Kuaförü, İnönü Cd, Akçaabat	3957549	4102089	33	9
+Elite Bayan Kuaförü	Cumhuriyet, Yurtkur Karşısı, Zübeyde Hanım Caddesi, İki Nisan Blv., İpekyolu	4338768	3849320	33	9
+Elka Bayrak İmalatı	Dr. Faik Muhittin Adam Cd. No:28 B D:8, Konak	2713154	3841735		9
+Ohannes Burger Bayraklı	Ontan İş Merkezi, 286. Sk. 4E, Bayraklı	2718447	3845071	3	9
+Marlen Hotel Bayraklı	286/6. Sk. No:4, Bayraklı	2718447	3845295	4	4
+Cihan Bay Kuaför	273/7. Sk. No:8, Bayraklı	2719184	3845741	33	4
+İsabet Okulları Bayraklı	259. Sk. No:28, Bayraklı	2719959	3845852	10	4
+Bayram Balık Restoranı	Çarşı Sokak No:19, Bodrum	2743181	3703613	1	9
+Bayır Cumhuriyet Parkı	Turgut Reis Cd, Menteşe	2821983	3726471	20	9
+Sultans of the Bayan Kuaförü	4151. Sokak 21, Karabağlar	2713085	3837454	33	9
+Flamingo Bayan Kuaförü	Mahallesi Muhtar Ahmet, 13 Eylül, Kurs Sk. Zümrüt Apartmanı No 4/A, Soma	2761236	3918848	33	9
+F.S.M Bayan Kuaförü	Bursa Asfaltı Cd. No:16, Mudanya	2889046	4037164	33	9
+Bayan kuaförü Nuri	100.yıl mahallesi sanayi caddesi yeşil evler sitesi a blok 18, D:1, Süleymanpaşa	2748802	4096450	33	9
+Nas Bayan Kuaforu	Esen Sk. no:15/b, Odunpazarı	3051578	3977397	33	9
+İrem Bayan Kuaförü	Murat Çeşme Mahallesi İstiklal Caddesi Ayşin Sokak No:1 / Dükkan: 2, Büyükçekmece	2853673	4101411	33	9
+Güllü Bayan Kuaförü	şirinevler mahallesi kazım caddesi 2.sokak4c, Bahçelievler	2884753	4099595	33	9
+Nilgün bayan kuaförü	dervişağa mah, Bünyan	3585793	3884507	33	9
+Dr. Firat Baysal	Uğur Mumcu Blv. 1D, Bakırköy	2884935	4098664	6	9
+Karen Bayan Kuaförü	Gazi Mustafa Kemal Paşa Mh. Öztrak Caddesi, Şeker Sk. 1/A, Çerkezköy	2800131	4128693	33	9
+Ayan Av Bayi	Güveniş Cd. No:8/A, Çerkezköy	2799788	4128596	33	9
+Hacı Bayram Cami	128. Sk. No:68, Sultangazi	2885620	4110472	8	4
+Semt Bayan Kuaforu	Eski Edirne Asf. No:155, Sultangazi	2886279	4110106	33	9
+Cem Bayan Kuaförü	51. Sk. No: 5/A, Zeytinburnu	2890446	4099216	33	4
+Anadolubank Bayrampaşa Şubesi	GÜMÜSSUYU Caddesi NO:40/42 MALTEPE, İstanbul	2890991	4102789	12	9
+Gala Kokoreç Bayrampaşa	Abdi İpekçi Cd. No:32A, Bayrampaşa	2891247	4103725	1	9
+Bayrampaşa Belediye Başkanlığı	Abdi İpekçi Cd. No:2, Bayrampaşa	2891216	4103482		9
+İpekyolu Nakış Bayrak	Mimar Kemalettin Mahallesi Mithat Paşa Caddesi D:No:19, D:4, Fatih	2896404	4100816	33	9
+Bayrampaşa Okyanus Koleji	Atışalanı Caddesi 2, Bayrampaşa	2891172	4103877	11	9
+Bayrampasa Ilkogretim Okulu	Atlas Sk. No:16, Bayrampaşa	2889026	4106196	10	9
+Bayrampaşa Belediye Stadı	50. Yıl Cd no:83, Bayrampaşa	2889555	4105676		9
+Bayrampaşa Kocatepe Camii	7. Sokak 12, Bayrampaşa	2889671	4105216	8	9
+Bayrampaşa Sınav Koleji	Abdi İpekçi Cd. No:82/1, Bayrampaşa	2891249	4104590	10	9
+Bayrampaşa Goz Hastanesi	Numunebağ Cad, Bahçelievler	2891222	4103945	5	9
+Atakent Koleji Bayrampaşa	Özgür Sokak 5, Bayrampaşa	2891217	4103791	10	9
+Süheyla Bayan Kuaförü	Çırçır Mahallesi, Güzel Sk. No: 3/A, Eyüpsultan	2893320	4108155	33	9
+Saloonveysel bayan kuaförü	Namık Kemal Cd. No:114/A, Eyüpsultan	2894048	4107640	33	9
+Yildirim Bayezid camii	Bekardere Cd. No:44, Üsküdar	2906109	4104688	8	9
+Wella Bayan Kuaförü	Saltak Cd. No:15 Kat 1, Merkezefendi	2908319	3778218	33	9
+Bayramyeri Haci Şerif	saraylar mahellesi, Merkezefendi	2908572	3778442	1	9
+Bayramyeri Dönerci Özkan	500/1. Sk, Merkezefendi	2908428	3778328	3	4
+Baybars Hair Salon	837. Sk. No: 18/1, Merkezefendi	2908648	3777462	33	4
+Bay İnci Collection	Ahmet Tevfik Paşa Sk. No:10, Karatay	3250017	3787127	33	9
+HairLine Bayan Kuaförü	Pirimehmet Mahallesi, No:, 1754. Sk. No:12, 32100 Isparta Merkez	3055384	3776372	33	9
+Bayam Mobilya Sedir	Osmanlı Sk. No:1, Selçuklu	3251428	3791464	33	9
+Yıldırım Av Bayii	Cedit Mahallesi Cengiz Karataş Caddesi, Çay	3102824	3859266	33	9
+Yıldırım Av Bayii	Muzafferettin Gazi Cd. No:4/C, Taşköprü	3421644	4150982	33	9
+Bb Bayan Kuaförü	Ertuğrul Bey Sk. No:9 D:C, Odunpazarı	3051593	3977455	33	9
+İlknur Bayan Kuaförü	Dumlupınar mahallesi Çilek Sokak No:11 BA Kütahya 43020	3003415	3940443	33	9
+Rota Bayan Kuaförü	Menderes Cd. 37/B, Afyonkarahisar	3054702	3875564	33	9
+Bayır Vodafone Iletisim	Seher Sokak 5/b, Selçuklu	3252113	3797904	33	9
+Xhair bayan kuaförü	Taş pazar Mahallesi zafer ilk okulu Karşısı, Aksaray	3402520	3837093	33	9
+Ayyurt Av Bayi	Oğuz Yılmaz Cd. no: 7/D, Sincan	3258608	3996199	33	9
+Bayraktar Halı Saha	BAYRAKTAR HALI SAHA, Yıldırım Beyazıt Mahallesi , Aşık Veysel, 6, Melikgazi	3553232	3871348	24	9
+Moss Bayan Kuaförü	177. Sk. No:5, Kırşehir	3416090	3914297	33	4
+R&R Bayan Kuaförü	Taşkent Cd. no 67/b, Çankaya	3283001	3992628	33	9
+Bayraklı SPOR Center	Gazi Paşa Caddesi 35, Yalova	2926587	4065742	24	9
+Salon Bay TK	Belediye Cd. no:3/C, Kartal	2918351	4088962	33	9
+Sacha Bayan Kuaförü	Ortanca Caddesi 65, Pendik	2923496	4087825	33	9
+NSN Bayan Kuaförü	Dr. Orhan Maltepe Cd. No:39 D:1, Pendik	2923169	4087784	33	9
+Bayraktar Çankaya Evi	Bayraklı Sokak 19, Çankaya	3287859	3990413		9
+Toyota Plaza Baykar	Çınardere Mah., E-5 Yanyol Kavşağı, Dumankaya Plaza, Pendik	2923833	4088952	33	9
+Bayramlar Anaokulu Pendik	Dolayoba Cd. No:28, Pendik	2924236	4088444	10	9
+Bayrak Oto Gaz	BAYRAK OTO GAZ, Mamak Cd. No:46	3289296	3993605	27	9
+Atölye Mavi Baykuş	Kücükyali, Yukarı Tahsin Bey Sokağı Çelik Apt No: 8/A, Maltepe	2911596	4094860	10	9
+ES Bayan Kuaför	Mert Sokak 5, Maltepe	2912917	4092718	33	9
+Gny Bayan Kuaför	İnönü Cd. No:26, Maltepe	2913592	4092346	33	9
+Bayramoğlu Çiğdem Pastanesi	Fatih Sultan Mehmet Cd. No:38, Darıca	2936781	4080102	33	9
+Bayramoğlu Bereket Fırını	Fatih Sultan Mehmet Cd. No:58 D:B, Darıca	2936792	4079927	33	9
+Bayramoglu Doga Park	Fatih Sultan Mehmet Caddesi 188, Darıca	2936283	4078831	1	9
+Siemens Bolu Bayi	Akıncı Sk. No:23/A, Bolu	3161088	4073094	33	9
+Zümrüt bayan Kuaförü	Fatih Cd. No:159/b, Keçiören	3286592	3999115	33	9
+Helen Bayan Kuaförü	Dede Korkut Sk. No:3-B, Pursaklar	3289461	4003761	33	9

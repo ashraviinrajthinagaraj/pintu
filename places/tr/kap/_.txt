@@ -1,0 +1,401 @@
+#3_57_82 3_52_76 3_59_81 3_70_74 3_70_83 3_53_80 3_61_75 3_53_77 3_53_76 3_54_76 3_52_80 3_51_80 3_53_79 3_53_78 3_61_73 3_72_72 3_62_82 3_71_74 3_63_82 3_60_76 3_56_74 3_71_81 3_55_76 3_75_74 3_58_74 3_60_79 3_70_73 3_52_79 3_52_78 3_65_72 3_52_81 3_62_76 3_53_81 3_52_83 3_53_83 3_53_82 3_58_75 3_68_76 3_54_78 3_58_80 3_88_79 3_56_73 3_55_73 3_57_73 3_59_72 3_60_72 3_54_74 3_59_73 3_58_72 3_65_79 3_55_74 3_55_77 3_57_77 3_55_80 3_63_73 3_54_77 3_58_82 3_68_83 3_79_82 3_74_73 3_58_73 3_58_81 3_57_81 3_74_74 3_69_81 3_60_81 3_54_81 3_54_82 3_62_73 3_58_77 3_75_82 3_64_72 3_64_73 3_67_72 3_66_72 3_68_72 3_68_73 3_69_73 3_59_80 3_65_82 3_55_75 3_81_74 3_71_73 3_54_75 3_54_80 3_65_75 3_75_81 3_66_74 3_82_75 3_70_77 3_68_75 3_80_75 3_54_73 3_73_75 3_54_79 3_64_75 3_78_77 3_55_82 3_56_75 3_55_78 3_67_79 3_57_76 3_56_76 3_56_77 3_55_79 3_79_81 3_56_78 3_57_78 3_57_75 3_56_79 3_57_80 3_56_80 3_59_78 3_61_79 3_86_76 3_55_81 3_57_79 3_58_79 3_82_79 3_57_74 3_72_73 3_56_82 3_59_75 3_61_74 3_77_74 3_54_83 3_86_77 3_55_83 3_54_84 3_69_77 3_61_81 3_77_81 3_59_74 3_60_75 3_60_74 3_63_75 3_62_74 3_63_74 3_72_82 3_64_74 3_65_74 3_60_77 3_60_78 3_58_78 3_59_77 3_59_76 3_59_79 3_62_77 3_61_77 3_82_74 3_63_78 3_63_77 3_63_76 3_78_74 3_64_83 3_64_76 3_64_79 3_65_78 3_64_78 3_65_76 3_69_74 3_66_75 3_67_75 3_65_77 3_67_76 3_69_75 3_68_77 3_72_74 3_69_76 3_70_76 3_71_75 3_70_75 3_71_77 3_67_77 3_68_78 3_66_78 3_66_79 3_67_78 3_69_79 3_68_79 3_70_79 3_70_78 3_69_78 3_71_79 3_60_80 3_65_80 3_59_82 3_62_81 3_62_80 3_64_80 3_63_80 3_63_81 3_66_80 3_67_80 3_68_80 3_67_81 3_68_81 3_71_80 3_60_82 3_61_82 3_64_81 3_65_81 3_66_81 3_66_82 3_67_82 3_68_82 3_70_82 3_69_80 3_71_72 3_70_81 3_73_72 3_73_73 3_72_79 3_72_80 3_72_78 3_73_80 3_72_76 3_71_83 3_72_83 3_73_74 3_73_81 3_73_82 3_73_79 3_73_76 3_74_79 3_74_82 3_74_81 3_74_80 3_74_76 3_74_77 3_63_83 3_75_73 3_64_82 3_76_73 3_75_75 3_74_78 3_76_77 3_76_76 3_76_75 3_77_78 3_77_76 3_77_75 3_78_75 3_78_76 3_77_73 3_79_74 3_80_73 3_78_73 3_80_74 3_78_78 3_79_78 3_78_79 3_79_79 3_80_78 3_79_77 3_80_77 3_81_75 3_80_76 3_76_81 3_66_83 3_65_83 3_67_83 3_70_84 3_69_82 3_69_83 3_71_82 3_81_77 3_78_80 3_79_80 3_77_82 3_78_82 3_80_80 3_80_81 3_80_82 3_81_82 3_81_81 3_82_81 3_76_80 3_82_82 3_83_75 3_82_76 3_82_77 3_83_77 3_82_78 3_84_77 3_84_76 3_84_75 3_84_74 3_86_80 3_83_80 3_86_78 3_87_78 3_87_79 3_86_79 3_85_79 3_88_80 3_88_78 3_89_79 3_86_81 3_83_83 3_83_82 3_84_82 3_88_77 3_87_75 3_85_83 3_86_82 3_85_82
+Kappatur	Cumhuriyet Cd. No:171, Şişli	2898670	4104678		9
+Kapıkule Ulusoy	Kapikule Yolu Uzeri Kemal Koy Mevki Ulusoy Tesisleri, Edirne	2638740	4170847	1	9
+Deniz Kapısı	Kayabal Cd, Marmaris	2823684	3680022	1	9
+Kaptan'ın Yeri	Konutkent Carsısı 2 carsısı No.21, Prof. Dr. Ahmet Taner Kışlı Mah, Çankaya	3267447	3987536	1	9
+KAP GRUP	Osman Şeker Sk. NO:2/B D:1, Bodrum	2739941	3705545		9
+kaptan garaj	Yavuz Selim Cd. no:28, Bornova	2718649	3843255	27	9
+Kaptan Kılıç	Kıbrıs Şehitleri Caddesi 186, Bodrum	2741247	3703968	1	9
+Kaplan Okulları	Küre Sokak 2, Nilüfer	2897868	4023388	10	9
+Kapı Karaköy	Kemankeş Karamustafa Paşa Mahallesi Necatibey Cad, Baş Cerrah Sk. No:4, Beyoğlu	2897822	4102471		9
+Forum Kapadokya	Mustafa Parmaksız Cd. No:56, Nevşehir	3470910	3863549	19	9
+Köşebaşı Kapadokya	KARŞIBUCAK CADDESİ 50 GÖREME, Nevşehir	3482389	3864161	1	9
+Kapadokya Kebapzade	Bilal Eroğlu Cd. No:3, Nevşehir	3483135	3864384	1	9
+Termal Kaplıca	Çatalca Sokağı, Sincan	3258920	3997437	33	9
+Kapsan Kaplama	Fevzi Çakmak Mah. D-100 Karayolu Cad. No: 141, Düzce	3118178	4083158		9
+Kaptan Koy Orhaniye	Orhaniye Koyu, Marmaris	2812965	3676471	1	9
+Lara Kapris Hotel	Menekşe Cd. No:7, Muratpaşa	3080082	3685200	4	9
+Üç Kapılar Meyhanesi	Barbaros Mahallesi İmaret Sokak, Kaleiçi No:41, Muratpaşa	3070807	3688533	1	9
+Kaptan Suit Otel	Palmiye Sk. No:27, Silifke	3388412	3631856	4	9
+Kaplan Yuvası Anaokulu	101/3. Sk. Profesörler Sitesi Evka3 No:28, Bornova	2723906	3846768	10	9
+Six Senses Kaplankaya	Merkez Sokak No:198, Milas	2741031	3731157	4	9
+Halkbank Kapaklı Şubesi	Pınar Blv No: 100/A, Kapaklı	2797512	4132925	12	9
+Akbank Kapaklı Şubesi	Atatürk Caddesi 23, Kapaklı	2797525	4133065	12	9
+Espressolab Maslak Kapital	Eski Büyükdere Cd. No:17-19 Kat:1, Sarıyer	2901736	4110862	2	9
+Kapı Ankara Mesnevi	Mesnevi Sokağı No:35/A, Çankaya	3285244	3989516		9
+Mavvİ Kapi Kafe	Cami Çıkmazı 14/1, Beykoz	2915451	4121638	2	9
+Kaplanlar Orman Ürünleri	4. Cd. Sanayi Sitesi No: 30, Nizip	3778093	3699720	33	9
+Alaçatı Kapari Butik Otel	Alaçatı Mahallesi, 8024 Sokak No.4, Çeşme	2637920	3825778	4	9
+Kaptan Ali Bungalow Hotel	Deniz Mahallesi, 229. Sk. No:186, Kumluca	3046823	3629831	4	9
+Cumhur Kaptan Balik Restaurant	M.Paşa Cad. Yalı Mah. 150 A, Güzelbahçe	2688774	3837766	1	9
+Gulsafa Firdevs Kapancioglu Ilkokulu	7563/1. Sk. No:8, Karşıyaka	2710885	3848692	10	4
+Çekirge Kapalı Spor Salonu	1. Kadife Sk, Osmangazi	2902413	4020411	24	9
+Kapaklı Elektrikçi- Zorbey Elektrik	Sarmaşık Sk. No:6, Kapaklı	2798517	4133313		9
+Yesilpinar Kapali Yuzme Havuzu	Sevgi Sokak 1, Eyüpsultan	2892576	4107877	24	9
+Uyar Jant Kapak Dünyası	Çambalı Sk. No:52, Selçuklu	3250405	3790088	28	9
+Kapadokya Hill Hotel and Spa	Niğde Yolu 4.km Göre, Niğde Cd. No1, Nevşehir	3471826	3859426	4	9
+Kapadokya Ebru Sanat Evi	Süleyman Efendi Sk. No:13, Ürgüp	3490485	3863358	21	9
+Michelin - Kapadokya Oto Euromaster	Birlik Mah. 448. Cadde (7. Cadde), Ankara	3288131	3988095	28	9
+Taskopru Kapali Yuzme Havuzu	Şht. Mehmet Sözen Sk. No:6, Taşköprü	3420617	4149800	24	9
+Anafartalar Kapalı Olimpik Yüzme Havuzu	Özgürlük Caddesi, 24 Kasım Sk. No:24, Çanakkale	2641130	4016238	24	9
+Kapakli Anadolu Imam Hatip Lisesi	Akkale Caddesi No:8, Kapaklı	2796715	4131889		9
+Gympoint Profesyonel Spor Merkezi Kapakli	Tunca Sokak 5, Kapaklı	2797580	4132595	24	9
+Alpen Plastik PVC Kapi Pencere	Rical Sk. No:13, Karatay	3254380	3789549		9
+7 Oda Kapadokya Cave Hotel	Bağcılar Sk. No:2, Ürgüp	3490983	3862826	4	9
+Prof. Dr. Mehmet Kaplan Ankara Sosyal Bilimler Lisesi	1919. Sokak, Çankaya	3270557	3988939	10	9
+Prof. Dr. Ziya Kapran, Tugrul Altan ve Nur Acar Goz Hastaliklari Klinigi	Valikonağı Caddesi No:85 Kat:1 D:1Nişantaşı, Şişli	2899106	4105151	6	9
+Kaplankaya	Bozbük Köyü No:194 Kaplankaya Mevkii, Milas	2740333	3731638	4	9
+Kapicciiiinoo	Maçka Palas, Maçka Cd. No: 33/C, Şişli	2899432	4104753	2	9
+Kaplıçınar	Dereiçi mevkii, Yalova	2922806	4057130	1	9
+Kapı	Serdivan Cd	3036190	4076164	2	9
+Altin Kapi	5216. Sk. no12, Çeşme	2637394	3830595	1	4
+Kapya Cunda	Mithat Pasa Mahallesi Bahar Sok.No:2 Alibey, Ayvalık	2665993	3933196	4	9
+Kaptan Otel	Balıkhane Sok No:7, Ayvalık	2669183	3932001	4	9
+Kapalı Carsı	Minarecik Mah, Aksaray	3402733	3837224	33	9
+Kapukargın İlkokulu	Unnamed Rd, Dalaman	2881687	3671130	10	9
+Kaptan'ın Yeri	Sanayi Sitesi 4. Cd. No:23, Milas	2777836	3729626	1	9
+Kaptan Restaurant	Çamözü Sk, Bakırköy	2882154	4095729	1	9
+Kaptan Cafe	KIZ-KO, Gömeç	2680205	3938744	2	9
+Kaplan dondurma	Hürriyet Cd. No:43, 07500, Serik	3110798	3691892	33	9
+Kaptan Motel	162. Sk. No:11, Seferihisar	2678171	3818924	4	4
+Hotel KAPYA	halkbank yanı, Biga Cd, Yenice	2725843	3992967	4	9
+Kaplan Lounge	Zübeyde Hanım Cd. No:1, Osmangazi	2902274	4020254	2	9
+Saltanat Kapısı	2. Osman Gazi Cd, Osmangazi	2905795	4018547	32	9
+Kaptan Nargile	Belde Sk. No:12, Avcılar	2872055	4097733	2	9
+Kapaklı Cornerpark	Kapaklı	2797907	4131942	25	4
+Vendoor KAPI	23. Sk. 23.Sokak No:26, Başakşehir	2878202	4106998	33	9
+Huzurlu Kapı	2592. Sokak 1-3A, Sultangazi	2885626	4111469	33	9
+Ağa Kapısı	Fetva Ykş. No:28, Fatih	2896455	4101732	2	9
+Kapadokya Pastanesi	Cengiz Topel Cd. No:58, Tepebaşı	3051596	3977946	33	9
+Innestt Kapadokya	Zübeyde Hanım Cd. No:3/A, Nevşehir	3472929	3863230	33	9
+Kapadokya Konak	Musa Tükel Cd. No: 4, Nevşehir	3479564	3862893	4	9
+Kapadokya Onyx	Göreme-Uçhisar Yolu, Nevşehir	3479743	3863094	33	9
+Kapadokya Üniversitesi	Mustafapaşa, Ürgüp / Nevşehir - Türkiye	3489857	3858415	11	9
+Kaplan Hookah	79097. Sk. No:2, Çukurova	3531249	3704159		4
+Kapsam Akademi	Angora Bulvarı NO 118 Beysukent, Çankaya	3271796	3988739	10	9
+Kapı Ankara	Güvenevler Mah, Gülden Sk. No: 4/B, Çankaya	3285617	3990005	2	9
+Kaplan Kebap	Başöğretmen Cd no:8, Maltepe	2914104	4093794	1	9
+Kaptan Bilgisayar	Akyazı Cd No:31, Ataşehir	2914244	4098092	33	9
+Kaplan Konteyner	Hurdacılar Sitesi, 3875. Sk. no:2, Yenimahalle	3276802	4002037		9
+KaplanoĞLu Alabalik	aydınpınar köyü, Düzce	3110592	4076010	1	9
+Kapaklı Pasajı	Atatürk Blv 1 B, Eyyübiye	3879159	3715595	33	9
+Hole Kaplicasi	Taşlıdere Köyü Mevkii	4127169	3822223	1	9
+Kaptanoğlu Balık Restorant	Yalı Cd. No.14/1, Urla	2674831	3839389	1	9
+Kaputas Apart Hotel	Kaş	2964338	3620038		4
+Kaptan Pide Salonu	Uğur Mumcu Cd, Kaş	2963789	3620171	1	9
+Bozan Oto Kaporta	Elmalı Sanayi Sitesi	2991265	3670761	27	9
+MAD Antalya Kapalıyol	461. Sk No:3B, Muratpaşa	3070382	3689086	33	4
+Yenigün Kapalı Pazarı	1075. Sk. No:17, Muratpaşa	3072105	3690136	17	4
+Kaptan Balık Evi	Büyük Has Bahçe Cd. Özkan Apt no:37, Alanya	3201176	3655145	1	9
+Kaplan Düğün Salonu	Konya Manavgat Yolu No:5600	3151927	3675240		9
+Kaptan's Güverte Restaurant	İskele Caddesi 29, Alanya	3199834	3653867	1	9
+Menemen Kapalı Cezaevi	Aliağa	2702614	3869646		4
+Kapari Ev Yemekleri	1394. Sokak 11, Konak	2714797	3843249	1	9
+Kaplan Dag Restaurant	Ah Karşıyaka Sokak No:14, Tire	2772050	3806618	1	9
+Kaplan Dag Restaurant	Kaplan Mah, Tire	2772388	3806897	1	9
+Kapamacı Ethem 2	Prestij avm, Göktürkler Sk. no 46, Alaşehir	2852281	3835508	1	9
+Kapamaci ŞAban Usta	Fevzi Paşa Cd. No.40, Alaşehir	2851606	3835162	1	9
+Kaplan Spor Kulübü	Uzgurlu İbrahim Sokak 13, Mustafakemalpaşa	2840852	4003809	24	9
+Kaplan Okullari Ucevler	Üçevler Cd. no:3, Nilüfer	2895491	4020067	10	9
+Kaptan Demir Celik	Seymen Yolu 4. Km, Marmaraereğlisi	2795339	4101204		9
+Kapaklı Medya Reklam	Vatan Cd. No: 22, Kapaklı	2797745	4132997		9
+Kapaklı Belediyesi Ortaokulu	Rüzgar Sokak 6, Çayırova	2797687	4133802	10	9
+Koşan Kaplumbağa Anaokulu	Şht. Cem Nuri Başgil Sok, Kadıköy	2902834	4098171	10	9
+Paşa Kapısı Cezaevi	Kartal Baba Cd. 39/1, Üsküdar	2901425	4101678		9
+üsküdar kapalı çarşı	MİMAR SİNAN MAHALLESİ ATLAS ÇIKMAZI SOKAK 13/1, Kassam Çeşme Sok. 12/A, Üsküdar	2901815	4102383	33	9
+Kaptan Şirketler Grubu	2, Bestekar Saadettin Kaynak Sk, Üsküdar	2904647	4102010		9
+Boss Çelik Kapı	Eyüp Sultan Blv No:59 D:B, Eyüpsultan	2892634	4103937		9
+Tarihi Kapu Camii	Esenlerli Sokak 15, Meram	3249940	3786988	8	9
+Uzman Çelik Kapi	Elmalı Cd. No:148, Selçuklu	3250070	3789733	33	9
+K'apça Gurme Tatlar	46008 SOK NO:18/B E BLOK, Seyhan	3525269	3698936	1	9
+Bedesten Kapalı Çarşı	Kocacık Sk. No:29, Amasya	3583163	4065107	33	9
+Kapsa Yapı Malzemeleri	ÜSTAD, NECİP FAZIL BULVARI No:16/A, Nevşehir	3472467	3863150	33	9
+Kapadokya Tandırevi Restaurant	Güvercinlik Vadisi | Uçhisar, Nevşehir	3480451	3861936	1	9
+Kappadoks Cave Hotel	Gedik Sk. No:43, Nevşehir	3480612	3862881	4	9
+Yeşil Kapı Kebap	Ordu Cd. No:67, Seyhan	3533157	3699759	1	9
+Soğanlı Kapadokya Restaurant	Kapadokya Restaurant Soğanlı, Yeşilhisar	3497263	3834352	1	9
+Kapalos Cave Hotel	Papatya Sk. No:8/A, Ürgüp	3489673	3858526	4	9
+Dağ Kapı Lahmacun	Olof Palme Blv. No:275, Kulu	3307610	3909561	1	9
+Tuna Çelik Kapı	Organize Sanayi Bölgesi, 24. Sk, Melikgazi	3534624	3872763		9
+Tuzla Kaplan Veteriner	Gürçınar Sokak 19, Tuzla	2928126	4081757	33	9
+Karabey çelik kapi	Ay Sokak 24A, Sincan	3253039	4000736	33	9
+Küçük Kaplıca Tesisleri	İzzet Baysal Cd. No:9/D, Bolu	3161756	4068401	4	9
+Kapari Meze & Balık	Şht. Cevdet Koç Cd. No:181, Sapanca	3020889	4069160	1	9
+Tek Kapı Ciğercisi	Yılmaz Günay Cad. 194. Sk. No: 16 | Kayapınar, Metropol 1 Sitesi Yanı	4017575	3795340	1	9
+Elekdağ Kaptan Konak	Hacıali Köyü No:51/Taşköprü/Kastamonu, Türkiye	3439978	4147697	4	9
+Rize Kapalı Cezaevi	Kalkandere	4041985	4092073		4
+Hakkari Kapalı Cezaevi	Sümbül Cd. No:17, Hakkari	4374206	3757796		9
+Atatürk Kapalı spor salonu	52049. Sk, Şehitkamil	3736501	3707932	24	4
+Şahin Çelik Kapı Antalya	Fatih Caddesi 34, Muratpaşa	3070031	3690500	33	9
+Menderes Kapalı Pazar Yeri	Cumaovası Cad 3033 Sok, Menderes	2714056	3825632	33	9
+Kaptanın Yeri Balık Restaurant	Atatürk Mahallesi 5536 Sokak 22A, 5536. Sk. 22/A, Seferihisar	2689333	3805914	1	9
+Kapı46 Hostel Pub and Kitchen	Atatürk Cd. no:46, Bodrum	2730309	3710260	4	9
+Zirve Kapı Pencere Sistemleri	260 ncı cadde No.8, Burhaniye	2696844	3949421		9
+Grimas Folyo Kapatma Makinalari	Sanat Caddesi 17, Bornova	2718292	3842812		9
+Bornova Kapalı Spor Salonu	Mustafa Kemal Cd. No:68, Bornova	2720833	3846261	24	9
+Kaptan İbrahim sevgi pansiyon	merkez No:209, Milas	2779336	3700640	4	9
+Eda Termal Urganlı Kaplıcaları	Canbazlı Köyü Ahmetli	2783821	3856938	4	9
+Kapaklı Final Kurs Merkezi	61. Sokak, Kapaklı	2797759	4131928	10	9
+T.C Kapaklı 1. Noterliği	Tunca Sk. no:10, Kapaklı	2797573	4132598		9
+Kapaklı Kayalar Maraş Dondurması	Pınar Blv No:82, Kapaklı	2797560	4132819	33	9
+Fark Sürücü Kursu Kapaklı	Pınar Blv 116/A, Kapaklı	2797219	4133044	10	9
+Organize İşler Döner Kapaklı	İsmet Pasa Mah.bulent Ecevit Cad.P/E/G Lojmalari, Kapaklı	2797974	4132008	1	9
+Burger King - Beyazıt Kapalıçarşı	Mimar Hayrettin Mah, Gedikpaşa Cd. No:4, Fatih	2896736	4100858	3	9
+Döner Bank Kapalı Çarşı	Hüseyin Ağa Cami Sk. No:1, Fatih	2896891	4100932	1	9
+Türkiye İş Bankası Kapalıçarşı Şubesi	Yağlıkçılar Cd No:88, Fatih	2896744	4101137	12	9
+Kuveyt Turk Kapalicarsi Subesi	Mahmutpaşa Ykş. No: 2, Fatih	2896982	4101113	12	9
+Tarihi Kapalicarsi Onder Koftecisi	Halaskargazi Caddesi, Ayla Algan Sok. No: 22/A, Şişli	2898873	4105079	1	9
+Cevahiroğlu Kaptanlar Balık Lokantası	İstinye Cd, Sarıyer	2905433	4111229	1	9
+Kayıhan Kapalı Yüzme Havuzu	Keskin Caddesi 47, Pamukkale	2911461	3775539	24	9
+Uşak Star Çelik Kapı	Çağrı Düğün Salonu, İslice 1.dere sokak, Yan Sk. no:42, Uşak	2940879	3867616	33	9
+Konal Kaporta Ağır Vasıta	Yurttadur Sk. no :18, Selçuklu	3252208	3793845	27	9
+Diamond Çelik kapı AKSARAY	35, Büyük Bölcek Cd. 68/A, Aksaray	3401334	3837354	33	9
+Kapadokya Onyx Taş Mağazası	Göreme Yolu Üzeri, Nevşehir	3480412	3861887	21	9
+Isodoor Otomatik Kapi Sistemleri	Mimarsinan organize sanayi 9 cadde no :1, Melikgazi	3561459	3870575		9
+Kaptan Et Balık Sorgun	Yeni mahalle Sivas Bulvarı, Işık Apartmanı No:52, Sorgun	3519617	3980951	1	9
+Vuraltermal Kaplıcası Kozaklı - Nevsehir	241, Sokak no 5/1, Kozaklı	3486020	3920388	4	9
+Omer Kaptan Balik Restaurant	Azerbaycan Cd. No:57, Çankaya	3282719	3992628	1	9
+Gursu Kapali Spor Salonu	Tınaztepe Cd, Gürsu	2918847	4021198	24	9
+Kaplan Okulları Yıldırım Kampüsü	Derya Cd. No:109, Yıldırım	2909635	4021779	10	9
+Kaplanlar Soğutma AŞ / Kaplanlar Refrigeration	Demirtaş Organize Sanayi Bölgesi Kardelen Sokak No:18, Osmangazi	2907865	4025641		9
+Behçet Kaptan Balık Ekmek	İskele Cd, Gemlik	2915226	4043204	1	9
+Kaplıkaya Alabalık ve Et Mangal	1. Kardelen Sk. no: 5, Yıldırım	2911786	4017182	1	9
+Kaptan medya event house	İstasyon Cd. No:9, Darıca	2939080	4075394		9
+Yesildaglar Et Yahya Kaptan	Şht. Ergün Köncü Sk. no:69 D:1, İzmit	2997080	4077323	1	9
+Mayıs Kapalı Yuzme Havuzu	Stadın Yanı.. Canik	3635474	4126875	24	9
+Ozel Kaplanlar Surucu Kursu	Karasu Blv. NO:10, Onikişubat	3686628	3758427	10	9
+Çarşı Kaptan Sürücü Kursu	Eyyübiye	3878876	3715629	10	4
+Kaptan Kemal Futbol Okulu	faik dranas cad, Ortahisar	3971029	4100624	10	9
+Kaptan Közde Çay Keyfi̇	138. Sk, Muş	4148967	3873454	2	4
+İşeri Oto Kaporta Yol Yardım	İzmir Çanakkale Yolu No:104, Ezine	2634712	3977852	27	9
+Kapıkule Döğme Hotel ve Dinlenme Tesisleri	kapikule yolu uzeri londra camping tesisleri, Edirne	2636926	4171385	4	9
+Uludağ Group - PPF Kaplama Merkezi	Orman Fidanlığı Karşısı, Gazi Bulvarı, Çevre Yolu No: 704, Kepez	3074717	3690730		9
+Ogr Mah Kapalı Pazar Yeri	Öğretmenler Mah, Burhaniye	2694085	3948727	17	9
+Mimar Sinan Kapalı Spor Salonu	No:, Ünal Özgödek Blv. No:16, Efeler	2781487	3785691	24	9
+Fatih Çiftehavuzlar Kapalı Yüzme Havuzu	Karaca Cd. No:62, Osmangazi	2905549	4021033	24	9
+ARR Cam Filmleri ve Arac Kaplama	İstanbul Cd No 185, Osmangazi	2906074	4020849		9
+Sarp Metal Otomatik Kapı Sistemleri	1. Gürbüz Sk. No:17, Nilüfer	2894668	4027093		9
+IBB Sefakoy Kapali Yuzme Havuzu	Bağlar Cd, Küçükçekmece	2879268	4099776	24	9
+AK Parti Kapaklı İlçe Başkanlığı	Vatan Caddesi 25, Kapaklı	2797455	4132915		9
+DermaPlus Klinik Dr. Ersin Kaplan	subay orduevi karşısı, 6 Mart Atatürk Cd no:51 Daire:1, Isparta	3055969	3776406	6	9
+Demirel Oto Kaporta ve Boya Servisi	Çınaraltı Sk. Anadolu Sanayi Sitesi No:47, Selçuklu	3251350	3793314	27	9
+Yenikent Kapalı Spor Salonu Eskisehir	Şehit Anıl Gül Spor Salonu, Necdet Yıldırım Sokak 11, Odunpazarı	3051686	3974903	24	9
+Osmangazi Üniversitesi Kapalı Yüzme Havuzu	ESOGÜ Meşelik Kampüsü, Odunpazarı	3047716	3975071	24	9
+Eskisehir Porsuk Kapali Spor Salonu	Dilberler Sk. No:5, Odunpazarı	3049815	3975390	24	9
+Kapris Park Balo ve Kongre Merkezi	Erciyes Bulvarı 273, Melikgazi	3549933	3867373		9
+Özdemir Sabancı Kapalı Yüzme Havuzu	Sarıçam	3535686	3705424	24	4
+Rakkas Fasil and Meyhane Yedi Kapi	Aşkabat Cd. No:46/16, Çankaya	3282667	3992032		9
+Akbank Özdilek Kaplıkaya Avm ATM	Kanuni Caddesi 52-60, Yıldırım	2912208	4017720	19	9
+PendİK KurtkÖY Kapali Spor Salonu	Lise Cd. No:1, Pendik	2929574	4091287	24	9
+Kocaeli Universitesi Kapali Yuzme Havuzu	Kocaeli Üniversitesi Kapalı Yüzme Havuzu, İzmit	2992092	4081409	24	9
+Izmit Ataturk Kapalı Spor Salonu	Kozluk Mah, İzmit	2991152	4076472	24	9
+Yakup Usta Eski Kapı Restaurant	Anadolu Blv. No:133, İlkadım	3627411	4129055	1	9
+KUZEY EGE Balıkevi FIRAT KAPTAN (Alkolsüz)	Süleyman Sakallı Cd :63/C, Ayvacık	2660167	3954645	1	9
+CamuzoĞLu DÖNer Koca Ustanin Lezzet Kapisi	Bülent Ecevit Blv. No:133 D:C, Muratpaşa	3077162	3685779	1	9
+Kaptan Cimnastik Akademisi Gençlik ve Spor Kulübü	Ekin Sokak 40, Karesi	2788528	3965540	24	9
+Oerlikon Balzers Kaplama Sanayi Ve Ticaret Limited Sti	NOSAB No16/A Ihlamur Caddesi, Nilüfer	2892751	4024376		9
+Kapaklı Büyükşehir Belediyesi Ismet Inonu Ilkokulu	Hacıkır Sk No:1/1, Kapaklı	2797750	4133866	10	9
+Autoclub Seyrantepe Oto Kuaför Seramik Kaplama	İbrahim Karaoğlanoğlu Cd. no:99, Kağıthane	2899706	4109945		9
+Eskisehir Teknik Universitesi Kapali Spor Salonu	Eskişehir Teknik Ünv. İki Eylül Kampüsü	3052892	3981759		9
+Karayolları Parkı ve Kapalı Çocuk Oyun Alanı	Afyonkarahisar	3055288	3874792	20	4
+100. Yıl Kaplumbağa Çocuk Atölyesi Anaokulu	85032. Sk. No:15, Çukurova	3524253	3703551	10	4
+Kartal Bombe ve Basınçlı Kaplar Sanayi ve Ticaret A.Ş.	Ceyhan Caddesi 25, Gebze	2950483	4080235		9
+GKM Oto Cam Filmi ve Araç Kaplama	Adalı Sokağı No :10, Maltepe	2913181	4092785	27	9
+Edessa Omessa membran Lake kapak kapı fabrikası	Bursa Yolu Caddesi 180, Mudanya	2892701	4027792	33	9
+Cbsk Arena Corlu Belediyesi Kapalı Spor Salonu	Bulutlu Sokak 38/1, Çorlu	2782178	4114278	24	9
+T.C. Adana Valiliği Açık Kapı Şube Müdürlüğü	Mehmet Nuri Sabuncu Blv No:59, Seyhan	3531335	3700040		9
+Sadakatoto Seramik Kaplama Pastacila Otokuafor PPF Kaplama	Çamlık mah İkbal Caddesi, Zerrin Sk. No:8, Ümraniye	2912141	4099993		9
+HHS Otomatik Kapı Sanayi ve Ticaret Limited Şirketi	Erenler Merkez Mahallesi 1210 Sokak No:12	3040699	4074448		9
+Basaran düğün salonu Kapalı halı saha Taşköprü	Hüseyin Alpdoğan Caddesi 92, Taşköprü	3420689	4149335		9
+Onur Yapı Otomasyon Otomatik Kapı ve Kepenk Teknolojileri	Küsget Sanayi mah. 60011 No:9, Şehitkamil	3742968	3708420		9
+Vitesse Otomotiv Bosch Car Service Kaporta Boya Ve Mekanik	2472. Cd. Şaşmaz Oto Sanayi Sitesi, Etimesgut	3270869	3994137	27	9
+Kapadokya Emin Kocak Termal Hotel Hotel & Restaurant & Spa	"Mustafa Paşa Köyü, Turizm Cad, No: 10", Ürgüp	3491569	3862935	4	9
+Kocaeli 2 Nolu T Tipi Kapalı Ceza Infaz Kurumu	Kandıra Yol Üzeri 22 Km Çal Mevkii	3007848	4091555		9
+Ege Üniversitesi Prof. Dr. Sermed Akgün Olimpik Kapalı Yüzme Havuzu	Ege Üniversitesi Kampüsü, Bornova	2722978	3845689	24	9
+Kapkarga	Kapkarga, Barbaros Cd. No:114, Ayvalık	2669216	3931483	33	9
+Kaplancanotomotiv	Bosna Bulvarı 100B, Üsküdar	2907833	4103908	27	9
+kapadokyacafe27	Şahinbey	3731878	3703539		4
+Kaptan Balık	Mahmutbey Caddesi 132, Bağcılar	2882929	4106582	33	9
+MIDYE Kapani	Astsubay Şerafettin Şengören Cad. No:42 D:1F, Çanakkale	2644579	4014901	1	9
+Kapak Dünyasi	Denizbank yanı, Çilingirler Cd. No:6, Edirne	2655433	4167534	33	9
+Kaptanın Yeri	Akhisar	2783353	3892621	1	4
+Kaptan Denizcilik	Fevzi Çakmak Cd, Fethiye	2910308	3662224		9
+Kaptan Optik	Mustafa Kocakaya Cd. No:35 No: 1/A, Kaş	2941495	3626321		9
+Hedef Kapak	5024. Sk. Akdeniz sanayi sitesi no:56, Kepez	3063577	3692027	33	9
+Kaptan Elektronik	Kuvayi Milliye Bl. No:26, Gemlik	2915862	4043082	33	9
+Kaptan Anaokulu	Şenli Sokak 35, Alanya	3199224	3654026	10	9
+Kaplan Ticaret	Atatürk Cd, Kuşadası	2729551	3773384	33	9
+Kaplan Ticaret	Tekke Camii Yani, Eskibuğday Pazarı Sokak No:40/F, Şahinbey	3738788	3706126	33	9
+Kaptan Motor	Buca	2715299	3836546		4
+Kapsalon Tülay	Gazi Osman Paşa Cd. No:47/A, Buca	2716980	3839749	33	9
+Kaptan Bar	Kuşadası	2726435	3786827		4
+Kaptan Han	İskele Mevkii No:411, Milas	2747738	3734041	1	9
+Kaplan Psikoteknik	1999. Sk. No:2, 09020, Efeler	2783884	3784069	10	4
+Bekap Kapı	Aydın Hatboyu Caddesi 484A, Buca	2714344	3837404	33	9
+Acar Kaporta	Sanayi Bölgesi, Bursa Cd. D:16, Nilüfer	2892436	4017672		9
+Kaptan Pub	Şükrü Naili Cd. No:11, Kırklareli	2722395	4173485		9
+Kırmızı Kapı	Cumhuriyet Cd. No:32, Akçakoca	3111283	4108258	1	9
+Sönmez Kaporta	2558. Sk. No:50, Etimesgut	3271389	3992996	33	4
+Müzeyyen Kapadokya	Adnan Menderes Caddesi 25, Nevşehir	3480461	3862156	1	9
+Perveran Kapadokya	Belediye Meydanı No: 3, Nevşehir	3480394	3862830	33	9
+Sarhan Kapadokya	Atatürk Cd. No:92 D:2, Avanos	3484335	3871748	1	9
+Aya Kapadokya	Sucuoğlu-1. Sk. No:6, Ürgüp	3490503	3862745	4	9
+Kaplikaya Cami	Yıldırım	2911255	4017366	9	4
+Tac Kapak A.Ş.	Altınay Caddesi 58B, Altındağ	3290450	3995918	33	9
+Kaptan Gemi	Genç Osman Cd. Giptaş Sanayi Sitesi A Blok No:6-7-18, Tuzla	2929655	4084050	33	9
+Tuzla Kaplıcaları	Tuzla	2929552	4084503	4	4
+Kap-in.com	Karslı Ahmet Caddesi 30A, Ataşehir	2911372	4097603	33	9
+Sakarıılıca Kaplıcaları	75. Yıl Cd, Eskişehir	3058620	3998730	4	9
+Kapım Hotel	Yakuplu Cd. No:186, Şile	2984186	4113081	4	9
+Kapuz İlkokulu	Adatepe Küme Evler Sk. Pk:67030, Zonguldak	3180407	4147301	10	9
+Kapu Cafe	Kazancılar Sk, Giresun	3838672	4091856	2	9
+Belkısana Kaplıcaları	Güçlükonak	4184468	3752094	4	4
+Kapalı spor Salonu	D420, Antakya	3615541	3619958	24	4
+Total-Kaplan Petrol	Hacıobası Mevkii Akseki Yolu Üzeri 1393, 1396, Antalya	3158869	3672821	14	9
+Canlar Kapadokya Otel	Süleyman Demirel Blv, Manavgat	3138950	3678455	4	9
+Radon Thermal Kaplıca	Termal Sk. No:14, Kuşadası	2728329	3772735		9
+Lezzete açılan kapı	Zeki Öztaş Caddesi 16A, Torbalı	2727838	3823767	1	9
+Sur Çelik Kapı	Efeler	2798495	3786769	33	4
+Onaran Oto Kaporta	1. Sanayi Cd, Bergama	2719342	3910764	27	9
+Mahmut Kaptanın Yeri	5. Sk. No:8, Bodrum	2743045	3703343	1	4
+Baraka Kapı Dünyası	5335. Sk, Yunusemre	2737913	3862039		4
+İasos Kaptanın Yeri	Kıyıkışlacık Köyü kızılkaya sokak Kaptanın yeri, Milas	2754407	3726319	1	9
+Kapikiri Pelikan Restaurant	Kapıkırı Köyü / Milas / Muğla Milas	2752580	3750018	1	9
+Kaplan Nirvana Pansiyon	Cumhuriyet sok No:8/1, Tire	2772272	3807052	4	9
+Kaptanin Ceviz Ciftligi	Aydın Muğla Yolu,48500 Yenikarakuyu Köyü, Yatağan	2819404	3728153		9
+Gönen Kapalı Pazarı	100, Gönen	2766352	4010152	33	4
+Kapamaci Ümit Usta	Fevzi Paşa Cd. No:59, Alaşehir	2851498	3835022	1	9
+Bandırma Atlas Kapı	1301. Sk. No:20, Bandırma	2799993	4032568	33	4
+Kapıdağ Süt Ürünleri	Bandırma Erdek Yol	2789070	4037642	33	9
+Kaplan Beach Turanköy	Ormanlı Yolu Yolaltı/1. Sokak 58, Erdek	2777821	4050583	4	9
+Vefa Çelik Kapı	Yıldırım Cd. No:145/A, Nilüfer	2897654	4021005		9
+Kaplan Apart Pansiyon	1010. Sk. No:36 D:36, Silivri	2838696	4105098	4	4
+Esenyurt Saadetdere Kaplicasi	Saadetdere 64. Sokak, Esenyurt	2869409	4100240	2	9
+Kapaklı Karanfil Anaokulu	İnönü Mah. Pınar Bul, Fevzi Çakmak Cd, Kapaklı	2797556	4132734	10	9
+Medya İletişim Kapaklı	Alp Sokak 10, Kapaklı	2797714	4133130		9
+Kaptan Baba'nın Yeri	Hacı Evhaddin Cd. No:34, Fatih	2892418	4099605	2	9
+Kaplan Müşavirlik Danışmanlık	Fetih Cd. Esmira Plaza D:48/2, Karatay	3251667	3789215		9
+Ozsan Oto Kaporta	Reyhani Sk. No:10, Selçuklu	3249809	3790028		9
+Kütahya Ilıca Kaplıcaları	Eskişehir Karayolu Bulvarı 19, Kütahya	3005786	3959501	4	9
+Haymana Termal Kaplıcaları	Şehitler Sokak 41, Haymana	3249247	3942142	4	9
+Kapadokya Ihlara Konakları	Akrapol Sokak 17, Güzelyurt	3437192	3827779	4	9
+Kapadokya Uygulama Oteli	Ali Dirikoç Blv. No:13, Nevşehir	3471853	3862449	4	9
+Turyap Emlak Kapadokya	Toptancılar Sitesi No : 3 - 3/2, Nevşehir	3470932	3863420		9
+ABC Kids Kapadokya	Ela Sk. No:14, Nevşehir	3473566	3862778	10	9
+Hisaralti Panorama Kapadokya	Esentepe Mevkii Goreme, Nevşehir	3481460	3863764	2	9
+Kapadokya Balayı Paketi	Musaefendi Sokak 2A, Ürgüp	3490794	3863286		9
+Bahçe Sarıhan Kapadokya	Sarihan Tesisleri Nevsehir Kayseri Yolu Ürgüp, Urgub	3491536	3871230		9
+YelkenoĞLu ÇElİK Kapi	25. Sk. No:11 , 38210, Melikgazi	3533886	3871474	33	4
+Kulce Celik Kapi	24. Cadde No:19, Melikgazi	3534777	3872383		9
+Vites Araç Kaplama	Adil apt, Kızılırmak Cd, Ali Cafer Sk. no:11/B, Melikgazi	3550233	3872244	27	9
+Kapucuoglu Dugun Sarayı	Kırıkkale Ankara Yol 5 Km Yahşihan Yenişehir	3346334	3986346		9
+Detaycım Seramik kaplama	E107 Sk, Yıldırım	2915853	4019318		4
+Rink Kapı & Dekorasyon	Ankara Yolu Caddesi 719, Yıldırım	2916264	4019612	33	9
+Kapadokya Pide Kebap	Şeyh Şamil Cd. 59 B, Mamak	3292353	3994249	1	9
+Masterkapp Membran Kapak	Ereğli Cd. No: 51/A, Altındağ	3291233	3995597	33	9
+Kaplan Erkek Kuaförü	Karslı Ahmet Cd. 53-1, Ataşehir	2911300	4097469	33	9
+Kaplan Fight Academy	Apaydın Sk. no:2/a, Ataşehir	2909707	4098783		9
+Kuzuluk Kaplica Camii	Akyazı	3065720	4062944	8	4
+Kapalı Marmara Garajı	Pamuklar Sk. No:15, Adapazarı	3040403	4077491	16	9
+Samsun Kapris Hotel	Necip Bey Cd. No:95, İlkadım	3633097	4129926	4	9
+Kapalı Çarşı Gaziantep	Çukur, Gaziler Cd. No:74-C, Şahinbey	3738303	3706108	33	9
+Kaptan Apart Otel	Sinop caddesi Muratlı Sokak İlçe Emniyet müdürlüğü yanı, Gerze	3518750	4180718	4	9
+Nemrut Gülsuhan Kaplıcaları	Ahlat Yolu 4. Sokak 2, Tatvan	4228170	3850668	4	9
+Karsniya - Kapıköy Köyü	Kapı Köyü, Ardanuç	4222736	4117810	4	9
+Bahri Kaptan Balık Restaurant	Süleyman Sakallı Cd No:48/A, Ayvacık	2660452	3954606	1	9
+Club Kapheros Tatil Köyü	Assos Bölgesi Kadırga Koyu Ayvacık	2636795	3948347	4	9
+Kaptan Baba Kafe Restaurant	Sokakağzı mevki no:103, Ayvacık	2621125	3947010	1	9
+Binevler Kapalı Pazar Yeri	Haşim İşcan 2. Sokak 15, Edirne	2658224	4166307	33	9
+Marmaris Çelik Kapı Dünyası	Süleyman Demirel Cd. No:15B, Marmaris	2825179	3685655		9
+Genç Kaptan Sürücü Kursu	Atatürk Blv. No:138, Fethiye	2916990	3664013	10	9
+Armas Kaplan Paradise Hotel	Cumayeri Mah, Şehit Er Hasan Cad, Kemer	3052948	3650442	4	9
+Kale Kapı Cafe&Bar	Selçuk Mah No:2, Muratpaşa	3070549	3688675		9
+Özel Kaptan Sürücü Kursu	Atatürk Cd, Alanya	3185871	3659282	10	9
+Fox Kaplama Araç Tadilatı	Alparslan Türkeş Blv. No:5, Manavgat	3145646	3677935		9
+Kültürpark 9 Eylül Kapısı	9 Eylül Meydanı Basmane, Konak	2714312	3842387	32	9
+Kaptan Kemal Apart Otel	3144. Sk. No:4, Bodrum	2740662	3703433	4	4
+Nazilli Kapalı Spor Salonu	Kurtuluş Mah, Nazilli	2833279	3791881	24	9
+Çalı Kapalı Yüzme Havuzu	Cumhuriyet Cd. No:68, Nilüfer	2892475	4017494	24	9
+Bursam16 Oto Boya & Kaporta	Nilüfer	2894125	4020375		4
+Avcilar Solaryum Kapkara Solarium	Ambarlı mah cumhuriyet cad, Yanık Sk. erkut ap no2/3, Avcılar	2871997	4097768	33	9
+Yatay sistem otomatik Kapılar	Göktuğ Sokak 4, Bahçelievler	2886405	4101303	33	9
+Kapaklı Form Kurs Merkezi	2. Cadde, Kapaklı	2797128	4131815		9
+Kapaklı Form Kurs Merkezi	2. Cadde, Kapaklı	2796987	4131171		9
+Tadıyaman çiğ köfte kapaklı	Ay Sokak 2, Kapaklı	2798692	4133038	1	9
+Coldwell Banker Kaptan Gayrimenkul	Acem Sok. No: 4, Kadıköy	2906718	4098111		9
+Kaplan Özel Ford Servisi	2464. Sk. No:89, Merkezefendi	2909115	3779691	27	4
+Isparta E Tipi Kapalı Cezaevi	115. Cd. No:212, Isparta	3057095	3777561		4
+Kurtuluş Kapalı Halk Pazarı	İnal Sokak 11, Odunpazarı	3052598	3977209	33	9
+Efa Reklam Araç Kaplama	Türker Sk. No:17, Odunpazarı	3055527	3975976		9
+Afyon Gazlıgöl Termal Kaplıcaları	Gazlıgöl Termal\n, Afyonkarahisar	3054116	3876303	4	9
+Continent Hotel Kapadokus Thermal	D:No:249, Güzelyurt	3426764	3827687	4	4
+Nevşehir Kapadokya Uğur Okulları	İnönü Caddesi 14, Avanos	3480418	3862819	10	9
+Hanımeli Kapadokya Cafe & Restaurant	Yılmaz sokak, Ürgüp	3489856	3858212	1	9
+Kapuzbasi Apaydin Otel/restorant	Büyükçakir Küme Evler 349, Yahyalı	3539553	3776911	4	9
+REMKA Otomatik Kapı Sistemleri	11 Eylül Blv. No:104 D:1A, Yıldırım	2910656	4021552	33	9
+Yeşilbayır Kapalı Halı Saha	Yeşilbayır Mah, Mamak	3297279	3990329		9
+Yalova Kapalı Yüzme Havuzu	Yalova	2926061	4065404	24	4
+Bursa Keramet Kaplıcası Iznik	Keramet Köyü, Orhangazi	2947509	4050731	4	9
+Gebze Kapalı Spor Salonu	Şht. Mevlüt Duru Cd. No:17, Gebze	2943556	4080444	24	9
+Fırat Çelik Kapı Üreticisi	Hilal Caddesi 82, Sancaktepe	2924043	4098799	33	9
+Kaynarca Kapalı Pazar Yeri	Sakarya Kaynarca Hüsnü Aydın Cad	3030449	4103315	1	9
+Öz-Ulu Çelik Kapı	Şehit Bilal, Arabacıalanı Mah. Çark Cad, Soybilgiç Sok No:17, Serdivan	3038232	4077546		9
+Yahya Kaptan Doga Kolejı	Saray Evleri Anemon Sitesi, Salkım Söğüt Caddesi 45, İzmit	2998140	4076858	10	9
+Kaplan İNŞAat Emlak OtomotİV	4021 sk okurak iş merkezi, Osmaniye	3625180	3707219		9
+Uzm. Dr. Özlem Kaplan	144. Sk. Albayrak Apt No:33 A Blok K:7 D:38, Atakum	3627247	4133414		9
+Suluova Kapali Pazar Yeri	Orta Mah, Suluova	3564748	4083645	33	9
+Terme Kapalı Spor Salonu	Ünye Cd. No:180, Terme	3699817	4120759	24	9
+HBK Epoksi Zemin Kaplama	Değirmiçem Abdullah Çolakoğlu Caddesi Kevser Apt. No:5A, Şehitkamil	3736020	3707043		9
+Oguz Oto Servis Kaporta	133 Nolu Sk Yeni Sanayi Sitesi No 1, Bartın	3231821	4164276	27	9
+Akiş Makina Otomatik Kapı Sistemleri	5004. Sk. No:124, Kepez	3064413	3692391		4
+Dt. Sevgi Ilkimen Kaplan DentAlanya	Hancı İbrahim Sokak 5, Alanya	3199249	3654839	6	9
+Markaoto Desen kaplama & oto kuaför	Çolak İbrahim Bey Cd. no:3/b, Buharkent	2874088	3796106	33	9
+Muğla Menteşe Kapalı Spor Salonu	Zihni Derin Cd. No:39, Menteşe	2837443	3721235	24	9
+Alminox Cam Film Araç Kaplama	İstanbul Caddesi 80A, Osmangazi	2906119	4020139	33	9
+Saruhan Mahallesi Kapalı Pazar Yeri	"1 Sok, Merkez", Merkezefendi	2898156	3779681	17	9
+Pinarhisar Belediyesi Kapali Pazar Yeri	İhlas Evleri Karşisi, Pınarhisar	2751306	4162292	19	9
+Gympoint Profesyonel Spor Merkezi Kapakli	Tunca Sokak 5, Kapaklı	2797417	4132980	24	9
+Arnavutkoy Belediyesi Kapali Spor Salonu	Serap Sk, Arnavutköy	2872878	4118916	24	9
+Erdem Mobilya Dekorasyon Celik Kapi	Sivrihisar-1 Cd. No:61/B, Tepebaşı	3052365	3977591	33	9
+Emin Kocak Kapadokya Termal Hotel	Yukari Mevkii Kapadokya TR, Turizm Cd. No: 10, Ürgüp	3489589	3859095	4	9
+Kapuzbaşı Şelalesi Baştürk Dinlenme Tesisi	kapuzbaşi şelalesi, Yahyalı	3539590	3777084	4	9
+Kapuzbaşı Şelalesi Akif Motel ve Restoran	Şelalesi AKİF MOTEL, Aladağ	3538967	3776801	4	9
+Inegol Belediyesi Kapali Yuzme Havuzu	İbrahim Şenbel Sk, İnegöl	2951911	4007578	24	9
+Kuzuluk Postoglu Huzur Kaplıca Evleri	kuzuluk mahallesi orta mahalle caddesi, Akyazı	3065735	4062878	4	9
+Yazlık Ilıca Termal Kaplıca Tesisleri	Ilıca Caddesi 1, Gölcük	2987772	4069775	24	9
+Zuhre Kaplan Beauty Güzellik Merkezi	Şht. Ünal Kalafat Cd. 19A, Ümraniye	2919067	4101238	33	9
+Uzmanlar Koleji Yahya Kaptan Kampüsü	Yahya Kaptan Sokak 18, İzmit	2996415	4076804	10	9
+Iskenderun Okyanus Kaptan Bot Tur	Ziya Gökalp Caddesi 37, İskenderun	3616885	3658892		9
+Zile Kapalı Sebze & Meyve Pazarı	Zile	3588876	4029854	33	4
+Çaça Kapalı Halı Saha Tesisleri	Koprubası Market, Alaçam Caddesi 247, Bafra	3587959	4156858	24	9
+Itimat otomatik kapı ve kepenk sistemleri	gazimuhtarpaşa bulvarı sakallı apartmanı altı no:53/E, Şahinbey	3743311	3708480	33	9
+ALCATRAZ ÇELİK KAPI VİLLA KAPI MODELLERİ	Kazım karabekir mahallesi Hekimsuyu Caddesi 815. Sk no:78, Gaziosmanpaşa	2891023	4108019		9
+AKay oto kaporta boya özel servis	Ateş böceği Sokak, Odunpazarı	3055580	3976046		9
+Cimcime Sultan Otel ve Kaplıca Tesisleri Haymana	haymana	3249307	3943248	4	4
+Aykar Çelik Kapı & Cam Balkon Sistemleri	2. Vatan Caddesi 204A, Yıldırım	2909575	4020706	33	9
+Abbas Garage Cam Filmleri Araç Kaplama	Ankara Yolu Cd A11, Yıldırım	2908015	4019184		9
+Tufan Oto Döşeme ve Direksiyon Deri Kaplama	Huzur Hoca Cd NO: 32, Ataşehir	2911239	4096682		9
+Kaptan Dogus Ozel Egitim ve Rehabilitasyon Merkezi	Bayrak Sk. No: 3, Kahramankazan	3268297	4020706		9
+Profesyonel Oto 06 Oto Kaporta Boya	2278. Sk. No:12, Yenimahalle	3274740	3999846	27	4
+Zeytin Ilıcası Vali Saim Çotur Kaplıcaları	Onikişubat	3687192	3784719	33	4
+Yekta Kaptan Foça Tekne Turu ve Gezi Teknesi	Reha Midilli Cd, Foça	2675502	3867063		9
+Özbosan Otomatik Kapı ve Kepenk Sistemleri Üretim Tesisi	Çamlık Cd. No:24, Gaziemir	2716813	3830524	1	9
+Kale Çelik Kapı İzmir Bayi Ergörler Yapı	Gazi Osman Paşa Bulvarı 1, Konak	2713529	3842885	33	9
+Gözde Garage Oto Cam Filmi Araç Kaplama	Selçuklu Cd. Zafer Sanayi Sitesi No:100	3251768	3794109		9
+Saran Strip PVC Strip Perdeler ve Kapı Sistemleri	Cumhur Cd No:35, Pendik	2928718	4086175		9
+Aksoy Mutfak Banyo Kapı Dekorasyon Proje ve Imalat	Saraybosna Cad No: 51, Adapazarı	3039539	4077179	33	9
+Mustafa Rakım Anadolu Lisesi Kapalı Spor Salonu	Mustafa Rakım Al, Ünye	3728339	4112445		9
+Has Door Ic Kapı Pervaz CNC Uretim Fabrikası	Regilatör Caddesi 235, Alanya	3209213	3653860	33	9
+Mywin PVC Pencere and Kapi Sistemleri Bese Metal Ve Plastik	Mimar Sinan Organize Sanayi Bölgesi 7, Cadde No: 6, Melikgazi	3561629	3869924		9
+Eryaman Garaj Araç Kaplama PPF Detailing Oto Lastik	Ayaş Ankara Yolu Blv. No:368, Etimesgut	3261503	3996933		9
+İlim Yayma Cemiyeti Kaptan Ahmet Erdoğan Erkek Öğrenci Yurdu	Şht. Kamil Balkan Cd. No:125, Bayrampaşa	2888552	4106711	4	9
+İzmit Yahya Kaptan Gün Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Paşa Caddesi 53, İzmit	2996593	4076744		9
+Kapkapye	501. Sk. No:4 20010, Merkezefendi	2908365	3778167	3	3
+Kaplantrade	568/2. Sokak 16, Pamukkale	2908735	3777843	33	9
+Kaplanlar	Sahibiata mah, Mimar Muzaffer Cd. No:55 c5/C, Meram	3248981	3787053	33	9
+Kaptan Balık	18. Sk. no:63/A, Çeşme	2627706	3829300	1	3
+Kaplan Gıda	Muhittin Bağlar Cd. No:48, Uzunköprü	2670222	4126520	18	9
+Kaptan Cafe	Gross Killer Arkası, İzmit	2997285	4076439	2	9
+Kaptan Mola	Lara Cd. No:107, Aksu	3081516	3692764	1	9
+Kaptan Börek	Salah Birsel Sk. 25/1-A, Karşıyaka	2711716	3845731	33	9
+Hereklia Kapikiri	Milas	2752242	3750147		3

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_52_77 3_53_77 3_53_76 3_54_76 3_86_79 3_52_80 3_68_80 3_51_80 3_53_79 3_54_75 3_54_77 3_55_77 3_54_78 3_53_78 3_53_83 3_55_79 3_57_73 3_54_82 3_69_73 3_58_77 3_73_82 3_60_75 3_68_76 3_65_75 3_61_75 3_64_75 3_52_81 3_57_82 3_53_81 3_57_81 3_59_81 3_58_82 3_58_73 3_57_80 3_58_81 3_55_81 3_59_80 3_55_80 3_53_82 3_52_83 3_56_73 3_55_73 3_59_72 3_61_73 3_58_72 3_65_83 3_73_73 3_71_77 3_67_72 3_80_75 3_60_72 3_62_73 3_72_82 3_72_73 3_59_78 3_65_80 3_56_74 3_60_79 3_55_75 3_72_74 3_70_77 3_58_80 3_63_73 3_64_72 3_65_72 3_65_73 3_64_73 3_68_73 3_73_75 3_63_74 3_54_80 3_81_74 3_86_81 3_65_79 3_54_74 3_77_74 3_55_76 3_54_73 3_70_74 3_71_74 3_74_74 3_81_82 3_54_79 3_54_81 3_74_79 3_56_75 3_57_78 3_59_82 3_75_82 3_72_72 3_77_73 3_57_76 3_78_79 3_55_74 3_58_74 3_57_77 3_60_81 3_62_81 3_55_78 3_58_75 3_65_77 3_56_76 3_58_78 3_57_75 3_56_78 3_75_74 3_56_80 3_56_79 3_56_82 3_57_79 3_58_76 3_67_75 3_61_74 3_55_82 3_67_82 3_61_77 3_86_77 3_54_83 3_55_83 3_66_74 3_69_82 3_63_82 3_78_77 3_60_74 3_63_75 3_79_78 3_64_74 3_80_81 3_69_81 3_66_80 3_60_76 3_58_79 3_62_76 3_62_77 3_61_79 3_61_78 3_76_81 3_62_78 3_63_78 3_78_74 3_63_76 3_64_76 3_64_79 3_60_78 3_76_77 3_60_77 3_68_75 3_68_74 3_65_76 3_67_76 3_74_73 3_75_81 3_70_73 3_69_75 3_69_77 3_79_81 3_70_79 3_80_80 3_66_79 3_68_77 3_67_77 3_68_78 3_66_78 3_68_79 3_70_78 3_69_78 3_71_78 3_71_83 3_67_79 3_69_79 3_63_80 3_68_83 3_60_80 3_61_81 3_62_80 3_63_81 3_67_81 3_71_81 3_60_82 3_61_82 3_62_82 3_65_82 3_66_81 3_68_82 3_70_82 3_71_72 3_70_81 3_73_72 3_72_80 3_72_77 3_73_80 3_73_81 3_73_76 3_74_82 3_74_81 3_74_76 3_74_78 3_64_83 3_64_82 3_75_73 3_74_75 3_75_77 3_76_76 3_77_75 3_76_75 3_78_75 3_78_78 3_79_77 3_80_77 3_82_75 3_67_83 3_66_83 3_69_83 3_70_84 3_81_77 3_77_81 3_79_79 3_77_82 3_79_82 3_81_81 3_76_80 3_82_82 3_82_74 3_82_77 3_83_77 3_83_79 3_84_76 3_82_79 3_84_74 3_85_78 3_86_78 3_88_79 3_86_76 3_83_81 3_83_82 3_87_75
+Big Mamma's	Biracılar Sk. No:2, Şişli	2899092	4106758	2	9
+Mamak Optik	Çimen Sokak 44B, Kocasinan	3547917	3872627	33	9
+Alsancak Unlu Mamuller	Çayağzı Cd. no:16, Edremit	2675045	3956533	2	9
+Mamba Beach & Lounge	Fatih Cd. No: 27, Edremit	2674160	3956715		9
+Big Mama’s Çanakkale	Atatürk Caddesi 346, Çanakkale	2640880	4011588	3	9
+Sedat mamur hairdesign	Kiremithane mahallesi 4418 sokak ünlüer apartmanı, no/39 1 D:2, Akdeniz	3461909	3679453	33	9
+Toprak Unlu Mamuller	Abdi İpekçi Cd. No:190/B, Bornova	2720283	3843558	33	9
+Baniçkacı Unlu Mamulleri	Baniçkacı Unlu Mamulleri, 1001. Sk. No:7, Bornova	2721665	3848346	33	9
+Universite2 Unlu Mamulleri	Kazım Dirik Mahallesi 166 Sok. No:1 Küçükpark, Bornova	2721405	3846004	33	9
+Altınbaşak Unlu Mamüller	Necip Fazıl Kısakürek Cd. NO:2, Süleymanpaşa	2755615	4098370	2	9
+Aksem Unlu Mamulleri	Alparslan Türkeş Blv. No: 37/A, Merkezefendi	2903469	3779361	33	9
+Katre Unlu Mamulleri	Gazi Cd. No:62, Burdur	3028605	3771891	33	9
+Mama's Burger Dikmen	906. Sokak 3D, Çankaya	3282083	3986646	3	9
+Tandir Unlu Mamüller	Süleyman Ayten Cd. No:34, Mamak	3290396	3992546	1	9
+Garanti Mamak Şubesi	Mamak Çarşı İçi Cd. No: 6/A	3290898	3993343	12	9
+VakıfBank Mamak Şubesi	Harman Mahallesi Mamak Çarşı İçi Caddesi No:20/A	3291009	3993325	12	9
+Mami park cafe	Hürriyet Cd. no:43/A, Gebze	2943759	4080015	20	9
+Mamikler Düğün Salonu	Kurnaz Sk. No:5 D:7, Derince	2983454	4075743		9
+Durum Unlu Mamulleri	Süleyman Kuyumcu Cd, Düzce	3116031	4084512	33	9
+Maruf Kahvaltı & Unlu Mamülleri	Pr. Ahmet Taner Kışlalı Sokak 24, Çanakkale	2641349	4013726	1	9
+Emre Kara Unlu Mamülleri	Cengiz Han Cd no:16, Bornova	2724445	3846533	33	9
+Alsancak Unlu Mamuller Manisa	Atatürk Mh İzmir Bursa Sürat Yolu Küme Evleri, Şehzadeler	2750594	3869234	33	9
+Doğancam Mamulleri Sanayi ve Ticaret	Ali Gülmez Cd. No:6, Avcılar	2870119	4101225		9
+Vural Pastanesi ve Unlu Mamulleri	Nakipoğlu mahallesi İstanbul Cd, Ahu Evren Sk. No:62 D:f, Karatay	3250147	3787464	33	9
+Mamak Halk Eğitim Merkezi	265/10. Sk. No1, Mamak	3291602	3993124	10	4
+Alsancak Unlu Mamuller Mutfak Balıkesir	Teknik Lise Caddesi 100, Altıeylül	2789694	3963153	33	9
+Metro Toptanci Market Ankara - Mamak	Doğukent Cd, Mamak	3293296	3989173	33	9
+Ziraat Bankası Mamak Ankara Şubesi	Mamak Çarşı İçi Cd. No:24	3291018	3993314	12	9
+Sultani Unlu Mamüller & Cafe & Fırın	Uydukent Belde İş Merkezi, Mustafa Akyol Sokak 3, Pendik	2930755	4092765	2	9
+Big Mamma's	bendis avm, istek cad no:6 a/1, Keşan	2662492	4083825	1	9
+Big Mamma's	Nil Sok. 15-17, Bahçelievler	2884397	4099363	2	9
+Big Mamma's	2. Sk No:22, Bağcılar	2885544	4103626	2	4
+Big Mamma's	Nurettinpaşa Sokak 2, Bahçelievler	2887075	4100539	2	9
+Big Mamma's	Topçu Cd. 11A, Beyoğlu	2898487	4104021	1	9
+Big Mamma's	Şahabettin Bilgisu Cd. No:72, İzmit	2992820	4076221	2	9
+Kabak Mamma's	Faralya Mah. Kabak Sok. No: 3, Fethiye	2912366	3646752	4	9
+Mambocino Coffee	No:, Otakçılar Cd. No:78, Eyüpsultan	2893258	4103827	2	9
+Mambocino Coffee	Halaskargazi Caddesi 199, Şişli	2898720	4105933	2	9
+Mamafih Cafe	Halim Usta Sk. no:47 59600, Saray	2791688	4144062	2	9
+Mamoste Kunafe	Evliya Çelebi Cd No:4D D:191, Başakşehir	2877324	4111697	33	9
+Mama Manti	Maçka Meydanı Sok. No:24/A, Beşiktaş	2899839	4104362	1	9
+The Club Mam	Fulya, BJK Fulya Süleyman Seba Kompleksi, Hakkı Yeten Cd. No:10, Beşiktaş	2899989	4105423	24	9
+Mama's Bakery	Nil apt, Mevlüt Pehlivan Sk. No:16, Şişli	2900063	4106355	2	9
+Mama Park	58012. Sk. NO:1/B D:C, Şahinbey	3738010	3704832	33	4
+Amcabey Unlu Mamulleri	15 Temmuz Şehitleri Meydanı 7/a, Lapseki	2668494	4034452	33	9
+Alsancak Unlu Mamuller	Doç. Dr. Bahriye Üçok Blv. 4 A, Karşıyaka	2711479	3845989	33	9
+Alsancak Unlu Mamuller	Eroğlan Mahallesi Çanakkale Yolu Caddesi Novada AVM, D:2 No:105, Edremit	2698300	3959799	2	9
+Alsancak Unlu Mamuller	İnönü Cd. no 194/ 1 B, Konak	2712035	3840557	33	9
+Pizza Mama Maria's	Ulusoy Cd. 25/A, Kepez	3065908	3690812	1	9
+Çakırlar Unlu Mamüller	Girne Cd. No:94, Konyaaltı	3056263	3687328	33	9
+Tostçu Mami Sanayi	676. Sk. No:72, Muratpaşa	3069504	3690580	3	4
+Işıklar Unlu Mamulleri	Işıklar unlumamulleri, Ahmet Hilmi Nalçacı Cd. No:33, Selçuklu	3249036	3788330	33	9
+Kitir Unlu Mamulleri	Perge Blv. No:64/A, Muratpaşa	3073471	3687671	33	9
+Yıldız Unlu Mamülleri	Pınar Cd. 28 A D:28 A, Bornova	2726430	3843018	2	9
+Ağırman Unlu Mamüllerı	Kepez	3070712	3693602	33	4
+Bereket Unlu Mamülleri	Sakarya Cd. No: 11/A, Balçova	2705706	3838487	33	9
+Bereket Unlu Mamülleri	Kabataş Sokak 8, İlkadım	3632747	4125988	33	9
+Mama jo Pub	Adnan Menderes Blv. No:10, Yenişehir	3461075	3678273		9
+Numune Unlu Mamulleri	52030 Sk no:2/B, Mezitli	3452914	3674927	33	4
+Aklan Unlu Mamüller	Önder Cd. No:65, Gaziemir	2713252	3832407	33	9
+Acarlar Unlu Mamuller	Ali Çetinkaya Blv No:41 D:B, Konak	2714385	3843436	33	9
+Acarlar Unlu Mamuller	Mithatpaşa Cd. No:133, Konak	2712043	3840973	33	9
+Altınbaşak Unlu Mamülleri	Mithatpaşa Cd. No:1167, Balçova	2706882	3839697	33	9
+Balçova Unlu Mamüller	Timurlenk Sok, Balçova	2705161	3839117		9
+Karasalihogulları Unlu Mamulleri	Polat Caddesi 137, Karabağlar	2710049	3839425	33	9
+Teleferik Unlu Mamulleri	Demirci Efe Sk. 89/A, Balçova	2705177	3838764	33	9
+Akça Unlu Mamülleri	Ballıkuyu Cd. No:142, Konak	2715154	3841588	33	9
+Balsan unlu mamülleri	Gazeteci Yazar İsmail Sivri Blv No:216, Buca	2716341	3837333	33	9
+Başak Unlu Mamüller	1919. Sk. NO:10, Efeler	2784301	3784901	33	4
+Fırından Unlu Mamüller	Erdoğan Akkaya Sk. No:121/A, Karşıyaka	2709451	3847098	33	9
+İmparator Unlu Mamulleri	Süleyman Şah Cd. No:89, Şahinbey	3736681	3704749	33	9
+Günce Unlu Mamüller	1830/2. Sk. No:2/A, Karşıyaka	2711552	3846709	33	4
+Günışığı Unlu Mamülleri	1595. Sk. No:124, Karşıyaka	2710895	3847283	33	4
+Mama Moni Cafe	Şht. Sami Akbulut Cd. 145 A, Dikili	2688105	3906399	1	9
+Karadeniz Unlu Mamulleri	Uzun Çarşı Sk. No:87, Nazilli	2832646	3791750	33	9
+Kahramanlar Unlu Mamüller	1416. Sk. No:19, Konak	2714942	3842627	33	4
+Sara Unlu Mamüller	Şht. Hakan Uysal Cd. No:108, Bayraklı	2717579	3846891	33	9
+Güleksan Unlu Mamülleri	Abdi İpekçi Cd. No 203, Bornova	2720187	3843868	33	9
+Çine Unlu Mamüller	Çine	2804982	3762083	33	4
+Altınbaşak Unlu Mamuller	Turgut Özal Cd. No:9 D:c, Silivri	2836877	4105497	33	9
+Aksu Unlu Mamulleri	Hat Cd. No:28, Osmangazi	2901339	4020683	33	9
+Arzum Unlu Mamulleri	1. Yeşil Cd. 54 A, Yıldırım	2907365	4018118	33	9
+Gültekin Unlu Mamülleri	Şükrübey Cd No:5 D:1, Avcılar	2873465	4097929	33	9
+Big Mamma's Prive	Yalı Cd. No:51, Küçükçekmece	2876311	4099787	2	9
+Big Mamma's Sefaköy	Sefaköy, Namık Kemal Cd. No: 5, Küçükçekmece	2879865	4100326	2	9
+Karadag Unlu Mamulleri	Muradiye Mah, Muratlı	2749709	4117045	33	9
+Mamy's Burger Sepeti	Şair Orhan Veli Sk. 22a, Bahçelievler	2887350	4099887	3	9
+Unver Unlu Mamuller	Yedıkule, İmrahor İlyasbey Cd. Cad, Fatih	2892714	4099605	33	9
+Big Mamma's Haseki	Fatih	2894349	4101062	2	4
+Evin Unlu Mamulleri	Kadırga Limanı Cd. No:82, Fatih	2897018	4100507	33	9
+Kulunkoglu Unlu Mamuller	Mavi Atlas Sk. 15/A, Üsküdar	2901653	4102497	33	9
+Kırıntı Unlu Mamüller	Kartal Cd. No:65	2921680	4091162	33	9
+Ekmekcim Unlu Mamulleri	Uzunkum Caddesi 55A, Zonguldak	3180441	4147298	33	9
+Filizim Unlu Mamülleri	Cengiz Topel Cd. No:9, Eyüpsultan	2892842	4108217	33	9
+Mamans Boulangerie Familiale	2597. Sk. No:11/A, Pamukkale	2908648	3774408	33	4
+Dolunay Unlu Mamulleri	İnönü Cad. Çağrı Apt. No:88, Pamukkale	2908963	3776340	33	9
+Cennet Unlu Mamulleri	Şeyh Bedrettin Cd. 43-2, Pamukkale	2910779	3780005	33	9
+Hüda Unlu Mamülleri	Mehtap Cd. No:38, Selçuklu	3249461	3793033	33	9
+Furex Unlu Mamüller	Hadimi Cd, Selçuklu	3248111	3790723	33	9
+Ateşbaz Unlu Mamulleri	Musalla Bağları Mahallesi Konya - Ankara Karayolu 135 Konya TR, Selçuklu	3250681	3789803	33	9
+Meva Unlu Mamülleri	Şair Seyfi Sk. no:9, Selçuklu	3248007	3788686	33	9
+Payitaht Unlu Mamülleri	Veysel Karani Caddesi 204D, Selçuklu	3252649	3799644	33	9
+Salon Mami Kuaför	3061. Cd. Akıncı Plaza No: 12/B/6, Çankaya	3265173	3986449	33	9
+Hazar Unlu Mamülleri	Çayyolu, Çankaya	3269673	3988664	33	9
+CRN UNLU Mamülleri	Bilal Eroğlu Caddesi 6A, Nevşehir	3483051	3864560	33	9
+Tellioğlu Gıda Mamülleri	Anayurt Caddesi 8, Talas	3556089	3870652	33	9
+Çıtırım Unlu Mamülleri	Hacı Ömer Sabancı Cd, Seyhan	3532033	3701967	33	9
+Mama's Burger Hosdere	Hoşdere Cd. 210/C, Çankaya	3285296	3988476	3	9
+Hamurcu Unlu Mamulleri	Tuna Cd. 45/A, Kocasinan	3551569	3873834	3	9
+Mamazara Coffee Kitchen	35. Cadde No:14, Çankaya	3282486	3993195	2	9
+Mama's Burger Tunalı	Tunalı Hilmi Cd. 92/A, Çankaya	3286038	3990490	3	9
+Mamak Tapu Müdürlüğü	Mamak Cd. No:179/1	3291187	3993259		9
+Akbank Mamak Şubesi	Mamak Çarşı İçi Cd. No:12	3290963	3993327	12	9
+Camlik Unlu Mamulleri	Cumhuriyet Cd. 393 A, Beykoz	2911016	4109380	33	9
+Kaçkar unlu mamülleri	23 Nisan Caddesi 22, Ümraniye	2911630	4101999	33	9
+Somuncubaba Unlu Mamulleri	İkbal Cd No:24, Ümraniye	2912828	4101378	33	9
+Pataş Unlu Mamulleri	32, Doğanevler Cd, Ümraniye	2913771	4101387	33	9
+Tüysüzoğlu Unlu Mamülleri	Dumlupınar Cd. No:18, Sultanbeyli	2925318	4096662	33	9
+Ayköşe Unlu Mamuller	Sultan Murat Cd. No:33, İzmit	2998014	4077456	33	9
+Hakan Unlu Mamülleri	Cevdet Komit Cd. No:68, Düzce	3116299	4083388	33	9
+Latifoğlu Unlu Mamüller	Dörtyol Sk, Zonguldak	3179139	4145106	33	9
+Cologlu Unlu Mamulleri	Şehit Yüksel Batır Caddesi No:30, Kumru	3726604	4087356	33	9
+Burçak Ekmek Unlu Mamülleri	25, Kasımpaşa-Beyoğlu, Kulaksız Cd	2896524	4103535	33	9
+Ant Yilmazlar Unlu Mamulleri	Yıldız Cd. 51/A, Muratpaşa	3068187	3689233	33	9
+Totoş Ekmek ve Unlu Mamülleri	1488. Sokak 16, Muratpaşa	3073348	3686260	33	9
+Ömer Paşa Unlu Mamulleri	Antalya Denizli Yolu Karabacakoğlu Apt D:63/7, Muratpaşa	3073394	3690453	33	9
+Avsar Simit ve Unlu Mamulleri	Yunus Emre Cd. No:102, Muratpaşa	3072422	3689984	33	9
+Uludağ Unlu Mamülleri & Cafe	Serik Cd, Aksu	3081500	3693651	2	9
+Kızıl Kardeşler Unlu Mamüller	Diyem Kahya Cd. No:23, Menemen	2707036	3860865	33	9
+Kadıoğlu Ekmek Ve Unlu Mamulleri	Saim Çıkrıkçı Cd. No:226, Karabağlar	2711814	3839051	33	9
+Babayigit Ekmek ve Unlu Mamuller	6, Altı Eylül Cd. No:12, Gömeç	2684044	3939072	33	9
+Has Ekmek ve Unlu Mamuller	5351/1. Sk. No:56, Bornova	2720077	3844039	33	4
+Alsancak Unlu Mamuller Bayraklı	283/1. Sk. No:8A, Bayraklı	2718773	3845222	33	4
+Sefler Cafe Unlu Mamulleri	Hürriyet Blv, Efeler	2782784	3784439	2	9
+Karadeniz Pasta & Unlu Mamulleri	Şeh, Şht. Fehmi Ercan Cd. No : 1/A, Gönen	2765082	4010819	33	9
+Ali gümüş süt mamülleri ltd. Şti.	Mandıralar cad No.31, Mustafakemalpaşa	2840155	4002215	33	9
+Tasci Ekmek ve Unlu Mamulleri	Akıncılar Ayancık Sok. No:68, Ayvacık Sk. No:68, Güngören	2886807	4101604	33	9
+İnci börek ve unlu mamüller	Balkan Caddesi 14-18, Kırklareli	2722511	4173619	1	9
+Somuncu Dede Unlu Mamulleri	Mustafa Konu Cd, Bucak	3055518	3743790	33	9
+Beyzade Baklava ve Unlu Mamülleri	Prof. Dr. Yılmaz Muslu Cd, Beyşehir	3172468	3768915	33	9
+Topal Kadir Unlu Mamülleri	497. Sk. No:30, Merkezefendi	2908332	3778259	33	4
+Doğan Yatağanlı Unlu Mamulleri	Ebu Suud Efendi Cd. 18/A, Meram	3247188	3786219	33	9
+Doğan Yatağanlı Unlu Mamulleri	Gümüşören Sk. No:21, Selçuklu	3248354	3789740	33	9
+Hemsin Karadeniz Unlu Mamulleri	Fesleğen Sk, Pamukkale	2909448	3776803	33	9
+Ozen Yataganli Unlu Mamuller	Burhan Dede Cd. no:5/a, Karatay	3250357	3786244	33	9
+Gulcu Unlu Mamulleri Market	Ayazma Caddesi 4, Isparta	3056750	3775961	33	9
+Doruk Tandir Unlu Mamuller	Ayyıldız Cd. No:83, Karatay	3255105	3792546	2	9
+Alsancak Unlu Mamuller Kahvaltı	Karun Avm No:50, Uşak	2940052	3866690	2	9
+Gülendam Kaymak ve Unlu Mamüller	2913 Sokak NO.16, Afyonkarahisar	3049594	3880359	33	9
+Safir Fırın Unlu Mamüller	Unnamed Road, Yahşihan	3344690	3987020	33	9
+Genç Mamak Spor Kulübü	General Zeki Doğan 509.sok, Natoyolu Caddesı 40/A1, Mamak	3290729	3991953		9
+MHP Mamak İlçe Başkanlığı	Mamak Caddesi 37	3291206	3993293		9
+Mammoon Burger Coffee Patisserie	Beydağı Cd No:5, Tuzla	2929684	4085966	3	9
+Has-Er Unlu Mamulleri	İstasyon Cd. No:225, Darıca	2939055	4076321	33	9
+MamİKler Kahvalti & KÜNefe & Dondurma	607/1. Sk. No:38, Gebze	2942409	4079185	33	4
+Tüylüoğlu Köşk Unlu Mamulleri	Şahin Sk, Kadıköy	2908396	4097174	33	9
+Yeni Bayramoğlu Unlu Mamülleri	Fatih Sultan Mehmet Cd, Darıca	2936800	4079873	33	9
+Mamali Pati Pet Shop	Kaşıf Kalkavan Sk. Tezcan Cad C Blok No:83C, Ümraniye	2914017	4100191	33	9
+Yorem Manti Unlu Mamuller	Tabaklar Mahallesi İzzet Baysal Cad, Albay Sk. 12/C, Bolu	3160388	4073140	1	9
+Hasimoglu Firin Unlu Mamulleri	Adnan Kahveci Cd. No:79, Keçiören	3288050	4000421	33	9
+Umay Pastacılık ve Unlu Mamüller	Gazi Paşa Cd. No:61, Zonguldak	3178979	4145304	33	9
+Öz Çiçek Unlu Mamüller	M. Cemiloğlu Cd. No:1, Elazığ	3918298	3866765	33	9
+Alsancak Unlu Mamuller Mutfak Manisa	Hükümet Caddesi 71, Şehzadeler	2743334	3861470	33	9
+Turgutlu Bulvar Restaurant & Unlu Mamuller	Millet Caddesi 3, Turgutlu	2772142	3849320	1	9
+Yeni Genç Simitçilik Unlu Mamülleri	Turhan Alakent Caddesi 23, Alaşehir	2851734	3835221	33	9
+Orfa Endustriyel Mamuller Sanayi ve Ticaret	Nilüfer Ticaret Merkezi, 64. Sk. No: 18/20	2893579	4020964		9
+Cihan Gıda Donuk Unlu Mamulleri	Çobançeşme Caddesi 16, Kağıthane	2896758	4108207	33	9
+Mamak SGK Sosyal Guvenlik Merkezi	Natoyolu Caddesi 429, Mamak	3292090	3989822		9
+Cumhuriyet Cafe Bistro Unlu Mamülleri	Süleyman Ayten Cd. No:2, Mamak	3290286	3992387	2	9
+Özel Mamak Su Tıp Merkezi	Tıp Fakültesi Cd. No:244, Mamak	3291096	3992881	5	9
+Mamak İlçe Milli Eğitim Müdürlüğü	Akpınar Sk. No:16 A, Mamak	3288423	3993733		9
+Mamak Yüzme Havuzu ve Spor Kompleksi	398. Cadde 4, Mamak	3289392	3990992	24	9
+Tutkun Kardeşler Unlu Mamuller & Cafe	İsmet İnönü Bulvarı 37A, Atakum	3627355	4132650	33	9
+Unpam Unlu Mamüller Merkez Şube	İsmet Paşa Cd. :43 / A, Altınordu	3788616	4098073	2	9
+Tarihi Taş Fırın Evin Unlu Mamulleri	Vodina Cd. 82/A, Fatih	2894887	4103131	33	9
+Big Mamma's VIP Restaurant Cafe Nargile	Taşkızak Sk. 53 A, Şişli	2896565	4105825	1	9
+Ozbasak Ekmek Unlu Mamulleri Hocacihan Subesi	Anadolu Cd. No:25, Selçuklu	3245797	3790335	33	9
+Dondurmacı Yaşar usta biberoğlu unlu mamulleri	Prof. Dr. Ali Nihat Tarlan Cd 34/A, Kadıköy	2909701	4095710	33	9
+Åžehit Ramazan MeÅŸe Ä°mam Hatip Ortaokulu	Tuna Cd. No:2, Kağıthane	2899700	4109002	10	9
+İyiDent & Dentwell Diş Kliniği - Mamak Diş Kliniği	Natoyolu Caddesı No:144, Mamak	3291854	3990172	6	9
+Mamak Ali Gültekin Özel Eğitim Uygulama Okulu	593. Sk. No:17, Mamak	3290858	3992101	10	4
+Tutkun Kardeşler Unlu Mamüller & Cafe Çobanlı Şubesi	İsmet İnönü Cd. no:37/a, Atakum	3625147	4133888	33	9
+Asrın Kardesler 3 Ekmek Unlu Mamuller Pıde&Lahmacun	Türkün Caddesi 30, Silivri	2824684	4108491	33	9
+Mamazone	Hümeyra Sokagi Nef09 Plaza No:1 B Blok No: 7E, Kağıthane	2900347	4109173	1	9
+Mamatomo	Park Cd. No:15 Villa:17, Çankaya	3267452	3986219	2	9
+Big Mamma's	Rauf Orbay Cd. Ataköy Marina Park AVM, Bakırköy	2887487	4097287	3	9
+Mam Coffee	Subaşı Apt, Konyaaltı Cd. No:80, Muratpaşa	3068330	3688504	2	9
+Casa Mamma	Caddebostan Plajyolu Sok. No:23, Kadıköy	2906321	4096635	1	9
+Mama International	Mashattan Sitesi, Akasya Sk. No:107, Sarıyer	2901711	4111168	10	9
+Mama Craft	MAMaCRAFT CAFE, GÜZELYALI MAH 81076 SK SENGEL APT ZEMIN KAT MAMaCRAFT, Çukurova	3531309	3704223	3	9
+Mamak Kaymakamligi	Mamak Cd. No:179	3291101	3993282		9
+Mamba Gym	Altay cadde, Ergün Sk. No:13/A-B, Keçiören	3286561	3996560	24	9
+GÜVEN MAMA	102250. Cadde, Şahinbey	3732198	3702822	33	9
+Lapseki Unlu Mamulleri	Yalı Cd. No2, 17800, Lapseki	2668425	4034624	33	9
+Ulker Unlu Mamuller	3001. Sk. No:13, Çeşme	2630618	3832747	33	4
+Burcu Unlu Mamüller	2083. Sk, Çeşme	2631795	3832784	33	4
+Yaren Unlu Mamüller	Necati Cumalı Cd. No: 4/A, Urla	2676616	3832461	33	9
+Elif Unlu Mamuller	3005 Sokak No:5, Sungurlu	3437986	4016406	33	9
+Alsancak Unlu Mamuller	Mithatpaşa Cd. No:945, Konak	2708571	3839743	33	9
+Saray Unlu Mamülleri	İnönü Cd. No175, Çanakkale	2640534	4014746	33	9
+Mama Africa Coffee Co.	Cukurbağlılar Cd No:4, Kaş	2964154	3620073	2	9
+Dilek Unlu Mamülleri	Kara Yusuf Cd. No:35, Kepez	3070694	3691642	33	9
+La casa di mamma ristorante	Pizza Calisto, 1054. Sokak 80, Fethiye	2910894	3666161	1	9
+Efsane Unlu Mamulleri	Fatih Cd, Aliağa	2696699	3879885	33	9
+Çınarlar unlu mamülleri	Çaybaşı, Ali Çetinkaya Cd., 07100 Antalya Merkez, Muratpaşa	3071505	3688869	33	9
+Oba Unlu Mamuller	Atatürk Cd, Alanya	3186205	3659105	33	9
+Gazipaşa Unlu Mamülleri	yemen kahveci yanı, Uğur Mumcu Cd. no:2/1, Gazipaşa	3231324	3626833	33	9
+Ozyigit Unlu Mamulleri	Mezitli	3445350	3670150	33	4
+Alanya Unlu Mamuller	1902. Sk. 1/A, Yenişehir	3459497	3678345	33	4
+Rana Unlu Mamüller	Gazi Osman Paşa Cd. NO: 3, Toroslar	3463348	3683657	33	9
+Acarlar Unlu Mamüller	Alsancak, Şevket Özçelik Sk. No:53/A, Konak	2713398	3842732	33	9
+Engözde Unlu Mamüller	Cumaovası Caddesi 53/1, Menderes	2713894	3825549	2	9
+Alaca Un Mamülleri	Mithatpaşa Cd. No:214, Narlıdere	2700734	3839445	33	9
+Alaca Unlu Mamulleri	Mithatpaşa Cd. 338 D, Narlıdere	2699983	3839578	33	9
+Kaçkar Unlu Mamuller	Kars	4309227	4060913	33	4
+Maya Unlu Mamüller	Kestane Sk. No:12/D, Balçova	2703944	3839090	33	9
+Kaliteci Unlu Mamuller	Hacıfeyzullah Mh. İnönü Blv. 80/H, Kuşadası	2726043	3785337		9
+Çalıkuşu Unlu Mamüller	Günaltay Barış 4095. Sokak No: 123/B, Karabağlar	2711846	3837920	33	9
+Özkent Unlu Mamülleri	Eski Havaalanı Cd. No:40, Çiğli	2705742	3849314	33	9
+Mizan Unlu Mamülleri	7532. Sokak 165A, Karşıyaka	2710811	3848997	33	9
+Mizan Unlu Mamulleri	Atatürk Cd. 479a, Rize	4053358	4102448	33	9
+Karadeniz Unlu Mamülleri	Atatürk Cd, Simav	2897946	3908851	33	9
+Izmir Unlu Mamulleri	1469. Sk. No:88/A, Konak	2714602	3843909	33	4
+Sara Unlu Mamüller	11. Sk. No:7/C, Bornova	2722086	3846653	33	4
+Aydar Unlu Mamülleri	Barbaros Cad. No:288 D:A, Bornova	2720684	3848844	33	9
+Ercan Unlu Mamuller	4076. Sk, Bornova	2720657	3843705	33	4
+Sevil unlu mamüleri	Mahallesi, Dr. Mete Ersoy Cd. No:12 D:12, Milas	2778753	3731083	33	9
+Dilay Unlu Mamülleri	19 Mayıs Blv. 24/A, Milas	2777924	3732544	33	9
+Koç Unlu Mamulleri	Efeler	2784692	3784686	33	4
+Umut Unlu Mamulleri	Alaybey Sk. No:1, Tire	2773142	3808515	33	9
+Sumer Unlu Mamulleri	Hürriyet Caddesi 382, Nazilli	2832249	3790149	33	9
+Nilsan Süt Mamulleri	Karakova Yolu No:4, Ödemiş	2797734	3821304		9
+Deniz Unlu Mamülleri	merkez, Cihanbeyli	3279203	3887025	33	9
+Mami Saç Tasarım	Irmak Sokak 1, Karesi	2788306	3964695	33	9
+Okten Unlu Mamuller	Gündüz Sok, Süleymanpaşa	2750365	4098222	33	9
+Fırınım Unlu Mamülleri	1979. Sk. No:17 D:11, Esenyurt	2865340	4101675	33	4
+Big Mamma's Esenyurt	Doğan Araslı Blv, Esenyurt	2868576	4102372	2	9
+Selimoğlu unlu mamulleri	Ali Rıza Bey Cd. Kıraç No:30, Esenyurt	2865294	4103129	18	9
+Big Mamma's Güngören	Florya Caddesi 65, Bakırköy	2879626	4098594	1	9
+Firtina Unlu Mamulleri	Alageyik Cd. No:13, Küçükçekmece	2879771	4102448	33	9
+Big Mamma's Goztepe	Maslak Cd. no10/2a, Bağcılar	2883281	4105348	3	9
+Yiğit unlu mamülleri	Serincan Sk. No:6, Selçuklu	3253217	3795032	33	9
+Goknur Unlu Mamulleri	İçerenköy Kiptaş Konutları 1, Ataşehir	2824959	4107959	33	9
+Mis Unlu Mamülleri	Osmanlı Cd, Beylikdüzü	2862859	4100345	33	9
+Big Mammas Beylikdüzü	Büyükşehir Mahallesi, Anadolu Caddesi Park Teras AVM.No:30/14, Beylikdüzü	2863824	4100290	2	9
+Coşkun Et ve Mamülleri	Kemerburgaz Cd. No:152, Kağıthane	2896808	4109155	33	9
+Özekinler Unlu Mamüller	Hoşsohbet Sokaği No:5/1, Beşiktaş	2900991	4106081	33	9
+Dr. Alp Mamak	Zorlu Center Teras Evler Koru Sokak No:2 Lobi T2 253, Beşiktaş	2901813	4106622	6	9
+Agacci Unlu Mamulleri	Fevzi Paşa Cd. No:17, Bozkır	3224397	3718910	33	9
+Kalite Unlu Mamülleri	Ahmet Hilmi Nalçacı Cd. No:100/C, Selçuklu	3249664	3789008	33	9
+Estaş Unlu Mamüller	E-90 Blv No:22, 68200, Aksaray	3399033	3839052	33	9
+Ulusoy Unlu Mamülleri	Gölcük	2979494	4072240	33	4
+Osmanogullari Unlu Mamuller	Prof. Dr. Haydar Baş Cd. 83/A, Yenimahalle	3279144	3996109	33	9
+Özüçler Süt Mamulleri	Kırşehir Cd. 5. Km No:147, Ortaköy	3406855	3875371		9
+Aslankaya Unlu Mamülleri	Tekke Cd. No.5, Çayıralan	3564454	3930550	33	9
+İşbir Yatak Mamak	Metro çalışmasından dolayı 968. sokaktan araç ile mağaza yanına kadar, Mamak	3293317	3989296	33	9
+Mamak Tapu Mudurlugu	Mamak Çarşı İçi Caddesi 50	3291613	3993035		9
+Mamak Kultur Merkezi	Talatpaşa Bulvarı 166C, Çankaya	3287595	3993429		9
+Pınar Unlu Mamülleri	Meşedibi Sok, Kartal	2920621	4092029	33	9
+Miraç Unlu Mamulleri	Sümbül Sk. No:2, Sapanca	3027094	4069058	33	9
+Kardelen Unlu Mamuller	Oğuzlar Sk. No:216, Yenimahalle	3280556	3996618	33	9
+Atapark Unlu Mamuller	Atapark Caddesi 32, Keçiören	3284537	4000867	33	9
+Sönmezler Unlu Mamulleri	Duha Sertkaya Blv No:1 , 55400, Bafra	3591186	4156240	33	9
+Kuzey unlu mamülleri	Alaçam Cd. No:16, Bafra	3590134	4156678	33	9
+Kaymaklar unlu mamülleri	kaymaklar unlu mamülleri, Çiftekuyu Sk. no:18, Ünye	3728307	4113337	33	9
+Mamaş Köyü - Soğukpınar	Soğukpınar Köyü, Kangal	3732398	3933224	32	9
+Gazikent Mama Park	BURAK MAHALLESİ 06026 NOLU CADDE NO:64/A, Şehitkamil	3742763	3709645	33	9
+ÇAkiroĞLu Unlu MamÜLlerÎ	Yusuf Ziya Kurçenli Caddesi 23, Çayeli	4072605	4108320	33	9
+Arda Ekmek Unlu Mamülleri	Dr. Ahmet Zafer Sk, Edirne	2659365	4165586	33	9
+Taze Sıcak Unlu Mamülleri	Burhanettin Onat Cd. Zeybek Apt. No. 92/A, Muratpaşa	3071726	3687822	33	9
+Elit Ekmek ve Unlu Mamüller	Atatürk Blv. No:21, Menderes	2710185	3801696	33	9
+Genç Acarlar Unlu Mamülleri	Etiler Cd. No: 9/A, Gaziemir	2713581	3832355	33	9
+Acr Acarlar Unlu Mamüller	İnönü Cd. no:419, Karabağlar	2710002	3840148	33	9
+Hünerli Usta Unlu Mamülleri	Menderes Cd. 121A, Kuşadası	2728233	3773347	33	9
+Kadıköy Cafe & Unlu Mamülleri	8424/1. Sokak 1/1, Çiğli	2707860	3850351	2	9
+Özgür Unlu Mamülleri ve Cafe	Cengiz Kocatoros Sokağı No:56, Karşıyaka	2710131	3845973	33	9
+Mama Store Pet Shop	Şehitler Blv No:60, Karşıyaka	2710172	3846004	33	9
+Bereket Ekmek ve Unlu Mamulleri	Ulus Cd. No: 2, Ayvalık	2678696	3921529	33	9
+Mevlana Yufka&Unlu Mamüller	Gıdacılar Bulvarı 22, Efeler	2786730	3784472		9
+Nayla Unlu mamulleri / cafe	Hürriyet Caddesi 224, Nazilli	2832481	3791299	2	9
+Fsm Cafe & Unlu Mamuller	Işık Cd. No:1, Gönen	2765360	4010484	2	9
+Erdem Simit & Unlu Mamulleri	Çevre Yolu Caddesi 1, Karesi	2788301	3966811	33	9
+Özhamur Unlu Mamuller&Cafe	Bahçeli, Altıeylül	2789172	3961886	33	9
+Adım Adım Unlu Mamulleri	Ortapazar Cd. No:65, Osmangazi	2905272	4018620	33	9
+Ozsoy Unlu Mamuller Bolca	Karadeniz Mah, Süleymanpaşa	2749492	4099071	2	9
+Selalmaz yöresel unlu mamüller	Dr. Ferat Nejat Eczacıbaşı Cd. No:12, Lüleburgaz	2737249	4140300	33	9
+Oz Cınar Unlu Mamulleri	Dr Ahmet Özcan Cad, Meram	3248148	3786250	33	9
+Can Ekmek Unlu Mamüller	Gazze Caddesi 44, Meram	3247167	3784693	33	9
+Arslan Yatağanlı Unlu Mamulleri	Ahmet Yesevi Cd. No:22/1, Selçuklu	3248128	3795894	33	9
+Arslan Yatağanlı Unlu Mamülleri	Özlem, Salim Dede Sk. No:2, Selçuklu	3247686	3788728	33	9
+Emir Sultan Unlu Mamülleri	Rauf Denktaş Caddesi 35, Selçuklu	3248218	3788645	33	9
+Mutluerler Ekmek ve Unlu Mamülleri	Baba Nimetullah Sk. No:18, Karatay	3250389	3789021	33	9
+Ana Sultan Unlu Mamulleri	1. Sk, Kütahya	2997802	3942852	33	4
+Zeliha Anne Unlu Mamüller	Sunam Sokak 8A, Odunpazarı	3053100	3976812	33	9
+Carsibasi Sut Mamulleri ve Sekerleme	Şekerciler Cd. No:3, Melikgazi	3548696	3871942	33	9
+Çıtır Çıtır Unlu Mamülleri	Akbülbül Sokak 2, Talas	3556642	3870757	33	9
+Arabica Coffee House Mamak	Park Royal, Sultan Fatih Cd. No:26, Mamak	3293230	3989320	2	9
+Yeni Mamak Sürücü Kursu	Tıp Fakültesi Cd. No:254, Mamak	3291036	3993002	10	9
+Özel Mamak Reyyan Anaokulu	Şht. Zülfi Çelik Sk. 13/A, Mamak	3290417	3993262	10	9
+Chp Mamak İlçe Başkanlığı	Mamak Caddesi, Çankaya	3288059	3993394		9
+Elif Unlu Mamülleri otom.tur.gıda.san.tic.ltd.şti	İbrahim Ağa Caddesi 191, Gebze	2943213	4081597	17	9
+Kizilcahamam Kismet Unlu MamÜLlerİ	Ankara Cd. no:33/a, Kızılcahamam	3265075	4047020	33	9
+Mamuroğlu Ticaret Mahmut Mamur	Karadoğan Ayvaz Sokak No:1, Kıbrıscık	3184842	4040907	33	9
+Gürcüoğlu Unlu Gıda Mamülleri	Alparslan Blv. No:78, Atakum	3626818	4132767	33	9
+Somuncu Ekmek ve Unlu Mamülleri	Dr. Sadık Ahmet Cd. No:11 D:B, Altınordu	3788325	4098054	33	9
+Hakan Usta Unlu Mamülleri	islamoğlu otomotiv yanı, Menderes Blv. 750/A, Rize	4059553	4104533	33	9
+Çınarönü Unlu Mamüller ve Ekmek Fırını	Bilginler Cad. 124/C, Nilüfer	2895725	4020377	33	9
+Mami Erkek Kuaförü - Arnavutköy Berber	Kıbrıs Cd. No:6, Arnavutköy	2872891	4120437	33	9
+Sefikcan Capata Ekmek&Unlu Mamulleri	Uzunyol Sokak 8A, Selçuklu	3247435	3787982	33	9
+Başak İhlas Unlu Mamülleri Aydoğdu	Araböldüren Cd. no:138/a, Meram	3247785	3785824	33	9
+Çıtır Ekmek Premium Unlu Mamüller	Dr. Sıddık Özmerzifonlu Cd. NO:45 H BLOK, Selçuklu	3250897	3797149	33	9
+Recep Mamur Aile Sağlığı Merkezi	834. Sk, Kocasinan	3558781	3878372	5	4
+Mamak Ozel Egitim Uygulama Okulu	859. Sk. No:15, Mamak	3292005	3990473	10	4
+Cumhuriyet Ekmek Pasta Unlu Mamuller	General Zeki Doğan, Mamak	3290081	3991681	33	9
+Ömür Unlu Mamülleri ve Özen Kadayıf	Kavakpınar Mah. Apdiipekçi Cad, Akıl Sk. No : 3/1, Pendik	2928604	4088532	33	9
+Mama'S Burger @ Cajun Chicken Gop	Uğur Mumcu Cd. NO:75/7, Çankaya	3287751	3989455	3	9
+Mamak Veteriner Dünyası Veteriner Kliniği	Mamak Cd. No:67/A	3289148	3993674	33	9
+Kuşçuoğlu Unlu Mamulleri - Çıtır Ekmek	Çankırı	3363248	4059958	33	4
+Ustaoğlu Taş Fırın Unlu Mamüller	69. Sokak 2, Bartın	3236068	4162360	2	9
+Düzel Ekmek Fırını Ve Unlu Mamülleri	Ulus Cd. no:56a, Altınordu	3790868	4097206	33	9
+Alanya Harman Ekmek Fırını ve Unlu Mamüller	201. Sk, Alanya	3202722	3654701	33	4
+Ozel Mamer Genel Cerrahi Dal Merkezi	Harran Sk. No:36, Nilüfer	2898017	4023494	5	9
+Arpacı Süt ve Gıda Mamulleri Sanayi ve Ticaret Ltd. Şti.	Mehmet Akif Caddesi 21, Ereğli	3404828	3748803		9
+Mamak Belediyesi Hidayet Türkoğlu Spor Salonu	991. Sk, Mamak	3293480	3990046	24	4
+Samsun Beyaz Firin Unlu Gida Mamulleri	Gençlik Cd. No:3, İlkadım	3633004	4130263	33	9
+Sarı Buğdaydan Fırın Unlu Mamüller Hamur Ürünler	Beldibi Cd. No:7/A D:1, Marmaris	2827053	3686386	33	9
+Dort Mevsim Borek Cafe-Kahvalti-Unlu Mamuller	Halilbey Blv. Carrefour Karşısı No:116, Milas	2778125	3729436	33	9
+Meysüt Meyve Süt ve Gıda Mamülleri Sanayi Ticaret A.Ş	2. Cadde, Onikişubat	3397504	3756287		9
+Coşkun Saray Restoran ve Unlu Mamülleri Pide Kebap	Saray Osmangazi Mahallesi Havaalanı Yolu Turgut Özal Bulvarı 16. Km, Pursaklar	3292492	4006937	1	9
+Mammamia	2432. Cd. Arcadium AVM D:192/115, Çankaya	3268607	3988261	33	9
+Mamajoy	23 Nisan 3. Sokak 10, Çorlu	2785474	4116060	2	9
+Mama Ram	Bademaltı Sk. No: 20/B, Kadıköy	2902566	4098482	2	9
+Mamak Koyu	Mamak Köyü, Ağlasun	3057393	3756651		9
+Mamure Mosque	Ertuğrul Sk. No:1, Tepebaşı	3052365	3977955	8	9
+MamİKler KÜNefe	Yeni Bağdat Cd. No:471C, Gebze	2942230	4079589	33	9
+Mamikler Altın	İstiklal Caddesi No 59 İzmit 41200	2992566	4076398	33	9
+Valore By Mambocino	İdil Bulvarı No : 134 / 2, Cizre	4217565	3734248	2	9
+Alsancak Unlu Mamuller	674/1. Sk. No: 1, 326/A, Gaziemir	2713813	3831026	33	3
+Alsancak Unlu Mamuller	Şair Eşref Bulvarı, 1371 Sokak, No:7, Çankaya, 1371. Sk. No:7, Konak	2713883	3842503	33	9
+Alsancak Unlu Mamuller	Kıbrıs Şehitleri Cd. No:29, Konak	2714259	3843559	33	9
+BAŞAK Unlu Mamülleri	Babaeski, Kırklareli, Türkiye	2709417	4142875	33	9
+Nokta Unlu Mamulleri	Atatürk Cd. No:42, Datça	2768534	3672539	33	9
+Çiğdem Unlu Mamülleri	Atatürk Blv. No:13, Kaş	2963781	3620282	33	9
+Yıldız Unlu Mamülleri	Atatürk Cd. No:43, Pursaklar	3290125	4003598	33	9
+Mambo Dans ve Sanat	663. Sk. No:101, Gaziemir	2713146	3831351		3
+Kırıkkaya Süt Mamülleri	Bahariye, Doç. Dr. Bahriye Üçok Blv. No:1/3, Karşıyaka	2711440	3845938		9
+Özgüven Unlu Mamülleri	Menderes Cd. 98/A, Buca	2716411	3839038	33	9
+Ezgi Unlu Mamulleri	Yazıbaşı İzmir Cd. 93 A, Torbalı	2727736	3823866	2	9
+Yalı unlu mamülleri	6418 sokak İzmir Karşıyaka Şemikler camii Karşısı (Köşe dükkan)	2709395	3847075	2	9
+Yalı unlu mamülleri	6418 sokak İzmir Karşıyaka Şemikler camii Karşısı (Köşe dükkan)	2709814	3847018	2	9
+Tadımsan Unlu Mamülleri	Burak Reis Cd. No:98, Bornova	2718866	3843744	33	9
+Umurça Unlu Mamulleri	Derviş Görgün Cd. No:20/B, Bodrum	2743862	3703780	33	9
+çiçek unlu mamulleri	Salihli	2812832	3848098	33	3
+Değirmen Unlu Mamuller	Prof. Dr. Yılmaz Büyükerşen Cd. No 21/A, Süleymanpaşa	2757881	4098717	2	9
+Nonna By Big Mamma's	Faruk Nafiz Çamlıbel Cd D:42-43, Avcılar	2871247	4106411	2	9
+Bayramoğlu Unlu Mamülleri	Hacı Pervane Cd, Silivri	2824541	4107556	33	9
+Salon Erhan Mamak	Gözde Sk. 6B, Kapaklı	2797430	4133077	33	9
+Big Mamma's Zeytinburnu	Mevlana Cd. No:94, Zeytinburnu	2890863	4101024	2	9
+Doğal Ev Mamülleri	Ferah Cd, Üsküdar	2907238	4102348	1	9
+Mamikler Künefe Altunizade	Aka Gündüz Sokak 4, Üsküdar	2904121	4102296	1	9
+Unis Un Mamulleri	Süleyman Nazif Sk. No:50, Şişli	2898902	4105229	33	9
+Yedi Oto Mamülleri	Atatürk Oto San.Sit, Maslak, 28. Sk. No:1124-1126, Sarıyer	2902047	4111798	28	9
+Ömeroğlu Unlu Mamülleri	Hocafakıh Cd. No:61/A, Meram	3246561	3787216	33	9
+Mıstık Unlu Mamulleri	Selçuklu	3248538	3787299	33	3
+Kaan unlu mamülleri	Üniversite Cd No:11, Isparta	3055449	3776299	33	9
+Şehzade Unlu Mamülleri	Elmalı Hamdi Yazır Caddesi No:56/B, Selçuklu	3249173	3796365	33	9
+Hacıbaba Unlu Mamulleri	İstasyon Cd. No:20, Bor	3455980	3789177	1	9
+Sevenler Unlu Mamülleri	İnönü Cd. 26/C, Seyhan	3532429	3699022	33	9
+Yulaf Unlu Mamülleri	1544. Cd, Etimesgut	3263551	3994854	33	3
+Ages Unlu Mamulleri	Haymana Yolu Blv. No:104, Gölbaşı	3279854	3980008	33	9
+Akdil Unlu Mamulleri	Tarsus Sk, Kocasinan	3551129	3872962	33	9
+Mamak Mehmetcik Ilkokulu	Gazelhan Caddesi 32, Mamak	3293736	3989849	10	9
+Mamak Çiçek Anaokulu	504. Sk. No: 4/A, Mamak	3290350	3992223	10	3
+Mamak Spor Salonu	No:, 607/1. Sk. No:24, Mamak	3291434	3992862	24	3
+Mamak Zabıta Müdürlüğü	604. Sk. No:24, Mamak	3291207	3993071		3
+Özmeşe Unlu Mamülleri	Öznur Sk. No 1 / A, Pendik	2928009	4088945	33	9
+Mamak Şehir Stadı	435/8. Sk. No:20, Mamak	3289329	3990617	24	3
+Ozgul Unlu Mamuller	Kozyatağı Sk. No:1, Kadıköy	2909678	4096281	33	9
+kalyoncu unlu mamüller	Şehzade Caddesi 16, Ümraniye	2910170	4102189	33	9
+Kadırga Unlu Mamulleri	Mithatpaşa Cd. No:54 D:56 A, Ümraniye	2910431	4102327	33	9
+Özsa Unlu Mamülleri	Mehmet Akif Ersoy Cd. No:279 D:A, Üsküdar	2907586	4103638	33	9
+Zuhal Unlu Mamülleri	Zuhal Cd. No:57, Maltepe	2915679	4092109	33	9
+HasBay Unlu Mamüllerı	3004. Cd. No:35, Ataşehir	2909199	4099852	33	3
+Yüksel Unlu Mamülleri	Çömlekçiler Cd, Bolu	3161386	4075133	33	9
+Sarıgül Unlu Mamülleri	Hatip Sk. No:97/A, Ereğli	3143238	4127726	17	9
+Sözenler Unlu Mamuller	İnci Sokak 13, Havza	3566553	4096935	1	9
+Mamaş Köyü - Soğukpınar	Soğukpınar Köyü, Kangal	3732092	3932814	32	9
+Tat Unlu Mamüleri	Gevran Cd, Yenişehir	4021928	3792123	33	9
+Atik Unlu Mamulleri	Atik unlu MAMÜLLERİ, Çay Sk. No:16, Fatsa	3749058	4103258	33	9
+Sifne Karafirin and Unlu Mamuller	Şifne Mahallesi 6000 sok. No:34, Yolu Üzeri, Çeşme	2640127	3832209	33	9
+Mama Time Restaurant & Bar	Alanya	3177995	3660810		3
+Konya Besler Unlu Mamulleri	Bahçelievler No:59/A, 1201. Sk. No:13, Anamur	3284744	3607787	33	9
+Şirin Ekmek ve Unlu Mamülleri	Mithatpaşa Cd. No:311, Narlıdere	2700601	3839434	33	9
+Acr Acarlar Unlu Mamüller	Mehmetçik Bulvarı 1, Karabağlar	2706986	3839668	2	9
+Nur Ekmek Unlu Mamulleri	Atatürk Cd. 185 /A, Bodrum	2738482	3711639	1	9
+Ağaçlı Ekmek ve Unlu Mamüller	no:, Gavaklı Sarnıç Cd. No:2, Bodrum	2739837	3704218	33	9
+Inanc Pastanesi ve Unlu Mamulleri	254/40. Sk. No:22, Buca	2716651	3836912	33	3
+Öz Acarlar Unlu Mamülleri	6028. Sk. No:2/A, Karşıyaka	2710579	3846404	33	3
+Binkaynar kucukpark unlu mamulleri	Küçük Ev, 162. Sokak 32/A, Bornova	2721316	3846012	33	9
+Öz Tadım Unlu Mamülleri	3916. Sk. No:45/B, Yunusemre	2741032	3861580	33	3

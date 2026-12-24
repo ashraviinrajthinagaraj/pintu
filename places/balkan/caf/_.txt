@@ -1,0 +1,401 @@
+#3_40_79 3_39_80 3_40_80 3_41_80 3_39_79 3_38_80 3_39_82 3_38_82 3_39_85 3_41_81 3_39_81 3_41_82 3_42_82 3_37_84 3_35_89 3_36_85 3_37_85 3_44_84 3_40_81 3_38_84 3_34_89 3_41_83 3_38_89 3_33_89 3_38_83 3_35_86 3_44_82 3_44_83 3_43_83 3_39_86 3_37_90 3_36_87 3_38_85 3_31_90 3_42_84 3_39_84 3_37_89 3_39_83 3_34_87 3_36_89 3_40_82 3_31_89 3_36_90 3_45_82 3_43_84 3_45_83 3_42_83 3_42_85 3_38_86 3_37_88 3_35_87 3_41_84 3_40_83 3_40_84 3_37_86 3_43_82 3_40_85 3_35_88 3_38_87 3_45_84 3_41_85 3_36_86 3_37_87 3_43_85 3_35_85 3_32_90 3_32_88 3_34_86 3_34_90 3_41_86 3_36_88 3_33_87 3_34_88 3_32_89 3_38_88 3_33_88 3_33_90 3_35_90
+GT Caffe	Marsal Tito 55, Битола	2133556	4102929	2	9
+Cafe Liquid	Kosta Abrash 17, Охрид	2079648	4111191	2	9
+Tate Caffe	Mainski put, Budva	1884307	4229261	2	9
+Garden Cafe	23 XVI St, Budva	1884286	4229253	2	9
+Cafe Face	Kozjak, Скопје	2144345	4197396		9
+The Gallery Cafe	Franklin Ruzvelt 63a, Скопје	2141505	4200371	2	9
+Martini Cafe	Nikola Rusinski, Скопје	2139994	4200307	2	9
+BLOCK CAFE	Булевар Кузман Јосифовски Питу 30, Скопје	2145122	4198749	2	9
+Cafe Joy	Luj Paster 1000, Скопје	2143022	4199307	2	9
+Gala Cafe	Ул. Маршал Тито бр. 106, Виница	2251039	4188623	2	9
+Seasons Cafe	Улица Гоце Делчев 41, Струга	2067849	4117630		9
+Brocco Cafe	Broćanski trg 2, Čitluk	1769396	4322621	2	9
+Passerella Cafe and Restaurant	13 Ulica Branka Calovica, Bar	1909172	4209798	1	9
+Caffe Pizzeria Boka	23 Njegoševa, Herceg Novi	1853260	4245247	1	9
+Admiral Cafe and Restaurant	Gradska luka Skver, Herceg Novi	1853292	4244969	1	9
+Drive Café - Veles	Улица Благој Ѓорев 96, Велес	2176946	4171510	2	9
+Cafe bar Vremeplov	Patrijarha Pavla 83, Zvornik	1910470	4438839	2	9
+Caffe Restaurant Soho	Nikole Tesle 53A, Istočno Novo Sarajevo	1836921	4382676	1	9
+Hard Rock Cafe Podgorica	Independence Square, Podgorica	1926243	4244169	2	9
+Loft cafe bistro club	6 Bokeška, Podgorica	1926163	4244215	2	9
+Four Seasons - Garden & Cafe	Академик Пенчо Давчев 49, Veles	2177882	4172815	2	9
+Cafe Wake up Skopje	Dame Gruev br.1-aneks MK, Скопје	2143210	4199181	2	9
+Concept Food and Cafe Bar	MK, Kliment Ohridski St 45, Струмица	2264689	4144281	1	9
+Cafe bar El Kazbah	Prote Bakovića 14, Sarajevo	1843051	4385980	2	9
+Caffe Restaurant Pizzeria Happy	Trg heroja 10, Sarajevo	1838422	4384886	1	9
+Twill Caffe Snack and Bar	Generala Mehmeda Alagića 11b, Sarajevo	1836317	4384983		9
+Caffez	Xhorxh Bush, Prishtinë	2116005	4265763	2	9
+Sophie Caffe	Rruga Ibrahim Rugova Tiranë AL	1981904	4131712	2	9
+Portal Cafe	Shirok Sokak 67, Битола	2133599	4102851	2	9
+Cafe Pajton	Shirok Sokak 87, Битола	2133645	4102755	2	9
+Caffe Caffe	Боривоје Радосавлевиќ 3, Битола	2133514	4103020	2	9
+Select Caffe	St Joachim Osogovski, 1330, Виница	2233549	4220213	2	9
+Book Caffe	98 Bulevar Svetog Petra Cetinjskog, Podgorica	1924772	4244352	2	9
+Cafe Berlin	24 Njegoševa, Podgorica	1926229	4244225		9
+IT Cafe	Boulevard Macedonian Educators, Охрид	2080054	4111467	2	9
+Caffe "La Familia"	Prva ulica br 9, Budva	1883911	4229143	2	9
+Maestro Cafe	ul 133 bb, Тетово	2097292	4200813	2	4
+Infinity Caffe	MK, Димо Гавровски Кара, Тетово	2097445	4200648	2	9
+Cafe Zapon	Franklin Ruzvelt 63a, Скопје	2141495	4200401	2	9
+Cafe Pablo	Ulica Bruce Lee, Скопје	2140461	4199884	2	9
+Cafe Capri	Atinska 25, Скопје	2140964	4199688	2	9
+Café 9	Vasil Gjorgov, Скопје	2141636	4199327	2	9
+Caffe Korzo	Slobode, Bijelo Polje	1974682	4303273	2	9
+Cafe Racer	Пиринска Македонија 2, Куманово	2172774	4213277		9
+Angels Cafe	Пиринска бб, Штип	2219253	4174266	2	9
+Valium Cafe	Булевар Македонија, Делчево	2277719	4196725	2	9
+Maxim Caffe	Marshal Tito 38, Богданци	2257285	4120150	2	9
+Privé Café	Nënë Tereza, Fushë Kosovë	2109146	4263725	2	9
+District Caffe	Ulica Disanska broj 1, Кавадарци	2201947	4143464	2	9
+Babel Cafe	Rruga Rexhep Luci 8, Prishtinë	2116145	4266221	2	9
+Union Caffe	Maliq Pashe Gjinolli, Prishtinë	2116455	4266355	1	9
+Melos Caffe	Idriz Gjilani, Prishtinë	2115414	4265221	2	9
+Caffe NewsBar	Adema Buća 15, Mostar	1780965	4334290	2	9
+Choco Caffe	Stjepana Radića 39, Mostar	1779888	4334646	2	9
+Caffe Bells	Sv. Leopolda Bogdana Mandića 6, Mostar	1779660	4334999	2	9
+Caffe Bodyguard	Ferhadija 22, Sarajevo	1842724	4385924	2	9
+Caffe Selfie	Trgovke 11, Sarajevo	1843039	4385908		9
+IN caffe restoran	Knjaza Miloša 10a, Banja Luka	1720664	4479155	1	9
+Caffe Studio	Kralja Tvrtka 14A, Novi Travnik	1765831	4417056	2	9
+Caffe Bordeaux	Armije Republike Bosne i Hercegovine, Zenica	1791074	4419543	2	9
+Caffe Pika	Stjepana Radića 14, Zavidovići	1814308	4444372	2	9
+Caffe Molinari	Armije Republike Bosne i Hercegovine bb, Lukavac	1853758	4453003	2	9
+Cafe Tito	Zmaja od Bosne 5, Sarajevo	1840080	4385490	2	9
+Cafe Centar	6. aprila, Ilidža	1831423	4379756	2	9
+Kometa Café & More	Skender Luarasi 2 Godina No.1, Tiranë	1980960	4131613		9
+Terminal Cafe-Restoran	Ćemovsko polje bb, Podgorica	1926324	4241425	2	9
+My Brilliance Cafe	Radoja Dakića 1-9, Podgorica	1923329	4243873	2	9
+Atrio Caffe Pizzeria	Delta city, Podgorica	1923568	4243756	1	9
+Caffe Bar Šišarka	Toloska suma, Bulevar Mihaila Lalića, Podgorica	1923990	4244648	2	9
+Letrika Caffe Bar	stari grad 427, Kotor	1877154	4242517		9
+Caffe del Mare	Kotor, 85330, Stoliv b.b	1876734	4243195	2	9
+Caffe Bar Propela	Pine, Obala Maršala Tita, Tivat	1869593	4242997		9
+Caffe Bar Regata	Šetalište Seljanovo, Tivat	1868948	4243930		9
+Caffe Pizzeria 5	Street Nikole Đurkovića, Herceg Novi	1853684	4245171	1	9
+Kontra Caffe Bar	bb Mihaila Mustura, Herceg Novi	1853572	4245149		9
+Caffe Radio 2B	Trg Nikole Djurkovica, Herceg Novi	1853631	4245167		9
+Balloon Caffe and Bar	Todor Panica 7-1, Скопје	2144052	4198062	2	9
+Art Cafe Aporea	Прилеп	2155136	4134562		4
+Cafe Bakery Joy	Nikola Tesla 9a, Скопје	2141093	4200543	33	9
+Joy Cafe and Bakery	Vasil Gjorgov 20A, Skopje 1000, Скопје	2141651	4199297	33	9
+Cafe Coffee Industry	Macedonia St 27, Skopje 1000, Скопје	2143094	4199516	2	9
+Cafe Le Petit	Trifun Hadzijanev K3, Скопје	2146128	4200269	2	9
+Caffe & Restoran Timm	Racina, Plav	1994039	4259785	2	9
+Caffe bar MYSTIKO	Racina, Plav	1994010	4259806	33	9
+Dielli Bakery and Caffe	Zahir Pajaziti, Prishtinë	2116096	4265968	2	9
+Cafe Coco Loco	Ulica Kralja Zvonimira 15a, Mostar	1780610	4334409		9
+Caffe bar Publika	Mostarskog bataljona 23	1780833	4334364	1	9
+Elements Caffe Bar	Trg djece Sarajeva 1, Sarajevo	1841670	4385818	2	9
+ORT. Caffe Bar	Sime Milutinovića Sarajlije 15, Sarajevo	1842670	4385815		9
+Caffe Pizzeria City	Ulica 502. viteške brdske brigade, Bihać	1587251	4480935	1	9
+La Scala Caffe and Bar	Prijedorska bb, Sanski Most	1665827	4476712	2	9
+Royal Cafe & Patisserie	Žitarnica b.b, Travnik	1767095	4422680	2	9
+Caffe 3D Apartmani	Dobrinje 136, Visoko	1810739	4405345	4	9
+Caffe Bar Šibica	Fra Ivana Franje Jukića, Zenica	1790564	4420542		9
+Zona Cafe Bar	Kučukovići 1, Zenica	1790909	4419999	2	9
+Gelato cafe Visoko	71300, Alije Izetbegovića 5, Visoko	1818135	4398759	33	9
+Caffe bar Twins	Topal Osman-paše 26, Sarajevo	1838630	4384812	2	9
+Caffe Bar Chicago	Brodska, Odžak	1832455	4501423		9
+Morisco Cafe Boutique	Bulevar Meše Selimovića 81A, Sarajevo	1836100	4384694	2	9
+Caffe pizzeria Mozart	Kralja Petra, Foča	1877566	4350675	1	9
+Caffe Senorita Cocktail Bar	Ulica Moskovska 121, Podgorica	1924886	4244493		9
+Le Marc Cafe and Restaurant	XVI Ulica Br. 14, Budva	1884199	4229262	1	9
+Brisket Caffe Bar - BSB	T.C LEPTOKARIJA, Bulevar Partizanski Odredi 11b, Скопје	2139939	4200324		9
+GET Caffe & Lounge Bar	Улица Владимир Комаров 9, Скопје	2144955	4199188		9
+Play All Day Café	Ул. Македониjа 6, Skopje 1000, Скопје	2143000	4199252	2	9
+Zaho Caffee and Lounge Bar	Boulevard Slovenia 1000, Скопје	2142982	4202430	2	9
+Bar Caffee Marco Polo	Rruga E Barrikadave 17, Tiranë	1981977	4133140		9
+Bike Friendly Cafe and Shop	Bashkim Fehmiu 39 Prishtinë XK	2114805	4265759	2	9
+Sweets Snack and Crepe Cafe	Fra Vandelina Vasilja, Čitluk	1767603	4318428	1	9
+Cafe Bar Il Mooro	Braće Fejića 35, Mostar	1781276	4334311		9
+Down Town Caffe Bar	Štrosmajerova 4, Sarajevo	1843570	4385947	2	9
+Down Town Caffe Bar	Štrosmajerova 4, Sarajevo	1842577	4385845	2	9
+Caffe Slastičarna Start Bugojno	Ulica Sultan Ahmedova 121, Bugojno	1744996	4405513	33	9
+Blue Star Cafe Restoran	Šujica bb, Mjesna zajednica Šuica	1717337	4384178	1	9
+Caffe Bar Te Amo	Generala Mehmeda Alagića 18, Sarajevo	1836333	4384926	2	9
+Pizza Caffe Bar Nide Veze	Mostarskog bataljona 21	1781005	4333822	2	9
+Dos Manos Caffe & Lounge Bar	Vuka Karadžića 37, Mrkonjić Grad	1880080	4487833		9
+Blue Cat Art Cafe & Cocktail Bar	Ulica Njegoševa No:32, Budva	1883756	4227759		9
+In caffe	Treća ul, Orašje	1869207	4503758	2	9
+Sophie Caffe	AL, Bulevardi Dyrrah, Durrës	1944726	4131457	2	9
+Triangle cafe	Partizanska, Битола	2134163	4102375		9
+Radost Caffe	Улица Фустани 8, Битола	2133323	4103112	2	9
+City Cafe	Marshal tito bb, Неготино	2208942	4148406	2	9
+Caffe Corso	Unnamed Road, Bar	1908722	4210906		9
+Caffe L'Angolo	5 Njegoševa, Cetinje	1892614	4238711	2	9
+Pause caffe	132, 92 Bulevar Svetog Petra Cetinjskog, Podgorica	1924762	4244353	2	9
+Rosetta Caffe	Boulevard Goce Delchev, Гостивар	2090817	4179634	2	9
+Simple Cafe	Борис Кидрич 29, Тетово	2097923	4200890	2	9
+Cafe Dust	Branko Zarevski, Скопје	2151660	4193827	2	9
+Cali Café	Улица Алексо Демниевски-Бауман 2, Велес	2177728	4171923	2	9
+Escape Cafe	Улица Благој Ѓорев 87, Велес	2177358	4171679	2	9
+Karma Cafe	9, Shkupi 1000, Скопје	2146093	4198906	2	9
+Like caffe	Улица 28 4, Скопје	2144934	4198886	2	9
+Cafe Hosh	Bitpazarska 18, Скопје	2143760	4200074	2	9
+Lux Cafe	MK, Македонија бр. 17, Скопје	2143038	4199392		9
+IzzI Caffe	Зебра, Улица Васил Ѓоргов 16, Скопје	2141879	4199274	2	9
+Chloe Cafe	ul, Orce Nikolov 93, Скопје	2142297	4200135	2	9
+Cafe Ministerstvo	III-ta Makedonska Udarna Brigada 36, Куманово	2171649	4213284	2	9
+Europa Caffe	Rruga Luigj Gurakuqi, Tiranë	1982214	4132900	2	9
+Extreme Cafe	Aleksandar Makedonski br.22, A2, Македонска Каменица	2258969	4202199		9
+Diona Caffè	Mentor Tolaj Square, Deçan	2028868	4254027	1	9
+Mondo Caffe	Bregu i Diellit, Prishtinë	2117208	4265263	33	9
+Cafe Botanica	Sheshi Skënderbej, Tiranë	1981921	4132892	2	9
+Neri Caffe	Concord Center, Rruga 5 Maji, Tiranë	1982628	4134247		9
+Amaro Cafe	Маршал Тито бб, Неготино	2209054	4148416	2	9
+Element Cafe	Shishka 23, Кавадарци	2201880	4143886		9
+Galactic Caffe	Boulevard Alexander the Great, Радовиш	2246556	4163397		9
+Kubi Caffe	R1201, Струга	2067567	4118655	2	4
+Louie Cafe	Qamil Hoxha, Prishtinë	2116309	4266161		9
+Flamingo Cafe	Kalabria, Prishtinë	2115459	4264420	2	9
+Cafe Marshall	Onešćukova, Mostar	1781384	4333718	2	9
+Cafe Pissarro	Nikole Tesle 12a, Pale	1856706	4381602	2	9
+Caffe Ayna	Sarači 54, Sarajevo	1843042	4385960	2	9
+Biker's cafe	Titova bb, Titov Drvar	1638511	4437336	2	9
+Caffe Sisters	Kovaci br.1, Općina Donji Vakuf	1739432	4414502	2	9
+Velvet Café	Crkvice bb, Zenica	1792264	4420254	2	9
+Cafe Moon	Goraždanska 126, Zenica	1794666	4419046	2	9
+Caffe Enigma	Mehmed-paše Sokolovića, Zavidovići	1814610	4443884		9
+Caffe Dansi	ZAVNOBIH-a, Fojnica	1789936	4396338	2	9
+Caffe Paris	Reisa Džemaludina Čauševića 20, Brčko	1880343	4487932	2	9
+Caffe Grad	Tešanjska 3, Sarajevo	1840206	4385934	2	9
+Caffe Bulevar	Dositeja Obradovića 2, Bijeljina	1921359	4475671		9
+Moloko Caffe	Generala Mehmeda Alagića 129, Sarajevo	1836325	4384908	2	9
+YU caffe	Mala aleja 28, Ilidža	1830688	4382997	2	9
+News Cafe	Spasovdanska 17, Istočno Novo Sarajevo	1836318	4382055	2	9
+Caffetteria_cazin	Ulica Cazinskih brigada	1593986	4496579		9
+Caffetteria_cazin	Ulica Cazinskih brigada	1594142	4496645		9
+Doors Cafe	Kralja Petra I Oslobodioca, Brod	1801045	4514477		9
+Caffe TOČAK	Ulica Jovana Dučića 5, Prnjavor	1765497	4486786	2	9
+Caramel Cafe Lounge	Bulevardi 18 Shtatori, Gjirokastër	2013998	4008112	2	9
+LuLu Cafe Saranda	Rruga Abedin Dino, Sarandë	2001666	3987186	2	9
+Le Cafe Vlore	Rruga Gjergj Araniti bulevardi ismail qemali, Vlorë	1948744	4045755	2	9
+Garden Cafe Restaurant	Rinas 13.km, Tiranë	1970318	4137294	1	9
+Edo Caffè Albania	Rruga Neki Libohova 17, Durrës	1945401	4131971	2	9
+Rossini Lounge Caffee	Rruga Tom Plezha, Tiranë	1978296	4132893		9
+Vladi Cafe Bar	Улица Св. Климент Охридски 112	2079908	4111290	2	9
+Caffe-Pizzeria Sapori	Square Mate Petrovic, Kotor	1877043	4242765	1	9
+Caffe Pizzeria Mondo	Dobrota 35, Kotor	1876738	4243209	1	9
+Lambretta Caffe & Restaurant	Ulica 22. Novembra, Budva	1883708	4228572	2	9
+Avra Restaurant and Cafe	Oliver Kitanovski, 113 MK, Башино Село	2176627	4174756	1	9
+Mezzo Street Cafe	Скопје	2141730	4199466	2	4
+Hurrem lounge & Caffe	Caffe Franck, Улица 113 14, Скопје	2143586	4199948		9
+Coffee Factory Cafe	Leninova 33, Скопје	2142350	4199924	2	9
+Café bar Morris	ul. Zivko Cingo 8a, Скопје	2141972	4200086		9
+Morris Caffe Bar	Zhivko Chingo 8a, Скопје	2141983	4200087		9
+Boulevard Caffe Bar	R1304 131, Виница	2251304	4188636		4
+Caffe Pizzeria Uno	7-mi Noemvri 72/1 local 4, Гевгелија	2249776	4114949	1	9
+Cafe Club Doors	7th of September 52, Кавадарци	2201366	4143397	2	9
+Cafe Restaurant Cosmopolit	11th October, Струмица	2263765	4144520	1	9
+Caffe Bar 2000	Bulevardi i Pavaresise, Sheshi i Pavaresise, Gjilan	2146868	4246225	2	9
+Half and Half Cafe	Bulevardi Nënë Tereza, Prishtinë	2116201	4266161	2	9
+Ambar Cafe & Lounge	10000 Idriz Gjilani, Prishtinë	2115316	4265226	2	9
+Lily's - Café & Restaurant	Dukagjini Center, Lakrishte, Rruga Xhevded Doda lokali 8, Prishtinë	2114718	4265383	1	9
+Mati Bakery Caffe	Rruga C) Nr: 234, Prishtinë	2118446	4264639	2	9
+Caffe Bar King	Miloša Obilića BB, Novi Grad	1638019	4504961	2	9
+Atrij Resto Caffe	Tromeđa, Čitluk	1766828	4320718	1	9
+Caffe Bar Astorija	Ulica Mate Bobana, Čapljina	1770017	4311332	2	9
+Room Caffe and Bar	RR. Lidhja e Prizrenit, 96, Istog	2049082	4277703	2	9
+Caffe Bar Globus	Telefon:0038761910038, Braće Fejića 49, Mostar	1781340	4334200	2	9
+Cafe Slasticarna Azzurro	Braće Fejića 19, Mostar	1781255	4334351	2	9
+Caffe Club Chicago	Kneza Višeslava ( TC Orca bb ), Mostar	1780424	4334945	2	9
+Caffe von Habsburg	Branilaca Sarajeva 13, Sarajevo	1841964	4385786	2	9
+Caffe Slasticarna Vijecnica	Brodac, Sarajevo	1843291	4385892	2	9
+Caffe Bar Pauk	b.b, Mijata Tomića, Tomislavgrad	1722648	4371818	2	9
+Caffe bar Central	Pere Bilića 54, Jablanica	1776131	4366039	2	9
+Caffe City Vitez	Kulina bana, Općina Vitez	1779244	4414906	2	9
+Caffe Bar Gazela	Ulica Sultan Ahmedova 77, Bugojno	1745024	4405285		9
+Caffe bar BAZA	Ulica Majke Jugovića 50, Banja Luka	1719944	4476157	2	9
+XOXO Caffe and Lounge	Dr. Vojislava Đede Kecmanovića 2c, Banja Luka	1721191	4476516	2	9
+Pop's Caffe Food	Žabljak bb, Tešanj	1800821	4467205	2	9
+Al Parco Caffe	Srpska 99, Banja Luka	1719765	4477039		9
+Caffe bar 10	24 Oktobar, Banja Luka	1719100	4477218	2	9
+Caffe Bar KRUG	Svetog Save 17, Teslić	1785712	4460645	2	9
+Caffe club merci	Hrvoje Vukčića Hrvatinića bb, Jajce	1726952	4433888	2	9
+Caffe restoran Hilton	Boraca Srpskih, Mrkonjić Grad	1708093	4441090	1	9
+Caffe Club Tabasco	Sumarija broj 1 Turbe, Općina Travnik	1758237	4424181		9
+Caffe Bar Spirit	Sarajevska 2, Zenica	1793547	4418849	2	9
+Caffe Bar Spirit	Sarajevska 2, Zenica	1790665	4419659	2	9
+Caffe Slasticarna Trend	Prof. Juraja Neidhardta 1, Zenica	1790622	4420678	2	9
+Caffe Club Orange	Shopping centar Dzananović, Kamberovića čikma bb, Zenica	1791227	4420338	2	9
+Cafe Restoran Author	Sarajevska bb, Zenica	1790451	4419924	1	9
+No Name Caffe Bar	Sarajevska, Gračanica	1830996	4470733	2	9
+Caffe Bar Film	111 Gračaničke brigade, Gračanica	1831105	4470720	2	9
+Caffe Pizzeria Kaskada	Cara Dušana, Lopare	1884276	4463247	1	9
+Caffe Club Avatar	Gradska bb, Gornji Vakuf	1758100	4393953		9
+Cafe de Paris Tuzla	Stupine B2, Tuzla	1869172	4453102	2	9
+Caffe Aria Club	Proleterskih brigada 39B, Tuzla	1860237	4456289	2	9
+Caffe Slasticarna Tamar	126. ilijaške brigade	1826705	4395808	2	9
+Monogram - Restaurant & caffe	Bulevar bb, Živinice	1865158	4445249	1	9
+Cafe and Restoran Ahar	Zmaja od Bosne 13, Sarajevo	1839711	4385522	1	9
+Amare cafe bar	Svetog Save 46, Bijeljina	1921226	4475662	2	9
+Cafe Bar Smokvica	Miloša Obilića, Bijeljina	1921361	4475963		9
+Caffe Bar Izlog	Bulevar Meše Selimovića 29, Sarajevo	1837369	4385012		9
+Caffe Bar Focus	Branislava Nušića 158c, Sarajevo	1834165	4383373	2	9
+Cafe Bar Friends	Svetog Save, Bratunac	1933166	4418480	2	9
+Caffe and Restaurant Perla	Dečanska 17, Istočno Novo Sarajevo	1836271	4381604	1	9
+Caffe Captain Morgan	Tržni centar Ljiljan, Cazin	1593971	4496538	2	9
+Caffe Slasticarna Gala	KOAZRSKA BB, Prijedor	1672096	4498246	2	9
+Caffe Pizzeria Aleksandria	7. oktobra, Brod	1800495	4514595	1	9
+Caffe grill Gualero	Banjalučki put 77, Gradiška	1730852	4505746	1	9
+Caffe Bar Rolex	M16, Gradiška	1731531	4498653		4
+Caffe bar Domino	Ibrahima Mržljaka 2, Velika Kladuša	1580150	4518989	2	9
+Caffe bar Domino	Ibrahima Mržljaka 2, Velika Kladuša	1580672	4518419	2	9
+Caffe Bar Best	Husein-kapetana Gradaščevića, Gradačac	1842147	4487862	2	9
+Caffe & poslastičarnica Merci	Ulica Branislava Nušića 32, Banja Luka	1881258	4487434	33	9
+Palma Cafe & Restaurant	Konačko brdo 27, Brčko	1880835	4487894	1	9
+caffe bar Trg	Trg mladih 1, Brčko	1880989	4487705	2	9
+Caffe Bar Lotos	Atifa Šapčanina 33, Odžak	1832349	4501414		9
+Resto Cafe Hotel Hemingway	Rruga Agaveve, Durrës	1948793	4130738	1	9
+Pier 82 Cafe & Restaurant	Ul, Kej Makedonija br. 82, Охрид	2080667	4110796	1	9
+Bon Bouquet Cafe & Lounge	Behije Dashi, No.37 Prishtinë XK	2116629	4265779	2	9
+Grk-Bard Caffe Poslasticarnica	Stari grad 150, Trebinje	1834725	4271011	33	9
+Royal Caffe and Lounge Bar	Mate Bobana, Čapljina	1770044	4311302		9
+My City Caffe and Restaurant	6 Novice Cerovića, Niksic	1894985	4277427	1	9
+VIVA Caffe Lounge Bar	Kralja Tomislava 1, Posušje	1732602	4347328	2	9
+FG Café, Bistro & Bar	Mula Mustafe Bašeskije 8, Sarajevo	1842436	4385945	2	9
+Caffe bar & pizzeria Best	Branilaca BiH bb, Ključ	1677082	4453301	2	9
+Caffe bar Gotiva Kakanj	Branilaca bb, Kakanj	1811419	4412519	2	9
+Azzaro Caffe & Hookah Bar	Branilaca grada bb, Olovo	1866966	4415608		9
+Caffe-Pizzeria Restaurant "Nansi"	Zagrebačka bb, Žepče	1803213	4442461	1	9
+Da Vinci Caffe Corner	bb, II Korpusa Armije, Tuzla	1868322	4453282	2	9
+Caffe and Lounge Bar Laganini	Patrijarha Pavla 1, Bijeljina	1921764	4475699	1	9
+Caffe Club Le Figaro	Malta bb, Sarajevo	1837791	4385225	2	9
+Caffe Restoran Saray Bosna	Butmirska cesta 21, Ilidža	1831119	4383081	1	9
+Divanhana Cafe & Restaurant Brčko	Kučukalića 2, Brčko	1880426	4487899	2	9
+Emporio Caffe All Day Bar	Marshal Tito 107, Богданци	2257743	4120361	2	9
+Fort Cafe - Samoilova Tvrdina Ohrid	Kuzman Kapidan 94A, Охрид	2079177	4111462	2	9
+Caffe Bar Times Square '92	TC Evropa, Skver bb, Gračanica	1830857	4470260	2	9
+Caffe & Lounge Bar Elti Brčko	Ulica Bosne Srebrene, Brčko	1881027	4487552	2	9
+Portal Cafe	Vasko Karanǵelevski, Битола	2131413	4102779	2	9
+Nero Caffe	Rr. Jakov Xoxa, Fier	1956396	4072911	2	9
+Square Cafe	Tsar Samoil Square, Ресен	2101285	4109042	2	9
+Kino cafe	Rruga Hafiz Ulqinaku, Ulcinj	1920696	4192937	2	9
+Caffe Napoli	Dvorski Trg, Cetinje	1892499	4238809		9
+Voli Caffe	Josipa Broza bb, Podgorica	1927168	4242894	2	9
+Cafe Barbarella	Pet Danica Walkway, Herceg Novi	1852848	4245332	2	9
+Caffe Excellence	Zanatsko poslovni centar, Budva	1883563	4228681	2	9
+Bermuda Cafe	2 Mediteranska, Budva	1883621	4227829	2	9
+West Caffe	Улица Беличица 45, Гостивар	2091365	4179755	2	9
+Binok Caffe	batinci, Студеничани	2147974	4191919	2	9
+GET Cafe	Улица Сава Ковачевиќ 57, Куманово	2144498	4197280	2	9
+Bass Cafe	Sava Kovachevikj 47И, Скопје	2144551	4197330	2	9
+Sultan Cafe	Тетово	2097530	4200771	2	3
+Pauza cafe	E1, Пере Тошев, Прилеп	2153888	4135088	2	9
+Leaf Cafe	Boulevard 8-mi Septemvri, Скопје	2140786	4201030	2	9
+Cafe Play	Скопје	2139246	4200388	2	3
+Cafe Rendezvous	Мајка Тереза Skopje 1000 MK, Скопје	2142245	4199148	2	9
+Cafe Concept	Franklin Ruzvelt 37, Скопје	2141274	4199947		9
+Star Cafe	Mitropolit Teodosij Gologanov 44, Скопје	2141874	4199472	2	9
+Sach Caffé	Robert Doll - Bulevardi Bill Klinton, Prishtinë	2115582	4265536	2	9
+Caffe Corsso	Dame Gruev 1000, Скопје	2142940	4199251	2	9
+VIP CAFFE	Улица Георги Попхристов 4, Скопје	2143341	4201618	2	9
+Cafe Donita	Hristijan Todorovski Karposh 77, Куманово	2171264	4213333	2	9
+Baron Caffe	Kralja Petra I Karađorđevića, Višegrad	1929149	4378256	2	9
+Vami Cafe	Ploshtad Sloboda, Штип	2219383	4173743	2	9
+Park Cafe	Bulevar Maršal Tito, Виница	2250869	4188565	2	9
+Park Cafe	7 Boška Buhe, Pljevlja	1935985	4335703	2	9
+Cafe Plaza	Plostad Ilinden Bb, Свети Николе	2194047	4186473		9
+Mondo Caffe	Talinoc i Muhaxherëve ,Ring Mall	2116695	4238403	2	9
+The Point Caffe	SH54, Tiranë	1985905	4134559	2	3
+Deluxe Cafe	Marshal Tito, Струга	2067662	4117777	2	9
+Caffe Mocca	Hilandarska 36, Istočno Novo Sarajevo	1836200	4381740	2	9
+Cuba Caffe	Dzona Kenedija bb, Mitrovicë Verior	2086582	4289844	2	9
+ginger caffe	XK, Zahir Pajaziri, Podujevë	2119151	4291011	2	9
+Caffe San Remo	Stjepana Radića 39, Mostar	1779826	4334664	2	9
+Benedict Caffe	Fra. Didaka Buntića 65, Široki Brijeg	1759947	4337911	2	9
+Cafe Plato	Vuka Karadžića, Pale	1857151	4381385	2	9
+Caffe Geppetto	Trg djece Sarajeva 1, Sarajevo	1841678	4385820	2	9
+Djul cafe	Tabaci 8, Sarajevo	1843264	4385873	2	9
+Caffe Divan	Sarači 77, Sarajevo	1842996	4385955	2	9
+Caffe Čardak	Baščaršija 32, Sarajevo	1843120	4385947	2	9
+Caffe Iceberg	Glasinacka 1, Sokolac	1879149	4393353	2	9
+Caffe Sudnica	Aleja Svetog Save 7, Banja Luka	1719791	4477409		9
+Caffe Positive	Cara Lazara 40, Opština Teslić	1787324	4459165	2	9
+Jazz Caffe	72270, Bosanska, Travnik	1765455	4422594	2	9
+Caffe Slajs	Kamberovica polje bb, Zenica	1791187	4420446	2	9
+CAFE Venezia	Trg Alije Izetbegovica, Zenica	1791220	4419843	2	9
+Caffe London	71000, Merhemića trg bb, Sarajevo	1840943	4386516	2	9
+caffe Duga	Zvornik	1911184	4449741	2	3
+Caffe Venezia	Grbavička 95A, Sarajevo	1839599	4385028	2	9
+Tezza Di Caffe	Ulica Džemala Bijedića 25f, Sarajevo	1836896	4384989	2	9
+Cafe Felinni	Trg Medjunarodnog Prijateljstva, Sarajevo	1834253	4384475	2	9
+Cafe Obala	Srpskih velikana, Prijedor	1670837	4497222		9
+Caffe Amaro	Bosne Srebrene 20, Brčko	1881023	4487529		9
+Ishulli Cafeteria and Bakery	Rruga Adria, Durrës	1945770	4131836		9
+Stela Caffe Restaurant	stela_caffe_restoran, Bar	1914293	4204959	1	9
+Caffe Poslasticarnica Montenegro	Nika Anđusa, Budva	1893801	4220650	33	9
+Caffe Pizzeria ''Atelje''	STARI AERODROM ,UL AERODROMSKA, Podgorica	1927671	4243467	2	9
+Koala Caffe bar	Ulica Studentska 41, Podgorica	1923530	4244137		9
+Cafe Pizzeria L'Angolo	13 13. Jula, Podgorica	1925536	4244585	2	9
+Cafe & Pasticeri Flo	Rruga G'juhadol 20-22, Shkodër	1951691	4206896	2	9
+Flash Cafe Club	Marshal Tito Demir Hisar MK, Демир Хисар	2120195	4122889	2	9
+Caffe Fiorino Budva	br.20 Stjepana Mitrova Ljubiše, Budva	1883784	4227811	2	9
+My Story Cafe	Булевар 3-ТА Македонска Бри 8, Скопје	2145685	4198112	2	9
+Café Li Art	Ankarska 23 lok.7, Скопје	2140949	4199722	2	9
+Cafe Bar Papillon	Antonie Grubishich 2, Скопје	2142119	4200047		9
+Cafe Mon Frere	Mutavdziska, Скопје	2143676	4200159	2	9
+Sultan Kejf Caffe	Boulevard Krste Petkov Misirkov, Скопје	2144027	4200281	2	9
+Routine Cafe Restaurant	Улица 2 4, Скопје	2143451	4201578		9
+El toro caffe	III-ta Makedonska Udarna Brigada 140, Куманово	2171161	4213308	2	9
+Plan B Caffe	Kocho Racin 21, Свети Николе	2193822	4186517	2	9
+Friends Bar and Cafe	Rruga E Dibrës 10, Tiranë	1982905	4133989		9
+Caffe Club Zi	caffe club zi, Вевчани	2059256	4124033	2	9
+Ti Amo Cafe	22nd October 69, Радовиш	2246125	4163834	2	9
+Cafe Bar Cinema	Ulica Kneza Lazara 6, Doboj	1808416	4473210	2	9
+Konak Cafe Patisserie	Fushë Kosovë, Rruga Hysni Xhakolli, Nr.2 Fushe Kosove XK	2110542	4264201	33	9
+Caffe Bar Enigma	Neretvanska, Neum	1761581	4292822	2	9
+Caffe Trattoria Toscana	Hrvatskih branitelja 68, Ljubuški	1754562	4319679	2	9
+Caffe bar Worker	Vukovarska 22, Ljubuški	1754424	4319783	2	9
+Café Bistro Berane	Berane	1987410	4284503	2	3
+Caffe Restoran Imperijal	Imperijal Shopping Centar, Bijelo Polje	1977165	4305270	2	9
+TIME OUT caffe	Dubrovačka bb, Mostar	1779825	4334908	2	9
+Caffe bar Galerija	Hrvoja Vukčića Hrvatinića b.b, Jajce	1727077	4433864	2	9
+Lira Caffe Bar	Bana Ivana Mažuranića, Posušje	1732557	4347482		9
+Mystic Caffe Club	Serdar Janka Vukotića, Pale	1857100	4381106		9
+Caffe Bar Barka	Gračac bb	1768582	4373080	2	9
+Caffe bar Kafić	Branilaca BiH bb, Ključ	1677531	4453308	2	9
+Cafe Pizzeria Luna	Prijedorska 50, Sanski Most	1665913	4476712	1	9
+Pop's Caffe Food	Kneza Lazara OPAL, Doboj	1807773	4472779	1	9
+My Place Cafe	Bosanska 33, Travnik	1765652	4422609	2	9
+Restoran Caffe DANI	Nova Bila bb, Travnik	1773719	4419048	2	9
+ADS Caffe i Restoran	311. lahke brigade, Kakanj	1810421	4412450	1	9
+Caffe Restoran Royal	Kamberovića čikma bb, Zenica	1791290	4420256	1	9
+Mocca Lounge Caffe	Kamberovic polje bb, Zenica	1791259	4420305	2	9
+Café Bar Element	Ulica Alije Izetbegovića 17, Živinice	1852553	4440598	2	9
+Caffe Slasticarna La Brasiliana	Crnovrška 13, Općina Maglaj	1802513	4450959	33	9
+Medenjak Caffe Bar	Kneza Miloša 36, Doboj	1808784	4472643	33	9
+Caffe bar 8	Gračanica	1824784	4470642		3
+Caffe Bar Pub	Armije BiH 26, Gračanica	1831059	4471001		9
+Caffe Bar Imperial	Alije Izetbegovića, Srebrenik	1849112	4470468	2	9
+Caffe bar Sara	Ismeta Mujezinovića 21, Tuzla	1869944	4453354	2	9
+Caffe Pizzeria M3	Splitska, Livno	1699899	4382373		9
+Caffe Bar Valentino	Gradska, Gornji Vakuf	1758094	4393966		9
+Caffe Allegro d.o.o. Tuzla	Mehmedalije Maka Dizdara C2, Tuzla	1868929	4453106	2	9
+Palacinkara Caffeteria Arhiva	Mehmedalije Maka Dizdara B2, Tuzla	1869153	4453101	2	9
+Cafe Bar Sloboda	Trg Stara tržnica & Solni trg, Tuzla	1867603	4453803		9
+Caffe Bar Metropola	Bosanski put 15, Ilijaš	1826461	4395807	33	9
+Caffe slastičarna Pacific	Josipa bana Jelačića, Općina Kiseljak	1808167	4394020	33	9
+Caffe Bar MIX	Jošanička 59, Vogošća	1834382	4390002	2	9
+Caffe Bar "WOG"	GORNJA JOŠANICA I 17, Vogošća	1834633	4390831	2	9
+Caffe Slasticarna Monte	PZC I sprat, Oslobođenja bb, Živinice	1865063	4445028	2	9
+Caffe Carpe Diem	Adema Buće 29, Sarajevo	1836472	4385531	2	9
+Caffe bar Amsterdam	Grbavička 4C, Sarajevo	1840193	4385216	2	9
+Caffe Restaurant Flamingo	Dušana Baranjina, Bijeljina	1920836	4475808	1	9
+Contigo Caffe Bar	Žrtava fašizma 1, Sarajevo	1836370	4384739	2	9
+Caffe Bar Parlament	Bulevar Meše Selimovića 19, Sarajevo	1837590	4385057	2	9
+Bridge Caffe and Restaurant	Zvornik	1912183	4440459	1	3
+Caffe bar Mond	Svetog Save 37, Brod	1799739	4514694	2	9
+Caffe restaurant "Baranda"	Banjalucki put bb, Nova Topola	1730791	4505179	2	9
+CAFFE BAR "32" Podgorica	Cetinjsko put bb, Podgorica	1920703	4241660	2	9
+Korzo Cafe / Корзо Кафе	Скопје	2136295	4200717	2	3
+Chill Out Cafe Bar	Улица Пиринска Македонија 1, Куманово	2172749	4213277	2	9
+caffe "DURADZIK" Stari Grad	Tabhana, Stari Grad, Mostar	1781446	4333774		9
+Old town caffe bar	Hamdije Kreševljakovića 61, Sarajevo	1842609	4385632	2	9
+Angelo Caffe & Lounge Bar	Ulica Vojvode Stepe Stepanovića 126, Banja Luka	1722391	4476822		9
+CheckPoint Caffe & Hookah Lounge	Braće Pobrić 28, Tešanj	1798757	4460794	2	9
+Caffe Restoran Teša - Tešanj	Kralja Tvrtka br1, Tešanj	1798712	4461290	1	9
+Madera Caffe & Wine bar	Ulica Svetog Save 4, Doboj	1808804	4473071		9
+Caffe Bar Festina Lente	Zlatnih Ljiljana 19, Hadžići	1820808	4382367	2	9
+Triple M Caffe and Hookah Bar	Naselje Bulevar, Dzemala Bijedica St bb, Ilidža	1832266	4384090		9

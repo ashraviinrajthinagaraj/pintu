@@ -1,0 +1,401 @@
+#2_100_5 2_102_5 2_102_6 5_812_25 5_812_24 5_813_25 5_813_24 4_407_12 4_407_13 4_406_13 3_202_6 3_203_7 3_202_7 2_102_2 2_101_2 2_99_6 2_101_4 2_116_5 2_103_1 2_116_6 2_100_3 2_102_3 2_113_4 2_103_3 2_100_6 2_117_4 2_104_1 2_100_4 2_103_4 2_115_5 2_118_5 2_102_1 2_103_5 2_115_4 2_114_4 2_117_5 2_118_4 2_103_2 2_101_5 2_101_6 2_110_1 2_102_4 2_113_3 2_111_2 2_111_1 2_112_2 2_109_1 2_116_4 2_117_6 2_119_5
+Restoran Kapitan	93, Lbh Chulia, George Town	10033863	541617	1	9
+Restoran Ismail	22 Jalan Tun Mohd Fuad, Kuala Lumpur	10162865	313983	1	9
+Restoran De Hunan	42, Jalan Puteri 2/4, Puchong	10161678	302161	1	9
+Restoran Jaring	Dataran Mentari, 11, Jalan PJS 8/13, Petaling Jaya	10161097	307819	1	9
+Restoran Sekinchan	1395, Jalan Young, Pelabuhan Klang	10142109	301253	1	9
+Restoran ZNI	25, Jalan 4/1a, Bandar Baru Bangi	10177876	295510	1	9
+Restoran LFF	Jalan Awan Hijau, Petaling	10167085	308040	1	9
+Restoran Sepetang	Faber Plaza, 54A, Jalan Desa Bakti, Old Klang Rd, Kuala Lumpur	10168330	310331	1	9
+Restoran Happy	4, Jalan Thambipillay, Off, Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168891	313282	1	9
+Restoran ZK	76, Jalan Kampung Attap, Bandar Kuala Lumpur	10169576	313730	1	9
+Restoran Daawat	22, Jln Tong Shin, Bandar Kuala Lumpur	10170663	314493	1	9
+Restoran San Jee	Jalan Seladang, 40, Lorong Yap Hin, Bandar Kuala Lumpur	10171535	313600	1	9
+Restoran D'Warisan	1 & 2, Lorong Jelutong 1/1, Kampung Bendang Perang	10042676	639989	1	9
+Restoran Hameediyah	2730, Jln Baru, Perai	10041206	537195	1	9
+Restoran Muthu	118, Jalan Trus, Johor Bahru	10376390	145811	1	9
+Restoran Idamans	36, Jalan Susur Idaman, Iskandar Puteri	10364030	147398	1	9
+MYO restobar	138 Robinson Road Oxley Tower Lobby 1,  19-01, Singapore	10384845	127886	1	9
+Restoran YX	Jln Precinct 5, Masai	10384493	147694	1	9
+Restoran B'Beteng	Pulau Wan Man, Losong Panglima P'erang, Kuala Nerus	10311678	532230	1	9
+Restoran Foong Yean	34, Jalan Tengah, Bayan Lepas	10028708	531930	1	9
+Restoran Padang Pasir	121, Jalan Padang Matsirat, Kuah	9984575	632465	1	9
+Restoran Perlama Seafood	6, Jalan Tangki, Pelabuhan Klang	10139960	299034	1	9
+Restoran Tian Lee	235, Jalan Kastam, Pelabuhan Klang	10140271	300597	1	9
+Restoran Thaqwa Classic	1, Jalan Balakong Jaya 6, Seri Kembangan	10173746	300517	1	9
+Restoran Thaqwa Classic	No.1, Jalan Seri Putra 1/2, Bangi	10179166	288521	1	9
+Restoran Thaqwa Classic	No.2, Jalan Danan Lumayan 1, Off, Jln Tasik Permaisuri 1, Kuala Lumpur	10171432	310082	1	9
+Restoran Patin Place	31, Jalan BPU 5, 14 Miles, Jln Puchong	10162138	299226	1	9
+Restoran Siow Tiow	58, Lorong Gopeng, Kapar	10144648	305094	1	9
+Restoran Gold Chilli	5, Jalan SS 15/8b, Subang Jaya	10158680	307445	1	9
+Restoran Kar Hiong	29, Jalan SS 18/1b, Subang Jaya	10158481	307274	1	9
+Restoran Happy Family	12-1, Jalan Setia Prima L U13/L, Shah Alam	10144473	309803	1	9
+Restoran Ah Koong	47, Jln USJ 9/5P, Subang Jaya	10158760	304711	1	9
+Restoran Uncle Seng	68, Jalan SS 15/4b, Subang Jaya	10158869	307644	1	9
+Restoran S.K Lim	32, Jalan SS 14/2, Subang Jaya	10159104	307272	1	9
+Restoran Hup Soon	No. 10, Jalan SS 3/29, Petaling Jaya	10161113	309535	1	9
+Restoran Jamal Mohamed	No. 24, Jalan SS 5a/9, Petaling Jaya	10160548	309530	1	9
+Restoran Seng Loong	2523 & 2524, Jalan SJ 2/1, Rantau	10197340	268161		9
+Restoran Nyonya Makko	123, Jln Merdeka, Melaka	10225449	218883	1	9
+Restoran Mega Ceria	No 9, Jalan MJ9, Petaling Jaya	10164039	308230	1	9
+Restoran Hui Ji	28, Jalan Seenivasagam, Ipoh	10108700	459887	1	9
+Restoran Klasik Hijau	Jalan Awan Hijau, Petaling	10167085	308057	1	9
+Restoran Jia Wei	12-16, Jalan Selesa, Petaling	10168137	308424	1	9
+Restoran Periuk Belanga	B-G, 09, Jalan SS 6/20, Petaling Jaya	10159966	310228	1	9
+Restoran Choon Kian	273, Jln Berjaya 8, Kajang	10177860	298273	1	9
+Restoran Leh Pak	No 2, Jalan Yam Tuan, Seremban	10193961	272899	1	9
+Restoran AJ Maju	26, Jalan Damai Perdana 1/8a, Cheras	10173954	304668	1	9
+Restoran Han Kee	46, Jalan Sultan, Bandar Kuala Lumpur	10169859	314313	1	9
+Restoran Al Mashoor	49, Jalan Damai Niaga, Cheras (Kuala Lumpur)	10173631	307455	1	9
+Restoran Kam Fatt	No. 37, Jalan Tengkat Tong Shin, Off Bukit Bintang, Bandar Kuala Lumpur	10170695	314541	1	9
+Restoran Sai Woo	55, Jln Alor, Bandar Kuala Lumpur	10170896	314581	1	9
+Restoran Peng Kee	17, Lorong Tampoi 8, Bukit Mertajam	10047379	534911	1	9
+Restoran Hadramawt Palace	251 Jalan Bukit Bintang, Bandar Kuala Lumpur	10172148	314769	1	9
+Pinwheel Resto Cafe	461, Lbh Chulia, George Town	10033379	541944	2	9
+Restoran Yung Kee	16-17, Jalan Maharajalela, Taiping	10074440	485027	1	9
+Restoran Lembah Bernam	Jalan Tali Air 9, Sekinchan	10111655	357322	1	9
+Restoran Mimpi Muor	26-1 Jalan PJU 7/16A, Petaling Jaya	10160259	315970	1	9
+Restoran Tok Bilal	24-1, Jalan Nova K U5/K, Shah Alam	10154598	317714	1	9
+Restoran Quan Jiaa	46, Jalan Bj2, Rawang	10155621	330926	1	9
+Khan Jee Restoran	Khan Jee Restoran, 12-G, Jln Sultan Azlan Shah, Bandar Kuala Lumpur	10169743	316792	1	9
+Restoran Lam Chye	No 31, 33, Jalan SG 1/9, Batu Caves	10169792	323852	1	9
+Restoran Teochew & Hakka	363-1, Jln Ampang	10174657	315868	1	9
+Restoran Terra Pong	Lot 679, Hulu Langat	10185042	316767	1	9
+Restoran Wonderland Valley	lot 9253, Bentong	10183060	335457	1	9
+Restoran Sam Poh	17, Persiaran Bandar Baru Tambun 16, Ipoh	10113644	462088	1	9
+Restoran Lian Bee	32 Jalan Prima Setapak 1, off, Jalan Genting Kelang	10171309	319780	1	9
+Restoran Spoon Steakhouse	32, Jalan 1/27F, Pusat Bandar, Setapak	10174575	319837	1	9
+Kak Zah Restoran	No. 1 Bangunan MDGM, Gua Musang	10196643	488454	1	9
+Restoran Sze Hwa	2 & 3, Jalan Seruling 1, Kulai	10358695	166823	1	9
+Restoran Ya Wang	44, Jalan Segget, Johor Bahru	10376437	145853	1	9
+Restoran Chiam Hua	2, Jalan Keris 2, Johor Bahru	10376791	148991	1	9
+Restoran Ah Huang	92, Jalan Tanjong 2, Ulu Tiram	10380995	155980	1	9
+Restoran Baba Ang	307A Jalan Parameswara, Melaka	10226178	218855	1	9
+Restoran Pei Zing	655-660 G & A, Melaka	10225684	218538	1	4
+肥李海鲜酒家 Restoran Lee	30 Jalan Seri Rama 3, Ayer Keroh	10228864	225036	1	9
+Restoran Chia Jia	Jalan Malim Jaya 2/2, Batu Berendam	10223962	224187	1	9
+Restoran Sri Lemal	Jpn, Lot 830,Hadapan, Jalan Lemal, Pasir Mas	10214122	603394	1	9
+Restorant Hin Thoy	1-2, Jln Said, Pagoh	10271268	217264	1	9
+Restoran Mee Warisan	500, D1, Jln Sultanah Zainab, Kota Bharu	10223593	612702	1	9
+Restoran Ratu Patin	lot 49 ( Tingkat Bawah ) & lot 49A ( Tingkat Atas Construction Town, Kuantan	10332915	381838	1	9
+KK Beaufort Restoran	Ground Floor , Lot 7 , No 5-0 , Kolam Plaza , Luyang, Kota Kinabalu	11609290	595029	1	9
+Restoran Pak Ali	Jalan Dataran BU 3, Sandakan	11805219	586204	1	9
+Restoran Penang Asam House	Summit, LG 31 & 32, Subang Jaya	10159353	306025	1	9
+Restoran Lim Mee Yoke	14, Jalan SS 2/10, Petaling Jaya	10161660	311533	1	9
+Restoran Tiong Hokkien Mee	Ground Floor, 89, Jalan SS 21/37, Petaling Jaya	10162373	313466	1	9
+Restoran Lorong Seratus Tahun	56 Jalan SS 2/66, Petaling Jaya	10162081	311992	1	9
+公公的客家面馆 • Restoran Hakka Noodles	7G , Jalan Dataran Cheras 1, Dataran Perniagaan Cheras Balakong	10176265	303446	1	9
+Restoran Satay Putera Kajang	26 & 27, Jalan Mendaling, Kajang	10178644	299261	1	9
+Restoran Sup Urat Ketin	80, Jalan 7/7a, Bandar Baru Bangi	10177367	297117	1	9
+Restoran YY Fishball Noodles	PA-S-37, Pearl Avenue Shop, Jalan Pasir Emas, Kajang	10178033	298611	1	9
+Restoran Char Siew Yoong	23, Jalan Pudu Ulu, Bandar Kuala Lumpur	10172986	312063	1	9
+Restoran Hau Kee Seafood	18 Jalan Kaskas 2, Kuala Lumpur	10174137	309990	1	9
+Restoran Tajudin Nasi Beriani	8, Jalan Hang Kasturi, Bandar Kuala Lumpur	10169592	314637	1	9
+Restoran Fei Por 肥婆鸡	211, Jln Pudu, Bandar Kuala Lumpur	10170989	313797	1	9
+Expressoul Restobar @ Sunway Velocity	VO3-01-02, 03, Nanjing Street Sunway Velocity, Lingkaran SV, Bandar Kuala Lumpur	10172361	312922		9
+Restoran Chuan Mei Zi	VO5-01-08, 1st Floor, Signature 1, Lingkaran Sunway Velocity, Bandar Kuala Lumpur	10172219	312948	1	9
+Restoran Thai Pee Nong	m5a, 4, Jalan Pandan Indah 4/1a	10175333	313022	1	9
+Restoran BBQ Kong Meng	11, Lorong Bunga Melati 2a, Ampang	10174370	312850	1	9
+Restoran Chop Soon Lee	34, Jln Besar, Sungai Jawi	10049607	522350	1	9
+Restoran Adam Haji Razali	80, Jalan Kempas 1/5, Kulim	10053106	535461	1	9
+Restoran Nelayan Ah Chong	Apartment Pantai Bersih, Jalan Pantai Bersih, Butterworth	10037857	544135	1	9
+Restoran Sun Fei Kee	17, Hala Datuk 5, Ipoh	10107823	458921		9
+Restoran Nasi Arab Sofwah	12 Taman Setia Harmoni, Batu 4, Jalan Jeniang, Gurun	10052368	581777	1	9
+Restoran Chai Por Hu	238A Medan Putra Seberang, Jln Tunku Abdul Rahman Putra, Alor Setar	10035485	612594	1	9
+Restoran Dai Sam Yum	459, Jln Sultan Azlan Shah, Bandar Kuala Lumpur	10168297	318049	1	9
+Restoran Suria Nasi Arab	No. 388 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169811	316308	1	9
+Restoran D' Lala Seafood	154, Jalan Raja Abdullah, Bandar Kuala Lumpur	10170280	316621	1	9
+Restoran 3 Rasa Bistro	Jln Dataran Larkin 2, Johor Bahru	10374169	149692	1	9
+Restoran Asam Pedas & BBQ	93 & 94, Jalan Pendidikan 5, Skudai	10362834	154605	1	9
+Restoran Kassim Beriani House	1, Jalan Dedap 19, Johor Bahru	10380223	154151	1	9
+東昇園海鮮家 Restoran Tong Sheng	377 & 378, Jalan Melaka Raya 6	10225360	218652	1	9
+福州五湖餐馆 Restoran Or Hwu	214, Jalan Besar, Yong Peng	10306673	201104	1	9
+Restoran Talib Cendol ABC	73, 87, Mentakab	10235123	348436	1	4
+Restoran Bunga & Tembok Melaka	No 53, Jalan KP 1, Krubong	10224944	232925	1	9
+Restoran Keng Wan Hing	80, Jalan Gaya, Kota Kinabalu	11607742	598454	2	9
+Restoran Number One Claypot Rice	55, Jalan Lang, Kapar	10146307	305814	1	9
+Restoran Jin Xuan Hong Kong	19, Jalan Pasar 1/21, Petaling Jaya	10164629	308568	1	9
+Restoran Damansara Uptown Hokkien Mee	37, Jalan Kenari 17C, Bandar Puchong Jaya	10162333	304672	1	9
+Restoran Yau Tak Teng - 有得顶海鲜菜馆	1 Jalan SS 20/11, Petaling Jaya	10162571	313463	1	9
+Restoran Sate Kajang Haji Samuri	7G, Jalan Melati Utama 4, Setapak	10172957	322443	1	9
+Restoran Sin Tai Chew 新大洲茶餐室	45, Jalan Dato Sheikh Ahmad, Seremban	10193814	272381	2	9
+Restoran Meng Kee Grill Fish	39, Jln Alor, Bandar Kuala Lumpur	10170865	314555	1	9
+Restoran Chong Ko Hakka Noodle	No. 11G, Jalan Perubatan 2, Pandan Indah	10175138	312872	1	9
+福记海鲜楼 Restoran Pangkor Fock Kee	Sg. Pinang Kecil, Lumut	10057450	422740	1	9
+Restoran Sin Hai Ting Seafood	24, Jln Kurau, Perai	10039266	538381	1	9
+Restoran Nasi Berlauk Kak Za	2371, Jalan Sembilang 2, Lumut	10065761	419928	1	9
+Restoran Pepper and Spice Teluk Intan	216, Jalan Intan 8, Teluk Intan	10102109	401743	1	9
+Restoran Eden Dim Sum City	Jalan 9/62a, Batu	10163210	319383	1	9
+Restoran Ulu Yam Mee House	37, Jalan Ambong 3, Batu	10164558	320978	1	9
+Restoran Nasi Kandar Pelita - KLCC	113, Jln Ampang, Bandar Kuala Lumpur	10170828	315805	1	9
+Restoran Puyuk Besar (Nasi Kerabu)	6, Jalan Setia Tropika 1/29, Johor Bahru	10371056	154367	1	9
+德發肉骨茶 Restoran Teck Fatt/Teck Huat	6, Jalan Tiara 4, Kapar	10146310	306386	1	9
+Restoran Super Kitchen Chilli Pan Mee	16-1 (GF, Jalan PJU 5/4, Petaling Jaya	10159496	315223	1	9
+Restoran Yang Kee • OUG • 营记大埔面家 • 牛肉面	52, Jalan Hujan Rahmat 2, Petaling	10167276	307274	1	9
+Restoran Eight Treasure 八宝 • Hakka Food	20, Jalan Waras 1, Cheras (Kuala Lumpur)	10173742	308271	1	9
+Restoran Home Town Yong Tow Foo	47, Jln Memanda 9, Ampang	10175118	315931	1	9
+Restoran Khaleel	No 3G, Lorong Sungai Emas, Batu Feringgi	10025314	547495	1	9
+Restoran Yosenabe	15-G Medan Kampung Relau, 12A, Persiaran Bayan, Bayan Lepas	10029504	533278	1	9
+Restoran RT	21, Jalan Pandak Mayah 3, Kuah	9985098	632219	1	9
+Restoran Bismillah	21, Jalan Sultan Yahya Petra, Bandar Kuala Lumpur	10171705	317111	1	9
+Restoran Barjana	23 Jalan Morib 28/6, Shah Alam	10156777	300621	1	9
+Restoran Benasir	Jalan Indah 3/2, Puchong	10160409	301244	1	9
+Restoran Hazim	63, Jalan Putra Perdana 1/2, Puchong	10161931	294886	1	9
+Restoran Danok	VG-2, Pusat Komersial, Jalan Plumbum V 7/V, Shah Alam	10148860	306663	1	9
+Restoran Ummi	Lot GF-01 & GF-07, Pertama Kompleks, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169475	315748	1	9
+Restoran San Sin	Persiaran Sultan Ibrahim, Kapar	10145040	304878	1	9
+Restoran Andaman	5 Jalan Pelabur B 23/B, Shah Alam	10152647	304466	3	9
+Restoran Darussalam	1 Jalan SS 15/8B, Subang Jaya	10158678	307432	1	9
+Restoran Akasia	1, Jalan Tiara, Subang Jaya	10156856	304520	1	9
+Restoran Malik	U8, 51-G, Komersial Radia, Persiaran Arked, Seksyen, Shah Alam	10153716	310208	1	9
+Restoran Sidah	No. 2 & 4, Jalan Zirkon F7/F, Seksyen 7, Shah Alam	10149695	307712	1	9
+Restoran Azira	5, Jalan Ceongsam 10/11, Shah Alam	10152505	308110	1	9
+Restoran Jasima	102, Jalan Burhanuddin Helmi, Kuala Lumpur	10162180	315266	1	9
+Restoran 668	22, Jalan Puteri 2/4, Puchong	10161596	302175	1	9
+Restoran Murni	No. 12 Jalan PJS 8/13, Dataran Mentari, Petaling Jaya, Puchong	10161102	307865	1	9
+Restoran 2323	1, Hala Pinji 1, Ipoh	10108243	457816	1	9
+Restoran Mohideen	Lot 10, Block C, Sinsuran Complex, Lorong Sinsuran 1, Kota Kinabalu	11607282	598098	2	9
+Restoran 88	317, Jalan 12, Kajang	10177435	298728	1	9
+Restoran Malabar	Jln Perdana Jaya, Tawau	11792091	425231	1	9
+Restoran 998	1, Jalan Sungai Burung W 32/W, Shah Alam	10152810	300090	1	9
+Restoran Maulana	No. 147, Jln Aminuddin Baki, Kuala Lumpur	10162196	315326	1	9
+Restoran Yusuff	1, Jalan 21/17, Petaling Jaya	10162285	310938		9
+Restoran Gafan	40, Jalan Cerdas, Cheras (Kuala Lumpur)	10173813	308147	1	9
+Restoran Juriah	24, Jalan Bpp 8/3, Seri Kembangan	10166553	298640	1	9
+Restoran Rejab	No3, jalan belangkas, off, Jalan Kampung Pandan, Ampang	10173170	314420	1	9
+Restoran Rishadh	9, Jalan BK 4/2a, Puchong	10164111	304341	1	9
+Restoran Sebulek	No. P1, Persiaran Multimedia, Cyberjaya	10166265	292342	1	9
+Restoran La Rizz	19, Jalan 12/1, Bandar Baru Bangi	10175044	294204	1	9
+Restoran Ayza's	No. 1, Jalan Jelok 6, Kajang	10179440	299120	1	9
+Restoran Ayzas	1, Jalan Samudera Utara 11, Batu Caves	10169522	323324	1	9
+Restoran Tropikiri	2, Jalan Bm 1/2, Taman Bukit Mayang Emas, Petaling Jaya	10159594	312529	1	9
+Restoran Temolek	Perdagangan Warisan Sutera, 2, Jalan Warisan Sutera 1, Dengkil	10169253	282346	1	9
+Restoran Azura	14, Jalan 3/69, Bandar Baru Bangi	10177531	293839	1	9
+Restoran Raudhah	Seremban	10194715	271749	1	4
+Restoran Gaban	32, Jln Zaaba, Seremban	10194864	271537	1	9
+Restoran BENOME	7G, Persiaran Seri Putra 1, Bangi	10178978	288591	1	9
+Restoran Queenny	16G, Jalan Tps 1/4, Semenyih	10185700	292981	1	9
+Restoran 52	52, Jalan Sungai Lalang, Semenyih	10184611	295403	1	9
+Restoran Mariah	37, Jalan Medan 10, Petaling Jaya	10163519	307429	1	9
+Restoran Sederhana	21-G, Daju 5 Darul Ihsan, Jalan Barat, Petaling Jaya	10164022	310175	1	9
+Restoran Sederhana	50100, 383-385, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169790	316213	1	9
+Restoran Friendship	36, Jalan Kuchai Maju 8, Petaling	10168788	309000	1	9
+Lavaa Restobar	No.25, Ground Floor, Jalan 17/56, Petaling Jaya	10163815	312657	1	9
+Restoran 9888	113 Jalan Cerapu, Bandar Kuala Lumpur	10172919	311958	1	9
+Restoran Doraemon	2 Jalan 9/144A, Cheras (Kuala Lumpur)	10174876	306965	1	9
+Restoran K.F.L	52, Jalan Emas 5, Cheras	10176528	307753	1	9
+Restoran KTL	No. 36, Jalan Manis, Taman Segar, Cheras, Kuala Lumpur	10174319	308831	1	9
+Restoran Puteri	12, Jalan Datuk Sulaiman, Kuala Lumpur	10162990	314090	1	9
+Restoran Muar	No. 6G, Tengkat Tong Shin, Bandar Kuala Lumpur	10170686	314556	1	9
+Restoran Queen's	No. 96, Jalan Peel, Pudu, Bandar Kuala Lumpur	10172295	313092	1	9
+Restoran Rasik	50-2g, Jalan Pandan 3/8, Ampang	10173916	313238	1	9
+Restoran Hameedia	No. 11 & 15, Jalan 3/76d, Ampang	10173719	314739	1	9
+Restoran San How	5, Jln Besar, Sungai Jawi	10048434	524234	1	9
+Restoran Era	Kota Kinabalu	11605601	595366	1	4
+Restoran Berjaya	30, Jalan Telawi, Kuala Lumpur	10167056	313140	1	9
+Restoran 2928	G-8, Jalan Terbilang, Butterworth	10038257	544185	1	9
+Restoran Basha	jalan sabak bernam,simpang empat, Hutan Melintang	10094072	389483	1	9
+Restoran Satellite	103, Jalan Gasing, Petaling Jaya	10165351	310679	1	9
+Restoran Haslam	Jalan Pahang, Bandar Kuala Lumpur	10169923	317648	1	9
+Restoran Kosiswa	21, Jalan Laxamana, Ipoh	10108088	459520	1	9
+Restoran Dagang	27, Lorong 7-a, Sungai Petani	10050552	564921	1	9
+Restoran Lembaran	22A & 22, Jalan Bertam, Kepala Batas	10043522	551301	1	9
+Restoran 8888	22A, Jalan PJU 8/5c, Petaling Jaya	10160668	316466		9
+Restoran D'Tomyam	No. 19-1, Jalan Pju 8/5, Damansara Perdana, Petaling Jaya	10160661	316707	1	9
+Restoran Sepakat	Batang Kali	10165478	346222	1	4
+Restoran Woh	1G, Jalan Cempaka SD 12/2, Petaling Jaya	10160595	319305	1	9
+Restoran Kasturi	15G, Jalan Kenanga SD 9/4, Petaling Jaya	10161208	319178	1	9
+Restoran Highlands	43, Jalan Burung Jentayu, Batu	10163223	319992		9
+Restoran Makmur	18, Jalan 8/38a, Batu	10165124	318650	1	9
+Restoran Firdouse	32, Jalan 1/42, Off, Jln Kuching, Batu	10166881	319679	1	9
+Restoran San Cia	7, Lorong Zaaba, Tanjung Malim	10151936	367931	1	9
+Restoran Ali	1, Jalan Rawang Putra 7	10158225	332332	1	9
+Restoran JKF	16, Jalan Bersatu 8, Rawang	10158263	330968	1	9
+Restoran Odin	Jalan E 3/12, Kepong	10162212	321910	1	9
+Restoran Minmax	Lot 2.1, Level 2, at Darby Park Hotel, Jln Binjai, Bandar Kuala Lumpur	10171861	315796	1	9
+Restoran Zatimanis	4, Jalan 4a/27a, Setapak	10173486	320702	1	9
+Restoran Mannusalwa	No.2 Jalan 5/4c Desa melawati, Setapak	10173919	321845	1	9
+Restoran Rasyid	Lot 66, Ampang Point, Jln Memanda 9	10175243	315844	1	9
+Restoran Baixian	42, Jalan Bandar 1, Melawati	10175103	320908	1	9
+Restoran Diva	26, Jalan 11/55c, Setapak	10174167	318572	1	9
+Restoran Samy	60, Jln Besar, Chemor	10112137	471978	1	9
+Restoran Patatimo	D'Wangsa, 11, Jalan Wangsa Delima 10, Setapak	10174107	319694	1	9
+Restoran Hainam	75 & 77, Jalan Mustapha Al-Bakri, Ipoh	10108620	459479	1	9
+Restoran Likarli	31350, Jalan Lapangan Siber 10, Ipoh	10110911	454219	1	9
+Restoran Peking	13, Jalan Kenanga 29/1, Kulai	10362025	164092	1	9
+Restoran Sayed	Jalan Molek 3/1, Taman Molek, Johor Bahru	10378716	152220	3	9
+Restoran Ameer	1, Jalan Utama 43, Skudai	10363823	152021	1	9
+Restoran Lobstam	34, Jalan Nusaria 11/4, Iskandar Puteri	10358343	145878	1	9
+Restoran Zaara	14, Jln Nusaria 11, Iskandar Puteri	10358362	145995	1	9
+Restoran OMJ	49, Jalan Impian Emas 5/5, Taman Impian Emas, Skudai	10368608	154157	1	9
+Restoran Ayub	156, Jalan Sri Pelangi, Johor Bahru	10377463	147927	1	9
+Restoran Najmah	9, Jalan Bakti 1, Skudai	10363140	152694	1	9
+Restoran Sulam	51, Jalan Sulam, Johor Bahru	10376675	149358	1	9
+Restoran SS9	Ptd 76831, Jalan Kuning, Johor Bahru	10376600	147885	1	9
+Restoran Tyson	59 & 61, Jalan Tanjong 2, Ulu Tiram	10380932	156076	1	9
+Restoran Rakyat	Blok D, Kedai Sedco, Jln Melati, Kudat	11685125	687946	1	9
+Restoran Nilla Sdn. Bhd.	Jalan Ungku Puan, Johor Bahru	10376401	145895	1	9
+Restoran Rawa	36, Jalan Kuning, Johor Bahru	10377514	148300	1	9
+Restoran Zuraimi	7 Jalan Sejambak 14, Pasir Gudang	10389610	147821	1	9
+Restoran Elly	92, Jln Intan 12, Pasir Gudang	10392291	150893	1	9
+Restoran Rafa	No 2337, jalan besar, Kelemak	10220907	238371	1	9
+Restoran Taufik	Lor Pusat Dagangan Putatan 2	11604817	589579	1	9
+Restoran Taufik	Lot 10 Block 1, Jalan Tuaran, Kota Kinabalu	11613679	599240	1	9
+Restoran Bakawali	no 32, jalan niaga enggang 1, taman enggang,\n76100 durian tunggal	10226464	228625	1	9
+Restoran Davood	B1, B3 GROUND FLOOR, Jalan Sehala, Kuantan	10332523	380466	1	9
+Restoran MS Azi	Pt 93 tingkat bawah perkedaian pmint jalan kuala berang bukit payong, Bukit Payung	10310347	523242	1	9
+Restoran Basir	E-325, Kubang Parit	10310944	530797	1	4
+Restoran Dbaung	Jalan Tengku Mizan, Kuala Nerus	10310334	533963	1	9
+Restoran Natam	B-16, Pusat Komersial, Jalan Semambu, Kuantan	10333554	384947	1	9
+Restoran Srikandi	lot 13A, papar plaza, Jalan Papar Spur	11593581	572632	1	9
+Mirza Restoran	Lot 13, Plaza Permai, Blok B, Lor Plaza Permai 3, Kota Kinabalu	11612677	603406	1	9
+MOGINUM Restobar	118, Jalan Gaya, Kota Kinabalu	11607648	598304	1	9
+Restoran Jeti	138, Jalan Gaya, Kota Kinabalu	11607608	598212	1	9
+Restoran Gaya	2371, Lorong Gaya, Tawau	11789536	426016	1	9
+Restoran Dovist	MDLD3811 Lot 11, Lahad Datu	11832569	502864	1	9
+Restoran Mee Sidek	219, Jalan Gertak Sanggul, Bayan Lepas	10022958	528772	1	9
+Restoran Anjung Seri	Jln Merang	10296641	551634	1	9
+Yean Yean Restoran	No. 93, Jalan Lembah Permai, Tanjong Bungah	10028217	545870	1	9
+Restoran Ee Tong	52 Lorong Zoo 6, Air Hitam	10028402	540247	1	9
+Restoran Mak Long	320C, Jalan Mahkamah, Bayan Lepas	10026425	529730	1	9
+Restoran Kapitan • Queesnsbay	89 G, Persiaran Bayan Indah, Bayan Lepas	10030740	533394	1	9
+Restoran Selera Kampung	Jalan Padang Matsirat, Bohor	9974294	634844	1	9
+Restoran Selera Akmal	5 Jalan Lapangan Terbang, Mukim, Padang Matsirat	9973141	634909	1	9
+Restoran Siti Fatimah	Batu 5 1/4, Jalan Kampung Tok Senik, Kampung Mata Air Mukim, Ulu Melaka	9978266	632721	1	9
+Restoran warisan ibu	Jalan Tawau Lama	11789554	424414	1	9
+Restoran Sri Pauh	211, Jln Pauh Tmn Muda Asas, Kurong Anai	10030029	643567	1	9
+Restoran Rahmat Tan	2, Jalan Depoh, Pelabuhan Klang	10139558	299885	1	9
+Restoran Anwar Maju	2, Jalan Putra Mahkota 7/6a, Subang Jaya	10157423	299520	1	9
+Restoran Kawanku Tomyam	puchong utama	10161678	299194	1	9
+Restoran Lan Je	No. 25-1, Jalan U13/S, Shah Alam	10144738	310646	1	9
+Restoran Lan Je	186, Jalan Raja Uda, Butterworth	10038157	542144	1	9
+Restoran Hiing Fatt	2, Jalan Bpu 4, Puchong	10162064	299318	1	9
+Restoran Tuan Faridah	No. 61, Jalan BP 6/7, Puchong	10162422	298573	1	9
+Restoran Chef Gemok	48, Jalan BP 6/9, Puchong	10162189	298504	1	9
+Restoran Ayam Kampung	G22, Jalan PJU 8/3, Petaling Jaya	10160769	316481	1	9
+Restoran Weng Heong	2014, Jalan Tok Ungku, Rasah	10194537	269495	1	9
+Restoran Huat Kee	5, Lintang Gelugor, Kapar	10145199	304999	1	9
+Restoran Boston Baru	1E & 1F Jalan Kapar, Klang	10144829	305041	1	9
+Restoran Links 龍肉骨茶	No.8, Jalan Tangkak 1/ KU1, Kawasan 18, 41400, Klang	10144230	305130	1	9
+Restoran Papa Tomyam	Lot 6207, Batu 1 1/4, Jalan Kota Raja, Klang	10145638	303016	1	9
+Restoran Al-Fateh	Jalan Setia Jaya 1, Batu Pahat	10294623	186570	1	9
+Restoran Mr Mamak	37-0-0, Lorong Batu Nilam 10A, Klang	10143520	300649	1	9
+Restoran Temerloh Catering	2 Jalan Pahat J15/J, Shah Alam	10152477	306512	1	9
+Restoran Nasi Vanggey	9 Jalan Rampai Niaga 5, Setapak	10172811	319918	1	9
+Restoran Khulafa Signature	G-14, 1-1, plaza Azalea, persiaran bandaraya, Shah Alam	10152268	307237	1	9
+Restoran Anak and Lesung	No 80, Jalan Pelabur A 23/a, Seksyen 23, Shah Alam	10152740	304691	1	9
+Restoran Hock Hin	46 Jalan SS 19/6, Subang Jaya	10157758	306519	1	9
+Restoran Hathija Maju	3, Jalan SS 7/10, Petaling Jaya	10160220	309283	1	9
+Restoran Vest Inn	1, Jalan USJ 16/2g, Subang Jaya	10157693	303220	1	9
+Restoran Sri Rahayu	Jalan Balau 2, Kapar	10144063	312471	1	9
+Restoran Lesung Batu	No 14G, Jalan Elektron U16/N, Denai Alam, Shah Alam	10151466	315292	1	9
+Restoran Fullhouse Seafood	Lot 4030 Jalan Satu D, KG Baru Subang (Utara, Shah Alam	10153288	314216	1	9
+Restoran Bintang Bistro	2 Jalan BPP 8/3, Seri Kembangan	10166473	298642	1	9
+Restoran New Generation	MY Selangor Shah Alam Setia Alam, Persiaran Setia Prima	10144499	309879	1	9
+Restoran Good Taste	2, Lorong Batu Nilam 3b, Klang	10143462	300963	1	9
+Restoran Aroma Hijrah	No 10, 12, Jalan Opera U2/H, Shah Alam	10155711	310401	1	9
+Restoran Thaqwa Corner	49, Jln Adenium 2G/7, Bukit Beruntung	10155659	341739	1	9
+Restoran Le Kwang	1, Jalan USJ 2/2c, Subang Jaya	10159044	305715	1	9
+Restoran Xin Chin San	14 Jalan SS 14/1, Subang Jaya	10158836	307281	1	9
+Restoran Kar Heong	60, Jalan SS 14/2, Subang Jaya	10159013	307276	1	9
+Restoran Big Family	Corner shop at Jalan TSB 10/A, Petaling Jaya	10156963	316651	1	9
+Restoran Anggrek Kuring	30-1, Jalan Puteri 1/4, Puchong	10161675	302682	1	9
+Restoran Kok Siong	47, Jalan Bandar 16, Puchong	10161620	303607	1	9
+Restoran Ma Bo	65 Jalan Bandar 1, Puchong	10161710	303401	1	9
+Restoran Lai Kong	11, Jalan PJS 8/7, Petaling Jaya	10161044	307529	1	9
+Restoran Twelve Road	519, Jalan SS 9a/12, Petaling Jaya	10161541	308961	1	9
+Restoran Jin Xuan	7, Jalan Kenari 8, Puchong	10162295	304760	1	9
+Restoran 8 Road	Jalan Kenari 8, Puchong	10162263	304680	1	9
+The Gdenz Resto Ba	31, Jalan Batu Nilam 4, Klang	10143523	300762	1	9
+Restoran Ah Cheen	223, Jalan Bunga Pekan, Banting	10149962	281174	1	9
+Restoran Cendol Ibrahim	320, Jalan Sultan Abdul Samad, Banting	10150001	281293	1	9
+Restoran Sayang Manis	72, Jalan Bunga Pekan, Banting	10150470	281310	1	9
+Restoran Kai Ming	No. 22G, Jalan Anggerik Vanilla Y 31/Y, Shah Alam	10153578	300623	1	9
+Restoran Bintang Kemuning	19-1, Jln Anggerik Vanilla 31/93, Shah Alam	10153946	300524	1	9
+Restoran Mei Qing	28, Jalan Anggerik Aranda D 31/D, Shah Alam	10154729	299123	1	9
+Restoran Yu Yiee	Corner coffee shop, Jalan SS22/11, Damansara Jaya, Petaling Jaya	10162132	313011	1	9
+Restoran Busy Corner	83, Jalan SS 22/11, Petaling Jaya	10162098	312887	1	9
+Restoran wan shoon	47 Jalan SS 20/11, Petaling Jaya	10162727	313462	1	9
+Restoran Koon Kee	105, Jalan SS 21/37, Petaling Jaya	10162389	313417	1	9
+Restoran Hock Thai	No. 2, Jalan SS 2/103, Petaling Jaya	10162584	312645	1	9
+Restoran New Paris	52 Jalan SS 2/72, Petaling Jaya	10162579	311881	1	9
+Restoran New Seaview	65, Jalan 20/7, Petaling Jaya	10162733	311024	1	9
+Restoran Shuang Siew	11, Jalan 20/14, Petaling Jaya	10162538	310678	1	9
+Restoran Hinz Kitchen	MY Selangor Cyberjaya Glomac Jalan GC 1, 11Block C	10165584	292402	1	9
+Restoran Akasia Cyberjaya	P1-20, Shaftsbury Square, Persiaran Multimedia, Cyber 6, Cyberjaya	10166199	292353	1	9
+Restoran Bunga Cengkih	31 Jalan Cyber Valley, Dengkil	10166468	288007	1	9
+Restoran Iskandar Corner	2, Jalan PJU 1A/41B, Pusat Dagangan NZX, Petaling Jaya	10159066	311413	1	9
+Restoran Waneeda Tomyam	22A-1, Jalan PJU 5/9, Petaling Jaya	10159325	315088	1	9
+Restoran D'Puncak Selera	Jalan PUJ 3/2, Seri Kembangan	10167542	301751	1	9
+Restoran Dapur Jiran	8, Jalan P9g/7, Putrajaya	10167873	294627	1	9
+Restoran Ali Maju	Jalan Gemilang 1, Bandar Baru Salak Tinggi	10169689	280792	1	9
+Restoran D'Limau Nipis	205 Jalan 8/1, Bandar Baru Bangi	10175828	296279	1	9
+Restoran Man Xiang	27-1, Jalan PJU 1/3c, Petaling Jaya	10159908	311997	1	9
+Restoran Fung V	Jln Equine 10C, Seri Kembangan	10167610	299882	1	9
+Restoran Tar Chong	No.1, Jalan Equine 9b, Seri Kembangan	10167433	299652	1	9
+Restoran Roti Puri	No. 14A, Jalan 3/70, Bandar Baru Bangi	10177482	293767	1	9
+Restoran Ruas Corner	5, Jln BPP 5/5, Seri Kembangan	10166634	298147	1	9
+Restoran Tamar Qaseh	A 6 - 7 G, Acacia Avenue, Jalan Jati 9, Nilai	10178719	283756	1	9
+Restoran Lonn Siew	1 Jalan Sungai Besi Indah 2/9, Seri Kembangan	10172629	302842	1	9
+Restoran Country Home	No.3122, Jalan Besar Lukut, Port Dickson	10182783	256715	1	9
+Restoran Alif Bistro	Cheras No 13-AG, Jalan C180/1, Dataran C180, Cheras Selatan	10176555	303626	1	9
+Restoran Kak Lang	Dataran kemuning, 57, Jln Dataran Kemuning 2, Ampangan	10199010	269256	1	9
+Restoran Telawi Corner	31-G, Jalan Sri Telawi 1, Ampangan	10200002	272812	1	9
+Restoran Dapo Muo	107, Jalan Lavender Heights 1, Ampangan	10200217	271209	1	9
+Restoran Nasi Arab	Lot 12, Pusat Pameran Perabot Jalan Reko, Bandar Baru Bangi	10179159	296164	1	9
+Restoran Paandian Corner	Jalan Semenyih, Kajang	10179001	299280	1	9
+Restoran Baby Grove	26 Jalan TTDI Groove 1/2, Kajang	10181300	299646	1	9
+Restoran Loon Sing Sdn Bhd	PT 2484, Kawasan Perindustrian Nilai 2, Block D	10180706	282703	1	9
+Restoran Rimba Buluh	No.75, Jalan Tps 1/6, Semenyih	10185835	293012	1	9
+Restoran Yip Sheng	73 Jalan Seri Baiduri 1, Semenyih	10182716	297198	1	9
+Restoran Sri Karak	17, Jalan 52/8, Petaling Jaya	10164534	309958	1	9
+Restoran Garden Seafood	56, Jln Othman, Petaling Jaya	10164145	308721	1	9
+Restoran Hong Cha	7, Jalan Hujan Rahmat 3, Petaling	10167199	307408	1	9
+Restoran Fatty Chong	41, Jalan Seri Sentosa 11, Petaling	10165265	307203	1	9
+Restoran 126 Kopitiam	34, Jln 1/149D, Petaling	10168644	306736	1	9
+Restoran Ong Lay	4, Medan Hujan Rahmat, Petaling	10167339	307341	1	9
+Restoran Al-Safa	933, Jalan 17/38, Petaling Jaya	10163536	312830	1	9
+Restoran Al-Safa	Jalan Persisiran Seri Alam, Masai	10387751	151034	1	9
+Restoran Mei Yen	No. 39, Jalan 20/7, Paramount Garden, Petaling Jaya	10162849	311059	1	9
+Restoran Sree Ganesh	31, Jalan Bukit 11/2, Petaling Jaya	10164535	311035	1	9
+Restoran Mama World	973, Jalan S2 F22,Garden Homes, Rasah	10190453	268294	1	9
+Restoran Periuk Belanga	Platinum Walk 2, No. 69-O, Ground Floor, Jalan Langkawi, Setapak	10171902	320673	1	9
+Restoran Sambal Uleg	49, Jalan 7/7c, Bandar Baru Bangi	10177448	297017	1	9
+Restoran Kee V	No. S-01 (GR, Plaza Indah, 1, Taman Sepakat Indah, Kajang	10178399	298353	1	9
+Restoran Qoma Thai	5, Jalan Pasir Emas 4, Kajang	10178451	298312	1	9
+Restoran Sharif Maju	Jalan Dato' Abdul Malek, Seremban	10194054	272664	1	9
+Restoran Ali Fathima	10, Jalan Bangsar Utama 1, Bandar Kuala Lumpur	10167755	312761	1	9
+Restoran Masthan Maju	37 19, Lorong CP 4/36a, Cheras	10176717	304648	1	9
+Restoran Bakar-Bakar	GF8 Ground Floor, Pertama Complex, Jln Raja Laut, Bandar Kuala Lumpur	10169474	315697	1	9
+Restoran Yap Chong	16 & 18, Jalan Pudu Ulu, Kuala Lumpur	10173002	312033	1	9
+Restoran Seong Loong	164, Jalan Selar, Kuala Lumpur	10173231	311285	1	9
+Restoran Wing Poh	Jalan 13/144a, Cheras (Kuala Lumpur)	10174837	306965	1	9
+Restoran Bee Fatt	Jln Manis, Kuala Lumpur	10174333	308830	1	9
+Restoran Insaf Baru Sdn Bhd	158, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169617	315540	1	9
+Restoran Al Rizwan	25, Jalan Melaka, Bandar Kuala Lumpur	10169722	314989	1	9
+Restoran Chai Lai	15, 7, Jalan 2, Hulu Langat	10183092	311252	1	9
+Restoran K. Intan	616, Jalan 17/10, Petaling Jaya	10163548	312210	1	9
+Restoran Yi Kee	223 Jalan Sarjana, Cheras (Kuala Lumpur)	10173397	308229	1	9
+Restoran Beh Brothers	21, Jln Alor, Bandar Kuala Lumpur	10170838	314538	1	9
+Restoran Wan Siti	No23, Lorong Perda Utama 3, Bukit Mertajam	10042767	536689	1	9
+Restoran Beriani Asif	Jalan Padang Walter Grenier, Off Jalan Imbi, Bandar Kuala Lumpur	10171294	314424	1	9
+Restoran Tai Thong	Juru, Bukit Mertajam	10044142	531644	1	9
+Restoran Mei Yuan	M4, A-15 & 16, Jalan Pandan Indah 4/1	10175296	312977	1	9
+Restoran Kow Siew	Ampang 28-G, Jalan Pandan Indah 4/6a	10175477	313098	1	9
+Restoran Uncle Duck	50, Jln Yew, Bandar Kuala Lumpur	10171628	313331	2	9
+Restoran Cendol & Rojak	17, Jalan Kosas 1/2, Ampang	10177132	314607	1	9
+点点心DianDianXin restoran	3a Jalan Wawasan 4/6, Ampang	10176357	314751	1	9
+Restoran Mutiara Junjung	599-600, Lorong Kemuning 1, Kulim	10053887	537556	1	9
+Restoran Hadramawt Palace	No.15,jalan pnbb 2,pusat Niaga Bukit Baru, Mukim Bukit Baru,Seksyen IV	10227366	221778	1	9
+Restoran Zim Sum	62, Jln Macalister, George Town	10032708	541495	1	9
+Kim Han Restoran	818, Jln Badak Mati, Sungai Jawi	10049956	522493	1	9
+Restoran Ke Xiang	341, Jln Machang Bubok, Bukit Mertajam	10050349	532875	1	9
+Restoran Tajuddin Hussain	45-63, Queen St, George Town	10033857	541720	1	9
+Restoran Sawah Lebar	Lot 2277, Jln Permatang Nibong, Seberang Perai	10042823	538916	1	9
+Restoran Amanee Seafood	22, Jalan Lumut, Bandar Kuala Lumpur	10169678	317026	1	9
+Restoren Wajib Ali	Jalan Bagan Luar, Butterworth	10036788	539786	1	9
+Restoran Ah Hing	Lot 29779, Jalan Kampung Selamat, Sitiawan	10071905	420389	1	9
+Restoran Ah Keat	6881, Jalan Raja Uda, Butterworth	10038692	544289	1	9
+Restoran Apong D'Hilir	Jalan Mahkamah, Teluk Intan	10101817	402334	1	9
+Restoran Mahbub, Bangsar	17 Lorong Ara Kiri, Kuala Lumpur	10167031	312849	1	9
+Restoran Moga Punjab	12 Jalan Lahat, Ipoh	10107563	459303	1	9

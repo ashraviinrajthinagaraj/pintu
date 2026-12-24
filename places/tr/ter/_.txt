@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_56_73 3_65_79 3_57_81 3_58_82 3_72_73 3_86_81 3_52_80 3_54_76 3_60_79 3_77_74 3_58_77 3_55_76 3_64_75 3_74_74 3_57_82 3_55_79 3_55_75 3_79_74 3_63_81 3_53_78 3_61_73 3_69_73 3_54_75 3_58_75 3_61_79 3_59_78 3_61_77 3_68_76 3_69_77 3_63_82 3_72_74 3_73_75 3_82_79 3_86_79 3_53_77 3_53_76 3_53_79 3_52_79 3_51_80 3_81_77 3_61_78 3_72_72 3_66_74 3_65_75 3_61_81 3_58_81 3_68_73 3_56_76 3_57_75 3_55_80 3_60_75 3_59_80 3_57_80 3_52_78 3_54_80 3_52_81 3_54_82 3_65_80 3_54_74 3_53_81 3_54_83 3_60_78 3_78_82 3_53_83 3_53_82 3_54_81 3_54_73 3_55_73 3_57_73 3_59_72 3_59_73 3_58_73 3_67_81 3_80_81 3_70_82 3_81_74 3_70_74 3_70_73 3_70_77 3_58_72 3_60_72 3_62_73 3_60_76 3_60_81 3_72_82 3_74_82 3_63_73 3_64_72 3_61_74 3_65_72 3_64_73 3_66_73 3_75_81 3_55_82 3_74_73 3_78_77 3_86_78 3_73_72 3_70_81 3_80_75 3_84_76 3_65_82 3_73_76 3_82_75 3_71_81 3_79_78 3_67_72 3_58_80 3_64_76 3_59_81 3_62_82 3_71_72 3_76_73 3_84_74 3_68_72 3_69_83 3_82_82 3_54_77 3_57_76 3_77_75 3_54_79 3_82_74 3_59_74 3_61_75 3_54_78 3_60_82 3_68_83 3_55_74 3_79_82 3_55_77 3_56_74 3_56_75 3_55_78 3_81_82 3_57_77 3_56_77 3_57_78 3_56_78 3_56_79 3_56_80 3_84_75 3_57_79 3_55_81 3_60_80 3_56_82 3_62_80 3_78_81 3_62_76 3_58_74 3_59_75 3_60_73 3_60_74 3_63_75 3_62_74 3_63_74 3_71_74 3_65_78 3_62_75 3_58_76 3_60_77 3_71_77 3_67_76 3_58_78 3_59_77 3_59_76 3_59_79 3_58_79 3_61_76 3_62_77 3_62_78 3_63_78 3_63_79 3_73_80 3_79_77 3_63_76 3_64_79 3_64_78 3_65_76 3_68_75 3_69_75 3_69_74 3_66_75 3_66_77 3_66_76 3_69_76 3_70_76 3_71_73 3_67_77 3_69_79 3_76_80 3_68_78 3_66_78 3_68_79 3_70_79 3_70_78 3_69_78 3_67_79 3_66_79 3_61_80 3_59_82 3_62_81 3_64_80 3_63_80 3_71_80 3_66_80 3_68_80 3_64_81 3_68_81 3_70_80 3_69_81 3_61_82 3_71_83 3_75_76 3_64_82 3_65_81 3_66_81 3_66_82 3_68_82 3_69_80 3_67_82 3_71_79 3_72_79 3_72_80 3_72_77 3_72_76 3_72_78 3_73_81 3_76_81 3_73_74 3_74_75 3_73_79 3_73_82 3_74_76 3_74_79 3_74_80 3_74_77 3_74_78 3_63_83 3_64_83 3_65_83 3_75_74 3_76_74 3_75_75 3_76_78 3_76_76 3_76_75 3_77_77 3_78_76 3_77_73 3_80_73 3_78_75 3_78_74 3_78_79 3_79_79 3_80_79 3_80_78 3_80_77 3_81_75 3_80_76 3_75_80 3_67_83 3_66_83 3_70_84 3_70_83 3_69_82 3_81_79 3_81_78 3_81_76 3_77_81 3_78_80 3_79_80 3_77_82 3_79_81 3_75_82 3_80_80 3_80_82 3_82_81 3_81_80 3_82_76 3_83_75 3_83_77 3_83_80 3_83_79 3_84_80 3_87_78 3_86_80 3_88_79 3_86_75 3_86_76 3_86_77 3_85_81 3_83_82 3_88_75 3_87_75 3_84_82 3_85_82 3_83_81 3_86_82
+TerraCity	Tekelioğlu Cd. No:55, Muratpaşa	3075710	3685248	19	9
+Terrace Restaurant	Yunus Emre Cd. No:74, Şarköy	2711376	4062810	1	9
+Teras Steakhouse	Atatürk Cd. No:36, Fethiye	2915503	3658258	1	9
+Terrace City	Meryem Ana Cd. No:255, Menderes	2699997	3807047	1	9
+Teras Bar	İskele Cd. No:23/A D:2, Bodrum	2729302	3710670		9
+La Terazza Kusadasi	Setur Marina AVM 101, D:E, Kuşadası	2726344	3786779	1	9
+Nuit Terrasse	Ensiz Sk. No:10, Beyoğlu	2897374	4102876		9
+Tershane Karaköy	Tersane Cd. No:24, Beyoğlu	2897372	4102280	1	9
+Müsaade Teras	Dr. Esat Işık Cd. No:98 Kat 5, Kadıköy	2903286	4098290	2	9
+Terkos Pasajı	Terkoz Çk. Sok. No:2, Beyoğlu	2897552	4103101	33	9
+Izaka Terrace	İnönü Caddesi 8, Beyoğlu	2898830	4103508	1	9
+Teras Çamlıca	Çamlıca Tepesi Sk. No:48, Üsküdar	2906554	4102859	1	9
+Terrace Bosphorus	Hasfırın Caddesi 3, Beşiktaş	2900625	4104282	1	9
+Adatepe Teras	İnci Sk. No:15, Kağıthane	2899862	4108102		9
+Teras Balık	Türkaslan Sk. No: 20, Tepebaşı	3050631	3978823	1	9
+Aylak Teras	Konur Sok. No:63 D:13, Çankaya	3285705	3991472	2	9
+Termal Kaplıca	Çatalca Sokağı, Sincan	3258920	3997437	33	9
+Gaziantep Terminal	Şehitkamil	3740051	3710211	30	4
+KelkitGrand TerasHotel	Aydın Doğan Caddesi 21, Kelkit	3943543	4013421	4	9
+Terminal Pide	Terminal Sk. No:4, Ortahisar	3975291	4099620	1	9
+Assos Terrace Hotel	Assos Terrace Hotel ,Assos Kadırga Mevkii, Büyükhusun Yalısı No:1, Ayvacık	2640207	3950167	4	9
+Teras Düğün Salonu	Ovaeymir, Çine Cd. No: 7 , 09020, Giriş Arkadan, Efeler	2783853	3781749		9
+The Leaves Terrace Restaurant	Hasan Altan Cd No: 61/A, Kaş	2941542	3626265	1	9
+Marco Terrace Restaurant	Hıdırlık Sk. No:54, Muratpaşa	3070390	3688152	1	9
+MediaMarkt Terracity AVM	Terracity AVM, Tekelioğlu Cd. No:55, Muratpaşa	3075712	3685229	33	9
+Teras Cafe ve Restaurant	Bektaş Cd. no:47, Alanya	3200859	3656028	1	9
+TERRA Real Estate	Atatürk Bulvarı 62, Alanya	3199387	3654503		9
+Güre Termal Resort	Kaplıca Caddesi 32/2, Edremit	2688530	3958891	4	9
+Yildiz Otel Termal	Selvinaz Sk. No:1, Osmangazi	2901766	4020039	4	9
+Cafe Teras Zeytinburnu	58. Bulvar Cd. No:149, Zeytinburnu	2890445	4098613	2	9
+Sultanahmet Terrace Restaurant	Cankurtaran Mah. Mimar mehmet ağa cad. No:13 Teras, Mimar Mehmetağa, Fatih	2897910	4100507	1	9
+Tria Terrace Restaurant	Terbıyık Sk. No:7, Fatih	2898104	4100563	1	9
+Shine Terrace Kadıköy	Misbah Muhayyeş Sok. No:9/4, Kadıköy	2902193	4098916	2	9
+Grand teras kafe	İsmet Paşa İsmet Paşa Cd, Uluhan Sk. 2/F, Bayrampaşa	2890864	4104184	2	9
+Summit Bar & Terrace	Saray Caddesi 5, Beşiktaş	2900948	4104704		9
+Terrace Mantı Fulya	ziraat bankası fulya şb yanı, Dikilitaş Mah Yeşilçimen Sok &, Lale, Beşiktaş	2900116	4105763	1	9
+Terakki Vakfı Okulları	Öztürk Sokak 2, Beşiktaş	2902334	4108160	10	9
+Göze Sarıyer Teras	Merkez Mah Mesarburnu Cd, Kumsal Arkası Sk. No:8 D:1, Sarıyer	2905757	4116774	33	9
+Herakles Termal Otel	118 Kızılhamam Sokak No: 8/A, Pamukkale	2910670	3796004	4	9
+Tera Garden Palace	İPEK MOBİLYA CENTER, Eğirdir yolu, 3.km üzeri, Isparta	3057927	3780002		9
+Ferah Termal Hamam	Tekiz Sk. No:8, Odunpazarı	3051873	3977460	33	9
+Yagona Termal & Spa	Alaaddin Keykubat cad No:1, Kütahya	2984123	3949200	4	9
+Ürofiz Termal Otel	Kemalpaşa Sokak No:36, Haymana	3249253	3943203	4	9
+Karlık Teras Cafe	Karlık Sk. no:12, Nevşehir	3480313	3862979	1	9
+Terra Cave Hotel	Aydınlı Sk. No:24, Nevşehir	3482635	3864180	4	9
+Antique Terrace Hotel	Goreme Kasabasi, Nevşehir	3482750	3863999	4	9
+Green Termal Otel	Atatürk Cd. No:27, Termal	2917292	4060697	4	9
+Eskibağ Teras Restaurant	Adalar	2911494	4084953	1	4
+Şelale Teras Cafe	Balıkçılar Sk. No:14, Tuzla	2931248	4081478	1	9
+Başak Termal Hotel	Namık Kemal Cd. No:39, Kızılcahamam	3264358	4046908	4	9
+Batıkent Termal Hamam	Erciyes Cd. NO:40, Yenimahalle	3269160	3997424	33	9
+Natürköy Seyir Terası	Namık Kemal Caddesi 42, Sapanca	3028919	4069482	1	9
+Hendek Seyir Terası	Bayraktepe Mahallesi Bayraktepe Caddesi No:102, Hendek	3075154	4081583	2	9
+Yıldızlar Terme Pide	İsmet İnönü Blv. No:12, Atakum	3629743	4132598	1	9
+Jade Terrace Food & Drink	224. Sk. No:3, Fethiye	2912200	3654714		4
+Sütbeyaz Brasserie TerraCity AVM	Tekelioğlu Cd. No:61, Muratpaşa	3075828	3685198	2	9
+Terrace Steak House Restaurant	Kemerağzı Yeni Turizm Yolu Lara Doğakent Sitesi 5, Aksu	3086599	3685848	1	9
+Övgü Terzibaşıoğlu Anadolu Lisesi	173/4. Sk. No:39, 35150, Karabağlar	2709583	3839584	10	4
+Venüs Termal Butik Otel	Turgut Reis 8. Sk No:1, 10300, Edremit	2690003	3958449	4	9
+Kadı Konağı Butık Termal	Sok, Cami Aralığı No:2 D:2, Osmangazi	2902094	4020210	4	9
+Bursa Şehirlerarası Otobüs Terminali	Yeni Yalova Yolu 8. km BURSA Türkiye, Osmangazi	2905305	4026486	30	9
+Yabanoğlu barkotlu terazi ve sistemleri	Davutpaşa Cd. tim 2 iş merkezi no 187, Zeytinburnu	2891002	4102046		9
+Turk Art Terrace Restaurant	Tevkifhane Sk. no:12, Fatih	2897997	4100625	1	9
+Konsolosluk Yeminli Tercume Burosu	Şükran Mahallesi, Mimar Muzaffer Cad Rampalı Çarşı Kat: 2 No: 171A, Meram	3249398	3787111		9
+Arslan Deri ve Termal Mest	10702. Sk. No: 16, Karatay	3253482	3792976	33	4
+Es Termal Otel and Spa	Yoncalı Mah.2, Konuralp Sokak No: 35, Kütahya	2983117	3949659	4	9
+Afbel Termal & Spa Otel	2150. Sokak No:4, Afyonkarahisar	3047261	3878823	4	9
+Nevşehir Şehirlerarası Otobüs Terminali	M. Akif Ersoy Mh. Yavuz Sultan Selim Cd, Nevşehir	3467884	3858978	30	9
+Adana Terapi Hayvan Hastanesi	71503. Sokak, Çukurova	3528460	3704880	33	9
+Old Harpist Teras Pub	Büklüm Cd No: 59, Çankaya	3286111	3990813		9
+İhlas Kuzuluk Termal Otel	Kuzuluk Köyü İç Yolu, Akyazı	3065372	4062594	4	9
+Terrasse Dugun ve Toplanti Salonu	BORAZANLAR MH D100 CD.ARDIHAN PLAZA NO:26, Bolu	3158397	4073441		9
+İskenderun Şehirlerarası Otobüs Terminali	Sanayi Caddesi 68, İskenderun	3617978	3658086	30	9
+Adanis Park Termal Otel	Ali Rıza Kısakürek Caddesi No:80, Onikişubat	3665963	3755153	4	9
+Fatsa Termal & Spa Otel	Zafer Caddesi No:20, Fatsa	3761100	4097276	4	9
+Ferah Restoran ve Teras Cafe	Değirmendere, Sanayi Mahallesi No: 1/60 Çaykaralılar Yurdu, Yan Sk, Ortahisar	3975408	4099843	2	9
+Buyuk Londra Hotels Terrace Bar	Meşrutiyet Cd. No:53, Beyoğlu	2897519	4103253	1	9
+Dt. Dental Terapi Firdevs Özçelik	Şemsi Tebrizi Mahallesi Şerafettin Caddesi Demirok İşhanı, No:4 /2, Karatay	3250112	3787365	6	9
+Yeni Düzce Şehirlerarası Otobüs Terminali	Burhaniye Mh, Düzce	3116828	4082735	30	9
+Ziraat Bankasi Terme Samsun Subesi	Atatürk Cd. No: 6, Terme	3697235	4120998	12	9
+Terminal Pide Uçak Cafe Restaurant	Çay Bahçesi, Sancak Karayolu Üzeri, Hükümet 10 Sk No:6, Yomra	3985585	4095804	1	9
+Dalaman Lykia Resort & Termal SPA Hotel	Kenan Evren Bulvarı 1, Dalaman	2880419	3674966	4	9
+Symbol Fal Cafe Teras Restaurant Nargile	Kuloğlu Mh. Ayhan Işık Sk, Taksim No:23, Beyoğlu	2898087	4103351	2	9
+Grand Ozgul Termal Spa Tatil Koyu	Çakmak Sok No:10, İhsaniye	3051345	3893421	4	9
+Ozel Teras Agiz ve Dis Sagligi Poliklinigi	İdealist Kent Cd. No: 5 D:13, Ümraniye	2918018	4101380	6	9
+Tereci Yöresel Bakkal - Mavişehir Mağazası & Kahvaltı Salonu	Caher Dudayev Bulvarı 9/a, Çiğli	2706704	3847721	33	9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+TerazzabyHavana	Dinek Sokak 3, Alanya	3196794	3655656	1	9
+Terziademaltun	Turgut Özal Mahallesi 68. Sokak No:12 E-5 Karayolu Yanyol Üzeri, Esenyurt	2869715	4100022	33	9
+Tere	Ömer Avni Mahallesi, İnönü Cd. No:50, Beyoğlu	2899316	4103721	1	9
+Terasrestaurantcafe	Gölhisar, Burdur, Türkiye	2951015	3714095	2	9
+Terraco	Mümtaz Zeytinoğlu Cd. NO:21, Odunpazarı	3064728	3973476	33	9
+Terrace Bar	131. Sk. No 11, Marmaris	2824010	3683831		4
+Terra Pizza	Atatürk Blv, İskenderun	3616711	3659283	1	9
+Terra Pizza	Karadağ Cad. No:26A, Kars	4309429	4060658	1	9
+Seyir Terası	İkiçeşme Mahallesi, Seyitgazi	3069379	3944200	2	9
+Teras cafe	Eski Edirne Asf. no:246 k-6, Gaziosmanpaşa	2889094	4107116	2	9
+Zirve Terrace	Mersin Gözne Yolu Kutlubey Sok D:54 No 1, Toroslar	3457262	3686618	2	9
+Teras Gümüşlük	5120 sokak no 52, Bodrum	2723573	3705473	1	9
+Teras 1885	Atatürk Cd. No:190, Konak	2713645	3843189	1	9
+Edremit Terminal	Edremit	2701389	3959357	30	4
+Terass Restaurant	İsmail Taşlı Cd No:25, Tire	2773489	3808884	1	9
+Teras Restoran	Taşbaşı Mahallesi Taşbaşı Atatürk bulvarı Ordu giresun karayolu, Altınordu	3787519	4099245	1	9
+Şifa Termal	Ilıcaboğazı Köyü İç Yolu, Susurluk	2813324	4009282	4	9
+Terapi Cafe	6062. Sk. No:7, Pamukkale	2909534	3774366	2	4
+Terra Mare	Villa Sk. No:19, Süleymanpaşa	2757884	4098487	2	9
+Pera Teras	Denizyolu Cd. No:19, Beylikdüzü	2859830	4097102	1	9
+Atakoy Teras	ATAKÖY 9-10.KISIM MAHALLESİ KARANFİL SOKAK ATRİUM ALIŞVERİŞ MERKEZİ, Bakırköy	2884567	4098847	2	9
+Keyffhane Teras	Yapı kredi bankası üstü Bağlar, Atatürk Cd. no:4 kat:2, Bağcılar	2882684	4103112	2	9
+Emiray Tercüme	All Center İş Merkezi Dış Kapı, Karaağaç Mah. Yiğittürk Cad., Büyükçekmece	2862848	4108738		9
+Teria Gusto	İncirli Caddesi 82, Bakırköy	2886983	4099158		9
+Marmarion Teras	Mimar Kemalettin Mh, Sekbanbaşı Sk. No :6, Fatih	2896282	4100891	1	9
+Zeugma Terrace	yerebatan sarnıç cad, Salkım Söğüt Sk. No:16, Fatih	2897696	4100951	3	9
+Moda Teras	Moda Mektebi Sk. No: 1, Kadıköy	2902568	4098074	1	9
+Fakülte Teras	Fitaş Pasajı, İstiklal Cd. No:12 D:5. kat, Beyoğlu	2898256	4103628		9
+Tera Dedektör	Perpa Ticaret Merkezi B Blok Kat:9 No:1525, Şişli	2897022	4106062	33	9
+404 Terrace	1iç kapı, 301. Sk z04, Esenler	2888168	4103812	2	9
+Terzioğlu Market	Akcaabat Caddesi No:1811, Trabzon	3947653	4090377	17	9
+Terasevler Kahvesi	Aslıhan Sk. No:44, Kağıthane	2896037	4106561	2	9
+Terrace cafe	Nasreddin Mah, Atatürk Kültür Merkez, Akşehir	3141585	3835630	2	9
+Termesos Emlak	Atatürk Cd. No:54 D:3, Döşemealtı	3060756	3697906		9
+Terzioglu Bufe	Baltalimanı Hisar Cd. No:62, Sarıyer	2905330	4109656	3	9
+Express Terzi	İsmet İnönü-1 Blv No:58/1, Tepebaşı	3051451	3977893		9
+Royal Teras	Huzurlu Sk. No:24, Odunpazarı	3053493	3975534		9
+Hilal Termal	İhsaniye	3051749	3894499	4	4
+Oruçoğlu Termal	Kütahya Yolu Bulvarı 14, Afyonkarahisar	3043120	3884229	4	9
+Tera Electronics	ALCI MAHALLESİ 2033 CADDE NO:5 Alcı OSB ASO2, Sincan	3243733	3979455	33	9
+Hacettepe Tercüme	Ihlamur Caddesi 9, Çankaya	3285329	3992367		9
+Yağmur TERAS	Yüksek ihtisas kavşağı, Yıldırım	2911012	4019262		9
+Tera Elektronik	463. Cadde 1, Çankaya	3288235	3988494	33	9
+Şimşek Tercüme	İnönü Cad./Turapoğlu Sok. Tiryakioğlu Apt.. 2/A Kozyatağı, Ataşehir	2909244	4098021		9
+Karya Terrace	Maraş Cd, Beykoz	2911299	4114828		9
+Grand Terrace	Köseköy Küçük Sanayi, Menderes Blv. No:21, Kartepe	3002825	4075019		9
+Gtos Terapi	Akçam Sk. NO :37, Düzce	3114846	4084304		9
+Ifyil Termo	3. Cad No:11, Kavak	3604888	4108976		9
+Tercih Emlak	5 Nisan Mahallesi Köle Hafız Bulvarı Biat Sitesi A Blok Altı, Onikişubat	3687259	3759841		9
+Otel Tersane	Meydankapı Mahallesi Ergül Sokak No:7 ( Tersane Mevki ), Sinop	3514921	4202513	4	9
+Hamsikoy Teras	Hamsiköy Köyü, Maçka	3948066	4069257	2	9
+Lobby Terrace	Yüzbaşıoğlu 1. Sk. No:1, İpekyolu	4339224	3849868	2	9
+Terzioğlu Otel	Sundura Mah. Rize Cad Sundura Çay Fabrikası Yanı No:27, Hopa	4141320	4138820	4	9
+Şifne Termal Hotel	5495. Sokak 20, Çeşme	2639387	3832377	4	9
+Kilitbahir Seyir Terası	Seyir Terası, 2 Sk Merkez Mevkii No:1, Eceabat	2637446	4014726	1	9
+Teras Düğün Salonu	Eski Edirne Cd. No:1310, Arnavutköy	2874668	4117917		9
+Cafe Park Teras	Ali, Gaffar Okkan Cd. Se-Sa İş Merkezi No: 8 D:16, Fethiye	2911551	3662461		9
+The View Terrace Restaurant	Kalkan Yalı Boyu Mah. Hasan Altun Cad. No:8, Kaş	2941519	3626295	1	9
+Alternatif Terrace Restaurant	Kalkan Mahallesi M. No13/B, Mustafa Kocakaya Cd, Kaş	2941544	3626434	1	9
+Terrace Ice Cafe	Hesapçı Sokak 69, Muratpaşa	3070403	3688119	2	9
+Teras Hookah Lounge	Atatepe Caddesi 70, Anamur	3282944	3608190		9
+Çetinkaya Teras Cafe	Akdeniz	3461402	3679427	2	4
+Terzi Mustafanın Yeri	Atatürk Cd. No:10, Bodrum	2734809	3713034	1	9
+TerraPizza Torbalı Merkez	Sadık İleri Blv. No:38, Torbalı	2735682	3816097	1	9
+Tersane - KarŞIyaka / İZmİR	1675. Sokak 127, Karşıyaka	2712702	3846174	33	9
+Koç Termal Tesisleri	Unnamed Road, Bayramiç	2677982	3979944	4	9
+Güre Termal Resort	Edremit Caddesi 34	2689466	3961304	4	9
+Afrodit Termal Tesisleri	Güre, İzmir Çanakkale Yolu No:20, Edremit	2688348	3958839	4	9
+Teras Dental Clinic	Şair Eşref Bulv. Günes Apt. No:80. Kat:5 D:16, Konak	2714522	3843429		9
+My terrace Event	My Plaza, Anadolu Cd. No.41/1 D:2 Kat, Bayraklı	2716788	3845734	1	9
+Terrace Espresso House	Cemal Ergün Cd. No:47/11 Teras Kat, Yunusemre	2738729	3860746	2	9
+Terrace Houses Sirince	sirince village, 213 sokak no 10, Selçuk	2743294	3794112	4	9
+Tercih kitabevi AYDIN	Gençlik Caddesi 19A, Efeler	2783888	3784949	33	9
+Teras Chicha Lounge	Atatürk Cd. 91 sokak, Yatağan	2813866	3734314	2	9
+Alaşehir Otobüs Terminali	Akarca Mahallesi Alaşehir D-585 Karayolu	2853809	3835752	30	9
+Termal Güneş Otel	Banyolar Cd. No:24, Gönen	2764890	4011316	4	9
+Teras Cafe Buharkent	Buharkent	2874720	3797858	2	4
+ÖZDİL Termal Park	Söğütlüdere Caddesi, Sındırgı	2816880	3924451	4	9
+Teras Public House	Odaman Otel Terası, Kırkmerdiven Sk. no:7, Bandırma	2797071	4035335	1	9
+Boyugüzel Termal Hotel	2. Selvi Sk. No:6, Osmangazi	2901806	4020031	4	9
+Tiara Termal Hotel	1. Murat Cd. No:3-5, Osmangazi	2902241	4020216	4	9
+Teras Cafe Burgazada	"Gezinti Yol Cad, Burgazada", Adalar	2906876	4088292	2	9
+Papatya1 Teras Cafe	1988. Sokak 4, Esenyurt	2864661	4101835	2	9
+Terrazzo Ristorante Italiano	Bahçeşehir 1. Kısım, Avni Akyol Blv, Sanatçilar Sokağı, Başakşehir	2868902	4107071	1	9
+Terrace Life Bakırköy	Teyyareci Nurettin Sokak 7D, Bakırköy	2887308	4098270	2	9
+SEPHORA TERSANE ISTANBUL	5 Taşkızak Tersanesi Caddesi, Beyoğlu	2895911	4103524	33	9
+Resto Galata Terrace	Yavuz Sinan Mah.Ragıp Gümüşpala Cad, Resto Galata Terrace, Unkapanı, Fatih	2896255	4102117	1	9
+Grande Cafe Teras	Divanyolu Cd. no:44/a, Fatih	2897494	4100819	2	9
+Harman Hookah Terrace	Ticarethane Sk. No:6, Fatih	2897642	4100825	1	9
+Pinoyyo Terrace Bar	İstiklal Caddesi 17, Beyoğlu	2898260	4103469		9
+Veranda Bar & Terrace	Cumhuriyet Caddesi 50, Şişli	2898702	4104360		9
+Bosfor Terrace and Grill	Mecidiye mahallesi, İskele Sk. no:22, Beşiktaş	2902582	4104774	1	9
+International Tercüme Bürosu	3 Selahattin Pınar Aralığı Sk, Hüseyin Özer İş Merkezi, Mecidiyeköy, Şişli- İstanbul	2899861	4106731		9
+Şişli Terapi Enstitüsü	Barbaros Blv. No:78, Beşiktaş	2901167	4106217		9
+Samdan Termal Otel	117 Sokak No 3 Asagi, Pamukkale	2910308	3795736	4	9
+Özdemir Termal Hotel	117 Karakaya Sokak No:2, Pamukkale	2910445	3795771	4	9
+Ege Termal Hotel	149. Sk. No 1/A, Pamukkale	2910146	3796089	4	4
+Akpınar Seyir Terası	Akpınar Köyü, No: 47, Eğirdir	3085105	3784501	1	9
+Kontartı terazi baskül	Kavakaltı Sk. No:77, 42110, Selçuklu	3251721	3793831	33	9
+Harlek Termal Hotel	Soğukçeşme Küme Evler 23, Kütahya	3005598	3959348	4	9
+Şahin Termal Otel	Yonca Sk. No:8, Kütahya	2983205	3949760	4	9
+Ferah Termal Otel	Kütahya Caddesi 186/1	2982743	3949371	4	9
+Ağaoğlu My Termal	Ömer Cd No:6/1, Afyonkarahisar	3041508	3883987	4	9
+Gazlıgöl ikiz termal	afyonkarahisar gazlıgöl kasabasi cumhuriyet mahallesi onur sokak no 3, İhsaniye	3048935	3893322	4	9
+Başaranlar Termal Hotel	Eskişehir Caddesi 20, İhsaniye	3050672	3893183	4	9
+Afyonkarahisar Otobüs Terminali	Kümeevler Cad, No: 3, Sahipata, Afyonkarahisar	3051054	3878939	30	9
+Ravza Termal Otel	Şehit J.Er Murat Yıldız Sok No:12, Haymana	3249129	3943219	4	9
+Ter'As Balık Restoran	Alacaatlı Mahallesi Küme Evler 45, Çankaya	3265602	3985374	1	9
+Çiftehan Termal Otel	Kaplıca Cd. No:16, Ulukışla	3476923	3751228	4	9
+Heybeli Teras Cafe	Kayseri Cd. No:8, Nevşehir	3471607	3862529	2	9
+Azalea Terrace Hotel	mahalle, Güllü Sk. 6a, Nevşehir	3482828	3864295	4	9
+Terli Group Gayrimenkul	81003. Sk. İller Apt No:2/A, Çukurova	3531547	3703287		9
+Hezarfen Teras Bar	Yüksel Cd. No:11, Çankaya	3285630	3991955		9
+Sorgun Büyük Termal	Yozgat - Sivas Yolu, Sorgun	3520843	3980345	4	9
+Grand Termal Hotel	Kaplıca Cd. No:136, Kozaklı	3485775	3921014	4	9
+Kayseri Doğu Terminali	Doğu Terminali, Kocasinan	3554171	3874586	30	9
+Terasta Meyhane Tunalı	Ertuğ Psj, Tunalı Hilmi Cd. No:88 Kat:2, Çankaya	3286048	3990538	1	9
+Can Tercüme Bürosu	Beykoz Sk. No:13/4, Çankaya	3286030	3991062		9
+Kırıkkale Otobüs Terminali	Samsun Bul, Yahşihan	3348434	3985609	30	9
+Termal Elit Hotel	Gökçedere Mh. Cami sk, merkez cami karşısi 23/1, Termal	2917332	4060591	4	9
+Atatürk'ün Termal Köşkü	Gökçedere Mahallesi, 77400 Termal/Yalova, Türkiye	2917364	4060356	21	9
+Yalova Seyahat Terminali	Yalova	2927752	4065974		4
+İstanbul Medikal Termal	Eşref Sk. 13/A, Tuzla	2929930	4084295	4	9
+Tuzla Termal Oteli	Evliya, Tuzla	2929604	4084504	4	9
+Karaköy Tercüme Bürosu	Karacakaya Caddesi 40, Altındağ	3289416	3995958	33	9
+Yenişehir Otobüs Terminali	Yenişehir	2965699	4026379	30	4
+Ideal Tercume Burosu	Mustafa Akyol Sokak 1, Pendik	2930513	4093038		9
+Üçsu Termal Otel	Kaplıca Sk. No:1, Kızılcahamam	3264113	4046918	4	9
+Sarot Termal Vadi	Mandıra Mevkii, Mudurnu	3101101	4058929	4	9
+Çamlıdere Termal Otel	Çamlıdere Termal Otel & SPA, Ankara	3246452	4048660	33	9
+Sakarya Büyükşehir Terminali	Hürriyet Cad No:3, Arifiye	3037979	4072986	30	9
+Termal Otel Bolu	Karacasu, Bolu	3161971	4068542	4	9
+Karasu Teras Kebap	eski lunapark, Yalı 101 sokak, karşısı 4/b, Karasu	3069245	4110931	1	9
+SEKA Batı TERMINALi	Batı Terminali, İzmit	2991171	4076289		9
+Teras Cafe Sekapark	Sekapark 1, Güneş Cd. Etap, İzmit	2990430	4075911	2	9
+Sarot Termal Hotel	Taşkesti Mudurnu, Adapazarı	3040232	4079065	4	9
+Ters ev Safranbolu	Safranbolu, camteras mevkii	3268164	4128155	32	9
+Ancere Termal Hotel	Atatürk Caddesi 131, Havza	3565826	4097061	4	9
+Tokat Termal Otel	Gaziosmanpaşa, 15 temmuz şehitler cad no:91/21, Sulusaray	3605872	3997458	4	9
+Tatlısu Termal Otel	döngele mah, Onikişubat	3666578	3754850	24	9
+La Ville Hotel Teras	Trabzon Bulvarı 82, Dulkadiroğlu	3693493	3757331	4	9
+Terme Fen Lisesi	Kozluk, Terme	3711080	4112974	10	9
+Otel Guven Terme	Meyvelik Sk, Terme	3697342	4121177	4	9
+Terme Lider Sigorta	Meyvelik Sk. NO: 8 D:8C, Terme	3697260	4120935		9
+Terme Huzur Park	Gungorler Karsisi Cay Mahallesi, Terme	3697271	4120766	20	9
+Tatvan Seyir Terası	Yeşil Mezra Mahallesi Han Elmalı Yolu Caddesi Elmas sitesi üzeri, Tatvan	4231514	3848043	2	9
+Coffee Time Terminal	Lalapaşa Mahallesi 1, Terminal Cd. No:23/A, Yakutiye	4125494	3990790	2	9
+Iğdırlı Turizm Terminali	Iğdır	4408466	3993857	30	4
+Porto Club Teras Alaçatı	Alaçatı, 3000 Sk. No 20/B 35930 Çeşme	2637594	3828335		9
+Egece Teras Restaurant ve Bar	Cumhuriyet Blv. N:55/61, Çanakkale	2640293	4014968	1	9
+GTOS Terapi Antalya Merkez	Tarık Akıltopu Cd. 24 A, Muratpaşa	3067403	3689582	6	9
+Terrace Hotels Elite Resort	Gündoğdu / Manavgat	3128571	3682437	4	9
+Bilge Tercih Eğitim Kurumu	1003. Sk. 11/A, Manavgat	3145029	3678687	10	4
+Terra Gayrimenkul Yatirim Danismanligi	Emekçiler Sokağı No:27/B, Narlıdere	2700005	3839509		9
+Celsus terrace Cafe Bar	Selçuk, İzmir, Türkiye	2737060	3795066		9
+Dikili Termal Resort & SPA	Hayitli Koyu, Dikili	2680359	3899211	4	9
+Heramis Termal Tatil Sitesi	Kırdanoğlu Sok No: 4, Edremit	2683941	3956572	4	9
+Köşdere Kırkgeçit Termal Otel	ılıcabaşı köyü köşdere kırkgeçit termal otel, Biga	2727630	4014528	4	9
+Köşdere Kırkgeçit Termal Otel	ılıcabaşı köyü köşdere kırkgeçit termal otel, Biga	2728181	4020093	4	9
+Magnezkoy Termal Tatil Koyu	Gümüşköy Köyü İç Yolu No:77, Germencik	2749047	3786190	4	9
+Gökçeler Kanyonu Teras Cafe	Gökçeler Köyü, Milas	2776200	3719013	2	9
+Palm City Teras Restaurant	Ordu-Turgutlu, Atatürk Bulvarı 304	2770183	3849074	1	9
+Termopar Oto Klima ve Elektrik	5733. Sk. No:113, 35110, Karabağlar	2713663	3838365	27	4
+Eda Termal Urganlı Kaplıcaları	Canbazlı Köyü Ahmetli	2783821	3856938	4	9
+Ege Palace Termal Hotel	Eynal Kaplıca Otelleri, Simav	2899742	3912696	4	9
+Lidya Sardes Termal Hotel	Kurşunlu Kaplıcaları Yolu Salihli / Manisa / TÜRKİYE	2811461	3844862	4	9
+Erdek Şehirlerarası Otobüs Terminali	Yali Mahallesi, Erdek	2779432	4039910	30	9
+Terbiyeli Çorba Et Köfte	Atatürk Cd, Silivri	2824370	4107498	1	9
+Başakşehir Fatih Terim Stadyumu	4.Etap Fatih Teri̇m Stadı Başakşehir, Yunus Emre Cd	2880871	4112278	24	9
+Teras Resturant مطعم تراس	Mimar Kemalettin, Tiyatro Cd. No:25, Fatih	2896548	4100754	3	9
+DoĞRu TercİH SİGorta AcentelİĞİ	Kızıltoprak İstasyon Cd. No:26, Kadıköy	2904585	4098366		9
+Bayrampaşa Terapi Veteriner Kliniği	İsmet Paşa Cd. no 43/A, Bayrampaşa	2890694	4104148	33	9
+Tercih HALI Temizleme Fabrikasi	Burçak Sokak 11A, Sarıyer	2898605	4110037	33	9
+Akademi Sac Terapi Merkezi	Hayret Apt. No:9 D:3, Mim Kemal Öke Cd, Şişli	2899054	4104997		9
+Efe Termal Otel & Spa	kütahya caddesi	2984320	3949248	4	9
+Murat Dağı Teras Kafe		2961875	3895517	2	4
+Heybeli Termal / Yakamoz Villaları	Heybeli Termal Tatil Köyü, Afyonkarahisar	3082819	3864286		9
+Kemal Mercan Termal Hotel	enne, Kütahya	2983930	3949459	4	9
+Sahib Ata Termal Otel	İnönü Cd. No:25, Ilgın	3188956	3827720	4	9
+Afyon Dündar Termal Otel	Afyonkarahisar-Kütahya Yolu	3044009	3881754	4	9
+Nema Beyzade Termal Otel	Erguvan Cad No:1, Haymana	3249323	3943172	4	9
+Sarayhan Termal Hotel Spa	Valiler Cd. No:19, Ulukışla	3476660	3751463	4	9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3304360	3771793	4	9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3309911	3768346	4	9
+D&B Sistem Yeminli Tercume	Meşrutiyet Cad./konur Sok. Özsoy İş Hanı, No:25 D:27, Çankaya	3285654	3991770		9
+Behzat Ç Teras Bar	Cumhuriyet, İnkılap Sk. No:5/18, Çankaya	3285598	3992290		9
+Green Moringa Termal Otel	Adnan Kahveci Cad. No:15/1, Termal	2917473	4060555	4	9
+Palya Teras Balık Restoran	23 Nisan Cd. No:28, Adalar	2912634	4087322		9
+Alkar Lazer Merkez Tersane	Peker Sokak 10A, Tuzla	2929395	4084285		9
+Çırağan Teras Mekan Mutlukent	Veysel Karani Cd. No:150 Kat:2, Çayırova	2941538	4082174		9
+Ulusoy-Varan Atasehir Terminali	Dudullu Caddesi 40, Ataşehir	2914662	4098856		9
+Tarakli Termal Tatil Köyü	sakarya, Taraklı	3047886	4039974	4	9
+Bld. Soğuksu Termal Otel	Kazım Karabekir Cd. No:50, Kızılcahamam	3263353	4046955	4	9
+Sıncan Termal Aqua Park	Çatalca Sokağı NO65, Sincan	3258247	3997636	24	9
+Bolu Yıldız Termal Otel	KARACASU, Bolu	3161631	4068398	4	9
+Ağva Teras Garden Otel	Bucaklı Caddesi 22/a, Şile	2986521	4112948	4	9
+Samsun Şehirlerarası Otobüs Terminali	Şht. Korhan Ekiz Blv, İlkadım	3628925	4128717		9
+Teras Cafe ve Okey Salonu	İnönü Blv, Sivas	3701047	3974509	2	9
+Zübeyde Hanım Anaokulu Terme	Fenk mah, Terme	3696571	4121074	10	9
+Gıran Park Termal Otel	Kaplıca Caddesi No:24, Çermik	3947870	3813881	4	9
+Rize Derepazarı Tersane Mahallesi	Derepazarı	4042135	4102224	4	4
+Erzurum ılıca Termal otel	Aziziye	4110424	3994593	4	4
+Hole Hotel Termal Havuzları	Sason Yolu Üzeri 8. Km, Kozluk	4127228	3822243	4	9
+Keşan Şehirler Arası Otobüs Terminali	Terminal Sokak 4A, Keşan	2662532	4086709	30	9
+Vizyon Teras Restaurant Cafe and Bar	söğüt caddesi no:2, Alanya	3176863	3662098	1	9
+Zeytinli Bahçe Sitesi Terzioğlu Apartmanı	Erdemli	3430248	3661230	32	4
+Bosch Termoteknik Buderus Yetkili Servis	Barbaros Blv. çağdaş apt no:52a/b, Yenişehir	3457962	3678244		9
+Kirman Hotels Sidemarin Teras Marin	Sidemarin Beach Spa, Manavgat	3137083	3679372	24	9
+Malkara Şehirler Arası Otobüs Terminali	Tekirdağ İpsala Yol, Malkara	2691456	4088475	30	9
+Seyir Teras Kafe-Kavurmacılar,Güre	Kavurmacılar mahallesi 3.sokak no:19 Güre,Edremit	2689776	3962602	2	9
+Kazdağları Allia Termal Sağlık ve Spa	Çanakkale Bulvari No:277, Edremit	2689152	3958539	4	9
+1774 Kazdagi Termal Butik Otel	3149 Sk, Edremit	2688555	3959255	4	4
+Teras Wine House Beer Garden	Fevzi Çakmak Cd. No: 54, Bornova	2721615	3846019	2	9
+Akhisar Şehirler Arası Otobüs Terminali	Akhisar - Balıkesir Yol Üzeri	2783553	3893397	30	9
+Bigadiç Hera Termal Tatil Köyü	Hera Termal, Bigadiç	2809900	3941135	4	9
+Melih Terzioğlu Hair & Beauty Studio	Gazi Cd. Sadıkoğlu Sitesi A Blok No:2, Nilüfer	2897222	4021717	33	9
+Fizyoterapi Saglikli Yasam ve GTO Terapi	Bahçe City’s, Fırat Cd, Avcılar	2870039	4106721		9
+May Hotel Roof Terrace Bar	Balipaşa Yokuşu Sokak 102, Fatih	2896537	4100534	4	9
+Terrace 12 and Mocca Cafe and Rest	Muhittin Üstündağ Cd. No:27, Kadıköy	2903745	4100665		9
+Vural Termal Apart Otel Karahayıt	120 sağlık sokak no:12, Pamukkale	2910762	3796106	4	9
+Bozüyük Şehirlerarası Yeni Otobüs Terminali	Bursa - Eskişehir Karayolu [D-200] [E-90], Bozüyük	3004315	3989844	30	9
+Gülümser Hatun Termal Otel ve Spa	Afşinbey Cad No:30, Kütahya	2983017	3950240	4	9
+Teras Balkon Cafe Bistro Lounge	Cumhuriyet Menteşe Caddesi No:12 Kat: 3, Menteşe Cd. No:12 D:3, Polatlı	3214133	3958324	2	9
+Çiftehan- Sarayhan Termal Tatil Köyü	Ulukışla	3476644	3751411	4	4
+Niğde Şehirler Arası Otobüs Terminali	Niğde - Kayseri Yol	3470128	3795813		9
+Divaisib Termal Resort & Spa Kozaklı	248. Sokak 3, Kozaklı	3486392	3921198	4	9
+Tek Tercih Akademi Eğitim Kurumu	Cumhuriyet Mah. Bayındır 1 Sk. No:20/13 Selçuk İş Merkezi, Kat 5, Çankaya	3285682	3992212	10	9
+Melodi Teras Dugun ve Balos Salonu	294. Cd No:1, Mamak	3291059	3991874		4
+Yozgat Şehirler Arası Otobüs Terminali	Adnan Menderes Bul, Yozgat	3481700	3982370	30	9
+İnegöl Şehirler Arası Otobüs Terminali	Şebboy Cad, İnegöl Arası Otobüs Terminali	2950926	4008704	30	9
+Demirkaya Terazi Endüstriyel Tartım Sistemleri	Anadolu Cd. No:11/b, Çayırova	2938974	4086316	33	9
+Demirkaya Elektronik Terazi Satış Servisi	Samibey Sokak 5, Maltepe	2913674	4093387	33	9
+Terakki Vakfı Okulları - Tepeören Yerleşkesi	Medeniyet Bulvarı 55L, Tuzla	2939155	4091863	10	9
+Safranbolu Şehirler Arası Otobüs Terminali	Adnan Menderes BLV, Safranbolu	3267552	4123894	30	9
+Zile Şehirler Arası Otobüs Terminali	Zile	3588377	4029247	30	4
+Kahramanmaraş Şehirler Arası Otobüs Terminali	Gazi Mustafa Kemal Bulvarı 108, Onikişubat	3692042	3755260	30	9
+Pertek Termal Otel & Sahil Restoran	Elazığ Pertek Yolu	3929376	3884590	4	9
+Abana Seyir Teras Dugun Salonu	2.Cadde No:2, Abana	3401786	4197501	1	9
+Artvin Şehirler Arası Otobüs Terminali	Artvin	4184342	4117804	30	4
+Sea and Blue Terrace Restaurant Cafe Bar	Süleyman Yılmaz Cd. no: 6, Kaş	2941578	3626388	1	9
+Enterprise Araç Kiralama Izmir AprtInternational Term	Adnan Menderes Airport Operates From Domestic Termina, Izmir	2714963	3829283		9
+Tereci Yoresel Bakkal - Yeni Girne Magazasi	Akın Kıvanç Sk. No: 44/A 44/C, Bayraklı	2712070	3847630	17	9
+Bilecik Belediyesi Şehirler Arası Otobüs Terminali	Bilecik	3002192	4013375	30	4
+Rahmi Demir Kent Ormanı Seyir Terası	Şahintepe Sk. No:12, Çekmeköy	2918277	4103952	20	9
+Kdz. Ereğli Atatürk Şehirlerarası Otobüs Terminali	Sanayi Caddesi 5, Ereğli	3148767	4127482	30	9
+Enterprise Araç Kiralama Izmir Aprt Dom Term	Adnan Menderes Airport Dom Domestic Flights Terminal, Izmir	2715537	3829074		9
+Ozel Akademik Terapi Ozel Egitim Ve Rehabilitasyon Merkezi	Kadir Özdemir Cd. No:17, Avcılar	2871297	4100651		9
+Işıltı Masaj Salonu Terapi & Spa Merkezi Konya	Deresuyu Sokak 41A, Selçuklu	3245761	3789307	33	9
+البيت المقلوب في طرابزون Trabzon ters ev	البيت المقلوب Ters ev trabzon\nKaşüstü, 61700 Yomra/Trabzon	3983788	4096600	21	9
+Kapadokya Emin Kocak Termal Hotel Hotel & Restaurant & Spa	"Mustafa Paşa Köyü, Turizm Cad, No: 10", Ürgüp	3491569	3862935	4	9
+T&T SPORT CLUB Marmaris kickbox & muaythai & fitness gym Terkan's Team	149. Sk. No:5, Marmaris	2825626	3684942	24	4
+OWLET Medical Wear Doktor Hemşire Forması, Scrubs, Sabo Terlik, Cerrahi Bone	Owlet Medical Talatpaşa Mahallesi Hanımeli Sokak No:43, Kâğıthane	2896217	4105759	33	9
+terrapores	Bahçeşehir 1. Kısım Mahallesi Papağan Çıkmazı Sokak, Badem 16, Başakşehir	2869688	4106202	33	9
+Terra Pizza	Cumhuriyet Blv. No:22A, Çanakkale	2640407	4014953	1	9
+Terra Pizza	Kemalpaşa Cd. No:130/A, Bornova	2720160	3842561	1	9
+Terra Pizza	Şht. Hakan Uysal Cd. 78 A, Bayraklı	2717490	3846846	1	9
+Terra Pizza	Ömer Ağa Sk. No: 3/A, Bozüyük	3004272	3990508	1	9
+Terra Pizza	11 Nisan Fuar Cd. Piazza Avm No:42, Eyyübiye	3878039	3715793	1	9
+Teras Restaurant	Gökçen küme evleri no 1, Pamukkale	2916626	3772794	1	9
+Teras Restaurant	Memet Akif Ersoy Blv, Pamukkale	2912111	3791904	1	9
+Terra Rossa	İlhami Ertem Cd, Edirne	2658122	4166754	2	9
+Teras Paradise	Kaleköy Börekçisi, Abdi İpekçi Caddesi 47/D, Muratpaşa	2986004	3619007	1	9
+Puerto Terrace	Sahil Bandı No:27, Fethiye	2910814	3662251	1	9
+Blue Terrace	Süleyman Yılmaz Cd. No:2, Kaş	2941568	3626411	1	9
+Terra Kitchen	Orjin İş Merkezi, Zemin Kat/Sarıyer İstanbul TR, Eski Büyükdere Cd.	2901913	4110876	1	9
+Madam Teresa	Galatasaray Caddesi 44B, Alanya	3198824	3655021	33	9
+Teras Cafe	Londra Asfaltı Üzeri, Atatürk Havalimanı Kavşağı, Airport AVM, Bahçelievler	2883024	4099169	2	9
+Teras Cafe	Karatepe Cd No:8, Kadirli	3609787	3736946	2	9
+Teras Cafe	Nevzat Güngör Cd. No:41, Ağrı	4305185	3972136	2	9
+Teras Kafe	İmamoğlu Sk. no:1, Odunpazarı	3052345	3976363	2	9
+2plan Terminal	Altay Aktarma Merkezi, Fathrettin, Ay Sk. no:2/C, Balçova	2706644	3839861	33	9
+2Plan Terminal	Arnavutköy Yolu No: 3, Beşiktaş	2903002	4107697	33	9
+Cafe Teras	8136. Sokak 2, Çiğli	2706560	3849171	2	9
+Tereci Gıda	Şehitler Blv No:21, Karşıyaka	2709901	3845819	17	9
+Laila Tercume	Donanmacı Mahallesi 1715 Sok, Seher Çelebi Apt No:20 D:3, Karşıyaka	2711695	3845686		9
+Form Termal	bedrettin cömert cad, Edremit	2689129	3959285	4	9
+Termo kazan	5009. Sk. 5 O, Kemalpaşa	2740099	3843327		4
+Terminal Coffee	4 Km. No:5B D:13 Otogar İci, Efeler	2784021	3779697	2	9
+Teras 2	Konuk Caddesi 52, Şehzadeler	2742829	3861503	2	9
+Teras Mangalbasi	Ebuziya Caddesi 67, Bakırköy	2887589	4097459		9
+Bademli Teras	Bademli Köyü, Mudanya	2892498	4031111	4	9
+Cafe V.E Terrace	Korupark Terrace ı Blok, Okul Caddesi 27, Osmangazi	2895942	4025252	33	9
+Terrace mix	Tonguç Baba Cd. No:69A, Esenyurt	2868766	4101258	4	9
+Seyri Teras	Üsküp Cd No:2, 34212, Bağcılar	2882765	4103196	2	9
+Terazidere Cami	Terazidere Cami No:2, Bayrampaşa	2890151	4103333	8	9
+Tersane İstanbul	Taşkızak Tersanesi Caddesi 5, Beyoğlu	2896106	4103390		9
+Egeli Tercüme	Nispetiye Mah. Nispetiye Cad. Nispetiye Apt No:26, D:14, Beşiktaş	2901830	4107527		9
+Terzihan Jewellery	Kalpakçılar Cd. No:62, Fatih	2896879	4101012	33	9
+Safir Teras	Safir Teras Restaurant, Divanyolu Caddesi 16, Fatih	2897645	4100804	1	9
+Alfa Tercüme	Gen. Asım Gündüz Caddesi No:40/5, Kadıköy	2902863	4098867		9
+Teras Ocakbası	İğdelibahçe Sk. 19/A, Kağıthane	2897400	4106856	1	9
+Terrazza Italia	Zorlu Center - Shopping Mall, Koru Sk. No:2, Beşiktaş	2901583	4106747	1	9
+Pelitli Teras	Gazi Ahmet Onay Caddesi No:1/105, Meram	3240642	3774464	1	9
+Camellia Termal	Kütahya Yolu Bulvarı 6, Afyonkarahisar	3056640	3859652	4	9
+Regulus Termal	çakmak sokak no:17, İhsaniye	3051125	3893270	4	9
+Beyzanur Termal	Cumhuriyet, Gazlıgöl Köyü İç Yolu No:19, 03000 Afyon TR, İhsaniye	3049203	3893358	4	9
+Umut termal	Gazlıgöl Kasabası, Cumhuriyet Meydanı, İhsaniye	3049886	3893611	4	9
+Terzi Kasim	Bosna Hersek Mahallesi, Osmanlı Cd.atlantis iş merkezi no:10/an, Selçuklu	3252477	3800936		9
+Sahbaz Tercumanlik	Nuh Naci Yazgan Cd. Hukukçular İş Merkezi No: 13 Kat:2 No:8, Melikgazi	3549340	3871894		9
+Terminal Lokanta	Lokanta, Terminal cad.Otobüs Terminali C Blok No:7 Şereflikoçhisar	3353803	3893734	1	9
+Terracota Hotel	100. Sokak No:7, Avanos	3484760	3872062	4	9
+Gemlik Terminal	Gemlik Şehirler Arası Otobüs Terminali Bursa / Yalova Yolu Üzeri	2916117	4042315	30	9
+Livanur Terrace	Sabri Taşkın Caddesi 29, Pendik	2923104	4087640	1	9
+Terra&Beyond	Muratbey, Bağdat Cad. No: 517A, Kadıköy	2909122	4095544	33	9
+Caffe Terrazza	Maltepe	2915928	4094458	2	4
+Sincan Tercüme	1. OSB. Ahi Evran Mah. ASO Bulvarı Sinova İş Merkezi Kat:1 No:4/52, Sincan	3255643	3998430		9
+Remax Terminal	MADENLER MEYDANI, Mürdüm Sk. No: 1 Kat: 3, Ümraniye	2919012	4101382		9
+Karasu Teras	teras, Karasu	3069065	4109311	2	9
+Sakarya Tercüme	Milli Egemenlik Cd. No:1, Adapazarı	3040201	4077483		9
+Terminal Pastanesi	Eski Belediye Cd. Hizmet Binası, Çerkeş	3289219	4081184	3	9
+Babel Terrace	Gevran Caddesi 9, Yenişehir	4021924	3792078		9
+Terrace Bistro	Atatürk Blv. No:37, İskenderun	3617136	3659127	2	9
+Pide Terme	Şehitler Sk, İlkadım	3634730	4127947	1	9

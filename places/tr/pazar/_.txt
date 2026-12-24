@@ -1,0 +1,401 @@
+#2_26_38 2_26_40 2_27_38 2_34_38 2_31_41 2_34_39 2_29_40 2_30_40 2_33_37 2_30_36 2_34_36 2_28_41 2_37_36 2_37_37 2_30_37 2_31_40 2_31_36 2_33_36 2_29_36 2_36_40 2_27_37 2_27_40 2_39_38 2_35_37 2_30_38 2_30_39 2_32_39 2_32_41 2_40_37 2_26_39 2_28_37 2_28_38 2_27_41 2_28_40 2_36_36 2_27_39 2_36_37 2_25_40 2_33_41 2_32_36 2_39_37 2_32_40 2_29_41 2_31_37 2_34_37 2_29_39 2_26_41 2_35_41 2_34_40 2_35_38 2_32_37 2_28_36 2_44_39 2_27_36 2_29_38 2_36_39 2_36_41 2_43_39 2_29_37 2_37_40 2_33_39 2_41_37 2_37_39 2_38_37 2_35_36 2_31_38 2_39_41 2_40_40 2_32_38 2_28_39 2_43_40 2_34_41 2_39_40 2_35_40 2_31_39 2_33_38 2_35_39 2_33_40 2_30_41 2_36_38 2_40_41 2_37_41 2_37_38 2_38_36 2_38_38 2_39_39 2_38_40 2_33_42 2_35_42 2_38_41 2_41_39 2_41_41 2_42_38 2_42_37 2_42_40 2_42_39 2_43_38 2_42_41 2_44_37
+Mert Pazarlama	Menekşe Sk. No:17, Muratpaşa	3077992	3690540	33	9
+Japon Pazarı	Bedesten Cd. No:40, Ortahisar	3972407	4100798	33	9
+Kadınlar Pazarı	Aziziye Cd. No:48, Karatay	3250139	3786848	33	9
+Vadisehir Pazaryeri	Vadişehir Mah, Odunpazarı	3054003	3974078	17	9
+Mimarsinan Pazari	Mustafa Şimşek Caddesi 110/A, Melikgazi	3552523	3872703	17	9
+Pazaryeri Belediyesi	Pazaryeri	2990231	3999568		4
+Pazar Belediyesi	Eski Rize Hopa Yolu No:32, Pazar	4089019	4117966		9
+Alaçatı Pazar Yeri	3020. Sk, Çeşme	2637708	3827982	33	4
+Ecevitler Gıda Pazarı	Güneşlibahçe Sok. No:14 D:16, Kadıköy	2902474	4098997		9
+Novi Pazar Gourmet	Ali Fuat Başgil Cd. No:105, Bayrampaşa	2889196	4106416	17	9
+Konya bit pazarı	Akçeşme Karatay Otogarı	3250309	3786564	33	9
+Adana Sosyete Pazarı	Çukurova	3528402	3705132	33	4
+Cafe Inferno Pazarcık	7287 Sk No:2, Pazarcık	3728802	3748100	2	4
+Hilmi Restaurant Balık Pazarı	Balık Pazarı, Belediye Cd. No:53, Fethiye	2911098	3662096	1	9
+Gunaltay Pazaryeri Sok Magazasi	4095. Sokak 151, Karabağlar	2711771	3838015	17	9
+Mapa Kuruyemis Malatya Pazari	Bizim Sk. No:39, Pendik	2927697	4086235	33	9
+Trabzon Tarihi Avrasya Pazarı	Avrasya Pazarı No:10, Ortahisar	3971811	4101144	19	9
+İstanbul Umum Pazarcılar Esnaf Odası	İsmail Erez Blv. No:16, Bakırköy	2887686	4099600		9
+Almaci Pazari Dogal Gida Urunleri	Değirmiçem Mh Ali Fuat Cebesoy Bulv, Çınar Apt No:58, Şehitkamil	3736474	3707335		9
+Turkiye Is Bankasi Pazaryeri Gaziantep Subesi	Belediye Cd. No:26A, Şahinbey	3738507	3705962	12	9
+Pazar Anadolu Imam Hatip Lisesi	Hemşin Yolu, Pazar	4089682	4117480	10	9
+Mercedes Benz Hastalya Otomotiv Yatirim ve Pazarlama	Menderes Blv. No:260, Merkezefendi	2905758	3782265	33	9
+Ziraat Bankası Buğday Pazarı/Konya Şubesi	Fevziçakmak Mahallesi Adana Çevre Yolu Caddesi No: 24 B / 1 42050, Konya	3252677	3790800	12	9
+Armutçuk Pazarı	Şok, Kuğu Sokak 2, Ayvalık	2670457	3933379	33	9
+Ulus Pazarı	Merkez Pazar Yeri, Edirne	2655226	4167013	33	9
+Köylü Pazarı	heykel nilüfer köylü pazarı, Osmangazi	2906538	4018441	33	9
+Çarşamba Pazarı	Tekel Sk. No:3, Altıeylül	2788992	3963535	33	9
+Merit Pazarlama	Şht. Ahmet Ersoy Cd No:17, Akdeniz	3462330	3680259	33	9
+Pazar Pazari	Salihli	2815268	3848277	33	4
+Bursa Pazarı	3137. Sokak No:19, Esenyurt	2863952	4105691		9
+Asya Pazarı	Bağdat Cad. No:298, Kadıköy	2906606	4096799		9
+Asya Pazarı	Öncü Sk. No:3, Kadıköy	2908423	4095943	17	9
+Ekonomik Pazar	Türbe Sk. No:3, Nevşehir	3472448	3862828	17	9
+Bakirköy Pazari	İhsaniye, Sevilir, Kaleönü Sk No:1 D:Apartman no:20, Abdül Ezel Paşa, Konya	3248677	3787192	17	9
+Pazarlar Belediyesi	Simav Cd. No:28, Pazarlar	2912269	3899471		9
+Maltepe Pazarı	Çankaya	3284964	3992977	19	4
+Nişantaşı Pazarı	237 Sok B/1 Blok No:20, Keçiören	3283842	3998357	33	9
+Samsun Pazari	100. Yıl Blv. No:116, İlkadım	3632829	4128913	33	9
+Pazarkapı Cami	Kalkanoğlu Cd. No:5, Ortahisar	3972065	4100783	8	9
+Taşyaka Balık Pazarı	Baha Şıkman Cd. No:100, Fethiye	2913537	3661932		9
+Yenigün Kapalı Pazarı	1075. Sk. No:17, Muratpaşa	3072105	3690136	17	4
+Bursa Kumaş Pazari	İsmail Taşlı Cd No:28, Tire	2773495	3808912	33	9
+Beylıkduzu Sosyete Pazarı	Anadolu Caddesi 14, Beylikdüzü	2863070	4100416	33	9
+Kastamonu Köy Pazarı	İcadiye Cd. No:34, Üsküdar	2903024	4103547	33	9
+Malatya Pazarı Palancı	Mısır Çarşısı No:44, Fatih	2897043	4101651	17	9
+Koyuncu Oto Pazarı	10404. Sk, Karatay	3251300	3790422	33	4
+Fatih Pazar Yeri	Fatit Mah, Uşak	2940890	3865960	3	9
+Japon Pazarı Aksaray	Hamidiye Mh. 764. Sk. No:3, Aksaray	3402806	3837164	33	9
+talas sosyete pazarı	Tepebağlar Cd. No:19, Talas	3555413	3868459	17	9
+Kızılay Bıçak Pazarı	Cumhuriyet mahallesi sakarya caddesi, İnkılap Sk. No:8 D:2, Çankaya	3285593	3992223	33	9
+Emek Et Pazarı	Volkan Cd, Yıldırım	2908837	4018713	33	9
+Akgün Seramik Pazaryeri	Pazaryeri	2996158	3998585		4
+Şile Halk Pazarı	Eski Ağva Yol Sok, Şile	2960904	4117035		9
+Mudurnu Köy Pazarı	Örencik Köy Yolu Küme Evler 6, Mudurnu	3128083	4057545	17	9
+Osmanlı Halk Pazarı	Atlas Sk. NO: 3, Keçiören	3286220	3999940	33	9
+Guvenevler Sosyete Pazari	Güvenevler Mah, Şehitkamil	3733922	3708834	17	9
+GAZİANTEP ALMACI PAZARI	Karatarla Mah. Nacar Çarşı Cad. No:18 Şahinbey/Gaziantep	3738643	3706183	13	9
+Konya Av Pazarı	Kale Kapısı Cd. No:26/B, Kastamonu	3377351	4137929	33	9
+Bismil Bugday Pazari	Batman Bulvarı 51, Bismil	4069044	3784277	33	9
+Akçaabat Salı Pazarı	Erenler Sk. 12a, Akçaabat	3956728	4102132	33	9
+Furkan Et Pazarı	Akif Saruhan Cd. No:37, Ortahisar	3975923	4099611	33	9
+Kahve Deryası PAZAR	KARADENİZ CADDESİ NO.92, Pazar	4088139	4118011	2	9
+Pazar Adalet Sarayı	Pazar	4094409	4117974		4
+Eski Pazar Yeri Dönercisi	Malgaca Pazarı Sokak No: 5, Urla	2676737	3832247	1	9
+Denizbank Antalya Pazar Şubesi	Ali Çetinkaya Cd. No:9, Muratpaşa	3070845	3688789	12	9
+FIRSATBUL PAZARLAMA IBRAHIM FIRSATBUL	SILIFKE CAD.NO:79/A . AKDENİZ/MERSİN	3462304	3679367	33	9
+Menderes Kapalı Pazar Yeri	Cumaovası Cad 3033 Sok, Menderes	2714056	3825632	33	9
+Oz Bursa Kumas Pazari	Erkmen İş Hanı, Gümüşçeken Cd. No:7, Osmangazi	2906565	4018366	33	9
+Memoli Döner Salı Pazarı	Ahmet Priştina Cd. No 32/4, Çorlu	2781639	4115090	3	9
+Sade Pazar Natural Products	Bâlipaşa Cad. No:17, Fatih	2894662	4101611	33	9
+Burdur Canlı Hayvan Pazarı	Milli Egemenlik Caddesi 82, Burdur	3030564	3774376	33	9
+Pazarbaşı Motor Honda Yeniköy	Köybaşı Caddesi 186A, Sarıyer	2906259	4111595	33	9
+Kayseri 2.el Eşya pazarı	Kayseri 2.El Eşya Pazarı, Atilla Caddesi 4C, Talas	3555251	3868680	33	9
+Kartepe Pazarçayırı Kamp Alanı		3005095	4063631		4
+Pazarcık Demiroğlu Sürücü Kursu	İnönü Caddesi 12, Pazarcık	3728996	3748685	10	9
+Pazarkoy CAYKUR Cay Fabr	Pazarköy, Güneysu	4058443	4100330	33	9
+Pazar kültür ve sanat evi	Karadeniz Caddesi, İş Bankası Yanı, Başar Telatar İş Hanı, Kat: 3, Pazar	4088759	4118055		9
+Pazar Halk Eğitim Merkezi	Pazar	4089141	4117793	10	4
+Ogr Mah Kapalı Pazar Yeri	Öğretmenler Mah, Burhaniye	2694085	3948727	17	9
+Pazar Pazarı Kanaat Gıda Pazarlama	Cami Sokak 3, Akhisar	2783241	3892208	33	9
+Fatih Kadınlar Pazarı-Doğal Gıda	İtfaiye Caddesi 19B, Fatih	2895481	4101721	33	9
+Ali Uğurlu Motorlu Araçlar Pazarlama A.Ş	Plevne Caddesi 170, Mamak	3289447	3994676	33	9
+Truemed Medikal Ürünler Üretim ve Pazarlama A.Ş	Türker Caddesi 15, Ümraniye	2915349	4100065	6	9
+Pazar Yeri Yanı Yasam Alanı	Irmak Kenarı, Çaycuma	3209103	4143241	2	9
+Ziraat Bankası Pazarköy-Nazilli/Aydın Şubesi	Şirinevler Mahallesi Dörtyol Meydanı No: 4 09800 Nazilli Aydın	2832464	3790937	12	9
+Cuma Pazarı	Kepez	3072289	3691740	33	4
+Cuma Pazarı	Hilmi Çakmakçı Cd. No:180, Isparta	3054080	3777735	33	9
+Cumartesi Pazarı	Edremit	2674041	3957025	33	4
+Cumartesi Pazarı	Nazilli	2831375	3791290	33	4
+Cumartesi Pazarı	Salihli	2812288	3848173	33	4
+Perşembe Pazarı	Niğde	3467761	3796706	33	4
+Halk Pazari	Değirmenci, Gazi Cd. No:7, Uzunköprü	2668453	4126913	17	9
+Tahtakale Pazari	Adnan Menderes Blv. No:309-313 D:315, Fethiye	2913209	3665714	33	9
+Cafe Pazar	Yerguzlar Cd. No 43/A, Fethiye	2912078	3665849		9
+Çarşamba Pazarı	Mareşal Fevzi Çakmak Cd. No:34 D:36, Pamukkale	2908351	3776332	17	9
+Pazartesi Pazarı	Hamitler Mah, Osmangazi	2899540	4024279	33	9
+Balık Pazarı	Şahinbey	3733866	3705539		4
+Yalıkavak Pazarı	Tahsildar İbrahim Efendi Cd, Bodrum	2729435	3710184	33	9
+Toros Pazaryeri	2692 Sok, Konak	2717248	3840950	33	9
+Baloğlu Pazarlama	Mustafa Aksekili Sk. No:11, Biga	2724183	4022655	33	9
+Japon Pazari	Eski Tekirdağ Cad. No:7, Çorlu	2779737	4115504	33	9
+Tedarikçim Pazarlama	Demirtaş Organize San. Bölgesi Gonca Sok. No:13, Osmangazi	2907316	4026242	33	9
+Pazar İstanbul	Kars	4309634	4060710	19	4
+Doğu Pazarı	Fatih Sultan Cd. Mısır Çarşısı No:21 D:21	2897083	4101670	17	9
+Cal Pazarı	Çal Merkez	2939762	3808130	17	9
+Uydukent Pazarı	Uydukent Pazarı, Afyonkarahisar	3052825	3878183	33	9
+Pazarcık Helvacısı	m, Bahattin Şeker Cd. no:10, Pazaryeri	2990393	3999544	33	9
+Ekonomi Pazarı	İnönü Cd. no 119, İzmit	2992988	4076628	17	9
+Pazar Belediyesi	Cumhuyet Cad. No:1, Pazar	3628366	4027691		9
+Pazarcık Belediyesi	İstasyon Cd. No:1, Pazarcık	3729299	3748958		9
+İsot Pazarı	Koltukçu Pazarı Yolu 13, Eyyübiye	3878527	3715669	1	9
+İsot Pazarı	Koltukçu Pazarı Yolu 13, Eyyübiye	3878979	3714901	1	9
+Rize Pazarköy		4058366	4100522		4
+Açık Oto Pazarı	Pınar Sk. No:225, Çanakkale	2640816	4011120	33	9
+Cumartesi Pazari Edirne	Edirne	2658202	4166349	2	4
+Mert Ticaret Pazarlama Ltd. Şti.	Mert İnşaat, Ulusal Egemenlik Cd. No:19/A, Marmaris	2827064	3685732	33	9
+Kemer Sebze Pazarı	Kemer	3055896	3660288	33	4
+Mahmutlar Cumartesi Pazarı	Menderes BLV, Alanya	3209830	3648839	33	9
+Kavaklı Çarşamba Pazarı	Kavaklı Mah. Çarşamba Pazarı, Manavgat	3142789	3679317	33	9
+Bodrum OtO Pazari	İbni sina cad no : 1A D:5, Bodrum	2737440	3705489	33	9
+Gümbet Pazar Yeri	Pınar Sk. No:22 D:22, Bodrum	2740373	3703967	33	9
+MUPO Toptan-Pazarlama	EGE MAH.408 SOKAK ÖZSÜRÜCÜ SUİTES A BLOKA Blok, Kuşadası	2727918	3786275		9
+Kavakçeşme Köy Pazarı	Kavakçeşme köy pazarı Kavakçeşme Malkara	2702672	4085333	17	9
+Yaşar Birleşik Pazarlama	Kemal Paşa Asfaltı, Pınarbaşı Sokak No: 317, Bornova	2723914	3843846		9
+Kanaat Gıda Pazarı	İstasyon Cd, Yunusemre	2733024	3865274	17	9
+Gönen Kapalı Pazarı	100, Gönen	2766352	4010152	33	4
+Karademir Et Pazarı	Belediye Cd. Büyükhan İş Merkezi No:67, Salihli	2813704	3848570	33	9
+Pazartesi Kültür Sanat	Sunullah Caddesi 10, Bandırma	2796999	4035197	2	9
+Muğla Pazar Yeri	Muğla Açıkhava Pazarı, Menteşe	2836598	3721479	33	9
+Eriş et pazarı	Yavuzbey Sk. No:5 D:A, Süleymanpaşa	2751361	4097781	33	9
+Güzelyurt Çarşamba Pazarı	23 Sok, Esenyurt	2866558	4101111	17	9
+Premier Elektronik Pazaryeri	1430. Sk No:3/31, Bağcılar	2881618	4104474	33	4
+Luleburgaz Halk Pazarı	Eski İstasyon Cad, Lüleburgaz	2734468	4139988	33	9
+Çanta Et Pazarı	Atatürk Blv. No: 91, Silivri	2808462	4107694	33	9
+Arnavutkoy Salı Pazarı	Anadolu Mahallesi, Arnavutköy	2875133	4119052	17	9
+Dogu Et Pazari	İtfaiye Cad, Tezgahçılar Sk. 13/A, Fatih	2895457	4101706	33	9
+Pazar Başı Cami	Kabzımal Sk. No:4, Üsküdar	2902897	4101770	8	9
+Rami Sosyete Pazarı	Eyüpsultan	2891807	4104756	19	4
+Besiktas Sosyete Pazarı	Beşiktaş, Şişli	2900109	4104955	33	9
+Defile Enstitu Pazari	Gazi Bulv Balcı Pasajı No:5 No:99 D:4, Merkezefendi	2908527	3777906	33	9
+Dinar Salı Pazarı	Hal Pazarı Küme Evler 43, Dinar	3016115	3806856	17	9
+Tunalı Persembe Pazarı	Barişmak Sokak, Tepebaşı	3052260	3978551	33	9
+Hasarli Oto Pazari	46001. Sk, Seyhan	3525370	3699083	33	4
+Konya Medine Pazarı	Konya Cd. 83/a, Cihanbeyli	3292598	3865641	33	9
+Ayrancı Antika Pazarı	Elçi Sokağı, Çankaya	3284595	3990259	33	9
+Rasgele Balık Pazarı	Hollanda Cd. No:7, Çankaya	3285769	3986768	1	9
+Filanka Kitap Pazarlama	660. Sk. 14/ A, Altındağ	3285780	3995696	33	4
+Pendik Semt Pazarı	Doğu Mah, Pendik	2924531	4087422	1	9
+F&H Emlak Pazarlama	Fatma Kadın Sk. ibak apt no.21/A Dükkan No:B, Kadıköy	2908824	4096325		9
+Villa Projeler Pazarlama	kw viya karsiyaka, Sancaktepe	2923664	4097772		9
+Cumartesi Pazarı Sultanbeyli	Yunusemre Cad, Sultanbeyli	2927084	4097816	17	9
+Basiskele Persembe Pazarı	Millet Cad, Başiskele	2993239	4071268	17	9
+Emin Avcı Pazarı	Ihsaniye Mah Tahvil Mehmet Paşa Cad, Bolu	3161123	4073736	33	9
+Özler Lezzet Pazarı	Ovacık Mah. D-100 Karayolu Cad. No:10/1 Başiskele, İzmit	2997236	4076053	1	9
+Çağdaş Yeni Pazar	Gıda Toptancılar Sitesi No:4, 41040, İzmit	2994422	4076121	17	9
+Demircan Pazarlama Emlak	100.Yıl Mahallesi 1077 Sokak No:1 Süleyman Ünal Apt. A/1 A/2, Karabük	3266458	4122517		9
+MK Yatirim Pazarlama	67. Sk, Atakum	3625745	4133854		4
+Pazarcık Cumhuriyet Ortaokulu	A. Şevket Özek Caddesi 1, Pazarcık	3729493	3748514	10	9
+Merzifon Pazar Alani	Merzifon	3545707	4087455	17	4
+Pazar Yeri Yukarıbayır	Turan, Şahinbey	3736842	3704710	17	9
+Şehri Antep Pazarı	Mustafa Kökmen Bulvari 26/A, Nizip	3780086	3701098	17	9
+Altinşehir Semt pazarı	Altınşehir Mahallesi, Adıyaman	3826762	3775960	17	9
+Mercan ET Pazari	711. Sk. No:18, Ortahisar	3968256	4099715	33	4
+Pazaryolu çay ocağı	Değirmendere Sk, Pazaryolu	4077379	4041409	2	9
+Ufuk Gida Pazari	Taş Sk. No:31, Giresun	3838286	4091280	17	9
+Tamzara Ekolojik Pazarı	Apart Otel, Prof.Dr.Muharrem Özsan Caddesi 62, Şebinkarahisar	3843532	4032696		9
+Okudan Köy Pazarı Yöresel	Osman Hamdi Bey Cd. no.25, Çanakkale	2641990	4013612	17	9
+Altınköprü Et ve Piliç Pazarı	Muradiye, Hayrabolu Cd. No:52, Uzunköprü	2668915	4126872	33	9
+Binevler Kapalı Pazar Yeri	Haşim İşcan 2. Sokak 15, Edirne	2658224	4166307	33	9
+Kuşçu Et Ve Tavuk Pazarı	3156. Sk, Serik	3110424	3691830	33	4
+Profilo - Merkez Pazarlama Selcuk	Kızılay Cd. No:8 D:B, Selçuk	2737218	3794958	33	9
+Yesilova Yeni Pazar Yeri	Yesilova Mah, Bornova	2720643	3843555	33	9
+Çamdibi Katlı Pazar Yeri	Bornova	2719309	3843539	19	4
+Selatin Organik Köy Pazarı	Germencik	2749874	3797077	33	4
+Girginler Market Çarşamba Pazari	Salihli	2813503	3848619	33	4
+Murat Pazarcık Sanat Atölyesi	Yüzüncüyıl Mahallesi Uğur Mumcu Bulvarı Arena AVM No: 53 B Kat 1, Nilüfer	2890049	4021936	21	9
+Gunesli Kervan Balik Pazari	Hürriyet Mahallesi Menderes Caddesi 23/A (eski, çarşamba pazarı, Bağcılar	2883022	4102895		9
+Malatya Arapgir Gıda Pazarı	Mevlanakapı Cd. No:31, Fatih	2892372	4101344	33	9
+Pazariçi Köprülü Çay Bahçesi	İdris Köşkü Cd. No:36, Eyüpsultan	2893314	4105740	2	9
+Yukari Pazar Uzun Carsi	Yukari Pazar Uzun Çarşı, Burdur	3028614	3771807	28	9
+Kurtuluş Kapalı Halk Pazarı	İnal Sokak 11, Odunpazarı	3052598	3977209	33	9
+Gercek Istanbul Sosyete Pazari	Erler, Dumlupınar Blv, Çankaya	3270163	3990562	33	9
+100. Yıl Semt Pazarı	85183. Sk. 20/A, Çukurova	3524887	3704772	33	4
+Antep Doğal Gıda Pazarı	Dikmen Caddesi, Migros Karşisi 322/C, Çankaya	3283415	3987465	18	9
+Ortaköy Belediyesi Hayvan Pazarı	Aşağı, Balcı, Ortaköy	3408459	3872313		9
+Gursoy Tir Pazari and Nakliyat	Tuzla	2935688	4090705	33	4
+Solo Pazarlama & Modern Evye	Karadeniz Caddesi 81B, Ataşehir	2917017	4099023	1	9
+Alfatek İhracat İthalat ve Pazarlama A.Ş.	63. Sk. No:4, Ataşehir	2919180	4098373		4
+Erçal Kamyon Tır Pazarı	Atatürk Bulvarı 1, Tekkeköy	3645291	4122398	33	9
+Agva Hediyelik Esya Pazarı	Göksu Apart Otel, Ahmet Yesevi Sokak 5, Şile	2985192	4113738	33	9
+Kaynarca Kapalı Pazar Yeri	Sakarya Kaynarca Hüsnü Aydın Cad	3030449	4103315	1	9
+Pazarcık Vergi Dairesi Müdürlüğü	Prf. Dr. Faruk Özer Cd. No:89, Pazarcık	3729574	3748890		9
+RCZ Dijital Pazarlama Merkezi	85097 Nolu Sokak 13, Şahinbey	3733313	3703723		9
+Doğu Yaka Pazar Yeri	Çarşamba	3673611	4120294	19	4
+Suluova Kapali Pazar Yeri	Orta Mah, Suluova	3564748	4083645	33	9
+Baklavacı Güllüoğlu Elmacı Pazarı	Prof. Muammer Aksoy Blv. No:34, Şehitkamil	3736974	3706896	33	9
+Elmacı Pazarı Kasapbaşı Gıda	Şahinbey Merkez Suyabatmaz Mah. Nasıroğlu Çarşı İçi Elmacı Pazarı No:9	3738690	3706134	33	9
+Cigdem Besni Sire Pazarı	Yeni Besni mahallesi yeni Besni yeri yol 6 sokak kapı no 6b Besni	3786250	3769160	17	9
+Pazar 1 Nolu Asm	Eski Rize Hopa Yolu No:34, Pazar	4088247	4118016	6	9
+Pazar Cadde Pide & Kebap	Tahsin Bekir Balta Cad No:2/A, Pazar	4089087	4118127	1	9
+Erzurum Pazaryolu Gülçimen Köyü Derneği	3111. Sokak 14/c, Karabağlar	2711960	3838865		9
+Kırkagac Pazar Yeri Dugun Salonu	Pazar Yeri, Kırkağaç	2767241	3910216		9
+Kelemençe Gıda Tüketim Maddeleri Pazarlama	Gazi Osman Paşa Mah. OSB 4. Cadde No:6, Altıeylül	2785410	3958654		9
+Saruhan Mahallesi Kapalı Pazar Yeri	"1 Sok, Merkez", Merkezefendi	2898156	3779681	17	9
+Pinarhisar Belediyesi Kapali Pazar Yeri	İhlas Evleri Karşisi, Pınarhisar	2751306	4162292	19	9
+Digienseo - Dijital Pazarlama ve SEO Ajansı	Bahçelievler Mahallesi Prof. Dr. Necmettin Erbakan Bulvari Elit İş, Serdivan	3037799	4076696		9
+Dr. Erdal Pazar Çocuk Kliniği	Ahmet Ergüneş Sk. Altun İş Merkezi No:21 Kat:4, D:15, İzmit	2994715	4076419	6	9
+Vezirköprü 2. El Eşya Pazarı	107. Sk. no:12, Vezirköprü	3546150	4114322	33	4
+Efe Park Yoresel Urunler Pazarı	Ömer Derindere Bul No:367, Osmancık	3486340	4097021	1	9
+Zile Kapalı Sebze & Meyve Pazarı	Zile	3588876	4029854	33	4
+Terme Tarihi Merkez Pazar Camii	Terme Cumhuriyet ve 15 Temmuz Milli İrade Meydanı	3697178	4120838	8	9
+Ozgurluk Uzay Catılı Pazar Yeri	Özgürlük Mah, Şehitkamil	3736790	3708920	17	9
+Ural Medikal Ticaret Ve Pazarlama Anonim Şirketi	Yavuz Selim Mahallesi Cumhuriyet Caddesi No.72-1 Çavuşbaşı Kavacık, Beykoz	2915959	4107243	33	9
+T.C Saglık Bakanlıgı Pazarcık Devlet Hastanesi	Bağdinsağır mah. 1061.sokak No4A Pazarcık/Kahramanmaraş	3730467	3749176	6	9
+T.C Sağlık Bakanlığı Pazarcık Devlet Hastanesi	Bağdinsağır mah. 1061.sokak No4A Pazarcık/Kahramanmaraş	3732317	3750303	5	9
+Kılıçoğlu Cam Pazarlama Ve Pvc Isıcam imalat Tic.Ltd.Şti	3. Cadde 34, Karaman	3330790	3721240		9
+Duzkent Yapi Gayrimenkul Pazarlama Ticaret Limited Sirketi	Düzce Akçakoca Yolu 74D	3116661	4085503		9
+Ugur Sebze Meyve Halk Pazari Tosya Yolu	Rauf Denktaş Cd. No:106, Kastamonu	3379765	4140673	17	9
+MERT kamyon tır dorse iş makinası pazarı	Batı Çevre Yolu 1, Onikişubat	3691646	3756908		9
+Vestel Ibrahimli Yetkili Satis Magazasi- Ugur Pazarlama	İbrahimli Yüksek, Abdulkadir Aksu Blv. No:58 Bina Altı, Şehitkamil	3734025	3707265	33	9
+Mercedes-Benz Vangölü Motorlu Araçlar Pazarlama ve Yatırım	Selim Bey Mah. İpekyolu Cad. Kurtuluş Parkı Karşısı	4337169	3850146	33	9
+Pazarium	Davutpaşa Caddesi 44, Esenler	2888430	4103524	33	9
+Sosyete Pazarı	Fevzi Çakmak Cd. No:212/A, Buca	2716421	3840296	33	9
+Cuma Pazarı	Setboyu Cad, Çanakkale	2641117	4014427	33	9
+Cumartesi Pazarı	Melek Sok, Kırklareli	2722759	4172986	33	9
+Salı Pazarı	Talatpaşa Cd. No:210, Kağıthane	2899431	4107991	17	9
+Perşembe Pazarı	Hamzabey Mah, Mustafakemalpaşa	2840970	4003774	33	9
+Medine Pazarı	1 Eylül Cd. No:9/A, Uşak	2940347	3867957	33	9
+Ortaca Pazarı	Ortaca	2876427	3683598	33	3
+Çarşamba Pazarı	Stadyum Sok, Soma	2761062	3918257	33	9
+Hicaz Pazari	Mimar Kemalettin Cad./1333 Sok. No:16, Konak	2713597	3842365	19	9
+Pazartesi Pazarı	Silifke	3393517	3637379	17	3
+Amerikan Pazarı	64003. Sokak 35, Seyhan	3532003	3699679	19	9
+Balık pazarı	Sahne Sokak 4, Beyoğlu	2897751	4103426		9
+Bostanlı Pazarı	Hasan Ali Yücel Blv. Bostanlı Sahil Yolu, Karşıyaka	2708891	3846074	17	9
+Çandarlı Pazarı	Çandarlı Çarşı, Dikili	2693432	3893804	33	9
+Halı Pazarı	Ercan21 sitesi, 217. Sk. altı, Kayapınar	4018634	3793819	33	9
+Atça Pazaryeri	Sultanhisar	2821499	3788718	33	3
+Pazar Cami	İstiklal Cd. No:94, Alaşehir	2851413	3835088	8	9
+Pazar Cami	Pazar Cami Sk. No:3, Menteşe	2836444	3721841	8	9
+Zahire Pazarı	Tarlabaşı Cd. 21 A, Karesi	2788651	3965407	33	9
+Buyukcekmece Pazarı	Bulut Sok, Büyükçekmece	2860098	4101835	17	9
+Osmanli Pazar	Divanyolu Cd. No:15 K:3 D:313, Fatih	2897390	4100814	33	9
+Antcam Pazarlama A.Ş.	Organize Sanayii, Döşemealtı	3062225	3708420		9
+Led Pazari	Aziziye Cd. No:18, Karatay	3250173	3787222	33	9
+Ergün Pazaristanbul	İsmet Paşa Cd. No:18, Kırşehir	3415866	3914348	33	9
+Kemah Pazarı	Bosna Blv 22/A, Üsküdar	2908167	4102696	17	9
+Pazaryeri Çarşı	Pazaryeri	2990319	3999552		3
+Tencere Pazari	Akçacami Caddesi 28/b, İzmit	2992948	4076566		9
+PAZAR Kaymakamlığı	Demokrasi Meydanı No:9, Pazar	4088647	4117969		9
+Pazar Mosque	Haşimiye Meydanı, Eyyübiye	3879063	3714890	8	9
+Erzurum Pazaryolu	21haziran mahlesi, Pazaryolu	4077335	4041470		9
+Antalya Cumartesi Pazarı	Kültür Mah, Kepez	3065867	3690471	17	9
+Hisaronu Pazaryeri Meydanı	Oludeniz Belediyesi Ovacik Koyu Hisaronu Pazar Yeri, Fethiye	2913973	3657027	17	9
+Alanya Halı Pazarı	Eczacılar Sokak 13, Alanya	3199876	3654517	19	9
+ANTEP Pazarı Baharatçı	Cengiz Topel Caddesi 72A, Akdeniz	3461843	3679405	33	9
+MUPO Toptan-Pazarlama	EGE MAH.408 SOKAK ÖZSÜRÜCÜ SUİTES A BLOKA Blok, Kuşadası	2726946	3786106		9
+Saka Et Pazararı	Güre Köy Meydanı, Edremit	2689479	3961351	1	9
+Aytepe Salı Pazarı	Komagene Etsiz Çiğ Köfte, Zübeyde Hanım Caddesi 17, Efeler	2784495	3785111	33	9
+Aydın Hayvan Pazarı		2785655	3779999	33	3
+Çarsamba Pazar Yeri	Çarşamba Çay Evi, 150. Sokak 34, Akhisar	2784423	3891731	33	9
+Akhisar Çarşamba Pazarı	Akhisar	2784264	3891823	33	3
+Odemis Sali Pazari	Ödemiş	2798076	3823508	33	3
+Ödemiş Tavuk Pazarı	İstasyon Cad, Ödemiş	2797664	3822495	17	9
+Kiraz Hayvan Pazarı	Kiraz	2820649	3822657	17	3
+Sındırgı Pazar Yeri	Sındırgı	2817807	3924002	33	3
+Zahire Pazarı Cami	Demir Sk. No:14, Karesi	2788563	3965585	8	9
+Mara Dağıtım ve Pazarlama	100. Sok No:15, Nilüfer	2893218	4021331	33	9
+Bursa bat pazari	Kayhan Tamburacılar Sokak 1-9 16230 Osmangazi/Bursa Türkiye, Osmangazi/Bursa, Türkiye	2906899	4018457	33	9
+Karahasanlı Pazar Yeri	Karahasanlı Mah, Merkezefendi	2902056	3780572	33	9
+Hurriyet Cumartesi Pazari	Hürriyet Mah, Süleymanpaşa	2755227	4098638	17	9
+Malatya Pazarı Kuruyemişçilik	Malatya Pazarı Kuruyemişçilik E-5 Karayolu Üzeri Ceylan Çiftliği, Büyükçekmece	2854043	4101315	17	9
+Yeşilova Salı Pazarı	Sakarya Cd. No:10, Küçükçekmece	2878573	4099363	17	9
+Mimaroba Cuma Pazari	Mimaroba, Büyükçekmece	2854082	4100680	33	9
+Vize ihlas pazarlama	Atatürk Cd. 146 A, Vize	2777017	4157076	33	9
+Kadesan Grup Pazarlama A.Ş.	29 Mayıs Caddesi 25, Arnavutköy	2861226	4114615	33	9
+Ocak Gıda Pazarlama	Megacenter Sitesi A Blok No:508-510, Bayrampaşa	2889057	4105309	33	9
+Ortaköy Antika Pazarı	Ambarlıdere Sk. no:9, Beşiktaş	2902266	4105594	33	9
+Yıldız Silah Pazarlama	Seymen Cd. No:19, Burdur	3029491	3772626	33	9
+Denizli Sosyete Pazarı	Deliktaş Mahallesi Fevzi Çakmak Bulvari No:19, Denizli Pamukkale	2909778	3778024	19	9
+İstanbul sosyete pazarı	Yeni İstanbul Cd. No:24, Selçuklu	3249872	3790943	19	9
+Uluönder Kapalı Pazaryeri	Yeşim Sk. No:2, Tepebaşı	3047724	3978718	33	9
+Sosyete Pazarı 222	Gaffar Okkan Caddesi No:2/E Tepebaşı/Eskişehir	3051905	3978806		9
+Çayırbağ Hayvan Pazarı	Çayırbağ kasabası, Afyonkarahisar	3052171	3887114	33	9
+Sarayönü Buğday Pazarı	Dumlupınar Cad, Sarayönü	3241584	3825620	17	9
+Tarihi Kadınlar Pazari	Akmescit Mah.228 Sk, Afyonkarahisar	3053598	3875417	33	9
+Elektronik Pazarı ve Oyuncak	Emin Erişingil Blv. No:12, Niğde	3468112	3797205	33	9
+Ilhanli Semt Pazari	Aydınlık Cd. No:59, Niğde	3469480	3796673	33	9
+Yapracık Semt Pazarı	Evliya Çelebi Caddesi, Etimesgut	3255239	3984312	19	9
+Yaşar Av Pazarı	Hükümet Caddesi 35, Yerköy	3446850	3964003	33	9
+Yemenli Hac Pazarı	Eti Sk. No:12, Altındağ	3285826	3994320	33	9
+Yenisehir Sosyete Pazarında	Aksu Caddesi 9, Çankaya	3285807	3992744	33	9
+Kahraman Kardeşler Pazarlama	Ereğli Cd. No:37, Altındağ	3291013	3995673	33	9
+Pazaryeri İlçe Hastanesi	Pazaryeri	2990107	4000204	5	3
+Pazarköy Eğitim Spor	Cad, Akyazı	3065341	4066488		9
+Beypazarı Kapalı Pazaryeri	Beypazarı	3191309	4015413	33	3
+Arifoğlu Gaziantep Pazarı	fatih sultan mehmet mahallesi uluışık caddesi no 47/1 kartepe kocaeli	3001624	4074178	33	9
+Adapazarı Araba Pazarı	Sanayi Caddesi, Adapazarı	3042016	4079679	33	9
+Yayla Ucuzluk Pazarı	Askerlik Şubesi Karşısı, Akdağmadeni	3588013	3966105	33	9
+Pazar Hukumet Konagı	Şehit Hüseyin Kocabaş Ortaokulu, Pazar	3628432	4027665		9
+Cafe Botanica Pazarcık	atatürk parkı Cafe Botanica, Pazarcık	3727833	3748199	2	9
+Pazarcık Çimko İlkokulu	Piyade Onbaşı Ahmet Yiğit Cd, Pazarcık	3729366	3749237	10	9
+Pazarcık Babosun Yeri	Pazarcik	3729123	3748819	1	3
+Almacı pazarı REİSOĞLU	Gaziler Caddesi 2, Şahinbey	3738700	3706110	33	9
+Kırmızılar Tır Pazarı	60119 CAD ANIL OTOPARK NO: 1, Şehitkamil	3744933	3708772	33	9
+Kayıran Av Pazarı	Cumhuriyet Caddesi 22, Doğanyurt	3346136	4200610	33	9
+Vakfıkebir Pazar Yeri	Vakfıkebir Pazaryeri	3927641	4104608	17	9
+Pazar Rize Noterliği	Karadeniz Cd Kat 2, Pazar	4088888	4118105		9
+Izmir Hatay Pazar Yeri	255. Sokak, Konak	2711024	3840348	33	9
+Aliağa Kapalı Pazar Yeri	Aliağa	2696628	3879376	33	3
+Ev-ka 3 Pazaryeri	126/13. Sokak 4, Bornova	2725087	3846968	33	9
+Susurluk Belediyesi Kapalı Pazaryeri	Susurluk	2816272	3991981	17	3
+Çuhadaroğlu Metal Sanayi̇ Ve Pazarlama A.Ş.	6. Sokak, Beylikdüzü	2866851	4099578		9
+Yeniçiftlik Kapalı Pazar Yeri	Marmaraereğlisi	2784735	4100855	17	3
+Sistem Teknik Arastirma ve Pazarlama	Anadolu Cd. 105/B, Esenler	2886722	4106070	33	9
+Babaeski Belediyesi Kapalı Pazaryeri	Cumhuriyet Caddesi, Babaeski	2709687	4143187	33	9
+Pazartürk Fuar ve Sergi Alanı	bahçeşehir 2. kısım mahallesi atatürk bulvarı pazartürk kapalı pazar, Beyoğlu	2896827	4102596		9
+Bağbaşı Açık Pazar Yeri	bagbasi, Pamukkale	2912844	3773747	33	9
+Reklam5 - Dijital Pazarlama Ajansı	Büyükdere Caddesi No:118 K:4 Esentepe Mahallesi, Şişli	2901200	4106927		9
+Akyıldız Plastik Pazarlama Limited Sti	Sümer Mah, Merkezefendi	2908270	3780250	33	9
+Denizli Açık Oto Pazarı	Merkezefendi	2910251	3780251	33	3
+Etimesgut Emirler Medine Pazarı	1965. Sk. No:14 D:B, Etimesgut	3263431	3995327	19	3
+Mavi Bulvar Semt Pazarı	Mavi BLV. Karaafat Cad, Seyhan	3530648	3702839	33	9
+Mahfesığmaz Kapalı Semt Pazarı	Çukurova	3530333	3704082	33	3
+Öztaşkın Pazarlama Damla Su	1553. Sokak 9, Çankaya	3280799	3988192	33	9
+Tatlıkuyu Kapalı Pazar Yeri	Gebze Tatlıkuyu	2944334	4079015	17	9
+Petözel - Türkiye'nin Petshop Pazaryeri	Küçükbakkalköy Mahallesi Selvili Sokak Canan Business Plaza No:4/20, Ataşehir	2912605	4097991		9
+Kaçmaz Kamyon Tır Pazarı	Eyüp Sultan Mah. Mehmet Akif Cad, Yadigar Sokağı No:54, Sancaktepe	2921437	4098095	33	9
+Başak Gıda Dağıtım Pazarlama San. ve Tic. A.Ş.	Uzungöl Caddesi 10-12A, Sancaktepe	2924619	4100273	17	9
+Parkdo Gıda Üretim ve Pazarlama	Akşemsettin Cd, İskilip	3447273	4073219	1	9
+Karasu Belediyesi Halk Pazari	Pazar Cd. No:24, Karasu	3069322	4109753	19	9
+Yukarı Mahalle Yöresel Pazarı	Mualim Aziz Sokak 10, Akçakoca	3111264	4108267	19	9
+Cadde Meyve ve Sebze Pazarı	Candan Sk. No:1, Devrek	3195756	4121927	17	9
+Pazarcık İlçe Tarım Müdürlüğü	Pazarcık	3729117	3749010		3
+Terme Tarihi Pazar Camii	Cumhuriyet, Terme, Samsun, Türkiye	3695479	4121357	2	9
+Geciroglu Halk Gida Pazari	Fatsa Cd. No:85, Kumru	3726595	4087520	17	9
+Pazaryeri Nohutcusu Adil Usta	Kalender Sk. No:28, Şahinbey	3738818	3705921	3	9
+Özkılıçlar Tır kamyon pazarı	5. Sokak, Nizip	3775992	3698481		9
+Rediks Yapı Malzemeleri Pazarlama A.Ş.	Organize San. Bölgesi 3. Kısım 24. Yol, Elazığ	3929852	3862561	33	9
+Rediks Yapı Malzemeleri Pazarlama A.Ş.	Organize San. Bölgesi 3. Kısım 24. Yol, Elazığ	3922479	3867014	33	9
+Bayramiç Değişim Üretim Ve Pazarlama Kooperatifi	Kıbrıs Cd. No: 113/B, Bayramiç	2660008	3981186	33	9
+Başoğlu Balık Kepez Balık Pazarı	Başoğlu Balıkçılık, Fabrikalar Mahallesi Şehit Barış Akkabak Caddesi, Kepez	3066659	3690727	1	9
+İnterkan Sanayi Malzemeleri Üretim ve Pazarlama A.Ş.	Erguvan Caddesi 10, Nilüfer	2892826	4023269		9
+Elifoglu Ciftligi Kapalı Pazaryeri Girisi	Menteşe Kapalı Pazar Yeri	2836599	3721524	33	9
+Ege Pazarından Doğal ve Yerli Ürünler	Şeyh Mahallesi Gn. Mustafa Muğlalı Caddesi No:33/A, Menteşe	2836668	3721811	17	9
+Elvan Group/Cici Pazarlama Ve Ticaret Aş.	Bahçelievler	2881836	4101720		3
+Mutlu Et Et ve Tavuk Pazarı	1031. Sk. No:14/B, Esenler	2887267	4104545	33	3
+Dumlupınar Üniversitesi Pazarlar Meslek Yüksekokulu	Pazarlar	2912387	3899768	11	3
+Ziraat Bankası Pazarlar/Kütahya Şubesi	Turgut Özal Mahallesi Simav Caddesi No: 3 A 43530 Pazarlar Kütahya	2912373	3899508		9
+Şelale Manav Market halk pazarı	Atatürk Blv. 24A, İncesu	3518521	3862243	17	9
+Memişoğlu Sanayi Ticaret ve Pazarlama Kayseri	Sanayi Mahallesi 6001 Caddesi no: 63, Kocasinan	3547200	3872388	33	9
+Novasta Web Tasarım ve Dijital Pazarlama	Yeşilbağlar Mahallesi Kaptan Sokak No:19/41, Pendik	2922723	4089505		9
+İSPADER - İspir & Pazaryolu Dernekler Birliği	Güvercin Sokağı No:6, Sancaktepe	2921410	4095855		9
+Ziraat Bankası Pazaryeri/Bilecik Şubesi	Çarşı Mahallesi Bahattin Şeker Caddesi No: 17 11800 Pazaryeri Bilecik	2990399	3999551	12	9
+Tokat / Pazar Üzümören İlkokulu /Ortaokulu	Tokat, Pazar	3618753	4021867	10	9
+Ziraat Bankası Pazar/Tokat Şubesi	Atatürk Caddesi No: 29 60800 Pazar Tokat	3628507	4027765	12	9
+Armar Dayanıklı Tüketim Malları Pazarlama Ltd	Kahramanmaraş-10. Cadde 36, Onikişubat	3685281	3758530	33	9
+Ziraat Bankası Pazarcık/Kahramanmaraş Şubesi	Menderes Mahallesi Kartalkaya Bulvari No: 91 46700 Pazarcık, Kahramanmaraş	3729330	3748964	12	9
+Pazarcik Dinlenme Tesisleri"Onur Cincil""	Trabzon Arakli Pazarcik	3996585	4059369	1	9
+Ziraat Bankası Pazaryolu/Erzurum Şubesi	21Haziran Mahallesi İstiklal Caddesi No: 4 A / 1 25930 Pazaryolu, Erzurum	4077316	4041465	12	9
+Ziraat Bankası Pazar/Rize Şubesi	Pazar Mahallesi Prof.Dr.Mehmet Haberal Caddesi No: 37 53300 Pazar Rize	4088608	4118047	12	9
+Raker Mağazacılık Pazarlama Ticaret Limited Şirketi	6121 Sokak No:10/2 Bornova/İzmir	2723900	3842835	33	9
+Mudanya Sosyete Pazarı / Mudanya Giyim Pazarı	İstasyon Caddesi 41A, Mudanya	2889473	4037046	33	9
+Mudanya Sosyete Pazarı / Mudanya Giyim Pazarı	İstasyon Caddesi 41A, Mudanya	2888973	4037047	33	9
+Göksu İkinci El ve Spot Eşya Pazarı	Yaşar Doğu Sk. No:26, Kapaklı	2798048	4132951	33	9
+Üçgen Yazilim Danışmanlık Bilgisayar ve Makine Sanayi Pazaryeri	Eğitim Mah. Ahsen Sok. No:10 Sadıkoğlu 1 İş Mrk. K:3 D:72 Hasanpaşa, Kadıköy	2904156	4099228		9
+Bağlarbaşı Pazarlama ve Perakende Mesleki ve Teknik Anadolu Lisesi	Cumhuriyet Cd. Bağlarbaşı Spor Salonu No:60, Üsküdar	2903408	4102615	10	9
+Özcan Kardeşler Market Gıda Pazarlama ve Şans Oyunları Ticaret Limited Şirketi	İmrahor İlyasbey Cd. no : 93, Fatih	2892670	4099566	33	9
+Gebze Erzurum Ili Pazaryolu Ilcesi Goztepe Koyu Kultur ve Yardimlasma Dernegi	İstasyon Mah Şehit Micahit Okur Cad, 1411. Sk. No:11, Gebze	2941304	4078636		9
+Salı Pazarı	Dörtyol Bulvarı 7A, Kemer	3055789	3660284	33	9
+Persembe Pazarı	Barbaros Cad, Ayvalık	2669122	3931608	33	9
+Perşembe Pazarı	Gülveren Caddesi 23, Manavgat	3144438	3678296	33	9
+Halk Pazari	Kahramanlar Sk. No:18, Bafra	3591818	4157383	17	9
+Çarşamba Pazarı	Erenler	3040445	4076238	33	3
+Japon Pazarı	Sivrihisar-1 Cd. No:31, Tepebaşı	3052157	3977568	33	9
+Pazar Cami	Burdur	3028553	3772192	8	3
+Zahire Pazarı	Pıyız Arasta, Saatlikule Caddesi 30, Menteşe	2836439	3721823	2	9
+Hatay Pazarı	Öğretmenler Cd. No:65, Avcılar	2872064	4097686	33	9
+İstanbul pazar	İstanbul Avm, Davutpaşa Caddesi 47, Esenler	2888478	4103490	33	9
+Gündüz Pazarlama	Gedikpaşa Camii Sok. No:1, Fatih	2896754	4100779	33	9
+TED Pazarlama	HOBYAR MAH.HAMİDİYE CAD.DOĞUBANK İŞ HANI NO:10 KAT:5 ODA 544, Fatih	2897499	4101535	33	9
+Istinye Pazarı	Pınar Mh, Sarıyer	2903325	4111038	25	9
+Pekmez Pazari	Pekmez Pazar Sokak 51, Kütahya	2997662	3941895	33	9
+Sanayi Pazarı	Hendem Caddesi 21B, Ümraniye	2914715	4100224	33	9
+Sarimsak pazarı	alatarla Köyü Taşköprü kavşağı yanı	3402465	4148833	17	9
+Yöre Pazarım	47. Sokak, Erzincan	3946352	3976309	17	9
+Pazar Öğretmenevi	Eski Rize Hopa Yolu 38a, Pazar	4090315	4118195	4	9
+Cunda Tarihi Pazar	Mevlana Cd, Ayvalık	2665734	3933201	33	9
+Marmaris Köylü Pazarı	32 Sokak, Marmaris	2827630	3685446	33	9
+Kas Pazar Market	Uğur Mumcu Caddesi, Kaş	2963663	3620223	33	9
+82 Sali Pazari	Akdeniz Cd, Kemer	3054829	3659614	33	9
+Kapalı Pazar Yeri	16 D 30 Ağustos Egekent Kapalı Pazar Alanı İçi Yolu 16 D, Menemen	2704870	3855517	17	9
+Aykuştur Halk Pazarı	Cengiz Topel Cd, Kuşadası	2726138	3776135	17	9
+Aslancan Hali Pazari	2702. Sk, Tarsus	3489194	3691875	33	3
+Kent2 Pazar Yeri	Egekent2 Pazaryeri̇, Menemen	2704870	3855517	17	9
+Edremit Pazartesi Pazarı	İleri̇ Caddesi̇, Edremit	2703062	3958932	33	9
+Bodrum Pazar Yeri	Reisoğlu Hacı Halil Efendi Sokak, Bodrum	2743354	3703817	33	9
+İncirliova Köylü Pazarı	İncirliova	2772488	3785353		3
+Kemalpasa Medine Pazari	Öğretmen Tahir Tunca Cd. No:37, Kemalpaşa	2741858	3842897	33	9
+Ankara Gida Pazari	872. Sk. No:141, Konak	2713413	3841895		3

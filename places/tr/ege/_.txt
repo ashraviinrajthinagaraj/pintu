@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_60_81 3_53_77 3_53_76 3_67_72 3_52_79 3_54_76 3_52_80 3_65_75 3_53_79 3_58_80 3_61_73 3_58_82 3_55_75 3_56_75 3_53_78 3_54_75 3_52_78 3_52_81 3_53_81 3_55_79 3_53_83 3_56_73 3_55_73 3_58_77 3_78_77 3_55_77 3_61_77 3_57_73 3_72_72 3_54_77 3_60_78 3_54_74 3_59_72 3_58_73 3_64_75 3_69_73 3_57_82 3_76_80 3_58_72 3_60_72 3_54_83 3_81_74 3_57_80 3_56_74 3_70_74 3_63_73 3_64_72 3_64_73 3_66_73 3_68_73 3_63_81 3_56_76 3_73_81 3_61_79 3_68_76 3_59_80 3_62_73 3_55_76 3_54_82 3_61_75 3_58_79 3_72_78 3_57_81 3_59_81 3_67_81 3_65_79 3_54_73 3_60_82 3_58_81 3_57_78 3_58_75 3_55_83 3_69_77 3_54_78 3_60_75 3_60_76 3_54_80 3_75_75 3_54_79 3_62_82 3_54_81 3_64_82 3_72_80 3_56_80 3_59_74 3_57_76 3_76_81 3_55_78 3_55_74 3_72_73 3_57_75 3_73_80 3_56_79 3_59_78 3_70_73 3_57_77 3_55_80 3_58_76 3_63_80 3_57_79 3_55_81 3_55_82 3_56_82 3_61_74 3_72_82 3_68_78 3_59_75 3_76_76 3_58_78 3_59_77 3_59_76 3_60_79 3_62_77 3_63_76 3_64_79 3_60_77 3_64_76 3_65_76 3_67_76 3_67_75 3_69_75 3_71_76 3_87_75 3_71_74 3_70_79 3_70_77 3_71_77 3_65_80 3_69_81 3_77_74 3_59_82 3_61_80 3_65_81 3_71_81 3_61_81 3_61_82 3_63_82 3_65_82 3_62_81 3_70_82 3_72_74 3_73_82 3_71_83 3_73_75 3_74_74 3_74_79 3_74_82 3_64_83 3_76_75 3_80_74 3_80_75 3_79_79 3_82_75 3_70_84 3_82_76 3_78_81 3_78_79 3_79_82 3_78_82 3_79_81 3_75_81 3_82_79 3_85_80 3_86_80 3_88_79 3_86_77 3_86_76 3_83_82
+Egea	Mustafa Abut Cd. No:49, Akhisar	2784035	3892035	1	9
+Egem Spor	Latife Hanım Sk. 79/A, Karşıyaka	2710896	3845897	24	9
+Ege Lokantasi	Bayer Sk. No:6, Burdur	3028985	3772081	1	9
+Egebeyi Restaurant	Sezer Doğan Sokağı No:20/B, Konak	2713822	3842640	1	9
+Ege Perla	Ozan Abay Cd. No:8, Konak	2717416	3844738	19	9
+Ege Akvaryum	2905. Sk. No:4, Karabağlar	2712618	3840042	33	4
+Egeli Meyhane	Haydar Aliyev Cd. 60/B, Sarıyer	2904662	4114789	1	9
+Ayvaz Egeden	Kavaklıdere, Tunus Cd No:93 / 1, Çankaya	3285974	3990416	1	9
+Egenin Lale Katmercisi	Camiatik Malgaca Pazarı No:23, Urla	2676734	3832234	1	9
+Turkcell Ege IletiSiM	Demircioğlu Caddesi 28, Çanakkale	2640686	4014708	33	9
+Göcek Ege Balık	Göcek Mah. Çarşı Yolu Cad. No:57/A, Fethiye	2894016	3675475	1	9
+Ege Girit Lokantası	Şht. Ceysu Ceylan Sk. No:96/B, Karabağlar	2710569	3840201	1	9
+The Saloon Ege Perla	Ege Perla, Adalet Mahallesi Ozan Abay Caddesi No:8 D:8, Ozan Abay Cd., Konak	2717422	3844753	33	9
+MACFit Ege Perla	Ozan Abay Cd. No:8 D:309, Bayraklı	2717542	3844678	24	9
+Ege Üniversitesi Konukevi	Ege Ünv. Lojmanları No:2, Bornova	2722775	3846394	4	9
+Anemon Ege Otel	Erzene Ege Ünv. Kampüsü, Bornova	2721091	3845358	4	9
+Özel Ege Lisesi	119/1. Sokak 3, Bornova	2724051	3846416	10	9
+Ege de Maya Bodrum	Çarşı Mah Atatürk cad, Adliye Sk. No:8 D:1, Bodrum	2743491	3703358	1	9
+Ege Çiftliği Restoran	Cumhuriyet Mah. 75. Yıl Bulvarı No:144 / c3 LALE KULE EVLERİ, Yunusemre	2739512	3862807	1	9
+Ege Fermente Sucukları	Faik Tokluoğlu Blv. No:8/A, Tire	2772838	3809578	33	9
+Special Egeumut Hospital	Gar Sk. No:38, Turgutlu	2770576	3850911	5	9
+Ege Veteriner Kliniği	8. Sk, Akhisar	2784004	3891976	33	4
+Ege Sevilen Otel	Kaynar Mevkii, Ergenekon Ankara Asfalti, İzmir Uşak Yolu Üzeri No:48, Turgutlu	2773562	3849549	4	9
+Ege Balık Adana	Yenibaraj Mahallesi, 68012. Sokak Damla Sitesi 2-1 D:A Blok, D: 1, Seyhan	3532038	3702203	1	9
+Kalispera Ege Restaurant	Kuleli Sokağı no:28b, Çankaya	3287226	3989500	1	9
+Ege Resort Hotel	Ege Resort Otel, Barış, 78610 D:NO 23, Kastamonu Yolu D:NO 23, Safranbolu	3267861	4121759	4	9
+Mercedes-Benz Mengerler Egemar	Akçay Cd. 698 Sokak, Gaziemir	2714314	3830758	33	9
+Özel Egemed Kuşadası Hastanesi	No:21, Ant Sk, Kuşadası	2726800	3786010	5	9
+Ege Ada Kokoreç Yıldız	206/5. Sk. No:111, Buca	2717907	3836890	1	4
+Çiğli Ege Spa Hamam	6779. Sokak 13, Çiğli	2707868	3848797	33	9
+Ege Palas Business Hotel	Cumhuriyet Blv No:210, Konak	2714144	3843616	4	9
+Özel Ege City Hospital	Gaziler Cd No:472, Konak	2716818	3842429	5	9
+Ege Üniversitesi Hemşirelik Fakültesi	Ege Ünv. Hemşirelik Fakültesi, Bornova	2721613	3845460	11	9
+Ege Üniversitesi Öğrenci Köyü	Ege Üniversitesi 16, Bornova	2721674	3845237	4	9
+Ege Mobilya, Halı & Perde	21. Sokak 27, Efeler	2784590	3784868	33	9
+Lutfi Ege Anadolu Lisesi	509. Sk. No:2, Merkezefendi	2901498	3778596	10	4
+Denizli Özel Egekent Hospital	Sırakapılar, 495. Sk. No:27, Merkezefendi	2908165	3778110	5	9
+Ege Tulip Cesme Deluxe Hotel	1033. Sk. No:1, Çeşme	2630745	3831786	4	4
+Ege Bahçesi Pet Bahçe Market	Yıldırım Kemal Cd. No:16, Narlıdere	2699623	3840091	20	9
+Taşkent Fırın Kafe Egekent Şubesi	Anadolu Cd. No: 866/B, Çiğli	2706030	3849597	33	9
+Egegöz Eye Hospital, Bornova Izmir	77. Sk. No:2, Bornova	2722144	3846482	6	4
+Garanti BBVA Ege Serbest Bölge Şubesi	Yalçın Yolu Sk, Gaziemir	2712641	3833601	12	9
+Ege Sümer Ağız ve Diş Sağlığı Merkezi	Prof. Dr. N.H. Fişek Sk. No:11, Merkezefendi	2908261	3778071	6	9
+Op Dr Egemen Koyuncu Kadın Hastalıkları Doğum ve Tüp Bebek Uzmanı	Bağdat Cad. No:189 D:7, Kadıköy	2905371	4097495	6	9
+Egesit	645. Sk. No:42, Buca	2713987	3837143	33	4
+Egemeyhanesi	Ataşehir Blv	2912081	4099266	1	9
+Ege Otel	1108. Sk. No:9, Çeşme	2628604	3831680	4	4
+Ege Park	Mithatpaşa Caddesi 44, Balçova	2704410	3839514	19	9
+Ege Motel	Sokakağzı Mah Koyunevi Köyü, 17860 Ayvacık/Çanakkale	2620970	3946875	4	9
+Ege Barbekü	148. Sk. No:7, Marmaris	2825791	3685458	1	4
+Egevera Marmaris	Kubilay Alpugan Sk. No:5, Marmaris	2827190	3685534	1	9
+Ege Meyhanesi	Ambarcı Cd. No: 11/B, Datça	2768421	3672475	1	9
+Egetech Store	Mehmet Akif Ersoy Cd. No:43, Alanya	3197992	3655164	33	9
+Ege Perde	Mithatpaşa Cd. No:195, Narlıdere	2701362	3839396	33	9
+Ege Döner	Arifiye Mahallesi 2 Eylül cad Taşbaşı iş merkezi no 49/3, Odunpazarı	3051749	3977240	3	9
+Ege Manti	Şah Cd. No:17, Bodrum	2737571	3702860	1	9
+Egem Şarküteri	265/8. Sk, Buca	2716195	3837867		4
+Eges Yemek	10007. Sk. No:2, Menemen	2703086	3854087	3	4
+Ege Yıldız	Tujigg, 10003. Sk. No:6, Çiğli	2704981	3848380		9
+Ege Cafe	Kuyulu Sk. No:12, Gömeç	2684163	3938943	2	9
+Ege Restaurant	Kavaklıdere Tunalı Hilmi Cad, Büklüm Cd 54/B, Çankaya	3286162	3990764	1	9
+Egetok Kuyumculuk	502. Sk, Edremit	2702017	3959448	33	4
+Ege Turbo	2823. Sk. 1.sanayi Sitesi No:1, Konak	2718049	3843264	33	9
+Egepol Hastanesi	İller Bankası Halide Edip Adıvar Bulvarı, 507. Sk. No:3, Konak	2712691	3840179	5	9
+Egetek Enerji	D, 1203. Sk. Baltalı İş Merkezi No:16 A Blok, Konak	2716590	3842984	33	9
+Ege Plaza	Mevlana Blv. No:182/B, Çankaya	3281216	3989077		9
+Egepol Hospitals	İzmir Konak	2713193	3842054	6	9
+Ege Yurt	372. Sokak 12/2, Bornova	2721503	3845284	4	9
+Ege Kuyumculuk	1000. Sk. No:13, Bodrum	2743090	3703411	33	4
+Egebir kebap	orta park, cumhuriyet meydanı No:11, Tire	2773226	3808912	1	9
+Egehan Otel	Kötekli Mahallesi Bölge trafik karşısı, Çevre Yolu Kavşağı, Menteşe	2837144	3718179	4	9
+EGE BOYA	Aydın Hatboyu Cd. No:492/A, Buca	2714304	3837331		9
+Egemen Ozalit	oskay apartmanı, Cemil Şerif Baydur Sk. No:4 D:4/2, Menteşe	2836213	3721547		9
+Egebahçe Mobilya	Ali Marım Blv. No:16, Merkezefendi	2901519	3778783	33	9
+EGEM Restaurant	Zafer Sokak 22, Çorlu	2784333	4114755	1	9
+Egeo Tours	Palazoğlu Sk. No:3/13, Şişli	2898824	4106274		9
+RENO EGE	Akçeşme Caddesi 84, Merkezefendi	2908958	3779396	27	9
+EGELİ Süpermarket	Pazar Caddesi 30, Çal	2939827	3808175	17	9
+Ege İşkembecisi	Osmangazi Cd No:138, Keçiören	3286071	4002455	1	9
+Egem İletişim	Mutlu Cd. No:38 D:B, Mamak	3290528	3991336		9
+EGE's Concept	Ertuğrul Gazi Cd. No:99, İnegöl	2952301	4007044	33	9
+Ege Basım	Esatpasa Mahallesi, Ziya Paşa Caddesi, Ataşehir	2908747	4099625		9
+Egeli Kahvecisi	Mehmet Akif Cd. No:9, Düzce	3115467	4084120	2	9
+Ege Soley Hotel	Sarımsaklı Bulvarı 1A, Ayvalık	2666783	3927283	4	9
+Kuzey Ege Gyo	Fatih Cd. No:27 C NO:3, Çanakkale	2640841	4009607		9
+Milli Egemenlik Ilkokulu	Etiler Cad, Tavşanlı	2948724	3954464	10	9
+Bulut Ege Anaokulu	373. Sk 2/A, Menderes	2712341	3824888	10	4
+Ege Birlik Suites	Davutlar Mahallesi, Deniz caddesi No:48 05334190045, Kuşadası	2725911	3774916	4	9
+Ege Emlak Didim	870. Sk. No:4/1, Didim	2727091	3736809		4
+Egenin İncisi Restoran	Atatürk Blv. no:88/1 D:3, Bodrum	2739169	3704883	1	9
+İncir Ege Mutfağı	133. Sk. No:3A, Buca	2716813	3838536	1	4
+Ege Sünnet Kliniği	Menderes Caddesi 55, Buca	2716754	3838961	6	9
+Egeli Park Cafe	8. Cd. 22/1, Menemen	2704245	3854050	2	4
+Hotel Ege Akçay	Altınkum mah, Atatürk Cd. No:217, Edremit	2695217	3956248	4	9
+Ege Saglik Vakfi	Işılay Saygın Sokağı No:17, Konak	2714861	3843261		9
+Ege Elit Elektronik	Işıkkent, Kemalpaşa Cd. No:285 D:3 D.123, Bornova	2721573	3843116	33	9
+Ege Gunes Hotel	Fatih Cd. No:69, Bornova	2718083	3843470	4	9
+Ege Endüstri ve Ticaret AŞ	Ege Endüstri İç Yolu, Bornova	2724915	3843805		9
+Ege Pil Dağıtım	Kemeraltı, 853. Sk. No:38, Konak	2713108	3842029	33	9
+Ege sini börek	No:, Okul Sk. No:39, Bornova	2725342	3844521	33	9
+Ege Teta Elektronik	129/26 Sokak NO:10/A, Bornova	2725562	3846513		9
+SM Ege Dental	Efekent Blv. 29 D, Efeler	2781693	3785202	6	9
+Egefen Etüt Merkezi	2177. Sokak 32, Efeler	2782339	3785141		9
+Egegoz Goz Hastanesi	Cumhuriyet Cd. No:74/A, Şehzadeler	2743548	3861886		9
+Egeli Group Gayrimenkul	126. Sk. No:4 D:5/6, Efeler	2785356	3784817		4
+Ege Odun Köfte	Demirciler Cd. No:15, Kula	2864517	3854536	1	9
+Özel Egeberk Anaokulu	Hazal Sokak No:3, Nilüfer	2889913	4022466	10	9
+Ege Meze ve Şarküteri	Öğretmenler Cd, Süleymanpaşa	2756167	4098466		9
+Köprübaşı Ege’nin yeri	ovacık sk no4, Lüleburgaz	2758264	4144305	1	9
+Kekik Ege Mutfağı	Kuşdili Caddesi Karadut Sokak No:28, Kadıköy	2903064	4099007	1	9
+Ege Termal Hotel	149. Sk. No 1/A, Pamukkale	2910146	3796089	4	4
+Egemir Balaban İnşaat	ihsaniye Merkez mah. 4343. Sok. Ford MYO Karşısı, Gölcük	2984088	4070214		9
+Ege Palas Otel	Ahi Emir Cd. No1, Sivas	3702222	3974707	4	9
+Egece Teras Restaurant ve Bar	Cumhuriyet Blv. N:55/61, Çanakkale	2640293	4014968	1	9
+Hayriye Hanım Ege Otel	Şehitler Cami Caddesi 4. Sokak No:21, Ayvalık	2669706	3931887	4	9
+Ege Çınar Fırın & Cafe	296. Sk. 24 A, Buca	2716262	3838794	2	4
+Ege Hekimoğlu Eğitim Kurumları	Gaziemir/Gaziemir İzmir TR, 1194. Sk. No:12	2716976	3831292	10	9
+Ege Tarimsal Arastirma Enstitusu	Çanakkale Asfaltı Cd. No: 138, Menemen	2705284	3856631	11	9
+TEB Ege Kurumsal Şubesi	Cumhuriyet Blv No:66, Konak	2713198	3842395	12	9
+EgeÜniversitesi Atatürk Kültür Merkezi	Mithatpaşa Caddesi 44, Balçova	2712596	3841550		9
+Özel Egemen Tıp Merkezi	Rafet Paşa Burakreis, Cad No:111, Bornova	2719140	3843773	5	9
+Ege Universitesi Iletisim Fakultesi	Ege Üniversitesi İletişim Fakültesi Kampüsü, Bornova	2722589	3845697	11	9
+Ege Üniversitesi Ziraat Fakültesi	Ege Ünv. 172/113, Bornova	2722768	3845510		9
+Ege Alfa Eğitim Kurumları	Taşlıboğaz Blv, Efeler	2782305	3785521		9
+Özel Ege Hospital Live	533. Sk. No:4, Efeler	2784525	3783212	5	4
+Muğla Ege Sürücü Kursu	Kötekli Sıtkı Koçman Caddesi Muğla, Merkez No:125, Menteşe	2838498	3716614	10	9
+Ege Palace Termal Hotel	Eynal Kaplıca Otelleri, Simav	2899742	3912696	4	9
+Ege Petshop Pet kuaför	Ferah Residence, Barbaros Hayrettin Paşa Mahallesi 1993 sokak No:22AL, Esenyurt	2864177	4101860	33	9
+Ege Boğaziçi Sürücü Kursu	Şehitler Cd. No:261, Mamak	3292678	3990158	10	9
+Ege Ahşap Dekorasyon Torna	Özgü Caddesi 34, Altındağ	3290387	3996156	33	9
+Özel Ege Science College	E-5 Yakacık Yolu No: 6, Kartal	2921301	4090579	10	9
+Dr. Ufuk Ege Preschool	Batı Sitesi, 2026. Sk, Batıkent Blv. No:23/1, Yenimahalle	3270060	3997144	10	9
+Ege Octopus izmir dalış merkezi	Fener Sk. no5, Karaburun	2651744	3864910		9
+Özel Ege İnci Tıp Merkezi	Mithatpaşa Cd. No:125, Narlıdere	2702046	3839315	5	9
+Özel Didim Egemed Tıp Merkezi	19 Mayıs Cd. no :63, Didim	2727925	3737952	5	9
+Ege Hazır Gıda Sanayi ve Ticaret A.Ş.	İzmir Aydın Karayolu, Kabakulak Mevkii, 2588. Sk. No:5 1, Torbalı	2734645	3819811		9
+Acibadem Sigorta Ege Bolge Mudurlugu	Vali Kazım Dirik Cd. No: 32/A, Konak	2713485	3842554		9
+Mengerler Egemer Alsancak İrtibat Noktası	Atatürk Cd. No:334, Konak	2714202	3843914	27	9
+Burger King - Ege Perla Avm	Ege Perla AVM, Çınarlı Mah.Ozan Abay Cad. No: 8 İç Kapı No: 313, Konak	2717421	3844754	3	9
+Egeman Servis - MAN Yetkili Servis	Kemalpaşa mah.7412 sok. No:84/C D E F, Bornova	2728208	3844076	27	9
+Ege Üniversitesi Sürekli Eğitim Merkezi	Atatürk Kültür Merkezi, Abdülhamit Yavuz Caddesi 95, Gaziemir	2712583	3841518	11	9
+Ege Üniversitesi Biyomühendislik Yeni Bina	Bornova	2723284	3845531		4
+Ege Universitesi Gunes Enerjisi Enstitusu	119/1. Sk. No:1, Bornova	2723959	3846389	11	4
+Poyraz Ege Aile Cay Bahcesi	Kavak Sokak No:116, Efeler	2779170	3783565	1	9
+Egecan Özel Eğitim ve Rehabilitasyon Merkezi	Kamelya Cd. No:36, Osmangazi	2900615	4025851		9
+Ege Gayrimenkul & Oto Alım Satım	Mahmutbey Caddesi 11B, Bahçelievler	2884279	4099903		9
+Erzincan Milli Egemenlik Anadolu Lisesi	1331. Sk. No:19, Erzincan	3952363	3974266	10	4
+KUZEY EGE Balıkevi FIRAT KAPTAN (Alkolsüz)	Süleyman Sakallı Cd :63/C, Ayvacık	2660167	3954645	1	9
+Ege Barakuda Kas Turkiyenin Dalis Merkezi	Süleyman Sandıkçı Sokak 1, Kaş	2964237	3619880	33	9
+Ozel Egedent Agiz ve Dis Sagligi Poliklinigi	12. Cd. No:43/a, Muratpaşa	3073561	3687929	6	4
+Ege Üniversitesi Havacılık Meslek Yüksek Okulu	1099. Sk. No:114, Gaziemir	2716698	3830144	11	4
+Ege Üniversitesi Kağıt ve Kitap Sanatları Müzesi	Gençlik Cd. No:4, Bornova	2721858	3846208	21	9
+Mercedes-Benz Mengerler Egemer Bornova Şubesi	Kazımdirik 296. Sokak No:13/A, Bornova	2718465	3844907		9
+Ege Üniversitesi Devlet Türk Musikisi Konservatuvarı	Devlet Türk Konservatuvarı, Ege Üniversitesi Kampüsü, Bornova	2721785	3845751	11	9
+Ege Üniversitesi Koruma ve Güvenlik Şube Müdürlüğü	Ege Üniversitesi Kampüsü, Bornova	2722742	3846019	11	9
+Ege Üniversitesi Tıp Fakültesi Çocuk Hastanesi	Bornova	2721371	3845433	6	4
+Aydem Perakende - Egemenlik Müşteri İlişkileri Merkezi	Cuma Mahallesi Egemenlik Bulvari No:33-35, Aydın	2784663	3784827		9
+Dr. Binnaz Rıdvan Ege Anadolu Lisesi	Osmanlı Cd. 1396. Sokak No :2, Çankaya	3281845	3990568	10	9
+Ege Öz Yuvam Çocuk Dünyası Anaokulu	Şehitler Cd. 74/A, Mamak	3292675	3989962	10	9
+Avcıoğlu Cam Isıcam ve Egepen Deceuninck Yetkili Üreticisi	241. Sk. No:33, Sincan	3255840	3996204		4
+Ege Üniversitesi Prof. Dr. Sermed Akgün Olimpik Kapalı Yüzme Havuzu	Ege Üniversitesi Kampüsü, Bornova	2722978	3845689	24	9
+Egeplantek	İrfan Ertan Cad No:42, Torbalı	2733799	3817225		9
+Egevera	Atatürk Caddesi 110A, Konak	2713221	3842650		9
+Egemek	1385. Sokak 3/z, Konak	2713705	3842606	33	9
+EgesShop	Seç market yanı, 23. Sk, Edremit	2702439	3959231		9
+Ege Optik	622. Sk. No:5 D:1D, Nazilli	2833737	3792118	33	4
+Ege Optik	Mehmet Ersoy Cd. No:6/45, Gediz	2939307	3898839	33	9
+Ege Optik	Balakgazi Cd no:6/B, Elazığ	3922503	3867492	33	9
+Optik Ege	Işık Apartmanı, Işıklar Cd. No:35/E, Muratpaşa	3071113	3687714	33	9
+EgetuĞ Gida	Güzelyalı Cd, Alanya	3198523	3654581	3	9
+Egeli Eczanesi	Emsal Sk. No:30/D, Küçükçekmece	2878523	4099941	7	9
+Ege İletişim	Cumhuriyet Cd, Derince	2981036	4075483	33	9
+Ege Yakası	Davutlar, Kuşadası	2727275	3778524		9
+Egemed hospitals	Söke	2738745	3776935	6	4
+Egemen Gayrimenkul	Zuhal Caddesi 46, Maltepe	2915838	4092236		9
+Ege Pide	Kazımdirik Mah., 368 Sok. &, Üniversite Cd. No 8, Bornova	2720753	3845710	1	9
+Ege Cafe	Gülsu Cd. No:19 D:3C, Edremit	2694366	3957670	2	9
+Egem Kokoreç	Sanayi Cd. No:54, Efeler	2785266	3784143	1	9
+Villa Egella	442. Sk No:36, Dikili	2688866	3909408	4	4
+Egemare Restaurant	396. Sk. No:7, Dikili	2688211	3909158	1	4
+Mavi Ege	Sevgi Sokak 9, Bergama	2716601	3909974	10	9
+Ege LCD	5747/4 SOKAK Mtk Sitesi NO:7, Bornova	2718087	3842235		9
+Egemenlik Parkı	4051. Sk. No:113, Bornova	2720742	3843487	20	4
+Egemet Kagitcilik	Yavuz Selim Cd. No:14, Bornova	2718565	3843253	33	9
+Egeli Makine	129/10. Sk. NO: 14, Bornova	2725341	3846234		4
+Ege Motor	5303. Sk. No:52, Yunusemre	2737730	3861362	33	4
+Ege'nin Sofrasi	Selçuk	2743267	3794333	1	4
+Ege Sofrası	Atatürk Blv. No: 121/A, Nazilli	2834113	3791932	1	9
+Ege Teknik	2022. Sk. No:48/A, Efeler	2784223	3784065	33	4
+Ege Kültür	Ekinoba Mah. Mustafa Kemal Blv. Marine Park Evleri No:25/1F, Büyükçekmece	2854267	4100283	33	9
+Egeli Tercüme	Nispetiye Mah. Nispetiye Cad. Nispetiye Apt No:26, D:14, Beşiktaş	2901830	4107527		9
+Ege Parke	66. Sk. No:22, Merkezefendi	2909958	3779696	33	4
+Egemen Aluminyum	Demirciler Sitesi, 2106. Sk. no:7, Yüreğir	3539064	3698673		9
+Ege Dekor	Çukurova	3530114	3704361	33	4
+Egepen Deceuninck	Sokullu Mehmet Paşa Cd. No:140/B, Çankaya	3283394	3987959		9
+Egeplan Planlama Ltd. Şti.	8/11, Göreme Sk, Çankaya	3285957	3989901		9
+Ege Kumru	Mehtap Cd. No:13, Artuklu	4071879	3732639	3	9
+Ege Bilardo	Lalapaşa mahallesi Atatürk evi caddesi kemal boynukalın işmerkezi, Yakutiye	4127018	3990638	2	9
+Ege Çeşme Transfer	Musalla Mah. 1084 Sk. Muratağ Apt. A Blok No:10, Çeşme	2630338	3831707		9
+Ege Güzellik Salonu	Çifte Yeldeğirmeni Sk, Keşan	2663107	4085097	33	9
+Ege Sefasi MarmarİS	Org. Mustafa Muğlalı Cd. NO:5/ A, Marmaris	2826960	3685540	1	9
+Egemen Müzik Mağazasi	Ceyhan Caddesi 51, Kepez	3070101	3692490	33	9
+EgeCan Pet Shop	Mithatpaşa Caddesi 792A, Konak	2709884	3840489	33	9
+Ege Deniz Anaokulu	59 sokak, Dikili	2688584	3906036	10	9
+Ege Gelişim Kimya	Turgut Özal Cd. No:108, Buca	2722229	3834741		9
+Egekent BİL KURS	8829. Sokak 12, Çiğli	2706014	3850734	10	9
+Ege Sanayi Sitesi	1671/1. Sk, Çiğli	2703677	3851746		4
+Ege Kitap Kirtasiye	Camivasat Mahallesi İnönü Caddesi, 9. Sk. No:3/A, Edremit	2702169	3959286	33	9
+Çandarlı EGEM İletişim	Bergama Caddesi 3A, Dikili	2693478	3893619	33	9
+Milli Egemenlik Parkı		3204525	4133202	20	4
+Ege Baran Et	Manavkuyu, Haydar Aliyev Cd. No: 61 D:F, Bayraklı	2718021	3845584	33	9
+Egem Dans G.S.K.	598. Sk. 14 A, Bayraklı	2718639	3847218	24	4
+Ege Boyu Sitesi	Bengü Sokak 8, Bergama	2715163	3909758	4	9
+Egeçınar Eğitim Kurumları	121. Sk. No. 40, Bornova	2724290	3846344	10	4
+Ege Evleri Bodrum	Yokuşbaşı Mah, Bodrum	2743323	3704311	4	9
+Gökçen Ege Akademi	İzmir Blv. No:241, Efeler	2775832	3785026	10	9
+Kuzey Ege Kurs	1815. Sk. no 106, Şehzadeler	2742879	3861205	10	4
+Ege spor kulübü	Ege spor sosyal tesisleri, Turgutlu	2771020	3845810		9
+Egeket Etiket Matbaacılık	771. Sokak 104, Efeler	2786892	3784194		9
+Ege İletişim Akhisar	Mustafa Abut Cd, 19. Sk. No:48, Akhisar	2784159	3892084	33	9
+Ege Çay Bahçesi	Limon Çiçeği Sokak 27, Kütahya	2999474	3942243	2	9
+Egeli Endüstriyel Mutfak	4026. Sk. No:36 D:B, Karabağlar	2713271	3837686	2	4
+Milli Egemenlik Ortaokulu	Fevzipaşa Cd, Salihli	2815914	3847831	10	9
+Ege Teknik Klima	A,, 357. Sk. No:9, Merkezefendi	2908259	3778483		4
+Cinar Ege Market	Hüseyin Yılmaz Caddesi 9A, Pamukkale	2910630	3774805	33	9
+Ege Sürücü Kursu	Uygun Sokak 1A, Kütahya	2998771	3942136	10	9
+Ege Grup Otomotiv	2526. Sk. No:6, Etimesgut	3271498	3993615		4
+Egemen Surucu Kursu	Sakarya Cd. No:149/B, Kocaali	3085587	4107084	10	9
+Egehan Butik Otel Restaurant	318. Sk. No:7, Ortaca	2864064	3683814	4	4
+Ege Rent a Car	Orhan Dengiz Bulvarı 22B, Uşak	2940801	3866891		9
+Egebil Okulları Sahilevleri Kampüsü	Venüs Sk. No:14/A, Narlıdere	2701045	3840263	10	9
+Egeden Pide Pizza Söke	Futbol Sk. NO: 3/B, Söke	2740408	3775035	1	9
+EGE Makina izmir/karabağlar	629. Sokak 45/1, Buca	2714019	3837855	33	9
+Ege İhracatçı Birlikleri Ortaokulu	203/42. Sk. No:12, Buca	2719009	3837022	10	4
+Ege Koop Ilkogretim Okulu	86. Sokak 1, Torbalı	2727495	3824684	10	9
+Grand Ege Düğün Salonları	Grand Ege Düğün Salonları, Ataşehir, Anadolu Cd. No:883h, Çiğli	2706892	3848953		9
+İzmir Aliağa Ege Mobilya	1257. Sokak 6C, Aliağa	2697057	3879705	33	9
+İzmir Aliağa Ege Mobilya	1257. Sokak 6C, Aliağa	2697255	3880012	33	9
+Gelişim Ege Spect Radyoloji	1400. Sk. 6/A, Konak	2714713	3843214	6	4
+Ege Perla Konut ve Ofis	Ege Perla, Çınarlı Mah. Ozan Abay Cad, AVM No:8 Kat 2, Konak	2717431	3844749		9
+Neutron Ege Bolge Mudurlugu	Gaziler Caddesi 478G, Konak	2717013	3842496	33	9
+Forum Ege Gunesi Anaokulu	372/10. Sk No:11, Bornova	2721914	3844627	10	4
+Ege Universitesi Etnografya Muzesi	Fevzi Çakmak Cd. No:33, Bornova	2721708	3846087	21	9
+Egepen Deceuninck Ayasoglu Yapı	19 Mayıs Blv. No:23 D:A, Milas	2778165	3732328		9
+Özel Söke Egemed Hastanesi	Nihat Aşkın Cd. No:9, Söke	2741579	3774820	5	9
+Özel Ege Atabey Anaokulu	1728. Sokak 5, Efeler	2782465	3786142	10	9
+Ege Vizyon Sürücü Kursu	4748. Sk. 4/A, Yunusemre	2741225	3861860	10	4
+Egetek Veteriner Ve Laboratuvar Hizmetleri	187/1. Sk. No:14, Nazilli	2832714	3791208	33	4
+Egeteknik Endüstriyel Çözüm Merkezi	70. Sokak 8, Nilüfer	2893355	4021080	33	9
+Egem Tekel Loto bayii	İnönü Cd. NO.22, Pamukkale	2909304	3776597	33	9
+Ege Ambalaj ve Parti Evi	607/1. Sk. No:50, Gebze	2942311	4079171	33	4
+Egebil Okulları Ataşehir Kampüsü	Mustafa Kemal Caddesi 62, Ataşehir	2913098	4098724	10	9
+Düzce Ege Veteriner Kliniği	Palacı Ahmet Sk. NO: 10/B, Düzce	3114968	4083929	33	9
+Ege Deha Çocuk Kulübü	12-1. sokak no 1, Sivas	3701964	3974979	10	9
+Kiraz Cafe Egemenlik Parkı	Adıyaman Cad, Yeşilyurt	3824822	3829499	2	9
+Ege Üniversitesi Çeşme Turizm Fakültesi	Üniversite, 4202. Sk. No:53, Çeşme	2630494	3835679		9
+Egeport Agiz ve Dis Sagligi Poliklinigi	Mehmet Emin Gürkan Cd. 7/B, Gaziemir	2712931	3832410	6	9
+Ege Boreklik Yufka ve Tel Kadayif	Ömer Koyunoğlu Cd. No:1, Söke	2740404	3775083	33	9
+Özel Ege Bodrum Diyaliz Merkezi	Atatürk Bulvarı 150, Bodrum	2741204	3703970	6	9
+Ege Zirve Spor Kulübü Basketbol	Yahyakemal Fatih Sultan Mehmet Anadolu Lisesi, Yahya Kemal Beyatlı, Buca	2720374	3840016		9
+Özel Egem Fizik Tedavi Merkezi	Gün Sazak Bulvari No: 12/B-C, Karşıyaka	2711469	3846695		9
+Ege Üniversitesi Sağlık Bilimleri Fakültesi	Anadolu Caddesi 346, Karşıyaka	2710645	3847373	11	9
+Ege Bilişim Teknolojileri Yazilim ve Donanim	1479. Sk. No:11 D:5, Konak	2714375	3843999		4
+Yurtiçi Kargo Ege Bölge Müdürlüğü	Mert Plaza, Atatürk Cd. No: 376, Konak	2714349	3844211		9
+Anadolu Pet Ege Akdeniz Müdürlüğü	6167. Sokak 30, Bornova	2722131	3843975		9
+Ege Üniversitesi Kültür Sanat Evi	Ege Üniversitesi Kampüsü Yeşil Köşk Karşısı, Bornova	2721658	3845744		9
+Aydın Özel Ege Atabey Okulları	Turgut Özal Bulvarı 10, Efeler	2780643	3785701	10	9
+Aydın Özel Ege Atabey Okulları	Turgut Özal Bulvarı 10, Efeler	2780942	3785903	10	9
+Ege Şömine Isı Sistemleri Dekorasyon	İzmir Blv. No:125, Efeler	2782738	3784326		9
+Ege Üniversitesi Ödemiş Meslek Yüksekokulu	Fakülte Cd. No:22, Ödemiş	2796496	3822053	10	9
+Ege Kreş ve Gündüz Bakım Evi	111. Cd. No: 193, Isparta	3053761	3776480	10	4
+Ege Estetik Agiz ve Dis Sagligi Merkezi	8229/1. Sk. No:3/1, Çiğli	2705173	3849289	6	4
+Izmir Ege Universitesi Tıp Fakultesi Hastanesi	Ege Ünv. Hst. Kazımdirik 35100 Bornova/İzmir Türkiye, Çiğli	2703518	3851479	6	9
+Akçay İzzet Ege Aile Sağlığı Merkezi	Leman Akpınar Cd. 4. Sk, Edremit	2693155	3958059		9
+Forum Ege Gunesi Anaokullari Bayrakli Subesi	1643/18. Sk. No:4/A, Bayraklı	2717551	3846014	10	4
+Ege Ticari Araçlar Iveco Özel Servis	7419 Sokak, Pınarbaşı Sk. No:22, Bornova	2727811	3843799	27	9
+Ege Üniversitesi Ege Meslek Yüksek Okulu	Ege Ünv. No:172, Bornova	2722982	3845102	11	9
+Ege Üniversitesi Tülay Aktaş Onkoloji Hastanesi	Ankara Asfaltı, Bornova	2720878	3845352	5	9
+Ege Universitesi Fen Fakultesi Istatistik Bolumu	Ege Ünv. No:172 D:26, Bornova	2723149	3845804	11	9
+Aydin Ozel Ege Atabey Anadolu Lisesi	Zeytinköy Villaları, 2373. Sk. NO:28/1, Efeler	2780643	3785701	10	9
+EGE YEM & Güvercin ve Tavuk Bakım Ürünleri	Şht. Pyd. Er Mehmet Ali Tosun Bulvarı 120, Efeler	2786605	3783104	33	9
+Afyon Gazlıgöl Mavi Ege Termal Otel	Yunusemre mah.Susam Sok. No:36 Gazlıgöl, Gazlıgöl Gazlıgöl, Afyon TR, İhsaniye	3049893	3892727	4	9
+Ege İdea Yayıncılık Tasarım ve Reklam Ajansı Hizmetleri	819 Sok, Selanik Cd. 49-A, Didim	2726639	3737944		9
+TC M.E.B Özel Egem Bale ve Sanat Kursu	6052. Sokak 13B, Karşıyaka	2711020	3847010		9
+Özel Ege Freshdent Ağız ve Diş Sağlığı Polikliniği	1593/1. Sk. No:63B, Bayraklı	2718084	3845505	6	4
+Ege Çelik Halat Hırdavat Sanayi ve Ticaret Limited Şirketi	Yenişehir Mah. 1145/7 Sok. No:3U, Konak	2716677	3842603	33	9
+Ege Universitesi Botanik Bahcesi ve Herbaryum Arastirma ve Uygulama Merkezi	Bornova	2723320	3845871	20	4
+Şehit Serdar Ege Kur'an Kursu / 4-6 Yaş Grubu	derman caddesi, Tepebaşı	3052535	3978728	10	9
+Egerentalskalkan	Cumhuriyet Cd, Kaş	2941266	3626590		9
+egesenturizm	Atatürk Caddesi 182, Serik	3109700	3691559	33	9
+EgeOcity	Hakkı Efendi Caddesi 174, Menderes	2704211	3806234		9
+Egedo	50. Yıl Cd. no:29, Kuşadası	2726319	3785991	33	9
+Egebeta	10006/1. Sk. No:25, Çiğli	2703347	3847631		3
+Egekamp	372. Sk. No:12/2, Bornova	2721491	3845185	10	3
+EGE Mutfağı	3808. Sokak 13A, Muratpaşa	3066908	3689100	1	9
+Ege Tostkolik	Adnan Menderes Cd. No:88/E, Marmaris	2824377	3685553	3	9
+Egem optik	Hastane Cd. N:27/B, Kepez	3072359	3693140	33	9
+Ege Gayrimenkul	1060. Sk. No:4/1, Selçuk	2736600	3794979		3
+Ege Vitray	19. Sokak 43A, Konak	2707976	3839850	21	9
+Egeden Otomasyon	Kadir Paşa Sokak 22C, Balçova	2703093	3839259		9
+Egeli Gayrimenkul	Davutlar SEMT Atatürk Caddesi No:4 D:Z04 D, Atatürk Cd. No:4 Z04 D, Kuşadası	2729412	3773425		9
+Egenet Güvenlik	Kıbrıs Şehitleri Bulvarı 41, Bodrum	2729636	3696833		9
+Ege Apart	Lütfiye Sakıcı Cd. No:31, Ula	2832610	3705197	4	9
+Egenin İncisi	Konacık, Atatürk Blv. no:88/1 D:3, 48000 Bodrum/Muğla	2737330	3703449	1	9
+Ege Dizayn	1198. Sokak 4, Gaziemir	2717194	3831762	33	9
+Ege Ports	Liman Cd. No:10, Kuşadası	2725568	3786122		9
+Beepark Egekent2	7111. Sokak 10, Menemen	2705064	3855949	20	9
+Egesan Group	Eşrefpaşa Cd. No:401/A, Konak	2712929	3840451		9
+Yörem Ege	7402. Sk. No:171 D:1B, Karşıyaka	2711031	3848321	1	3
+Egeo Pelagos	Leman Akpınar Cd. No : 44, Edremit	2693037	3957970	1	9
+Ege Restaurant	Çan Caddesi 16, Biga	2724240	4022520	1	9
+Ege Kongre	Nevvar Salih İşgören Sokak 8A, Konak	2714250	3843380	19	9
+Ege Yelken	Ozan Abay Caddesi 28, Bayraklı	2717600	3845064	33	9
+Egemot Otomotiv	1411/5. Sk 1A, Bornova	2726400	3844796	27	3
+Ege Seramik	Ankara Karayolu 26 Km, Kemalpaşa	2740257	3846068		9
+Ege Vitrifiye	Ege Vitrifiye Sağlık Gereçleri San. ve Tic. A.Ş. Kemalpaşa OSB	2740258	3846524		9
+Soke Egemed	Egemen Devlet Hastanesi, Söke	2741580	3774827		9
+Ege Sofrası	Gazipaşa Caddesi 81, İncirliova	2772314	3785264	1	9
+Ege Waffle	Doğu Gazi Blv. 152 / A, Efeler	2785405	3784784	33	9
+Ege Pilavcisi	Üçeylül İÇ KAPI ATATÜRK 4 SOK NO 2 D NO, D:0, Eşme	2897137	3840812	1	9
+EGET Vakfı	Sekibaşı Cd. No:23, Menteşe	2836208	3721892		9
+Ege Sound	Güngören Cd. 52B	2886546	4102943	33	9
+Egem Venüs	Fatih Cd. No:43 / A, Lüleburgaz	2735548	4140654	33	9
+Ege Anaokulu	Çiftlik Cd. No:64, Beylikdüzü	2864616	4099592	10	9
+Egepen Antalya	6240. Sk. No:1/A, Kepez	3070270	3695356		3
+Egeay Makina	Yavuz selim organize sanayi bölgesi mehmet altunsoy Bulvari no:5 68100, Merkez	3401748	3827408		9
+Egenin Gözdesi	Şemsettin Günaltay Cd. No:91, Kadıköy	2908773	4096498	1	9
+Eges Mühendislik	Ferhatpaşa Muhtarlığı, Yeditepe Caddesi 80, Ataşehir	2917954	4098977		9
+Ege Çarşısı	Güzey Sk. No:3, Bolu	3160246	4073000	33	9
+EGE Simetri	542. Sk. No:19, Kızıltepe	4058427	3719463	10	3
+EGE OTEL Ayvalik	Sahilkent Mah. Zübeyde Hnm. Cad. 9. Sok, Ayvalık	2673430	3935099	4	9
+ÖZbİNgÖL Egepen Pencere	İstanbul Yolu Üzeri 4. Km Keşan	2667626	4087505		9
+Ege Badem Konaklama	Mesudiye KÜME EVLERi 68/B, Datça	2755764	3668869	4	9
+Ege Spot Evkur.	Ege Evkur Spot, Ömer Koparan Caddesi 3C, Alanya	3199738	3654306	33	9
+Ege Spot Evkur.	Ege Evkur Spot, Ömer Koparan Caddesi 3C, Alanya	3205025	3652737	33	9
+EGEM Kişisel Gelişim	93130. Sokak 22, Toroslar	3461083	3684776	10	9
+Ege Yakası Sahili	Kuşadası	2726622	3778565	31	3
+Ege Cafe Pub	Atatürk caddesi no 259/b akyarlar, Bodrum	2729018	3696704	2	9
+Ege Carsi Magazalari	Menderes Cd. No:67/B, Buca	2716613	3838990	2	9
+İlhan Ege Anaokulu	Özmen Cd. No:70/B, Buca	2717027	3838343	10	9
+Ege Pide & Pizza	50. Yıl Cd. 25B, Kuşadası	2726281	3786005	1	9
+Egekent 2 Ortaokulu	7123. Sk. 6 B, Menemen	2704458	3855545	10	3
+Ege Tanım Kurs	7207. Sk. No:1, Menemen	2704212	3855259	10	3
+Egekent Merkez Camii	8845. Sk. 2 C, Çiğli	2706272	3850650	8	3
+Ege Pearl Hotel	İbrahim Yılmaz Sokak 7, Karşıyaka	2711819	3845695	4	9
+Ege Metropol Gazetesi	1716. Sokak, Karşıyaka	2711639	3845763		9
+Ege Damla Dusakabin	Cumhuriyet Blv. 47/B, Edremit	2692565	3958799	20	9
+Kuzey Ege Kafası	Atatürk Cd. No:124, Edremit	2694335	3957136	1	9
+Ege Özel Eğitim	İstasyon Caddesi 10, Ödemiş	2714190	3842618	10	9
+Ege Cam Sanayi	Manas Blv, Bayraklı	2717443	3845838		9
+Egederm Estetik ve Güzellik	Mansuroğlu Mahallesi, 1593/1 Sokak İnce Plaza No.10 Kat.1 Daire.6, Bayraklı	2718059	3845238	33	9
+Ege tarım toptankesmeçiçek	1561. Sokak 38, Konak	2717045	3843847	33	9
+Egemak Beyinci Serkan	1004 sk no1-p22 İnşaatçılar İş Merkezi Yenişehir, Konak	2716991	3842863		9
+Ege oto lastik	Yeşillik Caddesi 123A, Konak	2713243	3839720	28	9
+Ege Lisan Merkezi	Cumhuriyet Blv No:36 Kat 2, Konak	2713097	3842213	10	9
+Ege Üniversitesi Rektörlüğü	Gençlik Cd. No:12, Bornova	2722054	3846271	11	9
+EGEM Ambalaj JK"	Ekrem Elginkan Caddesi 1, Yunusemre	2732860	3862053		9
+Büyük Ege Sahil	Didim	2741526	3741598	31	3
+Egedoruk Gayrimenkul Danışmanlığı	Şht. Er İsa Türkmen Cd. Akkent Sitesi No:36 A Blok No:B, Kemalpaşa	2741179	3843457		9
+Egem Ford Servis	Selvilitepe Mahallesi 56 Sokak No: 4 ( Erbiller Sanayi Sitesi, Turgutlu	2768394	3849027	33	9
+Ege Batı Gayrimenkul	Atatürk Bulvarı 41B, Efeler	2785653	3784774		9
+Ege Optik Çarşı	Atatürk Blv. No:2/A, Nazilli	2832566	3791748	33	9
+Batı Ege Anaokulu	1117. Sokak 9, Ödemiş	2799478	3824326	10	9
+Milli Egemenlik Ortaokulu	19 Mayıs Sk. 16/1, Bolu	3160813	4073542	10	9
+Ege Mahallesi Muhtarlı	Ege Mahallesi, Karesi	2788803	3965087		9
+Yaman Egeli Ortaokulu	Yaman Egeli Cd. No:24, Bandırma	2796576	4034799	10	9
+Egem Tekstil Konf. San. ve Tic. Ltd. Şti.	Bozburun Mah. İzmir Asfaltı, 7045. Sk. No: 26, Merkezefendi	2905917	3783193	33	9
+Egeli Restoran Beylikdüzü	Denizyolu Cd. No:21, Beylikdüzü	2859789	4097158	1	9
+ege akademi optik	438. Sk. no.5/a, Merkezefendi	2906130	3777937	33	3
+Ulusal Egemenlik Parkı	Atatürk Cd. No:72, Çatalca	2846410	4113816	20	9
+Ege’de Maya Bodrum	Ahi Evran Caddesi 19, Sarıyer	2902319	4111378	1	9
+Ege Keskin Cam	8026. Sk. No:9, Merkezefendi	2909319	3781461		3
+Egemen Saz Evi	Dr. Ali Menteşoğlu Cd. No:12, Seyhan	3532113	3699110	33	9
+Egemen çiçekçilik ve organizasyon	Bakımyurdu Caddesi 56/c, Seyhan	3531760	3698766	33	9
+Egemen raf sistemleri	41, Kazım Karabekir Cd. No:35, Altındağ	3284950	3994740	33	9
+Ege Cunda Balık	Ankara Caddesi 147/6, Kartal	2920754	4088439	1	9
+Eğe Sanayi İlkokulu	Güvekandili Sk. No:10, Kartal	2921373	4091951	10	9
+Santorini Ege Park	Tambur Çk Sk No:1, Beykoz	2926932	4113428		9
+Ege Rent a Car	Barış Manço Blv. Calis Is Hani D:122/C, Fethiye	2911049	3666063		9
+Ege Bölgesi Kütahyalilar Federasyonu	Konak	2715833	3841795		3
+Akkuş Cami Ege Mah	Ege Mah, Kuşadası	2727441	3786065	8	9
+Migros Ege Bölge Direktörlüğü	Çiğli	2705599	3848288	19	3
+Egelim Lojistik Kospet Depolari	Unnamed Road, İzmir	2692955	3872780		9
+Ege Çağdaş Eğitim Vakfı	Şair Eşref Blv, Konak	2714011	3842706	10	9
+Ege Üniversitesi Acil Radyoloji	Bornova	2722652	3846270	6	3
+Ege Üniversitesi Acil Radyoloji	Bornova	2721018	3845698	6	3
+Ege University Department of Gastroenterology	Ege Ünv. Ögrenci Köyü İç Yol No:9, Bornova	2720875	3845640	5	9
+Ege Üniversitesi Spor Salonu	Bornova	2722886	3845585	24	3
+Altin oran Ege Zirve	Barış Sazlı Caddesi 37, Söke	2744976	3777553	33	9
+Egefiz Saglikli Yasam Merkezi	Yeşim Apartmanı, Yedi Eylül Mahallesi İzmir Bulvarı No: 27, Atatürk, Efeler	2784061	3783800	6	9
+EGEİD - Ege İhracatçılar Derneği	Mustafa Kemal Paşa Caddesi 1A, Şehzadeler	2743039	3861410		9
+Mehmet Suphi Egemen İlkokulu	Yunusemre	2740912	3861428		3
+SalİHlİ Egemen DİNlenme TesİSlerİ	ÇALTILI MAHALLESİ ANKARA İZMİR YOLU ÜZERİ, ÇIKIŞI 9. KM, Salihli	2805938	3848772	1	9
+Ege Saray Düğün Salonu	3. Cd, Simav	2899656	3908777		3
+Ege Veteriner Kliniği Beylikdüzü	1993. Sokak 22AL, Esenyurt	2864000	4101788	33	9
+Egeköy Kalkındırma ve Yardımlaşma Derneği	3. Taşocağı G/5. Sokak 4A, Zeytinburnu	2889733	4100096		9
+Eyüp Milli Egemenlik Parkı	Milli Egemenlik Park İçi Yol, Eyüp, İstanbul, Eyüpsultan	2893527	4103884	20	9
+Aksaray Milli Egemenlik Ilkokulu	Aksaray	3400161	3841099	10	3
+Ege Otomotiv Yedek Parça	İstiklal Cd. No:126/B, Derince	2983671	4075730	33	9
+Ege Kisisel Gelisim ve Psikolojik Danismanlik	Gazi Mahallesi Önder Caddesi, Sinema Sokak No: 2 Atmaca İşhanı. Kat:, Gaziemir	2713594	3832545		9

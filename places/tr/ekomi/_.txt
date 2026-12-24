@@ -1,0 +1,401 @@
+#2_30_39 2_34_39 2_33_36 2_28_41 2_29_38 2_30_38 2_34_37 2_34_38 2_32_39 2_29_41 2_34_40 2_32_41 2_37_41 2_31_41 2_33_41 2_40_37 2_39_40 2_37_40 2_38_40 2_27_37 2_27_39 2_28_38 2_28_39 2_28_37 2_29_40 2_27_41 2_29_37 2_35_40 2_30_40 2_36_36 2_36_37 2_42_37 2_26_40 2_28_36 2_28_40 2_32_37 2_29_39 2_33_40 2_36_41 2_39_37 2_42_41 2_26_39 2_29_36 2_27_38 2_27_40 2_30_36 2_35_36 2_30_37 2_31_38 2_31_39 2_33_37 2_35_39 2_35_38 2_33_39 2_32_40 2_30_41 2_34_41 2_36_40 2_37_37 2_38_38 2_38_37 2_40_36 2_39_38 2_39_41 2_41_37 2_42_38 2_43_38 2_41_41 2_43_40 2_35_37 2_26_41 2_43_39 2_37_39 2_26_38 2_44_39 2_31_40 2_32_36 2_34_36 2_31_36 2_31_37 2_32_38 2_33_38 2_37_36 2_36_39 2_36_38 2_35_41 2_37_38 2_38_39 2_39_39 2_40_39 2_40_38 2_35_42 2_41_39 2_41_38 2_38_41 2_40_40 2_40_41 2_41_40 2_42_40 2_42_39 2_44_37 2_43_37 2_44_38 2_43_41
+Ekomini	Bozüyük	3005391	3990829	17	4
+Ekomini	2028. Sk, Kırşehir	3416650	3915863	17	4
+Ekomini Fethiye	Mustafa Kemal Bulvarı 58, Fethiye	2912418	3663037	17	9
+Ekomini pınarkent	Ankara Yolu Pınarkent, Pamukkale	2920968	3780357	20	9
+Ekomini Market VE TEKEL	1. Cadde 13, Kapaklı	2797258	4133437	18	9
+Ekomini	Atatürk Blv. 15/A, Mut	3343758	3664521	18	9
+Ekomini	Mehmet Akif İnan Cd. No:19, Esenler	2886748	4105435	17	9
+Ekomini	Yalçın Sk. No:1, Kağıthane	2898860	4108400	17	9
+Ekomini		2941226	3866180	18	4
+Ekomini		3016206	3806812	18	4
+Ekomini	Milli Egemenlik Cad. No:22, Banaz	2975263	3873984	17	9
+Ekomini		3465727	3796482	18	4
+Ekomini	27. Sk. No:2, Nevşehir	3474104	3866754	17	4
+Ekomini		3297835	3990817	18	4
+Ekomini	Tepetarla Caddesi 16A, Beykoz	2914526	4114165	18	9
+Ekomini		3496108	4053042	18	4
+Ekomini	Safranbolu	3267926	4123647	17	4
+Ekomini		3728341	4114249	18	4
+Ekomini	Altınel Sokak 6, Kilimli	3183051	4148199	18	9
+Ekomini		3329771	4164141	18	4
+Ekomini		4020710	3792720	18	4
+Ekomini		3965844	4099418	18	4
+Ekomini		3791416	4098153	18	4
+Ekomini		3838127	4091602	18	4
+Ekomini Market	Barbaros Cd. No:23, Ödemiş	2796597	3823428	17	9
+Ekomini Market	Eski İstasyon Caddesi 23A, Lüleburgaz	2734621	4140137	17	9
+Ekomini Market	Dal Sk. no 2/a, Gemlik	2916001	4042090	17	9
+Ekomini Sanayi	1322. Sokak, Bandırma	2799716	4032235	33	9
+Ekomini Ataevler	Ali Rıza Bey Caddesi 20, Nilüfer	2896129	4022022	33	9
+Ekomini Market Tekzen	Çanakkale	2644608	4014775	17	4
+Ekomini market plevne	Kuvayi Milliye Cd. No:31/A, Gönen	2765328	4009324		9
+Ekomini Hasan Var	İbrahim Zeki Burdurlu Caddesi 26	3028250	3772544	18	9
+Ekomini market ırlıganlı	Pamukkale	2918130	3788138	1	4
+Ekomini ARMA Recidans	Bakü Cd. Arma Residance 6/1, Pendik	2930294	4091845	33	9
+AKSOY Ekomini Market	710. Sokak 3, İskenderun	3615756	3655870	18	9
+ÖZkÜRtÜN EkomİNİ Market	Gümüşhane Giresun Yolu Çayra mahallesi, yakışır caddesi 83/B, Kürtün	3914144	4066830	17	9
+Ekomini Market-Bulvar Büfe	Atatürk Bulvarı 114A, Mut	3344422	3663768	17	9
+Ekomini Market Mustafa Okan	Çaylı Caddesi 1, Dörtyol	3620808	3683611		9
+Ekomini Market Kozaklı Murat’ın yeri	Kaplıca Caddesi 77B, Kozaklı	3485418	3921293	33	9
+Ekomini Market Şahintepe/ Karataş 2	103424 Nolu Cadde 14, Şahinbey	3733628	3701762	19	9
+Ekomini	İncirliova Cd. No:11, Koçarlı	2770809	3776382	17	9
+Ekomini	56. Sk, Kırkağaç	2767445	3910187	18	4
+Ekomini		2821194	3808692	18	4
+Ekomini	Akhisar Cd. No:113, Sındırgı	2816409	3923773	17	9
+Ekomini	Yamalak Köyü Yolu No:16, Kuyucak	2863235	3789723	17	9
+Ekomini	Fuat Kuşçuoğlu Caddesi 295A, Osmangazi	2901806	4025465	17	9
+Ekomini		2782122	4114780	18	4
+Ekomini		2975406	3750546	18	4
+Ekomini	Tepebaşı	3052543	3978273	17	4
+Ekomini		3455656	3788134	18	4
+Ekomini		3575020	4057255	18	4
+Ekomini		3095244	4086712	18	4
+Ekomini		3620647	3633813	18	4
+Ekomini		3611205	3736722	18	4
+Ekomini		3619950	3696051	18	4
+Ekomini	Akyar Cd. No:210, Osmaniye	3624644	3706756	17	9
+Ekomini		3734475	4082963	18	4
+Ekomini		4244060	3751423	18	4
+Ekomini market	Amasya Cd. No:19, Zile	3588629	4030371	17	9
+İkmal Ekomini	Atatürk Cd. no127/A, Avanos	3483718	3871953	17	9
+Ekomini öztürk	Musa Şahin Blv. 96-100, Osmaniye	3623746	3706972	17	9
+Ekomini market tevfik	Bursa	2819606	4008300	18	4
+Ekomini TEKEL Market	Semerkant Caddesi 8A, Ataşehir	2907854	4099601	17	9
+Ekomini Market Mustafa Keskin	Osman Hamdi Bey Cd. 12-24, Çanakkale	2641580	4013085	17	9
+EkomİNİ Market Zeynel Akman	Yavşan Cd, Turhal	3607875	4039841	17	9
+Ekomini Market & Tekel Bayii	Menderes Bulvarı 318A, Rize	4054159	4102653	33	9
+Ekomini Market - Hopa/Sundura	Sundura mahallesi 2. cadde, Hopa	4142199	4138893	17	9
+Ekomini	Eşref Bitlis Sk. No:19, Çanakkale	2641674	4016232	17	9
+Ekomini	Mehmet Çavuş Sk. No:19, Çanakkale	2640619	4014161	33	9
+Ekomini	Fevzi Paşa Caddesi 40, Köyceğiz	2868945	3695813		9
+Ekomini	Kurşunlu Mah	2828146	4039777	18	9
+Ekomini	4. Sk, Babaeski	2710111	4143013	17	3
+Ekomini	Karatay	3252452	3786050	17	3
+Ekomini	Murat Cd, Keles	2923472	3991317	17	9
+Ekomini	Onay Bulv. No:25, Çankırı	3362287	4059909	17	9
+Ekomini	Hendek	3073631	4078730	33	3
+Ekomini	Tezel Sokak 19/b, Ereğli	3142758	4128034	18	9
+Ekomini	Çarşamba	3672840	4120068	17	3
+Ekomini	Denizciler Caddesi 58, Suluova	3564597	4083477	17	9
+Ekomini	Suat Karatş Cd. No:13, Siverek	3931936	3775441	17	9
+Ekomini	Bolaman Yolu, Fatsa	3759119	4103577	17	9
+Ekomini	7 Mart Cd, Ardanuç	4206408	4112289	17	9
+Ekomini-Alçıtepe	Alçıtepe, Eceabat	2622500	4009465	33	9
+Ekomini Market	İstiklal Cd. 63-65, Gölcük	2979377	4072163	17	9
+Ekomini market	İstiklal Cd. No:40/A, Akkuş	3701705	4079393	33	9
+Ekomini Market	Erzincan	3949627	3975486	17	3
+Paşabayır Ekomini	Mehmetçik Caddesi 77, Bandırma	2796426	4034834	33	9
+Ekomini Özlüce	Çançiçeği Sokak 1, Nilüfer	2891560	4022753	17	9
+Ekomini Bağbaşı	Bağbaşı Mah, Kırşehir	3414748	3914359	17	9
+Ekomini seçkin	Muammer Aksoy Cd. No:176, Çayırova	2939091	4083102	33	9
+Ekomini Bahcelievler	İstiklal Cd. No:13, Bilecik	2997544	4016113	2	9
+Ekomin Ortapınar	Ceyhun Atuf Kansu Cd. NO:11/B, Sincan	3250080	4002121	33	9
+Ekomini Yaşar	600 Evler, Tokat	3653769	4033751	33	9
+EkomİNİ UĞUr	Hasanbeyli	3655621	3713134	33	3
+Ekomini Çavuşlu	D-010, Görele	3906667	4104065	33	3
+Ekomini Samet	Sahil Cad, Fatsa	3751811	4102599	33	9
+Ekomini Market Yenipazar	İnönü Caddesi 40A, Yenipazar	2819296	3782335	19	9
+Elbeyli Ekomini market	Atatürk Cd. No:28, İznik	2972503	4048491	33	9
+Aslan Ekomini Market	ekomini market, dikbiyik mahallesi ataturk bulvari bahar sokak no32, Çarşamba	3660871	4121957	17	9
+Ay-Sez Gıda Market Ekomini	Melikgazi 2. Sk. No:2 D:12, Çorum	3497115	4055481	17	9
+Ekomini	Abdurrahman Bey Cd 10. Sk. No:4, Ezine	2634337	3978184	19	9
+Ekomini		2999000	3625640	18	3
+Ekomini		2740116	3776391	18	3
+Ekomini		2695039	3960275	18	3
+Ekomini	Atatürk 1. Bulvar 14A, Ahmetli	2793806	3851550	18	9
+Ekomini	Göktürk Cd No:12, Erdek	2779371	4040323	17	9
+Ekomini		2867923	4102220	18	3
+Ekomini		2863656	4101379	18	3
+Ekomini		2940059	3866496	18	3
+Ekomini		2997575	3941643	18	3
+Ekomini		2974162	3830956	18	3
+Ekomini		2976122	3829490	18	3
+Ekomini		3461987	3874312	18	3
+Ekomini		3292655	3991031	18	3
+Ekomini		3001186	4074406	18	3
+Ekomini		3004888	4074134	18	3
+Ekomini	Sakarya Cd, Sapanca	3031570	4070601	17	9
+Ekomini		3614798	3623302	18	3
+Ekomini	Eski Konak Cd. No:30/C, Bartın	3233482	4163109	17	9
+Ekomini İzmir	350. Sk. No:31/A, Konak	2712402	3841109	17	3
+Ekomini Develi	Yukari fenese, Develi	3549521	3838937	17	9
+Ekomini Hacıbektaş	Hacı Bektaşi Veli Bulvarı 27, Hacıbektaş	3455856	3894495	17	9
+Airport Ekomini Market	Ramazan Selen Bulvarı 63B, Bucak	3060205	3746273	17	9
+Ekomini Market - 1gölköy	Gölköy	3762002	4068953	33	3
+Ekomini Boğaçayı Gizem Market	10. Sk, Konyaaltı	3062389	3685294	17	3
+Ekomini Market Hayal'Et TEKEL SHOP	Uşak Caddesi 55, Çivril	2974043	3830300	18	9
+Ekomini Market Ballidere Koyu Tokat	Ballidere Köyü Ekomini Market, Tokat	3664439	4035751		9
+Ekomini		2992159	3673243	18	3
+Ekomini		3014295	3630593	18	3
+Ekomini		3508943	3669726	18	3
+Ekomini		2754358	3770391	18	3
+Ekomini		2826698	3789544	18	3
+Ekomini		2758186	3918930	18	3
+Ekomini		2863763	3854274	18	3
+Ekomini		2828884	3893005	18	3
+Ekomini		2824716	3851465	18	3
+Ekomini		2906659	3815381	18	3
+Ekomini		2790078	3961350	18	3
+Ekomini		2788672	3962701	18	3
+Ekomini		2887642	4020354	18	3
+Ekomini		2788838	3963123	18	3
+Ekomini		2893859	4018091	18	3
+Ekomini		2906738	4017815	18	3
+Ekomini		2907002	4017705	18	3
+Ekomini		2898252	4023475	18	3
+Ekomini		2899432	4022458	18	3
+Ekomini		2900589	4022264	18	3
+Ekomini		2901115	4024836	18	3
+Ekomini		2907155	3777776	18	3
+Ekomini		2835902	4021202	18	3
+Ekomini		2877061	4104050	18	3
+Ekomini		2736233	4139808	18	3
+Ekomini		2885993	4102449	18	3
+Ekomini		2797338	4132248	18	3
+Ekomini		2873288	4119267	18	3
+Ekomini		3025447	3771940	18	3
+Ekomini		3030107	3773750	18	3
+Ekomini		3242640	3779958	18	3
+Ekomini		3248343	3787030	18	3
+Ekomini		2986224	3791677	18	3
+Ekomini		3054139	3778802	18	3
+Ekomini		3054209	3776761	18	3
+Ekomini		2942052	3868059	18	3
+Ekomini		2939663	3865985	18	3
+Ekomini		3004531	3990484	18	3
+Ekomini		3062563	3830754	18	3
+Ekomini		3117056	3830203	18	3
+Ekomini		3104783	3870531	18	3
+Ekomini		3103822	3937381	18	3
+Ekomini		3115440	3902471	18	3
+Ekomini		3050598	3979945	18	3
+Ekomini		3001011	3940738	18	3
+Ekomini		3002898	3939515	18	3
+Ekomini		3003619	3939874	18	3
+Ekomini		3054028	3881515	18	3
+Ekomini		3325619	3716268	18	3
+Ekomini		3264370	3994249	18	3
+Ekomini		3461408	3751777	18	3
+Ekomini		3467230	3796027	18	3
+Ekomini		3473608	3863021	18	3
+Ekomini		3480430	3862803	18	3
+Ekomini		3257033	3995693	18	3
+Ekomini		3256251	3995005	18	3
+Ekomini		3416384	3913993	18	3
+Ekomini		3518144	3981060	18	3
+Ekomini		3501497	3896007	18	3
+Ekomini		3349928	3984539	18	3
+Ekomini		2917428	4019466	18	3
+Ekomini		2917385	4020981	18	3
+Ekomini		2915678	4043863	18	3
+Ekomini		2907830	4018869	18	3
+Ekomini		2912339	4018946	18	3
+Ekomini		2930796	4048316	18	3
+Ekomini		2939912	4077446	18	3
+Ekomini		2971596	4043367	18	3
+Ekomini		2917245	4100990	18	3
+Ekomini		3264360	3996924	18	3
+Ekomini		3253075	4001593	18	3
+Ekomini		2980820	4075483	18	3
+Ekomini		3280548	3997059	18	3
+Ekomini		3281163	3998436	18	3
+Ekomini		3281492	3999025	18	3
+Ekomini		3288783	4000627	18	3
+Ekomini		3327741	4047553	18	3
+Ekomini		3494169	4056918	18	3
+Ekomini		3580967	4064793	18	3
+Ekomini		3068961	4111103	18	3
+Ekomini		3038177	4078660	18	3
+Ekomini		3142217	4128187	18	3
+Ekomini		3404233	4101217	18	3
+Ekomini		3143713	4128183	18	3
+Ekomini		3146025	4126925	18	3
+Ekomini		3479286	4097954	18	3
+Ekomini		3606467	4038536	18	3
+Ekomini		3621634	3687968	18	3
+Ekomini		3632209	4075843	18	3
+Ekomini		3636416	4125528	18	3
+Ekomini		3640828	4124032	18	3
+Ekomini		3645977	3724602	18	3
+Ekomini		3625772	4133524	18	3
+Ekomini		3627686	4132611	18	3
+Ekomini		3635694	4126768	18	3
+Ekomini		3732806	3707146	18	3
+Ekomini		3660887	4121962	18	3
+Ekomini		3713416	4114677	18	3
+Ekomini		3545845	4087382	18	3
+Ekomini		3723685	4114137	18	3
+Ekomini		3182121	4147820	18	3
+Ekomini		3813573	3862557	18	3
+Ekomini		3828426	3834009	18	3
+Ekomini		3880013	3719641	18	3
+Ekomini		3883728	3716637	18	3
+Ekomini		3976152	3723005	18	3
+Ekomini		4005030	3684356	18	3
+Ekomini		3978176	3886184	18	3
+Ekomini		4065850	3785075	18	3
+Ekomini		3791343	4097103	18	3
+Ekomini		4016122	3796163	18	3
+Ekomini		3922454	4105566	18	3
+Ekomini		3955960	4103370	18	3
+Ekomini		3747701	4105767	18	3
+Ekomini		3755800	4102490	18	3
+Ekomini		3787503	4098045	18	3
+Ekomini		3840549	4091316	18	3
+Ekomini		3839980	4091543	18	3
+Ekomini		3841787	4090917	18	3
+Ekomini		4120649	3708039	18	3
+Ekomini		4210779	3840284	18	3
+Ekomini		4228291	3850064	18	3
+Ekomini		4339259	3849244	18	3
+Ekomini		4141517	4139000	18	3
+Ekomini		4309628	4061041	18	3
+Ekomini		4338187	3849334	18	3
+Ekomini		4235306	4125341	18	3
+Ekomini		4270518	4110814	18	3
+Ekomini		4351394	4086340	18	3
+Ekomini		2814826	4002027	18	3
+Ekomini		2864461	4101763	18	3
+Ekomini		2798699	4128756	18	3
+Ekomini		3045980	3977495	18	3
+Ekomini		2999138	3942711	18	3
+Ekomini		3582550	3745655	18	3
+Ekomini		3372683	3936064	18	3
+Ekomini		2914813	4019047	18	3
+Ekomini		2929218	4091540	18	3
+Ekomini		2921186	4100743	18	3
+Ekomini		3015839	4050346	18	3
+Ekomini	BELEDİYE CADDESİ, Pursaklar	3289330	4003190	33	8
+Ekomini		3632817	4129375	18	3
+Ekomini		3833400	4091139	18	3
+Ekomini		3750400	4102921	18	3
+Ekomini		4114520	4126630	18	3
+Ekominı Market	Gazi İlkokulu Cd. NO:5/A, Mut	3343868	3664549	19	8
+Anıl'ın Yeri Ekomini	Tarih Bulvarı 43A, Odunpazarı	3057186	3974367	2	8
+Gökbay Ekomini Market	Afetevleri Mah, Nevşehir	3470205	3863834	18	8
+Ekomini CADDE 06	Alparslan Türkeş Bulvarı 169, Beypazarı	3195754	4015463	33	8
+Ekomini		2660783	3954929	18	3
+Ekomini		2656813	4167685	18	3
+Ekomini		2999137	3623166	18	3
+Ekomini		3334895	3615364	18	3
+Ekomini		2724605	3739138	18	3
+Ekomini		2790079	3962157	18	3
+Ekomini		2808528	3980914	18	3
+Ekomini		2723254	4172913	18	3
+Ekomini		2940894	3783199	18	3
+Ekomini		3191126	3827917	18	3
+Ekomini		3054951	3875909	18	3
+Ekomini		3263725	3985454	18	3
+Ekomini		3491297	3862910	18	3
+Ekomini		2913858	4044387	18	3
+Ekomini		3285224	4000708	18	3
+Ekomini		3015091	4106929	18	3
+Ekomini		3144179	4127577	18	3
+Ekomini	Ant Sokak 1/a, İlkadım	3631108	4128585		8
+Ekomini		3823207	3773817	18	3
+Şahverdi - Ekomini Market	Zeytinli, Edremit, Balıkesir, Türkiye	2694834	3961398	33	8
+Ekomini		2640463	3960784	18	3
+Ekomini		2713538	3824143	18	3
+Ekomini		2705986	4001938	18	3
+Ekomini		2859583	3879293	18	3
+Ekomini		2899643	4025868	18	3
+Ekomini		2866908	4099973	18	3
+Ekomini		2870235	4098704	18	3
+Ekomini		2858937	4101799	18	3
+Ekomini		2869624	4101212	18	3
+Ekomini		2940122	3867029	18	3
+Ekomini		3049875	3977324	18	3
+Ekomini		3401194	3837580	18	3
+Ekomini		2919980	4089351	18	3
+Ekomini		2951096	4007547	18	3
+Ekomini	"Sahi̇L Yol Cad No: 164, Kocaali̇"	3085373	4107120	17	8
+Ekomini		3232793	4120042	18	3
+Ekomini		3147979	4126720	18	3
+Ekomini		3625608	4133667	18	3
+Ekomini		3421581	4151117	18	3
+Ekomini Gürhan	Milli Egemenlik Caddesi 26, Burdur	3030064	3773637	33	8
+Güzel Market Ekomini	Onpa Ekomını, Cengiz Topel Caddesi 16, Ortaca	2876545	3683562	17	8
+Ekomını seckın bufe çayırova kocaeli	Muammer Aksoy Caddesi 200, Çayırova	2939210	4082972	17	8
+Ekomini		2881270	3677192	18	3
+Ekomini		2691496	4089101	18	3
+Ekomini		2960690	3782150	18	3
+Ekomini		3010858	3905748	18	3
+Ekomini		3141380	3835901	18	3
+Ekomini		3322411	3719277	18	3
+Ekomini		3277299	3996293	18	3
+Ekomini		3028883	4085850	18	3
+Ekomini		3027728	4085530	18	3
+Ekomini		3690398	4037410	18	3
+Ekomini		4301691	3971713	18	3
+Karabağ Ekomini	Atatürk Caddesi 433A, Kadirli	3609379	3738213	2	8
+Ekomini market özkürtün	ŞEHİT YUSUF YAKIŞIR CADDESİ ÖZKÜRTÜN	3683809	4119577	17	8
+Ekomini Banaz Zafer Türkmen	İnönü Caddesi 34A, Banaz	3763802	3778417	33	8
+Ekomini		2663821	4084435	18	3
+Ekomini		2991549	3673796	18	3
+Ekomini		3028642	3636121	18	3
+Ekomini		2692582	3958596	18	3
+Ekomini		2704912	4002218	18	3
+Ekomini		2767158	3710740	18	3
+Ekomini		2770243	3850105	18	3
+Ekomini		2867445	4103393	18	3
+Ekomini		2907311	4103275	18	3
+Ekomini		2964223	3769884	18	3
+Ekomini		3055386	3974517	18	3
+Ekomini		2972880	4042415	18	3
+Ekomini		3626148	4133194	18	3
+Ekomini		3738818	3923597	18	3
+Ekomini		2695234	3807828	18	3
+Ekomini		2866543	4102763	18	3
+Ekomini		3031942	3982904	18	3
+Ekomini	Reşitpaşa Caddesi 88, Ümraniye	2910172	4101169	17	8
+Ekomini		3792897	4097766	18	3
+Ekomini tekel bayiii	Cumhuriyet Caddesi 95, Gölhisar	2950799	3714249	18	8
+Pazarsuyu Ekomini Marketleri	ŞARDAĞ DÜZ MEVKİİ, Bulancak	3824166	4093860	17	8
+Ekomini		2891441	4016983	18	3
+Ekomini		3059853	3699269	18	3
+Ekomini		2908865	3779477	18	3
+Ekomini		2971679	3830896	18	3
+Ekomini		3332812	4124245	18	3
+Ekomini		4405054	3991425	18	3
+Ekomini		4152859	4148433	18	3
+Kayacik Ekomini Market	Kayacık Caddesi 247, Bandırma	2800751	4034584	17	8
+Ekomini Ekinci Algida Dolabı Arkası	Ekomini, Atatürk Caddesi 100, Antakya	3613641	3624817		8
+Ekomini		3112970	4084143	18	3
+Ekomini		3588204	3966039	18	3
+Ekomini		3700436	4094463	18	3
+Ekomini		3840173	4091312	18	3
+Ekomin Ozluce	ALTINŞEHİR MAHALLESİ UĞURMUMCU BULVARI ATALAYKENT-1 SİTESİ D/B N0:17, Nilüfer	2891957	4021989	19	8
+Ekomini market tekel gunyazi antakya	5326345230, Antakya	3611513	3623426	17	3
+Ekomini		2707158	3838961	18	3
+Ekomini		2797824	3823607	18	3
+Ekomini		3083727	3696023	18	3
+Ekomini		3051143	3976393	18	3
+Ekomini		3183269	4148586	18	3
+Ekomini		3739792	4068549	18	3
+Ekomini		3842430	4029185	18	3
+Ekomini Market	Aydınlar Caddesi 63A, Ereğli	3403348	3748991	17	8
+Ekomini Özlüce	Çançiçeği Sokak 1, Nilüfer	2890531	4023706	17	8
+Yesilhisar ekomini market	afyon yesilhisar, Hocalar	2993853	3867386		8
+Sarıköy Ekomini Market	Sarıköy Mh. Değirmendere Cd. No:1, Gönen	2759615	4020521	33	8
+Uçhisar Merkez Ekomini	Fatih Caddesi 10/a, Nevşehir	3480471	3862043	17	8
+Ekomini		3050536	3977436	18	3
+Ekomini		4376289	3898841	18	3
+Karşıyaka Ekomini	Karşıyaka Caddesi 36B, Haliliye	3882922	3716428	33	8
+Uçhisar Merkez Ekomini	Fatih Caddesi 10, Nevşehir	3480296	3862862	17	8
+Deliktaş Ekomini	Pamukkale	2910188	3778023	13	3
+Kumla Ekomini Market	Küçükkumla, Gemlik, Bursa, Türkiye	2912236	4047771	17	7
+YolaŞAn EkomİNİ Tekel Market	3296. Cadde 24, Çankaya	3266307	3985126	33	7
+Ekomini market tekzen troy towers	37. Sokak 14, Çanakkale	2644284	4014554	18	7
+Ekomini	Terme	3699088	4120892	18	3
+Ekomini		3790801	4096655	18	3
+Ekomini Onur Market Kdz Ereğli	Vatan Caddesi 39A, Ereğli	3141962	4128529	18	7
+Ekomini Onur Market Kdz Ereğli	Vatan Caddesi 39A, Ereğli	3141396	4128748	18	7
+Ekomini		2630976	3832080	18	3
+Ekomini		2650968	3863561	18	3
+Ekomini		2662530	3851862	18	3
+Ekomini		2656860	3856123	18	3
+Ekomini		2649632	3976744	18	3
+Ekomini		2644354	4012281	18	3
+Ekomini		2641929	4014970	18	3
+Ekomini		2654620	4020866	18	3

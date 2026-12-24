@@ -1,0 +1,401 @@
+#3_52_76 3_52_77 3_53_77 3_53_76 3_65_79 3_53_79 3_67_75 3_52_80 3_51_80 3_55_80 3_53_78 3_63_81 3_69_73 3_52_79 3_52_81 3_53_81 3_57_82 3_53_83 3_58_80 3_59_80 3_53_82 3_58_81 3_61_79 3_56_73 3_57_81 3_59_78 3_54_73 3_55_73 3_57_73 3_59_72 3_60_72 3_59_73 3_67_82 3_59_74 3_61_73 3_55_79 3_58_73 3_58_82 3_58_72 3_62_73 3_54_76 3_55_82 3_59_81 3_58_75 3_74_74 3_60_79 3_61_77 3_72_82 3_86_76 3_65_80 3_72_74 3_58_77 3_76_81 3_61_74 3_83_82 3_73_75 3_70_73 3_60_78 3_63_73 3_65_72 3_64_73 3_59_82 3_65_75 3_76_73 3_69_81 3_68_78 3_67_72 3_62_76 3_55_76 3_71_83 3_61_78 3_68_72 3_66_73 3_68_73 3_64_72 3_60_76 3_54_77 3_72_77 3_86_77 3_54_75 3_56_76 3_56_74 3_71_74 3_75_82 3_55_77 3_73_82 3_64_75 3_69_77 3_62_82 3_63_82 3_54_74 3_54_79 3_80_75 3_54_80 3_54_81 3_54_78 3_83_75 3_55_75 3_56_78 3_55_74 3_57_76 3_69_75 3_69_82 3_72_76 3_76_75 3_66_74 3_65_82 3_73_81 3_56_82 3_56_75 3_55_78 3_79_81 3_71_81 3_60_80 3_60_81 3_82_79 3_57_77 3_61_81 3_64_83 3_78_79 3_86_81 3_72_72 3_56_77 3_58_76 3_57_80 3_56_79 3_56_80 3_55_81 3_81_82 3_82_75 3_73_80 3_64_79 3_70_74 3_54_82 3_74_82 3_54_83 3_55_83 3_70_77 3_88_79 3_60_75 3_60_74 3_63_75 3_59_75 3_61_75 3_68_76 3_59_77 3_59_76 3_59_79 3_62_77 3_62_79 3_62_78 3_63_77 3_63_76 3_64_76 3_61_76 3_65_74 3_68_75 3_66_76 3_69_76 3_70_76 3_71_77 3_65_78 3_67_78 3_67_79 3_66_79 3_69_79 3_85_81 3_83_81 3_61_80 3_62_81 3_63_80 3_62_80 3_66_80 3_67_81 3_68_81 3_70_81 3_70_80 3_72_73 3_69_80 3_60_82 3_61_82 3_68_82 3_71_82 3_71_72 3_79_82 3_74_73 3_71_79 3_71_80 3_72_79 3_72_80 3_72_81 3_73_76 3_77_75 3_77_74 3_74_79 3_73_79 3_74_76 3_74_77 3_64_82 3_75_74 3_75_73 3_76_74 3_76_78 3_76_76 3_75_75 3_78_77 3_78_73 3_77_73 3_78_75 3_80_74 3_81_74 3_79_78 3_81_75 3_74_81 3_75_81 3_68_83 3_65_83 3_69_83 3_70_84 3_70_83 3_81_77 3_78_81 3_79_80 3_77_81 3_78_82 3_80_81 3_80_82 3_76_80 3_82_74 3_83_77 3_84_76 3_84_77 3_84_75 3_84_74 3_85_80 3_85_77 3_86_78 3_87_79 3_86_79 3_87_78 3_82_82 3_84_82 3_88_75 3_85_82 3_87_81
+Birecikli	Migros, Tezgel Sokak 6, Bakırköy	2879457	4098134	1	9
+Birapark	Sümer-1 Sk. No:15/G, Çankaya	3285086	3992258		9
+Birtat Pastanesi	Şht. Pilot Volkan Koçyiğit Blv, Karabağlar	2712845	3837831	33	9
+Manisalı Birtat	Kıbrıs Şehitleri Cd. No: 82, Konak	2714349	3843781	1	9
+Birgi Sofrasi	Fatih Mehmet Bey Cd. No: 60, Ödemiş	2806549	3825269	1	9
+BİRcell Telekom	Fevzi Çakmak Caddesi 7, Osmangazi	2906097	4018641	33	9
+Bira Atölyesi	Bahçeşehir 2. Kısım Mah, Şht. Polis Gaffar Okkan Cd. Cad, Başakşehir	2868773	4106179	1	9
+Birollar Otomotiv	1347. Sk. No:3, Esenyurt	2867131	4105068	33	4
+Biret Catalca	Kırman Çıkmazı Sokak 7, Çatalca	2851281	4123339	1	9
+Biruni Üniversitesi	10. Yıl Cd. No:45, Zeytinburnu	2892054	4100439	11	9
+Birbey Lahmacun	Koca Mustafapaşa Cd. No:127 D:A, Fatih	2893093	4100355	1	9
+BirBen Restaurant	Eminönü, Arpacılar Cd. No:13, Fatih	2897320	4101623	1	9
+Birsen kebap	Prof. Dr. Orhan Oğuz Cd. No:113, Tepebaşı	3051393	3979371	1	9
+Patile Birlik	435. Cd. No:61, Çankaya	3287517	3987561	1	4
+Birecik Kaymakamlığı	Meydan Mahallesi Ferit Aydın Mirkelam Caddesi, Hükümet Konağı Kat:2, Birecik	3797235	3701729		9
+Birizgarden Hotel	2000 Sk No:121, Elazığ	3915979	3865800	4	4
+Birleşim Pastaneleri	Murat Paşa Mah. Emniyet Müdürlüğü Karşısı, Yakutiye	4126769	3990491	33	9
+Antalya Birey Koleji	Termesos Blv. No:55, Muratpaşa	3073435	3690357	10	9
+Rast Bira Bahçesi	Atakent Sitesi İçi Yolu, Karşıyaka	2708592	3846779		9
+Bir A Port	Yalı Blv. No: 256/A, Karşıyaka	2711797	3845426		9
+Birgi Köy Evi	İmam Birgivi Sk. No:6, Ödemiş	2806745	3825706	33	9
+Dr.ismet Birgül Ilkokulu	Kahramanlar Cd. No:5/2, Küçükçekmece	2878378	4099120	10	9
+Bira Atölyesi Çorlu	DOMİNOS PİZZA KARŞISI, Bahriye Üçok Blv. NO:63, Çorlu	2782206	4115358	1	9
+Selimiye Birtat Meyhanesi	Koşuyolu Mahallesi, Kalfaçeşme Sokak, No:16, Kadıköy	2903997	4101121	1	9
+Eskişehir Birlik Vakfı	Acı Çeşme Sokak 2, Odunpazarı	3052452	3976345		9
+Çınarcık Bir Tat	Barbaros Caddesi 44, Çınarcık	2912329	4064734	1	9
+BirSimit Cafe & Restaurant	Atatürk Bulvarı 54A, İnegöl	2950964	4007596	2	9
+Birecik İkinci Bahar	Fatih Mahallesi, Şehitkamil	3734958	3708187	1	9
+Emlak Birat Biret Ayvalik	Mareşal Fevzi Çakmak Blv No:2 D:b, Ayvalık	2666774	3927246		9
+Trakya Birlik Genel Müdürlüğü	Zübeyde Hanım Caddesi 1, Edirne	2657386	4166703		9
+Birinci Kordon Balık Restoran	Atatürk Cd. No:196/A, Konak	2713828	3843380	1	9
+Yeni Gelin Evi BİRGİ	Şht. Gürol Madan Cd. N:86, Ödemiş	2806447	3825411	4	9
+Birikim Okulları Fatih Kampüsü	Şeyhülislam Sk. No:24, Fatih	2892956	4102214	10	9
+Mülkiyeliler Birliği Genel Merkezi	Konur Sok. No:1, Çankaya	3285625	3991934		9
+Şener Birsöz İlköğretim Okulu	Atatürk Cad, Kireçhaneler Sk. No.6, Kadıköy	2908590	4098283	10	9
+Etlik Birey Kurs Merkezi	Yunus Emre Cd. No:11, Keçiören	3284337	3997478	10	9
+Birecik ikinci Bahar Eminusta	Rıthım Cad 12/A, Birecik	3797686	3702804	1	9
+Çocukça Bir Akıl Butik Anaokulu	narlı mahallesi cem sokan no 2 A, Narlıdere	2700395	3839672	10	9
+Istanbul Esnaf ve Sanatkarlar Odalari Birligi	Alpay İzer Sok. No:12, Bakırköy	2887310	4099648		9
+Garanti Bankasi Birlik Mahallesi Subesi	448. Cd. No:75/A, Çankaya	3287907	3987770	12	4
+Birollar Otomotiv Eskişehir Mercedes-Benz Yetkili Acentesi ve Servisi	Çevre Yolu Sokak No:750 3/3, Tepebaşı	3041573	3980597	33	9
+Birey	Nazır Çeşme Sk. No:43, Edirne	2656771	4166888	10	9
+BIRMOT	Altınova Sinan Mahallesi, N. 301, Serik Cd, ANTALYA	3078617	3691958	27	9
+Birmot	E-5 Yanyolu No:34, Beylikdüzü	2865536	4100947	33	9
+Birmot	Turhan Cemal Beriker Bulvarı 521A, Seyhan	3521998	3699464	33	9
+Birmot	Bağdat Caddesi 97, Yenimahalle	3276321	3996108	33	9
+Biraver	1. Kordon Atatürk Cad. No:284, Konak	2714116	3843724		9
+Birabeer	Halil Rıfat Paşa Cd. No:3/B, Konak	2712869	3841558		9
+BirayTech	Çiğdem Cd. no:56, Avcılar	2871898	4098263		9
+Gaziantep Birbilen	Keşan	2663486	4085348	1	4
+Biriz cafe	2 Nolu Meriç Gç. No:4, İpsala	2637508	4092506	2	9
+Bircan pastanesi	Cengiz Topel Cd. No:57, Eyüpsultan	2892826	4108418	33	9
+Bira Fabrikası	Hisar Üstü Nispetiye Cd 81 A, Sarıyer	2905003	4108700		9
+Birlik Nakliyat	Hürriyet Bulvarı 62, Başakşehir	2879049	4109515		9
+Birtat Pastanesi	Cumhuriyet Cd. No:28, İlkadım	3633641	4128865	33	9
+Birecik Sofrasi	1901. Sk. Umut Apt. Altı No:9/A, Yenişehir	3459502	3678382	1	9
+Manisali Birtat	İnönü Cd. No:365, Karabağlar	2710369	3840139	1	9
+Kuaför Bircan	95. Sk. No: 5/A, Konak	2709161	3839869	33	4
+Avcı birlik	Kasım Ekenler Blv. NO:116, Tarsus	3487914	3693111		9
+Bir Reklam	0919. Sokak 40/2A, Tarsus	3490281	3691411		9
+Birlik Hotel	Yenihal Yanı Kaynaklar / Buca	2723870	3835447	4	9
+Birlik Bufe	2821. Sk. 1.SANAYİ SİTESİ 4 C, Konak	2717966	3842958	1	9
+Birlik Mosque	2247. Sk. No:16, Sultangazi	2887062	4109635	8	4
+Bira Born	Süvari Cd. No: 73/b, Bornova	2721173	3845994		9
+Park Biraver	Süvari Cd. No:68/A, Bornova	2721210	3846055		9
+Birtat Lokantası	Nadir Erin Cd. No:23, Alaşehir	2851483	3835091	1	9
+Birtat Lokantası	Bor Caddesi 8, Niğde	3460909	3793652	1	9
+Köfteci bircan	Adnan Menderes Blv. no:14, Çine	2804564	3762347	1	9
+Birben Kurukahve	Yaymacılar Cd, Karesi	2788158	3964800	2	9
+Birol Restaurant	Hükümet Cd. No:1, Marmara	2755741	4058599	1	9
+Bircan PET	Ataevler mahallesi eğitim (230) sokak bakgör residence F blok no:25, Nilüfer	2896060	4021965	33	9
+Birgül Elektrik	Bağdat Cd 27/A, Esenyurt	2866599	4101872	33	9
+Birvan Kebap	Yıldırım Beyazıt Cd. no:42/A, Bahçelievler	2883493	4099671	1	9
+Birtat Köfte	Kumyol Cd. Kardeşler İş Merkezi No:7/A, Çorlu	2780380	4115876	1	9
+Birbey Otel	Mektep Sk. No:1, Fatih	2895398	4101181	4	9
+Birol hotel	Asmalı Mescit Cd. No:18, Beyoğlu	2897464	4103025	4	9
+KeÇOĞLu BİRaderler	Katip Çelebi Caddesi 10, Fatih	2895855	4101756	33	9
+Birevim Konyada	Ahmethilmi nalçacı cad, Selçuklu	3249352	3788614		9
+Türkiye Barolar Birliği	Av. Özdemir Özok Sokak 8, Çankaya	3281994	3989886		9
+Birleşim Mühendislik	1. Cadde 3, Ümraniye	2916889	4099937		9
+Birebir Akademi	Araç Sk. No:31, İzmit	2996802	4077103	10	9
+Bırdane Konak	Baysal Sk. No:5, Safranbolu	3268536	4124854	4	9
+Birader Bar	Cumhuriyet Cd. No;134, Turhal	3608152	4038734		9
+Birim Reklam	Kutlukent Bulvarı 40, Tekkeköy	3641940	4123789		9
+Birecik Kalesi	Cumhuriye Mah, Birecik	3797902	3703110		9
+Birecik Belediyesi	Adnan Menderes Bulvarı 31, Birecik	3797876	3702541		9
+Birbey Restaurant	Ordu Caddesi No:12/A, Gülyalı	3806283	4096645	1	9
+Birtat Künefe	Cumhuriyet Cd, Nusaybin	4120083	3708941	33	9
+Arıklı Birlik Kamp	Ayvacık	2653216	3953313		4
+Hamzadere Sulama Birliği	Koyuntepe Köyü, Ipsala	2633878	4076734		9
+Favori Biray Gündoğan	Atatürk Cd. No:26, Datça	2768592	3672667	33	9
+BİRol Yapi Market	İnönü Blv. No:91, Fethiye	2912869	3662431	33	9
+Birey Kids Konyaaltı	Çamlık Caddesi 114D, Konyaaltı	3063038	3688483	10	9
+Birinci Kuyumculuk and Tesbih	Kazım Özalp Cd. No:43, Muratpaşa	3070512	3688844	33	9
+Birlik Veteriner Kliniği	125 Kazım Karabekir Cd, Şarkikaraağaç	3136400	3808098	33	9
+Birecikli Edip Usta	Güvenevler mah. 1903 sokak sandıklı Apt. Altı, Yenişehir	3459327	3678384	1	9
+Birtat Et Lokantası	İsmet İnönü Blv. 272/B, Akdeniz	3463259	3680147	1	9
+Babil Bira Bahçesi	İnciraltı Cd. No:49, Balçova	2703394	3840970		9
+Bir Özge Anaokulu	904. Sokak 17, Güzelbahçe	2687015	3835344	10	9
+Ege Birlik Suites	Davutlar Mahallesi, Deniz caddesi No:48 05334190045, Kuşadası	2725911	3774916	4	9
+Tariş İncir Birliği	Gazi Bulvarı No:16 Vural İş Merkezi Kat:7 Da:14, Konak	2713318	3842430		9
+İzmir Birikim Okulları	6172. Sokak 12A, Bornova	2722576	3843705	10	9
+Vodafone Birol İletişim	Mahallesi, Cumhuriyet Cd. No:52 D:B, Milas	2778107	3731484		9
+Biramid Cafe Bar	Hasanefendi-ramazan paşa mah. 1919 sk. no:2 Efeler	2784324	3784895	2	9
+Birman Sac Metal	Yenmiş Mahallesi Yenmiş Fabrika Yolu Kümeevleri 15/1, Kemalpaşa	2743104	3846741		9
+Bircan Balık Restaurant	Atatürk Blv. No:163 D:a, Milas	2797699	3703223	1	9
+Birgi Lavinya Otel	18 Evler Sk. No:1, Ödemiş	2806151	3825006	4	9
+Birol Elektronık Anahtar	Hürriyet Sokak 178, Osmangazi	2898732	4023166		9
+Birey Ozel Ogretimevi	Öğretmenler Cd. No:32/A, Süleymanpaşa	2756523	4098488		9
+Birey Egitim Yayinlari	3142. Sk No:4, Esenyurt	2863127	4105495		4
+Birol Mermer Granit	Yeşilkent Mahallesi Nazım Hikmet Bulvarı No:28/Beylikdüzü İstanbul, Esenyurt	2866243	4102600		9
+Birinci Diş Bahçeşehir	No: Bahçeşehir 2. Kısım Mahallesi O-3, Başakşehir	2868278	4106383	6	9
+Biruni University Hospital	Halkalı Cd No: 99, Küçükçekmece	2879612	4099900	5	9
+Mezze 39 Birahanesi	Şükrü Naili Ikinci Geçidi Sokak No:3, Kırklareli	2722443	4173497		9
+Birinci Profiterol - merter	Mete Sokak 9A, Güngören	2888561	4100317	33	9
+Marmara Belediyeler Birliği	Ragıp Gümüş Pala Caddesi 10, Fatih	2896872	4101902		9
+Mr. Bird Hotel	Orhaniye Cd. No:32, Fatih	2897687	4101447	4	9
+Birbiçer Kebap Acıbadem	Acıbadem Cd. No:174 D:1, Üsküdar	2905087	4100911	1	9
+Arada Bir Tantuni	Şht. Mithat Yılmaz Cd. No:58 D:B, Sarıyer	2905489	4116993	1	9
+Bir Adım Sağlık	11 Cedidiye Sokak, Beşiktaş	2900736	4105140		9
+Salaş Bira Evi	Trump AVM, Trump Cadde Katı, Mecidiyeköy Yolu Cd. No:12, Şişli	2899252	4106839		9
+Bireysel Pilates Merkezi	2600. Sokak 19, Pamukkale	2908562	3774274	24	9
+Korkuteli Birtat Restaurant	Korkuteli Sögütcük Köyü	3036798	3701721	1	9
+BİRsİN Oto DÖŞEme	2515. Sk. no:3, Merkezefendi	2908302	3779305	27	4
+Denizli İhracatçılar Birliği	246. Sokak 8, Pamukkale	2915181	3781140		9
+Birlik Toptan Market	TAŞCAMİ UZUNHARMANLAR CADDESİ NO 72-A, 42, Meram	3249255	3786124	17	9
+Bireylül İlköğretim Okulu	Güneş Sokak 26, Uşak	2940232	3867832	10	9
+Birtat Fırın Bistro	İsmet İnönü-2 Blv No:26-28, Tepebaşı	3048923	3978996	33	9
+Çardak Bira Evi	Başarılı Sk. No:39, Odunpazarı	3051480	3977736		9
+Akşehir Birey Koleji	Seyran mah. 33120 sok Tornacı Erol cumbul Saglik meslek lisesi karşısı, Akşehir	3143323	3835737	10	9
+İmza: Bir Tost	Maidan İş ve Yaşam Merkezi Eskişehir Yolu C Blok, Çankaya	3276551	3990910	3	9
+Hayat Bir Sahne	1946. Sk. No: 16, Çankaya	3270479	3989621	1	4
+Birbiçer Kebap Adana	Bakımyurdu Cd. 43 /A, Seyhan	3531988	3698778	1	9
+Enerji Bir-Sen	Sebze Bahçeleri Cd. No:86 Kat:9, Altındağ	3284628	3994500		9
+Biryön Eğitim Kurumları	Maltepe Mah. GMK Bulvarı, Şht. Danış Tunalıgil Sk. No: 2/1, Çankaya	3284688	3992645	10	9
+Türk Tabipleri Birliği	GMK Bulvarı, Şht. Danış Tunalıgil Sk. No: 2/17-23, Çankaya	3284701	3992629		9
+Birçe Kahvaltı Bahçe	Safran Yolu Caddesi 119/1, Yalova	2923956	4061117	1	9
+Karamürsel Birey Koleji	Amiral Cd. No:415, Karamürsel	2957408	4068750	10	9
+Birlik Kasap Steakpoint	Cumhuriyet Cd. No:57, Beykoz	2909869	4109507	1	9
+Ekşioğlu Birlik Sitesi	Cemil Meriç Mh. Alemdağ Cd., Bestekar Sk, Ümraniye	2914320	4101689	4	9
+Sultanbeyli Birikim Dersanesi	Fatih Bulvarı 93, Sultanbeyli	2926021	4096883	10	9
+Bir Numara Pastaneleri	Şht. Ufuk Gökgöz Sk. No:2, Beypazarı	3190948	4015407	1	9
+Birlik Emlak Proje	Selim Cd. 120/4, Yenimahalle	3279557	3999140		9
+Birey Eğitim Merkezi	Alpaslan Türkeş Blv. No:43, Onikişubat	3688590	3758838	10	9
+Gaziantep Birey Okulları	19009. Cd. No:50, Şehitkamil	3734362	3707121	10	4
+Gaziantep Birey Okulları	19009. Cadde 12, Şehitkamil	3738748	3706074	10	9
+Bir Dünya Kuruyemiş	163 Su Yolu Caddesi, Şahinbey	3735151	3702655	17	9
+Birecik Mavi Sofra	Birecik kelaynak yolu üzeri	3798265	3704043	1	9
+Fethiye Birey Kurs Merkezi	Ölüdeniz Cd. no:12, Fethiye	2913255	3662351	11	9
+KABUK Midye Kokoreç Bira	Konyaalti Sahil Yolu Sealife Otel Arkasi, Shakespeare Yani	3063566	3686202	2	9
+Batı Akdeniz İhracatçılar Birliği	Aspendos Bulvarı 163, Muratpaşa	3076167	3689802		9
+Bir Nefes Spor Merkezi	İsmet İnönü Blv. No:83/C, Yenişehir	3460446	3678865	24	9
+Bir Zamanlar Gastro Pub	İnönü Cd. No:11/A, Menderes	2713183	3825605	2	9
+Birollar Fiat Yetkili Servis	Adana Blv. no:126/a, Tarsus	3492450	3692247	27	9
+Artı Bir Oto Dizayn	6125/1. Sk. No:18, Bornova	2723868	3841926		4
+Op. Dr. Yücel Birinci	GÜZ APARTMANI, Şair Eşref Blv. No : 43 / 5, Konak	2714261	3843150		9
+Biramofon Shot & Sports Bar	1905. Sk. No:13, Efeler	2784276	3784975		4
+Bir Boyoz Yılmaz Usta	Leylak Sk. No: 3, Turgutlu	2770692	3849689	1	9
+Ödemiş Süt Üreticileri Birliği	İstasyon Cd. 25/A, Ödemiş	2796656	3822175		9
+Bir Kadın Bir Erkek	Çandarlızade İbrahim Paşa Cd. No:72 D:b, Süleymanpaşa	2755412	4098857	33	9
+Cennet Birey Kurs Merkezi	Cengiz Sk. No: 37, Küçükçekmece	2877677	4099259	10	9
+Birikim Okullari Genel Mudurluk	Üsküp Cd No:111, Bağcılar	2882774	4104022	10	9
+Birikim Okulları Başakşehir Kampüsü	Ulubatlı Hasan Cd No:9 D:1 D blok, Başakşehir	2876797	4110411	10	9
+Milli Türk Talebe Birliği	Bab-ı Ali Caddesi 17, Fatih	2897411	4101079		9
+Birikim Okulları Çamlıca Kampüsü	Ferah Mah. Ferah CAD, Darıcılar Sk. No:6, Üsküdar	2907279	4102886	10	9
+Birinci Otomotiv Rot Balans	Dunlop & Falken Lastik Bayii, Demirciler Sitesi 9. Cd. No:79, Zeytinburnu	2889653	4100532	28	9
+Türkiye Sermaye Piyasaları Birliği-TSPB	Büyükdere Caddesi 178, Beşiktaş	2901374	4107650		9
+Birsen Kebap Pide Yemek	Bursa Eskişehir Yolu No:535, Tepebaşı	3047499	3978735	1	9
+Esnaf ve Sanatkarlar Odaları Birliği	Sekiçeşme mah Hidayet Uysal Esnaf Sarayı No:82 Kat:3, Karaman	3322235	3718065		9
+Birkent-Vip Turgut Özal	Turgut Özal Bulvarı 88, Çukurova	3530331	3704691	10	9
+Birkent-Vip Turgut Özal	Turgut Özal Bulvarı 88, Çukurova	3531553	3704211	10	9
+Türkiye Belediyeler Birliği - Union of Municipalities of Türkiye	Tunus Caddesi 12, Çankaya	3285557	3991197		9
+Birlik Çatı İnşaat İzolasyon	İnönü Cad. No: 120, Osmangazi	2907818	4020183	33	9
+Özel Yalova Birey Okulları	Çam Sokak 36, Çiftlikköy	2931985	4066324	10	9
+Bir Çiçek Koleji Anaokulu	Bahçeler Sok. No:45, Tuzla	2932365	4087634	10	9
+Eryaman Kooperatifler Birliği Ortaokulu	Dolphin AVM No:3, Etimesgut	3262215	3997429	10	9
+Birikim Okulları Başiskele Kampüsü	Murat Sokak 57, Başiskele	2991800	4068185	10	9
+Adapazarı Birey Kurs Merkezi	Yeni Cami Sk. No:11 Kat:1 D:2, Adapazarı	3040472	4077325	10	9
+Birecik İmam Hatip Ortaokulu	Ferit Aydın Mirkelam Cd No:18, Birecik	3797308	3701901	10	9
+Bircan Yılmaz Güzellik Merkezi	Kahraman Sağra Cd. no:64, Altınordu	3788974	4097911	33	9
+Türkiye Odalar ve Borsalar Birliği İlkokulu	Zübeyde Hanım Cd. No:5, Rize	4052877	4102192	10	9
+Antalya Esnaf ve Sanatkarlar Odaları Birliği	Hasan Tahsin Cd No:33, Kepez	3067748	3690730		9
+Birikim Okulları Antalya Muratpaşa Kampüsü	Köroğlu Blv. No:17, Muratpaşa	3071963	3690454	10	9
+Dr. Sahin-Birsel Harvester Elementary	Tepe Cd, Alanya	3198898	3656893	10	9
+Mersin Esnaf ve Sanatkarlar Odaları Birliği	5225. Sk. No:7 D:B, Akdeniz	3463129	3680252		4
+Özel Birebir Özel Öğretim Kursu	Yeni Sk. NO: 1A, Aliağa	2697096	3879539		9
+Alsancak Midye Evi / Bimidye Bira	1469. Sokak 32, Konak	2714428	3843908		9
+Güzelhisar Ortak Sağlık Güvenlik Birimi	Zeybek Mahallesi, 1524 Sokak No:1/C, Efeler	2781474	3784338	6	9
+birgün kır bahçesi ve davet salonu	Gerenkova Sk No:595, İncirliova	2774062	3785195		9
+Yeşilyurt Birhan KOÇ Düğün Salonu	Yeşilyurt Mahallesi Alaşehir	2866245	3833733		9
+Il Mem Ar-Ge Birimi	2. Nilüfer Cd. No:43, Osmangazi	2898512	4023352	10	9
+Osmangazi Belediyesi Soğanlı Hizmet Birimi	2. Sevimli Sokak 3/5, Osmangazi	2903578	4021641		9
+Tekirdağ Esnaf Ve Sanatkarlar Odaları Birliği	Kesme Kaya Sk. NO:16, Süleymanpaşa	2751127	4097760		9
+Bahçelievler Özel Birey Anadolu Lisesi	Atatürk Cd. No:25 A, Bahçelievler	2883165	4101460	10	9
+Biruni Üniversitesi Tıp Fakültesi Hastanesi	Eski Londra Asfaltı 8, Küçükçekmece	2879614	4098884	10	9
+Beykent Birey Vip Kurs Merkezi	Uyum Çarşı, Yavuz Sultan Selim Blv. No:81 No 23 Kat 2, Beylikdüzü	2862608	4100499	10	9
+Güneşli Birey Özel Öğretim kursu	Bağlar mahallesi, Atatürk Cd. No:6, Bağcılar	2882699	4103078	10	9
+Ozel Bagcılar Birikim Ilkogretim Okulu	Hoca Ahmet Yesevi Caddesi 3, Bağcılar	2885523	4103262	10	9
+Özel Bir Nefes Hastanesi Laboratuvar	Nazif Balkan Caddesi 38, Lüleburgaz	2735880	4139312		9
+Başakşehir Birey Özel Öğretim Kursu	İkitelli osb Mah. Enkoop Sanayi, Site 1. Sk. No:1/C, Başakşehir	2879443	4110320	10	9
+Başarı Birebir Eğitim Özel Ders	Mevlana Celaleddin Rumi Cd. Zakkum sok No:5 V1K 57, Başakşehir	2880869	4110426	10	9
+Bir İki Üç Anaokulu Feneryolu	Feneryolu Sokak 53/a, Kadıköy	2904508	4098109	10	9
+Beşiktaş Birey Fen ve Anadolu Lisesi	Gayrettepe, Hattat Halim Sk. No:13, Beşiktaş	2900830	4106060	10	9
+Denizli Esnaf Ve Sanatkarlar Odaları Birliği	Esnaf Sarayı, K:4, 832. Sk. No:2, Merkezefendi	2908675	3777490		9
+Özel Bir İlgi Sürücü Kursu	Reşadiye Cad. Akçardak İşhanı No:6 Kat: 4 - 5 ( Reşadiye Camii, Odunpazarı	3051698	3977191	10	9
+Eskişehir Esnaf Ve Sanatkarlar Odaları Birliği	No:, Malhatun Sk. No:14, Odunpazarı	3052589	3976527		9
+Bir Berber Saç Tasarım Stüdyosu	74071. Sk No:4/B, Seyhan	3528201	3702287	33	4
+TEGV Semiha Şakir Öğrenim Birimi	KÖPRÜBAŞI CAD, Ergenekon Sk. NO: 5/A, Kartal	2916673	4090289		9
+Farklı Bir Fikir Reklam Ajansı	Osman Güreşçi İş Merkezi, 23 Nisan Cd. No:6 D:3, Kartal	2918846	4088866		9
+Gebze Birey Ozel Ogretim Kursu	Hacıhalil mahallesi Atatürk caddesi, 1204. Sk. no:2, Gebze	2942994	4079500	10	9
+RE/MAX Arena Kadir Birol	Avrupa Konutları ve Limonlu Bahçe Konakları karşısında, Alemdağ Cd, Ümraniye	2911381	4102236		9
+Özel Üsküdar Birey Anadolu Lisesi	Zübeyde Hanım Cd. No:14 No:14, Üsküdar	2907667	4105159	10	9
+Kurtköy Birey Özel Öğretim Kursu	Ankara Cd. No:307, Pendik	2929783	4091310	10	9
+Özel BİRR Çocuk Gündüz Bakımevi	Zübeyde Hanım Cd. NO: 70, Başiskele	2989146	4070735	10	9
+Lokum Tadında Bir Mola ''Lati''	kastamonu yolu üzeri çevrikköprü mevki, Safranbolu	3276325	4121535	1	9
+Birleşmiş Emlakçilar AŞ Güneydoğu Bölge Acentesi	Kürşat Tüzmen Bulvarı 2A, Şehitkamil	3734034	3707322		9
+Elbim Almanca Aile Birleşimi Kursu	Akyol Mh. Atatürk Blv. Güzelbey İş Mrk. Kat:5, Şahinbey	3737485	3706212	10	9
+Urla Ozel Bir Demet Sevgi Anaokulu	Irmak Sk. No:7, Urla	2676647	3833240	10	9
+Antalya Büyükşehir Belediyesi Finike Hizmet Birimi	Belediye Caddesi 2, Finike	3019206	3631697		9
+Ozel Birey Lara Ozel Ogretim Kursu	1968. Sk. No:29, Muratpaşa	3076127	3685305	10	4
+Artı Bir Özel Eğitim Rehabilitasyon Merkezi	Nilgün Sk. No:14, Silivri	2822407	4108008	10	9
+Akşehir Devlet Hastanesi İnsan Kaynakları Birimi	Akşehir	3144250	3834515		4
+Adana Kamu Hastaneleri Birliği Genel Sekreterliği	68008. Sk. 2-22, Seyhan	3532131	3701992		4
+T.C. Dışişleri Bakanlığı Avrupa Birliği Başkanlığı	2082. Cadde 4, Çankaya	3276051	3991011		9
+Birinci Diş Ağız Diş Sağlığı Polikliniği	Yıldırım Sk. No:1 D:101, Darıca	2940218	4077441	6	9
+Ziraat Bankası Birlik Mahallesi/Ankara Şubesi	Birlik Mahallesi 448 Caddesi No: 33 06610 Çankaya Ankara	3288154	3988158	12	9
+Kastamonu İli Şenpazar İlçesi Dernekleri Birliği	Şenola Sokağı, Ataşehir	2912332	4097190		9
+Ozel Birebir Bilimampusu - Izmit Ozel Dershane	Araç Sk. No:31, İzmit	2996802	4077103		9
+Mardin İl MEM AR-GE Birimi	Vali Ozan Bulvarı, Hükümet Konağı, Artuklu	4072250	3732340	10	9
+Birlik Oto Yetkili LADA Servisi ve Yedek Parça	Sanayi Sitesi Sokak 10, Edirne	2658100	4165760	33	9
+Özel Edirne Bire Bir Kişisel Gelişim Kursu	Şükrüpaşa Mahallesi Mithat Vardar Caddesi Prof. Tayyip Gökbilgin Sok, Edirne	2658888	4167297	10	9
+Başka Bir Yer Butik Otel Bungalov ve Restoran	Gökçealan mevkii Döltenaltı cad, Kuşadası	2739023	3785444	4	9
+Yenimahalle İlçe Milli Eğitim Müdürlüğü ArGe Birimi	Miralay Nazım Bey Sokak 133/b, Yenimahalle	3281072	3996644		9
+Birecik Oto Kiralama ve Gülpınar Rent A Car	Meydan mah. Hastane Caddesi Yavuz Petrol Karşısı No:140, Birecik	3797896	3701884		9
+Otomotiv Endüstrisi İhracatçıları Birliği Mesleki ve Teknik Anadolu Lisesi	Gelibolu Cd. No:78, Nilüfer	2883028	4022262	10	9
+Fizyoterapist Ali Işık Özel Sağlık Meslek Hizmet Birimi	Otlukbeli Sk. No: 49/a, Selçuklu	3248011	3788828		9
+Prof. Dr. Birkan Taha Ozkan Uzman Dis Hekimi, Agiz Dis ve Cene Cerrahisi	Limonluk Mah. İsmet İnönü Bulvarı, Yusuf Yiğit Apt. 181/2, Yenişehir	3458465	3680261	6	9
+Biralem	Altındağ	3285350	3994317		4
+Birmot	Siteler Yolu No:12, Maltepe	2912374	4095311	33	9
+Birasal	Uncubozköy, 5501. Sk. No:49, 45030 Manisa Merkez, Yunusemre	2738936	3861373		9
+Bireklam	2. Altıngül Sk. No:25, Osmangazi	2906498	4019375		9
+birim.egitim	Kudret Sokak 6A, Nilüfer	2898194	4021092	10	9
+birdunyakoleji	Ürgüp Cd SİTE NO: 31 İÇ KAPI NO: 1, Beylikdüzü	2866120	4098890	10	9
+Birpromosyon	Mimar Sinan Cd No: 74/A, Gaziosmanpaşa	2888943	4107724		9
+Bir Lokma	Trakya Ünv. Balkan Yerleşkesi, Edirne	2661138	4163744	2	9
+Köşk Birahanesi	Kapalı Halk Pazarı, Elmalı	2991760	3673846		9
+Birlik Ekmek	Osb Alanya Yolu 2. Km., Manavgat Merkez, Manavgat, Antalya	3147843	3677877	33	9
+Oto Birol	1407. Sokak 27, Alanya	3202848	3654352	27	9
+Birlik Otomotiv	20045. Sokak No:5, Karesi	2784661	3965879	33	9
+BIRDS Bodrum	Yalıkavak Mah. Çökertme caddesi Marina no:6AA-2, Bodrum	2728217	3710526	1	9
+Bir Reklam	0919. Sokak 40/2A, Tarsus	3488741	3690893		9
+Birim Erkoyuncu	Hacıtuğrul mahallesi hürriyet cad. terzioğlu apt 1/a kat 5 no 10, Edremit	2702120	3959380		9
+Birazz Meyhane	Süvari Cd. No:70/A, Bornova	2721195	3846037	1	9
+Birtad Lokantası	Hükümet Cd. No:51, Ula	2841644	3710272	1	9
+Dostlar Birahanesi	Çeşme Meydanı Cd. No:37, Adapazarı	3040477	4077987		9
+Biruni Laboratuvari	Cemil Topuzlu Caddesi, Fazilet Sümer Sitesi No:44/1 D:2, Kadıköy	2905346	4096946		9
+Birce Cicek	Uğur Mumcu Blv. 58/b, Nilüfer	2892398	4022022	33	9
+Bircan Bektaş	1. Sedir Sk. No:10 Kat:3, Osmangazi	2898624	4023042		9
+Palmiye Birahanesi	Süleymanpaşa	2751207	4097878		4
+SALON Birsen'	M. Akif Ersoy Cad No:89, Seyhan	3528809	3700302	33	9
+Güngören BİREY	Fevzi Çakmak Caddesi 1, Güngören	2887221	4102674	10	9
+Birinciler Elektrik	Büyük Hendek Cad. Kule iş merkezi no:15/504 kuledibi, Beyoğlu	2897371	4102602		9
+Primitif Birahane	Dr. Esat Işık Cd. No:98, Kadıköy	2903299	4098277	20	9
+Birkenstock Nişantaşı	Şakayık Sokak 79, Şişli	2899269	4105259	33	9
+Birauto Service	atatürk oto sanayi sitesi 2.kısım, 22. Sk. no:737, Sarıyer	2901820	4111800	27	9
+Birler Koleji	2576. Sokak 8A, Pamukkale	2908674	3775394	10	9
+Bir Berber	Muratpasa Mah, Yakutiye	4126965	3990276	33	9
+BirTat Katmer	Dosteli Cd. no:54/A, Selçuklu	3250246	3794424	33	9
+Biryildiz Sigorta	Atatürk Cd. No:18, Ilgın	3191867	3828286		9
+Chez Bircan	Chez Bircan Pottery Workshop, 107. Sokak 50, Avanos	3484733	3871981	33	9
+Türkiye Tohumcular Birliği	Balgat Mahallesi, LİBRA KULE, EHLİBEYT MAHALLESİ, TEKSTİLCİLER, Çankaya	3281502	3989202		9
+Kartal Birey	Yakacık Caddesi 8, Kartal	2919171	4088971	10	9
+Birikim Koleji	Aydınlı Yolu Cd No:112, Pendik	2924933	4087576	10	9
+Birken Kuyumculuk	Gazi Mustafa Kemal Cad. No:104, Maltepe	2913473	4097127	33	9
+Birsan Bıçak	Sazlı Sokak 25y, Ümraniye	2914466	4101460	33	9
+Birmilyonavm bolu	Albay Sokak 11, Bolu	3160374	4073109	33	9
+Biricik Kuaför	Şht. Çuhadar Ali Cd, Dulkadiroğlu	3692546	3758969	33	9
+Birçetin Petrol	Ekinözü Elbistan Yolu, Kahramanmaraş	3720409	3806826	14	9
+Birtat Lahmacun	Fırat Blv. Tekya Sitesi No:6 B Blok Altı No : 48, Kayapınar	4017363	3793336	1	9
+Akdeniz İhracatçı Birlikleri	Vali Hüseyin Aksoy Caddesi 8, Yenişehir	3459383	3680338		9
+Kuaför Hüseyin and Bircan	30018. Sk. No:2, Mezitli	3454773	3676051	33	4
+Naz Kuyumculuk BirkanGold	Önder Cd. No:28/A, Gaziemir	2712940	3832245	33	9
+İzmir Birebir Eğitim	56. Sk. No:12 D:1, Konak	2708573	3839679	10	4
+Gunes Bir Sitesi	Kadınlar, Kuşadası	2724569	3784748		9
+Birecik Sofrası Kuşadası	Turizm Sokak 25A, Kuşadası	2726561	3785825	1	9
+Bodrum Kadastro Birimi	Kemer Caddesi C blok 11/3 Ortakent, Bodrum	2734661	3704908		9
+Blue Birds Emlak	Blue Birds Ada Gayrimenkul, Camikebir mah. Atatürk bulvarı No:22-3, Kuşadası	2725862	3786180		9
+Cafe Bir Sade	Şht. Sami Akbulut Cd. No:149, Dikili	2687817	3906362	2	9
+Yaşar Birleşik Pazarlama	Kemal Paşa Asfaltı, Pınarbaşı Sokak No: 317, Bornova	2723914	3843846		9
+Birol İç Giyim	872. Sk. No:81, Konak	2713484	3841961	33	4
+Turgutlu Birlik Veteriner	Dömeke Sk. No:35/A, Turgutlu	2771064	3849792	33	9
+Birgi Cakıraga Konagı	Kurtgazi Mah. Şehit Gürol Madan Cad, Ödemiş	2806749	3825665	32	9
+Birgi Ata Konağı	Şht. Gürol Madan Cd. No:11, Ödemiş	2806611	3825790	4	9
+Ezgi Bira Evi	Halitpaşa Cd. No:50, Mudanya	2888534	4037646		9
+Bandırma Birey Koleji	İstiklal Caddesi 32, Bandırma	2797273	4035466	10	9
+Bursa Birey Okulları	İzmir Yolu Caddesi 160, Nilüfer	2897163	4021250	10	9
+Birol Yıldırım kuaför	Selma Apt, Dr. Faruk Ayanoğlu Cd. No:20, Kadıköy	2904636	4097486	33	9
+Birbey Balık Restaurant	Mustafa Kemal Paşa Mah. İskele Cad. No:65, Marmaraereğlisi	2795987	4096922	1	9
+Birtaş Cam Balkon	29 Ekim Blv. No: 116/A, Merkezefendi	2905385	3777726		9
+Birinci İnternational Hospital	Yakuplu Mahallesi, Osmangazi Caddesi, Beylikdüzü	2867558	4099068	6	9
+Birinci Eye Hospital	Atatürk Bulvarı 5, Beylikdüzü	2864268	4101106	5	9
+Fil Bira Bahçesi	Şehit Emin Çölen Sokak 4, Kadıköy	2904377	4100285		9
+Anadolu Bira Evi	Fevzi Çakmak Cd, Şişli	2896264	4105296		9
+Beşiktaşta Bir Meyhane	Akmaz Çeşme Sk. No:9, Beşiktaş	2900620	4104375	1	9
+O Bir Tutku	Aydın Sokak 12, Sarıyer	2904196	4113094	33	9
+Birinci Yapı Gayrimenkul	1833. Sk. no:3/4, Merkezefendi	2907887	3777977		4
+Birlik GRAND HOTEL	AKSEHİR YOLU ÜZERİ SANAİ KARŞİSI BİRLİK PETROL YANI YUNAK	3173865	3880510	4	9
+Birkaşık Restaurant and Cafe	Metro, Seyhan	3525103	3699484	1	9
+Tuzla Birey Okulları	Yalıboyu Cd. No:25, Tuzla	2929601	4081884	10	9
+Birey Kurs Darıca	Ali Arıcan Cd. No:52 A Blok, Darıca	2938711	4076210	10	9
+Birmes Sanayi Sitesi	Demokrasi Cad, Tuzla	2934537	4088203		9
+Dr. Birgül Altuntürk	Bağdat Caddesi 448, Kadıköy	2908506	4095806	6	9
+Bir Karat Karborit	Bağdat Caddesi, Kazım Kulan Çarşısı No 371, Kadıköy	2907654	4096292	33	9
+Birlik Et Lokantası	Hükümet Cd. No:87, Gebze	2943494	4079782	1	9
+Ataşehir Fiat Birmot	Dere Yolu Sokak 3, Ataşehir	2910920	4098583	33	9
+Bilgi Birikim Sistemleri	Fatih Cd. No: 8, Ataşehir	2909130	4098655		9
+Derince Birlikspor Tesisleri	Sırrıpaşa Mah, Derince	2982093	4075943		9
+Birlikte Kitaplar Yayinevi	Öğretmenler Cd. No:131/A, Derince	2982272	4077018	2	9
+Birlik Vakfı Sakarya	Muhsin Yazıcıoğlu Bulvarı Serdivan Sakarya	3036645	4076064		9
+Düzce Bir Emlak	Burhaniye Mahallesi Bolu Caddesi Gürkanlar İş Merkezi Kat 1 No: 9, Düzce	3116327	4083858		9
+Biriktir Tarım Urunleri	Aydınpınar caddesi mis ekmek karşısı, Düzce	3115226	4082863		9
+Birikim Okulları Kahramanmaraş	Abdulhamithan Mah. 3010 Sok. 1/A Onikişubat/Kahramanmaraş	3689964	3756920	10	9
+Bir Eylul Restoran	Bağlar Cd, Suluova	3566072	4081398	1	9
+Birecik SAHİL Restaurant	Rıhtım caddesi, Birecik	3797668	3702825	1	9
+Birecik Acil Hastane	Birecik Caddesi	3797393	3702106		9
+Birecik Ev Yemekleri	Birecik İlçe Stadı Karşısı, Bellona Mağazası Yanı	3797394	3701868	1	9
+Şanlıurfa Birey Okulları	107. Cadde 15, Karaköprü	3881085	3720882	10	9
+Şanlıurfa Birey Okulları	107. Cadde 15, Karaköprü	3881229	3720435	10	9
+Birtane Gold Office	Mahabad Bulvarı 2/1, Yenişehir	4017682	3796466		9
+Bir Emlak Ofisi	Selvi Cd. NO:2/A, Gerze	3519698	4180297		9
+Birlik cam balkon	Yavuz Selim Bulvarı 481, Ortahisar	3968097	4099661	33	9
+Trabzon Birey Okulları	Karanfil Sk. No:56, Ortahisar	3981318	4098177	10	9
+İzsu Karaburun Hizmet Birimi	Cumhuriyet Caddesi 12, Karaburun	2651075	3863638	33	9
+Bir Zamanlar Antalya Muzesi	Eski Dokuma Fabrikası, Namık Kemal Bl. No:35, Kepez	3067600	3691257	21	9
+Özel Birim Müzik Kursu	Üçgen mah. Güllük cad. Günaydın Sitesi No 96/1 (Pasaj üst kat), Muratpaşa	3069148	3689699	10	9
+Özel Bircan Karabağır Polikliniği	Yeşilbahçe Mahallesi Metin Kasapoğlu Caddesi Arkadaş Apt. A Blok, Muratpaşa	3072717	3686612	5	9
+Birey Özel Öğretim Kursu	Sinan Mh. Hüsnü Karakaş Cd. 1264 Sk, Muratpaşa	3071015	3688691	11	9
+Ege İhracatçı Birlikleri Ortaokulu	203/42. Sk. No:12, Buca	2719009	3837022	10	4
+BİRİM Erkoyuncu Mimarlik OFİSİ	Hürriyet Caddesi 10, Edremit	2702116	3959365		9
+Izmır Koy Koop Birligi	856. Sokak 3, Konak	2713060	3841938		9
+Birlik Vakfı Bursa Şubesi	1. Murat Cd. No: 13, Osmangazi	2902042	4020213		9
+Bursa Birleşik Kafkasya Derneği	Kayıhan Mah. Keresteciler Cad. Kayhan Sok Gözaçan İş Hanı, D:4. Kat, Osmangazi	2906898	4018238		9
+Bir Lahmacun Bir Tava	Mithatpaşa Cd. 6c, Nilüfer	2894200	4021769	1	9
+Bursa Akademik Odalar Birligi	Akademi Caddesi 8, Nilüfer	2899758	4020742	24	9
+Silivri Birey Vip Kurs	Alibey Mah. Aziz Sk. Saral Haseki İş Merkezi, No:1/7, Silivri	2824963	4107346	10	9
+Birikim Okulları Sultangazi Kampüsü	Eski Edirne Asf. No:455, Sultangazi	2886392	4109139	10	9
+Biruni University Dental Hospital	10. Yıl Caddesi Protokol Yolu No: 45 Topkapı, Fatih	2892019	4100371	6	9
+Cebeci Mahallesi Birlik Cami	2499. Sk. No:13, Sultangazi	2887395	4110917	8	4
+Cabir Bir Abdullah Mosque	Kemer Cd. No:112, Esenler	2888202	4104880	8	9
+Birim Tekel ve Çerez Evi	Aydede Cd. No:9-B, Beyoğlu	2898474	4103897	33	9
+Bir Nefes Nargile Cafe	EYÜP SULTAN MEYDANI, Eyüpsultan	2893284	4104681	2	9
+Birlik Rent A Car	Atatürk Cd. No:87, Eyüpsultan	2894784	4108015		9
+Nevin Birinci Beauty Center	Nispetiye caddesi, Peker Sk. no: 7, Beşiktaş	2902154	4107582	33	9
+Birtat Şiş Köfte Piyaz	Termesos Bulvarı No:110, Döşemealtı	3057825	3697631	1	9
+Biriz Ayçekirdeği Eleme Tesisleri	Çal	2947291	3793239	33	4
+Özdil Aile Birleşimi ve Vize	ÖzDİL KURSU, 1224. Sk. No:14 D:1, Aksaray	3403421	3837440	10	9
+BIR Pilates Spor Kulübü	Peace Site, 2107. Sk. No:16, Çankaya	3276078	3991166	24	9
+İldem Birikim Kurs Merkezi	Gesi Fatih Mah. 2772. Sok. B Blok. No:7/A, Melikgazi	3559920	3878929	10	9
+Birtat Yufka Pendik Esenyalı	İmamı Azam Caddesi 29C, Pendik	2929900	4086779	33	9
+Buz Bardak Bira Salonu	Tuzla	2930211	4081618		4
+Tek Seansta Sigara Bırakma	Tevfik İleri Cd No:157/D, Pendik	2926494	4087502	6	9
+Bir İlkyardım Eğitim Merkezi	Mahirbey Sokağı Kutay Han NO:1 D:4, Ataşehir	2910663	4096755	10	9
+Coldwell Banker BİRİKİM GayrİMenkul	Feyzullah Mah. Bağdat Cad, Sidar Sk. No:2 D:3, Maltepe	2912867	4092990		9
+Özel Kavacık Birikim Anaokulu	Demokrasi Cd No:30, Beykoz	2912729	4108804	10	9
+Birol Elvan Saç Tasarım	Mimar Sinan Cd. No:17/b, Çekmeköy	2917573	4103279	33	9
+Birleşim Özel Eğitim Merkezi	Pancarlı mahallesi 5 nolu sokak no:11, Şehitkamil	3734304	3706491	10	9
+Birecik Kelaynak Üretme Çiftliği	Kelaynak İstasyonu karşısı, Kelaynak yolu no.7, Birecik	3798347	3704638	24	9
+Isler Kitabevleri Birecik Sube	Yavuz Sultan Selim Cd. No:13, Birecik	3797513	3701571	33	9
+Özel Birey Temel Lisesi	Sobacılar Cd. No:10, Kızıltepe	4058664	3719057	10	9
+Birol Durası Anadolu Lisesi	Bayram Aslan Sk, Cide	3298441	4189372	10	9
+Trabzon Medicalpark Onkoloji Birimi	Trabzon, Akçaabat	3962476	4100711	6	9
+Op. Dr. Birol Coşkun	Ata Cd. NO:10/A, Fatsa	3749770	4103260	6	9
+Edirne Esnaf ve Sanatkarlar Odaları Birliği	Cumhuriyet Cd. No:16, Edirne	2655248	4167247		9
+Antalya Damizlik Sığır Yetistiricileri Birligi	23, Vatan Blv, Muratpaşa	3068753	3690149		9
+Özel Birey Akademi Anadolu Lisesi	2012. Sk. 15/A, Yenişehir	3458471	3678193	10	4
+İzmir Esnaf ve Sanatkarlar Odaları Birliği	Şehit Polis Fethi Sekin Caddesi 60, Konak	2713346	3842576		9
+Manisa Esnaf ve Sanatkarlar Odalari Birligi	9 A, Dumlupınar Cd, Şehzadeler	2743034	3861315		9
+Bircan Özel Eğitim ve Danışmanlık Merkezi	Atatürk Caddesi 32, Saruhanlı	2756534	3873519	10	9
+BATE Birey ve Aile Terapileri Enstitüsü	Bağdat Caddesi 160, Kadıköy	2904910	4097639		9
+Havsa Vilayetler Hizmet Birliği Anaokulu	CUMHURİYET MAH. ALİ ÖZDEN CAD. NO: 4 İÇ KAPI NO: 1, Havsa Çk	2683225	4154697	10	9
+Özel Hadımköy Birebir Eğitim Kurumları	Balkanlar Sk. no:15/1, Arnavutköy	2862180	4115231	10	9
+MEB Ozel Bir Demet Anaokulu	BARIŞ MAH GÜNEŞLİ SOK YEŞİL FLAMİNGO SİTESİ F4 BLOK D D:3, Beylikdüzü	2864908	4099493	10	9
+Konya Esnaf ve Sanatkarlar Odalari Birligi	Nişantaş Mahallesi Metehan Caddesi Esnaf Sarayı Sitesi, No:4 Kat:2, Selçuklu	3248493	3787624		9
+Birikim Özel Öğretim Kursu-Konya	Hazırol Sokak 8, Selçuklu	3248734	3787229	10	9
+Karatay Birol Polat Ilkogretim Okulu	Karakoyuncular Sokak, Karatay	3251562	3786235	10	9
+Birebir Cocuk Kulubu ve Egitim Kurumu	Ahmet Yesevi Cd. No:43/A, Selçuklu	3247264	3795857	10	9
+Afyon Devlet Hastanesi GETAT Birimi	Nedim Helvacıoğlu Cd. No:73, Afyonkarahisar	3051464	3878339	5	9
+Afyon Ortak Sağlık ve Güvenlik Birimi	SEYMAN APT NO:39, Afyonkarahisar	3054634	3876110		9
+Bursa Esnaf ve Sanatkarlar Odalar Birligi	1. Kader Sokak 7, Yıldırım	2908295	4019237		9
+Şehit Er Yıldıray Biroğlu İlkokulu	Enderun Sk. No:78, Kartal	2917962	4091195	10	9
+Aoc Birlik Mahallesi Satıs Magazası	448. Cadde 27, Çankaya	3288159	3988166	17	9
+Ataşehir Yönder (Başka Bir Eğitim)	Küçükbakkalköy Mh. Karaman Çiftlik Yolu Atilla İlhan Cd, Efe Sk. No: 8, Ataşehir	2910997	4098652	10	9
+Coldwell Banker Söz Bir Gayrimenkul	Çavuşbaşı Cd. Gün Plaza No:6 Kat:2 D:4, Çekmeköy	2917248	4103024		9
+Özel Keçiören Birey Eğitim Kurumları	Bağlarbaşı, Bursa Cd, Goncagül Sk. no:2, Keçiören	3287687	3999223	10	9
+Aklın Yolu Bir Cocuk Kulubu	Emektar Sk. No:14, İzmit	2996917	4077498	10	9
+Ereğli Birey Özel Öğretim Kursu	İbrahim Efe Caddesi 32C, Ereğli	3142798	4127406	11	9
+Yeşil Vadi Bir Sofra Hikayesi	Düzce Akçakoca Yolu	3114970	4093468	1	9
+Rotabim Teras Tatlı Bir Mola	Samsun - İstanbul Karayolu, Osmancık	3491080	4097327	1	9
+Birey Özel Öğretim Kursu Çarşamba	Dervişoğlu Sokak 15, Çarşamba	3672127	4119913	10	9
+İl Sağlık Müdürlüğü İstatistik Birimi	Haliliye	3878305	3716359		4

@@ -1,0 +1,401 @@
+#3_53_80 3_65_79 3_52_76 3_54_76 3_74_79 3_58_75 3_53_77 3_53_76 3_70_74 3_60_79 3_52_79 3_59_78 3_52_80 3_61_75 3_74_74 3_63_81 3_69_73 3_77_74 3_78_74 3_61_77 3_58_82 3_73_75 3_57_82 3_53_79 3_54_83 3_70_73 3_58_80 3_72_72 3_67_82 3_53_78 3_58_81 3_76_76 3_55_76 3_57_81 3_68_73 3_57_80 3_52_78 3_52_81 3_53_81 3_53_83 3_81_82 3_61_73 3_59_80 3_61_79 3_59_81 3_73_80 3_68_78 3_82_79 3_71_83 3_72_82 3_64_83 3_56_75 3_55_77 3_56_80 3_60_78 3_65_75 3_53_82 3_52_82 3_52_83 3_54_82 3_56_76 3_81_74 3_56_73 3_55_74 3_54_80 3_70_76 3_55_73 3_54_74 3_57_73 3_57_75 3_54_77 3_59_72 3_60_72 3_59_73 3_58_72 3_58_73 3_62_81 3_79_74 3_82_75 3_60_73 3_84_76 3_69_78 3_62_73 3_54_78 3_56_74 3_55_82 3_56_82 3_67_75 3_55_79 3_69_76 3_55_81 3_76_75 3_63_73 3_60_81 3_64_72 3_65_72 3_64_73 3_65_73 3_66_73 3_55_80 3_67_72 3_68_72 3_66_72 3_71_77 3_76_73 3_80_75 3_70_81 3_88_79 3_83_77 3_59_76 3_55_83 3_62_77 3_71_73 3_54_75 3_59_74 3_84_77 3_57_78 3_74_82 3_76_81 3_67_76 3_54_73 3_73_72 3_55_75 3_83_81 3_54_79 3_82_82 3_54_81 3_69_81 3_66_80 3_87_75 3_81_77 3_58_74 3_57_76 3_58_77 3_78_77 3_75_79 3_83_80 3_69_75 3_64_78 3_55_78 3_71_79 3_77_77 3_69_77 3_86_79 3_73_82 3_62_78 3_56_78 3_78_81 3_57_77 3_56_77 3_60_77 3_60_75 3_70_77 3_58_78 3_58_76 3_56_79 3_79_81 3_82_77 3_57_79 3_72_73 3_57_74 3_65_82 3_60_80 3_72_74 3_86_76 3_71_81 3_72_78 3_85_77 3_59_75 3_60_74 3_61_74 3_63_75 3_63_74 3_62_74 3_64_74 3_64_75 3_86_77 3_59_77 3_60_76 3_59_79 3_58_79 3_61_76 3_62_76 3_61_78 3_63_78 3_63_79 3_63_77 3_63_76 3_64_79 3_65_80 3_65_77 3_64_76 3_65_76 3_66_74 3_68_75 3_68_74 3_69_74 3_66_75 3_66_76 3_68_76 3_68_77 3_62_79 3_70_75 3_71_76 3_71_74 3_79_79 3_79_78 3_79_82 3_67_77 3_66_78 3_66_79 3_67_79 3_67_78 3_68_79 3_69_79 3_70_79 3_70_78 3_71_78 3_68_82 3_81_80 3_62_80 3_61_80 3_59_82 3_61_81 3_64_80 3_63_80 3_86_78 3_64_81 3_63_82 3_67_80 3_68_80 3_67_81 3_66_81 3_68_81 3_69_80 3_60_82 3_61_82 3_62_82 3_64_82 3_65_81 3_66_82 3_70_82 3_71_82 3_71_80 3_71_72 3_73_73 3_74_73 3_72_80 3_72_76 3_72_75 3_72_77 3_72_81 3_73_81 3_73_74 3_74_75 3_73_79 3_73_76 3_74_76 3_74_81 3_74_80 3_74_77 3_74_78 3_63_83 3_67_83 3_75_73 3_75_74 3_76_74 3_75_75 3_75_78 3_75_77 3_76_78 3_76_77 3_75_76 3_77_78 3_77_75 3_78_76 3_78_73 3_77_73 3_80_73 3_78_75 3_80_74 3_81_75 3_78_79 3_79_77 3_80_78 3_77_81 3_79_76 3_80_76 3_75_80 3_75_81 3_68_83 3_65_83 3_69_83 3_70_83 3_70_84 3_69_82 3_81_76 3_80_79 3_80_77 3_82_76 3_77_79 3_77_80 3_78_80 3_79_80 3_77_82 3_78_82 3_75_82 3_80_80 3_80_81 3_80_82 3_81_81 3_82_80 3_81_79 3_76_80 3_82_74 3_83_74 3_83_76 3_83_75 3_83_78 3_84_75 3_84_74 3_83_79 3_84_80 3_85_80 3_85_79 3_85_78 3_84_78 3_87_77 3_87_79 3_86_80 3_87_80 3_87_78 3_85_76 3_84_81 3_85_81 3_86_81 3_83_82 3_87_76 3_88_75 3_87_74 3_85_82 3_82_81 3_86_82
+Şantiye	Azerbaycan Cd. No:24, Çankaya	3282585	3992923		9
+Sandal Balık	Köybaşı Cd. No:178, Sarıyer	2906284	4111635	1	9
+Sandal Balık	Mihenk Sok, Gazi Paşa Cd. No:5, Yalova	2926881	4065828	1	9
+Sandal Beach	14. Sk, Kuşadası	2723671	3783947		4
+Izmir Sanat	İzmir Fuarı 26 Ağustos Kapısı, Konak	2714647	3843026		9
+sanathane artschool	Atatürk Blv. No 1, Efeler	2783551	3785291	21	9
+Sanremo Gelateria	Altuntaşpark sit, Özlüce Bulvarı, 323. Sk. 13B D:C, Nilüfer	2891585	4022331	33	9
+Sanat Akademi	Alpay İzer Sok. 4/B, Bakırköy	2887050	4099646	10	9
+BY Sanat Cafe	Atatürk kültür ve sanat merkezi, Cumhuriyet Cd. altı no 26, Beylikdüzü	2864179	4100146	2	9
+Labirent Sanat	Tepebaşı Cd. No:56 Kat:2, Beyoğlu	2897242	4103131	21	9
+Sanatif Yaklaşımlar	Fatih Sokak 6, Kadıköy	2903254	4099883	21	9
+Üsküdar Sanat	Eski Mahkeme Sk. No:10, Üsküdar	2901525	4102322	33	9
+Hezarfen Sanat	Eski Mahkeme Sk. 16/A, Üsküdar	2901505	4102339	21	9
+Sanayi 313	Maslak, Maslak, Ataturk Oto Sanayi Sitesi, 2.Kisim-10. Sokak. No: 313, Sarıyer	2901772	4111388	3	9
+Salon sanat	Beşiktaş	2903033	4108148	33	4
+Sanayi-1A	Organize Sanayi Sitesi 1. Sokak No:1, Sarıyer	2901853	4111290	20	9
+Sanayi Bahçe	AOS 35. Sokak 1449, Sarıyer	2902159	4111982	1	9
+Sanat Merkezi	Ragıp Tüzün Cd. 61/A, Yenimahalle	3281520	3996319	10	9
+Beyrut Sanat	Rıhtım Cd. No: 21, Maltepe	2912835	4092129	21	9
+Sancaktepe Belediyesi	Enderun Caddesi 2, Sancaktepe	2922891	4099410		9
+Sancak Otel	İstanbul İzmit Yolu No:165, Derince	2983159	4075581	4	9
+Cezve sanat	Yeni Pazar Sk. no:3, Safranbolu	3269260	4124411	2	9
+MediaMarkt Sankopark	Fevzi Çakmak Bulvarı 61002. Caddesi, Sankopark Sk, Şehitkamil	3736113	3706308	33	9
+Sanko University	Gazi Muhtar Paşa Blv. No:36, Şehitkamil	3736681	3707176	11	9
+Dedeman Şanlıurfa	Meteoroloji Caddesi 19, Haliliye	3878667	3715977	4	9
+Avis Şanlıurfa	Şair Nabi Mahallesi Cumhuriyet Caddesi No:12/A, Şanlıurfa	3880568	3716437		9
+Sando Restaurant	Kızıltepe	4053883	3719102	1	4
+Mordem Sanat	251. Sk. No:30, Kayapınar	4018121	3794522	21	4
+Sanitas Lounge	Atatürk Meydanı 26, Ortahisar	3973077	4100464	1	9
+Sandal Balık Evi	Mithatpaşa Cd. No:182, Güzelbahçe	2686585	3837384	1	9
+Antalya Kültür Sanat	Şht. Binbaşı Cengiz Toytunç Cd. No:60, 07100, Muratpaşa	3070487	3688827	21	9
+Panda Fikir Sanat	Bülent Ecevit Caddesi 2, Döşemealtı	3074650	3685812		9
+İçel Sanat Kulübü	Mücahitler Cd. No:40, Akdeniz	3462969	3679917	21	9
+Mersin Sanayi Sitesi	Mersin Sanayi Sitesi Adıbelli Tel Örgü San. Tic. C-12 Blok No:21, Akdeniz	3464695	3681368	27	9
+The Sansa Hotel & Spa	Yukarı Pazarcı Mah.Kordon Cad, Mahallesi No:11, Manavgat	3144764	3678939	4	9
+Arkas Sanat Urla	Sefaköy Cd. No: 23, Urla	2679558	3833006	21	9
+Sandora Boutique Hotel	Şeyhülislam Ömer Lütfü Caddesi 47, Bodrum	2728836	3710274	4	9
+Günce Sanat Tiyatrosu	Güven Mahallesi Menderes Cad. No:290 K:4 D:3 Şirinyer, Buca	2714893	3839353		9
+Üniteks Tekstil San.Tic.AŞ	AOSB 10039 Sk, Çiğli	2703034	3850432		9
+Hotel Santana Life	Avcılar Mahallesi İskele Sokak No:208 Hotel Santana, İzmir Çanakkale, Edremit	2680773	3956868	4	9
+Alsancak Sanat Atolyesi	Alsancak mah. kıbrıs şehitleri cad. 1441. sokak NO: 2 Çetindağ Apt., Konak	2714268	3843529	10	9
+Şans Veteriner Kliniği	Çavuşbaşı Cd. No:30/B, Çekmeköy	2917454	4103347	33	9
+Şans Çiğbörek Mudanya	Cami Sokak 1, Mudanya	2888451	4037720	1	9
+Oulard Sanat kafe	Halitpaşa mahallesi şehit Halil sokak Banker apt. No1 zemin dükkan, Erdek	2778905	4039818	21	9
+Karsan Otomotiv Sanayii ve Tic. Aş	Hasanağa Organize Sanayi Bölgesi, Sanayi Cd. Nilüfer	2877341	4017466		9
+Yadigar Sanat Merkezi	4. Dere Sk. No:2, Osmangazi	2901100	4021672	21	9
+Haramidere Sanayi Sitesi	Yakuplu Haramidere San. Sit, E-5 Yanyolu No:328 A Blok, Beylikdüzü	2868430	4100279		9
+Sancak hotel kumburgaz	İstanbul Caddesi 824 D:1kumburgaz, Büyükçekmece	2847895	4101968	4	9
+İncirtepe Resim Sanatı	incirtepe mahallesi 270.sokak istanbul esenyurt, Avcılar	2869501	4102414	21	9
+Sandal Beach Restaurant	Halkevi Caddesi No:45/A, Silivri	2822813	4107825	1	9
+Kybele Sanat Akademisi	Esentepe Cd. No:20 / 1, Beylikdüzü	2863329	4099992	10	9
+Sancaktar Hayrettin Ortaokulu	Gümrükçü Sk. no:9, Fatih	2893543	4100401	10	9
+Sulukule Sanat Akademisi	Karagümrük Mahallesi, Fatih	2893415	4102864	10	9
+Nova Santiye Cafe	Siyavuşpaşa Sok. No: 24, Fatih	2896612	4101651	2	9
+Yeldegirmeni Sanat Merkezi	İskele Sokak 43/1, Kadıköy	2902785	4099629		9
+Sestanbul Sanat Akademisi	Süleymanpaşa Sk. Aybek apartman no:1/3 daire 2, Kadıköy	2902910	4098927	10	9
+Seven Sanat Galerisi	Moda Cd. 42/A, Kadıköy	2902508	4098783	21	9
+Yengeç SANAT EVİ	Kuzu Kestane Sokak 1/1A, Kadıköy	2902821	4098620	21	9
+Sanat Hotel Pera	Balyoz Sok. No:7, Beyoğlu	2897506	4103086	4	9
+Akademililer Sanat Merkezi	Balo Sk. No:37, Beyoğlu	2897826	4103575	21	9
+Pera Sanat Akademi	Gazi Cd. No:76, İlkadım	3633369	4128847	21	9
+Atlantis Kültür Sanat	Aziz Mahmut Hudai Cd. No:199, Meram	3243319	3788082		9
+Büsan Organize Sanayi	Kosgeb Caddesi 36, Karatay	3253741	3791971		9
+Demen Şanlıurfa Lezzetleri	Şefik Can Cd. No:45C, Selçuklu	3246715	3788443	1	9
+Bach.çe Sanat Akademi	Övgü Sk. No:3, Tepebaşı	3045783	3979134	10	9
+Nefes Sanat Kafe	Kurşunlu Külliyesi, Ney Atölyesi, Hasan Dede Sk. No:12, Odunpazarı	3052561	3976257	2	9
+Eskişehir Sanayi Odası	Organize Sanayi Bölgesi, Odunpazarı	3062156	3974339		9
+Odeon Sanat Akademisi	1943. Cd. No:20, Çankaya	3270586	3989394	10	4
+Ufuk Masa & Sandalye	Şht. Jnd. Er Gökhan Yılmaz Cd. No: 14/A, Yüreğir	3539573	3698053	33	9
+Baraka Sanat Cafe	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:38, Gölbaşı	3275825	3983085	2	9
+Gözde Sanat Galerisi	Kuzgun Cd 74/A, Çankaya	3284962	3989396	21	9
+Ankara Sanayi Odası	Kavaklıdere Koleji, Atatürk Bulvarı 197, Çankaya	3285698	3990849		9
+Çağdaş Sanat Merkezi	Selanik Caddesi 41, Çankaya	3285754	3991828	10	9
+Karnaval Sanat Okulu	Büklüm Cd No:10/8, Çankaya	3285851	3991181	10	9
+Sanatkar Marmara Et	Nazan Sokağı, Tuzla	2929627	4083854	1	9
+Mavi Sandal Balıkçısı	Turgut Özal Blv. No:37, Kartal	2916569	4089654	1	9
+Garanti Ümraniye Sanayi	Alemdağ Cd No:352, Ümraniye	2911146	4102338	12	9
+Eposet Ambalaj Sanayi	Ergün Sk. No: 6, Ümraniye	2909403	4102394		9
+American Life Sancaktepe	Abdurrahmangazi Mah. Osmangazi Cad. Ecza Sk. No: 1 Kat: 3, Sancaktepe	2922669	4098684	10	9
+Rol Sanat Akademi	Akbaş İş Merkezi, Güngören Mah. Turgut Özal Cad. Tolgahan Sok. No: 1, Çekmeköy	2921699	4102458	10	9
+Antares Sanat Merkezi	Afra Cd, Ankara	3282246	3996967		9
+SEN Kültür Sanat	544. Sokak No:5/A, Serdivan	3036581	4078005	21	9
+Mutfak Sanatları Merkezi	Zübeyde Hanım Blv. No:39, Şehitkamil	3735124	3706429	1	9
+Sivas Sanat Konagi	No:20 Dispanser Sokak, Sivas	3701862	3975797	21	9
+Sbarro - Sankopark Avm	Maraşal Fevzi Çakmak Blv. No:23, Şehitkamil	3735991	3706306	1	9
+Sephora Gaziantep Sankopark	Fevzi Çakmak Bulvarı, Sankopark Sk. Avm Mall No:23, Şehitkamil	3736119	3706332	33	9
+Sanko Park AVM	Mareşal, Fevzi Çakmak Blv, Şahinbey	3736298	3706339	19	9
+Sanlıurfa Piazza AVM	Karakoyunlu Mh. 11 Nisan Fuar Cad. No:42, Şanlıurfa, Eyyübiye	3878167	3715739	19	9
+Uludağ Hotel Şanlıurfa	882. Sokak, Eyyübiye	3879176	3715611	4	9
+Özel Şanmed Hastanesi	Yunus Emre Caddesi 76, Haliliye	3881351	3717369	5	9
+DoubleTree by Hilton Şanlıurfa	Vatan Cd. No:6, Karaköprü	3880640	3718151	4	9
+Sanliurfa Tarim ve Hayvancilik	İmambakır Mahallesi 702. Sokak No: 6 Haliliye, 702. Sk. No: 6	3881882	3716222		9
+Zen Sanat Akademi	Cumhuriyet Caddesi 4A, Altınordu	3787798	4098587	10	9
+Santana Resort Otel	Yeşilyalı Caddesi 70, Arsin	3997574	4096228	4	9
+Çanakkale Küçük Sanayi Sitesi	Ismet pasa mahallesi 15. Sokak, Çanakkale	2642662	4014681		9
+Sümer Ezgü Sanat Akademisi	837. Sk. No:5, Konyaaltı	3064175	3688478	10	4
+Fethiye Ticaret ve Sanayi Odası	144. Sk. 119/1, Fethiye	2912157	3662106		4
+Han Civata Hırdavat Sanayi	sanayii sitesi, Kumluca	3028217	3634785	33	9
+Halkbank Sanayi Sitesi Şubesi	662. Sk. No:28/A, Muratpaşa	3069650	3690465	12	4
+Onder Altintas Sanat Akademi	Meydankavağı Mahallesi ismail cem caddesi, 12. Cd. Raşide Hanım, Muratpaşa	3073089	3688051	10	9
+Mona Lisa Sanat Atölyesi	Mona lisa çerçeve, 1979. Sk. sefa apt no 45/A-A, Muratpaşa	3075829	3685614	21	9
+Rokka Pizza Falafel Sandwich	Recep Peker Cd, Muratpaşa	3070938	3688525	1	9
+Antalya Ticaret ve Sanayi Odası	Gazi Bulvarı 481, Kepez	3075917	3690208		9
+Ademoğlu Evkur Sandık Odası	Ademoğlu Sandık Odası 2. El Spot Eşya Alım Satım Mağazası, 4101. Sk., Yenişehir	3461593	3678966	33	9
+Mersin Ticaret ve Sanayi Odası	Çankaya Mh. Atatürk Cd. MTSO Hizmet Binası Kat:3, Akdeniz	3462799	3679568	10	9
+Sandıma Bar Yalıkavak Bodrum	Çarşı Caddesi 76, Bodrum	2729296	3710643		9
+Ismet Inonu Sanat Merkezi	"Lozan Kapısı, Kültürpark Fuar Alanı", Konak	2714389	3843050	21	9
+Süperform Matbaacılık Sanayi ve Ticaret A.Ş.	8-12 5619. Sokak, Bornova	2718538	3842551		9
+VakıfBank Manisa Sanayi Şubesi	75.Yıl Mahallesi Bahri Sarıtepe Caddesi No:15/A Yunusemre/Manisa	2738260	3862140	12	9
+Turgutlu Ticaret Ve Sanayi Odasi	Fatih Cd. No:2, Turgutlu	2772178	3849403		9
+gönen sanat cafe&bar	Banyolar Caddesi 7, Gönen	2765189	4010964	20	9
+Bursa Ticaret ve Sanayi Odası	Mavi Caddesi 5, Nilüfer	2896319	4024452		9
+Sukru Sankaya High School	Biladi Yunus Cd. No:171, Osmangazi	2902558	4025541	10	9
+Doğancam Mamulleri Sanayi ve Ticaret	Ali Gülmez Cd. No:6, Avcılar	2870119	4101225		9
+Zirve Otomotiv Yeni Sanayi	Bakım Onarım 2. Sokak 38, Çorlu	2783972	4114824	33	9
+Öztaş Çorap Sanayi ve Ticaret A.Ş.	Mercedes Bulvarı 7, Esenyurt	2865226	4107908	33	9
+Mita Kalip ve Dokum Sanayi A.S.	Deniz Aktaş Cd. No:17, Beylikdüzü	2863391	4098771		9
+Japon Sanat Merkezi / JSM	Vişne Sokak 50, Kadıköy	2903147	4098973	21	9
+Bubada Club Sandwiches and More	Dr. Esat Işık Cd. No:42/A, Kadıköy	2902687	4098470	33	9
+Rekor Sanat Uskudar Subesi	Selamiali Efendi Cd. No:41 Kat: 2, Üsküdar	2901856	4102413	10	9
+Taksim Santa Lucia Hotel	Yoğurtçu Faik Sk. No:12, Beyoğlu	2898323	4103773	4	9
+Dede Hırdavat Sanal Mağazacılık	Taşcami Uzunharmanlar Cd NO:114/A, Meram	3249242	3785763	33	9
+Usak Ticaret ve Sanayi Odasi	No:1, Odalar Caddesi, Uşak	2944016	3867710		9
+Halkbank Karatay Sanayi Şubesi	Erkan Cd. No: 26, Selçuklu	3250412	3790921	12	9
+Tavşanlı Ticaret ve Sanayi Odası	Arifağa Sokak No:2, Tavşanlı	2949360	3954281		9
+Museum Kültür Sanat Pub	İsmetinönü-1. Cadde 105, Tepebaşı	3050707	3978228		9
+Eskişehir Ticaret ve Sanayi Müzesi	Işıklar Sk. No:7, Odunpazarı	3052321	3976490	21	9
+Kapadokya Ebru Sanat Evi	Süleyman Efendi Sk. No:13, Ürgüp	3490485	3863358	21	9
+Kivilcim Kultur Sanat Merkezi	AVGUNLU MEDRESESİ, GEVHERNESİBE MH. MİMARSİNAN PARKI İÇİ KÜMEEVLERİ, Kocasinan	3548331	3872368	33	9
+Ankara Güzel Sanatlar Lisesi	Saltoğlu Angora Cd. No:26, Çankaya	3271989	3987391	10	9
+Çukurambar Kültür Sanat Merkezi	Safa Camii Külliyesi, 1428. Sk. No:2, Çankaya	3280913	3989584	21	9
+Akbank Organize Sanayi Subesi	Atatürk Bl. No:225, Tekkeköy	3641655	4123410	13	9
+Sancak Simit ve Fırın Cafe	509. Sk. No : 3A, Çankaya	3286370	3987487	33	4
+Nelpa Demir Ticaret Sanayi	Vila Sk. No:4 D:9, Osmangazi	2908503	4021377		9
+İnegöl Ticaret ve Sanayi Odası	OSB 1. Cadde, İnegöl	2949857	4009243		9
+Özge Helvacıoğlu Sanat Akademisi	İstanbul Merkezi, İstasyon Cd. No:70 D:72, Tuzla	2930585	4081896	21	9
+Namet Gıda Sanayi ve Ticaret A.Ş.	Fevzi Çakmak Cd. No:132, Çayırova	2940672	4083786		9
+Ümraniye Metro İstasyonu-Santral	Alemdağ Caddesi. Ümraniye	2908468	4102466		9
+TEB Ümraniye Santral Subesi	Sütçü İmam Cd. No: 51/A, Ümraniye	2908882	4102396	12	9
+Sultanbeyli Oto Sanayi Sitesi	4. Sk. No:5, Sultanbeyli	2929845	4095137	27	4
+Tryp by Wyndham Istanbul Sancaktepe	Kızılay Caddesi 25, Sancaktepe	2922691	4098442	4	9
+Kuveyt Turk Sancaktepe Subesi	Hükümet Cd. No: 2 D:H, Sancaktepe	2921037	4100968	12	9
+Polonezköy Cam Sanat Merkezi	75. Yıl Caddesi 12, Beykoz	2921166	4111295	33	9
+Rüzgaras Metal Sanayi ve Ticaret	RÜZGARAS METAL SANAYİ, 1242 Sk No:7, Erenler	3041213	4074784		9
+Çelik Halat Ve Tel Sanayii A.Ş	Şehitler Caddesi 2, Kartepe	3004320	4075125		9
+Müzik Reyonu Sanat Akademisi	Ömer Türkçakal Bulvarı 41, İzmit	2992417	4076270	10	9
+Rende Oreks Madencilik San.Tic.Ltd.Şti.	Beş Temmuz Cd. No:24 / A, İskenderun	3617436	3658951	14	9
+Nişantaşı Sanat - Cafe in Art	Sanat Sk. No:9, İlkadım	3633221	4128862	2	9
+MediaMarkt Şanlıurfa Piazza AVM	Şanlıurfa Piazza, 11 Nisan Fuar Cd. No:42, Eyyübiye	3878035	3715706	33	9
+Hilton Garden Inn Şanlıurfa	11 Nisan Fuar Cd. No:54, Eyyübiye	3877856	3715502	4	9
+Şanlıurfa Eğitim ve Araştırma Hastanesi	Yenice Yolu No:1, Eyyübiye	3882360	3711547	5	9
+Şanlıurfa Rehberlik ve Araştırma Merkezi	Atatürk Bulvarı 57, Haliliye	3879174	3715844	10	9
+Ziraat Bankası Şanlıurfa Şubesi	Atatürk Blv No:53, Haliliye	3879216	3715971	12	9
+İpek Palas Hotel Şanlıurfa	Kule Cd. No:2/B, Eyyübiye	3879201	3715693	4	9
+Sanlıurfa Tapu Kadastro Mudurlugu	Cumhuriyet Caddesi 77, Haliliye	3880138	3715998		9
+Şanlıurfa Ticaret ve Sanayi Odası	Adalet Caddesi 9, Haliliye	3880092	3715770		9
+Yapi Kredi - Sanliurfa GAP	Adalet Cd. No:9, Haliliye	3880081	3715757	12	9
+Şanlıurfa Neş’e Erberk Anaokulu	karaköprü, Haliliye	3880293	3722448	10	9
+Bahçeşehir Koleji Şanlıurfa Kampüsü	606. Sokak No:11, Karaköprü	3881464	3723767	10	9
+Elazığ Ticaret ve Sanayi Odası	Şht. Krgnrl. Hulusi Sayın Caddesi 117, Elazığ	3916738	3867412		9
+Trabzon TİCaret Ve Sanayİ Odasi	Pazarkapı Mahallesi, Orhan Karakullukçu Bulvarı, No:85, Ortahisar	3971964	4100884		9
+Van Ticaret Ve Sanayi Odası	İskele Caddesi 83, İpekyolu	4338723	3850539		9
+Loresima Soguk Sandvic ve Salata Evi	Tekke Sk. 56 A, Çanakkale	2640209	4014824	2	9
+Dadya Dostane Kultur Sanat Evi	65. sk No:9, Datça	2768636	3672319	1	4
+Yapı Kredi Akdeniz Sanayi Şubesi	5007. Sk. No:52, Kepez	3064153	3692120	12	4
+Garanti BBVA Akdeniz Sanayi Subesi	Şafak Mah. 5009. Sok, 5037. Sk. No: 108, Kepez	3063953	3692266	12	9
+Sanctuary Day Spa and Turkish Bath	Downstairs of Tonoz Beach Hotel (Accessed via Escalator, Çarşı Street, Fethiye	2912378	3654673	33	9
+Yapi Kredi Antalya Sanayicarsi Subesi	678. Sk. No:9, Muratpaşa	3069351	3690644	12	4
+Garanti BBVA Alanya Sanayi Şubesi	Keykubat Blv. No:222, Alanya	3202556	3654474	12	9
+Kuveyt Türk Alanya Sanayi Şubesi	Keykubat Blv. No:222/B, Alanya	3202577	3654468	12	9
+Garanti BBVA Manavgat Sanayi Şubesi	Zübeyde Hanım Cd. No: 78/A, Manavgat	3146101	3677937	12	9
+Ahmed Adnan Saygun Sanat Merkezi	Mahallesi, Mithatpaşa Cd. No:1087, Konak	2707823	3839733	21	9
+Şevket Sabancı Kültür ve Sanat Merkezi	Gazi Mustafa Kemal Bulvarı 77, Bodrum	2725960	3700128	21	9
+Sandima 37 Suites Hotel Yalıkavak	Atatürk Cd. No:37, Bodrum	2730297	3710248	4	9
+Işılay Saygın Güzel Sanatlar Kısmı	3. Sk. No:48/A, Buca	2718383	3838305	10	4
+Garanti BBVA Manisa Sanayi Şubesi	Bahri Sarıtepe Cd. No: 69 / A, Yunusemre	2738198	3861497	12	9
+Yapı Kredi Sanayi Sitesi Şubesi	Altıeylül	2792800	3967148	12	4
+Istanbul Esnaf ve Sanatkarlar Odalari Birligi	Alpay İzer Sok. No:12, Bakırköy	2887310	4099648		9
+Beylikdüzü Atatürk Kültür ve Sanat Merkezi	Cumhuriyet Caddesi, Beylikdüzü	2864218	4100193		9
+Nusr-Et Steakhouse Sandal Bedesteni	Beyazıt Mahallesi Çarşıkapı Nur-u Osmaniye Caddesi Sandal Bedesteni, Fatih	2896991	4101032	1	9
+Mimar Sinan Güzel Sanatlar Üniversitesi	M, Meclis-i Mebusan Cd. No:24, Beyoğlu	2898849	4102964	11	9
+Taksim Otel - Santa Ottoman Hotel	Kurabiye Sk. No:1, Beyoğlu	2898274	4103652	4	9
+İş Sanat Kibele Sanat Galerisi	Büyükdere Cad, Meltem Sk. No: 4, Kağıthane	2901154	4108259	21	9
+Biksad Bilim Kultur ve Sanat Dernegi	Mihrabat Cd. No:91, 34810, Beykoz	2907497	4109715	21	9
+Türkiye İş Bankası Sanayi Denizli Şubesi	İzmir Blv. No:135/1, Merkezefendi	2908118	3779408	12	9
+Garanti BBVA Denizli Sanayi Subesi	Garanti Bankası Sitesi Garanti Bankası Apartmanı, İzmir Blv. No: 181, Merkezefendi	2907961	3779615	12	9
+Nar-ı Aşk Kültür ve Sanat Kafe	Mimar Sinan Sokak 6, Karatay	3250319	3786954	2	9
+Garanti BBVA Isparta Sanayi Şubesi	3236. Sokak, Isparta	3055375	3777621	12	9
+Garanti BBVA Eskişehir Sanayi Şubesi	1. Cd. Teksan Sanayi Sitesi No: 64/D, Odunpazarı	3062712	3973946	12	9
+Adana Fenomen Dans Sanat Akademi	79019. Sk No:38, Çukurova	3531271	3703722		4
+VakıfBank Eski Sanayi Kayseri Şubesi	Sanayi Mahallesi 6004. Caddesi No:73 Kocasinan/Kayseri	3547635	3872597	12	9
+QNB Finansbank Kayseri Sanayi Subesi	6. Cd. No: 6, Kocasinan	3547328	3872343	12	4
+Çetin Şen Bilim ve Sanat Merkezi	Boyluca Sk. No:19, Melikgazi	3547982	3872025	10	9
+Garanti BBVA Oto Sanayi Sitesi	E3 Sk. No:13 D:15, Yıldırım	2916243	4019382	12	4
+Mehmet Akif Ersoy Sanat Merkezi	İsmet Paşa Cd. No:2, Pendik	2923225	4087893	21	9
+Bilen Bilgisayar ve Güvenlik Sistemleri San.Tic.Ltd.Şti.	Kayışdağı Cad, Cengizhan Sk. Soylu İş Merkezi No:3/5, Ataşehir	2910932	4097929		9
+Kuveyt Türk Ümraniye Santral Şubesi	Sütçü İmam Cd. No:35/A, Ümraniye	2908746	4102404	12	9
+Sancaktepe İlçe Emniyet Müdürlüğü Kalekol	Kaymakam Dursun Ali Şahin Parkı İçi Yolu, Sancaktepe	2921527	4100930		9
+Sandıkçı Oto Bmw Yetkili Servisi	Kartopu Sokak No:19/A, Arifiye	3038431	4072852	33	9
+Garanti Bank Branch Kecioren Sanitarium	Sanatoryum Cd. No: 93/A, Keçiören	3285988	3997997	12	9
+Park Sante Saglikli Yasam Klinigi	Başkonuş Cd, Onikişubat	3687916	3758540	33	9
+Trabzon Akçaabat Güzel Sanatlar Lisesi	Yavuz Sultan Selim Caddesi no:29, Akçaabat	3961213	4100851	10	9
+Garanti BBVA 1. Sanayi Sitesi Şubesi	2822. Sk. 1.sanayi Sitesi D: 91, Konak	2717445	3843119	12	9
+Yapı Kredi Manisa Sanayi Sitesi Şubesi	Bahri Sarıtepe Cd. No:63A, Yunusemre	2738195	3861581	12	9
+Acar Muhendislik Sanayi ve Ticaret Limited Sirketi	Nazif Balkan Cd. 57/1 A, Lüleburgaz	2736329	4139268		9
+Roman Catholic Church of Santa Maria Draperis	İstiklal Cd. No:215, Beyoğlu	2897564	4103025	9	9
+MSGSÜ Tophane_i Amire Kültür Sanat Merkezi	Boğazkesen Caddesi 2, Beyoğlu	2898218	4102712	21	9
+Mimar Sinan Güzel Sanatlar Anadolu Lisesi	Turistik Çamlıca Cd. No:25, Üsküdar	2906746	4102371	10	9
+Garanti BBVA Antalya Organize Sanayi Şubesi	Aosb1Kısım Mah. Atatürk Bulv. Antalya OSB Alışveriş Merkezi No: 18, Döşemealtı	3061362	3707965	12	9
+Kuveyt Turk Zafer Sanayi Konya Subesi	Selçuklu Cd. No: 35 D:37	3251478	3794157	12	9
+Emine Emir Sahbaz Bilim ve Sanat Merkezi	Süleyman Çakır Cd, Odunpazarı	3051851	3976932	10	9
+Eskişehir Fi Sanat Merkezi (M.E.B Özel )	Tekstil Sk. No:9, Odunpazarı	3048541	3976762	21	9
+Celal Sonmez Guzel Sanatlar Ve Spor Lisesi	Veysel Karani Mah. Btso Egitim Ve Spor Vadisi, Osmangazi	2908528	4020824	10	9
+Türkiye İş Bankası Kartal Sanayi Bölgesi Şubesi	Başkent Cd. No:37, Pendik	2922775	4089441	12	9
+VakıfBank Tuzla Organize Sanayi Bölgesi Şubesi	Aydınlı-Birlik Osb Mahallesi 1 Nolu Caddesi No:1/1 Tuzla İstanbul	2938835	4087764	12	9
+Samsun Ilkadım Anadolu Guzel Sanatlar Lisesi	Hacı Murat Caddesi 3, İlkadım	3633794	4126981	10	9
+Dentomed Şana Ağız ve Diş Sağlığı Polikliniği	Devlet Karayolu Caddesi Sabırlar İş Merkezi D:45/52, Yomra	3984218	4096208	6	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+MEB ÖZEL Berna Özdoğan Güzel Sanatlar Merkezi	İnönü Cad. No 459/B Turan Bey Apt. Susuzdede/Hatay, Karabağlar	2709706	3839924	10	9
+Akhisar Halk Eğitim Merkezi ve Akşam Sanat Okulu	91. Sokak 13, Akhisar	2784292	3892162		9
+Cakirlar Matbaacilik Ambalaj Sanayi ve Ticaret Limited Sirketi	İkitelli Organize Sanayi Bölgesi Suleyman Demirel Bulvarı kısım, Başakşehir	2879643	4107410		9
+ISMEK Bağlarbaşı Türk İslam Sanatları Ihtisas Okulu	Gazi Cd. No:12, Üsküdar	2903318	4102391	10	9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+Odunpazarı Halk Eğitimi Merkezi ve Akşam Sanat Okulu	Remzikorkut Sk. No:1, Odunpazarı	3051218	3976583	10	9
+Izmit Halk Egitimi Merkezi Ve Aksam Sanat Okulu	Şahabettin Bilgisu Caddesi 111, İzmit	2992577	4076207		9
+MMM Migros - Sanko Park AVM Gazıantep Şubesi	61002 Nolu Cd No:3, Şahinbey	3736067	3706307	17	9
+Şanlıurfa Mehmet Akif İnan Eğitim ve Araştırma Hastanesi	Ertuğrul Gazi Mah., 308. Sok., No:2/A Haliliye, Şanlıurfa	3881199	3718321		9
+Sanita Sağlık Grubu - Şişli Ağız Ve Diş Sağlığı Merkezi	Darülaceze Cd. No :18, Şişli	2897903	4106517	5	9
+Hilal Metalurji Demir Celik ve Madencilik Enerji Sanayi Ticaret	Resul Sk. No:10, Karatay	3254717	3789612		9
+İnegöl Mobilya ve Ağaç İşleri İhtisas Organize Sanayi Bölge Müdürlüğü	İnegöl	2953240	4014952		4
+MEB Ozel Zeybek Sanat Bale Dans ve Muzik Okulu - Ucyol Subesi	324. Sk. No:27/B, Konak	2711562	3840548		4
+Talas Şehit Resul Erdal Aydemir Halk Eğitim Merkezi ve Akşam Sanat Okulu	Say 2. Sk. No:12, Talas	3556034	3869210	10	9
+Sandland	Guzeloba Mahallesi Lara Caddesi Lara Birlik Halk Plajı, Muratpaşa	3081430	3684882	21	9
+Sandalyeci	907. Sk. No:10, Gaziemir	2713654	3829655	33	4
+SANATORIUM	Abdussalah Sk. no:3, Beyoğlu	2897027	4102471	21	9
+The Santral	6008. Sk. No:10/A, Pamukkale	2908854	3774863		4
+Sandoor	Turgutpaşa Caddesi 11, Kartal	2922315	4089047	33	9
+Sandal Alaçatı	Alaçatı Mahallesi, 12072. Sokak No:4, Çeşme	2637209	3827703	4	9
+Sanat Kahvesi	62003. Sk. No:11, Seyhan	3532873	3699401	2	4
+Sanda Yachting	41. Sk No: 1, Marmaris	2827365	3685120		4
+Sandal Balık	Balçıkhisar Sk. No:13, Datça	2768394	3672491	1	9
+Sedef Sanat	Atatürk Blv. Aybüke Sitesi No168 D A 1, Konyaaltı	3062756	3686176	21	9
+Şanlı Eczanesi	ozlucepark is merkezi, Prof. Dr. Erdal İnönü Cd. No:25 D:E, Nilüfer	2890617	4022572	7	9
+Şanel Kuaför	İstasyon Cd. No:38, Isparta	3055918	3776741	33	9
+Sanita Cafe	Mustafa Kemal Sahil Blv. No:679, Konak	2708596	3839796	2	9
+Sanayi Lokantası	Bahçeli Evler 1. Sokak 2, Yeşilova	2980208	3745008	1	9
+Davutlar Sanayisi	Davutlar Sanayi Sitesi, Kuşadası	2729978	3774965		9
+Santral Pide	Anadolu Cd. 952 C, Çiğli	2705573	3849986	1	9
+Akademinör Sanat	Dr. Mustafa Enver Bey Cd. No:1/1 Kat:6, Konak	2713943	3843297	10	9
+Sanayi Köftecisi	Malkara	2692698	4088523	1	4
+Helloviç Sandviç	Üçkuyular Cd. no:24, Bodrum	2743621	3703498	33	9
+Sancaklı İtfaiye	Selvilitepe OSB Mah.1872 Cad.No:6 1.Organize Sanayi Bölgesi, Şehzadeler	2756293	3855687	33	9
+Şensan Sandalye	Yeşillik Cd. no 498, Karabağlar	2713505	3837210	33	9
+Sante Gıda	Kanalaltı Küme Evler Sokak 26, Nazilli	2836114	3792392	1	9
+Ekomini Sanayi	1322. Sokak, Bandırma	2799716	4032235	33	9
+SerLe Sanat	Ertuğrul Mah . 138 Sk. Selvi Apt, No:6/15, Nilüfer	2892345	4021634	21	9
+Rekor Sanat	Akademi Cd No:3 F, Nilüfer	2899794	4020824	10	9
+Kaş Sanat	Operatör Cemil Topuzlu Caddesi 68, Kadıköy	2905639	4096726	21	9
+Atölye Sanatsal	Caddebostan Plajyolu Akyıldız Apt, No:12/1 D:2, Kadıköy	2906327	4096736	21	9
+Sanabel Konakları	Bilginler Cad, Nilüfer	2896717	4020553		9
+Makyol Santral	1655. Sk, Esenyurt	2866928	4105569	32	4
+Bahçeşehir Sanat	Defne 3 Villa, Kemal Sunal Cd. No:9 D:A, Başakşehir	2868686	4106404	10	9
+Leta Sandalye	Mehmet Akif Bahariye Caddesi No.45, Basaksehir	2880909	4105345		9
+Sancaktepe Ilkoklu	3/8-B Sk. No:6, Bağcılar	2885534	4103893	10	4
+Şan Oto Sanayi Ve Tic. A.Ş.	Dolapdere Sanayi Sitesi 18.Ada No:34, Başakşehir	2880765	4107550	33	9
+şanlıurfa gül	Kuştepe Cd. No:3 D:E, Beylikdüzü	2862696	4099559	1	9
+Kazlıçeşme Sanat	Abay Caddesi 165, Zeytinburnu	2890799	4098736	21	9
+Borusan Sanat	İstiklal Caddesi 160A, Beyoğlu	2897549	4103037	21	9
+Qırıx Sanat	İstiklal Caddesi 15, Beyoğlu	2898314	4103489	2	9
+Akbank Sanat	İstiklal Caddesi 8, Beyoğlu	2898312	4103595	21	9
+Şans Petshop	Perpa Ticaret Merkezi A Blok K:8 No:1013 Okmeydanı, Şişli	2897070	4106009	33	9
+Sancak Anaokulu	Avasköy Yolu Cd. No:23 D:25A, Bayrampaşa	2889719	4106078	10	9
+Piramid Sanat	Feridiye Cd. No:23/25, Beyoğlu	2898314	4103839	21	9
+Ulutaş Sanat	Hasippaşa Cd. No: 52 AB, Üsküdar	2907192	4103930	33	9
+Sanatçılar Parkı	Tepecik Yolu Cd No:11, Beşiktaş	2903007	4108232	2	9
+Sankai by Nagaya	Cevdet Paşa Cd. No:34, Beşiktaş	2904420	4107787	1	9
+Kafe Şanti	Tuncay Artun Caddesi 10, Sarıyer	2904405	4110554	2	9
+Sandalyeci Yusem	Saraycık Sk. No:44, Selçuklu	3250630	3790914	33	9
+Yaşar Sandalye	Modesa Sanayi Sitesi, 10736. Sk. NO10/12, Karatay	3254091	3793308	33	9
+Vilinze Sandalye	Yunus Emre Cd. 6/A, Odunpazarı	3052584	3976721	33	9
+Santaıras Restorant	Çağlarca Köyü Yolu, Toroslar	3444630	3700668	1	9
+DaVinci Sanat	Mh, Tunus Cd No:91, Çankaya	3285970	3990434	10	9
+Detay Sanat	Mithatpaşa Caddesi 68, Çankaya	3285989	3991839	21	9
+Ersözler sandalye	Demirhendek Cd. no.127, Altındağ	3290297	3995516	33	9
+Cadde Sanat	Kazım Özalp Sokak 17, Kadıköy	2907618	4096232		9
+Sanat Ocakbaşı	Kayışdağı Cd. No:3 No:1, Ataşehir	2910277	4098043	1	9
+Sandra Evleri	Sevda Sokak 2, Ümraniye	2910550	4100840	4	9
+Sansai Spa	Mor Leylak Sokak 2, Ataşehir	2910601	4099050	33	9
+No 1 Sandwich	Cevizli Mahallesi Zuhal Caddesi Ritim Plaza No.4D, Maltepe	2915687	4092087	33	9
+Burgerillas Sancaktepe	Ebubekir Cd. No :32, Sancaktepe	2923086	4099250	3	9
+Sancaktepe Kaymakamlığı	Demokrasi Caddesi 12, Sancaktepe	2921068	4100922		9
+Dentasay Sancaktepe	İnönü Cd. No:1, Sancaktepe	2920945	4101139	6	9
+Santapark Villaları	Nüshetiye Caddesi 55, Başiskele	2990521	4066511		9
+Atalay Sanat	2412. Sk. No:12, Yenimahalle	3269020	3998087	21	4
+Sandalci Pharmacy	Sandalcı Sk. No:5, Keçiören	3287365	3996788	7	9
+Şanlı Lahmacun	Azap Ahmet Sk. No:33, Çorum	3495598	4055105	1	9
+İris Sanat	HALİS APT, HACILAR MEYDANI MAH, Çardak Sk. NO:20, Amasya	3581550	4065067	21	9
+İskenderun Sanayi	İskenderun	3617964	3657900		4
+Sanat yapı	GÜRHANOĞLU SİTESİ, Alparslan Türkeş Cd. 90/B B BLOK, Osmaniye	3624530	3706696	20	9
+Tambu sanat	Şahinbey	3731935	3703606	33	4
+Coffee Santiago	Şht. Hakan Şahbaz Sk Oğuz Apartmanı Altı No:4/A, Sivas	3701008	3974601	2	9
+Şanzalize Bar	Suburcu Cd, Şahinbey	3738094	3706339		9
+Kosgeb Şanlıurfa	1. Cd. 7 A, Eyyübiye	3864870	3711031		4
+Şanlıurfa Valiliği	Cumhuriyet Caddesi 77, Haliliye	3880064	3716040		9
+Sanlıurfa Öğretmenevi	Haliliye	3880107	3717634	4	4
+Sandal Otel	Hükümet Cd. No:86, Yomra	3985964	4095619	4	9
+Arkas Sanat Alaçatı	12500. Sk. No:2, Çeşme	2636976	3828481	21	4
+Mia Sanat Kafe	Tatar Cami Sk. No:33/B, Urla	2676709	3832160	2	9
+Güzel Sanatlar Fakültesi	Kütahya	2989597	3948299		4
+Sant Bistro Bar	Barbaros Caddesi 28, Edremit	2674734	3956646	2	9
+Edirne Giyim Sanayi A.S.	Edirne Giyim Sanayi A.S., Kapikule Yolu Uzeri, Karaismailce Mevki	2641669	4170401	33	9
+Maya Sanat Akademisi	Nergiz İzban durağına 1 dakika yürüme mesafesinde, 1671. Sk. no:173A, Karşıyaka	2710588	3845872	10	9
+Dali Sanat Akademi	Hürriyet 7. Sk 1D, Dalaman	2880687	3677784	10	9
+Sandal Bar & Lounge	Kalkan Mahallesi, Iskele Sokak, Kaş	2941319	3626282		9
+TEB Sanayi Şubesi	Gazi Bulv No: 123, Kepez	3069252	3690959	12	9
+Ece Otomasyon San.TİC.Ltd	Kocatepe Caddesi 25A, Kepez	3069059	3691160	33	9
+Tostçu Mami Sanayi	676. Sk. No:72, Muratpaşa	3069504	3690580	3	4
+Sanitas Spa and Wellness	Bilkent Hotel, İhsan Doğramacı Blv No:9 No:9, Çankaya	3276286	3987482	33	9
+Grand Sancak Hotel	2005. Sokak 36, Muratpaşa	3076586	3684936	4	9
+Sansibba Tchibo Aspendos	1241. Sk. No:2, Muratpaşa	3074191	3688949	2	4
+Karaarslan Tekne sanayi	Aspendos Bulvarı 106, Muratpaşa	3075773	3688908	33	9
+Akdeniz Sanat Atölyesi	soguk pınar payalar 07475 Soğukpınar Payallar Yolu, Yavuz Sultan, Alanya	3186614	3659377	21	9
+Mavi Sandal Meyhane	34301. Sk. No:34, Mezitli	3454508	3674570	1	4
+Bademler Sanat Köyü	Bademler Cd. No:8, Urla	2683428	3827715		9
+İbramaki Sanat Galerisi	Kışla Sk, Kuşadası	2725820	3786168	21	9
+Yeni Sanat Merkezi	Şirin Tepe Mahallesi, Anadolu Cd. D:776/1, D:3, Çiğli	2706738	3849084	10	9
+Shebo's Sandwich & Burger	Bestekar Sadi Hoşses Sk No:42/B, Karşıyaka	2708993	3846415	3	9
+Kardemir Çelik Sanayi A.Ş.	Yeni Foça Yolu Üzeri, 19. Cadde No:3, Aliağa	2693860	3873697		9
+Çamdibi Sancak Meyhane	4212. Sk. No:5, Bornova	2720213	3842953	1	4
+SanArt Guest House	Soğan Dere Sk. No:52, Bergama	2718027	3912529	4	9
+Zeynep Sanat Galerisi	Ali Baba Sokak 31A, Bodrum	2743243	3703625	21	9
+Emas Makina Sanayi	Mustafa Kemal Blv. No:13, Yunusemre	2734052	3861774		9
+Bodrum Sanayi Sitesi	Bodrum Sanayi Sitesi	2743226	3704128		9
+Aski Soke Santiyesi	Aydın Caddesi 36, Söke	2740599	3775418		9
+Aydın Sanat Cafe	1918. Sokak, Efeler	2783661	3784994	2	9
+Neba Sanat Galerisi	Kumludere Cd. NO:89/A, Şehzadeler	2742200	3861295		9
+Aydın Sanayi Odası	610. Sk. No.: 3, Efeler	2785581	3783424		4
+Atça Sanayi Sitesi	Çelebioğlu Mah. Atça, Sultanhisar	2820919	3788451		9
+Sardes Gıda Sanayi LTD.	Salihli Organize Sanayi Bölgesi Organize Sanayi Bulvarı No:, D:5	2832108	3851173		9
+Balikesir Sanat Merkezi	Yalkır Sk. 38/A, Karesi	2788827	3965005	10	9
+Mudanya Kültür Sanat	Hanımeli Sk, Mudanya	2890434	4036168		9
+Mauri Maya Sanayi A.Ş.	Kavakpınarı, Küme Evleri No:5, Bandırma	2812195	4012167	33	9
+Ekim Sanat Atolyeleri	Prof. Dr. Erdal İnönü Cd. No:25, Nilüfer	2890633	4022573	21	9
+Trio Sanat Akademi	Prof. Dr. Erdal İnönü Cd. 11D, Nilüfer	2890346	4022289	10	9
+Turistik Santan Restaurant	Kıbrıs Şehitleri Caddesi 139, Osmangazi	2906105	4019545	1	9
+Passan Mutfak Sanayii	Takunyacılar Sk, Osmangazi	2906328	4019381	1	9
+Podyum Sanat Mahal	Nilüfer Hatun Cd. No:114	2897078	4022527		9
+1881 Sanat Akademi	Bağdat Cad. no:344 kat:4daire:8, Kadıköy	2907234	4096448	21	9
+Ganos Coffee & Sandwich	Çiçek Sk, Süleymanpaşa	2751468	4097760	2	9
+Şanliurfa -Suruç Ocakbaşi	şirinevler mh saray cd, Bahçelievler	2884662	4099300	1	9
+Dalyan Sanat Cafe	Kültürpark amfitiyatro arkası, Büyükçekmece	2857264	4102361	2	9
+İncirtepe Resim Sanatı	incirtepe mahallesi 270.sokak istanbul esenyurt, Avcılar	2869638	4102372	21	9
+Sandalyeci Istanbul Showroom	Yenibosna Merkez Mah.Değirmenbahçe Cad.17 A2 C Blok No:30, Bahçelievler	2881440	4100774	33	9
+Piraye Sanat Akademi	Soyak Olimpiakent 231. Sokak No: 1/1, Küçükçekmece	2877672	4104395	10	9
+Şanlıurfa İskender Kebapçısı	Atatürk Cad. Köşe Sok. No:8/10, Atatürk Cd. No:41, Çerkezköy	2799926	4128495	1	9
+Sanifoam A S Istanbul	Bahar Caddesi 6/2A, Bağcılar	2881146	4102988		9
+Lüleburgaz Sanat Merkezi	Turgut Ara Sk. 13A, Lüleburgaz	2736160	4140571	21	9
+Biksan Sanayi Sitesi	Biksan Sanayi Sitesi, Başakşehir	2879410	4108834		9
+Nar Sanat Istanbul	Nar Sanat Binası, Kıbrıs Sk. No:6 /-1, Bakırköy	2887341	4098367		9
+Sancak CAFE Dondurma	Nene Hatun Caddesi 17, Arnavutköy	2874147	4118133	33	9
+Zirve Sanat Merkezi	Çalışlar Sk. No:29 D:1A, Güngören	2887206	4101228	10	9
+Küçük Sanat Derneği	Yeşil Tekke Sk. 23/A, Fatih	2895025	4101428	21	9
+Sanki Yedim Camii	Kırbacı Sk. No:45, Fatih	2895327	4101882	8	9
+İstanbul Sanayi Odası	Meşrutiyet Caddesi 62, Beyoğlu	2897278	4102962		9
+Mücevher Sanat Akademisi	Peykhane Sok. No:11, Fatih	2897157	4100797	10	9
+Santa Sophia Hotel	Emin Sinan Hamamı Sk. No:2, Fatih	2897069	4100710	4	9
+Sankofa Coffee Shop	Atatürk Cd. No:66, Kadıköy	2908763	4098109	2	9
+Schneidertempel Sanat Merkezi	Bankalar Cad./felek Sok. No:1, Beyoğlu	2897399	4102413	21	9
+Fulart Sanat Evi	Rüştiye Sk. No:19, Kadıköy	2903896	4098213	21	9
+Art Sanatsal Mağazacılık	Nailbey Sok. No:48, Kadıköy	2902567	4098876	33	9
+Kadikoy Guzel Sanatlar	Çetintaş İş Merkezi, Albay Faik Sözdener Caddesi 13, Kadıköy	2902219	4098984	10	9
+Şanlı Erkek Kuaförü	Mühürdar Karakolu Sokak 36, Kadıköy	2902201	4098560	33	9
+Ebri Sanat Evi	Kadıköy	2904287	4100415	21	4
+Sandal Balık Restaurant	52062 Nolu Sokak Holiday Inn Otel 11.Kat, Gaziantep, Şehitkamil	3737072	3707598	1	9
+Artıkare Sanat Merkezi	Hayriye Cd. No: 6 D:6, Beyoğlu	2897894	4103168	21	9
+Baraka Sanat ve Kahve	Doğancılar Cd. No:17/B, Üsküdar	2901316	4102473	2	9
+Öykü Sanat Merkezi	Kani Karaca Sk. 21-1, Üsküdar	2907433	4100623	10	9
+Leylek Cafe Sanatevi	İstiklal Cad. & Küçük Parmakkapı Sok. 15/3, Beyoğlu	2898305	4103486	2	9
+Bonne Sante Hotel	İstiklal Caddesi 45, Beyoğlu	2898311	4103579	4	9
+MB Sanatevi & Cafe	Göztepe Mahallesi Mustafa Masharbey Caddesi, Mustafa Kaya Sokağı 2 A, Kadıköy	2905840	4098182	2	9
+FD Sanat Merkezi	Fahrettin Kerim Gökay Cd No:262, Kadıköy	2907291	4098029	21	9
+Nişikli Turizm San.Ticaret A.Ş	Büyük İst. Otogarı Ofis: 159 Bayrampaşa	2889351	4104062		9
+Kafkara Kültür ve Sanat	Güllü Sk. 3/A, Gaziosmanpaşa	2891441	4105910	2	9
+Santa Farma Ilac	Boru Çiçeği Sokağı No:16, Şişli	2897849	4106452		9
+Park Sanat Cafe	Unnamed Road, Şişli	2899016	4104901	2	9
+Maçka Sanat Parkı	Vali Konağı Cd, Şişli	2898950	4104986	20	9
+Dolmabahce Sanat Galerisi	Dolmabahçe Cd, Beşiktaş	2900413	4104114	21	9
+Halkbank Sanayi Levent	Sultan Selim Cd. 31/A, Kağıthane	2900220	4109055	12	9
+Gri Coffee&Sandwich	Hümeyra Sokagi No:7 Nef09 B Blok No:4, Kağıthane	2900300	4109206	2	9
+Afiyet Et Sanayi	Sanayi Mahallesi Muhtarlığı, Şenkardeşler Sokak 20, Kağıthane	2899633	4109111	1	9
+Beltaş Sanatçılar Cafe	Tepecik Yolu Sok. Sanatçılar Parkı No:11, Beşiktaş	2902943	4108265	2	9
+Sanovel İlaç Sanayi	Sarıyer Caddesi 68	2905076	4112010		9
+İmge Sanat Merkezi	2603. Sk. No:17, Pamukkale	2908920	3775563	21	4
+Beyşehir Sanayi Camii	Beyşehir	3174270	3767946	8	4
+Yakin Sanat Merkezi	Barbaros Cd. No:10B, Pamukkale	2909435	3774773	21	9
+Boss Kültür Sanat	Melikşah Caddesi 64, Meram	3246450	3786881	2	9
+Kofs Silah Sanayi	Süleyman Demirel Organize Sanayi Bölgesi, Gönen	3041158	3788578	33	9
+Konya Hortum Sanayi	21 Nolu Sokak 2/1, Selçuklu	3254555	3791293		9
+Konya Sanayi Odası	İstikamet Caddesi 2, Selçuklu	3251227	3791805		9
+Sandıklı Dodurga Koyu	Dodurga Köyü, Afyonkarahisar	3016851	3851228		9

@@ -1,0 +1,401 @@
+#2_26_41 2_28_36 2_30_36 2_27_37 2_27_38 2_26_40 2_26_39 2_26_38 2_28_37 2_27_39 2_28_40 2_29_40 2_27_40 2_29_37 2_28_41 2_27_41 2_29_41 2_30_37 2_35_37 2_35_36 2_32_39 2_34_39 2_32_40 2_30_40 2_32_41 2_36_40 2_36_37 2_33_41 2_38_37 2_34_41 2_40_41 2_42_37 2_27_36 2_29_36 2_34_36 2_28_38 2_28_39 2_31_38 2_30_39 2_30_38 2_32_37 2_33_38 2_35_38 2_33_39 2_31_40 2_30_41 2_31_41 2_36_36 2_36_41 2_38_38 2_39_38 2_38_40 2_41_37 2_38_41 2_37_40 2_41_39 2_42_41 2_32_36 2_34_40 2_39_40 2_31_36 2_33_36 2_31_37 2_29_38 2_29_39 2_31_39 2_32_38 2_33_37 2_34_38 2_34_37 2_33_40 2_35_40 2_36_38 2_37_37 2_36_39 2_37_38 2_39_39 2_40_37 2_35_42 2_40_38 2_38_39 2_37_41 2_40_40 2_40_39 2_41_38 2_42_38 2_42_40 2_42_39 2_41_41 2_41_40 2_43_37 2_35_41 2_43_38 2_35_39 2_37_36 2_39_37 2_39_41 2_43_39 2_44_39 2_43_40 2_44_37 2_37_39 2_25_40 2_40_36 2_38_36 2_39_36 2_33_42 2_44_38 2_43_41
+Petrol Ofisi	Talat Paşa Cd. No:61, Edirne	2657100	4166779	14	9
+Petrol Ofisi	Atatürk Blv. No:36, Ortaca	2864675	3683563	14	9
+Petrol Ofisi	Sakarya Blv. No:221, Kepez	3069785	3691886	14	9
+Petrol Ofisi	Cumhuriyet Mah. Çevreyolu Altı Sok. No:59, Söke	2740480	3773796	14	9
+Petrol Ofisi	254. Sk. No:202, Buca	2716603	3837185	14	4
+Petrol Ofisi	İnönü Mah. İzmir Aydın Cad, 100. Sk. No:21-A, Torbalı	2728435	3823724	14	9
+Petrol Ofisi	Anadolu Cd. No:760, Çiğli	2707010	3848952	14	9
+Petrol Ofisi	Atatürk Caddesi 58, Selçuk	2737194	3795499	14	9
+Petrol Ofisi	Tekirdağ İpsala Yolu, Malkara	2691511	4088567	14	9
+Petrol Ofisi	Çanakkale Blv No:153, Edremit	2693534	3959282	14	9
+Petrol Ofisi	Hürriyet Cd. No.111, Aliağa	2697057	3879042	14	9
+Petrol Ofisi	DKY Cad No:16, Nazilli	2832052	3790965	14	9
+Petrol Ofisi	Şehit Yarbay Alim Yılmaz Blv, Menteşe	2835787	3720798	14	9
+Petrol Ofisi	Ömür Sk. No:1, Ödemiş	2795628	3822375	14	9
+Petrol Ofisi	Yeni İzmir Cd No:58, Altıeylül	2788242	3963363	14	9
+Petrol Ofisi	İzmir Yolu Cd No:381A, Nilüfer	2890014	4021459	14	9
+Petrol Ofisi	Mudanya Blv. No:33, Osmangazi	2904133	4019993	14	9
+Petrol Ofisi	Sanayi Cd. No:620, Osmangazi	2895271	4025789	14	9
+Petrol Ofisi	Sanayi Cd. No:135, Nilüfer	2899167	4022457	14	9
+Petrol Ofisi	Avrupa Konseyi Blv. No:277, Osmangazi	2905464	4022025	14	9
+Petrol Ofisi	Bekri Mustafa Paşa Cd. No:3, Süleymanpaşa	2749146	4098212	14	9
+Petrol Ofisi	Yenişehir Mah. 75 Sok. No:5/A, Merkezefendi	2903563	3776822	14	9
+Petrol Ofisi	Firuzköy Blv. No:17, Avcılar	2871865	4099087	14	9
+Petrol Ofisi	Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5, Yan Yol, Bahçelievler	2883810	4099173	14	9
+Petrol Ofisi	Ikitelli Cd. No:87/A, Küçükçekmece	2879967	4104892	14	9
+Petrol Ofisi	Mehmet Akif Blv. No:190, Bağcılar	2884959	4104187	14	9
+Petrol Ofisi	Matbaacılar Cd. No:34/A, Bağcılar	2885266	4105616	14	9
+Petrol Ofisi	Silviya Cd, Silivri	2827674	4107104	14	9
+Petrol Ofisi	Osb Mah, Sanayi Bulvarý No:221, Çerkezköy	2796496	4128383	14	9
+Petrol Ofisi	Giyimkent Caddesi 2A, Esenler	2886790	4107138	14	9
+Petrol Ofisi	Topkapı Maltepe Caddesi 5, Zeytinburnu	2891681	4102839	14	9
+Petrol Ofisi	Kasımpaşa Zincirlikuyu Cd. No:180, Beyoğlu	2896643	4104162	14	9
+Petrol Ofisi	Cebeci Cd. No:103, Gaziosmanpaşa	2889567	4107874	14	9
+Petrol Ofisi	İstanbul Cd. No:36, Eyüpsultan	2888391	4117920	14	9
+Petrol Ofisi	Okul Cd. No:18-20, Kağıthane	2898669	4108113	14	9
+Petrol Ofisi	Eski Büyükdere Cd. No:73, Kağıthane	2900452	4109357	14	9
+Petrol Ofisi	Armağan İlci Bulvarı 3, Burdur	3029367	3772685	14	9
+Petrol Ofisi	Akdeniz Blv. No:242, Döşemealtı	3062511	3703791	14	9
+Petrol Ofisi	Meserburnu Cd. No:73, Sarıyer	2905656	4116619	14	9
+Petrol Ofisi	İzmir Blv. No:37, Pamukkale	2909351	3778395	14	9
+Petrol Ofisi	Devlet Karayolu No:3, Çardak	2966156	3782588	14	9
+Petrol Ofisi	Dr. Sadık Ahmet Blv. No:69, Çukurova	3525565	3704150	14	9
+Petrol Ofisi	Ali Bozdoğanoğlu Blv No:2/A, Seyhan	3528908	3701138	14	9
+Petrol Ofisi	Turhan Cemal Beriker Blv. No:200, Seyhan	3529831	3699376	14	9
+Petrol Ofisi	Kazım Karabekir Cd. No:29, Altındağ	3284760	3994561	14	9
+Petrol Ofisi	Kayseri Kırşehir Yolu No:15	3418744	3913261	14	9
+Petrol Ofisi	Turan Güneş Blv. No:37, Çankaya	3286137	3987165	14	9
+Petrol Ofisi	Müjdat Köstendil Cd. No:135, Osmangazi	2909891	4026199	14	9
+Petrol Ofisi	Bursa Yalova Yolu No:312, Orhangazi	2929709	4046857	14	9
+Petrol Ofisi	Muhtar Ahmet Sugün Cd. No:41, Çınarcık	2912861	4064669	14	9
+Petrol Ofisi	Necmettin Erbakan Cd No: 1, Pendik	2929133	4085613	14	9
+Petrol Ofisi	Çavuşoğlu Mah, Sanayi Cd. No:9, Kartal	2920695	4088954	14	9
+Petrol Ofisi	Mimar Sinan Cd. No:21, Pendik	2926315	4089087	14	9
+Petrol Ofisi	Rıfkı Tongsir Cd. No:109, Maltepe	2912352	4094780	14	9
+Petrol Ofisi	Mithatpaşa Cd. No:88/1, Ümraniye	2910977	4102284	14	9
+Petrol Ofisi	Kireçfırını Sokağı No:25, Ümraniye	2908463	4101849	14	9
+Petrol Ofisi	Şerifali Mahallesi Tavukçuyolu Caddesi No:182, Ümraniye	2914653	4100570	14	9
+Petrol Ofisi	Alemdağ Cd. No:938, Ümraniye	2917773	4101657	14	9
+Petrol Ofisi	Orhan Gazi Cd. No:71, Maltepe	2915112	4092407	14	9
+Petrol Ofisi	Ömerli Mah. Kuzey Marmara Otoyolu, İstanbul	2929015	4110133	14	9
+Petrol Ofisi	Ayaş Ankara Yolu Blv. No:410, Sincan	3256093	3998479	14	9
+Petrol Ofisi	D130 No:1, Başiskele	2989892	4070861	14	4
+Petrol Ofisi	Bağdat Cd. No:396, Yenimahalle	3274879	3996482	14	9
+Petrol Ofisi	Fatih Cd. No:20/1, Keçiören	3286502	3996994	14	9
+Petrol Ofisi	Yozgat Blv. No:58, Keçiören	3282498	4000731	14	9
+Petrol Ofisi	Şile Cd. No:115-A	2985337	4112912	14	9
+Petrol Ofisi	Çevre Yolu Cad No:61/2, Söğütlü	3047253	4089501	14	9
+Petrol Ofisi	Adnan Menderes Cd. No:106, Adapazarı	3039676	4076634	14	9
+Petrol Ofisi	Zonguldak Cd. No:38, Karabük	3261032	4119382	14	9
+Petrol Ofisi	Vali Zekai Gümüşdiş Blv. No:18, Tokat	3653774	4033416	14	9
+Petrol Ofisi	Fatih Sultan Mehmet Cad No:22/A, Dulkadiroğlu	3698815	3752947	14	9
+Petrol Ofisi	Cumhuriyet Cd. No:76, Daday	3347696	4147915	14	9
+Petrol Ofisi	2351. Sk, Haliliye	3879458	3716804	14	4
+Petrol Ofisi	Kastamonu Cad No:2, Taşköprü	3420765	4151580	14	9
+Petrol Ofisi	Pazar Cd. No:65, Rize	4051751	4102008	14	9
+Petrol Ofisi	Menderes Blv. No:141/A, Rize	4057112	4104040	14	9
+Petrol Ofisi	Mem U Zin Blv No:277, Cizre	4218517	3732453	14	9
+Alper Petrol	Yalı Mah Ildır Yolu Üzeri Çeşme İzmir	2642251	3832925	14	9
+Petrov Coffee	Zafer Sk. No:19, Nilüfer	2897731	4022309	2	9
+ÇAliŞKanlar Petrol	Çalışkanlar petrol tic ve san ltd şti, Bucak	3049643	3732839	14	9
+Oluç Petrol	Ankara Blv. Yanyolu No:88, Merkezefendi	2910242	3779242	14	9
+Erdemler Petrol	Vatan Cad No:69, Banaz	2974184	3873139	14	9
+Sardunya Petrol	M. Alipaşa Mahallesi, Bağdat Cd, İzmit	2994941	4076736	14	9
+Cunda Petrol Po	Atatürk Bulvarı 438, Ayvalık	2671470	3933172	14	9
+Erkanlar Petrol Ofisi	Akpınar Yolu, Gölmarmara	2792073	3871474	14	9
+Opet Petrol CEMC	Sanayi Cd. No: 299, Nilüfer	2897790	4023466	14	9
+Sevinç Petrol (TECO)	Antalya Denizli Yolu	2938352	3740298	14	9
+Nevşehir Göreme Petrol	Avanos yolu üzeri 2.km, Nevşehir	3478326	3867785	14	9
+Opet - Okurlar Petrol	Atatürk Cd. No:18, Sancaktepe	2920175	4100793	14	9
+San Petrol - Petrol Ofisi	Nurettin Cankurtaran Cd. No:3F, Akyurt	3308434	4013280	14	9
+Arslan Simsek Petrol	Gazi Mustafa Kemal Blv. no:165, İzmit	2996685	4076788	14	9
+Hizmetgaz-köroğlu Petrol	Samsun karayolu 9 km kayadüzü mevkii, Gökçebağ	3558097	4087632	14	9
+İlktan Petrol Dinlenme Tesisi	Kayapa Köyü Kayapa Küme Evleri No:85/1 Merkez/EDİRNE	2668673	4178786	14	9
+Opet Sedat İlgi Petrol	ayrancılar caddesi, Torbalı	2728071	3823837		9
+Bozarmut Vakıflar Opet Petrol	Yatağan	2817923	3729894	14	4
+OKCU Petrol Shell Alaşehir	Alaşehir Denizli karayolu araç muayene istasyonu yanı ALAŞEHİR/MANİSA	2853259	3836044	14	9
+Abla'nın Yeri - Öz Petrol	İzmir istanbul yolu gelenbe mevkii, Kırkağaç	2785106	3918371	1	9
+Michelin - Süreyyapaşa Petrol Euromaster	Zümrütevler M. Akkayalar Sk, İstanbul	2916268	4095047	28	9
+Petrol Ofisi Oto Yıkama	1408. Cadde No:24, Etimesgut	3264702	3996521		9
+kobyalar group petrol ofisi	Çarşıbaşı	3938965	4109019	14	4
+Opet Seferoglu Petrol Ada Kafe Restorant	Aşağı Aziziye, Karasu	3072604	4109213	2	9
+ADB Yol Yapı A.Ş. Petrol Ofisi Tatvan	Şehit Cemal Ateş Caddesi 2/1, Tatvan	4228133	3850244	14	9
+Petrol Ofisi	Fahrettin Paşa Mahallesi 2234 Sokak No:8/A, Çeşme	2633390	3831830	14	9
+Petrol Ofisi	İnönü Cd. No:28, Bayramiç	2661181	3981187	14	9
+Petrol Ofisi	Atatürk Blv. No:249, Ayvalık	2669838	3932983	14	9
+Petrol Ofisi	Boğazkent Mahallesi Atatürk Caddesi No:59, Merkez	2640206	4010614	14	9
+Petrol Ofisi	Gazi Mahallesi Ali Saim Kayaalp Bulvari No:30, Ezine	2633771	3979684	14	9
+Petrol Ofisi	Merkez Mahallesi Cengiz Topel Caddesi No:15, Lalapaşa	2674253	4183847	14	9
+Petrol Ofisi	Kemal Mahallesi Edirne Kapıkule Yolu No:58/2-1, Merkez	2637542	4171172	14	9
+Petrol Ofisi	Reşadiye Mahallesi Kazım Yılmaz Bulvari No:160, Datça	2766478	3674876	14	9
+Petrol Ofisi	İnönü Blv. No:76, Fethiye	2913026	3662443	14	9
+Petrol Ofisi	Güzeloba Mahallesi Çağlayangil Bulvari No:30, Muratpaşa	3078661	3686148	14	9
+Petrol Ofisi	Karaduvar Mahallesi Cumhuriyet Bulvari No:125, Merkez	3468618	3683010	14	9
+Petrol Ofisi	Kahramandere Mahallesi Seferihisar Caddesi No:118, Güzelbahçe	2687093	3835762	14	9
+Petrol Ofisi	Bahçelievler Mahallesi Gümüşlük Caddesi No:50-C, Bodrum	2726811	3701523		9
+Petrol Ofisi	Atatürk Cad No:26/B, Bodrum	2734360	3704905	14	9
+Petrol Ofisi	Hürriyet Mahallesi 433. Sokak No:3, Buca	2714891	3840166	14	9
+Petrol Ofisi	Alpkent Mahallesi Aydın Caddesi No:128, Torbalı	2735879	3816991	14	9
+Petrol Ofisi	3141. Sk No:2, Aliağa	2706623	3888759	14	4
+Petrol Ofisi	Fatih Mahallesi İzmir Çanakkale Yolu Caddesi No:549, Bergama	2711680	3907203	14	9
+Petrol Ofisi	4174. Sk No:130, Bornova	2721186	3843065	14	4
+Petrol Ofisi	Halide Edip Adıvar Cd. No:164, Karabağlar	2713092	3839708	14	9
+Petrol Ofisi	Osmaniye Mahallesi Atatürk Caddesi No:48, Kinik	2737412	3908804	14	9
+Petrol Ofisi	İzmir Asfalt Cad No:40, Germencik	2756067	3787575	14	9
+Petrol Ofisi	Zeybek Mahallesi İzmir Bulvari No:122, Efeler	2781889	3784668	14	9
+Petrol Ofisi	Hükümet Mahallesi Esen Sokak No:1, Yenipazar	2819238	3782891	14	9
+Petrol Ofisi	İstasyon Mahallesi İzmir Salihli Yolu Caddesi No:116, Alaşehir	2850423	3837075	14	9
+Petrol Ofisi	Hüseyin Tümer Cd. No:77, Gönen	2765476	4011202	14	9
+Petrol Ofisi	Yeni İzmir Cd No:141/B, Altıeylül	2790290	3960764	14	9
+Petrol Ofisi	Bursa Karayolu Susurluk Merkez	2817026	3995433	14	9
+Petrol Ofisi	Cumhuriyet Blv No:2, Mustafakemalpaşa	2839972	4004191	14	9
+Petrol Ofisi	Yaylalı Mahallesi Mustafa Kemal Paşa Caddesi No:86, Karacasu	2861076	3773658	14	9
+Petrol Ofisi	Alaşarköy Mahallesi İstanbul Caddesi No:632, Osmangazi	2905590	4028816	14	9
+Petrol Ofisi	Değirmenaltı Mahallesi Değirmenaltı Caddesi No:2/2, Merkez	2757779	4098855	14	9
+Petrol Ofisi	Uluabat Mahallesi Balıkesir Bursa Yolu, Karacabey	2842238	4019901	14	9
+Petrol Ofisi	Bahçeşehir 1.Kısım Mahallesi Esenkent Bahçeşehir Bağlantı Yolu, Başakşehir	2869827	4106015	14	9
+Petrol Ofisi	Atakent Mahallesi Turgut Özal Bulvari No:24, Küçükçekmece	2876676	4103474	14	9
+Petrol Ofisi	Mahmutbey Cd. No:113, Bağcılar	2883333	4103460	14	9
+Petrol Ofisi	Kazımiye Mahallesi Salih Omurtak Caddesi No:56/A, Çorlu	2782330	4115439	14	9
+Petrol Ofisi	Hümayun Cd. No:1/4, Silivri	2837080	4108342	14	9
+Petrol Ofisi	Akçaburgaz Mahallesi Hadımköy Yolu Caddesi No:204, Esenyurt	2862564	4107941	14	9
+Petrol Ofisi	Hadımköy-İstanbul Cd. No:75, Arnavutköy	2862313	4113658	14	9
+Petrol Ofisi	Eski Edirne Asf. No:501/C, Sultangazi	2886336	4109478	14	9
+Petrol Ofisi	Arnavutköy Merkez Mahallesi Eski Edirne Caddesi No:1231/A	2874291	4118201	14	9
+Petrol Ofisi	Kayışdağı Cd. No:230, Kadıköy	2906861	4098152	14	9
+Petrol Ofisi	Çengelköy Mahallesi Kuleli Caddesi No:4, Üsküdar	2905204	4105194	14	9
+Petrol Ofisi	Haydar Aliyev Cd, Sarıyer	2904258	4115143	14	9
+Petrol Ofisi	Karşıyaka Mahallesi Ankara Bulvari No:190, Pamukkale	2910504	3779861	14	9
+Petrol Ofisi	Abacılar Mahallesi Turgut Özal Bulvari No:40, Yalvaç	3117776	3828824	14	9
+Petrol Ofisi	Uluönder Mahallesi Çevre Yolu No:535, Tepebaşı	3047542	3978679	14	9
+Petrol Ofisi	75. Yıl OSB Mahallesi Ankara Eskişehir Yolu Damar Sokak No:36, Odunpazarı	3060866	3974724	14	9
+Petrol Ofisi	Fevzi Çakmak Mahallesi Atatürk Bulvari No:31, Merkez	3048218	3878112	14	9
+Petrol Ofisi	Veysel Karani Cd. No:140-A, Selçuklu	3252251	3798238	14	9
+Petrol Ofisi	Erler Mahallesi Dumlupınar Bulvari No:344, Etimesgut	3270374	3990567	14	9
+Petrol Ofisi	Turgut Özal Bulvarı 249A, Çukurova	3526282	3705036	14	9
+Petrol Ofisi	Aratol Bahçeli Mahallesi Necmettin Erbakan Bulvari No:6/A, Merkez	3397110	3835427	14	9
+Petrol Ofisi	Mustafa Kemal Paşa Blv. No:91, Yüreğir	3535757	3700854	14	9
+Petrol Ofisi	Ankara Cd. No:21, Gölbaşı	3280596	3979976	14	9
+Petrol Ofisi	Naci Çakir Mahallesi Dikmen Caddesi No:271, Çankaya	3283753	3987792	14	9
+Petrol Ofisi	Ata Mahallesi Dikmen Caddesi No:376, Çankaya	3282732	3987012	14	9
+Petrol Ofisi	Taha Carım Blv No:13, Melikgazi	3539847	3873771	14	9
+Petrol Ofisi	Şeker Mahallesi Osman Kavuncu Bulvari No:386, Kocasinan	3539132	3875178	14	9
+Petrol Ofisi	Bahçelievler Mahallesi Gesi Caddesi No:116, Melikgazi	3559822	3878014	14	9
+Petrol Ofisi	Zübeyde Hanım Mahallesi Etlik Caddesi No:108, Altindağ	3285162	3995734	14	9
+Petrol Ofisi	Ovacık Mahallesi Hürriyet Caddesi No:124, Merkez	3350190	3985020	14	9
+Petrol Ofisi	Yunusemre Mahallesi Dikencik Caddesi No:1, Yıldırım	2910576	4020350	14	9
+Petrol Ofisi	Bayraktepe Mahallesi Yalova Bursa Yolu Caddesi, Merkez	2927908	4064069	14	9
+Petrol Ofisi	Adnan Menderes Blv. No:4, Yozgat	3478940	3981782	14	9
+Petrol Ofisi	Dürdane Mahallesi İstanbul Caddesi No:856, Osmangazi	2908700	4033195	14	9
+Petrol Ofisi	Ankara Yolu Cd No:520, Yıldırım	2914351	4019235	14	9
+Petrol Ofisi	Mercan Sk. No:4, Çankaya	3288179	3989404	14	9
+Petrol Ofisi	Diliskelesi Mahallesi 735. Sokak No:50, Dilovası	2952024	4077196	14	9
+Petrol Ofisi	Girne Mahallesi Başöğretmen Caddesi No:11, Maltepe	2914093	4093827	14	9
+Petrol Ofisi	Gümüşsuyu Mahallesi Kelle İbrahim Caddesi No:25/A, Beykoz	2909619	4112761	14	9
+Petrol Ofisi	Yeni Mahallesi Ali Haydar Efendi Caddesi No:52/A, Gebze	2936684	4081744	14	9
+Petrol Ofisi	Fatih Tüneli, Çayırova	2937225	4081480	14	9
+Petrol Ofisi	Akşemsettin Mahallesi Fatih Bulvari No:543, Sultanbeyli	2930177	4094293	14	9
+Petrol Ofisi	Meclis Mahallesi Ankara Caddesi No:16-18, Sancaktepe	2920740	4101256	14	9
+Petrol Ofisi	Camicedit Mahallesi İstanbul Caddesi No:12, Osmaneli	3001178	4035914	14	9
+Petrol Ofisi	Sanayi Mahallesi Fevzi Çakmak Caddesi No:112, İzmit	2995456	4074861	14	9
+Petrol Ofisi	D-100 Karayolu Cad No:95/B, Bolu	3159753	4073765	14	9
+Petrol Ofisi	Rüstempaşa Mahallesi Kemalettin Sami Paşa Caddesi Özdemir Sokak No:101, Sapanca	3027246	4068924	14	9
+Petrol Ofisi	Bağlum Blv No:82, Keçiören	3285050	4003660	14	9
+Petrol Ofisi	İbnisina Mahallesi İstiklal Caddesi No:316, Derince	2980506	4075756	14	9
+Petrol Ofisi	Yalı Mahallesi Ankara Caddesi No:13, Karasu	3069521	4110449	14	9
+Petrol Ofisi	Hacımehmet Mah. Anadolu Otoyolu Güney, Kaynaşlı	3124310	4078992	14	9
+Petrol Ofisi	Yeni Mahallesi Zonguldak Ankara Yolu No:6, Devrek	3195371	4120821	14	9
+Petrol Ofisi	Zübeyde Hanım Blv. No:5, Ereğli	3143571	4125980	14	9
+Petrol Ofisi	Atatürk Blv. No:186, Karabük	3264099	4120998	14	9
+Petrol Ofisi	57. Alay Cd. No:27, Kastamonu	3379064	4142003	14	9
+Petrol Ofisi	İsali Mahallesi Kurtuluş Caddesi No:87, Erzin	3620065	3696697	14	9
+Petrol Ofisi	Şazi Bey Mahallesi Batı Çevre Yolu No:2/A, Onikişubat	3692298	3756929	14	9
+Petrol Ofisi	Helvacalı Mahallesi Yeni Samsun Caddesi No:95/A, Çarşamba	3674714	4120819	14	9
+Petrol Ofisi	Doğancılar Mahallesi Ersoy Gülser Caddesi No 1/A, Kilimli	3188537	4150617	14	9
+Petrol Ofisi	Karakavak Mahallesi Turgut Özal Caddesi No:97/1A, Yeşilyurt	3826178	3834150	14	9
+Petrol Ofisi	Gümüş Kavak Mahallesi Cahit Dalokay Bulvari No:42, Merkez	3925716	3864502	14	9
+Petrol Ofisi	İhsaniye Mahallesi Züfer Eriş Sokak No:24, Bulancak	3822477	4093842	14	9
+Petrol Ofisi	Çamlıtepe Mahallesi Tpao Bulvari No:489, Merkez	4116860	3787953	14	9
+Petrol Ofisi	Liman Mahallesi Atatürk Caddesi No:48/A, Kurucaşile	3271598	4184497	14	9
+Petrol Ofisi	Körliman Mahallesi Amiral Şükrü Okan Caddesi No:19, Tirebolu	3883851	4100600	14	9
+Petrol Ofisi	Atatürk Blv. No: 227/A, Altınordu	3789460	4097965	14	9
+Petrol Ofisi	Yavuz Sultan Selim Blv. No:54/1, Palandöken	4126415	3988920	14	9
+Petrol Ofisi	Ofis Mahallesi İpekyol Caddesi No:40, Silopi	4247953	3723976	14	9
+Petrol Ofisi	Yeniköy Mahallesi Cumhuriyet Caddesi No:56, Şavşat	4234999	4125468	14	9
+ŞAHİN Petrol	Bülent Ecevit Bulvarı 100, Menemen	2706279	3861599	14	9
+Petrol İş	Aliağa	2696819	3880347		4
+Kamacı Petrol	Atatürk Bulvarı 310A, Didim	2725632	3738590	14	9
+Özyıldız Petrol	Torbalı	2738543	3825436	14	4
+Hera Petrol	Artvin Cad No: 170, Hopa	4144265	4138696	14	9
+Kürkçüler Petrol	Bornova	2721015	3842771	14	4
+Örge Petrol	15. Cadde 139, Akhisar	2783718	3890284	14	9
+Berke Petrol	Esen Evler 10, Simav	2897804	3909869	14	9
+Yılmaz Petrol	Adnan Menderes Bulvarı 23, Yozgat	3478638	3981744	14	9
+Petros Hotel	Büyük Bayram Sk. No:22, Beyoğlu	2897842	4103531	4	9
+Orsay Petrol	Piyalepaşa Bulvarı 65, Şişli	2896781	4104641	14	9
+Hizmet Petrol	Akçeşme Sokak 1, Karatay	3250820	3786672	14	9
+Tarhan Petrol	ESKİ KAYMAKAMLIK KARŞISI, Beş Temmuz Cd. no:16, İskenderun	3617290	3658981	14	9
+Akad Petrol	ЕНИДЖЕ МАХАЛЛЛЕСИ МАРЕШАЛ ФЕВЗИ ЧАКМАК БУЛЬВАРЫ, № 53, АФЬЁНКАРАХИСАР	3057480	3876379	14	9
+DEDELER petrol	Sarayönü Yolu, Altınekin	3271874	3832888	14	9
+Dere Petrol	Konya Ankara Yol 72 Km	3281871	3843133	14	9
+Talaşlılar Petrol	Aksaray Yol	3330823	3818050	14	9
+Dinler Petrol	Esentepe Mahallesi Ürgüp Caddesi 72, Merkez	3474434	3863109		9
+Kakaclar Petrol	Akşemseddin Cd. No :6, Çorum	3494573	4054475	14	9
+Kayabaş Petrol	Kilis	3711127	3670437	14	4
+KADAS PETROL	Aslanlı Mahallesi Gaziantep Bulvarı No:99 3.km. 4/7, Nurdağı	3677180	3716393	14	9
+Surtaş Petrol A.Ş.	Sivas	3700079	3973254	14	4
+Hamarat Petrol		3719964	4107337	14	4
+Firat Petrol	Kp Yolu Cd No:37, Nizip	3796555	3702908	14	9
+Öksüz Petrol	Eriklimanı mah, Derepazarı	4043920	4102829	14	9
+Adabağ Petrol	Cumhuriyet Caddesi 1, Tatvan	4228136	3850231	14	9
+Kepezler Petrol Aytemiz	Çobanisa Sokak No:5/1, Antalya	3002729	3685830	14	9
+Total Ozyigit Petrol	Ekmel Mah. D-400, Karayolu Üzeri, Gazipaşa	3233796	3625137	14	9
+Özışıklar Petrol Ofisi	Eski Side Yol Kavşağı Çakalderesi Mevki Petrol Ofisi Manavgat Antalya	3141575	3679239	14	9
+Saygıogulları Petrol Tekirdag	İpsala Yol	2737602	4096681		9
+Opet altay petrol	42. Sokak 2A, Kırkağaç	2771187	3908387	33	9
+Körbeyoğlu Petrol BP	Adnan Menderes Blv, Buldan	2883439	3804382	14	9
+Gölkar otomotiv petrol	Dr. İsa Köklü Caddesi 278, Eğirdir	3086356	3784221	14	9
+Oto Petrol Renault	Bolge Trafık Denetleme Ist.bıtısıgı, Süleyman Demirel Cd. No:189, Isparta	3053678	3780291	27	9
+Oflaz Petrol-Aytemiz	Konya Caddesi 40, Sarayönü	3237033	3820823	14	9
+Mepsan Petrol Cihazlari	3. Organize Sanayi Bolgesi, T. Ziyaeddin Akbulut Cd. No:24, Selçuklu	3262883	3797716		9
+Opet-NAS Petrol	Ahmet Öktem Cd. No:4, Karaman	3321835	3719531	14	9
+Gök-Ay Petrol	Neşet Ertaş Blv. No:53, Kırşehir	3414156	3914966	14	9
+Petrolcüler İş Hanı	Tuğrul Cad, Körfez	2978641	4076078		9
+Petline Eryılmazlar Petrol	Çatalca Sokağı, Sincan	3258210	3997647	14	9
+Fatihler Petrol - Şentürkler	Cumhuriyet Caddesi 91, Gölyaka	3099459	4078151	14	9
+Kurşunlu Petrol Aytemiz	SAMSUN ISTANBUL YOLU 420. Km de, Kurşunlu	3326670	4084263	14	9
+Hatay Nil Petrol	Çevre Yolu, Antakya	3618605	3625693	14	9
+Opet Dağaçıkan Petrol	Doğan Güreş Paşa Mah, Alaparslan Türkeş Blv. No:37, Kilis	3715566	3670756	14	9
+Energy Alişeroğlu Petrol	Erzin	3613897	3701785	14	4
+Ertekin Petroleum Products	Anadolu Blv. No:52, İlkadım	3628810	4129225	14	9
+Hasırcıoğlu Petrol ve Restoran	Yeni Mah, Adana Yolu 35. Km, Kahramanmaraş	3679259	3730349	1	9
+Niksar Petrol Mevki	Niksar	3694320	4059146		4
+Nergizler Petrol Ürünleri	Sanayi Mahallesi Erdoğan Ergönül Caddesi No:46 Şehitkamil Gaziantep	3743692	3708435	14	9
+Badaypet Petrol Limited Şti.	Mardin Bulvarı 1, Artuklu	4074069	3732237	14	9
+Petrol City Avm	Oğuzcan Otomotiv, Demokrasi Bulvarı 401, Batman	4113629	3792028	19	9
+Tunç Petrol Lukoil	Şenpazar	3323381	4180811	14	4
+MADO Petrol City	Petrol City AVM, Demokrasi Blv, Batman	4113683	3791993	2	9
+Opet - Royal Abc Petrol	Eski İzmir Cd. No:510-512, Karabağlar	2710975	3837750	14	9
+Üner Petrol Dinlenme Tesisi	MALKARA YOLU 20.KM NUSRATFAKI, Süleymanpaşa	2731071	4094302	1	9
+Calli Petrol Yenibosna Subesi	Köyceğiz Sk. No:21A, Bahçelievler	2882448	4101544	14	9
+Opet - Yılmaz Mayış Petrol	Adnan Menderes Blv. No:163, Çeltikçi	3052703	3751802	14	9
+Opet Öztürk Toptan Petrol	İnönü Blv. No:346, Ceyhan	3581072	3705128	14	9
+Nisan Petrol Sırapınar Shell	Beykoz Caddesi 182, Çekmeköy	2931078	4110998	14	9
+Sümer Petrol Tosya Şubesi	Tosya	3399802	4097515	14	4
+Opet - Ongu Enerji Petrol	Gedemen Mh, Çevre Yolu Blv No:404A, Onikişubat	3681269	3760312	14	9
+BP Kazım Sezal Petrol	Rafet Efendi Cd, Dulkadiroğlu	3694208	3757182	14	9
+Koza Dinlenme Tesisi Ve Petrol	Aşkale Yol Üzeri	4100779	3998215		9
+Özaydın Petrol Akaryakıt &LPG Istasyonu	Atatürk Bulvarı 216, Nazilli	2834463	3791911	14	9
+Argen Kimya Makine ve Petrol Ürünleri	Kurdele Sk. No:2/B, Avcılar	2871054	4099005		9
+TP Ferhat Petrol Genel Merkez	Konya Ereğli Caddesi 209, Karatay	3278380	3783826		9
+Opet/Aygaz Bolu Karsu Petrol	D100 No:87, Bolu	3159580	4073735	14	4
+Yıldız Petrol Dinlenme Tesisleri Afyon / Dazkırı	Denizli - Ankara Karayolu Dazkırı - Ankara Istikameti 2.Km	2987772	3793309		9
+Doğan Buyruk Tarım Makineleri Otomotiv Petrol	Güldiken Mahallesi Ortaköy Caddesi No:82 Merkez Kırşehir	3416170	3908640	14	9
+Keskinbiçak Petrol Inşaat Nakliyat Tarim Aletleri Santicltdşti	ŞANLIURFA MARDİN YOLU ÜZERİ 10. KM PARK GÖBEKLİTEPE AKARYAKIT, DEV	3893114	3715968	33	9
+Nebioglu Et Balik Restoran Cay Bahcesi Petrol Ofisi Cay Afyon	Afyon-Konya Karayolu 3. km, Çay	3098440	3859474	1	9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+Türkiye Petrolleri	Atatürk Cd. No:118, Eyüpsultan	2894868	4108340	14	9
+Petrol Ofisi	Uğurlu Mah. Erendibi Sok. No:5, Seydikemer	2934304	3663912	14	9
+Petrol Ofisi	Akdeniz Blv. No:364/1, Konyaaltı	3063493	3686022	14	9
+Petrol Ofisi	Akdeniz Blv. No:544/1, Konyaaltı	3060965	3684742	14	9
+Petrol Ofisi	Kumluca Kemer Yolu No:21	3055176	3655739	14	9
+Petrol Ofisi	Serik Cd. No:36, Muratpaşa	3077270	3691064	14	9
+Petrol Ofisi	Merkez Mah. Alparslantürkeş Blv. No:45, Bozyazı	3296965	3610559	14	9
+Petrol Ofisi	Akçay Cd. No:243, Gaziemir	2714144	3831613	14	9
+Petrol Ofisi	8229/1. Sk. No:29/1, Çiğli	2705159	3849131	14	4
+Petrol Ofisi	Mimar Sinan Blv. No:266/A, Yunusemre	2738039	3861346	14	9
+Petrol Ofisi	İncirliova Cad No:12	2771884	3783455	14	9
+Petrol Ofisi	Ata Cd. No:15, Ahmetli	2793541	3851289	14	9
+Petrol Ofisi	Adnan Menderes Mah. Şehit Jandarma Astsubay Üstçavuş Özgür Artunç, Gördes	2828718	3893491	14	9
+Petrol Ofisi	Atatürk Cd. No:91, Nilüfer	2884679	4022635	14	9
+Petrol Ofisi	Mah. 364. Sok, Altıeylül	2790716	3965264	14	9
+Petrol Ofisi	Sultançayır Sok No:103	2814804	3984839	14	9
+Petrol Ofisi	Cennet Mah, Reşatbey Sk No:98, Küçükçekmece	2878393	4098589	14	9
+Petrol Ofisi	Otogar Yan, Yol Sk, Esenler	2889390	4103631	14	9
+Petrol Ofisi	İstinye Cd. No:10/A, Sarıyer	2905982	4111405	14	9
+Petrol Ofisi	Fevzi Çakmak Blv. No:304, Pamukkale	2910601	3775882	14	9
+Petrol Ofisi	Çakırlı Cd. No: 126, Selçuklu	3250706	3789848	14	9
+Petrol Ofisi	Şirinevler Mah. 11 Eylül Blv. No:133, Yıldırım	2915999	4019669	14	9
+Petrol Ofisi	Demirtaş Yolu Cd No:2, Osmangazi	2908972	4024564	14	9
+Petrol Ofisi	Mehmet Akif Mahallesi Erdoğan Caddesi No:6, Sultanbeyli	2927205	4096508	14	9
+Petrol Ofisi	Hacımehmet Mah. Tem Otoyolu Üzeri Üçköprü Mevkii, Kaynaşlı	3123851	4079120	14	9
+Petrol Ofisi	İstanbul Cd. No:36, Alaplı	3138274	4117871	14	9
+Petrol Ofisi	Azmimilli Mahallesi Gazhane Caddesi No:106, Merkez	3116916	4083136	14	9
+Petrol Ofisi	Şenyurt Mahallesi Ömer Derindere Bulvari No:7, Osmancık	3483948	4097031	14	9
+Petrol Ofisi	Çınarlık Mahallesi Atatürk Bulvari No:85, Çarşamba	3655631	4123598	14	9
+Petrol Ofisi	Sanayi Mahallesi Devlet Karayolu Caddesi No:84, Ortahisar	3975002	4099693		9
+Ayamak Petrol	Sakarya Blv. No:268, Kepez	3070458	3691862	14	9
+Moil Petrol	Alanya	3185166	3661462		4
+Sönmez Petrol	Antalya Karayolu Üzeri	3054072	3740652	14	9
+Öztürk Petrol	Terminal Sokak 7, Kandıra	3014822	4106861	14	9
+Kısıkpet Petrol	Menderes	2719927	3827974	14	4
+Cemiloğlu Petrol	Aliağa	2698284	3871611	14	4
+tutkunlar petrol	İş Bankası Karşısı, Köprübaşı	2840409	3874836		9
+Alaagac Petrol	Demirci Selendi Yolu	2876576	3888706	14	9
+Kayalı Petrol	Edirne Caddesi 4, Lüleburgaz	2734373	4140867	14	9
+Seyitler Petrol	Hadımköy-İstanbul Cd. No: 112, Arnavutköy	2862310	4113658	14	9
+Aslanlar Petrol	Şükrü Gürleyen Cad, Liman Sk. Karşısı, Türkeli	3434349	4194685	14	9
+Poçan Petrol	Konya Ankara Yol 60 Km	3278008	3834008	14	9
+Yurtsever Petrol	15 Temmuz Şehitler Bulvarı 32, Karaman	3317936	3718659	14	9
+Azizoğlu Petrol	Karandere Mh, Aksaray Ankara Yolu	3358859	3886264	14	9
+Solmazlar Petrol	kocasinan, Melikgazi	3557503	3877755		9
+Baydarlar Petrol A.Ş.	Turgut Özal 2 Blv No:130, Altındağ	3285554	3995825	14	9
+Ceylanlar Petrol	Celal Esat Arseven Caddesi 1, Altındağ	3289705	3996471	33	9
+Nurkaya Petrol	Çevre Yol Bul 6, Çorum	3499005	4057005	14	9
+Gülhan Petrol	Atakum	3622860	4136684		4
+Acar Petrol	İsmet İnönü Caddesi 127, 19 Mayıs	3624141	4134683		9
+Türkmen Petrol	Kırıkçalı Mevkii İslahiye	3662268	3699474	14	9
+Birçetin Petrol	Ekinözü Elbistan Yolu, Kahramanmaraş	3720409	3806826	14	9
+Nobel Petrol	Gölbaşı Malatya Yol	3766291	3779725	24	9
+Ceylan Petrol	Harran Üniversitesi Caddesi 78, Haliliye	3879696	3715297	14	9
+Hasanoğlu Petrol	Şanlıurfa - Diyarbakır Yolu Üzeri	3879382	3727897	24	9
+Altundal Petrol	Haliliye	3882389	3713767	14	4
+Beyrok petrol	Böğrek Mh. No:34, Derik	4020809	3734725	14	9
+Alanpet Petrol	Bahcelievler Mah, Kızıltepe	4056229	3719108		9
+Türkiye Finans Petrolkent	Turgut Özal Blv. No: 182/C, Batman	4112940	3789028	12	9
+Petrol Fırın	Turgut Özal Blv. No:222, Batman	4112988	3789253	33	9
+Eriş Petrol	Fatsa Caddesi 1, Çatalpınar	3745071	4088360	14	9
+ORPAKLAR PETROL	BAYINDIR MAHALLESİ ODUNCULAR CADDESİ NO:2 ( ADA:255, PAFTA:19L-IA-1B	4114569	3787537	14	9
+Gürdal Petrol Ltd. Şti.	Gülbahar Hatun Cd, Vakfıkebir	3928487	4104944	14	9
+Erbasaranlar Petrol	Akçaabat	3959447	4101557	14	4
+Bambi Petrol	Menderes Bulvarı 390/b, Rize	4055148	4102949	14	9
+oska petrol	169 ipekyolu blv dicle mah.73400 Silopi/Şırnak	4245298	3724789	14	9
+Oruçoğulları Petrol	İsmet İnönü Cd. No:68, Kars	4309201	4059650	14	9
+Arifağaoğlu Petrol	Hopa Yolu Caddesi 4, Borçka	4167564	4136477	14	9
+Uysallar petrol bimolaa	Petrol, Taşbaşı Sokak 73, Seydikemer	2935433	3663705	1	9
+Petropol Veteriner Kliniği	Falez Caddesi 12A, Muratpaşa	3075563	3685500	33	9
+Total-Kaplan Petrol	Hacıobası Mevkii Akseki Yolu Üzeri 1393, 1396, Antalya	3158869	3672821	14	9
+Balpet Petrol Ürünleri A.Ş	Soda - Kromsan Fabrikasi Karşisi Kazanli	3473156	3681782	14	9
+Anemon Petrol Manisa	Manisa Izmir Çıkışı, Yunusemre	2736244	3860695	14	9
+Anemon Petrol Manisa	Manisa Izmir Çıkışı, Yunusemre	2737531	3861234	14	9
+Lukoil Nazarlar Petrol	"Derbent Mahallesi Ertugrulgazi Caddesi ( Ada: - , Pafta:10 , Turgutlu	2768779	3850877	14	9
+Subaşı Yılmaz Petrol	Çatalca	2845522	4122357	14	4
+Opet - İnca Petrol	Denizli Muğla Yolu	2914371	3761431	14	9
+Yurtsan Opet Petrol	Ereğli Cd. No:228, Karaman	3329829	3721826	14	9
+ÇOLAK inşaat ve PETROL	İstiklal Cd. No:21, Çumra	3277917	3757214	14	9
+Nacaklar OSCAR petrol	Sazgeçit Mah	3395590	3757401	14	9
+Opet - Paşalı Petrol A.Ş.	Haymana Yolu Blv. no:123 A.Blk, Gölbaşı	3278614	3978150	14	9
+TOTAL Altın Petrol	Ceyhun Atuf Kansu Cd. No:108, Çankaya	3281646	3989461	14	9
+ÖZTAÇ Petrol Kayseri	Kocasinan	3514259	3888293	14	4
+Yakışan Shell Petrol	Ankara Yolu Caddesi 3, Yıldırım	2915835	4019481	24	9
+GÖRBAK KIZILIRMAK PETROL	ЯХШИХАН ЫРМАК БЕЛЬДЕСИ АНКАРА-КЫРЫККАЛЕ 58. КМ (АДА:-, ПАФТА:-	3339940	3993200	14	9
+Bupet Burak Petrol	Adapazarı İznik Yolu	2973102	4042762	14	9
+ŞİMŞEKLER PETROL/GEBZE	ARAPÇEŞME MAH.BAĞDAT CAD. NO: 755 000000 GEBZE / KOCAELİ	2945556	4081087	13	9
+Aytemiz Kılıçarslan Petrol	D-100 Karayolu Üzeri, Körfez	2962055	4078572	14	9
+Total Özşenli Petrol	Serinsu Cd 26/A, Beykoz	2928262	4113266	14	9
+Opet Karsu Petrol	Murat Canbaş Cd. No:57, Bolu	3160901	4072359	14	9
+Opet UYSAL Petrol	Vatan Cd. No:10, Karasu	3068785	4109644	14	9
+Euroil Oncel Petrol	İskenderun - Arsuz Yolu	3607383	3654649	14	9
+Karaoğlu Petrol Ürünleri	Antakya	3617778	3624628		4
+Zile Hançer Petrol	Sanayi Sitesi, Zile	3587908	4029200	14	9
+Özer Tarım-Petrol	Kamil Kara Bulvarı 24, Kadirli	3606116	3736468	14	9
+Gökçe Petrol / Poaş	Erzin Yol Kavsagi	3613224	3697492	14	9
+Petrol City Avm	Gültepe Mahallesi, Demokrasi Bulvarı, Batman	4113426	3791478	33	9
+Akpet Coşkunlar Petrol	Yeniceli Mah. Aybastı Cad, Yeniçeri Mevkii No:102, Kabataş	3744787	4074557	14	9
+Tur-Şen Petrol	Trabzon Cad, Keşap	3852005	4091683	14	9
+ATA Petrol Derecik	Derecik Akasya Caddesi 53, Akçaabat	3960009	4095761	14	9
+ATA Petrol Derecik	Derecik Akasya Caddesi 53, Akçaabat	3959719	4096336	14	9
+Kadoil Selvi Petrol	Trabzon - Erzurum Yolu No:262, Ortahisar	3974789	4097209	14	9
+Moil Okatar Petrol	Pulur Cd, Demirözü	3988180	4015780	14	9
+Açıkdeniz Petrol Ticaret A.Ş.	yalıboyu mahallesi yalıboyu sahil küme evleri no:63 a/1 Araklı	4001307	4094964		9
+Tunç Petrol Otomotiv	Kongre Caddesi 174C, Ardahan	4268578	4110537		9
+Tufanlar Petrol ve Düğün Salonu	Uğurlu Mahallesi, Seydikemer	2934303	3663985		9
+Opet Bergama Derem Petrol	YENİ GARAJ MEVKİ BERGAMA YOL ÇATI BERGAMA - İZMİR	2711245	3908268	14	9
+Baştur Petrol & Dinlenme Tesisleri	Bandırma Caddesi 18, Biga	2744455	4028180	14	9
+Mrt Petrol Oil Center	Büyükşahin Cd. NO 27, Selçuklu	3252042	3794493	33	9
+Üstünkol Petrol - Akpet/Lukoil	İsmet Paşa Caddesi 164, Doğanhisar	3167261	3815140	14	9
+Babaoglu Petrol Dinlenme Tesisi	Polatlı	3228000	3970710	4	4
+D. Eşmekaya Petrol & Lokanta	Konya Aksaray Karayolu 90. km Eşmekaya, Eskil	3344006	3824471	1	9
+Öz-Duy Oğuz Petrol	cumhuriyet sokak no:120, Ankara	3292871	3932326	14	9
+GÖKCE Petrol-Dinlenme Tesisi	Ilgaz Caddesi, 18400, Yeni, Ilgaz, Türkiye	3364616	4090551	2	9
+Vezir Petrol Tchibo Coffee	Ankara Caddesi No:178/1, Merzifon	3545980	4083890	14	9
+Vuga Restoran Temel Petrol	İstiklal Caddesi 279/1, Suluova	3562998	4084591	1	9
+Trabzon Petrol Ofisi Terminali	Trabzon Po Terminali Şana, Ortahisar	3983184	4097264		9
+ÜStemel PetrolcÜLÜK - Total NusaybİN	8 mart mah. İpek yolu cad. no 54 ÜSTEMEL PETROL, Nusaybin	4120375	3709135	14	9
+Erdem Petrol Bahçe Dinlenme Tesisleri	Aygaz- Erdem Petrol - 17500 - Ocaklı Ķöyü /Gelibolu	2667623	4043857	1	9
+Opet - Akdenizli 2 Çevreyolu Petrol	Cumhuriyet Blv, Fethiye	2920423	3664288	14	9
+Aktur Petrol Akaryakit Istasyonu-Moil	Cumhuriyet Bulvarı 128, Akdeniz	3466684	3682071		9
+Golteks Petrol Kimya San Ve Ticaret Limited Sti	Biga Organize Sanayi Bölgesi	2707745	4032209	33	9
+Yalın Petrol Total Akaryakıt İstasyonu	Termessos Bulvarı 3, Döşemealtı	3062391	3695273	14	9
+Gülce Petrol Moil Total Milangaz	Afyon Uşak Yolu No:200, Banaz	2973112	3872488	14	9

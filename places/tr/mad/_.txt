@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_61_73 3_63_73 3_57_82 3_65_79 3_55_75 3_64_75 3_52_80 3_57_81 3_58_82 3_58_81 3_54_76 3_53_76 3_58_80 3_82_75 3_74_82 3_58_75 3_62_81 3_55_79 3_70_74 3_74_74 3_76_81 3_56_75 3_57_80 3_61_75 3_65_75 3_62_73 3_54_75 3_55_77 3_55_80 3_60_79 3_66_74 3_71_77 3_59_78 3_72_72 3_58_77 3_61_77 3_81_74 3_65_80 3_54_82 3_68_73 3_61_79 3_70_73 3_60_81 3_72_73 3_79_81 3_81_82 3_53_79 3_56_73 3_58_73 3_69_73 3_54_74 3_53_77 3_56_82 3_60_77 3_59_81 3_63_81 3_71_81 3_63_82 3_73_75 3_53_83 3_55_82 3_67_76 3_69_77 3_68_78 3_70_77 3_72_74 3_72_82 3_77_74 3_78_77 3_83_75 3_59_80 3_73_79 3_76_76 3_82_79 3_86_77 3_86_76 3_74_79 3_79_82 3_75_81 3_55_81 3_80_75 3_71_83 3_56_74 3_71_74 3_67_82 3_76_75 3_51_80 3_53_80 3_70_83 3_53_78 3_52_79 3_53_82 3_55_73 3_57_73 3_59_73 3_59_72 3_58_72 3_60_72 3_68_83 3_80_80 3_63_80 3_64_73 3_67_72 3_64_72 3_82_82 3_54_73 3_88_79 3_54_77 3_54_79 3_66_80 3_54_80 3_54_78 3_55_74 3_55_76 3_55_78 3_57_76 3_56_76 3_56_77 3_57_78 3_57_75 3_56_78 3_56_80 3_56_79 3_57_79 3_54_81 3_55_83 3_80_76 3_58_74 3_59_74 3_59_75 3_60_75 3_61_74 3_63_74 3_63_75 3_62_75 3_58_76 3_58_78 3_59_76 3_64_82 3_59_79 3_58_79 3_62_76 3_62_78 3_62_79 3_61_82 3_63_79 3_64_79 3_60_78 3_61_78 3_64_76 3_65_76 3_60_76 3_68_75 3_69_74 3_66_76 3_68_76 3_78_80 3_79_80 3_69_75 3_70_76 3_71_76 3_70_75 3_66_79 3_67_78 3_69_79 3_70_79 3_71_78 3_67_79 3_60_80 3_61_80 3_59_82 3_61_81 3_62_80 3_68_80 3_69_81 3_60_82 3_62_82 3_65_82 3_64_81 3_70_82 3_71_82 3_71_72 3_70_81 3_74_73 3_71_73 3_72_80 3_73_80 3_72_79 3_73_74 3_74_75 3_73_81 3_73_82 3_74_76 3_64_83 3_75_73 3_75_74 3_75_77 3_78_76 3_77_75 3_79_74 3_79_75 3_78_79 3_79_79 3_81_75 3_79_77 3_79_76 3_67_83 3_69_83 3_80_77 3_77_81 3_78_81 3_75_82 3_80_81 3_81_80 3_76_80 3_82_74 3_83_77 3_84_76 3_84_75 3_84_74 3_84_77 3_89_79 3_87_78 3_83_82 3_86_81 3_87_75 3_87_74
+Mado	1016. Sk. No:2 D:5A, Çeşme	2630309	3832157	2	4
+Mado	İskele Mahallesi Cumhuriyet Meydanı No:2, Edremit	2674467	3956656	1	9
+Mado	Atatürk Cd. 8/A-B, Marmaris	2826796	3685283	1	9
+MADO	Cumhuriyet Caddesi 16, Marmaris	2824930	3684154	2	9
+Mado	Ölüdeniz Cd. 27a, Fethiye	2913260	3662244	33	9
+Mado	MarkAntalya Mall, Şarampol Cd No:88, Muratpaşa	3070333	3689231	2	9
+Mado	Tekelioğlu Cd. No:70B, Muratpaşa	3075367	3685228	1	9
+Mado	33153. Sk. No:1, Mezitli	3454460	3675444	2	4
+Mado	Akçay Cd. No:101, Gaziemir	2713570	3833714	1	9
+MADO	Mithat Paşa Caddesi 34, Balçova	2704898	3839453	2	9
+Mado	Pal Marina, Çökertme Cd. No:6 Marina, Bodrum	2728774	3710333	1	9
+Mado	İsmet Kaptan Mh. Gazi Osman Paşa Blv. No:1P, Konak	2713608	3842685	2	9
+Mado	Onat Kutlar Sk. 32 A, Aliağa	2697360	3880289	2	9
+Mado	Dr. Alim Bey Cd, Bodrum	2743225	3703341	1	9
+Mado	Seyit Ali Sokağı No:42A, Bakırköy	2882252	4095907	2	9
+Mado	Bağdat Cad. No:278 A, Kadıköy	2906398	4096907	2	9
+Mado	İstanbul Cd. No:487, Osmangazi	2905401	4026690	2	9
+Mado	Yeşilköy Halkalı Cd. No:93, Bakırköy	2879755	4096537	2	9
+Mado	E-5 Yanyolu No:1, Beylikdüzü	2865794	4100656	2	9
+Mado	Yıldırım Beyazıt Caddesi 20, Esenyurt	2865850	4101085	1	9
+Mado	Bazaar Alışveriş Merkezi, Süzer Blv. D:26, Başakşehir	2868568	4106303	2	9
+Mado	Florya Cd. No:5B, Bakırköy	2879248	4097934	2	9
+Mado	Mall of, 3 Mahmutbey, Süleyman Demirel Blv, Başakşehir	2880634	4106288	2	9
+Mado	Hoca Ahmet Yesevi Caddesi 7, Bağcılar	2885530	4103360	33	9
+Mado	Ahmet Hamoğlu Cd. No:14, Silivri	2820402	4108206	2	9
+Mado	Adnan Menderes Vatan Blv. Historia Alışveriş Ve Yaşam Merkezi D:2/4, Fatih	2894522	4101418	2	9
+Mado	Ordu Cd. No:109, Fatih	2895440	4100938	2	9
+Mado	8276, Yedikule Çırpıcı Yolu, Zeytinburnu	2891122	4101778	2	9
+Mado	Kızılelma Caddesi 1, Fatih	2893916	4101195	2	9
+Mado	Divanyolu Cd. No:24, Fatih	2897605	4100811	2	9
+Mado	Rıhtım Caddesi 28, Kadıköy	2902502	4099361	2	9
+Mado	Asmalı Mescit Mah İstiklal Cad, Gönül Sk. No:1, Beyoğlu	2897537	4102993	2	9
+Mado	Mahallesi, İstiklal Cd. no 38, Beyoğlu	2898141	4103539	2	9
+Mado	Fahrettin Kerim Gökay Cd No:156A, Kadıköy	2905958	4098382	1	9
+Mado	İstanbul	2887737	4108035	2	4
+Mado	Hz. Halid Blv. No:43 D:B, Eyüpsultan	2893229	4104650	2	9
+Mado	Vali Konağı Cd. No:79, Şişli	2899076	4105127	1	9
+Mado	Abdullahağa Cd. No:6C, Üsküdar	2904390	4104385	1	9
+Mado	İsmet İnönü-1 Blv No:135 D:A, Tepebaşı	3050337	3978350	2	9
+Mado	Turgut Özal Cd No:40/7F, Afyonkarahisar	3045842	3879165	2	9
+MADO	1597. Cadde 17, Çankaya	3275816	3988348	2	9
+Mado	Mevlana Blv. No:2, Yenimahalle	3283193	3995231	2	9
+Mado	Tren Garı AVM, Celal Bayar Blv. No:78/A, Altındağ	3284189	3993508	2	9
+Mado	Bahar Cd. No:33, Melikgazi	3551611	3872877	33	9
+Mado	Gazi Paşa Cd. No:89A, Yalova	2926001	4065705	2	9
+Mado	Merkez, Süleymanbey Mah, Cengiz Koçal Cd, 77100 Yalova Merkez/Yalova	2927759	4065857	2	9
+Mado	Gülistan Cd, Adalar	2912838	4087471	33	9
+Mado	Cevizli Mh. Mustafa Kemal Cd. No:66DE, Kartal	2918007	4091171	2	9
+MADO	735. Sokak 50, Dilovası	2951920	4077336	2	9
+Mado	Bağdat Cad. No:177A, Maltepe	2911172	4094526	2	9
+Mado	AVM Yemek katı, Güney Yan Yol Cad, Gebze Center	2944217	4079633	2	9
+Mado	Turgut Özal Blv. No:229, Maltepe	2912631	4092401	1	9
+Mado	Fatih Sultan Mehmet Balkan Caddesi, Buyaka AVM No:56, Ümraniye	2912818	4102637	33	9
+Mado	Tugay Yolu Cd. No:69C, Maltepe	2916668	4091885	33	9
+Mado	Yenişehir Viaport AVM, Dedepaşa Cd No:2 D:3A, Pendik	2932536	4093817	2	9
+Mado	Fatih Blv, Sultanbeyli	2925562	4096941	2	9
+Mado	Dumlupınar 30 Ağustos Caddesi 2, Etimesgut	3260977	3998333	2	9
+Mado	Başkent Blv. No:224 D:51, Yenimahalle	3271490	3997006	2	9
+Mado	D100 No:8, Bolu	3156307	4073232	1	4
+Mado	Alemdağ Cd. No:940, Ümraniye	2917890	4101583	2	9
+Mado	Giresun Cd. No:10A, Keçiören	3284006	3997225	2	9
+Mado	Büyük Ağa Cd. 57/A, Amasya	3583930	4066716	2	9
+MADO	İncivez Mahallesi, Milli Egemenlik Cd. No:144, 67100 Zonguldak Merkez	3176402	4145470	2	9
+Mado	Haydar Aliyev Bulvarı 3, Onikişubat	3692210	3756998	33	9
+Madamın Kahvesi	Güzelyalı, Güzelyalı Mahallesi Adnan Menderes Bulvarı, 3046. Sk. No:13, Atakum	3624501	4135094	2	9
+Manavgat Mado	8096. Sokak 5, Manavgat	3142541	3678160	2	9
+Mado Dondurma	Şah Cd, Bodrum	2737643	3702848	1	9
+Madda Hotel	Gölköy Mah. Sahil Sokak No:56, Bodrum	2739227	3711960	4	9
+MADO CAFE	Akbatı Avym, Esenyurt	2866793	4105803	1	9
+Madam Burcu	Yavuz Selim Cd. No:36, Bornova	2718761	3843258	33	9
+Odaman Madencilik	40 Merdiven Sk. No:5, Bandırma	2797071	4035338	4	9
+MADO Selamiçeşme	Bağdat Cad. No:165B, Kadıköy	2905195	4097573	2	9
+Maddie's Cucina	Büyük Hendek Cd. No:6A, Beyoğlu	2897363	4102611	1	9
+Madhu's Istanbul	Acısu Sk. No:19, Beşiktaş	2899818	4104064	1	9
+Mado Ortaköy	Mecidiye Mahallesi, İskele Sk. No:24, Beşiktaş	2902576	4104762	1	9
+MADO Tarabya	Yeniköy Tarabya Cd. No:1, Sarıyer	2905420	4113828	1	9
+Madenci Kahveci	Ethem Ekin Sk, Seyhan	3532389	3700109	2	9
+Mado Ziyapaşa	Ziyapaşa Blv. No:51A, Seyhan	3532237	3699441	2	9
+MADO Çukurambar	Akgül Apartmanı, 1436. Sk. No:1, Çankaya	3280924	3990419	1	9
+MADO Kızılay	Kızılay, Ziya Gökalp Cd. No:13, Çankaya	3285689	3992129	1	9
+MADO GOP	Uğur Mumcu Caddesi 31, Çankaya	3287321	3989151	33	9
+MADO Kazasker	Kazasker, Şemsettin Günaltay Cd. No:135B, Kadıköy	2908443	4096964	1	9
+Madalyalı Restaurant	Ferhatpaşa Yolu Sk. No:133, Ataşehir	2917822	4097711	1	9
+Mad Monkey	Kardelen, 2164.cad, 2500 sokak No:29, Yenimahalle	3270829	3998018		9
+Eti Maden	Kızılırmak Mahallesi 1443. Cadde No:5 Çukurambar-Çankaya/, Ankara	3281933	3996951		9
+Mado Antepia	Mustafa Bencan Cad Çarşı A1 Blok No : 4, Şahinbey	3730151	3698158	1	9
+Ünye Madencilik	Güzelyalı Sok No:33/1, Ünye	3739956	4109813		9
+MADO Bodrum Turgutreis	Atatürk meydani no:12, Bodrum	2725629	3700681	1	9
+Madran balık restaurant	Çine	2806412	3754237	1	4
+MADO 212 Avm	Mahmutbey Taşocağı Cad, 212 İstanbul Power Outlet AVM No:5 D:109, Bağcılar	2881144	4104786	1	9
+Kaya Madrid Hotel	Çıngıraklı Bostan Sk. No:44, Fatih	2895260	4101140	4	9
+Grand Madrid Hotel	Hayriye tuccari caddesiNo:31, Hayriye Tüccarı Cd, Fatih	2895605	4100725	4	9
+MADO Karaköy Sahil	Rıhtım Cd. No:3 34425, Beyoğlu	2897573	4102181	2	9
+MADO Üsküdar Merkez	Selmanağa Sok, Üsküdar	2901604	4102605	1	9
+MADO Vialand Avm	Vialand AVM Yeşilpınar Mahallesi Girne Caddesi, Şht. Metin Kaya Sk., Eyüpsultan	2892269	4107337	1	9
+Maderia Sushi Bar	Lotus Walk Avm, Halasgargazi Mah. Süleyman Nazif sok, B Blok Sk. 29-35, Şişli	2898893	4105177	1	9
+Sarıyer Market Maden	Kilyos Cd. No:189, Sarıyer	2903816	4118863	17	9
+MADO Arcadıum Avm	Koru Mahallesi, 8. Cad Arcadium Avm D:192, Giriş Kat Z01, Çankaya	3268533	3988223	1	9
+MADO Niğde Merkez	Dr. Sami Yağız Cd. No:71A, Niğde	3466941	3796347	2	9
+MADO Nevşehir Merkez	Zübeyde Hanım Cd. No:86A, Nevşehir	3473116	3864241	2	9
+Mado Armada Avm	Söğütözü Cd. No:6, Yenimahalle	3280901	3991291	33	9
+MADO Fethiye Çalış Plaj	Çalış Plajı, 1085. Sk. No:24, Fethiye	2910825	3666282	1	9
+MADO Bodrum Neyzen Tevfik	Neyzen Tevfik Cd. No:32, Bodrum	2742882	3703592	1	9
+Pressan Madeni Eşya San. Ve Ticaret A.Ş.	16 Hadımköy Yolu Caddesi, Esenyurt	2862643	4103859		9
+MADO Küçükyalı Hılltown Avm	Siteler Yolu No:1, Maltepe	2912285	4095232	2	9
+MADO Bolu Hıghway Avm	Elmalık Köy Yolu, Bolu	3146569	4072271	2	9
+İrfan Okulları Madenler Kampüsü	Meclis, Teraziler Cd. No:36, Ümraniye	2919163	4101061	10	9
+Rende Oreks Madencilik San.Tic.Ltd.Şti.	Beş Temmuz Cd. No:24 / A, İskenderun	3617436	3658951	14	9
+MADO Diyarbakır 75 Cadde	Mahabad Blv No:17, Kayapınar	4015364	3792940	33	9
+MADO Diyarbakır Forum Avm	Forum Diyarbakır AVM, Yenişehir	4018430	3795793	1	9
+MADO Çanakkale 17 Burda Avm	Atatürk Cd. No:207, Çanakkale	2641060	4012383	2	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606257	3982609	4	9
+MADO Fatih Ali Kuşçu Mah.	Fevzipaşa Cd, Fatih	2894683	4102047	3	9
+MADO Malatya Fahri Kayahan Bulvarı	Fahri Kayahan Blv. no:39, Yeşilyurt	3827289	3833784	1	9
+Murat Ticaret Madeni Yag ve Yedek Parca	Karakaş Sk. No:42, Selçuklu	3251950	3793074	33	9
+Hilal Metalurji Demir Celik ve Madencilik Enerji Sanayi Ticaret	Resul Sk. No:10, Karatay	3254717	3789612		9
+Mado	Saraçlar Cd. No:15A, Edirne	2655314	4167599	2	9
+MADO	1. Cadde 120, Yenişehir	3458831	3678488	2	9
+Mado	Süleyman Demirel Bulvarı 224, Kuşadası	2728133	3781213	2	9
+MADO	372. Sokak 75, Bornova	2721208	3845111	2	9
+Mado	Neyyire Sıtkı Cd No:14, Erdek	2778882	4039640	2	9
+Mado	Özlüce Blv No:23, Nilüfer	2891438	4022332	2	9
+Mado	Atatürk Bulvarı 3, Beylikdüzü	2864330	4101247	2	9
+Mado	1. Cd. No:3C, Küçükçekmece	2878167	4105703	2	4
+Mado	Ataköy 2-5-6. Mahallesi Adnan Kahveci Blv, Ataköy Plus AVM No:3 D:16, Bakırköy	2885034	4097884	2	9
+Mado	Alipaşa mahallesi Salih Omurtak Cad. Orion Alışveriş Merkezi No:9 Z/34, Çorlu	2783425	4115079	2	9
+Mado	İnönü Cd. No:7/1, Silivri	2824195	4107563	2	9
+Mado	Halaskargazi Cd. No:101D, Şişli	2898708	4105361	2	9
+Mado	Büyükdere Cd. No:22 a Kat:6, Şişli	2899261	4106314	2	9
+MADO	Çamlık Bulvarı 25A, Pamukkale	2908689	3774742	2	9
+Mado	Süleyman Demirel Bulvarı 5, Isparta	3054413	3778213	33	9
+Mado	Musalla Bağları MH Kule CD Kulesite AVM, No: 8/123, Selçuklu	3249315	3788956	2	9
+Mado	2096. Sk, Afyonkarahisar	3055489	3875423	2	4
+Mado	2562. Sokak 9, Çankaya	3269155	3990163	2	9
+Mado	Recep Tayyip Erdoğan Blv No:2K, Aksaray	3399376	3838615	1	9
+Mado	Bahçelievler Mahallesi Asmaaltı Köprü Yanı Kızılırmak Kenarı, Avanos	3484891	3871724	2	9
+Mado	Mustafa Kemal Mahallesi, 2 Mustafa Kemal Mahallesi Kentpark, Çankaya	3277722	3991064	2	9
+Mado	201. Cd. Acity AVM No:1, Yenimahalle	3276267	3994604	1	9
+Mado	Güney Park Küme Evleri Altın Oran Çarşı D:19C D:56, Çankaya	3285631	3984763	2	9
+Mado	Meşrutiyet Cd. No:12/A, Çankaya	3285630	3991768	33	9
+Mado	387. Sk, Kırşehir	3415395	3915321	2	4
+Mado	Mustafa Kemal Paşa Blv, Melikgazi	3549782	3872279	2	9
+Mado	Tunalı Hilmi Cd. NO:114/17, Çankaya	3286028	3990280	1	9
+Mado	Mustafa Kemal Atatürk Kordonu Blv, Gemlik	2915247	4043300	2	9
+Mado	Sahil Bulvarı 5, Pendik	2923363	4087125	2	9
+MADO	Balıkçılar Sk. 116H, Tuzla	2931744	4081677	2	9
+Mado	Ümraniye Akyaka Park Avm, Dr. Adnan Büyükdeniz Cd. No:7	2911324	4103329	2	9
+MADO	Dudullu Caddesi 29, Ataşehir	2913324	4098345	2	9
+Mado	Millet Cd. No:27 D:27, Pendik	2930906	4092683	1	9
+Mado	Alemdağ Cd No:45A, Ümraniye	2909004	4102522	1	9
+Mado	Omar Türkçakal Boulevard 41 Burda No: 7, İzmit	2995001	4075644	2	9
+Mado	Yozgat Bulvarı 31, Keçiören	3282275	4001710	2	9
+Mado	D-100 Karayolu No:34, Başiskele	2997904	4075814	2	9
+Mado	Spor Sk. No:30, Düzce	3115538	4084130	2	9
+Mado	Adnan Menderes Caddesi 15A, Osmaniye	3623557	3706443	2	9
+Mado	15. Sk. No:5A, Atakum	3626850	4133896	2	4
+Mado	Necmettin Cevheri Blv No:52A, Karaköprü	3880034	3718110	1	9
+Mado	Beyzade Efendi Blv. No:1C, Elazığ	3917690	3866673	2	9
+Mado	23. Cadde 22, Kızıltepe	4063800	3723685	2	9
+MADO	Saffet Beyazıtoğlu Sokak 6, Giresun	3836984	4090943	2	9
+MADO	Bahçelievler Mahallesi, Bahçelievler Mah. No:109 Cadde Park - Siirt	4193879	3793639	33	9
+Madamhestiameyhanesi	Aşıklar Cd. No:11, Foça	2675369	3867000	1	9
+Madame Coco	Atatürk Blv. No:3, Konyaaltı	3066005	3688295	33	9
+Madame Coco	Mehmet Akif Ersoy Cd. No:2, Alanya	3198830	3655130	33	9
+Madame Coco	HALASKARGAZİ CAD. NO:172 ÜNSAL ÇARŞISI K.NO:14, Şişli	2898714	4105822	33	9
+Madame Coco	ANKARA ARCADIUM AVM, 2432. Caddesi D:192/108, Çankaya	3268564	3988311	33	9
+Madam Antula	Doğan Öz Cad, Değirmenler Sk, Bozcaada	2607126	3983168	1	9
+Madame Fit	Atatürk Bulvarı 3, Konyaaltı	3066989	3689020	24	9
+Café-Madya	4. Cadde 5, Menemen	2704967	3855754	2	9
+Mado Bostanlı	Girne Blv No: 95/A, Karşıyaka	2710742	3845951	33	9
+Mado Manisa	Mimar Sinan Blv. Manisa Prime Avm, Yunusemre	2739767	3861555	1	9
+Madlen Pastanesi	İstiklal Cd, Pamukkale	2909705	3776582	33	9
+MADO Ispartakule	Tahtakale Faruk Nafız Çamlıbel Cad & Ispartakule Blv , Bizimevler 6, Avcılar	2871240	4106392	1	9
+MADO Salacak	Salacak İskele Cd. No:16A, Üsküdar	2900824	4102028	1	9
+Madam Despina	Açık Yol Sk. No:5/A, Şişli	2897757	4104641	1	9
+Madera İstanbul	Darülbedai Cd. No:4, Şişli	2899008	4104762	1	9
+Madame Kuki	Lale Apartmanı, Aktarlar Sk. No:14/1, Beşiktaş	2899824	4104382	33	9
+Marmados Madencilik	Pamukkale	2916774	3780580		4
+Karatay Madrasa	Selçuklu	3249298	3787493	21	4
+Madalyon Kebap	İsmet Atlı Blv. eser apartmanı no 3/A, Çukurova	3528559	3703720	1	9
+Güzelyalı Mado	Turgut Özal Bulvarı 32A, Çukurova	3531537	3703906	2	9
+Mado Podium	Podium Avm Bahçe Mehmet Akif Ersoy Mah 60-61, Yenimahalle	3277007	3996189	33	9
+MADO Yıldız	Turan Güneş Blv. No:44B, Çankaya	3286142	3987256	2	9
+MADO Ulus	Atatürk Blv, Altındağ	3285457	3994110	1	9
+Jeomer Madencilik	Hicret Sokak 1, Pendik	2929384	4089896		9
+Madam Sofia	23 Nisan Cd. No:2, Adalar	2912840	4087411	2	9
+Madlen Chocolate	Tunalı Hilmi Cd. No:52, Çankaya	3286189	3990978		9
+Madlen Cafe	Bağlarbaşı, Bağdat Cad. Bozkurt Pasajı No:356/B, Maltepe	2913215	4092415	33	9
+Mado Kavacık	Fatih Sultan Mehmet Cd. No:34A, Beykoz	2909162	4109378	2	9
+Çakırlar mado	Yenimahalle	3268933	3998294	1	4
+Madanlar Konagi	Değirmen Sk. No:5, Mudurnu	3121526	4045918	4	9
+Ucel Madencilik Uzunkopru	Harmanli Koyu Uzunkopru	2674803	4110866	1	9
+Mado Erasta AVM	Erasta Mado, Talat Paşa Cd. No:59, Edirne	2657124	4166621	2	9
+MAD Antalya Kapalıyol	461. Sk No:3B, Muratpaşa	3070382	3689086	33	4
+Madendağ Müzik Evi	1207. Sk. 39/B, Yenişehir	3460660	3678259	33	4
+Madi Otel izmir	1367. Sk. No:6, Konak	2714143	3842299	4	4
+Sarıkız Maden Suyu	Atatürk Bulvarı 172, Alaşehir	2852351	3834136	1	9
+Turgutalp Madenciler Ilkokulu	TURGUTALP MAHALLESİ E.L.İ.SOSYAL TESİSLERİ KÜME EVLERİ NO:36/A, Soma	2755654	3918340	10	9
+Mano Madre Pasta	404. Sk, Nilüfer	2891389	4022443	1	4
+Yeditepe Dogaltas ve Maden	9. Cd. No: 19, Nilüfer	2877546	4017043		4
+Kent Meydanı Mado	Kent Meydani, Kıbrıs Şehitleri Caddesi 64, Osmangazi	2905979	4019653	33	9
+West marina Mado	Ulusum Cd. No:34 D:1C, Beylikdüzü	2865386	4096318	33	9
+MADO Metroport Avm	Kültür Sk. Metroport AVM D:2.Kat, Bahçelievler	2886288	4099559	2	9
+Beşel madeni eşya	Bahçelievler	2882194	4101651	33	4
+Madenli Koyu Gelendost	Madenli Köyü, Gelendost	3110256	3818196	10	9
+Eti Maden İlkokulu	71 Evler Mh. No:2 Pk:, Hacı Arif Bey Sk, Odunpazarı	3059259	3974303	10	9
+Madi Hotel Adana	Turhan Cemal Beriker Bulvarı 72, Seyhan	3531915	3699262	4	9
+Madenci Baraj Yolu	Kasım Gülek Blv. No:70, Seyhan	3531559	3702211	2	9
+Madalyon Psikiyatri Merkezi	Atatürk Blv No: 229, Çankaya	3285914	3990353		9
+MADO Karabük Safranbolu	Sadri Artunç Cd. No:52/1, Safranbolu	3267911	4125296	1	9
+Tokat Madas Köyü	madas köyü, Tokat	3643885	4018042		9
+MADO Petrol City	Petrol City AVM, Demokrasi Blv, Batman	4113683	3791993	2	9
+Madenler Ogrenci Yurdu	Fatsa	3747736	4104415	4	4
+MadaĞ Bungalov & Restoran	YENİYOL ÖCE KÖYÜ, Ardeşen	4110498	4123697	4	9
+MADO Erzurum Merkez	Cumhuriyet Cd. No:3A, Yakutiye	4126865	3990575	1	9
+MADO Iğdır Merkez	Hürriyet Cd. No:34A, Iğdır	4403700	3992646	2	9
+MADO Bandırma Liman Avm	Atatürk Cd, Bandırma	2798133	4034369	2	9
+Pullukçu İbrice Maden İşletmeleri	Peştemalcı Caddesi 172B, Süleymanpaşa	2750728	4097214		9
+Samet Kalıp ve Madeni Eşya	Adnan Menderes Cd. No:8 D:13, Esenyurt	2862876	4103693		9
+MADO Konya Selçuker Avm	Zümrütova Sk. No:1, Selçuklu	3249190	3794858	2	9
+Mady Dans Kursu Maltepe	Kumru Sk. No: 18-2, Maltepe	2914342	4093131		9
+MADO Ataşehir Ata 2	Atatürk mahallesi ATAŞEHİR bulvarı ATA2/4 NO:8L	2911940	4099235	33	9
+Mad Sea Beach Hotel	İmrenli Caddesi 169, Şile	2975516	4115638	4	9
+Toki Madenler Mevlana İlkokulu	Kıraçlar Sk. No:3, Ümraniye	2918732	4101408	10	9
+Madame Engin Dilek kuaför	09060 nolu sokak no:1/f, Şehitkamil	3732955	3707402	33	9
+Zonguldak MADEN Mühendisleri Derneği	Fener Caddesi 27, Zonguldak	3178720	4146432	1	9
+Madame Mutlu Cafe & Bistro	Düzköy	3942569	4087374	2	4
+MADO Trabzon Forum Avm	Ortahisar	3976106	4100021	2	4
+Madenli İlkokulu - Madenli Ortaokulu	MADENLİ BELDESİ MERKEZ MAH. MERKEZ KÜME EVLERİ NO: 72 İÇ KAPI NO: 1, Çayeli	4072711	4106713	10	9
+Yenal Madeni Yağ ve Filtre	5 Nolu Sk. Sanayi Sitesi No:10, Giresun	3842633	4090959		9
+Cicirya Madam Evstratia Yöresel Ürünler	cicirya kafe, Zeytinliköy İç Yolu No:210, Gökçeada	2587250	4018961	2	9
+MKZ Madencilik BP Akaryakıt İstasyonu	Akdeniz Blv. No:92, Döşemealtı	3062882	3698947	14	9
+Mady Dans Kursu Kurtköy / Pendik	Harmandere, Cumhuriyet Blv. Dumankaya Cadde Sitesi No:12/3 C Blok İç, Pendik	2930527	4093064		9
+Silkar Madencilik San ve Tic AS ' Mermer-Mozaik Fabrikası '	1. Organize San. Bölgesi, Bilecik	2998175	4017450	33	9
+Silkar Madencilik San ve Tic AS ' Mermer-Mozaik Fabrikası '	1. Organize San. Bölgesi, Bilecik	2997832	4017977	33	9
+Otorapor Çekmeköy Madenler Oto Ekspertiz	Çamlık Mah, Uludağ Sk. No:1, Çekmeköy	2919338	4101416	27	9
+Pınar Su Madran Tesisleri Bozdogan Aydın	Yazıkent Yolu üzeri Bozdoğan	2833324	3767000	1	9
+İnka Granit Mermer Madencilik İth. İhr. Ltd. Şti.	İnka Granit, Bulv No: 12, Tekkeköy	3647709	4122450		9
+Annaclar Gıda Tem Mad Mak Hizm Teks Limited Sti	Papatya Sokak 14, Osmangazi	2907273	4027191	1	9
+Mado	VARYANT TİC. ÜNİTELER, Akdeniz Blv. NO:10/1, Muratpaşa	3066481	3687888	2	9
+MADO	Karaova Sokak 8, Kuşadası	2727866	3780524	2	9
+Mado	Yalı Cd. NO:22, Didim	2727880	3735611	2	9
+Mado	Ulu Önder, Atatürk Cd. No:34, Edremit	2692550	3958242	2	9
+Mado	Fly Inn AVM Şenlikköy Mahallesi Yeşilköy Asfaltı/harman Sok. Flyinn, Bakırköy	2880445	4097300	2	9
+Mado	Yan Yol 42, Avcılar	2871476	4099072	2	9
+Mado	Halkalı Caddesi 130, Küçükçekmece	2879647	4100670	2	9
+Mado	Çiçekli Sokak 1, Küçükçekmece	2879175	4105474	2	9
+Mado	Mustafa Kemal Bulvarı 27, Büyükçekmece	2854103	4100571	2	9
+Mado	Tepe Nautilus Avm No:87, Kadıköy	2903256	4100013	2	9
+Mado	Ankara Caddesi 28, Kartal	2918680	4088847	2	9
+Mado	Altay Cd. No:1, İnegöl	2951110	4008490	2	9
+Mado	Farabi Cd. No:22, Sivas	3699273	3972979	1	9
+Mado	İnönü Cad Temelli Pasajı No:10, Battalgazi	3831773	3834865	2	9
+Mado	Yakutiye	4125158	3991127	2	4
+Mado	Y. Mehmet Efendi Caddesi 1, İpekyolu	4340052	3850306	33	9
+Mado	Cumhuriyet Bulvarı 132C, İpekyolu	4339324	3849288	2	9
+Madeo	Çanakkale	2640355	4015083	2	4
+Madame Coco	Müze Blv. No:1 Gf67, Efeler	2786093	3784541	33	9
+Madame Coco	Vali Konağı Cd. No:101, Şişli	2899177	4105207	33	9
+Madame Coco	Ataseven Cd. No:2, Selçuklu	3249463	3790604	33	9
+Madam Niça	Emniyet Sk. No:25, Bozcaada	2606975	3983543	1	9
+Madam Teresa	Galatasaray Caddesi 44B, Alanya	3198824	3655021	33	9
+Madalyon Koleji	Kazım Karabekir Cd. n:16, Manavgat	3140059	3677964	10	9
+Bozbey Madencilik	Iğdır Köyü Akdeniz, Mersin	3464207	3690652	33	9
+Madam Çikolata	Şht. Kemal Cd. No:95, Güzelbahçe	2688079	3836412	33	9
+MADO İskele	Fabrika Caddesi 20B, Burhaniye	2693027	3948388	2	9
+Aldur Madencilik		2702735	3884256		4
+Kahve Madeni	Kemalpaşa Cd. 120/A, Bornova	2720098	3842564	2	9
+Kahve Madeni	168. Sk. No:42B, Bornova	2721186	3845934	2	4
+Bıçakçılar Madencilik	Ahmet Yesevi Cd. No: 61, Milas	2778515	3729424		9
+Eysim Madencilik	Çine	2803504	3763695		4
+Yükseliş Madencilik	Akhisar	2788876	3884506		4
+Uysal Madencilik A.Ş.	Pirinççeşme Köyü İç Yolu, Malkara	2686074	4100257		9
+Mado Mimaroba	Mustafa Kemal Blv. No:27G, Büyükçekmece	2854274	4100172	33	9
+Madalyon Antik	Madalyon Sk. 25b, Şişli	2899237	4105386	33	9
+Madeen Hotel	Talat Paşa Sk. No:63, Tepebaşı	3051504	3978497	4	9
+Madımak Dondurma	Batı Karadeniz Cd. No:7, Karasu	3069219	4111018	33	9
+Mommy Made	Yaşamkent Mahallesi 3158. Cadde, 3175. Sk. No:2, Çankaya	3265308	3986567	2	9
+Gür Maden	E-90 Karayolu, Çarşı, Aksaray	3399093	3826641		9
+Zinciriye Madrasa	Belediye Cd. No:28, Aksaray	3402532	3837270	32	9
+Gümüştaş Madencilik		3438151	3761607		4
+Ramazanoğlu Madrasa	25007. Sk. No:2 D:1, Seyhan	3533134	3698474		4
+Coffee de Madrid	Macun Mah. Batı Bulvarı, 177. Cd No:28, Yenimahalle	3276450	3995007	2	9
+Mado pastanesi	Ankara Cd. No:145, Kartal	2920664	4088416	2	9
+ormanköy mado	Tolgahan Sokak 3, Çekmeköy	2921598	4102425	1	9
+Madenüs Köprüsü	Ziya Paşa BLV. - Şifre Sok Arası, Amasya	3582610	4065144		9
+Madenköy Villaları	İskenderun-Arsuz Yol	3598878	3647595		9
+Madanoglu Sound	İstasyon Mahallesi istanbul Caddesi No:1 No:9, Yeni Sanayi Sitesi C1, Çaycuma	3208860	4141140	27	9
+Madala - Çanakçı	Ortamahalle Mahallesi, Canakcı	3898833	4092163		9
+Madenli Yenimahalle	rize çayeli madenli yeni mahalle	4052031	4102277	24	9
+Özmeriç Kum Ve Madencilik	Meriç Nehri Sk, Edirne	2652108	4167013		9
+Madam Güzellik Merkezi	Terminal Caddesi 22, Elmalı	2991681	3673452	33	9
+Coffee de Madrid Fethiye	500. Sk. No:8/A, Fethiye	2911449	3662400	2	4
+Mad Inn Lara	Çağlayan Mahallesi Barınaklar Bulvarı, 2051. Sk. No: 9, Muratpaşa	3076809	3684853	4	9
+Maden Mühendisliği Bölümü	Buca	2721028	3836965		4
+MADO Balıkesir Burhaniye	Fabrika Cd. No:20, Burhaniye	2693027	3948388	2	9
+Madame Prokopp Alsancak	Muzaffer İzgü Sk. No: 2, Konak	2714217	3843780	1	9
+Madame Margot Summer	1600. Sk. no:36, Bayraklı	2717539	3845270	1	4
+Madran Anadolu Lisesi	400. Sk, Çine	2807422	3761580	10	4
+Yusuf Hoca Madencilik A.Ş	Saraylar Mahallesi Defne Sokak Marmara Adası / BALIKESİR	2762446	4064182	33	9
+Cafe Madre Bahçelievler	Adnan Kahveci Bulvarı 127, Bahçelievler	2885956	4099936	2	9
+Madamın Kahvesi çorlu	Kervancı Blue Town Sitesi, Anafartalar Cd. B. Blok No.12/A, Çorlu	2778163	4115114	2	9
+Madagascar Veterinary Clinic	Merkez Mahallesi Ayazma Caddesi No:21 Nef 11 Sitesi, Ayazma Cad. No:21, Kağıthane	2898119	4108243	33	9
+Ery Madencılık Usak	1. Ertürk Sokak 6/3, Uşak	2942837	3867262		9
+Madame Tadia Hotel	Safiyet Sk. No:55, Tepebaşı	3050941	3977807	4	9
+Avşar Maden Suyu	Şirinevler Mahallesi Avşar Deresi Caddesi No:1 İscehisar, Afyonkarahisar	3077922	3885281	33	9
+Ayyildiz Maden Ve Mermer	ORGANİZE SAN. BÖL., 3.CADDE, İscehisar	3077345	3886660		9
+Coffee de Madrid Alacaatlı	Şht. Eren Bülbül Cad. No: 2G, Çankaya	3267801	3986072	2	9
+Elmacı Madencilik A. Ş.	Erciyes Bulvarı 60, Melikgazi	3549585	3870568		9
+Coffee de Madrid Maidan	Maidan, 2118. Cd. No:4C D:183, Çankaya	3276506	3990974	2	9
+Coffee de Madrid Beşevler	34. Sk. 1/A, Çankaya	3282455	3993256	2	4
+Madinn Hotel & Spa	30. Sk. No: 33, Çankaya	3282067	3992762	4	4
+Madalyon Psikiyatri Merkezi	Kazım Özalp Sokak 26, Kadıköy	2907583	4096217		9
+MADO Kozyatağı İnönü	İnönü Cd. No:63, Kadıköy	2908866	4097955	2	9
+Mado Mars Kocaeli	D-100 Karayolu Caddesi 15/3M, İzmit	2997352	4078111	1	9
+Madu Taekwondo Okulu	52012. Cd. No:27090, Şehitkamil	3736252	3707993	24	4
+Tancan Madeni Yağ	3 Nolu Sokak Oto Sanayi Sitesi No: 28, Giresun	3842754	4090994	27	9
+NUR Gayrimenkul Madencilik	Aşağı Mumcu Caddesi Dilaver Otel Altı No:51/A, Yakutiye	4127096	3990949		9
+TMMOB Maden Muhendisleri Odasi	Ufuk Apt, 154. Sk. No:6 D:1, Bornova	2721515	3846387		9
+Kaltun Madencilik / Ihracat-İthalat	Aydın Muğla Karayolu 35 Km Yol Boyu Mah Merkez Sok 242/1, Çine	2803424	3763955		9
+Canel Munip Coker Madencilik	Demiryolu Cd. No:26, Bakırköy	2882979	4096207		9
+Mad Kozmetik Kuafor Malzemeleri	cabbar apt, Ertuğrul mah peştemalcı cad bayol pasajı giris karşısı, Süleymanpaşa	2751076	4097747	33	9
+Bozcaada Madamın Kahvesi Tünel	İlk Belediye Caddesi 3A, Beyoğlu	2897388	4102803	2	9
+Mady Dans Kursu Üsküdar	Sümerler iş merkezi, Libadiye Cd. no 1 Daire 2, Üsküdar	2907442	4100916		9
+Kral Akü Madeni Yağlar	Örnek Cd. No:109/A, Merkezefendi	2907948	3779428	33	9
+Yıltaş Madencilik Geri Dönüşüm	10622. Sk. No: 39, Karatay	3254984	3790702		4
+Madame Sezz Bayan Kuaförü	İsmet İnönü 1 Cd. No:26/13, Tepebaşı	3051660	3977777	33	9
+Madenci Gida Üretim Tesisleri	Girne BLV. Ceyhan Yol 7 Km, Yüreğir	3541354	3698212		9
+Mady Dans Kursu Tuzla	Yılmaz Sk. Köse İş Merkezi No:2 Kat 3, Tuzla	2930051	4084809		9
+MADO Ataşehir Mozaik Avm	Atatürk Mahallesi Meriç Caddesi Mozaik Çarşı İş Merkezi T-14, Ataşehir	2913557	4098993	33	9
+Ada Anaokulu / Madenler-EsenŞEhİR	Tayfun Sk. No:3, Ümraniye	2918171	4100888	10	9
+Coffee de Madrid Subayevleri Vega	Vega AVM, Hasköy Mah, Volkan Sk. No:1/64, Keçiören	3288398	3997487	2	9
+Uzun Mehmet Madenci Anıtı	Turan Kayalı Cd. No:118, Ereğli	3142354	4129517	32	9
+Madenli Ortaokulu Madenli arsuz	Madenli, Arsuz	3613834	3657665	10	9
+Madam Eva Güzellik Merkezi	Çarkanat Mer Sitesi, Nazım Hikmet Cd. Altı, Kayapınar	4014206	3793146	33	9
+Mesut Madencilik Organize Sanayi	Yenişehir	4004624	3806796		4
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606710	3983208	4	9
+Güzelbahçe Kaltun Madran Su Bayii	2725. Sokak 3, Güzelbahçe	2688571	3837540	1	9
+Ceylanlar Kuyumculuk Mücevherat Kıymetli Madenler	İnönü Blv. No:33/A, Kuşadası	2726091	3786142	33	9
+Kelemençe Gıda Tüketim Maddeleri Pazarlama	Gazi Osman Paşa Mah. OSB 4. Cadde No:6, Altıeylül	2785410	3958654		9
+Trakya 2000 Madeni Yağlar Filtre	Orta Mah. 761. Sok, sanayi sitesi No: 6T, Pınarhisar	2753533	4162131		9
+MADO İzmit Arasta Park Avm	Akasyalar Cd. No: 24, İzmit	2997668	4076675	2	9
+Soma Maden İş Halk Eğitim Merkezi	Mehtap Sk. No:2, Soma	2761020	3917961	10	9
+Akin Madeni Yaglar Mobil1 Lube Express	Nazim Hikmet Cd Pendik Sanayi Sitesi No:44	2923443	4088845		9
+BC Stone Dogaltas Madencilik Sanayi ve Ticaret AS	okluk sokak, Donatım Cd. 9/1, Yenişehir	2966049	4026210		9
+Manisa Madeni Yağ Filtre Yedek Parça Akü ve Özel Servis	5307. Sk. No:49/A, Yunusemre	2737822	3861455		4
+Mado	Kemalpaşa Mahallesi Pınar Cad, 7098/1. Sk. No:1, Bornova	2725864	3843459	33	9
+Mado	Rauf Orbay Caddesi 16, Bakırköy	2887536	4097441	2	9
+Mado	Adile Naşit Bulvarı 3A, Esenyurt	2868750	4102009	2	9
+Mado	Fatih Mah Kordonboyu Cad, Sahil Şeridi 37/A, Büyükçekmece	2858921	4101722	1	9
+Mado	Nazım Hikmet Bulvarı 84, Esenyurt	2864570	4101690	2	9
+Mado	Karanfil Sk. No:2, Bakırköy	2884529	4098856	2	9
+Mado	Paşa Cd NO:95/A, Bayrampaşa	2889669	4104792	1	9
+MADO	Veysel Karani Caddesi 4, Selçuklu	3252398	3794933	2	9
+Mado	Şht. Cem Bul Cd, Ürgüp	3491068	3863552	2	9
+Mado	Sabiha Gökçen International Airport, Havaalanı İç Yolu Cd, Pendik	2931615	4090847	2	9
+Mado	Bağdat Caddesi 32, Kadıköy	2913086	4092564	2	9
+Mado	5352. Cadde 1F, Etimesgut	3264312	3999012	2	9
+Madame	Çetin Emeç Blv. No:16, Çorlu	2781485	4115363	33	9
+Madamebeautykastamonu	Konak Sokak 6/d, Kastamonu	3378014	4138210		9
+Madame Coco	17 Burada Shopping Mall, Atatürk Cd. 207 A, Çanakkale	2641116	4012438	33	9
+Özberk Madencilik	İskele Mah, Datça	2767198	3673326	33	9
+Maden emlak	Nurettin Cankurtaran Cd. No:57, Akyurt	3307746	4012800		9
+Bergama Madencilik	Çalı Bahçeköyü 10 Parsel	2711114	3901864		9
+Diperlit Madencilik	Yayakent, Kınık	2731058	3907740	33	9
+Madenler Mahallesi	Yatağan	2816043	3733604	20	3
+Madam Stil	Terziler Cd. No:58_60, Bandırma	2797205	4035431	33	9
+Orfi Madencilik	Yalıntaş Cd. No:41, Mustafakemalpaşa	2839804	4003094		9
+Madame Amour	Söğütlüçeşme Cad. No:117, Kadıköy	2903248	4099179	33	9
+Madenoglu Gayrimenkul	Gülyüzü Sk. 36 A, Esenler	2887172	4105568		9
+Danış Madencilik	Sarıyer	2898334	4112059		3
+Coffee de Madrid	Aşkabat Cd. 2/A, Çankaya	3282554	3992449	2	9
+Madame Pilates	İnönü Mah. Rajiv Gandhi Cad, Batıkent Blv. No:109, Yenimahalle	3273332	3995386		9
+Madalyon Akademi	Remzi Oğuz Arık Mh, Atatürk Blv No : 229, Çankaya	3285902	3990362	10	9
+Madenler Cami	Üst Sk. No:10, Kartal	2922336	4092883	8	9
+Nasbeton Madencilik	Antakya Reyhanlı Caddesi 245	3617919	3624601	4	9
+Maden Müzesi	Zonguldak	3181470	4144732	21	3
+Madeş Ofis	Çalıkoğlu Sk. No:6, Bartın	3233839	4163054	20	9
+mado sur	sur kaymakamlığı yanı, Yenikapı Sk. 79/15	4024035	3791042	2	9
+Madenköyü Şelalesi		3987252	4077188		3
+Lara Sahil Mado	Lara Caddesi 331B, Muratpaşa	3078083	3685134	33	9
+Uzunlar Madeni Yağ	Kargıpınarı Mahallesi Diriliş Sokak Sanayi Sitesi 6D, Erdemli	3441171	3668049		9
+Omya Madencilik San. Ticaret A.Ş.	İzmir-Uşak Yol, Kemalpaşa	2735242	3846087		9
+Madam Hair Saloon	Kızılay Cd, Karesi	2788133	3964562	33	9
+Akçelik Madencilik Kantar		2685050	4103004		3
+Aykim Temizlik Maddeleri	Lütfi Aykaç Blv. No:7, Sultangazi	2888696	4109127		9
+Mina Kıymetli Madenler	Sahibata mahallesi Tevfikiye caddesi, Kunduracılar Sk. no: 2, Meram	3249952	3787043	33	9
+Hayri Ögelman Madencilik A.Ş.	Harmancık Bursa Yolu	2910430	3969814		9
+Yazılıkaya Mermer Madencilik	Eskişehir - Afyonkarahisar Karayolu 20. Km	3058932	3962162		9
+Coffee de Madrid Lodumlu	Lodumlu Rekreasyon Alanı, Kanuni Sultan Süleyman Blv, Çankaya	3270058	3987476	2	9
+Coffee de Madrid Saraçoğlu	95. Cd. No: 1/20, Çankaya	3284806	3991930	2	3
+Aylak Madam Meyhane	Kavaklıdere Mahallesi, Paris cad. 24/C Aşağı, Çankaya	3285454	3990820	1	9
+Coffee de Madrid Eryaman	Söğüt Cd. NO:8/D D:E, Etimesgut	3263950	3996784	2	9
+Coffee de Madrid Başiskele	Liman Cd. No: 38B, Başiskele	2991155	4071423	2	9
+Coffee de Madrid Kalaba	Cumhuriyet Cd. 12B, Keçiören	3287068	3997813	2	9
+Aryapı inşaat madencilik	Sema Sokak 10, Derince	2984633	4076024		9
+Armutcuk Madenci Ilkokulu	Ereğli	3151105	4134750	10	3
+mado yeni fabrika	Kahramanmaraş, Dulkadiroğlu	3700210	3751503	2	9
+Maden Tren İstasyonu	Maden	3966899	3840160	30	3
+MADO Muş Merkez	Atatürk Blv. No:175A, Muş	4150267	3874872	1	9

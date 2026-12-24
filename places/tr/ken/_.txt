@@ -1,0 +1,401 @@
+#3_53_80 3_58_81 3_52_76 3_79_82 3_52_77 3_53_77 3_53_76 3_52_80 3_57_80 3_77_74 3_51_80 3_53_79 3_56_82 3_53_78 3_76_81 3_75_81 3_59_81 3_52_79 3_52_81 3_55_76 3_72_73 3_53_81 3_55_77 3_53_83 3_65_79 3_53_82 3_56_73 3_55_73 3_54_77 3_57_73 3_70_78 3_67_72 3_59_72 3_59_73 3_54_76 3_61_73 3_54_74 3_58_80 3_58_72 3_58_73 3_69_73 3_63_73 3_85_82 3_55_80 3_60_72 3_60_73 3_74_82 3_58_82 3_81_77 3_54_82 3_60_79 3_78_77 3_73_74 3_74_76 3_68_76 3_56_80 3_73_81 3_77_75 3_67_79 3_59_78 3_64_72 3_65_72 3_56_75 3_64_73 3_61_79 3_62_73 3_65_73 3_69_83 3_67_73 3_68_73 3_68_72 3_57_82 3_79_80 3_72_74 3_60_81 3_55_82 3_81_82 3_73_82 3_70_77 3_69_81 3_54_75 3_81_74 3_54_73 3_67_82 3_58_75 3_80_75 3_56_76 3_72_82 3_74_73 3_80_73 3_73_75 3_54_79 3_54_80 3_54_81 3_54_78 3_71_81 3_57_81 3_55_74 3_69_75 3_55_75 3_61_77 3_61_75 3_56_74 3_64_75 3_55_78 3_82_77 3_57_76 3_74_74 3_57_77 3_55_79 3_56_77 3_57_78 3_70_74 3_79_81 3_82_82 3_83_75 3_56_79 3_57_79 3_65_80 3_57_75 3_71_77 3_78_79 3_62_81 3_55_81 3_63_81 3_57_74 3_65_75 3_73_79 3_82_76 3_59_80 3_69_79 3_65_77 3_87_75 3_86_76 3_55_83 3_54_83 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_62_76 3_64_82 3_62_75 3_63_75 3_62_74 3_62_82 3_63_74 3_59_75 3_58_76 3_59_77 3_58_77 3_60_76 3_72_72 3_59_76 3_58_79 3_60_78 3_59_79 3_61_76 3_62_77 3_63_77 3_63_76 3_64_76 3_60_80 3_64_79 3_61_78 3_60_77 3_65_76 3_68_82 3_66_74 3_68_75 3_69_74 3_67_75 3_66_75 3_67_76 3_69_77 3_70_73 3_74_79 3_69_76 3_71_74 3_71_73 3_68_78 3_66_78 3_67_78 3_68_79 3_70_79 3_71_79 3_66_79 3_86_77 3_75_74 3_59_82 3_61_81 3_62_80 3_64_80 3_63_80 3_64_81 3_68_80 3_66_80 3_67_81 3_70_81 3_61_82 3_63_82 3_65_82 3_68_83 3_64_83 3_65_81 3_70_80 3_71_72 3_73_72 3_71_80 3_72_75 3_72_77 3_72_78 3_73_80 3_71_83 3_72_83 3_73_78 3_73_76 3_74_81 3_78_76 3_76_73 3_75_77 3_76_77 3_76_76 3_76_75 3_77_73 3_80_74 3_78_75 3_82_74 3_81_75 3_79_76 3_80_76 3_82_75 3_86_78 3_65_83 3_70_84 3_70_83 3_71_82 3_80_77 3_77_81 3_78_81 3_78_80 3_79_79 3_80_80 3_75_82 3_80_81 3_81_81 3_75_80 3_83_74 3_83_76 3_83_77 3_82_79 3_83_79 3_85_79 3_86_79 3_88_79 3_87_80 3_86_81 3_83_82 3_84_82 3_88_76 3_87_81
+Kent Hotel	Atatürk Blv. No:11, Didim	2727530	3735728	4	9
+Kent Kutuphanesi	454, Atatürk Cd, Konak	2714746	3843800	26	9
+Kenar Kitabevi	1437. Sk. No:5, Konak	2714418	3843499	33	4
+Erçağ Kent	Yenimahalle Mah, İstanbul Caddesi No:750, Büyükçekmece	2847062	4102359	4	9
+Kent Hamamı	Karagül Sk. No:8, Odunpazarı	3051594	3977313	33	9
+Kentpark AVM	Eskişehir Yolu 7. Km, Kentpark AVM No:82 No:164 Kat:1, Çankaya	3277629	3991017	19	9
+Kent Paten	631. Sk. No: 5 D:1, Çankaya	3283827	3985144		4
+Çanakkale Kent Konseyi	Tıflı Sokak 9, Çanakkale	2640235	4014774	24	9
+Kentvet Veteriner Poliklinigi	Mustafa Kemal Bulv. Migros Cafe Yanı, Fethiye	2912614	3662399	33	9
+Kent Düğün Salonu	Dernek Cd. No:4 D:3, Kağıthane	2899593	4107940		9
+Kent Onkoloji Merkezi	8229/1. Sokak 56, Çiğli	2705146	3848952	5	9
+Kent cafe fırın	15018 sokak, Edremit	2701143	3959019	33	9
+Aydın Kent Suit	1916. Sokak 32, Efeler	2783975	3785191	4	9
+Ken Sushi & More	Kazım Özalp Sokak, Kadikoy	2907294	4095955	1	9
+Süleymanpaşa Kent Konseyi	Tavanlı Sk. No:12, Süleymanpaşa	2752284	4097995		9
+Kent Hotel Istanbul	Mimar kemallettin mahallesi, Ordu Cd. No:29, Fatih	2896073	4100927	4	9
+Kenan Usta Ocakbaşı	Kurabiye Sk. No:18, Beyoğlu	2898227	4103646	1	9
+MediaMarkt Kentpark AVM	Kentpark AVM No:164, Çankaya	3277653	3990919	33	9
+Yalova Kent Konseyi	Gazi Paşa Caddesi 27, Yalova	2926742	4065775		9
+Yalova Kent Müzesi	Taksım Doner, Cumhuriyet Caddesi 6, Yalova	2926958	4065831	21	9
+Dönerci Kenan Usta	Hatboyu Cd. No: 38/A, Tuzla	2930348	4084175	1	9
+Güzide Kent Meydanı	Ş, Şht. Numan Dede Cd, Gebze	2942995	4079845	2	9
+Kent Koop İlkokulu	Şht. Hüseyin Bahadır Sk. No:8, Yenimahalle	3272458	3996531	10	9
+Samsun Kent Müzesi	Atatürk Bl. No:22, İlkadım	3634012	4128641	21	9
+Hotel Kent Ani	Bakırcılar Caddesi Hapan Mevkii No.60, Kars	4309737	4060757	4	9
+Acıbadem İzmir Kent Hastanesi	8229/1. Sk. No:56, Çiğli	2705211	3848990	5	4
+Selçuk Efes Kent Belleği	Namık Kemal Caddesi 13, Selçuk	2737114	3795085	21	9
+Marmara Kavakli Kent Sitesi	Mustafa Kemal Cd. Marmara Kavaklıkent Sitesi Hasdenk Apartmanı D:4, Beylikdüzü	2865515	4097572		9
+Usta Dönerci - Kent Plaza	Ziya Ülhak Cd, Selçuklu	3249453	3790550	3	9
+Istas Kentas Secondary School	Özkent Sk, İnegöl	2949334	4008654	10	9
+Kenan Corba Ve Izgara Salonu	Atatürk Cd. No:93, İznik	2971970	4042915	1	9
+Kenan Çabuk Be Handsome	Çolak İsmail Sk. No:17, Kadıköy	2908152	4096294	33	9
+Dental Clinic Clinics Kent	İlkyerleşim Mah. Başkent Bulvarı, Batıkent Blv. Labirent İş Merkezi, Yenimahalle	3272625	3996915	5	9
+Kent Düğün Salonu Trabzon	Seragölü Cd.,Demirtaş Mahallesi, 61170, Akçaabat	3960198	4097099		9
+Sutcu Kenan Kahvalti Salonu	Cumhuriyet Cd, İpekyolu	4339511	3850143	1	9
+Michelin - Kenan Arslan Otomotiv Euromaster	Ilıca Mahallesi, Mithatpaşa Cad, İzmir	2701953	3839367	28	9
+MediaMarkt Bursa Kent Meydanı AVM	64 Kıbrıs Şehitleri Caddesi, Osmangazi	2906072	4019659	33	9
+İstanbul Kent Üniversitesi Diş Hastanesi	Sıraselviler Cd. No:71, Beyoğlu	2898406	4103343	6	9
+Tavuk Dünyası Konya Kentplaza Avm	Bedir Mahallesi Ziya Ülhak Caddesi No:2, Konya	3249480	3790580	1	9
+Konya Kentplaza Alisveris ve Yasam Merkezi	Ataseven Cd. No:2, Selçuklu	3249465	3790569	19	9
+Decathlon Konya Kent Plaza AVM	Ataseven Cd. No:2 Kat:1, Selçuklu	3249457	3790489	33	9
+Sakıp Sabancı Mardin Kent Müzesi	Hükümet Cd. No:10, Artuklu	4074620	3731469	21	9
+Ağva Kendine Has Cafe, Kahvaltı, Restaurant	Mahallesi, Yakuplu Cd. No:176, 34990, Şile	2984156	4113119	2	9
+Seben ET Mangal Kendin Pişir Kendin Ye	Ekşioğlu Mahallesi 15 Sk, Yenişile Yolu Cad No:2, Çekmeköy	2923748	4102694	1	9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Kentmersan	Muammer Taşkoy Cd. no:68, Beyşehir	3174048	3767664	33	9
+Kent Hotel	417. Sk. No:4, Konyaaltı	3063759	3686408	4	4
+Kent lokantasi	Gaziemir	2716805	3829736	1	4
+Kent Lokantası	Aksaray	3402964	3836883	1	4
+Sucukcu Kenan	Şimşekler Rezidans A Blok No:66 Ad-14, Yenişehir	3454590	3678239	3	9
+Kent Pastanesi	İstiklal Cd. No:47/A, Aliağa	2697130	3879998	33	9
+Kent kafe	üç eylül teyare parkı kent cafe, Ödemiş	2797334	3822856	2	9
+Kent Spor	Fomara iş mer, Fevzi Çakmak Cd. no:73, Osmangazi	2905961	4019496	24	9
+Kenaz Cafe	Aktaş Sk. No: 12C D:C, Nilüfer	2896861	4022406	2	9
+Balıkçı Kenan	Esenyurt	2864502	4101354	1	4
+Kanatçı Kenan	Hürriyet Cd. 10/B, Küçükçekmece	2879919	4104831	1	9
+Kendal Elektrik	Büyük Hendek Caddesi 28, Beyoğlu	2897282	4102676	33	9
+Kendisibir Mekan	Selimiye Kışla Cd. 14/A, Üsküdar	2901828	4101135	2	9
+Kennedy Lodge	Boğaziçi Üniversitesi Güney Kampüsü, Sarıyer	2905423	4108372	1	9
+Kaburgacı Kenan	Adliye Son Tranvay Durağı Önü, Şehitkamil	3734994	3708537	1	9
+Kenan Güney	1024. Sk. No:1 D:A, Çankaya	3283970	3987453	33	4
+Kenan Karcı	Karacakaya Cd. No:111, Altındağ	3290218	3995744	33	9
+Kent Restaurant	Rüstem Paşa Mh. no:10, Yalova	2927018	4065766	1	9
+Kent Coiffure	Küçükbakkalköy Yolu Cd. No:54, Ataşehir	2911271	4097583	33	9
+Kent Çarşı	Ardıç Sk. No:6, Ataşehir	2910425	4099721	19	9
+Kent Parkı	Eski Yyü Araştırma Hastahanesi, İpekyolu	4337846	3850053	20	9
+Etçi Kenan	Çavuşbaşı Cd. No:90, Çekmeköy	2917735	4104740	1	9
+Topaz Kennels	Beykoz Cd. no: 21/2	2925814	4112729	33	9
+Kent Elektrik	ÖĞRETMENEVLERİ Ş.EJDER ÖZARIK Sokak No:10/D, Şahİnbey	3734618	3705818		9
+Central Kentpark	Eyüp Sultan Cd, Elbistan	3721755	3819535	19	9
+Tatlıcı Keno	14011 Nolu Sok No:71/A, Şahinbey	3736101	3705160	33	9
+Çeşme Kent Belleği	Cumhuriyet Meydanı no:13, Çeşme	2630261	3832415	21	9
+Edirne Kent Müzesi	Hacı Hasan Sk. No:11, Edirne	2655791	4167903	21	9
+Edirne Kent Ormanı	Kent Orman, Edirne	2654322	4166193		9
+Kent Studyo Hotel	321 Sok No:6, Marmaris	2823219	3680178	4	9
+Kepez Kent Tiyatrosu	Sakarya Bulvarı Erdem Bayazıt Kültür Merkezi Kepez/Antalya	3069998	3691886		9
+Kepez Kent Meydanı	Kepez	3070420	3692567	20	4
+Efsane Kenan Kuaför	Şht. Binbaşı Cengiz Toytunç Cd. No:109, 07040, Muratpaşa	3069848	3688756		9
+Mersin Kent Hotel	Eski otogar karsisi, Akdeniz	3463980	3680954	4	9
+Kent Fırın Cafe	8. Cd. no:4/14, Menemen	2703535	3853850	2	4
+Deniz Kent Restaurant	2043. Sk. No:9, Karşıyaka	2707663	3846748	1	4
+Çavdar Kent Meydani	Çavdar Köyü, Söke	2764030	3759702	20	9
+Kent Cafe&Park	Adnan Menderes Blv. No:69, Çine	2805103	3761993	2	9
+Kent Meydanı Mado	Kent Meydani, Kıbrıs Şehitleri Caddesi 64, Osmangazi	2905979	4019653	33	9
+Kent Bursa Gazetesi	Şht. Er Ali Kızılkaya Sokak 3, Osmangazi	2898174	4023379		9
+Beyaz Kent Sitesi	İznik - Yenişehir Yolu No:60	2970363	4040755		9
+Modern Kent Sitesi	531 Sok, Babaeski	2707312	4144011	4	9
+Çerkezköy Kent Park	Hükümet Cd. No:10, Çerkezköy	2800196	4128086	20	9
+Kent Arabuluculuk Merkezi	Vatan Cd. Avrasya İş Merkezi No:4 K:5 D:15, Kağıthane	2898024	4107161		9
+Bucak Kent Meydanı	Bucak	3059400	3745604	20	4
+Kremna Antik Kenti	Bucak Çamlık Kremna	3068244	3749498	32	9
+Denizli Kent Müzesi	Denizli Kent Müzesi, Merkezefendi	2908515	3778004	21	9
+Karaman Kent Otel	Kemal Kaynaş Cd. No:31, Karaman	3321948	3718470	4	9
+Etimesgut Kent Konseyi	Ahimesut Bulvarı No:87, Etimesgut	3263119	3993903		9
+Cukurova Kent Konseyi	Türkmenbaşı Bul Çukurova Belediyesi Başkanlık Binası Yanı	3527266	3703970	24	9
+Fenerium Ankara Kentpark	Mustafa Kemal Mahallesi 164, Dumlupınar Blv. 7. Km, Çankaya	3277644	3991034	33	9
+Tchibo Kentpark AVM	Mustafa Kemal Mah. Dumlupınar Bulvarı, Kentpark AVM Blok No:164/1, Çankaya	3277657	3990944	2	9
+Bursa Kent İskender	İzmit	2992533	4076311	1	4
+Tekno kent koleji	akyar köyü, Osmaniye	3619588	3705597	10	9
+Osmaniye Kent Müzesi	Dr. Ahmet Alkan Cd. No:6, Osmaniye	3624694	3707358	21	9
+KentPark Premium Otel	21025. Sk. 4/A, Dulkadiroğlu	3693066	3756983	4	4
+Kentpark Exclusive Hotel	21007. Sk. No: 21/01, Dulkadiroğlu	3692706	3757021	4	4
+Bartın Kent Müzesi	Hükümet Cd. No: 14, Bartın	3233734	4163322	21	9
+Perre Antik Kenti	Pirin, Adıyaman	3827687	3776815	21	9
+Urfa Kent Muzesi	Kule Cad Eyyübiye	3879761	3715159	21	9
+Erzincan Kent Otel	Atatürk Mah Fevzipaşa Caddesi, 357. Sk. NO:1, Erzincan	3949421	3974676	4	9
+Giresun Kent Hastanesi	Orhan Yılmaz Caddesi 79, Giresun	3838419	4091344	5	9
+Sevim and Necdet Kent Library	Agios Yaninis Kilisesi, Ayvalık	2665950	3933604	26	9
+Robert's Coffee Kent Meydanı	Altınkum Mahallesi Akdeniz Bulvarı Kent Meydanı No:170 D:-2, Konyaaltı	3063844	3686232	2	9
+Anemon Kent Çiğli Otel	8001/2. Sk. No: 2, Çiğli	2706561	3849139	4	4
+Bodrum Belediyesi Kent Muzesi	1017. Sk, Bodrum	2743423	3703362	21	4
+Kent Eğitim Kurs Manisa	75.yıl mahallesi Bahri sarıtepe caddesi.9 Yunusemre, Bankalar caddesi	2738262	3862188	10	9
+Smyrna Agora Antik Kenti	Tarık Sarı Sokak 29, Konak	2713837	3841821	32	9
+Sbarro - Kent Meydanı Avm	Kıbrıs Şehitleri Cd. No:64, Osmangazi	2906015	4019696	1	9
+Kuyumcu Kent Wedding Palace	Bim Yenibosna, Bahçecik Sokak 1, Bahçelievler	2883574	4099233		9
+Kent Egitim Koleji Bakirkoy	Yeniyol Sk No:1, Bakırköy	2886526	4099520	10	9
+Bas-Kent Emlak Hizmetleri A.S	NO, Atatürk Blv. No:48, Çorlu	2780063	4115638		9
+Kenan Kuafor ve Güzellik Salonu	Rüştü Efendi Sk. No:5 D:1, Fatih	2894346	4102286	33	9
+Kent Ozel Ogretim Kursu	Kadı İzzettin Sk. No:4, Meram	3248705	3786906		9
+Anemon Kent Uşak Otel	Polis Sk. No:16/1, Uşak	2940705	3867587	4	9
+Usak Kent Apart Hotel	Mehmet Topaç Blv. No:1, Uşak	2939265	3867445	4	9
+Eskişehir Kent Belleği Müzesi	Çürükoğlu Sokak 28, Odunpazarı	3052184	3976500	21	9
+Kenan Cetinel Primary School	77223. Sk. N.1, Çukurova	3527409	3704530	10	4
+Zeki Usta Kebap Kenanevren	Esencan Sitesi Altı, Şehitler Bulvarı 12 R, Çukurova	3530871	3703319	1	9
+Kent Park Güzellik Salonu	Hacı Hasan Caddesi 10, Kırşehir	3415625	3915001	33	9
+Beypazarı Kent Tarihi Müzesi	Cumhuriyet Cd. no:79, Beypazarı	3192085	4017038	21	9
+Düzce KENT SÜRÜCÜ KURSU	Park Sokak 41, Düzce	3115682	4083971	10	9
+Şehit Erkan Kendirci İlkokulu	Kastamonu	3380753	4140666	10	4
+Gezegen X Kent Mobilyaları	1. Organize Sanayi Bölgesi 83105 Nolu Cadde No:7, Gaziantep	3729097	3714277	33	9
+Köksal Kent Metron Evleri	Veysel Akgün Caddesi 35, Altınordu	3792265	4097239	4	9
+Kenan Yavuz Etnografya Müzesi	Kenan Yavuz Etnografya Müzesi, Bayburt	4022890	4023827	21	9
+Diş Hekimi Huseyin Kenan Ozkan	Derya Cd. No:1 D:6, Muratpaşa	3069006	3689854	6	9
+Yemyesil Et Mangal Kendin Pisu	Yıldırım Kemal Cd. No:9, Narlıdere	2699601	3839957	1	9
+Kent Pide Pizza Kebap Salonu	Fransız Tatil Köyü Sk. No:2, Kuşadası	2725102	3782871	1	9
+Ahmet Piriştina Kent Arşivi ve Müzesi	İsmet Kaptan Mahallesi Şair Eşref Bulvarı No: 1/A Çankaya, Konak	2713811	3842488	26	9
+Kfc Kent Meydani Avm Bursa	Uluyol Caddesi 64, Osmangazi	2906079	4019650	1	9
+Özel Kenan Dursun Dil Merkezi	Doğan Demircioğlu Cd. No:75/1, Pamukkale	2909309	3774660	10	9
+Kent Bay Bayan Kuaför Salonu	Selçuk Bey Cd. No:22, Yıldırım	2911323	4018003	33	9
+Oz Butik Otel Antik Kent Myrleia	İğneci Sk. No:6, Mudanya	2888221	4037612	4	9
+Motrio Servisi Kenan Auto Service Gebze	Ragıp Demirkol Blv. no:80/A, Çayırova	2940475	4082335	33	9
+Rahmi Demir Kent Ormanı Seyir Terası	Şahintepe Sk. No:12, Çekmeköy	2918277	4103952	20	9
+Yeni Nesil Adiyaman Cigkofte Kenan Usta	Atatürk Cd, Adıyaman	3827725	3776162	1	9
+Ozel Dental Kent Agiz ve Dis Sagligi Poliklinigi	4. Cd. no:29, Menemen	2704483	3855076	6	4
+Tatlıcı Kenan Kahvaltı salonu - Restaurant - Kafe - pastane	Baklacı Sokak No:377, Alaşehir	2852930	3837342	1	9
+Kent Kulak Burun Boğaz Ve Estetik Cerrahi Merkezi	Turgut Reis Cd. No:25, Çankaya	3283855	3993213	6	9
+Yusuf Kenan Akkale Agiz ve Dis Sagligi Poliklinigi	Güventepe Cd. No:58, Yenimahalle	3280051	3997666	6	9
+ŞEhİT YÜZbaŞI Yusuf Kenan Meslekİ Ve TeknİK Anadolu LİSesİ	Namık Kemal Cd. No: 48, Sancaktepe	2920093	4100480	10	9
+Kentpark	Sandıklı	3027348	3846115	20	4
+KENZAWOOD	Yıldırım Cd. No : 23/2, İnegöl	2952211	4008271	33	9
+Saklımavi Kent	Palamut Köyü Yolu, Antalya	2939931	3647181	1	9
+Kenan Market	Piri Reis Cd. No:162, Erdek	2777311	4041517	33	9
+Kenan Kuyumculuk	Mithatpaşa Cd. 956/D, Konak	2709099	3839894	33	9
+Kent Kirtasiye	İnönü Bulv./mustafa Vapurlu Sok. 25/B, Kuşadası	2726126	3785625	33	9
+Kent Kasabi	Başkonuş Cd No:14, Onikişubat	3687853	3758652	33	9
+Güvent Kent	2321. Sk, Efeler	2781333	3785386		4
+Kent Kafe	Hüdavendigar Kent Parkı, Osmangazi	2900232	4020115	2	9
+Börekçi Kenan	Peştemalcı Cd, Süleymanpaşa	2750911	4097532	33	9
+Kent Otomotiv	Turgut Özel Mh E5 Yanyolu, 68 Sok. KENT FORD No:40, Esenyurt	2869235	4100034	33	9
+Balıkçı Kenan	Buse Sk, Beylikdüzü	2863567	4100433	1	9
+Kenan Metal A.Ş.	İOSB Mh. Atatürk Blv Mahmut Torun İş Merkezi No: 54 Kat: 1, Başakşehir	2881113	4107202		9
+Ciğerci By Kenan	Tanrıverdi Sokak 6, Üsküdar	2905244	4105114	1	9
+Kentpar Otomotiv	Büyükkayacık, 103. Cad No 13, 42160 4, Selçuklu	3260125	3796555	33	9
+Kent Dans	1936. Sk. No:8, Çankaya	3270887	3989235		4
+Kendirli Auto	Sanayi Bulvarı Yeni Galericiler SİTESİ NO23/10, Niğde	3471870	3797964	33	9
+Kent Kuaför	Kutsal Sk, Sincan	3258101	3996287	33	9
+Kent Kuaför	Kamelya Çarşı, Meriç Caddesi 18, Ataşehir	2912949	4099005	33	9
+Ortaşekerli Kentpark	1. Cadde, Yozgat	3482460	3983183	1	9
+Showdogs Kennel	Kamışlı Mahallesi 12. Sokak No : 99, Erenler	3039590	4057553	33	9
+Kent Pizza	Kentkoop Mh 1865 Sokak Anıt İş Merkezi, D:24/A, Yenimahalle	3271411	3996706	1	9
+Camcıoglu Kent	Atatürk Çiftliği, Erzin	3609587	3689503	4	9
+Memur Kent	Çınarlık Mah, Ünye	3728122	4113091		9
+Gazi Kent	27046 Nolu Sokak 8/b, Şehitkamil	3743214	3708898		9
+Kent Muzesi	Mehmet Buyruk Caddesi Valikonağı, Battalgazi	3832795	3834742	2	9
+Kent Muzesi	Mehmet Buyruk Caddesi Valikonağı, Battalgazi	3832268	3834283	2	9
+Rüya Kent Sitesi	Nazım Hikmet Cad, Foça	2683734	3873372		9
+Myra Antik Kent	Myra Örenyeri, Demre	2998584	3625748	21	9
+Akdeniz Kent Parkı	Dumlupınar BLV, Konyaaltı	3065612	3687819	20	9
+Kent Plus Sitesi	Zafer Mah, Lüleburgaz	2736027	4139071		9
+Mersin Kent Konseyi	1225. Sk. No:5, Yenişehir	3461283	3678320		4
+Mersin Kent Konseyi	İsmet İnönü Bulvarı 82, Akdeniz	3463403	3679950		9
+Huzur Kent Sitesi	Bayraklı Huzurkent Kooperatifi, Kuşadası	2726243	3784528	32	9
+Dönerci Kenan Opsar	Eski İzmir Cd. No:448, Karabağlar	2711276	3838036	3	9
+Havran Kent Müzesi	Havran	2709814	3955715	21	4
+Sodra Kent Siteleri	İsmet, Milas	2777286	3729692	4	9
+Turgutlu Kent Beton	Selvili Sokak 19, Turgutlu	2767185	3848465		9
+Turgutlu Kent Müzesi	Sevinç Meydanı No:1, Turgutlu	2771020	3850197	21	9
+Tatlıcı Kenan Cadde	İstiklal Cad No:90/A, Sarıgöl	2868892	3824078	33	9
+Bursa Kent Hali	Hal İçi Yolu, Nilüfer	2886033	4026525	17	9
+Bakırköy kent lokantası	Beyaz Zambak Sk. No:13, Bakırköy	2887658	4097804	1	9
+Saygın Kent Çarşı	Nilüfer	2890333	4022301		4
+Bursa Kent Müzesi	Atatürk Caddesi 8, Osmangazi	2906642	4018239	21	9
+Aytı Kent Sitesi	Cumhuriyet Mah, Nilüfer	2897078	4022201	4	9
+Nilüfer Kent Konseyi	Fatih Sultan Mehmet Blv. No:12, Nilüfer	2897679	4021448		9
+Kenan Beyazkılınç Kuaför	Suadiye Mahallesi Kazım Özalp Sokak, Şaşkınbakkal No:48, Kadıköy	2907396	4096039	33	9
+Ataturk Kent Enstitusu	Kantarcı Sokak 14, Çorlu	2779905	4116121		9
+Sultangazi Kent Ormanı	Gazi Mah, Istanbul	2889908	4111579	20	9
+Sultangazi Kent Ormanı	Gazi Mah, Istanbul	2891121	4110917	20	9
+Sarıgöl Kent Konutları	Dere Yolu Sk. No:29, Gaziosmanpaşa	2891921	4105958	32	9
+Oguzhan Kent Ormani	bucak	3056617	3749399	1	4
+Kenan Yaman Gayrimenkul	Fetih Cd. No:302 D:B, Karatay	3252040	3785706		9
+Dent Center Kentplaza	Ataseven Cd. No:2 D:304, Selçuklu	3249453	3790487	6	9
+Odunpazarı Kent Konseyi	Gürman Sokak 16, Odunpazarı	3052165	3977245		9
+Polatlı Kent Otel	Hacı Bayram Veli Blv. No:2, Polatlı	3214545	3957618	4	9
+Afyon Kent Ormanı	Afyonkarahisar	3051825	3876469		4
+Kent Klinik - Ümitköy	Mutlukent Mah. Doğan Taşdelen Bulvarı No: 31 Çankaya	3270964	3990260	6	9
+Adana Kent Konseyi	Atatürk Cad, Seyhan	3532511	3699353		9
+Kent Sanat Galeri	701. Sk. No:20 / B, Çankaya	3285923	3987017	21	4
+Kent Coiffure Darıca	Serin Sokak 13, Darıca	2938406	4076060	33	9
+Avppark KENT Ekipmanlari	1. Cadde 13, Kahramankazan	3261286	4003486		9
+Kafkas Kent Sitesi	"Keçiören, Bağlum Cad, Bağlum"	3285163	4004077		9
+Kent Optik Gözlükçü	Yenikent Mah. Gazi Mustafa Kemal Cad. No:46H, Derince	2981289	4077697	33	9
+Karabük Kent Meydanı	No:, Yunus Emre Cd No:11, Karabük	3261895	4119611		9
+Karabük Kent Ormanı	Şirinevler Mah. Ulunay Cad, Karabük	3261828	4121376	20	9
+Osmancık Kent Park	Osmancık Kent Park	3480389	4097044	20	9
+Zonguldak Kent Ormanı	Elvan/pazarcık, Zonguldak	3178330	4145000		9
+Bafra kent meydanı	Emir, Bafra	3590760	4156012		9
+Yaşam Kent Sitesi	"Yasam Kent Sıtesı B Blok, Battalgazi Caddesi 8", Bingöl	4050612	3886678		9
+Yesilyurt Kent Konseyi	3. Cd. 11. Sk. No:3, Yeşilyurt	3826845	3833856		4
+Kendirli Oto Servis	Evren sanayi sitesi 4 cadde 34 Sokak No.5 Batıkent, 63000, Eyyübiye	3873985	3714578		9
+Diyarbakır Kent Müzesi	Binici Sk, Sur	4023372	3790837	21	9
+Mar ka Kent	9109 Sok, Kızıltepe	4061967	3722892		9
+Espiye Kent Ormani	Gülburnu Köyü Kent, Espiye	3864167	4094806	20	9
+Kent Pide Lahmacun	Orhan Yılmaz Cd. No : 84 /B, Giresun	3838393	4091376	1	9
+Midyat Kent Otel	Atatürk Bulvarı no 26, Midyat	4137299	3741782	4	9
+Erkek Kuaforu Kenan Gonen	3750. Sokak 11, Kepez	3064141	3690725	33	9
+Aksu Kent Künefe Katmer	3003. Sokak No:13/B, Aksu	3084951	3694823	33	9
+Kent Koleji Alsancak Anaokulu	1388. Sk. No:9, Konak	2714174	3843304	10	4
+Tatlıcı Kenan Düğün Salonları	Alaşehir Kula Yolu	2852922	3837350		9
+OSMANGAZI KENT MEYDANI AVM	SANTRAL GARAJI MAH. ESKİ SANTRAL GARAJI BURSA OSMANGAZİ	2906010	4019590	13	9
+Katsuninkan Istanbul - Kendo Dojo	Caferağa Mh Istanbul Kadikoy Lisesi	2902168	4098323		9
+Kent Veteriner Tıp Merkezi	Fatih Sultan Mehmet Blv no:4/5 AB, Eyüpsultan	2894844	4108800	33	9
+Erkek Kuaförü Volkan ve Kenan	Fulya Sk. Cevahir Alış Veriş Merkezi, Şişli	2899404	4106342	33	9
+Antalya Kurşunlu Kent Mezarliği	Kurşunlu Mezarlığı, Antalya	3083607	3702716		9
+Öz Ceran otomotiv kenan	Sülüklü Sokak 9A, Selçuklu	3251498	3790606		9
+Uşak Belediyesi Kent Müzesi	Fabrikalar Caddesi 13, Uşak	2940872	3867730	21	9
+Livakent Park ve Kent Ekipmanlari	Çakırlı Cd. No:13, Selçuklu	3250272	3790133	20	9
+Kenan Yalcin High School	Kenan Yalçın Anadolu Lisesi,Uluönder Mah. No:3 Tepebaşı26190, Nezih	3049074	3978731	10	9
+Kentplus Centrium Park&Tower	Başıbüyük Yolu Cd No:6, Maltepe	2912588	4096775	32	9
+Kenan Bey Riding Club	Sekmen Cad, Kalender Sk, Sancaktepe	2923086	4097796	24	9
+Dokurcun Dere kenarı Restaurant	Mevkii Köy Yolu No:42, Mudurnu	3089131	4057637	1	9
+Ozan-Kent Hazir Beton	Sakarya Caddesi 32, Arifiye	3041262	4073614	4	9
+Akdeniz Park Bahçe ve Kent Mobilyaları	Karayolu Üstü Alaçam 125/B, Alanya	3210424	3647882	33	9
+Balçova Belediyesi Kent Belleği Merkezi	Gonca Sk. No:2, Balçova	2703906	3838902	21	9
+Bornova Kent Mezarlığı / Eski Mezarlık	İstanbul Caddesi 84, Bornova	2724546	3848259		9
+Kemalpaşa İzmir Kent Gayrimenkul ve Yatırım	Kirazlı Cd. No:3/1, Kemalpaşa	2740582	3843410		9
+Bursa Kent Konseyi Engelliler Meclisi	Ulubatlı Hasan Bulvarı Merinos Atatürk Kongre Kültür Merkezi F-G Blok, Osmangazi	2905036	4020030		9
+Lc Waikiki Bursa Kentmeydanı Avm	Kent Meydanı Tavuk Dünyası, Kıbrıs Şehitleri Caddesi 64, Osmangazi	2906048	4019653	33	9
+Yalı Kent Tatil Köyü Selimpaşa	Selimpaşa Merkez Mah. Altınkök Cad, Silivri	2834833	4105985	4	9
+Denizli Büyükşehir Belediyesi Kent Konseyi	Çaybaşı Caddesi 114, Merkezefendi	2908334	3776952		9
+Özel Kenan Doğan Anaokulu MEB	Yaka Sk. No:2, Meram	3243893	3787825	10	9
+Kütahya Belediyesi Kent Tarihi Müzesi	Germiyan Cd. No:76, Kütahya	2997893	3942171	21	9
+Kocatepe Kahve Evi Kentpark Avm	Bilim Kültür Ve Sanat Parkı, Tepebaşı	3047203	3976233	2	9
+ANAVARZA ANTİK KENTİ (Adana- Kozan)	anavarza köyü, Kozan	3562259	3697623	21	9
+BERA Kent Parkı ve Spor Tesisleri	Şirinevler Mah. Vakıf Köyü Yolu Cad. Yıldırım, Bursa	2916277	4020530	24	9
+Gebze Kirazpınar Konutları-Kent Konut	Kirazpınar Mahallesi Yenibağdat Caddesi 5793.Ada 736/740/738, Gebze	2946629	4081611	4	9
+Dönerci Kenan Usta Kebap Salonu	Aşkın Sk. No:8, Çekmeköy	2919613	4101340	1	9
+Pompeiopolis Antik Kenti Sergi Salonu	Sanayi Karşısı Küme Evleri, Taşköprü	3421655	4152087	21	9
+Esiroglu Kenan Oltan Anadolu Lisesi	Esiroğlu Mah. Kenan Oltan Cad. No: 246, Maçka	3969368	4087864	10	9
+Dogubeyazıt Ahmedi Hani Kent Muzesi	İshakpaşa saray yolu, Doğubayazıt	4412971	3952013	21	9
+Altın Makas Kenan Pekcan Erkek Kuaförü	Hürriyet Mahallesi, Mahmutbey Cd. 57/A, Bahçelievler	2884268	4099673	33	9
+Kenan YAVUZ konagı Bespınar Koyu Bayburt	Beşpınar Köyü, Aydıntepe	3985500	4003058	4	9
+Tekkeköy Lütfiye-Dr. Kenan Yılmaz İlk/Ortaokulu	Çay Mah. Şeyh Zeyneddin Cad, İlkadım	3632921	4129681	10	9
+KentWifi	İnönü Cd. No:15 D:301, Karapınar	3354806	3771570		9
+KentinMelekleri	Veysel Karani Caddesi 93, Çayırova	2941398	4082576	10	9
+KentinMelekleri	Veysel Karani Caddesi 93, Çayırova	2941882	4082769	10	9
+Kentkuaforaltintepe	Bağdat Cad. No:78, Maltepe	2910329	4095063	33	9
+Kent Hotel	Mithatpaşa Caddesi 4, Çankaya	3285578	3992577	4	9
+Kenan Market	İslamlar Köyü Yolu, Kaş	2942745	3631523	17	9
+Kent Lokantası	2707. Sk. No:1 D:A, Tarsus	3489251	3691796	1	3
+Villa Kent	Cumhuriyet Cad, Güngören	2886401	4102066	4	9
+Kentaş GROUP	Gökdere Caddesi 19, Bornova	2723678	3838748	33	9
+Şarap Kenti	1690. Sokak 89B, Karşıyaka	2712009	3845877	33	9
+Kent Pastanesi	225. Sk. No:4, Çine	2806093	3761420	33	3
+Çağdaş Kent	Ünal Özgödek Blv. No:8, Efeler	2781337	3785785		9
+Kenan Usta	Ordu Caddesi. Nohutçu Kahvesi Yanı, Nazilli	2830148	3790929	1	9
+Kent Bar	Orkide Sk. 9/A, Küçükçekmece	2879949	4100457		9
+Çözüm Kent	Istasyon. Mah, Kırklareli	2721013	4172662	4	9
+Kenter Theater	Halaskargazi Cd. No:9, Şişli	2898741	4104881		9
+Kenan Büfe	Cumhuriyet Mah, Atakum	3626222	4134014		9
+Kent Ormani		3117386	3831513	20	3
+Gymfit Kentplaza	Ataseven Cd. 301 Kentplaza AVM No: 2 D:3. Kat, Selçuklu	3249487	3790574	24	9
+Bor Kent	Ersoy Cad, Seyitgazi	3052153	3928898	32	9
+Kenan vural	49117. Sk. No:20, Seyhan	3526184	3700231	9	3
+Kentpark Konutları	Coğlaki Mah, Aksaray	3403294	3837610		9
+KENDO MEN	Öğretmen Okulu 4. Sk. No:13, Niğde	3467202	3796677	33	9
+Kent Cimnastik	Kabil Cd. No:116, Çankaya	3282639	3987757	24	9
+Kenan Tuhafiye	Atatürk Cd. 33/A, Maltepe	2913050	4092374	33	9
+Kent Cafe	Avukat Sedat Özevin Cd No:3 No:3, Batman	4113279	3790212	2	9
+Vadi Kent	Dolunay Mahallesi, Fatsa	3747457	4105247		9
+Kentin Aynası	Cumhuriyet Caddesi 24A, Altınordu	3788358	4098258		9
+Truva Antik Kenti	Tevfikiye Köyü, İntepe, Çanakkale	2624061	3995699	20	9
+Avrupa Kent Villaları	Kırklareli Yol Cad, Edirne	2665077	4161796		9
+Sözer Kent Sitesi	Adalet Sokak Cezaevi Yolu, Uzunköprü	2667538	4125241	4	9
+Kenan Erkek Kuaförü	ışın apt, 1809. Sk. No: 27/a altı 27/a, Yenişehir	3459663	3678534	33	9
+Phaselis Antik Kenti	Tekirova Mah, Antalya	3054152	3653008	32	9
+Yaşam Kent Konutları	Anamur	3283595	3608204		3
+İnciraltı Kent Ormanı	Engelliler Mrk. İçi Yolu, Balçova	2706377	3840800		9
+Salon Kenan Şahin	İmren kasap üst katı, Toplum Sk. No:1 kat, Kuşadası	2726569	3785637	33	9
+Kent Düğün Salonu	Tarsus Kızılmurat Mh. Vakıfbank Arkası Şahmeran Hamamı Karşısı 2722	3489673	3691767		9
+Kent Sağlık Grubu	8229/1. Sokak 56, Çiğli	2705246	3848992	6	9
+Karşıyaka Kent Restaurant	Karşıyaka	2711221	3844921	1	3
+İzmir Kent Konseyi	Şevket Özçelik Sk. No.53 Kat.2, Konak	2713724	3842699		9
+Pedasa Antik Kent	"Pedasa, Konacık", Bodrum	2742201	3706672	33	9
+Stratonikeia Antik Kenti	Yatağan	2806499	3731336	32	3
+Muğla Kent Emlak	İnönü Bulvarı 14, Yatağan	2813859	3733996		9
+Yunus kent Sıtesı	Yıldırım Yunus Emre Mahallesi Yunus Kent Sitesi	2910369	4021073	4	9
+Balıkesir Kent Konseyi	Faruk Kula Caddesi No:1/A, Karesi	2789692	3965093		9
+Kent Meydanı Özsüt	Santral Garaj Mah Kıbrıs Şehitleri Caddesi, Bursa Kent Meydanı AVM, Osmangazi	2906019	4019685	2	9
+Uygar Kent Sitesi	Esenyurt	2865366	4101466	32	3
+Beylikdüzü Kent Konseyi	Ihlamur Caddesi 34, Beylikdüzü	2864474	4101331		9
+Beylikdüzü Kent Konseyi	Ihlamur Caddesi 34, Beylikdüzü	2863271	4099622		9
+Kent Plus Mimaroba	Büyükçekmece	2854106	4100019	32	3
+Kent Cafe Lounge	Oğuzhan Cd. 47a, Fatih	2893950	4101255	2	9
+Dr Fatih Kenar	Recep Peker Caddesi 11, Kadıköy	2903816	4098524		9
+Burdur Kent Ormanı	Burdur	3020332	3769569		3
+Kent Car Rental	Ahmet Hilmi Nalçacı Cd. Oba Sitesi Altı 42/b, Selçuklu	3249035	3788243		9
+Kent Tabela Reklam	10508. Sk. No:2, Karatay	3252172	3791599		3
+Kent Kitap Kırtasiye	1. Doğan Sk No:6, Uşak	2940357	3867430	33	9
+Köfteci Ramiz Kentplaza	Kent Plaza AVM, Ataseven Cd. No: 2 D:230, Selçuklu	3249448	3790543	1	9
+Kent Gross Market	Yeni İstanbul Cd. No: 138, Selçuklu	3251708	3797353	17	9
+Deniz Cafe kentpark	Sivrihisar-2 Cd, Odunpazarı	3054868	3977303	2	9
+Tavuk Dünyası Kentpark	2123. Cad. Kentpark AVM, Çankaya	3277628	3990896	1	9
+Kırşehir Kent Park	Ahi Evran Mah, Kırşehir	3415705	3915058	20	9
+Ekol Kent Sitesi	Harmandere Mahallesi Dedepaşa Caddesi No:30, Pendik	2932559	4093592		9
+Kent Emlak Sultanbeyli	Burcu Sokak 25, Sultanbeyli	2927095	4096516		9
+Bilecik Kent Konseyi	Terzihane Sk. No:5, Bilecik	2998088	4014371		9
+Yek Kent Grup	İnönü Blv. No:12-B D:C, Sincan	3252703	4000056		9
+Kartepe Kent Meydanı	Kartepe	3003330	4073330		3
+Kartepe Kent Meydanı	Kartepe	3003144	4073621		3
+Hadrianapolis Antik Kenti	Malmaynes Hall Road, Eskipazar	3249113	4092597	32	9
+Samandağ Kent Park	Samandağ	3597797	3610149	20	3
+Hatay Kent Akademi	Antakya	3613992	3621183	10	3
+Bafra Elit Kent	Musa Cevher Dudayev Bulvarı 19, Bafra	3592024	4156116	4	9
+Atakum Kent Ormanı	Atakum	3625612	4133043		3
+Gözde Kent Apartmanı	Sehit Abdullah Çavuş, Onikişubat	3688170	3758126	4	9
+Filyos Antik Kenti	Filyos, Gökçebey	3210369	4130526	21	9
+Kent Park Akçakale	Akçakale	3893230	3671670	20	3
+Kuafor Metin Kendir	Diclekent Vilaları, 258. Sk. No:1, Kayapınar	4017903	3794788	33	9
+Marka Kent Sitesi	Yıldızlı, Akçaabat	3961435	4101086		9
+Çakıroğlu Villa Kent	Çaykara	4028842	4061900	4	3
+Uzunköprü Belediyesi Kent Müzesi	Tekel Sk. 12c, Uzunköprü	2668492	4126792	21	9
+Aqua Kent Pet Market	Mustafa Kemal Blv. No:9, Fethiye	2912528	3662402	33	9
+Dr Ken Veteriner Kliniği	Şirinyalı Mah. İsmet Gökşen Cad. Dostlar Apt. No:28/B, Muratpaşa	3073077	3686109	33	9
+Teos Antik Kenti Müzesi	Teos Cd. No:151, Seferihisar	2678325	3817958	32	9
+bilgi kent sitesi Kuşadası	Kuşadası	2730334	3779525		3
+Hyundai Su Arıtma Kenan	Ulu Önder Caddesi 50, Karabağlar	2711617	3839757		9
+Bursa Kent Balık Hali	17 Cad Nilüfer	2885837	4026980		9
+Jokerland Kent Meydanı Avm	Kent Meydanı Mescit, Kıbrıs Şehitleri Caddesi 64, Osmangazi	2906000	4019634	33	9
+Ali Bostancı Kent Evleri	Hamitler Mah, Osmangazi	2899450	4024791		9
+Merih Kenet Yoga Studyosu	Yeşil Bahar Sk. Eser apt D:No: 34, Kadıköy	2905990	4097628		9
+İmran Kent Tatil Sitesi	3029, 3033, 3034 Sk, Marmaraereğlisi	2787917	4097113	4	3
+Silivri Marmara Kent Villalari	Silivri	2827488	4106604	4	3
+Semerline Kennel Köpek Çiftliği	İdeal Çıkmazı Sok No:15/d, Çatalca	2850127	4122239	33	9
+Kendin Yap Ye Gez	Kızılkaya Kasabası, Bucak	3044656	3730171		9
+Elit Kent Beylerbeyi Sitesi	Sille, Selçuklu	3246671	3793406		9
+Ihlamur Kent Eylul Pastane	Nilüfer Caddesi 93A, Odunpazarı	3054055	3974052	2	9
+Büyük Hizmet Kent Siteleri	Bosna, Selçuklu	3253027	3800320		9
+Msc. Dt. Kenan Doğan	Sümer mahallesi Atatürk caddesi mavi çam apt altı İlçe Miili Eğitim, Ereğli	3405536	3750721	6	9
+Manzara Kafe Göl Kenarı	Çukurova	3527311	3706688	24	3
+Kent Güzellik ve Kuaför Salonu	Kavaklıdere Güvenlik Cad, Yazanlar Sk. 12/A, Çankaya	3285392	3990124	33	9
+Diş Hekimi Mustafa Kenanoğlu	Şehit Vedat Özayar Caddesi 2, Yerköy	3446397	3964373	6	9
+Kennedy otel - Family Room	Altındağ	3285559	3994736	4	3
+Kenz-i Mahfi Pasta Cafe	Havuz Sokağı No:5, Pendik	2925975	4088685	2	9
+Dönerci Kenan Usta - Maltepe	Başöğretmen Cd No:32A, Maltepe	2914364	4094148	1	9
+KENT Coiffure Nısh Adalar	Yol. 2. Cad. Nish Adalar Sitesi No:13 D:44 Blok 115, Maltepe	2915916	4094351	33	9
+Uzman Diyetisyen Fatma Kenanoğlu	Sanayi Mah. Özel Cadde Belediye İş Merkezi C Blok Kat:7 Daire:19, Dörtyol	3622179	3683763		9
+Kenan Vip Salon Bafra	Mehmet Akif Ersoy Cd. No:9/B, Bafra	3590755	4156348	33	9
+Bayazhan Gaziantep Kent Müzesi	Atatürk Blv. No:119, Şahinbey	3737078	3706174	21	9
+Kenan Yavuz Etnografya Müzesi	Otlukbeli Köyü Yolu, Demirözü	3985533	4003075	21	9
+Kent Etli Pide ve Börek Salonu	Cebesoy Cd. No:8 D:A, Muratpaşa	3071172	3688826	1	9
+Kemer Sahil Sitesi Deniz Kenarı		3447703	3671259	31	3
+Magnesia ad Maeandrum Antik Kenti	D525, Germencik	2752852	3785267	32	3
+Ödemiş Yıldız Kent Arşivi Ve Müzesi	Hacı Sadık Çarşısı Sokak 16, Ödemiş	2796966	3822701	21	9
+Avcılar Kendin Pişir Kendin Ye	İskele Caddesi 27, Avcılar	2872145	4097115	1	9
+Kahramanoğlu Insaat Kentsel Dönüşüm Mimarlık	Kahramanoğlu Pasajı, Çalışlar Sk. 16-18 kat 2, Güngören	2887284	4101164		9
+Seyhan Belediyesi Kentsel Dönüşüm Müdürlüğü	Sok Saydam İş Merkezi Kat:4, Seyhan	3532464	3698146		9
+Adana Göl Kenarı - Ada Cafe	Adnan Menderes BLV, Çukurova	3530593	3704617	2	9
+BERA Kent Parkı ve Spor Tesisleri	Şirinevler Mah. Vakıf Köyü Yolu Cad. Yıldırım, Bursa	2915908	4021221	24	9
+VİP Erkek KuafÖRÜ ÖNder&Kenan	Gen. Dr. Tevfik Sağlam Cd No:160/A, Keçiören	3283675	3998095	33	9
+Kent Saglık Grubu Bayraklı Tıp Merkezi	286. Sokak 10, Buca	2714510	3837558	6	9
+Kazdagları zeytinli Koyu Yesil kent sitesi	Akçay, Edremit	2694856	3960870	4	9
+Kutahya Kent Konseyi Kultur Ve Sanat Merkezi	Rüstem Paşa Sok, Kütahya	2998002	3941877	21	9
+Namlı Çiğ Köfte - Kent Plaza Şubesi	Ataseven Caddesi 5A, Selçuklu	3249326	3790523	1	9
+Orman kent pide kebap&baklava salonu	Kenan Sk. No:91, Tepebaşı	3054703	3979312	1	9
+Ilgın Toki 863 Konut Kentsel Dönüşüm	Behlülbey Mah, Ilgın	3190872	3827729		9
+Park Erdem Danışmanlık ve Kent Mobilyaları Sanayi	1479. Cadde 61, Yenimahalle	3274950	3999432	33	9
+Kenan Cantekin Ortodonti ve Çocuk diş kliniği	Dolphin Game Center, Berk Sokak 1, İzmit	2993989	4076471	6	9
+Samdan Et Mangal Kendin Pisir Kendin Ye	Haydar Aliyev Blv. No:75, Balçova	2704002	3840842	1	9
+Orgeneral Kenan Evren Mesleki ve Teknik Anadolu Lisesi	Ziya Gökalp Cd. No42, Alaşehir	2851229	3835543	10	9
+Otorapor Bursa Kent Meydanı Küplüpınar Oto Ekspertiz	Küplüpınar Mahallesi İstanbul Caddesi No:101 Osmangazi / BURSA	2906028	4020433		9
+AVUKAT KENAN UYSAL HUKUK OFİSİ İSTANBUL 1991	Yıldırım Sokak no 2 C E Blok D: 61 Büyükdere Caddesi No:52, Kadıköy	2904955	4099396		9
+Yalvaç Antik Kent Mesleki ve Teknik Anadolu Lisesi	Okul Sokak 1, Yalvaç	3117356	3831119	10	9
+Diocaesarea Antik Kenti Zeus Tapınagı Uzuncaburc Koyu Silifke	Uzuncaburç Köyü, Silifke	3392672	3658504	4	9
+Diocaesarea Antik Kenti Zeus Tapınagı Uzuncaburc Koyu Silifke	Uzuncaburç Köyü, Silifke	3392397	3658064	4	9
+Kendirli	Turgut Özal 2 Blv 52/A, Altındağ	3284243	3995477	28	9
+Datça Kentpark	Datça	2766252	3675199	20	3
+Kent Dil	Pamir Cd. No:33, Muratpaşa	3068500	3688567	10	9
+Kent Otel	Hürriyet Cd. No:28, Elazığ	3922602	3867426	4	9
+Kent Lokantası	Bandırma	2797067	4035424	1	3
+Kentia Suites	1029. Sk. No:9/1, Manavgat	3139936	3678515	4	3

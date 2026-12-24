@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_61_74 3_52_77 3_53_77 3_53_76 3_72_72 3_52_80 3_51_80 3_53_80 3_54_76 3_53_79 3_53_78 3_60_78 3_60_81 3_57_82 3_55_82 3_77_74 3_52_79 3_65_72 3_58_81 3_52_78 3_56_75 3_52_81 3_53_83 3_61_75 3_63_73 3_69_73 3_56_73 3_55_81 3_55_73 3_57_73 3_54_74 3_58_72 3_59_72 3_60_72 3_58_73 3_59_73 3_61_73 3_54_80 3_58_75 3_54_77 3_54_79 3_59_81 3_60_73 3_70_74 3_55_74 3_61_72 3_62_73 3_74_74 3_60_79 3_61_77 3_72_82 3_86_76 3_65_80 3_72_74 3_58_77 3_76_81 3_83_82 3_73_75 3_57_80 3_64_73 3_64_75 3_67_72 3_68_72 3_68_73 3_64_72 3_79_80 3_70_73 3_57_81 3_58_80 3_65_79 3_82_75 3_54_75 3_74_73 3_58_82 3_54_73 3_71_73 3_71_72 3_71_77 3_67_76 3_54_81 3_54_78 3_55_76 3_55_75 3_55_78 3_55_77 3_56_74 3_55_80 3_57_76 3_56_76 3_57_77 3_55_79 3_56_80 3_56_79 3_57_75 3_80_75 3_82_79 3_56_82 3_59_80 3_76_76 3_54_82 3_61_81 3_79_81 3_54_83 3_56_83 3_55_83 3_59_82 3_59_75 3_60_75 3_59_74 3_63_75 3_63_74 3_65_75 3_69_75 3_59_78 3_59_79 3_61_79 3_62_76 3_64_79 3_60_77 3_66_74 3_69_74 3_68_76 3_69_77 3_70_77 3_71_74 3_68_78 3_70_79 3_70_84 3_81_75 3_66_79 3_65_82 3_60_80 3_62_81 3_63_80 3_63_81 3_66_80 3_69_81 3_71_81 3_71_80 3_60_82 3_61_82 3_62_82 3_66_81 3_71_82 3_63_82 3_67_82 3_72_73 3_88_79 3_73_72 3_73_82 3_73_80 3_73_79 3_74_79 3_74_82 3_64_83 3_75_75 3_77_78 3_76_75 3_78_76 3_78_77 3_81_74 3_79_79 3_75_79 3_75_81 3_70_83 3_81_77 3_78_81 3_78_82 3_79_82 3_75_82 3_80_80 3_81_82 3_80_81 3_82_82 3_82_81 3_82_74 3_86_81 3_85_81
+Teos Village	3219. Sk, Seferihisar	2677225	3818447	4	4
+Pizza Villa	1690. Sk. 41 A, Karşıyaka	2711920	3845692	1	4
+Villa Narlıbahçe	Fethiye Ölüdeniz	2913310	3657953	4	9
+Villa Symbola	Belceğiz Mah. Ölüdeniz Cad Zeytinlik Küme Evleri Sok. No:1, Fethiye	2912812	3655769	4	9
+Kaska Villa	Kördere Sokak, No:36, Bezirgan Mahallesi, Kaş	2942404	3626638		9
+Vilanel Bakery	turkish apt, 414. Sk. no:5/a, Konyaaltı	3063530	3686415	33	9
+Villa Napoli	Damlataş Caddesi 20, Alanya	3199620	3654246	1	9
+Villa Garden	Basmacı Sokak 3, Avcılar	2872565	4097309	1	9
+Vildan Koleji	Stad Cd. No:59, Merkezefendi	2905648	3781381	10	9
+Villa Bosphorus	Beylerbeyi İskele Cd. 18 A D:18 A, Üsküdar	2904400	4104441	1	9
+Bonyvex Villa	Hatmi 1 çıkmazı sokak no: 3, Sarıyer	2901884	4121043	1	9
+Cafe Villa	İnönü mahallesi rajiv gandi caddesi 1696.sokak, Batıkent Blv. 2/15, Yenimahalle	3273801	3994844	2	9
+Villa Polonez	Seyri Caddesi Aytaç Çıkmazı No:2, Beykoz	2920557	4111154	1	9
+Villa Asina Otel	İskele mahallesi 24/10, Datça	2769118	3670917	4	9
+Village Cafe&Restaurant	Kaş	2942707	3631490	1	4
+Villa Hotel Tamara	VİLLA HOTEL TAMARA, Aydın Köker Sokak No:5, Kaş	2959143	3618610	4	9
+Sunset Villa Hotel	Turgay Esmer Sk. no:6, Kaş	2958833	3618612	4	9
+Club Sun Village	Ertaş Cad no:47, Kumluca	3044880	3631519	4	9
+Adrasan Kayaköy Villaları	Deniz Cd. no: 230/1, Kumluca	3045409	3630922	4	9
+Champion Holiday Village	BAŞKOMUTAN, Atatürk Cd. NO:145-1/1, Kemer	3056747	3670771	4	9
+Sundance Nature Village	Süleyman Egel Sok No:62, Antalya	3053879	3651817	4	9
+Batu Holiday Village	Batu Holiday Village, Kiliseyakası sokak no 185/3, Kumluca	3043614	3639583	4	9
+Villa Sonata Hotel	Çarşı Mah. Damlataş cad, 210. Sk. No:29, Alanya	3199200	3654261	4	9
+Villa Sunflower Hotel	Cüceler Sk. No:6, Alanya	3199572	3654910	4	9
+Villa Okan Restaurant	Bostancıpınarı Cd. No:28, Alanya	3199761	3654360	1	9
+Lemon Villa Hotel	Tophane Cd. No:20, Alanya	3199727	3653717	4	9
+Hotel Villa Turka	Kargı Sk No:7, Alanya	3199713	3653471	4	9
+Villa Side Hotel	Villa Side Hotel, Ilıca Mah. Sahil Cad, Kumköy Cd. No:28, Manavgat	3136396	3680046	4	9
+Villa Side Residence	Cumhuriyet Blv. 35. Sokak No:44, Manavgat	3136533	3680169	4	9
+Villa Konak Hotel	Yıldırım Cd. No:55, Kuşadası	2725713	3785741	4	9
+Villa Rustica Hotel	Şht. Uğur Öztop Cd. No:85 D:13, Bodrum	2733757	3712896	4	9
+Villa Restaurant Silivri	Fahrettin Berktaş Sk. No:3, Silivri	2819687	4108032	1	9
+Hotel Villa Zurich	Akarsu Yokuşu 36A, Beyoğlu	2898317	4103087	4	9
+Villa Ozan Bosphorus	Boğaziçi Caddesi 32, Sarıyer	2904294	4118199	1	9
+Vilayet Sürücü Kursu	İnhisar Sokak 1, Odunpazarı	3051862	3977026	10	9
+Naturel Stone Villaları	Yanık Mahallesi Lekoşa Caddesi no:74/2Sapanca, Yanık Köyü İç Yolu	3017559	4070368	4	9
+Sapanca Villa Kırkpınar	Fevzi Çakmak Caddesi 10, Sapanca	3021952	4069290		9
+Villa Pine Garden	Ağva Merkez Mahallesi Yeniköy No: 19, Şile	2984895	4111419	4	9
+Villa Park Pansiyon	Uzunöz Köyü Yolu, Bartın	3235553	4165345	4	9
+Villa Home Mobilya	Adnan Kahveci Blv, Akçaabat	3960027	4101435	33	9
+Peerless Villas Hotel	Özkan Sümer Cad No:53/A A blok, Akçaabat	3963475	4100204	4	9
+Alaçatı Villa Fora Hotel	3028. Sk. No:14, Çeşme	2638047	3828182	4	4
+Çeşme Şirin Villa Otel	5133. Sk. no 32, Çeşme	2636195	3830690	4	4
+Villa Dream Restaurant&Bar	Hasan Işık Cd. No:39/B, Marmaris	2826188	3685417	1	9
+Grand Villa Sol Apart	Adnan Menderes Cd. No:101, Marmaris	2824226	3685533	4	9
+Dalyan Villa Kiydan Apartments	127. Sk, Ortaca	2863305	3682742	4	4
+Z Exclusive Hotel & Villas	239 sokak no:4, Fethiye	2912826	3655427	4	9
+Club Barbarossa Hotel and Villas	Çukurbağ Yarımadası Andifli Mah. Bülent Kalkavan Sok. No:2, Kaş	2959516	3619415	4	9
+Amara Luxury Resort and Villas	Eski Kemer Yolu 7	3056783	3667450	4	9
+Villa Gelato Ice Cafe	Cumhuriyet Cd. No:62, 07040, Muratpaşa	3070420	3688732	2	9
+Villa Perla Boutique Hotel	Hesapçı Sk. No:26, Muratpaşa	3070699	3688390	4	9
+Club Kastalia Holiday Village	Konaklı Mahallesi konaklı mahallesi no:64, Alanya	3187945	3658149	4	9
+Villa Oliva Butik Otel	Atatürk Cd. no:97/A, Bodrum	2734427	3712611	4	9
+Akyaka Villa Marine Otel	İnişdibi Cd. No:65, Ula	2833680	3705616	4	9
+Villa Pera Suite Hotel	Feridiye Cd. No: 80, Beyoğlu	2898236	4103956	4	9
+Village Cave House Hotel	Ünlü Sk. No:18, Nevşehir	3483167	3864191	4	9
+Ankara Merkez Vilayetler Evi	Gençlik Cd. No:18, Çankaya	3284234	3992362	4	9
+Villa Sapanca Butik Konukevi	Seymen Sokak 3/1, Sapanca	3026675	4069562	4	9
+Inanlar Premium Suites & Villas	Dursun Ali İnan Cad No:15, Çaykara	4030313	4061929	4	9
+Natural Garden Kirkpinar Muhafazakar Alkolsuz Villa Oteli	İpek Yolu Cd. No: 154, Sapanca	3023107	4069580	4	9
+Villasaray	5072. Sk. No: 2, Çeşme	2635407	3831111	4	4
+Villife	Güzelbahçe Çarşı, 2742. Sokak 1/22	2687101	3835592		9
+Villakent	Villakent Caddesi 1, Silivri	2807642	4105919	4	9
+Villastyle	Masko Sanayi Sitesi Yolu No:29, Başakşehir	2879643	4106601	33	9
+Villamer Alaçatı	16005. Sk. No 11, Çeşme	2637876	3828940	4	4
+ION Village	7039 Sokak No. 4, İzmir	2656163	3831430	4	9
+Villa Dantella	27. Sk, Marmaris	2824321	3677368	4	4
+Z-Villas	27. Sk. No: 29, Marmaris	2825061	3677130	4	4
+Villamar Hotel	Cumhuriyet mah, Osmangazi Cd. No17, Marmaris	2822928	3680219	4	9
+Villa Anfora	Bademli Cd. No : 44, Datça	2768085	3672356	4	9
+Beyaz Villas	Gül Sokak, Ortaca	2864463	3682996	4	9
+Villa Maçakızı	316 Sokak No: 10/1, Bodrum	2741768	3712485		9
+İberia Villas	Kemal Şahin Bulvarı no:420, Ortaca	2870271	3671067	4	9
+Villa Bakacak	Selimiye mah. Gemecit sok. B Blok 104-1, Marmaris	2808546	3671101	4	9
+Filinta Villa	Kirme Sokak No: 94/2, Fethiye	2914802	3650880	4	9
+Villa Safiya	Çarşı Yolu Cd. No:48/C, Fethiye	2894047	3675511		9
+Villa Rossa	Kempinski Hotel Barbaros Bay, Bodrum	2750647	3698969	1	9
+Villa TN	248/2. Sk, Fethiye	2909015	3670087	4	4
+Albatros Village	KayaKöy, Fethiye	2907528	3658204	4	9
+Villa Rhapsody	Kinali Gemiler Yolu Kayakoy, Fethiye	2908081	3658055	4	9
+Villa Ekim	Villa Ekim, No6, 106 Sokak, 48300, Fethiye	2914549	3657435		9
+Villa Andrea	Yeni Kuyu Sk. No:3, Adalar	2906667	4088010	4	9
+Villa Ceyda	Kalkan Bezirgan mah. Yayla cad. Hacikaralar sok, Kaş	2943083	3625893	4	9
+La Veranda Villas	5. Sok, Kumluca	3041854	3638173	4	9
+Villa Lukka	Çıralı Sk No: 48/9, Kemer	3047517	3640641	4	9
+Serenity Village	The Land of Legends Karşısı, 225 Sk No:8, Serik	3100628	3687658	4	9
+Panorama Villaları	Yenişehir	3454745	3679401		4
+Villa Hotel	2170. Sk. No:30/A, Menderes	2707374	3802438	4	4
+Villa Ephesus	Aegean Region, Çetin Sk. No:7, Kuşadası	2725626	3785970	4	9
+Black Ville	Lagona caddesi, Ord prof Sebastıana, 245. Sk. no:1, Aliağa	2697393	3880535	2	9
+Villa Levante	80. Sk. No:25/a, Bornova	2722023	3846407	4	4
+Villa Grilla	Zafer Cd. No: 9/A, Bornova	2721261	3846039	1	9
+GÖKsu VİLlalari	Kamaradere, Dere Yolu, Marmaraereğlisi	2796546	4098330	32	9
+Asrın Vilları	Captain Home, Beylikdüzü	2865144	4096627		9
+Bahçekent Villaları	1681. Sokak 40, Esenyurt	2868851	4105859	4	9
+Shiva Villaları	zafer mahallesi valide sultan caddesi no 7, Çorlu	2781620	4113827	4	9
+Villa Fe	Özbay Cad No:41, Çatalca	2838991	4112288	4	9
+Tefenni Villas	şehit ömer halis demir sokak no 39, Tefenni	2976727	3731269	4	9
+Minoa Village	Etiler Tepecik Yolu, Kaktüs Sk. No:3 /12, Beşiktaş	2903161	4108797	1	9
+Kofte Villa	Sekbanlar Sk. 55/C, Beşiktaş	2903453	4107266	1	9
+Villa Castelio	Hayıtlık Sk. No:5, Pamukkale	2912128	3790724	1	9
+Vilinze Sandalye	Yunus Emre Cd. 6/A, Odunpazarı	3052584	3976721	33	9
+Basın Villaları	Mehmet Fuat Diblan BLV. . Sok, Seyhan	3523623	3702933		9
+Örmes Villaları	Ürdün Cad Oran Çankaya	3284106	3984953		9
+Villa Marmara	Nilüfer Sokak 14, Kartal	2915873	4090334	4	9
+Işık Villaları	"Gebze, Berkant Sok, Piri Resi", Darıca	2935784	4078686		9
+Akfırat Villaları	"Tuzla, 34-25, Tepeören"	2937519	4091654		9
+TepePark Villaları	Tepe Park Villaları, Tuzla	2937928	4094162		9
+Alice Village	Mahallesi, Kuğu Sk, Sancaktepe	2921947	4100004	4	9
+Santapark Villaları	Nüshetiye Caddesi 55, Başiskele	2990521	4066511		9
+Villa Frapan	Sıla Sokak 5, Sapanca	3020356	4068272	4	9
+Eşarpcı Vildan	Fatih Cd. No:111/B, Keçiören	3286388	3998577	33	9
+Vilayetler Evi	Haşimiye Meydani, Eyyübiye	3879155	3715144	4	9
+Port Villa Deniz	8000 Sk Port Evleri D:34/43, Çeşme	2637684	3826163	4	9
+Villa Peri Alaçatı	11092 Sok no:5/1, Çeşme	2637056	3828984	4	9
+Hotel Casa Villa	Çamburnu Sk. No:25, Eceabat	2635968	4017558	4	9
+Dionysos Village Hotel	Kumlubük, Marmaris	2825537	3675242	4	9
+Hotel Chateau De Ville	Gölenye Mah. No:88, Kayabal Cd, Marmaris	2823578	3679993	4	9
+Villapet Veteriner Klinigi	hatipirimi mah. inönü cad. 139. sok. no 28, Marmaris	2825575	3685267	33	9
+Hotel Villa Tokur	Koru Mevkii, 31. Sok No. 1, Datça	2768863	3671634	4	9
+Dalyan Villa Amazon	336. Sk. No:5 48840, Ortaca	2864200	3683966		4
+Datça Villa Mercan	49. Sokak 2, Datça	2766274	3674635	4	9
+Villa Ece & Yiğit	1615 Sokak No:3, Ortaca	2876263	3678319	4	9
+Holiday Village Turkey	Fevziye Köyü, Akçagöl Sarısu Mevkii, Ortaca	2872041	3670901	4	9
+Villa Kale Suites	Büyük Çakıl Caddesi 103, Kaş	2965300	3618986	4	9
+Romantik Villa Dalla	Dalaman	2882036	3678328	4	4
+Akkaya Valley Villa's	Gazi Bul, Dalaman	2882827	3685682	4	9
+Villa Danlin Hotel	Çarşı Yolu Cd. No:36, Fethiye	2894130	3675474	4	9
+Portville Holiday Villas	Camtaş Cd No:10, Fethiye	2894555	3675164	4	9
+Seyir Village Hotel	121 Sokak 2 Ovacık Stree, Ölüdeniz Neighborhood, Fethiye	2914608	3656898	4	9
+Lykia Flora Villas	Demokrasi Cd. No: 41, Kaş	2959400	3618884	4	9
+Villa Lycian City	Portakal Çiçeği Sokak 61, Kaş	2940976	3626729	4	9
+Hotel Villa Mahal	Kışla Cd. No:29, Kaş	2941692	3625281	4	9
+Mekvin Suites & Villas	Demokrasi Caddesi 24, Kaş	2959530	3619010	4	9
+Villa D'Mare Bungalows	Atatürk Cd. No:5, Demre	3002357	3624135	4	9
+Hotel Villa Granada	318. Sokak 24, Konyaaltı	3062720	3685631	4	9
+Britannia Hotel&Villas	Anafartalar Cd. no14, Kemer	3056503	3660088	4	9
+Park Villas Olympos	Kiliseyakası Sok No:48, Kumluca	3044496	3637544	1	9
+Hotel Villa Monte	O-52, Kemer	3047565	3640675	4	4
+Dream Ville Park	Çıralı Yolu No:583, Kemer	3047869	3641627	4	9
+Carat Park Villas	Adnan Menderes Caddesi 59ZA, Serik	3102232	3688052	4	9
+Eftalia Village Hotel	Turylet Kasabasi, Alanya	3181568	3659649	4	9
+Gypsophila Holiday Village	D400, Alanya	3165641	3665989	4	4
+Villa Zeus Otel	Akyar Küme Evler No:16, Silifke	3411275	3643839	4	9
+Augustus Village DD	Tasagil, Antalya	3123327	3688306	4	9
+Denizatı Holiday Village	Meryem Ana Cd. No:19, Menderes	2703869	3805543	4	9
+Villamarine Carsi Subesi	İnönü Blv. No: 34/ A, Kuşadası	2726067	3786088		9
+Villa Grilla Plus	Tuna Mah., Kemalpaşa Cad., No. 82 C Vakıf İşhanı Karşıyaka Çarşı İçi	2711803	3845659	3	9
+Saray Village Garden	Funda Sk. no:35, Bornova	2723213	3851552		9
+Muradiye Villalar Bolgesi	Muradiye Mahallesi, Yunusemre	2734799	3864321		9
+Villa Verde Bursa	Anadolu caddesi No:1, Mudanya	2893253	4032252		9
+Villa Güney Restaurant	Uludağ Yolu Jandarma Kontrol Noktasından 200 m sonra, Osmangazi	2902275	4017987	1	9
+Bahçeşehir Günışığı Villaları	Bahçeşehir 2 Kısım, Başakşehir	2867539	4108931		9
+Tulipa Villalari-Hadimkoy	Hadımköy, Büyükçekmece	2861841	4107340	4	9
+Village Coffee and Eatery	Recaizade Sk. No:54/A, Kadıköy	2902894	4099408	2	9
+Tanova Sitesi Villaları	"Beşiktaş, Akaygen Sok, Bebek"	2904618	4108226		9
+Villa Cello Istanbul	Güzin Sk. No:13, Sarıyer	2904392	4118092	1	9
+Metro Duragi Vilayet	Döşeme Mh. Mücahitler Cd, Seyhan	3531341	3700159		9
+Mavi Göl Villaları	Süleyman Demirel BLV, Çukurova	3529955	3705595		9
+Villa Vanilla Hotel	Yıldız Cd. No:9, Kartal	2919691	4090014	4	9
+Agaoglu My Village	Babürşah Caddesi 4, Sancaktepe	2922582	4099362	4	9
+Karakaya Villa Suite	Neşe Sokak 7, Sapanca	3022273	4067847	4	9
+Dedeman Village Sapanca	Orta Sokak No:28, Sapanca	3016364	4071194	4	9
+Sapanca Villa Kırkpınar	Fatih Caddesi 10, Sapanca	3022747	4069861		9
+Sapanca Villa Suite	Namık Kemal Caddesi 18, Sapanca	3028760	4069293	4	9
+Assortie La Villa Hotel	Fındık Sokak, Yakuplu Cd. NO: 3, Şile	2984593	4113626	4	9
+La Ville Hotel Teras	Trabzon Bulvarı 82, Dulkadiroğlu	3693493	3757331	4	9
+Velic Village Kirevleri	Burç Yolu Üzeri Durantaş Köyü Er Cad. No:23 Şahinbey	3734430	3705006	4	9
+Bristol Deco & Villa	Naci Topçuoğlu Bulvarı 23D, Şehitkamil	3733978	3707184	33	9
+Diva Ugur Villa	148093. Sk, Şehitkamil	3732153	3704917	33	4
+Royal villa Hotel	yeşiltepe küme evleri no:53A/A, Arsin	3991008	4094448	4	9
+Nani Villa Apart	Ardeşen Çamlıhemşin Yolu 17 km	4101346	4107421	4	9
+Villa Kore Çeşme Hotel	No:17, 5060. Sk, Çeşme	2635667	3831334	4	4
+Villa Veria Boutique Hotel	1002. Sokak 16/2, Çeşme	2630505	3832243	4	9
+Vilayetler Evi Sarımsaklı Ayvalık	Cumhuriyet Caddesi 37, Ayvalık	2665378	3926789	4	9
+Villa Pietra Hotel & Restaurant	Gümrük Cd. 2. Sk. No :49, Ayvalık	2669304	3932172	4	9
+Dolunay Villa Apart Hotel	336. Sokak 14, Ortaca	2864384	3684150		9
+Marphe Hotel Suites & Villas	Hisar Mağara Cd, 230. Sk. No:20, Datça	2768400	3673957	4	9
+Villa Dündar Kas Apartments	Büyük Çakıl Cd. No:93, Kaş	2965303	3618869	4	9
+Orka Village Villas & Aparts	348. Sk. No:2, Fethiye	2913965	3657690	4	4
+Green Forest Holiday Village	Cumhuriyet Cd. No:74, Fethiye	2912816	3657146	4	9
+Club Salima Holiday Village	Başkomutan Atatürk Caddesi 147, Kemer	3057000	3670714	4	9
+BAYOU Lara Luxury Villas	Yaşar Sobutay Bulvarı 30, Muratpaşa	3085516	3685760	4	9
+Blue Lagoon Village Gazipasa	Kanal Yolu Sokak No:326, Antalya	3230508	3623240	4	9
+Ruyakent Sitesi Villalar Bodrum	Kemer Mevkii Akyarlar, Bodrum	2727241	3696410		9
+Kuştur Club Holiday Village	Kuştur Caddesi No 10, Kuşadası	2727489	3789888	4	9
+Akyaka Gulemce Apart & Villas	Mimoza Sokak 16, Ula	2832632	3705818	4	9
+Villa Akademia Kurs Merkezi	Kültür Mahallesi Burç Sokak Öz Yıldız Villaları, Nilüfer	2896471	4020292	10	9
+Manolya Ağacı Villa - Kahvaltı	Hasan Tahsin Cd. No:128, Beylikdüzü	2860311	4097103	1	9
+Heybeli Termal / Yakamoz Villaları	Heybeli Termal Tatil Köyü, Afyonkarahisar	3082819	3864286		9
+Villa Marry Garden and Lounge	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:317, Gölbaşı	3271168	3981284	1	9
+Cappa Villa Cave Hotel	Ulaşlı	3495615	3866981	4	4
+VİLla Rifat PansİYon & Restaurant	Yılmaz Türk Caddesi 82, Adalar	2913174	4086415	4	9
+Elite World Village Polonezköy	Bozhane Yolu 1, Beykoz	2928049	4113275	4	9
+Ayder Villa de Pelit Hotel	Şht. Binbaşı Ömer Aktuğ Cd. No:29, Çamlıhemşin	4110358	4095348	4	9
+Sea Hill Faralya Bungalov Villalar	36°29'20.9"N 29°07'20.9"E, Faralya, Fethiye	2912244	3648918	4	9
+Sahra Su Holiday Village & Spa	Gızelen Caddesi 9/1, Fethiye	2914415	3658436	4	9
+Samira Resort Hotel & Apartmens & Villas	Kalkan Mahallesi İstiklal Caddesi, Çınar Sk. No:1, Kaş	2941532	3627096	4	9
+Ville Esthetique ve Bahçeşehir Güzellik Merkezi	Bahçeşehir 1.Kısım Mah. Kemal Sunal Cd Defne 3 Villa 9 No 12, Başakşehir	2868723	4106396	33	9
+Villa Park Istanbul Kir Dugunu	Dalyan Cd. No:61/1, Beylikdüzü	2859960	4097919		9
+Özel Villa Levent Sürücü Kursu	1. Levent Sülün Sok No:7 Beşiktaş, İstanbul, Sülün Sk. No:7	2901934	4107692	10	9
+Ziraat Bankası Vilayet/Diyarbakır Şubesi	Yenişehir Mahallesi Ali Emiri 7. Sokak No: 25 A 21100 Yenişehir, Diyarbakır	4022397	3791440	12	9
+Günays Garden Villa Accommodation, Kayakoy, Turkey	Gümrük sokak no:67, Fethiye	2908555	3657687	4	9
+Mare Deluxe Residences & Villas Bodrum Resort	Fevzi Çakmak Cd, Bodrum	2735482	3714211	4	9
+Villahadigari	210. Sk. No:42, Ortaca	2864863	3683248	4	4
+Villapastanesi	Natoyolu Caddesi 433, Mamak	3292107	3989762	33	9
+Villa Vongole	3053 sk No, 14, Çeşme	2630187	3832538	4	4
+Villa Bağcı	OTEL - İsmetpaşa mah. 57.Alay sokak sonu VİLLA - Bağlar caddesi Aka, Eceabat	2635861	4017517	4	9
+Villa Duran	şavkar sokak no:8, Ortaca	2864399	3683132	4	9
+Villa Sığla	Nadir Nadi Caddesi 76, Fethiye	2913036	3664986	4	9
+Seaside Villa	Sunset Arkasi - Calış Fethiye	2910410	3667130		9
+Solo Villa	Süleyman Demirel Blv. No:263/A, Fethiye	2914954	3663162		9
+Villa Sultan	İslamlar Mah, Kaş	2942012	3630998	4	9
+Kalkan Villa	Yayla Cd. No : 8, Kaş	2941135	3627339		9
+Likya Villam	Şehitler Cd. No: 5/11, Kaş	2941328	3627061	4	9
+Villa Vita	Portakal Çiçeği Sk. :23/1, Kaş	2940759	3626708	4	9
+Olea's Villas	Cumhuriyet Caddesi 20, Demre	3002231	3624260	4	9
+Akay Villaları	420 Sok, Kemer	3054910	3660084		9
+Villa Porta	Ömer Efendi Sk, Muratpaşa	3070430	3688335	4	9
+Hekimköy Villaları	Lara-Kundu Tourism Road, Muratpaşa	3084982	3686620		9
+Tepe Villaları	Şok, Kemal Reisoğlu Sokak 3, Alanya	3199486	3656376		9
+Yapraklı Villaları	İstiklal Cd, Silifke	3408997	3642141		9
+Villa Lotus	Sığacık Mahallesi 127. Sokak No:42 Kaleiçi, Seferihisar	2678578	3819466	4	9
+Villa Yakamoz	Berenta 33, Kuşadası	2725231	3783311	4	9
+Anemon Villaları	Elektrikli Araç Şarj Noktası, Mustafa Paşa Sokak 61, Tepebaşı	3047488	3977924		9
+Oasis Village	Didim Altinkum	2726032	3736990	4	9
+Villarima Kaleköy	5201. Sk. No.57, Menemen	2692586	3860096		4
+Kuaför Vildan	Yönetici Sk. No:14, Güngören	2887965	4103049	33	9
+Villa Egella	442. Sk No:36, Dikili	2688866	3909408	4	4
+Koru Villaları	Caybaglari Talas, Melikgazi	3552971	3869024		9
+Özyıldız Villaları	Beşevler, Nilüfer	2896446	4020355		9
+TrakPark Villaları	Yenice Mahallesi, İnönü 1. Sk, Çorlu	2771084	4101501		9
+Villa De Mios	Doğa Parkı Caddesi 13-15, Başakşehir	2869695	4106409	3	9
+Villa Sphendone	Demirci Reşit Sk. No: 13, Fatih	2897281	4100407	4	9
+Boğaziçi Villaları	Şehit Komandolar Caddesi 67, Melikgazi	3553853	3868844		9
+Huzurkent Villaları	Handan Sok, Meram	3242659	3785950		9
+Lamour Ville	Kınıklı Caddesi 18, Pamukkale	2909016	3775013	2	9
+Saloon Vildan	MyGross Market Yanı, Barış Cd. No:81/B, Selçuklu	3249212	3793996	33	9
+Pasta Villa	Tekel Cd. No:34, Kartal	2916319	4090386	33	9
+Papatya Villaları	Kabasakal Mah, Çukurova	3523464	3707079		9
+Villa Pastanesi	Atatürk Cd, Sinop	3515102	4202635	33	9
+Villa Vanilya	Şahane Sokak, Ümraniye	2914280	4100111		9
+Mercan Villam	Eski adapazarı Yolu , Epçi Sokak, No:44, Sapanca	3031481	4068123	4	9
+Gökay Villaları	Bağlar Mah, Erenler	3039696	4075169		9
+Mürsela Villa	Arifbey Mahallesi Zübeyde Hanım Caddesi Taş Sokak No:19 Sakarya, Arifiye	3034530	4071903	4	9
+Liya Villa	1503 Sokak No: 20/1, Sapanca	3029312	4069345	4	9
+Madenköy Villaları	İskenderun-Arsuz Yol	3598878	3647595		9
+Villanova Evleri	Doğapark Villaları Yanı Körkün, Oğuzeli	3736575	3693892	4	9
+Villa Bade Alaçatı	Cumhuriyet Cd no: 49/1, Çeşme	2637673	3828086	4	9
+Foça Flora Villas	328. Sk, Foça	2673298	3869748		4
+Cunda Villa Anka	Mevlana Cd. 8. Sk. No:2, Ayvalık	2666746	3933083	4	9
+D’nidos Village Datça	Reşadiye Küme Evleri No:17 Futbol Sahası Yanı, Datça	2766870	3675107		9
+Villa Kas Bohem	Büyük Çakıl Cd. no: 21/9, Kaş	2965294	3618744	4	9
+Kekova Garden Village	Kale/1 Sk No:5, Demre	2986917	3619562	4	9
+Gizli Cennet Villages	Yanıklar Mah. Dolmuş Cad. Çayboğazı Mevki. No:47, Fethiye	2913125	3664684	1	9
+Kayaköy Tatil Villaları	Belen Cad No:35, Fethiye	2908285	3658690		9
+Kaya Villas Exclusive	Hacı Mustafa Sokak, Fethiye	2909539	3657884	1	9
+Villa Sardunya Kayaköy	Fethiye	2909712	3657634	4	4
+Pegasus Hotel&Villas	Mendos, Ölüdeniz Caddesi 35, Fethiye	2915776	3659030	4	9
+Lykia Flora Villas	Cukurbag Yarimadasi, Demokrasi Caddesi No.41, Kaş	2942295	3630915	4	9
+Fortunella Suites Villas	marina konakları, Kale mah. Şerbetçi Bulvarı Setur marina karşısı, Finike	3014703	3629412	4	9
+Simena Villaları Camyuva	Ayıs Turızm, Akdeniz Bulvarı 33, Konyaaltı	3055754	3655179	4	9
+Nature Village Olympos	Kilise Yakası No. 171, Kumluca	3044540	3638927	4	9
+Side Village Otel	No:81/A, Cumhuriyet Blv, Manavgat	3136806	3680104	4	9
+Ters Villa - Upsidedownhouse	Sorgun Mahallesi Novamall AVM yanı, Manavgat	3142822	3677657		9
+Villa Minikler Anaokulu.	No:39, Açelya Sokak, Narlıdere	2699039	3839294	10	9
+Vilka Beach Resort	Meryemana caddesi inönü mahallesi Gümüldür, Menderes	2701630	3805875	4	9
+Villa Azur Bodrum	Tilkicik Koyu Yalıkavak, Flıpper Sk. No:9 EA D:1, Bodrum	2730730	3711956	1	9
+Villa No 5 Bodrum	Dirmil Mahallesi, Sendogan Caddesi, 126 Sokak, No:5, Yalikavak, Bodrum	2731927	3712160	4	9
+Cetin Model Village	Pamucak Kavşağı Arvalya Mevkii No:4, Selçuk	2730124	3794962	21	9
+Mekan Villa Otel	1067. Sk. no:13, Selçuk	2736689	3794749	4	4
+Alya Sierra Villa	Rıza Anter Caddesi 47B, Bodrum	2746090	3706739	4	9
+Villa Düğün Salonu	Çınarlı Mah. Köprübaşı Ş. Osman Sok, Kat: 3, Süleymanpaşa	2750335	4097759		9
+Kurşunlu Onur Villaları	Gemlik	2904484	4036229	4	4
+Safran Park Villaları	Hüriyyet Mah, Çorlu	2783863	4115996		9
+Villa Siesta Hotel	Karaburun Mh. Sahil Cd, Elmas Sk No: 34/B, Arnavutköy	2869110	4133838	4	9
+Hotel Oz Villa	Valide Camii Sok. No:12, Fatih	2895152	4100774	4	9
+Villa Pasta Cafe	Piyalepaşa Mh Fatih Sultan Cad. , Okmeydanı 112/C, Beyoğlu	2895912	4104988	2	9
+Hotel Villa Blanche	Esenler Mah Gazeteciler Sitesi, Keskin Kalem Sok, İstanbul	2900724	4106872	4	9
+Atabeyi Park Villaları	İpekli Sokak 9, Selçuklu	3247508	3794183		9
+Parla İncek Villaları	Turgut Özal Bulvarı 2, Gölbaşı	3271052	3981248		9
+The Village Cave Hotel	Vadiler Sk, Avanos	3484412	3866649	4	9
+Kayhan Cave Villa	İstiklal Cd. No:52, Ürgüp	3490607	3862951	4	9
+Erenköy Villaları, Kayseri	Erenköy Mah. Meteoroloji Cad, Melikgazi	3550283	3867834		9
+Utku Köy Villaları	572 Sok No:31, Gölbaşı	3276249	3977277		9
+GÖL VİLla Mogan	Taşpınar Köyü Cami, 2901. Cadde 1/2, Gölbaşı	3277892	3978122	4	9
+Villa Görkem Mobilya	Karacakaya Caddesi 51, Altındağ	3289367	3995993	33	9
+Villa Projeler Pazarlama	kw viya karsiyaka, Sancaktepe	2923664	4097772		9
+Dap Şelale Village	Vatan Cd, Çekmeköy	2922724	4102494	32	9
+Villa Riva Garden	Turuplu Caddesi 1, Beykoz	2926947	4115786		9
+Villam Sapanca-Abc	Orta Sokak 38/1, Sapanca	3031672	4066829	4	9
+Alex Village Life	Kadem Sk. No: 31 / A, Kartepe	3009637	4070268	4	9
+Aileena Hotel & Villas	Gazi Mustafa Kemal Atatürk Cd. No:145, Kartepe	3011237	4069707	4	9
+Sapanca Ozyo village	Ardınç Sk. No:103, Sapanca	3023305	4069289	4	9
+VİLLA Sarayli Sapanca	Melisa Sokak 3, Sapanca	3024135	4069483	4	9
+Vilsan Veteriner Ilacları	"Yenice Köyü Mevki Çubuk Yol 2 Km., Esenboğa"	3297764	4010465	33	9
+Kuvars Villa Kırkpınar	Aralık Cd. No:58 D:52, Serdivan	3036661	4078873	4	9
+Villa Life Cafe	Çekmece Caddesi 8, Antakya	3612875	3619253	2	9
+Villa Alya Butik Otel	Marmaris	2823032	3677174	4	4
+Club Sun Village Marmaris	149. Sk. No:7, Marmaris	2825634	3684954	4	4
+Villa Asya dio kalkan	Kalkan mh Hürriyet cad no:80/1.2.3 kaş/antalya, Hürriyet Cd. 80-1	2940447	3626824	4	9
+Baynur villa & Baynur Villas	Muz Sk. No:1, Kaş	2941847	3627190	4	9
+Koru Butik Antalya Villalari	1456. Sokak, Muratpaşa	3061526	3689069	4	9
+Karaöz Ada Bungalows & Villa	Deniz Caddesi No:2, Kumluca	3040829	3627537	4	9
+adrasan villa evleri parlak	126. Sokak no 70, Kumluca	3046713	3629803	4	9
+Villa Emin Cafe & Bistro	Kemer	3047933	3641039		4
+Gulevin Villalari Yuzme Havuzu	Akdeniz Mahallaesi, Mezitli	3450041	3673225	24	9
+Kamelya World Holiday Village	Çolaklı Turizm Beldesi Side, Manavgat	3133381	3681173	4	9
+Beverly Hills Villaları Adavillas	Değirmendere Mahallesi Yavansu mevkii Ahmetpınar Cad, Kuşadası	2727589	3782240	32	9
+Armonia Holiday Village and Spa	Kemer Mevkii, Bodrum	2726939	3696365	4	9
+Dibek Homes Villa and Hotel	Dibek Homes Sitesi, Zeybek Sk, Bodrum	2729978	3710018	4	9
+Seyrek Villakent Anadolu Lisesi	Kuğu Cad. No:2, Menemen	2693674	3860285	10	9
+Villa Küçük Ev Otel	iskele mhp. kordonboyucd no:171 colak cd. 588.sk iskele /burhaniye	2691750	3947893	4	9
+Karia Holiday Villas 2	Kleopatra Sedir Adasi Yolu Uzeri 48700, Marmaris	2826347	3697941	4	9
+villa vali Akyaka Apart	Villa Vali, Catalcam Sk. No 32 Akyaka mah, Ula	2833121	3705592	4	9
+Villa Port Cafe and Restaurant	Kaplıcalar Cd. No:10, Gönen	2765335	4011279	1	9
+Villa Estet Bağ Hotel	Merkez Cad. Atatürk Mah. No:317 Sandal Belediyesi Mevkii, 45170 Kula, Manisa	2859939	3856606	4	9
+Emlak Konut Villalari Marmaraereglisi	7003. Sk, Marmaraereğlisi	2788514	4097227	32	4
+Duru ŞİFa Termal VİLla	YUNUS EMRE MAHALLESİ ALPARSLAN CADDESİ NO:45AC, İhsaniye	3049297	3892993	4	9
+Bahşili Yeşil Vadi Villaları	Tulumtaş Mah, Gölbaşı	3266564	3974175		9
+Kasır Mimarlık - Villa Projeleri	İncek Mahallesi 4210 Caddesi No:46/1, Gölbaşı	3271054	3980223		9
+Villa Belde Sitesi Restaurant	Mimar, Ümraniye	2917797	4103136	1	9
+Villa polonez Butik hotel	atyaç çıkmazı, Beykoz	2921158	4111021	4	9
+Palace Kirkpinar Luxury Villas	Lale Sk. No:18, Sapanca	3022510	4069613	4	9
+Aydoğdun Inşaat Kıbrıs Villaları	Defne Sokak 43/2, İzmit	2991777	4078689		9
+Samsun Vılla Dugun Salonu	Fuar İçi, İlkadım	3634050	4129127		9
+Velic Village Kır Evleri	Er Caddesi 28, Şahinbey	3723268	3702823	4	9
+Villa Da Butik and Otel	Kazım Karabekir Cd. No:101, Artvin	4182643	4118829	4	9
+Villa Taraca Romantik Otel Alacati	7152. Sokak, Çeşme	2636571	3827676	4	9
+Villa Del Mar Hotel Assos	Assos sahil yolu, Kayalaralti mevkii, Ayvacik, Canakkale	2633422	3949080	4	9
+Göcek Villa Holidays - Göcek Hills	Fethiye	2895308	3676289	4	4
+The Wind Sycamore Holiday Villas in Belek	74. Sk. No:1A, Serik	3107308	3685708	4	4
+Augusto Villa Boutique Hotel and SPA	Iskele Sok no 4, Alanya	3186353	3658636	4	9
+Villa Sun Flower Aparts and Suites	Cüceler Sk. No:6, Alanya	3199572	3654910	4	9
+Sığacık Villa Teos Konuk Evi	128 sok, kaleiçi no:26, Seferihisar	2678613	3819444	4	9
+Havsa Vilayetler Hizmet Birliği Anaokulu	CUMHURİYET MAH. ALİ ÖZDEN CAD. NO: 4 İÇ KAPI NO: 1, Havsa Çk	2683225	4154697	10	9
+Saray Pera Villa Cafe & Restaurant	Çarşı Caddesi 16, Saray	2791984	4144089	2	9
+Sıtkı Usta Diclekent Villaları Şubesi	DİCLEKENT VİLLALARI, DİCLEKENT BULVARI, 257. Sk. No:1, Kayapınar	4017960	3794755	33	9
+ALCATRAZ ÇELİK KAPI VİLLA KAPI MODELLERİ	Kazım karabekir mahallesi Hekimsuyu Caddesi 815. Sk no:78, Gaziosmanpaşa	2891023	4108019		9
+Vilayetlere Hizmet Götürme Birliği Sevgi Anaokulu	3, Anadolu 1. Sk, Çorum	3496073	4055814	10	9
+Aşkar İzmir Prefabrik Ev - Çelik Villa Ev	İzmir Ankara Asfaltı 32 KM Çambel Mevki No: 376, Ankara Asfaltı Cd., Kemalpaşa	2750376	3844882		9
+Villablackseahotel	Sahil Caddesi 90, Arnavutköy	2870208	4133408	4	9
+Olivia village	Çanak Tatik Sitesi 207-343, Foça	2676742	3873005	32	9
+Pizza Villa	Atatürk Cd. No:50, Bayramiç	2661356	3980770	1	9
+Villa Princess	1 Ahu Hetman Hastanesi Arkasi, 169. Sk, Marmaris	2825486	3684858	4	9
+Apollo villaları	Ortaca	2864262	3683433	4	3
+Villa Özalp	No:, Kanalbaşı 1 Sk, Ortaca	2864186	3683111	4	9
+GreenLife Villa	Yunus Emre Caddesi, 1905 Sokak, Ortaca	2874709	3679841		9
+Villa Limon	Bezirgan Road, Kaş	2942130	3626773	4	9
+Villa Bakacak	Selimiye mah. Gemecit sok. B Blok 104-1, Marmaris	2809706	3670478	4	9
+Sığla Village	Yiğit (Krg) Sokak 25/1, Fethiye	2905358	3670553		9
+Villa Morchella	Köyü Cami, Ulugöl Sokak 6, Kaş	2955851	3643100	4	9
+Villa Corleone	Çavdır, Antalya	2936725	3635086	4	9
+Villa Patika	Kızıltaş Mevkii, Kaş	2942128	3626862	4	9
+Villa Patara	gelemiş mah. gedik sk, Patara, Kaş	2932104	3627414		9
+Mavikent Villaları	Mavikent Sahil, Kumluca	3031516	3630805		9
+Blue Village	Konyaaltı	3059078	3684013		3
+Villa Tulipan	Kaledibi Sk. No:6, Muratpaşa	3070502	3688361	4	9
+Villa Happ	İsmet Gökşen Caddesi 111A, Muratpaşa	3074394	3685865	33	9
+Villa Italic	1302. Sk. No:5, Muratpaşa	3070924	3688218	4	3
+Golf Village	Canada Caddesi 7, Serik	3098071	3688560	4	9
+Villa Kent	Cumhuriyet Cad, Güngören	2886401	4102066	4	9
+Bugi Villalari	Mezitli Kuyuluk Yol	3449791	3676495	4	9
+Birlik villaları	93109. Sk. No:6 D:10, Toroslar	3460795	3684353		3
+The Village Urla	Kekliktepe Mevkii İncirli Kümeevleri Sokak No:114/C, Urla	2679738	3834194		9
+Villa Cosy	No:12, Yamaç Sk, Bodrum	2729623	3711332	4	9
+Aspen Villalari	Merkez 46 Sokak No:109, Milas	2739407	3735199	32	9
+Villa Panorama	3046. Sokak 15, Selçuk	2737955	3795462	4	9
+Gümüştepe Villaları	Ata Cad, Nilüfer	2897051	4019751		9
+Villa'de Piar	Çerkezköy Caddesi 571, Silivri	2807754	4117990		9
+Vadikent Villalari	SİLLE AK MAH. SÜNBÜLLER SOK, Selçuklu	3249492	3795457		9
+Villa Gayrimenkul	Mahfesığmaz Mahallesi 79108 Sokak No:5/A Mert Apt. Zemin Kat No:11, Çukurova	3530908	3704300		9
+Pet Villas	Oğulbey Küme Evler 514/1, Gölbaşı	3278230	3968552	33	9
+Casta Villas	Samanlı Köyü Mahallesi, Yalova Termal Yolu, Botanik Sokak No:12	2923156	4063967	4	9
+Villa Nora	Kazanç Sk. no:5/1, Kestel	2934999	4015323	4	9
+Vilya sandalye	1. Akasya Sk. No:4, İnegöl	2953168	4007496	33	9
+Villa Mobilya	Dereboyu Cd. 94 / D, Mamak	3289400	3991265	33	9
+Villa Gudca	Gebze Caddesi 60, Dilovası	2979223	4090514		9
+Villa Özdilek	Irmak Sokak, İstasyon Cad. No:6, Sapanca	3022369	4069708	4	9
+Çınaraltı Villa	kutlu sokak no:1, Sapanca	3029090	4068577	4	9
+Gökdeniz Villaları	Mimarsinan Mah, Çekmeköy	2918785	4103251		9
+Akarca Villaları	Albay Karaosmanoğlu Caddesi 4, İzmit	2998686	4077276	4	9
+Troya Garden VİLla	Tümülüs Caddesi 1, Ezine	2615602	3976576	4	9
+Avrupa Kent Villaları	Kırklareli Yol Cad, Edirne	2665077	4161796		9
+Villa Rose Hotel	169. Sk. No:15, Marmaris	2825560	3684863	4	3
+Villas Colour Of Dalyan	Kıydan Sk. 4/A, Ortaca	2863346	3682812	4	9
+Sahin Villa Apart	323. Sk, Ortaca	2864817	3683954	4	3
+Villa Kizlan Ova	Kizlan Mah. No. 498, Datça	2771990	3676696	4	9
+Yuvam Villa Söğüt	Cumhuriyet Küme Evleri No:47 48700, Marmaris	2810034	3665261	4	9
+Kaş Tatil Villam	Uzun Çarşı Sokak 1, Muratpaşa	2964162	3619954		9
+Akkaya Valley Villa's	Gazi Bul, Dalaman	2882834	3686138	4	9
+Orka Village Hisarönü	Ata Cd. No:28, Fethiye	2913463	3657756	4	9
+Villa Lucia Kalkan	Villa Lucia, Istiklal Cadessi, Kaş	2941644	3627014	4	9
+Maji Village Hotel	Köyü Çıralı Mevki No:1, Kemer	3047224	3640325	4	9
+Kempinski Villas Belek	116. Kadriye Sokak 8, Serik	3099166	3686394	4	9
+Belek Tatil Villa	Atıf Zengin Caddesi 1, Serik	3106029	3686370	4	9
+Lara Hill Villas	Kemerağzı Mevkii - Lara Hill Villaları, Aksu	3084541	3688415	4	9
+Ganita Holiday Village	Konaklı Talip Kahraman Caddesi 07491 Alanya/Antalya	3188501	3658247	4	9
+Sand Village Apart	Cumhuriyet Blv, Manavgat	3135702	3680769	4	9
+Ters Villa - Upsidedownhouse	Sorgun Mahallesi Novamall AVM yanı, Manavgat	3142271	3678180		9

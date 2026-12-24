@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_28_37 2_27_40 2_27_38 2_29_40 2_40_37 2_39_38 2_32_37 2_28_36 2_31_41 2_37_37 2_34_38 2_40_41 2_26_39 2_35_38 2_38_37 2_41_37 2_30_36 2_35_41 2_34_40 2_41_38 2_42_37 2_32_40 2_32_39 2_41_39 2_25_40 2_29_38 2_43_38 2_27_39 2_34_37 2_26_41 2_28_41 2_28_40 2_27_41 2_29_37 2_30_38 2_35_37 2_37_40 2_36_41 2_31_40 2_33_40 2_30_40 2_43_37 2_27_36 2_29_36 2_37_36 2_30_39 2_32_41 2_31_36 2_35_36 2_30_37 2_39_41 2_27_37 2_34_36 2_42_38 2_32_36 2_33_36 2_31_38 2_29_41 2_31_39 2_29_39 2_33_39 2_34_39 2_39_39 2_37_41 2_28_38 2_28_39 2_42_39 2_36_37 2_36_36 2_33_41 2_31_37 2_32_38 2_33_37 2_33_38 2_35_39 2_40_40 2_37_39 2_38_39 2_35_40 2_30_41 2_34_41 2_36_35 2_36_39 2_36_40 2_36_38 2_37_38 2_38_38 2_39_37 2_40_36 2_39_36 2_40_38 2_35_42 2_38_40 2_39_40 2_38_41 2_41_41 2_41_40 2_42_40 2_43_39 2_44_39 2_44_37 2_43_40 2_42_41
+Konak Kültürevi	Yakut Sk. No:2, Nilüfer	2897868	4020890		9
+Kültür Koleji	Nilüfer Sk. No:2 D:1, Bakırköy	2884485	4099013	10	9
+Atatürk Kültür Merkezi	Sakıp Sabancı Bulvarı, Atatürk Kültür Parkı İçi, Muratpaşa	3066914	3688490		9
+Ataturk Kultur Merkezi	"Atatürk Meydanı, No: 49, Merkez", Uşak	2940097	3866843	21	9
+Atatürk Kültür Merkezi	Erol Kaya Cd No:201, Pendik	2923931	4087711		9
+Amerikan Kültür Konyaaltı	Banio Market, Uncalı Mh. Gazi Mustafa Kemal Bulvarı 121/11 Hasan, Konyaaltı	3062569	3688175	10	9
+Antalya Kültür Sanat	Şht. Binbaşı Cengiz Toytunç Cd. No:60, 07100, Muratpaşa	3070487	3688827	21	9
+Alanya Kültür Merkezi	İsmet Hilmi Balcı Caddesi 2, Alanya	3198902	3654447		9
+Leman Kultur Bistro	Cumhuriyet Cd. No:161, Bodrum	2743844	3703146		9
+Kültürpark Dörtler Restaurant	87, Gaziakdemir Mahallesi Çekirge Cad Reşat Oyal Kültürparkı D:4, Osmangazi	2904677	4019377	1	9
+Tayyare Kültür Merkezi	Osmangazi Atatürk Cad 6, 6. Uçak Sk. No:1	2906495	4018351		9
+Ördekli Kültür Merkezi	Haşim İşcan Cd, Osmangazi	2906830	4018768		9
+Caddebostan Kültür Merkezi	Haldun Taner Sk. No:11, Kadıköy	2906469	4096749		9
+Merkezefendi Kültür Merkezi	Yenişehir Mah. Şehit Öğretmen Yusuf Batur Cad. Fesleğen Sok, Merkezefendi	2905569	3776576		9
+İstanbul Kültür Üniversitesi	E5 Karayolu Üzeri Ataköy Yerleşkesi, Bahçelievler	2883213	4099130	11	9
+Esenler Kültür Merkezi	Mahmutbey Cd. No:33, Esenler	2886372	4105230		9
+Bahane Kültür Atölye	Elmalıçeşme Sok. 46A, Kadıköy	2903257	4099206	2	9
+Trabzon Kultur Dernegi	5, Fıstıklı Mescit Sk, Üsküdar	2904543	4103613		9
+Geoaktif Kültür Merkezi	Atıf Yılmaz Cd. No 16 Kat: 4, Beyoğlu	2898003	4103592		9
+Atlantis Kültür Sanat	Aziz Mahmut Hudai Cd. No:199, Meram	3243319	3788082		9
+Aksaray Kültür Merkezi	E-90 KARAYOLU ÜZERİ, Aksaray	3399821	3838021		9
+Niğde Kültür Merkezi	Dr. Sami Yağız Cd. No:55/A, Niğde	3467271	3796601		9
+Kore Kültür Merkezi	Paris Caddesi 74, Çankaya	3285715	3990110		9
+SEN Kültür Sanat	544. Sokak No:5/A, Serdivan	3036581	4078005	21	9
+Erdem Bayazıt Kultur Merkezi	Sakarya Bulvarı 235, Kepez	3070035	3691924		9
+Türkan Şoray Kültür Merkezi	1455. Sk. No:8, Muratpaşa	3072483	3686974		4
+Özel Bursa Kültür Okulları	322.Sokak 18/A, Nilüfer	2891998	4022405	10	9
+Muğla Teknoloji ve Kültür Koleji	37 Nolu Sok No:4, Menteşe	2836811	3719851	10	9
+Önder Babat Kültür Merkezi	Gönül Sk. No:16, Beyoğlu	2897451	4103058	2	9
+İstanbul Atatürk Kültür Merkezi	Mete Caddesi 2, Beyoğlu	2898805	4103665		9
+Museum Kültür Sanat Pub	İsmetinönü-1. Cadde 105, Tepebaşı	3050707	3978228		9
+Kivilcim Kultur Sanat Merkezi	AVGUNLU MEDRESESİ, GEVHERNESİBE MH. MİMARSİNAN PARKI İÇİ KÜMEEVLERİ, Kocasinan	3548331	3872368	33	9
+Çukurambar Kültür Sanat Merkezi	Safa Camii Külliyesi, 1428. Sk. No:2, Çankaya	3280913	3989584	21	9
+Dragos Amerikan Kültür Koleji	Piri Reis Cd. No:2, Maltepe	2914283	4091616	10	9
+Kovan Spor Kültürü Merkezi	Hızır Reis Sk. No:16, Maltepe	2915414	4091301	24	9
+Düzce Belediyesi Kültür Merkezi	Fevzi, Düzce	3119297	4082523	21	9
+Atatürk Kültür Parkı Restaurant	Zübeyde Hanım Blv. No:87, Gümüşhacıköy	3521915	4088125	1	9
+Kültür Cafe ve Kahvaltı Restoranı	kültür kafe, no 52 a, Kemaliye	3849677	3926147	2	9
+Fatsa Belediyesi Kültür Sarayı	Sahil Cad, Fatsa	3749331	4103548	21	9
+Kültür Tost Çay Evi	Piriçelebi Çarşı, Anafartalar Cd. NO:5, Rize	4051701	4102480	2	9
+Dadya Dostane Kultur Sanat Evi	65. sk No:9, Datça	2768636	3672319	1	4
+Yenişehir Belediyesi Atatürk Kültür Merkezi	Ali Kaya Mutlu Cad No:11, Yenişehir	3458734	3680421		9
+Şevket Sabancı Kültür ve Sanat Merkezi	Gazi Mustafa Kemal Bulvarı 77, Bodrum	2725960	3700128	21	9
+Pir Sultan Abdal Kültür Derneği	Uysal Sok. No:2 D:4, Ataşehir	2911646	4096889		9
+İzmir İl Kültür ve Turizm Müdürlüğü	1334. Sk. No:2, Konak	2713164	3842419		4
+Beylikdüzü Atatürk Kültür ve Sanat Merkezi	Cumhuriyet Caddesi, Beylikdüzü	2864218	4100193		9
+Biksad Bilim Kultur ve Sanat Dernegi	Mihrabat Cd. No:91, 34810, Beykoz	2907497	4109715	21	9
+Nar-ı Aşk Kültür ve Sanat Kafe	Mimar Sinan Sokak 6, Karatay	3250319	3786954	2	9
+Türk Japon Vakfı Kültür Merkezi	Ferit Recai Ertuğrul Caddesi 2, Çankaya	3282769	3984798		9
+Arif Nihat Asya Kültür Merkezi	Papağan Sk. No:3, Pendik	2926719	4087444	24	9
+Maltepe Yaşar Kemal Kültür Merkezi	Kışlalı Cd, Maltepe	2913209	4093158		9
+Sezai Karakoç Canik Kültür Merkezi	Canik	3635197	4126287		4
+Ardahan Dursun Akcam Kultur Evi	Koca Mustafa Paşa Caddesi 20, Ardahan	4270247	4111090	10	9
+Türkiye İş Bankası Kültür Yayınları Karşıyaka Kitabevi	Tuna Mahallesi Cemal Gürsel Caddesi No:218, İzmir	2711980	3845539	33	9
+Dokuz Eylül Üniversitesi Sabancı Kültür Merkezi	Mithat Paşa Caddesi 112, Konak	2712328	3841436		9
+Istanbul Kultur Universitesi Basın Ekspres Kampüsü	Bağcılar	2881024	4103608	11	4
+Özel Silivri Amerikan Kültür Dil Kursu	Havuzlu Kahve Sk. 5b Kat 4, Silivri	2824619	4107342	10	9
+Zeytinburnu Evlilik Ajansi - Kazlicesme Kultur Merkezi	Abay Cd. No:165, Zeytinburnu	2890830	4098717		9
+Kadıköy Barış Manço Kültür Merkezi-BMKM	Caferağa, Nailbey Sokak 27, Kadıköy	2902575	4098867		9
+MSGSÜ Tophane_i Amire Kültür Sanat Merkezi	Boğazkesen Caddesi 2, Beyoğlu	2898218	4102712	21	9
+Uskudar Amerikan Kultur Yabanci Dil Kursu	Selmani Pak Cd. No:32, Üsküdar	2901746	4102511	10	9
+Cafer Sadık Abalıoğlu Eğitim ve Kültür Vakfı	Sümer Mah. No:116, Çal Cd, Merkezefendi	2909676	3779268		9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Leman Kultur	Tuz Pazarı Sk. No:14, Osmangazi	2906668	4018393	2	9
+Köyüm Kültür	3821. Sk. No:36, Kepez	3065683	3690232		4
+Kültür Pansiyon	3807. Sokak, Kepez	3066158	3690483	4	9
+Kültür Kafe	Pamukkale	2909487	3776797	2	4
+Demsal kültürsanat	Barış mah. Peyami Safa sok. Semerkant Lıne AVM çarşı 1/9 85.dükkan, Beylikdüzü	2865062	4100574	33	9
+Analog Kültür	Seraskerci Çk. No:4 D:A, Beyoğlu	2897643	4102817	33	9
+Kalyon Kültür	Şair Nigar Sokak 20, Şişli	2899082	4105233	21	9
+Akustik Kültür	Aöf Adana Seyhan Bürosu, 62010. Sokak 16	3532901	3699527		9
+Sokak Kültür	Gazi Cad, Çorum	3496442	4055347	1	9
+Colombia Coffee Kültür	3805. Sk. 15 A, Kepez	3065956	3690273	2	4
+Mokka Cafe Kültür	3805. Sk, Kepez	3065863	3690276	2	4
+Ohannes Burger Kültür	3805. Sk. no:38/A Kaymakçıkaya Apt, Kepez	3065640	3690294	3	9
+Kültür Çorbacı Restaurant	Bahtılı Köyü Köyü/, 75. Yıl Cd. No:70, Kepez	3064903	3690758	1	9
+Amerikan Kültür Antalya	422. Sokak, Muratpaşa	3070629	3688977	10	9
+Leman Kültür Alanya	Mahallesi, Ahmet Tokuş Blv. No:42, Alanya	3201028	3654377		9
+Erdemli Kültür Merkezi	kultur merkezi alti, Erdemoğlu Blv. no 44, Erdemli	3430975	3660201		9
+Güzelyalı Kültür Merkezi	32. Sokak 4, Konak	2708242	3839741		9
+Leman Kultur Buca	Erdem Caddesi 122, Buca	2717523	3838865	2	9
+Gültepe Kültür Merkezi	2572. Sk. No:7, Konak	2717804	3841175		4
+Fransız Kültür Merkezi	Cumhuriyet Blv No:152, Konak	2713719	3843153		9
+Fransız Kultur Merkezi	İstiklal Caddesi 4, Beyoğlu	2898384	4103629	1	9
+İtalyan Kültür Merkezi	Meşrutiyet Caddesi 75, Beyoğlu	2897453	4103127		9
+Bergama Kültür Merkezi	Bergama	2717580	3911391		4
+Biga Amerikanca Kültür	Teceddüt Sokak 7, Biga	2724214	4022776	10	9
+Amerikan Kültür Bakirköy	Ebuziya Caddesi 63, Bakırköy	2887546	4097497	10	9
+Mudanya Kültür Sanat	Hanımeli Sk, Mudanya	2890434	4036168		9
+Kültürpark Metro İstasyonu	Kükürtlü, Osmangazi	2904067	4020031	30	9
+Ispirtohane Kultur Merkezi	8. Kısım, Bakırköy	2884441	4098493		9
+Sefaköy Kültür Merkezi	Tevfikbey Mh. Maslak Çeşme Cd. No:32-38 Küçükçekmece/İSTANBUL	2879760	4101524	13	9
+Akşemsettin Kültür Merkezi	Şair Cem Sokak 26, Fatih	2894087	4101782		9
+Altunizade Kultür Merkezi	Sırma Perde Sk. No:23, Üsküdar	2903863	4101837		9
+HalisKurtça Kültür Merkezi	Ressam Salih Erimez Cad No:46, Kadıköy	2907177	4098618		9
+Amerikan Kültür Gaziosmanpaşa	Asil Sokak 2, Gaziosmanpaşa	2891275	4105814	10	9
+Kafkara Kültür ve Sanat	Güllü Sk. 3/A, Gaziosmanpaşa	2891441	4105910	2	9
+Rusya Kültür Merkezi	Eski Osmanlı Sk. Dilan Sit. A Blok No:4 Kat:5 D: 9, Mecidiyeköy Yolu, Şişli	2899521	4106709	10	9
+Burdur Kültür Merkezi	Güzelleştirme Cd. No:3, Burdur	3028855	3772580		9
+Akatlar Kültür Merkezi	Zeytinoğlu Caddesi 8, Beşiktaş	2902750	4107856		9
+Garanti Kültür Merkezi	Cengiz Topel Caddesi 2, Beşiktaş	2903902	4108604	21	9
+Levent Kultur Merkezi	Çalıkuşu Sokak 10, Beşiktaş	2901862	4107623		9
+Boss Kültür Sanat	Melikşah Caddesi 64, Meram	3246450	3786881	2	9
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3058195	3775340	10	9
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3057489	3775472	10	9
+Emirdağ Kültür Evi	Çam Sk. No:1, Emirdağ	3115393	3901973		9
+Amerikan Kültür Etimesgut	2052. Cadde 8, Etimesgut	3265968	3994762	10	9
+MotİF KÜLtÜR Merkezİ	Nevşehir Caddesi 28/1, Ürgüp	3485119	3862595		9
+Atakule Amerikanca Kültür	Simon Bolivar Blv 5/2, Çankaya	3285598	3988493	10	9
+Elazığ Kültür Derneği	Şht. Barış Kırıcı Sk. No:99/2, Çankaya	3284404	3993102		9
+Altan Kültür Merkezi	Kış Sk. No:66/5, Yalova	2928233	4064227		9
+Incirli Kultur Merkezi	1. Karıncadere Sokak 4, Yıldırım	2907785	4018382		9
+Adalar Kültür Derneği	Çınar Cd. No:86, Adalar	2913233	4087272		9
+Hürriyet Kültür Merkezi	Abdi İpekçi Caddesi 31, Kartal	2922863	4090176		9
+Degirmendere Kultur Merkezi	Yali Mah, Gölcük	2977188	4071760		9
+Yakacık Kültür Merkezi	Samandıra Caddesi 1, Kartal	2922529	4091873		9
+Balkan Kültür Evi	Mehmet Ali Kağıtçı Sokak 59, İzmit	2990566	4076066		9
+Adıge Kultur Evi	Köprübaşı Ömer Efendi Köyü, Düzce	3103121	4082562	21	9
+Kultur Surucu Kursu	Atatürk Blv. No:31/B, Düzce	3116332	4084106	10	9
+Bartın Kültür Merkezi	Hendek Yanı Caddesi 198, Bartın	3234920	4162919		9
+Diyarbakir Kültür EVİ	Telgrafhane Sokak 17, Sur	4023565	3791339		9
+Mardin Kültür Koleji	Kültür Caddesi 17, Artuklu	4071527	3733017	10	9
+Taşköprü Kültür Evi	Gizlice Cami Sk. No:5, Taşköprü	3421119	4151059		9
+Kültür Eğitim Kurumları	Gültepe Mahallesi Eflatun Caddesi No:20 ESF Center Kat:2, Batman	4113600	3791523		9
+Çayeli Kültür Merkezi	Karadeniz Sahil Yol Yanı, Çayeli	4071763	4108570		9
+İl Kültür Ve Turizm Müdürlüğü	Cumhuriyet Caddesi 22A, Menteşe	2836643	3721132		9
+İl Kültür ve Turizm Müdürlüğü	Fatih Sultan Mehmet Blv. No:8, Süleymanpaşa	2752977	4097926		9
+Türkan Saylan Kültür Merkezi	Nar Sokak 5, Maltepe	2915660	4092458		9
+Uzunköprü Atatürk Kültür Merkezi	Uzunköprü	2668340	4124992		4
+Elazıglılar Kultur Ve Dayanisma Dernegi	Yüzüncü Yıl, Muratpaşa	3069521	3689124		9
+Acapella Kültür ve Sanat Akademisi	Güzeloba Mah. Çağlayangil Cad. No:19/A, Muratpaşa	3078445	3686145	10	9
+Mersin Kültür Eğitim Kurumları	52040. Sokak 15, Mezitli	3452629	3674942	10	9
+Yunus Emre Kültür Merkezi	64. Sokak 8, Etimesgut	3284732	3997906		9
+DİDİM AtatÜRk KÜLtÜR Merkezİ	1463. Sk. no:4, Didim	2726763	3736785		4
+Amerikan Kültür Dil Okulu	Güven mahallesi Onat Caddesi No:1 Kat:1-2 Şirinyer, Buca	2715232	3839208	10	9
+Kozalak Kultur Kitap ve Kafe	120. Sk. No:8/B, Buca	2716962	3839005	2	4
+Eren Kültür ve Sanat Merkezi	1403. Sokak 2A, Buca	2718239	3836821	21	9
+Mustafa Necati Kültür Merkezi	Ordu Cd. No:110, Karabağlar	2711191	3839757		9
+Ahmet Piriştina Kültür Merkezi	6223. Sokak 24, Karşıyaka	2709732	3847385		9
+Reha Yurdakul Kültür Merkezi	Şehit Turan Bayraktar Parkı, Burhaniye	2697711	3950291		9
+Elazığ Kültür ve Dayanışma Derneği	Bozkurt Cd. 29 A, Konak	2714745	3842429		9
+Sanart Kültür ve Sanat Merkezi	Mimar Sinan Mahallesi, Ziya Gökalp Bulvarı Alsancak Mahallesi 1434., Konak	2714776	3843541	10	9
+Nazim Hikmet Kültür Merkezi	Bahariye Caddesi, Ali Suavi Sk. No: 7, Kadıköy	2903040	4098923		9
+Nazım Hikmet Kültür Merkezi	Nazım Hikmet Kültür Mrk. İç Yolu, Yenimahalle	3277858	3996070		9
+Amerikan Kultur Dil Okullari	Mithatpaşa Cd No:34, Kütahya	2998454	3942209	10	9
+Bergama Kültür ve Sanat Vakfı	Atatürk Blv. No:54, Bergama	2717164	3911058		9
+EgeÜniversitesi Atatürk Kültür Merkezi	Mithatpaşa Caddesi 44, Balçova	2712596	3841550		9
+Biga Atatürk Kültür Merkezi	Kıbrıs Şehitleri Caddesi, Biga	2725135	4022915		9
+Özel Amerikan Kültür Anaokulu	2393. Sk. No:16, Efeler	2780883	3785012	10	4
+Cihanoğlu Bilgi Ve Kültür Evi	Çankaya Caddesi 50, Efeler	2783983	3785324		9
+Bülent Ciğeroğlu Kültür Salonu	Akhisar	2782825	3892406		4
+Baris Manco Kultur Merkezi	Reşit Paşa Cd. No:63, Avcılar	2872034	4098016		9
+Burç Kültür & Gösteri Merkezi	Altıparmak Caddesi 53, Osmangazi	2905226	4018967		9
+Bursa Yasam Kulturu Muzesi	3. Başar Sokak 9, Osmangazi	2905817	4018101	21	9
+Karabaş-ı Veli Kültür Merkezi	5. Çardak Sokak 2, Osmangazi	2906353	4017910		9
+Bursa Gokdere Kultur Merkezi	Kayhan Mh. Kayhan Cd, Osmangazi	2907163	4018383	21	9
+Bursa Nilufer Kültür Koleji	Bayraktepe Sk. No:6, Nilüfer	2895200	4021099	10	9
+FSM Kültür Kurs Merkezi	Neşe Sk. No:4, Nilüfer	2898168	4022865	10	9
+Bayburtlular Kültür ve Yardımlaşma Derneği	Osman Kavrakoğlu Sk, Süleymanpaşa	2750094	4098414		9
+Özgecan Aslan Kültür Merkezi	Bahadır Sk, Beylikdüzü	2867348	4097713	10	9
+Kültür Sitesi Düğün Salonu	2001. Sk. No:64, Merkezefendi	2898646	3778817		4
+Büyükçekmece Atatürk Kültür Merkezi	Gazi Mustafa Kemal Cad No:43, Büyükçekmece	2859226	4101752		9
+Özel Bilim Kültür Koleji	Şht. Öğretmen A. Nafız Özbağrıaçık Sk. No:14, Bahçelievler	2886844	4100632	10	9
+Çerkezköy Atatürk Kültür Merkezi	İstasyon Cd. No:1, Çerkezköy	2799704	4127798		9
+Cem Karaca Kültür Merkezi	"Carousel, Halit Ziya Uşaklıgil Caddesi 1", Bakırköy	2888077	4098055		9
+Zeytinburnu Kültür ve Sanat Merkezi	Temmuz Meydanı, Semiha Şakir Cd. No:15, Zeytinburnu	2890330	4099596	21	9
+Of Hayrat Kültür Ve Yardımlaşma Derneği	Ahmediye Cd. No:44, Fatih	2894582	4101381		9
+Araştırma Ve Kültür Vakfı (AKV)	Horhor Caddesi 4, Fatih	2895144	4101396		9
+Erdem Beyazıt Kültür Merkezi	Çinçin Dere Caddesi 78, Güngören	2887718	4102867		9
+İbb Bağcılar Kültür Merkezi	Ebubekir Kuran Kursu, Esenler Caddesi 50, Bağcılar	2886980	4103352		9
+Akabe Kültür Ve Eğitim Vakfı	Kahalbaşı Sokak 51-55, Fatih	2892925	4102292		9
+İstanbul İlim ve Kültür Vakfı	Cüce Çeşmesi Sokak 6, Fatih	2895909	4101385		9
+Samil Egitim ve Kultur Vakfi	Bahariye Cd. Yeğiner Sitesi A Blok No:37 D:70, Kadıköy	2902855	4098704		9
+Istanbul Kafkas Kultur Dernegi	Nuhkuyusu Cd No: 110, Üsküdar	2903523	4102059		9
+Sadri Alisik Kultur Merkezi	Cihangir, Ağahamam Cad. Ağa Han No:1, Beyoğlu	2898199	4103172		9
+Çınar Kültür ve Sanat Merkezi	Atıf Bey Sk. No:5, Üsküdar	2904261	4100991	21	9
+Gazi Eğitim ve Kültür Vakfı	İsmetpaşa Caddesi 53, Sultangazi	2889704	4110363		9
+Trump Kültür ve Gösteri Merkezi	Mecidiyeköy Yolu Cd. Trump Alışveriş Merkezi No:12, Şişli	2899260	4107012		9
+Mustafa Kemal Kültür Merkezi	Uğur Mumcu Caddesi 8, Beşiktaş	2902794	4109232		9
+Sosyal Yasam Ve Kultur Merkezi	Pelitlibağ Mah, Pamukkale	2909493	3776813	2	9
+Isparta Belediyesi Kultur Merkezi	Hilmi Çakmakçı Cd. No:51, Isparta	3054831	3776471		9
+Hasan Polatkan Kültür Merkezi	No:, Çolpan Sk. No:1, Odunpazarı	3050909	3976597		9
+Cafe Golduck Fal ve Kültür	Altın Sk. No:11a, Tepebaşı	3051117	3977735	2	9
+Kahverengi Kultur Sanat Cafe	Bekir Avlupınar Cd. 12-B, Kütahya	2998750	3942466	2	9
+Akademi Kültür Ve Sanat Atölyesi	63011. Sokak 7B, Seyhan	3532838	3700411	21	9
+Turgut Özal Kültür Merkezi	Turgut Özal Caddesi 94, Çekmeköy	2922658	4103068		9
+T.C. Kültür ve Turizm Bakanlığı	İsmet İnönü Blv. No:32, Çankaya	3282275	3991570		9
+Nergiz Kultur Sanat Merkezi	Kızılay Mahallesi Menekşe 1 Sok No: 10-BD, Çankaya	3285217	3992283		9
+Zulfu Livaneli Kultur Merkezi	Şht. Mustafa Doğan Cd No:35, Çankaya	3286000	3987614		9
+Adnan Menderes Kultur Merkezi	İstasyon Cad, Darıca	2940578	4077773		9
+Umraniye Atakent Kultur Merkezi	Atakent Atakan Cad, Üstündağ Sk. No:2, Ümraniye	2910592	4101696		9
+Hasan Yılmaz Kültür Merkezi	Enver Paşa Cd. No:11, Kartepe	3003056	4069170		9
+Süleyman Demirel Kültür Merkezi	Akasyalar Cd, İzmit	2997619	4076596		9
+Sakarya Kafkas Kültür Dernegi	Ozanlar Mahallesi, Prof.Dr.Sebahattin Zaim Bulvarı No:3 - Esmer, Serdivan	3037144	4079270		9
+Düzce Kültür Eğitim Kurumları	2328. Sokak 7, Düzce	3118064	4084595	10	9
+Meclis Kültür Sanat Merkezi	Cumhuriyet Alanı No:2, Antakya	3616082	3620274		9
+Osmaniye Amerikan Kültür Anaokulları	Prof. Dr. Alper Akınoğlu Caddesi 9/2B, Osmaniye	3622396	3705317	10	9
+Özel Kültürlü Çocuk Anaokulu	Atakent Blv. NO:95 A/B, Atakum	3624233	4134251	10	9
+Cemil Şensoy Kültür Merkezi	Kızılay Cad Çarşamba	3672721	4119917		9
+Şehitkamil Kültür Ve Kongre Merkezi	17 Nolu SKK Kapı 9/ Şehitkamil Gaziantep Karşıyaka	3735905	3707953		9
+Şair Nabi Kültür Merkez	Atatürk Blv 64 A, Haliliye	3879123	3715818		9
+Mavera Ilim ve Kultur Dernegi	Emniyet Cd. Yıldız Apt No:36A Daire:11, Haliliye	3880394	3717168		9
+Daktilo Kultur ve Sanat Cafe	808. Sk, Kızıltepe	4059497	3719044	2	4
+Real Akademi Kultur ve Sanat	Islahhane Caddesi No:44 Kat 3, Ortahisar	3971991	4100717	10	9
+Ordu Kültür Sanat Merkezi	Org. İbrahim Fırtına Blv, Altınordu	3790547	4098335		9
+İsmail Kahraman Kültür Merkezi	Cumhuriyet caddesi, Rize	4052477	4102509		9
+Pazar kültür ve sanat evi	Karadeniz Caddesi, İş Bankası Yanı, Başar Telatar İş Hanı, Kat: 3, Pazar	4088759	4118055		9
+Bitlis Kultur Ve Kongre Merkezi	Hüsrevpaşa Mah, Bitlis	4213031	3843152		9
+Anka Kültür Sanat Merkezi	Mareşal Fevzi Çakmak Cd. No:16, İpekyolu	4339622	3849815	21	9
+Foca Reha Midilli Kultur Merkezi	Foça	2675546	3866872		4
+Romm Coffee Kültür Coworking & Atelier	Terra Manzara, 75. Yıl Cd. No: 3H D:1, Kepez	3065154	3690277	2	9
+Amerikan Kültür Derneği Dil Okulları	Çınar Sk. No:11, Odunpazarı	3051702	3977491	10	9
+Amerikan Kultur Dernegi Dil Okullari	Şaban Yılmaz Cd. No:11A, Talas	3553906	3869743	10	9
+Aydın Kanza Parkı Kültür Salonu	100 Yıl Blv No:27, Muratpaşa	3069407	3689120	20	9
+Antalya İl Kültür Ve Turizm Müdürlüğü	Anafartalar Caddesi 31, Muratpaşa	3069626	3688818		9
+Alata Bahce Kulturleri Arastırma Enstitusu	201 BLV. Silifke Cad, Yenişehir	3434680	3662924		9
+Davutlar Alevi Kültür Derneği ve Cemevi	Zeytin Sk, Kuşadası	2729282	3773196	8	9
+Pir Sultan Abdal Kültür Derneği	No:20, 6. Asker Sk, Yıldırım	2914664	4018693		9
+Tarihi Havagazı Fabrikası Kültür Merkezi	Umurbey Mahallesi, Konak	2715178	3844018		9
+Kırım Türkleri Kültür ve Yardımlaşma Derneği	Akkoyunlu Sk. No:48, Fatih	2893738	4101411		9
+Bornova Ugur Mumcu Kultur Merkezi	156. Sokak 4, Bornova	2721641	3846192		9
+Aydın Kültür ve Turizm İl Müdürlüğü	Hisar Cd. No: 2, Efeler	2782944	3785110		9
+Nâzım Hikmet Kültür Merkezi - İzmir	Nâzım Hikmet Kültür Merkezi İzmir - Konak Sineması Anafartalar	2713020	3841833		9
+Balıkesir Salih Tozan Kültür Merkezi	Gazi Bulvarı 43, Karesi	2788740	3964854		9
+Susurluk Belediyesi Kültür Düğün Sarayı	Demokrasi Cd, Susurluk	2816748	3991793		9
+Mehmet Akif Ersoy Kultur Merkezi	"Bağcılar Teknik ve Endüstri Meslek Lisesi, 197. Sokak"	2884695	4102954	21	9
+Bursa Açık Hava Tiyatrosu Kültürpark	Reşat Oyal Kültür Parkı, Osmangazi	2904146	4019664		9
+Amerikan Kultur Yabanci Dil Kurslari	Yılmaz Büyükerşen Blv No:38, Tepebaşı	3051200	3978292	10	9
+Yahya Kemal Beyatlı Kültür Merkezi	Fatih Sultan Mehmet Bulvarı 8, Süleymanpaşa	2752988	4097928		9
+Misi Kadinlari Kultur ve Yardimlasma Dernegi	Misi Cd, Nilüfer	2897008	4017714		9
+Işıldak Kültür Sarayı Düğün & Davet	Haramidere Caddesi 4, Beylikdüzü	2867241	4100544		9
+Istanbul Kultur Universitesi Hukuk Fakultesi	Dumlupınar Cd. Yanyolu No:22, Bahçelievler	2884071	4099231	11	9
+Yayla Camii Egitim ve Kultur Vakfi	Gülter Hanım Sk. No:6, Bahçelievler	2886019	4100245	8	9
+Bağcılar Amerikan Kültür İngilizce Kursu	428. Sk. No:5 Kat:1-2, Bağcılar	2885548	4103279	10	9
+Fatıh Ali Emiri Kültür Merkezi'Nde	Laviola Istanbul, Akşemsettin Caddesi 52, Fatih	2893975	4101955		9
+Cenan Eğitim Kültür ve Sağlık Vakfı	Kırtay Sk. No:7, Fatih	2894275	4102269		9
+Tarık Zafer Tunaya Kültür Merkezi	Beyoğlu	2897510	4102853		4
+Hazar Egitim Kultur ve Dayanisma Dernegi	Yenidershane Sok. No:8, Üsküdar	2903082	4102269		9
+Kastamonu Eğitim Kültür ve Spor Merkezi	Dervişzade Sokak No :8, Fatih	2894143	4103868		9
+Liszt Enstitüsü Macar Kültür Merkezi	İmrahor Caddesi 23B, Kağıthane	2896837	4107341		9
+Pamukkale Universitesi Kongre ve Kultur Merkezi	Pamukkale Ünv	2910612	3773943		9
+Meram Şehir Ve Yaşam Kültürü Müzesi	Dutlu Cd. No:111, Meram	3241658	3783848	21	9
+Yunus Emre Kultur Ve Sanat Merkezi	İki Eylül Caddesi 61, Odunpazarı	3052035	3977056		9
+Yunus Emre Kültür Ve Sanat Merkezi	Erol Kaya Caddesi 21, Pendik	2922177	4087958		9
+Amerikan Kültür Anaokulu Çayyolu-Ümitköy	1927. Cadde 30, Çankaya	3270463	3989029	10	9
+Kayseri İl Kültür ve Turizm Müdürlüğü	Hoca Ahmed Yesevi Bulvarı 42, Melikgazi	3549841	3871745		9
+Gölbaşı Kültür, Sanat ve Eğitim Derneği	377. Sokak 11, Gölbaşı	3280508	3979202	21	9
+Anatolia Eğitim Kültür ve Bilim Vakfı	Strazburg Cd. No:44 D:10, Çankaya	3284918	3992705		9
+Kültür Varlıkları ve Müzeler Genel Müdürlüğü	Fevzi Paşa Mah. Cumhuriyet Bulv. II. Meclis Binası Yanı, Ulus, Altındağ	3285099	3994143		9
+Hunat Hatun Kültür Ve Sanat Evi	Sivas Bulvarı 1, Kocasinan	3549097	3872106	32	9
+Kafkas Kulturu Yoresel Ev Yemekleri	Hunat mahallesi uçak sokak dünya iş merkezi altı katlı otopark, Uçak, Kocasinan	3549455	3872200	1	9
+Amerikan Kultur Yabanci Dil Okullari	332. Sk. No:1/201, Düzce	3116367	4084228	10	4
+Yalova İl Kültür ve Turizm Müdürlüğü	Kurtuluş Sk. No:3, Yalova	2927183	4065790		9
+5. Mevsim Kültür Sanat Merkezi	Cuma Sk. No:9, İnegöl	2950469	4007507		9
+Ilke Akademi Egitim ve Kultur Vakfi	Adnan Menderes Blv. Majesty Plaza No:37 D:kat 3-4, Pendik	2923572	4088521		9
+Kozyatağı Kültür Merkezi Konferans Salonu	Buket Sk. No:16, Kadıköy	2909191	4096955		9
+Zübeyde Hanim Öğretmenevi Ve Kültür Merkezi	Küçükbakkalköy, Ataşehir	2910770	4098253		9
+Atasehir Mustafa Saffet Kültür Merkezi	Şehit Cahar Dudayev Caddesi 56, Ataşehir	2908132	4099571		9
+Şeyh Edebali Kültür ve Kongre Merkezi	Bilecik	2997775	4015442		4
+Amasya İl Kültür ve Turizm Müdürlüğü	Atatürk Caddesi 39, Amasya	3583659	4065611		9
+Leyla Atakan Kültür Ve Eğitim Merkezi	İzmit	2993999	4076030		4
+Sakarya Il Kultur ve Turizm Mudurlugu	İstiklal Mah. Sanayi Cad. Necdet Bel İş Merkezi, No:10 Kat:2, Serdivan	3037971	4077272		9
+Çamlık Eğitim Kültür ve Çevre Vakfı	Kışla Sokak 11, İzmit	2995241	4076634		9
+Duzce Il Kultur Ve Turizm Mudurlugu	İstanbul Cd, Düzce	3115548	4083995		9
+Osmaniye İl Kültür ve Turizm Müdürlüğü	45102. Sk No:4, Osmaniye	3622393	3705489		4
+19 Mayis Kültür ve Dayanışma Derneği	19 mayis	3608271	4149454		4
+Turk Arkeoloji ve Kulturel Miras Enstitusu	Atatürk Blv. No:24, Şahinbey	3737601	3706277		9
+Kastamonu İl Kültür ve Turizm Müdürlüğü	10 Aralık Caddesi 22/1, Kastamonu	3377870	4137646		9
+Bartın Amerikan Kültür Dil Kursu	141. Sk. No:15/A, Bartın	3232605	4163313	10	4
+Malatya İl Kültür ve Turizm Müdürlüğü	Kongre ve Kültür Merkezi, İnönü Cd. No:197, Yeşilyurt	3828687	3834731		9
+Hamamizade İhsan Bey Kültür Merkezi	Sümer Sokak 1, Ortahisar	3973116	4100627		9
+Ahmet Arslan Kültür Ve Kongre Merkezi	Şehitler Mah, Kars	4306548	4058229		9
+Alevi Kültür Dernekleri Altınoluk Şubesi ve Lokali	Tekçam Cd. No: 149, Edremit	2675555	3956991		9
+Ortaca Ülkü Ocakları Eğitim Ve Kültür Vakfı	Cengiz Topel Cd. No:67, Ortaca	2876603	3683612		9
+Ingiliz Kultur Muratpasa Yabanci Dil Kursu	Şarampol Cd Karadeniz İş Hanı No:108 Kat:5 D.506, Muratpaşa	3070057	3689459	10	9
+Mersin Amerikan Kültür Yabancı Dil Kursu	Güvenevler Mah. Dumlupınar Cad. Doğan Yıldız İş Merkezi E Blok Kat:3, Yenişehir	3458708	3678279	10	9
+Mersin Zaza Dil Kültür ve Tarih Derneği	118. Cd, Akdeniz	3463412	3680088		4
+Aliağa İngiliz Kültür Yabancı Dil Kursu	Hükümet Cd. No:10 K:3, Aliağa	2697188	3880282	10	9
+İngiliz Kültür Yabancı Dil Kursu Aydın	Hükümet Bulvarı 33, Efeler	2784375	3784993		9
+Gazi Mustafa Kemal Ataturk Kultur Merkezi	Zihni Derin Cd. No:45, Menteşe	2837679	3721138	21	9
+Kultur 23 No Lu Aile Saglıgı Merkezi	Akıl Sokak 3, Nilüfer	2895970	4020255	6	9
+LÜLeburgaz AmerİKan KÜLtÜR DerneĞİ DİL Okullari	Acı Çeşme Sokak 8, Lüleburgaz	2735226	4140685	10	9
+KÜLtÜR Kolejİ (SaĞLik LİSesİ & Anadolu LİSesİ)	Atatürk Cd. No.113, Çerkezköy	2799746	4129461	10	9
+Yıldız Teknik Üniversitesi Kongre ve Kültür Merkezi	YTÜ Davutpaşa Kampüsü, Esenler	2889584	4102319	11	9
+Taksim Amerikan Kültür Yabancı Dil Kursu	İstiklal Cd. Aznavur Pasajı No:108 Kat:7, Beyoğlu	2897680	4103334	10	9
+Hacı Bektaş Veli Anadolu Kültür Vakfı	Denizgöre Mahallesi Subaşı İş Merkezleri B Blok No:-21-31, Altınova	2948374	4067279		9
+Sisli Amerikan Kultur Yabanci Dil Kursu	Merkez Mahallesi, Abide-i Hürriyet Cd BlackOut Şişli Avm, A Blok	2898724	4106485	10	9
+Österreichisches Kulturforum Istanbul / Avusturya Kültür Ofisi	Köybaşı Caddesi 44, Sarıyer	2907030	4112610		9
+Kütahya Belediyesi Hezar Dinari Kültür Merkezi	Tatlıdil Sokak 9, Kütahya	3003395	3939496		9
+Seyhan Belediyesi Yaşar Kemal Kültür Merkezi	Turhan Cemal Beriker Bulvarı 57, Seyhan	3531944	3699138		9
+Develi Amerikan Kültür Yabancı Dil Kursu	Vatan Sokak 6 A-B, Develi	3548299	3839329	10	9
+İncek İngiliz Kültür Yabancı Dil Kursu	Misakı Milli Caddesi 2, Gölbaşı	3271777	3982346	10	9
+Amerikanca Kültür Dil Okulları Gölbaşı Şubesi	Seğmenler Mah, Gölbaşı	3281281	3979226	10	9
+Çankaya Belediyesi Yaşar Kemal Kültür Merkezi	Zülfü Tiğrel Cd. No:3, Çankaya	3282809	3984691		9
+Institut français de Turquie / Türkiye Fransız Kültür Merkezi	Konrad Adenauer Caddesi 30, Çankaya	3286262	3986681		9
+Kartal Amerikan Kültür Yabancı Dil Kursu	Egemenlik Blv. No:21, Kartal	2918680	4088991	10	9
+Susehri Polat Deresi Kultur Ve Yardimlasma Dernegi	Bereket Sk. No:28, Pendik	2925790	4090657		9
+TC Kartal Belediyesi Soganlik Kultur Merkezi	Yusuf Efendi Sk. No:8, Kartal	2920514	4091532		9
+İbb Sancaktepe Dr.Kadir Topbaş Kültür Merkezi	Barbaros Caddesi 4, Sancaktepe	2924492	4101491		9
+Yenimahalle Amerikanca Kültür Yabancı Dil Kursu	Akın Caddesi 20, Yenimahalle	3280877	3996474	10	9
+İlim ve Hikmet Kültür Eğitim Dayanışma Vakfı	Pabuççular Mah. Yeni Bosna Cad. 696.Sk (Rumeli Köftecisi Sokağı), Adapazarı	3039732	4076804		9
+Serife Baci Ogretmenevi Doga Kultur Koyu	Budamis Mah, Kastamonu	3376606	4131627	1	9
+Unye Belediyesi Yasayan Kulturel Miras Muzesi	Hamidiye Mh. Hacı Emin cd, Aliçer Sk. No:2, Ünye	3728339	4113068	21	9
+Erzincan Amerikan Kültür Yabancı Dil Kursu	Atatürk Caddesi 24, Erzincan	3949248	3974913	10	9
+BAYDER - Bayburt Tarih-Kültür ve Edebiyat Derneği	Gençosman, Genç Osman Mahallesi Akşemseddin Caddesi, Muteber Sk., Bayburt	4022980	4025167		9
+Ordu Amerikan Kültür Yabancı Dil Kursu	Kazım Karabekir Cd. No: 18, Altınordu	3788104	4098474	10	9
+Bursa Turk-Fransiz Alliance Francaise Kultur Dernegi	Sanayi Cd. No:317, Nilüfer	2897667	4023558	10	9
+Özgen Berkol Doğan Eğitim Kültür ve Dayanışma Derneği	Safa Sk. No:20, Kadıköy	2903087	4098407		9
+Rumeli Türkleri Kültür ve Dayanışma Derneği Bayrampaşa Şubesi	Atışalanı Caddesi 16, Bayrampaşa	2890985	4103896		9
+Türkiye İş Bankası Kültür Yayınları Ulus Müze Kitabevi	Hacı Bayram Mahallesi Çam Sokak No:3, Ankara	3285497	3994261	33	9
+Gebze Batı Kültür Yabancı Dil ve Kariyer Kurumları	Körfez Caddesi 17, Gebze	2943343	4079386	10	9
+Özel Ataşehir Amerikan Kültür Yabancı Dil Kursu	İçerenköy Mah, Kayışdağı Cad. No:64, K. Bakkalköy Ataşehir İSTANBUL	2911516	4097851	10	9
+Ümraniye Belediyesi Nikah Sarayı Kültür ve Eğitim Merkezi	Atatürk Caddesi 63, Sarıyer	2911368	4103654		9
+Ümraniye Belediyesi Cemil Meriç Kültür ve Eğitim Merkezi	İstiklal Caddesi 28, Ümraniye	2914084	4101836		9
+Tosya Belediyesi Şehit Ömer Halisdemir Kültür Merkezi	H. Şht. Tğm. Y. Eracar Cd. No:57, Tosya	3406493	4100499		9
+Eskisehir Buyuksehir Belediyesi Ataturk Kultur Sanat ve Kongre Merkezi	Cumhuriyet Blv. No:104, Odunpazarı	3053331	3976697		9
+Anadolu Bilim Kültür ve Cem Vakfı Ümraniye Cem Evi	Bestekar Sokak 5, Ümraniye	2914302	4101768	9	9
+VKV Ford Otosan Gölcük Sosyal Yaşam Ve Kültür Merkezi	Ali Uçar Caddesi 14, Gölcük	2984980	4071359		9
+Ordu İli Aybastı İlçesi Kayabaşı Köyü Kültür Sosyal ve Yardımlaşma Derneği	Deniz Sk. No:11, Çekmeköy	2919264	4101863		9
+Kültür İlkokulu	Kültür İlkokulu, Şehitler Caddesi 21, Bolu	3160829	4074152	10	9
+Fuar Kültürpark	Konak	2714840	3842821	20	4
+İngiliz Kültür	Ali İhsan Paşa Blv. No:56, Efeler	2780877	3785185	10	9
+Kültür Matbaası	846. Sk. 1.Beyler No: 6/101, Konak	2713053	3841795		9
+Ege Kültür	Ekinoba Mah. Mustafa Kemal Blv. Marine Park Evleri No:25/1F, Büyükçekmece	2854267	4100283	33	9
+Kültür Pide & Lahmacun	3851. Sk. No:5/A 07090, Kepez	3065623	3690342	1	4
+Gultepe Kultur Merkezi	Eski Belediye Caddesi 2, Kağıthane	2899690	4107832		9
+Çiğli İngiliz Kültür	Anadolu Cd. No: 931 Kat: 1-2, Çiğli	2706660	3849100	10	9
+Kültür Mahalle Muhtarlığı	Şevket Özçelik Sk. No:13, Konak	2714124	3843332		9
+Megapol Kültür Merkezi	Atatürk Cd. 370-1 A, Konak	2714085	3843616		9
+Kültürpark İskele Café	Zafer Mah, Ödemiş	2799475	3823085		9
+Pazartesi Kültür Sanat	Sunullah Caddesi 10, Bandırma	2796999	4035197	2	9
+Yenikent Kultur Merkezi	"Dogan Arasli Caddesi, Emniyet Müdürlüğü Yanı, Kaymakamlık Karşısı, Esenyurt	2867798	4103967	33	9
+Balkan Kültür Derneği	İnönü Cd. No:126, Küçükçekmece	2877998	4099924		9
+Halkalı Kültür Merkezi	Küçükçekmece	2878582	4105490		4
+Kültür Kurs Merkezi	PTT Yanı, Akşemsettin Mahallesi Fevzi Paşa Caddesi, Şht. Kubilay Sk., Fatih	2894955	4101737	10	9
+Kültürlü Gençlik Derneği	Mahallesi, Dersiam Sokağı No:3A, Fatih	2894095	4102429	10	9
+Uygur Kültür Evi	Köprülü Mehmet Paşa Sk. No:32a, Fatih	2893420	4101394	33	9
+Kültür Kurs Bayrampaşa	Abdi İpekçi Cd. no:67, Bayrampaşa	2891218	4103777	10	9
+Amerikan Kültür Levent	Kasap Sokak 14B, Şişli	2901133	4106744	10	9
+Gürcü Kültür Evi	Selahattin Pınar Caddesi, Mevlüt Çvş. Sokağı No:4/5, Şişli	2899922	4106865		9
+Pamukkale Kültür Merkezi	3385. Sokak 4, Pamukkale	2909627	3776030		9
+Osmanlı Kültür Evi	Şahbaz Sk. No:2, Meram	3246405	3786745	2	9
+Kültür Park City	Ahmet Hamdi Göğüş Caddesi 13, Karatay	3253515	3787229		9
+Kongre Ve Kültür Merkezi	Odunpazarı	3048576	3975097		4
+Aksaray Kültür Evi	Meydan Mahallesi, Aksaray	3402366	3837360		9
+Aksaray Kültür Merkezi	E-90 KARAYOLU ÜZERİ, Aksaray	3403069	3836779		9
+Tenhada Sahaf Kültür	1057. Sk. no: 4/1, Aksaray	3402988	3837759	33	4
+Simit Teknesi kültürpark	şehitpolisbayal caddesi 20/2 A, Aksaray	3401050	3837004	33	9
+Nezih Kültür Merkezi	Başram No:, Şht. Rüştü Bayram Cd. No:2, Hacılar	3544956	3864432		9
+Erciyes Kültür Merkezi	Talas Bulvarı 65, Melikgazi	3552927	3869939		9
+Ankara Kültürevi Kafe	Konur Sok. No: 8/2, Çankaya	3285592	3991874	2	9
+MEC Kültür Merkezi	Şehit Keskin Sokak 15, Altındağ	3285743	3994464	24	9
+Filiz Kültür Kafe	Bayındır-1 Sk. 23/B No:23/B, Çankaya	3285720	3992196	2	9
+Mamak Kultur Merkezi	Talatpaşa Bulvarı 166C, Çankaya	3287595	3993429		9
+Şerifali Amerikan Kültür	Çamlık Mahallesi, İkbal Caddesi, Dinç Sk. No:9, Ümraniye	2912383	4099881	10	9
+Anadolu kültür anaokulu	Madenler Sokak 40, Ümraniye	2918963	4101011	10	9
+Aydıncık Kültür Evi	Çekerek Cd. No:12, Aydıncık	3528574	4013050		9
+Erdemir Kültür Merkezi	Sinema Yol Cad, Ereğli	3143919	4127148		9
+Vera Kültür Sanat	Bosna 4 sk No: 3A D:3B, Tokat	3654865	4033312	2	9
+Amerikan Kültür Kahramanmaraş	Trabzon Bulvarı 78, Dulkadiroğlu	3693453	3757399	10	9
+Gaziantep Kültür Koleji	15 Temmuz Mahallesi 148073 Nolu Sokak No:5 Şehitkamil	3733337	3707901	10	9
+Amerikanca Kültür Gaziantep	216. Cadde 8, Şahinbey	3732012	3703377		9
+Karataş Kültür Merkezi	Şahinbey	3734367	3701976		4
+Harran Kültür Evi	Harran	3903615	3686198	21	4
+Elazığ Kültür Park	elazığ kültür park	3920959	3867184		9
+Batman Kültür Merkezi	Zliqmliq Cad, Batman	4114083	3789915		9
+Bayraktar Kültür Merkezi	Musazade Mahallesi, Arhavi	4130655	4135099		9
+Hopa Kültür ve Sanatevi	Hopa	4142157	4139507		4
+Kasım Atatürk Kültür Parkı	Gazi, Gelibolu	2666613	4041693	20	9
+Hakan Çeken Kültür Merkez	75. Yıl Cumhuriyet Cd. 94 A, Urla	2676680	3832891		9
+Türkan Saylan Kültür Merkezi	Kıbrıs Şehitleri Caddesi 12, Konak	2714275	3843548	21	9
+Kahve Kültürü Cafe&Restaurant	Haşim İşcan Caddesi 6/a, Edirne	2658401	4166129	2	9
+Nart Kültür ve Sanat evi	At a narrow street behind Why not cafe, Yat limanıWhy notcafe, Marmaris	2827548	3685199	21	9
+Bülent Ecevit Kültür Merkezi	Ankara Caddesi 142, Kartal	2919574	4088628		9
+Hasim Iscan Kultur merkezi	Antalya Devlet Tiyatrosu, Muratpaşa	3070282	3690044		9
+Re22 Kultur ve Sanat Evi	Paşa Cami Sk. No:24, Muratpaşa	3070621	3688526		9
+Şemsa Pozcu Kültür Evi	Gazi Mustafa Kemal Blv. No:381, Yenişehir	3459417	3678266		9
+Narlıdere Atatürk Kültür Merkezi	Ahmet Taner Kışlalı Cd, Narlıdere	2699656	3839582		9
+Bodrum İngiliz Kültür Koleji	Seyit Onbaşı Cad. No: 44/2, Bodrum	2738708	3705061	10	9
+Bodrum Herodot Kültür Merkezi	Mimar Sinan Caddesi 47, Bodrum	2739608	3705064		9
+Ismail Cem Kültür Merkezi	7532. Sokak 241, Karşıyaka	2711197	3849612	24	9
+Yaşar Eğitim ve Kültür Vakfı	Şehit Fethibey Caddesi 120, Konak	2713442	3842793	10	9
+Altınova Atatürk Kültür Merkezi	Pazartesi Sk, Ayvalık	2678309	3922284	24	9
+Menemen Tiyatro Kültür Merkezi	Matmazel Güzellik Salonu, Atatürk Caddesi 42, Menemen	2707546	3860846		9
+Kültürpark 9 Eylül Kapısı	9 Eylül Meydanı Basmane, Konak	2714312	3842387	32	9
+Nazım Hikmet Kultur Merkezi	Özlüce, Nilüfer	2890086	4021983	4	9
+Nazım Hikmet Kültür Merkezi	Boru Çiçeği Sokak 2, Şişli	2898034	4106438		9
+Leman Hanım Kültürevi Cafe	Bakırhanı Caddesi 12, Tire	2773416	3808656	2	9
+Vali Yazıcıoğlu Kültür Merkezi	Efeler	2784523	3784007	21	4
+Kültür Garden Düğün Salonu	1365. Sk. No:65, Ödemiş	2799470	3823211		4
+Barış Manço Kültür Merkezi	7-8-9-10 Kısım Mah Ataköy, Kartal	2921271	4092482		9
+AVlu Kongre ve Kultur Merkezi	Altıeylül	2790164	3965250	21	4
+Saklıbahçe Kültür Evi Mustafakemalpaşa	Cumhuriyet Mah, Mustafakemalpaşa	2840235	4003969	2	9
+Reşat Oyal kültür parkı	Osmangazi	2904423	4019931	20	4
+Bursa Vakıf Kültürü Müzesi	Merinos Parkı, Osmangazi	2904952	4019912	21	9
+Gala Kültür Sanat Merkezi	Yaz Sk. No:2/A, Nilüfer	2897750	4020779	10	9
+Denizli Kongre Ve Kültür Merkezi	İzmir Asfaltı 5 Km, Merkezefendi	2905176	3781646		9
+Akif Emre Kültür Merkezi	Kandil Sk. No:6, Bahçelievler	2883222	4101926		9
+Çaygörenliler Eğitim ve Kültür Derneği	440. Sk. 27-1, Esenler	2886650	4106038		4
+Kultur Merkezi Saray Tekirdag	Vize Caddesi, Saray	2791877	4144480		9

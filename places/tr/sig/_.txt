@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_76 3_52_80 3_53_79 3_57_81 3_57_82 3_65_79 3_54_76 3_68_75 3_75_79 3_56_82 3_78_75 3_57_80 3_69_73 3_53_78 3_52_79 3_68_76 3_53_81 3_52_81 3_53_83 3_69_75 3_58_81 3_80_75 3_58_82 3_53_82 3_55_76 3_56_73 3_55_73 3_57_73 3_61_77 3_59_72 3_59_73 3_61_73 3_58_73 3_73_72 3_54_83 3_58_72 3_62_73 3_73_81 3_60_72 3_55_81 3_72_82 3_70_82 3_62_76 3_63_73 3_64_72 3_65_72 3_64_73 3_72_74 3_65_73 3_66_74 3_67_72 3_68_72 3_61_79 3_58_75 3_66_73 3_68_73 3_70_73 3_59_78 3_82_74 3_60_81 3_70_84 3_77_74 3_61_74 3_58_80 3_54_75 3_55_74 3_86_81 3_72_73 3_74_74 3_55_78 3_54_74 3_62_81 3_53_77 3_70_77 3_54_79 3_76_76 3_78_79 3_54_80 3_74_79 3_54_81 3_54_77 3_54_78 3_60_79 3_76_81 3_71_74 3_55_79 3_82_82 3_64_75 3_59_76 3_55_75 3_71_83 3_55_77 3_56_75 3_56_74 3_57_76 3_55_80 3_73_82 3_57_77 3_56_76 3_57_78 3_57_75 3_63_82 3_58_76 3_56_78 3_56_80 3_65_82 3_60_76 3_56_79 3_57_74 3_61_75 3_69_77 3_65_75 3_58_77 3_54_82 3_55_82 3_55_83 3_63_81 3_75_82 3_70_74 3_64_76 3_58_79 3_59_81 3_64_82 3_75_81 3_70_78 3_59_74 3_58_74 3_60_75 3_60_74 3_76_75 3_63_74 3_63_75 3_66_78 3_59_80 3_79_82 3_59_75 3_62_77 3_78_82 3_62_78 3_63_78 3_63_77 3_69_79 3_63_76 3_64_79 3_65_80 3_60_77 3_85_82 3_67_75 3_65_77 3_67_76 3_62_80 3_69_76 3_71_77 3_70_76 3_68_77 3_67_77 3_68_78 3_68_79 3_70_79 3_67_79 3_66_79 3_68_83 3_78_77 3_59_79 3_59_82 3_60_80 3_61_81 3_63_80 3_64_80 3_66_80 3_67_81 3_69_81 3_68_81 3_71_81 3_60_82 3_61_82 3_62_82 3_64_81 3_68_82 3_71_72 3_72_72 3_70_81 3_67_82 3_79_77 3_72_76 3_73_73 3_74_73 3_71_80 3_72_80 3_72_81 3_72_78 3_73_80 3_73_76 3_72_83 3_73_74 3_73_75 3_73_79 3_74_82 3_74_76 3_64_83 3_75_73 3_75_74 3_76_73 3_83_82 3_75_75 3_77_75 3_78_73 3_77_73 3_79_74 3_80_73 3_81_74 3_81_75 3_79_76 3_82_75 3_70_83 3_80_77 3_81_77 3_77_81 3_78_80 3_77_82 3_79_81 3_80_80 3_80_81 3_81_82 3_81_79 3_76_80 3_82_77 3_83_75 3_83_77 3_83_78 3_82_78 3_82_79 3_84_76 3_84_74 3_85_80 3_86_78 3_86_79 3_88_79 3_86_77 3_86_76 3_87_75
+Signature Alaçatı	2057. Sk. No:58, Alaçatı, 35930, Çeşme	2637697	3828071	4	9
+Maslakci Sigorta	167. Sk. No:13A, Karaman	3321266	3718180		4
+Pita Sığacık	126. Sk. No:7, Seferihisar	2678467	3819428	1	4
+No:17 Sığacık	Sıgacık Lokantası, Teos Caddesi 8, Seferihisar	2678667	3819501	1	9
+Sığacık Paradise	Aegean Region, Akkum Cd. no:9, Seferihisar	2678586	3819264	4	9
+Sığacık Lokantası	Akkum Caddesi 3, Seferihisar	2678615	3819303	1	9
+Lütfiye Sığacık	129. Sk. No:30, Seferihisar	2678665	3819413	1	4
+Körezli Sigorta	8. Sokak 22, Salihli	2813452	3848535		9
+Burcu Sigorta	Üniversite mahallesi Karanfil sok Yazıcı Apt, No 8, Avcılar	2870913	4099568		9
+Allianz Sigorta	Mareşal Fevzi Çakmak Sk. No:11A, Düzce	3115842	4083868		9
+AYC Sigorta	Volkan Konak Sk No: 8/A, Çatalca	2846275	4114373		9
+Fiber Sigorta	Hatboyu Çıkışı Sok. No:14 D:2, Bakırköy	2887510	4098060		9
+Ertenler Sigorta	Nato Cad, Mustafa Kemal Paşa Blv. No:144/A, Kocasinan	3549583	3873060		9
+Koray Sigorta	Mutaflar Çarşısı Sk. No: 25, Kastamonu	3377480	4137700		9
+Sigorta Hastanesi	İnönü Mahallesi, Ortahisar	3972100	4100165	6	9
+Rubi Platinum Sign	Gölcük Cad No:21, Alanya	3177644	3660600	4	9
+Cizgi Sigorta Alanya	Sugözü Caddesi 5B, Alanya	3199450	3654784		9
+Deniz Otel Sığacık	162. Sk. No:6, Seferihisar	2678201	3818928	4	4
+Foçalı Balık Sığacık	Seferihisar	2678462	3819390	1	4
+Monza Restaurant Sığacık	129. Sk. No:35, Seferihisar	2678677	3819490	1	4
+Signature Blue Resort	Esin Engin Sk. No:78, Kuşadası	2726495	3781994	4	9
+Türkiye Sigorta Enstitüsü Vakfı	Maçka Cad. No:35C K:2, Şişli	2899435	4104803	10	9
+Selçuk Yiğit Sigorta	Kamil Kara Blv. 252A, Kadirli	3609449	3736769		9
+Sığacık Monza House Otel	130. Sk. No:28, Seferihisar	2678531	3819345	4	4
+Uzman Sigorta Allianz Sigorta	Mustafa Kemal Blv. No:28B, Kırklareli	2722451	4173269		9
+KEMAL Tepretoğullari Sigorta Ltd.şti.	Bağ Sokak 19, Kadıköy	2903668	4100277		9
+Çelebiler Sigorta Aracılık Hizmetleri	368. Sk. No:1, Merkezefendi	2908218	3778496		4
+Acıbadem Sigorta Kozyatağı Şubesi	Saniye Ermutlu Sk. No:12, Kadıköy	2909783	4097560		9
+Anadolu Sigorta Genel Mudurluk	Çam Pınarı Sok. No:6, Beykoz	2909581	4108974		9
+Can-Atar Sigorta Aracılık Hizmetleri	Ziraat Bankası Haznedar Şubesi Üstü, Haznedar Mahallesi Bağcılar, Güngören	2886946	4100809		9
+Marjinal Sigorta - Allianz Yetkili Acentesi - İzmir	Yıldırım Beyazıt Mah, Fatih Cd. Karahan İş Merkezi No:1 Daire:201, Bornova	2718049	3843968		9
+Acıbadem Sigorta Kocaeli Şube Bölge Müdürlüğü	İnkılap Caddesi 8, İzmit	2988680	4076426	33	9
+by Sigorta	Hacı Kadın Mah. Atatürk Bulvarı, Unkapanı Cd. İMÇ 5. Blok No:66/5649, Fatih	2895993	4102113		9
+Sign	Adanaspor Apt, Atatürk Caddesi, 01120 Sokak, Seyhan	3532216	3700295		9
+Sığlanlar	Taşocağı Cd. No:9/A, Esenler	2886970	4105472	33	9
+Anadolu Sigorta	Atatürk Cd. No:92, Konak	2713214	3842567		9
+Siginak Hotel	Liman Yolu Sokak 64, Keşan	2653879	4061606	4	9
+Centalya Sigorta	Yasemin Caddesi 7D, Kepez	3066970	3692360		9
+Sigortarium Sigorta	Meltem Mahallesi Dumlupınar Bulvarı Basın Sitesi No:189 B Blok No:A, Muratpaşa	3066440	3688871		9
+Yıldız Sigorta	Cumhuriyet Cd, Serik	3110447	3691864		9
+Celebi Sigorta	Osmanoğlu Sk. No:7/3, Beyoğlu	2895974	4105244		9
+Gokce Sigorta	Alaiye Cd. Aslan Apt, Alanya	3200465	3655120		9
+Timurlar Sigorta	Hoca Ahmet Yesevi Blv. No:16, Bucak	3059122	3745708		9
+Özgünkaya Sigorta A.Ş	İnönü Cd. No:317 D:1, Konak	2710741	3840139		9
+Gaea Sığacık	137. Sokak 40B, Seferihisar	2678786	3819550	4	9
+Eker Sigorta	Sayman Cd, Tarsus	3489626	3691623		9
+Edremit Sigortacı	Akbank Karşısı, Çayiçi Cd. No: 1 D:G, Edremit	2702125	3959423		9
+Livane Sigorta	502/2. Sk 21/A, Karabağlar	2712324	3840307		4
+Özkanlar Sigorta	Şehit Pilot Üsteğmen, Şht. Plt. Ütğm. Türker Aydın Sk. No:49/A, Bayraklı	2718242	3845929		9
+Ozden Sigorta	Abdil Turan Cd. no:5, Alaşehir	2851645	3835046		9
+Gündoğdu Sigorta	Arslan İş Merkezi, Meriç Sk No: 8, Bahçelievler	2884488	4099239		9
+Cetin Sigorta	İnönü Cad. No:116 D:1, Karabük	3261397	4119317		9
+Signor Coffee	Ertuğrul Mah. Ahmet Taner Kışlalı Bulvarı 332. Sokak Göktaş Sit., Nilüfer	2891557	4022276	2	9
+Bursa Sigorta	Kaçar Sk, Nilüfer	2899360	4021775		9
+Capital Sigorta	Ressam Halim Sk. Kadir Has Plaza No: 7 / 45, Bahçelievler	2886403	4099623		9
+Özvarnalı Sigorta	Gülsor İş Hanı, Aziz Sk. No:20, Silivri	2824971	4107341		9
+Aday Sigorta	Albay Yunus Dirik Cd. No:50 D:14D, Silivri	2824928	4107637		9
+Allianz Sigorta	Akça Sk. No7, Adapazarı	3040736	4077598		9
+Sucu Sigorta	Atlas Çıkmazı Köşe Han No: 1 34672, Üsküdar	2901600	4102440		9
+Hisar Sigorta	Himmet İş Merkezi, Kısıklı Cd. No:27/1 D:C, Üsküdar	2904247	4102352		9
+Uçar Sigorta	Ömer Kalaycı Cd. No:1, Çaycuma	3207339	4142854		9
+Ada Sigorta	Sadabad Cd. No:42, Kağıthane	2897313	4108110		9
+Siar Sigorta	Apt. No 19 Kat 5 Daire 9, Kasap Sk, Şişli	2901203	4106780		9
+Ferko Signature	Ferko Signature Plaza, Büyükdere Cd. No:175 A Blok, Şişli	2901328	4107677		9
+Koza Sigorta	674. Sk. No:3, Pamukkale	2908982	3778127		4
+Yönet Sigorta	Gökçebayır Sk. No:6, Selçuklu	3249229	3788692		9
+WE Sigorta A.Ş	Hoşnudiye mahallesi 732. Sokak No:12/46, Tepebaşı	3050588	3978225		9
+Banaz Sigorta	Çevreyolu No:574, Tepebaşı	3045020	3979697	33	9
+Atakan Sigorta	Meltem Cd. No:3/A, Afyonkarahisar	3053935	3875940		9
+Opsion Sigorta	Yunus Emre Cd. 36A, Karaman	3322216	3718326		9
+7S Sigorta	10, Gazipaşa Blv, Seyhan	3532660	3699865		9
+Algan Sigorta	Çınarlı mah 61020 Sk Kazımbey Apt No:2 Kat 3 Daire 11, Seyhan	3532336	3699514		9
+Boroğlu Sigorta	1544. Cd. No:93/B, Etimesgut	3263343	3994862		4
+Destan Sigorta	İnönü Bulv. Yavuz İş Merkezi D:602-603, Melikgazi	3548370	3871918		9
+Güvenal Sigorta	Meneviş Sk. No:64/1 Aşağı, Çankaya	3285233	3989810		9
+Flaş Sigorta	Çankaya İzmir-1Caddesi, Menekşe-1 Sk. A Blok Moda İş Hanı D:129-130	3285304	3992352		9
+Bati Sigorta	KIRŞEHİR PASAJI, Mehmet Ali Yapıcı Blv. NO: 32/49	3416035	3914838		9
+Duyar Sigorta	Kızılırmak Cd, Melikgazi	3550444	3872216	17	9
+Aydemiryildiz sigorta	553. Sk. NO: 3, Çankaya	3286316	3987077		4
+Seyman Sigorta	700. Sk. No:6, Çankaya	3285801	3986875		4
+Yıltaş Sigorta	Zübeyde Hanım Mahallesi Tuna Han Kat:2 No:101/47, Altındağ	3285390	3995125		9
+Akay Sigorta	Beş Temmuz Cd. 6/A, İskenderun	3617165	3659022		9
+Kavacık Sigorta	Serpil Sokak 5, Beykoz	2908666	4109049		9
+Dgn Sigorta	Şht. Ömer Halisdemir Blv No:145, Keçiören	3287975	3997261		9
+Sigorta Vadisi	Turan Güneş Cd. No:749/B, İzmit	2997470	4079141		9
+Agca Sigorta	Prof. Muammer Aksoy Blv. Atlas İş mr No: 16/B, Şehitkamil	3737436	3706781		9
+Aksoğan Sigorta	Fahri Kayahan Bulvarı 40, Yeşilyurt	3832045	3835014		9
+Gokcen Sigorta	D400, Kızıltepe	4058370	3718771		4
+Aydemirler Sigorta	Haşimoğlu Sk. nNO:2/1, Ortahisar	3973259	4100584		9
+Çayeli Sigorta	Yenipazar Mah., Yaşar Yılmaz Cad. Eski Belediye Sit Altı, Çayeli	4072517	4108851		9
+Karacan sigorta acentesi	Finike	3014686	3630364		4
+Coskun Sigorta Aracilik Ltd. Sti.	Kızılsaray 79. Sokak Coşkun Apt No:2, Muratpaşa	3070134	3689342		9
+T&T Sigorta ve Emeklilik	TT Plaza, 2009. Sk. No:4A, Muratpaşa	3076377	3685029		9
+Fatma Özkan Sigorta	Huriler Sk. No:8/B, Alanya	3199039	3655068		9
+Barcın Grup Sigorta	Alaiye Caddesi 28A, Alanya	3200816	3655111		9
+AKIN Iletişim&SİGORTA	Atayurt Belediyesi Alti, Silifke	3403048	3638152	33	9
+BAOBAB Cafe Sığacık	TEOS MARINA CARSI, Akkum Cd. 4/6C, Seferihisar	2678333	3819164	2	9
+Dağ Sığacık Restaurant	137. Sk. No:108, Seferihisar	2678535	3820128	1	4
+Sığacık Yakamoz Pansiyon	127. Sk. 64/a, Seferihisar	2678674	3819560	2	4
+Radika Cafe Sığacık	129. Sk. No:29, Seferihisar	2678604	3819474	2	4
+Sığacık Vaziyet Ocakbaşı	136. Sokak, Seferihisar	2678534	3819478	1	9
+Lito Pansiyon Sığacık	127. Sk. no:29/2, Seferihisar	2678539	3819445	4	4
+Sıgacık Marina Apart	Akkum Cd. No:29, Seferihisar	2678519	3819159	4	9
+Sığacık Olive Hotel	Sığacık Cd. No: 8-10B, Seferihisar	2678715	3819429	4	9
+Anya Sigorta Acenteliği	İsmet İnönü Cd, Söke	2740451	3775316		9
+TARHAN SiGORTA AR.HİZM.	Uğur Mumcu Cd. No:23 D:11, Biga	2724249	4022778		9
+Sigorta Win Biga	Cengiz Topel Cd. No: 58/B, Biga	2724150	4022553		9
+Sığla Park Avm	Köyceğiz	2868929	3696535	19	4
+Köyceğiz SIĞLA PARK	Atatürk Bulvarı 75A, Köyceğiz	2868843	3696236	19	9
+Fatih Akyol Sigorta	Kırcaalı Cd No:29/A, Osmangazi	2906197	4019353		9
+Cankurtuluş Sigorta Aracılığı	Sakarya Mah Kıbrıs Şehitleri Cad Şevki İpekten Plaza D:106, Osmangazi	2906688	4019424		9
+Kırcalı Sigorta Ltd.Şti.	1. Hürriyet Cd. No:70 D:1, Osmangazi	2900697	4022002		9
+Sultan Sigorta Acenteliği	Osman Gazi Caddesi 9/b, Küçükçekmece	2879707	4103212		9
+Ulu Sigorta Acenteliği	Kıztaşı Cd. No:43 D:6, Fatih	2895152	4101698		9
+Şahruh Sigorta Acenteliği	Yüzer Havuz Sk. Perpa Ticaret Merkezi 1/1 B Blok Kat:13 Dükkan No:, Şişli	2896680	4105837		9
+Yigit Taylan Sigorta	Sırakapılar Mh. Prof. Dr. Nusret H. Fişek Sok., Mestes İşhanı No:3, Merkezefendi	2908326	3778120		9
+A Plus Sigorta	Şht. Ömer Taşer Sk. 13/A, Selçuklu	3247966	3787579		9
+Oran Grup Sigorta	Oğuz Yılmaz Cd. No:86/B, Sincan	3258080	3995408		9
+YNC Sigorta Acenteliği	Kırçiçeği Sk. No:5 D:B, Üsküdar	2908346	4101670		9
+The Sign Değirmen Hotel	Plaj Sk No:2, Şile	2960718	4117382	4	9
+Gokdemir Sigorta Acenteligi	Dervişoğlu Apt, Güler Sk. No:6, Bolu	3160005	4073465		9
+Sığınak Türkü Cafe	Müneccim Arif Sk. No:10, İzmit	2993697	4076423		9
+Danismend Sigorta Aracilik	Kuzey Yıldızı Mh. 100. Yıl Bulvarı No:38 Baran Plaza A Blok Kat:4, Canik	3635211	4127112		9
+Terme Lider Sigorta	Meyvelik Sk. NO: 8 D:8C, Terme	3697260	4120935		9
+Şapolyo Sigorta Ara Hiz Ltd Şti	Kervansaray Sokak 16, Edirne	2655634	4167551		9
+NEP Sigorta Aracılık Hizmetleri	219. Sk. No:13/A, Muratpaşa	3068602	3689271		4
+Feliz Mapfre Sigorta Acenteliği	Mithatpaşa Cd. No:1152, Konak	2708137	3839895		9
+Bolulu Hasan Usta Sığacık	Akkum Cd. No: 4/7, Seferihisar	2678388	3819167	33	9
+ERMİŞ BALIK EVİ Sığacık	Liman Caddesi 3, Seferihisar	2678503	3819283	1	9
+Sıgacık Avlu Kaleici Kafe	128. Sokak 14, Seferihisar	2678613	3819419	2	9
+Sığacık Evo Pansiyon ve Restoran	129. Sk. No:19, Seferihisar	2678653	3819419	4	4
+Signature Blue Resort Hotel	Esin Engin Sokak 66, Kuşadası	2726495	3781994	4	9
+Src SİGorta Aracilik Hz.Ltd.ŞTİ.	Menderes Cd. No:171, Buca	2715674	3839122		9
+Sigortacı Sigorta Aracılık Hiz Ltd Şti	İzmir Caddesi 102/a, Çiğli	2709531	3845583		9
+SELAS Sigorta Eksperliği Ltd.Şti.	Cemal Gürsel Caddesi 29, Karşıyaka	2712770	3846093		9
+Adabay Sigorta Akhisar Şubesi	13. Sokak 29D, Akhisar	2783757	3891969		9
+Vizyon16 GROUP Gayrimenkul Sigorta	Üçevler Burçak Sokak No:6A, 16120, Nilüfer	2895078	4020997		9
+Axa Sigorta-Doğancan Sigorta	Sanayi Cd. no 79, Nilüfer	2899645	4022022		9
+Sosyal Sigortalar Kurumu Kirklareli	Sungurbey CAD, Kırklareli	2721678	4173461		9
+DoĞRu TercİH SİGorta AcentelİĞİ	Kızıltoprak İstasyon Cd. No:26, Kadıköy	2904585	4098366		9
+Eureko Sigorta Genel Müdürlük	Ord. Prof. Dr. Fahrettin Kerim Gökay Cd. No:20, Üsküdar	2904412	4102086		9
+Doğa Sigorta Genel Müdürlük	Büyükdere Caddesi 243, Sarıyer	2902328	4111096		9
+Signature Hotels & SPA Ortahisar	Selimbey Cd, Ürgüp	3486222	3862400	4	9
+Simpaş Sigorta Darıca Şubesi	Tuzla Caddesi 180, Darıca	2937981	4077354		9
+Vizyon Sigorta Aracilik Hizmetleri AS	Kısıklı Mahallesi , Bosna Bulvar, Gurbet Sk. No:14, Üsküdar	2908007	4102815		9
+Sompo Sigorta Genel Müdürlük	Çam Pınarı Sok. No:10, Beykoz	2909611	4109002		9
+Akçakaya Sigorta Aracılık Hizmetleri	Fatih Blv. No:201A/1, Sultanbeyli	2927494	4096623		9
+Gozde Sigorta Omer Dursun	Merkez Mah Mareşal Fevzi Çakmak Caddesi No: 28/Ç HÜKÜMET KONAĞI, Gölcük	2982075	4072098		9
+Sigorta Vadisi Bekirpaşa Şubesi	28 Haziran Mahallesi Turan Güneş Caddesi, Üstünlük Sk. No:2/3, İzmit	2995107	4077265		9
+Orhun Sigorta Aracılık Hizmetleri	Avukat Hulusi Yazıcıoğlu Caddesi 10B, Safranbolu	3268231	4125042		9
+Aktan Sigorta Genel Mudurluk	Mahkeme Çarşısı Cad YENİ ÇARŞI NO 21/1, Sivas	3701864	3974755		9
+NED Sigorta Aracılık Hizmetleri	Çengeller Caddesi 9A, Kastamonu	3377951	4138017		9
+6 Sigma Egitim Kurumlari	Şelale Sk. No:29, Elazığ	3917682	3866533	10	9
+Ali Kandemir Sigorta Aracılık Hizmetleri	1477. Sk. no:3/b, Muratpaşa	3073496	3686858		4
+Sığacık Nena Balık Meze Restoran	Şadırvan Medanı No:15, Seferihisar	2678484	3819320	1	9
+Sigma Ağız ve Diş Sağlığı Polikliniği	Ordu Blv No:131, Karşıyaka	2710227	3847002	6	9
+Acibadem Sigorta Ege Bolge Mudurlugu	Vali Kazım Dirik Cd. No: 32/A, Konak	2713485	3842554		9
+Ağma Sigorta Aracilik Hizmetleri Ltd.şti.	Adnan Kahveci Bulvarı 50A, Bahçelievler	2886285	4100189		9
+Acıbadem Sigorta Bakırköy Şube Müdürlüğü	Cad. Sakızağacı Mah. No:52/b Arif Bey Iş Merkezi Giriş Kat, Bakırköy	2887868	4097861		9
+Mapfre Sigorta Istanbul Bolge Mudurlugu	Eğitim Vadisi Bul, Beylikdüzü	2864752	4098905		9
+Denizli Ata Sigorta Aracılık Hizmetleri	Cumhuriyet Cd, Merkezefendi	2908678	3778741		9
+Evren Güneş Sigorta Ve Aracılık Hizmetleri	1478. Cad. No:30 D:B, Etimesgut	3261202	3995387		9
+Sigorta Alemi Sigorta Aracilik Hizmetleri	ETİ ST, Alparslan Türkeş Blv. NO:319/B, Çukurova	3528622	3703768		9
+Akf Sigorta - Kayseri'nin Sigorta Acentesi	Hunat Mahllesi Şehit Yüzbaşı Sami Akbulut Caddesi Mavi Kule, Melikgazi	3549738	3871990		9
+Türe Sigorta Aracılığı Hizmetleri Ltd.Şti.	Demirtaş Cumhuriyet Caddesi 122A, Osmangazi	2910083	4026738		9
+The Sign Esentepe Hotel & Ski Center	Esentepe Mesireliği No:1, Gerede	3219276	4080494	4	9
+Emy Sigorta Aracilik Hizmetleri Ltd.şti	Abdullah Gül Bulvarı 179, Atakum	3626238	4133114		9
+AXA Sigorta Karadeniz Bölge Müdürlüğü	Kale Mahallesi Şükrü Efendi Sokak No:2 İlkadım Samsun	3633370	4129093		9
+Gold Sigorta Fatsa Aracılık Hizmetleri	DUMLUPINAR MH. GÜRSEL SK, Reşadiye Cd. NO:3/A, Fatsa	3750208	4102984		9
+Dörtel Sigorta Selçuk Acentesi ve Aracılık Hizmetleri	Siegburg Cd. 32 C, Selçuk	2737167	3794983		9
+Demirel Sigorta Aracilik Hizmetleri-Osman Demirel	Çarşı Caddesi 8, Bayrampaşa	2891102	4103459		9
+Burak Sigorta - Allianz Yetkili Acentesi - İstanbul	Şemsettin Günaltay Cd. No:108, Kadıköy	2908759	4096582		9
+Ufuk Şengün Sigorta - Allianz Yetkili Acentesi - Manisa	Abdil Turan Cd. No:1, Alaşehir	2851680	3835080		9
+SGK Emeklilik Hizmetleri & Sigorta Primleri Genel Müdürlüğü	Mithatpaşa Caddesi 7, Çankaya	3285695	3992565		9
+Allianz Sigorta - Mehmet Hanifi Erdoğan-Erdoğan Sigorta Aracılık Hizmetleri	İncili Pınar Mahallesi Gazi Muhtar Paşa Bulvari No:24, Gaziantep	3736781	3706903		9
+Sentop Sigorta	24. Sk. No:5 D:1, Marmaris	2827580	3685566		4
+Villa Sığla	Nadir Nadi Caddesi 76, Fethiye	2913036	3664986	4	9
+Karaca sigorta	152/1. Sk. No:17, Buca	2716550	3839093		4
+Hancı Sigorta	Hükümet Caddesi 17, Fethiye	2911237	3662097		9
+Aradığım Sigorta	1391. Sk. No:23B, Muratpaşa	3071653	3687898		4
+Caber Sigorta	Sinanoğlu Cd. İhsan Hilmi Eyiler Sitesi B Blok No:95, Muratpaşa	3074426	3686221		9
+Nationel sigorta	1976. Sk. no:11, Muratpaşa	3075703	3685704		4
+Akyol SİGorta	M.KALAYCI APT, Ali Çetinkaya Cd. NO:150/2, Muratpaşa	3071944	3688861		9
+Şanlı Sigorta	Yalı Sk, Alanya	3176807	3662326		9
+Kozalak Sığacık	Kozalak Sığacık, Seferihisar	2677507	3818053	1	9
+VUSLAT Sığacık	137. Sk. No:105, Seferihisar	2678563	3820123	1	4
+Kairos Sığacık	131. Sk. No: 10, Seferihisar	2678559	3819394	4	4
+Laika Sığacık	Sığacık, 128. Sokak Kaleiçi, No:17, Seferihisar	2678607	3819413	4	9
+Joy Sığacık	Sığacık Cd. 40 B, Seferihisar	2678788	3819567		9
+Uslu Sigorta	Mimar Kemalettin Cd. As Han No:6 No:89 K:3 D:5, Konak	2713709	3842334		9
+Güven Sigorta	Zeki Müren Sokak 1, Bahçelievler	2885001	4099642		9
+Bakar Sigorta	Artemis Caddesi 12/c, Bodrum	2743360	3703692		9
+Axa Sigorta	Osmanlı Blv. No:10, Pendik	2930902	4092907		9
+Mindos Sigorta	Orta küme evleri No: 53/3, Bodrum	2754195	3707804		9
+Alkan Sigorta	Cumhuriyet Cd. No:73, Şehzadeler	2743481	3861850		9
+Çağdem Sigorta	100. Yıl Teknik Lisesi Cd. No: 68F, Altıeylül	2789606	3963219		9
+Tolerans Sigorta	Ahmet Taner Kışlalı Bulvarı Göktaş İş Hanı No:34 A Blok Ofis:3, Nilüfer	2891494	4022258		9
+Efe Sigorta	İsmet Çatak Cd. KONUK PASAJI NO:63/D, Menteşe	2836893	3721558		9
+Ekolay Sigorta	Saka Sk. No:9, Süleymanpaşa	2750909	4097674		9
+Selcuklu Sigorta	Mustafa Kemal Paşa Cad. / Esenler Sokağı No:38 D:2, Bahçelievler	2884975	4100640		9
+Sigma Modules	Güzelce Mah. D-100 Karayolu Cad. No: 995, Büyükçekmece	2852564	4100980		9
+FARK Sigorta	Fatih Sk, Çorlu	2779776	4116235		9
+Allianz Sigorta	Beşiktaş Sk. No:2A, Kartal	2916591	4091090		9
+Allianz Sigorta	Konuralp Cd. No:42B, Bolu	3160144	4073663		9
+Ucar Sigorta	Kulis-2 Sk. GÜLTAŞ İŞMERKEZİ NO:1/A ZEMİN KAT, Kütahya	2998314	3942008		9
+Ordu Sigorta	No:1, Yıldız Sk. No:1, Altınordu	3787759	4098618		9
+Sektör Sigorta	Tacettinoğlu İş Merkezi, Ferah Sk. No:18 D:38, Gaziosmanpaşa	2891286	4105899		9
+Univia Sigorta	Tevfik Erdönmez Paşa Sokak, Esentepe Mahallesi, Gül Apartmanı No 2, Şişli	2900652	4106734		9
+Özbak Sigorta	Talatpaşa Cd. No:68 Kat:2, Kağıthane	2900386	4107890		9
+Biryildiz Sigorta	Atatürk Cd. No:18, Ilgın	3191867	3828286		9
+Akça Sigorta	Tabakhane Geçidi Cadde 4a, Karaman	3322066	3718136		9
+İmzan Sigorta	Uzun Çarşı Sk. No:3, Ereğli	3404780	3751361		9
+E-Plas Sigorta	Fuzuli Caddesi 61A, Seyhan	3533304	3699916		9
+Sea SİGorta	Ş.Mustafa Sağlam Cad No:20/1, Etimesgut	3261182	3994907		9
+Taşyürek Sigorta	Sokullu Mehmetpaşa Caddesi 81, Çankaya	3283713	3988559		9
+Rota3 Sigorta	Tunalı Hilmi Caddesi 79, Çankaya	3286131	3990694		9
+Zenith Sigorta	Sümer Sokak 1, Kadıköy	2909507	4097939		9
+Acibadem Sigorta	Ataşehir	2910555	4098083		4
+Sigortabin Sigorta	Ferhatpaşa Mahallesi Üsküdar Caddesi No:10-12/8 Bolkar Plaza, Ataşehir	2916401	4098073		9
+Kadim Sigorta Ltd. Şti.	Atatürk Mah. Karanfil Sokak Ümraniye İş Merkezi No:2 Kat:3 Daire 21	2909152	4102522		9
+Sirin Sigorta	Fatih Blv. 278/C, Sultanbeyli	2927614	4096527		9
+Bilkoc Sigorta	Altıparmak İşhanı, Kemal Milaslı Cd. No:4/12, Beypazarı	3192006	4016595		9
+Volkan Sigorta	Hürriyet 13.Sok No:13 VolkanSigorta, Çorum	3495251	4055062		9
+Vizyon Sigorta	Semerciler Mah. Dr. Nuri Bayar Caddesi Topçu İş Merkezi No: 3 Kat: 1, Adapazarı	3040002	4077564		9
+Sec Sigorta	Kuyumcuzade Blv. No:5, Düzce	3115215	4084713		9
+Marsi Sigorta	Cahit Zarifoğlu Caddesi 110B, Dulkadiroğlu	3693637	3757166		9
+MFG Sigorta	Şehit Ş. Ulaşer Caddesi 4, Tokat	3655306	4033564		9
+Karan Sigorta	Elmas Apt, Şanlıurfa Cd. No:1, Kızıltepe	4058420	3718797		9
+Sigorta Hastanesi	İnönü Mahallesi, Ortahisar	3970158	4100158	6	9
+Sofuoğlu Sigorta	Beş Ofis, Adres Maraş caddesi, Postane Sk. Kat 3, Ortahisar	3972470	4100658		9
+DemirözGrup Sigorta	Selimiye Mahallesi Dr, Dr. Mürüvvet Sıtkı Sk. no:24/A, Altınordu	3787714	4098214		9
+AYTAÇ Sigorta	kaptan paşa mahalesi inönü caddesi fevzi yılmaz iş hanı kat 1, Ardahan	4270361	4111256		9
+MAS Sigorta Çeşme	SEZEN CENTER, Atatürk Blv. 104G, Çeşme	2631171	3832679		9
+ARİ sigorta acenteliği	Muradiye Mh.Telli Çeşme Meydanı Muradiye Aralığı No:5, Uzunköprü	2668590	4126859		9
+Ideal Sigorta Kumluca	804 sokak, Kumluca	3029118	3637016		9
+Tanidik Sigorta Acenteliği	Portakal Çiçeği Bulvarı 36, Muratpaşa	3072629	3687337		9
+Bak Bi Sigorta	Keykubat Blv. Göktaş Apartmanı NO:72/C, Alanya	3200084	3655626		9
+Manavgat Önlem Sigorta	İbrahim Sözen Cd. No:19/2, Manavgat	3144965	3678760		9
+İnci Sigorta Acenteliği	184. Sk. No 37, Bornova	2720834	3846108		4
+Sığacık Antik Hotel	129. Sk. No:38, Seferihisar	2678689	3819448	4	4
+Nahide Otel Sığacık	133. Sk. 7/1, Seferihisar	2678633	3819475	4	4
+Zafer Cengiz Sigorta	824. Sk. No:16/A, Didim	2726782	3737462		4
+Aytemür Sigorta Tire	Belediye Hanı Cd. No:40/1, Tire	2773304	3808712		9
+Mustafa Güler Sigorta	Albay Şefik Cd. 42/C, Efeler	2784970	3783990		9
+Sultan Sigorta Acenteliği	iş Kemalpaşa Halkalı Caddesi, Osmanbey Sk. 9/B, Küçükçekmece	2879723	4100362		9
+Grup Cetinler Sigorta	Hacı Pervane Cd. NO:39 D:1, Silivri	2824722	4107464		9
+Atahan Grup Sigorta	M, HaydarASLAN İşMerkezi N:5K:1D:9 (eski Chp Parti Binası Yanı)Burçin, Silivri	2824624	4107342		9
+Simpaş Sigorta Çerkezköy	Gazi Mustafa Kemalpaşa Mahallesi fikret aksoy işmerkezi Gazi Mustafa, Çerkezköy	2800046	4128703		9
+Merka Sigorta Hizmetleri	Fahri Korutürk Cd. GÜR İŞHANI NO.39 KAT.3 Daire:76, Bakırköy	2887407	4097987		9
+Türkiye Sigorta Genel Müdürlük	Çayırçimen Sokağı No:7, Beşiktaş	2901431	4107979		9
+Ekrem Coşkun Sigortacılık	Musalla Bağları Mah. Düzyayla Sok. (Emniyet Müdürlüğü Karşısı), Gani, Selçuklu	3249821	3788704		9
+Premıum Sigorta Sincan	Malazgirt Sokak 14/a, Sincan	3257100	3995396		9
+Samet Doğan Sigorta	Atatürk Cd. 49-39, Kulu	3307360	3909201		9
+S P Cakir Sigorta	İstiklal Cd. No:18/A, Orhangazi	2930898	4048809		9
+Ay-Yıldız Sigorta	Esentepe Mahallesi, Anayurt Caddesi Yıldızdağı Sokak No 7/1-A, Kartal	2918166	4090850		9
+Çağdaş Sigorta Aracılık	Paşazade Sk. No:1, Kadıköy	2909908	4097075		9
+Emre Öztürk Sigorta	9/A, Camikebir Mah.Prof.Dr.Yunus Söylet Cad.No, Osmaneli	3001422	4035778		9
+Alpay Advertising Signs	İvedik organize sanayi, 1443. Sk. No:7, Yenimahalle	3273174	3998632		9
+Zonguldak Batuhan Sigorta	Zübeyde Hanım Sk. No:32A, Zonguldak	3179051	4145244		9
+Sadi Kotan Sigorta	T.C. Ziraat Bankası Yanı, Sefa İş Merkezi Kat:1 No:33, Sivas	3701675	3974953		9
+Mega Sigorta Aracılık	Pulur Mah, Sivas	3702639	3974450		9
+RFK Sigorta Bartın	Ahçeloğlu Sokak 11, Bartın	3233586	4163147		9
+Elazığ Sigorta Ltd.şti.	Pertek Sokak 11/c, Elazığ	3922601	3867665		9
+Asya Sigorta Mardin	13 Mart Mah. Ortadogu cad. Ortadogu sitesi altı Çay bahçesi karşısı, Artuklu	4072234	3732603		9
+Hayati Aktas Sigorta	Vakıflar İş Hanı B Blok 7 Ordu Cad, Erzincan	3949121	3974686		9
+Grup Gelişim Sigorta	Lise Caddesi 1B, Altınordu	3787703	4098367		9
+Mesut Çalpan Sigorta	KÖSEDAĞ APRT, Nevzat Güngör Cd. K:1 NO:1, Ağrı	4305187	3972090		9
+CCL Otomotiv Sigorta Emlak	Atatürk Caddesi 78/a, Edirne	2657554	4166514	33	9
+Sigma Rent a Car	124. Sk. NO:3 A, Marmaris	2826574	3685216		4
+Maritim Sigorta Aracilik Hizmetleri	91. Sk. No:24/B, Marmaris	2826607	3685576		4
+Sagamlar Sigorta Aracilik Hiz	Yeşilırmak Cd. No:58/A, Kepez	3071428	3692386		9
+Güven Yıldız Sigorta Acentesi	Zübeyde Hanım Cd. No:23, Manavgat	3145697	3678369		9
+İzmir Sigorta Aracılık Hizmetleri Ltd. Şti	4554. Sokak 14/a, Torbalı	2736146	3814846		9
+Güvenlim Sigorta Aracılık Hizmetleri	Eşrefpaşa Cd. No:411 D:391, Konak	2712917	3840445		9
+MZ Sigorta Aracilik Hizmetleri	5306. Sk. No:52/A, Yunusemre	2738253	3861510		4
+ORM Sigorta Aracılık Hizmetleri A.Ş.	Atatürk Caddesi 91, Bandırma	2798785	4033472		9
+EsBursa Sigorta Aracilik Hizmetleri	Şht. Er Bahattin Gündüzlü Sk No : 12 / B, Osmangazi	2895460	4027117		9
+Yıldırım Sigorta Aracılık Hizmetleri	1. Hürriyet Cd. No:78, Osmangazi	2900660	4022029		9
+Tek Sigorta Aracılık Hizmetleri	Yakuplu Mahallesi Osmangazi Caddesi, 38. Sk. No:1/4, Beylikdüzü	2867127	4098986		9
+Rasel Sigorta Aracılık Hizmetleri	Tonguç Baba Cd. Torium Evleri No: 21 Kat: 3 D:44, Esenyurt	2869022	4100453		9
+Demirci Sigorta Aracılık Hizmetleri	Adaş Sokak 35C, Uşak	2940577	3867832		9
+Ariner Sigorta Aracılık Hizmetleri	Yeni Sanayi 14. Sk. No 1, Lüleburgaz	2738045	4139719		9
+Allianz Sigorta - Öcal Sigorta	Ebru Sk. No:4F, Kadıköy	2905725	4098357		9
+Osmanlı Sigorta Aracılık Hizmetleri	İskenderoğlu Sk. No:23, Şişli	2898481	4106231		9
+IBS Sigorta ve Reasürans Brokerliği	Link Plaza, Eski Büyükdere Cd. No:3 K:1, Sarıyer	2901485	4110845		9
+Signature Pamukkale Thermal Hotel	125 Cami Sok No:26 / 1, Pamukkale	2910228	3795292	4	9
+ARG Sigorta Aracılık Hizmetleri	2. Küçük Sk. No:9/B, Uşak	2940457	3867773		9
+Fatih Gayrimenkul Sigorta Enerji	Rauf Denktaş Cd. no:39 E:e, Selçuklu	3248186	3788675		9
+Şeneller Sigorta Limited Şirketi	Marulcu Mahallesi, Kadınana Cd.(Ambaryolu Cd.) Açıkgözoğlu Sk., Afyonkarahisar	3054171	3875476		9
+Hola Mapfre Sigorta Acenteliği	Ceyhun Atuf Kansu Cd. Bayraktar Plaza No:114/D12, Çankaya	3281598	3989030		9
+Efe Sigorta Aracılık Hizmetleri	Hoşdere Cd. No:199 D:4, Çankaya	3285385	3988498		9
+Oncelik Sigorta Aracilik Hizmetleri Ltd. Sti.	Korkutreis Mahallesi Sezenler Caddesi Sezen Han No :9/16 Sıhhiye, Çankaya	3285154	3992627		9
+Tek Seansta Sigara Bırakma	Tevfik İleri Cd No:157/D, Pendik	2926494	4087502	6	9
+Seren Sigorta Aracılık Hizm.Ltd.Şti.	Bağdat Cad. NO :507 KAT :1 D:3, Maltepe	2914130	4091889		9
+Borsa Sigorta Aracılık Hizmetleri	Mithatpaşa Cd. No:197, Ümraniye	2911593	4102160		9
+Borsa Sigorta Aracılık Hizmetleri	Tabaklı Sokak No:2 D:4, Sancaktepe	2922854	4098562		9
+The Sign Sile Hotel & Spa	Uygur Cd. No:40/A, Şile	2957251	4116580	4	9
+Konyalı Sigorta Aracılık Hizmetleri	Hakkı Konyalı Sk. No:10/A, İzmit	2995300	4076783		9
+Alpgök Mapfre Sigorta Acenteliği	Lise Cd. No: 39, İlkadım	3633842	4128190		9
+Candan Sigorta Aracilik Hizmetleri	Yapı Kredi Bankası Karşısı, Camicedit Mahallesi, Cumhuriyet Cd., Merzifon	3546307	4087282		9
+Hisar Sigorta Taşköprü Şubesi	Atatürk Caddesi 36B, Taşköprü	3421321	4151230		9
+Azaklıoğlu Sigorta Aracılık Hizmetleri	Acısu Cd. No:27 Kat:1, Bulancak	3822800	4093653		9
+Bülent Turan Sigorta Acenteliği	Atatürk Cd. NO:13 D:1, Sinop	3515138	4202568		9
+ÖMER İNCİ Sigorta Merkezi	Erciş	4336524	3902374		4
+Antalya Damizlik Sığır Yetistiricileri Birligi	23, Vatan Blv, Muratpaşa	3068753	3690149		9
+Sığacık Villa Teos Konuk Evi	128 sok, kaleiçi no:26, Seferihisar	2678613	3819444	4	9
+Acıbadem Sigorta Mecidiyeköy Şube Müdürlüğü	Selahattin Pınar Caddesi 27/30 Dostlar Pasajı Mecidiyeköy, Şişli	2899949	4106862		9
+Dnb Global Sigorta Aracilik Hizmetleri Ltd. Şti.	Feritpaşa Mahallesi Muhtarlığı, Ulaş Baba Caddesi 28/C, Selçuklu	3249085	3788299		9
+Mapfre Sigorta Ankara Bölge Müdürlüğü	Cevizlidere Caddesi 1, Çankaya	3282085	3989475		9
+Gökhan Kar Sigorta Aracilik Hizmetleri	Çoşkunlar Cd. Altanlar apartmanı no 23BD, Kadirli	3610061	3737205		9
+Allianz - Volkan Salihoğlu Sigorta Aracılık Hizmetleri	İskele Mahallesi 93. Sokak No:1, Muğla	2768543	3672547		9
+Sığacık 80. Yıl Cumhuriyet Orta Okulu	Liman Cd. 2-1, Seferihisar	2678670	3819331	10	9
+Panorama Sigorta Aracılık hizmetleri limited şirketi	4571. Sk. No:16 A D:1, Torbalı	2736293	3815022		4
+Web sigorta İzmir BEF Karaçöl şube	Muharrem Candaş Sk. Hülya Apt No:18 Da:2, Karşıyaka	2710201	3845477		9
+Altın Ay Sigorta Aracılık Hizmetleri Ltd.Şti.	İzmir Bulvarı 159/b, Efeler	2782341	3784464		9
+Medica Mora Terapi Sigara Bırakma Merkezi	Ceylan Plus Ofis, Ahmet Taner Kışlalı Blv, Nilüfer	2891464	4022319		9
+Ufkum Sigorta Aracılık Hizmetleri Anonim Şirketi	762. Sk. No: 3, Gaziosmanpaşa	2890532	4107168		4
+Sigorta Center Group Konya Bolge Mudurlugu	Hava Lojmanlari Yani, Selçuklu	3250195	3789128		9
+HSC Global Sigorta Aracılık Hizmetleri Ltd.Şti	Belediye Sokak 11, Odunpazarı	3051916	3977145		9
+Sigorta Dernegi Egitim Dinlenme Tesisleri Dernegi	Kocatepe Mah. Mithatpaşa Cad. 62/12 Yenişehir, Çankaya	3285937	3991922	4	9
+İlkgirişim Sigorta Aracılık Hizmetleri Limited Şirketi	1865. Sk. No:1, Yenimahalle	3271748	3996770		4
+Mnk Kabul Grup Sigorta Aracılık Hizmetleri Ltd. Şti.	283. Sokak 5/c, Haliliye	3879956	3717802		9
+Sığlanlar Beko Yetkili Ana Bayi İstanbul Esenler Şubesi	Atışalanı Cd. No:151/A, Esenler	2887497	4105136	33	9
+Allianz Sigorta - Platin Sigorta Aracılık Hizmetleri Hayri Erdim Keskinpala	Yavuz Sultan Selim Blv. No:28, Beylikdüzü	2862390	4100180		9
+Sekerbank T A S Personeli Sosyal Sigorta Sandıgı Vakfı Saglık Unitesi	Atatürk Bulvarı 237, Çankaya	3285976	3990260	6	9
+SigacikPark	125. Sokak 6/1, Seferihisar	2682929	3827340	4	9
+SigortaBirimi	1324. Cadde 15, Çankaya	3282724	3989004		9
+Sade Sigorta	Sade Apartmanı, Atatürk Blv. No:84/A, Konyaaltı	3064231	3687405		9
+Sığla Village	Yiğit (Krg) Sokak 25/1, Fethiye	2905358	3670553		9
+Alper Sigorta	Meydan Mah. Halil Çıvgın Cad. Gürbüzler Sok. Ahmet Ali Ağa Apt. 2/15, Kumluca	3028621	3636652		9
+Form Sigorta	İsmet Paşa Cd. Tahıpazarı Mahallesi, 465. Sokak İnan Apt. No: 10/A D:6, Muratpaşa	3070431	3689145		9
+ÖZl SİGorta	Paşa Kavakları Cd. No:7/B, Muratpaşa	3071946	3687435		9
+Formül Sigorta	Fener Mahallesi Tekelioğlu Caddesi Şengül Apt, No: 39/B, Muratpaşa	3075228	3685288		9
+Signature Brand	Çağlayan Mah 2049 Sok Kaplan Apt No1 Daire2, Muratpaşa	3076851	3684806		9
+Vaveylas Sigorta	Sakarya Blv. NO:288/A, Kepez	3070716	3691861		9
+Özkaya Sigorta	Alaaddin Keykubat Bulv, Güzelbağ Yolu Yılmaz Apt Üzeri No: 19/H, Alanya	3186486	3659272		9
+Göker Sigorta	Mehmet Akif Ersoy Cd. No:3, Alanya	3198754	3655130		9
+Saruhan Sigorta	Alaca Cami Sokak No:3, Fatih	2895397	4100634		9
+Yıldırım Sigorta	İşler Caddesi 13A, Serik	3110118	3691579		9
+Yıldırım Sigorta	Kulaköy Cd, Çiftlik	3448502	3817508		9
+Gökbay Sigorta	Barbaros Bulvarı 4A, Yenişehir	3457602	3678146		9
+Manavgat Sigorta	Demokrasi Bulvarı No: 1059/1, Manavgat	3143946	3678149		9
+Gülcüler Sigorta	225. Sk. No:14/B, Bornova	2720008	3845902		3
+İDS Sigorta	Güzelyalı Mahallesi, 54. Sokak, Konak	2708484	3839681		9
+Sóet sığacık	Liman Caddesi 24, Seferihisar	2678442	3819331		9
+Sığacık Kahvaltı	137. Sokak 106, Seferihisar	2678670	3820142	4	9
+Bon Sığacık	136. Sk. no:20, Seferihisar	2678570	3819507		3
+Sığacık Mosque	131. Sk. No:2-4, Seferihisar	2678521	3819399	8	3
+Akuamarin Sigorta	Şht. Barış Akay Cd. No:16/5, Bodrum	2740294	3704381		9
+Yakın Sigorta	194. Sk. No:11 D:1, Buca	2717187	3839128		3
+Baz Sigorta	207/1. Sk. No:3 daire:4, Buca	2717887	3837609		9
+Yazgan Sigorta	Hacı Kadın Mahallesi Atatürk Bulvarı, Unkapanı Cd. İMÇ Blokları D:3., Fatih	2895882	4101847		9
+Sığırönü Mahallesi	Edremit	2702611	3959681		3
+Ankara Sigorta	Maşat Cd. N:12, Edremit	2701650	3959537		9
+Güven Sigorta	Bülent Ecevit Caddesi 50, Çan	2704998	4002811		9
+Penbegül Sigorta	Ertuğrul Cd. No:1/A, Menemen	2706869	3860839		9
+Sigorta Tower	Çolak İbrahim Bey Cd. NO:28/A, Bozüyük	3003587	3990497		9
+Can Sigorta	Uğur Mumcu Cd. No:35 D:6, Çankaya	3287397	3989182		9
+ŞİGÜ mahzen	201. Sokak 30, Selçuk	2743267	3794352		9
+Karcı Sigorta	Mehmet Akif Cd. No:9, Soma	2760464	3918080		9
+Alaşehir Sigorta	İbrahim Uslu Caddesi No:1, Alaşehir	2866180	3834015		9
+Emir Sigorta Ltd. Şti.	638. Sk no:15, Salihli	2813792	3848839		3
+Gursan Sigorta	Cumhuriyet, Cumhuriyet Myd. No:40, Demirci	2865474	3904514		9
+Arkaca Sigorta	89. sokak No:32/A, Güney	2906731	3816042		9
+Bicer Sigorta	Şht. Ömer Halisdemir Cd Birel Sitesi No:7 AA, Mudanya	2887307	4038118		9
+Babaç Sigorta	Avlu Cd. 11/5, Altıeylül	2790463	3965471		9
+Karasulu Sigorta	Lale 2. Sokak 1, Bahçelievler	2885682	4099889		9
+BerKer Sigorta	EKOL CENTER, Sayaca Cd. No:5 D:27, Beylikdüzü	2863045	4100824		9
+Gerz Sigorta	Çapa Sk. No:1 D:3, Güngören	2886597	4101196		9
+Sipahi Sigorta	Mescit Sk. 17a, Çatalca	2845976	4114253		9
+Kartürk Sigorta	İstanbul Cd. NO: 41 D:53, Bakırköy	2887679	4097865		9
+OBK Sigorta	Küçük Langa Caddesi 51, Fatih	2895066	4100690		9
+Sığınak Cafe	Muvakkıthane Cd. No:12, Kadıköy	2902396	4099020	2	9
+Brn Sigorta	Yeni Yol Cd. 22/A, Şişli	2898642	4106821		9
+Mass Sigorta	Sinanpaşa Köprülü Sokak Çelik İş Merkezi Kat:1 Daire:29, Beşiktaş	2900335	4104319		9
+Seba Sigorta	Mecidiyeköy Mah.Musa Dayı Sok, Mecidiyeköy Yolu Cd. Can İş Merkezi, Şişli	2899589	4106744		9
+Sigorta Aslan	1586. Sk. No:13/7, Merkezefendi	2908326	3777625		3
+Selçuk Sigorta	No:, Hastane Cd. No:6, Merkezefendi	2908385	3778123		9
+CBN Sigorta	saglık han, 496. Sk. No:13 kat5, Merkezefendi	2908369	3778220		9
+Ayışık Sigorta	Şerafettin Cd. No: 39/A, Karatay	3249630	3787313		9
+Arketik Sigorta	Arcadia Premier, Basın Şehitleri Cd. No:174/2, Odunpazarı	3048388	3977020		9
+Sığırcık Köyü		3147720	3914828		3
+Artı Sigortacılık	Camidibi Sokak 1, Kütahya	2998746	3942044		9
+Erdemsoy Sigorta	60. Sk. Özel İdare İşhanı Zemin Kat, Karaman	3322239	3718059		9
+Keskin Sigorta A.Ş.	Büyük Bölcek Cd. 76B, Aksaray	3401456	3837344		9
+Serhat Sigorta	Soyer Sk. No:32/A, Dörtyol	3622654	3683636		9
+Genesis Sigorta	Karataş Blv. 71/b, Yüreğir	3533815	3698284		9
+Emin Sigortacılık	Alparslan Türkeş Blv. METAŞ APT. A-BLOK, Çukurova	3528382	3704311		9
+Başkent Sigorta	Dumlupınar Bulvarı, Tepe Prime no:266 A Blok,D:61, Çankaya	3275550	3990910		9
+Envar Sigorta	Mevlevi Cd. Vakıf Bayrampaşa İşhanı Kat: 2, No: 206, Kocasinan	3548948	3872018		9
+Rfk Sigorta	Gün Sazak Cd. No:98, Melikgazi	3562188	3878712		9
+Tercan Sigorta	Tekin Sokak 6, Melikgazi	3561940	3878709		9
+Ömürcan Sigorta	Kazım Karabekir Cd. 132/49 D:50, Altındağ	3285495	3995112		9
+Nugay Sigorta	Güzeltepe, Güzeltepe Mahallesi, No:, Atatürk Blv. No:118 , 71200, Kırıkkale	3349811	3984917		9
+Burbay Sigorta	E1. Sokak 174, Yıldırım	2916998	4019641		9
+Akın Sigortacılık	İstiklal Cd. Gürle İş Merkezi, Gemlik	2915549	4043117		9
+Panda Sigorta	Demirtaş Sakarya Mahallesi, Osmangazi Cd. No:18-20A	2909215	4027190		9
+Ulubay Sigorta	ulubay sigorta, Tuzla	2929973	4085021		9
+Sigortam Cebimde	Anafartalar Cd. No:14 D:14, Kat:5, Kartal	2917603	4091191		9
+Sigortares Sigorta	Belediye Cd. No:20/4, Kartal	2918323	4089151		9

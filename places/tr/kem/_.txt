@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_62_73 3_57_80 3_58_81 3_55_77 3_57_82 3_71_79 3_53_77 3_70_78 3_63_82 3_78_77 3_62_81 3_73_76 3_55_78 3_59_74 3_70_76 3_76_73 3_76_75 3_68_79 3_68_78 3_53_76 3_53_79 3_52_80 3_51_80 3_65_79 3_54_76 3_61_79 3_69_81 3_71_83 3_77_75 3_82_74 3_68_80 3_70_77 3_86_77 3_64_83 3_56_77 3_53_78 3_55_81 3_52_79 3_59_80 3_53_81 3_53_83 3_53_82 3_52_83 3_58_75 3_69_73 3_72_82 3_73_75 3_71_77 3_72_74 3_81_74 3_74_74 3_58_82 3_61_73 3_55_79 3_58_80 3_57_81 3_64_75 3_60_77 3_61_77 3_70_74 3_70_73 3_77_74 3_80_75 3_78_79 3_79_81 3_56_73 3_59_72 3_58_73 3_60_74 3_60_72 3_60_73 3_65_82 3_66_74 3_81_82 3_62_77 3_62_76 3_58_77 3_67_75 3_67_72 3_62_82 3_54_79 3_55_75 3_61_72 3_65_75 3_56_76 3_66_79 3_82_75 3_63_73 3_65_72 3_64_72 3_55_82 3_74_76 3_64_73 3_66_73 3_67_73 3_68_73 3_76_81 3_60_76 3_55_83 3_60_81 3_72_73 3_64_79 3_70_81 3_61_75 3_86_78 3_85_80 3_54_75 3_54_78 3_54_74 3_56_75 3_58_78 3_54_73 3_76_80 3_68_75 3_63_80 3_74_79 3_71_72 3_54_77 3_54_80 3_54_81 3_60_78 3_55_73 3_55_74 3_83_83 3_56_80 3_55_76 3_70_83 3_56_74 3_57_76 3_57_75 3_56_78 3_55_80 3_56_79 3_57_79 3_54_82 3_54_83 3_56_82 3_73_72 3_71_74 3_73_79 3_59_81 3_58_74 3_60_75 3_61_74 3_63_75 3_64_74 3_59_78 3_59_76 3_61_76 3_60_79 3_79_79 3_62_78 3_87_75 3_63_76 3_64_76 3_68_74 3_68_76 3_69_75 3_67_76 3_69_77 3_66_78 3_67_80 3_60_80 3_61_80 3_64_81 3_62_80 3_65_80 3_63_81 3_69_80 3_60_82 3_61_82 3_61_81 3_65_81 3_68_82 3_70_82 3_72_72 3_71_81 3_74_73 3_71_78 3_72_75 3_72_77 3_73_80 3_86_76 3_73_74 3_76_76 3_73_81 3_73_82 3_74_82 3_74_77 3_67_82 3_64_82 3_75_74 3_75_73 3_76_74 3_76_78 3_77_78 3_79_74 3_77_79 3_79_78 3_79_77 3_79_76 3_75_81 3_66_83 3_69_83 3_70_84 3_69_82 3_77_81 3_78_81 3_78_80 3_79_82 3_78_82 3_77_82 3_75_82 3_80_80 3_80_81 3_81_81 3_82_81 3_83_75 3_82_79 3_85_75 3_85_77 3_86_79 3_89_74 3_82_82 3_83_82 3_83_80 3_84_82 3_86_81 3_85_82
+Akra Kemer	Atatürk Blv. No:24, Kemer	3055875	3660972	4	9
+Kemer Belediyesi	Yalı Caddesi 1, Kemer	3056829	3659931		9
+Kemer Idyros	121. Sokak, Kemer	3056210	3659919	4	9
+Milkbar kemer	128. Sokak 3, Kemer	3056344	3659923	2	9
+Antik Kemer	kirazlı yolu caddesi no 84/1, Kuşadası	2730697	3783651	1	9
+Kemal Usta	Caher Dudayev Blv No:139 D:B, Karşıyaka	2708974	3846607	1	9
+Ondo Kemerburgaz	İstanbul Cd. No: 91-93B, Eyüpsultan	2891290	4115908	1	9
+View Kemer Hotel	Göynük Mahallesi, Atatürk Cad. 58/1, Kemer	3056259	3673530	4	9
+Kemer Final Okulları	29. Sk, Kemer	3055274	3666999	10	4
+Baia Salima Kemer	Göynük Mah, Atatürk Cd. No:147-1 D:1, Kemer	3057018	3670634	4	9
+Hollywood Bar Kemer	Deniz Caddesi 1, Kemer	3056411	3660531		9
+Aura Club Kemer	Deniz Cd. No:3, Kemer	3056448	3660516		9
+Fame Residence Kemer	Deniz Cd. No:15, Kemer	3056622	3660297		9
+Tavuk Dünyasi Kemer	Merkez Şehit Piyade Er, 2246. Sk. No:7, Kemer	3056142	3660277	1	9
+Garanti Kemer Şubesi	Dörtyol Blv. No:26, Kemer	3055366	3660101	12	9
+Miarosa Kemer Beach	Miarosa Kemer Beach Otel, Sahil Cd. No:48	3057456	3656633	4	9
+Kemer Anadolu Lisesi	Şht. Er Mehmet Urhan Cd, Kemer	3053056	3658260	10	9
+Garanti Kemalpaşa Şubesi	İnönü Caddesi 13A, Kemalpaşa	2742181	3842564	12	9
+Kemalpasa Devlet Hastanesi	KIROVASI KÜME BULVARI /8/1 SK, Kemalpaşa	2740970	3843633	5	9
+Kemeraltı Antikacılar Çarşısı	874. Sk. 17 H, Konak	2713382	3841931	33	4
+Balıkçı Kemal Karaköy	Makaracılar Cd. No:3, Beyoğlu	2897036	4102251	1	9
+Kemal Usta Waffles	Caferağa Mah. Moda Caddesi Erdem Apt No: 180 / B, Kadıköy	2902292	4098131	33	9
+Sadrazam Kemal Restaurant	Karaağaç Cd No:86, Beyoğlu	2894211	4105254	1	9
+Kemerburgaz Bilim Okulu	Cebeci Sokak 7, Eyüpsultan	2889262	4118179	10	9
+Hill Garden Kemerburgaz	Bahçeköy Cd. No:81, Eyüpsultan	2892389	4116119	3	9
+Kemal Hatipoğlu İlkokulu	Güzelbahçe Sk. No:16, Meram	3250266	3785189	10	9
+Kemerhan Cave Suites	İstiklal Cd. No:73, Ürgüp	3490584	3862915	4	9
+Görele Kemençe Müzesi	M. Şevketbey Cd. No:49, Görele	3899973	4103682	21	9
+Mustafa Kemal Anadolu Lisesi	623. Sk, Konyaaltı	3065325	3687658	10	4
+Ulusoy Kemer Holiday Club	Ahu Ünal Aysal Cd No:11, Kemer	3056309	3666975	4	9
+Golden Rock Hotel Kemer	Kavaklı Cd. No:8/1, Kemer	3056403	3660220	4	9
+Dakapo Beach Club Kemer	Ayışığı Parkı İçi Dakapo, Yalı Cd, Kemer	3057440	3659916	1	9
+Swandor Hotels & Resorts Kemer	Sahil Cd. No 9, Kemer	3057780	3656890	4	9
+Maxx Royal Kemer Resort	Kiriş Mh., Kiriş Cad. No:88, Kemer	3058418	3657903	4	9
+Kempinski Hotel The Dome Belek	3 Sokak No: 8 D:7A, Serik	3099603	3686197	4	9
+Namık Kemal Secondary School	Dumlupınar Cd. No:2, Merkezefendi	2908010	3776828	10	9
+Burger King - Kemalpaşa Stadı	Kültür Merkezi, Kemalpaşa Stadı Cd. No: 15/D	2741612	3843011	3	9
+Akbank Kemalpaşa/İzmir Şubesi	Sekiz Eylül Mahallesi İzmir Caddesi No:38	2741153	3842943	12	9
+Kadriye Kemal Gürel İlkokulu	Plevne, Altıeylül	2789236	3962160	11	9
+Tekirdag Namık Kemal Lisesi	Öğretmenler Cd. No:24, Süleymanpaşa	2756187	4098446	10	9
+Ciragan Palace Kempinski Istanbul	Çırağan Cd. No:32, Beşiktaş	2901609	4104403	4	9
+KEMAL Tepretoğullari Sigorta Ltd.şti.	Bağ Sokak 19, Kadıköy	2903668	4100277		9
+Kemal Özkan Sünnet Sarayı	Meşeli Sok. No:25, Beşiktaş	2901178	4108780	6	9
+Ümran Diş Namık Kemal	Talatpaşa Cd No: 54, Ümraniye	2909516	4101577	6	9
+Özel Kemal Bayındır Hastanesi	23 Nisan Mah. 34. Sok. No: 35, Şahinbey	3733221	3704781	5	9
+Ali Kemal Aktürk İlkokulu	Onur Sk. No:4, Ortahisar	3969511	4100207	10	9
+Meşhur Ortaklar Çöpşiş Kemer/Beldibi	Molla Musa Cd. no:40/A, Kemer	3055639	3673658	3	9
+Ziraat Bankası Kemer/Antalya Şubesi	Yeni Mahallesi Dr.Derviş Eroğlu Dörtyol Bulvari No: 54 / 1 07980, Antalya	3054988	3660035	12	9
+Kempinski Hotel Barbaros Bay Bodrum	Hacıgiden Cd No: 33/1, Bodrum	2751053	3699278	4	9
+Gazi Mustafa Kemal Ilkogretim Okulu	Hal Caddesi 71, Gerze	3519754	4180355	10	9
+Tekirdağ Namık Kemal Üniversitesi Hastanesi	Namık Kemal Mahallesi Kampüs Caddesi 1/14, Süleymanpaşa	2758732	4099747	5	9
+Western Union - Garanti Gokturk Kemerburgaz	Istanbul Cad No30 A Blok Gokturk, Eyup, Istanbul, Istanbul, Tr, Eyüpsultan	2888515	4117788		9
+Fatma Kemal Timuçin Anadolu Lisesi	Kiçiköy Mah., Atatürk Bulv. No:75/B, Dirmit 1. Sk. No:3, Talas	3556131	3868907	10	9
+Kocatepe Mimar Kemal Anadolu Lisesi	Tunalı Hilmi Cd. No:2, Çankaya	3286200	3991502	10	9
+Maltepe Yaşar Kemal Kültür Merkezi	Kışlalı Cd, Maltepe	2913209	4093158		9
+Burger King - Yaşar Kemal Caddesi	Yaşar Kemal Cad No:158, Ağrı	4303277	3971910	3	9
+Mustafa Kemal Atatürk Karşıyaka Spor Salonu	Caher Dudayev Bulvarı 42, Karşıyaka	2707594	3847371	24	9
+Ramada Hotel and Suites by Wyndham Izmir Kemalpasa	Ankara Asfaltı Cd. 24 KM, Kemalpaşa	2736038	3846308	4	9
+Ziraat Bankası Mustafa Kemalpaşa Bursa Şubesi	Bursa Cd. No:24, Mustafakemalpaşa	2841001	4003660	12	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Sair Behcet Kemal Caglar Ilkogretim Okulu	Yeşilay Sokak 3, Beşiktaş	2902670	4107940	10	9
+Michelin - Abdullah Kemal Bilir Otomotiv Euromaster	Gölbucağı Mah. Yeni Sanayi Sitesi 138.Cad, Bartın	3231898	4164133	28	9
+DoubleTree by Hilton Antalya Kemer - All-Inclusive Resort	Atatürk Blv. No:28/1, Kemer	3055879	3661110	4	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+Sepe Natural Kemeralti Magaza Fabrika Satis ve Hizmet	882 Sokak No: 4 Kestanepazarı Camii Karşısı, Konak	2713473	3841986	33	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Metin Sabancı Baltalimanı Kemik Hastalıkları Hastanesi Acil Servisi	Baltalimanı Hisar Cd. 56-1, Sarıyer	2905360	4109655	6	9
+Koc Cag Kebap Ankara Mustafa Kemal- Cag Kebabi Ankara	Şht. Öğretmen Şenay Aybüke Yalçın Cd. No:7/C, Çankaya	3276623	3991058	1	9
+Kemerli Meyhane	1021. Sk. no:18/1, Çeşme	2630564	3832131	1	4
+Mysa Kemer	Ahmet Çavuş Cd. NO:17, Kemer	3055381	3661553	4	9
+Dedeman Kemer	Atatürk ve Demokrasi Bulvarı No:67, Kemer	3055617	3661376	4	9
+Diving Kemer	Kemer Marina	3057397	3660040		9
+Kemer Pastanesi	Lise Cd. No:4, Kemer	3056038	3659978	33	9
+Kemer Pide	489. Sk. No:2/40, Kemer	3055868	3660257	1	4
+Mall Of Kemer	Kemer	3054009	3659202	19	4
+Kemer Otogar	Cumhurıyet Cad, Kemer	3054328	3660062	30	9
+Kemalpaşa İlkokulu	Ordu Cd. No: 30, Suşehri	3809181	4016642	10	9
+Kemal Kuaför	Güzelhisar Mah. Adnan Menderes Bulvarı, 43. Sk. No:11 Kat:1, Efeler	2784514	3784434	33	9
+Kemalpaşa Belediyesi	İnönü Caddesi 111, Kemalpaşa	2743375	3842346		9
+Kemalpaşa Belediyesi	Kemalpaşa Belediyesi	4154642	4151712		9
+Bellona Kemalpaşa	İnönü Cd. No:20/A, Kemalpaşa	2742189	3842536	33	9
+Kemalpaşa Adliyesi	172 Sok No: 2, Kemalpaşa Merkez	2741828	3842773		9
+Kemalpaşa Öğretmenevi	Belediye Caddesi 1, Kemalpaşa	2741618	3842717	4	9
+Kemal Kutucu	872. Sk. No:19-21, Konak	2713528	3842060	33	4
+Keman Akademi	Alpay İzer Sok. No:4/B, Bakırköy	2887054	4099641	10	9
+Kemer İlkokulu	Şht. Mustafa Dündar Cd. No:6, Esenler	2888350	4105067	10	9
+Kemer Lostra	İstanbul Cad. Mesa Studio Plaza Alışveriş Merkezi No:42, Eyüpsultan	2888271	4118154		9
+Kemeralti Lahmacun	Dr, Doç. Dr. Halil Ürün Cd. Kızılkaya Ticaret Merkezi No:23/P, Selçuklu	3249758	3794778	1	9
+Kemeraltı Cami	Abidinpaşa Cd. No:2, Seyhan	3532575	3698636	8	9
+Kemerli House	340.Sokak No:6, Avanos	3483995	3871809	4	9
+Kemere Köprüsü	Küçük Liman Cad, Amasra	3238441	4175010		9
+Kemikpark Otel	Kırtepe Sokak 72, Bartın	3233250	4163614	4	9
+Kemikli Evi	Marangoz Sk, Sur	4023757	3791209	1	9
+Kemaliye Cami	Hasan Bey Cd. No:28, Gümüşhane	3947923	4045956	8	9
+Selahattin Kemerli Konserveleri	Mahallesi, Tersane Sk. No:2, Gelibolu	2667247	4040495		9
+Namık Kemal İlkokulu	Verimli Sok. No:9, Pendik	2927045	4088451	10	9
+Namik Kemal Ilkokulu	Cami Mah. Karaaslan Cd. No 2, Keskin Sk, Darıca	2937804	4076184	10	9
+Mustafa Kemal İlkokulu	Veli Yaşin Cd, Çanakkale	2641044	4015142	10	9
+Mustafa Kemal İlkokulu	Ceyhun Atuf Kansu Cd, Çankaya	3281693	3990170	10	9
+Kemal Usta Cigerci	Orhaniye Caddesi 2, Edirne	2655224	4167554	1	9
+Greenwood Kemer Resort	Ahu Ünal Aysal Caddesi 15/1, Kemer	3056251	3666663	4	9
+Quattro Mare Kemer	Sakıp Sabancı Caddesi 15, Kemer	3056326	3666653	4	9
+Corendon Playa Kemer	Başkomutan Atatürk Caddesi 195, Kemer	3057087	3668773	4	9
+Kemer Botanik Hotel	Amir Resort Hotel, Atatürk Bulvarı 50, Kemer	3055462	3661777	4	9
+Kemer Resort Hotel	Atatürk Bulvarı 24, Kemer	3055884	3660979	4	9
+Niks Club Kemer	Ay Işığı Plajı İçi, Yalı Cd, Kemer	3057379	3659903		9
+Kemer Liman Başkanlığı	Yalı Cd. No:7/B, Kemer	3057117	3659910		9
+Nokta Balık Kemer	Yalı Cd. No:8/A, Kemer	3056824	3659916	1	9
+Monte Kemer Restaurant	125. Sk. No: 58, Kemer	3056655	3659809	1	4
+Kemer Pizza Zahra	Lise Cd. G16, Kemer	3055908	3659937	1	9
+07 Kemer ASPAVA	Hastane Cd, Kemer	3056106	3660260	1	9
+Kemer Uygulama Hotel	Dr. Derviş Eroğlu, Dörtyol Blv. No:5, Kemer	3055805	3660144	4	9
+Kemer Yaşam Hastanesi	Akdeniz Caddesi 26, Kemer	3055816	3659910		9
+Moda Suit Kemer	Merkez Mh. Küme Evler No:16 D:570 Ada 3 Parsel, Kemer	3056322	3656611	4	9
+Kemer Sürücü Kursu	Arslanbucak Mahallesi Cumhuriyet Caddesi No.16, (İlçe Otogarı Karşısı), Kemer	3054352	3660109	10	9
+Kemer Devlet Hastanesi	Dedeler Mevkii, Kemer	3055036	3661532	5	9
+Ortodontist Kemal Doğan	Metin Kasapoğlu Caddesi 65, Muratpaşa	3072626	3686644	6	9
+Kemal Bay Hotel	Mustafa Kemal Bulvarı 145D, Alanya	3190127	3657274	4	9
+Namık Kemal Ortaokulu	Vize	2776598	4157326	10	4
+Namık Kemal Ortaokulu	Lale Sk. No:4, Bünyan	3585840	3884641	10	9
+Kuaför Kemal & Mustafa	Mithatpaşa Cd. No:217, Balçova	2704542	3839389	33	9
+Tarihi Kemeralti Borekcisi	Anafartalar Cd. No:93, Konak	2713194	3841837	33	9
+Bagarasi Kemalpasa Mahallesi	Bagarasi Kemalpasa Mahallesi, Söke	2754493	3770513		9
+Erkan Kemal Emlak	Dr, İbrahim Gökçen Blv. No:5 AŞEHZADELER	2742743	3861172		9
+British Town Kemalpaşa	Kirazlı Caddesi 220A, Kemalpaşa	2742444	3842875	10	9
+Kemalpaşa Rekreasyon Alanı	Kemalpaşa	2741543	3842972	24	4
+Kemalpaşa Lagash Çiğköfte	İzmir Cd. No:78, Kemalpaşa	2740778	3843122	1	9
+Baş Optik Kemeralti	Anafartalar Cd. No:150 D:2, Konak	2713282	3841801	33	9
+Kemal Başaran Endüstri	Organize Sanayi Bölgesi 4, Karesi Cd. No:15, Altıeylül	2785011	3958101		9
+Nefis Köfteci Kemal	Kurşunlu Çk. Sk. No:4/A, Menteşe	2836427	3721682	1	9
+Kemiksiz Et Kombinası	İlkyuva Cd. No:7, Güngören	2886711	4101165	33	9
+Baklali Kemalettin Mosque	Tiryaki Hasanpaşa Sok. No:61, Fatih	2895043	4100755	8	9
+Kemal Atatürk Lisesi	İskele Sk. No:43, Kadıköy	2902812	4099643	10	9
+Kemer Country Club	Eyüp Merkez, Atlı Spor Cad. Hayat Binası No:7, Atlı Spor Cd No:7, Eyüpsultan	2890339	4119270		9
+Kemerköy Veteriner Kliniği	Göktürk Merkez Mahallesi, Istanbul Caddesi, Selanik Blv. No:157/2, Eyüpsultan	2890335	4117072	33	9
+Kemerköy Tenis Kulübü	Kemerburgaz Pirinççi Yolu No:14, Eyüpsultan	2890785	4116170		9
+Yahya Kemal Camii	Talatpaşa Cd. No:346, Kağıthane	2898816	4108478		9
+Yahya Kemal Cami	Talatpaşa Cd. No:388, Kağıthane	2898796	4108499	8	9
+Eğirdir Kemik Hastanesi	19. Sk. No:2, Eğirdir	3084955	3785821	5	4
+Kemal Unakitan Gym	Dayı Bey Sk. No:14, Tepebaşı	3046278	3977995	24	9
+Kemal Koçak Corner	Aşık Veysel Blv. No:22, 38030, Melikgazi	3552672	3872382	1	9
+Kemal Tahir Library	Erol Kaya Cd No:54, Pendik	2922872	4087578	26	9
+Kemal Berktan Ortaokulu	Tanzimat Sok. No:1, Ataşehir	2911548	4097983	10	9
+Kemer Alti Börekçisi	263. Sk. No:11, Haliliye	3880398	3717249	33	4
+Eceabat Kaymakamlığı Kemalpaşa Anaokulu	40, Selahaddin Adil Sk, Eceabat	2635639	4018756	10	9
+Ali Kemal Bey Zeytincilik	Atatürk Blv. No:222, Ayvalık	2669359	3932191		9
+Mustafa Kemal Anadolu Lisesi	274/2. Sk. No:1, Bayraklı	2719509	3846133	10	4
+Mustafa Kemal Anadolu Lisesi	Çağdaş Sk. No:1, Sarıyer	2903343	4112523	10	9
+Gazi Mustafa Kemal İlkokulu	Alişahane Mh, Kemal Kaynaş Cd. No: 71, Karaman	3321315	3718489	10	9
+Gazi Mustafa Kemal Ilkokulu	A.Apaydın Cad, Şahinbey	3735844	3706195	10	9
+Gazi Mustafa Kemal Ilkokulu	Veysel Karani Cd. Pk:53400, Ardeşen	4097900	4119296	10	9
+Balmy Beach Resort Kemer	Atatürk Cd. No:41 Blok A, Kemer	3056568	3673590	4	9
+Göynük – Kemer Hotel LA MER	Göynük Kemer	3055594	3665528	4	9
+Kemer Fitness Club Deluxe	Orhan Gencebay Sokak 1/A, Kemer	3055947	3659966	24	9
+Naturel Balık Evi KEMER	MADAM COCO KARŞISI, 128. Sk. NO:5/B, Kemer	3056344	3659860	1	9
+Dobedan World Palace Kemer	Sahil Cd. No: 5, Kemer	3058036	3657217	4	9
+Bergiz Hotels & Resort Kemer	Ahu Ünal Aysal Caddesi no.39, Kemer	3055308	3665129	4	9
+Kemal Suberi İlköğretim Okulu	Büyük Has Bahçe Cd. 38/A, Alanya	3201449	3654472	10	9
+Uzm. Dr. Kemal TÜRKER	Milli Egemenlik Mahallesi Güneylioğlu Caddesi Numara:8/1, Manavgat	3143952	3679196	6	9
+Gorece Mustafa Kemal Ilkokulu	PTT-Görece, Yunus Emre Sokak 9, Menderes	2713092	3829130		9
+Mustafa Kemal Paşa Ortaokulu	1. Tuna Sk No:28, Küçükçekmece	2879602	4100046	10	9
+Mis kokoreç mimar Kemalettin	Gazi Osman Paşa Blv. Mimar Kemalettin moda merkezi girişi, Konak	2713752	3842346	3	9
+Beksan Kemer Ekmek Firini	2783. Cd. No:36 B, Burhaniye	2696693	3950725	33	4
+Namık Kemal Anadolu Lisesi	Dr. Mustafa Enver Bey Caddesi, 1393. Sk. No:2, Konak	2714577	3843163	10	9
+Kemalpaşa İlçe Jandarma Komutanlığı	Hükümet Cd. No:4, Kemalpaşa	2741754	3842535		9
+Kemalpaşa nif av Bayi	157. Sk. No:7 D:c, Kemalpaşa	2741654	3842833	33	4
+Kemalpaşa Aliya İzzetbegoviç Ortaokulu	85. Yıl Cumhuriyet Caddesi 59, Kemalpaşa	2766681	3844001	10	9
+Garanti BBVA Kemeralti Subesi	863. Sokak 48/1, Konak	2713272	3841916	12	9
+Kemeraltı Hacı Kuyumculuk 1	Sarraf Hacı, Anafartalar Caddesi 266, Konak	2713489	3841932	33	9
+Dutlu Kahve Kemal'in Yeri	Coşkun Kale Sk, Karabağlar	2713233	3838594	2	9
+Kemal Kaya Primary School	Ayvacık Sk. No:23, Güngören	2886637	4101792	10	9
+Bozdoğan Kemeri Fatih Saraçhane	Fatih Saraçhane	2895543	4101615	32	9
+Kemerburgaz Eyuboglu Egitim Kurumlari	Kemerburgaz, Eyüpsultan	2890255	4116148	10	9
+Kemerburgaz İnanoğlu Veteriner Kliniği	Bahçeköy Cd. No:58-62, Eyüpsultan	2891864	4116047	33	9
+Kemerburgaz Ugur Anadolu Lisesi	Kayalar Sk. No: 28, Eyüpsultan	2891271	4115755	10	9
+Mustafa Kemal Kültür Merkezi	Uğur Mumcu Caddesi 8, Beşiktaş	2902794	4109232		9
+Kavurmacı Efe Kemal - Maslak	Dereboyu 2. Cadde 15, Sarıyer	2902026	4111185	1	9
+Kemal Mercan Termal Hotel	enne, Kütahya	2983930	3949459	4	9
+Mustafa Kemal Ataturk Ilkokulu	Abdi İpekçi Cd. No:93 /1, Seyhan	3531108	3701416	10	9
+Aşiyan Mustafa Kemal Anaokulu	06520, 2127. Cd No:14, Çankaya	3276780	3991285	10	4
+Kemaliye Yıldırım Alabalık Tesisleri	kemaliye köyü pamukova sakarya	3001023	4053189	1	9
+Mustafa Kemal Pasa Ilkokulu	Sakarya Cd. No:172, Adapazarı	3040392	4077172	10	9
+Efes Döner Mustafa Kemal	Bahriye Üçok Cd, İskenderun	3615492	3656690	3	9
+Çarşamba Mustafa Kemal Ortaokulu	Öğretmen Hacıbey Baysal Sk. No:6, Çarşamba	3673040	4119794	10	9
+Şehit Kemal Özdoğan İlkokulu	4003. Cadde 16, Elbistan	3719928	3817427	10	9
+Kemal Samancıoğlu Etnografya Müzesi	Kemal Samancıoğlu Sk. No:20, Bartın	3234317	4163348	21	9
+Pakize Kemal Ogucu Ortaokulu	99140 Sk No:1, Şahinbey	3741999	3704856	10	4
+Giresun Namık Kemal Ilkokulu	Ürün Sokak 1, Giresun	3836187	4090069	10	9
+Kaptan Kemal Futbol Okulu	faik dranas cad, Ortahisar	3971029	4100624	10	9
+İzmir Urla Şehit Kemal İlkokulu	Zafer Cd. No:115, Urla	2676000	3832115	10	9
+Bahar Ali Kemal kuaför güzellik	Bahar ve Alı Kemal, İsmail Saraç Caddesi 37, Keşan	2663099	4085324	33	9
+Azamatın Yeri & Steak House Kemer	Atatürk Ve Demokrasi Blv Selahattin Çarşısı No:7 İç Kapı No:38, Kemer	3055877	3660390	1	9
+Prof. Dr. Mustafa Kemal Balcı	Şahin Apt, 100 Yıl Blv No:65 Kat:3 Daire:6, Muratpaşa	3068750	3688935		9
+Kemerli Emlak Gayrimenkul Yatirim Danismanligi	Karakol Sk. No: 17B, İncirliova	2772517	3785076		9
+Türkiye İş Bankası Kemalpaşa/İzmir Şubesi	Atatürk Blv. No:24A, Kemalpaşa	2741892	3842677	12	9
+Kemer 6 Midye ve Balık evi	861. Sk. No:16, Konak	2713245	3842125	1	4
+KemerÇEŞMe Mah Haci Adem Camİ	Kemerçeşme Mah. Kemerçeşme Cad 5, 5. Filiz Sk. No: 4, Osmangazi	2906260	4020179	8	9
+Yahya Kemal Beyatlı Kültür Merkezi	Fatih Sultan Mehmet Bulvarı 8, Süleymanpaşa	2752988	4097928		9
+Op. Dr. Kemal Yildiz Muayenehanesi	Muhittin mahallesi. Tütün sokak. No: 19-21. Kat: 2, Daire 12, Çorlu	2781722	4115509		9
+Gazi Mustafa Kemal Ilk Okulu	Eski Müsellim Cd, Lüleburgaz	2735302	4139435	10	9
+Kirklareli Gazi Mustafa Kemal Ilkokulu	İstasyon Mah, Kırklareli	2720910	4172618	10	9
+Özel Kemerburgaz Bilgi Kozası Anaokulu	Zümrüt Sk. No: 70-72, Eyüpsultan	2892014	4115928	10	9
+Meşhur Gülçimen Aspava - Mustafa Kemal	Şehit Aybüke Yalçın Caddesi No:23, Çankaya	3276971	3991058	1	9
+Lale Kemal Kilic Ilkogretim Okulu	Gemlik	2916651	4043415	10	4
+Kdz Eregli Genclik Merkezi Kemer	Kemer, Ereğli	3141274	4130457		9
+Hatice Kemal Kayalıoğlu Fen Lisesi	1712. Sk. No:10, Vezirköprü	3544421	4114701	10	4
+Mustafa Kemal Mahallesi Iskenderun Hatay	548 Sk, İskenderun	3615009	3656329	4	4
+Ziraat Bankası Kemaliye/Erzincan Şubesi	Gençağa Mahallesi Cumhuriyet Caddesi No: 69 24600 Kemaliye Erzincan	3849693	3926183	12	9
+Vakfıkebir Kemaliye Adnan Demirtürk İlkokulu	Kemaliye Mah, Vakfıkebir	3927913	4104831	10	9
+Halkbank Kemalpaşa Organize Sanayi Bölgesi Şubesi	Kemalpaşa OSB Mah, Ankara Cd No: 44/4	2736031	3846302	12	9
+Gazi Mustafa Kemal Ataturk Kultur Merkezi	Zihni Derin Cd. No:45, Menteşe	2837679	3721138	21	9
+Kemal Atay Mesleki ve Teknik Anadolu Lisesi	Tevfik Fikret Cd. No:14, 34325, Avcılar	2870424	4103109	10	9
+Namık Kemal Universitesi Corlu Muhendislik Fakultesi	Üniversite 1. Sokak 13, Çorlu	2781764	4118138	11	9
+Gazi Mustafa Kemal Pasa Middle School	Halitağa Cd. No:41, Kadıköy	2902970	4099297	10	9
+Kemal Akpınar İmam and Preacher Middle School	Alışık Sk. No:1, 42280, Selçuklu	3245435	3795201	10	9
+Seyhan Belediyesi Yaşar Kemal Kültür Merkezi	Turhan Cemal Beriker Bulvarı 57, Seyhan	3531944	3699138		9
+Çankaya Belediyesi Yaşar Kemal Kültür Merkezi	Zülfü Tiğrel Cd. No:3, Çankaya	3282809	3984691		9
+Mahmut Kemal İnal İmam Hatip Ortaokulu	Cevizli Selanik Cad, Balaban Sk. No:17, Kartal	2916463	4091508	10	9
+Mustafa Kemal Unv Aratırma Ve Uygulama Hastanesi	Hastane Sokak 19B, Antakya	3616953	3623758	6	9
+Diyarbakır Rakı Balık Restaurant Balıkçı Kemal	Mardin Yolu Caddesi 4, Sur	4022814	3787546	1	9
+Yavuz Selim Kemik Hastalıkları ve Rehabilitasyon Hastanesi	Boztepe Mah, Ortahisar	3972600	4099506	5	9
+Namık Kemal Üniversitesi Şarköy Meslek Yüksek Okulu	Şarköy	2710247	4061164	11	4
+Namık Kemal Üniversitesi Beden Eğitimi ve Spor Yüksekokulu	Değirmenaltı Yerleşkesi Namık Kemal Mahallesi Kampüs Caddesi No.1, Süleymanpaşa	2757951	4099312		9
+Mustafa Kemal Ataturk Mesleki ve Teknik Anadolu Lisesi	Mustafa Kemal Atatürk Cd No:55, Odunpazarı	3051582	3976982	10	9
+Dr. Ali Kemal Belviranlı Kadın Doğum ve Çocuk Hastanesi	Yeni İstanbul Cd. No:30, Selçuklu	3250095	3791078		9
+Ziraat Bankası Mustafa Kemal Paşa Bulvarı/Adana Şubesi	Dadaloğlu Mahallesi Mustafa Kemal Paşa Bulvari No: 142 / Z03 01240, Adana	3536507	3700381	12	9
+Necmettin Erbakan Universitesi Konya Eregli Kemal Akman Meslek Yuksekokulu	Toros, Üniversite Cd. No:6, Ereğli	3405775	3746710	11	9
+Kemper emlak	Kemer Cd. No:4/1	3056086	3660123		9
+Kemer otel	109. Sokak 3, Kemer	3080954	3694682	4	9
+Berber Kemal	Soğuksu Cd. No:31, Akdeniz	3462705	3679758	33	9
+Köfteci Kemal	1690. Sk. No: 89/A, Karşıyaka	2712002	3845872	1	4
+Kemalpaşa İlkokulu	Altieylül Cd No:17, Söke	2740183	3775117	10	9
+Kemal Usta	İSTOÇ 23.Ada No:69, Bağcılar	2882334	4106964	1	9
+Kemalpasa Kızıluzumkoyu	Kızılüzümköyü Kemalpaşa İzmir	2736564	3844008	4	9
+Keman Pansiyon	Aşağı Mazı Köyü Mevkii, Bodrum	2772607	3700310	4	9
+Kemalpaşa Kaymakamlığı	Öğretmen Tahir Tunca Cd. 36 B, Kemalpaşa	2741895	3842870		9
+Kemiteks Kimya A.Ş.	Gülce Sokak 24, Arnavutköy	2865067	4113532		9
+Kemalin Yeri	Ferit Tek Sok. No:34, Kadıköy	2902130	4098011	2	9
+Kemer Garden	Selanik Blv. No8/A, Eyüpsultan	2892041	4114864	1	9
+Kemer Köftecisi	İstanbul Cd. No:86, Eyüpsultan	2891324	4115971	1	9
+Aras Kemer	Neşe Sokak 20A, Kağıthane	2897901	4107633	33	9
+Kemal Baykar	Meydan Sk. No:14, Beşiktaş	2902334	4107903	33	9
+Kemancı GROUP	Fetih Caddesi 65/a, Karatay	3252181	3788931		9
+Kemeraltı Cafe	Karabey Sokak 11A, Talas	3556462	3868781	2	9
+Kemankeş Kahvecisi	şeyh izettin sokak, Altındağ	3286011	3994422	2	9
+Kemankeşan Kahve	Gözcü Sk. No:9, Altındağ	3286262	3993831	2	9
+Kemal Pastanesi	Cevdet Sunay Cd. No:36, Osmaniye	3624986	3707399	33	9
+FORD KEMAK	Recep Tayyip Erdoğan Bulvarı 135A, Dulkadiroğlu	3697625	3754082	27	9
+kemikzade_konagi	5. Sokak, Bartın	3233874	4163724	4	9
+Kemer Kafe	Bülent Ecevit Blv. 2 D, Bartın	3233620	4162883	2	9
+Kemah Kerer	Kerer Köyü, Kemah	3905103	3974834		9
+Namık Kemal İlkokulu	Piyaleoğlu Caddesi 66, Turgutlu	2771062	3850387	10	9
+Namik Kemal Ilkokulu	2234. Sk No:1-7, Esenyurt	2863036	4103644	10	4
+Namık Kemal İlkokulu	Namık Kemal Cd. No:64, Akdağmadeni	3588400	3966142	10	9
+Namık Kemal Mahallesi	Çarşı Civarı, Köprübaşı	2840685	3875121		9
+Kemer Adliye Sarayi	Kumluca	3029899	3639750		4
+Kemal Yazar Gayrimenkul	Liman Atatürk Caddesi 20, Sokak No:1 D:4, Konyaaltı	3061756	3685310		9
+Kemer Dream Hotel	Şehit Polis Cemal Ilgaz Cad No:6, Kemer	3056029	3660746	4	9
+Kemer Manastır Hotel	Karayer Cd. no:13, Kemer	3056566	3659697	4	9
+Kemer Park Otel	Kemer Cd. No: 8	3056170	3660165	4	9
+Elegance Hotel Kemer	106. Sk. no:5, Kemer	3056215	3660052	4	4
+Cafe Mokka Kemer	Dr.Derviş Eroğlu, Dörtyol Blv. No:1/1, Kemer	3055943	3660221	1	9
+Kemer Sebze Pazarı	Kemer	3055896	3660288	33	4
+Kemer 2. Noterliği	412. Sk. NO:1/C, Kemer	3055684	3659861		4
+Infinity Hotel Kemer	Atatürk Caddesi 69, Kemer	3056307	3659375	4	9
+Tezgah Burger Kemer	179. Sk. No:3, Kemer	3057557	3659999	3	4
+Stella Hotel Kemer	Turizm Blv. No:3, Kemer	3056436	3655664	4	9
+Zeyda Hotel Kemer	Kiriş Cd. No:86, Kemer	3058080	3657626	4	9
+Kemer Sanayi Sitesi	Kemer	3054606	3657699		4
+Kuaför seçkin kemal	1500. Sk. No:4/A, Muratpaşa	3074323	3685906	33	4
+Yaşar Kemal Parkı	3150. Sk, Çankaya	3265501	3986250	20	4
+Mustafa Kemal Ortaokulu	1144. Sk. No:8 D:1, Bağcılar	2884651	4103391	10	4
+Namık Kemal Ortaokulu	Rızaiye, Deşnik Sk. No:21,BLOK 26, D:1, Osmaniye	3625467	3707964	10	9
+Kemalpaşa Weltew Home	İnönü Caddesi 34, Kemalpaşa	2742233	3842504	33	9
+Kemalpaşa kahve deryası	8 Eylül Öteyaka Sk. No:29, Kemalpaşa	2741630	3843110	2	9
+Kemalpasa Spor Tesisleri	Kirazlı Caddesi 60, Kemalpaşa	2741076	3843201	24	9
+Kemalpasa Ilce Muftulugu	Kirazlı Cd. No:36, Kemalpaşa	2740792	3843319		9
+Kemalpaşa Ören Ortaokulu	Kemalpaşa	2758960	3840797	10	4
+Kemeraltı Ankara Donercisi	Anafartalar Cd. No:22, Konak	2713020	3841830	1	9
+Helvacı Ali Kemeraltı	Anafartalar Cd. No:260, Konak	2713479	3841924	33	9
+İzmir Kemeraltı Çarşısı	Kemeraltı Çarşısı, 870. Sokak 11, Konak	2713421	3842144		9
+Kemal Atatürk Ortaokulu	Tarik Sari Sokağı No:46, Konak	2714041	3841827	10	9
+Gültaşlar Kemalpaşa Tatlısı	Tatkavaklı Mahallesi Yalıntaş Caddesi (TATKAVAKLI CAD.) No:38, Mustafakemalpaşa	2836894	4003357	33	9
+Dr. Kemali Güneş	Bağdat Cad. No:322, 34728, Kadıköy	2906921	4096633	6	9
+Kemaliye et Tavuk Ltd şti	Mahmutbey Cd. No:96, Bahçelievler	2884251	4100012	33	9
+Kemer Düğün Sarayı	Atatürk Cd. 9/A, Bağcılar	2882764	4102888		9
+Kemal Pasa Mosque	721. Sk. No:16, Esenler	2886293	4104551	8	4
+Nissan Kemal Tepretoğulları	Bağ Sk. No:19/2, Kadıköy	2903666	4100274	33	9
+Tarihi Kemerburgaz Turşucusu	İstanbul Cd. No: 67, Eyüpsultan	2891370	4115789		9
+Cafe Kemal Moda	Osman Zeki Üngör Sokak 15/b, Kadıköy	2902140	4098014	2	9
+Orhan Kemal Museum	Akarsu Ykş. Sok. No:30, Beyoğlu	2898356	4103055	21	9
+Yahya Kemal Ortaokulu	Yahya Kemal Cd. No:1, Bayrampaşa	2890613	4103973	10	9
+Mağlova Su Kemeri	İstanbul	2889353	4113712	32	4
+Kemal Uysal Akademi	Şehit Niyazi Sokak 20C, Şişli	2899457	4106344	24	9
+Kemal Solmaz Ortaokulu	Şht. Sefa Sk. No:15, Burdur	3029431	3773505	10	9
+Kemerli İş Merkezi	Şht. Mehmet Akdemir No:6A, Selçuklu	3248420	3787741		9
+Kemal Rızvanoğlu İlkokulu	Elekler Sk. No:32, Selçuklu	3247919	3792339	10	9
+Kemerkaya Yedikapı Barajı	Kemerkaya Kasabası Yedikapı Yaylası	3111085	3891809		9
+Kemer Köyü Konya	Kemer Köyü, Konya	3167280	3810624	4	9
+Kasap Kemal İltir	Halef Hoca Cd. No:7, Talas	3556306	3869503	33	9
+Kemal Turkler Ilkokulu	Seher Sokak 35, Sancaktepe	2922617	4100566	10	9
+Tepeköy Kemer Camii	Tepeköy Caddesi 1, İzmit	2997875	4079515	8	9
+By Kemal Köfte Antakya	Sümerler Mahallesi Harbiye Caddesi D420 54, Defne	3615533	3619069	1	9
+Kemal Arat Ilkokulu	Fatih Cd. No:156, Tokat	3654673	4034628		9
+Kemal Pastanesi Bahçe	Fevzi çakmak caddesi 1/1, Bahçe	3657853	3720186	33	9
+Yahya Kemal İlkokulu	38064. Sk. Pk:46100, Dulkadiroğlu	3696484	3757618	10	4
+Bartin Kemer Kopru	Bartın	3232581	4162713		4
+Vadi Kemaliye Otel	Merkez Küme Evler 5, Kemaliye	3849382	3923908	4	9
+Trabzon Kemik Hastanesi	İran Caddesi 120, Ortahisar	3972575	4099502	5	9
+Kemalpaşa İlkokulu & Ortaokulu	Artvin Hopa Kemelpaşa, Kemalpaşa	4152330	4148340	10	9
+Gelibolu Namık Kemal Ortaokulu	Kale Bayırı Sk. No:4, Gelibolu	2667167	4040769	10	9
+Kemer Orman Isletme Mudurlugu	Cumhuriyet Mah Atatürk Caddesi, Seydikemer	2936168	3664805		9
+Kemer Orman Isletme Mudurlugu	Cumhuriyet Mah Atatürk Caddesi, Seydikemer	2936988	3664584		9
+Gazi Mustafa Kemal İlkokulu	Atatürk Bulv, Çay	3102134	3859720	10	9
+Gazi Mustafa Kemal Ilkokulu	Okul Sk. No:1, Akşehir	3141164	3835545	10	9
+Kemer Club Hotel Sunbel	Çifteçeşmeler Mevkii, Kemer	3057033	3669518	4	9
+Viking Star Beach Kemer	Deniz Caddesi 20, Kemer	3056552	3660365		9
+HAS Kebap Antalya / Kemer	Lise Caddesi 22, Kemer	3055951	3659961	1	9
+Kemer Fitness Club 1	Akdeniz Caddesi 94, Kemer	3054319	3659333	24	9
+Yahya Kemal Beyatli Ilkokulu	25. Sk. no:14, Gaziemir	2713137	3832421	10	4
+Mustafa Kemal Paşa Ortaokulu	Kamp Sk. No:4, Avcılar	2871151	4099570	10	9
+Doğuş Demir & Kemal Demir	Atatürk Bulvarı 40, Kuşadası	2726129	3786275	33	9
+Namik Kemal Ilkogretim Okulu	Sebahattin Çakmakoğlu Cad, Tarsus	3486382	3693659	10	9
+Kemalpasa Sanayi Sokak Kokorec	küçük sanayii sitesi, İzmir Cd. no 149, Kemalpaşa	2740271	3843464	1	9
+Damlacık Köyü Kemalpaşa İZMİR	Damlacık mahallesi kemalpaşa/İZMİR	2737806	3849868		9
+Kaptan Kemal Apart Otel	3144. Sk. No:4, Bodrum	2740662	3703433	4	4
+Kemalpaşa İmam Hatip Ortaokulu	116. Sokak 18, Kemalpaşa	2741032	3843337	10	9
+Gamalı Köftecisi İZMİR-KEMALPAŞA	İzmir Ankara Asfaltı Uluyol Mevkii, 40 .Km, Kemalpaşa	2760393	3847668	1	9
+Kemal Aksezgin Tarım Makinaları	13. Sokak 9, Akhisar	2783702	3890434		9
+Kemal Pireci Anadolu Lisesi	1045. Sk. No:1, Bandırma	2795927	4034220	10	4
+Mustafa Kemal Paşa Mahallesi	Ferhat Ustanın Yeri, Enis Sülün Caddesi 2, Marmaraereğlisi	2795512	4096873		9
+Kemer Kids Garden Bahçeşehir	Marmara Caddesi 33, Başakşehir	2868807	4106640	10	9
+Yeşilova Kemal Aktaş Stadı	4. Barbaros Cd. No:30, Küçükçekmece	2879043	4098979	24	9
+Kemal Hasoglu Anadolu Lisesi	Bahçelievler Mahallesi, Mehmet Akif caddesi Saklı Vadi Sokak no:3, Güngören	2888181	4100519	10	9
+Orhan Kemal Public Library	Ordu Cd. No:19, Fatih	2896227	4100921	26	9
+Domino's Pizza Kemerburgaz Göktürk	Mahallesi, Belediye Cd. No:26 D:Z, Eyüpsultan	2888436	4118029	1	9
+Kemer Country Bistro Restauran	Kemer Country, Eyüpsultan	2890329	4119921	1	9
+Kemer Country Bistro Restauran	Kemer Country, Eyüpsultan	2890334	4119247	1	9
+Forest Kemerburgaz - Macera Parkı	Mithatpaşa Mahallesi Davutpaşa Caddesi Çiftalan Kemerburgaz Yolu Kurt, Eyüpsultan	2891300	4119858	32	9
+Kemerburgaz Vetsense Veteriner Kliniği	Kemerlife 23 Karşısı, İstanbul Cd. No:22 D:24B, Eyüpsultan	2891652	4115423	33	9
+New Life Beauty Kemerburgaz	Kumru Sk. No: 38 / A, Eyüpsultan	2891644	4115997	33	9
+Rumeli Kemer Dondurma &Tulumbası	İstanbul Cd. No:58, Eyüpsultan	2891381	4115810	33	9
+Sille Kemeraltı Cafe&Kahvaltı	Hacı Aliağa Sokak 39, Selçuklu	3241908	3792773	2	9
+Mehmet Kemal Tuncel Lisesi	70112. Sk. No:32, Seyhan	3530861	3701947	10	4
+Mimar Kemal Ilkogretim Okulu	Seyhan	3531712	3702256	10	4
+Mustafa Kemal Akademi Okulları	Akşemsettin Caddesi 7/21A, Yenimahalle	3276862	3991063	10	9
+Kaymakam Kemal Bey Ilkokulu	Çayır Cd. Kemal Bey İoö Pk:66400, Boğazlıyan	3525229	3919233	10	9
+Kemal Usta Waffles Maltepe	Rıhtım Caddesi 4, Maltepe	2912674	4092326	33	9
+Kemaliye Yıldırım Alabalık Tesisleri	kemaliye köyü pamukova sakarya	3000160	4052058	1	9
+Kemaliye Dereboyu Alabalık Restoran	Kemaliye mah. Kemaliye sok. No:, D:101, Pamukova	3001025	4053179	1	9
+Vakıfbank Namık Kemal Ortaokulu	Plevne Caddesi 1, Tokat	3655300	4032134	10	9
+Ayten Kemal Anadolu Lisesi	İmam Hüseyin İncioğlu Cd. Uğur Mumcu Parkı civarı No:22, Şehitkamil	3736321	3706933	10	9
+Yahya Kemal Beyatli Lisesi	916. Sk. No:7, Batman	4111109	3788221	10	4
+Salon Kemal Hair Stüdyo	Güleroğlu & Akgün Plaza (GRATİS ÜSTÜ, Plevne Cd. kat:4 / no : 16, Kastamonu	3377881	4138006	33	9
+Nezahat Kemal Akınal Ortaokulu	Şehitkamil	3741120	3707415	10	4
+Tatuta Yalçıner Çiftliği / Kemaliye	Bağlar Sokak 4, Karataş	3850317	3924048	1	9
+Giresun Namık Kemal Ilkokulu	Ürün Sokak 1, Giresun	3836164	4090769	10	9
+Pier Hemingway G-Marina Kemer	Yalı Cd. G-Marina D:9/B, Kemer	3057249	3659948	1	9
+Regal Oba 3 Kemalhan DTM	Çevreyolu üzeri No : 45/B, Alanya	3204138	3653794	33	9
+Oramiral Kemal Kayacan Yüzme Havuzu	Sahilevleri Deniz Lojmanları, Narlıdere	2699298	3840337	24	9
+Kemalpaşa Final Özel Eğitim Kurumları	Öğretmen Tahir Tunca Cd. 43 B, Kemalpaşa	2741887	3842883	10	9
+Kemalpaşa İlçe Milli Eğitim Müdürlüğü	Atatürk Blv. No:4, Kemalpaşa	2741697	3842730		9
+Michelin Atarlar Otomotiv Kemalpasa Euromaster	Atatürk Cad No:107 D:1, Kemalpaşa	2741561	3842823	28	9
+Kemalpaşa İzmir Kent Gayrimenkul ve Yatırım	Kirazlı Cd. No:3/1, Kemalpaşa	2740582	3843410		9
+Namık kemal Üniversitesi Ziraat Fakültesi	Süleymanpaşa	2758315	4099139	10	4
+Kemal Paşa Aile Sağlığı Merkezi	1972. Sk. No:25, Bağcılar	2885336	4105363	5	4
+Silivri Namık Kemal İlk/Ortaokulu	Gazi Caddesi 5, Silivri	2827818	4107349	10	9
+Kemal Hasoğlu İmam Hatip Ortaokulu	Saklıvadi Sok. No:5, Bahçelievler	2888214	4100430	10	9
+Nevbahar Kemer Konakları Tanıtım Ofisi	Abdulhamit Han Caddesi 144, Eyüpsultan	2891231	4115982		9
+Giresun Eynesil Kemaliye Köyü Derneği	Şehit İlhan Yurt Sokak 79, Sarıyer	2899979	4112082		9
+İSTEK Özel Kemal Atatürk Okulları	Tarabya Bayırı Cd. No:60, Sarıyer	2903936	4113774	10	9
+Gazi Mustafa Kemal Anadolu Lisesi	Gazi Yakup Satar Cd. No:90, Tepebaşı	3052612	3978270	10	9
+Emre Gündüz Kabak Kemane Atölyesi	Deliktaş mahhallesi değirmen sok irfan çarşısı no 36/13, Odunpazarı	3052032	3977316	33	9
+Kocatepe Coffee 1919 Mustafa Kemal	2155. Sk. No: 4/B, Çankaya	3278032	3991233	2	4
+Kemer Belediyesi Sahipsiz Hayvan Bakım Evi	Çamarası Cd. 308. SOKAK, Kemer	3052172	3658822	33	9
+Bodrum Akyarlar fener kemer gizli cennet	Bodrum akyarlar fener kemer	2726955	3696951		9
+Dr. Kemal Naci Ekşi Anadolu Lisesi	Bim, 855. Sokak 3B, Bağcılar	2886442	4103458	10	9
+75 Yıl Mustafa Kemal Orta Okulu	"divan, Salih Omurtak Caddesi 38", Çorlu	2779884	4116809	10	9
+Kemale Musayeva Kadın Hastalıkları ve Doğum Uzmanı	Türkiye İstanbul Nişantaşı, Poyracık Sok. No:28/10 Kat:2, Şişli	2899451	4105342		9
+Erzincan Kemahlılar Sosyal Kültür ve Yardımlaşma Derneği	3, Engin Cd, Üsküdar	2906925	4105303		9
+Essi Ankara Mustafa Kemal Güzellik Merkezi	2124. Cd No:5B, Çankaya	3276953	3991272	33	4
+Çiftlikköy 75.Yıl Namık Kemal İlkokulu / Ortaokulu	Bayrak Caddesi, Çiftlikköy	2932924	4064665	10	9
+Kocaeli Gebze Yahya Kemal Beyatlı İlkokulu	1853. Sk. No:1, Gebze	2943421	4077826	10	4
+Antakya Yüksel Kemal Behzetoğlu Anadolu Lisesi	Çekmece ulus cad No:15, 31040, Defne	3613517	3620840	10	9
+Ahmet Usta Kebap Salonu Kemerkaya Şubesi	Uzun Sk. 56/A, Ortahisar	3972635	4100565	1	9
+Izmir Buyuksehir Belediyesi Kemalpasa Yerel Hizmet Merkezi	Hükümet Cd. No:6, Kemalpaşa	2741741	3842537		9
+Münevver Kemal Özver Mesleki ve Teknik Anadolu Lisesi	Sinanoba Mah İbrahimzade cd, Zeynep Sk. No:4, Büyükçekmece	2853223	4099397	10	9
+TOKI Yahya Kemal Cok Programli Anadolu Lisesi	Patlayıcımaddeler Yolu ,Erdemli Sokak No:1, Tuzla	2933915	4086490	10	9
+Kemal Yurtbilir Özel Eğitim Mesleki ve Teknik Anadolu Lisesi	Çağdaş Sk. No:113, Altındağ	3288350	3995932	10	9
+Hayriye Kemal Kusun Ozel Egitim Uygulama Merkezi ve Is Uygulama Merkezi	Dr. Esat Işık Cd. No:100, Kadıköy	2903336	4098301	10	9
+Ataşehir Taekwondo Kickboks muaythaı Ji Jutsu Karate nanbudo Kempo Boks	Cömert Caddesi 28A, Ataşehir	2915896	4098897		9
+Prof Dr Kemal Ozkaragoz & Prof Dr Fatih Ozkaragoz Alerji Ve Astım Uzmanı	Bağdat Caddesi 400, Kadıköy	2907830	4096119	6	9
+Kemal Tanca	Doğan Demircioğlu Cd. No:2, Pamukkale	2909033	3775409	33	9
+Kemer Hotel	Barış Manço Caddesi 2, Kemer	3057040	3659872	4	9
+Kemer Kaymakamlığı	Kemal Sunal Cd. No:30, Kemer	3056803	3659407		9
+Kemal'in Kahvesi	Faik Kocagöz Cd. No:21, Söke	2739552	3776249	2	9
+Kuaför Kemal	Hoşnudiye Mahallesi Tunç Sokak No:28, Tepebaşı	3051255	3977833		9
+Kemal usta	Mühürdar Cd. No:30/ A, Kadıköy	2902423	4098995	33	9
+Kemer Mezarlığı	Yeni Mezarlık 1. Cd. No:21, Efeler	2782051	3786572		9
+Gölpark Kemalpaşa	Torbalı Yol Üzeri Çinliköy Yanı Dsi Gölet, Kemalpaşa	2744418	3841301	20	9

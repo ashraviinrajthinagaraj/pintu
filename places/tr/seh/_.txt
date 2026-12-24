@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_61_73 3_56_75 3_57_74 3_69_77 3_58_82 3_62_80 3_60_74 3_74_74 3_64_79 3_57_81 3_61_75 3_58_80 3_68_75 3_65_79 3_74_79 3_77_74 3_59_73 3_57_82 3_76_75 3_53_77 3_53_76 3_52_80 3_64_75 3_58_81 3_70_77 3_58_77 3_69_73 3_54_77 3_73_81 3_68_78 3_55_82 3_61_77 3_84_74 3_72_73 3_63_81 3_69_81 3_72_82 3_53_79 3_55_79 3_80_75 3_67_77 3_54_76 3_53_78 3_54_74 3_52_79 3_55_80 3_60_81 3_64_72 3_52_78 3_53_81 3_52_81 3_61_81 3_53_83 3_53_82 3_52_82 3_81_82 3_56_73 3_55_73 3_57_73 3_67_76 3_59_72 3_69_79 3_65_82 3_58_73 3_66_74 3_54_80 3_79_82 3_58_72 3_60_72 3_60_73 3_70_73 3_72_72 3_57_76 3_56_80 3_59_74 3_62_73 3_59_81 3_57_80 3_74_73 3_63_73 3_64_73 3_65_72 3_66_72 3_68_74 3_76_81 3_65_73 3_67_72 3_68_72 3_66_73 3_68_73 3_55_77 3_71_83 3_73_82 3_76_76 3_59_78 3_55_75 3_54_75 3_54_83 3_59_80 3_61_78 3_60_75 3_69_75 3_62_77 3_67_75 3_74_81 3_82_77 3_56_74 3_73_80 3_54_79 3_73_75 3_78_80 3_65_80 3_61_76 3_54_81 3_54_78 3_54_82 3_66_81 3_55_74 3_70_74 3_65_75 3_73_79 3_55_76 3_55_78 3_66_79 3_56_76 3_57_75 3_57_77 3_56_77 3_80_80 3_84_78 3_83_76 3_82_76 3_57_78 3_58_78 3_58_76 3_71_77 3_56_78 3_85_82 3_56_79 3_57_79 3_78_79 3_55_81 3_58_75 3_71_81 3_56_82 3_86_77 3_55_83 3_61_74 3_79_78 3_68_76 3_64_83 3_62_81 3_63_75 3_63_74 3_64_76 3_59_75 3_64_74 3_75_81 3_60_76 3_60_77 3_60_78 3_79_81 3_59_77 3_59_76 3_59_79 3_58_79 3_60_79 3_62_76 3_61_79 3_62_78 3_63_78 3_63_77 3_63_76 3_62_75 3_63_79 3_64_78 3_65_76 3_69_74 3_82_74 3_65_77 3_66_76 3_69_76 3_68_77 3_62_79 3_78_75 3_70_76 3_71_74 3_71_76 3_71_73 3_66_78 3_65_78 3_68_79 3_67_78 3_69_78 3_70_79 3_70_78 3_71_79 3_71_78 3_67_79 3_60_80 3_61_80 3_59_82 3_85_78 3_63_80 3_64_80 3_82_75 3_64_81 3_71_80 3_70_81 3_66_80 3_70_84 3_68_80 3_67_81 3_68_81 3_83_82 3_69_80 3_60_82 3_61_82 3_62_82 3_63_82 3_64_82 3_66_82 3_67_82 3_68_82 3_70_82 3_71_82 3_70_80 3_71_72 3_72_71 3_73_72 3_71_75 3_72_78 3_72_80 3_72_81 3_72_77 3_72_74 3_72_75 3_73_76 3_72_76 3_73_73 3_73_74 3_74_75 3_73_78 3_74_82 3_74_76 3_68_83 3_65_83 3_84_77 3_75_74 3_75_73 3_76_73 3_76_74 3_75_75 3_74_77 3_75_77 3_74_78 3_76_78 3_75_76 3_77_79 3_77_75 3_78_76 3_78_77 3_77_73 3_79_74 3_80_73 3_80_74 3_81_75 3_81_74 3_79_79 3_80_77 3_79_77 3_79_76 3_75_79 3_67_83 3_66_83 3_69_83 3_70_83 3_69_82 3_81_77 3_81_78 3_81_76 3_77_81 3_78_81 3_79_80 3_78_82 3_77_82 3_75_82 3_80_81 3_80_82 3_81_81 3_81_80 3_76_80 3_82_82 3_83_74 3_83_75 3_83_77 3_83_78 3_82_78 3_83_79 3_82_79 3_84_76 3_84_75 3_83_80 3_84_80 3_85_80 3_85_77 3_86_78 3_86_79 3_86_80 3_87_80 3_88_79 3_87_79 3_89_74 3_88_80 3_87_74 3_86_75 3_85_74 3_86_76 3_83_81 3_85_81 3_86_81 3_88_75 3_87_75 3_84_82 3_82_81 3_86_82 3_87_81
+Şehir Lokantası	Cumhuriyet Mahallesi 50.Yıl Caddesi Topay Apartmanı No:28/A zemin kat, Kuşadası	2726473	3785950	1	9
+Şehir Pastanesi	Şht. Teğmen Tahir Ün Cd. No:77, Akhisar	2783899	3892128	33	9
+Sehir Pastanesi	Osmancık Cd. No:16, Çorum	3495282	4055176	33	9
+Şehzade Mobilya	Sanayi Caddesi 70, Bahçelievler	2882242	4100705	33	9
+Şehremini Mangal	Fatih	2893028	4101616	1	4
+Seher Restaurant	İbn-i Kemal Cd. No:18, Fatih	2897661	4101331	1	9
+Sehrazat Konagi	Vali Fuat Cd. No:58, Eyyübiye	3878689	3715351	1	9
+Seher Mensucat	D:3, Söğütlü	3052134	4089686	33	4
+Şehrin Kırıntısı	Hacı Ali Ekinci Blv. No:1, Tekkeköy	3645285	4122051	2	9
+Şehri Kusleme	Şehitkamil	3733472	3706462	1	4
+Şehri Tat	Gölçük caddesi, Cumhuriyet Blv. No:110, Midyat	4136094	3741723	2	9
+Şehr-i Palas	Ali Ravi Caddesi 40, Palandöken	4127436	3990487	2	9
+Ayvalık Şehitler Camii	Şehitler Cami Caddesi 2. Sokak 12, Ayvalık	2670519	3933079	8	9
+Yozgat Şehir Hastanesi	Adnan Menderes bulvarı, Yozgat	3484638	3983076		9
+Anadolu Şehitler Müzesi	Fabrikalar, Eski Dokuma Fabrikası, Namık Kemal Bl, Kepez	3067537	3691226	21	9
+Şehzade Cafe Restaurant	Cerrah Paşa Mahallesi HEKİMOĞLU ALİPAŞA, Park İçi Yolu NO:121, Fatih	2893375	4100581	2	9
+Mersin Şehir Hastanesi	Korukent Mah. 96015 Sok. Mersin Entegre Sağlık Kampüsü, Toroslar	3460939	3685635	5	9
+Midyeci Şehmus Usta	Gündoğan Sahil Şeridi Küme Evleri No:24 Limanı Karşısı, Bodrum	2734639	3713031	1	9
+İzmir Şehir Koleji	Erdem Cd. No: 76, Buca	2717779	3838601	10	9
+Şehnaz Özbek Mantısı	Girne Blv 36-6a, Karşıyaka	2710660	3845458	1	9
+Avis Bodrum Şehir	Tepecik Mahallesi Neyzen Tevfik Caddesi No:66/A, Muğla	2742669	3703641		9
+Sehitcafer Ilkogretim Okulu	Camikebir Mahallesi, Germencik	2760194	3787189	10	9
+Manisa Şehir Hastanesi	Manisa Bld. Asri Mezarlığı, Şehzadeler	2746198	3861185		9
+Cenap Şehabettin İlkokulu	Cenap Şahabettin Sokağı No:45, Kadıköy	2903600	4100976	10	9
+Seher Pehlivanoğlu Ortodonti	Nispetiye Mahallesi, Fecri Ebcioğlu Sokak Konak, Palas Apt 17/2, Beşiktaş	2901954	4107351	6	9
+Şehzade Düğün Salonları	Atatürk Bulvarı 144, Pamukkale	2915228	3781149		9
+Konya Şehir Hastanesi	Adana Çevre Yolu Cd. No:135/1, Karatay	3255043	3785797	5	9
+Şehr'i Frig Restaurant	Cumhuriyet, 03372 Ayazini, İhsaniye	3057210	3901026	1	9
+Şehla Zamanın Meyhanesi	Manastır Yolu Cd No:22, Tuzla	2929532	4081677	1	9
+Regus - Gaziantep, Sehitkamil	32 Özgürlük Caddesi, Şehitkamil	3736565	3707014		9
+Şehri Mozaik Künefe	Atatürk Blv. no:42, Karaköprü	3880478	3722259	33	9
+Şehrar Suite Hotel	Zeytinli Sahil Küme Evleri No:5/A, Sürmene	4008719	4091920	4	9
+Güçkar Şehrinn Oteli Serik	Güçkar Plaza, 1033. Sk. No:7, Serik	3109971	3691501	4	9
+Burger King - Kıbrıs Şehitleri	Kıbrıs Şehitleri Cd. No: 119-123, Konak	2714340	3843791	3	9
+Bursa Şehirlerarası Otobüs Terminali	Yeni Yalova Yolu 8. km BURSA Türkiye, Osmangazi	2905305	4026486	30	9
+Şehit Bilal Özcan İlkokulu	Topçu Sokak 3, Beylikdüzü	2863140	4101198	10	9
+Şehit Erol Güney Parkı	İstasyon Cd. No:108, 39200, Babaeski	2708920	4144038	20	9
+Şehit Hamza Ece İlkokulu	Tabya Cd. No:22, Kağıthane	2897063	4108125	10	9
+Şehit Mustafa Türker İlkokulu	Ünalmış Sk. No:62, Tepebaşı	3049574	3980081	10	9
+Eskişehir Özel Şehir Koleji	Ender Sk No:33, Odunpazarı	3055523	3973367	10	9
+Şehit Adil Erdoğan Ortaokulu	Şht. Hasan Öztürk Cd. No:4, Etimesgut	3265416	3994478	10	9
+Nevşehir Şehirlerarası Otobüs Terminali	M. Akif Ersoy Mh. Yavuz Sultan Selim Cd, Nevşehir	3467884	3858978	30	9
+Bağlaraltı Sarıkamış Şehitleri Parkı	Eflak Cd, Yıldırım	2913208	4018575	20	9
+Bilecik Yaşayan Şehir Müzesi	Uzun Sk. No:2, Bilecik	2997756	4015609	21	9
+Sehit Ferhat Koc Ilkokulu	"Mostbayankuaforu.Eryaman, Şehit Mehmet Çavuş Caddesi 28", Etimesgut	3265063	3998353	10	9
+Sehrazad Kunefe Lahmacun ve Kebap	ZAHID, Zahidi Kevser bulvarı, KEVSER BULVARI NO2/48C, Düzce	3118490	4084399	1	9
+İskenderun Şehirlerarası Otobüs Terminali	Sanayi Caddesi 68, İskenderun	3617978	3658086	30	9
+Muzipo Kids Gaziantep Şehitkamil	Adnan İnanıcı Caddesi 44D, Şehitkamil	3732973	3707988	10	9
+Gunter Seher Hotel Amasra	Cide Yolu Cd. üzeri no:39, Amasra	3240037	4173930	4	9
+Trabzon Şehir Kulübü Restaurant	Cumhuriyet, Nemlioğlu Cemal Sk. No:1, Ortahisar	3972483	4100523	1	9
+Giresun Belediyesi Şehir Tiyatrosu	Hacıhüseyin mah, Giresun	3839410	4091718		9
+Antalya Büyükşehir Belediyesi Şehir Tiyatroları	Cebesoy Cd. No:13, Muratpaşa	3071218	3688804		9
+Şehit Öğretmen Neşe Alten İöo	Yirmibeş Ahmet Sk. No:44, Şarköy	2711110	4061774	10	9
+İzmir Çevre Ve Şehircilik İl Müdürlüğü	Anadolu Caddesi 41/5, Bayraklı	2716667	3845901		9
+Şehir Kebap Salonu Rüstünün Yeri	Ticaret Odası Altı, Efeler	2784340	3785096	1	9
+Ziraat Bankası Şehzadeler/Manisa Şubesi	Arda Mahallesi Avni Gemicioğlu Caddesi No: 82 B 45020 Şehzadeler, Manisa	2742072	3861755	12	9
+Mecidiye Şehit Fahrettin Yavuz İlkokulu	Mecidiye Kuyu Sk. No:13, Şişli	2899722	4106876	10	9
+Sehit Murat Eroglu Ilkogretim Okulu	935. Sk. No:2, Mamak	3293349	3990591	10	4
+Kartal Şehit Şükrü Bayrakçı İlkokulu	Yüzyıl Cd. No:58, Kartal	2921930	4090619	10	9
+Şehit Öğretmen Nuriye Ak Anaokulu	Şerifali Cd. No:45, Ataşehir	2912329	4098369	10	9
+Atasehir Sehit Cengiz Hasbal Ortaokulu	Fatin Rüştü Zorlu Cd No:12, Ataşehir	2908639	4100694	10	9
+Sehit Ogretmen Ahmet Onay io	Hanlı Caddesi 49, Ümraniye	2908611	4106306	10	9
+Sehit Ogretmen Mehmet Fidan Ilkokulu	19 Mayıs Cd. No:64/1, Ataşehir	2913524	4097578	10	9
+Sehit Ogretmen Sevda Aydogan Ilkokulu	Dudullu, Ümraniye	2916279	4102000	10	9
+Şehit Er Hasan Genc İlkokulu	Ebubekir Cad. Şehit Hasan Genç Sok. No:1, Sancaktepe	2923031	4099891	10	9
+Yeni Düzce Şehirlerarası Otobüs Terminali	Burhaniye Mh, Düzce	3116828	4082735	30	9
+Kahramanmaraş Necip Fazıl Şehir Hastanesi	Mamaraş Mahallesi Kapıçam Civarı Karaküçük Eczane Karşısı, Dulkadiroğlu	3700226	3750543	5	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+ALTI USTU Burger Şehrin Burger Evi	1. Bahçe Sokak 2, Çanakkale	2641017	4015614	3	9
+Tekirdag Ismail Fehmi Cumalioglu Sehir Hastanesi	Yemen Sokak No: 13, Süleymanpaşa	2752600	4100844	5	9
+Çamlıca Şehit Onur Ensar Ayanoğlu İlkokulu	Hamal Sk. No:1, Üsküdar	2906721	4102085	10	9
+Şehit Mehmet Çetin İmam Hatip Ortaokulu	1. Kardelen Sk. 37 A, Uşak	2940874	3864879	10	9
+Toki Şehit Savaş Kubaş Anadolu Lisesi	Palandöken Sk. No:1, Odunpazarı	3052690	3974126	10	9
+Çorum Şehit Abdullah Tayyip Olçok Lisesi	Fatih Cd. No:35, Çorum	3496053	4055729	10	9
+Trabzon 15 Temmuz Sehitler Anadolu Lisesi	Köseoğlu Caddesi 1, Ortahisar	3971048	4099741	10	9
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Şehit Demet Sezen Çok Programlı Anadolu Lisesi	Farabi Caddesi, Ziraat Sk. No:2, Arnavutköy	2871173	4119333	10	9
+Şehit Muharrem Kerem Yıldız İmam Hatip Ortaokulu	Altın Ordu Cd. No:42, Sarıyer	2905234	4112453	10	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Istanbul Buyuksehir Belediyesi Sehir Tiyatrolari Uskudar Kerem Yilmazer Sahnesi	Dr. Fahri Atabey Cd. No:79, Üsküdar	2902365	4101698		9
+Talas Şehit Resul Erdal Aydemir Halk Eğitim Merkezi ve Akşam Sanat Okulu	Say 2. Sk. No:12, Talas	3556034	3869210	10	9
+Sehesspor	1013. Sokak 14, Efeler	2784151	3783651	24	9
+Şehzade	Kongre Cd. No:52, Ardahan	4270084	4111248	1	9
+Şehitler Parkı	61/A, 2447. Sk, Kepez	3070763	3691920	20	4
+Şehitler Parkı	Ali Zühtübey Sk, Sultanhisar	2815912	3788995	20	9
+Şehitler Parkı	Atatürk Blv. No:114, Nazilli	2833620	3791866	20	9
+Sehir Kulubu	Kordon, Çanakkale	2640707	4015252		9
+Soğanlıdere Şehitliği	İstiklal Cd. No:112, Eceabat	2630526	4011671		9
+Sehir Restaurant	Kurtuluş Cd, Bozcaada	2607203	3983425	1	9
+Seher Camp	Kadırga Koyu( Troy Otel, Karşısı, Ayvacık	2636783	3948787	1	9
+Şehr-i Künefe	Balıkçıoğlu Cd. no:7/A, Muratpaşa	3071489	3688359	33	9
+Sehriyar Restaurant	Eskikaraağaç Köyü, Bursa	2860966	4018916	1	9
+Şehri Antep	Limonluk, İsmet İnönü Blv. No:294, Yenişehir	3459922	3679320	33	9
+Şehzade Kuyumculuk	546. Sk. No:2, Bornova	2721820	3846602	33	4
+Şehir Lokantası	Akkanat Sk. No:6 D:3, Burdur	3028366	3771820	1	9
+Şehir Lokantası	Sıralı Sk. No:6, Niğde	3467825	3796970	1	9
+Şehir Lokantası	Dr. Ata Giritli Cad. 28/1, Çarşamba	3672760	4119964	1	9
+Şehir Parkı	Biga	2724481	4023005	20	4
+Şehitler İlkokulu	Meriç Sk, Cengiz Topel Cad, Kütahya	2999364	3941209	10	9
+Şehri Çiçek	Beyoğlu Cd. 7 A, Altıeylül	2788665	3963296	33	9
+Balıkesir Şehitlik	Karesi	2789524	3965913	4	4
+Şehr-i Kasap	1050. Sk. No:5/A, Merkezefendi	2902246	3779812	33	4
+Şehrigül Konakları	Varnalı Caddesi 29, Silivri	2824716	4108475		9
+Şehir Kebapçısı	2079. Sk. No:2 D:C, Çankaya	3274354	3990871	1	4
+Şehri Tantuni	Hürriyet Cd. No:37/A, Gebze	2943756	4079997	1	9
+Şehri Saraylım	Fatih Blv. No:81, Sultanbeyli	2925823	4096926	1	9
+Şehri Bolu	Mehmet Akif Ersoy Blv. No:45/A, Bolu	3158907	4072861	33	9
+Şehcui Park	Amasya	3580661	4065536	20	4
+Şehzade Sofrası	Bornova Cd. No: 78, Atakum	3628358	4132295	2	9
+Kavaklık Şehzade	Kavaklık Caddesi 20, Şahinbey	3735625	3706171	1	9
+Sehrekustu Konakları	Şıh Hamam Sok, Şahinbey	3739115	3705909	21	9
+Şehristan Konutları	İstanbul Kapı Caddesi Kurtderesi Sokak, Yakutiye	4126252	3991505	4	9
+Seher Hanım Konağı	Namazgah Cd. No:3, Bozcaada	2607144	3983353	4	9
+Şehitishak Primary School	Mevlana Sk Pk:33410, Tarsus	3488103	3692207	10	9
+Bostanlı Sehitler Bulvarı	Şehitler Bulvarı 56A, Karşıyaka	2710131	3845977	4	9
+Şehr-i Ayaz Restoran	Pınar Sk. 10/A, Bornova	2729121	3849733	1	9
+Şehitler İlköğretim Okulu	Uğurlu Sokak 2, Güngören	2886569	4102402	10	9
+Sehitcafer Ilkogretim Okulu	Camikebir Mahallesi, Germencik	2759684	3787146	10	9
+Şehzadeler Sürücü Kursu	Vatan Sokak 3A, Alaşehir	2851829	3835815	10	9
+Seheryeli Maraş Dondurma	Nazilli	2832476	3791742	33	4
+Şehreküstü Metro Istasyonu	Haşim İşcan, Osmangazi	2906230	4018884		9
+Nilufer Sehitleri Ortaokulu	Adalar Sk, Nilüfer	2895997	4020464	10	9
+Sehit Omer Cami	Yaşar Kemal Cd. No:3, Esenyurt	2867237	4103329	8	9
+Sehri Yar Atakent	Kuşlar Tepesi Caddesi 2, Küçükçekmece	2878997	4105671	1	9
+Şehr-i Zadem Baklavacısı	Büklüm Caddesi 38/a, Lüleburgaz	2736865	4139680	33	9
+Saray Şehir Restaurant	Rüzgar Sokak 28, Saray	2791952	4144489	1	9
+Yenikapı Sehir Parkı	Kennedy Caddesi 13, Fatih	2895013	4100094	20	9
+Şehzadebaşı Tıp Merkezi	Mollahüsrev Mahallesi Atatürk Bul, Revani Çelebi Sk. No:56, Fatih	2895633	4101641	5	9
+Saray Ciğercisi Şehremini	Büyük Saray Meydanı Cd. NO:18/D, Fatih	2892978	4101586	33	9
+Domino's Pizza Şehremini	Başvekil Cd. 25/a, Fatih	2893291	4101394	1	9
+Şehit Kubilay İlkokulu	Sokullu Cd. No:3, Eyüpsultan	2895986	4107711	10	9
+Şehit Kubilay İlkokulu	İlkokulu, Sancaktepe Mahallesi, Şht. Bayram Uluer Cd. No:22/1, Keçiören	3281032	3999906	10	9
+Cevre Ve Sehircilik Mudurlugu	Barbaros Bulvarı 137, Beşiktaş	2900961	4105831		9
+Seher Dental Klinik	Mehmet Akif Ersoy Cd, Kepez	3070953	3696329	6	9
+Şehzade Düğün Salonları	Bayırlı Cd. No:29, Suluova	3567272	4081533		9
+Isparta Şehir Hastanesi	142. Cadde 75/1, Isparta	3056101	3777704	5	9
+Şehrar düğün salonu	tarhan petrol karsisi , cukurkoy mevki, Tavşanlı	2953787	3954012		9
+Eskişehir Şehir Tiyatroları	Bağlar Geçidi Hal Sk. No: 10 - 12, Tepebaşı	3051287	3978125		9
+Boğaziçi Şehir Koleji	Eskişehir karayolu no 65, Kütahya	2996583	3942529	10	9
+Boğaziçi Şehir Koleji	Eskişehir Karayolu Bulvarı 68, Kütahya	3001052	3944857	10	9
+Kütahya Şehir Otel	Gümüşdere Sk. No:25, Kütahya	2998579	3942544	4	9
+Cocuk Sehiri Anaokulu	Ender Sk No:33, Odunpazarı	3055568	3973381	10	9
+Şehit Şüheda Parkı		3037022	3858902	20	4
+Şehzade Kebap ve Lahmacun	Turgut Özal Bulvarı 237, Çukurova	3526186	3705056	1	9
+Fikret Şehit İlkokulu	46180. Sk, Seyhan	3523373	3700440	10	4
+Kaymaklı Yeraltı Şehri	Eşref Ayhan Caddesi 46, Nevşehir	3475182	3845995	32	9
+Şehri Saray Otel	62005. Sokak 23, Seyhan	3532745	3699554	4	9
+Kademoğlu Şehzade Camii	Turgut Özal BLV, Çukurova	3530184	3704770	8	9
+Ankara Şehir Hastaneleri	Üniversiteler, İdari Bina, 06800, Çankaya	3275633	3990355	5	9
+Özkonak Yeraltı Şehri	Özkonak Kasabası, Avanos	3484029	3880677	32	9
+Yalova Şehit Gazi	Sanat Sokak 1, Yalova	2926415	4065199		9
+Kibris Sehitleri Cami	Mahinur Sk. No:4, Kartal	2921045	4089736	8	9
+Şehir Lokantası İnegöl	Atatürk Blv. No:3, İnegöl	2950962	4007966	1	9
+Marashtan Lezzet Sehri	Şemsettin Günaltay Caddesi 187B, Kadıköy	2907960	4097612	3	9
+Şehri Adana Kebap	Veysel Karani Cd. Park Panorama Residance No:77, Çayırova	2941393	4082702	1	9
+Sehsuvar Surucu Kursu	Alemdağ Cd No:145 D:7, Ümraniye	2910075	4102500	10	9
+Sehil Cafe Kavacık	Fatih Sultan Mehmet Cd. No:8, Beykoz	2908729	4109308	1	9
+Sancaktepe Şehir Stadyumu	Stad Sokak 4, Sancaktepe	2922650	4100277	24	9
+Şehzade Kebap Sarayı	Turgut Özal Cd. No:69a, Çekmeköy	2922307	4102789	1	9
+Şehrazat Cafe and Restaurant	TOKİ Memur-Sen Konutları No:15, Bolu	3155143	4074432	1	9
+Şehrazat cafe restoran	Mimar Sinan mah.meteoroloji ak. No:60, Cankırı	3361713	4060762	1	9
+Şehzade Eğitim Kurumları	Türkistan Cd. No:108, Amasya	3579791	4065758	10	9
+Kadıoğlu Şehzade Sofrası	8 Arasta Sok, Safranbolu	3269233	4124539	1	9
+Şehr-i Kilis Konağı	Maarif Sokak 25, Kilis	3711966	3671707	2	9
+Samsun Şehir Kulübü	İstiklal Cd. No:56, 55030, İlkadım	3633250	4128706	1	9
+VakıfBank Şehitkamil Şubesi	İncirlipınar Mahallesi Muammer Aksoy Bulvari No:19, Şehitkamil	3737262	3706854	12	9
+Şehri Hisar Restaurant	Hisarardı Mahallesi, Şeyh Şaban-ı Veli Caddesi, Aşağı Yol Sk, Kastamonu	3376615	4137476	1	9
+Sehzade Kunefe Katmer	Kemer Köprü bahçıvan cemal sitesi 903 sokak No:15B, c blok, Bartın	3233265	4162506	33	9
+Şehzade Cafe and Bistro	Çaycuma	3207552	4142481	2	4
+Şehrizar Cafe ve Nargile	Baraj Yolu Cd. No: 334, Kahta	3864645	3777411	2	9
+Cafe Keyf-î Şehir	Yeni Mahalle Cumhurlyet Caddesi, Karakoçan	4003799	3895498	2	9
+Şehr-i Lezzet Diyarı	Fırat Bulvarı 164, Kayapınar	4014321	3793723	1	9
+Acar Şehir Sitesi	Hükümet Konağı Yanı, Giresun	3836690	4090633	4	9
+Şehri Gazi Künefe Katmer	Gazi Blv. No:342, Muratpaşa	3071712	3691307	33	9
+Sehit Omer Halisdemir Ortaokulu	İkizler Sk, Alanya	3199728	3655235	10	9
+Şehit Hakan İncekar Ortaokulu	113/1 Sk No:2, Menderes	2713451	3825424	10	4
+Sehit Dogan Sakarya Ortaokulu	752. Sk, Menderes	2714550	3826759	10	4
+Sehit Samet Cakir Ortaokulu	6790. Sk. No:13, Çiğli	2708077	3849023	10	4
+Şehit Fırat Çakıroğlu Parkı	Aliağa Belediyesi, İstiklal Caddesi 66	2697205	3880137	20	9
+Cevre Ve Sehircilik Il Mudurlugu	Bayındırlık Bulvarı 20, Efeler	2782114	3784641		9
+Çevre Ve Şehircilik İl Müdürlüğü	Karanfil Sokak 1, Karesi	2786282	3965495		9
+Cevre ve Sehircilik Il Mudurlugu	Atatürk Blv, Isparta	3056797	3778263		9
+Şehzadeler Manisa Kebap Salonu	No:A, 45020 Türkiye, 1603. Sk, Şehzadeler	2743347	3861361	1	9
+Şehit Cengiz Topel Anaokulu	131. Sk. No:4, Gönen	2766130	4010430	10	4
+Şehit Hüseyin Şimşek Ortaokulu	İsmet Paşa Cd. No: 2/5, Alaşehir	2851021	3835271	10	9
+Balıkesir Atatürk Şehir Hastanesi	Gaziosmanpaşa Mh. 209. Sk. No:26 Altıeylül/BALIKESİR	2789113	3961139	13	9
+Şehit Hikmet Aktaş Ortaokulu	Mustafakemalpaşa	2838576	4003833	10	4
+Erdek Şehirlerarası Otobüs Terminali	Yali Mahallesi, Erdek	2779432	4039910	30	9
+Şehri Saray Apart Oteli	Belediye caddesi No:26, Süleymanpaşa	2745848	4087395	4	9
+Şehit Turgut Kurtçu Ortaokulu	Sema Sk. NO: 9, Süleymanpaşa	2748078	4094574	10	9
+Sehit Dogan Sevinc Ortaokulu	Gazi Sk. No:15, Osmangazi	2906216	4020399	10	9
+Şehit Serkan Şahin Ortaokulu	Fatih Sultan Mehmet Cd. No:2, Karacabey	2836610	4020964	10	9
+Şehit Erhan Bulut Ortaokulu	Söğüt Sk. No:2, Bahçelievler	2884143	4100372	10	9
+Şehit Hamza Çavuş İlkokulu	Esentepe MAH ÇAMLIBEL CAD, ÇAVUŞ İLKOKULU BLOK NO 10 D:1, Çorlu	2783908	4115721	10	9
+Şehit Demet Sezen Anaokulu	Uygun Sk. No:5, Selçuklu	3249114	3791809	10	9
+Zeytinburnu çırpıcı şehir parkı	çırpıcı caddesi, Zeytinburnu	2889120	4100065	20	9
+Sehit Omer Cankatar Ilkokulu	Şht. Polis Sedat Gezer Cad. NO:3, Zeytinburnu	2890216	4101383	10	9
+Sehremini Meshur Pideci Asım	Büyük Saray Meydanı Caddesi 76, Fatih	2892890	4101488	1	9
+Şehit Timur Aktemur Parkı	Ünalan Mah, Üsküdar	2906483	4099800	20	9
+Şehit Vedat Barceğci Ortaokulu	Sultangazi	2889344	4109997	10	4
+Şehit Murat Demirci Ortaokulu	Fulya Bayırı Sk. No:6, Şişli	2899469	4105886	10	9
+Antalya Şehir Hastanesi Yemekhane	Kepez	3066706	3695319	5	4
+Şehr-i İnci Düğün Sarayı	Antalya çevre yolu caddesi Dumlupınar Dinlenme Tesis İçi, Seydişehir	3184590	3741660		9
+Şehr-i İnci Düğün Sarayı	Antalya çevre yolu caddesi Dumlupınar Dinlenme Tesis İçi, Seydişehir	3184268	3742036		9
+Şehit Erol Olçok Parkı	Sivaslı Ali Kemal Cad, Meram	3245798	3787405	20	9
+Şehit Azam Güdendede Parkı	Sedirler Cd, Karatay	3251323	3787738	20	9
+Şehit İbrahim Betin İlkokulu	Vekil Sk. No7, Selçuklu	3247367	3796003	10	9
+Şehit Onur İlkhan İlkokulu	İkizce Sk. No:11, Odunpazarı	3053504	3975126	10	9
+Şehit Sami Çifci İlkokulu	Afyonkarahisar	3054648	3875007	10	4
+Şehit Şükrü Karadirek Ortaokulu	1570. Sk. No:1, Afyonkarahisar	3053506	3877784	10	4
+Şehr-i Garden Kır Bahçesi	Bucakkışla Yolu No:57, Karaman	3318310	3717942		9
+Sehit Metin Malkav Ortaokulu	Pınar Mah Tellidere Cad, 74005. Sk. No:8, Seyhan	3529079	3702335	10	9
+Şehitler Parkı Koşu Parkuru	Mavi Bul Parkı, Çukurova	3529691	3703014	24	9
+Sehit Mustafa Turanli Ortaokulu	3749. Sk. No:2, Yüreğir	3536404	3701713	10	4
+Şehit Muhammet Oruç Anaokulu	TOKİ Konutları No:55, Sarıçam	3540891	3707092		9
+Ankara Etlik Şehir Hastanesi	Halil Sezai Erkut Cd. No:5, Yenimahalle	3283017	3996410	5	9
+Şehit Bülent Albayrak Ilkokulu	Orhangazi	2929950	4049420	10	4
+Şehit Gökhan Aydınlı Ortaokulu	217. Sk, Gemlik	2915021	4041982	10	4
+Şehit Selçuk Beki Ortaokulu	Sevinçler Sk No:18, Pendik	2927729	4085992	10	9
+Ümraniye Belediyesi Şehir Stadyumu	Hekimbaşı Spor Tesisleri, Ümraniye	2910998	4105880	24	9
+Sehit Polat Ozbek iöo	Gebze	2939934	4080926	10	4
+Şehit Nevzat Akdemir İöo	Yaman Sk. No:2, Maltepe	2917021	4093396	10	9
+Sehit Alper Kocaman Ilkokulu	Akıncı, Sincan	3257750	4008426	10	9
+Şehit Hüseyin Köksal İlkokulu	6. Etap, Yenibahar Cd No:1, Keçiören	3289310	4001391	10	9
+Şehit Yılmaz Ergişi Parkı	Erdil Sk. No:33, Sungurlu	3438320	4016329	20	9
+Sehit Mahmut Ozdemir Ilkokulu	Piri Caddesi 46, Yenimahalle	3279769	3998767	10	9
+Espressolab Sakarya Şehir Hastanesi	Adnan Menderes Cd Sağlık Sk No: 1, Adapazarı	3038942	4075876	2	9
+Şehit Selcuk Gokdag Ilkokulu	Atacan Sk, İzmit	2996408	4076537	10	9
+Şehit Erkan Kendirci İlkokulu	Kastamonu	3380753	4140666	10	4
+Şehit Emin Urhan Ortaokulu	Dadaloğlu Mahallesi, Tomarza	3612713	3850485	10	9
+Şehit Uğur Ekiz İlkokulu	Milli Egemenlik Caddesi 5, Erzin	3619412	3695289	10	9
+Şehit Yasemin Tekin Ortaokulu	8043. Sk, Osmaniye	3624544	3706239	10	4
+Samsun Şehirlerarası Otobüs Terminali	Şht. Korhan Ekiz Blv, İlkadım	3628925	4128717		9
+Şehit Cemal Mutlu İlkokulu	Okul Cd. 9. Sk. 6a, Ünye	3728045	4111816	10	9
+Şehit Fatih Efiloğlu İlkokulu	No:24, Çoldur 1. Sk, Ünye	3726936	4112440	10	9
+Şehit Kemal Özdoğan İlkokulu	4003. Cadde 16, Elbistan	3719928	3817427	10	9
+Şehitkamil Kültür Ve Kongre Merkezi	17 Nolu SKK Kapı 9/ Şehitkamil Gaziantep Karşıyaka	3735905	3707953		9
+Şehit Hasan Aslan İlkokulu	85003 Cadde No 1/1, Şehitkamil	3740406	3712577	10	9
+Şehit Salim Güneş İlkokulu	Çatalpınar Fatsa Yolu	3745011	4088054	10	9
+Şehit ve Gazi Aileleri Misafirhanesi	askerlik şübesi yanı, Ordu Cd, İpekyolu	4340120	3849928	2	9
+Seher Teyzenin Gözleme ve Kahvaltı Bahçesi	2051. Sk. 22 K D:1, Çeşme	2630868	3832316	1	4
+İzmir Urla Şehit Kemal İlkokulu	Zafer Cd. No:115, Urla	2676000	3832115	10	9
+Keşan Şehirler Arası Otobüs Terminali	Terminal Sokak 4A, Keşan	2662532	4086709	30	9
+Şehit Ali Gümüş Anadolu Lisesi	Yatırtaş Caddesi 39, Mut	3342890	3663540	10	9
+Mentes Sehit Osman Kose Ortaokulu	Köse Ortaokulu, Şehit Osman, 25149. Sk, Yenişehir	3456647	3679376	10	9
+Şehit Asker Ramazan Yeşil Parkı	Menderes Cd, Serik	3109233	3691331	20	9
+Seher Kumkoy Star Resort and Spa	Kumköy mevkii, Manavgat	3136315	3679980	4	9
+Şehit Üstteğmen Sadullah Sever İlkokulu	52/1. Sk. No:70/1, Karabağlar	2709066	3838676	10	4
+Şehit Astsubay Halil Güçtekin Ortaokulu	551. Sk. No:31/B, Buca	2714524	3838567	10	4
+Şehit Onur Ensar Ayanoğlu Ortaokulu	144. Sk. No: 5, Torbalı	2726926	3823958	10	4
+Malkara Şehirler Arası Otobüs Terminali	Tekirdağ İpsala Yol, Malkara	2691456	4088475	30	9
+Şehit Sergeant Bülent Kula İlkokulu	594. Sk. No:7 No:7, Aliağa	2697760	3878823	10	4
+Şehit Mustafa Serin Fen Lisesi	Zeytinli Mahallesi Mustafa Kemal Bulvarı, Edremit	2694893	3961153	10	9
+Kizilcakoy Sehit Idris Atalan Ilkokulu	İç Yolu, Efeler	2776728	3786950	10	9
+Koldere Sehit Mehmet Burhan Ilkokulu	Koldere Köyü İç Yolu, Saruhanlı	2762984	3865828	10	9
+Akhisar Şehit Hasan Acar İlkokulu	300. Sk, Akhisar	2782674	3893051	10	4
+Akhisar Şehirler Arası Otobüs Terminali	Akhisar - Balıkesir Yol Üzeri	2783553	3893397	30	9
+Üçevler Şehit Faik Gökçen İlkokulu	No:, Esin Sk. No:5, Nilüfer	2894566	4019671	10	9
+Prof. Dr. Mustafa Şehsuvar Gökgoz	Osmangazi	2898641	4023096	6	4
+Şehit Batuhan Ergin Anadolu Lisesi	D100 No:370 No:370, Büyükçekmece	2863020	4101928	10	4
+Şehit Mustafa Özel Spor Kompleksi	Yıldırım Beyazıt Caddesi 74, Bahçelievler	2883318	4099704		9
+Başakşehir Şehit Orhun Göytan İlkokulu	İshakpaşa Sokağı No:4 D:4, Başakşehir	2877147	4109398	10	9
+Şehit Muhammed Eymen Demirci Ilkokulu	10. Cd. No:2012, Başakşehir	2880376	4109032	10	4
+Şehit Yunus Emre Ezer İlkokulu	Çarıkhane Sk. No:21, Fatih	2892596	4101034	10	9
+Temmuz Şehitleri Onur Ayanoğlu Cami	Meltem Sok, Üsküdar	2906229	4102719		9
+Kınıklı Şehitler Polis Merkez Amirliği	Hüseyin Yılmaz Cd. No : 24, Pamukkale	2910266	3774735	22	9
+Kepez Şehit Fırat Yıldırım Ortaokulu	Varsak Şelale Mah., 7215.Sok. No:1, Kepez	3072651	3695668	10	9
+Sehit Ugur Tasci Ilkokulu Ortaokulu	Sarıyer	2903922	4113150	10	4
+Meram Şehir Ve Yaşam Kültürü Müzesi	Dutlu Cd. No:111, Meram	3241658	3783848	21	9
+Bozüyük Şehirlerarası Yeni Otobüs Terminali	Bursa - Eskişehir Karayolu [D-200] [E-90], Bozüyük	3004315	3989844	30	9
+Eskisehir Cevre Ve Sehircilik Il Mudurlugu	Şahin Caddesi 1, Tepebaşı	3048557	3977879		9
+Şehit Selçuk Doğan İlkokulu ve Ortaokulu	Aşağı Dinek - Köprü Köyleri kavşağı, Sarkikaraagac	3145950	3807849	10	9
+Şehit Yusuf Tuna Güzey İlkokulu	Canay Sk. No:17, Odunpazarı	3055174	3976830	10	9
+Niğde Şehirler Arası Otobüs Terminali	Niğde - Kayseri Yol	3470128	3795813		9
+Sehit Erkut Akbay Kopru Bas	Şehit Erkut Akbay Mh, Yüreğir	3537859	3700201		9
+Şehit Öğretmen Dilay Turan Ortaokulu	Toki Yapracık Konutları 102 F, Etimesgut	3253709	3983504	10	9
+Adana Çevre ve Şehircilik İl Müdürlüğü	81021. Sk. No:4, Çukurova	3531828	3703588		4
+Batıkent Şehit Erdal Çetin Ortaokulu	1843. Sk. No:4, Yenimahalle	3272563	3996023	10	4
+Toki Şehit Nazım İlköğretim Okulu	2229. Sokak No:3, 38350, Melikgazi	3561073	3876619	10	9
+Yahşihan Şehit Osman Yıldırım İlkokulu	Cumhuriyet Caddesi 154, Yahşihan	3345262	3985677	10	9
+Şehit Hasan Altın Orta Okulu	494. Sk. No:16, Mamak	3290308	3991604	10	4
+Şehit Öğretmen Mahmut Çatalkaya Ortaokulu	Devrengeç Cd. No:21, Yıldırım	2907899	4017239	10	9
+Yozgat Şehirler Arası Otobüs Terminali	Adnan Menderes Bul, Yozgat	3481700	3982370	30	9
+Sehit Piyade Rahim Sharp Ortaokulu	Ezine Sk. No:8, Yıldırım	2913839	4018819	10	9
+Sehit Murat Yuksel Ilkogretim Okulu	Lalahatun Sk No:53, Adalar	2912771	4086938	10	9
+İnegöl Şehirler Arası Otobüs Terminali	Şebboy Cad, İnegöl Arası Otobüs Terminali	2950926	4008704	30	9
+Istiklal Sehit Lokman Oktay Okulu	Anafartalar Cd. No:1, Ümraniye	2910080	4101576	10	9
+Şehit Adil Doğan İlköğretim Okulu	Sedef Çk. No:29, Beykoz	2908909	4115117	10	9
+Bilecik Çevre Ve Şehircilik İl Müdürlüğü	Ormancılar Sokak 6, Bilecik	2997567	4013874		9
+Başiskele Şehit Emrah Sapa Ortaokulu	Seymen Caddesi 7, İzmit	2989763	4070931	10	9
+Keçiören Şehit Mustafa Ünal Ortaokulu	Değerli Sk. No: 18, Keçiören	3285545	3998384	10	9
+Gama-Turkerler Kocaeli Sehir Hastanesi	Gama-türkerler Kocaeli̇ Şehi̇r Hastanesi̇, İzmit	2995325	4078424	6	9
+Safranbolu Şehirler Arası Otobüs Terminali	Adnan Menderes BLV, Safranbolu	3267552	4123894	30	9
+Düzce 15 Temmuz Şehitleri Ortaokulu	4993. SOK NO:16, Düzce	3118699	4085181	10	9
+Zile Şehirler Arası Otobüs Terminali	Zile	3588377	4029247	30	4
+Osmaniye Çevre ve Şehircilik İl Müdürlüğü	Unnamed Road, Toprakkale	3617697	3705157		9
+Samsun Cevre Ve Sehircilik Il Mudurlugu	Lise Caddesi 41, İlkadım	3633841	4128152		9
+Kahramanmaraş Şehirler Arası Otobüs Terminali	Gazi Mustafa Kemal Bulvarı 108, Onikişubat	3692042	3755260	30	9
+Almus Sehr-i Sefa Bungalov Otel	Sırakayalar Mevkii Ötükent Sitesi Altı, Almus	3691301	4038412	1	9
+İkizce Şehit Hüseyin Akar Ortaokulu	Irmak Cd. No:25, İkizce	3708064	4105483	10	9
+Ziraat Bankası Şehitkamil/Gaziantep Şubesi	İncili Pınar Mahallesi Ali Fuat Cebesoy Bulvari No: 13 A 27030, Gaziantep	3737656	3707221	12	9
+Şehit İmam Tan Ortaokulu-ŞİTO	SUGÖZÜ KÖYÜ BESNİ, Eskiköy	3778910	3766790	10	9
+Akçadağ şehit Gökhan Devlet Hastanesi	kültür malallesi, Akçadağ	3796497	3834095	5	9
+Şehitlik Emin Çavuş Polis Merkezi	1911. Sk. 44 B, Haliliye	3878291	3716522	22	4
+Elazig Fethi Sekin Sehir Hastanesi	Ulukent Mah Doğukent Mevkii, Elazığ	3927320	3868897	5	9
+Göller Şehit Hasan Özdenbaşı İlkokulu	Göller Mahallesi, No:100, 52420, Çatalpınar	3745769	4091938	10	9
+Çevre ve Sehircilik Van Il Mudurlugu	10. Etap Küme Evleri D:20, Edremit	4326326	3841545		9
+Şehir Kulübü Cafe Rest Bistro	Karadağ Caddesi 21, Kars	4309483	4060717	2	9
+Artvin Şehirler Arası Otobüs Terminali	Artvin	4184342	4117804	30	4
+Karaculha Sehit Mustafa Gokdal Ilkokulu Ortaokulu	Adnan Menderes Blv. No:3, Fethiye	2918523	3664964	10	9
+Karsiyaka 15 Temmuz Sehitler Anadolu Lisesi	Anadolu Cd. No:689 D:2, Karşıyaka	2708607	3848251	10	9
+Şehit Pilot Üstegmen Erdem Mut Ortaokulu	2779. Sk, Burhaniye	2696512	3950650	10	4
+Şehit Polis Nedip Cengiz Eker MTAL	Zeybek 4. Cadde 6, Efeler	2781105	3784127	10	9
+Girelli Şehit Mehmet Şimşek İlkokulu/Ortaokulu	Girelli Sokak, Alasehir	2856169	3824810		9
+Girelli Şehit Mehmet Şimşek İlkokulu/Ortaokulu	Girelli Sokak, Alasehir	2857797	3824853		9
+Bursa Valiliği Çevre ve Şehircilik İl Müdürlüğü	1. Kara Osman Sk, Osmangazi	2904966	4019400		9
+Şehit Zafer Koyuncu İmam Hatip Ortaokulu	Zafer Sk. No:8, Nilüfer	2897420	4022328	10	9
+Şehit Köksal Kaşaltı İmam Hatip Ortaokulu	Şht. Mümin Mutlu Sk. No8, Osmangazi	2897889	4023732	10	9
+Şehit Jandarma Çavuş Erman Aydın Ortaokulu	albayrak caddesi yeşil beyaz sokak hamitler osmangazi	2899192	4026474	10	9
+Şehit Bakım Onbaşı Tolga Taştan İlkokulu	İstiklal Cd. No:2, Osmangazi	2900700	4022169	10	9
+Toki Şehit Er Yılmaz Özdemir İlkokulu	234. Sk. No:44, Küçükçekmece	2877478	4103681	10	4
+İbb Şehit Savcı Selim Kiraz İlkokulu	Hilal Cd. No2, Başakşehir	2869130	4108147	10	9
+Atelye 70 Şehir Planlama Anonim Şirketi	Tomtom Mahallesi Kumbaracı Yokuşu, Tercüman Çk. No:12, Beyoğlu	2897702	4102892		9
+Prof. Dr. Cemil Tascioglu Sehir Hastanesi	Darülaceze Cd. No:27, Şişli	2897537	4106412	5	9
+Sehit Omer Halis Demir Spor Merkezi	Kınıklı Kampüsü Pamukkale Üniversitesi, Spor Merkezi	2909436	3773931	24	9
+Isparta Sehit Yunus Emre Devlet Hastanesi	Atatürk Blv. 81/A, Isparta	3057292	3778853	5	9
+Şehit Ali İhsan Kalmaz Anadolu Lisesi	İstasyon Caddesi 1, Isparta	3055729	3776567	10	9
+Toki Şehit İkram Cirit Anadolu Lisesi	1540 Sok. No:2, Tepebaşı	3044741	3981212	10	9
+Şehit Tegmen Subutay Alkan İlköğretim Okulu	Öncel Sk. No:2, Tepebaşı	3049017	3979271	10	9
+Toki Şehit İsmail Tetik Anadolu Lisesi	Tekinalp Caddesi 75, Odunpazarı	3054794	3973648	10	9
+Etimesgut Şehit Sait Ertürk Devlet Hastanesi	Leylak Caddesi 5, Etimesgut	3266814	3994531		9
+Şehit Efe Osman Apaydın Anadolu Lisesi	Yenice Mah.Lise 1 Sokak Niğde Anadolu Lisesi	3467595	3797147	10	9
+Yarbasi Sehit Erdogan Citak Polis Karakolu	Seyhan	3532853	3699587	22	4
+Sehit Cennet Yigit Imam Hatip Ortaokulu	Erenköy Cd. No:6, Melikgazi	3552714	3869437	10	9
+Şehit Samet Saraç Halk Eğitimi Merkezi	3603. Sokak 2, Yüreğir	3537345	3701377	10	9
+Şehit Muammer Nacakoğlu İmam Hatip Ortaokulu	Şehit Serkan Göker Caddesi No: 18, Yerköy	3446001	3963334	10	9
+Sehit Polis Ismail Ozbek Ilkokulu Ve Ortaokulu	Zümrüt Sk. TOKİ Konutları No:2, Kestel	2922466	4020199	10	9
+Gemlik Şehit Mehmet Koray Pinar Ortaokulu	Orhangazi Cd. No:43, 16600, Gemlik	2915893	4042874	10	9
+Sehit Piyade Onbasi Orhan Tezcan Ilkokulu	Millet Mh Yıldırım Cengizhan Cad, 7202. Sk	2909508	4021215	10	9
+Esenler Şehit Yalçın Aran Spor Kompleksi	Rifat Ilgaz Cd No:18, Pendik	2927276	4088041	24	9
+Atakent Şehit Selçuk Paker Anadolu Lisesi	Reşit Paşa Cd. No:34, Ümraniye	2910490	4101812	10	9
+Ataşehir Şehit Öğretmen Hasan Akan İlkokulu	34750, Yakut Cd. No:6, Ataşehir	2911585	4098925	10	9
+Şehit İbrahim Cengiz İmam Hatip Ortaokulu	Büyükbakkalköy Yolu Cad. No:4, Maltepe	2914850	4095920	10	9
+Şehit Öğretmen Hamit Sütmen Orta Okulu	Sarısu Sokak 3, Sultanbeyli	2926862	4098204	10	9
+Bilecik Belediyesi Şehirler Arası Otobüs Terminali	Bilecik	3002192	4013375	30	4
+Şehit Osman Avci Polis Merkezi Amirligi	Tbmm Cad, Etimesgut	3263246	3999139	22	9
+Şehit Oğuzhan Yaşar İmam Hatip Ortaokulu	2425. Sk, Yenimahalle	3268704	3998401	10	4
+Kdz. Ereğli Atatürk Şehirlerarası Otobüs Terminali	Sanayi Caddesi 5, Ereğli	3148767	4127482	30	9
+Toki Şehit Süleyman Yılmaz Anadolu Lisesi	Yeni Adliye Arkası, Antakya	3612503	3622620	10	9
+July 15 Sehitler Imamhatip Middle School	19 Mayıs Blv, İlkadım	3633151	4128911	10	9
+Gaziantep Şehir Hastanesi A-B Blok	ibni sina mah, Şahinbey	3738656	3701704	5	9
+Hilvan Şehit Halit Şiltak Devlet Hastanesi	Ahmet Arif Caddesi 2, Siverek	3895427	3758652	6	9
+Sehit Seyhmuz Demir Imam Hatip Lisesi	Mardin Cd, Kızıltepe	4066426	3725715	9	9
+Şiran Şehit Muhammet Fazlı Demir Anaokulu	30 Ağustos Cd. No:37, Şiran	3912645	4019267	10	9
+Hınıs Şehit Yavuz Yürekseven Devlet Hastanesi	Cumhuriyet Caddesi, Hınıs	4169950	3936780	6	9
+Finike Sehit Omer Halisdemir Imam Hatip Ortaokulu	Finike	3013919	3633847	10	4
+Cumhuriyet Şehit Turhan Kara Polis Merkezi Amirliği	Yenişehir	3458143	3677908		4
+Sehit Hakan Gulsen Anadolu Imam Hatip Lisesi	Mustafa Yücel Özbilgin Blv. No:26, Menemen	2708694	3860433	10	9
+Yeşilyurt Şehit Komando Er Fatih Özcan Ilkokulu	Karabağlar	2711289	3839876	10	4
+Aliağa Şehit Oğuz Özgür Çevik Anadolu Lisesi	Barbaros Caddesi 33/3, Aliağa	2696731	3880143	10	9
+Aliağa Şehit Ahmet Özsoy İmam Hatip Ortaokulu	Atilla İlhan Cd. No:3, Aliağa	2697973	3881190	9	9
+Şehit Öğretmen Şenay Aybüke Yalçın Anadolu Lisesi	Şht. Hüsnü Elçin Yıldırım Cd. No:2, Edremit	2701776	3959272	10	9
+İzmir Bayraklı Şehit Polis Fethi Sekin İlkokulu	Fatih Sultan Mehmet Cd. No:72, Bayraklı	2719521	3846302	10	9
+Manisa Şehzadeler Celalettin Ökten İmam Hatip Ortaokulu	Mahallesi, 1522. Sk. No:4 D:45020, Şehzadeler	2743359	3862265	10	9
+Sehit Uzm. Cvs. Ali Atil Park ve Kafe	89 Nolu Sok No:47, Güney	2906682	3816139	2	9
+Şehit Jandarma Komando Er Ramazan Okur Ortaokulu	6. Güçlü Sk. No:6, Osmangazi	2903065	4020829	10	9
+Şehit Erol Olçok Mesleki Ve Teknik Anadolu Lisesi	Yeniceabat Cd. NO:116, Osmangazi	2904643	4025491	10	9
+Şehit Münir Alkan Fen Lisesi - Büyükçekmece/İstanbul	D-100 Karayolu Caddesi 370/2, Büyükçekmece	2863028	4101824	10	9
+Goztepe Prof. Dr. Suleyman Yalcin Sehir Hastanesi	Fahrettin Kerim Gökay Cd No:161, Kadıköy	2905589	4098681	5	9
+Şehit Servet Asmaz Anadolu İmam Hatip Lisesi	884. Sk. No:13, Gaziosmanpaşa	2890952	4108815	9	4
+Etiler Şehit Naci Soydan Polis Merkezi Amirligi	Selviler Sk. No:6, Beşiktaş	2903371	4107782	22	9
+Denizli Çivril Şehit Hilmi Öz Devlet Hastanesi	Yukarı Mah. Cumhuriyet_6 Cad. No:383 Çivril/ DENİZLİ	2974067	3830875	5	9
+Şehit Muhammed Fatih Safitürk İmam Hatip Ortaokulu	Malkoç Bey Sk. no:6, Tepebaşı	3047851	3978932	10	9
+Eskişehir Tepebaşı Şehit Mehmet Şengül Fen Lisesi	Bursa Yolu Çukurhisar Mahallesi Yol Ayrımı, Hisar Mah. 58. sok. No:17, Eskişehir	3033818	3982824	10	9
+Tuzlukçu Şehit Halim Ünal İlçe Devlet Hastanesi	Celal Şen Cd. No:1, Tuzlukçu	3162636	3847604	5	9
+Yalvac Sehit Latif Kececi Anadolu Ogretmen Lisesi	Yalvaç	3118914	3829433	10	4
+Şehit Piyade Astsubay Çavuş Soner Özübek İlkokulu	4533.Sokak No:2, Tepebaşı	3054512	3978180	10	9
+Şehit Selim Cansız Anadolu İmam Hatip Lisesi	İmam Gazali Cd. No18, Kütahya	3004655	3938531	10	9
+Şehit Fazıl Doğruöz Mesleki ve Teknik Anadolu Lisesi	Sanayi Bulvarı No:41, Niğde	3470679	3797041	10	9
+Şehit Nuri Pamir Anadolu Kız Pansiyonu Lisesi	Pansiyon Sk. No:1, Bor	3456025	3788750	10	9
+Sehit Mustafa Sezgin Imam Hatip Ortaokulu ve Lisesi	Hacılar Yolu No:97, Melikgazi	3545903	3868803	10	9
+Ankara Şehir Hastanesi Fizik Tedavi Rehabilitasyon Merkezi	Bilkent Bul No: 1, Çankaya	3276055	3989902	6	9
+Kavaklıdere Şehit Mithat Ülker Polis Merkezi Amirliği	Hüseyin Onat Sk. No:17 /aA, Çankaya	3285162	3989799	22	9
+Şehit Hakan Demirci Anadolu İmam Hatip Lisesi	Kozaklı	3485575	3921289	10	4
+Kayseri Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü	Kocasinan Blv. No: 155	3549150	3873392		9
+Şehit Öğretmen Kubilay Mesleki ve Teknik Anadolu Lisesi	Kervan Cd. No:4, Yıldırım	2912620	4019081	10	9
+Pendik Şehit Ömer Öner İlkokulu -Ayazma İ.O	Hakim Sokak 6, Pendik	2928837	4086620	10	9
+Cevre Ve Sehircilik Bakanligi Tapu Ve Kadastro Genel Mudurlugu	Kayışdağı Cd, Ataşehir	2912485	4097881		9
+Amasya Cevre Sehircilik Ve Iklim Degisikligi Il Mudurlugu	Kemal Ilıcak Caddesi 6, Amasya	3585229	4066837		9
+Karabük Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü	5000 Evler Bahçeli Evler Mah. 2 Nolu Cadde No: 2-3, Karabük	3266148	4122580		9
+Tosya Belediyesi Şehit Ömer Halisdemir Kültür Merkezi	H. Şht. Tğm. Y. Eracar Cd. No:57, Tosya	3406493	4100499		9
+Kiremitoğlu Şehit Osman Çatana Polis Merkezi Amirliği	İstanbul Cd. No:99, Düzce	3114737	4084008	22	9
+Şehit Yusuf Yelkenci Anadolu İmam Hatip Lisesi	Hürriyet Cd. No:135, Kozlu	3175659	4144250	10	9
+Tokat Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğü	Tokat	3653119	4034530		4
+Şehit Ahmet Altunoğlu Anadolu İmam Hatip Lisesi	Kulaca Cd. No:25, İlkadım	3632684	4129214	10	9
+Şehit Sefa Kabakkaya Anadolu İmam Hatip Lisesi	251. Sk. No:5, Altınordu	3787214	4097762	10	4
+Şehit İsmail Bay Özel Eğitim Uygulama Merkezi	Kamberli Sokak 76, Giresun	3840557	4090063	10	9
+Mus Sehit Yucel Kurtoğlu Guzel Sanatlar Lisesi	Caddesi Sütlüce Mevkii, Muş	4150498	3876799	10	9
+Atça Şehit Ufuk Demirkıran Mesleki ve Teknik Anadolu Lisesi	Atça Mahallesi Batı Çevre Yolu Küme evleri No:18, Sultanhisar	2820844	3789259	10	9

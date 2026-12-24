@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_52_80 3_55_82 3_69_73 3_61_77 3_64_75 3_84_74 3_53_79 3_53_78 3_52_79 3_58_82 3_63_73 3_54_77 3_64_83 3_54_76 3_59_76 3_62_82 3_63_75 3_63_82 3_57_80 3_72_74 3_55_75 3_75_81 3_83_82 3_61_73 3_57_81 3_72_81 3_52_78 3_52_81 3_53_81 3_56_80 3_60_80 3_53_82 3_71_74 3_73_75 3_72_72 3_77_80 3_87_79 3_84_82 3_75_80 3_66_72 3_61_80 3_55_79 3_72_76 3_76_75 3_65_82 3_53_83 3_56_73 3_57_73 3_59_72 3_57_82 3_57_77 3_59_73 3_58_73 3_59_81 3_80_75 3_58_77 3_62_76 3_58_72 3_60_72 3_62_73 3_75_82 3_70_73 3_66_74 3_67_81 3_78_77 3_54_83 3_55_81 3_66_75 3_73_74 3_60_79 3_58_80 3_65_80 3_72_73 3_69_74 3_56_75 3_54_74 3_56_82 3_65_75 3_58_81 3_64_73 3_65_73 3_65_72 3_70_77 3_71_77 3_69_79 3_60_81 3_76_76 3_67_72 3_55_78 3_66_73 3_68_73 3_71_83 3_55_76 3_86_81 3_69_77 3_54_82 3_64_72 3_80_74 3_72_82 3_74_82 3_54_75 3_65_79 3_81_82 3_61_78 3_71_73 3_53_77 3_54_79 3_78_80 3_54_80 3_54_81 3_54_78 3_55_74 3_62_81 3_55_77 3_56_74 3_58_75 3_74_74 3_59_78 3_57_75 3_57_76 3_56_76 3_55_80 3_56_77 3_57_78 3_58_76 3_56_78 3_56_79 3_57_79 3_57_74 3_80_81 3_61_79 3_63_80 3_70_74 3_86_77 3_68_76 3_81_81 3_55_83 3_61_75 3_58_74 3_59_74 3_60_75 3_61_74 3_60_74 3_62_74 3_64_74 3_63_74 3_61_82 3_80_73 3_59_75 3_65_74 3_60_76 3_77_74 3_86_78 3_60_77 3_58_78 3_59_77 3_59_79 3_58_79 3_62_77 3_62_78 3_62_79 3_63_78 3_63_77 3_74_79 3_63_76 3_64_76 3_64_79 3_60_78 3_65_78 3_64_78 3_65_76 3_61_76 3_68_75 3_68_74 3_78_75 3_67_75 3_82_74 3_65_77 3_66_76 3_67_76 3_69_75 3_69_76 3_68_77 3_88_79 3_83_77 3_74_73 3_70_76 3_72_77 3_70_75 3_78_73 3_67_77 3_68_78 3_66_78 3_66_79 3_67_79 3_67_78 3_69_78 3_68_79 3_70_79 3_70_78 3_71_79 3_59_80 3_86_76 3_59_82 3_61_81 3_62_80 3_64_80 3_63_81 3_79_81 3_70_81 3_73_73 3_66_80 3_68_80 3_66_81 3_69_80 3_69_81 3_68_81 3_71_81 3_70_80 3_60_82 3_64_81 3_64_82 3_66_82 3_68_82 3_70_82 3_67_82 3_71_72 3_72_71 3_73_72 3_71_75 3_71_76 3_72_78 3_71_80 3_72_80 3_73_80 3_73_81 3_83_75 3_72_83 3_73_76 3_74_75 3_73_79 3_73_82 3_74_81 3_74_80 3_74_76 3_74_77 3_75_73 3_75_74 3_82_76 3_76_73 3_75_75 3_74_78 3_76_74 3_75_76 3_77_75 3_78_74 3_79_74 3_79_75 3_77_73 3_81_74 3_77_78 3_78_79 3_81_75 3_79_77 3_79_76 3_80_76 3_82_75 3_75_79 3_76_81 3_68_83 3_67_83 3_66_83 3_65_83 3_69_83 3_70_84 3_70_83 3_69_82 3_81_77 3_80_77 3_81_79 3_82_77 3_77_81 3_78_81 3_79_80 3_77_82 3_79_82 3_78_82 3_80_80 3_80_82 3_82_81 3_82_80 3_81_80 3_82_79 3_76_80 3_82_82 3_83_76 3_83_78 3_82_78 3_84_75 3_84_77 3_84_76 3_85_75 3_83_74 3_84_80 3_85_79 3_85_78 3_84_78 3_85_77 3_86_79 3_87_80 3_89_74 3_87_77 3_89_79 3_85_76 3_84_81 3_85_80 3_85_81 3_88_76 3_88_75 3_87_75 3_85_82 3_86_82
+Sutcu Imam Pastanesi	Bostancıpınarı Cd. No:34 D:C, Alanya	3199740	3654454	33	9
+Imagine Istanbul Hotel	Emin Sinan Hamamı Sokak 57, Fatih	2896974	4100534	4	9
+Imamoglu Pasa Hotel	Kocasinan Blv. No:24	3547106	3872682	4	9
+Echomar Sisli Imaging and Laboratory	19 Mayıs Cd. No:4, Şişli	2898976	4106066	6	9
+Beyhekim İmam Hatip Ortaokulu	Büyükşehir Caddesi 38, Selçuklu	3249032	3798355	10	9
+Osmangazi Imam Hatip Ortaokulu	No:, Bal Sk. No:12, Maltepe	2913263	4093424	10	9
+Kartal Imam Hatip Lisesi	Pamuk Sk. No:3, Kartal	2918220	4090322	10	9
+Ortatepe İmam Hatip Ortaokulu	Ortatepe Sk. No:1, Mamak	3289476	3993092	10	9
+Karamürsel İmam Hatip Lisesi	Amiral Cd. NO:261, Karamürsel	2959858	4069057	10	9
+Kocaali İmam Hatip Lisesi	Cumhuriyet Cd, Kocaali	3084818	4106054	10	9
+Imam Cagdas Kebap Ve Baklava	Uzun Çarşı Caddesi No:49, Şahinbey	3738520	3706344	1	9
+Izmir Karsiyaka Imam Hatip Ortaokulu	Yaşar Aksoy Sk. 30-3, Karşıyaka	2711904	3846295	10	9
+Yunus Emre İmam Hatip Ortaokulu	2138. Sk. No:1, Sultangazi	2886880	4109885	10	4
+Kapakli Anadolu Imam Hatip Lisesi	Akkale Caddesi No:8, Kapaklı	2796715	4131889		9
+Marmara Anadolu Imam Hatip Lisesi	Mahallesi, Şekerkaya Sk. No:13, Üsküdar	2907334	4101470	10	9
+IMKB Alpaslan Imam Hatip Ortaokulu	Mareşal Fevzi Çakmak Cd. No:70, Çankaya	3283145	3992620	10	9
+Kuzuluk Akşemsettin İmam Hatip Ortaokulu	Kuzuluk Köyü İç Yolu, Akyazı	3066077	4063615	10	9
+Rize Anadolu Imam Hatip Lisesi	Atatürk Cd. No:586, Rize	4053606	4102439	10	9
+Pazar Anadolu Imam Hatip Lisesi	Hemşin Yolu, Pazar	4089682	4117480	10	9
+Alanya Kız Anadolu İmam Hatip Lisesi	Güller Pınarı Mh, Alanya	3201426	3655050	10	9
+Selim Koçdemir Anadolu İmam Hatip Lisesi	Hürriyet Caddesi, Balkan sokak No:2, Osmangazi	2899094	4023165	10	9
+Nizam Karasu Anadolu İmam Hatip Lisesi	Osmangazi	2906443	4022395	9	4
+Hasbahçe Kız Anadolu İmam Hatip Lisesi	Dünür Sk. No:35, Kağıthane	2896830	4106855	10	9
+Şehit Mehmet Çetin İmam Hatip Ortaokulu	1. Kardelen Sk. 37 A, Uşak	2940874	3864879	10	9
+Sarar Kiz Anadolu Imam Hatip Lisesi	Sarper Blv No:20, Odunpazarı	3053571	3977042	10	9
+Ditas Dogan Yedek Parca Imalat ve Teknik A.S.	Kayseri Yolu No:3, Niğde	3470512	3797662		9
+Giresun Kız Anadolu İmam Hatip Lisesi	Şht. Tuğgeneral Bahtiyar Aydın Cd. No: 54, Giresun	3833699	4091138	10	9
+Esenyurt İhsan Nakipoğlu Anadolu İmam Hatip Lisesi	1880. Sokak 73, Esenyurt	2866020	4102285	10	9
+Hızır Reis Kız Anadolu İmam Hatip Lisesi	207. Sk. No:4, Bağcılar	2884123	4102535	10	4
+Tenzile Erdogan Kiz Anadolu Imam Hatip Lisesi	Yalnız Selvi Caddesi/Asma Sokak No:8, Üsküdar	2906828	4106327	10	9
+Şehit Muharrem Kerem Yıldız İmam Hatip Ortaokulu	Altın Ordu Cd. No:42, Sarıyer	2905234	4112453	10	9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+Uluslararası Pendik Kız Anadolu İmam Hatip lisesi	Yunus Cd. No:4, 34893, Pendik	2921907	4088201	10	9
+Faruk Nafiz Çamlıbel Anadolu İmam Hatip Lisesi	Orta Mahallesi, Sait Halim Paşa Cad No:5, Pendik	2924131	4089042	10	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Beykoz Konakları Vakfı Ortaokulu ve Imam-Hatip Ortaokulu	Soğuksu Caddesi 24, Beykoz	2910436	4110855	10	9
+Saraçlar Tır Kamyon Çekici Oto Koltuk Döşeme İmalatı	Uzman Sanayi Sitesi, Selçuklu Cd. No: 204/A	3252361	3793721	33	9
+Cevdet Aynur Mayruk Kiz Anadolu Imam Hatip Lisesi	Gemlik	2916528	4042418	10	4
+Imaj Kuafor	Koşuyolu Cd. No: 9A D:F, Kadıköy	2903227	4100521	33	9
+İmaj optik	Sokullu Cd. No:16, Muratpaşa	3069379	3689895		9
+Imaj Beach	6266. Sk. No:13, Seferihisar	2695159	3807729	4	4
+İmaj Dent	Akademi Cd no 17 A, Nilüfer	2899340	4020814	6	9
+Imagineer Kids	Ahi Evran Caddesi, 42 Maslak AVM, No : 6, Kat : 3 Daire : 74, Sarıyer	2902129	4111302	24	9
+Tekstil İmalatçısı	Okul Sokak 10A, Maltepe	2914948	4095914		9
+Imaj Barber	💈İmaj barber İzmit çınarlı camii yanı Karadeniz fırın karşısı, İnönü	2993384	4076682	33	9
+İmaj Erkek Kuaförü	cumhuriyet meydanı numara 4/A, Kırklareli	2717148	4165572	33	9
+Imaj Fırın ve Cafe	Gazeteci Hasan Tahsin Cd. No:137/C, Karabağlar	2710583	3839829	2	9
+Elka Bayrak İmalatı	Dr. Faik Muhittin Adam Cd. No:28 B D:8, Konak	2713154	3841735		9
+Imaj Cafe & Restaurant	5724. Sokak 73, Yunusemre	2738389	3862863	2	9
+İmam Hatip Camii	Sasabey Cd, Tire	2772659	3809552	8	9
+Koşuyolu Imaging Center	Muhittin Üstündağ Cd. No: 3, Kadıköy	2903653	4100589	6	9
+Afyon İmaret Camisi	Kurtuluş Caddesi 15, Afyonkarahisar	3054080	3875395	8	9
+Oms Makine Imalat	BOĞAZ KÖYÜ NEVŞEHİR ORGANİZE SANAYİ BÖLGESİ 8. SK NO: 8 MERKEZ	3462206	3855642	33	9
+Imamoglu tatlici köse	Mareşal Fevzi Çakmak Bulvarı 46, İmamoğlu	3566351	3725924	33	9
+Arge Aydınlatma imalat	Altınay Cd. no:12/3, Altındağ	3290274	3995584	33	9
+Serince Çiğköfte İmalat	262. Cd. 38 b, Sincan	3256582	3998993	1	4
+İMAM KAYALIOĞULLARI OTOM. TİC. SAN. A.Ş.	MUCAHITLER MH. SANI KONUKOGLU BLV. NO.104 SEHITKAMIL, GAZIANTEP	3737083	3707620	27	9
+Urla İmam Hatip Ortaokulu	Uygar Sk. No:6, 35430, Urla	2676735	3832848	10	9
+Uzunkopru Imam Hatip Ortaokulu	Uzunköprü	2668550	4125602	9	4
+Anadolu Imam Hatip Lisesi	Güzeloluk Cd. No:35, Erdemli	3429934	3660359	10	9
+Fatih İmam Hatip Ortaokulu	Şelale Cd No:6, Ümraniye	2911613	4100667	10	9
+Köyceğiz İmam Hatip Lisesi	Çetin Emeç Cd, Köyceğiz	2869112	3697790	10	9
+Ivrindi Imam Hatip Lisesi	Karacepiş Sk. No:28, İvrindi	2748192	3957975	10	9
+Gazi İmam Hatip Ortaokulu	Balakan Sk. No:1 D:1, Karesi	2788389	3965048	10	9
+Susurluk Imam Hatip Lisesi	Balıkesir Cd. 35/2, Susurluk	2816567	3991288	10	9
+Susurluk İmam Hatip Ortaokulu	19. Sk. no 17, Susurluk	2816743	3992291	10	4
+Mudanya Imam Hatip Koleji	Eda Sokak 3/2, Mudanya	2893408	4031211	10	9
+Fertur Imam Hatip Ortaokulu	5. Cevizli Sk. No:2, Osmangazi	2905529	4020901	10	9
+Esenyurt İmam Hatip Ortaokulu	1880 SK, Esenyurt	2865990	4102337	10	4
+Neslisah Imam Hatip Ortaokulu	Keçeci Meydanı Sk. Pk:34091, Fatih	2893353	4102341	10	9
+Gultepe Imam Hatip Ortaokulu	Talatpaşa Cd. No:219, Kağıthane	2899400	4107989	10	9
+Çameli İmam Hatip Okulları	Pekmezderesi Caddesi 3C, Çameli	2934040	3707129	10	9
+IBB Bogazici Imar Mudurlugu	Sarıyer	2902676	4113511		4
+Ahteri Imam Hatip Ortaokulu	Şehit Hüseyin Peçen Sokak No:2, Kütahya	2994772	3942706	10	9
+Hizirbey Imam Hatip Ortaokulu	Yurtseven Sk. NO: 2, Odunpazarı	3058978	3975526	10	9
+Polatlı İmam Hatip Ortaokulu	Leman Sokak 6, Pursaklar	3291546	4007724	10	9
+Beyhekim İmam Hatip Ortaokulu	Büyükşehir Caddesi 38, Selçuklu	3249940	3797464	10	9
+Acigol Imam Hatip Lisesi	Aksaray Cd. Pk:50140, Acıgöl	3448999	3854619	10	9
+Tepebağ İmam Hatip Ortaokulu	Av. Turhan Arın Sk. No:19, Seyhan	3532924	3698763	10	9
+Osmangazi İmam Hatip Ortaokulu	Muhittin Özkefeli Blv. No:55060, İlkadım	3634679	4127830	10	9
+Kaman İmam Hatip Ortaokulu	Lozan Cd. No:30, Kaman	3371862	3936390	10	9
+Şahbaz Döşeme Koltuk Imalati	Çamlıtepe Cd. No:119, 06165, Altındağ	3290068	3996178	33	9
+Coşkunlar Karoser Treyler İmalat	Sivas Karayolu Üzeri 13.km, Çalatlı Köyü Mevkii, Alaca Yol Ayrımı, Yozgat	3492981	3986051		9
+Gaziosmanpaşa İmam Hatip Ortaokulu	Turgutalp Mahallesi Barbaros Cad, Gaziosmanpaşa Sk No: 3, İnegöl	2949214	4007854	10	9
+Üsküdar İmam Hatip Ortaokulu	ŞOK, Ferah Caddesi 96, Üsküdar	2907562	4103151	10	9
+Cayiroenu Imam Hatip Ortaokulu	Cemil Meriç Halk Cad, Üvenç Sok No:3, Ümraniye	2914778	4101915	10	9
+AyŞE ÇArmikli İMamhatİP Ortaokulu	Metehan Sk. No:26, Sancaktepe	2925957	4101832	10	9
+Ozel Imaj Surucu Kursu	Çarşı İçi Altın Köşe İş Hanı Kat. 1 No:2, Akyazı	3062426	4068140	10	9
+Eskasan Makina Imalat Ve Sanayi A.ş	Üçyol Caddesi 10, Elmadağ	3316261	3996637	27	9
+Adapazarı İmam Hatip Ortaokulu	Ulus Caddesi 12, Adapazarı	3040108	4078333	10	9
+Altınozu Imam Hatip Lisesi	"Mithat Paşa Cad, Altınözü Merkez, Altınözü"	3624159	3612420	10	9
+Atakum İmam Hatip Ortaokulu	Aydınlık Cd. No:44, Atakum	3625534	4133592	10	9
+Kahramanmaraş Sütçü İmam Üniversitesi	Batı Çevreyolu Bulv. 251/A, Onikişubat	3681927	3758580	11	9
+Sütçü İmam Sürücü Kursu	Şehit Mücahit şimşek sokok No: 6/A, Dulkadiroğlu	3693095	3757899	10	9
+Fadıloğlu İmam HATİP OKULU	8, 58003. Sk, Şehitkamil	3734662	3707096	10	4
+Çarşamba İmam Hatip Ortaokulu	Kirazlikcay Mahallesi 711 Sk. No:3, Çarşamba	3671741	4119381	10	9
+Huzur İmam Hatip Ortaokulu	47-Dursun Gencer Cd No:13, Sivas	3705568	3976177	9	9
+Birecik İmam Hatip Ortaokulu	Ferit Aydın Mirkelam Cd No:18, Birecik	3797308	3701901	10	9
+Dilim pasta tatlı imalatı	Çamlıbel Sk, Akçaabat	3961250	4100931	2	9
+Aydınlıkevler İmam Hatip Ortaokulu	Firuze Sk. No:1, Ortahisar	3969172	4099493	10	9
+Rize İmam Hatip Ortaokulu	Zübeyde Hanım Cd. No:20, Rize	4052822	4102206	10	9
+Ayder İmamoğlu Apart Otel	Ayder Yaylası Küme evleri, Kunç mevkii, Çamlıhemşin	4111768	4095475	4	9
+İspir İmam Hatip Ortaokulu	Karşıyaka Mah. 25 Şubat Cad. No:88, İspir	4100850	4048847	10	9
+Edirne Selimiye İmam Hatip Ortaokulu	Paşa Sokak 4A, Edirne	2657997	4167379	10	9
+Hamza Tas Imam Hatip Ortaokulu	839. Sokak 40, Muratpaşa	3070982	3689922	10	9
+Antalya Anadolu Imam Hatip Lisesi	1127. Sk. No:36, Muratpaşa	3072195	3690664	10	4
+Cengiz Topel İmam Hatip Ortaokulu	Cami Cd. No:44, Kocasinan	3546832	3874519	10	9
+Serik İmam Hatip Orta Okulu	Serik Cd. No:119	3110435	3691254	10	9
+Aydin Anadolu Imam Hatip Lisesi	Aydın Muğla karayolu Üzeri, Efeler	2784417	3783429	10	9
+Gonen Anadolu Imam Hatip Lisesi	Şht. Abdullah Duman Cd. No:1, Gönen	2766178	4010254	10	9
+Fatih Anadolu İmam Hatip Lisesi	Mahalle Yıldırım Caddesi, Kartopu Sk. No:6, Nilüfer	2898590	4020920	10	9
+Bandırma Anadolu İmam Hatip Lisesi	Belediye Evler Sk. No:23, Bandırma	2799701	4033381	9	9
+Süleyman Çelebi İmam Hatip Ortaokulu	2. Ahmet Sk. No:12, Osmangazi	2905894	4018161	10	9
+Süleyman Şah İmam Hatip Ortaokulu	Albayrak Cd. No:97, Osmangazi	2898127	4025533	10	9
+Trakya Anadolu İmam Hatip Lisesi	Erol Erdoğan Cd 6/1, Süleymanpaşa	2755037	4099047	9	9
+Servergazi Imam Hatip Secondary School	Mısır Sk. No:3, Merkezefendi	2905283	3776838	10	9
+Buyukcekmece Tepecik Imam Hatip Ortaokulu	Kültür Caddesi 9A, Büyükçekmece	2855082	4103256	10	9
+Yunus Emre İmam Hatip Ortaokulu	1359. Sk. No:3, Esenyurt	2867334	4104222	10	4
+Aşiret Dalcı İmam Hatip Ortaokulu	mah hoşsohbet sok no2/5, Büyükçekmece	2852806	4101675	10	9
+Küçükçekmece Anadolu İmam Hatip Lisesi	Halkalı İstasyon Cd. No:56, Küçükçekmece	2877078	4102433	10	9
+Saray İmam Hatip Lisesi/Ortaokulu	Rüzgar Sokak 38, Saray	2791852	4144542	10	9
+İzzetbegoviç Anadolu İmam Hatip Lisesi	Fenertepe Cd No:17, Başakşehir	2878534	4112638	10	9
+Sabri Ülker Imam Hatip Ortaokulu	86, Çanakkale Şehitleri Cd, Sultangazi	2886236	4110949	10	9
+Hurriyet Imam and Preacher Middle School	Kale Sk. No:1, Bayrampaşa	2890766	4103576	10	9
+Fatih Ataturk Imam Hatip Ortaokulu	1, Mehmethan Sok, Fatih	2895808	4101705	10	9
+Kadıköy Anadolu İmam Hatip Lisesi	Uzunçayır Cd. No:36, Kadıköy	2905390	4099867	10	9
+Mobile Imam and Preacher Middle School	Dr. Nesibe Batıyol Sk. No:2 No:2, Bayrampaşa	2889730	4103763	10	9
+Melahat Öztoprak İmam Hatip Ortaokulu	50. Yıl Mah. B Cad, 2038. Sk. No1/2, Sultangazi	2887959	4109172	10	9
+Neyyir Turhan İmam Hatip Ortaokulu	No:, 1138. Sk. No:4, Esenler	2887844	4104882	10	4
+Beyoğlu Anadolu İmam Hatip Lisesi	İmrahor Cd. No: 88, İstanbul	2895250	4105751	10	9
+Bağbaşı Anadolu İmam Hatip Lisesi	3015. Sk. No:23, Pamukkale	2913347	3772798	10	4
+İsmail Tarman İmam Hatip Ortaokulu	Levent, Muhtar Oya Çolpan Akyüz Sk. No:2, Beşiktaş	2900906	4108607	10	9
+İMalsan Masa Sandalye İMalat Sanayİ	2506. Sk. No:3, Merkezefendi	2909462	3779222	33	4
+Sultan Alparslan İmam Hatip Ortaokulu	Hacı Veyiszade Sk. No:8, Karatay	3252592	3787953	10	9
+Isparta Anadolu İmam Hatip Lisesi	Öğrenci Yolu Yanı, Isparta	3055675	3776667	10	9
+Sıtkı Başaran Hortum Ve Rakor İmalatı	Güven Cd. No:63, Selçuklu	3252032	3793765		9
+Selçuklu Belediyesi İmam Hatip Ortaokulu	Pendik Sok, Selçuklu	3248634	3789265	10	9
+Karapınar Anadolu İmam Hatip Lisesi	Yaşar Doğu Cd. NO:3/B, Karapınar	3355744	3771615	10	9
+Aksaray Anadolu İmam Hatip Lisesi	Konya Yolu Üzeri 10.Km, Polis Meslek Yüksek Okulu Yanı, Aksaray	3394750	3834266	10	9
+Muhsin Yazıcıoğlu İmam Hatip Ortaokulu	1422. Sk. No:11, Keçiören	3282280	3999192	10	4
+Yunus Buyukkusoglu Imam Hatip Ortaokulu	Özbaşı Sk. No:2, Melikgazi	3548243	3871354	10	9
+Önder Ankara İmam Hatipliler Derneği	Ayten Sk. No:21, Çankaya	3283384	3993320		9
+Kayseri Anadolu Imam Hatip Lisesi	Osman Kavuncu Blv. No:41, Melikgazi	3547734	3872129	10	9
+Tuygun Mobilya İmalatı Ve İç Dekorasyon.	Bilecik Sk. No:3, Altındağ	3290512	3995484	33	9
+Feyzullah Bektaş İmam Hatip Ortaokulu	7284. Sk. No:10, Sorgun	3519993	3981341	10	4
+Pendik Merkez İmam Hatip Ortaokulu	Adil Sk. No:12, Pendik	2922047	4088192	10	9
+Tevfik İleri İmam Hatip Ortaokulu	1452. Sok no:4, Düzce	3115008	4085894	9	9
+Anafartalar Imam and Preacher Middle School	Fatih Mh. Şalgamlı Cd. 34920 Sultanbeyli İstanbul	2927341	4095058	9	9
+Alemdag Anadolu Imam Hatip Lisesi	Şair Mehmet Akif Ersoy Cd. No:42, Çekmeköy	2923335	4104249	9	9
+Mimar Sinan İmam ve Hatip Ortaokulu	Ulubatlı Hasan Cd, Çekmeköy	2918140	4102513	10	9
+Cankiri Anadolu Imam Hatip Lisesi	Burçak Sk. No:12, Çankırı	3363172	4059762	10	9
+Serdivan Anadolu İmam Hatip Lisesi	4224. Sokak No:45, Serdivan	3035939	4079907	10	9
+Imam Ibn Sina Secondary School	Çakar Sk. No:37, 41050, İzmit	2995361	4076878	10	9
+Nuh Çimento İmam Hatip Ortaokulu	İstasyon Cd. No:7, İzmit	2991492	4076295	10	9
+Alaplı Anadolu Imam Hatip Lisesi	General Tahsin Yazıcı Sk. No:28, 67850, Alaplı	3140481	4117406	10	9
+Osman Kuyumci İmam Hatip Lisesi	İlim Sokak 1, Düzce	3116955	4083759	11	9
+Yayladağı Anadolu İmam Hatip Lisesi	Kurtuluş Mah, Yayladağı	3605317	3590876	10	9
+Milli İrade İmam Hatip Ortaokulu	Coşkun Gç. No:25, Bafra	3592112	4157488	10	9
+Samsun Canik İmam Hatip Ortaokulu	143. Sk. No25, Canik	3635144	4126107	10	4
+Sivas Ülkü İmam Hatip Ortaokulu	Höllüklük Caddesi 9, Sivas	3702073	3975546	10	9
+Ulviye Kir Imam Hatip Ortaokulu	Saray Cd. NO:132, Terme	3696349	4120049	10	9
+Şehit İmam Tan Ortaokulu-ŞİTO	SUGÖZÜ KÖYÜ BESNİ, Eskiköy	3778910	3766790	10	9
+Azdavay Anadolu İmam Hatip Lisesi	Ihlamur Cad, Azdavay	3331188	4164098	10	9
+Bulancak anadolu imam hatip lisesi	Acısu cad. Dik Sokak No:75, Bulancak	3822584	4093102	10	9
+Bozkurt İmam Hatip Lisesi ve Ortaokulu	Sakarya Caddesi 30B, Bozkurt	3400875	4196481	10	9
+Bozkurt İmam Hatip Lisesi ve Ortaokulu	Sakarya Caddesi 30B, Bozkurt	3400898	4196101	10	9
+Akcaabat Anadolu Imam Hatip Lisesi	Milli Egemenlik Cd. No:52, Akçaabat	3956790	4102027	10	9
+Ikizdere Anadolu Imam Hatip Lisesi	Ali Biberoğlu Caddesi İkizdere/RİZE	4055906	4077874	10	9
+İzmir Kız Anadolu İmam Hatip Lisesi	65/13. Sk. No:30, Karabağlar	2706590	3839557	10	4
+Milas Kız Anadolu İmam Hatip Lisesi	Sanayi Cd. No:8, Milas	2778019	3730516	10	9
+Söke Kız Anadolu İmam Hatip Lisesi	Hoca Ahmet Yesevi Sk. No:5, Söke	2742002	3776218	10	9
+Halit Tokyo Anadolu Imam Hatip Lisesi	Kazım Karabekir Cd. No:30, Kula	2863121	3854385	10	9
+Bursa İpekçilik Anadolu İmam Hatip Lisesi	İpekçilik Cd. 78 A, Yıldırım	2906668	4017608	10	9
+Ali Kuşçu Anadolu İmam Hatip Lisesi	Levent Sokak 6/1, Nilüfer	2890885	4024855	10	9
+Saraylar Anadolu İmam Hatip Lisesi ve Ortaokulu	Liman Caddesi, Marmara	2765782	4065282	10	9
+Saraylar Anadolu İmam Hatip Lisesi ve Ortaokulu	Liman Caddesi, Marmara	2765865	4065416	10	9
+Cem Sultan Anadolu Imam Hatip Lisesi	Kıymaz Sk. No:12, Osmangazi	2906657	4019030	10	9
+Şehit Zafer Koyuncu İmam Hatip Ortaokulu	Zafer Sk. No:8, Nilüfer	2897420	4022328	10	9
+Şehit Köksal Kaşaltı İmam Hatip Ortaokulu	Şht. Mümin Mutlu Sk. No8, Osmangazi	2897889	4023732	10	9
+Turkoba Ilkokulu Ortaokulu ve Imam Hatip Ortaokulu	Türkoba Mah. Aktut Sok., Yeni Mahalle Cami Yakını, Tepecik, Büyükçekmece	2852548	4103249	10	9
+Esenyurt Kız Anadolu Imam Hatip Lisesi	Sultaniye Mahallesi Aşık Şenlik Caddesi, 654. Sk. No:1, Esenyurt	2868650	4103867	10	9
+Oruç Reis Anadolu İmam Hatip Lisesi	562. Sk. No:17, Esenler	2885706	4106245	10	4
+Omer Dincer Imam and Preacher Middle School	Yavuz Selim Cd. No:42, 34164, Güngören	2886349	4102501	10	9
+Güner Akın Anadolu İmam Hatip Lisesi	Kumbarahane Cd. No:24, Beyoğlu	2894715	4104446	10	9
+Fatih Sultan Mehmet İmam Hatip Ortaokulu	Sedef Sk. No:29, Eyüpsultan	2891985	4107791	9	9
+Mehmet Sevim Ulusal Imam Hatip Ortaokulu	Elif Sk. No:4, Sarıyer	2904095	4112309	10	9
+İsmail-Adile Avcan İmam Hatip Ortaokulu	Adam Sk. No:22, Meram	3251296	3782988	10	9
+Uluslararası Mevlana Anadolu İmam Hatip Lisesi	Kahramanlar Cd. No: 17, Selçuklu	3247929	3796617	10	9
+Kemal Akpınar İmam and Preacher Middle School	Alışık Sk. No:1, 42280, Selçuklu	3245435	3795201	10	9
+Gediz Kiz Anadolu Imam Hatip Lisesi	283. Sk. No 17, Gediz	2939665	3899780	10	4
+Selçuklu Hocacihan Anadolu İmam Hatip Lisesi	Anadolu Caddesi 128, Selçuklu	3245028	3789361	10	9
+Çumra Abdülhamit Han İmam Hatip Ortaokulu	Kurukafa Mehmet Cd, Çumra	3278433	3756226	9	9
+Sincan Kız Anadolu İmam Hatip Lisesi	Yavuz Sk. No:108, Sincan	3259234	3995641	10	9
+Sehit Cennet Yigit Imam Hatip Ortaokulu	Erenköy Cd. No:6, Melikgazi	3552714	3869437	10	9
+Osman Neyire Akgöz İmam Hatip Ortaokulu	No:, 6153. Sk. No:8, Talas	3554947	3868686	10	4
+Faik Gungor Anadolu Imam Hatip School	Selimiye Cd. No:23/A, Çankaya	3284463	3989789	10	9
+Tevfik İleri Anadolu Imam Hatip High	Silahtar Cd. No:13, Yenimahalle	3282450	3994306	10	9
+Şehit Muammer Nacakoğlu İmam Hatip Ortaokulu	Şehit Serkan Göker Caddesi No: 18, Yerköy	3446001	3963334	10	9
+Kestel Kız Anadolu İmam Hatip Lisesi	Kartal Sk. No 1, Kestel	2921296	4018726	10	9
+Bursa Merkez Imam Hatip Anadolu Lisesi	Şükraniye Mh. 15. Fatih Sk. No 4-6-8-10 Yıldırım Kaymakamlığı Yanı)	2908763	4018888	10	9
+Cavusoglu Ismail Yesilyurt Imam Hatip Ortaokulu	A, Serçeşme Sk. No:44, Pendik	2929857	4086716	10	9
+Yıldız Ali Hasoğlu İmam Hatip Ortaokulu	Hançer Sk. No:16, Tuzla	2931955	4082774	10	9
+Muzafferda Güzide Pulur İmam Hatip Ortaokulu	Turgut Özal Cd. No:3, Çayırova	2936278	4085330	10	9
+İntaş Kız Anadolu İmam Hatip Lisesi	Ferit Bey Sk. No:17, Kadıköy	2908087	4097893	10	9
+Kadikoy Anadolu Imam Hatip Lisesi Gozcubaba	İmam Ramiz Sokağı no:16, Kadıköy	2907637	4098637	10	9
+Murat Naiboglu Martyrs Imam Secondary School	Mareşal Fevzi Çakmak Cd. No:51, Maltepe	2914024	4091549	10	9
+Yaman Dede Imam Hatip Secondary School	C, Cumhuriyet M. Karlıdere, Adem Yavuz Sk. No:29, Üsküdar	2908167	4100987	10	9
+Yenimahalle Ilk Orta ve Imam Hatip Okulu	5137. Sk. No:26, Çayırova	2936596	4082088	10	4
+Mimar Sinan İmam Hatip Ortaokulu Çekmeköy	ÇEKMEKÖY, Ümraniye	2917495	4103545	10	9
+Şehit İbrahim Cengiz İmam Hatip Ortaokulu	Büyükbakkalköy Yolu Cad. No:4, Maltepe	2914850	4095920	10	9
+Mahmut Kemal İnal İmam Hatip Ortaokulu	Cevizli Selanik Cad, Balaban Sk. No:17, Kartal	2916463	4091508	10	9
+Osmangazi Kiz Anadolu Imam Hatip Lisesi	Osmangazi mahallesi Mertler Caddesi Müze Sokak No 5 Sancaktepe	2924801	4098499	10	9
+Bilecik Dursun Fakıh İmam Hatip Ortaokulu	Mevlana, Bilecik	2998126	4013133	10	9
+Kahramankazan Kız Anadolu İmam Hatip Lisesi	Cihan Cd. No:38, Kahramankazan	3267973	4018575	10	9
+Şehit Oğuzhan Yaşar İmam Hatip Ortaokulu	2425. Sk, Yenimahalle	3268704	3998401	10	4
+Etlik Anadolu Imam Hatip High School	Kiraz Sk. No:27, Keçiören	3282943	3998275	10	9
+Can Plastik Koruge Dranaj Boru imalatı	3706. Sokak 43, Yenimahalle	3274038	4001213	33	9
+Hafiz Hasan Sen Imam Hatip Ortaokulu	54 Sk. No:1, Düzce	3122833	4086057	10	4
+July 15 Sehitler Imamhatip Middle School	19 Mayıs Blv, İlkadım	3633151	4128911	10	9
+ErbAA Kız Anadolu İmam Hatip Lisesi	Şehit Astsubay Salih Yıldırım Caddesi No 41, Erbaa	3655886	4067152	10	9
+Eyyübiye Kız Anadolu İmam Hatip Lisesi	5077. Sok. No:79, Eyyübiye	3881100	3710622	10	9
+Sehit Seyhmuz Demir Imam Hatip Lisesi	Mardin Cd, Kızıltepe	4066426	3725715	9	9
+Mehmet Akkaya Anadolu Imam Hatip Lisesi	Düzköy	3942959	4087691	9	4
+Hayme Ana Kiz Anadolu Imam Hatip Lisesi	707. Sk. No:5, Konyaaltı	3065521	3688353	10	4
+Finike Sehit Omer Halisdemir Imam Hatip Ortaokulu	Finike	3013919	3633847	10	4
+Antalya / Konyaaltı Halit Uluç İmam Hatip Ortaokulu	306. Sokak 28, Konyaaltı	3063256	3686100	10	9
+Sehit Hakan Gulsen Anadolu Imam Hatip Lisesi	Mustafa Yücel Özbilgin Blv. No:26, Menemen	2708694	3860433	10	9
+Çiğli Mehpare Yağcı Anadolu İmam Hatip Lisesi	8229/1. Sk. 5/1, Çiğli	2705289	3849151	10	4
+Aliağa Şehit Ahmet Özsoy İmam Hatip Ortaokulu	Atilla İlhan Cd. No:3, Aliağa	2697973	3881190	9	9
+Manisa Şehzadeler Celalettin Ökten İmam Hatip Ortaokulu	Mahallesi, 1522. Sk. No:4 D:45020, Şehzadeler	2743359	3862265	10	9
+Asimin Nesli Anadolu Imam Hatip Lisesi Nazilli	819. Sk, Nazilli	2834945	3791693	10	4
+Ozluce Rasim Ozdenoren Anadolu Imam Hatip Lisesi	Dostluk Caddesi 28, Nilüfer	2889911	4023121	10	9
+Mihraplı Abdülkadir Can Anadolu İmam Hatip Lisesi	3. Afacan Sk. No:2, Osmangazi	2900527	4020133	10	9
+Şeyh Edebali Kız Anadolu Imam Hatip Lisesi	Vardar Cd. No:19, Osmangazi	2907181	4019614	10	9
+Uluslararası Murat Hudavendigar Anadolu Imam Hatip Lisesi	Saim Sk No:6, Osmangazi	2897601	4024749	10	9
+Ahmet Yesevi Denizli Anadolu Imam Hatip Lisesi	Fatih Sultan Mehmet Caddesi 12, Merkezefendi	2902761	3777756	10	9
+Anadolu Imam Hatip High girls Esenyurt Morphou	Mimar Sinan Cd. No:48, Esenyurt	2866627	4100743	10	9
+Ümmü Mihcen Kız Anadolu Imam Hatip Lisesi	820. Sk, Bağcılar	2886449	4103442	10	4
+Ito Gungoren Kiz Anadolu Imam Hatip Lisesi	Emine Pars Sokağı No:4, 34165, Güngören	2887384	4102791	9	9
+Ali Fuat Basgil Imam Hatip Orta Okulu	Yazmacı Emine Sokak 16A, Üsküdar	2905250	4103470	10	9
+Şehit Servet Asmaz Anadolu İmam Hatip Lisesi	884. Sk. No:13, Gaziosmanpaşa	2890952	4108815	9	4
+Burdur Merkez Abdi Özeren İmam Hatip Ortaokulu	39038. Sokak 68, Burdur	3029799	3773587	10	9
+TC Sariyer Kiz Anadolu Imam Hatip Lisesi	Dr. Hilmi Alantar Sk. No:6, Sarıyer	2905690	4111555	10	9
+Mehmet Ali Imam and Preacher Middle School Atiker	Yeşilırmak Sk. No2, Selçuklu	3248122	3787306	10	9
+Mustafa Büyükkaplan Hafız Anadolu İmam Hatip Lisesi	Veysel Karani Cd. No:41-43, Selçuklu	3251904	3796026	10	9
+Şehit Muhammed Fatih Safitürk İmam Hatip Ortaokulu	Malkoç Bey Sk. no:6, Tepebaşı	3047851	3978932	10	9
+Şehit Selim Cansız Anadolu İmam Hatip Lisesi	İmam Gazali Cd. No18, Kütahya	3004655	3938531	10	9
+Sehit Mustafa Sezgin Imam Hatip Ortaokulu ve Lisesi	Hacılar Yolu No:97, Melikgazi	3545903	3868803	10	9
+Şehit Hakan Demirci Anadolu İmam Hatip Lisesi	Kozaklı	3485575	3921289	10	4
+Mehmet Akif Inan Anadolu Imam Hatip Lisesi	Cengizhan Cd. No:15, Yıldırım	2909683	4021027	9	9
+Ali Osman Sonmez Anadolu Imam Hatip Lisesi	Cumhuriyet Cd. No:97, Osmangazi	2910201	4026740	10	9
+Yeşil Devlet Hatun Anadolu İmam Hatip Lisesi	2. Beyazıt Sokak 1/1, Yıldırım	2907641	4018191	10	9
+Necip Fazil Kisakurek Anadolu Imam Hatip Lisesi	Balkaya Sok No: 4, Yıldırım	2913697	4019622	10	9
+Yenişehir Yusuf Ateş Anadolu İmam Hatip Lisesi	Hatuniye Sk. 3/5A, Yenişehir	2965294	4027481	10	9
+23 Nisan Zehra Hanım İmam Hatip Ortaokulu	Gümüşçü Sk. No:18/1, Kadıköy	2909683	4095563	10	9
+Istanbul Atasehir Kiz Anadolu Imam Hatip Lisesi	Kızıl, Barbaros Mahallesi Atatürk Cad, Begonya Sk. No:7, Ataşehir	2910069	4099629	10	9
+Umraniye Celaleddin Okten Hoca Imam Hatip Ortaokulu	Nato Yolu Caddesi, 2/1, Karaçam Sk, Ümraniye	2917158	4100618	10	9
+Sancaktepe Aziz Bayraktar Anadolu Imam Hatip Lisesi	Genç Osman Cd. No:9, Sancaktepe	2924692	4099158	10	9
+Korfez Emlak Konut Anadolu Imam Hatip Lisesi	Mevlana Cd. No:190 D:190, Körfez	2979709	4077298	10	9
+Şehit Yusuf Yelkenci Anadolu İmam Hatip Lisesi	Hürriyet Cd. No:135, Kozlu	3175659	4144250	10	9
+Samsun Canik Kız Anadolu İmam Hatip Lisesi	Sandıklı Sk. No:13 Gazi 55080, Canik	3634835	4126723	9	9
+Şehit Ahmet Altunoğlu Anadolu İmam Hatip Lisesi	Kulaca Cd. No:25, İlkadım	3632684	4129214	10	9
+Mahmut Celalettin Ökten Anadolu İmam Hatip Lisesi	Mimar Sinan Cd. No:32, Ortahisar	3979073	4098796	10	9
+Şehit Sefa Kabakkaya Anadolu İmam Hatip Lisesi	251. Sk. No:5, Altınordu	3787214	4097762	10	4
+Ayşe Rıza Kasapoğlu Kız Anadolu İmam Hatip Lisesi	8523. Sk. No:21, Manavgat	3143105	3679288	10	4
+Özlüce Nurettin Topçu Kız Anadolu İmam Hatip Lisesi	Açelyalı Sokak No:2, Nilüfer	2888951	4022291	10	9
+İstanbul Recep Tayyip Erdoğan Anadolu İmam Hatip Lisesi	Fethiye Kapısı Sk. No:6/1, Fatih	2894651	4102962	10	9
+Dosemealti Martyrs Volkan Canoz Anatolia Imam Hatip School	Döşemealtı	3062558	3697864	10	4
+Şehit Türkan Tekin Kız Anadolu İmam Hatip Lisesi	3. Sok. No:4, Beyşehir	3172938	3766784	10	9
+Pamukkale Belediyesi Muhammet Serter Anadolu İmam Hatip Lisesi	2015. Sk. No:41, Pamukkale	2910824	3778050	10	4
+Kayasu Doğalgaz Baca Sistemleri ve Modüler Su Deposu İmalatı	10670. Sokak, Karatay	3254472	3789959		9
+Prof. Dr. Mahmut Esad Cosan Imam Hatip Ortaokulu	Beste Sk. No:4, Selçuklu	3252769	3795342	9	9
+Prof. Doktor Ömer Dinçer Anadolu İmam-hatip Lisesi	2090. Sk No:5, Karaman	3326569	3717672	10	4
+Şehit Muhammed İslam Altuğ Anadolu İmam Hatip Lisesi	Çiftlikköy	2933463	4065977	9	4
+Şehit Erol İnce Kız Anadolu İmam Hatip Lisesi	Reşit Paşa Cd. No:28, Ümraniye	2910579	4101930	10	9
+Şehit Adil Büyükcengiz Kız Anadolu İmam Hatip Lisesi	Fehim Sokağı No:3, Pendik	2931137	4093108	10	9
+Vali Mustafa Büyük Kız Anadolu İmam Hatip Lisesi	Çark Cd. No:159, Adapazarı	3038777	4077536	10	9
+Nurettin Canikli Anadolu İmam Hatip Lisesi Kız Pansiyonu	Giresun Nurettin Canikli Anadolu İmam Hatip Lisesi, Pazar Cd. No:35	3844086	4091053	10	9
+Hisar Anadolu İmam Hatip Lisesi Fen ve Teknoloji Proje Okulu	İbrahim Etem Cd. No:79, Bayraklı	2719042	3847191	10	9
+Darıca Şehit Hasan Kaya Kız Anadolu İmam Hatip Lisesi	Bağdat Cd. No:38/1, Darıca	2936975	4077838	10	9
+Dudu Haci Mehmet Gebizli Girl Anatolian Imam Hatip High School	Değirmenönü Cad., 1568. Sok No:2, Muratpaşa	3072720	3688597	10	9
+Edremit Anadolu İmam Hatip Lisesi Fen ve Sosyal Bilimler Proje Okulu	Cennet Ayağı Caddesi 6, Edremit	2703810	3958659	10	9
+Mosaic Lamp Manufacturer Karlık Turistik Telkari Mozaik Lamba Imalat Toptan	Aslantepe Sokak 18A, Bayrampaşa	2889929	4104123	21	9
+Karatay Prof. Dr. Omer Dincer Kiz Anadolu Imam Hatip Lisesi	Akabe Mah Antalya, Çevre Yolu Caddesi No:2, Karatay	3254471	3785625	10	9
+Sehit Onder Guzel Fen ve Sosyal Bilimler Anadolu Imam Hatip Lisesi	Aksaray Otogarı Yolu No:49	3399479	3836111	10	9
+Paşa Karaca Anadolu İmam Hatip Lisesi Fen ve Sosyal Bilimler Proje Okulu	Modernevler, Şht. J. Per. Astsb. Üçvş. Bekir Çelik Cd., 31300, İskenderun	3619281	3658366	10	9
+Imamli Koyu	İmamlı köyü, Alanya	3225887	3634936	4	9
+İmam ticaret	Tavas	2895572	3761097		4
+İmaj Estetik	Çetin Emeç Blv. No:5, Çorlu	2781420	4115472	33	9
+Imaj Seslendirme	Hikaye Sk. 34 A, Şişli	2900704	4106979		9
+İmamoğlu Camii	Y. Müh. Ümitbahadırtürk Sokak 26/d, Selçuklu	3249064	3788554	8	9
+İmam Hatip Lisesi	4. Sk. No:4, Karacabey	2836448	4022466	10	4
+İmamı Azam Cami	Sivas Blv, Melikgazi	3550410	3872598	8	9
+İmam Hatip Ortaokulu	Dibek Sokak, Yalvaç	3116868	3830159	10	9
+Imam Hatip Ortaokulu	Menteşe Sokak 31, Ünye	3727422	4112419	10	9
+İmam-ı Azam Cami	Hancı Cd No:20, Osmangazi	2897346	4024266	8	9
+Imam-i Azam Cami	60425. Sk, Şehitkamil	3743843	3708493	8	4
+Imam-i Gazali Camii	1541. Sk. No:14, 34210, Bağcılar	2883904	4104139	8	4
+Sütçü İmam Dondurma	İskele Geçiti Sk, Silivri	2824374	4107230	33	9
+İmamoglu Tartı Sistemleri	Demirkapı Caddesi 1B, Eyüpsultan	2892306	4103563	33	9
+IMAJ Post Production	Hikaye Sokak 9, Şişli	2900752	4106927	25	9
+Tatlıcı Ulu ( imalathane )	Tatlıcı Ulu, Radar Sk. No:54, Tepebaşı	3053439	3978790	33	9
+İmam Hatip Meydanı	Dr. Sami Yağız Cd, Niğde	3467902	3797297		9
+İmam Hüseyin Cami	Çınarönü Cd, Yıldırım	2913486	4019471	8	9
+Kefli Bıçak İmalat	Cumhuriyet Mahallesi Sami Zeytin Caddesi No:24, Beşikdüzü	3922952	4105259		9
+Gelibolu İmam Hatip Ortaokulu	26 Kasım Cd. No:4, Gelibolu	2667009	4041509	10	9
+Ezine Imam Hatip Lisesi	Geyikli Cd. No:55, Ezine	2632780	3978283	10	9
+Ipsala Imam Hatip Lisesi	Enez Caddesi 142, İpsala	2637694	4091385	10	9
+Kepez İmam Hatip Ortaokulu	3089. Sk. No:6, Kepez	3066332	3691373	10	4
+Muratpaşa İmam Hatip Ortaokulu	6, 1606. Sk, Muratpaşa	3073557	3688663	10	4
+Mut Imam Hatip Ortaokulu	Bulgurcular Sk. No:55, Mut	3345704	3664947	10	9
+Anadolu İmam Hatip Lisesi	ATAKENT MAH. SOYAK OLİMPİAKENT SİTESİ, 228. Sk. NO:4, Küçükçekmece	2878059	4104753	10	9
+Anadolu İmam Hatip Lisesi	Katip Sk. No:15, Bafra	3590577	4156044	10	9
+Manavgat İmam Hatip Lisesi	İbrahim Sözen Cd. No:34, Manavgat	3145412	3678808	9	9
+Torbali Imam Hatip Lisesi	4541. Sokak 7, Torbalı	2736526	3814494	10	9
+Kemalpaşa İmam Hatip Ortaokulu	116. Sokak 18, Kemalpaşa	2741032	3843337	10	9
+Bozdoğan İmam Hatip Ortaokulu	Muğla Cd, Bozdoğan	2831769	3767802	10	9
+Özgür Mobilya Koltuk İmalatı	Adnan Menderes Cd. No:21, Alaşehir	2852257	3835447	33	9
+Bandırma İmam Hatip Ortaokulu	1061. Sk. No:29, Bandırma	2795376	4034485	10	4
+Emar Profil Metal İmalat	Alaaddinbey Köy Yolu Caddesi 28/1, Nilüfer	2891664	4020425	33	9
+Kanuni İmam Hatip Ortaokulu	Yavuz Selim Cd. No:38, Küçükçekmece	2878241	4099117	10	9
+Kadir Kuş İmamhatip Ortaokulu	Ayçin Sok., Mahmutbey Yolu No:32, Bağcılar	2883115	4103987	10	9
+Lüleburgaz İmam Hatip Ortaokulu	Rüştü Akın Cd No:4, Lüleburgaz	2734733	4139792	9	9
+Euromed Imaging and Diagnostic Center	Recep Peker Cd. No:27/A, Kadıköy	2903905	4098451	6	9
+Özmeriç Medikal Tekstil İmalat	Mehmet Akif Ersoy Caddesi 35, Bayrampaşa	2890007	4105693	6	9
+GITES Endustriyel Makine Imalat	9127 Sok No:78, Kepez	3065547	3697736		9
+Çumralıoğlu İmam ve Hatip Ortaokulu	Aziz Mahmut Hudai Cd. Pk:42080, Meram	3246191	3787373	10	9
+Akabe İmam Hatip Ortaokulu	Alaaddin Kap Cd. No:118, Karatay	3253043	3786634	10	9
+Çukurova İmam Hatip Ortaokulu	84237. Sk, Çukurova	3525662	3704865	10	4
+Karapınar Imam Hatip Ortaokulu	Gülbahçe Caddesi 15, Karapınar	3354796	3771013	10	9
+Cihanbeyli İmam Hatip Ortaokulu	Mehmet Akif Ersoy Cd. No:2, Cihanbeyli	3292274	3865342	9	9
+SİNcan İMam HatİP LİSesİ	Kutsal Sokak 30, Sincan	3258328	3996121	10	9
+Ultramar Medical Imaging Center	16, Mithatpaşa Cd, Çankaya	3285649	3992444	6	9
+Halitpaşa İmam Hatip Ortaokulu	Mektep Sk. No:27, Gemlik	2915426	4043638	10	9
+Korfez Imam Hatip Ortaokulu	Tayfun Caddesi 29, Körfez	2978019	4075686	10	9
+Yenisehir Imam Hatip Lisesi	İznik Cd. No:13, Yenişehir	2965416	4027525	9	9
+Samandıra İmam Hatip Ortaokulu	Hasan Ağa Cd. No:3, Sancaktepe	2922786	4098666	10	9
+Altindag Anadolu Imamhatip Lisesi	Karapürçek Cd. No:85, Altındağ	3295817	3997120	9	9
+Kadisehri Imam Hatip Lisesi	Faruk Durusoy Sok No:1, Kadışehri	3579194	3999815	10	9
+Pursaklar İmam Hatip Ortaokulu	Gülyaz Cd. NO:25, Pursaklar	3289840	4004277	10	9
+Adnan Menderes Imamhatip Ortaokulu	Atatürk Cd. No:30, 06145, Pursaklar	3290118	4003541	10	9
+Arifiye Imam Hatip Lisesi	Atatürk Caddesi 246, Arifiye	3035005	4070100	10	9
+Kefken Imam Hatip Ortaokulu	Kandıra	3023007	4116775	10	4
+Serdivan Imam Hatip Ortaokulu	4083. No:, 2. Selanik Gç, Serdivan	3035968	4078630	10	9
+Çilimli İmam Hatip Ortaokulu	Çilimli	3105746	4089347	10	4
+Sofular imam hatip ortaokulu	Sofular mahallesi, Altınozu	3617320	3611108	10	9
+Tekkekoy Imam Hatip Ortaokulu	1906. cadde, Tekkeköy	3646262	4122358	10	9
+Tevfik Ileri Imamhatip Ortaokulu	No:, Recep Tayyip Erdoğan Blv No:26, Atakum	3625941	4133775	10	9
+TOBB İmam Hatip Ortaokulu	Pınar Sokak 34, Erbaa	3656682	4066473	10	9
+Daday Imam Hatip Lisesi	Cumhuriyet Cd. No:35 No:35, Daday	3347205	4147851	10	9
+Nizip Imam Hatip Lisesi	Ulus Cd. No:68, Nizip	3780141	3701584	10	9
+Elazığ İmam Hatip Lisesi	Fikret Memişoğlu Caddesi 1, Elazığ	3923077	3867634	10	9
+İmamoğlu Ticaret - Karadeniz Tüpgaz	Siteler Cd. No: 10A, Altınordu	3789645	4097272	33	9
+Piraziz Imam Hatip Ortaokulu	İmam Hatip Ortaokulu, Atatürk Caddesi No:136/1, Piraziz	3816311	4094649	10	9
+Tirebolu İmam Hatip Ortaokulu	Tirebolu	3885893	4101040	10	4
+Gaziler İmam Hatip Ortaokulu	Ülkem Cd. No:1, Bayburt	4025033	4024120	9	9
+Of Anadolu Imam Hatip Lisesi	Fatih Cd. No:80, Of	4025497	4093801	10	9
+Cizre İmam Hatip Ortaokulu	Cizre	4219448	3732489	10	4
+Gülveren İlkokulu - İmam Hatip Ortaokulu	3713. Sokak 39, Kepez	3064267	3690612		9
+İrce Takı Tasarım imalat toptan	Tonguç Caddesi 9D, Muratpaşa	3068939	3689397	33	9
+Hamidiye Imam Hatip Orta Okulu	944. Sokak 8, Muratpaşa	3073357	3689237		9
+Serik Anadolu İmam Hatip Lisesi	2022. Sokak 42, Serik	3108624	3692105		9
+Silifke Anadolu İmam Hatip Lisesi	Silifke	3393981	3637034	10	4
+Tora Makina Kalip Imalat Sanayi	418. Cadde Organize Sanayi Bölgesi No:1, Yunusemre	2729728	3862908		9
+Tire Anadolu İmam Hatip Lisesi	İmam Hatip Cd. No:2, Tire	2772541	3809528	10	9
+Efe Mühendislik Plastik Ürün İmalatı	astis san sitno, Milet Blv. No:68 D:10, Efeler	2787357	3783831		9
+Salihli Anadolu İmam Hatip Lisesi	Salihli	2816017	3847813	11	4
+Esme Anadolu Imam Hatip Lisesi	Kula Caddesi 12, Eşme	2897017	3840310	10	9
+Savaştepe Anadolu İmam Hatip Lisesi	Cumhuriyet Mh. Cumhuriyet Cd. Pk:10580 Savaştepe/balıkesir	2765314	3939307	9	9
+Bigadiç Anadolu İmam Hatip Lisesi	Pir Sultan Abdal Caddesi 1, Bigadiç	2813190	3938768	10	9
+Sindirgi Anadolu Imam Hatip Lisesi	Kurtuluş Mahallesi Kartal Caddesi No2/3 PK10330, Sındırgı	2816060	3923807	10	9
+Fatih Anadolu İmam Hatip Lisesi	Kartopu Sokak 6, Nilüfer	2883615	4022137	10	9
+Fatih Anadolu İmam Hatip Lisesi	Gümüşhane	3946563	4046774	9	4
+Ali Oztaylan Imam Hatip Lisesi	İsmail Gökmen Sok, Bandırma	2797284	4034554	10	9
+Ali Oztaylan Imam Hatip Lisesi	İsmail Gökmen Sok, Bandırma	2796362	4034198	10	9
+Nilüfer Anadolu İmam Hatip Lisesi	Cumhuriyet Mah. Nilüfer Hatun Cad, Kırkpınar Sk. No:132	2897342	4022555	10	9
+Servergazi Anadolu İmam Hatip Lisesi	Denizli Merkez, Hakkı Dereköylü Cd. No:42/1, Merkezefendi	2905975	3774635	10	9
+Yunus Emre İmam Hatip Ortaokulu	Yeni mah salkım S, Silivri	2825725	4107703	10	9
+Yunus Emre İmam Hatip Ortaokulu	Ekrem sk No:1, Odunpazarı	3055626	3974114	10	9
+Yunus Emre İmam Hatip Ortaokulu	TOKİ Kuşcağız Konutları 60 N, Keçiören	3284805	3999287	10	9
+Kudret Saraçoğlu İmam-Hatip Ortaokulu	Mithatpaşa Cd. No:2, Bahçelievler	2882791	4099818	10	9
+Bahçelievler Kız İmam Hatip Ortaokulu	Yeşilyurt Sk. No:4, Bahçelievler	2884670	4099725	9	9
+Toki Anadolu İmam Hatip Lisesi	Sakarya Cd, Küçükçekmece	2879337	4104073	10	9
+Kırklareli Anadolu İmam Hatip Lisesi	Karakaş Mh., İstasyon Cad., İstasyon Cd, Kırklareli	2721882	4173267	10	9
+Kaynarca Ekrem İmamoğlu Halk Kütüphanesi	Çarşı Cad, Pınarhisar	2747121	4165813	26	9
+M. Emin Saraç İmam Hatip Lisesi	Özçelik Sk. Başakşehir 1. Etap No1	2878643	4109993	10	9
+Bakırköy Anadolu İmam Hatip Lisesi	Terakki Çk. No:11, Bakırköy	2887456	4098368	10	9
+Kemal Hasoğlu İmam Hatip Ortaokulu	Saklıvadi Sok. No:5, Bahçelievler	2888214	4100430	10	9
+Kadikoy Imam and Preacher Middle School	Uzunçayır Cd. No:22, Kadıköy	2904688	4099638	10	9
+Veliefendi Anadolu Imam Hatip Lisesi	56. Sk. No:69, Zeytinburnu	2889777	4099139	10	4
+Kucukkoy Anadolu Imam Hatip Lisesi	İmam Hatip Bulvarı No:2 D:1, Gaziosmanpaşa	2890986	4108455	10	9
+Maçka Emar Advanced Imaging Center	Abdi İpekçi Cd. Polat Saray Apt. 79/1, Şişli	2899409	4104554	6	9
+Acıpayam Anadolu İmam Hatip Lisesi	Acıpayam	2934159	3742768	10	4
+Seranet Toptan Seramik Fayans İmalatı	Adana Çevre Yolu Caddesi 97, Karatay	3254426	3788369	33	9
+Tuprag Anadolu Imam Hatip Lisesi	1. Tunç Sk. No:22, Uşak	2941434	3868136	10	9
+Çay Anadolu Imam Hatip Lisesi	Dumlupınar 2. Cadde 35, Afyonkarahisar	3101058	3859167	10	9
+Çay Anadolu Imam Hatip Lisesi	Dumlupınar 2. Cadde 35, Afyonkarahisar	3102860	3859169	10	9
+Orhangazi Imam and Preacher Middle School	Fakülte Cd NO: 10, Odunpazarı	3049734	3975098	10	9
+Cihanbeyli Anadolu Imam Hatip Lisesi	Konya, Türkiye, Cihanbeyli	3292315	3864605	10	9
+Nizamülmülk Anadolu İmam Hatip Lisesi	Süleyman Vahit Cd. No:100, Yüreğir	3534275	3698360	10	9

@@ -1,0 +1,401 @@
+#3_52_76 3_67_72 3_53_80 3_53_76 3_52_80 3_53_79 3_53_78 3_62_73 3_66_79 3_52_79 3_53_81 3_55_74 3_56_82 3_55_82 3_52_81 3_53_83 3_54_77 3_57_82 3_53_82 3_54_76 3_65_80 3_56_73 3_55_73 3_58_82 3_58_75 3_61_73 3_57_73 3_59_72 3_59_73 3_58_73 3_57_80 3_65_75 3_75_74 3_61_75 3_60_72 3_57_76 3_74_74 3_64_72 3_72_72 3_54_74 3_58_77 3_68_83 3_58_80 3_57_81 3_64_82 3_68_75 3_69_73 3_63_73 3_65_72 3_61_77 3_61_74 3_64_73 3_65_73 3_58_81 3_78_79 3_66_73 3_68_73 3_72_73 3_56_75 3_73_75 3_54_82 3_55_80 3_61_79 3_65_79 3_65_82 3_64_75 3_69_82 3_55_81 3_54_75 3_70_74 3_72_82 3_70_77 3_59_81 3_59_80 3_71_72 3_62_82 3_53_77 3_81_74 3_68_77 3_54_79 3_64_83 3_54_80 3_57_78 3_82_75 3_54_78 3_71_77 3_76_76 3_63_81 3_55_75 3_81_82 3_55_76 3_80_79 3_55_77 3_55_78 3_56_74 3_72_74 3_60_79 3_60_81 3_69_77 3_60_75 3_67_79 3_56_76 3_57_77 3_55_79 3_56_77 3_56_78 3_63_80 3_56_80 3_54_81 3_57_75 3_69_76 3_74_79 3_58_74 3_55_83 3_63_83 3_54_83 3_66_80 3_75_81 3_59_74 3_79_81 3_62_74 3_63_82 3_60_76 3_74_76 3_63_74 3_63_75 3_59_75 3_65_74 3_74_80 3_60_74 3_60_78 3_71_74 3_59_77 3_59_78 3_59_76 3_58_79 3_62_76 3_73_82 3_78_77 3_74_73 3_62_78 3_71_83 3_62_77 3_62_81 3_63_76 3_64_76 3_64_79 3_60_77 3_65_76 3_66_74 3_70_73 3_67_75 3_68_78 3_65_77 3_66_76 3_67_76 3_68_76 3_69_75 3_83_75 3_70_76 3_66_78 3_70_79 3_70_78 3_82_79 3_73_72 3_69_81 3_71_81 3_60_80 3_61_80 3_61_81 3_68_80 3_67_81 3_68_81 3_71_80 3_60_82 3_61_82 3_64_81 3_65_81 3_66_82 3_68_82 3_70_82 3_67_82 3_76_81 3_73_73 3_72_80 3_72_76 3_74_82 3_72_78 3_73_81 3_73_80 3_73_74 3_73_76 3_70_81 3_74_81 3_75_73 3_75_75 3_75_77 3_75_76 3_76_75 3_77_74 3_77_75 3_78_73 3_77_73 3_79_74 3_80_73 3_78_75 3_80_74 3_79_79 3_79_77 3_79_76 3_80_76 3_80_75 3_70_84 3_67_83 3_78_82 3_79_82 3_80_80 3_80_81 3_82_82 3_82_74 3_82_76 3_83_77 3_83_79 3_84_74 3_85_78 3_85_77 3_87_79 3_88_79 3_86_77 3_86_76 3_83_82 3_86_81 3_88_75 3_85_82 3_83_81
+Çamaşır Yıkama Merkezi	Büklüm Sokak 3, Safranbolu	3267480	4125214		9
+Ziraat Bankası Yıkıkkemer Şubesi	848/5. Sk. No:2, Buca	2716319	3840336	12	4
+Petrol Ofisi Oto Yıkama	1408. Cadde No:24, Etimesgut	3264702	3996521		9
+Ekol Oto Yikama Kuaför	49-31. Sk. No: 58, Sivas	3703170	3974751		4
+ERÖKSÜZ YIKAMATIK Laundry & Dry Cleaning	Erzurum Mahallesi, Dumlupınar Cd. 16 A, Çankaya	3286973	3993068		9
+Kardesler Oto Yikama	Köyceğiz	2869908	3697185	28	4
+Otorite Oto Yıkama	Nilüfer	2892487	4022742		4
+Yücesoylu Oto Yıkama	Özgür Mahallesi Kadife Caddesi No:8, Yüreğir	3535477	3698839		9
+Yuksel Hali Yikama	Karlıktepe mahellesi İnönü cd, Mareşal Fevzi Çakmak Sk. No:10, Kartal	2918567	4090033	33	9
+Hepsi Perde Yıkama	Şenel Cd. No:77, Ümraniye	2914458	4101033		9
+Akdeniz Yıkama Yağlama	Seyitnizam Caddesi 5, Ataşehir	2919230	4098325	24	9
+Eğin Oto Yıkama & Kuaför	İmam Çeşme Yol Cad Seyrantepe V, Istanbul, Kağıthane	2900014	4110264		9
+Özkan Oto Yikama Aksesuar	3241. Sk. No:14, Isparta	3055377	3777378		4
+Hobi Selfservis Oto Yıkama	Borsa Blv, Odunpazarı	3055653	3976978		9
+Happy Car Oto Yıkama	Spor Park Cd. No:18, Çankaya	3283873	3992144		9
+FUNDA KURUTEMİZLEME & HALI YIKAMA	Yavuz Selim Mahallesi 11.cadde 5/A NO:27, Etimesgut	3261678	4000135	33	9
+Ada Garaji Oto Yikama	Dr. Kamil Sk. No:16, Adapazarı	3039711	4077959		9
+Yöndem Halı Yıkama Fabrikası	Kesik Minare Sk. No:16, Kilis	3711636	3672036	33	9
+Marmaris Sude Otopark Oto Yikama	Eski Cad No: 34, Marmaris	2826942	3685686	16	9
+Royal Buharlı Oto Yıkama ve Otopark	Dere Üstü Geçidi Sk. No:8, Kırklareli	2722246	4173104		9
+Range Self Servis Oto Yıkama	Sancaktepe	2924277	4097451		4
+Globowax Oto Yikama ve Bakim Merkezi	Cumartesi pazarı girişi, ÇUKURBAHÇE OTOPARK İÇİ, 339. Sk, Karaman	3322396	3718344		9
+A-max premium Oto Yıkama	Yalı Mah plaj cad, 162. Sk. 6/A, Karasu	3069274	4110320		9
+Autozade - Oto Yıkama, Pasta Cila ve Kuaför	Güzeltepe Cd. No:34, Üsküdar	2905930	4104870		9
+53. Bölge Oto Bakım ve Yıkama Merkezi	Akşemsettin Cd. No:53, Ardeşen	4099720	4119392		9
+Van Beni Yika - Serdar Yoruk Otomotiv	İPEKYOLU ÜZERİ ADLİYE YANI MMM MİGROS AVM, OTOPARKI 24/A	4337268	3850277		9
+Yıkapark	Bursa Cd, Çanakkale	2643248	4014896		9
+Yikik Cafe	Kahraman Cad, Nazilli	2826094	3791024	2	9
+Evren Oto Yikama	Eski Köylü pazarı civarı / Öztürk Eczanesi yanı, 26. Sk. NO: 16/A, Silifke	3393503	3638525		9
+Uzman Oto Yıkama	Ali Çetinkaya Blv. No:7, Afyonkarahisar	3054306	3876811		9
+Sefa Oto Yıkama	Hanifi Soylu Blv. No:46, Erzin	3618052	3696152		9
+Aydın Oto Yıkama	Sorgun Blv, Manavgat	3142769	3677499		9
+Titiz Oto Yıkama	Abdi İpekçi Caddesi 68A, Bornova	2720311	3843140		9
+Flash Oto Yıkama	Halide Edip Adıvar Cd, Karabağlar	2712704	3840076		9
+Temiz Oto Yikama	Yunusemre	2738061	3861564		4
+İlkar Oto Yıkama	Selvi tepe mah, 111. Sk. no33, Turgutlu	2771750	3848993		9
+Hakan Oto Yıkama	Özcan Sokak 7, Nilüfer	2891052	4023391		9
+Korupark Oto Yıkama	Korupark Eczanesi, Turgut Özal Caddesi 2, Osmangazi	2895746	4025100		9
+Canlar Oto Yıkama	Mehmet Akif Mahallesi, Küçükçekmece	2880386	4106113		9
+Onur Tekstil Yikama	Bağlar Mah. Osmanpaşa Cad. Hacıosman No:2 Güneşli Bağcılar İSTANBUL	2882354	4102916	33	9
+Saray Halı Yıkama	Cumhuriyet Cd. No:78, Saray	2791157	4144619	33	9
+ŞIk Hali Yikama	Çamlık Caddesi 100, Acıpayam	2933764	3743040	33	9
+Nehir Oto Yıkama	Ethem Bey Cd. No:63, Darıca	2940743	4078466		9
+Anlaş Oto Yikama	D. Ali Eğribaş Sk. No:34, Selçuklu	3250145	3789533		9
+Ata Oto Yikama	Uygun Sk. No:5, Tepebaşı	3051624	3979204		9
+Carmen Oto Yıkama	Cumhuriyet Blv. No:233, Odunpazarı	3056242	3976234		9
+Vatoz Oto Yıkama	Koçtaş Otoparkı, Çayyolu Mah Ankaralılar Cad Gordion Avm, Çankaya	3269095	3989967		9
+Delikaya Halı Yıkama	Yazı Cd. No:3, Sincan	3258914	3996359	33	9
+Zümrüt Halı Yıkama	Fatih Sultan Mehmet Cd. 67A, Pendik	2925612	4092388	33	9
+Bozkurt Oto Yıkama	Ova Sk. No:9, İzmit	2996549	4076928		9
+Şekerci Halı Yıkama	Metal Sanayi Caddesi 148A, Tosya	3402796	4101209		9
+Kahvecioglu Oto Yikama	Gençlik Cd, Gökçebey	3215085	4130835		9
+Alpaklar Halı Yıkama	FINDIKLI TARIM KREDİ KOOPERATİFİ, 11.CADDE CADDESİ NO:5	4114515	4127415		9
+Joshkun Detailing & Oto Yıkama	Avni Tolunay Cd. No:77/B B Blok, Muratpaşa	3072691	3687681	33	9
+Palmiye Oto Yıkama Kuaför	Mithatpaşa Cd. No:34, Balçova	2705003	3839464		9
+Akarsu Halı Yıkama /Aydın	kadıköy, Aydın	2781041	3781723	33	9
+Temiz Is Oto Yikama	Eski Meram Cd. No:99	3246247	3785950	14	9
+Yağmur Boyama Yikama Tekstil	Pazaryolu Cd. NO:12, Esenyurt	2866995	4102746		9
+Yıkılan Eski Ulu Camii	Gazi Mustafa Kemal Bulvarı 70, Merkezefendi	2908637	3778286	9	9
+Deha auto detailing yıkama	Horozluhan mahallesi Heybeliada Sokak, zafer Sanayi No:54, Selçuklu	3251699	3794231		9
+Doğansu oto&halı yıkama	Piyade mahallesi 1544 cadde, Etimesgut	3264203	3994910	33	9
+Doğansu oto&halı yıkama	Piyade mahallesi 1544 cadde, Etimesgut	3263580	3994867	33	9
+Değirmenci Oto Lastik Yıkama	BULVARI, MALIKÖY MAHALLESİ, NO 535, Ankara	3241870	3977616	28	9
+Kayseri Park Oto Yıkama	Kayseri park AVM -1.Kat otoyıkama, Melikgazi	3551838	3872734		9
+İnci Halı Yıkama Pendik	Güzel Sk. No:20, Pendik	2928502	4088084	33	9
+Efe Oto Yıkama Dünyası	Müftü Çokaklı Zade, Ali Efendi Cd no:11/A, Göksun	3649453	3802112		9
+Sevval Hali Yikama Fabrikasi	Mehmetçik Cd. No78, 19 Mayıs	3607015	4149821	33	9
+Ysn tunıng Oto yıkama	599. Sokak 10/a, Altınordu	3789624	4096904		9
+Cilaa Garaj Oto Yıkama Detailing	Beldibi Cd. No:3, Marmaris	2826916	3686662		9
+Olukbaş Oto Kiralama, Galeri ve Yıkama	19 Mayıs Blv. No:57, Milas	2777880	3732509		9
+Emre Buharlı Motor Parçaları Yıkama	Selçuklu sanayi Sitesi, Futuhat Sk. No:4	3252401	3793474		9
+KSP Endüstriyel Parça Yıkama Makineleri	10773. Sokak 2/1C, Karatay	3254777	3793975		9
+Müteks Endüstriyel Parça Yıkama Makinaları	Fevzi Çakmak Mahallesi Elit Sanayi Sitesi 10757 Sokak No:6/O, Karatay	3256155	3794069		9
+RS Plus Detailing Oto Yıkama	Etimesgut	3261027	3996000		4
+Waterland Oto Yikama ve Detayli Temizlik	Mareşal Fevzi Çakmak Cd, Çankaya	3283037	3992973		9
+Real Car Oto Aksesuar ve Yıkama	Orkide Sokak No:4/A, Hastane Cad. Üzeri, Nusaybin	4120063	3708934	33	9
+Çeşme Ovalı Oto Yıkama Lastik Tamiri	Çeşme	2636542	3830370	28	4
+Ak Tem Profesyonel Halı Yıkama Fabrikası	Gıda Çarşısı Caddesi 3, Akhisar	2781283	3890604		9
+İkizler Oto Yıkama ve Yağ Değişim Merkezi	ikizler oto yıkama, Anafartalar Cd. No:47, İnegöl	2951495	4006617		9
+Yikici Saloon Protez Sac ve Erkek Bakim Merkezi	Ulus Meydanı No:57/A, Ödemiş	2797770	3823212	33	9
+Adana Eylül Dry Kuru Temizleme ve Halı koltuk yıkama	Yurt Mah 71345 sokak hazar apt b blok no 3 zemin kat, Çukurova	3529288	3703854		9
+Kup Petrol ve ŞARJ istasyonu & Oto Yıkama & Market & Lokanta & OTEL	Karabük Yenice asfaltı 2.km Gökçebey	3212925	4129565	4	9
+Master Washing Professional Car Care Oto Yikama ve Estetik Merkezi	Diclekent Mahallesi Mahabad Bulvarı, 616. Sk. No.12, Kayapınar	4016262	3794978		9
+Beni Yıka	130. Sk. No: 4/B, Karabağlar	2709380	3840044		3
+Yıkılmaz Mobilya	Yenigün Sk. No:7 D:9, Söke	2740716	3775272	33	9
+Beni Yıka - Altınoluk	Küçüksu Caddesi 14, Edremit	2674436	3956934		9
+Kaya Oto Yikama	Kaya Petrol İçi, Datça	2766481	3674880		9
+Yumoş halı yıkama	Yener Ulusoy Bulvarı, 62. Sk. No:3, Muratpaşa	3070092	3689185	33	9
+Pak Oto Yıkama	9242. Sokak 62, Karabağlar	2710311	3838833		9
+Atak Oto Yıkama	Didim	2726822	3738033		3
+Garaj Oto Yikama	Küçük Çiğli 8780/9. Sokak, Aosb No:6 D:6	2704679	3849845		9
+Nazlıcan otopark ve yıkama	baba tekel yanı, Sarıkız mahallesi sakarya caddesi, Ömür Otel sokağı, Edremit	2692621	3958358	16	9
+Gıcır oto yıkama	kemal öz mahallesi, 6. Site Sk. no : 27, Uşak	2939068	3867257		9
+Çavusoğlu Halı Yıkama	Sanayi Caddesi 16, Salihli	2813767	3848847		9
+Çavusoğlu Halı Yıkama	Sanayi Caddesi 16, Salihli	2813250	3848678		9
+Uludağ Oto yıkama	1. Yüce Sokak 2, Osmangazi	2906371	4021130		9
+Uludağ Oto yıkama	1. Yüce Sokak 2, Osmangazi	2906374	4021495		9
+EMİR OTO Yikama	784. Sokak 77, Erzincan	3949910	3974268		9
+Ceren Oto Yıkama	Yeniçiftlik Mah, Atatürk Cad, Marmaraereğlisi	2785215	4101569		9
+Emiroğlu Halı Yıkama	Atütürk Mahallesi Erbay Cd, Seymen Sokak No 9, Kapaklı	2797275	4133826	33	9
+Dörtmevsim Halı Yıkama	Atatürk Caddesi 32A, Kapaklı	2796894	4133656		9
+Marmaray Oto Yıkama	Koşuyolu Mahallesi dinlenç Caddesi no:13/1, Kadıköy	2903156	4100195		9
+Genel Oto Yıkama	İbrahim Karaoğlanoğlu Cd. No:28, Kağıthane	2899159	4109895		9
+Özgel Oto Yıkama	Aksaray	3402545	3837394		3
+DR Oto Yıkama	3809. Sk. No:24, Yüreğir	3537271	3700916		3
+Aydemir oto yıkama	708. Cadde 17, Çankaya	3286133	3987505		9
+Tuzla Halı Yıkama	Çiçekçiler Caddesi 3, Tuzla	2931903	4082958	33	9
+Doğal Halı Yıkama	Malatya Cd. no 25, Ümraniye	2909780	4104715	33	9
+Kırkpınar Oto Yıkama	Sapanca	3023284	4068980		3
+Fabrika Halı Yıkama	Küçük Sanayi Caddesi 20, Çorum	3494742	4052119	2	9
+Çamaşır Yıkama Merkezi	Büklüm Sokak 3, Safranbolu	3267648	4125311		9
+Gürsan Halı Yıkama	Gürsan halı yıkama, Seyrani Sk. No:1, Canik	3634884	4127136	33	9
+Ebrar koltuk yıkama	99074. Sk, Şahinbey	3742200	3704649		3
+Ferah Halı Yıkama	Naci İbrahim Kara Sk. 40/a, Bulancak	3821157	4093543	33	9
+Kumsal Oto Yıkama	Ortahisar	3978324	4099298		3
+Beyda Oto Yıkama	Musa Atik Cd. No:1, Siirt	4193888	3793633		9
+Beni Yıka Oto Yıkama	Çanakkale	2640977	4011401		3
+Balaban Köy Oto Yıkama	Balaban, Uzun Kalfa Sokak 2, Uzunköprü	2668741	4126722	33	9
+Çamköy Halı Yıkama Fethiye	Fevzi Çakmak Caddesi 29, Fethiye	2916510	3665505	33	9
+Akdoğan Halı Oto Yıkama	Süleyman Demirel Bulvarı 36, Fethiye	2913637	3662661		9
+Altıok Oto Yıkama & Egzoz	9601. Sk. 79 A, Karabağlar	2710325	3838473		3
+Mavi Oto Yıkama & Kuaför	Mutlu Sokak 13, Söke	2740250	3773856	24	9
+Yıkık Kemer Ulu Camii	885. Sk. No:20, Buca	2716428	3840347	8	3
+Bucalı Oto Yıkama ve Aksesuar	63. Sk. NO.1, Buca	2718079	3838105		3
+Eyüp Oto Ve Hali Yikama	Edremit	2692909	3959211		3
+Afacan Oto Yıkama ve Aksesuar	5303. Sk. no:66/A, Yunusemre	2737667	3861357		3
+Dilek Hali Yikama Center	Yunus Emre Caddesi 40/a, Tire	2772220	3808712	33	9
+Bozocars Güneşli Oto Yıkama	15 temmuz mah koçman cad 52 metro gross market güneşli istanbul 30201, Bağcılar	2881326	4102995		9
+Ay-Tur Halı Yıkama	Türk Hatun Sokağı No:34 D:1A, Üsküdar	2903539	4102955	33	9
+Eser Halı Koltuk Yıkama	1140. Sk. No:47, Pamukkale	2913310	3773747	33	3
+Bakas Yikama Makinalari Aksesuarlari	Güvenli Sk. no:20, Selçuklu	3250554	3791331		9
+ES GARAJ Oto Yıkama	1527 cad no 29, Tepebaşı	3044489	3981219		9
+Eskişehir Kara Halı Yıkama	Karabük Sk. Emko Küme Evleri C-10 Blok, No : 7 / A, Odunpazarı	3062040	3973753		9
+Yurtsever oto yıkama & kuaför	kusdılı mah kasaplar carşisi arkasi, Kırşehir	3416888	3913063	27	9
+Doğanwax Oto Yıkama ve Kuaför	Süzen Sokak 1, Ataşehir	2916113	4099137		9
+Canlar Oto Yıkama kuaför	Saksı Sokak 9, Çekmeköy	2922052	4102259		9
+Nur Halı Yıkama Kocaeli	Çömlekçi Sokak 9, Körfez	2979387	4075762	33	9
+Gürbüz Oto ve Halı Yıkama	Çetin Emeç Cd. no:79, Ereğli	3147567	4126808		9
+Karadeniz Halı Koltuk Yıkama	Karaçuha Sokak 6, Terme	3699941	4121671		9
+Ediz Oto Yikama ve Kuaför	Kozcağız Caddesi 20B, Bartın	3233321	4146971		9
+Furkan HALI Yikama Fabrikasi	Bayramlı mah şah melik küme evler sokak1 no 52, Oğuzeli	3748343	3701966		9
+Car&Men Oto Yıkama	Tedaş Arkası Tapu Dairesi Karşısı, Nizip	3779318	3700922		9
+Pascha Car Care Ultra Yıkama	Barınaklar Bulvarı 90, Muratpaşa	3077522	3685353		9
+Otomatik halı yıkama makinalari Maxis	1643/29. Sokak 7A, Bayraklı	2717872	3846130	33	9
+Otomatik halı yıkama makinalari Maxis	1643/29. Sokak 7A, Bayraklı	2718616	3846299	33	9
+Gorgalı Halı Yıkama ve Oto Kuaför	Hükümet Caddesi 108/1, Kiraz	2821138	3822402	33	9
+Gar-Mak Halı Yıkama Makinaları	Ankara Caddesi 25, Kestel	2883952	4022327	33	9
+Misili Bayraktar Oto Yıkama ve Yağlama	Küçük Sanayi Sitesi 5. Blok No:14, Nilüfer	2894413	4021016		9
+A Ota Yıkama / Oto Park	Nene Hatun Caddesi 2, Çankaya	3286684	3990550		9
+Dört Mevsim koltuk Yıkama & Temizlik	Soğuksu Mah. Sağlık Ocağı yanı no:43c, Görele	3900651	4103117	33	9
+İstinye Oto Yıkama & Kuaför - Aden Garage	Kurşunlu Sok. No:4 D:1, Sarıyer	2905308	4111350		9
+Carok Oto Yikama/ProfesİOnal Car Care	Halil Sezai Erkut Cd. No:8, Keçiören	3282683	3996938		9
+Acar Oto Halı Yıkama Kumlu Hatay	Fevzi Çakmak Mh. Metin Yayan Cd. 2, Metin Yayan Sk No:1, Kumlu	3645785	3636675		9
+Santral Self Servis Otopark ve Oto Yıkama	Şanlıdere Caddesi 184, Şahinbey	3739011	3704559		9
+CİX Garage Rcp Oto Yikama Uygulama Merkezİ	Su Yolu Cd. edip altun apt no 126 B, Şahinbey	3735111	3702701		9
+Yikob	855 Sok, Konak	2713323	3841773		9
+Beni Yika	5M Migros Otoparkı, Amasya Beyannamesi Cad, 5. Etap No:9/1, Etimesgut	3262449	3997888		9
+Budak Halı Yıkama	Mehmet Kaptan Sk. 3a, Çanakkale	2641367	4015715		9
+Kaya Oto Yikama	Köyönü Cd. No:69, Beykoz	2910086	4111693		9
+Kardeşler Oto Yıkama	İstanbul Cd. No:66, Çaycuma	3208906	4140589		9
+Uzman Oto Yikama	785. Sk. No:11, Menderes	2714425	3825978		3
+Oğuzhan Oto Yıkama	Dereli Hüseyin Hatip Sk, Alanya	3198935	3654706		9
+Yumoş Oto Yıkama	Hastane Cd, Manavgat	3144942	3680169		9
+Selvi Oto Yıkama	Atatürk Bulvarı 208, Bodrum	2737680	3704000		9
+Oğulcan Oto Yıkama	7682. Sk. No: 11, Karşıyaka	2712289	3849835		3
+Kardeşler Halı Yıkama	Edremit	2700855	3959840		3
+Eymen Oto Yıkama	1912. Sk, Bayraklı	2716953	3846312		3
+Mavisu Oto Yıkama	5499/1. Sk, Bornova	2720248	3843566		3
+Stadyum oto yıkama	Hacı Resul Sokak 11E, Bodrum	2743205	3703962		9
+Termal Halı Yıkama	Bagarası, Söke	2756904	3787131		9
+Paşam Oto Yıkama	523. Sk. No:16 D:P, Nazilli	2831606	3790106		3
+Karbeyaz Hali Yikama	Beykoz	2908458	4109689	33	3
+Karatas Oto Yıkama	Cumhuriyet Mah, Osmaniye	3625826	3707190	21	9
+Çinar Oto Yikama	Uşak	2939698	3866329		3
+Defne Halı Yıkama	797. Sokak, Salihli	2810728	3847533		9
+Yalin Oto Yikama	Şht. Pamir Cd. No:54, Karesi	2788684	3964931		9
+Şençelik Oto Yikama	Meşe Sk. No:28, 16000, Nilüfer	2895877	4022588		9
+Rodosto Halı Yıkama	Namık Kemal Cd. K Can Apt No:14 A, Süleymanpaşa	2751899	4097927		9
+Yavuz Oto yıkama	Gök Sk, Süleymanpaşa	2750107	4097640		9
+Total Oto Yıkama	Uygarlık Cd. No:4, 59850, Çorlu	2784546	4114977		9
+Kuzey Oto Yıkama	Atatürk Caddesi 113, Afyonkarahisar	3053574	3876600		9
+ÇEtin Halİ Yikama	Kıbrıs caddesi No :47, Çumra	3276508	3756805		9
+Rüya Oto Yıkama	Tuna Cd. No:39, Kocasinan	3551601	3873714		9
+Tatlı Oto Yıkama	Kanaat Sk. No:33, 34862, Kartal	2918466	4089724		9
+Olimpiyat Oto Yıkama	Baba Harman Kültür Park İçi Yolu, Altındağ	3286254	3995362		9
+Altıneller Oto Yıkama	Lale Sk. No:37, Körfez	2975983	4077115		9
+Halsan Halı Yıkama	1951. Sk. No:30, Gebze	2943261	4081834	33	3
+Sultan Halı Yıkama	Önder Cd. No:85, Derince	2984244	4076428	33	9
+Albuz Oto Yıkama	Atatürk Cd, Kilimli	3188140	4150224		9
+Bıcı Bıcı Oto Yıkama	Güven Sk, Milas	2778659	3731969		9
+𝙲𝙻𝙴𝙰𝙽 𝙲𝙰𝚁 & 𝙾𝚃𝙾 𝚈𝙸𝙺𝙰𝙼𝙰	Etliler Caddesi 4, Serik	3110515	3691337		9
+Ozlem Oto Yikama ve Aksesuar	2973. Sk. No:78, Karabağlar	2711926	3839196	33	3
+Bahar halı ve koltuk yıkama	Cumhuriyet mahallesi 1. Sokak no64, Burhaniye	2697818	3949404	33	9
+Bornova Yıkık Minare Camii	Bornova	2722338	3846905	8	3
+Polatlar Petrol Oto Yıkama	İzmir Bulvarı 122/a, Efeler	2781875	3784687		9
+Özkaragüzel oto ve halı yıkama	Sanayi Sokak 12, Bozdoğan	2830895	3766926		9
+Kocaman halı Yıkama Fabrikası	Turgutalp mahallesi Beyazıt caddesi, Soma	2757156	3918966	33	9
+VİRa Self ServİS Yikama	Lefkoşe Cd. no:37, Nilüfer	2899136	4019871		9
+Trend Tekstil Denim Yıkama	Firüzköy Mahallesi Firüzköy Bulvarı, Necip Fazıl Kısakürek Caddesi, Avcılar	2871532	4099769	33	9
+Cadde Oto Yıkama ve Aksesuar	Yonca Cd. No:13, Esenyurt	2869090	4103060	33	9
+Ekol Halı Yıkama Sultangazi	53. Sk. No:10-12, Sultangazi	2885938	4110715		3
+Uyaroğlu Otopark Oto Yıkama	Kaleiçi Pazar yeri, 33 420. Sokak, 4 Çeşme yolu altı, Merkezefendi	2908450	3778727	16	9
+Kartal HALI Yikama Merkezi	Bahşende Sokak 6, Kartal	2918388	4090389	33	9
+Unique Garage Oto Yıkama	Kısıklı Yusuf Kemal Sokak No:20/A, Üsküdar	2907790	4102741		9
+BST Buharlı Oto Yıkama	İstiklal Caddesi 66, Derince	2984361	4075925		9
+Ora Halı Yıkama Fabrikası	Hacı Mustafa Küme Evler 317, Onikişubat	3692612	3754233	33	9
+Karadeniz Halı Koltuk Yıkama	Karaçuha Sokak 6, Terme	3697377	4121264		9
+Ediz Oto Yikama ve Kuaför	Kozcağız Caddesi 20B, Bartın	3234335	4147923		9
+Doğan Oto Yıkama & Yağlama	Uluköy Köyü	3228088	4147087		9
+Elvan Halı ve Koltuk Yıkama	Defne Sk. no:3, Fatsa	3749509	4102695	33	9
+TEMSA ERSİN Halı Yıkama Fabrikası	Çan yolu Testicikırı mevki zeda iş merkezi f7 blok, Çanakkale	2648667	4014607	33	9
+Kuyuluk Oto Yıkama & kaporta boya	Kuyuluk Mah 36156 Sok Kuytuluk, Mersin	3451363	3675662		9
+Aksay Oto KuafÖR Oto Yikama	Toroslar	3463411	3685355		3
+Tima Yikama Boyama Limited Sirketi	Servergazi Cd. OSB 1. Kısım, Honaz	2923959	3780895		9
+Adalı Self Servis Oto Yıkama	Yener Sk. No:16, Gemlik	2915806	4042382		9
+Winox Oto Yikama Oto Park	Bağdat Caddesi 568, Maltepe	2915312	4091255		9
+Park Eleven Otopark Ve Oto Yıkama	Atatürk Blv. No:10, Bilecik	2997956	4014254		9
+Lavanta Kuru Temizleme ve Halı Yıkama	güvenlik caddesi, Derince	2980641	4076493		9
+Mhk Motors Galerİ&Oto Yikama	Haydar Efendi Cd. No:13, Adıyaman	3828836	3776443		9
+Drysan Alsancak Kuru Temizleme Halı Yıkama	1439. Sokak 15/2, Konak	2714366	3843569		9
+Deniz Oto Kuaför Ve Yikama - Mervan ÇİÇEK	Bayraklı	2716508	3846183		3
+Donmez Halı Koltuk Yıkama & Oto Kuafor	Reddi İlhak Caddesi 191, Alaşehir	2852419	3834799	33	9
+Yağmur Oto Self Servis Aracı Yıkama	Aydost Sk. no=20, Tepebaşı	3047140	3977059		9
+Ekmekcioğlu Dinlenme Tesisleri İlaçlı OTO Yikama	çorum- kargı-hacıhamza, Hacıhamza Koy	3444608	4107970		9
+İyidere OTO Yıkama Yağlama ve BAKIM Servİsi	Yaylacılar köyü Şinaforoğlu Petrol içi İyidere RİZE	4034306	4097965	33	9
+Okyanus Ota Hali Yikama ve Yolyardim Hizmetleri	Uzundere	4154400	4053360		3
+Hakan Oto Yikama ve 3M Oto Bakim Uygulama Merkezi	3236. Sk. No:16, Isparta	3055436	3777637		3
+Auto Husrev Oto Detailing Pastacila Buharli Koltuk Temizligi ve Oto Yikama	1097. Sk. no:5/A, Altınordu	3792854	4098177		3
+Park Oto Yıkama	Yavuz Sk. No:2, Urla	2676493	3832553		9
+Aras oto yıkama	Turnalı Sk, Çerkezköy	2798784	4128792		9
+Uğur Oto Yıkama	Edirne	2657817	4166143		3
+Ermenek Oto Yikama	Asmalı Sk. No:105/A, Muratpaşa	3080833	3687070		9
+Yirmi2 otopark & yıkama	tahıl pazarı mahallesi 456 sokak, Muratpaşa	3070647	3689258		9
+Aydın Oto Yıkama	Aral Sokağı No:38, Ümraniye	2911709	4100981		9
+Caprice Oto Yıkama	İzmir-Çeşme Otoyolu, Balçova	2707429	3837488		9
+Yıkkıkkemer Dershane- i Nuriyesi	3661 sokak no 4 Yıkıkkemer İzmir, Buca	2716445	3840461	10	9
+Bahcelievler Oto Yikama	Ali Rıza Avni Blv No:46, Karabağlar	2712110	3840027		9
+Penbegül Oto Yıkama	Yeşiltepe Cd. 36/A, Şehzadeler	2742400	3861136		9
+Zeleli Oto Yıkama	116. Sk, Kırkağaç	2768024	3910785		3
+Cengiz Oto Yıkama	Cafe Life, 334. Sokak 7, Nazilli	2832457	3791077	33	9
+Çakıroğlu Oto Yıkama	Demiryolu Cd. No:7, Bakırköy	2882570	4096218		9
+Aladağ Oto Yıkama	Dumlupınar Cad No30, Osmangazi	2898075	4025071		9
+MİRAÇ Tekstil Yikama	1674. Sokak 39, Esenyurt	2866158	4106443		9
+Ayyıldız Yıkama Yağlama	Meclis Caddesi 27, Silivri	2827753	4107089	33	9
+Keşke halı yıkama	Mutsan mutfakçılar sanayi sitesi M-8 Blok No 33, Başakşehir	2880015	4109664		9
+Özay Halı Yıkama	Meslek Sokak 4A, Güngören	2888296	4103317	33	9
+Elif Oto Yikama	Kadıköy	2905223	4099107		3
+Esenler halı yıkama	376. Sk. 19/d, Esenler	2887718	4104348	33	3
+Türkoğlu Oto Yıkama	Eyüp Sultan Blv No:87, Eyüpsultan	2892779	4104167		9
+Sampiyon Oto Yikama	Carrefour, Sarıyer	2905014	4111722		9
+Doğus Oto Yikama	Zafer Cd. No:35, Merkezefendi	2907827	3780165		9
+WANACA oto yıkama	Eker Sk, Tepebaşı	3050803	3978325		9
+Y&D Oto Yıkama	Altındağ	3284779	3994666		3
+Akalın Halı Yıkama	721. Sk. No:4/A, Mamak	3290663	3990662	33	3
+Akar Halı Yıkama	Atlas Sk. No:2-4, Pendik	2926770	4087017	33	9
+Yüksel HALI Yıkama	Aydınpınar yolu üzeri Küçük Mehmetler Köyü No:21, Düzce	3113225	4080455		9
+Tezaltem Halı Yıkama	Barbaros Mahallesi Huzur Caddesi, Azizler Sk. No:4, Ataşehir	2909575	4099683	33	9
+Swan Halı Yıkama	47. Sk. No:59, Ataşehir	2918491	4098065	33	3
+Efem Hali Yıkama	FEVZİ ÇAKMAK MAHALLESİ 17.CADDE 6/F YENİKENT SANAYİ SİTESİ, Sincan	3250994	4001803	33	9
+Alc Oto Yikama	Erenler	3041318	4075499		3
+Kadir oto yıkama	156. Sk. No:7, Karasu	3069352	4110211		3
+Çağlayan Oto Yıkama	Gölbucağı mahallesi yeni sanayi sitesi, 89. Sk. no:5/A, Bartın	3232145	4164029		9
+Kaptan Oto Yıkama	Atatürk Caddesi 346, Ardeşen	4097165	4118958		9
+Hamit Oto Yıkama	Kurtalan	4170462	3793136	16	3
+Hacıoğlu OTO Yıkama	Patnos / Yeni mahalle, Beylerbeyi caddesi	4284733	3923130		9
+Bıcı Bıcı Oto Yıkama	Tepe Mezarlık Sk. No:40, Keşan	2662455	4086059		9
+AUTO CLASS OTO Yikama	Sanayi Sitesi 19. Sokak 26, Edirne	2657544	4166249		9
+Su Boyu Yıkık Camii	Edirne	2656011	4166431		3
+Vip Performence Oto Yıkama	Kaş Yolu, Demre	2997783	3623762	21	9
+Yıkık Cami Karabağlar İzmir	Kibar Mh. Eskiizmir Caddesi No:533/A	2710752	3837656	17	9
+Emir Oto Yıkama Ve Yağlama	Demirciler Sk, Söke	2740238	3773884		9
+İkiz Oto Kuaför & Yıkama	Yağhane Sokak 21, Karesi	2788986	3965009		9
+Tok Halı Yıkama Tok	Ebul Feyiz Elçibey Caddesi 8, Çumra	3278498	3756442		9
+Luxwash Oto Yıkama Pendik	Çeşni Sokak 3, Pendik	2926899	4086826		9
+Deniz oto yıkama ve lastik	Dilovası	2958011	4081449	28	3
+Karasu Halı Yıkama TURKUAZ	829. Sk. no: 7, Karasu	3068736	4109796	33	3
+Keleş Otopark & Oto Yıkama	Can Sokak 4, Adapazarı	3040064	4078237	16	9
+Parlak Hali Yıkama Fab.	Süleyman Türk Caddesi 20A, Bafra	3590388	4155948		9
+Cumhuriyet Halı Yıkama Merkezi	mh 1027 no44 Cumhuriyet Mahallesi, Çarşamba	3668168	4120299	33	9
+Deniz Oto Yıkama Ve Oto Lastik	"Cadde Pulus avm,kapalı Otopark", Çeşme	2631272	3832817		9
+TEMSA ERSİN Halı Yıkama Fabrikası	Çan yolu Testicikırı mevki zeda iş merkezi f7 blok, Çanakkale	2648391	4014358	33	9
+Obali Kerim Oto Yikama Ve Galeri	Hastane Caddesi 10B, Alanya	3202241	3654802		9
+Karbeyaz Çamaşır Yıkama ve Ütü Evi	Kemal Erdem Sokağı, Narlıdere	2701015	3839640		9
+Bizim Halı Yıkama Fabrikası Milas	Kırcağız mah. Merkez Camii yanı, Milas	2779767	3734537	33	9
+Ersin oto yağlama ve yıkama servisi	2. Sokak 37, Sultanhisar	2821011	3788718	33	9
+Dayanc Oto Yıkama Oto Kuafor	5733. Sokak 88, Karabağlar	2713664	3838487		9
+Retro Self Servis ve Oto Yıkama	374 Sokak, Akhisar	2783465	3892961		9
+Joker Oto Yıkama & Uygulama Merkezi	6. Sokak 14, Altıeylül	2791535	3966391		9
+Q Park Self Servis Yıkama	Atatürk Bulvarı 68, Kütahya	2999145	3942640	4	9
+Elit Pak Hali Yikama Fabrikasi	Turgut Paşa Cd. No:66, Pendik	2922355	4089534	33	9
+GKS Oto Yıkama Elektrik Lastik	Adatepe Cd. No:21, Maltepe	2915141	4093190	28	9
+Zeki Kuru Temizleme ve Halı Yıkama	18 Mart Cd. No:5, Çekmeköy	2919141	4101824		9
+Uğurluoğlu Halı ve Stor Yıkama Fabrikası	İstiklal Cd. NO:79 ABLOK, Karasu	3067849	4109688	33	9
+Alkan Oto Yıkama Kapalı Otopark	Başyapı Plaza, Sedat Kirtetepe Cd. No:30, Adapazarı	3039385	4077454		9
+Yıldırım Halı Ve Koltuk Yıkama Fabrikası	Koçmar Alışveriş Merkezi, 2. Çevre Yolu Caddesi 494/A, Adıyaman	3824335	3776346		9
+Cello Oto Park ve Oto Yıkama	Bucak Cd. No:31, Altınordu	3788007	4098211		9
+Çağrı Car Detailing Oto Yıkama Isparta	3241. Sk. kapı no 30/1, Isparta	3055276	3777479		9
+Autowash Ufuk Oto Kuafor Yikama Merkezi	Sanayi Sitesi 1. Cad, Yeşilhisar	3508799	3836108		9
+Autobahn Oto Yıkama ve Yağ Değişim Merkezi	Kalender Cd. No:33, İnegöl	2952174	4007702		9
+Başkent Lastik, Bakım, Oto Yıkama ve Kuaför	398. Cadde 7, Mamak	3288987	3991790		9
+Moon Auto Rize Oto Yıkama Kuaför	İslampaşa 2 nolu, Barbaros Sk. No:33/A, Rize	4055985	4103151		9
+Dünya Oto Yıkama motor alt üst yıkama	Seyit Onbaşı Cd, Başakşehir	2879313	4107401		9
+Zaman Otomotiv Rent A Car & Oto Yıkama	Çenedağ Cd. no:59/A, Körfez	2979421	4076611		9
+Beni Yıka Oto Yıkama ve Boya Koruma Sistemleri Edirne	İstasyon Caddesi 30, Edirne	2658716	4165517	33	9
+Clean Master PPF Kaplama Merkezi - Oto Yıkama - Detailing	Gazze Caddesi 14, Keçiören	3282549	3997254		9
+Karizma oto dizayn oto yıkama ve oto alım satim	Cumhuriyet Caddesi 1, Elbistan	3719086	3819590	33	9
+Fuar Oto Yıkama	Atatürk Bulvarı 15, Aksu	3081541	3693914		8
+Uzman Oto Yıkama	654. Sk. sanayi sitesi, Döşemealtı	3059971	3705965		8
+Hasırcılar Oto Yıkama	Mezarlık Cad, Serik	3110961	3691687		8
+Efa Oto Yikama	1516. Sk. No:11, Yenişehir	3458340	3677784		3
+Han Oto Yıkama	8. Sk. No:10, Bornova	2722099	3846644		3
+Selvi Oto Yıkama	Bitez Mahallesi. Atatürk Bulvarı. No: 132, Bodrum	2741212	3703965		8
+Güneş Oto Yıkama	Melis Sokak 7, Ataşehir	2909555	4099866	16	8
+Süsler Halı Yıkama	Yeşilbağlar Mah 289/41, 41. Sk No : 9 No : 9 289, Buca	2715577	3837072		8
+Işık Oto Yıkama	361/2. Sk, Buca	2716265	3839702		3
+Rüzgar Oto Yıkama	BÜYÜK ÇİĞLİ KİPA YANI / ATAŞEHİR MAH. 8282 SK. NO.20 Balcılar Sitesi	2705411	3848144		8
+Yaren Hali Yikama	889. Sk. No:43/A, Bornova	2719687	3847539	33	3
+Aloğlu Halı Yıkama	Kocayol Caddesi 24, Milas	2777935	3731557	33	8
+Egemen Oto Yıkama	İşçiler Cd, Nallıhan	3167090	4009689		8
+Balıkesir Oto Yıkama	6. Sk. No:2, Karesi	2791537	3966356		3
+Yıldırım Oto Yıkama	Adnan Menderes Cd. No:33 D:2B, Erdek	2779869	4039920		8
+Tekirdağ Halı Yıkama	Türkan Saylan Sokak No:13A/B, Süleymanpaşa	2749533	4096646	33	8
+Bulvar224 Otopark Yikama	İpekçiler Sk, Nilüfer	2897860	4021948	16	8
+Cabbar Oto Yikama	Şaraphane Cd. No:124, Süleymanpaşa	2750184	4097352		8
+Beykent OTO Yikama	Beykent, Büyükçekmece	2862600	4101646	33	8
+Yazgül HALI Yıkama	Pınarca Sokak 7A, Kapaklı	2799888	4128806		8
+Yazgül HALI Yıkama	Pınarca Sokak 7A, Kapaklı	2800702	4133897		8
+Deniz Halı Yıkama	Merkez Mahallesi Akguvercin Sokak No:1 D:1, Arnavutköy	2874608	4117905	33	8
+Celik Otopark ve Yikama	İskenderpaşa Horhor Caddesi, Yeniyol Sok. No:10, Fatih	2895034	4101299	16	8
+Taşmış Halı Yıkama	Ar Sk. no 3-5 No: 3 Kapı No: 4, Bayrampaşa	2890583	4103029	33	8
+Pürüzsüz Halı Yıkama	Kafkas Sokak 10, Bayrampaşa	2888781	4107043	33	8
+Görkem Oto Yikama	Selanik Bul, Eyüpsultan	2890673	4116803	33	8
+Alfa Halı Yıkama	Duygu Sk. 24A, Kağıthane	2899905	4109509	33	8
+Çağbey halı yıkama	7700. Sokak 34, Kepez	3072582	3699477	33	8
+Sampiyon Oto Yikama	Acılık Cd. No:25, Zonguldak	3179036	4144901	27	8
+Bahçeciler Halı Yıkama	Işıldak Sk. No:49, Karatay	3256816	3786961	33	8
+Sevilay Halı Yıkama	Orman Dağı Sokak 28, Selçuklu	3247446	3791727		8
+CİHan Oto Yikama	Gebze	2949282	4088475		3
+Seç oto yıkama	Camialtı Sk. No:17, Tepebaşı	3052591	3979671		8
+Nisa Halı Yıkama	Pınarbaşı.mah 131682.sok no:20, Karapınar	3354763	3770462	33	8
+Haskoyuncu oto yıkama	Eskil Yolu	3340567	3839997		8
+Star Oto Yikama	Esat Cd. 149/a, Çankaya	3286983	3990464		8
+Asya oto yıkama	Dr. Hayri Savdert Sk. no:33, Karamürsel	2961251	4069259		8
+Sefa Halı Yıkama	Site Sk. No:21/A, Körfez	2975219	4077132	33	8
+Iznik Hali Yikama	Gür Sk. No:56, İznik	2972441	4043945	33	8
+Kozyatağı Otopark & Yıkama	Batman Sokak 14, Kadıköy	2908457	4098747		8
+Yiğit Halı Yıkama	Gökkaya Çıkmazı Sokak 1, Beykoz	2909569	4115603	33	8
+Şeyma Halı Yıkama	Eski Ereğli Yolu caddesi no 49/B, Kozlu	3174999	4143138	33	8
+MRS halı yıkamacılık	Aydınlı Sokak 2, Kırıkhan	3652094	3657502	33	8
+Patron Oto Yıkama	Güney Mah, Kilimli	3183653	4148552		8
+Paşa Oto Yıkama	Ahmet Muhip Diranas Cd No:6/A, Sinop	3513353	4202169		8
+Ordu Valiliği Yikob	Altınordu	3787478	4098484		3
+Keskin Oto Yağlama Yıkama	Fatih Sk. No:3, Aksu	3081559	3694403		8
+Mersin Stor Perde Yıkama	1605. Sk, Yenişehir	3460736	3678904		3
+KoÇOĞLu Hali Yikama FabrİKasi	3000. Sk. no: 99, Serik	3110789	3693077	33	3
+Ayaydın Halı Yıkama Fabrikası	Değirmendere Mahallesi Adasan Sanayii Sitesi 23.Sokak D Blok No:6, D:8, Kuşadası	2726367	3784152	33	8
+Karizma Oto Yikama and Aksesuar	Atatürk Cd, Tarsus	3487525	3692428		8
+Çandarlı Oto ve Halı Yıkama	Ferhat Uysal Cd, Dikili	2693946	3894127		8
+Uygun Halı ve Koltuk Yıkama	İstiklal Mahallesi Şehit Mustafa Kaya Caddesi 102 1, Çanakkale	2706244	4003271	33	8
+Pınarbaşı Yıkık Minare Camii	Çanakkale Cd. No:2, Bornova	2726664	3842873	8	8
+Ceylan Halı Yıkama Fabrikası	No:97B/1, 19 Mayıs Blv, Milas	2775375	3733783	33	8
+Hk oto Yıkama & Aksesuar	511. Sokak 8, Nazilli	2831511	3790452		8
+Cadde Oto Yıkama Aksesuar	117. Sk. No:7, Turgutlu	2771854	3849349		3
+Kızıl elma oto yıkama	Altıeylül	2789407	3952462		3
+YİĞİT Oto Yikama BaĞCilar	03 Güney Yanyolu No:25, 34204, Esenler	2885316	4105480		8
+Kucuk Ev Hali Yikama	Bağcılar Cd. No:45	2885673	4103006	33	8
+Galaksi Oto Kuafor Yikama	Bağcılar	2885773	4102737		3
+Ahmet Ziya Oto Yıkama	Gazhane Sokak 57, Kırklareli	2721880	4172813		8
+Yikamaji Autocar Care And Wash	Akgün Silivri Cad	2825320	4107361		8
+KSL Premium Oto Yıkama	Dükkan No:5 City, Kurtuluş Cd. No:26/1 D:34 Sitesi, Beylikdüzü	2862452	4098783		8
+Bosphorus Oto Park ve Yikama	Çengelköy Bostan Sk. No:10, Üsküdar	2905587	4104943		8
+Subaşı Otopark ve Oto Yıkama	Dörtçeşme Mevkii, 352. Sk. No:5, Merkezefendi	2908313	3778705	16	8
+Parlar Halı & Koltuk Yıkama	Yakaören Köyü, Isparta	3049299	3777731		8
+uşak melis oto yıkama	Fatih Cd. 39/A, Uşak	2941002	3867483		8
+Gıcır oto yıkama polatlı	Cumhuriyet mahallesi atatürk caddesi, Santral Sk. No:17, Polatlı	3214497	3958720		8
+Furkan Oto Yıkama POLATLI	Gümüşlü Cd. No:4, Polatlı	3214715	3958876		8
+Etimesgut Erkoc Hali Yikama	Keskin Cd. No:10 A, Etimesgut	3265517	3993537	33	8
+Ömercan Oto Lastik Yıkama	768. Sk. No:2, Çankaya	3284744	3987508	28	3
+Eagle24 Oto Yıkama ve Kuaför	Ataşehir	2911011	4098666		3
+Petek Halı Yıkama Fabrikası	Akar Sk. NO: 3 /1, Beykoz	2914412	4107802	33	8
+Meydan Oto Yikama Ve Galeri	Başiskele	2996085	4074151		3
+Bir Kardeşler Halı Yıkama	Arifbey Mahallesi Kudüs Caddesi, Taş Sokak No:12, Arifiye	3035546	4072609	33	8
+Aklar Oto Yıkama & Kuaför	Gün Sazak Cd. No:119 D:A, Keçiören	3285542	3999426		8
+Royal Halı Yıkama Fabrikası	Kellegöz cami yanı çorum	3495697	4054776		8
+İlktem Halı Yıkama Fabrikası	No:44	3000623	4083115		3
+Arıtem Halı Yıkama Fabrikası	Barış Caddesi 41, İzmit	2987335	4076497	33	8
+Özorman Oto Yıkama&Aksesuar	Barak Caddesi 4A, Oğuzeli	3739797	3705442	33	8
+Akpınar Oto Ve Halı Yıkama	Elmalı Sokak 19A, Bartın	3232761	4162492		8
+Brothers Wash & More Oto Yıkama	TUNALI PETROL BP, Akdeniz Blv. No:278, Konyaaltı	3060933	3684740		8
+Elit Garage Detailing Oto Yıkama	Burhanettin Onat Cd. Yılmaz sitesi D:101/A, Muratpaşa	3071774	3687652		8
+Balıkesir Sudem Halı Yıkama Fabrikası	27-186. Sokak No:6, Karesi	2788874	3967255	33	8
+DENİZ Halı ve Oto Yıkama Fabrikasi	Belediye Karşısı, Altıntaş	3010778	3906002		8
+Bozüyük Halı Yıkama Temizlik Sistemleri	Atatürk Caddesi 176, Bozüyük	3002993	3990799		8
+Fy King Auto Yikama & DetaİLİNg	Z, 81013. Sk. Elif Apt, Çukurova	3531481	3703496		8
+OTO Hamam Yıkama & Otopark & GareGe	Aktekke mahallesi serenler sokak no:1, Kastamonu	3378345	4138271		8
+Ilgın Çamaşır Yıkama ve Ütü Evi	Çeçenistan Cd. 26/A, Tokat	3654873	4032405		8
+Dilara Halı ve Koltuk Yıkama Fabrikası	2725. Sk, Adıyaman	3824619	3776001	33	3
+Yeni Dünya Kuru Temizleme Halı Yıkama	Onat Cd. 5 B, Buca	2715233	3839225		8
+Soma Kisrakdere Hermaksan Lavar Yikama Tesisi	Soma	2757946	3909398		3
+Clean Home Halı Yıkama ve Temizlik Hizmetleri	Tekerek Mahallesi 94020.Sokak No:1/B (Köşempark Yanı, Onikişubat	3686109	3758517	33	8

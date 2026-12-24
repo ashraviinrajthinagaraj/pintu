@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_26_39 2_25_40 2_29_38 2_30_40 2_27_40 2_39_38 2_34_41 2_27_41 2_27_39 2_27_38 2_28_41 2_32_37 2_42_37 2_26_41 2_28_38 2_36_40 2_41_37 2_37_38 2_28_39 2_29_40 2_38_40 2_35_42 2_29_41 2_28_36 2_27_36 2_29_36 2_30_36 2_32_41 2_29_37 2_30_37 2_31_36 2_32_36 2_27_37 2_42_40 2_36_37 2_37_37 2_33_36 2_35_40 2_34_36 2_40_37 2_32_39 2_28_37 2_35_36 2_36_36 2_31_41 2_40_40 2_44_39 2_33_40 2_37_40 2_41_41 2_35_41 2_33_41 2_28_40 2_38_38 2_29_39 2_31_40 2_30_41 2_40_41 2_34_40 2_39_41 2_36_39 2_31_37 2_33_38 2_34_38 2_36_41 2_30_39 2_33_37 2_30_38 2_31_38 2_31_39 2_32_38 2_34_37 2_35_37 2_35_38 2_33_39 2_34_39 2_35_39 2_32_40 2_36_35 2_37_36 2_36_38 2_37_41 2_40_38 2_37_39 2_38_36 2_38_37 2_38_39 2_39_36 2_39_37 2_40_36 2_39_39 2_40_39 2_33_42 2_41_39 2_41_38 2_39_40 2_38_41 2_41_40 2_42_38 2_42_39 2_43_39 2_43_40 2_44_37 2_43_38 2_43_37 2_42_41 2_43_41
+Alacati Belediyesi	Atatürk Blv. No:17, Çeşme	2637499	3828809		9
+Ipsala Belediyesi	Özdemir Sk. Pk:22400, İpsala	2638428	4092150		9
+Kumluca Belediyesi	Ulus	3246671	4144888		4
+Kemer Belediyesi	Yalı Caddesi 1, Kemer	3056829	3659931		9
+Kepez Belediyesi	Yeşilırmak Caddesi 4, Kepez	3071620	3691525		9
+Bozyazi Belediyesi	Atatürk Cd No :16, Bozyazı	3297548	3610463		9
+Mezitli Belediyesi	Sanayi Cd. No:24, Mezitli	3453967	3676077		9
+Torbalı Belediyesi	3564. Sk. No:25, Torbalı	2735695	3815376		4
+Gömeç belediyesi	Gömeç	2683842	3938688		4
+T.C.Şarköy Belediyesi	İsmail Hakkı Özgen Caddesi 59, Şarköy	2711390	4061469		9
+Menemen Belediyesi	Şht. Kemal Cd. No:1, Menemen	2706416	3860861		9
+Turgutlu Belediyesi	Akçay Yolu Üzeri, 7. Eylül Yolu Sk. No:25, Turgutlu	2770602	3849799		9
+Yenipazar Belediyesi	Cumhuriyet Meydanı No:25/A, Yenipazar	3051940	4017673		9
+Nazilli Belediyesi	Hürriyet Cd. No:180, Nazilli	2832467	3791666		9
+Yatagan Belediyesi	Atatürk Cd. Pk:48500, Yatağan	2813930	3734336		9
+Akhisar Belediyesi	15. Cadde 51, Akhisar	2783746	3891804		9
+İvrindi Belediyesi	Hükümet Cd. No:68, İvrindi	2748466	3958189		9
+Köprübaşi Beledi̇yesi̇	Banka Sk. NO:9, Köprübaşı	2840335	3874792		9
+PamukCu Belediyesi	Atatürk Meydanı No:1, Altıeylül	2789256	3952579		9
+Armutlu Belediyesi	Meydan, Armutlu	2882740	4051925		9
+Mustafakemalpaşa Belediyesi	Garaj Sk. 22-26, Mustafakemalpaşa	2840895	4003819		9
+Kavaklıdere Belediyesi	Karahan Cd. No:8, Kavaklıdere	2836335	3744706		9
+Marmaraereğlisi Belediyesi	Perinthos Caddesi No:1, Marmaraereğlisi	2795340	4097639		9
+Esenyurt Belediyesi	Doğan Araslı Blv. No:79, Esenyurt	2868658	4102023		9
+Büyükçekmece Belediyesi	Şehremini Sokak 1p, Büyükçekmece	2858496	4102092		9
+Beylikdüzü Belediyesi	Enver Adakan Caddesi 2, Beylikdüzü	2865015	4101136		9
+Küçükçekmece Belediyesi	Turgut Özal Bulvarı 10, Küçükçekmece	2878593	4103542		9
+Bağcılar Belediyesi	Mahmutbey Cd. No: 97, Bağcılar	2883317	4103294		9
+Hayrabolu Belediyesi	Uzunköprü Caddesi 3, Hayrabolu	2710638	4121389		9
+Esenler Belediyesi	Mehmet Akif İnan Caddesi 6, Esenler	2886765	4105401		9
+Alpullu Belediyesi	No:12, Kenan Evren Cd, Babaeski	2714240	4136861		9
+Saray Belediyesi	Atatürk Alanı No: 32, Saray	2791959	4144224		9
+Silivri Belediyesi	Ali Çetinkaya Cad. No:87, Silivri	2825601	4107204		9
+Güngören Belediyesi	Günpark, Marmara Caddesi 38, Güngören	2887426	4101072		9
+Zeytinburnu Belediyesi	Belediye Caddesi 5, Zeytinburnu	2890985	4099637		9
+Eyüpsultan Belediyesi	Eyüp Sultan Blv No:72, Eyüpsultan	2892920	4104299		9
+Çavdır Belediyesi	Menekşe Cd. Çavdır Belediyesi No:1 D:2	2969014	3715616		9
+Beşiktaş Belediyesi	Başlık Sokak 1, Beşiktaş	2901946	4107480		9
+Beyşehir Belediyesi	40811. Sokak 9, Beyşehir	3172751	3767915		9
+Meram Belediyesi	Azerbaycan Caddesi 13, Meram	3247219	3785571		9
+Keciborlu Belediyesi	Atatürk Cad. No:26, Keçiborlu	3030283	3794403		9
+Atabey Belediyesi	Köprülü Sk. NO:4, Atabey	3063873	3795071		9
+Karatay Belediyesi	Mengüc Cd. No:8, Karatay	3250312	3786773		9
+Sivaslı Belediyesi	Gazi Blv. No:147, Sivaslı	2967866	3849936		9
+Inonu Belediyesi	Atatürk Cd. Pk:26670, İnönü	3014816	3981658		9
+Sivrihisar Belediyesi	Süleyman Demirel Cd, Sivrihisar	3153837	3944802		9
+Ilgın Belediyesi	Muhsin Yazıcıoğlu Caddesi 71, Ilgın	3191267	3827936		9
+eşmekaya belediyesi	Yeni Mah. Cumhuriyet Cad. No:89, D:1, Eskil	3344433	3826062		9
+Ciftlik Belediyesi	Belediye Sk. Pk:51800, Çiftlik	3448433	3817554		9
+Kaymaklı Belediyesi	Nevşehir Niğde Yolu No:20	3475023	3845845		9
+Nevşehir Belediyesi	Belediye Cd. No:70, Nevşehir	3471472	3862300		9
+Altındağ Belediyesi	657. Cadde 14, Altındağ	3285540	3995513		9
+Gursu Belediyesi	Beşevler Caddesi 5, Gürsu	2919150	4021766		9
+Yıldırım Belediyesi	Ahmet Taner Kışlalı Meydanı 2B, Yıldırım	2908581	4018974		9
+Gemlik Belediyesi	Kuvayi Milliye Bl. no : 138, Gemlik	2916613	4043051		9
+Yalova Belediyesi	Cumhuriyet Caddesi 3, Yalova	2927475	4065753		9
+Tuzla Belediyesi	Hatboyu Caddesi 41, Tuzla	2930050	4084354		9
+Darıca Belediyesi	İstasyon Caddesi 176, Darıca	2938728	4076012		9
+Çayırova Belediyesi	Mehmet Akif Ersoy Caddesi 108, Çayırova	2938025	4083041		9
+Gebze Belediyesi	Bahar Caddesi 1, Gebze	2944026	4080600		9
+Ataşehir Belediyesi	Şebboy Sokak 4A, Ataşehir	2910080	4099712		9
+Beykoz Belediyesi	Kelle İbrahim Caddesi 43, Beykoz	2909730	4112672		9
+Ümraniye Belediyesi	Fatih Sultan Mehmet Caddesi 63, Ümraniye	2909919	4102958		9
+Çekmeköy Belediyesi	Piri Reis Caddesi 5, Çekmeköy	2916863	4103282		9
+Sancaktepe Belediyesi	Enderun Caddesi 2, Sancaktepe	2922891	4099410		9
+Pazaryeri Belediyesi	Pazaryeri	2990231	3999568		4
+Söğüt Belediyesi	Eskişehir 2. Küme Evler 4, Söğüt	3018587	4001342		9
+Arifiye Belediyesi	Arifiye	3036160	4071238		4
+Alapli Belediyesi	İskele Cd. No:27, Alaplı	3138542	4118152		9
+Vezirköprü Belediyesi	Köprülüler Cd. No:38, Vezirköprü	3545879	4114186		9
+Kozlu Belediyesi	Şehit Polis Ramazan Tavşancı Caddesi 20, Kozlu	3174611	4143414		9
+Kilis Belediyesi	Yavuz Sultan Selim Caddesi 7, Kilis	3711436	3671603		9
+Ladik Belediyesi	Mehmet Akif Ersoy Cd. Pk:55760, Ladik	3589422	4090820		9
+Pazar Belediyesi	Eski Rize Hopa Yolu No:32, Pazar	4089019	4117966		9
+Afşin belediyesi	afşin	3691257	3824271		4
+Sivas Belediyesi	Atatürk Blv. No:3, Sivas	3701609	3975085		9
+Korgan Belediyesi	Tepe Mahalle, Hükümet Sokak No/08, Korgan	3734359	4082960		9
+Kastamonu Belediyesi	Yalçın Caddesi 8, Kastamonu	3378057	4138211		9
+Amasra Belediyesi	Gen. Mithat Ceylan Cd. Belediye, 19a, Amasra	3238578	4174858		9
+Bartın Belediyesi	Elmalık Sokak 1, Bartın	3232987	4162698		9
+Bakacakkadı Belediyesi	Bakacakkadı Beldesi Merkez Mahallesi İnönü Caddesi Gökçebey zonguldak	3209348	4133715		9
+Suruç Belediyesi	Atatürk Bulvarı 2, Suruç	3842444	3697496		9
+Araban Belediyesi	Gaziantep Cd. No: 59, Araban	3768351	3742471		9
+Elazığ Belediyesi	Malatya Cd. No:30, Elazığ	3918108	3866814		9
+Tunceli Belediyesi	Ata Sk. No:29, Tunceli	3954823	3910670		9
+Abana Belediyesi	Hilmi Uran Cd. No:1, Abana	3400816	4197856		9
+Macka Belediyesi	Atatürk Cd. No:39, Maçka	3961330	4081116		9
+Erzincan Belediyesi	Erzincan	3947918	3974851		4
+Gökçedere Belediyesi	Demirözü	3974990	4013150		4
+Cavuslu Belediyesi	Çavuşlu Bld. Trabzon Giresun Yolu Pk:28800 Görele/giresun	3906632	4104032		9
+Vakfıkebir Belediyesi	Gülbahar Hatun Cad. Belediye Binası, Vakfıkebir	3927589	4104812		9
+Altınordu Belediyesi	321 Nolu Sokak No:1, Altınordu	3788914	4097822		9
+Yomra Belediyesi	Hükümet Cd. No:17, Yomra	3986568	4095472		9
+Kalkandere Belediyesi	Kalkandere	4044239	4092840		4
+Aziziye Belediyesi	Selçuklu Mah. Belediye Önü Sok. No:1, Şehit Eren Bülbül Cd. Lale 2., Aziziye	4118872	3992210		9
+Ardahan Belediyesi	İnönü Cd, Ardahan	4270242	4111307		9
+T.C. Ortaca Belediyesi	Atatürk Blv, Ortaca	2876607	3683888		9
+Antalya Büyükşehir Belediyesi	Adnan Menderes Bulvarı 20, Muratpaşa	3071054	3689554		9
+Göktepe Belediye Başkanlığı	Asar Sk. No:5, Sarıveliler	3262598	3662902		9
+T.C. Karşıyaka Belediyesi	Doç. Dr. Bahriye Üçok Blv. No: 5, Karşıyaka	2711434	3845967		9
+T.C. İncirliova Belediyesi	Prof. Dr. Türkan Saylan Caddesi 37, İncirliova	2772449	3785266		9
+T.C. Tire Belediyesi	29 Ekim Caddesi 19, Tire	2773173	3808678		9
+T.C. Ergene Belediyesi	Ergene	2771044	4123804		4
+T.C. Bozüyük Belediyesi	Ürgen Paşa Caddesi 1, Bozüyük	3003344	3990660		9
+Eskişehir Büyükşehir Belediyesi	İki Eylül Cd. No: 53, Odunpazarı	3051877	3977145		9
+Kayseri Büyükşehir Belediyesi	Mustafa Kemal Paşa Bulvarı 43, Kocasinan	3549646	3872503		9
+Bursa Büyükşehir Belediyesi	Ankara Yolu Caddesi 1, Osmangazi	2907656	4019295		9
+T.C. Adalar Belediyesi	Altınordu Sokak 21, Adalar	2912969	4087461		9
+Karamürsel Belediye Sinemasi	Cumhuriyet Cad, Kent Meydanı, Karamürsel	2961461	4069331	25	9
+İznik Belediye Başkanlığı	Hekim Sokak 1/2, İznik	2971805	4042084		9
+T.C. Sultanbeyli Belediyesi	Belediye Cd. No:4, Sultanbeyli	2925915	4097081		9
+Şile Belediye Başkanlığı	Üsküdar Caddesi 1, Şile	2961145	4117817		9
+T.C. Amasya Belediyesi	Mehmet Varinli Caddesi 99, Amasya	3584194	4066256		9
+Akçakiraz Belediye Binası	Akçakiraz, Elazığ	3926480	3861662		9
+Duroğlu Belediye Başkanlığı	Sütlaçoğlu Caddesi No:31-37, Giresun	3847113	4083981		9
+T. C. Umurbey Belediyesi	Göçmenler Sk No:4, Lapseki	2660555	4023546		9
+T. C. Kepez Belediyesi	Sahil Yolu Cd. No:2, Çanakkale	2639276	4009594		9
+Fethiye Belediye Fen Lisesi	Eldirek Mahallesi Çobanlar Sokak No:43/10, Yeşilüzümlü Yolu Üzeri, Fethiye	2916678	3667307	10	9
+Kuşadası Belediyesi Zabıta Müdürlüğü	Adnan Menderes Blv, Kuşadası	2726000	3785798		9
+Gönen Belediyesi Yazı İşleri	Gönen	2765313	4010503		4
+Osmangazi Belediyesi Hocahasan Muhtarligi	Rusçuklu Mustafa Cd, Osmangazi	2905707	4019382		9
+Beyoğlu Belediyesi Evlendirme Dairesi	Bedrettin Mahallesi Okçu musa caddesi no : 2-1 Şişhane, şişhane, Beyoğlu	2897145	4102801		9
+Kağıthane Belediyesi Evlendirme Dairesi	No:1, Sadabad Cd. Sadabad Kültür Mrk, Kağıthane	2897202	4107968		9
+Maltepe Belediyesi Tip Merkezi	Başakçı Sokak 5, Maltepe	2911233	4094518	6	9
+Maltepe Belediyesi Hizmet Binası	Bağdat Cad. No:292, Maltepe	2912807	4093150		9
+Kartal Belediyesi Masal Müzesi	Enis Akaygen Sokak 9, Kartal	2922037	4091658	21	9
+Düzce Belediyesi Kültür Merkezi	Fevzi, Düzce	3119297	4082523	21	9
+Fatsa Belediyesi Kültür Sarayı	Sahil Cad, Fatsa	3749331	4103548	21	9
+Giresun Belediyesi Şehir Tiyatrosu	Hacıhüseyin mah, Giresun	3839410	4091718		9
+Antalya Büyükşehir Belediyesi Şehir Tiyatroları	Cebesoy Cd. No:13, Muratpaşa	3071218	3688804		9
+Yenişehir Belediyesi Atatürk Kültür Merkezi	Ali Kaya Mutlu Cad No:11, Yenişehir	3458734	3680421		9
+Bornova Belediyesi Veteriner İşleri Müdürlüğü	7405. Sk. No:40/2, Bornova	2725364	3843338	33	4
+Menteşe Belediyesi Park Ve Bahçeler Müdürlüğü	Uğur Mumcu Bulvarı, Menteşe	2836779	3720047		9
+Nilufer Belediyesi Baris Anadolu Lisesi	Gümüşdere Sk. No:1, Nilüfer	2897195	4021343	10	9
+Ziraat Bankası Belediye/Adana Şubesi	Çınarlı Mahallesi Atatürk Caddesi No: 17 01323 Seyhan Adana	3532520	3699238	12	9
+Yenimahalle Belediyesi Halk Egitim Merkezi	411.sokak, Yenimahalle	3279404	3995826		9
+Ardeşen Belediyesi Aile Çay Bahçesi	Deniz Mah. Karadeniz Sahil Yolu üzeri, Ardeşen	4097602	4119319	2	9
+Nazilli Belediyesi Menderes Et ve Balık Restoranı	Bozdoğan Yolu Menderes Köprüsü, Nazilli	2832723	3787656	1	9
+Buyuksehir Belediyesi Vali Enver Salihoglu Ortaokulu	Süleymanpaşa	2755302	4099147	10	4
+İstanbul Büyükşehir Belediyesi Bahçelievler Yüzme Havuzu	Mehtap Sk. No:17, Bahçelievler	2888056	4100200	24	9
+Körfez Belediyesi Yüzme Havuzu ve Spor Kompleksi	Yunus Emre Cd. No:18, Körfez	2976816	4077499	24	9
+Kadıköy Belediyesi Dr. Rana Beşe Sağlık Polikliniği	Eğitim Mahallesi Fahrettin Kerim Gökay Caddesi, Patika Yol Sk. No:16, Kadıköy	2904822	4098800		9
+Reyhanlı Belediyesi Basın Yayın ve Halkla İlişkiler Müdürlüğü	Reyhanlı/Hatay	3656712	3626384		9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Istanbul Buyuksehir Belediyesi Sehir Tiyatrolari Uskudar Kerem Yilmazer Sahnesi	Dr. Fahri Atabey Cd. No:79, Üsküdar	2902365	4101698		9
+Eskişehir Büyükşehir Belediyesi Bilim Deney Merkezi ve Sabancı Uzay Evi	Ulusal Egemenlik Blv. No:209, Tepebaşı	3047357	3976541	21	9
+Karaburun Belediyesi	Merkez Mah. Başkomutan, Atatürk Cd. No:4, Karaburun	2650973	3863600		9
+Foça Belediyesi	191. Sokak 3, Foça	2675518	3866882		9
+Urla Belediyesi	Bülent Baratalı Blv. No:1, Urla	2676703	3832324		9
+Çanakkale Belediyesi	Demircioğlu Caddesi 132, Çanakkale	2641387	4014520		9
+Altınoluk Belediyesi	Mimar Sinan Caddesi 1, Edremit	2674408	3956939		9
+Ayvalik Belediyesi	Fevzipaşa-vehbibey Mahallesi Sahilboyu Cad, Cami Cd. 1. Sk. No:1, Ayvalık	2669206	3931766		9
+Geyikli Belediyesi	Kula Cd, Ezine	2620577	3980405		9
+Belediye Parkı	Gördes	2828810	3893511	20	4
+Belediye Parkı	Alpullu Cd. No:7, Hayrabolu	2710654	4121392	20	9
+Keşan Belediyesi	İlyas Bey Caddesi 13, Keşan	2663478	4085455		9
+Uzunköprü Belediyesi	Uzunköprü	2668738	4126691		4
+Datça Belediyesi	Belediye Başkanlığı Binası, Datça	2768184	3673244		9
+Kaş Belediyesi	Atatürk Bulvarı 18, Kaş	2963949	3620017		9
+Hasyurt Belediyesi	Finike	3021441	3633776		4
+Muratpaşa Belediyesi	Tekelioğlu Caddesi 63, Muratpaşa	3075959	3685205		9
+Alanya Belediyesi	İzzet Azakoğlu Caddesi 58, Alanya	3200276	3654265		9
+Yenişehir Belediyesi	36. Cadde No:3, Yenişehir	3459344	3680034		9
+Yenişehir Belediyesi	Yenişehir	4023169	3791834		4
+Toroslar Belediyesi	Kuvayi Milliye Caddesi 251, Toroslar	3461437	3681680		9
+Karataş Belediyesi	Atatürk Caddesi 62, Karataş	3538359	3657210		9
+Gaziemir Belediyesi	Önder Cd. No:41, Gaziemir	2712984	3832297		9
+Narlıdere Belediyesi	Mithatpaşa Cd. No:447, Narlıdere	2699684	3839576		9
+BALÇOVA BELEDİYESİ	BALÇOVA BELEDİYE ÖNÜ, İZMİR	2705850	3838560	13	9
+Güzelbahçe Belediyesi	Kazım Dirik Caddesi 46, Güzelbahçe	2688800	3835986		9
+Davutlar Belediyesi	TÜRKŞANLI MAH, Adnan Menderes Blv No:24, Kuşadası	2729208	3773367		9
+Gümüşlük Belediyesi	Bodrum	2725162	3705309		4
+Söke Belediyesi	Kocacami Sk. No:9, Söke	2740436	3775164		9
+Göltürkbükü Belediyesi	Hürriyet Cd, Bodrum	2738458	3712028		9
+Yumurtalik Belediyesi	Dumlupınar Sk. no:1, Yumurtalık	3579296	3677701		9
+Çiğli Belediyesi	8001/1. Sokak, Çiğli	2706485	3849158		9
+Selçuk Belediyesi	Atatürk Caddesi 111, Selçuk	2736980	3795015		9
+Altinova Belediyesi	Hükümet Caddesi 9, Ayvalık	2678089	3922117		9
+Altınova Belediyesi	Atatürk Blv. 24/A, Altınova	2950999	4069744		9
+Evreşe Belediyesi	Gelibolu	2688233	4066565		4
+Çan Belediyesi	Atatürk Caddesi 35, Çan	2705165	4002967		9
+Bergama Belediyesi	Eski Belediye Caddesi 1, Bergama	2717830	3911895		9
+Yenice Belediyesi	Biga Caddesi 1, Yenice	2725994	3992933		9
+Biga Belediyesi	Kıbrıs Şehitleri Caddesi 10, Biga	2724687	4022563		9
+Bodrum Belediye AS	Çarşı Çarşı Sokak Gıda Çarşısı, Bodrum	2743191	3703569		9
+Milas Belediyesi	No: 42, Milas	2778133	3731609		4
+Kemalpaşa Belediyesi	İnönü Caddesi 111, Kemalpaşa	2743375	3842346		9
+Kemalpaşa Belediyesi	Kemalpaşa Belediyesi	4154642	4151712		9
+Bayındır Belediyesi	Atatürk Cd. No:32, Bayındır	2764745	3822076		9
+Sultanhisar Belediyesi	Cumhuriyet Meydanı, Sultanhisar	2815465	3789001		9
+BozdoGan Belediyesi	Yazıkent Cd. No:86, Bozdoğan	2831682	3767264		9
+Ula Belediyesi	Demirtaş Cumhuriyet Caddesi No:4, Atatürk Cd. 12/c, Ula	2841769	3710216		9
+ÖDemİŞ BeledİYesİ	Atatürk Caddesi 14, Ödemiş	2797624	3822789		9
+Balya Belediyesi	Enverpaşa Mh. Kurtuluş Cad. No:1, Pk:10840 Balya/balıkesir	2757887	3974959		9
+Salihli Belediyesi	535. Sk. No:2, Salihli	2813752	3848844		4
+Kuşu Belediyesi	Kuşu Köyü İç Yolu Pk:43520, Simav	2902982	3896317		9
+Yeleğen Belediyesi	Cumhuriyet Cd No:54, Eşme	2891492	3832423		9
+Buharkent Belediyesi	Atatürk Cd. No:73, Buharkent	2874326	3796502		9
+Karesi Belediyesi	Yeşilyol Sokak 5, Karesi	2788666	3964696		9
+SaraykOy Belediyesi	Park Sk. No:1, Sarayköy	2892340	3792431		9
+Bigadiç Belediyesi	Belediye Cd. No:1, Bigadiç	2813394	3939460		9
+Bandırma Belediyesi	Atatürk Cd. No:88, Bandırma	2797504	4034891		9
+Altıeylül Belediyesi	Cengiz Topel Caddesi 11, Altıeylül	2788654	3964680		9
+Manyas Belediyesi	Hükümet Cd. No:26, Manyas	2796863	4004609		9
+Susurluk Belediyesi	İstasyon Cd. No:5, Susurluk	2815682	3991525		9
+Kale Belediyesi	Atatürk Cd. No:19 D:15, Kale	2884465	3744169		9
+Orhaneli Belediyesi	Zafer Cd. Hükümet Konağı, Orhaneli	2898716	3990326		9
+Başakşehir Belediyesi	Şehit Polis Gaffar Okkan Caddesi 5, Başakşehir	2868453	4106242		9
+Başakşehir Belediyesi	Temmuz Sokak 15, Başakşehir	2877139	4112127		9
+Lüleburgaz Belediyesi	Hal Sokak 1, Lüleburgaz	2735371	4140781		9
+Vize Belediyesi	Vize Belediye Başkanlığı	2776721	4157328		9
+Büyükkarıştıran belediyesi	İnönü cad No:15/1, Lüleburgaz	2754463	4129871		9
+Kaynarca Belediyesi	Çarşı Cad No:60, Pınarhisar	2747265	4166011		9
+Kaynarca Belediyesi	"Kaynarca, D020"	3030466	4103314		9
+Demirköy Belediyesi	"İğneada Cad No: 19, Hamdi Bey Mah, Demirköy, Kırklareli"	2776610	4182499		9
+Çatalca Belediyesi	Vezir Ferhatpaşa Caddesi 50, Çatalca	2845741	4114219		9
+Arnavutköy Belediyesi	Kazım Karabekir Caddesi 88, Arnavutköy	2872007	4118579		9
+Kadıköy Belediyesi	Atatürk Caddesi 37, Yalova	2922897	4061877		9
+Şişli Belediyesi	Darülaceze Cd. No:8, Şişli	2898335	4106431		9
+Sarıyer Belediyesi	Günyüzü Caddesi 2, Sarıyer	2902696	4111193		9
+Çeltikçi Belediyesi	Atatürk Cd, Çeltikçi	3048173	3753405		9
+Sütçüler Belediyesi	Cumhuriyet Caddesi 7, Sütçüler	3122925	3746497		9
+Merkezefendi Belediyesi	1581. Sokak 4, Merkezefendi	2908444	3777853		9
+Honaz Belediyesi	Çarşı Meydanı 2, Honaz	2927017	3775216		9
+Pamukkale Belediyesi	Incilipinar, Fevzi Çakmak Bulvarı 254, Pamukkale	2910223	3776334		9
+Çardak Belediyesi	İtfaiye Sk. No:1, Çardak	2967197	3782298		9
+Bozkır Belediyesi	İsmet İnönü Cd. NO:10, Bozkır	3224168	3718700		9
+Hadim Belediyesi	Hadimi Cd. No:3	3245531	3698610		9
+Eğirdir Belediyesi	Cami Mahallesi, Kuruçeşme Sokak, Eğirdir Belediyesi Hizmet Binası	3085208	3787592		9
+Selçuklu Belediyesi	Şeyh Şamil Mh. Doç. Dr. Halil Ürün Cad, Pk:42070 No: 19, Selçuklu	3250162	3794708		9
+Bekilli Belediyesi	Yeni Mahalle Çarşı Caddesi No:1, Bekilli	2941946	3822977		9
+Uşak Belediyesi	Ramazan Akar Sokak 3, Uşak	2941542	3867622		9
+Yenikent Belediyesi	Kütahya Gediz Yenikent	2928721	3886948		9
+Pazarlar Belediyesi	Simav Cd. No:28, Pazarlar	2912269	3899471		9
+Hisarcık Belediyesi	Cumhuriyet Meydanı 12, Hisarcık	2923150	3924983		9
+Banaz Belediyesi	Milli Egemenlik Cad No:1, Banaz	2975307	3873969		9
+Keles Belediyesi	Atatürk Cd, Keles	2923392	3991296		9
+Cukurca Belediyesi	Belediye Meydanı No:1, Domaniç	2969045	3978187		9
+Kocaöz Belediyesi	Kocaöz Kasabası, Çobanlar	3084490	3872990		9
+Tepebaşı Belediyesi	Şahin Caddesi 84, Tepebaşı	3050118	3978401		9
+Ahmetpaşa Belediyesi	ahmetpaşa kasabası, Afyonkarahisar	3057011	3878387		9
+Çıkrık Belediyesi	Çıkrık Köyü İç Yolu, Afyonkarahisar	3060767	3887314		9
+İscehisar Belediyesi	Dere Sk, İscehisar	3075060	3886050		9
+Cifteler Belediyesi	Hastane Cd. no: 32, Çifteler	3103718	3937730		9
+Cariksaraylar Belediyesi	Çarıksaraylar Beldesi, Şehit Teğmen Kenan Çaylı Cad No:2, Şarkikaraağaç	3141465	3811800		9
+Odunpazarı Belediyesi	Çamkoru Sokak 2, Odunpazarı	3054120	3976677		9
+Haymana Belediyesi	haymana belediye sarayı ankara caddesi	3249847	3943692		9
+Afyonkarahisar Belediyesi	Albay Reşat Çiğiltepe Cd. No:11, Afyonkarahisar	3053999	3875846		9
+Şuhut Belediyesi	Afyon Caddesi 53, Şuhut	3054537	3853344		9
+Kayihan Belediyesi	Fatih Caddesi 2, İhsaniye	3049267	3824318		9
+Çamlıyayla Belediyesi	Cuma Yakası Cd. Pk:33580, Çamlıyayla	3459296	3716645		9
+Pozanti Belediyesi	Atatürk Cd. No:26, Pozantı	3487218	3742226		9
+Karaisalı Belediyesi	Cumhuriyet Cd. No:41, Karaisalı	3505898	3725686		9
+Karapinar Belediyesi	İnönü Cd. No:3, Karapınar	3354896	3771583		9
+Incesu Belediyesi	İstiklal Cd. Belediye İş Hanı, İncesu	3518001	3862374		9
+Niğde Belediyesi	Adliye Caddesi 1, Niğde	3467533	3796911		9
+Azatlı Belediyesi	Asmasız Caddesi 3, Çiftlik	3451701	3816641		9
+Acigöl Belediyesi	Belediye Cd. No:55, Acıgöl	3450584	3854426		9
+Yüreğir Belediyesi	4071. Sokak, Yüreğir	3534392	3699791		9
+Avanos Belediyesi	Vatan Cd. No:2, Avanos	3484640	3871807		9
+Derinkuyu Belediyesi	Atatürk Cd. No: 17, Derinkuyu	3473334	3837534		9
+Değirmenli Belediyesi	Değirmenli Köyü İç Yolu Pk:51320, Niğde	3490068	3804164		9
+Hacilar Belediyesi	Cumhuriyet Meydanı No:2, Hacılar	3545081	3864319		9
+Gölbaşı Belediyesi	Sahil Caddesi 3, Gölbaşı	3280437	3978922		9
+Kaman Belediyesi	Prens Mikasa Cd, Kaman	3372337	3935867		9
+Kocasinan Belediyesi	Tekin Sk. No:10, Kocasinan	3548466	3872540		9
+Ozvatan Belediyesi	65. Sk. Pk:38770, Özvatan	3569899	3910638		4
+Kırıkkale Belediyesi	Belediye Caddesi 4, Kırıkkale	3350640	3984431		9
+Elmadağ Belediyesi	İnönü Cd, Elmadağ	3324067	3991832		9
+Yozgat Belediyesi	Şehzade Sk. No:1, Yozgat	3480767	3982336		9
+Bilecik Belediyesi	Ertuğrul Gazi 1. Sokak 7, Bilecik	2998237	4013742		9
+Akyazı Belediyesi	Pazarköy Caddesi 1, Akyazı	3062458	4068093		9
+Taraklı Belediyesi	Hacı Murat Mah Cumhuriyet Meydanı No:19, Taraklı	3049365	4039709		9
+Ayaş Belediyesi	Camiatik Mh. Cumhuriyet Myd. Pk:06710 Ayaş/Ankara, Türkiye	3233289	4001488		9
+Gölcük Belediyesi	Atatürk Bulvarı 121, Gölcük	2982315	4071692		9
+Kartepe Belediyesi	Fatih Sultan Mehmet Bulvarı 2, İzmit	3002928	4073521		9
+İskilip Belediyesi	İskilip Belediyesi İskilip Belediyesi	3447264	4073311		9
+Kandıra Belediyesi	Cumhuriyet Cd. No:9, Kandıra	3015281	4106923		9
+Karasu Belediyesi	Cumhuriyet Cd. No:11, Karasu	3069026	4109425		9
+SERDİVAN BELEDİYESİ	İSTİKLAL MAH BAĞLAR CAD NO 55, SAKARYA	3036281	4077213	13	9
+İzmit Belediyesi	Abdurrahman Yüksel Caddesi 9, İzmit	2992875	4076454		9
+Adapazarı Belediyesi	Çeşme Meydanı Cd. No:9, Adapazarı	3040537	4077832		9
+Kocaali Belediyesi	Sakarya Caddesi 24, Kocaali	3085222	4105475		9
+Kaynasli Belediyesi	Kültür Cd. No:5, Kaynaşlı	3131552	4077300		9
+YeniCaGa Belediyesi	Hükümet Meydanı No:504, Yeniçağa	3203259	4077145		9
+Gökçesu Belediyesi	Hürriyet Mah, Mengen	3196388	4089472		9
+Boğazkale Belediyesi	Hitit Caddesi 20, Boğazkale	3460930	4002145		9
+Havza Belediyesi	25 Mayıs Mh. Camii Sk. Kevser Parkı No:10 HAVZA/SAMSUN	3566748	4096806	13	9
+Belediye Başkanligi	Bakkaloğlu Cd, Zonguldak	3178937	4145060		9
+İskenderun Belediyesi	Mareşal Fevzi Çakmak Caddesi 11, İskenderun	3616936	3659090		9
+Sızır Belediyesi	Köprübaşı Mahallesi, Sivas Caddesi, No:1 Sızır Kasabası, Gemerek	3595014	3931386		9
+Akdagmadeni Belediyesi	Ziya Gökalp Cd. No:16, Akdağmadeni	3588372	3966033		9
+Zile Belediyesi	Cami Kebir Mah. Belediye Sarayı, Merkez,, Amasya Cd, Zile	3588665	4030239		9
+Tufanbeyli Belediyesi	Saimbeyli Cd No:29, Tufanbeyli	3622062	3826063		9
+Erzin Belediyesi	Demokrasi Caddesi No:3, Erzin	3619838	3695603		9
+Dörtyol Belediyesi	İnönü Caddesi 50, Dörtyol	3622686	3683484		9
+Osmaniye Belediyesi	Musa Şahin Bulvarı 303, Osmaniye	3624831	3707592		9
+Andirin Belediyesi	Kadelli Cad, Andırın	3634901	3757591		9
+Gürçayır Belediyesi	Sivas Kayseri Caddesi No:51, Şarkışla	3634901	3932358		9
+Düziçi belediyesi	Refik Cesur Blv. No:380/2, Düziçi	3646195	3724766		9
+Salipazari Belediyesi	Cumhuriyet Meydanı, Salıpazarı	3682579	4108213		9
+Canik Belediyesi	İlkbahar Sk. No:1, Canik	3636018	4126763		9
+Bahçe Belediyesi	Ağcabey Cami İçi Yolu, Bahçe	3658223	3720425		9
+Onikişubat Belediyesi	Şekerdere Bulvarı 18, Onikişubat	3683892	3760002		9
+Onikişubat Belediyesi	Şekerdere Bulvarı 18, Onikişubat	3692224	3758572		9
+Erbaa Belediyesi	İstiklal Cd. No:85, Erbaa	3656766	4067189		9
+Çaybaşı Belediyesi	Çınar Mahallesi, Çaybaşı	3709829	4101723		9
+Nizip Belediyesi	Niğbolu Sokak 20, Nizip	3780949	3701569		9
+Birecik Belediyesi	Adnan Menderes Bulvarı 31, Birecik	3797876	3702541		9
+Akçadağ Belediyesi	Ören Cd. No:1, Akçadağ	3797069	3834387		9
+Haliliye Belediyesi	Necmettin Cevheri Blv, Haliliye	3879937	3718117		9
+Eyyübiye Belediyesi	686. Sk. No:11, Haliliye	3881509	3715867		4
+Akcakale Belediyesi	Abdullah Gül Bulvarı NO: 65, Akçakale	3894808	3671644		9
+MazidaGi Belediyesi	Yeşil Derik Cd. Pk:47700, Mazıdağı	4048622	3747712		9
+Dicle Belediyesi	Diyarbakır Cd. Pk:21830, Dicle	4007092	3836926		9
+Zara Belediyesi	Emniyet Sk. No:1, Zara	3775893	3989686		9
+Nebişeyh Belediyesi	Nebişeyh Kasabası, Reşadiye	3736350	4045716		9
+GUlyali Belediyesi	Gülistan Mah. Ordu Cad. No: 105, Gülyalı	3806323	4096603		9
+Kayapınar Belediyesi	Belediye Caddesi 3, Kayapınar	4018140	3793137		9
+Cide Belediyesi	Recep Azmi Gürsoy Sk. No:14, Cide	3300318	4189191		9
+Inebolu Belediyesi	Gümrük Sk. No:4, İnebolu	3376030	4197910		9
+Gerze Belediyesi	Belediye Caddesi 4, Gerze	3520033	4180247		9
+Yakakent Belediyesi	Merkez Mahallesi Cumhuriyet Meydanı Hükümet Konağı No:1, Yakakent	3553030	4163354		9
+SaraydUzU Belediyesi	Mebus Hilmi Biçer Cad, Saraydüzü	3484894	4132924		9
+Dereli Belediyesi	Cumhuriyet Cd. No:2, Dereli	3844928	4073924		9
+Yaglıdere Belediyesi	Cumhuriyet Caddesi 72, Yağlıdere	3862452	4086050		9
+Espiye Belediyesi	Mustafa Kemal Caddesi 11, Mesudiye	3870695	4094833		9
+Akçaabat Belediyesi	Atatürk Bulvarı 23, Akçaabat	3956958	4102232		9
+Arpali Belediyesi	Arpalı Bld. Aydıntepe Yolu Pk:69300 Bayburt Merkez/bayburt	4010002	4036124		9
+Arsin Belediyesi	Şehit Atğm. Halil Albayrak Caddesi 52, Arsin	3993764	4095465		9
+Dernekpazarı Belediyesi	Belediye Cad No: 15, Dernekpazarı	4024774	4080193		9
+Hayrat Belediyesi	Dere Cd. No:4, Hayrat	4036781	4088877		9
+Çayeli Belediyesi	15 Temmuz Şehitler Meydanı, Çayeli	4072451	4108940		9
+Giresun Belediyesi	Alpaslan Caddesi 1, Giresun	3838450	4091728		9
+Findikli Belediyesi	Cumhuriyet Cd, Fındıklı	4114206	4127178		9
+Muş Belediyesi	Muş Cd	4148954	3873227		9
+Veyselkarani Belediyesi	Belediye Caddesi 10, Baykan	4171820	3813089		9
+Kurtalan Belediyesi	Fırat Mah. Beykent Cad. Kurtalan	4169999	3792696		9
+Cizre Belediyesi	Nefes Sk. No:2, Cizre	4218885	3731837		9
+Horasan Belediyesi	Yavuz Sultan Selim Cd. No:48/1, Horasan	4216720	4004164		9
+Ahlat Belediyesi	Mazlumlu Yegül Cd. No:48, Ahlat	4249847	3875391		9
+Agrı Belediyesi	Erzurum Bulvarı 124, Ağrı	4303574	3971933		9
+Tuşba Belediyesi	Erciş Yolu No: 35A, Tuşba	4336306	3851896		9
+Arhavi Belediyesi	Şht. Asteğmen Mehmet Altanlar Cad, Arhavi	4130954	4135276		9
+Kars Belediyesi	Karadağ Cad. No:19, Kars	4309438	4060692		9
+Olur Belediyesi	Atatürk Cd. No:80, Olur	4213104	4082935		9
+Ardanuç Belediyesi	Ardanuç	4206594	4112245		4
+Esetce Belediye Parki	Esetçe Beldesi	2644256	4087094	20	9
+Alanya Belediye Tiyatrosu	İsmet Hilmi Balcı Cd. No:4, 07400, Alanya	3198940	3654432		9
+Seferihisar Cocuk Belediyesi	19 Mayıs Cd. 10 B, Seferihisar	2683524	3819679		9
+Kırkağaç Belediye Başkanlığı	46. Sk. No:4/b, Kırkağaç	2767210	3910702		4
+Nazilli Belediye Sineması	Hürriyet Caddesi 180, Nazilli	2832474	3791693	25	9
+T.C. Süleymanpaşa Belediyesi	Süleymanpaşa	2751695	4097725		4
+Küçükçekmece Belediye Anaokulu	İnönü Cad, Küçükçekmece	2879736	4099448	10	9
+T.C. Muratlı Belediyesi	100. Yıl Caddesi 85, Muratlı	2749613	4117156		9
+Üsküp Belediye Başkanlığı	Hükümet Caddesi 1, Kırklareli	2740142	4173678		9
+Silivri Belediye Konutlari	Yeni Mah, Silivri	2825737	4108253	4	9
+Veliköy Belediyesi Ortaokulu	Cumhuriyet Mah, Çerkezköy	2794154	4125778	10	9
+Kapaklı Belediyesi Ortaokulu	Rüzgar Sokak 6, Çayırova	2797687	4133802	10	9
+İstanbul Büyükşehir Belediyesi	15 Temmuz Şehitleri Cd. No:5, Fatih	2895538	4101365		9
+Bayrampaşa Belediye Başkanlığı	Abdi İpekçi Cd. No:2, Bayrampaşa	2891216	4103482		9
+Eyupsultan Esbas Belediyesi	Demirkapı Boya, Eyüp Sultan Bulvarı 36/A, Eyüpsultan	2892431	4103648		9
+Marmara Belediyeler Birliği	Ragıp Gümüş Pala Caddesi 10, Fatih	2896872	4101902		9
+Bayrampaşa Belediye Stadı	50. Yıl Cd no:83, Bayrampaşa	2889555	4105676		9
+Eyüp İlçe Belediyesi	Feshane Caddesi 36, Eyüpsultan	2893619	4104597		9
+Belediye Sitesi Camii	45, Belediye Sitesi Belediye Sitesi Cami, Beşiktaş	2902263	4107485	8	9
+Denizli Büyükşehir Belediyesi	Lise Caddesi 2, Merkezefendi	2908679	3777335		9
+Aslanapa Belediye Başkanlığı	Cumhuriyet Myd. No:4, Aslanapa	2987009	3921421		9
+Şuhut Belediye Mezbahası	Şuhut	3056524	3852632	33	4
+T.C. Polatlı Belediyesi	Fevzi Çakmak Caddesi 70, Polatlı	3213863	3958405		9
+Akören Belediye Başkanliği	Akören kasabasi sinanpaşa afyonkarahisar	3037101	3877555		9
+1. Belediye Carsisi	Tuz Pazarı Cd. No:43, Afyonkarahisar	3053735	3875414	33	9
+TC Ayrancı Belediyesi	Ayrancı	3368869	3736213		4
+TC Bor Belediyesi	Sokubaşı Mahallesi, Belediye Cad. 51700 Bor/Niğde	3455828	3789942		9
+T.C. Şereflikoçhisar Belediyesi	Şereflikoçhisar / Ankara : Ankara Caddesi	3354292	3893930		9
+T.C. Göynük Belediyesi	Yenice Mahallesi Caddesi Şehit Mehmet Diri İş Hanı Kat, D:3, Göynük	3078436	4039841		9
+T.C. Mudurnu Belediyesi	Belediye Caddesi 1, Mudurnu	3121199	4046627		9
+Kocaeli Büyükşehir Belediyesi	Oramiral Salim Dervişoğlu Cd. No:80, İzmit	2993320	4076057		9
+Mengen Belediyesi Konukevi	Zonguldak Caddesi 26/1/1, Mengen	3207096	4093675	4	9
+T.C. Safranbolu Belediyesi	Yeni Mahalle Sadri Artuç Caddesi Belediye İş Merkezi, Safranbolu	3268270	4124962		9
+19 Mayıs Belediyesi	Atatürk Cd. No:189, 19 Mayıs	3607428	4149574		9
+Samsun Büyükşehir Belediyesi	Necip Bey Caddesi 35, İlkadım	3633177	4129754		9
+Kahramanmaraş Büyükşehir Belediyesi	Azerbaycan Blv. No:25, Onikişubat	3692671	3757641		9
+Erbaa Belediye İlkokulu	Kardelen Sk. No:2, Erbaa	3656334	4066353	10	9
+Malatya Büyükşehir Belediyesi	İnönü Caddesi 182, Battalgazi	3829420	3834849		9
+Kale Belediyesi Malatya	Soğukpınar Mah. Mahmut Dursun cad. Malatya Elazığ Yolu 37. Km, Kale	3876863	3841703		9
+Ovacık Belediyesi Kurumsal	Belediye Caddesi 1, Ovacık	3921633	3935757		9
+Diyarbakır Bağlar Belediyesi	Amid Cd. No:12, Bağlar	4018258	3792704		9
+Diyarbakır Büyükşehir Belediyesi	Elazığ Cd, Yenişehir	4023222	3791967		9
+Alucra Belediye Başkanlığı	Hürriyet Cd. No:161, Alucra	3876568	4031957		9
+Erzincan Geçit Belediyesi	Gazi Mahallesi, Atatürk Cad. No:5, 24170, Erzincan	3952503	3975390		9
+Trabzon Büyükşehir Belediyesi	Kahramanmaraş Cd. No:159, Ortahisar	3971621	4100610		9
+Ordu Büyükşehir Belediyesi	Altınordu	3788028	4098569		4
+Edirne Belediyesi Yaşam Merkezi	Hükümet Caddesi 39, Edirne	2655231	4168015		9
+Kepez Belediyesi Evlendirme Dairesi	Halide Edip Cd, Kepez	3067705	3691735		9
+Sarkoy Belediye Dugun Salonu	Istiklal Mah, Şarköy	2711711	4061090		9
+Çarşı Cafe - Bodrum Belediye A.Ş.	Çarşı Sk No:2/11, Bodrum	2743201	3703576	2	9
+Bodrum Belediyesi Kent Muzesi	1017. Sk, Bodrum	2743423	3703362	21	4
+Kirkağaş Belediyesi Katlı Otoparkı	53. Sk, Kırkağaç	2766994	3910461	16	4
+Nazilli Belediyesi Etnografya Muzesi	Fevzi Çakmak Cd. No:15, Nazilli	2832672	3791462	21	9

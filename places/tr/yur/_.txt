@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_55_75 3_57_81 3_58_75 3_52_80 3_54_74 3_56_76 3_61_79 3_54_76 3_58_82 3_61_75 3_69_75 3_72_82 3_64_75 3_55_79 3_74_74 3_65_79 3_56_74 3_57_82 3_78_80 3_80_75 3_54_77 3_63_81 3_73_80 3_70_84 3_69_73 3_67_81 3_63_73 3_56_73 3_58_81 3_73_75 3_61_77 3_56_75 3_53_76 3_65_72 3_53_77 3_53_78 3_55_73 3_57_73 3_61_73 3_57_80 3_54_82 3_65_75 3_58_77 3_60_79 3_59_78 3_70_73 3_69_77 3_71_77 3_70_74 3_70_77 3_58_80 3_59_80 3_60_81 3_62_81 3_72_74 3_64_82 3_78_77 3_51_80 3_53_79 3_57_78 3_52_79 3_53_81 3_53_83 3_55_76 3_67_72 3_74_76 3_58_73 3_58_72 3_60_72 3_62_73 3_64_73 3_64_72 3_54_75 3_68_83 3_81_82 3_65_73 3_82_79 3_66_72 3_68_72 3_68_73 3_66_74 3_71_73 3_55_82 3_60_80 3_54_80 3_55_83 3_67_82 3_54_79 3_54_81 3_54_78 3_55_80 3_62_76 3_60_75 3_72_72 3_71_79 3_55_74 3_55_81 3_68_76 3_55_77 3_73_82 3_57_76 3_55_78 3_57_77 3_56_78 3_56_77 3_58_78 3_56_79 3_56_80 3_57_75 3_57_79 3_56_82 3_72_73 3_59_81 3_54_83 3_61_74 3_77_74 3_65_76 3_59_74 3_58_74 3_60_74 3_63_75 3_63_74 3_64_74 3_59_75 3_64_79 3_60_76 3_59_76 3_58_79 3_61_76 3_62_77 3_60_78 3_63_76 3_64_76 3_60_77 3_65_78 3_79_78 3_68_75 3_68_74 3_69_74 3_67_75 3_65_77 3_67_76 3_79_82 3_69_76 3_83_75 3_70_76 3_71_74 3_67_77 3_68_78 3_68_82 3_66_78 3_66_79 3_67_78 3_69_78 3_68_79 3_69_79 3_67_79 3_59_79 3_65_80 3_59_82 3_61_81 3_62_80 3_66_80 3_67_80 3_68_81 3_69_81 3_71_81 3_60_82 3_61_82 3_62_82 3_64_81 3_63_82 3_65_82 3_66_81 3_70_82 3_66_82 3_71_72 3_72_71 3_73_72 3_74_73 3_72_78 3_72_80 3_72_81 3_73_81 3_73_76 3_71_83 3_73_74 3_73_79 3_74_79 3_74_82 3_74_81 3_70_81 3_74_77 3_64_83 3_82_82 3_88_79 3_75_74 3_76_78 3_76_76 3_75_75 3_76_75 3_77_75 3_79_74 3_81_74 3_78_75 3_84_77 3_84_75 3_78_79 3_79_79 3_82_75 3_75_81 3_76_81 3_65_83 3_66_83 3_67_83 3_69_83 3_70_83 3_69_82 3_80_77 3_81_77 3_81_78 3_81_76 3_77_79 3_77_80 3_77_81 3_78_81 3_79_81 3_79_80 3_77_82 3_78_82 3_75_82 3_80_80 3_80_81 3_80_82 3_81_79 3_76_80 3_82_74 3_83_77 3_82_77 3_83_78 3_84_76 3_84_74 3_83_80 3_85_79 3_85_77 3_86_79 3_86_80 3_86_76 3_86_77 3_83_81 3_86_81 3_83_82 3_88_75 3_87_75 3_84_82 3_85_82
+Yurtbay Seramik	Oklubalı Köyü No:22, Eskisehir	3022370	3981577	33	9
+Yuri Gagarin	İstiklal Cad, Ayhan Işık Sk. No:18/B, Beyoğlu	2898018	4103390		9
+Talya Kız Yurdu	3157. Sk. No:2, Kepez	3064810	3691332	4	4
+Sinasi Yurek Camii	Park Cd. No:9, Nilüfer	2894340	4022219	8	9
+Yurdakul Dugun Salonu	Ordu Cd. No:270 A, Gaziosmanpaşa	2893156	4105894		9
+Kyk Alaplı Yurdu	Alaplı	3140401	4117181		4
+Aydın Ihlamur Kız Yurdu	2012. Sokak 5, Efeler	2784473	3783958	4	9
+Akdeniz Ozel Kiz Yurdu	Molla Gürani Cd. No:39, Fatih	2894197	4101301	4	9
+VakıfBank Adana/Yüreğir Şubesi	Cumhuriyet Mahallesi İlbey Güneş Caddesi No:22/A Yüreğir/Adana	3533871	3698662	12	9
+Garanti BBVA Yuregir Subesi	Karataş Blv. No: 1/D, Yüreğir	3533794	3698612	12	9
+Özel Becanlar Kız Yurdu	Yalova Vergı Daıresı, Rahmi Üstel Caddesi 11	2926172	4064907	4	9
+Özel Kariyer Kız Yurdu	Turan Güneş Caddesi 21, İzmit	2993602	4076743	4	9
+Çanakkale Ayperi Kız Öğrenci Yurdu	Deniz Binbaşı Nazmi Bey sokak No.1, Çanakkale	2641723	4014807	4	9
+A Plus Yurtdisi Egitim ve Danismanlik	Fatih Sk. AhsenUlusoy İş Hanı No:2 D 10, Alanya	3200114	3654383	10	9
+GSA Study Yurtdışı Eğitim Danışmanlığı	Meriç Sk No: 13 Kat: No:9, Bahçelievler	2884436	4099219	11	9
+Elit Kiz Ogrenci Yurdu Kütahya	Öğretmenler Caddesi 24, Kütahya	2999066	3942275	10	9
+Afyon Bilgiseli Kiz Ogrenci Yurdu	Cevat Ahmet Paşa Cd. No:49, Afyonkarahisar	3055077	3875542	4	9
+Ziraat Bankası Yüreğir/Adana Şubesi	Cumhuriyet Mahallesi Karataş Bulvari No: 1 / Z03 01280 Yüreğir Adana	3533812	3698624	12	9
+Zahide Hanım Kız Öğrenci Yurdu	Necatibey Cd. No:55, Çankaya	3284824	3992257	4	9
+Özel Fırat Kız Öğrenci Yurdu	Karacabey Sk. No:12, Altındağ	3286921	3993205	4	9
+Özel Çanakkale İnci Kız Öğrenci Yurdu	Teoman Alpay Cd. NO:2/1, Çanakkale	2641501	4016120	4	9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758554	3868715		9
+Özel Arya Deluxe Kız Öğrenci Yurdu	Doğu Gazi Bulvarı 202, Efeler	2785781	3784785	4	9
+Şair Mehmet Emin Yurdakul İlköğretim Okulu	Şehit Yalçın Aydın Sokak 4, Beşiktaş	2901368	4109148	10	9
+Özel Erdem Yükseköğretim Kız Öğrenci Yurdu	Efsa Nur Sokak 1, Karabük	3264762	4121997	4	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+Podocity Ankara Ayak Sagligi Ayak Bakimi ve Yurume Analizi Merkezi	Gold'N State Business Center, 2673. Cd. No:38/43 Kat:9 No:43, Çankaya	3269486	3988521		9
+Yurtiçi Kargo	1953. Sk. 15/A, Efeler	2784233	3784690		4
+Ege Yurt	372. Sokak 12/2, Bornova	2721503	3845284	4	9
+Yurdakul Tekstil	Pınar Sokak 9, Karesi	2788163	3964987	33	9
+Alisher Yurdu	Yılandar Mevkii, Armutlu	2886942	4049950		9
+Yurdanur Balık	Kumbağ Mahallesi No:113, Süleymanpaşa	2745957	4086488	1	9
+Yurt Konserve	Eski Silivri Yolu Cd. No:8, Büyükçekmece	2856177	4101975	3	9
+Rafine Yurt	Baran Sokak 4, Şişli	2896514	4105598	4	9
+Burdur yurt	Yurt Sk No:15, Burdur	3028955	3772148	4	9
+Yüreğir Belediyesi	4071. Sokak, Yüreğir	3534392	3699791		9
+Yüreğir Klima	Kışla mahallesi 4470 sokak no 62, Yüreğir	3533511	3702098	33	9
+Yuregir Cemevi	3588 Sok, Yüreğir	3537377	3701331		9
+Gazi Yurdu	Çarşıyolu Caddesi 10, Yenimahalle	3281629	3994172	4	9
+Yurt Motorsport	Doğanbey Caddesı No:29, Ataşehir	2911023	4096414	27	9
+Yurtalan Restoran	Hilal Caddesi 1, Akyurt	3308432	4013268	1	9
+Yurtbay Mobilya	Atatürk Blv. No:120/A, Çaycuma	3208419	4142666	33	9
+Yürür Optik	Zübeyde Hanım Cd. No:1, Altınordu	3788327	4098212	33	9
+Ardes Öğrenci Yurdu	Terzioğlu Kampüsü Yurtlar Bölgesi, Çanakkale	2642339	4011293	4	9
+Yürü Börek ve Künefe	Silifke Cd. No:184 D:E, Yenişehir	3461272	3678765	33	9
+Akasya Öğrenci Yurdu	4802. Sk. No: 1, Yunusemre	2740945	3861690	4	4
+Yurt Orman Ürünleri	"325 Sokağı No 33/A, 335. Sokak", Karabağlar	2713858	3837439	33	9
+Yurtiçi Kargo Haşimişcan	Haşim İşcan Cd. No: 54-54 D:a, Osmangazi	2906711	4018743		9
+Elt Yurtdışı Eğitim	Gen. Asım Gündüz Caddesi No:54, Kadıköy	2902849	4098792	10	9
+Uşak Nadide Yurtlari	Meydan Sokak 25, Uşak	2940231	3867426	4	9
+Success Yurtdışı Eğitim	İsmet İnönü-1 Blv No:58 D:6, Tepebaşı	3051456	3977898	10	9
+TEB Yüreğir Şubesi	770. Sk. 11/A, Yüreğir	3533872	3698631	12	4
+T.C. Yüreğir Kaymakamlığı	Fatih Caddesi 14, Yüreğir	3537638	3699299		9
+Yuregir Evlendirme Dairesi	4191. Sk. Yüreğir Kültür Merkezi	3534497	3700699		9
+Yurt Mahallesi Muhtarlığı	Barış Manço Blv, Çukurova	3528848	3704354		9
+Yurtlar Spor Salonu	Çankaya	3274566	3986385	24	4
+Ankara Kız Yurdu	Şht. Meryem Yılmaztürk Cd. No:82, Çankaya	3281902	3991820	4	9
+YERO Yurtdışı Eğitim	Mareşal Fevzi Çakmak Caddesi 4, Çankaya	3282917	3993246	10	9
+KYK Orhangazi Yurdu	Emniyet Cd, Yıldırım	2912775	4018715	4	9
+Firenze Yurtdisi Egitim	Bağdat Cad. No:374 D:5, Kadıköy	2907556	4096283	10	9
+Madenler Ogrenci Yurdu	Fatsa	3747736	4104415	4	4
+18mart kız öğrenci yurdu	Bahriye Üçok Caddesi 7, Çanakkale	2641426	4015701	4	9
+Çınar erkek öğrenci yurdu	Kepez	3064083	3690765	4	4
+Hülya Yürekli Beauty Center	1420. Sk, Konyaaltı	3062501	3689185	33	4
+Anamur Kredi Ve Yurtlar Kurumu	Mahallesi Yarma Camii, Fatih Sultan Mehmet Caddesi 19, Anamur	3278708	3604403		9
+Erdemli KYK Ogrenci Yurdu	Erdemli Çamlığı Karşısı	3428516	3659223	10	9
+İnciraltı Atatürk Öğrenci Yurdu	İnciraltı Cd. NO:69, Balçova	2703025	3841285	4	9
+Pelin Kız Öğrenci Yurdu	8/5. Sk. No:11, Buca	2718344	3838406	4	4
+Özel Güven Öğrenci Yurtları	4. Sokak 18, Buca	2718285	3838315	4	9
+Reha Yurdakul Kültür Merkezi	Şehit Turan Bayraktar Parkı, Burhaniye	2697711	3950291		9
+ELT Yurtdışı Eğitim İzmir	Plevne Blv. No:18 K:3 D:5, Konak	2714078	3843307	10	9
+Agakoy Kyk Kız Yurdu	Agaköy, Biga	2715732	4028601	4	9
+Elit Kız Öğrenci Yurdu	Garaj Caddesi 15, Efeler	2784209	3783874	4	9
+Aydın Erkek Öğrenci Yurdu	mah no19, Efeler	2784475	3784874	4	9
+Fakülte Erkek Öğrenci Yurdu	205. Sk. No:57, Efeler	2785114	3784735	4	4
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Cd. No:93, Nilüfer	2884891	4022467	4	9
+ELT Yurtdışı Eğitim Danışmanlığı	Saadettin Yeşil İş Merkezi, Toros Cd. No:32 Kat :4, Seyhan	3532724	3700175	10	9
+Kul Erkek Öğrenci Yurdu	Su Yolu Cd. No:5, Esenyurt	2869826	4100313	4	9
+Bayraktar Erkek Ogrenci Yurdu	Deniz Gezmiş Cd. No:8-10, Esenyurt	2868631	4101977	4	9
+Eduka Erkek Öğrenci Yurdu	Cami Sokak 17B D:1, Küçükçekmece	2879520	4099328	4	9
+Trabzon Erkek Öğrenci Yurdu	Şair Mehmet Emin Sk. No: 30, Fatih	2893773	4101080	4	9
+İstanbul Safir Kız Yurdu	Nalbant Demir Sokak 17, Fatih	2895068	4101735	4	9
+Akare Yurtdışı Eğitim Fuarları	Hariciye Konağı Sokak Ozan Han N:9 D:1 Gümüşsuyu, Beyoğlu	2898772	4103481		9
+Santral Kız Ögrenci Yurdu	Mehtap Cd. No:15-17, Eyüpsultan	2894754	4106754	4	9
+Murat HudavendiGar Yurt Mudurlugu	104. Cadde 51/11, Isparta	3056072	3778089	4	9
+Mutluköy Sitesi Yürüyüş Parkı	Çankaya	3270608	3989578	20	4
+Yüreğir Engelli Koordinasyon Merkezi	4071. Sokak, Yüreğir	3534794	3699924	10	9
+Erciyes ERKEK Öğrenci YURDU	Talas Bulvarı 79, Melikgazi	3553350	3869842		9
+Yüreğir Bilim ve Sanat Merkezi	4441. Sk. No:4, Yüreğir	3532976	3701902	10	4
+Ardiclar Erkek Öğrenci Yurdu	Ziyabey Caddesi, 1415. Sk. No: 26, Çankaya	3281606	3990583	4	9
+Tuana Kız Öğrenci Yurdu	İvedik Caddesi 20, Yenimahalle	3281860	3995717	4	9
+Ardıçlar Kız Öğrenci Yurdu	19. Sk. No:63, Çankaya	3282236	3992684	4	4
+ELT Yurtdışı Eğitim Ankara	Tunalı Hilmi Caddesi No:117/3 Barbaros Mah Kavaklıdere, Çankaya	3286044	3990355		9
+Uluçınar Erkek Öğrenci Yurdu	Çankaya	3287209	3993487	4	4
+Op.Dr. Emel Yurdakul Sıkar	Tugayyolu Cd. Ofisim İstanbul Plazaları B Blok Daire 57-58, Maltepe	2916615	4091826	6	9
+KYK Akyazı Ogrenci Yurdu	Batakköy Caddesi 196, Akyazı	3059650	4066290	4	9
+Sila Kiz Ogrenci Yurdu	Koru Sk, Adapazarı	3039054	4075488	4	9
+Asyalı Kız Öğrenci Yurdu	708. Sokak 11, Serdivan	3036779	4075991	4	9
+Sonuc Erkek Ogrenci Yurdu	İnönü Caddesi 314, İzmit	2993442	4076696	4	9
+ELT Yurtdışı Eğitim Sakarya	Çark Cd. No:310 D:107, Serdivan	3036572	4077323	10	9
+Köfteci Behçet Yürüyüş Yolu	Cumhuriyet Cd. No:170, İzmit	2993252	4076397	1	9
+Öztürk Erkek Öğrenci Yurdu	100. Yıl Mahallesi 1022. Sokak 14 A, Karabük	3265711	4121740	11	9
+Zonguldak Kyk Ogrenci Yurdu	Milli Egemenlik Caddesi 81, Zonguldak	3176052	4145284	4	9
+Ova Kız Öğrenci Yurdu	merkez park karşısı, Kızıltan Ulukavak Caddesi, Elif Sk. No:4, Safranbolu	3268112	4125330	4	9
+Palmiye Apart öğrenci yurdu	574. Sokak 1, İskenderun	3616039	3657203	4	9
+Doğankent Kız Öğrenci Yurdu	İsmet İnönü Cd. No : 50, Atakum	3624928	4134015	4	9
+Adnan Demirtürk Öğrenci Yurdu	Nihat Tahmazoğlu Cd. No:36, Vakfıkebir	3927816	4103890	4	9
+Trabzon Dogu Karadeniz Yurdu	Trabzon	3977255	4098858	4	9
+Özel Serdar Kız Öğrenci Yurdu	Malazgirt Sk. no:47, Çanakkale	2642080	4014592	4	9
+Antalya Alya Kiz Öğrenci Yurdu	707. Sk, Antalya	3065537	3688449	4	4
+Kinik Yurdusev Ulus Ilkogretim Okulu	Göçebeler Mah. Yurdusev Cad. Kınık, Kaş	2932991	3633322	10	9
+Gazi Ayşe Hanım Öğrenci Yurdu	203/38. Sk. No:57, Buca	2718654	3837231	4	4
+Özel Uludağ Kiz Öğrenci Yurdu	Atatürk Bulvarı 40D, Nilüfer	2884072	4022773	4	9
+NKÜ Kampüs Kız Öğrenci Yurdu	Süleymanpaşa	2758460	4099513	24	4
+Sabiha Hanım Kız Yurdu Aksaray	Horhor Cad, Fatih	2895065	4101284	4	9
+KYK Latife Hanım Kız Yurdu	Destan Sokak 1, Uşak	2931749	3867443	4	9
+Kampüs Anadolu Kız Öğrenci Yurdu	Okan Sokak 62, Tepebaşı	3049876	3979539	11	9
+Doğan Soyiç Erkek Öğrenci Yurdu	Zübeyde Hanım Blv No:13, Tepebaşı	3051570	3978149	4	9
+Mukrime Hatun Kız Ogrenci Yurdu	Nimet Sokak 14, Tepebaşı	3051671	3979200		9
+Yüreğir İlçe Milli Eğitim Müdürlügü	Fatih Caddesi 21, Yüreğir	3537153	3699483		9
+Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı	Mevlana Bulvarı 145, Çankaya	3281444	3990154		9
+Atalay Emek Kız Öğrenci Yurdu	4. Sk. No: 9, Çankaya	3281592	3991804	4	4
+KYK Gazi Kız Öğrenci Yurdu	Emnıyet Mahallesı, Yenimahalle	3282438	3993909		9
+Anakent Bahcelievler Kiz Ogrenci Yurdu	Azerbaycan Cd. No:83, Çankaya	3282826	3992382	4	9
+Özel Piyano Kız Öğrenci Yurdu	Libya Cd. No:38, Çankaya	3286278	3991820	4	9
+Üsküdar Çengelköy Yükseköğrenim Kız Yurdu	Goncalar Sokak 1, Üsküdar	2907686	4105022	4	9
+Vali Muammer Guler Ogreci Yurdu	Atatürk Mah, Ataşehir	2913722	4098555	4	9
+Yurdagül Kızarmış Piliç ve Közde Kanatçı	Sapanca Yolu Cd. no 426, Kartepe	3011194	4071802	1	9
+Ayyıldız Park Erkek Öğrenci Yurdu	Kabaoğlu Mahallesi Kocaeli Üniversitesi Umuttepe Kampüsü B Kapısı, kocaeli/İzmit	2992457	4082421	11	9
+Karabük Kız Yurdu Bahtiyar Kökemli	Karabük Yeşil Mah. Mevki.Eski Kamu Hastaneler Birliği Yanı	3263062	4120379	4	9
+Özel Akademi Kız Öğrenci Yurdu	Kastamonu	3377120	4142264	4	4
+MG Yaşam Kız Öğrenci Yurdu	5033. Sk. No:6, Atakum	3622819	4136896	4	4
+United Towers Yurtdisi Egitim Danismanligi	Prof. Muammer Aksoy Blv. No: 49 B, Şehitkamil	3736756	3706826	10	9
+Bartın Elif Kız Öğrenci Yurdu	Atatürk Sokak 44, Bartın	3231961	4162215	4	9
+Özel Hazar Kız Öğrenci Yurdu	Özel Hazar Kız Öğrenci Yurdu, Orduzu, Ankara Gaziantep Karayolu, Battalgazi	3837825	3834968	4	9
+KYK Trabzon Yurdu Blok B	Trabzon Sk, Ortahisar	3976881	4099548	4	9
+İzmir Hoca Ahmet Yesevi Öğrenci Yurdu	Buca	2718949	3837270	4	4
+İzmir Ulusoy Kız ve Erkek Öğrenci Yurdu	1746/1. Sokak 11, Bornova	2723132	3844898	4	9
+Ozel Derin Rezidans Kiz Ogrenci Yurdu	Selanik Cd. No:123, Efeler	2785843	3784776	10	9
+Kyk Erkek Ogrenci Yurdu Kotekli Mugla	Kötekli Mahallesi, Menteşe	2837611	3717175	4	9
+Kızılay Yüksek Öğrenim Kız Öğrenci Yurdu	3. Bağış Sk. No:1/1, Osmangazi	2904796	4019042	4	9
+Özel Safir Denizli Kız Öğrenci Yurdu	Yunus Emre Cd. No. 111/A, Pamukkale	2910927	3774303	4	9
+Diyanet Vakfı Konya Erkek Öğrenci Yurdu	Tahran Cd. No:85, Selçuklu	3249077	3791453	4	9
+TSK Egitim Vakfi Eskisehir Ogrenci Yurdu	Dr. Sadık Ahmet Blv No:13, Odunpazarı	3050175	3976214	4	9
+Yalova Ozel Elif Kiz Ogrenci Yurdu	DERE MAHALLESİ VATAN CADDESİ, Nar Sk. No:5, 77200, Yalova	2926414	4064379	4	9
+GSB Geredeli Ishaq Bey Yurt Müdürlüğü	Osmanlı Cd, Gerede	3220407	4078209	4	9
+Özel İnci Yükseköğretim Kız Öğrenci Yurdu	Üstün Sk. No:12, Kastamonu	3377320	4142325	4	9
+Hınıs Şehit Yavuz Yürekseven Devlet Hastanesi	Cumhuriyet Caddesi, Hınıs	4169950	3936780	6	9
+İSMET TAN Yüksek öğrenim Kız öğrenci Yurdu	Hasanpaşa Sokak 25, Çanakkale	2641287	4015820	4	9
+Özel İBB Bayrampaşa Yükseköğrenim Kız Öğrenci Yurdu	Akpınar Cd. No:97-99, Bayrampaşa	2889840	4104102	4	9
+Haci Nazif Çelebi Yükseköğretim Erkek Öğrenci Yurdu	4230. Sk. No:4, Yüreğir	3535107	3701020	4	4
+Ozel Amasya Akademik Kiz Ogrenci Apartlari ve Yurtlari	Akbilek Köprüsü No:24, Amasya	3580499	4065216	4	9
+Gaziantep Osb Özel Anadolu Teknik Lisesi Yurdu	Şehitkamil	3729115	3715860	10	4
+Iyc Mersin Katipoğlu Munise Hanim Erkek Öğrenci Yurdu	81001. Sokak 34, Toroslar	3461704	3681086		9
+İstanbul Aydın Üniversitesi Kız Öğrenci Yurdu ve Yaşam Merkezi	1012. Sk. 4-6, Küçükçekmece	2879060	4098895	4	4
+Professor Dr. Cevat Aksit Erkek Ogrenci Yurdu KJC	Vatan Caddesi 106, Pamukkale	2912620	3773964	4	9
+Kutahya Ozel 19 Mayis Yuksekogretim Erkek Ogrenci Yurdu	Gazi Kemal, 2, Banka Sk. No:5, Kütahya	2997968	3941716	4	9
+İlim Yayma Cemiyeti Mevlana Celalettin Yükseköğretim Erkek Yurdu	Yeni Yapı Sk. No:3, Selçuklu	3251291	3796980	4	9
+Yürüyüş	Emek, Gedikçayır Sok No:4, Nilüfer	2885266	4022635	20	9
+Yurtici Kargo	Ümran Sokak 26, Bakırköy	2882224	4096135	23	9
+Yurtici Kargo	Atatürk Caddesi 45A, Pamukkale	2909130	3777496		9
+Yurdakul Hotel	Troya Cd. No 135, Çanakkale	2641740	4014337	4	9
+Yurtkent Sitesi	508. Sokak 2, Nilüfer	2890385	4021654	4	9
+Yurdakul Kundura	Reşitefendi Sok. No: 27/A, Kadıköy	2902694	4099279	33	9
+Yurtsever Petrol	15 Temmuz Şehitler Bulvarı 32, Karaman	3317936	3718659	14	9
+Yurt Yapı	Sivas Blv. No:206, Melikgazi	3553394	3873520		9
+Yurdalan Reklam	Anafartalar Cd No:60/1, Altındağ	3285904	3993818		9
+Yurbaş Otel	Cahit Övet Cd. No:2, Ayancık	3458876	4194650	4	9
+Yurtseven Kuyumculuk	Osman Paşa Cd. No:21/A, Altınordu	3787830	4098518	33	9
+Fatih Talebe Yurdu	1342/1. Sk, Gebze	2943823	4079457	4	4
+Kumluca KYK Yurdu	Afet Evleri Sok	3030221	3639474	4	9
+Camlik Ogrenci Yurdu	3112 SOK NO:3, Manavgat	3141672	3679881	10	9
+Acar Erkek Yurdu	Hürriyet Caddesi 338, Nazilli	2832315	3790489	4	9
+Yurtiçi Kargo Soma	Mah, Gazi Osman Paşa Cd. 40/A, Soma	2760384	3918682		9
+GÜLay Kiz Yurdu	Üçoluk Caddesi 39, Nilüfer	2884829	4022973	4	9
+Yurtiçi Kargo Heykel	Taşkapı Cd. No: 22/A, Osmangazi	2906445	4018245		9
+Arslan Yurdu Sitesi	6. Cad. No:3-27, Esenyurt	2865964	4101358	4	9
+Ataturk Ogrenci Yurdu	Plevne Caddesi 5, Altındağ	3287790	3993620	4	9
+Yurtiçi Kargo Moda	Mühürdar Cd. Birlik Apt Birlik Apt, Kadıköy	2902151	4098765		9
+Bahçeköy Öğrenci Yurdu	No:26, Sarıyer	2902629	4114177	4	4
+Yurtsevenler Yapı Malzemeleri	Cengiz Topel Cd. No: 42/C, Tepebaşı	3051651	3977924		9
+Siteler Talebe Yurdu	23 Km Northeast Of Yalnızsaray, Kütahya	2999522	3941262	4	9
+Yürüteç Özel Eğitim	2042. Sokak 25, Etimesgut	3265073	3994616	10	9
+Yurtsan Opet Petrol	Ereğli Cd. No:228, Karaman	3329829	3721826	14	9
+Haci Sabanci Yurdu	Cumhuriyet Cd. No:46, Seyhan	3532003	3699524	4	9
+Yüreğir Ülkü Ocakları	Kozan Caddesi 201, Yüreğir	3535286	3699411		9
+Yüreğir Devlet Hastanesi	Ege Bağatur Bulvarı 228, Yüreğir	3535509	3700731		9
+Burger King - Yüreğir	Mustafa Kemal Paşa Blv. No:11, Yüreğir	3536072	3700783	3	9
+World Yurtdışı Eğitim	Atatürk Bulvarı 141, Çankaya	3285469	3991610	11	9
+Yüreğir Elektronik Anahtar	Kozan Cad. No:626/C, Yüreğir	3537906	3701215		9
+Ahmet Yurtlu Auto	Oto Galericiler Sitesi No:38020, Kocasinan	3553957	3874583	33	9
+Masal Kız Yurdu	numara, 52. Sk. No:14, Çankaya	3282748	3993046	4	9
+Yurtiçi Kargo Pınar	Şht. Yılmaz Argon Cd. No: 95, Gebze	2942852	4080158		9
+Ertuğrulgazi Öğrenci Yurdu	Hilmi Mercimekoğlu Caddesi 47, Bilecik	2998658	4015334	4	9
+Yurtsever Apart Rezidans	Fakıuşağı TOKİ Caddesi No: 23, Osmaniye	3623024	3704211		9
+Trabzon Yurt Mudurlugu	Karadeniz Teknik üniversitesi Kampüsü İçi, Ortahisar	3976909	4099554		9
+Of Asıkkutlu Yurt Mudurlugu	H. M. B. Ulusoy Caddesi 140, Of	4027609	4093158		9
+Zenimos - yurtsever köyü	ışıklı/ardeşen yurtseverkoyu\n, Rize	4108133	4119753		9
+Eksioglu Kiz Ogrenci Yurdu	İsmetpaşa Mah Demircioğlu Cad, Belediye Karşısı No:105, Çanakkale	2641392	4014553	4	9
+Eylül Kız Öğrenci Yurdu	100. Yıl Caddesi 77, Çanakkale	2640710	4013382	4	9
+Eylül Kız Öğrenci Yurdu	Ahmet Çark Cd. No:25, Demirci	2866146	3905284	4	9
+Çınar Erkek Öğrenci Yurdu	Eski Ptt Geçidi No:3, İlkadım	3633162	4129721	4	9
+Denizhan Kız Öğrenci Yurdu	Mahallesi No:, Dalya Sk. No:6, Narlıdere	2702540	3839211	4	9
+Academix Yurtdışı Eğitim Danışmanlık	Bestekar Cd No:61 B Blok D:5, Çankaya	3286015	3990655	10	9
+Mehmet Emin Yurdakul Ortaokulu	141. Sk. No: 2, Yenimahalle	3278616	3995645	10	4
+Gowest Yurtdışı Eğitim Danışmanlığı	Can Yücel Sk. ALSANCAK APT NO:13/4 KAT:3 DAİRE:11, Konak	2714288	3843679	10	9
+Düşüm Kız Öğrenci Yurdu	Muğla Blv. No:7 D:1 B Blok, Efeler	2784598	3783680	4	9
+Emlek Erkek Öğrenci Yurdu	123. Sk. No:3/1, Efeler	2784848	3785107	4	4
+Görükle Yükseköğrenim Öğrenci Yurdu	Atatürk Caddesi 93, Nilüfer	2883843	4023226	4	9
+ELT Yurtdışı Eğitim Danışmanlığı	1453 FSM Plaza, Leylak Sk. A Blok No:3 Kat: 7 Daire:50, Nilüfer	2897771	4021368	10	9
+Uçak Restaurant Yurdanurlar Çiftlik	Tekirdağ Muratlı Caddesi No 62, Süleymanpaşa	2761333	4099211	1	9
+İstanyurt Kız Öğrenci Yurdu	Şair Nedim Sk. No:7, Avcılar	2872886	4098272	4	9
+Bakirkoy Kiz Ogrenci Yurdu	Belediye Hekimi Sok. No:8, Bakırköy	2887475	4098111	4	9
+Şehit Ferdi Yurduseven Ortaokulu	9. Sokak 5, Sultangazi	2886250	4109476	10	9
+Pera Kız Öğrenci Yurdu	Cerrahpaşa Fırını, Koca Mustafapaşa Caddesi 16/A, Fatih	2894361	4100810	4	9
+İDA Kız Öğrenci Yurdu	Çakırbeyler Sokak 24, Beyoğlu	2895163	4104826	4	9
+Kredİ Yurtlar Kurumu PaÜ	Hüseyin Yılmaz Caddesi 55, Pamukkale	2909875	3774166	4	9
+Riton Stones Yurdakullar T.A.Ş	Burdur-Antalya Karayolu Seydiköy	3056145	3750065		9
+Doruk Kız Öğrenci Yurdu	3. Ural Sk. no:9, Uşak	2938669	3867715	4	9
+Çivril KYK Öğrenci Yurdu	Denizli Cd. No:3, Çivril	2973125	3828711	4	9
+Destina Khatun Kız Yurdu	Afyonkarahisar	3053670	3882512	4	4
+hatuniye kız öğrenci yurdu	Karaman	3325362	3718162	4	4
+Adana Yuregir Levent Mahalesi	1713. Sokak, Yüreğir	3537741	3697478	4	9
+Mhp Yuregir Ilce Binasi	Kozan Caddesi, Yüreğir	3535760	3699665	24	9
+Yüreğir Belediyesi Temizlik İşleri	Yüreğir	3536350	3702353		4
+Odtü Refika Aksoy Yurdu	Çankaya	3277737	3988481	4	4
+Adana Yüreğir Devlet Hastanesi	Ege Bagatur Cd No:236, Yüreğir	3535450	3701139	5	9
+Universalpark Yurt Dışı Eğitim	Görkem Sk. No:4, Melikgazi	3550901	3872573	10	9
+Yunus Emre Öğrenci Yurdu	Çankırı Caddesi 33, Altındağ	3285448	3994472	4	9
+Yurtiçi Kargo Emek Şubesi	Kırım Cd. 13/A, Çankaya	3281580	3992405		9
+Çelen Kız Öğrenci Yurdu	Prof. Muammer Aksoy Cd No:37, Çankaya	3282724	3992838	4	9
+Bilim Kız Öğrenci Yurdu	Tuna Cd. No 3, Çankaya	3285525	3992325	4	9
+Mimoza Kız Öğrenci Yurdu	Ataşehir	2912086	4097997	4	4
+Kocaeli Gölcük Öğrenci Yurdu	Davutpaşa Cd. No:36, Gölcük	2981410	4070158	4	9
+Özel Ayça Kız Yurdu	Kocaeli Ünv. Beden Eğitimi MYO Ömerağa Mahallesi, İzmit	2992643	4076276	4	9
+Gizem Kız Öğrenci Yurdu	Hilmi Sönmez Cd. No:53, Düzce	3116239	4090434		9
+Özel Osmaniye Kız Yurdu	Prof. Dr. Kazım Tülücü Bulvarı 19, Osmaniye	3622927	3704869	4	9
+Aydogan aydın erkek yurdu	Taşlıçiftlik, Tokat	3646852	4033301	4	9
+Sukru Karadeniz Ogrenci Yurdu	Atatürk Cd. No:84, Maçka	3961755	4080529	4	9
+T.C Kars Yetiştirme yurdu	Resul Yıldız Caddesi 13, Kars	4309143	4059902		9
+Nar Çiçeği Kız Öğrenci Yurdu	Doğan Sk. No:24, Çanakkale	2640542	4010968	4	9
+Yurtiçi Kargo Akdeniz Bölge Müdürlüğü	Serik Caddesi 82, Kepez	3076370	3691151		9
+Yurtiçi Kargo Ege Bölge Müdürlüğü	Mert Plaza, Atatürk Cd. No: 376, Konak	2714349	3844211		9
+Özel İkizler Kiz Öğrenci Yurdu	Başçayır Caddesi 84, Köşk	2804968	3785937		9
+Milli Piyango Kız Ogrenci Yurdu	Sıtkı Koçman Caddesi 10/5, Menteşe	2837381	3717382	4	9
+KYK Nilüfer Hatun Öğrenci Yurdu	Muammer Aksoy Caddesi 8B, Nilüfer	2892369	4022755	4	9
+Canan Dagdeviren Kiz Ogrenci Yurdu	Şehit Kadir Demir Sokak No: 7, Avcılar	2871240	4099663		9
+Kampüs Saray Kız Öğrenci Yurdu	Uran Cd. No:44, Avcılar	2871214	4099751	4	9
+Özel Oktan Erkek Öğrenci Yurdu	Osman Paşa Caddesi 54, Avcılar	2872265	4097998	4	9
+Avcılar Merkez Kız Öğrenci Yurdu	Nadide Sk. No:5, Avcılar	2873070	4098141	4	9
+Kyk Hundi Hatun Kız Yurdu	Kayalı Kampüsü Karşısı, Kırklareli	2718186	4180106	4	9
+Nilüfer Gökay Kız Öğrenci Yurdu	Elmalıçeşme Sok. No:17, Kadıköy	2903177	4099311	4	9
+Üsküdar Çiçekçi Kız Öğrenci Yurdu	Selimiye Hamamı Sokak 3, Üsküdar	2901459	4101168	4	9
+Konak Selimiye Kiz Ogrenci Yurdu	Kavak İskele Cd. No:10, Üsküdar	2901906	4101104	4	9
+Alaçatı Mecidiyeköy Kız Öğrenci Yurdu	Oğuz Sk. No:3, Şişli	2899991	4106817	4	9
+TDV Isparta Kız Öğrenci Yurdu	245. Cd. No:26, Isparta	3053879	3781232	4	4
+Özel Akay Kız Öğrenci Yurdu	Sultan Caddesi 9, Selçuklu	3250834	3795174	4	9
+Evrenli Doğal Parkı Yürüyüş Parkuru		2970001	3849105		4
+Eskisehir Yunus Emre Kyk Yurdu	Yunusemre Kampüsü, Tepebaşı	3050190	3979158	4	9
+Yurtici Kargo Afyon Transfer Merkezi	1. Cadde 6, Afyonkarahisar	3056162	3878836		9
+İdeal Kız Yurdu /Bosna Konya	Osmanlı Caddesi 7, Selçuklu	3252362	3801103	4	9
+Ergazi Şehit Adil Yurtoğlu İlkokulu	Şehit Adil Yurtoğlu, Batıkent Blv, Yenimahalle	3271439	3995573	10	9
+Kayseri Göktürk Erkek Öğrenci Yurdu	Rüzgarlı Cd. No 6, Talas	3554896	3869197	4	9
+Ahi Evran Kiz Ogrenci Yurdu	Bağbaşı Kampüsü/ Merkez/, Kırşehir	3411877	3914696	4	9
+Alkın Özel Kız Öğrenci Yurdu	Kırım Caddesi 43, Çankaya	3281520	3992197	4	9
+Nezahat Koçak Kız Öğrenci Yurdu	Kayık Sk, Çankaya	3286634	3991786	4	9
+Türk Eğitim Vakfı Kız Yurdu	Gazi Mustafa Kemal Bul, Çankaya	3284626	3992937		9
+Turkuaz Maltepe Erkek Öğrenci Yurdu	Ural Sk. No:26, Maltepe	2914889	4093011	4	9
+Ozel Mina Kiz Ogrenci Yurdu	185. Sk. No:18/1, Serdivan	3035049	4074845	4	4
+KYK Necla Pekolcay Öğrenci Yurdu	Konuralp 252. Sokak 18, Düzce	3116221	4089357	4	9
+Yurtiçi Kargo Samsun Bölge Müdürlüğü	Toybelen Mah, İlkadım	3623187	4129230		9
+Ahmet Kabaklı Erkek Öğrenci Yurdu	Anguzubaba Sokak 50, Elazığ	3917110	3869225	4	9
+Seyit Bilal Erkek Öğrenci Yurdu	Tarakçı Sk, Sinop	3515702	4202562	4	9
+ErzİNcan RÜYa Kiz ÖĞRencİ Yurdu	Ermat Ofset, Vali Recep Yazıcıoğlu Caddesi 57/B, Erzincan	3948917	3974836	4	9
+Bahar Erkek Öğrenci Yurdu BeşikdüzüTrabzon	Avşar Sokak 7, Beşikdüzü	3923391	4105197	4	9
+Özel Cansever Kız Öğrenci Yurdu	Muratpaşa, Cumhuriyet Caddesi, Bahçe Sk. No:9, Yakutiye	4127158	3990524	32	9
+Nuri Paşa Kız Öğrenci Yurdu	İsmail Aytemiz Bulv No:38, Kars	4308815	4057431	4	9
+Buca Tınaztepe Asil Kız Öğrenci Yurdu	Doğuş Cd. No:206, Buca	2719526	3837013	4	9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758232	3868099		9
+Özel Has Yükseköğrenim Kız Öğrenci Yurdu	Cumhuriyet Caddesi 22, Karesi	2788126	3964875	4	9
+Ozel Mayra Yuksekogrenim Kiz Ogrenci Yurdu	MAYRA KIZ ÖĞRENCİ YURDU, Atmaca Sk. NO:1, Beyoğlu	2894184	4105007	4	9
+TDV Girls Higher Education Burdur Yurdu	Ergenekon Cd. No:37, Burdur	3024831	3771651	4	9
+Kütahya Umut Erkek Öğrenci Apart Yurdu	Umut Apart Yurt, Işıl Sk. No: 4, Kütahya	3003479	3939634	4	9
+Gül Erkek Öğrenci Yurdu Spor Kompleksi	Çaykent Sokak 8, Melikgazi	3555214	3872540	4	9
+Bursa Idman Yurdu Genclik ve Spor Kulubu	Eşref Evcil İlkokulu Yanı, YEDİSELVİLER MAH 2. ORMAN SOK. NO :1, Yıldırım	2908894	4018225		9
+Griffin Vize & Yurtdışı Eğitim Danışmanlık Ajansı	Ozan Sokak 16A, İnegöl	2950489	4007288		9
+Özel Süleymaniye Yükseköğretim Erkek Öğrenci Yurdu	Tülay Sk. No:21, Maltepe	2913064	4093985	4	9
+Sapanca Özel Ayça Kız Öğrenci Yurdu	İnönü Caddesi 12, Sapanca	3028756	4069123		9
+Fatma Aliye Hanım Kız Ogrenci Yurdu	Metehan Sok, Kastamonu	3378561	4143168		9
+KYK Gülcemal Hatun Kız Öğrenci Yurdu	İnönü Blv. No:6, Atakum	3623438	4135592	4	9
+Yurtbay Bay Bayan Kuaför ve Güzellik Merkezi	Rüzgarlı Sokak 7, Araklı	4005422	4093821	33	9
+Hüdâyi Eminder Yükseköğretim Erkek Öğrenci Yurdu	Hüseyin Avni Ulaş Mahallesi, 220. Sokak No :2, Palandöken	4124070	3987882	4	9
+Yeni Kaşgarlı Mahmut Erkek Öğrenci Yurdu	Ardahan - Kars yolu (Ardahan Üniversitesi yolu üzeri)	4273546	4110822	4	9
+Balikesir Bilge Hatun Yuksekogretim Kiz Ogrenci Yurdu	Yeni İzmir Cd No:23 No:50/1, Altıeylül	2788303	3963832	4	9
+Eşme Özel Gülsüm Alkan Kiz Öğrenci Yurdu	Işık Sokak 7, Eşme	2897007	3839791	4	9
+Ersu Yurt Otomotiv Kia Yetkili Satici ve Servisi	D-100 Güney Yan Yolu No:293, Avcılar	2870562	4099495	33	9
+Florya Beşyol Kız Öğrenci Yurdu Etüt Salonu	Karadeniz Sokak 23, Küçükçekmece	2879421	4099088	4	9
+Özel Mustafa Asım Ortaöğretim Erkek Öğrenci Yurdu	Kale İçi Mah, Doktor Cesme Yolu Cad, Çatalca	2845053	4115385	4	9
+Istanbul Turkuaz Yüksek Öğrenim Kız Öğrenci Yurdu	Esentepe Mahallesi Gazeteciler Sitesi Sağlam Fikir Sokak Esenpalas, Şişli	2900611	4107005	4	9
+Osmanli Iletisim Vodafone Ria Yurtdisi Para Transferi	köşe, CAMİKEBİR MAH ATATÜRK CAD 38/G Atatürk cad. Girişi çağlayan iş, Kulu	3307359	3909198	33	9
+Aydınlıkevler Ayan Yüksek Öğrenim Erkek Öğrenci Yurdu	Firuze Sk. No:34/A, Altındağ	3287886	3996170	4	9
+TDV Gaziantep Zennup Çağdaş Yükseköğretim Erkek Yurdu	81022. Sk. No:71, Şehitkamil	3732989	3705001	4	4
+Özel Hacı Muharrem Yüksek Öğrenim Erkek Öğrenci Yurdu	Ali Şir Nevai Sokak 3, Fatih	2893169	4100782	4	9
+İlim Yayma Cemiyeti Hicret Yükseköğretim Erkek Öğrenci Yurdu	Mahallesi, Ankara Cd. No:63, Karatay	3249944	3788783	4	9
+Kemal Yurtbilir Özel Eğitim Mesleki ve Teknik Anadolu Lisesi	Çağdaş Sk. No:113, Altındağ	3288350	3995932	10	9
+Istanbul Ozel Turkuaz Yuksek Ogretime Kiz Ogrenci Yurdu	Selçukbey Cd. No:44, Maltepe	2912835	4095051	4	9
+İlim Yayma Cemiyeti Kaptan Ahmet Erdoğan Erkek Öğrenci Yurdu	Şht. Kamil Balkan Cd. No:125, Bayrampaşa	2888552	4106711	4	9
+İlim Yayma Cemiyeti Bilecik Hayme Ana Kız Öğrenci Yurdu	Abdülhamit Han Bulvarı 13, Bilecik	2997773	4015670	4	9
+Yurtici Kargo	Demircioğlu Cad, Çanakkale	2640943	4014645		9
+Yurtiçi Kargo	Cumhuriyet Cd. No:65, Bodrum	2735296	3705374	23	9
+Yurtiçi Kargo	Salihli	2813105	3848537		3
+Yurtiçi Kargo	Hacı Hüsnü Sokak 3B, Tepebaşı	3050976	3978493		9
+Yurtsever İletişim	Sınmaz İş Hanı, Merkezefendi	2908420	3778321	33	9
+İdeal Yurtları	Rampalı Çarşı Karşısı, Mimar Muzaffer Cd. No:2, Meram	3249431	3787169	4	9
+İdeal Yurtları	Emircan Sk. No:4, Selçuklu	3251464	3797543	4	9
+Yürekli Petrol	Antalya Yol, Isparta	3063058	3775457	14	9
+Yurtsever Petrol	15 Temmuz Şehitler Bulvarı 32, Tunceli	3953838	3908503	14	9
+Yuregir Kaymakamlıgı	"Hasan Şaş Cad Karataş Yol Hükümet Konağı, Karşıyaka, Yüreğir"	3533794	3698567		9
+Yurttaslar Turizm	Sivas Bulvarı 77, Kocasinan	3550496	3872685		9
+Yurtturk Makina	Aydınlı Mahallesi Beyoğlu Sanayi Sitesi, Hal Yolu Caddesi No:3, Tuzla	2933487	4086354	33	9
+Çansa Öğrenci Yurdu	Atilla Sk. Çansa Erkek Öğrenci Pansiyonu NO : 15, Çanakkale	2640892	4013161	4	9
+Hisarlı Ogrenci Yurdu	8089. Sokak 6, Manavgat	3142345	3678121	4	9
+Yurtici Kargo Guzelbahce	İstikbal Caddesi 22, Güzelbahçe	2689210	3837705		9
+Yurtiçi Kargo Akçay	Oruç Reis Cd. 5. Sk, Edremit	2692736	3958381		9
+Yurtiçi Kargo Bergama	Adnan Menderes Blv. No:15, Bergama	2717013	3910615		9
+Yüceler Kız Yurdu	106. Sokak 19, Efeler	2784829	3785064		9
+Yurt Orman Ürünleri	16. Sk. D:26.Blok No:9, Çarşamba	3669604	4120887	33	9
+Yürekli Butik Otel	Avşa Mahallesi İnönü Cad, Fener Sk, Marmara	2749696	4051235	4	9
+Yurdakul Bellona Mağazaları	Yakup Aktaş Cd No:42-42, Osmangazi	2896355	4025715	33	9
+Aktif Yurtdışı Eğitim	Emek, Ömür Sk. No:7 Apt. 7 / 4, Bahçelievler	2887101	4099864	10	9
+Evistanbul Kız Yurdu	Emniyettepe mahallesi mareşal fevzi çakmak caddesi, Selamet Çk. no:3/5, Eyüpsultan	2895009	4107300	4	9
+Yurtsever Et Lokantasi	Selçuklu	3252291	3792933	1	3
+Külköy Yürüyüş Yolu	Külköy Karahallı	2953268	3836021	24	9
+Yurtseven düğün salonu	Huzurlu Sokak 12, Odunpazarı	3053495	3975483		9
+Konak Kız Yurdu	Pirler Mahallesi Akif Mustafa Paşa Sokak Adnan Menderes Bulvari No:2, Kütahya	2998411	3942066	4	9
+Yesevi Öğrenci Yurdu	100 Yıl Mah Kütahya - Afyon Yol No:3	3004060	3938422	4	9
+Yüreğir Sebze Hali	Sarıçam Mah, Yüreğir	3534815	3699080	33	9
+Kanal Boyu Yürüyüş	Kanal Yol, Yüreğir	3535867	3699502	24	9
+YERO Yurtdışı Eğitim	Mareşal Fevzi Çakmak Caddesi 4, Çankaya	3283152	3992693	10	9
+Yurt Akademi Ankara	Kavaklıdere Mahallesi, Bardacık Sk. No: 20, Çankaya	3285998	3991379	4	9
+Dünya Öğrenci Yurtları	Alemdar Caddesi 10, İzmit	2992887	4076255	4	9
+Altınkalem Öğrenci Yurdu	Vatan Caddesi 3A, Karabük	3262492	4120877	4	9
+Suluova Yurt Et	Suluova Organize Sanayi Bölgesi 2. Cadde No:10 Suluova/Amasya	3561973	4085472	33	9
+Boğaz Kız Öğrenci Yurdu	Barbaros Mahallesi Kayalar Sokak No:1, Merkez	2641865	4014281	11	9
+18mart kız öğrenci yurdu	Bahriye Üçok Caddesi 7, Çanakkale	2641192	4012880	4	9
+Anafartalar Kız Ogrenci Yurdu	Alemdar Mustafa Paşa Sokak 7, Çanakkale	2641899	4015594	4	9
+Edirne Kemal Unakıtan Yurdu	23. Sokak, Edirne	2659208	4165290	4	9
+Talat Pekdemir Ogrenci Yurdu	3710. Sk. No:13, Kepez	3064728	3690327	4	3
+Diş Hekimi Deniz Yürekli	100. Yıl Bulvarı 19, Muratpaşa	3069247	3689044	6	9
+Uzm. Dr. DenİZay YÜRÜRer	Tekelioğlu Cd. Seda Apt No:11 Kat:2 Daire:4, Muratpaşa	3074781	3685561	6	9
+Suleymaniye Erkek Ogrenci Yurdu	Meydan Kavağı Mah, Muratpaşa	3072927	3688317	11	9
+Mersin İdman Yurdu Meydanı	Adnan Menderes Blv, Yenişehir	3460226	3678031		9
+Mehmet Emin Yurdakul Ortaokulu	Çamlık Cd. 419/1, Buca	2715365	3840007	10	9
+Tarsus Kiz Ogrenci Yurdu	Tarsus	3486184	3694028	4	3
+Sinan Yurtsuz Barber Shop	1714. Sokak 19, Şehzadeler	2743079	3861691	33	9
+Uludağ Üniversitesi KYK Yurdu	Nilüfer	2886887	4022993	4	3
+Ertuğrul Gazi Üniversite Yurdu	Nilüfer	2889206	4021770	11	3
+Suleymanapasa Yurt Mudurlugu Tekirdag	Değirmen Altı, Süleymanpaşa	2758260	4098772		9
+Has Kız Öğrenci Yurdu	Cihangir Mah.E-5 Karayolu Üzeri Türksan Durağı No:291/A Blok Türksan, Avcılar	2870585	4099465	11	9
+Big Mamma's Florya -Yurt	1012. Sokak 4-6, Küçükçekmece	2879069	4098875	2	9
+Muradiye Erkek Öğrenci Yurdu	Bahçeli Sk. No:30, Silivri	2801324	4109378	4	9
+TSK Haydarpaşa Öğrenci Yurdu	Dr. Eyüp Aksoy Caddesi 14, Üsküdar	2902758	4100301	4	9
+Fox Study Yurtdışı Eğitim	Bahariye cad, Gen. Asım Gündüz Caddesi Alkan APT NO 44 Kat 6 Daire 18, Kadıköy	2902849	4098823	10	9
+Truva Yurtdışı Eğitim Danışmanlığı	Osmanağa Mahallesi Söğütlüçeşme Caddesi Altınçarşı, No:56 D:74, Kadıköy	2902719	4099072	10	9
+Atlas Yurtdışı Eğitim Danışmanlığı	İnönü Caddesi/ Hariciye Konağı Sok. Ozanhan, No:9 D:3, Beyoğlu	2898772	4103482	10	9
+Atlas Yurtdışı Eğitim Danışmanlığı	Bağdat Caddesi 26/1, Kadıköy	2908829	4095579		9
+Odan Kız Öğrenci Yurdu	Mahallesi, Miroğlu Sk. No:15-17, Üsküdar	2903084	4102007	4	9
+Şişli Kız Öğrenci Yurdu	Biracılar Sokak 16, Şişli	2899071	4106820	4	9
+Yurtiçi Kargo Ortaköy Şube	Beşiktaş	2902154	4105488		3
+Edcon Yurtdışı Eğitim Danışmanlığı	Gonca Sk. 17c, Beşiktaş	2901681	4107569	10	9
+Eray Kız Öğrenci Yurdu	Kadınana Caddesi 85, Afyonkarahisar	3055046	3875580	4	9
+Mahperi Hatun Kız Yurdu	Aksaray	3397637	3833165	4	3
+Zeus Life Fitness Yüreğir	Serinevler Mah. M. Kemal Paşa Biv. No: 101 MSK D:3 Sitesi, Yüreğir	3536034	3700790	24	9
+Yüreğir Halk Eğitim Merkezi	SERİNEVLER MAH. MUSTAFA KEMALPAŞA BULVARI NO : 92, YENİ NUMUNE, Yüreğir	3535591	3700777	10	9
+Fatih Yurt Futbol Akademisi	Bahçelievler Cd. 2:/E, Talas	3555265	3868921		9
+Yaşar Kemal Yürüyüş Parkuru	4334. Sk, Seyhan	3532806	3701770	24	3
+Sepici Mah Yuregir Adana	4342. Sokak, Yüreğir	3533870	3701689	4	9
+Sandal Kız Öğrenci Yurdu	Silahtar Cd. No:78, Yenimahalle	3281569	3994268	4	9
+Yüreğir Halıcılar Anadolu Lisesi	3845. Sk. D:26, Yüreğir	3536533	3700624	10	3
+Yurtsever oto yıkama & kuaför	kusdılı mah kasaplar carşisi arkasi, Kırşehir	3416888	3913063	27	9
+Yurttaşlar Plaza Johndeere Bayii	Kırşehir	3419432	3912368	33	3
+Fırat Erkek Öğrenci Yurdu	HACETTEPE MAHALLESİ KARACABEY Sokak NO.26, altindaĞ	3286950	3993271	11	9
+NAR Kız Öğrenci Yurdu	FAKÜLTELER MH, Cemal Gürsel Cad. NO:45, Çankaya	3287241	3992963	4	9
+Etaş Asansör & Yürüyen Merdiven	Barbaros Mahallesi Bülent Sokak 10/A, Ataşehir	2909407	4098623		9
+Yurt Ozel Egitim ve Ogretim	Fatih Blv. No:137 KAT 1, Sultanbeyli	2926572	4096755	10	9
+Hayrettin Tokadi KYK Yurdu	Karakoy Mah, Bolu	3151014	4071091	4	9
+Ozel Turk Yurdu Koleji	Yunus Emre Cd. No:48, Keçiören	3284467	3997701	10	9
+Cevahir Kiz Ogrenci Yurdu	Bahçeli Evler Şehit Sinan Gümüştaş Mah. No:74, Serdivan	3036908	4076141	4	9
+Hüsnüye Cankan Kadın Yurdu	Körfez mah. Şehit Rafet Karacan sok.No:18,41040 İzmit/Kocaeli	2993983	4076516	4	9
+DenİZ Emlak RefİK YÜRek	KARAAĞAÇ Mahallesi şehit umut sakar oğlu caddesi no 138/A, Arsuz	3612191	3654840		9
+DenİZ Emlak RefİK YÜRek	KARAAĞAÇ Mahallesi şehit umut sakar oğlu caddesi no 138/A, Arsuz	3611554	3653886		9
+Ilim Yayma Yurdu Ünye	Şht. Fatih Çoşkan Sokak 4, Ünye	3727647	4114219	4	9
+Kastamonu Cide Yurtbaşı köyü	kastamonu, Cide	3329313	4194433	4	9
+Umar Erkek Öğrenci Yurdu	148 Sok No:7/1, Giresun	3833251	4091372		9
+KYK Nusrat Erkek Ogrenci Yurdu	Merkez, 35. Sokak No:6, Çanakkale	2644375	4014453	4	9
+Edirne Sultan Celebi Mehmet Yurdu	Sultan Çelebi Mehmet Erkek Öğrenci Yurdu, Edirne	2658167	4169680	4	9
+K.Y. K. Akdeniz Öğrenci Yurdu	Konyaaltı	3065837	3689130	4	3
+Ismail Akin Erkek Öğrenci Yurdu	Tevfik Fikret Cd No:53, Kepez	3068257	3691581	4	9
+KYK Taşucu Kız Öğrenci Yurdu	53. Sokak 27, Silifke	3387390	3631698	4	9
+Adef Özel Kız Öğrenci Yurdu	203/28. Sk. No:22, Buca	2719014	3837074	4	3

@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_53_78 3_86_76 3_58_81 3_58_82 3_53_77 3_53_76 3_73_82 3_52_80 3_51_80 3_53_79 3_72_82 3_65_79 3_58_73 3_55_75 3_56_75 3_60_81 3_60_82 3_58_75 3_52_79 3_52_81 3_53_83 3_80_75 3_81_74 3_55_82 3_53_82 3_52_82 3_54_74 3_56_73 3_61_79 3_59_77 3_69_82 3_55_73 3_81_82 3_57_73 3_56_76 3_59_72 3_65_82 3_59_73 3_69_77 3_61_73 3_57_80 3_66_80 3_57_77 3_54_76 3_58_72 3_60_72 3_57_76 3_74_74 3_86_77 3_54_77 3_57_82 3_62_73 3_62_81 3_73_80 3_85_78 3_70_74 3_59_81 3_57_81 3_77_73 3_54_81 3_55_83 3_69_73 3_63_73 3_64_72 3_65_72 3_54_79 3_64_73 3_65_73 3_61_74 3_67_72 3_77_82 3_79_82 3_66_73 3_68_72 3_68_73 3_73_75 3_72_73 3_54_82 3_72_75 3_70_82 3_61_81 3_69_75 3_64_75 3_72_74 3_61_75 3_76_76 3_70_73 3_75_74 3_83_82 3_66_74 3_65_80 3_58_77 3_54_75 3_55_79 3_63_78 3_71_73 3_57_79 3_62_76 3_65_83 3_55_74 3_70_77 3_55_77 3_61_77 3_68_77 3_55_81 3_54_80 3_78_77 3_58_80 3_54_78 3_55_76 3_55_80 3_75_82 3_81_77 3_58_78 3_59_80 3_55_78 3_65_75 3_88_79 3_56_74 3_60_75 3_72_80 3_76_75 3_63_82 3_56_77 3_57_78 3_74_82 3_57_75 3_56_78 3_56_79 3_82_79 3_59_76 3_56_80 3_71_77 3_57_74 3_70_79 3_75_81 3_77_74 3_59_78 3_82_74 3_72_72 3_56_82 3_60_79 3_84_74 3_60_78 3_54_83 3_69_81 3_85_74 3_64_83 3_74_81 3_64_82 3_59_74 3_75_75 3_58_74 3_59_75 3_60_74 3_63_75 3_63_74 3_68_76 3_74_79 3_58_76 3_60_76 3_60_77 3_70_84 3_59_79 3_58_79 3_61_76 3_62_77 3_62_78 3_68_81 3_63_77 3_71_83 3_79_81 3_63_76 3_64_76 3_64_79 3_65_76 3_76_81 3_78_80 3_65_74 3_67_74 3_68_75 3_68_74 3_69_74 3_71_74 3_67_75 3_65_77 3_66_76 3_67_76 3_69_76 3_80_77 3_70_76 3_67_77 3_68_78 3_66_78 3_67_79 3_67_78 3_68_79 3_69_79 3_70_78 3_74_73 3_66_79 3_67_82 3_60_80 3_59_82 3_72_78 3_61_80 3_62_80 3_63_80 3_64_80 3_63_81 3_68_80 3_67_81 3_70_81 3_71_81 3_61_82 3_62_82 3_64_81 3_65_81 3_66_81 3_68_82 3_69_80 3_71_72 3_72_71 3_73_72 3_72_77 3_71_80 3_72_76 3_72_81 3_73_76 3_73_73 3_73_74 3_74_75 3_73_79 3_73_81 3_75_79 3_74_76 3_68_83 3_75_73 3_76_73 3_76_74 3_75_76 3_77_75 3_78_76 3_79_74 3_79_75 3_80_73 3_78_75 3_80_74 3_79_78 3_78_79 3_79_79 3_81_75 3_79_77 3_79_76 3_82_75 3_84_80 3_66_83 3_67_83 3_70_83 3_69_83 3_80_76 3_82_76 3_77_81 3_78_81 3_79_80 3_78_82 3_84_75 3_80_79 3_80_80 3_80_81 3_80_82 3_81_81 3_76_80 3_83_75 3_82_77 3_83_77 3_82_78 3_84_76 3_84_77 3_83_74 3_82_80 3_83_79 3_84_79 3_85_80 3_84_78 3_86_78 3_86_79 3_87_79 3_89_74 3_86_75 3_82_82 3_83_81 3_86_81 3_88_76 3_88_75 3_87_75 3_84_82 3_85_82 3_82_81
+Özel Kasap	Tiflis Cd. 22/ A, Çankaya	3286423	3987395	33	9
+Özel DentaLoft	Ortabayır Mah, Talatpaşa Cd. No:19/02, Kağıthane	2900643	4107944	6	9
+Özel Özdiyaliz	Yeni Sk. No:4, Bolu	3160358	4073523	5	9
+Özerzade Kahvevim	Tekin Civaş Blv. No:34/A, Erzincan	3949701	3975942	2	9
+Set Özer Hotel	Kemalyeri Sk. No: 14, Çanakkale	2640208	4014912	4	9
+Özel Keşan Hastanesi	Zanaatkarlar Caddesi 7, Keşan	2662005	4085952		9
+Özel Trakya Hastanesi	Talat Paşa Cd. No:168, Edirne	2655765	4167563	5	9
+Özel Gülveren Anaokulu	3717. Sk. No:35, Kepez	3064420	3690362	10	4
+Ozel Yedisu MTAL	Konak, Serik Cd. 145/1, Aksu	3083882	3694772	10	9
+Özel Tınaztepe Hastanesi	Ahmet Piriştina Bulvarı 51, Buca	2719358	3837021	5	9
+Özel Medifema Hastanesi	Kocatepe Caddesi 1, Torbalı	2727547	3824126	5	9
+Özel Atlas Dental	Şht. Fethi Bey Cd. 49/A, Konak	2713334	3842550	6	9
+Özel Karataş Hastanesi	336. Sk. No:26, Konak	2712307	3841151	5	4
+Ozel Serena Poliklinigi	Yayger Ap, Kültür Mh, Talatpaşa Blv No:17/2, Konak	2714048	3843385		9
+Ozel Demiderm Poliklinigi	Ali Çetinkaya Bulv. No:22 K:4 D:8 Alsancak - İZMİR Pk:35220, Konak	2714164	3843469	33	9
+Özel Çınarlı Hastanesi	Anadolu Caddesi 14, Konak	2717271	3844062	5	9
+Özel Ege Lisesi	119/1. Sokak 3, Bornova	2724051	3846416	10	9
+Özel MOSTEM Lisesi	Sakarya Caddesi 12, Yunusemre	2733048	3862640	10	9
+Özel Medinova Hastanesi	Dr. Serkan Kurnaz Cd No:13, Efeler	2782845	3784335	5	9
+Özel Salihli Hastanesi	Menderes Caddesi 48, Salihli	2815055	3848333	5	9
+Özel Flora Anaokulu	Asmalı Sakız Sk. No:26, Bakırköy	2887938	4097619	10	9
+Özel Altınşehir Koleji	Tutku Caddesi 1, Nilüfer	2892477	4021984	10	9
+Dilek Özer Ortaokulu	Nilüfer Hatun Caddesi 2	2897572	4022433	10	9
+Özel Pembemavi Hastanesi	Ulu Cd. No:1, Nilüfer	2898010	4023292		9
+Özel Irmak Okulları	Operatör Cemil Topuzlu Caddesi 100, Kadıköy	2905950	4096586	10	9
+Özel Tunçsiper Okulları	Babacan Cd. No:72, Nilüfer	2898078	4019107	10	9
+Özel Gözakademi Hastanesi	Merkezefendi Denizli TR, 438. Sk. No:15	2906058	3778029	5	9
+Özel Yaşar Hastanesi	İncirli Caddesi 22, Bakırköy	2887268	4098376	5	9
+Ozel Akasya Koleji	Molla Gürani Mahallesi Molla Gürani Caddesi, Fındıkzade Sok. No:37, Fatih	2894206	4101324	10	9
+Ozer Jewelry & Antiques	Mısır Çarşısı No :82, Fatih	2897144	4101587	33	9
+Özel Moodist Hastanesi	Çeçen Sok. No:52, Üsküdar	2905348	4100214		9
+Özel Duygu Hastanesi	Cengiz Topel Caddesi 167, Gaziosmanpaşa	2890110	4107151	5	9
+Özel Bilge Hastanesi	56. Sk. No: 2, Gaziosmanpaşa	2890740	4106955	5	4
+Yaka Özel Dürümcü	Yaka Cd. 8/A, Meram	3245667	3787092	1	9
+Özel Odak Hastanesi	İzmir Bulvarı 18, Merkezefendi	2909334	3778493		9
+Garanti Ozel Servis	Horozluhan Mahallesi, Selçuklu	3251756	3793372	27	9
+Özel Gürlife Hastanesi	Akınsel Sk. No:1, Tepebaşı	3053510	3979525	5	9
+Özel Gürçağ Anaokulu	3072. Sokak 43, Çankaya	3265960	3986870	10	9
+Özel Ömür Hastanesi	Ova Sokak 3, Seyhan	3527449	3698803		9
+Özel Adana Dental	Toros Cd. Feriha Yalçın Apt No:22/A D:22/A, Seyhan	3532888	3700199	6	9
+Özel Koru Hastanesi	1450. Sk. No:13, Çankaya	3281216	3990249	5	4
+Özel Bilgi Hastanesi	Batı Blv No:99, Yenimahalle	3271624	3995024	5	9
+Ozel Doskaya Dershanesi	Uğur Mumcu Blv. No: 92/1, Ceyhan	3581568	3701037	10	9
+Ozel Dermiss Poliklinigi	Bahar Cd. Çırağan apartmanı B blok 29/A, Melikgazi	3551521	3872826		9
+Özel Ankaralife Polikliniği	Tuna Cd. 5/4, Çankaya	3285545	3992337	5	9
+Özel Gülbahçe Anaokulu	Derya Cd. No:20, Yıldırım	2909120	4021070	10	9
+Özel Natomed Hastanesi	Natoyolu Caddesi 55, Mamak	3290805	3991988	5	9
+Özel Atakent Hastanesi	Mahallesi, Ufuk Sk. No:7, Yalova	2925813	4064276	5	9
+Özel Zarafet Okulları	Aktaş Sokak No: 20, İnegöl	2953166	4009862	10	9
+Özel ALEV Okulları	Kadir Ova Caddesi 58, Çekmeköy	2932273	4108922	10	9
+Özel Sezin Okulu	Ulubatlı Hasan Cd. No:18, Çekmeköy	2918444	4102398	10	9
+Caner Ozen College	Bağcı Cd. No:96, Keçiören	3282130	3998768	10	9
+Özel Beyhekim Hastanesi	Beyhekim Sk. No:10, Adapazarı	3041382	4076696	5	9
+Özel Ada Palmiye	Adnan Menderes Cd. 13/101, Adapazarı	3040290	4077198	6	9
+Özel Çağsu Hastanesi	D100, Düzce	3118249	4083233	5	4
+Özel Tunara Polikliniği	Şehit Pamir Caddesi 22, İskenderun	3617050	3658987		9
+Özel Emek Hastanesi	Şakir Sabri Cd. no:13, Şehitkamil	3735063	3707413	5	9
+SİVas ÖZen Kebap	Atatürk Blv. No:48, Sivas	3702147	3974858	1	9
+Özel Deva Hastanesi	Tüfekçi Yusuf Bulvarı 98, Şahinbey	3739466	3706420	5	9
+Özel Meydan Hastanesi	Atatürk Mah. Şehit Nusret Cad. Haliliye, Eyyübiye	3879064	3715987		9
+Özel Şanmed Hastanesi	Yunus Emre Caddesi 76, Haliliye	3881351	3717369	5	9
+Özel Academia Hastanesi	Prof. Selçuk Atilla Cad No 4 D:1, Karaköprü	3881286	3717996	5	9
+Özel Sultan Hastanesi	Turgut Özal Blv. No:50, Bağlar	4020468	3793119	5	9
+Özel Bağlar Hastanesi	Nükhet Coşkun Cd. 89/A, Bağlar	4020783	3791845	5	9
+Özel Bilge Okulları	Elmalı Sokak 3, Güneysu	4061583	4097729	10	9
+Özel Güneş Koleji	Adnan Menderes Mahallesi 89.Sokak No:57, Güneş Koleji, Palandöken	4124512	3988588	10	9
+Özel Çeşme Bilgiç Koleji	3092. Sk, Çeşme	2630949	3833201	10	4
+Çanakkale İl Özel İdaresi	Atatürk Cd. No:215, Çanakkale	2641114	4012055		9
+Edirne Il Ozel Idaresi	İstasyon Cd, Edirne	2658472	4165869		9
+Dermatolog Dr. Melda Ozekinci	Atatürk Blv. Gökay Plaza No: 23/11, Konyaaltı	3065163	3687990		9
+Ozel Asmali Konak Huzurevi	836. Sk. No:12, Konyaaltı	3064283	3688368	28	4
+Özel Minik Nergizler Anaokulu	Mustafa Kemal Blv. No:188 48300, Fethiye	2912416	3664854	10	9
+Özel Opera Yaşam Hastanesi	629. Sokak 16, Muratpaşa	3069874	3690168	5	9
+Özel Mersin Akademi Hastanesi	Menteş, Menteş Mah. Barbaros Cd, 140.Sk, No:105, Yenişehir	3458249	3679227	5	9
+Özel Mersin Yenişehir Hastanesi	Güvenevler Mah. 20.Cad No:4 Forum Karşısı, Yenişehir	3459193	3678302	5	9
+Özel Mersin Ortadoğu Hastanesi	Vali Şenol Engin Caddesi 11, Mezitli	3454819	3676376	5	9
+MEV Ozel Guzelbahce Koleji	Müzeyyen Senar Cd. No:42, Güzelbahçe	2688487	3836550	10	9
+Özel Kuşadası Gözde Hastanesi	Kuşadası	2726520	3786627		4
+Özel Egemed Kuşadası Hastanesi	No:21, Ant Sk, Kuşadası	2726800	3786010	5	9
+Ozel Mavisehir Okyanus Ilkokulu	Anadolu Cad, 6311. Sk. 6311 Sok, Karşıyaka	2708507	3848233	10	9
+Dünya Özel Eğitim Merkezi	Gazeteci Rauf Lütfü Aksungur Sokak 28, Karşıyaka	2712272	3845673	10	9
+Alsancak Özel Novar Polikliniği	Alsancak, Dr. Mustafa Enver Bey Cd. No:1/1 D:11, Konak	2713942	3843298	5	9
+Özel Çankaya Tıp Merkezi	Gazi Blv. No:56 D:58, Konak	2713578	3842415	5	9
+Özel Ege City Hospital	Gaziler Cd No:472, Konak	2716818	3842429	5	9
+Özel Derman Tıp Merkezi	5453. Sk. No:24 Çamdibi, Bornova	2719040	3843325	5	9
+Özel Çocuk Durağı Anaokulu	174. Sk. No:26, Bornova	2721184	3846215	10	4
+Izan Ozel Saglik Hastanesi	Hayıtlı Sk. Mah N:21, Milas	2778138	3730745	5	9
+Aydın Özel Virgo College	Güneybatı Otoyol Cd. No:12, Efeler	2780487	3784419	10	9
+Özel Menderes Sürücü Kursu	A/B 27 2017. Sokak Kurtuluş Mahallesi, Efeler	2784242	3784430	10	9
+Ozel Aydın Goz Hastanesi	Muğla Bulvarı 40, Efeler	2784332	3782996	5	9
+Özel Harmoni Yetenek Kursu	Temizel Sk. No:4 D:B, Nilüfer	2890410	4022589	10	9
+Özel Bursa Kültür Okulları	322.Sokak 18/A, Nilüfer	2891998	4022405	10	9
+Ozel Kutup Isiklari Anaokulu	214. Sk. No: 09, Nilüfer	2892990	4021979	10	4
+Özel Bursa Aydın Okulları	Demirci Yolu Cd. No:50, Nilüfer	2893638	4018597	10	9
+Özel Altıparmak Sürücü Kursu	Altıparmak Caddesi 55, Osmangazi	2905256	4018986	10	9
+Özel Pedmer Tıp Merkezi	220, İzmir Yolu Cd, Nilüfer	2895737	4021369	5	9
+Özel Denizli Tekden Hastanesi	Karcı Yolu Caddesi 57, Merkezefendi	2906975	3778071	6	9
+Özel Kıraç Dental Clinic	Cumhuriyet Cd No:39, Esenyurt	2865497	4103756	6	9
+Özel Esenşehir Tıp Merkezi	Doğan Araslı Blv. No:197, Esenyurt	2867486	4104482	5	9
+Özel Kaş Tıp Merkezi	Üsküp Cd No:48, Bağcılar	2882685	4103575	5	9
+Özel Şafak Hastanesi Bağcılar	Velioğlu Caddesi 77, Bağcılar	2884614	4104647	6	9
+Özel Çorlu Vatan Hastanesi	Esentepe, Deva Sokak 11/A, Çorlu	2784917	4114852	5	9
+Özel Mete Sürücü Kursu	Helvacı Sk. no:4, Silivri	2824530	4107454	10	9
+Özel Mete Sürücü Kursu	Pınar Blv no:51 Kat 3, Kapaklı	2797470	4132976	10	9
+Özel Etkin Eğitim Kurumu	İncirli Cd. No:25 D:5, Bakırköy	2887226	4098450	10	9
+Akdeniz Ozel Kiz Yurdu	Molla Gürani Cd. No:39, Fatih	2894197	4101301	4	9
+Özel Çarşamba Tıp Merkezi	Manyasizade Cd. No:18, Fatih	2894811	4102633	5	9
+Özel Sultan Fatih Koleji	Yahyazade Sk. No:7, Fatih	2894385	4102795	10	9
+Özel Acıbadem Anadolu Lisesi	Itırlı Sk. No:1, Kadıköy	2904303	4100199	10	9
+Özel Esayan Ermeni Lisesi	Beyoğlu	2898406	4103507	10	4
+Özel Halıcıoğlu Tıp Merkezi	Kumbarahane Cd. No:46, Beyoğlu	2894581	4104480	5	9
+Ozel Yagmur Surucu Kursu	2, Girne Cad. No:39, Kağıthane	2897344	4109296	10	9
+Özel Tarkmancas Ermeni İlkokulu	Taş Basamak Sk. No:44, Beşiktaş	2902323	4104974	10	9
+Özel İbrahim Özkan ADSP	Özel İbrahim ÖZKAN Ağız ve Diş Sağlığı Polikliniği, Cumhuriyet Cd., Gölhisar	2950779	3714281	6	9
+Özeren Grand Hotel and Spa	Namık Kemal Cd. No:5, Burdur	3028088	3771905	4	9
+Özel Muruvvet Evyap Okullari	Sarıyer	2904265	4117658	10	4
+Ozel Bogazhisar Egitim Kurumlari	Vakıf Sk. No:1, Sarıyer	2904603	4117776	10	9
+Ozel Yaylali Goz Hastanesi	No 21, 495. Sk, Merkezefendi	2908167	3778140	5	4
+Denizli Özel Egekent Hospital	Sırakapılar, 495. Sk. No:27, Merkezefendi	2908165	3778110	5	9
+Ozel Denizli Hayvan Hastanesi	Pamukkale Blv. 13/A, Merkezefendi	2912370	3783071	33	9
+Ozel Isparta Bilim Ilkokulu	1559. Sk. No:20, Isparta	3054445	3776053	10	4
+Özel Konya Formkampüs Koleji	Selçuklu, İsmail Kaya caddesi, Sille parsana Mahallesi, Şehit Celal	3246955	3794104	10	9
+Özel Eylül Tıp Merkezi	Tatlıcak Sk. No:7, Selçuklu	3249422	3793041		9
+Uşak İl Özel İdare	Atatürk Bulvarı 102, Uşak	2939102	3867587		9
+Özel Kütahya Uzman Diş	Çinigar Cd. No:9 D:B, Kütahya	2998852	3942542	6	9
+Özel Kütahya Anadolu Hastanesi	Fatih Sultan Mehmet Bulvarı 9, Kütahya	2999310	3941644	5	9
+Eskişehir Özel Şehir Koleji	Ender Sk No:33, Odunpazarı	3055523	3973367	10	9
+Özel Anasultan Özel Eğitim	Dumlupınar Bulvarı 5, Kütahya	3002607	3940892	10	9
+Özel Parkhayat Kütahya Hastanesi	Dumlupınar Blv. No:26, Kütahya	3002881	3939493	5	9
+Özel Karaman Selçuklu Hastanesi	860. Sokak 4, Karaman	3322264	3717330	6	9
+Özel Medline Adana Hastanesi	Turgut Özal Blv. No:234, Çukurova	3525439	3705316	5	9
+Aksaray Ozel Devlet Hastanesi	Hacılar Harmanı Mh. E-90 Karayolu Üzeri, Aksaray	3397776	3835739	6	9
+Özel Varlık Anadolu Lisesi	Ayrancı Mahallesi Reşat Nuri Caddesi Nu.:108, Reşat Nuri Cd No:106, Çankaya	3284583	3988967	10	9
+Ankara Özel Yüce Okulları	İsmet Eker Sokak 5, Çankaya	3282585	3984922	10	9
+Özel Kuantum Rehabilitasyon Merkezi	Çankaya	3284190	3993263	6	4
+Özel Karem Sürücü Kursu	Turan Güneş Bulvarı 9, Çankaya	3286421	3987664	10	9
+Özel HRS Kadın Hastanesi	Güneş Sk. No:14, Çankaya	3285733	3989925	5	9
+Ozel Medicabil Yildirim Hastanesi	Ankara Yolu Cd No: 324-1, Yıldırım	2911508	4019141	5	9
+Ozel Demirtas Surucu Kursu	Kurtuluş Cd. No:4, Osmangazi	2909296	4027137	10	9
+Özel Becanlar Kız Yurdu	Yalova Vergı Daıresı, Rahmi Üstel Caddesi 11	2926172	4064907	4	9
+Özel Göktürk Eğitim Kurumları	Hızır Reis Sk. No:4, Maltepe	2915557	4091201	10	9
+Özel Pendik Bölge Hastanesi	Nevbahar Sk No:1, Pendik	2924596	4088278	5	9
+Özel Bilgin Anadolu Lisesi	Işıklar Cd. No:9, Ataşehir	2911373	4098395	10	9
+Özel Ümran Tıp Merkezi	İzzettinbey Sokak 3, Üsküdar	2908064	4102292	6	9
+Özel Günhan Eğitim Kurumları	Mareşal Fevzi Çakmak Cd. No:53, Maltepe	2914056	4091504	10	9
+Özel Beyhan Gülücük Anaokulu	Gün Sokak 20, Beykoz	2908021	4109768	10	9
+Özel Otağtepe Tıp Merkezi	Otağtepe Caddesi 56, Beykoz	2908032	4108994	6	9
+Özel Bando Çocuk Evi	Şehit Burak Kurtuluş Caddesi 130, Ümraniye	2912684	4100114	10	9
+Özel Ümraniye Veteriner Kliniği	Güneş Sokak 15A, Ümraniye	2908979	4102647	33	9
+Özel Fatma Hatun Hastanesi	Gövem Sk, Bolu	3160218	4073283		9
+Özel Çağın Göz Hastanesi	Demokrasi Cd. No:38, İzmit	2996744	4076447	5	9
+Özel Kariyer Kız Yurdu	Turan Güneş Caddesi 21, İzmit	2993602	4076743	4	9
+Ozel Inci Goz Hastanesi	15 Temmuz Blv. No:8, Adapazarı	3040527	4077259	5	9
+Özel Ölçün Anadolu Lisesi	Sait Faik Sk. No: 21, Adapazarı	3040111	4077383	10	9
+Kastamonu Anatolia Özel Hastanesi	Hakkı İnan Cd. 36-1, Kastamonu	3376963	4136635	5	9
+Özel İskenderun Gelişim Hastanesi	Dr. Sadık Ahmet Cd. No:89, İskenderun	3615944	3656494	5	9
+Özel Yeni Hayat Hastanesi	Atatürk Cd. No:395, Osmaniye	3623900	3706175	5	9
+Özel İbn-i Sina Hastanesi	7520. Sk. No:1, Osmaniye	3626276	3708105	5	4
+Özel İlgi Tıp Merkezi	İstiklal Cd. No:9, İlkadım	3633109	4129066	5	9
+Özel Kemal Bayındır Hastanesi	23 Nisan Mah. 34. Sok. No: 35, Şahinbey	3733221	3704781	5	9
+Ozel Malatya Bahcesehir Koleji	Aslanağı sokak, Yeşilyurt	3827726	3831521	10	9
+Özel Malatya Park Hospital	Şefik Tugay Cd. No:15, Battalgazi	3832976	3834489	5	9
+Elazığ Özel Hayat Hastanesi	Tatlı Sokak 1, Elazığ	3922421	3867622	6	9
+Özel Ordu Umut Hastanesi	Zübeyde Hanım Cd. No:218, Altınordu	3789372	4097210	5	9
+Özel Muş Şifa Hastanesi	Kültür Mh 168. Sokak, 168. Sk. No:2, Muş	4149426	3873716	5	9
+Michelin - Emre Özel Otomotiv Euromaster	Yükseliş Mah. Gazi Bulv. 2120. Sok, Antalya	3069465	3691014	28	9
+Hedefim Özel Eğitim ve Rehabilitasyon Merkezi	2501. Sk. No:46, Kepez	3070642	3692955	10	4
+Ozel Alanya Sifa Tip Merkezi	Sugözü Cd. Zeki Emmi Apt B Blok No:46, Alanya	3199409	3655254	5	9
+Ozel Alaiye Beyaz Dis Poliklinigi	Şekerhane Mah. Halimağa Cd. Lale Plaza İş Merkezi No:6, Alanya	3200020	3654538	6	9
+Ozel Bati Anadolu Central Hospital	Smyrna Meydanı, Zeki Yavaş Sk. No: 2 D:2, Bayraklı	2716685	3846084	5	9
+Özel Karşıyaka Piri Reis Okulları	6311. Sk. No: 8, Karşıyaka	2708732	3848183	10	4
+Özel Metropol Aliağa Tıp Merkezi	252. Sk. No: 6, Aliağa	2697629	3880138	5	4
+Özel İlk Kurs Eğitim Merkezi	1898. Sk. No:39, Bayraklı	2716850	3846177		4
+ÖZEL Salihli CAN Sürücü KURSU	20/1. Sokak 12, Salihli	2813748	3848598	10	9
+Dolunay Özel Eğitim ve Rehabilitasyon Merkezi	Dolunay Sokak 8, Fatsa	3745407	4106982	10	9
+Özel Dadyan Ermeni İlköğretim Okulu	Mabet Sok. No:18, Bakırköy	2887423	4097691	10	9
+Ozel Emine Ornek Ilkogretim Okulu	12. Sk. no:2/2, Mudanya	2890847	4028847	10	4
+Muğla Açı Özel Öğretim Kursu	Hacı Şerif Ağa Sk. NO:19, Menteşe	2836647	3721585	10	9
+Özel Gönül Meyveleri Kreş ve Anaokulu	1. Ak Sk. No:10, Osmangazi	2897592	4024253	10	4
+Özel Tekirdağ Star Medica Hastanesi	Cengiz Topel Meydanı No:10, Süleymanpaşa	2751177	4097851	5	9
+Denizli Çamlık Özel Eğitim Okulu	Bahçeli Evler Caddesi 10, Merkezefendi	2903215	3777550	10	9
+İSTEK Özel Bilge Kağan Okulları	​Şenlikköy Mah. Florya Cad. No:2 Florya, Bakırköy	2878993	4097370	10	9
+Denizli Lider Arti Ozel Ogretimevi	Tuna Cd. No : 27/A, Merkezefendi	2902950	3778214	10	9
+Özel Damla Bale ve Müzik Okulu	Şehit Yılmaz Özdemir Caddesi 5, Küçükçekmece	2878572	4104175	10	9
+Özel Eğitim Adası İlkokulu & Anaokulu	Turgut Reis Cd. No:1, Silivri	2826645	4107367	10	9
+İSTEK Özel Kaşgarlı Mahmut Okulları	Eski Edirne Asf. No:512, Sultangazi	2886471	4109084	10	9
+Beylikdüzü Özel Eğitim ve Rehabilitasyon Merkezi	Doğuş Sk. No:8, Beylikdüzü	2860161	4099217	10	9
+Özel Mavi Umut Kazlıçeşme Okulları	10. Yıl Cd. No: 41, Zeytinburnu	2891957	4100060	10	9
+Özel Feriköy Ermeni İlkokulu ve Ortaokulu	Çobanoğlu Sk. No:4, Şişli	2898179	4105335	10	9
+İstek Özel Atanur Oğuz Okullari	Gazi Umur Paşa Sk. No:26, Beşiktaş	2901220	4105952	10	9
+Algı Özel Eğitim ve Rehabilitasyon Merkezi	Otello Kamil Sk. No:6, Şişli	2900218	4106841	10	9
+Ozel Yeni Nesil 2000 Anaokulu	Hunca Cd. No:16, Sarıyer	2899730	4118004	10	9
+Türkiye İş Bankası Etiler Özel Bankacılık	Yıldızçiçeği Sokağı No:22, Beşiktaş	2903268	4108115	12	9
+Ozel Acar Fizik Tedavi Merkezi	Değirmen Sk. No:17, Odunpazarı	3052081	3977390	5	9
+Akdemir Özel Eğitim ve Rehabilitasyon Merkezi	İmam Gazali Cd. No:11, Kütahya	3004578	3938523	10	9
+Özel Başak Çocuk Tıp Merkezi	Cumhuriyet Blv. No:152 D:A, Aksaray	3402779	3838039	5	9
+Özel Çukurova Aile Danışma Merkezi	G2 Göktekin Apartmanı, 79141. Sk. No:57, Çukurova	3530598	3704528		9
+Odtü Geliştirme Vakfı Özel Lisesi	İhsan Doğramacı Bulvarı 5A, Çankaya	3276842	3990381	10	9
+Özel Fırat Kız Öğrenci Yurdu	Karacabey Sk. No:12, Altındağ	3286921	3993205	4	9
+Yarımca Artı Özel Öğretim Kursu	Mehmet Akif Ersoy Cd. No:131a, Körfez	2975391	4076986	10	9
+TEV İnanç Türkeş Özel Lisesi	4126. Sokak 25, Gebze	2948304	4078078	10	9
+Çamlıca Özel Eğitim ve Rehabilitasyon Merkezi	Alemdağ Yan Yolu 16, Üsküdar	2908007	4102391	11	9
+Mimosa Özel Eğitim ve Rehabilitasyon Merkezi	Atatürk Caddesi, Nane Sk. No:6, Maltepe	2914261	4093892	10	9
+Paksoy Özel Eğitim ve Rehabilitasyon Merkezi	Yunus Emre Cad. Mimar Sinan Mah. Tepe Sk. No:4, Pursaklar	3289034	4003397	10	9
+ÖZel Kumlu SÜRÜCÜ Kursu DerİNce	Dernek Sk. No:15 Kat:2, Derince	2983193	4075744	10	9
+Özel İlgi Çocuk Tıp Merkezi	Demokrasi Cd. No:10, İzmit	2996814	4076667		9
+Ilkadimlar Özel Eğitim Ve Rehabilitasyon Merkezi	Kemal Çetindağ Sokak 4, Ereğli	3141482	4129074	10	9
+Özel Echomar Hastanesi Acil Servis	Şht. Ömer Halisdemir Blv Yan Yolu No:18, Ereğli	3143154	4127358	6	9
+Özel Düzce Oyna ve Öğren Anaokulu	Prestij Konutları, Site İçi No:29, Düzce	3117422	4086541	10	9
+Varyant Özel Eğitim ve Rehabilitasyon Merkezi	3040. Sk. No:4, Atakum	3624549	4134895	10	4
+Özel Şenova 2 Sürücü Kursu	Sarayönü Cd. 63/4, Eyyübiye	3879079	3715333	10	9
+Özel Çanakkale İnci Kız Öğrenci Yurdu	Teoman Alpay Cd. NO:2/1, Çanakkale	2641501	4016120	4	9
+Özel Keşan Özel Eğitim ve Rehabilitasyon Merkezi	Mahallesi, Cihan Sk. No:7, Keşan	2663162	4085987	10	9
+Özel Akdeniz Şifa Konyaaltı Tıp Merkezi	Atatürk Bulvarı 81, Konyaaltı	3064248	3687335	5	9
+Ozel Dincalya Agiz ve Dis Sagligi Poliklinigi	Güvenlik Mahallesi Vatan Bulvarı, 282. Sk. 45/B, Muratpaşa	3068316	3690477	6	9
+Ozel Empati Ozel Egitim ve Rehabilitasyon Merkezi	662. Sk. No:24, Muratpaşa	3069617	3690437	10	4
+Alanya Maviay Ozel Egitim ve Rehabilitasyon Merkezi	Azaklar Sk. No:7, Alanya	3200013	3654817	6	9
+Moon Ozel Agiz ve Dis Sagligi Poliklinigi	Fabrika Cd. 14/2, Alanya	3204749	3654180	6	9
+Özel Esma Özel Eğitim ve Rehabilitasyon Merkezi	Bahçelievler mah. 5030 sokak No:2, Manavgat	3143480	3678535	10	9
+Özel Çağlayan Ağız Ve Diş Sağlığı Polikliniği	Taşocağı Caddesi 50A, Kağıthane	2898444	4107655	6	9
+TSK Ozdere Ozel Egitim Merkezi Komutanligi	Menderes	2707143	3803227		4
+Özel Şifa Ağız ve Diş Sağlığı Polikliniği	Atatürk Blv. No:166, Didim	2726690	3737298	6	9
+Ozel Estetik Agiz ve Dis Sagligi Poliklinigi	Gazi Blv. No:31/A, Uşak	2941066	3867078	6	9
+Ozel Ilke Agiz ve Dis Sagligi Poliklinigi	Halide Edip Adıvar Cd. No:22, Üçyol, Konak	2712238	3840422	6	9
+Özel Smyrna Ağız ve Diş Sağlığı Polikliniği	283/14. Sk, Bayraklı	2718519	3845616	6	4
+Özel Ceylan Sürücü Kursu / Aydın-Merkez	Vali Konağı Caddesi 50, Efeler	2783911	3784123	10	9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758554	3868715		9
+Özel Arya Deluxe Kız Öğrenci Yurdu	Doğu Gazi Bulvarı 202, Efeler	2785781	3784785	4	9
+Şükrü Balcı Özel Eğitim ve Rehabilitasyon Merkezi	Atça Mahallesi şehit uzman onbaşı Ufuk DEMİRKIRAN Bulvarı no3/1, Sultanhisar	2821378	3789458	10	9
+Özel Mola Ağız ve Diş Sağlığı Polikliniği	Vatan Sokak No: 2, Alaşehir	2851884	3835809	6	9
+Yeni Gün Özel Eğitim ve Rehabilitasyon Merkezi	4. Aycan Sk. No:2, Osmangazi	2897771	4023987	10	9
+Özel DM Ağız ve Diş Sağlığı Polikliniği	Sanayi Cd. No:173 D:F, Nilüfer	2898397	4023032	6	9
+Özel Dilek Ağacı Gündüz Bakım Evi	429/1. Sk. no:57, Merkezefendi	2905572	3777521	10	4
+ODTÜ Geliştirme Vakfı Özel Denizli Okulları	4001. Sk. No:36, Merkezefendi	2901978	3777397	10	4
+Ozel Ozgun Yetenekler Anaokulu ve Oyun Grubu	Tevfikbey Mahallesi, Süreyya Sokak Tevfik Bey Profesör Doktor M., Küçükçekmece	2879657	4100827	10	9
+Ozel Mavi Umut Ilkokulu - Yenibosna Subesi	Gamze Sk. No: 1, Bahçelievler	2882901	4101254	10	9
+Özel Silivri Amerikan Kültür Dil Kursu	Havuzlu Kahve Sk. 5b Kat 4, Silivri	2824619	4107342	10	9
+Özel Eser Özel Eğitim ve Rehabilitasyon Merkezi	Uysal Sokak 4, Başakşehir	2880853	4111533		9
+Nefus Nakipoğlu Özel Eğitim Uygulama Okulu	İncirli Yolu Sk. No:18, Bakırköy	2887862	4099389	10	9
+Özel Eliz Ağız Ve Diş Sağlığı Polikliniği	Koyuncu Sk. No:20/A Kat:1, Fatih	2893058	4101621	6	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Özel İstanbul Medipol Hastanesi Acil Servisi	Özel İstanbul Medipol Hst. No:1, Kadıköy	2903395	4100488	6	9
+Ozel Naturadent Agiz ve Dis Sagligi Poliklinigi	Eski Edirne Asf. No:80 D:1, Gaziosmanpaşa	2890190	4106264	6	9
+Özel Deltadiş Ağız ve Diş Sağlığı Polikliniği	BLN Levent, Talatpaşa Cd. no:80/A, Şişli	2900230	4107880	6	9
+Garanti BBVA Levent Ozel Bankacilik Subesi	Büyükdere Cd. No:199, Şişli	2900949	4108043	12	9
+Özel DentalClinic Ağız ve Diş Sağlığı Polikliniği	Levent, Akçam Cd No:20 K:2 D:3 4, Kağıthane	2900931	4108667	6	9
+Özel Sadem Ağız ve Diş Sağlığı Polikliniği	491. Sk. No:5, Merkezefendi	2908198	3778161	6	4
+Özel Yiğit Ağız ve Diş Sağlığı Polikliniği	Şair Seyfi Sk. No:10/A, Selçuklu	3248031	3788746	6	9
+Özel Elifana Çocuk Sagligi ve Hastaliklari Merkezi	Atatürk Blv. No:161, Odunpazarı	3050962	3976448	5	9
+Eskişehir Fi Sanat Merkezi (M.E.B Özel )	Tekstil Sk. No:9, Odunpazarı	3048541	3976762	21	9
+Özel Oldcitydent Ağız Ve Diş Sağlığı Hastanesi	Yüceler Sokak 9, Tepebaşı	3052333	3977641	6	9
+Ozel Canparem Anaokulu ve Etimesgut Anaokul Kres	1633. Sk, Etimesgut	3261168	3993624	10	4
+Özel Çınar Huzurevi ve Yaşlı Bakım Merkezi	2129. Sk. No:15, Çankaya	3276936	3991303	28	4
+Özel Adem Ceylan Final Teknik Koleji	Yıldırım Cd. No:2, Gebze	2943285	4083522	10	9
+Özel Aydosdiş Ağız ve Diş Sağlığı Polikliniği	Şanlıurfa Cd. No:62, Sultanbeyli	2926046	4096728	6	9
+Özel Diafiz Fizik Tedavi ve Rehabilitasyon Merkezi	Güzelkent Mah. Lozan Barışı Cad. 720. Sok. No 2, Eryaman ANKARA, Etimesgut	3260419	3998867		9
+Özgür Adımlar Özel Eğitim ve Rehabilitasyon Merkezi	Ada Caddesi 486, Akyazı	3061958	4069709	10	9
+Ozel Teras Agiz ve Dis Sagligi Poliklinigi	İdealist Kent Cd. No: 5 D:13, Ümraniye	2918018	4101380	6	9
+Özel İzmit Bilgi Köprüsü Eğitim Kurumları	Konak Sokak 13, İzmit	2996644	4076517	10	9
+Özel Mavi Ağız ve Diş Sağlığı Merkezi	ÖZEL MAVİ AĞIZ ve DİŞ SAĞLIĞI MERKEZİ, Demokrasi Cd. No:22, İzmit	2996809	4076604	6	9
+Özel Marka Ağız ve Diş Sağlık Merkezi	Arastapark AVM, Akasyalar Cd. No:24/1-11, İzmit	2997588	4076738	6	9
+Özel Erdem Yükseköğretim Kız Öğrenci Yurdu	Efsa Nur Sokak 1, Karabük	3264762	4121997	4	9
+Daylight Samsun Özel Eğitim ve Rehabilitasyon Merkezi	773. Sk. no:21, Atakum	3627822	4132215	10	4
+Ozel Iz Ozell Egitim ve Rehabilitasyon Merkezi	34, Nur Sk, Ünye	3731217	4111359	10	9
+Giresun Valiliği Özel Giresun Bakım Merkezi	Baltama Sanayi Caddesi 222, Giresun	3834592	4089012	6	9
+Özel Mersin Fizyomed Fizik Tedavi ve Rehabilitasyon Merkezi	1610. Sk. No:4, Yenişehir	3461052	3678963	6	4
+Özel Avrupadent Güzelbahçe Ağız ve Diş Sağlığı Polikliniği	Mithatpaşa Cd. No:108/B, Güzelbahçe	2689140	3837824	6	9
+Ozel Fatma Cigdem Ozel Egitim Ve Rehabilitasyon Merkezi	Bahattin Tatış Sk. No:4, Konak	2710004	3840507	10	9
+MEB ÖZEL Berna Özdoğan Güzel Sanatlar Merkezi	İnönü Cad. No 459/B Turan Bey Apt. Susuzdede/Hatay, Karabağlar	2709706	3839924	10	9
+Özel Güre Huzur Evi ve Yaşlı Bakım Merkezi	ÇAMLIBEL MAHALLESİ ZÜBEYDE HANIM CADDESİ NO : 3 GÜRE, Edremit	2686991	3958684	28	9
+Özel Klinik Aydın Ağız ve Diş Sağlığı Polikliniği	İzmir Blv. no:31/15, Efeler	2784049	3783821	6	9
+Özel Mutlu Gelişim Özel Eğitim Rehabilitasyon Merkezi	Kazım Karabekir Caddesi 11, Alaşehir	2850384	3835540	10	9
+Atadent Balikesir Ozel Agiz ve Dis Sagligi Poliklinigi	100. Yıl Teknik Lisesi Cd. No:99/A, Altıeylül	2789899	3962881	6	9
+Tarihi Ozel Bahce Sebze Meyve Selamet Subesi	Gazi Cd. No:152, Osmangazi	2907291	4020482	33	9
+Özel Çağdaş Yaşam Ağız ve Diş Sağlığı Polikliniği	Konak Mah, Nilüfer	2898124	4020932	6	9
+Fibabanka Bakırköy Şubesi / Bakırköy Özel Bankacılık Merkezi	Aydın İşhanı, İncirli Cd. No:90, Bakırköy	2887009	4099310	12	9
+Istanbul Notre Dame de Sion Fransız Özel Lisesi	Cumhuriyet Cd. No:127, Şişli	2898623	4104472	10	9
+Kickboks, Boks Özel Ders Etiler - Harun Gün	Bliss Hair Design Bayan Kuaförü, Peker Sokak 5, Beşiktaş	2902172	4107546	24	9
+Ozel Beymer Tip Merkezi Fizik Tedavi ve Rehabilitasyon	Devlet Hastanesi Arkası Üst Geçit bitimi, 384/2 No:4/A, Merkezefendi	2907617	3778288	6	9
+Özel Kütahya Dumlupınar Ağız ve Diş Sağlığı Polikliniği	Atatürk Blv. No: 18 / A, Kütahya	2998740	3942164	6	9
+Ozel Yakup Andac Agiz ve Dis Sagligi Poliklinigi	Cemalpaşa Mah. Toros Cad. No: 8 Kardeşler Apt A Blok Kat: 1 D: 2, Seyhan	3533131	3700253	6	9
+Özel Yenidoğan İlgi Özel Eğitim ve Rehabilitasyon Merkezi	Veysel Karani Cd. No:303, Sancaktepe	2925945	4100758	10	9
+Ozel Eryaman Dentestetik Agiz ve Dis Sagligi Poliklinigi	285. Sk. Dolphin İş Merkezi (Eryaman Evleri No:3/42, Etimesgut	3262218	3997409	6	9
+Ozel Eryaman Baskent Agiz ve Dis Sagligi Poliklinigi	1419. Cd. No:18, Etimesgut	3265761	3996892	6	4
+Ozel Duzce Gunes Ozel Egitim ve Rehabilitasyon Merkezi	İstanbul Cd. No:239, Düzce	3112965	4084120	10	9
+Özel Klinik 27 Ağız ve Diş Sağlığı Polikliniği	Maraşal Fevzi Çakmak Blv. No:90-B, Şehitkamil	3735665	3707485	6	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+Özel Arnavutköy Uzman Eğitimciler Özel Eğitim ve Rehabilitasyon Merkezi	Vahdet Sokak No:6, Arnavutköy	2872634	4120301		9
+Uskudar Ahmet Yuksel Ozemre Agiz ve Dis Sagligi Merkezi	Prof. Dr. Beynun Akyavaş Cd. No:94, Üsküdar	2906844	4105251	6	9
+ÖZel EtİLer Elev EĞİTİM Vakfi Ted Ad Okullari	Yeşim Sk. NO: 4 D:6, Beşiktaş	2902605	4107893	10	9
+Özel Gebze Mavi Rota Özel Eğitim ve Rehabilitasyon Merkezi	574. Sk. No:11/1, Gebze	2940930	4079230	10	4
+Motrio Servisi Sadrettin Şengül Otomotiv Renault & Dacia Özel Servisi	İzmir Yolu Cd No:329, Nilüfer	2891277	4021347	27	9
+Esas Oto VAG Grup DSG Onarım Merkezi Özel Servis	Turhan Cemal Beriker Blv. No: 342, Seyhan	3527560	3699532	27	9
+Hiperox Özel Ayak Sağlığı Ve Zor Yara Hiperbarik Oksijen Tedavi Merkezi	Avni Tolunay Cd. No:38 C/D, Muratpaşa	3072721	3687600	5	9
+MEB Ozel Zeybek Sanat Bale Dans ve Muzik Okulu - Ucyol Subesi	324. Sk. No:27/B, Konak	2711562	3840548		4
+Ozeller	Sağduyu Cd. No: 56, Mamak	3295959	3990466	33	9
+Özen Pide	Sakızlı Çeşme Sk. No:58, Çanakkale	2640605	4014527	1	9
+Özel Et	430. Sk. No:12 / A, Konyaaltı	3063401	3686632		4
+Özen Peyzaj	Özen Yapı, 687. Sk. Eski Sanayi Sitesi No:12, Kepez	3069329	3690620	33	9
+Özer İnşaat	Adnan Menderes Blv. no 111, A, Didim	2725791	3737087		9
+Ozen Optik	Kunduracılar Cd. No:42/C, Ortahisar	3972940	4100613	33	9
+Özer Kuaför	Alsancak Plevne Bulv, Kardeşler Apt 9/F D:34, Konak	2714126	3843105	33	9
+Özerdem Rulman	2824. Sk. 1.sanayi Sitesi No: 28, Konak	2717419	3843173		9
+Özenen Pide	Günebakan Cd. no:100, Efeler	2782601	3784428	1	9
+Özen Lokantası	Şht. Komiser Günaydın Sok. No:135, Zeytinburnu	2890424	4098972	1	9
+Özer Kırtasiye	Hal Caddesi 26A, Bandırma	2797452	4035386	33	9
+Özen Motor	Süleyman Bey Cd. No:51, Bozüyük	3004284	3990463	33	9
+Özen Motor	Pazar Mahallesi, Eczane Sokak No:20 Şuhut, Afyonkarahisar	3054530	3853246		9
+Özerbey baklavaları	1828. Sk. no:32/b, Esenyurt	2866710	4101622	33	4
+Özel Köfte	Olgunlar Sokağı 19/C, Bakırköy	2887409	4099525	1	9
+Ozel Clidenta	No:22, Yoğurtçu Parkı Cd, Kadıköy	2903311	4098643	6	9
+Ozenir Kuafor	Selmanipak Cad. No:19 D:2, Üsküdar	2901680	4102524	33	9
+Özel Firin	Talatpaşa Cd. No:351, Kağıthane	2898924	4108284	33	9
+Özerler Kuyumculuk	Sarayköy Cd. No:6, Merkezefendi	2908398	3778484	33	9
+Özemek Mobilya	Çamkoru Sk. No:12, Selçuklu	3251046	3791603	33	9
+Ozen Ocakbasi	Sait Akman Cd. No:53, Ceyhan	3581163	3702446	1	9
+Ozenler Kebap	Sabri Taşkın Cd. No:9, Pendik	2922954	4087820	1	9
+Özelsin Koleji	Ahmet, Ahmet Pembegüllü Blv. No:79/1, Gebze	2944210	4078942	10	9
+Özel Nadire	Çamoluk Sok. No:10, Maltepe	2910355	4094853	10	9
+Foto Ozen	NO 319, Çark Cd, Serdivan	3036934	4077295		9
+Renault Özerler	Profesör Doktor Muammer Aksoy Caddesi 10, Zonguldak	3147612	4126497	33	9
+Akıncı Özel Güvenlik	Büyük Hamam Sk. No:26, Çanakkale	2640492	4014536		9
+Ozel Marmaris Denizcilik	170. Sk. No:25, Marmaris	2825529	3684958	10	4
+Özel Medikum Hastanesi	Merkez Sokak No:2, Kumluca	3027715	3636772	5	9
+Özel Rüyalar Anaokulu	Yıldırım Beyazıt Cd. no 17/B, Muratpaşa	3069677	3691262	10	9
+Özel Işıklar Ortaokulu	19 Mayıs Cd. No:26, Muratpaşa	3071262	3687821	10	9
+Özel Köni Polikliniği	1453. Sk. Çimen Daran Sitesi, Muratpaşa	3072453	3687031	33	9
+Özel Envar Koleji	1601. Sokak 28, Muratpaşa	3073857	3688591	11	9
+Ozel Icel Koleji	1731. Sk. No:15, Yenişehir	3460297	3679724	10	4
+Özel Esteline Polikliniği	Forum AVM Açık Otopark Karşısı, 1943. Sk. No.6, Yenişehir	3458730	3678738	6	9
+Özel Akdeniz Hastanesi	1571. Sokak, Manavgat	3141290	3678518	5	9
+Özel Akdeniz Hastanesi	8151 Sok No:10, Manavgat	3143988	3677013	5	9
+Özen Bayan Kuaförü	60. Sokak 4B, Gaziemir	2713067	3831828	33	9
+Özel Balım Anaokulu	11/3. Sk. No:14 A, Gaziemir	2713226	3832156	10	4
+Özel Heraderma Polikliniği	Sevgi Sk. No:6A, Narlıdere	2702785	3839209		9
+Özel Çakabey Okulları	154. Sk. No:1/A, Çiğli	2695806	3849287	10	4
+Ozen Driving Course	Özen Sürücü Kursu, Eski İzmir Cd. No:325/2, Karabağlar	2711560	3838598	10	9
+ÜSTÜN ÖZEL Eğitim	6783. Sokak 39, Çiğli	2707914	3848954	10	9
+Özel Çakıltaş Anaokulu	1757. Sk. No:22, Karşıyaka	2711083	3845438	10	4
+Özel Balböceği Anaokulu	Siteler Mahallesi, 9 Eylül Caddesi, 469 Sokak No:14A Myvista Sitesi, Aliağa	2695681	3878804	10	9
+Özel Toprak Anaokulu	Hürriyet Caddesi 280/1, Aliağa	2697857	3881008	10	9
+Özel Sağlık Hastanesi	Işılay Saygın Sokağı no:23, Konak	2714913	3843248	5	9
+Özel Polen Anaokulu	101/2 St Profesörler Sitesi No:15, Bornova	2723927	3846677	10	9
+Özel Saygın Koleji	129/26. Sk No:4, Bornova	2725448	3846541	10	4
+Özel Deniz Anaokulu	270. Sk. No:29, Akhisar	2784921	3892655	10	4
+Ozel Fizyo Elit	535. Sokak 72, Salihli	2814301	3848928	10	9
+Eşme Özeşmeliler Gayrimenkul	Yeşilkavak Cd. No: 35/A, Eşme	2897084	3839778	4	9
+Özel Günışığım Anaokulu	Sümbül Sk. No:42, Karesi	2789126	3966972	10	9
+Özel Egeberk Anaokulu	Hazal Sokak No:3, Nilüfer	2889913	4022466	10	9
+Özel Tohum Anaokulu	Lavanta Sk. No:5, Nilüfer	2889748	4022162	10	9
+Ozel Sayginkent Anaokulu	Temizel Sk. No:13, 16120, Nilüfer	2890080	4022734	10	9
+Özel Zeynep Anaokulu	Ağaçlı Sokak 5, Nilüfer	2890559	4023076	10	9
+Özel Bilfen Anaokulu	Ankara Caddesi No:132 Kordonboyu Mahallesi, İstanbul	2919386	4088687	10	9
+Sadullah Özer İlkokulu	Hacı Sıkıcı Sk, Dursunbey	2862597	3959199	10	9
+Özel Patika Anaokulu	230. Sk. No:28, Nilüfer	2892582	4022607	10	4
+Özel Osmangazi Okulları	Savcı Doğan Öz Caddesi 4/1, Nilüfer	2892592	4021492	10	9
+Özel Dilek Anaokulu	Sağlık Ocağı Sk. No:8 A, Nilüfer	2893881	4018227	10	9
+Özel Nercan Anaokulu	Ali Rıza Bey Cd. No:33/1, Nilüfer	2895983	4022097	10	9
+Özel Emek Polikliniği	Korupark Avm Yönetim Ofisi, Okul Caddesi 27, Osmangazi	2895939	4025436	6	9
+Özel Çocukça Anaokulu	1. Ak Sk, Osmangazi	2897639	4024225	10	4
+Murat Özer İnşaat	Sanayi Cd. no:344, Osmangazi	2898013	4023389		9
+Özel Medicabil Hastanesi	Mudanya Yolu, Küre Sokak 1/A, Nilüfer	2897899	4023354	5	9
+Özel Pelin Anaokulu	Yaygın Sk. No: 15, Osmangazi	2901422	4024602	10	9
+Özel Güneş Anaokulu	Mehmet Akif Ersoy Cd No:18/A-B, Altındağ	3289494	3997078	10	9
+Birey Ozel Ogretimevi	Öğretmenler Cd. No:32/A, Süleymanpaşa	2756523	4098488		9
+Özel Denipollife Hastanesi	Merkezefendi Mahallesi, 29 Ekim Blv. No:156	2905662	3777883	5	9
+Can özel sağlık	Fatih Caddesi 81, Merkezefendi	2907024	3777630	6	9
+Ozel Can Poliklinigi	Merkezefendi	2906985	3777549	5	4
+Özel Sen Anaokulu	Yenişehir Mahallesi 53. Sokak. Servergazi Konutları NO:58/A, Merkezefendi	2904141	3776087	10	9
+Özel istek koleji	732. Sk No:7, 20030, Merkezefendi	2903065	3778804	10	4
+Özel Nurtopu Anaokulu	74. Sokak, Mohaç Cd, Beylikdüzü	2867915	4098975	10	9
+Özel Haseki Koleji	Sanayi Sk. No:37, Avcılar	2870425	4099155	10	9
+Özel Eriş Okulları	Muratçeşme Mah. Yedikule Sok. No:3 Mimarsinan - Büyükçekmece /	2854030	4101618	10	9
+Özel Küçükçekmece Hastanesi	İnönü Cd, Küçükçekmece	2878045	4099971	5	9
+Özel Class Polikliniği	Çimen Sk. No:21, Küçükçekmece	2879561	4099489		9
+Özel Meltem Hastanesi	Ergene Sok. No:52, Güngören	2886725	4101072	5	9
+Özel Çağrı Polikliniği	Maslak Çeşme Caddesi 92, Küçükçekmece	2879703	4102134	6	9
+Özel Tilya Polikliniği	Salih Omurtak Caddesi 14, Çorlu	2783456	4115218	33	9
+Bera Özel Eğitim	1000. Sk No:29A, Bağcılar	2885252	4103718	10	4
+Özel Gülçin Anaokulu	Arabacı Caddesi 8A, Çorlu	2785482	4116077	10	9
+Özer Spor Tesisleri	Eski Edirne Asfaltı Caddesi 828, Sultangazi	2885086	4111670	24	9
+Özel Venüs Polikliniği	Ziyapaşa Bulv. Işıl Apt. No:9, Seyhan	3532026	3699962	33	9
+Özel Kumkapı Polikliniği	Türkeli Caddesi 23, Fatih	2896214	4100567	5	9
+Özel Kadıköy Hastanesi	Sarayardı Caddesi 24, Kadıköy	2903309	4099753	6	9
+Özel Düşlerevi Anaokulu	Cenap Şahabettin Sokak 11, Kadıköy	2903698	4101160	10	9
+Özel Burak Anaokulu	Karlıdere Cd. No:66 D:1, Üsküdar	2907924	4101380	10	9
+Özel Şafak Hastanesi	50 Yil, Sultangazi	2887004	4109225		9
+Ozel Guney Hastanesi	1. Cadde, Esenler	2887959	4104377	5	9
+Özel Rami Hastanesi	Cuma Mah. Talimhane Cad. No:13 Rami, Eyüpsultan	2892005	4104797	5	9
+Özel Yıldız Koleji	Akağaç Sokak 20, Beşiktaş	2901334	4108698	11	9
+Özel Sevil Anaokulu	Mareşal Cd. No:56, Sarıyer	2904179	4110567	10	9
+Ozel Etiler Hastanesi	Nispetiye Caddesi Aydın Sokak Levent. No :1 Özel Etiler Hastanesi, Beşiktaş	2901845	4107244	6	9
+Özer Kardeşler Kırtasiye	498. Sk. no:10/B, Merkezefendi	2908353	3778385	33	4
+Kuaför Turgut Özek	Muammer Aksoy Cd. No:72/A, Pamukkale	2908865	3775732	33	9
+Özel Başak Koleji	Afacanlar Sk, Meram	3243042	3787984	10	9
+Özel İstikbal Anaokulu	Yaka Cd. No:148, Meram	3243171	3786639	10	9
+Özel Zümra Anaokulu	Toprak Sarnıç, İki Çay Ar. Cd. no :20, Meram	3246026	3785143	10	9
+Toprak Özel Öğretim	Keykubat Sokak 7, Meram	3248888	3786988	10	9
+Özel Model İlkokulu	Küçük Kumköprü Cd. No:184, Karatay	3253323	3785012	10	9
+Özel Isparta Hastanesi	Altın Sk. No:16, Isparta	3055074	3777322	5	9

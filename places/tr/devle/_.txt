@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_26_39 2_25_40 2_28_37 2_39_40 2_28_40 2_34_38 2_43_39 2_43_38 2_26_41 2_28_41 2_32_39 2_29_41 2_36_41 2_30_36 2_33_41 2_27_41 2_28_36 2_27_36 2_29_36 2_30_37 2_38_40 2_31_36 2_32_36 2_33_36 2_34_36 2_38_38 2_40_41 2_32_41 2_27_38 2_37_39 2_30_39 2_34_37 2_35_36 2_27_37 2_27_39 2_27_40 2_28_38 2_32_37 2_30_40 2_28_39 2_29_40 2_41_39 2_40_37 2_29_37 2_31_37 2_29_38 2_33_37 2_30_38 2_31_38 2_29_39 2_31_39 2_32_38 2_35_37 2_36_38 2_33_38 2_34_39 2_35_38 2_33_39 2_35_39 2_36_37 2_40_38 2_32_40 2_31_40 2_33_40 2_34_40 2_35_40 2_30_41 2_31_41 2_34_41 2_35_41 2_36_36 2_36_35 2_35_42 2_37_36 2_36_39 2_36_40 2_37_37 2_37_40 2_37_41 2_37_38 2_38_36 2_38_39 2_38_37 2_39_38 2_39_37 2_39_36 2_40_36 2_39_39 2_41_37 2_40_39 2_41_38 2_40_40 2_38_41 2_39_41 2_41_40 2_41_41 2_42_38 2_42_37 2_43_37 2_42_40 2_42_39 2_43_40 2_44_39 2_44_37 2_44_38 2_42_41
+Urla Devlet Hastanesi	Özbek Yolu Cd. No:15, Urla	2674572	3833047	5	9
+Antalya Devlet Tiyatrosu	Muratpaşa, Evliya Çelebi Cd Muratpaşa/Antalya	3070276	3690037		9
+Kepez Devlet Hastanesi	15 Temmuz Şehitler Caddesi 132/1A, Kepez	3072613	3693238	6	9
+Erdemli Devlet Hastanesi	Yavuz Sultan Selim Bulvarı 70B, Erdemli	3430154	3661029	5	9
+Manavgat Devlet Hastanesi	Şelale Cd. Üzeri, Manavgat	3144055	3679602	5	9
+Kuşadası Devlet Hastanesi	Kuşadası	2726713	3787837	5	4
+Torbalı Devlet Hastanesi	İzmir Aydın Cd. No:81, Torbalı	2735793	3817558	5	9
+Yenice Devlet Hastanesi	Kıbrıs Sk, Yenice	3230561	4120981	5	9
+Kemalpasa Devlet Hastanesi	KIROVASI KÜME BULVARI /8/1 SK, Kemalpaşa	2740970	3843633	5	9
+Turgutlu Devlet Hastanesi	Son Sokak 19, Turgutlu	2769039	3849141		9
+Köyceğiz Devlet Hastanesi	Fevzi Çakmak 1.Sokak No:1, Köyceğiz	2867996	3698021		9
+Ödemiş Devlet Hastanesi	Ortaç Sk. No:10, Ödemiş	2798711	3823059	5	9
+Salihli Devlet Hastanesi	Şühada Cad. No:4, Salihli	2814059	3847837	5	9
+Sarayköy Devlet Hastanesi	Hastane Cd. No: 26, Sarayköy	2892836	3792787	5	9
+Mudanya Devlet Hastanesi	Sarı Cd. No: 2, Mudanya	2892928	4032275	5	9
+Dursunbey Devlet Hastanesi	Taşköprü Cd. No:2, Dursunbey	2863128	3959130	5	9
+Menteşe Devlet Hastanesi	Haluk Özsoy Cd, Menteşe	2836989	3721335		9
+Esenyurt Devlet Hastanesi	19 Mayıs Blv. No:59, Esenyurt	2866800	4102887	5	9
+Hayrabolu Devlet Hastanesi	Hayrabolu	2709988	4121261		4
+Pınarhisar Devlet Hastanesi	92. Sk. NO:28, Pınarhisar	2751664	4163006	5	4
+Silivri Devlet Hastanesi	Nedim Beyazgül Sk. No:4, Silivri	2824993	4107793	5	9
+Başakşehir Devlet Hastanesi	Yunus Emre Cd. No:35/A, Başakşehir	2880864	4111853	5	9
+Bayrampaşa Devlet Hastanesi	Kenar Sokağı No:22, Bayrampaşa	2890306	4104176	5	9
+Arnavutköy Devlet Hastanesi	Eski Edirne Asfaltı Caddesi 1165, Arnavutköy	2874626	4117757	5	9
+Üsküdar Devlet Hastanesi	Üsküdar Devlet Hst	2903840	4101569	5	9
+Eyüpsultan Devlet Hastanesi	Silahtarağa Cd. No:53-57-57/1, Eyüpsultan	2894081	4105724	5	9
+Bucak Devlet Hastanesi	2919. Sk. No: 2 D:70, Bucak	3056493	3747171	5	4
+Başmakçı Devlet Hastanesi	Başmakçı	3000781	3788783	5	4
+Polatlı Devlet Hastanesi	Tevfik Mah. Anıttepe Cad, Polatlı	3212617	3958618	5	9
+Yerkoy Devlet Hastanesi	Bekir Bozdağ Bulvarı no : 112, Yerköy	3446221	3964168	5	9
+Sorgun Devlet Hastanesi	Ş. Cemal Şimşek Caddesi 28AZ, Sorgun	3514825	3981646		9
+Sarikaya Devlet Hastanesi	680 Nolu Sk. No:10, Sarıkaya	3538275	3949138	5	9
+Kayseri Devlet Hastanesi	Atatürk Blv. No:87, Kocasinan	3547807	3872847	5	9
+Gemlik Devlet Hastanesi	Cihatlı Sk No:207, Gemlik	2918624	4043319	5	9
+Çınarcık Devlet Hastanesi	Gazi Tevfiköz Sk. No:1, Çınarcık	2911884	4064323	5	9
+Tuzla Devlet Hastanesi	Piri Reis Cd. No:74, Tuzla	2930346	4084445	5	9
+Pendik Devlet Hastanesi	Pendik	2922927	4087709		4
+Maltepe Devlet Hastanesi	Seri Sk. No:28, 34843, Maltepe	2913524	4093731	5	9
+Çekmeköy Devlet Hastanesi	Saray Cd. No:105, Çekmeköy	2923533	4103768	5	9
+Suluova Devlet Hastanesi	Yunus Emre Sk. No:1, Suluova	3565135	4082631	5	9
+Safranbolu Devlet Hastanesi	Safranbolu	3268486	4125288		4
+Nurdağı Devlet Hastanesi	Halide Edip Adıvar Cd, Nurdağı	3673198	3718747	5	9
+Çarşamba Devlet Hastanesi	Çarşamba	3674880	4121021	5	4
+Korgan Devlet Hastanesi	Tepe, Korgan	3734368	4083191	5	9
+Taşköprü Devlet Hastanesi	Saim Tokatlı Cd. No:29/1 29/2 29/3, Taşköprü	3421327	4150397	5	9
+Nizip Devlet Hastanesi	Nizip	3780220	3700821		4
+Balıklıgöl Devlet Hastanesi	SSK Cd. No:1, Eyyübiye	3877588	3715530	5	9
+Akçakale Devlet Hastanesi	Abdullah Gül Bulvarı 288, Akçakale	3894717	3674761	5	9
+Karakocan Devlet Hastanesi	Hastane Caddesi 14, Karakoçan	4004941	3894732	6	9
+Yaglidere Devlet Hastanesi	Doktor Selçuk Kayaalp Cd. No : 34, Yağlıdere	3862587	4085936	5	9
+Torul Devlet Hastanesi	Atatürk Cd. No:95, Torul	3929596	4056121	5	9
+Vakfıkebir Devlet Hastanesi	vakfıkebir devlet hastanesi	3926899	4104735	5	9
+Rize Devlet Hastanesi	Atatürk Cd, Rize	4051437	4102830	5	9
+Eleşkirt Devlet Hastanesi	Hükümet Konağı Arkası, Eleşkirt	4267918	3979959	5	9
+Kagızman Devlet Hastanesi	Şahindere Mah. İmam Hasan Acara Cad, Kağızman	4311715	4015543	5	9
+Keşan Devlet Diş Hastanesi	Necati İşcan Cd. No:7, Keşan	2663832	4084922	5	9
+Mersin Devlet Opera ve Balesi	Atatürk Cad. Cumhuriyet Meydanı, Akdeniz	3462477	3679393		9
+Mersin Toros Devlet Hastanesi	Akdeniz	3463455	3680569	5	4
+Yeni Malkara Devlet Hastanesi	Pınar Cd. No : 3, Malkara	2692992	4088526	5	9
+Aydın Atatürk Devlet Hastanesi	Efeler	2783920	3784035	5	4
+Alaşehir Manisa Devlet Hastanesi	Sarısu Caddesi Ulupınar Bağ Yolu Küme Evleri No:9, Alaşehir	2853337	3834152	5	9
+Uludağ Üniversitesi Devlet Konservatuvarı	Uludağ Ünv. No:244, Nilüfer	2886124	4022106		9
+Kırklareli Lüleburgaz Devlet Hastanesi	İstanbul Caddesi 172, Lüleburgaz	2737583	4139739	5	9
+Aksaray Ozel Devlet Hastanesi	Hacılar Harmanı Mh. E-90 Karayolu Üzeri, Aksaray	3397776	3835739	6	9
+Kocaali Ilce Devlet Hastanesi	Yayla Düzce, Akçakoca Karasu Yolu üzeri, Kocaali	3086198	4107166	5	9
+Cankiri Cerkes Devlet Hastanesi	Reis İsmail Yenigün Cd. No:17, Çerkeş	3289980	4081895	5	9
+Düzce Atatürk Devlet Hastanesi	Uzunmustafa Mah, Düzce	3113717	4084291	5	9
+25 Aralık Devlet Hastanesi	Maraşal Fevzi Çakmak Blv. No:38, Şehitkamil	3736183	3706551	5	9
+Savur Ilce Devlet Hastanesi	Savur	4087983	3754508	5	4
+Bingöl Genç Devlet Hastanesi	Kültür Mah. Bingöl Genç Yolu Üzeri Genç	4055216	3874857	6	9
+Duzkoy Ilce Devlet Hastanesi	Düzköy	3942531	4087361	5	4
+Köse İlçe Devlet Hastanesi	Köse	3965842	4020798	5	4
+Opet Devlet Karayolu Caddesi	Sanayi Mahallesi Devlet Karayolu Caddesi, Ortahisar	3974844	4099741	14	9
+Ishakoglu Cayeli Devlet Hastanesi	S.Sabit İshakoğlu Cd, Çayeli	4072709	4109020	5	9
+Van Başkale Devlet Hastanesi	Van Başkale Devlet Hastanesi Ayniyat	4402082	3803711	6	9
+Edremit Devlet Hastanesi Acil Servis	Edremit	2704339	3957645		4
+İzmir Devlet Tiyatrosu Konak Sahnesi	Mithatpaşa Cd. No:110, Konak	2712363	3841462		9
+Akhisar Mustafa Kirazoğlu Devlet Hastanesi	Kirazoğlu Sağlık Kompleksi, 213 Sk. No:2, Akhisar	2783048	3891423	5	9
+Ahmetli Yeni Ilçe Devlet Hastanesi	Atatürk Caddesi 60, Ahmetli	2793415	3852244		9
+Bigadiç Devlet Hastanesi Acil Servis	Gazi Blv. No: 4, Bigadiç	2812730	3939975		9
+Yalova Armutlu İlçe Devlet Hastanesi	Karşıyaka Mahallesi. Hastane Caddesi. Armutlu/YALOVA	2882920	4052499	6	9
+Servergazi Devlet Hastanesi Acil Servis	Merkezefendi	2901902	3777731		4
+Avcılar Murat Kölük Devlet Hastanesi	Yeni Yuva Sk. No:4, Avcılar	2873147	4098461	5	9
+Bahçelievler Devlet Hastanesi Çocuk Acil	Ordu Cd. No:1-7, Bahçelievler	2884481	4100662	5	9
+Çatalca İlyas Çokay Devlet Hastanesi	İstanbul Cd, Çatalca	2846657	4113540	5	9
+Burdur devlet hastanesi acil servis	Burdur	3023062	3771302	5	4
+Devlet Tiyatroları 75. Yıl Sahnesi	Çankaya	3285662	3992414		4
+Gürsu Cüneyt Yıldız Devlet Hastanesi	Zafer Mehmet Müezzinoğlu Cad No:52, Mehmet Müezzinoğlu Cad No:52, Gürsu	2917330	4022531	5	9
+Söğüt Devlet Hastanesi Acil Servis	Söğüt	3017605	4003059	5	4
+Sağlık Bakanlığı Karasu Devlet Hastanesi	350. Sokak 27, Karasu	3073812	4108993	5	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+Ataturk Devlet Hastanesi Ek Hizmet Binası	Kaymakam Muammer Kutlu Sokak 1, Germencik	2759239	3787432	6	9
+Yunus Emre Devlet Hastanesi Çocuk Acil	Salih Bozok Cd. No:25/4, Tepebaşı	3048806	3978554	5	9
+Kadınhanı Refik Saime Koyuncu Devlet Hastanesi	Konya Caddesi 15, Kadınhanı	3223326	3823808	6	9
+Inegöl Yeni Devlet Hastanesi KBB Polikliniği	İnegöl	2949769	4008139		4
+Pendik Devlet Hastanesi Kaynarca Semt Polikliniği	Kaynarca Mah., Aydınyolu Cad., Setur Sok., İbni Sina Cd. No:107, Pendik	2925331	4087337	5	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Yunus Emre Devlet Hastanesi Iki Eylul Hizmet Binasi	Mustafa Kemal Atatürk Cd No:56, Odunpazarı	3051199	3977258	5	9
+Devlet Tiyatroları	Ulus, Istiklal Cd. No:8, Altındağ	3285310	3993839		9
+Of Devlet Hastanesi	Sanayi Cd. No:39, 61830, Of	4027064	4094134	5	9
+Marmaris Devlet Hastanesi	Marmaris	2825841	3685934		4
+Datça Devlet Hastanesi	Eski Datça Mahallesi Yüksek Okul Caddesi No:8	2767008	3674357	5	9
+Korkuteli Devlet Hastanesi	Hastane Caddesi 71, Korkuteli	3019226	3706956	5	9
+Finike Devlet Hastanesi	Akdeniz Cd. NO:302, Finike	3015009	3630304	5	9
+Seydikemer Devlet Hastanesi	Korkuteli yolu üzeri, Seydikemer	2939054	3663920	5	9
+Kumluca Devlet Hastanesi	Kumluca	3030665	3636523	5	4
+Kemer Devlet Hastanesi	Dedeler Mevkii, Kemer	3055036	3661532	5	9
+Serik Devlet Hastanesi	2026. Sk, Serik	3108894	3691986	5	4
+Bozyazı Devlet Hastanesi	Bozyazı	3297250	3611541		4
+Gündoğmuş Devlet Hastanesi	15 Temmuz Demokrasi Caddesi No:15, Gündoğmuş	3199966	3680654	5	9
+Anamur Devlet Hastanesi	Sağlık Mahallesi Dr. Abdullah Çelik Cad No:22, Anamur	3284115	3607889	5	9
+Silifke Devlet Hastanesi	6014. Sokak Hastane Caddesi No: 1, Silifke	3391617	3634297		9
+Gazipaşa Devlet Hastanesi	Hastane Cd, Gazipaşa	3230399	3627405	5	9
+Toros Devlet Hastanesi	Yeni Mah. Cemal Paşa Cad, Mezitli	3453775	3675634	5	9
+Karataş Devlet Hastanesi	Karataş Sokak 2	3538205	3658829	6	9
+Menemen Devlet Hastanesi	1249. Sokak 11, Menemen	2708743	3860695	6	9
+Aliağa Devlet Hastanesi	Rumeli Cd. No:7, Aliağa	2697614	3878705	5	9
+Burhaniye Devlet Hastanesi	Ali Kemal Deveciler Blv. No:276, Burhaniye	2696530	3949763	5	9
+Ümraniye Devlet Hastanesi	Adem Yavuz Caddesi 64, Ümraniye	2910213	4103231	5	9
+Bandırma Devlet Hastanesi	Bandırma	2793524	4033924	5	4
+Akhisar devlet hastanesi	8f3f6540ca9bc41, Köprübaşı	2838926	3874006	5	4
+Çine Devlet Hastanesi	Adnan Menderes Blv, Çine	2806010	3760759	5	9
+Kırkağaç Devlet Hastanesi	No:1 58. Sokak, Kırkağaç	2767493	3911245	5	9
+Yatağan Devlet Hastanesi	Yatağan	2813887	3733821	5	4
+Yatağan Devlet Hastanesi	Atatürk Mah. Mustafa Kemal Atatürk Bul.. No:82, Yatağan	2815842	3735282		9
+Demirci Devlet Hastanesi	Demirci, MANİSA	2864190	3902773		9
+Eşme Devlet Hastanesi	Gülmezoğlu Cd. No:106, Eşme	2898967	3839614	5	9
+Sındırgı Devlet Hastanesi	Sındırgı	2817690	3924613		4
+Devlet Malzeme Ofisi	İnönü Bulvarı 18, Çankaya	3283953	3991737		9
+Mustafakemalpaşa Devlet Hastanesi	Kır Yolu Sok No:6, Mustafakemalpaşa	2836356	4002936	5	9
+Orhaneli Devlet Hastanesi	Zafer Caddesi 15, Orhaneli	2898685	3991032	5	9
+Denizli Devlet Tiyatrosu	Pamukkale Üniversitesi Kınıklı Yerleşkesi	2909905	3774009		9
+Yesilova Devlet Hastanesi	Merkez, Hastane Cd. No:1, Yeşilova	2975323	3750389	5	9
+Akseki Devlet Hastanesi	Atatürk Caddesi 22, Akseki	3178584	3704199	5	9
+Seydişehir Devlet Hastanesi	Prof. Dr. Necmettin Erbakan Caddesi 26, Seydişehir	3183106	3742969	5	9
+Beysehir Devlet Hastanesi	40525 Sk No:1, Beyşehir	3173712	3766761	5	4
+Honaz Devlet Hastanesi	Höyük Cd, Honaz	2926851	3776127	5	9
+Konya Devlet Tiyatrosu	T.C Kültür Turizm Bakanlıgı Devlet Tiyatrosu Abdulaziz Mh, Atatürk, Meram	3248682	3786802		9
+Bozkır Devlet Hastanesi	Fevzi Paşa Cd. No:159, Bozkır	3222787	3718943	5	9
+Karapınar Devlet Hastanesi	133215 sok, Karapınar	3356635	3771375	5	9
+Dinar Devlet Hastanesi	Eski Denizli Caddesi 113, Dinar	3014714	3805721	5	9
+KARAMAN DEVLET HASTANESİ	ALİ ŞAHANE MAH. TURGUT ÖZAL CAD. NO:1 000000 KARAMAN MERKEZ / KARAMAN	3325621	3716547	13	9
+Gediz Devlet Hastanesi	Gediz Devlet Hastanesi, Mehmet Ersoy Cd. No:19/1	2938605	3898568	5	9
+Sivrihisar Devlet Hastanesi	Yunus Emre Mah. Hastane Cad. No:1, Odunpazarı	3052565	3976716	6	9
+Doğanhisar Devlet Hastanesi	Hastane Cd, Doğanhisar	3168498	3814186	5	9
+Niğde Devlet Hastanesi	Niğde	3464664	3796965		4
+Karşıyaka Devlet Hastanesi	Süleyman Vahit Cd, Yüreğir	3533782	3698319	5	9
+Adana Devlet Tiyatrosu	Hacı Ömer Sabancı Kültür Merkezi, Seyhan	3533137	3699044		9
+Kaman Devlet Hastanesi	Çiftlikli Mah, Kaman	3372001	3936951	5	9
+Sorgun Devlet Hastanesi	Ş. Cemal Şimşek Caddesi 28AZ, Sorgun	3516180	3981345		9
+Boğazlıyan Devlet Hastanesi	Yenidoğan Mahallesi, Gülveren Caddesi, Bogazlıyan	3585938	3990973	6	9
+Minik Devler Anaokulu	391. Cd. No: 25, Çankaya	3287309	3988474	10	4
+Beştepe Devlet Hastanesi	Alparslan Türkeş Cd. No:57, Yenimahalle	3281513	3992994	5	9
+Delice Devlet Hastanesi	Çorum Yol, Delice	3403199	3994002	6	9
+Altınova Devlet Hastanesi	Şht. Dursun Kıldız Cd. No:48, Altınova	2950426	4068905	5	9
+Yenisehir Devlet Hastanesi	Kurtuluş Mah. Atatürk Cad. İznik Yolu, Yenişehir	2965272	4026832	5	9
+Karamürsel Devlet Hastanesi	Hüseyin Karadeniz Sokak 4, Karamürsel	2958864	4068419	6	9
+Iznik Devlet Hastanesi	üvecik mevki,selçuk mh, İznik	2970989	4041131	5	9
+Paşabahçe Devlet Hastanesi	Saip Molla Caddesi 1, Beykoz	2909751	4111755	5	9
+Akyazi Devlet Hastanesi	İnönü Mahallesi, D-140 Karayolu, Üzeri No: 305A, Akyazı	3059406	4066632	5	9
+Gerede Devlet Hastanesi	Devlet Hst. No:30, Gerede	3219136	4079863		9
+Sungurlu Devlet Hastanesi	9. Cadde 52, Sungurlu	3439800	4017059	5	9
+Çankırı Devlet Hastanesi		3360760	4062421		4
+Corum Devlet Tiyatrosu	Hamit Kaplan Caddesi 3, Çorum	3496442	4055484		9
+Suşehri Devlet Hastanesi	Suşehri Devlet Hastanesi	3585938	4044695	6	9
+Derince Devlet Hastanesi	Çavdar Cd. No:15, Derince	2981445	4076073	5	9
+Kandıra devlet hastanesi	Kabaağaç Cd. No:54, Kandıra	3013159	4106456	5	9
+Yenikent Devlet Hastanesi	Karaman M. Cahit Kıraç Bulvarı, Adapazarı	3034621	4084935	5	9
+Hendek Devlet Hastanesi	4083 Sokak No:4, Hendek	3072133	4077016	5	9
+Karabük Devlet Hastanesi	Fevzi Çakmak Caddesi 42, Karabük	3261017	4119764	5	9
+Arac Devlet Hastanesi	Hastane Cd. Yeni Mahallesi NO: 56, Araç	3332580	4124482	5	9
+Zonguldak Devlet Hastanesi	Hastane Sk, Zonguldak	3177819	4145044	5	9
+Feke Devlet Hastahanesi	İslam, Feke	3592046	3781631	5	9
+Ladik Devlet Hastanesi	Ladik	3589445	4091251	5	4
+Tufanbeyli Devlet Hastanesi	Tufanbeyli	3621343	3825797	5	4
+Dörtyol Devlet Hastanesi	Hastane Üstü Sokak 2, Dörtyol	3621330	3682851	5	9
+Bafra Devlet Hastanesinde	Bafra	3592980	4155161	5	4
+Yildizeli Devlet Hastanesi	Nazmi Yaraş Cad No:31/3, Yıldızeli	3661578	3987088	5	9
+Tokat Devlet Hastanesi	Tokat Devlet Hst	3656429	4032797		9
+Niksar Devlet Hastanesi	3 Hızır Sok, Hızır Sok No:3, Niksar	3695938	4057521	5	9
+SİVAS Devlet Tiyatrosu	ATATÜRK KÜLTÜR MERKEZİ, Sivas	3701074	3974352		9
+Gaziantep Devlet Tiyatrosu	: İncilipınar mah. 4 Nolu Cadde Büyükşehir Belediyesi Binas, Şehitkamil	3737298	3706590		9
+Bartın Devlet Hastanesi	Kanlı Irmak Cd, Bartın	3235494	4162805		9
+Çaycuma Devlet Hastanesi	Çay Mahallesi, Topbaşı Mevki Çay Mah., 67900 Çaycuma/Zonguldak	3205445	4137499	6	9
+Çınar Devlet Hastanesi	Cumhuriyet Mh., Cumhuriyet Bulvarı, Karşıyaka Sk. No:27, 21750 No:27, Çınar	4040547	3773038	5	9
+Hozat Devlet Hastanesi	Cumhuriyet Cad, Hozat	3922147	3910602	6	9
+Palu Devlet Hastanesi	Ali Rıza Sertipoğlu Cd, Palu	3992685	3869495	5	9
+Gürgentepe Devlet Hastanesi	Hastane Sok, Gürgentepe	3760272	4078757	5	9
+Gölköy Devlet Hastanesi	Mahallesi Cami, Armutluk Küme Evler 49, Gölköy	3762912	4068315	6	9
+Cide Devlet Hastanesi	Hastane Sokak 43, Cide	3299529	4189069		9
+Ayancık Devlet Hastanesi	Yalı Mah. Cumhuriyet Cad, Ayancık	3458453	4192715	5	9
+Bingöl Devlet Hastanesi	Hasan Basri Cd. No: 66, Bingöl	4050986	3889312	5	9
+Bayburt Devlet Hastanesi	Bayburt	4021118	4026559	5	4
+Şiran Devlet Hastanesi	Numanağa Cd No:195, Şiran	3912428	4017991	5	9
+Tirebolu Devlet Hastanesi	Hamam Sokak 1, Tirebolu	3882844	4100399		9
+Surmene Devlet Hastanesi	Soğuksu Caddesi No:5, Sürmene	4013160	4091149	5	9
+Sebinkarahisar Devlet Hastanesi	Ara Güler Caddesi 21, Şebinkarahisar	3842590	4029890	5	9
+Kaçkar Devlet Hastanesi	Kaçkar Sokak 27, Pazar	4094362	4117985	5	9
+Fındıklı Devlet Hastanesi	Muzaffer Birben Cad No:33, Fındıklı	4113626	4126663	5	9
+Kurtalan Devlet Hastanesi	Devlet Hastanesi, Kurtalan	4169431	3792832	5	9
+Muş Devlet Hastanesi	Muş	4151883	3874389	5	4
+Muş Devlet Hastanesi	Saray Mahallesi, Tekel Depoları Yanı , Bitlis Yolu Üzeri	4210360	3839341	6	9
+Bitlis Devlet Hastanesi	Bitlis	4214040	3844168	5	4
+Şırnak Devlet Hastanesi	Nucan Caddesi No:34, Şırnak	4244141	3751686	5	9
+Horasan Devlet Hastanesi	Adnan Menderes Mahalesi Profosör Recep Akdağ Cad. No:20, Horasan	4214830	4002873	5	9
+Sarıkamıs Devlet Hastanesi	Devlet Hastanesi, Kubilay 2. Sokak Kapı No:3/A, Sarıkamış	4260077	4033349	5	9
+Bulanik Devlet Hastanesi	Suat İshakoğlu Cad, Bulanık	4227483	3909502	5	9
+MalazgİRt Devlet Hastanesİ	MALAZGİRT DEVLET HASTANESİ	4255079	3915300	5	9
+Patnos Devlet Hastanesi	Adilcevaz yolu üzeri 5.km, Patnos	4301045	3907969	6	9
+Iğdır Devlet Hastanesi	Iğdır	4407141	3993766	5	4
+Şemdinli Devlet Hastanesi	Semdinli	4457238	3730743		4
+Van Devlet Tiyatrosu	Fevzi Çakmak Cad, İpekyolu	4339826	3849778		9
+Gole Devlet Hastanesi	Oltu Cad. No:93, Göle	4262350	4078819	5	9
+Ozalp Devlet Hastanesi	Mahmudiye Mah. Sosyal Konutlar Küme Evleri No: 13/1, D:1, Özalp	4397166	3865742	5	9
+Hakkari Devlet Hastanesi	Dağgöl Mahallesi, 30000 Hakkâri Merkez/Hakkari	4373510	3757172	5	9
+Posof Devlet Hastanesi	Ardahan Cd, Posof	4272853	4150356	5	9
+Yusufeli Devlet Hastanesi	Yusufeli	4155075	4081289		4
+Devlet Su Isleri Misafirhanesi	Menekşe-2 Cd. No:22, Çankaya	3285019	3992131	4	9
+İzmir Selçuk Devlet Hastanesi	İzmir Selçuk Devlet Hastanesi	2733056	3795231	6	9
+Aydın Atatürk Devlet Hastanesi	Cumhuriyet Caddesi 63, Şuhut	3234373	3716032	6	9
+Merkez Efendi Devlet Hastanesi	Mimar Sinan Blv. No:141/A, Yunusemre	2740660	3861453	5	9
+Sultanhisar İlçe Devlet Hastanesi	Sultanhisar	2815126	3788533	5	4
+Beydag Ilce Devlet Hastanesi	Sağlık Sk. No:3/5, Beydağ	2821672	3808443	5	9
+Marmaraereğlisi İlçe Devlet Hastanesi	Marmaraereğlisi	2793193	4097279	5	4
+Edirne Havsa Devlet Hastanesi	Havsa Devlet Hastanesi	2681036	4155056	6	9
+İstanbul Üniversitesi Devlet Konservatuvarı	Rıhtım Caddesi 1, Kadıköy	2902362	4099216	11	9
+Sütçüler İlçe Devlet Hastanesi	Sütçüler	3097244	3749324	5	4
+Konya Meram Devlet Hastanesi	Yeni Meram Cd. No:97	3244665	3786100	5	9
+Denizli Çal Devlet Hastanesi	Çal	2939246	3808170		4
+Hisarcık Ilçe Devlet Hastanesi	Mimar Sinan Caddesi 1, Hisarcık	2922228	3925073	5	9
+Evciler Ilce Devlet Hastanesi	Fati̇h Mahallesi̇, Evciler	2989297	3803296	6	9
+Haydarlı İlçe Devlet Hastanesi	Örnek Mahallesi Hastane Caddesi, Bolvadin	3104529	3871385	6	9
+Uluborlu Ilçe Devlet Hastanesi	Gazi Blv. No:145, 32650, Uluborlu	3045701	3807757	5	9
+Pozanti 80.yil Devlet Hastanesi	Pozanti	3487374	3746019		4
+Çukurova Devlet Senfoni Orkestrası	Çukurova Devlet Senfoni Orkestrası Adana Büyükşehir Belediyesi Konser, Seyhan	3532576	3699319		9
+Yeşilhisar İlçe Devlet Hastanesi	NO :44, İstasyon Cd, Yeşilhisar	3508662	3835756	5	9
+Adana Çukurova Devlet Hastanesi	83027. Sokak 4, Çukurova	3528027	3706027	5	9
+Çukurova Üniversitesi Devlet Konservatuvarı	Çukurova Üniversitesi Devlet Konservatuvarı 01330 Yüreğir / Adana, Sarıçam	3536209	3705851	11	9
+Yeni Ceyhan Devlet Hastanesi	Adatepe Mahallesi, Ceyhan	3583528	3701624	6	9
+Ankara Palas Devlet Konukevi	Cumhuriyet Caddesi 9, Altındağ	3285235	3994066	32	9
+Cayırova Fatih Devlet Hastanesi	232. Sokak, Çayırova	2938382	4082539	6	9
+Kocaeli Dilovası Devlet Hastanesi	Çerkeşli Caddesi 33, Dilovası	2956776	4081241	6	9
+Gölpazarı İlçe Devlet Hastanesi	Fevzi Çakmak Cd. No:23, Gölpazarı	3031392	4028198	5	9
+Sakarya Akyazı Devlet Hastanesi	Akyazı Devlet Hastanesi	3057624	4063968	6	9
+Karadeniz Ereğli Devlet Hastanesi	Kaynarca Cd. No:309, Ereğli	3149213	4128142	5	9
+Sinop Atatürk Devlet Hastanesi	Otopark, Sinop Erfelek Yolu	3507773	4200475	5	9
+Ordu Fatsa Devlet Hastanesi	Ordu Fatsa Devlet Hastanesi, Korgan	3734477	4082909	6	9
+Abdulkadir Yuksel Devlet Hastanesi	Havaalanıyolu Cd. No:302, Şahinbey	3741700	3705656	5	9
+Diyarbakır Ergani Devlet Hastanesi	"Dicle Cad, Toki Toplu Konut", Ergani	3978167	3826304	6	9
+Kiğı İlçe Devlet Hastanesi	Kığı Yolu	4035009	3931100	5	9
+Giresun Alucra Devlet Hastanesi	Alucra Giresun	3876083	4033220	6	9
+Trabzon Fatih Devlet Hastanesi	Trabzonspor Bulvarı 119, Ortahisar	3970153	4100145		9
+Persembe Ilce Devlet Hastanesi	Kacalı Mh, Fevzi Çakmak Cd. Pk:52750, Perşembe	3777470	4106281	5	9
+Eruh İlçe Devlet Hastanesi	118. Sk. No:10, Eruh	4217890	3774831	5	4
+Murgul İlçe Devlet Hastanesi	Sağlık Sk, Murgul	4156249	4127717		9
+Kars Harakani Devlet Hastanesi	İsmail Aytemiz Bl No:55, Kars	4309059	4057318	5	9
+Çanakkale Devlet Hastanesi Ek Binası	İnönü Cd. No:123, Çanakkale	2640759	4014955		9
+Uzunköprü Devlet Hastanesi Acil Servis	19 Mayıs Cd No:45, Uzunköprü	2668953	4126462	5	9
+Dalaman Devlet Hastanesi Çocuk Servisi	Dalaman	2881061	3678487	5	4
+Fehime Fahik Kocagöz Devlet Hastanesi	Söke	2740306	3776456		4
+Dokuz Eylul Universitesi Devlet Konservatuvari	DEÜ Kaynaklar Yerleşkesi 207L, Buca	2720434	3836749	10	9
+75. Yıl Milas Devlet Hastanesi	Suçum Mevki, Milas	2776259	3733294	5	9
+Nazilli Devlet Hastanesi Palyatif Servis	622. Sk. No:15, Nazilli	2833735	3792080	5	4
+Erdek Neyyire Sıtkı Devlet Hastanesi	Hükümet Cd. No:3, Erdek	2779217	4039562	5	9
+Luleburgaz Devlet Hastanesi 2 Bina	Donatım Sok, Lüleburgaz	2736513	4140134		9
+Muratlı Devlet Hastanesi Acil Servis	Muratlı	2749334	4115722		4
+Çerkezköy Devlet Hastanesi Psikiyatri Polikliniği	Çerkezköy	2801116	4128474	5	4
+Devlet Tiyatrosu Üsküdar Tekel Sahnesi	Paşalimanı Caddesi 66, Üsküdar	2902168	4103166		9
+ITU Turk Musikisi Devlet Konservatuari	Maçka Cd, Beşiktaş	2899639	4104498	10	9
+Beşiktaş Sait Çiftçi Devlet Hastanesi	Barbaros Bulvarı 107, Beşiktaş	2900851	4105182		9
+Afyonkarahisar İscehisar İlçe Devlet Hastanesi	Ankara Caddesi 36, İscehisar	3075064	3886198	6	9
+Etimesgut Devlet Hastanesi Acil Servisi	Ulubatlı Hasan Cd No:4, Etimesgut	3266753	3994553	5	9
+Eregli Devlet Hastanesi Anestezi Klinigi	Yurt Caddesi 1, Ereğli	3405706	3747142	6	9
+Ürgüp Devlet Hastanesi Acil Servi	Ürgüp	3491293	3863247		4
+Ceyhan Devlet Hastanesi Acil Bölümü	Ceyhan	3581939	3702604		4
+Devlet Su İşleri Genel Müdürlüğü	Anadolu Bulvarı 9, Çankaya	3278580	3991103		9
+Gölcük NECATİ ÇELİK DEVLET HASTANESİ	Amiral Kemal Kayacan Cd. No:1, Gölcük	2979552	4071980	5	9
+Kargı Devlet Hastanesi Diyaliz Merkezi	Kargı Küme Evler 105	3449274	4113565	5	9
+Darende Hulusi Efendi Devlet Hastanesi	Darende	3748892	3856722	5	4
+Adiyaman 400 Yatakli Devlet Hastanesi	ADIYAMAN	3832310	3776742	5	4
+Akçadağ şehit Gökhan Devlet Hastanesi	kültür malallesi, Akçadağ	3796497	3834095	5	9
+Bismil Devlet Hastanesi Acil Servis	Esnaf Cd. No:19, Bismil	4066482	3784951	6	9
+Diyarbakır Selahaddin Eyyubi Devlet Hastanesi	Şeref Özinal Caddesi Yenişehir Mahallesi, Diyarbakır	4001795	3810845	6	9
+Diyarbakır Selahaddin Eyyubi Devlet Hastanesi	Dr. Şeref İnal Öz Cad, Yenişehir	4023993	3791861	5	9
+Boyabat 75. Yıl Devlet Hastanesi	Erol Demirkol Caddesi 6, Boyabat	3478380	4146383	5	9
+Durağan Devlet Hastanesi Acil Servis	Sağlık Sk. no:5, Durağan	3504627	4142089		9
+Bayram Halil Araklı Devlet Hastanesi	Eski Yol Küme Evleri No:39/A, Araklı	4004372	4091680	5	9
+Yüksekova Devlet Hastanesi Acil Servis	Yüksekova	4422731	3756823	5	4
+Canakkale Mehmet Akif Ersoy Devlet Hastanesi	Rauf Denktaş Caddesi 19, Çanakkale	2641696	4009878		9
+Atatürk Devlet Hastanesi Palyatif Bakım Merkezi	Gazi mahallesi, Vali, Recep Yazıcıoğlu Caddesi No:7, itfaiye yanı, Kepez	3071295	3694244	5	9
+Gaziemir Nevvar Salih İşgören Devlet Hastanesi	Nevvar Salih İşgören Caddesi 16, Gaziemir	2713289	3831135	5	9
+Alsancak Nevvar Salih İşgören Devlet Hastanesi	Ali Çetinkaya Blv No:26, Konak	2714317	3843431	5	9
+Devlet Su İşleri 2. Bölge Müdürlüğü	Sanayi Cd. No:37, Bornova	2719728	3844895		9
+Ege Üniversitesi Devlet Türk Musikisi Konservatuvarı	Devlet Türk Konservatuvarı, Ege Üniversitesi Kampüsü, Bornova	2721785	3845751	11	9
+Manisa Devlet Hastanesi Muradiye Semt Poliklinigi	İstasyon Caddesi 153, Yunusemre	2733182	3865435	6	9
+Isparta Sehit Yunus Emre Devlet Hastanesi	Atatürk Blv. 81/A, Isparta	3057292	3778853	5	9
+Akşehir Devlet Hastanesi İnsan Kaynakları Birimi	Akşehir	3144250	3834515		4
+Etimesgut Şehit Sait Ertürk Devlet Hastanesi	Leylak Caddesi 5, Etimesgut	3266814	3994531		9
+Pendik Devlet Hastanesi Kurtkoy Semt Poliklinigi	Millet Cd. No:28, Pendik	2930740	4092525	5	9
+İskenderun Devlet Hastanesi Dahiliye Yoğun Bakım	İskenderun	3617400	3658173	5	4
+Kilis Devlet Hastanesi Fizik Tedavi Ünitesi	Kilis	3710917	3670347		4
+Hilvan Şehit Halit Şiltak Devlet Hastanesi	Ahmet Arif Caddesi 2, Siverek	3895427	3758652	6	9
+Hınıs Şehit Yavuz Yürekseven Devlet Hastanesi	Cumhuriyet Caddesi, Hınıs	4169950	3936780	6	9
+Arhav Devlet Hastanesi Acil Servis Girisi	2. Sk, Arhavi	4129988	4135117		4
+Izmir Devlet Tiyatrosu Karsiyaka Ragip Haykir Sahnesi	Tiyatro Sk. No:43, Karşıyaka	2711851	3845731		9
+Simav Doç. Dr. İsmail Karakuyu Devlet Hastanesi	Yeni Mahalle, Doktor Naci Eren Caddesi No:1, Simav	2898981	3909237	5	9
+Esenyurt Devlet Hastanesi Hale Ishakoglu Ek Binasi	Sıdıka Cebecioğlu Sk. No:10, Esenyurt	2868302	4103239	5	9
+Denizli Çivril Şehit Hilmi Öz Devlet Hastanesi	Yukarı Mah. Cumhuriyet_6 Cad. No:383 Çivril/ DENİZLİ	2974067	3830875	5	9
+Tuzlukçu Şehit Halim Ünal İlçe Devlet Hastanesi	Celal Şen Cd. No:1, Tuzlukçu	3162636	3847604	5	9
+Yeşil Devlet Hatun Anadolu İmam Hatip Lisesi	2. Beyazıt Sokak 1/1, Yıldırım	2907641	4018191	10	9
+Kilis Prof Dr Alaeddin Yavasca Devlet Hastanesi	Avukat, Yaşar AKTÜRK Mahallesi, Şevket Bulut Cd, Kilis	3715374	3672212	5	9
+KAHRAMANMARAŞ DEVLET TİYATROSU / Necip Fazıl Kısakürek Sahnesi	İsmet Karaokur Bulvarı 3, Onikişubat	3689838	3758562		9
+Prof. Dr. A. İlhan Özdemir Devlet Hastanesi	Teyyaredüzü Mah, Atatürk Blv. No:323, Giresun	3834847	4090924	5	9
+Etimesgut Belediyesi Devlet Bahçeli Eğitim Spor ve Yaşam Merkezi	Bağlıca Blv, Etimesgut	3263507	3989579	24	9
+İkizdere Hakkı Emine Ekşi İlçe Entegre Devlet Hastanesi	İkizdere	4055853	4078057	5	4
+devlet medikal	Hoca Ahmet Yesevi Cd. No:77 D:F, Sultangazi	2887140	4110368		9
+Devlet Oto	Kağıthane Barbaros Cd. No:44, İstanbul	2900465	4109644	27	9
+Foça Devlet Hastanesi	Çam Sokak No : 7, Foça	2676378	3865717		9
+Urla Devlet Hastanesi	Özbek Caddesi 5, Urla	2670604	3832748		9
+Keşan Devlet Hastanesi	Evreşe Cd, Keşan	2663260	4083400	5	9
+Gulnar Devlet Hastanesi	Köy Hizmetleri Sokak No : 7, Gülnar	3341396	3632352	5	9
+Didim Devlet Hastanesi	Didim	2727551	3737182	5	4
+Umraniye Devlet Hastanesi	Umraniye	2917195	4100521	6	4
+Havran Devlet Hastanesi	293. Sk. NO:12, Havran	2709713	3955156	5	4
+Biga Devlet Hastanesi	Kıbrıs Şehitleri Cd. No:146, Biga	2726438	4023995	5	9
+Kınık Devlet Hastanesi	Soma Cd No:24, Kınık	2736292	3908987	5	9
+Karpuzlu Devlet Hastanesi	Barbaros Cd. No:21/2, Karpuzlu	2783626	3755636	5	9
+Alasehir Devlet Hastanesi	Alaşehir Devlet Hastanesi, Akhisar	2783675	3891482	6	9
+Odemis Devlet Hastanesi	Saracoğlu Caddesi 120, Ödemiş	2797930	3824244	6	9
+Balıkesir Devlet Hastanesi	Atatürk Mh Turgut Reis Cd Karesi/BALIKESİR	2789073	3965316	13	9
+Devlet Malzeme Ofisi	Ankara Yol Cad D 200 Karayolu Üzeri, Yıldırım	2912794	4019192		9
+Karacasu Devlet Hastanesi	Sevenler Cd. No: 1, Karacasu	2860753	3773270	5	9
+Tekirdağ Devlet Hastanesi	Devlet Hst. Acil Girişi, Süleymanpaşa	2751577	4098379	5	9
+Kale Devlet Hastanesi	Hastane Cd, Kale	2884794	3743975	5	9
+Babaeski Devlet Hastanesi	434 Nolu Sokak 2, Babaeski	2706384	4144158		9
+Vize Devlet Hastanesi	Ziraat Bahçe Sokak 14, Vize	2776144	4157463	5	9
+Basaksehir Devlet Hastanesi	4. Etap 1. Kısım Yunus Emre Cad, Üsküdar	2909364	4101302	5	9
+Bilge Devlet Yayınları	Şair Mehmet Emin Sk. No:10/A, Fatih	2893778	4101206		9
+Gölhisar Devlet Hastanesi	Cumhuriyet Cd, Gölhisar	2950813	3714455	5	9
+Karapınar Devlet Hastanesi	Selçuklu	3250743	3791409	5	4
+Çifteler Devlet Hastanesi	İbrahim Dede Cd. No:2, Çifteler	3103468	3936750	5	9
+Yunak Devlet Hastanesi	Mahallesi Muhtarı, Ankara Caddesi 29B, Yunak	3172692	3882112	5	9
+Sinanpasa Devlet Hastanesi	"Asımkocakıyık Cad,, Sinanpaşa , Sincanlı"	3023440	3874220	6	9
+Senirkent Devlet Hastanesi	Senirkent Devlet Hst. Pk:32610	3055577	3810527	5	9
+Çumra Devlet Hastanesi	Hastane Caddesi 6, Çumra	3274594	3757256	6	9
+Eskil Devlet Hastanesi	Mehmet Akif Cd. No:84, Eskil	3342001	3839283	5	9
+Guzelyurt Devlet Hastanesi	Vali Sebati Buyuran Cad, Güzelyurt	3437426	3827162	6	9
+Gülağaç Devlet Hastanesi	Gülağaç	3433463	3840384	5	4
+Yüreğir Devlet Hastanesi	Ege Bağatur Bulvarı 228, Yüreğir	3535509	3700731		9
+Develi Devlet Hastanesi	Şifa Cad No:24, Develi	3548697	3840761	5	9
+Şereflikoçhisar Devlet Hastanesi	E-90 Karayolu üzeri No:1, Şereflikoçhisar	3352854	3895500	5	9
+Şefaattin Devlet Hastanesi	Sağlık Sk. No:7, Şefaatli	3475935	3949809	5	9
+Kayseri Devlet Tiyatrosu	İstasyon Cd. No:22/A, Kocasinan	3548610	3872581		9
+Çayıralan Devlet Hastanesi	Tekke Caddesi 4, Çayıralan	3564487	3930555	5	9
+Şile Devlet Hastanesi	Adres: Kumbaba Mah.Uygur Sok..No 267 Şile / İSTANBUL, Sultanbeyli	2925136	4096215	6	9
+Kızılcahamam Devlet Hastanesi	Akyüzler Cad No:1, Kızılcahamam	3265372	4047653	5	9
+Güdül Devlet Hastanesi	Güdül	3224637	4020748	5	4
+Akyurt Devlet Hastanesi	Mezbaha Caddesi 2, Akyurt	3308832	4012830	5	9
+Bayat Devlet Hastanesi	Yatukçu Mah.Şehit Mehmet Bostancı Cad No:143, Bayat	3427633	4063648	5	9
+Alaca Devlet Hastanesi	Cengiz Topel Caddesi 101, Alaca	3485721	4017558		9
+Suluova Devlet Hastanesi	Hürriyet Mah. Hastane Cad, Amasya	3584657	4066135	5	9
+Suluova Devlet Hastanesi	Hürriyet Mah. Hastane Cad, Amasya	3583333	4064999	5	9
+Mecitozu Devlet Hastanesi	Ceyhan Sk. No:5, Mecitözü	3528905	4052285	5	9
+Serdivan Devlet Hastanesi	devlet hastanesi, Muhsin Yazıcıoğlu Blv. No:66/A, Serdivan	3037386	4076575	5	9
+Yeniçağa Devlet Hastanesi	Sultan Reşat Caddesi 88, Yeniçağa	3203240	4077072		9
+Atkaracalar Devlet Hastanesi	Nevzat Ayaz Cd. No:64, Atkaracalar	3307727	4080811	5	9
+Kurşunlu Devlet Hastanesi	Hilal Sk. No:2, Kurşunlu	3328476	4083948	5	9
+Ilgaz Devlet Hastanesi	Şentepe Mah. Naili Baba Cd. Yukarı Mahalle Sağlık Sokak, Ilgaz	3362215	4092933	5	9
+Eflani Devlet Hastanesi	Şht. Musa Üstün Cd, Eflani	3296432	4142902	5	9
+Arsuz Devlet Hastanesi	Siteler Sk No:32, Arsuz	3587607	3640355	5	9
+Kadirli Devlet Hastanesi	930. Sokak, Kadirli	3609720	3734560		9
+Akdağmadeni Devlet Hastanesi	171. Sokak 44, Akdağmadeni	3586873	3966449	5	9
+Zile Devlet Hastanesi	Zile	3590246	4030773	5	4
+Turhal Devlet Hastanesi	Pancar Sk. No:13, Turhal	3607617	4038475	5	9
+Andirin Devlet Hastanesi	Hastane Cad, Kahramanmaraş	3634683	3756807	5	9
+Şarkışla Devlet Hastanesi	Yıldırım Mahallesi No:27, Şarkışla	3642699	3935308	5	9
+Gerze Devlet Hastanesi	Şenlik Cd, Gerze	3517318	4180381	5	9
+Terme Devlet Hastanesi	Kemer Sk. No:8, Terme	3695572	4121345	5	9
+Reşadiye Devlet Hastanesi	Sağlık Caddesi No:56, Reşadiye	3734005	4039037	5	9
+Kumru Devlet Hastanesi	A.Cemal Zorlu Cad, Kumru	3726893	4087283	5	9
+Gürün Devlet Hastanesi	Malatya Kayseri karayolu, Gürün	3724784	3872710	5	9
+Elbistan Devlet Hastanesi	Elbistan Devlet Hastanesi, İstiklal Caddesi 9	3715739	3820504	6	9
+Ekinözü Devlet Hastanesi	İbni Sina Cd, Ekinözü	3718661	3805615	5	9
+Arapgir Devlet Hastanesi	Hastane Sk, Arapgir	3848958	3904265	5	9
+Harran Devlet Hastanesi	Süleyman Demirel Mahallesi Fatih caddesi, Harran	3905970	3687610		9
+Mazıdağı Devlet Hastanesi	Jandarma Yolu, Mazıdağı	4049607	3747263	5	9
+Kızıltepe Devlet Hastanesi	Aşiti Mahallesi. Mardin Yolu, 9127. Sk. Üzeri D:5.km, Kızıltepe	4062522	3722680	5	9
+Kovancılar Devlet Hastanesi	Lokman Sk. No:2, Kovancılar	3985678	3872194	5	9
+Aybastı Devlet Hastanesi	Ordu	3738560	4067764	5	4
+Golkoy Devlet Hospital	Mustafa Kemal Paşa Cd No:225, Gölköy	3762060	4069044	5	9
+Cide Devlet Hastahanesi	Cide	3299226	4189123		4
+Abana Devlet Hastanesi	Fethi Kesepli Sk. No:34, Abana	3400818	4197678	5	9
+Diyarbakır Devlet Tiyatrosu	İnaloğlu Cd No:11, Yenişehir	4022329	3791497		9
+Alaçam Devlet Hastanesi	Lise Cd. No:61, Alaçam	3559995	4161162	5	9
+Hani Devlet Hastanesi	Serin 1. Sokak 6, Hani	4040051	3840172	5	9
+Karlıova Devlet Hastanesi	Bingöl Caddesi 3B, Karlıova	4104548	3931557	5	9
+Alucra Devlet Hastanesi	Hürriyet Cd, Alucra	3876024	4032297		9
+Espiye Devlet Hastanesi	Adabük Mah. Yavuz Sultan Selim Cad, Keşap	3851471	4091473	6	9
+Espiye Devlet Hastanesi	Pasaj Sk, Espiye	3870793	4094978	5	9
+Espiye Devlet Hospital	Adabük Mah. Yavuz Sultan Selim Cad No:9, Espiye	3874034	4096177	5	9

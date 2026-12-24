@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_54_76 3_52_80 3_51_80 3_53_79 3_72_82 3_58_73 3_53_78 3_61_73 3_52_79 3_53_81 3_53_83 3_53_82 3_63_81 3_56_73 3_55_73 3_57_73 3_62_73 3_59_72 3_60_72 3_71_77 3_80_75 3_64_73 3_57_80 3_60_73 3_59_80 3_57_82 3_67_72 3_65_79 3_58_72 3_62_81 3_61_77 3_69_73 3_60_76 3_71_80 3_82_75 3_55_80 3_69_77 3_57_81 3_63_73 3_64_72 3_69_79 3_65_72 3_61_79 3_67_82 3_58_77 3_58_81 3_62_82 3_68_72 3_66_73 3_68_73 3_64_83 3_72_73 3_54_75 3_54_74 3_54_73 3_55_76 3_54_77 3_54_79 3_70_84 3_54_80 3_54_81 3_54_78 3_64_75 3_58_82 3_55_74 3_55_75 3_55_77 3_56_74 3_56_75 3_55_78 3_61_75 3_59_74 3_57_76 3_54_82 3_56_77 3_56_76 3_57_77 3_57_78 3_55_79 3_56_78 3_56_80 3_69_75 3_55_81 3_58_80 3_73_80 3_55_82 3_58_75 3_56_82 3_65_75 3_66_74 3_81_82 3_54_83 3_86_76 3_55_83 3_56_83 3_87_77 3_75_75 3_58_74 3_60_75 3_61_74 3_60_74 3_63_74 3_63_75 3_70_74 3_82_79 3_81_74 3_65_76 3_59_78 3_59_77 3_59_76 3_58_79 3_60_79 3_73_75 3_68_75 3_62_77 3_63_78 3_62_76 3_63_76 3_64_77 3_64_79 3_70_79 3_60_78 3_60_77 3_61_76 3_68_74 3_70_73 3_67_75 3_66_76 3_68_76 3_67_76 3_82_82 3_70_77 3_70_76 3_71_74 3_67_77 3_68_78 3_66_78 3_67_78 3_70_78 3_71_79 3_71_81 3_67_79 3_59_81 3_66_79 3_68_82 3_78_77 3_60_80 3_59_82 3_61_82 3_74_79 3_65_80 3_60_81 3_62_80 3_63_80 3_69_81 3_61_81 3_66_80 3_66_81 3_67_81 3_68_81 3_78_79 3_63_82 3_65_82 3_64_81 3_70_82 3_69_80 3_71_72 3_72_72 3_70_81 3_74_73 3_72_74 3_72_75 3_72_80 3_72_81 3_72_78 3_72_79 3_73_78 3_73_76 3_71_83 3_72_83 3_74_74 3_74_80 3_73_81 3_73_82 3_73_79 3_74_82 3_74_76 3_64_82 3_76_78 3_76_76 3_77_78 3_77_75 3_77_74 3_81_75 3_78_75 3_79_74 3_78_78 3_80_77 3_75_79 3_76_81 3_68_83 3_69_83 3_70_83 3_69_82 3_81_76 3_82_78 3_77_80 3_77_81 3_78_81 3_79_81 3_78_80 3_75_81 3_79_82 3_80_81 3_80_82 3_82_81 3_82_76 3_82_77 3_83_75 3_84_76 3_84_77 3_83_74 3_84_74 3_85_80 3_85_77 3_87_78 3_86_78 3_86_77 3_86_79 3_86_80 3_88_79 3_85_74 3_83_81 3_86_81 3_83_82 3_88_75 3_87_75
+Kopru Bistro	1016. Sk. No:2 D:18/a, Çeşme	2630183	3831969	1	4
+Mandalin Bistro	Yerguzlar Cd. No. 3, Fethiye	2912244	3665260	1	9
+Riviera Bistro	Liman mah. Boğaçay cad. No:1 Çiğdem, Apt. 38/39, Konyaaltı	3061971	3684873	1	9
+Pablito Bistro	Lara Cd. No:24, Muratpaşa	3072594	3686430	1	9
+Antmen Bisiklet	Atatürk Cd. No:74, Akdeniz	3462163	3678991	33	9
+Musto Bistro	Neyzen Tevfik Cd. No:130, Bodrum	2742335	3703599	1	9
+Burj Bistro	Fener Kalamış Cd. 79/2, Kadıköy	2903903	4097108	1	9
+Yale Bistro	Prof. Dr. Yılmaz Büyükerşen Cd. No:51, Süleymanpaşa	2758010	4098474		9
+Arch Bistro	Kadırga Limanı Cd. 113A, Fatih	2897123	4100463	1	9
+Massa Bistro	Sultanahmet near tramway station İstanbul, Hacı Tahsin Bey Sk. 11 a, Fatih	2897509	4100843	1	9
+On1 Bistro	Selvili Sokağı No:3 B, Beşiktaş	2900861	4108569	1	9
+Bistro SAVOY	Konur Sok. No:8/8, Çankaya	3285628	3991880	2	9
+Tarçın Bistro	1481. Sokak 4/1, Gebze	2942503	4078512	2	9
+Yamaç Bistro	Çakallar, Çakallar Cd. No:131, Amasya	3582490	4064503	1	9
+Müdavim Bistro Restaurant	Hakim Çağlar Işık Cd. No:2, Edirne	2657081	4166177	1	9
+Turkuaz Beach Bistro	Hotelgölmar Önü No:71, Marmaris	2823839	3679960	1	9
+Shakespeare Coffee & Bistro	304. Sk. No: 2, Konyaaltı	3063602	3686219	1	4
+Shakespeare Coffee & Bistro	Fener Caddesi 1, Muratpaşa	3076177	3684795	1	9
+Shakespeare Coffee & Bistro	Eşref Bitlis Bulvarı, Alparslan Mah Kayseri Park AVM, No: 10/144, Melikgazi	3551866	3872703	1	9
+Shakespeare Coffee & Bistro	Tekel Cd. 42 B, Kayapınar	4016312	3794830	1	9
+EY's Cafe Bistro	1054. Sk. No:80, Fethiye	2910672	3666535		4
+Veranda Cafe&Bistro	304. Sk. No:50, Konyaaltı	3063218	3685962	1	4
+Nar Beach & Bistro	Bahçelievler, Konyaaltı Cd,Atatürk Parkı İçi R-03 D:No:25/4, Muratpaşa	3069054	3688404	1	9
+The Royal Castle Bistro	Lara Cd. No:329/A, Muratpaşa	3077879	3685119		9
+Karaf Bistro Kaleiçi	Selvi Hanim Konagi, Kılınçarslan Mahallesi 2, Sakarya Sk. No:14, Muratpaşa	3070617	3688213		9
+Hancı Pastanesi & Bistro	Şeyh Şamil Caddesi 8, Alanya	3197865	3655260	33	9
+140 Coffee Bistro	İsmet Hilmi Balcı Cd. No:10, Alanya	3198960	3654545	2	9
+Bumbabalık Restaurant ve Bistro	Rıhtım Cd. 11/C, Alanya	3199859	3653700	2	9
+Magellan Cafe Bistro	Eski Gazipaşa Cd. No:3, Alanya	3204055	3654035	2	9
+Valerio Cafe & Bistro	Fatih Mahallesi, Adnan Menderes Bulvarı, 30016 Sokak, No :224, Mezitli	3455031	3675954	2	9
+River Lounge Bistro	Manavgat	3144599	3677977		4
+Kumbara Lounge and Bistro	Hürriyet Cd. No:34 D:1, Kuşadası	2724048	3772708		9
+Bilbo Pub and Bistro	Özkan Sk, Bodrum	2728906	3710396	2	9
+Balcon Bistro Cafe	Atatürk Blv. No:5, Kuşadası	2726096	3786268		9
+HALL Cafe&Bistro	Camivasat Mahallesi İnönü Caddesi, 5030 sokak No:2/12, Edremit	2702149	3959298	2	9
+Port Cafe and Bistro	Cumhuriyet meydanı no:11/A, Şarköy	2711654	4061069	2	9
+Buenas Bistro & Lounge	83. Sk. No:10, Bornova	2721965	3846405	1	4
+Leman Kultur Bistro	Cumhuriyet Cd. No:161, Bodrum	2743844	3703146		9
+Pera Bistro & Lounge	Cumhuriyet Cd, Bodrum	2743694	3703250	1	9
+Garden Bistro Restaurant	5853 cadde no:1/6, Didim	2743292	3738196	1	9
+Cafe Sade Bistro	Manastır Cd. No:8, Milas	2759769	3723915	1	9
+Lotus Cafe Bistro	Hasköy Mah. Volkan Cad Cafeterya Apt. 1, D:1, Altındağ	3288400	3997599	2	9
+West Cafe Bistro	İnişdibi Cd. No:56, Ula	2834049	3705476	1	9
+Safir Cafe & Bistro	Doruk Sitesi Kurtuluş Mahallesi Ulus Caddesi D:1E/1, Nilüfer	2882228	4021627	2	9
+Küba Bistro Bar	Mahallesi, Burgaz Cd 7 Sk No.20, Mudanya	2892728	4035529		9
+Gürsel Akay Bisiklet	Bağdat Caddesi 204, Kadıköy	2905356	4097466	33	9
+Saklıbahçe Cafe Bistro	Öğretmenler Cd. No:49/A, Avcılar	2872035	4097586	2	9
+Kafia Bistro Cafe	Ali Rıza Kuzucan Sk. No:2, Bahçelievler	2886728	4100979	2	9
+Mantar Cafe ve Bistro	Ataköy 2-5-6. Mahallesi, Güney Çarşısı No:47, Bakırköy	2885425	4097924		9
+Pyramid Garden Bistro	Edirne Bayırı Ezgi Oteli Yolu üzeri, Edirne asfaltı küme evleri No:23, Lüleburgaz	2733108	4141150		9
+Old bronx bistro	Büyükçekmece	2854211	4100289		4
+Byzantion Bistro Restaurant	Ordu Cad, Yeşiltulumba Sok. No:9/1, Fatih	2895444	4101012	1	9
+Divella Bistro Restaurant	Cankurtaran mah. Akbıyık caddesi, Adliye Sk. no:11, Fatih	2898081	4100645	1	9
+Divan Bistro Galataport	Kemankeş Cd. No:40, Beyoğlu	2897956	4102402	1	9
+Lotus Bistro by Divan	Kuşbakışı Cd. No:16/1, Üsküdar	2904220	4102735	1	9
+Sair Leyla Bistro	Sinanpaşa Mahallesi Köyiçi Cad, Şair Leyla Sk. No:4, Beşiktaş	2900451	4104317	1	9
+Shishly Cafe and Bistro	Abide-i Hürriyet Cd No:122, Şişli	2898771	4106240	2	9
+Timothy's Cafe Bistro	Köybaşı Cd. No:55/A, Sarıyer	2907082	4112247		9
+Marla Restaurant&Bistro	Karakurt Yolu 3. Km, Pamukkale	2911836	3776389	1	9
+Telve Cafe&Bistro	3102. Sk. NO:47, Isparta	3054547	3778896	2	4
+D'or Bistro ve Lounge	4504/1. Sk. No:23, Isparta	3054438	3778389	2	4
+Bahrein Cafe & Bistro	Cumhuriyet Cd. No:2, Isparta	3055325	3776316	2	9
+Arena Cafe Bistro	Tema Vakfı, Hoşnudiye Porsuk Bulvari, Sokak No:32, Tepebaşı	3051459	3977819	2	9
+Elma Cafe Bistro	Prof. Dr. Nabi Avcı Blv 41B, Odunpazarı	3049450	3975217	2	9
+Adem Cafe&Bistro	2887. Sokak, Çankaya	3267924	3986235	2	9
+Lou Cafe Bistro	4/A Mustafa Kemal Mah 2118.Cad. Maidan Avm, Çankaya	3276409	3990944	2	9
+Lokal Cafe Bistro	Lokman Apt, Mithat Saraçoğlu Cd. 1 101, Seyhan	3532277	3700092	2	9
+Lalinda Bistro and Brasserie	Sağlık Sk. No:2, Nevşehir	3482984	3864388	1	9
+Pasha cafe bistro	hakkı paşa meydanı, Nevşehir	3482950	3864238	2	9
+The Losers Cafe and Bistro	Yaprak Cd. No:20 D:22, Talas	3555003	3870070	2	9
+Shakespeare Coffee and Bistro	Çakır Sk. No: 43/A, Melikgazi	3551731	3872186	1	9
+Yuba Cafe and Bistro	Ceyhun Atuf Kansu Cd. No:114/G D:12, Çankaya	3281664	3989251	2	9
+Cafe Creme Bistro	Güvenlik Caddesi & Yeşilyurt Sokak 32/C, Çankaya	3285286	3989775	2	9
+Nedjima Cafe and Bistro	Konur Sok. 11/1, Çankaya	3285621	3991880		9
+Muhabbet Cafe and Bistro	Şht. Adem Yavuz Sk. No:4/A, Çankaya	3285217	3992088	2	9
+B'Large Pub & Bistro	Profesör Muammer Aksoy Caddesi (2.Cadde), 31/17 A, Çankaya	3282700	3992896		9
+Kahvetepe Coffee&Bistro	142. Sk, Mamak	3290228	3993322	2	4
+Asil Cafe & Bistro	İznik Cd. No:47/A, Yenişehir	2965666	4028152	2	9
+Juste Cafe & Bistro	Bağdat Cad. No:152/A, Maltepe	2911356	4094310	2	9
+Bist Bahçe İstanbul	Ardıç Sk. No:2, Maltepe	2912925	4091962	1	9
+Tyga Cafe Bistro	Turcan Cd. 5/a, Ümraniye	2914686	4100474	2	9
+Patika and Bistro Cafe	İkinci Meşrutiyet Cd. No:11/1, Etimesgut	3262651	3997729	2	9
+AHPUB CAFE & Bistro	1864. Cad. 2/A, Yenimahalle	3271767	3996718	20	9
+FourTeen Cafe & Bistro	Mehmet Akif Ersoy Bulvarı 40, Bolu	3158889	4072975		9
+Ebu Cafe ve Bistro	10. Sk. No:1, Çubuk	3302760	4023866	2	4
+The Lotte Cafe Bistro	56161. Cadde, 27560 Osmangazi, Şehitkamil	3731961	3705169	2	9
+Fırıncı Cafe & Bistro	Yeni Hükümet Cd. No:2, Tokat	3655161	4031347	33	9
+Baraka Cafe & Bistro	Şht. Erkan Yiğit Cd, Reşadiye	3733941	4039301	2	9
+Gece Gündüz Bistro	Atatürk Blv. No:23, Şahinbey	3737753	3706314	1	9
+Cuba Bistro Cafe	Yeşil Yazı Cd. No:10/A, Ovacık	3921533	3935717	1	9
+ViraVerita Bistro&lounge	Atatürk Blv. No:26/D, Giresun	3832713	4091844	1	9
+Şen Cafe ve Bistro	Gazi Cd. No:53, Sinop	3515652	4202187	1	9
+Maya Bistro Hotel Beach	Akkum Cd. no:177, Seferihisar	2677136	3819051	4	9
+LimonH2O Cafe Bistro	Atatürk Cd (next2 MİGROS), Cumhuriyet Mh, Fethiye	2911083	3662232	2	9
+The Reef Bar Bistro Club	Ata Caddesi No:5 Hisarönü/Fethiye Muğla TR	2913660	3657411		9
+X Pub Bistro Otel	Kandiller Sk. No:6, Muratpaşa	3070835	3688472		9
+Pio Gastro Bar & Bistro	Karanlık Sk. No:9, Muratpaşa	3070613	3688558	1	9
+Güre Liman Cafe and Bistro	Rıhtım Cad no 2, Edremit	2688116	3958558	2	9
+Pi Cafe Bistro Bodrum	Eski Hükümet Sk. No:62, Bodrum	2742982	3703627	2	9
+Keyf-i Virane Pub ve Bistro	İzmir Cd. No:30, Beylikdüzü	2865295	4100892		9
+Parfe Mio Cafe Bistro	Batuhan Çıkmazı Sokak 1, Kadıköy	2903826	4100624	2	9
+Eat´stanbul Bistro & Lounge	32 Şehit Muhtar Bey Caddesi, Beyoğlu	2898430	4103967	1	9
+Gölhisar Oscar Bistro & Cafe	Cumhuriyet Caddesi 184, Gölhisar	2950805	3714364	2	9
+Mr. Frog Pub Bistro	Grand Hotel, Yeni İstanbul Cd, Selçuklu	3251707	3800570		9
+Ulker Biskot Biskuvi Fabrikası	Organize Sanayi Bölgesi, Karaman	3331546	3721339	3	9
+Angel Cafe Bar Bistro	Cumhuriyet Meydanı Belediye Pasajı No:4-5, İstiklal Cd. No:10, Ürgüp	3491095	3863013		9
+Doga Bisiklet Tamir Atolyesi	Şehitler Bulvarı, Çukurova	3530863	3703403	33	9
+5 MOLA Bistro Maltepe	Mahallenin Muhtarları Sk. No:2, Maltepe	2912895	4092218	2	9
+Kafka Cafe Bistro Eryaman	Metrokent Sitesi 9/34, Etimesgut	3264771	3998145	2	9
+Bulvar Cafe Bistro Lounge	Yozgat Bulvarı 45H, Keçiören	3282351	4000698	2	9
+ZUZU Cafe&bistro Alapli	Ali Alp Cd. no:49a, Alaplı	3138811	4117999	2	9
+By Moda Cafe ve Bistro Kizilay Subesi	İzmir-1 Cd. No:18A, Çankaya	3285340	3992308	2	9
+Park Esentepe Cafe Bistro Restaurant	Esentepe Mesireliği, Gerede	3219096	4080637	1	9
+Bisquitte	Güzelyalı Cd. No :20 D:A, Alanya	3198654	3654488	1	9
+Bisquitte	Akçay Cd. No:101, Gaziemir	2713555	3833722	1	9
+Bisquitte	2148/9 sokak no:1/112, Bornova	2718020	3848082	1	9
+Bisquette	Agora, Mithatpaşa Caddesi 1446, Balçova	2705246	3839525	2	9
+bisikletsepeti.com	Mehmet Şevkipaşa Sokak 14A, Kadıköy	2910208	4095884	33	9
+bisikletsepeti.com	Levent Sokak 2A, Kadıköy	2909412	4095860	33	9
+Çanakkale Bisiklet	İstiklal Sk. No:31 D:B, Çanakkale	2641455	4013851	33	9
+Sahilde Bistro	Barbaros Cd. No:24, Edremit	2674658	3956652	1	9
+Diganlar Bisiklet	Eski Havra Sk. No: 13-1, Çanakkale	2640552	4014629	33	9
+Kozalak Bistro	Çamlık Cd. No:14, Ayvacık	2640806	3961338	1	9
+Federal Bisiklet	3802. Sk. No:32, Kepez	3066212	3690771	33	4
+La Rocca Bistro	Sahil Antalya Yaşam Parkı, Beach Park No:10/30, Muratpaşa	3066922	3688141	1	9
+Uğur Bisiklet	243/a Liman Konyaaltı Belediyesi	3061868	3685342	33	9
+Nan Bistro	Mermerli Sk. No:19, Muratpaşa	3070416	3688382	1	9
+Vakko Bistrot	Zülfü Tigrel Caddesi 1A, Çankaya	3282320	3985053	1	9
+Schanze Bistro	Adatepe Mah. 8/5 Sokak No:6/8-A 35400, Buca	2718332	3838398	1	9
+Sundu Bisiklet	Cengiz Topel Caddesi 42/a, Karşıyaka	2708978	3846094	33	9
+Sundu Bisiklet	Fevzipaşa Bulv. 1361 Sok. No:9 Çankaya, Konak	2713880	3842288	33	9
+Seda Bisiklet	1698, Dr. Tibet Kızılcan Sk. No:16, Karşıyaka	2712199	3845703	33	9
+Martı Bisiklet	Ankara Cd. Yanyolu No:123-B, Bayraklı	2719659	3845430	33	9
+Tunahan Bisiklet	Ordu Cd. 3/A, Ödemiş	2796737	3822739	33	9
+Güven Bisiklet	Emrullah Efendi Ara Sk. No:16, Lüleburgaz	2735561	4140521	33	9
+De Lounge & Bistro	Cumhuriyet Caddesi 4, Menteşe	2836501	3721341		9
+Hair Bistro	Berat Rızvanoğlu Apartmanı, İkbal Sk. No:4 D:E, Nilüfer	2897555	4021234	33	9
+Bistro 33	Zincirli Köşk Sk. No:10, Kadıköy	2907026	4096424	1	9
+Mehmet Bisiklet	Marmara Caddesi 14/b, Büyükçekmece	2859530	4101583	33	9
+B'Istanbul Hotel	Süvari Cd. No:23, Küçükçekmece	2880013	4100008	4	9
+Kuzey Bistro	Bilgehan Cd. 49 /A, Bayrampaşa	2890117	4105960	2	9
+Nar Bistro	Han Sk. 26/a, Kırklareli	2721971	4173342	1	9
+Ümit Bisiklet	Mustafa İnan Cd. No:27/1, Arnavutköy	2863759	4114616	33	9
+Velespit Bisiklet	Bağdat Cad. N:82/A, Kadıköy	2904110	4098149	33	9
+Kaçkar Bisiklet	BP Benzin İstasyonu Yanı, Fenerbahçe Mah.Fener-Kalamış Caddesi.No:5, Kadıköy	2904164	4098040	33	9
+Delta Bisiklet	Santra, 2673. Cd. 8/C No:8, Çankaya	3269773	3988476	33	9
+Bitiyatro Bisahne	Tomtom, Camcı Fevzi Sk. No:34/A, Beyoğlu	2897700	4102869		9
+Biss Kuafor	Pıtrak Sk No:2 D:2B, Üsküdar	2905489	4101420	33	9
+Gölgeyele Bistro	Aksu Cd. Veliefendi Hipodromu, Bakırköy	2888636	4098913	3	9
+Çınar Bistro	İstiklal Cd. No:60, Sultangazi	2890699	4109286	1	9
+Backstage Bistro	Şht. Dursun Bakan Sk. No:21/A, Beşiktaş	2900380	4104406		9
+Thales Bistro	Köyiçi Caddesi 10, Beşiktaş	2900572	4104361	2	9
+Socrates Bistro	Teşvikiye Fırın Sk. 6/A, Şişli	2899603	4104826	1	9
+Lemar Bistro	Hüseyin Yılmaz Cd. No:72, Pamukkale	2909570	3774248	2	9
+Kufelik Bistro	Köybaşı Cd. No:164 D:1, Sarıyer	2906376	4111719	1	9
+Elit Bisiklet	Kurşunlu Sok. 9a, Sarıyer	2905318	4111344	33	9
+Dükkan Bistro	Kızılcıklı, Mahmut Pehlivan Sk. No:27/A, Tepebaşı	3051145	3977773		9
+Bifa Biskuvi	Ereğli Caddesi 68B, Karaman	3323560	3719582	17	9
+Elai Bistrot	Fatih Cd, Nevşehir	3480441	3862815	1	9
+Kuzey Bisiklet	M.Çelik ST, 71499. Sk. A/B Zemin kat No:28 D:1, Çukurova	3528207	3705058	33	9
+Bisiklet Akademisi	Oran Mah. Hamdullah Suphi Tanrıöver Sok, Merkez Çarşı No:25 P39, Çankaya	3282207	3984916	10	9
+Kovan Bistronomy	Talatpaşa Bulvarı, No: 38 Opera, Çankaya	3285094	3993331	1	9
+Charm Bistro	Arjantin Cd. No:6 D:A, Çankaya	3286362	3989908	2	9
+Liva Bistro	Azerbaycan Cd. 2/A, Çankaya	3282576	3993169	33	9
+La Baia Bistro	F.Sultan Mehmet Caddesi, Kaptan Sokak, No: 18. Darıca	2934742	4078975	1	9
+Kumbara Bistro	Cumhuriyet Caddesi 76, Tuzla	2930518	4081493	1	9
+Saklıcafe Bistro	Gazanfer Bilge Cd. No:29, Karamürsel	2961633	4069435	2	9
+Star Bisiklet	Mediha Turhan Tansel Sk. No:1/5, Kadıköy	2908193	4096438	33	9
+Cadde Bisiklet	Bostancı Bağdat Caddesi No:520 D:A, Kadıköy	2909342	4095412	33	9
+Atek Bisiklet	Prof. Dr. Ali Nihat Tarlan Cd 27/1, Kadıköy	2909593	4095632	33	9
+Biskotti Cookie	Şerifali Cd. No:8/B, Ataşehir	2911603	4098340	1	9
+KRON Bisiklet	Koceli Kobi Organize Sanayi Bölgesi, 29. Sk, Dilovası	2956902	4087033	33	9
+Ceylan Bisiklet	Sakıp Sabancı Cd. No:97, Kartepe	3002015	4075534	33	9
+Ömerim Bisiklet	Harmanlık Sk. No:25, Adapazarı	3039192	4076931	33	9
+Pastacı Bistro	İstanbul Cd. No:101, Düzce	3114618	4084009	33	9
+Treff Bistro	Öğretmenevleri Mah. Meteoroloji Sok, Engelliler Parkı, Şahinbey	3734958	3706149	1	9
+Bistro PrimeMall	Şehitkamil	3732050	3705088	1	4
+Desotti Bistro	Kahiroğulları Sk, Sivas	3700995	3974515	2	9
+Sara Bisiklet	Kuyu Sk, Fatsa	3749021	4103241	33	9
+Nane Bistro	Atatürk Blv. No:105, Altınordu	3787929	4098672	1	9
+Esenler Bisiklet Evi	Koza Sk. No:3, Çanakkale	2641397	4016518		9
+Sant Bistro Bar	Barbaros Caddesi 28, Edremit	2674734	3956646	2	9
+Marisol Coffee & Bistro	İbrahim Terzioğlu Cd, Çanakkale	2640287	4011165	2	9
+İnciraltı Cafe Bistro	Trakya Ünv. Balkan Yerleşkesi, Edirne	2661185	4163812	2	9
+Escape 22 Bistro	5. Sk. No:6, Edirne	2657920	4166572		4
+Sahilde MeyHane&Bistro	Palamutbükü sokak No:39/1, Datça	2750392	3667103	3	9
+Paradise Bistro Dalyan	Dalyan Mah. Tufan Cad, 354. Sk. No:97, Ortaca	2863446	3684172	4	9
+Bistro Cafe Seliş	Maraş Cd. 61/B, Ortaca	2863931	3683132	3	9
+EDE Café&Bistro	Çarşı Sokak 2/1, Datça	2766531	3673980	2	9
+Scarlet Kitchen Bistro	175. Sk. no:4/A, Ortaca	2876744	3683664	1	4
+Botanix Cafe and Bistro	Karabucak Cd. 13/2, Demre	2998617	3625730	1	9
+Bambu Cafe and Bistro	Çayağzı Yolu, Demre	2994621	3622551	2	9
+Shakespeare Coffee & Bistro	Atatürk Blv. No:155 C - 36, Antalya	3065967	3688231	1	9
+Shakespeare Coffee & Bistro	Ticari Üniteler, Sahil Antalya Yaşam Parkı, Akdeniz Blv. No:53 No: 10, Muratpaşa	3067183	3688277	1	9
+Shakespeare Coffee & Bistro	Ahmet Tokuş Bulvarı Güller Pınarı Mah, No: 4, Alanya	3200342	3654354	1	9
+Shakespeare Coffee & Bistro	Novamall AVM, Manavgat	3142548	3678168	1	9
+Shakespeare Coffee & Bistro	Kazım Dirik Mah. 372 Sokak Forum Bornova AVM No: 26/104	2720981	3845022	1	9
+Özumut Cafe & Bistro	Yıldırım Beyazıt Cd. 39/A, Kepez	3069584	3691384	33	9
+Macha Cafe Bistro	Hesapçı Sk. No:50, Muratpaşa	3070533	3688234	1	9
+Boss Coffee Bistro	Meydankavağı, 12. Cd. Ramazan Büyükbayram Apt, İsmail Cem Cd 42/D D:40, Muratpaşa	3073215	3688034	1	9
+Nebilux Piano Bistro	çağlayan mahallesi 2048 sok, Lara Cd. no:2/1, Muratpaşa	3076742	3684785	1	9
+Neyla Cafe & Bistro	Lara Caddesi & Eski Lara Yolu Düden Park 2. Etap Projesi, Muratpaşa	3078010	3685094	2	9
+Rooibos Cafe&Bistro	Aspendos Bulvarı, 1243. Sk. No:8, Muratpaşa	3074128	3689011	2	9
+Sues Cafe Bistro	Turgut Özal Cd. No:1A/A, Serik	3100597	3688549	2	9
+İlbey Cafe Bistro	Erdemoğlu Bulvarı 97, Erdemli	3431240	3660239	2	9
+Hanci Bistro & Patisserie	No:, Menderes Blv. No:8, Alanya	3209688	3648868	2	9
+Hancı Patisserie & Bistro	Barbaros Cad Mahmutlar, Alanya	3211540	3647137	33	9
+Matiz Cafe & Bistro	Üniversite Cd. No:35B, Yenişehir	3453885	3677514	2	9
+Marko Cafe Bistro	1001. Sokak 14, Manavgat	3145019	3678522	2	9
+Kalabalık Meyhane ve Bistro	Kadınlar Denizi Cd. No:66, Kuşadası	2724419	3784729	1	9
+Mood Bistro and Restaurant	Aslanlar Cd. No: 1, Kuşadası	2725769	3785858	1	9
+4reasons Hotel and Bistro	Mevkii, Tilkicik, Bakan Cd. No:8, Bodrum	2730508	3711148	4	9
+Yaghane Cafe&Bistro	Mustantik Sk. No:2, Bodrum	2734722	3704810	2	9
+Retro Cafe and Bistro	Özyol Sk. No:35, Söke	2740260	3775234	2	9
+Kordelya Cafe & BİStro	Cemal Gürsel Caddesi 476/7, Karşıyaka	2709962	3845597	2	9
+Mola Kahve & Bisiklet	Cengiz Kocatoros Sokağı No:55 -1, Karşıyaka	2710167	3845964	2	9
+Ata Bisiklet and Coffee	1660. Sk. No: 7/B, Karşıyaka	2712697	3846115	33	4
+Hayal Bistro Lounge	Yalı Blv. No:178, Karşıyaka	2712140	3845611		9
+Yeşil Cafe ve Bistro	Turgut Reis Cd. No:9, Edremit	2692307	3958390	1	9
+Mavi cafe bistro	Mesut Hulki Önür Cd. No7 D:b, Çan	2704706	4002790	2	9
+Zıbar Bistro cafe	İnönü Cd. No:41, Şarköy	2712192	4061153		9
+Marti'm Coffee & Bistro	1416. Sk. 21 B, Konak	2714930	3842632	2	4
+Bistro Marina Neyzar	Milta marina, Neyzen Tevfik Cd. No:5, Bodrum	2742346	3703276	1	9
+Leon Bistro & Bar	Dr. Mümtaz Ataman Caddesi 27, Bodrum	2743941	3703399	1	9
+Dawi Coffee Bistro	Manastır Cd, Milas	2759703	3723972	2	9
+Güler Bisiklet ve Motosiklet	230. Sk. No:15, Çine	2805936	3761346	33	4
+Pier Cafe Bistro	Stadyum Cd. 1-3, Altıeylül	2788626	3964253	1	9
+Piraye Kafe-Bistro	Nazim Hikmet Kültürevi, Uğur Mumcu Bulvarı 53A, Nilüfer	2890081	4022004	2	9
+Tuana Restaurant Bistro	Atatürk Kordonu, Köyceğiz	2869056	3695630	1	9
+Life Billiards and Bistro	Esra Sk. 6 A, Nilüfer	2894886	4021151		9
+TREK Bisiklet Caddebostan	Prof. Dr. Hulusi Behçet Cd. No:18, Kadıköy	2905825	4096883	33	9
+Bisgen Otomotiv Servis	Haramidere Sanayi Sitesi, Beylikdüzü	2868562	4100187	27	9
+Wonna Cafe & Bistro	Fatih Mah, Büyükçekmece	2858608	4101861	2	9
+Gossip Cafe Bistro	Vahit Efendi Sk. No:7, Küçükçekmece	2879729	4100623	2	9
+Bricks Coffee & Bistro	Adnan Kahveci Blv. No:42/A, Bahçelievler	2883813	4099247	2	9
+No3 Bistro & Lounge	Fevzi Çakmak Bulvarı 10, Kırklareli	2722316	4173362		9
+Mebikom Bisiklet ve Oyuncak	Başkomutan cad Aziz Sokak No:17/a, Silivri	2824961	4107347	33	9
+Mekan cafe bistro	Çerkezköy	2799803	4128856	1	4
+Voltage Cafe Bistro	Şair Ahmet Kutsi Tecer Cd. 4/C, Güngören	2888946	4100481	2	9
+Passenger Cafe & Bistro	Halisefendi Sok. No:5, Kadıköy	2902613	4098706		9
+Mangiamo Cafe & Bistro	Abide-i Hürriyet Cd Bolkan Center C Blok, Şişli	2898689	4106558	1	9
+Kanguru Pub&Bistro	Kazan Sk. No:18, Beşiktaş	2900566	4104339		9
+Malt Bistro and Pub	Osmanzade Sk. No:16, Beşiktaş	2902589	4104788		9
+Oskar Bistro Cafe	Dede Korkut Cd, Burdur	3028126	3772037	1	9
+Caddebosstan Cafe&Bistro	Aşkan Caddesi 4A, Meram	3245134	3786602	2	9
+Ayişığı Cafe & Bistro	5321. Sk. No :36, Isparta	3053037	3781898	2	4
+Koala Cafe ve Bistro	Yeni Pazar Sk. No:8, Uşak	2940427	3867543	2	9
+Arlı Pastane & Bistro	Ziya Ülhak Caddesi 107, Selçuklu	3248691	3791170	33	9
+Kervan Cafe ve Bistro	Tevfik Fikret Cd. 3A, Bozüyük	3006530	3990553	2	9
+Birtat Fırın Bistro	İsmet İnönü-2 Blv No:26-28, Tepebaşı	3048923	3978996	33	9
+Maestro Cafe Bistro	Sahilyolu Sokak 24, Tepebaşı	3051565	3977774	2	9
+Mariposa Cafe Bistro	Fevzi Paşa Sk. No:10, 26170, Tepebaşı	3051200	3979292	1	9
+Ekler Evi Bistro	Atatürk Blv. No:79, Kütahya	2998874	3942390	33	9
+Araff Cafe & Bistro	Odunpazarı	3053338	3975862	2	4
+Şarkdaym Cafe Bistro	Bosna Hersek, Yeni İstanbul Cd, Kamer Sk. No:248/D, Selçuklu	3251746	3801684	2	9
+Leblebi Cafe&bistro	Cahar Dudayev Cd, Afyonkarahisar	3053574	3877476	2	9
+Grandpoint Bistro Cafe	1. İstasyon Cd. No:22/A, Karaman	3321363	3718484	1	9
+Iconic Cafe Bistro	3381/1. Sk. 36C D:A, Çankaya	3267636	3985998	2	4
+Leda Pastane Bistro	2853. Cadde, Çankaya	3268505	3987388	33	9
+Lou Cafe Bistro	Zülfü Tiğrel Cd. No: 1, Çankaya	3282803	3984540	1	9
+Lou Cafe Bistro	İran Cd. No:8F, Çankaya	3286304	3989806	2	9
+Xl Nargile & Bistro	Ethem Onbaşı Caddesi 41A, Niğde	3466866	3796237		9
+Sedir Cafe Bistro	13. Sk. No:3, Bor	3456229	3789346	2	4
+Kavidem Cafe & Bistro	Şinasi Efendi Cd. No:21, Seyhan	3532080	3700104	2	9
+Narkis Botanik Bistro	Devlet Hastanesi Arkası, Kurttepe Mah. Adnan Menderes Blv, Göl Kenarı, Çukurova	3528084	3706572	1	9
+Mandam Cafe & Bistro	Şair Baki Sk. No:19, Çankaya	3284406	3989172	2	9
+Lifos Cafe Bistro	Yavuz Selim Mahallesi 1800 Sokak No:80, Bünyan	3586171	3884507	2	9
+Kafka Bar & Bistro	Olgunlar Cd. 9/A, Çankaya	3285731	3991512		9
+Simitcii CAFE Bistro	Rabindranath Tagore Cd. 64/A, Çankaya	3285703	3986784	2	9
+Ahir Pub ve Bistro	Bayındır-1 Sk. No:25 D:B, Çankaya	3285732	3992184		9
+Tebesir Coffee Bistro	1. Eğitim Sk. No:8, Yıldırım	2910183	4018631	2	9
+MISIRCIAMCA Cafe Bistro	Osman Gazi Cd. No:10/1, Yahşihan	3345811	3986964	2	9
+Alya Cafe ve Bistro	Kumsal Sk. 47/A, Gemlik	2915517	4042813	2	9
+David's Bistro Lounge	Çanakkale Caddesi 12A, Kartal	2917240	4090049		9
+İnci Bistro İnegöl	Şebboy Caddesi 75, İnegöl	2950906	4008598	2	9
+Yakamoz Cafe ve Bistro	Gazanfer Bilge Cd. No:79, Karamürsel	2961456	4069367	2	9
+Favola Bistro Cafe	Ayşeçavuş Cd 8/1, Kadıköy	2908400	4096098	2	9
+Memo's Cafe and Bistro	Akif İnan Sk. No:6b, Ümraniye	2913653	4099760	1	9
+ByBoss Bistro & Sahne	Şeyh Şamil Cd. 15-10, Kartal	2921357	4093324		9
+Ketum Cafe Bistro	Kumbaba Cd. No:89, Şile	2958054	4116523	2	9
+Alaska Cafe Bistro	Kartepe Cd	3009699	4065380	2	9
+Felicita Cafe&Bistro	Mehmet Akif Ersoy Bulvarı 17, Bolu	3158796	4073373	2	9
+Roof Lounge ve Bistro	Hamidiye Mah Barış Yolu Cad. My Country Alışveriş Merkezi No:4/1-2, Çekmeköy	2918848	4102896	1	9
+Kordon Cafe Bistro	Fatih Cd. 218/A, Keçiören	3286304	3999752	33	9
+Fi Bistro & Cafe	Emek Cd. No: 23/A, Pursaklar	3290913	4004302	2	9
+Viola Coffee Bistro	Çarşamba Pazarı Cd. No: 4 D:61, Çankırı	3362141	4059834	2	9
+1010 Cafe Bistro	Atatürk Cd. No:44, Akçakoca	3112981	4108964	2	9
+Liman Cafe Bistro	Misafir Sk, Akçakoca	3112277	4108939	2	9
+Rumeli Bistro and Bar	Devrim Blv, Ereğli	3142270	4127924		9
+Ozturk Bisiklet Motorsiklet	Saatçigil Cd. 13/A, Düzce	3115744	4083714	33	9
+Alaa Cafe Bistro	Mehmet Nazım Sk. No:3, Düzce	3115359	4084103	2	9
+ALDO Cafe&Bistro	İnönü Bulvarı 3A, Kırıkhan	3635042	3649844	2	9
+Gözde Cafe Bistro	İsmet İnönü Cd. No: 16, 19 Mayıs	3608309	4149543	3	9
+Burçak Cafe ve Bistro	Bosna Caddesi, Vali Zekai Gümüşdiş Bulvarı 9/1, Tokat	3655077	4033250	2	9
+Mazi Cafe & Bistro	Şht. Erkan Yiğit Cd, Reşadiye	3733973	4039262	2	9
+Mavi Restaurant Bıstro	Belediye Cd. 52b, Ünye	3728814	4112860	1	9
+Anıl Cafe Bistro	Kilimli	3183805	4149279	1	4
+Bahhce Cafe & Bistro	Tersane Cd. No:26/1, Bartın	3233813	4163894	2	9
+Şehzade Cafe and Bistro	Çaycuma	3207552	4142481	2	4
+Pi Cafe and Bistro	Battalgazi	3841893	3834237	2	4
+Eskici Bistro & Kahvaltı	Halilye Şanlıurfa, Haliliye	3879698	3716517	2	9
+Berlin Cafe Bistro	21.Cadde 61/A, Viranşehir	3975591	3722208	2	9
+Pukka Bistro and Lounge	Şht. Korg. Hulusi Sayın Blv. No:103, Elazığ	3917076	3867374	1	9
+Bismil Bugday Pazari	Batman Bulvarı 51, Bismil	4069044	3784277	33	9
+Murat Bisen Kahve	Cumhuriyet Meydanı 1. Cadde, Artuklu	4073425	3731298	33	9
+Rıhtım Cafe & Bistro	Ordu Caddesi 42/1, Sinop	3512245	4201412	1	9
+Dostum Kahve & Bistro	Sahil Caddesi, Gerze	3520231	4180197	2	9
+Bikka Cafe & Bistro	122. Sk. No:2,Kalkınma, 61080 Trabzon Merkez, Ortahisar	3976266	4099614	2	9
+Les Paul Bistro	Çınarlar mahallesi.Tepe sokak Les Paul Bistro, Giresun	3838972	4091683		9
+Livadi Nature Bistro	Zayne Mevkii, Fındıklı	4117920	4120355		9
+DEVE Cafe & Bistro	Ömeroğlu Cd. No:35, 36700, Kağızman	4311905	4014293	2	9
+Anadolu Motor ve Bisiklet	Menekşe 1. Sk. No:55, İpekyolu	4339643	3849493	33	9
+Hayal Cafe Bistro	Nur Baba 2. Sk. No:1, İpekyolu	4339094	3849957	2	9
+432 Cafe Bistro	İki Nisan Blv. No:42, İpekyolu	4338594	3849297	2	9
+Loca and Life Bistro	Hayattin Kesici Cd, Yüksekova	4428198	3757181	2	9
+Foresta Cafe & Bistro	Eser Sokak 4/2, Artvin	4183293	4118404	2	9
+360 Cafe & Bistro	Cumhuriyet Caddesi 25, Artvin	4181796	4117931	2	9
+Cafee Time Bistro	Halkevi Cd. No:1, Artvin	4181701	4117892	2	9
+Kavala Wine Bistro Bar	Reha Midilli Cd. No:47, Foça	2675328	3867421		9
+Anda Beach Bistro Rooms	15 Eylül Cd. 10. Sk. No:23, Ayvalık	2667691	3934296	4	9
+Kahverengi Cafe Bar Bistro	Orhaniye Cd. No:14, Edirne	2655216	4167525		9
+Sir Williams Pub & Bistro	Bade Otel Altı, 110. Sk. No:8, Kemer	3056309	3660032		9
+Zirve Patisserie Cafe Bistro	Рядом с этим местом:, Karakoyunlular Cd. No:10, Serik	3105918	3686084	33	9
+Luna Bistro Cafe Restaurant	LOKANTACILAR SOKAK, OSMAN AĞA PASAJI, Alanya	3176847	3662271	1	9
+Orion Lounge Cafe&Bistro	Barbaros Caddesi 185A, Alanya	3210804	3647776		9
+Serdal Ticaret Motosiklet&Bisiklet	Cengiz Topel Cd. No:128, Akdeniz	3461435	3679797	33	9
+Emir Bistro & Butik Hotel	Leylak Sk. no:4, Manavgat	3138814	3676505	4	9
+La Spezia Bistro Bar Restaurant	Şok Market çapraz karşısı, Fatih Sultan Mehmet Blv. No:23 Z 1, Manavgat	3140726	3678049	1	9
+Şahin Simit Cafe Bistro	Metropolis Blv. No:109, Torbalı	2735177	3817825	33	9
+Orjan Havuz Cafe Bistro	Orjan 26. Cd, Burhaniye	2694755	3954383	2	9
+Cafe Mood Coffee & Bistro	Cumhuriyet Caddesi Bergama Kültür Merkezi (BerKM) 117 F	2717544	3911441	2	9
+KAÇIK 46 Bistro & pub	Abdi İpekçi Caddesi 46, Nilüfer	2891711	4022901		9
+The Boulevard Bridge Coffee & Bistro	Atatürk Bulvarı 88/1, Süleymanpaşa	2751133	4097466	2	9
+Vanesa cafe Bar bistro	Çiğdem Cd. No:56 D:c, Avcılar	2871886	4098263	2	9
+Big Garden Cafe & Bistro	Bağcılar Cd. No:45/1, Güngören	2886685	4101068	2	9
+Tunç Steak Restaurant Bistro	Çerkezköy Organize Sanayii Bölgesi, Atatürk Cd. No:6, Kapaklı	2797674	4131542	1	9
+Bistro Chef Restaurant İstanbul	Mehmet Murat Sk, Fatih	2897775	4101292	1	9
+Archer Bistro Bar Karakoy	Pasa Mah, Kemankeş Cd. No:57-59, Beyoğlu	2898029	4102483	1	9
+Bistro 34 Cafe & Restaurant	Ahmet Adnan Saygun Caddesi 7, Beşiktaş	2902745	4107523	2	9
+D'OR Cafe Bistro & Lounge	no:, Ak Fatma Sevük Sk. No:13, Isparta	3055528	3776624	2	9
+All Freed Cafe & Bistro	Kızılcıklı Mahmut Pehlivan Cad. No: 9/C, Tepebaşı	3051369	3977790	1	9
+H&H Yüzügüllü Cafe and Bistro	Yılmaz Büyükerşen Blv No:71, Tepebaşı	3050701	3978827	2	9
+Mavi Bahçe Cafe ve Bistro	Akşehir	3141527	3835965	3	4
+Akşehir Çamlı Köyü - Bisse	Konya Akşehir Çamlı Köyü	3152389	3826023		9
+Natura Corner Cafe Bistro	Yasemin Sk, Selçuklu	3250671	3797169	2	9
+Kahva Nargile Kafe&Bistro	Mesaj Caddesi 41, Selçuklu	3252131	3801299	2	9
+Gumus Pasta Cafe Bistro	Kızılırmak Mah. Ufuk Üniversitesi Cad., A Blok No: 11 Çukurambar, Çankaya	3281018	3990842	1	9
+Big's Bistro Pub Adana	Turgut Özal Bulvarı, Çukurova	3531453	3703659		9
+Mint Garden Cafe Bistro	2176. Sk. 14/1, Çankaya	3279234	3991012	2	4
+Ayhan Pasta Cafe Bistro	Gazi Silahtar Caddesi 27/A, Silahtar Cd. 68/A, Yenimahalle	3281682	3994271	33	9
+Anıttepe Simit Cafe & Bistro	Spor Park Cd. No:6, Çankaya	3283928	3992107	2	9
+Hacettepe Simit Cafe&Bistro	Hamamönü Meydanı, Fırın Sk. No:2, Altındağ	3286560	3993315	2	9
+Chef's Corner Bistro Cafe	Tatlıkuyu Mah. Güney Yanyol Cad. No: 310, İç Kapı Gebze Center No: 205	2944278	4079486	2	9
+Q HAN CAFE bistro	Yavuz Selim Mahallesi 622.sokak 2/1 Eryaman 3.Etap, Etimesgut	3261515	4000064	2	9
+Bella Vista Cafe Bistro	Hoca Ahmet Yesevi Cd. No:36/B, Pursaklar	3289549	4004527	2	9
+Narcil Nargile Cafe and Bistro	Karakeçili 1. Sk. No:19, Çorum	3495615	4055198	2	9
+Seka Palmiye Cafe & Bistro	seka park, Oramiral Salim Dervişoğlu Cd. D:1. etap No:46, İzmit	2991105	4076067	1	9
+Route 41 Cafe & Bistro	Cemil Karakadılar Cd. Pk:41040, İzmit	2992958	4076310	2	9
+Meet Point Cafe&Bistro	Konak Sk. No:41, Düzce	3115741	4084426	2	9
+Tutaste Karadeniz Cafe Bistro	Fevzi Çakmak Sk, Alaca	3484112	4016945	2	9
+Serkan Bisiklet - Bike Atelier	Devrek Yolu Cd. No:7A, Ereğli	3143685	4126953	33	9
+Şirinler Cafe Bistro Patisserie	Bülent Ecevit Cd. No:13/B, Zonguldak	3179111	4145145	33	9
+Vip Balkon Cafe Bistro	Doğan Güreş Paşa Blv. No:2, Kilis	3709886	3672890	2	9
+La Gold Cafe Bistro Restaurant	Akdağmadeni Devlet Hastanesi, 171. Sokak 44	3586894	3966357	1	9
+BFK SPOR Bisiklet Mağazası	BFK SPOR, Kadirli	3607766	3737735	33	9
+Alaçam Garden Bistro and Cafe	Bülbül Sk. no: 5, Alaçam	3560541	4161212	2	9
+ŞAHİN Pasta Cafe & Bistro	Adnan Menderes Bulvar 2/1, Boyabat	3477211	4146568	33	9
+Madame Mutlu Cafe & Bistro	Düzköy	3942569	4087374	2	4
+Kolçak Ekmek,pasta,bistro,pide	29 Mayıs Caddesi, Ayvalık	2671232	3933094	33	9
+Bistro 2000 Restaurant Side Kumköy	Bistro 2000 steak house Ilıca Mahallesi Sahil Caddesi, Kumköy Cd. 35, Manavgat	3136329	3680099	1	9
+Mare Bistro Douwe Egberts Coffee	Orhan Gazi Caddesi 27, Kuşadası	2726983	3781173	1	9
+Bisanthe Panorama Sütlüce Dağ Evleri	Belediye Caddesi No:502 D:353 ADA, 4 PARSEL, Süleymanpaşa	2744119	4084237	4	9
+Oba My Club Bistto Bar	Şelale 1. Sokak, Büyükçekmece	2854265	4099039	1	9
+Ti Amo Bistro Restaurant and Cafe	Marmara Region, Saffeti Paşa Sokağı No :10, Fatih	2897719	4101336	1	9
+Teras Balkon Cafe Bistro Lounge	Cumhuriyet Menteşe Caddesi No:12 Kat: 3, Menteşe Cd. No:12 D:3, Polatlı	3214133	3958324	2	9
+Fal Adana Gupse Cafe Bistro	62003. Sk. No:8, Seyhan	3532965	3699398	2	4
+Ehlikeyf Plus Cafe Bistro Hookah	Muhsin Yazıcıoğlu Cd. 13/A, Çankaya	3280946	3990446	2	9
+Simit Center Cafe Bistro Gimart	173. Sk, Yenimahalle	3276808	3994637	2	4
+Hasbahçe Restaurant/Bistro/Cafe Kırıkkale	609. Sokak 2, Kırıkkale	3350632	3984265	2	9
+Cumhuriyet Cafe Bistro Unlu Mamülleri	Süleyman Ayten Cd. No:2, Mamak	3290286	3992387	2	9
+Zevahir 360 Bistro Cafe Restaurant	Derbent mahallesi Gazi M. Kemal Atatürk caddesi, dağ yolu üzeri, Kartepe	3011932	4068452	1	9
+Bekiroğlu Konağı Çorum Cafe Bistro	Karakeçili Mah, Çorum	3495469	4055191	2	9
+Lemariz Et Restaurant Cafe Bistro	Karaelmas Sk. No:8 D:A, Kozlu	3174039	4143699	1	9
+Bismil Devlet Hastanesi Acil Servis	Esnaf Cd. No:19, Bismil	4066482	3784951	6	9
+Şehir Kulübü Cafe Rest Bistro	Karadağ Caddesi 21, Kars	4309483	4060717	2	9
+Nova Port Butik Otel Bistro Cafe	Kumbağ Köyü İç Yolu, Süleymanpaşa	2746118	4089316	4	9
+Su Sesi Bistro & Cafe / Göksu Park	Göksu Park İçi No: 10, Etimesgut	3264938	3998963	2	9
+bisutkuzukokorec	Mehmet Hilmi Caddesi 95D, Bodrum	2726782	3701013	3	9
+Bisan	Ankara Asfaltı Cd. No:83, Kemalpaşa	2738250	3846134		9
+Bisusbicicek	Maltepe	2914776	4094197		4
+Turunc Bistro	Marmaris	2824803	3677294	1	4
+Bistro med	Kayabal Cd. No:55, Marmaris	2823360	3679935		9
+Kuzi's Bistro	Kumluk Yolu 32 B, Datça	2768646	3672387	1	9
+Bistro Blue	Maraş Cd. No:6, Ortaca	2864230	3683384		9
+Pacco Bistro	Akdeniz Bulvarı 70, Konyaaltı	3065628	3687375	3	9
+Bisiklet Hastanesi	Tuzla mahallesi muzaffer dontlu caddesi, 535. Sk. No:19, Fethiye	2912172	3662985	33	9
+Uysal Bisiklet	Sanayi Mahallesi 2041 Sokak No :6, Manavgat	3146735	3678087	33	9
+Soul Bistro	Erdemoğlu Blv. no:175/B, Erdemli	3431895	3660545	2	9
+Bistro brooklyn	Fatih Caddesi 20, Alanya	3203647	3653693		9
+Siesta Bistro	Evrenseki mahallesi evren 37 sokak no:11 bulvarı 37, Manavgat	3134397	3681236		9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_57_82 3_73_75 3_61_73 3_58_81 3_55_77 3_53_77 3_53_76 3_52_80 3_51_80 3_53_79 3_83_82 3_72_73 3_75_81 3_71_74 3_56_76 3_65_79 3_60_81 3_62_78 3_70_74 3_53_78 3_52_79 3_56_79 3_52_81 3_53_81 3_52_82 3_81_74 3_58_82 3_66_74 3_53_83 3_53_82 3_60_72 3_61_79 3_80_80 3_82_82 3_58_80 3_74_74 3_76_81 3_55_78 3_86_79 3_54_76 3_68_78 3_67_81 3_70_84 3_59_77 3_69_77 3_75_74 3_73_72 3_64_81 3_56_82 3_56_74 3_83_76 3_84_75 3_57_81 3_69_73 3_64_75 3_75_82 3_84_74 3_65_75 3_58_76 3_56_73 3_54_73 3_55_73 3_57_73 3_71_82 3_57_74 3_59_72 3_56_80 3_63_74 3_74_81 3_58_75 3_59_73 3_76_73 3_81_81 3_72_72 3_64_83 3_69_82 3_55_74 3_68_79 3_75_73 3_87_75 3_70_79 3_55_79 3_56_75 3_54_75 3_54_80 3_54_82 3_54_83 3_82_79 3_61_75 3_65_82 3_54_77 3_58_73 3_70_73 3_71_77 3_62_73 3_79_82 3_60_75 3_54_74 3_58_72 3_78_79 3_60_73 3_61_72 3_64_72 3_55_76 3_60_79 3_64_79 3_74_79 3_63_73 3_66_72 3_64_73 3_69_83 3_74_73 3_63_76 3_88_79 3_66_73 3_65_73 3_63_82 3_65_72 3_67_72 3_58_74 3_83_74 3_68_73 3_68_72 3_65_80 3_54_79 3_59_81 3_72_80 3_60_80 3_85_79 3_61_80 3_67_79 3_78_75 3_80_75 3_71_73 3_61_77 3_63_80 3_71_72 3_57_80 3_57_76 3_73_82 3_56_77 3_54_78 3_67_77 3_81_82 3_60_76 3_57_75 3_64_82 3_72_82 3_54_81 3_55_75 3_59_78 3_63_78 3_75_77 3_69_80 3_73_81 3_73_80 3_74_82 3_82_76 3_72_74 3_60_78 3_58_77 3_55_82 3_71_81 3_55_80 3_67_76 3_75_79 3_83_80 3_69_75 3_79_74 3_64_78 3_71_79 3_77_77 3_78_80 3_70_83 3_61_81 3_68_75 3_69_81 3_57_77 3_78_76 3_56_78 3_57_78 3_58_78 3_60_74 3_68_82 3_78_77 3_77_74 3_61_82 3_80_74 3_70_81 3_57_79 3_83_75 3_76_75 3_55_81 3_82_74 3_55_83 3_54_84 3_63_81 3_62_81 3_73_79 3_85_80 3_82_75 3_59_74 3_61_74 3_62_75 3_63_75 3_62_74 3_59_75 3_64_74 3_65_74 3_59_76 3_76_76 3_60_77 3_59_79 3_58_79 3_62_76 3_62_77 3_59_80 3_61_78 3_62_79 3_63_77 3_74_76 3_64_76 3_62_82 3_64_77 3_65_76 3_68_74 3_67_75 3_65_77 3_66_76 3_68_76 3_69_76 3_70_76 3_70_77 3_71_76 3_79_81 3_68_77 3_67_78 3_66_78 3_69_79 3_70_78 3_69_78 3_66_79 3_82_78 3_66_82 3_59_82 3_62_80 3_64_80 3_78_73 3_66_80 3_68_80 3_68_81 3_71_80 3_60_82 3_77_81 3_65_81 3_70_82 3_70_80 3_67_82 3_72_71 3_72_75 3_73_73 3_71_78 3_72_81 3_72_77 3_72_78 3_73_76 3_71_83 3_72_83 3_67_83 3_73_74 3_73_77 3_74_77 3_74_75 3_63_83 3_65_83 3_76_74 3_88_76 3_75_75 3_74_78 3_75_78 3_76_78 3_75_76 3_77_79 3_77_75 3_77_73 3_80_73 3_79_73 3_88_75 3_77_76 3_79_78 3_79_79 3_80_77 3_81_75 3_79_77 3_79_76 3_75_80 3_68_83 3_66_83 3_66_84 3_80_76 3_86_80 3_81_76 3_81_77 3_77_80 3_78_81 3_79_80 3_77_82 3_78_82 3_80_79 3_80_81 3_80_82 3_81_80 3_82_80 3_81_79 3_76_80 3_82_77 3_83_77 3_83_78 3_84_76 3_84_77 3_85_75 3_84_80 3_85_78 3_84_78 3_85_77 3_87_77 3_86_78 3_87_79 3_89_74 3_88_80 3_87_78 3_88_78 3_86_75 3_85_76 3_86_76 3_86_77 3_83_81 3_84_81 3_86_81 3_85_81 3_84_82 3_85_83 3_85_82 3_86_82 3_87_81
+Maya Okulları	Hayri Çeçen Sokak No: 4 Yeni, Çankaya	3281351	3984930	10	9
+Renk Okulları	919. Sk, Muratpaşa	3073778	3688939	10	4
+Uğur Okulları	Kartal Sk. No:18-20, Üsküdar	2907043	4103730	10	9
+Ukeb Okulları	108/26. Sk. No:32, Karabağlar	2709390	3839418	10	4
+Bilgikent Okulları	Fatih Cd. No: 100, Turgutlu	2773454	3849043	10	9
+Kaplan Okulları	Küre Sokak 2, Nilüfer	2897868	4023388	10	9
+Çakır Okulları	Lefkoşe Cd. No:64/1, Nilüfer	2899145	4020406	10	9
+Cihangir Okulları	Atatürk Cd. No:8, Küçükçekmece	2878304	4105587	10	9
+İTA Okulları	Abide-i Hürriyet Caddesi 5, Şişli	2898494	4105442	10	9
+Gop Okullari	Eski Edirne Asfaltı Caddesi 48A, Gaziosmanpaşa	2890426	4105938	10	9
+Hüma Okulları	Barış Cd. No:51, Selçuklu	3249281	3793461	10	9
+MBA Okulları	Bursa Eskişehir Yolu 1. km, Tepebaşı	3044526	3979819	10	9
+MBA Okulları	Küçükbakkalköy Mahallesi Başar Sokak, No: 7 Ataşehir/İstanbul	2910524	4098082	10	9
+MBA Okulları	Eryaman Mahallesi 2. Caddesi, 2605. Sk. No:4, Etimesgut	3261829	3997296	10	9
+Atayurt Okulları	Tepebaşı	3041393	3981009	10	4
+tam Okulları	1827. Sk. No:30, Çankaya	3274347	3983200	10	4
+Doku Okulları	1066. Cadde No:29, Çankaya	3282168	3988332	10	9
+Fide Okulları	Şehit Hikmet Alp Caddesi 7, Maltepe	2912302	4093496	10	9
+Koç Okulu	Tepeören Mah. No: 60, Tuzla	2936039	4091948	10	9
+Akil Okullari	Şerifali, Osmangazi Cd. No:49, Ümraniye	2913813	4100401	10	9
+İmza Okulları	Şemsi Ahmet Paşa Cd. No:14, Bolu	3160197	4073404	10	9
+Okur Makina	Ali Galip Kaya Cad No: 5, Akyurt	3305771	4011082		9
+Deva Okulları	18042 Sk No:19, Şehitkamil	3737913	3707055	10	4
+Mahmudiye Ilkogretim Okulu	"Mahmudiye İöo, Mahmudiye Beldesi", Fatih	2894677	4100864	10	9
+MBA Okulları Marmaris	İnönü Cd. No:34, Marmaris	2825709	3685143	10	9
+Merkez Ilkogretim Okulu	Cami Cd. No:11, Sultanbeyli	2926552	4096424	10	9
+Ataturk Ilkogretim Okulu	Runguç Paşa Caddesi 120, Karacabey	2835800	4021068	10	9
+Müjgan Çetin Okulları	305. Sk No:5, Kumluca	3028147	3636533	10	4
+Kemer Final Okulları	29. Sk, Kemer	3055274	3666999	10	4
+Barbaros Ilkogretim Okulu	1. Çınar Cd. No:5, Osmangazi	2906642	4019711	10	9
+Doğru Statü Okulları	342. Sk. No:14, Gaziemir	2713610	3833244	10	4
+İSTEK İzmir Okulları	2040. Sk. No:13, Karşıyaka	2707148	3846897	10	4
+Dr. Alp Okutucu	Dr. Alp OKUTUCU, Hüsnü Elçin Yıldırım Cd. Kaya Evleri A Blok No:4 D:4, Edremit	2701725	3959178	6	9
+Sakarya İlköğretim Okulu	Mihraplı Köprü Caddesi 1, Osmangazi	2900613	4021874	10	9
+Sehitcafer Ilkogretim Okulu	Camikebir Mahallesi, Germencik	2760194	3787189	10	9
+Dort Renk Okullari	KÖPRÜSÜ GİRİŞİ, MERKEZ SOKAK, Nazilli	2829452	3790265	10	9
+22. Yüzyıl Okulları	Barış Mahallesi, Gazi Osman Paşa Cd. No:72/1, Nilüfer	2896108	4021705	10	9
+Yedi Vadi Okulları	Gürçay Cd. No:1, Osmangazi	2897075	4024980	10	9
+Özel Irmak Okulları	Operatör Cemil Topuzlu Caddesi 100, Kadıköy	2905950	4096586	10	9
+Mektebim Okullari Tekirdag	Anadolu Sk. No:5, Süleymanpaşa	2754821	4098375	10	9
+Özel Tunçsiper Okulları	Babacan Cd. No:72, Nilüfer	2898078	4019107	10	9
+Bilim Vadisi Okulları	Avrasya Cd. No:42, Beylikdüzü	2866182	4097548	10	9
+Denizli İstek Okulları	737. Sk. No:13, Merkezefendi	2903060	3778815	10	4
+Silivri Final Okulları	Mimarsinan Mahallesi İnönü Caddesi, Bucak Sk No:1, Silivri	2821994	4108098	10	9
+Kalem Vakfı Okulları	Demet Sk. No:7, Üsküdar	2907103	4102738	11	9
+Preveze Ilkogretim Okulu	1072/2. Sk. No:1, Gaziosmanpaşa	2889274	4107861	10	4
+Gop Okulları Anaokulu	Yeşil Zümrüt Sk. No:35, Gaziosmanpaşa	2891428	4105324	10	9
+Aydın Spor Okulu	No:, Gebzeli Cd. No:9, Gaziosmanpaşa	2890224	4107149	24	9
+Kemerburgaz Bilim Okulu	Cebeci Sokak 7, Eyüpsultan	2889262	4118179	10	9
+Koray Varol Okulları	Cendere Cad. No:61, Kağıthane	2898202	4109584	10	9
+Erkan Ulu Okulları	Çayır Sk. No:15, Beşiktaş	2902126	4105813	10	9
+Terakki Vakfı Okulları	Öztürk Sokak 2, Beşiktaş	2902334	4108160	10	9
+Fatma Arıkan Okulları	Aziz Mahmut Hudai Cd. No :38, Meram	3245744	3787445	10	9
+Çağrı Dil Okulu	Atatürk Blv No:137, Çankaya	3285444	3991594	10	9
+Karnaval Sanat Okulu	Büklüm Cd No:10/8, Çankaya	3285851	3991181	10	9
+Malta Dil Okulları	Bestekar Cd, Çankaya	3285988	3990632	10	9
+Darıca Uğur Okulları	Berke Sokak 40, Darıca	2936578	4077380	10	9
+Özel Zarafet Okulları	Aktaş Sokak No: 20, İnegöl	2953166	4009862	10	9
+Bilnet Okulları Kartal	Turgut Paşa Cd. No:67, Kartal	2922337	4089535	10	9
+Opet - Okurlar Petrol	Atatürk Cd. No:18, Sancaktepe	2920175	4100793	14	9
+Sultanlar Ilkogretim Okulu	İnönü Caddesi 15, Sancaktepe	2921021	4101361	10	9
+Özel ALEV Okulları	Kadir Ova Caddesi 58, Çekmeköy	2932273	4108922	10	9
+Özel Sezin Okulu	Ulubatlı Hasan Cd. No:18, Çekmeköy	2918444	4102398	10	9
+Düş Bahçesi Okulları	Şht. Ender Güven Sk. 38 A, İzmit	2997346	4078347	10	9
+Kocaeli Güneş Okulları	Sevde Sk No:16 A D:B, İzmit	2998111	4079263	10	9
+Antakya Doğa Okulları	Defne/Hatay, Antakya	3612276	3621769	10	9
+Kavram Okulları Sivas	Sultan Şehir Blv No:17, Sivas	3701048	3973051	10	9
+Batman Final Okullari	Yediyol Köyü Okullar Sokak Blok No: 2/B, Batman	4114759	3791558		9
+Özel Bilge Okulları	Elmalı Sokak 3, Güneysu	4061583	4097729	10	9
+Piri Reis Ilkogretim Okulu	Altıyol Cd No:62, Gelibolu	2667461	4041091	10	9
+Piri Reis Ilkogretim Okulu	Pir Hüsamettin Sok, Beyoğlu	2897305	4103986	10	9
+İstek 1915 Çanakkale Okulları	55. Sokak 2/1, Çanakkale	2644016	4014730	10	9
+Istek Antalya Konyaalti Okullari	1257. Sokak No:4, Konyaaltı	3062201	3688558	10	9
+Emin Akin Ilkogretim Okulu	517. Sk. No:11, Finike	3014521	3630448	10	4
+Bodrum Final Akademi Okullari	Bodrum	2738607	3704842	10	4
+Otuz Ağustos İlköğretim Okulu	Barbaros Hayrettin Paşa Cad./314 Sok. No:8, Buca	2715644	3838786	10	9
+Neşe Palamudu Orman Okulu	Çamlık Cd. 2-6, Bornova	2727422	3850407		9
+Zubeyde Hanim Ilkogretim Okulu	Kıbrıs Blv. No:56, Odunpazarı	3054810	3974889	10	9
+19 Mayıs İlköğretim Okulu	Merkezefendi	2907854	3777481	10	4
+23 nisan ilk okulu	111. Cadde 31, Karesi	2785270	3965499	10	9
+Özel Bursa Kültür Okulları	322.Sokak 18/A, Nilüfer	2891998	4022405	10	9
+Cafer Yener İlköğretim Okulu	İlköğretim Sk. No:28 No:28, Mudanya	2892696	4035201	10	9
+Özel Bursa Aydın Okulları	Demirci Yolu Cd. No:50, Nilüfer	2893638	4018597	10	9
+Kamil Sariaydin Ilkogretim Okulu	Terzi Sk. No:4, Osmangazi	2906910	4020096	10	9
+Doğa Okulları Tekirdağ Kampüsü	Bilal Sk, Süleymanpaşa	2766255	4100470	10	9
+Haci Ilbey Ilkogretim Okulu	İstanbul Çevre Yolu No:11, Eyüpsultan	2891625	4103568	10	9
+Vega Okulları Bahçeşehir Kampüsü	41-47A, Ardıç Cd, Başakşehir	2869358	4106301	10	9
+Hüseyin Ersu İlk Okulu	307. Sk No:45, Sultangazi	2884712	4111444	10	4
+Final Okulları Beylikdüzü Kampüsü	Çalışlar Cd. No:14, Beylikdüzü	2862880	4099126	10	9
+Birikim Okulları Fatih Kampüsü	Şeyhülislam Sk. No:24, Fatih	2892956	4102214	10	9
+Fuat Baymur İlköğretim Okulu	Arifbey Sokak 4, Üsküdar	2903178	4102892	10	9
+MBA Okulları Çamlıca Kampüsü	Libadiye Cd. No:30, Üsküdar	2907493	4101209	10	9
+BJK Kabataş Vakfı Okulları	Şeker Maslak Sk. No: 11, Üsküdar	2906973	4100973	10	9
+Ahmet Hasim Ilkogretim Okulu	Atışalanı Cd. No:14 D:B, Bayrampaşa	2891042	4103863	10	9
+Mavidans Bale ve Dans Okulu	Deryadil Sokak 104B, Şişli	2899636	4104935	10	9
+Huseyin Aycibin Ilkogretim Okulu	Göktürk Sk. No:17, Beşiktaş	2900569	4106223	10	9
+Özel Muruvvet Evyap Okullari	Sarıyer	2904265	4117658	10	4
+Ahmet Acar Ilkogretim Okulu	Dolunay Sk. No:7, Selçuklu	3250784	3794751	10	9
+Mehmet Gedik Ilkogretim Okulu	İrem Sk. No:6, Odunpazarı	3051689	3975481	10	9
+Meserret Inel Ilkogretim Okulu	Çatal Sk. No:4, Odunpazarı	3049733	3976813	10	9
+Iki Eylul Orta Okulu	Temel Sk. No:5, Tepebaşı	3051560	3978081	10	9
+Merkez Atatürk İlköğretim Okulu	Aydın Doğan Cd. No:45, Gümüşhane	3949064	4045768	10	9
+Taylan Araslı İlköğretim Okulu	157. Sokak 24, Sincan	3257617	3996278	10	9
+Cemil Nardalı Ilkogretim Okulu	Şıh Cemil Caddesi 207, Seyhan	3530206	3695951	10	9
+Mahir Baser Ilkogretim Okulu	Etimesgut Blv	3263264	3994553	10	9
+Ankara Özel Yüce Okulları	İsmet Eker Sokak 5, Çankaya	3282585	3984922	10	9
+Ziraat Muhendisleri Ilkogretim Okulu	"Mahalle Lokantası, 486. Sokak 11", Çankaya	3287047	3987030	10	9
+Nazife Hatun İlköğretim Okulu	Selçuk Cd. No:71, Altındağ	3291303	3996129	10	9
+Esref Bey Ilkogretim Okulu	Atatürk Cd. No:30, Gebze	2943117	4079603	10	9
+Şener Birsöz İlköğretim Okulu	Atatürk Cad, Kireçhaneler Sk. No.6, Kadıköy	2908590	4098283	10	9
+30 Ağustos İlköğretim Okulu	Dilara Sk. No:13, Kadıköy	2909136	4097460	10	9
+Nazmi Duhani Ilkogretim Okulu	Süreyya Paşa Cd. No:2, Maltepe	2912403	4093188	10	9
+Fatin Hoca Ilkogretim Okulu	Sultaniye Cd. No:75, Beykoz	2910158	4112478	10	9
+M.E.B. Ada Müzik Okulu	Dadaş Plaza, Girne Cd. No:129 D:5 Kat 4, Maltepe	2913280	4094365	10	9
+Bilfen Yenişehir İlköğretim Okulu	Aziz Blv Şerif Ali Çiftliği, No:13, Ümraniye	2913809	4100709	10	9
+Turker Inanoglu Ilkogretim Okulu	Fatih Cd. No:123, Beykoz	2914588	4106522	10	9
+Ataturk Muzesi ve Okuma Evi	Etimesgut	3265239	3997588	21	4
+İrfan Okulları Madenler Kampüsü	Meclis, Teraziler Cd. No:36, Ümraniye	2919163	4101061	10	9
+Galatasaray Kocaeli Futbol Okulu	RAMADA Plaza Izmıt, Şehit Ergün Köncü Sokak 10	2996975	4076963	10	9
+Salih Bahçeli İlköğretim Okulu	15520 Nolu Sokak 7, Osmaniye	3623766	3707755	10	9
+Final Okulları Duruşehir Kampüsü	Polatlı Bulvarı No:3, İlkadım	3633468	4126779	10	9
+MBA Okulları Gaziantep Kampüsü	81057 Sk No.9/1, Şehitkamil	3732614	3704673	10	4
+Haki Yener İlköğretim Okulu	Şht.Alaaddin Ekmekçi Sokak No38, Altınordu	3788630	4097454	10	9
+Dogus Cay Ilkogretim Okulu	Atatürk Caddesi 234, Rize	4051021	4103194	10	9
+New House Dil Okulları	Tevfik İleri Caddesi No:22/301 Yeniköy Mahallesi, Rize	4052050	4102570	10	9
+Ali Rıza Efendi Ilkogretim Okulu	204/2. Sokak 2/1, Buca	2717758	3837716	10	9
+Özel Karşıyaka Piri Reis Okulları	6311. Sk. No: 8, Karşıyaka	2708732	3848183	10	4
+Uğur Okulları Karşıyaka Örnekköy Kampüsü	Örnekköy Köprüsü No:231, Karşıyaka	2711171	3849509	10	9
+Kestelli Serife Eczacıbası Ilkogretim Okulu	431. Sokak, Konak	2713148	3841335	10	9
+Gazi Mustafa Kemal Ilkogretim Okulu	Hal Caddesi 71, Gerze	3519754	4180355	10	9
+Özel Dadyan Ermeni İlköğretim Okulu	Mabet Sok. No:18, Bakırköy	2887423	4097691	10	9
+Pilot Cengiz Topel Ilkogretim Okulu	Asmalı Sakız Sk. No:2, Bakırköy	2887692	4097586	10	9
+Ozel Emine Ornek Ilkogretim Okulu	12. Sk. no:2/2, Mudanya	2890847	4028847	10	4
+İstek Private Semiha Şakir Okulları	Bağdat Cad. No:238/1, Kadıköy	2905725	4097251	10	9
+Seda Alpay Bale ve Dans Okulu	Rıdvanpaşa Sok. No:39, Kadıköy	2907257	4097789	10	9
+Denizli Çamlık Özel Eğitim Okulu	Bahçeli Evler Caddesi 10, Merkezefendi	2903215	3777550	10	9
+İSTEK Özel Bilge Kağan Okulları	​Şenlikköy Mah. Florya Cad. No:2 Florya, Bakırköy	2878993	4097370	10	9
+İngiliz Akademi Dil Okulları Beylikdüzü	67. Sk. No:9, Beylikdüzü	2866317	4100624	10	4
+Özel Damla Bale ve Müzik Okulu	Şehit Yılmaz Özdemir Caddesi 5, Küçükçekmece	2878572	4104175	10	9
+Öğretmen Yusuf Kardeş İlköğretim Okulu	Evliya Çelebi Cd. No:3, Küçükçekmece	2879405	4103258	10	9
+İSTEK Özel Kaşgarlı Mahmut Okulları	Eski Edirne Asf. No:512, Sultangazi	2886471	4109084	10	9
+Özel Mavi Umut Kazlıçeşme Okulları	10. Yıl Cd. No: 41, Zeytinburnu	2891957	4100060	10	9
+Riyaziyeci Salih Zeki Ilkogretim Okulu	Dinibütün Sok, Fatih	2895411	4102588	10	9
+Sakire Sadi Obdan İlköğretim Okulu	Bayrampaşa	2888782	4106997	10	4
+İstek Özel Atanur Oğuz Okullari	Gazi Umur Paşa Sk. No:26, Beşiktaş	2901220	4105952	10	9
+Gülüm Pekcan Bale ve Dans Okulu	Kavaklıderem Derneği, Güniz Sokak 12, Çankaya	3286193	3990242	10	9
+Sehit Murat Eroglu Ilkogretim Okulu	935. Sk. No:2, Mamak	3293349	3990591	10	4
+Ihsan Dikmen 3. Ilk Okulu	1. Varlık Sk. No:22, Yıldırım	2909156	4017146	10	9
+Dr. Reşit Galip İlköğretim Okulu	Hafta Sk. No:8, Çankaya	3287083	3989649	10	9
+Kanuni Sultan Süleyman İlköğretim Okulu	Kaynak Sk. No:7, Ataşehir	2910875	4097506	10	9
+Ahmet Mithat Efendi Ilkogretim Okulu	Beykoz	2908484	4113739	10	4
+Resadiye Zihni Derin İlköğretim Okulu	Zihniderin Sk. No: 6, Rize	4050996	4103026	10	9
+Berlin Institut Yabancı Dil Okulları Manavgat	Antalya Cd. No: 83, Manavgat	3143570	3678707	10	9
+29 Mayıs Okulları Bornova Fen Lisesi	116/7. Sk, Bornova	2723086	3846941	10	4
+ODTÜ Geliştirme Vakfı Özel Denizli Okulları	4001. Sk. No:36, Merkezefendi	2901978	3777397	10	4
+Istanbul Bagcilar Yavuz Selim Ilkogretim Okulu	1001 Sk, Bağcılar	2885103	4103733	10	4
+Nefus Nakipoğlu Özel Eğitim Uygulama Okulu	İncirli Yolu Sk. No:18, Bakırköy	2887862	4099389	10	9
+50. Yil Ahmet Merter Ilkogretim Okulu	Gündoğdu Sokak 44, Güngören	2888819	4100595	10	9
+Kagithane Nazmi Arikan Fen Bilimleri Okullari	Merkez Mahallesi Cendere Caddesi, Erseven Sk No:5, Kağıthane	2897729	4108484	10	9
+Sair Behcet Kemal Caglar Ilkogretim Okulu	Yeşilay Sokak 3, Beşiktaş	2902670	4107940	10	9
+Şair Mehmet Emin Yurdakul İlköğretim Okulu	Şehit Yalçın Aydın Sokak 4, Beşiktaş	2901368	4109148	10	9
+Vali Munir Raif Guney Ilkogretim Okulu	Odunpazarı	3051590	3975216	10	4
+Akhisar Halk Eğitim Merkezi ve Akşam Sanat Okulu	91. Sokak 13, Akhisar	2784292	3892162		9
+ISMEK Bağlarbaşı Türk İslam Sanatları Ihtisas Okulu	Gazi Cd. No:12, Üsküdar	2903318	4102391	10	9
+Odunpazarı Halk Eğitimi Merkezi ve Akşam Sanat Okulu	Remzikorkut Sk. No:1, Odunpazarı	3051218	3976583	10	9
+Izmit Halk Egitimi Merkezi Ve Aksam Sanat Okulu	Şahabettin Bilgisu Caddesi 111, İzmit	2992577	4076207		9
+ÖZel EtİLer Elev EĞİTİM Vakfi Ted Ad Okullari	Yeşim Sk. NO: 4 D:6, Beşiktaş	2902605	4107893	10	9
+Kocaeli Üniversitesi Hereke Asım Kocabıyık Meslek Yüksek Okulu	Hereke Asım Kocabıyık MYO, Cumhuriyet cad No:47, Körfez	2961993	4078443	10	9
+MEB Ozel Zeybek Sanat Bale Dans ve Muzik Okulu - Ucyol Subesi	324. Sk. No:27/B, Konak	2711562	3840548		4
+Talas Şehit Resul Erdal Aydemir Halk Eğitim Merkezi ve Akşam Sanat Okulu	Say 2. Sk. No:12, Talas	3556034	3869210	10	9
+Okudans	Port Residance, Kıbrıs Şehitleri Cd. No:179 Kat: 1, Konak	2714386	3844069		9
+Zeytin Okulu	İnecik Köyü İç Yolu No:1, İzmir	2656543	3855042	10	9
+Ruh öküzüm	Şarampol Cd No:121, Muratpaşa	3070174	3689342	2	9
+Doğa Okulları	Çağlayangil Caddesi 42, Muratpaşa	3078852	3686166	10	9
+AYK Okulları	1245. Sk. 2/4, Serik	3108692	3690989	10	4
+Okurcalar Demirmarket	Mehmet Akif Ersoy Caddesi 84, Alanya	3170059	3664951	18	9
+Bilimkent Okulları	Koru Cd. No:3 A, Mezitli	3451084	3675629	10	9
+Ugur Okullari	Anadolu Cd. No:681, 35570, Karşıyaka	2708980	3848115	10	9
+Ugur Okullari	Kavak Sk. no:13, Bahçelievler	2881448	4101455	10	9
+Kida Okullari	Mithatpaşa Cd. 16. Sk No:4, Güzelbahçe	2692020	3838308	10	9
+TAKEV Okulları	Burak Sokak 2, Narlıdere	2701658	3839515	10	9
+Bilset Okulları	597/5. Sk. No:5, Bayraklı	2718824	3846972	10	4
+Okul Kırtasiye	Saraylar Mahallesi 2.Ticari Yol, 466. Sk. No:5/b, Merkezefendi	2908555	3778452	33	9
+Akademinik Okulları	Zeybek Sokak 2, Altıeylül	2788806	3962962	10	9
+YEK Okulları	Savcı Doğan Öz Cd. No:2, Nilüfer	2892540	4021423	10	9
+Akademik Okulları	Akpelin Sk. No:6/1, Nilüfer	2895575	4021417	10	9
+Tema Okulları	Orhangazi Cd. No: 43/A, Büyükçekmece	2862304	4101193	10	9
+Cnd Okulları	Florya Cd. No:80, Bakırköy	2879641	4098521	10	9
+Ünsal okulları	Fatih Cd. no:333/A Çardaktepe, Arnavutköy	2872743	4120288	10	9
+Dolmabahçe Okulları	Avrupa Cd. No:62, Beylikdüzü	2861833	4100019	10	9
+Bahçeşehir Okulları	Kayışdağı Mahallesi Muhtarlığı, Uslu Caddesi 73/1, Ataşehir	2913318	4099357	11	9
+İsabet Okulları	Dereağzı Mah. Kuruçeşme Cad. Mağrur Sok, No: 1, Beylikdüzü	2862143	4098243	10	9
+Cemre Okulları	Sarıgazi Caddesi 53, Üsküdar	2907241	4102029	10	9
+Akrida Okulları	Şenay Sk. No:4/1, Üsküdar	2907494	4104724	10	9
+Asil Okulları	A. Nafiz Gürman Mah., General Ali Rıza Gürcan Cad, Bakırköy	2889088	4100430	10	9
+Bale Okulu	Vali Konağı Cad Akçaabat Apartman, Şişli	2898709	4105953		9
+Zinde Okulları	Düğmeciler Cd. No:10, Eyüpsultan	2892787	4104788	10	9
+Armada Okulları	Ekin Sok No:2/A, Beşiktaş	2900393	4106124	10	9
+Tedem Okulları	Tutkun Sokak 16, Selçuklu	3246088	3791917	10	9
+Tedem Okulları	Tutkun Sokak 16, Selçuklu	3246235	3790970	10	9
+MBA Okulları	Galip Erdem Caddesi 48, Çankaya	3285457	3984777	10	9
+Okuşlar Ümitköy	2661/1. Sokak 4, Çankaya	3269477	3988717		9
+Eral Okulları	81107. Sk. No:1, Çukurova	3530808	3704636	10	4
+LSV Okulları	23 Nisan Cd. No:20, Gölbaşı	3271870	3983278	10	9
+Öküz Ankara	14. Sokak, Çankaya	3280426	3990969		9
+ABC Okulları	93. Cadde No: 6 D:1A, Etimesgut	3264117	3998671	10	9
+Oran Okulları	Adnan Kahveci Cd. No:158, 34876, Kartal	2922716	4089721	10	9
+EDC Okulları	19 Mayıs Mah. Sinan Ercan Cad, Saray Sok No:20, Kadıköy	2908729	4097166	10	9
+Fide Okulları	Akkayalar Sk. No: 1, Maltepe	2916750	4095072	10	9
+Yenidoğu Okulları	Elmalı Sk No:1/A, Sancaktepe	2924407	4097465	10	9
+Erdem Okulları	Merkez Mahallesi,Çavuşbaşı Caddesi,Beyzade Çıkmazı Sokak /ERDEM KOLEJİ, Çekmeköy	2917422	4105246	10	9
+Kardelen Okulları	Yakuphan Cd. No:84, Sultanbeyli	2925523	4098772	10	9
+Altınküre Okulları	Muhsin Yazıcıoğlu Bulvarı 22a, Serdivan	3036728	4076134	10	9
+Dinamik Okulları	6. Cadde, Afyonkarahisar	3650845	4032059	10	9
+Öküz Samsun	Körfez Mahallesi Adnan Menderes 3, Kısım Bulvarı No:101/A, Atakum	3623030	4136628		9
+Amaç Okulları	Haliliye	3881298	3716237	10	4
+Güneysu Okulları	SAHİL CAD NO:5/101, Güneysu	4061335	4098544	10	9
+Orsa Sörf Okulu	Akçakaya Mevkii Alaçatı Liman Karşısı Alaçatı Çeşme	2639276	3825874		9
+Özbek İlköğretim Okulu	6002. Sk. No:9, Urla	2670672	3836495	10	4
+Gazi Ilkogretim Okulu	Stadyum Caddesi 9, Çanakkale	2640968	4015036	10	9
+Gazi Ilkogretim Okulu	"Halkevi Cad, Vali Konağı Yanı", Artvin	4181785	4117672	10	9
+Mecidiye İlköğretim Okulu	Emel Caddesi 15, Keçiören	3287712	3997952	10	9
+Anafartalar İlköğretim Okulu	Namık Kemal Cd, Keşan	2662910	4084513	10	9
+Sinasi Ilk Okulu	Fahri Korutürk Cd. No:85, Uzunköprü	2668641	4126372	10	9
+Cumhuriyet Ilkogretim Okulu	Ketenliler Sok. No:11, Kumluca	3028177	3636825	10	9
+Cumhuriyet İlköğretim Okulu	İleri Sk. No:1, Tepebaşı	3052155	3977687	10	9
+Cumhuriyet İlköğretim Okulu	Kadife Sokak 1, Bayburt	4022322	4025832	10	9
+Kurtulus Ilkogretim Okulu	Hacı Yusuf Mescit Mahallesi Muhtarlığı, Hilal Caddesi 39/B, Karatay	3253152	3788653	10	9
+Kurtulus Ilkogretim Okulu	Cemal Gürsel Caddesi 32, Çankaya	3286843	3992796	10	9
+75 ilköğretim okulu	ibrahimce mahallesi, Edirne	2659400	4166401	10	9
+Merkez Ilkogretim Okulu	İlkokul Sk, Kaş	2964279	3620039	10	9
+Atatürk İlköğretim Okulu	984. Sokak 33, Pamukkale	2908925	3776650	10	9
+Atatürk İlköğretim Okulu	Cumhuriyet Caddesi 33, Yalova	2927122	4065620	10	9
+Atatürk İlköğretim Okulu	Mehmet Akif Sk. No:8, Suruç	3842106	3697437	10	9
+Atatürk ilköğretim okulu	ikizdere	4055631	4078363	10	4
+Güneşli İlköğretim Okulu	"Güneşli İöo, Güneşli Kasabasi Yeni Mah Cumhuriyet Cad, No: 62"	2938832	3657581	10	9
+Cumhuriyet Orta Okulu	Adatepe Caddesi 6, Maltepe	2915072	4093140	10	9
+Galatasaray Futbol Okulu	Naci Canan Tuncer Sk. No:4, Sarıyer	2900038	4111609	10	9
+Şefik Cüce Okulları	Gebizli mah. Termesos cad, 1125/1. Sk. No:21, Muratpaşa	3073491	3690133	10	9
+Serpil Orman Okulları	3574 Sk, Yenişehir	3450583	3683443	10	4
+Barbaros Ilkogretim Okulu	Turgut Özal Cd. No:11, Başiskele	2992810	4070880	10	9
+Kocatürk Okulları Gaziemir	no:231, Gaziemir	2713817	3832058	10	4
+Kilicarslan Ilkogretim Okulu	Muammer Aksoy Cd. No:4, İzmit	2987191	4076525	10	9
+Agahefendi Ilkogretim Okulu	215. Sokak 19, Karabağlar	2710200	3839974	10	9
+Özel Çakabey Okulları	154. Sk. No:1/A, Çiğli	2695806	3849287	10	4
+Okumuşlar Pide Salonu	Kızılay Cd. 14 F, Selçuk	2737140	3794951	1	9
+LCF Dil Okulları	2032. Sk. 12/A, Karşıyaka	2708800	3846388	10	4
+AmericanLife Dil Okulları	Kemalpaşa caddesi, Kemal Paşa Cd. No:7 Kat:2 No:7 Kat:2, Karşıyaka	2711937	3845542	10	9
+Renkli Orman Okulları	Kiraz Sokak 20/1, Bornova	2711304	3847853	10	9
+Teol Dil Okulları	Kızılay Gama İş Merkezi, Atatürk Bulvarı 97, Çankaya	3285427	3991983	10	9
+İzmir Birikim Okulları	6172. Sokak 12A, Bornova	2722576	3843705	10	9
+Bahçelievler Orta Okulu	Mustafa Urcan İlköğretim Okulu, 494. Sokak 12, Karabağlar	2711974	3840184	10	9
+İsabet Okulları Bayraklı	259. Sk. No:28, Bayraklı	2719959	3845852	10	4
+Şehitler İlköğretim Okulu	Uğurlu Sokak 2, Güngören	2886569	4102402	10	9
+Sehitcafer Ilkogretim Okulu	Camikebir Mahallesi, Germencik	2759684	3787146	10	9
+Aydın Lider Okulları	Demiryolu Üstü Sok No:140 Efeler	2775173	3785134	10	9
+Güllük İlk Okulu	Milas	2760405	3723997	10	4
+Bandırma Final Okulları	Yeni mah Gönen Yolu Caddesi, 21001. Sk. no8, Bandırma	2793920	4034055	10	9
+İsabet Okulları Balıkesir	297. Sokak 53, Karesi	2789891	3967719	10	9
+Çalı İlköğretim Okulu	Sarıyerler Caddesi 8, Nilüfer	2892118	4017345	10	9
+Özel Osmangazi Okulları	Savcı Doğan Öz Caddesi 4/1, Nilüfer	2892592	4021492	10	9
+Kaplan Okullari Ucevler	Üçevler Cd. no:3, Nilüfer	2895491	4020067	10	9
+karamehmet ilköğretim Okulu	gaziosmanpaşa caddesi, Nilüfer	2895703	4021840	10	9
+Bilnet Okulları Osmangazi	İstanbul Caddesi Pırıltı Sokak No:6, As Merkez AVM Karşısı, Osmangazi	2906667	4025422	10	9
+İnönü Orta Okulu	Raziye Hatun Çk, Süleymanpaşa	2750976	4097822	10	9
+Bursa Orman Okulu	Karşıyaka Sokak 46, Nilüfer	2897100	4017911	10	9
+Tan Karacabey Okulları	378 Sokak No:6, Karacabey	2835359	4021930	10	9
+Avcılar Final Okulları	Şehiter Barbaros Yalçın Sokağı No:3, Avcılar	2869805	4099587	10	9
+Bilgin Futbol Okulları	Namık Kemal Mahallesi, 149. Sokak, Adile Naşit Blv. No:3, Esenyurt	2868212	4101258		9
+Özel Eriş Okulları	Muratçeşme Mah. Yedikule Sok. No:3 Mimarsinan - Büyükçekmece /	2854030	4101618	10	9
+Altinsehir Ilkogretim Okulu	İstanbul Cad, Küçükçekmece	2874925	4106017	10	9
+Pinarkule Orta Okulu	Osmanlı Cd. No:22, Beylikdüzü	2862907	4100525	10	9
+İçdaş İlköğretim Okulu	Evren Sokak 2, Küçükçekmece	2882269	4104186	10	9
+Sakizkoy Ilkogretim Okulu	Merkez Okul Sok., Sakızköy Köyü, Lüleburgaz, Kırklareli	2747179	4143812	10	9
+Selimiye Okulları -Çerkezköy	250. Sokak no:1, Çerkezköy	2797443	4127335	10	9
+Cevrikalfa Ilkogretim Okulu	Cankurtaran Cd. No:3, Fatih	2898137	4100510	10	9
+Merter Final Okulları	Real İstanbul Evleri Yanı, Prof. Dr. Turan Güneş Cd. NO:272-7/E, Zeytinburnu	2889529	4100452	10	9
+Tangoist Dans Okulu	Mis Sokak Mis Han No: 7 Kat: 2, Beyoğlu	2898172	4103570	10	9
+Acıbadem Doğa Okulları	Ord. Prof. Fahrettin Kerim Gökay Caddesi 74, Üsküdar	2905677	4101595	10	9
+Bayrampasa Ilkogretim Okulu	Atlas Sk. No:16, Bayrampaşa	2889026	4106196	10	9
+Gumussuyu Ilkogretim Okulu	Bestekar Tahirağa Sokak 2, Eyüpsultan	2893688	4105932	10	9
+Dilworld Dil Okulları	81, Abdi İpekçi Cd, Bayrampaşa	2891224	4103832	10	9
+Göktürk Final Okulları	Cumhuriyet Cd. No:3, Eyüpsultan	2889060	4117721	10	9
+Tarabya Final Okullari	Nuri Paşa Cd. No:34457, Sarıyer	2904786	4112870	10	9
+Gympark Cimnastik Okulu	Tarabya bayırı Cad, Ordulular Sk. No:1, Sarıyer	2904593	4113607	24	9
+Tarabya İngiliz Okulları	No:, Sait Halim Paşa Cd. No:10, Sarıyer	2906782	4112056	10	9
+Denizli Seviye Okulları	108. Sokak, Merkezefendi	2911375	3781628	10	9
+Anadolu Gelişim Okulları	Fuar Sk. No:18, Selçuklu	3246072	3795779	10	9
+Bireylül İlköğretim Okulu	Güneş Sokak 26, Uşak	2940232	3867832	10	9
+Necatibey Ilkogretim Okulu	Limon Sk. No:38, İlkadım	3632393	4130267	10	9
+Orhangazi Orta Okulu	Basın Şehitleri Caddesi 335, Odunpazarı	3048488	3976986	10	9
+Özel Çağdaş Okulları	Görsem Sokak 1, Tepebaşı	3046898	3977174	10	9
+Eskisehir Ozel Okullar	İnhisar Sk. No:48, Odunpazarı	3051992	3976813	10	9
+Seker Ilkogretim Okulu	Samur Sokak 4, Odunpazarı	3054263	3977132	10	9
+ışın yaman okulları	Polatlı	3210609	3958284	10	4
+Beyköy İlk Okulu	Beyköy Köyü Yolu, İhsaniye	3046706	3904700	10	9
+Oguzhan Orta Okulu	Eski polis karakolu yanı, Çukurova	3525561	3705014	10	9
+ÖZel AkdenİZ Okullari	Mithatpaşa Mah. Güney Kıyıboyu Bulvarı, Seyhan	3529773	3701052	10	9
+Buhara Ilkogretim Okulu	78119. Sk, Çukurova	3529798	3703993	10	4
+ND Güvenlik Okulu	Vatan Cd. No: 20 İç Kapı No: 401, Melikgazi	3548832	3871848	10	9
+Dosteller Orta Okulu	72005. Sokak 10, Seyhan	3530271	3701563	10	9
+Katre Müzik Okulu	doğa koleji karşısı, Erenköy Mah. İğdelidere Cad. no:163b, Melikgazi	3551617	3869454	10	9
+BEST Dil Okulları	69126. Sk. Özanlar Apt Asma Kat, Seyhan	3532164	3701518	10	9
+Nesibe Aydın Okulları	Haymana Yol 5 Km., Gölbaşı	3276440	3978027	10	9
+Çukurambar Sınav Okulları	1502. Sokak, Çankaya	3280437	3988916	11	9
+Ankara Boks Okulu	19 Mayıs Stadyumu, Altındağ	3284436	3993909	24	9
+Özel Akçağlayan Okulu	Akçağlayan Mah. 503. Sok, Toki İş Merkezi No:36, Yıldırım	2910505	4017287	11	9
+Melekler Ana Okulu	Şht.Yaşar Kuş Cd, Yalova	2925565	4064029	10	9
+Türksayar Spor Okulu	Kavakpınar mh Şehit Mustafa Kaya Sk No:2/A Pendik/İstanhul	2928065	4087801	24	9
+Tuzla Piyade Okulu	Piyade Okulu Yolu 2, Tuzla	2932855	4082737		9
+Çengelköy Final Okulları	Zübeyde Hanım Cd. No:20, Üsküdar	2907655	4105232	10	9
+Hekimbasi Ilkogretim Okulu	Okul Cd. No:12, Ümraniye	2909485	4106099	10	9
+Beykoz Final Okulları	Atlas Cd. No:9, Beykoz	2913227	4109058	10	9
+Ataşehir BİL Okulları	Kayacan Sk. no:14, Ataşehir	2909652	4098900	10	9
+Sancaktepe Safa Okulları	Atatürk Cd. No: 383/A, Sancaktepe	2924829	4100694	10	9
+Sancaktepe Sınav Okulları	Termal Sk. No:5, Sancaktepe	2921299	4100984	10	9
+İlkhayat Ana Okulu	2164. Cd, Yenimahalle	3270426	3999508	10	4
+Yuvacik Ilkogretim Okulu	no:, Eğitmen Sk. No:1, Başiskele	2996559	4068871	10	9
+Özel Mefkure Okulları	Erenler	3040145	4074716	10	4
+Bolu Final Okulları	157 Sk No:11, Bolu	3156949	4073845	10	4
+Peyamitepe İlköğretim Okulu	1916 Cad No: 5, Altındağ	3294495	3997536	10	9
+Özel Çağrı Okulları	Şehit Savaş Bıyıklı Caddesi 27, Keçiören	3285962	3997530	10	9
+Saray orta okulu	Bay Sokak No:1, Pursaklar	3293945	4007679	10	9
+Camlik Ilkogretim Okulu	Başak Sk. No:26, Çekmeköy	2919460	4101682	10	9
+Karaman İLkÖĞRetİM Okulu	Karaman Mah.1487 Ada Sağlık Ocağı Yanı, Adapazarı	3034485	4086248	10	9
+SaraybahÇE İLkÖĞRetİM Okulu	CEDİT MAH. MEKTEP SOK. NO:41, İzmit	2993669	4077315	10	9
+Hatay Doğuş Okulları	Aşağı Okçular Köy Yolu, 31160 Aşağıokçular, Defne, Türkiye	3613923	3617815	10	9
+TEK Kampüs Okulları	182. Sokak 16, Arsuz	3613345	3656915	10	9
+Defne Koleji Okulları	E5 Karayolu Caddesi 166, Antakya	3618296	3626178	10	9
+Gençlerin Koleji Okulları	Musa Cevher Dudayev Bulvarı 11-13, Bafra	3591890	4156230	10	9
+Bafra Açı Okulları	Osmanbeyli 85, Bafra	3597565	4153422	10	9
+Gaziantep Birey Okulları	19009. Cd. No:50, Şehitkamil	3734362	3707121	10	4
+Gaziantep Birey Okulları	19009. Cadde 12, Şehitkamil	3738748	3706074	10	9
+Elcibey Ilkogretim Okulu	Alsancak Cd. No : 24/1, Sivas	3698588	3975975	10	9
+Yeni İzler Okulları	Çamlıyayla Mah. 6312 Sok, D:32, Karaköprü	3880127	3723938	10	9
+Ceylan Ilkogretim Okulu	"1002 Cad, No: 59", Ceylanpınar	4005327	3684638	10	9
+Mardin Final Okulları	okullar caddesi no.1, Artuklu	4067754	3733441	10	9
+Maya Okulları Diyarbakır	Fırat Bulvarı 6A, Kayapınar	4018949	3793623	10	9
+Altınordu Gelibolu Futbol Okulu	Sarmaşıklı Sokak 5, Gelibolu	2667759	4042169		9
+Koprulu Hamdibey Ilkogretim Okulu	Kemalpaşa Mh. Mehmet Çavuş Sk. Pk:17900 Eceabat/çanakkale	2635691	4018645	10	9
+Lapseki Meslek Yuksek Okulu	Lapseki	2664126	4031498	11	4
+Özel Fethiye İlköğretim Okulu	1095. Sk. No:51, Fethiye	2910966	3667282	10	4
+Mehmet Kesikci Ilkogretim Okulu	Gençlik Mahallesi 19 Mayıs Caddesi, 1321. Sk. No:8, Muratpaşa	3071364	3687649	10	9
+Özel Antalya Açı Okulları	1497. Sk. No:25/101, Muratpaşa	3073469	3686238	10	4
+Park Antalya Futbol Okulu	Kızıltoprak mahallesi 965. Sokak, Park Spor Kompleksi No:8, Muratpaşa	3072675	3689588	10	9
+Memduh Türkoğlu İlköğretim Okulu	Kumkuyu Kasabası, Erdemli	3423434	3653848	10	9
+Kemal Suberi İlköğretim Okulu	Büyük Has Bahçe Cd. 38/A, Alanya	3201449	3654472	10	9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3458330	3680563	10	9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3454257	3680414	10	9
+Serik Akcaalan Ilkogretim Okulu	Akcaalan İlköğretim Okulu, Serik	3111215	3690128	10	9
+Mersin Galatasaray Futbol OKULU	Özgecan Spor Tesisleri, 2146. Sokak 1C, Yenişehir	3457137	3678223	24	9
+Mersin Gunes Ilkogretim Okulu	Mersin Akdeniz, Toroslar	3463847	3683301	10	9
+YÖM Okulları Güzelbahçe Yerleşkesi	890. Sk. No:12, Güzelbahçe	2687258	3836683	10	4
+Didem Isıklı Ilkogretim Okulu	Cengiz Topel Caddesi 13B, Narlıdere	2694151	3838392	10	9
+Mustafa Şık İlköğretim Okulu	İlhan Selçuk Sokak 4, Narlıdere	2699036	3839510	10	9
+Söke Meslek Yüksek Okulu	Hilmi Meydan Caddesi 1, Söke	2739569	3776091	11	9
+Menderes Gazi Ilk Okulu	761. Sk, Menderes	2714514	3826774	10	4
+Amerikan Kültür Dil Okulu	Güven mahallesi Onat Caddesi No:1 Kat:1-2 Şirinyer, Buca	2715232	3839208	10	9
+Selim Diniz İlköğretim Okulu	8208. Sk. No:2, Çiğli	2705499	3849690	10	4
+Sair Nevi Ilkogretim Okulu	Ferah Sk. No:10, Malkara	2690262	4089621	10	9
+Şaban Okur Erkek Kuaförü	Bülent Ecevit Blv No:22, Edremit	2694492	3957446	33	9
+Mimar Sinan İlköğretim Okulu	Mehmetpaşa Yokuşu Sokak 3, Fatih	2896239	4101767	10	9
+Uğur Okulları Burhaniye Kampüsü	Geris Mah. E-87 Karayolu Üzeri No:1 BURHANIYE	2696762	3950780	10	9
+İzmir Kayra Teknik Okulları	Çanakkale Asfaltı Caddesi 504, Menemen	2705495	3863088	10	9
+Amerikan Kultur Dil Okullari	Mithatpaşa Cd No:34, Kütahya	2998454	3942209	10	9
+Bilnet Okulları Bornova Kampüsü	6240/5. Sk No: 2, Bornova	2721080	3843972	10	4
+Gumuscay Ataturk Ilkogretim Okulu	Gümüşçay, Biga	2728236	4028392	10	9
+TEOL Dil Okulları Bodrum	Kıbrıs Şehitleri Caddesi 97, Bodrum	2742665	3704189	10	9
+23 Nisan Ilkogretim Okulu	HACI APTİ MAHALLESİ 23 NİSAN BULVARI, Milas	2778712	3731977	10	9
+Aydın Smaç Basketbol Okulu	Hürriyet Blv. No:17, Efeler	2782926	3784523		9
+Rasih Kirazoğlu İlköğretim Okulu	Fatih Mahalllesi No:14, Sadık Giz Cd, Tire	2771874	3809386	10	9
+Zubeyde Hanim Ilkogretim Okulu	Aşık Veysel Mah. Talatpaşa Cad, Yeşilırmak Sk. No:3, Esenyurt	2867312	4106313	10	9
+Zübeyde Hanım İlköğretim Okulu	Kurtulmuş Cd. No:11, Yalova	2926534	4064883	10	9
+Atça Atatürk İlköğretim Okulu	Atça Mahallesi Necip, Tezcan Sk. No: 17, Sultanhisar	2821546	3788511	10	9
+Nazilli bagatur Alplik Okulu	14/6. Sokak 77, Nazilli	2833754	3791704	10	9
+Fatih Mehmet Ilkogretim Okulu	715. Sokak 24, Konak	2713846	3840986	10	9
+19 Mayıs İlköğretim Okulu	Cumhuriyet Cd. No:24, Alaşehir	2851713	3835296	10	9
+Soma Sezer Güvenlik Okulu	Muzaffer Tezcan Cd. No : 10, Soma	2761403	3918094	10	9
+British Town Dil Okulu	Mehtap Sk. No:1 Kat 2 D:6, Nilüfer	2884611	4022632	10	9
+Balıkesir Cumhuriyet Ilk Okulu	Vehbi Bolak Caddesi, Altıeylül	2789405	3964133	10	9
+Balıkesir Cumhuriyet Ilk Okulu	Vehbi Bolak Caddesi, Altıeylül	2789582	3964578	10	9
+Sihirli Pabuclar Bale Okulu	Kırmızı Şebboy Sok. No:6/A, Bakırköy	2887693	4097765		9
+Yedi Renkli Çınar Okulları	Eski Mudanya Caddesi 167A	2892801	4030301	10	9
+English Time Dil Okulu	Cengiz Topel Cd. No:37/A, Tepebaşı	3051592	3977935	10	9
+English Time Dil Okulu	Cebesoy Sk. No:16, İzmit	2993242	4076287	10	9
+Özel İdare İlköğretim Okulu	1. Cengiz Topel Sk. No:5 D:7, Osmangazi	2903641	4020638	10	9
+Ibni Sina Ilkogretim Okulu	5. Güler Sk. 16a, Osmangazi	2906804	4019201	10	9
+Industry Pilot Ilkogretim Okulu	Akpınar Mh., Hayat Cad., Havuz Sk. No2, Osmangazi	2897100	4024231	10	9
+Just English Dil Okulları	Büyükdere Cd. Rumeli Han No:40 Kat:3, Şişli	2899447	4106543	10	9
+MBA Okulları Beylikdüzü Kampüsü	Adile Naşit Bulvarı 185 Sokak D:No: 4 D Blok, Esenyurt	2867904	4100776	10	9
+Ispartakule Final Okulları Kampüsü	Bizim Evler Bizimevler 1 Kampüsü, Başakşehir	2870376	4106054	10	9
+Uğur Okulları Sefaköy Kampüsü	Halkalı Cd No:140, Küçükçekmece	2879560	4100776	10	9
+Özel Murat Orta Okulu	Yenibosna Merkez Mahallesi Atatürk Caddesi, Göl Sk. No:1, Bahçelievler	2883561	4101482	10	9
+Soyak Final Akademi Okullari	Prof. Aziz Ergin Caddesi 5K, Küçükçekmece	2877921	4104780	10	9
+Bilnet Okulları Büyükçekmece Kampüsü	Ekinoba Mah, Pirireis Cd. No:10, Büyükçekmece	2854224	4100776	10	9
+Birikim Okullari Genel Mudurluk	Üsküp Cd No:111, Bağcılar	2882774	4104022	10	9
+Kucukcekmece Aksemseddin Ilkogretim Okulu	1. Yonca Sok. No:50, Küçükçekmece	2880292	4102535	10	9
+Nasrettin Hoca Ilkogretim Okulu	Yıldırımalp Sokak 2, Odunpazarı	3053053	3975151	10	9
+Doğa Okulları Lüleburgaz Kampüsü	Hükümet Caddesi 10, Lüleburgaz	2737475	4139114	10	9
+Yıldıztepe İlköğretim Okulu (Bağcılar)	Bağcılar Caddesi 134	2885764	4102165	10	9

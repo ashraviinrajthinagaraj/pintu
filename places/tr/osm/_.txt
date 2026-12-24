@@ -1,0 +1,401 @@
+#3_53_80 3_65_79 3_52_76 3_58_75 3_79_81 3_70_74 3_55_75 3_77_74 3_64_75 3_53_77 3_53_76 3_61_73 3_58_73 3_55_77 3_70_84 3_67_82 3_52_80 3_51_80 3_53_79 3_54_77 3_56_75 3_57_78 3_58_80 3_60_75 3_69_75 3_69_77 3_68_78 3_70_77 3_66_79 3_58_81 3_71_81 3_72_74 3_73_81 3_74_82 3_75_82 3_86_81 3_53_81 3_53_83 3_57_73 3_68_73 3_69_73 3_55_74 3_54_75 3_56_74 3_55_81 3_59_74 3_60_74 3_58_77 3_60_79 3_62_78 3_62_76 3_61_77 3_66_74 3_69_79 3_58_82 3_67_81 3_73_75 3_74_74 3_73_82 3_70_81 3_74_76 3_78_77 3_80_77 3_80_80 3_82_74 3_86_76 3_62_73 3_55_79 3_61_74 3_65_75 3_59_81 3_69_81 3_72_82 3_76_81 3_82_79 3_57_81 3_85_78 3_86_79 3_55_76 3_56_76 3_70_82 3_71_83 3_59_78 3_73_80 3_88_79 3_78_80 3_62_81 3_83_82 3_60_81 3_72_72 3_74_79 3_68_76 3_81_82 3_64_73 3_54_76 3_57_80 3_57_82 3_54_82 3_55_82 3_54_83 3_61_79 3_71_77 3_59_80 3_65_82 3_76_76 3_76_75 3_81_74 3_82_75 3_78_79 3_75_81 3_82_77 3_84_74 3_53_78 3_53_82 3_56_82 3_56_80 3_56_73 3_55_73 3_59_72 3_59_73 3_62_82 3_61_82 3_56_77 3_58_72 3_60_72 3_61_81 3_54_81 3_72_78 3_70_73 3_67_79 3_63_73 3_65_72 3_67_72 3_66_73 3_68_72 3_54_80 3_60_80 3_54_74 3_82_82 3_64_82 3_63_81 3_64_79 3_54_79 3_59_82 3_54_78 3_57_76 3_75_74 3_68_75 3_64_83 3_80_81 3_55_78 3_55_80 3_79_82 3_73_72 3_57_75 3_56_78 3_65_76 3_86_78 3_58_79 3_73_76 3_56_79 3_57_79 3_57_74 3_58_74 3_71_72 3_72_80 3_61_75 3_59_75 3_81_78 3_81_75 3_75_76 3_65_80 3_67_77 3_63_82 3_56_83 3_59_79 3_63_75 3_63_74 3_64_80 3_60_76 3_59_76 3_69_82 3_62_77 3_61_78 3_68_83 3_68_82 3_71_79 3_77_81 3_63_78 3_72_73 3_63_76 3_64_76 3_60_78 3_60_77 3_67_75 3_67_76 3_69_76 3_71_74 3_70_76 3_70_75 3_71_73 3_68_77 3_66_78 3_67_78 3_68_79 3_70_79 3_70_78 3_67_83 3_61_80 3_62_80 3_63_80 3_66_80 3_66_81 3_68_81 3_60_82 3_64_81 3_65_81 3_71_80 3_86_77 3_74_73 3_72_76 3_72_75 3_73_74 3_73_79 3_74_77 3_74_80 3_74_81 3_75_73 3_75_75 3_77_78 3_77_75 3_78_74 3_78_75 3_79_79 3_80_75 3_70_83 3_77_80 3_78_81 3_77_82 3_78_82 3_81_81 3_83_76 3_83_75 3_84_77 3_85_74 3_85_80
+Köfteci Osman	Kıyık Cd. No:8, Edirne	2655802	4167672	1	9
+Köfteci Osman	Atatürk Cd, Silivri	2824326	4107112	1	9
+Osmangazi İlkokulu	Bayramyeri Caddesi 16, Osmangazi	2905514	4018205	10	9
+Osmanlı Sofrası	İstiklal Cd. No:19, Pursaklar	3289719	4003741	1	9
+Osmanhan Hotel	Çetinkaya Sk. No:1, Fatih	2898035	4100515	4	9
+Yatağanlı Osmanağa	Yeni İstanbul Cd. No:50, Selçuklu	3251118	3793408	33	9
+Osmanbey Carsisi	2346. Sk, Yenimahalle	3270176	3996207	33	4
+Osmanlı Otel	Mehmet Akif Ersoy Cd, Boyabat	3478621	4146195	4	9
+Osmanoğlu Izgara ve Kasap	Troya Cd. No:114/1, Çanakkale	2641498	4014034	1	9
+Bayramefendi Osmanlı Kahvecisi	Kayserili Ahmet Paşa Cd. No: 25/A, Çanakkale	2640432	4015124	2	9
+Bayramefendi Osmanlı Kahvecisi	Mustafa Kemal Paşa Cd. 12/A, Şehzadeler	2743269	3861402	2	9
+Bayramefendi Osmanlı Kahvecisi	312. Sk. No: 26, Nazilli	2832554	3791695	2	4
+Bayramefendi Osmanlı Kahvecisi	Azerbaycan Cd. No:19, Simav	2898007	3908985	2	9
+Bayramefendi Osmanlı Kahvecisi	Tan İş Merkezi, Kükürtlü Cd. A Blok No:67, Osmangazi	2903267	4020245	2	9
+Bayramefendi Osmanlı Kahvecisi	Fevzi Paşa Cd. No:2, Burdur	3028312	3771941	2	9
+Bayramefendi Osmanlı Kahvecisi	Doktor Sami Yağız Cd. Ünal Apt. K:1 No:55/A-B, Niğde	3467083	3796456	2	9
+Bayramefendi Osmanli Kahvecisi	Sahil Sk. No:24, Nevşehir	3471645	3862476	2	9
+Bayramefendi Osmanlı Kahvecisi	57. Sk. Şevket Erdoğan Apt No:16/A, Kırşehir	3416320	3914568	2	9
+Bayramefendi Osmanlı Kahvecisi	Ahmet Paşa Cd. No:1 D:101, Kocasinan	3548739	3872338	2	9
+Bayramefendi Osmanlı Kahvecisi	286. Sk. No:5, Yahşihan	3345811	3987259	2	4
+Bayramefendi Osmanlı Kahvecisi	Namık Kemal Sk, Yalova	2926699	4065654	2	9
+Bayramefendi Osmanlı Kahvecisi	İ. Özbakır Cd. 25/A, Amasya	3580893	4064909	2	9
+Bayramefendi Osmanlı Kahvecisi	Orgeneral Atilla Ateş Paşa Cd. 7/A, Kastamonu	3377384	4142274	2	9
+Bayramefendi Osmanlı Kahvecisi	18. Sk. No:17 D:21, Kadirli	3609656	3737115	2	4
+Bayramefendi Osmanlı Kahvecisi	Adnan Menderes Blv. 20/A, Osmaniye	3623640	3706453	2	9
+Bayramefendi Osmanlı Kahvecisi	LC WAIKIKI, Dr. Ziya Durmuş Cd. 32-34/3, Erbaa	3656849	4067149	2	9
+Bayramefendi Osmanlı Kahvecisi	Fakülte Karşısı, Gölevi Mah. Devlet Sahil Yolu, Güvenevler Sk. No:849, Ünye	3725834	4114439	2	9
+Bayramefendi Osmanli Kahvecisi	sahil cad no 472, Fatsa	3750507	4102889	2	9
+Bayramefendi Osmanlı Kahvecisi	kimlik magazasi yani, Atatürk Cd. No:211, Kars	4309755	4060475	2	9
+Osman İnci Müzesi	3. Çayır Sk. No:18, Edirne	2652474	4165251	21	9
+Osman Öksüz Parkı	526/3. Sk. 1 A, Konak	2712448	3840328	20	4
+Osman Aydın'ın Yeri	Kızılyaka Mahallesi, No:579, Ula	2846543	3701518	3	9
+Muradiye Osmanlı Mutfağı	2. Murat Cd. No:36, Osmangazi	2904693	4019127	1	9
+Osmangazi Metro İstasyonu	Santral Garaj, Osmangazi	2905618	4019616		9
+Son Osmanlı Cafe	Adnan Menderes Vatan Blv. No:65, Fatih	2894189	4101551	2	9
+Osmanlı Şark Sofrası	Tekin Cd. No:2, Bayrampaşa	2889667	4103453	1	9
+Osmanlı Mezat Müzayedecilik Tic. Ltd. Şti	Mühürdar Cd. Şişik İş Merkezi No:38 D:3, Kadıköy	2902393	4098990		9
+Kasap Osman 1964	Hocapaşa Camii Sok. No:8/a, Fatih	2897562	4101386	1	9
+Alibeyköy Osmanlı Parkı	Sevinç Caddesi 2, Eyüpsultan	2894698	4107398	20	9
+Kuveyt Türk Osmanbey	Meşrutiyet Osmanbey, Halaskargazi Cd. No:100/B, Şişli	2898730	4105455	12	9
+Eskisehir Osmangazi Ilkokulu	Yeşilyalı Sokak 27, Odunpazarı	3049137	3977052	10	9
+Osmanli Cappadocia Hotel	Musluk Sk. No. 20, Nevşehir	3483224	3864913	4	9
+Osmanli Kosku Altindag	Divan Sk. No:23, Altındağ	3286457	3993443		9
+Osmaniye Anadolu Lisesi	Osmaniye Anadolu Lisesi	3622538	3705386	10	9
+Mardin Osmanlı Konağı	1. Cadde No:157, Artuklu	4074232	3731409	4	9
+Osmanbey Otel & Cafe	Cemal Gürsel Cd. No:19, Giresun	3838548	4091639	4	9
+Osmanlı Zipline & Cafe	Ayder Yaylasi, Yolu, 53480, Ardeşen	4104015	4112277	24	9
+Bayramefendi Osmanlı Kahvecisi (Altınoluk)	Barbaros Cd. No:28, Edremit	2674696	3956621	2	9
+Osmangazi Belediyesi Hocahasan Muhtarligi	Rusçuklu Mustafa Cd, Osmangazi	2905707	4019382		9
+Osmangazi Sadi Etkeser İlkokulu	Herkül Sokak 11, Osmangazi	2900526	4020684	10	9
+Osmanlı Tatlı Cafe Shisha	Fatih Cd. No:331, Arnavutköy	2872717	4120253	2	9
+Osmangazi Imam Hatip Ortaokulu	No:, Bal Sk. No:12, Maltepe	2913263	4093424	10	9
+Hacı Arifin Osmanlı Sofrası	4. Pınar Sk. No:14, Yıldırım	2917147	4017801	1	9
+Osmanlı Cafe Nargile & Arya Beach	Ali haydar sahil bandı Gün motel önü, Erdek	2778632	4040669	2	9
+Kuveyt Türk - Bursa Osmangazi Şubesi	Fevzi Çakmak Cd. No:67, Osmangazi	2905972	4019330	12	9
+Kahve Dünyası Algötür - Osmangazi Üniversitesi	Büyükdere mah. Prof. Nabi Avcı Bulvarı, Osmangazi Ünv. Merkez Çarşı, Odunpazarı	3048112	3975179	2	9
+Ziraat Bankasi Kadirli Osmaniye Subesi	Atatürk Cd. No:226, Kadirli	3609712	3737488	12	9
+Ziraat Bankası Düziçi/Osmaniye Şubesi	İstiklal Mahallesi Refik Cesur Bulvari No: 322 80600 Düziçi Osmaniye	3645320	3723999	12	9
+Aykan Audi Osmaniye Yetkili Satıcısı ve Servisi	İskender Türkmen Cd. No: 249, Osmaniye	3623970	3710286		9
+Osmaniye Il Gida Tarim ve Hayvancilik Mudurlugu	Kadirli Yolu Otoban Girişi, Osmaniye	3624517	3709924		9
+Osmangazi	BAYRAKLI	2718854	3847089	4	4
+Osmanbey KonağI	Hamamönü, Tanış Sk. No:25, Altındağ	3286594	3993203	1	9
+kuaför OSMAN	TAM GİRİŞİNDE SOLDA BAHARÇİÇEKÇİLİK YANI, Sırakapılar, KUAFÖR OSMAN, Merkezefendi	2908379	3778100	33	9
+Osmanlı kahvesi	Tuğlan Sk No:9, Odunpazarı	3051948	3977246	2	9
+Osmanli Tulumbacisi	Namık Kemal Bulvarı 54, Kepez	3067900	3691088	1	9
+Osmanli Restaurant	Ayder Yaylası Yolu, Ardeşen	4103986	4112274	1	9
+Osmanlı Mutfağı	Otagar Tesisleri Üstü, Atatürk Blv, Malkara	2690827	4089130	1	9
+Osmanlı Mutfağı	Yeni Sanayi Sitesi Sosyal Tesisleri, Malkara	2692615	4088452	1	9
+Osmaniye Mahallesi	Kınık	2737395	3908572		4
+Osmanlı Parkı	İzmir Cd. No:32, Kemalpaşa	2741333	3842863	20	9
+Osmanlı pide	Fatih Cd, Honaz	2932788	3780939	1	9
+Osmanli Cafe	Cengiz Topel Cd. No:125, Altıeylül	2789955	3964096	2	9
+Osmangazi Salonu	Atatürk Kongre Kültür Merkezi, Osmangazi	2905243	4019953		9
+Osmangazi Ortaokulu	1779. Sk. No:122, Altındağ	3293954	3997797	10	4
+Bursa Osmangazi	Bursa Osmangazi	2906009	4018434	30	9
+Osmangazi Göz	Ulubatlı Hasan Blv. No:62, Osmangazi	2906451	4019625	6	9
+Osmanlı Cami	Atatürk Cd. No:41, Çerkezköy	2799920	4128604	8	9
+OSMAN USTA	Çal Caddesi 75, Merkezefendi	2910065	3779558	1	9
+Osman Usta	Kale mahallesi keklik sokak, Ulucanlar Cd. No:2/14, Altındağ	3286268	3993534	1	9
+Osmanlı Turbo	Ziyagökalp Mahallesi, Dolapdere Sanayi Sitesi İkitelli Organize, Başakşehir	2880593	4107264	27	9
+Osmanlı kahvehanesi	Selçuklu	3250053	3795202	2	4
+Migret Osmanbey	Cumhuriyet Mahallesi Halaskargazi Caddesi No:119A MIGRET, Şişli	2898692	4105470	33	9
+Osman Honor	9, Vali Konağı Cd, Şişli	2898734	4104875	33	9
+Osman Optik	Halaskargazi Cd. No:12-B, Şişli	2898770	4105025	33	9
+Watsons Osmanbey	Şimşek Apt, Halaskargazi Cd. No:104, Şişli	2898719	4105460	7	9
+Pelit Osmanbey	Rumeli Cd. No: 61, Şişli	2898865	4105322	33	9
+Osmanl tiritçisi	Beyşehir Cd. No: 128 D, Selçuklu	3245127	3788012	1	9
+Osmanli Emlak	Afyon TR, İsmail Onbaşı Sk. no : 10, Dinar	3016577	3806800		9
+Osmanlı halısaha	Hastane Sk. No:1, Tavşanlı	2949555	3954889		9
+Sporium Osmangazi	Sporium Osmangazi, Kaplanlı Cd No:84, Odunpazarı	3050060	3975212	24	9
+Fakülte Osmangazi	Sarılar Sk No:4/1, Odunpazarı	3049583	3975312		9
+Osmanlı Kebap	Kütahya	2998342	3941844	1	4
+Osmanoglu Hotel	Prof Nejdet Saglam Cad. No:33 Güzelyurt Gelveri	3436736	3827714	4	9
+Osman Büfe	Kızılay Cd. No:62, Ceyhan	3581654	3702491		9
+Osmaniye Vakfı	Kahramanlar Sk. No:10, Altındağ	3286712	3993493		9
+Osmanoğlu Pide	Sakızağacı Sk. No:44, Maltepe	2913237	4092481	1	9
+Osmanli Pastanesi	Org. Ahmet Çörekçi Cd. No:52, Osmancık	3479920	4097478	33	9
+Osmanlı Balıkçılık	Acısu Cd, Ümraniye	2914778	4100975	1	9
+Osmaniye Belediyesi	Musa Şahin Bulvarı 303, Osmaniye	3624831	3707592		9
+Aksagaz Osmaniye	Akyar Caddesi 178, Osmaniye	3624913	3706931		9
+Osmaniye Çiçekcimemet	ünlü apartmanı, Çardak, Akyar Cd. b/blok zemin kat 50/b, Osmaniye	3625586	3707289	33	9
+ParkOrman Osmaniye	Yaban hayatı geliştirme milli park, no 135, Osmaniye	3627502	3704311	1	9
+Osmanlıoğlu Kadayıf	10, Yeşilvadi Blv, Şahinbey	3734791	3703657	33	9
+Osmanbey Mağazası	Yenişehir Mahallesi, Hastane Cd. No:101, 12000 Bingöl Merkez	4049714	3888332	33	9
+Bayramefendi Osmanlı Kahvecisi	Medya Caddesİ No: 1 D:11, Keşan	2663542	4085027	2	9
+Bayramefendi Osmanli Kahvecisi	Tuncay Apt, 1.Murat Mah. Zübeyde Hanım Cd. 28. Sk, Rys Otel Arkası, Edirne	2657639	4166672	2	9
+Bayramefendi Osmanlı Kahvecisi	Atatürk Mah 253. Sokak No:6 D:, Ortaca	2876535	3684003	2	9
+Bayramefendi Osmanlı Kahvecisi	Pınar Cd. 27/A, Muratpaşa	3067333	3689896	2	9
+Bayramefendi Osmanlı Kahvecisi	Nova City AVM Teras Katı, Alparslan Türkeş Blv, Erdemli	3430873	3660497	2	9
+Bayramefendi Osmanlı Kahvecisi	İstemihan Talay Cd. 266/D, Yenişehir	3453834	3677567	2	9
+Bayramefendi Osmanlı Kahvecisi	Halil Bey Bulvarı 38, Milas	2778074	3730404	2	9
+Bayramefendi Osmanli Kahvecisi	Abdi İpekçi Cd. 1/A, Söke	2740914	3775508	2	9
+Bayramefendi Osmanlı Kahvecisi	263. Sk. 34/A, Menteşe	2838149	3716877	2	4
+Bayramefendi Osmanlı Kahvecisi	Çamlık Sk. No:1 No: 3, Menteşe	2836235	3721453	2	9
+Bayramefendi Osmanlı Kahvecisi	Necip Fazıl Kısakürek Cd. No:5, Süleymanpaşa	2755408	4098501	2	9
+Bayramefendi Osmanli Kahvecisi	Park Orman Millet Bahçesi, Kanuni Sk. No: 16, Gölhisar	2950280	3714510	2	9
+Bayramefendi Osmanlı Kahvecisi	15 Mayıs Mh. Gazi Mustafa Kemal Blv Bozkurt İşhanı No:117, D:1, Pamukkale	2908602	3777625	2	9
+Bayramefendi Osmanlı Kahvecisi	836. Sk. No:3/2, Korkuteli	3019570	3706721	2	4
+Bayramefendi Osmanlı Kahvecisi	İsmet Paşa Cd. No: 57/B, Uşak	2940577	3867508	2	9
+Bayramefendi Osmanlı Kahvecisi	Org. Hüseyin Kıvrıkoğlu Cd No: 5/A, Bozüyük	3003526	3990706	2	9
+Bayramefendi Osmanlı Kahvecisi	Eskişehir Caddesi No:31/A, Emirdağ	3115207	3902189	2	9
+Bayramefendi Osmanlı Kahvecisi	Mh. Fabrika Cd, Güllük Sk. No:1, Yalvaç	3118058	3829769	2	9
+Bayramefendi Osmanlı Kahvecisi	Erenler 2772 Sok No: 1/B, Afyonkarahisar	3053688	3881928	2	9
+Bayramefendi Osmanlı Kahvecisi	2. İstasyon Cd. No:15/A, Karaman	3321450	3718472	2	9
+Bayramefendi Osmanlı Kahvecisi	Toros Cd. 32/A, Seyhan	3532732	3700174	2	9
+Bayramefendi Osmanlı Kahvecisi	Kartepe Mah. Hoca Ahmed Yesevi Cad Yimpaş AVM, Yozgat	3481839	3982490	2	9
+Bayramefendi Osmanlı Kahvecisi	Bulgurlu Cd. 105/B, Üsküdar	2907821	4101759	2	9
+Bayramefendi Osmanlı Kahvecisi	Alemdağ Cd No:158, Ümraniye	2909728	4102560	2	9
+Bayramefendi Osmanlı Kahvecisi	Mh. Demirsoy Apt No:1, Çankırı	3361988	4059875	2	9
+Bayramefendi Osmanlı Kahvecisi	Turgut Özal Blv No:104/A, Onikişubat	3683462	3758917	2	9
+Bayramefendi Osmanlı Kahvecisi	Barbaros Cd. Gün Işığı Sitesi A Blok No:49, Onikişubat	3687076	3758353	2	9
+Bayramefendi Osmanlı Kahvecisi	85204. Sk. 66/D, Şahinbey	3731991	3703443	2	4
+Bayramefendi Osmanlı Kahvecisi	1. Sokak 12, Çarşamba	3672707	4119798	2	9
+Bayramefendi Osmanlı Kahvecisi	Taştan Sönmez Cd. 76/2, Merzifon	3544951	4087400	2	9
+Bayramefendi Osmanlı Kahvecisi	Kızılcaoba, Göktürk Cd. 28/30Z1, Elbistan	3719438	3819658	2	9
+Bayramefendi Osmanlı Kahvecisi	Zübeyde Hanım Cd. No: 92/D, Elazığ	3921225	3867594	2	9
+Bayramefendi Osmanlı Kahvecisi	Mikado Oğur Park Evleri, Şehit Mustafa Gündoğdu Mahallesi, Bülent, Bingöl	4049380	3890049	2	9
+Bayramefendi Osmanlı Kahvecisi	Merkez Örnek Sokak No: 41/A, Bayburt	4023047	4025259	2	9
+Bayramefendi Osmanlı Kahvecisi	Petek Sk. 1/25, Nusaybin	4121302	3706967	2	9
+Bayramefendi Osmanlı Kahvecisi	Sofu Baba Cd. Nilüfer Sitesi 102/B D:2, İpekyolu	4337241	3849246	2	9
+Osmanlı Köfte ve Sucuk	Kıyık Cd. No:28, Edirne	2655943	4167701	1	9
+Hz osman cami	Eyüpsultan	2888473	4118562	8	4
+osmanlı türk mutfağı	Altınova Cd. deepo avm, Kepez	3078394	3692197	1	9
+Köfteci Osman Şimşek	3003. Sokak No:25/A, Aksu	3085273	3694761	1	9
+Osman's Place Restaurant	Fatih Cd. No:14, Alanya	3203884	3653444	1	9
+Osman & Sevda Kuaför	Mithatpaşa Cd. No:69/A, Balçova	2705553	3839438	33	9
+KITCHEN by Osman Sezener	Balyek Cd. No 5A, Bodrum	2731100	3711489	3	9
+Osman Baysal Hairdesigner	Kaymakam Kemal Bey Cd. No:59, 35700, Bergama	2717593	3911185	33	9
+By osman sac tasarım	326. Sk. No:8/A, Karabağlar	2711954	3840417	33	4
+Çorbaci Osman Usta	Şht. Asteğmen Süleyman Çamlıca Blv, İncirliova	2771604	3785503	1	9
+Osmanlı Çay Bahçesi	Fışkırık Cd. No:57, Osmangazi	2905995	4018269	2	9
+Özel Osmangazi Okulları	Savcı Doğan Öz Caddesi 4/1, Nilüfer	2892592	4021492	10	9
+T.C. Osmangazi Kaymakamlığı	Altıparmak Cd. Hükümet Konağı No:63, Osmangazi	2905129	4019003		9
+Aytemiz Osmangazi 2	Kıbrıs Şehitleri Cd. No:22/1, Osmangazi	2906782	4019386	14	9
+Kavram Kurs Osmangazi	Hamitler/Fethiye Metro İstasyonu yanı, 367. Sk. No.3, Nilüfer	2897618	4023750	10	9
+Opel Neskar Osmangazi	İstanbul Cd. No:525-A, Osmangazi	2905264	4028134	33	9
+Bilnet Okulları Osmangazi	İstanbul Caddesi Pırıltı Sokak No:6, As Merkez AVM Karşısı, Osmangazi	2906667	4025422	10	9
+Osmanlı Davet Salonu	Halkalı Cd 207/1, Küçükçekmece	2879412	4100933		9
+Tarihi Osmanlı İşkembecisi	Yıldırım Beyazıt Cd. No:245a, Bahçelievler	2882588	4101289	1	9
+Osman Gazi Mosque	Kızılay Cd. 10 A, Bilecik	2998286	4014506	8	9
+Osmanlı Zengin Kasap	Havsa	2683749	4158643	33	4
+Osmanlı Kasabı 1980	Osmanlı Köyü İç Yolu, Havsa	2683714	4158564	33	9
+Toki Osmangazi İlkokulu	No:3 Fenertepe Caddesi, Kayaşehir, Başakşehir	2878840	4113385	10	9
+Hacı Osman'ın Yeri	Fuatpaşa Cad. No:16/A, Fatih	2896605	4101266	1	9
+Osman Gazi Ilkokulu	İskele Sk. No:40, Kadıköy	2902663	4099599	10	9
+Osman Aga Mosque	Söğütlüçeşme Cad. No:36, Kadıköy	2902605	4099096	8	9
+Osmanlı Tulumbacısı Üsküdar	Cumhuriyet Caddesi 169A, Üsküdar	2903598	4102482		9
+TEB Osmanbey Şubesi	Halaskargazi Cd. No:103B, Şişli	2898705	4105399	12	9
+Anadolubank Osmanbey Şubesi	Meşrutiyet Mahallesi Halaskargazi Caddesi No:94C, İstanbul	2898767	4105432	12	9
+OSMAN Barber Shop	Hoşsohbet Sokaği Barış Apartmanı No:14/C, Beşiktaş	2900996	4106234	33	9
+Osmangazi Primary School	Tarihçe Sk. No:6, Pendik	2925620	4089704	10	9
+Osmangazi Primary School	Osmangazi 14. Cd, 56009. Sk. No:1, Şehitkamil	3732606	3706831	10	9
+Sivrihisar Otel Osmanlı	Tansu Çiller Bulvarı No:5, Sivrihisar	3152865	3943703	4	9
+Toki Osmanlı Camii	Cumhuriyet Mahallesi, Aksaray	3399072	3841851	8	9
+Osmanlı Börek Evi	Ahi Mesut Blv 258/B, Sincan	3257898	3995197	33	9
+Şırdancı Osman Usta	Şehitler Bulvarı No:16, Çukurova	3530861	3703348	1	9
+Çı Kebap By osman	Bişkek Cd. No:83 D:87, Çankaya	3281833	3992490	1	9
+Kuafor Osman Ataman	Park Meydanı, Rüstempaşa Mahallesi, Cumhuriyet Caddesi, Huzur Sk. 4/1, Yalova	2926966	4065789	33	9
+Tuzla Osmangazi Ortaokulu	Mutlu Sokak 12, Tuzla	2933051	4087235	10	9
+Osmanoglu Pide Salonu	Hacı Halil mahallesi Hükûmet caddesi, Eski Çarşı No:65, Gebze	2943418	4079808	1	9
+Balıkçı Osman Oğulları	Eski Ankara Asfaltı Cd. No:406, Pendik	2929933	4091373	1	9
+Katık Döner Osmaneli	Atatürk Blv. No:25, Osmaneli	3002581	4036182	1	9
+Bahçe Saray - Osmaneli	M. Selahattin Çetintaş Caddesi 24, Osmaneli	3002044	4036317	2	9
+Osmaneli State Hospital	İstanbul Cd. 60 / A, Osmaneli	3000528	4036228	5	9
+Öz Osmanlı Sofrası	Şht. Ömer Halisdemir Blv No:170, Altındağ	3287954	3997206	1	9
+Osmanli Is Merkezi	Etlik Cd No:103, Keçiören	3283016	3997374		9
+Fes Osmanlı Hamamı	Etlik Caddesi 103/1, Keçiören	3282997	3997382	33	9
+Osmanlı Halk Pazarı	Atlas Sk. NO: 3, Keçiören	3286220	3999940	33	9
+Osman Hamdibey İlkokulu	Atlılar Sk. No:71, Keçiören	3286438	4000670	10	9
+Osmancık Mangal Evi	Ömer Derindere Blv. No:85, Osmancık	3480155	4097968	1	9
+Osmaniye Fen Lisesi	Liseler Kampüsü Fakıuşağı, Osmaniye	3622651	3705349	10	9
+Osmaniye Park Avm	Park 328, Adnan Menderes Bulvarı 17, Osmaniye	3623434	3706482	20	9
+Gönül Kahvesi Osmanie	Adnan Menderes Mahallesi 19524. sokak Muhsin Yazicioglu caddesi park, Osmaniye	3623396	3706486	2	9
+Pizza Taxi Osmaniye	9547. Sk. No:7-a D:2, Osmaniye	3623696	3706458	1	4
+Atomcu Einstein Osmaniye	Dr. Devlet Bahçeli Blv. 2. Etap No:35/B, Osmaniye	3624631	3706992	2	9
+Osmaniye Kent Müzesi	Dr. Ahmet Alkan Cd. No:6, Osmaniye	3624694	3707358	21	9
+Garanti BBVA Osmaniye	Atatürk Cd. No:218/B, Osmaniye	3624757	3707249	12	9
+Osmaniye Atatürk Lisesi	Lise Sk. No:17, Osmaniye	3624833	3707729	10	9
+Osmaniye Istiklal Ilkokulu	Kurtuluş Mahallesi 7017 Sokak, Osmaniye	3625943	3707715	10	9
+Çağşak Köyü, Osmaniye	Çağşak Köyü, Merkez / OSMANİYE	3635829	3714194	4	9
+Coffee Mandala Osmangazi	56072 Sk. No:7 D:c, Şehitkamil	3733176	3706528	2	4
+Osmanoglu Menemen Restaurant	Atatürk Blv. No:621/A, Giresun	3831417	4092540	1	9
+Abalu Osmanın Yeri	Trabzon	3920649	4088922	1	4
+Osman Altıntaş Ortaokulu	Güler Sk. No:39, Ortahisar	3972350	4099718	10	9
+1453 Osmanlı Trabzon	Ortahisar	3967857	4099757	2	4
+Gazi Osman Paşa Ortaokulu	Eyüp Topçu Cd. No12, Orhangazi	2931181	4050222	10	9
+Oses Cigkofteci Osman Usta	Teğmen Kalmaz Cd. No:3/B, Ödemiş	2797656	3823199	1	9
+Kuşadası Tarihi Osmanlı Dürümcüsü	Ülgen Sokak 1, Kuşadası	2726187	3786219	3	9
+Mimar Osman Aran Cami	Mustafa Kayadan Sk. No:4, Kuşadası	2726606	3786479	8	9
+Osmanlı Marco Pasha Otel	2719. Sk. No:4, Tarsus	3489629	3691834	4	4
+Osman Faruk Verimer Ilkokulu	Bayraklı	2718064	3846968	10	4
+Osman Faruk Verimer Ilkokulu	İsmet İnönü Cd. No:64, Kağıthane	2900074	4108318	10	9
+Osman Usta Antalya Borekcisi	853. Sk. No: 13/A, Konak	2713158	3841874	1	4
+Bayramefendi Osmanlı Kahvecisi (Ekspres)	Sakarya Mah. Turgut Özal Caddesi Pakt Plus AVM, Biga	2724751	4022572	2	9
+İzmir Tire Osmancık Köyü	Osmancık köyü, Tire	2789013	3806779	4	9
+Ali Osman Demirtaş Vakfı	Aziziye Mah. Aziziye Sok. No:7, Susurluk	2815925	3985358	28	9
+Safia Osman Çeliker İlkokulu	İncirli Sk. No: 5, Süleymanpaşa	2749375	4097649	10	9
+Osmangazi Ilce Emniyet Mudurlugu	Altıparmak Cd, Osmangazi	2905114	4018982	22	9
+Bursa Osmangazi Altıparmak Mh	Altıparmak CD, Osmangazi	2905336	4018983		9
+Anka Sanat Merkezi - Osmangazi	18 Bahçe Sokak No:4 D:8A, Osmangazi	2906888	4018889	10	9
+Osmangazi Gazi Anadolu Lisesi	Akpınar Mah Armağan Cad 1050 Konutlar, Hancı Cd No:43 D:1, Osmangazi	2896413	4025084	10	9
+Tarihi Osmanlı Tulumbacısı Bursa	2. Er Sk. No:19/A, Nilüfer	2898335	4021623	33	4
+Hacı Osman Ağa Cami	Ihlamur Yolu No:183, Avcılar	2871545	4097342	8	9
+Enderun Osmanli Turk Mutfagi	Barış Mahallesi Migros Yanı Total Petrol Arkası Keleşoğlu Plaza Altı, Beylikdüzü	2866016	4100507	1	9
+Osman Nuri Bakırcı Ortaokulu	Atatürk, Esenyurt	2864840	4102687	10	9
+Gazi Osman Paşa İlkokulu	Yenimahalle	3281632	3995878	10	4
+Hatipoğlu Osmanlı Köyü Köftecisi	Köy Merkezi, Havsa	2683765	4158601	1	9
+Osmanlı Emlak Gayrimenkul Danışmanlığı	Şehit Teğmen Akın Akın Caddesi 31, Çerkezköy	2801148	4128242		9
+Osmanlı Emlak Gayrimenkul Danışmanlığı	Şehit Teğmen Akın Akın Caddesi 31, Çerkezköy	2800906	4128479		9
+Gazi Osman Paşa Türbesi	Fatih Türbesi Sk. No:1	2895060	4101896		9
+Osman Taşçıoğlu Butik Pasta	Cumhuriyet Cd. Toprak pasajı No:72/b, Üsküdar	2903592	4102459	33	9
+Osmanlı Börek Ve Pide Salonu	Ayla Algan Sok. No:24, Şişli	2898894	4105080	33	9
+Doc. Dr. Osman Kelahmetoglu	Vali Konağı Cd. No: 171 Giriş Kat, Daire: 6, Şişli	2899574	4105561		9
+Dr. Ali Osman Apaydın	Harbiye Mah. Teşvikiye Cad. İkbal İş Merkezi No:17 Kat:4 Ofis No:16, Şişli	2899370	4104939	6	9
+Doç. Dr. Osman Temizkan	İnka Residans, Nişantaşı, Meşrutiyet Mahallesi, Valikonağı Caddesi, Şişli	2899225	4105260		9
+Osman Balcı Hair Palace	202. Cd. no :143, Isparta	3052743	3777976	33	4
+Can Osman Dinlenme Tesisleri	Ankara Eskişehir Yolu, Sivrihisar	3156364	3943975	1	9
+Osmangazi İmam Hatip Ortaokulu	Muhittin Özkefeli Blv. No:55060, İlkadım	3634679	4127830	10	9
+Osman Zeki Yucesan Ilkokulu	Fundalık Sk. No6/A, Kocasinan	3551744	3873877	10	9
+Kırıkkale Osmangazi Fen Lisesi	1740, Kırıkkale	3355075	3986188	10	4
+Osman Yıldız Orman Ürünleri A.Ş	Gençlik Caddesi 77A, Gebze	2943969	4081533	33	9
+Tarihi osmanli pilavci cafe	Hilal Cd. No:14, Sancaktepe	2923192	4098565	1	9
+Ali Osman Aydın Camii	Sancaktepe	2919678	4100756	8	4
+Osmanli Padisahları Tarih Seridi	A. Refik Öztürk Cd. No:85, Bilecik	2998637	4014333	21	9
+Osmaneli Goksu Dugun Salonu	Hastane Karşısı, Osmaneli	3001007	4036072		9
+Osmaniye Amerikan Kültür Anaokulları	Prof. Dr. Alper Akınoğlu Caddesi 9/2B, Osmaniye	3622396	3705317	10	9
+Doga Okullari Osmaniye Kampusu	45039. No:, 3015. Sk, Osmaniye	3622980	3704633	10	4
+Osmaniye Ticaret ve Sanayi Odası	9546. Sk. No:70, Osmaniye	3623624	3706496		4
+Azad Gayrimenkul - Emlak Osmaniye	Dr. Mahmut Kobaner Sk No:7 D, Osmaniye	3625087	3706895		9
+Oya and Bugra Kuafor Osmaniye	Mareşal Fevzi Çakmak Caddesi 61–67 80020, Osmaniye	3625532	3706666	33	9
+Konyalılar etli ekmek -Osman Acar	Ahmet Ali Ağa Blv. no:61, Kumluca	3028455	3636136	1	9
+Mentes Sehit Osman Kose Ortaokulu	Köse Ortaokulu, Şehit Osman, 25149. Sk, Yenişehir	3456647	3679376	10	9
+Osman Efendi Dondurma ve Tatlı Evi	Tire	2773509	3808748	33	4
+Ali Osman Sönmez Onkoloji Hastanesi	Alaaddin Mah. Prof. Dr. Orhan KARMIŞ Caddesi No:3, Osmangazi	2905309	4018679	5	9
+Ak Parti Osmangazi İlçe Başkanlığı	Haşim İşcan Cad Tuğsa İş Merkezi Kat:4, Osmangazi	2906384	4018871		9
+Osmangazi Belediyesi Soğanlı Hizmet Birimi	2. Sevimli Sokak 3/5, Osmangazi	2903578	4021641		9
+Alpiş Tuana Evleri Osmangazi Bursa	Panayır Mh. 3. Pınar Caddesi No:No:250/P-R-S, Bursa	2906597	4025322	17	9
+Bakırköy Osmaniye Nuri Pakdil İlkokulu	Osmaniye Mahallesi Mine Sokak, Bakırköy	2887749	4099428		9
+Garanti BBVA Osmaniye Bakırköy Şubesi	Çağlar Sk. No: 26/B, Bakırköy	2887483	4099521	12	9
+T C Basbakanlık Osmanlı Arsivi	Başbakanlık Osmanlı Arşivleri, Kağıthane	2896510	4106910		9
+İStanbul - KaĞIthane Osman Gazİ İLkokulu	Gürsel Ortaokulu, Bayraktar Sk. No:4, Kağıthane	2897510	4107067	10	9
+Ziraat Bankası Osmanbey/İstanbul Şubesi	Halaskargazi Mahallesi Halaskargazi Caddesi No: 78 34371 Şişli, İstanbul	2898754	4105290	12	9
+Osmangazi Üniversitesi Kapalı Yüzme Havuzu	ESOGÜ Meşelik Kampüsü, Odunpazarı	3047716	3975071	24	9
+Osman Yaşar Tanaçan Fotoğraf Müzesi	Kemal Zeytinoğlu Cd. No:6, Odunpazarı	3052479	3976255	21	9
+Yahşihan Şehit Osman Yıldırım İlkokulu	Cumhuriyet Caddesi 154, Yahşihan	3345262	3985677	10	9
+Osman Hamdi Bey House and Museum	Gebze	2942675	4076937	21	4
+Ziraat Bankası Osmaneli/Bilecik Şubesi	Camikebir Mahallesi Doktor Etem Girgin Caddesi No: 3 A 11500 Osmaneli, Bilecik	3001734	4035713	12	9
+Osmanlı Ağız Ve Diş Sağlığı Hastanesi	Sami Efendi Cd No:56 06550, Yenimahalle	3277760	3997041	6	9
+Osman Kuyumci İmam Hatip Lisesi	İlim Sokak 1, Düzce	3116955	4083759	11	9
+Osmaniye Organize Sanayi Bölgesi OOSB	B.Tüysüz Mh.E.Ayhan Tosyalı cad. No:22 Tüysüz - Toprakkale/Osmaniye	3611017	3700840		9
+Osmaniye Çevre ve Şehircilik İl Müdürlüğü	Unnamed Road, Toprakkale	3617697	3705157		9
+Osmaniye İl Kültür ve Turizm Müdürlüğü	45102. Sk No:4, Osmaniye	3622393	3705489		4
+Osmaniye Il Milli Egitim Mudurlugu	Yeni Vilayet Konağı, Osmaniye	3623308	3706617		9
+Tuck Coffee x Etc Osmaniye	Muhsin Yazıcıoğlu cad 20/1, Osmaniye	3623487	3706139	2	9
+Ziraat Bankası Bahçe/Osmaniye Şubesi	İslam Mahallesi Atatürk Caddesi No: 67 80500 Bahçe Osmaniye	3657898	3720178	12	9
+Ziraat Bankası Osmangazi-Bayraklı/İzmir Şubesi	Osmangazi Mahallesi İbrahim Ethem Caddesi No: 45 35033 Bayraklı İzmir	2718831	3847112	12	9
+Osmangazi IMKB Mesleki ve Teknik Anadolu Lisesi	Akyıldız Caddesi 41, Osmangazi	2901458	4026152	10	9
+700. Yıl Osman Gazi İlköğretim Okulu	Osmangazi Cd. No:2, Küçükçekmece	2879510	4103183	10	9
+Demirel Sigorta Aracilik Hizmetleri-Osman Demirel	Çarşı Caddesi 8, Bayrampaşa	2891102	4103459		9
+Şehit Efe Osman Apaydın Anadolu Lisesi	Yenice Mah.Lise 1 Sokak Niğde Anadolu Lisesi	3467595	3797147	10	9
+Osman Neyire Akgöz İmam Hatip Ortaokulu	No:, 6153. Sk. No:8, Talas	3554947	3868686	10	4
+Martyr Osman Altinkum Anatolia High School	Yalova	2922801	4063355	10	4
+Hacı Osman Hayriye Okumuş Sahil Camii	İbrahim akıt caddesi no .1, Gemlik	2915422	4043069	8	9
+Osmangazi Kiz Anadolu Imam Hatip Lisesi	Osmangazi mahallesi Mertler Caddesi Müze Sokak No 5 Sancaktepe	2924801	4098499	10	9
+Şehit Osman Avci Polis Merkezi Amirligi	Tbmm Cad, Etimesgut	3263246	3999139	22	9
+Osmaniye Abdurrahman Keskiner Guzel Sanatlar Lisesi	EĞİTİM KAMPÜSÜ, Osmaniye	3622429	3705421	10	9
+Osman Paşa Konağı Butik Uygulama Oteli	Soğuk Pınar Mah. Behzat Bulvarı, Behzat Blv. 29. Sk. No:23, Tokat	3655534	4031099		9
+Bursa Osmangazi Öğretmen Mehmet Ali Deniz İlkokulu	2. Derman Cd. No:169, Osmangazi	2907378	4024988	10	9
+Özel Gazi Osman Pasa Final Education Institutions	Ferah Sk. No:7, Gaziosmanpaşa	2891251	4105849		9
+Prof. Dr. Osman Balcı Kadın Doğum Muayenehanesi	Enntepe Mall Office, Ali Ulvi Kurucu Cd. B Blok Kat 10 No:117/1002, Karatay	3250069	3788724		9
+Osmanlı Aktar Şifalı Bitkiler Baharat Kuruyemiş Kahve	Muhsin Yazıcıoğlu Cd. NO:6, Ilgın	3191752	3828145	17	9
+Ali Osman Sonmez Anadolu Imam Hatip Lisesi	Cumhuriyet Cd. No:97, Osmangazi	2910201	4026740	10	9
+Kiremitoğlu Şehit Osman Çatana Polis Merkezi Amirliği	İstanbul Cd. No:99, Düzce	3114737	4084008	22	9
+Osmaniye özel öykü özel eğitim ve rehabilitasyon merkezi	raufbey mahallesi 9566 sok no 4 merkez osmaniye	3624702	3706273	10	9
+Özel Osmaniye Akran Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Albay Neşet Dinçer Sokak 26, Osmaniye	3623866	3707385	10	9
+osmancık	Mehmet Akif Ersoy Cd, Osmancık	3480060	4097468	1	9
+The Osmanli Hani	No :51, Yılmazer Sk, Ortaca	2863759	3684046	4	9
+Osmanlı Lokantası	Namık Kemal Bl. No:44/C, Kepez	3067956	3691022	1	9
+Osmanlı Lokantası	Muhsin Yazıcıoğlu Cd No:2, Uşak	2940854	3867054	1	9
+Osmanlı Tulumbacısı	Adnan Menderes Bulvarı 53A, Efeler	2784470	3784275	2	9
+Akücü Osman	636. Sokak 13/a, Muratpaşa	3070009	3690460	33	9
+Kuyumcu Osman	Balbey Mahallesi Cumhuriyet Caddesi &, 400 Sok No:8, Muratpaşa	3070615	3688728	33	9
+Osmanlı Hamam	Gazi Mahallesi 1307 Sokak Şimşek Apt G Blok No:70, Yenişehir	3460334	3678270	33	9
+Osman Tantuni	Mersin - Silifke Yolu, Mezitli	3451506	3673433	1	9
+Osmanoğlu Traktör	Yüreği TR, Karataş Yolu Üzeri 8 km No:490-Z, Yüreğir	3535157	3694038		9
+Osmanlı Gümüş	Melek İşhanı, 1721. Sk. 4 K D:4 D.406, Karşıyaka	2711801	3845589	33	9
+Keyf-i Osmanlı	Ürgen Sokak, Yunusemre	2734140	3865658	2	9
+Osman Kuaför	53. Sokak 25, Çankaya	3279260	3998302	33	9
+Osmanlı iletişim	Hayati Harrani Caddesi 244/2A, Eyyübiye	3880590	3711267		9
+Osmanlı Cafe	Osmanlı Caddesi 8D, Selçuklu	3252538	3801080	2	9
+Cİğerci Osman	Tatkavaklı Mahallesi Üç Kurnalı Küme Evler Mevki No:14, Mustafakemalpaşa	2836678	4005204	1	9
+Ciğerci Osman	Genç Cd. No:98, Bingöl	4049450	3888690	1	9
+Osmangazi İlkokulu	31. Sk. Pk:34045, Bayrampaşa	2889406	4105665	10	4
+Osmangazi İlkokulu	Osmangazi Caddesi 02, Sancaktepe	2922964	4098517	10	9
+Osmanlı Kahvecisi	Aosb 3, Döşemealtı	3062484	3706709	2	9
+Osmangazi Cami	Çevreyolu Cd, Osmangazi	2909334	4026749	8	9
+Kokoreççi Osman	KARAEVLİ İŞ MERKEZİ KARŞISI, Hükümet Cd. No:253 D:A, Süleymanpaşa	2749634	4097515	1	9
+Osmanlı Makine	Yavuz Sk. No:48, Nilüfer	2897919	4020899	33	9
+Osmanli Koftecisi	Havsa/Osmanlı Köyü yolu üzerinde Öztürk Grup yem fabrikası karşısı	2682975	4156655	1	9
+Osman Iletisim	Ayaspaşa Mah, Saray	2792028	4144036	33	9
+Osmanoglu Gayrimenkul	Kulalar Sk. No:7, Çerkezköy	2799269	4128596		9
+Osmanlı Konağı	Teyyareci Mehmet Ali Cd. 164A, Yıldırım	2909915	4018162	2	9
+Cafe osmanoglu	Aksaray Mektebi Sk. 9/A, Fatih	2894774	4101068	2	9
+Osmanlı Alüminyum	Eğitim Sk. No:38, Kağıthane	2898282	4107203		9
+Hermose Osmanbey	Hrant Dink Sok. No:20-22 kat:1 Daire:4, Şişli	2898785	4105472	33	9
+Galeri Osman	Kalekapı Cd. NO:3, Burdur	3028555	3771885	33	9
+Osmanli Doner	akman pasaji Osmanlı Sarayı, Osmanli döner 3 noter karşısında Aktuel, İnegöl	2950979	4007728	1	9
+Osmanlı Döner	208. Sk. No:4, Tokat	3655227	4031227	1	4
+Osmanlı Çanta	Asarcıklı Cd. no:24/A, Odunpazarı	3052184	3977303	33	9
+Osmanlı Kebap	Dörtyol	3620370	3682986	1	4
+Osmanlı Sitesi	"Ümraniye, Yavuz Selim Cad, Aşağıdudullu"	2915458	4102539	4	9
+Marmaray Osmangazi	Gebze	2937959	4079942	30	4
+Osmaneli MYO	Osmaneli	3003231	4034671	11	4
+Osmancik Kaymakamligi	Rüzgarlı Sk. No:30, Osmancık	3480214	4097902		9
+Osmaniye Sarayları	Akyar Mah, Toprakkale	3616922	3704648	32	9
+Osmaniye Polisevi	Osmaniye Merkez	3619307	3705100	22	9
+Osmaniye Barosu	Adalet Sarayı D: 140 K: 2, Osmaniye	3623346	3706554		9
+Osmanli Dedektor	İstiklal Doktor Sadık Ahmet Caddesi, 5. Sk. No:7, Osmaniye	3624973	3707560	33	9
+Osmanlı Rezidans	7521. Sk. No:9, 80020, Osmaniye	3626325	3708184	32	4
+Lokanta Osman	Güres Cd. No:83, Siirt	4194057	3793374	1	9
+Gelibolu Osmanlı Mutfağı	Atatürk Cd. No:34, Gelibolu	2667279	4040657	1	9
+Bayramefendi Osmanlı Kahvecisi	Atatürk cad. 3, Sokak No: 2 D:E, Dalaman	2880389	3676658	2	9
+Bayramefendi Osmanlı Kahvecisi	Yukarı, Antalya Cd. No:28/A, Manavgat	3144491	3678699	2	9
+Bayramefendi Osmanlı Kahvecisi	4111. Sk. No: 16/1, Tarsus	3488767	3691833	2	4
+Bayramefendi Osmanlı Kahvecisi	Necatibey Eğitim Fakültesi Karşısı, Soma Cd. No:19/21 No:19/21, Altıeylül	2788060	3963913	2	9
+Bayramefendi Osmanlı Kahvecisi	Kurşunlu Şelalesi Tabiyat Parkı No:1, Antalya	3083451	3701572	2	9
+Bayramefendi Osmanlı Kahvecisi	Alaaddin Kap Cd. No:95, Karatay	3253723	3786710	2	9
+Bayramefendi Osmanlı Kahvecisi	Dumlupınar, Ali İhsan Sabri Cd. 16/C, Afyonkarahisar	3054423	3875676	2	9
+Bayramefendi Osmanlı Kahvecisi	Mustafa Kemal Atatürk Kordonu Blv. No: 6, Gemlik	2915243	4043311	2	9
+Bayramefendi Osmanli Kahvecisi	Cumhuriyet Cd. No:26, Gölcük	2982165	4071936	2	9
+Bayramefendi Osmanlı Kahvecisi	Köprübaşı 1. Cadde 7, Çorum	3494788	4054375	2	9
+Bayramefendi Osmanlı Kahvecisi	Mimarsinan Mah. Alparslan Bul. City Mall Alışveriş Merkezi, Atakum	3627367	4133589	2	9
+Bayramefendi Osmanlı Kahvecisi	Farabi Cd. No:9 D:B, Ortahisar	3976136	4099693	2	9
+Bayramefendi Osmanlı Kahvecisi	Alpaslan Cd. No:5, Giresun	3838420	4091710	2	9
+Bayramefendi Osmanlı Kahvecisi	Saraybosna Caddesi No: 6, Yakutiye	4126888	3990511	2	9
+Ciğerci Osman Edirne	Çilingirler Caddesi 25, Edirne	2655448	4167580	1	9
+Kokorecci Osman Usta	Doruk Sk. no:1/a, Avcılar	2872410	4105597	1	9
+Osman Karakuyu Camii	1007. Sokak 20, Muratpaşa	3073059	3689688	8	9
+Osmanlı Simit Sarayı	Güzeloluk Cd. No:36, Erdemli	3430021	3660295	33	9
+Kasap osman ın yeri	Yayla köy, Kuşadası	2732438	3777588	1	9
+DMS OSMAN CUBUK Ltd Sti	5647. Sokak 13, Bornova	2719050	3842645		9
+Osman Cınar Ortaokulu	616/7. Sokak 4, Bayraklı	2718439	3846738	10	9
+Osmangazi Ekmek Fırını	587. Sk. No:1/A, Bayraklı	2718638	3847270	33	4
+Çorbacı Osman Usta	Mithatpaşa Cd. no:58, Çankaya	3285914	3991955	1	9
+Osmanlı Konakları Gökova	Gökçe Mah, Ula	2835905	3700849	4	9
+Osmanlı Nargile Cafe	Kazım Karabekir Cd. No:25, Kars	4309562	4060769	2	9
+Osmanlı çay bahçesi	merkez cami yanı, Nilüfer	2893700	4024533	2	9
+Bursa Osmangazi Hipodromu	Turkuaz Cadde No:9/4, Nilüfer	2893263	4022228	24	9
+Osmanlicayevi Reisin Yeri	Setbaşı Saray Hotel, Gökdere Bulvarı 6, Yıldırım	2906843	4018157	2	9
+Osmanli Petshop BURSA	1. Çınar Cd. 25/D, Osmangazi	2906673	4019859	33	9
+Osmangazi Src Kursu	İnönü Cad. No:109A, Osmangazi	2907115	4018916	10	9
+Osmanlı Diriliş Medreseleri	1878. Sokak 13, Esenyurt	2866209	4102043	9	9
+Osmanlı Damak Lokantası	Çiğdem Cd. No:32, Avcılar	2872268	4098190	1	9
+Osmangazi Anadolu Lisesi	Adnan Kahveci Caddesi 4, Afyonkarahisar	3054130	3876988	10	9
+Tek Osmanlı Kuyumculuk	Muhsin Yazıcıoğlu Cd No:14/A, Sultangazi	2886370	4110395	33	9
+Çatı Restorant Osmanbey	Tayyareci Fehmi Sokak 25, Şişli	2898637	4105298	1	9
+Gazi Osman Paşa	Çukurçeşme Cd. No:57 D:59, Gaziosmanpaşa	2890742	4105962	33	9
+Dr. Osman Çetin	Neşeli Sokak 22, Eyüpsultan	2892745	4107889	6	9
+Osman Kabil Camii	Çamlıbel Cd. No:45, Sarıyer	2903137	4111375	8	9
+Osmanlı Kültür Evi	Şahbaz Sk. No:2, Meram	3246405	3786745	2	9
+Kuaför Osman Ataş	İstilal Mahallesi 116 Cadde, 1108. Sk. No22/9, Isparta	3055919	3776866	33	9
+Osmanlı Restaurant Cafe	Harmancık Mahallesi, Taşköprü	3421621	4150979	2	9
+Osmangazi Elektrik Dağıtım	Şair Fuzuli Caddesi 7, Odunpazarı	3051584	3977504		9
+Osmanlı Hacıbey lokantası	Basın Cd, Afyonkarahisar	3053834	3875665	1	9
+Cigerci Ali Osman	Çayyolu Mahallesi, 2432. Cd. D:157/C, Çankaya	3269588	3988619	1	9
+Osmanlı Düğün Salonu	88. sokak no:1, Sincan	3258207	3994664		9
+Osmanli Dugun Salonu	CUMHURİYET MAHALLESİ 29 EKİM CADDESİ CUMHURİYET LİSESİ KARŞISI, Ağrı	4305676	3971837		9
+1453 Osmanlı Çukurambar	Muhsin Yazıcıoğlu Caddesi 11/b, Çankaya	3280930	3990452	2	9
+Osmanogullari Unlu Mamuller	Prof. Dr. Haydar Baş Cd. 83/A, Yenimahalle	3279144	3996109	33	9
+Osman Kavuncu Ortaokulu	Cem Sultan Cd. No:18, Melikgazi	3542824	3873545	10	9
+Yozgat Osmanlı Kahvecisi	Osmanlı Kahvecisi, Yozgat	3480833	3982116	2	9
+Osmanlı Nargile Kartal	Enderun Sokak 9A, Kartal	2917819	4091235	2	9
+Tuzla Osmangazi İlkokulu	Aktar Sk. No:6, Tuzla	2933029	4087287	10	9
+YENİŞEHİR OSMANGAZİ LİSES	OSMANGAZİ LİSESİ BAHÇESİ KAMPUS 16900 YENİŞEHİR/BURSA / BURSA	2965060	4026471	13	9
+Osmaneli Bim Market	Ankara Cad, Osmaneli	3002020	4035796		9
+Osmanli Sanat Evi	Milli Egemenlik Cd. 78/2, Beypazarı	3191956	4016570	21	9
+Osman Ünyazıcı İlkokulu	Yaşar Doğu Caddesi, Ünsal Sokak No/8, Sincan	3257711	3999023	10	9
+Osmanlı Hurma Bahçesi	Bankalar Caddesi 36, Adapazarı	3040026	4077942	33	9
+Evlad-ı Osmanlı Lokumları	Eski Çarşı Caddesi 8, Safranbolu	3269306	4124449	33	9
+Osmancık Han Park	Çiftlikler Mahallesi Gökbel Bağları Mevkii, Osmancık	3483528	4097074	20	9

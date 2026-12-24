@@ -1,0 +1,401 @@
+#2_26_40 2_27_37 2_32_39 2_27_39 2_29_40 2_27_40 2_26_38 2_28_40 2_30_36 2_26_39 2_29_41 2_35_36 2_37_37 2_27_41 2_27_38 2_32_37 2_36_41 2_28_41 2_38_40 2_30_37 2_30_40 2_39_40 2_28_38 2_36_40 2_40_41 2_28_37 2_43_40 2_29_38 2_34_36 2_34_37 2_36_37 2_41_41 2_31_41 2_37_41 2_30_41 2_32_36 2_40_38 2_36_36 2_33_41 2_29_37 2_26_41 2_43_38 2_41_37 2_34_38 2_38_37 2_33_36 2_37_36 2_32_41 2_30_39 2_35_37 2_40_37 2_31_40 2_32_38 2_37_40 2_34_41 2_41_39 2_34_40 2_31_36 2_35_40 2_38_38 2_33_40 2_27_36 2_29_36 2_35_38 2_39_41 2_34_39 2_30_38 2_32_40 2_41_38 2_25_40 2_28_36 2_39_38 2_40_40 2_31_38 2_35_41 2_35_42 2_35_39 2_40_36 2_37_39 2_42_41 2_39_39 2_33_38 2_36_38 2_42_38 2_43_37 2_29_39 2_28_39 2_33_37 2_37_38 2_33_39 2_39_37 2_42_39 2_31_37 2_31_39 2_36_39 2_38_39 2_39_36 2_42_37 2_38_41 2_44_39 2_41_40 2_44_37
+Başakkent Sitesi	Ahmet Özkan Bulvarı 150 Sokak, Torbalı	2726323	3823753	2	9
+Erdemkent Sitesi	Müjdat Gürsu Cd, Silivri	2825713	4108023		9
+Mersin Sanayi Sitesi	Mersin Sanayi Sitesi Adıbelli Tel Örgü San. Tic. C-12 Blok No:21, Akdeniz	3464695	3681368	27	9
+Yalikavak Akdeniz sitesi	"Kızılburun mevkii Gökçebel, Yalıkavak", Bodrum	2731498	3713707	4	9
+Myvia Bahçe Sitesi	357/3. Sk. NO : 5 VE 7, Bornova	2719855	3844518	4	4
+Meliskent 2 Sitesi	317. Sk, Nilüfer	2891791	4023093	4	4
+Haramidere Sanayi Sitesi	Yakuplu Haramidere San. Sit, E-5 Yanyolu No:328 A Blok, Beylikdüzü	2868430	4100279		9
+Konya Mobilyacılar Sitesi	Adres:, Çamkoru Sk. No:, Selçuklu	3251107	3791588	33	9
+Çanakkale Küçük Sanayi Sitesi	Ismet pasa mahallesi 15. Sokak, Çanakkale	2642662	4014681		9
+Halkbank Sanayi Sitesi Şubesi	662. Sk. No:28/A, Muratpaşa	3069650	3690465	12	4
+Marmara Kavakli Kent Sitesi	Mustafa Kemal Cd. Marmara Kavaklıkent Sitesi Hasdenk Apartmanı D:4, Beylikdüzü	2865515	4097572		9
+Bahcesehir Regnum Elitkent Sitesi	Enverpaşa Caddesi 8J, Esenyurt	2867862	4105809	4	9
+Adana Oto Galericiler Sitesi	46120. Sk, Seyhan	3524478	3700054	33	4
+Sultanbeyli Oto Sanayi Sitesi	4. Sk. No:5, Sultanbeyli	2929845	4095137	27	4
+Yapı Kredi Sanayi Sitesi Şubesi	Altıeylül	2792800	3967148	12	4
+Garanti BBVA Oto Sanayi Sitesi	E3 Sk. No:13 D:15, Yıldırım	2916243	4019382	12	4
+Garanti BBVA 1. Sanayi Sitesi Şubesi	2822. Sk. 1.sanayi Sitesi D: 91, Konak	2717445	3843119	12	9
+Yapı Kredi Manisa Sanayi Sitesi Şubesi	Bahri Sarıtepe Cd. No:63A, Yunusemre	2738195	3861581	12	9
+Türkiye İş Bankası İkitelli Keresteciler Sitesi Branch	Keresteciler 24. Blok Sk No:4, Başakşehir	2878166	4107089	12	9
+Deniz Sitesi	İskele Mah.117.Sok. Burhaniye, Giresun	3843014	4090936	4	9
+Palmiye Sitesi	120. Sk, Döşemealtı	3060842	3703665		4
+Oğuzkent Sitesi	Troya Cd, Çanakkale	2641834	4014318		9
+Manolya Sitesi	234 Sok, Küçükçekmece	2877699	4103867		9
+Emek Sitesi	Karabağlar	2711880	3839085		4
+Doktorlar Sitesi	Ali Fuat Cebesoy Bulvarı 47, Şehitkamil	3736687	3707238	6	9
+Yakamoz Sitesi	2020 Sok, Gölcük	2976509	4071577		9
+Özgün Sitesi	Diyar Sk. No:31, Kartal	2921297	4089310		9
+Umut Sitesi	Elçiler Sk, Üsküdar	2907875	4100518		9
+Marmara Sitesi	Şht. Er Cihan Namlı Cd 51/A, Şişli	2899575	4107171	32	9
+Kayıkent Sitesi	914. Sk, Muratpaşa	3072433	3689014		4
+Dergah Sitesi	kuşadası	2725886	3784524	4	4
+Paşa Sitesi	23. Sk, Alanya	3204188	3653595		4
+Zafer Sitesi	Selçuklu Mah, Afyonkarahisar	3053801	3877167	4	9
+Yunusoğlu Sitesi	65/16. Sk. No:15, Karabağlar	2706487	3839498		4
+Aşiyan Sitesi	4806 Sok, Yunusemre	2740777	3861762	4	9
+Akyalı Sitesi	Akyalı Sitesi, Didim	2736854	3740239	31	9
+Demirkent Sitesi	Atakum	3622964	4135189	4	4
+Atavadi Sitesi	5. Cd. No:28, Menemen	2705701	3855350		4
+Ketenci Sitesi	Çiğli	2709200	3849553	4	4
+Ormancılar Sitesi	Kardelen mahallesi / Yenimahalle / Ankara	3270216	3998041		9
+Gülkent Sitesi	5088. Sk, Torbalı	2734758	3817401		4
+Amaç Sitesi	27043. Sk, Şehitkamil	3743091	3708799		4
+Şafak Sitesi	Çay Sok, Merzifon	3546337	4087741		9
+Dağhan Sitesi	Yavuz Sk, Nilüfer	2897786	4020955		9
+Aykan Sitesi	Çınarlıçeşme Sokak 8, Küçükçekmece	2879918	4103425	4	9
+Kalamış Sitesi	Başakşehir 5 Etap	2880630	4109777	4	9
+Kavacık Sitesi	Başakşehir 5 Etap	2880441	4110236	4	9
+Ortaköy Sitesi	Başakşehir 5. Etap 1. Kısım	2880504	4111254	4	9
+Aryuva Sitesi	Buğday Sokak 3, Beylikdüzü	2862211	4098769	4	9
+Garanti Sitesi	"Üsküdar, O1-o2 Çamlıca Bağlantısı, Ünalan"	2907330	4100494	4	9
+Validebağ Sitesi	Kalfa Çeşmesi Sk, Kadıköy	2904224	4101039	32	9
+Gökdeniz Sitesi	Gökdeniz Sitesi No:39, Kadıköy	2904636	4101109		9
+Ravza Sitesi	Kadife Sokak 2, Eyüpsultan	2889502	4118378		9
+Çamlıtepe Sitesi	Ahmet Adnan Saygun Caddesi 56, Beşiktaş	2902952	4106445	4	9
+Noterler Sitesi	Ulus Mah. Öztopuz Cad. Noterler Sitesi A-6 Blok, Zemin Kat, Beşiktaş	2902684	4106374	32	9
+ORME Sitesi	Kaldırım Cd. No:46, Üsküdar	2906997	4105725		9
+Basko Sitesi	Mehmet Akif Ersoy Mah, Üsküdar	2907353	4104056	32	9
+Köşk Sitesi	Sinan Mah, Burdur	3028579	3771283		9
+Özden Sitesi	Sırma Sokaǧı No:13, Sarıyer	2903039	4115691	4	9
+Berat Sitesi	Tatlısu Mah. Elalmis Cad. Tuncay Sk. Berat Sitesi A8 Blok NO 17H, Ümraniye	2912864	4100031		9
+Gama Sitesi	Alacaatlı Mah, Çankaya	3269132	3985706	4	9
+Gulbahcesi Sitesi	"Atatürk Cad, Gül Bahçesi Sitesi", Seyhan	3532302	3700022	4	9
+Emintas Sitesi	İnönü Caddesi 30, Kadıköy	2908458	4097948	4	9
+Örko Sitesi	Emel Sokağı, Ataşehir	2912336	4098711		9
+Enginsu Sitesi	Sultanbeyli	2930884	4093889	32	4
+Tezkar Sitesi	Çampınar Sitesi İç Yolu, Pendik	2931255	4093268	4	9
+Modakent Sitesi	Gülnar Sk. No:3, Çekmeköy	2922612	4102294	4	9
+Erenkent Sitesi	Erken Sitesi, Erenler	3040917	4075486	32	9
+Köroğlu Sitesi	Şht. Selen Paşa Cd, Bolu	3160300	4072654	4	9
+Beyçayırı Sitesi	Beyçayırı Sitesi, Ereğli	3142512	4128538		9
+Ozkardesler Sitesi	Akınlar Mahallesi Cami, 1494. Cadde 61A, Düzce	3116053	4085556		9
+Çamlıkevler Sitesi	Çamlıkevler Mah. Çamlıkevler Sitesi, Toprakkale	3617595	3704987		9
+Çağdaşkent Sitesi	3145. Sk, Atakum	3624426	4133683	4	4
+Lara Acısu Sitesi	Aksu	3089439	3686103	4	4
+Ertur Tatil Sitesi	Atakent Mahallesi Alpaslan Türkeş Bulvarı No 7 Mesudiye Mahallesi, Silifke	3410038	3642850	32	9
+Altın Palmiye Sitesi	Meltem Cd. Altın Palmiye Sitesi No:38, Mezitli	3444601	3668972	32	9
+Üçtaş Sahil Sitesi	Mersin Silifke Yol, Mezitli	3451062	3672982	4	9
+Karabulutlar Sahil Sitesi	Barbaros Hayrettin Paşa Cd. 21 A D:E, Mezitli	3452330	3673723	32	9
+Magarsus Tatil Sitesi	Orman Yol, Karataş	3538840	3656753	4	9
+Barış Liman Sitesi	408. Sk, Güzelbahçe	2686564	3837311		4
+Yeni Denizkızı Sitesi	Adnan Kahveci Caddesi 107, Kuşadası	2726429	3775573	4	9
+Bodrum Sanayi Sitesi	Bodrum Sanayi Sitesi	2743226	3704128		9
+Isılay Park Sitesi	Zeybek Mah, Efeler	2782189	3784135	4	9
+Atça Sanayi Sitesi	Çelebioğlu Mah. Atça, Sultanhisar	2820919	3788451		9
+Mermerciler Sitesi BEYLIKDUZU	11. Sokak 4, Tuzla	2866316	4099543	33	9
+Nurkent Tatil Sitesi	Cumhurıyet Mahallesı, Silivri	2826476	4106453	4	9
+3. Matbaacılar Sitesi	194. Sk. 3. Matbaacılar Sitesi, Beylikdüzü	2867556	4100424		9
+Innovia 3 Sitesi	2011. Sk. No:18, Esenyurt	2865777	4102413	32	4
+Beyaz Kent Sitesi	İznik - Yenişehir Yolu No:60	2970363	4040755		9
+Meydan Ardıçlı sitesi	802sk, Esenyurt	2867501	4104555	32	4
+Beyaz Köşk Sitesi	Fahrettin Kerim Gökay Cd, Kadıköy	2904281	4098849	4	9
+'Parlamenterler Sitesi ッ	Adnan Kahveci Mah. Yavuz Sultan Selim Bulvarı Beylikdüzü	2862721	4100908	4	9
+Guzelkent Hukukcular Sitesi	Rafetbey Cad, Büyükçekmece	2852028	4100547	4	9
+Modern Kent Sitesi	531 Sok, Babaeski	2707312	4144011	4	9
+Biksan Sanayi Sitesi	Biksan Sanayi Sitesi, Başakşehir	2879410	4108834		9
+Mert Comfort Sitesi	Orkide Sokak 5, Beylikdüzü	2862370	4099548	4	9
+Mediko-1 Sitesi	Mustafa İzzet Efendi Sokak 3, Beşiktaş	2901896	4105467	4	9
+Yeşil Çengelköy Sitesi	Yeşil Çengelköy Sitesi, Beykoz	2907077	4106582	4	9
+Belediye Sitesi Camii	45, Belediye Sitesi Belediye Sitesi Cami, Beşiktaş	2902263	4107485	8	9
+Akatlar Maya Sitesi	Ebulula Mardin Cad Öztürk Sok Akatlar, Beşiktaş	2902263	4108455		9
+Ulus Turizm Sitesi	Turizm Sitesi Sok, Beşiktaş	2903123	4107141	4	9
+Tanova Sitesi Villaları	"Beşiktaş, Akaygen Sok, Bebek"	2904618	4108226		9
+Ay Tower Sitesi	Şeker Tekke, Selçuklu	3246547	3788136		9
+Aspark Kulekonakları Sitesi	Sarı Yakup Cad, Karatay	3251803	3785809		9
+Gönül Dostları Sitesi	Ataşehir	2907983	4098832		4
+Sariçam & Pinelife Sitesi	ÇARKIPARE / SARIÇAM	3537927	3706593		9
+Yerköy Sanayi Sitesi	Yerköy	3445504	3963566		4
+KAYSERİ GALERİCİLER SİTESİ	Yıldızevler Mah.Kocasinan Bulvarı Oto Galericiler Sitesi 38020	3553999	3874744	13	9
+Aydinkent Sahil Sitesi	Abdullah Erbaş Cd, Çiftlikköy	2935896	4068425	4	9
+Petkim Park Sitesi	Mimar, Körfez	2974285	4077039		9
+Aqua Erenköy Sitesi	Kadıköy	2908420	4097375		4
+Yesil Yamac Sitesi	Yavuztürk Mah, Üsküdar	2908610	4104663	4	9
+Dervişoğlu Yaşam Sitesi	Orman Sokak 5, Kartal	2922422	4092630	4	9
+Çağlayan Enerji Sitesi	"Pendik, Gül Sok, Yenişehir"	2930331	4092747		9
+Ekşioğlu Birlik Sitesi	Cemil Meriç Mh. Alemdağ Cd., Bestekar Sk, Ümraniye	2914320	4101689	4	9
+Ekşioğlu Onur Sitesi	Nilüfer Sk, Ümraniye	2917855	4102962		9
+Ekşioğlu Evrensel Sitesi	Ekşioğlu Evrensel 1, Ümraniye	2917397	4102186	24	9
+Ömerli Kasaba Sitesi	Dereboyu Caddesi, Çekmeköy	2931290	4109027	4	9
+Zirve Park Sitesi	Atlas Sokak 14, Derince	2980926	4075056	4	9
+Güven Petek Sitesi	Öz Seçkin Anadolular Sitesi, Yenimahalle	3272400	3996879		9
+Vefakent Gülbahçe Sitesi	Uzunçiftlik - Sapanca Yolu No:22, Kartepe	3004791	4074682		9
+Arsuz Sarıgül Sitesi	Arsuz, İskenderun	3586429	3639561	4	9
+Tarihi Manifaturacılar Sitesi	Erzincan	3949104	3974591	33	4
+Bulancak Sanayi Sitesi	Bulancak	3819258	4093673		4
+Acar Şehir Sitesi	Hükümet Konağı Yanı, Giresun	3836690	4090633	4	9
+ErkiliÇ TatİL SİTesİ	Yıldız Sokak 1, Sinop	3518651	4201685	4	9
+Yeşiltepe Çankaya Sitesi	Funda Sk, Ortahisar	3969614	4099448	4	9
+Ceyhun Sitesi E Blok	Papilat Girişi, Pazar	4092659	4117538		9
+Otfa Yaşam Sitesi	Yeni Mah, Ardeşen	4099833	4119334		9
+Soylu 1 Sahil Sitesi	İskele mah. Çanakkale bulvarı No:623, Edremit	2671693	3956376	24	9
+Şoray 1 Tatil Sitesi	Mezitli	3450205	3672401	4	4
+Ozkum Sitesi A Blok	"Serik, Boğazkent"	3114258	3683790	2	9
+Mersin Oto Galericiler Sitesi	243. Cadde 28, Toroslar	3461811	3686314	33	9
+Ruyakent Sitesi Villalar Bodrum	Kemer Mevkii Akyarlar, Bodrum	2727241	3696410		9
+Heramis Termal Tatil Sitesi	Kırdanoğlu Sok No: 4, Edremit	2683941	3956572	4	9
+Edremit Yeni Sanayi Sitesi	Zeytinli Mahallesi, Beşçınarlar Mevki Edremit, Balikesir	2695757	3959861		9
+Kültür Sitesi Düğün Salonu	2001. Sk. No:64, Merkezefendi	2898646	3778817		4
+Metal-Is Sanayi Sitesi	24. Cd, Başakşehir	2880242	4106941		4
+Atatürk Oto Sanayi Sitesi	Atatürk Oto Sanatkarları Sanayi Sitesi, Başakşehir	2879058	4108680	33	9
+Eyup Modesa Mobilyacilar Sitesi	Tunalıgil Sk. 7/ A, Eyüpsultan	2893007	4103603	33	9
+Doktorlar Sitesi A Blok	Ayazağa Mah, Sarıyer	2900366	4112155	4	9
+Ayazaga Magazin Gazetecileri Sitesi	125. Sokak 67, Sarıyer	2900528	4112247	4	9
+Ankalife Prestij Konutlari Sitesi	5144. Cd No:1, Çankaya	3264991	3983512	32	4
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3269493	3988545	10	9
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3267966	3989396	10	9
+Mutluköy Sitesi Yürüyüş Parkı	Çankaya	3270608	3989578	20	4
+Sukent Seyir Beytepe Sitesi	5442. Sk. No:2A/1, Çankaya	3270504	3985172	4	4
+Lotus Beytepe Style Sitesi	Kanuni Sultan Süleyman Blv No:13, Çankaya	3271194	3985749	32	9
+Adana Oto Sanayi Sitesi	46153. Sk. No:13 D:14, Seyhan	3524210	3699142	27	4
+Beyaz Konaklar Sitesi Orhanlı	Harman Sk. BEYAZ KONAKLAR SİTESİ NO:6, Tuzla	2934666	4089585	4	9
+DUMANKAYA ADRES SİTESİ/İS	PATLAYICI MADDELER YOLU CAD. RABİA SOK. NO:42 AYDINLI 000000 TUZLA /, İSTANBUL	2933920	4086404	13	9
+Bulvarkent Sitesi Kurtkoy Yenisehir	Meşe Sokak 8/1, Pendik	2930116	4092177	4	9
+Ataşehir Safir Evleri Sitesi	Yaren Sokak 7, Ataşehir	2913601	4099469	4	9
+Sultanlar Karat Istanbul Sitesi	Sultangazi Caddesi 14, Sancaktepe	2920958	4101414	4	9
+Karasu Elit Yaşam Sitesi	137. Sk. no, Karasu	3067445	4111509	4	4
+İnci Sitesi Antakya Hatay	Anayazı Mh. 19A, Hatay	3620544	3633759	17	9
+Ünye Güven Evler Sitesi	Güvenevler Caddesi 8, Ünye	3725874	4114354	32	9
+Zeytinli Bahçe Sitesi Terzioğlu Apartmanı	Erdemli	3430248	3661230	32	4
+Saklı Vadi Sitesi A Blok	İstemihan Talay Cad, Yenişehir	3454153	3677515	4	9
+Bodrum,Bitez - Aktur Tatil Sitesi	Bodrum	2736669	3702405	4	4
+Avrupa Konutları Ispartakule 1 Sitesi	Avcılar	2871252	4106588	32	4
+Topkapı Teknik Oto Sanayi Sitesi	Yılanlı Ayazma Yolu No:22, Zeytinburnu	2890991	4101747	27	9
+Afyon 2. Küçük Sanayi Sitesi	Afyon-Ankara Karayolu 6 Km İdare Binası, Afyonkarahisar	3059804	3877511		9
+Kartal Oto Sanayi Sitesi Camii	Kartal Oto Sanayi Sitesi No:15	2919434	4090926	8	9
+Sancaktepe Otomer Oto Galericiler Sitesi	OTOMER GALERİCİLER SİT. EYUPSULTAN MH. SANCAKTEPE	2921138	4098116	33	9
+Akbank Ostim Sanayi Sitesi Şubesi	100. Yıl Blv No:47, Yenimahalle	3274596	3996779	12	9
+Ankara Batikent Bati Kardelen Sitesi	Turgut Özal Mahallesi, Yenimahalle	3272567	3998454		9
+Garanti BBVA Toptancilar Sitesi Konya Subesi	Adana Çevre Yolu Cd. No: 26, Karatay	3252691	3790762	12	9
+Türkiye İş Bankası Keresteciler Sitesi/Ankara Şubesi	Nazım Ercan Blv No:38C, Kahramankazan	3261412	4003683	12	9
+Emlak Konut Başakşehir Evleri 2. Etap Sitesi	Kayabaşı Bul, Başakşehir	2876589	4111546		9
+Atakent Sitesi	Bağcılar	2882953	4104276		4
+Güzelkent Sitesi	Silivri	2838301	4105362	32	4
+İltur Sitesi	balıklıova mah. 13036 sokak, Urla	2651414	3843252	4	9
+Özde Sitesi	Kısmet Sk, Urla	2677007	3832597		9
+Manolya Sitesi	Eker Sk, Tepebaşı	3050707	3978354		9
+Yüksel Sitesi	Ziyabey Cd. No:5, Çankaya	3282430	3991419	4	9
+Yeşilkent Sitesi	206/40. Sk. No:31, Buca	2718177	3837321		4
+Hukukçular Sitesi	Velibaba Mah, Pendik	2925977	4089149	4	9
+Doğan Sitesi	Prof. Dr. Erdal İnönü Cd. 47-1, Nilüfer	2890768	4022789		9
+Çınar Sitesi	Şht. Uğur Hiçyılmaz Cd, Çankırı	3362215	4059571		9
+Boğaziçi Sitesi	Kadıköy Göztepe Libadiye Cad, Ataşehir	2907191	4099715		9
+Uyum Sitesi	2612 Sok, Kepez	3068717	3691629	4	9
+Ataşehir Sitesi	Gülbahçe Sk. No:80, Yenişehir	2965297	4028327	4	9
+Ataşehir Sitesi	177. Sk. No:3, Atakum	3627375	4132774	4	4
+Seda Sitesi	Emniyet Cd, Konyaaltı	3062676	3687233	32	9
+Ergünkent Sitesi	1583. Sk, Muratpaşa	3073102	3687633	4	4
+Sülemiş Sitesi	Lara Cd. No:126, Muratpaşa	3073781	3685667		9
+Bilgehan Sitesi	Bilgehan Sitesi, Silivri	2808623	4109364		9
+Zafer Sitesi	Mezitli	3446361	3670388	32	4
+Serenity Sitesi	No:, Tellidere Sk. No:5, Seyhan	3529086	3702068	4	9
+Gürevler Sitesi	Serik	3110801	3692276		4
+Hisar Sitesi	Onkoloji Civarı, Şahinbey	3730647	3699382	4	9
+Venüs Sitesi	Foça	2683824	3873241		4
+Oyak Sitesi	Halkalı Caddesi 275, Küçükçekmece	2878949	4102643	4	9
+Aşiyan Sitesi	78183. Sk, Çukurova	3529442	3704752	4	4
+Flora Sitesi	Fevzi, Burdur	3024561	3772221	32	9
+Aksoy Sitesi	Akbük, Didim	2742064	3742034		9
+Aytepe Sitesi	Barbaros Cd, Didim	2726624	3735048	2	9
+Fenerburnu Sitesi	Fenerburnu Sitesi, Bodrum	2726456	3696548		9
+Doga Sitesi	Eymir Mah, Gölbaşı	3284340	3979601		9
+Güneştepe sitesi	GÜNEŞTEPE SİTESİ, Onikişubat	3685446	3758584	32	9
+Bivakent Sitesi	9225. Sokak 4, Çiğli	2704960	3852931		9
+Nurcan Sitesi	1643/30. Sk. 14a, Bayraklı	2718217	3846633		4
+Veranova Sitesi	1701. Sk. No: 3, Bornova	2724073	3844963	4	4
+Akkent Sitesi	Sultan Sk. No:1, Süleymanpaşa	2749061	4096210	4	9
+Ülkü Sitesi	Bozbağ Cd, Giresun	3837585	4090835		9
+Alinda Sitesi	İsmet Sezgin Blv 2B, Efeler	2782194	3785136	32	9
+Fidanlık Sitesi	Fatih Mah, Efeler	2783091	3783813		9
+Gümüş Sitesi	30. Edirne Sokak 3A, Kırklareli	2720576	4172108		9
+Yunus Sitesi	İnci Vilları Sk, Mudanya	2887754	4037357		9
+Barok Sitesi	1058. Sk, Bandırma	2795867	4034606		4
+Yurtkent Sitesi	508. Sokak 2, Nilüfer	2890385	4021654	4	9
+Uygarkent Sitesi	Esatpaşa Cd. 14K, Üsküdar	2908168	4101392	32	9
+Matbaacılar Sitesi	Yayın Cd. NO: 60, Karatay	3252617	3790471		9
+Erkin Sitesi	Atatürk Blv. No:16240 no 25, Nilüfer	2881978	4021684	32	9
+Tezyuva sitesi	1987. Sk. No:8, Esenyurt	2864873	4101717		4
+Asdeniz Sitesi	Büyükçekmece, Soydan Sok, Atatürk	2859986	4101590	4	9
+Karagül Sitesi	Bahçelievler Mah, Büyükçekmece	2848207	4101634		9
+Miarko Sitesi	Miarko Sitesi, Büyükçekmece	2853995	4100942		9
+Akemler Sitesi	Çorlu	2782463	4115847	32	4
+Askent Sitesi	Ataşehir	2911407	4096129	32	4
+Köykent Sitesi	Pınartepe Mah.Turgut Özal Cad, Büyükçekmece	2860765	4099867	2	9
+Beyazevler Sitesi	Bakırköy	2888657	4099163	32	4
+Sadabad Sitesi	Kağıthane	2895994	4106602	32	4
+Armakent Sitesi	Şebboy Sk, İstanbul	2901260	4108885	32	9
+Otoyolcular Sitesi	Otoyolcular Sitesi 12, Beşiktaş	2901900	4109137		9
+Kılıc Sitesi	"Sarıyer, Çağdaş Sok, Çamlıtepe"	2903406	4112566	4	9
+Karanfil Sitesi	Alpaslan Mah, Meram	3250781	3783585		9
+Uzaykent Sitesi	Selçuklu	3251279	3795467	4	4
+Çinikent Sitesi	Cumhuriyet Mah, Kütahya	3000672	3941082	4	9
+Gülbeng Sitesi	3208. Sk, Çankaya	3264433	3986865		4
+Atabilge Sitesi	Prof. Dr. Ahmet Taner, Çankaya	3267973	3986800	4	9
+Kafkas Sitesi	Çankaya	3269458	3989740		4
+Yonca Sitesi	"Kiyiboyu Cad Uzeri, Nuri Çomu Camii Karşisi, Yoncapark Sitesi", Seyhan	3526197	3701036	4	9
+Demircan Sitesi	74072. Sk, Seyhan	3528668	3702577		4
+Sezer2 Sitesi	Bülent Angın BLV. . Sok, Seyhan	3531689	3702675	4	9
+Karbak Sitesi	Karbak Sitesi Sk. No:4, Yenimahalle	3271991	3995538	4	9
+Alperen Sitesi	No: Yenimahalle, Ankara, 31. Sk	3280357	3992253	32	9
+Osmanlı Sitesi	"Ümraniye, Yavuz Selim Cad, Aşağıdudullu"	2915458	4102539	4	9
+Idealkent Sitesi	Kaplıkaya Mah, Yıldırım	2911402	4017255	4	9
+Kalite Sitesi	Tekel Caddesi 42, Kartal	2916439	4090217	4	9
+Nadir Sitesi	Nadir Sitesi Akşit Sahil Sitesi B/3, Yalova	2930498	4066527	32	9
+Yalçınkaya Sitesi	Yesari Asım Arsoy Sk, Kadıköy	2907636	4097373		9
+Netel Sitesi	Bosna Blv No:101, Üsküdar	2907733	4104273	32	9
+Kazlıçeşmeliler Sitesi	Adım Sokak 2, Kartal	2920686	4091617		9
+Odak Sitesi	"Pendik, Menekşe Sok, Yenişehir"	2930113	4092619	4	9
+Sunay Sitesi	Akdağ Cd, Ümraniye	2913293	4100488		9
+Evorapark Sitesi	Yakacık Cad. No:183, Sancaktepe	2921590	4095044	4	9
+Salkım Sitesi	Suboyu Sokak Salkım Sitesi, Şile	2956960	4115386	4	9
+Hasdayı Sitesi	Müfit Saner Cd, Gölcük	2979206	4072087		9
+Altınyurt Sitesi	Mahallesi Derneği, Kahramanlar Sokak 24, Bafra	3592574	4156534		9
+Tilura Sitesi	Çelebi Sk. No:9, Çankırı	3360394	4060380	32	9
+Saraybahçe Sitesi	Salyoncu Sk. No:67, Akçakoca	3116481	4108811	20	9
+Ald Sitesi	Kavallar Cd. NO:85, Bartın	3231538	4162281		9
+Polatkan Sitesi	Güvenlik Cad 223 Sok, Haliliye	3880142	3716918		9
+Gumustugra Sitesi	"Müze Sok, Ss. Gümüştuğra Konut Yapı Kooperatifi", Gümüşhane	3946590	4046414		9
+Altintaş Sitesi	Akçaabat	3959986	4100920	32	4
+Doğupark Sitesi	Özkaymaklı Mah, Ortahisar	3974440	4098868		9
+Şehrizar Sitesi	Eren Sk, Fatsa	3747752	4105280	32	9
+Soya Sitesi	286. Sk, Altınordu	3789461	4098335		4
+Dalyan Çamlık Sitesi	4018. Sk, Çeşme	2630447	3834697		4
+Mavi Evler Sitesi	Barbaros Sokak 7/a, Maltepe	2912855	4094596	32	9
+Ilgar Tatil Sitesi	Ilgar Tatil Sitesi, Gelibolu	2649142	4027289	4	9
+Pembe Evler Sitesi	Zerdalilik Cd, Edremit	2675127	3957353		9
+Altinoluk Dagkent Sitesi	Pirenlik Caddesi Çamlık Mahallesi, Edremit	2673270	3957406	4	9
+Eski Sanayi Sitesi	Edirne Cad, Lüleburgaz	2734299	4140699	33	9
+Rüya Kent Sitesi	Nazım Hikmet Cad, Foça	2683734	3873372		9
+Fethiye Sanayi Sitesi	Fethiye	2913632	3662484		4
+Umut Evler Sitesi	212. Sk, Konyaaltı	3061127	3686016		4
+Kemer Sanayi Sitesi	Kemer	3054606	3657699		4
+Akdeniz Tatil Sitesi	1135 Sk, Manavgat	3138081	3679375	4	4
+Belek Yıldız Sitesi	Turizm Caddesi, Serik	3107267	3685419	4	9
+Kent Plus Sitesi	Zafer Mah, Lüleburgaz	2736027	4139071		9
+Hacı Çalık Sitesi	Lara Cd. No:148, Muratpaşa	3073956	3685610	32	9
+Hatice Özkan Sitesi	1940. Sk, Muratpaşa	3074976	3685609		4
+Feyzi Efe Sitesi	Çaglayan Mah, Muratpaşa	3076408	3685840	4	9
+Gözde Tatil Sitesi	Sahil Yolu Cd, Mersin	3281751	3603793	4	9
+Anamur Sanayi Sitesi	Anamur	3285883	3608675		4
+Mavi Yunus Sitesi	Karataş	3535799	3655156	4	4
+Mersin Erdemkent Sitesi	Erdemkent Tatil Sitesi, Erdemli	3431644	3660364	4	9
+Erdemli Mts Sitesi	Arpaçbahşiş, Erdemli	3435599	3663445	4	9
+Gunsu Sahil Sitesi	Boğazkent Mah, Serik	3113785	3684424	4	9
+Morev 3 Sitesi	2371. Sk. No:13, Yenişehir	3455430	3677678		4
+Özel Sitesi Havuzbaşı	3253. Sokak 13, Mezitli	3453652	3676981	24	9
+Ozdere Ozkent Sitesi	Özdere/Izmir, Menderes	2710526	3801597	4	9
+Izmır Evlerı Sıtesı	Dağdelen Sokak 17, Narlıdere	2701340	3838605	4	9
+Gunes Bir Sitesi	Kadınlar, Kuşadası	2724569	3784748		9
+Kusadası Celikkol Sitesi	Çelikkol Sitesi, Kuşadası	2725205	3784460	4	9
+Büyük Pınarkent Sitesi	Kuşadası	2727117	3777218	2	4
+Huzur Kent Sitesi	Bayraklı Huzurkent Kooperatifi, Kuşadası	2726243	3784528	32	9
+Pınar Sitesi Havuz	Bodrum	2726614	3697504	24	4
+Hürpa Tatil Sitesi	Akyarlar Hürpa Tatil Sitesi, Bodrum	2726689	3697786	2	9
+Ayrancılar Sanayi Sitesi	Torbalı Ayrancılar Sanayi Site	2728324	3823572		9
+Ege Sanayi Sitesi	1671/1. Sk, Çiğli	2703677	3851746		4
+Torbalı Miraç Sitesi	2026. Sokak 4, Torbalı	2734820	3816356	4	9
+Vikper Sitesi Aliağa	merkez sok, Aliağa	2697569	3883498	2	9
+Ahmet Özkaraman Sitesi	Burhaniye	2695646	3950137	32	4
+Yeni Sanayi Sitesi	1411. Sokak, Menemen	2706441	3861526	1	9
+Ege Boyu Sitesi	Bengü Sokak 8, Bergama	2715163	3909758	4	9
+Denizatı Akant Sitesi	Biga	2736627	4034731	4	4
+Saygın Konak Sitesi	2397 Sok	2780880	3784891		9
+Aksu Park Sitesi	80. Sk. No:17, Onikişubat	3688213	3760043	4	4
+Uydukent Sitesi Söke	Konak Mah, Söke	2740907	3776197		9
+Tralles Park Sitesi	Taşlıboğaz Bul, Efeler	2782231	3785372	4	9
+Kamelya Park Sitesi	Atatürk Blv, Efeler	2783085	3783684	32	9
+Oto Galericiler Sitesi	Çiftlik Sok, İnegöl	2952802	4007822	33	9
+Rıza Akça Sitesi	Osman Akça Cd, Sarayköy	2893435	3792944	24	9
+Petek Dinlenme Sitesi	Mudanya	2884778	4038065	4	4
+Baras Life Sitesi	Uysal Sk. no:16, Süleymanpaşa	2748596	4095920	4	9
+Rizvanoğlu Prestij Sitesi	Mithatpaşa Cd, Nilüfer	2894213	4021780	32	9
+Demirciler Sanayi Sitesi	Demirciler Sanayi Sitesi, Sosyal Tesis No:2 No:1 D:8, Başakşehir	2880610	4106898		9
+Balat Karya Sitesi	Faruk Baykal Cd, Nilüfer	2894057	4025773	32	9
+Aytı Kent Sitesi	Cumhuriyet Mah, Nilüfer	2897078	4022201	4	9
+Erenköy Sahil Sitesi	Dr. Abdul Kadir Noyan Sok, Kadıköy	2907067	4096334		9
+Yeşil Konaklar Sitesi	1587. Sk, Sincan	3260727	3994679		4
+Biltur Tatil Sitesi	Vasfi Rıza Zobu Sok, Süleymanpaşa	2762242	4099145	4	9
+Arslan Yurdu Sitesi	6. Cad. No:3-27, Esenyurt	2865964	4101358	4	9
+Milpark Sitesi / Esenyurt	Mehmet Akif Ersoy Cd, Esenyurt	2867179	4101300		9
+Fi Tower Sitesi	2011. Sk, Esenyurt	2865864	4102533	4	4
+Beyaz köşk sitesi	779/3. Sk No:3, Yenimahalle	3279393	3998623		4
+Güldallar Sanayi Sitesi	Küçükçekmece, 901 Sok, Fevziçakmak	2879247	4101065	27	9
+Elit Park Sitesi	Bedirhan Batur Caddesi, Siirt	4194026	3793917	4	9
+Çorlu Gıda Sitesi	Yılmaz Alpaslan Cd. No:5-5, Çorlu	2786299	4113568	33	9
+Silivri Sanayi Sitesi	Güllüce Sokak 2C, Silivri	2820857	4108264		9
+Yıldırım Beyazıt Sitesi	Kınalı Çağdaşkent Sitesi No:10, Silivri	2809293	4109390	4	9
+SaraÇLar Sanayİ SİTesİ	Saraçlar Sanayi Sitesi, Başakşehir	2878679	4108450		9
+Eyup Gulbakanoglu Sitesi	Nişanca Mahallesi Maslak Yokusu Sokak, Eyüpsultan	2893362	4104365	4	9
+Panorama Sitesi Ulus	Kelaynak Sokak 17, Beşiktaş	2902748	4106632	4	9
+Yeni Ulus Sitesi	Yeni Ulus Sitesi, Beşiktaş	2902358	4106980	4	9
+Etiler Badur Sitesi	Özden Sokak 1, Beşiktaş	2904096	4108674	4	9
+Tarabya Aksoy Sitesi	Tarabya Bayırı Cad. Armağan Sok, Sarıyer	2904519	4113480	4	9
+Aspak Sanayi Sitesi	Fevziçakmak Mah, Karatay	3255249	3793622	2	9
+Afyon Nakliyeciler Sitesi	1259. Sk. No:3040, Afyonkarahisar	3057099	3877291		4
+Eskisehir Beyzakent Sitesi	Cankaya Mah, Odunpazarı	3053794	3974683	4	9
+Maviçam Beytepe Sitesi	3346 Sok, Çankaya	3269213	3983467		9
+Ceyhunkent 1 Sitesi	Ceyhunkent 1 Sitesi, Ceyhan	3583611	3702803		9
+Nur İpek Sitesi	Fatih Cad Kayalar Sok, Gürsu	2919905	4021524		9
+Bursa Nakliyeciler sitesi	Yıldırım	2917097	4019683		4
+Yalova Galericiler Sitesi	G.O.P MAHALLESİ TÜV TÜRK YANI, Yalova	2927606	4063345		9
+Şehriyaz Manzara Sitesi	Menzil Sk. No:10, Tuzla	2930290	4085471		9
+Birmes Sanayi Sitesi	Demokrasi Cad, Tuzla	2934537	4088203		9
+Gültepe Mevlana Sitesi	Gültepe Mevlana Sitesi, Altındağ	3288258	3994553		9
+Kristal Cam Sitesi	Gebze	2943736	4078563	32	4
+Bostancı Kaya Sitesi	Değirmen Yolu Cad. Bostancı, Kadıköy	2910795	4095950	32	9
+İlkkent Çamlık Sitesi	Reşatbey Sk, Üsküdar	2907764	4102407		9
+Ekşioğlu Çağdaşkent Sitesi	Araç Sk. No:10, Üsküdar	2908348	4101374		9
+Tepepark Loft Sitesi	Balkan Cd. No:42/A, Ümraniye	2912287	4102599		9
+Ada Yakut Sitesi	Kadıköy, Meriç Cad, Küçükbakkalköy, Ataşehir	2911638	4098850		9
+Ataşehir Turkuaz Sitesi	Ataşehir	2912048	4099169		4
+Doğa Konakları Sitesi	Pendik	2925468	4091328	32	4
+Özlenen Model Sitesi	Saray Bosna Cd, Ataşehir	2915947	4099132		9
+Bolu Sanayi Sitesi	Sanayi Sitesi Sokak 6, Bolu	3162590	4073793		9
+Des Sanayi Sitesi	DES 1. Cadde 18, Ümraniye	2918051	4100069		9
+Kafkas Kent Sitesi	"Keçiören, Bağlum Cad, Bağlum"	3285163	4004077		9
+Semt Kocaeli Sitesi	Çayırköy Mah. Korukent Cad. No:18, İzmit	3000331	4080497		9
+Aşiyan Konakları Sitesi	1435. Sokak, Düzce	3115147	4085651		9
+Orkinos Tatil Sitesi	101. Sk, Arsuz	3590238	3642943		4
+Ozakkaya baran sitesi	atılgan sokak Baran Sitesi, Kastamonu	3379963	4140440	32	9
+Osmaniye Fıstıkçılar Sitesi	Osmaniye - Kadirli Yolu	3621048	3712745		9
+Afşin Sanayi Sitesi	Afşinbey Cd. No:118	3695183	3822640	27	9
+İcon Life Sitesi	Karataş Mah, Şahinbey	3735556	3701923		9
+Nizip Sanayi Sitesi	Near E-90, Nizip	3778307	3699746	27	9
+Yaşam Kent Sitesi	"Yasam Kent Sıtesı B Blok, Battalgazi Caddesi 8", Bingöl	4050612	3886678		9
+Seferoğlu İçkale Sitesi	Fırat, Mezopotamya Blv, Kayapınar	4013768	3793456		9
+Yıldızlı Yıldızpark Sitesi	"Konakaltı Caddesi, Yıldızpark Sitesi, Yıldızlı Ortamahalle, Akçaabat"	3961982	4100719	4	9
+Trabzon Sanayi Sitesi	Sanayi̇ Caddesi̇ · Degirmendere, Trabzon, Ortahisar	3975433	4099872	27	9
+Neva Park Sitesi	Bahar Kent, Fatsa	3747663	4105079	32	9
+Dedekent Yaşam Sitesi	Arsin	3991780	4095099		4
+DoĞAn Park SİTesİ	Yeşilkent mah. İstasyon cad. Doğan Park Sitesi, Nusaybin	4122686	3707383		9
+Foça Taş Konakları Sitesi	278 Sok Taş Konakları Sitesi, Foça	2674778	3868357		9
+Flamingo 8 Tatil Sitesi	Erdemli/Mersin	3437935	3664730	32	9
+Mersin Tomuk Ozcansu Sitesi	213. Sokak 9A, Erdemli	3439545	3665496	4	9
+Koytur 1 Sahil Sitesi	Cumhuriyet Koytur2 cad No, D:3, Mezitli	3447134	3670973	32	9
+Mersin Denizhan 2 Sitesi	Menderes Mahallesi Denizhan 2 Sitesi İçi, Mezitli	3452699	3673751	32	9
+Apollon paradise town sitesi	1536. Sokak 39, Manavgat	3140997	3677953	4	9
+Karatas Esentepe Tatil Sitesi	Karatas Esentepe Sahil Sitesi	3535682	3654828	4	9
+Dostlar Tatil Sitesi Kuşadası	Güzelçamlı, Kuşadası	2723683	3771967	4	9
+Vettur Veteriner Hekimler Sitesi	3691. Sk, Didim	2722606	3741160	33	4
+Cebeci Aura 1 Sitesi	Menemen	2704906	3855100	32	4
+Aşağı Kalamış Doğan Sitesi	Aşağı Kalamış, Şarköy	2720471	4064959		9
+Kırmızıtaşlar Şehr-i Alâ Sitesi	Istasyon Mah, Alaşehir	2851579	3836257		9
+Küçük Sanayi Sitesi Cami	305. Sk. 33 A, Ortahisar	3975513	4099992	8	4
+Kumburgaz Derya 2 Sitesi	"Güneş Oto, Nato Yolu Caddesi 255", Büyükçekmece	2843402	4103769	4	9
+Yeni Sanayi Sitesi Luleburgaz	Yeni Sanayi 1. Sokak 12, Lüleburgaz	2737861	4139901	33	9
+Yeni Sanayi Sitesi Luleburgaz	Yeni Sanayi 1. Sokak 12, Lüleburgaz	2737741	4139904	33	9
+Yeni Sanayi Sitesi Çorlu	Puma Çorlu, Gölcük Meydanı Sokak 5/	2784147	4114755		9
+Aymakoop Ayakkabıcılar Sanayi Sitesi	Aymakop Sanayi Sitesi Yolu 1, Başakşehir	2878838	4107970		9
+Simsek Insaat Eftelya Sitesi	Muradiye Mah, Meram	3248433	3785120	4	9
+Keçiborlu Küçük Sanayi Sitesi	Dörtyol Mevkii, Keçiborlu	3030278	3791764	33	9
+Atiker 1. Sanayi Sitesi	Aslım Cad, Karatay	3255753	3791750		9
+Başak Konut Sunhill Sitesi	Tepebaşı	3049441	3978732	4	4
+Şaşmaz Oto Sanayi Sitesi	2470. Sk. NO:2/A, Etimesgut	3271148	3994041	27	4
+Funda Beyaz Evler Sitesi	Turan Güneş Bul 629 Sok, Çankaya	3283768	3984718	4	9
+Manastır 100 Yıl Sitesi	Cumhuriyet Mah, Gemlik	2913342	4044902	4	9
+Pendik Oto Sanayi Sitesi	Yaz Sokak 2F, Pendik	2923598	4088728		9
+Yakacık yeşil vadi sitesi	Rençber Sokak, Kartal	2922510	4092603	32	9
+Villa Belde Sitesi Restaurant	Mimar, Ümraniye	2917797	4103136	1	9
+Ugur Mumcu Mah.anadolu Sitesi'nde	Şeyh Şamil Caddesi 28, Kartal	2921169	4093236	4	9
+Sinpaş Central Life Sitesi	19 Mayıs Cd. No:3, Ümraniye	2916867	4102001	4	9
+Alkent Sitesi-Alkan Yapi	Adapazarı	3039503	4075555	4	4

@@ -1,0 +1,401 @@
+#3_52_76 3_65_79 3_53_80 3_53_77 3_53_76 3_52_80 3_53_81 3_53_83 3_61_73 3_58_73 3_62_73 3_54_76 3_55_75 3_57_81 3_57_80 3_58_75 3_57_82 3_55_82 3_58_82 3_61_75 3_64_75 3_59_78 3_70_74 3_69_77 3_70_73 3_70_77 3_71_77 3_58_81 3_65_82 3_73_75 3_73_80 3_76_75 3_81_74 3_82_75 3_78_79 3_82_79 3_54_75 3_56_74 3_56_82 3_60_79 3_66_79 3_59_80 3_65_80 3_59_81 3_62_82 3_72_82 3_73_79 3_77_74 3_79_82 3_86_76 3_69_73 3_54_77 3_63_82 3_72_73 3_74_74 3_78_77 3_54_82 3_60_81 3_75_81 3_53_79 3_55_79 3_58_80 3_51_80 3_53_78 3_76_76 3_80_80 3_72_74 3_71_81 3_61_77 3_61_79 3_52_79 3_52_78 3_53_82 3_67_72 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_86_79 3_60_72 3_58_72 3_60_73 3_77_82 3_54_80 3_61_76 3_55_78 3_74_79 3_63_81 3_61_74 3_64_73 3_63_73 3_64_72 3_65_72 3_67_81 3_61_82 3_55_81 3_69_79 3_68_72 3_66_73 3_68_73 3_64_79 3_71_83 3_71_73 3_54_74 3_54_73 3_82_74 3_69_81 3_82_77 3_54_79 3_54_78 3_81_82 3_74_82 3_55_74 3_55_76 3_56_76 3_86_77 3_71_74 3_83_75 3_56_75 3_55_77 3_75_82 3_57_76 3_55_80 3_65_75 3_60_75 3_57_78 3_62_76 3_85_78 3_56_80 3_67_82 3_62_81 3_54_83 3_83_82 3_59_74 3_77_81 3_58_74 3_60_74 3_63_75 3_63_74 3_59_75 3_80_75 3_76_81 3_58_77 3_60_76 3_58_78 3_58_79 3_62_77 3_63_76 3_64_76 3_60_78 3_60_77 3_65_76 3_66_74 3_68_75 3_66_76 3_68_76 3_69_75 3_70_76 3_75_74 3_68_77 3_68_78 3_67_79 3_68_79 3_73_82 3_63_80 3_74_81 3_62_80 3_66_80 3_68_80 3_69_80 3_79_77 3_61_81 3_64_82 3_64_81 3_70_82 3_71_72 3_72_72 3_74_73 3_71_80 3_84_77 3_70_81 3_72_78 3_73_81 3_73_76 3_64_83 3_75_75 3_77_75 3_79_74 3_80_73 3_78_75 3_79_79 3_79_76 3_70_84 3_80_77 3_81_77 3_78_80 3_79_81 3_78_82 3_79_80 3_80_81 3_82_82 3_83_78 3_83_79 3_84_74 3_84_80 3_85_77 3_86_78 3_88_79 3_89_75 3_86_81 3_87_75 3_85_82
+Kite	Güvenlik Caddesi 97, Çankaya	3285364	3989881		9
+Kitapsan	Gazi Paşa Bul, Bahri Bey Apt, Seyhan	3532628	3699793	33	9
+Ezgi Kitabevi	İhsaniye Mh. Kristal Çarşı No:7, Barbaros Cd, Nilüfer	2898639	4021240	33	9
+Mancero Kitchen	Cahit Gündüz Cd. No:13, Fethiye	2912011	3663341	1	9
+Yildiz Kitabevi	Şarampol Cd No:159 D:A, Muratpaşa	3069895	3689519	33	9
+Remzi Kitabevi	Etiler Mahallesi Akmerkez, Nisbetiye Cd D:223, Beşiktaş	2902734	4107641	33	9
+Fırat Kitabevi	Fırat Kitapevi, Ulvi Başman Sk. No: 30/A, Karşıyaka	2711728	3845520	33	9
+Kenar Kitabevi	1437. Sk. No:5, Konak	2714418	3843499	33	4
+Liman Kitap	Ufuk Üniversitesi Caddesi 8, Çankaya	3281044	3990890	33	9
+Minteks Kitchen	Nilüfer	2890264	4022043	1	4
+Pegasus Kitabevi	Neşet Ömer Sk. Akmar Pasajı D:11/2, Kadıköy	2902262	4098953	33	9
+Gergedan Kitabevi	Bağdat Cad. Bağdat 268/A, Kadıköy	2906304	4096961	33	9
+Bal Kitabevi	Yıldız Sk. No:7, Bahçelievler	2885810	4100614	33	9
+Galata Kitchen	Tatar Beyi Sk. 9 B, Beyoğlu	2897531	4102578	1	9
+Homer Kitabevi	Yeni Çarşı Cd. No:52, 34433, Beyoğlu	2897832	4103193	33	9
+Nail Kitabevi	İcadiye Cd. No:32, Üsküdar	2903010	4103537	33	9
+Muhsin Kitap	Boğazkesen Cd. 43/A, Beyoğlu	2897987	4102842	33	9
+Rengel Kitabevi	Yokuşbaşı Sk. 23/a, Beyoğlu	2897631	4104192	33	9
+Patika Kitabevi	Adliye Sk. No:7, Artvin	4181683	4117992	2	9
+Reserve Kitchen	Çamlık Blv. No:78, Pamukkale	2908714	3774566	1	9
+Ksidas Kitabevi	Büyükada (Ş.Hatları) Vapur İskelesi İçi, Gülistan Cd. No:4, Adalar	2912820	4087477	33	9
+Altın Kitabevi	DENİZ BANKASI, Doğu Doğu mahallesi, Lokman Hekim Cd. 11/B, Pendik	2923509	4087957	33	9
+Kitap Pastası	Karabaş mah Müneccim Arif Sokak Kısmet Ap D:No:1-1A, İzmit	2993705	4076445	2	9
+Ra Kitabevi	saray çarşısı, Uzun Sk. D:no-5, Ortahisar	3972762	4100471	33	9
+Popeyes Louisiana Kitchen	Barbaros Mahallesi Atatürk Caddesi 17 Burda Avm No: 207 Ffl 048, Çanakkale	2641084	4012345	1	9
+Popeyes Louisiana Kitchen	Aşağı Zaferiye Mahallesi İstak Caddesi No: 6 F/1, Keşan	2662453	4083754	1	9
+Popeyes Louisiana Kitchen	Abdurrahman Mahallesi Talat Paşa Caddesi No: 59 Erasta Avm, Edirne	2657059	4166570	1	9
+Popeyes Louisiana Kitchen	Öğretmenevleri Mahallesi Atatürk Bulvarı No: 64/C, Konyaaltı	3064430	3687633	1	9
+Popeyes Louisiana Kitchen	Fikri Erten Caddesi Fabrikalar Mahallesi özdilek Park Avm Kapı No: 231, Kepez	3067779	3691006	1	9
+Popeyes Louisiana Kitchen	Ölüdeniz Caddesi 34, Fethiye	2913149	3662305	1	9
+Popeyes Louisiana Kitchen	Tahılpazarı Mahallesi şarampol Caddesi No: 88/55, Muratpaşa	3070381	3689313	1	9
+Popeyes Louisiana Kitchen	Fener Mahallesi Tekelioğlu Caddesi 1979 Sokak No: 55, Muratpaşa	3075594	3685241	1	9
+Popeyes Louisiana Kitchen	Sorgun Mahallesi 8096 Sokak No: 5 Gf Blok No: 10 Manavgat Novada Avm	3142530	3678123	1	9
+Popeyes Louisiana Kitchen	Beyaz Evler Mahallesi Akçay Caddesi No: 101 1 K 006 Gaziemir Optimum	2713438	3833836	1	9
+Popeyes Louisiana Kitchen	Kuruçeşme Mah. 203/52 Sokak No 6 B Buca/İzmi̇r	2719349	3837301	1	9
+Popeyes Louisiana Kitchen	Gülhisar Mahallesi Adnan Menderes Bulvarı Kent Meydanı No: 3 A, Efeler	2784398	3784658	1	9
+Popeyes Louisiana Kitchen	Ataköy 1. Kısım Mahallesi Fişekhane Caddesi No: 7 2.Kat, Bakırköy	2887129	4097779	1	9
+Popeyes Louisiana Kitchen	Alaaddin Bey Mahallesi İzmir Yolu Caddesi Bursa özdilek Avm No:, Nilüfer	2891817	4021295	1	9
+Popeyes Louisiana Kitchen	55.Sokak No: 1 Yenişehir, Merkezefendi	2904232	3776033	1	9
+Popeyes Louisiana Kitchen	Cumhuriyet, Gurpinar Road No:1658, 34500, Büyükçekmece	2862710	4101969	1	9
+Popeyes Louisiana Kitchen	Merkez Mahallesi Marmara Caddesi No: 19/3 4, Avcılar	2872198	4098110	1	9
+Popeyes Louisiana Kitchen	Köyaltı Mevkii Merkez Mahallesi Değirmenbahçe Caddesi Kavak Sokak No:, Bahçelievler	2881575	4101181	1	9
+Popeyes Louisiana Kitchen	Taşocağı Yolu Caddesi 7, Bağcılar	2881059	4104813	1	9
+Popeyes Louisiana Kitchen	Alipaşa Mahallesi Salih Omurtak Caddesi Orion Avm No: 119, Çorlu	2783389	4115029	1	9
+Popeyes Louisiana Kitchen	Beştelsiz Mahallesi Prof.Dr. Muammer Aksoy Caddesi No: 30/140 141, Zeytinburnu	2890971	4099518	1	9
+Popeyes Louisiana Kitchen	Ankara Devlet Yolu Haydarpaşa Yönü 4.Km çeçen Sokak Akasya Ticaret, Üsküdar	2905492	4100068	1	9
+Popeyes Louisiana Kitchen	İstiklal Caddesi No: 50 54, Beyoğlu	2898041	4103500	1	9
+Popeyes Louisiana Kitchen	Converse İstanbul, Büyükdere Caddesi 22, Şişli	2899323	4106256	3	9
+Popeyes Louisiana Kitchen	Büyükdere Caddesi No: 181 1.Kat K1 K 042, Şişli	2901193	4107761	1	9
+Popeyes Louisiana Kitchen	Doğan Demircioğlu Caddesi Demokrasi Meydanı No: 21 Mağaza No: 4 çamlık, Pamukkale	2908928	3775371	1	9
+Popeyes Louisiana Kitchen	Bahçelievler Mahallesi 56.Cadde İyaş Park Yaşam Merkezi No: 3 161/A, Isparta	3054445	3778195	1	9
+Popeyes Louisiana Kitchen	Yazır Mahallesi Doç. Dr. Halil ürün Caddesi M1 Avm 22/73, Selçuklu	3249598	3795040	1	9
+Popeyes Louisiana Kitchen	Bedirhan Mahallesi Ataseven Caddesi Kat: 2 No: 234, Selçuklu	3249508	3790527	1	9
+Popeyes Louisiana Kitchen	Akkent Mahallesi Eskişehir Kara Yolu 1.Km Kat: 1 No: 34 35, Kütahya	2999671	3943659	1	9
+Popeyes Louisiana Kitchen	Zi̇nci̇rli̇ Bağlar Mah.öğretmen Bulvari M1 Avm İçi̇ S Eyhan/Adana, Seyhan	3524346	3701720	1	9
+Popeyes Louisiana Kitchen	Bahçelievler Mahallesi Kat: 1 No: 14, Nevşehir	3470929	3863595	1	9
+Popeyes Louisiana Kitchen	Hacı ömer Sabancı Bulvarı No: 28, Yüreğir	3533956	3699086	1	9
+Popeyes Louisiana Kitchen	Mahfesigmaz Mahallesi Turgut özal Bulvarı No: 11/B Meridien Rezidance, Çukurova	3531355	3703365	1	9
+Popeyes Louisiana Kitchen	Konya Yolu Mevlana Bulvarı No: 190/B Taurus Avm No: 411 Balgat, Çankaya	3281165	3988833	1	9
+Popeyes Louisiana Kitchen	Turan Güneş Bulvarı Panora Avm 187/219 Oran, Çankaya	3283409	3984827	1	9
+Popeyes Louisiana Kitchen	Gevher Nesibe Mahallesi İstasyon Caddesi No: 3, Kocasinan	3548628	3872311	1	9
+Popeyes Louisiana Kitchen	Hunat Mahallesi Sivas Bulvarı No: 24/A No: Sf13, Melikgazi	3549728	3872223	1	9
+Popeyes Louisiana Kitchen	Alpaslan Mahallesi Eşref Bitlis Bulvarı No: 10 Kayseri Park Avm, Melikgazi	3551846	3872685	1	9
+Popeyes Louisiana Kitchen	Cami Mahallesi şehitler Caddesi Mağaza No: Zk 004, Tuzla	2931873	4081751	1	9
+Popeyes Louisiana Kitchen	Dış Hatlar Hava Tarafı Asma Kat Ml 1202 Kurtköy, Pendik	2931693	4090807	1	9
+Popeyes Louisiana Kitchen	Yamanlar Mahallesi Alemdağ Caddesi No: 308, Ümraniye	2910624	4102478	1	9
+Popeyes Louisiana Kitchen	Cevizli Mahallesi Tugay Yolu Caddesi No: 69 C Blok, Maltepe	2916666	4091944	1	9
+Popeyes Louisiana Kitchen	Bayır Mahallesi Kıbrıs şehitleri Caddesi, Karabük	3261798	4119646	1	9
+Popeyes Louisiana Kitchen	Hayrullah Mahallesi Eski Otogar Mevkii Piazza Avm No: 22, Onikişubat	3692266	3757015	1	9
+Popeyes Louisiana Kitchen	Yeşilırmak Mahallesi Vali Zekai Gümüşdil Bulvarı Novada Avm No: 3/222, Tokat	3655221	4033062	1	9
+Popeyes Louisiana Kitchen	Yeni Sanayi Mahallesi 2819 Sokak No: 70/228, Adıyaman	3823859	3775089	1	9
+Popeyes Louisiana Kitchen	Turgut özal Mahallesi Mardin Caddesi Havaalanı Yanı No: 30 Movapark, Kızıltepe	4063768	3723690	1	9
+Popeyes Louisiana Kitchen	Pinarbaşi Mah.Turgut özal Bulvari Atatürk, Batman	4112983	3789601	1	9
+Popeyes Louisiana Kitchen	Mimar Sinan Mahallesi Halit Paşa Caddesi No: 151 228 Erzincan Park Avm	3946659	3974785	1	9
+Popeyes Louisiana Kitchen	Lalapaşa Mahallesi Somunoğlu Caddesi No: 83/169, Yakutiye	4125173	3991134	1	9
+La Fallez Kitchen and Bar	Tarık Akıltopu Cd. No:1/3, Muratpaşa	3067152	3688432	1	9
+Sönmez Kitap Kirtasiye	88. Sk. No:15, Muratpaşa	3069812	3689010	33	4
+Harbour Kitchen and Bar	Meydan, Kızılkule Yanı, Alanya	3199877	3653656	1	9
+The King's Kitchen & Bar	Mahallesi, Hasan Akçalıoğlu Cd. 21/D, Alanya	3200988	3654741	1	9
+Mavi Kitchen ve Bar	Fener Cd. No:30, Didim	2724734	3737890	1	9
+Yalicapkini Kitchen and Cafe	Balıkçı barınağı, Yalıkavak mahallesi, çarşı içi caddesi, Çarşı içi, Bodrum	2729307	3710703	2	9
+Jün Taiwanese Kitchen	Sezer Doğan Sokağı No:20/A, Konak	2713874	3842695	1	9
+Pan Kitabevi Ve Cafe	Tiyatro Sk, Karşıyaka	2711835	3845663	2	9
+Z Kitabevi ve Satranç	35220, 1462. Sk. No:32, Konak	2714458	3843782	2	4
+Hayyam Sarap ve Kitabevi	1469. Sk. No:5, Konak	2714290	3843927	33	4
+Çapa Kitabevi Sahaf	61. Sk. No:6, Bornova	2722615	3846391	33	4
+İLE Kitabevi ve Kafe	Emin Anter Bulv, Kıbrıs Şehitleri Cd. Oasis Alışveriş Kültür Ve, Bodrum	2741069	3704057	33	9
+Noir Cafe & Kitchen	Mahallesi, Bandırma	2796960	4035340	1	9
+KITap Cafe Park	Çorlu Kitap Park	2781636	4115585	2	9
+Âşiyan Kitap ve Kahve	Kurşunlu Medrese Sokak 6, Üsküdar	2901642	4102703	2	9
+İBB Atatürk Kitaplığı	Miralay Şefikbey Sk. No:6, Beyoğlu	2898940	4103905	26	9
+Selcuk Kitap Kirtasiye	Yeşilçam Sk. 15/A, Selçuklu	3249030	3791145	33	9
+Uçurtma Kitap&Cafe	Adalar Sokak 23B, Odunpazarı	3051539	3977591	2	9
+Müze de Cafe Kitchen	Akarbaşı Mahallesi Atatürk Bulvarı, Müze Sk. No:64, Odunpazarı	3051350	3976600	2	9
+Dost Kitabevi Yayınları	Karanfil Sokak 11, Çankaya	3285527	3991966	33	9
+Rana Kitap Kirtasiye	Melikgazi	3550879	3872263	33	4
+Allen Kitchen & Cocktail	Bağdat Cad. No: 477/B, Kadıköy	2908715	4095739		9
+Gunce Kitabevi Cafe	Paşaköy Mahallesi D-100 Karayolu Üzeri 14 Burda AVM No:8, D:1, Bolu	3156312	4073172	33	9
+Doubt Kitchen&Bar	Yavuz Sk. No:14, İzmit	2992346	4076251		9
+Eflatun Kitap & Kafe	Atatürk 5. Kısım Bul No: 163, Atakum	3622754	4137068	33	9
+Sinop ikinciel kitapevi	Bostanoğlu Pasajı, Sakarya Cd. No:22, Sinop	3514942	4202642	33	9
+Serüven Kitap ve Cafe	Süleyman Felek Cd. No:46, Altınordu	3787913	4098546	33	9
+Anka Kitap Kafe	1.cadde no:1, Fındıklı	4114281	4127246	2	9
+Petrino Gokceada Hotel and Kitchen	Kadri Üçok Cd. No 43, Gökçeada	2590413	4019249	4	9
+Çorlu Jüpiter Kitap Kafe	Dr. Sabri Bey Sk, Çorlu	2780285	4116085	2	9
+The Ottomans Kitchen Cafe Restaurant	Akbıyık Cd. No:70, Fatih	2897914	4100454	1	9
+Maybe Ist Kitchen and Cocktail	Akarsu Ykş. Sok. No:38, Beyoğlu	2898299	4103089		9
+Asian Kitchen Landscape Restaurant	Cumhuriyet Meydani, Pamukkale	2911983	3791784	1	9
+Affan Kitapçıoğlu Anadolu Lisesi	Affan Kitapçıoğlu Cd, Ortahisar	3971673	4099781	10	9
+When Kitchen & Brasserie Ordu	Düz Mahalle, Süleyman Felek Caddesi No: 31/101 Wyspy Hotel Roof, Altınordu	3787661	4098733	2	9
+Rize Urpak Kitabevi ve Kırtasiye	Kıbrıs Cd. 11/A, Rize	4052112	4102522		9
+Zurafa No203 Kitchen Cocktail Bar	Bağdat Cad. Marmara Apt No:203/A, Kadıköy	2905558	4097389		9
+BKM Kitap Kafe - İstanbul Yolu	İstanbul Caddesi 325, Osmangazi	2905982	4021933	33	9
+Yaban Adımlar Kitap Kafe Atölye	Adliye Cd. No: 14/B, Gebze	2943390	4079611	33	9
+Türkiye İş Bankası Kültür Yayınları Karşıyaka Kitabevi	Tuna Mahallesi Cemal Gürsel Caddesi No:218, İzmir	2711980	3845539	33	9
+Yaykoop Kadıköy Kitabevi/Antika Kitap Kafe	Caferağa, Tellalzade Sk.,Kadıköy	2902627	4098924	2	9
+Selamet Kitap Kırtasiye Oyuncak Promosyon Dijital Baskı	Necip Bey Cd. No:55/A, İlkadım	3633117	4129642	33	9
+Kitapsan	Pektaş Statü, Ali Kaya Mutlu Cad. 3, Çevre Yolu 32/AC A blok, Yenişehir	3457821	3679787	33	9
+Kitapsan	Güzelyalı Mahallesi Turgut Özal Bulvarı No:78 Akçeli3, Apt No: 78, Çukurova	3530589	3704636	33	9
+Kitapci	140. Sk. No:20 D:B, Nazilli	2832364	3791677	33	4
+Gölge Kitabevi	Tarla Sk. 30/A, Çanakkale	2640308	4014836	33	9
+Kitap Kafe	Hatip Sk. Titiz Sitesi, No:1, Yenişehir	2965232	4027265	2	9
+Penguen Kitabevi	Tatlıkuyu Mahallesi Güney Yanyol Cad, Gebze Center No:310	2944184	4079562	33	9
+Penguen Kitabevi	Şemsettin Günaltay Cd. No:157, Kadıköy	2908234	4097300	33	9
+Kitchen Restaurant	142. Sk. No:5, Kemer	3056681	3659921	1	4
+Famous Kitchen	Hesapçı Sk. No:56, Muratpaşa	3070612	3688305		9
+Soul Of Kitchen	Ahmet Tokuş Blv. No:44, Alanya	3201057	3654367	1	9
+Remzi Kitabevi	Rumeli Cd. No:44, Şişli	2898916	4105319	33	9
+Remzi Kitabevi	Koru Sk. No:2 D:79, Beşiktaş	2901703	4106695	33	9
+Remzi Kitabevi	Söğütözü Cd. No:6, Yenimahalle	3280933	3991236	33	9
+KitapçıDayım Kitabevi	Donanmacı Mahallesi, Şükran Kurdakul Sk. 18-B, Karşıyaka	2711702	3845627	33	9
+Doğan Kitabevi	1440. Sk. No:3 D:F, Konak	2714318	3843555	33	4
+Yakın Kitabevi	1464. Sk. 6/A, Konak	2714380	3843829	33	4
+Cemal Kitabevi	Mithatpaşa Cd. No:364, Konak	2711831	3840965	33	9
+Ardic Kitabevi	Kızılay Yüksel Cad. Gülsan Apt. No:8 D:10-11 Konur Sokak ile Yüksel, Çankaya	3285583	3991926	33	9
+Ardıç Kitabevi	Aşık Veysel Blv. 11.B, Melikgazi	3552528	3872960	33	9
+Kipos Kitchen	58. Sk. No:1A, Bornova	2722372	3846533	2	4
+Özgür Kitabevi	Yeni Mahalle Paşa Camii Geçidi Sokak No No:3, Tire	2773287	3808860	33	9
+Ayraç Kitabevi	Türkocağı Cd. No:20, Nazilli	2832619	3791553	33	9
+Ayraç Kitabevi	Merkez, Çınar Sk. No:8, Isparta	3055554	3776589	33	9
+Kitebase Gökova	Uçurtma Sörfü Sahili, Ula	2832962	3703892	10	9
+Utopya Kitap	Dr. Rüştü Özüt Cd. NO:19, Karacabey	2835818	4021661	33	9
+Planie Kitchen	Doğa Parkı Cd K Blok No:8, Avcılar	2869719	4106333	1	9
+Waffle Kitchen	Mehmet Akif Cd. No:18, Düzce	3115602	4084315	33	9
+Merter Kitabevi	Gündoğdu Sokak 20A, Güngören	2888656	4100514	33	9
+Kafdağı Kitabevi	Olivium 15, Zeytinburnu	2891034	4099480	33	9
+Zeytinburnu Kitapçısı	Hamam Çk. 4-9, Zeytinburnu	2891965	4101499	33	9
+Istanbul Kitapcısı	Rıhtım Eczanesı, Söğütlüçeşme Caddesi 27, Kadıköy	2902312	4099282	33	9
+Kamo Kitabevi	Osmanağa Mah. General Asım Gündüz Cad Yeğiner İş Merkezi (Kafkas, Kadıköy	2902841	4098714	33	9
+Moda Kitap	Kazasker Sokak 12, Kadıköy	2902728	4099002	33	9
+Imge Kitabevi	Konur Sok. No: 17, Çankaya	3285657	3991809	33	9
+Legal Kitabevi	Mühürdar Cd. No:65, Kadıköy	2902304	4098835	33	9
+Tarihci Kitabevi	Moda Cd. 104/A, Kadıköy	2902482	4098532	33	9
+Insan Kitap	İstiklal Cd. No:96, Beyoğlu	2897712	4103350	33	9
+Kitap & Kahve	Paşalimanı Caddesi 48, Üsküdar	2901994	4103076	2	9
+Plus Kitchen	Koru Sk. No:2, Beşiktaş	2901641	4106702	2	9
+Mephisto Kitabevi	İstiklal Cd. No:125, Beyoğlu	2897959	4103435	33	9
+Semerkant Kitabevi	Süslü Saksı Sk. No:5, Beyoğlu	2898131	4103616	33	9
+Karçığ Kitchen	Çiftçiler Sk. No:3/B, Beyoğlu	2896083	4104393		9
+Kita's Cafe	Cumhuriyet Mah. Hekim Sk. No:4-100 Öger Residence Dükkan 1 Bomonti, Şişli	2898029	4105569	1	9
+Dante Kitabevi	Emniyet evleri mahallesi, Yeniçeri Sk. no 18/A 4, Kağıthane	2900529	4108765	33	9
+Yeniköy Kitapçısı	Keresteci Zühtü Sk. No:15, Sarıyer	2906691	4111850	33	9
+Tekin kitapevi	Şerafettin Cd. Şerafettin İş Hanı No:26/A, Karatay	3249875	3787313	33	9
+Little Kitchen	İsmet İnönü-1 Blv No:139, Tepebaşı	3050237	3978394	1	9
+Little Kitchen	Muhsin Yazıcıoğlu Cd. No:3, Çankaya	3280454	3990941	1	9
+Pita Kitchen	Atatürk Blv. no14, Kütahya	2998726	3942152	1	9
+Ada Kitap	2432. Cd. No:192, Çankaya	3268596	3988255	33	4
+Kahve Kitap	No:17 Alsaray İş Merkez. Zemin Kat No:32, Karasoku Mahallesi, Postane, Seyhan	3532658	3698562	33	9
+Pal's Kitchen	Hacı İsmail Efendi Sk. no: 15, Nevşehir	3483027	3864164	2	9
+Anatolian Kitchen	Müze Cd, Nevşehir	3482952	3864280	1	9
+Soffy's Kitchen	Camii Sokak 18, Nevşehir	3482825	3864236	1	9
+Tebeşir Kitabevi	KİTAP HEDİYELİK EŞYA BİLGİSAYAR MALZEMELERİ, TE5İR KIRTASİYE, TEBEŞİR, Çankaya	3283400	3987439	33	9
+Turhan Kitabevi	Yüksel Cd. No:8 D:B, Çankaya	3285594	3991928	33	9
+Kıtırcık Pide	Çalım Sk. No:3, Altındağ	3290046	3995626	1	9
+Gunduz Kitabevi	413. Sk. 5/A, Yenimahalle	3279539	3996471	33	4
+Önce Kitap	Atatürk Cd. 311a, Rize	4052082	4102435	33	9
+Popeyes Louisiana Kitchen	Kadriye Mahallesi Atatürk Caddesi No: 104/5 Bağımsız Bölüm No: 202, Serik	3100500	3687614	1	9
+Popeyes Louisiana Kitchen	Mithatpaşa Caddesi No: 28 Kat: 2 B Blok No: 104, Balçova	2705330	3839482	1	9
+Popeyes Louisiana Kitchen	Camikebir Mahallesi Kahramanlar Caddesi No: 15 Kuşadası Pasaj Akdoğan	2725871	3785881	1	9
+Popeyes Louisiana Kitchen	Yeşilova Mahallesi 4174 Sokak B1 B2 Point Bornova Avm 213 64	2721033	3843109	1	9
+Popeyes Louisiana Kitchen	Eşrefpaşa Mahallesi Eşrefpaşa Caddesi No: 408, Konak	2712916	3840347	1	9
+Popeyes Louisiana Kitchen	Ilıcabaş Mevkii Demir Yolu 19.Kilometre No: F/06, Efeler	2786066	3784659	1	9
+Popeyes Louisiana Kitchen	Kötekli̇ Mah. 292 Sok. No:18/A, Menteşe	2838017	3716806	1	9
+Popeyes Louisiana Kitchen	Dumlupınar Mahallesi Atatürk Bulvarı No: 7/39, Nilüfer	2884457	4022695	1	9
+Popeyes Louisiana Kitchen	Adalet Mah. Hasan Gönüllü Bulv. No :60, Merkezefendi	2902034	3777854	1	9
+Popeyes Louisiana Kitchen	Zafer Mahallesi Doğan Araslı Bulvarı No: 79 1 Mağaza No: 183, Esenyurt	2868682	4101993	1	9
+Popeyes Louisiana Kitchen	Tevfik Bey Mahallesi Halkalı Caddesi No: 132 Kat: 2 Mağaza No: 70, Küçükçekmece	2879750	4100718	1	9
+Popeyes Louisiana Kitchen	Yeni Mahalle General Ali İhsan Türkan Caddesi No: 34/12, Silivri	2825154	4107673	1	9
+Popeyes Louisiana Kitchen	Güven Mahallesi Eski Londra Asfaltı No: 89, Güngören	2887812	4101593	1	9
+Popeyes Louisiana Kitchen	Topçular Mahallesi Osmangazi Caddesi 6/2 Kat: 1 No: 144, Eyüpsultan	2892073	4103538	1	9
+Popeyes Louisiana Kitchen	Osman Ağa Mahallesi Halit Ağa Caddesi No: 29/1, Kadıköy	2902915	4099224	1	9
+Popeyes Louisiana Kitchen	Yunus Emre Mah. Lütfi̇ Aykaç Bul. No: 80 I / 223, Sultangazi	2890315	4109269	1	9
+Popeyes Louisiana Kitchen	Göktürk Mahallesi̇ Beledi̇ye Caddesi̇ No:19/A, Eyüpsultan	2888546	4117965	1	9
+Popeyes Louisiana Kitchen	Yeşilpınar Mahallesi şehit Metin Kaya Sokak No: 11 Vialand Avm No: 2, Eyüpsultan	2892352	4107465	1	9
+Popeyes Louisiana Kitchen	Merkez Mahalle Cendere Caddesi No: 48 Kat: 3 Kapı No: 111, Kağıthane	2898168	4108604	1	9
+Popeyes Louisiana Kitchen	Ortaköy Mahallesi Zorlu Center Avm No: Av B: 1035 Zincirlikuyu, Beşiktaş	2901651	4106657	1	9
+Popeyes Louisiana Kitchen	Çamlıca Mahallesi Gülperi Sokak Neo Alışveriş Merkezi No: 1/128, Tepebaşı	3047837	3978048	1	9
+Popeyes Louisiana Kitchen	Macun Mah. Fati̇h Sultan Mehmet Bulv. A Ci̇ty Avm No:244/217, Yenimahalle	3276262	3994613	1	9
+Popeyes Louisiana Kitchen	Şeker Mahallesi Osman Kavuncu Bulvarı No: 364/38, Kocasinan	3539801	3875023	1	9
+Popeyes Louisiana Kitchen	Gesi̇ Fati̇h Mah.Gün Sazak Cad.No:65 / 1 B20, Melikgazi	3560613	3878629	1	9
+Popeyes Louisiana Kitchen	Erenler Mahallesi Bağdat Caddesi No: 1/25&26, Yahşihan	3348244	3985545	1	9
+Popeyes Louisiana Kitchen	Akşemsettin Mahallesi Doğukent Caddesi No: 213/A Restorant No: 2 K 177, Mamak	3293424	3988782	1	9
+Popeyes Louisiana Kitchen	Süleymanbey Mahallesi Cengiz Koçal Caddesi 77100, Yalova	2927731	4065873	1	9
+Popeyes Louisiana Kitchen	Osmaniye Mahallesi Altay Caddesi No: 2, İnegöl	2951056	4008603	1	9
+Popeyes Louisiana Kitchen	Hacı Halil Mahallesi İsmet Paşa Caddesi No: 25, Gebze	2944250	4079566	1	9
+Popeyes Louisiana Kitchen	İçerenköy Mah. çayir Caddesi̇ No:1, Ataşehir	2909939	4098036	1	9
+Popeyes Louisiana Kitchen	Emin Ali Paşa Caddesi C Blok No: 126/A Bostancı, Kadıköy	2909977	4095575	1	9
+Popeyes Louisiana Kitchen	Tatlısu Mah. çetin Cad. No:76/A, Ümraniye	2913941	4099746	1	9
+Popeyes Louisiana Kitchen	Abdurrahmangazi Mahallesi Fatih Bulvarı No: 67 Kat: 3 Mağaza No: 20, Sultanbeyli	2925597	4096942	1	9
+Popeyes Louisiana Kitchen	Balıkhisar Mahallesi Esenboğa Havaalanı Girişi 06970, Akyurt	3299553	4011529	1	9
+Popeyes Louisiana Kitchen	Kaptan Mahallesi Akasyalar Caddesi No: 24, İzmit	2997667	4076652	1	9
+Popeyes Louisiana Kitchen	Ereylin Avm Müftü Mahallesi Erdemir Caddesi No: 160 Mağaza No: 65 66, Ereğli	3143683	4127201	1	9
+Popeyes Louisiana Kitchen	Kale Mah.19 Mayıs Bul.Bulvar Avm Sitesi No:17/1, İlkadım	3633377	4128910	1	9
+Popeyes Louisiana Kitchen	Gültepe Mahallesi Farabi Caddesi No: 22/10 Sivas Park Prime Mall Avm	3699275	3973006	1	9
+Popeyes Louisiana Kitchen	Bamyasuyu Mahallesi çanakkale 18 Mart Caddesi Dış Kapı No: 6 İç Kapı, Haliliye	3879543	3716388	1	9
+Popeyes Louisiana Kitchen	Gülbaharhatun Mahallesi İnönü Caddesi No: 8 3.Kat 97 98 Varlıbaş Avm, Ortahisar	3971595	4100531	1	9
+Popeyes Louisiana Kitchen	100. Yıl Parkı Yanı 1.Blok 07 Nolu Mağaza, Ortahisar	3976116	4100008	1	9
+Popeyes Louisiana Kitchen	Muratpaşa Mahallesi Cumhuriyet Caddesi Palerium Avm, Yakutiye	4126977	3990561	1	9
+Popeyes Louisiana Kitchen	Serhat Mahallesi Cumhuriyet Caddesi No: 147 2 K/18 Van Park Avm, İpekyolu	4339346	3849287	1	9
+İşler Kitabevi Marmaris	Hasan Işık Cd. No:14, Marmaris	2826406	3685250	33	9
+Raca Kitchen&Bar	Söğüt Sokak no 102 / 1, Marmaris	2818689	3694088	1	9
+Scarlet Kitchen Bistro	175. Sk. no:4/A, Ortaca	2876744	3683664	1	4
+Eray Kitap Kırtasiye	Atatürk Blv. No:117/B, Ortaca	2876818	3683754	33	9
+Holly Pub & Kitchen	Belediye Cd. No:132/A D:1, Konyaaltı	3063604	3686312		9
+Minimal Kitap Cafe	3819. Sokak 4, Kepez	3066216	3690782	2	9
+Büyükev Pub & Kitchen	96. Sk. No:12, Fethiye	2911028	3662121		4
+Dila's Kitchen Bar	Ovacık Cd. No:81, Fethiye	2915159	3657360	1	9
+Gobu Coffee & Kitchen	Meltem Blv. 22/A, Muratpaşa	3066730	3689288	2	9
+Konya6 Kitap Kırtasiye	1420. Sk. No:17/B, Konyaaltı	3062501	3689207	33	4
+Kitir Unlu Mamulleri	Perge Blv. No:64/A, Muratpaşa	3073471	3687671	33	9
+Bruschetta Coffee & Kitchen	Barınaklar Blv. 47/A no:1, Muratpaşa	3076873	3685180	1	9
+Center Kitchen & Bar	Uygun Center, Çon Sokak No:1/G, Alanya	3200295	3654512	1	9
+Turkuaz Kitap & Kirtasiye	Orman İşletme Sk. No:60, Mut	3343911	3664248	33	9
+Çukurova Kiteboard Akademi	Akdeniz, küme evler No:137, Yumurtalık	3565821	3676201	24	9
+Siso Pub & Kitchen	Altınkum mahallesi yalı caddesi, 7. Sk. no=4 D:a, Didim	2727931	3735635	1	9
+KITCHEN by Osman Sezener	Balyek Cd. No 5A, Bodrum	2731100	3711489	3	9
+Antik Sahaf Kitabevi	3512. Sk. 8/B, Tarsus	3488851	3691670	33	4
+Mono Litera Kitabevi	1735. Sk. No:149/A, Karşıyaka	2710214	3845762	33	4
+Han Kitap&Kahve	Akasya Sokak 8, Malkara	2689778	4088690		9
+Salt Coffee&Kitchen	Salt Coffee & Kitchen, İsmetpaşa Mah. Atatürk Cad. Atatürk Meydanı, Dikili	2688772	3907083	2	9
+Belki Kitabevi Sahaf	Mahmut Esat Bozkurt Cd. 36 D, Konak	2714536	3843666	33	9
+Jovi Kitchen Meyhane	Kızılay Cd. no7, Milas	2778097	3731545	1	9
+40HAN Kitap Kafe	Cumhuriyet Cd, Milas	2778071	3731217	2	9
+Tercih kitabevi AYDIN	Gençlik Caddesi 19A, Efeler	2783888	3784949	33	9
+Elpa Kitap Kırtasiye	Ortaç Sk. 6 / B iç kapı no 5, Ödemiş	2798567	3823198	33	9
+Hedef Kitap Kırtasiye	Selçuklu Mah. Dr. Sait Bulvarı No : 40/A Tekzen İlerisi, Onikişubat	3689245	3759070	33	9
+Antares Kitap & Kahve	Bursa Cd. No:172, Mustafakemalpaşa	2840108	4004136	33	9
+Notet Kırtasiye & Kitap	Doğan Avcıoğlu Cd. 2A, Nilüfer	2892549	4021840	33	9
+Kitap Evi Otel	5. Kavaklı Sokak 19, Osmangazi	2831050	4107826	4	9
+Eylül Kitap Kırtasiye	Bilginler Cad. No:159, Nilüfer	2895908	4020385	33	9
+Kıdemli Kırtasiye Kitabevi	İlhami Soysal Blv. No:5, Pendik	2923716	4087815	33	9
+Beyaz Adam Kitabevi	Cevizlik İstanbul Caddesi, Hafız Çk. No:4, Bakırköy	2887507	4097836	33	9
+İstanbul Kitap Kahve	Halıcılar Cd. No: 72, Fatih	2894486	4101631	2	9
+Lina Anatolian Kitchen	45 Meclis-i Mebusan Caddesi, Beyoğlu	2898832	4103022	1	9
+Meva Kitap & Kafe	Selmanağa Çeşmesi Sok. No:3, Üsküdar	2901622	4102638	2	9
+Istanbul Kitchen Academy	Boğazkesen Cd. No:41, Beyoğlu	2897992	4102833	10	9
+Erciyes Kitabevi and Cafe	Sıraselviler Cd. No:32/2, Beyoğlu	2898418	4103360	2	9
+Volkan Kitap Kırtasiye	74. Sk. 55/B, Zeytinburnu	2889925	4099413	33	4
+Heybem Kitap Kahve	Vezir Tekkesi Sk. No: 2/1, Eyüpsultan	2893025	4104584	2	9
+Yalvac Abi Kitabevi	Tunaman Çarşısı, Teşvikiye Valikonağı Caddesi, Akkavak Sok. D:24, Şişli	2899307	4105136	33	9
+Eylül Kitabevi ve Sahaf	Cemal Sahir Sokak 25A, Şişli	2900084	4106871	33	9
+Hilal Kitap Kırtasiye	Cumhuriyet Cd. No:169, Gölhisar	2950937	3714649	33	9
+Anadolu Kitabevi Kırtasiye	185. Sk, Acıpayam	2935138	3742760		4
+Kafka Kitap & Kafe	6061. Sk. No:4, Pamukkale	2909598	3774390	2	4
+Gökçe Kitabevi Yayınevi	Bursa Cd. No:117, Pamukkale	2910406	3774443	33	9
+Pinoli Italian Kitchen	Bıyıklı Mehmet Paşa Sk. Aslanlı Apt. No 1/1 Etiler Çamlık Mevii, Beşiktaş	2903539	4108075	1	9
+DKM Kitap Kırtasiye	Merkezefendi	2908699	3777393	33	4
+Palto Kitap & Kahve	Havuzlu Sk. No:11/A, Meram	3245583	3786922	2	9
+Olbia Kitap & Cafe	Ulu Konak Sk. No:1, Meram	3245561	3786597	2	9
+Teknik Kitap Kırtasiye	İstiklal Cd. No:128 D:C, Pamukkale	2909661	3776631	33	9
+Antre Gurme Kitchen	Isparta	3056534	3778128	1	4
+Usak Kitap Market	Hakkı Yağcı Cd. no:20, Uşak	2940375	3867609	33	9
+Adımlar Kitap & Kafe	Hoşnudiye İsmet İnönü 1 Caddesi, porsuk çayı yanı No:17, Tepebaşı	3051675	3977728	33	9
+Insancil Sahaf Kitabevi	Yeşiltepe Sk. 24/A, Odunpazarı	3051455	3977380	33	9
+Ataol Behramoğlu Kitaplığı	Paşa, Odunpazarı	3052325	3976395	26	9
+Mahal Karma Kitchen	Demir apartmanı, 62030. Sk. No: 8/A, Seyhan	3532565	3699839	1	9
+Organic Cave Kitchen	Organik Şarap Evi, Ali Çavuş Sokak 12, Nevşehir	3482965	3864101		9
+Nas Kitchen - Türkmenbaşı	Huzurevleri Mahallesi, 77201 Sokak, Yücel Yapı 5, 1/1D, Çukurova	3527363	3704437	33	9
+Hoya Coffee and Kitchen	Çiğdem Mah. Ortadoğu Konutları 1588.sok. No:33 ODTÜ A4 Giriş Kapısı, Çankaya	3279623	3988986	2	9
+Palme Kitabevi Gölbaşı	Cemal Gürsel Caddesi, 275. Sk. No:8/c, Gölbaşı	3280859	3979072	33	9
+Seyfi Kıtabevi ve Kırtasiye	İlker 752.cd, Dikmen, Dikmen Cd NO:29, Çankaya	3284021	3987431	33	9
+NaİF KİTabevİ Cafe	Yüksel Cd. No:8, Çankaya	3285573	3991912	2	9
+Öncü Kitap Kafe	Otak Sk. No:14, Kocasinan	3548743	3872485	2	9
+Erhan Kitap Kirtasiye	Kadir Has Cd. No:125, Kocasinan	3549244	3875766	33	9
+mazi kitap kafe	Birkan Sk, Kocasinan	3549473	3872430	2	9
+Mamazara Coffee Kitchen	35. Cadde No:14, Çankaya	3282486	3993195	2	9
+Tekne Kitap Kahve	Ataç-1 Sk. No:26, Çankaya	3285882	3992397	3	9
+Kitap Dünyası Kartal	Et ve Balık Kurumu, Spor Caddesi 10A, Kartal	2919063	4089083	33	9
+Özgürlük Kitap Kırtasiye	619/2. Sk. 19/A, Gebze	2941356	4079271	33	4
+Aydemir Kırtasiye ve Kitap	Bosna Blv. No:117/A, Sultanbeyli	2926608	4098124	33	9
+Kıtmir Pet Kuaför	Saray Cd. No:70-72 A, Çekmeköy	2923921	4104695	33	9
+Hub Coffee and Kitchen	Belde Apartmanı, Belde Sk. No:6/A, İzmit	2993397	4076259	2	9
+Kitap Otağı Yayınevi	Kurtuluş Mahallesi Şehit Polis Murat Kaya Caddesi No: 6 No: 6 3C, İskenderun	3617076	3658541		9
+Yenbu Kitap Kırtasiye	Kürşat Tüzmen Blv. No: 21, Şehitkamil	3733340	3707555	33	9
+Door Coffee and Kitchen	Hafız Mustafa Cd. No:36 B Blok İç Kapı No:9, Merzifon	3544590	4087360	2	9
+Çilek Kitap Kırtasiye	Çetin Emeç Cd. No:104, Şehitkamil	3736625	3709129	33	9
+Fidan Kitap Kahve	Şehit İbrahim Tanrıverdi Sanat Sok No:6 D:C, Battalgazi	3829166	3834819	33	9
+Piraye Kitap Kafe	Atatürk Blv 18 A, Haliliye	3879373	3716417	2	9
+Viyan Kitap Cafe	Tepebaşı mahallesi Endüstri meslek lisesi karşısı Viyan Kitap Cafe, Kızıltepe	4059381	3718960	33	9
+Mawa Kitap Kafe	Hastane Caddesi 63, Kızıltepe	4059513	3718900	2	9
+Hotel Kit Tur	Arifbey Cd. No:2, Giresun	3838565	4091739	4	9
+Urla kite center-Turkey	12083 sokak, Gülbahçe	2665338	3833120		9
+81 Kite Club Ayvalik	Zübeyde Hanım Cd. No:137, Ayvalık	2676561	3936810	24	9
+Aytaç Kitap Kırtasiye Oyuncak	Mahallesi, Şükrü Paşa, Hoca Ahmet Yesevi Cd. No:43, Edirne	2658567	4167144	33	9
+ÖZgÜN KİTap KirtasİYe Narlidere	Güngören Cd. 46/A, Narlıdere	2701356	3839354	33	9
+Kit-Vak Konuk Evi	İnciraltı Mah, Balçova	2703176	3839427	4	9
+Kapı46 Hostel Pub and Kitchen	Atatürk Cd. no:46, Bodrum	2730309	3710260	4	9
+Kozalak Kultur Kitap ve Kafe	120. Sk. No:8/B, Buca	2716962	3839005	2	4
+İzmak Industrial Kitchen Equipments	1140. Sokak, Gaziemir	2717431	3831011		9
+Kum Kitabevi Cafe Kirtasiye	30 Ağustos Mh 7112 Sokak No:2/30 Egekent 2, Menemen	2704473	3855475	2	9
+Akasya Park Coffee&kitchen	Kayalık Sk. No:2, Bergama	2718619	3912189	2	9
+Green Love Kitap Kirtasiye	Aydın Cd. No:89/B, Söke	2741006	3775901	33	9
+İşler Kitabevi Yunus Emre	Kenzi Cd. No:17, Yunusemre	2742088	3861498	33	9
+BKM Kitap Kafe - Özlüce	A. Taner Kışlalı Bulvarı 17, Nilüfer	2891435	4022209	33	9
+BKM Kitap Kırtasiye Kafe	İnönü Caddesi 13, Osmangazi	2906808	4018261	33	9
+Harf Kırtasiye Kitap Teknoloji	Tuna Cd. 161E, Nilüfer	2898211	4022425	33	9
+The Roof Kingdom Kitchen and Bar	Beylikdüzü	2865770	4096387	1	4
+Mayapaz Industrial Kitchen Equipments	Kavaklı Cd. No:17/A, Beylikdüzü	2865298	4098936	1	9
+Fırat Kitabevi Kırtasiye Oyuncak	Hasan Ali Yücel Cd. NO:17, Çorlu	2781923	4114878	33	9
+Old Balat Cafe and Kitchen	Vodina Cd. No:56, Fatih	2894940	4103091	3	9
+Baran Ottoman Kitchen Restaurant	Işıltı Sk. No:6, Fatih	2897439	4100807	1	9
+Istanbul Kitapcisi Besiktas Subesi	İskele Cd. No:16 D:1, Beşiktaş	2900702	4104123	33	9
+Visorante Kitchen & Bar Ortaköy	Dereboyu Cd. No:10, Beşiktaş	2902623	4104930	1	9
+Alina Sushi Asian Kitchen	Sanayi mahallesi Atatürk Bulvarı Centrum garden avm, Isparta	3056464	3778154	1	9
+Fosil Eski Kitap Evi	Tatlı Sk, Tepebaşı	3052544	3977654	33	9
+Altunbaş Kitap Dağıtım Deposu	Söğütlüçayır Caddesi 39, Üsküdar	2908522	4101464	33	9
+Bilge Barista Kahve&Kitap	Tabaklar Cd. 16/A, Beypazarı	3191067	4015096	2	9
+Don Kişot Kitap Cafe	İzzet Baysal Caddesi 24, Bolu	3160185	4073051	2	9
+Emir Kitap Kırtasiye Oyuncak	Nergiz Sk. No 1, Safranbolu	3267494	4124588	33	9
+Editör Kafe Kitap Sanat	Mansur Bayram Cd. No:24 D:26, Düzce	3115850	4084179	2	9
+Umut Kitap Ve Sanat Evi	Abdullah Edip Cd, Şahinbey	3737875	3706104	33	9
+Gunes Kitap Kırtasiye Batman	Eflatun Caddesi 61, Batman	4113205	3791687	33	9
+Arkadas Ofis Kitap Kirtasiye	Fatih Sultan Mehmet Cd. No:22/A, Akçaabat	3960666	4101217	33	9
+Akoluk Kitap & Edward's Coffee	Pelitli İpek Sokak 26/a, Ortahisar	3979510	4099137		9
+IL Ponte Italian Kitchen & Bar	Atatürk Cd. No: 74, Fethiye	2915173	3657768	1	9
+Ada Kitap Kırtasiye ve Müzik Aletleri	Karaova Sok No:6/2-1, Kuşadası	2727689	3780958	33	9
+Penguen Kitabevi & Coffee Roaster Alsancak	Kıbrıs Şehitleri Cd. No:144, Konak	2714412	3844073	33	9
+Varuna Memphis Cafe&Kitchen SÜMER	Çuha Sokak 19, Odunpazarı	3049606	3976268	2	9
+Gezi Kitap Kırtasiye Fotokopi Bilgisayar	Muhsin Yazıcıoğlu Caddesi 24, Ilgın	3191713	3828132	33	9
+Pera Kafe Kitap ve Parti Evi	Pera Mista, Şakacı Sk. No:21-23, Kadıköy	2909316	4096872		9
+Iğdır Tozlu Raf Kitap Kafe	Bağlar Mah, Iğdır	4403366	3992822	33	9
+Urla Sail Academy Urla Kite Academy	İçmeler Caddesi 108, Urla	2668970	3831076	24	9
+Totofit Sport Center/toot cafe kitchen	Atatürk mahallesi abdiipekci caddesi, mahAbdi İpekçi Caddesi mevlana, Edirne	2659359	4167185	24	9
+Hai Hai Sushi Bar & Asian Kitchen	Bestekar Yusuf Nalkesen Sok. 34/A, Karşıyaka	2709638	3846070	1	9
+Ege Üniversitesi Kağıt ve Kitap Sanatları Müzesi	Gençlik Cd. No:4, Bornova	2721858	3846208	21	9
+Nezih Kitap Kırtasiye Sanayi Ve Ticaret A S	Ahmet Tevfik İleri Caddesi 17, Ümraniye	2911241	4102864		9
+K12 Kitap Kırtasiye Oyuncak Nizip Şubesi	Kanuni Sultan Süleyman Bulvari no 22/A, Nizip	3781056	3701728	33	9
+Türkiye İş Bankası Kültür Yayınları Ulus Müze Kitabevi	Hacı Bayram Mahallesi Çam Sokak No:3, Ankara	3285497	3994261	33	9
+Åžerifali KÃ¼Ã§Ã¼k Kitap Anaokulu	Elmalı Sk. No:122, Ümraniye	2912757	4100301	10	9
+Temel Yapa Cocuk Gazikent Sube Kitap Kirtasiye Oyuncak	27046. Sk. Pınar Apt No:15 No 25 c, Şehitkamil	3742429	3709018	33	9
+Kitapsan	Silifke Cd. 52/A, Akdeniz	3462424	3679440	33	9
+By Kitchen	Pınar Caddesi 88, Bornova	2725791	3843572	33	9
+Kitapeli	Kuyumcular Cd. No: 24/A, Kırklareli	2722334	4173497		9
+Kitapça	Bayındır-2 Sk. 50/A, Çankaya	3285861	3991903	2	9
+Kitaphane	Çarşamba Cd. No: 74/C, Terme	3696759	4121095	33	9
+Ezop Kitabevi	193. Sk. 8 B, Foça	2675589	3866854	33	4
+Katres Kitchen	Ildır Gazi Mustafa Kemal Caddesi 15, Çeşme	2647759	3838243	1	9
+İşler Kitabevleri	Handan Sok. NO:12/10, Battalgazi	3831650	3834736	33	9
+İşler Kitabevleri	Şair Zihni Cd. NO:16, Bayburt	4022605	4025984	33	9
+Artı Kitabevi	İlhami Ertem Caddesi 51/a, Edirne	2658800	4166304	33	9
+Nobel Kitabevi	Derya İş Merkezi, Rıhtım Cd. No:7, Kadıköy	2902498	4099362	33	9
+Kitap Kafe	Adnan Menderes Nutuk Parkı, Tarsus	3488107	3691952	2	9
+Terra Kitchen	Orjin İş Merkezi, Zemin Kat/Sarıyer İstanbul TR, Eski Büyükdere Cd.	2901913	4110876	1	9
+Yıldız Kitabevi	1261. Sokak 3A, Muratpaşa	3071217	3688731	33	9
+İşler Kitabevi	Bayír mahallesi menderes caddesi çebioğlu twin towers no/2 karabuk	3261781	4119527	33	9
+Stay Kitchen	Sadullahoğlu Sk. No:31, Alanya	3203286	3654177	1	9
+Derya's Kitchen	5225. Sk. No:7, Akdeniz	3463152	3680262	1	4
+Robin Kitabevi	Caher Dudayev Blv No:26/H, Karşıyaka	2707039	3847507	2	9
+Fırat Kitabevi	Belsa Plaza İş Merkezi 5-6 Blok D:91, İzmit	2992752	4076327	33	9
+Murano's Kitchen	The Alsancak Apt, Ümran Baradan Sokak No:7 A, Konak	2713935	3843194	1	9
+Atatürk Kitaplığı	Bornova	2721803	3846398	26	4
+Palme Kitabevi	Ankara Cd. No:259/c, Bornova	2721447	3845903	33	9
+Sıla Kitabevi	Kızılay Cd. No:24/B, Efeler	2783854	3784971	33	9
+Efe Kitabevi	Güzelhisar Mahallesi Adnan Menderes Blv, 37. Sk. No:14/A, Efeler	2784485	3784562	33	9
+Ekin Kitabevi	2. Durak Sk. No:2, Osmangazi	2906034	4018626	33	9
+Ente Kitapçılık	BARIŞ MAH. DEFNE (140) SOK. DEMİR İŞ MRK, NO:24 A, Nilüfer	2896811	4021329	33	9
+Sekiz Kitchens	ihsaniye mahallesi barbaros caddesi 220 sok no 1 B/C, Nilüfer	2897777	4021342	1	9
+Tekirdag Kitapevi	Hüseyin Pehlivan Cd. No:14/B, Süleymanpaşa	2751188	4097731	33	9
+Serhat Kitabevi	952. Sk, Esenyurt	2867849	4103262	33	4
+Punto Kitap	Altay Sk. No:8, Bahçelievler	2882339	4100461	33	9
+Kökler Kitabevi	Nalbant Demir Sokak 5A, Fatih	2895112	4101693	2	9
+Flaneur Kitabevi	Duatepe Sk. No:17/C, Kadıköy	2902855	4099556	33	9
+Imge Kitabevi	Mühürdar Cd. No:80, Kadıköy	2902293	4098841	33	9
+Community Kitchen	Serdar-ı Ekrem Cd. No:38/A, Beyoğlu	2897669	4102808	1	9
+Kitap Kahve	Üsküdar	2903699	4102113	2	4
+Pandora Kitabevi	Vali Konağı Cd. No:5, Şişli	2898809	4104935	33	9
+Beyazıt Kitabevi	1009. Sk. No: 5, Isparta	3055531	3776489	33	4
+Medrese Kitabevi	Yzb. Bayburtlu Agah Cd. No:12 A D:Z, Afyonkarahisar	3054149	3875577	33	9
+Ada Kitap	Ayaş Ankara Yolu Blv. No:93, Etimesgut	3263215	3996559	33	9
+The Kitchen Way	Atatürk Blv. No:6/C 51200, Niğde	3466076	3796320	2	9
+Karahan Kitabevi	79019. Sk Sargut Apt. No:39, Çukurova	3531296	3703264	33	9
+Evrensel Kitabevi	Karanfil Sk. NO: 41/A, Çankaya	3285575	3991705	33	9
+ZORLU Kitabevi	Orhangazi Cd. NO:23/C, Gebze	2943638	4079833	33	9
+Vefa Kitabevi	Dervişoğlu Sk. 8/a, Çarşamba	3672118	4119901	33	9
+Sahafzade Kitabevi	Kabacakuz Sk. No: 5, Giresun	3837374	4090751	33	9
+Kafka Kitabevi	"Yenişehir, Lise Cad"	4022940	3791760	33	9
+Lilav Kitabevi	Yeni Sk, Yenişehir	4022111	3792123	33	9
+Beşikçi Kıtabevi	İnciler Sk. No:2, Ortahisar	3972623	4100540	33	9
+Friends' Kitchen	Atatürk Ünv. No:38, Yakutiye	4125248	3990315	2	9
+Murano's Kitchen Çeşme	Boyalık Mahallesi 31981 .Sokak No:5 D:2, Çeşme	2632037	3832907	1	9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_83_75 3_60_81 3_59_81 3_63_82 3_79_78 3_53_79 3_53_78 3_52_79 3_53_81 3_53_83 3_53_82 3_52_83 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_58_72 3_60_72 3_58_75 3_74_74 3_60_79 3_61_77 3_72_82 3_86_76 3_54_76 3_65_80 3_72_74 3_58_77 3_76_81 3_61_74 3_83_82 3_73_75 3_62_73 3_63_73 3_64_72 3_64_73 3_65_73 3_65_72 3_67_72 3_68_73 3_69_73 3_65_79 3_54_75 3_54_74 3_54_77 3_57_82 3_58_82 3_54_79 3_55_79 3_54_80 3_54_81 3_54_78 3_55_74 3_55_75 3_55_76 3_55_77 3_56_75 3_56_74 3_57_76 3_55_78 3_56_76 3_55_80 3_57_77 3_56_77 3_57_78 3_57_75 3_56_78 3_57_80 3_57_81 3_56_80 3_57_79 3_57_74 3_58_80 3_58_81 3_55_81 3_56_82 3_54_82 3_55_82 3_55_83 3_54_83 3_81_82 3_61_75 3_80_81 3_70_78 3_58_74 3_59_74 3_60_75 3_60_74 3_63_74 3_63_75 3_64_75 3_59_75 3_65_75 3_78_73 3_68_75 3_58_76 3_60_76 3_59_78 3_58_78 3_59_76 3_58_79 3_62_76 3_62_77 3_61_79 3_61_78 3_62_78 3_63_78 3_63_77 3_64_76 3_64_79 3_60_78 3_60_77 3_65_76 3_85_82 3_66_74 3_67_74 3_68_74 3_69_74 3_70_73 3_70_74 3_66_75 3_67_75 3_65_77 3_67_76 3_68_76 3_69_75 3_69_76 3_69_77 3_71_73 3_62_79 3_70_77 3_70_76 3_71_77 3_71_74 3_67_77 3_68_78 3_70_79 3_69_78 3_67_79 3_66_79 3_69_79 3_75_81 3_59_80 3_60_80 3_59_82 3_61_81 3_63_80 3_62_80 3_63_81 3_76_76 3_66_80 3_68_80 3_67_81 3_78_80 3_82_82 3_88_79 3_69_81 3_71_81 3_60_82 3_61_82 3_62_81 3_62_82 3_65_82 3_64_81 3_68_82 3_70_82 3_67_82 3_71_72 3_72_72 3_72_73 3_73_72 3_74_73 3_71_79 3_72_80 3_72_77 3_72_75 3_72_81 3_73_80 3_73_76 3_72_76 3_71_83 3_73_74 3_73_81 3_73_82 3_74_79 3_70_81 3_74_82 3_74_76 3_74_75 3_64_83 3_75_73 3_64_82 3_75_74 3_76_73 3_77_74 3_75_75 3_75_76 3_76_75 3_77_75 3_78_77 3_77_73 3_79_74 3_80_73 3_78_75 3_80_75 3_80_74 3_81_74 3_78_79 3_79_79 3_81_75 3_79_77 3_79_76 3_82_75 3_74_81 3_66_83 3_67_83 3_68_83 3_70_84 3_71_82 3_80_77 3_81_77 3_82_76 3_77_81 3_78_81 3_79_81 3_77_82 3_78_82 3_79_82 3_75_82 3_80_80 3_79_80 3_82_79 3_76_80 3_82_74 3_83_76 3_82_77 3_83_77 3_83_78 3_82_78 3_84_76 3_84_77 3_85_76 3_84_75 3_84_74 3_84_79 3_85_80 3_85_78 3_85_77 3_87_79 3_86_79 3_87_78 3_86_77 3_86_81 3_87_75 3_84_82 3_83_81
+Mikro İletişim Hizmetleri	Hükümet Cd. No:158/D, Süleymanpaşa	2750714	4097701		9
+Erişim Müşteri Hizmetleri	Kar Sk. No:19, Odunpazarı	3049277	3976244		9
+Onsa Bilgisayar Hizmetleri Tic Ltd Şti	Irmak Sokak 4D, Tuzla	2930599	4082851		9
+Yıldız Hızır Balık	Ethem Sk. No:3, Çekmeköy	2917314	4103079	1	9
+Hızel Otel Düzce	Halil Öz Sokak 1, Düzce	3116303	4083450	4	9
+Hizmetgaz-köroğlu Petrol	Samsun karayolu 9 km kayadüzü mevkii, Gökçebağ	3558097	4087632	14	9
+MS Motors Servis Hizmetleri	M.kemal Paşa Bulvarı No:73, Altınordu	3794633	4097768	27	9
+Venus Gayrimenkul ve Emlak Hizmetleri	Felicia Evleri, Kazım Karabekir Cd. no:4C D:4, Büyükçekmece	2861796	4099867		9
+Michelin - Hızır Oto - Euromaster	No:59 K:1 Merdivenköy, Ressam Salih Erimez Cad, İstanbul	2907192	4098666	28	9
+Çelebiler Sigorta Aracılık Hizmetleri	368. Sk. No:1, Merkezefendi	2908218	3778496		4
+Maltepe Belediyesi Hizmet Binası	Bağdat Cad. No:292, Maltepe	2912807	4093150		9
+Barnievet Veteriner Sağlık Hizmetleri	Eryaman Mh. Dil Devrimi Cd Tusun Apt, D:27/8A, Etimesgut	3261964	3997348	33	9
+Yahya Usta Yakında Hizmetinizde	A, Bolu	3158076	4073952	1	4
+Setpro Bilişim Hizmetleri ve Güvenlik Sistemleri	7033/1. Sokak 25B, Bornova	2726460	3842710	33	9
+Can-Atar Sigorta Aracılık Hizmetleri	Ziraat Bankası Haznedar Şubesi Üstü, Haznedar Mahallesi Bağcılar, Güngören	2886946	4100809		9
+Muğla Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu	Ulusal Egemenlik Cd. No:23, Marmaris	2827014	3685619	11	9
+Ataturk Devlet Hastanesi Ek Hizmet Binası	Kaymakam Muammer Kutlu Sokak 1, Germencik	2759239	3787432	6	9
+Burdur Aile ve Sosyal Hizmetler İl Müdürlüğü	Stadyum Cd. No:27, Burdur	3027655	3772061		9
+Kütahya Gençlik Hizmetleri ve Spor İl Müdürlüğü	Abdurrahman Karaa Blv. Otopark No:6, Kütahya	2999094	3941928		9
+T.C İçişleri Bakanlığı Ek Hizmet Binası	İnönü Bulvarı 2, Elmadağ	3285269	3991459		9
+Van Aile ve Sosyal Hizmetler İl Müdürlüğü	Halilağa Mahallesi Gölbaşı 1. Sk. No: 14 İpekyolu	4337272	3849795		9
+Erol Taş Oto Servis Yol Yardım Hizmetleri	İzmir Asfalti No:38, Ali Saim Kayaalp Blv. No:30, Ezine	2634207	3978754	27	9
+Sepe Natural Kemeralti Magaza Fabrika Satis ve Hizmet	882 Sokak No: 4 Kestanepazarı Camii Karşısı, Konak	2713473	3841986	33	9
+Hızır Reis Kız Anadolu İmam Hatip Lisesi	207. Sk. No:4, Bağcılar	2884123	4102535	10	4
+Yunus Emre Devlet Hastanesi Iki Eylul Hizmet Binasi	Mustafa Kemal Atatürk Cd No:56, Odunpazarı	3051199	3977258	5	9
+Acıbadem Maslak Acıbadem Sağlık Hizmetleri Anonim Şirket Helikopter Pisti	Darüşşafaka Mahallesi Özel Acıbadem Hastanesi, Sarıyer	2902541	4112678		9
+Hizmar	Aydınlı Mahallesi Martı Sokak No : 4 Hızmar Plaza, Tuzla	2932533	4086223		9
+Hizma Bodrum	Cumhuriyet Caddesi 47, Bodrum	2743305	3703348	33	9
+Hızlı Burger	İstasyon Cd. No:40/D, Bakırköy	2882276	4095914	3	9
+Geomatik Hizmetler	Tekstilkent Cad A6 Blok No:25, Esenler	2886383	4106589		9
+Hizmet Petrol	Akçeşme Sokak 1, Karatay	3250820	3786672	14	9
+Hız Yayınları	Yeşilvadi Sokak 4, Ataşehir	2910469	4096707		9
+Hızmalı konukevi	926. Sk. No:6, Eyyübiye	3879017	3715281	4	4
+Netlog Lojistik Hizmetleri	Sanayi Caddesi 41, Gaziemir	2717481	3830439		9
+Simkur Emlak Hizmetleri	2131. Sk. No:9, Esenyurt	2866326	4101324		4
+Erişim Müşteri Hizmetleri	Değirmen Yolu Cd. No:8, Ataşehir	2910700	4096550		9
+Kokores Hızır Usta	Birlik Cd. No:55/b, Tepebaşı	3046735	3977546	1	9
+Silvercitypark Konaklama Hizmetleri	Talat Paşa Sokak 57, Tepebaşı	3051680	3978531	4	9
+Ziya Hizar - Gurselpasa	Aliya İzzet Begoviç Bulvarı 39A, Seyhan	3526741	3702103	33	9
+Ayke Bilişim Hizmetleri	Süreyyapaşa Cd No: 27A, Pendik	2922946	4088356		9
+Hızır Ekşi Kuaför	Mimar Sinan Mahallesi Mimar Sinan Caddesi No : 87/D, Çekmeköy	2918794	4103076	33	9
+Toyota Plaza Hızel	E 80 Karayolu Altınpınar Mevkii 6.Km, Düzce	3122653	4080961	33	9
+Satel Haberleşme Hizmetleri	100. Yıl Blv. No:222 D:A, İlkadım	3633651	4127916	33	9
+Hızmalı Mahallesi Muhtarlığı	Bostancılar Caddesi 45, Haliliye	3878406	3715813		9
+Şapolyo Sigorta Ara Hiz Ltd Şti	Kervansaray Sokak 16, Edirne	2655634	4167551		9
+NEP Sigorta Aracılık Hizmetleri	219. Sk. No:13/A, Muratpaşa	3068602	3689271		4
+Orkun Ozan Medya Hizmetleri	40. Sk. No: 36, Muratpaşa	3069954	3688970		4
+Izsu Balcova Hizmet Binası	Ata Cad, Balçova	2705916	3838710		9
+Şahiner Özel Güvenlik ve Hizmetleri	Serdar Genç Cd. No:40, Torbalı	2736526	3815187	10	9
+Sigortacı Sigorta Aracılık Hiz Ltd Şti	İzmir Caddesi 102/a, Çiğli	2709531	3845583		9
+Ali Çalışkan Servis Hizmetleri	Aydınlar Caddesi 1, Bornova	2722387	3843062		9
+Bornova Sosyal Hizmet Merkezi	1744. Sk. No:19, Bornova	2723200	3844851		4
+Sas Ajans ve Bilgisayar Hizmetleri	66. Sk. No:5 D:1A, Bornova	2722263	3846330		4
+Manisa Bilgisayar ve Internet Hizmetleri	Yeşiltepe Cd. No:15/C, Şehzadeler	2742379	3861332		9
+Hizmet Pide ve Kebap Salonu	Konak Mahallesi Kemeraltı Kestane Pazarı Mevkii, 879. Sk. No:7	2713405	3841983	1	9
+Bas-Kent Emlak Hizmetleri A.S	NO, Atatürk Blv. No:48, Çorlu	2780063	4115638		9
+Haydar Hizar Sac Tasarim	Mete Sk. Simitaş 8. Blok No:12, Bakırköy	2888533	4100408	33	9
+Data Market Bilgi Hizmetleri A.Ş.	Maslak Büyükdere Caddesi Maslak İş Hanı No: 239 Kat:1, Sarıyer	2902462	4111081		9
+Il Sosyal Hizmetler Müdürlüğü	Hami Efendi Cd. No:49 D:51, Siirt	4194327	3793194		9
+Konya Ideal Temizlik Hizmetleri	saray döner yanı, Rauf Denktaş Cd. no:21/a, Selçuklu	3248334	3788458		9
+Tatar Belediyesi Hizmet Binası	Tatar Yolu, Sivaslı	2965368	3846090		9
+Hizirbey Imam Hatip Ortaokulu	Yurtseven Sk. NO: 2, Odunpazarı	3058978	3975526	10	9
+Sarişen Reklam ve Medya Hizmetleri	Özçiçek Sk. No: 42/C, Selçuklu	3252278	3797471		9
+6k Medikal Sağlık Hizmetleri	Royal Ofis, 2133. Sk. No:4 D:1, Çankaya	3276856	3991195	6	9
+Prolas Profesyonel Lastik Hizmetleri	Bp benzinliği içi, Emek Mahallesi, Bişkek Cd. No:99, Çankaya	3281821	3992395	28	9
+Igdas Kartal Hizmet Binası	Yakacık Cd. No:43, Kartal	2919493	4089284		9
+Sabit Disk Bilişim Hizmetleri	Ali Hatipoğlu Sk. No:43, İnegöl	2951036	4007486		9
+Vizyon Sigorta Aracilik Hizmetleri AS	Kısıklı Mahallesi , Bosna Bulvar, Gurbet Sk. No:14, Üsküdar	2908007	4102815		9
+Iskur - Umraniye Hizmet Merkezi	Alemdağ Cd No:372 D:1, Ümraniye	2911303	4102289		9
+Akçakaya Sigorta Aracılık Hizmetleri	Fatih Blv. No:201A/1, Sultanbeyli	2927494	4096623		9
+Orhun Sigorta Aracılık Hizmetleri	Avukat Hulusi Yazıcıoğlu Caddesi 10B, Safranbolu	3268231	4125042		9
+Kastamonu Sosyal Hizmetler Müdürlüğü	Sanat Okulu Cd. No:49 Merkez, Kastamonu	3377047	4136975		9
+NED Sigorta Aracılık Hizmetleri	Çengeller Caddesi 9A, Kastamonu	3377951	4138017		9
+Ali Kandemir Sigorta Aracılık Hizmetleri	1477. Sk. no:3/b, Muratpaşa	3073496	3686858		4
+Manavgat Belediyesi Colaklı Hizmet Binası	No:17, Manavgat	3132738	3683233		4
+Yunus Emre Özel Eğitim Hizmetleri	331. Sk. No:10, Gaziemir	2713781	3832762	10	4
+Mert Oto Anahtar ve Çilingir Hizmetleri	6440/3. Sk. 18/A, Karşıyaka	2708815	3846941		4
+Hızır pide pizza kebab salonu	HIZIR PİDE MERYEM Çolak, Şht. Mustafa Cd. 46/A, Bornova	2721264	3847822	1	9
+Manisa İl Sosyal Hizmetler Müdürlüğü	3316. Sk. No:15/A, Yunusemre	2741717	3861490		4
+Bursam Ozel Guvenlik ve Egitim Hizmetleri	Haşim İşcan Cd. Tuğsa İş Merkezi No:9 Kat: 8/804, Osmangazi	2906391	4018856	10	9
+Osmangazi Belediyesi Soğanlı Hizmet Birimi	2. Sevimli Sokak 3/5, Osmangazi	2903578	4021641		9
+As Car Bakim Onarim Servis Hizmetleri	Avrupa Konseyi Blv. No:279 D:f, Osmangazi	2905532	4022043	27	9
+Avcılar Belediyesi Ek Hizmet Binası	Avcılar	2872227	4098050		4
+Yabancılar Vize Danışmanlık Ve Aracılık Hizmetleri	Akbank Yanı, Meriç Sk No:24, Bahçelievler	2884359	4099247		9
+Ağma Sigorta Aracilik Hizmetleri Ltd.şti.	Adnan Kahveci Bulvarı 50A, Bahçelievler	2886285	4100189		9
+Artı Oto Bakım Onarım Hizmetleri	Zafer Mh. Yüzbaşı Yücel Cd. Bakım Onarım 6. Sok. No:8 2A 7 Blok Yeni, Çorlu	2783730	4114618		9
+Funda Maral Mali Müşavirlik Hizmetleri	Mustafa Kemal Bulvarı 49/1, Büyükçekmece	2854156	4099961		9
+İBB Bakırköy Ek Hizmet Binası	Çobançeşme Koşuyolu Cd. No:5, Bakırköy	2888484	4099959		9
+Özlem Ateş Uluslararası Sağlık Hizmetleri	Mahir İz Caddesi 47, Üsküdar	2904441	4102237	6	9
+Beşiktaş Belediyesi Ek Hizmet Binası	Çırağan Cd. No:77, Beşiktaş	2901310	4104358		9
+Denizli Ata Sigorta Aracılık Hizmetleri	Cumhuriyet Cd, Merkezefendi	2908678	3778741		9
+Dortnal Veteriner Klinigi ve Hara Hizmetleri	Işıklar Mah. Mecidiye Yolu Küme Evleri 4/1, Eskişehir	3097746	3948544	33	9
+Evren Güneş Sigorta Ve Aracılık Hizmetleri	1478. Cad. No:30 D:B, Etimesgut	3261202	3995387		9
+Sigorta Alemi Sigorta Aracilik Hizmetleri	ETİ ST, Alparslan Türkeş Blv. NO:319/B, Çukurova	3528622	3703768		9
+T.C. Aile ve Sosyal Hizmetler Bakanlıgı	2177. Cadde 4, Çankaya	3279568	3991201		9
+Kazancim Hizmet Etli Ekmek Salonu	Dikmen Cd No:481, Çankaya	3281583	3985978	1	9
+SGK Hizmet Sunumu Genel Mudurlugu	Milli Müdafa Caddesi 24, Çankaya	3285104	3991784		9
+Çankaya Belediyesi Ek Hizmet Binası	Çankaya	3285653	3992125		4
+Türe Sigorta Aracılığı Hizmetleri Ltd.Şti.	Demirtaş Cumhuriyet Caddesi 122A, Osmangazi	2910083	4026738		9
+Mav-I Realty Gayri̇menkul Danişmanlik Hi̇zmetleri̇	234. Sk, Osmangazi	2908821	4026975		4
+İstanbul Köy Hizmetleri Anadolu Lisesi	Hasbahçe Sokak 4, Kartal	2918912	4091154	10	9
+Sevpa Motosiklet Servis Ve Bakım Hizmetleri	Gülpınar Sk. No:5, Ataşehir	2909645	4098289	33	9
+VRM Görüntüleme ve Veteriner Sağlık Hizmetleri	Mezarlık Sk. No:2/A, Ataşehir	2910789	4097025		9
+MERCars Profesyonel Oto Kuafor Hizmetleri	Kısmet Sk. No:1, Kartal	2920955	4091845		9
+Aile ve Sosyal Hizmetler İl Müdürlüğü	Nebil Oktay Caddesi No:15, Siirt	4194383	3793243		9
+Aile Ve Sosyal Hizmetler Il Mudurlugu	Emek Mah, Iğdır	4403740	3991817		9
+Anatolia Emlak Danışmanlık ve Aracılık Hizmetleri	Cumhuriyet caddesi, Yeni belediye sitesi No:1 Kat, No 92/132, Turhal	3608134	4038727		9
+Emy Sigorta Aracilik Hizmetleri Ltd.şti	Abdullah Gül Bulvarı 179, Atakum	3626238	4133114		9
+Merzifon Belediyesi Ek Hizmet Binası	Cumhuriyet Caddesi 163A, Merzifon	3546017	4087749		9
+Kızıltepe Sosyal Hizmet Merkezi Müdürlüğü	Hastane Cd, Kızıltepe	4059407	3719029		9
+Gold Sigorta Fatsa Aracılık Hizmetleri	DUMLUPINAR MH. GÜRSEL SK, Reşadiye Cd. NO:3/A, Fatsa	3750208	4102984		9
+Antalya Aile ve Sosyal Hizmetler İl Müdürlüğü	3815. Sokak, Kepez	3066237	3690658		9
+Antalya Büyükşehir Belediyesi Finike Hizmet Birimi	Belediye Caddesi 2, Finike	3019206	3631697		9
+Hızır Reis Mesleki ve Teknik Anadolu Lisesi	2416. Sk. No:4, Kepez	3071153	3692479	10	4
+Dörtel Sigorta Selçuk Acentesi ve Aracılık Hizmetleri	Siegburg Cd. 32 C, Selçuk	2737167	3794983		9
+Izmir Genclik Hizmetleri Ve Spor Il Mudurlugu	7447/13. Sk. No: 10, Karşıyaka	2711527	3849520		4
+İzmir Aile ve Sosyal Hizmetler İl Müdürlüğü	İsmet Kaptan Mahallesi Çankaya, Gazi Blv. No:97, 35260, Konak	2714169	3842411		9
+Cahide Dayanoğlu Bayraklı Sosyal Hizmet Merkezi	595. Sokak 14, Bayraklı	2718496	3847253		9
+Gülenyüz Kreş, Gündüz Bakımevi ve Eğitim Hizmetleri	Tepe Başı Caddesi 18, Süleymanpaşa	2756631	4098700	10	9
+Oba Dijital Baskı Tasarım ve Baskı Hizmetleri	Ertürkler Cd, Büyükçekmece	2853575	4100858		9
+Kırklareli Genclik Hizmetleri Ve Spor Il Mudurlugu	İstasyon Cad, Kırklareli	2721660	4173153		9
+RST Ölçü Kontrol Enstrümanları ve Otomasyon Hizmetleri	Mimarsinan Mah Ata Caddesi No:27/1, Silivri	2824496	4108543		9
+Arnavutköy Belediyesi Başkanlığı Ek Hizmet Binası	Ziya Gökalp Cd, Arnavutköy	2871450	4120963		9
+Demirel Sigorta Aracilik Hizmetleri-Osman Demirel	Çarşı Caddesi 8, Bayrampaşa	2891102	4103459		9
+Gumruk Ve Ticaret Bakanlıgı Ek Hizmet Binası	Gazi Mustafa Kemal Bulvarı 4, Çankaya	3285269	3992125		9
+Sevilay profesyonel makyaj,K.makyaj hizmet ve eğitim	Tahran Caddesi 7, Çankaya	3286330	3990210	33	9
+Gökay Ulaşım Hizmetleri Turizm İç ve Dış Tic. Ltd. Şti.	Bahçelievler Cd. No:37/5, Sancaktepe	2924273	4100986		9
+İnnovia Bilişim Bilgisayar ve Sistem Güvenliği Hizmetleri	Atatürk Blv. No: 97 Kat:4 D:8, İzmit	2994808	4076525		9
+Mardin Gençlik Hizmetleri ve Spor İl Müdürlüğü	Cumhuriyet Mah. Stadyum Cad. Stadyum Sokak. No:1 Artuklu	4072645	3731621		9
+Erzincan Aile ve Sosyal Hizmetler İl Müdürlüğü	Hacı Bektaşi Veli Caddesi 6, Erzincan	3951072	3974572		9
+İZMİR OK OTO Elektronik Anahtar ve Çilingir Hizmetleri	629. Sk. No:93, Buca	2714465	3837860		4
+Gulenyuz Kres ve Gunduz Bakimevi Ozel Egitim Hizmetleri	Tepebaşı Cd No:12, Süleymanpaşa	2756608	4098682	10	9
+ÜSkÜDar BeledİYesİ UlaŞIm HİZmetlerİ MÜDÜRlÜĞÜ MakİNa İKmal	Üsküdar Bld. Makina İkmal Bakım Md. 6-1	2902203	4100761		9
+İstanbul Büyükşehir Belediyesi Kasımpaşa Ek Hizmet Binası	Muhsin Yazıcıoğlu Cd No:1, Beyoğlu	2897158	4103933		9
+SGK Emeklilik Hizmetleri & Sigorta Primleri Genel Müdürlüğü	Mithatpaşa Caddesi 7, Çankaya	3285695	3992565		9
+Kadın Dogum ve Cocuk Hastalıkları Ek Hizmet Binası	İbn-i Sina Caddesi 16, Altınordu	3788359	4097752	5	9
+Ankara Köklü Reklam Tabela Pleksi Baskı Hizmetleri	Serhat Mahallesi 1464. Sokak No:49, İvedik osb/yenimahalle	3273083	3999171		9
+Eğitim Araştırma Hastanesi Atakum Ek Hizmet Binası	178. Sk. 14-16, Atakum	3627505	4132733	5	4
+Aydinogullari otomotiv & emlak aracilik hizmetleri limited sirketi	29.ekim caddesi 1515.sok aydin apt alti AYDİNOGULLARİ OTOMOTİV, Ağrı	4305309	3971680		9
+Annaclar Gıda Tem Mad Mak Hizm Teks Limited Sti	Papatya Sokak 14, Osmangazi	2907273	4027191	1	9
+Fizyoterapist Ali Işık Özel Sağlık Meslek Hizmet Birimi	Otlukbeli Sk. No: 49/a, Selçuklu	3248011	3788828		9
+İstanbul Halk Sağlığı Müdürlüğü Maltepe Ek Hizmet Binası	Mercan Sok, Maltepe	2914364	4093878		9
+Maliye Bakanlığı Vergi Denetim Kurulu Maltepe Hizmet Binası	Ofisima Blok, Tugay Yolu Caddesi 20, Maltepe	2916533	4091817		9
+Mugla Cevre Sehircilik ve Iklim Degisikligi Il Mudurlugu Hizmet Binası	Hasat Sokak 5, Menteşe	2835540	3721442		9
+Eskişehir DSİ 3. BÖLGE Müdürlüğü ve Destek Hizmetleri. Şube Müdürlüğü	Taşköprü Caddesi 4, Odunpazarı	3050926	3977039		9
+Allianz Sigorta - Mehmet Hanifi Erdoğan-Erdoğan Sigorta Aracılık Hizmetleri	İncili Pınar Mahallesi Gazi Muhtar Paşa Bulvari No:24, Gaziantep	3736781	3706903		9
+Hizmet Pastanesi	Doğanay Sk. No:57, Güngören	2887412	4103093	33	9
+Hizli Makas	Kıbrıs Cd. No:60, Efeler	2784513	3784313	33	9
+Hızırbey Anaokulu	1557. Sk. No:9, Isparta	3054375	3776117	10	4
+Hizmet27 Turizm	Pancarlı Mah. 9 Nolu Cad. 12 Nolu Sk, Şehitkamil	3734343	3706527		9
+Ideal Gayrimenkul Hizmetleri	Atatürk Blv. No:81, Alanya	3199148	3654539		9
+Kardelen Iletişim HİZ.	Menderes Caddesi 4/e, Kuşadası	2729026	3773341	33	9
+Kosmos Vize Hizmetleri	B1 kati, Astoria AVM, Esentepe Mah. Büyükdere Cad, Astoria No:127 M32, Şişli	2900591	4106805		9
+Özdemir Iletişim Hizmetleri	7055. Sk. No:70-72A, Bornova	2727283	3843011	33	4
+Cansuyum Veterinerlik Hizmetleri	2703. Sokak 16A, Şehzadeler	2742315	3861328	33	9
+Biltek Sağlık Hizmetleri	10, Hüseyin Pehlivan Cd, Süleymanpaşa	2751170	4097773	5	9
+ZorluKent Emlak Hizmetleri	MG Plaza, 19 Mayıs Blv. 20/17, Esenyurt	2867608	4103287		9
+Merka Sigorta Hizmetleri	Fahri Korutürk Cd. GÜR İŞHANI NO.39 KAT.3 Daire:76, Bakırköy	2887407	4097987		9
+Hızır Bey Camii	Hacı Kadın Cd., Unkapanı No:15, Fatih	2896054	4101941	9	9
+İnpol Teknoloji Hizmetleri	Mecidiyeköy Mahallesi Lati Lokum Sokak No.31/C, Şişli	2899412	4107030		9
+LaundryBar Çamaşırhane Hizmetleri	Sarıgöl Cd. 1 B, Şişli	2900385	4107892		9
+Can Sağlık Hizmetleri	Evren Paşa Caddesi 44A, Sarıyer	2903879	4109309	6	9
+Flora Saglik Hizmetleri	sirius iş merkezi, Deliklitaş Cd. No:12 D:4, Melikgazi	3549366	3871263	6	9
+Konyalı Kazancın Hizmet	Karşıyaka Mah, Gölbaşı	3280119	3980413	3	9
+Securitas Güvenlik Hizmetleri	Ceyhun Atuf Kansu Cd. No:112 D:15, Çankaya	3281659	3989360		9
+Nivet Veteriner Hizmetleri	Altıntepe Mahallesi, Galipbey Caddesi No:59 Nurzuhal, Apt. Dükkan A, Maltepe	2910435	4095430	33	9
+Hizirbey Baklava Pasta	İstiklal Cd. NO:196/B, Derince	2983019	4075629	33	9
+Aslan Hız Kontrol	1551.Cadde No:35/30, Yenimahalle	3275745	4000058		9
+Parıltım Temizlik Hizmetleri	340. Cd NO:30, Keçiören	3283994	4000434		4
+Cozumnet Bilişim Hizmetleri	Ziya Gökalp Cd. No:93 C, 31200, İskenderun	3616734	3658628	33	9
+İzsu Karaburun Hizmet Birimi	Cumhuriyet Caddesi 12, Karaburun	2651075	3863638	33	9
+Maritim Sigorta Aracilik Hizmetleri	91. Sk. No:24/B, Marmaris	2826607	3685576		4
+Aspendos Tercume ve Danismanlik Hizmetleri	Meltem Mah. Sakıp Sabancı Blv, Antalyaspor Stadı altı No:2/6, Muratpaşa	3066736	3688821		9
+Antalya Gemi Mühendis Hizmetleri	Marina Bahçesi Teknik Servis Bölümü, Finike	3014786	3629472		9
+Antalyaform Basim ve Tanitim Hizmetleri	42. Sk. Yusuf Çıragöz İş Mrk No: 6/1, Muratpaşa	3070010	3688978		9
+Sagamlar Sigorta Aracilik Hiz	Yeşilırmak Cd. No:58/A, Kepez	3071428	3692386		9
+Gfilo Araç Kiralama Hizmetleri	Gazi Mustafa Kemal Blv. No:280, 33110, Yenişehir	3460445	3678622		9
+Ceypa Yapı Gayrımenkul Hizmetleri	63. Sokak 34B, Buca	2717941	3838117		9
+İzmir Sigorta Aracılık Hizmetleri Ltd. Şti	4554. Sokak 14/a, Torbalı	2736146	3814846		9
+Hızıroğlu Eğitim ve Sağlık Hizmetleri	9 Eylül Meydanı Ahmet Başaran İş Merkezi No:12, Kat:4, Daire:408, Konak	2714370	3842330	10	9
+Fn Teknik Bilişim Hizmetleri	büyük çamlıbel iş merkezi, 1362. Sk. no:30 D:109, Konak	2714016	3842528		9
+Güvenlim Sigorta Aracılık Hizmetleri	Eşrefpaşa Cd. No:411 D:391, Konak	2712917	3840445		9
+MZ Sigorta Aracilik Hizmetleri	5306. Sk. No:52/A, Yunusemre	2738253	3861510		4
+Fark Gayrimenkul Danışmanlık Hizmetleri	5518. Sokak 37, Yunusemre	2738538	3861065		9
+Melisa Reklamcılık ve Tanıtım Hizmetleri	Fidan Sk. No:8, Tire	2773537	3808942		9
+Egetek Veteriner Ve Laboratuvar Hizmetleri	187/1. Sk. No:14, Nazilli	2832714	3791208	33	4
+Soma Hızlı Okuma Kursu	Kemahlı Ahmet Sk. NO 30, Soma	2761003	3918207	10	9
+Radikal Yönetim Danışmanlık Hizmetleri	1. Sokak 2, Salihli	2813593	3848470		9
+ORM Sigorta Aracılık Hizmetleri A.Ş.	Atatürk Caddesi 91, Bandırma	2798785	4033472		9
+Osmangazi Sosyal Hizmet Merkezi	Gaziakdemir Mah. Ulubatlı Hasan Bulvarı, Osmangazi	2904639	4020306		9
+EsBursa Sigorta Aracilik Hizmetleri	Şht. Er Bahattin Gündüzlü Sk No : 12 / B, Osmangazi	2895460	4027117		9
+Muril Teknoloji Muhendislik Hizmetleri	Nilüfer Sk. No : 7 / 5	2898244	4021602		9
+Acıbadem Mobil Saglık Hizmetleri	İzmir Yolu Caddesi 82, Nilüfer	2899509	4021261	6	9
+Yıldırım Sigorta Aracılık Hizmetleri	1. Hürriyet Cd. No:78, Osmangazi	2900660	4022029		9
+Bursa Güvenlik Bilişim Hizmetleri	Yeniyol Cd. No:27, Osmangazi	2903011	4024651	33	9
+Tek Sigorta Aracılık Hizmetleri	Yakuplu Mahallesi Osmangazi Caddesi, 38. Sk. No:1/4, Beylikdüzü	2867127	4098986		9
+Rasel Sigorta Aracılık Hizmetleri	Tonguç Baba Cd. Torium Evleri No: 21 Kat: 3 D:44, Esenyurt	2869022	4100453		9
+Demirci Sigorta Aracılık Hizmetleri	Adaş Sokak 35C, Uşak	2940577	3867832		9
+Ariner Sigorta Aracılık Hizmetleri	Yeni Sanayi 14. Sk. No 1, Lüleburgaz	2738045	4139719		9
+Vatan İlme Hizmet Vakfı	Ulubatlı Sokak 68, Bayrampaşa	2891562	4103704	10	9
+Seder Reklam Danışmanlık Hizmetleri	Perpa Ticaret Merkezi B Blok Kat:11 Sarı Avlu No: 2028 Okmeydanı, Şişli	2897485	4106508		9
+Artemis Vize Danışmanlık Hizmetleri	Halaskargazi Cd. Uzay Apt No:15 K:3 D:3, Şişli	2898738	4104908		9
+Osmanlı Sigorta Aracılık Hizmetleri	İskenderoğlu Sk. No:23, Şişli	2898481	4106231		9
+Hizir ve Huseyin Et Urunleri	Teknik Sokağı No:1, Kağıthane	2900015	4109090	33	9
+Sultan Deresi Hizmet Kampusu	Atatürk Mah, Burdur	3025160	3770824		9
+Il Sosyal Hizmetler Müdürlüğü	Muhsin Yazıcıoğlu Cd No:48, Uşak	2941354	3866860		9
+ARG Sigorta Aracılık Hizmetleri	2. Küçük Sk. No:9/B, Uşak	2940457	3867773		9
+Scala Reklam Tasarım Hizmetleri	Muhsin Yazıcıoğlu Caddesi 34, Çankaya	3280945	3989949		9
+Servis Bakım Onarım Hizmetleri A.Ş.	3793. Cad Dempa Sanayi Sitesi No: 20, Yenimahalle	3263889	4002494		9
+Efe Sigorta Aracılık Hizmetleri	Hoşdere Cd. No:199 D:4, Çankaya	3285385	3988498		9
+Oncelik Sigorta Aracilik Hizmetleri Ltd. Sti.	Korkutreis Mahallesi Sezenler Caddesi Sezen Han No :9/16 Sıhhiye, Çankaya	3285154	3992627		9
+Yalova Gençlik Hizmetleri ve Spor	Stadyum Cd. No:32, Yalova	2926185	4065332	24	9
+Seren Sigorta Aracılık Hizm.Ltd.Şti.	Bağdat Cad. NO :507 KAT :1 D:3, Maltepe	2914130	4091889		9
+İhh Ek hizmet binası	İlkkurşun Cd. No: 74/A, Ümraniye	2911161	4103669		9
+Borsa Sigorta Aracılık Hizmetleri	Mithatpaşa Cd. No:197, Ümraniye	2911593	4102160		9
+Borsa Sigorta Aracılık Hizmetleri	Tabaklı Sokak No:2 D:4, Sancaktepe	2922854	4098562		9
+Artı ve Artı Teknoloji Hizmetleri	Cumhuriyet Caddesi 3, Beykoz	2909652	4109264		9
+Paradise Gayrimenkul Danışmanlık Hizmetleri	Ormangülü Sk. No:2 D:12, Pendik	2930378	4091463		9
+Arslan Bilgisayar ve İnternet Hizmetleri	Dursunbey Caddesi 35B, Ataşehir	2916258	4098833	33	9
+ESBI Bilisim ve Telekomunikasyon Hizmetleri	Sakarya Cad. Yeni Mh. 2033 Sk. No:325, Erenler	3041543	4075256		9
+Yahya Usta Yakında Hizmetinizde	A, Bolu	3159889	4073043	1	4
+Konyalı Sigorta Aracılık Hizmetleri	Hakkı Konyalı Sk. No:10/A, İzmit	2995300	4076783		9
+İzmit Hızlı Tren Garı	İzmit	2991892	4076146	30	4
+MCotobilişim ve oto yazılım hizmetleri	İpekyolu 7. Sokak 3, Antakya	3619304	3624239		9
+MCotobilişim ve oto yazılım hizmetleri	İpekyolu 7. Sokak 3, Antakya	3618201	3623816		9
+Tarimsal Hizmetler Sube Mudurlugu	Gazi Mustafa Kemal Blv. No:17, Dulkadiroğlu	3692365	3756133		9
+Candan Sigorta Aracilik Hizmetleri	Yapı Kredi Bankası Karşısı, Camicedit Mahallesi, Cumhuriyet Cd., Merzifon	3546307	4087282		9
+Azaklıoğlu Sigorta Aracılık Hizmetleri	Acısu Cd. No:27 Kat:1, Bulancak	3822800	4093653		9
+Rega Enerji Mühendislik Hizmetleri Tic. Ltd. Şti.	Adnan Kahveci Blv. No:43B, Akçaabat	3960373	4101396		9
+Giresun KALE Iletisim Hizmetleri	Veyisoğlu Sk. No:2 D:A, Giresun	3838653	4091546		9
+Yyü Ek Hizmet Binasi	Semaver Kavsagi, İpekyolu	4337605	3850075	2	9
+Kumluca Sosyal Hizmet Merkezi Mudurlugu	412. Sokak 2A, Kumluca	3030110	3636203		9
+İCE Medikal Özel Sağlık Hizmetleri	4931. Sokak 2/2A, Akdeniz	3462001	3680410	6	9
+ALCOM Bilgisayar Yazılım ve Bilişim Hizmetleri	Yeni Ömerli Mah 4110 Sk, Tarsus	3488888	3691762	33	9
+İki Şehir Mimarlık ve Mühendislik Hizmetleri	Tevfik Fikret, 1393. Sk. Onay Apt No:7-1, D:1, Konak	2714473	3843222		9
+Koçarlı Belediyesi Hızlı Çözüm Merkezi	Zafer Sokak 9, Koçarlı	2770269	3775991		9
+Duru Creative Yazılım Ve Danışmanlık Hizmetleri	OFİSMER USLU, 241. Sk. No:42 Kat:8 No:8, Nilüfer	2895124	4021593		9
+Bursa Büyükşehir Belediyesi Hizmet Binası	Osmangazi	2901340	4021561		4
+Ayyıldız Alışveriş Hizmetleri Gıda İnşaat.	351. Sokak 8, Esenyurt	2868749	4102227		9
+Havsa Vilayetler Hizmet Birliği Anaokulu	CUMHURİYET MAH. ALİ ÖZDEN CAD. NO: 4 İÇ KAPI NO: 1, Havsa Çk	2683225	4154697	10	9
+SGEM Ozel Guvenlik Egitim Hizmetleri	Cebeci Mah. 1. Cebeci Cad. No:11 İç, Kapı No:4, Sultangazi	2886296	4110797	10	9
+İgdaş Selimiye Hizmet Binası İBB	Selimiye Mh. Tıbbiye Cd. No:13 Üsküdar/İSTANBUL	2902042	4101012	13	9
+Rota Bilgisayar Danismanlik ve Iletisim Hizmetleri	Kazancı Yokuşu Sok. 41/A, Beyoğlu	2898692	4103399	33	9
+BURSA INOVASYON BİLİŞİM HİZMETLERİ LimitedŞTİ	Fulya Büyükdere Caddesi No 74 Torun Center Kat 12 Şişli / İSTANBUL	2899825	4106557		9
+Dnb Global Sigorta Aracilik Hizmetleri Ltd. Şti.	Feritpaşa Mahallesi Muhtarlığı, Ulaş Baba Caddesi 28/C, Selçuklu	3249085	3788299		9
+Designport Uluslararası Reklam ve Fuar Hizmetleri San. Tic. Ltd. Şti.	Fevzi Çakmak Mahallesi Milenyum Caddesi, Sanayi Sitesi 36/D, Karatay	3255667	3792522		9
+Umran Oto Ekspertiz Hizmetleri Konya	Hacı Veli Ağa Caddesi 53, Karatay	3251895	3790802		9
+Merkez Selcuklu Hizmet ve Egitim Vakfi	Malas Cd. No: 23, Selçuklu	3248788	3789166		9
+Park Medya Kurumsal Ajanslık Hizmetleri	Mahallesi, Babür Sk. No:1/D, Selçuklu	3249834	3789124		9
+E Imza Bilgi Guvenligi Hizmetleri A S	Prof Dr Ahmet Taner, Çankaya	3269355	3986434		9
+Pendik Belediyesi Ek Hizmet Binasi	Karanfil Sk. 33-25, Pendik	2923245	4087748		9
+Ufuk Matbaa Reklam Tanıtım Hizmetleri	Dinçer İş Merkezi, Zübeyde Hanım Cd. No:26, Gebze	2943361	4079917		9
+Konyalı Kazancım Hizmet Etli Ekmek	D100 Yolu Üzeri No:5, Bolu	3165469	4073757	1	9
+Mutlak Reklam Tanıtım ve Web Hizmetleri	Şht. Selim Çelikel Sk. No:8/A, Çankırı	3362600	4059999		9
+Kocaeli Universitesi Sosyal Hizmet Bolumu	Arızlı, Kocaeli Üniversitesi Sağlık Bilimleri Fakültesi, Umuttepe, İzmit	2991154	4081662	11	9
+Düzce Belediyesi Ek Hizmet Binası	Ali Hamza Sk. No:18, Düzce	3114991	4090322		9
+Sedas Il Hizmet Binası Duzce	Hastane Sokak 1, Düzce	3114287	4084036		9
+Gökhan Kar Sigorta Aracilik Hizmetleri	Çoşkunlar Cd. Altanlar apartmanı no 23BD, Kadirli	3610061	3737205		9
+Studio Q Tanitim Tasarim Hizmetleri	45. Sk. No:9/A, Atakum	3626418	4133831		4
+Hatice Tanriverdi Sosyal Hizmet Merkezi	Fevzi, Dulkadiroğlu	3692697	3758765		9
+PRO FİLO - Araç Kiralama Hizmetleri	Kepkep Plaza, Binbaşı Fazıl Altan Caddesi No: 20 Kat: 3 No: 301, Şehitkamil	3737381	3706852		9
+Edirne Valiligi Muftulugu Ek Hizmet Binasi	Hatip Sk, Edirne	2656126	4167895		9
+Allianz - Volkan Salihoğlu Sigorta Aracılık Hizmetleri	İskele Mahallesi 93. Sokak No:1, Muğla	2768543	3672547		9
+Kumluca Genclik Hizmetleri Ve Spor Ilce Mudurlugu	Spor Cad Kapali Spor Salonu, Kumluca	3029811	3638949		9
+İzmir PC Laptop Tamir ve Bilişim Hizmetleri	Gazeteci Yazar İsmail Sivri Blv No: 244A, Buca	2715729	3836892		9
+Panorama Sigorta Aracılık hizmetleri limited şirketi	4571. Sk. No:16 A D:1, Torbalı	2736293	3815022		4
+Gumuspala Hizmet Izmir Islami Ilmeler Federasyonu	Emek Mahallesi, 7239 Sok Nu:27, Bayraklı	2713049	3847232	9	9
+Balıkesir Büyükşehir Belediyesi Ek Hizmet Binası	Mahkeme Mah, Burhaniye	2697830	3950229		9
+Altın Ay Sigorta Aracılık Hizmetleri Ltd.Şti.	İzmir Bulvarı 159/b, Efeler	2782341	3784464		9
+Manisa Gençlik Hizmetleri ve Spor İl Müdürlüğü	Şehitler Mah. Halil Erdoğan Cad. Akhisar Yolu Üzeri- MANİSA / MERKEZ, Şehzadeler	2743851	3862244	24	9
+Izsu Koruma ve Guvenlik Hizmetleri Dairesi Baskanligi	Yeşillik Cd. No:196, Karabağlar	2713313	3839274		9
+Bursa Aile ve Sosyal Hizmetler Il Mudurlugu	Mudanya Cd. No:141, Osmangazi	2902587	4020810		9
+Air Clinic Sağlık Hizmetleri Sanayi ve Ticaret AŞ	Yeşilköy Mah. Atatürk Cad. EGS Blokları Sitesi No: 12/2 B2 Blok Daire, Bakırköy	2883196	4098731		9
+Ufkum Sigorta Aracılık Hizmetleri Anonim Şirketi	762. Sk. No: 3, Gaziosmanpaşa	2890532	4107168		4
+Bezmialem Üniversitesi Eyüp Ek Hizmet Binası	Silahtarağa Cd. No:189, Eyüpsultan	2894210	4107041	5	9
+Aile, Çalışma Ve Sosyal Hizmetler İl Müdürlüğü	Bediüzzaman Bulvarı 41A, Onikişubat	3687702	3758954		9
+Yaka Sağlık Kabini ve Evde Tedavi Hizmetleri	Yaka Cd. 55A, Meram	3244804	3787049	6	9
+HSC Global Sigorta Aracılık Hizmetleri Ltd.Şti	Belediye Sokak 11, Odunpazarı	3051916	3977145		9
+Selcuk Universitesi Saglik Hizmetleri Meslek Yuksekokulu	Akademi Mh. Yeni İstanbul Cad. Selçuk Üniversitesi Sağlık Hizmetleri, Selçuklu	3250961	3802291	10	9
+Unsped Gumruk Musavirligi Ve Lojistik Hizmetler A S	Azot Nakliye Ofisleri, No:18, Gemlik	2912086	4041158		9
+İkiler Cam Filmi ve Oto Cam Hizmetleri	Kartal Oto K. San. Sit. 14	2919525	4090916	33	9
+Nida Osgb Is Sagligi ve Guvenligi Hizmetleri	E-5 Yanyolu No:32/1, Pendik	2925021	4088083		9
+Akgul Celik End. Hiz. San. Ticaret Limited Sti.	Sultan, Gebze	2945778	4080883	4	9
+Netlog Lojistik Hizmetleri A.Ş Ankara Bölge Müdürlüğü	Dempa Caddesi 24, Yenimahalle	3263884	4002938		9
+İlkgirişim Sigorta Aracılık Hizmetleri Limited Şirketi	1865. Sk. No:1, Yenimahalle	3271748	3996770		4
+Vilayetlere Hizmet Götürme Birliği Sevgi Anaokulu	3, Anadolu 1. Sk, Çorum	3496073	4055814	10	9
+Mnk Kabul Grup Sigorta Aracılık Hizmetleri Ltd. Şti.	283. Sokak 5/c, Haliliye	3879956	3717802		9
+Giresun ASD Grafik Reklam ve Tanıtım Hizmetleri	Orhan Yılmaz Cd. No: 41/B, Giresun	3838917	4091460		9
+Çanakkale Tarihi Alan Başkanlığı Kilye Hizmet Binası	Kilye Mevkii, Eceabat	2635452	4020347		9
+EGRA PRINT Reklam Tasarım Tanıtım ve Matbaa Hizmetleri	TETİK CENTER YANI, 136. Sk. No:3B/7, Marmaris	2825605	3685752		9
+Ozel Anamur Hizir Mesleki ve Teknik Anadolu Lisesi	Tahsin Soylu Cd. No:20, Anamur	3283245	3608089	10	9
+Ege İdea Yayıncılık Tasarım ve Reklam Ajansı Hizmetleri	819 Sok, Selanik Cd. 49-A, Didim	2726639	3737944		9
+Bodrum Webci - Bodrum Web Tasarım ve Seo Hizmetleri	Cevatşakir Zerdali Sokak No:4, Bodrum	2740678	3703972		9
+Üçbirlik Motorlu Araçlar Yedek Parça Servis Hizmetleri Ltd. Şti.	1511. Sk. 3. SAN. SİTESİ NO:15, Efeler	2781741	3784417	33	9
+Izmir Buyuksehir Belediyesi Kemalpasa Yerel Hizmet Merkezi	Hükümet Cd. No:6, Kemalpaşa	2741741	3842537		9
+Aydem Perakende Faturamatik - Çine Yetkili Hizmet Noktası	Hamitabat Mahallesi Mehmet Yavaş Caddesi No:113A, Aydın	2806137	3761308		9
+TC Izmir Valiligi Karabaglar Sosyal Hizmet Merkezi	4280. Sk. No:8, Karabağlar	2713483	3836984		4
+Silivri Devlet Hastanesi Selimpaşa Ek Hizmet Binası	202. Cd, Silivri	2837897	4105432	5	4
+H A N G A R Araç Hizmetleri	Yavuz Sultan Selim Bulvarı 51/4D, Beylikdüzü	2862619	4099571		9
+İBB Toplu Ulaşım Hizmetleri Müdürlüğü Ruhsat Birimi	Fatih	2893168	4102828		4
+Odul Reklam Hizmetleri Ith.Ihr.Sanayi ve Ticaret Limited Sirketi	Gürsel Mahallesi Nurtaç caddesi, Yeşiltepe Sokağı No:38, Kağıthane	2897163	4107427		9
+Gazi Hastanesi İbrahim ve Feruzet İmirzaloğlu Ek Hizmet Birimleri	3045. Sk, Çankaya	3266522	3987096	5	4
+Elif Sağlık Kabini (Gökçen Çalışkan Sağlık Hizmet Birimi)	Bahçe Sk. No:20/24, İnegöl	2950327	4007738		9
+Allianz Sigorta - Platin Sigorta Aracılık Hizmetleri Hayri Erdim Keskinpala	Yavuz Sultan Selim Blv. No:28, Beylikdüzü	2862390	4100180		9
+SRC Reklam Hizmetleri Elektrik Elektronik Sanayi Ticaret Limited Sirketi	Okçu Musa Cd. Menevşe İş Merkezi No:22/58, Beyoğlu	2897184	4102625	33	9
+Bolu Valiliği İl Müftülüğü Ek Hizmet Binası Gençlik Merkezi	salim gündoğdu caddesi no 1, Bolu	3160024	4073100		9
+Han iletişim Gaziemir Cep Telefonu Tamiri Teknik Servis Yazılım Hizmetleri	Abdülhamit Yavuz Cd. no 7 /a, Gaziemir	2712702	3832067	33	9
+Hızlı oto	Fatih Caddesi 1, Bornova	2719435	3844418	27	9
+Hızırbey Cami	Demirtaş Mah, Kırklareli	2721803	4174269	8	9
+Hizmet Market	Ömerağa Blv. No:15, Of	4026942	4094381	17	9
+Hızırbey Sitesi	111. Cd, Isparta	3054916	3776174		3
+Hizmet Ticaret	Cami Sokak 23, Sarıyahşi	3429983	3824022		9
+Hizan Belediyesi	Hizan	4242632	3822507		3
+Boyacı Bilişim Hizmetleri	Şht. Hakan Palabıyık Cad. No:5, Bandırma	2794493	4034312	33	9
+Saraç Hizli Kurt	Yeni Cumhuriyet Cd. No:34, Osmangazi	2907068	4018511	33	9
+Mesuthan Yemek Hizmetleri	İhsaniye Mh. Fsm Bulvarı 1453 Fsm İş Merkezi No:12, Osmangazi	2899541	4028213	1	9
+Uğur Bilişim Hizmetleri	125. Sk. 10/a, Karacabey	2836058	4021552	33	3
+Nida Telekomunikasyon Hizmetleri	Yakuplu Mah. Hürriyet Bulv. No:1 Skyport Residence Kat:25 D:203, Beylikdüzü	2866055	4100754		9
+Azolab Laboratuvar Hizmetleri	Adnan Kahveci Mah Çankaya Cad. Simay İş Merkezi No:34 D:5, D:B, Esenyurt	2863268	4101348		9
+Ceplik İletişim Hizmetleri	Şükrübey Cd 16/A, Avcılar	2873473	4097973	33	9
+Lazertek Servis Hizmetleri	Tozanlı Han, Arapcamii mah. Tersane Cd, Hediye Sk. No:2/10, Beyoğlu	2897076	4102423		9
+Text Toner Hizmetleri	Yahya Kemal Mahallesi Talatpaşa Caddesi No:429/C, Kağıthane	2898596	4108645		9
+Elfin İletişim Hiz.Ltd Şti	Beyhekim Sokak 2, Selçuklu	3248991	3787169		9
+Gökhan Hızlı Otomotiv	Otonomi/Gökhan Hızlı Otomotiv, 5730. Sk. No:28, Aksaray	3398027	3835213	33	9
+NovaTech Kurumsal Hizmetler	Süleyman Hacıabdullahoğlu Cd. No : 55, Çankaya	3282206	3990458		9
+Hiziraga Kuşdilli Mahallesi	Kırsehir	3414683	3912848	4	3
+Hizmet Kebap Salonu	Çayır Mah. Köprübaşı, Gülşehir, Nevşehir	3462154	3874229	1	9
+Hizmet-İş Sendikası	Gazi Mustafa Kemal Bulvarı 86, Çankaya	3284509	3993063		9
+Livangel Güzellik Hizmetleri	Tunalı Hilmi Caddesi 92, Çankaya	3286042	3990496	33	9
+Fizyoray Fizyoterapi Hizmetleri	muslubelen sokak 3/b, Yozgat	3484398	3983001		9
+Faik Hızıroğlu İlkokulu	Sedef Sk. No:21, Pursaklar	3288089	4003113	10	9
+Sosyal Hizmet Merkezi	Özcan Mah, Gümüşhane	3946595	4046172		9
+Bilgim Kurumsal Hizmetler	Dr.Nuri Bayar Cd No:47, Adapazarı	3039868	4077991		9
+Hızır Kaptan Konakları	Kaleyaka Mahallesi Atatürk bulvarı No:175 Perşembe / ORDU	3777361	4106884		9
+Hizan Devlet Hastanesi	Hastane Cd. No:18, Hizan	4242310	3822744	5	9
+Metin Sigorta Ara. Hiz. Ltd. Sti.	Demircioğlu Cd. No: 102D, Çanakkale	2641023	4014629		9
+Şapolyo Sigorta Ara Hiz Ltd Şti	Kervansaray Sokak 16, Edirne	2656657	4166555		9
+Aspendos Tercüme ve Danışmanlık Hizmetleri	Atatürk 115/ABulvarı, Konyaaltı	3063794	3686763		9
+Aspendos Tercüme ve Danışmanlık Hizmetleri	Aspendos Blv. No:80, Muratpaşa	3074272	3688930		9
+Vilayetler Hizmet Birliği Anaokulu	Gültepe Mah, Merkezefendi	2904091	3779227	10	9
+Canbolat Sigorta ve Aracılık Hizmetleri	Camii Şerif Mah 5246 Sok. Ümit İşh. Kat:3 D 18, Akdeniz	3463021	3680098		9
+Torbalı Sosyal Hizmet Merkezi	Hüseyin Kurtuldu Sk. 5a D:7, Torbalı	2735092	3817280		9
+A. S. Y. Yemek Hizmetleri	Organize Sanayi Bölgesi Mah, 10006/1. Sk. No. 45, Çiğli	2702969	3847706		9
+Ersel Sigorta Aracılık Hizmetleri	İğdeli Sk No: 2 Kat: 1 D:9, Çan	2705145	4003062		9
+Op. Dr. Semih Hiziroglu	Dr. Mustafa Enver Bey Cd. 37-1, Konak	2714691	3843099	6	9
+Hakansayginer reklamcılık hizmetleri tic.ltd.şti	303. Sokak 62, Bornova	2718945	3844354		9
+ENT Sigorta Aracilik Hizmetleri	Bahtiyar Tosunbaş Cd. NO:24A, Yunusemre	2741398	3861864		9
+Lidya Sigorta Aracılık Hizmetleri	Leylak Sk. 12A, Turgutlu	2770711	3849672		9
+CNR Sigorta Aracilik Hizmetleri	Belediye Cd. No:96, Salihli	2813696	3848563		9
+Kabakçıoğlu Sigorta Aracılık Hizmetleri	Bandırma Cd. No:106 D:2, Karesi	2790362	3965537		9
+Parantez Eğitim ve Danışmanlık Hizmetleri	Namık Kemal Caddesi 5, Süleymanpaşa	2751781	4097935		9
+Marmara Sigorta Aracilik Hizmetleri	Ferman Sokak No:1/1D, Süleymanpaşa	2750334	4097639		9
+Digiweb Teknoloji Hiz. Limited Şti.	Konak Mahallesi Barış(120) Sokak No:3/10, Nilüfer	2899219	4021041		9
+Uzman Kurumsal Temizlik Hizmetleri	Yeşilköy Caddesi 109A, Merkezefendi	2907504	3777653		9
+Suna İnşaat Gayrimenkul Hizmetleri	Osmangazi mahallesi Esen Caddesi, Kamelya Sk. No 3, Esenyurt	2864544	4104180		9
+Rasel Sigorta Aracılık Hizmetleri	Cennet mahallesi Tunç sokak A blok, No:2 İç Kapı No:4, Küçükçekmece	2878245	4098564		9
+Bagcilar Sosyal Hizmet Merkezi	Mahallesi, Şht. Hidayet Yılmaz Sk. No:9, Bağcılar	2882183	4103876		9
+Hostider Bilişim Hizmetleri Limited ŞTİ.	Kazımiye Mahallesi Salih Omurtak Caddesi No:16 İç Kapı No: 17, Çorlu	2783425	4115223		9
+Özel Yıldız Hızlı Anaokulu	Karçiçeği Sokak 7, Çorlu	2788091	4115493		9
+Iz Gayrimenkul Emlak Hizmetleri	Atatürk Blv. AYAZLAR APT NO:48/A, Çorlu	2780039	4115650		9
+Coşkun Teknoloji ve Yayıncılık Hizmetleri	Hürriyet Bulvari, Başakşehir	2878497	4106812		9
+Özen Reklam Tanıtım Hizmetleri	Fatih Sitesi 1B Blok No:1, Başakşehir	2879683	4108848		9
+HİA Sigorta Aracılık Hiz. Ltd. Şti	Yavuz Sultan Selim Bulvarı 36A, Beylikdüzü	2862445	4099931		9
+Beyoğlu Belediyesi Hizmet Binası	İstiklal Caddesi 120, Beyoğlu	2897928	4103418		9
+Buhara İlim Ve Hizmet Vakfı	Yunus Emre Sokağı No:29/B, Üsküdar	2905982	4102574		9
+Yankı Grup Gayrimenkul Hizmetleri	Nuhkuyusu Cd No:91/B, Üsküdar	2902997	4101673		9
+Duru Sigorta Aracılık Hizm.Ltd.Şti	Mecidiyeköy Köftecisi, Ortaklar Caddesi 3/B, Şişli	2899724	4106292		9
+Izzet & Yakar Müzik Hizmetleri	Yeşil Çam Sokak 11, Şişli	2900032	4106204		9
+DigiPro Bilgisayar - Bilişim Hizmetleri	çeliktepe mahallesi suadiye caddesi, İlhanlar Sk. no2/A, Kağıthane	2899820	4108272		9
+Tobb Istanbul Hizmet Binası	Talatpaşa Caddesi 2, Şişli	2900948	4108002		9
+2.Yarı Entertainment Eğlence Hizmetleri	Levent Mahallesi Bambu Sokak, Beşiktaş	2901777	4108612		9
+Bucak Sigorta Aracılık Hizmetleri	Grançay Cd. No:23 / A, Bucak	3055747	3746149		9
+Yesil Sigorta Aracilik Hizmetleri	İstiklal Mahallesi 6 Mart Atatürk Cad, Fidan Sitesi No:7, Isparta	3055484	3776701		9
+SİNer SİGorta Aracilik HİZmetlerİ	B, 43040 59, Kobak Cd. No: 68/B, Kütahya	2997460	3942361		9
+Öztekin Sigorta Aracılık Hizmetleri	Süleyman Çakır Cd. No:13, Odunpazarı	3051789	3976888		9
+Büyük Hizmet Kent Siteleri	Bosna, Selçuklu	3253027	3800320		9
+Piramit Bilişim ve Danışmanlık Hizmetleri	62030. Sk. 22. Sk, Seyhan	3532587	3699844		3
+Erva Vize Danışmanlık Hizmetleri	Yeşilyurt Sk. 6/D, Çankaya	3285714	3989763		9
+Blue Internet ve Bilgisayar Hizmetleri	BAHÇELİEVLER 2.CADDE No:32, Çankaya	3282671	3992962	33	9
+Ofmat Teknoloji ve Bilgi Hizmetleri	Hatay Sokak No:23 Kocatepe Mahallesi, Çankaya	3285878	3991756	33	9
+Teknoken Bilgisayar ve İnternet Hizmetleri	Orhangazi Cd. No:98, Gemlik	2916271	4042805		9
+Ceran Oto Servis Hizmetleri	İnönü Caddesi 4, Kartal	2919426	4090800	27	9
+Kurtlar Sigorta Aracılık Hizmetleri	MAH, 611. Sk No:6 D:E, Gebze	2942231	4079482		9
+Doğa Veteriner Hizmetleri Yakacık	Samandıra Caddesi 50A, Kartal	2922218	4092366	33	9
+Çavuşbaşı İlim Ve Hizmet Derneği	Süreyyapaşa Caddesi 20, Beykoz	2915335	4109849		9
+Çavuşbaşı İlim Ve Hizmet Derneği	Süreyyapaşa Caddesi 20, Beykoz	2914934	4109467		9
+Mayra Sigorta Aracılık Hizmetleri	Cumhuriyet Cd. No:97/6, Şile	2960938	4117003		9
+Ertugral Sigorta Arastirma Hizmetleri	Alemdar Cd. No:14, İzmit	2992874	4076289		9
+Zafir Sigorta Aracılık Hizmetleri	Atatürk Cd. No: 119, Reyhanlı	3656783	3626207		9
+Düziçi Sosyal Hizmet Merkezi	Refik Cesur Blv. No:764, Düziçi	3646142	3724843		9
+Kariyer Akademi Belgelendirme Hizmeti	Anafartalar Caddesi 7/1, İlkadım	3634359	4128267	10	9
+Westland Sigorta Aracılık Hizmetleri	81053 nolu sokak No 4A, Şahinbey	3733394	3705156		9
+Urfa Sigorta ve Aracilik Hizmetleri	Dominos Pizza Üstü, İpekyol Caddesi Yetkin Apt No 9/1, Haliliye	3879257	3716636		9
+Lemu Sigorta Aracılık Hizmetleri	Yılmazlar Center, Edip Solmaz Blv. Kat:1 No:112, Batman	4112754	3788395		9
+Aytaç Sigortacılık Aracılık Hizmetleri	Kongre Cd, Ardahan	4269933	4111195		9
+Ayvalık Yılmaz Sigorta Aracılık Hizmetleri	Atatürk Bulvarı 350, Ayvalık	2670105	3933209		9
+Aksay Grup Sigorta Aracilik Hizmetleri	Adnan Menderes Cd. 30/D, Dikili	2688950	3907093		9
+Edremit Sosyal Hizmet Merkezi Mudurlugu	Edremit Sosyal Hizmet Merkezi Müdürlüğü	2699235	3960175		9
+Atik Bilişim Hizmetleri Sanayi ve Ticaret	Burak Reis Cd. No:136/B, Bornova	2719164	3843759	33	9
+Emniyet Müdürlüğü D Hizmet Binası	Tuna Caddesi 1, Efeler	2783227	3785421	22	9

@@ -1,0 +1,401 @@
+#3_200_10 3_202_5 4_407_12 5_813_25 5_813_24 5_812_24 5_812_25 4_406_13 4_407_13 3_204_7 3_207_2 3_220_3 3_200_12 3_206_2 3_199_12 3_200_13 3_226_6 3_203_5 3_201_8 3_202_6 3_202_9 3_207_3 3_204_4 3_236_11 3_236_10 3_227_7 3_200_11 3_206_7 3_203_7 3_232_11 3_205_4 3_204_12 3_223_2 3_232_12 3_204_5 3_205_5 3_201_9 3_235_8 3_201_10 3_203_4 3_201_7 3_227_8 3_228_8 3_202_7 3_202_8 3_201_11 3_201_12 3_206_10 3_202_11 3_205_3 3_229_9 3_220_2 3_204_8 3_204_6 3_202_10 3_203_11 3_204_11 3_203_12 3_203_9 3_203_8 3_203_10 3_204_9 3_206_3 3_206_4 3_228_9 3_208_3 3_208_2 3_205_6 3_205_7 3_206_5 3_204_10 3_206_9 3_205_11 3_206_6 3_207_5 3_207_4 3_205_10 3_206_8 3_221_1 3_221_2 3_222_2 3_223_4 3_222_5 3_222_3 3_224_5 3_219_3 3_232_10 3_227_5 3_225_4 3_231_10 3_231_11 3_233_11 3_229_10 3_230_9 3_230_10 3_234_11 3_234_13 3_235_11 3_235_10 3_237_8 3_236_9 3_236_8 3_233_12 3_233_13
+The Autobus	6A Shenton Wy,  01-01 Downtown Gallery, Singapore	10384807	127664		9
+Auto Bavaria	8, Jalan Dua, Off, Jalan Chan Sow Lin, Bandar Kuala Lumpur	10171159	312383	33	9
+JD Automotive	13, Jalan Sungai Pelubung 32/198, Jalan Bukit Kemuning, Shah Alam	10152692	301329	33	9
+Autohaus KL	No.23, 1, Jalan 7/7c, Bandar Baru Bangi	10177456	296905	28	9
+Autohaus KL	20, Jalan AU 3/1a, Melawati	10175926	318364	27	9
+FV Autohauz Sdn Bhd	No.3 Jalan 1/3 Taman Industri Selesa Jaya Balakong	10174146	302120	27	9
+Quill Automobiles Sdn Bhd	14, Jalan 13/4, Petaling Jaya	10164180	311609	27	9
+Sinar Auto	No 29, Jalan P21, Seksyen 10, Bandar Baru Bangi	10174905	297852	33	9
+Autograph Collection	5 Jalan Sultan Hishamuddin, Bandar Kuala Lumpur	10169225	313917	4	9
+Autograph Collection	Corner of Jalan Sultan Ismail, 25 Jalan Kamunting, Kuala Lumpur	10170054	315714	4	9
+Autograph Collection	83 Duxton Road, Singapore	10384326	127873	4	9
+Vision Auto	80 Jalan Maarof, Kuala Lumpur	10167233	313427	27	9
+Prima Autoworld Sdn Bhd	LOT 7169S, Jalan Leong Boon Swee, Ipoh	10107664	458877	33	9
+Autobahn Motors	20 Jln Kilang,  02-00, Singapore	10380869	128571	33	9
+CarTimes Autolution	AutoCity  02-04, 160 Sin Ming Dr, Singapore	10383877	135919	27	9
+City Auto Pte Ltd	Blk 8 sin ming industrial estate   01-58/60/62, Sector c, Singapore	10383856	135828	27	9
+KY Auto	25 Kaki Bukit Rd 4,  05-23/65, Singapore	10391132	134073	27	9
+Autowash24 Changi	15 Changi North Street 1,  01-31, Singapore	10397052	134960		9
+Maxspeed Automart	Lot 5, Hakka Avenue Estate Mile 5, Jalan Penrissen, Kuching	11033111	149056	33	9
+Gamma Automobile Sdn. Bhd	No. 8, Jalan Tun Jugah, Kuching	11035338	151933	27	9
+Tyreplus - Vigor Auto	3, Jalan Astana 1B/KU2, Kapar	10145469	308722	28	9
+IQOS Authorised Centre	Publika Shopping Mall, A3-G2-09, Solaris Dutamas, Jln Dutamas 1, Batu	10166618	317079	33	9
+AR Di Auto Care	G-56 & 58, JALAN PUJ 3/8 TAMAN PUNCAK JALIL, Seri Kembangan	10167769	301852	27	9
+Tyreplus LNP Autocare	46, Jalan 4/11b, Bandar Baru Bangi	10178158	296428	28	9
+Tyreplus LNP Autocare	52, Jalan Seri Putra 1/4, Bangi	10179041	288499	28	9
+Grandix Auto Service	8, Persiaran Impian, Balakong	10175065	302345	27	9
+TYREPLUS - Acanta Autotech Sdn Bhd	37 & 39, Medan Niaga Tasik Damai Lake Fields, Jalan Tasik Utama 3, Petaling	10171093	306098	28	9
+Proton Hasfas Auto	1204 Jalan Padang Lalang, Bukit Mertajam	10044827	536495	33	9
+Soon Fong Automotive Sdn Bhd	Tambahan, Lot 32, Jalan 11C, Kawasan Perindustrian Ringan, Ampang	10176183	313348	33	9
+Auto Bavaria Penang	15, Jalan Anson, George Town	10032467	542113	33	9
+Auto Solution Hub	Plot 5, 7807, Jln Susur Simpang, Pengkalan Aor	10071706	482756		9
+Merz Auto Garage Sdn. Bhd.	No. 1, Jalan 2/4C, Setapak	10173816	321689	27	9
+Hiewa Auto Gallery Sdn Bhd	1 Persiaran Desa Tebrau	10379270	155045	33	9
+Masai Auto City	PTD 92770, Jalan Meranti, Masai	10387823	149185	33	9
+Autobacs Venture Singapore	10 Ubi View, Singapore	10389624	133225	27	9
+N-51 Automotive	2 Kaki Bukit Ave 2, Singapore	10390075	133755	27	9
+Proton Harima Automobil	355 Jalan Sultan Yahya Petra, Lundang	10226950	609694	33	9
+Regas Premium Auto	no.8, 93350, Jalan Tun Jugah, Kuching	11035351	151991	33	9
+JC Auto Services	Lot No.9A, Block A, Jade Garden Mile 1.5, North Road 90000, Sandakan	11811062	586243	27	9
+Yap Auto Service Centre	4 & 6, Jalan PJS 11/8, Subang Jaya	10160154	307148	27	9
+Tyreplus - JS Auto Services	20, Jalan Warden U1/76, Hicom-glenmarie Industrial Park, Shah Alam	10155578	308084	28	9
+Suan Huat Auto Corporation	8A, Pusat Teknologi Sunsuria. Jalan Teknologi 3/5, Taman Sains, Petaling Jaya	10156738	315513	33	9
+Sime Darby Auto Selection	Level 3 Block 1, Sime Darby Motors City, 6, Jln PJU 1A/7, Petaling Jaya	10156978	311484	33	9
+Sime Darby Auto Selection	3b, Persiaran Desa Tebrau	10379298	155005	33	9
+Renau Tech Auto Services	No. 1, Jalan Industri USJ 1/4, Subang Jaya	10160458	304661	27	9
+Tyreplus Wing Hing Auto	G-2, Jln Puteri 4/9, Puchong	10161378	301527	28	9
+Tyreplus - Wing Hing Auto	35, Jalan Ara SD 7/3a, Petaling Jaya	10161399	318548	28	9
+TH Tyre Auto Service	No.16G, Jalan Bandar Lapan, Puchong	10161378	303234	28	9
+Al Isra Ford Autoparts	Jalan Seksyen 1/20, Kajang	10179293	297651		9
+TYREPLUS - Techtunes Auto (Puchong)	20, Jalan Tpk 1/2, Taman Perindustrian Kinrara, Puchong	10163482	304761	28	9
+Nando's Juru Auto City	1822, Jalan Perusahaan Highway Auto City (Phase North South Juru, Perai	10042867	533750	1	9
+Fukuya Authentic Japanese Restaurant	11, Jalan Delima, Bandar Kuala Lumpur	10172031	314579	1	9
+TYREPLUS - LNL AUTO CENTRE SDN BHD	22G & 24G, Jalan Medan Bukit Indah 3, Taman Bukit Indah, Ampang	10177453	315291	28	9
+Auto Bavaria Kuala Lumpur	362, Jln Tun Razak, Bandar Kuala Lumpur	10172107	315846	33	9
+Setapak Automobil Service Centre	1, Jalan Megan Setapak 1	10172907	319442		9
+Honda 4S Unite Automobile	Lot 1678, Batu 35, 1/2, Jln Johor, Rimba Terjun	10340633	148437	33	9
+Auto Bavaria Johor Bahru	4 1, Bangunan Rat Auto Batu, 2, Skudai Hwy, Johor Bahru	10371606	148588	33	9
+Yin Chuan Auto Services	31, Jalan Impian Emas 2, Skudai	10368330	154260	28	9
+Mobil AMG Car Automobile Sdn Bhd	19, Jalan Mutiara Emas 4/19, Tebrau	10377836	155302		9
+Auto Dynamac Service Trading	3019A Ubi Rd 1,  01-28, Singapore	10389526	132974	27	9
+TYREPLUS - CX Tyre Auto Service	20 & 22, Persiaran Putra, Taman Putra Utama, Kangar	10019720	642298	28	9
+Aik Siong Auto Services Center	No.1 belakang, Jalan Pertiwi, Seriab	10018367	641377	27	9
+Mazda Klang - Vantage Maz Auto	No. 159G & 161G, Jalan Kapar KU/1, Bandar Klang	10144485	305796	33	9
+TYREPLUS - Vigor Auto Sdn Bhd (Setia Alam)	U13 24-1-1, Jalan Setia Prima B U13/B, Setia Alam, Seksyen, Shah Alam	10144571	309652	28	9
+TYREPLUS - Nova Autocare (Setia Alam)	U12 80G, Jalan Eco Ardence C U12/36C, Eco Ardence, Seksyen, Shah Alam	10147622	308631	28	9
+TYREPLUS - Nova Autocare (Petaling Jaya)	76 Jalan SS24/2, Taman Megah, Petaling Jaya	10161117	311302	28	9
+Mobil Kim Hock Auto Care Plt	74-G, Jalan SS 21/62, Petaling Jaya	10162133	313256	27	9
+TYREPLUS - LNP Autocare Sdn Bhd (Lbh IRC)	N-LG-07 & N-LG-08, Conezion Commercial Persiaran IRC 3, IOI Resort, Putrajaya	10172040	296680	28	9
+TYREPLUS - LNP Autocare Sdn Bhd (Sek. 9)	No 1-G, Jalan 9/9c, Seksyen 9 Bandar Baru Bangi	10175236	295984	28	9
+Car Com Tyres Auto Services	No. 36, Jalan Seri Putra 1/4, Bandar Seri Putra, Bangi	10178946	288404	27	9
+Uni Care Auto Service Centre	17, Jalan Tpk 1/7, Puchong	10163522	304497	27	9
+TYREPLUS - TS Tyre Autocare (Oug)	2, Jln 4/152, Tmn Perind Oug, Bt 6 1/2 Jln Puchong, Wilayah Persekutuan	10165852	306867	27	9
+TYREPLUS - LNP Autocare Sdn Bhd (Sek. 7)	7 No. 59, Jln 7/7a, Seksyen, Bandar Baru Bangi	10177344	297118	28	9
+TYREPLUS - Nova Autocare (Damansara Perdana)	72-1, Jalan PJU 8/5b, Damansara Perdana, Petaling Jaya	10160541	316593	28	9
+TYREPLUS - Nova Autocare (Selayang Jaya)	Lot 56987-1, Jln Sj 1, Tmn Selayang Jaya, Batu Cave	10164989	323996	28	9
+Ai Authentic Dim Sum Restaurant	No.17, Jalan Bunga Kantan, Setapak	10171114	319504	1	9
+Omar Shariff Authentic Indian Cuisine	14 Greenwood Ave, Singapore	10380688	133132	1	9
+Smiths Authentic British Fish and Chips	271 Bukit Timah Rd, Singapore	10383554	131641	1	9
+TYREPLUS - Dong Cheng Auto Services	102 & 103, Jalan Impian Senai 2, Taman Impian Senai	10364742	159424	28	9
+Top Point Auto Accessories & Aircond	8, Taman Sornam, 72100, Bahau	10239024	280794	33	9
+Euro Auto Garage Sales and Service	Lot No.1304, 1305, Jalan Dato Lundang, Panji	10227046	612011	27	9
+TYREPLUS - Wheeltrak Auto Services (Sibu)	No.1-3, Lorong 61, Lanang Road, Sibu	11184274	227339	28	9
+TYREPLUS - Kintrac Auto Service (SJ) Sdn Bhd	Lot 1228, Block 1, Menyan Land District, Sibu Jaya	11197935	223901	28	9
+Toyota Prima Pearl Auto Sdn Bhd Batu Maung	100,Solok Phase, 4, Persiaran Bayan Lepas	10028826	528816	33	9
+TYREPLUS - Shah Alam Tyres & Auto Accessories	15 LOT 53, Jalan UTAS 15/7, Section, Shah Alam	10153999	306379	28	9
+TYREPLUS - JS Auto Services (Setia Taipan)	U13 31-G, Jalan Setia Utama AR U13/AR, Setia Alam, Seksyen, Shah Alam	10146641	312570	28	9
+TYREPLUS - TS Tyre Autocare (Bandar Botanik)	2, Jalan Kasuarina 10/KS07, Bandar Botanic, Klang	10145151	298805	28	9
+TYREPLUS - Nova Autocare Eurika (Kota Kemuning)	31/P No. 9, Jalan Anggerik Vanilla P, Shah Alam	10153863	300473	28	9
+TYREPLUS - TS Tyre Autocare (Sierra 16)	46 Ground Floor, Jalan Sierra 10/2, Bandar 16 Sierra, Puchong	10165739	297399	28	9
+TYREPLUS - TS Tyre Autocare (Taman Equine)	10 No.5, Jln Equine, Seri Kembangan	10167535	299729	28	9
+TYREPLUS - Well Done Auto Service Centre	80, Lorong Limau Manis 3, Taman Limau, Seberang Perai Tengah Manis, Bukit Mertajam	10043832	535104	28	9
+TYREPLUS - HNL Auto Centre (Pandan Indah)	27, Jalan Pandan Indah 4/10, Pandan Indah, Kuala Lumpur	10175307	313181	28	9
+TYREPLUS - HC Tyre & Auto Service Center	7, Lrg Bagan Tambun, Tmn Bagan Tambun, Simpang Ampat	10046795	527757	28	9
+Tian Siang Premium Auto Sdn Bhd (BMW Showroom)	BMW Sales, Services, System and Spare Parts (4S) Centre, Ipoh	10108180	462437	33	9
+TYREPLUS - NZ Auto Centre (Kuala Muda)	9, JALAN PPZ 1, PUSAT PERNIAGAAN ZAMRUD, KUALA MUDA, SG PETANI	10047253	561764	28	9
+Kebabchi Charcoal BBQ - Authentic Pakistani Cuisine	3 Temasek Boulevard  B1-146, Basement 1 Tower 1, Singapore	10385863	129571	1	9
+TYREPLUS - Nova Autocare WH (Tmn Perindustrian KIP)	3 No.6, Persiaran Kip, Taman Perindustrian Kip	10160863	320447	28	9
+TYREPLUS - Nova Autocare (Mega Autocare Kota Damansara)	2, Jalan TSB 10, Taman Industri Sungai Buloh	10157072	316748	28	9
+Authentic Hock Lam Street Popular Beef Kway Teow	13 N Canal Rd,  01-01, Singapore	10384881	128609	1	9
+TotalEnergies Quartz Auto Services - Soon Yap Auto Service	22, Jalan Susur Bukit Mutiara, Batu Pahat	10294738	183621	27	9
+Castrol Auto Service - Sin Heak Hin Motor Service	Sin Heak Hin Motor Service Sdn Bhd, 137, Jalan Green, Kuching	11033358	154204		9
+Garden Lebanon – Authentic Lebanese & Arabic Restaurant (Tanjung Bungah, Penang)	15, Jalan Tanjung Bungah, Tanjong Bungah	10028900	546606	1	9
+TYREPLUS - Nova Autocare (Wing Hing Tyre Service Sungai Buloh)	503A, Kampung Baru Sungai Buloh, Shah Alam	10156923	319445	28	9
+AutoSprint	24 Leng Kee Rd,  07-01, Singapore	10381227	129108	27	9
+Autoclinic Pte Ltd	Enterprise Hub, 48 Toh Guan Rd E, Singapore	10375494	133681	33	9
+Autokinetics	34 Kaki Bukit Cres, Singapore	10390737	133585	28	9
+TSKE Automax	14, Jalan Pantai Jerjak, Bayan Lepas	10030194	534425	33	9
+Extreme Automart	173, Kelawai Rd, George Town	10030782	543931	33	9
+Laytac Auto Sdn. Bhd	No. 1, Persiaran Jubli Emas, Kangar	10019211	643740	33	9
+7 Autospa	40, Jalan Mahogani 1, Klang	10144604	299611		9
+JDMH Autoservice	No G-75 Jalan PUJ 3/8 Taman Puncak Jalil, Seri Kembangan	10167686	302114	27	9
+Dasher Automotive	6, Jln Penguasa B U1/53B, Shah Alam	10157891	308765	33	9
+Hanz Autoworks	55, Jalan Pentadbir U1/30, Shah Alam	10155746	307951	27	9
+6ixGear Automotive	No 10, Jalan Novelis U1/86A, Laman Glenmarie, Seksyen U1, Shah Alam	10156286	309777	27	9
+GLS Auto Sdn Bhd	23, Jalan USJ 7/3d, Subang Jaya	10159296	304944	33	9
+ML Automart	1G,3G,5G,7G, Jalan Bandar 12, Pusat Bandar Puchong, 47100 Puchong	10161494	303572	33	9
+DMF Auto	8, JALAN AUTOVILLE 1, Persiaran Multimedia, Cyberjaya	10163140	291856	27	9
+MiM Autospa	7, Jln BPP 5/7, Seri Kembangan	10166528	298146		9
+SMG AUTO SDN BHD	Kuala Lumpur	10172297	319883	33	4
+Autohaus KL	15, Jalan Wangsa Delima 5, Setapak	10174500	319804	27	9
+EA Autoworks	11-17-G, Jalan Jalil Perkasa 15, Petaling	10167673	306163	33	9
+Suretech Auto	10-G, JALAN KUCHAI MAJU 16 (JALAN 6/1116B), KUCHAI ENTREPRENEURS PARK, KUALA LUMPUR, WP	10169172	309059		9
+VCL Auto	No. 91, Jalan Radin Tengah, Petaling	10169056	306873	27	9
+AutoDetailer Studio	AutoDetailer Studio, No.89A - P2, Block H, Jaya One No, 72A, Jln, Petaling Jaya	10163543	311850	27	9
+JTech Autoserv	13a Jalan Pudu Hulu, Bandar Kuala Lumpur	10172933	312129	27	9
+Das Autovwerk	138, 140 & 142, Jln Machang Bubok, Bukit Mertajam	10050377	533712	27	9
+Bimmers Autohaus	Bimmers Autohaus - Sungai Petani Selatan Lot 208 Mukim, Sungai Pasir	10047314	561278	27	9
+Autolim Brothers Sdn Bhd	Sg Lalang, A144, Jalan Tiga, Sungai Petani	10051009	568864	33	9
+Cartime Autocare	8, Jalan Gunung Indah 4, Alor Setar	10035506	609657		9
+987 Autoparts	23 JALAN PERHENTIAN, OFF, JALAN IPOH, Bandar Kuala Lumpur	10168768	317853	33	9
+Scrut Auto	232, Lorong Nibong, Off, Jln Ampang, Bandar Kuala Lumpur	10172894	315904		9
+Ummar Autoworks	No 36, Opposite Perikanan, Bentong	10182410	335350	27	9
+GOMS AutoServices	No 63-G, Jalan Wangsa Delima 5, Setapak	10174480	320011	27	9
+ACMA Autocare Pte Ltd	5 Soon Lee St,  06-20 Pioneer Point, Singapore	10369825	133399	27	9
+Tridente Automobili Pte Ltd	30 Leng Kee Rd, Singapore	10381264	129086	33	9
+U Auto Care Pte Ltd	1 Bukit Batok Cres,  03-09 WCEGA Plaza, Singapore	10376000	133858	27	9
+TECHNIC AUTOMOTIVE PTE LTD	176 SIN MING DRIVE  01-05 SIN MING AUTOCARE Singapore 575721	10383929	136031		9
+Servo Autowerkz	8 Sin Ming Industrial Estate Sector C,  01-50, Singapore	10383887	135810	27	9
+Supreme Autocare	48 Toh Guan Rd E,  04-120/121, Singapore	10375407	133688	27	9
+Gold Autowork	Enterprise Hub, 48 Toh Guan Rd E, Singapore	10375478	133680	27	9
+Astute Autoworks Pte. Ltd.	60 Jln Lam Huat,  02-16/17 Carros Centre, Singapore	10375327	143109	27	9
+365 Automotive	Synergy @ Kb, 25 Kaki Bukit Rd 4, Singapore	10391131	134073	28	9
+Hanip Automobiles Pte Ltd	1 Kaki Bukit Ave 6,  01-72, Singapore	10391202	134093	27	9
+Forward Auto Pte Ltd	10 Kaki Bukit Rd 2,  01-27 First East Centre, Singapore	10389917	133835	27	9
+Automobile Megamart	61 Ubi Ave 2, Singapore	10390137	133240	33	9
+Leco Auto Pte Ltd	61 Ubi Ave 2,  01-05 &  02-12/15 Automobile Megamart, Singapore	10390157	133196	33	9
+Carview Auto Sdn Bhd	NO 9 & 11, Jalan Murni 11, Batu Pahat	10294428	186622	33	9
+JS Autosport	MY Pahang Kuantan, b-13, Jalan Sehala	10332500	380488	33	9
+Macinda Auto Sdn Bhd	Lot 47A, Jalan Industri Semambu 5, Kuantan	10333135	385018	33	9
+Autoline Services	Jln Pasir Putih, Putatan	11604794	589981	27	9
+One Autoworks	Nt. 9124 Airport, Kg. Kepayan,, Jln Lintas, Kota Kinabalu	11605537	591908	27	9
+Melinau Auto	Wisma E-Gate Likas, Mile 3 1/2, Jalan Fung Yei Ting, Off, Jalan Tuaran, Kota Kinabalu	11609703	597662	33	9
+TLC Tyres and Autocare	48, Lorong Mahsuri 2, Bayan Lepas	10028722	532706	28	9
+Maybank Auto Finance Bhd.	1st Floor, 5-11, Jalan Pandak Mayah 1, Kuah	9984921	632200	12	9
+Multiplex Auto Care Sdn Bhd	Jln Banting Pandamaran, Pelabuhan Klang	10141769	300621	27	9
+Kueen Sing Auto	34, Jalan Utama 1/3, Puchong	10161105	300256	33	9
+VS Auto Sport	33, Jalan Putra Perdana 2/1, Puchong	10161765	294775	28	9
+Tohoku Auto Parts	Lot 3238 Batu, 4, Jalan Kapar	10140890	307234	33	9
+Chan Hong Autoparts	Jln Klang - Teluk Intan, Kapar	10143758	306396	33	9
+Jv Auto Resources (M) Sdn Bhd	41, 43, 45 , 48 & 50, Lorong Keluli 1D, Kawasan Perindustrian, Shah Alam	10147896	306721	27	9
+Everstars Tyre and Autocare	148, Persiaran Raja Muda Musa, Klang	10142496	302686		9
+Azam Auto Service	No 11a, Jalan Toman Tiga 17/58c, Seksyen 17, Shah Alam	10151257	305129	27	9
+Zaibar Automobile Industries	8, Persiaran Kuala Selangor, Shah Alam	10155707	303527	33	9
+Massaga Auto Service	31, Jalan SS 14/2, Subang Jaya	10159270	306608	27	9
+ATS Automobile Gallery	77 & 79, Jalan PJS 11/7, Subang Jaya	10160233	306582	33	9
+M Pro Auto Care Malaysia	16G, Jalan Puteri 2/2b, Puchong	10161671	302346		9
+TS Tyre Autocare	Ground Floor, 23, Jalan Puteri 2/3, Puchong	10161617	302228	28	9
+Auto Plate Division	Lot 4, 10th Mile, Federal Highway, Jalan SS7/2, Petaling Jaya	10160830	308352	33	9
+Jupiter Auto Parts	A-G-3, Pusat Komersil Parklane, 21, Jalan SS 7/26, Petaling Jaya	10159467	310912	33	9
+Excellence Automotive Driving	Lot 959, Jalan Kampung Sri Cheeding, Jenjarom	10153090	286956	10	9
+Damansara Rally Auto Sdn Bhd	No 2, Jalan SS 21/35, Petaling Jaya	10162374	313794	27	9
+Zordaq Auto Services	1, Jalan Industri Putra 1, Putrajaya	10173129	295261	27	9
+SAS Auto & Tyre	NO 53 JALAN INDUSTRI PUTRA 1, JLN P14J, Putrajaya	10173134	295100	27	9
+Autoimage Motor Garage	No 10 & 12A, Jalan SS 26/11, Petaling Jaya	10160378	311587	27	9
+Yap Cermin Auto	28, Jalan Equine 9b, Seri Kembangan	10167378	299733		9
+Highcam Auto Garage	16, Jalan PPLU 1, Port Dickson	10183088	256889	27	9
+Happy Auto Service	23, Jln Jenaris 2a, Kajang	10180472	300996	27	9
+Best Auto Windscreen	Blok B-G-01,Kompleks Suria Kinrara,, Persiaran Kinrara Sek 3,Taman, Puchong	10164204	306093		9
+Bay Brothers Auto Sdn. bhd.	2, Jalan Sungai Jernih 8/1, Petaling Jaya	10163940	309994	33	9
+We Auto • OUG	44, Jalan Mega Mendung, Petaling	10167357	308312	28	9
+Wind Auto Windscreen Sdn Bhd	4 Jalan Klang Lama, Kuala Lumpur	10167570	309804		9
+SKG Tyre Autocare	1 Jalan Kuchai Maju 13, Petaling	10169133	308568	28	9
+SV KHID Automotive	5, Jalan Impian Mahkota 1, Kajang	10178683	300386	27	9
+Global Wheels Automotive Sdn Bhd	Lot. 391, Batu 14, Jalan Cheras, Kajang	10178223	300441	33	9
+Setia Auto Drive Sdn Bhd	30, Persiaran Industri Galla 1, Seremban	10190283	272949	33	9
+Buddy Pro Autospa	8 Jalan Jejaka 5, Ampang	10173048	312757		9
+Hingan Auto Parts Sdn. Bhd.	30, Jln Sungai Besi, Bandar Kuala Lumpur	10171268	313156	33	9
+Jaya Gemilang Auto Sdn Bhd	655, Jalan 1, Ampang	10176509	314477	33	9
+Fokus Auto (Sitiawan) Sdn Bhd	"Lot 22971, Jln Lumut-Sitiawan"	10066880	420114	33	9
+Hijrah Automobil Enterprise	1765 Lorong Seri Indah, Kepala Batas	10042977	550192	27	9
+PADU Carwash Automatik	LOT 446 LEBUH RAYA BUKIT KAYU HITAM, KAMPUNG PADANG HALBAN, Temin	10042808	642001		9
+Ping Auto Supply	NO.3, TAMAN AMIRA, JLN AMIRA 1, BATU 5, Jln Langgar, Alor Setar	10041598	614930	33	9
+Automact Service Center	17, Jalan PJU 3/45, Petaling Jaya	10159868	316343	27	9
+Advance Eurotech Auto Sdn Bhd	No.30,Jalan TSB 2, Taman Industri Sungai Buloh, Petaling Jaya	10156826	316304	27	9
+Authentic BBQ and Nabe	Jalan Metro Prima, Batu	10164068	320958	1	9
+Joo Auto Works Sdn. Bhd.	KAWASAN INDUSTRI, 1, Jalan Helang Hindik, Batu	10164217	319603	27	9
+Maxco Auto Parts	Jalan Arfah 2, Batu	10167130	318921	33	9
+Proton Cahaya Automotif	39, 2, 57b, Jalan Segambut Tengah, Batu	10167538	318605	33	9
+MHV Autohaus, Gombak	Lot 314, Batu 3 ¾, Jalan Gombak, Kuala Lumpur	10170499	319700	33	9
+EH Auto Link	12, Jalan 2/32A Batu 6 1/2, Off, Jln Kepong	10165365	320717	33	9
+Selayang Auto City	Batu 7 1/2, Jalan Ipoh, 68100 Batu Caves	10167016	323944	33	9
+Emir Auto Garage	No.25 Jalan Jenjarum 3, Seksyen BB9, Bukit Beruntung	10155853	340913	27	9
+Automania Jdm Autopart	4, Jalan TIB 1/3, Batu Caves	10169542	323868	27	9
+Suria Auto Service	Lot 516, Jln Gombak, Setapak	10170548	321032	27	9
+Honda Weststar Auto	Pusat 3S, Dataran Weststar, Jln Lingkaran Tengah 2, Melawati	10175744	320603	33	9
+Merechiq Auto Spa	15, Jln Seri Rejang 3, Setapak	10172707	319558		9
+TYREPLUS - TSN Auto Sdn Bhd	Rumah Kedai MPL, No. 68A, Jalan Besar Benta, Kuala Lipis	10196490	401699	28	9
+Autoworld Carwash & Groomworks	9A Lok Yang Way, Singapore	10369062	132400		9
+Rotor Auto Electrical	Pioneer Road North Ind Estate, 3 Pioneer Rd N, Singapore	10369530	132551	27	9
+Cheng Auto Bodyworks	5 Soon Lee St,  01-60 Pioneer Point, Singapore	10369880	133416	27	9
+Prince Auto Engineering Pte Ltd	2 Buroh Cres,  01-11, Singapore	10369830	131031	27	9
+Star Automotive Centre	249 Jln Boon Lay, Singapore	10371340	133893	27	9
+Ipoh Auto Service Sdn Bhd	217, Jalan Sultan Idris Shah, Ipoh	10108691	459602		9
+Premium Automobiles BEV Pte Ltd	9 Leng Kee Rd, Singapore	10381395	129032	33	9
+Kee Yong Auto	160 Sin Ming Dr,  03-09 Sin Ming AutoCity, Singapore	10383940	135970	33	9
+KK Auto Leather Pte Ltd	1 Bukit Batok Crescent  08-04  08-13  08-22,  08-04 WCEGA Plaza, Singapore	10375893	133890		9
+Autobacs Venue Singapore	30 Bukit Batok East Avenue 6, Singapore	10376439	134741	27	9
+96 Autoworks and Service	7, Jalan Indah 16/4, Iskandar Puteri	10366360	148031	27	9
+Cojack Auto Workshop	8-G, Jalan Emas 3, Rimba Terjun	10339905	148005	27	9
+Knight Auto Accessories	2 Jln Tampang, Singapore	10382376	144218	27	9
+SCT Auto Services Pte Ltd	60 Jln Lam Huat,  05-06 Carros Centre, Singapore	10375275	143073	27	9
+Pitstop Autoclub Tyres	403 Tagore Industrial Ave, Singapore	10382777	138317	28	9
+Mobil Topspeed Automobile Sdn Bhd	No 17, Mutiara Emas 5/2, Taman Mount Austin, Johor Bahru	10377649	154859		9
+Imperial Auto Style	33 Ubi Ave 3,  01-40 Vertex, Singapore	10389477	133329		9
+Autism Resource Centre	5 Ang Mo Kio Ave 10, Singapore	10385456	135908		9
+Era Maju Automobil	1 Jalan Rosmerah 1/1, Johor Bahru	10379121	153463		9
+Auto Bavaria Tebrau	No3b, Persiaran Desa Tebrau	10379295	154984	33	9
+TCS Automotive Service	No 1, Jalan Permas 10/7, Masai	10381523	149598	27	9
+Grand Auto Garage	1 Kaki Bukit Ave 6,  02-14 Blk E, Singapore	10391193	134130	27	9
+Foo Brothers Auto	9002 Tampines Street 93,  01-42 Tampines Industrial Park A, Singapore	10394186	134107	27	9
+LS Tyres and Automotive	Paya Ubi Industrial Park, 53 Ubi Ave 1, Singapore	10389635	132552	28	9
+RH Autowork Garage	SP 8, JALAN SUNGAI PETAI PERMAI 2 UTAMA	10221588	236301	27	9
+TMAX Auto Service	2, Jalan Robena 1, Parit Raja	10312317	186869		9
+Global Auto Centre	32 Jalan Bahagia 8, Perak	10240970	345121	27	9
+Gain Prosper Auto	1, Jalan Perniagaan, Muar	10258028	204811	33	9
+Hanz Tyres Autocare	976, Jalan Guchil Bayam, Lundang	10227189	611250	28	9
+HVM Auto Parts Sdn Bhd	Lot PT 372, Rumah Kedai Permint,Jalan Pasir Akar, Jerteh	10249268	573656	33	9
+Tokaito Auto Accessories	Ground Floor, Kuantan Parade, G21, Jalan Haji Abdul Rahman	10332268	380476	33	9
+Proton YS Autoworld	Lot 6299, Jalan Seri Setali 2, Kuantan	10333728	384583	33	9
+Mobil Autostar Diagnosis Co	No 242, 1, Foochow 1, Jalan Foochow, Kuching	11037498	153644		9
+J&L Auto Mobile Sdn Bhd	The Wharf, G/F, Lot 2188, Block 9, MCLD, 98000, Miri	11398438	439750	33	9
+Regas Premium Auto Sdn Bhd	Lot 1381, Airport Road, Miri	11398411	435717	33	9
+Yu Classic Auto Sdn. Bhd.	18 Jalan Taipakkung Putatan	11604925	589489	33	9
+KK Auto Detailer	OPPOSITE BEVERLY HIL, Kota Kinabalu	11610151	593970		9
+Khunthai Authentic Thai Restaurant	Lot 8620,kampung Air Hitam, 61/2, Jalan Langat 41200 Klang, Bandaraya Klang	10144013	296118	1	9
+Kia JNS Automotive Services Sdn Bhd	19 Jalan Sungai Ara 7, Bayan Lepas	10031820	540733	27	9
+Tian Siang Premium Auto	Plot 67 & 68, Persiaran Dayang 1, Dayang Business Centre, Kuah	9985078	631789	33	9
+Millenia Automobiles Pro Service	No:73, Jln BP 7/2, Puchong	10162140	298531	27	9
+Sound Sonik Auto Accessories	24, Jalan Sri Sarawak 18, Klang	10144357	301623	33	9
+Merc Energy Auto Garage Sdn. Bhd	Anfort Corporation Sdn. Bhd., 2 Jalan Nilam 1/8, Subang Jaya	10155937	306800	27	9
+IQOS Authorised Centre, SS15	No. 15, Ground Floor, Jalan SS15/8B, Subang Jaya	10158681	307483	33	9
+Fancy Audio & Auto Accessories	7, (Ground Floor, Jalan Tengku Ampuan Zabedah F 9/F, Shah Alam	10152196	308528	33	9
+KaratBesi Ghettoracing Autoparts And Services	Temasya Industrial Park, No 21, Jalan Penerbit U1/43, Shah Alam	10156400	308037	33	9
+Guan LS Auto Service	1, Jalan USJ 7/3d, Subang Jaya	10159364	304944	28	9
+KT Auto Car Care Sdn. Bhd.	120, Jalan SS 15/4b, Subang Jaya	10158901	307828	27	9
+Tek Ming Auto Service	Industrial Park, 1 & 3, Jalan PJS 11/24, Subang Jaya	10160239	306702	28	9
+Confidence Motoren Auto Workstation	Jalan PJS 11/3, Subang Jaya	10160183	306981	27	9
+Tyreplus - V Future Automotive Sdn Bhd	15, Jalan Kenari 22, Bandar Puchong Jaya	10162195	304307	28	9
+Tee & Tee Auto Hybrid	No. 5, Jalan Sri Sarawak 21, Klang	10144707	301413	27	9
+Sound View Auto Accessories	100, Jalan SS 24/2, Petaling Jaya	10161198	311341	33	9
+Mazda Reiwa Auto Putrajaya	C-G-03A, Conezion Commercial,, Persiaran IRC 3, IOI Resort City, Dengkil	10172112	296458	33	9
+TYREPLUS - LNP Autocare Putrajaya	LOT 123917, PN 117353, JALAN AIR HITAM PERMAI, KG DATO ABU BAKAR, Selangor	10173163	296131	28	9
+Carcare Century Auto Detailing	15-G, Jalan PJU 5/20E The Strand, Petaling Jaya	10159549	315417		9
+Honda Tanjung Balai Auto	55, 29, Jalan Taming Permai 1, Seri Kembangan	10173025	302415	33	9
+Jelita Spa Auto Detailing	NILAI SQUARE, 142, Jalan Nilai Square 4	10179225	282388		9
+Yt tyre auto services sdn bhd	jalan 2/1 F tamam semarak 2, Nilai	10181834	282119	27	9
+CT AUTOMART SRI manja	Jalan PJS 3/48 50, Petaling Jaya	10164920	307390	27	9
+JS Tyre Auto Service	No 33, Perindustrian PJCT Jalan 51/225A, Petaling Jaya	10162824	309212		9
+Puchong Tyre Auto Services	24, Jalan BK 1/19, Puchong	10165910	305696	28	9
+TYREPLUS - Nova Autocare (BMC)	NO.3G ground floor, Jalan Temenggung 25/9, Bandar Mahkota Cheras, Kajang	10178930	305460	28	9
+Protect Tyre Auto Service	58, Jalan Alam Jaya 15, Cheras	10176452	307999	28	9
+Risens auto transmission centre	1 Jalan Damai Niaga, Cheras (Kuala Lumpur)	10173875	307347	27	9
+Kingz Auto Grooming Centre	33 , Jalan Kencana 15 , Taman Kencana, Pandan Indah	10174944	311971		9
+Winter Warmers Auto City	Juru Interchange, 1834-G1 Jalan Perusahaan Juru Autocity, North-South, Perai	10042939	533730	1	9
+Sushi King Auto City	Highway Auto-City 1833-G1 Jalan Perusahaan, Lebuhraya Utara - Selatan, Perai	10042917	533721	1	9
+Gem Restaurant • Auto City	1819-D, Jalan Perusahaan Auto City, Lebuhraya Utara - Selatan, Perai	10042888	533808	1	9
+AR Man Auto Care	41, JALAN AWF 3, Ampang	10177696	314354	27	9
+The Millen Penang, Autograph Collection	55 Jalan Sultan Ahmad Shah, Georgetown	10032130	542720		9
+Class Tech Auto Accessories	131A, Jalan Hutton, George Town	10032967	542037	33	9
+Fang Sheng Auto Acc	No 4, 5, 6, 7 & 8, Jalan Jerai Emas 1/1, Gurun	10048245	582271	33	9
+Pro Multi Auto Parts	269, Sungai Pasir	10047148	559960	33	4
+CW Tyre Auto Care	Ground Floor, 1-1, Perdana Business Centre, Jalan PJU 8/5d, Petaling Jaya	10160695	316550	28	9
+Cheng Eng Auto Accessories	2382, Jalan 1a/1, Sungai Buloh	10156480	321047	33	9
+K-Pro Auto Services	NO.10-G, Jalan Cempaka SD 12/2, Petaling Jaya	10160624	319353	27	9
+STH AUTO Services Centre	KEPONG, 1, Jalan Dagang SD 2/1G, Petaling Jaya	10162351	320171	28	9
+Soon Cit Auto Supplies	34, Jalan Ambong 2 Kepong Baru, Batu	10164678	321111	33	9
+Bintang Auto Parts and Accessories	5, Jalan 2/46A, Off, Jalan Selingsing 7, Batu	10167030	319384	33	9
+Road Runner Auto Parts	Jalan Jinjang Permai 2, Batu	10166373	320894	33	9
+QL Auto Service Centre	1861 Jalan E 5/10, Kepong	10163114	322230	27	9
+Torque Legend Auto Garage	1, Jalan SU 27, Batu Caves	10164527	323391	27	9
+PTS Tyre Auto Service	6, Jalan 7/23e, Setapak	10171939	320786	27	9
+Tyreplus - CS Auto Service	No.1, Jalan Wangsa 11, Bukit Antarabangsa, Ampang	10177125	319205	28	9
+Ban Hoe Seng Auto	1 Jalan Sri Klebang A/13, Chemor	10112212	469561	33	9
+Ban Hoe Seng Auto	14-20, 14-20, Jalan Raja Permaisuri Bainun, Ipoh	10108617	458546	33	9
+Eng Come Auto Parts Sdn Bhd	JALAN 4/50 DIAMOND SQUARE OFF, 2, Jln Gombak, Setapak	10170660	319537	33	9
+Yanti Authentic Nasi Padang	45 Keong Saik Rd, Singapore	10384146	128044	1	9
+Iskandar Regional Development Authority	Jalan Skudai, Johor Bahru	10371843	148286		9
+Mobil Tri Star Automobile	No 22, Setia 3/3, Taman Setia Indah, Johor Bahru	10375735	157400		9
+Taj Authentic Indian Cuisine	214 S Bridge Rd, Singapore	10384566	128311	1	9
+Home of Authentic Shaolin Traumatology	51 Lor 6 Toa Payoh,  01-76 Block 51, Singapore	10385251	133789		9
+Kee Chong Auto Trading	218 Syed Alwi Rd, Singapore	10385826	130728		9
+LUIS-Auto Selection Tebrau	3b, Persiaran Desa Tebrau	10379297	155007	33	9
+Torque Racing Auto Works	21, Jl. Permas 9/9, Masai	10382139	149596	33	9
+Galaxy Auto Car Care	13 Kaki Bukit Rd 4,  01-06 Bartley Biz Centre, Singapore	10391143	133900	27	9
+Power Auto Car Services	3012 Bedok Industrial Park E,  01-2026, Singapore	10394962	133680	27	9
+Hock Eng Automobile Workshop	Bedok Industrial Park E, 3012 Bedok Ind Park E, Singapore	10395034	133672	27	9
+K-Cars Auto Centre	1 Kaki Bukit Rd 1,  04-31 Enterprise One, Singapore	10390234	133386	27	9
+Pro Eight Auto Work	13 & 15, Jln Wawasan, Simpang Renggam	10332793	180301	27	9
+26 Auto Service Center	1 Jalan Industri 1/3, Mentakab	10234904	345153	27	9
+German AutoCare Kota Bharu	Seksyen 20, Jalan Kuala Krai Lot PT467, Kota Bharu	10224245	611396	27	9
+Genting Auto Accessories and Revo	2740, Jalan Long Yunus, Kota Bharu	10225744	612398	33	9
+TAC Vision Auto Services	Lot 2083, Jalan Feri Lama, Cukai	10342719	422350	27	9
+TYREPLUS - Fastrack Tyres & Auto Sdn Bhd	1B2F SL36 Lot 7036 Block 225 KNLD, 191 Pine Square, Jalan Batu Kawa, Kuching	11030968	151029	28	9
+Asiapac Auto - Mazda Bintulu	Lot 4450,4451 and 4452 Ground Floor, Jalan Abang Galau , PIER 99, Bintulu	11303698	317462	33	9
+TYREPLUS - Wheeltrak Tyres & Auto	65 Sublot 61, Matang Road, 4th Mile, Section, Kuching	11030365	157444	28	9
+Auto One Motor Services	3, Jalan Papar Spur	11593196	571083	33	9
+Kien Sing Tan Autoparts Co	27 Jalan Gadong, Bandar Seri Begawan	11492162	490821	33	9
+Honda Keningau Vermillion Autohaus	Kg Pampang, Keningau	11615041	532904	33	9
+Tian Cash & Carry Auto Centre	1C, Jalan Dato Ismail Hashim, Bayan Lepas	10027809	532986	33	9
+Keat Cheong Auto Service Centre	5A, Tanjong Tokong Rd	10030509	544670	27	9
+V Max Autoworks Sdn Bhd, Klang Pandamaran	663C, Jln Pendamar, Pelabuhan Klang	10141663	301432	27	9
+NS Tyres Car Auto Service	Jalan Bukit Kemuning, 1 , JALAN G25/G, Shah Alam	10152867	301672	28	9
+Lim Auto Tyre & Battery Services	1, Jalan Jimat 25/87, Seksyen 25, Taman Sri Muda, Shah Alam, 40000	10153741	302453	27	9
+Proton Sianghin Auto Sdn Bhd - SS14 Subang	Lot 5493, Jalan SS 14/1, Subang Jaya	10158672	307263	33	9
+TYREPLUS - Vigor Auto Sdn Bhd (Bukit Raja)	No.3, Jalan Astana 1B/KU2, Bandar Bukit Raja, Klang	10145470	308708	28	9
+Kim Ban Huat Auto Company	No. 6B, First Floor, Jalan Hang Lekiu, Banting	10150680	281340	27	9
+TYREPLUS - TS Tyre Autocare (Rimbayu)	30-G, Jalan Flora 1/1, Bandar Rimbayu, Telok Panglima Garang	10154658	293292	28	9
+Mobil Jitu Tayar Dan Auto Servis	No Lot 445, Jalan Salak F1, Besar, Salak Tinggi, Sepang	10174784	280305		9
+Rejab Auto Spa & Car Wash	191, Jln LP 7/2, Seri Kembangan	10166979	301088		9
+Sime Darby Auto Selection Balakong	Level 3, Lot 60566, Balakong	10175306	302759		9
+TYREPLUS - Mine Auto and Tyre Services	2 F-1-GA, Jalan Prima Saujana 2/d, Taman Prima Saujana, Sek, Kajang	10180424	300896	28	9
+西關大少 Xiguan Authentic Wonton Noodles	G-8 Jalan Cenuk 1 Bandar Puchong Jaya 47100	10162955	305670	1	9
+TYREPLUS - Q Team Auto Services	25, Jalan Damai Perdana 1/8b, Bandar Damai Perdana, Cheras	10173987	304653	28	9
+Nasi Kandar Pelita @ auto city	1608, G2, G3, F1, F2 & F3, Jalan Perusahaan, Perai	10043130	533783	1	9
+喜来登Restaurant, Juru Auto City.	1687 Jalan Perusahaan, Perai	10043170	533798	1	9
+LSH Tyre Auto Service Centre	72, Jalan Lembah Permai 4, Bukit Mertajam	10045716	534967	28	9
+BYD TREC KL - Beyond Auto	16 Jalan Tun Razak, Bandar Kuala Lumpur	10172120	314124	33	9
+Ah Seng Tyres and Auto Service	40 OFF Jalan Ng Song Teik Tmn Pertama Ipoh	10105572	460439	28	9
+One City Tyre Auto Service	No 16A, Batu 3, Jln Langgar, Alor Setar	10039286	614079	28	9
+Man Heng Auto Service (Bosch)	62, Jalan Medan Putra 3, Medan Putra Business Centre, Batu	10162526	319150	27	9
+KLH Auto Tyre Service Centre	425, Jln Sultan Azlan Shah, Bandar Kuala Lumpur	10168424	317959	28	9
+Mobil J One Auto Work Sdn Bhd	No 58, Lot 2102, Batu 4 1/4, Gombak, Wilayah Persekutuan	10170150	320533		9
+Seng Loong Tyres and Auto Service	No. 12 & 12A, Persiaran Halaman Ampang 21, Ipoh	10113622	457793		9
+C&C Mitsubishi Authorised Service Centre	239 Alexandra Rd, Singapore	10381332	129126	27	9
+Tourism Authority of Thailand Singapore Office	372 Orchard Rd, Singapore	10383056	130738		9
+JXH Auto Tyre and Aircond Service	38, Jalan Pulai Makmur 5/1, Skudai	10357965	155683	27	9
+Authentic Hakka Yong Tau Foo	110 Pasir Ris Central, Singapore	10395139	137344	1	9
+AKG Autoworks- EcoWorld Kota Masai	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang	10393991	148107	27	9
+SJ Auto Car Wash Express	148, Jalan Mersing, Kluang	10332390	203144		9
+Advance Tyre Auto Service Centre	B-172, Lorong IM 8/33, Kuantan	10330399	382585	28	9
+Mobil Probima Auto Supply & Services Sdn Bhd	Lot 17980, Kampung Mengabang Telung, Kuala Terengganu	10305297	543617		9
+Bengkel Kereta NSF Auto Works	A15 lorong padang lalang 8, Jalan Padang Lalang, Kuantan	10333566	381280	27	9
+Lau Auto Tire and Battery Service	Ground Floor, Lot 8675, Jalan Pending, Kuching	11038609	155257		9
+Mitsubishi Motors Sibu Jimisar Autotrade	Lot 2475, Persiaran Brooke, Sarawak, Sibu	11183039	229803	33	9
+Mitsubishi Miri Jl Nippon Auto	LOT 4071 BLOCK 1 LLD, Jalan Bintulu - Miri	11399204	434130	33	9
+F1 Drive Thru Auto Wash	860, Jalan Krokop Utama, Miri	11400176	442784		9
+TYREPLUS - Kintrac Auto Services (Sabah)	Mile 6.5, Jalan Tuaran, Inanam, Kota Kinabalu	11613251	599295	28	9
+Continental Setia Tyre Auto Service Centre	NO. 1 & 3, Jalan Utama 1/1, Puchong	10160935	300383	28	9
+Mobil Hiap Lik Auto Service Centre	No 7618, Jalan 20, Kawasan 16, Sungai Rasau, Klang	10148135	305910		9
+TYREPLUS - Auto City Tyres and Car Care	15/H Lot 06, 15/H, Kompleks, 01, Jalan Pahat H, Shah Alam	10152502	306431	28	9
+Autohaus KL - Shah Alam Seksyen 15	43 Jalan 15/23, Shah Alam	10154263	306328	27	9
+SJ Automotive PAKAR Repair Aircond Kereta	6-GF, Jalan Setia Perdana AY U13/AY, Shah Alam	10147115	312293		9
+Tuah Setia Auto Services [Setia Alam]	41-G, Jalan Setia Utama AR U13/AR, Shah Alam	10146638	312608	27	9
+Castrol Auto Service Workshop - Maxzone Autocare Sdn Bhd	7/L, 1, Jalan Kristal L7/L, Shah Alam	10148587	307580		9
+TYREPLUS - TS Tyre Autocare (Tropicana Aman)	26-G, Jalan Aman Sinaria 6, Bandar Tropicana Aman, Telok Panglima Garang	10152885	294427	28	9
+Mobil Siong Huat Auto Service & Workshop	No D3/21/G, Dutamas 3, Balakong, Taman Dutamas, Cheras	10176085	303188		9
+Old Town White Coffee Auto City	1826-G1, Jalan Perusahaan, Perai	10042954	533766	2	9
+Yu Village 渔家庄 Auto-City Riverpark	1938, Jalan Perusahaan, Perai	10042771	533636	1	9
+Dozo Juru Auto-City Riverpark, Perai	1941, Jalan Perusahaan, Perai	10042825	533638	1	9
+Autoward One-Stop Car Service Centre	LOT 1262, Jalan KPAT 3A, Ampang	10175919	313394	27	9
+CT Audio Auto Accessories & Air-Cond	35, Jalan Siam, George Town	10032172	541362	33	9
+Mercedes-Benz Authorised Service Center Alexandra	301 Alexandra Rd, Singapore	10380773	129038	27	9
+MRM Autospa Car Wash & Dobi Karp	Jln Bukit Baru- Duyong	10228193	221247		9
+Castrol Auto Service Workshop - Lee Workshop	Lot 3574, Jalan Paka, Sura	10341880	474027		9
+Labuan Financial Services Authority - Labuan FSA	Labuan Financial Services Authority (Labuan FSA) Level 17, Main	11524907	527643		9
+Castrol Auto Service Workshop - Bug Auto Center Plt	4, Jalan Ss 13/3D, Subang Jaya Industrial Estate	10159508	306910		9
+Isuzu Puchong - SV Prestige Auto - Elson Loh	4 Jalan Bandar 3, Puchong	10161726	303855	33	9
+Tyreplus - TS Tyre Autocare (PJS3, Taman Medan)	B3-9, Jalan PJS3, 11C, Taman JRK Delta, Petaling Jaya	10163728	307521	28	9
+TotalEnergies Quartz Auto Services - Tegap Automobile Engineering	Lot 32082, Jalan Kuchai Maju 14, Jalan 3, 116B, Jalan Kuchai Lama, Kuala Lumpur	10169039	308923	27	9
+TotalEnergies Quartz Auto Services - MZ Auto Enterprise	2 Jalan Menteri, Sungai Ramal Baru, Kajang	10176820	298992		9
+Castrol Auto Service Workshop - WTF Auto Services Sdn Bhd	Jalan Chan Sow Lin, 23A, Jalan Empat, Kuala Lumpur	10171286	311665	27	9
+TotalEnergies Quartz Auto Services - Ultimate Auto Service	Hala Perusahaan Menglembu 2	10106466	457656		9
+Castrol Auto Service Workshop - STH Auto Garage Sdn Bhd	60, Jalan Sbc 8, Batu Caves	10168466	323102		9
+Castrol Auto Service Workshop - Ps Auto Garage	4901, Jalan Merbau 13, Kulai	10362054	165207		9
+HUAWEI Authorized Experience Store_Batu Pahat Mall	G05B, Ground Floor, Batu Pahat Mall, 325, Jln Kluang	10296248	186426	33	9
+TotalEnergies Quartz Auto Services - Kean Seng Tyre & Battery Sdn Bhd	566&574, Jalan Air Itam, George Town	10028902	540478	33	9
+JC Automart Car Audio Accessories & Tint Shop Specialist	No.3 & 5, Jalan PU 7/3, Puchong	10161604	299236	33	9
+Castrol Auto Service Workshop - Spec C Auto Service Sdn Bhd	Lot PT50. No.1, Seri Kembangan	10171176	301575		9
+正记手工金瓜板面 • Handmade Pumpkin Pan Mee • Authentic Kuching Cuisine	495, Jalan Haruan 4/4, Rasah	10191730	270817	1	9
+Castrol Auto Service - KSD Auto Service Kuala Lumpur	C-0, 3, Jalan 1/38a, Batu	10165591	318621	27	9
+Ali Auto Paint - Bengkel Cat Kereta Sg Buloh	Lot 362-C, Jalan Matang Pagar, Sungai Buloh	10156108	324246		9
+Caltex Havoline autoPro Car Workshop Bukit Merah By Motoserv	3781 Jalan Bukit Merah, Inside Caltex Station, Singapore	10381503	128453	27	9
+Castrol Auto Service Workshop - Smart Tyres Service Center	Pusat Perdagangan, 48, Jalan Kebun Teh 1, Johor Bahru	10375393	148561		9
+Mat Noh & Rose Authentic Ginger Fried Chicken Rice	Whampoa Drive Makan Place, 91, Singapore	10385393	132368	2	9
+Cơm Tấm Ăn Là Ghiền - Authentic Vietnamese Cuisine at Bedok	527 Bedok North St 3, Singapore	10392815	133391	1	9
+Win Hin Auto Parts 4X4 Tire Centre	CL-112 Batu, 7, Jln Gambang, Kuantan	10324184	377005	28	9
+Castrol Auto Service Workshop - Wai Network Car Care Centre Sdn. Bhd.	26, Jalan Penchala, Petaling Jaya	10164187	308570		9
+Castrol Auto Service Workshop - Lim Brothers Tyre And Auto Accessories	No 34 & 55, Jalan Lipis, Raub	10186126	379685		9
+Castrol Auto Service Workshop - B & U Tyres And Batteries Service Company	52F, Jalan Lanang, Sibu	11183491	228637		9
+Autoria Sdn Bhd	Lot 13248, Jalan Raja Permaisuri Bainun, Ipoh	10109715	458256	33	9

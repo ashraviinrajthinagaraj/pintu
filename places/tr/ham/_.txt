@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_52_80 3_53_79 3_53_78 3_68_78 3_67_83 3_54_76 3_76_76 3_59_80 3_81_82 3_81_74 3_73_75 3_80_75 3_61_73 3_72_73 3_78_75 3_82_79 3_58_82 3_62_76 3_52_81 3_61_77 3_82_75 3_59_78 3_69_73 3_56_80 3_52_79 3_53_81 3_53_83 3_53_82 3_88_79 3_56_73 3_57_80 3_56_75 3_58_81 3_86_76 3_55_73 3_57_73 3_59_73 3_58_75 3_58_73 3_67_82 3_58_72 3_59_72 3_60_72 3_55_79 3_62_73 3_63_73 3_64_75 3_63_82 3_64_73 3_65_72 3_65_79 3_65_73 3_67_72 3_66_73 3_68_73 3_64_72 3_64_83 3_54_75 3_54_74 3_55_75 3_75_81 3_79_82 3_53_77 3_54_79 3_58_80 3_54_80 3_54_81 3_54_78 3_54_77 3_55_74 3_55_76 3_57_82 3_56_74 3_55_78 3_55_77 3_62_78 3_71_80 3_71_74 3_57_76 3_55_80 3_56_77 3_57_78 3_57_77 3_62_81 3_56_76 3_57_75 3_57_81 3_63_74 3_86_77 3_59_75 3_56_79 3_57_79 3_55_81 3_59_81 3_61_81 3_71_83 3_71_81 3_77_74 3_59_79 3_60_74 3_58_77 3_54_83 3_54_82 3_55_82 3_55_83 3_56_82 3_74_82 3_75_80 3_61_74 3_58_74 3_60_73 3_60_75 3_61_75 3_62_74 3_63_75 3_74_74 3_65_74 3_65_75 3_65_80 3_58_76 3_58_78 3_59_77 3_59_76 3_58_79 3_60_79 3_62_77 3_61_79 3_61_78 3_63_78 3_72_80 3_72_82 3_64_76 3_64_79 3_60_78 3_60_77 3_65_78 3_70_77 3_60_76 3_66_74 3_68_75 3_68_74 3_70_73 3_67_75 3_67_76 3_68_76 3_69_75 3_69_77 3_70_74 3_63_79 3_71_77 3_60_81 3_62_82 3_66_79 3_67_77 3_67_78 3_69_79 3_70_78 3_69_78 3_68_77 3_63_81 3_67_79 3_60_80 3_59_82 3_62_80 3_63_80 3_66_80 3_67_80 3_71_73 3_67_81 3_66_81 3_69_80 3_69_81 3_60_82 3_61_82 3_65_82 3_64_81 3_68_82 3_72_72 3_70_81 3_74_79 3_73_72 3_74_73 3_72_81 3_72_74 3_72_78 3_73_82 3_73_80 3_72_76 3_75_82 3_73_74 3_73_81 3_73_79 3_74_76 3_66_82 3_68_83 3_64_82 3_75_74 3_76_73 3_74_77 3_76_77 3_77_75 3_80_80 3_75_75 3_76_78 3_76_75 3_78_77 3_79_74 3_78_79 3_81_75 3_79_76 3_78_76 3_75_79 3_76_81 3_69_83 3_70_84 3_70_83 3_69_82 3_80_77 3_81_77 3_82_76 3_78_81 3_79_81 3_77_82 3_78_82 3_80_81 3_81_81 3_76_80 3_82_74 3_82_77 3_83_77 3_83_75 3_83_79 3_83_74 3_84_74 3_85_80 3_84_78 3_86_78 3_85_78 3_85_79 3_86_79 3_86_81 3_83_82 3_87_76 3_88_75
+Hamur	No:21, Sakarya Cd, Fatsa	3749890	4103068	1	9
+Limon Hamzakoy	Kemal Reis Cd. No:41, Gelibolu	2667897	4041441	2	9
+Onay Hamamı	Yıldırım Beyazıt Cd. No:10, Muratpaşa	3069697	3691334	33	9
+Demirhan HAMAM	4. Sokak 13E, Muratpaşa	3069786	3688862	33	9
+Küçükçekmece Hamamı	Akd Küçükçekmece, İnönü Caddesi 35	2877218	4099191	33	9
+Hamdizade Dondurma	H Beykent, Pınartepe Mh. Avrupa Cd. Vista 4, Sitesi No:83, Büyükçekmece	2862247	4100663	33	9
+Süleymaniye Hamam	Mimar Sinan Cd. No:20, Fatih	2896559	4101583		9
+Cağaloğlu Hamam	Prof. Kazım İsmail Gürkan Cd. No:24, Fatih	2897531	4101057	33	9
+Hamsi Pub	Muvakkıthane Cd. No:29 D:1, Kadıköy	2902386	4099029		9
+Hammamhane Hotel	Çukur Cuma Cd. No:45, Beyoğlu	2898056	4103176	4	9
+Cukurcuma Hamamı	Çukur Cuma Cd. NO : 43, Beyoğlu	2898043	4103164	33	9
+Hamam Değeryer	Reşadiye Caddesi 66, Eyüpsultan	2891830	4105090	33	9
+Alibeyköy Hamamı	Namık Kemal Cd. No:3, Eyüpsultan	2894861	4107699		9
+Dr.Cem Hamidi	Vali Konağı Cd. No:85 Kat:4 Daire:4, Şişli	2899108	4105154	6	9
+Kent Hamamı	Karagül Sk. No:8, Odunpazarı	3051594	3977313	33	9
+Watsons Hamamyolu	Hamam Yolu Cd No: 49/B, Odunpazarı	3052057	3977201	7	9
+Çarşı Hamamı	Ali Münif Yeğenağa Cd. No:143, Seyhan	3532998	3698394	33	9
+Hamur House	No:, Bağdat Cd. No:28, Yenimahalle	3279041	3995815	33	9
+Efes Hamam	Denizciler Cd. No:12 D:B, Altındağ	3285883	3993723	33	9
+Eynebey Hamamı	A. Adnan Saygun Caddesi 11, Altındağ	3285768	3993726	33	9
+Eryaman hamamı	Söğüt Cd. No:12, Etimesgut	3264174	3996702	33	9
+Hampton by Hilton	Trabzon Blv. No:2, Dulkadiroğlu	3692795	3758097	4	9
+61 Hamsi Tava	Hürriyet Cd. No:348 D:B, Konyaaltı	3063380	3690031	1	9
+Falez Hamam & SPA	Atatürk Bulvarı 187, Konyaaltı	3063041	3686260	33	9
+Grand Alanya Hamam	Damlataş Cd. No:74/A, Alanya	3198963	3654367	33	9
+Hamam Muazzam Aliağa	Atatürk mahallesi Beyazıt Caddesi 19/A Kapalı pazar yeri Güneş Sokak, Aliağa	2696820	3879499		9
+Hampton by Hilton Bursa	İstanbul Cd. No:349, Osmangazi	2906194	4022832	4	9
+Hampton by Hilton Çerkezköy	Cengiz Topel Cd. No:121, Çerkezköy	2802277	4126883	4	9
+Tarihi Vezneciler Hamamı	Bozdoğan Kemeri Caddesi 2, Fatih	2896101	4101127	33	9
+Hurrem Sultan Hammam	Ayasofya Meydanı No:2, Fatih	2897902	4100709	33	9
+Tarihi Bulgurlu Hamamı	Bulgurlu Caddesi 47C, Üsküdar	2907102	4101868	32	9
+Tarihi Galatasaray Hamamı	Turnacı Başı Caddesi 24, Beyoğlu	2897987	4103295	33	9
+Hamdi Restaurant Şişli	19 Mayıs Cd. No:2, Şişli	2898936	4106113	1	9
+Ferah Termal Hamam	Tekiz Sk. No:8, Odunpazarı	3051873	3977460	33	9
+Hamsi Balık Lokantası	Ceyhun Atuf Kansu Cd. No:12, Çankaya	3281654	3990582	1	9
+Hamsi Balık Lokantası	İstanbul Cd. No:120, Akçakoca	3111074	4108844	1	9
+Hamdullah Suphi İlkokulu	15. Cd. No:138, Çankaya	3281791	3991831	10	4
+Grand Hamit Hotel	Strazburg Cd. No:22, Çankaya	3285112	3992789	4	9
+Tarihi Şengül Hamamı	Hacı Bayram Mah. Denizciler Cad, Acıçeşme Sk. No: 3, Altındağ	3286042	3993638	33	9
+Hamam Mavi Kule	Aydınlı Yolu Cd no:137 H, Pendik	2925345	4087570	24	9
+Metropol Hamam ve Spa	Keşif Sk. No:1/C, Ümraniye	2908631	4102375	33	9
+Batıkent Termal Hamam	Erciyes Cd. NO:40, Yenimahalle	3269160	3997424	33	9
+Hampton by Hilton Bolu	Eski İstanbul Cd. No:73, Bolu	3156895	4073143	4	9
+Hampton by Hilton Sakarya	Ünlü Sk, Serdivan	3036477	4077323	4	9
+Hampton by Hilton Samsun	Işık Sk. No:2, Tekkeköy	3643037	4122501	4	9
+Hampton by Hilton Gaziantep	Prof. Muammer Aksoy Blv. No:41, Şehitkamil	3737137	3706860	4	9
+Hampton by Hilton Ordu	Yavuz Sultan Selim Cd. No:65, Altınordu	3791420	4098344	4	9
+Hampton by Hilton Çanakkale Gelibolu	Kemal Reis Cd. No:25, Gelibolu	2667894	4041320	4	9
+Hampton by Hilton Antalya Airport	Serik Cd. No:25/B, Kepez	3076735	3690863	4	9
+Çiğli Ege Spa Hamam	6779. Sokak 13, Çiğli	2707868	3848797	33	9
+Hampton by Hilton İzmir Aliaga	130. Sk. No:11, Aliağa	2697801	3883242	4	4
+Tarihi Karataş Hoşgör Hamamı	Mithatpaşa Cd. No:360, Konak	2712082	3840979	33	9
+Hampton by Hilton Istanbul Atakoy	Cevat Dursunoğlu Cd No:6, Bakırköy	2886050	4098269	4	9
+Hampton by Hilton Istanbul Kayasehir	Şht. Mustafa Bozoklu Cd No:5/1, Başakşehir	2875725	4110729	4	9
+Hampton by Hilton Istanbul Arnavutkoy	Görele Sk No:1, Arnavutköy	2871359	4121067	4	9
+Hampton by Hilton Istanbul Zeytinburnu	Prof. Muammer Aksoy Cad. No:3, Fatih	2891911	4099377	4	9
+Hampton by Hilton Istanbul Sirkeci	Hoca Kasım Köprüsü Sk. No:5, Fatih	2897361	4101365	4	9
+Kılıç Ali Paşa Hamam	Hamam Sk. No:1, Beyoğlu	2898065	4102618	33	9
+Uskudar Valide-i Atik Hamami	Eski Toptaşı Cd. No:98, Üsküdar	2902191	4101813		9
+Hampton by Hilton Istanbul Merter	Nadide Cd. No:1 D:1, Güngören	2889350	4100627	4	9
+Hampton by Hilton Istanbul Sisli	Ergenekon Mah. Dolapdere Cad. No: 9Sisli, Istanbul	2898550	4104869	4	9
+Şehit Hamza Ece İlkokulu	Tabya Cd. No:22, Kağıthane	2897063	4108125	10	9
+Ahmet Hamdi Bayraktar Ilkokulu	Oymakbaşı Sk. No:5, Odunpazarı	3053703	3974247	10	9
+Tarihi Seki Cesme Hamami	Doktor Mehmet Armutlu Caddesi 1, Karaman	3322190	3717997	33	9
+Ahmet Hamdi Tanpınar Ortaokulu	İpekyolu Sitesi Sk, Yenimahalle	3270554	3995955	10	9
+Hampton by Hilton Istanbul Kurtkoy	Millet Cd. No:27, Pendik	2930950	4092755	4	9
+Hampton by Hilton Kocaeli Symbol	Ovacik Mh. Yahya Kaptan Karsisi D100 Karayolu Uzeri Symbol AVM, N, Kocaeli	2998042	4075903	4	9
+Grand Alanya Hamam & Spa Center	Özmüftüoğlu Sk. No:3/D, Alanya	3198536	3655198	33	9
+Hampton by Hilton Istanbul Old City	Sorguccu Str. No 1 Aksaray, Fatih, Istanbul	2894943	4100927	4	9
+Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi	Alay Pavilion, Gülhane Parkı içi No:1, Fatih	2897830	4101105	21	9
+Ziraat Bankası Hamidiye-Kağıthane/İstanbul Şubesi	Hamidiye Mahallesi Girne Caddesi No: 37 A / 1 34408 Kağıthane İstanbul	2897318	4109304	12	9
+Selahattin Ayyubid Hamza Saruhan Middle School	2. Taşocağı Cad., Cemal Sururi Sok. No:42, Şişli	2900280	4107228	10	9
+Hammur	Ressam Salih Erimez Cad No:53B, Kadıköy	2907131	4098626	2	9
+Hamlakit	İnönü Cd. no:15, Gölbaşı	3280508	3979897	1	9
+Mahall Hamzakoy	Kemal Reis Cd. no 35, Gelibolu	2667909	4041413	2	9
+Hamur Ali	Çarşı Cd. No:3, Çanakkale	2640022	4014885	33	9
+Hamamaltı Kahvecisi	Fatma Sultan Sk. No:8, Edirne	2655396	4167270	2	9
+Ciğerci Hamza	Ahmet Taner Kışlalı Blv. No:36, Nilüfer	2891496	4022302	1	9
+Sultan Hamam	56. Sokak 28, Nazilli	2832123	3790298	33	9
+Saray Hamami	Ziya Gökalp Cd. 50/b, Kepez	3068096	3691746	33	9
+Hamarat Pension	Beyhan Cenkçi Cd. No.7, Kaş	2961128	3619808	4	9
+Finike hamamı	Otogar yanı, Finike	3014354	3629995	33	9
+Hamurkar Börek	Kıbrıs Cd. No:23, Nazilli	2832694	3791579	1	9
+Hamm Burger	Atatürk Bulvarı 33/1, Bergama	2717331	3911231	3	9
+Bodrum Hammam	Cevat Şakir Cad. Fabrika Sok. No:48, Eski Otogar Karşısı, Bodrum	2743442	3703723	33	9
+Kalamar Hamsinoz	Cumhuriyet Mahallesi, 27. Sk. No:6 Kat:4, Efeler	2784468	3784822	1	9
+Hamle Hotel	Gülgün Sokak No.1, Ula	2832787	3705291	4	9
+Hamit Şenocak	Yıldırım Cd. No:48, Nilüfer	2898842	4020805		9
+Büyükçekmece Hamamı	Mimar Sinan Caddesi 52, Büyükçekmece	2857571	4102296	33	9
+Avrasya Hamam	Erdemli Caddesi 3, Beylikdüzü	2863515	4101289	33	9
+Taksim Hamburger	İncirli Cd. No:47, Bakırköy	2887206	4098739	3	9
+Güven Hamamı	Ali Paşa Sk. No:4, Güngören	2887003	4101847	24	9
+Sofular Hamamı	Sofular Caddesi 28, Fatih	2894870	4101362	33	9
+Hamson No 1	Sofyalı Sokak 20, Beyoğlu	2897429	4102930		9
+Alaturka Hamam	Kw Beyoğlu, Refik Saydam Caddesi 23	2897209	4102911	33	9
+Cemberlitas Hammam	Vezirhan Cd. No:8, Fatih	2897158	4100853	32	9
+Hamdi Restaurant	Rüstem Paşa Mah Tahmis Caddesi, Kalçın Sok. No:11, Fatih	2896989	4101719	1	9
+Ağa Hamamı	Turnacıbaşı Cd. No:48, Beyoğlu	2898180	4103319	33	9
+Hamidiye Su	Selanik Blv. No: 1, Eyüpsultan	2892091	4114763		9
+Hamidiye Anaokulu	Zülal Sokak no :1, Kağıthane	2897483	4109562	10	9
+Cumhuriyet Hamamı	Merkez, Çınar Cd. No:121 D:1, Isparta	3055326	3775631	33	9
+Demirkazık Hamamı	Değirmen Sk. No:3, Odunpazarı	3051968	3977460	33	9
+Hamburgerci Mukerrem	63010. Sk. 19/A, Seyhan	3532951	3700106	3	4
+Hamburgerci mükerrem	Turgut Özal Blv. 76/A, Çukurova	3530627	3704606	3	9
+Hamura Cafe	2000 Evler Mahallesi Yunus Koca Sokak No:17, Nevşehir	3473479	3866964	2	9
+Alo Hamsi	4/A, Dilmen Sokak Gazi Şenol Caddesi &, Yenimahalle	3281410	3994294	1	9
+Yenişehir Hamamı	Sümer-1 Sk. No:16, Çankaya	3285151	3992318	33	9
+Yenişehir Hamamı	no:7, 254. Sk, Yahşihan	3346410	3986581		4
+Sultan Hamamı	Mevlevi Cd. No:27, Melikgazi	3548994	3872007	32	9
+Bahçelievler Hamamı	Azerbaycan Cd. No:77, Çankaya	3282805	3992417	33	9
+Ankara Hamsi	Alparslan Türkeş Cd. 11/A, Çankaya	3281650	3993052	1	9
+Altuntaş Hamamı	Hatuniye Mah.( İçeri Şehir) Şifre Sokak No 3/1, Amasya	3582623	4065194	33	9
+Hamit Kumaş	İstiklal Cd. No:81, İzmit	2992644	4076411	33	9
+Hamit Erbalcı	İbrahimli mahallesi Naci topçuoğlu caddesi No:28/D, Şehitkamil	3732389	3707714		9
+Hamarat Petrol		3719964	4107337	14	4
+Hamsikoy Teras	Hamsiköy Köyü, Maçka	3948066	4069257	2	9
+Massa Hamburger	Devlet Sahil Yolu Cd. No:475/A, Ortahisar	3966908	4099481	3	9
+Hamzadere Sulama Birliği	Koyuntepe Köyü, Ipsala	2633878	4076734		9
+Dönerci Hamdi Usta	Tekelioğlu Caddesi Beyaz Dünya İş Merkezi No:1, Muratpaşa	3076137	3685135	1	9
+Esilay Hamam ve Spa	1077. Sk. No:3a, Fethiye	2910901	3666260	33	4
+Harman Spa & Hamam	Mustafa Kemal Bulvarı 3, Fethiye	2912358	3662494	33	9
+Topkapı Hamam and Sauna	Havaalanı Caddesi 72, Muratpaşa	3078956	3686248	33	9
+Antalya Mega Hamam	2312. Sk. No:6, Muratpaşa	3080639	3685349	33	4
+Gul Hamam and Spa	3008. Sk. no 10A D:32, Erdemli	3432246	3660904	33	4
+Hamaloğlu Kahve Evi	34301. Sk. 24 B, Mezitli	3454535	3674855	2	4
+Haci Hekim Hamami	Hacı Yamak Sk. No:1, Bergama	2717992	3912090	33	9
+Hamzahocalı Köyü / Kınık	Hamzahocalı Köyü, Kınık	2746055	3912397		9
+Hamza Babanın Yeri	Hükümet Cd. No:76, Ahmetli	2793842	3852026	3	9
+Bakırköy Havuzlu Hamam	Yeni Fişekhane Caddesi 68/1, Bakırköy	2887022	4097780	33	9
+Mehmet Hamdemirci Kuyumculuk	Nalbantoğlu Mahallesi Kutucular Sokak, Kapalıçarşı No:20, Osmangazi	2906277	4018431	33	9
+Hamido Baklava Çorlu	Çetin Emeç Blv. No:142 D:144, Çorlu	2783231	4114853	33	9
+Tarihi Çeşme Hamamı	Bankalar Cd. No:21, Beyoğlu	2897264	4102420	33	9
+Mr. Hamza Plus	Ayla Algan Sok. No: 5/A, Şişli	2898825	4105078	3	9
+Hamam Cafe & Park	Dalboyunoğlu Cd, Isparta	3055749	3776397	2	9
+Hamurcu Unlu Mamulleri	Tuna Cd. 45/A, Kocasinan	3551569	3873834	3	9
+Dışkapı meydan hamamı	Altındağ Caddesi 2	3285926	3995125	33	9
+Tarihi Karacabey Hamamı	Talatpaşa Blv No:101, Altındağ	3286594	3993373	33	9
+Anadolu Olimpik Hamamı	Mimar Sinan Caddesi 42, Pendik	2926265	4089008	33	9
+Hamsilos Balık Lokantası	Bulgurlu Cd. No:120 D:1B, Üsküdar	2907742	4101686	1	9
+Türk Hamam Müzesi	Yenice Sokak 23, Beypazarı	3191702	4016975	21	9
+Fes Osmanlı Hamamı	Etlik Caddesi 103/1, Keçiören	3282997	3997382	33	9
+Osman Hamdibey İlkokulu	Atlılar Sk. No:71, Keçiören	3286438	4000670	10	9
+Şentepe Hamam Ve Sauna	734. Cadde 12, Yenimahalle	3280171	3998114	4	9
+Haminne KURU KAHVE	Mehmet Ağa Apartmanı, Ulugazi Sk. No:3, İzmit	2993182	4076508	2	9
+Saray Pastanesi Hamitteyiz	Hasan Çenet Cd. No:31, Osmaniye	3624207	3707679	33	9
+Gaziantep Hamam Müzesi	Sadık, Mehmet Dai Sk. No:20, Şahinbey	3738268	3706506	21	9
+Tarihi Bulancak Hamamı	Hamam Sk. No:8, Bulancak	3823211	4093875		9
+Hamsiköy Butik Otel	Hamsiköy merkez küme evleri no163, Maçka	3948221	4068394	4	9
+Hamsiköy Çınar Usta	Çınar Usta, Hamsiköy, Maçka	3948018	4068766	1	9
+Koprulu Hamdibey Ilkogretim Okulu	Kemalpaşa Mh. Mehmet Çavuş Sk. Pk:17900 Eceabat/çanakkale	2635691	4018645	10	9
+61 Hamsi Tava Konyaaltı	Arapsuyu 663. Sokak No:2/1 Niyazi Abay Aprt, Konyaaltı	3064403	3687433	3	9
+Garaj Burger (Hamburger Fethiye)	Yerguzlar Cd. no:30/a, Fethiye	2912248	3665559	3	9
+Lara World Spa & Hamam	Güzeloba Mahallesi 2295 Sk, Lara Cd. No: 21, Muratpaşa	3080185	3685163	33	9
+Alanya Atak Hamam Sauna	Kızlarpınarı Caddesi 62, Alanya	3197883	3655506	33	9
+Side Demirhan Hamam & Spa	Cennetler Cd. no:7, Manavgat	3140341	3678019	33	9
+Hamza Rustem Fotograf Evi	6522. Sk. No:8, Karşıyaka	2707593	3847958	21	4
+Firuze Hamam Söke ve Kuşadası	Sekiler Caddesi 15, Söke	2740764	3775035	33	9
+Karadeniz Balıkçısı Hamsi Laz	Efeler	2783616	3784255	1	4
+Hamdullah suphi Tanrıöver ilkokuku	İrfaniye Sk. No:28, Bakırköy	2883574	4096083	10	9
+Hamitler - Fethiye Metro İstasyonu	Nilüfer	2897552	4023692		4
+Hamdİ Akverdİ İLkokulu BakirkÖY	Demirkapı Cd. NO:34, Bakırköy	2886682	4098540	10	9
+Şehit Hamza Çavuş İlkokulu	Esentepe MAH ÇAMLIBEL CAD, ÇAVUŞ İLKOKULU BLOK NO 10 D:1, Çorlu	2783908	4115721	10	9
+Hamidiyem Sultan Reyhani Cami	Çamlık Sk, Kırklareli	2722326	4174384	8	9
+Nohut Dürümcü Hamonun Yeri	İkbal Sk. No:9, Güngören	2887180	4102549	1	9
+Elibol Tarihi Yeşildirek Hamamı	Tersane Caddesi 124, Beyoğlu	2896905	4102567	33	9
+Diş Hekimi Hamza Keskin	Küçükköy Yolu Cd, Gaziosmanpaşa	2890685	4107002	6	9
+Naci Baba Hamsiköy Sütlacı	Orhan Seyfi Orhon Cd. No:70 D:E, Üsküdar	2905987	4103929	33	9
+Beyşehir Tarihi Eşrefoğlu Hamamı	Kahvehane Sk. No:4, Beyşehir	3171794	3768421	8	9
+Germiyanogullari Hamam Caybasi Subesi	1603. Sk. NO:3, Merkezefendi	2908509	3777423	33	4
+Halil Hamit Paşa Library	İl Kültür Müdürlüğü Zemin Kat, Isparta	3055799	3776508	26	9
+Çınar Hamam Sauna Havuz	850. Sokak 5A, Aksaray	3401520	3836577	33	9
+Ahmet Hamdi Akseki Mosque	Dumlupınar Blv. No:153, Çankaya	3276304	3990660	8	9
+Hamutçu Döner Lahmacun Tava	Bosna Hersek Cd. No:18, Çankaya	3281971	3991690	1	9
+Akdeniz Spa - Hamam - Havuz	Onur Sokak 28, Melikgazi	3542657	3873442	33	9
+müfettiş hamdi girgin anaokulu	Gülbeyaz Sk No:6, Yalova	2927183	4064570	10	9
+Hamit & Murat Bayan Kuaförü	Kadıyoran Sk. Ümit apt No:6 a, Kartal	2918909	4089190	33	9
+Hamid Aytac Spor Kompleksi	Atatürk Caddesi 6, Pendik	2925575	4089545	24	9
+İstanbul Hamamı Spor Kompleksi	Cumhuriyet Cd. No:123/B, Beykoz	2910489	4109238	24	9
+Yildiz Hamak ve Bahce Mobilyalari	Cumhuriyet mah Atatürk cad, Dilek Sk No:421, Arifiye	3034336	4069870	33	9
+Eski Hammam Restaurant & Cafe	Odun Pazarı Cd. No:124, Kilis	3711908	3671441	1	9
+Sivas Hamza Yerlikaya Ortaokulu	Tuzlugöl Mah. 47. Sokak No:8 Merkez/SİVAS Hamza Yerlikaya Ortaokulu	3698309	3974497		9
+St. Abdulkadir Hamamcıoğlu Ortaokulu	169 Nolu Sokak, Şehitkamil	3736310	3709026	10	9
+Mardin Tarihi Emir Hamamı	Cumhuriyet Caddesi No:185, Artuklu	4074186	3731384		9
+Uğur Usta Hamsiköy Sütlacı	Hacı Ziya Habiboğlu Caddesi no 37, Ortahisar	3969751	4100360	33	9
+Hamsikoy Restoran Cinar Usta	Trabzon Gümüşhane Yolu, Maçka	3948018	4068766	1	9
+Hamsiköylü Ahmet Ustanın Yeri	Hamsiköy Mahallesi, No.17, Trabzon	3948236	4069032	1	9
+Dededen Toruna Hamsiköy Sütlacı	İnönü Mahallesi İnönü Caddesi Aygül Apt. No:133/C, Ortahisar	3970950	4100399	2	9
+Hamza Tas Imam Hatip Ortaokulu	839. Sokak 40, Muratpaşa	3070982	3689922	10	9
+Metin Usta Hamsiköy Sütlacı Beylikdüzü	Nazım Hikmet Blv. no: 75 D:E, Esenyurt	2865007	4101860	33	9
+Grand Hamit By Karadayı Airport Hotel	Fatih Cd. No:53, Arnavutköy	2873812	4118682	4	9
+Salon damat Hamza Eren Kay	salon damat, Vezir Cd. No:7, Fatih	2893151	4101214	33	9
+Hamur Kovanı Pasta & cafe & Restaurant	Karadeniz, Eski Edirne Asf, Gaziosmanpaşa	2888212	4107548	33	9
+Osman Hamdi Bey House and Museum	Gebze	2942675	4076937	21	4
+Hamza Usta Tiryaki Nargile & Cafe	Amasya Beyannamesi Cd No:17, Etimesgut	3261641	3997596	2	9
+Parlak Adimlar Anaokullari Hamidiye Subesi	Kıvrımlı Sok. No:16, Çekmeköy	2918726	4102609	10	9
+Ham Ham Pasta Simit Cafe	Hacıkadın, Bademlik Yolu Cd. No:30, Keçiören	3287408	4001218	33	9
+Hammuşun Yeri Yağmur Kahvaltı Salonu	Döver Mah. Döver Sokak Köy Meydanı Türbe Yanı, Defne	3612457	3611507	1	9
+Tarihi Mehmet Ali Bey Hamamı	Akdeğirmen Mah, Kepenek Cd. No:33, Sivas	3701974	3975399	24	9
+Metin Usta Hamsiköy Sütlacı Maçka	Metin usta Hamsiköy sütlaçı, Atatürk Cd. No:4, Maçka	3961208	4081239	33	9
+Hamamizade İhsan Bey Kültür Merkezi	Sümer Sokak 1, Ortahisar	3973116	4100627		9
+Cev ÖZel Hamdullah EmİN PaŞA Okullari	Oba, Karakocalı Mevkii, 07450 Alanya/Antalya	3207019	3653854	10	9
+Hamitler Toki Mesleki ve Teknik Anadolu Lisesi	Hamitler Sk, Osmangazi	2898386	4026760	10	9
+Dis Hekimi Hamit Coskun Corlu Dent	Salih Omurtak Cd. No:51/3 D:4, Çorlu	2781892	4115479	6	9
+Victory Spa Istanbul – Luxury Spa & Hammam	Mimar Kemalettin Mahallesi, Mithatpaşa Sokak, Numara:1 A Blok, Kat: -1, Fatih	2896420	4100904	33	9
+Payitaht Hamam Havuz Fitness Spa Sauna	Uğur mumcu Atatürk bulvarı, Sultangazi	2887321	4110647	24	9
+Hamzaoğlu Akçaabat Köfte & Balık & Kahvaltı Salonu	MEŞRUTİYET MAH SELANİK CAD NO 50:A/B, Çankaya	3285707	3991873	1	9
+Ankara Düşünce ve Araştırma Merkezi (ADAM) - Hamamönü	Tanış Sokak 2A, Altındağ	3286661	3993152		9
+Şehit Öğretmen Hamit Sütmen Orta Okulu	Sarısu Sokak 3, Sultanbeyli	2926862	4098204	10	9
+Bolu Sultan Hamamı ve Spa Güzellik Merkezi	Süreyya Sk. No:2, Bolu	3160987	4073254	32	9
+Hamdani Restaurant - Her Akşam Sıra Gecesi	Mah.1 Cad No:455, Artuklu	4073044	3731312	1	9
+Niyazi Usta Hamsiköy Sütlacı Köy kahvaltısı	Hamsiköy Mh, Maçka	3947955	4068820	1	9
+Hoşislamlar Şeyh Hamza Sultan Türbesi Atkaracalar Çankırı	Hoşislamlar Cami, Hoşnanbar Küme Evler 5, Atkaracalar	3307879	4077655		9
+Konfor İskenderun Masaj Salonu Hamam, Spa & Sauna	Pınarbaşı Hikmet Kimyon Pınarbaşı Caddesi Apt. No:82C, İskenderun	3616716	3657705		9
+Deniz Edirne Tava Ciger Sari Et Hamburger Restorant	Büyük Cami Mahallesi Zanatkarlar Caddesi Efes Bulvarı No:50 iç kapı, Keşan	2662033	4085840	1	9
+Istanbul - Sisli Hamidiye Etfal Mesleki ve Teknik Anadolu Lisesi	Halaskargazi Caddesi/Etfal Hastanesi Sk D:12, Şişli	2898849	4105777	10	9
+Hamidomanavgat	Demokrasi Bulvarı 49, Manavgat	3144002	3678213	17	9
+Hamurkar	Jandarma Kavşağı Ortaokul Cad, Didim	2726900	3736980	1	9
+Hamburgers	Menderes Caddesi 26B, Buca	2717027	3838891	3	9
+Hamboya	"Büyükçekmece, Ekşinoz Cad", Esenyurt	2868051	4101918	2	9
+Hamadankünefe	İstiklal Cd. no:60, Derince	2984443	4075944	33	9
+hamsiköyotel	çıralı sokak No:1 no: 25, Maçka	3948357	4068259	4	9
+Hamidiye Camii	Ayvalık	2666281	3933059	8	4
+Hamidiye Camii	Atatürk Cd. No:107, Kırşehir	3416949	3913638	8	9
+Turpculu Hamdi	Turpçu, Turpçular	2643622	4094051	1	9
+Turpculu Hamdi	Turpçu, Turpçular	2643330	4093330	1	9
+Onay Hamamı	Sarısu Kadınlar Plajı, Konyaaltı	3059481	3682446	33	9
+Osmanlı Hamam	Gazi Mahallesi 1307 Sokak Şimşek Apt G Blok No:70, Yenişehir	3460334	3678270	33	9
+Peloid hamam	D:400, Serik	3096479	3693431	33	4
+Belediye Hamamı	Yıldırım Cd. No:2, Kuşadası	2725771	3785833		9
+Selcuk Hamam	2002. Sokak 7, Selçuk	2737143	3795146		9
+Hamurcu Alsancak	Kıbrıs Şehitleri Caddesi 22A, Konak	2714268	3843862		9
+Hamzabey Cami	Mustafakemalpaşa	2841014	4003855	8	4
+Hamdemirciler Kuyumcu	Nilüfer	2891312	4022555	33	4
+Hamzabey Külliyesi	Hamzabey Cd. No:30, Osmangazi	2904169	4019237	9	9
+Hamitdede Cami	Camlı Sk. No:13, Osmangazi	2898190	4024241	8	9
+Hammer Gym	Orhan Öztırak Sk. No:4, 59030, Süleymanpaşa	2757933	4098692	24	9
+Galeri HAMDİ	Küçükçekmece	2877076	4098602		4
+Hamboya Tekstil A.Ş	Velimeşe Sanayi Bölgesi Hacı Şeramet Mevkii, Ergene	2787787	4121630		9
+Hamle Tekstil	C/4 Blok No:1-2-3-4-23-24-25, 1575. Sokak, AlKop Sanayi Sitesi No:26, Esenyurt	2864382	4107471		9
+Kanatçı Hamza	Garaj sokak, Çerkezköy	2796452	4127048	1	9
+Aziziye Hamamı	Rasimpaşa Mh Rıhtım Cad, Recaizade Sk. No:17 D:19, Kadıköy	2902613	4099401	33	9
+Hammer Muzik	Muhurdar Cad., Akmar Pas. 70/12, Kadıköy	2902265	4098939	33	9
+Firuzaga Hamamı	Çukur Cuma Caddesi 6, Beyoğlu	2897949	4103043	33	9
+Güneş Hamamı	Savtekin Cd. No:2, Odunpazarı	3051965	3977330	33	9
+Hami Kuyumculuk	Dumlupınar Blv. No:6 D:56, Yenimahalle	3280939	3991261	33	9
+Hammam Ankara	Gazi Mustafa Kemal Blv. No:131/A, Çankaya	3284076	3993314	33	9
+Şengül Hamamı	Acı Çeşme Sokak 3, Altındağ	3286044	3993637	33	9
+Yalı Hamamı	Hamam Sk. No:2, Maltepe	2913001	4092002	33	9
+Yenidoğan Hamamı	Yenidoğan mahallesi Ufuk caddesi, Hisar Sk, Sancaktepe	2923102	4100939	33	9
+Orta Hamam	İzzet Baysal Cd. No:106, Bolu	3160802	4073230	32	9
+Balikci Hamdi	Oramiral Salim Dervişoğlu Cd. No:7, İzmit	2992928	4076043	1	9
+Paşa Hamamı	Paşa Hamamı Sk. No:12, Merzifon	3546380	4087632	33	9
+Meydan Hamamı	Meydan Çarşısı, Antakya	3616281	3620430	4	9
+Dolunay Hamburger	Halkevi Cd. No:29, Ortahisar	3972793	4100706	3	9
+Hamlık City	Hamlık, Fatsa	3749851	4101035		9
+Hamlık City	Hamlık, Fatsa	3750086	4102895		9
+Begonville SPA Hamam	Begonville otel, çıldır mahallesi kemal seyfettin elgin bulvarı, 170., Marmaris	2825648	3684834	4	9
+Hamlet Beach Antalya	Akdeniz Bulvarı 15, Konyaaltı	3063993	3686228	1	9
+Dönerci Hamdi Usta	Süleyman Demirel Cd. No:38, Pamukkale	2910830	3774634	1	9
+Dönerci Hamdi Usta	19 Mayıs Mah. Şemsettin Günaltay Cad. 135 Kazasker, Kadıköy	2908448	4096960	1	9
+Ilkem Hamile Giyim	Elmalı Mahallesi 3. Sok. 2/D, Kışlahan Çarşısı No:49, Muratpaşa	3070413	3688855	33	9
+Yağmur Sauna ve Hamam	Akdeniz İstiklal Cad, 4606. Sk. No:2-A	3462422	3679687	33	9
+Eski Hamidiye Cami	Tabuk Sk. 1-1, Karesi	2788846	3965065	8	9
+Meşhur köfteci hamdi	Açık Pazaryeri no 16, Menteşe	2836660	3721515	1	9
+Mustafa Bey Hamamı	Habibi Sk. No:1, Amasya	3583556	4065419		9
+Nasuh Paşa Hamamı	7. Hamam Sk, Osmangazi	2906831	4018149	33	9
+Hamitler Merkez Cami	Gür Cd No:2, Osmangazi	2898172	4024598	8	9
+Hz. Hamza Camii	Anafartalar Cd. No:2, Ümraniye	2910030	4101426	8	9
+Trakya Hamam Spa	Cumhuriyet Blv. 9 T-1, Çorlu	2783285	4114494	33	9
+Wellness Hamam ve Spa	Kırklareli	2722938	4173351	33	4
+Çatalca Belediye Hamamı	Atatürk Cd. No:64, Çatalca	2846396	4113858		9
+Haci Hamza Cami	Hacı Piri Sk. No:75, Fatih	2892323	4100097	8	9
+Hamza Kebap salonu	Tezgahçılar Sk. 11/A, Fatih	2895424	4101730	1	9
+Mehmet Ağa Hamamı	Mehmetağa Hamamı Sok. No:5, Fatih	2894506	4102682	8	9
+Hamur Isi Cafe	Haraççıbaşı Sk. No:6/A, Fatih	2895541	4102687	2	9
+Çatma Mescit Hamamı	Hayratçı Sokak 1-3, Beyoğlu	2898542	4103986	33	9
+Radim Hammam Radiator	4. Cadde 2A, Kütahya	3067391	3974612		9
+Selçuk Hatun Hamam	Yunus Emre Bulvarı 45, Yıldırım	2910807	4020188	24	9
+Hamamarkası Public Square	Altındağ	3286454	3993410	2	4
+Bacchus Cafe Hamamönü	Sarıkadı Sk. No:28, Altındağ	3286676	3993197	2	9
+Hamburger by Aytekin Ergün	Saniye Ermutlu Sk. Osmanbey Apt No:1/A, Kadıköy	2909710	4097452	3	9
+Sogut Hamidiye Kulliyesi	Hamidiye Külliyesi, Söğüt	3018158	4001597	21	9
+Gölcük Hamidiye KÖYÜ	GÖLCÜK, Hamidiye	2982233	4066509		9
+Yıldırım Beyazıt Hamamı	"Bolu Cad, Mudurnu Merkez"	3121168	4046498	33	9
+Hamidiye International Schools	1955. Sk. No: 2/1, Yenimahalle	3272850	3998035	10	4
+Hamam Restorant ve Kahve	İzzet Baysal caddesi, Akbaba Sk. No:1, Bolu	3160536	4073103	2	9
+Altınsu Hamam & Spa	1048. Cadde 181A, Altındağ	3293604	3997232	33	9
+Avrasya Hamami Sakarya	Dilmen mahallesi Sakar Baba Caddesi No:103, Adapazarı	3040224	4078936		9
+Hamiyet Sevil Ortaokulu	Ayazlı Mah., Melih Sok.No:1, Akçakoca	3116598	4108621	10	9
+Hamit Şerifoğlu Ortaokulu	Düzce	3114614	4085542	10	4
+Hamido Baklava & Fıstık	60144 Nolu Cadde 25, Şehitkamil	3735117	3708688	33	9
+Hamidiye Millet Bahçesi	Çevre Yolu 4 Eylül Sanayi Sitesi Yanı Ankara Asfaltı Üzeri, 58010, Sivas	3692594	3972178	20	9
+Hamza Bey Restoran	Terme	3710315	4115512	1	4
+Türkcell Hamitcan İletişim	8026. Cd. No:30, Şehitkamil	3742198	3709539		4
+Darende Hamidiye Çarşısı	Hulusi Efendi Cad Darende	3749453	3856041	17	9
+Tahtalı Hamam Müzesi	Halep Caddesi 121, Battalgazi	3830601	3834575	21	9
+Hamsiköy Kardak Tesisleri	Bekçiler Mevkii, Hamsiköy, Maçka	3942607	4067432	1	9
+Massa Hamburger Meydan	Kasımoğlu Çk. NO:13, Ortahisar	3972742	4100495	3	9
+Hamza Pasa Mosque	Nur Sk. No:6, Ortahisar	3971308	4100435	8	9
+Sarıkamış Hamamlı Köyü	Sarıkamış / Hamamlı Köyü	4270272	4030813		9
+Hamzakoy Blue Park Hotel	Blue Park Hotel, Hoca Hamza Mah Kemal Reis Caddesi No:57 Hamzakoy, Gelibolu	2667994	4041682	4	9
+Sultan Hamam and Spa Center	Fethiye	2910946	3666181	33	4
+Rexium Hamam Spa and Wellness	Kızılağaç mahallesi, Meydanalanı sokak No: 53, Manavgat	3154579	3672105	33	9
+Koçari hamsi lezzet evi	tekandız mevkii 28/2, Manavgat	3151615	3675922	1	9
+Gönül Hamarat Güzellik Atölyesi	Minare Sokak 2, Kuşadası	2726282	3786055	33	9
+Hamit Büfe ve Çay Evi	Kumbağ Sahil, Süleymanpaşa	2745989	4087042	2	9
+Mahkeme Hamami - Ibrahim Pasa	İbrahim Paşa mh. İbrahim Paşa cd. Anadolu Kız Lisesi Karşısı no: Bila, Osmangazi	2906489	4018069	32	9
+Hamit Aga Et Lokantasi	Ayşıl Sk. No:29, Arnavutköy	2874344	4118282	1	9
+TarİHİ Kizilay Meydan Hamami	Sarnıç Sokak 2C, Beyoğlu	2896714	4103412	33	9
+Sultan Hamit Hotel 6	Yeni Saraçhane Sokak 3, Fatih	2898187	4100603	4	9
+Avrupa Hamam & Spa Merkezi	Eyüpsultan	2894445	4107643	33	4
+Hamdi Baba Köfte Piyaz	Barış Manço Cd. No:9 D:A, Beykoz	2906607	4109950	1	9
+Hami Kaymak Veteriner Kliniği	İslice Mah.Fatih Cad, Cami Karşısı No:99/C, Uşak	2941118	3867918	33	9
+Aksaray Tarihi Paşa Hamamı	Dere Mahallesi, Aksaray History Pasha Hamam, Dere Mh., Dere Caddesi	3402436	3837334	33	9
+Dr. Hamdi Rifat Memisoglu	Mithat Saraçoğlu Caddesi. 64019. Sok Pakyürek İş Merkezi No:32 D:3, Seyhan	3532206	3700048	6	9
+Yusuf Hamide Akbulut Cami	Hisar Gç. No:20, Melikgazi	3552618	3872550	9	9
+Sabiha Hamdi Türkay İlkokulu	Şükrü Kaya Sk, Çekmeköy	2917541	4103721	10	9
+My Meshur Hamsi ve Kofteci	Muhtar Sk. No:3, Sancaktepe	2922704	4099612	1	9
+Şehit Hamza Yıldırım Ortaokulu	107. Sk. No:6, Etimesgut	3264051	3999424	10	4
+Tarihi Ali Paşa Hamamı	Eğridere Sk. No:1, Çorum	3495383	4054950		9
+Balıkçı Hamit Ustanın Yeri	Taşova yolü üzeri, Samsun	3601560	4089808	1	9
+Hamravat Evleri Havuz Başı	Bağcılar, Şanlıurfa Bul, Bağlar	4014622	3791696	24	9
+Uğur Usta Hamsiköy Sütlacı	h, Maçka	3948183	4068412	2	4
+Konak Palace, Hamsiköy, Trabzon	Hamsiköy Merkez Küme Evler 151, Maçka	3948117	4068498	4	9
+Maçka Meşur Hamsiköy Sütlaç	Trabzon Sümela Rotası Üzeri Sümela Otel Karşısı, Maçka	3961197	4081250	2	9
+Sanli Otel Hamam & Sauna	Sanayi mahallesi 317 nolu sokak, Terminal Sk. No:4, Ortahisar	3975380	4099511	4	9
+Hamsiye Yöresel Ev Yemekleri	1 Nolu Büklüm Sk. No:7, Araklı	4005560	4093861	1	9
+Nusaybin Hamam Fitness Club	Mor Yakup Mahallesi. Sakarya Caddesi Nusaybin Belediyesi Karşı A Ofis	4121663	3706726	24	9
+Son Hamle Eğitim Kurumları	Yanı, Medrese Karşısı Narmanlı Cami, Yakutiye	4127971	3990604	10	9
+Hamza Baba Köfte Çorba Salonu	Yancıkçı Şahin Mah Elekçiler Sok. Meriç 8 Apt, Edirne	2656580	4167072	1	9
+Muhammed Hamdi Yazır İlköğretim Okulu	Hükümet Cd, Elmalı	2991834	3673837	10	9
+Hamidiye Imam Hatip Orta Okulu	944. Sokak 8, Muratpaşa	3073357	3689237		9
+Hz. Hamza Cami Kepez Antalya	Kepez	3078143	3693033	8	4
+Orient Marina Vip Hamam Alanya	Alanya Marina	3194908	3655997	33	9
+Orient Marina Vip Hamam Alanya	Alanya Marina	3194616	3656303	33	9
+Çiğköftecim Ömer Usta Hamitler Şubesi	Hamidiye Cd. No:65, Osmangazi	2899024	4024263	1	9
+Hamidiye Mesleki ve Teknik Anadolu Lisesi	1. Hürriyet Cd. No:122, Osmangazi	2899693	4022720	10	9
+Eyup Sultan Turbe Hamamı Muzesi	Eyüp Merkez, Eyüpsultan	2893312	4104725	21	9
+Karatay Hamza Yerlikaya Spor Lisesi	Kıssa Sk. No:9, Karatay	3253265	3778566	10	9
+Hamamonu Mehmet Akif Ersoy Kutuphanesi	Sarıkadı Sk. No:47, Altındağ	3286751	3993071	26	9
+Giresun Hamdi Bozbag Anadolu Lisesi	17, 159. Sk, Giresun	3832042	4091763	10	4
+Diş Hekimi Hamza EROL / Dilek EROL	9501. Sk. Çiftçioğlu Plaza No:1 Kat:1 Daire:11, Manavgat	3143910	3678090	6	9
+Altinsaray Firuze Masaj Hamam SPA Kuşadası	Yılancı Burnu mevkii, Kusadasi	2724735	3785712		9
+Aykut Hamarat Saç Tasarım & Güzellik Merkezi	karabulut tekel yani, 6329/5. Sk. No:10/A, Karşıyaka	2709425	3846559	33	9
+II Bayezid Türk Hamam Kültürü Müzesi	No:2, Kimyager Derviş Paşa Sk, Fatih	2896156	4100978	21	9
+Sarıyer Hamidiye Etfal Eğitim ve Araştırma Hastanesi	Bahçeköy Cd. No:64, Sarıyer	2902677	4115666	5	9
+Muhammed Hamdi Yazır İmam Hatip Ortaokulu	elmalı hamdi yazir cad 2/v, Selçuklu	3249977	3795877	10	9
+Sarı Buğdaydan Fırın Unlu Mamüller Hamur Ürünler	Beldibi Cd. No:7/A D:1, Marmaris	2827053	3686386	33	9
+Hamiyet Anne Pide Salonu Murat Ustanın Yeri	Çeşme Cd. 19/A, Seferihisar	2683622	3824480	1	9
+SBÜ Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi	Etfal Hastanesi, Halaskargazi Cd, Şişli	2898979	4105807	5	9
+By Aytekin Hamiş Hair Desing Make Up Özlem Hamiş	Fatih Caddesi 72B, Lüleburgaz	2736021	4140493	33	9
+Prof. Dr. Muhammed Hamidullah Anadolu Imam Hatip Lisesi	2189. Sk NO:7, Yenimahalle	3270411	3998804	10	4
+Hamurevler	Talatpaşa Cd. No:127 D:B, Kağıthane	2900032	4107869	33	9
+Hamidiye camii	Kaşif Bey Cd, İnebolu	3376110	4197873	8	9
+Osmanli Hamam	1512. Sokak 7/c, Alanya	3198063	3655476	33	9
+Şırdancı Hamit	Mezitli	3451802	3674567	1	3
+Hamle Emlak	Aydınoğlu Cd. No:40, 35910, Tire	2773326	3808634		9
+Hamzababa Köyü	Kemalpaşa	2770857	3841907		3
+Hamzababa Köyü	Kemalpaşa	2769484	3843658		3
+Galeri HAMDİ	Küçükçekmece	2876719	4098750		3
+Şirinevler Hamamı	Mareşal Fevzi Çakmak 3. Sk. No:35, Bahçelievler	2884857	4099379		9
+Öz Hamarat	Atatürk Blv. No:60, Çorlu	2779914	4115671	1	9
+Bahçeli Hamam	Hamam Yolu Cd No:9, Odunpazarı	3051936	3977383		9
+Şifa Hamamı	müze meydanı, İnönü Cd. no:33, Akşehir	3141487	3835816	32	9
+Şifa Hamamı	Japon Pasajı Yukarısı, Şerefiye Mahallesi Ordu Caddesi, Diyar Pasajı, İpekyolu	4339793	3850050	33	9
+Hamburgerci Mükerrem	Şinasi Rezidans, Şinasi Efendi Cd. Apt 25/B, Seyhan	3532072	3700127	3	9
+Cengiz's Hamburger	Cemalpaşa mahallesi 630007 sokak özeller apartmani 22, D:C, Seyhan	3532726	3700211	3	9
+SelehattİN Hamami	TARİHİ SELAHATTİN HAMAMI, İnönü Blv. NO: 76-B, Melikgazi	3548989	3871720		9
+Hamam İstanbul	Mimar Sinan Cd. 32a, Tuzla	2930530	4081652	33	9
+Hamarat Eller	168. Sk. Özar İş Merkezi 3 Etap Çarşısı D:5/3, Etimesgut	3262520	3999629	1	9
+Hamza Yilmaz	Aşağı Eğlence Mahallesi ETLİK TİCARET MERKEZİ NO:63, D:H, Keçiören	3284208	3997343	33	9
+Hamit Cami	Gemici Mah, Çorum	3495221	4054979	8	9
+Meydan hamamı	27-Şemsi Sivasi Cd. no. 13	3702108	3975001	8	9
+HamİT İLetİŞİM	Maaşkuyu Cd. No:211, Şehitkamil	3740668	3706559	33	9
+Hamidiye Mahallesi Muhtarlıgı	Hamidiye Mahallesi, Kütahya	2998366	3941211		9
+PaŞAbey Spa Hamam	PAŞABEY HOTEL, Paşabey Hotel, 83. Sk. NO:15 İÇ KAPI NO:134, Marmaris	2826950	3685847	33	9
+Dönerci Hamdi Usta	Karaaslan Cd, Darıca	2938417	4075885	1	9
+Hamam Cafe Bistro	Paltalı Mevkii Üzümlü Mah. No: 51, Kaş	2940056	3632316	1	9
+Hamamcıoglu Aydınlatma San Ticaret As	605. Sokak 8, Muratpaşa	3070180	3690195		9
+Antique Spa Hamam	Tuzcular Mahallesi Balıkpazarı Sokak, Kaleiçi No:5, Muratpaşa	3070563	3688442	33	9
+Varsak Osmanlı Hamamı	1820. Sk, Kepez	3070878	3695196		3
+Lale Hamam Alanya	Atatürk Blv. 58 c, Alanya	3199440	3654484	33	9
+Çankaya Sauna & hamam	4728. Sk. No:13, Akdeniz	3462710	3679950	33	3
+Kumrucu hamit serik	Prof. Dr. Yaşar Uçar Cd, Serik	3110489	3691565	3	9
+Hamdi Akbıyık Parkı	5639/1. Sk. 7 A, Bornova	2719120	3842914	20	3
+Tire Hamle Emlak	İsmail Taşlı Caddesi 25, Tire	2773488	3808878		9
+Tarihi Sultan Hamamı	Başaran Sokak 1, Şehzadeler	2742721	3861136	33	9
+Lüleburgaz Şehir Hamamı	Hamam Sokak 1, Lüleburgaz	2734904	4140860	32	9
+Tarihi Küçük Hamam	Fatih, Halıcılar Caddesi 95	2893127	4100942	33	9
+Zeyrek Çinili Hamam	Zeyrek İtfaiye Caddesi No:44, Fatih	2895628	4101817	21	9
+Dibekli Grand Hamam	Dibekli Camii Sokak 11, Fatih	2896487	4100849	33	9
+Husrev Kethuda Hamamı	Muallim Naci Caddesi 39, Beşiktaş	2902644	4104866	19	9
+Hamidiye Meşrutiyet Cami	Şehit İsmet Armağan Sk. No:6, Şişli	2899287	4105424	8	9
+Hamdullah Pasa Mosque	Üsküdar	2905306	4105033	8	3
+Es çarşi hamami	Asarcıklı Cd. no:1, Odunpazarı	3052050	3977277	33	9
+Hamzaoğlu İnşaat ve Hayvancılık	Ereğli	3405929	3748664		3
+Meşhur Hamsiköy Sütlacı	Şengel Apt, 81076. Sk. No:1/A, Çukurova	3531327	3704235	17	9
+Hamidiye Ciftligi Balikcisi	Ankara Cd. No:213, Şereflikoçhisar	3354708	3893627	1	9
+Tunus Islak Hamburger	Meşrutiyet Cd. 21/B, Çankaya	3285777	3991827	3	9
+Tarihi Hamamonu Kahvecisi	İlhan Cavcav Sk. No:10, Altındağ	3286599	3993230	2	9

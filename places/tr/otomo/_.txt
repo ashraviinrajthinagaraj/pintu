@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_33_36 2_40_37 2_28_41 2_34_41 2_29_40 2_38_40 2_30_37 2_27_39 2_27_40 2_35_40 2_29_37 2_30_39 2_32_40 2_32_37 2_31_38 2_26_39 2_34_39 2_29_41 2_35_41 2_32_39 2_32_41 2_37_39 2_31_37 2_35_38 2_36_41 2_31_40 2_27_37 2_34_36 2_30_38 2_27_41 2_35_39 2_36_37 2_37_41 2_30_36 2_33_38 2_27_38 2_26_41 2_30_40 2_31_41 2_31_36 2_28_37 2_34_40 2_34_37 2_41_41 2_28_40 2_28_39 2_32_36 2_37_37 2_33_37 2_41_37 2_36_40 2_34_38 2_38_38 2_28_36 2_27_36 2_29_36 2_35_36 2_38_37 2_29_39 2_33_40 2_37_36 2_37_40 2_40_40 2_39_37 2_39_38 2_33_39 2_35_37 2_39_40 2_29_38 2_37_38 2_28_38 2_33_41 2_36_39 2_36_36 2_40_41 2_38_36 2_41_39 2_38_41 2_32_38 2_40_38 2_38_39 2_44_39 2_42_39 2_43_38 2_43_40 2_36_38 2_44_37 2_39_39 2_41_38 2_40_36 2_42_41 2_42_37 2_39_41 2_43_39 2_31_39 2_30_41 2_35_42 2_44_40 2_42_40 2_41_40
+Otomol	Osmaniye Mah Osmaniye E-5 Yan, Çırpıcı Yolu Sk. No:1/1, Bakırköy	2889056	4100256	33	9
+Mert Otomotiv	Atatürk Cd. No:150, Sultanbeyli	2927713	4096255	33	9
+Üçler Otomotiv	6137. Sk No:70, Kocasinan	3542641	3874054	27	4
+Alvin Otomotiv	121. sokak No:24/A, Konyaaltı	3059686	3684192	33	9
+Meyeks Otomotiv	Gazi Blv. No:134, Kemalpaşa	2736625	3846624	33	9
+Kare Otomotiv	Serik Cd. No:139, Kepez	3079707	3692650	27	9
+Ümit Otomotiv	1. Dökümcüler Sokak 12, Odunpazarı	3055426	3976270	27	9
+Uçar Otomotiv	Kısıklı Cd. No :73, Üsküdar	2905020	4102353	33	9
+Naci Otomotiv	Seyitnizam Cd. No. 28/A, Zeytinburnu	2889622	4100193	33	9
+Arkas Otomotiv	Anadolu Cd. 687/c, Karşıyaka	2708826	3848205	33	9
+SelİM OtomotİV	BARIŞ MAH. OSMAN AKÇA TÜCCARLAR SİTESİ 9 NOLU SK. NO: 20, Alaşehir	2854140	3835761	33	9
+Kani Otomotiv	KANİ RENAULT YETKİLİ SERVİS, 378. Sk. no:4-4 b-4/c, Bornova	2719377	3844553	27	9
+Vosmer Otomotiv	7523 Sk No: 2, Bornova	2723270	3844396	33	4
+Özgörkey Otomotiv	Üniversite Cd. No:66, Bornova	2719931	3845416	33	9
+Çetaş Otomotiv	İnönü Caddesi 114, Bağcılar	2883234	4106053	33	9
+Çetaş Otomotiv	İstanbul Caddesi 39/41D, Çorlu	2786799	4114072	33	9
+Yağcı Otomotiv	Çayırhisar Mah. İzmir Kavşağı 5. Km, Altıeylül	2790760	3960712	33	9
+Prestij Otomotiv	Dr. Sadık Ahmet Cd. No:26 D:28C, Bağcılar	2886824	4103271		9
+Selçuk Otomotiv	11037. Sk. No:5, Osmaniye	3621980	3706092	27	4
+Çalışkan Otomotiv	Çalışkan Otomotiv Turz. İnş. San. Ve Tic. Aş, Salih Omurtak Cd. No:6, Çorlu	2783805	4115139	27	9
+Çeşmer Otomotiv A.Ş.	2. Sokak, Merkezefendi	2907093	3780732	33	9
+Ersu Otomotiv	Şehit Doğançabuk sokak NO:4, Avcılar	2871568	4099031		9
+Birollar Otomotiv	1347. Sk. No:3, Esenyurt	2867131	4105068	33	4
+İlke Otomotiv	Fatih Oto Sanayi Sitesi C/8 Blok No: 34, Esenyurt	2869485	4101496	33	9
+Hedef Otomotiv	Yaşar Kemal Sok. No:4/A, Bakırköy	2878713	4098563	33	9
+Gold Otomotiv	Halkalı Cd No:103, Bağcılar	2881582	4104509	27	9
+Dicle Otomotiv	Elazığ caddesi, Yenişehir	4017498	3796702	33	9
+Yillar Otomotiv	İkitelli OSB Dolapdere Sanayi Sitesi 22.Ada No:46-48 Vergi Dairesi, Başakşehir	2880954	4107473	27	9
+Alpar Otomotiv	Langa Hisarı Cd. 63/A, Fatih	2895162	4100674	33	9
+Demirler Otomotiv	Karadeniz Cd. No: 17, Altınordu	3789434	4097821	33	9
+Karatay Otomotiv	Zafer Sanayi Sitesi, Selçuklu Cd. No:9	3251385	3794160	33	9
+Oner Otomotiv	Yıldırımlar Sanayi Sitesi 1746/1 Sokak No:15 Yenimahalle	3271994	3994766	27	9
+Kayışlı Otomotiv	15. Blok Yeni Sanayi Sitesi No: 10, Nevşehir	3469403	3861320	27	9
+Durkutlar Otomotiv	İstanbul Yolu No:287, Etimesgut	3271666	3994516	28	9
+Gümüşcü Otomotiv	Osman Kavuncu Bulvarı 468, Melikgazi	3537544	3875660	33	9
+Inciroglu Otomotiv	İnciroğlu İkiz Plaza, Osman Kavuncu Blv. No: 593 D:595, Melikgazi	3537650	3875556	33	9
+Özsoyer Otomotiv	Fatih Cd. no:12, Maltepe	2914063	4092039	27	9
+Sözcü Otomotiv	Kartal Oto Sanayi Sitesi C2 Blok No:19-20-21	2919513	4090989	27	9
+Güneri Otomotiv	Yavuz Sk. No:12, Pendik	2926031	4088123	27	9
+Gulsoy Otomotiv	Katip Çelebi Caddesi No:47, Tuzla	2934748	4091840	33	9
+Çetinkayalar Otomotiv AŞ	Baskil Caddesi 1A, Elazığ	3911966	3864091	33	9
+Beşer Otomotiv	Mardin Caddesi 386, Kızıltepe	4063055	3722957	33	9
+Hassoy Otomotiv	Adnan Kahveci Bulvarı 76/1, Akçaabat	3960941	4101282	27	9
+Bahadir Otomotiv	Sahil Yolu Cd. No:31, Akçaabat	3962104	4100873	33	9
+Vardallar Otomotiv	Devlet Yolu cad. No:37 Değirmendere, Ortahisar	3974678	4099832	33	9
+Voskar Otomotiv	Menderes Blv. No:333 Merkez, Rize	4060952	4104922	27	9
+Volkswagen Başaran Otomotiv	Serik Cd. No:161, Kepez	3080201	3692908	33	9
+Audi - Aldo Otomotiv	Gazi Mustafa Kemal Blv. 899/B, Mezitli	3448832	3671982	33	9
+Otopratik Acici Otomotiv	Turhan Cemal Beriker Blv. No: 292/A, Seyhan	3528006	3699501	27	9
+Avek Otomotiv - İzmir	Karşıyaka, 10049. Sk. No: 11 D:AOSB, Çiğli	2703572	3847733	33	9
+İzmir Busecan Otomotiv	1561. Sk. No:67, Konak	2717501	3844071	27	4
+Audi - Eröz Otomotiv	Konak	2716160	3843726	33	4
+Çözel Otomotiv Manisa	Mimar Sinan Bulvarı 24, Şehzadeler	2743945	3863337	33	9
+Fikret Otomotiv ve Emlak	Fevzipaşa Cd. No:207, Mustafakemalpaşa	2839139	4003338		9
+Karsan Otomotiv Sanayii ve Tic. Aş	Hasanağa Organize Sanayi Bölgesi, Sanayi Cd. Nilüfer	2877341	4017466		9
+Yalaz Otomotiv Nilüfer	70. Sk. No:139/1, Nilüfer	2893692	4020527	33	4
+Skoda Yüncüler Otomotiv	İstanbul Blv. No:51, Süleymanpaşa	2759543	4098840	33	9
+Eko Yiğit Otomotiv	Menderes Blv. No 190, Merkezefendi	2906609	3781082		9
+Hyundai Elmas Otomotiv	Anadolu Cd. No:2, Kağıthane	2897862	4108629	33	9
+Audi Aydoğanlar Otomotiv	Bahçekapı Mah. 6. Cad. No: 9/A Güvercinlik, Etimesgut	3271310	3994143	33	9
+My Renom Otomotiv	2527. Sk. no:43, Etimesgut	3271850	3993774	33	4
+İşeri Grup Otomotiv	Beyaz Fulya Sokak 5, Ataşehir	2910870	4096458		9
+Mer-Kar Otomotiv	1184. Sokak, Gebze	2946382	4080863	27	9
+Renault Kıyı Otomotiv	Dedepaşa Cd No:52, Pendik	2933624	4093062	33	9
+Audi Özön Otomotiv	Soğukpınar Mah, Adnan Menderes Cad No:36-38/A, Çekmeköy	2923121	4102646	33	9
+Nissan Yüzbaşıoğlu Otomotiv	Ulusal Cd. No:1A, Çekmeköy	2923660	4102742	33	9
+SEAT - Yazıcıoğlu Otomotiv	Uğur Mumcu Cd. No: 27/A, Ereğli	3143250	4127281	33	9
+Propratik Baki Otomotiv	Anadolu Bulvarı (Samsun-Ankara Karayolu 14.km) Toybelen Mah. No:216, İlkadım	3624427	4129292	27	9
+VOLVO Akcan Otomotiv	Şanlıurfa Yolu Üzeri 8. Km 296. Sokak, Bağlar	4009649	3791264	33	9
+Antalya Şoförler ve Otomobilciler Odası	Adnan Selekler Caddesi 14, Kepez	3066172	3691598		9
+Zihni Başaran Otomotiv Traktör	1218. Sokak, Serik	3109282	3691232		9
+Michelin - Mert Otomotiv Euromaster	Sanayi Sitesi B19 Blok Merkez, Mersin	3464791	3681416	28	9
+Michelin - Tarhanlar Otomotiv Euromaster	Yokuşbaşı mah. Emin Anter Blv, Bodrum	2744165	3704398	28	9
+Michelin - Erkanlar Otomotiv Euromaster	Paşa Alanı Mah. Yeni Sanayi Sitesi Cumhuriyet Cad, Balıkesir	2791396	3966159	28	9
+Oyak Renault Otomobil Fabrikaları	Bronz Sk No:7, Osmangazi	2895263	4025369	33	9
+Michelin - Uçarlar Otomotiv Euromaster	Havaalanı Yanyolu Cemal Ulusoy Cad. Köyaltı Mevkii, İstanbul	2881176	4101580	28	9
+Zirve Otomotiv Yeni Sanayi	Bakım Onarım 2. Sokak 38, Çorlu	2783972	4114824	33	9
+Michelin Batuna Otomotiv Euromaster	Celal Bayar Cd. No:113, Uşak	2941882	3867547	27	9
+Michelin - Bilgili Otomotiv Euromaster	Sakıp Sabancı Cd. No:38, Kütahya	2997151	3943036	28	9
+Michelin - Aytutuldu Otomotiv Euromaster	Döşeme Mah. M. Nuri Sabuncu Blv. 60055 Sok, Adana	3531698	3699837	28	9
+Michelin - Semiz Otomotiv Euromaster	Camiikebir Mah. Turist Yolu Cad, Bursa	2931015	4048604	28	9
+Michelin - HS Otomotiv Euromaster	No:6 Orta Mah. Marifet Sok, İstanbul	2921025	4090955	28	9
+Michelin - Lastiksan Otomotiv - Euromaster	Issıkgöl Cd. 118A, Gebze	2942077	4081225	28	9
+Michelin - Pusula Otomotiv Euromaster	Kısıklı Mah. Bosna Blv. Beyaz Plaza, İstanbul	2908053	4102784	28	9
+Michelin - Carmes Otomotiv Euromaster	Yenişehir Mah. Eşref Bitlis Blv. K Blok, İstanbul	2929401	4093750	28	9
+Michelin - Çakıroğlu Otomotiv Euromaster	No:180 Fatih, Atatürk Cd, Sultanbeyli	2928113	4096056	28	9
+Michelin - Yüksel Otomotiv Euromaster	D100 No: 255, Bolu	3164504	4073631	28	4
+Michelin Aldemirler Otomotiv Euromaster	47.Sok Küçük sanayi sitesi No:1, Çorum	3493261	4052060	28	9
+Michelin - Süha Otomotiv Euromaster	Mehmet Akif Ersoy Mahallesi, 31. Sokak, Merkez	3703005	3974566	28	9
+Michelin - Nur Otomotiv Euromaster	Mardin Çevre Yolu Bulvar Cad	4132935	3743428	28	9
+Michelin - İsmailoğullari Otomotiv Euromaster	Erciş Yolu Üzeri Bölge Trafik Karşısı Doğa Otogaz, Van	4335843	3852462	28	9
+Mercan Garaj-Mustafa Mercan Otomotiv	İstanbul Yolu Üzeri, Keşan	2664661	4087550	27	9
+Michelin - Nuri Avcı Otomotiv Euromaster	Şafak Mah. Akdeniz San. Sitesi 5036 Sok, Antalya	3064151	3692509	28	9
+Michelin - Emre Özel Otomotiv Euromaster	Yükseliş Mah. Gazi Bulv. 2120. Sok, Antalya	3069465	3691014	28	9
+Mer Ser Otomotiv Mercedes Benz	Barış Sk. No:6, Kepez	3076666	3690953	27	9
+Michelin - Kenan Arslan Otomotiv Euromaster	Ilıca Mahallesi, Mithatpaşa Cad, İzmir	2701953	3839367	28	9
+Michelin - Atarlar Otomotiv Aydın Euromaster	Ata Mah.Denizli Bulv. Forum Karşısı, Aydın	2785950	3784333	28	9
+Michelin - Muharrem Korkmaz Otomotiv Euromaster	Beşevler Mah. Alim Sok, Bursa	2895377	4020530	28	9
+Michelin - Beşer Otomotiv - Tavas Euromaster	Samanlık Mah. Turgut Özal Bulv. Sanayi Sitesi F Blok, Denizli	2906596	3756525	28	9
+Michelin - Seçkin Ortaklar Otomotiv Euromaster	Mahmutbey Mah. 2661 Sok, İstanbul	2881210	4104998	28	9
+Michelin - Emba Otomotiv - Şişli Euromaster	Halil Rıfat Paşa Mah. Piyale Paşa Bulvarı, Dereboyu 1 Sk. No:24 D:2, Şişli	2897158	4105829	28	9
+Michelin - Beşer Otomotiv - Merkezefendi Euromaster	2.Sanayi Sitesi Sümer Mah. 2515 Sok, Denizli	2908281	3779300	28	9
+Michelin - Güçlü Şahin Otomotiv - Euromaster	No:35 Alacaatlı Mah. 4750 Sok, Çankaya	3268308	3986309	28	9
+Michelin - Türktaş Otomotiv - Ereğli Euromaster	Talatpaşa Mahallesi Şehit Ömer Halisdemir Caddesi, Konya	3407538	3752597	28	9
+Michelin - Ömer Poyraz Otomotiv Euromaster	Oğuzlar Mahallesi 1377 Sokak, Ankara	3281529	3990059	28	9
+Ahlatci Otomotiv Volkswagen Audi Servis	Ankara Yolu No:92/1, Çorum	3489985	4049107	33	9
+Michelin - Uzman Otomotiv Merkez Euromaster	2. Sanayi Sitesi, Diyarbakır	4019616	3794699	28	9
+Michelin - Barış Otomotiv - Şırnak Euromaster	Küçük Sanayi Sitesi, Şırnak	4244645	3752202	28	9
+Michelin - Baris Ebinc Otomotiv Merkez Euromaster	Çevreyolu Blv No:113/A, Menderes	2713193	3826379	28	9
+Michelin Mücahit Yılmaz Otomotiv Şube - Euromaster	Çamlıkule Mahallesi 222/50 Sokak, Buca	2716612	3837233	28	9
+STM Cagdas Otomotiv Bosch Car Service	2. Dilan Sk. No: 4, Nilüfer	2894858	4020149	27	9
+Mercedes Benz Hastalya Otomotiv Yatirim ve Pazarlama	Menderes Blv. No:260, Merkezefendi	2905758	3782265	33	9
+Michelin - Latif Arı Otomotiv Şube Euromaster	10-12-14 Horozluhan Mah. Albayrak Cad. D:, Selçuklu	3252288	3792561	28	9
+Fiat Kastamonu Gozde Otomotiv Ana Bayi	Miralay Halitbey Cd. No:75, Kastamonu	3377605	4141899	33	9
+Michelin - Abdullah Kemal Bilir Otomotiv Euromaster	Gölbucağı Mah. Yeni Sanayi Sitesi 138.Cad, Bartın	3231898	4164133	28	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+Tek-Kar Otomotiv Kia Yetkili Satis Ve Servisi	Esentepe Mahallesi, D-100 Güney Yanyolu No: 15, Kartal	2919847	4091002	33	9
+Yeşil Batman Otomotiv Kia Yetkili Satıcı ve Servisi	Kia- yeşil, Batman	4116731	3787949	33	9
+Birollar Otomotiv Eskişehir Mercedes-Benz Yetkili Acentesi ve Servisi	Çevre Yolu Sokak No:750 3/3, Tepebaşı	3041573	3980597	33	9
+Motrio Servisi Sadrettin Şengül Otomotiv Renault & Dacia Özel Servisi	İzmir Yolu Cd No:329, Nilüfer	2891277	4021347	27	9
+Keskin Otomotiv	Saray Sokak, Bağcılar	2883164	4105833	27	9
+Orkun Otomotiv	Orkun Otomotiv İveco Yetkili Servis SANAYİ SİTESİ, No:1 BLOK 11, Çanakkale	2642553	4014897	33	9
+Ozakinci Otomotiv	İstanbul Karayolu 1.Km, Keşan	2665518	4087531	33	9
+Nissay Otomotiv	5011. Sk. 37.Blok NO:28, Kepez	3064074	3692361	27	9
+Onur Otomotiv	galericiler sokak no 46, Bolu	3163315	4073718	33	9
+Oscar Otomotiv	Adnan Menderes Blv. No:57/1, Fethiye	2913134	3663122	33	9
+Renar Otomotiv	Adnan Menderes Blv. No:79, Fethiye	2913103	3663450	33	9
+Beken Otomotiv	Hazar Petrol Muğla Makasi, Süleyman Demirel Bulvarı 4, Fethiye	2913196	3662632	33	9
+Has Otomotiv	53. Sok Atatürk Oto Sanayi Sitesi 1/a, Sarıyer	2902321	4111703	33	9
+Can Otomotiv	Yeni Mahalle Cengiz Topel Caddesi, Siirt	4194551	3793142	33	9
+Nokta Otomotiv	668. Sk. Sanayi Sitesi No:11, Muratpaşa	3069599	3690574	27	9
+WontGopa Otomotiv	Burhanettin Onat Caddesi 56A, Muratpaşa	3071820	3688269	33	9
+AktÜRk OtomotİV	Havaalanı Caddesi 90, Muratpaşa	3077605	3691185		9
+Tuna Otomotiv	Nazmi İlker Sk. No:8, Maltepe	2914163	4093684	33	9
+Zafer Otomotiv	YAVUZ SELİM CADDESİ, Erdemli	3431813	3661765	33	9
+Akkaya Otomotiv	Esentepe Mahallesi Kartal Oto Sanayi Sitesi D1 Blok no : 10	2919589	4090844		9
+Olkan Otomotiv	Gazi Mustafa Kemal Blv. 773 A, Mezitli	3451955	3674091	33	9
+Bilen Otomotiv	Hüseyin Okan Merzeci Blv No: 376, Toroslar	3460225	3680871	33	9
+İnci Otomotiv	320. Sk. 4/a, Kocasinan	3553864	3874302	33	4
+Zirve Otomotiv	Fatih Mahallesi YENİ SANAYİ CAD, ESKİ SANAYİ CAD NO 15, Selçuklu	3249733	3789997	33	9
+Kuzey otomotiv	Seyhan Sk. no73, Büyükçekmece	2862921	4101683	27	9
+Mosso Otomotiv	5686. Sk. A-6 Blok No : 3D, Akdeniz	3464550	3681578		9
+Eren Otomotiv	No:, Akçay Cd. No:43, Gaziemir	2713452	3835515	33	9
+Eren Otomotiv	2818. Sk, Konak	2717208	3843111	28	4
+Eren Otomotiv	Saracalar Mah. Özal Bulvarı Otonomi B1 Blok, No: 18, Akyurt	3296376	4007955	33	9
+Niğdeliler Otomotiv	Mahallesi, Akçay Cd. No: 131, Gaziemir	2713564	3833106	33	9
+Motiv Otomotiv	677/28. Sk. D:1, Buca	2713797	3834917	27	4
+Mutlu Otomotiv	419. Sk. No:21, Bornova	2718391	3844729	33	4
+Pasaoglu Otomotiv	Keçeci İş Merkezi, Demirkapı Cd. No:1C, Eyüpsultan	2892351	4103588	33	9
+Elif Otomotiv	Yavuz Selim Cd. No: 26A, Bornova	2718641	3843249	27	9
+Akmar Otomotiv	576. Sk. No:17, 35410, Gaziemir	2714091	3834581	27	4
+Şenol Otomotiv	K.E.S.S, 5311. Sk. no:23/A, Yunusemre	2738030	3861553	33	4
+Ümmetoğlu Otomotiv	Bodrum	2737627	3705463	33	4
+Karahallilar Otomotiv	İzmir Asfaltı 3. Km, Edremit	2704024	3957539	27	9
+Detay Otomotiv	Değirmenbahçe Cad. & Turgut Reis Sk. 2/4, Bahçelievler	2882126	4101328	27	9
+Otomol İzmir	Şehitler Cd. No:149, Konak	2716094	3843737	33	9
+Amca Otomotiv	Çanakkale Cd. No:61, Bornova	2726846	3843970	27	9
+BMC Otomotiv	Kemalpaşa Caddesi 288, Bornova	2725442	3843806		9
+Gönlügür Otomotiv	Adnan Menderes Blv. No:224, Bergama	2719853	3911640	28	9
+Karaca Otomotiv	Atatürk Bulvarı 119, Giresun	3836513	4090821	33	9
+Uzman Otomotiv	Turhan Cemal Beriker Blv. No:296/1-A, Seyhan	3527895	3699501	27	9
+Lena Otomotiv San Tic Aş	OVAEYMİR MAH ÇNE CD N:31, Efeler	2783833	3781176	33	9
+Gumus Otomotiv	Vakıfgeçitveren Köyü Mevkii Kabakçı Kırı No:4, Bolu	3169700	4073745	33	9
+Huzur Otomotiv	Dost Sk. No:3, Maltepe	2915221	4092927	33	9
+Alkız Otomotiv	5843. Sokak 29, Karabağlar	2713807	3838141	33	9
+Gaye Otomotiv	201. Cd. Erciyes İş Yerleri Sitesi No:19, Yenimahalle	3276312	3995038	33	9
+Prokat Otomotiv	Papatya (530) Cad No:1/C, Nilüfer	2882549	4018149	33	9
+Isguder Otomotiv AS	Doğruca Köyü Yolu, Bandırma	2804725	4028284	33	9
+Kadioglu Otomotiv	Atatürk Cd. No:331, Bandırma	2798560	4034108	33	9
+SKE Otomotiv	Nilufer Organized Industrial Zone, Çınar Cd. No:3	2893506	4024417		9
+Yunusemre Otomotiv	58. Sokak, Nilüfer	2893467	4021127	33	9
+Anaç Otomotiv	12. Sk. No:30, Nilüfer	2894477	4020915	33	4
+Orhanlar Otomotiv	No:19 16. Sokak, Nilüfer	2894890	4020935	27	9
+Sevtar Otomotiv	İstanbul Cd. No:57, Osmangazi	2906033	4020259	28	9
+Bursa OtomotİV	Bursa Otomotiv, Yunusemre Cd. No:1 D:F, Nilüfer	2893816	4021653	33	9
+DCAR OTOMOTİV	Beşevler Mahallesi Yıldırım Caddesi 283/b, Nilüfer	2896240	4021251	33	9
+Yenişehirli Otomotiv	504. Sk. No:51, Osmangazi	2905780	4023338	33	4
+İnallar Otomotiv	İstanbul Caddesi 667, Osmangazi	2906243	4030956	33	9
+Balap Otomotiv A.Ş.	3. Cadde 7, Nilüfer	2878341	4018109	33	9
+Bika Otomotiv	Namık Kemal Caddesi 26, Esenyurt	2868148	4101550	33	9
+Borusan Otomotiv	Firuzköy Bulvarı No: 21 34320 Avcılar/ İstanbul	2871667	4099252	33	9
+Ar OtomotİV	Autopıa Otomobil Dünyası E-5 Yan Yol Üzeri Kat 1 C-53 Beykent -, Beylikdüzü	2863454	4102061		9
+Sampa Otomotiv	Şabanoğlu OSB Mh. OSB No:31, Tekkeköy	3643253	4124174		9
+Göktuğ Otomotiv	Osmanlı Sk. No:2, Bahçelievler	2884426	4101399	27	9
+Florya Otomotiv	Beşyol Mahallesi Birlik Caddesi, Karadeniz Sk. 4/1, Küçükçekmece	2879658	4099209	27	9
+Erkay Otomotiv	Çınar Cd. No:10, Bahçelievler	2881272	4102220	33	9
+Gold Otomotiv	Saray Mah. Sanayi Cad. Güven Sanayi Sitesi, H-Blok No:5, Güven Sanayi, Ümraniye	2911861	4102325	33	9
+Dicle Otomotiv	Elazığ caddesi, Yenişehir	4018319	3795830	33	9
+Aldatmaz Otomotiv	Mahmutbey Cd. No:29, Esenler	2886279	4105281	33	9
+Uzunlar Otomotiv	İstanbul Caddesi 1, Lüleburgaz	2737825	4140041	28	9
+Disa Otomotiv	Ulaş OSB Mah, İstanbul Edirne Yolu, No:139, D100 Caddesi No:139, Ergene	2766184	4126105		9
+Turbocu Otomotiv	İkitelli O.S.B. Dolapdere San. Sitesi, 24. Ada Sokak No1, Başakşehir	2880486	4107450	27	9
+Yeniler Otomotiv	Güngören Sanayi Sitesi 2, Başakşehir	2880666	4107819	27	9
+Sahil Otomotiv	Samsun Cad. 93a, Terme	3696819	4121193	33	9
+Avek Otomotiv	Giyimkent Cd. No:2, Esenler	2886721	4107069	33	9
+Otomotiv Karataş	Maltepe Mah. Davutpaşa Cad. Kale İş Merkezi No:141/248 Davutpaşa /, Zeytinburnu	2890335	4102050	33	9
+Okcan Otomotiv	Silivrikapı Caddesi 48, Fatih	2892819	4100707	27	9
+Nissan Otomotiv	Kuşbakışı Caddesi 11, Üsküdar	2904577	4102390	33	9
+Tarkan Otomotiv	Demirciler Sitesi 10. Cad. No:40, Zeytinburnu	2889601	4100364	33	9
+Tarkan Otomotiv	Kayışdağı Cd. No:167c, Ataşehir	2914006	4097868	33	9
+Piyalepaşa Otomotiv	Piyalepaşa Blv. No:3, Beyoğlu	2896664	4103912	33	9
+Deha Otomotiv	Kazım Orbay Cd. 22/A, Şişli	2898221	4105556	27	9
+Gimo Otomotiv	Abdi İpekçi Cd. No: 143/A, Bayrampaşa	2891143	4104340	28	9
+Artaş Otomotiv	Eski Edirne Asf. No:75/C, Bayrampaşa	2890339	4105959	33	9
+MTC Otomotiv	27. Sk. 1103-1, Sarıyer	2901923	4111656	27	4
+Kismetim Otomotiv	17. Sk. No:586 D:586, Sarıyer	2901580	4111705	27	4
+Aydınlar otomotiv	Hacı veliağa no:43, Karatay	3251804	3790703	33	9
+Toyotek Otomotiv	Saraylar Mahallesi, Saraylar Mahallesi 1.sanayi Sitesi, 156. Sk. No:34, Merkezefendi	2908340	3778913	33	9
+Renotek Otomotiv	İzmir Blv. No:60, Merkezefendi	2908707	3778923	27	9
+Seçen Otomotiv	3. Sanayi Sitesi 71. Sok. D:6, Merkezefendi	2908969	3780185	27	9
+Yön Otomotiv	Ankara Blv. No:321, Merkezefendi	2912386	3781945	33	9
+Acibadem Otomotiv	ACIBADEM PLAZA, Dokuyucu Sk. No:4, Karatay	3251394	3790176	33	9
+ÇAĞLI Otomotiv	Ankara Caddesi 22, Karatay	3251416	3790305	33	9
+Beysoy Otomotiv	Fehim Sokak 3, Karatay	3254007	3789503	33	9
+DÜZgÜNler OtomotİV	Adana Çevre Yolu Caddesi 48, Karatay	3253481	3790039	33	9
+ASF Otomotiv	Pamukkale Sokak 2, Kartal	2917813	4091753	33	9
+Ramtas Otomotiv	Oto Parçacılar Sitesi, Koray Sk. D:24, Selçuklu	3250370	3791243	33	9
+TMP Otomotiv	Aslım Cd. No:65, 42050, Karatay	3256742	3793107	33	9
+Koçaklar Otomotiv	Karatay Sanayi, Perşembe Pazarı Zevk Sk No: 24-26, Selçuklu	3250137	3790680	33	9
+Özceylan Otomotiv	Gültepe Sokak 28, Selçuklu	3249982	3790485	33	9
+ESK Otomotiv	Çevre Yolu No:743, Tepebaşı	3041371	3980595	27	9
+Model Otomotiv	EMKO SANAYİ SİTESİ A/4 BLOK NO:3, Odunpazarı	3062326	3974089	27	9
+Model Otomotiv	Kayseri Yolu No:298/1, Niğde	3472306	3798836	33	9
+Gerçek Otomotiv	Muratcan Sk. no:4, Odunpazarı	3055951	3976363	27	9
+Özgayd Otomotiv	Konya Organized Industrial Zone, Işıktepe Sk. No:2, Selçuklu	3260370	3797296		9
+Yavuzsan Otomotiv	Kuddusi Cd. NO:16, Selçuklu	3261978	3799406		9
+Kahveci Otomotiv	Buyuk Kayacık Mah., 3. Organıze Sanayı Bolgesı 13, Nolu Sk N.19, Selçuklu	3262019	3798484	33	9
+Akkoyun otomotiv	ömer halisdemir cad oto galericiler sitesi D:101/1, Ereğli	3407003	3752710	33	9
+Başayar Otomotiv	2488. Cadde 9, Etimesgut	3271249	3994338	33	9
+Au Otomotiv	Etimesgut	3271182	3994189	33	4
+Avoss Otomotiv	2472. Cadde 22A, Etimesgut	3271023	3993637		9
+Carosar Otomotiv	Sanayi Blv. No:5/4, Etimesgut	3271248	3994316	27	9
+Yeşilbağ Otomotiv	5744 Sk. No:9, Aksaray	3398453	3835199		4
+SİStemlİ OtomotİV	45166. Sk. NO:4, Seyhan	3527067	3699481	27	4
+Topaloğlu Otomotiv	Yeni Camii, Erenler	3040695	4077039	33	9
+Üzümcü Otomoti̇v	Çavuşoğlu Oto Sanayi Sitesi No:13, Nevşehir	3469638	3861319	33	9
+Karba Otomotiv	ASO 2/3 OSB Alcı Mh, 2017. Cd. No: 18, Sincan	3244734	3980173		9
+Opal Otomotiv	Mevlana Blv. No: 187, Çankaya	3281371	3989327	33	9
+Ercanlar OtomotİV	Dikmen Cd NO:588, Çankaya	3281148	3985142	27	9
+Tekpar OtomotİV	Oto Sanayi Sitesi 2551. Cad. 2526. Sok, Şaşmaz Blv. 1/C D:1/D, Etimesgut	3271506	3993592	33	9
+Cemal Otomotiv	Feyzullah Cd. No:111, Maltepe	2914297	4092964	33	9
+KARCI Otomotiv	Ankara Cd. No: 138, Pendik	2925507	4089838	27	9
+HYF Otomotiv	Hürriyet Cd. NO:186, Körfez	2977650	4076622	28	9
+PS Otomotiv	Leylak Sk. No:13, Ataşehir	2910812	4096479		9
+Denso Otomotiv	Tosb Taysad Osb, Gebze	2941046	4087134		9
+Otomist Otomotiv	Mor Amber Sokak 1, Ataşehir	2910082	4099308	33	9
+TS Otomotiv	Sütçü Sk. No:5 D:1, Üsküdar	2908113	4102323	33	9
+Akınlar Otomotiv	2. Çalışır Sokak 3, Üsküdar	2907985	4100980	33	9
+Zengin Otomotiv	Keskin Sk. No: 43, Maltepe	2914960	4092826	33	9
+Kuzeyliler Otomotiv Aş.	Kuru Sokak 2B, Ümraniye	2915513	4099797	27	9
+Bulutcan Otomotiv	Fatih Cd. No:53, Maltepe	2914885	4092463	33	9
+Yılbar Otomotiv	Uluyol Cd. No:142, Erenler	3039122	4073998	27	9
+ETS Otomotiv	Başyiğit Cd. No:86/1, Başiskele	2999112	4072890	27	9
+Gökkusagi Otomotiv	osb dudullu mah.kds7.sk.G blk no:2, D:4, Ümraniye	2918213	4099494	27	9
+Nedim Otomotiv	Yenimahalle	3276685	3999372	33	4
+Kayıkçı Otomotiv	Ömer Çolakoğlu Cd, Safranbolu	3271089	4121990		9
+ERKUR OTOMOTİV	DOĞANLI KÖYÜ, DÜZCE	3123060	4080848	27	9
+Dalyan Otomotiv	15 Temmuz Demokrasi Blv, Haliliye	3882278	3715351	33	9
+Haber Otomotiv	Belen	3622052	3648964	33	4
+Özön Otomotiv	Tekkeköy	3640223	4124229	33	4
+Derindere Otomotiv	Atatürk Bl. No:282, Tekkeköy	3641963	4123101	33	9
+Marfi Otomotiv	Doğu Çevre Yolu 104/A, Dulkadiroğlu	3695461	3755796	33	9
+Kaynaklar Otomotiv	Gölbaşı karayolu üzeri Yarmakaya köyü, mevki No:173/2, Adıyaman	3818248	3772340	33	9
+AÇIKKAPI OTOMOTİV	Sürsürü Mahallesi, ELAZIĞ	3918740	3866916	33	9
+Gündüzoğlu Otomotiv	Karşıyaka Blv. No:207/A, Altınordu	3792768	4097433	33	9
+ARM OTOMOTİV	Silvan Bulvarı, DİYARBAKIR	4023451	3794753	33	9
+Fernaz Otomotiv	D010, Keşap	3851938	4091736	33	4
+HSC Otomotiv A.Ş.	Cumhuriyet mah. Devlet Karayolu Cad. No:64 Yomra,Trabzon, Ortahisar	3983863	4096348	33	9
+Sürkit Otomotiv	Çevre Yolu No:87, Iğdır	4406872	3991690		9
+Yumak Otomotiv Antalya	Şafak Mahallesi, Akdeniz Sanayi Sitesi 5006.Sk No :130, Kepez	3064209	3692360	27	9
+Yuva Otomotiv Emlak	2553. Sk. no:49/A, Kepez	3070941	3694025		4
+Şengöz Elektrik & Otomotiv	Güzelbağ yol üzeri konaklı sanayi sitesi girişi karşısı, Alanya	3186562	3659948		9
+Enriko Aliberti Otomobilcilik	Manas Blv. 6/1, Bayraklı	2718082	3844931	33	9
+Eray Yılmaz Otomotiv	6108/1. Sokak 17E, Bornova	2724355	3843065	28	9
+Royal Class Otomotiv San. ve Tic. Ltd. Şti.	Sanayi Cd. No:60-62, Bornova	2718521	3844399		9
+Surtaş Otomotiv Hyundai	Çine Cd. No :17, Efeler	2783839	3781447	33	9
+Uncuoğlu Emlak Ve Otomotiv	Menderes Blv. No:104, Bayındır	2765092	3821750		9
+Iveco Özkanlar Otomotiv	Turgutlu Sanayi	2768537	3848994	33	9
+Lokman Koçaslan Otomotiv	Kesirven Sok No:346/A, Altıeylül	2789986	3957022	33	9
+Otopratik Bahar Otomotiv	Kita Sk. Tan İş Merkezi No:2 B Bölüm No:1, Süleymanpaşa	2748669	4096606	27	9
+Arca Otomotiv Bursa	İstanbul Yolu Cad No:327, Osmangazi	2906119	4022037	33	9
+DemİR OtomotİV Avcilar	Gumüşpala mah E 5, D-100 Kuzey Yanyolu üzeri no 60, Avcılar	2874274	4097792	33	9
+Hukumran Gayrimenkul ve Otomotiv	556/1 sok No:5/B, Merkezefendi	2902214	3778569		9
+Bisgen Otomotiv Servis	Haramidere Sanayi Sitesi, Beylikdüzü	2868562	4100187	27	9
+Aydın Kaya Otomotiv	Kördere Sokaği No:10, Büyükçekmece	2854409	4104127		9
+SEAT - Altur Otomotiv	Cemal Ulusoy Caddesi 1, Bahçelievler	2881189	4101120	33	9
+Yildizlar Otomotiv Mitsubishi	Bahariye Cd. No:25, Bağcılar	2880956	4103881	33	9
+Merfa Otomotiv Çorlu	Türgücü kavşağı İstanbul Cad. E-5 üzeri no:36, D:1, Çorlu	2786581	4114021	33	9
+Dervişoğlu Otomotiv Continental	İzmir Asfaltı No: 202, Merkezefendi	2908420	3779158	28	9
+Galeri Aydın Otomotiv	458. Sk. NO:28, Merkezefendi	2908788	3778682	33	4
+Gölkar otomotiv petrol	Dr. İsa Köklü Caddesi 278, Eğirdir	3086356	3784221	14	9
+Hatİpoğlu Gayrimenkul & Otomotİv	Uluyayla Cd. No:30, Selçuklu	3250029	3791445		9
+Recep Serin Otomotiv	Gönülveren Sk. No : 2/1, Selçuklu	3253574	3795155	33	9
+Reyyan emlak & Otomotiv	Şefik Can Caddesi 55G, Selçuklu	3246450	3788564	33	9
+Lassa - Tuna Otomotiv	3070. Sk No:60, Tepebaşı	3046906	3978084	28	4
+Esgüç otogaz otomotiv	Cumhuriyet Bulvarı 209, Odunpazarı	3055466	3976482	27	9
+Esgüç otogaz otomotiv	Cumhuriyet Bulvarı 209, Odunpazarı	3056046	3976252	27	9
+Citroën Otosay Otomotiv	Fatih Sultan Mah. 2719 Cad, ÜMİTKÖY MESA PLAZA KARŞISI No:12, Etimesgut	3267623	3989399	33	9
+Ali Altınsoy Otomotiv	Hacılar Harmanı mahallesi galericiler sitesi 8.blok no:4/A, Aksaray	3398216	3835357	33	9
+Otomot Ozel Servisi	Karaisalı Sk NO:4/A, Seyhan	3531740	3699127	27	9
+SelKam Gayrimenkul Otomotiv	Hükümet Caddesi 18, Gölbaşı	3280489	3979340	1	9
+Jeep Garaj Otomotiv	Huzur Hoca Cd 2/A, Kadıköy	2911067	4096310	27	9
+Scania - Doğuş Otomotiv	Sakarya Caddesi 14, Gebze	2949753	4080524	33	9
+SRC Otomotiv ve Yazılım	Durak Sokak 17, Maltepe	2913135	4094664	33	9
+Fatih Otomotiv Tarim	Mimar Sinan Mahallesi Üsküdar caddesi No: 1, E caddesi Yedpa Ticaret, Ataşehir	2916424	4098331		9
+Keser Otomotiv Pirelli	Tugay Yolu Cd. No:33, Maltepe	2915310	4091563	28	9
+Çelik Otomotiv Ticaret	Tamirciler 1. Sk. No:40, Beypazarı	3191602	4015827	33	9
+Skoda - Otokur Otomotiv	Eskişehir Cd. No: 101, Arifiye	3038246	4071172	33	9
+TKG Adapazarı Otomotiv	Hanlı Köy Yolu 1, Arifiye	3038786	4071875		9
+Kocaeli Yılmazlar Otomotiv	13. Cd. No:75 D:309 Blok, İzmit	2995066	4074462	27	9
+Arslankaya Otomotiv Mitsubishi	D130 Yanyolu No:116/A D:118/2, Başiskele	2995580	4073745	33	9
+Renault Elif Otomotiv	Kastamonu Yolu, Köyü No:4, Safranbolu	3267611	4121674	33	9
+Erçal Otomotiv Scania	Cumhuriyet Sk. No: 1, Tekkeköy	3645148	4122540	33	9
+Oto Sabır Otomotiv	Mehmet Akif Ersoy Mah Ankara Erzincan Karayolu 1. Km, Sivas	3703902	3974407	33	9
+ÖZGÜR Otomotiv Gaziantep	AYDINLAR MAH. BAHAEDDIN NAKIPOĞLU BULVARI OTOCENTER B BLOK NO 81, Şehitkamil	3740172	3709174		9
+Peugeot Kızıltepe Otomotıv	Mardin Cd. No:32 D:348, Kızıltepe	4062143	3722002	33	9
+Özgün Kardeşler Otomotiv	Hasankeyf Yolu Üzeri Ek Sanayi Sitesi No.33, Batman	4113189	3792577	27	9
+Dört Mevsim Otomotiv	Yaylacık Mahallesi Düzköy Yolu Üzeri, Akçaabat	3959412	4101510	27	9
+Devran Emlak ve Otomotiv	Yunusemre Mahallesi Asayiş sokak Bilal Yapı kooperatifi altı No:6 , Palandöken	4127635	3988747		9
+Fethiye Şoförler Ve Otomobilciler Odası	Atatürk Cd. No:67/11, Fethiye	2911858	3662215		9
+Kirmizi Insaat Emlak Otomotiv	Mustafa Kemal Blv. No:65/B, Fethiye	2912391	3663151		9
+Mercedes-Benz Hastalya Otomotiv	Altınova Bulvarı No: 35, 07112, Aksu	3079854	3693832	33	9
+Michelin - Şahoğlu Otomotiv Euromaster	Hacet Mah. Keykubat Blv, Antalya	3200205	3655576	28	9
+Efor Otomotiv Grup Servis	4927. Sk. No:14, Akdeniz	3461987	3680933	33	4
+Gençel Otomotiv Mekanik Servisi	514/1 sk, 6. Sanayi Sitesi No:4, Gaziemir	2713951	3834448	28	9
+Çelikiş Dişli Otomotiv Sanayi	10032. Sk. No:14, Çiğli	2704029	3850029		4
+Volvo Trucks - Özmutlubaş Otomotiv	Çanakkale Cd. No:57, Bornova	2726801	3843887	33	9
+Fiat Poyraz Otomotiv Aydın	Muğla Bulvarı 106, Efeler	2783993	3780069	33	9
+Sayın Otomotiv Exclusive Cars	İzmir Ankara Asfaltı Üzeri D:4, Turgutlu	2769328	3848846	33	9
+Çetaş Otomotiv Ford Salihli	Taytan Yolu 1. Küme Evleri No:37, Salihli	2817565	3849424	33	9
+Lokman Koçaslan Otomotiv Man	Alize Cd No:2, Nilüfer	2882960	4022158	33	9
+Tarık demir gayrimenkul otomotiv	Mehmetçik Caddesi 129, Bandırma	2796203	4034602	1	9
+Mercedes-Benz Hasmer Otomotiv	2000. Sk. No: 1, Mudanya	2893623	4028903	33	4
+Çağrı Otomotiv Opel Chevrolet	Üçevler mah.48(220)Sk. No:66 Parkoop Yedek Parçacılar Sitesi, Nilüfer	2893783	4020771	33	9
+Pirelli Lastikleri - İnanç Otomotiv	Yıldırım Cd. No: 191, Nilüfer	2895767	4021211	28	9
+Özçelik İnşaat Gayrimenkul Otomotiv	Köse Cd. No:40, Merkezefendi	2907266	3779960		9
+NEKO OTOMOTİV Sanayi ve Ticaret A.Ş.	Çınar Cd. No:8, Bağcılar	2881252	4102261	33	9
+Bayram Otomotiv Petlas Bayi	84, Şht. Ali Karahan Cd, Esenler	2885951	4105960	28	9
+Turhan İnşaat Emlak Otomotiv	Vatan Cd. No:73, Kapaklı	2798311	4133202		9
+Turhan Emlak Otomotiv İnşaat	FARUK ILGAZ CAD NO:365, Kapaklı	2800457	4133631		9
+Birinci Otomotiv Rot Balans	Dunlop & Falken Lastik Bayii, Demirciler Sitesi 9. Cd. No:79, Zeytinburnu	2889653	4100532	28	9
+Peugeot Aktif İriyıl Otomotiv	Libadiye Cd. NO: 24, Üsküdar	2907500	4101270	33	9
+Mercedes-Benz Gelecek Otomotiv	Hamidiye Mahallesi Selçuklu Caddesi No:10 D:h, Kağıthane	2897245	4110212	33	9
+Volvo Antalya Akca Otomotiv	Akdeniz Blv. No:299, Döşemealtı	3062591	3703042	33	9
+Keleşler Gayrimenkul İnşaat ve Otomotiv	Fetih Cd. No:199, Karatay	3252570	3786909		9
+Arena Otomobil Özel Servisi	Fatih Mahallesi Boyluca Sokak No:15, Selçuklu	3250296	3791140	33	9
+ScarFix Otomobil Özel Servisi	Horozluhan Mahallesi İdrak Sokak No: 1/L, Selçuklu	3252359	3792720		9
+Altınkaynak Insaat Emlak Otomotiv	zincirli mah.vehbibey cad. us iş merkezi kat:2 no:59/60, Aksaray	3402649	3837279		9
+Eurorepar Bursa Kalkin Otomotiv	Otosansit 1. blok no:156, Yıldırım	2916948	4019633	27	9
+Güngör Otomobil Yan Sanayi	700. Sk. No:726/1, Gebze	2942469	4085731		4
+Elif Otomobil Satis Ve Bakim San. Tic. Ltd. Sti.	Bahcelievler Mah Kastamonu Yolu Cad. Bostanbuku Mevkii No. 4-2 Merkez, Safranbolu	3267617	4121667	33	9
+Michelin - Laser Otomotiv Euromaster	Mehmet Akif, Doğu Çevre Yolu, Kahramanmaraş	3694622	3756290	28	9
+Michelin - Özelçiler Otomotiv Euromaster	Karakavak Mahallesi Varol 1.Sokak, Malatya	3826038	3834111	28	9
+Mehmetoğlu Otomotiv Tümosan Traktör	Mardin Yolu, Şefkat Petrol Yanı, No: 39:1, Haliliye	3888586	3716155	33	9
+Michelin - Aytekin Otomotiv Euromaster	Körliman, Amiral Şükrü Okan Caddesi, Giresun	3884056	4100571	28	9
+Cimenler Otomotiv Ticaret Ve Sanayi	Erzurum-Tortum Yolu NO:94, Yakutiye	4128569	3993778	33	9
+Mercan Garaj-Mustafa Mercan Otomotiv	İstanbul Yolu Üzeri, Keşan	2663503	4088058	27	9
+Bosch Car Service - Coşkun Otomotiv	Hüseyin Okan Merzeci Blv No:297, Toroslar	3461410	3682400	27	9
+Aydın Japon AYHAN YILDIRTAN OTOMOTİV	677/30. Sk. D:18, Buca	2713941	3834862	33	4
+Engelli Araç Sistemleri Zafer Otomotiv	418 Sokak No:32 3.Sanayi Sitesi, Bayraklı	2718395	3844673	27	9
+Atbiner Otomotiv Oto Elektrik Sistemleri	5311. Sk. No:11/A, Yunusemre	2738090	3861554	27	4
+Ündemir Otomotiv Bosch Car Service	Ümit Kaftancıoğlu Cd. NO:24 D:1C, Nilüfer	2891051	4021531	27	9
+Michelin - Ersel Türkkan Otomotiv Euromaster	Kemerçeşme Mah. İstanbul Cad, Osmangazi	2906129	4020578	28	9
+Kısmet Otomotiv - Petlas Oto Lastik	İstanbul Cd. 2. km No 324, Osmangazi	2906174	4021533	27	9
+Bosch Car Service - MEG Otomotiv	Birlik Cd. 6/1, Beylikdüzü	2868175	4100275	27	9
+Yukselen Oto SWM Otomobil Bayisi	Kımız Sokaği NO:16 B, Bahçelievler	2882907	4099313	33	9
+Tecnopoint İklimlendirme sistemleri - Karteknik otomotiv	Mutsan mutfakçılar sanayi sitesi M8 blok no32, Başakşehir	2879954	4109662	33	9
+Mutlucan Otomotiv Akademi Eğitim ve Danışmanlık	Cumhuriyet Mahallesi Arabayolu Caddesi No: 120 / A - Sarıyer	2902082	4111950	33	9
+Karpar Otomotiv Fiat Yetkili Servis	1036. Sokak No:16, Karaman	3323590	3718598	33	9
+Bilen Otomotiv Alfa Romeo and Jeep	Turhan Cemal Beriker Blv. No:808/A, Seyhan	3513444	3698704	33	9
+Nur Plastik Otomotiv Ürünleri Sanayi	Kaynarca Cd. No:15/1, Pendik	2928539	4090295		9
+Baray Otomotiv Ford Özel Servisi	Bahçelievler Mahallesi Mostar Blv. No:8AB, Pendik	2923981	4088269	27	9
+Oto Yücel Otomotiv ve Yedek Parça	Yasemin Sokak 2, Ataşehir	2910925	4096473	33	9
+Michelin - Doğanlar Group Otomotiv Euromaster	96/1 Osmangazi Mah, Kuştepe Cad No:, Kocaeli	2936878	4079360	28	9
+Mercedes-Benz Hasmer Otomotiv Düzce	106. Sokak No:46, Kaynaşlı	3125929	4078897	33	9
+Düzce Fiat Simge Otomotiv Servis	114. Sokak 50B, Kaynaşlı	3124628	4079836	33	9
+Michelin - Süha Otomotiv Şube Euromaster	No:22 Gültepe Mah., Altınyayla Cad, Sivas	3700663	3972575	28	9
+Bartın Otomotiv ( Iveco - New Holland )	Gecen Köyü Mevki, Bartın	3232464	4158714		9
+Michelin - 3E Canbaylar Otomotiv Euromaster	Cevatpaşa Mah. Turgut Özal Bulvarı, Malatya	3825288	3834005	28	9
+Autobkm - Otomobil Bakım Koruma Merkezi	Taşlıdere Mah. Eski Hopa Yolu Aytemiz Petrol Karşısı, Rize	4059159	4104472	33	9
+Akçinler Borusan Otomotiv BMW Yetkili Servisi	Küme Evler Sk No:84/A, Yunusemre	2736159	3863308	27	9
+Elopar Elektrik ve Otomotiv Parçaları Sanayi Ticaret A.Ş.	Kavaklı Caddesi 13, Beylikdüzü	2865246	4098877		9
+Esengül Kardeşler Otomotiv Nakliyat ve Kuaför Salonu	HONDA ESENGÜL PLAZA, ŞİŞLİ, MAHMUT ŞEVKET PAŞA MAH. ODESA BULVARI	2896613	4105593	33	9
+Doğan Buyruk Tarım Makineleri Otomotiv Petrol	Güldiken Mahallesi Ortaköy Caddesi No:82 Merkez Kırşehir	3416170	3908640	14	9
+Gül-Al Otomotiv BMW Yetkili Servisi	Ekşioğlu Mahallesi Şehitler Caddesi, İstanbul	2923672	4102977	8	9
+Michelin - Ahmet Timur Özmen Otomotiv Euromaster	Maltepe Mah. Orhangazi Cad. Gül Apt, Sakarya	3038491	4075044	28	9
+Yıldırım Otomotiv Japon - Kore Yedek Parça	1341. Cadde No: 43/3, Yenimahalle	3276437	3999448	33	9
+Güvenç Otomotiv Kia Yetkili Satıcı ve Servisi	Muş Bitlis Şosesi	4152833	3874240	33	9
+Van Beni Yika - Serdar Yoruk Otomotiv	İPEKYOLU ÜZERİ ADLİYE YANI MMM MİGROS AVM, OTOPARKI 24/A	4337268	3850277		9
+Ali Usta Otomotiv Mercedes Benz Ozel Servisi	5069. Sk. No:21, Kepez	3064219	3693341	33	4
+Ber-Car Otomotiv İzmir Ford Özel Servisi	8780/27. Sk. No:19, Çiğli	2704597	3850040	27	4
+Xtronic Otomotiv Arıza Tespit Cihazları ve Servis Çözümleri	12. Sokak, Nilüfer	2894347	4021016	33	9
+Tomurcuk Otomotiv - Bosch Car Service - Mazda Service	16. Sk. No:2-4, Nilüfer	2894772	4021024	27	4
+Mercedes-Benz Mengerler Davutpaşa Otomobil & HTA Showrooom	Davutpaşa Cd. No: 40, Zeytinburnu	2890204	4102091	33	9
+Genç Mercanlar Otomotiv Mercedes-Benz Yetkili Servisi	Çamlıbel Sokak 5, Üsküdar	2907243	4100692	33	9
+Gold Otomotiv Renault Dacia TSE Yetkili Servisi	4. Sk. 1 Eylül Sanayi Sitesi no:21/A, Uşak	2943863	3867296	33	9
+İncar Otomotiv Suzuki Yetkili Servisi ve Satış Bayisi	Osman Kavuncu Blv. No:608, Melikgazi	3532925	3875319	33	9
+Kayalar Plaza Otomotiv Kia Servis ve Yedek Parça	Karamürsel Cd. No: 366, Başiskele	2995461	4072520	33	9
+Özkan Otomotiv Kia Servisi Hyundai özel servisi	Çevik Sk, Bolu	3162383	4073833	27	9
+A.C. Aksan Otomotiv Araç Bakım ve Fren Servisi	1069. Sk. No:12, Düzce	3112964	4084634	28	4

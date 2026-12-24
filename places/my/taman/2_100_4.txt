@@ -1,0 +1,578 @@
+Taman Mas	555, Taman Kampung Koh, Sitiawan	10070458	419629	4	7
+Taman Sentosa	Kuala Kangsar	10093050	475944	4	3
+Taman Seri Wawasan	Kota Lama Kiri	10095840	482927	4	3
+Taman Dahlia	Jalan Gelung Pepuyu, Kampung Gelong Pepuyu	10082229	436276	1	8
+Taman dahlia	Gelung pepuyu, Bota	10082089	436307	1	7
+Taman pelangi	42, Jalan Pelangi 2, Sitiawan	10068746	420929		8
+Taman Bunga Raya	Jalan Taiping, Kuala Kangsar	10091186	477829		8
+Taman Bunga Raya	1, Jln Bunga Raya 1/2, Sitiawan	10070335	420567	32	7
+Taman Bunga Raya	Jalan Taiping, Kuala Kangsar	10091164	478014		7
+Taman Semarak	13, Lorong Semarak 2/9, Tupai	10074799	482354	32	7
+Taman Bahagia	12, Lorong Harvey 2, Sitiawan	10068608	421080	4	5
+Taman Rakyat	291 Jalan Melaka Taman Rakyat Kamunting	10072481	492641	20	7
+Taman berkat	556, Lorong 19, Jebong	10068195	486071	32	7
+Taman Nakhoda	11-39, Jalan Nakhoda 3, Lumut	10067249	427425	32	8
+Taman Sri Pelangi	Persiaran Pelangi 5, Kuala Kangsar	10092344	474758	4	8
+Taman Teratai	2, Jalan Simpang, Pengkalan Aor	10071346	482598		5
+Taman Desa Makmur	7, Jalan Desa Makmur 2, Kampung Gajah	10093779	418425	32	5
+Taman Bukit Emas	52, Lorong 17, Kamunting	10073929	487499	32	5
+Taman Serdang Jaya	Sitiawan	10069566	422676		3
+Taman Kiara	Sitiawan	10071146	417255		3
+Taman Mayang Sari	Jalan Taman Mayang Sari 1, Kuala Kangsar	10093255	476643	32	8
+Taman Suria	Tupai	10075625	486871	20	3
+Surau Taman Maju	Taman Maju, Bota	10097707	436638	8	7
+Taman Seri Sentosa	Sitiawan	10075315	429264	20	3
+Taman Rasa Sayang	MUKIM, Sitiawan	10069906	421117		7
+Taman Lavender	Kuala Kangsar	10091370	477363		3
+Taman Murni	Jalan Murni 3, Sitiawan	10068701	423009		5
+Taman Desa Aman	89, Taman Desa Aman, Jalan Desa Aman 11, Sitiawan	10070747	418892	4	5
+Taman Saujana Permai	Asam Kumbang	10071609	487286		3
+Taman Permai Jaya	Lumut	10063170	420662	4	3
+SMK Taman Tasik	1, Jalan Neptune, Tupai	10075473	485122	10	8
+Taman damai	285, Lorong Damai 11, Sitiawan	10074755	429425	32	7
+Taman Damai	58, Lorong Damai 3, Sitiawan	10074711	429179	4	7
+Taman Damai	52 lorong2, Jalan Taman Damai, Pengkalan Aor	10071666	481255	4	7
+Taman Setia Jaya	Sitiawan	10068513	420950	4	3
+Taman Bukit Mas	Taman Bukit Mas, Kamunting	10073994	487626		9
+Taman Aman Jaya	No 14, Jalan Aman Jaya 3, Taman Aman Jaya, Gelung Pepuyu Bota Perak	10082356	436723	20	8
+Taman Ilmu	Sitiawan	10070010	420803	11	3
+Taman Desa Pangkor	Taman Desa Pangkor, Lumut	10056839	421115		8
+Taman Pangkor Indah,pangkor	Teluk Gadung, Lumut	10058002	419227	4	9
+Taman Seri Gemilang	23, Jalan Seri Gemilang, Sitiawan	10064413	417881		8
+Taman Seri Gemilang, Teluk Rubiah, Manjung	Sitiawan	10064552	417883	32	3
+Taman Delima Jln Kpg Dato Kamaruddin Seri Manjung Perak	Lumut	10064536	418543		3
+Taman Lumut Mewah	Lumut	10062685	420875	20	3
+Taman Lumut Indah 2	Lumut	10063460	420871	33	3
+Taman Lumut Indah	Lumut	10063565	420784	4	3
+Klinik Dr Azhar & Rakan - Rakan, Taman Lumut Indah, Lumut	Lumut	10063604	420798	5	3
+Taman Pundut Raya, Lumut	Lumut	10064278	420662	20	3
+Taman Bukit Maju 2	No 128, Lumut	10063918	423157	32	3
+Taman Paya Bakau, Venice, Lumut	Venice Raya, Seri Manjung, Lumut	10063299	423333	20	8
+Taman Batik Puteri,Teluk Muroh.	Lumut	10061588	420932	4	3
+Taman Sri Batik, Lumut	Lumut	10061327	420375	20	3
+Taman Segari Maju	Resident, Pengkalan Baharu	10062524	435377		8
+Taman wang	57, Jalan Pantai Wang 1, Pengkalan Baharu	10063284	443258	4	7
+Taman Sri Bintang, Pantai Remis	Pengkalan Baharu	10063528	445209	4	3
+Taman Pantai Damai	Pengkalan Baharu	10062935	444072	20	3
+Taman Pantai Makmur, Sungai Batu	Pengkalan Baharu	10062706	444246	31	3
+Taman Pantai Makmur, Sungai Batu	Pengkalan Baharu	10063155	441638	31	3
+Taman Paya Bakau, Lumut	Pengkalan Baharu	10062538	443975	4	3
+Taman Damai Pantai Remis	Tmn63 Jalan Pantai Damai 2/7, Pengkalan Baharu	10062167	443770	32	6
+Taman Bintang	sitiawan.perak	10068922	420565	4	8
+Taman Bintang	347, Lorong Bintang 14, Pengkalan Baharu	10064665	445148	4	5
+Taman Bunga Matahari Ayer Tawar	Sitiawan	10074672	429000	20	3
+Taman Bunga Matahari2	169a, Lorong Matahari 1, Sitiawan	10074659	428826	4	7
+Taman Permata Ayer Tawar Perak	Ayer Tawar	10076700	430000	20	3
+Taman Permata Ayer Tawar Perak	Ayer Tawar	10074341	428816	20	3
+Taman Sg Wang 1	Lorong 2, Sitiawan	10073369	426660	32	5
+Taman Sungai Wang ayer tawar Setiawan Perak	Sitiawan	10073235	426797	20	3
+Taman Seri Melur 5	Sitiawan	10072900	426174	4	3
+Taman Nakhoda Bestari	Lumut	10067575	427285		3
+Taman Harmoni 2	Sitiawan	10069175	423406	20	3
+Taman Seri Sitiawan	Sitiawan	10069250	424356	20	3
+Taman Kenanga. Kg Sitiawan Perak	Sitiawan	10069569	422592	20	3
+Taman Desa Maju	Jalan Desa Maju 1, Sitiawan	10069245	422901	4	8
+Taman Acheh Jaya	Sitiawan	10069353	422805		3
+Taman Muhibah, Sitiawan	Sitiawan	10069147	421829	4	3
+Taman Kenangan, Setiawan	Sitiawan	10069611	422424	20	3
+玫瑰园酒家 Restoran Taman Ros	2 Jalan Raja Omar, Sitiawan	10069677	420987	1	8
+Taman Sri Koh 1	7 Lorong Ria Jaya 2, Sitiawan	10069528	420356		8
+Taman Suria, Jalan Taman Suria	2, Jalan Taman Suria, Sitiawan	10069434	420490	32	6
+Taman Raja Shahriman	Sitiawan	10069363	420919		3
+Taman Sitiawan Maju	Sitiawan	10069090	421627	20	3
+Taman Sitiawan 1	Sitiawan	10068808	421405	20	3
+Taman Berjaya, Sitiawan	Sitiawan	10069051	421064	20	3
+Taman Sitiawan Jaya	Sitiawan	10068729	420985	4	3
+No 46 Taman Pelangi	46, Jalan Pelangi 2, Sitiawan	10068732	420914	32	6
+Taman Nesa.sitiawan	Sitiawan	10068456	421256	20	3
+Taman Nesa.sitiawan	Sitiawan	10069823	421764	20	3
+Flat Taman Sentosa	Unnamed Road, 32000, Sitiawan	10068546	421509	32	6
+Taman Aman Muhhibah 3	86, Jalan Aman Muhibbah 2, Sitiawan	10068987	422381	4	7
+Taman Megah Sitiawan	Sitiawan	10068965	422487		3
+Taman Megah Sitiawan	Sitiawan	10069023	422711		3
+Taman Dahlia, Sitiawan, Perak	Sitiawan	10068900	422290	20	3
+Homestay Muslim Taman Megah 3	17 Jalan Megah, Sitiawan	10069083	422658	4	6
+Taman Indah Muhibbah	Lorong Muhibbah, Sitiawan	10069070	423051	4	6
+Taman Raja Muda Musa	Sitiawan	10068972	423146	20	3
+Taman sentosa 2/4	187, Lorong SS 2/11, Sitiawan	10068394	421472	4	8
+Taman Pegawai	1-14 Jalan Leo, Taman Sejati, Sitiawan	10068427	421104	32	7
+Taman Sejati 2	Sitiawan	10068082	421162		3
+taman sejati suria	219, Jalan Sejati Suria 9, Sitiawan	10067645	421303		5
+Taman Sejati 1	No 127, 1, Jalan Lumut, Sitiawan	10067780	421128	32	5
+One Love Shisha FM , Taman Berpadu Food Court , Sitiawan , Perak D.R	127 Jalan Berpadu, Sitiawan	10067525	420906	20	7
+Taman desa manjung point 2	no 309, Lorong Manjung Point 2/6, Lumut	10065144	422341	4	8
+Taman Desa Manjung	Lumut	10065195	421221	20	3
+Taman Desa Manjung	Lumut	10065320	421538	20	3
+Taman Paya Bakau Lumut 2020	Taman Paya Bakau, Lumut	10064687	421035		8
+Taman INDAH RAYA	Tepi Jalan Lumut	10064648	420383		9
+Taman Desa Manjung by YNH Property Bhd	jalan desa manjung 1, Lumut	10065357	421413		8
+Dewan Komuniti Taman Samudera	Lumut	10065924	420482		3
+Petronas TAMAN Samudera	LOT 6895 - 7010 TAMAN SAMUDERA SERI MANJUNG, PERAK DARUL RIDZUAN, Lumut	10065988	420510	14	7
+Taman Samudera, Manjung	Lumut	10066273	420415	4	3
+Taman Samudera Sri Manjung Perak	Taman Samudera, Sitiawan	10066312	420361	20	8
+Taman Samudera Sri Manjung Perak	Taman Samudera, Lumut	10064802	419272	20	8
+Taman Samudera Sri Manjung Perak	Taman Samudera, Sitiawan	10065911	420230	20	7
+Dnaz Homestay Taman Samudera Manjung	1791 Jalan Samudera 1, Lumut	10066362	420546		5
+Masjid Jamek Al-Ikhsan Taman Samudera	Sitiawan	10066270	420940	8	3
+Taman Manjung Point Seksyen 5	Jalan Manjung Point 5/5	10066420	421219		7
+Taman Samudera Baru	manjung, Lumut	10065892	421120	20	8
+Taman Manjung Point Seksyen 2	Taman Manjung Point Seksyen 2, Lumut	10066578	421300		9
+Taman Manjung Point Seksyen 3	64 Jalan Manjung Point 3, Lumut	10066712	420725	20	9
+Teratak Dato Mohd Ariff, Taman Samudera Seri Manjung Perak	Lumut	10066533	420630		3
+Tabika Kemas Taman Samudera	Lorong Gelama 5, Lumut	10066702	420550	20	6
+Taman Manjung Baru	Sitiawan	10066657	417989		3
+Gelanggan Futsal Taman Fasa 3C, Seri Manjung	Sitiawan	10066201	418059	24	3
+Taman Fasa 3c	Sitiawan	10066188	418183		3
+Caltex Taman Samudera	Lot 15368 Taman Samudera, Lumut	10066028	420179	14	7
+Surau Islahiyyah Taman Samudera	Taman Samudera, Lumut	10065865	420046	8	8
+Taman Samudera	160, Lorong Sembilang 6, Lumut	10065825	420079	4	5
+Taman Samudera Barat	Sitiawan	10065799	420136		3
+Costa Coffee Taman Samudera,manjung	Lumut	10065688	419940	2	3
+Petronas Taman Samudera Manjung	Taman Samudera, Lumut	10065558	419946	14	7
+Stesen BHP Taman Samudera	Tepi McDonald's, Lumut	10065495	419939	14	8
+Taman Desa Bayu	Lumut	10065501	420255		3
+Surau Taman Melati	Jalan Melati 1, Lumut	10065079	419883	8	7
+Taman Melati, Lumut, Perak	Taman Melati, Lumut	10064972	419974	4	7
+Taman Seri Wangsa, Seri Manjung, Perak Darul Ridzuan.	Lumut	10064818	419146	20	3
+Taman Wangsa Permai, Seri Manjung	Seri Wangsa 2,SeriManjung, Lumut	10064612	418791	32	8
+Taman Fasa 2A	99 Jalan SM 2A/5, Sitiawan	10065797	418508	20	5
+Taman Emas 2	Lorong Emas 2/5 Taman Emas 2, Sitiawan	10067995	419813		8
+Taman Permatang Jaya	Persiaran Permatang Jaya 2, Sitiawan	10068017	417920	20	7
+Taman cantik	77 taman cantik, 1, Sitiawan	10069080	417583	32	8
+Sathya Sai Baba Centre Taman Sri Krishnan	Jalan Sri Krishnan, Sitiawan	10068452	419792	9	5
+Taman Sri Mawar, Kg. Cina, Sitiawan	Sitiawan	10068724	420004	4	3
+Taman Hijau 2	Sitiawan	10069492	420093		3
+Taman Jati 1	Sitiawan	10069617	419486	4	3
+Surau Taman Seri Lekir	Laluan Seri Lekir 7	10071848	415758	20	6
+Taman Seri Lekir, Sitiawan	110 Laluan Seri Lekir 8	10071930	415771	4	7
+Taman Keris,Sitiawan	Sitiawan	10071536	416514	20	3
+Taman Keris,Sitiawan	Sitiawan	10071258	416653	20	3
+Taman Singa Baru 2	2, 333 JALAN SINGA BARU, 10, Taman Singa Baru II, Sitiawan	10070767	420243	4	8
+Kopitiam Taman Singa Baru	Sitiawan	10070444	420187	20	3
+335,Lorong wira damai 1, taman mas kg. Koh	335, Jalan Taman Mas, Sitiawan	10070619	419824	4	6
+Taman Desa Permai，kg Koh，sitiawan	Sitiawan	10070949	419365	20	3
+Taman Cempaka Sitiawan	Tabika kemas, Taman Cempaka, Sitiawan	10070718	418398	4	7
+Taman Pesona	Sitiawan	10069792	419136	4	3
+Taman Intan Setiawan	Taman Intan, Kg Koh, Sitiawan	10069762	419377	20	7
+Taman Maju	Jln Raja Omar, Sitiawan	10069801	420127	4	5
+Taman Lekir Baru,sitiawan	Sitiawan	10069839	421171	20	3
+Taman Selamat Indah	jalan selamat indah, Sitiawan	10070953	420849		6
+Taman Jati Indah	Jalan Beruas, Sitiawan	10070650	422792		7
+Taman serdang	3A, jalan utama, Sitiawan	10070405	422674	4	6
+Taman Perakku Serdang	Sitiawan	10069934	422792	4	3
+Taman Perakku Serdang	Sitiawan	10070078	424008	4	3
+Taman Serdang Bistari	No 79, Sitiawan	10069757	423206	4	3
+Taman Mulia,sitiawan	Sitiawan	10071181	422533	20	3
+Taman Seri Selamat, Sitiawan, Perak	Taman Sri Selamat, Sitiawan, Perak, Malaysia	10071834	420461	4	8
+Taman Bistari Sungai Wangi	Ayer Tawar, Sitiawan	10072415	426008	20	7
+Taman Barzakh FELCRA Lekir	Sitiawan	10075989	418904	20	3
+Taman Tersusun Titi Gantung	Bota	10084134	436409		3
+Taman Indera Barat	No 15 Jalan Mayang Taman Indera Barat, Bota	10083434	436353	20	8
+Taman Indera	16 Jalan Panglima, Bota	10083430	436327	4	6
+Taman Desa Peladang Permai	Bota	10083524	436252	20	3
+Dewan Orang Ramai Taman Indera Barat	22, Jalan Panglima, Bota	10083128	436320	20	8
+Taman Tok Said,Bota,Perak	Bota	10083126	436595	20	3
+Taman Gelung Indah	Jalan Gelung Pepuyu, Bota	10082479	436845	20	6
+Taman Gelung Permai	Bota	10082442	436326		3
+Taman Indera Putera	Bota	10082149	435688	4	3
+Taman Ilham	1 Bwh, Jln Taman Ilham, Kampung Raja Hitam	10079297	435025	2	5
+Taman Iswara 2	Ayer Tawar	10078901	434517	4	3
+Taman Sri Perak	Sitiawan	10076605	431258	20	3
+Taman Sri Perak,Ayer Tawar,Sitiawan,Perak	Sitiawan	10076392	431416		3
+Taman Kenari,Ayer Tawar	Sitiawan	10076663	429290	4	3
+Taman Indah Ria Ayer Tawar Perak	Sitiawan	10076313	428838	20	3
+Taman Dinding	Lot 17550, Lor Dinding 20, Sitiawan	10075266	428849	4	7
+Taman Dinding Snooker	1A, Taman Dinding, Ayer Tawar	10075057	428949	24	7
+Nasi Lemak Taman Dinding	LOT 16504 (BAWAH, Sitiawan	10075075	428934	1	7
+Taman Biru 2	Lorong Biru 2/1, Sitiawan	10075358	429890	32	6
+Taman Disneyland	Sitiawan	10075767	429970	32	3
+Taman Disneyland	Sitiawan	10076122	428917	32	3
+Taman Bunga Shue Yang	Mansion, Sitiawan	10075926	429674	33	5
+Taman Desa Beruas Perak	Beruas	10078008	450995	20	3
+Taman Seri Delima, Beruas Perak	Beruas	10078108	450355	20	3
+Taman Seri Delima, Beruas Perak	Beruas	10078100	450727	20	3
+Taman Khadijah Mariam	Jalan SMK Raja Shahriman, Beruas	10078193	450062		7
+Taman Khadijah Mariam	Jalan SMK Raja Shahriman, Beruas	10078619	449405		7
+Taman Melur	Beruas	10078724	449295		3
+Taman Parit Jaya	17 Jalan Bunga Melor, Parit Buntar	10091808	448883		7
+Tadika Islam Perak Nahdhatul Islahiah, Taman Parit Jaya	Taman Parit Jaya, Perak Tengah, Belanja	10091780	448913	10	7
+Tadika Islam Perak Nahdhatul Islahiah, Taman Parit Jaya	Taman Parit Jaya, Perak Tengah, Belanja	10090723	447425	10	7
+Taman parit setia	Belanja	10092036	449015		3
+Taman parit setia	Belanja	10090723	447425		3
+Taman Melati,tanjong Blanja,parit,perak	Batu Gajah	10091913	450765	20	3
+taman seri ara	Parit	10092315	446607		3
+Astaka Taman Gemilang	Bota	10094789	436519		3
+Taman Gemilang Bandar Seri Iskandar	31 Jalan Gemilang 4, Bota	10094788	436631	20	7
+Taman Seri Molek	Bota	10089442	434918	4	3
+Taman Seri Setia Kg Gajah	Kampung Gajah	10095137	419266	4	3
+Surau As-Syakirin, Taman Desa KPMP, Kg Gajah, Perak	hizbi76@gmail.com, Kampung Gajah	10094328	418508		6
+D’murni Cafe, Taman Murni, Kampung Gajah, Perak	36800, Jalan Murni, Kampung Gajah	10094323	418863	1	5
+Taman Murni Kg. Gajah	Kampung Gajah	10094294	418902	4	3
+Homestay IMZA - Taman Murni, Kampong Gajah	PT 2469, Lorong Murni 5, Kampung Gajah	10094182	419062		6
+Taman Kelisa Jalan Lebuh Paduka	Pasir Salak	10093741	409153	20	3
+Taman Changkat Lada Raya.	Kampung Gajah, Teluk Intan	10090852	413484		7
+Taman Felcra Jaya	Jalan Tanjung, Pasir Salak	10090215	413327	20	6
+Taman Desa Seroja	Bandar Baru Seberang, Pasir Salak	10089064	414105		6
+Taman Lekir Indah	Lekir	10077211	412143	20	3
+Taman Lekir Indah	166, Lorong Lekir Indah 8	10077842	411725	32	7
+Taman Mohd Wazir	Lekir	10076319	412724	20	3
+Taman bunga tanjung lekir	Jalan Tanjung, Lekir	10076295	412692	4	8
+Taman Puncak Iskandar, Seri Iskandar	Bota	10095913	437297	20	3
+Surau Taman Iskandar Bistari	13a, Persiaran Iskandar Perdana 2, Bota	10096214	435999	8	6
+Futsal Taman Maju	Taman maju, Bota	10096556	434895	24	5
+Taman Iskandar Perdana	Bota	10096671	434719	20	3
+Taman Iskandar Perdana	Bota	10096395	435488	4	3
+Taman Harmonis Bandar Ilmu at seri iskandar	bandar ilmu, seri iskandar, Bota	10096664	435848	4	8
+Taman Sidec, Sri Iskandar.	Bota	10096711	435213	20	3
+Taman Sidec, Sri Iskandar.	Bota	10097064	434428	20	3
+Taman Sidec, Sri Iskandar Perak.	Bota	10096783	434738	20	3
+Taman Awam Seri Iskandar	Seri Iskandar, Bota	10096965	438206	20	6
+Taman Tronoh Universiti	Fasa 5, Teronoh	10096925	439546		7
+Taman Tronoh Hijau Sweet Home	Laluan T/H 3, Belanja	10098661	442795	20	8
+Taman Tronoh Timah	Belanja	10098598	441738	20	3
+Taman Tronoh Akasia	Taman Tronoh Akasia	10098038	440542	20	8
+taman maju,seri iskandar	Jalan Maju Aman 6, Belanja	10097692	436653	4	8
+Pasar Malam Taman Maju	Bota	10097897	436448	33	3
+Persiaran 2 Taman Tasek Putra Tronoh	Belanja	10098239	439908	4	3
+Taman Medan Bali Emas	Taman Medan Bali Emas, Belanja	10099091	440216		6
+No 34 Laluan Siputeh 1 Taman Siputeh Mas, 31560, Siputeh Ipoh Perak	Belanja	10099428	446028	20	3
+No 34 Laluan Siputeh 1 Taman Siputeh Mas, 31560, Siputeh Ipoh Perak	Belanja	10099620	445382	20	3
+Taman Siputeh Pancaran	Belanja	10099478	445613	20	3
+Taman Siputeh Permai	36 Laluan Permai Puteh 11, Belanja	10099418	446027		9
+Taman Tronoh Rasi	8, Jln Rasi 3, Belanja	10099419	442848	20	8
+Taman Tronoh Baru	Belanja	10098861	441548	20	3
+Taman Tronoh Baru	Belanja	10099191	441817	20	3
+Taman Tronoh Mutiara, Tronoh, Perak	Taman Tronoh Mutiara, Belanja	10098849	441109	4	6
+Taman Sri Selinsing	Selinsing	10062122	495158	4	3
+Dewan Taman Seri Selinsing	Selinsing	10062131	495309	20	3
+Taman Baiduri,bagan Serai	Bagan Serai	10059447	498214		3
+Taman Serai Delima	Bagan Serai	10056684	499539	32	3
+Pasti Ar-Ridzuan Taman Serai Zamrud	59 Jalan Zamrud 1, Bagan Serai	10056956	498726	10	6
+Fateh Homestay, Taman Serai Zamrud	27, Jln Zamrud 1, Bagan Serai	10057024	498846	4	6
+Taman Serai Zamrud	42, Jln Zamrud 2, Bagan Serai	10057130	499063	4	6
+Taman Serai Sentosa	Jln Taiping, Bagan Serai	10055457	499745		6
+Taman Anggerik	27, Persiaran Anggerik 6, Kuala Kangsar	10092635	478038	32	5
+Taman Sri Pongsu	Alor Pongsu, Beriah	10081245	493866	20	9
+Kedai Dobi Taman Yayasan Kamunting	taman yayasan kamunting, Asam Kumbang	10070711	488623		6
+Masjid Jamek, Taman Yayasan	Asam Kumbang	10070629	488605	8	3
+Taman yayasan	Kamunting, Asam Kumbang	10070600	488449		8
+Sekolah Kebangsaan Taman Palma	Asam Kumbang	10071322	488444	10	3
+Sekolah Kebangsaan Taman Palma	Asam Kumbang	10070815	488338	10	3
+Homestay Taman Palma	Jalan Palma Kipas, Asam Kumbang	10071281	488198	4	5
+Taman Tasik Kamunting	Tasik, Asam Kumbang	10073293	490236	20	9
+Taman Tasik Kamunting	Jalan Kamunting, Asam Kumbang	10071305	488452	20	6
+Taman Mewah,Kamunting	9 Lorong Mewah 17, Asam Kumbang	10071339	488391	20	8
+Taman Palma 3	25-19, Lorong PP/1, Asam Kumbang	10071351	488262	32	7
+Taman Palma Kamunting	Jalan Palma Kipas, Asam Kumbang	10071380	488254	4	7
+Taman Mewah Fasa 2	Kamunting	10071397	488556	20	3
+Taman Mewah, Kemunting, Taiping, Perak	KAMUNTING, Asam Kumbang	10071577	488615	4	8
+Masjid Jamek Al-Istiqlal Taman Mewah	Masjid Jamek Al-Istiqlal, 18, Lorong Mewah 13, Asam Kumbang	10071552	488480	8	9
+LaundryBar Self Service Laundry Taman Mewah Kamunting	Kedai, No.23, Lorong Mewah 8, Asam Kumbang	10071619	488567		5
+Taman Mewah Hardware	15, Lorong Mewah 8, Asam Kumbang	10071661	488590	33	6
+Tadika Abim Taman Mewah	Taman Mewah, Asam Kumbang	10071706	488784	10	7
+Tadika Abim Taman Mewah	Taman Mewah, Asam Kumbang	10071786	488672	10	7
+Pasar Malam Taman Mewah	Jalan Taman Mewah, Asam Kumbang	10071690	488647		7
+E-Park Gadjet Solution Taman Mewah	Taman Palma 1a, atas bukit, Asam Kumbang	10071708	488375		7
+Taman Palma Playground	Asam Kumbang	10071483	488063	20	3
+Taman Palma Puteri, Kamunting	Asam Kumbang	10071397	487910	20	3
+SK Taman Palma	Jalan Palma Kipas, Asam Kumbang	10071290	488151	10	8
+Taman Tekkah Jaya	Taman Tekah Jaya, Asam Kumbang	10071255	485965	20	9
+Taman Simpang Setia Lorong SS6 Burger	6 Lorong Sentosa 6, Pengkalan Aor	10071461	483137	3	8
+Taman Paduka Setia	Jalan Paduka Setia, Asam Kumbang	10071474	483864		8
+Taman Simpang Murni	Asam Kumbang	10071062	482994		3
+Taman Simpang Mulia	Asam Kumbang	10070900	482978	20	3
+Taman Simpang Bakti, Simpang	Lrg SB1, Asam Kumbang	10070938	483200		8
+Taman Kota Permai,simpang	Taman Kota Indah,Simpang, 7 Lorong Kota Indah 1, Asam Kumbang	10070623	483222	20	8
+Taman Tekkah Impian	Asam Kumbang	10070641	484947		3
+Taman Tekkah Damai	Taping, Asam Kumbang	10070651	485818	4	8
+Taman Impiana	Jalan Impiana, Lubok Merbau	10089561	479564		9
+Taman Tekkah Permai	Asam Kumbang	10071024	486717		3
+Taman Aulong Maju Playground	1, Jalan Maju 11, Asam Kumbang	10070567	485476	20	8
+Taman Simpang Bersatu	27, Lorong Bersatu 7, Asam Kumbang	10070377	484418	32	5
+Taman Pura Jaya	Jebong	10070201	482807		3
+Taman Seri Larut	Lorong 7, Jebong	10070022	482938	20	8
+Taman Sri Larut, Simpang, Taiping.	Jebong	10069921	482965	32	3
+Pasar Pagi, Taman Kaya, Taiping	2 Jalan Taman Kota Jaya, Jebong	10069948	482839	20	7
+Taman Kamunting Aman, Taiping	Taman Kamunting Aman, Matang	10069740	489549	4	7
+Tabika KEMAS Taman Kamunting Bakti	No 61, lorong 6/15 KB, Taman Kamunting Bakti, Asam Kumbang	10070113	488375	10	8
+Tabika KEMAS Taman Kamunting Bakti	No 61, lorong 6/15 KB, Taman Kamunting Bakti, Asam Kumbang	10073124	488011	10	8
+Taman Kamunting Bakti	Asam Kumbang	10070222	488407		3
+Homestay Taman Yayasan	368, Lorong Yayasan 21, Asam Kumbang	10070566	488548	4	7
+Dewan Serbaguna Taman Berkat	Lorong 11, Jebong	10074204	489312		5
+Dewan Serbaguna Taman Berkat	Lorong 11, Jebong	10068381	486322		5
+Petron Taman Berkat	Lrg 1, Jebong	10068501	486749	14	9
+Surau Hidayah Taman Jebong Aman	Jebong	10068287	487072	8	3
+Taman Lela,Kamunting		10067393	493143		3
+Padang Taman Indah Jaya, Gunong Semanggol	Semanggol	10067880	495041		3
+Tamanku Homestay	Lakefront Villa Apartment Jalan Bukit Merah, Jalan LakeTown, Gunung Semanggol	10066744	498879		5
+Taman tasik	Bukit Merah Lake Town Resort, Gunung Semanggol	10066581	498346	20	5
+Taman tasik	Bukit Merah Lake Town Resort, Gunung Semanggol	10066002	499399	20	5
+Taman Seri Semanggol	62, Jalan Tengah, Gunung Semanggol	10063154	495033	4	7
+Taman Sri Semanggol, Simpang Empat, Perak	Selinsing	10063151	495046	4	3
+Taman Semanggol Permai	Gunung Semanggol	10064906	496181		3
+Taman Selinsing Indah	Selinsing	10064881	492529	20	3
+Taman Selinsing Melati	Jalan Melati 1, Selinsing	10064191	493401	20	6
+Taman Matang, Taiping	30 Jalan Sri Matang 4, Sungai Limau	10067303	481467	32	7
+Taman Matang Utama, Simpang	40 Lorong Utama 5, Jebong	10069645	481947	4	8
+Taman Kota Jaya Simpang Taiping	taman perumahan, Jebong	10070679	482468	4	8
+Taman Kota Jaya Simpang Taiping	taman perumahan, Jebong	10069940	482676	4	8
+Surau Al-Ma'ruf, Taman Mawar	Surau Al-Maaruf , Taman Mawar, Jebong	10070003	482219		5
+Taman Matang Damai	Matang, Taiping	10070031	481687		7
+Taman Mawar Simpang Taiping	Jebong	10070075	482344	20	3
+Taman Kota Jaya	Jebong	10070111	482554	20	3
+Perumahan Kastam Taman Simpang	Lorong Merbau, Asam Kumbang	10070574	482522	32	5
+Taman Palong,Simpang,Taiping	Lorong 7, Jebong	10070557	482162	20	8
+Taman Palong,Simpang,Taiping	Lorong 7, Jebong	10070814	482065	20	8
+Taman Simpang Mutiara, Simpang, Taiping	no 1, jalan simpang aman 8, taman simpang mutiara, 34700 simpang, Pengkalan Aor	10070615	481394	32	8
+Taman Simpang,Taiping	Jebong	10070634	482443		3
+Taman Simpang	Simpang, Jebong	10070661	482520	20	8
+Homestay Taman Simpang	151, Lorong Merawan, Asam Kumbang	10070725	482378		5
+Taman Simpang Makmur, Simpang. Taiping.	Pengkalan Aor	10070941	482557	20	3
+Taman Simpang Baru	Pengkalan Aor	10071191	481998	20	3
+Taman Sungai Lidin	Jalan Sungai Lidin, Pengkalan Aor	10071604	481901	32	7
+Taman Trong Perdana	Taman Trong Bakti, Terung	10071548	470825	32	6
+Taman Trong Bakti	34, Taman Trong Bakti, Terung	10071535	470458		8
+Taman Desa Trong Utama	Terung	10071761	470374	20	3
+taman trong indah,taiping	Terung	10071918	471140	20	3
+Taman Changkat Impian	Changkat Jering	10072108	478924	32	3
+Taman Desa Changkat	Changkat Jering	10072269	478835		3
+Surau Taman Menteri	1467, Taman Menteri, Changkat Jering	10071977	479525	8	7
+Taman Menteri Changkat Jering	Taman Menteri, Changkat Jering	10072018	479521	4	6
+Family's Salon Taman Damai Taiping	139 jalan taman damai simpang perak, Pengkalan Aor	10071931	481218	33	6
+Taman Ria, Simpang, Taiping Perak	Taman Ria Simpang, Pengkalan Aor	10071826	481690	20	8
+Tabika Kemas Taman Damai	934, Lorong 39, Pengkalan Aor	10071912	481478	10	5
+Taman Pangkalan Cemerlang	9, Lorong Cemerlang 6, Pengkalan Aor	10072046	481999		8
+Taman pengkalan impian	No 87, PT11648, Lorong Pengkalan 1, Pengkalan Aor	10072257	481754	4	5
+Tbk Perpaduan Taman Indah Taiping	9 Jalan Indah 10, Pengkalan Aor	10072083	481087		6
+Taman Indah Pengkalan Aor, Taiping	Taman Indah Pengkalan Aor	10072278	481083	4	7
+Taman Kaya, Taiping Perak	Taman kaya, Pengkalan Aor	10072428	481042	4	9
+Surau Al-Ersyad,Taman Kaya	Pengkalan Aor	10072551	481348	8	3
+Taman Pengkalan Setia	Pengkalan Aor	10072646	482004		3
+Taski Abim Umar Al-Khattab Taman Kaya	755 Lorong 20, Pengkalan Aor	10072790	481251	10	6
+Taman Kaya 34000 Taiping Perak	Pengkalan Aor	10072723	481243	20	3
+Taman Desa Pengkalan	Pengkalan Aor	10072902	480855	20	3
+Taman Kaya basketball court	Lorong 3, Taman Kaya, 34000 Taiping, Perak, Malaysia, Pengkalan Aor	10073013	481334		5
+Taman Pengkalan Utama	10, Lrg Utama 11, Pengkalan Aor	10073297	481940	4	8
+Taman Aur damai	Tanan Aur Damai, Pengkalan Aor	10073692	480962	4	7
+Taman Aor Utama , Taiping	Taman Aor Utama, Tupai	10073701	481755	4	8
+Taman kuningsari,taiping	8 Jalan Taman Taiping, Asam Kumbang	10074404	480725	4	6
+Surau Taman Kuningsari	331, Jalan 21, Tupai	10074376	480732	8	7
+Taman Mas Kuning	165 Lorong 3, Asam Kumbang	10072580	487094		8
+Taman Mas Kuning	No 71,Lorong 3, Taiping	10074129	481989		7
+Taman Emas Kuning, Taiping Perak	Lorong 2, Tupai	10074138	481935	32	8
+Taman Simpang Permai	Taiping, Perak, Lorong Permai 1, Pengkalan Aor	10074174	481720	32	8
+Taman Kuning Sari, Taiping	Pengkalan Aor	10074335	480928	20	3
+Taman Kuning Sari	221 Jalan Taming Sari, Taiping	10074326	480852	4	7
+Surau Al-Muttaqin, Taman Puncak Bougainvillea	Taman Puncak Bougainvillea, Kampung Buaya	10089267	477976	9	7
+Taman Puncak Bougainvillea, Kuala Kangsar, Malaysia	33000 Kuala Kangsar, Perak, Kampung Buaya	10089376	477971	4	8
+Taman Puncak Bougainvillea, Kuala Kangsar, Malaysia	33000 Kuala Kangsar, Perak, Kampung Buaya	10089605	477217	4	7
+Taman Ixora Kuala Kangsar	Taman Ixora, Kuala Kangsar, Lubok Merbau	10089740	478689	20	6
+Taman seroja,kuala kangsar	63 Persiaran Seroja, Kampung Buaya	10089917	478367	20	9
+Pasar Minggu Kuala Kangsar @ Taman Bougainvillea	Jalan Puncak Bougainvillea, Kuala Kangsar	10089297	478146	33	7
+Surau Al-Husna Taman Impiana	Taman Impiana, Lubok Merbau	10089503	479525	8	8
+Taman Rengas Indah	Kampung Buaya	10086404	477417	20	3
+Taman Rengas Indah	Kampung Buaya	10086370	477303	20	3
+Taman Rengas Jaya Padang Rengas	Kampung Buaya	10085991	477613	4	3
+Taman Sri Permai Padang Rengas	Kampung Buaya	10085669	477497		3
+Taman Seri Utama	Jalan Utama 1, Kampung Buaya	10084461	477339		7
+Taman Permainan RPA Liman, Kati	RPA Liman, Kota Lama Kiri	10089966	485623	20	6
+Taman Hijrah, Batu Kurau, Perak	Batu Kurau	10080389	499820	20	3
+Taman Kurau Aman, Batu Kurau, Perak.	Batu Kurau	10079952	497539	20	3
+Taman Kurau Aman	Batu Kurau	10079957	497902	4	3
+Taman Rekreasi Batu Hampar	Sungai Air Puteh, Kamunting	10074799	489457		5
+Taman Kurau Permai	Kamunting	10074832	489378	20	3
+Lorong Utama 8 Taman Jana Utama	Kamunting	10074787	488979	20	3
+Taman Desa Murni	15 Lorong Desa Murni 1, Kamunting	10074713	489105	20	7
+Taman Desa Jana,Kamunting	517 Lorong 16, Kamunting	10074203	489272	20	7
+KRT Taman-Taman Desa Jaya	JALAN 10, TAMAN DESA JAYA 8, Kamunting	10074026	489169		5
+Masjid Jamek Al Istiqlal, Taman Mewah, Kamunting	Taman Mewah Fasa 3, Kamunting	10074065	489119	9	8
+Taman Desa Jaya 4, Kamunting, Perak.	Kamunting	10074170	489079	4	3
+Regat Desa Jaya, Taman Desa Jaya 4	Kamunting	10074186	489137	4	3
+Taman Jana Jaya	Taman Jana Jaya 3, Kamunting	10074289	489199	4	8
+SK Taman Jana, Kamunting	Kamunting	10074368	489473	10	3
+Taman Jana Utama	Kamunting	10074486	488921	20	3
+Taman Jana Utama	Kamunting	10073333	488333	20	3
+Taman Jana Jaya, Kamunting, Taiping	Kamunting	10074583	488444	4	3
+Taman Desa Jaya 2	Kamunting	10074281	488806	4	3
+Taman Desa Jaya	1233, Jalan Desa Jaya 1, Kamunting	10074110	488623	4	9
+Dewan Taman Bukit Mas	16, Lorong 5, Kamunting	10074178	487713		6
+TamanJanaJaya3	taman jana jaya 3 kamunting	10074712	488347		5
+Taman Bakti Kamunting	62 Lorong 5, Kamunting	10075616	486947	4	5
+Taman Suria Aman	46, Jalan SA1, Taman Suria Aman, Taiping	10075416	487261		7
+Taman Suria Damai,Taiping	Taiping	10075248	487103	4	3
+Taman Suria Permai, Taiping	taman suria permai Taiping, Tupai	10075710	486604		8
+Taman Botani Perak	Jambatan Jalan Ait Terjun, 2007, Jalan Kedamaian, Tupai	10075495	485773	20	9
+Taman Tasik Taiping	Taman Tasik, Taiping, Perak, Malaysia	10075013	484770	20	8
+Taman Tasik Taiping	Taman Tasik, Taiping, Perak, Malaysia	10074599	485066	20	8
+Taman Tasik Taiping	Jalan. Taman Tasik, Taiping	10075294	485242	20	7
+Taman Tasik Taiping	Taman Tasik Taiping	10074818	485746	20	6
+Sekolah Menengah Taman Tasek	Tupai	10075440	485126		3
+Sekolah Menengah Taman Tasek	Tupai	10075563	485131		3
+Taman Setia	Tupai	10075223	483511	4	3
+Taman Aun Say	Jalan Saw Ah Choy, Taiping	10075466	484442	1	7
+Taman Tasik Permai	Lorong Bulan, Taiping	10075655	484650		7
+Taman Tasik Taiping Homestay	7 Lorong Tasik Permai 5, Tupai	10075546	484671		7
+Taman Lembah Tupai	Jalan Lembah Tupai	10075388	484326	20	7
+Corner Y ( TAMAN TASIK TAIPING )	Taman tasik, taiping	10074824	484746	1	7
+Taman Eliathamby	Tupai	10074833	484661	4	3
+Taman Tupai Mas	Tmn. Tupai Mas	10074982	483651		9
+Dewan Taman Semarak	12 Jalan Semarak 1, Tupai	10075100	482369		7
+Taman Kemunting Jaya,taiping	Tupai	10074921	482562	20	3
+Taman Kemunting Jaya,taiping	Tupai	10072267	489512	20	3
+Taman Anjung Semarak,Taiping	32 Lorong Anjung 6, Tupai	10074860	482708	20	7
+Taman Asaam Maju	26, Lorong Maju 3, Tupai	10074726	482436	32	8
+Taman Assam Maju	3, Lorong Maju 1, Tupai	10074503	482455	4	8
+Taman Assam Maju	1, Lorong Maju 4, Tupai	10074670	482448	4	8
+Taman Semarak 2	Tupai	10074550	482228		3
+Taman Assamara	19 Lorong Semarak 2/3, Tupai	10074335	482433	4	8
+Pasar Malam Taman Raja Idris Pokok Asam	Taman Raja Idris, Tupai	10074261	483215	33	7
+Taman Raja Idris Pokok Assam, Taiping	Taman Raja Idris,Pokok Assam,Taiping.Perak, Tupai	10074287	483252	4	7
+Homestay IMAN Taman Kamunting Mutiara	1 Lorong Ihsan 1, Taiping	10074300	485090	4	5
+Taman Ngah Ibrahim	38 Jalan Kota, Taiping	10074300	485316		5
+Taman Simpang Mutiara Taiping Perak 太平珍珠阁	Jalan Taming Sari, Taiping	10074372	485584		5
+Taman Tasik Commercial Center	Jalan Taman Tasik, Taiping	10074570	485273		7
+Kedai Makan Taman Tasik	Lorong Taman Tasik, Taiping	10074475	485184	1	5
+Taman Kerohanian (Pondan)	Taman Eliathamby, Taiping	10074320	485349		7
+Pusat Makanan Taman Tasik 太湖美食中心	Jalan Maharajalela, Taiping	10074575	485089	34	7
+Taman Tasik Food Court Centre, Taiping	Lake Gardens Taiping	10074574	485084	1	8
+Restoran Taman Tasik Corner	Jalan Samanea Saman, Taiping	10074583	485077	1	7
+Dayung Jetty Taman Tasik Taiping	Taiping	10074660	485049		3
+Taiping Taman Tasik Snooker Cyber Cafe	70, jalan maharaja lela, 34000 taiping perak	10074605	485123	2	5
+Taman Tasik Playground	Jln Sultan Mansor, Taiping	10074689	485380	20	5
+Padang Merbok, Taman Tasik Taiping	Jalan Taman Tasik, Tupai	10075047	484849		7
+Taman Tasik Taiping N Air Kuning	Taiping	10075095	484852		3
+Taman Pengly	Taiping	10074678	487006	20	3
+Taman Dato Seri Razak	Kamunting	10074464	487409	20	3
+Taman Eliathamby Lake Garden Taiping	Taiping	10074371	487115		3
+Taman Lake View Taiping	21 Lorong 28, Kamunting	10074367	487037	4	8
+Taman Temenggong	Taiping	10074293	486287	4	3
+Madrasah Tahfiz Taman Lake View	Taiping	10074236	486924	9	3
+Qiss Homestay Taman Tasik Indah	45, Jalan 1, Kamunting	10074254	487226	4	7
+Dhuha Homestay Private Swimming Pool Taman Yayasan Kamunting Perak	17 Lorong 17, Kamunting	10073948	487519	4	5
+Taman Zenith	Taiping	10073003	486856	4	3
+Surau Al-Ghufran : SMK Taman Panglima	Assam Kumbang, Taiping	10073005	486102	9	5
+Masjid An Najihin Taman Paduka Setia Taiping Perak	Masjid An Najihin Taman Paduka Setia Kpg Boyan 34000 Taiping Perak	10073806	484883	8	8
+Surau Taman Bunga Raya	Jalan Bunga Raya, Kuala Kangsar	10091211	477870	8	7
+Taman Ria	44, Jalan Ria 2, Chegar Galah	10092709	493141	32	7
+Taman Sri Hijau	Tupai	10073736	483783		3
+Taman Sungai Mas	51 Jalan 8, Pengkalan Aor	10073257	482541	20	9
+Taman Sungai Mas	Taman Sungai Mas, Tupai	10073710	482465	4	7
+Dewan Taman Sri Kota	Tupai	10073296	483343	20	3
+Taman Madani Pokok Assam	Jalan Satu, Taiping	10073423	483012	20	7
+Taman Sg Mas, Taiping	Pengkalan Aor	10073357	482412	4	3
+Taman Pengkalan Sentosa	Pengkalan Aor	10072990	482286	4	3
+Masjid Al Falah@Taman Sri Kota	Taman Sri Kota, Taiping	10073133	483531	8	7
+Taman Sri Kota	Tupai	10073310	483568		3
+Taman Tasek Taiping	Taiping	10073228	484400	24	3
+Taman Marisa	Taiping	10072993	484628		3
+No 115 Taman long ja'afar fasa 3 taiping perak	fasa 3, 115, Lorong Aulong 3, Taiping	10072328	484707	32	8
+Taman Pengkalan Makmur	Pengkalan Aor	10072696	482336		3
+Taman Kaya, Taiping	Pengkalan Aor	10072401	482730	20	3
+Taman Aor Jaya	49 Lorong Jaya 2, Pengkalan Aor	10072172	482464	20	8
+Taman Long Jaafar, Kpg Boyan	Taiping	10071970	484707		3
+Homestay Din Taman Kaya Taiping	520 Lorong 14, Asam Kumbang	10071941	485577		5
+Taman Pertama, Taiping	Taman Pertama, Asam Kumbang	10072158	485191	20	7
+Taman Long Jaafar, Taiping	Taman Long Jaafar, Asam Kumbang	10072053	484868	4	8
+Taman Bunga Raya, Taiping Perak	Taiping	10072604	485803	20	3
+Taman Assam Kumbang Jaya	Taiping	10072394	486038	20	3
+Takoyaki Ball Taman Saujana Jaya	380, Jalan Saujana Jaya, Asam Kumbang	10072377	486674	1	5
+Gerai PakCik Zul, Jalan Taman Kaya	3 Jalan Taman Taiping, Asam Kumbang	10072755	486970	3	6
+Taman Taiping	Taiping	10072794	486948	20	3
+Taman Taiping Utara	14, 41, Jalan Taiping Utara, Asam Kumbang	10072742	487256		8
+SMK Taman Panglima	Jalan Taman Panglima, Asam Kumbang	10072052	487294	10	7
+Tabika Kemas Taman Saujana Jaya	Asam Kumbang	10072068	486316	10	3
+Tabika Kemas Taman Saujana Jaya	Asam Kumbang	10071958	486752	10	3
+Taman Saujana Jaya	448, Jalan Saujana, Asam Kumbang	10072134	486577		8
+Taman Panglima Jaya	Taman Panglima Jaya, Assam Kumbang, 34000 Taiping Perak, Asam Kumbang	10071957	486906	20	7
+Taman Kamunting Permai	32 Jalan Taman Kamunting Permai, Asam Kumbang	10072243	488063	20	7
+Taman Palma 1A	19, Lorong Pg/1, Asam Kumbang	10071850	488508	4	8
+Taman Pinang Seberang Kamunting	Asam Kumbang	10071832	488315	4	3
+Taman Mewah	Taman Mewah, Kamunting	10071751	488590		7
+Taman Mewah Kmtg	Asam Kumbang	10071722	488650	4	3
+Taman Mewah Fasa 3	Lorong Mewah 33, Asam Kumbang	10071822	488641	20	7
+Fasa 1 Taman Mewah Kemunting Taiping	Asam Kumbang	10071769	488853	4	3
+Taman Kamunting jaya	Asam Kumbang	10072242	489660	10	3
+Taman Kamunting Bestari	Asam Kumbang	10072164	489446		3
+Taman bistari,kamunting	TAMAN BESTARI 1, KAMUNTING PERAK, Asam Kumbang	10072166	489489	20	7
+Taman Kamunting setia	10, Lorong Setia 7, Asam Kumbang	10072317	490148	32	7
+Taman Kamunting Perdana Fasa 2	Kamunting	10073320	493055	20	3
+Taman Kamunting Perdana Fasa 2	Kamunting	10072928	488091	20	3
+Taman Azizul Rahman	Kamunting	10073115	488455	20	3
+Taman Saujana	6, Lorong Saujana 2, Kamunting	10073182	487684	4	6
+Taman Puncak Taiping	Taman Puncak Taiping	10073480	487549		7
+Taman Jana Mulia Homestay	45 Jalan Jana Mulia 2, Kamunting	10073920	488648	4	7
+Taman Jana Setia	AK Homestay, 33 Jalan Jana Mulia 3, Kamunting	10073921	488689	4	8
+Taman Kamunting Timur	Jalan Kamunting Lama	10073572	488870		8
+Taman Jana Indah	Jalan Bukit Jana Indah 1, Kamunting	10073531	489481	20	8
+Taman Jana Permai	Kamunting	10073682	489192	20	3
+Sekolah Kebangsaan Taman Jana	Jalan Jana Mulia 5, Kamunting	10073846	489020	10	7
+Taman Impian 1 Petronas Kamunting	Kamunting	10072991	489128	4	3
+Petron Taman Impian	Lot 2474, Jalan Stesen, Kamunting	10072926	489150	14	9
+Taman Kamunting Indah	Asam Kumbang	10073030	490262		3
+Taman Kamunting Perdana	3 Jalan Sepat, Kamunting	10072869	492819		8
+taman kamunting perdana fasa2	9 lorong kamunting perdana, 29, taman kamunting perdana	10072926	492902	32	8
+Surau Nurul Khairiah Taman Lela1	Kamunting	10072529	492777	8	3
+Pasar Malam Taman Lela	Kamunting	10072319	492695	20	3
+Taman Changkat Larah Maju	Kamunting	10072740	491284	20	3
+Taman Juta	Sebelah Kilang Sawit, Asam Kumbang	10072069	492445	4	6
+Taman Indah Selatan Taiping	Asam Kumbang	10072209	492292	20	3
+Taman Indah Utara	Asam Kumbang	10072182	492488	20	3
+Taman Lela Fasa 2B	Kamunting	10072065	493076	20	3
+Taman Kamunting Mutiara, Kamunting, Perak	Changkat Larah, Kamunting	10072331	492978	20	9
+Taman Larah Ria	Kamunting	10072628	494988		3
+Surau Al-Yusof, Taman Kota Wira, Perak	Kamunting	10072939	495474	20	3
+Taman Kota Wira, Ulu Sepetang	Jalan Batu Kurau-Taiping	10072906	495411		7
+Taman Sri Aman,Salak (U) Perak	Persiaran Aman, Kota Lama Kanan	10099505	483985	20	7
+Taman Delima, Salak Baru	Persiaran Delima 1, Kampung Tersusun Salak Stesen	10099765	483974	20	7
+Taman Seri Pagi, Liman Kati	Taman Seri Pagi, Kota Lama Kiri	10090455	485553	20	6
+Taman Seri Halban	22, Persiaran Seri Halban 2, Taman, Persiaran Seri Halban, Kota Lama Kiri	10095317	483269	4	6
+Taman lerista	Kuala Kangsar	10095258	476274	4	3
+Taman Raja Perempuan, Bukit Chandan	Bukit Chandan, Kuala Kangsar	10095123	476319	20	8
+Taman Raja Perempuan, Bukit Chandan	Bukit Chandan, Kuala Kangsar	10094443	476278	20	7
+Taman Seri Chandan	Taman Seri Chandan, Kuala Kangsar	10094946	476595		8
+Taman Kelisa	Sayong	10095429	477007		3
+Taman Rekreasi JPS	Kuala Kangsar	10094543	478159	24	3
+Taman Rekreasi Kuala Kangsar	Kuala Kangsar	10094426	477145	20	3
+Taman Kanak-Kanak Kuala Kangsar	Kuala Kangsar	10094367	477169	20	3
+Taman rekriasi kanak2,kuala kangsar perak	Kuala Kangsar	10094378	477172	4	3
+Taman Jerlun Jaya	Taman Jerlun Jaya, Kuala Kangsar	10092009	474417	20	7
+Taman Jerlun Jaya	Taman Jerlun Jaya, Kuala Kangsar	10094317	477393	20	7
+Taman Emas Jaya	JALAN SULTAN ISKANDAR SHAH, Kuala Kangsar	10093871	476889	4	6
+Taman Teratai Kuala Kangsar Perak	Taman Teratai, Kuala Kangsar	10093703	476699	4	9
+Taman Suria,Kuala Kangsar	Kuala Kangsar	10093050	477173	4	3
+No. 30,Taman Sheikh Tahir	No.30, Taman Sheikh Tahir, Kuala Kangsar	10092903	477649	4	7
+Taman Sheikh Tahir, Kuala Kangsar	taman sheikh tahir 33000,kuala kangsar	10092912	477625	20	7
+TY Pasaraya Kuala Kangsar • Taman Suria	No 8, Persiaran Medan Suria, Kuala Kangsar	10092857	477218	17	6
+Masjid Taman Kuala Kangsar	Taman, Kuala Kangsar	10092731	478907	8	8
+Srar An-Najah Taman Kuala Kangsar	Srar An najah taman kuala kangsar	10092759	478846	10	5
+Taman Kuala Kangsar	Kuala Kangsar	10092864	478865	4	3
+Taman Bunga Raya Indah, Kuala Kangsar, Perak	CL Zai & daus musa, 117, Jalan Bunga Raya Indah 6, Kuala Kangsar	10090662	477864		6
+Taman Setia, Talang, Kuala Kangsar.	Kuala Kangsar	10091227	477453	4	3
+Taman Levender	Taman Levender, Kuala Kangsar	10091459	477370	1	5
+Taman Alamanda - Sierra Kuala Kangsar	Persiaran Alamanda 2, Kuala Kangsar	10092215	478431		7
+Track TAMIYA, Taman Bunga Raya, Kuala Kangsar.	Jalan Taiping, Kuala Kangsar	10091919	477240	33	5
+Surau Al-Aman, Taman Jasa	Kuala Kangsar	10092368	476319		3
+38 taman sri pelangi kuala kangsar	34, Persiaran Pelangi 1, Kuala Kangsar	10092305	474614		8
+Taman jerlun fasa 2	2, Persiaran Jerlun 11, Kuala Kangsar	10091396	473772	32	6
+Taman Sri Emas.Kuala Kangsar	Seri Emas 邮政Perak, Kuala Kangsar, taman sri emasJalan1	10092384	474553	4	8
+Taman Seri Emas Jaya II	Taman Seri Emas Jaya, Kuala Kangsar	10092535	474078	20	8
+Taman kenas	D3, Kuala Kangsar	10092661	475873		3
+Petronas Taman Kenas	Taman Kenas, Kuala Kangsar	10092656	475995	14	7
+Taman Maju Kuala Kangsar	35 Persiaran Maju 2, Kuala Kangsar	10092494	476157		6
+Taman Jasa,kuala Kangsar	Kuala Kangsar	10092444	476276	4	3
+Taman Seri Merchu	Kuala Kangsar	10092770	475842	4	3
+Taman Harmoni Playground	Persiaran Harmoni, Kuala Kangsar	10093036	475845	20	7
+Taman Kenari, Kuala Kangsar, Perak	Kuala Kangsar	10093009	475973	4	3
+Taman Chandan Putri,Kuala Kangsar	Kuala Kangsar	10094051	474434	20	3
+Taman Chandan Putri,Kuala Kangsar	Kuala Kangsar	10093930	475935	20	3
+Homestay Taman Chandan Putri	1907 Persiaran Puteri 3/31, Kuala Kangsar	10094092	474513	4	6
+Persiaran Mercu Indah 2, Taman Mercu Indah	Kuala Kangsar	10093549	476224		3
+Taman Kenanga Kuala Kangsar Perak	Kuala Kangsar	10093601	476443	20	3
+Taman Uda Sofiah	Kuala Kangsar	10094094	476424		3
+Bazar Ramadhan Taman Chandan Putri	Kuala Kangsar	10093934	476004	1	3
+Dewan Serbaguna Taman Chandan Puteri	Kuala Kangsar	10093871	475878	20	3
+Taman Jati Fasa 2	Kuala Kangsar	10094187	476053		3
+Taman Sultan Yussuf Izzuddin Shah, Bukit Kerajaan, Kuala Kangsar	Kuala Kangsar	10094329	476429		3
+Taman Raja Bendahara	Lorong Belakang 1, Taman Raja Bendahara, Kuala Kangsar	10094520	476296		8
+Taman Bukit Kerajaan	1 Persiaran Chandan Putri, Kuala Kangsar	10094395	475761		7
+Taman Chandan Putri 3	Kuala Kangsar	10094447	475139		3

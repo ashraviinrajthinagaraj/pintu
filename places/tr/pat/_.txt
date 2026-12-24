@@ -1,0 +1,401 @@
+#3_52_76 3_54_76 3_53_77 3_53_76 3_53_79 3_52_80 3_51_80 3_53_78 3_52_79 3_52_81 3_53_81 3_53_83 3_56_73 3_64_83 3_55_73 3_54_75 3_68_76 3_69_73 3_70_74 3_74_74 3_57_73 3_59_72 3_61_73 3_58_73 3_65_79 3_59_73 3_58_72 3_60_72 3_62_73 3_58_81 3_61_75 3_79_81 3_58_82 3_57_82 3_71_77 3_63_73 3_64_73 3_65_72 3_67_72 3_66_72 3_66_73 3_68_72 3_68_73 3_61_79 3_64_72 3_69_77 3_55_81 3_67_83 3_76_81 3_54_74 3_54_77 3_56_82 3_69_79 3_86_79 3_82_75 3_72_72 3_81_82 3_54_81 3_55_80 3_54_78 3_74_79 3_55_74 3_55_75 3_55_77 3_56_75 3_56_74 3_55_76 3_57_76 3_60_81 3_56_76 3_57_78 3_55_79 3_57_80 3_57_81 3_58_75 3_84_77 3_56_80 3_58_80 3_73_81 3_78_77 3_64_75 3_58_77 3_75_81 3_54_82 3_55_82 3_54_83 3_82_81 3_77_74 3_83_82 3_61_74 3_60_75 3_60_74 3_72_73 3_59_81 3_63_75 3_78_79 3_65_75 3_73_75 3_60_76 3_61_77 3_60_79 3_61_78 3_62_78 3_59_78 3_62_76 3_60_78 3_68_75 3_68_74 3_69_76 3_69_75 3_70_73 3_70_77 3_70_76 3_78_76 3_71_74 3_67_77 3_67_79 3_66_79 3_59_80 3_71_83 3_60_80 3_65_80 3_61_81 3_63_80 3_63_81 3_66_80 3_69_81 3_60_82 3_61_82 3_62_82 3_65_82 3_62_81 3_68_82 3_71_81 3_63_82 3_67_82 3_73_72 3_72_80 3_72_76 3_72_74 3_73_80 3_73_76 3_72_82 3_86_76 3_74_82 3_64_82 3_75_73 3_76_73 3_75_75 3_74_78 3_76_76 3_77_75 3_78_75 3_81_74 3_79_78 3_79_79 3_81_75 3_80_75 3_70_83 3_80_77 3_77_81 3_79_82 3_78_82 3_75_82 3_80_81 3_82_82 3_82_77 3_83_77 3_84_76 3_82_79 3_84_75 3_84_74 3_83_79 3_85_78 3_86_78 3_88_79 3_86_77 3_86_81 3_88_75
+Patrick	Barınaklar Bulvarı 48A, Muratpaşa	3076772	3685142	2	9
+Patilas	Heykel Başak Cad. No. 11, Osmangazi	2906553	4018248	3	9
+Patile	Dora Park Villaları, Çankaya, 2852. Sk. No:2	3268732	3987053	1	9
+PatiGross	Gelincik 1. Sk NO29/B, Tokat	3655143	4032932	33	9
+Salman patisserie	Haşimişcan Mah. Fevzi Çakmak Cd. Uluç Apt. No: 7/1-A, Muratpaşa	3070834	3688103	33	9
+Vakko Patisserie	Çeçen Sokağı, Akasya Avm No:25, Üsküdar	2905477	4100195	33	9
+Patati Kumpir	Eğriköprü Cd. No:96, Alanya	3202792	3654528	2	9
+Çınar Patiseri	Zeytinlibahçe Cd. No:95, Akdeniz	3462294	3680269	33	9
+Topraktan patisserie	159. Sk. 9 A, Bornova	2721493	3846116	33	4
+Mervegül Patisserie	Sıtkı Yırcalı Cd. No:48, Karesi	2790023	3966016	33	9
+Pelit Patisserie	Küçükyalı Cd, Sahilyolu Cd. No:229, Maltepe	2912614	4092350	33	9
+Clementine Pattiserie	İstiklal Cd. NO:184, Beyoğlu	2897459	4102874	33	9
+Cigdem Patisserie	Divanyolu Cd. No:62, Fatih	2897446	4100822	33	9
+Patso Burger	Cumhuriyet Caddesi 113A, Üsküdar	2903387	4102666	3	9
+Patika Kitabevi	Adliye Sk. No:7, Artvin	4181683	4117992	2	9
+La Pierre Patisserie	Bebek Arnavutköy Cd No:43/A, Beşiktaş	2904185	4106677	33	9
+Lenore Patisserie	Ulugün Sokak 4, Tepebaşı	3051260	3978156	33	9
+Oskar Patisserie	Bağlıca Blv. No:60/A, Etimesgut	3264413	3989804	33	9
+Kent Paten	631. Sk. No: 5 D:1, Çankaya	3283827	3985144		4
+Patile Birlik	435. Cd. No:61, Çankaya	3287517	3987561	1	4
+Patrol Ambalaj	Şeyma Sokak 10, Pendik	2929473	4089976		9
+Aspava Patisserie	Sinan Ercan Cd. No:27/B, Kadıköy	2909010	4097315	33	9
+Asia Patisserie	şerifali, Elalmış Cd. 39/A, Ümraniye	2913242	4100535	2	9
+Patlıcan Polonezköy	Bozhane Caddesi 17, Beykoz	2925616	4112590	1	9
+Gazi Patisserie	Özalp Cd. No:8/B, Mamak	3294909	3996545	33	9
+Nefa Patisserie	Cemalettin Dere Caddesi 50A, Karasu	3069018	4109724	2	9
+Sade Patisserie Yesilbahce	Çınarlı Cd. 47/A, Muratpaşa	3073322	3686953	33	9
+Harmoni Fırın & Patisserie	Hastane Cd. No: 6, Manavgat	3144145	3678783	33	9
+Emona Cafe & Patisserie	220. Sk. No.254/A, Buca	2716709	3836934	2	4
+Çilek Patisserie Ulukent	7216. Sk. No:1/B, Menemen	2704805	3854810	33	4
+Marilen Atelier Pâtisserie	1387 Ümran Baradan Sokak No: 1 / E, Konak	2713958	3843238	33	9
+Patikent Veteriner Kliniği	İstanbul Cd. No:175/B, Lüleburgaz	2737193	4140092	33	9
+Konak Lounge Patisserie	Muhittin Şinasi Kurşun Cd, Bağiçi Sk. No:1, 59850, Çorlu	2780523	4115450	33	9
+Patika Seramik Atölye	Zühtüpaşa mah. Bağdat Cad, Rüştiye Sk. No:32/A, Kadıköy	2903893	4098208	10	9
+Hakan Cafe and Patisserie	Barbaros Blv. No:1, Beşiktaş	2900661	4104258	2	9
+Onx Cafe Patisserie	Erol Kaya Cd No:134-2, Pendik	2923598	4087704	2	9
+Figen Cafe ve Patisserie	Cemal Gürsel Cad. 62-A, Çankaya	3287383	3992995	33	9
+patisev Veterinary Clinic	Vatan Cd. No:2, Ataşehir	2913057	4098724	33	9
+Zeynepp Cafe & Patisserie	Polonezköy Mahallesi, Beykoz	2921144	4111304	2	9
+Patika and Bistro Cafe	İkinci Meşrutiyet Cd. No:11/1, Etimesgut	3262651	3997729	2	9
+Patista Fast Food	Kutucular Sk. No:4 D:1-2, Bolu	3160276	4072915	3	9
+Berrak Fırın Patisserie	Fevzi Paşa Sk. NO:23A, Zonguldak	3178955	4145226	33	9
+Altın Ekmek Patısserıe	Karadeniz Cd. No:4, Canik	3634425	4127367	33	9
+Culina Cafe and Patisserie	Alpaslan Cd. No:13, Giresun	3838367	4091699	1	9
+Patara Prince Hotel and Resort	Zeytinlik Cd. No: 26, Kaş	2941730	3625471	4	9
+Xanthos Boutique Hotel Patara	Gedik Mevkii No:5, Kaş	2932177	3627722	4	9
+Uzman Pati Veteriner Kliniği	56. Sk. No: 90, Konak	2708671	3839381	33	4
+Pati Pet Veteriner Kliniği	Atatürk Mh. Turgut Reis Cd. Ada Apt. No:48/A Karesi	2789407	3965351	33	9
+Beyaz Pati Veteriner Kliniği	Koşuyolu Cd. No:35, Bakırköy	2888100	4098668	33	9
+Patalya Lakeside Resort Hotel	Patalya Yolu, Gölbaşı	3278131	3977884	4	9
+Pati Club Veteriner Klinigi	Nenehatun Cd No:42 D:B, Çankaya	3286742	3990144	33	9
+Patalya Thermal Resort Hotel	Soğuksu Milli Parkı İçi, Kızılcahamam	3262289	4045393	4	9
+Mustafa Patar Tel Kadayıf	Fatih Cd. No:21/B, Giresun	3838385	4091664	33	9
+Grand Suphan Otel Patnos	PATNOS, Atatürk Blv	4286062	3923506	4	9
+Patara Green Park Restaurant & Camping	Plajı Seydikemer/	2922716	3632894		9
+Pepino Coffee Patisserie Fruit Cocktail	Oba Mh. Hayri Doğan Cd. No:5BB, Alanya	3204061	3654196	2	9
+Öz Adana Patlıcan Kebap Salonu	2351. Sk No:15, Yüreğir	3536274	3698762	1	4
+Patatos	İstiklal Cd. no: 185/A, Beyoğlu	2897620	4103175	3	9
+Patsosis	İstiklal Cd. No:94, Beyoğlu	2897713	4103362	3	9
+Patavat	Selanik Cd No:35 D:B, Çankaya	3285718	3991889	33	9
+Paticafe	Galeria, Kahramanmaraş Cd. İş Merkezi No:8, Ortahisar	3972899	4100568	2	9
+Patisserie Angelina	Dr. Mustafa Enver Bey Cd. No: 19, Konak	2714179	3843234	2	9
+Arpège Patisserie	1388. Sk. No:5, Konak	2714159	3843279	33	4
+Club Patara	Zeytinlik Caddesi 26, Kaş	2941842	3625390	4	9
+Inci Patisserie	Gen. Asım Gündüz Caddesi 45/A, Kadıköy	2902807	4098606	33	9
+Vakko Patisserie	6522. Sk. No:3, Karşıyaka	2707531	3847806	33	4
+Vakko Patisserie	Z-001, Cendere Cad. No:109/C Z-002, Sarıyer	2898589	4110472	2	9
+La Petite Patisserie	Türker Sk. No:4, Alanya	3198829	3654862	33	9
+Kuğu Patiseri	Sabahattin Çakmakoğlu Cd. No:26, Erdemli	3431171	3660422	33	9
+Damla Patisserie	2001. Sk. Gülşah Apt no:67/A, Yenişehir	3457912	3677894	33	9
+Damla Patisserie	Saatçi Hoca Cd. no:47, Nevşehir	3471920	3862904	33	9
+Duru Patisserie	Viranşehir Mahallesi Cengiz Topel Caddesi Atay Sitesi A Blok altı, Mezitli	3454219	3675080	33	9
+Versay Patisserie	Prof. Dr. Türkan Saylan Cd. 32 B, Gaziemir	2713128	3832156	33	9
+Versay Patisserie	Mithatpaşa Cd. No: 787/A, Karabağlar	2709287	3840055	33	9
+Patron Motor	1675. Sokak 139, Karşıyaka	2712717	3846199	33	9
+Rain Patisserie	1378 1378. Sokak No:16/C, Konak	2713775	3842970	33	9
+Cadde Patisserie	Şht. Sami Akbulut Cd. No:36, Dikili	2688859	3907205	33	9
+Topraktan Patisserie	Hasan Ali Yücel Cd. No: 10B, Bornova	2723152	3846808	33	9
+Yiğit Patisserie	Cumhuriyet Mah. Ulucak İzmir cad, 83. Sk. 28/A no 1, Kemalpaşa	2735506	3847370	33	9
+Divan Patisserie	Fener Kalamış Cd. No:38, Kadıköy	2904157	4097759	33	9
+HOST Patisserie	Murat Hüdavendigar Cd. No:96 D:2b, Lüleburgaz	2735809	4140189	33	9
+Pelit Patisserie	İkitelli Org. San. Bölgesi, Atatürk Blv. No:58 D:12, Başakşehir	2881110	4107272	33	9
+Pelit Patisserie	Site Yolu Cd No:2 D:C, Ümraniye	2911557	4102288	33	9
+Bitez Patisserie	Dr. Fahri Atabey Cd. No:31, Üsküdar	2901905	4101950	33	9
+Bera Patisserie	Harem Sahil Yolu Caddesi 69, Üsküdar	2900724	4102163	2	9
+Savoy Patisserie	Sıraselviler Cd. 91/A, Beyoğlu	2898318	4103202	33	9
+La Pâtisserie Lune	yeniköy, Sarıyer	2899368	4105096	33	9
+La Vita Patisserie	Fulya Mahallesi Hakkı Yeten Caddesi Vital Fulya Plaza No:23 giriş, Şişli	2899726	4105622	33	9
+Pita Patissierre	Huzur Sk. 1A, Şişli	2900329	4105914	33	9
+Hale Patisserie	Antalya Cd, Korkuteli	3020086	3706483	2	9
+Hale Patisserie	Cumhuriyet Cd, Bucak	3059414	3745665	33	9
+Patio Bebek	Cevdetpaşa Caddesi 15, Beşiktaş	2904384	4107438	1	9
+Nepenthe Patisserie	Kilyos Cd. No: 156/c, Sarıyer	2904927	4117828	33	9
+Çıtır patisserie	Alavardi mah Fatih Cad. No:122f, Meram	3245034	3787681	33	9
+Şımarık Patiler	Telgrafçı Hamdi Bey Cd. Oto Han D:3/e, Selçuklu	3249709	3788676	33	9
+Zurich Patisserie	154/A, 2432. Cd, Çankaya	3269561	3988638	33	4
+Farina Patisserie	64009. Sk. No:10/a, Seyhan	3531925	3699866	2	4
+Viento Patisserie	Adnan Kahveci Blv. No:46, Çukurova	3531974	3703403	2	9
+Patlıcan Pide	61. Cadde No:36, Çankaya	3282412	3992336	3	9
+Patya Bungalov	2925 Sokak No 6/1, Karamürsel	2957315	4066803	4	9
+Levon Patisserie	Karaman Çiftliği Yolu Cd. No:29, Ataşehir	2910816	4097495	33	9
+Kiri Patisserie	Prof. Dr. Necmettin Erbakan Caddesi 65, Ataşehir	2912164	4097521	2	9
+Patisserie Idylle	Işıklar Cd. 30 A, Ataşehir	2910893	4098520	33	9
+Laube Patisserie	Zübeyde Hanım Cd. No:30, Üsküdar	2907610	4105344	33	9
+Pileki Patisserie	Selimiye Caddesi 2, Çekmeköy	2915712	4103659	33	9
+Souffle Patisserie	Estergon Caddesi 17, Ümraniye	2909000	4102890	2	9
+Patuli Şarküteri	Gülhane Caddesi 36B, Sancaktepe	2923395	4096320		9
+Meshk Patisserie	Adnan Menderes Blv. No:319-A, Atakum	3626519	4134036	2	9
+Patron cafe	D300, Edremit	4326782	3842481	2	4
+Milano Patisserie	İstasyon mah. No:7 İlkadım Samsun Shell Karşısı, Lise Cd	3634096	4128471	33	9
+Patron Kahvesi	Üniversite Cd, Onikişubat	3683723	3759161	2	9
+Rova Patisserie	Stadyum Sk. No:8, Rize	4053220	4102264	33	9
+Arpege Pastanesİ/PatİSserİE	5074. Sk. 19-20, Çeşme	2635423	3831102	33	4
+Karamel Cafe&Patisserie	Yeni Otopark Sk. No:12/A, Urla	2676748	3832460	33	9
+Yuvam Cafe - Patisserie	Hastane Caddesi 6, Keşan	2663341	4085090	33	9
+Pati Veteriner Klinigi	Aydın Cd. 111A, Söke	2741274	3776091	33	9
+Pati Veteriner Kliniği	Küçük Kergi Cd. 11E, Aksaray	3402766	3836633	33	9
+La Farine Hotel & Patisserie	45. Sokak 2, Fethiye	2910890	3662093	4	9
+Patipark Veteriner Kliniği	Emek Mh. Veli Necdet Arığ Cad. 6/a Pk:06500, Çankaya	3282122	3992260	33	9
+Patara Hotel Pataros	Gelemis Koyu / Patara, Kaş	2931652	3627574	4	9
+Patara gözleme evi	Merkez sokak No 26, Kaş	2931933	3627525	1	9
+Patara Akay Hotel	Patara ,Gelemiş mah. Cumhuriyet cad, Kaş	2932049	3627720	4	9
+Patron Hotel Antalya	Uzun Çarşı Sokak 9, Muratpaşa	3070517	3688503	4	9
+Anamur Çıtır Patiseri	Anamur	3283434	3607801	2	4
+Hanci Bistro & Patisserie	No:, Menderes Blv. No:8, Alanya	3209688	3648868	2	9
+Hancı Patisserie & Bistro	Barbaros Cad Mahmutlar, Alanya	3211540	3647137	33	9
+Patuli Veteriner Kliniği	İzmir Cad, Seferihisar	2683398	3819635	33	9
+Pativet Veteriner Kliniği	A, Hoşgörü Sk No:4, Kadıköy	2907509	4098079	33	9
+Balsa Patissrie & Cafe	Adatepe Mah, Buca	2718408	3838435	2	9
+Şahinler Simit Patisserie	Sadık İleri Blv. No:22, Torbalı	2735688	3815987	1	9
+Neuf Patisserie & Boulangerie	1820/1. Sk. No:7, Karşıyaka	2709869	3845995	33	4
+İpek Cafe & Patisserie	901. Sokak 35, Konak	2713195	3842239	2	9
+Leone Patisserie and Boulangerie	Vasıf Çınar Blv 29/A, Konak	2714122	3843010	33	9
+Grissini Cafe Patisserie	Mustafa Kemal Cd. No:37/B, Bornova	2721447	3846413	33	9
+PatiLife Veteriner Kliniği	Lefkoşe Bulvarı 28A, Efeler	2782555	3785218	33	9
+Çörrek Cafe and Patisserie	Atatürk Blv. 72/A, Efeler	2783316	3784594	33	9
+Lotus Cafe and Patisserie	Şht. Teğmen Şakir Cezayir Cd. No:59/1, Germencik	2759591	3786809	33	9
+Atamer Coffee&Patisserie	Ödemiş	2798141	3823438	33	4
+Naturel PatİSserİE Cafe	iç kapı, Cumhuriyet Mah. Menderes cad. Huzur A-10 Blok no:55, Kızıl, Salihli	2815056	3848187	33	9
+Hanzade Patisserie ve Cafe	100. Yıl Teknik Lisesi Cd. No:120, Altıeylül	2789892	3962830	2	9
+Abiş Cafe Patisserie	Gelibolu Cd, Nilüfer	2884827	4022179	33	9
+Özel Patika Anaokulu	230. Sk. No:28, Nilüfer	2892582	4022607	10	4
+Pati Veteriner Muayenehanesi	Gaziosmanpaşa Mah. M.Akif Ersoy Cad. No:34, Niksar	3695076	4058819	33	9
+Patiayak Veteriner Klinigi	Zafer mah. 185. Sok no 4 GO eE blok esenyurt/istanbul Babacan premium	2868076	4100794	33	9
+Pati Pet Market	Çamlı Cd. 7/A, Büyükçekmece	2843197	4104663	33	9
+Paticana Veteriner Kliniği	Yenibosna Merkez Mahallesi Değirmenbahçe Caddesi İstwest Sitesi, D:17, Bahçelievler	2881638	4101043	33	9
+Divan Patisserie Elmadağ	Asker Ocağı Cd. No:1, Şişli	2898695	4104108	33	9
+Patiayak Veteriner Muayenehanesi	Bendoğan Sk. 1/A, Selçuklu	3247884	3787724	33	9
+Patroon Cafe & Lounge	Çavuş Çeşme Sk. No29, Uşak	2940491	3867686	2	9
+Funda Cafe and Patisserie	Park İçi Yolu, Çankaya	3264568	3985583	2	9
+Caniko's Cafe Patisserie	3381 no:36 CD, Çankaya	3267675	3986002	2	4
+Funda Cafe & Patisserie	Uğur Mumcu Cad, Kuleli Sokağı No: 91/A, Çankaya	3287173	3989168	33	9
+Divan Patisserie and Cafe	Söğütözü Cd. No:2 C Blok/10, Çankaya	3280463	3991230	33	9
+Kezzban Cafe&Patisserie	Yukarı Bahçelievler Mahallesi Kazakistan Caddesi No:161 D:A, Çankaya	3282473	3991798	2	9
+Patipetadana Pet Pansiyon	Adana	3548620	3701326	4	4
+Patim Veteriner Kliniği	Sıtmayanı Caddesi 65B, Bartın	3233596	4162467	33	9
+No.1550 Coffee & Patisserie	1617. Sk, Melikgazi	3552054	3872150	2	4
+Patika Veteriner Kliniği	Konrad Adenauer Cd. 51/A, Çankaya	3285823	3986375	33	9
+Çıtır Patso Burger	Gaziosmanpaşa Cd. No:8 D:a, Yalova	2928585	4065514	3	9
+Ganaj Cake&Patisserie	Kumsal Sokak 75, Gemlik	2915508	4042652	33	9
+Figen Cafe&Patisserie	Tıp Fakültesi Caddesi 69F, Mamak	3288644	3993061	33	9
+Pembegul Patisserie Cafe	Prof. Dr. Necmettin Erbakan Cd No:23 D:B, Ataşehir	2911801	4097191	33	9
+Pataş Unlu Mamulleri	32, Doğanevler Cd, Ümraniye	2913771	4101387	33	9
+PatiŞah Veteriner Kliniği	Tavukçuyolu Cd 133b, Ümraniye	2913575	4101292	33	9
+PastaBiz cafe & patisserie	Medeni Kanun Caddesi 5, Etimesgut	3260329	3997800	2	9
+Patiworld Hayvan Hastanesi	Yenibatı Mah. Palandöken Cad, Batıkent Yolu No: 82, Yenimahalle	3269077	3997394	33	9
+Patimo Veteriner Kliniği	Billur Sk. 10/A, Sincan	3257742	3996535	33	9
+Lemiss Pâtisserie&Cafe	Namık Kemal Caddesi 70/a, İskenderun	3616681	3658795	33	9
+Kahverengi Cafe Patisserie	Osman Gedik Cd. No:28, Bulancak	3823534	4093805	2	9
+Nom Patisserie And More	Atatürk Bl. No:344/A, Atakum	3626564	4133945	2	9
+Gonca Cafe&Patisserie	Gebi Caddesi 301, İlkadım	3631225	4126775	2	9
+PATI Veterinary Clinic	377. Sk. no:1/A, Atakum	3629498	4132367	33	4
+Pastella Patisserie Cafe	13 Mart Mah.Vali ozan Caddesi No:58 aksa iş merkezi altı, Artuklu	4072337	3732274	33	9
+Lolee Restaurant Patisserie	1. Cadde No:260, Artuklu	4073647	3731360	1	9
+Corylus Cafe & Patisserie	Çıtlakkale MAH. No:129 A-C (Carrefour KARŞISI, İnönü Cd. No:129/J, Giresun	3837109	4090821	2	9
+Misscolin cafe & patisserie	Vali Recep Yazıcıoğlu Caddesi 30/1, Yomra	3983636	4096445	2	9
+Pralin Cafe&Patisserie	Şht. Binbaşı Ömer Aktuğ Cd, Çamlıhemşin	4110103	4095258	33	9
+Polen Cafe & Patisserie	Alpaslan Cd. No:17, Giresun	3838347	4091670	2	9
+Halkbank Patnos Şubesi	Menderes Blv. No: 59A, Patnos	4286034	3923483	12	9
+Kahve Diyarı ve Patnos	108. Sk. No:13, Patnos	4286080	3923374	2	4
+Patnos Devlet Hastanesi	Adilcevaz yolu üzeri 5.km, Patnos	4301045	3907969	6	9
+Tuana Cafe&Patisserie	Cengiz Topel Caddesi Hükümet Konağı Karşıs, Yüksekova	4428146	3757211	33	9
+Pativer Cesme Veteriner Klinigi	2122. Sk. 77b, Çeşme	2630888	3831720	33	4
+Libum Foca Cafe and Patisserie	212. Sk. No:12, Foça	2675563	3866919	2	4
+Yeşil Pati Veteriner Kliniği	Abdi İpekçi Cd no:48A, Edirne	2658852	4167561	33	9
+Cafe Inn Bar Patara	Gelemiş Mah, Kaş	2931878	3627512	2	9
+Zirve Patisserie Cafe Bistro	Рядом с этим местом:, Karakoyunlular Cd. No:10, Serik	3105918	3686084	33	9
+Elit Chef's Patisserie & Lounge	Elit Chef's Cafe, Çarşamba Caddesi 15A, Alanya	3204653	3655091	33	9
+Has Develiler Cafe & Patisserie	33166. Sk 37-39, Mezitli	3453679	3676173	33	4
+Vakko Patisserie Petit Four	Barış Manço Caddesi 2, Çankaya	3277840	3991044	33	9
+Salihli Pati Veteriner Kliniği	613. Sk. 34/B, Salihli	2814041	3848859	33	4
+Pati Pet Veteriner Kliniği	Nar Sk. No:3, Merkezefendi	2905254	3776527	33	9
+Pati Home Veteriner Kliniği	Bahriye Üçok Blv. 29/A, Çorlu	2781513	4114938	33	9
+Çelik Pati Veteriner Klinigi	İsmet Paşa Blv. 7/A, Çorlu	2782188	4115054	33	9
+Atlas patchwork gift shop	hocapaşa mahallesi nöbethane caddesi darüssade sokak, Gülhane Sirkeci, Fatih	2897830	4101361	33	9
+Freddo Galata Cafe & Patisserie	Serdar-ı Ekrem Cd. NO:19/A, Beyoğlu	2897549	4102698	2	9
+Çengelköy Patsocu Durak Büfe	Çengelköy Caddesi 16, Üsküdar	2905271	4105059	3	9
+Özel Uşak Patika Anaokulu	Şht. Ruhi Çetin Sk. No:12, Uşak	2939721	3864008	10	9
+Türk Patent ve Marka Kurumu	Hipodrom Caddesi 13, Yenimahalle	3282818	3994765		9
+Mammoon Burger Coffee Patisserie	Beydağı Cd No:5, Tuzla	2929684	4085966	3	9
+Patlican Cafe Ev Yemekleri	A, 19 Mayıs Mahallesi, Sinan Ercan Caddesi No:9, Sinan Ercan Cd. No:9, Kadıköy	2908588	4096985	1	9
+Mamali Pati Pet Shop	Kaşıf Kalkavan Sk. Tezcan Cad C Blok No:83C, Ümraniye	2914017	4100191	33	9
+Mia Life Patisserie&Bakery	Turgut özal mahllesi 2164. Cad. 1A/64 Batıkent/Ankara, Yenimahalle	3270788	3998877	33	9
+Pati Garden Veteriner Klinik	Kırkpınar Hasanpaşa Mah. Şehit Cevdet Koç Cad. Kırkpınar AVM NO:27/6, Sapanca	3022382	4069090	33	9
+Elika Life Cafe Patisserie	Celal Esat Arseven Cd. No:175, Altındağ	3289278	3997276	33	9
+Şirinler Cafe Bistro Patisserie	Bülent Ecevit Cd. No:13/B, Zonguldak	3179111	4145145	33	9
+Küçük Mucizeler Cafe Patisserie	Anaokulu Yanı, Huzur Sk. No: 1/ A, Alaçam	3560566	4161486	2	9
+DEM Garden Cafe&patisserie	Altınordu	3787514	4098838	2	4
+Leone Patisserie et Boulangerie Urla	Necati Cumalı Cd. No:17 35430, Urla	2676510	3832366	2	9
+Aldo Özkaymak Patiseri Dondurma&Tatlı	25200. Sk. 89 A, Yenişehir	3458125	3678770	33	4
+Mutlu Patiler Kedi Köpek Oteli	Ulusoy Sk. No:6, Nilüfer	2891947	4019128	33	9
+Hasan Şef Burger and Patisserie House	Şht. Musa Taşdemir Sk. 17/A, Nevşehir	3473624	3866809	3	9
+Dost Pati Veteriner Tıp Merkezi	Aşkabat Cd. no:70, Çankaya	3282740	3991805	33	9
+Tuzla Pati İzi Veteriner Muayenehanesi	Barbaros Hayrettin Cd. No:27, Tuzla	2929997	4082283	33	9
+Adrasan Shambala - Double Room with Patio	Kumluca	3046666	3629832	4	4
+Furkan Marka Patent Tescil Danismanlik Ofisi	Hacı Fettah Mahallesi Furgan Dede Caddesi Larende Han No :4 / 406, Meram	3249649	3786604		9
+Kestel Olimpik Buz Pateni Hokeyi Salonu	Kestel	2922456	4019754		4
+Patipetshop	Alparslan Türkeş Bulvarı 57D, Onikişubat	3691646	3758416	33	9
+Patara Dent	922. Sk. no:1 kat:4 daire:11, Konyaaltı	3064143	3687292	6	9
+Patio Hotel	Kaleiçi, Hesapcı Geçidi Sk, Muratpaşa	3070452	3688247	4	9
+Caramell Patisserie	Termesos Blv. No: 33/A, Muratpaşa	3073583	3689788	33	9
+Nur patisserie	Nur pastanesi, Güneş Mah.Şehit Astsubay, Hastane Cd. 46/F, Kepez	3072634	3693079	33	9
+Masal Patiseri	Kazım Karabekir Cd. 78/B, Erdemli	3430291	3661035	33	9
+Gokce Patisserie	Atatürk Cd. No:128, Menemen	2707465	3860343	33	9
+Pembe pati	İsmetpaşa Caddesi 10, Karabağlar	2711311	3839350	33	9
+La Floran Patisserie	1811. Sokak 42B, Karşıyaka	2709613	3845920	33	9
+Bravo Patiserie	Cemal Gürsel Cd. No:111/A, Karşıyaka	2709521	3845831	33	9
+Torpilli Patiler	Latife Hanım Sk. No:48 D:B, Karşıyaka	2711141	3845890	33	9
+Patron Kuafor	Ankara Caddesi 56, Bornova	2718595	3844905	33	9
+Patinaturel petmarket	224. Sk. özcan apt D:5/B, Akhisar	2784005	3891324	33	9
+Bengi Patisserie	Anafartalar Cd. No:82, Altıeylül	2788059	3964392	33	9
+Fırınım Patisserie	Adnan Doğu Cd, Çorlu	2783748	4115564	33	9
+ARAS Patisserie	Gazi Mustafa Kemal Paşa Cd. 26/A, Fatih	2895367	4100801	33	9
+Ermeni Patrikhanesi	Sevgi Sokak 6, Fatih	2895695	4100713	9	9
+Patika Kafe	Camcı Çeşmesi Yokuşu Sokak 62, Fatih	2895085	4102956	2	9
+Patika Kafe	Pokut Yaylası, Çamlıhemşin	4102010	4096238	2	9
+Sinan Patisserie	Mimar Sinan Cd No:34c, Gaziosmanpaşa	2888820	4107502	33	9
+Date Patisserie	Nişantaşı Ihlamur Yolu Sok. 19/A, Şişli	2899524	4105106	2	9
+Nilly's Patisserie	Celal Atik 1. Sokak 2, Şişli	2899994	4106336	2	9
+Patika Cafe	Diyabarkır Yolu No:208, Elâzığ	3935690	3849295	2	9
+Liva Patisserie	Remzi Oğuz Arık Mahallesi Güvenlik Caddesi No:53/C Aşağı, Çankaya	3285288	3990446	33	9
+Melis Patisserie	Güvenlik Cd, Çankaya	3285352	3990029	33	9
+Flamingo Patisserie	Selanik Cd 30/A, Çankaya	3285622	3992021	2	9
+Pati Durağı	Turşucu Dere Sok. No:23/a, Kadıköy	2909153	4095992	33	9
+Patica Park	Beykoz/Beykoz İstanbul TR, Tuna Cd. No:4	2912707	4115577	1	9
+NSG Patisserie	Figen Sakallıoğlu Caddesi 63, Adapazarı	3039180	4075285	2	9
+Daylight Patisserie	92. Sk No:3, Serdivan	3035796	4075950	33	4
+Patili Park	No:338, Atatürk Bl, Atakum	3626617	4133921	33	9
+Créme Patisserieee	Güngör Caddesi 20, Yeşilyurt	3826356	3833997	33	9
+Patara cofee	Osmanlı Sk. No:3, Bingöl	4049691	3888590	2	9
+Ren Patisserie	Kahraman Maraş Cad. Suluhan İş Merkezi 2/e, Ortahisar	3972980	4100556	33	9
+Patulya Otel	Dr. Gazi Yaşargil Sokak No:2, Ardeşen	4099834	4119443	4	9
+Patnos Adliyesi	Atatürk Cd. No:368, Patnos	4284937	3923738		9
+furun cafe & patiserrie	Babushka, Alaçatı Cumhuriyet Caddesi 38, Çeşme	2637509	3828432	33	9
+İrmik Hanım Patisserie	Zafer Cd. No:81, Urla	2676428	3832170	33	9
+Patika Balık Restaurant	Fatih Mahallesi Barbaros Sokak No:30 Gökçeada	2590268	4019823	1	9
+Ferin Patisserie & Coffee	Dibek Sk. No:22, Çanakkale	2640272	4014851	2	9
+Patiska Butik Otel	Yağhane Sk No:4, Datça	2766491	3674033	4	9
+Citrus Patisserie & Bar	Hilton Dalaman Sarıgerme Resort & Spa, Ortaca	2872426	3670811		9
+Müptela Patisserie Cafe	Demre	2998456	3624072	2	4
+Mango Coffee & Patisserie	3283. Sokak 13B, Kepez	3063729	3693371	33	9
+Antalya, Kalkan, Patara	Kaş	2941291	3626826	31	4
+Patizim Coffee & Friendship	306. Sokak 9A, Konyaaltı	3063510	3686210	33	9
+1948 Coffee & Patisserie	Atatürk Cd. No:21, Seferihisar	2683791	3819514	2	9
+Patilihanim Veteriner Klinigi	İzmir Aydın Cd. No:165A, Torbalı	2727116	3824462	33	9
+Patron Cafe and Hookah	8914/8. Sk. No:10/A, Çiğli	2703709	3850987	2	4
+Pan Bookstore and Patisserie	6522. Sk, Karşıyaka	2707501	3847792	33	4
+Paşa Ekmek and Patisserie	Haluk Alpsü Blv. 43-46, Torbalı	2735339	3815916	33	9
+06 MaviBahçe Patisserie	Caher Dudayev Bulvarı 40, Karşıyaka	2709281	3846360	33	9
+Gets Refined Patisserie	Caher Dudayev Blv No:120/B, Karşıyaka	2709011	3846505	33	9
+Lavinya Patisserie & Bakery	Şehitler Blv 66 A, Karşıyaka	2710192	3846022	33	9
+Le Papillon Patisserie	1395. Sk. no 12/A, Konak	2714983	3842857	33	4
+Mila Cafe Patisserie	Şht. Bedir Karabıyık Cd. No: 61/A, Bandırma	2794563	4034775	33	9
+4K Cafe and Patisserie	Hasan Çelebi Cd. No: 63, Bergama	2718665	3910923	33	9
+Aslı & Kerem Patisserie	194. Sk. 6 A, Bornova	2720785	3846155	33	4
+Pastel Patisserie Bayraklı	286/3. Sk. No:11/c, Bayraklı	2718682	3845198	33	4
+Avlu Fırın & Patisserie	Cemal Ergün Cd. no:80/A, Yunusemre	2738696	3860788	2	9
+Nanu Coffee & Patisserie	Kazım Karabekir Cd. No:28, Milas	2777951	3729997	2	9
+Breen Co. Cafe Patisserie	Hükümet Blv. No:72, Efeler	2784434	3785298	1	9
+Patim Pet Shop	Kumludere Cd. No:141/A, Şehzadeler	2742155	3860988	33	9
+Cafe De Pati Petshop	Bozyaka Caddesi 15a, Nilüfer	2884806	4020018	33	9
+PatroonParadigma Cafe and Hookah	Saatçiler Cd No:16, Bandırma	2797033	4035374	2	9
+Alors Patisserie & Boulangerie	Bandırma Cd. No:49/B, Karesi	2789734	3965369	33	9
+Venüs Patisserie and Cafe	Barış Mahallesi Saadettin, Sadettin Sarcan Cd. No:1, Mustafakemalpaşa	2838761	4003406	2	9
+PATONET medikal grup	9. Manolya Sk. No:1, Osmangazi	2901992	4020998	6	9
+PatiLove Pet Kuaför	Dinlendi Sk. 1/B, Nilüfer	2898881	4022179	33	9
+Patipet Pet Market	Merkez mahallesi Fatih sokak, inönü pasajı No: 5, Avcılar	2872238	4097863	33	9
+Pumpkin Cafe Patisserie	Cengiz Topel Caddesi Sunay Sok No64/B, Çerkezköy	2801163	4127147	2	9
+Altın Patiler Çiftliği	Gökhan Kalaycıoğlu Sokağı No.14, Çatalca	2843648	4116039		9
+Faro Caffe and Patisserie	Yıldırım cad. Balat mah. No:12 Fener, Fatih	2895136	4102991	2	9
+Patata Kumpir Çengelköy	Çengelköy Cd. Numara: 21/A, Üsküdar	2905358	4105019	3	9
+Kazim Cafe Patisserie	Yalıboyu Cd. Beyler Apt. 90/B, Üsküdar	2904459	4104409	33	9
+PatiPet Veteriner Kliniği	Atatürk Blv. No:67 D:E, Afyonkarahisar	3054555	3876331	33	9
+Babka Fırın Patisserie	3381/3. Sokak 2, Çankaya	3267712	3986054	33	9
+Le Croissanti Patisserie	75334. Sk. Üçgül Cadde İş Merkezi No:3 C1 Blok, Seyhan	3526101	3702192	33	9
+Patika Veteriner Kliniği	Ticaret ve sanayi odası arkası\nHazar konakları karşısı, Elazığ	3916924	3867245	33	9
+Soul Cafe & Patisserie	1204. Sk. no:3/A, Gebze	2942950	4079507	1	4
+SuadİYe Paten Okulu	Bostancı Mh Bağdat Cd Turap Sokak, Kadıköy	2908799	4095656	33	9
+Niss Patisserie & Cafe	Doğan Caddesi 47, Gebze	2943443	4080422	2	9
+Zeynepp Cafe & Patisserie	Polonezköy Mahallesi, Beykoz	2921344	4111032	2	9
+Patagonya World Camprail	Kandıra	3010104	4113464		4
+Serkan Karadaş Patisserie	Ekrem Günay Cd. No:63/A, Hendek	3075309	4079345	33	9
+Kuaför Patio Stüdyo	İstiklal Sk. İstiklal Apt No.4 Kat.1, Zonguldak	3179003	4145351	33	9
+Ala Cafe and Patisserie	Mehmet Akif Ersoy Cd. No:67, Reyhanlı	3656779	3625235	2	9
+Fırıncı Cafe & Patisserie	Vali Ayhan Çevik Cd. 46B, Tokat	3654171	4034514	33	9
+Path Coffee Roastery	1085. Sk. No:18, Altınordu	3792669	4097969	2	4
+Patron Çağ Kebap	Kethuda, Pasinler, Erzurum, Türkiye transit cad, E80, No:8	4166723	3997696	1	9
+Papilla Cafe Patisserie	Iğdır	4403756	3992548	33	4
+Neseli Patiler Veteriner Klinigi	Mustafa Kemal Blv. NO:57/A, Fethiye	2912385	3663061	33	9
+Balli Pati Veteriner Klinigi	Kemer Altı Sk, Isparta	3056014	3776402	33	9
+Sevimli Patiler Veteriner Klinigi	Lara Cd. 421/A, Muratpaşa	3080391	3685357	33	9
+Antalya Patates Soğan Hali	Altınova Cad Patates Soğan Haki, Kepez	3073782	3692388		9
+Burcu Ekmek Cafe and Patisserie	Akbelen Blv. No:152, Toroslar	3459015	3683331	33	9
+Patasso Fast&Food Cafe	1033. Sk. No:7/D, Serik	3109953	3691518	2	4
+Petek Patisserie Demokrasi Şub.	Demokrasi Bul, Manavgat	3143924	3678120		9
+Torbalı Pati Veteriner Kliniği	Abdülhamit Cd. no:25, Torbalı	2735772	3816359	33	9
+Léone Patisserie et Boulangerie	Hilltown Avm, 6522. Sk. No:3 D:6522, Karşıyaka	2707512	3847942	2	9
+Patikür Pet Kuaför & Cafe	6523. Sokak 32B, Karşıyaka	2708272	3847863	33	9
+Hilton Bursa Patisserie Vivienne	Yeni Yalova Cad, Osmangazi	2906175	4022796	2	9
+Patistanbul Veteriner Hekim Muayenehanesi	1655. Sk koru sitesi D:36. Dükkan, Esenyurt	2866879	4105972	33	9
+Şanslı patıler veterıner klınıgı	Beyzade Efendi Bulvarı 44, Elazığ	3917445	3867324	33	9
+Divan Patisserie Café Sütlüce	Karaağaç Caddesi 2, Beyoğlu	2894146	4104715	33	9
+Pati Dünyası Pet Shop	MaviGöl Apartmanı, Kışla Cd. No:42, Burdur	3027727	3771473	33	9
+Mutlu Pati Pet Market	2767. Sk. No:10, Isparta	3054718	3776491	33	4
+Patulya Bebe ve Çocuk Dünyası	Fevzi Çakmak Cd. No:90/A, Ferizli	3048831	4093960	33	9
+Aldo Patisserie Karakopru Branch	Atatürk Blv, Karaköprü	3879859	3722416	33	9
+Trabzon Pati Veterinary Clinic	Adres Sk. No:30/A, Ortahisar	3972202	4100220	33	9
+Caddeüstü cafe restaurant Patisserie	Erzurum Bulvarı 146, Ağrı	4303324	3971903	2	9
+Patiswiss Van Handmade Chocolates	Cevdet Paşa Mahallesi İki Nisan Caddesi Gümüşyaka Konakları Altı 31/A, İpekyolu	4338768	3849259	33	9
+Frito Lay Patates Deposu Nigde	Nigde Organize Sanayi Bölgesi	3460966	3794996		9
+İstanbul Eğitim ve Araştırma Hastanesi Patoloji Bölümü	Org. Abdurrahman Nafiz Gürman Cd. No:24, Fatih	2893838	4100355	5	9
+Â La Lune Patisserie - Üsküdar (Kruvasan & Kahve)	İmam Nasır Sk. No:13, Üsküdar	2901459	4102440	2	9
+Pati Sokağı Pet Shop & Pet Kuaför & Pet Butik	Turan Mah. Mustafa Piyancı Cad. No:14 zemin1, Nazilli	2833011	3791544	33	9
+By Patron	Süleyman Demirel Blv. 44 A, Çukurova	3528744	3705601		9
+Patasso	Dumlupınar Sk. No:1/B, Kadıköy	2902479	4098868	1	9
+Taturla Patisserie	75. Yıl Cumhuriyet Cd. 108/A, Urla	2676722	3833107	33	9
+TONKA patisserie	534.sokak no:3 eski, Datça	2766965	3673911	33	9
+Villa Patika	Kızıltaş Mevkii, Kaş	2942128	3626862	4	9
+Patara Clubhouse	Zeytinlik Cd. No:26, Kaş	2941865	3625385	24	9
+Villa Patara	gelemiş mah. gedik sk, Patara, Kaş	2932104	3627414		9
+INN Patar	Fesleğen Sk. No:3/5, Kaş	2931871	3627513	3	9
+Eclair Patisserie	Trendy Lara Hotel, Yaşar Sobutay Bulvarı 104, Aksu	3092251	3686114	1	9
+Susam Patiseri	4. Cadde 8A, Yenişehir	3459772	3678170	33	9
+Sesame patisseries	4. Cad, Yenişehir	3459764	3678174	33	9
+Pathika Side	1525. Sokak 45, Manavgat	3141283	3678094	2	9
+Mozaik Patisserie	İsmet İnönü Cd, Narlıdere	2700582	3839246	2	9
+Koza Patisserie	1035. Sk. 26 A, Torbalı	2735575	3816703	33	3
+Marka's Patisserie	1671. Sokak 168, Karşıyaka	2710453	3845953	33	9
+Lovalle patisserie	Çınarlı mahallesi Ankara caddesi yan yolu Mistral çarşı 15/1T, Konak	2717774	3844806	33	9
+Tamnot Patent	Fevzipaşa Bulvarı 1303 Sokak Ercüment Bey İş Merkezi Kat:5 Daire:505, Konak	2713920	3842206		9
+Mutlular Patisserie	Yeşilyurt Cd. No: 51, Beylikdüzü	2865730	4097865	33	9
+Patron Shoes	Fevzi Çakmak Cd. 50/A, Esenyurt	2869535	4101060	33	9
+Çıtır Patso	Barbaros Mahmutbey Caddesi No:62 Barbaros iett durağı önü, Bağcılar	2883653	4102574	3	9
+Patso Burger	122. Sk. No:7, Haliliye	3879294	3716510	3	3
+Jumbo Patisserie	İstanbul Cd. No:26, Eyüpsultan	2888577	4117739	33	9
+Culina Patisserie	Büyükdere caddesi, Raşit Rıza Sokağı 11/1, Şişli	2899948	4106766	33	9
+Patina Bistro	Tepecik Yolu Sokak 28, Beşiktaş	2903247	4108641	1	9
+Hanedan Patisserie	Saray Cd. 11 E, Selçuklu	3245489	3788523	33	9
+Karinca Patent	Ertuğrul Gazi Cd. No:55, İnegöl	2952475	4007333		9
+Peroni Patisseria	Atatürk Blv. No:16, Bilecik	2997928	4014328	33	9
+Zorlu Patisserie	Yağcılar Cd. No:18/A, Akyazı	3062614	4068178	33	9
+Ayaz Patisserie	Şht. Turgut Çiçek Cad. no:2/A, Kartepe	3002368	4075553	33	9
+Tugba Patisserie	Selçuklu Cd No:60, Yenimahalle	3278050	3998258	2	9
+Winmar Patisserie	Primemall Hospital Yanı	3737005	3707579	33	9
+Pattabanoğlu Kuyumculuk	Belediye Cd. No:13, Kastamonu	3377563	4137856	33	9
+Patroon lounge	2510. Sk. No:29, Batman	4113365	3789987	2	3
+Eyni's Patisserie	Demokrasi Bulvarı 60, Batman	4113674	3792043	33	9
+Patara Caretta Hotel	Patara, Gedik Sokak No: 27, Kaş	2932127	3627265	4	9
+Charlotte Natural Patisserie	1453 Sok Çimen Daran Sitesi, Muratpaşa	3072450	3687008	33	9
+Patile veteriner kliniği	82. Sk. no : 1/1, Silifke	3394004	3638223	33	3
+Patibu Veteriner Kliniği	Mehmet Akif Ersoy Cd. No:69/5, Manavgat	3145301	3679189	33	9
+Cafe mirsüt patisserie	206/5. Sokak 71A, Buca	2717816	3837357	2	9
+Parlons Cafe Patisserie	1377. Sk. No:3/A, Konak	2713702	3842907	2	3
+Meda cafe patisserie	Barbaros Cad. No:324, Bornova	2721047	3848796	33	9
+Selanik Cafe & Patisserie	Armutlu Caddesi No:21 A/A, Nilüfer	2882484	4021674	2	9
+Panna Cotta Patisserie	Şht. Şener Köksal Cd. Tuana Sitesi D:14 / 1A, Bandırma	2795031	4034380	33	9
+Pati Veteriner Muayenehanesi	Kültür Caddesi 2, Nilüfer	2899394	4021749	33	9
+Bain Marie Patisserie	Fener Kalamış Caddesi 84, Kadıköy	2904200	4097429	2	9
+Pati pet market	Mehmet Topaç Blv. No:110, Uşak	2939457	3866793	33	9
+Ispartakule Evleri Patara	Ispartakule EFES sitesi güneyi bitişik, Avcılar	2871604	4106325	32	9
+Seyran Cafe & Patisseire	Büyükçekmece	2853660	4100892	1	3
+Pati Chef İstanbul	Zühtüpaşa Mahallesi Ömerefendi Sokak Çoruk Apt 5B Kadıköy	2903827	4098707	33	9
+Patik Veteriner Muayenehanesi	Zeamet Caddesi 62, Kadıköy	2904720	4099971	33	9
+Ganache Patisserie&Cafe	Nuhkuyusu Cd No: 133 / A, Üsküdar	2903194	4101820	33	9
+Sarı Fırın Patisserie	Fahrettin Kerim Gökay Caddesi 230/1, Kadıköy	2906945	4098120	33	9
+Patoloji Veteriner Polikliniği	Mehmet Akif Ersoy Cd. No:1, Eyüpsultan	2895007	4107335	33	9
+Casia Lounge & Patisserie	3102. Sokak 21, Isparta	3054685	3778580		9
+Patikon Veteriner Kliniği	Fetih Cd. No:50C, Karatay	3251732	3789178	33	9
+Dinar Paris Patisserie	Şht. Hüseyin Güvercin Cd. No:12, Dinar	3016408	3806841	33	9
+Qrabiye Boutique Patisserie	Koru Mah. Ihlamur Caddesi Mesa Koru Ticaret merkezi, no :2, Çankaya	3268106	3989054	2	9
+Funda Cafe & Patisserie	Çankaya	3270380	3989478	33	3
+Turkiye Buz Pateni Federasyonu	2539. Sk. No:2, Çankaya	3269792	3989563		3
+PATİM Pet Market	Baraj Cad. 27 A, Seyhan	3532390	3700882	33	9
+Cafe Hanımeli Patisserie	Vefa Küçük Cd. No:109, Nevşehir	3473574	3865691	2	9
+Patim Pet Kuafor	80001. Sk. Hilmibüyükgenç Apt No: 4/A Zemin Kat, Çukurova	3531451	3703132	33	9
+Kizilcihamam Patalya Otelde	416. Sokak, Mamak	3288889	3991758	4	9
+Patice Pet Kuafor	Bağdat Caddesi 510A, Kadıköy	2909195	4095466	33	9
+Herek Stars Patisserie	Ziraat Bankası Yanı, Cumhuriyet Caddesi, Körfez	2961720	4078486	33	9
+Patifit Pet Market	Başıbüyük Yolu Caddesi 159, Maltepe	2914136	4096854	33	9
+Patika Butik Kafe	Yaprak Sk. No:2, Başiskele	2996007	4067440	2	9

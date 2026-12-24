@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_62_82 3_74_74 3_61_75 3_71_77 3_58_81 3_57_81 3_74_79 3_55_78 3_82_75 3_75_82 3_58_77 3_69_75 3_57_82 3_60_75 3_69_81 3_55_80 3_65_79 3_72_74 3_53_81 3_54_76 3_58_82 3_83_75 3_61_73 3_60_81 3_74_73 3_67_82 3_73_75 3_54_83 3_60_78 3_72_80 3_82_74 3_62_73 3_54_80 3_54_77 3_55_74 3_56_74 3_74_76 3_64_75 3_56_75 3_55_82 3_64_83 3_53_79 3_67_79 3_76_76 3_59_78 3_51_80 3_53_78 3_61_79 3_52_79 3_52_78 3_52_81 3_53_83 3_53_82 3_56_73 3_70_76 3_55_73 3_57_73 3_59_72 3_59_73 3_58_73 3_72_82 3_60_79 3_69_73 3_70_73 3_80_75 3_63_82 3_60_72 3_63_73 3_64_72 3_65_73 3_65_72 3_67_72 3_68_72 3_64_73 3_66_73 3_68_73 3_56_76 3_82_79 3_54_75 3_54_74 3_59_80 3_54_79 3_54_81 3_54_78 3_55_75 3_55_76 3_58_75 3_59_81 3_55_77 3_57_76 3_57_77 3_55_79 3_56_77 3_57_78 3_57_75 3_56_78 3_57_80 3_56_80 3_56_79 3_62_76 3_63_78 3_58_74 3_70_84 3_61_80 3_57_79 3_58_80 3_70_74 3_55_81 3_54_82 3_72_73 3_79_82 3_73_80 3_56_82 3_55_83 3_78_77 3_79_81 3_59_74 3_59_75 3_61_77 3_69_79 3_72_72 3_68_76 3_61_74 3_60_74 3_63_74 3_63_75 3_64_74 3_65_75 3_62_75 3_60_76 3_58_78 3_59_77 3_59_76 3_58_79 3_61_76 3_62_77 3_61_78 3_62_78 3_63_76 3_64_76 3_64_79 3_63_80 3_60_77 3_65_78 3_68_78 3_66_74 3_65_74 3_67_74 3_68_75 3_67_75 3_65_76 3_65_77 3_66_76 3_67_76 3_69_77 3_70_77 3_71_74 3_61_82 3_71_73 3_67_77 3_66_78 3_66_79 3_67_78 3_69_78 3_68_79 3_70_79 3_86_78 3_65_80 3_61_81 3_62_81 3_63_81 3_66_80 3_68_80 3_67_81 3_68_81 3_71_81 3_59_82 3_60_82 3_64_81 3_64_82 3_65_82 3_68_82 3_70_82 3_69_80 3_71_72 3_70_81 3_73_72 3_73_73 3_71_79 3_71_80 3_72_76 3_81_82 3_72_81 3_71_83 3_73_74 3_73_81 3_73_82 3_73_76 3_74_82 3_74_81 3_73_79 3_74_80 3_75_73 3_75_74 3_76_73 3_75_75 3_76_77 3_76_74 3_76_75 3_77_77 3_77_74 3_78_76 3_77_75 3_79_74 3_80_73 3_78_73 3_78_75 3_81_75 3_81_74 3_80_76 3_75_79 3_75_81 3_76_81 3_67_83 3_68_83 3_69_83 3_69_82 3_81_77 3_77_81 3_78_81 3_78_80 3_78_79 3_78_82 3_79_80 3_80_80 3_80_81 3_82_82 3_76_80 3_82_76 3_82_77 3_83_79 3_84_76 3_84_77 3_84_75 3_83_74 3_84_74 3_85_80 3_85_79 3_85_78 3_86_79 3_88_79 3_86_77 3_86_76 3_86_81 3_83_82 3_88_76 3_85_82
+Odaman Madencilik	40 Merdiven Sk. No:5, Bandırma	2797071	4035338	4	9
+Mimarlar Odasi	Atatürk Cd, Konya	3248842	3787033		9
+Ziraat Odasi	Çocuk Parkı Sk. No:27, Akşehir	3141821	3835775		9
+Oda Restoran	75. Yıl, İsmail Kanat Blv. No:1/3, Odunpazarı	3062145	3974378	1	9
+İdasos Taş Odalar	No:18, Ayvacık	2633525	3949287	4	4
+MarmarİS TİCaret Odasi	350. Sokak, Marmaris	2824558	3685770		9
+Didim Ticaret Odası	19 Mayıs Cd. No:21, Didim	2727147	3737097		9
+İzmir Ticaret Odası	Atatürk Caddesi 190, Konak	2713663	3843163		9
+Koçarlı Ziraat Odası	19 Mayıs Caddesi 12A, Koçarlı	2770704	3776296		9
+Nazilli Ticaret Odası	Şht. Naci Ülker Blv. No:6, Nazilli	2831639	3790674		9
+Espressolab Taksim Odakule	Meşrutiyet Cd. No: 59/1, Beyoğlu	2897512	4103224	2	9
+Özel Odak Hastanesi	İzmir Bulvarı 18, Merkezefendi	2909334	3778493		9
+Eskişehir Sanayi Odası	Organize Sanayi Bölgesi, Odunpazarı	3062156	3974339		9
+Adana Eczacı Odası	Adalet Caddesi 24, Seyhan	3532929	3699386		9
+Kayseri Ticaret Odası	Kocasinan Bulvarı 155	3549553	3873487		9
+Ankara Sanayi Odası	Kavaklıdere Koleji, Atatürk Bulvarı 197, Çankaya	3285698	3990849		9
+Ankara Tabip Odası	Ziya Gökalp Cd. No: 21 Kat 5, Çankaya	3285857	3992163		9
+Kocaeli SMMM Odası	Sultan Murat Caddesi 47, İzmit	2997891	4077644		9
+Nizip Ticaret Odası	İstasyon Cd. No:2, Nizip	3778903	3700584		9
+Antalya Şoförler ve Otomobilciler Odası	Adnan Selekler Caddesi 14, Kepez	3066172	3691598		9
+Fethiye Ticaret ve Sanayi Odası	144. Sk. 119/1, Fethiye	2912157	3662106		4
+Antalya Ticaret ve Sanayi Odası	Gazi Bulvarı 481, Kepez	3075917	3690208		9
+Ademoğlu Evkur Sandık Odası	Ademoğlu Sandık Odası 2. El Spot Eşya Alım Satım Mağazası, 4101. Sk., Yenişehir	3461593	3678966	33	9
+Mersin Ticaret ve Sanayi Odası	Çankaya Mh. Atatürk Cd. MTSO Hizmet Binası Kat:3, Akdeniz	3462799	3679568	10	9
+Turgutlu Odak TIP Merkezi	Raşit Akan Sk No:26, Turgutlu	2770517	3849042	5	9
+Turgutlu Ticaret Ve Sanayi Odasi	Fatih Cd. No:2, Turgutlu	2772178	3849403		9
+Bursa Ticaret ve Sanayi Odası	Mavi Caddesi 5, Nilüfer	2896319	4024452		9
+Usak Ticaret ve Sanayi Odasi	No:1, Odalar Caddesi, Uşak	2944016	3867710		9
+Tavşanlı Ticaret ve Sanayi Odası	Arifağa Sokak No:2, Tavşanlı	2949360	3954281		9
+İnegöl Ticaret ve Sanayi Odası	OSB 1. Cadde, İnegöl	2949857	4009243		9
+Ankara Ticaret Odası İlkokulu	Adres :, 1105. Sk. No:2, Keçiören	3286739	4001070	10	9
+Gaziantep Kilis Tabip Odası	Yalnızhane Sk. No:5, Şahinbey	3737428	3706107		9
+Şanlıurfa Ticaret ve Sanayi Odası	Adalet Caddesi 9, Haliliye	3880092	3715770		9
+Elazığ Ticaret ve Sanayi Odası	Şht. Krgnrl. Hulusi Sayın Caddesi 117, Elazığ	3916738	3867412		9
+Trabzon TİCaret Ve Sanayİ Odasi	Pazarkapı Mahallesi, Orhan Karakullukçu Bulvarı, No:85, Ortahisar	3971964	4100884		9
+Van Ticaret Ve Sanayi Odası	İskele Caddesi 83, İpekyolu	4338723	3850539		9
+Istanbul Esnaf ve Sanatkarlar Odalari Birligi	Alpay İzer Sok. No:12, Bakırköy	2887310	4099648		9
+İstanbul Umum Pazarcılar Esnaf Odası	İsmail Erez Blv. No:16, Bakırköy	2887686	4099600		9
+7 Oda Kapadokya Cave Hotel	Bağcılar Sk. No:2, Ürgüp	3490983	3862826	4	9
+Trabzon Mimarlar Odası Bahce Cafe	Halkevi Caddesi 41, Ortahisar	3972817	4100733	2	9
+Izmir Serbest Muhasebeci Mali Musavirler Odasi	1456. Sk. No:15, Konak	2714479	3843995		4
+Park Inn by Radisson Istanbul Airport, Odayeri	Selçukbey Sk. No:27, Eyüpsultan	2885462	4123714	4	9
+MG Odabaşı Diyarbakır Yetkili Satıcı ve Servis	MG Plaza, Diyarbakır-Şanlıurfa Yolu 10 km, Bağlar	4010405	3791229	33	9
+Çilek Odası	Yazar İlhami Sosyal Sk. No:5 D:E, Ereğli	3143631	4127076	33	9
+Çilek Odasi	kaleli konutları altı, Abdulkadir Aksu Blv. n:72/A, Şehitkamil	3733812	3706936	33	9
+L'onda Oda	Neyzen Tevfik Caddesi, Menekşe Sk. No: 22/1, Bodrum	2742631	3703710	4	9
+Eczaci Odasi	Yılmaz Sk. No:2 D:1, İzmit	2996505	4076879		9
+Ziraat Odasi	Tastepe Sk. No:13, Kilis	3712177	3671064		9
+Odak Koleji	Toydemir Sokak 1, Silivri	2830720	4106702	10	9
+Odak Koleji	Toydemir Sokak 1, Silivri	2826230	4107127	10	9
+Odacı Etliekmek	Karaman Cd. No:481, Karatay	3252100	3780983	1	9
+Köfteci Odabaşlar	Kavacık Rüzgarlı Bahçe Mahallesi, Yasemin Sokak, Beykoz	2910098	4109467	1	9
+Fizyo Odak	Alparslan Sokak 4, Zonguldak	3179018	4144987		9
+Ayvalık Ziraat Odası	Cumhuriyet Cd, Ayvalık	2669368	3931987		9
+On Oda Oludeniz	Çarşı Cd. No:11, Fethiye	2912456	3654872	4	9
+Seydikemer Ziraat Odası	İnönü Cd, Seydikemer	2936758	3663973		9
+Adrasan ayyildiz odalari	Deniz Cd, Kumluca	3046451	3630677	4	9
+Odaönü Köyü Manavgat	Odaönü Köyü, Manavgat	3168315	3668239	4	9
+Kuşadası Ticaret Odası	Kuşadası	2726151	3785189		4
+Oda Bodrum Gümüşlük	Atatürk Cd. No: 54, Bodrum	2724279	3705327	4	9
+Odabasi Music Center	8041. Sk. no:43/A, Çiğli	2705288	3849493	10	4
+İzmir Eczacı Odası	Halkapınar mahallesi Pakistan bulvarı no:19/2, Konak	2713362	3842632		9
+LG Brandshop Odabaşı	Gazi Blv. No:86A, Konak	2713829	3842423	33	9
+Edremit Ticaret Odası	Menderes Blv. No:45, Edremit	2702007	3958979		9
+Menemen Ticaret Odasi	Ertuğrul Caddesi 12, Menemen	2706920	3860928		9
+İzmir Tabip Odası	Prof.Dr. Nusret Fişek Cad, Konak	2714197	3843673		9
+Makina Muhendisleri Odasi	Saltak Cd. No:83, Merkezefendi	2908215	3777792		9
+Aydın Sanayi Odası	610. Sk. No.: 3, Efeler	2785581	3783424		4
+Aydin Tamirciler Odasi	3. Cad. D:47, Efeler	2785433	3783866		9
+Hyundai Odak Plaza	Londra Asfaltı Caddesi 42, Zeytinburnu	2890739	4101494	33	9
+İstanbul Sanayi Odası	Meşrutiyet Caddesi 62, Beyoğlu	2897278	4102962		9
+Oda Cafe & Bar	Osmancık Sokak 8, Kadıköy	2902783	4098967		9
+Mango Odakule Bina	Odakule, İstiklal Caddesi 140, Beyoğlu	2897607	4103127	33	9
+İstanbul Eczacı Odası	Lati Lokum Sokak 2, Şişli	2899388	4106842		9
+Konya Ticaret Odası	Vatan Caddesi 1, Selçuklu	3248716	3787605		9
+Isparta Eczaci Odasi	Süleyman Demirel Bulvarı 108, Isparta	3053731	3780085		9
+Konya Sanayi Odası	İstikamet Caddesi 2, Selçuklu	3251227	3791805		9
+Bakkallar Esnaf Odasi	1. Kader Sk. NO:3 KAT:4 DAİRE:43, Yıldırım	2908383	4019212	17	9
+Karaman Ziraat Odası	703. Sk. no: 5, Karaman	3322927	3718632		4
+Ankara Kantinciler Odası	Menekşe 2. Cadde 20, Çankaya	3285051	3992142		9
+Kayseri Sanayi Odasi	Kocasinan Bulvarı 161	3549436	3873499		9
+Orman Mühendisleri Odası	31. Sk. No:3, Yenimahalle	3280552	3992342		4
+Çevre Mühendisleri Odası	Hatay Sk. No:24, Çankaya	3285883	3991716		9
+TMMOB İçmimarlar Odasi	Selanik Cd 17/11, Çankaya	3285631	3992030		9
+Kocaeli Sanayi Odası	Kocaeli Sanayi Odası, Fuar içi İzmit-Kocaeli	2993942	4076093		9
+Düzce Ziraat Odası	Şht. Ruhsar Cd, Düzce	3116446	4084028		9
+Vezirköprü Ziraat Odası	535. Sokak 21, Vezirköprü	3546652	4114042		9
+Dr. Beste Odabaşı	19 Mayıs Bulvarı 31/a, İlkadım	3633112	4128878	6	9
+Altınordu Ziraat Odası	Stadyum Caddesi 2A, Altınordu	3789980	4097552		9
+Trabzon Eczacı Odası	Kalhane Sokak 14/1, Ortahisar	3973391	4100693		9
+Of Ziraat Odası Başkanlığı	Cumhuriyet Cd. 40-1, Of	4027148	4094883		9
+Alaçatı 10 oda otel	12085. Sokak 6/1, Çeşme	2636995	3827913	4	9
+Urla esnaf ve sanatkarlar odası	75. Yıl Cumhuriyet Caddesi 85, Urla	2676687	3832721		9
+Çanakkale Ziraat Odası Başkanlığı	Setbaşı Sokak 23, Çanakkale	2640589	4014505		9
+Edirne Ticaret ve Sanayi Odası	Atatürk Caddesi 1, Edirne	2657516	4166594		9
+Eskİ DatÇA 4 Oda	Çarşı Sk. No:11, Datça	2766471	3674018	4	9
+ODA Pub Sahne Sokak	96. Sk. No:4 D:16, Fethiye	2910966	3662142		4
+Fethiye Şoförler Ve Otomobilciler Odası	Atatürk Cd. No:67/11, Fethiye	2911858	3662215		9
+Antalya Diş Hekimleri Odası	3808. Sokak 18, Muratpaşa	3067001	3689173		9
+Alanya Ticaret Ve Sanayi Odasi	Atatürk Bulvarı 19, Alanya	3199944	3654350		9
+Oda Plant Coffee Shop	Mustafa Kemal Sahil Blv. No:625/A, Konak	2708911	3839842	2	9
+İzmir Odak Gelişim Merkezi	111. Sk. No: 14, Buca	2717160	3838508	10	4
+Tarsus Ticaret Ve Sanayi Odası	3416. Sokak 37, Tarsus	3489631	3691553		9
+Aydın Mali Müşavirler Odası	Şair Ömer Bulvarı 12/1, Efeler	2781733	3784804		9
+Aydın Mali Müşavirler Odası	Şair Ömer Bulvarı 12/1, Efeler	2781892	3784784		9
+Aydın Ticaret Odası İlkokulu	İsmet Sezgin Blv No:11, Efeler	2782254	3785000	10	9
+İncirliova Ziraat Odası Başkanlığı	İnkılap Cd. No:28A, İncirliova	2772214	3785201		9
+Kupa Genç Odası Aydın	Namık Kemal Blv. No:3 D:B, Efeler	2784400	3782772	33	9
+Manisa Ticaret ve Sanayi Odası	Mimar Sinan Bulvarı 127, Yunusemre	2741002	3861638		9
+Muğla Ticaret ve Sanayi Odası	Zübeyde Hanım Caddesi 3, Menteşe	2835910	3720823		9
+Izmir Emlak Komisyoncuları Odası	Gazi Osman Paşa Blv. Koçaş İş Merkez No:87 303-304, 35250, Konak	2713774	3842099		9
+Gönen Ticaret Odası MTAL	Kurtuluş Mahallesi Şehit Kaymakam Rahmi Bey Caddesi, Gönen	2766253	4010279	10	9
+Gönen Ticaret Odası MTAL	Kurtuluş Mahallesi Şehit Kaymakam Rahmi Bey Caddesi, Gönen	2766087	4010331	10	9
+Odak Dil Kursu Çorlu	Eski Bağlar Cd. 13A, Çorlu	2784899	4115858	10	9
+Kırklareli Ticaret ve Sanayi Odası	Karakaş Bey Sk. Ticaret ve Sanayi Odası No:10, Kırklareli	2722271	4173476		9
+İstanbul Kuyumcular Odası İKO	Dostluk Yurdu Sokak 3, Fatih	2897315	4100718		9
+İstanbul Ticaret Odası - İTO	Şeyhülislam Hayriefendi Caddesi 12, Fatih	2897410	4101685		9
+TMMOB Elektrik Muhendisleri Odasi	Şair Fuzuli Cd. No:36, Odunpazarı	3051578	3977543		9
+Burdur Ticaret ve Sanayi Odası	Burdur Ticaret ve Sanayi Odası - Yeni Mah. Şehit Teğmen Halil	3029112	3772353		9
+Isparta Ticaret ve Sanayi Odası	Süleyman Demirel Bulvarı, 102. Cadde Isparta Ekonomi Kampüsü No:185	3053721	3780200		9
+TMMOB Jeoloji Muhendisleri Odasi	Hatay Sk. No:21, Çankaya	3285867	3991764		9
+Emirdağ Ziraat Odası Başkanlığı	Eskişehir Caddesi No:12, Emirdağ	3115106	3902075		9
+Ziraat Odası Baskanlıgı Kutahya	Adnan Menderes Bulvarı 96/1, Kütahya	2996642	3942755		9
+Kütahya Ticaret ve Sanayi Odası	Bekir Sıtkı Paşa Caddesi 37, Kütahya	3002217	3939864		9
+Afyonkarahisar Ticaret ve Sanayi Odası	2078. Sokak 10E, Afyonkarahisar	3045888	3878865		9
+Esnaf ve Sanatkarlar Odaları Birliği	Sekiçeşme mah Hidayet Uysal Esnaf Sarayı No:82 Kat:3, Karaman	3322235	3718065		9
+Adana Tabipler Odası İlkokulu	79137. Sk. No:3, Çukurova	3530463	3704427	10	4
+Ziraat Mühendisleri Odası Lokali	Karanfil Sk. No:2819, Çankaya	3285528	3991745	1	9
+Orhangazi Ticaret ve Sanayi Odası	Bursa Yalova Yolu Caddesi 40, Orhangazi	2930334	4047615		9
+İznik Ticaret Ve Sanayi Odasi	İznik Belediyesi, Kılıç Arslan Caddesi 97	2972061	4042928		9
+Karabük Ticaret ve Sanayi Odası	Kemal Güneş Caddesi 139, Karabük	3261731	4119576		9
+Osmaniye Ticaret ve Sanayi Odası	9546. Sk. No:70, Osmaniye	3623624	3706496		4
+Çaycuma Ticaret ve Sanayi Odası	Atatürk Bulvarı 38, Çaycuma	3207709	4142689		9
+Malatya Ticaret ve Sanayi Odası	Buhara Bulvarı No:195, Battalgazi	3830830	3835069		9
+Şanlıurfa Ziraat Odası Başkanlığı	Necip Fazıl Kısakürek Caddesi 31A, Haliliye	3880869	3718044		9
+Batman Ticaret ve Sanayi Odası	İnsan Hakları Blv. No:3, Batman	4113142	3789639		9
+Türkiye Odalar ve Borsalar Birliği İlkokulu	Zübeyde Hanım Cd. No:5, Rize	4052877	4102192	10	9
+Rize Ticaret ve Sanayi Odası	Atatürk Cd. 474a, Rize	4052456	4102443		9
+Sirnak Ticaret ve Sanayi Odasi	Şht. Üst Teğmen Mehmet Esin Cd. No:16, Şırnak	4245681	3751976		9
+Iğdır Ticaret ve Sanayi Odası	Nihat Polat Caddesi 14, Iğdır	4405217	3992614		9
+Antalya Esnaf ve Sanatkarlar Odaları Birliği	Hasan Tahsin Cd No:33, Kepez	3067748	3690730		9
+Antalya Berberler Esnaf ve Sanatkarlar Odası	Kızılsaray Mahallesi, Dolaplı dere cd. 84 Sok. H.ali Şekerci Pas., Muratpaşa	3069669	3689235		9
+Antalya Elektrikçiler Esnaf ve Sanatkarlar Odasi	1357. Sk. No:5, Muratpaşa	3072134	3688791		4
+Mersin Esnaf ve Sanatkarlar Odaları Birliği	5225. Sk. No:7 D:B, Akdeniz	3463129	3680252		4
+Kükürtlü Ticaret ve Sanayi Odası İlkokulu	Kükürtlü Cd. No:25 D:1, Osmangazi	2902494	4020605	10	9
+Tekirdağ Esnaf Ve Sanatkarlar Odaları Birliği	Kesme Kaya Sk. NO:16, Süleymanpaşa	2751127	4097760		9
+Denizli Esnaf Ve Sanatkarlar Odaları Birliği	Esnaf Sarayı, K:4, 832. Sk. No:2, Merkezefendi	2908675	3777490		9
+5. Bölge Konya Eczacı Odası	Yaka Caddesi 111, Meram	3243792	3786969		9
+Jeoloji Mühendisleri Odası Eskişehir Şubesi	Hoşnudiye Mahallesi İsmet İnönü 1 Bulvarı 732. Sokak Noora Plaza, Tepebaşı	3050234	3978395		9
+Eskişehir Esnaf Ve Sanatkarlar Odaları Birliği	No:, Malhatun Sk. No:14, Odunpazarı	3052589	3976527		9
+Adana Ticaret Odası Anadolu Lisesi	"Mithat Özsan Bul Balcalı Kavşağı, Yüreğir Merkez"	3534968	3703252	10	9
+TMMOB Mimarlar Odası Genel Merkezi	Konur Sok. No: 4 D:2, Çankaya	3285616	3991921		9
+Sakarya Ticaret ve Sanayi Odası - SATSO	Şehit Onbaşı Zekeriya Gözyuman Caddesi 27A, Arifiye	3041318	4073364		9
+Samsun Ticaret Ve Sanayi Odasi Ortaokulu	Gezi Cd. No:16, İlkadım	3633305	4130736	10	9
+Onkoloji Hastanesi Klinik Araştırma Odası	Kilis Yol Üzeri, Şahinbey	3731009	3699209		9
+Manolya Şark odaları ve koltuk döşeme	yenişehir mahallesi 1630, Viranşehir	3976073	3722664		9
+Cizre Sanayi ve Ticaret Odası Başkanlığı	Belediye Cd. No:25, Cizre	4219285	3732617		9
+Mersin Serbest Muhasebeci Mali Musavirler Odası	Bahçeler Caddesi 59, Akdeniz	3461651	3680085		9
+Didim Çankırı Tuz Reyonu & Tuz Odası	Ege Caddesi 52B, Didim	2727039	3735543	2	9
+Bursa Serbest Muhasebeci Mali Müşavirler Odası	Akademi Caddesi 8, Nilüfer	2899735	4020723		9
+TMMOB Jeofizik Mühendisleri Odası Eskişehir Şube	Yalaman Sokak 2, Odunpazarı	3051510	3977501		9
+Eskisehir Serbest Muhasebeci Mali Musavirler Odasi	Maide Bolel Huzurevi Cd. No:17 D:1, Odunpazarı	3053404	3976516		9
+TMMOB Makina Mühendisleri Odası Adana Şube	GÜZELYALI MAHALLESİ ADNAN KAHVECİ BULVARI, EMRE APARTMANI ALTI NO:37/A, Çukurova	3531832	3703342		9
+TMMOB Elektrik Mühendisleri Odası Ankara Şubesi	Ihlamur Cd. NO: 10/2, Çankaya	3285342	3992412		9
+GoyaHub Hazır Ofis Sanal Ofis Toplantı Odaları	Deren Plaza, Şht. Nevres Blv. No: 10, Konak	2714048	3842796		9
+Sariyer Spor Kulübü Eyüp Odabaşı İdari Bina	Eski Sular Cd. No:42, Sarıyer	2904979	4117139		9
+Istanbul Umum Servis Araci Isletmecileri Esnaf Odasi	Küçükbakkalköy Kocasinan Cad, Yanar Sokağı No: 3, Ataşehir	2912468	4098064		9
+Ümraniye Motorlu Taşıt Sahipleri ve Şoförleri Esnaf Odası	Mert İş Merkezi, Mithatpaşa Caddesi 5, Ümraniye	2909895	4102459	22	9
+Bayrampasa Bakkallar Mezeciler Tekel Bayileri Esnaf ve Sanatkarlar Odasi	İsmet Paşa Cd. 1/1, Bayrampaşa	2890889	4104092		9
+ODAdans	Delta Marriot Hotels, Eski Büyükdere Cd. No:187, Şişli	2901166	4107888		9
+odakegitimkurumu	81078. Sokak, Çukurova	3531297	3704390	10	9
+Çilek Odası	ISPARTA EĞİRDİR KARAYOLU 8. KM ISPARTA	3060933	3784370	33	9
+Çilek Odası	Aşık Veysel Blv. No:3, Melikgazi	3552439	3873132	33	9
+Çilek Odası	Soğanlık Yeni Soğanlik D-100 Kuzey Yanyol NO:42 H:OFİS-21 34870, Kartal	2919508	4091198	33	9
+Odak Restorant	Cumhuriyet Myd. No:1, Ayvalık	2669178	3931768	1	9
+Odak Optik	Ata Cad, Ata Cd. No:117, Balçova	2705872	3838844	33	9
+Odak Optik	Teşvikiye Cd. 28/B, Şişli	2899166	4105163	33	9
+3 Odalar	Eskiçeşme Mah.Osman nuri bilgin cadesi, Şapel Sk. No:24, Bodrum	2741657	3703051	4	9
+Ziraat Odası	Idol KBB Hastanesi yanı, 506. Sk. No:11 kat 1, Merkezefendi	2908021	3778245		9
+Ziraat Odasi	Vatan Cd. 14/A, Sincan	3257933	3996118		9
+Odak Koleji	Çizgi Sokak 10, Silivri	2824668	4108115	10	9
+Emlak Odası	Büyükdere Caddesi & Altan Erbulak sokagı Birlik Apt. No:7, Şişli	2900250	4106759		9
+Odak Gıda	Kocatepe Mh. Mega Center Toptan Ticaret Merkezi A-Blok No:1464-1465, Bayrampaşa	2889183	4105138		9
+Odak Sitesi	"Pendik, Menekşe Sok, Yenişehir"	2930113	4092619	4	9
+Gantlokoda Odası	Profesör Muammer Aksoy Bulvarı 5, Şehitkamil	3736998	3706808		9
+Gantlokoda Odası	Profesör Muammer Aksoy Bulvarı 5, Şehitkamil	3737960	3706449		9
+19 Oda Bozcaada	20 Eylül Cd. no:43, Bozcaada	2606870	3983511	4	9
+Assos 3 Oda	Alan Meydanı N:15, Ayvacık	2633477	3949291	4	9
+Marmaris Şoforler Odasi	Sariana Mahallesi, Marmaris	2827703	3685634		9
+Odabasi Music Center	1754 sokak 22/1 Fazılbey caddesi Aksoy mahallesi Karşıyaka/İZMİR	2710962	3845502	10	9
+Selçuk Ticaret Odası	2006. Sk. No:4, Selçuk	2737145	3795205		4
+Bodrum Ticaret Odası	No:30, Bodrum	2743772	3704167		4
+Bodrum Ticaret Odası	Atatürk Bulvarı 148, Bodrum	2741205	3703969		9
+Odak Grup Emlak	Kıbrıs Şehitleri Caddesi 345, Bodrum	2741531	3703885		9
+Odak Grup Emlak	Kıbrıs Şehitleri Caddesi 345, Bodrum	2740843	3704113		9
+Söke Ticaret Odası	Yıldırım Sokak 22, Söke	2740634	3775378		9
+Aydın Eczacı Odası	Efeler Mah., Fidanlık Sok. No:16	2782847	3784062		9
+Milas Ziraat Odası	19 Mayıs Blv. No:95/1, Milas	2775525	3733684		9
+Bodrum Şoförler Odası	Kıbrıs Şehitleri Caddesi 109, Bodrum	2742187	3827275		9
+Aydın Ticaret Odası	Posta Cd, Efeler	2786626	3784670		9
+Çine Ziraat Odası	234. Sk. No:21, Çine	2805945	3761405		4
+Gönen Ticaret Odası	10. Sokak 7, Gönen	2765006	4010952		9
+Balıkesir Ticaret Odası	4. Sokak, Altıeylül	2788826	3964777		9
+Bursa Eczacı Odası	Odunluk Mah Akademi Cad. No:8 Bursa Akademik Odalar Birliği, Nilüfer	2899721	4020692		9
+Tekirdağ Eczacı Odası	Cumhuriyet Meydanı Sahil İş Merkezi No:2 Kat:3, Süleymanpaşa	2751852	4097776		9
+Çorlu Ziraat Odası	Mergup Şinik Sk. No:1, Çorlu	2779553	4116254		9
+Fitaş Oda Hotel	İstiklal Cd, Beyoğlu	2898232	4103598	4	9
+Denizli Terziler Odası	834. Sokak, Merkezefendi	2908658	3777563		9
+Haymana Ziraat Odası	Ankara Cd. NO:112/B, Haymana	3250560	3944036		9
+Odabaşı Müzik Merkezi	Mutlukent Mahallesi Mutluköy Sitesi 1952.sokak No:16 (Ümitköy PTT, Çankaya	3270661	3989650	10	9
+Adana Ticaret Odası	Turhan Cemal Beriker Blv. No:132, Seyhan	3531198	3699283		9
+Adana Yorgancılar Odası	23007. Sokak 4, Seyhan	3532972	3698361		9
+Adana Tabip Odasi	81101. Sk. No:10, Çukurova	3531068	3704494		4
+Kocaeli Sanayi Odası	Kocaeli Sanayi Odası, Fuar içi İzmit-Kocaeli	2994653	4074997		9
+Ankara Matbaacılar Odası	İ.O.S.B. Matbaacılar Sitesi 559 Sok No:2 Yenimahalle	3276509	3999705		9
+Sakarya Odak Eğitim	Gökçe Sk. No:1 D:101, Adapazarı	3039052	4077627	10	9
+Ticaret Ve Sanayi Odası	Sadri Artunç Cd. No:1, Safranbolu	3268274	4124949		9
+Gaziantep Ticaret Odası	Mehmet Emin Kılıçkale Caddesi 14, Şehitkamil	3737276	3706507		9
+Gaziantep Sanayi Odası	İstasyon Cd. No:43, Şehitkamil	3737949	3707124		9
+Of Ticaret ve Sanayi Odası	4, Sulaklı Mahallesi Yıldız Sokak No:2 K:3, Of	4026889	4094749		9
+İdil Ziraat Odası	Alanya Cd. No:25, İdil	4188571	3734384		9
+TMMOB Insaat Muhendisleri Odasi	Bayraktepe Sk. No:22, Odunpazarı	3049706	3975753		9
+TMMOB Maden Muhendisleri Odasi	Ufuk Apt, 154. Sk. No:6 D:1, Bornova	2721515	3846387		9
+Kumluca Ticaret ve Sanayi Odası	Yeni Mahalle. Ahmet Ali Ağa Bulvarı. No:84, Ahmet Ali Ağa Blv, Kumluca	3028359	3635938		9
+Alanya Esnaf Ve Sanatkârlar Odası	Şekerhane Mah Berberoğlu Sokak No:6/ 1-2 No:6/ 1-2, Alanya	3200032	3654487		9
+Mersin Deniz Ticaret Odası	İsmet İnönü Bulvarı 49, Yenişehir	3461499	3678386		9
+Gaziemir Esnaf Ve Sanatkarlar Odası	12/1. Sk. No:1 D:102, Gaziemir	2712807	3832165		4
+Bergama Ticaret Odası Lokali	Ulucami Mah. Büyük Alan Mevki, Bergama	2718041	3912561	10	9
+İzmir Optisyen Gözlükçüler Odası	ÜRÜN İŞHANI, 452. Sk. No:102 NO:9 KAT:1, Konak	2712980	3841594	33	9
+Demirci Kahveciler Esnaf Odası	Cami Atik Mahallesi Birlik Caddesi Belediye Pasajı No:48, Demirci	2865456	3904482		9
+Susurluk Esnaf ve Sanatkarlar Odası	Milli Kuvvetler Caddesi 30A, Susurluk	2815742	3991253		9
+Muğla Şoförler ve Otomobilciler Odası	İkizler Sk, Menteşe	2836655	3721653		9
+Yeminli Mali Musavirler Odasi	BAOB Yerleşkesi, Akademi Cd No:8 A3 Blok Kat:3, Nilüfer	2899537	4020806		9
+Yeminli Mali Musavirler Odasi	İstiklal Cd. NO:146, Beyoğlu	2897590	4103131		9
+TMMOB Makina Mühendisleri Odası	TMMOB Binası, 561. Sk. No:4 Kat:2, Pamukkale	2908556	3777884		9
+TMMOB Makina Mühendisleri Odası	KIZILCIKLI MAHMUT PEHLİVAN CD, Altın Sk. NO:1 KAT:3, Tepebaşı	3051110	3977755		9
+Bursa Akademik Odalar Birligi	Akademi Caddesi 8, Nilüfer	2899758	4020742	24	9
+Corlu Ticaret Ve Sanayi Odasi	Şehitler Cd. No:6, Çorlu	2783695	4114897		9
+Istanbul Kantinciler Esnaf Odasi	Büyük Reşitpaşa Cd. No:4 No:18 Kat:3, Fatih	2895926	4101123		9
+Beysehir Ziraat Odası Baskanlıgı	Isparta Çevre Yolu Caddesi 715, Beyşehir	3173630	3768563		9
+PİYano GenÇ Odasi Konya	Cihanpınar Sk. No:37, Selçuklu	3251184	3791499	33	9
+Tmmob Jeoloji Muhendisleri Odası	Ahmet Yılancioğlu İşhanı, Yücelti Sokak 2A, Uşak	2940435	3867991		9
+Bozüyük Ticaret Ve Sanayi Odası	Orgeneral Hüseyin Kıvrıkoğlu Caddesi 12, Bozüyük	3003703	3990680		9
+Ticaret Odası Düğün Salonları	İki Eylül caddesi, Tepebaşı	3051778	3977441		9
+Akşehir Ticaret ve Sanayi Odası	32810 Sk No:10, Akşehir	3141532	3836014		4
+Kadınhanı Ziraat Odası Başkanlığı	Irmak Sokak 6, Kadınhanı	3221680	3823808		9
+Karaman Ticaret ve Sanayi Odası	Alparslan Türkeş Bulvarı 2, Karaman	3322307	3716747		9
+Karaman Mali Müşavirler Odası	9. Sokak 2, Karaman	3322032	3718364		9
+Ozel Odak Tip Merkezi	Pınar Mahallesi Ali bozdoğanoğlu Bul Ali Harman Apt. Altı, No:10/A, Seyhan	3528791	3701284	5	9
+Nevşehir Ticaret ve Sanayi Odası	Nevşehir	3470550	3861811		4
+Mimarlar Odasi Adana Subesi	Reşatbey Mh 62009 Dk No 4 Baskın Apt Zemin Kat, Seyhan	3532904	3699466		9
+Talas Belediyesi Şeffaf Oda	Mevlana Mahallesi, Cemilbaba Caddesi, Kocasinan	3556350	3870528		9
+TMMOB Şehir Plancıları Odası	Atatürk Blv Bulvar Apartmanı D:219/7, Çankaya	3285838	3990502		9
+Yalova Esnaf ve Sanatkarları Odası	NO:6, Sefabey Cd, Yalova	2927389	4065749		9
+Düzce Ticaret ve Sanayi Odası	Süleyman Kuyumcu Cd. No:13, Düzce	3115946	4084005		9
+Tosya ŞOfÖRler Esnaf Odasi	100. Yıl Caddesi 46, Tosya	3404121	4101326		9
+Kilis Ticaret ve Sanayi Odası	Orgeneral Safter Necioğlu Bulvarı 10, Kilis	3713698	3671066		9
+Bafra Ticaret ve Sanayi Odası	Tekel Caddesi 46, Bafra	3590115	4156521		9
+Erfelek Ziraat Odası Başkanlığı	Cumhuriyet Caddesi 1, Pazarcık	3729188	3748721		9
+Tokat Ticaret ve Sanayi Odası	Gazi Paşa Caddesi 4, Tokat	3654967	4031308		9
+Tokat Ticaret ve Sanayi Odası	Gazi Paşa Caddesi 4, Tokat	3655201	4031694		9
+Terme Ziraat Odası Başkanlığı	Lise Sokak 39, Terme	3697370	4121199		9
+Sinop Ticaret Ve Sanayi Odasi	Dizdaroğlu Sokak 5, Sinop	3515148	4202591		9
+Kars Ticaret ve Sanayi Odası	Karadağ Caddesi 1, Kars	4309288	4060579		9
+Edirne Esnaf ve Sanatkarlar Odaları Birliği	Cumhuriyet Cd. No:16, Edirne	2655248	4167247		9
+Manavgat Ticaret ve Sanayi Odası MATSO	5578. Sk, Manavgat	3142716	3678230		4
+Izmir Ticaret Odası Ilkogretim Okulu	4319. Sokak 1d, Bornova	2719563	3842092	10	9
+İzmir Esnaf ve Sanatkarlar Odaları Birliği	Şehit Polis Fethi Sekin Caddesi 60, Konak	2713346	3842576		9
+Izmir Otel Pansiyon Ve Iscileri Odası	1364. Sokak 2, Konak	2714058	3842252	4	9
+Yenice Soforler Ve Otomobilciler Esnaf Odası	Yenimahalle, Yenice	2725793	3992942		9
+Manisa Esnaf ve Sanatkarlar Odalari Birligi	9 A, Dumlupınar Cd, Şehzadeler	2743034	3861315		9
+RE/MAX Odak Gayrimenkul Danismanligi	Kocaali Sk. No:1 D:1 Daire 7, Küçükçekmece	2878710	4103765		9
+Konya Esnaf ve Sanatkarlar Odalari Birligi	Nişantaş Mahallesi Metehan Caddesi Esnaf Sarayı Sitesi, No:4 Kat:2, Selçuklu	3248493	3787624		9
+Bursa Esnaf ve Sanatkarlar Odalar Birligi	1. Kader Sokak 7, Yıldırım	2908295	4019237		9
+Ankara Oto Sanatkarları Esnaf Odası	Uzayçağı Cad. Ayik İş Merkezi, Yenimahalle	3274839	3998307	33	9
+Makina Muhendisleri Odasi Zonguldak Subesi	Gazi Paşa Cd. No:19, Zonguldak	3178879	4145499		9
+Iskenderun Ticaret ve Sanayi Odası Lisesi	722. Sk, İskenderun	3615692	3655629	10	4
+TMMOB Mimarlar Odasi Gaziantep Subesi	Gazi Muhtar Paşa Blv, Şehitkamil	3736980	3706648	1	9
+Nizip Şoförler ve Otomobilciler Esnaf Odası	Cumhuriyet Cd. No:57, Nizip	3778986	3700626	33	9
+Sanliurfa Elektrikciler Ve Radyo Teknisyenleri Odasi	Adalet Cd. U5 B Blok kat:4 no: 10, Haliliye	3880048	3715743		9
+Kızıltepe Şoförler ve Otomobilciler Esnaf Odası	Atatürk Sokak 10, Kızıltepe	4058492	3719174		9
+Erzincan Esnaf ve Sanatkarlar Odaları Birliği	Erzincan	3949247	3974728		4
+TMMOB Mimarlar Odası Trabzon Şubesi	Halkevi Cd. No:41, Ortahisar	3972798	4100736		9
+Fatso - Fatsa Ticaret ve Sanayi Odası	Kumru Korgan Caddesi 18A, Fatsa	3748734	4103541		9
+Torbalı Ticaret Odası 80. Yıl Ortaokulu	3536. Sk. No:29, Torbalı	2735103	3815209	10	4
+Tekirdağ Serbest Muhasebeci Mali Müşavirler Odası	Süleymanpaşa	2757310	4098597		4
+TMMOB Kimya Mühendisleri Odası İstanbul Şubesi	Caferağa Mahallesi General Asım Gündüz Caddesi Yeğiner Apt. B Blok, Kadıköy	2902852	4098703		9
+Denizli Serbest Muhasebeci Mali Müşavirler Odası	552. Sk. No:9, Pamukkale	2908682	3778043		4
+Nevşehir Serbest Muhasebeci Mali Müşavirler Odası	Fatih Sultan Selim mahallesi 50. yıl caddesi Nevşehir	3471955	3861466		9
+Ankara Umum Otomobilciler ve Şoförler Esnaf Odası	Çankaya Ünv	3282986	3993221		9
+Yalova Serbest Muhasebeci ve Mali Müşavirler Odası	Cumhuriyet Cd. Karizma Alışveriş Merkezi NO:3/27, Yalova	2927045	4065792		9
+İMEAK Deniz Ticaret Odası Kocaeli Şubesi	bostan sokak, Körfez	2975374	4077314		9
+İMEAK Deniz Ticaret Odası İskenderun Şubesi	Atatürk Blv. No:47/1 Kat:4, İskenderun	3617044	3659156		9
+Giresun Serbest Muhasebeci Mali Musavirler Odasi	Stadyum Cadde Evleri, 59 Nolu Sok C Blok No:29/3, Giresun	3843718	4088982		9
+VAN YYÜ Dursun Odabaş Tıp Merkezi	Yüzüncü Yıl Üniversitesi Kampüsü, Tuşba	4329780	3857534	6	9
+Izmir Kuaforler Manikurculer Ve Guzellik Salonu Isletmecileri Odasi	Gazi Osman Paşa Blv. Niyazi Ersoy İş Merkezi No:61 K:2 D:109, Konak	2713745	3842168	33	9
+Lüleburgaz Elektrik Elektronik ve Yapı Sanatları Esnaf Odası	Hasan Ağa Çeşme Sk. No: 2D, Lüleburgaz	2735389	4140955		9
+İstanbul Radyo Pikap Teyp ve Tv Tamircileri Odası	Recep Yazıcıoğlu Sokak 12, Fatih	2894854	4100837		9
+Çilek Odası	Şenlikköy Mah. Eski Edirne Asfaltı Sk E-5 Yolu Üzeri Florya Ofis Park, Bakırköy	2878522	4098539	33	9
+Çilek Odası	Şehit Fethi Akyüz Caddesi 6, Sivas	3702802	3974261	33	9
+Odak Optik	Anadolu Caddesi no:951D, Çiğli	2706468	3849206	33	9
+Odak Kirtasiye	İbrahim Gökçen Blv. 9/A, Şehzadeler	2742743	3861217	33	9
+Ziraat Odasi	Şenkal Sk. No:1, Süleymanpaşa	2749394	4096297		9
+Odalüx Mobilya	Mümin Gençoğlu Cd. No:17, Osmangazi	2898831	4023341	33	9
+Odak PCB	Örnek Mh. Alkop Sanayi Sitesi B-2 Blok No:3-4, Esenyurt	2864182	4107348	33	9
+Odak Hastanesi	Sümer Mah. No : 18, 20100 Merkez/Denizli, Merkezefendi	2909022	3778977	6	9
+Odabaşı Makina	Hüosb 1. Cadde, Elazığ	4003748	3807293		9
+Odak Apart Otel	Anafartalar Caddesi 166, Ayvalık	2676287	3920452	4	9
+Uzunköprü Ziraat Odası	Yayalar Caddesi 14, Uzunköprü	2668242	4126949		9
+Uzunköprü Ziraat Odası	Yayalar Caddesi 14, Uzunköprü	2668741	4126682		9
+TMMOB Mimarlar Odası	Mahallesi, Kemankeş Cd. No:31, Beyoğlu	2897807	4102332		9
+Antalya Kuaförler Odası	814. Sokak 21, Muratpaşa	3070652	3691068		9
+Alanya Şoförler Odası	Şoförler Odası Sokak 5, Alanya	3198467	3655511		9
+Manavgat Ziraat Odası	Antalya Caddesi 19, Manavgat	3144316	3678672		9
+Torbalı Ticaret Odası	Aydın Cd. No:74, Torbalı	2735442	3817995		9
+Bergama Ticaret Odası	Atatürk Blv. No:98, Bergama	2716588	3910430		9
+Söke Ziraat Odası	Kurtuluş Cad. No:42, Söke	2740780	3774929		9
+Bayındır Ticaret Odası	Atatürk Cd. No:46, Bayındır	2764768	3821974		9
+Buldan Ziraat ODASI	10. Sokak, Buldan	2883036	3804280	2	9
+Odalıdam Peynirkuyu KÖYÜ	peynirkuyu Köyü, SUSURLUK-BALIKESİR	2800555	3981772	1	9
+Bursa Elektronikçiler Odası	Yuvam, İnönü Cad. No:113 İşhanı Kat.2, Osmangazi	2907148	4018968		9
+Tekirdağ Tabip Odası	Vali Konağı Cd, Süleymanpaşa	2750924	4097328		9
+Kırklareli Ziraat Odası	No:, Uzun Sk. No:20, Kırklareli	2721978	4173556		9
+Sotto Odayeri Restoran	Selçukbey Sk. No:27, Eyüpsultan	2885472	4123708	1	9
+İstanbul Dişhekimleri Odası	Cumhuriyet Caddesi 203, Şişli	2898723	4104828		9
+Burdur Tas Oda	Şekerci Sokak, Burdur	3028890	3771708	2	9
+Denizli Elektronikçiler Odası	kocayaka işhanı, kat 4 no 98, Merkezefendi	2908354	3778660		9
+Tepebaşı Ziraat Odası	Dumluçay Sk. No:6, Tepebaşı	3053271	3979491		9
+Sorgun Ziraat Odası	Sorgun	3519874	3980880		3
+Ankara Mobilyacılar Odası	Çalım Sk. No.27, Altındağ	3290240	3995981		9
+Gebze Ticaret Odası	Kavak Cd. No:3, Gebze	2943995	4080381		9
+Sakarya Kasaplar Odası	Küpçüler Mahallesi erenler	3042918	4075619		9
+Sakarya Eczacı Odası	Küçük Osman Sokak 27, Adapazarı	3040462	4077573	6	9
+Akçakoca Ziraat Odası	Hüseyin Yanmaz Caddesi 13B, Akçakoca	3112613	4108923		9
+Akçakoca Ziraat Odası	Hüseyin Yanmaz Caddesi 13B, Akçakoca	3112505	4108692		9
+Tokat Eczacı Odası	Gop Bulvarı 30. Sokak 6, Tokat	3655116	4031248		9
+Çarşamba Meslek Odaları	Dr. Ata Gritli Cd. No:16, Çarşamba	3672703	4119936		9
+Suluova Ziraat Odası	Atatürk Blv. No:205, Suluova	3564438	4083614		9
+Dereli Ziraat Odası	Celal Müdür Cd, Dereli	3844935	4073717		9
+Van Smmm Odasi	Zübeyde Hanım Caddesi 25, İpekyolu	4338964	3850068	24	9
+Çanakkale Ticaret ve Sanayi Odası	Organize Sanayi Bölgesi, Bursa Yolu 7. Km, Çanakkale	2646245	4015726		9
+Bayramiç Ziraat Odası Başkanlığı	Baliğ Sk. No:8, Bayramiç	2661301	3980933		9
+Elmalı Esnaf ve Sanatkarlar Odası	1. Göçmen Sokak 4, Elmalı	2991878	3673898		9
+Kupa Genç Odası Antalya	Aspendos Blv. No: 76/D, Muratpaşa	3074176	3688901	33	9
+Balçova Esnaf ve Sanatkarlar Odası	Eğitim Esnaf Odası Binası Sokak No: 18, Özkavruk Sk. No:13 D:1, Balçova	2705844	3839104		9
+Buca Esnaf Ve Sanatkarlar Odasi	Koşu Yolu Cd No: 65/2, Buca	2715146	3838826		9
+Aliaga Esnaf Ve Sanatkarlar Odasi	İstiklal Cad. Abdülağa İş Hanı No:64 D:14, Aliağa	2697254	3880121		9
+İzmir Oto Tamircileri Odası	2830. Sk. 24-1, Konak	2717974	3843097	33	3
+Biga Ticaret ve Sanayi Odası	İstiklal Caddesi 16, Biga	2724483	4023020	33	9
+Bodrum Esnaf Ve Sanatkarlar Odası	Çarşı Mahallesi Atatürk Caddesi, Dr. Ekrem Uslu Çk. No:2, Bodrum	2743300	3703480		9
+Aydın Veteriner Hekimleri Odası	Kurtuluş Çine Cad, 1959. Sk. No:29 D:1, Efeler	2784023	3784647	33	9
+Manisa Kahveciler Esnaf Odası	1817. Sokak 93, Şehzadeler	2743028	3861252		9
+Salihli Ticaret Ve Sanayi Odası	15. Sokak 2, Salihli	2814130	3848665		9
+Kuyucak Esnaf ve Sanatkarlar Odası	Turunç Sk. No:8, Kuyucak	2846168	3791356		9
+Konur Hastanesi 203Nolu Oda	Zübeyde Hanım Caddesi 12/1, Osmangazi	2902028	4020517		9
+Ticaret ve Sanayi Odası ilkokulu	Zübeyde Hanım Sokak 40, Lüleburgaz	2736928	4140398	10	9
+Küçükçekmece Esnaf ve Sanatkarlar Odası	İstanbul Cd. No:2, Küçükçekmece	2877123	4099155		9
+Hayrabolu Ticaret ve Sanayi Odası	ticaret ve sanayi odası, Tekirdağ Cd. No:14, Hayrabolu	2710735	4121259		9
+Kupa Bebek & Genç Odasi	Çorlu	2781470	4115394	33	3
+Luleburgaz Ticaret Ve Sanayi Odası	İnönü Caddesi 11/a, Lüleburgaz	2734979	4140754		9
+Odan Kız Öğrenci Yurdu	Mahallesi, Miroğlu Sk. No:15-17, Üsküdar	2903084	4102007	4	9
+Kantinciler Esnaf Odasi Anaokulu	65/4. Sokak 1, Zeytinburnu	2889787	4099024	10	9
+Eyüpsultan Alibeyköy Şoförler Odası	Silahtarağa Cd. 175 B, Eyüpsultan	2894236	4106875		9
+Ticaret Odası İlköğretim Okulu	Yeniçeri Sokak 3, Kağıthane	2900558	4108761	10	9
+Bozkir Ziraat Odasi Baskanligi	Demirasaf Mah. Eski İl Özel İdaresi Binası Kat:2 Hükümet Konağı, Bozkır	3225016	3719088		9
+Odak Optik Saat Lens	Yapıcı İş Merkezi E Blok No:9, Karatay	3250679	3787048		9
+Çamlıca Ticaret Odası İlkokulu	Cihangül Sk. Çamlıca Mahallesi Cihangül Sokak No:4, Tepebaşı	3046437	3977884	10	9
+Seyitgazi Ziraat Odası Başkanlığı	Çarşıiçi Caddesi 11, Seyitgazi	3069585	3944410		9
+Emirdağ Ticaret Ve Sanayi Odasi	Konya Caddesi 2, Emirdağ	3114903	3901727		9
+Alpu Ziraat Odası Başkanlığı	Alpu, Odunpazarı	3052488	3977264		9
+Çumra Ticaret ve Sanayi Odası	Hıdır Sk. No:2/1, Çumra	3278231	3757167		9
+Adana Ticaret Odası Restoran.Atosev	"Dilberler Sekisi, Özdemir Sabancı Bulvarı 1", Çukurova	3532733	3702990	1	9
+Gölbaşı Esnaf ve Sanatkarlar Odası	278. Sk. No:4, Gölbaşı	3280740	3979052		3
+Kaman Ticaret ve Sanayi Odası	101. Sokak 28A, Kaman	3372489	3935816		9
+Ankara Minibüsçüler Esnaf Odası	Hisar Parkı Cad. Karabey İş Hanı K:3-4, Ulus/ismetpaşa, Altındağ	3285956	3994156		9
+Kocaeli tosb sanayi odası	Çayırova	2941020	4086372		3
+Derince Esnaf Ve Sanatkarlar Odası	Çeşme Sk. No:9/1 kat:1, Derince	2983162	4075670		9
+Bolu Ziraat Odası Başkanlığı	Turna Sk. No:21, Bolu	3161231	4072460		9
+Bolu Ziraat Odası Mağaza	İhtiyaroğlu Sk No:26, Bolu	3161047	4073091		9
+Lajivert Genç Odası Bolu	410 Sk No:25/A, Bolu	3158586	4073467	33	3
+Sungurlu Ticaret ve Sanayi Odası	Alparslan Türkeş Caddesi 5, Sungurlu	3437522	4016227		9
+Çorum Ticaret ve Sanayi Odası	Fuar Cd. No:2, Çorum	3497249	4055937		9
+Kocaeli Esnaf Odaları Birliği	Körfez Sokak 51, İzmit	2994220	4076288		9
+Mimarlar Odası Sakarya Temsilciliği	Yılmazer Mimarlık, Kayın Sokak 13, Adapazarı	3039670	4077917		9
+Devrek Ticaret ve Sanayi Odası	Eski Mahalle Zonguldak Asfaltı Cadde No:1, Devrek	3196171	4122640		9
+Mimarlar Odası Hatay Şubesi	Kurtuluş Caddesi 64, Antakya	3616376	3619955		9
+Odabaşı 75. Yıl Ortaokulu	Ekinci Mahallesi İnönü Bulvarı Okul cad. No:5, Antakya	3614432	3623519	10	9
+Reyhanlı Ticaret ve Sanayi Odası	Reyhanli	3656977	3625519		3
+Zile Ticaret ve Sanayi Odası	Adnan Menderes Caddesi 50, Zile	3586872	4029400		9
+Zile Ticaret ve Sanayi Odası	Adnan Menderes Caddesi 50, Zile	3587550	4029334		9
+Zile Ticaret ve Sanayi Odası	Adnan Menderes Caddesi 50, Zile	3589042	4030238		9
+Suluova Ticaret ve Sanayi Odası	Atatürk Bulvarı 219, Suluova	3563881	4084109		9
+Terme Ticaret ve Sanayi Odası	Dumlupınar Sokak 28, Terme	3697594	4120890		9
+Caycuma Ziraat Odası Baskanlıgı	Saray Sokak 3, Çaycuma	3207428	4142954		9
+Siverek Ticaret ve Sanayi Odası	Cumhuriyet Caddesi 2, Siverek	3931806	3775418		9
+İnebolu Ticaret ve Sanayi Odası	Kaşifbey Caddesi 28, İnebolu	3376093	4197916		9
+Tarihi Sarıçiçek Köy Odaları	Sarıçiçek Köyü	3985567	4044369	32	9
+Ordu Mali Müşavirler Odası	Karadeniz Caddesi 2, Altınordu	3789474	4097918		9
+Giresun Ticaret ve Sanayi Odası	Sultan Selim Mah. Taşbaşı Sok. No: 4, Giresun	3838446	4091896		9
+Muş Ticaret ve Sanayi Odası	Cengiz Topel Caddesi 3, Muş	4148933	3873397		9

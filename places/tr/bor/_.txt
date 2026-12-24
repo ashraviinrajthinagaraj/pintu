@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_64_75 3_54_74 3_58_77 3_65_79 3_55_80 3_84_76 3_59_80 3_74_73 3_58_73 3_57_81 3_58_81 3_58_82 3_54_76 3_57_82 3_80_77 3_59_82 3_60_81 3_53_76 3_55_78 3_56_82 3_86_79 3_53_77 3_56_74 3_55_82 3_59_78 3_72_73 3_56_76 3_53_78 3_61_73 3_70_73 3_63_82 3_67_82 3_61_79 3_60_75 3_74_82 3_53_79 3_59_81 3_69_75 3_61_75 3_73_82 3_83_75 3_54_75 3_57_76 3_54_82 3_58_75 3_62_81 3_52_80 3_63_73 3_61_82 3_55_75 3_70_77 3_69_73 3_55_79 3_70_74 3_67_79 3_77_74 3_53_83 3_68_76 3_54_77 3_63_81 3_74_74 3_58_80 3_60_72 3_65_80 3_79_81 3_57_80 3_71_77 3_72_74 3_72_72 3_69_77 3_54_79 3_55_76 3_73_75 3_74_76 3_86_81 3_60_79 3_55_81 3_51_80 3_52_79 3_52_78 3_52_81 3_53_81 3_52_83 3_53_82 3_67_77 3_75_81 3_55_83 3_56_73 3_54_80 3_55_73 3_54_73 3_57_73 3_59_72 3_62_73 3_78_80 3_58_72 3_60_73 3_78_77 3_71_74 3_88_75 3_64_72 3_65_72 3_64_73 3_65_73 3_67_72 3_68_73 3_80_75 3_74_79 3_56_75 3_81_82 3_54_78 3_54_81 3_76_81 3_55_74 3_62_82 3_55_77 3_57_77 3_56_78 3_56_77 3_57_78 3_56_80 3_56_79 3_80_81 3_86_77 3_61_77 3_57_79 3_73_80 3_59_74 3_82_75 3_76_75 3_60_76 3_54_83 3_56_83 3_77_75 3_59_77 3_61_74 3_60_74 3_63_75 3_63_74 3_59_75 3_65_75 3_65_77 3_71_81 3_64_76 3_58_76 3_81_81 3_58_78 3_59_76 3_58_79 3_62_77 3_62_78 3_63_78 3_63_77 3_62_76 3_72_82 3_63_76 3_64_79 3_60_78 3_61_78 3_65_78 3_65_76 3_66_74 3_68_75 3_67_75 3_67_76 3_68_77 3_71_73 3_68_78 3_66_78 3_67_78 3_69_79 3_70_78 3_66_79 3_64_83 3_60_80 3_61_81 3_63_80 3_62_80 3_66_80 3_69_81 3_69_80 3_64_81 3_65_82 3_66_82 3_68_82 3_71_72 3_73_72 3_71_79 3_71_80 3_72_80 3_72_81 3_72_77 3_71_83 3_73_74 3_70_81 3_74_80 3_64_82 3_75_73 3_76_76 3_75_75 3_79_74 3_80_73 3_78_75 3_81_74 3_78_79 3_81_75 3_79_76 3_67_83 3_66_83 3_65_83 3_69_83 3_70_84 3_68_83 3_69_82 3_81_77 3_81_79 3_81_76 3_77_81 3_82_82 3_79_82 3_78_82 3_75_82 3_80_80 3_76_80 3_76_79 3_82_74 3_82_79 3_84_74 3_85_78 3_86_78 3_88_79 3_86_74 3_86_76 3_83_81 3_83_82 3_85_82
+Bordo	Atatürk Cd. No: 30, Silivri	2824352	4107219	1	9
+Borekchi	450. Cadde No: 4/A, Çankaya	3288334	3987858	33	9
+Sarıyer Börekçisi	Atatürk Cd. 32/A, Ula	2832622	3705742	33	9
+Vidin Börekçisi	Altın Sk. No:1/2, Urla	2677013	3832582	33	9
+Bulent Borekcilik	Mithat Görgün Cd. No:2/c, Alanya	3199780	3655142	1	9
+Bulent Borekcilik	Hoca Ahmet Yesevi Blv No:57, 34265, Sultangazi	2887434	4110006	33	9
+Bülent Börekçilik	Plaj Cd. No:50, Karasu	3069255	4109890	33	9
+Bora Hotel	Atatürk Cd, Datça	2768806	3672279	4	9
+Borsa Tantuni	1202. Sk. No:4, Yenişehir	3461120	3678323	1	4
+Levent Börek	Süleyman Vahit Caddesi 45b, Yüreğir	3534126	3698421	1	9
+Dildade Börek	Adnan Menderes Blv. 45 A, Efeler	2784464	3784342	33	9
+Chef Börek	Aydın, Türkiye, Didim	2726767	3737357	2	9
+Forum Bornova	372. Sk. No:75, Bornova	2721093	3845045	19	4
+Port Bornova	372/23 Sk. No:10, Bornova	2720957	3844812	1	4
+Nissan Borovalı	Ankara Cd. Yanyolu NO:85, Bayraklı	2718827	3845128	33	9
+Avrupadent Bornova	Sakarya Cd. No:1/C, Bornova	2719921	3846012	6	9
+Aslı Börek	Gazi Cd. No: 1/3, Üsküdar	2903639	4102352	2	9
+Börekçi Şevket	Kurtuluş Cd. 168B, Yıldırım	2908286	4019013	33	9
+Bordo İletişim	Atatürk Cd. 39/76, Osmangazi	2906532	4018306	33	9
+Çengelköy Börekçisi	İMALAT & SATIŞ ŞUBESİ Çengelköy Mahallesi Prof. Dr. Beynun Akyavaş, Üsküdar	2907099	4105198	33	9
+Cengelkoy Börekçisi	Çengelköy Cd. No:41 D:41, Üsküdar	2905453	4104940	33	9
+Boris'in Yeri	Ördeklibakkal Sok. No:9, Fatih	2896421	4100396	1	9
+Bağdat Börek	Cemre Sok. No:12, Kadıköy	2904028	4098390	33	9
+Rumeli Börekçisi	Abdullahağa Cd. No: 13, Üsküdar	2904360	4104329	33	9
+Elde Börek	Ihlamurdere Cd. 23/A, Beşiktaş	2900310	4104424	1	9
+Borusan Oto	Sarıyer Caddesi 77	2904742	4112011	33	9
+Borusan Oto	Cemal Gürsel Cd No:158, Tarsus	3508057	3697725	33	9
+Borusan Holding	Yusuf Ziya Paşa Köşkü, Baltalimanı Hisar Caddesi 5, Sarıyer	2905655	4108915		9
+Borusan Contemporary	Perili Köşk, Baltalimanı Hisar Caddesi 5, Sarıyer	2905666	4108914	21	9
+Mostar Börek	Yeşiltepe Sk. No: 28 D:E, Odunpazarı	3051412	3977367	33	9
+Börekci Rıza	Saydam Cd. 61B, Seyhan	3532551	3698106	3	9
+Erciyes Börek	2268. Sk. No:1 No: 2, Yenimahalle	3275003	3999516	33	4
+Crossfit Boran	Hikmet Sk. no:8, Maltepe	2913709	4093531	24	9
+istek Börek	Yalnız Selvi Cd. No:8/b, Kartal	2920976	4091332	33	9
+Börekle Kurtköy	Selçuklu Cd. No:33/1, Pendik	2929162	4092000	33	9
+Özbaylar Börek	Şht. Gasan Güller Cd, Adapazarı	3041146	4076729	33	9
+BORA Reklam	Faruk Benli Sk no:3, Serdivan	3037363	4077334		9
+Sembol Börek	Kutlukent Blv. No:143/1, Tekkeköy	3642821	4123252	33	9
+Dadya Bora Otel	KARAINCIR MEVKI NO:411, Datça	2779432	3676535	4	9
+levent börekçilik antalya	07985, Konyaaltı Cd, Antalya	3065195	3688004	33	9
+Toyota Plaza Boranlar	Yeni Mahalle G.m.k Bulvarı, 33174. Sk. NO:1, Mezitli	3453924	3675569	33	9
+macfit Point Bornova	Bağburnu Mevkii, 4174. Sk No:4, Bornova	2721012	3842991	24	9
+MediaMarkt Point Bornova	Point Bornova AVM, 4174. Sk D:84	2721086	3843079	33	9
+Bornova Oto Aksesuar	534. Sk. No: 23/B, Bornova	2721672	3846803	33	4
+Bornova Buyuk Park	Pizza Tomato, Süvari Caddesi 15/B, Bornova	2721702	3846287		9
+Chp Bornova Ilce	Fevzi Çakmak Caddesi 22, Çiğli	2721879	3846502		9
+Sephora Forum Bornova	AVM MALL, 372. Sokak, Forum Bornova No:75	2721082	3844987	33	9
+Bornova Semt Kahvesi	33/1. Sk. No:6/A, Bornova	2722326	3846837		4
+Toyota Plaza Borovalı	286/10. Sk No:2, Bayraklı	2718903	3845143	33	4
+Fes Spa Bornova	Ankara Cd. Yanyolu No:108, Bornova	2720064	3845524	33	9
+Nejat Usta Bornova	Evka 3 Mah.129/11, Sanayi Sitesi No: 35 4, Bornova	2725049	3846302	1	9
+Tekirdağ Börek Hürriyet	Çandarlızade İbrahim Paşa Cd. No:105 D D:2, Süleymanpaşa	2755930	4099026	33	9
+Borusan Oto Avcılar	Firuzköy Blv. No: 21, Avcılar	2871652	4099256	33	9
+Boran Etli Ekmek	ZİYA GÖKALP MAH. ATATÜRK CADDESİ, Dolapdere Sanayi Sitesi GİRİŞİ, Başakşehir	2880918	4107598	1	9
+Kuhinja Boşnak Böreği	İzzettin Çalışlar Cd. No:36/C, Bahçelievler	2887042	4100110	33	9
+Datassist Bordro Servisi	Bankalar Cad. Bozkurt Han No:3 Kat:1-2, Beyoğlu	2897471	4102364		9
+Istanbul Ticaret Borsası	Zahire Borsası Sokak 3, Fatih	2897352	4101560		9
+Erdem Boşnak Börekçisi	Şht. Kamil Balkan Cd. 69/A, Bayrampaşa	2889294	4106361	1	9
+Serdar Bora Bayraktaroğlu	Teşvikiye mah. Maçka Cad. Erhan apt, No:16 D:5, Şişli	2899450	4104809		9
+Levent Börek Mecidiyeköy	Büyükdere Caddesi 95A, Şişli	2900130	4106686	2	9
+Borsa İstanbul Ortaokulu	Itır Sk. No:12, Selçuklu	3251020	3796448	10	9
+Esozcanlar Cig Borekcisi	Kıbrıs Şehitleri Cd. No:16 D:C, Odunpazarı	3051961	3977143	1	9
+Bizim Börekçilik Ziyapaşa	Ziyapaşa Kasım Gülek Bulvarı Nadirler Apt, D:109/A, Seyhan	3532292	3701558	33	9
+Borsos Tennis Team	Tugay Yolu Cd. No:4, Maltepe	2915390	4091543	24	9
+Borusan Next - Samandıra	Bilim Cd. No:2, Sancaktepe	2922960	4097560	33	9
+Lila Pasta ve Borek	Bahçelievler 1. Cd. No:7, Çorum	3496673	4055291	33	9
+Samsun Ticaret Borsası	Yeni Mahalle 839.Sokak No:120/1 Canik/SAMSUN, İlkadım	3629312	4127498		9
+Meshur Sariyer Borek Simitevi	40/a, Yener Ulusoy Blv, Muratpaşa	3070042	3689233	33	9
+Borusan Oto Bodrum Jaguar	Atatürk Blv. No:214/1, Bodrum	2737200	3705598	27	9
+Akbank Özkanlar Bornova Şubesi	Mustafa Kemal Cd. No:112/A, Bornova	2720531	3846173	12	9
+Swatch Forum Bornova Mall	38/H 372. Sokak, İzmir	2721095	3845049	33	9
+Fors-Et Bornova Subesi	33. Sk. No:49, Bornova	2722459	3846932	1	4
+ibis Styles İzmir Bornova	No:282/2 Sokak No:11, Bornova	2719184	3845069	4	9
+Bornova Doğa Veteriner Polikliniği	220. Sk. 7/A, Bornova	2720405	3845774	33	4
+Bornova Metro Otobüs Durağı	Kazım Dirik Mah, Bornova	2721379	3845901	30	9
+Park Bornova Outlet Center	Ankara Cd. No:192, Bornova	2724689	3845687	19	9
+Mektebim Koleji Bornova Kampüsü	1237/4 sokak no:2 Naldöken mah, Bornova	2725657	3845944	10	9
+Nazilli Ticaret Borsasi Otel	Hürriyet Cd No: 448, Nazilli	2832550	3788413	4	9
+Küçük Ev Çi Börek	Ziya Gökalp Sok. No:40 D:B, Fatih	2893436	4101115	33	9
+Borusan Oto Vadi Jaguar	Selçuklu Cd. No:10, Kağıthane	2897373	4110217	33	9
+Hışım Börek ve Pide Cafe	Sultan Selim Cd. No:63, Kağıthane	2900006	4109064	2	9
+Gemlik Göçmen Börekçisi Gemlik	Denirsubaşı mahallesi İskele caddesi 4 Gemlik Börekçisi	2915542	4043165	33	9
+Hocaoğlu Cafe Restoran Börek	Gazi Paşa Cd. No:50, Pendik	2923412	4087758	33	9
+SAC İÇİ Boşnak Böreği	1. Cd. Organize Sanayii Bölgesi No:57, İnegöl	2951049	4009024	33	9
+Beykoz Pide ve Börek Salonu	Hacı Alibey Sk. No:1, Beykoz	2909264	4113419	1	9
+SMS Metal Plastik Boru A.Ş	Atatürk Bl. No: 346/1, Tekkeköy	3645683	4122475		9
+Espressolab Trabzon Bordo Mavi	Halkevi Cd. No: 12, Ortahisar	3972729	4100627	2	9
+Radisson RED Izmir Point Bornova	4174. Sk, Bornova	2720995	3842999	4	4
+Bornova Belediyesi Veteriner İşleri Müdürlüğü	7405. Sk. No:40/2, Bornova	2725364	3843338	33	4
+Ziraat Bankası Bornova/İzmir Şubesi	Kazımdirik Mahallesi Mustafa Kemal Caddesi No: 17 A 35100 Bornova, İzmir	2721641	3846500	12	9
+Bornova Ağız ve Diş Sağlığı Merkezi	293/1. Sk No:2, Bayraklı	2718235	3844966	5	4
+Egegöz Eye Hospital, Bornova Izmir	77. Sk. No:2, Bornova	2722144	3846482	6	4
+Bornova Cem Bakioglu Anadolu Lisesi	126. Sokak 3, Bornova	2724790	3846600	10	9
+Nilüfer Borsa İstanbul Fen Lisesi	Erdoğan Binyücel Cd. No:33, Nilüfer	2899179	4019659	10	9
+Ismail Polat Baklava ve Adana Boregi	Şht. Selim Ayaydın Cd. No:8, Bahçelievler	2882602	4101504	33	9
+Vezirogulları Börek Ve Baklava Güveç Salonu	Muhtar Camii Sokak 4, Eyüpsultan	2891795	4107519	33	9
+Istanbul Doyum Borek Pasta Cafe	Mücahitler Cd. No:246 D:G, Seyhan	3529332	3702182	2	9
+Borçka Gözde Toplantı & Düğün Salonu	Hopa yolu üzeri küme evleri, Borçka	4166976	4136481		9
+Meliha Hanim Su Boregi ve Ev Lezzetleri	Burgaz Yolu No:24, Datça	2768483	3673372	1	9
+Tavuk Dünyası İzmir Bornova / Forum Avm	Kazımdirik Mahallesi Sanayi Caddesi No:75, İzmir	2721050	3845000		9
+29 Mayıs Okulları Bornova Fen Lisesi	116/7. Sk, Bornova	2723086	3846941	10	4
+Iste Manti's Manti Cesitleri ve Çi Borek	Tuz Pazarı Sk. No:8, Osmangazi	2906676	4018378	3	9
+Borusan Oto Corlu Mini Yetkili Servisi	İstanbul Caddesi No:39-41 E-5 Karayolu Üzeri, Çorlu	2786283	4114262	33	9
+Borsa İstanbul 24 Kasım Anadolu Lisesi	49028 Sokak No:2, Seyhan	3526870	3700392	10	9
+Borusan Oto Balgat BMW Yetkili Satıcısı Ve Yetkili Servisi	Ehlibeyt Mahallesi Mevlana Bulvari, Ankara	3281371	3989523		9
+Borusan Oto Esenboğa BMW Yetkili Satıcısı Ve Yetkili Servisi	Balıkhisar Mahallesi Özal Bulvari, Ankara	3297457	4008773		9
+Börekcim	Bucak Sk. 54/A, Mamak	3289346	3993375	33	9
+BörekÇiğ	62003. Sokak 5, Seyhan	3532968	3699377	1	9
+Borşen	Dudullu Organize Sanayi Bölgesi 3. cadde no:20 Ümraniye	2917660	4099324		9
+Sarıyer Börekçisi	Barbaros Cad, Çerkezköy	2799069	4128778	33	9
+Sarıyer Börekçisi	Bağdat Cad. No:126/A, Kadıköy	2904568	4097839	33	9
+Sarıyer Börekçisi	Ayazağa Cendere Cd. 109/C, Sarıyer	2898735	4110919	33	9
+Sarıyer Börekçisi	Servi mahallesi atatürk bulvarı asude apartmanı no 49/E, Kütahya	2998761	3942244	33	9
+Sarıyer Börekçisi	Hatboyu Caddesi 16, Tuzla	2929975	4084373	1	9
+Sarıyer Börekçisi	Prof. Dr. Ali Nihat Tarlan Cd No:246, Ataşehir	2910919	4096944	33	9
+Sarıyer Börekçisi	Bostan ci muhtarlığı karsisi, Bostancı Mahallesi Kitapçı Mehmet, Kadıköy	2909615	4095433	1	9
+Sarıyer börekçisi	Dumlupınar Sk, Dörtyol	3622346	3683659	33	9
+Bülent Börekçilik	Hürriyet Cd. No:20, Kepez	3065967	3690096	1	9
+Bülent Börekçilik	Mevlana Caddesi Vatan Bilgisayar ve BP Karşısı Yüksekalan mah., Muratpaşa	3071539	3689338	33	9
+Bülent Börekçilik	4. Sokak 7, Kuşadası	2726501	3785740	1	9
+Bülent Börekçilik	Atatürk Blv. 38 A, Efeler	2783413	3785038	1	9
+Bülent Börekçilik	Millet Cd, Melikgazi	3548943	3871930	1	9
+Bulent Borekcilik	İstanbul Caddesi 25C, Yalova	2927296	4065581	1	9
+Bülent Börekçilik	Akyazı Caddesi 14, Ataşehir	2914221	4097949	1	9
+Bordo Bina	Sakızlı Çeşme Sk. No:64, Çanakkale	2640635	4014516		9
+A Börek	Cumhuriyet Cd, Edremit	2674453	3956788	33	9
+Bora Turizm	İnönü Caddesi Çirozlar Apartmanı. No 96 Kat, 1, Keşan	2663201	4085169		9
+Edirne Börekçisi	Talat Paşa Caddesi 103, Edirne	2656582	4167011	1	9
+Hayrabolu Börekcisi	No:, Tekirdağ Cd. No:2, Hayrabolu	2710685	4121363	33	9
+Boran mobilya	Ambarlar mahallesi no:29 Ağullu Kaş	2965065	3619881	33	9
+Üstündağ börek	662. Sokak 26, Muratpaşa	3069450	3690294	1	9
+Sultanahmet Börekçisi	Hacı Kadriye Apt, Cebesoy Cd. No:53 D:53, Muratpaşa	3071390	3688146	33	9
+Saray Börekçisi	Kıbrıs Şehitleri Cd. No:8, Osmangazi	2907142	4019334	33	9
+Levent Börekçilik	Sirkeci Saat Evi, Hamidiye Caddesi 11, Fatih	2897346	4101588	1	9
+Bornova Optik	159. Sk. No: 38/A, Bornova	2721305	3846354	33	4
+Pub Borsa	Muzaffer İzgü Sk. No: 12, Konak	2714267	3843766		9
+Meshur Borekci	İsmet Paşa Caddesi 138B, Altınordu	3789231	4097894	33	9
+Gocmen Borekcisi	Tuğrul Cd. No:1, Körfez	2978652	4076077	33	9
+Hamurkar Börek	Kıbrıs Cd. No:23, Nazilli	2832694	3791579	1	9
+Şakran Böreği	Namık Kemal Cad. Yenişakran No:65/2, Aliağa	2706622	3888760	33	9
+Bornova Otel	4178/1. Sk. No:14, Bornova	2720566	3842944	4	4
+Bortar Group	6089 Sk No.4, Bornova	2723165	3842844		4
+Borel Elektrik	1203/4. Sokak 5/1, Konak	2716651	3842930	33	9
+Tatlıdil Börek	4061. Sk. No:2 D:A, Bornova	2720998	3843526	33	4
+Bornova Akademi	Bornova Akademi, Gediz Caddesi 20	2720981	3846202	10	9
+GYM Bornova	Mustafa Kemal Cd. No:39, Bornova	2721435	3846411	24	9
+Gürtat Bornova	Mustafa Kemal Cd. 34/A, Bornova	2721597	3846523		9
+ING Bornova	Mustafa Kemal Cd. No:38/1, Bornova	2721592	3846495	12	9
+Bornova Sahne	83. Sk. no:18, Bornova	2721908	3846349		4
+Bornova Balık	Sakarya Cd. No94, Bayraklı	2718213	3845622	1	9
+Tatimren Bornova	Ankara Cd. No:255/A, Bornova	2721374	3845896	2	9
+Öncü Bornova	166. Sk. 12/A, Bornova	2721391	3845935	3	4
+Bira Born	Süvari Cd. No: 73/b, Bornova	2721173	3845994		9
+Asli Borek	Florya Cd. 42/B, Bakırköy	2879457	4098280	33	9
+Aslı Börek	Milas Cd. No:1, Başakşehir	2881082	4106802	2	9
+Asli Borek	Lati Lokum Sk. No:2 D:1, Şişli	2899452	4106710	33	9
+Asli Borek	Bayar Cd. Emintaş Sitesi D:26, Kadıköy	2908416	4097937	33	9
+Aslı Borek	Şemsettin Günaltay Caddesi 28, Kadıköy	2909554	4095915	33	9
+Saray Borek	Adnan Menderes Bulv./2015 Sok. No:1/B, Efeler	2784382	3784499	1	9
+Mugla Borekcisi	A, feyyaz özsoy caddesi No 32/B, Menteşe	2828323	3713697	33	9
+Izmir Borekcisi	21. Sk, Akhisar	2783440	3892730	33	4
+Cafe de Börek	Namık Kemal Cd. No:15, Ödemiş	2798055	3823238	2	9
+Borsa Restaurant	Vaniköy Caddesi 16, Üsküdar	2899061	4104749	1	9
+Börekçi Şevket	İnönü Cad, Osmangazi	2908419	4021332	33	9
+Sariyer Borek	Çandarlızade İbrahim Paşa Cd, Süleymanpaşa	2755857	4099000	1	9
+Boris Hotel	Namık Kemal mh. Tonguç baba cd, Haramidere Yolu No:84, Esenyurt	2868931	4100867	4	9
+Ortaköy Börekçisi	Bahçe Yolu Cd. No:26, Esenyurt	2868070	4103099	33	9
+Borusan Otomotiv	Firuzköy Bulvarı No: 21 34320 Avcılar/ İstanbul	2871667	4099252	33	9
+Bora Plastik	Petrol Ofisi Cd. No:11, Avcılar	2869869	4099036		9
+Boranet bilgisayar	Alparslan Caddesi 19, Küçükçekmece	2878234	4098710	33	9
+Deniz Börek	Cemil Meriç Sk. 29/A, Üsküdar	2903423	4102723	33	9
+allı börek	Nisbetiye Cd No:116 D:B, Beşiktaş	2903657	4108164	33	9
+Boşnak Börekçisi	D 59850, Çetin Emeç Blv. No:142 D:144, Çorlu	2783246	4114849	1	9
+Garaj Börekçisi	Nazırlar Cd. No:15, Saray	2792202	4144172	33	9
+Elibol Börek	Mimar kemalettin mah, Büyük Haydarefendi Sok. No14/A, Fatih	2896388	4100867	2	9
+Maya Börek	5/A, Fahrettin Kerim Gökay Cd, Kadıköy	2903793	4099411	33	9
+Borusan Sanat	İstiklal Caddesi 160A, Beyoğlu	2897549	4103037	21	9
+Emek Börek	Kamer Hatun Cd, Beyoğlu	2897649	4103461	33	9
+Mastanli Borekcisi	100. Yıl Cd No:14, Bayrampaşa	2888889	4107063	33	9
+Arı Börek	Göktürk Merkez İstanbul Caddesi Artell Forum Çarşısı, D:38/15, Eyüpsultan	2888353	4117949	2	9
+Beer Borsa	Şair Nedim Cd. No:47, Beşiktaş	2900128	4104409		9
+Öykü Börek	Mecidiyeköy Yolu Cd. 6/B, Şişli	2899413	4106704	33	9
+Çengelköy Börek	Körfez Cd. No:2, Beykoz	2906699	4108298	33	9
+Borpark Otel	Kocaalan Cd. No:17, Emet	2925635	3934297	4	9
+KW Borsa	Kanuni Sultan Süleyman Blv 18/AA D:1, Çankaya	3270489	3986980		9
+Sular Börekçisi	Atatürk Caddesi & Sular Yolu 95/B, Seyhan	3532111	3700287	33	9
+Bor Ogretmenevi	Mahallesi, Doğan Baran Cd. No:2/1, Bor	3456417	3790749	4	9
+Boroğlu Sigorta	1544. Cd. No:93/B, Etimesgut	3263343	3994862		4
+Bizim Börekçilik	Şehitler Bulvarı No: 85 D:p, Çukurova	3530078	3704443	33	9
+Bora Bıçakları	Büyüksanayi 1.Cadde Oktay Pasajı 48/20 İskitler, Altındağ	3284217	3994724	33	9
+Börekçioğlu Pastanesi	Prens Mikasa Cd. No:08, Kaman	3372485	3935880	33	9
+boray Organization	Atatürk Bulvarı 83, Çankaya	3285442	3992227		9
+Börek Merkezi	2. Vatan Cd. 215/B, Yıldırım	2909552	4020684	33	9
+Diplomalı Börekçi	İnönü Cad. No:322, Osmangazi	2908074	4020675	33	9
+Cafe Borges	Pilavoğlu Han, Koyunpazarı Sokak 64, Altındağ	3286412	3993713	2	9
+Maksutbey Borekcilik	Atatürk Cd. No:35, Gebze	2943230	4079654	33	9
+Küçükyalı Börekçisi	Bağdat Cad. No:177 D:60, Maltepe	2911250	4094525	33	9
+Crossfit Boran	Sidar Sokak 10C, Maltepe	2912788	4092953		9
+Uslu Börek	Kayışdağı Uslu Caddesi 51/A, Ataşehir	2914494	4098141	33	9
+Bilgisayar Borsası	Uzayçağı Cad Köşem İş Merkezi No:138/10, Yenimahalle	3274986	3998043	33	9
+Afs Boru	1468. Cadde 153, Yenimahalle	3274274	3999707	33	9
+Pasha börek	İOSB Mah. 1470. Sk. Prestij İş Merkezi No:10, 1122. Cd. 40/2, Yenimahalle	3273458	3999276	2	9
+Börekçi Ahmet	701. Sk. No:151, Hendek	3073616	4079870	33	4
+Sembol Börek	19 Mayıs Gençlik Cd. No:2, Canik	3636671	4127197	33	9
+Samsu Borek	Odunpazarı Caddesi 40, İlkadım	3633208	4127088	1	9
+Boreas Butik Otel	5003. Sk. No:6, Çeşme	2637044	3829278	4	4
+Meshur Sariyer Borekcisi	Mustafa Kemal Blv. No:5, Fethiye	2912536	3662381	33	9
+Meşhur Sarıyer Börekçisi	İstanbul Cd. No:22, Bakırköy	2887597	4097847	33	9
+meşhur sarıyer börekçisi	İslice Sk. NO 4/B, Uşak	2940535	3867892	33	9
+Meşhur Sarıyer Börekçisi	Cumhuriyet mahallesi Adnan Kahveci Caddesi, Özge Sk. 118/A, Kartal	2922676	4090070	1	9
+Meşhur Sarıyer Börekçisi	Efes Sk. No:54 D:A, Çekmeköy	2919280	4102034	3	9
+Çanakkale Ticaret Borsası	Atikhisar Cad. No:108, Çanakkale	2643579	4014970		9
+Düzenli Börek Evi	Plaj Cd. No:17, Çanakkale	2640203	4014085	33	9
+Edirne Ticaret Borsası	Büyükdöllük Yolu Üzeri Sokak 7, Edirne	2656364	4171207		9
+Borina Yacht Club	Kizkumu Cafe, Döşeme Küme Evler 98, Marmaris	2812999	3676302	4	9
+Bee çi börek	Bee çi börek, 999. Sk. No:5/3, Konyaaltı	3063971	3687247	33	9
+Bora Diş Deposu	Piri Reis Cd. 24A, Muratpaşa	3068280	3688778		9
+Meşhur Fethiye Börekçisi	Dispanser Cd. No:24, Fethiye	2911349	3662284	2	9
+SadoBaklava Börek Belek	Turizm Cd, Serik	3105305	3686419	33	9
+Menekşe Börek Mantı	A.Sönmez, Menekşe Börek Mantı, 19 Mayıs Caddesi Apt. D:30, Muratpaşa	3071299	3687798	1	9
+Levent Börek Erdemli	Kayıkçıoğlu Restaurant arpaçbahşiş, Erdemli	3435546	3664255	1	9
+Yürü Börek ve Künefe	Silifke Cd. No:184 D:E, Yenişehir	3461272	3678765	33	9
+Su Börekçisi Fatmazel	2228. Sokak 1, Yenişehir	3456591	3677869	1	9
+Mersin Ticaret Borsası	154. Cadde 12, Akdeniz	3465855	3681481		9
+Bornova Anadolu Lisesi	Ord. Prof. Dr. Muhiddin Erel Caddesi 15, Bornova	2722087	3844707	10	9
+Nezirler Boşnak Börekçisi	3. Sk. No: 34A, Buca	2718392	3838499	1	4
+Tarsus Ticaret Borsası	3294 Sok No:1, Tarsus	3492834	3691969		9
+Sini Ev Böreği	Arap Hasan Mh, İnönü Cd. No:199/E, Karabağlar	2711633	3840298	33	9
+Çıtır Çıtır Börek	Öğretmenler Mah, Burhaniye	2693396	3948829	33	9
+Point Bornova AVM	4174. Sk No: 84, Bornova	2721061	3843047	19	4
+AKTİF Fitness - Bornova	Fatih Sultan Mehmet Caddesi 48, Bornova	2719833	3846233	24	9
+Tas Çorba Bornova	Mustafa Kemal Cd. No:114/C, Bornova	2720504	3846167	1	9
+Profiterolcü Nilda Bornova	Mustafa Kemal Cd. No:115 D:C, Bornova	2720518	3846135	33	9
+ROYAL İNN Bornova	5173. Sk. no:64, Bornova	2720124	3843916	4	4
+Deniz Tatar Borekcisi	Birleşmiş Milletler Cd. 46-1, Konak	2712786	3841136	1	9
+Tarihi Kemeralti Borekcisi	Anafartalar Cd. No:93, Konak	2713194	3841837	33	9
+Gandi'nin Yeri Bornova	Kazım Dirik Mah Yüzbaşı İbrahim Hakkı Caddesi No:179/A-183/A, Bornova	2720716	3846527	1	9
+Bornova Vergi Dairesi	Mustafa Kemal Cd. No:77, Bornova	2720998	3846270		9
+VakıfBank Bornova Şubesi	Kazım Dirik Mahallesi Mustafa Kemal Caddesi 29/A, Bornova	2721524	3846452	12	9
+Banco Bornova Mağaza	554. Sk. No:5, Bornova	2721543	3846502	33	4
+Burger Street Bornova	Trademark Studio Bornova, 367/8 Sk No:5/G	2720218	3845102	3	9
+Bornova Hükümet Konağı	Mustafa Kemal Cad, Bornova	2721951	3846643		9
+Snoop Lounge - Bornova	372/32. Sokak 8, Bornova	2720876	3844761		9
+Gürmar Bornova Mağazası	3. Sk. No: 3 D:B, Bornova	2722014	3846690	17	4
+Gürmar Bornova 2	Kazım Karabekir Cd. No:38, Bornova	2722238	3846471	17	9
+Eskişehir Çi Börek	269. Sk. No:32/A, Bayraklı	2719424	3845674	1	4
+Bornova Askeri Gazinosu	Bornova	2721535	3846035	1	4
+Ege sini börek	No:, Okul Sk. No:39, Bornova	2725342	3844521	33	9
+Bodrum Börek Evi	Türkkuyusu Mahallesi Reşat Öncü Caddesi, 1810. Sk. No:1, Bodrum	2743279	3703937	33	9
+Bora Sürücü Kursu	Bayar Cd. No:48-50 B, Kadıköy	2909628	4097195	10	9
+Manisa Ticaret Borsası	Borsa Caddesi 20, Şehzadeler	2743522	3861274		9
+Dr. Bora Özcan	1 Anafartalar Mah. Kitap Saray Aralık Sk. No: 6 ( Kitap Sarıyı Yanı ), Şehzadeler	2743224	3861628	6	9
+Borfiz Fizik Tedavi	No:, İzmir Cd. No:106, Kemalpaşa	2740542	3843229	5	9
+Borsa Et Lokantasi	Tenekeciler Sk. No:12, Turgutlu	2770905	3849987	1	9
+Arıcıoğlu Ev Böreği	Adnan Menderes Bulvarı 152, Çine	2805918	3760778	3	9
+İkizler Pasta & Börek	Uğur Mumcu Blv. No:7, Nilüfer	2890034	4021989	33	9
+Erdek Bortaçina Apart	27. Sk, Erdek	2778270	4041504	4	4
+Sesa Marmara Boru	56. Sk. No:76, Nilüfer	2893760	4020535	33	4
+Akay Cig Borekcisi	Dökmeciler Sok, Bakırcılar Çarşısı No:5, Osmangazi	2906057	4018499	1	9
+Börekçi Sezgin Usta	Yunuseli Blv 15/A, Osmangazi	2901506	4024555	1	9
+Börekçi Sabri Usta	Süleyman Demirel Blv No:14, Başakşehir	2879450	4108008	33	9
+Mekan Börek Cafe	Esenyurt	2864907	4103390	2	4
+Tarihi Çemberlitaş Börekçisi	Tonguç Baba Cd. No:44/A, Esenyurt	2869038	4100502	1	9
+Cadde Börek Pide	Doğan Araslı Blv, Esenyurt	2868489	4102600	33	9
+Bora Yayıncılık Dağıtım	Merkez Mahallesi, Prof. Mustafa Nevzat Pisak Caddesi, No: 11/1, Bahçelievler	2882055	4101568	10	9
+Bortom Coffee Company	Cennet mahallesi 1, Yıldırım Sk. no:11/A, Küçükçekmece	2878061	4099055	2	9
+ANIL Börek Cafe	Hürriyet Cd, Büyükçekmece	2853908	4100771	33	9
+Hayrabolu Ticaret Borsası	Kahya Mah. Prof.Dr. Erhan Tabakoğlu Cad. No:1, Hayrabolu	2711119	4120955		9
+Kırklareli Ticaret Borsası	Babaeski Yolu 42, Kırklareli	2721518	4171981		9
+Eskişehir Çiğ Börek	Yakut Sk. No:9, Bakırköy	2887201	4097887	1	9
+Dilim Börek Beylikdüzü	Anadolu Cd. No:18, Beylikdüzü	2863136	4100310	1	9
+Merter Ipek Borek	Fati̇h Caddesi̇, Güngören	2888449	4101252	33	9
+Öz Sarıyer Börekçisi	Koca Mustafapaşa Cd. No:236/B, Fatih	2892945	4100385	33	9
+Ali Baba Borekcisi	Başvekil Cd. 24/A, Fatih	2893278	4101399	3	9
+Cemil usta börekçi	Büyük Postane Cd. No:40, Fatih	2897381	4101488	1	9
+Hsb Sarıyer Börekçisi	Bağdat Cad. No:218, Maltepe	2912062	4093766	1	9
+Borsam Taşfırın Bahariye	Serasker Cd. No:78, Kadıköy	2902698	4098960	1	9
+Yepita Bosnak Borekcisi	Rüştü Sarp Caddesi 27, Maltepe	2911751	4094986	33	9
+Hünkar Pide ve Börek	Selmani Pak Caddesi & Tembel Hacı Mehmet Sokak No:4, Üsküdar	2901759	4102479	3	9
+Chef Börek Ünalan	Ayazma Cd. No:123/A, Üsküdar	2906982	4100357	2	9
+Safran Börek & Cafe	Hekimsuyu Cd. No:64/A, Gaziosmanpaşa	2890740	4108013	33	9
+Balcioglu pasta börek	Çobançeşme Cd. no:5, Kağıthane	2897222	4108134	33	9
+Levent BÖREK 4.Levent	Cem Sultan Caddesi 2A, Kağıthane	2900647	4108707	1	9
+Sarıyer Metro Börekçisi	Lala Paşa Sokağı No:9 D:C, Kağıthane	2900618	4108685	33	9
+Furkan Sarıyer Börekçisi	Türbe Çeşme Sk No:9, Sarıyer	2905685	4116931	33	9
+Denizli Ticaret Borsasi	Kayalık Cd. Uluçarşı İş Merk D:3, Pamukkale	2908632	3778253		9
+Seda Cig Borek	İstasyon Cd. No:37/A, Tepebaşı	3050957	3977955	1	9
+Es İnci Börek	Prof. Dr. Yılmaz Büyükerşen Bulvarı 53, Tepebaşı	3051096	3978402	33	9
+Efsane Borek and Cafe	İstiklal Cd. No:32, Tepebaşı	3050790	3979330	2	9
+Eskişehir Ticaret Borsası	Borsa Blv No:21, Odunpazarı	3055639	3976738		9
+Karaman Ticaret Borsası	Abdullah Sabri Ülgen Caddesi 2, Karaman	3322022	3719437		9
+Borsa Anadolu Lisesi	Borsa Cad, Seyhan	3531790	3700678	10	9
+Bor Şen Mobilya	D330 No:113, Bor	3457557	3791421	33	4
+TC Bor Belediyesi	Sokubaşı Mahallesi, Belediye Cad. 51700 Bor/Niğde	3455828	3789942		9
+Adana Ticaret Borsası	Atatürk Cad, Seyhan	3532498	3699349		9
+Osmanlı Börek Evi	Ahi Mesut Blv 258/B, Sincan	3257898	3995197	33	9
+Nazar Borek & Cafe	Müze Caddesi 30, Nevşehir	3483149	3864345	1	9
+Metro Sariyer Borekcisi	Uluğ Sk, Kocasinan	3549385	3872256	2	9
+Hâsbihâl Börek Cafe	Şht. Cüneyt Yıldız Cd. No:248, Gürsu	2918299	4020017	2	9
+MAYA'lı börek & cafe	Ankara Yolu Caddesi 582, Yıldırım	2915050	4019364	2	9
+PEPA Boşnak Böreği	23 Nisan Caddesi 74A, Pendik	2923765	4087840	33	9
+Pendik Merkez Borekcisi	Akasya Sokak 27D, Pendik	2923146	4087977	3	9
+Başçarşıja Börek Evi	Başkent Cd. No:5, Pendik	2922813	4089117	1	9
+Yağma Hasan Börekçisi	Atatürk Cd. No : 69, Karamürsel	2961602	4069390	33	9
+Daglayan Borek Cafe	Fevzipaşa Caddesi 42, Ataşehir	2911720	4097912	1	9
+Asya Börek Kafe	Alemdağ Caddesi 5, Ümraniye	2908421	4102433	2	9
+Ülkü Bora Ortaokulu	Gümüşpınar ATATÜRK CAD, Kızılçam Sk. NO:14/1, Kartal	2920035	4091670	10	9
+Nefis Pide Börek	Atatürk Cd. No:159, Kartal	2920827	4091788	3	9
+Bulent Borek Kurtkoy	"Millet Cad Lens Istanbul Projesi, Dükkan No:218 Yenisehir", Pendik	2931281	4092810	1	9
+Boracan Sürücü Kursu	Metro Turizm, Ankara Caddesi 355, Pendik	2930169	4091470	10	9
+Tarihi Han Börekçisi	100. Yıl Blv 18/A, Yenimahalle	3274726	3996587	33	9
+Airport Börek Evi	Pursaklar	3291896	4005516	33	4
+Has Baklava Börek	Dr. İlhan Gürel Cd. No:25, Çorum	3496286	4057094	33	9
+Chef Börek Hendek	Osman Gazi Caddesi 29, Hendek	3073807	4079299	1	9
+Samsu Borek 56lar	İstiklal Cd. No:162 D:F, İlkadım	3634165	4128022	33	9
+Samsu Börek Denizevleri	Alaçam Cd. No:8/1, Atakum	3630799	4132610	1	9
+Çay Börek Tatlı	İsmet Karaokur Blv, Onikişubat	3689599	3758470	2	9
+İzol Börek Akkent	400 Nolu Cadde 82A, Şahinbey	3737806	3701498	1	9
+Kemer Alti Börekçisi	263. Sk. No:11, Haliliye	3880398	3717249	33	4
+Çiçek Börek Salonu	Gazi Cad, Elazığ	3921762	3867530	1	9
+Diyarbakır Ticaret Borsası	Bağlar	4013106	3791636		4
+Üstad Börek & Baklava	İskenderpaşa Mah. Taksim Cad, Limonlu Sk. No:7, Ortahisar	3973164	4100443	33	9
+Levent Börek Trabzon	Mahallesi, Devlet Sahil Yolu Cd. NO:511-B, Ortahisar	3967088	4099519		9
+Ordu Ticaret Borsası	Süleyman Felek Cd. No:101, Altınordu	3788186	4098333		9
+Van Ticaret Borsası	Erciş Yolu, Tuşba	4336859	3851741		9
+Gunaydin Borek Saracilar Caddesi	No:, Saraçlar Cd. No:180, Edirne	2655332	4167327	33	9
+E T H E M B E Y BÖRek	935. Sokak 4A, Konyaaltı	3063892	3687465	1	9
+Meşhur Antalya Serpme Börekçisi	Gazi Mustafa Kemal Blv. No:66, Konyaaltı	3063038	3686881	33	9
+Club Boran Mare Beach	Club Boran Mare Beach, Kemer	3056291	3666691	4	9
+Yigit Serpme Borek Salonu	"Sanayi Karakolu Ateşli Silahlar Birimi, 703. Sokak 5A", Muratpaşa	3069832	3690973	1	9
+Realty World Borsa Gayrimenkul	İsmail Cem Cd no 45/A, Muratpaşa	3073608	3687911		9
+Levent Börek & Cafe Alanya	Alanya Oba Mahallesi	3204780	3654332	2	9
+Kırım Çiğ Börek ve Manti	İnönü Cd. No:589 D:1c, Konak	2709213	3839507	1	9
+Bora Karasu Kurs Merkezi	Mahallesi, Polat Cd. No:178, Karabağlar	2710142	3839501	10	9
+Yayla Gevrek and Borek Firini	1080. Sk. No:14A, Buca	2718065	3839346	33	4
+Tavuk Dünyası Point Bornova	Yeşilova Mahallesi 4174/4. Sokak No:, İzmir	2721000	3843070	1	9
+BigChefs İzmir Point Bornova	Point Bornova AVM, Yeşilova Mahallesi, 4174. Sokak No:84 Z-25	2721074	3843082	1	9
+Sbarro - Poınt Bornova Avm	Yeşilova Mah. 4174. Sok. No:84 Point, Bornova	2721041	3843126	1	9
+Bilnet Okulları Bornova Kampüsü	6240/5. Sk No: 2, Bornova	2721080	3843972	10	4
+Kırım Çiğ Börek Mantı	Konak	2712708	3841196	1	4
+Tatar Börekçisi Mehmet Usta	384. Sk. 52 B, Konak	2712723	3841140	1	4
+Bornova 3. Notary Office	Fatih Cd. No:105/1 J Çamdibi, Bornova	2718031	3842814		9
+Özel Bornova Gülbebeğim Anaokulu	911. Sk. No:46, Bornova	2719381	3847510	10	4
+Border Genclik ve Spor Klubu	5499/1. Sk. No:25A, Bornova	2720022	3843510	24	4
+Osman Usta Antalya Borekcisi	853. Sk. No: 13/A, Konak	2713158	3841874	1	4
+Bornova İlçe Emniyet Müdürlüğü	194. Sokak 7, Bornova	2720801	3846161	22	9
+Bornova Kapalı Spor Salonu	Mustafa Kemal Cd. No:68, Bornova	2720833	3846261	24	9
+Ilce Saglık Mudurlugu Bornova	Kızılay Mahallesi Muhtarlığı, 468. Sokak 37, Bornova	2722190	3847103	6	9
+FuzulEv İzmir Bornova Şube	554. Sk. no : 4/A, Bornova	2721556	3846510		4
+Two Amigos Taco Bornova	Süvari Cd. No:12/B, Bornova	2721629	3846375	1	9
+Bornova Atahan Girls Dormitory	364/11. Sk. No:4, Bornova	2720181	3844538	4	4
+Turyap Bornova Çamdibi Temsilciliği	364/1. Sk. no:22/A, Bornova	2720424	3844585		4
+Bornova Sosyal Hizmet Merkezi	1744. Sk. No:19, Bornova	2723200	3844851		4
+MediaMarkt İzmir Forum Bornova	36 372. Sok, Bornova	2721037	3844981	33	9
+Garanti BBVA Bornova Şubesi	2. Sokak 7A, Bornova	2721960	3846709	12	9
+Bornova Aziz Kocaoğlu Stadyumu	Bornova	2726156	3844706	24	4
+Börülce Restaurant Kahvaltı Izgara	Börülce Restaurant, Yaka Cd. No : 29/1, Bornova	2731198	3850776	1	9
+Sini Ev Böreği Baklava	Arda Sk. NO : 60, İzmit	2995994	4076368	2	9
+Istanbul Pide ve Börek Salonu	Atatürk Cd. No:21, Bandırma	2797113	4035365	1	9
+Hasan Efendi Baklava ve Börek	Sanayi Cd. No:788, Osmangazi	2894544	4027121	33	9
+Tekirdağ Börek Pide Salonu	Yeni Sk, Süleymanpaşa	2750899	4097729	33	9
+Asil Pasta Börek Cafe	Ufuk Cd. 70 A, Esenyurt	2866107	4101810	33	9
+Oz Lezzet Borek Salonu	Osmanlı Cd. No:25, Beylikdüzü	2862965	4100584	33	9
+Inci Borek Pide Cafe	Umut Cd. No:24, Bahçelievler	2886241	4101277	1	9
+İnci börek ve unlu mamüller	Balkan Caddesi 14-18, Kırklareli	2722511	4173619	1	9
+Harika Börek Cafe Çerkezköy	Tepe Emlak Konutları, Çorlu	2802696	4126571	2	9
+Borsa Istanbul Spor Tesisleri	Yaşar Doğu Bv No:10, Başakşehir	2880589	4108692	24	9
+Sedan Cafe ve Börek Salonu	Valide Camii Sok. No:9, Fatih	2895164	4100861	2	9
+Tarihi Kasımpaşa Börekçisi 1947	Kasımpaşa Cami Sk. No:15, Beyoğlu	2896815	4103281	33	9
+Meshur Sariyer Borekcisi - Unkapani	Cemalettin Efendi Sk. No:14, Fatih	2896046	4102272	33	9
+AK Etiler Borek ve Pide	2/B Toprak Pasaji Gazi Caddesi Selami Ali Mh, Üsküdar	2903566	4102371	33	9
+Cagri Borek - Pide - Pasta	Rami Kışla Cd. Emintaş Aktoker Sanayi Sitesi No:67, Bayrampaşa	2891192	4104886	33	9
+Osmanlı Börek Ve Pide Salonu	Ayla Algan Sok. No:24, Şişli	2898894	4105080	33	9
+Cagdas Borek ve Pide Salonu	Halaskargazi Cd. No:67, Şişli	2898742	4105151	33	9
+Çengelköy Börekçisi - Çınaraltı Şube	Çengelköy Cd. No:17 D:17, Üsküdar	2905308	4105037	33	9
+Aşkana Çiğ Börek ve Mantı	Metehan Sokak 1, Beşiktaş	2902796	4107092	1	9
+Sarıyer Börek ve Pide Salonu	Şht. Mithat Yılmaz Cd. 15/A, Sarıyer	2905626	4116819	33	9
+Bordo Şarap ve İçki Mağazası	B, Fakülte Cd. No:25, Pamukkale	2909039	3774907	33	9
+Bor Toki Düğün Salonu	Bor Toki 282 Sok	3459209	3793598		9
+Garanti BBVA Bor Şubesi	İstasyon Cd. No:12, Bor	3456007	3789077	12	9
+Nazar Börek Restoran ve Cafe	Karamızrak Sk, Nevşehir	3482191	3864395	1	9
+Lale Börekçilik Hayal Park	Hayalpark ve Sezar Hospital karşısı, Kasım Ener Cd, Çukurova	3529664	3703575	33	9
+Erenler Pasta Börek Cafe	A Block 217/D, 2. Vatan Cd, Yıldırım	2909645	4020740	33	9
+Filinta Börek Pasta Cafe	Teyyareci Mehmet Ali Cd. No:6, Yıldırım	2908723	4018290	33	9
+Şirin Börek & Pide Salonu	Orhantepe mah saraylar caddesi, Kartal	2916607	4091095	2	9
+HSB Sariyer Borekçisi ve Kahvalti	Mustafa Kemal Cd. 22/A, Kartal	2917186	4091243	33	9
+Bora Boşnak Börek Pasta	İstasyon Hatboyu Caddesi Çamlıkent Sitesi 138A, Tuzla	2932179	4082915	33	9
+Payda Börek-Suadiye Şubesi	Emin Ali Paşa Cd. No: 2A, Kadıköy	2908243	4096405	33	9
+Tarihi Sarıyer Börekçisi Erenköy	Erenköy Mah.Şemsettin Günaltay Cad.No:172/A, Kadıköy	2908301	4097296	33	9
+Pepa Boşnak Böreği Erenköy	Şemsettin Günaltay Cd. No: 168 D:170, Kadıköy	2908328	4097237	33	9
+Papağan Mantı Ve Çiğ Börek	Bayar Cad. Hilmi Paşa Sk. No: 42/A7 Kozyatağı, Kadıköy	2909418	4097286	1	9
+Muhteşem Börek ve Pide Evi	Atatürk Cd. 33 B, Maltepe	2913057	4092385	33	9
+Afiyet Gurme Sarıyer Börekçisi	Saray Mahallesi AKSANAYİ SİT 1 KISIM, Site Yolu Sokak NO:61-64, Ümraniye	2911567	4102491	33	9
+İşcanlar Börek Pide Cafe	Selen Sk, Çekmeköy	2922511	4102984	1	9
+CANDAROĞLU pide ve börek salonu	Plaj Cd. No:29/B, Karasu	3069292	4109433	2	9
+Pekara Közde Boşnak Böreği	Kasım Paşa Cd. Caddesi No:16, Serdivan	3036105	4077184	33	9
+Hatay Borsa Istanbul Ilkokulu	Antakya	3614356	3623456	10	4
+Kadirli Paşam Döner and Börek	Devirpaşa Cd. No:22, Kadirli	3609695	3737034	3	9
+Borsan Kablo Elektrik Aydınlatma	Kutlukent Blv. 40/1, Tekkeköy	3643267	4123646		9
+Türkiye Odalar ve Borsalar Birliği İlkokulu	Zübeyde Hanım Cd. No:5, Rize	4052877	4102192	10	9

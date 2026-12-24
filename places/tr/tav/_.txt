@@ -1,0 +1,401 @@
+#3_52_76 3_52_80 3_56_73 3_61_73 3_63_73 3_69_73 3_62_73 3_54_76 3_54_77 3_55_75 3_55_79 3_57_80 3_57_81 3_58_80 3_57_82 3_58_82 3_64_75 3_61_75 3_65_75 3_61_79 3_61_77 3_70_73 3_70_74 3_65_79 3_70_77 3_58_81 3_59_81 3_62_81 3_63_81 3_69_81 3_72_73 3_73_75 3_74_74 3_77_74 3_78_77 3_82_75 3_80_75 3_79_82 3_76_81 3_86_76 3_86_81 3_68_73 3_56_76 3_60_77 3_60_81 3_76_76 3_66_74 3_68_76 3_83_75 3_53_78 3_54_80 3_55_77 3_60_75 3_58_77 3_82_79 3_54_75 3_55_78 3_71_77 3_81_74 3_53_79 3_72_72 3_56_82 3_58_73 3_58_72 3_60_72 3_53_77 3_54_82 3_55_82 3_60_76 3_65_76 3_69_75 3_64_83 3_76_75 3_78_79 3_81_77 3_79_81 3_80_80 3_75_81 3_81_82 3_53_76 3_88_79 3_64_73 3_54_74 3_80_77 3_69_77 3_82_77 3_51_80 3_52_79 3_52_81 3_53_81 3_53_83 3_55_81 3_53_82 3_54_83 3_55_73 3_57_73 3_59_72 3_64_72 3_65_73 3_66_72 3_66_73 3_54_73 3_72_74 3_56_80 3_54_79 3_54_81 3_79_80 3_70_84 3_54_78 3_55_74 3_55_76 3_56_75 3_56_74 3_57_76 3_56_77 3_57_75 3_55_80 3_71_72 3_72_82 3_74_79 3_57_79 3_58_75 3_75_75 3_57_74 3_58_74 3_65_80 3_59_74 3_61_74 3_60_74 3_63_75 3_59_77 3_59_78 3_58_78 3_58_79 3_59_79 3_62_76 3_62_77 3_60_79 3_64_79 3_60_78 3_68_75 3_80_81 3_70_76 3_71_74 3_65_77 3_67_77 3_68_78 3_66_78 3_67_79 3_70_79 3_69_78 3_59_80 3_72_80 3_60_80 3_61_81 3_61_80 3_62_80 3_65_81 3_68_80 3_66_80 3_67_81 3_68_81 3_71_81 3_60_82 3_61_82 3_74_82 3_62_82 3_65_82 3_64_81 3_70_82 3_70_80 3_63_82 3_67_82 3_70_81 3_73_72 3_74_73 3_71_79 3_71_80 3_72_81 3_72_78 3_71_83 3_73_74 3_73_73 3_73_80 3_73_81 3_73_82 3_73_76 3_73_79 3_74_81 3_74_76 3_64_82 3_75_74 3_75_78 3_78_75 3_79_79 3_67_83 3_81_78 3_77_81 3_77_82 3_75_82 3_82_74 3_84_77 3_84_76 3_84_75 3_86_77 3_86_79 3_82_82 3_83_81 3_88_75 3_84_82 3_83_82
+Tavern	A, Hayriye Cd. No:16/A, Beyoğlu	2897932	4103180		9
+Tavusconcept	Abdurrahman Karaa Blv. No:22, Kütahya	2999529	3941972	2	9
+Tavuk Dünyası	1044. Sk. No:11, Çeşme	2637472	3828572	1	4
+Tavuk Dünyası	Cumhuriyet Blv. No:29, Çanakkale	2640382	4014897	1	9
+Tavuk Dünyası	36. Sk. No:35, Marmaris	2827437	3685340	1	4
+Tavuk Dünyası	Atatürk Blv. No:3, Antalya	3066034	3688250	1	9
+Tavuk Dünyası	Tekelioğlu Cd. No:55, Muratpaşa	3075641	3685240	1	9
+Tavuk Dünyası	Atatürk Blv. No:36/B, Alanya	3199692	3654417	1	9
+Tavuk Dünyasi	1. Cd. No:120-133, Yenişehir	3458791	3678545	1	4
+Tavuk Dünyası	8096. Sk No:5/1, Manavgat	3142566	3678087	1	4
+Tavuk Dünyası	Akçay Cd. No:101, Gaziemir	2713473	3833823	1	9
+Tavuk Dünyası	Kıbrıs Şehitleri Cd. No:35, Konak	2714256	3843589	1	9
+Tavuk Dünyası	Westpark Outlet, R. Şevket İnce Mahallesi, 2148/9 Sokak No:4, Bornova	2718000	3848079	1	9
+Tavuk Dünyası	Ali Rıza Efendi Cd. No:4, Yunusemre	2740007	3861636	1	9
+Tavuk Dünyası	Adnan Menderes Blv. 101 A, Efeler	2784574	3783899	1	9
+Tavuk Dünyası	Yeni İzmir Cd No:3 /192, Altıeylül	2789136	3961229	1	9
+Tavuk Dünyası	Atatürk Cd. No:104/E D:E, Nilüfer	2884739	4022538	1	9
+Tavuk Dünyası	Capacity Alışveriş ve Yaşam Merkezi, Fişekhane Caddesi 7, Bakırköy	2887136	4097761	1	9
+Tavuk Dünyası	Cemal Nadir Cd. No:28, Osmangazi	2905960	4018745	1	9
+Tavuk Dünyası	Kıbrıs Şehitleri Cd. No:64, Osmangazi	2906017	4019696	1	9
+Tavuk Dünyası	İstanbul Cd. No:487, Osmangazi	2905447	4026880	1	9
+Tavuk Dünyası	Haramidere Cd. 33/A, Beylikdüzü	2865913	4100953	1	9
+Tavuk Dunyasi	Ataköy 7-8-9-10. Kısım Mh, Yan Yol No:101 E-5, Bahçelievler	2883037	4099131	1	9
+Tavuk Dünyası	Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888535	4099667	1	9
+Tavuk Dünyası	23 Nisan Caddesi, Arnavutköy	2873502	4118391	1	9
+Tavuk Dünyası	Çeçen Sok. No:25, Üsküdar	2905402	4100134	1	9
+Tavuk Dunyasi	Salih Paşa Cd No:37, Gaziosmanpaşa	2891169	4105716	1	9
+Tavuk Dünyası	Akmaz Çeşme Sk. No:3, Beşiktaş	2900616	4104340	1	9
+Tavuk Dunyasi	Kazım Karabekir Cd. No:18/A, Meram	3248724	3787071	1	9
+Tavuk Dünyası	Atatürk Blv. No:73, Isparta	3056564	3778170	1	9
+Tavuk Dünyası	Sancak Mh. Veysel Karani Cd. No:6 PK:42250, Selçuklu	3252467	3794900	1	9
+Tavuk Dünyası	Adnan Menderes Cd. No:8, Selçuklu	3249230	3789024	1	9
+Tavuk Dünyası	Tüt Sk. No:58, Tepebaşı	3051176	3978365	1	9
+Tavuk Dünyası	Güvenevler Mh, 225. Sk. No:1, Afyonkarahisar	3055523	3875497	1	9
+Tavuk Dunyasi	Çınarlı Mah, Atatürk Cad. no:29/A, Seyhan	3532505	3699375	1	9
+Tavuk Dünyası	Hacı Sabancı Blv. No:28, Yüreğir	3533981	3699141	1	9
+Tavuk Dünyası	Ali Bozdoğanoğlu Bulvarı 48, Seyhan	3528012	3702330	1	9
+Tavuk Dünyası	Karanfil Sk. No:25A, Çankaya	3285529	3991808	1	9
+Tavuk Dünyası	Sivas Blv. 24/1, Melikgazi	3549703	3872191	1	9
+Tavuk Dünyası	Han Yolu Sokak 6, Pendik	2927363	4086410	1	9
+Tavuk Dünyası	Kayışdağı Cd. No:2, Kadıköy	2910032	4097892	1	9
+Tavuk Dünyası	Turgut Özal Blv. No:195/3, Maltepe	2912301	4092710	1	9
+Tavuk Dünyası	Alemdağ Caddesi 169, Ümraniye	2910641	4102477	1	9
+Tavuk Dünyası	Dudullu Cd. No:209, Ataşehir	2913092	4098189	1	9
+Tavuk Dünyası	Fatih Sultan Mehmet Cd. No:15, Beykoz	2908870	4109331	1	9
+Tavuk Dünyası	Güngören Mahallesi Turgut Özal Caddesi No:66-70I, İstanbul	2922360	4102774	1	9
+Tavuk Dunyasi	Batıkent Blv. No:225, Yenimahalle	3271706	3996840	1	9
+Tavuk Dünyası	Mareşal Fevzi Çakmak Cd. No:6A, Gölcük	2981924	4072142	1	9
+Tavuk Dünyası	Anadolu Otoyolu No:5, Bolu	3146605	4072266	1	9
+Tavuk Dünyası	Paşaköy Mh. No:8, D:128, Bolu	3156382	4073182	1	9
+Tavuk Dünyası	Necip Fazıl Metrogarden Alışveriş Merkezi, Alemdağ Cd. No:940, Ümraniye	2917909	4101542	1	9
+Tavuk Dünyası	Ahlpark, 1. Sokak 10, Çorum	3494786	4054477	1	9
+Tavuk Dünyası	Hürriyet Cd. No:169, İzmit	2993355	4076450	1	9
+Tavuk Dünyası	Eyüp Sultan Cd. No:1, İskenderun	3616233	3657509	1	9
+Tavuk Dünyası	Vadi Mahallesi Bahçeci Hoca Bulvari No:25G, Kahramanmaraş	3687164	3758276	1	9
+Tavuk Dünyası	Haydar Aliyev Blv. No:3, Onikişubat	3692309	3757006	1	9
+Tavuk Dünyası	Osmangazi Mah., Prof.Dr.Necmettin Erbakan Cad., 33.Sok. No:71, Şehitkamil	3732032	3705169	1	9
+Tavuk Dünyası	Adnan Menderes Blv No:9, Şahinbey	3731954	3703401	1	9
+Tavuk Dünyası	11 Nisan Fuar Cd. No:42/22, Eyyübiye	3878132	3715663	1	9
+Tavuk Dünyası	Gazi Cd. No:9A, Elazığ	3922145	3867481	1	9
+Tavuk Dünyası	Batman	4113110	3790392	1	4
+Tavuk Dünyası	Fabrika Mahallesi, Elazığ Cd. Forum Avm No:155, Yenişehir	4018341	3795749	1	9
+Tavuk Dünyası	Uzun Sk. No:50A, Ortahisar	3972660	4100552	1	9
+Tavuk Dünyası	Fatih Cd. No:14, Giresun	3838380	4091672	1	9
+Tavuk Dunyasi	Cumhuriyet Blv No:147, İpekyolu	4339337	3849278	1	9
+Tavuk Dünyası	Atatürk Cd. No:164/A, Kars	4309655	4060534	1	9
+Tavada Tavuk	Gelincik Sk. No:4, Serdivan	3036505	4077822	1	9
+Filyos Taverna	Bahçe Yolu Caddesi 15A, Esenyurt	2859756	4100180	1	9
+Tavukçu Lokantası	Alacaatlı Cd, Çankaya	3268520	3986775	1	9
+Tavacı Namık	Kazım Karabekir Caddesi 75, Yıldırım	2909792	4019790	1	9
+Manos Greek Tavern	1. Çukurbağlılar Sk. No:3/E, Kaş	2964097	3620086	1	9
+61 Hamsi Tava	Hürriyet Cd. No:348 D:B, Konyaaltı	3063380	3690031	1	9
+Tavuk Dünyası Konyaaltı	Belediye Cd. No:134, Konyaaltı	3063593	3686302	1	9
+Tavuk Dünyasi Kemer	Merkez Şehit Piyade Er, 2246. Sk. No:7, Kemer	3056142	3660277	1	9
+Tavuk Dünyası Torium	66. Sk. No:50 D:1, Esenyurt	2868768	4100331	1	4
+Andok sac tava	Mareşal Fevzi Çakmak 2. Sk. No:3, Bahçelievler	2884591	4099288	1	9
+Orion Tavuk Dünyası	Salih Omurtak Caddesi 11, Çorlu	2783415	4115002	1	9
+Yeşilköy Tavuk&Tavuk	Gazi Mustafa Kemal Paşa Cd. No:17/3, Fatih	2895318	4100733	1	9
+Tavuk Dünyası Nautilus	Meydan Cd. No:1, Kadıköy	2903223	4099979	1	9
+Tavcam Avize Aydınlatma	2970. Sokak 4, Sultangazi	2888290	4109639	33	9
+Yeni Tavukçu Lokantası	Gimart awm, 171. Sk. no:2/70, Yenimahalle	3276962	3994640	1	9
+Tavuk Dünyası Pendik	Erol Kaya Cd No:136 D:1, Pendik	2923615	4087696	1	9
+Tavuk Dünyası Hılltown	Aydınevler Mahallesi Hilltown Avm İçi Yolu No:28, İstanbul	2912147	4095256	1	9
+Tavuk Dünyası Atlaspark	Abdurrahmangazi Mahallesi Fatih Bulvari No:67, İstanbul	2925560	4096970	1	9
+Safranbolu TAVUK Dünyası	Adnan Menderes Bulvarı 10, Safranbolu	3268164	4124830	1	9
+Tavuk Dünyası Erasta Edirne	Abdurrahman Mahallesi Talat Paşa Caddesi No:59, Edirne	2657057	4166574	1	9
+Meşhur Tavacı Recep Usta	Güzeltepe 747 cadde, Dikmen Vadisi 3. Etap No: 2, Çankaya	3284613	3988482	1	9
+Tavuk Dünyası Bursa Özdilek	Alaaddinbey Mahallesi 643. Sokak No:307, Bursa	2891796	4021291	1	9
+Tavuk Dünyası Bursa Korupark	Emek Adnan Menderes Mahallesi Sanayi Caddesi No:2, Bursa	2895850	4025068	33	9
+Tavuk Dunyası Tekira Tekirdag	Aydoğdu Mahallesi Ulubey Sokak No:186, Süleymanpaşa	2750363	4097779	1	9
+Tavuk Dünyası Akbatı Avym	Koza Mahallesi 1654. Sokak No:6, İstanbul	2866780	4105640	1	9
+Tavuk Dünyası Armoni Park	Tevfik Bey Mahallesi Halkalı Caddesi No:130, İstanbul	2879680	4100700	1	9
+Tavuk Dünyası 212 Avm	Mahmutbey Mahallesi Taşocağı Yolu Caddesi No:5, İstanbul	2881100	4104780	1	9
+Tavuk Dünyası Olivium Avm	Beştelsiz Mahallesi Profesör Doktor Muammer Aksoy Caddesi No:30, İstanbul	2890965	4099480	1	9
+Tavuk Dünyası Altıyol Kadıköy	Osmanağa Mahallesi Çilek Sokak No:21, İstanbul	2903050	4099040	1	9
+Tavuk Dünyası Üsküdar Meydan	Molla Eşref Sk. No:17/3, Üsküdar	2901612	4102537		9
+Tavuk Dünyası Axis Bayrampaşa	Merkez Mahallesi Axis AVM No:6, İstanbul	2898280	4108620	1	9
+Tavuk Dünyası Özdilek Avm	Büyükdere Cd. No:181, Şişli	2901205	4107759	1	9
+Tavuk Dünyası Denizli Forum	Doğan Demircioğlu Cd. No: 2 D:13, Pamukkale	2909081	3775397	1	9
+Tavuk Dünyası Isparta Iyas	Fatih Mahallesi 156. Caddesi No:3, Isparta	3054520	3778280	1	9
+Tavşanlı Ticaret ve Sanayi Odası	Arifağa Sokak No:2, Tavşanlı	2949360	3954281		9
+Tavuk Dünyası Adana Cadde	Mahfesığmaz Mahallesi Turgut Özal Bulvari No:49, Adana	3531491	3703944	33	9
+Tavuk Dünyası Yalova Cadde	Gazi Paşa Cd. No:34/5, Yalova	2926725	4065804	1	9
+Tavuk Dünyası Darıca Cadde	İstasyon Cd. No:494, Darıca	2940698	4077976	1	9
+Tavuk Dünyası İnegöl Avm	Osmaniye Mahallesi Bursa Eskişehir Yolu No:2	2951070	4008650	1	9
+Tavuk Dünyası Gebze Cadde	Hacıhalil Mahallesi Adliye Caddesi No:3A, Kocaeli	2943270	4079580	1	9
+Yapı Kredi - Tavukçuyolu Şubesi	Şerifali Mahallesi Barbaros Caddesi No:2A, İstanbul	2915230	4100332	12	9
+Tavuk Dünyası Rings Avm	Veysel Karani Mahallesi Çolakoğlu Sokak No:1, İstanbul	2924029	4097406	1	9
+Doğa Et ve Tavuk Şarküteri	Karabük	3261523	4119649	33	4
+Tavuk Dünyası Düzce Cadde	659. Bulvarı, Düzce	3115416	4083940	1	9
+Tavuk Dünyası Rize Cadde	Osman Karavin Cd No:1B, Rize	4051813	4102600	1	9
+Tavuk Dünyasi Burda 17 Canakkale	Atatürk Cd. no:207, Çanakkale	2641207	4012336	1	9
+Tavuk Dünyası Agora İzmir Avm	İzmir-Çeşme Otoyolu No:1446, Balçova	2705277	3839489	1	9
+Ciger Ricco Edirne Tava Cigeri	ebuziya caddesi, Ömer Naci Sk. No:20/A, Bakırköy	2887440	4097667	1	9
+Tavuk Dünyası Bursa Marka Avm	Mihraplı Cd. 6/A, Nilüfer	2899651	4020657	1	9
+Tavuk Dünyası Aqua Florya Avym	Şenlikköy Mahallesi Aqua Florya No:93, İstanbul	2879710	4096619		9
+Michelin - Beşer Otomotiv - Tavas Euromaster	Samanlık Mah. Turgut Özal Bulv. Sanayi Sitesi F Blok, Denizli	2906596	3756525	28	9
+Ciğerci Baki Edirne Tava Ciğer	Beycity Çarşı, Atatürk Bulvarı 3, Beylikdüzü	2864306	4101205	1	9
+Ahmet Sen Tavukculuk ve Kumes Hayvanlari	Ahmet şen tavukçuluk, Çifte Gazinolar Sk. No:74, Kırklareli	2722449	4173972	33	9
+Tavuk Dünyası Konya Kentplaza Avm	Bedir Mahallesi Ziya Ülhak Caddesi No:2, Konya	3249480	3790580	1	9
+Tavşanlı İlçe Milli Eğitim Müdürlüğü	Haşim Benli Blv. No:92, Tavşanlı	2949244	3954272		9
+Tavuk Dunyasi Ankara 7. Cadde	Aşkabat Cd. No:58, Çankaya	3282707	3991952	1	9
+Tavuk Dünyası A Cıty Ankara	Macun Mahallesi Fatih Sultan Mehmet Bulvari No:224/A, Ankara	3276230	3994580	1	9
+Tavuk Dünyası Kayseri Park Avm	Mustafa Kemal Paşa Blv. No:24, Melikgazi	3551732	3872657	1	9
+Tavuk Dünyası Meydan Ümraniye Avm	Fatih Sultan Mehmet Mahallesi Balkan Caddesi No:62, İstanbul	2912610	4102420	2	9
+Tavuk Dünyası Ankara Optımum Avm	Etiler Mahallesi Ayaş Ankara Yolu Bulvari No:93	3263180	3996560	33	9
+Tavacı İzzet Usta Kilis Tava	Abidin Ağa Cd. 8/a, Kilis	3711994	3671671	1	9
+Tavuk Dünyası Samsun Piazza Avm	Yenimahalle Mahallesi Ulus Caddesi No:52, Samsun	3635289	4127713	1	9
+Tavuk Dünyası 60 Tokat Novada	Yeşilırmak Mahallesi Sıtkı Ulaşoğlu 2. Sokak No:3, Tokat	3655246	4033054	1	9
+Tavuk Dünyası Sivas İstasyon Cadde	İnönü Blv. No:28, Sivas	3701156	3974632	1	9
+Tavuk Dünyası 02 Adıyaman Park	Yeni Sanayi Mahallesi 2890. Sokak No:161, Adıyaman	3823859	3775020	1	9
+Tavuk Dünyası Alanya Cadde 2 Mahmutlar	Mahmutlar Mahallesi Menderes Bulvari No:11/A, Antalya	3209658	3648885	1	9
+Tavuk Dünyası Mavi Bahçe Avm İzmir	Mavişehir Mahallesi 2040/3. Sokak No:B/319, İzmir	2707470	3847470	1	9
+Tavuk Dünyası İzmir Bornova / Forum Avm	Kazımdirik Mahallesi Sanayi Caddesi No:75, İzmir	2721050	3845000		9
+Tavuk Dünyası Bodrum Neyzen Tevfik Cadde	Neyzen Tevfik Cd. No:28, Bodrum	2742906	3703577	1	9
+Tavuk Dünyası Viaport Marina Tuzla Avm	Cami Mh. Şehitler Cd, Balıkçılar Sk. No:20 D:108, Tuzla	2931674	4081666	1	9
+Emret Et Tavuk Ve Dogal Koy Ürünleri	2 Nolu Abalı Sokak No: 18/C, Ereğli	3142669	4128645	33	9
+Canım Ciğerim Edirne Tava Ciğeri & Edirne Köfte	Salih Omurtak Caddesi 11/1, Çorlu	2783437	4115032	1	9
+Tavolino	Mithatpaşa Cd. 17-A, Nilüfer	2894225	4022015	2	9
+Tavuk Dünyası	Merkez Mahallesi Alpaslan Türkeş Bulvarı No:541/40 Kat:3, MERSİN	3430857	3660484	3	9
+Tavuk Dünyası	Bahçelerarası Mahallesi Deniz Feneri Sokak No:3, İzmir	2706718	3839827	1	9
+Tavuk Dünyası	6522. Sk. No:3, Karşıyaka	2707247	3847810	1	4
+Tavuk Dünyası	Şehitler Mahallesi Park Caddesi No:63, Manisa	2812495	3848383	1	9
+Tavuk Dünyası	Şirinevler Mahallesi Meriç Sokak No:8B, İstanbul	2884483	4099238	1	9
+Tavuk Dünyası	Uğur Mumcu Mahallesi Eski Edirne Asfaltı Caddesi No:594B, İstanbul	2886322	4109819	33	9
+Tavuk Dünyası	Göktürk Mahallesi Belediye Caddesi No:26, İstanbul	2888546	4117983	1	9
+Tavuk Dünyası	Yayla Mahallesi 118. Caddesi No:, Isparta	3055092	3776482	1	9
+Tavuk Dünyası	Dörtyol Mahallesi Turgut Özal Caddesi No:40, Afyonkarahisar	3045788	3879153	1	9
+Tavuk Dünyası	Postane Mahallesi Cumhuriyet Caddesi No:15, İstanbul	2930065	4081660	1	9
+Tavuk Dünyası	Dedepaşa Caddesi 19, Pendik	2932344	4093827	1	9
+Tavuk Dünyası	Kemalpaşa Mahallesi Üniversite Caddesi No:31B, Sakarya	3035213	4074820	1	9
+Tavuk Dünyası	Çevre Sk. No:178, Yeşilyurt	3829686	3834899	1	9
+Tavuk Dünyası	Atatürk Blv No:33, Haliliye	3879469	3716357	1	9
+Tavada Tavuk	Pelican Mall, Selvi Sk. D:25, Avcılar	2871481	4099170	1	9
+Meraklis Taverna	Tepeköy Yolu No:246, Gökçeada	2583307	4019119	1	9
+Moshos Taverna	Halk Cd. No:6, Ayvalık	2665865	3933215	1	9
+Şef'in Tavuğu	Kazım Özalp Cd. No:84, Muratpaşa	3070372	3689307	1	9
+İstinye Tavukçusu	2 İstinye İstinye Bayırı Cd, İstinye Park AVM No:11, Sarıyer	2903481	4111061	1	9
+Şefin Tavsiyesi	544. Sk, Bornova	2721785	3846658	1	4
+Tavukçu Ahmet	7122. Sk. No:2, Merkezefendi	2906705	3783493	1	4
+Tavas Municipality	Cumhuriyet Meydanı, Tavas	2907092	3757289		9
+Tavacı Refik	Canbolu mahallesi şifa sokak no:9 / karacabey devlet hastanesi karşısı	2834715	4020582	1	9
+Sarsılmaz tavukçum	ıspartakule Gaffar Okan caddesi no 1 D:3a, Avcılar	2871992	4105517	1	9
+Saraykapı TAVA	4. Barbaros Cd. No:25, Küçükçekmece	2879007	4098945	1	9
+tavanarası restaurant	Asmalı Mescit Cd. No:10 kat 6, Beyoğlu	2897477	4102999	1	9
+Tavatır etliekmek	Pervin Sk. No:2 D:A, Karatay	3250589	3788873	33	9
+Tavsanli hotel	Hacıarifoğlu Sk. No:14, Tavşanlı	2949013	3953996	4	9
+Tapi Tavuk	Şht. Teğmen Kalmaz Posta Cd No:25, Altındağ	3285666	3994005	1	9
+Tavşansuyu Köyü	Bolu/Mudurnu/Tavşansuyu Köyü	3089272	4057375	4	9
+Karaman Tavukçuluk Ltd. Şti	İzmit	2994518	4075984	2	4
+V Taverna	Adnan Menderes Blv. No:223, Atakum	3628017	4133486		9
+Tavuk YESEK	Mustafa Kökmen Bulvari, Nizip	3779924	3701056	1	9
+Tavuk Dünyası Çeşme	16 Eylül Mahallesi 3003. Sokak No:5, İzmir	2630615	3832626	1	9
+Barba Yorgo Tavernası	Tepeköy Yolu, Gökçeada	2583414	4019206	1	9
+Tavakli Troas Beach	TAVAKLI İSKELESİ, Ezine	2616505	3968179	4	9
+Tavakli Troas Beach	TAVAKLI İSKELESİ, Ezine	2616394	3967575	4	9
+Edirne Tava Ciğer	Bostan Sokağı 2a, Bakırköy	2882331	4096008	1	9
+Efem Et Tavukçuluk	Turgut Özal Blv, Fethiye	2914445	3666175	33	9
+Gaga Tavukların Efendisi	1910. Sk. 15/1, Yenişehir	3458905	3678334	3	4
+Köksallar Tavuk Şiş	Ankara Bl. No:38/C, Tarsus	3492465	3692961	1	9
+Çatalda Tavuk Çiğli	8788. Sk No:30, Çiğli	2704245	3851092	1	4
+Sokak Tavuk Izgara	Limon Sk. No:2/1, Nilüfer	2884883	4022303	1	9
+Tavada Tavuk Bandırma	17 Eylül mahallesi Gönen yolu caddesi Kat 2 No 57 Liman AVM', Bandırma	2798118	4034365	1	9
+Sahin Ciger Tava	Kozaklı Sk. No:5 D:33, Osmangazi	2906140	4018627	1	9
+Tavuk Dünyası Downtown	İstiklal Mahallesi Yunuseli Bulvari No:13/1, Bursa	2901291	4022139	1	9
+Tavuk Dünyasi Bagcilar	897. Sk No:17, Bağcılar	2885529	4103541	1	4
+Fatisa et tavuk	Namık Kemal Blv. No:74, Çerkezköy	2798449	4128306	33	9
+Saraykale Saç Tava	Prof. Muammer Aksoy Cad. No:26, Zeytinburnu	2891160	4099482	1	9
+Tavuk Dünyası Historia	İskenderpaşa Mahallesi Adnan Menderes Bulvari No:2, İstanbul	2894510	4101423	1	9
+Tavuk Dünyası Vialand	Şht. Metin Kaya Sk. No:11, Eyüpsultan	2892281	4107387	1	9
+Yemen Kahvesi Tavşanlı	Durak Mh. Numune Sk, Tavşanlı	2948818	3954280	2	9
+Konak Otel Tavşanlı	Hüsnü Yeğiner Cd. No:15, Tavşanlı	2949173	3954394	1	9
+Arifaga Camii / Tavşanlı	Haşim Benli Bulvarı 58, Tavşanlı	2949283	3954249	8	9
+Başkent Ankara Tava	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:282, Gölbaşı	3271309	3981371	2	9
+Tavaci Mustafa Restaurant	Sümer Mahallesi, 8. Blok, Nevşehir	3469632	3861674	1	9
+Tavuk Dünyası Ankamall	Gazi Mahallesi 77. Sokak No:2/220, Ankara	3283060	3995060	33	9
+Tava Ciğerci Arif	Şht. Cüneyt Yıldız Cd. No:138, Gürsu	2918650	4021083	1	9
+Meşhur Hipodrom Tavukçusu	İnönü Cad. No:318/a, Osmangazi	2908057	4020648	1	9
+Tavaci Recep Usta	Bağdat Cad. No:6, Maltepe	2909686	4095226	1	9
+Tavuk Dünyası Sungurlu	Örnekevler Mahallesi Ankara Samsun Caddesi No:19300, Çorum	3436390	4015820	1	9
+Çankırı Tavada Tavuk	Yunus AVM, Buğday pazarı mahallesi Çarşamba pazarı caddesi, Öztaş Sk., Çankırı	3362082	4059823	1	9
+Symbol Tavuk Dünyası	İzmit	2997911	4075854	1	4
+Lezzet Tavukçuluk Kadirli	Kamil Kara Blv. No:185, Kadirli	3607807	3736386		9
+Emir Et Tava	Ali Emiri Cd. NO:29, Yenişehir	4023079	3791536	1	9
+Yaman Tavuk Döner	Fevzi Paşa Cd. No:28, Giresun	3838998	4091788	1	9
+Duman Tavukculuk ve Sarkuteri	Klavuz Cd, Dargeçit	4172281	3754444	33	9
+Sağlık saç tava	Siirt Cd, Şırnak	4245301	3752150	1	9
+Çiçek Tava Ciğer Salonu	Çilingirler Cd, Edirne	2655486	4167556	1	9
+Tigers Tavern Beach Club	207. Sk. No:80, Marmaris	2825708	3684472		4
+61 Hamsi Tava Konyaaltı	Arapsuyu 663. Sokak No:2/1 Niyazi Abay Aprt, Konyaaltı	3064403	3687433	3	9
+Tavuk Dünyası Mall Of Antalya	Serik Cd. No:7170, Kepez	3078649	3692076	1	9
+Tavuk Dünyası Alanyum Avm	Cumhuriyet Mahallesi Keykubat Bulvari No:219, Antalya	3203205	3654350	19	9
+Meshur Tavacı Recep Usta	Atatürk Caddesi 364, Konak	2714275	3844044	1	9
+Tavuk Dünyası Point Bornova	Yeşilova Mahallesi 4174/4. Sokak No:, İzmir	2721000	3843070	1	9
+Kilis tavacısı Sait usta	Bahtiyar Tosunbaş Cd. no: 50/a, Yunusemre	2741210	3861847	1	9
+Tavuk Dünyası Fsm Bursa	Fatih Sultan Mehmet Blv. No:201, Nilüfer	2898235	4023108	1	9
+Nur Pastanesi Tavas Şubesi	Hükümet Cd. No:82, 20500, Tavas	2906589	3756931	33	9
+Tavuk Dünyası 34 Starcıty	Yenibosna Merkez Mahallesi Değirmenbahçe Caddesi No:34, İstanbul	2881600	4101160	2	9
+Tavuk Dünyası Mall Of İstanbul	İkitelli OSB Mahallesi Süleyman Demirel Bulvari No:7, İstanbul	2880720	4106229	1	9
+Şöhret Sac Tava Balık	Müjdat Gürsu Cd. N0:1, Silivri	2825445	4107790	1	9
+Beykent Saray Sac Tava	Yavuz Sultan Selim Blv. no 43, Beylikdüzü	2862602	4099939	1	9
+Tavuk Dünyası Axis Avm	Topçular Mahallesi No:28, İstanbul	2892120	4103500	1	9
+Tavuk Dünyası Mühürdar Kadıköy	Caferağa Mahallesi Mühürdar Caddesi No:41/B, İstanbul	2902374	4098916	33	9
+Diş Hekimi Serhan Tavas	Fahrettin Kerim Gökay Cd. Çeviköz Apt, No:169/6, Kadıköy	2905991	4098403	6	9
+Tavuk Dünyası Venezia Avm	Eski Edirne Asf. No:408, Gaziosmanpaşa	2887809	4108070	1	9
+Tavuk Dünyası Vadi İstanbul	Ayazağa Mahallesi Cendere Caddesi No:109, İstanbul	2898700	4110780	1	9
+Tavuk Dünyası İstinye Park	Pınar Mahallesi Katar Caddesi No:73, İstanbul	2903267	4110989	1	9
+Tava Dünyası & Pizza Cafe	Elmalılı Hamdi Yazır Caddesi 17, Selçuklu	3250261	3796080	2	9
+Tavşanlı İMKB Anadolu Lisesi	Tavşanlı	2948037	3955507	10	4
+Tavuk Dünyası Arcadium Avm	Koru Mahallesi Doğan Taşdelen Bulvari No:192, Ankara	3268616	3988269	33	9
+Tavuk Dünyası 06 Gordion	Koru Mahallesi Ankaralılar Caddesi No:2A	3269150	3990070	1	9
+Tavuk Dünyası 06 Taurus	İşçi Blokları Mahallesi Mevlana Bulvari No:190B, Ankara	3281120	3988829	33	9
+Hamutçu Döner Lahmacun Tava	Bosna Hersek Cd. No:18, Çankaya	3281971	3991690	1	9
+Tavuk Dünyası Gebze Center	Tatlıkuyu Mahallesi Anibal Caddesi No:310, Kocaeli	2944246	4079609	1	9
+Tavuk Dünyası Kurtköy Cadde	Yenişehir Mahallesi Osmanlı Bulvari No:5, İstanbul	2930898	4092805	1	9
+Melitano Tava Cafe Ve Restoran	Mesire Alanı, Çekmeköy	2922359	4103700	2	9
+Mert Et ve Tavuk Sarayı	Galaxy Alışveriş Merkezi 16/33, 7. Cd, Etimesgut	3260891	3998822	33	9
+Tavuk Dünyası Metromall AVM	Tunahan Mahallesi Dumlupınar 30 Ağustos Caddesi No:2, Ankara	3261040	3998340	1	9
+Tavuk Dünyası Karasu Cadde	Doğu Karadeniz Cd. No:112A 812-B, Karasu	3071076	4110346	1	9
+Tavada tavuk krempark avm	Kültür Mah.İstanbul Cad.No: 1/Z -20-Merkez, Düzce	3115305	4084084	3	9
+Tavuk Dünyası Ordu / Ünye	Kaledere Mahallesi Belediye Caddesi No:, Ordu	3728840	4112790	1	9
+Tavuk Dünyası Gaziantep Sankopark	Sarıgüllük Mahallesi 61002. Caddesi No:27, Gaziantep	3736010	3706319	1	9
+Tavuk Dünyası Erzurum Mng	Lalapaşa Mahallesi 1. Terminal Caddesi No:83/66, Erzurum	4125259	3991110	1	9
+Tavukçu Erhanın Yeri Ağrı	eski otogar girişi, Ağrı	4305312	3971361	1	9
+Beyra Antakya Usulü Tavuk Döner	3862. Sk. No:3 D:1, Kepez	3065429	3690277	1	4
+Tavuk Dünyası Özdilek Avm Antalya	Fabrikalar Mahallesi Aslı Çakır Alptekin Caddesi No:2/232, Antalya	3067803	3691051	1	9
+Tavuk Dünyası Kipa Avm İzmir	Bahçelerarası Mahallesi Mithatpaşa Caddesi No:1462, İzmir	2704201	3839475	1	9
+Tavuk Dünyası 35 Buca Menderes	Menderes Mahallesi Menderes Caddesi No:48, İzmir	2716820	3838969	1	9
+Meşhur Selimiye Edirne Tava Ciğeri	80. Sokak, Bornova	2722032	3846549	1	9
+Bizim Tavukçu ve Gıda Beypiliç Güllük	145. Sk. No: 1/A, Milas	2760021	3723842		4
+Tavuk Dünyası Kıyı İstanbul Avm	2. Kordon Boyu Caddesi No:6F, Büyükçekmece	2858030	4101775	1	9
+Kuzey Piliç Başoğlu Kızarmış Tavuk	İstiklal Cd. No:152 D:A, Pamukkale	2909897	3776482	1	9
+Tavuk Dünyası 42 Konya M1	Yazır Mahallesi Doçent Doktor Halil Ürün Caddesi No:22, Konya	3249660	3795090	33	9
+Tavuk Dünyası Kütahya Sera Avm	Akkent Mahallesi Eskişehir Karayolu Bulvari No:1, Kütahya	2999490	3943620	33	9
+Tavacı Recep Usta Ümitköy - Ankara	Ahmet Taner Kışlalı Mahallesi Alaca Atlı Caddesi Barlas City D J Blok, Çankaya	3268912	3987207	1	9
+Tavuk Dünyası 34 Kartal Sahil	Kordonboyu Mahallesi Derya Sokak No:28, İstanbul	2918680	4088870		9
+Tavuk Dünyası 34 Pıazza Maltepe	Cevizli Mahallesi Tugay Yolu Caddesi No:, İstanbul	2916715	4091959	33	9
+Otorapor Ümraniye Tavukçuyolu Oto Ekspertiz	Bayraktar Blv. No:1, Ümraniye	2915030	4100410	27	9
+Tavuk Dünyası İzmit Arasta Park	Yahyakaptan Mahallesi Akasyalar Caddesi No:, Kocaeli	2997650	4076650	1	9
+Tavuk Dünyası Zonguldak 67 Burda	İncivez Mahallesi Milli Egemenlik Caddesi No:130, Zonguldak	3176531	4145451	1	9
+ÖKÜZ Burger / Sfc Tavuk / KumpİRya	ZenKa Reklam Gıda İnşaat AŞ, Sanayi Mahallesi Ali İhsan, Bölükbaşı, Dörtyol	3622182	3683715	3	9
+MKS2 Tavacı Sukru Cafe &Restaurant	Organize Sanayi Kavşağı LCW Satış Merkezi Yanı, Yeşilyurt	3820205	3833770	3	9
+Kusadasi Ceren Kasap Et ve Tavuk Urunleri	Adnan Menderes Blv. No:43, Kuşadası	2726659	3785590	33	9
+Tarihi Edirne Tava Ciğer Cihan Usta	Atatürk Cd. No:13 /2, Silivri	2824372	4107369	1	9
+Hacı Baba Tavuk Kebap Mehmet Usta	Kuşak Sk. No: 8, Selçuklu	3251244	3792841	1	9
+Tavuk Dünyası Burda Avm 41 İzmit	Sanayi Mahallesi Ömer Türkçakal Bulvari No:94, Kocaeli	2994610	4075650	33	9
+Deniz Edirne Tava Ciger Sari Et Hamburger Restorant	Büyük Cami Mahallesi Zanatkarlar Caddesi Efes Bulvarı No:50 iç kapı, Keşan	2662033	4085840	1	9
+Kebapci Ismail Usta Firin Kebabi ve Hindi Boyun Kebabi ve Tavuk Kebabi	Karakurt Sk. No:3 P 42100, Meram	3250026	3786843	1	9
+Tavukcum	Atatürk Cd. No:404, Osmaniye	3624121	3706565	1	9
+Tavuk Dünyası	Kültür Mahallesi 3805. Sokak No:30/A, Antalya	3065758	3690298	1	9
+Tavuk Dünyası	Tuna Mahallesi, Kemal Paşa Caddesi, No:28A, İZMİR	2711910	3845590	3	9
+Tavuk Dünyası	Orta Mahallesi Müze Bulvari No:1, Aydın	2786027	3784625	1	9
+Tavuk Dünyası	Ataevler Mahallesi Gazi Osman Paşa Caddesi No:10D, Bursa	2895320	4021918	1	9
+Tavuk Dünyası	Cennet Mahallesi Hürriyet Caddesi No:56C, İstanbul	2878007	4099012	1	9
+Tavuk Dünyası	Kocatepe Mah, Bayrampaşa	2889616	4104601	1	9
+Tavuk Dünyası	Melikşah Mahallesi Yeni Meram Caddesi No:54, Konya	3247272	3786916	1	9
+Tavuk Dünyası	Fatih Mahallesi 1979 Sokak No:3, Karaman	3318763	3718366	1	9
+Tavuk Dünyası	Taşpazar Mahallesi Ebulfeyz Elçibey Caddesi No:20-1A, Aksaray	3401462	3836729	1	9
+Tavuk Dünyası	Diliskelesi Mahallesi Kocaeli Yalova Otoyolu No:50	2951971	4077296	1	9
+Tavuk Dünyası	Yenisahra Mahallesi, İstiklal Sokak, No:10/4, İSTANBUL	2908586	4098872	3	9
+Tavuk Dünyası	Abdurrahmangazi Mahallesi Osman Paşa Caddesi No:1, İstanbul	2923153	4099135	1	9
+Tavuk Dünyası	Şehit Ömer Halisdemir Bulvarı, No:165, Hasköy, ANKARA	3288424	3997500	3	9
+Tavuk Dünyası	Kooperatif Mahallesi Hükümet Bulvari No :88 / 1 57 Merkez / SİİRT	4192844	3793505	1	9
+Tavada Tavuk	Trend Arena Avm, Salih Omurtak Cd. No:15/19, Çorlu	2783128	4115213	1	9
+Tavada Tavuk	Vali Konağı Yolu Cd. No 50/D, Iğdır	4403689	3992590	1	9
+Közde Tavuk	Atatürk Cd, Çanakkale	2639557	4009814	1	9
+Yiamas Taverna	209. Sk. No:16, Marmaris	2825276	3684223	1	4
+Tavşandamı parkı	Bektaş Cd, Alanya	3200995	3656203	20	9
+Tavaci Abdullah	286/3. Sk. 1A, Bayraklı	2718424	3845163	1	4
+Cadde Tavuk	Okul Cd. No:190/A, Karesi	2789021	3966801	1	9
+Tavuk Fakültesi	Doğuşkent Cd. No:38 D:B, Maltepe	2914031	4094064	1	9
+TAV Technologies	Ayazağa Mahallesi Vadistanbul Bulvar, Cendere Caddesi, No: 109L D:2C, Sarıyer	2898622	4110425		9
+Tavşanlı Municipality	Leblebiciler Cd. No:2, Tavşanlı	2949136	3954379		9
+usta tavukçu	Hacı Hıfzı Emer Cd. no:14, Kütahya	2999206	3942253	1	9
+Asarcık Tavukçuluk	Esenyurt Erciyes Caddesi No : 120/B, Melikgazi	3549329	3869943	33	9
+Tavşançalı Mobilya	Cafer Baran Cd No:34, Kulu	3307666	3908927	33	9
+Tavşanlı Belediyesi	Hanımeli Sokak 2, Yalova	2926908	4065178		9
+Tavus Halı	Kavaklıdere Cd. No:100/A, Ümraniye	2910022	4101768	33	9
+Cansev Tavukçuluk	Orta Sk. NO:9, Bartın	3233788	4163323	33	9
+Eleni Rum Tavernası	Barbaros Cd. No:26, Gökçeada	2589500	4023145	1	9
+Edirne Tava Ciğer	7, Cumhuriyet Cd, Gölcük	2978393	4072127	1	9
+Aydın Tava Ciğer	Tahmis Çarşısı Sk. No:8, Edirne	2655461	4167589	1	9
+Tavuskuşu Camping and Bungalow	Kemer	3047446	3640287		4
+Dursunbey Yarka tavukçuluk	Yumruklu Mahallesi No:136, 10800, Dursunbey	2869919	3964007	33	9
+Boğaziçi Midye Tava	Dr. Sadık Ahmet Cd. No:118, Avcılar	2873425	4097324	1	9
+Kemaliye et Tavuk Ltd şti	Mahmutbey Cd. No:96, Bahçelievler	2884251	4100012	33	9
+Tavuk Dünyası Gönen	Gönen, Bakırköy	2885532	4097976	1	9
+Tabiya Lezzet Tavuk	Osmanlı Caddesi 30, Beylikdüzü	2862855	4100356	1	9
+Tavas İlçe Müftülüğü	Kulalı Cd. No:14, 20500, Tavas	2907608	3757322		9
+Tavuk Dünyası Döşemealtı	Yeniköy Mahallesi Atatürk Caddesi No:464, Antalya	3060117	3702460		9
+Tavşanlı Ada Stadı	Simav - Tavşanlı Yolu	2948666	3953666	24	9
+Tavsanlı Yesil Kosk	Büyük Meydan, Tavşanlı	2949005	3954303	2	9
+Tuğra Pide tavşanlı	Ulu cami mah.kütahya cad. no:103, Tavşanlı	2949534	3954535	1	9
+Delly Tavuk Mangal	Zübeyde Hanım Blv, Tepebaşı	3051691	3978164	1	9
+Tavolo Mio Brasserie	2494/3. Sokak 6, Çankaya	3270148	3989322		9
+Kara Tavuk BBQ	Mesnevi Sokağı no:17/D, Çankaya	3285458	3989521	1	9
+Tavşantepe İlk Okulu	Tavşantepe Mh. Tavşantepe Caddesi.No:151 Pk:41060 İzmit/kocaeli	2996371	4077773	10	9
+Sofra tavuk döner	Cumhuriyet Blv. No:122, Oltu	4199378	4054564	1	9
+Altın Tava Gözleme Evi	Gülpınar Cd. 19/F, Ortaca	2864139	3683786	1	9
+Kuşçu Et Ve Tavuk Pazarı	3156. Sk, Serik	3110424	3691830	33	4
+Tavuk Dünyasi Manavgat Cadde	Yukarı, Antalya Cd. No:18, Manavgat	3144565	3678693	1	9
+Prof. Dr. Erol Tavmergen	1436. Sk. No:10, 1436. Sokak, Konak	2713740	3843159	6	9
+Bir Lahmacun Bir Tava	Mithatpaşa Cd. 6c, Nilüfer	2894200	4021769	1	9
+Tavuk Dünyası 20 Teraspark	Yenişehir Mahallesi Ziya Tıkıroğlu Caddesi No:1, Denizli	2904220	3776020	1	9
+Tavas HAB Cumhuriyet Ortaokulu	Tavas	2907123	3757318	10	4
+Altay Edirne Tava Ciğercisi	İstanbul Cd. No:53, Lüleburgaz	2735433	4140569	1	9
+Şener Büfe Tavuk Döner	Esenler Cd. 83/A, Bayrampaşa	2890268	4103429	3	9
+Antep Kuzu Tava & Lahmacun	Yurt Sokak 20A, Kağıthane	2898191	4107131	1	9
+Tavuk Dünyası Orjin Maslak	Maslak Mahallesi Eski Büyükdere Caddesi No:27, İstanbul	2901910	4110895	1	9
+ÖZEL Tavşanlı Bil Koleji	Tavşanlı	2955236	3953919	10	4
+ÖZEL Tavşanlı Bil Koleji	Tavşanlı	2948942	3954224	10	4
+Çavdaroğlu Meşhur Tavşanli Leblebisi	Tavşanlı Kütahya Çevre Yolu	2950579	3953564	33	9
+Öz Tavşanlı Sürücü Kursu	Alkanlar İş Merkezi Kat: 1, Meydan Sokak, Emirler Cd. No:2, Tavşanlı	2948836	3954356	10	9
+Tavsanli Ozbasaran Surucu Kursu	Fevzi Paşa Sk. No:7, Tavşanlı	2948822	3954619	10	9
+Tavsanli Acelya Cicek Evi	Yalvaç Sk. No:30, Tavşanlı	2949506	3954793	33	9
+Tavşanlı Özel Yıldız Okulu	Ulubatlı Hasan Cd. no:6, Tavşanlı	2949719	3955083	10	9
+Tavşanlı Halk Eğitimi Merkezi	Mülayim Caddesi 48, Tavşanlı	2948000	3954966	10	9
+Tavuk Dünyası Atatürk Bulvarı	Vişnelik Mahallesi Kayıhan Sokak No:22, Eskişehir	3050842	3976553	25	9
+Tavuk Dünyası Kartal Koçtaş	Kordonboyu Mahallesi Turgut Özal Bulvari No:63, İstanbul	2917490	4089119	1	9
+Kavuranlar Edirne Tava Ciğer	Şht. Mevlüt Duru Cd. No:13, Gebze	2943549	4080461	1	9
+Gebze Tavsanlı Ilkogretim Okulu	İstanbul İzmit Yol Gebze	2951146	4081531	10	9
+BURAK ET VE TAVUK KASABi	81020. Sokak 18, Şahinbey	3733667	3705576	33	9
+Cigerci ve Tavacı Muharrem Usta	Gevran Caddesi 1, Yenişehir	4021933	3792089	1	9
+Tavuk Dünyası İzmir Hatay Cadde	Murat Reis Mahallesi Şehit Ceysu Ceylan Sokak No:304, İzmir	2710611	3840179	1	9
+Öz İkiz Kasap Et Tavuk	Özgürler Caddesi 34A, Çorlu	2778355	4115303	33	9
+Tavuk Dünyası 26 Vega Outlet	Çamlıca Mahallesi Gülperi Sokak No:1, Eskişehir	3047780	3978050	1	9
+Tavada Tavuk Park 328 AVM	Park328 Mall, Adnan Menderes Blv. Kat 1, Osmaniye	3623453	3706466	1	9
+Xalo Mahsum Canlı Tavuk Yeri	1813. Sk. No:31, Batman	4112391	3788797	17	4
+Edirne Aydın Tava Ciğer Satış Noktasi	tahmis çarşısı, Edirne	2658125	4166201	1	9
+EGE YEM & Güvercin ve Tavuk Bakım Ürünleri	Şht. Pyd. Er Mehmet Ali Tosun Bulvarı 120, Efeler	2786605	3783104	33	9
+Git Git Chicken Tavuk Doner Nazilli	Uzun Çarşı Sk. No:15, 09800, Nazilli	2832673	3791547	3	9
+Tavuk Dünyası Bursa Özlüce Karya 29 Avm	29 Ekim Mahallesi Uğur Mumcu Bulvari No:25, Bursa	2891250	4022049	1	9
+Doç. Dr. Mustafa Kalemli Tavşanlı Devlet Hastanesi	Hacı Ahmet Kırı Mevkii No:1, Tavşanlı	2948469	3955351	5	9
+Tavacı Şükrü Kaburga Sofrası Fahri Kayahan Şube	Tavacı Şükrü Turgut Özal, Fahri Kayahan Blv, Yeşilyurt	3826522	3833987	1	9
+Yeşilpınar Vera Anaokulu ''Bölgenin en çok tavsiye edilen anaokulu''	Karadolap Mahallesi Veysel Karani Cad No : 2, 2 Veysel Karani Metrosu, Eyüpsultan	2892967	4107951	10	9
+Tavuk Dünyası	Ali Çetinkaya Mahallesi Kırlangıç Sokak No:7, Balıkesir	2670615	3933806	33	9
+Tavuk Dünyası	Çağlayan Mahallesi Lara Caddesi No:331/3, Antalya	3077955	3685120	1	9
+Tavuk Dünyası	Barbaros Mahallesi Kandiller Çıkmazı 16/I, Antalya	3070817	3688419		9
+Tavuk Dünyası	Akkent Mahallesi Hüseyin Okan Merzeci Bulvari No:756, Mersin	3455471	3676956	1	9
+Tavuk Dünyası	Kıbrıs Şehitleri Cd. No:26, Biga	2724842	4022681	1	9
+Tavuk Dünyası	Seyit Ahmet Mahallesi 794. Sokak No:2, Manisa	2783432	3894339	1	9
+Tavuk Dünyası	Tahtakale Mahallesi Faruk Nafız Çamlıbel Caddesi No:2S, İstanbul	2871160	4106404	1	9
+Tavuk Dünyası	Tomtom Mahallesi İstiklal Caddesi No:213, İstanbul	2897567	4103037	33	9
+Tavuk Dünyası	Mimar Sinan Mahallesi Çavuşdere Caddesi No:4, İstanbul	2901810	4102166	1	9
+Tavuk Dünyası	Burç Mahallesi, İstasyon Caddesi, No:7, BURDUR	3028187	3771957	3	9
+Tavuk Dünyası	Cumhuriyet Mahallesi Atatürk Bulvari No:50, Uşak	2939649	3867279	1	9
+Tavuk Dünyası	Millet Mahallesi Derya Caddesi No:58/A, Bursa	2909332	4021281	1	9
+Tavuk Dünyası	Barbaros Halk Caddesi, No:8B, İSTANBUL	2910135	4098507	3	9
+Tavuk Dünyası	Atatürk Mahallesi Alemdağ No:18B, İstanbul	2908537	4102456	1	9
+Tavuk Dünyası	Sarigazi Mahallesi Atatürk Caddesi No:16, İstanbul	2920041	4100744	33	9
+Tavuk Dünyası	Hüseyin Avni Ulaş Mahallesi Alparslan Türkeş No:19, Erzurum	4124399	3987965	1	9
+Tavada Tavuk	Flyinn, Harman Sokak 48, Bakırköy	2880425	4097287	1	9
+Tavada Tavuk	Historia Alışveriş ve Yaşam Merkezi, İskenderpaşa Mahallesi, Fatih	2894530	4101402	1	9
+Akdeniz Taverna	35. Sk. No:2, Muratpaşa	3069629	3688889		3
+Tavuk Ciftligi	Konyaaltı Beach Park, Muratpaşa	3066767	3688040	1	9
+Cagri Tavukculuk	Eski İzmir Cd. No:740 D:1, Karabağlar	2710697	3836649	33	9
+Cayma Tava	İzmir Çanakkale Yolu No:48, Dikili	2692716	3907899	1	9
+TAVAK KÖYÜ	TAVAK KÖYÜ/SELENDİ/MANİSA, Bornova	2720877	3844382	4	9
+Ecrin Tavukçuluk	Albayrak Cd. No:77, Söke	2740619	3774628		9
+Dost Tavukçuluk	Arıkaltı Caddesi, Egemen Mahallesi, 35733 Kemalpaşa/İzmir	2758719	3845942	33	9
+Ustam Tavukculuk	Ziraat bankası yanı, Şht. Astsubay Ömer Halisdemir Cd 19-15, Sarayköy	2892534	3792280	1	9
+Tavus Ticaret	İnönü Cd. No:53/E, Kuyucak	2846266	3791390	33	9
+Sicak tava	1. Erdal Sk. No:8 D:1, Osmangazi	2898553	4023190	1	9
+Tavuk Yiyelim	Şirinevler Mahallesi Meriç Sokak No: 2/A Yaman İş Merkezi B.Evler /, Bahçelievler	2884529	4099242	1	9
+Ozlem Tavukculuk	İstasyon Cad, Lüleburgaz	2735376	4139933	1	9
+Tavşanlı Müftülüğü	Kütahya Caddesi 64, Tavşanlı	2949401	3954517		9
+Nas Tavukculuk	Orhan Kemal Blv. No:54, Ceyhan	3580836	3704277	33	9
+Dolunay Tavukçuluk	Bağdat Cad. 18/C, Maltepe	2913785	4092275	33	9
+Nisan Tavukçuluk	serinyol mahallesi,hatay, Atatürk Cd. no:46/b, Antakya	3621264	3636191	17	9
+Tavşantepe Ilıca	Maraş, Onikişubat	3687278	3785364	1	9
+Tavşantepe Ilıca	Maraş, Onikişubat	3688330	3788330	1	9
+Akdogan Tavukculuk	27 Mayıs Cd. No:12, Nusaybin	4121215	3707187	1	9
+Edirne Tava Ciğer	Sanayi Sitesi 22. Sk, Edirne	2657793	4165877	1	9
+Ateş Şarküteri ve Tavukçuluk	Ortaokul Sk, Kumluca	3028858	3636922	33	9
+Catalda Tavuk Karsiyaka	Salah Birsel Sk, Karşıyaka	2711851	3845848	1	9
+Tavuk Dünyası Nazilli	Altıntaş Mahallesi İstasyon Bulvari No:21A, Aydın	2832723	3791460	1	9
+Ödemiş Tavuk Pazarı	İstasyon Cad, Ödemiş	2797664	3822495	17	9
+Tavuk Dünyası Mudanya	Ömerbey Mahallesi Halitpaşa Caddesi No:75A, Bursa	2888694	4037432	1	9
+Tavachi Cafe and Restaurant	No:6/B prof.dr.Yılmaz büyükerşen cad Değirmenaltı Mahallesi, Süleymanpaşa	2757817	4098769	2	9
+Akbank Tavas Şubesi	Samanlık Mahallesi Hükümet Caddesi No:33, Denizli	2906966	3757185	12	9

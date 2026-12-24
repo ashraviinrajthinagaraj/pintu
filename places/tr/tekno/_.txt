@@ -1,0 +1,401 @@
+#2_26_40 2_32_36 2_26_38 2_26_39 2_27_37 2_27_38 2_28_37 2_29_40 2_27_41 2_29_41 2_28_41 2_29_37 2_30_37 2_30_38 2_34_38 2_32_41 2_36_37 2_36_39 2_39_40 2_28_36 2_29_36 2_30_36 2_34_36 2_28_38 2_27_40 2_28_40 2_32_37 2_29_39 2_32_39 2_35_38 2_32_40 2_31_40 2_37_37 2_39_38 2_43_38 2_27_39 2_30_39 2_33_37 2_34_39 2_36_41 2_41_38 2_29_38 2_34_37 2_35_37 2_35_36 2_33_39 2_34_40 2_30_40 2_31_41 2_35_41 2_38_38 2_40_37 2_38_40 2_31_36 2_36_36 2_39_39 2_36_40 2_42_38 2_43_40 2_38_37 2_41_37 2_37_40 2_26_41 2_33_36 2_31_38 2_35_40 2_33_41 2_37_36 2_35_42 2_44_39 2_28_39 2_40_41 2_31_37 2_31_39 2_32_38 2_40_38 2_33_38 2_39_41 2_35_39 2_33_40 2_30_41 2_34_41 2_36_35 2_43_37 2_37_38 2_37_39 2_37_41 2_39_37 2_40_40 2_40_39 2_41_39 2_42_37 2_43_39 2_42_40 2_41_40 2_44_37 2_42_41 2_41_41
+Teknosa	Keykubat Blv. No:219, Alanya	3203191	3654348	33	9
+Teknosa	Hükümet Cd. No:41, Aliağa	2697383	3880157	33	9
+Teknosa	Kadıköy Mah. Çanakkale Asfaltı Novada AVM No:40 GF Blok Mağaza No:14, Edremit	2698439	3959914	33	9
+Teknosa	Müze Blv. No:1, Efeler	2786093	3784542	33	9
+Teknosa	Atatürk Blv. No:234, Turgutlu	2770425	3849419	33	9
+Teknosa	Uzun Çarşı Sk. No:71, Nazilli	2832654	3791703	33	9
+Teknosa	Kıbrıs Şehitleri Cd. No:64C, Osmangazi	2906041	4019690	33	9
+Teknosa	Derviş Kavşağı Mağaza, Salih Omurtak Cd. No:1-2-3, Çorlu	2783391	4115021	33	9
+Teknosa	Atatürk Cd. No:51, Çerkezköy	2799905	4128738	33	9
+Teknosa	Tepe Nautilus Avm No:1 D:163, Kadıköy	2903231	4099934	33	9
+Teknosa	Çeçen Sok. No:25, Üsküdar	2905483	4100098	33	9
+Teknosa	Büyükdere Cd. No:22, Şişli	2899246	4106307	33	9
+Teknosa	Doğan Demircioğlu Cd. No:2, Pamukkale	2908948	3775381	33	9
+Teknosa	Bahçelievler Mh. 156. Cd 1.Kat Magaza No:134-135-136-174, D:175, Isparta	3054516	3778191	33	9
+Teknosa	Park Afyon AVM, Mareşal Fevzi Çakmak Blv. No:2 Bodrum Kat, Afyonkarahisar	3055495	3875419	33	9
+Teknosa	Kılıçaslan Mh. 7/Atatürk Blv. No:43 Magaza No:08 1, BK Kat, Aksaray	3403096	3836881	33	9
+Teknosa	Tatlıkuyu Mh. Anibal Cd. No:1B-15 Gebze Center Alışveriş ve Yaşam	2944290	4079531	33	9
+Teknosa	Can Park AVM magaza No:B134, Alemdağ Cd No:169, Ümraniye	2910591	4102482	33	9
+Teknosa	Cevizli Mh. Tugay Yolu Cd. No:73 Maltepe Carrefoursa	2916385	4091941	33	9
+Teknosa	Bayır Mah. Kemal Güneş Cad. Onel Alışveriş Merkezi No: 92 D: Z06-07, Karabük	3261605	4119614	33	9
+Teknosa	Park 328 Avm Magaza, Şair Abay Kunanbay Cd. No:3 No:101/A, Osmaniye	3623347	3706386	33	9
+Teknosa	Gültepe Mh. Farabi Cd. No:22 Sivas Primemall AVM Zemin Kat Mgz.	3699280	3973037	33	9
+Teknosa	Devlet Karayolu Cd No:101, Ortahisar	3976063	4099987	33	9
+VDF Teknoloji	Adnan Menderes Blv. No:90A, Efeler	2784521	3783905		9
+Ems Teknoloji	Yıldırım Cd. No:141 D:143a, Nilüfer	2897690	4020998		9
+Pozitif Teknoloji	171A Büyükdere Caddesi, Şişli	2901376	4107639		9
+Tekno Doğa	Zafer Cd. No:61 D:13, Sultandağı	3123560	3852849	33	9
+KUTBAY Teknoloji	Yavuz Selim, 12. Cd. Pasaj Eryaman No:9 D:126, Etimesgut	3261761	4000356	33	9
+GOSB Teknopark	Hightech Binası, Kemal Nehrozoğlu Cd. 400. Sokak, Çayırova	2942635	4084794		9
+BarSam Teknoloji	Hasanlı Cd. No:17/B, Çarşamba	3671843	4119714	33	9
+Cumhuriyet Teknokent	Kardeşler Cd. No: 7/2 B Blok, Sivas	3704145	3970736		9
+Turkcell Keskindağ Teknoloji	Saracoğlu Caddesi 44/1A, Ödemiş	2797585	3823098		9
+E Dinamik Bilişim Teknolojileri	2118. Sk No:28/A, Esenyurt	2866458	4101071	33	4
+YTU Yildiz Teknopark	Yıldız Teknopark, Yıldız Teknik Üniversitesi, Davutpaşa Kampüsü, Güngören	2888966	4101958	11	9
+Parlak Lazer Teknolojileri	Giyimkent 20. Sokak 14, Esenler	2887401	4107256		9
+Teknokta Eğitim Danışmanlık	Dereboyu 2. Cadde 14, Sarıyer	2902219	4111230	10	9
+Anitec Teknoloji ve Mühendislik A.Ş.	2142. Cadde 7, Çankaya	3277171	3991265	33	9
+Muğla Teknoloji ve Kültür Koleji	37 Nolu Sok No:4, Menteşe	2836811	3719851	10	9
+Bursa Bilim Ve Teknoloji Merkezi	Fuar Cd. No:23, Osmangazi	2906971	4022833	21	9
+Yaren Bilgisayar Bilişim Teknolojileri	605. Sk 10A, Bağcılar	2885981	4101980		4
+Pendik Rasyonel Teknoloji Koleji	E-5 Yanyolu No:12, Pendik	2924176	4088557	10	9
+Eryaman Rasyonel Teknoloji Koleji	Prof. Dr. Necmettin Erbakan Cd No:13, Etimesgut	3260770	3996593	10	9
+İslam Bilim Ve Teknoloji Tarihi Müzesi	Gülhane Park Restaurant, Nöbethane Caddesi 1, Fatih	2897937	4101315	21	9
+Tekno Market Vodafone Cep Merkezi	Palalı Süleyman Cd. No:20, Osmaniye	3624949	3707381	33	9
+teknodus.com Duşakabin,Tekne,Küvet ve Sauna Sistemleri	Anadolu Caddesi 487A, Karşıyaka	2710517	3847365		9
+Emre Ünsal Teknoloji Ürünleri Vodafone Ana Bayii	Demircioğlu Cd. 23/B, Çanakkale	2640668	4014743	33	9
+Teknosa	Tepe Mahallesi Ulusal Egemenlik Caddesi No:16, Muğla	2827089	3685570	33	9
+Teknosa	Taşyaka Mahallesi Ölüdeniz Caddesi No:12, Muğla	2913244	3662375	33	9
+Teknosa	Markantalya AVM Mağaza, Yener Ulusoy Blv. No:1 No:003-2K28, Muratpaşa	3070387	3689271	33	9
+Teknosa	Güvenevler Mahallesi 20. Caddesi No:1, Mersin	3458862	3678550	33	9
+Teknosa	Beyazevler Mahallesi Akçay Caddesi No:101, İzmir	2713380	3833815	33	9
+Teknosa	Bahçelerarası Mahallesi Mithatpaşa Caddesi No:1444, İzmir	2705559	3839499	33	9
+Teknosa	Yiğitler Mahallesi Menderes Caddesi No:198, İzmir	2715556	3839152	33	9
+Teknosa	Avm Magaza, Adana Blv. No:57 No:Z-36, Tarsus	3490435	3692024	33	9
+Teknosa	Floor, Door, Ali Rıza Efendi Cd. No:4, 2nd, No:211, Yunusemre	2740046	3861660	33	9
+Teknosa	Atatürk Mahallesi Aydın Caddesi No:216	2742651	3776742	33	9
+Teknosa	Seyit Ahmet Mahallesi 787. Sokak No:2, Manisa	2783462	3894350	33	9
+Teknosa	AVM, Şehitler Mh. Park Cd, Kipa No:963 Zemin kat Mağaza No:9, Salihli	2812523	3848269	33	9
+Teknosa	Şehreküstü Mahallesi Cemal Nadir Caddesi No:108, Bursa	2905939	4018780	33	9
+Teknosa	Aydoğdu Mahallesi Hükümet Caddesi No:308, Tekirdağ	2749885	4097591	33	9
+Teknosa	Koza Mahallesi 1655. Sokak No:6, İstanbul	2866749	4105691	33	9
+Teknosa	Mgz. No: BB12, Halkalı Cd No:132, Küçükçekmece	2879692	4100706	33	9
+Teknosa	8 Kasım Mahallesi İstasyon Caddesi No:153, Kırklareli	2734666	4138455	33	9
+Teknosa	Çobançeşme Koşuyolu Cd. No:73/3, Bakırköy	2888632	4099751	33	9
+Teknosa	Kocatepe Mahallesi Paşa Caddesi No:3, İstanbul	2889757	4104512	33	9
+Teknosa	Yeşilpınar Mahallesi Şht. Metin Kaya Sokak No:11, İstanbul	2892254	4107475	33	9
+Teknosa	Mgz. No:L206, Katar Cd No:73, Sarıyer	2903131	4111012	33	9
+Teknosa	Musalla Bağları Mahallesi Kule Caddesi No:8, Konya	3249270	3788896	33	9
+Teknosa	Akkent Mahallesi Eskişehir Karayolu Bulvari No:1, Kütahya	2999539	3943546	33	9
+Teknosa	Bahçelievler Mahallesi Mustafa Parmaksız Caddesi No:56, Nevşehir	3470921	3863560	33	9
+Teknosa	Mustafa Kemal Mahallesi 2123. Caddesi No:2/2, Ankara	3277843	3991050	33	9
+Teknosa	Oran Mahallesi Kudüs Caddesi No:1, Ankara	3283280	3984808	33	9
+Teknosa	Hunat Mahallesi Sivas Bulvari No:24/A, Kayseri	3549682	3872418	33	9
+Teknosa	Kaynarca Mahallesi Elka Sokak No:33, İstanbul	2927398	4086453	33	9
+Teknosa	Sahil Mahallesi Yalova İzmit Karayolu Caddesi No:85	2932129	4066542	33	9
+Teknosa	Etiler Mahallesi Ankara Ayaş Yolu Bulvari No:89	3263130	3996556	33	9
+Teknosa	Ovacık Mahallesi Yozgat Bulvari No:99, Ankara	3282283	4001646	33	9
+Teknosa	Ovacık Mahallesi D - 100 Karayolu Caddesi No:34, Kocaeli	2997920	4075885	33	9
+Teknosa	Camikebir Mahallesi İstanbul Caddesi No:47, Düzce	3115404	4084035	33	9
+Teknosa	Yaprak Mahallesi İstasyon Caddesi No:76, Gaziantep	3738055	3706991	33	9
+Teknosa	Cumhuriyet Mahallesi Malatya Caddesi No:70, Elazığ	3917506	3866563	33	9
+Teknosa	Serhat Mahallesi Cumhuriyet Caddesi No:147, Van	4339331	3849279	33	9
+Teknovira	Yıldız Cd. no:130/B, Karabağlar	2711178	3839478	33	9
+Teknogolddepo	Cumhuriyet Caddesi 12, Sultangazi	2890413	4109734	33	9
+Teknolife	Sivas Caddesi Yücel Alp Altı No:99/b, Melikgazi	3550432	3872652	33	9
+Teknofix	Aslanbey Caddesi 1, Maltepe	2912377	4095027		9
+Trakya Teknopark	3, Zübeyde Hanım Cd, Edirne	2657507	4166804		9
+Antalya Teknokent	Kepez	3064592	3690008		4
+Teknokta Bilgisayar	3006. Sk. no 3, Kepez	3067828	3690593	33	4
+Bilsam Teknoloji	Yeni Dünya, Yenigün Mahallesi Köroğlu Bulvarı, 1 Sitesi No:48 A/B, Muratpaşa	3072540	3690372	33	9
+Baris Teknomarket	İbrahim Sözen Cd. no:33 z-02, Manavgat	3145119	3678786	33	9
+Teknoser Stone	54. Sk. No:4, Çiğli	2694231	3850024	33	4
+LGS Teknoloji	İstiklal Cd. No:108 D:B, Aliağa	2696747	3879884	33	9
+Teknoca Bilişim	Abdi İpekçi Cd. 177/B, Bornova	2720193	3843835	33	9
+Teknoloji Parkı	2312. Sokak 11C, Şehzadeler	2742692	3861584	33	9
+Gökçe Teknoloji	Yeşilyurt mah. İbrahim uslu CAD, Alaşehir	2866273	3833981	33	9
+Kurtoğulları Teknoloji	Şehit J. Astsb. Üçvş. Özgür Artunç Bulvarı 142, Gördes	2829026	3893404		9
+Ulutek Teknopark	Ulutek Teknopark, Özlüce, Görükle Kampüsü, Özlüce Mahallesi, Uludağ, Nilüfer	2885874	4022237		9
+Narin Teknoloji	Kemerçeşme Cd. No:218, Osmangazi	2906543	4021093		9
+OguSoft Teknoloji	İstanbul Tower, Uluyol Cd. No:19 A32, Bayrampaşa	2891062	4104688		9
+Neutron Teknoloji	Işıl Sokak 2, Kağıthane	2897026	4106580	33	9
+Provideo Teknoloji	Halit Ziya Türkkan Sk. Famas Plaza No:17 A Blok Kat:9 Daire:32, Şişli	2897372	4106275	33	9
+Teknobil Koleji	1201. Sk. No:1, Pamukkale	2921100	3769426	10	4
+Han Teknoloji	Bebek Yokuşu Sokak 2C, Beşiktaş	2903435	4108046	33	9
+Erciyes Teknopark	Yıldırım Beyazıt Mahallesi E.Ü. TGB İdare ve Kuluçka, Aşık Veysel, Melikgazi	3553206	3871364		9
+Cukurova Teknokent	Balcalı Balcalı Mah. Güney Kampüs Bulv. Teknokent Sitesi Yönetim ve, Adana	3536129	3704156		9
+Rivo Teknoloji A.Ş.	Tekstilciler Cd. No:1 D:H, Çankaya	3281616	3989639		9
+Eray Teknoloji A.Ş.	1324. Cadde 27, Çankaya	3282529	3989035	33	9
+Teknokent Elektronik	Konya Sk, Altındağ	3285958	3994048	33	9
+Teknoloji Outlet	Ankara Yolu Cd No:191, Yıldırım	2909916	4019174	33	9
+Teknopark Emlak	Osmanlı Blv. Çağdaş Center İş merkezi no 10 Dükkan 99, Pendik	2930936	4092898		9
+Teknopark İstanbul A.Ş.	Teknopark Blv No:1, Pendik	2931333	4092375		9
+Teknocitym çekmeköy	Çavuşbaşı Cd. No:40, Çekmeköy	2917399	4103310	33	9
+Teknotel Elektronik	Mimar Sinan Cd. No:6, Ataşehir	2909172	4099212	33	9
+Robolink Teknoloji	1193. Sk. No:24, Yenimahalle	3273534	3997092	33	4
+Sakarya Teknokent A.Ş.	Teknoloji Geliştirme Bölgesi Sakarya Üniversitesi Esentepe Kampüsü, Serdivan	3033869	4074141		9
+BÜDOTEK Teknopark	Dudullu OSB Mah DES 2. Caddesi No:D:8, Ümraniye	2918229	4100114		9
+Ser Teknoloji	Şht. Ömer Halisdemir Blv No:203 / A, Keçiören	3288558	3998012	33	9
+Teknopark Cafe	Şehit Rafet Karacan Bulvarı 24, İzmit	2993988	4076517	2	9
+Düzce Teknopark	Teknopark Caddesi No.1, Düzce	3117226	4090122		9
+Teknopark İletişim	Lozan Cd. NO 38/A, Atakum	3626303	4133559		9
+Sis Teknoloji	747. Sokak No: 2/3, İlkadım	3627456	4129139		9
+Onur Teknoloji	Uzun Sk. No:40A, Ortahisar	3972728	4100540		9
+Yüksel Teknoloji & İletişim	Yıldız Cd. No:45/A, Muratpaşa	3068266	3689245	33	9
+Prolite Bilişim Teknolojileri	Dörtyol Bulvarı 47E, Kemer	3054965	3659994	33	9
+Tekno Game Center	Zübeyde Hanım Caddesi 8A, Karşıyaka	2711548	3845850	2	9
+Özgüneş Bilişim Teknolojileri	İsmet Kaptan Mah. 1369 Sok. No:35/A Çankaya, Konak	2713980	3842325	33	9
+Mobilteam Bilisim Teknolojileri	Kıbrıs Şehitleri Cd. No: 135 / A, Konak	2714350	3843823	33	9
+Nano Teknoloji Bilgisayar	1915. Sk. no:6/b, Bayraklı	2716590	3846340	33	4
+SNS Bilişim Teknoloji	574. Sk. No:59 Kat:4 Dai:4, Konak	2713105	3840734		9
+MTL Bilişim Teknolojileri	Şehit Pilot Üsteğmen, Şht. Plt. Ütğm. Türker Aydın Sk. No:51/A, Bayraklı	2718239	3845943	33	9
+HostLAB Bilişim Teknolojileri	İzmir Yolu Cd No: 202/8, Nilüfer	2896148	4021377		9
+Etki Bilişim Teknoloji	Ahmet Yesevi Caddesi 173A, Bahçelievler	2883855	4100660	33	9
+Kronotrop YTÜ Teknopark	Yıldız Teknik Üniversitesi Teknopark YTÜ-Davutpaşa Kampüsü, D2 Blok, Güngören	2889156	4101923	2	9
+Peranet Bilgi Teknolojileri	Altunizade Mh Ord. Prof. Dr. Fahrettin Kerim Gökay Caddesi No:18, Üsküdar	2904366	4102048		9
+Pamukkale Teknokent Yönetici A.Ş	Teknokent, Hüseyin Yılmaz Cd. No:67 C blok, Pamukkale	2909245	3773867		9
+Arı 2 Teknokent	Katar Cd, Sarıyer	2903380	4110826		9
+Lacivert İletişim Teknolojileri	Sahibiata Cd. No:16D, Meram	3250027	3786872	33	9
+Göller Bölgesi Teknokenti	Isparta	3052889	3784375		4
+Plus Bilişim Teknoloji	Çiçek, 113. Cadde 56B, Isparta	3055469	3776363	33	9
+Çemrek Bilgi Teknolojileri	Aşık Veysel Blv. ERCİYES TEKNOPARK No:56 D:4.BİNA 67/3 NO:55, Melikgazi	3553266	3871392		9
+Performa Bilgi Teknolojileri	Via Flat İş Merkezi, Nergiz Sk. No:7/2/87, Yenimahalle	3280901	3991393		9
+Gökçek Tekno Market	Birkan Sk. Tac sitesi D:15/ D, Kocasinan	3549369	3872412	33	9
+Hivza Güvenlik Teknolojileri	Tuğrul Caddesi 53, Körfez	2978764	4075328		9
+DGS Baskı Teknolojileri	Filiz Sk. No:19, Maltepe	2914458	4093996		9
+Seenergy Güvenlik Teknolojileri	Melih Gökçek Blv. KÖŞE İVEDİK İŞ MERKEZİ D:4BJ NO:85, Yenimahalle	3273579	3998612	33	9
+Düzce Teknokent Koleji	Düzce	3117265	4083501	10	4
+Teknopark Bilgisayar Sistemleri	No:17/a şehitler mah. topaloğlu 2 sok, topaloğlu sok no:17/a, Kilis	3711167	3671637	33	9
+Tekno kent koleji	akyar köyü, Osmaniye	3619588	3705597	10	9
+Teknonet Fen Lisesi	Dr. Nizamettin Özgül Sokak 16, Şehitkamil	3734785	3707444	10	9
+Adıyaman Teknokent Koleji	Altınşehir mahallesi, 3080 Sokak No:2/1, Adıyaman	3822173	3774663	10	9
+Bilim Teknoloji Koleji	Sanayi Cd. No:16, Cizre	4218882	3732804	10	9
+Teknojet Makina Sanayi Ve Ticaret	5627/2. Sokak 32, Bornova	2718549	3842866	33	9
+Harf Kırtasiye Kitap Teknoloji	Tuna Cd. 161E, Nilüfer	2898211	4022425	33	9
+Sezer Tarim ve Sagim Teknolojileri	Sırabademler Mah., Karacabey - Bursa Karayolu Kümeevler No:14	2836386	4018211		9
+Kocaeli Sağlık Ve Teknoloji Üniversitesi	Yahya Kaptan, İzmit	2988420	4069873	11	9
+Özel Teknokent Bitek Koleji	Ankara Bulvarı 71, Merkezefendi	2910046	3779099	10	9
+KTO Teknoloji ve Egitim Kampüsü	10753. Sk. No:7, Karatay	3255741	3794482	10	4
+VBT Yazılım A.Ş. Konya Teknokent	Akademi Mah. Gürbulut Sok. No:67 Kat:2 Daire:242-243, Selçuklu	3250802	3800157		9
+Karmod Prefabrike Yapi Teknolojileri	Keban Sk. No 4, Tuzla	2938461	4090147		9
+Sivas Bilim Ve Teknoloji Universitesi	Mecnun Otyakmaz Cd No:1, Sivas	3698822	3972573	11	9
+Sivas Bilişim Teknolojileri MTAL	Sivas Bilişim Teknolojileri, MTAL, 68-Rüzgarlı Sk. No:21	3697119	3973734	10	9
+Fırat Üniversitesi Teknoloji Fakültesi	Fırat Üniversitesi Teknoloji Fakültesi, Elazığ	3919609	3868102	11	9
+Izmir Teknoloji Gelistirme Bolgesi Iztekgeb	İzmir Teknoloji Geliştirme Bölgesi A.Ş. A4 Binası İYTE Kampusü, Urla	2663425	3831416		9
+Is-Mail Iletisim ve Teknoloji Merkezi	Yeni Mah Çetintürk Park Konutları No:3/B 14, Mimar Sinan Cd, Kumluca	3028462	3636644	33	9
+Yigit Yazilim Gelistirme Teknoloji ve Muhendislik	1367. Sk. No:18 Kat:2 D:205 35340, Konak	2714147	3842332		9
+GenÇLer Teknolojİ İNovasyon LİMİTed ŞİRketİ	Karatay	3254296	3786540	33	4
+InnoPark Konya Teknoloji Geliştirme Bölgesi	101.Cd No:2, Selçuklu	3259076	3795649		4
+Bilgi Teknolojileri ve İletişim Kurumu - BTK	Dumlupınar Bulvarı 276, Çankaya	3275209	3990839		9
+Karabulut Bilişim Teknolojileri ve Güvenlik Sistemleri	Nabi Sk. No : 4D, Düzce	3116445	4083655		9
+Gaziantep Islam Bilim Ve Teknoloji Üni	Beştepe Mahellesi, Şahinbey	3729992	3697884	11	9
+Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi	Çatalan Caddesi 198, Sarıçam	3525076	3700587	11	9
+Adana Bilim Ve Teknoloji Üniversitesi Mühendislik Fakültesi	No:201/5 Sarıçam	3538536	3703925	11	9
+Bahcesehir Koleji Ankara Fen ve Teknoloji Lisesi	1421. Sk. No:4 06520, Çankaya	3281932	3991175	10	4
+Ahmet Uğur Turhan Fen Ve Teknoloji Lisesi	Kayalık Küme Evleri No:110/3, Ortahisar	3979394	4095866	10	9
+ZİRve ElektronİK Teknolojİ Gsm Aksesuar AurİS Antalya	YENER ULUSOY BUL. KIZILSARAY MAH.86.SOKAK OBUZ APT. 13/C, Muratpaşa	3069898	3689165	33	9
+Tekno Kauçuk Sanayii Anonim Şirketi GOSB Tesisi	Doğan Lastik Fabrikası, İhsan Dede Cd. No:126, Gebze	2942416	4086499		9
+Mercan Teknoloji Makina Sanayi ve Ticaret Anonim Şirketi	5.Organize Sanayi Bölgesi 83511 Nolu Cad. No:12, Şehitkamil	3733510	3715469	33	9
+Onur Yapı Otomasyon Otomatik Kapı ve Kepenk Teknolojileri	Küsget Sanayi mah. 60011 No:9, Şehitkamil	3742968	3708420		9
+Akıllı Cep Dünyası Teknoloji Mağazası Kvk Bayii	Mustafa Kökmen Bulvarı 5/j, Nizip	3779828	3701038	33	9
+Hisar Anadolu İmam Hatip Lisesi Fen ve Teknoloji Proje Okulu	İbrahim Etem Cd. No:79, Bayraklı	2719042	3847191	10	9
+Teknosa	Atatürk Cd. No:207, Çanakkale	2641081	4012411	33	9
+Teknosa	Efeler Mahallesi Atatürk Bulvari No:53, Aydın	2727239	3736243	33	9
+Teknosa	İsmet İnönü Bulvarı 14C, Kuşadası	2726096	3786179	33	9
+Teknosa	Caher Dudayev Blv No:40, Karşıyaka	2707443	3847469	33	9
+Teknosa	R. Şevket İnce Mahallesi 2148/9. Sokak No:1, İzmir	2717955	3848069	33	9
+Teknosa	372. Sk. No:1, Bornova	2720910	3845008	33	4
+Teknosa	Fatih Cd. No:3, Soma	2760619	3918258	33	9
+Teknosa	Eskibağlar Mh. Üniversite Blv. No:21 Mağaza No:1B11 1 Bodrum Kat, Tepebaşı	3051050	3978257	33	9
+Teknosa	İsmet Paşa Cd. 24/A, Karaman	3321598	3718301	33	9
+Teknosa	Cacabey Cd. No:9, Kırşehir	3416194	3914486	33	9
+Teknosa	Süleyman Bey Mh. Cengiz Koçal Cd. No:54/1 Yalova Star AVM Mağaza No:14	2927762	4065882	33	9
+Teknosa	Mor Sümbül Sokak 7/1, Ataşehir	2909784	4099820	33	9
+Teknosa	Cumhuriyet Cd. No:3/A, Bilecik	2997940	4014454	33	9
+Teknosa	Denizevleri Mh. Atatürk Blv Yeşilyurt AVM Zemin Kat Mgz. No:12, Atakum	3629135	4133071	33	9
+Teknosa	Şadırvan Cd. No:28, Bartın	3233785	4163170	33	9
+Teknosa	Atatürk Blv. No:33, Muş	4149182	3873560	33	9
+TeknosİStem	Adnan Menderes Bulvarı 25, Kumluca	3028780	3636702	33	9
+Teknokent	Kahramanmaraş Sütçü İmam Üniversitesi, Avşar Yerleşkesi, Onikişubat	3681628	3758691		9
+TEKNOFORUM	Nermi Tombul Cd no 19/a, Erzincan	3949646	3974714	33	9
+Teknopratik Bilişim	Kemalpaşa, Küçük Hamam Sk, Selahi Aksoy Cd. No:18 pasajı İç kapı No:35, Çanakkale	2640379	4014678	33	9
+Çağlar Teknoloji	Ulusal Egemenlik Caddesi 77B, Marmaris	2827185	3686096	33	9
+Sanal Teknoloji	Rasim Dokur Blv. onüçler apt no:6/a, Tarsus	3488419	3691607		9
+Tekno Plus	Şht. Sami Akbulut Cd. No:63/D, Dikili	2688780	3906961	33	9
+Japon teknoloji	502/4. Sokak 4A, Karabağlar	2712278	3840213	33	9
+BTM Teknoloji	Uzun Döşeme Sk. No:5, Altıeylül	2788292	3964265	33	9
+Batur Teknoloji	3. Demet Sokak 1/d, Osmangazi	2900985	4020050		9
+ZETU Teknoloji	ÜÇEVLER MAH. ASLANTAŞ SOK. NO:7 K:2 OFİS:9 ARKUS İŞ MERKEZİ, Nilüfer	2894845	4021113		9
+Dijmed Teknoloji	Şeyh Sinan Salih Omurtak Caddesi Vakıflar İş Merkezi D:Kat:5 No:520, Çorlu	2780055	4116131		9
+Platin Teknoloji	Cezri Kasım Akar Çeşme Cd. No:5/2, Eyüpsultan	2893668	4104311	33	9
+Ziraat Teknoloji	Yıldız Teknik Üniversitesi Davutpaşa Kampüsü Teknoloji Geliştirme, Güngören	2888982	4101896		9
+Prokom Teknoloji	Hobyar Mah. Hamidiye Cad. Altınhan No:3, D:b, Fatih	2897441	4101542	33	9
+Didivor Teknoloji	Mecidiye Aralığı Sk. No:3/2, Şişli	2899765	4106744		9
+Tekno20 İletişim	Lise Cd. NO:24/A, Merkezefendi	2908616	3777147	33	9
+Wouqer Teknoloji	Emek Cd. No:54, Pamukkale	2908877	3776818		9
+Teknoloji Fakültesi	Selçuklu	3250928	3802844		4
+NETPC Teknoloji	Ürgüp Cd. No:61/A, Nevşehir	3474014	3863107		9
+Makbim Teknoloji	Adalet Caddesi 35C, Seyhan	3532943	3699489	33	9
+Asetra Teknoloji	Reşatbey Mahallesi Seyhan Mahallesi 62013. Sokak, Şair Fuzuli Apt 2/A	3533191	3699620	33	9
+CCH Teknoloji	Bağdat Caddesi 95A, Yenimahalle	3276908	3996115	33	9
+MiPlus Teknoloji	Mustafa Kemal Paşa Blv. No:150/4, Kocasinan	3549564	3873136		9
+Kahramansan Teknoloji	C7. Sokak 39, Yıldırım	2919252	4020607	33	9
+Aynet Teknoloji	Ahmet Tevfik İleri Caddesi 10C, Ümraniye	2911745	4102831	33	9
+Fenac Teknoloji	Eyüp Sultan Cd No:43 D:3, Ataşehir	2918253	4098084		9
+Teknofen Koleji	Turgut Özal Mahallesi 1940 Cadde, Batıkent No: 29, Yenimahalle	3270103	3998570	10	9
+Teknokent Koleji	Gazi Mustafa Kemal Blv. No:11, Dulkadiroğlu	3692403	3756349	10	9
+Tokat Teknopark	Tokat	3648640	4033038		4
+Samsun Teknopark	Üniversitesi Kampüsü, Atakum	3617970	4136115	6	9
+Yiğit Teknoloji	Cumhuriyet Caddesi 104, Merzifon	3546245	4087327		9
+Sanliurfa Teknokent	Ulubağ Mah. No: 287/A, Haliliye, Recep Tayyip Erdoğan Bulvarı	3887251	3716147		9
+Kalkan Teknoloji	Seyran Cd. No:10, Batman	4112210	3788035	33	9
+SD Teknoloji Ortaca	Atatürk Bulvarı 124A, Ortaca	2876344	3683983		9
+Kumluca Teknokent Koleji	Mescit Sokak 18A, Kumluca	3030226	3637466		9
+GMK Teknoloji VODAFONE	Yusuf Gök Apartmanı, Aydınlıkevler, Dumlupınar Caddesi, Gazi Mustafa, Yenişehir	3458748	3678107	33	9
+Hasırcı teknoloji Mersin	Kuvayi Milliye Cd. Metropol İş Merkezi D:105/5 Z75, Akdeniz	3462343	3680345	33	9
+İzmir Teknokent Koleji	Kemalpaşa Cd. No:298, Bornova	2725982	3843845	10	9
+Bilgisayars Teknoloji Sistemleri	Mustafa Kemal Sahil Blv. 109 / A, Konak	2711891	3840992	33	9
+Bodrum Teknoloji Dunyasi	Atatürk Cd. No:32/C, Bodrum	2743418	3703429	33	9
+HSR Baskı Teknolojileri	9081. Sk No:50, Kemalpaşa	2736060	3847221		4
+Times Teknoloji Ltd.Şti	Faik Tokluoğlu Blv. NO:30/10, Tire	2773252	3809645	33	9
+Yaman tekno Market	Anafartalar Caddesi 713, Konak	2714318	3842070	33	9
+W48 Bilişim Teknolojileri	Vizyon İş Merkezi, İsmet Çatak Cd. No:14 K:1, Menteşe	2836630	3721434	33	9
+Aytech Su Teknolojileri San Tic Ltd Şti	ALAADDİNBEY MAH. NİLÜFER TİCARET MERKEZİ 646. SK. NO:11/E NİLÜFER	2893892	4020516		9
+Reva Araç Teknolojileri	Köprübaşı Cd. 46/A, Osmangazi	2907972	4021632	33	9
+Eren Bilişim Teknolojileri	Edirne Cd. NO:52/B, Lüleburgaz	2734938	4140857	33	9
+Robart Lazer Teknolojileri	Hanice Caddesi 55, Çatalca	2842709	4117577		9
+Flamingo GYM Teknopark	No:151/L Yıldız Teknik Üniversitesi Teknopark Yerleşkesi, Güngören	2888762	4102127	24	9
+Soffany Gsm Teknolojileri	Fındıkçılar Sokak 13, Fatih	2896953	4101643	33	9
+ERHA Bilişim Teknolojileri	A-2. Cd. No:18-20 D:1, Sultangazi	2887240	4108854		4
+ERHA Bilişim Teknolojileri	A-2. Cadde 18-20, Sultangazi	2889207	4107659	33	9
+Tecpro Bilgi Teknolojileri	VadiKoru Ofis Alanı, Kemerburgaz Cd. F Blok No:10 Kat:2, Sarıyer	2898644	4111340		9
+Evo Bilgi Teknolojileri	Bağlar Caddesi 14, Kağıthane	2897395	4108482		9
+Posslim Bilişim Teknolojileri	Taflan Sk No:11 D:5, Kağıthane	2898378	4108243	33	9
+İnpol Teknoloji Hizmetleri	Mecidiyeköy Mahallesi Lati Lokum Sokak No.31/C, Şişli	2899412	4107030		9
+Aydınlık Teknoloji Bilişim	1105/1. Sk. No:1, Pamukkale	2909730	3777402		4
+Tokoğlu Teknoloji Market	Şehit Polis Sezgin Uludağ Sokak 8A, Isparta	3055434	3776374	33	9
+Tezkom Kompozit Teknolojileri	Organize Sanayi Bölgesi 19 Cadde No:36, Odunpazarı	3068505	3976361	1	9
+Ploza Bilişim Teknolojileri	ploza bilişim, Öveçler Ş, Kabil Cd. 107c, Çankaya	3282705	3987791	33	9
+Alpinled Led Teknolojileri	Celal Bayar Sk. Yeni Sanayi Sitesi No:14, Yahşihan	3346447	3985897	33	9
+Hotel Tekno Park	Yanyol Caddesi 63, Pendik	2929056	4085653	4	9
+Hedef Teknoloji Ürünleri	Arkadaş Sokağı No:33/A, Pendik	2929486	4086597	33	9
+Unite Bilgi Teknolojileri	Mermer Sk. No:4, Kartal	2922475	4089890		9
+Ankara Teknokent Koleji	Plevne Cd. No:30, Mamak	3287973	3994047	10	9
+Zenith Bilgi Teknolojileri	Karaman Çiftliği Yolu Cd. No:47 Kat:16, Kar plaza, Ataşehir	2910630	4097842		9
+Yesis Bilişim Teknolojileri	Adaş Sk. No:18, Ümraniye	2911141	4101886		9
+POS Bilişim Teknolojileri	Ekincioğlu Sk. No: 2/3, Ataşehir	2913599	4098445		9
+Teknoworld Bilgisayar Sistemleri	No:, Yuvam Sk. No:23, Adapazarı	3039671	4077667	33	9
+TeknoKem-Sefa kılıç	Atatürk Bulvarı 16C, Gerede	3219621	4080114		9
+Osmancık Gold Teknoloji	Sabri Turan Cd. No:14, Osmancık	3480066	4097552	33	9
+Proje Bilişim Teknolojileri	Degirmiçem Mahallesi Süleyman Kuranel Caddesi Elmas Apt, Altı /26, Şehitkamil	3736828	3706662		9
+Kibrit Elektronik & Teknoloji	16036.sokak kepkepzade iş merkezi c blok no:6c, Şehitkamil	3737095	3706692	33	9
+Malatya Teknoloji Hastanesi	Beşkonaklar Caddesi 12B, Battalgazi	3832318	3834895	33	9
+DPÜ Simav Teknoloji Fakültesi	DPÜ Simav Dr. İbrahim Naci Eren Yerleşkesi	2901769	3911218	10	9
+Teknomasyon Hidrolik Pnomatik Otomasyon	Üçevler Ticaret Merkezi 66. Sokak No:10, Nilüfer	2893560	4020900		9
+Muril Teknoloji Muhendislik Hizmetleri	Nilüfer Sk. No : 7 / 5	2898244	4021602		9
+Süleymanoğlu Elektrik Bilişim Teknolojileri	yenigün mahallesi bağcılar caddesi, 644. Sk no:12/a	2885852	4102442		9
+Markaj Elektronik Güvenlik Teknolojileri	Yüzer Havuz Sk. Perpa Ticaret Merkezi A Blok 8.Kat No:921, Şişli	2896947	4105973		9
+Okisan Guvenlik Teknolojileri AS Merkez	Okisan Plaza Mahmut Şevket Paşa Mah. Odesa Bulvarı, Ersan Sk. No 24, Şişli	2896719	4105435		9
+Teknoser Operasyon Merkezi (TOM)	Yeşilce Seyrantepe, Demirbaş Sk. No:10, Kağıthane	2900198	4109701		9
+Teknohan Teknoloji Cozum Noktasi	621. Sk. No:12/A, Pamukkale	2909070	3778085	33	4
+Modul Bilgisayar ve Bilişim Teknolojileri	Ahmet Hilmi Nalçacı Cd. no:51/A, Selçuklu	3249162	3788496	33	9
+Teknoloji Dis Ve Saglik Merkezi	106. Sk. No: 7, Karaman	3321524	3718106	6	4
+Sapmaz Havacılık ve İleri Teknolojiler	Batı Sitesi Mh. 2310/1 Cd, Arif Halıcı Sk. Sanayi Sitesi No: 66, Yenimahalle	3269449	3995735		9
+Efetech BİLİŞİM & İLetİŞİM TeknojİLerİ	Paşakapı Cd. NO:10/B, Niğde	3467891	3796956	33	9
+Odtü Bilim Ve Teknoloji Müzesi	Üniversiteler Mah, Çankaya	3277126	3990168	21	9
+Mkek Sanayi Ve Teknoloji Muzesi	MKEK Genel Müdürlüğü yerleskesi Tandoğan Ankara. Türkiye, Yenimahalle	3283806	3993964	21	9
+Artı ve Artı Teknoloji Hizmetleri	Cumhuriyet Caddesi 3, Beykoz	2909652	4109264		9
+19 Mayıs Teknoloji Koleji	Mustafa Kemal Güneşdoğdu Caddesi No:19/1, Çarşamba	3672708	4119085	10	9
+Celal Altun Teknoloji Koleji	Fidancılar caddesi No:2 A, Eyyübiye	3880028	3714553	10	9
+Alyans Iletisim Turkcell Teknoloji Dunyası	Halil Çıvgın Caddesi 1, Kumluca	3028623	3636694	33	9
+Olusum Reklam Dijital Baski Teknolojileri	761. Sk. No:136, Muratpaşa	3069988	3691103		4
+Teknolife iPhone Samsung Teknik Servis	18. Cd. No:4, Yenişehir	3459630	3678420	33	4
+İlser Su Arıtma Cihazı Teknolojileri	Adnan Kahveci Cd. No:199/B, Buca	2716934	3839256		9
+ORANTI KOLEJİ - dil ve teknoloji okulu	6779/1. Sk. no:3, Çiğli	2707825	3848775	10	4
+Ege Bilişim Teknolojileri Yazilim ve Donanim	1479. Sk. No:11 D:5, Konak	2714375	3843999		4
+Teknopet Plastik Ürünleri ve Pet Ambalaj	Sanayi Cd. No:114, Kemalpaşa	2753830	3842710	17	9
+Uskudar Robot ve Teknoloji Arastirmalari Merkezi	Uncular Cd. NO:24, Üsküdar	2901374	4102437	10	9
+Varsak Teknoloji Turkcell DSN Plus	Fatih Terim Cd Yılmaz apt D:1 /A, Kepez	3071368	3697542		9
+Hacettepe Teknokent 4. Arge Binasi	Hacettepe Teknokent 4.Arge No:21, Çankaya	3273789	3986227		9
+Tubitak Uzay Teknolojileri Araştırma Enstitüsü	Çankaya	3277787	3989076	6	4
+MRT Dijital Lazer Ve Baskı Teknolojileri	Fatih Cd. No: 114 B C Blok, Melikgazi	3553976	3872873	33	9
+Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü	Emniyet Mahallesi Milas Sokak Nu:8, Yenimahalle	3282101	3993430		9
+Teknopoint Computer Stationery Books Toys	Yürekli Adam Sk. No:27, Beykoz	2908824	4109456	33	9
+Yağız Mühendislik - Tekno Atelye / ESER	893. Sokak 96E, Düzce	3113339	4084523	33	9
+Okur Elektronik Teknoloji ve Iletisim Merkezi	Yasin Kutluğ Sokak No:1/D, Şehitkamil	3735989	3706666	33	9
+Tekno Ali iletisim Cep Telefonu Tamiri	Hükümet Cd. No:21, Fethiye	2911234	3662073	33	9
+Bosch Form Teknoloji Magazalari Lara Magaza	Barınaklar Blv. No:162/A, Muratpaşa	3078938	3685772	33	9
+T.C. Bilim, Sanayi ve Teknoloji Il Mudurlugu	Elçin Apartmanı, Cumhuriyet Blv No:118, Konak	2713304	3842668		9
+İVM Teknoloji Hidrolik Pnömatik Hortum ve Rakor	129/5 Sk, 4. Sanayi Sitesi No: 10, Bornova	2725139	3846136		9
+Vecihi Hürkuş Havacılık Müzesi ve Teknoloji Parkı	Yenibağlar Uludağ Sokak No:10, Tepebaşı	3050054	3978674		9
+Multitech Teknoloji Sanayi ve Ticaret Limited Şirketi	Turgut Özal Astor Plaza 1467/1. Caddesi No:42 J, Yenimahalle	3272887	3999440		9
+Agt Bilgi Sistemleri Ve Teknolojileri Ticaret Limited Şirketi	Vadi Caddesi 166, Esenler	2887211	4107086	33	9
+Erta Teknoloji Bilgisayar Cep Telefonu ve Güvenlik Sistemleri	Posta Kodu:55500, Yunus Emre Cd. No:59/B, Çarşamba	3671867	4119853	33	9
+Turk Henkel Kimya San Ticaret A S Yapıstırıcı Teknolojileri Fabrikası	Gebze Kimya İhtisas Organize Sanayi Bölgesi, Dilovası	2955668	4081664	33	9
+Teknosa	İsmetpaşa Mahallesi Demircioğlu Caddesi No:8, Çanakkale	2640577	4014763	33	9
+Teknosa	Fabrikalar Mahallesi Namık Kemal Bulvari No:2, Antalya	3067796	3691020	33	9
+Teknosa	Midtown AVM, Cumhuriyet Cd. No:6, Bodrum	2735978	3705659	33	9
+Teknosa	Bahçelievler Mahallesi İnönü Caddesi No:185, İzmir	2711878	3840409	33	9
+Teknosa	Cumhuriyet Cd. No:13/B, Bergama	2717620	3911530	33	9
+Teknosa	Cumhuriyet Mahallesi 23 Nisan Bulvari No:117, Muğla	2778802	3730730	33	9
+Teknosa	Yarhasanlar Mahallesi 8 Eylül Caddesi No:24/A, Manisa	2742730	3861411	33	9
+Teknosa	17 Eylül Mahallesi Atatürk Caddesi No:250, Balıkesir	2798182	4034404	33	9
+Teknosa	Barış Sakarya Caddesi No:1, İstanbul	2865782	4100711	33	9
+Teknosa	Turgut Özal Mahallesi 68. Sokak No:50, İstanbul	2868833	4100370	33	9
+Teknosa	Cumhuriyet Cd. No:15, Kırklareli	2722351	4173470	33	9
+Teknosa	İskenderpaşa Mahallesi Adnan Menderes Bulvari No:2/1, İstanbul	2894496	4101431	33	9
+Teknosa	Altunizade Mahallesi Ordinaryüs Profesör Doktor Fahrettin Kerim Gökay, İstanbul	2903966	4102108	33	9
+Teknosa	Esentepe Mahallesi Büyükdere Caddesi No:171, İstanbul	2901372	4107568	33	9
+Teknosa	Cumhuriyet Mh. Atatürk Blv. No:9 1.Kat 4 Nolu mağaza, Uşak	2940064	3866762	33	9
+Teknosa	Sümer Mahallesi Rasim Erel Caddesi No:3, Konya	3404990	3750681	33	9
+Teknosa	Öğretmenler Blv. No:15/84, Seyhan	3524371	3701898	33	9
+Teknosa	Çınarlı Mh Sabancı Holding İşmerkezi, Atatürk Cad. No:1, Seyhan	3532555	3699047	33	9
+Teknosa	Büyükkırım Mahallesi Sait Akman Caddesi No:11, Adana	3581154	3702512	33	9
+Teknosa	Beştepe Mahallesi Dumlupınar Bulvari No:6/B, Ankara	3280849	3991245	33	9
+Teknosa	Erenler Mahallesi Bağdat Caddesi No:6-B, Kırıkkale	3348259	3985579	33	9
+Teknosa	Altay Cd. No:27, İnegöl	2951123	4008596	33	9
+Teknosa	Viaport Marin AVM Mgz.No:ZK-026, Balıkçılar Sk. No:20, Tuzla	2931793	4081614	33	9
+Teknosa	Fakülteler Mahallesi Cemal Gürsel Caddesi No:87/A, Ankara	3287566	3993132	33	9
+Teknosa	Çayır Cd No:1, Kadıköy	2910009	4097918	33	9
+Teknosa	Küçükbakkalköy Mahallesi Dudullu Caddesi No:23-25, İstanbul	2913190	4098174	33	9
+Teknosa	Sanayi Mahallesi Ömer Türkçakal Bulvari No:7, Kocaeli	2994510	4075669	33	9
+Teknosa	Paşaköy Mahallesi 2266. Sokak, Bolu	3156269	4073268	33	9
+Teknosa	Necip Fazıl Mahallesi Mabeyn Caddesi No:3, İstanbul	2917874	4101563	33	9
+Teknosa	Çepni Mahallesi İnönü Caddesi No:24/35, Çorum	3495219	4054753	33	9
+Teknosa	Arabacıalanı Mh. Eski Kazımpaşa Cd. No:14 Agora Adapazarı AVM, Serdivan	3038049	4077528	33	9
+Teknosa	Arabacıalanı Mahallesi Mehmet Akif Ersoy Caddesi No:8, Sakarya	3036558	4077867	33	9
+Teknosa	İncivez Mahallesi Milli Egemenlik Caddesi No:130, Zonguldak	3176393	4145499	33	9
+Teknosa	Emirefendi Mahallesi Samsun Caddesi No:109	3590966	4155687	33	9
+Teknosa	Prof. Dr. Necmettin Erbakan Cd No:71, Şehitkamil	3731998	3705162	33	9
+Teknosa	İnönü Mahallesi İnönü Caddesi No:192, Malatya	3829665	3834926	33	9
+Teknosa	Fırat Mahallesi Kayapınar Caddesi No:1, Diyarbakır	4017072	3792812	33	9
+Teknosa	Sultan Selim Mahallesi Gazi Caddesi No:3, Giresun	3838458	4091758	33	9
+Teknococuk.antalya	1151. Sokak 2, Konyaaltı	3062604	3687359	10	9
+Teknogenetik	4. Atalar Caddesi 45A, Altıeylül	2788189	3964410	33	9
+Teknoway	Söğütlüçeşme Cad. No:192, Kadıköy	2903400	4099212	33	9
+Teknodor	Koşuyolu Cd. No:31, Gebze	2946236	4079787		9
+Teknosports	Teknopark Bulvarı 1/6A, Pendik	2931623	4092015	24	9
+Teknozen	Necip Mahmut Cd. 82/A, Nizip	3779577	3700937	33	9
+Renault Teknoloji	Fethiye	2913475	3662405	33	3
+Erem Teknoloji	Mevlana Cd. No:64, Muratpaşa	3071540	3689425	33	9
+Asel Teknoloji	ZEYTİNLİK MAH, 1133. Sk. NO:61, Konak	2715939	3841655	33	9
+Go Teknomarket	Hüseyin Çağlayan Sokak No:32/A Donanmacı Mah Karşıyaka/İzmir 35000	2711749	3845588	33	9
+TeknoTel Premium	1479. Sk. No:14/A-B, Konak	2714382	3843984	33	3
+RSN Teknoloji	çetinya sokak no:12, Ödemiş	2797700	3822826	17	9
+Markofist Teknoloji	Hamidiye Cd. Doğubank İş Hanı Bodrum Kat No:19, Fatih	2897501	4101521	33	9
+Glengo Teknoloji	Ticaret Caddesi 9, Esenler	2887293	4106904	33	9
+TDM Teknoloji	Torun Center Ofis Tower, Büyükdere Cd. Kat:5 D:19, Şişli	2899825	4106557		9
+DestekOffice Teknoloji	Şahinler Sk. 19A, Şişli	2899764	4107113		9
+Teknocep Vodafone	Atatürk Blv No:21, Acıpayam	2935115	3742682	33	9
+Kodpit Teknoloji A.Ş.	Pamukkale Üniversitesi Teknokent D Blok G03	2909259	3773875		9
+Mobisis Teknoloji	Hikaye Sokak 9, Şişli	2900768	4106921		9
+Tekin Teknoloji	Strazburg Cd. No:21/B, Çankaya	3285239	3992803	33	9
+Cevizsoft Teknoloji A.Ş	Tasarım Teknokent 2. OSB Çalca Mah No: 1 Kat:1 D:9-10, Kütahya	3002844	3947276		9
+AFSER Teknoloji San Tic Ltd Şti.	128. Sokak 9, Afyonkarahisar	3053138	3875449		9
+Tekincell Teknoloji	KIBRIS CADDESİ, Seyhan	3530304	3698535		9
+Niğde Teknopark	Cumhuriyet Organize Sanayi Bölgesi, Niğde	3461260	3793678		9
+GÜNgÖR Teknolojİ	Turgut Özal Bulvarı Güzelyalı Mahallesi 81157 Sokak H. Gergin, Çukurova	3529478	3704869	33	9
+Teknokent Havelsan	Havelsan Teknokent Binası, Çankaya	3277223	3989357		9
+PM Teknoloji Ltd. Şti.	1335. Cadde 8A, Çankaya	3283010	3989247		9
+Şahane Teknoloji	Hunat Sokak 8, Melikgazi	3549359	3872321		9
+Prime teknoloji	İstiklal Caddesi 48A, Gemlik	2915636	4043128	33	9
+Işık Teknoloji	Atatürk Bulvarı No:6, Ataşehir	2913599	4098492		9
+Merit Teknoloji	Akay Sokak 3, Ataşehir	2909306	4098605	33	9
+KOU Teknopark	Kocaeli Üniversitesi Teknoloji Geliştirme Bölgesi KOÜ Teknopark A.Ş., Başiskele	2988422	4070375		9
+Zay Teknoloji	Zay Teknoloji, 1234. Sokak 15, Erenler	3040948	4074474	33	9
+Ammann-Teknomak A.Ş.	1234. Cadde 141, Yenimahalle	3274864	3998108		9
+Özdemir Teknoloji	Atatürk Cd. NO : 28 A, Terme	3697278	4121135	33	9
+Malatya Teknopark	Battalgazi	3843531	3834040	11	3
+Giresun Teknopark	Pazarsuyu Küme Evler 5, Bulancak	3817200	4093911		9
+Persa Teknoloji	Orhan Doğan Cd. No: 92 / A, Cizre	4219001	3732693	33	9
+Protech Ofis Teknolojileri	100. Yıl Bulvarı 47B, Muratpaşa	3068930	3688969	33	9
+FIXX3D TEKNOLOJİ	34B Sair Esref Boulevard, Konak	2714009	3842642	33	9
+Teknoizm Internet Cozumleri	Folkart Towers A Kule, Manas Blv. Yanyolu No:47B Kat: 34 D:3406, Bayraklı	2717640	3845401		9
+Sude Tekno Market	Atatürk Blv, Köyceğiz	2868861	3695850	33	9
+Digitorium Elektronik Teknolojileri	Anafartalar Cd. No:33/A, Nilüfer	2883527	4022244		9
+Enformak Plastik Teknolojileri	9. Cd. No14, Beylikdüzü	2865602	4099168		3
+İstanbul Teknokent Entertech	Arı Sokak 37, Avcılar	2872270	4099549	11	9
+My Pc Teknoloji	MEHMET AKİF MAHALLESİ 4. FATİH SOK, Ikitelli Cd. NO: 51 K:3, Küçükçekmece	2880924	4105442	33	9
+Erdi Bilişim Teknolojileri	AKKUŞ PLAZA, Kurtuluş Sk. NO: 7 KAT: 2 / 8, Pınarhisar	2751512	4162535		9
+Medusa Bilişim Teknolojileri	Bülbül Sk. No:3, Silivri	2825023	4107516	33	9

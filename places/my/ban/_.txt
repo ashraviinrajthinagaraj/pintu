@@ -1,0 +1,401 @@
+#3_200_10 5_812_24 5_813_25 5_812_25 5_813_24 4_407_12 4_407_13 4_406_13 4_407_10 4_406_11 4_407_11 4_406_10 3_207_3 3_202_6 3_202_9 3_207_2 3_206_7 3_220_3 3_223_4 3_227_8 3_235_8 3_236_11 3_202_8 3_204_12 3_232_10 3_204_4 3_200_12 3_205_11 3_201_8 3_201_11 3_201_9 3_200_11 3_203_7 3_204_11 3_206_8 3_232_11 3_221_2 3_201_10 3_204_7 3_199_12 3_202_5 3_204_5 3_206_4 3_204_6 3_205_4 3_226_6 3_228_8 3_230_10 3_223_2 3_202_7 3_222_3 3_220_2 3_206_2 3_222_2 3_206_10 3_232_12 3_201_7 3_230_9 3_205_5 3_206_3 3_224_5 3_225_4 3_207_4 3_233_13 3_233_12 3_233_11 3_231_10 3_237_8 3_206_5 3_231_11 3_201_12 3_205_3 3_203_11 3_205_7 3_202_10 3_206_6 3_219_3 3_206_9 3_203_12 3_234_11 3_204_8 3_203_9 3_227_7 3_207_5 3_236_10 3_200_13 3_203_4 3_228_9 3_229_9 3_235_11 3_203_8 3_202_11 3_204_9 3_208_3 3_208_2 3_205_6 3_204_10 3_205_9 3_205_10 3_221_3 3_222_5 3_222_4 3_224_4 3_231_9 3_228_7 3_233_10 3_229_8 3_230_7 3_230_6 3_236_8 3_234_14 3_238_10 3_237_10 3_236_9 3_233_14
+CIMB Bank	32, Jalan Mahsuri, Bayan Lepas	10028713	532649	12	9
+CIMB Bank	12 Jalan Puteri 1/1, Puchong	10161626	302531	12	9
+CIMB Bank	No. 27, Ground Floor Jalan BPS 3, Off, Jalan Persiaran Senawang, Ampangan	10198061	270137	12	9
+CIMB Bank	Lot C04-C05, Concourse Level 3, Petronas Twin Tower, Jln Ampang, Kuala Lumpur	10171124	315710	12	9
+CIMB Bank	1, Jalan Dr Lim Chwee Leong, George Town	10033129	541498	12	9
+CIMB Bank	1284, Jln Baru, Perai	10039125	538301	12	9
+CIMB Bank	21, Jln Kebudayaan 4, Skudai	10363010	154218	12	9
+RHB Bank	2784 & 2785, Jalan Chain Ferry, Perai	10038667	538555	12	9
+Public Bank	33, 35 & 37, Jalan Pantai Jerjak 13, Bayan Lepas	10030405	534042	12	9
+Public Bank	58, Cantonment Rd, George Town	10031244	543263	12	9
+Public Bank	407, Jalan Jelutong	10031628	539411	12	9
+Public Bank	252, 252A & 256, Lorong Dato Kaya Kecil 5, Kapar	10137022	313886	12	9
+Public Bank	No. 56, 58 & 60, Jalan SS 2/67, Petaling Jaya	10162166	312011	12	9
+Public Bank	168, Jalan Besar, Nilai	10179265	280196	12	9
+Public Bank	N19 & O19, Jalan Pasar, Off Jalan Othman, Jalan Pasar, Petaling Jaya	10164641	308677	12	9
+Public Bank	3 & 5, Medan Hujan Rahmat, Petaling	10167293	307308	12	9
+Public Bank	31;;33, Jalan 3/108c, Kuala Lumpur	10170058	309291	12	9
+Public Bank	Jalan Temenggung 7/9, Cheras	10178679	305262	12	9
+Public Bank	80-84, Jalan Cerdas, Cheras (Kuala Lumpur)	10173655	308143	12	9
+Public Bank	135 & 137, Jln Taiping, Parit Buntar	10048627	512080	12	9
+Public Bank	22 & 24, Jalan Wawasan 2/12, Ampang	10176587	314602	12	9
+Public Bank	19, 21 & 23, Jalan Keruing, Simpang Ampat	10047729	527788	12	9
+Public Bank	Ground & 1st Floor, 7320 - 7322, Jalan Raja Uda, Jalan Tanjung Jaya 1, Butterworth	10038458	543043	12	9
+Public Bank	Jalan Pasar, Teluk Intan	10101623	402667	12	9
+Public Bank	Sik	10074535	582468	12	4
+Public Bank	403;;404, Jalan 1a/1, Sungai Buloh	10156607	321006	12	9
+Public Bank	22 - 26, Jalan 1a/27a, Setapak	10173222	320138	12	9
+Public Bank	31, 33 & 35, Persisiran Perling, Johor Bahru	10367902	149515	12	9
+Public Bank	17-19, Jalan Molek 1/5A, Johor Bahru	10379266	153124	12	9
+Public Bank	300, 300A, 300B & 300, Jalan Tengkera, 1, Jalan Ong Kim Wee, Melaka	10224151	219953	12	9
+Public Bank	947 C, D & E, Jalan Genuang, Segamat	10281935	250460	12	9
+Public Bank	384-388, Sentosa Central Batu, 7, Jalan Penrissen, Kuching	11033084	147565	12	9
+Public Bank	9 & 10, Putatan Town Phase I, Jalan Putatan, Putatan, 88300, Kota	11604832	589390	12	9
+Public Bank	Mile 4, Prima Square, Lot 149, 150, 151 & 152 Block 15A, Lor Prima 4, Sandakan	11807384	585571	12	9
+Alliance Bank	82 & 84, Jalan Gaya, Kota Kinabalu	11607729	598447	12	9
+Bank Negara Malaysia	Jalan Dato' Onn, Bandar Kuala Lumpur	10169378	315729		9
+OCBC Bank	47,49, 51 & 53, Jln Perniagaan Gemilang 1, Bukit Mertajam	10044005	535075	12	9
+OCBC Bank	827 Bukit Timah Rd, with Premier Banking centre, Singapore	10379488	133154	12	9
+OCBC Bank	23 Serangoon Central, B2 28 / 29 NEX, Singapore	10387269	135075	12	9
+OCBC Bank	83 Marine Parade Central,  01-576/578, Singapore	10390620	130302	12	9
+HSBC Bank	6 Jalan Todak 4, Seberang Jaya	10039955	539570	12	9
+HSBC Bank	45 Jalan Metro Perdana 7, Batu	10164257	321467	12	9
+McDonald's Banting	2, Jalan Cemerlang 4, Banting	10150797	281300	3	9
+Bangi Motorsports Sdn Bhd	8, Jalan 9/6, Bandar Baru Bangi	10174930	296273	27	9
+Ramen Bankara	Lot T-028, 3rd Floor, Mid Valley Megamall, Mid Valley City, Lingkaran, Bandar Kuala Lumpur	10167673	311638	1	9
+KIPMall Bangi	No. 1 Jalan Medan Bangi Business Park Bangi Golf Resort) Off, Bandar Baru Bangi	10175703	295357	19	9
+Jakel Bangi	Bloc C, Ostia Bangi Business Avenue, Bandar Baru Bangi	10176116	293241		9
+JIBRIL Bangi	26A, Jalan 3/70, Bandar Baru Bangi	10177451	293743	1	9
+ECONSAVE Bangi	PT64442, PT63029, PT63030-PT63051, Jln Reko Sentral 1, Kajang	10178845	296670	17	9
+Bangi Wonderland	2, Persiaran Bangi Avenue	10179095	290458		9
+Bangi Square	7525, Jln TB 1/1, Kajang	10179012	295351		9
+Bangkok Mookata	22, Jalan Kuchai Maju 1, Petaling	10168726	309051	1	9
+Alila Bangsar	58 Jalan Ang Seng, Bandar Kuala Lumpur	10168021	312787	4	9
+Bangkok Bank	109 Jalan Ampang, Bandar Kuala Lumpur	10170526	315621	12	9
+Ray-Ban	LOT 134, 1st Floor, Petronas Twin Tower, Shopping Centre, Jln Ampang, Bandar Kuala Lumpur	10171151	315826	33	9
+Banana Leaf	27 Circular Rd, Singapore	10384900	128705	1	9
+萬香餅家 BanHeang	200 Jalan Macalister, George Town	10032333	541668	17	9
+Bangsar Chiropractic	75-1, Jalan Bangkung, Off, Jalan Maarof, Kuala Lumpur	10166943	313813		9
+Tsuka Bangsar	14, Jalan Telawi 5, Kuala Lumpur	10167106	313291	1	9
+VCR Bangsar	31, Jln Telawi 3, Kuala Lumpur	10167100	313166	2	9
+Maya Bangsar	9 Jalan Telawi 5, Kuala Lumpur	10167150	313276	1	9
+Cyclelogy Bangsar	4-2, Lrg Maarof, Kuala Lumpur	10167598	312782	33	9
+Gravybaby Bangsar	6, Lrg Maarof, Kuala Lumpur	10167576	312798	1	9
+Bang & Olufsen	Unit S239A 2nd Floor, The Gardens Mall, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167612	311862	33	9
+Bang & Olufsen	6 Scotts Rd,  01-12/13/14/15 Scotts Square, Singapore	10383283	130598	33	9
+DBS Bank	12 Marina Boulevard Level 3 MBFC Tower 3, Singapore	10385460	127901	12	9
+HSBC Bank Malaysia	7th Floor, Hongkong & Shanghai Bank, Jalan Bukit Timbalan, Johor Bahru	10379074	152890	12	9
+Banchong Cafe	1 Kallang Jct, Vanguard Campus, Singapore	10386445	131232	2	9
+Bangkok Spa	No 58, 58A, 58B, 60, 60A, 60B, 62, 62A, 62B, Jalan Abiad, Johor Bahru	10376896	148248	33	9
+The Balairong Bandaraya	No2, Jln Lagenda 9, Melaka	10224450	221837		9
+Hong Leong Bank	Seksyen U13, No. 19, Jalan Setia Prima R U13/R, Shah Alam	10144534	310084	12	9
+Hong Leong Bank	No. 3-G, Jalan Anggerik Vanilla N 31/N, Shah Alam	10154040	300275	12	9
+Hong Leong Bank	26, Lorong Rahim Kajai 14, Kuala Lumpur	10162299	315491	12	9
+Hong Leong Bank	5, Jalan SL 1/4, Kajang	10179301	304105	12	9
+Hong Leong Bank	Lot PT 5729 &, 5730, Jalan TS 2/1d, Nilai	10181660	282083	12	9
+Hong Leong Bank	No. 2, Jalan Taman Kinrara, Petaling Jaya	10165009	306624	12	9
+Hong Leong Bank	Zone J 4, 71 & 73, Jalan Radin Tengah, Petaling	10169130	306879	12	9
+Hong Leong Bank	Biz Avenue, 7 & 8, Jln S2 B15, Rasah	10191225	269923	12	9
+Hong Leong Bank	No. 11 & 13 Jalan M/J 1, Taman Majlis Jaya, Jalan Sungai Chua, Kajang	10177612	298998	12	9
+Hong Leong Bank	150 Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168771	313272	12	9
+Hong Leong Bank	No. 34, 36 & 38, Jalan Petaling, Bandar Kuala Lumpur	10169772	314461	12	9
+Hong Leong Bank	180-0-7 & 180-0-8, Bangunan Wisma Mahkota Taman Maluri, Cheras, Bandar Kuala Lumpur	10173179	313027	12	9
+Hong Leong Bank	No. 23GM &, 25GM, Jalan Pandan Indah 4/8	10175301	313128	12	9
+Hong Leong Bank	No. 3350 & 3351, Jalan Rozhan, Bukit Mertajam	10048365	533691	12	9
+Hong Leong Bank	No. 6963 & 6964, Jalan Ong Yi How, Jalan Raja Uda, Butterworth	10038617	543498	12	9
+Hong Leong Bank	64, Jalan BRP 1/2, Sungai Buloh	10156214	321151	12	9
+Hong Leong Bank	No.39 & 41, Jalan SJ 17, Batu Caves	10165057	323775	12	9
+Hong Leong Bank	2, Lot-A-G, No 1, Persiaran Greentown 2, Ipoh	10109196	459842	12	9
+Hong Leong Bank	No. 91 & 93, Jln Dato Lau Pak Khuan, Ipoh	10110960	461211	12	9
+Hong Leong Bank	2, Jalan Jati 1, Iskandar Puteri	10365580	149836	12	9
+Hong Leong Bank	No 113, Jalan Inderapura 1, Bandar Inderapura, Jerantut	10236633	393738		9
+Hong Leong Bank	127-129, Lorong Lapangan Terbang 1, Kuching	11035095	150341	12	9
+Hong Leong Bank	10, 12, 14, 16 & 18, Jalan Mission, Sibu	11183070	228708	12	9
+Hong Leong Bank	3-0-16, Block, Lot 3-0-14 to, 3, Lorong Api - Api 2, Kota Kinabalu	11606994	597582	12	9
+Hong Leong Bank	No. 8, Jln Pantai Locked Bag No. 124, Kota Kinabalu	11607732	598533	12	9
+Public Bank Berhad	96 Jalan Goh Hock Huat, Kapar	10144728	305206	12	9
+Public Bank Berhad	No 1 Block A, Pusat Bandar, Jalan J U6/J, Jalan Subang Utama, Shah Alam	10153735	314479	12	9
+Public Bank Berhad	48 Jalan PJS 11/28, Subang Jaya	10160923	307340	12	9
+Public Bank Berhad	66,68&70, Jalan Burhanuddin Helmi, Kuala Lumpur	10162058	315227	12	9
+Public Bank Berhad	Business Centre, Jalan Desa Jaya, Kuala Lumpur	10168247	310261	13	9
+Public Bank Berhad	40 Jalan Radin Tengah, Petaling	10169231	306846	12	9
+Public Bank Berhad	20-26, Jalan Hang Lekiu, Bandar Kuala Lumpur	10169755	314769	12	9
+Public Bank Berhad	5 Jalan Pandan Indah 1/23	10175113	313303	12	9
+Public Bank Berhad	85, Jalan Selat, Butterworth	10036766	539993	12	9
+Public Bank Berhad	1 & 3, Jalan Suria 3, Masai	10387373	149356	12	9
+Public Bank Berhad	19 Jalan Permas 10/1, Masai	10381632	149860	12	9
+Public Bank Berhad	Jalan Sultan Yahya Petra, Kota Bharu	10224373	611683	12	9
+Public Bank Berhad	76 Jalan Song Thian Cheok, Kuching	11035440	155564	12	9
+Public Bank Berhad	162 Jalan Besar Pekan Papar Lot 8023	11593260	573421	12	9
+Public Bank Berhad	34 Tawau Sabah	11789234	424464	12	9
+The Garden Banana Leaf	50, Jalan Free School, Jelutong	10030858	540242	1	9
+Cellar Bank Langkawi	Jalan Pandak Mayah, Kuah	9985182	632264	33	9
+Bank Muamalat Malaysia Berhad	Bank Muamalat Malaysia Berhad HQ, 21, Jalan Melaka, Bandar Kuala Lumpur	10169711	315027	12	9
+Bangkok to Buriram	3, Jalan SS 12/1b, Subang Jaya	10159441	307880	1	9
+Public Bank ATM	1, 3 & 5, Jalan Puteri 2/3, Puchong	10161532	302237	12	9
+Al Rajhi Bank	Ground Floor, East Block, Wisma Selangor Dredging, 142-B, Jln Ampang, Bandar Kuala Lumpur	10170940	315931	12	9
+The Banana Leaf Restaurant	Centre Point Bandar Utama, Petaling Jaya	10161097	313839	1	9
+Joe's Barbershop Bangi	13-G, Jln Medan PB 2A, Bandar Baru Bangi	10175248	296145	33	9
+Standard Chartered Bank	30, Jalan 52/4, Petaling Jaya	10164601	310008	12	9
+Standard Chartered Bank	50 Jurong Gateway Rd,  B1 - 12, Singapore	10374390	133340	12	9
+Standard Chartered Bank	3155 Commonwealth Ave W,  04-16/17, Singapore	10376418	131472	12	9
+Standard Chartered Bank	67 Serangoon Garden Wy, Singapore	10386537	136360	12	9
+Standard Chartered Bank	Jalan Kubu, Miri	11398424	438791	12	9
+De'Salai Bangi Station	Gerbang Wawasan, Bangi Gateway, Bandar Baru Bangi	10176445	293150	1	9
+Avenue Bangi Hotel	32A, Jalan Bangi Avenue 1/8	10179204	290004	4	9
+Giant Hypermarket Bandar	Giant Hypermarket Bandar Kinrara, Jalan BK 5A/1, Bandar Kinrara, Puchong	10164655	305030	17	9
+Jasmine Banquet Hall	JASMINE BANQUET HALL, \nGlobal Business & Convention Center, Block A, Petaling Jaya	10162851	311324		9
+KFC @ Bandar Seremban	Lot PT 20872, PT 5729, Mukim, Seremban	10193721	272616	3	9
+Public Bank Seremban	No 411A, 413 & 414, Jalan Tuanku Munawir, Seremban	10193722	272572	12	9
+Public Bank Rasah	1281, Jalan Rasah, Seremban	10194002	270300	12	9
+Botanica+Co Alila Bangsar	EST Alila, 58 Jalan Ang Seng, Bandar Kuala Lumpur	10168031	312745	1	9
+Public Bank Brickfields	Lot, 68, Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168872	313363	12	9
+Caltex Bandar Perda	Jln Perda Utama, Permatang Pauh	10042596	536778	14	9
+Bangsar Venicia Restaurant	Suite 41-02-09, 41-02-02, Level 2, Bangsar Puteri Condominium, 41, Kuala Lumpur	10166276	314190	1	9
+Public Bank Prai	2684, Jalan Chain Ferry, Perai	10038802	538785	12	9
+Bangsar Shopping Centre	285, Jalan Maarof, Kuala Lumpur	10166751	314285	19	9
+Baskin-Robbins Bangsar	3, Jalan Telawi, Kuala Lumpur	10167093	313061	33	9
+Paris Optical Bangsar	53, Jln Telawi 3, Kuala Lumpur	10167099	313073	33	9
+Bangsar Village II	2, Jln Telawi 3, Kuala Lumpur	10167128	313064	19	9
+Rock Bottom Bangsar	3 & 5, Jalan Telawi 2, Kuala Lumpur	10167166	313245		9
+Pulse Clinic Bangsar	Ground floor, 11, Jln Telawi 3, Kuala Lumpur	10167108	313244		9
+Ti-Ratana Bangsar	17, Lrg Maarof, Bandar Kuala Lumpur	10167551	312842	9	9
+Bala's Banana Leaf	25, Lorong Ara Kiri 1, Kuala Lumpur	10167053	312843	1	9
+HSBC Amanah Bangsar	66G, 66, 1 & 68G, Jalan Telawi, Kuala Lumpur	10167055	313011	12	9
+The Sphere Bangsar South	The Sphere, 8 Jalan Kerinchi, Kuala Lumpur	10166748	311062	33	9
+Bangsar Trade Centre	Bangsar Trade Centre, Jalan Pantai Baharu, Kuala Lumpur	10166823	311541		9
+Public Bank Kulim	2, Jalan Tunku Putra, Kulim	10055488	537399	12	9
+HSBC Bank Malaysia Berhad	Plaza, 2, Jalan Kiara, Kuala Lumpur	10165179	316519	12	9
+Public Bank Menjalara	Batu	10163136	319512	12	4
+Menara Public Bank	146, Jalan Ampang, Bandar Kuala Lumpur	10171017	315949	12	9
+Public Bank Bentong	25, Jalan Chui Yin, Bentong	10190688	352344	12	9
+CIMB Bank Bercham	270, Jalan Bercham, Ipoh	10112646	463033	12	9
+Public Bank Chemor	12, Laluan Chemor Sinaran	10112159	471633	12	9
+Public Bank Setapak	263, 265, 267 & 269, Jalan Genting Kelang, Setapak	10171362	319629	12	9
+Shami Banana Leaf	349 Sembawang Rd, Singapore	10382575	142589	1	9
+Banyan Tree Spa	10 Bayfront Ave, Tower 2, Level 5 Hotel Marina Bay Sands, Singapore	10386006	128251	33	9
+Ban Kheng Cafe	25, Jln. Bunga Raya, Melaka	10225074	219684	2	9
+CIMB Bank Pekan	83, Jalan Sultan Abdullah, Pekan	10339380	348947	12	9
+Public Bank Bintangor	Lot No. 1585 & 1586, Jalan Kelupu, Meradong	11163609	216899	12	9
+Bana Nurul Corner	241 lot 5309, Kuching	11031876	155647	1	9
+RHB Bank Keningau	Lot 27-Lot 29, Adnan Shopping Complex Jalan O.K.K. Sedomon, Keningau	11615449	533922	12	9
+Masjid Bandar Bukit Raja	Lot 53247, Jalan Makyong 5/Ku5, Kapar	10142964	309000	8	9
+Regus - Bandar Sunway, The Pinnacle	Persiaran Lagoon, Subang Jaya	10161024	307004		9
+Victory Church Bandar Utama	S-20, 2nd Floor, Centrepoint Bandar Utama, Petaling Jaya	10161010	313837	9	9
+Starbucks Centrepoint Bandar Utama	G109 & G110, Ground Floor, Lot, Lebuh Bandar Utama, Petaling Jaya	10160960	313760	2	9
+Jatujak Bangkok Street Food	B-G, 31, Jalan PJU 1a/3j, Petaling Jaya	10159019	311984	1	9
+CIMB Bank Kota Damansara	43-G, Jalan PJU 5/20, Petaling Jaya	10159348	315401	12	9
+Bangi Sri Minang Guesthouse	Kg. Teras Jernang, Bandar Baru Bangi	10175988	292373	4	9
+Halo Mobile Bangi Branch	B-15-G, Bangi Gateway, Bandar Baru Bangi	10176559	293367	33	9
+Public Bank Port Dickson	866;;867, Jalan Pantai, Port Dickson	10180042	252555	12	9
+The Grato Bandar Seri Putra	39, Jalan Seri Putra 1/4, Bangi	10178957	288432	1	9
+Real Barbershop Kajang and Bangi	G15, Jalan Putra 3, Bandar Baru Bangi	10177313	297841	33	9
+Baba Low Bangsar Utama	2, Jalan Abdullah, Kuala Lumpur	10168021	313014	1	9
+KFC Menara UOA Bangsar	Unit LGF-10, Lower Ground Floor, 5, Jalan Bangsar Utama 1, Bandar Kuala Lumpur	10167854	312756	3	9
+KTM Bandar Tasik Selatan	Terminal Bersepadu Selatan - Bandar Tasik Selatan, Petaling	10171098	307618	30	9
+Rhb Bank Taman Suntex	5-6, Jalan Kijang 1 Taman Suntex, Cheras	10176624	307257	12	9
+Banyan Tree Kuala Lumpur	2 Jalan Conlay, Bandar Kuala Lumpur	10171366	315051	4	9
+Menara Public Bank 2	33.02, Level 33, Menara Public Bank 2, 78, Jalan Raja Chulan, Bandar Kuala Lumpur	10170747	315097	12	9
+Bangkok Station 1 (Perda)	18, Lorong Perda Utama 11, Bukit Mertajam	10043170	536795	1	9
+Public Bank Pandan Jaya	44, Jalan Pandan 2/2, Ampang	10174081	313486	12	9
+CIMB Bank Pandan Indah	21, Jalan Pandan Indah 4/34	10175302	313355	12	9
+Chuai Heng Banquet Hall	20, Jalan Kampung, Bandar Kuala Lumpur	10171788	314558	1	9
+Domitys Bangsar Kuala Lumpur	136, Jalan Ara, Persiaran Ara, Kuala Lumpur	10166338	313362		9
+Sekolah Kebangsaan Bukit Bandaraya	SK Bukit Bandaraya,, Jalan Bangkung, Kuala Lumpur	10167092	313788	10	9
+Beato Steak House Bangsar	No. 24-1, Jalan Telawi 3, Bangsar Baru, Kuala Lumpur	10167088	313096	1	9
+Bangsar Veterinary Clinic and Surgery	94, Lrg Maarof, Kuala Lumpur	10167313	313246	33	9
+MINI Performance Motors Malaysia Bangsar	65, Jalan Maarof, Kuala Lumpur	10167304	313025	33	9
+Klinik Prime Care Bangsar	11 Persiaran Ara Kiri, Kuala Lumpur	10167020	312796	6	9
+Pullman Kuala Lumpur Bangsar	pullman Kuala Lumpur Bangsar, 1 Jalan Pantai Jaya	10166336	311589	4	9
+Komune Living Bangsar South	20, Jln Kerinchi Kiri 3, Kuala Lumpur	10166525	311413	4	9
+Masjid Kariah Bandar Perdana	8, Jalan Perdana, Sungai Pasir	10051927	560987	8	9
+KFC Bandar Country Homes	No. 19A, Jalan BCH 1A, Rawang	10152602	332379	3	9
+McDonald's Bandar Sri Damansara	Lot PT21552 & PT21553, Mukim, Persiaran Perdana, Petaling Jaya	10160780	319498	3	9
+Curves Bandar Sri Damansara	B-3-13 Block B, Ativo Plaza, No.1, Jalan PJU 9, 1, Damansara Avenue, Petaling Jaya	10161627	319655	24	9
+Standard Chartered Bank Publika	Publika Shopping Gallery, Lot No. 4, G2 St, 1, Jln Dutamas 1, Batu	10166451	317136	12	9
+CIMB Bank Sentul Boulevard	No. 2, The Boulevard Shop Office, Jalan 11/48a, Bandar Kuala Lumpur	10169202	318561	12	9
+KFC Bandar Baru Selayang	36, Jalan 2/16, Bandar Baru Selayang, Batu Caves	10165656	325643	3	9
+CIMB Bank Gleneagles Ampang	Ground Floor, Lot No. 1, Gleneagles Kuala Lumpur New Wing, Jln Ampang, Bandar Kuala Lumpur	10173991	316092	12	9
+CIMB Bank Ipoh Garden	Tingkat Bawah, Ipoh Garden, Lot 73207, Jln Canning Estate	10110906	461190	12	9
+Bangkok Jam at Great World	1 Kim Seng Promenade,  02-127, Singapore	10383163	129343	1	9
+Ban Leong Wah Hoe	122 Casuarina Rd, Singapore	10382802	137661	1	9
+CIMB Bank Pontian Kechil	Wisma Koperasi, 742, Jalan Taib, Pontian	10339021	148555	12	9
+SK Bandar Uda 2	Jalan Padi Mahsuri, Johor Bahru	10372016	149397	10	9
+Co Hai Banh Mi and Pho	116 Mackenzie Rd, Singapore	10384727	130668	1	9
+Affin Bank Melaka Raya	200, Jln Parameswara, Melaka	10225279	218915	12	9
+McDonald's Bandar Utama Cheng	Utama MV, 75, Jalan Inang, Paya Rumput	10221544	228062	3	9
+Sekolah Kebangsaan Bandar Maharani	Lorong Taha Sharif, Muar	10256904	204425	10	9
+RHB Bank Kuala Terengganu	59, Jalan Sultan Ismail, Kuala Terengganu	10313598	532983	12	9
+RHB Bank Prima Square	Block 7, Lot 64, 65 & 66, Phase 1, Prima Square, Mile 4, Jalan Utara, Sandakan	11807301	585613	12	9
+Pusat Latihan Memandu Shah Bandar	LOT 15776, 36/10, Jln Nagasari, Shah Alam	10149107	301881	10	9
+Public Bank - Bandar Bukit Tinggi	69 & 71, Jln Batu Nilam 1, Klang	10143626	301075	12	9
+SMK Bandar Baru Salak Tinggi	Jln Dahlia 4/2, Bandar Baru Salak Tinggi	10171994	282756	10	9
+Klinik Pergigian Halizah Bangi Gateway	No E-1-13, Jalan BG 3B/1, Bangi Gateway, 3B, Persiaran Wawasan, Bandar Baru Bangi	10176459	292939	6	9
+T&L Bakery • Cafe • Bandar Kinrara	Block D, Ground Floor, 13, Jalan BK 5A/2B, Puchong	10164572	304718	2	9
+Lubuk Bangku D Cabin Cafe	25, Jalan Abdullah, Bandar Kuala Lumpur	10167793	313157	2	9
+CIMB Bank Jalan Sungai Besi	No 59, Jalan Tasik Utama 8, Medan Niaga Tasik Damai, 15, Jalan Tasik, Petaling	10171083	306015	12	9
+McDonald's Bandar Sri Pinang DT	1 Lebuh Sungai Pinang 4, Jelutong	10032688	539550	3	9
+Pizza Hut Delivery Bandar Mutiara	751-A, Jln BM 1/1, Sungai Petani	10053989	563146	1	9
+SMK Bandar Baru Sungai Buloh	Jalan BRP 1/10, Sungai Buloh	10156263	320816	10	9
+Klinik Dharan Bandar Seri Coalfields	42a Jalan BSC 2B/2, Ijok	10147405	324680	6	9
+Public Bank Taman Seri Gombak	19, 21 & 23, Jalan SG 1/6, Batu Caves	10169855	323772	12	9
+Standard Chartered Priority Banking Centre	795 Bukit Timah Rd, Singapore	10379601	133121	12	9
+CIMB Bank @ Taman Impian Emas	93 A, Jalan Seri Impian 1, Skudai	10368356	154602	12	9
+Meera's Curry Banana Leaf Restaurant	910B Upper Thomson Rd, Singapore	10381828	139842	1	9
+Ban Heng Restaurant @ Boon Keng	22 Boon Keng Rd,  01-21, Singapore	10386124	131851	1	9
+Mandai Rainforest Resort by Banyan Tree	60 Mandai Lake Rd, Singapore	10379073	140711	4	9
+Yong Sheng Banquet Hall 荣成迎宾楼	Lot 1965, Batu 3 1/2, Mukim Jalan Bakri	10261243	204623		9
+TYREPLUS - TS Tyre Autocare (Bandar Botanik)	2, Jalan Kasuarina 10/KS07, Bandar Botanic, Klang	10145151	298805	28	9
+Klinik Pergigian Bayu, Bandar Baru Bangi	7-47-02 (First Floor, Jln Medan Pusat Bandar 8A, Bandar Baru Bangi	10175491	296164	6	9
+Hong Leong Bank Safe Deposit Boxes	No 120, Jalan PUJ 3/2 Taman Puncak Jalil, Seri Kembangan	10167504	302041	12	9
+Holiday Inn Kuala Lumpur Bangsar by IHG	No. 18, Menara Alfa Bangsar, Jalan Maarof, Kuala Lumpur	10167577	312665	4	9
+Urban Spring Pilates - Bangsar, Kuala Lumpur, Malaysia	1, 57, Jalan Bangkung, Kuala Lumpur	10166875	313821		9
+Lim Tayar Bangsar - Tyre & Service Centre	7, Jln Tandok, Kuala Lumpur	10167555	312695	27	9
+Banana Leaf Apolo - Little India Arcarde	48 Serangoon Rd, Singapore	10385167	130533	1	9
+Ee Ji Ban Chicken Rice Ball	275, Jalan Melaka Raya 3	10225355	218831	1	9
+Hong Leong Bank Trade Finance SME Banking	345, Jalan Ong Kim Wee, Melaka	10224281	220146	12	9
+Pavilion Hotel Kuala Lumpur Managed by Banyan Tree	170 Jalan Bukit Bintang, Bandar Kuala Lumpur	10171491	314858	4	9
+Jothy's Fish Head Curry Banana Leaf Restaurant	Block 1, Lot G1-0, 9, Kota Kinabalu	11607102	597642	1	9
+Artius Yee Dental Surgery (Bangsar Shopping Centre, BSC)	S117B, 2Nd Floor, The Bangsar Shopping Centre, 285, Jalan Maarof, Kuala Lumpur	10166734	314297	6	9
+Bandit	6, Jalan SS2/10, Petaling Jaya	10161643	311513	2	9
+CIMB Bank	Block 32, Minden Campus, Universiti Sains Malaysia, Gelugor	10030536	535725	12	9
+CIMB Bank	No 26, No. 26-34, Jalan Dato' Hamzah, Ground and 1st Floor, Wisma, Klang	10144833	304111	12	9
+CIMB Bank	31-1, Jalan USJ 9/5s, Subang Jaya	10158643	304687	12	9
+CIMB Bank	Exit Persiaran Puchong Jaya Selatan	10162006	304461	12	9
+CIMB Bank	Kota Kemuning, Shah Alam	10153773	300362	12	9
+CIMB Bank	138, Jalan Burhanuddin Helmi, Kuala Lumpur	10162314	315318	12	9
+CIMB Bank	Ground Floor, 62, Jalan SS 2/60, Petaling Jaya	10162202	311639	12	9
+CIMB Bank	Prima, 5-A, Jalan Teknokrat 5, Cyberjaya	10165602	292127	12	9
+CIMB Bank	No.3, Jalan Nilam 1,Taman Nilam, Taman Desa, Dengkil	10167387	286491	12	9
+CIMB Bank	11, Lebuh Bandar Utama, Petaling Jaya	10160852	313623	12	9
+CIMB Bank	13, Jalan C180/1, Dataran C180 Batu 11 Cheras, Dataran	10176595	303608	12	9
+CIMB Bank	27, Jalan 52/2, Petaling Jaya	10164326	309999	12	9
+CIMB Bank	28, Jalan Radin Tengah, Bandar Baru Seri Petaling	10169279	306846	12	9
+CIMB Bank	Lot L1-7K, 8K & 9K, Residensi High Park, Jalan SS 6/2, Petaling Jaya	10159914	310173	12	9
+CIMB Bank	190, Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169501	315604	12	9
+CIMB Bank	The Boulevard Office Mid Valley City, 1, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167639	311717	12	9
+CIMB Bank	45, Jalan Tun Sambanthan, Ipoh	10107767	459759	12	9
+CIMB Bank	Ground Floor, Lot G62, No. 6, Jln PJU 7/3, Petaling Jaya	10161104	315824	12	9
+CIMB Bank	Lot 395, Jalan 1A/1, Bandar Baru, Sungai Buloh	10156469	321081	12	9
+CIMB Bank	B-G-8, Blok B, Plaza Ativo, Persiaran Perdana, Petaling Jaya	10161667	319577	12	9
+CIMB Bank	Ground Floor, Block B Komersil, Southkey Mozek, Persiaran Southkey 1, Johor Bahru	10377663	149638	12	9
+Cimb Bank	Jalan Tun Ismail, Kuantan	10332918	381577	12	9
+CIMB Bank	2691, Block 10, KCLD, 3rd Mile Rock Road, Sarawak, Kuching	11034081	152349	12	9
+CIMB Bank	Lot 1.1, 221, Jalan Satok, Kuching	11033489	155393	12	9
+RHB Bank	140 & 142, Jalan Mega Mendung, Petaling	10167128	308313	12	9
+RHB Bank	44, Lebuh Pantai, George Town	10034141	541681	12	9
+RHB Bank	2, Jalan Tun Sambanthan, Ipoh	10107780	459776	12	9
+RHB Bank	18 & 20, Jalan Dato Rauf, Kluang	10332198	203330	12	9
+RHB Bank	Lot 25, 26 & 27, Section 65, Kuching Town Land District,Taman Lee	11030249	157074	12	9
+RHB Bank	No. 5, 6, 7 & 8, Block M, Metrotown Jalan Lintas off Jalan, Kota Kinabalu	11611351	597531	12	9
+Public Bank	58, Lintang Angsana, Air Hitam	10028203	538913	12	9
+Public Bank	9&10, Jalan Kenari 1, Puchong	10162016	304485	12	9
+Public Bank	49/51/53, Jalan SS 21/60, Petaling Jaya	10162222	313291	12	9
+Public Bank	46300, 8-10, Jalan 21/12, Petaling Jaya	10162334	310879	12	9
+Public Bank	1, Jalan Perusahaan 2, Seri Kembangan	10170350	301718	12	9
+Public Bank	F-07, F-08 & F-09, Jalan SS 6/5b, Petaling Jaya	10160014	310405	12	9
+Public Bank	Bangunan Kwsp, G3, Jln Raja Laut, Bandar Kuala Lumpur	10169483	315398	12	9
+Public Bank	36-40, Jalan Medan Setia 2, Kuala Lumpur	10165356	314918	12	9
+Public Bank	87, Lebuh Bishop, George Town	10034021	541944	12	9
+Public Bank	166 - 168, Jln Raja Omar, Sitiawan	10069582	421534	12	9
+Public Bank	7-13, Jalan Dato Maharajalela, Ipoh	10107639	459726	12	9
+Public Bank	22-26, Jalan Taming Sari, Taiping	10074260	485444	12	9
+Public Bank	83A, 85A, Jalan Pengkalan, Sungai Petani	10048444	564062	12	9
+Public Bank	9 & 10, Kompleks Jitra	10041908	626337	12	9
+Public Bank	46, Jalan Putra, Tawar	10064088	560790	12	9
+Public Bank	1, 3 & 5, Jalan Raja Lumu, Kuala Selangor	10124963	334159	12	9
+Public Bank	B-01-01 – B-01-03A, Pusat Komersial Setapak,,68 Jalan Taman Ibu kota	10172181	320439	12	9
+Public Bank	4, Persiaran Bercham Selatan 2, Ipoh	10112740	463286	12	9
+Public Bank	23,25 &27, Jalan Sutera Tanjung 8/2, Skudai	10366690	151656	12	9
+Public Bank	7,8, & 9, Pusat Perdagangan, Jalan Permata 1, Pekan Nanas	10351037	150782	12	9
+Public Bank	4 & 2, Jalan Nakhoda 12, Skudai	10365997	152198	12	9
+Public Bank	Public Bank Tower, 19, Jalan Wong Ah Fook, Johor Bahru	10376322	146176	12	9
+Public Bank	30;;32, Jalan Besar, Triang	10236784	313555	12	9
+Public Bank	564, Jalan Perpateh, Kuala Pilah	10224679	273885	12	9
+Public Bank	1, Jalan Limbong, Cukai	10342178	423369	12	9
+Public Bank	7-10, Jalan Chan Bee Kiew, off, Jln Padungan, Kuching	11036723	155101	12	9
+Public Bank	1, 2 & 3, Medan Sentral Commercial Centre, Bintulu	11305811	319864	12	9
+Public Bank	Keningau Plaza, 1 & 2, Block A, Keningau Plaza,, 89000, Keningau	11615333	533762	13	9
+Public Bank	Lot 8, 9 & 10, Block P, Taman Chemei Shophouse, KM 5, Jalan Penampang, Kota Kinabalu	11608164	594468	12	9
+Public Bank	Lot A5;;A6, Jalan Tapikong, Penampang	11610335	591310	12	9
+Alliance Bank	56, Lorong Batu Nilam 4b, Klang	10143620	300714	12	9
+Alliance Bank	150, 152, Jalan Cerdas, Cheras (Kuala Lumpur)	10173423	308152	12	9
+Alliance Bank	Ground, 1st Floor & 2nd Floor, Industrial Estate, Lot 7 & 9 Block D, Kota Kinabalu	11612833	599132	12	9
+Alliance Bank	Lot 4–6, Block K, Kota Kinabalu	11607245	598171	12	9
+Alliance Bank	Shoplot No 8, Block E Sedco Shophouses P.O. Box 260, 89108, Kota, Kota Marudu	11677157	649741	12	9
+Agro Bank	Keningau Plaza	11615392	533867	12	9
+Bank Islam	16, Jalan Satok, Kuching	11033522	155434	12	9
+Bank Rakyat	6, 8 & 10, Jalan Satu, Taman, Jalan Pauh Utama, Kurong Anai	10029797	643452	12	9
+Bank Rakyat	Subang Business Center USJ9, 22 & 24, Jalan USJ 9/5q, Subang Jaya	10158752	304636	12	9
+Bank Rakyat	2, Jalan Bendahara 1/1, Kuala Selangor	10126842	332003		9
+Bank Rakyat	Tingkat Bawah, Blok B KIP Corporate Tower, Jln Kuching, Batu	10167115	322328	12	9
+Bank Rakyat	No. B 56 & B 58, Persiaran Sultan Abu Bakar Taman Sri Mahkota, 25000, Kuantan	10329276	382331	12	9
+Bank Rakyat	No. 3 & 4, Taman Lee Ling Commercial Centre, Taman Matang, 93050, Kuching	11030029	157274		9
+Bank Rakyat	1, Seksyen 6 KTLD, Sego Precint, Bank Rakyat Cawangan Satok, Unit, Kuching	11033188	155429	12	9
+Bank Rakyat	Kuala Baram By Pass Rd, Miri	11403522	444973	12	9
+Bank Rakyat	Lot 1 & 2, Plaza Juta, Jalan Tuaran, Kota Kinabalu	11611080	599207	12	9
+Alliance Bank Malaysia	No. 17, 21, Jln USJ 9/5N, Subang Jaya	10158629	304629	12	9
+Alliance Bank Malaysia	264 Jalan Cheras, Bandar Kuala Lumpur	10173303	312797	12	9
+半闲老屋 Banxianlaowu	626-F, Jalan Fettes, Tanjong Tokong	10030309	545221	2	9
+Bank Islam Malaysia	42A, Jalan Putra Mahkota 7/7a, Subang Jaya	10157516	299435	12	9
+OCBC Bank	1A-A – 4A-A, Jalan USJ 10/1A, Subang Jaya	10158627	304888	12	9
+OCBC Bank	60, Jalan Metro Prima, Batu	10164047	321384	12	9
+OCBC Bank	435 Orchard Rd,  04-01 Wisma Atria, Singapore	10383315	130369	12	9
+OCBC Bank	181 Upper Thomson Rd, Singapore	10383576	135073	12	9
+OCBC Bank	20 Lor Mambong, Singapore	10379505	131142	12	9
+OCBC Bank	1 Pasir Ris Central St 3, Singapore	10394999	137226	12	9
+Maybank Banting	No.416 418, & 420, Jalan Sultan Abdul Samad, Banting	10149682	281225	12	9
+The Store @ Banting	Lot 1256, Jalan Besar, 5, Banting	10150313	281386	17	9
+Starbucks Banting	No-1-G, Jalan Cemerlang 1A, Banting	10150854	281288	2	9
+Fatcat Bangi	31, Jalan Medan Pb 1a, Bandar Baru Bangi	10175454	296009	1	9
+EvoMall Bangi	2d Jalan Medan Pusat Bandar 5, Bandar Baru Bangi	10175550	296289	19	9
+Ramen Bankara	Lot CC 61 & 62, Concourse Floor, IOI Mall Damansara, 2A, Persiaran, Petaling Jaya	10159515	314816	1	9
+Ramen Bankara	Lot T-039, Level 3, The Mall, Mid Valley, Persiaran Southkey 1, Johor Bahru	10377654	150229	1	9
+Petronas Bangi	PT 61591, HS(D) 109493, Jalan 7/1, Bandar Baru Bangi	10177364	296843	14	9
+Kumon Bangi	1st floor, No. 30, 3, Jalan 3/7, Bandar Baru Bangi	10178075	294744	10	9
+KTM Bangi	Bangi Lama	10178575	290353		9
+Kuekas Bangi	13, Jalan Kajang Impian 1/2, Bandar Baru Bangi	10177181	297450	33	9
+Bangkok Bank	1 & 3, Jalan Molek 1/30, Johor Bahru	10378468	152271	12	9
+Ray-Ban	168 Bukit Bintang Street, Lot 4.28.00	10171404	314871	33	9
+Ray-Ban	1 HarbourFront Walk, B1-10 Vivo City, Singapore	10382266	126507	33	9
+Ray-Ban	3 Temasek Blvd,  01-319 Suntec City West Wing, Singapore	10385709	129368	33	9
+Deutsche Bank	8 Jalan Sultan Ismail, Bandar Kuala Lumpur	10170666	315550	12	9
+Beer Bank	86, Jalan Raja Chulan, Bandar Kuala Lumpur	10170923	315060	20	9
+HairCo BandarPerda	No.9 Ground Floor, Lorong Perniagaan Perda Barat 1, Bukit Mertajam	10043448	536500	33	9
+Public Bank Bhd	104, 104A & 104B, Jln Macalister, George Town	10032613	541542	12	9
+Bank ATM	1, Jalan Todak 1, Seberang Jaya	10039972	539939	13	9
+Yamaha Bangsar	Lot 2F-30&31 Second Floor, Bangsar Village II, 2, Jln Telawi 3, Kuala Lumpur	10167124	313103	10	9
+Swol Bangsar	34-1, Jalan Telawi 2, Kuala Lumpur	10167175	313158	2	9
+BFT Bangsar	5-2 Jalan Telawi 2, Kuala Lumpur	10167171	313235		9
+Pedalspot Bangsar	Lucky Garden, 20, Lrg Ara Kiri 2, Kuala Lumpur	10167000	312737	33	9
+Bangsawan Fitness	PUSAT PERDAGANGAN, No 8-1, Jln Puncak Alam Jaya 16	10143314	323973	24	9
+Banjaria Court	Jalan Samudera Utara 1, Batu Caves	10170052	323476	32	9
+Bank Of China	Ground Mezzanine, Plaza OSK, 25, Jln Ampang, Bandar Kuala Lumpur	10171692	316116	12	9
+DBS Bank	63 Jurong West Central 3, Jurong Point Shopping Centre, Basement 1, Singapore	10370647	133962	12	9
+DBS Bank	Blk 449 Clementi Avenue 3,  01-243, Singapore	10376490	131340	12	9
+DBS Bank	211 Holland Avenue  01-K2, Singapore	10379531	131019	12	9
+DBS Bank	Blk 304 Choa Chu Kang Avenue 4  01-657/659, Singapore	10374322	138457	12	9
+DBS Bank	2 Bayfront Avenue  01-30A The Shoppes at Marina Bay Sands, Singapore	10385924	128493	12	9
+DBS Bank	9 Bishan Place, Singapore	10384868	135064	12	9
+DBS Bank	Blk 101 Towner Road  01-238, Singapore	10386127	131952	12	9
+DBS Bank	80 Marine Parade Road Parkway Parade, Singapore	10390476	130083	12	9
+The Oyster Bank	39 Tg Pagar Rd,  01-02, Singapore	10384394	127903	1	9
+Bank of Singapore	63 Market St,  22-00, Singapore	10385039	128438	12	9
+Barber bandits	635 Veerasamy Rd,  01-150, Singapore	10385525	130669		9
+Banafee Village	9022, Jalan Dato Abdullah Tahir, Johor Bahru	10375896	147925	1	9
+Bangsawan Restaurant	No 25, Jalan Flora Utama 1, Batu Pahat	10294962	186356	1	9
+Surau Bandarsah	Jalan Datuk Ajibah Abol, Kuching	11033509	155935	8	9
+Bandukan Resort	Off Jalan Bunsit-Bandukan, Bingkor, Keningau	11616125	544083	4	9
+Hong Leong Bank	No. 306-F, 306-E, Jalan Dato Ismail Hashim, Bayan Lepas	10026962	531918	12	9
+Hong Leong Bank	No. 93, Langkawi Mall, 93, Jalan Kelibang, Kuah	9984361	632590	12	9
+Hong Leong Bank	90, Persiaran Raja Muda Musa, Pelabuhan Klang	10139930	300290	12	9
+Hong Leong Bank	G01, Giant Hypermarket, Persiaran Putra Indah, Subang Jaya	10157227	298952	12	9
+Hong Leong Bank	Wisma Meru, No. 1, Lintang Pekan Baru, Off, Jln Meru, Kapar	10145206	306472	12	9
+Hong Leong Bank	No. 26, 32, Jalan Kapar	10144814	305109	12	9
+Hong Leong Bank	169, Jalan Teluk Pulai, Klang	10142702	304214	12	9
+Hong Leong Bank	No. 1 & 3, Jalan Sri Sarawak 17, Klang	10144250	301603	12	9
+Hong Leong Bank	Lot 43 & 45, Jalan USJ 10/1g, Subang Jaya	10158556	304725	12	9
+Hong Leong Bank	Jalan SS 15/4b, Subang Jaya	10158949	307765	12	9
+Hong Leong Bank	No. 2, Jalan Puteri 2/4, Puchong	10161519	302192	12	9
+Hong Leong Bank	No. 109 & 111, Ground Floor, Jalan Mahogani 5, Bandar Ampang Botanic, Klang	10144686	299300	12	9
+Hong Leong Bank	No. 18 & 20, Jalan 20/16a, Petaling Jaya	10162482	310696	12	9
+Hong Leong Bank	No 4G & 6G, Boulevard, Jalan Equine 1B, Seri Kembangan	10167810	299671	12	9
+Hong Leong Bank	No. 5 & 7, No. 5 & 7, Jalan Besar Susur 1, Seri Kembangan	10170475	302104	12	9
+Hong Leong Bank	No. 15, 16 & 17, Jln Midah 1, Kuala Lumpur	10173293	310307	12	9
+Hong Leong Bank	No. 114 & 116, Jalan Cerdas, Taman Connaught, Cheras (Kuala Lumpur)	10173653	308143	12	9
+Hong Leong Bank	2 Jalan Wawasan 4/3, Ampang	10176665	314660	12	9
+Hong Leong Bank	No. 1, Jalan Besar, Simpang Ampat	10047742	527261	12	9
+Hong Leong Bank	Level 1, Menara Hong Leong, 6, Jalan Damanlela, Kuala Lumpur	10166103	314618	12	9
+Hong Leong Bank	Level 1, Menara Hong Leong, 6, Jalan Damanlela, Kuala Lumpur	10166231	314685	12	9
+Hong Leong Bank	No. 9 & 10, Jalan Todak 2, Pusat Bandar Seberang Jaya	10039899	539861	12	9
+Hong Leong Bank	No 1, Light Street, Georgetown, George Town	10034324	541941	12	9
+Hong Leong Bank	No. 11 & 12, Kompleks Menara Condong, Jalan Bandar, Teluk Intan	10101930	402576	12	9
+Hong Leong Bank	No. 53, 55 & 57, Jalan Stesen, Taiping	10073807	485300	12	9
+Hong Leong Bank	No 167 & 168, Susuran Sultan Abdul Hamid 11,, Kompleks Perniagaan, Alor Setar	10036204	610971	12	9
+Hong Leong Bank	No. 44 & 46, Block A, Plaza Sinar, Jalan 8/38D Taman Sri Sinar, Batu	10165363	318946	12	9
+Hong Leong Bank	Rivercity 3rd Mile, No. 468-B2(A), Blok B, Ground Floor, Bandar Kuala Lumpur	10168246	318034	12	9
+Hong Leong Bank	91, Lorong Memanda 1, Taman Dato Ahmad Razali, Ampang	10175084	315904		9
+Hong Leong Bank	No. 133 & 135, Jln Gopeng, Kampar	10115285	431428	12	9
+Hong Leong Bank	2, Jalan Rampai Niaga 1, Setapak	10172758	319712	12	9
+Hong Leong Bank	1a Jalan Belimbing, Senai	10364458	160096	12	9

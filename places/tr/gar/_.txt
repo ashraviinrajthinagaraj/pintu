@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_78 3_54_76 3_54_74 3_57_82 3_64_75 3_65_79 3_58_81 3_59_81 3_64_82 3_79_81 3_53_77 3_69_73 3_56_76 3_56_74 3_58_82 3_70_73 3_71_77 3_68_78 3_70_77 3_74_74 3_76_81 3_80_75 3_86_76 3_54_75 3_72_73 3_77_74 3_55_73 3_61_73 3_55_75 3_69_77 3_69_79 3_60_81 3_82_74 3_62_82 3_72_74 3_60_78 3_72_72 3_57_81 3_66_73 3_53_79 3_52_80 3_52_83 3_56_73 3_58_73 3_60_72 3_62_73 3_63_73 3_64_72 3_53_76 3_54_79 3_55_76 3_55_77 3_55_80 3_55_79 3_56_79 3_57_79 3_58_80 3_57_80 3_55_81 3_56_82 3_55_82 3_59_74 3_61_74 3_60_75 3_58_75 3_65_75 3_61_75 3_58_77 3_59_77 3_61_79 3_60_79 3_59_78 3_62_76 3_63_76 3_66_74 3_69_75 3_70_74 3_59_80 3_59_82 3_65_80 3_61_81 3_63_81 3_68_80 3_67_81 3_69_81 3_71_81 3_66_82 3_62_81 3_73_72 3_72_82 3_73_75 3_73_80 3_73_79 3_74_81 3_76_76 3_76_75 3_78_77 3_79_76 3_82_75 3_79_82 3_81_82 3_84_77 3_82_79 3_86_78 3_70_76 3_61_77 3_64_79 3_66_78 3_73_82 3_74_82 3_71_74 3_53_82 3_53_83 3_57_73 3_58_72 3_54_77 3_54_78 3_54_80 3_57_76 3_56_80 3_58_79 3_62_78 3_65_76 3_68_75 3_68_76 3_66_80 3_65_82 3_74_73 3_71_83 3_74_79 3_74_76 3_67_82 3_79_74 3_81_74 3_79_78 3_81_77 3_78_80 3_80_80 3_84_74 3_67_79 3_63_82 3_61_82 3_88_79 3_53_81 3_78_75 3_64_73 3_55_74 3_77_75 3_54_81 3_67_76 3_67_72 3_77_82 3_54_83 3_63_74 3_75_73 3_52_79 3_51_80 3_56_75 3_52_78 3_63_78 3_61_72 3_59_72 3_59_73 3_78_82 3_75_81 3_75_74 3_78_79 3_71_73 3_65_72 3_86_77 3_71_79 3_60_73 3_71_72 3_75_75 3_66_72 3_65_73 3_68_72 3_68_73 3_65_77 3_70_82 3_58_78 3_59_76 3_54_73 3_86_80 3_83_75 3_80_77 3_55_78 3_57_77 3_56_77 3_57_78 3_57_75 3_56_78 3_82_82 3_57_74 3_54_82 3_55_83 3_58_74 3_59_75 3_60_74 3_63_75 3_62_74 3_63_77 3_65_74 3_58_76 3_60_76 3_59_79 3_61_76 3_62_77 3_74_75 3_64_78 3_60_77 3_70_81 3_68_74 3_70_75 3_73_81 3_66_77 3_67_77 3_67_78 3_70_79 3_66_79 3_60_80 3_64_81 3_63_80 3_62_80 3_64_80 3_68_81 3_60_82 3_68_82 3_72_80 3_71_80 3_72_78 3_73_74 3_74_77 3_64_83 3_68_83 3_75_77 3_76_78 3_77_78 3_79_75 3_80_73 3_79_79 3_81_75 3_79_77 3_80_76 3_75_79 3_65_83 3_67_83 3_69_83 3_70_84 3_70_83 3_81_76 3_77_81 3_78_81 3_83_82 3_80_81 3_75_82 3_80_82 3_81_81 3_82_81 3_82_76 3_82_77 3_83_77 3_84_76 3_84_75 3_83_74 3_83_79 3_86_79 3_85_76 3_86_81 3_83_83 3_88_75 3_87_75 3_84_82 3_85_83 3_85_82
+Garanti	Atatürk Cd. No:14/A, Bağcılar	2882807	4102977	12	9
+Garanti	Atatürk Cd. 5-6, Bahçelievler	2882462	4101587	12	9
+Garanti	Halaskargazi Cd. 162/A, Şişli	2898711	4105757	12	9
+Garanti	Ahmet Adnan Saygun Caddesi 21A, Beşiktaş	2902861	4107281	12	9
+Garanti	Atatürk Cd. No:11, Pamukkale	2908803	3777411	12	9
+Garanti	Kanal Cd. No:1, Yıldırım	2911135	4018022	12	9
+Garanti	İsmet Paşa Cd. No: 6/A, Pendik	2923266	4087853	12	9
+Garanti	Kayışdağı Cd. No:113, Ataşehir	2912058	4097839	12	9
+Garanti	Bağdat Cad. No: 494 - 496/A, Maltepe	2914503	4091678	12	9
+Garden216	Eski Ankara Asfaltı Cad. No:119, Tuzla	2937953	4091245		9
+Garanti BBVA	Atatürk Bulvarı 105, Ayvalık	2669276	3931969	12	9
+Garanti BBVA	Atatürk Cd. No:12, Menderes	2713279	3825214	12	9
+Garanti Bbva	Pınar Caddesi 93, Bornova	2725609	3843938	12	9
+Garanti Bbva	Kıbrıs Şehitleri Cd. No: 227, Bodrum	2741504	3703865	12	9
+Garanti Bbva	Aşık Veysel Mah. Yeşillik Cad. No: 443, Karabağlar	2713540	3837270	12	9
+Garanti BBVA	Kasımpaşa Bostanı Sk. No:49, Beyoğlu	2896912	4103345	12	9
+Garanti Bbva	Tevfikiye Cd. No:5, Meram	3249963	3787100	12	9
+Garanti Bbva	Demirhendek Cd. No: 89, Altındağ	3289923	3995636	12	9
+Garanti BBVA	Şht. Mehmet Fatih Öngül Sk. No:8, Kadıköy	2910163	4096930	12	9
+Garanti Bbva	Bağdat Cad. No: 349, Maltepe	2912888	4093107	12	9
+Garanti Bbva	Halk Cd. No: 41, Ataşehir	2909888	4098604	12	9
+Garanti Bbva	Hürriyet Cd. No:89, İzmit	2992695	4076337	12	9
+Garanti BBVA	Atatürk Blv. No:36B, Çaycuma	3207698	4142666	12	9
+Garanti Bbva	Yaren Sk. No:2, Ortahisar	3975212	4099807	12	9
+Garanti Bankası	Atatürk Cd. No:17, Manavgat	3145045	3678636	12	9
+Garanti Bankası	Yalkır Cd. No:6, Karesi	2788813	3964904	12	9
+Garanti Bankası	Sipahioğlu Caddesi 11C, Bakırköy	2883793	4096437	12	9
+Garanti bankası	Nazım Hikmet Blv. No: 86/D, Esenyurt	2864524	4101642	12	9
+Garanti Bankası	İstanbul Caddesi 35A, Bağcılar	2886131	4103398	12	9
+Garanti Bankası	Sıracevizler Cd. No:19/A, Şişli	2898400	4105894	12	9
+Garanti Bankası	Mecidiye Mah, Dereboyu Cd. No: 41, Beşiktaş	2902570	4104970	12	9
+Garanti Bankası	Kelle İbrahim Cd. No: 2, Beykoz	2909180	4113376	12	9
+Garanti Bankası	İnönü Caddesi 87, Ortahisar	3971166	4100460	12	9
+Garanti Paramatiği	İstiklal Cd. No:13 D:1, Alanya	3186039	3659175	12	9
+Motto Garden	Mithatpaşa Cd. No:34, Urla	2677217	3834423	1	9
+Magic Garden.	322. Sokak, Marmaris	2823005	3680123		9
+Secret Garden	Yerguzlar Cd, Fethiye	2912064	3665884	1	9
+Gardenia Hotel	Hükümet Cd. No 41, Kaş	2964466	3619727	4	9
+Gardenia Hotel	Güzelyalı Cd. No:38, Alanya	3198488	3654643	4	9
+Garanti Bank	Hakkı Ege Caddesi 2B, Dalaman	2880111	3676680	12	9
+Garanti Bank	Bülent Ecevit Blv. No:93/B, Muratpaşa	3076257	3685787	12	9
+Garanti Bank	Yeşilırmak Cd. No:26, Kepez	3071539	3691917	12	9
+Garanti Bank	129. Sokak 1C, Bornova	2725136	3845943	12	9
+Garanti Bank	Üçevler Mah. Nilüfer Cad, 6. Cd. No: 6	2893909	4020996	12	9
+Garanti Bank	Bağdat Caddesi 270C, Kadıköy	2906327	4096947	12	9
+Garanti Bank	Mahmutbey Cd. No: 66 D:C, Bağcılar	2883624	4102611	12	9
+Garanti Bank	Osmangazi Cd. No: 79/A, Bağcılar	2885910	4104079	12	9
+Garanti Bank	Sultan Selim Cd. No: 16/A, İstanbul	2900415	4109067	12	9
+Garanti Bank	Mermerciler Caddesi 1, Tuzla	2938301	4088044	12	9
+Garanti Bank	İbrahim Ağa Cd. No:54, Gebze	2943082	4080450	12	9
+Garanti Bank	İstiklal Cd. 124/A, Maltepe	2913050	4094200	12	9
+Garanti Bank	Yukarı Dudullu Mah. A Blok No: 1, Keresteciler Sitesi, Ümraniye	2915725	4100511	12	9
+Garanti Bank	Merkez Mah. Amiral Sağlam Cad. Dumlu İş Merkezi, No: 4/E, Gölcük	2982115	4072056	12	9
+Garanti Bank	Gen. Dr. Tevfik Sağlam Cd No: 74, Keçiören	3284233	3997337	12	9
+Garanti Bank	Nuri Pamir Cd. No:19C, Keçiören	3286656	3999920	12	9
+Garanti Bank	İnönü Cd. No:69, Çorum	3495135	4054597	12	9
+Garanti Bank	Yunus Emre Cd. No: 69 A, Haliliye	3881223	3717249	12	9
+Garanti Bank	Gülbaharhatun Cad No:172/A, Vakfıkebir	3927719	4104826	12	9
+Garanti Bank	Zübeyde Hanım Cd. No: 129/A, Altınordu	3788855	4097726	12	9
+Oase Garden	Kemer	3047921	3641344	4	4
+Ford Garaj	Gazi Blv. Yanyolu, Kepez	3069448	3691016	27	9
+Luna Garden	Kocatepe Sk. No:4, Muratpaşa	3070911	3688370	2	9
+Doğu Garajı	Muratpaşa	3071226	3688819	32	4
+Irmak Garden	Manavgat, Oymapinar Yolu Uzeri, Akcay Mevkii	3146362	3683291	1	9
+Villa Garden	Basmacı Sokak 3, Avcılar	2872565	4097309	1	9
+Pilot Garage	Sanayi Blv. No: 45, Etimesgut	3271312	3993394	27	9
+Garanti Ayrancilar	İzmir Aydın Cd. No:99/B, Torbalı	2727687	3823906	12	9
+Garden Cafe	Fulya Mahallesi Ortaklar Caddesi, Bahçeler Sokağı Somay İş Merkezi, Şişli	2899525	4106479	2	9
+kaptan garaj	Yavuz Selim Cd. no:28, Bornova	2718649	3843255	27	9
+Gardan Hotel	Zafer Cd. no:4/B, Beylikdüzü	2865458	4100142	4	9
+Sohbet Garden	Kızılırmak Sk. no.3, Küçükçekmece	2877260	4098281		9
+Garden Mezze	Serdar Sokak 13A, Fatih	2897734	4101449	1	9
+Garden Çamlıca	Kısıklı Büyük Çamlıca Caddesi 54, Üsküdar	2906600	4102894	2	9
+Garden Iskender	Meşrutiyet Mh. Halaskargazi Cd. Ebe Kızı Sk., No:2 Osmanbey, Şişli	2898734	4105528	1	9
+Garanti Torna	Maslak 40 Sk, Atatürk Oto Sanayi Sitesi B Alt Blok. No : 310, Sarıyer	2902266	4111668	33	9
+Sarıyer Garden	Sarı, Maden Mh. Boğazkent Cd, Toprak Sk No:27, Sarıyer	2904534	4117881		9
+Garre Hotel	Köprübaşı Cd. No:10, Karatay	3250220	3787365	4	9
+İncek Garden	Türkan Şoray Cd. No:10, Gölbaşı	3270263	3980526		9
+Doruk Garden	İstanbul yolu 7.km Macit petrol halı saha arkası, Yenimahalle	3278363	3994782		9
+Amelie's Garden	Güneş Sk. N:3 D:A, Çankaya	3285758	3990025	2	9
+Beyler Garden	Göçbeyli Atayurt Caddesi Hasyurt Sokak 1/B-Pendik/Pendik İstanbul TR	2946150	4096706	1	9
+Polonez Garden	Beykoz Cd	2923651	4112338	1	9
+Diva garden	Körfez mahallesi liman caddesi, Hacı Ramazan Sk, Başiskele	2991471	4071405	1	9
+Oscars Garage	Ayvalı Cd. 110/B, Keçiören	3282391	3997857	33	9
+Chloris's Garden	Ankara Cd. 14/A, Akçakoca	3112756	4108913	33	9
+Gariban Kebap	Ürgen Cd No:56, Defne	3613551	3613171	1	9
+Yıldızlar Garden	Atatürk Blv. No. 281, Yakakent	3550412	4163685		9
+Garanti BBVA ATM	Mustafa Kemal Caddesi 150, Bayraklı	2719836	3846069	12	9
+Garanti BBVA ATM	İzmir Bulvarı 2, Efeler	2784511	3783818	12	9
+Garanti BBVA ATM	Atatürk Bulvarı 240, Turgutlu	2770403	3849364	12	9
+Garanti BBVA ATM	Yenibosna Merkez Mah. 29 Ekim Cad. Ladin Sok Kuyumcukent No: 4/A D: 17, Bahçelievler	2881819	4100251	12	9
+Garanti BBVA ATM	İkitelli Caddesi 140A, Küçükçekmece	2879597	4105270	12	9
+Garanti BBVA ATM	Saray Caddesi 30, Çorlu	2779962	4116248	12	9
+Garanti BBVA ATM	Fatih Caddesi 39A, Arnavutköy	2873892	4118631	12	9
+Garanti BBVA ATM	Atışalanı Cd. No:113, Esenler	2887649	4104897	12	9
+Garanti BBVA ATM	Kozan Caddesi 503A, Yüreğir	3537507	3700890	12	9
+Garanti BBVA ATM	Mazhar Sk No:25/A, Tuzla	2930048	4084783	12	9
+Garanti BBVA ATM	Battalgazi Mahallesi Şark Cad, Sultanbeyli	2927597	4098465	13	9
+Garanti BBVA ATM	Turgut Özal Cd. No:104, Çekmeköy	2922886	4103123	12	9
+Garanti BBVA ATM	Meltem Sk. No:7/6, Sincan	3258052	3996453	12	9
+Garanti BBVA ATM	Seval Cd. No:329, Yenimahalle	3279994	3999041	12	9
+Garanti BBVA ATM	Üniversite Blv. No:223D, Şahinbey	3733492	3705145	12	9
+Karacasu Pide Garden	Mithatpaşa Cd. No:33/A, Güzelbahçe	2692072	3838365	1	9
+Ceviz Garden Urla	Mustafa Kemal Paşa Cd. no:149/a, Urla	2676963	3831461	1	9
+Gürel Garden House	Sahil Mahallesi Yeşilyurt Sokak No:11 Küçükkuyu, Yeşilyurt Sokak, Ayvacık	2659094	3954498	4	9
+Gargaron Beach & Hotel	Sahil Sokak 15a, Ayvacık	2660954	3954544	2	9
+Blue Garden Hotel	Akdeniz Blv. No:88, Konyaaltı	3065589	3687364	4	9
+Olive Garden Kabak	Kabak Sokak No:37, Fethiye	2912264	3646613	4	9
+Garcia Resort & Spa	Dikmen Küme Evleri Cd No:4, Fethiye	2913705	3655713	4	9
+Garanti Kemer Şubesi	Dörtyol Blv. No:26, Kemer	3055366	3660101	12	9
+Olympos Angels Garden	Angels Garden, Kiliseyakası Sokak 187, Kumluca	3043709	3639371	1	9
+Lemon Garden Lodge	kemer Çıralı	3047483	3641801	4	9
+Garanti Belek Şubesi	22. Sokak 12B, Serik	3105774	3686166	12	9
+Ozlem Garden Hotel	Begonya Sk. No:17/1, Manavgat	3139321	3677631	4	9
+Lara Pilot Garage	Perge Blv. No:91B, Muratpaşa	3073197	3687444	27	9
+Garanti Lara Subesi	Özgürlük Bulvarı No:114/2, Muratpaşa	3074350	3685823	13	9
+Garanti BBVA Fener	Barınaklar Blv. No: 32, Muratpaşa	3076583	3685143	12	9
+Wyndham Garden Lara	Yaşar Sobutay Bulvarı 397, Aksu	3087090	3685815	4	9
+Garanti BBVA Altınova	Altınova Sinan Mah. Serik Cad. No: 1, Muratpaşa	3076948	3690849	12	9
+Club Summer Garden	Mustafa Kemal Bulvarı 24/A, Alanya	3186895	3658739		9
+Flora Garden Beach	Sahil Sk No:52/2, Antalya	3159122	3669506	4	9
+Oba Olive Garden	Hayri Doğan Caddesi No:32, Alanya	3204504	3654702		9
+Garanti Bank Mersin	Gazi Mustafa Kemal Blv. No:292/A, Yenişehir	3460323	3678589	12	9
+Can Garden Resort	Turizm Cd. No:11 Z01, Manavgat	3132457	3681749	4	9
+Süral Garden Otel	Deniz Cd. No:50, Manavgat	3130548	3681910	4	9
+Secret Garden Restaurant	Çiçekliyalı Sk. No:24, Adalar	2912995	4087354	1	9
+Garanti Turgutreis Şubesi	Mehmet Hilmi Cd. No: 41, Bodrum	2726103	3700796	12	9
+Garanti Söke Şubesi	Aydın Caddesi 1, Söke	2740346	3775264	12	9
+Garanti BBVA Kuşadası	Atatürk Blv. No:80, Kuşadası	2726427	3786732	12	9
+Livia Garden Hotel	1057. Sk. no:13, Selçuk	2736688	3795058	4	4
+Garanti Malkara Şubesi	İsmet İnönü Cd. No:16, Malkara	2690421	4089409	12	9
+Garage Art Shot	Leman Akpınar Cd, Edremit	2692900	3958090		9
+Garanti BBVA Işıkkent	Egemenlik Mah. 6118. Sok. No: 30, Işıkkent Ayakkabıcılar Sitesi, Bornova	2723839	3842651	12	9
+The Malt Garden Tierra	Manavkuyu 274. Sokak No:9/A5, Bayraklı	2719642	3846051		9
+Isola Manzara Gardens	Değirmenler Mevkii, HAREMTAN COVE, Haremtan Sk, Bodrum	2741370	3702253	1	9
+Canna Garden Hotel	canna garden hotel, 1511. Sk. No:6, Bodrum	2740872	3703527	4	9
+Garden Bistro Restaurant	5853 cadde no:1/6, Didim	2743292	3738196	1	9
+Garanti Bankası Aydın	Açı Özel Eğitim Kurumları Sitesi, Gençlik Cd. No:4/A, Efeler	2784348	3784856	12	9
+Garanti Kemalpaşa Şubesi	İnönü Caddesi 13A, Kemalpaşa	2742181	3842564	12	9
+Garanti Nazilli Şubesi	Mimar Sinan Cd. No: 21, Nazilli	2832795	3791616	12	9
+Plus Babylon Garden	Kurtuluş Mah, Bayrak Cad, B Blok No:1 Nilüfer	2882872	4021581	2	9
+BAMM Garden & Night	Trio Yaşam Merkezi, Atatürk Cd, Nilüfer	2885053	4022342		9
+Balıkesir Tren Garı	Vasıf Çınar Cd. No:26, Altıeylül	2788836	3964706	30	9
+Gar Kahve & Mutfak	Cumhuriyet Cd. No:15, Bandırma	2796966	4035389	1	9
+Aloria Garden Hotel	Leylak Sk. No:7 D:4, Erdek	2774929	4045264	4	9
+Afissia Garden Hotel	Avşa Adası / Yiğitler Mahallesi, Marmara	2752462	4049641	4	9
+QNB Finansbank Garajlar	Kıbrıs Şehitleri Cd. No:50/73 No:50/73, Osmangazi	2906465	4019509	12	9
+Garanti Erenköy Şube	Caddebostan Mah, Bağdat Cad. No:323/A, Kadıköy	2907150	4096542	12	9
+Elite Garden Davet	İskele Cd No:89, Avcılar	2873132	4097363		9
+Avcılar Garden Hotel	Mümtaz Sk. No:6, Avcılar	2874067	4097705	4	9
+Revan Garden Event	Fatih mahallesi 833, D-100 Kuzey Yanyolu no:5, Küçükçekmece	2876469	4098420		9
+Garanti Bankası Şubesi	Sefaköy, Halkalı Cd No: 207, Küçükçekmece	2879410	4100932	12	9
+Garanti Bankası Şubesi	1464. Cad. No: 36/A, Etimesgut	3261258	3995250	12	9
+Pyramid Garden Bistro	Edirne Bayırı Ezgi Oteli Yolu üzeri, Edirne asfaltı küme evleri No:23, Lüleburgaz	2733108	4141150		9
+Minder Cafe Garden	Minder Garden, Lüleburgaz	2732945	4141040	20	9
+Garanti Kırklareli Şubesi	Dere Üstü Sk. No:11, Kırklareli	2722380	4173356	12	9
+Garanti BBVA Silivri	Başkomutan Cd No:10/A, Silivri	2824418	4107486	12	9
+Garden 1897 Restaurant	Inside of Garden House Hotel, Şht. Mehmetpaşa Sok. No5, Fatih	2897259	4100402	1	9
+Pino Gare Restaurant	Orient Express Hotel, Hüdavendigar Cd. No:24 Kat 7, Fatih	2897780	4101310	1	9
+Garanti BBVA Üsküdar	Halk Cd. No:1, Üsküdar	2901607	4102135	12	9
+Garanti Bayrampaşa Şube	Abdi İpekçi Cd. No:119, Bayrampaşa	2891163	4104207	12	9
+Garanti BBVA Besyuzevler	Eski Edirne Asf. No: 333, Gaziosmanpaşa	2889028	4107119	12	9
+Garanti Elmadağ Şube	Cumhuriyet Cd. 42/C, Şişli	2898670	4104271	12	9
+Hill Garden Kemerburgaz	Bahçeköy Cd. No:81, Eyüpsultan	2892389	4116119	3	9
+The House Cafe Garden	Atiye Sk. Nilüfer Apt No:6, Şişli	2899382	4104862	2	9
+Uçar Garden Bosphorus	Şemsi Efendi Sk. No:28, Üsküdar	2904735	4103992		9
+Lotus Event & Garden	Atatürk Blv. No:3, Pamukkale	2914867	3773133		9
+Bursa Garaj Kebap	Hanımeli Sk. No:2, Beşiktaş	2901500	4107948	1	9
+Garanti Levent Şubesi	Gonca Sokak 26, Beşiktaş	2901713	4107645	12	9
+Tera Garden Palace	İPEK MOBİLYA CENTER, Eğirdir yolu, 3.km üzeri, Isparta	3057927	3780002		9
+Garanti Ozel Servis	Horozluhan Mahallesi, Selçuklu	3251756	3793372	27	9
+Kütahya Garden Otel	Pınar Sk No:8, Kütahya	2998791	3942536	4	9
+Ankara Tren Garı	Celal Bayar Bulvarı 80, Çankaya	3284309	3993456	30	9
+Jojowa Co Coffee and Garden	Ergazi Mahallesi Cengiz Aytmatov Caddesi, Gala Sitesi No:19, Yenimahalle	3271335	3995985	2	9
+İncek Apple Garden	&, Yonat Sokak, Turgut Özal Blv. No:5, Gölbaşı	3270625	3980981		9
+Westa Garden Incek	Türkan Şoray Caddesi 5, Gölbaşı	3270150	3980639		9
+Garanti Niğde Şubesi	Ayhan Şahenk Blv. No: 14, Niğde	3467780	3797113	12	9
+Garanti Kurttepe Şubesi	Turgut Özal Blv. No: 187/A, Çukurova	3528888	3704819	12	9
+Garanti Toros Şubesi	Turgut Özal Bulvarı 139A, Çukurova	3530118	3704704	12	9
+Kaktüs Garden Adana	Beyazevler mh. 80064 sk 1/A, 80064. Sk. No:1, Çukurova	3532101	3702802	2	9
+Botanic Gardens Gölbaşı	Karşıyaka , 4 km Haymana Yolu Bulvarı No:169, Gölbaşı	3277242	3977046		9
+Garanti Mamak Şubesi	Mamak Çarşı İçi Cd. No: 6/A	3290898	3993343	12	9
+Şelale Garden Park	Novadarı Cd. No:6, Gemlik	2913940	4044589	2	9
+Garanti Rahmanlar Şubesi	Üsküdar Cd. No: 146/A, Kartal	2916790	4090071	12	9
+Yeşilçam Turquoise Garden	Sarıkadı Sk. 30 A, Altındağ	3286690	3993192	2	9
+Garanti Teknik Servis	Tariki Has Sokak 12/b, Kadıköy	2909797	4095578	33	9
+My Garden Suites	Akdeniz Cd. No:137A, Ümraniye	2910525	4100959	4	9
+Garanti Ümraniye Sanayi	Alemdağ Cd No:352, Ümraniye	2911146	4102338	12	9
+Buhur Garden Cafe	Cevahir Cd. no:25A, Ümraniye	2911789	4100648	2	9
+Garanti Yakacık Şubesi	Samandıra Cad. No:6/A, Kartal	2922501	4091944	12	9
+Garanti BBVA Acarkent	9. Cd. No:5 D:1C, Beykoz	2913114	4111088	12	4
+Safari Garden Restaurant	1501. Sk. no: 1, Yenimahalle	3277026	4000077	1	4
+Garanti BBVA Çankırı	Buğday Pazarı Mah. Atatürk Bulv. No: 100, Ak Merkez, Çankırı	3361882	4059974	12	9
+Villa Pine Garden	Ağva Merkez Mahallesi Yeniköy No: 19, Şile	2984895	4111419	4	9
+Garanti Serdivan Şubesi	Çark Cd. 247/A, Serdivan	3037573	4077290	12	9
+Adapazarı Tren Garı	Semerciler Mah, Adapazarı	3039981	4077492	30	9
+Luxor Garden Hotel	Kara Yolu Cd. No: 6, İzmit	2997140	4077765	4	9
+Quars Garden Hotel	General Kazım Sk. No:6, Düzce	3116396	4083896	4	9
+Tarihi Gar Kafe	Devlet Demiryolları Cd. No:10, Tekkeköy	3645778	4121506	2	9
+Malatya Tren Garı	Tcdd Ambar Yolu, Yeşilyurt	3828340	3835215	30	9
+Garanti Adıyaman Şubesi	Gölbaşı Cd. No:4, Adıyaman	3827687	3776049	12	9
+The Serra Restaurant & Garden	Diyarbakır Çevre Yolu 12.Km, Elâzığ	3925112	3855146	1	9
+Hilton Garden Inn	Açelya Sokak No:4, Yakutiye	4125061	3991616	4	9
+Garanti Van Şubesi	Cumhuriyet Cd. No:112, İpekyolu	4339370	3849784	12	9
+Garanti Bank Alaçatı Branch	Kemalpaşa Cd. 50/A-B, Çeşme	2637440	3828473	12	9
+Garanti BBVA Göcek Şubesi	Gençlik Sok No: 2/C, Fethiye	2894239	3675345	12	9
+Pilot Garage Oto Ekspertiz	Osman Kavuncu Blv. No:236/c, Kocasinan	3544238	3873254	27	9
+Garanti BBVA Soğuksu Şubesi	Kazım Karabekir Cd. 27/A, Muratpaşa	3068009	3689540	12	9
+Green house garden bar	Stad Cd. No:28, Fethiye	2913637	3657399	1	9
+Garanti BBVA Fethiye Şubesi	Tuzla Mah. Mustafa Kemal Paşa Bulv. No: 28, Mustafa Kemal Blv, Fethiye	2912451	3662696	12	9
+Garanti BBVA Konyaaltı Şubesi	Konyaaltı Cd. No: 74/A, Muratpaşa	3068435	3688498	12	9
+Garanti BBVA Çallı Şubesi	Gazi Bulv, 2115. Sk. No: 2, Kepez	3069037	3690897	12	9
+Garanti BBVA Şarampol Şubesi	Şarampol Cd No: 107, Muratpaşa	3070228	3689277	12	9
+Garanti BBVA Güzeloba Şubesi	Barınaklar Blv. 176/A, Muratpaşa	3079123	3685824	12	9
+Garanti BBVA Aksu Şubesi	İsmaıl Ogan Cd No:4, Aksu	3084603	3694841	12	9
+Senza Garden Holiday Club	Mustafa Kemal Bulvarı No:152 B D:C, Alanya	3190050	3657331	4	9
+Garanti BBVA Alanya Şubesi	Atatürk Blv. No: 78-A, Alanya	3199192	3654565	12	9
+Melissa Garden Apart Hotel	Süleyman Demirel Blv, Manavgat	3138205	3678939	4	9
+Catty Cats Garden Hotels	1008. Sk. No: 8, Manavgat	3139690	3678004	4	4
+Garanti BBVA Mezitli Şubesi	Menderes Mah. Gazi Mustafa Kemal Bulv. C Blok No: 2 D: 17, Mezitli	3452761	3674723	12	9
+Garanti BBVA Manavgat Şubesi	Antalya Cd. No: 51, Manavgat	3143874	3678601	12	9
+Garanti BBVA Gaziemir Çarşı	Prof. Dr. Türkan Saylan Cd. No: 51/A, Gaziemir	2713072	3832203	12	9
+Garanti BBVA Şirinyer Şubesi	Menderes Cd. No: 286/C, Buca	2714925	3839303	12	9
+Garanti Bank Buca Branch	Çevik Bir Meydanı, 255. Sk. No: 3/A, Buca	2716900	3838329	12	9
+Garanti BBVA Tarsus Çarşı	İsmet Paşa Bulvarı 11A, Tarsus	3489497	3691622	12	9
+Garanti BBVA Mavişehir Branch	Caher Dudayev Blv 70/A, Karşıyaka	2708395	3847224	12	9
+Garanti BBVA Çan Şubesi	Çanakkale Cd. No: 30	2704963	4002974	12	9
+Team Aksoy Auto Garage	Bayraklı	2718321	3844644	27	4
+Asoss Garden Düğün Sarayı	Dostluk Cd, Efeler	2779944	3783758		9
+Garanti BBVA Güllük Şubesi	Güllük Hermiyas Cad No: 15/A, Milas	2759732	3723743	12	9
+gümüş garden düğün salonu	Kooperatif Durağı, Kemalpaşa	2744526	3842437		9
+Hilton Garden Inn Balikesir	Haciilbey Mah Anafartalar Cad 48/1, Balikesir	2787892	3964481	4	9
+Garanti BBVA Yesilkoy Subesi	İstasyon Cd. No: 28, Bakırköy	2882317	4095962	12	9
+Garanti BBVA Mustafakemalpasa Subesi	Bursa Caddesi 94, Mustafakemalpaşa	2840718	4003812	12	9
+Yapi Kredi Garajlar Subesi	Ulubatlı Hasan Blv. No:59A, Osmangazi	2906405	4019704	12	9
+Garanti BBVA Heykel Bursa	Atatürk Cd. No:49/A, Osmangazi	2906438	4018318	12	9
+Garanti BBVA Selamicesme Subesi	Bağdat Cad. No:153/A, Kadıköy	2905010	4097634	12	9
+Garanti BBVA Buttim Şubesi	İstanbul Cd No:391 D:8, Osmangazi	2906257	4023679	12	9
+Esen Garden Cafe & Restaurant	Zafer mah, 167. Sk. NO:10, Esenyurt	2868731	4101034	2	9
+Garanti BBVA Buyukcekmece Subesi	4. Bahçe Sk. No:9, Büyükçekmece	2858280	4102193	12	9
+Garanti Bank Bahcesehir Subesi	Süzer Blv. No:7, Başakşehir	2868747	4106231	12	9
+Green Garden Cafe Restaurant	Şamdan Sk. No:1, Büyükçekmece	2862068	4101564	2	9
+Garanti BBVA Atrium Şubesi	Ataköy 7-8-9-10. Kısım Mh. Karanfil Sk, Ataköy Blv. Atrium Alışveriş, Bakırköy	2884595	4098861	12	9
+Garanti BBVA Florya Şubesi	Florya Cd. No: 88, Bakırköy	2879694	4098611	12	9
+Garanti BBVA Masko Şubesi	Masko Sokak No:1 İç Kapı No:1, Başakşehir	2879171	4106509	12	9
+Garanti BBVA Mimaroba Şubesi	Mustafa Kemal Blv. No: 22, Büyükçekmece	2853905	4100673	12	9
+Garanti BBVA Tekstilkent Şubesi	Oruçreis Mah. Tekstilkent Cad. Tekstilkent Çarşı No: 10/T, Esenler	2886593	4106676	12	9
+Garanti BBVA Lüleburgaz Şubesi	Turgutbey Caddesi 14, Lüleburgaz	2735229	4140799	12	9
+Hilton Garden Inn Corlu	Salih Omurtak Cd. No:2, Çorlu	2783969	4115106	4	9
+My Garden Et Mangal	Kirklareli baraji yolu uzeri	2726361	4174154	1	9
+Garanti Tümsan İkitelli Şubesi	Hürriyet Bulvarı 21, Başakşehir	2879314	4109829	12	9
+Garanti Bank Hadimkoy Subesi	Avrupa Otoyolu Hadımköy Bağlantısı No:194, Esenyurt	2862529	4107823	12	9
+Garanti BBVA Bahçelievler Şubesi	Bahçelievler Mah. İzzettin Çalışlar Cad, Hanımeli Sk. No: 2	2887067	4100569	12	9
+Batı Garden Cafe & Restaurant	Dalyan Cd. No:2, Büyükçekmece	2859768	4100107	2	9
+Garanti BBVA Yusufpasa Subesi	Turgut Özal Millet Cd. 19/A, Fatih	2894607	4100993	12	9
+Garanti BBVA Fatih Şubesi	Fevzipaşa Caddesi 64, Fatih	2894567	4102161	12	9
+Garanti BBVA Laleli Şubesi	Ordu Cd. No:35/B, Fatih	2895957	4100937	12	9
+Garanti Bankası Çemberlitaş Şubesi	Yeniçeriler Cd. No:35, Fatih	2896876	4100854	12	9
+Hidden Garden Restaurant Sultanahmet	Peykhane Sok. No: 14/A, Fatih	2897243	4100677	1	9
+Garanti BBVA Bahcekapi Subesi	Büyük Postane Cd. No:19/A, Fatih	2897300	4101506	12	9
+Garanti BBVA Kuyubaşı Şubesi	Fahrettin Kerim Gökay Cd No:128A, Kadıköy	2905453	4098444	12	9
+Garanti BBVA Moda Şubesi	Moda Cd. No:174/A, Kadıköy	2902290	4098180	12	9
+Garanti BBVA Baglarbasi Subesi	Kısıklı Cd. No:5A, Üsküdar	2903844	4102372	12	9
+Garanti BBVA Galatasaray Şubesi	İstiklal Cd. No:115/A, Beyoğlu	2898027	4103466	12	9
+Garanti BBVA Koşuyolu Branch	Koşuyolu Cd. No:59, Kadıköy	2903683	4100906	12	9
+Garanti BBVA Yukarı Acıbadem	Acıbadem Cd. No:178/A, Üsküdar	2905090	4100928	12	9
+Garanti BBVA Bomonti Subesi	Gökkuşağı Sokak 15B, Şişli	2898114	4105659	12	9
+Garanti BBVA Esenler Subesi	Atışalanı Cd. No:24, Esenler	2888230	4103898	12	9
+Garanti BBVA Topçular Şubesi	Rami Kışla Cd. No: 19 D:F, Eyüpsultan	2892160	4103934	12	9
+Garanti BBVA Kağıthane Şubesi	Sadabad Cd. No:16, Kağıthane	2897242	4108038	12	9
+Garanti BBVA Valikonagi Subesi	Vali konaği St 78/A, Şişli	2899434	4105407	12	9
+Garanti BBVA Esentepe Subesi	Yıldız Posta Cd. No: 52, Beşiktaş	2901046	4106365	12	9
+Garanti BBVA Gültepe Şubesi	Talatpaşa Cd. 78/A, Kağıthane	2900238	4107877	12	9
+Garanti BBVA Burdur Şubesi	Halk Pazarı Cd. No: 12, Burdur	3028659	3771962	12	9
+Garanti BBVA Maslak Şubesi	Büyükdere Cd. No:245, Sarıyer	2902479	4111155	12	9
+Garden City Cafe Burdur	Kışla Caddesi 32, Burdur	3027834	3771585	2	9
+Garanti BBVA Etiler Şubesi	Nisbetiye Cd No:93, Beşiktaş	2903431	4108073	12	9
+Garanti Beyşehir Sube Paramatigi	Antalya Cd No:22, Beyşehir	3172559	3767859	12	9
+Garanti Bank Yeniköy Şubesi	Köybaşı Cd. No: 116/A, Sarıyer	2906749	4111887	12	9
+Hilton Garden Inn Konya	Kışlaönü Sk. No:4, Karatay	3251357	3786863	4	9
+Hilton Garden Inn Isparta	Atatürk Blv. No:73/1, Isparta	3056440	3778181	4	9
+Garanti BBVA Isparta Şubesi	6 Mart Atatürk Cd Halı Sarayı B Blok No: 2/B İç Kapı No: 2, Isparta	3055382	3776630	12	9
+Garanti BBVA Selçuklu Şubesi	Şeyh Şamil Mah. Doç. Dr. Halil Ürün Cad. Turkuaz İş Merkezi, No: 21/F, Selçuklu	3249977	3794795	12	9
+Garanti Bank Nalçacı Şubesi	Ahmet Hilmi Nalçacı Cd. No: 118, Selçuklu	3249764	3789185	12	9
+Hilton Garden Inn Eskisehir	734 Sk No:8, Tepebaşı	3050005	3978485	4	4
+Hilton Garden Inn Kutahya	Atatürk Blv. No:21, Kütahya	2998626	3942087	4	9
+Garanti BBVA Afyonkarahisar Şubesi	Garanti Bank Sitesi, 2. Dumlupınar Cad Garanti Bankası Blok No: 3, Afyonkarahisar	3053956	3875607	12	9
+Garanti BBVA Etimesgut Şubesi	İstasyon Cad. No:17/A, Etimesgut	3266616	3994813	12	9
+Garanti BBVA Aksaray Şubesi	603. Sk. No: 1, Aksaray	3402454	3837124	12	4
+Garanti BBVA Yuregir Subesi	Karataş Blv. No: 1/D, Yüreğir	3533794	3698612	12	9
+Adana Garden Business Hotel	AA, Türkiye ‎, 62013. Sk. No:35, Seyhan	3532931	3699659	4	9
+Liza Garden Kır Düğünü	82002. Sk. 63-1, Çukurova	3529050	3706255		4
+Garanti BBVA Cemalpaşa Şubesi	Bülent Angın Blv. No: 2/B, Seyhan	3532171	3701645	12	9
+Garanti BBVA Emek Şubesi	Bişkek Cd. No:197 Zemin Kat D:1, Çankaya	3281758	3991890	12	9
+Garanti Bank Branch Ovecler	1042. Cad No:55, Çankaya	3282896	3988607	12	9
+Garanti Bankası Kayseri Şubesi	Sivas Blv. No:126/A, Melikgazi	3551876	3873003	12	9
+Amelie's Garden Street Bar	Güneş Sk. 1/A, Çankaya	3285758	3990042		9
+Garanti BBVA Küçükesat Şubesi	Barbaros Mah. Esat Cad. No: 70 D: 1-A, Çankaya	3286369	3990925	12	9
+Garanti BBVA Kestel Şubesi	Gazi Cd. No: 3 D:B, Kestel	2921213	4019783	12	9
+Garanti BBVA Yalova Çarşı	Cumhuriyet Cd. No: 50, Yalova	2927061	4065625	12	9
+Hilton Garden Inn Yalova	Bursa Yolu No:92/1, Yalova	2928253	4064618	4	9
+Garanti Bank Kurtköy Şubesi	Ankara Cd. No: 330/A, Pendik	2928586	4090555	12	9
+Garanti Bank Branch Darica	İstasyon Cd. No:443, Darıca	2940305	4077573	12	9
+Garanti BBVA İnegöl Şubesi	İstiklal Cd. No:5, İnegöl	2950919	4008009	12	9
+Garanti BBVA İnegöl Çarşı	Nuri Doğrul Caddesi 66, İnegöl	2951448	4007973	12	9
+Garanti BBVA Cebeci Şubesi	Cemal Gürsel Cad. No:67, Çankaya	3287429	3993054	12	9
+Garanti BBVA Körfez Şubesi	Cahit Zarifoğlu Caddesi 41, Körfez	2978958	4076047	12	9
+Garanti Ethem Efendi Şube	Ethemefendi Cad. No: 109, Kadıköy	2907594	4097621	12	9
+Garanti BBVA Sahrayıcedit Şubesi	Atatürk Cd. No:31, Kadıköy	2908372	4098144	12	9
+Garanti BBVA Altintepe Subesi	Bağdat Cad. No:80B, Maltepe	2910359	4095037	12	9
+Michelin Alfa Garage Euromaster	İstiklal Cd. No:100 D:102/A, Maltepe	2912797	4094136	27	9
+Loss Garden Cafe ve Restaurant	Başöğretmen Cd No:28, Maltepe	2914344	4094101	2	9
+Garanti BBVA Natoyolu Şubesi	Goncalar Sk. No:1/A, Üsküdar	2907674	4105025	12	9
+Garanti BBVA Kavacık Şubesi	Cumhuriyet Cd. No: 20, Beykoz	2909929	4109494	12	9
+Sweet Garden Cafe and Restaurant	Server Sokağı No:17A, Ümraniye	2913012	4100380	2	9
+Garanti BBVA Şerifali Şubesi	Tavukçuyolu Cd No: 126/B, Ümraniye	2913897	4100977	12	9
+Senfoni Garden Kır Düğünü	Senfoni Garden Kır Düğünü, Polonezköy Yolu no:3, Beykoz	2918014	4110966		9
+Garanti BBVA Sultanbeyli Çarşı	Bosna Blv. No: 7/A, Sultanbeyli	2926200	4096961	12	9
+Garanti BBVA Sultanbeyli Şubesi	Ersoy Mah, Atatürk Cd. No:76-82/B, Sultanbeyli	2927067	4096755	12	9
+Garanti BBVA Sarıgazi Şubesi	Ankara Cd No:23, Sancaktepe	2920854	4101197	12	9
+Manolya Garden Butik Otel	CUMHURİYET MAH. BEYKOZ CAD.NO/66/1::: BEYKOZ İSTANBUL	2927148	4113244	4	9
+Hisar Garden Sosyal Tesisleri	Fulya Sk, Gölcük	2985436	4068794		9
+Garanti BBVA Sapanca Şubesi	Vehbi Bey Cd. No:5-1, Sapanca	3026688	4069204	12	9
+Garanti BBVA Des Şubesi	Des Industrial Site, 1. Cd A Blok No:1, Ümraniye	2918078	4100101	12	9
+Garanti BBVA Yenimahalle Subesi	Ragıp Tüzün Cd. No: 129, Yenimahalle	3281029	3996608	12	9
+Garanti BBVA Hüseyingazi Şubesi	Bostancık Cd. 334/C-D-E, Mamak	3294829	3996571	12	9
+Garanti BBVA Pursaklar Şubesi	Sun Sk. No: 33/A B-C-D, Pursaklar	3290215	4003550	12	9
+Göl Seyir Garden Çubuk	Sünlü Mahallesi Ankara Bulvarı Yayla 11 Sokak No 449 Çubuk / Ankara	3301885	4017470		9
+Garanti BBVA Cekmekoy Subesi	Muhsin Yazıcıoğlu Cd. No: 48/A, Çekmeköy	2919222	4101411	12	9
+Konak Garden Cafe Restaurant	Yenikent Mh, Derince	2981470	4076810	1	9
+Garanti BBVA Karasu Şubesi	Mevlana Cd. No: 44, Karasu	3069126	4109311	12	9
+Garanti BBVA Bekirpaşa Branch	Garanti Bankası Site, Turan Güneş Cd. No:212 İç Kapı No:2, İzmit	2994793	4077059	12	9
+Garanti BBVA Devrek Şubesi	Vedat Ali Özkan Cd. No: 41, Devrek	3195546	4121723	12	9
+Garanti BBVA Düzce Şubesi	İstanbul Cd. No:3/A, Düzce	3116160	4083881	12	9
+Hilton Garden Inn Safranbolu	Halkevi Sk. No:12, Safranbolu	3267463	4125844	4	9
+Garanti BBVA Atakum Şubesi	Atatürk Bl. No:257E, Atakum	3628065	4133344	12	9
+Garanti BBVA Merzifon Subesi	Cumhuriyet Cd. No: 38/A, Merzifon	3546474	4087067	12	9
+Garanti BBVA Suburcu Şubesi	Suburcu Cd. No: 9 İç Kapı No: 1, Şahinbey	3738082	3706327	12	9
+Garanti BBVA Gaziantep Şubesi	Korutürk Cd. No: 110/A, Şehitkamil	3738079	3707801	12	9
+Hilton Garden Inn Şanlıurfa	11 Nisan Fuar Cd. No:54, Eyyübiye	3877856	3715502	4	9
+Hilton Garden Inn Erzincan	Fevzi Paşa Cd. No:36, Erzincan	3951514	3974102	4	9
+Hilton Garden Inn Mardin	Barış Cd. No:29, Artuklu	4071409	3731857	4	9
+Garanti BBVA Sinop Şubesi	Sakarya Cd. No: 48, Sinop	3514650	4202599	12	9
+Garanti BBVA Mumhane Şubesi	Kahramanmaraş Cd. No: 74 A, Ortahisar	3972218	4100654	12	9
+Garanti BBVA Akçaabat Şubesi	İnönü Cd. No: 44, Akçaabat	3956984	4102177	12	9
+Trabzon Galanima Restaurant and Garden	Söğütlü Adnan Kahveci Bulv. 2 Nolu Sok, No:2, Akçaabat	3960350	4101476	1	9
+Sofia Garden Cafe & Brasserie	Zübeyde Hanım Cd. No:12, Ortahisar	3969474	4100268	2	9
+Garanti BBVA Fatsa Şubesi	Hacı, Hulusi Baba Cd. No: 31/A, Fatsa	3749833	4103014	12	9
+Garanti BBVA Ardeşen Şubesi	Atatürk Cd. No:180/1, Ardeşen	4098857	4119197	12	9
+Garanti BBVA Siirt Şubesi	Hazreti, Fakirullah Cd. No:19D, Siirt	4194307	3792825	12	9
+Garanti Bank Erzurum Subesi	Gürcükapı Cd. No:65, Yakutiye	4127440	3991096	12	9
+Garanti BBVA Ağrı Şubesi	Hanibaba Blv. No:2, Ağrı	4305167	3971898	12	9
+Garanti BBVA Iğdır Şubesi	İbrahim Bozyel Caddesi 122, Iğdır	4404423	3992225	12	9
+Garanti BBVA Hopa Şubesi	Turgay Ciner Cd. No:110, Hopa	4142048	4139475	12	9
+Garanti BBVA Kars Şubesi	Kazımpaşa Cad No: 65, Kars	4309470	4060880	12	9
+Mercan Garaj-Mustafa Mercan Otomotiv	İstanbul Yolu Üzeri, Keşan	2664661	4087550	27	9
+Garanti BBVA Akdeniz Sanayi Subesi	Şafak Mah. 5009. Sok, 5037. Sk. No: 108, Kepez	3063953	3692266	12	9
+Garanti BBVA Antalya Ticari Şubesi	Tarım Mah. Aspendos Bulv. B Blok No: 84/A, Muratpaşa	3074320	3688939	12	9
+Garanti BBVA Alanya Sanayi Şubesi	Keykubat Blv. No:222, Alanya	3202556	3654474	12	9
+Garanti BBVA Manavgat Sanayi Şubesi	Zübeyde Hanım Cd. No: 78/A, Manavgat	3146101	3677937	12	9
+Flora Garden Ephesus Hotel Kusadasi	Adnan Kahveci Cd. No:73, Kuşadası	2725912	3775544	4	9
+Sun Garden Butik Apart Otel	Karataş Sk. No:10, Bodrum	2727874	3709940	4	9
+Garanti BBVA Izmir Ticari Subesi	Fevzi Paşa Blv No:1, Konak	2713155	3842264	12	9
+Garanti BBVA Alsancak Liman Subesi	Atatürk Caddesi 432, Konak	2714726	3843908	12	9
+Hilton Garden Inn Izmir Bayrakli	1597/1. Sk No:6, Bayraklı	2717134	3845021	4	4
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+Garanti BBVA Manisa Sanayi Şubesi	Bahri Sarıtepe Cd. No: 69 / A, Yunusemre	2738198	3861497	12	9
+Yol Üstü Coffee & Tea Garden	İzmir/ Denizli yol üzeri Atça mevki, Sultanhisar	2822125	3788603	1	9
+Garanti BBVA ATM - Simav Şubesi	Kışla Cd No: 30/2, Simav	2897839	3908994	13	9
+Garanti BBVA Eski Garaj Şubesi	Kıbrıs Şehitleri Cd. No:58/6, Osmangazi	2906271	4019537	12	9
+Garanti BBVA Beşevler Konak Şubesi	Beşevler Cd. 69/B, Nilüfer	2897925	4020622	12	9
+Garanti BBVA Parseller Avcilar Subesi	Firuzköy Blv. No: 95/A, Avcılar	2871101	4100164	12	9
+Garanti BBVA Beykent Ticari Şubesi	Gürpınar Yolu Cd No:6, Büyükçekmece	2862770	4101799	12	9
+Hilton Garden Inn Istanbul Beylikduzu	Barbaros Hayrettin Pasa Mah. 1999Sk. No 9 Esenyurt, Istanbul	2863713	4101784	4	9
+Garanti BBVA Beylikdüzü Meydan Şubesi	Atatürk Blv. 3/C, Beylikdüzü	2864278	4101172	12	9
+Garanti Bank Central Cad. Branch	Halkalı Cd No: 157/A, Küçükçekmece	2879786	4100411	12	9
+Garanti BBVA Siteler İkitelli Şubesi	kitelli OSB Mah, Süleyman Demirel Cd. No: 1/C, Başakşehir	2879433	4108047	12	9
+Garanti BBVA Incirli Bakirkoy Subesi	İncirli Cd. 50/A, Bakırköy	2887240	4098746	12	9
+Garner Hotel Istanbul - Airport Arnavutkoy	Fatih Cd. 286/B, Arnavutköy	2872756	4119764	4	9
+Garanti Bankasi Topkapi Maltepe Subesi	İbrahimağa Caddesi 1, Bayrampaşa	2891609	4103069	12	9
+Garanti Kurtulus Sube-2 Paramatik	Kurtuluş Cd. 17/A, Şişli	2898381	4105176	12	9
+Garanti Bank Gazi Mahallesi Şubesi	İsmet Paşa Cd. No:9, Sultangazi	2889904	4109996	12	9
+Western Union - Garanti Gokturk Kemerburgaz	Istanbul Cad No30 A Blok Gokturk, Eyup, Istanbul, Istanbul, Tr, Eyüpsultan	2888515	4117788		9
+Garanti BBVA Mecidiyekoy Meydan Subesi	Doğuşhan, Büyükdere Cd. No: 42, Şişli	2899474	4106534	12	9
+Garanti BBVA Denizli Sanayi Subesi	Garanti Bankası Sitesi Garanti Bankası Apartmanı, İzmir Blv. No: 181, Merkezefendi	2907961	3779615	12	9
+Ikonia Garden Dugun ve Kongre Merkezi	Harmancık Sk. No:22, Meram	3244545	3783196		9
+Centrum Garden Alışveriş ve Yaşam Merkezi	Atatürk Bulvarı 31, Senirkent	3056504	3778223	19	9
+Garanti BBVA Isparta Sanayi Şubesi	3236. Sokak, Isparta	3055375	3777621	12	9
+Garanti BBVA Eskişehir Sanayi Şubesi	1. Cd. Teksan Sanayi Sitesi No: 64/D, Odunpazarı	3062712	3973946	12	9
+Garanti BBVA Cetin Emec Subesi	Ceyhun Atuf Kansu Cd. No:116/C, Çankaya	3281643	3989190	12	9
+Hilton Garden Inn Ankara Dikmen	Dikmen Cd No:2, Çankaya	3283659	3987710	4	9
+Garanti BBVA Bahçelievler Ankara Şubesi	Aşkabat Caddesi 62, Çankaya	3282724	3991910	12	9
+Hilton Garden Inn Ankara Gimat	Anadolu Blv No:26, Yenimahalle	3277200	3995932	4	9
+Garanti BBVA Maltepe Ankara Subesi	Gazi Mustafa Kemal Blv. No:58/A, Çankaya	3284643	3992874	12	9
+Garanti Bank Anafartalar Cad. Subesi	Hacı Bayram Mah, Anafartalar Cd No: 17, Altındağ	3285768	3994187	12	9
+Garanti BBVA Vişne Cad. Şubesi	Vişne Cd. No: 144/1, Yıldırım	2910247	4019572	12	9
+Garanti BBVA Oto Sanayi Sitesi	E3 Sk. No:13 D:15, Yıldırım	2916243	4019382	12	4
+Hilton Garden Inn Istanbul Pendik	Kavakpinar, Bulvar Caddesi No:26 Pe, Istanbul	2928087	4086808	4	9
+Garanti BBVA Gaziosmanpaşa Ankara Şubesi	Uğur Mumcu Cd. No: 42, Çankaya	3287453	3989191	12	9
+Hilton Garden Inn Kocaeli Sekerpinar	Muhsin Yazıcıoğlu Cd. No:117, Çayırova	2937793	4086602	4	9

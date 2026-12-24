@@ -1,0 +1,401 @@
+#3_53_80 3_54_76 3_59_78 3_59_81 3_54_75 3_54_79 3_55_76 3_56_76 3_57_80 3_57_81 3_54_82 3_55_82 3_58_82 3_57_82 3_61_74 3_61_79 3_65_79 3_69_77 3_67_79 3_58_81 3_72_74 3_74_74 3_75_74 3_76_75 3_79_74 3_74_82 3_52_80 3_61_73 3_55_79 3_55_81 3_70_77 3_60_81 3_78_77 3_82_79 3_53_78 3_63_73 3_62_73 3_56_75 3_57_77 3_58_79 3_61_77 3_70_73 3_71_73 3_68_78 3_58_80 3_69_81 3_74_79 3_76_76 3_82_82 3_69_73 3_54_80 3_57_78 3_56_80 3_60_75 3_60_82 3_72_80 3_72_82 3_67_82 3_65_75 3_72_73 3_73_81 3_85_82 3_54_74 3_56_79 3_58_75 3_63_76 3_70_74 3_69_79 3_59_80 3_63_81 3_65_80 3_82_75 3_79_81 3_58_73 3_54_78 3_54_77 3_64_75 3_70_79 3_52_76 3_53_77 3_64_73 3_54_81 3_58_74 3_58_77 3_60_79 3_68_76 3_70_76 3_71_77 3_59_82 3_63_82 3_75_81 3_68_83 3_67_83 3_78_79 3_53_83 3_53_76 3_56_78 3_69_75 3_62_82 3_73_74 3_73_82 3_71_81 3_69_83 3_80_81 3_82_77 3_83_75 3_55_75 3_56_74 3_68_79 3_62_81 3_76_81 3_86_81 3_65_82 3_52_79 3_52_81 3_53_81 3_56_73 3_55_73 3_57_73 3_58_72 3_60_72 3_65_72 3_67_72 3_68_72 3_68_73 3_64_72 3_54_73 3_53_79 3_55_74 3_55_77 3_57_76 3_57_75 3_55_80 3_56_82 3_55_83 3_54_83 3_61_75 3_59_76 3_62_77 3_62_76 3_64_79 3_60_78 3_60_77 3_65_76 3_66_74 3_67_76 3_71_74 3_65_77 3_66_77 3_66_79 3_71_79 3_60_80 3_61_81 3_62_80 3_66_80 3_67_81 3_61_82 3_71_72 3_72_72 3_70_81 3_73_73 3_74_73 3_71_83 3_73_75 3_73_80 3_74_81 3_74_76 3_64_83 3_66_82 3_64_82 3_75_73 3_77_78 3_77_74 3_78_75 3_80_75 3_81_74 3_81_75 3_79_77 3_80_77 3_77_81 3_78_80 3_79_80 3_78_82 3_79_82 3_75_82 3_80_82 3_81_82 3_83_76 3_83_77 3_86_79 3_86_76 3_86_77 3_87_77 3_68_80 3_70_84 3_69_82 3_59_72 3_63_74 3_62_78 3_67_77 3_68_82 3_84_76 3_83_82 3_55_78 3_68_81 3_72_78 3_76_78 3_83_81 3_87_75 3_53_82 3_52_83 3_56_77 3_57_79 3_63_75 3_59_75 3_60_74 3_60_76 3_68_75 3_64_80 3_63_80 3_69_80 3_70_82 3_71_80 3_73_79 3_73_76 3_77_75 3_77_73 3_79_78 3_79_79 3_79_76 3_70_83 3_81_81 3_76_80 3_82_74 3_84_77 3_84_75 3_84_74 3_86_78 3_85_79 3_87_80 3_88_79 3_67_75 3_77_82 3_61_76 3_52_82 3_59_73 3_66_73 3_59_74 3_62_75 3_64_74 3_65_74 3_58_78 3_59_77 3_63_77 3_59_79 3_62_79 3_61_78 3_68_74 3_69_76 3_70_78 3_72_77 3_65_83 3_75_76 3_76_74 3_75_75 3_78_73 3_81_76 3_81_77 3_80_78 3_78_81 3_80_80 3_82_80 3_82_76 3_85_78 3_89_74 3_88_75 3_82_81 3_58_76 3_66_78 3_69_74 3_70_75 3_73_72 3_79_75 3_80_74 3_84_82
+Akbank ATM	Tuna Mahallesi Salah Birsel Sokak, İzmir	2711697	3845713	12	9
+Akbank ATM	Cumhuriyet Caddesi 42, Kütahya	2998202	3941854	12	9
+Akbank ATM	Sanayi Mh. İzmit Sanayi Sitesi, 2. Cd	2994665	4074634	12	9
+VakıfBank ATM	1.Murat Mahallesi Talat Paşa Caddesi No:82, Edirne	2657441	4166603	12	9
+VakıfBank ATM	Özgürlük Mahallesi Mithat Paşa Caddesi No:75/A, Kepez	3068728	3691423	12	9
+VakıfBank ATM	Yeşilbahçe Mahallesi Avni Tolunay Caddesi No:82/A-B, Muratpaşa	3073356	3687032	12	9
+VakıfBank ATM	Tahılpazarı Mahallesi Adnan Menderes Bulvari No:31/1-2, Muratpaşa	3070597	3689470	13	9
+VakıfBank ATM	Bahçelievler Mahallesi Gazi Mustafa Kemal Bulvari No:318/A, Yenişehir	3460000	3678484	13	9
+VakıfBank ATM	Cami Şerif Mahallesi İsmet İnönü Bulvari No:96/A, Akdeniz	3463180	3679834	12	9
+VakıfBank ATM	Demokrasi Blv. No:67 Z01, Manavgat	3143858	3678049	13	9
+VakıfBank ATM	Kozağaç Mahallesi 255. Sokak No:9/A, Buca	2716801	3838296	12	9
+VakıfBank ATM	Atatürk Mahallesi Cengiz Topel Caddesi No:35, Selçuk	2737012	3795065	12	9
+VakıfBank ATM	Tiyatro SokakNo:51B, Karşıyaka	2711855	3845770	13	9
+VakıfBank ATM	Mehmet Yavaş Cd. No:12, Çine	2805977	3761489	13	9
+VakıfBank ATM	Akçaali Mahallesi Atatürk Caddesi No:17, Gönen	2765067	4010641	12	9
+VakıfBank ATM	Hamzabey Mahallesi Bursa Caddesi No:80-88, Mustafa Kemalpaşa	2840749	4003801	13	9
+VakıfBank ATM	Üçevler Mahallesi İzmir Yolu Caddesi No:271A, Nilüfer	2893565	4021192	13	9
+VakıfBank ATM	İhsaniye Mahallesi İzmir Yolu Caddesi No:23, Nilüfer	2898088	4021175	12	9
+VakıfBank ATM	Hükümet Cd. No:101, Süleymanpaşa	2750979	4097747	12	9
+VakıfBank ATM	Atatürk Mahallesi İkitelli Caddesi No:138/B, Küçükçekmece	2879621	4105239	12	9
+VakıfBank ATM	Karakaş Mahallesi Cumhuriyet Caddesi No:52, Kırklareli	2722298	4173381	13	9
+VakıfBank ATM	Profesör Doktor, Prof. Muammer Aksoy Cad. No:45, Zeytinburnu	2890846	4099459	13	9
+VakıfBank ATM	Anadolu Üniversitesi Yunus Emre Kampüsü, Tepebaşı	3050296	3979105	13	9
+VakıfBank ATM	Eti Caddesi No:16, Polatlı	3214457	3958375	12	9
+VakıfBank ATM	Büyükkayacık OSB Kırım Caddesi No:16, Selçuklu	3260233	3798517	13	9
+VakıfBank ATM	İsmet Paşa Caddesi No:20, Merkez	3321640	3718291	12	9
+VakıfBank ATM	44/ Mehmet Altınsoy Cd. No:53, Aksaray	3402798	3837297	13	9
+VakıfBank ATM	Çınarlı Mahallesi Atatürk Caddesi No:45/B, Seyhan	3532484	3699501	12	9
+VakıfBank ATM	Ankara Caddesi No:96, Gölbaşı	3280615	3979332	13	9
+VakıfBank ATM	Batı Mahallesi Hatboyu Caddesi No:46/B, Pendik	2923134	4087978	13	9
+VakıfBank ATM	Örnek Mahallesi Şehit Cahar Dudayev Caddesi No:22/A, Ataşehir	2907712	4099562	12	9
+VakıfBank ATM	Atatürk Cd. No:53/1, Kartal	2919614	4091705	12	9
+VakıfBank ATM	Halk Caddesi No:67, Ataşehir	2910051	4098771		9
+VakıfBank ATM	Aşağı Eğlence Mahallesi General Doktor Tevfik Sağlam Caddesi No:61, Keçiören	3284228	3997253	12	9
+VakıfBank ATM	Şekerpınar Mahallesi Muhsin Yazıcıoğlu Caddesi No:113/E, Sungurlu	3437791	4016444	13	9
+VakıfBank ATM	İnönü Cd. No:38, Çorum	3495128	4054620	13	9
+VakıfBank ATM	Alemdağ Caddesi No:31, Çekmeköy	2919242	4101363	12	9
+VakıfBank ATM	Mevlana Caddesi No:29A-19, Karasu	3068955	4109401	12	9
+VakıfBank ATM	Raufbey Mahallesi Adnan Menderes Bulvari No:20/D, Osmaniye	3623604	3706494	12	9
+VakıfBank ATM	Güneş Müftüoğlu Cd. No:2-C, Çaycuma	3207600	4142725	13	9
+VakıfBank ATM	Şanlıurfa Defterdarlığı Kadri Erdoğan Caddesi, Haliliye	3879365	3715961	13	9
+VakıfBank ATM	Yeşildirek Mahallesi Emniyet Caddesi No:88/B-1, Haliliye	3881263	3717241	13	9
+VakıfBank ATM	Kültür Mahallesi Vali Fahri Bey Caddesi No:79/B, Merkez	3921391	3867474	12	9
+VakıfBank ATM	Sakarya Cd. No:26/A, Sinop	3514911	4202632	13	9
+VakıfBank ATM	Camikebir Mah. Adnan Menderes Bul. No:19/A, Boyabat	3476916	4146738	13	9
+VakıfBank ATM	İnönü Caddesi Varlıbaş Önü No:201, Ortahisar	3971603	4100479		9
+VakıfBank ATM	Merkez Mahallesi Sahil Caddesi No:128/Z, Ardeşen	4099247	4119285	12	9
+VakıfBank ATM	Pelit Meydan Cd. No:1, Yakutiye	4127329	3991058	13	9
+TEB ATM	Namık Kemal Cd. 30/A, Eyüpsultan	2894565	4107727	13	9
+Finansbank ATM	Sancak, Turan Güneş Blv. 17/A, Çankaya	3286372	3987568	12	9
+Ziraat Bankası ATM	Alaçatı Mahallesi 11071. Sokak, İzmir	2637413	3828775	13	9
+Ziraat Bankası ATM	Edremit	2698599	3959858	12	4
+Ziraat Bankası Atm	Çetinkaya Sk. No:1, Germencik	2760250	3787051	13	9
+Ziraat Bankası ATM	Siyavuşpaşa Mahallesi Mustafa Kemal Paşa Caddesi No:4-8, İstanbul	2885200	4100082	12	9
+Ziraat Bankası ATM	Karayvatlar Mahallesi Cumhuriyet Caddesi, Burdur	3059398	3745675	12	9
+Ziraat Bankası Atm	Ziraat Sk. No:2, Kütahya	2997918	3941800	13	9
+Ziraat Bankası Atm	Milli Egemenlik Cd. No:46, Emirgazi	3383543	3790273	13	9
+Ziraat Bankası Atm	5. Cd. No:61, Kocasinan	3547159	3872357	13	4
+Garanti BBVA ATM	Mustafa Kemal Caddesi 150, Bayraklı	2719836	3846069	12	9
+Garanti BBVA ATM	İzmir Bulvarı 2, Efeler	2784511	3783818	12	9
+Garanti BBVA ATM	Atatürk Bulvarı 240, Turgutlu	2770403	3849364	12	9
+Garanti BBVA ATM	Yenibosna Merkez Mah. 29 Ekim Cad. Ladin Sok Kuyumcukent No: 4/A D: 17, Bahçelievler	2881819	4100251	12	9
+Garanti BBVA ATM	İkitelli Caddesi 140A, Küçükçekmece	2879597	4105270	12	9
+Garanti BBVA ATM	Saray Caddesi 30, Çorlu	2779962	4116248	12	9
+Garanti BBVA ATM	Fatih Caddesi 39A, Arnavutköy	2873892	4118631	12	9
+Garanti BBVA ATM	Atışalanı Cd. No:113, Esenler	2887649	4104897	12	9
+Garanti BBVA ATM	Kozan Caddesi 503A, Yüreğir	3537507	3700890	12	9
+Garanti BBVA ATM	Mazhar Sk No:25/A, Tuzla	2930048	4084783	12	9
+Garanti BBVA ATM	Battalgazi Mahallesi Şark Cad, Sultanbeyli	2927597	4098465	13	9
+Garanti BBVA ATM	Turgut Özal Cd. No:104, Çekmeköy	2922886	4103123	12	9
+Garanti BBVA ATM	Meltem Sk. No:7/6, Sincan	3258052	3996453	12	9
+Garanti BBVA ATM	Seval Cd. No:329, Yenimahalle	3279994	3999041	12	9
+Garanti BBVA ATM	Üniversite Blv. No:223D, Şahinbey	3733492	3705145	12	9
+Ziraat Bank ATM	Zafer Cd. No:41, Kırıkkale	3350609	3984234	13	9
+QNB ATM Finansbank	Harmanlar Mh. Sepetçi Sokak No:10/A ve 10/B, Merzifon	3546333	4087137	12	9
+Kuveyt Türk ATM	Yeditepe Cd. No:115/C, Ataşehir	2916868	4098774	13	9
+Yapı Kredi ATM	No:, İnönü Cd. No:87, Akçaabat	3957079	4102161	13	9
+Vakifbank Antalya Adliyesi ATM	Dumlupınar Blv. No:175, Muratpaşa	3066616	3689518	13	9
+Yapi Kredi Bank ATM	Fatih Sultan Mehmet Blv. No:61A, Nilüfer	2897805	4022192	12	9
+Garanti BBVA ATM - Simav Şubesi	Kışla Cd No: 30/2, Simav	2897839	3908994	13	9
+Akbank ATM	İsa Bey Mahallesi Namık Kemal Caddesi No:9, İzmir	2737065	3795090	13	9
+Akbank ATM	Hacıtuğrul Mahallesi Çayiçi Caddesi No:18, Balıkesir	2702132	3959441	12	9
+Akbank ATM	Alsancak Mahallesi Kıbrıs Şehitleri Caddesi No:380B, İzmir	2714407	3844223	12	9
+Akbank ATM	Atatürk Blv. No : 203 45401, Turgutlu	2770666	3849750	13	9
+Akbank ATM	Mithatpaşa Mahallesi 20. Sokak No:141A, Manisa	2813830	3848586	12	9
+Akbank ATM	İhsaniye Mahallesi İzmir Yolu Caddesi No:108, Bursa	2898389	4021193	12	9
+Akbank ATM	Marmara Mahallesi Hürriyet Bulvari No:36, İstanbul	2867089	4098461	12	9
+Akbank ATM	Turgutbey Caddesi 33, Lüleburgaz	2735299	4140863	12	9
+Akbank ATM	Şeyh Sinan Mahallesi Salih Omurtak Caddesi No:151, Tekirdağ	2779900	4116139	12	9
+Akbank ATM	Gazi Mustafa Kemalpaşa Mahallesi Atatürk Caddesi No:27, Tekirdağ	2799936	4128634	12	9
+Akbank ATM	Koşuyolu Mahallesi Koşuyolu Caddesi No:67, İstanbul	2903673	4100891	12	9
+Akbank ATM	Merkez Mahallesi Cumhuriyet Meydanı, İstanbul	2891324	4105888	13	9
+Akbank ATM	Oğuzhan Mahallesi Fevzipaşa Caddesi No:23, Burdur	3059567	3745735	13	9
+Akbank ATM	İstiklal Mahallesi İki Eylül Caddesi No:24, Ankara	3051789	3977353	12	9
+Akbank ATM	İstasyon Mahallesi 2312. Sokak No:21, Ankara	3266158	3994604	12	9
+Akbank ATM	Orta Mahallesi 806. Sokak No:10, Nevşehir	3484697	3871891	12	9
+Akbank ATM	84. Sokak 2, Gölbaşı	3280744	3979276	12	9
+Akbank ATM	Ehlibeyt Mahallesi Ceyhun Atuf Kansu Caddesi No:100, Ankara	3281682	3989683	12	9
+Akbank ATM	Gaziosmanpaşa Mahallesi Filistin Caddesi No:4, Ankara	3286728	3989731	12	9
+Akbank ATM	Yenidoğan Mahallesi Cumhuriyet Caddesi No:4, Kırıkkale	3350624	3984108	12	9
+Akbank ATM	Postane Mahallesi İstasyon Caddesi No:33B, İstanbul	2930384	4081697	19	9
+Akbank ATM	Rüzgarlıbahçe Mahallesi Cumhuriyet Caddesi No:16, İstanbul	2909912	4109491	12	9
+Akbank ATM	Ferhatpaşa Mahallesi Üsküdar Caddesi No:44, İstanbul	2916606	4098338	12	9
+Akbank ATM	İstiklal Mahallesi Alemdağ Caddesi No:196A, İstanbul	2909994	4102498	12	9
+Akbank ATM	Alikahya Fatih Mahallesi Sanayici Caddesi, Kocaeli	2999748	4076303	13	9
+Akbank ATM	Savrun Mahallesi Atatürk Caddesi, Osmaniye	3609780	3737098	12	9
+Akbank ATM	Şahintepe Mahallesi 400 Nolu Caddesi No:56, Gaziantep	3734124	3701894	12	9
+Akbank ATM	Cumhuriyet Mh. Mareşal, İzzet Efendi Cd, Nizip	3779087	3701128	12	9
+Akbank ATM	Yenipınar Mahallesi 308. Sokak No:25, Adıyaman	3827737	3776100	12	9
+Akbank ATM	Kale Mahallesi 102. Sokak No:62/V, Şanlıurfa	3976393	3723209	12	9
+Akbank ATM	Mustafakemalpaşa Mahallesi Sakarya Caddesi No:11, Ordu	3749931	4103076	13	9
+VakıfBank ATM	Kemeraltı Mahallesi Ulusal Egemenlik Caddesi No:23, Marmaris	2827063	3685760	13	9
+VakıfBank ATM	İskele Mahallesi Atatürk Caddesi No:44/A, Datça	2768538	3672530	12	9
+VakıfBank ATM	Andifli Mahallesi Atatürk Bulvari No:17/4, Kaş	2963881	3620066	13	9
+VakıfBank ATM	Fener Mahallesi Tekelioğlu Caddesi No:37/B, Muratpaşa	3075172	3685312	12	9
+VakıfBank ATM	Balbey Mahallesi Ali Çetinkaya Caddesi No:5, Muratpaşa	3070810	3688770	12	9
+VakıfBank ATM	Aydın Mahallesi Atatürk Caddesi No:5/D, Gazipaşa	3231624	3626837	12	9
+VakıfBank ATM	Merkez Mahallesi Atatürk Caddesi No:50/Z101, Serik	3110364	3691730	12	9
+VakıfBank ATM	Adnan Menderes Bulvari, Akdeniz	3456817	3677127	13	9
+VakıfBank ATM	Side Mahallesi Atatürk Bulvari No:25/B, Manavgat	3139620	3677764	13	9
+VakıfBank ATM	Mithatpaşa Cad. Vakıf1 Apt, D:1044A, Konak	2708598	3839753	13	9
+VakıfBank ATM	Mehmet Hilmi Caddesi No:42/2, Bodrum	2726141	3700793	12	9
+VakıfBank ATM	Atatürk Bulvari No:23/A-1, Bodrum	2740155	3704518	12	9
+VakıfBank ATM	Menderes Caddesi No:92/A, Buca	2716449	3839044	12	9
+VakıfBank ATM	İnönü Mahallesi Koca Mimar Sinan Caddesi No:2/A, Torbalı	2727736	3823885	12	9
+VakıfBank ATM	Atatürk Caddesi No:1, Çiğli	2706671	3849127	12	9
+VakıfBank ATM	Birlik Mahallesi Kemalpaşa Caddesi No:257/A-B, Bornova	2720255	3842570	12	9
+VakıfBank ATM	Kazımdirik Mahallesi 351. Sokak No:1 C, Bornova	2719126	3844846	13	9
+VakıfBank ATM	Umurbey Mahallesi Mithatpaşa Caddesi, Ödemiş	2797020	3822779	12	9
+VakıfBank ATM	Üçevler Mahallesi 1. Dumlupınar Caddesi No:83/A, Nilüfer	2894834	4020118	12	9
+VakıfBank ATM	Fethiye Mahallesi Fatih Sultan Mehmet Bulvari No:185/A, Nilüfer	2898175	4023013	12	9
+VakıfBank ATM	İstiklal Mahallesi 1. Hürriyet Caddesi No:86-88, Osmangazi	2900604	4022072	12	9
+VakıfBank ATM	Akpınar Caddesi No:6/1, Nilüfer	2899913	4020977	12	9
+VakıfBank ATM	Dizdariye Mahallesi Mimar Sinan Caddesi No:1/A, Büyükçekmece	2858038	4102316	12	9
+VakıfBank ATM	Fevzi Çakmak Mahallesi Halkalı Caddesi No:195/A-B, Küçükçekmece	2879566	4100716	12	9
+VakıfBank ATM	Küçükçekmece İkitelli OSB İmsan Sanayi Sitesi 1. Sokak No:22	2878885	4106127	12	9
+VakıfBank ATM	Kahya Mahallesi Tekirdağ Caddesi No:20/Z1, Hayrabolu	2710748	4121220	13	9
+VakıfBank ATM	Muhittin Mahallesi Atatürk Bulvari No:1/A-B, Çorlu	2781344	4115554	12	9
+VakıfBank ATM	Alibey Mahallesi Fevzi Çakmak Caddesi No:17A, Silivri	2824933	4107491	13	9
+VakıfBank ATM	İkitelli OSB Süleyman Demirel Bulvari No:17/A, Başakşehir	2879464	4107128	12	9
+VakıfBank ATM	Akçaburgaz Mahallesi Hadımköy Yolu Caddesi No:154-156, Esenyurt	2862351	4107432	12	9
+VakıfBank ATM	Gazi Osman Paşa Mahallesi Atatürk Caddesi No:45/B, Çerkezköy	2799929	4128671	12	9
+VakıfBank ATM	İkitelli OSB Atatürk Bulvari No:72/D, Başakşehir	2880946	4107669	13	9
+VakıfBank ATM	Ferhatpaşa Mahallesi Hasan Akın Sokak No:2/A, Çatalca	2846072	4114328	13	9
+VakıfBank ATM	Uğur Mumcu Mahallesi Eski Edirne Asfaltı Caddesi No:560/B, Sultangazi	2886366	4109539	12	9
+VakıfBank ATM	Merkez Mahallesi Posta Caddesi, Güngören	2887699	4101608	12	9
+VakıfBank ATM	Sanayi Mahallesi Sancaklı Caddesi, Güngören	2888032	4102627	12	9
+VakıfBank ATM	Numunebağ Caddesi No:15, Bayrampaşa	2891272	4103447	12	9
+VakıfBank ATM	Teceddüt Sokak No:3, Fatih	2895290	4100896	12	9
+VakıfBank ATM	Mimar Kamalettin Mahallesi Ordu Caddesi No:5, Fatih	2896389	4100924	12	9
+VakıfBank ATM	Şehremini Mahallesi Turgut Özal Millet Caddesi No:177/A, Fatih	2893031	4101653	13	9
+VakıfBank ATM	Evliya Çelebi Caddesi . No:14, Beyoğlu	2896649	4103052	13	9
+VakıfBank ATM	Kısıklı Caddesi No:28A/4, Üsküdar	2904219	4102317	13	9
+VakıfBank ATM	Çarşı Caddesi No:8B, Üsküdar	2902991	4103656	13	9
+VakıfBank ATM	Barbaros Hayrettinpaşa Mahallesi Eski Edirne Asfaltı Caddesi No:216A, Gaziosmanpaşa	2889279	4107029	12	9
+VakıfBank ATM	Yıldız Mahallesi Çırağan Caddesi No:95A, Beşiktaş	2902436	4104805	12	9
+VakıfBank ATM	Özgür Mahallesi Gazi Caddesi No:37, Burdur	3028669	3771944	12	9
+VakıfBank ATM	Mustafa Alper Caddesi, Pamukkale	2908775	3775337	12	9
+VakıfBank ATM	Seyitharun Mahallesi 1505. Sokak No:7/A, Seydişehir	3184593	3741843	13	9
+VakıfBank ATM	Camii Mahallesi Doktor İsa Köklü Caddesi No:4/3, Eğirdir	3085069	3787403	13	9
+VakıfBank ATM	İncili Mahallesi Eskişehir Caddesi No:13/A, Emirdağ	3115098	3902055	12	9
+VakıfBank ATM	Sultandere 75. Yıl Mahallesi 1. Caddesi No:1/A2, Odunpazarı	3061823	3974248	12	9
+VakıfBank ATM	Kazım Karabekir Mahallesi 2052. Caddesi No:10/A, Etimesgut	3265937	3994751	13	9
+VakıfBank ATM	Yeşiloba Mahallesi Adana İş Merkezi No:1-Z/13, Seyhan	3525380	3699645	12	9
+VakıfBank ATM	Üniversiteler Mahallesi ODTÜ Kampüsü No:146, Çankaya	3278823	3989279	12	9
+Vakıfbank Atm	Balgat Osmanlı Caddesi No:25, Çankaya	3282030	3990637	13	9
+VakıfBank ATM	Güzeltepe Mahallesi Hoşdere Caddesi No:222/1, Çankaya	3285420	3988491	12	9
+VakıfBank ATM	Kale Mahallesi Ankara Caddesi No:15, Şereflikoçhisar	3354424	3893853	12	9
+VakıfBank ATM	Bahçelievler Mahallesi Cumhuriyet Caddesi No:56/A, Sorgun	3518866	3981010	13	9
+VakıfBank ATM	Osman Kavuncu Bulvari 7.Km, Melikgazi	3542749	3873853	13	9
+VakıfBank ATM	Emek Mahallesi Bişkek Caddesi No:171, Çankaya	3281753	3992021	12	9
+VakıfBank ATM	Anafartalar Mahallesi Anafartalar Caddesi No:106/A, Altındağ	3286177	3993441	13	9
+VakıfBank ATM	Duaçınarı Mahallesi 1. Selçuk Sokak No:151, Yıldırım	2909546	4019179	13	9
+VakıfBank ATM	Postane Mahallesi İstasyon Caddesi No:49/A, Tuzla	2930541	4081853	12	9
+VakıfBank ATM	4 Temmuz Mahallesi Atatürk Caddesi No:77, Karamürsel	2961567	4069371	13	9
+VakıfBank ATM	Kuzey Mahallesi Cahit Zarifoğlu Caddesi No:41A, Körfez	2978935	4076044	13	9
+VakıfBank ATM	Hacıhalil Mahallesi Atatürk Caddesi No:34A, Gebze	2943067	4079555	13	9
+VakıfBank ATM	Sahrayı Cedit Mahallesi Atatürk Caddesi No:16/A, Kadıköy	2907962	4098090	12	9
+VakıfBank ATM	Erenköy Mahallesi Şemsettin Günaltay Caddesi No:189/A, Kadıköy	2907938	4097633	13	9
+VakıfBank ATM	İçerenköy Mahallesi Profesör Doktor Necmettin Erbakan Caddesi, Ataşehir	2911769	4097158	12	9
+VakıfBank ATM	Alemdağ Caddesi No:301/1, Ümraniye	2913871	4101676	13	9
+VakıfBank ATM	Dere Mahallesi Mustafa Kemal Paşa Caddesi, Amasya	3583280	4065131	12	9
+VakıfBank ATM	Rüstempaşa Mahallesi Ersin Caddesi No:46/A-B, Sapanca	3026430	4069319	12	9
+VakıfBank ATM	Burç Mahallesi Seval Caddesi No:96/A, Yenimahalle	3280045	3998997	13	9
+VakıfBank ATM	Cumhuriyet Caddesi, Kandıra	3015308	4106873	12	9
+VakıfBank ATM	Kültür Mahallesi İstanbul Caddesi No:102, Düzce	3115834	4083956	12	9
+VakıfBank ATM	Dilküşa Mahallesi Çanakkale Şehitleri Caddesi No:1/A, Tosya	3403915	4101627	12	9
+VakıfBank ATM	Büyükkütah Mahallesi Cumhuriyet Caddesi No:161, Kilis	3711675	3671674	13	9
+VakıfBank ATM	İstiklal Mahallesi Atatürk Caddesi No:167/A, Osmaniye	3625229	3707357	12	9
+VakıfBank ATM	İstasyon Mahallesi Doğu Çevre Yolu Bulvari No:38/J, Dulkadiroğlu	3693087	3756577	13	9
+VakıfBank ATM	Hocasüleyman Mahallesi Cumhuriyet Caddesi No:86, Merzifon	3546298	4087304	12	9
+VakıfBank ATM	Plevne Caddesi No:38/C, Merkez	3377773	4137915	12	9
+VakıfBank ATM	Şair Nabi Mahallesi 156. Sokak No:18/A-1, Haliliye	3879965	3716107	12	9
+VakıfBank ATM	Batman Park Avm Diyarbakır Caddesi, Merkez	4113153	3790411	13	9
+VakıfBank ATM	Akyazı Mahallesi Atatürk Bulvari No:361/A, Altınordu	3791450	4097621	13	9
+VakıfBank ATM	Bulancak Mahallesi Hükümet Caddesi No:16	3823148	4093887	12	9
+VakıfBank ATM	İnönü Mahallesi İnönü Caddesi No:2, Bingöl	4049715	3888610	12	9
+VakıfBank ATM	Kemaliye Mahallesi Gülbahar Hatun Caddesi No:178/B, Vakfıkebir	3927846	4104836	13	9
+VakıfBank ATM	Kemerkaya Mahallesi Kahramanmaraş Caddesi No:25, Ortahisar	3972757	4100584	12	9
+VakıfBank ATM	Sehit Ali Gaffar Okkan Caddesi No:9, Altınordu	3790543	4097860	13	9
+VakıfBank ATM	Aydınlar Mahallesi Cumhuriyet Bulvari No:110, Tatvan	4228432	3849757	12	9
+VakıfBank ATM	Atatürk Caddesi No:216, Merkez	4309318	4060837	13	9
+VakıfBank ATM	Cumhuriyet Caddesi No:1, Merkez	4182033	4118131	12	9
+TEB ATM	A, Zübeyde Hanım Cd. No:19, Manavgat	3145688	3678428	13	9
+TEB ATM	Hükümet Blv. No:17, Efeler	2784374	3784949	13	9
+TEB ATM	Dibek Meydan Sk. No:5, Tire	2773139	3808994	13	9
+TEB ATM	Muslihittin Mah. Abdi İpekçi Cad., Akyol Parkı, Menteşe	2835655	3721833	13	9
+Teb Atm	Ertaş Sk. No:42, Nilüfer	2893892	4021049	13	9
+TEB ATM	Halkalı Cd No: 62/A, Küçükçekmece	2879750	4100091	13	9
+TEB ATM	Eski Edirne Asf. No: 748, Sultangazi	2885786	4111221	13	9
+Teb ATM	Çarşı Cd. No:22, Beşiktaş	2901601	4107604	13	9
+TEB ATM	TEB Blok, Cumhuriyet Cd. No: 264/1, Çivril	2974023	3829963	13	9
+TEB ATM	Ankara Cd. 44/A, Sincan	3258061	3996208	13	9
+TEB ATM	Ankara Cd. No:82, Kartal	2918913	4088848	13	9
+TEB ATM	Cahit Zarifoğlu Cd. No:53 D:B, Körfez	2979077	4076013	13	9
+TEB ATM	Suburcu Cd. No: 11/A, Şahinbey	3738078	3706328	13	9
+TEB ATM	Kıbrıs Cd. No:4, Sinop	3514992	4202641	13	9
+TEB ATM	Devlet Karayolu Cd No: 85/A, Ortahisar	3975164	4099783	13	9
+Denizbank ATM	Mithatpaşa Cd. No:101, Salihli	2813669	3848509	13	9
+Halkbank ATM	Bosna Hersek Mah. Adese Alışveriş Merkezi Karşısı Selçuklu	3249424	3788632	13	9
+Halkbank ATM	Küçüksu Cd. No:101 D:A, Ümraniye	2910921	4103218	12	9
+Halkbank Atm	Umut Sk. No:2, Devrek	3195538	4121819	13	9
+Halkbank ATM	Mansur Bayram Cd, Düzce	3115829	4084087	12	9
+Atmaca Fırın	Mustafa Kemal Bulvarı 16F, Büyükçekmece	2853790	4100779	1	9
+ATM Nissan	Çorlu	2786870	4113949	33	4
+Ziraat Bankası ATM	Soğuksu Mahallesi Kazım Karabekir Caddesi, Antalya	3067997	3689283	13	9
+Ziraat Bankası ATM	Hamitabat Mahallesi Mehmet Yavaş Caddesi No:20/A, Aydın	2806001	3761472	12	9
+Ziraat Bankası ATM	Atatürk Mahallesi Deli Dündar Sokak No:15, Balıkesir	2789660	3966362	13	9
+Ziraat Bankası ATM	Fetihtepe Mahallesi Fatih Sultan Caddesi No:79, İstanbul	2895845	4104797	12	9
+Ziraat Bankası ATM	Sinanbey Mahallesi Zafer Caddesi, Bursa	2951009	4008030	13	9
+Ziraat Bankası ATM	Şifa Mahallesi Hürriyet Caddesi No:65, İstanbul	2935591	4082805	13	9
+Ziraat Bankası ATM	Yeni Mahallesi Banka Caddesi, Çorum	3425638	4064375	12	9
+Ziraat Bankası ATM	İsmet Paşa Mahallesi Trabzon Bulvari, Kahramanmaraş	3692860	3758036	12	9
+Ziraat Bankası ATM	Topçuoğlu Mahallesi Cumhuriyet Caddesi, Kastamonu	3377633	4137830		9
+Ziraat Bankası ATM	Cami Nebi Mahallesi İnönü Bulvari, Diyarbakır	4023246	3791500	12	9
+Ziraat Bankası ATM	Kumyalı Mahallesi Salih Sinirlioğlu Caddesi, Giresun	3900235	4103267	12	9
+Garanti BBVA ATM	Kulekapı Caddesi 11, Edirne	2655219	4167670	12	9
+Garanti BBVA ATM	Girne Bulvarı 170A, Karşıyaka	2710914	3846511	12	9
+Garanti BBVA ATM	Milli Kuvvetler Caddesi 23, Karesi	2788266	3964788	12	9
+Garanti BBVA ATM	Kuveyttürk-Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi 25, Küçükçekmece	2878159	4099229	12	9
+Garanti BBVA ATM	Koçman Cd. No:12, Bağcılar	2882425	4103193	12	9
+Garanti BBVA ATM	3. Cd. No:189-190 Zemin Kat D:1, Bağcılar	2884832	4106207	13	9
+Garanti BBVA ATM	Canbazlar Cd, Kapaklı	2797544	4133076	13	9
+Garanti BBVA ATM	Kazlıçeşme Mahallesi Kennedy Cad. Novotel İbis Otel, Zeytinburnu	2890238	4098018	13	9
+Garanti BBVA ATM	58. Bulvar Caddesi 131, Zeytinburnu	2890428	4098724	12	9
+Garanti BBVA ATM	Teceddüt Sokak 27, Fatih	2895194	4100900	12	9
+Garanti BBVA ATM	Abdi İpekçi Caddesi 4, Bayrampaşa	2891204	4103519	12	9
+Garanti BBVA ATM	Rıhtım Caddesi 2A, Kadıköy	2902451	4099175	12	9
+Garanti BBVA ATM	Halaskargazi Caddesi 26-36, Şişli	2898770	4105132	12	9
+Garanti BBVA ATM	Meserburnu Cd. No: 1, Sarıyer	2905720	4116758	12	9
+Garanti BBVA ATM	Yaşar Kemal Caddesi 70A, Sincan	3256653	3995246	12	9
+Garanti BBVA ATM	Zafer Cd. No:29A, Kırıkkale	3350576	3984145	12	9
+Garanti BBVA ATM	Şehit Cüneyt Yıldız Caddesi 31-33A, Gürsu	2918804	4021670	12	9
+Garanti BBVA ATM	İsmetpaşa Caddesi 20, Gebze	2943386	4079715	12	9
+Garanti BBVA ATM	Kıbrıs Caddesi 43A, Çubuk	3302841	4023638	13	9
+Garanti BBVA ATM	Atatürk Bulvarı 69A, Adapazarı	3040257	4077463	12	9
+Garanti BBVA ATM	Menderes Cd. No:2, Karabük	3261758	4119497	12	9
+Garanti BBVA ATM	Gazi Osman Paşa Bulvarı 99A, Tokat	3655187	4032203	12	9
+QNB ATM Finansbank	Konyaaltı Cd. Derya Apt No:68, Muratpaşa	3068539	3688498	12	9
+QNB ATM Finansbank	Tahılpazarı Mh. Adnan Menderes Blv. Has İş Merkezi, No:9/A, Muratpaşa	3070371	3689371	12	9
+QNB ATM Finansbank	Gazi Mustafa Kemal Blv. No:812, Mezitli	3452539	3674599	12	9
+QNB ATM Finansbank	Mersin BŞB Toptancılar Hali, Akdeniz	3465257	3683039	13	9
+QNB ATM Finansbank	Atatürk Blv. No:168, Turgutlu	2770734	3849874	12	9
+QNB ATM Finansbank	Ahmet Bey Bayırı Poyraz İşhanı No:1, Süleymanpaşa	2751106	4097866	13	9
+QNB ATM Finansbank	Cumhuriyet Mh. Doktor Nuri Bayar Cd. &nbsp, Şal Sk. No:53/A, Adapazarı	3039886	4077846	13	9
+QNB ATM Finansbank	Kahramanmaraş Cd. No:8, Ortahisar	3972928	4100560	12	9
+Garanti Bankası ATM	Fevzi Çakmak Cd. No:60 D:1, Osmangazi	2906067	4019164	12	9
+Kuveyt Türk ATM	A, Mustafa Kemal Cd. No:42, Çiğli	2703783	3849156	12	9
+Kuveyt Türk ATM	Fevzi Paşa Blv No:61/A, Konak	2713649	3842257	12	9
+Kuveyt Türk ATM	Eski Edirne Asf. No:637/A, Sultangazi	2886107	4110483	12	9
+Kuveyt Türk ATM	Şifa Mah. No:64/A, Yeşilyurt	3830151	3835058	13	9
+Kuveyt Türk ATM	Orhan Şerifsoy Cd. No:29/A, Yakutiye	4127190	3991220	13	9
+Clinic ATM Beauty	Atatürk Caddesi 286, Konak	2714117	3843726	33	9
+Atmaca Tenis Akademi	Ümitköy Mahallesi, Meksika Cd. No:50, Çankaya	3269849	3990285		9
+Ayse Ahmet Atmaca Ortaokulu	3175. Sk. No:2, Kepez	3065770	3691544	10	4
+Yapı Kredi Bankası ATM	Akdeniz Mahallesi Gazi Bulvari No:3A, İzmir	2713240	3842469	12	9
+Tarihi Atmaca Mangal Keyfi	Adnan Menderes Blv. No:107, Çukurova	3529053	3706288	1	9
+Denizbank ATM - Ostim Şubesi	100. Yıl Blv No:58, Yenimahalle	3274646	3996796	12	9
+Ziraat Bankası ATM Bafra	Cumhuriyet Meydanı M No:2, Bafra	3590351	4156816	12	9
+Atmosfer Cafe - Âşıklar Tepesi	Birdal Sokak 12, Doğubayazıt	4408352	3954403	2	9
+Akbank Atatürk Parkı /Uzunköprü ATM	Cumhuriyet Caddesi 18, Uzunköprü	2668851	4126655		9
+Akbank Manisa 5M Migros ATM	Lalelı Mh. Mımar Sınan Blv. 5210 Sk, Yunusemre	2739029	3861514		9
+Akbank Sefaköy Sultanmurat 2 ATM	İnönü Caddesi 154, Küçükçekmece	2878215	4100058	21	9
+ICBC Turkey Merkez ATM ve Subesi	Dereboyu 2 Cd No: 13, Sarıyer	2902015	4111140	12	9
+Akbank Özdilek Kaplıkaya Avm ATM	Kanuni Caddesi 52-60, Yıldırım	2912208	4017720	19	9
+Akbank Düzce Atatürk Dev.Has ATM	Muncurlu Koyu Duzce Devlet Hastanesi Muncurlu Hızm	3113694	4084310		9
+Yapı Kredi Bankası ATM - Korkuteli Şubesi 1	Kiremitli Mah. Mehmet Akif Ersoy Bulv. No: 35, Korkuteli	3019954	3706902	13	9
+Akbank ATM	İnönü Cd, Çanakkale	2641228	4015549	13	9
+Akbank ATM	Şirinyalı Mahallesi 1491. Sokak No:45 A, Antalya	3073357	3685946	12	9
+Akbank ATM	Erzene Mahallesi Cumhuriyet Meydanı No:5A, İzmir	2722006	3846614	12	9
+Akbank ATM	Hisariçi Mahallesi Milli Kuvvetler Caddesi No:11A, Balıkesir	2788270	3964790	12	9
+Akbank ATM	Aydoğdu Mahallesi Muratlı Caddesi No:13, Tekirdağ	2751110	4097867	12	9
+Akbank ATM	Büyükçekmece Fati̇h Kalyon Sk, Karayolu Üzeri̇ e-5	2858490	4102249	12	9
+Akbank ATM	Hisar Mahallesi Tekirdağ Caddesi	2710856	4121158	12	9
+Akbank ATM	Atatürk Blv, Başakşehir	2881017	4107526	13	9
+Akbank ATM	Yaşamkent Mahallesi 3222. Caddesi No:7, Ankara	3264661	3985664	12	9
+Akbank ATM	Beştepe Mahallesi Mevlana Bulvari, Ankara	3281078	3991857	12	9
+Akbank ATM	Sanayi Mahallesi 6004. Caddesi No:22, Kayseri	3547549	3872381	12	9
+Akbank ATM	Kale Mahallesi Ulucanlar Caddesi, Ankara	3286555	3993573	12	9
+Akbank ATM	Merkez Mahallesi Fevzi Paşa Caddesi No:74A, İstanbul	2908958	4113517	12	9
+Akbank ATM	Şirinevler Mahallesi Sağlık Caddesi, Sakarya	3039033	4075775	12	9
+Akbank ATM	İcadiye Mahallesi Sarısaltik Sokak No:33, Elazığ	3922605	3867457	5	9
+Akbank ATM	Kazım Karabekir Paşa Mahallesi Akbank Arkası Sokak, Erzurum	4127500	3991133	12	9
+VakıfBank ATM	Tepeköy Mahallesi Ağalar Caddesi No:2, Torbalı	2736353	3815022	12	9
+VakıfBank ATM	Anadolu Bulvari 145. Sokak No:3, Yenimahalle	3277307	3995929	13	9
+ING ATM	Yukarı Hisar Mahallesi Antalya Caddesi	3144324	3678704	13	9
+TEB ATM	Kalebayırı Meydan Sk. No:13, Keşan	2663046	4085441	13	9
+TEB ATM	Çengelköy Cd. No:59, Üsküdar	2905445	4104901	13	9
+TEB ATM	Esenboğa Merkez Mah., Esenboğa Havalimanı İç Hatlar, Akyurt	3299298	4011514	13	9
+TEB ATM	162. Sk. No: 17 D:F, Atakum	3627217	4133285	13	4
+Odeabank ATM	Esentepe Mahallesi Büyükdere Caddesi No:199, İstanbul	2901087	4108051	13	9
+Denizbank ATM	Park Sk. 12-14, Biga	2724323	4022584	12	9
+Denizbank Atm	Salih Omurtak Cd. 170/A, Çorlu	2780510	4115899	13	9
+Atmaca Dürüm	Atmaca Durum, Eğitim Vadisi Blv. No:35, Beylikdüzü	2864918	4098625	1	9
+Ziraat Bankası Atm	Ertuğrul Cd. 4-6, Menemen	2706886	3860873	13	9
+Garanti BBVA ATM	Rasim Dokur Blv, Tarsus	3488492	3691769	13	9
+Garanti BBVA ATM	Çerkezköy Devlet Hastanesi, Üzümlü Sk	2801038	4128434	13	9
+Garanti BBVA ATM	Fatih Cd. No: 54	2894800	4102144	13	9
+Garanti BBVA ATM	Atatürk Blv. No:13 Kat:2 D:2, Pamukova	3016910	4050765	13	9
+Garanti BBVA ATM	General Dr. Tevfik Sağlam Caddesi 75, Keçiören	3284233	3997337	12	9
+Garanti BBVA ATM	Gazipaşa Caddesi 34, Zonguldak	3178886	4145475	13	9
+Garanti Bankasi ATM	Rıhtım Cd. No:2, Kadıköy	2902472	4099171	13	9
+Kuveyt Türk ATM	Kıbrıs Şehitleri Cd. No:3, Bodrum	2743797	3704120	13	9
+Kuveyt Türk ATM	Koçman Cd. No:10/E, Bağcılar	2882551	4103173	12	9
+Kuveyt Türk ATM	No:10, Yalova	2926947	4065758	13	4
+Kuveyt Türk ATM	Amiral Sağlam Cd. No:5, Gölcük	2982086	4071907	13	9
+Kuveyt Türk ATM	Yavuz Sultan Selim Cd. No:1, Antakya	3616348	3620962	13	9
+Yapı Kredi ATM	Side Mh, Yalı Cd, Manavgat	3139799	3677728	13	9
+Akbank Karabağlar ATM	Yeşillik Caddesi 393, Karabağlar	2713484	3837870		9
+Atmaca Kuyu Kebap	197. Sk, Pamukkale	2920237	3780285	1	4
+Şekerbank Yalvaç ATM	Yeşil Çınar Blv. No:70, Yalvaç	3118084	3829476	13	9
+Atm Emlak & Real Estate	çınar apartmanı, güzeloba mahallesi 2118 sokak, Barınaklar Blv. 6/A, Muratpaşa	3078971	3685727		9
+Atmaca Rent a Car	Atatürk Blv. No:92/a, Gölcük	2981840	4071659		9
+Ayşe-Ahmet Atmaca İlköğretim Okulu	3122. Sokak 8, Kepez	3065770	3691536	10	9
+Garanti BBVA ATM - Gediz Şubesi	Mehmet Ersoy Cd. No: 2, Gediz	2939382	3898828	13	9
+ICBC Turkey Eskişehir ATM ve Subesi	Sakarya-1 Cd. No:22/A, Tepebaşı	3051981	3977719	12	9
+Atm Rot Balans ve Oto Lastik	1862. Sk. No:4, Karaman	3323735	3718285	27	4
+Akbank Ceyhan Devlet Hastanesi ATM	Ceyhan Devlet Hastanesi /	3581916	3702617		9
+Sibel Ünver Atmaca Nail Bar	Koton mağazasının yan binası, Tunalı Hilmi Cd. 99/3, Çankaya	3286071	3990527	33	9
+DenizBank BOLU ANIT PARK ATM	İzzet Baysal Caddesi 97, Bolu	3160760	4073214	12	9
+Yapı Kredi Bankası ATM - Küçükköy Şubesi 1	Validesuyu Cd, Gaziosmanpaşa	2890514	4107390	13	9
+DenizBank TÜRK TELEKOM ATAKÖY 9/10 KISIM ATM	ATAKÖY MAH. 9/10. KISIM ATRİUM KARŞISI, Bakırköy	2884515	4098802	12	9
+Yapı Kredi Bankası ATM - Beşyüzevler Taşköprü Bp-2	Eski Edirne Asf. No: 383, Bayrampaşa	2888672	4107307	13	9
+atmanlioglumotors	Nilüferköy Mahallesi Kocakarayer Sokak No:12, Osmangazi	2893842	4028234		9
+Akbank ATM	Fevzipaşa - Vehbibey Mahallesi Atatürk Bulvari No:9, Balıkesir	2669236	3931893	12	9
+Akbank ATM	Gazi Kemal Paşa Mahallesi Atatürk Bulvari, Balıkesir	2668783	3931262	12	9
+Akbank ATM	Türkler Mahallesi Türek Caddesi, Antalya	3181279	3660030	13	9
+Akbank ATM	Aşağı Pazarcı Mahallesi Barbaros Caddesi No:1, Antalya	3145918	3678189	13	9
+Akbank ATM	Gazikent Mahallesi 80/1. Sokak, İzmir	2713755	3831096	13	9
+Akbank ATM	Doğanay Mahallesi Ordu Caddesi No:3A, İzmir	2711852	3839373	12	9
+Akbank ATM	Çarşı Mahallesi Ulus Sokak, Aydın	2805348	3785295	13	9
+Akbank ATM	Bey Mahallesi Şehit Ahmet Akdeniz Caddesi No:2, Manisa	2864441	3854588	12	9
+Akbank ATM	Geçit Mahallesi Özdilek Otoparkı No:752, Bursa	2895093	4026844	13	9
+Akbank ATM	Eskicami - Ortacami Mahallesi Hastane Bayırı, Tekirdağ	2751477	4098335	13	9
+Akbank ATM	Yenibosna Merkez Mahallesi Değirmenbahçe Caddesi, İstanbul	2881585	4101091	13	9
+Akbank ATM	Hürriyet Mahallesi Cumhuriyet Caddesi No:37, İstanbul	2882707	4103156	13	9
+Akbank ATM	Mesih Paşa Mahallesi Gazi Mustafa Kemal Paşa Caddesi No:38, İstanbul	2895354	4100886	13	9
+Akbank ATM	Merkezefendi Mahallesi Mevlevihane Caddesi, İstanbul	2891114	4101564	12	9
+Akbank ATM	Kartaltepe Mahallesi Ordu Caddesi No:148A, İstanbul	2890044	4105403	12	9
+Akbank ATM	Kültür Mahallesi Ahmet Adnan Saygun Caddesi No:15, İstanbul	2902840	4107317	12	9
+Akbank ATM	Tarabya Mahallesi Haydar Aliyev Caddesi No:202, İstanbul	2905381	4113899		9
+Akbank ATM	Yeni Mahallesi Hüsnü Yeğiner Caddesi No:9, Kütahya	2949127	3954413	12	9
+Akbank ATM	Afyonkarahisar OSB 1. Caddesi No:2	3056464	3878668	13	9
+Akbank ATM	Reşatbey Mahallesi Atatürk Caddesi No:52, Adana	3532465	3699788	13	9
+Akbank ATM	Acıdere OSB İnönü Bulvari, Adana	3559195	3697284	12	9
+Akbank ATM	Yenice Mahallesi 178. Sokak No:17, Kırşehir	3416000	3914314	12	9
+Akbank ATM	Zübeyde Hanım Mahallesi Kazım Karabekir Caddesi No:20, Ankara	3285209	3994895	12	9
+Akbank ATM	Hisar Mahallesi Özdilek Avm, Bursa	2916627	4042296	13	9
+Akbank ATM	Cengizhan Mahallesi Natoyolu Caddesi, Ankara	3292023	3989793	13	9
+Akbank ATM	Altayçeşme Mahallesi Öz Sokak No:25C, İstanbul	2913431	4093872	12	9
+Akbank ATM	Çepni Mahallesi Hıdırlık Sokak No:6, Çorum	3495256	4054823	12	9
+Akbank ATM	Gültepe Mahallesi Metanet Sokak No:257, Sivas	3700748	3972977	12	9
+Akbank ATM	Şifa Mahallesi İnönü Caddesi No:143, Malatya	3830647	3834879	13	9
+Akbank ATM	Saray Mahallesi Atatürk Caddesi No:39, Malatya	3832133	3834939	12	9
+Akbank ATM	Kültür Mahallesi Vali Fahri Bey Caddesi No:77, Elazığ	3921411	3867471	12	9
+Akbank ATM	Musazade Mahallesi 1 Nolu Sokak No:5, Artvin	4130760	4135228	12	9
+VakıfBank ATM	Alaçatı Mahallesi Uğur Mumcu Caddesi No:20/A, Çeşme	2637496	3828717	12	9
+VakıfBank ATM	Atatürk Mahallesi 190. Sokak No:3, Foça	2675417	3866694	12	9
+VakıfBank ATM	Bülent Baratlı Bulvari No:63/A, Urla	2676639	3832724	12	9
+VakıfBank ATM	Altınoluk Mahallesi Tekçam Caddesi No:2/Z09, Edremit	2674399	3956861	12	9
+VakıfBank ATM	Şafak Mahallesi 5006. Sokak No:41, Kepez	3064241	3692019	13	9
+VakıfBank ATM	Güvenlik Mahallesi Vatan Bulvari No:49, Muratpaşa	3068274	3690510	12	9
+VakıfBank ATM	Taşyaka Mahallesi İnönü Bulvari No:86/B, Fethiye	2913120	3662474	13	9
+VakıfBank ATM	Kızılsaray Mahallesi Yener Ulusoy Bulvari No:27, Muratpaşa	3069907	3689232	13	9
+VakıfBank ATM	Narlı Mahallesi Mithatpaşa Caddesi No:303, Narlıdere	2700620	3839433	12	9
+VakıfBank ATM	52/18 Sokak No:2, Karabağlar	2708752	3839288	12	9
+VakıfBank ATM	Dr. Bahriye Üçok Bulvari 1837 Sokak, Karşıyaka	2711485	3846083	12	9
+VakıfBank ATM	Çınarlı Mahallesi Şapar Murat Türkmenbaşı Caddesi No:11, Konak	2717741	3844888	12	9
+VakıfBank ATM	Arap Hasan Mahallesi İnönü Caddesi No:233, Karabağlar	2711305	3840215	12	9
+VakıfBank ATM	Tuna Mahallesi Fatih Caddesi No:91/5A, Bornova	2718065	3843019	12	9
+VakıfBank ATM	Eski İzmir Caddesi No:126-134, Karabağlar	2712694	3839516	12	9
+VakıfBank ATM	İzmir Ankara Asfaltı Caddesi No:44/3, Kemalpaşa	2735907	3846339	12	9
+VakıfBank ATM	Güzelhisar Mahallesi Adnan Menderes Bulvari No:107/C-D, Efeler	2784583	3783842	12	9
+VakıfBank ATM	Sekiz Eylül Mahallesi İzmir Caddesi No:30/A, Kemalpaşa	2741395	3842850	13	9
+VakıfBank ATM	Mithatpaşa Mahallesi Atatürk Caddesi No:55, Bayındır	2764772	3822085	12	9
+VakıfBank ATM	Halit Kayadipli Caddesi, Kırkağaç	2767421	3910674	13	9
+VakıfBank ATM	İçhisar Mahallesi Menderes Caddesi No:2/A, Demirci	2865563	3904565	12	9
+VakıfBank ATM	Paşa Alanı Mahallesi Küçük Sanayi Sitesi İç Yolu No:217/B, Karesi	2792542	3967113	13	9
+VakıfBank ATM	Uludağ Üni. Görükle Kampüsü, Nilüfer	2887470	4022509	12	9
+VakıfBank ATM	1216 Sokak, Bandirma	2799188	4033752	12	9

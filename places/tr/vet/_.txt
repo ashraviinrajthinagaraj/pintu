@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_58_81 3_64_75 3_53_77 3_53_76 3_61_74 3_52_80 3_51_80 3_75_81 3_53_79 3_58_73 3_70_74 3_61_73 3_69_73 3_61_75 3_54_76 3_57_76 3_58_80 3_53_78 3_57_82 3_67_78 3_52_79 3_60_79 3_53_81 3_82_79 3_53_83 3_53_82 3_71_74 3_64_82 3_58_77 3_55_82 3_60_81 3_54_82 3_63_81 3_63_82 3_61_79 3_54_74 3_56_75 3_56_73 3_54_75 3_68_76 3_74_74 3_57_73 3_55_73 3_57_80 3_64_83 3_59_72 3_59_73 3_59_78 3_58_75 3_73_80 3_65_82 3_75_75 3_63_74 3_69_77 3_71_77 3_68_73 3_81_75 3_55_74 3_54_77 3_65_79 3_58_72 3_64_76 3_60_72 3_78_79 3_68_79 3_55_76 3_55_75 3_70_76 3_69_81 3_55_79 3_62_73 3_54_81 3_58_82 3_60_75 3_72_82 3_74_82 3_72_74 3_55_78 3_83_75 3_56_79 3_77_74 3_61_77 3_82_82 3_74_73 3_73_75 3_77_75 3_63_73 3_64_73 3_59_76 3_65_73 3_65_72 3_67_72 3_62_76 3_71_83 3_61_78 3_66_79 3_64_79 3_76_76 3_85_78 3_84_81 3_66_73 3_64_72 3_57_81 3_55_81 3_56_78 3_67_82 3_59_77 3_54_83 3_74_75 3_81_74 3_73_82 3_76_81 3_54_73 3_73_76 3_65_75 3_58_79 3_86_79 3_75_76 3_56_82 3_59_81 3_65_80 3_55_77 3_70_82 3_72_73 3_54_79 3_78_77 3_70_78 3_54_80 3_60_74 3_66_83 3_54_78 3_62_81 3_68_80 3_86_81 3_61_81 3_60_80 3_74_79 3_67_83 3_73_79 3_82_77 3_71_81 3_56_74 3_76_78 3_75_74 3_56_76 3_55_80 3_57_77 3_56_77 3_67_75 3_57_78 3_58_76 3_84_77 3_56_80 3_66_74 3_62_77 3_57_79 3_73_81 3_70_79 3_62_79 3_77_73 3_66_76 3_55_83 3_61_80 3_80_75 3_60_77 3_80_73 3_58_74 3_59_74 3_74_78 3_74_76 3_63_75 3_70_73 3_59_75 3_60_76 3_60_78 3_58_78 3_61_82 3_85_79 3_63_76 3_80_76 3_68_83 3_62_82 3_65_76 3_65_74 3_68_75 3_68_74 3_69_74 3_66_75 3_83_79 3_67_76 3_69_75 3_67_77 3_69_76 3_70_77 3_68_77 3_73_74 3_68_78 3_67_79 3_66_82 3_81_82 3_69_79 3_59_80 3_79_81 3_78_82 3_59_82 3_63_80 3_62_80 3_64_81 3_66_80 3_66_81 3_67_81 3_68_81 3_71_80 3_60_82 3_80_80 3_84_76 3_65_81 3_68_82 3_71_82 3_69_80 3_72_72 3_70_81 3_73_72 3_72_80 3_72_76 3_72_75 3_72_81 3_72_78 3_74_81 3_81_77 3_74_80 3_83_74 3_65_83 3_76_73 3_76_75 3_78_73 3_79_74 3_78_75 3_79_76 3_82_75 3_84_80 3_69_83 3_70_84 3_69_82 3_80_77 3_82_78 3_77_81 3_77_82 3_79_82 3_75_82 3_80_81 3_82_74 3_83_78 3_84_74 3_83_80 3_84_78 3_88_79 3_86_76 3_86_77 3_87_75 3_84_82
+VetGO	İnönü Cd. No:566/B, Konak	2708249	3839363	33	9
+Vetline Klinik	166. Sokak 2A, Karabağlar	2710424	3840129	33	9
+Evcilim Veteriner	Ahmet Taner Kışlalı Blv. No:27, Nilüfer	2891462	4022464	33	9
+Merkez Veteriner	2. Bilim Sokak 6, Osmangazi	2905543	4019437	33	9
+Vet Medicine	Büyükesat, Bağlar Cd. No:207, Çankaya	3287386	3990128	33	9
+Vet Center	Cihangir Sıraselviler Cad, Bakraç Sk. No:24/A, Beyoğlu	2898401	4103181	33	9
+Asya Veteriner	Erol Kaya Caddesi 73B, Pendik	2923018	4087592	33	9
+Vetopya Veteriner Kliniği	867. Sk, Döşemealtı	3059811	3700894	33	4
+Vetland Veteriner Kliniği	Ziya Gökalp Cd. No:11 D:19CA, Altınordu	3794418	4097860	33	9
+Çanakkale Veteriner Kliniği	100. Yıl Cd. No:13, Çanakkale	2640592	4013470	33	9
+Edirne Veteriner Kliniği	Dr. Özcan Baznak Cd. No:9/A, Edirne	2658629	4166744	33	9
+Happypets Veteriner Polikliniği	Merkez Mah, Yunus Nadi Cd. No:122/A, Marmaris	2825064	3684354	33	9
+Pasteur Veteriner Kliniği	Ethemefendi Cad. No:78, Kadıköy	2907534	4097452	33	9
+Kentvet Veteriner Poliklinigi	Mustafa Kemal Bulv. Migros Cafe Yanı, Fethiye	2912614	3662399	33	9
+Finike Veteriner Kliniği	Eski Mahalle Yayla Bulvarı Ünsal 2 APartmanı Numara 25 / A, Finike	3014379	3629967	33	9
+Ametist Veteriner Klinigi	Burhanettin Onat Cd. No:82, 07100, Muratpaşa	3071743	3687947	33	9
+Vetomi Veteriner Kliniği	1469. Sokak 8a, Muratpaşa	3072704	3686801	33	9
+AteŞ VeterİNer Antalya	2043. Sk. kılıç apt No:9 kat:1, Muratpaşa	3078005	3685649	33	9
+Lima Veteriner Kliniği	Dr. Sadık Ahmet Cd. No:120, Avcılar	2873399	4097334	33	9
+Ata Veteriner Kliniği	Tan Sk. No:4, Üsküdar	2907372	4105148	33	9
+Meyra Veteriner Kliniği	4503. Sk. No:4, Manavgat	3144593	3678484	33	4
+Gazi Veterinary Clinic	Şht. Feridun Pözüt Cd. No:23, Gaziemir	2713210	3831963	33	9
+Üçkuyular Veteriner Polikliniği	Mehmetçik Blv. 35 B, Balçova	2706985	3839511	33	9
+Güneş Veteriner Kliniği	Mithatpaşa Cd. No:249/B, Balçova	2704049	3839407	33	9
+Petra Veteriner Kliniği	İnönü Cd. No:480-A, Konak	2708845	3839396	33	9
+Akın Veteriner Polikliniği	Cumhuriyet Cd. No:1 D:B, Bodrum	2736110	3705627	33	9
+Venus Veterinary Clinic	Vali Rahmi Bey Mh. Forbes Sk. Pk:35380 Buca/izmir	2716043	3838868	33	9
+Aşk Veteriner Kliniği	63. Sk. No:30B, Buca	2717911	3838137	33	4
+İzmir Veteriner Polikliniği	Erdem Cd. No:178, Buca	2717294	3839124	33	9
+Artemis Veteriner Kliniği	23 Nisan Mahallesi, Nilüfer	2894028	4021737	33	9
+Pityvet Veteriner Kliniği	6266. Sk. no:2/A, Karşıyaka	2709578	3847371	33	4
+Bendis Veteriner Kliniği	BENDİS VETERİNER KLİNİĞİ DUMLUPINAR MAH. CEVİZLİK CAD, ÇELİK APT, Nilüfer	2884114	4022645	33	9
+Edremit Veteriner Kliniği	Maşat Cd. 5C, Edremit	2701635	3959459	33	9
+Çınar Veteriner Kliniği	Uran Cd. 34/A, Avcılar	2871099	4099674	33	9
+Delta Veteriner Poliklinigi	2131/21. Sk. No:3A, Bayraklı	2717852	3845638	33	4
+Felix Veterinary Clinic	Mahallesi, 319. Sk. 51/A, Konak	2711893	3840552	33	9
+Social Veteriner Kliniği	Bayraklı	2719523	3846578	33	4
+Yeniçağ Veteriner Ecza	1411/4.Sokak No:17B, Bornova	2726576	3844661	33	9
+Sila Veteriner Klinigi	Sevinç Sk. No:13/A, Tire	2772010	3809802	33	9
+Şans Veteriner Kliniği	Çavuşbaşı Cd. No:30/B, Çekmeköy	2917454	4103347	33	9
+Ege Veteriner Kliniği	8. Sk, Akhisar	2784004	3891976	33	4
+Demir Veteriner Görükle	Görükle Mah, Menekşe Sok, Bahriye Üçok Cad, Make17 Apt, No:17A, Nilüfer	2885129	4022869	33	9
+Yesilyurt Veteriner Klinigi	Mahmut Şevket Paşa Cd. No:7, Bakırköy	2882405	4096172	33	9
+Uzman Veteriner Kliniği	Demokrasi Cd. No:58, 41050, İzmit	2996392	4076321	33	9
+Petklinik Veteriner Kliniği	Aşıkveysel mah Hadımköy-Bahçeşehir Yolu Cad Parkcity, D BLOK no: 16, Esenyurt	2866835	4106463	33	9
+Beykent Veteriner Kliniği	Çankaya Cd, Esenyurt	2863259	4101334	33	9
+Yenibosna Veterinary Clinic	Şht. Selim Ayaydın Cd. Yasemin Konakları 2 Sitesi A Blok, Bahçelievler	2882674	4101501	33	9
+Petiada Veteriner Kliniği	Avrupa Cd. No:108, Beylikdüzü	2862528	4100891	33	9
+Atakent Veterinary Clinic	Atatürk Mahallesi Hürriyet Caddesi, 312. Sk. No:6, Küçükçekmece	2879324	4105474	33	9
+ŞirinVet Veterinary Clinic	Adnan Kahveci Blv. No:134/A, Bahçelievler	2885516	4099699	33	9
+Patikent Veteriner Kliniği	İstanbul Cd. No:175/B, Lüleburgaz	2737193	4140092	33	9
+Çatalca Veteriner Polikliniği	Atatürk Cd. No:12/A, Çatalca	2846407	4114024	33	9
+Bakirkoy Veteriner Klinigi	Kartaltepe Mah. Başarı Sok. Güngör Apt. No:17/1, Bakırköy	2887254	4099259	33	9
+MeydanPark Veteriner Kliniği	Şevket Dağ Cd. No: 16/B, Güngören	2887278	4100873	33	9
+VetEvA Veteriner Kliniği	Sinanoba mah. Mustafa Kemal Bulvarı No: 53/M, Büyükçekmece	2853996	4099361	33	9
+Viki Veteriner Kliniği	37. Sk. No: 35 D:37A, 34020, Zeytinburnu	2890884	4099442	33	4
+HospiVet Veteriner Kliniği	Fenerbahçe Mahallesi Selahattin Pınar sokak No:6 Dükkan:1 Kalamış, Kadıköy	2904315	4097887	33	9
+Kadikoy Veteriner Klinigi	Mühürdar Cd. No:101, Kadıköy	2902165	4098647	33	9
+Petto Veterinary Clinic	Ali Nazime Sk. No:18, Kadıköy	2903883	4100861	33	9
+Papsi Veteriner Polikliniği	Havyar Sk. No:46, Beyoğlu	2898487	4103179	33	9
+Vetart Veterinary Clinic	Cumhuriyet Cd. No:57, Üsküdar	2902940	4102800	33	9
+PulseVet Veteriner Kliniği	Acıbadem Caddesi No:195F, Üsküdar	2905555	4101460	33	9
+Anipoli Veteriner Kliniği	Kılıçali Paşa Mahallesi, Akarsu Caddesi, Havyar Sokak, No:4, Beyoğlu	2898361	4103085	33	9
+Vetus Veteriner Klinigi	Rıdvanpaşa Sok. No:15/C, Kadıköy	2906929	4097916	33	9
+Göztepe Veteriner Kliniği	Fahrettin Kerim Gökay Cd 259/4, Kadıköy	2907251	4098095	33	9
+Bayrampaşa Veteriner Kliniği	Şht. Kamil Balkan Cd. No: 74, Bayrampaşa	2889302	4106371	33	9
+Flora Veteriner Kliniği	Aydoğan Cd. 14/A, Kağıthane	2896680	4106332	33	9
+Petsmart Veterinary Clinic	Karanfil Sokağı 17/A, Beşiktaş	2900739	4105296	33	9
+Tilia Veteriner Klinigi	Nişantaşı Ihlamur Yolu Sok. No 86/B, Şişli	2900059	4105065	33	9
+Şekerci Veteriner Kliniği	Yıldız Posta Cd. No:31, Şişli	2901025	4106429	33	9
+Mecidiyeköy Veteriner Kliniği	Zertop Sk. No:12/B, Şişli	2899379	4106866	33	9
+Azra Veterinary Clinic	Yenidere Sk. 2b, Şişli	2899818	4107268	33	9
+Gültepe Veteriner Kliniği	Sarıgöl Caddesi 44, Kağıthane	2900624	4108186	33	9
+Kahraman Veteriner Kliniği	İbrahim Zeki Burdurlu Cd. 1A	3028257	3772546	33	9
+Şahin Veteriner Kliniği	27 Mayıs Cd. No:4, Burdur	3027617	3771869	33	9
+Boğaziçi Veteriner Poliklinigi	Yeni Sülün Sk. No:9, Beşiktaş	2901744	4108327	33	9
+İkon Veteriner Kliniği	Aos 53. Sk. no: 11 c, Sarıyer	2902366	4111880	33	9
+Kılıçarslan Veteriner Kliniği	Hacı Fettah Mahallesi No:46/E, Meram	3249549	3786584	33	9
+Isparta Veterinary Clinic	Şht. Astsubay Yaşar Topçu Cd. No:129 D:1, Isparta	3055137	3777991	33	9
+Yazır Veteriner Kliniği	Mavi Su Konakları Altı Konya Etli Ekmek ile Happy Place Oyun Okulu, Selçuklu	3251084	3797301	33	9
+Adana Deva Veterinerlik	Toros MH şair hasibe hatun caddesi, Çukurova	3527795	3704959	33	9
+Foksvet Veteriner Klinigi	Uğur Mumcu Blv. No:34/A, Çukurova	3529782	3705262	33	9
+PetPalace Veteriner Kliniği	Halef Hoca Caddesi 29, Talas	3555915	3869930	33	9
+Sarp Veteriner Kliniği	Kazakistan Cd. 95/A, Çankaya	3282265	3992370	33	9
+Gemlik Veteriner Klinigi	Osmaniye Mah. Eskipazar Cad, Kuvvet Sk. No:5/A, Gemlik	2915716	4043219	33	9
+Adraga Veteriner Kliniği	Sahilyolu Cd. No:8, 34844, İstanbul	2913928	4091143	33	9
+YARIMADA Veteriner Kliniği	Tekel Cd. No:26/A, Kartal	2916215	4090474	33	9
+Dora Veteriner Kliniği	Çağdaş Sk. 24/A, Keçiören	3287045	3996051	33	9
+VetKozyatagi Veterinary Clinic	Şakacı Sk. No:70 A, Kadıköy	2908766	4096838	33	9
+Ultravet Veteriner Kliniği	Zübeyde Hanım Cd. No:12/C, Üsküdar	2907667	4105141	33	9
+Ataşehir Veteriner Kliniği	Kamelya Çarşısı, Meriç Cd. No:12, Ataşehir	2912995	4099005	33	9
+Pekpet Veteriner Kliniği	Fatih Sultan Mehmet Caddesi 230A, Darıca	2935250	4078728	33	9
+Umut Veteriner Muayenehanesi	Alev Sk. no:1A, Pendik	2929721	4091568	33	9
+patisev Veterinary Clinic	Vatan Cd. No:2, Ataşehir	2913057	4098724	33	9
+Botanical Veterinary Clinic	Gökçe Sk. No:49/1, Ataşehir	2913227	4098672	33	9
+Zootopia Veteriner Kliniği	Turgut Özal Cd. No:179 B, Çekmeköy	2923521	4103387	33	9
+Platin Veteriner Kliniği	Güzelyalı mahallesi Atatürk Bulvarı kısım 3, no:118, Atakum	3624654	4134777	33	9
+Ejder Veteriner Kliniği	Esendal Sk. No:45/C, İzmit	2994846	4076482	33	9
+VetMia Veteriner Muayenehanesi	Aylin Teymur Apt, Şakir Sabri Cd. No: 8 A, Şehitkamil	3735367	3707065		9
+Dost Veteriner Sağlık Merkezi	Bahriye Üçok Cd. No: 53/B, Edirne	2659266	4166969	33	9
+PetVet Veteriner Sağlık Merkezi	Fener Zümrütova Mah. Aygaz Bayi, 1946. Sokak 24/C, Muratpaşa	3075191	3685711	33	9
+Can Dostum Veteriner Kliniği	Tevfikiye Cd. No:33/A, Alanya	3199724	3654656	33	9
+Mersin Vetlife Veteriner Kliniği	35418. Sk. Kıvılcım 3 Apartmanı Altı, Mezitli	3452537	3673932	33	9
+Lotus Menderes Veteriner Kliniği	Su Deposu Sk. 40A, Menderes	2712983	3825796	33	9
+Uzman Pati Veteriner Kliniği	56. Sk. No: 90, Konak	2708671	3839381	33	4
+Tüylü Dostlar Veteriner Kliniği	427. Sk. No:17, Didim	2727328	3735594	33	4
+Vet Plus Veteriner Kliniği	302. Sk. No: 19A, Buca	2716010	3839178	33	4
+Bornova Doğa Veteriner Polikliniği	220. Sk. 7/A, Bornova	2720405	3845774	33	4
+Söke Pet Veteriner Kliniği	Abdi İpekçi Cd. No:24/A, Söke	2741035	3775745	33	9
+Bandırma Vetmedipol Veteriner Kliniği	1075. Sk No:15/17, Bandırma	2794427	4034256	33	4
+Pati Pet Veteriner Kliniği	Atatürk Mh. Turgut Reis Cd. Ada Apt. No:48/A Karesi	2789407	3965351	33	9
+Canay-Vet Veteriner Kliniği	Kocaoğlu Sk. No : 8/A, Osmangazi	2906312	4018251	33	9
+Axis Vet Veterinary Clinic	Tütüncü Mehmet Efendi Caddesi, Şair Ahmet Kemal Sk. No:1, Kadıköy	2906285	4097543	33	9
+Pet Dünyası Veteriner Kliniği	Cumhuriyet Caddesi 46, Avcılar	2871737	4097499	33	9
+Beyaz Pati Veteriner Kliniği	Koşuyolu Cd. No:35, Bakırköy	2888100	4098668	33	9
+Tom ve Jerry Veteriner Kliniği	Cumhuriyet Cad, Hanımeli Sk. No: 2, Beylikdüzü	2864231	4100280	33	9
+Beylikduzu Alfa Veteriner Klinigi	Çamlık Sitesi, Beylikdüzü	2863692	4099783	33	9
+Vethous Pet Health Center	Acıbadem Cd. No:94 D:96, Kadıköy	2903884	4099945	33	9
+Istanbul Veterinary Medical Center	1. Cd. No:95, Sarıyer	2902756	4120989	33	4
+Bağlıca Pethekim Veteriner Kliniği	1231. Sk. no: 3/C, Etimesgut	3264808	3989675	33	4
+Pet Stop Veteriner Kliniği	Konrad Adenauer Caddesi 23, Çankaya	3286352	3986699	33	9
+Yeni Baskent Veteriner Klinigi	Etlik Cd Yeni Ziraat Mah 10/A, Altındağ	3285276	3995610	33	9
+Pati Club Veteriner Klinigi	Nenehatun Cd No:42 D:B, Çankaya	3286742	3990144	33	9
+Prestige Veteriner Tıp Merkezi	Bişkek Cd. 47/A, Çankaya	3281907	3992766	33	9
+Noah's Ark Veteriner Klinigi	Büklüm Cd No:22 D:24, Çankaya	3285947	3991062	33	9
+Mesut Çelik Veteriner Muayenehanesi	İstiklal Cd. No:51/B, Yalova	2927915	4065789	33	9
+Ankara Üniversitesi Veteriner Fakültesi	Şht. Ömer Halisdemir Blv, Altındağ	3286278	3995739	11	9
+Değirmendere Dünya Veteriner Kliniği	Kemal İnce Sk. No:6, Gölcük	2978499	4072110	33	9
+Lucky Pet Veterinary Clinic	Akdeniz apt, Atatürk Cd. 68/A, Kadıköy	2908857	4098098	33	9
+Fox Veteriner Sağlık Merkezi	Şakacı Sk. No:5/AA, Kadıköy	2909470	4097129	33	9
+Leylek Vet Veteriner Kliniği	Ahmet Kutsi Tecer Sk. 14b, Maltepe	2910927	4094680	33	9
+Bati Atasehir Veteriner Klinigi	Mimar Sinan Cd. No:165-177 A No:12 OTTO, Ataşehir	2910285	4099023	33	9
+Evcil Dostum Veteriner Kliniği	Şht. Cahar Dudayev Cd. 98/2, Ataşehir	2908409	4099552	33	9
+Royal Vet Veterinary Clinic	Şahin Cd. No:31/1, Ümraniye	2913456	4100471	33	9
+Acarkent Veterinary Health Center	Beykoz	2913494	4111757	33	4
+Özel Ümraniye Veteriner Kliniği	Güneş Sokak 15A, Ümraniye	2908979	4102647	33	9
+Barnievet Veteriner Sağlık Hizmetleri	Eryaman Mh. Dil Devrimi Cd Tusun Apt, D:27/8A, Etimesgut	3261964	3997348	33	9
+Green Pet Veteriner Kliniği	Hürriyet Cd. No:227/A, Derince	2982483	4075589	33	9
+Cihan Özgül Veteriner Kliniği	Atatürk Bl. No:383, 55200, Atakum	3626361	4133970	33	9
+Bornova Belediyesi Veteriner İşleri Müdürlüğü	7405. Sk. No:40/2, Bornova	2725364	3843338	33	4
+Alacaatlı Veteriner - Westvet Hayvan Hastanesi	Dükkan Alacaatlı, Şht. Eren Bülbül Cad. no:1/2, Çankaya	3267513	3985992	33	9
+Resul ÜLkÜMen VeterİNer KlİNİĞİ - Karaman VeterİNer	144. Sk. no12A, Karaman	3321000	3718111	33	4
+Tekirdag Limani Veteriner Sinir Kontrol Noktasi Mudurlugu	Gazi Hasan Paşa Cd. No:114 Kat:1-4, Süleymanpaşa	2748728	4094336		9
+Vetrina	Teşvikiye Cd. 3/A, Şişli	2899422	4104869	33	9
+Kare Veteriner	Türbe Cd. No:19/B, Erdemli	3430894	3660751	33	9
+Erdemli Veteriner	Yunusbey Sk. 104/B, Erdemli	3430752	3660860	33	9
+TOROS Veteriner	54. Sk (Koç Sk.) No:1, Güzelbahçe	2691245	3838109	33	9
+Pegasos Veteriner	Küçükyalı, Şht. Ceysu Ceylan Sk. No:1/1, Konak	2710366	3840675	33	9
+VetCross Veteriner	2730 sokak No:93/B, Güzelbahçe	2686386	3833949	33	9
+Vet International	Turgut Özal Blv. No:63/A, Kuşadası	2727137	3786413	33	9
+Mavişehir Veteriner	Atatürk Blv. 3/A, Karşıyaka	2711599	3846148	33	9
+266 Veterinerlik	Pazar Sk. No:9, Altıeylül	2789070	3963501	33	9
+Beylikdüzü Vetcorn	Beycity Çarşı, Atatürk Blv, Beylikdüzü	2864309	4101223	33	9
+Vet-Max	Altan Sokak 6A, Küçükçekmece	2879997	4100245	33	9
+Vets & Pets	330. Sk. No:11, Küçükçekmece	2879649	4105289	33	4
+Azizler Veterinerlik	Ş. Cevdet Koç Cad - Palmiye Sok. No:1, Sapanca	3022404	4069106	33	9
+Animalistan Veterinerlik	Dönmez Sk. No:8/A, İzmit	2996606	4076666	33	9
+Marmara Veterinerlik	Özyıldırım Sokak 14, İzmit	2997405	4078025	33	9
+Kartal Veteriner Klinigi	Petroliş Mahallesi, Üsküdar Caddesi Görüş Apt. No:62 D:1, Kartal	2917804	4089070	33	9
+Alaçatı Pegasos Veteriner	11056. Sokak 2T, Çeşme	2637541	3828846	33	9
+Feniks Veteriner Kliniği	Barış Cd. 29 E, Foça	2675473	3866371	33	9
+Ada Veteriner Klinigi	Selim Günday Cd. 43/3, Fethiye	2912914	3665964	33	9
+Petite Veteriner Klinigi	Tenis kortları karşısı, Faruk Saylam Cd. No:3/1, Ayvalık	2666639	3929972	33	9
+Poyraz Veteriner Klinigi	Atatürk Blv. No:223, Ayvalık	2669464	3932383	33	9
+Eker Veteriner Polikliniği	Uğur Mumcu Cd No:40, Keşan	2663018	4085259	33	9
+Ozkan Veteriner Klinigi	ASKİ civarı, Süleyman Oğuz Cerit Blv No:53, Ceyhan	3581362	3702893	33	9
+Özkan Veteriner Kliniği	Cumhuriyet Meydanı No:19 Kozcağız, Bartın	3234176	4147493	33	9
+Dost Veteriner Kliniği	Fatih Cd. No: 104 /A, Uşak	2941045	3867779	33	9
+Deniz Veteriner Kliniği	Mustafa Kemal Atatürk Cd No:150/A, Tepebaşı	3051091	3977567	33	9
+Villapet Veteriner Klinigi	hatipirimi mah. inönü cad. 139. sok. no 28, Marmaris	2825575	3685267	33	9
+Pati Veteriner Klinigi	Aydın Cd. 111A, Söke	2741274	3776091	33	9
+Pati Veteriner Kliniği	Küçük Kergi Cd. 11E, Aksaray	3402766	3836633	33	9
+Ortaca Veteriner Kliniği	Cevat Şakir Cd. No:1, Ortaca	2875493	3684355	33	9
+zafer veteriner kliniği	No:122, Atatürk Blv. No:122-1, Konyaaltı	3063633	3686710	33	9
+Alpha Veteriner Kliniği	460. Sk. Koçak Apt No:6/B, Konyaaltı	3063638	3686797	33	9
+Yaşam Veteriner Kliniği	Lise Cd. Alibey Apt No: 17, Pamukkale	2908108	3776636	33	9
+Likya veteriner kliniği	Atatürk Blv. No:59, Konyaaltı	3064418	3687578	33	9
+Corvet Veteriner Klinigi	Arapsuyu, Arapsuyu Mah. 621.Sokak Aslanlı Villa No:1/3A, 621. Sk, Konyaaltı	3065443	3687593	33	9
+Vitality Veteriner Kliniği	Kültür Mah.Hürriyet Cad. Aydınkent Sitesi 30 F/B, Kepez	3065727	3690080	33	9
+Sherlock Veteriner Kliniği	1034. Sk No:36, Fethiye	2911830	3666678	33	4
+Patipark Veteriner Kliniği	Emek Mh. Veli Necdet Arığ Cad. 6/a Pk:06500, Çankaya	3282122	3992260	33	9
+Spacevet Veteriner Kliniği	Mustafa Kemal Blv. No53/A, Fethiye	2912371	3663011	33	9
+ÇapaVet Veteriner Kliniği	137. Sk. No:22, Fethiye	2912468	3662244	33	4
+Kalkan Veteriner Kliniği	Cumhuriyet Cd. No 46, Kaş	2940673	3626529	33	9
+Pozitif Veteriner Klinigi	Eyüp Sultan Cd. No:17/D, Talas	3555277	3868354	33	9
+Konyaaltı Veteriner Kliniği	Hurma Mah. Boğaçay Cad. Ekşioğlu Akdeniz Evleri, Blok D/2, Konyaaltı	3060601	3685880	33	9
+Petopya Veteriner Kliniği	17. Sokak No: 2/D, Serik	3105353	3686399	33	9
+Pamir Veteriner Kliniği	Konyaaltı Cd. No:64/D, Muratpaşa	3068592	3688502	33	9
+Pamir Veteriner Klinigi	Pamir Veteriner Kliniği, 126/2. Sk. no:13/B, Buca	2716820	3838896	33	9
+Yumi Veteriner Kliniği	Altındağ Yapan Apartmanı, Tonguç Cd. 24/C, Muratpaşa	3069127	3689414	33	9
+Karaca Veteriner Kliniği	Caher Dudayev Blv No:122/1, Karşıyaka	2709027	3846495	33	9
+Tilda Veteriner Kliniği	eyiler Apartmanı, 1453. Sk. No:8, Muratpaşa	3072444	3686901	33	9
+Sirinyali Veteriner Klinigi	İsmet Gökşen Cd. Dostlar Apt No28/B, Muratpaşa	3073077	3686109	33	9
+Medikal Veteriner Klinigi	Şirinyalı Mah. İsmet Gökşen Cad. Elif Apt. No:90/B, Muratpaşa	3074099	3685847	33	9
+Doğa Veteriner Kliniği	Alemdağ Caddesi 118, Ümraniye	2909431	4102497	33	9
+Doğa Veteriner Kliniği	Özgür Sk. no:36, Safranbolu	3267800	4125796	33	9
+Şifa Veteriner Kliniği	Yeşilırmak Cd. No:201/A, Kepez	3071294	3692765	33	9
+Anatomi Veteriner Kliniği	Geraliler Sk. 3/a, Alanya	3200494	3655141	33	9
+Birlik Veteriner Kliniği	125 Kazım Karabekir Cd, Şarkikaraağaç	3136400	3808098	33	9
+Akdeniz Veteriner Kliniği	Çengelköy Caddesi 89, Üsküdar	2905357	4104745	33	9
+Akdeniz Veteriner Kliniği	Toros Mahallesi Kasım Ener Bulvarı Ege Plaza, B Blok, Çukurova	3529766	3703569	33	9
+Akdeniz Veteriner Kliniği	Üniversite Blv. Tüzel Sitesi 393/A D:393/A, Şahinbey	3731305	3702874	33	9
+Alanya Veteriner Kliniği	Özel Hayat Hastanesi Arkası, Ayşe Ulusoy Sk. 1/D, Alanya	3200106	3654782	33	9
+Aydoğan Veteriner Kliniği	Fidanlık Cd, Alanya	3204723	3654323	33	9
+Has Veteriner Kliniği	Nevit Kodallı Cd. Apt. No:29, Yenişehir	3457087	3677859	33	9
+Anima Veteriner Kliniği	Hayatkent İnci sitesi, 134016. Cd, Şahinbey	3736837	3701962	33	9
+Petopia Veteriner Klinigi	Orhan Dengiz Blv. No:47 D:a, Uşak	2940599	3866281	33	9
+Taco Veteriner Kliniği	Kuvayi Milliye Cd. No:363 D:A, Toroslar	3460736	3682388	33	9
+Manavgat Veteriner Kliniği	Antalya Cd. No:79, Manavgat	3143590	3678698	33	9
+Gaziemir Veteriner Kliniği	Alb. İbrahim Karaoğlanoğlu Cd. 7/A, Gaziemir	2712844	3832588	33	9
+Turuncu Veteriner Kliniği	612. Sk. 18A, Menderes	2713786	3825006	33	4
+VetGarden Veteriner Kliniği	116. Sokak, Güzelbahçe	2690382	3837928	33	9
+Medicapet Veteriner Kliniği	Mithatpaşa Cd. No:179/A, Narlıdere	2701551	3839381	33	9
+Truva Veteriner Kliniği	Mithatpaşa Cd. No:9/A, Balçova	2705960	3839541	33	9
+Pangea Veteriner Kliniği	İnönü Cd. 674/A, Konak	2707248	3839646	33	9
+BEK Veteriner Kliniği	İnönü Cd. 442A, Karabağlar	2709291	3839571	33	9
+PetKöşk Veteriner Kliniği	Polat Cd. 121/2, Karabağlar	2710315	3839610	33	9
+Patuli Veteriner Kliniği	İzmir Cad, Seferihisar	2683398	3819635	33	9
+Meditrina Veteriner Kliniği	32. Sk. 27/A, Seferihisar	2684190	3819607	33	4
+Vettur Cafe and Bar	3697. Sk. No:1, 09270, Didim	2722456	3740969		4
+Friends Veterinary Clinic	Kahramanlar Cd, Kuşadası	2726076	3785299	33	9
+Friends Veterinary Clinic	Teb bankası yeşilköde sağa içeri giriyoruz, Orhangazi Sk. 9/1, Bakırköy	2882287	4096051	33	9
+Davutlar Veteriner Kliniği	Menderes Cd. no:73, Kuşadası	2728783	3773324	33	9
+Pativet Veteriner Kliniği	A, Hoşgörü Sk No:4, Kadıköy	2907509	4098079	33	9
+Petlife Veteriner Kliniği	Buharaevler Caddesi 4, Çorum	3490007	4053088	33	9
+Petlife Veteriner Klinigi	Gülaçtı Sk. 39/A, İlkadım	3632981	4126819	33	9
+Petrium Veteriner Kliniği	Gazi Mustafa Kemal Blv. No:143/F, Bodrum	2725739	3699044	33	9
+Familya Veteriner Kliniği	4016. Sk. No:3, Bodrum	2725850	3700494	33	4
+Turgutreis Veteriner Kliniği	Mehmet Hilmi Cd. No: 90, Bodrum	2726596	3700933	33	9
+Safari Veteriner Kliniği	Kanuni Sultan Süleyman Cd. No:17 B:3, Bodrum	2738226	3704826	33	9
+Pethane Veteriner Polikliniği	Tekzen Karşısı, Atatürk Blv. No:89, Bodrum	2739310	3704805	33	9
+Bodrum Veterinary Clinic	Cevatşakir Mahallesi Saldırşeyh Caddesi No:56/B, pazaryeri üstü, Bodrum	2740347	3704068	33	9
+Begonvil Veteriner Kliniği	Şirinyer, Onat Cd. 39/A, Buca	2715267	3839452	33	9
+Monşer Veteriner Kliniği	Şht. Tğm. İhsan Sezgin Sk. No:12 D:1, Buca	2715495	3839082	33	9
+MyPet Veteriner Kliniği	220/70. Sk. No:3 A, Buca	2717349	3836811	33	4
+VetDost Veteriner Kliniği	Gazeteci Hasan Tahsin Cd. No:68/B, Karabağlar	2711246	3839995	33	9
+Yildiz Veteriner Klinigi	Rabindranath Tagore Cd. No:29, Çankaya	3286009	3987391	33	9
+Tuna Veteriner Kliniği	4. Cd. No:36/A, Menemen	2704254	3854720	33	4
+MONA Veteriner Kliniği	Antakya Sk. No: 3/C, Selçuklu	3246645	3788781	33	9
+Artemis Veteriner Kliniği	Fahrettin Kerim Gökay Cd No:72/A No:72/A, Kadıköy	2904695	4098634	33	9
+Selcuk Veteriner Klinigi	Mehmet Akif Ersoy Blv, Karamürsel	2961717	4069262	33	9
+Di-Vet Veteriner Kliniği	6508. Sk. No:4, Karşıyaka	2708543	3847370	33	4
+Bostanlı Veteriner Kliniği	Bestekar Yusuf Nalkesen Sok. No:30, Karşıyaka	2709590	3845989	33	9
+Atakent Veteriner Kliniği	Şht. Celal İşen Sk. No:52, Etimesgut	3261123	3995612	33	9
+Kheiron Veteriner Kliniği	Tuğba Kuruyemiş Sokağı, Kheiron Veteriner Kliniği, 6440/2. Sk. No:6, Karşıyaka	2708802	3846869	33	9
+Lupa Veteriner Kliniği	Girne Blv no:98/A, Karşıyaka	2710792	3846015	33	9
+Aksoy Veterinary Clinic	Fazil Bey Cd. No:84 B, Karşıyaka	2710841	3845501	33	9
+Park Veteriner Kliniği	Bahriye Üçok Mh. Atatürk Blv. NO:25 Pk:35560 Karşıyaka/izmir	2711314	3846196	33	9
+VEGA Veteriner Kliniği	Çamlıtepe Cd. Gülpark Sitesi No:29, Beykent, Beylikdüzü	2863206	4099731	33	9
+Gümüşpala Veteriner Kliniği	7020. Sk 24/A, Bayraklı	2713678	3846838	33	4
+MeDiVeT Veteriner Kliniği	Çevre Yolu no:3-B, Malkara	2690609	4089751	33	9
+İlyada Veteriner Muayenehanesi	Sakarya Cd. No:61/B, Edremit	2693176	3958033	33	9
+Uğur Veteriner Kliniği	Sultan 1AA, 556. Sk No:1 No:1, Serdivan	3035350	4077848	33	9
+Gerenköy Veteriner Kliniği	536. Sk. no:2, Foça	2690377	3865053	33	4
+Yellowstone Veteriner Muayenehanesi	Azerbaycan Blv No:4/E, Edremit	2701556	3959315	33	9
+Şarköy Veteriner Kliniği	Arif Hikmet Cd. No:98, Şarköy	2711145	4061502	33	9
+Rönesans Veteriner Polikliniği	Manas Blv. No:72 D:F, Bayraklı	2717543	3845816	33	9
+Kuş Veteriner Kliniği	1898. Sokak 3A, Bayraklı	2716673	3846108	33	9
+Tekilac Veteriner Klinik	Bornova Pazar Yeri, Ergene Mah. 550 Sokak Peterson Park Karşısı, Yan	2721336	3846566	33	9
+Optimum Veteriner Kliniği	Dumlupınar Cd. No:42, Bayraklı	2719603	3845639	33	9
+Hayat Veteriner Kliniği	5701. Sk. no:10, Yunusemre	2739042	3862178	33	4
+Hayat Veteriner Klinigi	Mecidiye Mh, Eski Bahçe Sk. No:30, Beşiktaş	2902512	4104983	33	9
+Sirius Veteriner Kliniği	Cevat Şakir Mahallesi Bodrum-Turgutreis Yolu, Caddesi No:321/A	2740711	3704202	33	9
+Albayrak Veteriner Kliniği	Zafer Cd. no:28/A, Milas	2777846	3730922	33	9
+PatiLife Veteriner Kliniği	Lefkoşe Bulvarı 28A, Efeler	2782555	3785218	33	9
+Leon Veteriner Klinigi	Hekim Ata Cd. No:12 D:2, Sarıyer	2905409	4110167	33	9
+Zirve Veteriner Kliniği	Fevzi Çakmak Cd. no:21/B, Kestel	2921065	4020165	33	9
+Seyhan Veteriner Klinigi	63011. Sk. AKASYA APT NO:10/A, Seyhan	3532861	3700407	33	9
+Doğuş Veteriner Kliniği	SEKA SİNEMASI KARŞISI, NİHAT KANTARCI CAD. 84/A (ESKİ SGK BİNASI, Çaycuma	3207573	4142039	33	9
+Ateş Veteriner Kliniği	4022. Sk, Karaköprü	3880082	3719049	33	4
+Gökçe Veteriner Kliniği	Güneykent Mahallesi, Üniversite Blv, Şahinbey	3731237	3702795	33	9
+Nova Veteriner Kliniği	Avukatlar Cd. 40/A, Altıeylül	2789162	3963445	33	9
+Star Veterinary Clinic	Merkez, POLİS EVİ KARŞISI, PAŞAALANI MAHALLESİ/Balıkesir, Karesi	2790473	3965812	33	9
+İlkeVet Veterıner Kliniği	Can İş Merkezi, İpar Cd. No:73, Mudanya	2888657	4037445	33	9
+Omnivet Veteriner Muayenehanesi	Tutku Caddesi 1, Nilüfer	2889139	4022079	33	9
+Medikon Veteriner Kliniği	Necip Hablemitoğlu Cd, Nilüfer	2889877	4021578	33	9
+Venüs Veteriner Kliniği	Selçuk Mahallesi Hacı Bekir Sokak No:8H, Selçuklu	3245917	3788152	33	9
+Ayvet VeterİNer KlİNİĞİ	Mahallesi, Tahsin Ünal, Ayvet Veterinerlik, Dr. Mehmet Armutlu Cd., Karaman	3322012	3718124	33	9
+Cinar Veteriner Poliklinigi	Karacaoğlan Cd, Nilüfer	2894752	4021614	33	9
+Pati Veteriner Muayenehanesi	Gaziosmanpaşa Mah. M.Akif Ersoy Cad. No:34, Niksar	3695076	4058819	33	9
+Vetorka Veteriner Kliniği	Beşevler, Bilginler Cd, Deniz Yıldızı Sk. No:2A, Nilüfer	2897197	4020661	33	9
+Vena Veteriner Kliniği	Çamlıca mahallesi Lefkoşe caddesi corner 24 sitesi 128A-A dükkan no 14, Nilüfer	2898828	4019474	33	9
+Anipol Veteriner Kliniği	Tuna Caddesi 8A, Merkezefendi	2902862	3777702	33	9
+Patiayak Veteriner Klinigi	Zafer mah. 185. Sok no 4 GO eE blok esenyurt/istanbul Babacan premium	2868076	4100794	33	9
+Beylikduzu Veteriner Klinigi	Yıldırım Beyazıt Cd. Mor Menekşe Sitesi A1 Blok Dükkan 5, Beylikdüzü	2865541	4101282	33	9
+VetAtlas Veteriner Kliniği	Lotus Apartmanı, Hürriyet Cd. No:10/A, Esenyurt	2865387	4101612	33	9
+Esvet VeterİNer KlİNİĞİ	NEW RESİDENCE, Nazım Hikmet Blv. NO:52, Esenyurt	2865375	4101950	33	9
+Vetony Veterinary Clinic	Talatpaşa Mah 1050 Sok. C Blok N Towers Sitesi Sosyal Tesisler No:12, Esenyurt	2867263	4101772	33	9
+Medikovet Veteriner Kliniği	Fatih Mah. Gazi Mustafa Cad. Deniz sk. No :11 D:1, Büyükçekmece	2858729	4101866	33	9
+Gözde Veteriner Kliniği	Aşık Mahsuni Şerif Caddesi 1, Başakşehir	2868662	4106456	33	9
+Bahçekent Veteriner Kliniği	Mercedes Bulvarı 2, Başakşehir	2864927	4108881	33	9
+Atakoy Veteriner Poliklinigi	Ata Sitesi B Blok 7/C D:11, Bakırköy	2884745	4098336	33	9
+Paticana Veteriner Kliniği	Yenibosna Merkez Mahallesi Değirmenbahçe Caddesi İstwest Sitesi, D:17, Bahçelievler	2881638	4101043	33	9
+Pethome Veteriner Polikliniği	1. Değer Sokak 2, Küçükçekmece	2878570	4098629	33	9
+Atakent Veteriner Polikliniği	Mahmutbey Caddesi 7/1, Küçükçekmece	2879324	4105474	33	9
+Zen Veteriner Kliniği	Babaeski	2709997	4142993	33	4
+Öncü Veteriner Kliniği	Barbaros Cd. No:9, Çorlu	2781851	4115639	33	9
+Gizvet Veteriner Kliniği	Sarmaşık Sk. No:9, Çorlu	2783739	4116031	33	9
+Animalis Veteriner Kliniği	Eski Bağlar Cd. No:18 D:20A, Çorlu	2784832	4115322	33	9
+Vi-Vet Kozmetik	2. Kısım, 12. Ada A Blok, Başakşehir	2879742	4107440	33	9
+Çerkezköy Veteriner Kliniği	Namık Kemal Blv. No:29/A, Çerkezköy	2799506	4129310	33	9
+VET to PET	İncirli Cd. No:104, Bakırköy	2887018	4099551	33	9
+Vetality Veteriner Kliniği	Şükran Cd. No:504 ı blok 14/c Dükkan :2, Büyükçekmece	2853429	4100216	33	9
+Veteriner Medikal Park	Uludağ Cd. 6/C, Beylikdüzü	2862773	4100084	33	9
+Veteriner Medikal Park	Saniye Sok No:2/A Gaziosmanpaşa, Çankaya	3287643	3989925	33	9
+Beethoven Veteriner Kliniği	Abdurrahman nafiz gürman mahallesi.Altay sok no:5/5c, Merter Sk, Güngören	2888955	4100752	33	9
+Beykent Ata Veteriner	Adnan Kahveci Mh. Çalışlar Caddesi No:2 Midpoint Binası Dükkan No:6, Beylikdüzü	2862571	4099409	33	9
+Petmani Veterinary Clinic	Eğitim Vadisi Blv. No 21, Beylikdüzü	2864744	4098885	33	9
+İlgi Veteriner Kliniği	Cevdetpaşa Cd. No:19, Fatih	2893405	4100956	33	9
+Feneryolu Veteriner Polikliniği	Bağdat Cad. No:103/D, Kadıköy	2904525	4097919	33	9
+Yenitepe Veteriner Polikliniği	Fahrettin Kerim Gökay Cd No:93/A, Kadıköy	2904272	4098891	33	9
+Veterinerim Pet Clinic	Selamiali mahallesi Cumhuriyet Caddesi 54/A Fıstıkağacı, Üsküdar	2903241	4102725	33	9
+Zeytinburnu Veterinary Clinic	The İstanbul, Sümer mahallesi Prof. Dr. Turan Güneş. caddesi, G1, Zeytinburnu	2889380	4099130	33	9
+Smokin Veteriner Kliniği	Millet Cd. No:168 D:170A, Bayrampaşa	2888629	4106898	33	9
+Bastet Veteriner Kliniği	Eyüp Sultan Blv No:68/A D:8, Eyüpsultan	2892849	4104224	33	9
+Kemerköy Veteriner Kliniği	Göktürk Merkez Mahallesi, Istanbul Caddesi, Selanik Blv. No:157/2, Eyüpsultan	2890335	4117072	33	9
+At Istanbul Veteriner Klinigi	Pirinççiköy Yolu 18-A, Eyüpsultan	2890733	4116176	33	9
+Healing Veterinary Clinic	Saya Yolu Cd. 102C, Eyüpsultan	2893367	4107863	33	9
+Haliç Veteriner Petshop	Gazi Osmanpaşa Cd NO:29, Eyüpsultan	2894271	4107497	33	9
+CosmoVet Veteriner Kliniği	Shell ve İSKİ karşısında, Kemerburgaz Cd. No:126/A, Kağıthane	2896800	4108645	33	9
+Kağıthane Veteriner Kliniği	Bağlar Cd. No:81, Kağıthane	2897326	4108514	33	9
+VetAmerikan Hayvan Hastanesi	İsmet Paşa Caddesi 8a, Kağıthane	2897514	4108192	33	9
+Zoi Veteriner Kliniği	Avangart İstanbul, Cendere Cad. No:110/54, Kağıthane	2898342	4110249	33	9
+Pelin Veteriner Klinigi	Reha Yurdakul Sk. No:14/A, Şişli	2898588	4106361	33	9
+Kutup Veteriner Kliniği	Operatör Raifbey Sok. No:15, Şişli	2898844	4105884	33	9
+VetTeam Veteriner Kliniği	19 Mayıs Cd. 14/A, Şişli	2899310	4105845	33	9
+vetplus Veterinary Clinic	Mecidiye, Morbasan Sk, Barbaros Blv. İba Blokları No:2 No:24/1A, Beşiktaş	2901059	4105650	33	9
+Housevet Veteriner Kliniği	Talatpaşa Cd. No:96/A, Şişli	2900064	4107877	33	9
+Millenium Veterinary Clinic	Şekerciler Sk. No:3 D:A, Şişli	2900293	4107026	33	9
+Ayazaga Veterinary Clinic	Şehit, Naci Canan Tuncer Sk. No:9 D:B, Sarıyer	2899937	4111578	33	9
+Dosemealti Veteriner Klinigi	YENİKÖY MAH ŞEHİT M.GÜRCAN CAD.NO:17/10, Döşemealtı	3060367	3702276	33	9
+Bremen Veteriner Kliniği	Suna Sokak 50, Beşiktaş	2903405	4107478	33	9
+Nispetiye Veteriner Kliniği	Ergin Sk. No:11/B, Beşiktaş	2903517	4108301	33	9
+Planet Veteriner Kliniği	Atatürk Cd. aydın plaza D:323B daire: 5 zemin kat, Döşemealtı	3059698	3700039	33	9
+Maslak Veterinary Clinic	Tuncay Artun Cd. No:113A, Sarıyer	2904161	4110954	33	9
+Tarabya Vet Life	Adnan Kahveci Cd. No:31, Sarıyer	2903955	4113371	33	9
+Animalium Veteriner Klinigi	Ferahevler Mahallesi, Adnan Kahveci Cd. No:112/A, Sarıyer	2904754	4112888	33	9
+Vetopia Veteriner Kliniği	1. Cd. no:107, Sarıyer	2902859	4121099	33	4
+VetCo Veteriner Poliklinigi	Gediz Sk. 2/AC, Sarıyer	2904207	4118641	33	9
+Petivet Veterinary Clinic	Kuğu Cd, Sarıyer	2904098	4118690	33	9
+Hakan VeterİNer KlİNİĞİ	Lise Cd. No:90, Merkezefendi	2908172	3776833	33	9
+Horoz Veteriner Klinigi	Saraylar Mahallesi 420.Sokak, Dörtçeşme Mevkii No:21/A, Merkezefendi	2908372	3778678	33	9
+Vetpol Veteriner Kliniği	Kınıklı Mahallesi Mimarlar Sokak, Çamlık cad No:1/A, Pamukkale	2908662	3774835	33	9
+Petplus VeterİNer KlİNİĞİ	Zübeyde Hanım Cd. Çancılar Apt No:52/16, Pamukkale	2909558	3776261	33	9
+Patiayak Veteriner Muayenehanesi	Bendoğan Sk. 1/A, Selçuklu	3247884	3787724	33	9
+Pusula Veteriner Kliniği	Topak Sk. 2/L, Selçuklu	3250444	3794972	33	9
+Meriç Veteriner Kliniği	Millet Cd. NO:112/A, Odunpazarı	3050643	3974976	33	9
+Espati Veteriner Kliniği	Paşasoylu Sk. No:11/B, Tepebaşı	3048372	3979109	33	9
+Turan Veterinary Clinic	No:, Servi Sk. No:65, Kütahya	2998224	3942016	33	9
+Kütahya Veteriner Klinigi	Barbaros Sk. 3 b, Kütahya	2998353	3942200	33	9
+Ümit Veteriner Kliniği	Uğur Mumcu Mahallesi Şeyh Şamil Caddesi No:13/CAC, Kartal	2921443	4093106	33	9
+Vetpital Veteriner Kliniği	Park Cd. No: 65/2, Çankaya	3265318	3985836	33	9
+Petzone Veteriner Kliniği	Alacaatlı Cad, 3316. Sk. No:3/1, Çankaya	3268036	3985716	33	9
+VetCo Veteriner Kliniği	2432. Cd. No:51/2, Çankaya	3270585	3989840	33	4
+Vetrium Hayvan Hastanesi	Kanuni Sultan Süleyman Blv No : 61A D:39, Çankaya	3271167	3986518	33	9
+İncek Veteriner Kliniği	Turgut Özal Blv. No:41/C, Gölbaşı	3270013	3980634	33	9
+Vera Veteriner Kliniği	Yüzbaşılar Mah. Yüzbaşılar Cad. Kumlalı Apt, No:26/A, Gölcük	2979296	4072307	33	9
+Yardımlı Veteriner Kliniği	Atatürk Blv. 73 H, Aksaray	3402882	3836829	33	9
+DEMAR Veteriner Kliniği	Befi Apartmanı, Şinasi Efendi Cd. No:7 Zemin Kat, Seyhan	3532128	3699936	33	9
+Pars Veteriner Kliniği	Aziz Blv No:13/B, Ümraniye	2913828	4100758	33	9
+Hitit Veteriner Muayenehanesi	Atatürk Cd. No:148/B, Sincan	3260227	3996055	33	9
+Etimesgut Ihtisas Veteriner	Atilla Eşer Caddesi 104C, Etimesgut	3263737	3994230	33	9
+Atlas Veteriner Poliklinigi	Ali Bozdoğanoğlu Blv 26/D, Seyhan	3528543	3701699	33	9
+Favori Veteriner Kliniği	Hasan Tahsin Blv, Melikgazi	3546006	3871928	33	9
+Beysukent Veteriner Kliniği	Angora Blv. No:166, Çankaya	3271518	3988518	33	9
+Cosmo Veteriner Kliniği	1835. Cadde, Çankaya	3274354	3983424	33	9
+Musvet Veteriner Kliniği	Göz Başı Cd, Yahyalı	3536100	3809643	33	9
+İpek veteriner kliniği	Şehit Mehmet Uygun Sok. 119(67/A, Yenimahalle	3281203	3998375	33	9
+Gölbaşı Veterinary Center	Haymana Yolu Blv. No:112 B, Gölbaşı	3279876	3979935	33	9
+Hs Veteriner Kliniği	Rajiv Gandhi Cd No: 14/C, Yenimahalle	3273776	3995077	33	9
+Kuki Veterinary Clinic	Mesnevi Sokağı No:42, Çankaya	3285180	3989544	33	9
+Patim Veteriner Kliniği	Sıtmayanı Caddesi 65B, Bartın	3233596	4162467	33	9
+Köşk Veteriner Kliniği	Çakır Sokak 27A, Melikgazi	3551609	3872260	33	9
+Karamel Veteriner Kliniği	Kocasinan Cd. No:28 D:c, Melikgazi	3558307	3877181	33	9
+Petlantis Veterinary Clinic	448. Cd. No:97/a, Çankaya	3287586	3987382	33	4
+VetVital Veteriner Polikliniği	414. Sk. 18/B, Çankaya	3286913	3988224	33	4
+Atakule Veteriner Polikliniği	Kahire Cd. No:6, Çankaya	3286535	3987692	33	9
+Hospitium Veteriner Kliniği	Cinnah Cd. No:43/D, Çankaya	3285710	3989384	33	9
+Patika Veteriner Kliniği	Konrad Adenauer Cd. 51/A, Çankaya	3285823	3986375	33	9
+Kugulu Veteriner Poliklinigi	Nenehatun Cd No:8, Çankaya	3286735	3990494	33	9
+Vetare Veterinary Clinic	Bişkek Cd. No:26 D:B, Çankaya	3281776	3992424	33	9
+fourvet Veterinary Clinic	Mareşal Fevzi Çakmak Cd. No:17, Çankaya	3282992	3992913	33	9
+Tuzla Kaplan Veteriner	Gürçınar Sokak 19, Tuzla	2928126	4081757	33	9
+Dragos Veterinary Clinic	Orhantepe mahallesi.orhangazi caddesi, Dragos Parkı no1, Kartal	2915117	4090902	33	9
+Dilmaç Veterinary Clinic	Seher Sk. 16/A, Tuzla	2929985	4081985	33	9
+Siyendi Veteriner Kliniği	Yaşar Doğu Cd. NO:33/A, Kartal	2918653	4090182	33	9
+orca veterinary clinic	Şehit Er, Şht. Mustafa Pehlivanoğlu Sk. 85 / F, İnegöl	2949798	4008997	33	9
+Oasis Veteriner Kliniği	Tunalı Hilmi Cd. 22/B, Çankaya	3286227	3991331	33	9
+PetMen Veteriner Kliniği	Hamidiye Sk. No: 17/A, Pendik	2922844	4088932	33	9
+Mario Veteriner Kliniği	Dolayoba Cd. No:10, Pendik	2924064	4088251	33	9
+Yağmur Veteriner Kliniği	Mehmet Akif Ersoy Cd. no21D, Körfez	2973509	4077354	33	9
+Ködi Veteriner Kliniği	No:, Çolak İsmail Sk. No:9, Kadıköy	2908049	4096353	33	9
+Vetmen Veteriner Kliniği	Çamlıpark Sk. No:1/C, Kadıköy	2907934	4097971	33	9
+Sahrayıcedit Veteriner Kliniği	Osman Nuri Ergin Sk. no:9A, Kadıköy	2908389	4098288	33	9
+PetWay Veteriner Kliniği	Kaya Sultan Sokağı ELİF APT NO:24/C, Kadıköy	2909121	4096621	33	9
+myvet Veterinary Clinic	Ayçil Sk. No:15 Dükkan:3, Kozyatağı, Kadıköy	2909328	4096428	33	9
+Atlas of Veterinary Clinics	Yeni Bağdat Cd. No:703/A, Gebze	2944922	4080592	33	9
+Ventus Veteriner Poliklinigi	İÇ KAPI, Veysel Karani Cd. NO: 58 NO: 2, Çayırova	2941295	4082914	33	9
+Yonca Veteriner Kliniği	Bağdat Cad. No:30, Maltepe	2909919	4095234	33	9
+Vetmania Veteriner Kliniği	Bağdat Cad. 520/A D:M, Kadıköy	2909329	4095413	33	9

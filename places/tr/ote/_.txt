@@ -1,0 +1,401 @@
+#3_53_81 3_65_79 3_74_74 3_53_80 3_52_76 3_60_81 3_60_72 3_61_73 3_71_72 3_53_83 3_53_78 3_59_81 3_55_74 3_86_81 3_52_79 3_58_81 3_57_73 3_56_73 3_82_81 3_55_81 3_57_80 3_53_77 3_52_77 3_69_81 3_83_78 3_54_76 3_53_76 3_54_75 3_67_72 3_53_79 3_52_80 3_55_76 3_64_72 3_57_78 3_69_73 3_51_80 3_80_81 3_54_79 3_68_72 3_73_75 3_76_81 3_85_75 3_54_74 3_57_82 3_58_73 3_73_80 3_82_79 3_58_80 3_55_80 3_59_82 3_64_83 3_60_75 3_55_79 3_61_77 3_58_82 3_52_78 3_80_75 3_75_81 3_52_81 3_56_78 3_56_74 3_66_74 3_53_82 3_55_73 3_58_75 3_86_77 3_71_73 3_60_82 3_54_73 3_82_82 3_77_74 3_59_72 3_84_78 3_59_73 3_55_82 3_86_78 3_67_82 3_65_82 3_74_82 3_79_82 3_58_72 3_60_73 3_74_78 3_70_73 3_72_82 3_61_72 3_62_73 3_62_76 3_66_80 3_78_77 3_73_74 3_74_76 3_68_76 3_77_75 3_63_73 3_64_73 3_65_72 3_66_72 3_65_73 3_84_76 3_84_77 3_79_81 3_65_75 3_63_82 3_66_73 3_77_81 3_68_79 3_68_73 3_70_84 3_61_75 3_72_72 3_61_79 3_58_79 3_70_79 3_56_80 3_71_79 3_82_78 3_57_76 3_57_74 3_59_80 3_70_76 3_87_75 3_54_77 3_59_76 3_68_82 3_60_76 3_54_81 3_56_82 3_74_79 3_58_77 3_62_82 3_54_80 3_54_78 3_88_75 3_59_78 3_57_81 3_68_75 3_55_75 3_70_77 3_55_77 3_56_75 3_64_76 3_72_73 3_61_82 3_83_76 3_60_79 3_72_74 3_84_74 3_75_82 3_55_78 3_56_76 3_57_77 3_65_77 3_62_81 3_68_77 3_56_77 3_80_80 3_70_82 3_69_80 3_57_75 3_86_76 3_57_79 3_66_83 3_82_75 3_78_79 3_63_81 3_71_81 3_54_82 3_55_83 3_54_83 3_56_83 3_73_72 3_62_78 3_62_77 3_85_82 3_58_74 3_59_74 3_59_75 3_61_74 3_60_74 3_63_75 3_62_74 3_63_74 3_83_79 3_68_74 3_64_75 3_64_74 3_65_78 3_81_77 3_69_75 3_60_77 3_58_78 3_59_77 3_59_79 3_63_78 3_72_78 3_63_76 3_64_79 3_60_78 3_64_78 3_69_74 3_70_75 3_70_74 3_66_75 3_67_75 3_67_76 3_73_81 3_69_77 3_71_77 3_69_76 3_72_76 3_71_76 3_71_74 3_67_77 3_68_78 3_67_78 3_69_79 3_70_78 3_69_78 3_71_78 3_67_79 3_66_79 3_60_80 3_61_80 3_65_80 3_61_81 3_63_80 3_62_80 3_64_81 3_64_80 3_66_81 3_67_81 3_71_80 3_64_82 3_65_81 3_68_81 3_66_82 3_70_81 3_74_73 3_72_80 3_72_79 3_73_76 3_72_77 3_72_75 3_88_79 3_71_83 3_72_83 3_70_83 3_73_73 3_73_82 3_73_79 3_74_81 3_74_80 3_74_77 3_67_83 3_68_83 3_65_83 3_75_74 3_75_75 3_78_76 3_76_78 3_76_76 3_77_76 3_76_75 3_76_79 3_77_78 3_78_75 3_78_74 3_78_73 3_77_73 3_79_74 3_80_73 3_81_74 3_78_78 3_79_78 3_79_79 3_79_77 3_79_76 3_80_76 3_75_79 3_69_83 3_69_82 3_80_77 3_82_77 3_82_76 3_81_76 3_77_79 3_78_81 3_78_80 3_79_80 3_77_82 3_78_82 3_80_82 3_81_81 3_81_82 3_82_80 3_81_80 3_76_80 3_82_74 3_83_75 3_83_77 3_84_75 3_83_74 3_83_80 3_84_79 3_84_80 3_85_80 3_85_79 3_85_78 3_85_77 3_87_78 3_87_79 3_86_79 3_86_80 3_85_81 3_83_82 3_84_82 3_88_76 3_88_74 3_85_83 3_83_81 3_86_82
+Antmare Otel	18000 Sokak No:28/1, Çeşme	2638103	3825608	4	9
+Ala Otel	3046. Sk. No: 9/A, Çeşme	2637978	3828595	4	4
+Lilyum Otel	12018 Sokak No:14, Çeşme	2637461	3828197	4	9
+Arinnanda Otel	3431. Sk. NO:1, Çeşme	2634242	3831812	4	4
+Lavender Otel	3048. Sk. No13/A, Çeşme	2630308	3832513	32	4
+Ridvan Otel	Atatürk Cd. No:17, Nilüfer	2884022	4023102	4	9
+Hanedan Otel	Büyük Deniz Sahil Cd. NO:85, Foça	2674570	3866382	4	9
+Otel Selina	Mevlana Cd. No 152, Ayvalık	2668133	3934188	4	9
+Efruze Otel	Mevlana Cd. No:52, Ayvalık	2667033	3933102	4	9
+Varol Otel	Koca Müftü Sk. No:15, Bartın	3233538	4163215	4	9
+RA Otel	İskele mevkii Altınova Liman Sokak 1 no, D:8, Ayvalık	2673675	3921101	4	9
+Arya Otel	Marmaris	2822823	3680497	4	4
+Kumluk Otel	Atatürk Cd. No:39, Datça	2768591	3672439	4	9
+Fuda Otel	Sevgi Yolu No:5, Datça	2768794	3672727	4	9
+Zephyros Otel	Mesudiye, Datça	2755464	3669928	4	9
+Talay Otel	Koza Sk. No:7, Kaş	2964479	3619793	4	9
+Cenkbey Otel	Mustafa Kemal Blv. No:262, Fethiye	2911358	3666012	4	9
+Mavilim Otel	Andifli Mahallesi, Adil Akba Sokak No:13, Kaş	2959353	3619371	4	9
+Türkay Otel	Atatürk Blv. No:154, Konyaaltı	3063367	3686533	4	9
+Koreli OTEL	Deniz Cd, Kumluca	3047117	3629676	4	9
+Plaj Otel	Çıralı Yolu, Kemer	3048190	3641962	4	9
+Gözde Otel	turizm caddesi, 89. Sk. no:6, Serik	3107501	3685155	4	9
+Karden Otel	2002. Sk. No:21, Muratpaşa	3076658	3684831	4	4
+Safari Otel	Fahrettin Altay Caddesi, 485. Sk. No:4, Muratpaşa	3071163	3688942	4	9
+Azak Otel	Atatürk Blv. No:149, Alanya	3198182	3654840	4	9
+Evon Otel	Pazarcı, Uğur Mumcu Cd. No:307, Gazipaşa	3228937	3626484	4	9
+Delfin Otel	Kemer Caddesi No:52, Gazipaşa	3228567	3627021	4	9
+Sunrise Otel	Enver Bahadır Cd. No:113, Sinop	3518798	4201847	4	9
+Navona Otel	Gazi Mustafa Kemal Blv. No:437, Yenişehir	3458404	3677942	4	9
+Diamant Otel	Manavgat	3135706	3680257	4	4
+Quantum Otel	MERKEZ BANKASI YANI, Aksu Sokak No:27,Toklu Mahallesi, 61040 Trabzon, Ortahisar	3969098	4100145	4	9
+Luis Otel	Önder Caddesi 127, Gaziemir	2713829	3832589	4	9
+Huzur Otel	Yeni Mahallesi cumhuriyet meydanı. /belediye sarayı yanı, Tavşanlı	2949150	3954357	4	9
+Otel Gümüşlük	Yalı Mevkii, Kilimci Sk. No: 28, Bodrum	2723793	3705310	4	9
+Oğuzhan Otel	Müskebi Cd. No:15, Bodrum	2733582	3701839	4	9
+Pınar Otel	Kayalar Sk. No:21, Pamukkale	2912032	3791388	4	9
+Beluga Otel	Atatürk Cd. No:113, Bodrum	2738609	3712220	4	9
+Hakan Otel	Mersinli Cd. No:18, Bodrum	2737309	3702887	4	9
+Hikmethan Otel	Hikmethan Otel, Mustafa 1109. Sokak No : 2 D:11, Kuşadası	2726414	3785971	4	9
+Ayvaz Otel	İzmir Aydın Cd. No:12, Torbalı	2728860	3823667	4	9
+Metropolis Otel	Aydın Caddesi 340, Torbalı	2736785	3814154	4	9
+1922 Otel	Mesut Sk, Foça	2683546	3874217	4	9
+Naz Otel	Ali Stair Cd. No:135, Foça	2683352	3874370	4	9
+Kilim Otel	Atatürk Cd, Konak	2713245	3842625	4	9
+Pidasus Otel	Avni Meço Cd. NO:9, Burhaniye	2693613	3949925	4	9
+Maslina Otel	Güneş Cd. No:18, Edremit	2691165	3958496	4	9
+Bayraktar Otel	Atatürk Cd. No:2, Akçakoca	3112930	4108965	4	9
+Otel Kabaçam	1364. Sk. No:2/1, Konak	2714030	3842281	4	4
+Ontur Otel	Gazi Blv. No:130, Konak	2714129	3842370	4	9
+Azka Otel	Bardakçı Koyu, Kaptan Kalesi Sk, Bodrum	2741761	3702898	4	9
+Gulet Otel	Cumhuriyet Cd. No:177, Bodrum	2743884	3703069	4	9
+Artemis Otel	Cumhuriyet Caddesi 121, Bodrum	2743672	3703267	4	9
+Kabaçam otel	23. Sokak, Efeler	2784390	3784927	4	9
+Şafaklar Otel	Aydın Nazilli Devlet Karayolu No:131	2830119	3790468	1	9
+Otel Azmakhan	İnişdibi Caddesi 69, Ula	2833718	3705613	4	9
+Vatan OTEL	Anafartalar Cd. No:628, Konak	2713946	3842031	4	9
+Olimpiyat Otel	945. Sk. No:2 No:2, Konak	2714143	3842151	4	4
+Incı otel	Reşatbey Kurtuluş Cad. Kuruköprü Meydanı No:6, Seyhan	3532058	3698994	4	9
+Burçman Otel	Mahallesi, Kıbrıs Şehitleri Cd. No:16, Osmangazi	2906932	4019346	4	9
+Otel Atabay	Bahçelievler Mahallesi Adnan Kahveci Bulvarı, Hanımeli Sk. no:1	2887040	4100565	4	9
+Bern Otel	Millet Cd, Muratpaşa Sk. No:4, Fatih	2894748	4101042	4	9
+Pak Otel	Sahil Cd. No:1, Gölbaşı	3280524	3978942	4	9
+Fuar Otel	Namık Kemal Cd. No:28, Fatih	2895002	4100710	4	9
+Bizim Otel	Divan-1 Ali Sok. No:2-1, Fatih	2896774	4100778	4	9
+Şiir Otel	20225, Acıpayam Blv. No:25, Pamukkale	2911610	3773743	4	9
+Evdirhan Otel	Atatürk Cd. No: 463/6, Döşemealtı	3060074	3701886	4	9
+Anamas Otel	Bademli Mah. Bademli Cad. No:86 (S.Ü. Beyşehir Ali Akkanat Kampüsü	3170396	3765371	4	9
+Erzurumlu Otel	Kalecik Cd. No:34450 no 59, Sarıyer	2903552	4124797	4	9
+Kale Otel	Kalecik Cd. No:61, Sarıyer	2903555	4124804	4	9
+Halley Otel	Cumhuriyet Cd. No:1, Merkezefendi	2908803	3778525	4	9
+Napa Otel	Cumhuriyet Cd. No: 10, Merkezefendi	2908744	3778598	4	9
+Çimenoğlu Otel	Doğan Cd. No:4, Pamukkale	2909263	3778382	4	9
+Laodikya Oteli	630. Sokak 19, Pamukkale	2909037	3778423	4	9
+Dülgeroğlu Oteli	Cumhuriyet Cd. No:36, Uşak	2940369	3867982	4	9
+Otel Agaoglu	İsmet Paşa Cd. No:54, Uşak	2940511	3867771	4	9
+Dündar Otel	Kerkük Cd. No:30/A, Selçuklu	3248977	3788768	4	9
+Arus Otel	Oğuz Sk. No:1, Tepebaşı	3051424	3978136	4	9
+Sör Otel	Yılmaz Büyükerşen Blv No:77, Tepebaşı	3050665	3978874	4	9
+Verman Otel	No:, Uludağ Sk. No:2, Tepebaşı	3050700	3978804	4	9
+Atışkan Otel	Yunus Emre Cd. No:87, Odunpazarı	3052404	3977372	4	9
+EN Otel	Yunus Emre Cd. NO:88, Odunpazarı	3052465	3977233	4	9
+Lifos Otel	Kocasinan Blv. No:78	3547593	3872835	4	9
+Elif Otel	Pendik	2923466	4087724	4	4
+Otel Tunali	Tunalı Hilmi Caddesi 119, Çankaya	3286042	3990337	4	9
+Güleryüz Otel	A.Adnan Saygun Cd. No:37, Altındağ	3285651	3993744	4	9
+Otel Yelkenkaya	Yelken Kaya Cd. No:69, Darıca	2935286	4077755	4	9
+Otel Sema	Öz Sk. No:1, Altındağ	3286321	3993420	4	4
+Sevecen Otel	sevecen otel, Hamamönü Sk. D:112 numara, Altındağ	3286563	3993348	4	9
+Iznik Otel	Selçuk Mahallesi, Kaymakam Hüseyin Avci Kaymakam Hüseyin Avci bulvarı, İznik	2970952	4042264	4	9
+Akçam Otel	1112. Sk. Kocaeli (Emniyet Müdürlüğü Yanı No:10, Gebze	2943994	4079977	4	9
+Adess Otel	Güverte Sk. 3A, Çekmeköy	2933006	4110202	4	9
+Sancak Otel	İstanbul İzmit Yolu No:165, Derince	2983159	4075581	4	9
+Kartaltepe Otel	Kartalkaya Yolu Uzeri 2. km Saraycik Koyu Merkez 14100, Kartalkaya, Bolu	3174307	4073616	4	9
+Hattuşirin Otel	Harmanlar 1. Sk. No:9, Çorum	3495345	4054582	4	9
+Kolağası Otel	İnönü Cd. No:97, Çorum	3495002	4054375	4	9
+Uluhan Otel	H. Teyfik Hafız Sk. 17/A No:15, Amasya	3583184	4065287	4	9
+Limapark OTEL	2. Cadde 69, Serdivan	3036336	4076154	4	9
+Ayğur Otelcilik	DİRLİK SOK NO:6, Safranbolu	3268047	4124189	4	9
+Turan Otel	Camikebir Mahallesi 659. bulvarı, Düzce	3115411	4083949	4	9
+Staron Otel	Acılık Cd. No:27, Zonguldak	3179056	4144889	4	9
+Bayazit Otel	Ulu Camii Caddesi 99, İskenderun	3617168	3658596	4	9
+Otel Sağıroğlu	Kayseri Kahramanmaraş Yolu, Göksun	3650324	3802357	4	9
+Otel Altay	Meşrutiyet Sk. No:5, İlkadım	3633670	4128795	4	9
+Tekirhan Otel	cumhuriyet caddesi no31, Onikişubat	3662476	3788284	4	9
+Norton Otel	Gazi Muhtar Paşa Blv. No:10, Şehitkamil	3737096	3706322	4	9
+Emirgan Otel	Kapuz Cd. No:39, Zonguldak	3179773	4146574	4	9
+Özgün Otel	Prof Dr. Semavi Eyice Sk. No 7, Amasra	3238465	4174710	4	9
+Işıkaltın Otel	Küçük Liman Cad./çamlık Sok. Işıkaltın Otel No:4, Amasra	3238482	4174720	4	9
+Seymen Otel	Suphi Kalafatoğlu Sk. No:2, Amasra	3238361	4174664	4	9
+Otel Mütevelli	Cumhuriyet Cd. No:46, Kastamonu	3377618	4137723	4	9
+Sardinia Otel	Küçük Liman Cd. No:20, Amasra	3238559	4174957	4	9
+Samos Otel	Atatürk Bv No:328/A, Adıyaman	3829164	3776284	4	9
+Çelebi Otel	Hürriyet Cd. 15 Sok No:2, Siverek	3931905	3775377	4	9
+Hanehan Otel	1006. Sk. no:9 İçkapı D:no:2, Eyyübiye	3879155	3715019	4	9
+Akar Otel	Balakgazi Cd NO:2, Elazığ	3922479	3867479	4	9
+Otel Diyojen	DİYOJEN, KORUCUK MAHALLESİ, 1 NOLU SOKAK NO:2, Sinop	3511848	4201036	4	9
+Alinn Otel	Ordu Cd. No:23, Sinop	3512756	4201657	4	9
+Otel 117	Kurtuluş Cad. No:8, Tersane Mevkii, Sinop	3514907	4202444	4	9
+Osmanlı Otel	Mehmet Akif Ersoy Cd, Boyabat	3478621	4146195	4	9
+Bal Otel	Doğancı Köyü Yolu Sahil mevkii No: 94/1, Tirebolu	3875635	4097304	4	9
+Uzer Otel	Haşim Sk. No:10, Ortahisar	3972029	4100869	4	9
+Aksular Otel	Toklu mah. Uzunkum Mevkii, Devlet Sahil Yolu Cd. No: 371, Ortahisar	3968876	4100085	4	9
+OTEL FERAH	Lise Caddesi 14, Araklı	4005361	4093814	4	9
+Yeşilköşk otel	Uzungöl Yolu, Çaykara	4027331	4061810	4	9
+Yaylacı Otel	Sahlan Otelcılık Turız, Kaplıca Caddesi 2, Çamlıhemşin	4109873	4095394	4	9
+Aydoğan Otel	Laleli Cd. No:18 D:2 Nolu, Rize	4052707	4102452	4	9
+Lazlakar Otel	Rize Hopa Karayolu üzeri No:73, Çayeli	4067327	4107447	4	9
+Aripsas Otel	İnönü Cd. No:3, Giresun	3838237	4091381	4	9
+Puğari Otel	Ardeşen Çamlıhemşin Yolu	4102660	4113201	4	9
+Safir Otel	Suşehri	3809139	4016295	4	4
+Otel Demirdağ	Seyfettin Güneştan Cd. No:51, Midyat	4133946	3742737	4	9
+Otel Zade	İsmetpaşa Cd. No:25, Yakutiye	4126837	3990349	4	9
+Kars Otel	Halitpaşa Cd. no: 33, Kars	4309210	4060777	4	9
+Otel İpekyolu	Faikbey Cd. No:47, Kars	4309664	4060508	4	9
+Kanyon Otel	Esenkent Caddesi 23, Ardanuç	4206172	4112572	4	9
+Cadde 75 Otel	İnönü Cd. No:79, Çeşme	2638033	3828006	4	9
+Kirlance Butik Otel	13010. Sk No: 6, Çeşme	2637705	3828284	4	4
+Anemo Butik Otel	Yalı mahallesi 6000 sokak no:145, Çeşme	2643346	3833787	4	9
+Suess Otel Alaçatı	14041. Sokak 27/1, Çeşme	2635694	3829466	4	9
+Göbene Otel Alaçatı	14052. Sk no:3, Çeşme	2636606	3829704	4	4
+Palas Alacati Otel	1061. Sk. No:11/1, Çeşme	2637130	3828749	4	4
+Alacaat Butik Otel	2073. Sk. No:2, Çeşme	2637245	3827828	4	4
+Mesmudita Butik Otel	Musalla Mah. Paracık Tepesi No:1 Çeşme/İzmir	2630186	3830582	4	9
+Mavi liman Otel	1089. Sk. No : 5/ A, Çeşme	2630242	3831762	4	4
+Atrium Taş Otel	3014. Sk. No:59, Çeşme	2629870	3832854	4	4
+Herakles 1850 Otel	Gazi Mustafa Kemal Paşa Cad No:21, Çeşme	2647761	3838233	4	9
+Urla Zeytin Otel	Neyzen Tevfik Cd. No:517, Urla	2676831	3836369	4	9
+Manici Kasrı Otel	Yeşilyurt Köyü Yolu, Ayvacık	2657151	3955601	4	9
+TêOra Butik Otel	No:68, Ayvacık	2646258	3955920	4	4
+Yakamoz Otel & Restoran	Yukari Kaleköy No:48/B, Gökçeada	2589678	4023271	1	9
+Eflin Butik Otel	Kaleköy küme evler no:51, Gökçeada	2589791	4023358	4	9
+Büyük Truva Oteli	Mehmet Akif Ersoy Cd. No:2, Çanakkale	2640800	4015311	4	9
+Cunda Rota Otel	Mevlana Cd. 48. Sk. no:2 alibey, Ayvalık	2668082	3933926	4	9
+Miko Bungalow Otel	Sarımsaklı Blv 14 Sokak No:7, Ayvalık	2668139	3926768	4	9
+Kiraz Apart Otel	Akgül Sk, Ayvalık	2667349	3926862	4	9
+Cunda Kıvrak Otel	Alibey Adasi, Mevlana Cd. 12. Sk. No:10, Ayvalık	2666840	3932972	4	9
+Cunda Esen Otel	Cunda Adası, Mevlana Cd. 1/2. Sk. No:3, Ayvalık	2666317	3933340	4	9
+Sukha Cunda Otel	15 Eylül Caddesi 75, Ayvalık	2666149	3933760	4	9
+Doruk Cafe Otel	Doruk cafe otel, Çarşı Cd. No:4, Ayvalık	2665909	3933165	2	9
+Beyaz Konak Otel	Santral Sokak 1, Şile	2985665	4113754	4	9
+Ayvalik AytaŞ Otel	Sarımsaklı Bulvarı 17. Sokak 3/8, Ayvalık	2668594	3926787	31	9
+Çeşmelihan Butik Otel	Mareşal Çakmak Caddesi 90, Ayvalık	2669484	3932008	4	9
+Lusin Butik Otel	Barbaros Cd. No:177, Ayvalık	2669137	3931376	4	9
+Erze Butik Otel	Erze butik otel, Fecir Sk. No:26, Ayvalık	2669074	3931408	4	9
+İkizler Otel Bozcaada	İnönü Cd. No : 62, Bozcaada	2606826	3983689	4	9
+Ada Bacchus Otel	Eski Kule Mevki No.26, Bozcaada	2600640	3982523	4	9
+Ede Apart Otel	Ezine/Ezine Çanakkale TR, Ece Sk. No:10	2616316	3978522	4	9
+Doruk Otel and Apart	74. Sk, Marmaris	2823370	3680129	4	4
+Murat Apart Otel	Gazi Ekrem Kaz Cd. No 22, Marmaris	2822663	3679814	4	9
+Güneş Apart Otel	Deniz Cd. No:19, Marmaris	2822711	3680405	4	9
+Bük Butik Otel	Yaka Mah. Palamutbükü Sok. No : 120/2 Datça	2751098	3667608	4	9
+Triopia Butik Otel	Yaka Sk. No:45, Datça	2748835	3669839	4	9
+Bademli Konak Otel	94. Sk. No:5, Datça	2768301	3672606	4	4
+Huzur Royal Otel	66. Sk. No 7, Datça	2768787	3672345	4	4
+Villa Asina Otel	İskele mahallesi 24/10, Datça	2769118	3670917	4	9
+Dadya Bora Otel	KARAINCIR MEVKI NO:411, Datça	2779432	3676535	4	9
+Cennet Life Otel	Fevzi Çakmak Cd. No:133, Fethiye	2909214	3662007	4	9
+Adrasan Margarita Otel	Deniz Cd, Kumluca	3046682	3629480	4	9
+Romeo Beach Otel	Deniz Cd. No:29, Kemer	3056666	3660151	4	9
+Myland Nature Otel	Çıralı mevkii Sahil yolu 155/139 parsel, Kemer	3048028	3641491	4	9
+Kosa Otel Antalya	Garden Kaleiçi, Kandiller Sokak 4, Muratpaşa	3070803	3688532	4	9
+Yeniacun Apart Otel	Anahtar Çk. No:3, Alanya	3197236	3655560	4	9
+Kaptan Suit Otel	Palmiye Sk. No:27, Silifke	3388412	3631856	4	9
+Royal Mut Otel	Hükümet Konağı Karşısı, Atatürk Blv. No:67 D:1, Mut	3344040	3664249	4	9
+Eser Apart Otel	Ayaş Sk. No:38, Silifke	3408047	3641701	4	9
+Gürses Apart Otel	Açıkalın Sk. No:7, Alanya	3200360	3654458	4	9
+Rosella Apart ve Otel	Altın Sk. No : 2, Alanya	3201815	3654321	4	9
+Forum Suite Otel	1915. Sk. No:3, Yenişehir	3458892	3678265	4	4
+Süral Garden Otel	Deniz Cd. No:50, Manavgat	3130548	3681910	4	9
+Anemon Mersin Otel	İstemihan Talay Cd. No:205, Yenişehir	3454717	3677661	4	9
+Royal Mersin Otel	5429. Sk. No:1, Akdeniz	3463812	3681104	4	4
+Sultasa Otel Mersin	Eğriçam Mahallesi Eğriçam Mahallesi Gazi Mustafa Kemal Bulvarı, 22107, Yenişehir	3456196	3676951	4	9
+Derin Deniz Otel	Karataş	3537690	3655647	4	4
+mavi yaka otel	zeytinalanı 206, Urla	2683316	3836913	4	9
+Deniz Otel Sığacık	162. Sk. No:6, Seferihisar	2678201	3818928	4	4
+Urla Yelken Otel	2197. Sk. No:26, Urla	2679118	3835766	4	4
+Ada Marin Otel	Neyzen Tevfik Cd. No:142, Urla	2679565	3835490	4	9
+Marla Didim Otel	Çamlık mah, Yunus Cd. no:14/1, Didim	2727292	3735388	4	9
+Aybey Apart Otel	7073. Sokak 15, Bodrum	2725561	3700986	4	9
+Lavinya Otel Göltürkbükü	Gölköy Mahallesi 34. Sokak No: 20 bina No:1, D:2, Bodrum	2738878	3711971	4	9
+Nemrut Bay Otel	Ali Stair Cd. No:137, Foça	2683310	3874387	4	9
+Grand Hekimoğlu otel	Gazi Blv. No:100, Konak	2713909	3842389	4	9
+Burhaniye Merkez Otel	Eski Hükümet Blv. No:40, Burhaniye	2698382	3950405	4	9
+Anemon İzmir Otel	Mürselpaşa Blv. No:40, Konak	2714876	3842447	4	9
+Otel Balca İzmir	1484. Sokak 11, Konak	2714417	3843761	4	9
+Anemon Ege Otel	Erzene Ege Ünv. Kampüsü, Bornova	2721091	3845358	4	9
+Biga Çamlık Otel	İnönü Cd. No:17, Biga	2724340	4022849	4	9
+Aydın Park Otel	Mahallesi, İzmir Blv. No:37, Efeler	2784005	3783831	4	9
+Yeni Sukran Otel	Anafartalar Caddesi 61, Konak	2713134	3841846		9
+İskelem Butik Otel	Atatürk Cd. No: 68 / 70, Ula	2831065	3705140	4	9
+Ege Sevilen Otel	Kaynar Mevkii, Ergenekon Ankara Asfalti, İzmir Uşak Yolu Üzeri No:48, Turgutlu	2773562	3849549	4	9
+Hadrian Butik Otel	Neyire Sıtkı Caddesi 50, Erdek	2778995	4039653	4	9
+Kiraz Beach Otel	Zeytin Mahallesi Arif Kalıpsızoğlu caddesi no:80, Erdek	2784009	4039309	4	9
+Yildiz Otel Termal	Selvinaz Sk. No:1, Osmangazi	2901766	4020039	4	9
+Misgibi Otel & Restorant	Nilüfer Cd. no:5	2896985	4017752	4	9
+Polo Suit Otel	Mutluluk Sk No:3, Avcılar	2870444	4100706	4	9
+Atakale Butik Otel	Cumhuriyet Cd No:1, Vize	2809282	4163384	4	9
+FRT Airlines Otel	Fatih Cd. no:279, Arnavutköy	2872715	4119771	4	9
+Kadıköy Rıhtım Otel	Rıhtım Caddesi 62, Kadıköy	2902471	4099527	4	9
+Ağva Palas Otel	Dumlupınar Cd. NO:3, Şile	2984933	4113565	4	9
+Grand Ramons Otel	Çarşı_2 caddesi no:4, Acıpayam	2935039	3742591	4	9
+Lavin Otel Denizli	Lavin Otel, Atatürk Blv. No:33, Pamukkale	2915264	3773099	4	9
+Park Prestij Otel	Nazifbey Sk. No:5, Burdur	3028116	3771957	4	9
+Bucak Dilek Otel	Süleyman Demirel Blv. No:19/A, Bucak	3058764	3745619	4	9
+Koklu Suit Otel	Ankara Blv. No:65/1, Honaz	2932070	3781301	4	9
+Herakles Termal Otel	118 Kızılhamam Sokak No: 8/A, Pamukkale	2910670	3796004	4	9
+Limapark Suit Otel	Üçler Cd. No:31, Karatay	3250861	3786464	4	9
+Seyri Konya Otel	Malazgirt mahallesi Eyüp Sultan Caddesi, Burcu Sk. No:6, Selçuklu	3250161	3793658	4	9
+Ada Life Otel	Adalar Sk, Tepebaşı	3051651	3977676	4	9
+Kütahya Garden Otel	Pınar Sk No:8, Kütahya	2998791	3942536	4	9
+Arslanlı Konak Otel	Kemal Zeytinoğlu Cd. No:35, Odunpazarı	3052449	3976366	4	9
+Ürofiz Termal Otel	Kemalpaşa Sokak No:36, Haymana	3249253	3943203	4	9
+Taşpınar Butik Otel	D-750 Caddesi No:171/A, Pozantı	3487641	3743384	4	9
+Uluırmak Uygulama Oteli	Uluırmak Uygulama Oteli Ereğlikapı Mahallesi, Şehit Polis Önder Güzel, Aksaray	3402465	3835563	4	9
+Otel Vadi Aksaray	815. Sk. No:13, Aksaray	3402573	3836887	4	4
+Üç Yıldız Otel	Bankalar Cd. No: 57, Aksaray	3402799	3837387	4	9
+HAYAL OTEL Aksaray	Tacin Caddesi 7, Aksaray	3400470	3836866	4	9
+Otel Le Grand	No:395, 01170, Turhan Cemal Beriker Blv, Seyhan	3526766	3699551	4	9
+Adana Plaza Otel	Hastaneler Kavşağı, 69168. Sk. No:1, Seyhan	3532248	3701291	4	9
+Akkoc Butik Otel	63005. Sk. No: 22, Seyhan	3532438	3700316	4	4
+Grand Öztürk Otel	Damat İbrahim Paşa Blv. No:29, Nevşehir	3471977	3862847	4	9
+Çukurova Park Otel	İnönü Cd. no:99, Seyhan	3532197	3698993	4	9
+Kristal Otel Adana	Sefa Özler Cd. No:5, Seyhan	3532481	3698692	4	9
+Kayseri Köşk Otel	Uğur Sk. No:12, Melikgazi	3549067	3871945	4	9
+Ankara Atlı Otel	596. Sk. No:79, Çankaya	3285411	3985999	4	4
+Demonti Otel Ankara	Esat Cd. No:8, Çankaya	3285611	3991323	4	9
+Golaz Suit Otel	Toros Sk. No :9, Çankaya	3285244	3992865	4	9
+Murat Otel Kayseri	Bozaltı Gç. No:1 No:1 DD:2, Kocasinan	3548085	3872055	4	9
+Hilton Otel Ankara	Çankırı Caddesi 29, Altındağ	3285382	3994367	4	9
+Grand Sera Otel	Denizciler Cd. No:16, Altındağ	3285887	3993693	4	9
+İlksan Deha Otel	Taşkent Sokak 25, Çankaya	3287004	3992705	4	9
+Grand Doğan Otel	Mimar Sinan Cd. No:10, Kırıkkale	3350689	3984025	4	9
+Green Termal Otel	Atatürk Cd. No:27, Termal	2917292	4060697	4	9
+Yalova Sezon Otel	Bahcelievler mahallesi. Fatih caddesi, Yavuz Sultan Selim Sk. No:25/1, Yalova	2925236	4065602	4	9
+Grand Ser Otel	Adnan Menderes Blv. No:30, Yozgat	3478984	3981717	4	9
+Sahrakent Otel Pendik	Rifat Ilgaz Cd No:120, Pendik	2927172	4089041	4	9
+Ada Antik Otel	Malul Gazi Cd. No:7, Adalar	2913304	4087220	4	9
+Sergüzeşt Otel Büyükada	Hamidiye Camii Sk No:19, Adalar	2913201	4087112	4	9
+Büyükada Çankaya Otel	Çankaya Caddesi 14, Adalar	2912519	4087135	4	9
+Sahrakent Otel Kadıköy	50. Yıl Cd. No : 9, Ataşehir	2908470	4098980	4	9
+Sile Butik Otel	Plajyolu Sk, Şile	2960855	4117503	4	9
+Pamukova Şener Otel	ŞENER OTEL PAMUKOVA, Fatih Cd	3016840	4050514	4	9
+Sular Butik Otel	Musalar Sk. No:13, Göynük	3078791	4040056	4	9
+Emex Otel Havuz	Ömer Türkçakal Caddesi 18, İzmit	2994433	4074763	24	9
+Didi Otel Sapanca	İstasyon 3 Cad. No:55, Sapanca	3022225	4070017	4	9
+Çankırı Büyük Otel	No:1, Ankara Cd, Çankırı	3362138	4059518	4	9
+Mavi Çorum Otel	Cengiz Topel Cd. No:130, Çorum	3495021	4054237	4	9
+Grand Derici Otel	emirgazi sok No : 21/22, Amasya	3585401	4066171	4	9
+Hatunca Otel & Restaurant	Emek Sk. No:1/1, Amasya	3584028	4066170	4	9
+Grand Pasha Otel	Grand Pasha Hotel, Harşena Sk. No:1, Amasya	3583153	4065267	4	9
+Ağva Manolyam Otel	Yakuplu Cd. No:55, Şile	2984902	4113671	4	9
+Ağva Günışığı Otel	Yeke sokak No:5, Şile	2984930	4113594	4	9
+Alesta Butik Otel	Yakuplu Cd. no:252, Şile	2984775	4112713	4	9
+Alya Butik Otel	Motel Sk No:5, Kandıra	3019719	4115420	4	9
+Kerpe Gökhan Otel	9. Sokak 24, Kandıra	3019753	4115741	4	9
+Kelesler Park Otel	Süheyla Erel Sk. No:2 D:1, Ereğli	3142472	4127687	4	9
+Hızel Otel Düzce	Halil Öz Sokak 1, Düzce	3116303	4083450	4	9
+Royal Business Otel	Alparslan Türkeş Cd. No:12, 81010, Düzce	3115039	4084605	4	9
+Vezirköprü Butik Otel	515. Sokak No:7, Vezirköprü	3547035	4113916	4	9
+Armoni Park Otel	Güven Sk. No:18, Kastamonu	3376840	4135508	4	9
+Jasmin Konak Otel	Zenginler Mah KURTULUŞ CADDESİ. Prof. Dr. Ataman Demir SOK. No 18, Antakya	3616289	3620004	4	9
+Otel Sweet Home	3049. Sk. No:6, Atakum	3624372	4135080	4	4
+Marin Otel ve Restaurant	Atatürk Bl. No:202, Atakum	3628210	4133365	4	9
+Bahçe Park Otel	Bahçe	3656769	3719164	4	4
+Yılmazoğlu Park Otel	Adnan İnanıcı Cd. No:36, Şehitkamil	3733242	3707915	4	9
+Sivas Savona Otel	Eskipaşa Mahallesi Sokak 1, Sivas	3701195	3974998	4	9
+Marina Otel Amasra	Gen. Mithat Ceylan Cd, Amasra	3238783	4174888	4	9
+otel Gül Palas	Gül Palas Otel, 916. Sk. No 3, Eyyübiye	3879044	3715501	4	9
+Anemon Mardin Otel	Yenikent 9153 sokak 11, Kızıltepe	4063550	3723829	4	9
+Divan Diyarbakır Otel	Urfa Blv No:146, Kayapınar	4016378	3792579	4	9
+Zara Palas Otel	İsmet Paşa Cd. No:149, Zara	3775513	3989729	4	9
+Paşakonağı OTEL Restaurant	Bektaş ve Paşakonağı Yaylası Derneği, Bulancak Yolu 28, Giresun	3807391	4073729	4	9
+Başoğlu Bulancak Otel	Barbaros Hayrettin Paşa Cd. No:31, Bulancak	3821395	4093767	4	9
+Demirkollar Apart Otel	Akliman mevkii, Sinop	3504368	4204546	4	9
+Sinop Antik Otel	Ordu Cd, Sinop	3512469	4201556	4	9
+Vira Otel Suites	Karakum Mevkii, Enver Bahadır Cd. No:18, Sinop	3518769	4201533	4	9
+Diyarbakır Apart Otel	Ali Emiri 3. Sk. No:7, Yenişehir	4023025	3791608	4	9
+Alesta Apart Otel	Balıkçılar Sokak, Sinop	3514994	4202398	4	9
+Silvan Grand Otel	Atatürk Cd. No:8, Silvan	4100306	3814261	4	9
+Atalay Otel Gümüşhane	Atatürk Caddesi 41A, Gümüşhane	3948136	4045902	4	9
+Temel Park Otel	Cemiyet Sk. NO :02, Akçaabat	3956986	4102227	4	9
+Nazar Otel Trabzon	Güzelhisar Cd. No:5, Ortahisar	3973389	4100611	4	9
+Fatsa Safir Otel	Sahil cad 243/A, Fatsa	3747692	4105726	1	9
+Mercure Trabzon Otel	Rize Cd. No:50, Ortahisar	3982879	4098234	4	9
+Turizm Ve Otelcilik Ml	Bolaman Yolu, Perşembe	3777168	4107328	10	9
+Otel Vona Ordu	Şirinevler Mah. Turgut Özal Bulvarı, Altınordu	3789631	4097800	4	9
+Santana Resort Otel	Yeşilyalı Caddesi 70, Arsin	3997574	4096228	4	9
+Rhisos Gold Otel	Cumhuriyet Cd. No.: 195, Rize	4052733	4102363	4	9
+Ayder Pirikoğlu OTEL	AYDER, Çamlıhemşin	4109743	4095433	4	9
+Zafran Otel Ayder	Sahlan Otelcılık Turız, Kaplıca Caddesi 2, Çamlıhemşin	4110232	4095311	4	9
+Osmanbey Otel & Cafe	Cemal Gürsel Cd. No:19, Giresun	3838548	4091639	4	9
+Deniz Konak Otel	Eski Rize Hopa Yolu No:94, Pazar	4088104	4118008	4	9
+Colonia Park Otel	Şehir Merkezi, Ptt Cd, Şebinkarahisar	3842363	4028813	4	9
+Efulim Apart Otel	Fırtına vadisi, Çamlıhemşin Ayder yolu üzeri 15. km, Ayder	4102931	4108029	4	9
+Doğa Otel Ardeşen	Ardeşen	4107412	4122417	4	4
+Midyat Antik Otel	Batman Yolu Uzeri 7 Km, Midyat	4135815	3750701	4	9
+Muş Grand Oteli	Istasyon Cad., Sehir Stadyumu Karsisi No:12, İstasyon Cd. No:10, Muş	4150446	3875014	4	9
+Artvin Otel Sadıkoğlu	Çarşı Mahallesi Cumhuriyet Caddesi no:8 Merkez, Cumhuriyet Cd, Artvin	4182008	4118114	4	9
+Koru Butik Otel	Koru Butik Otel, Yeni Mahalle,Orman Yolu,1. Sok No.2, Artvin	4181181	4119311	4	9
+Mars Otel Artvin	Çiftlik Sk. No:49, Artvin	4181462	4116707	4	9
+Alaçatı Kapari Butik Otel	Alaçatı Mahallesi, 8024 Sokak No.4, Çeşme	2637920	3825778	4	9
+Manastır Alaçatı Butik Otel	13008. Sok No:3, Çeşme	2637862	3828387	4	9
+Rüzgar Gülü Butik Otel	11077. Sokak No:37, Çeşme	2637649	3828979	4	9
+Çeşme Şirin Villa Otel	5133. Sk. no 32, Çeşme	2636195	3830690	4	4
+Le Vent Alaçatı Otel	12082. Sok No:2, Çeşme	2636980	3827740	4	9
+Zeytinli Konak Butik Otel	Şirince Köyü 209, Sokak No:10, Selçuk	2743173	3794313	4	9
+Taş Avlu Butik Otel	hercai sok no 23, Karaburun	2651829	3862497	4	9
+Yorgo Seferis Otel Urla	İskele Cd. No:47, Urla	2676966	3836441	4	9
+Urla Taş Konak Otel	Yıldız Park Sk. No:22, Urla	2676922	3832279	4	9
+Kazdağları Karye Müze Otel	185, Ayvacık	2656728	3955664	4	4
+Kartal Yuvası Butik Otel	Sazlı Alti Mevkii Sazlıkoy, Ayvacık	2644857	3952724	4	9
+Dort Mevsim Suit Otel	Binboğa Sokak 1/1, Çanakkale	2641886	4011895	4	9
+Cunda Taş Konak Otel	Mithatpaşa Mh Şafak Sokak Aralığı, No:18, Ayvalık	2666151	3933385	4	9
+Cunda Pur Beyaz Otel	Ayvalık	2666236	3933557	4	4
+Bay Nihat Restoran&Otel	Bay Nihat Lale Otel, Cumhuriyet Cd. No:12, Ayvalık	2665884	3933162	1	9
+Orchis Otel / Ayvalık/ Balıkesir	Barbaros Caddesi 10, Ayvalık	2669186	3931617	4	9
+Le Mansion Otel Bozcaada	Kumkuyu Küme Evleri No:49, Bozcaada	2605675	3983115	4	9
+Limonata Otel Assos & Bozcaada	Sazak Küme Evler 14, Ayvacık	2639597	3949957	4	9
+Assos Seyir Konakları Otel	Namazgah Mevki No:26, Ayvacık	2637799	3949881	4	9
+ND Suite Otel Edirne	Sanayi Sitesi 29. Sokak 3/1, Edirne	2658270	4165815	4	9
+SakİN Apart Otel- DatÇA	Spero Datca, Atatürk Caddesi 73	2768777	3672276	4	9
+Bahar Bahçe Datça Otel	Mesudiye Palamutbuku Yolu No: 75 Ovabuku, Datça	2755508	3668476	4	9
+Habesa Bungalov & Apart Otel	BELENLİ MAH. SISLA SOK. NO:18, D:2, Kaş	2970934	3615993	4	9
+Adrasan Özlem butik otel	Sahil cad No 32, Kumluca	3046219	3630758	4	9
+Çıralı Dolunay Apart Otel	Çıralı Sk no:95, Kemer	3047249	3640371	4	9
+X Pub Bistro Otel	Kandiller Sk. No:6, Muratpaşa	3070835	3688472		9
+Alanya Carmen Suite Otel	Kızlarpınarı mah.güzeloğlu sok.1, Güzeloğlu Sk. No:2, Alanya	3198751	3655159	4	9
+Güçkar Şehrinn Oteli Serik	Güçkar Plaza, 1033. Sk. No:7, Serik	3109971	3691501	4	9
+Side Beach Club Otel	Sarmaşık Sk. No:39 D:39, Manavgat	3139198	3677391	4	9
+Riolavitas Resort ve Spa Oteli	Boğaz Mevki 35/1, Manavgat	3146139	3675384	4	9
+Sığacık Monza House Otel	130. Sk. No:28, Seferihisar	2678531	3819345	4	4
+Dafni Butik Otel & Cafe	127. Sk. No: 21, Seferihisar	2678518	3819424	2	4
+Lavantalı Konak Otel and Restoran	2124/1. Sk. No:3/1, Seferihisar	2681464	3816367	1	4
+Gümüldür Mavi Deniz Otel	Deniz Cd. No:28, Menderes	2701165	3805827	4	9
+Villa Oliva Butik Otel	Atatürk Cd. no:97/A, Bodrum	2734427	3712611	4	9
+Yeni Foça Butik Otel	Yıldırım Beyazıt Caddesi 14/3, Foça	2682959	3875401	4	9
+Tekne Balık Restaurant & Otel	Barbaros Caddesi 468, Foça	2684570	3874607	1	9
+Venüs Termal Butik Otel	Turgut Reis 8. Sk No:1, 10300, Edremit	2690003	3958449	4	9
+Mavi Apart Otel Bodrum	Paşa Sk. No:15, Bodrum	2743354	3703634	4	9
+Club Pomalin Butik Otel	Atatürk Cad 149/A, Milas	2797409	3703099	4	9
+Nazilli Ticaret Borsasi Otel	Hürriyet Cd No: 448, Nazilli	2832550	3788413	4	9
+AZMAK APART OTEL-Akyaka	Azmakboyu Sokak 21, Ula	2832929	3705326	4	9
+Gökova Otel Akyaka Otel	Sarıoğlu Sk. No:5, Ula	2833128	3705727	4	9
+Portofino Boutique Otel Akyaka	İnişdibi Cd. No:37, Ula	2833512	3705647	4	9
+Akyaka Villa Marine Otel	İnişdibi Cd. No:65, Ula	2833680	3705616	4	9
+Mavi Inci Park Otel	Yalı Mah. Neyyire Sıtkı Cad. No:5, Erdek	2778898	4039663	4	9
+Casa Tua Otel Erdek	Yali mahallesi Egemenlik caddesi no10, Erdek	2779128	4039656	4	9
+Pyrgos Otel Restaurant&Cafe	Gezinti Yolu Cd. no:45, Adalar	2906955	4088435	4	9
+Cakirkeyif Butik Otel & Restaurant	Kavaklı Caddesi 84, Silivri	2832210	4108646	1	9
+Yörükoğulları Banaz Park Otel	Kılınç Aslan Sk. No:15, Banaz	2975494	3873932	4	9
+Es Termal Otel and Spa	Yoncalı Mah.2, Konuralp Sokak No: 35, Kütahya	2983117	3949659	4	9
+Afbel Termal & Spa Otel	2150. Sokak No:4, Afyonkarahisar	3047261	3878823	4	9
+Fika City&Spa Otel	90560. SOK NO 7, Ereğli	3404651	3751289	4	9
+Adana Şirin Park Otel	Turhan Cemal Beriker Blv. no:17, Seyhan	3532740	3699141	4	9
+Konak Bezirhane Cave Otel	Mevkii, Zafer Cd. No:15, Ürgüp	3489647	3858199	4	9
+Nezihe Yalvaç Uygulama Oteli	Süleyman Demirel Blv. No:32, Çukurova	3529056	3705351	4	9
+Grand Koru Otel Beach	İlkiz Caddesi 4, Çınarcık	2914266	4065242	4	9
+Anastasia Meziki Butik Otel	Malul Gazi Cd. No:24, Adalar	2913415	4087077	4	9
+Rahmi Baba Restoran&Otel	Dutluca mahallesi, Orhangazi	2937349	4041276	1	9
+Asia lees inn otel	Ruhi Esmer Sokak 7, Beykoz	2909036	4109403	4	9
+Manolya Garden Butik Otel	CUMHURİYET MAH. BEYKOZ CAD.NO/66/1::: BEYKOZ İSTANBUL	2927148	4113244	4	9
+İhlas Kuzuluk Termal Otel	Kuzuluk Köyü İç Yolu, Akyazı	3065372	4062594	4	9
+Abant Kartal Yuvası Otel	Dereceören Köyü Mevkii Abant Yolu Üzeri 10. km, Bolu	3138449	4065515	4	9
+Sapanca Şenler Butik Otel	Şenbayrak Sk. No:4, Sapanca	3027981	4069284	4	9
+Karasu Aqua Park Otel	Ankara Cd. No:211, Karasu	3072666	4109167	4	9
+İmren Lokum Konak Otel	Safranbolu	3269252	4124589	4	4
+Turgut Reis Konak Otel	Akpınar sok No: 27, Safranbolu	3269285	4124201	4	9
+Sirinyer Restaurant Otelcilik Turizm	Akdeniz Caddesi 17/a, Arsuz	3610781	3656523	1	9
+Kalipso Park Butik Otel	Maşuklu Mahallesi, Ataturk Caddesi, Vali Utku Acun Parkı No:14, Antakya	3618315	3622387	4	9
+BK Dinlenme Tesisleri Ve Otel	Dadaloğlu Bulvarı 3, Pınarbaşı	3640268	3872704	4	9
+North Beach Boutique Otel	Black Sea Region, 3022. Sk. no:25, Atakum	3625061	4134740	4	9
+Venn Butik Otel ve Restaurant	Adnan Menderes Blv. No:313, Atakum	3626618	4133993	4	9
+Anemon Grand Samsun Otel	Çarşamba Cd. No:52, Canik	3635543	4127623	4	9
+Sheraton Grand Samsun Oteli	Atatürk Bl. No:55, İlkadım	3633740	4131340	4	9
+Adanis Park Termal Otel	Ali Rıza Kısakürek Caddesi No:80, Onikişubat	3665963	3755153	4	9
+Efebey konagı butik otel	Şakir Sk. No:3, Şahinbey	3738170	3706694	4	9
+Ulus Doğa Park Otel	Ulus	3264385	4158046	4	4
+Otel BardakÇI TaŞ Saray	Mustafa Kemal Caddesi 74, Kahta	3861502	3778784	4	9
+Reji Renaissance Butik Otel	1009. Sk. 15/1, Eyyübiye	3879193	3714981	4	4
+Mavi Gol Otel & Restaurant	Güney Köyü Sivrice	3953308	3848797	4	9

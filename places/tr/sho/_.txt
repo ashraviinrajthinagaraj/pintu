@@ -1,0 +1,401 @@
+#3_53_80 3_58_81 3_66_73 3_56_75 3_52_76 3_53_79 3_54_76 3_67_79 3_61_73 3_53_77 3_53_76 3_70_77 3_57_82 3_60_81 3_70_74 3_69_77 3_69_73 3_58_80 3_70_73 3_57_81 3_58_82 3_73_79 3_52_80 3_54_74 3_54_77 3_54_75 3_55_75 3_55_79 3_56_79 3_58_75 3_56_82 3_64_75 3_65_79 3_59_81 3_62_81 3_72_73 3_74_74 3_73_80 3_77_74 3_78_77 3_78_79 3_79_82 3_56_73 3_53_78 3_52_79 3_52_81 3_53_81 3_53_83 3_53_82 3_59_78 3_55_73 3_57_73 3_59_72 3_59_73 3_60_72 3_58_72 3_58_73 3_61_79 3_82_75 3_62_73 3_61_75 3_66_74 3_63_73 3_64_72 3_64_73 3_65_72 3_67_72 3_68_73 3_56_76 3_75_82 3_54_79 3_57_80 3_54_80 3_54_81 3_54_78 3_55_74 3_55_76 3_86_76 3_66_80 3_84_77 3_54_82 3_56_80 3_55_77 3_56_74 3_57_76 3_60_74 3_55_78 3_55_80 3_57_78 3_56_78 3_59_80 3_57_75 3_55_81 3_54_83 3_76_76 3_72_82 3_55_82 3_68_75 3_61_82 3_59_74 3_60_75 3_63_75 3_63_74 3_58_77 3_65_75 3_70_81 3_72_72 3_63_82 3_60_76 3_59_77 3_59_76 3_59_79 3_60_79 3_82_82 3_62_76 3_62_77 3_76_81 3_60_78 3_63_76 3_69_75 3_64_79 3_60_77 3_65_76 3_61_77 3_68_74 3_69_74 3_65_77 3_68_76 3_68_78 3_67_82 3_69_76 3_71_77 3_71_74 3_67_77 3_66_78 3_70_79 3_70_78 3_66_79 3_61_81 3_73_75 3_70_84 3_59_82 3_60_80 3_65_80 3_63_80 3_63_81 3_75_81 3_68_80 3_69_81 3_71_81 3_60_82 3_62_82 3_64_81 3_65_82 3_65_81 3_68_82 3_71_72 3_73_72 3_73_73 3_74_73 3_72_74 3_73_76 3_71_83 3_74_76 3_73_74 3_74_75 3_73_81 3_73_82 3_74_79 3_64_83 3_64_82 3_76_75 3_77_75 3_77_73 3_79_74 3_80_73 3_78_75 3_81_74 3_81_75 3_80_75 3_65_83 3_69_82 3_78_80 3_79_81 3_74_82 3_80_80 3_80_81 3_81_82 3_82_79 3_82_74 3_83_74 3_82_77 3_83_75 3_83_77 3_84_76 3_84_75 3_84_74 3_88_79 3_86_77 3_86_81 3_83_82
+Coffee Shot	Akıncı Abidinbey Sk. No:4, Mudanya	2888139	4037965	2	9
+Burrito Shop	Bağdat Cad. No:298, Kadıköy	2906604	4096782	1	9
+D.MoRo Shoes	İkitelli OSB Mah. Aymakoop Sosyal Tesis Sk. Aymakoop Sosyal Tesis, Başakşehir	2879204	4108043	33	9
+ZOO Pet Shop	7513/3 Sk 3/A, Bornova	2722879	3843999	33	4
+ZOO Pet Shop	184. Sk. No:48/A, Bornova	2720836	3846179	33	4
+Best Aroma Shop	Keşan	2662427	4083773	2	4
+Coffee Shop Galerie	İbrahim Serin caddesl Andifli mahallesi 14 Kaş	2964155	3620037	2	9
+The Beaver Coffee Shop	25 nolu beach, Akdeniz Blv, Konyaaltı	3063820	3686182	2	9
+The Beaver Coffee Shop	Akdeniz Blv. No:10/2, Muratpaşa	3066571	3687917	2	9
+Harlequin Coffee Shop	Kestel Bld. no4, Alanya	3206501	3651485	2	9
+Petiko Shop & Cafe	221. Sokak No:7, Bodrum	2729456	3710288	33	9
+Philia Coffee Shop	Yalı Blv. No:278/A, Karşıyaka	2711712	3845356	2	9
+Garage Art Shot	Leman Akpınar Cd, Edremit	2692900	3958090		9
+Swallove Coffee and Shop	90465. Sokak No:5/A, Ereğli	3405005	3750888	2	9
+Australian Coffee Shop	Türkçü Sk. kayalı apt No:6/Dkn:1, Bakırköy	2887247	4097892	2	9
+San Marco's Caffe Shop	Türkçü Sk. NO:9 C D:1, Bakırköy	2887237	4097889	2	9
+Dopamine Coffee Shop	Sakızgülü Sok. No: 3/A, Kadıköy	2902579	4098769	2	9
+Galata Spice Shop	Mısır Carsisi No: 77 Yeni Cami Arkasi, Rustempasa Mh. Eminonu, Fatih	2897182	4101572	17	9
+Dual Coffee Shop	Harzemşah Sk. No:18/A, Şişli	2898557	4105883	2	9
+7 Moto Shop	Vatan Cd. No:142, Kağıthane	2898325	4107967	33	9
+Hygge Coffee Shop	Türkali mahallesi ıhlamurdere caddesi, Yeniyol Sokağı no:3, Beşiktaş	2900261	4104544	2	9
+King's Coffee Shop	Göreme, İçeridere Sk. No:3/B, Nevşehir	3482893	3864080	2	9
+Evcilal Pet Shop	Turgut Özal Blv. İnci Evler Sitesi D:82 G A 1 Blok Zemin Kat, Çukurova	3530458	3704650	33	9
+KANTA Coffee Shop	65. Sk. No:4, Çankaya	3282586	3992152	2	4
+Padam Coffee Shop	Mahallesi, Atatürk Blv No:237 D:16, Çankaya	3285965	3990260	2	9
+Neomarin Shopping Center	E5 Yolu Üzeri Kaynarca Mah. Tersane Kavşağı, Elka Sk No:33, Pendik	2927415	4086400	19	9
+Leta İnegöl Showroom	Yeniceköy, 16440, İnegöl	2944624	4011720	33	9
+Globica Coffee Shop	Uğur Mumcu Cd. No:45, Çankaya	3287485	3989239	2	9
+Filtre Coffee Shop	Oral Sk. No:8-10 A, Kadıköy	2908793	4096746	2	9
+Karasahin Barber Shop	İdealtepe Mah.Panorama Sok.Söz Apt.No:10/12 D, Maltepe	2911933	4094207	33	9
+BİLİR pastry shop	Üsküdar Cd. No:174, Şile	2960873	4117417	33	9
+Atlantis Shopping Center	Kardelen Mah Başkent Bulvarı. No: 224 H, Yenimahalle	3271489	3997023	19	9
+Yağız Vodafone Shop	Tavil Mehmet Paşa Caddesi 5A, Bolu	3161181	4073597	33	9
+Çerçi Shopping Center	Mevlana Cd. NO:149A, Körfez	2979940	4077557	33	9
+Düzce Toys Shop	Atatürk Bulvarı 7D, Düzce	3116285	4083936	33	9
+Coffee Shop Company	Dervişoğlu Çk. No:1, Ortahisar	3973259	4100537	2	9
+KORAY 5 Tobocco SHOP	Gazi Bulvarı 101A, Kepez	3068925	3690852	33	9
+Little Burger Shop by the Sea	1120. Sk. no:64 D:4, Bodrum	2723529	3705507	3	4
+Bitez Ice Cream Shop	Adliye Cd. No:48, Bodrum	2737844	3704219	33	9
+TABS The American Bagel Shop	286/1. Sokak 1G, Bayraklı	2718493	3845055	33	9
+Mengerler Etiler AMG Showroom	Ahular Sk. No:10, Beşiktaş	2903461	4108142	33	9
+Ade Miel Coffee Shop	Hatay Sk. No 15 /a, Çankaya	3285844	3991810	2	9
+Faust Coffee & Antique Shop	Yukarıbahçelievler mah. 13.sokak(eski 26. sok.) No:3/A, Çankaya	3282314	3992126	2	9
+Alanya Golden Eye Jewelery Shop	Atatürk Blv. No:11 D:B, Alanya	3200064	3654356	33	9
+Makdis Pırlanta-İstanbul Pırlanta Showroomu	Şerefefendi Sok. No:11, Fatih	2897387	4101053	33	9
+ÖZ-AR Ayakkabıcılık - DACFY SHOES	10544. Sokak 9, Karatay	3253257	3792770	33	9
+Loulou Pete and Pete Barber Shop	Kotil Sitesi, Yenişehir Mahallesi Barajyolu Caddesi, Çağlayan Sk., Ataşehir	2914260	4099506	33	9
+MediaMarkt Eskisehir Tepebasi-Vega Shopping Mall	Vega AVM, Gülperi Sokak No:1 B01, Tepebaşı	3047925	3978146	33	9
+Koc Av - Pet Shop, Aricilik, Kamp ve Avcilik Marketi	Cami Cd. No:47/B, Bozüyük	3004256	3990659	33	9
+Shorba	Arkadlı Çarşı Mozaik Çarşı D:3 No:3 D:5, Ataşehir	2912344	4099288	1	9
+Karatay Shoes	Cuma Pazarı, Fakılar Sk. 6/A, Alanya	3199952	3654527	33	9
+Hacivat Shop	Yıldırım Caddesi 7, Kuşadası	2725780	3785829	33	9
+Active Shop	İnönü Blv. 9/c, Kuşadası	2726091	3785933	33	9
+English Shop	7008. Sk. No:5 D:k, Bodrum	2725649	3700811	18	4
+Waffle Shop	mahfesığmaz mah. turgut özal bulvarı çakıroğlu apt, D:83/F, Çukurova	3531107	3704344	2	9
+Shozy Cafe	Eski Londra Asfaltı No:8, Küçükçekmece	2879655	4098872	2	9
+Zaini Shoes	Esentepe Mahallesi Seyrantepe Caddesi Golden Life Sitesi No:3, Çorlu	2784378	4115620	33	9
+Baykush Shop	Moda Cd. No:45, Kadıköy	2902524	4098793	33	9
+YDS Shop	Mocan Han, Maliye Cd. No:13, Beyoğlu	2897764	4102352	33	9
+ShoeString Cave	Göreme / Göreme Kasabası Nevşehir TR	3482751	3864126	4	9
+Mega Show	Moda Sokağı, Atatürk Bulvarı 95, Çankaya	3284212	3993240		9
+Mahzen TEKEL SHOP	Asmalı Sokak 4, Mut	3344272	3664326	20	9
+Coffee Shot Stop	Saraçlar Cd. No:2, Edirne	2655284	4167670	2	9
+Roxy's Show Bar	B&B Hotel) Sehit Polis Memuru Mehmet Cetin Caddesi No:22, Barbaros, Marmaris	2824314	3682908		9
+The Beaver Coffee Shop	2600 Sok No:2, Antalya	3058201	3683450	2	9
+La Paz Coffee Shop	739. Sokak 17A, Konyaaltı	3065356	3688781	2	9
+Doğan Pet Shop	Petrol Ofisi, Altındağ Mah. Güllük Caddesi, karşısı No:89/A-B, Muratpaşa	3069347	3689292	33	9
+Mira Pet Shop	Avni Tolunay Cd. 64/B, Muratpaşa	3073120	3687284	33	9
+Nobler Coffee Shop	Tekelioğlu Cd. 67/A, Muratpaşa	3076066	3685184	2	9
+Lovvi Shoes and More	Atatürk Blv, Alanya	3198912	3654644	33	9
+Candan Tobacco Shop	Atatürk Blv no:68/b, Silifke	3393409	3638032	33	9
+Satci Shot Bar	Aslanlar Cd. No:18, Kuşadası	2725769	3785865		9
+Rengin Barber Shop	220/21. Sokak 83, Buca	2717342	3836877	33	9
+1080 Coffee Shop	8/4. Sk. no:4/A, Buca	2718316	3838352	2	4
+Bal Tekel Shop	8788. Sk No:6, Çiğli	2704239	3851103	17	4
+Hilltown Shopping Mall	6522. Sk. No:3, Karşıyaka	2707467	3847944	19	4
+The Leaf Coffee Shop	2032. Sk. No: 5/AA, Karşıyaka	2708821	3846388	2	4
+Belinay Drink Shop	Cemal Gürsel Caddesi 68A, Karşıyaka	2712560	3845847	33	9
+Tefal Shop Bodrum	Kıbrıs Şehitleri Caddesi 225, Bodrum	2741063	3703996	33	9
+Shop & Go Bodrum	Rıza Anter Caddesi 11, Bodrum	2746382	3706518	19	9
+Duygu Pet Shop	Namık Kemal Cd. No:15/a, Nazilli	2832850	3791668	33	9
+Toyzz Shop Capacity	Bodrum Mağaza, Capa City AVM, Fişekhane Cd. No:1 No:11 No:7, Bakırköy	2887158	4097780	33	9
+Bestefe Pet Shop	Stad Cd. No:56/A, Osmangazi	2900904	4020732	33	9
+Karagoz Antika Shop	Eski Aynalı Çarşı D:12, Osmangazi	2906297	4018468	33	9
+Plovdiv Coffee Shop	İmece Sokak 2, Nilüfer	2898712	4021824	2	9
+ZZ Coffee SHOP	Zafer Cd. no:4, Beylikdüzü	2865430	4100159	2	9
+GazİNo Show Bar	Reşit Paşa Cd. 25/A, Avcılar	2872638	4097894		9
+Sandalyeci Istanbul Showroom	Yenibosna Merkez Mah.Değirmenbahçe Cad.17 A2 C Blok No:30, Bahçelievler	2881440	4100774	33	9
+La Bianco Coffee Shop	Mutlu Sk. No:2B, Küçükçekmece	2877989	4099147	2	9
+Kuksa Coffee Shop	Alparslan Cd. 14 A, Küçükçekmece	2878260	4098707	2	9
+Viyana coffee shop	Mall of İstanbul AVM, İkitelli OSB, Süleyman Demirel Blv No:7, MOİ, Başakşehir	2880615	4106401	2	9
+Swallove Coffee and Shop	Levent Cd. No:6 D, Kapaklı	2797759	4131920	2	9
+Beylie of Bridal Shop	Atatürk Cd. no:89, Çerkezköy	2799799	4129237		9
+Filozof Coffee and Shop	Beyazsu Sk. no 60, Çerkezköy	2799706	4129454	2	9
+No. 34 Coffee Shop	Türkçü Sk. No: 6, Bakırköy	2887258	4097850	2	9
+Escobar Coffee Shop	Hatboyu Çıkışı Sokak 20B, Bakırköy	2887554	4098082	2	9
+Sempatik Pet Shop	Başarı Sokak 23/a, Bakırköy	2887372	4099255	33	9
+Milya Plastik Showroom	İstoç Toptancılar Çarşısı 2417. Sokak, Z Blok, No:, D:109, İstanbul	2882899	4106799	33	9
+Dopamine Coffee Shop	Kerpiçhane Sk. No.4b, Fatih	2893122	4101579	2	9
+Asmalı Shot House	Sofyalı Sk. No:14, Beyoğlu	2897434	4102945		9
+Drum Club Shop	Şahkulu Mahallesi GalipDede Cad Şahdeğirmeni Sok Çakıroğlu İşhanı, Beyoğlu	2897402	4102869	33	9
+Sankofa Coffee Shop	Atatürk Cd. No:66, Kadıköy	2908763	4098109	2	9
+Yeldegirmeni Pet Shop	Recaizade Sk. No:70/B, Kadıköy	2903007	4099416	33	9
+YT Shisha Shop	Nail Bey Sk, Kadıköy	2902827	4098838		9
+Movimiento Tango Shoes	Hasanpaşa Mah. Kurbağalıdere Cad.23 Şafak Apt. Kat 1 D.2, Kadıköy	2903581	4099340	33	9
+Tuncer Gift Shop	Taya Hatun Sokak 3, Fatih	2897867	4101285	33	9
+Grandma Vintage Shop	Kumbaracı İş Hanı, Kumbaracı Yokuşu Sok. D:57A, Beyoğlu	2897642	4102867	33	9
+Erka Pet Shop	Nuhkuyusu Cd 251/B, Üsküdar	2903547	4102187	33	9
+OSMAN Barber Shop	Hoşsohbet Sokaği Barış Apartmanı No:14/C, Beşiktaş	2900996	4106234	33	9
+Han Pet Shop	Santral Cd. No:12/B, Kağıthane	2900356	4107787	33	9
+DEVA Pet Shop	Küçük Kumköprü Cd. No:17 D:c, Karatay	3251691	3786330	33	9
+Istanbul pastry shop	Gazi Paşa Cd. No:58, Zonguldak	3178914	4145379	33	9
+Luis Figo Shoes	10687. Sk. Aykent Ayakkabıcılar San. Sitesi No:39, Karatay	3253619	3792781	33	9
+Konya Av Shop	Hammer Sk. no: 48, Selçuklu	3249320	3789146	33	9
+Karahisar Shooting Range	Erkemen Kasabası Dörtyol Camii Karşısı Dörtyol Erkmen, Afyonkarahisar	3049030	3876861		9
+Savaş Pet Shop	Aybarlar İnci Apt, Edeler Pastanesi Arkası, Öğretmen Okulu 4. Sk. 3 A, Niğde	3467200	3796679	33	9
+Poem Coffee Shop	ESAT AĞA SOK No:16, Ürgüp	3490985	3863277	2	9
+Ziggy Cafe & Shoppe	Mahallesi, Musa efendi, Tevfik Fikret Cd. no:24, Ürgüp	3490705	3863313	3	9
+Quakka Coffee Shop	Bilge Kağan Cd No:24, Talas	3555193	3870442	2	9
+Flıpper Pet Shop	Güvenlik Cd. No:46/C, Çankaya	3285336	3989937	33	9
+Sloth Coffee Shop	Güvenlik Cd. 36/A, Çankaya	3285329	3990089	2	9
+3x Tattoo Shop	Bahçelievler Mh. 7. Cd (Aşkabat Caddesi 72. Sk, 72. Sk. No:4/b, Çankaya	3282725	3992025		9
+Bizim Cafe Show	Eşdost Sk, Altındağ	3285396	3994398		9
+Gül Coffee Shop	Hacı Bayram Veli Cd. No:4, Altındağ	3285740	3994286	2	9
+Bizz Creative Showroom	Karacakaya Cd. No:151, Altındağ	3290818	3995556	33	9
+Coffee Shot Gemlik	Dr. Ziya Kaya, 4, 4. Aralık Sk. No:5/1 No’lu, Gemlik	2915524	4042662	2	9
+Globica Coffee Shop	osmangazi caddesi no41A, Hendek	3073909	4079258	2	9
+Gebze Tekel Shop	No:56, Atatürk Cd, Gebze	2942874	4079343		9
+Vitelli Coffee Shop	Hamiyet Yüceses Sk. No:21/A, Kadıköy	2907534	4096141	2	9
+Bostanci Show Center	Bostanlararası Sokağı No:8, Kadıköy	2910259	4095690		9
+Mahsen Tekel Shop	Eyüp sultan Eyüp Sultan Mh.Sekmen cd, Deha Cd No:83, Sancaktepe	2923679	4097666	33	9
+Eko Pet Shop	Tunahan 237. Sokak No:6 D:L, Etimesgut	3262114	3998423	33	9
+Powerzone Performance Shop	Keçiören	3283064	3997168	27	4
+Casual Coffee Shop	Rauf Orbay Sk, İzmit	2993316	4076312	2	9
+Reis tobacco shop	Kamil Demircioğlu Cd. no:1B, Kastamonu	3377264	4142669	33	9
+Samsun Sex Shop	Gaziler Meydanı Gelişen İş Hanı No:10 Kat:2, İlkadım	3633141	4129284	19	9
+Aşiyan Pet Shop	100. Yıl Blv. No:109, İlkadım	3632872	4129005	33	9
+Mondihome Moda Showroom	36012. Sk. No:9, Dulkadiroğlu	3692968	3757797	33	4
+Arapika Coffee Shop	Üniversite Blv, Şahinbey	3732532	3704406	2	9
+Show Dance Academy	Farabi Cd. No:47 D:4, Ortahisar	3976460	4099541		9
+Risus's Coffee Shop	Kadın Doğum ve Çocuk Hastanesi Karşısı, Bahçelievler Mahallesi Nucan, Şırnak	4244418	3751841	2	9
+Diyarbakır Ciğer Showroom	Yüzbaşıoğlu Sk. 2. Cad Yeni Çarşı No:22, İpekyolu	4339161	3849990	1	9
+Artrium Shopping Center	M, Miralay Şükrü Bey Cd. No:106, Artvin	4182172	4118416	33	9
+Ayvalık Serap Pet Shop	Atatürk Blv. No: 114 / D, Ayvalık	2669071	3931569	33	9
+Hollywood Restaurant&Show Bar	Siteler Mah. 207.Sk No:126 Zemin:1, Marmaris	2825131	3683922	1	9
+Burak Öztürk Barber Shop	burak Öztürk barber shop, Başoğlu Sk. 16/a, Ortaca	2876541	3683788	33	9
+Sankofa Coffee Shop in November	Kaş	2964266	3619824	2	4
+Ace of blades2 Barber shop	Atatürk Cd. No:132, Fethiye	2914423	3657192	33	9
+Serin Pet Shop Escom	İlhan Akgün Cd. No:24, Silifke	3392662	3638208	33	9
+Vivense Mersin Yenisehir Showroom	36. Cadde Bulut Rhin Tower B:Blok No:32, Yenişehir	3458965	3680762	33	9
+Unal Pilic Barber Shop	Doktor Celaleddin Tanrıöver sokak No:12A, Akdeniz	3462366	3679523	33	9
+Oda Plant Coffee Shop	Mustafa Kemal Sahil Blv. No:625/A, Konak	2708911	3839842	2	9
+Bodrum GÖKova Pet Shop	Mehmet Hilmi Cd. no:138/C, Bodrum	2726948	3701056	33	9
+Hub Bicycle and Coffee Shop	Şht. Cengiz Topel Cd. No: 48 D:E, Karşıyaka	2708839	3846193	2	9
+Coffeemamma Roastery & Barista shop	1501. Sokak 2C, Konak	2715342	3843763	2	9
+NedİM GÜMÜŞ Barber Shop	Ziya Gökalp Bulvarı 13B, Konak	2714694	3843449	33	9
+Biramofon Shot & Sports Bar	1905. Sk. No:13, Efeler	2784276	3784975		4
+Le Miel Coffee Shop	Avni Gemicioğlu Cd. No:21/D, Şehzadeler	2743128	3861776	2	9
+Vivense Bursa Nilüfer Showroom	23 Nisan Mah. Ata caddesi. 241. Sok. Alpiş Plaza No:10-B/41(Ata, Nilüfer	2895189	4021644	33	9
+Toyzz Shop XL Korupark	Turgut Özal Cd. Korupark AVM Kapı no: 2 İç kapı no: 206, Osmangazi	2895931	4025058	33	9
+Vivense İstanbul Beylikdüzü Showroom	Barış Mah. Belediye Cad. Ginza Lavinia Park No:30A 04, Beylikdüzü	2865363	4101036	33	9
+Zeus Shisha Shop & Lounge	Mürsel Paşa Caddesi 201, Fatih	2894668	4103392		9
+Atlas patchwork gift shop	hocapaşa mahallesi nöbethane caddesi darüssade sokak, Gülhane Sirkeci, Fatih	2897830	4101361	33	9
+Sy Blu Coffee Shop	Şahmerdan Sk. No:27, Şişli	2897904	4105418	2	9
+Salih Altuner Barber Shop	Vadistanbul Avm, Cendere Caddesi 109, Sarıyer	2898684	4110507	33	9
+Accell Bİke Shop Gülcenbay	ACCELL BIKE SHOP, Ulus Cd. No:126, Pamukkale	2909137	3775217	33	9
+Z & R Tripe and Kebab Shop	Atakent, 1466. Cd. No: 108/10, Sincan	3260396	3995140	33	9
+Red Eye Coffee Shop	Azerbaycan Cd. 120/D, Çankaya	3282955	3992007	2	9
+Clover Coffee & Work Shop	Yeşilyurt Sokak 57, Çankaya	3285069	3989753	2	9
+Vivense Kayseri Melikgazi Showroom	Aşık Veysel Blv. No:119 D:9A, Melikgazi	3552486	3873021	33	9
+The Coffee Shop Hookah Lounge	Derya Cd. No:65, Yıldırım	2909143	4021140	2	9
+İsmail Uğur Barber Shop	Akçiçek apartmanı, Yalı Yolu Sk. No:7A, Kadıköy	2910337	4095786	33	9
+Solife Coffee & Cosmetics Shop	Bostancı Sitesi 15-33 F11, Maltepe	2909778	4095209	2	9
+Mamali Pati Pet Shop	Kaşıf Kalkavan Sk. Tezcan Cad C Blok No:83C, Ümraniye	2914017	4100191	33	9
+Eryaman Center Shopping Mall	Eryaman Center No:3, Etimesgut	3262851	4000026	19	9
+Vivense Samsun Atakum Showroom	İsmet İnönü Blv. No:156/A, Atakum	3627813	4133080	33	9
+Artukbey Coffee Shop Kızıltepe	berat apartmanı, Hastane Cd. no: 57, Kızıltepe	4059435	3719013	2	9
+Bloom Coffee&Bakery and Art Shop	105_1 sokak no:25/B, Marmaris	2826435	3685188	2	9
+Antalya Baykuş Pet Shop Lara	1497 Sokak 22/1 İncedemir APT, Muratpaşa	3073473	3686386	33	9
+Akropol Hediyelik / Akropol Souvenir Shop	Akropol Ören Yeri Sıra Dükkanları Akropolis Teleferik Karşısı, Bergama	2718604	3913127	33	9
+Çamlıca Design Basın Express Showroom	Bahariye Cd. No: 75, Küçükçekmece	2880993	4105640	33	9
+Airsoft Pro Poligon Cafe Shop	Türkçü Sk. no: 16 b D:2, Bakırköy	2887235	4097956	24	9
+Love Market Afyon Erotik Shop	Ordu Bulvarı 6, Afyonkarahisar	3053955	3875660	33	9
+Marsi Coffee •Ice Cream•Shop	Kanuni Sultan Süleyman Blv No:141B D:1, Çankaya	3270944	3982841	2	9
+Cleopatra atölye cafe&coffee shop	Emek Mahallesi Bişkek Caddesi, 5. Sk. no:1/c, Çankaya	3281698	3991876	3	9
+Fujifilm Ankara Showroom and Training Center	Kavaklıdere Mahallesi Tunalı Hilmi Caddesi, Bardacık Sk. No:41, Çankaya	3286243	3991121	33	9
+Önder Motor - Hero İstanbul Showroom	Bosna Bulvarı 29, Üsküdar	2908047	4102801	33	9
+Kolonyacı Mehmet Usta/Herbal Shop	Alaybey mahallesi eskisaray caddesi No:4, Turistik Gaziantep çarşısı, Şahinbey	3738382	3706341	33	9
+Artukbey Kahve Diyarbakır Cafe ve Shop	Fırat Mh. Mezopotamya Cad. Şehr-i Emin 2 Konutları 50 mt. Yol Üzeri, Kayapınar	4013815	3793811	2	9
+Denizkızı Pet Market & Shop Mersin Mezitli	Cengiz Topel Cd. hilal sitesi altı a blok, Mezitli	3453978	3674809	33	9
+LA Custom Shop Gitar Tamir Bakım Modifiye	İsmet Kaptan Gazi Bulvarı susuzlu işhanı 112 B no:112, B:103, Konak	2713988	3842384	33	9
+Ata Poligon Bursa (Shooting Range Bursa)	Ata Blv Meriç Plaza No: 15/C, Nilüfer	2895184	4021885		9
+Mercedes-Benz Mengerler Davutpaşa Otomobil & HTA Showrooom	Davutpaşa Cd. No: 40, Zeytinburnu	2890204	4102091	33	9
+Seref Oto Showroom-Mitsubishi-Fuso-Temsa Bayi	Mevlana Blv. No:146/A, Çankaya	3281353	3989986	33	9
+Shortcut	Menekşe Sokak 49, Beşiktaş	2902051	4108984	33	9
+Shot Bar	Shot Bar, İskele mahallesi Barbaros caddesi Barlar sokağı no:50, Edremit	2674937	3956589		9
+Toyzz Shop	Sivas Blv. 24/1, Melikgazi	3549649	3872282	33	9
+Donkey Shot	Şair, Ece Ayhan Sk. No:11, Çanakkale	2640117	4014939		9
+Barber Shop	Batı Mahallesi, 19 Mayıs Caddesi, Ihlamur Sk. No:4, Pendik	2922972	4087817	33	9
+coffee shop	Hotel Cinnah, Cinnah Cd. no:3, Çankaya	3285931	3989999	2	9
+Ulker Shop	Batı Mah. Sahil Yolu, Pendik	2923318	4087070	17	9
+Hisar shopping	Yaşar Sabutay Bulv No:347 D:2, Aksu	3088127	3685737	33	9
+Düsheesh Shop	Söğüt cad Aysemin iş hani No.10.A, Alanya	3176937	3662057	33	9
+Shogun Tantuni	1902. Sk. 8/A, Yenişehir	3459439	3678402	1	4
+Yarmaci Shoes	Cumhuriyet Caddesi 74, Didim	2726445	3737588	19	9
+Buse Shop	"Plaj 2 Sok No: 14/B, Turgutreis", Bodrum	2725599	3700707	33	9
+Show Reklam	Kıbrıs Şehitleri Cd. No:174/A, Bodrum	2741579	3703932		9
+Yek shoes	Kervan Yolu Sk. No: 281 D:c, Turgutlu	2769814	3849449	33	9
+Homage Showroom	Mudanya Blv. No:56	2893748	4029150	33	9
+Guero Shoes	Laleli Caddesi, Saitefendi Sok. No:32, Fatih	2895552	4100891	33	9
+Mettem Shoes	Koca Ragıppaşa Cd. No:11, Fatih	2895941	4100853	33	9
+Lui Shoes	Ordu Cd. No:55, Fatih	2895819	4100947	33	9
+Fil Shot	Sakızgülü Sok. No:26/A, Kadıköy	2902779	4098726	3	9
+Fazer Shop	Vatan Cd. No:126 D:A, Kağıthane	2898296	4107906	33	9
+Holas Shoes	İstiklal Cd. No: 68, Bayrampaşa	2890172	4103825	33	9
+Aldo Shoes	Pınar Mah, Katar Cd No:73, Sarıyer	2903261	4111015	33	9
+Takavcı Showroom	Ş. İbrahimbey Cd. No:29, Beyşehir	3173120	3768011	33	9
+The Barber Shop	Fatih Cd. 141 D, Meram	3244943	3787598	33	9
+Lucca Shoes	Ulus Cd, Merzifon	3546187	4087519	33	9
+212 Shoes	Kaleönü Sk. 1f, Konya	3248707	3787100	33	9
+Protez shop	Atatürk bulvarı, Hafiz Müezzin Sk, Kütahya	2998817	3942244	33	9
+Ev Shop	Çakmak Cd. No:116, Seyhan	3532574	3698965	33	9
+Showdogs Kennel	Kamışlı Mahallesi 12. Sokak No : 99, Erenler	3039590	4057553	33	9
+Lima Shore	Cengiz Topel Cd. No:2, İskenderun	3615557	3659197	2	9
+Kontör Shop	Palali Suleyman Caddesi, Osmaniye	3625220	3707553	33	9
+Of Uzungöl Shopping	of caykara devlet karayolu üzeri 2.km	4027811	4091643		9
+Mahzen Tekel Shop	Atatürk Bul, Nazilli	2826062	3790860	33	9
+ZOO Pet Shop	Kazım Karabekir Cd. No:37/D, Bornova	2722243	3846477	33	9
+Buegros Coffee Shop	BUEGROS COFFEE SHOP, Çarşı Cd. NO:84, Çanakkale	2640156	4014744	2	9
+Cadde Tekel Shop	Aydın Cad, Söke	2740765	3775569	17	9
+Moda Shoes Ayakkabı	38. Sk. No:27, Marmaris	2827382	3685287	33	4
+The Beaver Coffee Shop	Çıralı Sk No:540/1, Kemer	3047719	3640504	2	9
+Pet Kit Shop	PET KİT PETSHOP, Soğuksu mahallesi toroslar caddesi Çetin apartmanı, Muratpaşa	3067703	3689652	33	9
+Nuh Kids Shoes	Atatürk Cd. 14/A, Kemer	3056090	3659967	33	9
+camel leder shop	Atatürk Caddesi 53, Kemer	3056225	3659835	33	9
+Kadir Batu Shoes	Yeni Mahalle. Dr. Derviş Eroğlu Dörtyol Bulvarı. No: 52/A Batu Apt, Kemer	3055012	3660057	33	9
+Mertkan Pet Shop	100 Yıl Blv 79/B, Muratpaşa	3068562	3688911	33	9
+Seçil Bayrak Showroom	93. Sk. No:3, Muratpaşa	3069792	3689349	33	4
+Köpük Coffee Shop	1326. Sk. 64B, Muratpaşa	3071390	3687539	2	4
+Myra Shopping Center	Kemerağzı Tesisler Caddesi, Kundu, Aksu	3086659	3685782	18	9
+Nihal Pet Shop	Konuksever Mahallesi 819. Sokak İbiloğlu Apt. 35, Muratpaşa	3071148	3690781	33	9
+Çetin Bag Shoes	Barbaros Cd. No:156, Alanya	3210586	3647923	33	9
+Flash Barber SHOP	1116. Sk. Saadet Apt No:23/A, Yenişehir	3461045	3678612	33	9
+Şahbazlar Shopping Center	Çolaklı Turizm Merkezi, Manavgat	3132084	3681696	33	9
+EgeCan Pet Shop	Mithatpaşa Caddesi 792A, Konak	2709884	3840489	33	9
+Shooting Star Bar	Üç Mevsim Cd. No:6, Didim	2727258	3735463		9
+Happy Flower Shop	Atatürk Cd. No:85 - 1, Bodrum	2729633	3710552	33	9
+The Hand Coffee Shop	Atatürk Blv. No:24B, Kuşadası	2725860	3786185	2	9
+Class Pet Shop	türkmen mahallesi turgut özal bulvarı ada modern sitesi, Kuşadası	2727479	3786923	33	9
+Ünsallar Pet Shop	Gaziosmanpaşa Caddesi no:168 Evka-1, Buca	2717935	3839347	33	9
+Cep Shop Iletisim	Ordu Caddesi 149C, Karabağlar	2711382	3839685	33	9
+Mega Show Bar	İzmir Çiğli	2705988	3849365		9
+Naz Pet Shop	1728. Sk. no:20/a, Karşıyaka	2711525	3845704	33	4
+Su Shoe Boutique	7402/8. Sk. No: 24A, Karşıyaka	2710978	3848456	33	4
+B&B Pet Shop	1690. Sk. 105/A, Karşıyaka	2712040	3845947	33	4
+Karadeniz Tekel Shop	Edremit	2692566	3958596	18	4
+Körfez Et Shop	509. Sk. No:6, Edremit	2701950	3959280	33	4
+Agackesen Mobilya Showroom	Şht. Er Hüseyin Dursun Sk, Şarköy	2711388	4061606	33	9
+Barber Shop cihan	1388. Sk. 11/A, Konak	2714193	3843317	33	4
+Hera Pet Shop	Aydın Cd. Ege Moral Apt No: 33/1, Söke	2740605	3775446	33	9
+Kipa Shopping Center	İstasyon Blv. No:1, Efeler	2783947	3784662	33	9
+Zoroğlu Shopping Center	Ramazan Paşa Bulv. Umut Ve Sevgi Yolu 15/A, 0256-2150669, Egemenlik, Efeler	2784597	3784881	33	9
+Patim Pet Shop	Kumludere Cd. No:141/A, Şehzadeler	2742155	3860988	33	9
+Bulvar Tekel Shop	Lüleburgaz	2736395	4140250	17	4
+Koycegiz Pet Shop	Gülpınar mahallesi Atatürk Bulvarı, ibrahim Engin Pasajı No:38, Köyceğiz	2868863	3695946	33	9
+Safari Pet Shop	Mudanya Yolu 9. Km. Korupark Alışveriş Merkezi No:2, Osmangazi	2895838	4025028	33	9
+Cactus Coffee Shop	Şehit Bedir Karabıyık Caddesi 47A, Bandırma	2794551	4034737	2	9
+Panda Pet Shop	Kaşif Acar Cd. No:49, Bandırma	2797262	4035387	33	9
+DORUK Berber SHOP	Pazaryeri Sk. No:2/A, Mustafakemalpaşa	2840909	4003848	33	9
+Gold Shop Muğla	Avcılar Sokak 10A, Menteşe	2836177	3721281	33	9
+Halka Shopping Center	Hasan Gönüllü Bulvarı 4, Merkezefendi	2903485	3777885	19	9
+Uğur Pet Shop	Yeşilkent mahallesi 1953 Sokak 44C, 1 ( İNNOVİA No:2, Esenyurt	2865931	4102069	33	9
+Show Time Kuaför	İşçi Blokları 1524. Sokak No:1 Armağan, 1524. Sk. No:1 Sitesi B Blok, Çankaya	3279885	3989408	33	9
+Show Erkek Kuaförü	Karakol Cad, Karasu	3069149	4109574	33	9
+Fd Hair Shop	Sayfiye Sk. No: 3/1, Bakırköy	2887117	4099311	33	9
+Sedat Barber Shop	Ertekin Cd. 1a1, Büyükçekmece	2853964	4099612	33	9
+Mine Bridal Shop	Uygur Cd. 24/A, Bayrampaşa	2890363	4103531		9
+Dopamine Coffee Shop	Güzel Sebzeci Sk. 28/a, Fatih	2894080	4100709	2	9
+Nevzat Kuyumculuk Showroom	İstanbul Reklam Sitesi, Bab-ı Ali Cd. no:9 Kat:3 D:23, Fatih	2897391	4101016	33	9
+Brothers Barber Shop	9T Galataport AVM, Meclis-i Mebusan Cd. No:8 Üst Kat K1 Blok No:109, Beyoğlu	2898463	4102709	33	9
+Kadıkoy Fujifilm Shop	Mühürdar Caddesi 26A, Kadıköy	2902442	4099008	33	9
+No 14 Barber Shop	Ağabey Sk. No:14, Kadıköy	2902517	4098451	33	9
+Vadistanbul Shopping Mall	Azerbaycan Cd. No: 3/C, Sarıyer	2898673	4110737	19	9
+CSV Karavan Showroom	Csv karavan SHOWROOM, 8461.sokak, Kepez	3075741	3699475	33	9
+Missy Pet Shop	Kalemkar Sk. No:1, Selçuklu	3248739	3788130	33	9
+Modelist Barber's Shop	Ulaşbaba Cd. No:23, Selçuklu	3248988	3788130	33	9
+GM Promil Shop	Vatan Caddesi No:46/B, Banaz	2974385	3873345	33	9
+Dorato Coffee & Shop	Tepebağlar Cd. 14/B, Talas	3555276	3868648	2	9
+Pipetshop Pet Shop	100.YIL İŞÇİ BLOKLARI, 1470. Sk. NO:7-D, Çankaya	3280023	3989685	33	9
+Cem Tekel Shop	Gemlik	2915951	4042361	33	4
+Gemlik Çiçek Shop	Gazhane Cd. no:22, Gemlik	2915490	4043031	33	9
+Semah Müzik Showroom	Çankaya	3287171	3993380	33	4
+Burak Pet Shop	Meydan Sk. no:20, İznik	2972124	4043066	33	9
+No 3 Coffee Shop	1209. Sk. No:12, Gebze	2943473	4079622	2	4
+Origin Coffee and Shop	Bağdat Cad. No:166 /A, Maltepe	2911503	4094178	2	9
+Altın Pet Shop	Bağdat Cad. No:63 D:C, Maltepe	2910073	4095316	33	9
+Otto Coffee Shop	Bağdat Cad. No:15 D:33AG, Maltepe	2909701	4095270	2	9
+Foxy Pet Shop	Çamlıca, Bosna Blv No:63 D:2B, Üsküdar	2907886	4103632	33	9
+Magnolia Shop Kavacık	Özalp Sokağı K Binası No: 3/1, Beykoz	2909617	4109145	2	9
+Çakır Barber Shop	Atatürk Cd. No:32, Başiskele	2992912	4071080	33	9
+Beren Pet Shop	Bağcı Caddesi 13B, Keçiören	3283087	3998427	33	9
+Horoz Coffee Shop	Papatya Sk. 24/A, Adapazarı	3039353	4077889	2	9
+Akcakoca Barber Shop	osmaniye mah. atatürk cad, Karagöz Sk. no:2B, Akçakoca	3113836	4108989	33	9
+Witch Coffee Shop	Kumluk Sk. No:45, Akçakoca	3113748	4109012	2	9
+Ülker Shop Çerkes	Çerkeş	3284592	4082355	18	4
+Ihlamur Mobilya Showroom	Tosya	3404797	4101073	33	4
+Sam-Mo-Di Showroom	İsmet İnönü Blv. no:203 A, Atakum	3627232	4133146	33	9
+Neyzen Tobacco Shop	Atatürk Bl. No:76/A, Atakum	3629940	4132749	33	9
+Mondihome Prestij Showroom	Bahçeci Hoca Blv. Prestij Park Konutları Altı No:29/1C, Onikişubat	3686914	3758286	33	9
+Geek Coffee Shop	Vehbi Dinçerler Cd. No:10/C D:1, Şehitkamil	3733111	3706728	2	9
+The Loyal Barber Shop	Su Yolu Cd. No:102, Şahinbey	3735053	3703029	33	9
+Liberica Coffee Shop	Mahabad Blv, Kayapınar	4015542	3793808	2	9
+Zeynep Aksu Shop Window	İstiklal Sk. No: 33, Bozcaada	2606861	3983578	21	9
+Ceylan Bag & Gift Shop	329. Sokak, Marmaris	2823258	3680040	33	9
+Sedat Bicycle Repair Shop	Gazi Ekrem Kaz Cd. No:14/2, Marmaris	2822524	3679949	33	9
+Pet48 - Pet Shop Marmaris	Eski Datça Yolu No:87, Marmaris	2826178	3685736	33	9
+Bülent's Delicatessen İmport shop	Yerguzlar Caddesi 84C, Fethiye	2911972	3666155		9
+Premium Shop ve Bisiklet Magazasi	PTT Cd. no:9, Finike	3014437	3629797	33	9
+Ado Merkez Showroom Taşköprü	Serik Caddesi 19, Kepez	3076634	3690499		9
+Tuva Akvaryum Pet Shop	Mezitli	3454223	3674632	33	4
+Mixx Point Coffee&Shop	Uğur Mumcu Cd. 133/B, Gazipaşa	3228737	3626456	2	9
+Kerim aktaş barber shop	1936. Sk. 13-15, Yenişehir	3458721	3678461	33	4
+Şirin Dostlar Pet Shop	Abdülhamit Yavuz Cd. No: 29/A, Gaziemir	2712916	3831868	33	9
+Yalıkavak Beykoz Pet Shop	Çökertme Cad. Çınar İş Merkezi No:110 Yalıkavak Yalıkavak Belediye, Bodrum	2729127	3710514	33	9
+Scala Nuova Shopping Center	Liman Cd, Kuşadası	2725504	3786132	33	9
+Mama Store Pet Shop	Şehitler Blv No:60, Karşıyaka	2710172	3846004	33	9
+Gani Gulec Photo Shop	no, 1364. Sk. No:3, Konak	2714019	3842286		4
+Pet Beauty Grooming & Shop	1593 /5 sok TOKİ konutları G Blok 32/C, Bayraklı	2718057	3846169	33	9
+Mention of Woods Cafe & Shopping	Atatürk Bulvarı 131A, Bergama	2716586	3910367	2	9
+Çimen Bambu Show Room	Çelebi Sk. No:81, Nilüfer	2899631	4022036	33	9
+Shoe City Comfort & Kids	Prof. Dr. Hulusi Behçet Caddesi, Yuvam Park Apt No 30A Göztepe, Kadıköy	2905934	4096996	33	9
+SHOW Shoe Care Products	Haramidere Beysan Sanayi Sitesi Dereboyu Caddesi No: 7/1, Beylikdüzü	2868082	4100264		9
+Alpemir Pet Shop Akvaryum	Şehitler Caddesi 13, Esenyurt	2864831	4101712	33	9
+ALDO Shoes - Mall of Istanbul	İkitelli Ziya Gökalp Mah. Süleyman Demirel Cad. No:7 Mall Of, Başakşehir	2880828	4106345	33	9
+A Plus Shopping Mall	Ataköy Plus AVM No:11 D:12a, Bakırköy	2885073	4097849	19	9
+Magnolia Shop Coffee Co Çerkezköy	Narin Cd. No: 9 D:2A, Çerkezköy	2800277	4129840	2	9
+Toyzz Shop Marmara Forum	Marmara Forum Alışveriş Merkezi, Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888530	4099706	33	9
+Wodafone Shop Durak Iletisim	Mecit Sokak 12, Güngören	2887210	4102575	33	9
+Pudding Shop Lale Restaurant	Divanyolu Cd. No:6, Fatih	2897720	4100800	1	9
+Toyzz Shop Forum İstanbul	Forum İstanbul Alışveriş Merkezi Paşa Caddesi No:3 D:B1 22 - 24, Paşa, Bayrampaşa	2889786	4104680	33	9
+Toyzz Shop Vialand AVM	İsfanbul Eğlence ve Yaşam Merkezi, Şht. Metin Kaya Sk. No:11 D:1, Eyüpsultan	2892322	4107397	33	9
+James Black Coffee Shop	Yıldız Posta Cd. No:46, Beşiktaş	2900938	4106475	2	9
+Pati Dünyası Pet Shop	MaviGöl Apartmanı, Kışla Cd. No:42, Burdur	3027727	3771473	33	9
+Nisantasi Men Barber Shop	Ulus Körkadı sokak güzel konutlar sitesi no 2 CA, ulus, Beşiktaş	2902965	4107110	33	9
+Zekeriyaköy Pet Shop Köyiçi	Balaban Çk. No 3, Sarıyer	2902854	4119681	33	9
+Veliogullari Market and Pet Shop	Zümrüt Gülü Sokağı 15A, Sarıyer	2905928	4117304	17	9
+Can Dostum Pet Shop	Postane Sokak 6C, Odunpazarı	3051902	3977019	33	9
+Cups and Pups Coffee Shop	Şht. Nedim Sarı Sk. no:10/ b, Tepebaşı	3045927	3978898	2	9
+Enver Akvaryum PET Shop	Piramit İşhanı 92/1B, Ziyapaşa Blv, Seyhan	3532292	3699152	33	9
+Konak Ceramic Shopping Center	Kızılırmak Cd, Avanos	3483696	3871435	21	9
+Tetra N Caffeine Shop	İşçi Blokları Mahallesi 1516. cadde, 100.Yıl Opet İçi No:50/3, Çankaya	3279720	3989547	2	9
+Ortadoğu Akvaryum ve Pet Shop	Bosna Hersek Cd. 24/A, Çankaya	3281840	3991651	33	9
+Ankara Sens Erotik Shop	Kızılay Mahallesi, Kumrular Caddesi, Menekşe-2 Cd. Münire Koloğlu İş, Çankaya	3284990	3992037		9
+Yunus Park Pet Shop	İncirli Cd. No:149/A, Yıldırım	2908390	4018335	33	9
+Gold Garage Tuning Shop	İstiklal Cd, Gemlik	2915490	4042345	33	9
+Faruk Türünz Oud Shop	Eryılmazlar Sokak 10, Ataşehir	2910745	4096702	33	9
+TC Istanbul PET SHOP	Feyzullah Caddesi 2, Maltepe	2912928	4092786	33	9
+Tırtıl Garden Coffee Shop	İzmit Cd. NO:90, Sapanca	3019115	4069379	2	9
+Ülker Shop Cafe & Restaurant	Özal Bulvarı 18, Pursaklar	3296112	4007571	1	9
+Yunus Akvaryum & Pet Shop	Fatih Cd. No : 27, Sivas	3699398	3973913	33	9
+KoÇ Ayakkabi Shop KarakÖPrÜ	2009. Sk, Karaköprü	3879929	3720752	33	4
+Kulübe Pet Shop & Pet Kuaför	Atatürk Cd. No:107/2, Çanakkale	2639935	4010292	33	9
+Fujifilm Antalya Showroom ve Eğitim Merkezi	Yıldız Apt, Cumhuriyet Cd. 52/B, Muratpaşa	3070181	3688669		9
+Alaşehir Tropikal Akvaryum ve Pet Shop	Atatürk Blv. No : 124, Alaşehir	2851894	3834837	33	9
+Water Shop Su Arıtma Sistemleri	Hürriyet Cd. No:131/B, Bahçelievler	2884017	4100301		9
+Tree Of Life Ceramics and Gift Shop	Dalbastı Sk. No: 13/A, Fatih	2897917	4100556	33	9
+Le Chat Noir Coffee Shop	Şehit Dursun Bakan Sokak 17, Beşiktaş	2900397	4104419	2	9
+Kutahya Grand De Luxe Bridal Shop	Eskişehir Kütahya Yolu Perli Mh. Kütahya, Türkiye ‎ 290 m KD	3000194	3943886		9
+Pendik Tom ve Jerry Pet Shop	Bahçelievler Mahallesi, Şht. Fethi Cd, Pendik	2923284	4088494	33	9
+Istanbul Central Plaza Shopping Center	Demokrasi Cd. No:12, Sultanbeyli	2929528	4095539		9
+Hero Önder Motor Fethiye - Showroom ve Servis	Süleyman Demirel Bulvarı 285A, Fethiye	2915167	3663247	33	9
+Bursa Auto Accessories Shop FK Tuning	Ersan Sk. No:14 D:e, Nilüfer	2893667	4021149	33	9
+Taş Devri Şömine Dogal Tas Showroom	Latife Hanım Sk. 34/A, Pendik	2924251	4088602		9
+Bolu Pet Shop Melis Kuş Evi	Karaçayır mahallesi Hitit Sokak No:28, B 14200, Hitit Sk. No:28, 14200, Bolu	3160685	4072929	33	9
+Davutağa Tekel Gıda Kömür Ofisi Pet Shop	Fevzi Paşa Cd. No:68, Aliağa	2697434	3879976	33	9
+Cadde Av Balık Pet Ürünleri Pet Shop	Kuzuluk Orta Mahalle Ulutaş İş Merkezi No:315/D, Akyazı	3065676	4062796	33	9
+Pati Sokağı Pet Shop & Pet Kuaför & Pet Butik	Turan Mah. Mustafa Piyancı Cad. No:14 zemin1, Nazilli	2833011	3791544	33	9
+EFE GSM ALANYA TELEFONCU Аланья телефонный магазин Phone Shop	Güllerpınarı Mahallesi Yenilmez Caddesi Barış Apartmanı No:18/B, Alanya	3201136	3654536	33	9
+Shoko	Dr. Erkin Cd. No:10a, Kadıköy	2905954	4098575	2	9
+Shot Bar	1453. Sk. No: 14, Konak	2714232	3843729		3
+Perla Shoes	Atatürk Blv. No:62, Çeşme	2630612	3832570	33	9
+Toyzz Shop	Akçay Cd. No:101 Mağaza 1k-022, Gaziemir	2713453	3833775	33	9
+Toyzz Shop	Cevahir Alışveriş Merkezi Büyükdere Caddesi No:22 D:Mağaza, D:365, Şişli	2899287	4106299	33	9
+Toyzz Shop	Viaport Marina AVM Cami Mahallesi Şehitler Caddesi No:17 D:No : Zk 102, Tuzla	2931622	4081651	33	9
+Unal Shoes	Emrah Cd. No:80, Muratpaşa	3070453	3690898	33	9
+shookah lounge	Başak Sk. no:128, Balçova	2703373	3841122		9
+Nokta Shop	Mithatpaşa Caddesi No:22 Balpa İş Merkezi Kat:1 Daire:42, Balçova	2705618	3839492		9
+Mosaic Shop	Gaziler Caddesi 361/a, Konak	2717053	3842528	33	9
+Patron Shoes	Fevzi Çakmak Cd. 50/A, Esenyurt	2869535	4101060	33	9
+Bubblewaffle Shop	Fetih Cd. No:6/a, Bahçelievler	2884338	4099403	2	9
+Mobile Shop	Fatih Cd. No:22/A, Lüleburgaz	2735557	4140639	33	9
+VOOG SHOES	3. Sokak 51, Başakşehir	2879199	4107964	33	9
+Gacco Shoes	Carsi, Aykosan Sanayi Sitesi No: 486, Başakşehir	2879773	4107260	33	9
+Spectra Shoes	4 & Fethi Bey Caddesi Laleli Balabanağa Mahallesi Fatih İstanbul	2895759	4101088	33	9
+Paris Shoes	Emin Sinan Hamamı Sk. No:38/A, Fatih	2896826	4100718	33	9
+Nicoletta Shoe	Mimar Hayrettin Mahallesi, Balipaşa Yokuşu No:20/A, Fatih	2896645	4100716	33	9
+Czg Shoes	Başak Cd, Karatay	3252680	3790038	33	9
+Shoko Kızılay	Selanik Cd No:52 D:C, Çankaya	3285733	3991818	33	9
+Nazlıcan SHOP	2 Nolu Cadde, Gemlik	2915298	4043367	18	9
+Eve Shop	Haydar Aliyev Bulvarı 3, Onikişubat	3692247	3757057		9

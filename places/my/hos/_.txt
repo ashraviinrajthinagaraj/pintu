@@ -1,0 +1,401 @@
+#3_200_10 3_201_10 3_199_12 3_235_8 3_203_6 3_223_4 3_200_12 3_207_2 3_204_4 3_200_11 3_202_5 3_202_6 3_203_5 3_206_10 3_201_9 3_226_6 3_228_8 3_204_5 3_203_4 3_202_9 3_232_11 3_236_11 3_220_3 3_205_4 3_201_8 3_201_7 3_202_7 3_202_8 3_201_11 3_232_12 3_201_12 3_203_7 3_204_6 3_204_7 3_202_10 3_204_12 3_203_9 3_203_11 3_204_8 3_206_3 3_207_3 3_206_2 3_205_3 3_208_3 3_208_2 3_206_4 3_207_4 3_205_6 3_205_7 3_205_5 3_204_11 3_230_7 3_204_10 3_206_5 3_206_6 3_206_7 3_205_11 3_208_5 3_206_8 3_206_9 3_220_2 3_221_2 3_222_2 3_223_2 3_219_3 3_222_5 3_222_4 3_222_3 3_224_4 3_223_5 3_224_5 3_227_8 3_227_5 3_225_4 3_231_10 3_231_11 3_228_4 3_232_10 3_229_9 3_233_11 3_233_10 3_228_9 3_230_10 3_230_9 3_234_11 3_235_11 3_237_8 3_236_10 3_236_9 3_233_12 3_234_13 3_233_13
+Hoshino Coffee	133 New Bridge Rd Chinatown Point, Singapore	10384451	128489	2	9
+Beacon Hospital	1 Jalan 215, Off, Jalan Templer, Petaling Jaya	10163796	309129	5	9
+ReGen Hospital	6 Jalan Bersatu 13/4, Petaling Jaya	10164075	311542	5	9
+Alexandra Hospital	Alexandra Hospital, 378 Alexandra Rd, Singapore	10380129	128655	5	9
+Woodlands Hospital	17 Woodlands Link, Singapore	10379662	142644	5	9
+Wink Hostel	8A Mosque St, Singapore	10384418	128401	4	9
+Hospoda Microbrewery	180 Albert St,  01-19, Singapore	10385089	130394		9
+Maria Hospital	Wisma Maria, Jalan Ngee Heng, Johor Bahru	10375965	146596	5	9
+Tangkak Hospital	JKR2831, Jalan Hospital, Tangkak	10254716	227184	5	9
+Hospital Pekan	Jalan Batu Balik, Pekan	10337865	350189	5	9
+Aurelius Hospital	Lot 1, 3, 5 & 7, Wisma MUIP, Jalan Gambut, Kuantan	10332449	380805	5	9
+Hospital Sarikei	Jalan Rentap, Sarikei	11149300	213296	5	9
+MountMiriam Cancer Hospital	23, Jalan Bulan, Tanjong Tokong	10030085	545889		9
+Penang Adventist Hospital	465, Jalan Burma, George Town	10030522	543224	5	9
+Georgetown Specialist Hospital	12A, Jln Masjid Negeri, George Town	10030360	540244	5	9
+Island Hospital Penang	308, Jln Macalister, George Town	10031377	542201	5	9
+Avisena Specialist Hospital	4 Jalan Ikhtisas, Shah Alam	10152124	307168	5	9
+Columbia Asia Hospital	3, Persiaran Anggerik Eria Bukit Rimau, Shah Alam	10152870	299711	5	9
+Columbia Asia Hospital	Lot 69, Jln 13/6, Petaling Jaya	10163753	311835	5	9
+Columbia Asia Hospital	292 & Lot PT1904, Jln Haruan 2, Rasah	10191750	271051	5	9
+Columbia Asia Hospital	5, Jalan Perwira, Kamunting	10073438	486561	5	9
+Columbia Asia Hospital	Persiaran Afiat, Iskandar Puteri	10363738	147872	5	9
+Hospital Azalea Putrajaya	8 Jalan P8 B/2, Putrajaya	10167976	292503	5	9
+The Good Travelers Hostel	26-1, Jalan Warisan Megah 1/4, Dengkil	10170553	282463	4	9
+CMH Specialist Hospital	lot 3900, Jln Tun Dr. Ismail, Seremban	10193143	273783	5	9
+Pantai Hospital Cheras	1 Jalan 1/96A, Kuala Lumpur	10174077	310258	5	9
+Segar Veterinary Hospital	2, Jalan Manis 3, Kuala Lumpur	10174397	308885	33	9
+Gleneagles Hospital Penang	1, Jalan Pangkor, George Town	10031985	542689	5	9
+TIDO Penang Hostel	100 Jalan Argyll, George Town	10033095	542145	4	9
+Pantai Hospital Manjung	Jalan PPMP 1, Lumut	10067047	421585	5	9
+Traveller Bunker Hostel	no82, Jalan, Persiaran Camelia 4, Tanah Rata	10137517	446986	4	9
+Mount Elizabeth Hospital	Mount Elizabeth Hospital, 3, Singapore	10383550	130530	5	9
+The Brownstone Hostel & Space	139, Jalan Dato Onn Jaafar, Ipoh	10108556	460058	4	9
+St Luke's Hospital	2 Bukit Batok Street 11, Blk C Level 1, Singapore	10374261	134928	5	9
+Mount Alvernia Hospital	820 Thomson Rd, Singapore	10383797	134223	5	9
+Puteri Specialist Hospital	31 Jalan Tun Abdul Razak Susur 5, Johor Bahru	10374229	149065	5	9
+Gleneagles Hospital Medini	2, Jalan Medini Utara 4, Iskandar Puteri	10363560	142647	5	9
+Yishun Community Hospital	Yishun Community Hospital, 2 Yishun Central 2, Singapore	10383725	142375	5	9
+Royal Hostel Singapore	28A Smith St, Singapore	10384435	128230	4	9
+Ren Ci Hospital	71 Irrawaddy Rd, Singapore	10384589	132297	5	9
+Farrer Park Hospital	1 Farrer Park Station Rd,  02-01 Connexion, Singapore	10385401	131255	5	9
+Regency Specialist Hospital	1 Jalan Suria 1/3, Masai	10387254	149790	5	9
+Hashtag Capsule Hostel	63-01, Jalan Austin Heights 8/5, Tebrau	10377843	156286	4	9
+Parkway East Hospital	Parkway East Hospital, 321 Joo Chiat Pl, Singapore	10390915	131526	5	9
+Lee Veterinary Hospital	1844, BDC Lorong G1, Kuching	11035599	150447	33	9
+Signel Hostel, Sinsuran	1st Floor, No. 20-1, Lot 1, Block G, Lorong Sinsuran 3, Kota Kinabalu	11607310	597984	4	9
+Akinabalu Youth Hostel	133, Jalan Gaya, Kota Kinabalu	11607637	598217	4	9
+Hospital Kota Belud	Kota Belud	11642680	634598	5	4
+Optimax Eye Specialist Hospital	223, Jalan Masjid Negeri, Jelutong	10030421	539916	5	9
+KPJ Klang Specialist Hospital	102, Persiaran Rajawali/KU1, Kapar	10146303	306230	5	9
+Hospital Wanita Metro Klang	36, Jalan Pasar, Kapar	10144467	304933	5	9
+Thomson Hospital Kota Damansara	11 Jalan Teknologi 3/9, Petaling Jaya	10157899	314891	5	9
+Columbia Asia Hospital Puchong	Lebuh Puteri, Puchong	10162228	302380	5	9
+KPJ Damansara Specialist Hospital	119, Jalan SS 20/10, Petaling Jaya	10162749	313756	5	9
+Hospital Islam Az-Zahrah	34, Jalan Medan Pb 1, Bandar Baru Bangi	10175414	295980	5	9
+Andorra Women and Children Hospital	19, Jalan Utama Suria Tropika 1, Seri Kembangan	10167811	297439	5	9
+Columbia Asia Hospital Cheras	Lot 33105 & Lot 33106, Jalan Dutamas 1, &, Jalan Suakasih, Cheras	10176202	303108	5	9
+Sungai Long Specialist Hospital	Pt 21147, Persiaran SL 1, Kajang	10179499	303959	5	9
+KPJ Penang Specialist Hospital	570, Jln Perda Utama, Bukit Mertajam	10043433	536920	5	9
+Penawar Klinik & DBM Hospital	No. 16, 18, 20, Jalan Cermai 1, Permatang Pauh	10041035	541326		9
+Pantai Hospital Kuala Lumpur	8 Jalan Bukit Pantai, Kuala Lumpur	10166681	311984	5	9
+Pantai Hospital Sungai Petani	1, Persiaran Cempaka, Sungai Petani	10051324	567271	5	9
+Al Islam Specialist Hospital	85, Jalan Raja Abdullah, Bandar Kuala Lumpur	10170313	316352	5	9
+Gleneagles Hospital Kuala Lumpur	Jalan Ampang, Kuala Lumpur	10173915	316120	5	9
+Columbia Asia Hospital Setapak	No. 1, Jalan Danau Saujana, Setapak	10171808	320122	5	9
+National University Hospital - NUH	National University Hospital, 5 Lower Kent Ridge Rd, Singapore	10378323	129377	5	9
+Veterinary Emergency and Specialty Hospital	232 Whitley Rd, Singapore	10382724	132547	33	9
+Khoo Teck Puat Hospital	90 Yishun Central, Singapore	10383837	142438	5	9
+Mount Elizabeth Novena Hospital	Mount Elizabeth Novena Hospital, 38 Irrawaddy Rd, Singapore	10384406	132222	5	9
+KK Women's and Children's Hospital	100 Bukit Timah Rd, Singapore	10384703	131056	5	9
+Kwong Wai Shiu Hospital	705 Serangoon Rd, Block A,  01-08, Singapore	10385933	131732	5	9
+Putra Specialist Hospital (Melaka) Sdn Bhd	169, Jalan Bendahara, Melaka	10225263	220203	5	9
+Changi General Hospital (CGH)	Eastpoint Mall, 3 Simei St 6, Singapore	10394957	134015	5	9
+St. Andrew's Community Hospital	8 Simei St 3, Singapore	10394885	134171	5	9
+KPJ Kluang Specialist Hospital	PTD 91374, Jalan Saujana Utama, Taman Saujana, Kluang	10333231	202773	5	9
+Pantai Hospital Batu Pahat	9S, Jln Bintang 1, Batu Pahat	10295077	186134	5	9
+KPJ Pahang Specialist Hospital	Jalan Tanjung Lumpur, Kuantan	10333689	379981	5	9
+Gleneagles Hospital Kota Kinabalu	Block A 1, Riverson@Sembulan, Kota Kinabalu	11606451	596809	5	9
+Hospital Queen Elizabeth II	Off Jalan Damai Luyang, Kota Kinabalu	11609378	596642	5	9
+Cube Bed Station Hostel	LOT B10, 91308, Semporna	11861349	447995	4	9
+Columbia Asia Extended Care Hospital	Lot 2, Jalan Baung 17/22, Shah Alam	10150499	304725	5	9
+Salam Shah Alam Specialist Hospital	2, Jalan Nelayan 19/B, Shah Alam	10153522	304924	5	9
+Hospital Pakar An-Nur Hasanah	14 Jalan Medan Pusat 2C, Bandar Baru Bangi	10175359	296002	5	9
+Columbia Asia Hospital Bukit Jalil	No.9, Jalan Jalil Perkasa 7, Petaling	10168727	305829	5	9
+KPJ Damansara Specialist Hospital 2	Bukit Lanjan, Petaling Jaya	10161861	317125		9
+Hospital Pakar Pusrawi Kuala Lumpur	Lot 149, Jln Tun Razak, Bandar Kuala Lumpur	10170998	317105	5	9
+Hospital Sultanah Aminah Johor Bahru	JALAN ABU BAKAR SULTAN, Johor Bahru	10374609	145879	5	9
+Tan Tock Seng Hospital (TTSH)	Tan Tock Seng Hospital, 11 Jalan Tan Tock Seng, Singapore	10384606	132144	5	9
+Westside Vet Emergency & Referral Hospital	86 Serangoon Garden Wy, Singapore	10386494	136441	33	9
+KPJ Pasir Gudang Specialist Hospital	Jalan, Persiaran Dahlia 2, Pasir Gudang	10389568	147690	5	9
+Hospital Raja Perempuan Zainab II	15586, Jalan Kota Bharu - Kuala Terengganu	10224571	612520	5	9
+The Tun Hussein Onn National Eye Hospital	Lot 2, Lorong Utara (B), Petaling Jaya	10163998	310609	5	9
+Ng Teng Fong Hospital Tower B	1 Jurong East Street 21, Singapore	10374539	133378	5	9
+Eagle Eye Centre @ Mt Alvernia Hospital	820 Thomson Road, Medical Centre D,  06-57/58/59/60/61/62 Mount, Singapore	10383766	134159		9
+Citrus Hotel Johor Bahru by Compass Hospitality	16, Jalan Station, Johor Bahru	10376472	146051	4	9
+Ang Mo Kio - Thye Hua Kwan Hospital	17 Ang Mo Kio Ave 9, Singapore	10384037	138391	5	9
+Lau King Howe Hospital Memorial Museum Public Toilet	Jalan Lau King Howe, Sibu	11182181	229117	21	9
+Hospis Malaysia	2, Jalan 4/96, Off Jalan Sekuci, Jln Cheras, Kuala Lumpur	10173624	310432		9
+Island Hostel	737 - 1 - 5, Jalan Sultan Azlan Shah, Bayan Lepas	10029827	533917	4	9
+Hoshino Coffee	Empire Shopping Gallery, Subang Jaya	10158292	308187	2	9
+Hoshino Coffee	2 Orchard Turn,  B3-22, Singapore	10383189	130401	2	9
+Hoshino Coffee	3 Temasek Blvd,   01 - 651, Singapore	10385993	129477	2	9
+Hospital Putrajaya	Pusat Pentadbiran Kerajaan Persekutuan Presint 7, Hospital, Putrajaya	10167404	292954	5	9
+Mingle Hostels	22 Jalan Tun H.S. Lee, Bandar Kuala Lumpur	10169879	314288	4	9
+Bestow Hostel	107, Changkat Thambi Dollah, Bandar Kuala Lumpur	10171208	314042	4	9
+Hospital Ampang	Jalan Pandan Mewah 1, Taman Pandan Mewah, Pandan Indah	10176322	312806	5	9
+IVOR Hostel	No. 3, Jalan IKA Industri Kamunting Aman, Asam Kumbang	10070276	489306	4	9
+Hospital Yan	Yan	10038445	582037	5	4
+Selayang Hospital	Lebuhraya Selayang - Kepong, 68100 Batu Caves, Selangor, Malaysia	10165436	324472	5	9
+Hospital Kampar	Jalan Hospital, Kampar	10115616	431209	5	9
+Hospital Tapah	Jalan Temoh, Batang Padang	10125875	420114	5	9
+Hospital Fatimah	1 Lebuh Chew Peng Loon, Ipoh	10111255	461307	5	9
+Assisi Hospice	832 Thomson Rd, Singapore	10383833	134257		9
+Hospital Pontian	Jalan Alsagoff, Pontian	10338583	149857	5	9
+Camera Hospital	91 Bencoolen St,  01-67 Sunshine Plaza, Singapore	10385065	130078	33	9
+Raffles Hospital	Raffles Hospital, 585 North Bridge Rd, Singapore	10385703	130114	5	9
+ABC Hostel	3 Jln Kubor, Singapore	10385940	130372	4	9
+The Repair Hospital Pte Ltd	ATRIX @, 82 Lor 23 Geylang,  06-12, Singapore	10388165	131671		9
+Hospital Melaka	Jalan Mufti Haji Khalil, Bachang	10226146	221801	5	9
+Hospital Daerah	Jalan Tun Habab, Kota Tinggi	10389934	173531	5	9
+Hospital Machang	Hospital Machang, Jalan Pasir Puteh	10222631	576384	5	9
+Hospital UIAM	Jalan Sultan Ahmad Shah, Kuantan	10330463	383639	5	9
+Hospital Kemaman	Jalan Da' Omar, Cukai	10342056	423197	5	9
+Hospital Dungun	Jalan paka, Kuala Dungun	10341457	475221	5	9
+Hospital Simunjan	Hospital Simunjan, Jalan Gunung Ngeli	11078571	136938	5	9
+Hospital Sentosa	17 Jalan Kuching-Serian	11032874	148198	5	9
+Hospital Sentosa	17 Jalan Kuching-Serian	11033082	147710	5	9
+Sentosa Hospital	Jalan Liu Shan Bang, Kuching	11032925	146392	5	9
+1ACS Hostel	association of churches in sarawak christian ecumenical worship, Kuching	11034418	152177	4	9
+Hospital Saratok	KM 1, Jalan Saratok	11134035	174731	5	9
+Hospital Kapit	Hospital Kapit, Jalan Hospital	11294283	201405	5	9
+Hospital Beaufort	Jalan Kompleks Sukan, Pekan, Beaufort	11574070	535124	5	9
+Hospital Papar	papar	11592370	572652	5	4
+Faloe Hostel	I-50-3, Block i, No 50, 3rd Floor, KK Times Square, Off Coastal, Kota Kinabalu	11606490	596882	4	9
+Vibrant Hostel	22 KK Times Square Boulevard, Kota Kinabalu	11606518	596946	4	9
+Hospital Ranau	Hospital Ranau	11667125	595387	5	9
+Hospital Limbang	Jalan Panduran, Limbang	11501849	476482	5	9
+Halo Hostel	Lot 70, Lorong Berjaya 1, Kota Kinabalu	11607640	597771	4	9
+Hospital Balik Pulau	Balik Pulau	10023286	534998	5	4
+Hospital Seberang Jaya	Jln Tun Hussein Onn, Seberang Jaya	10040797	539452	5	9
+Rembulan Langkawi Hostel	129 Jalan Pantai Cenang, Langkawi	9972899	628877	4	9
+Hospital Shah Alam	&19B, 19A, Jalan Plumbum R7/R, Shah Alam	10148930	306781	5	9
+Hospital Haiwan Banting	56, Jalan Sultan Abdul Samad, Banting	10150784	281493	33	9
+Columbia Asia Hospital	Lot 3582, Block 26, Jalan Tan Sri Ikhwan, Kemena Land District, Bintulu	11308617	323317	5	9
+Columbia Asia Hospital	Lot 1035 – 1039, Jalan Bulan Sabit, CDT 155, Jalan Bulan Sabit, Miri	11400185	441137	5	9
+Moon Eleven Hostel	44-1, Jalan Warisan Megah 1/4, Dengkil	10170610	282462	4	9
+Chinese Maternity Hospital	106, Jln Pudu, Kuala Lumpur	10170479	314573	5	9
+Hospital Tuanku Ja'afar	Jalan Rasah, Seremban	10194473	270935	5	9
+Hospital Rehabilitasi Cheras	Kuala Lumpur	10172899	310527		4
+Hospital Bukit Mertajam	Bukit Mertajam	10046426	535955	5	4
+Hospital Parit Buntar	Jalan Sempadan, Parit Buntar	10048348	513148	5	9
+Hoshun Sushi Kaiseki	54-1, Jalan Medan Setia 2, Kuala Lumpur	10165399	314940	1	9
+EZ Social Hostel	458, Lbh Chulia, George Town	10033292	541997	4	9
+Metro Specialist Hospital	1, Lorong Metro, Sungai Petani	10050986	562878	5	9
+Hospital Kuala Kangsar	Kuala Kangsar	10093195	477316	5	4
+Hospital Sultanah Bahiyah	Km 6, Jln Langgar, Alor Setar	10040733	614762	5	9
+Hospital Alor Setar	Lebuhraya Darul Aman, Alor Setar	10037080	614193	5	9
+Hospital Sungai Buloh	Sungai Buloh	10158373	321911	5	4
+Ipoh Specialist Hospital	26, Jalan Raja Dihilir, Ipoh	10109589	459423	5	9
+Pantai Hospital Ipoh	126, Jalan Tambun, Ipoh	10111967	460330	5	9
+OHANA Specialist Hospital	No 9,11,13-1 &13-2, Jalan Seri Rejang, South, Setapak	10172768	319632		9
+Hospital Slim River	Slim	10140443	383749	5	4
+Hospital Gua Musang	Bandar Baru, Gua Musang	10195699	486028	5	9
+Hospital Kuala Lipis	Kuala Lipis	10205530	418262	5	4
+Outram Community Hospital	10 Hospital Blvd, Singapore	10383559	127779	5	9
+Singapore General Hospital	Blk 3 Basement 1 Hospital Av, Singapore	10383883	128019	5	9
+Beds In Garden Hostel	AA, Lot3435N, Jubilee Park, 30450, Jalan Jubilee, Ipoh	10108616	459587	4	9
+Uncle Ho's Tuckshop	1 Pasir Panjang Rd,  01-06 Labrador Tower, Singapore	10380125	127210	1	9
+Jurong Community Hospital	1 Jurong East Street 21, Tower A, Singapore	10374648	133300		9
+Beat Capsule Hostel	50 Boat Quay, Singapore	10384941	128699	4	9
+Singapore Institute of Hospitality	1 Coleman St,  04-37 The Adelphi, Singapore	10385121	129118	10	9
+Dover Park Hospice	1 Tan Tock Seng Link, TTSH Integrated Care Hub, Singapore	10384634	132331		9
+BEAT. Sports Hostel	290A Jln Besar, Singapore	10385880	131071	4	9
+Gap Year Hostel	322 Lavender St., Kempas Residences, Singapore	10385946	131573	4	9
+Pantai Hospital Melaka	No. 2418-1, KM 8, Jalan Tun Abdul Razak, Ayer Keroh	10228728	223752	5	9
+Hospital Tanah Merah	HOSPITAL TANAH MERAH	10215168	580967	5	9
+Hospital Tengku Anis	Hospital Tengku Anis, Jalan Pasir Puteh	10238791	583435	5	9
+Hospital Sri Aman	Jalan Hospital, Sri Aman	11146228	123371	5	9
+Swanling Hostel Kuching	3, Jalan Green Hill, Kuching	11034857	155555		9
+Hospital Besar Bintulu	Jalan Nyabau, Bintulu	11310114	322970	5	9
+Hospital Umum Sarawak	Jalan Tun Ahmad Zaidi Adruce, Kuching	11033944	154347	5	9
+Sandakan Backpackers Hostel	Lot 108, 1st Floor, Block HS-11, Sandakan Harbour Square	11811854	583848	4	9
+KPJ Selangor Specialist Hospital	Lot 1, Jalan Singa 20/1, Shah Alam	10154079	305721	5	9
+KPJ Seremban Specialist Hospital	Lot 6219 & 6220, Jalan Toman 1, Seremban	10192191	271841	5	9
+Hospital Pakar An-Nur	Jalan Gerbang Wawasan 1, Bandar Baru Bangi	10176453	293276	5	9
+Aurelius Hospital Negeri Sembilan	PT 13717, Jalan BBN 2/1, Nilai	10177312	281182	5	9
+Hospital Serdang, Dewan Bersalin	Serdang, Seri Kembangan	10171904	297703	5	9
+KPJ Kajang Specialist Hospital	Jalan Cheras, Kajang	10178563	299987	5	9
+Hospital Orang Asli Gombak	Gombak	10173104	329227		4
+Berjaya University College of Hospitality	11 West Berjaya Times Square No 1, Jalan Imbi, Kuala Lumpar	10170963	314269	26	9
+Perak Community Specialist Hospital	277, Jalan Raja Permaisuri Bainun, Ipoh	10110034	458161	5	9
+Hospital Sultan Abdul Halim	225, Sungai Petani	10051636	566847	5	4
+Aurelius Hospital Alor Setar	No B-5, Persiaran Bandar Baru Mergong, Jalan Perusahaan 1, Alor Setar	10033260	612582	5	9
+Damai Service Hospital HQ	1st Mile, 109-119, Jln Sultan Azlan Shah, Bandar Kuala Lumpur	10169509	317005	5	9
+Hospital Kuala Kubu Bharu	Kuala Kubu Baru	10165297	356510	5	4
+Mri Suite Selayang Hospital	Selayang Hospital, Batu Caves	10164630	324253	5	9
+Masjid Hospital Besar Ipoh	Jalan Hospital, Ipoh	10109258	460417	5	9
+Hospital Bersar Ipoh 中央医院	Ipoh	10109039	460294	5	4
+KPJ Johor Specialist Hospital	39-B, Jalan Abdul Samad, Johor Bahru	10374155	147595	5	9
+Hospital Permai Johor Bahru	Jalan Persiaran Kempas Baru, Johor Bahru	10370548	152487	5	9
+7 Wonders Capsule Hostel	257 Jln Besar, Singapore	10385825	131013	4	9
+Mahkota Specialist Hospital Melaka	Mahkota Melaka, 3, Jln Merdeka	10225147	218743	5	9
+Klinik Pakar Hospital Jempol	Serting Ilir	10240650	290323	5	4
+KPJ Kluang Specialist Hospital	86000, Jln Saujana Utama, Kluang	10327488	201310	5	9
+Wad6 Kenanga Hospital Besut	Jerteh	10249277	572920	5	4
+KPJ Perdana Specialist Hospital	PT 37 & 600 Dan Lot 684 (Level 1,2&3), Seksyen, 14, Jalan Bayam, Kubang Kerian	10224376	612159	5	9
+Hospital Sultanah Nur Zahirah	Jalan Sultan Mahmud, Batu Buruk	10315078	532489	5	9
+Prima B&B Backpackers Hostel	Prima Square, Lot 97, Block 11, Lor Prima 1, Batu 4, Jalan Utara, Sandakan	11807449	585724	4	9
+Hospital Sultan Abdul Aziz Shah	Persiaran Mardi - Upm, Seri Kembangan	10171779	298008	5	9
+KPJ Kuala Selangor Specialist Hospital	No. 1, Jalan Peninsula Tanjung, Kuala Selangor	10125680	334496	5	9
+KPJ Ampang Puteri Specialist Hospital	1, Jln Memanda 9, Ampang	10175166	316012	5	9
+Nippon Medical Care, Gleneagles Hospital	6a Napier Road  03-31, Gleneagles Hospital, Annexe Block, Singapore	10382008	130773	6	9
+Hospital Baru Sri Aman, Sarawak	Jalan Bayu Sri Aman	11145736	122870	5	9
+Klinik Pakar Pergigian Hospital Sarikei	Jalan Rentap, Sarikei	11149326	213320	6	9
+Blood Bank of Sarawak General Hospital	Parking lot, 27, Lorong Tun Ahmad Zaidi Adruce 26, Kuching	11033945	154474		9
+Klinik Pakar Urologi & Nefrologi Hospital Selayang	Lebuhraya Selayang - Kepong, Batu Caves	10164750	324235	5	9
+KPJ Bandar Dato' Onn Specialist Hospital	2, Jalan Bukit Mutiara, Tebrau	10374019	154403	5	9
+Gloria Jean's Coffees Regency Specialist Hospital	Regency Specialist Hospital, Masai	10387260	149806	5	9
+East Lodge Hostel(my second house)	605 E Coast Rd, Singapore	10391658	131004	4	9
+Hospital Wanita Dan Kanak-Kanak Sabah Emergency Department	Kota Kinabalu	11611969	601400		4
+Wad 9 - Hospital Pakar Sultanah Fatimah , Muar, Johor	Muar	10257780	205632	5	4
+Hoshino Coffee	Gurney Plaza, 170 Persiaran Gurney, George Town	10030999	543763	2	9
+Hoshino Coffee	78 Airport Blvd., B1-260, Singapore	10398925	136008	2	9
+Hospital Serdang	Jalan Puchong, Seri Kembangan	10171767	298084	5	9
+Hospital UMRA	14 Jalan Bola Tampar 13/14, Shah Alam	10154000	308288	5	9
+NCI Hospital	PT 13717, Jalan BBN 2/1, Nilai	10177306	281182		9
+Coral Hostel	99-101 King St, George Town	10033897	541683	4	9
+Hospital Kulim	Jalan Mahang, Padang China	10057394	539153	5	9
+The Host Hotel	5-1, Jalan Dato Tahwil Azar, Ipoh	10108366	459219	4	9
+Hospital Sik	Cepir Sik, Jalan Hospital	10072820	581119	5	9
+Richiamo Hospital	Puncak Alam	10145105	321000	2	4
+Hospital Gerik	Hospital Gerik, Jalan Intan	10112770	542915	5	9
+Frasers Hospitality	Alexandra Point, 438 Alexandra Rd, Singapore	10380209	127722	4	9
+Meadows Hostel	7 Hamilton Rd, Singapore	10386075	131130	4	9
+Bachok Hospital	Gunong	10235816	600640	5	4
+Hospital Tumpat	Hospital Tumpat, Jalan Kelaburan	10215749	619030	5	9
+Hospital KCDC	A37, Jalan Dato Lim Hoe Lek, Kuantan	10332442	382204	5	9
+Hospital Lundu	Jalan Seketi, Lundu	10985306	167547	5	9
+Hospital Kanowit	Jalan Kanowit/Durin	11215147	210172	5	9
+Hospital Tawau	Hospital Tawau, Peti Surat 67, Jalan Tanjung Batu	11787922	424922	5	9
+Kudat Hospital	Peti Surat 22, Kudat	11683787	690907	5	9
+Penang General Hospital	Jalan Residensi, George Town	10031126	541679	5	9
+Hospital Wanita Metro	33, 35, 37 & 39, Jalan Rhu 1, Kuala Selangor	10127612	331547		9
+Hospital Azalea Putrajaya	8 Jalan P8 B/2, Putrajaya	10168422	293768	5	9
+Sunshine Bedz Hostel	63B, Jln Sultan Ismail, Bandar Kuala Lumpur	10171101	314712	4	9
+Hospital Pantai Indah	No. 1, Jalan Perubatan 4, Pandan Indah	10175092	312791	5	9
+Hospital Sungai Bakap	Seberang Perai Selatan, Sungai Jawi	10049717	521970	5	9
+Hospital Kuala Nerang	Hospital Kuala Nerang, 06300, Kuala Nerang, Belimbing Kanan	10060935	625224	5	9
+Hospital DBM Pusrawi	22 Jalan Pekaka 8/3, Petaling Jaya	10157575	317487		9
+Wellvest Youth Hostel	231e-231f,Jalan Merpati, off Jalan Raja Laut, Jln Sultan Ismail, Bandar Kuala Lumpur	10169352	316128	4	9
+Futura Boutique Hostel	259 Outram Rd, Singapore	10383488	128503	4	9
+FSH Specialists Hospital	3 Jalan Dato Seri Ahmad Said, Ipoh	10108671	460012	5	9
+Hosanna Dental Surgery	123 Lorong 1 Toa Payoh  01-515 Block 123, Singapore	10384610	133860	6	9
+The Hive Singapore Hostel	624A Serangoon Rd, Singapore	10385879	131576	4	9
+Hospital Sultan Ismail	jln persiaran mutiara emas utama,taman mount austin, Johor Bahru	10379043	154653	5	9
+Pelangi Capsule Hostel	26a Jalan Perang, Johor Bahru	10377391	148162	4	9
+Sengkang Community Hospital	1 Anchorvale St, Singapore	10389121	139646	5	9
+SALAM Specialist Hospital	Lot 4075, Lot, 4075, Jalan Engku Sar, Kuala Terengganu	10313927	532592	5	9
+Kuching Specialist Hospital	Kuching	11037842	151787	5	4
+Kemena Pacific Hospital	26 Jalan Kidurong, Bintulu	11308617	323317	5	9
+Hospital Nukleus Labuan	hospital labuan, Labuan	11523057	531104	5	9
+Hospital lawas baru	Jalan Hospital, Lawas	11540385	485345	5	9
+Hospital Duchess of Kent	90000 Sandakan, Sabah	11810300	585899	5	9
+Geriamed Subacute Hospital Care	473, Jalan Burma, George Town	10030360	543321	6	9
+Adventist Hospital Community Health	465 Jalan Burma, George Town	10030505	543212	5	9
+KPJ Perlis Specialist Hospital	No. 77, Jalan Dato Wan Ahmad, Seriab	10018640	643322	5	9
+Pantai Hospital Laguna Merbok	1, Lorong BLM 1/10, Sungai Petani	10049459	568310	5	9
+Kuaters hospital shah alam	Jalan Hospital, Shah Alam	10148992	307279	32	9
+Columbia Asia Hospital - Klang	Jalan Mahkota 1 / KU 2, Mutiara Bukit Raja 2, KM2 off Jalan Meru, Shah Alam	10144613	308591	5	9
+INTI School of Hospitality Subang	1 jalan subang utama, Subang Jaya	10159217	307381	11	9
+Daehan Rehabilitation Hospital Putrajaya	Two IOI Square, IOI Resort City, Dengkil	10170522	297043	5	9
+SALAM Senawang Specialist Hospital	234-243, Jalan Lavender Heights 2 Lavender Business Square, Ampangan	10200073	271245	5	9
+Hospital Tuanku Ampuan Najihah	KM 3, Jalan Melang, Ampang Tinggi	10223158	273323	5	9
+Hospital Orang Asli Gombak	24 Jalan Desa Gombak 4, Setapak	10174112	310137	5	9
+Klinik Pakar Hospital Ampang	Kafetaria Hospital Ampang, 3 Jalan Pandan Mewah, Pandan Indah	10176357	312775	5	9
+Wad 8A, Hospital Ampang	Pandan Indah	10176427	312819	5	4
+Sekolah Dalam Hospital PPUM	Aras 7, Jabatan Pediatrik, Kompleks Kesihatan Wanita & Kanak-Kanak, Kuala Lumpur	10165350	311256	5	9
+sekolah menengah kebangsaan hosba	Lebuhraya Utara Selatan, Husba	10042581	636832	10	9
+Hospital Uitm Puncak Alam	Puncak Alam	10145134	321047	5	4
+Danish House Student Hostel	1441, Jln Seksyen 1/4, Kampar	10113494	432895	4	9
+Hospital Pakar Wanita Sarmukh	167, Jalan Genting Kelang, Setapak	10171132	319405	6	9
+Klinik Pakar Hospital Jeli	Jeli	10184422	570099	5	4
+Columbia Asia Hospital Tebrau	G Floor, Beside Auto Pay Machine, 5,Kota, Persiaran Southkey 1, Johor Bahru	10376579	149973	5	9
+Beary Best Hostel Chinatown	16 Upp Cross St, Singapore	10384525	128408	4	9
+Hospital Tengku Ampuan Afzan	Kuantan	10332154	380007	5	4
+KPJ Kuching Specialist Hospital	Lot 18807, Block 11 Muara Tebas Land District, Jalan Stutong, Kuching	11036585	150601	5	9
+Riam Technology Institute Hostel	Lot 1305, Mile 3.5 Jalan Riam, Miri	11399213	435263	11	9
+Nurses Home Hospital Miri	Miri	11400144	437440	4	4
+KPJ Miri Specialist Hospital	Link Road, Lot 8836, (Part of Lot 6183 and 6186), Block 11 Kuala, Miri	11403415	444803	5	9
+Hospital Mesra Bukit Padang	PS 11342, Bukit Padang, Kota Kinabalu, Sabah	11610524	594982	5	9
+KPJ Sabah Specialist Hospital	Lot No.2, Off, Jalan Damai, Kota Kinabalu	11609361	596681	5	9
+Wad Obstetrik 2D Hospital Putrajaya	Hospital Putrajaya	10167342	293017	5	9
+Klinik Kardiologi & Kardiotorasik Hospital Serdang	Hospital, Seri Kembangan	10172089	297655	5	9
+Negeri Sembilan Chinese Maternity Hospital	Lot 3900, Jalan Tun Dr Ismail, Seremban	10193119	273767	5	9
+Hospital Pakar Kanak Kanak UKM	Jalan Yaacob Latif, Kuala Lumpur	10172351	310088	5	9
+Block D, Hospital Besar Melaka	Jalan Hospital, Bukit Baru	10226176	221988	5	9
+Hospital Alor Gajah - Kluster Melaka	Hospital Alor Gajah, Kelemak	10220125	239558	6	9
+KPJ Batu Pahat Specialist Hospital	1, Jalan Mutiara Gading Utama, Batu Pahat	10299134	186821	5	9
+KPJ Bandar Maharani Specialist Hospital	73-1, Jln Stadium, Muar	10256734	203591	5	9
+Putra Specialist Hospital Batu Pahat	1, Jln Peserai, Batu Pahat	10292236	185799	5	9
+Jab. Kecemasan & Trauma Hospital Segamat	Km6 Jalan Genuang, Segamat	10285866	249315	5	9
+Hospital Sultan Haji Ahmad Shah Temerloh	Jalan Maran, Perak	10245154	345323	5	9
+Pusat Pendermaan Darah Hospital Melaka (melakabloodbank)	Jalan Mufti Haji Khalil, Bukit Baru	10226124	222074		9
+Emergency and Trauma Department, Sultanah Maliha Hospital, Langkawi	Ulu Melaka	9979678	632583		4
+Jabatan Kecemasan dan Trauma Hospital Tengku Ampuan Rahimah	Jalan Langat, Klang	10144099	301947		9
+Pusat Derma Darah Hospital Raja Perempuan Zainab II	18, Jalan Hospital, Kota Bharu	10224420	612509		9
+Hoshino Coffee	101 Thomson Rd,  02-06/07, Singapore	10384366	131748	2	9
+Hoshino Coffee	68 Orchard Rd,  03-84, Singapore	10384544	130012	2	9
+Hostel Shorubber	Jejawi	10023059	644218	4	3
+Hospital Banting	Banting	10150274	280282	5	3
+Cyberjaya Hospital	Cyberjaya	10163139	292053	5	3
+Assunta Hospital	Hospital Assunta Jalan Templer Seksyen 4, Petaling Jaya	10164533	309349	5	9
+Hoshino Coffee Malaysia	15 Lingkaran Syed Putra, Bandar Kuala Lumpur	10167645	311812	2	9
+Hospital Jitra	Jalan Changlun, Jitra	10041874	627899	5	9
+Hospital Baling	Baling, Jalan Hospital	10092586	567835	5	9
+Host Events Pte Ltd	9 Mohamed Sultan Rd,  02-01, Singapore	10384184	129385		9
+CRAWFURD HOSPITAL	19 ADAM ROAD Singapore 289891	10381332	132680	5	9
+Woodlands Hospital	11 Woodlands Cir, Singapore	10380003	144263	5	9
+JoyFor Hostel	135 Geylang Rd, Singapore	10387401	131114	4	9
+Hostel Maruwa	Malaysia, Melaka	10225509	222700	4	9
+Saramo Hostel	221 Jalan Abell, Kuching	11035516	155668	4	9
+Hospital Dalat	Fasa 1, Dalat	11194640	274475	5	9
+Hospital Mukah	"Jalan Haji Mohamed Pauzi, Mukah"	11207748	290197	5	9
+Hospital Sipitang	Sipitang	11556198	509721	5	3
+Hospital Labuan	Jalan Mohammad Salleh, Labuan	11523040	531113	5	9
+RIPAS Hospital	Bandar Seri Begawan	11493117	489212		3
+Hospital Wanita Metro	22, Jalan Emas 1, Banting	10153117	282262		9
+Female Hostel , KPJUC	KPJ Healthcare University College, Nilai	10177438	278112	4	9
+Hinggap Backpacker Hostel	Jalan Titi Panjang, Lumut	10063443	423610	4	9
+Hospital Changkat Melintang	"Hospital Changkat Melintang, Lambor Kanan"	10091063	431292	5	9
+Route Five Hostel	Level 1, 205, Jalan Pasir Penambang, Kuala Selangor	10125193	334910	4	9
+OSS Backpackers Hostel	9 Hamilton Rd, Singapore	10386081	131135	4	9
+Hosanna Anglican Church	21A, Jalan Gaya 1, Ulu Tiram	10379997	156225	9	9
+Hospital Tanah Merah	HOSPITAL TANAH MERAH	10214999	580000	5	9
+Hospital Kuala Penyu	Hospital kuala penyu	11558539	556094	5	9
+Ho's Dental Surgery	7185 Lorong 2, Miri	11403931	445142	6	9
+Hospital Membidai Labuan	Jalan Tg. Teras, Labuan	11526439	528711	5	9
+Hospital Lahad Datu	Jalan Silam, Lahad Datu	11831434	502742	5	9
+Picu Hospital Pulau Pinang	Jalan Utama, George Town	10030994	541582	5	9
+Bed Attitude Hostel Cenang	NO. 1, 1ST FLOOR, CENANG VIEW HOTEL, Jalan Pantai Chenang, Langkawi	9973019	628609	4	9
+Male Hostel Top Glove	Jalan Meru, Kapar	10144714	313007	4	9
+Selgate Specialist Hospital Sepang	Lot 5244, Jalan Salak Jenderam, Sepang	10174980	280512		9
+INTI Hostel Block A	Road in INTI UC Hostel, Nilai	10175903	281171	4	9
+UPM Hospital Veterinar Universiti	Universiti Putra, Dengkil	10170955	297457	5	9
+Klinik Oftalmologi Hospital Serdang	Seri Kembangan	10172137	297642	5	3
+Hospital Tengku Ampuan Jemaah	Jalan Hospital, Sabak Bernam	10098909	375963	5	9
+Jabatan Forensik Hospital Kulim	Padang China	10057397	539171	5	3
+Perak Community Specialist Hospital	277, Jalan Kampar, Ipoh	10108411	458739	5	9
+Klinik Nefrologi Hospital Taiping	Jalan Taming Sari, Taiping	10073297	485170	5	9
+Wad 18 • Hospital Taiping	Taiping Hospital, Jalan Taming Sari	10073399	485189	5	9
+Jabatan Radiologi Hospital Taiping	Taiping	10073650	485124	5	3
+Masjid Hospital Sungai Buloh	Jalan Hospital, Sungai Buloh	10159713	321841	9	9
+KPJ Ipoh Specialist Hospital	26, Jalan Raja Dihilir, Ipoh	10109596	459437	5	9
+Kuarters Hospital Kuala Lumpur	Lorong Raja Muda, Bandar Kuala Lumpur	10170571	316991	5	9
+Naluri Women & Children Hospital	94 Jalan Wangsa Delima 6, Setapak	10174347	319889	5	9
+Sultanah Hajjah Kalsom Hospital	Jalan Al Sultan Abdullah, Tanah Rata	10139123	446670	5	9
+RedDoorz Hostel Kallang MRT	77 Geylang Rd, Singapore	10387282	131072	4	9
+Bright Vision Community Hospital	5 Lrg. Napiri, Singapore	10387796	137192	5	9
+Hoseh Huat Seafood Restaurant	No18, 20, 22, Jalan CU 2, Taman Cheng Utama, Bertam	10222224	226005	1	9
+Jabatan Radiologi Hospital USM	15200 Kota Bharu, Kelantan, Lundang	10228073	609940	5	9
+Hospital Sultan Ismail Petra	Kuala Krai	10222505	549730	5	3
+Timurbay Beachfront by Perfect Host	Timurbay Beachfront by Perfect Host Jalan Kuantan - Kemaman Balok	10336438	390241	4	9
+Emergency and Trauma Hospital Sibu	KM 5 1/2, Jalan Ulu Oya, Sibu	11189143	229739		9
+Sarang Hostel Kota Kinabalu	40 Jalan Coastal, Kota Kinabalu	11606509	596952	4	9
+A&E Department Miri Hospital	Jalan Cahaya, Miri	11400006	437502	5	9
+Jabatan Kecemasan & Trauma Hospital Ampang	Pandan Indah	10176360	312897	5	3
+Hospital Universiti Tunku Abdul Rahman	Jalan Hospital UTAR, Kampar	10113449	433527	5	9
+Beary Best Hostel Kampong Glam	64 Arab St, Singapore	10385929	130114	4	9
+Specialist Women's Hospital & Fertility Center	14 Jalan Rosmerah 3/2, Johor Bahru	10379649	153319	5	9
+Hospital Enche' Besar Hajjah Khalsom	Jalan Kota Tinggi, Kluang	10334801	200726	5	9
+Klinik Ibu Dan Anak Hospital Bau	Bau	11014295	142946	5	3
+Emergency Hospital Besar Sri Aman	Sri Aman	11146255	123415	5	3
+Nasi Kak Vogue Jalan Hospital	Nasi Kak Vogue/ wok, Jalan Hospital, Kuching	11034324	156768		9
+Unit Kecemasan Dan Trauma Hospital Kunak	Kunak	11823188	467768	5	3
+Citin Hotel Masjid Jamek by Compass Hospitality	33, Jalan Melayu, City Centre, Wilayah Persekutuan Kuala Lumpur	10169598	315114	4	9
+Klinik Pakar Orthopedik Hospital Seberang Jaya	Hospital Seberang Jaya	10040762	539343	5	9
+Spot On 89926 City Hostel Ipoh	41, Persiaran Kidd, Ipoh	10107368	459188	4	9
+Jabatan Farmasi , Hospital Sultan Abdul Halim	Jalan Lencong Timur, Sungai Petani	10051781	566939	5	9
+JB Specialist Hospital Endoscopy and Surgical Center	38, Jalan Ros Merah 3/2, Johor Bahru	10379691	153374	5	9
+Jabatan Kecemasan dan Trauma Hospital Kuala Krai	Kuala Krai	10221987	550592	5	3
+Gloria Jean's Coffees Avisena Specialist Hospital DEMC	4 Jalan Ikhtisas, Shah Alam	10152386	307196	2	9
+Wad 7C Hospital Cancelor Tuanku Muhriz UKM	7th Floor Hospital UKM, Kuala Lumpur	10172514	309814	5	9
+KL Skyline Hostel & Rooftop Infinity Sky Pool	Panda Residences at Regalia, 2 Jalan Sultan Ismail, Bandar Kuala Lumpur	10171078	314728	4	9
+KL Skyline Hostel & Rooftop Infinity Sky Pool	Panda Residences at Regalia, 2 Jalan Sultan Ismail, Bandar Kuala Lumpur	10170403	315782	4	9
+Putih Hostel	Lot 66851, Jalan Telok Kapas, Kapar	10139940	305261	4	9
+Restoran Hosanna	Subang Jaya	10159345	306789	1	3
+Hospimart Shoppe	Jalan Cahaya Lopeng, Miri	11400020	437483	5	9
+Hospital Taiping	Jalan Taming Sari, Taiping	10073589	485144	5	9
+Masjid Hosba	Mukim Hosba, Husba	10042252	635773	8	9
+Bentong Hospital	Jalan Padang, Bentong	10190549	352525	5	9
+Woodlands Hospital	17 Woodlands Link, Singapore	10380897	145137	5	9
+Klinik Hosanna	42, Jalan Cantik 1, Ulu Tiram	10380022	158003	5	9
+Hospital Segamat	6 Jalan Genuang, Segamat	10283926	249371	5	9
+Co.living Hostel	13 Jalan Kiulap, Bandar Seri Begawan	11492151	490875	4	9
+Hospital UMS	Jalan UMS, Kota Kinabalu	11613818	603375	5	9
+Jiran Hostel	50, Jalan Gaya, Kota Kinabalu	11607899	598744	4	9
+Hospital Beluran	Beluran	11755509	589298	5	3
+MAHSA Specialist Hospital	Jln SP 1/3, Jenjarom	10157606	295313	5	9
+Hospital Bersalin Raziff	33, 35, 37 & 39, Jalan Sri Sarawak 20A, Taman Sri Andalas, Klang	10144083	301553	5	9
+Illuminate Boutique Hostel	9, Jln Maharajalela, Bandar Kuala Lumpur	10169945	313827	4	9

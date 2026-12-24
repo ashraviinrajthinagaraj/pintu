@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_54_76 3_54_74 3_58_81 3_58_82 3_57_81 3_57_82 3_53_77 3_79_81 3_78_81 3_54_75 3_65_79 3_53_78 3_55_83 3_53_79 3_52_80 3_56_79 3_58_80 3_57_76 3_59_80 3_53_83 3_55_79 3_55_80 3_60_81 3_72_82 3_76_81 3_56_74 3_78_82 3_55_75 3_52_79 3_52_81 3_65_82 3_53_82 3_55_82 3_56_80 3_73_81 3_53_81 3_61_73 3_58_77 3_59_73 3_58_75 3_88_79 3_55_77 3_64_82 3_69_77 3_55_74 3_56_73 3_57_73 3_55_73 3_70_73 3_59_72 3_58_73 3_71_81 3_62_73 3_72_73 3_58_72 3_60_72 3_56_75 3_55_81 3_70_76 3_63_81 3_67_81 3_68_78 3_66_79 3_59_81 3_80_79 3_69_73 3_77_74 3_76_76 3_84_77 3_54_77 3_57_80 3_69_74 3_54_78 3_75_82 3_63_73 3_64_72 3_65_72 3_64_73 3_56_82 3_65_73 3_66_72 3_74_74 3_67_72 3_68_72 3_68_73 3_62_82 3_71_74 3_74_82 3_70_74 3_71_72 3_79_74 3_55_76 3_69_81 3_55_78 3_61_81 3_58_76 3_61_75 3_78_73 3_76_80 3_60_79 3_75_74 3_86_79 3_54_81 3_71_73 3_86_76 3_78_77 3_64_83 3_62_77 3_54_79 3_54_80 3_65_75 3_61_77 3_80_75 3_73_72 3_57_77 3_56_76 3_54_82 3_57_78 3_73_82 3_56_78 3_71_83 3_78_80 3_58_79 3_57_75 3_81_82 3_68_83 3_64_75 3_54_83 3_86_81 3_74_79 3_63_82 3_61_79 3_59_78 3_67_82 3_66_80 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_62_75 3_63_74 3_65_76 3_60_76 3_59_76 3_72_74 3_58_78 3_62_76 3_62_78 3_63_76 3_64_79 3_60_78 3_60_77 3_77_75 3_70_82 3_80_76 3_64_76 3_66_74 3_65_74 3_68_75 3_73_80 3_67_75 3_65_77 3_67_76 3_68_76 3_69_75 3_79_82 3_73_75 3_70_77 3_71_75 3_71_77 3_81_75 3_65_80 3_68_77 3_67_77 3_69_78 3_68_79 3_70_79 3_80_73 3_67_79 3_84_82 3_69_79 3_63_80 3_78_75 3_60_82 3_60_80 3_59_82 3_67_83 3_69_82 3_62_80 3_64_80 3_80_77 3_68_81 3_61_82 3_62_81 3_75_81 3_65_81 3_68_82 3_71_82 3_72_72 3_72_71 3_74_73 3_71_80 3_72_80 3_72_76 3_72_75 3_72_81 3_72_78 3_73_73 3_73_74 3_74_75 3_74_80 3_73_76 3_74_81 3_70_81 3_73_79 3_66_82 3_76_74 3_79_77 3_75_73 3_76_73 3_74_78 3_75_76 3_76_78 3_82_74 3_76_75 3_75_75 3_77_78 3_77_77 3_77_76 3_78_76 3_81_74 3_78_79 3_79_79 3_77_81 3_82_75 3_75_80 3_66_83 3_69_83 3_70_84 3_70_83 3_81_77 3_82_76 3_79_80 3_77_82 3_80_80 3_80_81 3_82_81 3_82_82 3_83_77 3_82_77 3_82_79 3_84_76 3_83_74 3_84_74 3_83_80 3_85_78 3_86_78 3_86_77 3_83_82 3_88_77 3_83_81
+Beyaz Fırın	Operatör Cemil Topuzlu Cd. No:21, Kadıköy	2905017	4097283	33	9
+Beyaz Fırın	Yener Sk. No:9, Kadıköy	2907053	4096412	33	9
+Beyaz Fırın	Büyükdere Cd. No:185, Şişli	2901133	4107844	33	9
+Beyaz Fırın	Plaj Yolu Sk. No:18 D:18, Kadıköy	2908036	4095679	33	9
+Fire Pansiyon	Kemer	3047663	3642218	4	4
+Fırat Kitabevi	Fırat Kitapevi, Ulvi Başman Sk. No: 30/A, Karşıyaka	2711728	3845520	33	9
+Mahkeme Fırını	Krisral Park Altı D:98/2U, Nilüfer	2898663	4021225	33	9
+Fırat Pastanesi	Mescit Sk, Çatalca	2846235	4114201	33	9
+Muntaş Fırın	Fatih Cd. No17, Lüleburgaz	2735394	4140715	33	9
+Arı Fırın	No:, 311. Sk. 1 B, Mamak	3289652	3992653	33	4
+Firuze İKSV	Nejat Eczacıbaşı Binası Sadi Konuralp Caddesi No: 5, Şişhane, kat 6, Beyoğlu	2897191	4102831	1	9
+Firuzende Galata	Anemon Galata Hotel, Büyük Hendek Cd. No:5 D:5. KAT, Beyoğlu	2897394	4102574	1	9
+Kovan Firin	Beşiktaş Cd. No:27	2900453	4104182	33	9
+Kovan Fırın	Büyükdere Cd. 15A, Şişli	2898924	4106248	1	9
+Firuze Cafe	Acıbadem Cd. No:104/21-22, Kadıköy	2903931	4099995	2	9
+Kireçburnu Fırını	no Sarıyer, Haydar Aliyev Cd. No:48	2904527	4114851	33	9
+Kafes Firin	Dumlupınar Blv. No:122, Çankaya	3279004	3990924	33	9
+Eyüpoğlu Fırın	Tunus Cd No:9, Çankaya	3285606	3991205	33	9
+Şirin Fırın	4. Cad. 12f, Osmangazi	2908826	4024709	33	9
+Unuvar Fırın	Emin Ali Paşa Cd. 18-C, Kadıköy	2908515	4096288	33	9
+Saatli Fırın	Emin Ali Paşa Cd. No:96, Kadıköy	2909397	4095880	33	9
+Güleryüzler Fırın	Saip Molla Cd. No:5a, Beykoz	2909566	4111613	33	9
+Ahlat Fırın	Mahallesi, Orhan Kemal Cd. 93/A, Altındağ	3293890	3996964	33	9
+Karainci Fırın	Kademci Sk. No:5/1, Sinop	3514958	4202735	1	9
+Ceyhanoğlu Tarihi Fırın	Değirmenci, Cumhuriyet Cd. No:15, Uzunköprü	2668534	4126908	33	9
+Cadde Fırın&Cafe	Zeki Plaza, Atatürk Blv. No: 96/A, Konyaaltı	3064150	3687265	33	9
+Ülkü Fırın Konyaaltı	Atatürk Bul, Başak Apt No:52/C-D, Konyaaltı	3064650	3687797	33	9
+Harmoni Fırın & Patisserie	Hastane Cd. No: 6, Manavgat	3144145	3678783	33	9
+Basel Fırın & Cafe	Abdülhamit Yavuz Cd. No:11, Gaziemir	2712722	3832043	33	9
+Gümüşlük Fırın Pastane	Bodrum	2723548	3705416	33	4
+Kent cafe fırın	15018 sokak, Edremit	2701143	3959019	33	9
+Bizim Fırın & Cafe	Yüzbaşı İbrahim Hakkı Cd, Bayraklı	2717887	3846330	33	9
+Töngül Pide Fırını	Ödemiş	2796885	3822861	1	4
+Nevale Pasta & Fırın	Uğur Mumcu Blv. No:56 D:C, Nilüfer	2892550	4022031	33	9
+Nevale Pasta & Fırın	Zafer Plaza AVM, Şehreküstü Mahallesi, Cemal Nadir Caddesi, No: 28, Osmangazi	2905938	4018729	33	9
+Nevale Pasta & Fırın	Akpınar Cd. No: 7H, Nilüfer	2899828	4020780	33	9
+Abdal Simit Fırını	5. Fırın Sokak Tuzpazarı Abdal Caddesi No:12, 12. Fırın Sk. No:2, Osmangazi	2906806	4018706	33	9
+Elma Sıcak Fırın	Yunus Emre Cd. no104, Büyükçekmece	2854284	4102317	33	9
+Pilita Fırın Cafe	Pınar Blv No:26, Kapaklı	2798153	4132122	33	9
+Firinci Buyukyali Fisekhane	Büyükyalı konutları, Fişekhane Kazlıçeşme Kennedy Caddesi N Blok, Zeytinburnu	2890698	4098407	1	9
+Sirin Firin Bakery	Büyük Hendek Cd. No:16/A, Beyoğlu	2897341	4102631	33	9
+Beyaz Fırın Kadıköy	Yasa Cd. No:23, Kadıköy	2902475	4099084	33	9
+But First Coffee	Feriköy Fırın Sok. 5/9, Şişli	2898154	4105636	2	9
+Beyaz Fırın Etiler	Etiler Nispetiye Caddesi No:82, Nisbetiye Cd No:82 D:82, Beşiktaş	2903170	4107920	33	9
+Trigo Fırın Cafe	3102. Sk. no 57/59, Isparta	3054523	3778954	33	4
+Hanedan Fırın Kebabı	Mahallesi, No:203, Kazım Ayvaz Sk, Selçuklu	3250480	3789962	1	9
+Has Fırın 1878	Cumhuriyet Cd. No:87 D:89, Tuzla	2930374	4081570	2	9
+Peçko Fırın Ümraniye	Dr. Fazıl Küçük Caddesi 6, Ümraniye	2911177	4102744	1	9
+Berrak Fırın Patisserie	Fevzi Paşa Sk. NO:23A, Zonguldak	3178955	4145226	33	9
+Peçko Fırın Atakum	Atatürk Bl. No:70, Atakum	3623242	4136251	2	9
+Peçko Fırın ilkadim	Tonya Sk. 28/A, İlkadım	3633998	4126444	2	9
+Fırıncı Cafe & Bistro	Yeni Hükümet Cd. No:2, Tokat	3655161	4031347	33	9
+Sercan ATEŞ Firini	Asma Caddesi 104, Bartın	3232716	4162764	33	9
+Urfa Değirmen Fırın	101. Cd. A Blok No: 173/F, Karaköprü	3881231	3719537	33	9
+Fırın Bi Tatlı Tuzlu	Hürriyet Cd. No:71 D:1, Bodrum	2738405	3711606	33	9
+Gulsafa Firdevs Kapancioglu Ilkokulu	7563/1. Sk. No:8, Karşıyaka	2710885	3848692	10	4
+Zeynel Ergin Gevrek Fırını	1466. Sk. no: 2, Konak	2714512	3843843	33	4
+Nazar Fırın Cafe Girne	Girne Bulvarı 30A, Efeler	2782628	3785282	2	9
+Espressolab Beykent First Avenue	Cumhurıyet Mah. D-100 Karayolu Cad. No: 48/C Daire: 14, Büyükçekmece	2862706	4102040	2	9
+Guneli Firin Ispartakule Subesi	Tahtakale Mah. Faruk Nafiz Çamlıbel Cd. No: 42, Bizim Evler No:6, Avcılar	2871343	4106409	33	9
+Kovan Fırın Kadıköy Çarşı	Yasa Cd. No:17, Kadıköy	2902460	4099081	1	9
+Çıtır Fırın Pasta Cafe	Libadiye Cd. No:7/1, Üsküdar	2907493	4101569	33	9
+7-8 Hasanpasa Firini	Şht. Asım Cd. No:8, Beşiktaş	2900420	4104326	33	9
+Tarihi OKTAY KURABiYE FIRINI	Yaverağa Sk. 1/A, Beşiktaş	2900292	4104597	33	9
+Ehil Fırın Kebap Meram	Ibrahim Sur Sk 2/E, Meram	3247474	3785120	1	9
+Ali Baba Fırın Kebap	Şeref Şirin Sk. No: 5/A, Karatay	3249995	3787262	1	9
+Ehil Fırın Kebap Karatay	10568. Sk. No:47, Karatay	3252966	3791405	1	4
+Site Mangal ve Fırın Kebabı	Kudüs Cd. No:26, Karatay	3252541	3791761	1	9
+Sancak Simit ve Fırın Cafe	509. Sk. No : 3A, Çankaya	3286370	3987487	33	4
+Fırın Safranbolu Pasta Cafe	İnönü Cd. No:36, Kartal	2918502	4089986	2	9
+Otantik Fırın Cafe Restoran	Atatürk Cd. No:11, Terme	3697219	4120983	1	9
+Taşkent Fırın Kafe Egekent Şubesi	Anadolu Cd. No: 866/B, Çiğli	2706030	3849597	33	9
+Dt. Dental Terapi Firdevs Özçelik	Şemsi Tebrizi Mahallesi Şerafettin Caddesi Demirok İşhanı, No:4 /2, Karatay	3250112	3787365	6	9
+Haci Baba Firin Kebab Salonu	Mah Elmalı Caddesi No:113, Selçuklu	3250230	3789853	1	9
+Özel Fırat Kız Öğrenci Yurdu	Karacabey Sk. No:12, Altındağ	3286921	3993205	4	9
+Sultani Unlu Mamüller & Cafe & Fırın	Uydukent Belde İş Merkezi, Mustafa Akyol Sokak 3, Pendik	2930755	4092765	2	9
+Konyalı Etli Ekmek Fırın Kebabı	Çetek Sk. No: 2, Bolu	3161107	4073658	1	9
+Altınşehir Fırını Merkez Şube (Barla Cami)	Altyapı Sitesi, Muammer Aksoy Cd. No:20/15, Nilüfer	2891942	4022594	33	9
+Kasap Halil Usta Fırınlı Et Lokantası	22024. Sk. No:9, Şehitkamil	3734911	3708101	1	4
+Cumhuriyet Fırını	İstasyon Cd, Söke	2740488	3775115	33	9
+Zeytinli Firin	Zeytinli Sk. No: 11, Ezine	2620572	3980470	33	9
+Beyaz Fırın	Çeçen Sok. No:25, Üsküdar	2905414	4100159	33	9
+Beyaz Fırın	Vedat Günyol Cd. b blok no:40, Ataşehir	2910980	4098663	33	9
+Taş Fırın	Şht. Recep Koç Cd. No:20, Adalar	2912982	4087458	1	9
+Has Firin	Eski Manisa Yolu No:22, Turgutlu	2770695	3850013	1	9
+Has Firin	Beyler Sk. No:5, Çaycuma	3208318	4142571	33	9
+Fırt Bar	Kaş	2964192	3619897		4
+Pikan Fırın	Metin Kasapoğlu Cd. No: 281/6, Muratpaşa	3072746	3686532	33	9
+Pikan Fırın	Lara Cd. 100/2, Muratpaşa	3074701	3685366	33	9
+Güneş Fırın	Meltem Mh Meltem Bulvarı C Blok altı, Güneş Sitesi No:24/A, Muratpaşa	3066719	3689274	33	9
+Fırat İletişim	Adana Blv. No:3/C, Tarsus	3489611	3691705	33	9
+Saloon first	Çimen Otel, Ahmet Tokuş Bulvarı 83, Alanya	3201130	3654556	33	9
+Fırat Cafe	Kurtuluş Mh Ramazanoğlu Cd. Avşar Apartmanı Altı 9/D, Seyhan	3532288	3699829	2	9
+Fırat Cafe	Bülent Angın Blv, Seyhan	3531505	3702359	2	9
+Bulut Fırın	137. Sk. no:36, Konak	2710255	3840398	33	4
+ErİŞEn Firin	Sırrı Atalay Cd no:113, Karabağlar	2712917	3836795	33	9
+Yörük Fırın	Türkmen, İnönü Blv, Kuşadası	2726108	3786214	33	9
+Fırıncı Fatih	205/3. Sk. No:10/A, Buca	2719306	3836839	33	4
+Trabzon Fırını	Cumhuriyet Mahallesi, Meriç Sokak, Beykent Sanayi Sitesi, Esenyurt	2863074	4101736	1	9
+Izmir Firca	Mustafa Kemal Atatürk Blv. No:18, Çiğli	2703691	3848548		9
+Ekşi Fırın	2. Cd. No:45, Serdivan	3036345	4076363	33	4
+40 Fırın	6295/5. Sk, Karşıyaka	2709189	3847470	33	4
+Markiz Fırın	Ord. Prof. Ekrem Akurgal Cd, Bayraklı	2716668	3846421	33	9
+Umurça Fırını	Derviş Görgün Cd. No:12, Bodrum	2743787	3703875	3	9
+Kuki Fırın	Bahtiyar Tosunbaş Cd. No:101/A, Yunusemre	2740345	3861706	33	9
+Fırın yeşilköy	İstasyon Cd. No:39, Bakırköy	2882336	4095967	33	9
+Destereci Firini	Sanayi Cd. No:16, Süleymanpaşa	2748812	4096408	33	9
+Destereci Fırını	Güzel Bahçe Sok. No:8, Şişli	2899383	4105259	33	9
+Kara Fırın	Benson İş Merkezi, Albay Faik Sözdener Caddesi 19, Kadıköy	2902199	4098985	33	9
+Kara Firin	Kurtuluş Cd. No:2, Yıldırım	2907850	4018743	33	9
+Taşkın Fırın	1. Dereboyu Sk. No:2, Yıldırım	2907620	4017793	33	9
+FIRINCI saitogullari	Kocatepe Cd. No:319 D:3A, Beylikdüzü	2866181	4098092	33	9
+Fırın Ankara	Genç Osman Sk. No:10, Küçükçekmece	2878335	4099379	33	9
+Cennet Fırın	Barbaros Caddesi & Yıldırım Sk. No:2, Küçükçekmece	2877932	4099011	33	9
+Atmaca Fırın	Mustafa Kemal Bulvarı 16F, Büyükçekmece	2853790	4100779	1	9
+Koza Firin	Ferit Selimpaşa Cd No:14, Bahçelievler	2885999	4100233	33	9
+Sıcak Fırın	No:48/S, Çavuşbaşı Caddesi, Mimar Sinan Cd, Çekmeköy	2917437	4103696	33	9
+Hazal Fırın	Fatih Cd. No:167, Başakşehir	2875094	4108380	33	9
+Fırın Arma	Kurtuluş Caddesi 47A, Şişli	2898307	4105088	33	9
+Kovan Fırın	Cumhuriyet Cd. No:131, Şişli	2898634	4104538	33	9
+Cafe Firuz	Defterdar Yokuşu Sokak 55, Beyoğlu	2898256	4103105	2	9
+Adıgüzel Fırın	Eski Edirne Asf. No:353, Bayrampaşa	2888917	4107158	33	9
+Ekinciler Fırını	Emirhan Cd. No:58, Beşiktaş	2900311	4105653	33	9
+Özel Firin	Talatpaşa Cd. No:351, Kağıthane	2898924	4108284	33	9
+Ufukekmek Fırın	Nuri Paşa Cd. No:39 D:39, Sarıyer	2905434	4112362	33	9
+Fırıncı Adem	Doç. Dr. Halil Ürün Cd. No:12, Selçuklu	3250440	3794900	2	9
+Tahılcıoğlu Fırın	Mahallesi, İsmail Kaya Cd. No: 10, Selçuklu	3247871	3791378	33	9
+Nil Fırın	Şht. Güngören Bostan Sk. No:1/A, Odunpazarı	3050926	3976445	33	9
+Benli Fırını	Cumhuriyet Cd. No:19, Kütahya	2998314	3941867	33	9
+Koru Fırın	Zirve Caddesi 91G, Etimesgut	3264426	3991365	1	9
+Pişkin Fırın	Kürşat Cd, Etimesgut	3263162	3993523	33	9
+Firuze Kahve	1588. Cd. NO:35, Çankaya	3279611	3988992	2	4
+Firuze Kahve	248. Sk. No:10, Kayapınar	4017928	3794427	2	4
+Atayurt Fırın	Galip Erdem Cd. No:11, Çankaya	3285332	3985608	33	9
+Mutlu Firin	Şht. Yzb. Levent Çetinkaya Sk. No:13/A, Kocasinan	3552741	3873427	33	9
+Efsane Fırın	İsmet Acar Cd, Yalova	2926915	4065511	33	9
+Uluçınar Fırın	Bostancık Caddesi 138, Mamak	3292939	3996068	1	9
+Türker Fırın	Cumhur Cd No:2, Pendik	2928233	4086065	33	9
+Firuz Film	Meriç Sk. No:14/A, İnegöl	2952053	4007983		9
+Kardeşler Fırını	Şht. Mustafa Baş Cd. No:51, Altındağ	3287597	3996110	33	9
+Hünerli Fırın	Rahmi Dibek Cd. No:153, Çayırova	2938994	4083426	33	9
+Çakıroğlu Fırın	Başöğretmen Cd No:10, Maltepe	2914123	4093813	33	9
+Kristal Fırın	Mahallesi, Hükümet Cd. No:127, Gebze	2943958	4079738	2	9
+Fırın Atasehir	Gemiciler Sokak 2, Ataşehir	2909755	4098696	33	9
+Mancar Fırın	Mancar Fırın, Sakıp Sabancı Cd. No:108, Kartepe	3001796	4075557	33	9
+Fırça Kuaför	Tabaklar Börekçiler Sokak Şahin Apt. No:1, Merkez	3160281	4073074		9
+Miss Fırın	Gazze Cd. No:32 D:B, Keçiören	3282104	3997267	33	9
+Uygar Firin	Hürriyet Cd, İzmit	2992220	4076243	33	9
+Fırın Tatte	Meşrutiyet Mah. Gazipaşa Caddesi Ulu Cami Altı No: 66/A, Zonguldak	3178933	4145338	33	9
+Eski Fırın	910. Sk. No:2, Atakum	3625686	4133419	33	4
+Ayane Firini	Düzgün Apartmanı, Bornova Cd. 73/A, Atakum	3628304	4132272	33	9
+Firat Petrol	Kp Yolu Cd No:37, Nizip	3796555	3702908	14	9
+Best Fırın	Kayapınar Cd. No:90 D:100	4017789	3794776	33	9
+Rustu'Nun Fırını	Kalkanoğlu Caddesi 3, Ortahisar	3972155	4100791	1	9
+İpekyol Fırın	Silopi	4246923	3724771	1	4
+Alsancak Dostlar Fırını	Ata Cd. No:52, Güzelbahçe	2687467	3835819	33	9
+Alsancak Dostlar Fırını	Kıbrıs Şehitleri Cd. No:120, Konak	2714389	3843921	33	9
+Parlak Firin Pastane	Dalyan Mahallesi Eski, Pazaryeri Sk, Ortaca	2864241	3683454	33	9
+Tas Fırın& Cafe	2. Göçmen Sokak 1, Elmalı	2991846	3673836	2	9
+Tokgöz Pide Fırın	556. Sk. No:4, Fethiye	2912299	3662929	1	4
+Köşedeki fırın cafe	38. Sk. 20 B, Konyaaltı	3060756	3685269	2	4
+Bulka Fırın Cafe	252. Sk. No:42, Konyaaltı	3059859	3685694	33	4
+Reskar Fırın&Cafe	Necip Fazıl Kısakürek Caddesi 22, Kepez	3071779	3691755	2	9
+Fırıncı Cafe pastane	Atatürk Cd. no 75, Muratpaşa	3070849	3688203	33	9
+Ülkü Fırın Aspendos	Işık Plaza, Aspendos Blv. No:140/8, Muratpaşa	3075255	3689177	33	9
+Yıldız Ekmek Fırını	Kerim Kaptanlar Cd, Alanya	3200544	3654694	33	9
+Ankara Simit Fırını	Celal Atik Cd. No:3, Alanya	3202456	3654317	33	9
+Fırıncı Baba Side	Side Mah/MANAVGAT/Manavgat Antalya TR, Yavuz Sultan Selim Blv 2/A	3140763	3678257	33	9
+Imaj Fırın ve Cafe	Gazeteci Hasan Tahsin Cd. No:137/C, Karabağlar	2710583	3839829	2	9
+Ispir Firin ve Cafe	302. Sk. 12-C, Buca	2716009	3839254	33	4
+Burcak Firin and Kafe	Hoca Ahmet Yesevi Cd. No:20, Buca	2717818	3837643	33	9
+Pusula Fırın Cafe	4559. Sk. No:6, Karabağlar	2712073	3838247	33	4
+Neşe Pasta Fırını	İnönü Cd. No:242/A, Konak	2711581	3840307	33	9
+Kent Fırın Cafe	8. Cd. no:4/14, Menemen	2703535	3853850	2	4
+Varyant Fırın ve Cafe	6753/7. Sk. no. 5 D:G, Karşıyaka	2709598	3849296	33	4
+Fırından Unlu Mamüller	Erdoğan Akkaya Sk. No:121/A, Karşıyaka	2709451	3847098	33	9
+Canisi Fırın& Cafe	Yaşar Aksoy Sk. No:92, Karşıyaka	2711965	3846577	33	9
+Firuze Kahve Kahvaltı	Savran Sk No:19, Foça	2683865	3873898	1	9
+Beyoğlu Pasta Fırını	1690. Sk. 61 B, Karşıyaka	2711960	3845774	33	4
+Girne fırın & cafe	8. Sk. no:17/A, Dikili	2689225	3907527	2	4
+Safinaz Fırın&Cafe	Ali Çetinkaya Bulvarı 53A, Konak	2714444	3843421	2	9
+Özkanlar Fırın ve Cafe	275/2. Sk. No:12 D:F, Bayraklı	2719097	3846185	2	4
+Safir Fırın & Cafe	Dumlupınar Cd. 138 A, Bayraklı	2719536	3846365	33	9
+Izmir Fırın Cafe	İstanbul Cad, Bornova	2722647	3846275	33	9
+Matador Cafe&Fırın	Cemal Ergün Cd. No:36/A, Yunusemre	2738851	3861143	2	9
+Konak Ekmek Fırını	Kocakonak Mah, Sındırgı	2815983	3923718	33	9
+Nevale Pasta & Fırın	Korupark Shopping Center, Emek Adnan Menderes Mahallesi, Turgut Özal, Osmangazi	2895920	4025016	1	9
+Ceylan Fırın ve Cafe	Faruk Baykal Cd. No:17/B Blok T13, Nilüfer	2893998	4025650	33	9
+Ceylan Fırın Geçit	Sanayi Cd. No:792, Osmangazi	2894516	4027149	33	9
+Kirmizi'dan Fırın Cafe	Petek Sk. 37/A, Nilüfer	2896893	4021684	33	9
+Çatal Fırın Nilüfer	Seyhan Sk. 11 A, Nilüfer	2897523	4022426	33	9
+Çörek Otu Fırın	FETHİYE M, Nilüfer	2897636	4023238	33	9
+Tarihi Kınalıada Fırını	Kınalı Çarşı Caddesi 38, Adalar	2905516	4090794	33	9
+Ömer Paşa Fırını	Zeki Zeren Sok, Kadıköy	2907109	4097563	33	9
+HK Reklam FIRIN	Kazım Kaynak Cd. No:48, Merkezefendi	2906568	3777277	33	9
+VakıfBank Firuzköy Şubesi	Mustafa Kemal Paşa Mahallesi Firuzköy Bulvari No:139, Avcılar	2870856	4100374	12	9
+Huqqabaz First Avenue	Gurpinar Road No:1658, Büyükçekmece	2862595	4102090	1	9
+First Avenue AVM	Cumhuriyet, Gürpinar Caddesi No:1658, Beylikdüzü Osb/Büyükçekmece	2862717	4102016	19	9
+Emin Cafe Fırın	Turgut Özal Bv No:123, Büyükçekmece	2861744	4101665	2	9
+Tarihi Kayıkçıoğlu Fırın	Reyhan Cd. 38 B, Küçükçekmece	2879089	4099308	33	9
+Dr. Firat Baysal	Uğur Mumcu Blv. 1D, Bakırköy	2884935	4098664	6	9
+Asmalı Fırın Cafe	Erdal İnönü Cd. No: 60 D:G, Çorlu	2782256	4115837	2	9
+Fırıncı Ekmek Fırını	Başkomutan Cd No:53, Silivri	2824605	4107413	33	9
+Omis fırın cafe	Omisfırın Cafe, İzzettin Çalışlar Cd. No:53b, Bahçelievler	2887035	4099945	33	9
+Tarihi Cerrahpaşa Fırını	Koca Mustafapaşa Cd. No:16, Fatih	2894319	4100758	33	9
+Tarihi Haliç Fırını	Yavuz Sultan Selim Mh.haliç cad:Şair nabi sokak:no:47/a fatih istanbul	2895213	4102425	33	9
+The First Ottoman Lounge	Samsa Sokak 4, Fatih	2896449	4100438		9
+The First Ottoman Apartments	Samsa Sk. no:17, Fatih	2896444	4100434	4	9
+Mekan Taş Fırın	Aşirefendi Caddesi 23A, Fatih	2897241	4101466	1	9
+Tarihi Kuzguncuk Fırını	İcadiye Cd. :15/A, Üsküdar	2902981	4103593	1	9
+Kırıntı Fırın Libadiye	Libadiye Cd. No:125, Ataşehir	2907415	4099616	33	9
+Tarihi Safranbolu Fırını	Merdivenköy Cd No:55, Kadıköy	2906921	4098610	33	9
+Tarihi Safranbolu Fırını	Mustafa Mazharbey Sok. No:79, Kadıköy	2905757	4098176	33	9
+Fırat Dürüm Evi	Hızırbey Cd. No:219, Kadıköy	2906071	4098586	1	9
+Tarihi Göztepe Fırını	Tütüncü Mehmetefendi Cd. No:75, Kadıköy	2906688	4097931	33	9
+Paşa Fırını Eyüpsultan	Hz. Halid Bulvarı 41, Eyüpsultan	2893203	4104657	2	9
+Mis Fırın & Cafe	Hasat Sk. No:18 D:1, Şişli	2898656	4106179	33	9
+Merkez Fırın Pasta	AYAZAĞA MAHALLESİ ATATÜRK CAD. NO: 67, İÇ KAPI NO: A, Sarıyer	2899793	4111604	33	9
+Burdur Taş Fırın	Armağan İlci Blv, Burdur	3029728	3772830	33	9
+Azizoğlu Fırın & Cafe	Muammer Aksoy Cd. No: 120/A, Pamukkale	2909066	3775505	33	9
+Acıbadem Fırın Kebap	SANAYİ MAH.ESKİ GÜLKENT HASTANESİ KARŞISI, 153. Cd. NO:2/1, Isparta	3055587	3777397	1	9
+Anil Firin Cafe	Doğan Kımıllı Cd. No:58, Isparta	3056176	3777195	2	9
+Atabey Taş Fırın	1579. Sk. 155. Cad, Isparta	3053589	3776028	33	9
+Boyalı Fırın Kebap	10641. Sk. No:30, Karatay	3253667	3791924	1	4
+Memak Fırın Makineleri	Büyükkayacık OSB Mah. 515. Sk. No:4 Selçuklu, Konya	3259880	3796360		9
+Cihan Pide Fırını	Ankara Cd. No:91, Selçuklu	3250246	3789185	1	9
+Birtat Fırın Bistro	İsmet İnönü-2 Blv No:26-28, Tepebaşı	3048923	3978996	33	9
+Kanatlı Fırın & Çikolata	Talat Paşa Sokak 20, Tepebaşı	3051449	3978212	33	9
+Eskisehir Lokma Fırın	Gazi Yakup Satar Caddesi 144A, Tepebaşı	3053313	3979428	33	9
+Laleli Fırın & Cafe	Nafia - Garaj Yolu Cd, Kütahya	2996416	3942733	33	9
+Felicita Kahve Fırın	Odabaşı Cd No:16 D:7b, Çankaya	3266035	3982945	33	9
+Günay Fırın Cafe	Yavuz Sultan Selim Blv. No:28, Karaman	3324146	3717611	33	9
+Gusgana Kebap ve Firin	Doğan Taşdelen Blv. No:35/A, Çankaya	3270667	3989942	1	9
+Taş Fırın Çorbacısı	Adalet Mah. Konya Ereğli Cad. No: 1081/A, Karapınar	3351328	3771517	1	9
+Fırında Cafe&Bakery	Ebulfeyz Elçibey Cd. 22/A, Aksaray	3401569	3836660	2	9
+Pandora Fırat Döner	64022. Sk. No:14, Seyhan	3532304	3699832	1	4
+Fırın Express Uçhisar	Fatih Cd. no:19, Nevşehir	3480236	3862870	1	9
+Lale Pide Fırını	Paşalı Cd. 59a, Melikgazi	3549506	3869490	1	9
+Kuzine Fırın & Kafe	Bosna Hersek Cd. 19/A, Çankaya	3282008	3991677	33	9
+Mutlu Günler Fırını	Şht. Mehmet Çavuş Sk. No:13, Etimesgut	3265350	3997166	2	9
+Firik Antakya Künefe	İzmir-2 Cd. No:35, Çankaya	3285150	3992150	1	9
+Yıldırım Pide Fırını	Billur Cd. 11/b, Kocasinan	3549888	3872932	1	9
+First Apart Hotel	Yüksel Caddesi Inkilap 2 Sokak No:29 Çankaya Kocatepe Mahallesi	3285727	3992028	4	9
+Firuze kına konağı	Lukoil benzinliği içi, başkent bulvarı, Kırıkkale	3348064	3986070		9
+Cinar Fırın and Cafe	Çelebi Mehmet Sk. No:5 D:1, İnegöl	2949565	4008571	1	9
+Ekşioğlu Ekmek Fırını	166, Kandıra Kefken Yolu	3022769	4116997	33	9
+Dr. Fırat Atak	Doğu Mahallesi Aydınlıyolu Caddesi, Madalyon Sk. No: 8 İç Kapı No:10, Pendik	2924548	4087712	6	9
+Firenze Yurtdisi Egitim	Bağdat Cad. No:374 D:5, Kadıköy	2907556	4096283	10	9
+Tarihi Karaköy Fırını	607/1. Sk. 17-17/A, Gebze	2942305	4079168	33	4
+Safsanci Fırın ve Cafe	Karslı Ahmet Cd, Ataşehir	2911336	4097409	33	9
+Bostancı Fırat Kebap	Emin Ali Paşa Cd. No:111/a, Kadıköy	2909836	4095687	1	9
+Bogazoglu Firin ve Sarkuteri	Şile Otoyolu No:84/C, Çekmeköy	2933127	4108393	33	9
+Fırın Sanatı Çengelköy	Bosna Bulvarı 97, Üsküdar	2907740	4104150	33	9
+Çiçek Fırın Elmalı	Keser Caddesi 3, Beykoz	2912088	4113933	2	9
+Çamlık Ekmek Fırını	Atatürk Cd. No:45, Maltepe	2914397	4094225	33	9
+Oz Dogal Firin	Cumhuriyet Cd. No:30, Beykoz	2909719	4109491	33	9
+Bayramoğlu Bereket Fırını	Fatih Sultan Mehmet Cd. No:58 D:B, Darıca	2936792	4079927	33	9
+Yenişehir Fırın&Cafe	Bakü Caddesi 19, Pendik	2929776	4092599	2	9
+Ada Fırın Safranbolu	Karaca Cd. No:1, Maltepe	2915063	4094292	33	9
+Cihan Kuru Fırını	Demirciler Sokak 54, Beypazarı	3191871	4016942	33	9
+Merve Fırın ve Pastane	301. Sk. No :21, Keçiören	3283508	3999512	33	4
+Bergam's Pasta Fırın	Osmangazi Cd 109/B, Keçiören	3285912	4002167	33	9
+Sekizler Ekmek Fırını	82079. Cd. No:26, Şehitkamil	3737259	3709028	33	4
+yeşil pide fırın	Atatürk mahallesi vatan caddesi 22/B, Vatan Cd. No:22 D:B, Nizip	3780505	3700251	33	9
+Akbank Fırat Şubesi	Sürsürü Mahallesi Malatya Caddesi No:3, Elazığ	3918800	3867052	12	9
+Fırat Üniversitesi Rektörlüğü	Elazığ	3920163	3867817		4
+İlkyıldız Fırın ve Cafe	Ali Kemali Caddesi Mer Plaza No:1/Z1, Erzincan	3949512	3974673	2	9
+Fırın-ci Diyarbakır	Mahabad Bulvarı 75, Kayapınar	4116554	3755634	1	9
+Sahin Ekmek Firini	Kabacakuz Sk. No:6, Giresun	3837392	4090929	33	9
+Unsal Ekmek Fırını	Fatih Cd. No:32A, Ortahisar	3969679	4100010	33	9
+Otogar Ekmek Fırını	329. Sk, Altınordu	3789281	4097832	33	4
+Kaya fırın kafe	808. Sk, Patnos	4285934	3923528	2	4
+Yıldız Kumru Boyoz Fırını	3215. Sk. No:30, Çeşme	2634206	3831958	33	4
+Savaş Tokgöz pide fırıni	580. Sk. no:3/B, Fethiye	2912441	3662803	3	4
+Efe Fırın Bazlama Dükkanı	Baha Şıkman Cd. No:185, Fethiye	2914272	3661831	1	9
+Miray Pastanesi Ve ekmek fırını	Aktaş-2 ap, Uncalı Cd, Konyaaltı	3062795	3689483	33	9
+Simit Otesi Fırın and Cafe	33. Sk. 37 A, Konyaaltı	3060934	3684821	2	4
+FIRSATBUL PAZARLAMA IBRAHIM FIRSATBUL	SILIFKE CAD.NO:79/A . AKDENİZ/MERSİN	3462304	3679367	33	9
+Ege Çınar Fırın & Cafe	296. Sk. 24 A, Buca	2716262	3838794	2	4
+Alsancak Dostlar Fırını - Boyoz	Şehit Fethibey Caddesi 54, Konak	2713363	3842634	33	9
+Şanlı Pastane Fırın Cafe	Anadolu Mahallesi, Selimiye Cd. No: 40/1, Konak	2717365	3841624	33	9
+Yayla Gevrek and Borek Firini	1080. Sk. No:14A, Buca	2718065	3839346	33	4
+Fırın Mavişehir - Botega Coffee	Park Yaşam Mavişehir Ofisleri Altında, 6523. Sk. no:32F, Karşıyaka	2708184	3847815	33	9
+Taşkent Fırın Örnekköy Şubesi	7401. Sk. No:2, Karşıyaka	2711028	3847677	33	4
+Şehit Fırat Çakıroğlu Parkı	Aliağa Belediyesi, İstiklal Caddesi 66	2697205	3880137	20	9
+Beksan Kemer Ekmek Firini	2783. Cd. No:36 B, Burhaniye	2696693	3950725	33	4
+Firuze Hamam Söke ve Kuşadası	Sekiler Caddesi 15, Söke	2740764	3775035	33	9
+Bursa Nilufer Karaca Firin	Gümüşdere Caddesi 42, Nilüfer	2895441	4020300	33	9
+Destereci Fırını 1948 - Hürriyet	Öğretmenler Cd. No:12, Süleymanpaşa	2755987	4098430	33	9
+JYSK First Avenue, Istanbul	1658 Gurpinar Road, İstanbul	2862736	4101986	33	9
+Hedef Odun Ekmek Fırını	1. İkitelli Cad. No:68, Küçükçekmece	2879405	4105532	33	9
+Aşık Veysel First School	Namık Kemal Cd. No:23, Bağcılar	2884968	4104668	10	9
+Fırat Kitabevi Kırtasiye Oyuncak	Hasan Ali Yücel Cd. NO:17, Çorlu	2781923	4114878	33	9
+Cumhuriyet Odun Ekmek Fırını	İstanbul Caddesi 56, Saray	2792402	4144281	33	9
+Nazar Odunlu ekmek Fırını	Saray	2791499	4144735	33	4
+Hikmet Fırat Hair Studio	Koşuyolu Cd. NO:17/A, Bakırköy	2887896	4098573	33	9
+Reyhanoglu Firin Pasta ve Cafe	Aydın Yuva Sok. No:5, Bakırköy	2887142	4099434	33	9
+Mis Ekmek & Pasta Fırını	Kazım Karabekir Cd. 3/D, Beylikdüzü	2861822	4099899	33	9
+Çinili Taş Fırın Kadıköy	Serasker Cd. Eren Apt No: 23/A, Kadıköy	2902576	4098990	1	9
+Fırat Erdi Beauty Center	Karadeniz Mahallesi Eski Edirne Asfalt Caddesi Venezia Mega Outlet, Gaziosmanpaşa	2887814	4108138	33	9
+KAZDALLAR hitit fırın (MERKEZ)	Cemiyet Cd. No:10, Bayrampaşa	2890381	4105048	33	9
+Maya Ekmek Simit Fırını	Tepecik Cd. no:39, Bucak	3059205	3746009	33	9
+Karatay Halk Ekmek Fırını	Umut Sokak 2, Karatay	3252234	3784999	33	9
+Ziyafet Kasap Fırın Izgara	Aslım Cd. 32/B, Karatay	3255537	3791494	2	9
+Şanlıurfa Fırat Pide Kebap	Ömerağa mah. Hatboyu 1. Cd. No: 115/A, hatboyu 1 CAD No:115 D:a, Tepebaşı	3052523	3978305	1	9
+Es Trabzon Ekmek Fırını	Serengül Sk. No:19, Odunpazarı	3058179	3975635	33	9
+Doğal Yeşil Fırın Pasta	Abidin Dino Blv, Seyhan	3526041	3702563	33	9
+ETK KORAY Fırın&Restoran	Şht Hüseyin Soydan Cd. No:35, Kozan	3581275	3746113	3	9
+Merada Fırın Coffee Kızılay	Meşrutiyet Cd. No:10/A, Çankaya	3285568	3991782	2	9
+Kıvam Pasta fırın cafe	Cengiz Caddesi 17/J, Yıldırım	2909896	4020964	2	9
+Safir Fırın Unlu Mamüller	Unnamed Road, Yahşihan	3344690	3987020	33	9
+Dicle ve Fırat Deniz Ürünleri	BALIKÇILAR ÇARŞISI, Turgut Özal Blv. NO:74/B, Kartal	2918967	4088691	1	9
+Merdane FIRIN & PASTA & CAFE	Dr. Zeki Acar Cd. No:40, Gebze	2943856	4078643	33	9
+Şimşek Fırın Ekmek Pasta	Alanaldı Cd. No: 7/A, Ataşehir	2911547	4096889	33	9
+Kırk Fırın Atlantis Avm	Kentkoop Mh., Başkent Bulvarı Atlantis AVM D:213/C-10, Yenimahalle	3271547	3996864	1	9
+Hasimoglu Firin Unlu Mamulleri	Adnan Kahveci Cd. No:79, Keçiören	3288050	4000421	33	9
+Papatya Fırın - Cafe ve Pasta	Atatürk Cd. No:141, 19 Mayıs	3607887	4149431	33	9
+Bilge Katmer & Simit Fırını	Kaptan Cd. No:1, Şahinbey	3740183	3705272	33	9
+VakıfBank Fırat/Elazığ Şubesi	Cumhuriyet Mahallesi Malatya Caddesi No:58/7-8 Merkez/Elazığ	3917873	3866687	12	9
+Kuveyt Türk Fırat Şubesi	Malatya Cd. No: 58, Elazığ	3917872	3866705		9
+Fırat Üniversitesi Teknoloji Fakültesi	Fırat Üniversitesi Teknoloji Fakültesi, Elazığ	3919609	3868102	11	9
+Anadolu taş fırın pide kebap	Şarampol Caddesi 84, Muratpaşa	3070442	3689330	1	9
+Livane Fırın Cafe Pide ve Lahmacun	919. Sk. No:21, Muratpaşa	3073116	3688846	33	4
+First Rent A Car Antalya	23085 Sokak No 20, Aksu	3081345	3693700		9
+İkram Simit Evi Cafe & Fırın	Atatürk Caddesi 402, Konak	2714676	3844010	33	9
+Meshur Bahcelievler Gevrek ve Boyoz Firini	506. Sk. 10-2, Karabağlar	2712005	3840281	33	4
+TarİHİ TaŞ Firin GÜRsel Kavan	Abdal Cd. No:39/A, Osmangazi	2906796	4018687	33	9
+First Class Auto Estetik Merkezi	Gümüşler Blv. No:23, Merkezefendi	2906786	3780643	33	9
+Ziraat Bankası Firuzköy/İstanbul Şubesi	Mustafa Kemalpaşa Mahallesi Firuzköy Bulvari No: 209 B / 2 34325, İstanbul	2870217	4100901	12	9
+Yoncalı Yöresel Köy Ekmeği Fırını	Mehmet Akif Ersoy Cd No:4, Saray	2792808	4137853	33	9
+Yeni Bahar Fırın Kafe Restaurant	M TERMESOS BULV, Döşemealtı	3057215	3698162	1	9
+Kepez Şehit Fırat Yıldırım Ortaokulu	Varsak Şelale Mah., 7215.Sok. No:1, Kepez	3072651	3695668	10	9
+Bur Ada Cafe Pide Fırın	Armağan İlci Bulvarı 125, Burdur	3030573	3773588	2	9
+Ali Baba 2 Fırın Kebap	Dr. Mehmet Hulusi Baybal Cd. no:7/B, Selçuklu	3248232	3787725	1	9
+Karadeniz Pide ve Ekmek Fırını 2	kırımlı mh. no 314, Aksaray	3398372	3828947	1	9
+Çalışkanlar Mola Fırın Cafe ve Restaurant	19 Mayıs Blv. No:266, Mamak	3300319	3992611	1	9
+Kervan Pide Borek Tatli Firini	Yalı Cad, Yalova	2927227	4065831	3	9
+Tarihi Beş Çeşmeler Simit Fırını	Beşçeşmeler Sk. No:12, Maltepe	2912909	4092207	33	9
+Guden Law Firm / Hukuk Bürosu	Varyap Meridian C Blok Kat 23 D 172, Ataşehir	2910113	4099949		9
+7/24 Cadde Fırın/ Cafe	Kadıköy, İstanbul, Ataşehir	2908548	4100313	33	9
+Victoria Batıkent, Restoran/Fırın/Pastane	2097. Cadde, Yenimahalle	3270789	3998182	1	9
+Big Oven Fırın & Kahve Evi	Seval Cd. No:99 D:B, Yenimahalle	3280252	3998717	2	9
+Yeni Mahalle Samsun Simit Fırını	Yeni Mahallr, Atakum	3623771	4135194	1	9
+Üç Kardeşler Ocakbaşı Fırınlı Kasap	Prof. Dr. Necmettin Erbakan Bulv, Onikişubat	3682404	3760008	1	9
+KUZEY EGE Balıkevi FIRAT KAPTAN (Alkolsüz)	Süleyman Sakallı Cd :63/C, Ayvacık	2660167	3954645	1	9
+Yeşil Karadeniz Taş Fırını Ekmek Fabr	Yıldırım Beyazıt Cd, İncirliova	2772559	3785028	33	9
+İmza Ak-Ek fırın cafe Restaurant	522. Sk. No:38/A, Akhisar	2782119	3891569	2	4
+Davutpaşa 1926 Taş Fırın Pide Lahmacun	Adnan Kahveci Mah. Yavuz Sultan Selim Blv. Uyum Çarşı 20/36, Beylikdüzü	2862607	4100525	1	9
+Tarihi Taş Fırın Evin Unlu Mamulleri	Vodina Cd. 82/A, Fatih	2894887	4103131	33	9
+Onur Taş Fırın Ekmek Pasta Cafe	Ertaş Blv. No:264 / A, Odunpazarı	3057663	3974673	33	9
+Konya Etli Pide ve Tahinli Pide Firini	Taşçılar Sk. No:16, Altındağ	3285865	3993748	1	9
+Konyalı Kardeşler Etli Ekmek Fırın Cafe	962. Sokak 24, Yenimahalle	3278050	3998257	1	9
+Firat Universitesi Idari ve Iktisadi Bilimler Fakultesi	Fırat Ünv, Elazığ	3919419	3868479	11	9
+Konyalılar Etli Ekmek Fırın Kebap Tandır Salonları	Şemsettin Günaltay Caddesi 150G, Kadıköy	2908480	4096971	1	9
+Celikel CPA & Accounting Firm - SMMM Yiğit Çelikel	Saraylar Caddesi No:6, Maltepe	2915852	4091297		9
+Kebapci Ismail Usta Firin Kebabi ve Hindi Boyun Kebabi ve Tavuk Kebabi	Karakurt Sk. No:3 P 42100, Meram	3250026	3786843	1	9
+Fırınvourla	Zafer Caddesi 72, Urla	2676430	3832181	2	9
+Fırından	Menderes Cd. No-384/A, Buca	2714936	3839881	33	9
+Fırınım	Cafe, Kaymakam Kemal Bey Caddesi 149, Bergama	2717673	3911369	2	9
+Firingo	M1 Tepe, Seyhan	3524226	3701769	2	9
+Fırında	Adnan Yüksel Caddesi 8C, Keçiören	3282987	3997519	33	9
+Fırunda	Kardeş Kazan Caddesi 5, Safranbolu	3268067	4125083	1	9
+Nadas Fırın	Yeşilyurt Köyü İç Yolu, Ayvacık	2657001	3955715	33	9
+Beyaz Fırın	Stadyum Sk. No:12, Bilecik	2998167	4013392	33	9
+Firuze Jewellery	Cumhuriyet Cd, Halley Çarşısı No:30/A, Marmaris	2823103	3680157	33	9
+FirstBite Burger	317.Sokak Kapı 1 Daire 4A, Marmaris	2822649	3679770	1	9
+Firuzan Marmaris	238. Sk. No:9, Marmaris	2825590	3684389	1	4
+naturel fırın	Çimentepe Cd, Şehzadeler	2742899	3861348	2	9
+Gurme Fırın	1327. Sk. No:21, Konyaaltı	3063453	3689648	33	4
+Koko Firi	Yeşilırmak, 6720. Sk. No:64, Kepez	3071432	3692431	1	9
+Akbaş Fırın	1. Cadde 123, Yenişehir	3459154	3678538	33	9
+Firuz Catering	1203. Sk. No:20/A, Gaziemir	2716676	3831322		4
+Tandir Firin	Tunay Sk, Darıca	2937305	4078731	33	9
+Fırça Seramik	Atatürk Caddesi 62, Selçuk	2736521	3794207	33	9
+Fırat Kitabevi	Belsa Plaza İş Merkezi 5-6 Blok D:91, İzmit	2992752	4076327	33	9
+Firat Mobilya	Yıldız Sk. No:4, Turgutlu	2770581	3849554	33	9
+Tahıll Fırın	Deniz Cd. Ersezen Sitesi 7-9, Mudanya	2888934	4037149	33	9
+Keşkül Fırın	514. Sokak, Nilüfer	2889544	4021773	33	9
+Çıtır Fırın	Kozan Cad. 53/A, Sarıçam	3539973	3702586	33	9
+Çiçek Fırın	Önder Cd. 6 B, Beylikdüzü	2867563	4097959	33	9
+Fırın Sanatı	Turgut Özal Mahallesi E-5 Üzeri, Haramidere Yolu, Esenyurt	2868868	4100463	33	9
+Fırın Sanatı	Büyükdere caddesi Nurol Plaza No:255 Z07, Sarıyer	2902463	4111405	33	9
+Paşa Fırını	1. Cd. No:19, Sarıyer	2903149	4121476	33	4
+Firuze Mangalbaşı	Balcıbük Cd. No:18, Avcılar	2871823	4101094	1	9
+Fırınım Patisserie	Adnan Doğu Cd, Çorlu	2783748	4115564	33	9
+Gönül Fırını	Gönül İnan Plaza, Şinasi Kurşun Cd. No:12/B, Çorlu	2780475	4115731	33	9
+Fırın Arma	Turgut Özal Millet Caddesi 155C, Fatih	2893132	4101612	2	9
+Kovan Fırın	Söğütlüçeşme Cad. No:131, Kadıköy	2903381	4099223	33	9
+Kovan Fırın	Küçük Bahçe Sk. No:1, Şişli	2898722	4105704	33	9
+Kovan Fırın	Şakayık Sok. 75/a, Şişli	2899281	4105233	33	9
+Sayınlar Fırın	Halk Cd. no:70/A, Üsküdar	2901340	4101960	33	9
+Firuzaga Hamamı	Çukur Cuma Caddesi 6, Beyoğlu	2897949	4103043	33	9
+Şe Fırın	Uzunçayır Yolu Sokak No:30, Kadıköy	2907116	4098465	2	9
+Akmanoğlu Fırını	Kalenderhane Cd. No:29, Eyüpsultan	2893282	4104751	33	9
+Mis Fırın	Şht. Yüzbaşı Tuncer Güngör Cd. No:148, Odunpazarı	3051519	3975550	33	9
+Nazenin Fırın	Bahçelievler Mah Çengelköy Zübeyde Hanım Caddesi 60E D:No: 12-13, Üsküdar	2907361	4105699	33	9
+Emek Fırını	Yahya Kemal Cd. No:7, Burdur	3026029	3771790	33	9
+Burç Fırın	Şht. Astsubay Yaşar Topçu Cd. No:127, Isparta	3055142	3777978	33	9
+Ender Fırça	REİS MAHALLESİ 4. SOKAK AKŞEHİR OSB SİTESİ, NO: 22	3161849	3830496		9
+Ala Firin	Sevinç Cd. No:2/A, Odunpazarı	3055079	3976188	33	9

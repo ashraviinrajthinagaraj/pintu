@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_55_73 3_52_80 3_53_77 3_54_76 3_53_76 3_68_75 3_60_76 3_65_79 3_53_79 3_52_79 3_73_75 3_57_80 3_65_75 3_69_73 3_72_72 3_77_74 3_57_82 3_55_80 3_51_80 3_63_73 3_78_79 3_58_81 3_70_74 3_58_80 3_78_77 3_65_80 3_54_80 3_62_81 3_73_82 3_55_81 3_64_72 3_57_81 3_65_83 3_64_74 3_62_77 3_53_78 3_61_73 3_58_82 3_51_79 3_52_78 3_56_76 3_61_79 3_72_73 3_77_81 3_79_75 3_75_81 3_52_81 3_60_72 3_71_77 3_80_73 3_54_74 3_57_73 3_60_81 3_53_83 3_53_82 3_61_75 3_58_77 3_55_77 3_61_74 3_68_76 3_55_82 3_59_81 3_56_74 3_72_82 3_56_73 3_74_74 3_55_74 3_54_81 3_64_83 3_62_73 3_59_72 3_59_73 3_67_81 3_71_78 3_55_79 3_58_72 3_70_77 3_74_76 3_69_77 3_73_72 3_58_73 3_63_81 3_66_74 3_76_81 3_64_73 3_54_75 3_64_75 3_70_82 3_74_77 3_55_75 3_74_82 3_54_82 3_69_81 3_69_75 3_69_80 3_77_75 3_65_72 3_86_79 3_67_79 3_58_75 3_78_80 3_65_73 3_66_72 3_67_72 3_81_82 3_71_83 3_67_73 3_75_82 3_68_72 3_59_77 3_66_73 3_68_73 3_57_76 3_60_79 3_73_80 3_56_79 3_62_82 3_64_82 3_56_80 3_71_74 3_70_73 3_74_79 3_86_77 3_54_73 3_62_76 3_72_75 3_76_76 3_59_80 3_71_73 3_56_75 3_67_78 3_60_75 3_54_77 3_65_82 3_73_76 3_54_83 3_54_79 3_63_74 3_54_78 3_78_82 3_67_82 3_72_74 3_55_76 3_57_75 3_61_77 3_74_73 3_57_74 3_55_78 3_57_77 3_56_77 3_57_78 3_58_76 3_56_78 3_64_79 3_59_76 3_87_79 3_85_80 3_84_81 3_67_83 3_63_82 3_58_79 3_60_78 3_82_74 3_79_82 3_66_83 3_58_74 3_56_82 3_73_79 3_66_78 3_55_83 3_65_76 3_79_81 3_82_75 3_59_74 3_59_75 3_60_74 3_63_75 3_74_81 3_76_75 3_58_78 3_59_78 3_59_79 3_61_76 3_61_78 3_62_78 3_62_79 3_63_78 3_63_77 3_60_77 3_75_73 3_69_74 3_67_75 3_66_76 3_67_76 3_73_81 3_85_77 3_71_81 3_68_77 3_69_76 3_63_80 3_70_76 3_70_81 3_71_76 3_67_77 3_68_78 3_66_79 3_69_78 3_68_79 3_69_79 3_70_79 3_70_78 3_71_80 3_71_79 3_70_84 3_59_82 3_61_80 3_60_80 3_61_81 3_86_78 3_64_81 3_65_81 3_66_80 3_68_80 3_70_83 3_60_82 3_61_82 3_66_82 3_68_82 3_71_82 3_70_80 3_71_72 3_73_73 3_72_80 3_72_81 3_72_78 3_73_74 3_73_77 3_74_80 3_74_75 3_63_83 3_68_83 3_75_74 3_76_73 3_77_73 3_75_75 3_76_78 3_76_74 3_82_81 3_79_74 3_80_75 3_78_74 3_78_75 3_81_74 3_77_76 3_77_78 3_79_79 3_81_75 3_80_77 3_79_77 3_79_76 3_80_76 3_75_79 3_69_82 3_81_77 3_82_76 3_77_80 3_78_81 3_77_82 3_80_81 3_81_80 3_84_78 3_81_81 3_81_79 3_82_79 3_82_82 3_83_77 3_83_75 3_82_77 3_84_76 3_84_77 3_85_75 3_84_74 3_83_74 3_83_80 3_84_80 3_85_79 3_88_79 3_89_74 3_87_77 3_86_76 3_86_81 3_85_81 3_84_82 3_87_75 3_83_82 3_83_81
+gul.halicilik	Eski Edirne Asfaltı Caddesi 702, Sultangazi	2886046	4110696	33	9
+Gulet Restaurant	Assos yolu 700. Metre, Ayvacık	2658042	3954056	1	9
+Gülen Pide	Cumhuriyet Blv. No:27/A, Çanakkale	2640384	4014888	1	9
+Faruk Gulluoglu	İnönü Caddesi 90, Bağcılar	2883088	4105653	33	9
+Faruk Güllüoğlu	Sıraselviler Cd. No:7/A, Beyoğlu	2898530	4103648	33	9
+Faruk Güllüoğlu	İstanbul Tower İstanbul Tower' da, Uluyol Cd. No:17-19F, Bayrampaşa	2891105	4104688	33	9
+Gülşen Pensions	Hastane Cd. No:20, Kaş	2963778	3619920	4	9
+Gülizar Hotel	414. Sokak 2, Konyaaltı	3063514	3686387	4	9
+Kuaför Gülay	366. Sokak, Buca	2715719	3839170	33	9
+Gülce Cafe	Atatürk Cd. No:16, Ulus	3263995	4158467	2	9
+Gulet Otel	Cumhuriyet Cd. No:177, Bodrum	2743884	3703069	4	9
+Gültekin Balık	Çamözü Sk. No:9, Bakırköy	2882154	4095736	1	9
+Gül Konakları	Sümer Cd, Ürgüp	3489785	3858537	4	9
+Gülsu Optik	Mektep Sk. No:30 D:B, Küçükçekmece	2879887	4100846	33	9
+Karakoy Gulluoglu	Kemankeş Cd. No:67, Beyoğlu	2898100	4102485	33	9
+Gül Urfa	Abdi İpekçi Cd. No:36/A, Bayrampaşa	2891240	4103753	1	9
+Guloglu Pastanesi	Eski Saray Mahallesi, Gölbaşı Caddesi No:104, Adıyaman	3827082	3776029	33	9
+Gülyurt Pastaneleri	Merkez Dumlupınar Mahallesi Baltacı Apt D:No: 20/C 03200, Afyonkarahisar	3054220	3875666	33	9
+Güleryüz Mobilya	Güleryüz Mobilya Beko Bayii, Vefa Cad. No:173, Seyhan	3527118	3700056	33	9
+Güleryüz Otel	A.Adnan Saygun Cd. No:37, Altındağ	3285651	3993744	4	9
+Güleryüzler Fırın	Saip Molla Cd. No:5a, Beykoz	2909566	4111613	33	9
+Gulsoy Otomotiv	Katip Çelebi Caddesi No:47, Tuzla	2934748	4091840	33	9
+Gülbahar Sultan	Samandıra Caddesi 4, Kartal	2921949	4094510		9
+Güleryüz Nalburiye	Sanayi Mah. Kozalı Sok. Çarşıyapı AVM. C-Blok No:11-12-13, İzmit	2995334	4075294	33	9
+Güleryüz Kuyumculuk	1. Gç. No:26-28, Adapazarı	3040176	4077922	33	4
+Gülhan Restoran	Samsun-Bafra Karayolu 17.km, Aziz Işık Blv. No:3, Atakum	3622855	4136722	1	9
+Güldeko Perde	Gazi Cd. No: 135, İlkadım	3633856	4128423	33	9
+Gulbadem Pastanesi	Adnan Menderes Bulvarı 25, Akçaabat	3959186	4101625	33	9
+Cem Gul Apart	Deniz Cd No:80, Ayvalık	2665615	3926919	4	9
+Özel Gülveren Anaokulu	3717. Sk. No:35, Kepez	3064420	3690362	10	4
+Faruk Güllüoğlu Şirinyalı	İsmet Gökşen Caddesi 54, Muratpaşa	3073313	3685927	1	9
+Güleç Demir Kömür	Hüseyin Okan Merzeci Bulvarı 345, Toroslar	3460894	3681918		9
+Gulluk Life Hotel	Sıralık Cd. No:4, Milas	2759827	3723703	4	9
+Dr. Gülin Okan	10. İnci Sk. No:8, Osmangazi	2903102	4020368	6	9
+Güldiken Et Lokantası	Babaeski	2710232	4135131	1	4
+Gülenyüz Diş Polikliniği	Salih Omurtak Caddesi 1, Çorlu	2783132	4115276	6	9
+brand gulsoy hotel	Şehzadebaşı Cd. 9/A, Fatih	2895738	4101291	4	9
+Tarihi Güler Köfte	Kurbağalıdere Cd. No:74, Kadıköy	2904119	4099483	1	9
+Gülhane Şark Sofrası	Alayköşkü Cd. No:22, Fatih	2897767	4101072	1	9
+Antik Cafe Gülhane	Antik Cafe, Güzelsanatlar Sk. NO:15, Fatih	2897825	4101032	1	9
+Gülhane Sur Cafe	Soğuk Çeşme Sk. No:30/B, Fatih	2897933	4101015	2	9
+Guler Dugun Salonu	Buhara Caddesi 1C, Sincan	3256700	3995884		9
+Gültepe Veteriner Kliniği	Sarıgöl Caddesi 44, Kağıthane	2900624	4108186	33	9
+VakıfBank Gültepe Şubesi	Ortabayır Mahallesi Talatpaşa Caddesi No:54A, Kağıthane	2900470	4107897	12	9
+Gülçin Pide Salonu	Dede Hasan Sk, Uşak	2940446	3867474	1	9
+Abdullah Gül University	Sümer Kampüsü, Erkilet Blv, Kocasinan	3547353	3873713	11	9
+Meşhur Gülçimen Aspava	Esat Caddesi 110B, Çankaya	3286652	3990660	1	9
+Özel Gülbahçe Anaokulu	Derya Cd. No:20, Yıldırım	2909120	4021070	10	9
+Gülten Kösemen İlkokulu	Çankaya	3287523	3990319	10	4
+Faruk Güllü Ümraniye	Küçüksu Cd. No:97 D:1, Ümraniye	2910892	4103187	1	9
+Halil Gülçimen Aspava	mahhalesi, 2416. Cd. No:72, Yenimahalle	3268885	3998175	1	9
+otel Gül Palas	Gül Palas Otel, 916. Sk. No 3, Eyyübiye	3879044	3715501	4	9
+Faruk Güllüoğlu Beşirli	Devlet Sahil Yolu Cd. No: 527B, Ortahisar	3966926	4099471	33	9
+Rüzgar Gülü Butik Otel	11077. Sokak No:37, Çeşme	2637649	3828979	4	9
+Faralya Gul Pansiyon Restaurant	Uzunyurt Köyü Hisar Mah. No:7 Ölüdeniz Fethiye	2913992	3649626	1	9
+Gulsafa Firdevs Kapancioglu Ilkokulu	7563/1. Sk. No:8, Karşıyaka	2710885	3848692	10	4
+Garanti BBVA Güllük Şubesi	Güllük Hermiyas Cad No: 15/A, Milas	2759732	3723743	12	9
+Güler Koltuk Döşeme ve Tamir	Dereboyu Cd. No:11, Başakşehir	2875027	4106551		9
+Garanti BBVA Gültepe Şubesi	Talatpaşa Cd. 78/A, Kağıthane	2900238	4107877	12	9
+Kuveyt Türk Gülkent Şubesi	Süleyman Demirel Cd. No:52, Isparta	3054997	3777401	12	9
+Gülmece Cafe Hediyelik Eşya	Gülmece cafe, Gazi Osman Paşa Cd, Akşehir	3141717	3835641	2	9
+Abdullah Gül Müze ve Kütüphanesi	Sümer Yerleşkesi, Abdullah Gül Müzesi, Abdullah Gül Ünv. Sk Küme, Kocasinan	3547230	3873806	21	9
+Gülpar Filo&Oto Kiralama	Kevser Caddesi 13, Melikgazi	3545366	3872544	33	9
+Faruk Güllüoğlu Ankara - Emek	Faruk Güllüoğlu Emek, Bişkek Caddesi 135, Çankaya	3281752	3992197	33	9
+Gülizar Zeki Obdan Lisesi	Vatan Caddesi 22, Pendik	2928475	4086623	10	9
+Özel Beyhan Gülücük Anaokulu	Gün Sokak 20, Beykoz	2908021	4109768	10	9
+Gülüm Pekcan Bale ve Dans Okulu	Kavaklıderem Derneği, Güniz Sokak 12, Çankaya	3286193	3990242	10	9
+Gul Eskihisar Cafe and Art Atelier	3024. Sk. No:57, Gebze	2943057	4076997	2	4
+Mitsubishi Motors Yetkili Servisi - Güleç	Diyarbakır Elazığ Yolu No: 52	3925528	3861428	33	9
+Ziraat Bankası Gülyalı/Ordu Şubesi	Ürümbey Mahallesi Ordu Caddesi No: 127 B 52010 Gülyalı Ordu	3806111	4096633	12	9
+Özgür Leblebi Gültepe Sube Fabrika Satis Magazasi	Gültepe Cd. No: 6, Altındağ	3288822	3995307	17	9
+Göymen Avukatlık Bürosu Ankara Avukat Ali Göymen & Avukat Gülden Erdoğan Göymen	Kızılırmak Mahallesi, 1435. Sokak Nova Tower A Blok 11/16, Çankaya	3281049	3990266		9
+Güllüoğlu	Eyüp Sultan Cd. No:36, Kağıthane	2896843	4107948	33	9
+Gulluoglu	General Dr. Tevfik Sağlam Caddesi 70H, Keçiören	3284274	3997282	2	9
+Gülümoğlu	Atatürk Caddesi 1, Osmangazi	2906914	4018118	33	9
+Gulcan Pansiyon	Datça	2755704	3668138	4	4
+Gul Kafeterya	No: urla izmir, Torasan Mahallesi, 521. Sokak No:16	2670887	3832136	1	9
+Güle Cunda	Ulusal Egemenlik Cad No: 33, Ayvalık	2665993	3933338	4	9
+Faruk Güllü	Metro Rezidans, Başakşehir Mahallesi 5. Etap, Yeşilvadi Cd	2880336	4110830	1	9
+Faruk Güllü	Kurtuluş Deresi Cd. No:56, Beyoğlu	2897646	4103964	2	9
+Gülayvalık Otel	Barbaros Cd. 20. Sk. No:32, Ayvalık	2669056	3931449	4	9
+Faruk Gulluoglu	Yağmur Sk. no:1/1, Edirne	2656981	4166838	1	9
+Faruk Güllüoğlu	Tahtakale Mah. Ispartakule Bulvarı Bizimevler 6 T1 Çarşı No:6G no.7, Avcılar	2870983	4106318	33	9
+Faruk Güllüoğlu	Kestane Sk. No:1, Güngören	2888134	4101013	1	9
+Faruk Güllüoğlu	Hasan Halife Mah Vatan Caddesi, Sarı Abdullah Efendi Sk. No :44, Fatih	2894433	4101460	33	9
+Faruk Güllüoğlu	Cumhuriyet Meydanı no:9, Gaziosmanpaşa	2891332	4105854	1	9
+Faruk Güllüoğlu	Atatürk Blv. No:264B, Döşemealtı	3059739	3700175	33	9
+Faruk Güllüoğlu	Ankara Cd. No:214, Karatay	3252515	3792175	33	9
+Faruk Güllüoğlu	KUZUCULAR APT. ALTI, TAŞPAZAR MAHALLESİ 32, Ebulfeyz Elçibey Cd. 28/A, Aksaray	3401799	3836810	33	9
+Hotel Güldal	Marmaris	2825521	3684527	4	4
+Abdülkadir Güllüoğlu	Kavaklık Cd. No:1, Şahinbey	3735667	3705951	33	9
+Gül Optik	Altınordu	3789355	4098037	33	4
+Güldeniz Ticaret	100 Yıl Blv Yavuz Apartmanı no:7/b, Muratpaşa	3069379	3689065	33	9
+Gülcan Kuaför	Atatürk Cd No:32, Bozyazı	3297573	3610267	33	9
+Güleryüz lokantası	Kurtuluş Cd. No:178, Yıldırım	2908343	4019022	1	9
+Guler Hotel	Mahallesi, Çırpanlı Sk. no:10, Alanya	3200513	3654466	4	9
+Güler Optik	Güler Eczanesi yanı, Fidanlık Cd. No:15, Alanya	3204202	3654093	33	9
+Güleç Eczanesi	Yıldız Sk. No:18/B, Kadıköy	2909076	4097762	7	9
+Gül kafe	Gazi Ethempaşa Sokağı No:4, Eyüpsultan	2891995	4104855	2	9
+Gültekinler Life	Menemen	2704540	3854900		4
+Gülkent Sitesi	5088. Sk, Torbalı	2734758	3817401		4
+Gülücük Anaokulu	1821. Sk. No:15, Karşıyaka	2709708	3846013	10	4
+Güleç Piliç	Mithatpaşa Cd. No:54, Menemen	2706900	3860991	33	9
+Gülüş Parfümeri	1437. Sk. No: 8/C, Konak	2714417	3843486	33	4
+Güler mobilya	Vatan Cd 130a, Pamukkale	2913074	3773717	33	9
+Güleçoğlu Lokantası	5638. Sk. no21/A, Yunusemre	2736183	3861150	1	4
+Hotel Gulec	Üçkuyular Cd. No:22, Bodrum	2743614	3703471	4	9
+Gullu Konaklari	No: 44, Selçuk	2743447	3794240	4	4
+Gül Emlak	Süleyman Kamçı Caddesi 37, Şehitkamil	3733624	3708292		9
+Güler Emlak	Edirne Cd. No:22/A D:39750, Lüleburgaz	2735216	4140927		9
+Gul Cicekcilik	Atatürk Blv. 28M, Afyonkarahisar	3054798	3876213	33	9
+Gül Kebap	Anafartalar Caddesi 415, Konak	2713571	3842127	1	9
+Gülbeyaz Balıkevi	Nergiz Sk. 3/1, Ula	2832544	3705173	1	9
+Güler Kebap	Aydın Hatboyu Cd. No:465, Buca	2714273	3837107	1	9
+Gülşen Florist	Yeşilyurt İstasyon Cd. 28/B, Bakırköy	2883786	4096517	33	9
+Gülbahçe Anaokulu	Dilşah Sk. No:4/1, Güngören	2887295	4103014	10	9
+Güler Çorbacısı	Lise Cd. No:4, Mudanya	2892757	4035390	1	9
+Gul Et	Mithatpaşa Cd. No:2/A, Nilüfer	2894236	4021626	33	9
+Güldoğan Mensucat	Eflatun Caddesi 10, Nilüfer	2894638	4023491	33	9
+Gülüş Tasarımı	GÜLÜŞ TASARIMI KLİNİĞİ - FSM OFFİCE, Fatih Sultan Mehmet Blv. NO:20A, Nilüfer	2897741	4021609	6	9
+Gülce Kuaför	Ayasofya Cd. No:43A, Ortahisar	3969705	4100189	33	9
+Gülcan Çiçekçilik	Kızılay Cd. no:12/B, Gebze	2943012	4079745	33	9
+Gülsan Alüminyum	Sanayi Bulvarı 16, Çerkezköy	2863456	4111885	33	9
+şanlıurfa gül	Kuştepe Cd. No:3 D:E, Beylikdüzü	2862696	4099559	1	9
+Gül Büryan	Kadınlar Pazarı, İtfaiye Caddesi 19, Fatih	2895579	4101791	1	9
+Güler Bebe	Hocahanı Sokak, Yeşildirek Sk. No:3 / 1, Fatih	2897297	4101265	33	9
+Gulhane Suites	Alemdar Caddesi Guzel Sanatlar Sokak No:16 Sultanahmet, Istanbul, Fatih	2897761	4101062	4	9
+Gülümoğlu Kebap	12, Tavukçu Bakkal Sk, Üsküdar	2901756	4102174	1	9
+GÜLŞEn OptİK	Ankara Cd. No:103/C, Pamukova	3016996	4050760	33	9
+Gülcan çiçek	Mecidiyeköy, Otello Kamil Sk. no:16/b, Şişli	2900258	4106843	33	9
+Gülistan Lokantası	Cumhuriyet Cd, Burdur	3028255	3771624	1	9
+Gulem Optik	3918. Sk. No:6/8, Bucak	3059287	3745752	33	4
+Gülsoylar İnşaat	Prof. Dr. Orhan Oğuz Cd. No:24, Tepebaşı	3051654	3978973		9
+Gülnihal Coffee	Bekir Avlupınar Caddesi 4, Kütahya	2998811	3942439	2	9
+Güler Tantuni	1. Sk. No:3, Karaman	3321848	3718175	1	4
+Güler Preschool	Hekimköy Sitesi, Mutlukent, 1933. Sk. no:18, Çankaya	3270504	3989273	10	9
+Gulcan Goksu	Atatürk Caddesi 113, Seyhan	3531551	3700240	33	9
+Gulbahcesi Sitesi	"Atatürk Cad, Gül Bahçesi Sitesi", Seyhan	3532302	3700022	4	9
+Gül Yapı	Doğan Sk. no:1, Nevşehir	3470203	3861751		9
+Gül Lokantası	6. Sk. No:8, Sultanbeyli	2929919	4095102	1	4
+Gülsem Perde	Toros Mahallesi 78190 sokak Hatice Ana Apt.Altı No:1A Doğal Park, Çukurova	3529002	3704651	33	9
+Güler Klinik	Ege Plaza, Mevlana Blv. No: 182/26-27, Çankaya	3281240	3989083		9
+Gülsan Gıda	Organize Sanayi Bölgesi 8.Cadde No:17 Melikgazi/Kayseri	3537082	3873405		9
+Gulbahar Pharmacy	No:/A, İncesu Cd. No:73, Çankaya	3286884	3991842	7	9
+Gulistan Table	Geziboyu Cd. No:72, Pendik	2923169	4087427	1	9
+Güleç Izgara	gümüş sokak, Yenişehir	2965669	4027924	1	9
+Ataşehir Güllüoğlü	Kayışdağ cad. Keskin kılıç iş merkezi. No: 19/A ATAŞEHİR/İST	2910539	4097958	33	9
+Gül marmarist	Alemdağ Cd No:393 C ,34773, Ümraniye	2915221	4101589	1	9
+Gül Şömine	No: 168, Sarımeşe Yolu Cd, Kartepe	3006412	4072972		9
+Gül Waffle	Giresun Cd. No:37, Keçiören	3283755	3997102	33	9
+Güller Optik	Etlik Cd 77/C, Keçiören	3283304	3997149		9
+Güler Dentist	Atatürk Bl. No:266A, Atakum	3627406	4133652	6	9
+Gülüş Akademisi	Hasan Celal Güzel Cd. 114/B, Şehitkamil	3733128	3707803	6	9
+Frau Güler	Topyanı, Sokak No:19, Amasra	3238897	4174964	4	9
+Güleryüz Ayakkabı	Turan Özdemir Cd. 34.sokak, Gölbaşı	3763705	3778709	33	9
+Gulluoglu Bilgisayar	602. Cd. İncikent sitesi No:18/B, Karaköprü	3881199	3722158		9
+GUlyali Belediyesi	Gülistan Mah. Ordu Cad. No: 105, Gülyalı	3806323	4096603		9
+Gültekin Peynircilik	Diclekent Bulvarı Çağdaş 1 Apt. Altı No:41/c, DİCLEKENT, Kayapınar	4018708	3794129		9
+Gülbahar kreş	249. Sk. No:22, Kayapınar	4018078	3794377	10	4
+Gül Tesisleri	Yıldızlı Beldesi Sera Gölü Mevkii, Ortahisar	3961795	4098797	1	9
+GÜL Pansiyon Restaurant	Balabanlı köyü, Ayvacık	2621468	3947139	1	9
+Güler Balık Restaurant	Keşan	2654010	4063848	1	4
+Armas Gül Beach	Atatürk Blv. No:81, Kemer	3055487	3661557	4	9
+TÜRK TELEKOM GÜLLÜK	Deniz Mahallesi Anafartalar Cad. No:7 Muratpaşa	3069702	3688677	13	9
+Gülçelik Oto Lastik	Zamanoğlu Cd, Alanya	3197892	3655619	28	9
+Gulbahar Hatun Anaokulu	Selimiye Cd. No:4, Sultanbeyli	2924949	4097021	10	9
+Gul Hamam and Spa	3008. Sk. no 10A D:32, Erdemli	3432246	3660904	33	4
+Manavgat Güllük Kasabı	Ovacık Doğal Kooperatif Ürünleri, Güllük Caddesi 28, Manavgat	3144038	3678047	17	9
+Faruk Güllü Manavgat	Demokrasi Blv. No:72/B, Manavgat	3143798	3678055	33	9
+Gülfer Kocabaş Perde	İnönü Cd. No:102/B, Bodrum	2731682	3710510	33	9
+Gul-Tekin Muhendislik	İnönü Cd. NO:61/D, Bodrum	2731770	3710746	33	9
+Gültepe Kültür Merkezi	2572. Sk. No:7, Konak	2717804	3841175		4
+Güleksan Unlu Mamülleri	Abdi İpekçi Cd. No 203, Bornova	2720187	3843868	33	9
+Gülyapan Yapı Yalıtım A.Ş.	422. Sk. No:2, Bornova	2718499	3844806	33	4
+Kocaturk College Gulab	Ulucak Kemalpaşa Cd. No:4	2738576	3844091	10	9
+GÜL Hanim KonaĞI	Yaka Cd. No:132, Bornova	2732743	3851031	4	9
+Güllük İlk Okulu	Milas	2760405	3723997	10	4
+Güllük Cumhuriyet Parkı	Milas	2759866	3723770	20	4
+Gülcemal Manisa Kebapçısı	1603. Sk. No:3, Şehzadeler	2743340	3861358	1	4
+Güler Bisiklet ve Motosiklet	230. Sk. No:15, Çine	2805936	3761346	33	4
+Gülderenler Anaokulu Bakirköy	İstanbul Caddesi 40, Bakırköy	2883007	4095939	10	9
+Bandırma Güldünya Çiçekçilik	Güldünya çiçekçilik Bandırma, Atatürk Cd. 55 B	2797227	4035294	33	9
+Gül İstanbul Evleri	Orkide Cd. No:10, Esenyurt	2869084	4100802	4	9
+Gültekin Unlu Mamülleri	Şükrübey Cd No:5 D:1, Avcılar	2873465	4097929	33	9
+Güllü Bayan Kuaförü	şirinevler mahallesi kazım caddesi 2.sokak4c, Bahçelievler	2884753	4099595	33	9
+Faruk Gulluoglu Istoc	"İstoç Yolu, Milas Caddesi 25", Bağcılar	2882091	4106661	1	9
+Özel Gülçin Anaokulu	Arabacı Caddesi 8A, Çorlu	2785482	4116077	10	9
+Yusuf Güler Kuaför	Avni Akyol Blv. Bina no.3 d blok dükkan 6, Başakşehir	2868528	4107005	33	9
+Gultas 4x4	Güngören - Bağcılar Sanayi Sitesi No:10, Başakşehir	2880542	4107845	27	9
+Faruk Güllüoğlu Sultangazi	50. Sk. No:2, Sultangazi	2885998	4110666	33	4
+Gülmahal Sosyal Tesisleri	Eski Edirne asfaltı orman girişi, Arnavutköy	2878623	4115313	1	9
+Guler Kuruyemiş 1973	Demirkapı Caddesi 23, Bayrampaşa	2890963	4103521	17	9
+Gül Ebru Kantin	Fatih	2896885	4101132	1	4
+Espressolab Sultanahmet Gülhane	Alemdar Cd. No: 6/D, Fatih	2897883	4100940	2	9
+Gülfem Hatun Konağı	Gülfem Hatun Sok No:14, Üsküdar	2901488	4102366	1	9
+Ara Güler Museum	Yapı Kredi Bomontiada, Ara Güler Müzesi Tarihi Bomontiada Bira, Şişli	2898058	4105832	21	9
+Faruk Güllü Balat	Ayvansaray Mah, Ayvansaray Cd. No:25, Fatih	2894497	4103764	33	9
+Gülhan Sultan Anaokulu	Mercan Sk. No:26, Eyüpsultan	2892028	4107660	10	9
+GÜL MobİLya Burdur	Akdeniz Bulvarı 15, Burdur	3028746	3771253	33	9
+Güler Ocakbaşı Restaurant	Keskin Kalem Sok. No:37, Şişli	2900941	4106928	1	9
+Gülay Tiran Hairstylist	Ayazma Yolu No 1b, Beşiktaş	2903221	4107824	33	9
+Gülpa Alışveriş Merkezi	Hökez Blv. No: 68, Bucak	3057432	3746472	1	9
+Ertan Gülpınar Meram	Yeni Meram Caddesi 22	3247303	3786954	33	9
+Dr. Gülgün Zengin	İhsaniye Mh. Sultan Cem Cd. A Plaza A Blok No:35, D:201, Selçuklu	3248571	3787407	6	9
+Gül Çiğ Köfte	4531. Sk. No:19, Isparta	3053665	3778580	1	4
+Gülkent Anadolu Lisesi	6 Mart Atatürk Cd No:66, Isparta	3056236	3776151	10	9
+Gul Pide Salonu	Toklu mahallesi kurankursu caddesi Gül sitesi f blok altı Gül pide, Ortahisar	3969141	4099980	1	9
+Gulen Yuzler Anaokulu	Kontrol Sk. No:9, Odunpazarı	3054242	3976579	10	9
+Ereğli Gülbahçe Parkı	Ereğli	3404309	3750431	20	4
+Kasım Gülek Köprüsü	Gazipaşa Blv, Seyhan	3532487	3700522		9
+Faruk Güllüoğlu Adana	Turgut Özal Bulvarı 31B, Çukurova	3531404	3703668	1	9
+Kebaphan Halil Gülçimen	Ceyhun Atuf Kansu Cd. 42/C, Çankaya	3281647	3990307	1	9
+Gulsehir Kaya Lunapark	Çevreyolu Caddesi 1/3, Gülşehir	3462263	3875007	32	9
+Güldoğan Sürücü Kursu	NEVŞEHİR CADDESİ 2/3, Gülşehir	3461947	3874248	10	9
+Gülpar Renault Dacia	Osman Kavuncu Bulvarı 538, Melikgazi	3534536	3875412	33	9
+Gülbahçe Sosyal Tesisleri	KUMARLI TRAMVAY DURAĞI, Sivas Blv. NO:332, Kocasinan	3556020	3875805	1	9
+Gülhan Doğan Huzurevi	No:, Turan Güneş Blv. No:63, Çankaya	3285851	3986532	28	9
+Gül Coffee Shop	Hacı Bayram Veli Cd. No:4, Altındağ	3285740	3994286	2	9
+Kuafor Gul ve Ahmet	Misket Sk. 16/E, Çankaya	3281660	3992976	33	9
+Ali Güler Bellona	Karacakaya Cd. No: 85, Altındağ	3289967	3995826	33	9
+Gulhanim Karasu Ilkokulu	4. Akarsu Sk. No:1, Yıldırım	2913263	4019236	10	9
+Güllüoglu - Tuzla Sahil	Tahaffuzhane Caddesi 68, Tuzla	2929777	4081695	1	9
+Kozyatağı Gül Eczanesi	Kürkçü Sk. NO:7 / A, Kadıköy	2909474	4097487	7	9
+Güllüova Et Restoran	Demirciler Mahallesi Hafizehanım Sokak No:11 Dilovası KOCAELİ	2955640	4084569	1	9
+Gültaş Granit Mermer	Evren Cd No:9, Maltepe	2912290	4096934	33	9
+Alper Gültekin Merkez	Meriç Cd. 5 5, Ataşehir	2912214	4099080	1	9
+Vefakent Gülbahçe Sitesi	Uzunçiftlik - Sapanca Yolu No:22, Kartepe	3004791	4074682		9
+Gül Oto Döşeme	1521. Sokak No:5, İvedik organize sanayi bölgesi/yenimahalle	3276014	4000109		9
+Dr. Gulcan Yuksekal	Şht. Mehmet Karabaşoğlu Cd. No:65/3, Serdivan	3035528	4077528		9
+FK Güleryüz Saat	Semerciler Mah. Saraçlar Sok. Birkent Psj. No:12/B Adapazarı	3039979	4077665	33	9
+Gul Cafe and Restaurant	Şahinbey Cd No:1, Karabük	3262065	4120833	3	9
+Abdullah Gül Parkı	Cumhuriyet Cd, Turhal	3606967	4038517	20	9
+Gulsan Holding Gaziantep	Başpınar OSB Mah. 83102. Cad. No:18, Şehitkamil	3729206	3715047		9
+Guleryuz Sivas Koftecisi	11-Aliağa Cami Sk. 4 B, Sivas	3701696	3975069	1	9
+H. Fehime Güleç Elementary	Tüfekçi Yusuf Blv, Şahinbey	3739662	3706222	10	9
+Gul Bedesten Konagi	Vali Fuat Caddesi 27, Eyyübiye	3878762	3715436	4	9
+Grand Gülizar Otel	Cumhuriyet Cd. No: 167/1, Haliliye	3879604	3715954	4	9
+Çağlayan gül restaurant	çağlayan beldesi atatürk mah, Erzincan	3949705	3974939	1	9
+Geçit Büryan Gültepe	Ela Rezidans, Aşık Veysel Blv. No : 6, Batman	4113752	3791662	1	9
+Faruk Güllüoğlu Meydan	İskenderpaşa Caddesi 29A, Ortahisar	3973139	4100491	33	9
+Gül Pansiyon Uzungöl	Uzungöl Yeni Mah. No:37, Çaykara	4028558	4062170	4	9
+Gulut Köy Evi	Meydanköy Köyü Yolu, Çamlıhemşin	4093349	4089191	4	9
+Babuş Kokoreç GÜLŞAH'IN YERİ	Ayvalık	2666651	3927066	1	4
+Güler Pide ve Lahmacun Sarayı	Fasih Kayabalı Cd. No:105/C, Akdeniz	3462498	3680456	33	9
+Güler Kebap Menderes Şube	143. Sk. :5/A, Menderes	2713099	3825965	1	4
+Gülsüm Hanım Kahvaltı Evi	Kuşadası Söke Yolu	2732339	3777832	1	9
+Gulsa Tibbi Cihazlar ve Malzeme	Pancar Organize Sanayi Bölgesi 9.Cadde No.10, Torbalı	2725027	3821824	6	9
+Uzman Dr. Gülcan Çelik	Işılay Saygın Sokağı, Konak	2714772	3843269	6	9
+Özel Bornova Gülbebeğim Anaokulu	911. Sk. No:46, Bornova	2719381	3847510	10	4
+Ziyafet Pide Salonu GÜLLÜK	346. Sk. No:3, Milas	2759831	3723730	1	4
+Cheers Cafe Bar Gulluk	Hermias Cd. No:63, Milas	2759520	3723724		9
+Akyaka Gulemce Apart & Villas	Mimoza Sokak 16, Ula	2832632	3705818	4	9
+Güler Park Hotel Bursa	Ören Sk. No:6 D:27, Nilüfer	2884650	4022824	4	9
+Gül Et Restaurant & Kasap	Mithatpaşa Caddesi 4A, Nilüfer	2894250	4021638	33	9
+Faruk Güllüoğlu Bursa Balat	Piknik Cd. NO:48E, Nilüfer	2894034	4026701	33	9
+Muhammet Gül Esnaf Lokantasi	Cumhuriyet Mahallesi Nazım Hikmet Bulvarı Metropol Center C Blok, Esenyurt	2864900	4101946	1	9
+Çorlu Güler Sürücü Kursu	Kemalettin Mah. Salih Omurtak Cad. Gür İş Merkezi No:180 Kat:5/81, Çorlu	2780421	4115919	10	9
+Guler Palas Hotel & Rooftop	Vefa Cd. 54/1, Fatih	2895882	4101584	4	9
+Güldiş Ağız ve Diş Sağlığı	Kocatepe Mah. Kocatepe Cad, 32. Sk. No:34 D:C, Bayrampaşa	2889808	4105145		9
+Gultepe Imam Hatip Ortaokulu	Talatpaşa Cd. No:219, Kağıthane	2899400	4107989	10	9
+Kuveyt Türk Gültepe Şubesi	Talatpaşa Cd. No: 70, Şişli	2900349	4107874	12	9
+Gülüm Kebap ve Lahmacun Salonu	Atatürk Oto Sanayi Sitesi 2. Kısım, 26. Sokak No:1055, Sarıyer	2901813	4111638	1	9
+Gül Residence Plus Denizli	6073. Sokak 1, Pamukkale	2909545	3774517	32	9
+GÜLtaŞ Isitma SoĞUtma SİStemlerİ	Karyağdı Sk. no:11, Burdur	3028697	3772353		9
+Accell Bİke Shop Gülcenbay	ACCELL BIKE SHOP, Ulus Cd. No:126, Pamukkale	2909137	3775217	33	9
+Faruk Güllü Konya Meram	Gazze Caddesi 13i, Meram	3247071	3785460	2	9
+Oz Gulsen Surucu Kursu	Alaaddin Blv. no:32, Konya	3249452	3787190	10	9
+Gulcu Unlu Mamulleri Market	Ayazma Caddesi 4, Isparta	3056750	3775961	33	9
+Gülendam Kaymak ve Unlu Mamüller	2913 Sokak NO.16, Afyonkarahisar	3049594	3880359	33	9
+Pilates Club By Gülşah Taşkın	Kanuni bulvarı, 5365.sokak koz beytepe evleri c blok no:7, Çankaya	3271325	3986034		9
+MeŞHur GÜLÇİMen Aspava Emek	Bişkek Cd. 74/B D:06490, Çankaya	3281705	3991652	1	9
+Elmacıoğlu İskender - Gültepe Şube	Şehit Üsteğmen, Şht. Üst. Mustafa Şimşek Blv. No:56, Melikgazi	3550155	3872003	1	9
+Gülen Muharrem Pakoğlu Ortaokulu	Emek Mahallesi, Bişkek Cd. No:9, Çankaya	3281831	3992719	10	9
+Kırıkkale Güleç ABC Okulları	1740. Sokak 39, Kırıkkale	3355010	3986483	10	9
+Gülce Epilasyon ve Güzellik Salonu	Selçuk Bey Cd. No:9, Yıldırım	2911217	4018029	33	9
+GÜL BAHÇE KIR Düğünü	1. Sokak 2, Orhangazi	2930966	4047599		9
+Gülistan Kız Kur'an Kursu	Akpınar Cd, İnegöl	2953233	4009920	10	9
+Dovmeliyim Guleryuz Dovme Piercing	Emin Ali Paşa Cd. Zakkum Sok Karataş İş Merkezi No:33A Giriş, Maltepe	2910046	4095483		9
+Gülüm Döner Kebap ve Lahmacun	Kadir Has Cd. No:33, Maltepe	2911841	4094430	1	9
+Özel Beyhan Gülücük Anaokulu	Gün Sokak 20, Beykoz	2908391	4109704	10	9
+gülensu ilk ögretim okulu	gülensu mah okulsokak, Maltepe	2916435	4093578	10	9
+Gulhane Askeri Tip Akademisi	Aşağı Eğlence, Keçiören	3284352	3996813	6	9
+Guloglu Tan Pide Salonu	İstiklal Cd. No:106, İzmit	2992675	4076404	1	9
+Güldalı Konak ve Butik Otel	Çeşme Mahallesi Erkut Sokak, Eski Cami Sk. Yanı, Safranbolu	3269182	4124401	4	9
+Gulevi Safranbolu Heritage Hotel	GüleviSafranbolu Hotel, Hükümet Sk. No:46	3269144	4124556	4	9
+Ayşe Gullu Çetin İlkokulu	Tepecik Sk. No:14, Kilis	3710782	3672790	10	9
+Florist Gülüm Çiçek Salonu	/8, Cumhuriyet Cd. No:169, İlkadım	3634982	4127951	33	9
+Gulsen Batar Anadolu Lisesi	133369. Cad. No.5, Şahinbey	3735039	3701276	10	9
+Mahmut Gulec Ilkogretim Okulu	67 nolu sok, Şahinbey	3735257	3705031	10	9
+Güllüoğlu Baklava Efkan Güllü	Gazi Muhtar Paşa Blv. 29/B, Şehitkamil	3736676	3706984	33	9
+Güllüoğlu - Ömer Güllü Baklava	Sabahat Göğüs Cd. No:4, Şehitkamil	3737716	3707162	33	9
+Güllüoğlu - Ömer Güllü Baklava	Gaziantep Havaalanı, Oğuzeli	3747359	3694715	33	9
+Gülistan Otel Cafe Restaurant	İsmet Paşa Cd. No:152, Zara	3775484	3989733	4	9
+Hopa Gülcihan Park Otel	Hopa	4141930	4139386	4	4
+Binnaz Güler Sac Tasarim Uzunkopru	Anabacı Cd. No:1/B, Uzunköprü	2668668	4126630	33	9
+GGG Güvençoğlu Kuyumculuk Güllük Şube	No:, Güllük Cd. No:56, Muratpaşa	3069525	3689052	33	9
+Op. Dr. Zühal Gül Özpınar	İsmet Gökşen Cd. No:84/3, Muratpaşa	3073981	3685841	6	9
+Özel Gültepe Uğur Sürücü Kursu	Piri Reis Cd. NO:39, Konak	2717023	3841592	10	9
+Selcuk Sirince Gulgun Ablanin Yeri	Selçuk	2743173	3794267	1	4
+Bizim Tavukçu ve Gıda Beypiliç Güllük	145. Sk. No: 1/A, Milas	2760021	3723842		4
+Gul Bahcesi Kahvalti ve Yemek Salonu	Atatürk Mah. Samanyolu Sokak. No: 8/B, Boğaziçi Temel Lisesi Karşısı, Tire	2772545	3810056	1	9
+Güler Kebap Pide Lahmacun Salonu	Kavakdere Cd. No:152, Nilüfer	2898357	4019458	1	9
+Bursa Çocuk Doktoru Ayfer Güleç	Mihraplı Cd. No:4, Nilüfer	2899336	4020685	6	9
+Gül Dilek Güzellik Salonu Çorlu	Salih Omurtak Cd. No:36/B, Çorlu	2783037	4115295	33	9
+Gülden Kaya Sanat ve Spor Akademisi	Çamlıbel Caddesi 8, Çorlu	2783955	4115744	10	9
+Gulum Kilis Pide Ve Kebap Salonu	Yoğurthane Cd. No:15, Büyükçekmece	2851347	4099899	1	9
+Dentaluna İmplant ve Gülüş Estetiği Kliniği	Vali Konağı Cd. Haşimbey Apt No: 75, Kat: 7, Şişli	2899049	4105103	6	9
+Ziraat Bankası Gültepe/İstanbul Şubesi	Ortabayır Mahallesi Talatpaşa Caddesi No: 48 34413 Kağıthane İstanbul	2900511	4107908	12	9
+Ziraat Bankası Gülkent/Isparta Şubesi	Modern Evler Mahallesi 102 Caddesi No: 58 32200 Isparta	3054938	3777538	12	9
+Gülümser Hatun Termal Otel ve Spa	Afşinbey Cad No:30, Kütahya	2983017	3950240	4	9
+Gödet Saklı Cennet Güldere Köyü	Karaman Güldere Köyü	3347041	3702393	4	9
+Ziraat Bankası Gülağaç/Aksaray Şubesi	Meydan Mahallesi Turgut Özal Caddesi No: 1 A / 68900 Gülağaç Aksaray	3434555	3839428	12	9
+Meşhur Gülçimen Aspava - Mustafa Kemal	Şehit Aybüke Yalçın Caddesi No:23, Çankaya	3276971	3991058	1	9
+Ziraat Bankası Gülşehir/Nevşehir Şubesi	Karavezir Mahallesi Kızılırmak Caddesi No: 81 A 50900 Gülşehir, Nevşehir	3461938	3874378	12	9
+Özel Ahmet Gültekin Sanat Kursu	397. Sk. No:13/A, Gemlik	2914170	4044379	10	4
+Gül Ağız ve Diş Sağlığı Polikliniği	Üsküdar Cd. No:16, Kartal	2918300	4088920	6	9
+Beyaz Gül Pasta Cafe Restaurant	Cengiz Topel Cd. No:41/A, Ataşehir	2911897	4098219	33	9
+Gul Oto Bosch Car Servis	Zeytin Dalı Sok. No:18, Maltepe	2913661	4093579	27	9
+Vali Muammer Guler Ogreci Yurdu	Atatürk Mah, Ataşehir	2913722	4098555	4	9
+Beykoz Gül Balık Restaurant and Cafe	Kelle İbrahim Cd. No:21, Beykoz	2909539	4112854	1	9
+Karabuk Universitesi Kamil Gulec Kutuphanesi	Karabük	3265747	4120816	26	4
+Dr. Gül Findik Dermatoloji Kliniği	Kat:1, Alparslan Blv. No:23, Atakum	3627141	4133291	6	9
+Gülizar Samil Aktaş Anadolu Lisesi	Dr. Sadık Ahmet Cd. 19.Sok No:21, Onikişubat	3686564	3759615	10	9
+Gülyalı İlçe Milli Eğitim Müdürlüğü	Yeniköy Caddesi 5, Gülyalı	3805019	4096719		9
+Vakfıkebir Gulbahar Hatun Anadolu Lisesi	Kemaliye Mah. Okullar Cad, Vakfıkebir	3928444	4104843	10	9
+Güllova Piknik Alanı Balık Restaurant	Güllüova Mahallesi 8.cad 50 sok Güllüova Bulanık yol, Piknik Alanı	4231076	3907467	1	9
+Antalya Isitme Cihazları Merkezi Gulluk Sube	Memurevleri Mah, Muratpaşa	3068951	3689956		9
+Serik Gülsün Süleyman Süral Meslek Yüksekokulu	Akdeniz Üniversitesi Serik Yerleşkesi	3109316	3691945		9
+Serbest Muhasebeci Mali Müşavir Hasan Güler	Dalgıç Sk. No:17, Nilüfer	2895239	4019866		9
+Gülenyüz Kreş, Gündüz Bakımevi ve Eğitim Hizmetleri	Tepe Başı Caddesi 18, Süleymanpaşa	2756631	4098700	10	9
+GÜLen GÜNeŞ ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	1328. Sokak 30, Sultangazi	2890295	4109486	10	9
+Op Dr Ramazan Guler Estetik Klinigi	Abdi İpekçi Cd. park apartmanı no 1 Kat 1daire 4, Şişli	2899096	4105080		9
+Adanalı İsmail Gültekin Usta Kebap ve Lahmacun	Aşağı Yağdan Sokak 24, Niğde	3465724	3796148	1	9
+Gülen Çocuk Rehabilitasyon ve Özel Eğitim Merkezi	1981. Sk. 2/A, Kırşehir	3417096	3915072		4
+Gülüş Atölyesi Ağız ve Diş Sağlığı Polikliniği	Bosna Blv No 20/A, Ümraniye	2908257	4102624	6	9
+Gül-Al Otomotiv BMW Yetkili Servisi	Ekşioğlu Mahallesi Şehitler Caddesi, İstanbul	2923672	4102977	8	9
+Cumhuriyetkoy Gul Park Kahvaltı Ve Et Mangal	Beykoz Caddesi 44/1	2925532	4112319	1	9
+Özel Gülenyüzelele Özel Eğitim Ve Rehabilitasyon Merkezi	Hüyük Caddesi 2/a, Çorum	3496990	4054060	10	9
+Sehit Hakan Gulsen Anadolu Imam Hatip Lisesi	Mustafa Yücel Özbilgin Blv. No:26, Menemen	2708694	3860433	10	9
+Ayşe Gülsevim Ali Rüştü Kaynak Anadolu Lisesi	1504. Sk, Bodrum	2740632	3703627	10	4
+Zeynep Gülin Öngör Kız Teknik Ve Meslek Lisesi	Akhisar	2780404	3890258	10	4
+Gulenyuz Kres ve Gunduz Bakimevi Ozel Egitim Hizmetleri	Tepebaşı Cd No:12, Süleymanpaşa	2756608	4098682	10	9
+Gülay Kaynak Sarıkaya Teknik Ve Endüstri Meslek Lisesi	Hüseyin Yılmaz Caddesi 33, Pamukkale	2910058	3774535	10	9
+Emin Gülmez Meslek Yüksek Okulu Konferans Salonu	Oğuzhan Kampüsü, Bucak	3060416	3746221	11	9
+Mamak Ali Gültekin Özel Eğitim Uygulama Okulu	593. Sk. No:17, Mamak	3290858	3992101	10	4
+Birecik Oto Kiralama ve Gülpınar Rent A Car	Meydan mah. Hastane Caddesi Yavuz Petrol Karşısı No:140, Birecik	3797896	3701884		9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+Dr. Deniz Güleryüz Çakmak Bursa Tüp Bebek ve Kadın Doğum Uzmanı	Bulvar Kasabı, Tuna Caddesi 169, Nilüfer	2897901	4022373	6	9
+Smellgarden Perfume kışla Mah güllük cad No:36/c muratpaşa Antalya Turkey	Güllük Caddesi 36C, Muratpaşa	3069625	3688877	33	9
+Gülcüler	Ata Cd, Balçova	2705802	3839391	33	9
+Guldeste	Avni Gemicioğlu Cd. No:70, Şehzadeler	2742430	3861813	33	9
+Gulluoglu	Heykel Cafe, Atatürk Caddesi 39, Osmangazi	2906651	4018296	33	9
+Güleryüz	Saydamlar Sk. No:3, Karatay	3254427	3787189	1	9
+Güleryüz	Talatpaşa Blv No:176 D:B, Çankaya	3287904	3993360	33	9
+Gülbeşeker	Karakayış Caddesi 301, Karatay	3252610	3790838	2	9
+Gülyurt	Mareşal Fevzi Çakmak Blv. 5. Sokak, Afyonkarahisar	3055481	3875508	2	9
+Gülnayın A.Ş.	Sefa Özler Cd. no.3/D, Seyhan	3532491	3698676	33	9
+Gultekinetpirzola	83085. Sk. No:3, 3/B, Çukurova	3527224	3706408	1	4
+Gülsan	Fatih Blv. No:578, Sultanbeyli	2929908	4094551	33	9
+GÜLER	Siverek	3929307	3772746	33	4
+Gulec Hotel	Binbirdirek Mahallesi Dostluk Yurdu Sokak No:2 Çemberlitaş, Fatih	2897241	4100707	4	9
+Faruk güllü	Atatürk Cd. 191 A, Çanakkale	2640904	4013290	33	9
+Faruk Güllü	zafer mah. Dumlupınar cad, Yan Yol no:40 e-5, Bahçelievler	2883849	4099245	33	9
+Faruk Güllü	Turgut Özal Bulvari 24/A, Küçükçekmece	2876664	4103477	1	9
+Faruk Güllü	Bağcılar Cd. 7/A	2885680	4103342	33	9
+Faruk Güllü	Avni Akyol Blv. Loca D Blok, Başakşehir	2868556	4107010	33	9
+Faruk Güllü	Kozyatağı E5 Ankara Asfaltı, yan yol Golden Plaza F Blok No:35, Kadıköy	2909148	4098396	33	9
+Faruk Güllü	Vizyon Tower, Yeni Batı Mahallesi Fatih Sultan Mehmet Bulvarı No:650/N, Yenimahalle	3266055	3997504	33	9
+Guler Tatlihanesi	Talatpaşa Cd. No: 45, Ayvalık	2669234	3931849	33	9
+Gülden Gelinlik	Ismail Saraç Cd No:35, Keşan	2663102	4085324	33	9
+Faruk Güllüoğlu	Airport Business Center, Serik Cd. D:6, Kepez	3076973	3690888	1	9
+Faruk Güllüoğlu	Serik Caddesi 345, Kepez	3078608	3692034	33	9
+Faruk Güllüoğlu	Ataköy 7-8-9-10 Ataköy 9 Kısım Atrium Çarşısı, D:2-23, Bakırköy	2884572	4098853	33	9
+Faruk Gulluoglu	Salih Omurtak Caddesi 73, Çorlu	2781652	4115527	1	9
+Faruk Gulluoglu	Mahir İz Caddesi 2, Üsküdar	2904166	4102166	33	9
+Gül Pansiyon	İncirli Çeşme Sk. No: 24, Dikili	2693128	3893614	4	9
+Kaş Gülşen	Atatürk Blv. NO:30/A, Kaş	2963892	3620124	1	9
+Güler Auto	Kirazlı Sk. No:46, Elmalı	2991776	3673323	33	9
+Güler Saat	Meltem, Kazım Karabekir Cd. 41/A, Muratpaşa	3068023	3689619	33	9
+Gül Kuaför	Cumhuriyet Cd. 14D, Serik	3100821	3688598	33	9
+Gülümseyen Mutfak	Toroslar Cd. SAADET APT D:84 B, Muratpaşa	3067076	3689708	1	9
+Gülüm Avm	Şht. Rıdvan Çakır Cd. 31/A-B, Didim	2727075	3737480	19	9
+Gulluk Sahili	Cumhuriyet Caddesi, Muratpaşa	3069757	3688496	1	9
+Güler Kuaför	1258. Sk. 82/A, Muratpaşa	3071258	3688653	33	4
+Güler İletişim	Yaşar Doğu Cd. No:2/A, Perşembe	3777816	4105932	33	9
+Guler Opel	677/46. Sk. NO: 10, Buca	2713984	3834905	27	4
+Gültepe İzmir	izmir, Konak	2717290	3841606	19	9
+Gul Tuhafiye	Gazi Cd. 59/A, Burdur	3028805	3772001	33	9
+Gülay Kuaför	40/B Dr, Mehmet Ali Altın Cd, Mamak	3288535	3992240	33	9
+Gani Güleç	1362. Sokak 22A, Konak	2713939	3842375	33	9
+Gulistan Sofrası	Gonca Sokak 29, Beşiktaş	2922306	4089816	1	9
+Gülka Ambalaj	Sanat Caddesi 1/1, Bornova	2718062	3842746		9
+Gülşen Kasap	Kurtuluş Cd, Germencik	2760402	3786998	33	9
+Guldeste Lokantasi	94. Sk. 20/A, Nazilli	2832363	3791115	1	4
+Güllük Belediyesi	Adnan Menderes Caddesi 10, Milas	2759901	3723859		9
+Baklavacı Gultekin	158. Sokak 12, Yatağan	2813889	3734168	33	9
+GÜLer PeynİRcİLİK	Hüseyin Tümer Cd. No:32/c, Gönen	2765126	4010823	33	9
+Gülen Optik	Kızılay Cd. No:22/D, Altıeylül	2788269	3964524	33	9
+İhsaniye Gülbahçe	Bandırma	2798569	4035206	10	4
+Gülplaj Otel	Sahil Yolu, Erdek	2778830	4040331	4	9

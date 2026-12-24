@@ -1,0 +1,401 @@
+#3_52_76 3_53_77 3_52_77 3_53_76 3_52_79 3_52_80 3_51_80 3_58_82 3_58_81 3_53_80 3_53_79 3_54_77 3_53_78 3_52_81 3_53_81 3_53_83 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_57_82 3_82_79 3_62_73 3_74_73 3_60_81 3_60_75 3_65_79 3_54_76 3_55_75 3_67_82 3_57_81 3_59_81 3_58_72 3_60_72 3_61_72 3_81_74 3_63_73 3_65_72 3_64_73 3_64_72 3_68_73 3_68_72 3_55_76 3_58_80 3_66_72 3_66_73 3_64_80 3_55_74 3_66_79 3_69_73 3_72_72 3_54_74 3_74_74 3_71_73 3_70_73 3_54_75 3_54_73 3_61_82 3_71_72 3_64_75 3_55_77 3_64_81 3_61_81 3_70_83 3_54_79 3_54_80 3_54_81 3_54_78 3_69_74 3_58_74 3_58_75 3_68_81 3_56_75 3_55_78 3_56_74 3_55_79 3_61_77 3_57_75 3_57_76 3_56_76 3_55_80 3_56_77 3_72_74 3_55_82 3_57_78 3_58_78 3_56_78 3_56_79 3_57_80 3_56_80 3_84_74 3_56_82 3_55_81 3_73_81 3_54_82 3_55_83 3_54_83 3_73_75 3_61_79 3_79_80 3_78_80 3_60_74 3_61_74 3_76_81 3_69_81 3_77_74 3_78_75 3_69_75 3_61_75 3_63_75 3_80_75 3_73_79 3_63_74 3_59_75 3_65_75 3_58_77 3_60_78 3_59_78 3_59_76 3_60_80 3_59_79 3_60_79 3_61_76 3_62_76 3_62_77 3_62_78 3_63_79 3_63_78 3_80_77 3_64_79 3_60_77 3_64_76 3_65_76 3_60_76 3_66_74 3_68_75 3_68_74 3_71_77 3_70_74 3_67_75 3_67_76 3_68_76 3_68_78 3_69_77 3_70_76 3_70_77 3_71_76 3_71_74 3_67_78 3_68_79 3_69_78 3_67_79 3_69_79 3_59_80 3_79_81 3_65_80 3_59_82 3_62_81 3_63_80 3_62_80 3_63_81 3_66_80 3_68_80 3_67_81 3_71_81 3_60_82 3_62_82 3_63_82 3_65_82 3_66_81 3_68_82 3_69_82 3_71_82 3_70_82 3_72_82 3_70_81 3_72_73 3_73_72 3_72_80 3_72_81 3_73_82 3_73_80 3_71_83 3_72_83 3_73_73 3_73_74 3_73_76 3_74_78 3_74_79 3_74_81 3_74_82 3_74_76 3_64_83 3_68_83 3_75_74 3_64_82 3_75_75 3_74_77 3_76_76 3_76_75 3_77_75 3_78_77 3_78_76 3_78_73 3_80_73 3_78_74 3_80_74 3_75_81 3_78_79 3_79_77 3_79_78 3_79_79 3_82_75 3_65_83 3_67_83 3_70_84 3_80_76 3_78_81 3_78_82 3_79_82 3_75_82 3_80_81 3_81_81 3_81_82 3_82_74 3_83_75 3_82_76 3_82_77 3_83_77 3_83_79 3_84_76 3_84_75 3_83_74 3_85_79 3_88_79 3_87_79 3_86_77 3_82_82 3_86_81 3_84_82 3_86_76 3_88_75 3_83_82 3_83_81
+E Havuz Market	Farilya mah, İnönü Cd. 3/6, Bodrum	2734348	3711726		9
+Bodrum Havlu	İnönü Cd. No:24, Bodrum	2734846	3711353	33	9
+Havuzlu Restaurant	Gani Çelebi Sk. Kapalıçarşı No:3, Fatih	2896713	4101065	1	9
+Havesome Coffee	Bostan Sk. No: 4/A, Şişli	2899282	4104993	2	9
+Havana Club Alanya	Müftüler Sk, Alanya	3199878	3654155		9
+Avis Denizli Havalimanı	Cumhuriyet SB Mahallesi Denizli Çardak Havaalanı	2969012	3777370		9
+Havzan Etliekmek 6	Şeyh Şamil Mahallesi Eyüp Sultan Caddesi, Oval Çarşı No:54/D, Selçuklu	3250291	3793743	1	9
+Havuzbası Dugun Salonu	Vefa Mah, Kütahya	3000221	3943366		9
+Avis Kayseri Havalimanı	Yeşil Mahallesi Mustafa Kemal Paşa Bulvari, Kayseri	3548168	3876509		9
+Emex Otel Havuz	Ömer Türkçakal Caddesi 18, İzmit	2994433	4074763	24	9
+Avis Gaziantep Havalimanı	Sazgın Mahallesi Gaziantep Havalimanı Yolu	3747387	3694493		9
+Avis Trabzon Havalimanı	Üniversite Mahallesi Atatürk Bulvari Trabzon Havalimanı	3978062	4099452		9
+LÜKS Pastaneleri Havuzbaşı	Havuzbaşı Mevki, Etso Bina Yanı, Erzurum Merkez, Yakutiye	4126447	3990527	33	9
+Havran Zeytindalı Wedding Hall	Cumhuriyet Cd. No:175, Havran	2708203	3955930		9
+Havalim Hair Saloon and Makeup	Mehmet Akif Ersoy Mahallesi Albayrak Meydanı 10021 Sokak Meydan, Merkezefendi	2903903	3778639	33	9
+Burhan Felek Yüzme Havuzu	Nuhkuyusu Cd 14/1, 34632, Üsküdar	2902901	4101533	24	9
+Yesilpinar Kapali Yuzme Havuzu	Sevgi Sokak 1, Eyüpsultan	2892576	4107877	24	9
+1. Hava İkmal İstasyonu	Şölen Sk. No:17, Odunpazarı	3056271	3975318	10	9
+Aksaray Olimpik Yuzme Havuzu	Ebulfeyz Elçibey Cd. No:29, Aksaray	3401548	3836694	24	9
+Göreme Açık Hava Müzesi	Göreme Beldesi, Avanos	3484472	3864026	21	9
+Adasu Kocaeli Yüzme Havuzu	Sakıp Sabancı Blv. no:98, İzmit	2999350	4077153	24	9
+Taskopru Kapali Yuzme Havuzu	Şht. Mehmet Sözen Sk. No:6, Taşköprü	3420617	4149800	24	9
+Budget Rize Artvin Havalimanı	İkiztepe Mah. İkiztepe Cd. Rize Artvin Havalimanı Terminal Binası, Pazar	4084542	4117449		9
+Anafartalar Kapalı Olimpik Yüzme Havuzu	Özgürlük Caddesi, 24 Kasım Sk. No:24, Çanakkale	2641130	4016238	24	9
+Havzan Çiftlik Tantuni Kokoreç Salonu	Derbent Sk. No:11, Meram	3246872	3786301	1	9
+Dumlupınar Üniversitesi Olimpik Yüzme Havuzu	Evliya Çelebi Caddesi 9, Kütahya	2989355	3948358	24	9
+Michelin - Ön Oto - Havsa Euromaster	Ankara Asfaltı 1.Km, Samsun	3566558	4095685	28	9
+Ondokuzmayıs Üniversitesi Olimpik Yüzme Havuzu	Atatürk Bl. 19 Mayıs Üniversitesi Olimpik Yüzme Havuzu No:184, Atakum	3622089	4137796	24	9
+Hilton Garden Inn Istanbul Atatürk Havalimanı	Yalçın Koreş Cd. No:14, Bahçelievler	2881571	4102304	4	9
+İstanbul Büyükşehir Belediyesi Bahçelievler Yüzme Havuzu	Mehtap Sk. No:17, Bahçelievler	2888056	4100200	24	9
+Körfez Belediyesi Yüzme Havuzu ve Spor Kompleksi	Yunus Emre Cd. No:18, Körfez	2976816	4077499	24	9
+Deniz Otopark - Çukurova Havalimanı Otopark - Çukurova Havalimanı Otopark Ücreti	Cemal Gürsel Blv, Tarsus	3507500	3697740	16	9
+Haveli Restaurant	Atatürk Caddesi, Haşimişcan Mah, 1306. Sk. No. 7/A, Muratpaşa	3070856	3688143	1	9
+Gazipasa Havalimanı	Paşabey Sok, Antalya	3230160	3629725		9
+Havuzlu Bahce	Florya Cd. No:2, Bakırköy	2878990	4097421	2	9
+Havuzlu Bahçe	TRT, Ankara	3285685	3982264	1	9
+Havuzlu Meyhane	Burak Reis Cd. No:51, Bornova	2718615	3843758	1	9
+Havacılık Muzesi	Istanbul Hava Muzesı, Eski Havaalanı Caddesi 10, Bakırköy	2882576	4096386	21	9
+Havuzbaşı Sofrası	Cumhuriyet Cd, Babaeski	2709568	4142895	1	9
+Duha Havacilik	Şht. Er Cihan Namlı Cd 93/B, Şişli	2899314	4107447	10	9
+Kaynak Havlu	Merkezefendi	2907516	3780331		4
+Havzan Florium	Merasim Sk. No:22 D:E, Meram	3246995	3786492	33	9
+Havuç Büfe	Pandora Sk Petek, Ramazanoğlu Cd. Apt No:37, Seyhan	3532331	3699883	2	9
+Ersan Havacilik	Köy Sokak No:101, Ankara	3270572	4022313	33	9
+Kahveland Havza	Kazım Paşa Cd, Havza	3566750	4096821	2	9
+Havza Belediyesi	25 Mayıs Mh. Camii Sk. Kevser Parkı No:10 HAVZA/SAMSUN	3566748	4096806	13	9
+Kudret Havuzu	Hulusi Efendi Cd. No:77, Darende	3749272	3857476	24	9
+Türk Hava Kurumu	Cumhuriyet Cd. no :80 kat 3, Kilis	3711563	3671657		9
+Avis İzmir Havalimanı	Dokuz Eylül Mahallesi Çevre Yolu, İzmir	2714783	3829536		9
+Havuzbaşı Erolun Yeri	2202. Sk. No:17, Buca	2725325	3834697		4
+Tulpar Havacılık Lisesi	Tulpar Havacılık Lisesi, 8108. Sk. No: 46, Çiğli	2707224	3849006	10	9
+Espressolab Bodrum Havalimanı	Ekinanbarı Mah. Espressolab Bodrum Havalimanı İç Hatlar Bodrum, Milas	2767257	3724445	2	9
+Bakırköy Havuzlu Hamam	Yeni Fişekhane Caddesi 68/1, Bakırköy	2887022	4097780	33	9
+Erdek Havuzlu Meydan	Erdek	2779140	4039773		4
+Bursa Havuzlu Park	1. Kadife Sk. No:1, Osmangazi	2902343	4020408	24	9
+Cumhuriyet Semt Havuzu	Mesut Sokağı, Bahçelievler	2885380	4101878	24	9
+Pınarhisar Havuz Tesisleri	Dere Mahallesi, Festival Alanı, Pınarhisar	2751489	4162162	24	9
+Havan'dan by Beff Gourmet	Emirgan Sk. 30/B, Sarıyer	2904775	4110480	1	9
+Havzan Etli Ekmek	Telgrafçı Hamdi Bey Cd. No:8/A, Selçuklu	3249696	3788706	1	9
+Özkaymak Otel Havuz	Selçuklu	3249526	3788843	4	4
+Avis Adana Havalimanı	Şakirpaşa Havalimanı İç Hatlar Gelen Yolcu Terminali, Adana	3529885	3698371		9
+Mac Acık Havuz	Panora, Turan Güneş Bulvarı 182, Çankaya	3283336	3984752	24	9
+Mavi Inci Havuz	Bilen Sokak 2, Darıca	2937801	4076508	24	9
+Hava Dünyası Kompresör	Yakacık Cd. 95/B, Kartal	2920094	4089738		9
+Havoya Mantı Cafe	Şinasi Dural Cd. No:111, Tuzla	2930652	4084003	2	9
+Karamürsel Yüzme Havuzu	Kazdal Sk. No:2 D:6, Karamürsel	2959200	4068786	24	9
+Arzum Havuz Restaurant	Ilgın Cd. No:6/1, Çekmeköy	2933442	4108188	1	9
+Avis Esenboğa Havalimanı	Esenboğa Merkez Mahallesi Özal Bulvari, Ankara	3299294	4011528		9
+Havuzlu Asmazlar Konağı	Beybağı Sk. No:18, Safranbolu	3269252	4124878	4	9
+Havuzlu Kosk Restaurant	Dibekönü Cd. No:32, Safranbolu	3267853	4126053	1	9
+Havza Fitness Merkezi	Şht. Hasan Aktar Caddesi 32, Havza	3566505	4096642	24	9
+Göktürk Havacılık Lisesi	Yıldız Cd. NO: 49, İlkadım	3628806	4129311	10	9
+Hava'lı Cafe & Restaurant	Orta Mahalle, Atatürk Bulvarı, Şafak Apartmanı No 42/E, Çarşamba	3672982	4120208	2	9
+Sanliurfa Havsanli Koyu	Sanliurfa	3909972	3706722	10	4
+Avis Mardin Havalimanı	Turgut Özal Mahallesi Mardin Caddesi	4063813	3723353		9
+Avis Erzurum Havalimanı	Çiftlik Mahallesi Kars-Erzincan Yolu, Erzurum	4117873	3996146		9
+Mersin Olimpik Yüzme Havuzu	15. Cadde 6, Yenişehir	3457942	3681106	24	9
+Orjan Havuz Cafe Bistro	Orjan 26. Cd, Burhaniye	2694755	3954383	2	9
+Havran İlçe Sağlık Müdürlüğü	Hastane Caddesi 53, Havran	2709855	3956271		9
+Fuar açık hava tiyatrosu	Kültürpark Yaya Yolu, Konak	2714805	3842871		9
+Atatürk Olimpik Yüzme Havuzu	Güzelyurt Mahhallesi, Yunusemre	2737848	3862794	24	9
+Havuzlu Bahçe Balık ve Kebap	B.Osmaniye mh no:208, Akhisar	2772229	3896122	1	9
+Tire Belediyesi Yüzme Havuzu	Tire Hastanesi	2771987	3810014	24	9
+Havva Suleyman Yaglıca Ortaokulu	Servergazi Mahallesi	2905290	3775995	10	9
+Havva Suleyman Yaglıca Ortaokulu	Servergazi Mahallesi	2903820	3775825	10	9
+Edirne Havsa Devlet Hastanesi	Havsa Devlet Hastanesi	2681036	4155056	6	9
+Aran Ticaret Arçelik Havsa	Fatih Caddesi 145, Havsa	2682330	4154850	33	9
+Çorlu Atatürk Uluslararası Havalimanı	Çorlu	2790864	4112690		4
+Havuzbaşı Atilla Baykal Ortaokulu	No:2, Halitpaşa Cd, Gaziosmanpaşa	2891459	4105418	10	9
+Kuzey Kıbrıs Türk Havayolları	Büyükdere Caddesi 47A, Şişli	2899891	4105984		9
+Kayıhan Kapalı Yüzme Havuzu	Keskin Caddesi 47, Pamukkale	2911461	3775539	24	9
+Kaklık Mağarası ve Yüzme Havuzu	Haydar Baba Caddesi, Honaz	2938528	3785561		9
+Türk Hava Kurumu Üniversitesi	Okul Caddesi 11, Etimesgut	3268900	3994487	10	9
+Çınar Hamam Sauna Havuz	850. Sokak 5A, Aksaray	3401520	3836577	33	9
+Altınköy Açık Hava Müzesi	2044 Sok Altındağ	3295553	3997432	21	9
+Akdeniz Spa - Hamam - Havuz	Onur Sokak 28, Melikgazi	3542657	3873442	33	9
+New Karayemiş Havuz & Restaurant	Turgut Özal Blv. No: 33, Kartal	2916490	4089837	24	9
+Dündar Soğuk Hava Deposu	Hürriyet mahallesi Kemerköprü cad.No:20, Altınova	2950379	4069277		9
+Havva Hanım Erenköy Kahvaltı	Şemsettin Günaltay Cd. No:232, Kadıköy	2907908	4097735	1	9
+Havuz Rent A Car	Ataşehir BMW Servisi, Orkide Sokak 3	2910955	4096982		9
+Cebir Okulları Yüzme Havuzu	Avukatlar Sokağı, Pendik	2928615	4092609	10	9
+Havza Konak Restaurant / Aytemiz	Afetevleri-1. Sokak 6, Havza	3576215	4099757	1	9
+Mayıs Kapalı Yuzme Havuzu	Stadın Yanı.. Canik	3635474	4126875	24	9
+Çetin Havuzbaşı Düğün Salonu	Şanlıurfa Halfeti Yolu	3798573	3732716		9
+NEHİR Olimpik YÜZME Havuzu	Sümer Caddesi 30, Dargeçit	4170861	3754364	24	9
+Hole Hotel Termal Havuzları	Sason Yolu Üzeri 8. Km, Kozluk	4127228	3822243	4	9
+80. Yil Yuzme Havuzu	Artvin	4180494	4118805	24	4
+Dsi Spor Kulubu Yuzme Havuzu	Dsi 11 Bölge Müdürlüğü İstasyon Mah Atatürk Bul Talatpaşa Asfaltı, Edirne	2657101	4166574	24	9
+iZMiRCAR İzmir Havaalanı Araba Kiralama	Atıfbey Mahallesi 2 Sokak No:14/B Gaziemir, Izmir	2713443	3831974		9
+Adnan Menderes Havalimanı Izban Istasyonu	Gaziemir	2714760	3829131	30	4
+Tarihi Havagazı Fabrikası Kültür Merkezi	Umurbey Mahallesi, Konak	2715178	3844018		9
+Moda Aqua Park Yüzme Havuzu	Hürriyet Blv, Soma	2761984	3918395	24	9
+Bursa Açık Hava Tiyatrosu Kültürpark	Reşat Oyal Kültür Parkı, Osmangazi	2904146	4019664		9
+Fatih Çiftehavuzlar Kapalı Yüzme Havuzu	Karaca Cd. No:62, Osmangazi	2905549	4021033	24	9
+IBB Sefakoy Kapali Yuzme Havuzu	Bağlar Cd, Küçükçekmece	2879268	4099776	24	9
+Guzel Masal Dugun Tesisleri ve Havuzbasi	Merkez Mah., Yıldırım Beyazıt Cad, Neval Sk. No:9, Bahçelievler	2882865	4101219		9
+Ziraat Bankası Havsa/Edirne Şubesi	Varoş Mahallesi Fatih Caddesi No: 135 / A 22500 Havsa Edirne	2682302	4154841	12	9
+Laviva Garden Havuzbasi Kir Dugunu	Ziya Gökalp Mah. Muhsin Ertuğrul Cad. Ağaoğlu My Word Europe Sit. My, Başakşehir	2877501	4106778		9
+Turkuaz Havuzbaşı Düğün ve Kahvaltı Salonu	PAZARCIK MAHALLESİ ESKİ İSTANBUL YOLU ÜZERİ 2.KM, SULTAN KÜME EVLER, Saray	2795654	4144658		9
+Turk Hava Kurumu Fatih Subesi	Yeşil Tekke Kuyulu Sk. No:24, Fatih	2895021	4101524		9
+Turk Hava Yolları Satıs Ofisi	Recep Peker Caddesi 27, Kadıköy	2903911	4098449		9
+Süleyman Havva Kamışlı İlköğretim Okulu	Baharlar Sk. No:55, Odunpazarı	3051135	3975169	10	9
+Osmangazi Üniversitesi Kapalı Yüzme Havuzu	ESOGÜ Meşelik Kampüsü, Odunpazarı	3047716	3975071	24	9
+Leylek Havada Turizm Seyehat Acentası	Arifbey Sk. No:14, Odunpazarı	3052298	3976480		9
+Galaksi Olimpik Yuzme Havuzu Kampüs	Selçuk Ünv. Alaaddin Keykubat Kampüsü No:253 D:1, Selçuklu	3251159	3801288	24	9
+Korgeneral Ozkan Oktu Hava Lojmanları	"Taşer Sok, Sancak", Selçuklu	3253552	3797131		9
+Özdemir Sabancı Kapalı Yüzme Havuzu	Sarıçam	3535686	3705424	24	4
+Club Mirador- Havuz- Etkinlik -Düğün	Gölbaşı	3278311	3981059		4
+Kadir Has Olimpik Yuzme Havuzu	Göksu Apt., Gülhan Sokak 9, Kocasinan	3542199	3873317	24	9
+Ankara Üniversitesi Olimpik Yüzme Havuzu	Yenimahalle	3282706	3993776	24	4
+Sualtı Sporları Kestel Yüzme Havuzu	Çataltepe Cd, Kestel	2922198	4019883		9
+Yildirim Belediyesi Erikli Yuzme Havuzu	Erikli, 3. Cd. No:30, Yıldırım	2913517	4018574	24	9
+Cvsair Havalandırma Sistemleri - Ventilation Technic	Orta Mahalle Erk Sokak A Blok No: 5/A İç Kapı No : 2, Tuzla	2937466	4089873		9
+Mamak Yüzme Havuzu ve Spor Kompleksi	398. Cadde 4, Mamak	3289392	3990992	24	9
+Havva Hanım Trabzon Köy Kahvaltısı	Şemsettin Günaltay Cd, Kadıköy	2908805	4096473	1	9
+GYM Fitness Pilates Spa Havuz	"Firdevs Konutları, Onur Sokak 6", Pendik	2927617	4092741	24	9
+Gestaş Geyve Soğuk Hava Deposu	Geyve	3028014	4049266		4
+Kocaeli Universitesi Kapali Yuzme Havuzu	Kocaeli Üniversitesi Kapalı Yüzme Havuzu, İzmit	2992092	4081409	24	9
+Vega Cafe & Havuzbaşı Düğün Sarayı	Yunus Emre Mahallesi Otogar Mevkii Havuzbaşı, Tosya	3406145	4100808	2	9
+Yüksel Grand Düğün Salonu Havza	Boyalıca mahallesi Mithatpaşa caddesi, Havza	3566209	4095700		9
+Ege Üniversitesi Havacılık Meslek Yüksek Okulu	1099. Sk. No:114, Gaziemir	2716698	3830144	11	4
+Havva Aslanoba Mesleki ve Teknik Anadolu Lisesi	714. Sokak 8, Nilüfer	2899636	4019267	10	9
+Bolu Yore Evi Havva Hanimin Yeri	Kültürpark Bolu Yöre Evi, Büyükçekmece	2857513	4102173	1	9
+Istanbul Buyuksehir Belediyesi Beyoglu Yuzme Havuzu	Ambar Arkası Sk. No:8, Beyoğlu	2896914	4102966	24	9
+Payitaht Hamam Havuz Fitness Spa Sauna	Uğur mumcu Atatürk bulvarı, Sultangazi	2887321	4110647	24	9
+Kütahya Hava Er Eğitim Tugay Komutanlığı	Alayunt Sk, Kütahya	3002237	3941310	10	9
+Havuzlu Bahçe Kilo ile Et ve Kahvaltı Bahçesi	Akhisar Cd, Şehzadeler	2744168	3863194	1	9
+Eskişehir 1. Hava İkmal Bakım Merkezi İlkokulu	Şölen Sokak 19, Odunpazarı	3056126	3975367	10	9
+Club Garden Havuz Başı ve Kır Davet Mekanı	Yediveren Sk. No:50, Darıca	2936708	4077057		9
+Botanik Kır Bahçesi Açık Hava Düğün Salonu	Lider Sokak 5, Çubuk	3302315	4018763		9
+Turk Hava Yollari Ucus Egitim Baskanligi Merkez Kampusu	Yeşilköy Cd, Bakırköy	2880258	4098366	10	9
+Çukurova Havaalanı Araç Kiralama-Ertur Rent A Car	Emek Mahallesi Barış Bulvari No:13, Seyhan	3529916	3699141		9
+Enterprise Rent-A-Car - Muğla Dalaman Havaalanı Araç Kiralama	Dalaman Airport Havalimani Street, Mugla	2878859	3672281		9
+Enterprise Rent-A-Car - Muğla Bodrum Havaalanı Araç Kiralama	Bodrum Airport Domestic Flight Terminal, Mugla	2767319	3724456		9
+Ege Üniversitesi Prof. Dr. Sermed Akgün Olimpik Kapalı Yüzme Havuzu	Ege Üniversitesi Kampüsü, Bornova	2722978	3845689	24	9
+Havandan	Adliye Cd. B Blok No:1 İç Kapı No:1, Bodrum	2738269	3705075	1	9
+Havana kuaför	Bardacık Sk. 55/A, Çankaya	3286381	3991048	33	9
+Hava Hastanesi	Güzelyalı Mah, Konak	2710357	3848371	5	9
+Havuzlu bahçe	Ebuziya Cd. NO:1, Bakırköy	2887450	4097824	2	9
+Havuzlu Bahçe	Bağlarbaşı Bursa Caddesi Gökçek Park İçi Kuyubaşı, Keçiören	3287543	3999382		9
+Havran Belediyesi	Kızılay Meydanı No:10, Havran	2710060	3955762		9
+İstanbul Havalimanı	Istanbul, Turkey, Fatih	2896681	4100223	1	9
+İSK Havalandırma	Taşocağı Cd. No:2, Kağıthane	2898324	4107453	33	9
+Havzan Etliekmek	Ebu Suud Efendi Cd. No: 72/A, Meram	3246467	3786324	1	9
+Havalimanı Otoparkı	Çaltı, Denizli Çardak Havaalanı	2969149	3777333	16	9
+Havan Eczanesi	Aliya Izzetbegoviç Cad. No:36/B, Tepebaşı	3048924	3977969	7	9
+Havana Cafe	Üniversite Cd. No:118, Serdivan	3034447	4074574	2	9
+Karsac Havalandırma	D-3001. Sokak, Gebze	2949446	4079921		9
+Seras Havuz	Çengeldere Cd. NO:111/B, Beykoz	2915000	4109756	24	9
+Havuz ocakbaşı	BAHÇE SARAY DÜĞÜN SALONU yanı, Yaşar Kemal Cd no:71/B, Kurtalan	4169457	3792611	3	9
+Sarpedon Sonsuzluk Havuzu	Liberty Hotels Lykia, Fethiye	2912692	3652104	24	9
+Havana Apart Otel	Hacıhamdioğlu Cd. No:1, Alanya	3198732	3654440	4	9
+Özel Sitesi Havuzbaşı	3253. Sokak 13, Mezitli	3453652	3676981	24	9
+Pınar Sitesi Havuz	Bodrum	2726614	3697504	24	4
+HavaJet Havacılık Lisesi	Çanakkale Asfaltı Cd. Üzeri No.131, Menemen	2706763	3858092	10	9
+Aydın Kuruyemiş Havran	Cumhuriyet Caddesi 100, Havran	2709620	3955616	1	9
+Havran Devlet Hastanesi	293. Sk. NO:12, Havran	2709713	3955156	5	4
+Havran Kent Müzesi	Havran	2709814	3955715	21	4
+Bayraklı Yüzme Havuzu	Fuat Edip Baksı Bayraklı Sahili	2715922	3846663	24	9
+Batıjet Havacılık Lisesi	Karaçam Mah, Bornova	2726799	3850645	10	9
+Venmetal Havalandırma Sistemleri	1. Alaşar Cd. 21/2, Osmangazi	2906202	4028038		9
+İStanbul ŞElale Havlu	Neşet Çakır Caddesi 2, Merkezefendi	2905796	3780779	33	9
+Mihraplı Yüzme Havuzu	Eski Orhaneli Yolu No:8, Nilüfer	2899745	4020358	24	9
+Crown Deluxe Havuz	Opmar Optik Akbatı Avm, Atatürk Bulvarı 16, Esenyurt	2866879	4106083	32	9
+Havuzlar Çay Bahçesi	Karakaş Caddesi 29, Çorlu	2780181	4114136	2	9
+Havar Turku Evi	Hasnun Galip Sk. no:23, Beyoğlu	2898099	4103448	1	9
+Açık Yüzme Havuzu	Arıköy Sosyal Tesisleri, Sarıyer	2900381	4123072	24	9
+Essporto Yüzme Havuzu	Büyükdere Caddesi 171, Şişli	2901280	4107611	24	9
+Olimpik Yüzme Havuzu	Saffet Beyazıtoğlu Sk. No:6, Giresun	3837021	4090947	24	9
+Açık Hava Tiyatrosu	Açık Hava Tiyatrosu, Gediz	2939271	3898323		9
+Eskisehir Havacilik Muzesi	Uludağ Sokak 1, Tepebaşı	3050732	3978777	21	9
+Coşkunöz Savunma & Havacılık	Organize Sanayi Bölgesi 19 Cadde No:16, Odunpazarı	3066642	3975683		9
+Hava Kuvvetleri Muzesi	"İstanbul Yolu, Şaşmaz Mevkii", Etimesgut	3271999	3994556	21	9
+Adana Havaalanı Bici	Adana Havaalanı Civarı, Seyhan	3529854	3698747	2	9
+Nigde Roma Havuzu	Bor	3461036	3784699	32	4
+Gultepe Yuzme Havuzu	Gültepe Mah, Altındağ	3288487	3994893	24	9
+Abant Havuzbaşı Restaurant	Abant Yolu 12.Km, Bolu	3137597	4065149	1	9
+Haver Lounge Cafe	İdealist Kent Cd. No:3-3, Ümraniye	2918099	4101465		9
+Havza Karsıyaka Ilkokulu	Karşıyaka Mahallesi, Havza	3567107	4096572	10	9
+Havza Tren İstasyonu	Demiryolu Sokak 2, Havza	3566704	4096580	30	9
+Havuzbası Malatya Sofrası	Özsan San. Karşısı Huzur Evi Yanı, Yeşilyurt	3822860	3833397	1	9
+Avis Ordu Havalimanı	Hoşköy Mahallesi Ordu Caddesi No:28-52	3808104	4096775		9
+Hotel Mare Havuz Başı	Ayvalık	2667104	3926832	24	4
+Gulevin Villalari Yuzme Havuzu	Akdeniz Mahallaesi, Mezitli	3450041	3673225	24	9
+Güzelbahçe Açık Hava Tiyatrosu	Kazım Dirik Cd, Güzelbahçe	2688826	3836009		9
+Cinemarine Acık Hava Sineması	Turgutreis D Marine Macro Center Karşısı, Bodrum	2725789	3700261	25	9
+Karsiyaka Belediyesi Yuzme Havuzu	7447/14. Sk. 1 E, Karşıyaka	2711273	3849395	24	4
+Durul Havlu (Durul Tekstil)	Sarayköy Asfaltı Cd. No:11/A, Buldan	2886177	3803736		9
+Çalı Kapalı Yüzme Havuzu	Cumhuriyet Cd. No:68, Nilüfer	2892475	4017494	24	9
+havsa ilçe jandarma komutanlığı	Cumhuriyet Mah, Havsa	2684329	4153903		9
+Havsa Halk Egitim Merkezi	Rasim Arda Caddesi 22, Havsa	2681852	4155164	10	9
+Havsa Halk Egitim Merkezi	Rasim Arda Caddesi 22, Havsa	2683161	4154931	10	9
+Türk Hava Kurumu Ortaokulu	BAĞLAR MAH 14027 SK VALİ DOKTOR SÜLEYMAN OĞUZ İLKÖĞRETİM OKULU BLOK, Burdur	3028166	3772641	10	9
+MODA Yuzme Havuzu ve Cafe	Çamlıca Mahallesi, 1692 Sokak No: 1, Bucak	3055742	3744287	24	9
+Çardak Hava Meydan Komutanlığı	Çardak	2967614	3782447		4
+Mesele Degirmen ve Hava Kilidi	10617. Sk. No:25, Karatay	3254830	3790947	33	4
+Sivrihisar Acık Hava Muzesi	Si̇vri̇hi̇sar	3153637	3945376	21	4
+Başkent Yıldızları Havacılık ve Eğitim	2545. Sk. No:12, Çankaya	3269360	3989527	10	4
+Sapmaz Havacılık ve İleri Teknolojiler	Batı Sitesi Mh. 2310/1 Cd, Arif Halıcı Sk. Sanayi Sitesi No: 66, Yenimahalle	3269449	3995735		9
+Cukurova Skyjet Havacilik Lisesi	Adana Mersin Karayolu Uzeri, Tarsus	3506512	3697439	10	9
+Niğde Olimpik Yüzme Havuzu		3460526	3792624	24	4
+Yalova Kapalı Yüzme Havuzu	Yalova	2926061	4065404	24	4
+Dumankaya Natura Havuz Başı	"Eminönü Avm Aydınlı, Dersaadet Caddesi 38/E", Tuzla	2932150	4087085	24	9
+Havi Lojistik Şekerpınar DC	Erhan Sk. No:15, Çayırova	2937162	4085182		9
+İBB Çakmak Yüzme Havuzu	Poligon Cd. No:2, Ümraniye	2912439	4102139	24	9
+Teknik Grup Savunma Havacılık	Babürşah Cd. No:7, Sincan	3255108	3998212		9
+Topel Deniz Hava Ussu	Tepe Tarla Mh, Kartepe	3007670	4073114		9
+Etlik Olimpik Yuzme Havuzu	Söğütbeli Caddesi 1, Keçiören	3282599	3997161		9
+Elit Park Prestige Havuz	Elit Park Prestige Konutları, Keçiören	3281830	3999033	24	9
+Samsun Havza Devlet Hastanesi	Sefa Sk. No:25, Havza	3567691	4097971	5	9
+Havza Orman İşletme Şefliği	Şehit Hasan Aktar Cad, Havza	3566504	4096346		9
+Hava Lojmanları Mavi Salon	Hava lojmanları merzifon	3545689	4088101	33	9
+Hamravat Evleri Havuz Başı	Bağcılar, Şanlıurfa Bul, Bağlar	4014622	3791696	24	9
+Türk Hava Kurumu Alanya Şubesi	Şekerhane ATATÜRK CAD. ŞADİ ​​EFENDİ APT. NO:, Eczacılar Sk. No:3, Alanya	3199982	3654413		9
+Oramiral Kemal Kayacan Yüzme Havuzu	Sahilevleri Deniz Lojmanları, Narlıdere	2699298	3840337	24	9
+Park Ataşehir Evleri Havuz Başı	6525. Sokak, Çiğli	2707366	3848082		9
+Türk Hava Kurumu İlköğretim Okulu	5121. Sk. No:5, Yunusemre	2739655	3862132	10	4
+Havsa Vilayetler Hizmet Birliği Anaokulu	CUMHURİYET MAH. ALİ ÖZDEN CAD. NO: 4 İÇ KAPI NO: 1, Havsa Çk	2683225	4154697	10	9
+Istanbul Havalimani Mülki Idare Amirligi	Tayakadın İhsaniye Yolu No:1, Arnavutköy	2875049	4124871		9
+Dürümcü Musa Usta Havalimanı Şubesi	Arnavutköy	2871451	4121073	1	4
+Emre Büfe Aile Yüzme Havuzu	Develi Sokak No: 15, Pamukkale	2909966	3792832	24	9
+THK İnönü Havacılık Eğitim Merkezi	İnönü Meydan İşletme Müdürlüğü THK Uçuş Kampı	3012339	3981643	10	9
+Durak-Hava Demir Ilkokulu Ortaokulu	Bademli Cd. No:8, Talas	3557012	3870724	10	9
+Kırıkkale Başpınar Olimpik Yüzme Havuzu	Kırıkkale	3353798	3983879	24	4
+Inegol Belediyesi Kapali Yuzme Havuzu	İbrahim Şenbel Sk, İnegöl	2951911	4007578	24	9
+Op. Dr. Havva Pars Ağargün	Alemdağ Caddesi 376, Ümraniye	2911317	4102287	6	9
+Göksu Parkı Açık Hava Tiyatrosu	Göksu Parkı No:6, Etimesgut	3264551	3998930		9
+Göktuğ Sivil Havacılık ve Yazılım Koleji	Özdemir Atman Caddesi 37, Kartepe	3005394	4075082	10	9
+Malatya Havalimanı Rent A Car	Malatya Havalimanı, Malatya Havaalanı, Akçadağ	3810482	3843982		9
+Artuklu Yarı Olimpik Yuzme Havuzu	Diyarbakır yolu üzeri Kapmpüs Karşısında, Kızıltepe	4059805	3719167	24	9
+Aktopraklık Höyük Açık Hava Müzesi ve Arkeopark	Nilüfer	2877249	4017287	21	4
+Vecihi Hürkuş Havacılık Müzesi ve Teknoloji Parkı	Yenibağlar Uludağ Sokak No:10, Tepebaşı	3050054	3978674		9
+Şelale Park Bay ve Bayan Yüzme Havuzu	Aydınlı Yolu Cd. No:43A, Tuzla	2931687	4085712	24	9
+Kocaeli Üniversitesi Havacılık ve Uzay Bilimleri Fakültesi	Kartepe	3002644	4071059	10	4
+Siverek Olimpik Yuzme Havuzu Piknik Alanları	Şanlıurfa Yol Üzeri, Siverek	3930191	3773700		9
+Oyak Mardin Çimento Fabrikasi Havuz Başı	Savur Yol 6 Km, Artuklu	4080008	3734199	1	9
+Fi Fikir Olimpik Yüzme Havuzu ve Sosyal Tesisleri	Fikri Erten Caddesi 12, Kepez	3067348	3690855	24	9
+Guven Filo Adnan Menderes Havalimani Araç Kiralama	15. Sk. No:3/C, Gaziemir	2712843	3832239		4
+Eskisehir Teknik Universitesi Havacilik ve Uzay Bilimleri Fakultesi	Gazipaşa Mahallesi, Eskişehir Teknik Ünv, Eskişehir Teknik Ünv. İki, Tepebaşı	3052916	3981358	11	9
+Nevsehir Genclik Ve Spor Il Mudurlugu Yuzme Havuzu	Sahil Sk, Nevşehir	3471716	3862382	24	9
+Ağrı İbrahim Çeçen Üniversitesi Olimpik Yüzme Havuzu	Ağri İ.Ç.Ü	4299906	3972573	24	9
+Samsun Havza Çamyatağı Köyü Sosyal Yardımlaşma Ve Dayanışma Derneği	Mehmet Akif Mahallesi 3. İnönü caddesi, Ahmet Sevim Sk. 1/a, Küçükçekmece	2880757	4105710		9
+Havuz	Akse Yaşam Konutları B5 Daire4, Çayırova	2941727	4083040	24	9
+Havasupark Bungalows	Yenicepınar Cad No:2, Kumluca	3037315	3629073	4	9
+Havana Hotel	134. Sk. No:1, Kemer	3056461	3659789	4	3
+Havuzbaşı Restaurant	İTÜ Maçka Kampüsü 4A, Şişli	2899585	4104634	1	9
+Pekcan Havuz	Tülay Aktaş Sk. No:1, Narlıdere	2700338	3839510		9
+Havva Ana	Bodrum	2732539	3710546	1	3
+Havuzlu KAHVE	260. Sokak 1, Akhisar	2784762	3891888	2	9
+Havazlı Sitesi	Ahmet Paşa Cd, Nilüfer	2884475	4023370	4	9
+Kaplıca Havuzu	Armutlu İhlas Tatil Köyü	2879515	4051629	24	9
+Havuzbaşı Cafe	Aktel Resıdence, Avrupa Caddesi 84, Beylikdüzü	2862132	4100525	2	9
+ÜREN HAVUZ	Bağlariçi 1. Sokak 3, Çorlu	2781817	4115128		9
+Havuzlar Ortaokulu	Reşadiye İlköğretim Okulu Önü Sk, Çorlu	2779804	4115211	10	9
+Havuzlar Cami	Havuzlar Cd. No:51, Kağıthane	2896811	4108709	8	9
+Yilet Havzan	Meram	3246977	3786364	33	3
+Havana Cafe	Atatürk Blv No:46 D:1, Kırşehir	3415203	3914246	2	9
+Teknokent Havelsan	Havelsan Teknokent Binası, Çankaya	3277223	3989357		9
+Anilsan Havlu	Barakfaki San.bölg. Dağeteği Mevki Barakfaki Kestel	2928541	4020227		9
+Özbekistan Havayolları	No80pendik, Erol Kaya Caddesi 93B	2923113	4087607		9
+Havuzlubahçem Tarım	Atilla Sk. No:149, Başiskele	2988838	4067067		9
+Havaciva Meyhanesi	Adnan Menderes Cd. No:134, Adapazarı	3039332	4076329	1	9
+Havullu Koyu	Gerede	3219824	4080143	4	3
+Havza Cakıralan	Havza	3565847	4094202		3
+Havza Otogar	Havza	3566690	4096181	30	3
+Havsanlı Ortaokulu	Havşanlı Köyü, Haliliye	3899112	3716882	10	9
+Ordu Havaalanı	Ordu-giresun Yolu, Gülyalı	3807378	4096404		9
+Havaalanı Kahve & Fastfood	Şehit Gürol Caddesi 79A, Çanakkale	2641760	4013911	2	9
+Havuzlu Park Cafe	köy Havuzlu Park Cafe, Edremit	2673786	3957928	2	9
+Havana Beach Bar	Amara Dolce Vita, Kemer	3052170	3648489		9
+Havana Beach Club	Emirgan Blv No:3, Alanya	3196768	3655666		9
+Izmir Havayollari A S	Adnan Menderes Havalimani Girisi, Gaziemir	2714375	3829631		9
+Hava Eğitim Komutanlığı	Mustafa Kemal Sahil BLV, Konak	2707546	3839917		9
+Işılkent Sitesi Havuzu		2726454	3774099	24	3
+Budget İzmir Havalimanı	Dokuz Eylül Mahallesi Adnan Menderes Havalimanı, İzmir	2714880	3829220		9
+Havranli Sen Kokorec	Yılmaz Akpınar Blv, Havran	2709661	3955527	1	9
+Havran Kültür Merkezi	Tekke Mah, Havran	2709509	3955500		9
+Havran Anadolu Lisesi	Havran	2709483	3955236	10	3
+Havran Hükümet Konağı	50. Sk. No:2, Havran	2710098	3955909		3
+Budget Bodrum Havalimanı	Ekinanbarı Mahallesi Milas Bodrum Havalimanı, Muğla	2767319	3724444		9
+Barbaros Yüzme Havuzu	Bağcılar	2883805	4103019	24	3
+Havsa DSK Parkı	Hacigazi Mah, Havsa	2682548	4155947	32	9
+Havsa Meslek Yüksekokulu	Havsa	2685379	4153619	11	3
+İstanbul Havalimanı VİP	Tayakadın İhsaniye Yolu, İstanbul	2875183	4124999		9
+Elit Havacilik ve Turizm	Ordu Cad./ceylan Sok Seza İşhanı No:8 kat:2, Fatih	2895409	4100922		9
+Tarihi Havuzlu Kıraathane	Kadırga Meydanı Sk. No:2, Fatih	2896962	4100501	2	9
+Fulya Yüzme Havuzu	Hakkı Yeten Cd. No:18, Şişli	2899850	4105614	24	9
+Sakli Havali besiktas	Barbaros Blv. Barbaros bulvari no:151/B, Beşiktaş	2901070	4106007	1	9
+Haci Havva Mosque	Gürman Sk. No:12, Odunpazarı	3052145	3977240	8	9
+Derya Havuzbaşı Restoran	Belceağaç Mah. EREĞLİ/KONYA	3410419	3747071	1	9
+Havuzbaşı Liva Cafe	Aksaray	3400887	3836849	2	3
+Yıl Yuzme Havuzu	Ziyapaşa Bul, Seyhan	3532074	3699606	24	9
+İncirlik Hava Üssü	İncirlik Mah	3542683	3699672		9
+Talas HavaİFİŞEk & OrganİZasyon	Bahçelievler Cd. No:14/B, Talas	3555013	3868917	24	9
+ODTU Kapali Havuz	Odtü, Çankaya	3278700	3988913	24	9
+Başkent Havalı Yatak	Talatpaşa Blv No:5/5, Altındağ	3285739	3993369		9
+Ronesans Sayfiye Havuz	Balcıdere Sokak 2, Kartal	2922079	4092673	24	9
+Trillium Konutlari Havuz	Harmandere Mah, Pendik	2931919	4093396	24	9
+Sile Havuz Cafe	Uçar Royal Havuz Cafe, Şile	2956474	4116673	2	9
+Kc Havuzlubahce konutları	Eryaman, Etimesgut	3264658	3998667	4	9
+Hc MekanİK Havalandirma	Ostim, İvedik Osb Mah, 2285. Sk. No: 107, Yenimahalle	3273783	3999684		9
+Budget Ankara Havalimanı	Esenboğa Merkez Mahallesi Esenboğa Havalimanı, Ankara	3299160	4011443		9
+Marina Yüzme Havuzu	Marina Yuzme Havuzu, Dulkadiroğlu	3692584	3756709	24	9
+Burçpark Yüzme Havuzu	Burç tabiat parkı, Şahinbey	3728899	3702801	24	9
+Hava Guler Kuafor	Cumhuriyet Cd. 15/A, Bartın	3233614	4163562	33	9
+Havana Et Balık Restaurant	Nevzat Hacı Velioğlu Sk No:3/A, Kaş	2964071	3620066	1	9
+Alanya Konakları Yüzme Havuzu	Cikcilli Mahallesi-Alanya Konakları	3203477	3654649	24	9
+Havran Kocaseyit Anıtı ve Müzesi	Şok, Sakarya Caddesi 11A, Havran	2709749	3955701	21	9
+Havran Kocaseyit Anıtı ve Müzesi	Şok, Sakarya Caddesi 11A, Havran	2708372	3957757	21	9
+Kucuksapcı Mah Havran Balıkesir	Havran	2733529	3962269		3
+Büyük Saruhan Otel Havuz	İzmir Yol, Büyük Saruhan Hotel, Yunusemre	2739952	3861682	24	9
+Ercili Soguk Hava Deposu	Akçapınar Köyu	2805895	4026464	33	9
+Ercili Soguk Hava Deposu	Akçapınar Köyu	2806320	4026392	33	9
+HEM - Havacilik Egitim Merkezi	Mahmutbey Cd. Arıkan İş Merkezi No:1 Kat:2, Bahçelievler	2884313	4099231	10	9
+Şapolyo Sigorta Havsa Şubesi	Uzunköprü Caddesi 3, Havsa	2682173	4154904		9
+Havuzlar Güzelleştirme Derneği ve Lokali	Orhan Kemal Caddesi 12, Çorlu	2779954	4114175	1	9
+CELINE ISTANBUL HAVALIMANI AIRPORT	Terminal Caddesi No 1, Tayakadin	2874307	4126171	33	9
+Turhan Klima Hava Perdesi	Hayat Sokak 20, Bayrampaşa	2890778	4103117	33	9
+İtü Olimpik Yüzme Havuzu	İtü Ayazağa Yerleşkesi, Sarıyer	2902458	4110351	24	9
+Denizli Açık Hava Tiyatrosu	2622. Sk. No:5, Pamukkale	2908503	3775144		3
+Altun Konak Yuzme Havuzlari	pınarbaşı tesisleri, Inonu	3011981	3981343	24	9
+Mavi Açık Hava Reklamcılık	gülec apart, Servi mah,kambur hafız sokak, taksim No:2 no 1, Kütahya	2998693	3942284		9
+23 Nisan Havacılar Ortaokulu	Feridun Zeren Cd. Pk:51200, Niğde	3467523	3797116	10	9
+Türk Hava Kurumu Müzesi	Hipodrom Caddesi 2, Altındağ	3284211	3993830	21	9
+Gemlik Belediyesi Yüzme Havuzu	Irmak Sokak 145, Gemlik	2916812	4043031		9
+Hacı Havva Özen Cami	Şht. Recep Koç Cd. No:24, Adalar	2912998	4087447	8	9
+Özel Yesevi Havacılık Okulu	Orta mahalle Kanuni sokak, Soğanlık Cd no:5, Kartal	2920276	4090989	10	9
+Otbs Baca Ve Havalandirma SİStemlerİ	Saray Caddesi 236A, Çekmeköy	2926409	4104360		9
+Ayaş Açık Yüzme Havuzu	Ayaş, Ankara, Türkiye	3233270	4001516	24	9
+Sakarya Merkez Havuzlu Cafe	Atatürk Bulvarı 7, Adapazarı	3040232	4077753	2	9
+Boyalı Koyu Havza samsun	Boyali, Havza	3585217	4121565	10	9
+Havza, Gidirli, Karaçayır Mah.	Gidirli Köyü, Samsun	3570682	4116188		9
+Havza, Gidirli, Karaçayır Mah.	Gidirli Köyü, Samsun	3568563	4114294		9
+Havza Merkez Kuran Kursu	çay mah. çay sk, Havza	3565883	4097260	10	9
+Havza Ilce Emniyet Mudurlugu	İnönü Cd. No:1, Havza	3566858	4096785	22	9
+Koru Life Havuz Başı	Kazımkarabekir Mah, İlkadım	3632985	4126575	24	9
+Budget Rize Artvin Havalimanı	İkiztepe Mah. İkiztepe Cd. Rize Artvin Havalimanı Terminal Binası, Pazar	4085131	4117524		9
+Siirt Barden Hotel Havuz	Siirt	4191509	3794162	4	3
+Dalaman Havalimanı Transfer - Çelikler Transfer	Ege Dalaman Havalimanı Gelen Yolcu	2878743	3672377		9
+DG Dreampool Havuz Kimyasalları Ekipmanları	DR.DERVİŞ EROĞLU BULVARI NO:43/A, Kemer	3055045	3660010		9
+Markapool Havuz Ekipman ve Kimyasal Satışı	Güller pınarı fiğla mah Keykubat bulvarı, Bağcı Cd No:1, Alanya	3202144	3654550		9
+Ziraat Bankası Havran/Balıkesir Şubesi	Tekke Mahallesi Mehmet Çalışır Caddesi No: 5 10560 Havran Balıkesir	2709483	3955499	12	9
+Ays Havalandirma Sistemleri Izmir Bornova	Adalet Mh, Ozan Albay Cd, Özkardeş İş Merkezi 3, Bayraklı	2717599	3845059		9
+Turk Hava Yolları Genel Mudurluk	Atatürk Havalimanı, Bakırköy	2882234	4097773		9
+Turk Hava Yolları Genel Mudurluk	Atatürk Havalimanı, Bakırköy	2881508	4097866		9
+Hammam Design Radiator ve Havlupan Showroom	Hammam Radyatör ve Havlupan Küçükbakkalköy Tevfik Fikret Caddesi, Ataşehir	2905238	4097562		9
+Havsa Otoyol Bakim Isletme sefligi	Havsa	2684814	4161423		3
+Anafartalar Yüzme Havuzu Dinlenme Odası	Pamukkale	2911211	3778470	24	3
+Sarpasan Termal Tesisleri Acık Havuz	Hamamköy Kütahya, Çavdarhisar	2927818	3920274	24	9
+Mimar Sinan Açık Hava Tiyatrosu	Seyh an/, Seyhan	3533202	3701011		9
+Erdal İnönü Kapalı Yüzme Havuzu	Birlik Mahallesi Kahire Caddesi Lozan Parkı İçi, Çankaya	3286693	3987268	24	9
+GATA Havacılık Turizm Seyahat Acentesi	Atatürk Blv and işhanı No:69 Kat 1 D:164, Çankaya	3285488	3992399		9
+PH Bayan Kuaförü Pelin ve Hava	1204. Sk. 8/a, Gebze	2942940	4079532	33	3
+Beu Yari Olimpik Yuzme Havuzu	Milli Egemenlik Cd. No:157, Zonguldak	3176010	4145417	24	9
+Ziraat Bankası Havza/Samsun Şubesi	İcadiye Mahallesi Ş.Hasan Aktar Caddesi No: 21 / A 55700 Havza Samsun	3566544	4096767	12	9
+Taskent Spa Havuz Hamam Fitness	Atatürk mah trenyolu sokak, Ünye	3728127	4113965	33	9
+GSB Bartın Kapalı Yüzme Havuzu	Stadyum 77-6, Bartın	3235955	4162685	24	9
+Dicle Universitesi Havuzbaşı Sosyal Tesisleri		4028427	3792646	1	3
+Mus Yari Olimpik Yuzme Havuzu	Millet Cd. No:14, Muş	4151060	3874964	24	9
+Havva-Sedat Atilla Avcıoğlu Fen Lisesi	Sarıcasu Mahallesi Hacıhüseyinler Sokak No 260 07350 Kumluca/ANTALYA	3029764	3640083	10	9
+Cizgi rent a car Antalya Havalimanı	Antalya Havalimanı İç Hatlar Terminali NO :G181, Muratpaşa	3080379	3691430		9
+Cumhuriyet Halk Partisi Havran İlçe Başkanlığı	Menderes Caddesi 4, Havran	2709862	3955716		9
+Yeni Karaman Yarı Olimpik Yüzme Havuzu	Nilüfer	2899149	4022764	24	3
+GUHEM Gökmen Uzay Havacılık Eğitim Merkezi	Fuar Cd. No:23 A Blok, Osmangazi	2906873	4022854	10	9
+Bağcılar Belediyesi Yıldıztepe Mahallesi Semt Havuzu	472. Sk. No:64, Bağcılar	2885557	4102629	24	3
+Enka Eşref Denizhan Açık Hava Tiyatrosu	Sarıyer Cd. 17/4	2903715	4111292		9
+Sdü 29 Ekim Olimpik Yüzme Havuzu	Isparta	3053316	3783220	24	3
+Kütahya Hava Er Eğitim Tugay Komutanlığı	tugay komutanlığı, Kütahya	2995834	3940437		9
+Erciyes Universitesi Havacilik ve Uzay Bilimleri Fakultesi	Fakülte İçi Küme Evleri, Melikgazi	3551744	3870523	11	9
+Rent Go Istanbul Sabiha Gokcen Havalimani	Sabiha Gökçen International Airport, Pendik	2931664	4090874		9
+Kocaeli-Gebze Olimpik Kapalı Yüzme Havuzu	Şehit Mevlüt Duru Caddesi, Gebze	2943669	4080467	24	9
+Merzifon Belediyesi Yari Olimpik Yuzme Havuzu	Zeki Hökelek Caddesi No:22, Merzifon	3544508	4088702	24	9
+Grand Barden Hotel Spa Fitness Havuz	Hükümet Cad, Siirt	4191726	3794106	33	9
+Gaziemir Özel Kocatürk Fen Anadolu ve Havacılık Lisesi	Akçay Cd. No. 223, Gaziemir	2713801	3832092	10	9
+Mustafa Akboğa Kapalı Yüzme Havuzu ve Spor Merkezi	Hacı Bektaş Veli Caddesi 8, Esenyurt	2868142	4104211	24	9
+Umraniye Belediyesi Kapali Yuzme Havuzu ve Spor Merkezi	Dilektaşı Sk. No:2, Ümraniye	2918062	4101644	24	9
+Nuri Demirag Ozel Havacılık Be Teknoloji Lisesi	15 Temmuz Bulvarı 150, Adapazarı	3042066	4077605	10	9
+Kılıçarslan İlkOkulu Köy Yaşam Merkezi ve Açık Hava Kütüphanesi	Kılıçarslan Cd. No:135, Antalya	3213887	3649930	26	9
+Çukurova Havalimanı Araç Kiralama-ERTUR Rent a Car	Çukurova Uluslararası Hava Limanı Tarsus Yenice karsavrun	3506960	3690642		9
+Özerler Rent a Car / Otomotiv Havaalanı Merkez Şube	Ahmet Güven Kaypak Bulvari No: 50/A, Seyhan	3529921	3698337		9

@@ -1,0 +1,401 @@
+#3_200_10 3_199_12 3_200_12 3_206_4 3_203_5 3_203_6 3_200_13 3_206_8 3_202_6 3_202_5 3_206_7 3_232_12 3_204_4 3_201_12 3_231_11 3_205_4 3_227_8 3_204_11 3_206_3 3_202_8 3_207_3 3_200_11 3_202_9 3_205_5 3_207_2 3_203_7 3_224_5 3_206_10 3_207_4 3_201_10 3_202_7 3_203_4 3_204_5 3_201_9 3_236_10 3_204_12 3_226_6 3_229_9 3_201_8 3_201_7 3_201_11 3_202_10 3_203_9 3_203_11 3_206_2 3_208_3 3_208_2 3_204_6 3_204_7 3_205_3 3_205_6 3_206_6 3_235_8 3_204_8 3_206_5 3_205_7 3_206_9 3_220_2 3_220_3 3_223_4 3_219_3 3_228_8 3_232_11 3_231_10 3_228_9 3_230_10 3_230_9 3_234_8 3_235_11 3_237_10 3_237_8 3_236_11 3_234_13 3_233_13
+One Utama	Lebuh Bandar Utama, Petaling Jaya	10161647	314810		9
+Guar Utama	11 Jalan Guar Chempedak, Sala Besar	10045588	585955	19	9
+Utama Inn	40 Jalan Sommerville, Bintulu	11304188	317170	4	9
+Econsave Klang Utama	131, Persiaran Sungai Keramat, Kapar	10141335	308481	17	9
+KOI Thé 1 Utama	LG329, 1 Utama Shopping Centre, Lot LG329, Lower Ground Floor, 1, Petaling Jaya	10161568	315113	2	9
+Ante 1 Utama	Lot F346, First Floor, Rainforest, New Wing One Utama Shopping centre, Petaling Jaya	10161583	315069	1	9
+Swatch One Utama	1 Lebuh Bandar Utama, Petaling Jaya	10161595	314791	33	9
+9 Bukit Utama	Blok B, Persiaran Bukit Utama, Petaling Jaya	10160369	315066	32	9
+SMK Sri Utama	Lorong 51a/227b, Petaling Jaya	10163071	309878	10	9
+Petaling Utama Motor	No. 7 & 9, Jalan Petaling Utama1, Petaling Jaya	10164641	308151	33	9
+FamilyMart Sri Utama	5 - 7, Jalan Utama 3/2, Segamat	10282288	251335	18	9
+KFC Utama Jaya	Lot C19 (Corner Lot), Jalan Kemajuan/Ujong Pasir, 87000, Labuan	11523994	528149	3	9
+Victory Church Bandar Utama	S-20, 2nd Floor, Centrepoint Bandar Utama, Petaling Jaya	10161010	313837	9	9
+Starbucks Centrepoint Bandar Utama	G109 & G110, Ground Floor, Lot, Lebuh Bandar Utama, Petaling Jaya	10160960	313760	2	9
+Klinik Salam Kajang Utama	No1&3, Jalan Seksyen 2/9, Kajang	10179717	296967		9
+Baba Low Bangsar Utama	2, Jalan Abdullah, Kuala Lumpur	10168021	313014	1	9
+Klinik Daddy Melati Utama	No. 21-G, Jalan Melati Utama 4, Setapak	10172977	322431	5	9
+McDonald's Bandar Utama Cheng	Utama MV, 75, Jalan Inang, Paya Rumput	10221544	228062	3	9
+Masjid Daerah Seberang Perai Utara	Jalan Teluk Air Tawar, Butterworth	10038401	547996	8	9
+Pizza Hut Delivery Melati Utama	19, Jalan Melati Utama 4, Setapak	10172987	322423	1	9
+Sekolah Menengah Sains Kuching Utara	Lot 2666, Lorong Matang Jaya 6A10, Kuching	11030314	158253	10	9
+Robataya Izakaya Japanese Restaurant • 1 Utama	G202 & G203, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161588	314806	1	9
+Perpustakaan Awam Cawangan Utama Kuala Kangsar	Jalan Istana, Kuala Kangsar	10094476	476993	26	9
+SEPHORA 1 Utama Shopping Centre (2hrs Click & Collect)	1 Utama Shopping Centre, 1 Utama Shopping Centre, 1, Lebuh Bandar, Petaling Jaya	10161530	315070	33	9
+Caltex Utan Aji	Caltex, Lot 275, Batu 2 1/2, Kepala Batas Utan Aji, Perlis, Kangar	10020039	640521	14	9
+Giant Kemuning Utama	Kemuning Utama, Shah Alam	10146951	306084	19	9
+RoboThink Bandar Utama	S08, Second Floor, Centrepoint, 3, Lebuh Bandar Utama, Petaling Jaya	10161044	313864	10	9
+HealthLand Bandar Utama	1&2, Ground Floor, No. Lot 25125, Unit, Lebuh Bandar Utama, Petaling Jaya	10160896	313685	33	9
+Rotiboy One Utama	Lot LG353A, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161612	314951	33	9
+凤王府 1 Utama	1 Utama Shopping Centre, 1 Lebuh Bandar Utama, Petaling Jaya	10161754	314838	1	9
+Soylab Damansara Utama	D.E, 104, Jalan SS 21/39, Petaling Jaya	10162143	313356	33	9
+Taska Damansara Utama	1, Jalan SS 21/3, Petaling Jaya	10162010	313267	10	9
+SMK Damansara Utama	Jalan SS 20/21, Petaling Jaya	10162536	313716	10	9
+Klinik Rawatan Utama	22, Jalan CJ 3/13-1, Cheras	10175851	302215	5	9
+Restoran 5 Utara	65, Taman Insan, Jitra	10042019	625813	1	9
+Auditorium utama HKL	Hospital, Bandar Kuala Lumpur	10170224	317139	5	9
+Taman Selayang Utama	jalan SU 3, Taman Selayang Utama, Batu Caves	10164497	323565		9
+Utama International School	1 Jalan Rampai Niaga 2, Setapak	10172460	319886	10	9
+Dewan Bedah Utama	Hospital Universiti Sains Malaysia, Lundang	10228175	609961	5	9
+PETRONAS Kuching Utara	Lot 9815, Section 65, KTLD, Jalan Tun Abdul Rahman Yaakub, Kuching	11032224	156142	14	9
+Utama Jaya Superstore	Unnamed Road, Bandar Labuan	11524085	528058	17	9
+Tadika Sri Utama Ria	63, Jalan Raja Nala 19, Kapar	10138136	314624	10	9
+Restoran Nasi Kandar Utara	80, Jalan SS 15/4, Subang Jaya	10158911	307589	1	9
+Menya Musashi • 1 Utama	LG606, Lower Ground Level, 1 Utama Shopping Centre, Lebuh Bandar Utama, Petaling Jaya	10161716	314859	1	9
+RHB Bank Damansara Utama	50, Jalan SS21/39, Petaling Jaya	10162151	313528	12	9
+Klinik Medijaya Damansara Utama	38, Jalan SS 21/39, Petaling Jaya	10162154	313583	6	9
+TK Bakery • Damansara Utama	61, Jalan SS 21/60, Petaling Jaya	10162184	313307	33	9
+Sekolah Kebangsaan Damansara Utama	Jalan SS 21/50, Petaling Jaya	10162325	314021	10	9
+CIMB Bank Damansara Utama	48, Jalan SS 21/35, Petaling Jaya	10162403	313629	12	9
+Pangsapuri ktmb bangsar utama	Kuala Lumpur	10167784	312911	32	4
+Secret Recipe Saujana Utama	42G, Jalan Bidara 6 / 3, Bandar Saujana Utama 3, Ijok	10148730	320364	1	9
+Enrich Hotel Saujana Utama	D-2, 36, Jln SP 11/2, Ijok	10147418	320708	4	9
+Perodua Selayang Utara Baim	3A, 5, 6 & 7, Jln BCU 2, Batu Caves	10168001	326476	33	9
+Dewan Bandaraya Kuching Utara	Bukit Siol, Jalan Semariang Petra Jaya 93050 Kuching, Sarawak	11033421	158643		9
+SMK Bandar Utama Damansara 4	SMK Bandar Utama Damansara 4, Dataran Bandar Utama, Petaling Jaya	10161156	315444	10	9
+HSBC - HSBC Amanah Bandar Utama	1 Utama Shopping Centre, Lebuh Bandar Utama, Bandar Utama City Centre, Petaling Jaya	10161416	315003	12	9
+Oh Cha Matcha - 1 Utama	City Centre, Lot LGK9, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161491	315172	2	9
+Zhao Ji Dessert • 1 Utama	G213, Old Wing, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161685	314888	33	9
+Menya Hanabi 麺屋はなび Damansara Utama	66, Jalan SS 21/62, Petaling Jaya	10162169	313255	1	9
+Bangsar Utama Dental Specialist Clinic	Wisma Hamid Arshat, 12-1, Jalan Bangsar Utama 9, Kuala Lumpur	10167784	312893	6	9
+Klinik Utama Maluri 24 Jam	Ground Floor, 1, Jalan Jejaka 9, Kuala Lumpur	10173244	312766		9
+Tealive Maju Utama BM 2	3212-G, Jalan Kampung Baru, Bukit Mertajam	10047234	535172	2	9
+Nasi Arab Ta'if - Saujana Utama	80 Jalan Bidara 6/3, Ijok	10148743	320226	1	9
+Masjid Bandar Utama Batang Kali	Batang Kali	10165553	345820	8	4
+Lunchbear Nasi Kandar Utara • Melawati	5435, Jalan J 9, Melawati	10175474	321285	1	9
+BASOH Laundrette Taman Serting Utama	238 Jalan Serting Utama 6, Serting Ilir	10240804	289197		9
+ALDO Shoes - One Utama Shopping Centre	1 Lebuh Bandar Utama, Petaling Jaya	10161567	314837	33	9
+Texas Chicken 1 Utama Shopping Centre	LG-309A, 1, Lebuh Bandar Utama, Petaling Jaya	10161511	315175	1	9
+Anytime Fitness KPMG Tower - Bandar Utama	Lot G.01 (Ground Floor, KPMG Tower, First Ave, Petaling Jaya	10161717	314671	24	9
+RapidKL Bandar Utama (SBK10) MRT Station	Lebuhraya Damansara - Puchong, Petaling Jaya	10161868	314679	30	9
+CAFé by 7-Eleven Kajang Utama ( 1110)	1, Jalan Seksyen 3/9, Kajang	10180043	297491	18	9
+Masjid Zakaria Batu 8 (Gombak Utara)	Kg, Jln Gombak	10172282	325178	8	9
+Teh Tarik Club - 1 Utama Shopping Centre	LG335, Lower Ground Floor, Rainforest, Central Park Avenue, Petaling Jaya	10161622	315016	1	9
+Pusat Sains Negara Cawangan Wilayah Utara (PSNCWU)	Pusat Sains Negara Cawangan Wilayah Utara, Gunung Keriang, Gunong	10032413	619084	10	9
+Like Mee Noodle House Sutera Utama 赞麵館 豬肉粉	100 Jalan Sutera Tanjung 8/3, Skudai	10366935	151538	1	9
+Pejabat Pendidikan Daerah - PPD Petaling Utama, Petaling Jaya, Selangor	Kompleks Kelana Centre Point, 3 Jalan SS 7/19, Petaling Jaya	10159210	310017	10	9
+Restoran Utara	28, Jln SS 5b/2, Petaling Jaya	10160533	310048	1	9
+Sunway Utama	Pjs 9, Puchong	10161162	306321		9
+Utan Cafe	Lapang Sasar Golf Awam Sepang Perdana, Jalan Salak	10174622	281311	1	9
+Dewan Utama	USM Engineering Campus, Nibong Tebal	10049313	514436		9
+Wangsa Utama	1 Jalan Beladau 26, Ulu Tiram	10380290	159007	27	9
+MS Maju Utara Nursery	Chuping	10028517	651799	20	4
+SMK Subang Utama	Jalan SS18/1a, Subang Jaya	10158172	306849	11	9
+Klinik Pergigian Utama	48A, Jalan Utama 2, Telok Panglima Garang	10147014	291024	6	9
+Klinik Pergigian Utama	No. G3, Orkid 2, Jalan Murni 2, Taman Malim Jaya, 75250, Melaka, Bachang	10223154	223373	6	9
+Klinik Kemuning Utama	No.1 (Ground floor), Jalan Kemuning Indah S 32/S, Seksyen 32, Shah Alam	10152512	300865	6	9
+Putien • 1 Utama	G213A Ground Floor, Promenade, 1 Utama (Old Wing, Lebuh Bandar Utama, Petaling Jaya	10161685	314856	1	9
+Utama Dental Surgery	5-2 & 7-2,PJU 5/18, Dataran Sunway, 5, Jalan PJU 5/18, Petaling Jaya	10159154	315340	6	9
+Klinik Damai Utama	10, Jalan Damai Utama 2, Puchong	10166504	303337	5	9
+Taman Damai Utama	Kuala Kubu Baru	10165659	353718	4	4
+The Effingham Bandar Utama	Jalan BU 5/7, Petaling Jaya	10160593	315301	4	9
+Restoran Sajian Utara	No 26-G, Jalan Bidara 9/2, Ijok	10148492	320216	1	9
+Restoran Pudu Utama	56, Jalan Brunei Utara, Bandar Kuala Lumpur	10171165	313959	1	9
+Legenda Sup Utara	Bota	10097998	436327	1	4
+SNS Kembara Utama	Lot 11855, Jalan Tun Abdul Razak, 30100 Ipoh, Perak	10107113	460231	33	9
+Ayam Gepuk Utaqa	No 16, Rumah Kedai, 3, Persiaran BLM 1, Sungai Petani	10049339	568143	1	9
+BSN Saujana Utama	Jalan Bidara 6/3, Ijok	10148733	320354	12	9
+SMK Sentul Utama	Jalan Ipoh, Bandar Kuala Lumpur	10169093	317539	10	9
+Taman Benut Utama	22 Jalan Benut Utama Lima, Sungai Pinggan	10326254	165729	20	9
+Bandar Uda Utama	29, Jalan Uda Utama 3/1, Johor Bahru	10366642	149806		9
+Klinik Utama Cheng	No. 17, Jalan Inang 3, Paya Rumput	10221729	228069	5	9
+Singa Utara Tomyam Cafe	R166, Sena	10019648	644656	1	4
+Puchong Utama Court 1	Puchong Utama Court 1, Jalan Puchong Utama 7	10160911	298787	32	9
+Marvelous Education Puchong Utama	First Floor, 41, Jalan PU 7/4, Puchong	10161597	299160		9
+Petaling Utama Motor Klang	99, Jalan Kapar	10144649	305400	33	9
+Sekolah Kebangsaan Pelabuhan Utara	14 Jalan Sultan Abdul Samad 1, Pelabuhan Klang	10138068	303196	10	9
+Pak Ngah Sup Utara	Jalan Bukit Kemuning, Shah Alam	10150906	300619	1	9
+Petron Persiaran Bandar Utama	Lot 25127, Persiaran Bandar Utama, Petaling Jaya	10161552	314366	14	9
+Sun Moulin 1 Utama	Lebuh Bandar Utama, Petaling Jaya	10161636	314892	33	9
+Klinik Utama Kota Kemuning	35-G, Jln Anggerik Vanilla BF 31/BF, Shah Alam	10153523	300439		9
+HSBC - HSBC Damansara Utama	Lot 55, 57 & 59, Jalan SS21/37, Damansara Utama, Petaling Jaya	10162368	313594	12	9
+Burger Dan Nasi Lemak Utara	Medan Selera Wawasan, 10 Jalan SS 3/33, Petaling Jaya	10162261	311770	3	9
+Q-dees Serdang Utama	11, Jalan 14/2c, Seri Kembangan	10169875	303100	10	9
+Masjid Bandar Utama Damansara	No 27, Lebuh Bandar Utama, Petaling Jaya	10160661	312602	8	9
+Klinik Khalifah Kajang Utama	19, Jalan Seksyen 2/13, Kajang	10179471	296977	5	9
+Klinik Utama Sungai Besi	NO 72A-G, JALAN TASIK UTAMA 7 TAMAN TASIK DAMAI, Petaling	10171059	305984	6	9
+Little Caliphs Ampang Utama	Lot 300, Jalan 3, Ampang	10175034	315561	10	9
+One Heart Garage - Utara	22391 JALAN LENCONGAN BARAT, BANDAR AMANJAYA, Sungai Petani	10050646	567702	27	9
+Chan - Isuzu Indah Utara	209 Jalan Gangsa, Alor Setar	10036008	613296	33	9
+Surau Taman Malawati Utama	Surau Taman Malawati Utama, 16 Jalan Mu 1B, Kuala Selangor	10126292	331830	8	9
+Poliklinik Dinar Saujana Utama	26 Jalan Bidara 6/3, Ijok	10148443	320452	5	9
+Poliklinik Dinar Saujana Utama	26 Jalan Bidara 6/3, Ijok	10148746	320581	5	9
+Pasar Tani Saujana Utama	Persiaran Saujana 1, Ijok	10147874	321087	33	9
+UTAR T&CM Centre	UTAR T&CM Centre, Jalan Hospital UTAR, Kampar	10113318	433597	6	9
+D' Pendang Sup Utara	Jalan 1/56, Hulu Kelang	10175497	318377	1	9
+Big Brain Danga Utama	G-02-03-05-06, Blok A, Persiaran Pertama Off, Persiaran Pertama, Johor Bahru	10367896	151908	33	9
+Sekolah Kebangsaan Tasek Utara	Unnamed Road, Johor Bahru	10372914	149642	10	9
+Petron Kebun Teh Utama	52, Jalan Kebun Teh, Johor Bahru	10375663	148992	14	9
+富贵城餐室 Restoran Flora Utama	63, Jalan Flora Utama 3, Batu Pahat	10294830	186803	1	9
+Masjid Taman Tasik Utama	50, Jalan TU 30, Ayer Keroh	10228245	227783	8	9
+Bihun Sup Utara Daging Segenggam	Medan Selera Puchong Indah	10160261	301238	1	9
+Sekolah Kebangsaan Taman Klang Utama	Jalan Haji Sirat, Kapar	10142162	308394	10	9
+Klinik Utara Telok Panglima Garang	B129, Jalan Kebun Baru, Batu 9, Telok Panglima Garang	10147533	292604	5	9
+CelcomDigi Express Store One Utama	Lot LG 315, 1 Utama Shopping Centre, Lebuh Bandar Utama, Bandar	10161576	315014		9
+Wonjo Buanjib BBQ • 1 Utama	1 Utama Shopping Mall, Lot LG618-LG620, Lower Ground Floor 1Utama, Petaling Jaya	10161782	314787	1	9
+Maybank Premier Centre Bandar Utama	Lot C.01, Concourse Level, 8, First Ave, Petaling Jaya	10161713	314670	12	9
+Shaaf Solleh Preschool - Kajang Utama	10 Jalan Seksyen 2/17, Kajang	10179381	296959	10	9
+Smart Reader Kids Saujana Utama	1 Jalan Bidara 6/1, Ijok	10149033	320827	10	9
+Kaunter Pendaftaran Utama Fakulti Pergigian	Blok R, Aras Bawah, Pintu3 UKM, Persiaran Hospital, Bandar Kuala Lumpur	10169982	317085	6	9
+Universiti Utara Malaysia Kampus Kuala Lumpur	41-3, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur	10170035	316765	11	9
+Lias Tyre Auto - Desaru Utama	12 Jalan kempas 2, taman desaru utama Bandar Penawar, Tanjung Surat	10420465	157697	27	9
+Klinik Utama Cheng 24 Jam	17 Jalan Inang 3, Paya Rumput	10221726	228065		9
+Sushi King Sri Utama, Segamat	Pusat Komersial Sri Utama, Lot 17 & 19, Jalan Utama 3/2, Segamat	10282304	251397	1	9
+Dewan Utama Pelajar, USM Pulau Pinang	Universiti Sains, Gelugor	10029419	535615		9
+Klinik Utama 24 Jam Kota Warisan	39-G & 40-G, Arena Warisan Puteri, Jalan Arena, Dengkil	10169276	282736	6	9
+Akademi Binaan Malaysia Wilayah Utara Cawangan Perak	Lot 15582, Jalan Besar, Lumut Port Industrial Park, Sitiawan	10067304	424220		9
+Smart Reader Kids Taman Sutera Utama	59A, Jalan Sutera Tanjung 8/2, Skudai	10366757	151543	10	9
+Klinik Utama Ujong Pasir 24 Jam	540 J, Jalan Ujong Pasir, Melaka	10227113	218687		9
+Sekolah Rendah Islam Integrasi Pintar Saujana Utama	1, Jalan Bidara 6/1, Ijok	10148611	320435	10	9
+Edaran Tan Chong Motor (Utara) Penang (Nissan Penang)	23, Pengkalan Weld, George Town	10034132	541417	33	9
+Perodua Seri Pristana - Perodua Saujana Utama - Yusmanida Auto Sdn Bhd	Wisma Yusmanida, Lot 28808, Persiaran E1/1, Seri Pristana, Bandar, Ijok	10147238	320588	33	9
+Northern Taste Restaurant (Selera Utara Abg Penang SUAP )	Lot 6752, Grd Flr, Block 10, KBLD, Miri	11404080	445655	1	9
+Restoran Desa Utara	11, Jalan Satu, Seriab	10018401	641516	1	9
+Restoran Maju Utama	31, Jalan PU 7/4, Puchong	10161579	299175	1	9
+Clever Kemuning Utama	37-1, Jalan Kemuning Prima C33/C, Shah Alam	10153527	301860	10	9
+Ani Sup Utara	Lot G-71, KIPMall, Dengkil	10169471	282254	1	9
+ani sop utara	2, Jalan Majlis, Shah Alam	10151715	307399	1	9
+E.H. Utara Holdings Sdn Bhd	3 Persiaran Teknologi Subang, Subang Jaya	10156290	306974		9
+Tealive • One Utama	Lot SK 101 One Utama, 1, Lebuh Bandar Utama, Petaling Jaya	10161506	314737	2	9
+Pos Malaysia One Utama	Lot B21, One Utama Shopping Centre, 1, Persiaran Bandar Utama, Petaling Jaya	10161514	315012	23	9
+PUMA One Utama	Lot S 345, One Utama Shopping Centre, No.1, Persiaran Bandar Utama, 47800 Petaling Jaya	10161595	314791	33	9
+Klinik Utama Nilai	PT 12949 G & 12950 G Jalan BBN 1/7D Putra Indah Bandar Baru Nilai	10178828	281868	6	9
+Klinik Utama Senawang	28 Jalan Taman Komersial Senawang 8, Ampangan	10198695	270412	6	9
+Utara Coffee House	"Lorong Utara Center LOT 6, Hotel Armada"	10164058	310398	2	9
+Restoran Sajian Utara	11 Jalan SS 5B/1, Petaling Jaya	10160592	310135	1	9
+Utan Teluk Nipah	Lot 4481 Kampung, Lumut	10054806	423379	4	9
+Taman Permai Utama	808, Lorong Permai Utama 25, Gurun	10052029	581283	20	9
+Warung Simpor Utara	F122 Kampung Simpor, Tikam Batu Tikam Batu, Sungai Petani	10041142	559418	1	9
+SK Selayang Utama	Sekolah Kebangsaan Selayang Utama, Jalan SU 40, Batu Caves	10164072	323683	10	9
+Masjid Gombak Utara	Gombak utara	10172690	326672	9	9
+SK Gombak Utara	Km 11, Jln Gombak	10171433	323899	10	9
+MuzArt Sutera Utama	14A, Jalan Sutera Tanjung 8/4, Skudai	10366779	151746	21	9
+Utac Singapore plant	north 554916, 5 Serangoon North Ave 5, Singapore	10386807	137393		9
+Cafe Desaru Utama	Desaru, Tanjung Surat	10420728	157286	2	9
+Taman Flora Utama	Batu Pahat	10294813	186820	20	3
+One Utama Hotel	Econ Jaya Hotel, Jerteh	10249375	573680	4	9
+Cukai Utama Hotel	Kemaman, Malaysia, Cukai	10342012	422076	4	9
+Poslaju Kuching Utara	Kuching	11030125	157041	23	3
+Taman Utara Gudon	26, Lorong Utara Gudon 2, Kota Kinabalu	11615720	605355		9
+University Utama Condominium	Kota Kinabalu	11618769	608724	32	3
+SMK Puchong Utama 1	No. 1, Jalan PU 5, Bandar Puchong Utama	10161088	298341	10	9
+Sk Taman Klang Utama	Jalan Haji Sirat, Kapar	10142156	308393	10	9
+CU Centrepoint Bandar Utama.	G03 & G03A, GROUND FLOOR, Centrepoint 3, Lebuh Bandar Utama, Petaling Jaya	10160986	313779	18	9
+Color Shop, One Utama	Crocs, 1 Lebuh Bandar Utama, Petaling Jaya	10161083	314483	33	9
+Central Park Bandar Utama	Dataran Bandar Utama, Petaling Jaya	10161389	314897		9
+My Eye 1 Utama	Lot F205A & 206, 1st Floor Promenade, 1 Utama Shopping Centre, Lebuh, Petaling Jaya	10161620	314990		9
+Calvin Klein 1 Utama	G352, Ground Floor, 1 Utama Phase II Shopping Centre, Lebuh Bandar, Petaling Jaya	10161676	314874	33	9
+Running Lab 1 Utama	Lot S301, 2nd Floor, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161594	314792	33	9
+Utama Tayar Bateri Servis	118 Jalan SS 21/35, Petaling Jaya	10162447	313369	27	9
+Tuu Dia Sup Utara	77, Jalan Bandar Senawang 2, Ampangan	10199161	270401	1	9
+Restoran Sham Sup Utara	5, Jalan Seri Putra 1/5, Bangi	10179072	288618	1	9
+Klinik Madani Kajang Utama	37, Jalan Seksyen 3/8, Kajang	10179997	297523	6	9
+Sri Kedah Masakan Utara	Medan Selera Dato' Tahwil Azar, A6, Jalan Raja Musa Aziz, Ipoh	10108401	459639	1	9
+Tvetmara Seberang Perai Utara	Tasek Gelugor	10051231	544589	11	3
+SJKC Jinjang Utara 增北华小	37 Jalan Jinjang Utama, Batu	10165530	322479	10	9
+Taman Sutera Utama, JB	Jalan Sutera Tanjung 8 1, Skudai	10366982	151514	20	9
+Hotel Zamburger Tampoi Utama	41 Jalan Sri Perkasa 2/1, Johor Bahru	10368469	150248	4	9
+Danga Utama Commercial Centre	No. 1 Jalan Pertama 1, Danga Utama, Johor Bahru	10367947	151901		9
+Seni SattiSorru Danga Utama	G6, G7 & G-8, Block B, Persiaran Pertama, Johor Bahru	10367932	151798	1	9
+Taman D Utama, Perling	20 Jalan Utama 3, Johor Bahru	10368533	147102	20	9
+SMK Tasek Utara 2	Jalan Taruka, Johor Bahru	10372695	149876	10	9
+Petsmore 1 Utama Shopping Mall	LG310A, Lower, Kuala Lumpur	10161519	315190	33	9
+KK Super Mart Bangsar Utama	26, Jalan Bangsar Utama 1, Bandar Kuala Lumpur	10167795	312813	18	9
+Edaran Tan Chong Motor (Utara)	996, Jln Baru, Perai	10041393	537015	33	9
+Al Kauthar Eduqids Saujana Utama	No 71-1, Jalan Bidara 10, Ijok	10148672	320121	10	9
+Klinik Homeopathy & Akupuntur Saujana Utama	23 Jalan Bidara 9/3, Ijok	10148586	320188	5	9
+Al-Fateh Toys Saujana Utama	Al Fateh Toys Bike Saujana Utama, 36 Jalan SP 1/1, Ijok	10147416	320699	33	9
+食客 Korean Restaurant - Sutera Utama	33 Jalan Impian Emas 2, Skudai	10368329	154275	1	9
+葉銘 （乾）肉骨茶 Klang Utama 第五间分行	1 Lintang Sungai Keramat 10A, Kapar	10141003	308369	1	9
+Fujisawa Kyanpu Bar 藤泽营屋 @Damansara Utama	14m, Jalan SS 21/39, Petaling Jaya	10162144	313662	1	9
+King of nasi kandar-nasi kandar utamaa	Bangsar utama, Bandar Kuala Lumpur	10167770	312815	1	9
+Aqua Spirit Swimming Academy - Danga Utama	2 Jalan Pertama 4, Johor Bahru	10368004	151851	24	9
+Global Art Sandakan Bandar Utama IJM	Lrg Avenue 4, Sandakan	11805308	586492	10	9
+Masjid Al-Furqan Kampung Sentua, Utan Aji	f401, R1, Utan Aji	10019936	640398	8	3
+Gloria Jean's Coffees 1 Utama Shopping Centre	Bandar Utama, Petaling Jaya	10161734	314660	2	9
+Bandar Utama	Petaling Jaya	10161459	315139	19	3
+Lori Utara	1682 Jalan Perusahaan, Perai	10043317	533618	33	9
+Desasiswa Utama	Solok Ilmu 1, Nibong Tebal	10048823	515157	4	9
+Saujana utama	35 Jalan Dahlia 1, Ijok	10148063	320529	27	9
+Selera Utama	Lot 1122, Masai	10381232	151392	1	9
+Pos Malaysia Klang Utara	JKR 1093, Jalan Pos Baru, Kapar	10144925	304742	23	9
+Mega Sup Utara	10, Jalan RU 3/9a, Shah Alam	10151024	307526	1	9
+Setia Utama 2	PT 7715, Jln Setia Utama U13/37L, Shah Alam	10146125	312250		9
+Nando's 1 Utama	Tissot (Watchshoppe) Lebuh Bandar Utama, 1, Petaling Jaya	10161083	314483	1	9
+GSC 1 Utama	4th Floor, 1 Utama Shopping Centre (New Wing), 1 Utama Shopping, Petaling Jaya	10161536	315050	25	9
+The Oval @1 Utama	1 Utama Shopping Centre, 1 Lebuh Bandar Utama, Petaling Jaya	10161573	315022	25	9
+Kemuning Utama Nursery	Jalan Anggerik Vanilla 31/95, Kota Kemuning, Shah Alam	10153267	301323		9
+BHPetrol Damansara Utama	Jalan SS 21/56, Petaling Jaya	10162366	313819	14	9
+BananaBro Damansara Utama	103, Jalan SS 21/37, Petaling Jaya	10162383	313433	1	9
+Pasaraya Seroja Utama	32, Jalan Seroja 7, Bandar Baru Salak Tinggi	10172953	282812	33	9
+Pangsapuri Damai Utama	Jln DU 7, Puchong	10167233	303352	32	9
+Bandar Utama 12	66, Jalan BU 12/9, Petaling Jaya	10160337	312216		9
+Taman Sikamat Utama	Ampangan	10196719	275448	20	3
+Utama Dental Seremban	Pusat Dagangan, 158-1, Jalan S2 B22, Rasah	10190550	269196	6	9
+Perai Utama Apartment	Jalan Perai Utama 4, Taman Perai Utama	10037873	538576	32	9
+Intan Wilayah Utara	Sungai Petani	10052914	562720		3
+Smk Saujana Utama	Saujana Utama, Ijok	10147784	320850	10	9
+Pangsapuri sentul utama	Jalan Dato Senu 26, Bandar Kuala Lumpur	10169871	319463	20	9
+Taman Garing Utama	Taman garing utama, Rawang	10155875	334233		9
+Selayang Paragon Utama	23 Jalan Paragon Utama 1, Batu Caves	10164115	323435		9
+Sri Utama Auto Sdn. Bhd	21, Jalan Usahawan 5, 53200 Kuala Lumpur, Wilayah Persekutuan, Setapak	10172404	319930	33	9
+Sk tasek utara	Johor Bahru	10372923	149675	10	3
+Smk Tasek Utara	6 Jalan Tun Abdul Razak Susur 5, Johor Bahru	10374905	148573		9
+Masjid Tasek Utara	46 Bristol Rd, Singapore	10384913	131297	8	9
+Sri Utama Schools	16, Jln Beringin, Johor Bahru	10376015	149166	10	9
+Jollibee Utama Bowling	J, Jalan Laksamana Abdul Razak, Bandar Seri Begawan	11493203	488609	3	9
+Utama Medical Centre	Lot 16-20, Blok B1, Phase 5, Utama Place, Batu 6, Jalan Utara, Sandakan	11805728	586426		9
+Maxis Bandar Utama	LOT 100, BLOCK D4, GROUND FLOOR, Sandakan	11805574	586572		9
+Sekolah Kebangsaan Utan Aji	Utan Aji	10020338	639912	10	3
+Klinik Utama 24 Jam	1, Jalan SS 21/60, Petaling Jaya	10162398	313286		9
+Pangsapuri Seri Utama,puchong	Puchong	10160660	298208		3
+Al-Baghdadi Puchong Utama	28-3, Jalan PU 7/2, Puchong	10161691	299246	10	9
+Gigi Coffee @1 Utama	G129A, 1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161564	314827	2	9
+MRC JSP Bandar Utama	Unit 1-2, Jalan Masjid PJU 6A, Petaling Jaya	10161452	313967	10	9
+MRC Kids Bandar Utama	Unit 1-2, Jalan Masjid PJU 6A, Petaling Jaya	10161452	313970	10	9
+Kemuning Palma, Kemuning Utama	Kemuning Palma, Shah Alam	10154361	300961		9
+Koridor Utara Biotech Centre	No. 1114, Jalan Perindustrian Bukit Minyak 18, Simpang Ampat, Bukit Mertajam	10044564	529469		9
+Kolej Heights Utara Cafe	1 Jalan 1, Jitra	10042228	622778	2	9
+Kolej Heights Utara Cafe	1 Jalan 1, Jitra	10041984	622166	2	9
+Amanah Ikhtiar Kedah Utara	Amanah Ikhtiar Malaysia Wilayah Kedah, Alor Setar	10035775	612255		9
+Balai Polis Saujana Utama	Saujana Utama 1 Sg Buloh, Ijok	10148082	320434	22	9
+Klinik 1 Malaysia Saujana Utama	Ijok	10148734	320563	6	3
+Little Caliphs Jinjang Utara	atas 99 Speedmart, 132A & 134A, Jalan Miri, Taman Beringin, Batu	10166576	322007	10	9
+Bandar Utama Batang Kali	Bandar Utama, Batang Kali	10165556	346077		9
+Pejabat FELDA Trolak Utara	Jalan Pekeliling, Sungkai	10136042	395383		9
+Chef Recipe (Sutera Utama)	103, Jalan Sutera Tanjung 8/3, Skudai	10367033	151620	1	9
+Sekolah Agama Senai Utama	Senai	10364428	160682	9	3
+Sky Fitness Uda Utama	82-A, Jalan Uda Utama 4/1, Johor Bahru	10366881	149705	24	9
+Restoran Alham Selera Utama	Alham Selera Utama, Johor Bahru	10367022	149174	1	9
+D Utama Auto Service	21, Jalan Pulai 20, Skudai	10362409	154521	27	9
+PETRONAS Taman Rambai Utama	Lot PT 4033, HS(M) 1201, Mukim, Tanjung Minyak	10219144	226324	14	9
+Tadika Mickey Utama Kluang	6, Jalan 11, Kluang	10333894	205034	10	9
+Gerai Mummy Selera Utara	lorong 1taman, Matang Jaya, Kuching	11029708	157531	1	9
+Nadi Utama Restaurant & Catering	NO 6 SUMBILING LAMA jalan istana darussalam\n, Bandar Seri Begawan	11493743	489201	1	9
+Petronas Jalan Utara Tawau	Jalan Tawau - Kalabakan	11788094	427842	14	9
+CIMB Bank Bandar Utama	Sandakan	11805763	586468	12	3
+Seri Utama Jaya Sdn Bhd HQ	MILE 7.5, Jalan Lintas Labuk, Sandakan	11804153	587975	33	9
+PPKI SK Puchong Utama 3	Lorong Puchong Utama 1	10161298	300082	10	9
+SK Bandar Utama Damansara 2	No. 2, Pintasan, Lebuh Bandar Utama, Petaling Jaya	10161446	314121	10	9
+Aeroline Waiting Room, One Utama.	Bandar Utama, Petaling Jaya	10161488	315190		9
+Teva @ 1 Utama Shopping Centre	SK3B, Level 2, 1, Lebuh Bandar Utama, Petaling Jaya	10161595	314792	33	9
+Ghkm-Giant hypermarket kemuning utama	3 Jalan Kemuning Palma 33/37D, Shah Alam	10154230	300883	17	9
+Pusat Pakar Mata Dan Lasik Utara	No. A40, 41,42 & 43, CINTA SAYANG RESORT HOME, Jalan 3A, Sungai Petani	10053065	566626	5	9
+Institut Aminuddin Baki, Cawangan Utara	Kementerian Pendidikan Malaysia, Jalan Ilmu, Naga	10043013	624229	11	9
+Sekolah Rendah Agama Saujana Utama	Jln BS 2/3, Ijok	10147188	320004	10	9
+Restoran Nasi Kukus Utara Damansara	APT IDAMAN, AG05 Blok A, Jln PJU 10/1, Petaling Jaya	10159071	319105	1	9
+Pejabat Cawangan Petaling Jaya Utara	Persiaran Jati, Petaling Jaya	10157633	317405		9
+Nasi Kukus Ayam Dara Utara	Jalan 8/23a, Setapak	10171867	319945	1	9
+Sri Utama Segamat, by Siacorp Group	1 Jalan Utama 3/2, Segamat	10282192	251419		9
+Klinik Utama 24 Jam Subang Perdana	Seksyen U3, 30-G, Jalan Dinar F U3/F, Shah Alam	10154484	314890	6	9
+Dewan Bedah Utama Tingkat 3 HTJS	Hospital Tuanku Jaafar, Seremban	10194469	270943	5	9
+Masjid Baru Utara Sungai Bakap -SPS	Lorong Puyoh 1, Sungai Jawi	10049506	522575	8	9
+Sek Keb Saujana Utama, Sg Buloh	Sungai Buloh, Malaysia, Ijok	10147811	321016	10	9
+Tadika Genius Ilmu Bestari Saujana Utama	1, Jalan Seri Pagi 6, Ijok	10148013	321104	10	9
+Kedai Gunting Rambut Duaz Uda Utama	23, Jalan Uda Utama 3/14, Johor Bahru	10366832	149742	33	9
+Sek Keb Felda Sg Panching Utara	SK (FELDA) SUNGAI PANCHING UTARA, Kuantan	10316845	378972	10	9
+Sekolah Kebangsaan Lktp Lepar Utara 1	Hulu Lepar	10278841	390867	10	3
+LTL Global -Bath, Kitchen, Lighting & Tiles -Klang Utama	72 Jalan Sungai Keramat 41, Kapar	10141180	308487	33	9
+BM Mattress Premium Outlet-Danga Utama Flagship Store	G-07, Blok A, Persiaran Utama, Pusat Perdagangan Danga Utama, Skudai	10365343	151519	33	9
+Perbadanan Perpustakaan Awam Negeri Perlis Cawangan Padang Besar Utara	Jalan Kampung Melayu, 02100 Padang Besar (U), Perlis	10031874	665449	26	9
+Taman Utara	26 Tingkat Batu Uban 1, Batu Uban, Gelugor	10030527	535097		9
+Casa Utama	Casa Utama, Lorong Lebuh Bandar Utama Lorong Lebuh Bandar Utama, Petaling Jaya	10160767	313041	32	9
+Trak Utara	80-B, KM10, Jln Datuk Kumbar, Alor Setar	10042854	609300	33	9
+Utama Tomyam	Jln Iskandar, Kapar	10143137	316173	1	9
+Taman Rashidah Utama	Jalan Paroi - Senawang, Ampangan	10197330	270243		9
+Citarasa Selera Utara	Jalan Sri Sarawak 25, Klang	10144707	301444	1	9
+Machines 1 Utama	S309-S310 1 Utama Shopping Center, Bandar Utama City Center, Petaling Jaya	10161565	315123	33	9
+PETRONAS - Ampangan Utama	Lot 016021, Jalan Kuala Pilah, Seremban	10196638	272503	14	9
+Taman Cengal Utama	taman cengal utama , paroi, Ampangan	10199411	272672	20	9
+SMK Kajang Utama	Jalan Aman 1, Kajang	10179537	297375	10	9
+Taman Petaling Utama	Petaling Jaya	10164949	307933	20	3
+Petron Jalan Utara	1, Lrg. Utara, Petaling Jaya	10163968	310432	14	9
+Klinik My Utama	25, Jalan Tembikai, Bukit Mertajam	10044486	536383	5	9
+Utama Poliklinik and Surgeri	68, Jalan Psk Dua, Alor Setar	10036462	610009	5	9
+Kolej Heights Utara	Kolej Heights Utara, Jenan Estate. Kubang Pasu, O6000 Jitra Kedah, Naga	10041982	622176		9
+Padang Besar Utara	Padang Besar	10031790	665848	33	3
+Guardian Saujana Utama	65-G, GROUND FLOOR, Jalan Bidara 8, Ijok	10148674	320325	33	9
+Sup Utara Pekeliling	36 Jalan Cemur, Bandar Kuala Lumpur	10169714	317084	1	9
+Melati Utama PV5	Setapak	10172878	322281	4	3
+Klinik Melati Utama	53100, 65, Jalan Melati Utama 4, Setapak	10173103	322313	6	9
+BMA Utama Agency	5, Jalan Wira Jaya, Ipoh	10112805	457760		9
+SK Putra Utama	Jalan Cengal 8, Kulai	10363206	164857	10	9
+Desaru Utama Seafood	No 4-01, 5-01,Jalan Semarak 1 Taman Desaru Utama Bandar Penawar, Tanjung Surat	10422089	157171	1	9
+Nasi Kandar Melayu Utara	3472 Jalan Bukit Badak, Shah Alam	10152942	315122	1	9
+Utama Seafood Village & Farm	Persiaran Bandar Utama, Petaling Jaya	10161676	314400	1	9
+SENLIN TEA - Damansara Utama	77-G, Jalan SS21/60, Petaling Jaya	10162132	313304	2	9
+Damansara Utama Lutheran Church	74, Jalan SS21/1, Petaling Jaya	10162064	313758	9	9
+perodua damasara utama -leong	No 99 ground floor, Jalan SS 21/37, Petaling Jaya	10162360	313484	33	9
+Klinik Teh Damansara Utama	106, Jalan SS 21/35, Petaling Jaya	10162436	313421	6	9
+Lobi Utama Hospital Serdang	Hospital Serdang, Seri Kembangan	10172005	297657	5	9
+U8 Utama Eight Restaurant	55-G, Jalan Tasik Utama 8 Medan Niaga Tasik Damai, Petaling	10171071	306034	1	9
+Sup Saka Utara Corners	16, Jalan Pandan 8/8, Ampang	10173920	313981	1	9
+Taman Desa Trong Utama	Terung	10071761	470374	20	3
+IMIKA Sungai Petani (Utara)	1, Jalan Perdana Height 1/1, Sungai Petani	10050682	567297	33	9
+Air Terjun Lawin Utara	Felda Lawin Utara, Kenering	10103310	533830		9
+Akademi Binaan Malaysia Wilayah Utara	Lot 2991 & 2992 Jalan Sintok-Padang Sanai Mukim	10053029	645206	10	9
+Pasar Malam Jalan Utarid	Persiaran Hemisfera, Shah Alam	10153574	317707	33	9
+Surau Utama Istana Negara	Kuala Lumpur	10166270	316023	8	3
+Taman Garing Utama, Rawang	Rawang	10155898	334282	4	3
+Dobi DIY Senai Utama	1225, Jalan Senai Utama 1/1	10364426	160800		9
+SMK Bandar Uda Utama	Lot 116749, Jalan Uda Utama 1, Johor Bahru	10366904	149114	10	9
+Tadika Neptun Kempas Utama	11, Jln Kempas Utama 1/12, Tebrau	10371043	155552	10	9
+Utama Dental Taman Universiti	2 Jalan Pendidikan 8, Skudai	10362990	154460	6	9
+Hotel O Tasik Utama	Jalan TU 3, Taman Tasik Utama, Ayer Keroh, Hang Tuah Jaya Municipal, Melaka City	10228436	227495	4	9
+Klinik Pakar Perubatan Utama	Lot 30, Block A4, Utama Place 2&5, Mile 6, North Road, Bandar Utama, Sandakan	11805748	586493	5	9
+Balai Bomba dan Penyelamat Klang Utara	Jalan Kapar, Kawasan 18	10144361	306032		9
+KFC CENTRE POINT, BANDAR UTAMA	G115, Ground Floor Centre Point, Bandar Utama Petaling Jaya 46000	10160992	313806	3	9
+Sk Bandar Utama Damansara 2	1 Lebuh Bandar Utama, Petaling Jaya	10161567	314837	10	9
+Subway 1 Utama Shopping Centre	LG318-A, Lower Ground Floor, 1 Utama Shopping Center No1, Lebuh, Kuala Lumpur	10161543	315200	33	9
+Fish & Co 1 Utama Shopping Centre	Sunway Lagoon Homestay, 45 Jalan PJS 3/28, Petaling Jaya	10161607	315040	1	9
+Tadika Chim (Damansara Utama Branch)	77, Jalan SS 21/3, Petaling Jaya	10162035	313768	10	9
+Mak Ndak Corner Selera Utara	Sungai Buloh	10156812	322465	1	3
+Surau As-Siddiq Condominium Sentul Utama	Condominium Sentul Utama, Ground Floor Block C, Setapak	10169859	319817	8	9
+BASOH Laundrette Taman Serting Utama	238 Jalan Serting Utama 6, Serting Ilir	10240359	289414		9
+Nespresso Boutique 1 Utama Shopping Centre	Lot GK106, 1 Utama Shopping Centre, Petaling Jaya	10161500	314798	2	9
+Bank Simpanan Nasional Cawangan Utama Ipoh	Jalan Panglima Bukit Gantang Wahab, Ipoh	10107648	460247	12	9
+Balai Polis Trafik Seberang Perai Utara	Jalan Kedah, Kepala Batas	10042717	552214	22	9
+Isuzu Indah Utara - Lee Wai Dong	Jalan Gangsa, Alor Setar	10036020	613268	33	9
+Pusat Latihan Pertahanan Awam Wilayah Utara	Baling	10091521	568019		3
+Nasi Ayam Hailam Damansara Utama - Publika	Jln Dutamas 1, Kuala Lumpur	10166422	317087	1	9
+Dewan Utama, Anjung Razak, UTM KL	Universiti Teknologi Malaysia International Campus, Bandar Kuala Lumpur	10171916	317246		9
+Dewan Utama Majlis Daerah Pasir Puteh	Jalan Jelor, Pasir Puteh	10240417	583671		9
+Pejabat Kada Jajahan Kota Bharu Utara	KM 12, Jalan Kuala Krai, Mulong, 16010 Kota Bharu, Pendek	10224143	602543		9
+Pusat Komuniti Desa Sungai Panching Utara	Pusat Komuniti Desa Sg Panching Utara, Jln, Lorong Mahmud, Kuantan	10316074	383518		9
+Sik Thong Ba Dessert - Uptown Damansara Utama	66, SS21/39 DAMANSARA UTAMA PETALING JAYA	10162148	313476	33	9
+喜二糖水 Hey Yi Dessert - Sutera Utama Skudai	130 Jalan Sutera Tanjung 8/3, Skudai	10367035	151590	33	9
+Dewan Utama Kampus Kesihatan USM Kubang Kerian	Jalan Hospital USM, Lundang	10228489	609816	11	9
+Sinar Bukit Saujana, Saujana Utama, 47000 Sg. Buloh	Sinar Bukit Saujana, Ijok	10147851	320237		9
+Seri Utama	Jalan Sepah Puteri 5/1, Petaling Jaya	10158089	315617		8
+Klinik Utama	18, Jalan Murni 6, Johor Bahru	10375483	150128	5	8
+University Utara Malaysia	Bandar Kuala Lumpur	10169987	314635	11	3
+Dewan Utama Desasiswa	Kompleks RST, Gelugor	10029023	535731		8
+Ani Sup Utara	No. 23, Jalan Bunga Melur 2/18, Shah Alam	10150848	307143	1	8
+Surau Kemuning Utama	Jalan Kemuning Bayu 33/30, Shah Alam	10154198	301661	8	8
+Klang Utama 顺记海鲜生锅饭店	12b Solok Sungai Keramat 10C, Kapar	10141199	308391	1	8
+Klinik Utama Banting	LOT 591, Jalan Bunga Pekan, Banting	10150690	281364	6	8
+Mossarium Damansara Utama	3a Jalan SS 21/56B, Petaling Jaya	10162292	313774	33	8
+Restoran Zamzam utara	Jalan Putra Permai Selesa, Seri Kembangan	10167229	298356	1	8
+Taman PD Utama	Taman PD utama, Port Dickson	10182932	251958	20	8
+Tadika Intelek Utama	568, Persiaran Utama 2/13, Padang China	10058997	539246	10	8
+Masjid Saujana Utama	Ijok	10148861	320248	8	3
+Condo Sentul Utama	Kondo Sentul Utama, Setapak	10169804	319710	32	8
+SK Trolak Utara	No. 1, Felda Trolak Utara, 35600, Sungkai	10135844	395049	10	8
+Restoran Masakan Utara	Jalan Kenanga 3.Taman Desa Cemerlang, Ulu Tiram	10381848	155264	1	8
+Marinea2 Desaru Utama	Tanjung Surat	10421997	157608		3
+Taman Flora Utama	Batu Pahat	10293548	185295	20	3
+Utama Bowling Centre	J Laksmana, Abdul Razak Plaza, Jalan Laksamana Abdul Razak, Bandar Seri Begawan	11493195	488629		8
+Taman Utama Iramanis	1 Lorong Utama Indah Permai 7, Kota Kinabalu	11610532	596801		8
+Taman Perindustrian Puchong Utama	Chong Motor, Puchong	10160957	299981		8
+Pasaraya Matahari Klang Utama	1 Lorong Sungai Puloh 13A, Kapar	10142126	307910	17	8
+SMK Bandar Utama Damansara	40, Jalan Harimau Tarum, Taman Century, Petaling Jaya	10160633	313992	10	8
+Taman Langat Utama 3	55, Jalan LG3 1/45, Taman Langat Utama, 3, Banting	10166307	280542		8
+Hentian Sebelah Nilai Utara	Hentian Sebelah Nilai, Lebuhraya Utara-Selatan	10178932	286337	1	8
+UTAR-Sg Long Campus	Universiti Tunku Abdul Rahman, Jalan Sungai Long, Bandar Sungai Long, Kajang	10179440	303995	11	8
+Restoran Rojak Utara Aziz	20 17, Jalan Rakan 12, Cheras	10178429	303300	1	8
+Pejabat Pos Seremban Utara	JKR 956, Jalan Dato Bandar Tunggal, Seremban	10193750	272969	23	8
+Sekolah Kebangsaan Seri Utama	Jalan Purnama Utama, Sungai Besar	10098615	367901	10	8
+Taman Aor Utama , Taiping	Taman Aor Utama, Tupai	10073701	481755	4	8
+JKR Seberang Perai Utara	1, Jalan Bertam 1/2, Kepala Batas	10043854	551311		8
+Dewan Bedah Utama, HKL	Bandar Kuala Lumpur	10170161	317176	5	3

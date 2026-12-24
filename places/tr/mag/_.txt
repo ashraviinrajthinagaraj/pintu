@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_53_76 3_55_75 3_55_79 3_54_79 3_62_73 3_56_75 3_64_75 3_52_80 3_61_77 3_54_75 3_51_80 3_53_78 3_52_79 3_52_78 3_53_83 3_59_81 3_53_82 3_55_83 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_72 3_58_73 3_54_80 3_54_76 3_60_72 3_65_75 3_63_73 3_64_72 3_72_72 3_65_72 3_74_74 3_64_73 3_65_73 3_66_72 3_67_72 3_66_73 3_67_73 3_68_72 3_68_73 3_69_73 3_62_74 3_57_82 3_65_79 3_72_82 3_63_82 3_58_81 3_57_80 3_70_73 3_68_76 3_58_80 3_56_76 3_58_75 3_58_82 3_61_79 3_57_81 3_70_74 3_54_74 3_62_82 3_54_73 3_71_73 3_54_77 3_53_77 3_53_79 3_54_81 3_54_78 3_55_74 3_54_83 3_55_76 3_59_78 3_55_77 3_56_74 3_57_76 3_55_78 3_57_77 3_55_80 3_56_77 3_57_78 3_56_80 3_56_78 3_56_79 3_55_81 3_55_82 3_56_82 3_54_82 3_59_74 3_58_74 3_60_75 3_61_74 3_63_75 3_63_74 3_61_75 3_60_74 3_58_77 3_60_76 3_60_77 3_58_78 3_59_77 3_59_76 3_58_79 3_59_79 3_60_79 3_62_76 3_62_77 3_61_78 3_63_76 3_64_79 3_60_78 3_65_76 3_66_74 3_68_75 3_67_74 3_69_74 3_67_75 3_65_77 3_69_75 3_69_77 3_69_76 3_70_77 3_71_77 3_71_74 3_68_78 3_66_78 3_69_78 3_70_79 3_70_78 3_67_79 3_69_79 3_59_80 3_73_81 3_60_80 3_65_80 3_59_82 3_60_81 3_64_80 3_63_80 3_61_81 3_63_81 3_66_80 3_67_81 3_69_80 3_69_81 3_68_81 3_71_81 3_60_82 3_61_82 3_65_82 3_62_81 3_68_82 3_70_82 3_71_72 3_67_82 3_73_72 3_73_73 3_74_73 3_72_80 3_72_74 3_72_73 3_72_78 3_73_80 3_71_83 3_73_74 3_73_75 3_73_82 3_73_76 3_74_79 3_73_79 3_74_82 3_74_76 3_74_77 3_64_83 3_64_82 3_75_74 3_76_76 3_76_75 3_77_77 3_77_75 3_77_74 3_78_76 3_78_77 3_77_73 3_80_73 3_78_74 3_78_75 3_79_74 3_81_74 3_78_79 3_79_76 3_79_75 3_80_75 3_82_75 3_74_81 3_75_81 3_76_81 3_66_83 3_67_83 3_68_83 3_69_83 3_70_84 3_81_77 3_80_77 3_82_76 3_77_81 3_78_81 3_79_81 3_78_80 3_79_82 3_78_82 3_75_82 3_80_80 3_80_81 3_80_82 3_82_81 3_81_82 3_76_80 3_82_82 3_82_74 3_82_77 3_83_77 3_83_75 3_82_79 3_84_76 3_84_74 3_85_78 3_84_78 3_86_78 3_86_79 3_87_80 3_88_79 3_89_74 3_86_76 3_86_77 3_82_80 3_86_81 3_88_75 3_87_75 3_85_82
+Magic Garden.	322. Sokak, Marmaris	2823005	3680123		9
+Gurdal Magazasi	Atatürk Cd. No:6, Osmangazi	2906878	4018135	33	9
+Magia Hotel	Prof. Dr. Mehmet Safa Karatay Sokağı No: 6, Avcılar	2872055	4097141	4	9
+DGN Mağazacılık	153065 Sk. No:12A, Seydişehir	3184726	3742045	33	4
+Şıble mağazaları	Şht. Cüneyt Yıldız Cd. No:92 D:94, Gürsu	2918735	4021412	33	9
+Herçeşit Giyim Mağazası	Turgut Özal Blv. 113/A, Fethiye	2914376	3666151	33	9
+Magellan Cafe Bistro	Eski Gazipaşa Cd. No:3, Alanya	3204055	3654035	2	9
+Istikbal Zirve Magazalari	Fatih Mah. Beyşehir Çevreyolu Cad. Harputlu Sok. No:120/A, Selçuklu	3248770	3789878	33	9
+Desen Halı Mağazası	Kerkük Cd. No : 45/A, Selçuklu	3249046	3788958	33	9
+Mango Avium Magazası	Afyonkarahisar	3045613	3879215	33	4
+Magic Cave House	NO:38 Mustafapaşa, Baraj Cd, Ürgüp	3489997	3858368	4	9
+Panel Kırtasiye Mağaza	İnönü Cd. No:15, Kadıköy	2907986	4098013	33	9
+Mağmat Resort & Bungalow	Küme Evleri No:314/1, Trabzon	3967608	4090189	4	9
+Magic Tulip Beach Hotel	224. Sk, Fethiye	2912308	3654726	4	4
+Casa Magnolia Boutique Rooms	Aegean Region, Kutlu Sk. No: 11, Kuşadası	2725653	3785869	4	9
+Gunaltay Pazaryeri Sok Magazasi	4095. Sokak 151, Karabağlar	2711771	3838015	17	9
+Dede Hırdavat Sanal Mağazacılık	Taşcami Uzunharmanlar Cd NO:114/A, Meram	3249242	3785763	33	9
+Feyizoglu Motosiklet Giyim Ve Aksesuar Magazasi	Taşkızak Sokak 4, Şişli	2896614	4105792	33	9
+Kahve Dunyasi - Nisantasi Akkavak Magazasi	Akkavak Sok. No:30, Şişli	2899254	4105186	2	9
+Magic Talk Turkish Education Center	Büyükdere Caddesi No: 77 Çınarlı Apartmanı Kat: 2 Daire: 5, Şişli	2899904	4106677	10	9
+Special Tandoğan Magnet Medical Center	Ankara magnet hastanesi, Mebusevleri Mh, Anıt Cd. No:12, Çankaya	3283719	3993396	5	9
+U.S Polo Assn. Novamall Manavgat Mağazası	8096. Sk No:5/1 Mağaza No: Gf Blok 19/21, Manavgat	3142525	3678089	33	9
+Volta Motor Çiğli Fabrika Satış Mağazası	Anadolu Cd. No:855, Çiğli	2707137	3848862	33	9
+MMM Migros - Forum Magnesia AVM Şubesi	Ali Rıza Efendi Cd. No:4 Z01, Yunusemre	2739958	3861657	17	9
+Tereci Yöresel Bakkal - Mavişehir Mağazası & Kahvaltı Salonu	Caher Dudayev Bulvarı 9/a, Çiğli	2706704	3847721	33	9
+Sepe Natural Kemeralti Magaza Fabrika Satis ve Hizmet	882 Sokak No: 4 Kestanepazarı Camii Karşısı, Konak	2713473	3841986	33	9
+Özgür Leblebi Gültepe Sube Fabrika Satis Magazasi	Gültepe Cd. No: 6, Altındağ	3288822	3995307	17	9
+Magosa	5065. Sokak 19, Çeşme	2636286	3830732	1	9
+Magro	Atatürk Caddesi 220A, Konak	2713923	3843465	1	9
+MaGold	4. Atalar Caddesi 35, Altıeylül	2788182	3964581	33	9
+Oben Mağazaları	Balık Pazarı Cd. No:34, Edirne	2655034	4167420	33	9
+Çelik Mağazacılık	KONYAALTI TR, Akdeniz Blv. No:286	3060789	3684720	33	9
+Magi Beach	Tilkicik Koyu, Denizli Sok, Bodrum	2730111	3711558	31	9
+Önder Mağazaları	Eski Havaalanı Caddesi 33, Çiğli	2705848	3849289	19	9
+Kırkpınar Mağazaları	Alim Dağhan Caddesi, 6634. Sk No: 43, Karşıyaka	2709604	3848046	33	9
+Magic Coiffeur	348. Sk. No:41/A, Konak	2712706	3840870	33	4
+Forum Magnesia	Ali Rıza Efendi Caddesi 6, Yunusemre	2740026	3861642	19	9
+Ceylanlar Magazacilik	İstasyon Cd. No:46, Söke	2740577	3775207	33	9
+Huzur Mağazaları	No:16-22, Beşeylül Cd. No:13, Susurluk	2815900	3991500	19	9
+MAG Mücevherat	Piknik Cd. 4/A, Nilüfer	2894647	4026825	33	9
+Magic Salad	Kale Outlet Center Güven Mh Eski Londra Asfaltı Cad 89 Merter, Güngören	2887841	4101546		9
+Magnificent Hotel	magnificent otel, Kadırga Limanı Cd. No:139, Fatih	2897172	4100387	4	9
+Magres Cafe	Halil Rıfat Paşa Mahallesi Nazlı Sokak, Okmeydanı Cd. No1 / 5, Şişli	2896589	4105800	2	9
+Rumours Magazine	Vural Sk. No:15, Tepebaşı	3051604	3977848		9
+Magazin Kuaför	Kabil Cd. No:129 D:F, Çankaya	3282643	3987454	33	9
+Magic Akademi	Erol Kaya Cd No:96, Pendik	2923446	4087661	1	9
+Seyran Mağazası	19 Mayıs Cd. No:42, Pendik	2923205	4087680	33	9
+Ardihan Magazacilik	İzzet Baysal Cd. Ardıhan İş Merkezi No:75, Bolu	3160607	4073112	33	9
+Fakıllı Mağarası	Fakıllı Köyü İç Yolu, Akçakoca	3117751	4105208	32	9
+Saç Magazin	Şahinbey	3732337	3703203	33	4
+Gürsoylu Magazalari	Soysal Cami, Soysal Cami Sokak 5, Ünye	3728699	4112911	33	9
+Kaleoğlu Mağarası	Gümrük Cd. No:4, Şehitkamil	3738494	3706400	2	9
+Çayır Mağarası	Zonguldak Çaycuma çayır mağarası	3198843	4145188		9
+Osmanbey Mağazası	Yenişehir Mahallesi, Hastane Cd. No:101, 12000 Bingöl Merkez	4049714	3888332	33	9
+Gürmar Çeşme Mağazası	No: 119, Atatürk Blv, Çeşme	2631271	3832795	17	9
+Datça Migros Mağazasi	Belediye Eski Terminali, Jandarma Karşisi, Datça	2768210	3673257	19	9
+Zirve Mobilya Magazasi	Zirve Mobilya, Atatürk Blv. No:17, Fethiye	2915927	3663532	33	9
+Magi Apart Otel	Sahire Tüzün Cd. No:4, Alanya	3201398	3654398	4	9
+Azim Ticaret Mağazaları	Mimarsinan Mah.Hasan Fehmi Boztepe Caddesi No: 155/Z Manavgat Antalya	3142233	3679119	33	9
+Magarsus Elit Hotel	81214. Sk. No:13 iç kapı No 2, Karataş	3535404	3655103	4	9
+Magarsus Tatil Sitesi	Orman Yol, Karataş	3538840	3656753	4	9
+Gürmar Özdere Mağazası	Atatürk Blv. No:110/A, Menderes	2709567	3802119	17	9
+Gürmar Hatay Mağazası	İnönü Cd. No: 311/A, Karabağlar	2710792	3840115	17	9
+Gürmar Balçova Mağazası	Onur, Ata Cd. No: 64/A, Balçova	2705802	3839181	17	9
+Banco Şirinyer Mağaza	Menderes Cd. No:283, Buca	2714830	3839459	19	9
+Gürmar Buca Mağazası	Mahallesi, Menderes Cd. 83/1, Buca	2716508	3838996	17	9
+Gürmar Yeşilyurt Mağazası	Ordu Cd. No:99, Karabağlar	2711505	3839592	17	9
+Gürmar Şemikler Mağazası	Ordu Blv No:194, Karşıyaka	2709796	3847227	17	9
+Gürmar Atakent Mağazası	Yalı Mah, Caher Dudayev Blv No: 123/1, Karşıyaka	2708836	3846759	17	9
+İntema İzmir Mağaza	Şehit Nevres Bulvarı 10, Konak	2714043	3842794	33	9
+Banco Bornova Mağaza	554. Sk. No:5, Bornova	2721543	3846502	33	4
+Gürmar Bornova Mağazası	3. Sk. No: 3 D:B, Bornova	2722014	3846690	17	4
+St Mary Magdalene	Erzene, Gençlik Cd. No:22, Bornova/Izmir	2722396	3846241	9	9
+Gürmar Manavkuyu Mağazası	Alija İzetbegovic Caddesi No:33/A, Bayraklı	2718772	3845953	17	9
+Gürmar Özkanlar Mağazası	Mustafa Kemal Cd. 127/2 A, Bayraklı	2720176	3846085	17	9
+Magmaweld Uluslararası Ticaret A.Ş.	Gaziler Cd. D:23, Yunusemre	2735388	3862527		9
+Alser Mobilya Mağazaları	Cumhuriyet Cd. No:157/A, Turgutlu	2770563	3849907	33	9
+Magic Touch Mototech	Mihraplı Köprü Cd. No:21, Nilüfer	2900319	4021709	33	9
+Magic Beauty Club	Zuhuratbaba Mah. Hür Sokak Hürriyet Apt. No:1 / Kat: 1 Daire : 3, Bakırköy	2887135	4098895	33	9
+The Magnaura Palace Hotel	Dalbastı Sk. NO : 13 / 1, Fatih	2897919	4100557	4	9
+Art Sanatsal Mağazacılık	Nailbey Sok. No:48, Kadıköy	2902567	4098876	33	9
+Monster Notebook Mağazası	Rıhtım Cd. No:3, Kadıköy	2902544	4099223	33	9
+GENÇ Karagözler Mağazaları	1. Sokak, Karaman	3322007	3718156	33	9
+Samsung Obalar Mağazası	Saydam Cd. No:70A, Seyhan	3532470	3698320	33	9
+Bilecikli Mağazaları Yeşilyayla	Maltepe Mah. T.M. Ali Cad. No:176, Yıldırım	2910040	4018129	33	9
+Magic Akademi Tuzla	Cumhuriyet Cd. No:16, Tuzla	2930248	4081606	1	9
+Tütüncü Turkcell Mağaza	No:11, Çepni Mahallesi, Hamit Cami Sk No:11, Hamit Cami Sk. No: 9, Çorum	3495306	4054982	33	9
+KARRO Düzce Mağazası	Kiremitocağı Mah. İstanbul Cad. No:109A, 722 Sk. Karşısı, Düzce	3114534	4084023	20	9
+Arslanzade Fabrika Satış Mağazası	Saray Hamam Sk. no:1, Edirne	2655825	4167910	33	9
+Grande Home Uncalı Mağaza	Mahallesi, Hürriyet Cd. No:358, Konyaaltı	3063380	3690020	33	9
+Tui Magic Life Masmavi	Turizm Merkezi, Serik	3101447	3685961	4	9
+Yetisenler Beko Merkez Magaza	Eski, Kızılsaray Mahallesi Yener Ulusoy Bulv, Otogar Kavşağı No:55, Muratpaşa	3070132	3689299	33	9
+FLO Antalya Şarampol Mağazası	Kazım Özalp Cd. No:128, 07040, Muratpaşa	3070357	3689065	33	9
+Opal Yapı Antalya Mağaza	Termesos Blv. No:4/2-A, Muratpaşa	3073868	3688924		9
+Ustunogullari Mobilya Satis Magazasi	18. Cd. 82b, Yenişehir	3458406	3680001	33	4
+Magic Fit Sport Center	Kemal Reis Cd. No:5 D:A, Gaziemir	2713344	3832267	24	9
+Gürmar Ataşehir 2 Mağazası	8229/1. Sk. No:3, Çiğli	2705136	3849290	17	4
+Gürmar Yeni Girne Mağazası	Girne Blv No: 226/B D:C, Bayraklı	2711552	3847479	17	9
+Magnezkoy Termal Tatil Koyu	Gümüşköy Köyü İç Yolu No:77, Germencik	2749047	3786190	4	9
+Samsung Aydın Forum Mağaza	AYDIN FORUM A.V.M. NO:GF04	2786080	3784639	33	9
+Çetin Galeri Traktör Mağazası	istasyon mahallesi alaşehir manisa	2851166	3836477	33	9
+Salihli Celik Ticaret Magazasi	Kurudere Cd. no:24, Salihli	2813905	3848439	33	9
+Magic Box Spor Merkezi	Denizkent Sk. no:6-1A, Süleymanpaşa	2749183	4096239	24	9
+Tokgozler Nilufer Merkez Magaza	Üçevler Mh. İzmir Yolu Küçük Sanayi Sitesi Girişi, Nilüfer Cd. No:6/4	2893919	4020953	33	9
+Bagdat Evcil Hayvan Magazasi	Bağdat Cad. No:241, Kadıköy	2906100	4097103	33	9
+Samsung - Akbatı AVM Mağazası	Koza Mahallesi 1655. Sokak No:6, İstanbul	2866886	4105625	33	9
+Flo Mağazacılık Genel Müdürlüğü	Ziylan İş Merkezi. Mahmutbey Mh, Bağcılar	2881314	4105401		9
+Magic World Eğlence Merkezi	Cendere Caddesi 109/c, Sarıyer	2898749	4110711		9
+Ayazaga Magazin Gazetecileri Sitesi	125. Sokak 67, Sarıyer	2900528	4112247	4	9
+Dodurga Keloğlan Mağarası CAVE	Keloğlan Mağarası DODURGA, Acıpayam	2949984	3738780		9
+Karaca Denizli Çarşı Mağazası	Selçuk Cd. No:5A/1, Merkezefendi	2908350	3778417	33	9
+Bordo Şarap ve İçki Mağazası	B, Fakülte Cd. No:25, Pamukkale	2909039	3774907	33	9
+Kaklık Mağarası ve Yüzme Havuzu	Haydar Baba Caddesi, Honaz	2938528	3785561		9
+Kapadokya Onyx Taş Mağazası	Göreme Yolu Üzeri, Nevşehir	3480412	3861887	21	9
+Kompedan Kayseri Düvenönü Mağazası	İnönü Blv. No: 16/a, Melikgazi	3548310	3871959	33	9
+Yağcı Gıda Gurme Mağazası	Camikebir Mahallesi Camikebir caddesi Melikgazi No:13-9	3548574	3871918		9
+Samsung - Armada AVM Mağazası	Beştepe Mahallesi Dumlupınar Bulvari No:6, Ankara	3280849	3991245	33	9
+Şekerdil Ev Tekstil Mağazası	111. Sk, Vezirköprü	3545996	4114198	33	4
+BFK SPOR Bisiklet Mağazası	BFK SPOR, Kadirli	3607766	3737735	33	9
+Büyük Mağara Nargile Cafe	Narıncı Camii, Balıklı Göl Caddesi 51B, Eyyübiye	3878579	3714628	2	9
+Siemens Acetler Electronic Dokuma Magaza	Mehmet Akif Cd. No:89, Kepez	3068968	3691399	33	9
+Mevsim Marketler Zinciri Esendere Magazasi	52/96. Sk. 38 A, Karabağlar	2709468	3838892	17	4
+Ali Pekin Zeytin Zeytinyağı Mağazası	ALİ PEKİN GIDA, Güre Mahallesi, İzmir Çanakkale Yolu, 10300, Edremit	2688087	3958683		9
+Sok Izmir Bornova Park Magazasi	162. Sk. NO:16, Bornova	2721404	3846027	17	4
+Öz Yıldız Halı ve Mobilya Mağazaları	Güveçdede Caddesi 125, Milas	2777803	3731686	33	9
+Bilecikli Magazalari Korupark Alisveris Merkezi	Mudanya yolu caddesi, korupark avm, Osmangazi	2895861	4025071	33	9
+Civil Bebek ve Çocuk Giyim Mağazası	Fevzipaşa Cd. No:61, Fatih	2894752	4101935	33	9
+Daniel Bebeto Jack Polo Mağaza	Şair Haşmet Sok. No:10 D:2, Fatih	2895871	4100882	33	9
+Mert Giyim - İş Elbiseleri (Mağaza)	Kartaltepe Mahallesi Eski Edirne Asfaltı No:41 T4 Sağmalcılar Tramvay, Bayrampaşa	2890661	4105729	33	9
+Dessoni Mutfak ve Banyo Cayyolu Magazasi	Şht. Eren Bülbül Cad. 4912 sok No: 1/3, Çankaya	3267513	3985962	33	9
+Ata İletişim Türk Telekom Mağazası	90465. Sokak 3, Ereğli	3404982	3750726	33	9
+Eliş Şile Bezi Merkez Mağaza	Burç Cd. No:8 / C, Ümraniye	2910854	4102076	33	9
+Ferdore MobİLya FabrİKa SatiŞ MaĞAzasi	SANAYİ BULVARI NO:7, Oğuzeli	3745782	3697886	33	9
+Bellona - Meral Mobilya Ardesen Magaza	Sütçü İmam Sk No:10A, Ardeşen	4099541	4119336	33	9
+Süvari Alanya Şevki Tokuş Cadde Mağazası	Next to Hacet Bridge, Şevket Tokuş Cd. 2A, Alanya	3200238	3654742	33	9
+Tereci Yoresel Bakkal - Yeni Girne Magazasi	Akın Kıvanç Sk. No: 44/A 44/C, Bayraklı	2712070	3847630	17	9
+Akseki Arçelik & Mondi Mağazası - Gündoğdu Grup	Demirciler Mahallesi Rasih Kaplan Caddesi Akseki / Antalya	3179131	3704788	33	9
+Altınoluk Eşarp Şal Penye Mağazası Konya	Konya Valiliği Yanı Merkez Çarşısı Kat:1 Şükran, Meram	3249864	3787123	33	9
+Vestel Merkez Yenice Yetkili Satis Magazasi	Atatürk Cd. No:12, Kırşehir	3416140	3914310	33	9
+KALE Yapı Ticaret A Plus Concept Mağaza	Hüseyin Okan Merzeci Bulvarı 138, Yenişehir	3457407	3678481		9
+Özel Esenyurt Magma Ağız ve Diş Sağlığı Polikliniği	Adnan Kahveci Blv. No:39 D:3A, Esenyurt	2864141	4103410	6	9
+Migros Yeni Mahalle Aşım Bey Caddesi Mağazası	İvedik Cd. A Blok Apt No:27 Ac, Yenimahalle	3280630	3996334	17	9
+Akıllı Cep Dünyası Teknoloji Mağazası Kvk Bayii	Mustafa Kökmen Bulvarı 5/j, Nizip	3779828	3701038	33	9
+Ahmet Aybak Meşhur Adıyaman Çiğ Köfte Fabrika ve Satış Mağazası	74. Sk. No:11, Kahramankazan	3259325	4004500	1	4
+Çelik Mağazacılık	Yeni İstanbul Cd. No:57A, Selçuklu	3250295	3791368	33	9
+Hotel Magnolia	Hasan Sipahioğlu Sokak 4, Alanya	3177998	3660926	4	9
+Gilindire Mağarası	Aydıncık, Mersin	3340225	3613066		9
+Magellan Oba	Eski Gazipaşa Caddesi 3, Alanya	3204055	3654035		9
+Pasabahce Magazalari	Mahir İz Cd. Capitol Alışveriş Merkezi No:111/ 112 K:3, Üsküdar	2904014	4102107	33	9
+Paşabahçe Mağazaları	Teşvikiye Cd. 47/A, Şişli	2899237	4105086	33	9
+Paşabahçe mağzaları	Adliye Cd. No:27, 48470, Bodrum	2739872	3704612	33	9
+Magnific Hotel	Zengin Hüseyin Sokak 15, Bodrum	2740128	3703244	4	9
+Ooo Magiras	D 100 Karayolu Üzeri No 244 Izgar Ooo Magiras, Malkara	2680908	4086417	1	9
+Magnesia Tour	1706. Sk. no:4/ daire:8 özlüturhanlar apt, Şehzadeler	2742955	3861423		9
+Işıkal Mağaza	Arda Mh. 8 Eylül Cd. Cafe Sera Karşısı, Şehzadeler	2742264	3861428	4	9
+Işıkal Mağaza	Cafe Sera, 8 Eylül Caddesi 51, Şehzadeler	2742053	3861398	4	9
+Magneti Marelli	Yeşil Caddesi 28, Nilüfer	2894871	4024672		9
+Magunacı kokoreç	İstanbul, tırablus garp caddesi, Silivri	2821967	4110759	1	9
+Magia Dita	Naci Kasım Sok. No:8, Bahçelievler	2887350	4100029	33	9
+Klass Magazin	Mecidiyeköy Ortaklar Cad./Bahçeler Sok. Somay İş Merkezi, A Blok D:10, Şişli	2899546	4106497		9
+Kamer Mağazaları	Cumhuriyet Cd. No:16, Isparta	3055227	3776408	33	9
+Cim Magazalari	Köprübaşı Cd. No:41, Odunpazarı	3051853	3977399	33	9
+Gold Magazin	Tunalı Hilmi Cd. No: 99B, Çankaya	3286073	3990532	33	9
+Magic Magnolia	Yıldız Cd. no: 7/a, Gebze	2943084	4079644	33	9
+Özpaş Mağazacılık A.Ş.	10. Sokak 19, Arifiye	3038370	4073211	19	9
+Beşikli Mağara	Samandağ	3592861	3612053	32	4
+Evser Mağazaları	doğa cadde avm, şifa mh inönü cd, vestel, Battalgazi	3830492	3834807	33	9
+Çift Mağara	2862. Sk. No:8, Eyyübiye	3878598	3714607	1	4
+Karaca Mağarası	Karaca, Torul	3940298	4054429	32	9
+Samsung - Marmaris Mağazası	Tepe Mahallesi 71. Sokak, Muğla	2827240	3685891	33	9
+Magic Farm&Camp	Karagedik mahallesi 1071 sokak No:67, Fethiye	2911592	3668056		9
+Binbir Cesit Magazasi	Vaiz Mustafa Sk. No:5, Çan	2704973	4002802	33	9
+Magic Sun Hotel	Atatürk Cd, Kemer	3056101	3672480	4	9
+Magictouch Dental Clinic	Konyaaltı Caddesi 78, Muratpaşa	3068525	3688773	6	9
+Egemen Müzik Mağazasi	Ceyhan Caddesi 51, Kepez	3070101	3692490	33	9
+Magic Smile Turkey	Barınaklar Blv. No:131/1, Muratpaşa	3078324	3685656	6	9
+Turunc Home Magazacilik	Perge Blv. NO: 1, Muratpaşa	3073903	3688826	33	9
+Turunc Home Magazacilik	Nar Plaza, Aspendos Blv, Muratpaşa	3074647	3689066	33	9
+Kompedan Alanya Mağazası	Atatürk Blv. Aksu Çarşı B Blok No: 3789, Alanya	3199928	3654354	33	9
+Clover Magic Park	512. Sk. No:11/1, Manavgat	3140356	3677415	4	4
+Magical Dental Center	Y. Hisar M. Tugayoglu Cad. No:31 Şenel Apt, D:1-2-3, Manavgat	3144146	3678759	6	9
+Magic Burger Plus	16. Sk. 1 - B, Konak	2707729	3839896	3	4
+Sporthink Şirinyer Mağaza	Menderes Caddesi No196B Şirinyer Buca / İZMİR	2715580	3839149	24	9
+Banco Bozyaka Mağaza	Eski İzmir Cd. 170/a, Karabağlar	2712624	3839299	19	9
+Gürmar Çankaya Mağazası	Şair Eşref Blv. No:17, Konak	2713946	3842628	17	9
+Gürmar Altındağ Mağazası	Kemalpaşa Cd. No: 92, Bornova	2719885	3842562	17	9
+Gürmar Çamdibi Mağazası	Rodop Lisesi Yanı, Burak Reis Cd. No:77 (Sıdıka, Bornova	2718880	3843755	17	9
+Tariş Satış Mağazası	Mithatpaşa Cd. No:7 D:E, Konak	2712842	3841671	33	9
+Watsons Forum Magnesia	Forum Magnesia Avm, Ali Rıza Efendi Cd. No:4 D:09, Yunusemre	2739988	3861630	7	9
+Forvet Spor Mağaza	Akçeşme Sk, Silivri	2824856	4107288	33	9
+Avon satış mağazası	Çanakkale Şehitleri Cd. No:17, Sultangazi	2886251	4110657	33	9
+Mağlova Su Kemeri	İstanbul	2889353	4113712	32	4
+İşmont Şişli Mağaza	Ayazma Yolu Sk. No:3, Şişli	2898821	4106771	33	9
+Simge Mobilya Mağazaları	Mobilyacılar Sok, Uşak	2941228	3867874	33	9
+Yıldız Düğüncü Mağazası	Hürriyet Caddesi, Pancar Sk. No: 1, Kütahya	2997609	3941903	33	9
+Magic life Emdoh	Rahmi Üstel Cd. No:167, Yalova	2925116	4062221	1	9
+Behzad Magic Cafe	19 Mayıs mahallesi İnönü caddesi, Yazar Sokağı No: 2/C, Kadıköy	2909145	4097842	2	9
+Magnolia Shop Kavacık	Özalp Sokağı K Binası No: 3/1, Beykoz	2909617	4109145	2	9
+Gaziantep Kaleoglu Magarasi	İstasyon Caddesi 12, Şahinbey	3738506	3706404	21	9
+MAG (BURGER) Street Food	Atatürk Cd. No:24, 48303, Fethiye	2910813	3662200	3	9
+Premium Shop ve Bisiklet Magazasi	PTT Cd. no:9, Finike	3014437	3629797	33	9
+Club Magic Life Imperial	Kongre Cad No: 2B Serik	3108173	3684275	4	9
+Magic Life Water World	İskele Caddesi 6/2, Serik	3104736	3685362	4	9
+Konfor Mobilya - Gaziemir Mağaza	Zafer Akçay Caddesi No:142/B, Gaziemir	2713306	3833821	33	9
+Magiras Et Mangal Kahvaltı	Köy Yolu Sokak No 244, Malkara	2680910	4086409	1	9
+Çetmen Mobilya - Yeşilova Mağaza	4076. Sk. No:32 No 32, Bornova	2720645	3843551	33	4
+Bakırcılar Ev Gereçleri Mağaza	M. Umut ve Sevgi Yolu 25 sok No:18, Efeler	2784513	3784888	33	9
+Onda İletişim Türktelekom Mağazası	14 Sk No:112, Akhisar	2783755	3892162	33	4
+Magic Hand Tattoo Studio	Deniz Apartman, Bilgi Sk. 3/A, Bakırköy	2887459	4097636		9
+Mazal Kuyumculuk Fenerbahçe Mağaza	Fenerbahçe, Dr. Faruk Ayanoğlu Cd. No: 16A, Kadıköy	2904656	4097517	33	9
+Magnolia Shop Coffee Co Çerkezköy	Narin Cd. No: 9 D:2A, Çerkezköy	2800277	4129840	2	9
+Masalaa Magiic Indian Restaurant	Büyük Kömürcü Sokağı 3A, Fatih	2896448	4100488	1	9
+Arifoğlu Eminönü Cadde Mağazası	Ragıp Gümüş Pala Caddesi 1, Fatih	2896700	4101836	33	9
+Gaziosmanpasa 2 Samsung Magazasi	SAMSUNG, Bağlarbaşı Cd. No:20, Gaziosmanpaşa	2891384	4105988	33	9
+Magic Kuaför Murat Şimşek	Bahçeler Sokağı No:18 İş Merkezi, Şişli	2899412	4106444	33	9
+Samsung - Vadi İstanbul Mağazası	Ayazağa Mahallesi Azerbaycan Caddesi No:3, İstanbul	2898784	4110835	33	9
+Kademoglu Beko Konsept Mağaza	Kaleiçi Çarşısı, 475. Sk. No:9, Merkezefendi	2908518	3778619	33	9
+Soz Toplu Tuketim Magazalari	MİLLİ, Birlik Cd. NO:98, Afyonkarahisar	3053294	3876242	17	9
+Kocavezir Bebek Eşyaları Mağazaları	Karacaoğlan Cd. No:32, Seyhan	3532150	3698491	19	9
+Magic Kids Kres ve Anaokulu	Cezayir Cd. No:21, Çankaya	3285665	3987247	10	9
+Pıranlar Bellona Merkez Mağaza	Yeni Bağdat Caddesi 519, Gebze	2942733	4079809	33	9
+DeFacto - İstanbul Maltepe Mağazası	Bağlarbaşı Mahallesi Bağdat Caddesi No:354A, İstanbul	2913202	4092433		9
+Sisline Fabrika Satış Mağazası	Mehmet Akif Mahallesi Tavukçuyolu Caddesi 168 A, Dudullu Osb/Ümraniye	2914483	4100651	33	9
+Kütahya Porselen Cevizli Mağaza	MAĞAZA, Bağdat Cad. NO:544, Maltepe	2914948	4091501	33	9
+Eryaman ECE Parti Mağazası	Okyanus Plaza Boxoffice Muhasebe, Amasya Beyannamesi Caddesi 5B, Etimesgut	3262687	3998238	33	9
+Magic Garage Oto Kuaför	Malazgirt Cd. 38/A, Altındağ	3288602	3996735		9
+FLO Antares AVM Mağazası	Ayvalı Mah. Halil Sezai Erkut Cad, Afra Cd Antares AVM No: 1/A Kat: 1, Ankara	3281990	3996976	33	9
+Samsung Antares AVM Mağaza	HALIL SEZAI ERKUT Caddesi AFRA Sokak NO:1/109 KECIOREN / ETLIK, Ankara	3282310	3996980	33	9
+İnan Dedektör Satış Mağazası	Resuloğlu Sk. No:1 D:102, Turhal	3608231	4038239	33	9
+Bosch Rifat Erseker Magazasi	BATIKENT MH CEMİL SAİT BARLAS CD NO:46/A İBRAHİMLİDEKİ ANNELER, Şehitkamil	3733588	3707663	33	9
+Dap MobİLya-Vestel MaĞAzasi	ESKİ ACİL YOLU KARŞISI, Cumhuriyet Cd, Muş	4149743	3873655	33	9
+Volta Motor Fabrika Satış Mağazası	İzmir Blv. No:63 A D:7, Efeler	2783492	3784030	33	9
+Volta Motor Fabrika Satış Magazasi	Atatürk Mahallesi Eski Bandırma Caddesi B Blok No:11, D:1A, Karesi	2789113	3965162	33	9
+Provitanya Sporcu Gıda ve Fitness Mağazası	Yunus Emre Cd. No: 15/A, Alanya	3199265	3654731	33	9
+sim iletişim (Türk Telekom Magazası)	Anadolu Caddesi 933, Çiğli	2706639	3849108	33	9
+Et Ve Balik Kurumu KarŞIyaka MaĞAzasi	Doç. Dr. Bahriye Üçok Bulvarı 9/4, Karşıyaka	2711419	3846059	33	9
+FLO Edremit Akin AVM Magazasi	Yolören Mah. Çanakkale Cad. Edremit Akın AVM No: 24 Daire: A23-A24	2697350	3959818	33	9
+Dogus DTM Sarkoy Beko Magazasi	Arif Hikmet Cd. No:12, Şarköy	2711982	4061608	33	9
+İstikbal Fabrika Satış Mağazası Avcılar	Reşit Paşa Cd. No: 77 D:l, Avcılar	2871778	4098069	33	9
+Velo İstanbul Bisiklet Mağazası ve Tamir	Zümrüt Evler Sk. 4/B, Bakırköy	2887173	4098680	33	9
+Samsung - İstanbul Forum AVM Mağazası	Kocatepe Mahallesi Paşa Caddesi No:3-5, İstanbul	2889585	4104687	33	9
+Türk Telekom Magazası-Ayhan iletişim	Gazi Caddesi 20, Burdur	3028374	3771859	33	9
+Dinar Öztürk İletişim Vodafone Mağaza	Dinar	3016303	3806752	33	4
+Guneydogu Sut Fabrika Satis Magazasi	Kozan Osmaniye Yolu No:131	3582343	3742090	33	9
+Bellona Yatak B-Sleep Mağazası	Dikmen Cd No: 189, Çankaya	3284019	3988643	33	9
+Aoc Birlik Mahallesi Satıs Magazası	448. Cadde 27, Çankaya	3288159	3988166	17	9
+Yapiser Teknik Yapı / Köster Mağaza	Küçüksu Cd. No:143/B, Ümraniye	2911280	4103680	33	9
+Uzundere 2.El Spot Eşya Mağazası	Alyans Sokak 2A, Sultanbeyli	2929683	4095749	33	9
+Ekol Gross Toptan Satış Mağazaları	Bolu Caddesi 195, Düzce	3118689	4082807	19	9
+Bosch Form Teknoloji Magazalari Lara Magaza	Barınaklar Blv. No:162/A, Muratpaşa	3078938	3685772	33	9
+Dent Magnesia Ağız ve Diş Sağlığı polikliniği	Konuk Caddesi 1, Şehzadeler	2743201	3861453	6	9
+Dolce Vita Halı Karabağlar Premium Mağaza	Yeşillik Cd. no:270, Karabağlar	2713449	3838416	33	9
+My Wellness Magazin Avm Sports Club	Ataevler Magazin Avm Kat2, Nilüfer	2895904	4021984	24	9
+Yarım Elma Ayakkabı Fabrika Satış Mağazası	Yeni Yalova Yolu Caddesi 579, Osmangazi	2905716	4029443	33	9
+Bizim Toptan Satıs Magazaları Karaman Subesi	Sanayi Cad No:40, Karaman	3323531	3718474	17	9
+Emre Mobilya Samsung Beyaz Eşya Mağazası	Vefa Cad. No:202, Seyhan	3526940	3700116	33	9
+Vestel Nusaybin Yenituran Yetkili Satış Mağazası	Lozan Cd. No:120, Nusaybin	4122084	3707056	33	9
+Osmanlı Kuyumculuk Koçak Pırlanta Yetkili Satış Mağazası	Kuvayi Milliye Cd. no:76/C, Akdeniz	3462518	3680287	33	9
+Arkeoloji Muzesi El Sanatlari ve Kitap Satis Magazasi	Avrupa, Osman Hamdi Bey Yokuşu, Fatih	2898161	4101347	21	9
+Konya Adliyesi Adli Destek ve Mağdur Hakları Müdürlüğü	Şht. Furkan Doğan Cd, Karatay	3254213	3786408		9
+Vestel Ibrahimli Yetkili Satis Magazasi- Ugur Pazarlama	İbrahimli Yüksek, Abdulkadir Aksu Blv. No:58 Bina Altı, Şehitkamil	3734025	3707265	33	9
+Pan Müzik Aletleri Mağazası - Ses ve Stüdyo Sistemleri Mağazası	Meşrutiyet Caddesi, Hatay Sk. No: 8/A, Çankaya	3285805	3991869	33	9
+Markahit Ayakkabı ve Giyim Mağazası - Puma Lescon Lumberjack LTB	MARKAHİT MAĞAZASI, Cumhuriyet Cd. NO:20, Samandağ	3598024	3608342	33	9
+Enginler Kastamonu Ergül Mobilya Ve Bosch Beyaz Eşya Mağazası	Şehit Bülent Gider Caddesi, Kastamonu	3380605	4140535	33	9
+Vize Mobilya Fabrika Satış Mağazası Kırklareli Çarşı Şubesi - Furnella	İstiklal Cd. No:41, Kırklareli	2721754	4172990	33	9
+Magnolia	Fikir Sok Bedesten Konakları, Çorlu	2781153	4115499	2	9
+Magnacadde	Şair Arşi Caddesi 27, Kadıköy	2907289	4098499		9
+Celik Magazacilik	No:/a, Dr. Sadık Ahmet Cd. No:90, Selçuklu	3251293	3794751	33	9
+Tel Mağazacılık	Keykubat Blv. No:63, Alanya	3199974	3655714	33	9
+Paşabahçe Mağazaları	Ege Perla AVM, Ozan Abay Cd. No:8 Z10, Konak	2717500	3844732	33	9
+Pasabahce Magazalari	İstinye Park AVM, Katar Cd NO:102, Sarıyer	2903283	4111057	33	9
+Paşabahçe Mağazaları	Park Avm, Tugay Yolu Cd. No: 67, Maltepe	2916521	4091879	33	9
+Magnet İletişim	5391. Sk. No:43, Yunusemre	2738274	3862103		3
+Mag Coffee	5349. Sk. 18/A, Yunusemre	2738411	3861467	2	3
+Magazine Mall	Yılmaz Akkılıç Cd. No:19, Nilüfer	2895935	4021985	19	9
+Magic House	Nilüfer Hatun Cad	2896542	4022479	32	9
+Maggie Pilates	Çekmece Yolu Cd. No:22/1, Bakırköy	2879078	4098154		9
+Krav maga	İstiklal Cd. No:108 Kat:5, Beyoğlu	2897680	4103333		9
+Magnova Studios	Tomtom Mahallesi, 165/2, Beyoğlu	2897660	4103267	4	9
+DigiPrint MAGIC	Şişli	2898587	4105063		3
+Final Magazine	Büyükdere Caddesi No:23, Cem İş Merkezi Kat:6, Şişli	2898976	4106269		9
+Magrabi Optical	Nisbetiye Cd No:56, Beşiktaş	2902719	4107703	33	9
+Manazan Magaraları	Taşkale, Karaman	3322194	3718016	21	9
+Magus Mühendislik	Zemin Kat Melye Apt, 63016. Sk, Seyhan	3533138	3700281		9
+Opal Mağazaları	Cumhuriyet Mah. Kaleönü Cad. Vakıf Bayrampaşa İşhanı A-B Giriş No: 50, Melikgazi	3548966	3872049	1	9
+Magnolia Hall	30 Ağustos Cd. Dap Yapı.Dalga Kule No13, Maltepe	2915711	4091288		9
+Magnetic Plasma	Altın Elma Sitesi, Turgut Özal Mahalleri, 1949. Cd. No:16B-C, Yenimahalle	3270585	3998925	33	9
+As Spor Mağazaları	Eski Akçakoca Cd. NO:4, Düzce	3116092	4084717	33	9
+Gaziantep MagaraBası	Tüfekci Yusuf Bulvarı, Şahinbey	3739489	3705801	2	9
+Magnum Store Alaçatı	Kemalpaşa Cd. No:89, Çeşme	2637752	3828512	33	9
+Gürmar Urla Mağazası	Ahmet Besim Uyal Cd. No:52, Urla	2675531	3831914	17	9
+Perlotus Hediye Mağazası	1561. Sk. NO:46/A, Muratpaşa	3073151	3687708	33	3
+Herma Yapı Mağaza	Akbelen Bulvarı 34, Toroslar	3461058	3681179	33	9
+Magical Steps Travel	Kitaş Adaoğlu Sitesi Küme Evler 6, Kuşadası	2726030	3784666		9
+Ege Carsi Magazalari	Menderes Cd. No:67/B, Buca	2716613	3838990	2	9
+Magnus Diş Kliniği	Mithatpaşa Cd. No:32/A, Torbalı	2736102	3815562	6	9
+Magic Garden Hotel	Ömür Otel, Cumhuriyet Bulvarı 12, Edremit	2692375	3958456	4	9
+Turanlar DÜĞÜNcÜ Magazasi	Cumhuriyet Cd. No:133, Turgutlu	2770544	3850063	33	9
+Teksinn Alışveriş ve Mağazacılık	2115 Sok No: 16, Bandırma	2800500	4031481	33	9
+Özdilek Departman Mağazası	ÖzdilekPark Alışveriş Merkezi, İzmir Yolu Cd No.307, Nilüfer	2891817	4021279	33	9
+Magic Digital Center	Ulubatlı Hasan Blv. No:102/A, Osmangazi	2906943	4019470		9
+Yurdakul Bellona Mağazaları	Yakup Aktaş Cd No:42-42, Osmangazi	2896355	4025715	33	9
+MAG Coffee House	İstasyon Cd. 5a, Babaeski	2709097	4143119	2	9
+And Ayakkabı Mağazası - Muratlı	100. Yıl Caddesi 59, Muratlı	2749785	4117089	33	9
+Çorlu Mobilya Mağazası	Şinasi Kurşun Caddesi 105, Çorlu	2780490	4114861	33	9
+Bondy (Toptan Mağaza)	Hobyar Kendros Han Hocahanı Sokak No:24/B, Fatih	2897285	4101307	33	9
+Magnaura House Hotel	Akbıyık Cd. No:50, Fatih	2897996	4100546	4	9
+Magnus Handmade Burgers	Piri Çavuş Sk. 46/A, Kadıköy	2902797	4098911	3	9
+Vaneda Karaköy Mağaza	Kemankeş Mahallesi, Gümrük Sk. Adahan, Karaköy 9/5, Beyoğlu	2897660	4102296	33	9
+Magnolia Bakery Galataport	Meclis-i Mebusan Caddesi 8, Beyoğlu	2898507	4102797	33	9
+Magiclife Güzellik Salonu	19/5 1003 Sok., Atışalanı Cd., Denizbank Üstü, Esenler Sondurak Cami	2887866	4104543	33	9
+Samsung - Burdur Mağazası	Konak Mahallesi Adliye Caddesi No:29A, Burdur	3028450	3771947	33	9
+Magic Play Akmerkez	AKMERKEZ Nispetiye Cad. 34337 Etiler, İstanbul, Beşiktaş	2902694	4107659	20	9
+Kaklık Mağarası Travertenler	Honaz	2938538	3785543	20	3
+Simge Mobilya Mağazaları	Mobilyacılar Sok, Uşak	2942016	3867485	33	9
+Ak Sefa Mağazalari	Gediz	2939436	3898789	33	3
+Elit Çeyiz Mağazası	Balcı Köyü Yolu, Gelendost	3110592	3811807	33	9
+Peşkur Kuruyemiş Mağaza	Kuruyaka Sk. No:21/D, Melikgazi	3552225	3871899	33	9
+Magdenli Nakliyat ve Ticaret AS	195. Cd. No:4, Yenimahalle	3276665	3994740		3
+Toker Bebe Mağazaları	Atatürk Blv and işhanı 69/b, Çankaya	3285489	3992399	33	9
+Magic Akademi Kartal	Üsküdar Cd. No: 26 A, Kartal	2918178	4088928	1	9
+Gencallar Gebze Mağazası	Orhangazi Cd. No:28, Gebze	2943596	4079828	33	9
+Gencallar Giyim Mağazası	Cumhuriyet Cd. No:130, İzmit	2992948	4076350	33	9
+Cehennem ağzı mağarası	Ereğli	3141033	4129142	32	3
+Tokat Ballıca Magaraları	"Ballıca, Pazar, Tokat"	3655120	4032316		9
+TUI MAGIC LIFE Sarigerme	Mah, Hürriyet Cad No:24, Ortaca	2869491	3670317	4	9
+JessJill Erkek Giyim Mağazası	Hacet Mh. Alaiye Cd, İzzet Azakoğlu Cd. ŞENGÖZ APT A Blok No:46/D, Alanya	3200556	3655116	33	9
+Sayağzı A101 Mağazası Silifke	İlhan Akgün Caddesi 232, Silifke	3393491	3639846	33	9
+Samsung - İstinyepark AVM Mağazası	Pınar Mahallesi Katar Caddesi No:11, İstanbul	2903264	4110949	33	9
+Blackspade Karşıyaka Çarşı Mağaza	Kemal Paşa Cd. No:37, Karşıyaka	2711888	3845581	33	9
+TUI Magic Life Bodrum	KIZILAĞAÇ MAH. İÇMELER KÜMEEVLERİ NO:60, Bodrum	2746293	3700464	4	9
+Öz Darende Düğüncü Mağazası	Merkez Çarşı 122.sokak, Akhisar	2784145	3892095	33	9
+Kukki Baby and Kids Mağazacılık	Sırrı Atalay Cd No53/A, Karabağlar	2712973	3837095	33	9
+Arcelik Sirinev Magazalari Mobilya	Şirinev Plaza, Atatürk Cd. No:63, Salihli	2814021	3848316	33	9
+Uğur Metal Dekorasyon Mağazası	Sanayi Cd. No:81, Bahçelievler	2882274	4101052	33	9
+Zorluteks Fabrika Satış Mağazası	Büyükkarıştıran Kasabası, Lüleburgaz	2758941	4128144	33	9
+Mutlu Günler Parti Mağazası	Kahraman Sk. No: 4 D:B, Çerkezköy	2800014	4129158	33	9
+Kozabiat Tekstil Zeytinburnu Mağaza	Telsiz Mahallesi Balıklı Yolu No:42, Zeytinburnu	2891025	4100149	33	9
+Laterna Magica / Mucizeler Atölyesi	Celal Turşucu Sokak 9, Kadıköy	2904235	4098209		9
+Bizim Toptan Satiş Mağazalari A.ş.	Kuşbakışı Caddesi 19, Üsküdar	2904544	4102478	33	9
+Sachane Profesyonel Kozmetik Mağazası	Akar Cd. No:6 Kat:-1, Şişli	2897919	4106118	33	9
+FLO Vialand AVM Mağazası	YEŞİLPINAR MAH.GİRNE CAD.NO:1/1 VİALANDAVM MAĞ.NO:ZK26-26A 1K13, Eyüpsultan	2892399	4107520	33	9
+Moto Mağaza Isparta Yamaha	GÜLİSTAN MAH. 107 CADDE YAMAHA AYDIN MOTOR, Isparta	3053985	3776952	33	9
+Samsung - Novaland AVM Mağazası	Sancak Mahallesi Veysel Karani Caddesi No:6, Konya	3252499	3794924	33	9
+Konya Kartal Yuvası Mağazası	KENTPLAZA AVM, Selçuklu	3249456	3790545	24	9
+Samsung Neoplus AVM Mağaza	CAMLICA Mahallesi GULPERI SokakNO:1/43 NEO PLUS AVM TEPEBASI0ESKISEHIR	3047780	3978009	33	9
+Özbay Halı ve Perde Mağazası	260. Sk. No:4/A, Karaman	3321944	3718399	33	3
+Magic Hands Spor Külübü	Çankaya	3268097	3988614		3
+Magna Apex Chalet otel	Melikgazi	3552575	3853004	4	3
+Samsung Panora AVM Mağaza	PANORA AVM TURAN GUNES Bulvari NO:182 ORAN, Ankara	3283290	3984790	33	9
+Tedi Discount Tekstil Mağazacılık A.S	İstanbul Deri Org. San. Bölg. Yb-10 Parsaller Zemin Kat Aydınlı -, Tuzla	2933762	4087394		9
+Samsung Palladium AVM Mağaza	BARBAROS Mahallesi HALK Caddesi PALLADIUM AVM BB177 ATASEHIR ISTANBUL	2909970	4098629	33	9
+Bolu Ziraat Odası Mağaza	İhtiyaroğlu Sk No:26, Bolu	3161047	4073091		9
+Kompedan Hatay Merkez Magazasi	Meydan Sk. No:10, Antakya	3616559	3620306	33	9
+İstikbal - Bsb Mağaza 1	Atatürk Bulvarı 187, Tekkeköy	3641246	4123665	33	9
+Kompedan Samsun Merkez Magazasi	Gazi Cd. No:41 No: 39, İlkadım	3633239	4129068	33	9
+Gokdekor Magaza Ekipmanlari ve Mutfak	354. Sk. No:6/A, Atakum	3628592	4132441	33	3
+Tat Çiftliği Satış Magazaları	Emniyet Caddesi Levent Börek Karşısı, Haliliye	3876647	3717505	33	9
+AKMER ONYX Hediyelik Mağazası	AKMER ONYX MAĞAZASI, Palandöken	4127944	3991804	33	9
+Sultan Magazalari Mobilya Dunyasi	kervansaray karşısı, Alparslan Türkeş Blv no:56/A, Palandöken	4124445	3987978	33	9
+Volta Motor Fabrika Satış Mağazası	İstasyon Cd. No:8 D:20D, Edremit	2702944	3958390	33	9
+Club Magic Life Sarigerme Imperial	Ortaca Mevki	2869509	3670185	4	9
+Samsung 5M Migros AVM Mağaza	5M MIGROS AVM ICI NO.C/30, Antalya	3065980	3688240	33	9
+Fahrettin Takim Elbise Abiye Magazasi	Hasan Subaşı Cd. kasapoğlu işhanı no:23/B, Muratpaşa	3070277	3688953	33	9
+Izmir Balçova Bellona Mobilya Mağazası	Mithatpaşa Cd. Palmiye AVM No:34, Balçova	2705005	3839488	33	9
+Mag Custom Garage PPF Kaplama	5522. Sk. No:33 D:5, Torbalı	2735606	3818422		3
+Magnesia ad Maeandrum Antik Kenti	D525, Germencik	2752852	3785267	32	3
+Bursa Et Balik Satis Magazasi	Cumhuriyet Cd. Kozabirlik İşhanı D:168/Z01, Osmangazi	2906150	4018608	33	9
+Samsung Emaar Square Mall Mağaza	UNALAN Caddesi EMAAR AVM LIBADIYE CAMLICA USKUDAR ISTANBUL	2907130	4100380	33	9
+Regal - Tavşanlı Mağazası Deniz Elektronik	Emirler Caddesi No:25, Tavşanlı	2948881	3954473		9
+Yılet Perakende Et Satış Mağazaları	Mesaj Caddesi 32, Selçuklu	3252325	3800950	33	9
+A101 Genel Müdürlük - Yeni Mağazacılık A.Ş.	Naya Sokak 2/a, Ümraniye	2911501	4102701	19	9
+Filiz Çelik Alpeda İstanbul Mağaza	50, Edep Sk, Ümraniye	2915306	4099880	33	9
+Dorme Perde Fabrika Satış Mağazası	Çevre Yolu Caddesi 179, Adapazarı	3039719	4079731	33	9
+Mazlum Şekerli Mamüller Merkez Mağaza	Aynalıkavak Çarşısı Sokak 1, Adapazarı	3040204	4077961		9
+Sultan Magazalari Yenisehir Mobilya Dunyasi	A.Menderes mah. Y.Sultan Selim Bulvarı Hacı Ahmet Baba Cami Altı, Palandöken	4125818	3988472	33	9
+DİLA Bebek ve Çocuk Giyim Mağazası Fethiye	Çarşı Cd. No: 168/A, Fethiye	2911362	3662039	33	9
+Raker Mağazacılık Pazarlama Ticaret Limited Şirketi	6121 Sokak No:10/2 Bornova/İzmir	2723900	3842835	33	9
+Eşme Sümer Giyim Mağazası (OKUL KIYAFETİ))	Dumlupınar Cd. No:16, Eşme	2897009	3840143	33	9
+CK Optik Gözlük Mağazaları Progresif Çocuk	Bağdat Cad. No:275/C, Kadıköy	2906497	4096885	33	9
+Vestel Esenyurt Örnek Yetkili Satış Mağazası	Fikri Sönmez Cd. No:50, Esenyurt	2866739	4104319	33	9
+Kapalı Çarşı Halı Mağazası(Gülsaray Halı)	Kapalıçarşı Cebeci Han No:15 Fatih / İstanbul	2896633	4101071	33	9
+Mert Giyim - İş Elbiseleri (İmalat - Mağaza)	Yenidoğan Mahallesi Abdi İpekçi Caddesi Çizmeci İş Merkezi No : 87 İç, Bayrampaşa	2891215	4103892		9
+Şok Market Yaka Meram - Konya Mağazası	Yaka Caddesi 30A, Meram	3245320	3787135	33	9
+İhsaniye Bursa Et Balik Tavuk Satış Mağazası	Ulubat Sokak 4C, Nilüfer	2897963	4022418	1	9
+Arçelik Vizyon Deneyim Teknoloji Mağazaları A.Ş. ( Yakuplu / Beylikdüzü )	Osmangazi Cd. B Blok No:1 B Dükkan:2, Beylikdüzü	2866644	4098969	33	9
+Sefa Ticaret Egem Deniz Spor Outdoor Magazasi	Sırrı Paşa Cd. No:18, Altınordu	3787595	4098717	33	9
+Hacı Hasan Oğulları Baklava ve Börek Fabrika Satış Mağazası	Yunusemre Köklü Caddesi 2, 2. Yel Sk. no:1, Yıldırım	2910236	4019746	33	9
+EKO Hali Outlet Magaza Seri Sonu Hali Magazasi	Yukarı Dudullu Mah Necip Fazıl Bulvarı Keyap Ticaret Merkezi A/1 Blok, Ümraniye	2915855	4100395	33	9
+Selim Dağlı Gelinlik Mağazası, Bayan Kuaförü Ve Dijital Fotoğrafçılık	narlıca semt pazarı yanı, Antakya	3620936	3623402	33	9
+Profilo Yetkili Satıcı - AKSU CARSI MAGAZACILIK ANONIM SIRKETI	Kunduracılar Cd. No:78A, Ortahisar	3972820	4100642	33	9
+Zeytintaşı Mağarası		3111055	3704694		3
+Ova Mağazaları	Havuzlar Cd, Akdeniz	3462246	3680582	33	9
+Pasabahce Magazalari	Bağdat Cad. No:316 D:318B, Kadıköy	2906856	4096651	33	9
+Koton Mağazacılık	Atatürk Mh. Aydın Yolu No:216 Novada Outlet Avm, G20-F06, Söke	2742579	3776717	33	9
+Maggie Coffee	Eğitimli Sk 1C/D, Nilüfer	2891619	4022688	2	9
+Mage Espresso	Kartaltepe, Süvari Caddesi No:4, İç Kapı No:A112, Küçükçekmece	2879778	4099948	2	9
+Magnet Market	Demirciler Sanayi Sitesi 425, Başakşehir	2880937	4106672	33	9
+Magic Performance	13. Sk. No:454, Sarıyer	2901675	4111482	27	3
+Altınbeşik Mağarası		3172177	3705408		3

@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_66_73 3_56_75 3_58_82 3_60_76 3_57_82 3_54_80 3_59_76 3_53_77 3_53_76 3_58_81 3_52_79 3_58_73 3_52_80 3_76_81 3_54_76 3_51_80 3_72_73 3_70_73 3_53_79 3_74_74 3_56_82 3_53_78 3_65_79 3_59_81 3_56_77 3_55_81 3_73_75 3_74_82 3_70_77 3_59_78 3_69_73 3_56_80 3_60_80 3_60_81 3_56_79 3_52_81 3_74_77 3_72_74 3_87_75 3_55_83 3_72_72 3_61_73 3_64_79 3_53_83 3_53_82 3_79_78 3_52_82 3_79_79 3_52_83 3_58_80 3_56_73 3_54_74 3_67_72 3_60_75 3_62_81 3_57_81 3_59_80 3_55_73 3_54_82 3_57_73 3_55_82 3_70_82 3_55_77 3_77_73 3_54_79 3_55_79 3_59_72 3_59_73 3_55_75 3_80_81 3_58_72 3_72_82 3_74_73 3_59_75 3_62_73 3_59_77 3_64_82 3_61_81 3_64_76 3_55_76 3_74_79 3_69_75 3_73_79 3_63_76 3_69_79 3_62_76 3_64_83 3_80_75 3_54_78 3_86_76 3_60_72 3_55_74 3_57_76 3_69_80 3_74_76 3_57_78 3_61_77 3_73_82 3_78_79 3_54_77 3_71_81 3_72_80 3_85_78 3_60_73 3_77_75 3_73_72 3_67_79 3_84_77 3_57_80 3_70_74 3_71_80 3_71_74 3_61_79 3_75_74 3_63_73 3_65_72 3_64_72 3_56_76 3_55_78 3_65_82 3_77_81 3_61_74 3_77_82 3_66_72 3_68_83 3_64_73 3_79_82 3_65_73 3_58_75 3_67_75 3_75_81 3_77_74 3_67_82 3_61_82 3_70_83 3_70_84 3_83_77 3_76_76 3_67_73 3_68_72 3_80_79 3_86_79 3_68_73 3_57_75 3_81_74 3_69_81 3_70_78 3_64_75 3_84_74 3_61_75 3_59_74 3_65_80 3_54_75 3_66_80 3_54_73 3_71_73 3_68_75 3_76_75 3_69_82 3_81_82 3_74_78 3_69_74 3_54_81 3_55_80 3_63_82 3_62_82 3_79_81 3_73_74 3_66_79 3_74_81 3_63_74 3_63_75 3_71_79 3_60_79 3_62_78 3_65_76 3_67_81 3_88_79 3_71_77 3_75_75 3_58_79 3_56_74 3_73_80 3_58_74 3_63_81 3_83_75 3_57_74 3_57_77 3_56_78 3_66_82 3_58_78 3_71_78 3_62_77 3_81_81 3_57_79 3_64_74 3_80_73 3_86_77 3_76_78 3_72_76 3_54_83 3_66_74 3_77_78 3_65_75 3_79_74 3_60_82 3_60_74 3_62_75 3_62_74 3_65_74 3_58_76 3_58_77 3_81_75 3_68_82 3_70_81 3_59_79 3_61_76 3_61_78 3_63_78 3_62_79 3_63_77 3_60_78 3_70_76 3_83_80 3_74_80 3_81_80 3_60_77 3_64_78 3_65_78 3_65_77 3_73_73 3_82_75 3_86_81 3_78_77 3_68_74 3_66_75 3_66_77 3_66_76 3_67_76 3_68_76 3_69_76 3_68_77 3_69_77 3_63_79 3_71_76 3_71_75 3_67_77 3_68_78 3_66_78 3_67_78 3_68_79 3_70_79 3_69_78 3_73_81 3_85_82 3_80_77 3_67_83 3_59_82 3_61_80 3_62_80 3_63_80 3_64_80 3_64_81 3_65_81 3_68_80 3_67_80 3_66_81 3_68_81 3_70_80 3_69_83 3_71_82 3_71_72 3_72_71 3_78_82 3_72_79 3_72_75 3_75_76 3_72_81 3_72_78 3_73_76 3_71_83 3_72_83 3_82_82 3_84_82 3_80_80 3_74_75 3_63_83 3_65_83 3_75_73 3_76_73 3_75_77 3_77_77 3_77_76 3_82_81 3_78_75 3_78_74 3_78_73 3_80_74 3_84_78 3_79_77 3_79_76 3_75_79 3_75_80 3_66_83 3_81_77 3_81_79 3_77_80 3_76_80 3_78_81 3_78_80 3_79_80 3_75_82 3_80_82 3_82_80 3_82_74 3_82_77 3_83_76 3_82_78 3_82_79 3_84_76 3_84_75 3_83_79 3_84_80 3_85_79 3_85_77 3_86_78 3_87_79 3_86_80 3_87_80 3_87_77 3_86_75 3_84_81 3_85_81 3_83_82 3_88_75 3_83_81 3_86_82
+Mahzen1960	109. Sk. 1 A, Bornova	2723728	3846608	1	4
+Mahalle Alaçatı	Alacatı Mahallesi, Cumhuriyet Caddesi, Numara:28/A, Çeşme	2637597	3828289	3	9
+Mahzen Restaurant	İstiklal Cd. Çiçek Pasajı No : 172/4A, Beyoğlu	2897804	4103392	1	9
+Uluderbent Mahallesi	ULUDERBENT MAHALLESİ, Alaşehir	2854069	3818070		9
+Mahkeme Fırını	Krisral Park Altı D:98/2U, Nilüfer	2898663	4021225	33	9
+Kebapçı Mahmut	Adnan Menderes Vatan Blv. No:14, Fatih	2894309	4101534	1	9
+Mahkeme Lokantası	Perşembe Pazarı Cd. No:14, Beyoğlu	2897203	4102373	1	9
+Mahir Lokantası	Tavukçu Fethi Sok. 28/B, Şişli	2898714	4105295	1	9
+Mahalle Ocakbaşı	Berna Sk. No:6 D:8B, Kadıköy	2907611	4096312	2	9
+Mahmudiye Resort	Bülbül 1 Sokak No:1/1, Sapanca	3022662	4068087	4	9
+Mahmudiye Ilkogretim Okulu	"Mahmudiye İöo, Mahmudiye Beldesi", Fatih	2894677	4100864	10	9
+Burger King - Mahmutlar	Barbaros Cd. No:107A, Alanya	3209875	3648603	3	9
+Bohho Zone Mahmutlar	244 Nolu Sokak No 4, Alanya	3211036	3648390	1	9
+Atom Master Mahmutlar	Barbaros Cd. No: 174, Alanya	3210817	3647725	2	9
+Cumhuriyet Mahallesi Muhtarligi	Mavi Sk. No:7, Nilüfer	2897281	4022183		9
+Mahmut Kaşkaloglu ofis	1400. Sk. No:10, Konak	2714743	3843211	6	4
+RAAT. Mahalle Pub	Cafer Paşa Cd. No:6, Bodrum	2741855	3703368		9
+Kamıloğlu Mahallesi Muhtarlığı	Bim Market Yanı, Selanik Cd, Büyükçekmece	2843529	4104306		9
+Mahsun Cafe and Hookah	Dizdariye Mah.Kervansaray Sokak, Kültürpark, Rumeli Yöre Evi No:31, Büyükçekmece	2857531	4102167		9
+İstikbal Outlet Mahmutbey	İnönü Cd. No:87, Bağcılar	2882850	4105443	33	9
+Çukuryurt Mahallesi Muhtarlığı	Çukuryurt Mahallesi, Saray	2788391	4142761		9
+Paçacı Mahmut Usta	Kızanlık Cd. No:16A, Fatih	2894944	4101593	1	9
+Mahide Ocakbaşı Beylerbeyi	Beylerbeyi İskele Cd. No:11, Üsküdar	2904506	4104451	1	9
+Nimetullah Mahruki İlkokulu	Sarıyer	2901912	4109651	10	4
+Akbank Mahfesığmaz Şubesi	Mahfesığmaz Mahallesi Şehitler Bulvari No:32, Adana	3530674	3703668	12	9
+Mahmut Bey Döner	Ankara Cd. Yelken Plaza İş Merkezi No 289/1, Pendik	2929704	4091076	1	9
+Mahall Cafe Restaurant	Atatürk Cd. No:121, Kartal	2920420	4091556	2	9
+Opet Kuzeykent Mahallesi	Kuzeykent Mh. Alparslan Turkes Blv, Kastamonu	3380140	4142302		9
+Batıkent Mahallesi (ibrahimli)	Muhsin Yazicioglu Bulvarı, Şehitkamil	3731984	3706982		9
+Opet Karsiyaka Mahallesi	D-130 Karayolu Karsiyaka Mh. Izmit, Altınordu	3790797	4097519		9
+Mahzen Ayvalık Şarap Evi	Cumhuriyet Cd. No:64, Ayvalık	2669382	3931994		9
+MMM Migros - Mahmutlar Şubesi	Cumhuriyet Mah. Barbaros Cad. No: 113/A-B-C-D, Alanya	3209956	3648528	17	9
+Cennet Ayağı Mahallesi Muhtarlığı	Dramalı Ali Cd. No:3, Edremit	2702486	3958709		9
+Nazilli Zafer Mahallesi Muhtarlıgı	90. Sk. No:31, Nazilli	2832031	3791980		4
+Clarion Hotel Istanbul Mahmutbey	Peyami Safa Cd. No:44, Bağcılar	2881869	4105575	4	9
+Mahir Baser Ilkogretim Okulu	Etimesgut Blv	3263264	3994553	10	9
+Mahall Balo ve Kongre Merkezi	Sivas Blv. No:230, Melikgazi	3554113	3874036		9
+Kaşgarlı Mahmud Anadolu Lisesi	Yunusemre 2. Yağcı Sokak, İnciler Caddesi 4/1, Yıldırım	2910222	4020766	10	9
+Özgen Kahve - Millet Mahallesi	Derya Cd. No:81/C, Yıldırım	2909327	4021321	2	9
+Akbank Cennet Mahallesi Istanbul Subesi	Hürriyet Cd. No:1, Küçükçekmece	2878161	4098564	12	9
+İSTEK Özel Kaşgarlı Mahmut Okulları	Eski Edirne Asf. No:512, Sultangazi	2886471	4109084	10	9
+MADO Fatih Ali Kuşçu Mah.	Fevzipaşa Cd, Fatih	2894683	4102047	3	9
+Garanti Bank Gazi Mahallesi Şubesi	İsmet Paşa Cd. No:9, Sultangazi	2889904	4109996	12	9
+Garanti Bankasi Birlik Mahallesi Subesi	448. Cd. No:75/A, Çankaya	3287907	3987770	12	4
+Cleopatra Ink Tattoo and Piercing Mahmutlar Studio	Barbaros Cd. no: 199/A, Alanya	3210012	3648458		9
+Tavuk Dünyası Alanya Cadde 2 Mahmutlar	Mahmutlar Mahallesi Menderes Bulvari No:11/A, Antalya	3209658	3648885	1	9
+Ziraat Bankası Taşpazar Mahallesi/Aksaray Şubesi	Taşpazar Mahallesi 7 / Atatürk Bulvari No: 41 / A 68100 Aksaray	3402171	3836515	12	9
+Yeşilçam Kahve Evi Atatürk mah. İbrahimli	Adnan İnanıcı Cd. no:46/a, Şehitkamil	3732910	3708009	2	9
+Mahzen	Barbaros Caddesi 69, Marmaris	2827461	3685011		9
+Mahal	78. Sokak 63, Nazilli	2832112	3791648	2	9
+mahabad.bahce	Diclekent villaları, 257. Sk. No:4, Kayapınar	4017928	3794749	2	9
+Mahall Hamzakoy	Kemal Reis Cd. no 35, Gelibolu	2667909	4041413	2	9
+Mahzen Alacati	13053 sokak no 11, Çeşme	2637693	3828556	4	9
+Köfteci Mahmut	Hüsniye Sk. 8A, Beykoz	2909339	4113367	1	9
+Taj Mahal	Karacan plaza Taj mahal rest, Kemal Seyfettin Elgin Blv, Marmaris	2825599	3684609	1	9
+Taj Mahal	874. Sk, Didim	2727081	3736620	1	4
+Mahalle Burger	A1 Terra Manzara, 3700. Sk. No:2, Kepez	3065051	3690215	3	9
+Mahalle Burger	Lara Cd. No:173, Muratpaşa	3074417	3685566	3	9
+Fatih Mahallesi	9024. Sokak 31/1, Akyazı	3061664	4068970	4	9
+Cumhuriyet Mahallesi	Şahinbey	3735617	3705402		4
+Adrasan Mahallesi	Adrasan Mahallesi, Kumluca	3043687	3633798	4	9
+Menderes Mahallesi	Menderes Mahallesi, Nizip	3779179	3702019		9
+Konaklı Mahallesi	Konaklı, Alanya	3188774	3657919		9
+Buzzy Mahmutlar	Barbaros Cd. Barbaros Apt No: 5-1, Alanya	3210150	3648327	1	9
+Laluna mahmutlar	Barbaros Caddesi 221, Alanya	3211303	3647346		9
+Laz Mahallesi	"Atatürk Mahallesi, Atatürk Caddesi 47F", Büyükçekmece	2852753	4103162		9
+Mahalle Güzelbahçe	Abdullah Baydar Cd. No:36, Güzelbahçe	2690068	3837129	1	9
+Şirince Mahzen	Menderes Cd. No:99/A, Buca	2716268	3839029		9
+Sirintepe Mahallesi	Izmir, Çiğli	2707429	3849481	1	9
+Deveci Mahallesi	Malkara	2684378	4081707		4
+Erenler Mahallesi	Erenler Mahallesi	3039770	4075839		9
+Lokanta Mahalle	Mustafa Münir Birsel Sokak 8A, Konak	2713652	3843003	1	9
+Mahmut'un Yeri	No:23, /YALOVA, Armutlu	2882557	4051513	1	9
+Cafe mahfel	Cumhuriyet Caddesi 60, Bodrum	2743382	3703334	2	9
+Osmaniye Mahallesi	Kınık	2737395	3908572		4
+Mahzen Cafe	Barış Cd. No:24/B, Milas	2778594	3730972	2	9
+Poseidon Mahzen	çarşı sokak no:36, Selçuk	2743305	3794205		9
+Hayyam Mahzen	220. Sokak 12, Selçuk	2743280	3794330		9
+Sipil Mahallesi	4318. Sokak, Yunusemre	2742639	3863123	4	9
+Divan Mahallesi	Divan Mahallesi, Gördes	2829177	3893188	24	9
+Istasyon Mahallesi	İstasyon Mahallesi, Eşme	2896902	3839680		9
+Karsıya Mahallesi	Karşıya Mahallesi, Buldan	2882882	3804192		9
+Mahsun Yeşilköy	Demiryolu Cd. No:23, Bakırköy	2882763	4096207	1	9
+Mahal Balıkesir	Çakmak Sk. No:1/A, Karesi	2789426	3965260	2	9
+Tac Mahal	İstanbul Cd. No:14, Altındağ	3284835	3994182	4	9
+Mahalle gurme	Tütüncü Mehmetefendi Cd. No:55/D, Kadıköy	2906579	4097785	17	9
+MahatmaCafe&Restoran	Macit Erbudak Sokak 50A, Kadıköy	2902913	4099709	2	9
+Mahle Cafe	Osmanağa Piri Çavuş Sokak &, Serasker Cd. 16/A, Kadıköy	2902799	4098903	2	9
+Sadrazam Mahmut	Kumbarahane Cd. No:62, Beyoğlu	2894535	4104499	1	9
+Mahide Meyhanesi	Beylerbeyi İskele Cd. No:9, Üsküdar	2904511	4104464	1	9
+Ciğerci Mahir	Fatih Mahallesi Derince Sokak No:27 Karatay, Selçuklu	3249804	3790373	1	9
+Leblebici Mahmut	Atatürk Cd, Çivril	2973881	3830068	18	9
+Mahmudiye Kaymakamlığı	18 Eylül Cd. No:43, Mahmudiye	3098430	3949471		9
+Mahirbey Mobilya	90553. Sk. No:4, Ereğli	3404699	3751331	33	4
+Kayseri Mahallesi	Setenönü, Melikgazi	3548537	3871579	1	9
+Winner Mahall	Mustafa Kemal Mh. Dumlupınar bulvarı D1 Blok 274 D:G8, Çankaya	3275397	3990812		9
+Mahmutlu Mahallesi	Adana/Koza, Kozan	3581833	3744135		9
+Anayasa Mahkemesi	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:4, Çankaya	3279053	3984483		9
+Güzelyurt Mahallesi	Guzelyurt Mah, Sorgun	3518197	3980485		9
+Mahidan Bahçe	Tuzla	2929541	4083666	1	4
+Hunkar Mahfili	tuğba Sok, Kelle İbrahim Cd, Beykoz	2909324	4113083	3	9
+Yalı Mahallesi	Yalı Mahallesi Cahit Övet Caddesi, Ayancık	3459037	4194608		9
+Van Mahallesi	Köprübaşı köyü bağlar mahallesi, Kaynarca	3043470	4082407	32	9
+Kırktepe Mahallesi	SAKARYA / HENDEK	3067950	4078125		9
+Mahir Pastanesi	Mahir Tatlı Sk. No:1 D:A, Mengen	3207450	4093916	33	9
+Karkucak Mahallesi	Karkucak Mahallesi, Vezirkopru	3544449	4110458		9
+Yesilyurt Mahallesi	Yeşilyurt Mahallesi, Elbistan	3720744	3817971		9
+Foto Mahmut	93055. Sk. No:27, Şahinbey	3740416	3704232		4
+Gokturk Mahallesi	Göktürk Mahallesi, Şehitkamil	3737537	3712309		9
+Ozalper Mahalesi	Özalper Mahalesi, Yeşilyurt	3828655	3834404		9
+Esentepe Mah	Tatvan Bitlis	4227678	3851965		9
+Kumbet Mah	Kümbet Mah, Kağızman	4314517	4014856	2	9
+Mahzen TEKEL SHOP	Asmalı Sokak 4, Mut	3344272	3664326	20	9
+Dürümcü Mahmut Usta	Fatih Cd. 276 A, Arnavutköy	2872791	4119729	1	9
+Taj Mahal Icmeler	Kenan Evren Blv. No: 27, Marmaris	2823171	3680189	1	9
+Mahal Pide Kebap	Yunus Nadi Cd. No:20-H, Marmaris	2825445	3685592	1	9
+tac_mahal_cafe	Karaoğlanoğlu Caddesi 51A, Ortaca	2876563	3684044	2	9
+Konyaaltı Toros Mahallesi	Toros Mahallesi. Toroslar Cad, Konyaaltı	3064623	3688471	32	9
+Hotel Villa Mahal	Kışla Cd. No:29, Kaş	2941692	3625281	4	9
+Kızıltoprak Mahallesi Muhtarlığı	957. Sk. No:5, Muratpaşa	3072541	3688889		4
+Antalya Gazi Mahallesi	Gazi Mah, Kepez	3071213	3694069		9
+Mahmutlar Merkez Camii	Alanya	3210361	3648328	8	4
+Friends Restaurant Mahmutlar	Yani mah, Barbaros Cd. altın orfoz sitesi altı 35A/C, Alanya	3209090	3649374	1	9
+Kelebek Mobilya Mahmutlar	Barbaros Cd. NO:227, Alanya	3211406	3647269	33	9
+Bahçelievler Mahallesi Muhtarlığı	490. Sk. No:2, Karabağlar	2711897	3840406		4
+Bahçelievler Mahallesi Muhtarlığı	Terme Cad Kasaplar Çarşısı D:6, Kütahya	2995612	3942957		9
+Bahçelievler Mahallesi Muhtarligi	274. Sk, Gölbaşı	3280707	3978977		4
+Kaşgarlı Mahmut OrtaOkulu	Ümit Kaftancıoğlu Cd. No:48, Maltepe	2915655	4093417	10	9
+Esenyali Mahallesi Muhtarligi	52/72. Sk. No:1/1, Karabağlar	2708913	3839338		4
+Cumhuriyet Mahallesi Muhtarligi	Esatpaşa Cd. No:12, Üsküdar	2908114	4101432		9
+Bal Mahmutun Yeri	Karaincir Sahil Cad No:16, Bodrum	2729987	3697318	1	9
+İnönü Mahallesi Çiğli	Kipa-Çiğli, Yenihavaalani Cadde 40	2704602	3852778		9
+Tuna Mahallesi Muhtarligi	1693 Sok No:24, Karşıyaka	2712099	3845840		9
+Tac Mahal İzmir	1649. Sk. No: 17, Bayraklı	2715363	3846729		4
+Mahall Bomonti İzmir	Halkapınar Mahallesi Şehitler Caddesi, 1558. Sk. No:2, Konak	2716303	3843420		9
+Erzene Mahallesi Muhtarlığı	8. Sk. 25-4, Bornova	2722203	3846809		4
+Toprak Mahsulleri Ofisi	Milli Müdafa Cd. No:18, Çankaya	3285186	3991898		9
+Bagarasi Kemalpasa Mahallesi	Bagarasi Kemalpasa Mahallesi, Söke	2754493	3770513		9
+Hacıköseler Mahallesi - Yenipazar	Hacıköseler mah. Yenipazar/AYDIN	2813648	3770546		9
+Hisarici Mahallesi Muhtarligi	Sümerbank Arkası Sk. No:2, Karesi	2788145	3964852	33	9
+mahzen gazinosu balıkesir	Sındırgı Cd. D:25 D:C, Altıeylül	2788276	3963715		9
+Altinsehir Mahallesi Muhtarligi	Muammer Aksoy Cd. No:20/5, Nilüfer	2891804	4022542		9
+Çukurlar Mahallesi/Köyü	İvrindi, Erdek	2779825	4038916	4	9
+Opet Siteler Mahallesi	Siteler Mh. Guzelyali Mudanya	2891455	4035620		9
+Çekirge Mahallesi Muhtarlığı	Lami Sk. No:14, Osmangazi	2902328	4020182		9
+Hocaalizade Mahalle Muhtarligi	Beğendi Sk. No:9, 16010, Osmangazi	2906754	4018132		9
+Mahmut Usta Döner	Mustafa Necip Sk. No:11/c, Yıldırım	2906993	4018038	1	9
+Podyum Sanat Mahal	Nilüfer Hatun Cd. No:114	2897078	4022527		9
+Hurriyet Mahallesi Muhtarligi	Mahmutbey Cd. No:39, Bahçelievler	2884278	4099545		9
+Fenerbahçe Mahallesi Muhtarlığı	Ahmet Mithat Cd. 57/2, Kadıköy	2904310	4097495		9
+Başaran Mahalle Muhtarlığı	1. Hakan Cd. No:100, Osmangazi	2907118	4021048		9
+Mahmud Efendi Camii	Yıldıztepe Sk. No:12, Beykoz	2916922	4106525	8	9
+Sultaniye Mahallesi Muhtarlığı	659. Sk. No:12, Esenyurt	2868405	4103661		4
+Espressolab Cennet Mahallesi	Cennet Mah, Mutlu Sk. No: B D:1, Küçükçekmece	2877957	4099152	2	9
+Siyavuspaşa Mahallesi Muhtarlığı	Barbaros Cd. No:11, Bahçelievler	2885206	4099930		9
+Ikitelli Mehmetakif Mahallesi	Küçükçekmece	2880393	4105207		4
+Antephan Künefe Mahmutbey	Mahmutbey, Bosna Cd. No:2 M, Bağcılar	2883068	4105362	33	9
+Dürümcü Mahsun Usta	Üsküp Cd No:5, Bağcılar	2882725	4103229	1	9
+Akincilar Mahallesi MuhtarlIgI	Taşçılar Sk. No:77, Güngören	2886976	4101672		9
+Gökalp Mahallesi Muhtarlığı	44. Sokak 7, Zeytinburnu	2890813	4099310		9
+Seyit Omer Mahallesi	Silivrikapı Caddesi 70B, Fatih	2892937	4100888	2	9
+Feneryolu Mahallesi Muhtarlığı	Dostane Sk. No:12, Kadıköy	2904858	4098450		9
+Nesimi ve Mahir Kuafor	Halk Cd. No:48, Üsküdar	2901441	4102016	33	9
+Feriköy Mahallesi Muhtarlığı	Gediz Sk. No:35, Şişli	2897853	4105025		9
+Menderes Mahallesi Muhtarlığı	365. Sk No:9/A, Esenler	2887981	4104226		4
+Bozkurt Mahallesi Muhtarligi	Türkbeyi Sk. No:36, Şişli	2898408	4105130		9
+Karayolları Mahallesi Muhtarlığı	Osman Bey Caddesi 70, Gaziosmanpaşa	2889889	4108527		9
+Sütlüce Mahallesi Muhtarlığı	Talip Paşa Sk. No:46, Beyoğlu	2894674	4105193		9
+Fulya Mahallesi Muhtarligi	Bahçeler Sokağı No:4, Şişli	2899607	4106556		9
+Mecidiyekoy Mahallesi Muhtarligi	Şht. Er Cihan Namlı Cd 16/A, Şişli	2899851	4106901		9
+Huzur Mahallesi Muhtarlığı	Güner Sk. No:12, Ümraniye	2916071	4102363		9
+ZeytİNkÖY Mahallesİ (DenİZlİ)	Yıldırım Beyazıt Caddesi 14, Pamukkale	2912180	3773986		9
+Konaklar Mahallesi Muhtarlığı	Faruk Nafız Çamlıbel Sk. No:1, Beşiktaş	2901030	4108906		9
+Yeniköy Mahallesi Muhtarlığı	Gazipaşa Cd. No:79, Tirebolu	3881256	4100599		9
+Levent Mahallesi Muhtarı	Gonca Sk. No:7, Beşiktaş	2901595	4107751		9
+Saraylar Mahallesi Muhtarlığı	Cumhuriyet Cd. No:28, Merkezefendi	2908642	3778693		9
+Anadolu Mahallesi Cami	4206. Sk. No:8, Isparta	3055334	3778405	8	4
+Çatal Tömek mahallesi	istiklal\n mahallesi, Karatay	3254499	3784645	33	9
+Sarayaltı Mahallesi Muhtarlığı	1 Yalçın Sk 11/A, Uşak	2941322	3867915		9
+Dikilitaş Mahalle Konağı	Dikilitaş Mahallesi, Uşak	2938074	3867921		9
+Yeşiltepe Mahallesi Muhtarlığı	"Yaşargil Sok, Eskişehir Merkez", Tepebaşı	3049888	3979821		9
+Visnelik Mahallesi Muhtarlığı	Erkan Sk. No:39, Odunpazarı	3050469	3976684		9
+Armutlu Mahallesi Muhtarlıgı	Armutlu Mahllesi, Bor	3456224	3789521		9
+Mahal Karma Kitchen	Demir apartmanı, 62030. Sk. No: 8/A, Seyhan	3532565	3699839	1	9
+Ciğerci Kel Mahmut	763. Sk. No:37, Yüreğir	3533877	3698473	1	4
+Tostçu Mahmut Çarşı	Kuruköprü mh, İnönü Cd. 73/A, Seyhan	3532455	3699012	3	9
+Mahzen Şarap Evi	hamam arkası, İstiklal Cd. no 20, Ürgüp	3490953	3862992		9
+Yurt Mahallesi Muhtarlığı	Barış Manço Blv, Çukurova	3528848	3704354		9
+Guzelyali Mahallesi Muhtarligi	Uğur Mumcu Blv. 8 A, Çukurova	3530190	3704841		9
+Beyaz Kuaför Mahall	Çankaya	3275404	3990915	33	4
+Kebabçı Mahmut Usta	Saimbeyli Cd. No:131, Kozan	3582025	3745393	1	9
+Ankara İdare Mahkemeleri	2155. Sk. No: 3, Çankaya	3278057	3991199		4
+Lale Mahallesi Muhtarlığı	406. Cad. No:63, Yenimahalle	3279015	3996289		9
+Kayabaşı Mah Kırşehir	Kırşehir	3415381	3914497	32	4
+Yukarı Mahmutlar Cami	Kırıkkale Merkez	3364191	3987086	8	4
+Maltepe Mahalle Muhtarlığı	Ark Sk. No:4, Yıldırım	2910256	4018014		9
+Mevlana Mahallesi Muhtarlığı	Kiraz Sokağı No:21, Sancaktepe	2925835	4100873		9
+Millet Mahallesi İlkokulu	Millet Sk. No:54, Yıldırım	2910699	4021867	10	9
+Mahir İz İlkOkulu	Milat Sk. No:21, Pendik	2928694	4091078	10	9
+Bati Mahallesi Muhtarligi	Vişne Sok. No:21, Pendik	2923062	4087777		9
+İznik Şerefiye Mahallesi	ŞEREFİYE MAHALLESİ, İpekyolu	2975810	4038770		9
+Mahsen Tekel Shop	Eyüp sultan Eyüp Sultan Mh.Sekmen cd, Deha Cd No:83, Sancaktepe	2923679	4097666	33	9
+Opet Hasanpasa Mahallesi	Fatih Bulvarı 64, Sultanbeyli	2924913	4097100		9
+Ilkyerleşim Mahallesi Muhtarlığı	1902. Sk. No:26, Yenimahalle	3273021	3997216		4
+Cigdemtepe Mahallesi Muhtarligi	Selim Cd. No:103, Yenimahalle	3279355	3999273		9
+Avcilar Mahallesi Muhtarligi	1008. Sk. No:7, Yenimahalle	3278567	3998669		4
+Gölyaka Esen Mahalle	Esen Mahalle GÖLYAKA	3100193	4079236		9
+Bostanlık mahallesi Tomarza	Bostanlık köyü, Kayseri	3596499	3842867	33	9
+Cengiz Topel Mahallesi	cengiz Topel Mahallesi, Kadirli	3608147	3735279	25	9
+Amasra Kum Mahallesi	Kum Mahallesi, Amasra	3238582	4174527	4	9
+Hızmalı Mahallesi Muhtarlığı	Bostancılar Caddesi 45, Haliliye	3878406	3715813		9
+Abraham Otel ve Mahzen	Vali Fuat Cd. No: 95, Eyyübiye	3878558	3714859	4	9
+Mahmut Çiçek kuyumculuk	Divanyolu Cd. No:3/2, Eyyübiye	3879078	3715207	33	9
+Şahmeran Mahali Yemekler	Mehtap Cd. No:50, Artuklu	4072164	3732588	1	9
+Sarayduzu Kızılırmak Mahallesi	Merkez Mah, Saraydüzü	3483413	4132533		9
+Yeşilyurt Mahallesi Araklı	Yeşilyurt, Araklı	4002073	4075330		9
+Yeşilyurt Mahallesi Araklı	Yeşilyurt, Araklı	4001642	4075637		9
+Çambaşı Mahalle Muhtarlığı	Çambaşı mahallesi, Trabzon	4024679	4069497		9
+Alipasa Mahalle Muhtarligi	Suvaroğlu Cd, İpekyolu	4337893	3850544		9
+Erikli (Öset) Mahallesi	ERIKLI MAH.FEVZIPASA CAD.UZUNDERE ERZURUM	4155132	4053398		9
+Op. Dr. Mahmut SUNAY	Mustafa Kemal Blv. No:87 / a-b, Fethiye	2912385	3663390		9
+Antalya Konyaaltı Liman Mahallesi	Konyaaltı liman Mah	3061282	3684905		9
+Mahi Mahi Travel Agency	Çıralı Sk, Kemer	3048074	3641539		9
+Yapı Kredi - Mahmutlar Şubesi	Cumhuriyet Mahallesi Barbaros Caddesi No:185C/A-B-C-D-E Antalya	3210818	3647750	12	9
+Opet Turgut Reis Mahallesi	Turgut Reis Mahallesi Mersin, Akdeniz	3461241	3679198		9
+Mahir Özgür Damar ilkokulu	Ege Cd. No:230, Didim	2725843	3737734	10	9
+Mahperi Bitez - Semtin Meyhanesi	Şah Cd. No:116/3, Bodrum	2737399	3702719	1	9
+Yeni Mahalle Düğün Salonu	Anadolu Cd. No:40, Aliağa	2697935	3878997		9
+Mahmut Akey Künefe & Katmer	Azerbaycan Bulvarı 14H, Edremit	2701668	3959148	33	9
+Köşebaşı İzmir - Mahall Bomonti	Mürselpaşa Bulvarı, Konak	2716304	3843286	1	9
+Mahara Coffee & Food Lounge	Biga	2724855	4022719	2	4
+Bursa Bolge Adliye Mahkemesi	11 Eylül Blv. No:9, Osmangazi	2906837	4022499		9
+Mehmet Akif Mahallesi Muhtarlıgı	Mahallesi İsmek, Akasya Sokak 38, Çekmeköy	2918479	4101910		9
+Piri Reis Mahallesi Esenyurt	Metroport Alış, Esenyurt	2864890	4101971		9
+Mahir Gurlek Elementary School	235. Sk. 2-1, Esenyurt	2868917	4102050	10	4
+Martyr Mahmut Ergül Park	Şht. Mahmut Ergül Sk. No:20, Küçükçekmece	2879323	4099510	20	9
+Aga Enerji Mahmutbey Şantiyesi	Mahmutbey Mah, Bağcılar	2881662	4105964		9
+İstanbul Bölge İdare Mahkemesi	2459. Sokak 6, Bağcılar	2882945	4106246		9
+The North Shield Pub Mahmutbey	Tryp By Wyndham İstanbul Basın Ekspres, Ordu Cd. No:13, Bağcılar	2882275	4105183		9
+Halkalı Merkez Mahallesi Muhtarlığı	Okul Sokak 15, Küçükçekmece	2879079	4103456	24	9
+Kocasinan Merkez Mahalle Muhtarlığı	K. Sinan, Kocasinan Bağcılar Yolu Cd. No:2, Bahçelievler	2884238	4101853		9
+Koruk Mahmud Aga Camii	Ziya Gökalp Sok. No:84, Fatih	2893172	4101118		9
+Ali Kuscu Mahallesi Muhtarlığı	Başimam Sk. No:17, Fatih	2894781	4102075		9
+Yahya Kahya Mahallesi Muhtarligi	Mahallesi, Sipahi Fırını Sk. No:2, Beyoğlu	2897059	4103302		9
+Kurukahveci Mehmet Efendi Mahdumları	12, Söğütlüçeşme Cad, Kadıköy	2902522	4099095	2	9
+Aziz Mahmut Hüdayi İsmek	Açık Türbe Mektebi Sk. No:7, Üsküdar	2901531	4102217		9
+Ferah Mahallesi Yeni Cami	Ferah Emlak, Abdülbaki Gölpınarlı Caddesi 8/A, Üsküdar	2907488	4103151	8	9
+Ünalan Mahallesi Merkez Camii	Ayazma Caddesi 31, Üsküdar	2906538	4099908	8	9
+Kucuk Camlica Mahalle Muhtarligi	Sabırtaşı Sk. No:12, Üsküdar	2906449	4101011		9
+Halil Rıfat Mahallesi Cami	Ertan Sk. 37-1 C, Şişli	2896843	4105771	8	9
+Şişli Eskişehir Mahalle Muhtarlığı	Eskişehir Mahallesi Muhtarlığı, Değirmen Sokak 29/A, Şişli	2897966	4104599		9
+Gazi Mahallesi Merkez Camii	1318. Sk. No:20, Sultangazi	2890205	4109742	8	4
+Mahmut Usta Ciger Kebap	66037. Sk. Seyhan Baskent Hastanesi Arkasi No:1	3532308	3700739	1	9
+Pınar Mahallesi Saglık Ocagı	Pınar Mh, Seyhan	3528865	3701810	6	9
+Sarihüyük Mahallesi BALA Ankara	Sarıhüyük mah, Ankara	3329319	3930792	4	9
+Yeni Mahalle Toki Konutlari	Bostan Sk. No 18, Ardahan	4271233	4110868		9
+Beyazıt Mahallesi Bereket Cami	Yıldırım	2910000	4018726	8	4
+Mm DÖNercİ Mahmut Usta	Aydıntepe mahallesi Coşkun Sokak 21/A tuzla İst	2930052	4085052	1	9
+Doga Restaurant Mahmutsevketpasa Koyu	Zerzevatçı Köyü, Beykoz	2917451	4114467	1	9
+Ugur Mumcu Mahalle Muhtarlıgı	Şeyh Şamil Caddesi, Kartal	2921297	4093151		9
+MAHMUT USTA Pide Lahmacun	Cem Sultan Cd. No:11, Bolu	3160606	4074266	3	9
+Sehit Mahmut Ozdemir Ilkokulu	Piri Caddesi 46, Yenimahalle	3279769	3998767	10	9
+MahİR BaŞKaya Sanat AkademİSİ	Trafo Sk. KORUPARK SİTESİ NO:2, Derince	2980606	4078161	10	9
+Kisa Mahmut Likoglu Ilkokulu	1. Okul Sk. No:38, Ereğli	3144054	4125601	10	9
+Hancagiz Mahallesi DEFNE HATAY	Hancagiz Mah, Defne	3608507	3615225	24	9
+Modern Evler Copluk Mahallesi	Modern Evler, İskenderun	3620177	3658919		9
+Boyacilar Mahallesi Turhal/Tokat	Boyacılar Mh. Karşıyaka Sk, Turhal	3607877	4040784		9
+Yeni Mahalle Tramvay Durağı	Vatan Cad, Atakum	3623777	4135172		9
+Çatak Köyü Uzunkırık Mahallesi	Uzunkırık Mahallesi, Ünye	3713587	4108289	4	9
+Mahmut Gulec Ilkogretim Okulu	67 nolu sok, Şahinbey	3735257	3705031	10	9
+Karakopru Akpıyar Mahalle Muhtarlıgı	4063 Sok, Karaköprü	3879317	3720829	24	9
+Tenekeci Mahmut Güzelgöz İlkokulu	547. Sk. No:4, Haliliye	3883030	3716768	10	4
+Sirali Bayrakli Tepe Mahallesi	Şanlıurfa	3904760	3691425		4
+Espressolab Diyarbakır Mahabad Bulvarı	Mahabad Blv No: 72/D, Kayapınar	4015232	3793085	2	9
+Mahura Garden Cafe and Restaurant	Soriya Küme Evleri No: 66A, Akçaabat	3943781	4094402	1	9
+Bucak Mahallesi Altınordu Ordu	Bucak Mah, Ordu	3788010	4097819	17	9
+Rize Derepazarı Tersane Mahallesi	Derepazarı	4042135	4102224	4	4
+Taşlıdere Mahallesi Rize Merkez	Rize	4058585	4104494		4
+Mahalli İdare Başkanlığı Sosyal Tesisleri	Çınarlı Çarşı Cd. No:116, Bozcaada	2606769	3983351	1	9
+Alanya Mahmutlar Mehmet Cakır Cd	Mehmet Çakır Cd, Alanya	3210604	3648029	3	9
+Doç. Dr. Mahmut Kaya Kliniği	Mithatpaşa Cd. No: 183, Balçova	2704790	3839402		9
+Mahsuni Buyruk Emlak Ofisi Didim	Ortaokul Cd. No:45 D:B, Didim	2727062	3736978		9
+Garanti Gediz Mah. Buca Şubesi	682/14. Sokak 26/a, Buca	2714591	3836201	12	9
+Ogr Mah Kapalı Pazar Yeri	Öğretmenler Mah, Burhaniye	2694085	3948727	17	9
+Mahir Kebap Pide Lahmacun salonu	Gazi Hasan Paşa Cd. No:42, Süleymanpaşa	2748913	4094830	1	9
+KemerÇEŞMe Mah Haci Adem Camİ	Kemerçeşme Mah. Kemerçeşme Cad 5, 5. Filiz Sk. No: 4, Osmangazi	2906260	4020179	8	9
+Halkbank Ataturk Mahallesi Halkali Subesi	330. Sk. No: 2/J, Küçükçekmece	2879669	4105247	12	4
+Yapı Kredi - Sefaköy İnönü Mahallesi	İnönü Mahallesi Maslak Çeşme Caddesi No:121A, İstanbul	2879701	4102101	12	9
+Türkiye İş Bankası Örnek Mahallesi Şubesi	Şht. Cahar Dudayev Cd. No:19, Ataşehir	2907510	4099585	12	9
+Eyup Sakarya Mahallesi Turbe Caddesi	Sakarya Mah. Türbe Cad. Yeşil Giresun Lokantası, Eyüpsultan	2893810	4106364	4	9
+Toprak Mahsulleri Ofisi Uşak Ajans	1. Ofis Sokak 2, Uşak	2940887	3866691		9
+Akincilar Mahallesi Ahmet Hashas Ilkokulu	Sözer Sk. No:8, Selçuklu	3247073	3790477	10	9
+Ziraat Bankası Mahfesığmaz/Adana Şubesi	Toros Mahallesi Şehitler Bulvari No: 41 01170 Çukurova Adana	3530702	3703529	12	9
+Durali Alıc Mahallesi 928 Sokak	928 Cadde, Mamak	3293067	3990390	33	9
+Bursa Yıldırım Ilcesi Vatan Mahallesi	Bahar Cami, 3. Bahar Sokak 1, Osmangazi	2908975	4020456	24	9
+Şehit Öğretmen Mahmut Çatalkaya Ortaokulu	Devrengeç Cd. No:21, Yıldırım	2907899	4017239	10	9
+Ciftlikkoy Mehmet Akif Ersoy Mahallesi	Çiftlik Köy, Çiftlikköy	2931417	4066145	24	9
+Kuveyt Türk Örnek Mahallesi Şubesi	Şht. Cahar Dudayev Cd. No: 111, Ataşehir	2908055	4099559	12	9
+Gazi Suleyman Pasa Mahallesi Muhtarligi	Mahallesi, Pazarköy Cd. No:17, Akyazı	3062603	4068019		9
+Mustafa Kemal Mahallesi Iskenderun Hatay	548 Sk, İskenderun	3615009	3656329	4	4
+Yeni Mahalle Samsun Simit Fırını	Yeni Mahallr, Atakum	3623771	4135194	1	9
+Fatih Sultan Mehmet Mahalle Muhtarlığı	311. Sk, Ceylanpınar	4004716	3685902		4
+Koyulhisar Cevizli Mahallesi (sivas 58)	Köyü Cevizli Mahallesi Cami, Kayaören Küme Evler 44, Koyulhisar	3781253	4028500	4	9
+Marmaris Cıldır Mahelesı Kamal Elgin Bulvar	Kemal Seyfettin Elgin Bulvarı 31, Marmaris	2825872	3684768	33	9
+Simav Cavdır Mahallesi Kır Dugun Salonu	İkipinar Cad, Simav	2895761	3909265		9
+Ziraat Bankasi Hurriyet Mahallesi Tekirdag Subesi	Necip Fazıl Kısakürek Cd. No:1 D:2A, Süleymanpaşa	2755551	4098372	12	9
+Ziraat Bankası Hürriyet Mahallesi/İstanbul Şubesi	Hürriyet Mahallesi Mahmutbey Caddesi No: 69 A 34188 Bahçelievler, İstanbul	2884255	4099776	12	9
+Dentexpert Mahmutbey Ağız ve Diş Sağlığı Polikliniği	1648. Sk. No:3-7B, Bağcılar	2883044	4105202	6	4
+Garanti BBVA İnönü Mahallesi Sefaköy Şubesi	Maslak Çeşme Cd. No:60-62, Küçükçekmece	2879780	4101810	12	9
+Sultangazi 50. Yıl Mah.karaca Cağ Kebap	B Caddesi 46, Sultangazi	2887041	4108979	1	9
+Garanti BBVA Bosna Hersek Mahallesi Şubesi	Osmanlı Cd. No: 11/A-B, Selçuklu	3252613	3801055	12	9
+Ziraat Bankası Millet Mahallesi/Bursa Şubesi	millet Mahallesi derya Caddesi no: 1 e 16370 yildirim bursa	2908930	4020965	12	9
+Ziraat Bankası Birlik Mahallesi/Ankara Şubesi	Birlik Mahallesi 448 Caddesi No: 33 06610 Çankaya Ankara	3288154	3988158	12	9
+Mahmut Kemal İnal İmam Hatip Ortaokulu	Cevizli Selanik Cad, Balaban Sk. No:17, Kartal	2916463	4091508	10	9
+Mahdumlar Koyu Alabalık Uretim Tesisi Ve Restaurant	Mahdumlar köyü, Taraklı	3056449	4044790	1	9
+Ziraat Bankasi Nusrettin Mahallesi Duzce Subesi	Bolu Cd. No:41, Düzce	3116574	4083767	12	9
+Tac Mahal Kuscuoglu Dugun Salonu Duzce	Zahid Kevseri Bulvarı 102A, Düzce	3119140	4084737		9
+Ercis Yukarı Toki Adnan Menderes Mahlesi	Yukarı Toki, Erciş	4340731	3901610		9
+Ziraat Bankası Cumhuriyet Mahallesi-Esenyurt/İstanbul Şubesi	Cumhuriyet Mahallesi Hürriyet Caddesi No: 13 A / 1 34517 Esenyurt, İstanbul	2865196	4101630	12	9
+Ziraat Bankası Bosna Hersek Mahallesi/Konya Şubesi	Bosna Hersek Mahallesi Mesaj Caddesi No: 38 A / 1 42250 Selçuklu Konya	3252268	3801091	12	9
+Migros Yeni Mahalle Aşım Bey Caddesi Mağazası	İvedik Cd. A Blok Apt No:27 Ac, Yenimahalle	3280630	3996334	17	9
+Ziraat Bankası Süleyman Bey Mahallesi/Yalova Şubesi	Süleyman Bey Mahallesi Mimar Sinan Caddesi No: 25 77100 Yalova	2927261	4065659	12	9
+Kartepe Fatih Sultan Mehmet Mahallesi Fatih Camii	Köseköy, Kartepe	3001311	4073848	8	9
+Mahmut Celalettin Ökten Anadolu İmam Hatip Lisesi	Mimar Sinan Cd. No:32, Ortahisar	3979073	4098796	10	9
+T.C Izmir Valiligi Konak Ilcesi Atamer Mahallesi Muhtarligi	Konak	2717883	3841087		4
+Prof. Dr. Mahmut Esad Cosan Imam Hatip Ortaokulu	Beste Sk. No:4, Selçuklu	3252769	3795342	9	9
+Ziraat Bankası Sultan Orhan Mahallesi-Gebze/Kocaeli Şubesi	Sultan Orhan Mahallesi Yeni Bağdat Caddesi No: 484 /1A 41400 Gebze, Kocaeli	2944104	4080261	12	9
+Aşikar Kebap Lahmacun Salonu / Uğur Mumcu Mahallesi / Kartal	Şeyh Şamil Caddesi 12, Kartal	2921605	4093556	1	9
+Mahmut Ejder Otomotiv Lassa Bridgestone Emisyon Olcumu Bosch Aku	93, Dikmen Cd, Çankaya	3284288	3989773	28	9
+Kolektif House Esentepe Mahallesi Talatpaşa Caddesi No: 5 / 1 Levent, İstanbul	Kolektif House, Levent, Talatpaşa Cad No: 5 / 1, Kağıthane	2900737	4107967		9
+Smellgarden Perfume kışla Mah güllük cad No:36/c muratpaşa Antalya Turkey	Güllük Caddesi 36C, Muratpaşa	3069625	3688877	33	9
+Mahalle	Mevkii The Lavington Hotel Roof, Liman Cd, Çınarcık	2905896	4064540	1	9
+Mahfel	Namazgah Cd. No:2, Yıldırım	2906984	4018062	2	9
+Mahalle Bar	İçmeler İtfaiyesi, Marmaris	2822927	3680040		9
+Atatürk Mahallesi	Kapaklı	2797596	4133426		4
+Ataturk Mahallesi	Atatürk mahallesi gençlik caddesi, Vezirköprü	3546426	4113494	4	9
+Gundogan Mahallesi	Yunus Emre Caddesi, Elmalı	2991903	3673961		9
+Hürriyet Mahallesi	Hürriyet mahallesi aydın sokak, Esenyurt	2864541	4103324	32	9
+Mahalle Burger	Hisar Cd. No:62, Manavgat	3144577	3678047	3	9
+Örümler Mah.	Beşikçi Köyü, Kumluca	3032482	3635645		9
+Kışla Mahallesi	Kışla Mahallesi, Çukurova	3533686	3701874	4	9
+Pınarbaşı mahallesi	Mersin, Mut	3343736	3664571	4	9
+Yaylali Mahallesi	Alanya Yaylalı Mahalle,si	3209282	3651809	4	9
+La Bellezza Mahmutlar	Şükrü Top Caddesi 13A, Alanya	3211221	3647635		9
+Zeybek Mahallesi	Konak	2716998	3841754		4
+İstiklal Mahallesi	istiklal mahallesi, Onikişubat	3686443	3759449	20	9
+Mahal35 Gayrimenkul	8764/2. Sk. No:11 D:2, Çiğli	2704954	3849706		4
+Naturalinn Mahzen	Ahmet Kemal Baysak Bulvarı 9B, Karşıyaka	2708625	3847656	1	9
+Sağlamtaş Mahallesi	Sağlamtaş Kasabası, Malkara	2710596	4078001	4	9
+Maharet Mantı	Lider Centrio, 1593/1. Sk. No: 2/F, Bayraklı	2718055	3845173	1	9
+Mahur Pharmacy	Yavuz Cd. No:299 D:A, Bayraklı	2718594	3847228	7	9
+Mahzen Cafe	Tarihi Sıhhi Emir Hamamı, Cumhuriyet Caddesi 185, Artuklu	4074183	3731404		9
+Samsacı mahallesi	samsacı, Soma	2760782	3917686	4	9
+Samsacı mahallesi	samsacı, Soma	2760916	3917749	4	9
+Aperative Mahsun	3. Sk, Akhisar	2784066	3892100	1	4
+Bengusu Mahallsi	Şenlik Sokak 2, Ödemiş	2796909	3823043	1	9
+Kavaklıdere Mahallesi	Kavaklıdere Mahallesi, Alaşehir	2835678	3842553	24	9
+Gaziler Mahallesi	Sarıoğlan	3583274	3922703		4
+Edincik Mahallesi	Edincik, Bandırma	2786100	4034295	32	9
+Şehreküstü mahallesi	Cemal Nadir Caddesi, Osmangazi	2905918	4018600		9
+Altınova Mahallesi	Yeşilyurt Caddesi 8, Süleymanpaşa	2754324	4097979		9
+Muratlı Mahallesi	muratlı, Ceylanpınar	4010308	3696026	4	9
+Mahmut Ön	No:, Kımız Sokaği No:42, Bahçelievler	2882565	4099358	10	9
+Bellona Mahmutbey	İnönü Cd. No:83 D:85c, Bağcılar	2882844	4105397	33	9
+Hatıp Mahallesi	Hatıp Mahallesi, Sarayönü	3240313	3827157		9
+HAWA MAHAL	Adnan Menderes Bulvarı 2D, Başakşehir	2877450	4111790	1	9
+ANADOLU Mahallesi	Yüreğir	3535534	3698196		4
+Şehremini Mahallesi	Fatih	2893030	4101438		4
+Mahmutpaşa/İstanbul	Taya Hatun Mahallesi Mahmutpaşa Yokuşu Caddesi No:13 FATİH, İSTANBUL	2897021	4101151	12	9
+Mahal Antep	Kılıç Ali Paşa Cd. No:2, Beyoğlu	2898149	4102611	1	9
+Mahsus Sahne	Huzur mahallesi, Hadım Koruyolu Cd. No:12, Sarıyer	2899981	4111516		9
+Yenimescit mahallesi	Konya ili Çumra ilçesi ALISSA KOYU/MAHALLESi	3255358	3732153	4	9
+Mahirbey Sucukları	3233. Sk. No:46, Isparta	3055490	3777808	1	4
+Sidre Mahallesi	4306. Sokak 24, Isparta	3056629	3775286	4	9
+Kocakdede Mahallesi	Koçakdede Mahallesi, Karaman	3322044	3717582		9
+Mahall Ankara	Dumlupınar Bulvarı 9, Çankaya	3275315	3990834		9
+Mahall Ankara	Dumlupınar Bulvarı 9, Çankaya	3280757	3991084		9
+Celenusagı Mahallesi	Çelenuşağı, Kozan	3573849	3769305	4	9
+Serinevler Mahallesi	Hizli Kent, Yüreğir	3536378	3701118		9
+Orhaniye Mahallesi	Kocak Sok, Geyve	3029241	4050584		9
+Velibaba Mahallesi	Velibaba Mahallesi, Pendik	2925343	4090679	20	9
+Mahall Lounge	Zümrütevler, Atatürk Cd., 34852, Maltepe	2914346	4094105	2	9
+Bi Mahalle	Çavuşbaşı Caddesi 99, Çekmeköy	2917740	4104421	1	9
+Uzunçınar Mahallesi	Sakarya / Akyazı / Uzunçınar Mahallesi	3057747	4072207		9
+Şehri Mahal	Muhsin Yazıcıoğlu Blv. No:34, Serdivan	3036639	4076098		9
+Ufuk Mahallesi	Üçkopru Koyü, Kaynaşlı	3124545	4079631		9
+Mahallem Hotel	Kahraman Sk. No:35, Antakya	3616181	3620010	4	9
+İcadiye Mahallesi	Havza	3566592	4096679	28	4
+Mahall Cafe	İskenderun	3615205	3656311	1	4
+Dikmece Mahallesi	Dikmece Mh, Antakya	3618328	3626531	1	9
+Talişman Mahallesi	TALIŞMAN MAHALLESİ, Kavak	3616909	4107299	4	9
+Seymenler mahallesi	Seymenler, Samsun	3649632	4109816	4	9
+Aktoprak Mahallesi	Aktoprak, Gaziantep, Türkiye, Şehitkamil	3728354	3718602		9
+Boylu Mahallesi	çaglayancerit boylu köyü	3724234	3771540	4	9
+Akbayır Mahallesi	AKBAYIR KASABASI, Elbistan	3732502	3816129		9
+Cafana Mahallesi	Görgü Mahallesi, Yeşilyurt	3811981	3830462		9
+Dibedip Mahallesi	Yeni Mah, Akçakale	3894948	3670818		9
+Mahmutoğlu Tesbihçilik	2509. Sokak 10, Batman	4113344	3790065	33	9
+Alisayvan Mahallesi	Altınordu	3799543	4085677	4	9
+Hıdıroglu mah	Erdoğan köyü, Giresun	3820539	4087864	33	9

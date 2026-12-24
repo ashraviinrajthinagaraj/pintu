@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_53_79 3_52_80 3_53_78 3_52_79 3_53_81 3_52_81 3_53_83 3_53_82 3_52_83 3_56_73 3_57_73 3_55_73 3_59_73 3_61_73 3_58_73 3_58_72 3_60_72 3_62_73 3_63_73 3_65_72 3_67_72 3_66_73 3_68_73 3_64_73 3_69_73 3_64_72 3_70_73 3_54_76 3_54_75 3_54_74 3_54_77 3_53_77 3_54_79 3_54_80 3_54_81 3_54_78 3_55_74 3_55_75 3_55_76 3_56_75 3_55_77 3_56_74 3_57_74 3_57_76 3_55_78 3_56_76 3_55_79 3_55_80 3_57_77 3_56_77 3_57_78 3_56_80 3_57_81 3_57_80 3_56_79 3_57_79 3_57_75 3_58_80 3_58_81 3_58_75 3_55_81 3_55_82 3_57_82 3_56_82 3_54_82 3_55_83 3_54_83 3_58_82 3_59_74 3_60_74 3_61_74 3_61_75 3_63_74 3_63_75 3_64_75 3_60_75 3_65_75 3_58_77 3_60_76 3_58_76 3_58_78 3_59_77 3_58_79 3_60_79 3_61_77 3_62_77 3_62_78 3_63_79 3_61_79 3_59_78 3_62_76 3_64_79 3_60_78 3_60_77 3_64_76 3_65_79 3_66_74 3_68_75 3_69_74 3_70_74 3_66_75 3_65_77 3_67_76 3_69_76 3_69_75 3_68_76 3_69_77 3_71_73 3_70_76 3_70_75 3_70_77 3_71_77 3_71_74 3_67_77 3_68_78 3_66_78 3_69_79 3_70_78 3_66_79 3_67_79 3_70_79 3_59_80 3_59_81 3_65_80 3_59_82 3_60_81 3_64_80 3_63_80 3_62_81 3_63_81 3_64_81 3_68_80 3_67_81 3_69_80 3_69_81 3_70_81 3_71_81 3_61_82 3_61_81 3_62_82 3_63_82 3_65_82 3_65_81 3_68_82 3_69_82 3_70_82 3_71_82 3_67_82 3_71_72 3_72_72 3_72_73 3_74_73 3_72_74 3_71_79 3_72_78 3_72_80 3_72_77 3_72_82 3_73_80 3_73_76 3_71_83 3_73_74 3_73_75 3_74_74 3_74_75 3_73_81 3_73_82 3_74_79 3_73_79 3_74_82 3_74_76 3_74_77 3_67_83 3_64_83 3_64_82 3_75_74 3_75_75 3_76_76 3_76_75 3_77_74 3_77_75 3_79_74 3_80_75 3_78_77 3_78_75 3_81_74 3_79_79 3_81_75 3_79_76 3_82_75 3_75_79 3_75_81 3_76_81 3_68_83 3_69_83 3_81_77 3_77_79 3_78_81 3_78_79 3_77_82 3_79_81 3_78_82 3_79_82 3_75_82 3_80_80 3_80_81 3_81_79 3_81_82 3_82_82 3_76_80 3_82_74 3_82_76 3_83_77 3_83_75 3_82_79 3_84_77 3_86_78 3_85_79 3_86_79 3_86_77 3_86_81 3_86_76 3_88_75 3_83_82 3_65_73 3_66_72 3_68_72 3_59_76 3_59_79 3_64_78 3_69_78 3_71_80 3_72_81 3_75_73 3_79_78 3_80_77 3_70_84 3_79_80 3_81_80 3_84_75 3_84_74 3_83_79 3_88_79 3_87_75 3_59_75 3_60_80 3_65_76 3_83_81 3_85_82 3_67_75 3_66_80 3_74_80 3_79_75 3_59_72 3_64_74 3_63_76 3_78_80
+Shell	Ada:155,Paf:48 ,Par:36 41, Gelibolu	2667682	4044334	14	9
+Shell	Ada:417 , Paf:5 , Par:316 110, Gelibolu	2664495	4040833	14	9
+Shell	Alaçati Mah. 16078 Sk. 2, Çeşme	2638341	3829918	14	9
+Shell	Ada: ,Paf: ,Pars: No:2, Çeşme	2630334	3830557	14	9
+Shell	Ada:8275 , Pafta: , Parsel:1 67/A, Çeşme	2630284	3833912	14	9
+Shell	2096. Sk, Çeşme	2632232	3832570	14	4
+Shell	Güzelbahçe Köyü Köyi̇çi̇ Mevki̇i̇ 529, Urla	2664455	3832820	14	9
+Shell	189 Izmir Çesme Cd, Urla Izmir	2676778	3833456	14	9
+Shell	Cami̇cedi̇t Mah.Kibris Cad. 38, Bayramiç	2660799	3981096	14	9
+Shell	İzmir Çanakkale Yolu, Edremit	2676243	3957071	14	9
+Shell	Ada:211,Paf:19 Mi ,Par:1, Edremit	2675866	3956966	14	9
+Shell	8 Mehmetçik Bulvarı, Çanakkale Merkez	2640565	4014999	14	9
+Shell	335 İzmi̇r Çanakkale Yolu, Ayvalık	2675955	3923739	14	9
+Shell	Çanakkale - İzmir Asfaltı, Çanakkale Merkez	2640726	4010951	14	9
+Shell	Çanakkale - İzmir Asfaltı, Çanakkale Merkez	2640095	4009526	14	9
+Shell	İzmir Çanakkale Yolu, Ezine	2632526	3982858	14	9
+Shell	Gazisüleymanpaşa Mevkii 96, Gelibolu	2676001	4052465	14	9
+Shell	Londra Asf, İpsala	2637313	4090768	14	9
+Shell	Tekirdağ İpsala Yolu, Keşan	2665499	4087527	14	9
+Shell	İspat Cami Mah. Londra Cad. No: 70/3, 22800, Keşan	2663547	4087479	14	9
+Shell	Talat Paşa Caddesi, Edirne Merkez	2658569	4165610	14	9
+Shell	PAR:174 NO:196/1 ADA:1417 ,PAF:, MERKEZ EDİRNE	2658390	4165895	14	9
+Shell	Ada:2261,Paf: ,Par:14 No:123/1, Edirne	2661152	4163496	14	9
+Shell	E 5 Karayolu Uzeri, Edirne	2666803	4160040	14	9
+Shell	Büyük şehsuvarbey Mh.İnönü Cd. 84, Uzunköprü	2667726	4126506	14	9
+Shell	Keşan Yolu üz.5. Km, Uzunköprü	2667978	4121130	14	9
+Shell	Edirne - Kapıkule Yolu, Edirne Merkez	2639197	4170711	14	9
+Shell	Edirne - Kapıkule Yolu, Edirne Merkez	2637012	4171253	14	9
+Shell	Barbaros Caddesi 2 İçmeler Mahallesi, İçmeler / 27, Marmaris	2821906	3680122	14	9
+Shell	Yeni̇yol Cad. 100, Marmaris	2827427	3686518	14	9
+Shell	Marmaris Muğla Yolu	2827932	3692544	14	9
+Shell	Cumhuri̇yet Meydani, Ortaca	2864340	3683427	14	9
+Shell	PAF:8-9 PAR:2826 433/A, Datça	2772394	3676369	14	9
+Shell	5 Düden Mah, Elmalı	2991700	3669930	14	9
+Shell	194 Muğla Fethiye Yolu, Dalaman	2882439	3679382	14	9
+Shell	Ada: ,Paf: ,Pars: 268, Konyaaltı	3063780	3690095	14	9
+Shell	861. Sk. No:189, Fethiye	2913154	3664629	14	4
+Shell	Ada:2771 Paf:08 A 3 A Par:1 42, Fethiye	2911246	3668404	14	9
+Shell	Sakarya Bulvarı, Kepez	3067441	3692125	14	9
+Shell	Namık Kemal Bl. No:59, Kepez	3067277	3691820	14	9
+Shell	İnönü Blv. No:90, Fethiye	2913182	3662484	14	9
+Shell	Mendos Cd. No:5, Fethiye	2915492	3658951	14	9
+Shell	165 Atatürk Bulvari, Kaş	2933005	3631715	14	9
+Shell	Sahilkent/Finike 81	3015919	3631866	14	9
+Shell	Meydan Mah.Ahmet Ali Ağa Bl. 75/A, Kumluca	3028412	3635879	14	9
+Shell	Adnan Menderes Bulvarı, Kumluca	3029903	3636357	14	9
+Shell	43. Sokak, Konyaaltı	3060894	3684738	14	9
+Shell	Li̇man Mh.Akdeni̇z Bl. 811/1, Konyaaltı	3059599	3683330	14	9
+Shell	Adnan Menderes Cd, Kemer	3054946	3666356	14	9
+Shell	Kumluca Kemer Yolu	3052731	3651994	14	9
+Shell	PARS:2 2 ADA:474,PAF:, KEMER ANTALYA	3054453	3659875	14	9
+Shell	(Ada: 514, Parsel: 1) 1, Serik	3102144	3686943	14	9
+Shell	160 Gazi Bulvarı, Muratpaşa	3069664	3691010	14	9
+Shell	Havaalanı Caddesi, Muratpaşa	3079589	3685577	14	9
+Shell	Yaşar Sobutay Blv. 4 A, Aksu	3086095	3685839	14	9
+Shell	Aspendos Bulvarı, Muratpaşa	3073431	3688708	14	9
+Shell	Yeşilova Mah.Aspendos Bl. 218, Muratpaşa	3076317	3689887	14	9
+Shell	Ada:13145,Paf: ,Par:1 404, Aksu	3082051	3688951	14	9
+Shell	Gazi Blv. No:479 D:1, Muratpaşa	3075864	3690252	14	9
+Shell	268 Hacı Bektaş Veli Sokak, Muratpaşa Antalya	3071470	3691270	14	9
+Shell	Aşık Veysel Caddesi, Muratpaşa	3073810	3690884	14	9
+Shell	Menderes Mh.Altinova Bl. 99, Kepez	3077529	3693305	14	9
+Shell	5500. Sokak, Kepez	3073331	3694189	14	9
+Shell	Ada:3383 Paf: Par:20 28, Kepez	3070826	3694977	14	9
+Shell	Mersin - Antalya Yolu, Aksu	3083798	3694778	14	9
+Shell	Di̇kmen Yol Kavşaği, Serik	3099728	3692585	14	9
+Shell	134 Antalya Mersin Yolu, Seri̇k Antalya	3108013	3691537	14	9
+Shell	D400, Alanya	3176032	3662774	14	4
+Shell	Ç.Yolu üzeri̇ Ada:1179,Pf: Pr:6 41, Alanya	3197996	3655663	14	9
+Shell	Mersin - Antalya Yolu, Anamur	3285448	3608347	14	9
+Shell	Akseki̇ Yol Kavşaği Karacalar Mev, Manavgat	3154674	3672934	14	9
+Shell	Ulualan Mevkii Alanya Yolu üzeri, Manavgat	3148924	3677081	14	9
+Shell	160. Sokak, Silifke	3393877	3637511	14	9
+Shell	Ada 56 Parsel 73, Mut	3344091	3664217	14	9
+Shell	Ada:101 Paf:2 Par:230 92/2, Mersin	3361251	3619186	14	9
+Shell	Milli Egemenlik Cd. 82/A, Erdemli	3424010	3655162	14	9
+Shell	Ci̇kci̇lli̇ Belediyesi 1 Cumhuriyet Mahallesi, Haci Baba Caddesi, Alanya	3202560	3654543	14	9
+Shell	Paf.32 M4 A Ada 183 Par.7 196 A, Erdemli	3430711	3660363	14	9
+Shell	Çevreyolu Kenari Sanayi̇ Si̇tesi̇, Alanya	3203122	3654272	14	9
+Shell	84A Mersin Bulvarı, Erdemli	3438268	3665254	14	9
+Shell	Barbaros Hayrettin Cd.Soli Kv, Mezitli	3451632	3673503	14	9
+Shell	Paf:30 K.Iii.C Ada:804 Par:3 862/A, Mezitli	3451871	3674091	14	9
+Shell	Gazi Mustafa Kemal Bulvarı, Mezitli	3452290	3674431	14	9
+Shell	Antalya-Mersin Yolu, Alanya	3212081	3646313	14	9
+Shell	PAR:177 41 ADA:359, GAZİPAŞA ANTALYA	3228484	3630052	14	9
+Shell	Mezarlik Mevki̇i̇, Gazipaşa	3230321	3627909	14	9
+Shell	H.Okan Merkezci̇ Bulv. 427, Toroslar	3460226	3680465	14	9
+Shell	Menteş Mah.H.Okan Merzeci̇ Blv. 162, Yenişehir	3457436	3678515	14	9
+Shell	125 Gazi Mustafa Kemal Blv, Akdeniz	3461613	3680491	14	9
+Shell	Ada: , Pafta:026 A23 C , Parsel:4 44, Manavgat	3123608	3689223	14	9
+Shell	Antalya Bulvari, No:96, Manavgat	3137528	3681125	14	9
+Shell	51 34. Cadde, Yenişehir	3454590	3678023	14	9
+Shell	Barbaros Mah.Gmk Bulv. 482, Yenişehir	3457402	3677691	14	9
+Shell	68A Gazi Mustafa Kemal Bulvarı, Akdeniz	3463410	3681200	14	9
+Shell	Cumhuriyet Blv, Akdeniz	3470443	3684000	14	9
+Shell	105 Turgut Özal Bulvarı, Akdeniz	3465134	3682959	14	9
+Shell	(Ada: 122, Parsel: 10) 1467/A, Yüreğir	3533408	3680673	14	9
+Shell	Mithatpaşa Cd. No:343, Güzelbahçe	2689497	3837825	14	9
+Shell	Mi̇thatpaşa Cad. 1089, Konak	2707783	3839852	14	9
+Shell	9601. Sokak, Karabağlar	2710475	3838150	14	9
+Shell	Yelki Mahallesi No:4, Güzelbahçe	2685230	3835003	14	9
+Shell	YELKI MAHALLESI NO:20 Şirinkent Mahallesi 26.Km, Güzelbahçe	2685649	3835537	14	9
+Shell	İzmir-Seferihisar Yolu, Güzelbahçe	2686336	3834245	14	9
+Shell	M.Alani Mah.ürkmez Cad. 209, Seferihisar	2696825	3808016	14	9
+Shell	Güzelçamli Köyü, Kuşadası	2724080	3771773	14	9
+Shell	198/2 Süleyman Demi̇rel Blv, Kuşadası	2726712	3781986	14	9
+Shell	Ada:1948,Paf:15 Mi 16 Miv,Par:2 221, Kuşadası	2727964	3781288	14	9
+Shell	Yavansu Mah.Demi̇rköprü Mev, Kuşadası	2728164	3780946	14	9
+Shell	Ada:464,Paf:29 Miv,Par:4 66, Kuşadası	2729432	3773937	14	9
+Shell	Atatürk Blv, Didim	2725040	3738871	14	9
+Shell	Ada:693,Paf: ,Par:2 93 A, Bodrum	2726708	3700999	14	9
+Shell	70/A-B-C İnönü Caddesi, Bodrum	2731498	3710312	14	9
+Shell	25/1 Kapuz Caddesi, Bodrum	2735095	3705590	14	9
+Shell	Söke Mi̇las Yolu Bulvari No:319	2735435	3756327	14	9
+Shell	İsmet İnönü Caddesi PAR 131 68, Söke	2738183	3776157	14	9
+Shell	Atatürk Blv. No:94, Bodrum	2739127	3704907	14	9
+Shell	Menderes 143	2715601	3815780	14	9
+Shell	254 Menderes Caddesi, Buca	2715103	3839244	14	9
+Shell	Görece Cumhuriyet Mh. 54, Menderes	2715439	3827058	14	9
+Shell	Bayraklidede Mahallesi Selç No:38/3, Kuşadası	2727331	3789188	14	9
+Shell	İnönü Bulvarı, Akdeniz	3481985	3688169	14	9
+Shell	Ada:2789,Paf: ,Pars:13 2/A, Tarsus	3486840	3691946	14	9
+Shell	Öğretmenler Mah.Mersi̇n Cad. 219, Tarsus	3488249	3690696	14	9
+Shell	Ahmet Kenan Tanrıkulu Cd, Menderes	2720518	3818548	14	9
+Shell	Yavuz Donat Bulvarı, Tarsus	3489246	3693264	14	9
+Shell	Asfalti üzeri̇ 36, Tarsus	3492472	3692949	14	9
+Shell	Ada:5401 ,Paf: ,Par:2, Menemen	2707251	3858724	14	9
+Shell	Ulus Mh.Nene Hatun Cd. 13, Menemen	2706620	3857933	14	9
+Shell	9 7104. Sokak, Menemen	2704411	3855911	14	9
+Shell	İzmir Aydin Caddesi 2/1, Buca	2723112	3827250	14	9
+Shell	Ada: Paf: Par:3244 / Torba 40/A B, Torbalı	2729629	3823161	14	9
+Shell	128 Philsa Caddesi, Torbalı	2737080	3822839	14	9
+Shell	84 Aydin Cd, Torbali Izmir	2735510	3817840	14	9
+Shell	İzmir Aydın Cd. No:338, Torbalı	2736726	3814227	14	9
+Shell	Ada: Paf:21 M3 Par:10330 98, Selçuk	2737390	3796453	14	9
+Shell	Anadolu Cad. 325, Karşıyaka	2711348	3846828	14	9
+Shell	Ada:36926 , Pafta: , Parsel:7 170, Bayraklı	2713678	3846558	14	9
+Shell	Sali̇hler Köyü Alti̇, Dikili	2684006	3916630	14	9
+Shell	İzmir Çanakkale Yolu, Edremit	2685746	3957849	14	9
+Shell	Bozköy Mh.Aliağa Cd. 44	2695535	3875634	14	9
+Shell	PARS:5876 207 ADA:-,PAF:26, ALİAĞA İZMİR	2697677	3880425	14	9
+Shell	Ada:250 ,Paf:21 N Iv ,Par:1 143, Edremit	2692323	3958862	14	9
+Shell	Çanakkale Ana Yolu Caddesi, Aliağa	2701461	3884499	14	9
+Shell	NO:1 YILDIRIM MAH, MENEMEN IZMIR	2702281	3866919	14	9
+Shell	Ada:1408 ,Paf:19 L Iii ,Par:1 12, Edremit	2702158	3958439	14	9
+Shell	Çandarlı Yolu, Dikili	2694524	3894099	14	9
+Shell	E87, Burhaniye	2694982	3948671	14	4
+Shell	Ada:59,Paf:12,Pars:105. 80, Çan	2706093	4003189	14	9
+Shell	Ada:107,Paf:26 30 O D ,Par:2 119/E, Şarköy	2710998	4061510	14	9
+Shell	Çamköy Mahallesi çirpilik, Bergama	2706904	3907205	14	9
+Shell	Ada:253 Pf:K18 A 12 A 2 A Pr:3 200, Aliağa	2706429	3889736	14	9
+Shell	Çanakkale Yolu üz. 3. Km, Menemen	2704717	3864412	14	9
+Shell	515 İzmir-Ayvalık Yolu, Bergama	2710489	3905944	14	9
+Shell	Ada: ,Paf: ,Pars:14501 24, Bornova	2718338	3842525	14	9
+Shell	2 İzmir Çevre Yolu, Bayrakli	2718516	3848030	14	9
+Shell	Barbaros Mah. Fatih Cd. 59, Bornova	2718109	3843703	14	9
+Shell	PAF:- PAR:8 No:36, Konak	2717023	3843829	14	9
+Shell	7004. Sk, Bornova	2725949	3842435	14	4
+Shell	Kemalpaşa Caddesi, Bornova	2725129	3843835	14	9
+Shell	1/Z 309 KEMALPAŞA CAD.IŞIKKENT 1/Z.309, BORNOVA İZMİR	2721331	3843250	14	9
+Shell	Ankara Cd. Yanyolu No:51, Bayraklı	2718291	3844916	14	9
+Shell	PAFTA:14 PARSEL:138 No:66, Bayraklı	2718855	3845061	14	9
+Shell	Ada: ,Paf: ,Pars:1115 220, Bornova	2726148	3845362	14	9
+Shell	Evka 3 Mah.129.Sk. 4, Bornova	2725166	3845846	14	9
+Shell	PARSEL:42 NO:182/A ADA:191,PAF:, BORNOVA İZMİR	2724028	3845920	14	9
+Shell	PAR:195 82 ADA:135 ,PAF:, BORNOVA İZMİR	2724226	3848235	14	9
+Shell	4/1 Bergama Yolu Caddesi, Kınık	2728076	3910280	14	9
+Shell	Ada:350,Paf:19 L.3 D.2,Pars:11 35, Biga	2725411	4023112	14	9
+Shell	Malkara Y. 20.Km Nusratfaki Köyü, Süleymanpaşa	2728782	4093460	14	9
+Shell	Tekirdağ İpsala Yolu, Süleymanpaşa	2731101	4094303	14	9
+Shell	(Ada: Paf: Par:2005), Biga	2728304	4024657	14	9
+Shell	PAF:- PARS:2, Biga	2734361	4025805	14	9
+Shell	Ulucak Beldesi̇ Ankara Asfalti̇ 13 2, Kemalpaşa	2733892	3846220	14	9
+Shell	Mimar Sinan Bulvarı 284C ADA:2488,PAF:20-K-3D, Yunusemre	2736263	3860695	14	9
+Shell	Ada: ,Paf: ,Par: 67, Bodrum	2743464	3703777	14	9
+Shell	183 Mimar Sinan Bulvarı, Yunusemre	2738035	3861277	14	9
+Shell	2067. Sk, Didim	2743346	3738943	14	4
+Shell	İzmir Söke Yolu	2747006	3779884	14	9
+Shell	19 Mayıs Blv, Milas	2777836	3732601	14	9
+Shell	Ada:134,Paf:19 J 4,Pars:3 742, Efeler	2780363	3784746	14	9
+Shell	Yeni̇cami̇ Mah.Bağarasi Cad. 19, Söke	2741560	3775047	14	9
+Shell	Kozpinar Küme Evleri No:16/10, Selçuk	2740993	3807040	14	9
+Shell	Alpaslan Türkeş Bul. N:36/A, Germencik	2749393	3788675	14	9
+Shell	Günebakan Cd, Efeler	2782534	3784457	14	9
+Shell	Ada: ,Paf: ,Pars:, Germencik	2761423	3787112	14	9
+Shell	İzmir Blv. 12D, Efeler	2784131	3783847	14	9
+Shell	Ada: ,Paf: ,Par:4839 No:79/1, İncirliova	2773233	3785186	14	9
+Shell	Ada:59 Paf:19 Par:22 40, Koçarlı	2770855	3776550	14	9
+Shell	Ada:25 , Pafta:A/3 , Parsel:25 137, Milas	2773418	3734156	14	9
+Shell	Muğla Bodrum Yolu, Milas	2766201	3721945	14	9
+Shell	Dörttepe Köyü Orta Salma, Milas	2760954	3717977	14	9
+Shell	Aydın Muğla Yolu No:39, Efeler	2783874	3780840	14	9
+Shell	Akhisar Cd, Manisa Merkez	2744003	3862568	14	9
+Shell	Yukari Mah.İnönü Cad. 107, Kemalpaşa	2741565	3842807	14	9
+Shell	PAF:J18C10C4A, PARS:1733 ADA:-,PAF:J18C10C4A,PARS:1733, SOMA - MANISA	2747485	3914933	14	9
+Shell	Manisa Akhisar Yolu, Şehzadeler	2744772	3865719	14	9
+Shell	Ada:141 Pafta:L18 B 05 Parsel:1 116, Kemalpaşa	2749044	3845021	14	9
+Shell	Ada: , Paf: , Par:1762 344/2, Kemalpaşa	2751703	3844818	14	9
+Shell	Menderes Cad. 1, Bayındır	2763791	3821737	14	9
+Shell	Tire Yolu Sokaği 3 3/1	2767538	3813015	14	9
+Shell	Ata Mahallesi No:32/2, Efeler	2785922	3784316	14	9
+Shell	Manisa Turgutlu Yolu	2763884	3849484	14	9
+Shell	Aydın Muğla Yolu, Çine	2799194	3769089	14	9
+Shell	Deni̇z Sokaği No:16, Köşk	2805095	3785108	14	9
+Shell	Ada:440,Paf: ,Pars:34 94, Çine	2805811	3761386	14	9
+Shell	Yağcilar Köyü, Çine	2805874	3758177	14	9
+Shell	PARS:1 36 ADA:108,PAF:, MANİSA	2763546	3875745	14	9
+Shell	63 BALLICA MAHALLESI 16 SOKAĞI, AKHISAR MANISA	2770117	3892828	14	9
+Shell	65 BALLICA MAHALLESİ 16 SOKAĞI, AKHISAR MANISA	2770560	3892970	14	9
+Shell	Kayalioğlu Mh.Ovaevleri Kümeevler 4, Akhisar	2776096	3888429	14	9
+Shell	Hi̇sar Mah.Devlet K.Yolu Kenari̇ 42, Sultanhisar	2815500	3788524	14	9
+Shell	Fatih Sultan Mehmet Caddesi, Nazilli	2829008	3790707	14	9
+Shell	92 Sokaği 12 A, Nazilli	2832189	3791054	14	9
+Shell	Muğla Çevre Yolu, Muğla Merkez	2834248	3720601	14	9
+Shell	Aydın Muğla Yolu, Menteşe	2824498	3725257	14	9
+Shell	PARS:10 13 ADA:320,PAF:2627LR, YATAĞAN MUĞLA	2812357	3733580	14	9
+Shell	İnönü Bulv.Sadi̇ özcan Cad, Yatağan	2813688	3733866	14	9
+Shell	Muğla Aydin K.Yolu üz.Paşapinar Mv, Menteşe	2822180	3725896	14	9
+Shell	PAR:34 93 ADA:245,PAF:19, ULA MUĞLA	2838552	3704008	14	9
+Shell	Muğla Fethiye Yolu, Ula	2838041	3704112	14	9
+Shell	18/B Aydın Muğla Yolu, Ula	2837293	3713478	14	9
+Shell	175 A ÇUBUKKÜRÜ KÜME EVLER, MENTESE MUGLA	2850670	3714848	14	9
+Shell	Yeşi̇lli̇k Cad. 254, Karabağlar	2713428	3838623	14	9
+Shell	Süleyman Demirel Bulvarı, Alaşehir	2852917	3834971	14	9
+Shell	Üçeylül Mah.İzmi̇r Yolu üz. 4 1, Ödemiş	2793847	3822083	14	9
+Shell	60 Karşıyaka Caddesi, Ödemiş	2797503	3821700	14	9
+Shell	1 Akhisar Bergama Yolu, Soma	2758824	3918951	14	9
+Shell	Paf:15 Ada: Par:657 2, İzmir	2799342	3825061	14	9
+Shell	İzmir Uşak Yolu, Salihli	2802143	3849667	14	9
+Shell	Paf:K19 C3 3 D Par:4178, Ahmetli	2793932	3852667	14	9
+Shell	Hürriyet Mh. Yavuz Selim Cd. 63/2, Soma	2762387	3918538	14	9
+Shell	Balıkesir Edremit Yolu, İvrindi	2752495	3960108	14	9
+Shell	Denizkent Cd, Gönen	2764350	4011741	14	9
+Shell	1 Atatürk Bulvari, Kula	2863872	3854099	14	9
+Shell	Atatürk Mah.Uğur Mumcu Cd. 73, Gölmarmara	2791935	3872093	14	9
+Shell	İzmir Uşak Yolu, Salihli	2824112	3850871	14	9
+Shell	İzmir Uşak Yolu, Kula	2875259	3857688	14	9
+Shell	30/B Simav-Selendi Yolu	2899300	3908831	14	9
+Shell	(Pafta: Ada:3240 Parsel:1) 1, Salihli	2813183	3848700	14	9
+Shell	Ada: Paf:9 Par:203, Sarıgöl	2869343	3816556	14	9
+Shell	Balıkesir Edremit Yolu, Karesi	2768608	3963991	14	9
+Shell	İ.Hakki Gelenbevi̇ Mah.Vatan Cad 147, Kırkağaç	2785434	3919356	14	9
+Shell	Salihli - Akhisar Yolu	2813291	3852098	14	9
+Shell	Salihli - Akhisar Yolu, Karapınar Köyü Yolu	2812843	3852580	14	9
+Shell	İzmir Uşak Yolu, Salihli	2808980	3847828	14	9
+Shell	İzmir Yolu, Rüyam Tesisleri 6.Km, Altıeylül	2790800	3958752	14	9
+Shell	Altay Mh.Canakkale Asfalti Cd. 1 1, Gönen	2754653	4029709	14	9
+Shell	Bandırma Gönen Yolu	2776406	4022060	14	9
+Shell	Paf:H.20 A.21.B Ada: Par:1535, Bandırma	2803670	4029260	14	9
+Shell	Bursa Canakkale Yolu, Bandirma	2804700	4028410	14	9
+Shell	Bursa Çanakkale Yolu No:10, Bandırma	2800116	4032704	14	9
+Shell	Zeyti̇nli̇k Mh.Mor Menekşe 11 11 / A, Bakırköy	2887406	4097437	14	9
+Shell	55 Gönen Yolu Caddesi, Bandirma	2797480	4034123	14	9
+Shell	Bandırma Cad, Altıeylül	2790759	3965920	14	9
+Shell	Ada:9336,Paf: ,Pars:3 11, Karesi	2791640	3966855	14	9
+Shell	İzmir Yolu Caddesi, Nilüfer	2890058	4021444	14	9
+Shell	Km 5 Bursa Çanakkale Yolu, Bandirma	2786932	4032757	14	9
+Shell	Ada:80,Paf:4950 H,Pars:59 135, Susurluk	2816051	3993588	14	9
+Shell	Balıkesir Cd, Susurluk	2815705	3992914	14	9
+Shell	Çeltikçi Mah.İbrahim şahin Cd. 98, Bursa	2821858	4004019	14	9
+Shell	65 ibrahim Şahin Cadessi, Mustafakemalpaşa	2822263	4004222	14	9
+Shell	PAR 2351, Balıkesir Bursa Yolu, 36 PAR:2351 No:36	2836412	4005599	14	9
+Shell	Ada:543,Paf:50 Kivc,Pars:109 13/A, Susurluk	2816170	3991549	14	9
+Shell	Gündoğdu Mahallesi, Mustafakemalpaşa	2856277	3990591	14	9
+Shell	Nilüfer Mahallesi, ADA: - ,PAF:H21B24B, PAR:455, Mudanya Blv. 42/1	2893627	4028860	14	9
+Shell	1/1 Hayrabolu Caddesi, Tekirdağ Merkez	2749251	4097472	14	9
+Shell	İzmi̇r Yolu üz.Ertuğrul Mah. 310, Nilüfer	2893001	4021288	14	9
+Shell	191 Ahıska Caddesi, Nilüfer	2892700	4018560	14	9
+Shell	Ada:3243,Pf:H21 C09 B1 B,Pr:3 50 50/A, Nilüfer	2893698	4019562	14	9
+Shell	Muğla Fethiye Yolu, Köyceğiz	2871145	3696630	14	9
+Shell	Güzelköy Mah.Güzelköy Sk. 13 A, Nazilli	2838243	3791413	14	9
+Shell	48 Kuyucak Tavas Yolu, Nazi̇lli̇ Aydin	2855781	3784285	14	9
+Shell	Denizli(pamukören) Bulvari 55, Kuyucak	2855560	3790610	14	9
+Shell	635 Sanayi Caddesi, Ni̇lüfer Bursa	2894110	4027459	14	9
+Shell	Ata Bulvarı, Nilüfer	2895168	4021799	14	9
+Shell	Ada:158,Paf:31 L4 A,Pars:17 626, Osmangazi	2895235	4025908	14	9
+Shell	194 İzmir Yolu Caddesi, Ni̇lüfer	2896432	4021366	14	9
+Shell	Karaman Mah.İzmi̇ryolu Cad. 74, Nilüfer	2899648	4021267	14	9
+Shell	176 Gelincik Caddesi, Osmangazi	2900742	4028883	14	9
+Shell	Ada:252 Paf:H22 D01 D1 D Par:7 37, Nilüfer	2899983	4021225	14	9
+Shell	Ada:22846 ,Paf: ,Par:1 212, Kadıköy	2905234	4097525	14	9
+Shell	451 İstanbul Caddesi, Osmangazi̇ Bursa	2906356	4024744	14	9
+Shell	İstanbul Caddesi, Osmangazi Bursa	2906328	4025604	14	9
+Shell	Bursa Yalova Yolu, Osmangazi	2906132	4030302	14	9
+Shell	Ada:182,Paf:50 L Ii A D,Par:1 54/1 2, Kale	2885813	3745494	14	9
+Shell	1001. Sokak, Merkezefendi	2903443	3781015	14	9
+Shell	PAR:2185 9 ADA:-,PAF:G19A03A, SÜLEYMANPAŞA TEKİRDAĞ	2760364	4098985	14	9
+Shell	Muratli Caddesi, 184, Süleymanpaşa	2751230	4099332	14	9
+Shell	Ada: , Pafta:23 , Parsel:4916, Marmaraereğlisi	2783607	4099503	14	9
+Shell	PARS:4 342 ADA:303,PAF:, MARMARAEREĞLİSİ TEKİRDAĞ	2780971	4100340	14	9
+Shell	Ada:3800,Paf:H21 C 05 C 3 D,Pars 78, Nilüfer	2899112	4020156	14	9
+Shell	Ada: ,Paf: ,Pars: 105, Merkezefendi	2906960	3780749	14	9
+Shell	1011 Sk, Merkezefendi	2902201	3780052	14	4
+Shell	3 Kırserdar Sokak, Bakırköy	2878989	4097259	14	9
+Shell	9A Denizli Mugla Yolu, Tavas	2898190	3750140	14	9
+Shell	D200, Karacabey	2835196	4020182	14	4
+Shell	Balıkesir Bursa Yolu	2838111	4018292	14	9
+Shell	İzmir Yolu Caddesi No:768, Nilüfer	2873170	4021470	14	9
+Shell	Balkan Mah.İzmir Yolu Cd. 597/A, Nilüfer	2881992	4022194	14	9
+Shell	Kavaklı Cd. Mermerciler Sanayi Sitesi D:16.ca D:3, Beylikdüzü	2866511	4098978	14	9
+Shell	E-5 Yanyolu, Beylikdüzü	2865504	4100978	14	9
+Shell	Tekirdağ İstanbul Yolu, Çorlu	2771774	4101077	14	9
+Shell	Ki̇remi̇thane Mevki̇i̇, Silivri	2808438	4106041	14	9
+Shell	PR:1 17 ADA:1096,PF:F20C18D3B, SİLİVRİ İSTANBUL	2837028	4105637	14	9
+Shell	Paf:F21 D23 B2 D,Ada:321,Par:7 29, Esenyurt	2864186	4103804	14	9
+Shell	Esenyurt 12	2862473	4103708	14	9
+Shell	106. Sk, Esenyurt	2870145	4100935	14	4
+Shell	101 Fatih Sultan Mehmet Cad, Esenyurt	2867709	4101957	14	9
+Shell	Çatalca Yolu Cd, Büyükçekmece	2855660	4102592	14	9
+Shell	D-100 Güney Yan Yolu 4/A-B, Avcılar	2871870	4098830	14	9
+Shell	Yeni̇kent Mah.Doğan Arasli Cad. 22, Esenyurt	2868191	4103220	14	9
+Shell	Merkez Mah. No:28, Esenyurt	2867438	4103196	14	9
+Shell	D100, Büyükçekmece	2856227	4101747	14	4
+Shell	82/1 Nazım Hikmet Bulvarı, Esenyurt	2864608	4101789	14	9
+Shell	PARS:17 18/1 ADA:1239,PAF:F21D23C2D, ESENYURT ISTANBUL	2863926	4101680	14	9
+Shell	PAR 3 2 Süzer Bulvarı, Başakşehir	2868846	4106020	14	9
+Shell	Merkez Mah. 100, Büyükçekmece	2854618	4101466	14	9
+Shell	Ada: ,Pafta:10,Par.:2024 5, Başakşehir	2869913	4105972	14	9
+Shell	2 Sezai Karakoç Caddesi, Esenyurt	2869538	4101343	14	9
+Shell	Küçükçekmece Yolu	2877013	4098695	14	9
+Shell	D-100 Güney Yanyolu Ataköy 7-8-9-10 Mahallesi, Londra Asfalti, Bahçelievler	2883309	4099208	14	9
+Shell	208 Yıldırım Beyazıt Caddesi, Bahçelievler	2883106	4100983	14	9
+Shell	Ada:577 Paf:F21 C21 A3 A 3 B Par:3 33, Küçükçekmece	2876813	4103379	14	9
+Shell	Ada: , Paf:21 ,Par:10466 2, Küçükçekmece	2879659	4099645	14	9
+Shell	Florya Kavşağı 3, ADA:294,PAF:74 No:1 PAR:16, Bakırköy	2879604	4098791	14	9
+Shell	Atatürk Havalimanı Yolu, Bakırköy	2881960	4098640	14	9
+Shell	9/1A 222. Cadde, Küçükçekmece	2878203	4104438	14	9
+Shell	Gökmen Sok. 7, Küçükçekmece	2880309	4104327	14	9
+Shell	Adnan Kahveci Mh.Avrupa Cd. 94, Beylikdüzü	2862220	4100592	14	9
+Shell	Mahmutbey Mh. İnönü Cd. 115, Bağcılar	2883139	4105993	14	9
+Shell	Peyami Safa Caddesi, Bağcılar	2882049	4104957	14	9
+Shell	Halkalı Cd No:86, Bağcılar	2882073	4104457	14	9
+Shell	234 Halkalı Caddesi, Küçükçekmece	2879071	4102876	14	9
+Shell	PAR:39 ADA:868,PAF:244DTIA, BAGCILAR ISTANBUL	2884644	4102855	14	9
+Shell	Mahmutbey Cd. No:172, Bağcılar	2883359	4103990	14	9
+Shell	İnönü Mahallesi Muammer Aksoy 103, Küçükçekmece	2880634	4102451	14	9
+Shell	Tuna Mah. Osmangazi Cad. 138 A, Esenler	2885801	4105219	14	9
+Shell	Cd.Ada:744,Paf:246 Dt3 D,Par:24 84, Esenler	2886638	4105385	14	9
+Shell	Omurtak Cad. 177, Çorlu	2781740	4115565	14	9
+Shell	Yavuz Selim Mah No:31, Bağcılar	2885295	4103677	14	9
+Shell	Murat Hüdavendigar Cd, Lüleburgaz	2733741	4140599	14	9
+Shell	Devlet Mah.Atatürk Cad. 176/A, Vize	2777482	4156801	14	9
+Shell	Çerkezköy- Çorlu Yolu, Ergene	2784107	4120527	14	9
+Shell	3-1 OMURTAK MAH.ASFALT BOY KÜMEEVLE, ÇERKEZKÖY TEKİRDAĞ	2773191	4121483	14	9
+Shell	Edirne Yolu Sokak, Ergene	2774100	4120831	14	9
+Shell	Vaki̇flar Köyü E 5 K.Yolu üzeri̇, Ergene	2763668	4127227	14	9
+Shell	5 1 D100, Luleburgaz	2753625	4129585	14	4
+Shell	Ada:602 , Paf: , Par:1 14/1, Muratlı	2751337	4119287	14	9
+Shell	Ayazpaşa Mah. çay Deresi, Saray	2792185	4143271	14	9
+Shell	Ada:913,Paf:30 K4,Pars:12 99, Ergene	2776340	4119012	14	9
+Shell	PAR:43 ADA:689 ,PAF:, MERKEZ KIRKLARELİ	2721297	4171318	14	9
+Shell	Ada:99 Paf: Par:209, Silivri	2827884	4107059	14	9
+Shell	E 5 K.Yolu üz.Mi̇marsi̇nan Mah, Silivri	2821841	4108193	14	9
+Shell	Mimar Sinan Caddesi Mimarsinan Silivri Mahallesi Karaaliçeşme Mev	2822086	4108152	14	9
+Shell	Paf:22 Aziv Ada:131 Par:3 25/5, Silivri	2799687	4109486	14	9
+Shell	Paşa Mahalle, Silivri	2799974	4109570	14	9
+Shell	Ada:146 ,Paf:F19 C 19 B ,Par:5 192, Çorlu	2794961	4109924	14	9
+Shell	Ömerli Mah.Hadimköy Ist Cd. 186, Arnavutköy	2862830	4111739	14	9
+Shell	PAR:788 23 YOLU ÜZ.ADA:-,PAF:5, ARNAVUTKÖY İSTANBUL	2863420	4109030	14	9
+Shell	Velimeşe Çerkezköy Yolu	2796065	4127122	14	9
+Shell	46 Simav Sokağı, Başakşehir	2869388	4107170	14	9
+Shell	Namik Kemal Bulv.Yildirim Beyazi 22, Çerkezköy	2799107	4128934	14	9
+Shell	Atatürk Bulvarı, Başakşehir	2881091	4106952	14	9
+Shell	3/A Başakşehir 4. Etap Yolu, İstanbul	2881071	4108449	14	9
+Shell	Büyükçavuşlu Yolu, Çerkezköy	2803639	4125580	14	9
+Shell	Ada:532,Paf:2 ,Par:1 136, Silivri	2806736	4124405	14	9
+Shell	64 İKITELLI OSB MAH HÜRRIYET BLV, BAŞAKŞEHIR İSTANBUL	2879094	4109579	14	9
+Shell	Atatürk Caddesi, Çatalca	2846568	4113515	14	9
+Shell	Boran Sokak, Arnavutköy	2861699	4115262	14	9
+Shell	PAR:545 79 PAF:1 ADA:, ARNAVUTKÖY İSTANBUL	2861345	4115825	14	9
+Shell	Haracci Mah.Bayrak Cd. 2, Arnavutköy	2870318	4117920	14	9
+Shell	460A İstiklal Caddesi, Başakşehir	2877284	4114024	14	9
+Shell	Ada:455 ,Paf: ,Par:20 1152, Arnavutköy	2881128	4113660	14	9
+Shell	Odayeri Paşaköy Kesimi 15 Km, Eyüpsultan	2882247	4119594	14	9
+Shell	PARS:444 12 ADA:944,PAF:69, GÜNGÖREN İSTANBUL	2889051	4101724	14	9
+Shell	10. Yıl Cd. No:43, Zeytinburnu	2891984	4100223	14	9
+Shell	Çinçindere Cd. No:101, Güngören	2887818	4102826	14	9
+Shell	Esenler Cd. No:178, Bayrampaşa	2889695	4103409	14	9
+Shell	Dumlupınar Cd, Esenler	2889937	4102813	14	9
+Shell	8-10 Kovacılar Sokak, Fatih	2895505	4101665	14	9
+Shell	11 Londra Asfalti, Zeytinburnu	2891279	4101678	14	9
+Shell	Ada:253 ,Paf:55 ,Par:52, Kadıköy	2903040	4100446	14	9
+Shell	PAF:296 PAR:5 No:12, Kadıköy	2903404	4100317	14	9
+Shell	Selami Ali Mah.Cumhuriyet Cad. 14, Üsküdar	2902623	4102754	14	9
+Shell	1 PARSEL:318 No:58, Zeytinburnu	2889694	4100801	14	9
+Shell	63 Profesör Doktor Turan Güneş Caddesi, Zeytinburnu	2889502	4099511	14	9
+Shell	Ada:1615 ,Paf:228,Par:57 16/B, Beyoğlu	2896733	4104055	14	9
+Shell	Üsküp Sk, Bayrampaşa	2891123	4103966	14	9
+Shell	8 Kışla Caddesi, Esenler	2887587	4105482	14	9
+Shell	Ada: Paf:3 Par:17249 214/A, Sultangazi	2888434	4109130	14	9
+Shell	Yeni Mh. Hekimsuyu Cad. 19/A 19/B, Gaziosmanpaşa	2890506	4107436	14	9
+Shell	75.Yil Mh.Fevzi̇ Cakmak Cd. 1, Sultangazi	2890022	4109859	14	9
+Shell	Ada:240 ,Paf:65 ,Par:35 94, Eyüpsultan	2891689	4104526	14	9
+Shell	Kuzey Marmara Otoyolu, Eyüpsultan	2888793	4123450	14	9
+Shell	İstanbul Caddesi Göktürk Merkez Mahallesi, PARSEL:12 12, ADA:126 , Eyüpsultan	2889029	4117659	14	9
+Shell	Ada:10177,Pafta:11,Parsel:17135 183, Gaziosmanpaşa	2890663	4107002	14	9
+Shell	910. Sokak 2 Mevlana Mahallesi, PAFTA:14 ADA:6325, PARSEL:16652, Eyüpsultan	2891670	4108259	14	9
+Shell	Ada:736 ,Paf:246 Dv1 C ,Par:5 135/A, Eyüpsultan	2894294	4106627	14	9
+Shell	23/3 Selçuklu Caddesi, Kağıthane	2896605	4110133	14	9
+Shell	Kemerburgaz Caddesi 27 Merkez Mahallesi, 45, Kemerburgaz Cd, Kağıthane	2896852	4108561	14	9

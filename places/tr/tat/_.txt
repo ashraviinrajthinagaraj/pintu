@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_54_76 3_70_77 3_54_74 3_54_79 3_64_75 3_78_79 3_55_80 3_70_74 3_58_81 3_65_79 3_53_78 3_73_80 3_54_75 3_53_77 3_53_76 3_55_75 3_55_77 3_52_79 3_52_80 3_51_80 3_53_79 3_53_80 3_62_73 3_52_78 3_52_81 3_63_73 3_60_72 3_53_83 3_78_75 3_63_81 3_76_76 3_65_83 3_53_82 3_57_82 3_69_73 3_55_81 3_61_73 3_56_73 3_55_73 3_54_73 3_57_73 3_59_72 3_58_72 3_59_73 3_58_73 3_70_73 3_72_72 3_71_77 3_58_82 3_59_81 3_74_74 3_55_79 3_73_75 3_55_82 3_65_72 3_64_73 3_81_74 3_80_75 3_86_78 3_67_72 3_66_72 3_68_72 3_61_75 3_78_77 3_58_75 3_66_78 3_83_77 3_58_80 3_57_80 3_61_74 3_61_77 3_68_73 3_68_74 3_64_72 3_86_79 3_68_76 3_57_81 3_71_73 3_71_72 3_71_74 3_54_77 3_62_82 3_54_78 3_54_80 3_54_81 3_61_79 3_74_79 3_59_80 3_55_74 3_55_76 3_81_75 3_60_81 3_82_79 3_56_75 3_56_74 3_57_78 3_86_76 3_57_76 3_55_78 3_73_81 3_79_82 3_57_77 3_56_79 3_56_77 3_56_76 3_65_80 3_57_75 3_56_78 3_56_80 3_57_79 3_59_78 3_77_74 3_65_75 3_68_75 3_69_77 3_56_82 3_67_83 3_72_76 3_61_81 3_54_82 3_55_83 3_54_83 3_54_84 3_56_83 3_79_81 3_59_75 3_60_75 3_63_75 3_62_74 3_63_74 3_65_76 3_60_74 3_58_77 3_60_76 3_59_76 3_58_79 3_62_81 3_59_79 3_60_79 3_62_76 3_62_77 3_61_78 3_72_73 3_84_75 3_63_79 3_64_78 3_64_79 3_60_78 3_66_74 3_69_74 3_69_75 3_72_74 3_70_75 3_66_75 3_67_75 3_65_77 3_68_77 3_82_81 3_67_77 3_68_78 3_67_79 3_67_78 3_68_79 3_69_79 3_70_79 3_69_78 3_66_79 3_78_80 3_86_81 3_60_80 3_61_80 3_59_82 3_62_80 3_63_80 3_62_79 3_64_80 3_68_80 3_67_81 3_69_81 3_68_81 3_71_81 3_60_82 3_61_82 3_64_81 3_64_82 3_65_82 3_66_82 3_68_82 3_70_82 3_69_80 3_63_82 3_67_82 3_73_72 3_74_73 3_72_78 3_71_79 3_71_80 3_72_80 3_72_75 3_72_81 3_72_82 3_71_83 3_72_83 3_73_74 3_74_75 3_73_79 3_73_82 3_73_76 3_74_82 3_70_81 3_74_76 3_63_83 3_64_83 3_75_73 3_75_74 3_76_74 3_74_77 3_76_75 3_77_78 3_77_77 3_77_75 3_78_76 3_78_73 3_80_74 3_79_74 3_79_78 3_79_79 3_79_77 3_79_76 3_80_76 3_82_75 3_74_81 3_75_81 3_66_83 3_76_81 3_68_83 3_69_83 3_70_84 3_70_83 3_80_77 3_82_76 3_77_79 3_77_81 3_78_81 3_77_82 3_78_82 3_80_80 3_80_81 3_81_82 3_81_81 3_82_82 3_76_80 3_82_74 3_83_75 3_83_76 3_84_76 3_84_77 3_85_76 3_83_74 3_84_74 3_84_80 3_84_78 3_85_77 3_87_77 3_88_79 3_87_78 3_86_77 3_83_82 3_85_81 3_84_82 3_88_76 3_87_75
+Tatbak	Akkavak Sok. 38/B, Şişli	2899218	4105204	1	9
+Tat Restaurant	Cengiz Topel Cd. 19B, Selçuk	2737086	3795058	1	9
+Tat Kebap	Nil Cd. No:66, Maltepe	2915395	4094130	1	9
+Tatkavaklı-TOKI	Tatkavakli Toki, Mustafakemalpaşa	2835325	4001529	4	9
+Tatar Salim	Küçükbakkalköy Atilla İlhan Cd &, Efe Sk. No:4, Ataşehir	2910969	4098616	1	9
+Tatseven Restoran	Hobyar Reşadiye Caddesi, Kömürcü Bekir Sk. No:16, Fatih	2897339	4101674	1	9
+Anatolia Tattoo	Kırtasiyeci Sk. no:42, Kadıköy	2902839	4099013		9
+Sakarya Tatlıcısı	Dudu Odaları Sk. No:3, Beyoğlu	2897690	4103418	33	9
+Tatavla Sahne	Firuzağa Cad., Taktaki yokuşu 2/B Cihangir, Ağa Bilardo Yanı, Beyoğlu	2898190	4103166		9
+Medcezir Tattoo	2, Tel Sk. No:2/1, Beyoğlu	2898254	4103455		9
+Renkli Tatlar	No 79/Z, Mehmetcik Mahallesi, Pamukkale	2908923	3775696	2	9
+Bukalemun Tattoo	Çakaloz Sk. No:2, Uşak	2940524	3867696		9
+Prisma Tattoo	Kızılcıklı M. Pehlivan Cd. No:18 D:B, Tepebaşı	3051240	3977813		9
+Gaziantepli Tatlıcı	Atatürk Blv. No: 96/A, Odunpazarı	3050381	3976527	2	9
+Tatlıcı Köse	B, Dr. Devlet Bahçeli Blv. No:42, Osmaniye	3624617	3706966	2	9
+Tatbikat Sahnesi	Güneş Caddesi 21, Çankaya	3285780	3989857		9
+Gebze Tatlıkuyu	Körfez Caddesi 23, Gebze	2943387	4079144	4	9
+Gaziantep Tatlıhane	Sanko Park Karşısı Bayraktar Lisesi yanı, Şehitkamil	3736472	3706424	33	9
+Lokma Tatlı	Rize Cad. No:120 A Blok İşyeri-3 Yalıncak Mah. Kapı No:0, Ortahisar	3982763	4098289	1	9
+Şehri Tat	Gölçük caddesi, Cumhuriyet Blv. No:110, Midyat	4136094	3741723	2	9
+Alaçatı Tatlıcısı İmren	Atatürk Blv. No : 27/A, Çeşme	2630419	3832542	33	9
+Yusuf Artik Tattoo	Cumhuriyet Cd, Marmaris	2823117	3680159		9
+Crystal Tat Beach	Üçkum Tepesi No: 12, Serik	3098510	3685953	4	9
+Pin Tattoo Gallery	Bağdat Cad. Nizam Palas Apt No:296/3, Kadıköy	2906614	4096792		9
+Tatlıcı Ferhat Usta	No:, Abdi İpekçi Cd. 29 A, Esenyurt	2869451	4100969	33	9
+Beylikdüzü joker tattoo	Atatürk Bulvarı 43, Beylikdüzü	2864341	4101208	21	9
+Badem Tat Pastanesi	Zeamet Cad. No:2 D:1, Kadıköy	2904104	4100117	33	9
+Shadows Tattoo Piercing	İstiklal Caddesi, Yeni Çarşı Cd. 40/A, Beyoğlu	2897814	4103215		9
+Red Cat Tattoo	Bebek Hamamı Sokağı No 10, Beşiktaş	2904261	4107714		9
+Mesut Ayvaz Tattoo	Bayrak Sk. No:13 A, Tepebaşı	3051538	3977906		9
+Çınarcık Bir Tat	Barbaros Caddesi 44, Çınarcık	2912329	4064734	1	9
+Tatlı Konyalılar Etliekmek	Aydınlı Yolu Cd. No:10, Tuzla	2929990	4084988	1	9
+Antep Tatlı Dünyası	Fatih Sultan Mehmet Cd. No:9-A, Beykoz	2908798	4109335	33	9
+Tatlıcı Fehmi Samsun	İstiklal Caddesi 80, İlkadım	3633381	4128547	1	9
+Tatoğlu Spor Plus	Yeni Evler Sk. No:9 A, Rize	4051640	4102370	24	9
+Tatvan Yasam AVM	Bitlis, Tatvan	4228633	3849607	19	9
+Tatvan Park Hotel	Cumhuriyet Caddesi 152, Tatvan	4228647	3849451	4	9
+Marina Tatil Köyü	Ormanlı Köyü Urzuma Mevkii 26. Sokak, Artvin	4177932	4124067	24	9
+İmren Helva Ve Tatlı Evi	Kemalpaşa Cd. No:65, Çeşme	2637602	3828496	33	9
+Saklı Tatlar Cafe & Pastane	Adnan Kahveci Caddesi 40, Çanakkale	2641336	4016485	33	9
+Selimiye Yarımada Tatil Evi	BURUNCUK MEVKİ NO :98, Marmaris	2809424	3670744	4	9
+Cleopatra INK Tattoo and Piercing	Extramall Center, Atatürk Cad No: 4A A Blok No: 3, Alanya	3181662	3659424		9
+Cleopatra INK Tattoo and Piercing	Sahil Cd. No:64 D:72, Manavgat	3137174	3679614		9
+Alanya ink Tattoo piercing	Damlataş Cd. No:46, Alanya	3199320	3654328		9
+Fırın Bi Tatlı Tuzlu	Hürriyet Cd. No:71 D:1, Bodrum	2738405	3711606	33	9
+Cleopatra Needle Tattoo & Piercing	Barbaros Hayrettin Paşa Bulvarı No7, Kuşadası	2725701	3786049		9
+Last Mohican Tattoo and Piercing	Kazmirci İş Merkezi, No 20, K:1, D:101, Kıbrıs Şehitleri Cd, Konak	2714283	3843590		9
+Op. Dr. Sümeyra Tatar	Lider Centrio, 1593/1. Sk. C Blok No:6 K:8 D:79, Bayraklı	2718078	3845194		9
+Ali Baba Tattoo & Piercing	Cumhuriyet Cd. 84/E, Bodrum	2743475	3703307		9
+Tatil Apart Hotel - Akyaka	Azmakboyu Sokak 23, Ula	2832951	3705345	4	9
+Beto Kamçı Tattoo - Bandırma	Saatçiler Caddesi 32, Bandırma	2797087	4035420		9
+Osmanlı Tatlı Cafe Shisha	Fatih Cd. No:331, Arnavutköy	2872717	4120253	2	9
+757 Tattoo and Piercing Academy	Divitçioğlu Cd. 37/1 Kat :1, İlkadım	3633807	4128434		9
+Lotus 13 Tattoo and Piercing	214. Sk. 9/a, Atakum	3629921	4132822		4
+TatlıPark NFK & Restoran Şube	50017. Sokak 36, Onikişubat	3689383	3758921	33	9
+Nejla Hanım Ev Tatlıları	Akçaabat	3961521	4101093	1	4
+Çeşme Cennet Vadisi Tatil Köyü	Altinkum Mah.ÇIFTLIKKÖY ÇESME, 35590 ÇESME/İzmir	2627696	3827216	4	9
+Şah inn Paradise Tatil Köyü	Kazım Yeşil Cd, Kumluca	3032311	3630081	4	9
+LÖSEV Bodrum Turgutreis Tatil Köyü	Şevket Sabancı Cd. No:7, Bodrum	2725029	3702307	4	9
+Arasta Kırım Tatar Çibörek Evi	Çürükhoca Sk No:18, Odunpazarı	3052624	3976372	1	9
+Çayır Çimen Tatil Evleri - Sapanca	Durak Sokak 27/1, Sapanca	3022102	4069874	4	9
+Cleopatra Ink Tattoo Piercing Fethiye Studio	Ölüdeniz mah. Hisarönü cad. no:28 Fethiye	2913762	3657243		9
+Cleopatra INK Tattoo & Piercing Oba Studio	Fatih Cd. 20 / B, Alanya	3203645	3653693		9
+Cleopatra Ink Tattoo and Piercing Mahmutlar Studio	Barbaros Cd. no: 199/A, Alanya	3210012	3648458		9
+Cleopatra INK Tattoo & Piercing Gündoğdu Studio	110 Evler Sitesi, Blok/Kapı No: 104-105-106-107, Manavgat	3129193	3682174		9
+Cleopatra Ink Tattoo and Piercing Evrenseki Studio	Stone Center, Ilıca Mahallesi 29 Sok. No 3/1, Manavgat	3134558	3680816		9
+Süt Çiçeği Kazandibi ve Süt Tatlılari Sube	904. Sk. No:15, Konak	2713375	3842196	33	4
+Cleopatra Ink Tattoo and Piercing Denizli Studio	6037. Sk. No:1, Pamukkale	2909183	3774344		4
+Grand Ozgul Termal Spa Tatil Koyu	Çakmak Sok No:10, İhsaniye	3051345	3893421	4	9
+Cleopatra INK Tattoo and Piercing Adana Studio	Toros Cd. KONUR APT A GİRİŞİ NO 13, Seyhan	3533076	3700207		9
+Cleopatra INK Tattoo & Piercing Suadiye Studio	Bağdat Cad. No:468, Kadıköy	2908780	4095667		9
+Cleopatra Ink Tattoo and Piercing Diyarbakir Studio	Fırat mahallesi, Mahabad Bulvarı, No:73BA, Kayapınar	4015266	3792871		9
+ADB Yol Yapı A.Ş. Petrol Ofisi Tatvan	Şehit Cemal Ateş Caddesi 2/1, Tatvan	4228133	3850244	14	9
+Laşet Motel Restoran Bungalov Tatil Köyü	Ardahan Yolu Caddesi 25, Şavşat	4242978	4123220	4	9
+Cleopatra Ink Tattoo and Piercing Belek Carsi Studio	Belek Belek Atatürk Cd. no:2 07506, Serik	3105748	3686084		9
+DoubleTree by Hilton Bodrum Isil Club Her Şey Dahil Tatil Köyü	Kaynar Mevkii No:11, Bodrum	2747723	3708550	4	9
+Tattoorbali	Kahve deryası karşısı, Sadık İleri Blv, Torbalı	2735673	3815958		9
+TatlıZade	Şht. Adnan Menderes Blv. No:98/A, Ödemiş	2798630	3823649	33	9
+Tatlıköy	C Blok No:2/4 İkitelli OSB, İmsan Sanayi Sitesi, Küçükçekmece	2878774	4106118	33	9
+Tatavla	Eşref Efendi Sokak 16A, Şişli	2898639	4105122	1	9
+Tatilden	Lise Cd. No:44, İlkadım	3633678	4128049		9
+Tat Bakliyat	Güngören Cd. No:31, Bağcılar	2886308	4103077		9
+Dragnaar Tattoo	Konyaaltı	3064050	3686608		4
+Raven Tattoo	raven tattoo, Atatürk Cd. birlik işhanı kat2 no.153, Muratpaşa	3070874	3688602		9
+BTN Tattoo	1253. Sk. No:3, Muratpaşa	3070877	3688611		4
+Olympus Tattoo	Ahmet Tokuş Blv. 65/A, Alanya	3200965	3654402		9
+Bi Tat	Hisar Caddesi 19, Manavgat	3144573	3678426	33	9
+Deniz Tattoo	Mehmet Akif Cd. Eroğlu İş Merkez No:6 no 4, Buca	2714809	3839324		9
+Art Tattoo	Ertuğ Pasajı, Tunalı Hilmi Cd. No:88/75 K:2, Çankaya	3286053	3990549		9
+Maroon's Tatlıcısı	Salah Birsel Sk. no:53, Karşıyaka	2711834	3845845		9
+Tatillendin Turizm	Dede İş Hanı, Akdeniz Cd. No:10 D:303, Konak	2713402	3842713		9
+Tatlıdil Börek	4061. Sk. No:2 D:A, Bornova	2720998	3843526	33	4
+Tatimren Bornova	Ankara Cd. No:255/A, Bornova	2721374	3845896	2	9
+Tatlısöz Lahmacun	İpar Cd. No:14, Mudanya	2888676	4037418	1	9
+Tatar Şevket	Ünlü Cd. No:2, Osmangazi	2906807	4018246	1	9
+Tatar Salim	Caddebostan İskele Sk. No:6/2, Kadıköy	2906732	4096648	1	9
+Tatar Salim	İmamata Sk. No:7 D:3, Kadıköy	2902441	4098949	1	9
+Chucky Tattoo	13 Barış Mahallesi peyami safha sokak semerkand line AVM, no 89, Beylikdüzü	2865114	4100566		9
+Mehmet Tatlı	Çobançeşme Koşuyolu Bulvarı 5, Bakırköy	2888701	4099693	33	9
+Mehmet Tatlı	Carrefour AVM, Çayır Cd No:14 B/9, Ataşehir	2909999	4098038	33	9
+Mehmet Tatli	World Atlantis AVM, Osmanlı Blv. No:65, Pendik	2930975	4092818	33	9
+Carmen Tatlıcılık	Corridor Residence, Bağlar Mahallesi Yalçın Koreş Caddesi No:14, Bağcılar	2882253	4102002	33	9
+Tatlıses Mimaroba	Mustafa Kemal Bulvarı 2, Büyükçekmece	2853612	4100956	2	9
+Tatlı Park	Prof. Dr. Necmettin Erbakan Blv No:2, Onikişubat	3686787	3759173	33	9
+Tatlı Park	Şekerdere Blv No:24, Onikişubat	3691889	3758496	33	9
+Tatlistan Chocolatier	Ahu Sokak 21A, Bakırköy	2887488	4099343		9
+Tataroğlu Gayrimenkul	Tataroğlu Gayrimenkul, 34555 Arnavutköy/İstanbul	2867380	4115551		9
+Tat Köfte	Cerrahpaşa Cd. No:7, Fatih	2894839	4100908	1	9
+Tatseven Aksaray	Mahallesi, Gazi Mustafa Kemal Paşa Cd. 1 b, Fatih	2895368	4100835	1	9
+Babylon Tattoo	Şenay Han, Yeni Çarşı Cd. No:8, Beyoğlu	2897742	4103302		9
+Mayda Tattoo	Örs Pasaji, İstiklal Cd. No:5, Beyoğlu	2897820	4103384		9
+Dünya Tatlısı	Çiçek Cd. No:52, Yıldırım	2908839	4017253	33	9
+Dünya Tatlısı	Bengisu, Vatan Cd. No: 100/B, Ortahisar	3969117	4097654	33	9
+Tatlı Pasta	Yahya Kemal Cd. No:99, Burdur	3025103	3772025	33	9
+Tatlıdil Etliekmek	Ağrı Sk. No:6 D:C, Meram	3249759	3786696	1	9
+Sparta Tattoo	1002. Sk. no:5 kat:1, Isparta	3055570	3776497		9
+Tatlıdil Köftecisi	Çarşı, Yandaş Sk. No:19, Odunpazarı	3051866	3977406	1	9
+Tatlisöz Köftecisi	Asmaaltı Sk. No:2/c, Odunpazarı	3051785	3977314	1	9
+Tatlıcı Köse	Kasım Ener Cd No:31, Çukurova	3529415	3703610	33	9
+Tatar Mutfağı	Esertepe Cd. No:26 a, Gölbaşı	3270193	3981546	1	9
+The Vale Tattoo	Reşatbey Mahallesi Valiyolu Caddesi, 62031. Sk. Yıldız Has Apt No:4/1, Seyhan	3532483	3699873		9
+Tatlıcı Zeki	Adalet Cd. 46/B, Seyhan	3532999	3699624	33	9
+Tat Dondurma	1865. Cadde 13B, Yenimahalle	3271570	3996750	33	9
+Tatil Küpü	Atatürk Bulvarı 88, Çankaya	3285381	3992223		9
+Tattoos by Caner	Azerbaycan Cd. No:103, Çankaya	3282867	3992253		9
+Abdurrahman Tatlıcı	Ulucanlar Cd. No:31 D:B, Altındağ	3286507	3993577	33	9
+Taze Tatlar	Tavukçuyolu Cd No:190 D:A, Ümraniye	2914701	4100542	33	9
+Zamane Tatlısı	Erciyes Sk. 3A, Ümraniye	2909253	4102323	33	9
+Tatlı Güven	Kemaliye Cd. No:16, İzmit	2992451	4076344	33	9
+Fırın Tatte	Meşrutiyet Mah. Gazipaşa Caddesi Ulu Cami Altı No: 66/A, Zonguldak	3178933	4145338	33	9
+Taşcıoğlu Tatlıcılık	Köşker Sk, Dulkadiroğlu	3692771	3758157	33	9
+Tatlıcı Keno	14011 Nolu Sok No:71/A, Şahinbey	3736101	3705160	33	9
+Tat Kunefe	D370, Bismil	4065791	3783392	33	4
+yörem tatlıevi	Cumhuriyet Cd. 15/B, Fındıklı	4114200	4127180	33	9
+Avis Tatvan	Tuğ Mahallesi Hükümet Caddesi No:1, Bitlis	4228624	3849472	4	9
+Tatvan Kaymakamlığı	Tatvan	4228539	3849489		4
+Hapifood Tatvan	Cumhuriyet Cd. 89B, Tatvan	4227816	3851266	2	9
+Begonvillage Tatil Evleri	Datça	2756870	3668307	4	4
+Masal Tatil Evi	Gemecit küme evler No:30, Marmaris	2808524	3671055	4	9
+Uzum Tatil Evi	Hanımpınarı Sk. No:14, Marmaris	2808913	3670831	4	9
+Tatil Sihirbazi Travel	Bahçe Sk. no:6/d D:07580, Kaş	2964122	3620050		9
+Tatlı köy durağı	Atatürk Blv. No:176, Fethiye	2917249	3664092	33	9
+Keyif Tatil Evleri	Çıralı Sokak 67, Kemer	3047120	3640562	4	9
+Spayk Tattoo Studio	1541. Sk 2/1, Muratpaşa	3073844	3685733		4
+tattoo art works	Lara Cd. 167A, Muratpaşa	3074324	3685608		9
+Freedom Tattoo Alanya	Cimrin İşhanı, Bostancıpınarı Cd. 24/A, Alanya	3199751	3654311		9
+Ertur Tatil Sitesi	Atakent Mahallesi Alpaslan Türkeş Bulvarı No 7 Mesudiye Mahallesi, Silifke	3410038	3642850	32	9
+Polat tatil evleri	obagöl mahallesi mesut caddesi haytur apt, Alanya	3203894	3653792		9
+Mehmet Tatlı Mersin	Güvenevler mah. Forum mersin AVM Ff blok no:23, Yenişehir	3458981	3678345	33	9
+Magarsus Tatil Sitesi	Orman Yol, Karataş	3538840	3656753	4	9
+Sıdkı Usta Tatĺıları	Mithatpaşa Cd. 944 D, Konak	2709126	3839908	33	9
+Sıdkı Usta Tatlıları	112, Fevzi Paşa Blv, Konak	2713631	3842240	33	9
+Ormancılar Tatil Köyü	"Kadıkalesi, Turgutreis", Bodrum	2723580	3703733		9
+Soytaş Tatil Köyü	Bodrum	2725827	3699299	4	4
+Aspava Tattoo Piercing	Fevzi Çakmak Cd. No:1 Daire:1, Buca	2715470	3839169		9
+Tatlıcı UFUK CAFE	Dumlupınar Cd No:51, Tarsus	3487757	3691122	33	9
+Taboo Tattoo Studio	Kasseria Avm, Sivas Cadddesi D:1B/11, Melikgazi	3550899	3872742		9
+Darkgate Tattoo Studio	1469. Sk. No:37, Konak	2714418	3843917		4
+Yankee Tattoo Piercing	İnönü Cd. No:188, Konak	2712064	3840575		9
+Deniz Tatar Borekcisi	Birleşmiş Milletler Cd. 46-1, Konak	2712786	3841136	1	9
+Tata Moon's Sun	Kazımdirik mahallesi Sanayi Cd. No:31 1B01, 35100 Myvia414park, Bornova	2720075	3845076		9
+Deep Night Tattoo	166. Sk. No:8 Daire:2, Bornova	2721385	3845953		9
+Lokmalate Tatlı Dünyası	Neyzen Tevfik Cd. No:66, Bodrum	2742672	3703644	1	9
+Tatlıcıoğlu Un Ürünleri	110/1. Sk. No:31, Kemalpaşa	2740844	3843332	33	4
+Hisarönü Süt Tatlıları	Konak Mahallesi 901 Sokak No :2/A	2713349	3842212	33	9
+Pandora Tattoo Bakırköy	Ebuziya Cd. n:41 kat:2, Bakırköy	2887531	4097571		9
+Kırtay Otel Tatlısu	Tatlısu Mahallesi, Erdek	2793752	4041343	4	9
+Bağdat Hurma Tatlıcısı	6. Ulu Sk. No:43, Osmangazi	2906418	4019431	33	9
+Hakan Gerçek Tattoo	Muratoğlu apartmanı, Bağdat Cad. No: 341/4, Kadıköy	2907349	4096450		9
+Mehmet Tatlı Erenköy	Bağdat cad çubukçu apartmanı no:333/1, Kadıköy	2907258	4096501	33	9
+Mehmet Tatlı Yakuplu	Marmara Mh. Hürriyet Bulvarı No: 132/B Çiftlikpark, Beylikdüzü	2865873	4097524	33	9
+Yakamoz TATİL KÖYÜ	Boyran Mah. İsmet Paşa Cad. Yakamoz Tatil Köyü, İnebolu	3374868	4197699	4	9
+Nurkent Tatil Sitesi	Cumhurıyet Mahallesı, Silivri	2826476	4106453	4	9
+Vizem Tatlı&Dondurma	Çiftçi Sk, Vize	2777039	4157003	33	9
+Mehmet Tatlı Bahçeşehir	Şelale Caddesi 19/1, Başakşehir	2868505	4107233	33	9
+Çilingoz Tatil Koyu	Yalıköy Sahil, Çatalca	2821997	4152304	31	9
+Getink Tattoo Studio	Jurnal Sk. No:8/1, Beyoğlu	2897379	4102959		9
+Grimm Tattoo Istanbul	Nergiz Sok. No:2, Beyoğlu	2897360	4102868		9
+Blink tattoo studio	Nakil Sk. 19/A, Kadıköy	2902740	4099355		9
+Mehmet Tatlı Koşuyolu	Elysium Elit Residence, Acıbadem Mah. Şeyh Galip Sok, Meydan No:2/A, Kadıköy	2903769	4100613	33	9
+Tatlıcı Safa Taksim	istiklal caddesi no : 164, Beyoğlu	2897542	4103027	33	9
+Freak Tattoo Studio	Türkali mh Ihlamurdere cd Ihlamur saray apartmanı D:B blok No:43 D:4, Beşiktaş	2900283	4104485		9
+Mehmet Tatlı Kuaför	Ömer Türkçakal Bulvarı, Eski Gölcük Yolu Üzeri, İzmit	2994573	4075316	33	9
+Mehmet Tatlı Trump	Kuştepe Mecidiyeköy Yolu Caddesi Trump Towers AVM No:12, Şişli	2899216	4106887	33	9
+Mehmet Tatli Etiler	Tepecik Yolu, Beşiktaş	2903310	4108602	33	9
+Orfe Tatil Köyü	Ersin Taranoğlu Cd. No:60, Döşemealtı	3059560	3698629	4	9
+Cedidiye Tatarlar Mosque	Yavuz Selim Cd. No:68, Meram	3248885	3786779	8	9
+Ozkarakas Tatil Koyu	Baraj Cd. No:280, Selçuklu	3238048	3794160	1	9
+Tatlıdil Etliekmek YAZIR	Özbahar Sk. No6, Selçuklu	3250947	3795952	1	9
+Amcabey Hatay Tatlilari	Atatürk Blv. No:108 D:c, Odunpazarı	3050207	3976501	33	9
+Hacı İsmailoğlu Tatlıcılık	Beşevler Silah, Dögol Caddesi 39B, Çankaya	3282982	3993274	33	9
+Tatlıpınar Pastane ve Kuruyemiş	Mut Caddesi Sebahattin Özer İş Merkezi No:1, Karaman	3322551	3717742	33	9
+Tatlıcı Köse 1964	Mücahitler Caddesi 303, Seyhan	3529154	3702356	33	9
+K'apça Gurme Tatlar	46008 SOK NO:18/B E BLOK, Seyhan	3525269	3698936	1	9
+Tatli Gonul Kardesler	Kuruköprü Sk. No:25, Seyhan	3532529	3698793	33	9
+Imamoglu tatlici köse	Mareşal Fevzi Çakmak Bulvarı 46, İmamoğlu	3566351	3725924	33	9
+Tatilbudur Gölbaşı Ofisi	Ankara Cd. No:106 D:A, Gölbaşı	3280658	3979267		9
+Tatilino Turizm Ankara	Atatürk Bulvarı 103/23-24 Kızılay, Çankaya	3285449	3991947		9
+Han Tattoo Studio	Çankaya, Meşrutiyet mahallesi, Karanfil Sk. No:40 D:5	3285546	3991632		9
+3x Tattoo Shop	Bahçelievler Mh. 7. Cd (Aşkabat Caddesi 72. Sk, 72. Sk. No:4/b, Çankaya	3282725	3992025		9
+Tatlıcı İrfan Usta	Faikbey Cd. No:127, Kars	4309912	4060704	33	9
+Gölköy Tatil Köyü	Kutalmış Oğlu Süleymanşah Caddesi 35C, İznik	2971006	4042218	4	9
+Tatpi Samsun Pidesi	Ataşehir, Ataşehir Bulvarı Atatürk Mah. Ata Blokları 3-1 No:31	2912079	4099230	1	9
+Cafe Tatlışık - Kartal	Atatürk Cd. No:63/c, Kartal	2919704	4091697	2	9
+Torosali Dondurma & Tatlı	Türbe Cd. No:25, Erenler	3040530	4075143	33	9
+Cansu Tatil Koyu	Maşukiye mahallesi Çiftlik Caddesi, Asmalı Sk. No:20, Sapanca	3015492	4070579	4	9
+Tatlıcı Ali Usta	Gazi Cd. NO:40/C, Çorum	3495741	4055101	33	9
+Tatlıses lahmacun izmit	Cumhuriyet Cd. No:78, İzmit	2992450	4076277	1	9
+Tatilya Sports Center	Bahçıvan Sk. No:60, Adapazarı	3039625	4078062	24	9
+Tatlısu Termal Otel	döngele mah, Onikişubat	3666578	3754850	24	9
+Çay Börek Tatlı	İsmet Karaokur Blv, Onikişubat	3689599	3758470	2	9
+Ayanikola Tatil Evleri	Devlet Sahil Yolu No:88, Ünye	3727729	4114452	4	9
+Armut Tattoo ve Piercing	Fevzi Çakmak Blv. 48/c, Şehitkamil	3736111	3706750		9
+Tatlıcı Zafer Usta	71016. Sk. No:1, Şahinbey	3738005	3704641	33	4
+Tataroğlu Can Reklam	Aydınlar Mah. M.Durdu Yerkinşekerci Bul, Şehitkamil	3740947	3708677		9
+Adiyaman Tatli Salonu	Adıyaman Merkez, Turgut Reis Mahallesi, 305. Sk	3827769	3776055	33	9
+ErkiliÇ TatİL SİTesİ	Yıldız Sokak 1, Sinop	3518651	4201685	4	9
+Tatli Dukkan Vakfikebir	Gülbahar Hatun Cd, Vakfıkebir	3927668	4104820		9
+Lokma Tatlı Dünyası	Vatan Caddesi 14A, Ortahisar	3969681	4098612	33	9
+Tatlım Pasta Cafe	Soya Cd. No:26, Altınordu	3792918	4097684	33	9
+Tatvan Seyir Terası	Yeşil Mezra Mahallesi Han Elmalı Yolu Caddesi Elmas sitesi üzeri, Tatvan	4231514	3848043	2	9
+King Pizza Tatvan	Sahil Mahallesi Cumhuriyet Caddesi Tatvan Yaşam AVM kat 2 no, D:201	4228652	3849636	1	9
+Tatvan Karaman Otel	Yeni Çarşı Cd. No:4, Tatvan	4228719	3849460	4	9
+Garanti Tatvan Şubesi	Cumhuriyet Caddesi 254, Tatvan	4228842	3849261	12	9
+Danzot Tatil Köyü	Aydın Köyü, Ardanuç	4209478	4104330	4	9
+Dergiz Tatil Köyü	Elmalı Mevkii No:11, Artvin	4187468	4119481	1	9
+S S Ormen Sahil Tatil Koyu	16. Sokak 3, Efeler	2628507	3835506	4	9
+Rumeli Köfte-Ciğer-Tatlı	Datça Eczanesi, İskele Mahallesi 86.Sokak, Ara Sokağı No:3	2768549	3672669	1	9
+Club DatÇA TatİL KÖYÜ	Hürriyet Caddesi 25, Datça	2769022	3673122	4	9
+Club Datca Tatil Koyu	Datça	2769172	3673201	4	4
+Kızlan Tatil Köyü Datça	Kızlan köyü, Datça	2769273	3677405		9
+Cleopatra INK Tattoo & Piercing	Yaşar Sobutay Bulvarı 351 B/A, Aksu	3088048	3685707		9
+Cleopatra Ink Tattoo Piercing	Şahabettin Bilgisu Cd. No:97, İzmit	2992713	4076201		9
+Cleopatra INK Tattoo Piercing	Kürşat Tüzmen Blv. Balta Konutları Altı 23/B, Şehitkamil	3733477	3707469		9
+Atgv Kundu Tatil Koyu	Merkez Özlü Köyü Tesisler Cad No:422, Aksu	3090201	3685510		9
+Cleopatra Ink Tattoo and Piercing	Liman Cd. No: B9-2/Z2, Manavgat	3138943	3676748		9
+Cleopatra Ink Tattoo and Piercing	1655. Sk Akkoza Koru K Blok D:2/F No:118, Esenyurt	2866891	4105872		9
+Cleopatra Ink Tattoo and Piercing	Vali Konağı Cd. No:77- A, Şişli	2899071	4105127		9
+Anamur Atalay Tatil Koyu	Güzelyurt mahallesi, Anamur	3285384	3606101	4	9
+Şoray 1 Tatil Sitesi	Mezitli	3450205	3672401	4	4
+Öz Tatvanlı Kardeşler Kasabı	212. Cadde No:184, Toroslar	3462876	3682441	33	9
+Gumuldur Lebedos Tatil Koyu	Lebedos Caddesi 1, Menderes	2700428	3806372	4	9
+Adaköy Bungalov Tatil Evleri	Bahçecik Boğazı Yolu Sokak 30, Kuşadası	2728166	3789259	4	9
+Stone Ink Tattoo and Piercing	6030. Sk. No:11/B, Karşıyaka	2710784	3846481		4
+Heramis Termal Tatil Sitesi	Kırdanoğlu Sok No: 4, Edremit	2683941	3956572	4	9
+Artemis Ören Tatil Köyü	Uğur Cd. No:2 No :2, Burhaniye	2693523	3949492	4	9
+Art Royal Tattoo and Piercing	Kıbrıs Şehitleri Cad Yumtaş Apt. No: 96, K: 1, D:, D:101, Konak	2714368	3843819		9
+Tatar Börekçisi Mehmet Usta	384. Sk. 52 B, Konak	2712723	3841140	1	4
+Magnezkoy Termal Tatil Koyu	Gümüşköy Köyü İç Yolu No:77, Germencik	2749047	3786190	4	9
+Think Art Tattoo Studio	2017. Sk. No:41 Kat:4, Efeler	2784148	3784407		9
+Tatlısu Aile Çay Bahçesi	Erdek	2792132	4040854	2	4
+Fistiǧin En Tatli Hali	Çorlu	2781717	4115167	33	4
+Black Mathilda Tattoo & Art	Kıral Apt, Kuzu Kestane Sk. No:2 D:6, Kadıköy	2902811	4098611		9
+HA ink Tattoo Studio	Güllü Sk. No:44/A, Gaziosmanpaşa	2891481	4106183		9
+Domino Tattoo & Piercing Stüdyo	Türk Telekom müdürlüğü yanı, 8/3 kat 1 Tüfekçioğlu İşhanı, Candoğan, Pamukkale	2908611	3777604		9
+Tatlı Media Reklam Ajansı	954. Sk. No:3, Pamukkale	2908706	3777057		4
+Tatar Belediyesi Hizmet Binası	Tatar Yolu, Sivaslı	2965368	3846090		9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3304360	3771793	4	9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3309911	3768346	4	9
+Diyarbakır Tatlı Salonu Aksaray	No:, Ankara Cd. No:9, Aksaray	3402651	3837039	33	9
+Murat Tatlı Beauty Center	Toros Cd, Seyhan	3533054	3700231	33	9
+Tatlıcı Köse Kozan Şubesi	Hasan Basri Demirci Blv, Kozan	3581454	3745874	33	9
+Ink Street Tattoo and Piercing	Tunus Cd No:57 D:6, Çankaya	3285874	3990789		9
+Think ink Tattoo Piercing	Bestekar Cd 66/7, Çankaya	3285917	3990840		9
+Diyar Burma Tatlıcısı - Erenköy	Şemsettin Günaltay Cd. 153/A, Kadıköy	2908276	4097248	33	9
+İmge Tattoo & Piercing Studio	Prof. Dr. Kemal Akgüder Cd. NO:38/A, Kadıköy	2910103	4096397		9
+Doga Tatil Koyu Sile	Ağva Caddesi 2, Şile	2962784	4115409	4	9
+Tarakli Termal Tatil Köyü	sakarya, Taraklı	3047886	4039974	4	9
+Lilyum Tatlı Cafe & Waffle	Şht. Hakan Turan Cd. 14/A, Keçiören	3286018	3999895	33	9
+TatlıPark NFK & Restoran Şube	50017. Sokak 36, Onikişubat	3688811	3759773	33	9
+Ibrahim Tatlises Muzik Muzesi	Harran Kapı Cd. No:136, Eyyübiye	3879270	3714422	21	9
+Tatvera Kahvalti Kunefe Kebap	Recep Tayyip Erdoğan Blv. No: 148, Haliliye	3881943	3716286	33	9
+Dilim pasta tatlı imalatı	Çamlıbel Sk, Akçaabat	3961250	4100931	2	9
+Mcora Tatil Köyü & Restorant		4095238	4116586		4
+Tatvan Grand İskender Hotel	Fuar Alanı İçi, Tatvan	4229737	3848682	4	9
+Kuveyt Türk Tatvan Şubesi	Cumhuriyet Cd. No: 158-160/B, Tatvan	4228420	3849746	12	9
+Bolulu Hasan Usta Süt Tatlıları	İnönü Cd. No: 573/B No: 573/B, Karabağlar	2709358	3839560	2	9
+Bolulu Hasan Usta Sut Tatlilari	853. Sk. No:13, Konak	2713153	3841879	1	4
+Bolulu Hasan Usta Süt Tatlıları	Sivas Blv. No:12/A D:18, Kocasinan	3549269	3872284	1	9
+Distress Call Tattoo Piercing Studio	Dibek Sk. No: 18/4, Çanakkale	2640300	4014881		9
+Pasta Punto Makarna Tatlı Kahve	10033 sokak No:7, Ayvalık	2669355	3931755	3	9
+Asaf Bey Tatlı Kahve Dondurma	Atatürk Blv. No:43 D:B, Ortaca	2864706	3683596	2	9
+Badem Tatilevi - Selimiye Köyü Marmaris	www.bademtatilevi.com, Marmaris	2810059	3670373	4	9
+Anteplioğlu Tatlı Dünyası - Fethiye Baklava	Atatürk Blv. No:40/A, Fethiye	2916118	3663588	33	9
+Aldo Özkaymak Patiseri Dondurma&Tatlı	25200. Sk. 89 A, Yenişehir	3458125	3678770	33	4
+Tattoo Black Cat Kusadasi Studio	Bar Street, No/ 9A, Kuşadası	2725827	3785858		9
+Bodrum,Bitez - Aktur Tatil Sitesi	Bodrum	2736669	3702405	4	4
+Altın Tat Pide Çorba Salonu	Yıldırım Beyazıt Cd. no 193a, Bornova	2719611	3844131	1	9
+Ali Yüksel Art Tattoo Studio	Üçkuyular Cd. no:7/c, Bodrum	2743552	3703326		9
+Osman Efendi Dondurma ve Tatlı Evi	Tire	2773509	3808748	33	4
+Tur-Şam Turgutlu Şam Tatlıcısı	Yorgancılar Sokak 2, Turgutlu	2770796	3849912	33	9
+Bigadiç Hera Termal Tatil Köyü	Hera Termal, Bigadiç	2809900	3941135	4	9
+Yıldız Saray Kebap Ve Tatlı Salonu	Fevzipaşa Cd. No:259, Fatih	2893943	4102636	1	9
+Bandırma Özen Börek ve Tatlı Evi	Körfez Cd. 4/A, Beykoz	2906701	4108307	33	9
+Konya Tatlıcak Abalıoglu yem Fabrikası	Konya, Karatay	3261286	3787384		9
+Çiftehan- Sarayhan Termal Tatil Köyü	Ulukışla	3476644	3751411	4	4
+Jolly Tur Adana Tatil Bul	Şehityüzbaşı, Bülent Angın Blv. Tamer Ap D:42/G, Seyhan	3531640	3701932		9
+Diyarbakır Tatlı Kebap Lahmacun Salonu	Mehmet Ali Yapıcı Blv. Köker apt altı no 28, Kırşehir	3416037	3914821	1	9
+Eylül Kuaför & Tattoo Victory Ankara	Selanik Caddesi 66, Çankaya	3285846	3991983		9
+Yalova dondurmacısı& Kervan Dondurma & Tatli	Cumhuriyet Cd. 112/B, Yalova	2927119	4065327	33	9
+Kervan Pide Borek Tatli Firini	Yalı Cad, Yalova	2927227	4065831	3	9
+Asaf Bey Tatli Kahve Cikolata	808 NOLU SOK NO:2, Adıyaman	3827471	3775962	2	9
+Gafulluk Tatil Koyu Bungalov and Cafe	Trabzon	4003432	4086511	4	4
+Ziraat Bankası Tatvan/Bitlis Şubesi	Sahil Mahallesi Cumhuriyet Bulvari No: 287 -291 13200 Tatvan Bitlis	4228534	3849674	12	9
+Meroli Ev Pansiyonu ve Yöresel Tatlar	Aralık köyü merkez mahalle, Borçka	4174115	4139971	1	9
+Tatt n Roll Tattoo ve Piercing Studio	Atatürk Cd. no:75/A, Datça	2768814	3672278		9
+Cleopatra Ink Tattoo and Piercing Lara Studio	Eski, Villa Ahu Apt, Lara Cd. No:161 D:2, Muratpaşa	3074299	3685630		9
+Büyük Erseven Levent Tatil Köyü Sahil	Semizkum, Silivri	2817238	4107485	31	9
+Yenikapı Surp Tateos Partoğomeos Ermeni Kilisesi	Alboyacılar Sokak 57, Fatih	2895141	4100336	9	9
+Antepli Beraat Tatli ve Cig Kofte Salonu	Karakolhane Cd. No:50/A, Kadıköy	2902934	4099540	1	9
+Cleopatra Ink Tattoo and Piercing Kanyon Studio	Büyükdere Cd. No:185, Şişli	2901121	4107821		9
+Cleopatra INK Tattoo and Piercing Cayyolu Studio	2432. Cd. No:97, Çankaya	3270462	3989548		4
+Bafra Salih Usta Dondurma Diyarı Tatlibaba	Hacızülfikar Sk. No:13, Bafra	3590742	4156810	33	9
+Tatlıcı Kenan Kahvaltı salonu - Restaurant - Kafe - pastane	Baklacı Sokak No:377, Alaşehir	2852930	3837342	1	9
+Cleopatra INK Tattoo & Piercing Bursa Özlüce Studio	Altınşehir Mahallesi A.Taner Kışlalı Bulvari Güleç Teras İş Merkezi, Bursa	2891510	4022652		9
+Cocuk Noroloji Klinigi Prof Dr Burak Tatli	Hakkı Yeten Caddesi 23, Şişli	2899719	4105622	6	9
+SAC ARASI künefe BAKLAVA KARAMANOGLU TATLIPARK dondurma SALEP	Karamanoğlu tatlipark sacarasi, Sac arasi, Mevlana Cd. 33 A, Karatay	3249902	3787265	33	9
+Tatildenince	Şair Eşref Blv. No:21, Konak	2713971	3842651		9
+Tatlıdil	Gelen Dost Sk. 22/A, Keçiören	3287796	3999443	1	9
+Tatilyerim.com.tr	İstiklal Caddesi 230/b, İlkadım	3634633	4127478		9
+Tunç Tattoo	reşat tabak işmerkezi, Cumhuriyet Blv. 37/26, Çanakkale	2640354	4014912		9
+Guler Tatlihanesi	Talatpaşa Cd. No: 45, Ayvalık	2669234	3931849	33	9
+Hayrabolu Tatlıcısı	Hasan Ali Yücel Meydanı, Çiçek Sk. no:2/6, Süleymanpaşa	2751471	4097754	2	9
+Belek Tattoo	Küçük Okudan Apart, 23. Sk. D:14, Serik	3105581	3686456		9
+Henrys Tattoo	İsmet Hilmi Balcı Cd. No:8, Alanya	3198947	3654522		9
+Carlos Tattoo	Kumköy Cd. 38/7, Manavgat	3135689	3680517		9
+Feniks Tattoo	Altınkum Mah. Karakol Cad, 5. Sk. No:2/C, Didim	2727761	3735640		9
+Tatoğlu Gıda	3502. Sk. 7/A, Tarsus	3489400	3691641	17	4
+İşidoğru Tatlıcılık	Caminur mahallesi Abdi İpekçi caddesi, ST.klisesi ilerisi Tarsus	3489821	3691291	33	9
+Atölye Tat	6436. Sk. No:84/A, Karşıyaka	2708726	3847342	1	4
+TatilBank Turizm	Gazi İlyas Cd, Edremit	2702187	3959319		9
+Tattoo Bar	1445. Sk. 7 A, Konak	2714170	3843553		4
+Bizim Tatlıcı	Abidin Balcı Sk. No:36, Biga	2727327	4024472	33	9
+Deep Tattoo	Cumhuriyet Cd. No:31, Bodrum	2743240	3703356		9
+Tattoo Cafe	İnönü Sk. no 4, Osmangazi	2905540	4018886	2	9
+Tatar Şevket	Plevne Sk. No:16/c, Nilüfer	2896635	4021667	1	9
+Mehmet Tatli	Barış Mahallesi Beylikdüzü 5M Migros AVM Mehmet tatli kuaför B/37	2865759	4100726	33	9
+Tatlises Çiğköfte	Cumhuriyet Caddesi 83E, Kütahya	2997943	3941794	3	9
+Tatlı Park	Ali Sezal Bulvarı No:2, Onikişubat	3687505	3756392	33	9
+Tatlı Park	Emniyet Müdürlüğü Karşısı, Dulkadiroğlu	3692226	3757484	33	9
+Tatlıoğulları Baklavacısı	Fatih Cd. No:19, Lüleburgaz	2735434	4140696	33	9
+Tatlıoğlu Dondurma	Çerkezköy Cd. No:10, Saray	2792039	4144027	33	9
+Tatsan Helva	7. Sokak, Kırklareli	2721567	4175631	33	9
+Tatar Restaurant	Tepe İlköğretim Okulu, Cumhuriyet Mahallesi Çağlayan Sokak Mülk, Çerkezköy	2802988	4126396	1	9
+Dreamer Tattoo	Zeytinlik mh Fişekhane cd, Halkçı Sk. No:26 D:3, Bakırköy	2887306	4097961		9
+Odyssesy Tattoo	Sakızgülü Sok. 4/B, Kadıköy	2902556	4098749		9
+Haseki Tatlıcısı	Ankara Cd. NO: 406 A İÇ KAPI, Pendik	2929899	4091372	33	9
+Tattoo Mix	Defterdar Yokuşu Sok. 45/1, Beyoğlu	2898233	4103057		9
+Tatlıses Lahmacun	Kurtuluş Cd. No:34/A, Şişli	2898354	4105160	1	9
+Tatlıses Kebap	Abdi İpekçi Cad Avrupa Konutları Tic. Merkezi. No:151A, Gaziosmanpaşa	2890220	4108708	1	9
+Tatlıses Kebap	İkbal Caddesi 23A, Ümraniye	2900150	4110041	1	9
+Tatbikat Cami	830. Sk. No:54, Gaziosmanpaşa	2890910	4108426	8	4
+Ortaköy Tattoo	Bestekar Ahmet Çağan Sk. No:12 D:b, Beşiktaş	2902213	4105352		9
+Tatvacilar Mosque	Mısır Çarşısı Sk. No:137, Kütahya	2997628	3941965	8	9
+Kırka Tatlıcısı	Mustafa Kemal Cd, Seyitgazi	3052798	3928629	33	9
+Yiğitbey Tatlıcısı	3160. Sk. No: 30, Çankaya	3265102	3986458	33	4
+Tatlıcı Kose	473, Kozan Cad, Yüreğir	3537154	3700584	33	9
+Tatlıcı Kose	Sinanpaşa Mah, Aladağ	3539494	3754602	2	9
+Tatlıcı Selim	75. Yıl Cumhuriyet Blv, Yüreğir	3533794	3698557	33	9
+Tatlıcı Zeki	Anadolu Lisesi Cd. Huzur Apt. Altı No. 8/A, Çukurova	3528632	3704962	33	9
+2Pac Tattoo	Ahmet Sapmaz Blv. hatice hanım apt no:34/A, Çukurova	3530064	3703170		9
+Ankara Tattoo	Aşkabat Cd. No:60 D:2, Çankaya	3282715	3991928		9
+Ranez Tattoo	Zafir İşmerkezi, Karanfil Sk. No:4/72, Çankaya	3285508	3991983		9
+Tat Nişasta San. Tic. A.Ş.	Ankara Cd. Hacı Sabancı Org.san.bölgesi No:14, Sarıçam	3562325	3697154		9
+Organik TAT	Altunsu mah kaplıca cad 104/B, Kaplıca Cd. No:104 D:B, Kozaklı	3485480	3921296	17	9
+Saray Tatlicisi	Osman Kavuncu Bulvarı 20A, Kocasinan	3548062	3872121	33	9
+Şark Tatlı	Cemal Gürsel Cad. No:98 D:C, Çankaya	3287721	3993197	33	9
+Sirius Tattoo	yeni, 1, 5103. Sk. No:41420, Çayırova	2936946	4081761		9
+Tatlan Pastaneleri	Hürriyet Cd. No:2, Başiskele	2990340	4071004	33	9
+Cebeci Tatilköyü	Cebeci, Kandıra	3025635	4119008	31	9
+Tat Makarna	1. Organize Sanayi Bölgesi Başpınar/Gaziantep/TÜRKİYE, Şehitkamil	3729351	3714366	33	9
+Aşçıbaşı Tatlı	Atatürk Caddesi 38C, Sivas	3701896	3974979	2	9
+Tatsen Pastanesi	Okullar Cd. 29/A, Altınordu	3788940	4097706	33	9
+Ilgar Tatil Sitesi	Ilgar Tatil Sitesi, Gelibolu	2649142	4027289	4	9
+Aral Tatil Ciftligi	Çayır Yol 2 Kilometre Aşıklar Çeşmesi Karşısı Bozcaada	2604539	3983447		9
+Saros Tatil Köyü	Vakıf Köyü, Abdürrahim	2625657	4061692	4	9
+Medic Tattoo and Piercing	Adnan Menderes cd no:92 z:5, Marmaris	2824304	3685546		9
+Karaincir Tatil Koyu	Datça	2779539	3676362	4	4
+Kayaköy Tatil Villaları	Belen Cad No:35, Fethiye	2908285	3658690		9
+Shadow Tattoo Ölüdeniz	226. Sk. 5/3, Fethiye	2912399	3654938		4
+Akdeniz Tatil Sitesi	1135 Sk, Manavgat	3138081	3679375	4	4
+Gözde Tatil Sitesi	Sahil Yolu Cd, Mersin	3281751	3603793	4	9
+TİSan TatİL KÖYÜ	Tisan Tatil Köyü, Silifke	3368241	3615920		9
+Asia Tatil Koyu	Kızılören Caddesi 99, Erdemli	3417936	3650571	4	9
+Şirinkent Tatil Köyü	Erdemli	3443624	3667636	4	4
+Tat Döner ve İskender	ABY Star, Zeytinli Cd Apt.No:13, Mezitli	3451214	3673746	1	9
+Side Ink Tattoo	Gündoğdu mahalllesi Fesleğenli Caddesi Haremdörtler Sitesi, No 8/1 b, Manavgat	3128701	3682055		9
+Cosmo Tattoo Side	Sarmaşık Sk. no: 31, Manavgat	3139281	3677377		9
+Gümüldür Tatil evi	6409. Sk. No:11, Menderes	2699162	3807233		4
+Hürpa Tatil Sitesi	Akyarlar Hürpa Tatil Sitesi, Bodrum	2726689	3697786	2	9
+Whiteking Tattoo Cafe	yarbay sabri erguden sok, mahallesi no:8/1, Bodrum	2740180	3703385		9
+Mercan Tattoo Piercing	Talatpaşa Blv no:55, Konak	2714461	3843568		9
+Skin Art Tattoo	Kıbrıs Şehitleri Cad, 1443 Sokak Kervan Pasajı No: 5/28, Konak	2714226	3843483		9
+Tatlıses Çiğköfte Biga	Çan Cd. No:70, Biga	2724247	4022298	1	9
+Kervan Dondurma Tatlı	Tabduk Emre Cd. No:36/A, Kula	2863948	3854351	33	9
+Tatlıcı Kenan Cadde	İstiklal Cad No:90/A, Sarıgöl	2868892	3824078	33	9
+Gültaşlar Kemalpaşa Tatlısı	Tatkavaklı Mahallesi Yalıntaş Caddesi (TATKAVAKLI CAD.) No:38, Mustafakemalpaşa	2836894	4003357	33	9
+Tarihi Bursa Tatlıcısı	Cumhuriyet Cd. No:174A, Osmangazi	2906092	4018608	33	9
+Biltur Tatil Sitesi	Vasfi Rıza Zobu Sok, Süleymanpaşa	2762242	4099145	4	9
+Armutlu Tatil Köyü	Armutlu	2878943	4051805	4	4

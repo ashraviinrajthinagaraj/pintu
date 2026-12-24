@@ -1,0 +1,401 @@
+#3_52_76 3_57_82 3_58_81 3_76_81 3_58_73 3_58_80 3_64_75 3_61_77 3_65_79 3_60_81 3_72_82 3_74_74 3_58_77 3_57_80 3_54_76 3_55_75 3_58_82 3_59_81 3_76_75 3_69_73 3_63_81 3_86_77 3_61_75 3_61_73 3_64_73 3_55_82 3_57_81 3_58_75 3_66_80 3_74_79 3_77_81 3_65_82 3_72_72 3_62_73 3_64_72 3_70_77 3_86_81 3_67_79 3_61_81 3_54_74 3_69_81 3_53_83 3_55_80 3_60_79 3_70_74 3_69_77 3_62_82 3_71_83 3_76_76 3_78_77 3_81_74 3_78_80 3_78_79 3_79_82 3_83_74 3_86_76 3_53_80 3_53_77 3_53_76 3_52_79 3_54_77 3_72_73 3_52_80 3_71_74 3_62_81 3_61_79 3_63_73 3_73_82 3_51_80 3_54_79 3_53_79 3_53_78 3_52_81 3_53_81 3_56_75 3_54_78 3_54_80 3_84_74 3_67_76 3_69_75 3_80_75 3_78_78 3_70_83 3_70_84 3_75_81 3_53_82 3_65_75 3_60_76 3_56_73 3_54_73 3_55_73 3_57_73 3_59_72 3_55_78 3_74_73 3_59_73 3_67_82 3_60_73 3_88_79 3_71_77 3_81_77 3_59_80 3_65_76 3_69_79 3_65_81 3_58_72 3_63_74 3_60_72 3_73_80 3_84_75 3_64_79 3_65_72 3_55_81 3_67_72 3_68_72 3_68_73 3_56_82 3_69_82 3_54_75 3_55_74 3_82_79 3_54_81 3_82_75 3_55_76 3_56_74 3_55_77 3_81_82 3_57_76 3_57_77 3_55_79 3_56_77 3_56_76 3_57_78 3_58_78 3_57_75 3_70_73 3_56_78 3_68_76 3_66_79 3_56_80 3_56_79 3_57_79 3_57_74 3_71_81 3_75_74 3_62_76 3_61_82 3_68_78 3_67_77 3_54_82 3_54_83 3_55_83 3_56_83 3_84_76 3_82_74 3_83_75 3_58_74 3_60_75 3_61_74 3_60_74 3_63_75 3_79_74 3_69_74 3_59_75 3_67_75 3_58_76 3_59_78 3_59_77 3_59_76 3_58_79 3_62_78 3_79_76 3_63_78 3_63_76 3_64_76 3_64_78 3_60_78 3_60_77 3_73_75 3_66_74 3_68_75 3_68_74 3_65_77 3_66_76 3_83_82 3_71_73 3_70_76 3_70_75 3_68_77 3_70_79 3_69_78 3_63_80 3_60_80 3_59_82 3_65_80 3_74_82 3_71_79 3_67_81 3_60_82 3_73_81 3_63_82 3_64_81 3_68_82 3_71_72 3_74_76 3_73_72 3_71_80 3_72_80 3_72_74 3_72_77 3_72_81 3_81_75 3_75_75 3_77_74 3_70_81 3_86_78 3_64_83 3_64_82 3_76_73 3_77_75 3_80_73 3_78_75 3_79_78 3_79_79 3_80_77 3_80_76 3_74_81 3_67_83 3_69_83 3_82_78 3_82_77 3_78_81 3_79_81 3_77_82 3_78_82 3_75_82 3_80_80 3_80_81 3_82_82 3_81_81 3_82_81 3_81_80 3_76_80 3_84_80 3_85_78 3_84_77 3_87_79 3_85_81 3_88_75 3_87_75 3_85_82
+Sim	Aşkabat Cd, Çankaya	3282640	3992155	33	9
+Simit Sarayi	2102. Sk. No: 1 -3 / A, Sultangazi	2886423	4109301	33	4
+Simit Sarayı	Dedepaşa Cd No:19, Pendik	2932374	4093810	33	9
+Simit Sarayı	Alpaslan Cd. No: 33/C, Giresun	3838263	4091634	33	9
+Simge Reklam	63. Cd. No: 94, Silopi	4246450	3724887		4
+Simsek Hotel	Fethiye	2911018	3665996	4	4
+Simitci Dünyasi	Erzincan Cd. No:8, Pendik	2926297	4087765	2	9
+San Simon Hotel	Çıralı Yolu no:92, Kemer	3047490	3640869	4	9
+Şimşek Döner	Kuşdili Cd. No:27, Kadıköy	2903106	4098976	3	9
+Galata Simitçisi	Mumhane Caddesi 47A, Beyoğlu	2897926	4102486	33	9
+Üsküp Simitpogaça	Atışalanı Cd. No:6, Bayrampaşa	2891064	4103877	33	9
+Şafak Simit	Çaybaşı Cd. No:22, Merkezefendi	2908514	3777526	33	9
+Şimşek Aspava	İzmir-2 Cd. No:34 No:8, Çankaya	3285117	3992135	1	9
+Şimşek Aspava	Sezenler Sk. 9/A, Çankaya	3285158	3992628	1	9
+Altın Simit	Susurluk Sk. No:7, Keçiören	3284148	3997216	2	9
+Simisso Hotel	Tophane Sk. no:2, İlkadım	3633491	4129080	4	9
+Simurg Evleri Olympos	Olympos Kilise Yakası Mevkii No:134, Kumluca	3044883	3638376	4	9
+Simply Vegan Market	Mustafa Kök Sitesi No:21, Muratpaşa	3076770	3685518	1	9
+Simge Balık restaurant	Mithatpaşa Cd. No:156, Güzelbahçe	2688740	3837743	1	9
+Tuğçe Simit Sarayı	Ankara Cd. No:237/B, Bornova	2720970	3845866	33	9
+Abdal Simit Fırını	5. Fırın Sokak Tuzpazarı Abdal Caddesi No:12, 12. Fırın Sk. No:2, Osmangazi	2906806	4018706	33	9
+Ekin Simit Evi	58. Bulvar Cd. No:114, Zeytinburnu	2890393	4098812	33	9
+Simge Düğün Salonları	Fatih Sultan Minberi Cd. No:98, Beyoğlu	2895871	4104909		9
+Yeni Başkent Simit	İstiklal Cd No:30, Korkuteli	3019530	3706280	33	9
+Hkg SİMetrİ MakİNe	FEVZİ ÇAKMAK MAHALLESİ ŞEHİT İBRAHİM BETİN CADDESİ NO:4J, Karatay	3258202	3794614		9
+Kurabiyem Simit Cafe	Angora Blv. No:140, Çankaya	3271622	3988602	2	9
+Renault Sima Çorum	İnönü Cd. No:180, Çorum	3492525	4053145	33	9
+Arslan Simsek Petrol	Gazi Mustafa Kemal Blv. no:165, İzmit	2996685	4076788	14	9
+Şimşek Sürücü Kursu	Dicle Cd. No:89, Ergani	3976852	3826713	10	9
+Aksam Simit Emek	Emek Mah. Ali Nadi Ünler Bulvarı, Üzeri No:27/C, Şehitkamil	3734937	3707508	33	9
+Ada Simit Sarayi	İsmet Paşa Cd. No:2, Altınordu	3788436	4098111	33	9
+Rize Şimal Avm	Müftü Mah, Rize	4053311	4102425		9
+Meshur Sariyer Borek Simitevi	40/a, Yener Ulusoy Blv, Muratpaşa	3070042	3689233	33	9
+Buldan Pide & Simit Evi	22.sokak no:33/A, Buldan	2882779	3804570	1	9
+Sancak Simit ve Fırın Cafe	509. Sk. No : 3A, Çankaya	3286370	3987487	33	4
+Şimşek Aspava Mithatpaşa Şube	Mithatpaşa Cd. 58/B, Çankaya	3285921	3991954	1	9
+Rıhtım Pasta Simit Cafe	Sultan Fatih Cd. No:31, Mamak	3292773	3989482	33	9
+Haci Arif Simsek Parki	Ümraniye	2909911	4101276	20	4
+Ayder Şimşir Butik Otel	Kaplıca Mah. Ayder Aşağı Ambarlık Mevkii, Çamlıhemşin	4109789	4095431	4	9
+Ziraat Bankası Simav/Kütahya Şubesi	4 Eylül Mahallesi Tevfik Fikret Caddesi No: 1 43500 Simav Kütahya	2897844	3908931	12	9
+Garanti BBVA ATM - Simav Şubesi	Kışla Cd No: 30/2, Simav	2897839	3908994	13	9
+Dr. Umut Şimşek Dental Clinic	Florya Cd. No:76 A Blok D:3/AB, Bakırköy	2879523	4098363	6	9
+ŞİMAL OTEL ( Alkolsüz Aile Oteli )	Karadeniz Cd. No:5/102, Rize	4052925	4102516	4	9
+Simple	Barbaros Cd. No:247, Marmaris	2827667	3685301		9
+Simitcim	Cumhuriyet Cd. 49A, Bağcılar	2882696	4103148	2	9
+Simitçi	Ankara Yolu Cd No:494, Yıldırım	2914062	4019185	33	9
+Simitchi	4701. Sk. No:10, Akdeniz	3462806	3679673	1	4
+Simitplus+	Saldır Şeyh Cd. No:1/41, Bodrum	2739849	3704173	2	9
+Simitasyon	Kıbrıs Şehitleri Caddesi 147, Osmangazi	2906049	4019553	33	9
+Simitbox	Beşyol Yanyolu 9/A, Küçükçekmece	2879563	4099524	33	9
+Simone	Kemeraltı Cd. No:25/A, Beyoğlu	2897824	4102594	1	9
+Simidçe	Kentplaza AVM - Simidce, Ataseven Cd. No:2, Selçuklu	3249391	3790530	33	9
+Simit Sarayı	Cahit Gündüz Caddesi 9, Fethiye	2911699	3662747	1	9
+Simit Sarayı	İstanbul Caddesi 481, Osmangazi	2906281	4018336	33	9
+Simit Sarayı	Atatürk Cd. No:1, Osmangazi	2906922	4018102	33	9
+Simit Sarayı	BARIŞ Mah. SAKARYA Cad.E5, YAN YOL NO:13, Beylikdüzü	2865713	4100839	33	9
+Simit Sarayı	Sultanahmet Cafe & Restaurant, Divanyolu Caddesi 25/A, Fatih	2897376	4100828	33	9
+Simit Sarayı	Rıhtım Cd. No: 16 / 1, Kadıköy	2902495	4099283	33	9
+Simit Sarayı	Vali Konağı Caddesi 99C, Şişli	2899155	4105150	1	9
+Simit Sarayı	Kule Cd. Kulesite Avm ZEMİN KAT NO:8/104, Selçuklu	3249360	3788937	33	9
+Simit Sarayı	608. Sk. 3/A, Afyonkarahisar	3055542	3875540	33	4
+Simit Sarayı	Karanfil Sk. No:10D, Çankaya	3285522	3991943	33	9
+Simit Sarayı	Viaport Marina, Şehitler Caddesi 17, Tuzla	2931653	4081651	33	9
+Simit Sarayı	Hükümet Caddesi 100, Gebze	2943767	4079722	33	9
+Simit Sarayi	Kayışdağı Cd. NO:60/A, Ataşehir	2911494	4097860	33	9
+Simit Sarayı	Dr.Nuri Bayar Cd No:26, Adapazarı	3039948	4077746	3	9
+Simit Sarayı	Çarşamba Cd. No: 52, Canik	3635373	4127691	33	9
+Simit Sarayı	M, Fevzi Çakmak Blv. SANKO PARK AVM, Şahinbey	3736255	3706337	33	9
+Simurg Inn	No:2, Ayvacık	2649375	3954390	4	4
+Simit Dünyası	İbrahim Gökçen Blv. No:36, Şehzadeler	2742763	3861370	33	9
+Simit Dünyası	Cumhuriyet Cd, Bandırma	2797111	4035509	33	9
+Simge Pastanesi	Atatürk Blv. No:116/B, Menderes	2709507	3802144	33	9
+Deniz simit	3805. Sk. No:44 D:b, Kepez	3065562	3690285	33	4
+Şimşek Gold	97. Sk. Belediye İş Hanı No:21, Fethiye	2911256	3662097	33	9
+Simitçi Dünyası	Karanfil Sk. No:28, Çankaya	3285523	3991768	2	9
+Çıtır Simit	Vatan Cd. No:8, Selçuklu	3248492	3787448	33	9
+BİZİM SİMİT	Tevfik Sağlam Caddesi 4, Maltepe	2886728	4099390	33	9
+Hotel Simsek	Akdeniz Cd. No:256, Finike	3016226	3630936	4	9
+Şima Otel	103. Sk. No:6, Kemer	3056324	3660254	4	4
+Simena Hotels	Sahil Cad. Çamyuva Kemer	3055853	3655078	4	9
+Simge Pansiyon	Çıralı, Kemer	3047337	3640448	4	9
+Cafe de Simit	Kızılsaray Mahallesi Yener Ulusoy Blv. Nelise Hatun Apt, D:18/C, Muratpaşa	3069751	3689141	2	9
+Simurg Temple	Tabakhane Sk, Muratpaşa	3070461	3688593		9
+Öz Şimşek	100. Sk, Aksu	3084616	3694751	1	4
+Simurg Akademi	Atatürk Bulvarı 26, Alanya	3199967	3654386	10	9
+Simurg Akademi	2576. Sk. No:5, Pamukkale	2908637	3775398	10	4
+Simit Durağı	Meter Plaza, Doğan Araslı Blv. No: 72, Esenyurt	2868789	4102080	2	9
+Simit Duragi	Fırat Cd. 1a, Selçuklu	3251607	3799413	33	9
+Simit Konağı	Aşık Veysel Cd. No:1, Küçükçekmece	2880377	4105942	33	9
+Şimal Cafe	Askerlik Şubesi Arkası, Bafra	3590847	4156815	2	9
+İstanbul Simit	Şarköy	2711688	4061132	33	4
+Şimal Otel	1472. Sk. No:2, Konak	2714503	3843980	4	4
+Simge Kuafor	Kızılay Ziya Gökalp Cad. Dilek Apt.no:16 Kat:2 No:4 Temel Zafer, Çankaya	3285735	3992107	33	9
+Simav Başdeğirmenler:	Başdeğirmenler Mevkii, Simav	2898873	3906325	1	9
+Simid-i Halka	Atatürk Blv. No:29, Nilüfer	2884225	4022749	33	9
+Simge Akü	Durak Arkası Sk. No:29, Karesi	2788989	3964945	33	9
+Simit-Çii	Sanayi Cd, Osmangazi	2895325	4025640	33	9
+SS The Simpsons	Kordonboyu Caddesi 89, Büyükçekmece	2859569	4101442	2	9
+Simit Tadında	Mareşal Fevzi Çakmak Cd. 17/A, Bahçelievler	2884520	4099396	1	9
+Simit Teknesi	akkuş apartmanı, Bağbaşı mahallesi şehit nevzat aslan bulvarı, 1079., Kırşehir	3415457	3914184	1	9
+Simsek Optik	Hacı Yakup Han, Hobyar Mh. Büyük Postane Cad, Sirkeci - Harem No:5/B, Fatih	2897486	4101419	33	9
+Pastane Şımarık	Mandıra Belediyesi, Babaeski	2710107	4135013	33	9
+Simit Meydanı	Bağcılar Cd. No:2, Güngören	2887016	4100685	33	9
+Simit Center	Fatih Cd. NO:82 / A, Arnavutköy	2874248	4118261	1	9
+Simit saray	Aksaray Cd. No:40, Fatih	2895392	4100732	1	9
+Hotel Simper	Kızıltaş Sk. No:59, Fatih	2895704	4100587	4	9
+Simit Salonu	Turgut Özal Millet Cd. Fındıkzade, Fatih	2894019	4101212	1	9
+Kadıköy Simit	İstanbul Avm Outlet, Söğütlüçeşme Caddesi 35, Kadıköy	2902789	4098957	2	9
+Simyacı Şarlo	Miralay Nazım Sk. No:20, Kadıköy	2902780	4098783		9
+Yücel Simit	Belediye Cd. No: 21/E, Eyüpsultan	2888446	4118009	33	9
+Simon-Kucher	Zincirlidere Caddesi, Şişli	2900806	4107148		9
+Simitçi Omar	Mehmet Akif Ersoy Bulvarı No:49/15, Korkuteli	3019994	3707016	33	9
+Saray Simit	Körfez	2974919	4077073	33	4
+Şımarık Patiler	Telgrafçı Hamdi Bey Cd. Oto Han D:3/e, Selçuklu	3249709	3788676	33	9
+Simit and Simit	Turgut Özal Blv. No:15, Gölbaşı	3271200	3981308	33	9
+Şimşek Aspava	Azerbaycan Cd. 19/A, Çankaya	3282605	3993005	1	9
+Bahçem Simit	Konya Yolu 5, Gölbaşı	3281127	3972581	1	9
+Zeynel1925simonbolivar	Simon Bolivar Cd, Abidin Daver Sk. No:2 D:A, Çankaya	3285616	3988350	1	9
+Simetri Estetik	Şht. Üst. Mustafa Şimşek Blv. No: 105 Alparslan Mah. Başyazıcıoğlu, Melikgazi	3551951	3872508		9
+Bektaş simit	Saraylar Cd. 78/A, Kartal	2916836	4091073	33	9
+Şimşek Plaza	Şebboy Cd. No:91, 16400, İnegöl	2950800	4008729		9
+Şimşek Tercüme	İnönü Cad./Turapoğlu Sok. Tiryakioğlu Apt.. 2/A Kozyatağı, Ataşehir	2909244	4098021		9
+Şimarık çorum	Aynalı Sk. No:7, Çorum	3495321	4054771	33	9
+Simre Otel	Hazeranlar Sk. No:44, Amasya	3582813	4065201	4	9
+İstiklâl Simit	İstiklal Cd. No:138, İzmit	2992923	4076442	2	9
+DeDe Simit	Erdemir Cd, Ereğli	3143272	4127554	33	9
+Akşam Simit	İncilipınar Mah. Nail Bilen Cad. No:6 Kantar İş Merkezi Altı, Şehitkamil	3736757	3707047	33	9
+Sabah Simitçisi	Adana Yolu Bulvarı No:152, Şehitkamil	3729790	3714319	33	9
+Kastamonu Simit	Saraçlar Sk. No:7 D:C, Kastamonu	3377608	4137765	33	9
+Salon Şimşek	Şht. Polis Aydın Güler Sk, Altınordu	3788508	4098203	2	9
+Simlarda Country Club	Shell Benzin İstasyonu, Karşısı, Ayvalık	2674415	3933531	4	9
+Simyon Geleneksel Meyhane	Alsancak Sk. No:36, Bozcaada	2607017	3983549		9
+Hotel Şimşek Edirne	Tıp Fakültesi Karşısı, D100, Edirne	2660942	4163695	4	9
+Simena Dental Clinic	Arapsuyu Caddesi Bina No: 8AAA No: 9, Konyaaltı	3065271	3687605	6	9
+Simitçi Mıstık Gallery	Tabakhane Sk, Muratpaşa	3070507	3688195	21	9
+Köfteci Osman Şimşek	3003. Sokak No:25/A, Aksu	3085273	3694761	1	9
+Ankara Simit Fırını	Celal Atik Cd. No:3, Alanya	3202456	3654317	33	9
+Simsek Kofte ve Piyaz	Dr. Baki Özpınar Cd. No:9, Serik	3110099	3691537	1	9
+İstanbul Simit Dünyası	Mithatpaşa Cd. No:11, Narlıdere	2702732	3839256	33	9
+Cumhuriyet Simit & Cafe	Kuşadası Arm Centr, Rıfat Arın Sokak 5	2726243	3785876	33	9
+Meşhur Ortakent Simitçisi	Atatürk Cd. No:58, Bodrum	2730109	3710416	33	9
+Simay Apart Otel	Şht. Uğur Öztop Cd. No:24, Bodrum	2734356	3712775	4	9
+Simge Bayan Kuaförü	Karaova mahallesi 8105 sokak mumcular pazar yeri caddesi, Bodrum	2766215	3710517	33	9
+Şahinler Simit Patisserie	Sadık İleri Blv. No:22, Torbalı	2735688	3815987	1	9
+Simple Cafe & Restaurant	Hürriyet Cd. No:6, Malkara	2690397	4089333	3	9
+Cıtır Simit Biga	Park Sk. No:2, Biga	2724249	4022604	33	9
+Hisar Lounge Simav	77. Sokak no:3, Simav	2897625	3908665	1	9
+Simav Nasuhağa Cami	4 Eylül Mah, Cumhuriyet Cad, Simav	2897873	3908836	8	9
+SİMav Otel Sena	Süleyman Sami Sokak 1, Simav	2897831	3908939	4	9
+Görükle Simit Dünyası	Atatürk Caddesi, Şaypa Market Yanı 69/2, Nilüfer	2884541	4022725	33	9
+Balıkesir Simya Koleji	Kırağlı Sk. No:9, Altıeylül	2788549	3964106	10	9
+Çıtır Simit Mudanya	Çıtır Simit, Pusula Cd. No:11, Mudanya	2891212	4035440	33	9
+Tarihi Bursa Simitçisi	Mustafa Sk. No:2 D:1, Osmangazi	2902273	4020166	33	9
+Liva Simit & Cafe	4. Tabak Sk. No:40, Osmangazi	2904561	4021078	2	9
+Simkur Emlak Hizmetleri	2131. Sk. No:9, Esenyurt	2866326	4101324		4
+Sevinç Simit Salonu	Halaskargazi Cd. No:118, Şişli	2898724	4105551	33	9
+Sevinç Simit Salonu	Ortaklar Cd. No:2, Şişli	2899527	4106568	33	9
+Kumyol Simit Evi	Kumyol Cd. No:60 C, Çorlu	2779804	4116029	33	9
+İstanbul Simit Sarayı	Atatürk Cd, Iğdır	4404584	3992292	33	9
+Has Simit Evi	Hürriyet Cd. No:1 D:g, Şahinbey	3738126	3706127	33	9
+Has Simit Evi	2008. Sk. No:13, Artuklu	4072292	3732361	33	4
+Has Simit Evi	Atatürk Blv. No:37, Batman	4112770	3788258	33	9
+Langa Simit Evi	58. Bulvar Cd. No:11 D:2, Zeytinburnu	2890392	4099329	1	9
+Nexx Simit Kafe	Pertevniyal Sk. No:12, Fatih	2895148	4100995	1	9
+Parlar Simit Cafe	Darülaceze Cd. Bilaş İş Merkezi D:33/E, Şişli	2897160	4106460	2	9
+İlla Simit Cafe	Fatih Bulvarı 35, Korkuteli	3020610	3706455	2	9
+Mete Şimşek Etiler	Aytar Caddesi 14, Beşiktaş	2901690	4107357	33	9
+Çıtır Simit Bucak	Turgut Reis Cd, Bucak	3058483	3745620	33	9
+Isparta Simitçi Dünyası	Atatürk Blv. 40/1, Isparta	3056062	3777476	33	9
+G.M.O. Simitçi Kafe	Silifke Sk. No:4, Çankaya	3267447	3987434	2	9
+Ereğli Simya Koleji	Ereğli	3406734	3751824	10	4
+Nevşehir Simya Koleji	Saklı Vadi Sokak 21, Nevşehir	3472525	3864495	11	9
+Simsoft Computer Technology	AR-GE Ofisleri, Üniversiteler Simsoft Odtü Teknokent SATGEB Ortak, Çankaya	3277208	3989359		9
+Sultan Simit Sarayı	Ziyabey Cd. No:20, Çankaya	3281750	3990915	2	9
+Tuna Simit Cafe	Barış Manço Cd. No:19 D:B, Çankaya	3281794	3990325	2	9
+Yeni Simidiye Cafe	Dikmen Caddesi 221, Çankaya	3283967	3988338	2	9
+Simit Tuna Cafe	Hoşdere Caddesi 47B, Çankaya	3284893	3989895	33	9
+Tuana Simitci Cafe	Kabil Cd. No:62/C, Çankaya	3282869	3988564	33	9
+Şimşek ASPAVA Olgunlar	Olgunlar Cd. 3 /A, Çankaya	3285609	3991508	1	9
+Simitcii CAFE Bistro	Rabindranath Tagore Cd. 64/A, Çankaya	3285703	3986784	2	9
+Gürsu Simitçi Dünyası	Şht. Cüneyt Yıldız Cd. no:102/A, Gürsu	2918728	4021354	2	9
+Simsir Dugun Salonu	Fahri Korutürk Cd. No:35, Kartal	2919443	4089822		9
+Simi sport studio	Barbaros Mahallesi Fesleğen sokak, Uphill Towers B blok kat:11, Ataşehir	2911133	4099565	24	9
+Şimşirlidere Alabalık Tesisleri	Abant Yolu 7. Km, Taşkesti	3110686	4057892	1	9
+Simit Sarayı Gölcük	ANIT PARK İÇİ, Cumhuriyet Cd. NO: 8-1, Gölcük	2982216	4072030	2	9
+Akyol Simit Cafe	Bağdat Cd, Sapanca	3020794	4069802	2	9
+Otel Sim Prestige	Atatürk Blv. No:42, Çankırı	3362008	4059974	4	9
+Çorum simitci dünyası	Gazi Cd. 58 C, Çorum	3495951	4055177	1	9
+İskenderun Simya Koleji	27. Sokak, Belen	3615046	3652835	10	9
+Simit Center Plus	19 Mayıs Blv. No:4, İlkadım	3633300	4128965	2	9
+Nehir Simit Cafe	Fatih Sultan Mehmet Cd. No:43, Niksar	3695261	4058984	2	9
+Fuat Simsek Ortaokulu	Akkent Mh, Şahinbey	3743201	3704136	10	9
+Simeranya Book & Coffee	İmam Efendi Blv. No:36, Elazığ	3918143	3866356	2	9
+Bellona - Simge Mobilya	Demokrasi Blv. No:50/B, Batman	4113498	3791792	33	9
+Simira Cafe and Restaurant	Ongan Sk, Yomra	3983824	4096559	2	9
+Meydan Şimşir Bungalov	Meydan Köyü Kapı, No: 14, Çamlıhemşin	4093066	4088896	2	9
+Has Simit Silopi	İpekyolu Blv. no:3/B, Silopi	4246802	3724721	33	9
+Simit Otesi Fırın and Cafe	33. Sk. 37 A, Konyaaltı	3060934	3684821	2	4
+Simge Optik Malzemeleri Ticaret	Güllük Cd. No:57 A, Muratpaşa	3069548	3688956	33	9
+Avsar Simit ve Unlu Mamulleri	Yunus Emre Cd. No:102, Muratpaşa	3072422	3689984	33	9
+Aslım Şimşek Köfte Piyaz	28108. Sokak No:2, Aksu	3084897	3694709	1	9
+Aksu Şimsek Köfteci İsa	Merkez, Serikten Antalyaya giderken Köprü altında sağda antalyadan, Aksu	3084903	3694784	1	9
+Simply Fine Hotel Alize	6. Sk. No 5, Alanya	3204641	3653006	4	4
+Sim Resim Müzik Kursu	yuvam apt, menderes caddesi, simsanat şirinyer no:145 kat:1 daire:1, Buca	2715932	3839074	10	9
+Şahin Simit Cafe Bistro	Metropolis Blv. No:109, Torbalı	2735177	3817825	33	9
+Şehit Hüseyin Şimşek Ortaokulu	İsmet Paşa Cd. No: 2/5, Alaşehir	2851021	3835271	10	9
+Simav Öğretmenevi ve ASO Müdürlüğü	Osman Bey Caddesi 49, Simav	2897518	3908882	4	9
+Simav Atatürk İlkokulu & Anaokulu	Cumhuriyet Caddesi 97, Simav	2897836	3909080	10	9
+Sarı Ekin Simit Sarayı	İstasyon Caddesi 35, Bakırköy	2882313	4095923	33	9
+Loca Simitcisi Cafe & Restaurant	Dalyan Sk, Küçükçekmece	2877102	4099063	2	9
+SİMİT Sarayi ÇOrlu OrİOn	Cumhuriyet Blv. No:4, Çorlu	2783416	4114991	33	9
+Has Simit Evi Okmeydanı	Ekin Sk. No:20, Beyoğlu	2896064	4105274	33	9
+Simit Sarayi Neva Outlet	Atatürk Blv NO:2/1, Sultangazi	2887187	4110633	33	9
+SİMİT Sarayi Levent Anit	Büyükdere Cd. No:148, Beşiktaş	2901469	4107657	33	9
+Maya Ekmek Simit Fırını	Tepecik Cd. no:39, Bucak	3059205	3746009	33	9
+GMO Simitçii Ümitköy Şubesi	1945. Cd. & 1947. Sk. No:4, Çankaya	3270578	3989651	33	4
+Can Kardeşler Simit Dünyası	Gazipaşa Blv. No:28, Seyhan	3532605	3700093	33	9
+Doç. Dr. Coşkun Şimşir	Yaşam Cd. Neorama iş merkezi no:13-A/77, Yenimahalle	3280518	3991278	6	9
+Korkmaz Şimşek Spor Merkezi	izmir cad, Sümer-1 Sk. 6/b, Çankaya	3285226	3992381	24	9
+Kayseri Simya Kurs Merkezi	Kocasinan	3548533	3872550	10	4
+Anıttepe Simit Cafe & Bistro	Spor Park Cd. No:6, Çankaya	3283928	3992107	2	9
+Simpaş Sigorta Darıca Şubesi	Tuzla Caddesi 180, Darıca	2937981	4077354		9
+Hacettepe Simit Cafe&Bistro	Hamamönü Meydanı, Fırın Sk. No:2, Altındağ	3286560	3993315	2	9
+Şimşek Fırın Ekmek Pasta	Alanaldı Cd. No: 7/A, Ataşehir	2911547	4096889	33	9
+Çıtır Simit Taner İlter	5101/2. Sk. No 2/A, Çayırova	2936763	4081726	1	4
+Hacı Baba Simit Dünyası	Cumhuriyet Cd. No:126, Merzifon	3546196	4087428	2	9
+Bilge Katmer & Simit Fırını	Kaptan Cd. No:1, Şahinbey	3740183	3705272	33	9
+Ordu Simit Tost Sarayı	Altınordu	3789011	4098355	33	4
+ŞİMal Avm Mondİ Home	Rize	4053304	4102366	33	4
+Öz Simit Sarayı Muş	Atatürk Blv, Muş	4149528	3873929	2	9
+İkram Simit Evi Cafe & Fırın	Atatürk Caddesi 402, Konak	2714676	3844010	33	9
+Yeni Genç Simitçilik Unlu Mamülleri	Turhan Alakent Caddesi 23, Alaşehir	2851734	3835221	33	9
+Simeks Medical Systems Sanayi ve Ticaret A.S.	Suna Sk. No:7, Beşiktaş	2903459	4107511		9
+Simurg Life Kilo Kontrol Merkezi	1408. Sk. No:1/A, Çankaya	3281983	3990760		4
+Simit Center Cafe Bistro Gimart	173. Sk, Yenimahalle	3276808	3994637	2	4
+Simsekdent Agiz ve Dis Sagligi Poliklinigi	Atatürk Caddesi 53A, Gebze	2942997	4079448	6	9
+Tarihi Beş Çeşmeler Simit Fırını	Beşçeşmeler Sk. No:12, Maltepe	2912909	4092207	33	9
+Ezgi Şimşek Nail Bar and Makeup	2048. Sk. No:1/D, Yenimahalle	3270816	3997035	33	4
+Ham Ham Pasta Simit Cafe	Hacıkadın, Bademlik Yolu Cd. No:30, Keçiören	3287408	4001218	33	9
+Düzce Fiat Simge Otomotiv Servis	114. Sokak 50B, Kaynaşlı	3124628	4079836	33	9
+Yeni Mahalle Samsun Simit Fırını	Yeni Mahallr, Atakum	3623771	4135194	1	9
+Girelli Şehit Mehmet Şimşek İlkokulu/Ortaokulu	Girelli Sokak, Alasehir	2856169	3824810		9
+Girelli Şehit Mehmet Şimşek İlkokulu/Ortaokulu	Girelli Sokak, Alasehir	2857797	3824853		9
+Simav Özel Eğitim Uygulama Okulu Müdürlüğü	Çavdır Mh.Şehitler Bulvarı No: 222, Simav	2896025	3909334	10	9
+Simav Cavdır Mahallesi Kır Dugun Salonu	İkipinar Cad, Simav	2895761	3909265		9
+KIS Keep It Simple Rotisserie and Bar	Tuncay Artun Cd. NO: 139, Sarıyer	2904065	4111044	1	9
+Simav Ibn-i Sina Mesleki ve Teknik Anadolu Lisesi	Hisarardı Mahallesi Hisarardı 1 Sokak No : 2 İç Kapı : 2, Simav	2896827	3908695	10	9
+Simav Doç. Dr. İsmail Karakuyu Devlet Hastanesi	Yeni Mahalle, Doktor Naci Eren Caddesi No:1, Simav	2898981	3909237	5	9
+Karşıyaka Hikmet Şimşek Sanat Merkezi - Hikmet Simsek Concert Hall	6445. Sokak 23, Karşıyaka	2708895	3846786		9
+Simitçim	Menteşe Sk. No:2/C, Kaş	2963903	3620012	1	9
+Simitçim	Muammer Aksoy Blv. No:66/A, Fethiye	2913070	3663382	33	9
+Simitx	Altınordu	3792920	4097917	33	4
+Simit Sarayı	İstanbul Cd. No:487, Osmangazi	2905478	4026719	33	9
+Simit Sarayı	212 İstanbul Power Outlet, Taşocağı Yolu Caddesi 5, Bağcılar	2881088	4104839	2	9
+Simit Sarayı	Paşa Cd No:3 D:1, Bayrampaşa	2889610	4104779	33	9
+Simit Sarayı	Nakipoğlu Caddesi 20A, Gediz	2939629	3898723	33	9
+Simit Sarayı	Sanayi Mahallesi, Pendik	2931856	4090599	1	9
+Ayvalık Simitçisi	Fotoğrafçılar Ar, Ayvalık	2669252	3931817	33	9
+Geyikli Simitçisi	Kula Cd. No:13, Ezine	2620567	3980388	33	9
+Simge Pastanesi	Atatürk Blv. No:60, Nazilli	2833049	3791840	33	9
+Şımarık Döner	Sancak Cd. No:9 H Blok 1, Çorlu	2784513	4115294	3	9
+Şimşek Otomotiv	505. Sk. No:7, Osmangazi	2906081	4023264	33	4
+Simitçi Dünyası	Bozyel Cad No:44/1A, Iğdır	4404370	3992042	3	9
+Çıtır Simit	Kasım Paşa Cd, Serdivan	3035553	4077522	33	9
+Simay Çiçekçilik	100. Yıl caddesi, 151. Sk. No:36, Muratpaşa	3069243	3689079	33	9
+Kuzine Simit	Güllük Cd, Muratpaşa	3069457	3689160	33	9
+Çıtırr Simit	Çetin Emeç Cd. No:64, Manavgat	3143757	3678209	33	9
+Simgem Anaokulu	233. Sk. No:16, Menderes	2712798	3826128	10	4
+Simel Kuaför	Kozağaç Mah, 222 Sk, Gazeteci Yazar İsmail Sivri Blv No:43, Buca	2717423	3837954	33	9
+Simyazen Zeytincilik	Yaya Mah. Atatürk Cad. Sabri Nizamoğlu Parkı Yanı No:4, Gömeç	2683271	3938179	33	9
+Simge Kiraathanesi	Kıbrıs Şehitleri Cd. No:196, Biga	2726926	4024103	2	9
+Şimşir Çiftliği	2. İğde Sokak 60, Osmangazi	2901629	4017769	1	9
+Simav Belediyesi	Belediye Meydanı No:1, Simav	2897775	3908691		9
+Üsküdar Simitçisi	Dumlupınar Mahallesi Gelibolu Caddesi 44 A Blok, No.10/AD, Nilüfer	2884752	4022114	33	9
+Ankara Simitcisi	Sanatoryum Caddesi 99, Keçiören	3285960	3998027	1	9
+Sokak Simit'i	Değirmenbahçe Cd. No: 34 Giriş Kat, Bahçelievler	2881697	4101115	2	9
+Simit Teknesi	Bankalar Cad, Aksaray	3402196	3827116	33	9
+Simgekent Konakları	Yenimahalle, 1 Kasım Caddesi, Şht. Bahattin Erişken Sokagi No: 2-4-6, Silivri	2826287	4108250	4	9
+Simon Hotel	Nane Sk. No:3, Beyoğlu	2898092	4103589	4	9
+Oto Simsek	Bahçe Sk. No:3, Gaziosmanpaşa	2891136	4105595	33	9
+Doğan simit	Esenlerli Sk. No:19, Meram	3249903	3787018	33	9
+Sima Silver	Mevlana Cd. Turistik çarşı no:54-B, Karatay	3250218	3787103	33	9
+Çatlak simit	1737. Sk, Isparta	3055329	3776534	33	4
+Simit time	İsmet Paşa Cd, Karaman	3321662	3718295	33	9
+Şimşekler karbüratör	55031. Sk, Seyhan	3529455	3699476	27	4
+Sima Optik	Atatürk Bulvarı 97, Çankaya	3285382	3992160	33	9
+Olgunlar Simitçisi	Olgunlar Cd. 28/C, Çankaya	3285793	3991502	33	9
+Sim Aksesuar Ltd.	Şenkal Sk, Altındağ	3289965	3995880	33	9
+Simit Zamanı	115/A, Talatpaşa Blv, Altındağ	3286828	3993353	33	9
+Simtes Elektrik	1424. Sk. No:12, Yenimahalle	3274341	3998577		4
+Hyundai Simge	Şht. Ömer Halisdemir Blv No:4, Ereğli	3142985	4127451	33	9
+Akşam Simit	Kürşat Tüzmen Blv. No:4, Şehitkamil	3733720	3707402	33	9
+Altınçim Simit	Ahmet Apaydın Cd, Şahinbey	3736390	3706234	33	9
+Simar Cafe	Kale girişi, Küçük Liman Cd. 22/24, Amasra	3238564	4174918	3	9
+Simitçi World	Yüksekova	4427923	3757183	33	4
+Sim Halı Çanakkale	Atatürk Cd. No:206, Çanakkale	2640821	4013827	33	9
+Ümit Simit Evi	Turgut Özal Sk, Çanakkale	2639197	4009634	33	9
+Başkent Simit Fırını	45, 470. Sk, Konyaaltı	3063896	3686782	33	4
+Simena Villaları Camyuva	Ayıs Turızm, Akdeniz Bulvarı 33, Konyaaltı	3055754	3655179	4	9
+Özel SİMGE Ortaokulu	2618. Sk. No:9, Kepez	3069067	3691528	10	4
+Meram Çıtır Simit	10758. Sokak 2, Karatay	3252299	3791654	1	9
+Ankara Simit Fırını	Kabristan Cd. No:17, Alaplı	3138941	4117833	33	9
+Osmanlı Simit Sarayı	Güzeloluk Cd. No:36, Erdemli	3430021	3660295	33	9
+Ahmet Şimşek İlkokulu	Mah 6102. Sokak No:4, Akdeniz	3465603	3681814	10	9
+Kırıntı Simit Kafe	Kemer Bulvari No:4, Manavgat	3140129	3678783	33	9
+Ankara Simit Evi	hastane cad, Manavgat	3145531	3678822	33	9
+Simgem Gündüz Bakımevi	233. Sk. 16/A, Menderes	2712799	3826119	10	4
+Meşhur Ortakent Simitçisi	Hacı Yeri Cd, Bodrum	2726767	3709391	2	9
+Tarsus Simit Dünyası	Cengiz Topel Cd. No:5, Tarsus	3489249	3691649	33	9
+Tuğçe Simit Sarayı	Ord. Prof. Ekrem Akurgal Cd. No:18/B, Bayraklı	2716537	3846388	33	9
+Tuğçe Simit Fırını	269. Sk. No:30, Bayraklı	2719423	3845701	33	4
+Şimşek Agora Meyhanesi	Tepecik mahallesi, Efeler	2787418	3782419		9
+Mert Simit Sarayı	649/7. Sk. 24/A, Buca	2714283	3836829	33	4
+Vodafone Şimşek İletişim	Hükümet Cd. No:2, Ahmetli	2793794	3851651	33	9
+Düzce Simit Fırını	20. Sk. No:12, Gönen	2765179	4010663	33	4
+Ayşavkı Simit Bahçe	Bigadiç Cd, Altıeylül	2788081	3964101	33	9
+Simav Hükümet Konağı	Simav	2897887	3909229		4
+Simav İlçe Müftülüğü	Fatıh Oren, Kışla Caddesi 5, Simav	2897853	3909132		9
+Simav Muradınlar Mahallesi	Muradınlar Mahallesi, Simav	2902167	3910747		9
+Simya Kurs Merkezi	Salih Tozan Cd. no:4/6, Karesi	2788433	3964685	10	9
+Sima Yapı ve Gayrimenkul	1941. Sk No:2, Esenyurt	2866224	4101374		4
+ŞimşekEGE Etiket Ve Matbaacılık. Ltd. Şti	148. Sokak 5, Esenyurt	2868357	4101299	4	9
+Tarihi İstanbul Simitçisi	Güfte Sokak 18, Esenyurt	2864413	4104121	33	9
+Beka Simit Evi	Atatürk Cd, Silivri	2824380	4107292	33	9
+Simpaş Sigorta Çerkezköy	Gazi Mustafa Kemalpaşa Mahallesi fikret aksoy işmerkezi Gazi Mustafa, Çerkezköy	2800046	4128703		9
+Kıyıköy Simge Otel	Vize Kıyıköy Yolu No:23	2808720	4163277	4	9
+Simge Düğün Salonu	Nuripaşa Mahallesi. merv caddesi, 235. Sk. no:1/A, Zeytinburnu	2890274	4098830		9
+Nuova Simonelli Turkey	Turan Sokak 21, Kağıthane	2900235	4109245	33	9
+Dostlar Simit Evi	Aziziye Cd. No:1, Karatay	3250159	3787354	33	9
+~Şehzade Simit Sarayı~	Uzunoluk Mah, Korkuteli	3020326	3708195	33	9
+Simge Mobilya Mağazaları	Mobilyacılar Sok, Uşak	2941228	3867874	33	9
+Kıtır simit evi	ikonia is merkezi, Sultan Cd D:29 /D, Selçuklu	3250865	3795684	33	9
+Dikilitaş Simit Sarayı	Barbaros Cd. No:264 D:A, Uşak	2938546	3867749	2	9
+Simav Söğüt Köyü	Söğüt Köyü	2908070	3912547	32	9
+Akşehir Çıtır Simit	No:, İnönü Cd. No:9/C, Akşehir	3141346	3835809	33	9
+Savarona Simit Fırını	2494/3. Sk. No:8, Çankaya	3270165	3989319	33	4
+Simit Teknesi kültürpark	şehitpolisbayal caddesi 20/2 A, Aksaray	3401050	3837004	33	9
+Simitçi Dünyası Sincan	Vatan Cd. 6/128, Sincan	3257980	3996440	33	9
+Çıtır Simit Elvankent	14 Cadde, Etimesgut	3261442	3995575	33	9
+Kayseri Simya Koleji	Çetiner Sk. No:24, Melikgazi	3548818	3870599	10	9
+Simge Çiçek Evi	Deliklitaş Cd. No:7/A, Melikgazi	3549492	3871252	33	9
+Tuna Simit Cafe	Şenol Cd. 34/A, Yenimahalle	3281441	3994267	2	9
+Paşam Simit Cafe	Tıp Fakültesi Cd. No:69, Mamak	3288624	3993078	2	9
+Anka simit kafe	Bayındır-2 Sk. 52a, Çankaya	3285868	3991888	2	9
+Tunalı Simit Center	&, Abay Kunanbay Caddesi, Tunalı Hilmi Cd, Çankaya	3286080	3990408	33	9
+Kesimal Simit Ustasi	Ziya Gökalp Cd. No:8, Çankaya	3285561	3992076	33	9
+Clinical Yavuz Şimşek	615. Cadde Genç 71 Plaza No:6 Ofis no:3, Kırıkkale	3350611	3984524		9
+Cevizli Simit Cafe	Çınar Cd. No:27, Kartal	2916180	4090948	1	9
+Esat Simit Center	Esat Cd. 77/A, Çankaya	3286248	3991012	33	9
+Kardelen Simit Dünyası	Aydınlıkevler Çevreli Caddesi No:60:D, Altındağ	3287765	3996221	2	9
+ŞİMŞEKLER PETROL/GEBZE	ARAPÇEŞME MAH.BAĞDAT CAD. NO: 755 000000 GEBZE / KOCAELİ	2945556	4081087	13	9
+Simitçi Dünyası Taşdelen	Sultan Murat Cd. No:4, Çekmeköy	2922871	4103022	2	9
+Bulvar Simit Fırını	Atatürk Blv. No:92, Gölcük	2981843	4071661	33	9
+Simya Spor Kulübü	Göksu Prestij Konutları, Malazgirt 1071. Cd. No:26, Etimesgut	3265446	3998829	24	9
+İzmit Simit Fırını	Ankara Cd. No:137 D:A, Kartepe	3002282	4075325	1	9
+Derbent Simit Fırını	Ahmet Lütfü Arat Blv. No:9, Kartepe	3011516	4070812	33	9
+Simple Chocolate and Breakfast	Gazze Cd. No:21B D:I, Keçiören	3281986	3997135	33	9
+Cemre simit kafe	Şht. Pilot Fatih Korçam Cd 30/A, Altındağ	3288707	3997251	33	9
+İzmit Simit Firin	Cumhuriyet Cd. No:120, İzmit	2992879	4076342	2	9
+İskenderun Simya Koleji	Simya Koleji, 331.Sokak No:4-4/1, Belen	3614795	3652108	11	9
+Maya'm Simit Cafe	Hatay Cd. No:143, Antakya	3619978	3633350	33	9
+Simitçim Tutkun Kardesler	Ali Gaffar Okkan Cd. no:45-A, Atakum	3624279	4134175	33	9
+Zaman simit fırını	Trabzon Blv. No:83, Dulkadiroğlu	3693433	3757415	33	9
+Simya Koleji Gaziantep	Şehitkamil	3731557	3704739	10	4
+Samsun Simit Center	Erek Cd. No:19, Erbaa	3657340	4067196	33	9
+Toki Simit Sarayı	9127. Sokak, Kızıltepe	4062326	3722894	2	9
+Simdo Dondurma ve Baklava	Kooperatifler Mah. Gevran Cad. Günaydın Apt Altı, No:13/C, Yenişehir	4021905	3792101	33	9
+Grand Simay Hotel	Halitpaşa Mahallesi No: 53, Fevzi Paşa Cd. Grand Simay Hotel No:53, Erzincan	3948233	3974702	4	9
+Sim-Er Hotel	Kars	4308945	4060315	4	4
+Van Simya Koleji	Menekşe Sk. NO:12, Edremit	4335386	3847882	10	9
+Simeks Diş Ticaret Ve Pazltdşti	hamidiye köy, Uzunköprü	2665994	4115111		9
+Prof. Dr. Mehmet Şimşek	gökhan iş merkezi, Metin Kasapoğlu Cd. blok k.1, Muratpaşa	3071978	3687100		9
+Kale Ekmek ve Simit Fırını	Kızkalesi Kasabası Merkez Mahallesi Silifke Caddesi No:41/A, Erdemli	3414287	3646248	33	9
+Şimşek Köfte Piyaz Manavgat	Zübeyde Hanım Cd. No:23, Manavgat	3145708	3678370	1	9
+Şimşek İç ve Dış Ticaret A.Ş.	3/16. Sk. No:1, Buca	2719012	3838295	33	4
+Şahin Simit Cafe Bistro	3532. Sk, Torbalı	2734987	3814973	2	4
+Sposa Liva By Şimal Şimşek	1342. Sk. No:8, Konak	2713374	3842491	33	4
+Simit Sarayı Güre Mahalle	Çanakkale asfaltı 53 evler yanı, Edremit	2690613	3958545	33	9
+Erdem Simit & Unlu Mamulleri	Çevre Yolu Caddesi 1, Karesi	2788301	3966811	33	9
+Faran Turizm Simav Şubesi	Kayacan Caddesi 12B, Simav	2897417	3908692		9
+Simav Ramada Resort İnşaatı	Simav Eynal Kaplıcaları	2901649	3912847	4	9
+19 Mayıs Ortaokulu Simav	Muradınlar Mah. Prof. Dr. Güner Önce Cad. TOKİ Evleri, Simav	2901322	3911985	10	9
+DPÜ Simav Teknoloji Fakültesi	DPÜ Simav Dr. İbrahim Naci Eren Yerleşkesi	2901769	3911218	10	9
+Simge VIP Kurs Merkezi	İzmir Yolu Cd No:164 D:5, Nilüfer	2897008	4021267	10	9
+Grano Fırın pasta simit	Grano Fırın, Fakülte Cd. no:19, Osmangazi	2900505	4021767	33	9
+Simge Cam Balkon Sistemleri	Karlık Cd. No:33/A, Süleymanpaşa	2752515	4098082		9
+A&C Şimşek Oto Kuaför	Dumlupınar Cd. No:8 Acsimsekotokuaför, Kapaklı	2797780	4132671		9
+Boğazın Kırmızı Şimşekleri Derneği	Kurabiye Sk. 18-3, Beyoğlu	2898226	4103647		9
+Magic Kuaför Murat Şimşek	Bahçeler Sokağı No:18 İş Merkezi, Şişli	2899412	4106444	33	9
+Sarıyer Simit Ve Börek Salonu	Hoca Ahmet Yesevi Blv, Bucak	3059196	3745748	33	9
+Sedat Simavi Middle School	İbrahim Paşa Cd. No:5, Beykoz	2907009	4109814	10	9
+Simsek Insaat Eftelya Sitesi	Muradiye Mah, Meram	3248433	3785120	4	9
+Çıtır Simit Eski Garaj	Furgandede Cad, Karatay	3250019	3786636	1	9
+Tasbasi Palmiye Simit Evi	Köprübaşı Cd. No:82, Odunpazarı	3051830	3977340	33	9
+Şimşekli Tarım Ürünleri Ltd.Şti.	Karapınar	3350058	3771626		4
+Şimşek Otomotiv Ağır Vasıta	Aksaray Nevşehir Yolu 7. Km, Boğaz	3464658	3856573	33	9
+Tadim Simit Cafe and Pasta	Kazım Karabekir Cd. No:7 30, Altındağ	3284576	3994394	2	9
+Simitci Dunyası Tunalı Hilmi	Büklüm Caddesi 54A, Çankaya	3286152	3990770	33	9
+Tuna Simit Cafe Etlik	Bağcı Cd. 19/B, Keçiören	3283231	3998375	2	9
+Ay Simge Surucu Kursu	Atapark Cd. No:1, Keçiören	3285038	4000865	10	9

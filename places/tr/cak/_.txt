@@ -1,0 +1,401 @@
+#3_53_80 3_70_83 3_61_75 3_52_76 3_57_82 3_58_82 3_53_77 3_59_72 3_53_76 3_53_79 3_53_81 3_54_75 3_55_82 3_69_79 3_58_78 3_52_80 3_54_76 3_62_82 3_53_78 3_52_79 3_52_78 3_52_81 3_72_73 3_59_81 3_74_76 3_55_79 3_53_83 3_62_81 3_54_74 3_71_80 3_53_82 3_55_80 3_64_72 3_57_76 3_54_77 3_61_79 3_55_75 3_60_81 3_62_76 3_55_76 3_72_72 3_58_81 3_54_80 3_59_82 3_56_73 3_55_78 3_60_79 3_57_73 3_57_77 3_55_73 3_55_83 3_69_76 3_69_77 3_61_73 3_58_73 3_58_72 3_60_73 3_60_72 3_68_83 3_79_81 3_65_79 3_72_82 3_57_81 3_73_75 3_62_73 3_63_73 3_65_72 3_64_73 3_66_73 3_65_73 3_67_72 3_64_79 3_68_72 3_68_73 3_69_73 3_70_81 3_73_74 3_76_75 3_58_80 3_79_82 3_76_81 3_70_73 3_78_82 3_75_74 3_74_82 3_85_80 3_70_79 3_78_77 3_86_76 3_77_74 3_54_79 3_54_78 3_56_82 3_80_75 3_57_80 3_75_73 3_73_81 3_73_80 3_71_74 3_71_77 3_82_76 3_72_74 3_63_81 3_55_74 3_61_81 3_55_77 3_56_74 3_56_75 3_54_82 3_56_76 3_73_82 3_54_81 3_74_74 3_57_78 3_57_75 3_56_78 3_56_79 3_56_80 3_57_79 3_57_74 3_55_81 3_58_75 3_70_77 3_59_76 3_71_81 3_71_83 3_56_83 3_54_83 3_81_82 3_58_74 3_60_74 3_61_74 3_63_74 3_63_75 3_64_75 3_70_74 3_65_75 3_58_77 3_60_76 3_59_78 3_58_79 3_62_77 3_61_77 3_62_78 3_63_76 3_86_79 3_65_80 3_63_79 3_60_78 3_60_77 3_65_76 3_66_74 3_68_75 3_68_74 3_69_74 3_78_81 3_68_76 3_69_75 3_67_77 3_67_81 3_66_79 3_70_76 3_78_75 3_68_77 3_68_78 3_67_78 3_65_82 3_71_82 3_67_79 3_68_79 3_59_80 3_75_82 3_60_80 3_64_80 3_60_82 3_69_80 3_69_81 3_61_82 3_75_81 3_63_82 3_64_82 3_66_81 3_73_72 3_72_80 3_72_78 3_72_81 3_72_75 3_73_79 3_74_79 3_74_81 3_64_83 3_66_83 3_76_73 3_76_78 3_76_76 3_75_75 3_76_74 3_76_77 3_77_75 3_79_74 3_78_73 3_81_74 3_77_76 3_77_77 3_78_79 3_79_79 3_81_75 3_67_83 3_69_83 3_70_84 3_69_82 3_70_82 3_80_77 3_77_80 3_77_81 3_78_80 3_77_82 3_80_79 3_80_81 3_80_82 3_81_80 3_76_80 3_82_74 3_83_75 3_82_77 3_82_79 3_84_75 3_83_79 3_84_80 3_84_78 3_86_77 3_86_80 3_88_79 3_86_81 3_83_82 3_85_81 3_84_82 3_85_82 3_83_81
+Cakirsound	Ateş Apt, 52023. Sk. D:8A, Mezitli	3452480	3674810	33	9
+Çakılkeyf	Turgut Özal Blv. No:135, Maltepe	2911625	4093461		9
+Çakıl Pansiyon	İnecik Mah. Kaynarpınar Beldesi, No:116, Karaburun	2656857	3856062	4	9
+Çakır Şarapçılık	8036. Sokak 54, Urla	2675226	3827089		9
+Cakmak Market	Atatürk Cd. No:71, Dörtyol	3623057	3683690	17	9
+Çakır Okulları	Lefkoşe Cd. No:64/1, Nilüfer	2899145	4020406	10	9
+Çakallı Menemencisi	Ortaköy Merkez Avrupa Otoyolu 56. Km metro dinlenme tesisleri içi, Silivri	2837155	4108421	1	9
+Cake Factory	Ülkü Sk. No:13/1, Bakırköy	2887390	4098876	2	9
+Ozcan Cakmakcioglu	Vali Konağı Cd. Atabey Apt No:81/3, Şişli	2899085	4105134	6	9
+Çakabey Hotel	Demirci Sk. no:1E, Uşak	2940400	3867844	4	9
+Çakıl Meyhane	Prof. Ali Nihat Tarlan Caddesi 1, Kadıköy	2909264	4095415	1	9
+Škoda Çakıroğlu	Atatürk Caddesi 184, Sultanbeyli	2928078	4096077	33	9
+Hyundai Çakırlar	Mevkii, Yomra	3984185	4096260	33	9
+Narlıkuyu Cakıl Restaurant	"Cennet Cehennem yolu, Narlîkuyu", Silifke	3410542	3644762	1	9
+Loccake Cafe & Cakes	1440. Sk. 20B, Konak	2714415	3843590	2	4
+Pavlova Bakery&Cake	1593/1. Sk. NO:6/D, Bayraklı	2718167	3845172	33	4
+Çakıbey Etliekmek & Izgara	Hamamlı Sk. No:2, Meram	3242218	3785264	1	9
+Bi Çorba Çakırlar	2419. Sk. Batıkent C Blok No:1, Yenimahalle	3268911	3998245	1	9
+Çakırlar Bilgi Anaokulu	2178. Sk, Yenimahalle	3270257	3999306	10	4
+Cakaloglu Degirmen Restaurant	Unnamed Road, Devrek	3199370	4121781	1	9
+Cakirtepe Pelit Park	Pelitlik Sk. No:36, Ünye	3728618	4113973	1	9
+Aziz Ağa Tesisleri / ÇAKIRLAR	Hacısekililer Caddesi 3802 sokak, Konyaaltı	3053616	3685734	1	9
+Mareşal Fevzi Çakmak İlkokulu	Cihangir Mh., Kirazlı Cd., Kartopu Sk. No:9, Avcılar	2870829	4098380	10	9
+Cakmak Gonenli Sarkuteri Kahvalti	İzzettin Çalışlar Cd. No:26, Bahçelievler	2887066	4100209		9
+Cakirkeyif Butik Otel & Restaurant	Kavaklı Caddesi 84, Silivri	2832210	4108646	1	9
+Michelin - Çakıroğlu Otomotiv Euromaster	No:180 Fatih, Atatürk Cd, Sultanbeyli	2928113	4096056	28	9
+Hacı Süleyman Çakır Kız Anadolu Lisesi	Süleyman Çakır Caddesi 1, Odunpazarı	3051962	3976957	10	9
+Cakirlar Matbaacilik Ambalaj Sanayi ve Ticaret Limited Sirketi	İkitelli Organize Sanayi Bölgesi Suleyman Demirel Bulvarı kısım, Başakşehir	2879643	4107410		9
+cakeworld	Koşu Yolu Cd No:30 D:B, Buca	2715127	3838816	33	9
+Çakıl Pansiyon	Hükümet Cd. No:43, Kaş	2964482	3619712	4	9
+Çakıcı Hotel	İnönü Cd. No:25, Uzunköprü	2668167	4126861	4	9
+Cakir's Auto	Alparslan Türkeş Blv No:85, Kepez	3070005	3694351	33	9
+Caka Kuaför	İsmet Gökşen Cd, Muratpaşa	3073731	3685901	33	9
+Çakır Keyif	Kubilay Cd. No:2, Gaziemir	2712689	3832156		9
+Çakıltaşı Lokantası	Bodrum	2734087	3713171	1	4
+Çakabey Ekmek	Atatürk Cd, Selçuk	2737053	3795164	33	9
+Süleyman Çakır	Aşık Veysel Sk No:16/A, Karşıyaka	2709168	3846147	33	9
+Çakıl Pub	Cumhuriyet Cd. No:52/B, Bodrum	2743354	3703347		9
+Cake Fond	Mahallesi, Ulucak İzmir Cd. No:44, Kemalpaşa	2735535	3847557	2	9
+Çakır Balıkçılık	3400. Sk. NO 24/A KARAKÖY, Yunusemre	2742032	3860926	1	9
+Cakir Balikcilik	Atatürk Cd. No:150, Kartal	2920461	4091549	1	9
+Çakır Cafe	Kayacık Cd. No:70, Bandırma	2798973	4034840	2	9
+Cake Kuaför	Şekerci Sokak 2, Osmangazi	2905690	4018882	33	9
+Çakıroğlu Motor	İzmir Yolu Cd No:227 D:C, Nilüfer	2894533	4021191	33	9
+Garden Cakes	Ceyhan apartmanı, Alageyik Sk, Nilüfer	2897930	4022322	33	9
+ÇAKIL KÖYÜ	Mahalle Muhtarlığı, Yunus Emre Caddesi 5A, Çatalca	2844955	4112400	4	9
+ÇAkir Sound	Beyazsu Sk. No:10/A, Çerkezköy	2799782	4129055	33	9
+Cake House	Nüzhetiye Cd. 66/A, Beşiktaş	2900090	4104916	2	9
+By Adem Çakır	2432. Cd, Çankaya	3269657	3988624	33	4
+Çakmakçı Motors	Eski Sanayi Cd. No:20, Yahyalı	3535800	3810165	33	9
+Çakıroğlu Girişim	Yalova İzmit Karayolu Caddesi 21B, Çiftlikköy	2931259	4066243		9
+Çakıroğlu Fırın	Başöğretmen Cd No:10, Maltepe	2914123	4093813	33	9
+Çakır Kokoreç	A, İznik Cd. No:16, Yenişehir	2965430	4027524	1	9
+Çakmak Köprüsü	Hotel Cakmak, Alemdağ Caddesi 428, Ümraniye	2912176	4102076		9
+Çakırlar mado	Yenimahalle	3268933	3998294	1	4
+Çakıroğlu Konak	Hamamönü Sk, Safranbolu	3269553	4124527	4	9
+Çakmak Çiftliği	Merkez, Atatürk Cd. NO:101, Kars	4309445	4060731	33	9
+Çakıl Restorant	Atatürk Bulvarı No:95, Kemalpaşa	4153107	4149608	1	9
+Çakır Kahvaltı Evi	Yeşilyurt Köyü İç Yolu, Ayvacık	2657023	3955758	1	9
+Pino's Coffee and Cakes	Mareşal Fevzi Çakmak Blv N:2/D, Ayvalık	2666775	3926912	2	9
+Çakıroğlu Ezine Peyniri	Ali Saim Kayaalp Bulvarı 103, Ezine	2634303	3978645	17	9
+Keyif by Celal Çakır	Mehmet Gemici Cad, Keşan	2665421	4084650	1	9
+Çakay Köftecisi 1952	Balık Pazarı Caddesi, Direk Çarșısı, Tekke Bayırı No 8, Edirne	2655299	4167406	1	9
+ÇAkirlar YamaÇ KirbahÇEsİ	4200 Sk. No:3, Konyaaltı	3053268	3686062	1	4
+Çakırlar Unlu Mamüller	Girne Cd. No:94, Konyaaltı	3056263	3687328	33	9
+Dr Şükran Çakmak	Medicana Hastanesi Yanı, 2176. Sk. Platin Tower İş Merkezi No:7, Çankaya	3279740	3990968		9
+Çakıl Balık Restaurant	Atatürk Caddesi 91a, Erdemli	3419587	3650549	1	9
+Torte Cake & Coffee	1403. Sk. No:2, Yenişehir	3459733	3678177	33	4
+Cakir Et Balik	ÇAKIR ET BALIK CAFE RESTUARANT, MAVİŞEHİR ATATÜRK KÜLTÜR VE YAŞAM, Didim	2722969	3740327	3	9
+Cakir Aga'nin Yeri	Unnamed Rd, Tuzburgazı/, Söke	2721286	3762149	1	9
+Özel Çakabey Okulları	154. Sk. No:1/A, Çiğli	2695806	3849287	10	4
+Özel Çakıltaş Anaokulu	1757. Sk. No:22, Karşıyaka	2711083	3845438	10	4
+Erol Çakır Lisesi	Ordu Blv No:100, Karşıyaka	2710713	3846873	10	9
+Fevzi Çakmak İlkokulu	Reşadiye Cumhuriyet Parkı Karşısı, Şinasi Kurşun Cd, Çorlu	2780261	4114813	10	9
+Fevzi Çakmak İlkokulu	Girne Cd. No:37, Yıldırım	2912192	4018849	10	9
+Çakıl Zeytin Cafe	Yzb. Şerafettin Bey Sokak No:38, Konak	2714471	3843782	2	9
+Fevzi Çakmak Ortaokulu	2906. Sk. No:39, Karabağlar	2712486	3840070	10	4
+Daniel's Coffee Cakes	1913. Sk. No:14, Efeler	2784243	3784965	2	4
+Çakır Balıkçılık Malzemeleri	mücavir sokak no:30-4/a, Milas	2762979	3717623	33	9
+Çakılbük Camping çökertme	geren mevki, Milas	2784281	3701855		9
+Cake Fond Plus	Kirazlı Cd. No:95/A, Kemalpaşa	2741517	3843115	33	9
+Cakir Akvaryum and Petshop	cakir petshop, Kenan Evrenpasa caddesi no=123, Alaşehir	2851927	3834812	33	9
+Cakirer Gayrimenkul Danismanlik	Bahçelievler Mah.Beyoğlu Cad, Düzgün Sk. No:1/A, Altıeylül	2789310	3962698		9
+Umit Cakes and Cafe	Ömerpaşa Sok. No:37, Kadıköy	2906918	4097301	33	9
+Ozturk Cakes & Cafe	Bağlar Mahallesi, Atatürk Cd. 42/A, Bağcılar	2882912	4102681	2	9
+Helena ÇAk Stones	Org. Abdurrahman Nafiz Gürman Cd. No:120, Fatih	2893183	4100022	1	9
+Cake Away Tesvikiye	Ahmet Fetgari Sokak 29C, Şişli	2899592	4104861	2	9
+Çakir Av Market	İsmet İnönü Cd. No:11, Afyonkarahisar	3055165	3874890	33	9
+Çakırel Alabalık Tesisi	İvriz Köyü, Halkapınar	3417361	3741164	1	9
+Ganaj Cake&Patisserie	Kumsal Sokak 75, Gemlik	2915508	4042652	33	9
+Çakır Balık Restaurant	Saraylar Caddesi 83, Kartal	2916829	4091101	1	9
+Kedi Coffee and Cake	Mimozacı Sk. No:11, Maltepe	2914250	4093818	2	9
+Sutcuoglu Cakes and Cafe	Fatih Blv. No:494, Sultanbeyli	2929692	4095241	33	9
+Çakıl coffee Şile	Üsküdar Cd. No:62, Şile	2961069	4117724	2	9
+Caks Sport Center	Yenibatı Mah. 2386. Cad. No:10 Yenimahalle/Batıkent	3268895	3997260	24	9
+Ada Cakmak Kuruyemis	8052. Sk. NO:3, Erenler	3039405	4073938	33	4
+Çakır Kokoreç & Köfte	Fahrettin Altay Cd, Keçiören	3286945	3996518	1	9
+Cakırlar Kume Evleri	Çakırlar Küme Evleri, Atakum	3617163	4138763		9
+Cakırlı Ilkokulu&ortaokulu	Çakırlı Mahallesi Abidinoğlu Sokak No1/AYBASTI	3739330	4067971	10	9
+Cakmak Pide Salonu	Fatih Cd. no:97, Bulancak	3822696	4093876	1	9
+Mehmetbey Çaka Otel	Aziziye Sokak No: 2/1, Perşembe	3769955	4111726	4	9
+Çakırlar Can Durmaz Ticaret	Medrese Sokak 11A, Konyaaltı	3056779	3687090	33	9
+Dr. Ayşe Çakır Çelik	İsmail Cem Cd No:18/E, Muratpaşa	3072787	3688082	6	9
+Yağmur Çakmak Beauty Center	Eşref Bitlis Cd 112/A, Kepez	3070606	3694568	33	9
+Vali Sabahattin Cakmakoglu Ortaokulu	84036. Sk. No:7/A, Toroslar	3459890	3682177	10	4
+Sehit Samet Cakir Ortaokulu	6790. Sk. No:13, Çiğli	2708077	3849023	10	4
+Şehit Fırat Çakıroğlu Parkı	Aliağa Belediyesi, İstiklal Caddesi 66	2697205	3880137	20	9
+Altıeylül Fevzi Çakmak İlkokulu	Cengiz Topel Caddesi 180, Altıeylül	2790885	3963745	10	9
+Altıeylül Fevzi Çakmak İlkokulu	Cengiz Topel Caddesi 180, Altıeylül	2791083	3963659	10	9
+Uzman doktor Arif Çakır	Fişekhane Cd. No:54, Bakırköy	2887005	4097813	6	9
+Menemenci Haydar Çakallı Menemeni	2088. Sk. A Blok No:17/2, Silivri	2837010	4105637	1	9
+Ceren Çakır Güzellik Salonu	Ferah Rezidans, 1993. Sk, Esenyurt	2863971	4101796	33	9
+Prof. Dr. Barış Çakır	Teşvikiye Caddesi No:3A Güneş Apt. K:1, Şişli	2899430	4104858	6	9
+Çakıroğlu Makine İth İhr San Ve Tic Ltd Şti	505. Sokak 17A, Merkezefendi	2908630	3778749	33	9
+Süleyman Çakır Anadolu Lisesi	Bizimkiler Sokak 61, Odunpazarı	3056269	3976394	10	9
+Çakmak Plaza Alışveriş Merkezi	Çakmak Cd. No:37, Seyhan	3532536	3698890	19	9
+İznik-Çakırca Gizli Bahçe	Çakırca Köyü İç Yolu, İznik	2965954	4047069	2	9
+Maraşal Fevzi Çakmak Ortaokulu	Sefer Sok. No:51, Sultanbeyli	2929891	4096257	10	9
+Meşhur Dürüm Aspava Çakırlar	ŞEHİT KAYMAKAM MUHAMMED, FATİH SAFİTÜRK BULV NO:78, Yenimahalle	3268934	3998222	1	9
+Şener Çakmak Eğitim Kurumları	Turgut Özal Mahallesi 2102. Cadde, Batıkent Blv. No:27, Yenimahalle	3271575	3999041	10	9
+Çakır Sami Tandır Kebap	Kubbeli Cd. No:87/a, Çorum	3495070	4054477	1	9
+Samsun Cakalli Menemenci Dayi	Samsun - Merzifon Karayolu 35. Km, Kavak	3611247	4118118	1	9
+Çakırtepe Sami Soysal Tesisi	Pelitlik Sk. No:28, Ünye	3728659	4113965	1	9
+Özel Ünye Çakırtepe Hastanesi	Tepe Yolu Sk. No: 43, Ünye	3728202	4113950	5	9
+Çakırbey Toplantı ve Düğün Salonu	Kaşüstü Mahallesi, Devlet Karayolu Cd No:19/3, Yomra	3983718	4096663		9
+Cakirlar Kardelen Et Mangal Kahvalti	1992 sokak No:6/A, Konyaaltı	3055885	3687874	1	9
+Alanya Mahmutlar Mehmet Cakır Cd	Mehmet Çakır Cd, Alanya	3210604	3648029	3	9
+Çakırbeyli İlk Öğretim Ve Orta Okulu	Koçarlı	2782317	3773091	10	4
+Cak-Mer Mercedes Ozel Servisi	Gültur Oto Sanayi Sitesi 1 40/A, Büyükçekmece	2856035	4102349	27	9
+Kazım Çakır Konyalı Etli Ekmek	İsmet İnönü-2 Blv No:97 D:B, Tepebaşı	3047490	3979071	1	9
+Akbank Fevzi Çakmak/Kayseri Şubesi	Kılıçaslan Mahallesi Sivas Bulvari No:48, Kayseri	3550138	3872523	12	9
+Mareşal Çakmak Sosyal Bilimler Lisesi	Valibey Sk. No:31, Gümüşhane	3948870	4045922	10	9
+Fevzi Çakmak Mustafa Kızıklı Aile Sağlık Merkezi	Murat Cd. No:10, Kocasinan	3551053	3873307	5	9
+Dr. Deniz Güleryüz Çakmak Bursa Tüp Bebek ve Kadın Doğum Uzmanı	Bulvar Kasabı, Tuna Caddesi 169, Nilüfer	2897901	4022373	6	9
+Çakırbey Otel	13045 Sk. No:4, Çeşme	2638003	3828571	4	4
+Çakır Büfe	Direk Çarşısı Sokak 1, Edirne	2655259	4167678	18	9
+Çakıl Beach	Konyaaltı	3064111	3686342	1	4
+Çakır petshop	Çukurçayır İpekyolu Cad. No25/E, Ortahisar	3973001	4098479	33	9
+Çakır Otomotiv	2525. Sokak 1, Etimesgut	3271509	3993656	33	9
+Çakır Elektronik	ÇAKIR Elektronik, Merkez mahallesi Fındıkpınarı Caddesi Şahin, Mezitli	3452625	3674795	33	9
+Çakırbeyli Camii	Oğuzlar Cd. No:2, Torbalı	2738181	3828355	8	9
+Remzi Çakar A.Ş	867 Sok No:5, Edremit	2696330	3959574		9
+Çakırbeyli Ekmeği	595. Sk. NO: 33/A, Koçarlı	2782231	3773505	33	4
+Çakaray Bilişim	Arda Sk. no:4, Tire	2772545	3809709	33	9
+Cakir Ambalaj	Yunus Emre, 3513. Sk. NO 10/A, Yunusemre	2741959	3860893	33	9
+Çakmak Çıra	Demirciler Cd. No:67, Dursunbey	2863473	3958646	1	9
+Cakırlı cınaraltı	İstanbul Caddesi 24, Vize	2787519	4151126		9
+Çakıl Anaokulu	Ladin Sk. No:8, Başakşehir	2880958	4109929	10	9
+Çakıroğlu Pastanesi	İncilipınar Cd. No:14, Pamukkale	2909364	3775515	33	9
+Çakaloz Camii	Çakaloz Sk. No:7, Uşak	2940453	3867656	8	9
+Peony Cake	Prof. Dr. Ahmet Taner Kışlalı Mah, 2864. Cd. No:36, Çankaya	3268090	3987065	33	9
+Cakmakci Ticaret	Yahyalı	3535822	3810211	33	4
+Cake Me	Bilkent, Bilkent Blv. No:10, Çankaya	3275987	3988382	2	9
+Çakıroğlu Girişim	Yalova İzmit Karayolu Caddesi 110, Çiftlikköy	2932437	4066404		9
+Antika Çakmak	Orhangazi mahallesi Baha Sokak Yuvam apt. No:17/7 Pendik / İSTANBUL	2929111	4086614		9
+Gourmet Cake	Fahri Korutürk Cd. No:33A, Kartal	2919426	4089805	33	9
+Mi Cakes	Varna Sk. Saraç Sitesi C Blok, Maltepe	2913251	4093335	33	9
+ÇAKAR Tesisleri	Sakarya, Eskişehir Yolu Karaçam, Geyve	3034663	4064992	1	9
+Çakırpınar Bahçe	çakırpınar sokak no:51, Kartepe	3006151	4070490		9
+Çakırlar Kasabı	Cengiz Sokak 2, Adapazarı	3041224	4076402	33	9
+Çakmak Eczanesi	Namık Kemal Sk. No: 4/a, Zonguldak	3179133	4145341	7	9
+Çakmak Eczanesi	Cumhuriyet Myd. NO:6, Çaycuma	3207312	4142693	7	9
+Otel Cakir	Pulur Mahallesi, Arap Şeyh Cd. No:18, Sivas	3702257	3974736	4	9
+Çakırkaya Kilisesi	Çakırkaya Köyü, Kozağaç Mevkii	3908227	4011615	32	9
+Ezine Çakır Tarım	Çanakkale Sokak 17, Ezine	2633462	3978791		9
+Çakırlar Otuzaltı Gözleme	Piknik ve Mesire Alanı, Konyaaltı	3053224	3686224	1	9
+Çakıroğlu Yapı Market	Finike	3013398	3635303	19	4
+Caka Balik & Restaurant	Alparslan Türkeş Blv, Silifke	3394889	3638268	1	9
+Turan Çakır İlkokulu	8828. Sk. No:1, Çiğli	2705854	3850450	10	4
+Fevzi Çakmak İlkokulu	774. Sk. No:1, Gaziosmanpaşa	2890784	4107257	10	4
+Çakır Ali Döner	Açık pazar yeri, Çarşı, Kapalı Pazar Yeri no 22, Bodrum	2743414	3703872	1	9
+Çakır erkek kuaförü	Pazar Sk. 5A, Çarşamba	3672825	4119963	33	9
+Birgi Cakıraga Konagı	Kurtgazi Mah. Şehit Gürol Madan Cad, Ödemiş	2806749	3825665	32	9
+Emre Cakir Kuafor	Çekirge Mutlular Cad. Karaceylan Apt. No:14, Çörekçi Sk, Osmangazi	2902503	4020446	33	9
+CAKIR Pub Restaurant	Çarşı Cd. 49/A, Bağcılar	2885762	4103871	1	9
+Çakır Ağa Cami	Fatih	2896771	4101093	8	4
+Coffee&Cake Süleymaniye	Demirtaş Mah, Fetva Ykş. no: 16/a, Fatih	2896565	4101674	2	9
+Fevzi Çakmak Camii	2011. Sk. No:11 D:13, Sultangazi	2887128	4108960	8	4
+Çakır kahvaltı 50.yıl	B Caddesi 56, Sultangazi	2887209	4109048	3	9
+Gursel Cake and Pastry	Eski Beşiktaş Cd. No:45, Kağıthane	2897104	4107348	33	9
+Caka Veteriner Kliniği	Maslak Mah. Anka Sk. Eclipse Maslak Business Eclipse, C Blok, Sarıyer	2901483	4111660	33	9
+Karatay Fevzi Çakmak	Konya/karatay/fevziçakmak, Konya/karatay	3253093	3789928	10	9
+Çakıroğulları Tarım Makinaları	Adana Çevre Yolu Caddesi 20F, Karatay	3252443	3791021		9
+Çakır Et Market	Alemdar Cd. D:no 35, Selçuklu	3245205	3790670	33	9
+Lupetta Coffee & Cake	Turgut Özal Blv. No:32, Çukurova	3531538	3703915	33	9
+S P Cakir Sigorta	İstiklal Cd. No:18/A, Orhangazi	2930898	4048809		9
+Podolog Şahinde Çakır	Evliya Çelebi Mahallesi, Sahil Bulvarı, Elexia C, Blok No:6/3 İKN:178, Tuzla	2929693	4084715		9
+Panettone Cake Cafe	Rahvanlar Cd. No:45, Kartal	2917576	4089961	2	9
+ÇakırOğlu Hiper Marketleri	Vatan Cd. No:23, Ümraniye	2910797	4103666	17	9
+Çakar Islama Köfte	Adapazarı Bilecik Yolu No:38, Geyve	3034693	4064970	1	9
+Çakır Barber Shop	Atatürk Cd. No:32, Başiskele	2992912	4071080	33	9
+Kuaför Ferhat Çakmak	İşkur İşhanı, Buğday Pazarı Mahallesi, Öztaş Sk, Çankırı	3361972	4059806	33	9
+AsliGul Cake and Coffee	Çepni mahallesi fen lisesi 1, Cadde No:23 D:E, Çorum	3493301	4053584	2	9
+Big Cake Serdivan	Çark Cd. No:298 D:A, Serdivan	3036685	4077280	33	9
+Çakraz Umut Otel	Çakraz, Amasra	3248254	4178017	4	9
+Çakırhöyük İlk_Ortaokulu	Çakırhöyük Ortaokulu, Besni	3785448	3756124	10	9
+ÇAkiroĞLu Unlu MamÜLlerÎ	Yusuf Ziya Kurçenli Caddesi 23, Çayeli	4072605	4108320	33	9
+Şahver Sultan Cakes and Coffee	Meydan Avm, Bülent Baratalı Blv. No:40 Z/9, Urla	2676715	3832443	33	9
+Prof. Dr. Tuğrul Çakır	Akın Caddesi 16, Muratpaşa	3069017	3690673		9
+Mareşal Fevzi Çakmak İlkokulu	Berber Sk. No:6, Yalova	2928432	4065256	10	9
+Mareşal Fevzi Çakmak Camii	Turgut Paşa Cd. No:69, Kartal	2922339	4089558	8	9
+Çakar düğün ve davet Organizasyon	4130. Sokak 11, Karabağlar	2712626	3837530		9
+Fevzi Çakmak İlköğretim Okulu	Dr. Ziya Durmuş Cd. No:53, Erbaa	3656858	4067129	10	9
+Cakmak Market Ve Tekel Bayii	Akbük Sahili, Menteşe	2809739	3703047	1	9
+Balikesir Peynircisi Cihan Cakir	Sıtkı Yırcalı Cd. No:46 A-B, Karesi	2790033	3966006		9
+Özel Tuna Çakır Anaokulu	Biladi Yunus Cd. No:120, Osmangazi	2902445	4025254	10	9
+Osman Çakır Düğün Salonu	Osman Çakır Sk. No:1, Orhaneli	2898929	3989794		9
+Cakmak Gonenli Sarkuteri Kahvalti	Talatpaşa Cd No:10, Bahçelievler	2886734	4099912		9
+Marshal Fevzi Çakmak İlkokulu	562. Sk. No:19/1, Esenler	2885814	4106228	10	4
+Marasal Fevzi Cakmak Cami	Çağatay Sok. No:14, Güngören	2886170	4101722	8	9
+AsİYe ÇAkir GayrİMenkul & DaniŞManlik	Celal Nuri Sk. No:7 /B, Bahçelievler	2887210	4100178		9
+Diş Hekimi Samed Çakıroğlu	Meşrutiyet Mahallesi Halaskargazi Caddesi Konak Apartmanı No 130 Kat, Şişli	2898708	4105600	6	9
+Uzm. Dt. Ezgi Çakır	Kocatepe Cd. No:4-A, Bayrampaşa	2889668	4104952		9
+Hakan Çakmak Müzik Merkezi	1342. Sokak 64, Sultangazi	2890060	4110163		9
+Sweet Cake and Bakery Oven	Büyük Çiftlik Sk. No:3, Şişli	2899649	4105305	33	9
+Marshal Fevzi Cakmak Ortaokulu	487. Sk. No:2, Afyonkarahisar	3057337	3871907	10	4
+Mutlu ÇAKIR Sokak Lezzetleri	Ziyabey Cd. No:12/B, Çankaya	3282050	3991140	1	9
+Fevzi Çakmak Anadolu Lisesi	Tarsus Sk. No:35, Kocasinan	3551140	3872995	10	9
+Fevzi Çakmak Anadolu Lisesi	Çayır Cd. No:43, Beykoz	2908712	4114665	10	9
+Fevzi Çakmak Anadolu Lisesi	Yıldız Cd. No:14, Karabük	3261646	4118836	10	9
+Çaka Özel Öğretim Kursu	966. Sk, Kırıkkale	3350460	3985017		4
+Özge Çakmak Beauty Center	Natayolu Caddesi No:31/ A (Opet Benzinlik Karşısı), Mamak	3289754	3992738	33	9
+Fevzi Çakmak Primary School	Şehitler Cd. No:22, Gebze	2943530	4081257	10	9
+İBB Çakmak Yüzme Havuzu	Poligon Cd. No:2, Ümraniye	2912439	4102139	24	9
+İzmit Fevzi Çakmak İlkokulu	Mehtaplı Sokak 1, İzmit	2994651	4076847	10	9
+Kuaför Bigudi Murdan çakin	163. Sk. No:4, Bartın	3233413	4163558	33	4
+ÇAkmaktepe Kir TesİSlerİ ElaziĞ	Keban yolu 22km, Elazığ	3922475	3867017	1	9
+Yali Piknik Camp Çaka	Çaka plajı, Perşembe	3771378	4111303	31	9
+Çakıroğlu Düğün Salonu Giresun	3 Nolu Sokak 19, Giresun	3842599	4090790		9
+Suzuki Çakır Oto Yedek Parça	5029. Sk. No:91, Kepez	3063690	3692358	33	4
+Çakır Kümes Ekipmanları ve Metal İşleri San Tic Ltd Şti	1408. Sokak 1C, Buca	2714802	3839326	33	9
+Cakir Kümes Ekipmanlari ve Metal Isleri San. Tic. Ltd. Sti.	1408. Sk. Çamlıkent Sitesi NO: 1/C, Buca	2718561	3836860	33	9
+Konyalı Ertuğrul Çakır Etli Ekmek	Gündüz Ökçün Blv. No : 149/A, Tepebaşı	3045060	3978459	1	9
+Deli Pasta Cake Coffee Kitchen	3381. Sk. 59/6, Çankaya	3265168	3984966	33	4
+Cakmak Fight Club Spor Kulubu	Cezayir Cd. No:27, Çankaya	3285548	3987240		9
+Darica Fevzi Cakmak Anadolu Lisesi	Akçalı Sk. No:4, Darıca	2940930	4077151	10	9
+İnegöl Sweet Heaven Cakes & Coffee	Adnan Menderes Blv. No:1 F Blok, İnegöl	2950904	4007326	2	9
+Iznik Cakırca Sarlo Mustafanın Yeri	Çakırca Mahallesi Şarlo Mustafa, İznik	2966253	4046872	1	9
+Cakir Oto Ford Ozel Servis	SANAYİ MAHALLESİ D- 130 KARAYOLU, CAD NO:111, İzmit	2995525	4074395	33	9
+Ckr Concept (ÇAkir MobİLya) - İDaŞ	Atatürk Cd. No:46, Cumayeri	3095182	4086801	33	9
+TOKAT ERBAA ÇAKIR KÖYÜ Milal.	çakır köyü halkı, Erbaa	3665493	4062671	24	9
+TOKAT ERBAA ÇAKIR KÖYÜ Milal.	çakır köyü halkı, Erbaa	3665875	4062654	24	9
+Sipahiler Şehit Gürdal Çakır İlkokulu	Bartın	3247570	4163230	10	4
+Cakırbeyli Adnan Menderes Aile Cay Bahcesi	"Çakırbeyli,aydın", Koçarlı	2782347	3773487	2	9
+Çakırsöğüt 1. Jandarma Komando Tugay Komutanlığı	Şırnak	4244260	3753259		4
+Ardahan Göle Çakır üzüm köyü Mızarat	İNEGÖL, Ardahan	4270192	4111281	4	9
+Hilife Biscuits, Cakes, Wafers, Chocolates Factory Office	Barbaros Mahallesi Morsümbül Sokak No:5 / 378, Ataşehir	2910033	4099524		9
+Cakirkardesler	Antalya Aksu	3083785	3693950	2	9
+Cakıl Apart	Düzce Üniversitesi Akçakoca Yerleşkesi Yanı,Çakıl Apart,Doğancılar 81	3115789	4107192	4	9
+Çakir Ticaret	Sanayi Sitesi 21. Sk, Edirne	2657883	4165967	33	9
+Çakırın Yeri	Hürriyet Cd. No:46, Şehzadeler	2744057	3861607	2	9
+Cakırlar Ilkokulu	Çakırlar mahallesi, Düzce	3118962	4088403	10	9
+Çakıroğlu Otomotiv	Sakarya Blv. No:298, Kepez	3070672	3691880	33	9
+Piccolo Cakery	Oba Mah. Kıvrasıllar Sok. Sun Palace River Sit. Alanya	3204076	3654461	33	9
+Cakeland Kuşadası	derya taksi karşısı, Atatürk bulvarı 1inci sk, Hüseyin Reis Sk. Yat, Kuşadası	2726484	3787127	33	9
+Çakmak Otomotiv	Sanayi Cd, İzmit	2994419	4074949	33	9
+Cakırcalı Mahallesi	Çakırcalı Mahallesi, Salihli	2858045	3833357	24	9
+Çakırtaş Ticaret	4. Sokak, Altıeylül	2793322	3967641		9
+Çakıralp Garage	25. Sokak, Esenyurt	2869772	4100336		9
+Cakiroglu Tuning	Istanbul Cd No:18, Avcılar	2873166	4105911		9
+Çakır Saz	Oruç Sk. no 10/A, Bağcılar	2884011	4105981	33	9
+Cakilli Belediyesi	Çakıllı Bld, Vize Cad No:6	2787318	4151253		9
+Cakiltasi Anaokulu	Necip Asım Sk. No:40, Fatih	2893343	4101305	10	9
+Çakıl Cafe	Bekir Sıtkı Evcimen Sk. No:3, Sarıyer	2899161	4117922	2	9
+Çakırpvc&Mobilya	Hökez Bulvarı 183, Bucak	3057878	3746142		9
+Op.Dr.Bünyamin Çakıl	1046/2. Sk. No:5 kat 2 daire 203, Gebze	2944027	4080363	6	9
+Çakmak Otel	Armağan Evler Alemdağ Caddesi küçük sanayi sitesi, D:B blok No 2, Ümraniye	2911665	4102195	4	9
+Çakıroğlu Gayrimenkul	İnönü Caddesi 1, Kandıra	3014880	4107080		9
+Çakıl Pastanesi	951. Cd. No:4 D:A, Keçiören	3288545	4000306	33	3
+Havza Cakıralan	Havza	3565847	4094202		3
+Çakırlar Korusu	Güldeko Atakum, Atatürk Bulvarı 282	3619331	4139671		9
+Çakırtaşlar Petrol	Suluova D-100 Karayolu	3565948	4080572	14	9
+Cakiltasi Pastanesi	Şehit Obaşı Ferhat Yılmaz Kavak Cad No:4, Devrek	3206863	4127997	33	9
+ÇAKI SİGORTA	Bahçıvan Türkoğlu 1.sok No :6/ B	4339007	3849870		9
+Zakiyet Çakvriyet	zakiyet çakvriyet mahallesi, Savsat	4216039	4143258		9
+Dr. Şükran Çakmak	Fener Mah. Tekelioğlu Cad. Astur Ceylan Sitesi 88/1 G(A6) Blok Kat:1, Muratpaşa	3075831	3685157	6	9
+Çakıroğlu AVM Bergama	İslamsaray Mah. İstiklal Meydanı No : 41 İzmir / Bergama 35500	2719132	3911596	19	9
+Torba Çakıl Beach	Omar Otel, Atatürk Cd, Bodrum	2745658	3708388	1	9
+Fizyoterapist Ömer Çakır	160. Sk. no:20 Daire:1, Akhisar	2783255	3891881	6	9
+D' Milagro Cakery	100. Yıl Teknik Lisesi Cd. 333. Sokak No:14, Altıeylül	2790106	3961990	33	9
+Remzi Çakar Gida San Tic AŞ	Gümüşçeşme Mah. Ağır Sanayi Bölgesi 164. Sokak, Altıeylül	2791074	3964795	17	9
+Çakır Kuyumculuk 59	Hükümet Caddesi 98, Süleymanpaşa	2751032	4097741	33	9
+Dr. Esra Çakır	Odunluk mah. Akpınar (180) cad. İşyeri Ofisler no:5 İç kapı no:22, Nilüfer	2899829	4020688	6	9
+Çakmak Köyü Cami	Büyükçekmece	2862201	4105415	8	3
+Çakmak Kahvaltı Salonu	Çelebi Oğlu Sk. No:6, Beşiktaş	2900324	4104349	1	9
+Çakmak Kahvaltı Salonu	Akmazçeşme Sokak 20A, Beşiktaş	2900631	4104391	1	9
+ÇAkiroĞLu KuruyemİŞ HaŞHaŞ	40461 Sk no 8/b, Beyşehir	3172672	3768052	17	3
+Sille Çakır Konağı	Hükümet Cd. No 64, Selçuklu	3241606	3792671	2	9
+Çakır Mutfak Kapı	Fuatpaşa Mahallesi Dizi Sokak, Yukarı Sanayi Cd. No:2 D:1, Kütahya	2997090	3942670	1	9
+Fevzi Cakmak Cami	Fevzi Çakmak Mah, Düzce	3117580	4083211	8	9
+Çakmaklar Yöresel Ürünler	Külhan Sk, Niğde	3467839	3796879	33	9
+Çakıroğlu Köyü - Osmanlar	Çakıroğlu Köyü Osmanlar Mahallesi, Akyazı	3077583	4056647		9
+Ortadoğulular Çakırlar Kurs	2067. Cadde 10, Yenimahalle	3269397	3998231	10	9
+Big Cake Trio	2. Cd. 52/A, Serdivan	3036292	4076171	33	3
+Home Cake and Restaurants	Aremsis Resort Holiday Hotel, TMO Caddesi 20/A, Arsuz	3613055	3657580	1	9
+Queen's Cake and Bakery	Ahmet Şireci Blv no:22/D, Şehitkamil	3732729	3706485	33	9
+FLAT Coffee & Cake	Mustafa Kemal Güneşdoğdu caddesi no:35/B, Çarşamba	3672577	4118874	2	9
+Çakır Renta Car	Orta Mahalle, Çarşamba	3673091	4119948		9
+Çakırbey Düğün Salonu	Samsun - Ordu Yolu, Ünye	3726616	4114236		9
+Çakır Alışveriş Merkezi	Güneş Müftüoğlu Cd. No:2C, Çaycuma	3207604	4142722	33	9
+Çakıcılar Çay Evi	Eski Camii yanı Liman pastanesi arkası, Vakfıkebir	3927459	4104758	2	9
+Çakıroğlu Villa Kent	Çaykara	4028842	4061900	4	3
+Çakır Palace Otel	Rize Yol Ayrımı, Erzurum	4096393	4045910	4	9
+Çakabey Kültür Merkezi - Çeşme	3004. Sokak, Çeşme	2631547	3832874		9
+Eurorepar Antalya Çakmaklı Otomotiv	5009. Sk. No:76, Kepez	3063958	3692135	27	3
+Maresal Fevzi Cakmak Ilkokulu	Okulu Sk. No:22, Odunpazarı	3055059	3975550	10	9
+Çakın Palace Düğün Salonu	Süleyman Demirel Bulvarı 4A, Kepez	3070908	3694579		9
+Çakır Caddesi Portakal Büfe	Alanya	3210432	3647854	2	3
+Mersin Fevzi Cakmak Ortaokulu	110. Cadde, Akdeniz	3463021	3680640	10	9
+Maresal Fevzi Cakmak Camii	2. Arıkuşu Sokak 13, Küçükçekmece	2877520	4100967		9
+Fevzi Çakmak İlköğretim Okulu	376. Sk. No:17, İskenderun	3617870	3657033	10	3
+Op. Dr. Ümit ÇAKIR	İhsaniye Mah. İlknur Sokak. Bulvar 224 Sit. C Blok Kat2 Daire 4, Nilüfer	2897884	4022016	6	9
+Pikap Cake Cafe Atölye	Fener Kalamış Caddesi 48A, Kadıköy	2904254	4097657	2	9
+Çakmaklı Cumhuriyet Orta Okulu	Büyükçekmece	2862438	4105311	10	3
+Sistem Emlak Çakar inşaat	Aşık Şenlik Caddesi 12, Esenyurt	2868187	4103603		9
+Sistem Emlak Çakar inşaat	Aşık Şenlik Caddesi 12, Esenyurt	2867912	4103677		9
+Maresal Fevzi Cakmak Mahallesi	Yayla Caddesi 84, Arnavutköy	2873046	4121406		9
+Alucra / FEVZİ ÇAKMAK KÖYÜ	Odun İskelesi Sokak 13, Fatih	2895841	4102628		9
+Cakiltasi Aile Okey Salonu	Marifet Caddesi 5A, Kocasinan	3557547	3877555	1	9
+Çakabey İmam Hatip Ortaokulu	No:13, Sevil Sk, Kartal	2916468	4090773	10	9
+Şehit Arif Çakır Ortaokulu	Keçiören	3287133	3998587	10	3
+Şehit Arif Çakır Ortaokulu	Keçiören	3287068	3998726	10	3
+Kardeşler Kuaför HASAN ÇAKMAK	Toruş Bakır apartmanı, Selahattin İnal Sk. No:8 D:E, Çankırı	3361729	4059877	33	9
+Cakir Haci Ibrahim Koyu	Düzce, Kaynaşlı	3131820	4086208	4	9
+Atıksuyu M.fevzi Çakmak Camii	Cırtıman Mahallesi Atıksuyu Sokak, Belen	3617983	3651626	8	9
+Dizayn Perde Erol ÇAKIR	Vatan Cd. no:4, Atakum	3623980	4135259	33	9
+Fevzi Çakmak Camii Samsun	İlkadım	3633201	4127652	8	3
+Mareşal Fevzi Çakmak İöo	Pelitli Mimar Sinan Cd. 61010 Merkez Trabzon, Ortahisar	3979396	4098843	10	9
+Çakır Ticaret Ahsap Hediyelik Eşya	Çancılar Cd. No:44, Osmangazi	2906784	4018492	33	9
+Fevzi Çakmak Girl Quran Course	Nadire Sk. No:25, Küçükçekmece	2879102	4100469	9	9
+Çakırbeyli Sulu Yemek ve Döner Salonu	K Cd. No:19, Sultangazi	2886301	4110281	1	3
+Mareşal Fevzi Çakmak Pakmaya İlkokulu	Yazarlar Sokak, İstanbul	2901017	4107007	10	9
+Doç. Dr. Özer Ural Çakıcı	İnönü Mahallesi, 1729. Cadde. No: 4/8 - 47 (VELUX AVM C1 Blok 47, Yenimahalle	3273679	3994578		9
+Batıkent Şener Çakmak Kurs Merkezi	1862. Sk. No:20 C4 Blok, Yenimahalle	3271728	3996447	10	9
+SGK Fevzi Cakmak Egitim Misafirhanesi	Fevzi Çakmak -1 Sok, Çankaya	3285052	3992347		9
+Ziraat Bankası Çakmak/İstanbul Şubesi	Saray Mahallesi Siteyolu Caddesi No: 2 A 34760 Ümraniye İstanbul	2911512	4102230	12	9
+İkra 2 Spor Kulübü Çakırlar	2222. Cadde 4C, Yenimahalle	3269083	3999139	24	9
+Sürmene Kartal Çakı Bıçak Sanayi	Trabzon caddesi No:25, Sürmene	4011012	4091451	33	9
+Metin-Nuran Çakalıklı Anatolian High School	Aspendos Blv. 923 Sok No:4, Muratpaşa	3073303	3688808	10	9
+Özel Nuriye Çakır Kreş ve Gündüz Bakımevi	Akıncılar Cd. No:47, Silifke	3394854	3638679	10	9
+Bosch Yetkili Satıcısı - ÇAKIRTAŞ KARDEŞLER DTM	Yunusemre Mah. Samanlı Cad, Karaelmas Sk. No:2, Yıldırım	2911023	4019664	33	9
+Fevzi Cakmak Kiz Anadolu Imam Hatip Lisesi	Çevreköy mücavir mevkii Ankara cd. No:2 Yeni Devlet Hastanesi Karşısı, Uşak	2945092	3867896	10	9
+Aykut Erkek Kuaförü umraniye cakmak atasehir şerifali	İkbal Cd No:44, Ümraniye	2912809	4101263	33	9
+Çakıroğulları Etli Ekmek ve Et Lokantası ve Kasap Ağlı	Gençlik Meydanı Sk. No:2, Ağlı	3355356	4168734	1	9
+ÇAKIR Ticaret	Şimşir Mah. No:15, Kaynaşlı	3127969	4078314	33	9
+Cakıllı Koyu	Çakıllı Köyü, Lüleburgaz	2779501	4155689		9
+ÇAkilli KÖYÜ	ÇAKILLI KÖYÜ / DERİNKUYU/ NEVŞEHİR	3465848	3842589		9
+Çakırbey Bungalov	Yanıklar, Fethiye, Muğla, Türkiye	2906763	3669197	4	9
+Çakırbey Bungalov	Yanıklar, Fethiye, Muğla, Türkiye	2905358	3670553	4	9
+ÇAKIR Otomotiv	Samsun Caddesi 8, Atakum	3635877	4127379	27	9
+Çakırbey Restaurant	Fikret Gündoğan Sokak 20A, Silivri	2824428	4107352	1	9
+Çakırbalikçilik karaköy	3400. Sokak 24, Yunusemre	2742002	3860928	24	9
+Çakıroğlu Saat	914. Sk. No:1, Konak	2713365	3842214	33	3
+Çakır Cafe	Tabaklar Mah, Bolu	3160500	4073166	2	9
+Çakıroluk Mevkii	Tavas	2901468	3761376		3
+Çakıllı Belediyesi	Cumhuriyet Caddesi 6, Vize	2809446	4163376		9
+Çakıroğlu Medikal	Karakaş mah. 100. Yıl Cad. Han Sok. MEK Apt No 10, Kırklareli	2722087	4173276	6	9
+Cake Store	Başarı Sk. No:6/f, Bakırköy	2887111	4099243	33	9
+Çakmaktepe Geçidi		3039161	3847377		3
+Çakıroğlu Girişim	Şefika Sokak 11A, Yalova	2926828	4065551		9
+Çakmak Sitesi	Sk Çakmak Sitesi No: 21 C/18, Çekmeköy	2918707	4102646	32	9
+Cakraz Tepesi	Amasra Çakraz Yolu Kuyupinar Mevki	3246936	4176042	4	9
+Cake Rex	Mehmet Hafız Blv. No:47, 63320, Karaköprü	3880000	3720885	33	9
+Cakir Harita	Yenişehir, 231. Sokak 1/1, Melek Apt, 231. Sk. No:1/1, Haliliye	3880664	3716846		9
+Çakıroğlu Konağı	Ömer eski karadeniz, Soğuksu Mah. Selçuk Bayraktar Cad, Sahil Cd. No:, Sürmene	4013522	4091242	4	9
+Çakırlar life wedding	Cumhuriyet Caddesi 131/1, Konyaaltı	3058205	3686548		9
+Doğankent Çakabey Ortaokulu	Doğankent, Yüreğir	3533992	3684838	10	9
+Sığacık Çakoz Balıkevi	Sığacık Mahallesi Liman caddesi, balık hali, Seferihisar	2678502	3819300	1	9
+Fevzi Çakmak Ortaokulu	416. Sk. No:93, Haliliye	3881117	3716921	10	3
+Çakır Erkek Kuaförü	100 Yıl Mah Zincir Sok, Süleymanpaşa	2749807	4097027	33	9
+Balya Cakallar Koyu	Çakallar Köyü Balya	2756078	3971469	4	9
+Balya Cakallar Koyu	Çakallar Köyü Balya	2756378	3971695	4	9
+Cakıl Ilkogretim Okulu	Cakıl İöo, Çatalca	2845081	4112220	10	9
+Cafe Cakmak Kadikoy	Nüzhet Efendi Sok No:56/C, Kadıköy	2902659	4099392	2	9
+Acipayam Çakır Köyü	Acıpayam	2934466	3729157		3
+ÇAkir KokoreÇ & Izgara	Antalya Çevre Yolu Caddesi, Meram	3248349	3783083	1	9
+Happy Whiskey and Cake	Hoşnudiye Mahallesi 770. Sokak No:4 Casaba Modern, Tepebaşı	3049966	3978358		9
+Fevzi Çakmak Eczanesi	Kenan Sk. No:86, Tepebaşı	3054673	3979404	7	9
+Çakır Av Bayii	Devlet Hatun Cd No: 2 D:40C, Kütahya	2998236	3941976	33	9
+ALTUN İnşaat ÇAKILLı	Çakıllı, Derinkuyu, Nevşehir, Türkiye	3465877	3842560		9
+Çakıltaşı Evi Hotel	Mehmet Tan Cd. No: 8, Nevşehir	3483187	3864638	4	9
+Los Coffee and Cake	52. Sk. No:8, Çankaya	3282747	3993113	2	3
+Fevzi Cakmak Mah	Yenimahalle, Giresun	3838209	4091245	2	9
+Çakmak Itfaiye Istasyonu.	Çakmak Mah, Ümraniye	2912760	4101614		9
+Çakırlar Dubble Restorant	Çakırlar, Yenimahalle	3268961	3998249	1	9
+Yeşiloğlu Restaurant Çakallı	Merkez Sokak 44, Kavak	3611514	4113876	1	9
+Yukari Cakmak Koyu	Yukari cakmak Koyu, Yıldızeli	3667209	3995486	4	9
+Cakir Demir Doğrama	66093. Cd. No:6A, Şahinbey	3739669	3704334	33	3
+Fevzi Çakmak Lisesi	2206. Sk. No:3, Adıyaman	3828135	3777156	10	3
+Keşap Çakırlı Köyü	Çakırlı köyü Giresun/Keşap	3838300	4091520	4	9
+Western Union - Cakir Fatura	Mithat Pasa Mah Hurriyet Meydani Alipasa, Carsi Ici No 7 1 Merkez, Edirne	2654845	4167583		9
+Green Olive Garden & Çakırlar	köyü, Konyaaltı	3053666	3685709	24	9
+Antalya Cakırlar Koy Kahvaltı	Çakırlar Mah, Konyaaltı	3053276	3686171	1	9
+Cup N Cake Bostanlı	1735. Sokak 190A, Karşıyaka	2709875	3845903	2	9
+Mazı taşlı cakil koyu	Mazı Tasli Çakıl Yalı, Bodrum	2772635	3700275	31	9
+By Çakır Erkek Kuaförü Tire	Vakıf Sk No:3, Tire	2771921	3809864	33	9
+Soma Çakır Hukuk Bürosu	Nihat Danışman Mahallesi Atatürk Caddesi No:53 K:2 D:7 Albayrak Plaza, Soma	2760845	3918497		9
+Çakmak Hırdavat Hidrolik Hortum	124. Sk. 28/1, Menteşe	2837123	3719831		3
+Çakmaklı Köyü İlköğretim Okulu	Buyruk Sokak, Büyükçekmece	2862348	4105365	10	9
+Ergül Çakıcı İş Merkezi	Şamlı Sk. No:27, Avcılar	2872150	4098090		9

@@ -1,0 +1,401 @@
+#3_52_76 3_54_76 3_55_75 3_57_80 3_57_82 3_65_75 3_52_80 3_54_77 3_58_82 3_65_79 3_58_81 3_60_81 3_63_82 3_70_84 3_61_73 3_57_81 3_65_76 3_59_81 3_53_83 3_63_73 3_69_73 3_54_74 3_55_76 3_56_75 3_55_80 3_58_80 3_58_75 3_54_82 3_61_75 3_59_77 3_60_79 3_61_79 3_61_77 3_70_73 3_70_74 3_70_76 3_71_74 3_59_80 3_60_80 3_62_82 3_65_82 3_72_74 3_72_82 3_73_75 3_76_75 3_77_74 3_75_81 3_54_81 3_64_75 3_74_79 3_74_76 3_58_73 3_64_73 3_55_79 3_56_82 3_72_72 3_74_74 3_53_76 3_53_77 3_53_79 3_53_80 3_52_79 3_52_81 3_53_81 3_52_83 3_56_73 3_60_72 3_62_73 3_64_72 3_68_73 3_54_75 3_53_78 3_54_80 3_55_77 3_55_74 3_55_78 3_56_74 3_57_76 3_56_77 3_56_76 3_56_79 3_57_75 3_55_81 3_57_79 3_55_83 3_55_82 3_60_75 3_58_77 3_59_76 3_59_79 3_62_78 3_62_76 3_59_78 3_64_79 3_66_74 3_67_75 3_67_76 3_68_76 3_71_73 3_69_77 3_69_76 3_71_77 3_70_77 3_67_79 3_69_78 3_71_78 3_69_79 3_59_82 3_65_80 3_63_80 3_62_80 3_63_81 3_66_80 3_69_81 3_68_81 3_71_80 3_60_82 3_61_82 3_61_81 3_64_82 3_62_81 3_64_81 3_71_72 3_72_71 3_71_81 3_72_73 3_74_73 3_73_74 3_73_80 3_73_81 3_74_75 3_74_77 3_73_79 3_74_82 3_74_81 3_68_83 3_64_83 3_75_73 3_75_74 3_75_75 3_75_77 3_76_76 3_77_78 3_76_74 3_77_73 3_79_74 3_78_77 3_79_78 3_81_74 3_80_75 3_81_75 3_82_75 3_67_83 3_81_79 3_82_79 3_81_76 3_82_76 3_79_81 3_78_79 3_79_79 3_82_80 3_81_82 3_76_81 3_75_80 3_82_74 3_84_76 3_84_77 3_86_76 3_86_81 3_83_82 3_84_82 3_86_77 3_88_75 3_85_82 3_79_82 3_54_79 3_66_78 3_73_82 3_53_82 3_55_73 3_57_73 3_58_72 3_54_78 3_56_80 3_58_79 3_68_75 3_69_75 3_68_78 3_71_83 3_67_82 3_81_77 3_78_80 3_80_80 3_84_74 3_86_78 3_61_74 3_78_82 3_77_82 3_87_80 3_70_82 3_61_76 3_52_82 3_59_73 3_65_72 3_67_72 3_68_72 3_66_73 3_56_78 3_57_78 3_54_83 3_59_74 3_58_74 3_59_75 3_60_74 3_62_75 3_63_74 3_64_74 3_65_74 3_58_78 3_62_77 3_63_77 3_60_78 3_63_76 3_62_79 3_61_78 3_60_77 3_60_76 3_68_74 3_65_77 3_70_79 3_70_78 3_66_79 3_68_79 3_67_81 3_69_80 3_66_82 3_68_82 3_72_80 3_72_77 3_73_76 3_70_81 3_65_83 3_75_76 3_77_75 3_78_73 3_79_77 3_69_83 3_70_83 3_80_78 3_80_77 3_77_81 3_78_81 3_80_82 3_80_81 3_81_81 3_82_82 3_83_75 3_83_77 3_85_78 3_88_79 3_89_74 3_83_81 3_82_81 3_58_76 3_79_80 3_57_77 3_63_75 3_67_77 3_72_78 3_82_77 3_86_79 3_64_78 3_66_83 3_86_75 3_75_82 3_85_80 3_77_77 3_74_80 3_59_72 3_66_72 3_57_74 3_63_78 3_66_76 3_70_75 3_64_80 3_71_79 3_68_80 3_66_81 3_73_73 3_71_75 3_72_79 3_72_76 3_74_78 3_77_76 3_78_76 3_80_73 3_80_74 3_78_78 3_79_76 3_81_78 3_77_80 3_80_79 3_83_79 3_83_76 3_84_80 3_85_77 3_86_80 3_89_79 3_87_78 3_84_81 3_87_77 3_88_77 3_88_76 3_73_78 3_51_80 3_76_78 3_73_72 3_65_73 3_54_73 3_64_76 3_67_74 3_69_74 3_71_76 3_68_77 3_67_78 3_61_80 3_67_80 3_70_80 3_65_81 3_72_75 3_72_81 3_76_73 3_76_77 3_78_75 3_80_76 3_75_79 3_66_84 3_69_82 3_82_78 3_77_79 3_81_80 3_76_80 3_76_79 3_83_78 3_85_75 3_84_75 3_83_74 3_83_80 3_84_79 3_85_79 3_84_78 3_87_79 3_85_74 3_85_76 3_85_81 3_87_75 3_87_74 3_88_74 3_85_83 3_86_82 3_87_81
+Baniçkacım	Balkan, Mevlana Sk. :9/A, Nilüfer	2881618	4021605	33	9
+Bandır	asfalt cad No:115, Fatsa	3755821	4102527	1	9
+Garanti Bankası	Atatürk Cd. No:17, Manavgat	3145045	3678636	12	9
+Garanti Bankası	Yalkır Cd. No:6, Karesi	2788813	3964904	12	9
+Garanti Bankası	Sipahioğlu Caddesi 11C, Bakırköy	2883793	4096437	12	9
+Garanti bankası	Nazım Hikmet Blv. No: 86/D, Esenyurt	2864524	4101642	12	9
+Garanti Bankası	İstanbul Caddesi 35A, Bağcılar	2886131	4103398	12	9
+Garanti Bankası	Sıracevizler Cd. No:19/A, Şişli	2898400	4105894	12	9
+Garanti Bankası	Mecidiye Mah, Dereboyu Cd. No: 41, Beşiktaş	2902570	4104970	12	9
+Garanti Bankası	Kelle İbrahim Cd. No: 2, Beykoz	2909180	4113376	12	9
+Garanti Bankası	İnönü Caddesi 87, Ortahisar	3971166	4100460	12	9
+Türkiye İş Bankası	Atatürk Blv No:230, Edirne	2657494	4166576	12	9
+Türkiye İş Bankası	Atatürk Cd. No:7A, Datça	2768643	3672726	12	9
+Türkiye İş Bankası	Cumhuriyet Cd. NO: 2, Muratpaşa	3070727	3688750	12	9
+Türkiye İş Bankası	Adnan Menderes Bulvarı 33, Muratpaşa	3070588	3689508	12	9
+Türkiye İş Bankası	Anadolu Cd. no :824Çiğli	2706311	3849347	12	9
+Türkiye İş Bankası	5173. Sokak 64A, Bornova	2720122	3843917	12	9
+Türkiye İş Bankası	Kurtuluş Cd. No:36, Biga	2724240	4022749	12	9
+Türkiye İş Bankası	Paşa Mh. 14, Şht. Teğmen Tahir Ün Cd. No:34, Akhisar	2784101	3892109	12	9
+Türkiye İş Bankası	Cumhuriyet Cd. No:16, Yatağan	2813912	3734227	12	9
+Türkiye İş Bankası	Bostan Sokağı No:7, Bakırköy	2882283	4095981	12	9
+Türkiye İş Bankası	Cumhuriyet Cd. No: 4A, Menteşe	2836514	3721310	12	9
+Türkiye İş Bankası	Abdi İpekçi Cd. No:12/1, Bayrampaşa	2891213	4103608	12	9
+Türkiye İş Bankası	Davutpaşa Cd. No:125, Zeytinburnu	2890738	4102039	12	9
+Türkiye İş Bankası	Acıbadem Cd. No:61, Kadıköy	2903782	4099884	12	9
+Türkiye İş Bankası	Bahadır Sokağı No:6A, Sultangazi	2888529	4109148	12	9
+Türkiye İş Bankası	Meltem Sk. Isbank Tower 1 No:6/43-45, Beşiktaş	2901224	4108259	12	9
+Türkiye İş Bankası	Sakarya-1. Cadde 46, Tepebaşı	3051834	3977406	12	9
+Türkiye İş Bankası	Çankaya Cd. No:4A	3285599	3988533	12	9
+Türkiye İş Bankası	Aşkabat Cd. No:15, Çankaya	3282595	3992305	12	9
+Türkiye İş Bankası	Ankara Cd. No:19, Kartal	2918704	4088869	12	9
+Türkiye İş Bankası	Lokman Hekim Caddesi 11, Pendik	2923420	4087668	12	9
+Türkiye İş Bankası	Çevreli Cd. No:8B, Altındağ	3287234	3996359	12	9
+Turkiye Is Bankasi	Başkomutan Cd. No:8/1, Gölcük	2978239	4071942	12	9
+Ziraat Bankası	Kıbrıs Cd. No:8, Bayramiç	2660995	3981033	12	9
+Ziraat Bankasi	Güllük Cd. No:71A, Muratpaşa	3069482	3689055	12	9
+Ziraat Bankası	Muratpaşa	3072215	3686863	12	4
+Ziraat Bankasi	Mithatpaşa Cd. No: 1002AA, Konak	2708877	3839819	12	9
+Ziraat Bankası	Özmen Cd. No:30A, Buca	2717387	3838266	12	9
+Ziraat Bankası	Hükümet Cd. No:2, Torbalı	2736145	3815031	12	9
+Ziraat Bankasi	Uğur Mumcu Blv. No:1A, Burhaniye	2697733	3950145	12	9
+Ziraat Bankası	Cumhuriyet Cd. No:63, Milas	2778089	3731507	12	9
+Ziraat Bankası	Atatürk Cd. No:6, Tire	2773287	3808805	12	9
+Ziraat Bankasi	Mehmet Akif Cd. No:73, Buca	2714350	3839316	12	9
+Ziraat Bankası	Mithatpaşa Cd. No:143, Salihli	2813840	3848581	12	9
+Ziraat Bankası	Hürriyet Blv. No: 2, Beylikdüzü	2866067	4100639	12	9
+Ziraat Bankasi	Hadımköy Yolu Cd No:84A, Esenyurt	2862490	4106011	12	9
+Ziraat Bankası	Mustafa Kemal Blv. No:7/3E, Büyükçekmece	2853668	4100842	12	9
+Ziraat Bankasi	İstanbul Cd. No:33A, Bağcılar	2886071	4103422	12	9
+Ziraat Bankası	İstasyon Cd. No:67A, Lüleburgaz	2735330	4139714	12	9
+Ziraat Bankası	Cumhuriyet Caddesi 70, Üsküdar	2903595	4102465		9
+Ziraat Bankası	Ziya Paşa Cd. No:49A, Odunpazarı	3053034	3977112	12	9
+Ziraat Bankası	İşgören Cd. 16a, Akçakoca	3112606	4108910	13	9
+Ziraat Bankasi	İstanbul Cd. No:11, Düzce	3115920	4083882	12	9
+Ziraat Bankasi	Kemal Köker Cd. No:5, Şahinbey	3737525	3706375	12	9
+Ziraat Bankası	Neşe Dursun Sk. No:11A, Bartın	3233499	4163696	12	9
+Ziraat Bankası	El Kahtavi Cd No:7A	3861590	3778725	12	9
+Ziraat Bankası	Ordu Cd. 13/A, Erzincan	3949072	3974860	12	9
+Ziraat Bank	Fevzi Çakmak Cd. No:1A, Gökçeada	2590523	4019376	12	9
+Ziraat Bank	Çarşı Cd. No:120, Çanakkale	2640206	4014662	13	9
+Ziraat Bank	Ali Çetinkaya Cd. No:132A, Muratpaşa	3072197	3688829	12	9
+Ziraat Bank	Atatürk Blv. No:45, Mut	3343907	3664391	12	9
+Ziraat Bank	Antalya Cd. No: 17A, Manavgat	3144315	3678679	12	9
+Ziraat Bank	Hükümet Cd. No:7, Bozdoğan	2831181	3767247	12	9
+Ziraat Bank	Hasan Tahsin Cd. No:1, Kiraz	2820436	3823048	12	9
+Ziraat Bank	Farabi Cd. No:42, Melikgazi	3550904	3872156	12	9
+Ziraat Bank	Cumhuriyet Cd. No:82A, Kilis	3711977	3671637	12	9
+Ziraat Bank	11-Belediye Sk. No:1, Sivas	3701730	3975112	12	9
+Ziraat Bank	Saha, Atatürk Blv. No:32, Nizip	3779250	3700984	12	9
+Ziraat Bank	Çarşı, Atatürk Cd. No:2, Gerze	3519933	4180321	12	9
+Ziraat Bank	Niyazi Çavuşoğlu Cd. No:1, Çayeli	4072340	4108762	12	9
+Garanti Bank	Hakkı Ege Caddesi 2B, Dalaman	2880111	3676680	12	9
+Garanti Bank	Bülent Ecevit Blv. No:93/B, Muratpaşa	3076257	3685787	12	9
+Garanti Bank	Yeşilırmak Cd. No:26, Kepez	3071539	3691917	12	9
+Garanti Bank	129. Sokak 1C, Bornova	2725136	3845943	12	9
+Garanti Bank	Üçevler Mah. Nilüfer Cad, 6. Cd. No: 6	2893909	4020996	12	9
+Garanti Bank	Bağdat Caddesi 270C, Kadıköy	2906327	4096947	12	9
+Garanti Bank	Mahmutbey Cd. No: 66 D:C, Bağcılar	2883624	4102611	12	9
+Garanti Bank	Osmangazi Cd. No: 79/A, Bağcılar	2885910	4104079	12	9
+Garanti Bank	Sultan Selim Cd. No: 16/A, İstanbul	2900415	4109067	12	9
+Garanti Bank	Mermerciler Caddesi 1, Tuzla	2938301	4088044	12	9
+Garanti Bank	İbrahim Ağa Cd. No:54, Gebze	2943082	4080450	12	9
+Garanti Bank	İstiklal Cd. 124/A, Maltepe	2913050	4094200	12	9
+Garanti Bank	Yukarı Dudullu Mah. A Blok No: 1, Keresteciler Sitesi, Ümraniye	2915725	4100511	12	9
+Garanti Bank	Merkez Mah. Amiral Sağlam Cad. Dumlu İş Merkezi, No: 4/E, Gölcük	2982115	4072056	12	9
+Garanti Bank	Gen. Dr. Tevfik Sağlam Cd No: 74, Keçiören	3284233	3997337	12	9
+Garanti Bank	Nuri Pamir Cd. No:19C, Keçiören	3286656	3999920	12	9
+Garanti Bank	İnönü Cd. No:69, Çorum	3495135	4054597	12	9
+Garanti Bank	Yunus Emre Cd. No: 69 A, Haliliye	3881223	3717249	12	9
+Garanti Bank	Gülbaharhatun Cad No:172/A, Vakfıkebir	3927719	4104826	12	9
+Garanti Bank	Zübeyde Hanım Cd. No: 129/A, Altınordu	3788855	4097726	12	9
+Bankoğlu Mobilya	Prof. Dr. Yaşar Uçar Cd. No:36, Serik	3110535	3691421	33	9
+Banco Merkez	Mustafa Kemal Atatürk Blv. No:48 A O.S.B, Çiğli	2703736	3849555		9
+Ray-Ban	İstiklal Cd. No:118, Beyoğlu	2897664	4103303	33	9
+Banyan Restaurant	Yıldız Muallim Naci Caddesi &, Salhane Sk. No:3, Beşiktaş	2902508	4104766	1	9
+Ziraat BankasÄ±	İstiklal Cd. No:81, İlkadım	3633433	4128512	12	9
+Vakıflar Bankası	Orta Mah, Bartın	3233789	4163219	12	9
+Türkiye İş Bankası Bankamatik	Evka 3 Mahallesi 129. Sokak No:1F, İzmir	2725158	3845961	12	9
+Türkiye İş Bankası Bankamatik	Güzelhisar Mahallesi Denizli Bulvari No:15A, Aydın	2784900	3783887	12	9
+Türkiye İş Bankası Bankamatik	İhsaniye Mahallesi İzmir Yolu Caddesi No:120, Bursa	2898160	4021174	12	9
+Türkiye İş Bankası Bankamatik	Atatürk Mahallesi İkitelli Caddesi No:110A, İstanbul	2879709	4105069	12	9
+Turkiye Is Bankasi Bankamatik	Hüdai Cd. No:3/A, Karatay	3252473	3792020	13	9
+Ziraat Bankası ATM	Alaçatı Mahallesi 11071. Sokak, İzmir	2637413	3828775	13	9
+Ziraat Bankası ATM	Edremit	2698599	3959858	12	4
+Ziraat Bankası Atm	Çetinkaya Sk. No:1, Germencik	2760250	3787051	13	9
+Ziraat Bankası ATM	Siyavuşpaşa Mahallesi Mustafa Kemal Paşa Caddesi No:4-8, İstanbul	2885200	4100082	12	9
+Ziraat Bankası ATM	Karayvatlar Mahallesi Cumhuriyet Caddesi, Burdur	3059398	3745675	12	9
+Ziraat Bankası Atm	Ziraat Sk. No:2, Kütahya	2997918	3941800	13	9
+Ziraat Bankası Atm	Milli Egemenlik Cd. No:46, Emirgazi	3383543	3790273	13	9
+Ziraat Bankası Atm	5. Cd. No:61, Kocasinan	3547159	3872357	13	4
+T.C. Ziraat Bankası	Akçay Caddesi 175, Gaziemir	2713670	3832660	12	9
+T.C. Ziraat Bankası	Çarşı Mah, Bodrum	2743082	3703444	12	9
+T.C. Ziraat Bankası	Atatürk Bulvarı 111, Turgutlu	2770873	3850165	12	9
+T.C. Ziraat Bankası	Turgut Özal Millet Caddesi 152, Fatih	2893077	4101719	12	9
+T.C. Ziraat Bankası	Nasuhubey Caddesi 20, Haymana	3249421	3943285	12	9
+T.C. Ziraat Bankası	Güzelyalı Mah. Kenan Evren Bulv, Çukurova	3529895	3704771	12	9
+T.C. Ziraat Bankası	Halıfuarı Caddesi 5, Bünyan	3585884	3884550	12	9
+T.C. Ziraat Bankasi	Söğütlü Şubesi	3047333	4090556	12	9
+T.C. Ziraat Bankası	İnönü Caddesi 54/a, Cide	3300067	4189271	12	9
+Yapı Kredi Bank	Çarşı Cd. No:72, Çanakkale	2640121	4014774	12	9
+Yapi Kredi Bank	Mehmet Hilmi Cd. No:50, Bodrum	2726159	3700796	12	9
+Yapi Kredi Bank	Kıbrıs Şehitleri Cd. No:42, Bodrum	2743626	3704185	12	9
+Yapi Kredi Bank	İzmir Blv. No:20, Efeler	2784355	3783863	12	9
+Yapi Kredi Bank	Hükümet Cd. No:28, Süleymanpaşa	2751332	4097819	12	9
+Yapi Kredi Bank	Cumhuriyet 5. Cd No:4A, Büyükçekmece	2858023	4102264	12	9
+Yapı Kredi Bank	2422. Sk No:23-25-27-29, Bağcılar	2882765	4106486	12	4
+Yapi Kredi Bank	Heybeli Cd. No:9A, Güngören	2887126	4100845	12	9
+Yapı Kredi Bank	Şair Ahmet Kutsi Tecer Cd. No:47, Güngören	2888749	4100751	12	9
+Yapi Kredi Bank	Çengelköy Cd. No:49A, Üsküdar	2905447	4104925	12	9
+Yapi Kredi Bank	Bağarası Sk. No:1, Beşiktaş	2904340	4107751	12	9
+Yapi Kredi Bank	Hükümet Cd. No:18, Ünye	3728652	4113006	12	9
+Yapi Kredi Bank	Süleyman Felek Cd. No:75, Altınordu	3788055	4098455	12	9
+Yapı Kredi Bankası	Fevzipaşa - Vehbibey Mh, Atatürk Blv. No:121, Ayvalık	2669197	3931843	12	9
+Yapı Kredi Bankası	Atatürk Blv. No:219, Konyaaltı	3063650	3686671	12	9
+Yapı Kredi Bankası	2825. Sk. No:30, Konak	2717504	3843172	12	4
+Yapı Kredi Bankası	538. Sk. No:6A, Bornova	2721898	3846663	12	4
+Yapı Kredi Bankası	Süzer Blv. No:11, Başakşehir	2868697	4106244	12	9
+Yapı Kredi Bankası	Matbaacılar Cd. No:225/1, Bağcılar	2884917	4105726	12	9
+Yapı Kredi Bankası	58. Bulvar Cd. No:53, Zeytinburnu	2890382	4099117	12	9
+Yapı Kredi Bankası	Tersane Cd. No:44, Beyoğlu	2897268	4102287	12	9
+Yapı Kredi Bankası	Ortabahçe Caddesi 15, Beşiktaş	2900448	4104381	12	9
+Yapı Kredi Bankası	Mah. No:, Otopazarı Sk. No:7, Burdur	3028598	3771862	12	9
+Yapı Kredi Bankası	Turizm Cd. No:14A, Aksaray	3402667	3837156	12	9
+Yapı Kredi Bankası	Irmak Cd No:9, Kozan	3581637	3744792	12	9
+Yapı Kredi Bankası	Cumhurbaşkanı, Turgut Özal 2 Blv No:42, Altındağ	3284129	3995430	12	9
+Yapı Kredi Bankası	Dr. Sadık Ahmet Cd. No:55A, Tuzla	2929650	4085148	12	9
+Yapı Kredi Bankası	Ankara Cd. No:57, Kartal	2918852	4088861	12	9
+Yapı Kredi Bankası	Ihlamur Sk. No:23, Pendik	2923284	4087926	12	9
+Yapı Kredi Bankası	İnönü Cd. No:83A, Kadıköy	2909120	4097900	12	9
+Yapı Kredi Bankası	Şht. Cahar Dudayev Cd. No:36, Ataşehir	2907864	4099558	12	9
+Yapı Kredi Bankası	Amiral Sağlam Caddesi&nbsp No:13, Gölcük	2982052	4071863	12	9
+Yapı Kredi Bankası	Aşıkpaşa Cd. No:50A, Keçiören	3286494	3999863	12	9
+Yapı Kredi Bankası	Fethiye Cd. No:18, İzmit	2992644	4076347	12	9
+Yapı Kredi Bankası	Gazi Cd. No:19, İlkadım	3633178	4129168	12	9
+Yapı Kredi Bankası	Kadri Eroğan Cd. No:4A, Haliliye	3879235	3715946	12	9
+Yapı Kredi Bankası	Reşadiye Caddesi 51A, Fatsa	3750286	4102958	12	9
+Ziraat Bank ATM	Zafer Cd. No:41, Kırıkkale	3350609	3984234	13	9
+Türkiye İş Bankası Konyaaltı	Atatürk Blv. No:85A, Konyaaltı	3064230	3687287	12	9
+Banio Yapı Market	Uncalı Mahallesi 32.Cadde Çayırlı Pınarlar Sitesi, A-1/A-2 Blok 1, D:2, Konyaaltı	3062615	3688175	33	9
+Garanti Bank Mersin	Gazi Mustafa Kemal Blv. No:292/A, Yenişehir	3460323	3678589	12	9
+Ziraat Bankası Makam	Atatürk Cd No:2, Tarsus	3489378	3691663	12	9
+Banco Cigli Store	Aosb, Anadolu Cd. No:949, Çiğli	2706527	3849164	33	9
+Ziraat Bankası Denizbostanlı	Cemal Gürsel Cd. No:99A, Karşıyaka	2709625	3845800	12	9
+Ziraat Bankası Misafirhanesi	Talatpaşa Blv No:19, Konak	2714102	3843407	4	9
+Baniçkacı Unlu Mamulleri	Baniçkacı Unlu Mamulleri, 1001. Sk. No:7, Bornova	2721665	3848346	33	9
+Garanti Bankası Aydın	Açı Özel Eğitim Kurumları Sitesi, Gençlik Cd. No:4/A, Efeler	2784348	3784856	12	9
+Dacia Somtaş Bandırma	Gönen Yolu Cd. 2 km, Bandırma	2795017	4033919	33	9
+Halkbank Bandırma Şubesi	İsmet İnönü Cd. No: 32, Bandırma	2796978	4035283	12	9
+Bandırma Palas Hotel	Cumhuriyet Cd. No:10, Bandırma	2796951	4035346	4	9
+Ziraat BankasÄ± Merinos	2. Kanal Cd. No:1A, Osmangazi	2904739	4020278	12	9
+Banicka Kahvaltı Salonu	Hamidiye Cd. No:94, Osmangazi	2899186	4024270	1	9
+Garanti Bankası Şubesi	Sefaköy, Halkalı Cd No: 207, Küçükçekmece	2879410	4100932	12	9
+Garanti Bankası Şubesi	1464. Cad. No: 36/A, Etimesgut	3261258	3995250	12	9
+Tahsin Banguoglu Ilkokulu	2. Tolga Sokak 1, Küçükçekmece	2880544	4105725	10	9
+Vize, Ziraat Bankasi	Sok-Kırklarelı Vıze Me, Atatürk Caddesi 70	2776597	4157319		9
+Ergene Ziraat Bankası	Ergene	2776912	4118675	12	4
+The Bank Hotel Istanbul	Bankalar Cd. No:5 D:1, Beyoğlu	2897438	4102364	4	9
+Türkiye İş Bankası Yalvaç	Gazi Paşa Cd. No:32, Yalvaç	3117941	3829650	12	9
+Ziraat Bankası Müzesi	Atatürk Blv No: 8, Altındağ	3285397	3993924	21	9
+Ziraat Katılım Bankası	10. Sk. No:4, Melikgazi	3536736	3873544	12	4
+Ziraat Bankası Pendik	Gazi Paşa Cd. No:45 D:1, Pendik	2923382	4087804	12	9
+Ziraat Bankası Yenişehir	Cumhuriyet Cd. No:90/1, Yenişehir	2964963	4026149	12	9
+Ziraat Bankası Bilecik	Tevfik Bey Cd. No:53, Bilecik	2998021	4014349	12	9
+Garanti Bank Alaçatı Branch	Kemalpaşa Cd. 50/A-B, Çeşme	2637440	3828473	12	9
+Ziraat Bankasi Edirne Subesi	Hükümet Cd. No: 1, Edirne	2655276	4167710	12	9
+Ziraat Bankası Selimiye Edirne	Atatürk Blv No: 226, Edirne	2657561	4166515	12	9
+Kuveyt Türk Katılım Bankası	Tavukçuyolu Cd No:252A, Ümraniye	2915346	4100291	12	9
+Kuveyt Türk Katılım Bankası	Cevdet Sunay Caddesi 35, Osmaniye	3624968	3707434	12	9
+Kuveyt Türk Katılım Bankası	Fevzi Paşa Caddesi 37/3, Erzincan	3949642	3974626	12	9
+Ziraat Bankası Kepez Antalya	Yeşilırmak Cd. No:27A, Kepez	3071486	3691679	12	9
+Ziraat Bankası Mersin Şubesi	Kuvayi Milliye Cd. No:4A, Akdeniz	3463018	3679767	12	9
+Ziraat Bankası Narlıdere Subesi	Mithatpaşa Cd. No:243, Narlıdere	2701041	3839411	12	9
+Yapi Kredi Bank ATM	Fatih Sultan Mehmet Blv. No:61A, Nilüfer	2897805	4022192	12	9
+Ziraat Bankası Söke Şubesi	Aydın Cd. No:12, Söke	2740416	3775309	12	9
+Ziraat Bankası Yıkıkkemer Şubesi	848/5. Sk. No:2, Buca	2716319	3840336	12	4
+Garanti Bank Buca Branch	Çevik Bir Meydanı, 255. Sk. No: 3/A, Buca	2716900	3838329	12	9
+Ziraat Bankası 1.Bölge Başkanlığı	Gazi Bulvarı 10, Konak	2713315	3842428	12	9
+Ziraat Bankası Manisa Şubesi	1.Anafartalar Mahallesi Mustafa Kemal Paşa Caddesi No: 9 / A 45010, Manisa	2743314	3861409	12	9
+Ziraat Bankası Saruhanlı Şubesi	Cumhuriyet Meydanı No:18, Saruhanlı	2757028	3873517	12	9
+Ziraat Bankası Alaşehir Şubesi	Sekine Evren Cd. No:67, Alaşehir	2851435	3835135	12	9
+Türkiye İş Bankası Salihli Şubesi	Mithatpaşa Cd. No:155, Salihli	2813967	3848635	12	9
+Bandırma Kurtulus Dugun Sarayı	Kapalı Pazar Yeri Kat 2, Bandırma	2798243	4035082		9
+Emlak Kredi Bankası Ortaokulu	19 Mayıs Cd No:14, Bakırköy	2885315	4097821	10	9
+Bandırma Vetmedipol Veteriner Kliniği	1075. Sk No:15/17, Bandırma	2794427	4034256	33	4
+Beto Kamçı Tattoo - Bandırma	Saatçiler Caddesi 32, Bandırma	2797087	4035420		9
+Yapı Kredi - Bandırma Şubesi	İsmet İnönü Cd. No:45, Bandırma	2797081	4035378	12	9
+Ziraat Bankası Mudanya Şubesi	Mustafa Kemal Paşa Cd. No:44, Mudanya	2888106	4037891	12	9
+Ziraat Bankası Gençosman Şubesi	Dr. Sadık Ahmet Caddesi 177, Osmangazi	2905834	4019985	12	9
+Ziraat Bankası Tekirdağ Şubesi	Eskicami-Ortacami Mahallesi Orta Cami Sokak No: 1 59000 Süleymanpaşa, Tekirdağ	2751423	4097854	12	9
+Nihat Sami Banarlı Ortaokulu	Zembil Sk. No:2, Ümraniye	2910343	4101020	10	9
+Türkiye İş Bankası Kıraç Şubesi	Hadımköy Yolu Cd No:57D, Büyükçekmece	2862666	4104211	12	9
+Garanti Bank Bahcesehir Subesi	Süzer Blv. No:7, Başakşehir	2868747	4106231	12	9
+Ziraat Bankası Florya Şubesi	Florya Cd. No:63D, Bakırköy	2879646	4098616	12	9
+Luleburgaz Yapi Kredi Bankasi	Yapı Kredi Bankası, Turgutbey Caddesi 24, Lüleburgaz	2735278	4140790	13	9
+Garanti Bank Hadimkoy Subesi	Avrupa Otoyolu Hadımköy Bağlantısı No:194, Esenyurt	2862529	4107823	12	9
+Garanti Bankası Çemberlitaş Şubesi	Yeniçeriler Cd. No:35, Fatih	2896876	4100854	12	9
+Türkiye İş Bankası Galata Şubesi	Bankalar Cd. No:7, Beyoğlu	2897407	4102373	12	9
+Turkey İş Bank Museum	Bankacılar Sk. No:2, Fatih	2897258	4101612	21	9
+Ziraat Bankası Cağaloğlu Şubesi	Ankara Cd. No:4, Fatih	2897501	4101124	12	9
+Ziraat Bankası Burdur Şubesi	Pazar Mahallesi Gazi Caddesi No: 56 / 1 15100 Burdur	3028570	3771885	12	9
+Garanti Bank Yeniköy Şubesi	Köybaşı Cd. No: 116/A, Sarıyer	2906749	4111887	12	9
+Ziraat Bankası Meram Şubesi	Sivaslı Ali Kemal Cd. No:6, Meram	3245980	3786657	12	9
+Ziraat Bankası Konya Şubesi	Sahibiata Mahallesi Vali Muammerbey Caddesi, Konya	3249704	3787169	12	9
+Ziraat Bankası Isparta Şubesi	Kutlubey Mahallesi 114 Caddesi No: 25 / 1 32100 Isparta	3055590	3776438	12	9
+Türkiye İş Bankası Konya Ticari	Ankara Cd. No:226, Karatay	3252782	3792414	12	9
+Ziraat Bankası Uşak Şubesi	Kurtuluş Mahallesi İsmet Paşa Caddesi, Uşak	2940524	3867627	12	9
+Garanti Bank Nalçacı Şubesi	Ahmet Hilmi Nalçacı Cd. No: 118, Selçuklu	3249764	3789185	12	9
+Yörükoğulları Banaz Park Otel	Kılınç Aslan Sk. No:15, Banaz	2975494	3873932	4	9
+Ziraat Bankası Eskişehir Şubesi	İki Eylül Cd. No:57, Odunpazarı	3051942	3977094	12	9
+Ziraat Bankası Sinanpaşa Şubesi	Cumhuriyet Cd No:10, Sinanpaşa	3024649	3874781	12	9
+Ziraat Bankası Afyonkarahisar Şubesi	Burmalı Mahallesi Milli Egemenlik Caddesi No: 18 / 1 03300, Afyonkarahisar	3053907	3875576	12	9
+Ziraat Bankası Karaman Şubesi	tahsin ünal Mahallesi ismet paşa Caddesi no: 13 b 70100 karaman	3321644	3718288	12	9
+Türkiye İş Bankası Aksaray Şubesi	Atatürk Blv. No:100/9, Aksaray	3402886	3836767	12	9
+Ziraat Bankası Nevşehir Şubesi	Camicedit Mahallesi Atatürk Bulvari No: 1 50100 Nevşehir	3471486	3862500	12	9
+Ziraat Bankası Ürgüp Şubesi	Atatürk Blv. No:36, Ürgüp	3491297	3863144	12	9
+Ziraat Bankası Cevizlidere Şubesi	Cevizlidere Cd. No:29A, Çankaya	3281851	3988885	12	9
+Garanti Bank Branch Ovecler	1042. Cad No:55, Çankaya	3282896	3988607	12	9
+Ziraat Bankası Kırşehir Şubesi	Aşıkpaşa Mahallesi Dr.İsmail Yağız Caddesi No: 1 / 2 40100 Kırşehir	3416229	3914642	12	9
+Garanti Bankası Kayseri Şubesi	Sivas Blv. No:126/A, Melikgazi	3551876	3873003	12	9
+Ziraat Bankası Beşevler Şubesi	35. Cadde No:1, Çankaya	3282622	3993187	12	9
+Ziraat Bankası Kayaş Şubesi	Kayaş Cd. No:105, Mamak	3297077	3991371	12	9
+Ziraat Bankası Erikli Şubesi	Erikli Cd. No:64A, Yıldırım	2914079	4018761	12	9
+Garanti Bank Kurtköy Şubesi	Ankara Cd. No: 330/A, Pendik	2928586	4090555	12	9
+Garanti Bank Branch Darica	İstasyon Cd. No:443, Darıca	2940305	4077573	12	9
+Ziraat Bankasi Darica Subesi	İstasyon Cd, Darıca	2940616	4077916	12	9
+Ziraat Bankası Akdere Şubesi	Mehmet Ali Altın Cd No:47A, Mamak	3288561	3992170	12	9
+Ziraat Bankası Abidinpaşa Ankara	Tıp Fakültesi Cd. No:105A, Mamak	3289100	3992866	12	9
+Yapı Kredi Bankası Dolayoba	Akseki Sokağı No:1, Pendik	2924710	4089504	12	9
+Ziraat Bankası Değirmendere Şubesi	Başkomutan Cd. No: 16A, Gölcük	2978248	4071881	12	9
+Özel Bando Çocuk Evi	Şehit Burak Kurtuluş Caddesi 130, Ümraniye	2912684	4100114	10	9
+Ziraat Bankası Akyazı Şubesi	Ada Cd. No:340, Akyazı	3062548	4068431	12	9
+Ziraat Bankası Bolu Şubesi	İzzet Baysal Cd. No:89, Bolu	3160734	4073220	12	9
+Ziraat Bankası Arifiye Şubesi	Şht. Mustafa Sezer Cd. No:1A, Arifiye	3036137	4071476	12	9
+Ziraat Bankasi Yenimahalle Subesi	Ragıp Tüzün Cd. No:132, Yenimahalle	3281296	3996577	12	9
+Ziraat Bankasi Amasya Subesi	Ziya Paşa Blv. No:29, Amasya	3583080	4065157	12	9
+Ziraat Bankası Kocaeli Şubesi	Hürriyet Cd. No:41, İzmit	2992402	4076290	12	9
+Ziraat Bankası Hendek Şubesi	Cumhuriyet Meydanı No:1, Hendek	3074313	4079715	12	9
+Ziraat Bankası Karabük Şubesi	Bayır Mahallesi Fevzi Fırat Caddesi No: 82 A 78030 Karabük	3261455	4119634	12	9
+Ziraat Bankası Ipekyolu Şubesi	İpekyol Blv. No:35A, Haliliye	3878846	3716503	12	9
+Ziraat Bankası Şanlıurfa Şubesi	Atatürk Blv No:53, Haliliye	3879216	3715971	12	9
+Ziraat Bankası Bulancak Şubesi	Atatürk Cd. No:15, Bulancak	3823202	4093820	12	9
+Ziraat Bankası Dereli Şubesi	Cemal Müdür Caddesi 24, Dereli	3844934	4073934	12	9
+Ziraat Bankası Trabzon Şubesi	Kahramanmaraş Cd. No:16, Ortahisar	3972748	4100598	12	9
+Ziraat Bankası Şırnak Şubesi	cumhuriyet Mahallesi atatürk Bulvari no: 18 a 73000 şirnak	4245633	3752271	12	9
+Garanti Bank Erzurum Subesi	Gürcükapı Cd. No:65, Yakutiye	4127440	3991096	12	9
+Ziraat Bankası Gelibolu/Çanakkale Şubesi	Camiikebir Mahallesi Zübeyde Hanım Caddesi No: 5 17500 Gelibolu, Çanakkale	2667200	4040622	12	9
+Ziraat Bankası Keşan/Edirne Şubesi	Büyük Cami Mahallesi İsmet İnönü Caddesi No: 27 / A 22800 Keşan Edirne	2663142	4085320	12	9
+Ziraat Bankası Marmaris Muğla Şubesi	Kordon Cd. No:14, Marmaris	2827283	3685205	12	9
+Türkiye İş Bankası Dalyan Muğla Şubesi	Atatürk Blv. No:1, Ortaca	2864288	3683429	12	9
+Ziraat Bankasi Demre/Antalya Subesi	Ertuğrul Günay Cd. No:28A, Demre	2998806	3624159	12	9
+Ziraat Bankası Kaş/Antalya Şubesi	Andifli Mahallesi Atatürk Bulvari No: 19 / 1 07580 Kaş Antalya	2963896	3620078	12	9
+Ziraat Bankası Seydikemer/Muğla Şubesi	Cumhuriyet Mahallesi İnönü Caddesi No: 12 48850 Seydikemer Muğla	2936314	3664653	12	9
+Ziraat Bankası Kınık/Antalya Şubesi	Kınık Mahallesi Belediye (Merkez) Caddesi No: 5 A 07960 Kaş Antalya	2932009	3635170	12	9
+Ziraat Bankası Kumluca Antalya Şubesi	Hasan Tuna Cd No:14, Kumluca	3028438	3636733	12	9
+Ziraat Bankasi Uncali Antalya Subesi	Uncalı Mh. Gazi Mustafa Kemal B No:121, Konyaaltı	3062586	3688145	12	9
+Ziraat Bankası Kemer/Antalya Şubesi	Yeni Mahallesi Dr.Derviş Eroğlu Dörtyol Bulvari No: 54 / 1 07980, Antalya	3054988	3660035	12	9
+Türkiye İş Bankası Anafartalar Caddesi Antalya	Güllük Cd. No:78A, Muratpaşa	3069388	3689288	12	9
+Ziraat Bankası Kırcami/Antalya Şubesi	Yeşilbahçe Mahallesi Avni Tolunay Caddesi No: 80 A 07160 Muratpaşa, Antalya	3073348	3687043	12	9
+Ziraat Bankası Silifke/Mersin Şubesi	Saray Mahallesi Menderes Caddesi No: 21 33940 Silifke Mersin	3392569	3637698	12	9
+Ziraat Bankası Alanya/Antalya Şubesi	Çarşı, İzzet Azakoğlu Cd. No:50, Alanya	3200062	3654179	12	9
+Ziraat Bankası Erdemli Mersin Şubesi	Alparslan Türkeş Blv. No:252A, Erdemli	3430862	3660487	12	9
+Ziraat Bankası Yenişehir Mersin Şubesi	İsmet İnönü Blv. No:314A, Yenişehir	3459577	3679759	12	9
+Ziraat Bankası Toroslar/Mersin Şubesi	Tozkoparan Mahallesi Kuvayi Milliye Bulvari No: 222 A 33080 Toroslar, Mersin	3461525	3681655	12	9
+Ziraat Bankası Güzelbahçe/İzmir Şubesi	Yalı Mahallesi Mithatpaşa Caddesi No: 347 B 35310 Güzelbahçe İzmir	2689423	3837822	12	9
+Ziraat Bankasi Didim Aydin Subesi	Atatürk Blv. No:168A, Didim	2726682	3737302	12	9
+Yapı Kredi Bankası Söke Şubesi	Basmacılar Cd. No: 7B, Söke	2740444	3775290	12	9
+Türkiye İş Bankası Mavişehir İzmir Şubesi	Aziz Nesin Blv. No:24, Karşıyaka	2707510	3847248	12	9
+Ziraat Bankası Karşıyaka İzmir Şubesi	Kemal Paşa Cd. No:97, Karşıyaka	2711750	3845664	12	9
+Ziraat Bankası Çankaya/İzmir Şubesi	Yenigün Mahallesi Fevzipaşa Bulvari, İzmir	2713717	3842235	12	9
+Türkiye İş Bankası Edremit Balıkesir Şubesi	Menderes Blv. No:11, Edremit	2702037	3959246	12	9
+Türkiye İş Bankası Dikili İzmir Şubesi	Şht. Sami Akbulut Cd. No:47, Dikili	2688822	3907071	12	9
+Turkiye Is Bankasi Yeniliman/Izmir Branch	Atatürk Cd. No:380/1, Konak	2714408	3844223	12	9
+Türkiye İş Bankası Bergama İzmir Şubesi	Bankalar Cd. No:52, Bergama	2718000	3912165	12	9
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+Ziraat Bankası Bornova/İzmir Şubesi	Kazımdirik Mahallesi Mustafa Kemal Caddesi No: 17 A 35100 Bornova, İzmir	2721641	3846500	12	9
+Ziraat Bankası Biga/Çanakkale Şubesi	Kurtuluş Cd. No:35, Biga	2724229	4022768	12	9
+Yapi Kredi Bank - Branch Milas	Gümüşlük Cd. No:12, Milas	2777897	3731676	12	9
+Yapı Kredi Bankası - Tire Şubesi	İsmail Taşlı Cd No:3, Tire	2773526	3808771	12	9
+Ziraat Bankası Karpuzlu/Aydın Şubesi	Yeni Mahallesi Fatih Sokak No: 26 C / C 09540 Karpuzlu Aydın	2783560	3755685	12	9
+Ziraat Bankası Şehzadeler/Manisa Şubesi	Arda Mahallesi Avni Gemicioğlu Caddesi No: 82 B 45020 Şehzadeler, Manisa	2742072	3861755	12	9
+Türkiye İş Bankası Kırkağaç Manisa Şubesi	53. Sk. No:128, Kırkağaç	2767246	3910498	12	4
+Ziraat Bankası Nazilli/Aydın Şubesi	Altıntaş Mahallesi 155 Sokak No: 1 A 09800 Nazilli Aydın	2832820	3791581	12	9
+Ziraat Bankası Akhisar/Manisa Şubesi	Paşa Mahallesi 14.(Şehit Teğmen Tahir Ün) Caddesi No: 85 45200, Manisa	2783852	3892149	12	9
+Ziraat Bankasi Yatagan/Mugla Subesi	Atatürk Cd. No:13A, Yatağan	2813703	3734240	12	9
+Türkiye İş Bankası Basmane İzmir Şubesi	Anafartalar Cd. No:765, Konak	2714354	3842178	12	9
+Ziraat Bankası Simav/Kütahya Şubesi	4 Eylül Mahallesi Tevfik Fikret Caddesi No: 1 43500 Simav Kütahya	2897844	3908931	12	9
+Ziraat Bankası Eşme Uşak Şubesi	Kemer Cd. No:3, Eşme	2896886	3839938	12	9
+Ziraat Bankası Menteşe/Muğla Şubesi	Emirbeyazıt Mahallesi Zübeyde Hanım Caddesi No: 12 B 48000 Menteşe, Muğla	2836119	3721186	12	9
+Ziraat Bankasi Caddebostan Istanbul Subesi	Bağdat Cad. No:279A, Kadıköy	2906546	4096856	12	9
+Ziraat Bankası Parseller/İstanbul Şubesi	Mustafa Kemal Paşa Mahallesi İstiklal Caddesi No: 56 A 34320 Avcılar, İstanbul	2870824	4099947	12	9
+Ziraat Bankası Tepeüstü İstanbul Şubesi	İnönü Cd. No:53A, Küçükçekmece	2877622	4099704	12	9
+Garanti Bank Central Cad. Branch	Halkalı Cd No: 157/A, Küçükçekmece	2879786	4100411	12	9
+Ziraat Bankası Hayrabolu Tekirdağ Şubesi	Uzun Köprü Cd. No:15, Hayrabolu	2710597	4121382	12	9
+Ziraat Bankası Babaeski/Kırklareli Şubesi	Hacıhasan Mahallesi Fatih Caddesi No: 14 A 39200 Babaeski Kırklareli	2709567	4142838	12	9
+Ziraat Bankası Lüleburgaz Kırklareli Şubesi	İstanbul Cd. No: 1, Lüleburgaz	2735094	4140871	12	9
+Ziraat Bankası Pınarhisar/Kırklareli Şubesi	Beylik Mahallesi Salih Bilinmez Caddesi No: 1 A 39300 Pınarhisar, Kırklareli	2751832	4162434	12	9
+Ziraat Bankası Silivri/İstanbul Şubesi	Alibey Mahallesi Başkomutan Caddesi No: 75 34570 Silivri İstanbul	2824792	4107371	12	9
+Ziraat Bankası Arnavutköy/İstanbul Şubesi	Arnavutköy Merkez Mahallesi Necip Fazıl Caddesi No: 16 / 1 34275, İstanbul	2874354	4118437	12	9
+Ziraat Bankasi Esenler Istanbul Subesi	Atışalanı Cd. No:112, Esenler	2887951	4104466	12	9
+Garanti Bankasi Topkapi Maltepe Subesi	İbrahimağa Caddesi 1, Bayrampaşa	2891609	4103069	12	9
+Ziraat Bankası Fındıkzade/İstanbul Şubesi	Haseki Sultan Mahallesi Kızılelma Caddesi No: 11 A 34096 Fatih, İstanbul	2893889	4101140	12	9
+Ziraat Bankası Bahariye/İstanbul Şubesi	Osmanağa Mahallesi General Asım Gündüz Caddesi No: 37 34710 Kadıköy, İstanbul	2902825	4098703	12	9
+Türkiye İş Bankası Rıhtım Kadıköy Şubesi	Söğütlüçeşme Cad. No:1, Kadıköy	2902473	4099138	12	9
+Ziraat Bankası Üsküdar/İstanbul Şubesi	Mimar Sinan Mahallesi Hakimiyeti Milliye Caddesi, İstanbul	2901614	4102229	12	9
+Ziraat Bankası Çemenzar/İstanbul Şubesi	Merdivenköy Mahallesi Fahrettin Kerim Gökay Caddesi No: 201 34732, İstanbul	2906346	4098307	12	9
+Garanti Bank Gazi Mahallesi Şubesi	İsmet Paşa Cd. No:9, Sultangazi	2889904	4109996	12	9
+Ziraat Bankası Eyüpsultan/İstanbul Şubesi	İslambey Mahallesi Fahri Korutürk Caddesi No: 21 / 1 34050 Eyüpsultan, İstanbul	2893209	4104833	12	9
+Turkiye Is Bankasi Topcular Istanbul Subesi	Rami Kışla Cd. No:19A, Eyüpsultan	2892183	4103902	12	9
+Ziraat Bankası Göktürk/İstanbul Şubesi	Göktürk Merkez Mahallesi Camii Sokak No: 11 Z02 / 1 34077 Eyüpsultan, İstanbul	2889110	4117870	13	9
+Turkiye Is Bankasi Alibeykoy Istanbul Subesi	Namık Kemal Cd. No:42, Eyüpsultan	2894497	4107707	12	9
+Turkiye Is Bankasi Besiktas Istanbul Subesi	Beşiktaş Cd. No:7A	2900395	4104168	12	9
+Ziraat Bankası Nişantaşı/İstanbul Şubesi	Teşvikiye Mahallesi Vali Konağı Caddesi, İstanbul	2899411	4105405	12	9
+Ziraat Bankası Maslak Genel Müdürlük	Maslak Mahallesi Eski Büyükdere Caddesi No:39, İstanbul	2902157	4110875	12	9
+Ziraat Bankası Döşemealtı/Antalya Şubesi	Bahçeyaka Mahallesi Atatürk Caddesi No: 475 07190 Döşemealtı Antalya	3060115	3702058	12	9
+Ziraat Bankasi Korkuteli Antalya Subesi	Mehmet Akif Ersoy Bl No:6, Korkuteli	3019861	3706686	12	9
+Yapı Kredi Bank Etiler Şubesi	Nisbetiye Cd No:95, Beşiktaş	2903453	4108079	12	9
+Türkiye İş Bankası Etiler Özel Bankacılık	Yıldızçiçeği Sokağı No:22, Beşiktaş	2903268	4108115	12	9
+Yapı Kredi Bankası Genel Müdürlük	Çamlık Cd. No:1, Beşiktaş	2901399	4108152	12	9
+Ziraat Bankası Çeltikçi/Burdur Şubesi	Konak Mahallesi Atatürk Caddesi No: 5 C 15070 Çeltikçi Burdur	3048295	3753395	12	9
+Türkiye İş Bankası Sanayi Denizli Şubesi	İzmir Blv. No:135/1, Merkezefendi	2908118	3779408	12	9
+Ziraat Bankası Çınar/Denizli Şubesi	15 Mayıs Mahallesi Gazi Mustafa Kemal Bulvari No: 133 A 20150, Denizli	2908648	3777533	12	9
+Ziraat Bankası İstasyon/Denizli Şubesi	Topraklık Mahallesi Gazi Mustafa Kemal Bulvari No: 17 / 0 20010, Denizli	2908909	3778582	12	9
+Ziraat Bankası Akseki/Antalya Şubesi	Demirciler Mahallesi Ömer Duruk Caddesi No: 8 B 07630 Akseki Antalya	3178908	3704693	12	9
+Ziraat Bankası Çamlık/Denizli Şubesi	Mehmetçik Mahallesi Muammer Aksoy Caddesi No: 93 A 20150 Pamukkale, Denizli	2909078	3775547	12	9
+Ziraat Bankası Başmakçı/Afyonkarahisar Şubesi	Fatih Mahallesi İsmet Atilla Caddesi No: 14 03450 Başmakçı, Afyonkarahisar	3000827	3789660	12	9
+Ziraat Bankası Banaz/Uşak Şubesi	Cumhuriyet Mahallesi Milli Egemenlik Caddesi No: 13 A / 0 64500 Banaz, Uşak	2975186	3873908	12	9
+Ziraat Bankası Sivaslı Uşak Branch	Olgun Sk. No:2A, Sivaslı	2967917	3849978	12	9
+Ziraat Bankası Yunak Konya Şubesi	Hükümet Cd. No:68A, Yunak	3173579	3881337	12	9
+Ziraat Bankasi Sıhhiye Eskişehir Subesi	Gaffar Okkan Cd. No:1 D:1C, Tepebaşı	3051914	3978825	12	9
+Ziraat Bankası Hasan Polatkan Şubesi	Hasan Polatkan Cd. No:9A, Tepebaşı	3052414	3977689	12	9
+Ziraat Bankası Sarayönü/Konya Şubesi	Doğu İstasyon Mahallesi Tahir Çelik Caddesi No: 56 / 42430 Sarayönü, Konya	3240540	3825933	12	9
+Ziraat Bankası Acıgöl/Nevşehir Şubesi	Yukarı Mahallesi Belediye Caddesi No: 1 / 1 50140 Acıgöl Nevşehir	3450907	3855002	12	9
+Ziraat Bankası Belediye/Adana Şubesi	Çınarlı Mahallesi Atatürk Caddesi No: 17 01323 Seyhan Adana	3532520	3699238	12	9
+Ziraat Bankası Yüreğir/Adana Şubesi	Cumhuriyet Mahallesi Karataş Bulvari No: 1 / Z03 01280 Yüreğir Adana	3533812	3698624	12	9
+Ziraat Bankası Derinkuyu/Nevşehir Şubesi	Esentepe Mahallesi Atatürk Caddesi No: 145 50700 Derinkuyu Nevşehir	3473431	3837846	12	9
+Ziraat Bankası Develi/Kayseri Şubesi	ibrahimağa Mahallesi cumhuriyet Caddesi no: 8 38400 develi kayseri	3549205	3838751	12	9
+Ziraat Bankasi Tomarza Kayseri Subesi	Sarı Mehmetli Cd. No:5, Tomarza	3579810	3844809	12	9
+Ziraat Bankasi Ceyhan Adana Subesi	Atatürk Cd. No:234, Ceyhan	3581199	3702754	12	9
+Turkiye Is Bankasi Balgat Ankara Subesi	Ceyhun Atuf Kansu Cd. No:16, Çankaya	3281649	3990541	12	9
+Ziraat Bankası Aşağı Ayrancı Şubesi	Güvenlik Cd. No:16, Çankaya	3285266	3990353	12	9
+Ziraat Bankası Akay/Ankara Şubesi	Kavaklıdere Mahallesi Esat Caddesi No: 4 A 06680 Çankaya Ankara	3285542	3991323	12	9
+Ziraat Bankası Necatibey/Ankara Şubesi	Korkutreis Mahallesi Necatibey Caddesi No: 34 A 06430 Çankaya Ankara	3285247	3992524	12	9
+Ziraat Bankası Ortaköy/Aksaray Şubesi	İstiklal Mahallesi Şht.Mesut Çiftçi Caddesi No: 19 / A 68400 Ortaköy, Aksaray	3403902	3873602	12	9
+Ziraat Bankası Şefaatli/Yozgat Şubesi	Bahçelievler Mahallesi Hacı Bayram Karabulut Caddesi No: 62 A 66800, Yozgat	3475440	3949897	12	9
+Ziraat Bankası Kayseri Kurumsal Şube	Gevhernesibe Mahallesi Tekin Sokak, Kayseri	3548557	3872389	12	9
+Ziraat Bankası Küçükesat/Ankara Şubesi	Barbaros Mahallesi Esat Caddesi No: 92 06680 Çankaya Ankara	3286553	3990776	12	9
+Ziraat Bankasi Anıttepe/Ankara Subesi	Gençlik Cd. No:24, Çankaya	3284285	3992280	12	9
+Ziraat Bankası Tunalıhilmi Ankara Şubesi	Tunalı Hilmi Cd. No:104A, Çankaya	3286031	3990380	12	9
+Garanti Bank Anafartalar Cad. Subesi	Hacı Bayram Mah, Anafartalar Cd No: 17, Altındağ	3285768	3994187	12	9
+Ziraat Bankası Mamak Ankara Şubesi	Mamak Çarşı İçi Cd. No:24	3291018	3993314	12	9
+Turkiye Is Bankasi Siteler Ankara Subesi	Demirhendek Cd. No:84, Altındağ	3289816	3995659	12	9
+Ziraat Bankası Darıca Kocaeli Şubesi	Karaaslan Cd. No:39, Darıca	2938399	4075883	12	9
+Ziraat Bankası Atalar İstanbul Şubesi	Üsküdar Cd. No:81, Kartal	2916870	4089965	12	9
+Ziraat Bankası Altındağ/Ankara Şubesi	Atıfbey Mahallesi Altındağ Caddesi No: 94 06080 Altındağ Ankara	3286575	3995235	12	9
+Türkiye İş Bankası Tuzla/İstanbul Şubesi	İstasyon Cd. No:42, Tuzla	2930423	4081723	12	9
+Türkiye İş Bankası Yenişehir Bursa Şubesi	Cumhuriyet Cd. No:7A, Yenişehir	2965067	4026373	12	9
+Ziraat Bankası Saimekadın Ankara Şubesi	Mehtap Mh. Şehit Polis İsmail Ö No:13, Mamak	3289569	3993481	12	9
+Garanti Bankasi Birlik Mahallesi Subesi	448. Cd. No:75/A, Çankaya	3287907	3987770	12	4
+Ziraat Bankası Kaynarca/İstanbul Şubesi	Fevzi Çakmak Mahallesi Tevfik İleri Caddesi No: 149 / 1 34899 Pendik, İstanbul	2926434	4087558	12	9
+Ziraat Bankası Karamürsel/Kocaeli Şubesi	4 Temmuz Mahallesi Mehmet Akif Ersoy Bulvari No: 66 41500 Karamürsel, Kocaeli	2961666	4069234	12	9
+Ziraat Bankası Yarımca/Kocaeli Şubesi	Mimar Sinan Mahallesi Mehmet Akif Ersoy Caddesi No: 88 Al 41780, Kocaeli	2974521	4077081	12	9
+Ziraat Bankasi Senesenevler Istanbul Subesi	Suadiye Mh. Şemsettin Günaltay C, No:75A, Kadıköy	2908933	4096338	12	9
+Ziraat Bankası İçerenköy/İstanbul Şubesi	İçerenköy Mahallesi Alanaldı Caddesi No: 11 / 34752 Ataşehir İstanbul	2911519	4096872	12	9
+Ziraat Bankası Küçükbakkalköy/İstanbul Şubesi	Küçükbakkalköy Mahallesi Fevzipaşa Caddesi, İstanbul	2911881	4097866	12	9
+Ziraat Bankası Maltepe/İstanbul Şubesi	Bağlarbaşı Mahallesi Bağdat Caddesi No: 364 A 34844 Maltepe İstanbul	2913282	4092389	12	9
+Ziraat Bankası Dragos/İstanbul Şubesi	Cevizli Mahallesi Bağdat Caddesi No: 460 A 34840 Maltepe İstanbul	2914137	4091858	12	9
+Ziraat Bankası Mimar Sinan Çekmeköy	Mimar Sinan Cd. No:15C, Çekmeköy	2917562	4103280	12	9
+Ziraat Bankası Ümraniye/İstanbul Şubesi	Atatürk Mahallesi Alemdağ Caddesi No: 27 34670 Ümraniye İstanbul	2908873	4102491	12	9
+Ziraat Bankası Söğüt/Bilecik Şubesi	Orta Mahallesi Osmangazi Caddesi No: 16 11600 Söğüt Bilecik	3018327	4001331	12	9
+Ziraat Bankası Kahramankazan/Ankara Şubesi	Atatürk Mahallesi Ankara Bulvari No: 113 06980 Kahramankazan Ankara	3268090	4020676	12	9
+Ziraat Bankasi Erenler Sakarya Subesi	Sakarya Cd No: 308, Erenler	3041475	4075018	12	9
+Ziraat Bankası Başiskele/Kocaeli Şubesi	Mahmutpaşa Mahallesi Karamürsel Caddesi No: 411 A / 1 41140 Başiskele, Kocaeli	2995233	4072359	12	9
+Garanti Bank Branch Kecioren Sanitarium	Sanatoryum Cd. No: 93/A, Keçiören	3285988	3997997	12	9
+Ziraat Bankası Ufuktepe Ankara Şubesi	Osmangazi Cd No:90, Keçiören	3285872	4001966	12	9
+Ziraat Bankası Karatekin/Çankırı Şubesi	Buğday Pazarı Mahallesi Atatürk Bulvari No: 64 /A 18100 Çankırı	3362379	4059942	12	9
+Ziraat Bankası Hitit/Çorum Şubesi	Çepni Mahallesi İnönü Caddesi No: 53 19040 Çorum	3495182	4054677	12	9
+Ziraat Bankası Kaynarca Sakarya Şubesi	Sakarya Cd. No:14/1, Kaynarca	3030503	4103436	12	9
+Ziraat Bankası Baç Kocaeli Şubesi	İnönü Cd. No:163, İzmit	2993263	4076669	12	9
+Yapı Kredi Bankası Hendek Şubesi	Şehit Ali Gaffar Okkan Cd NO: 21C, Hendek	3074291	4079657	12	9
+Ziraat Bankası Ereğli Zonguldak Şubesi	Devrim Blv. No:1, Ereğli	3142123	4127968	12	9

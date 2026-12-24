@@ -1,0 +1,401 @@
+#3_53_80 3_61_73 3_55_75 3_53_82 3_60_72 3_68_73 3_54_74 3_54_76 3_56_75 3_56_74 3_56_80 3_57_82 3_58_81 3_65_75 3_61_77 3_65_79 3_59_81 3_61_81 3_64_73 3_62_73 3_54_79 3_54_81 3_54_75 3_55_77 3_58_80 3_58_82 3_58_77 3_60_80 3_78_82 3_83_82 3_58_75 3_61_75 3_73_82 3_77_81 3_52_80 3_65_72 3_69_73 3_54_78 3_55_74 3_60_81 3_64_83 3_76_76 3_79_81 3_75_81 3_80_81 3_53_76 3_53_79 3_53_81 3_53_83 3_56_73 3_57_73 3_58_73 3_58_72 3_67_72 3_64_72 3_54_73 3_53_77 3_53_78 3_54_77 3_55_78 3_55_76 3_57_76 3_55_79 3_56_76 3_57_80 3_57_81 3_55_80 3_54_82 3_55_82 3_59_74 3_61_74 3_58_79 3_60_79 3_59_78 3_64_79 3_60_78 3_68_76 3_69_75 3_69_77 3_70_73 3_70_74 3_70_76 3_71_77 3_67_77 3_68_78 3_67_78 3_70_77 3_66_79 3_59_80 3_63_81 3_67_81 3_61_82 3_62_82 3_65_82 3_62_81 3_70_82 3_69_81 3_63_82 3_72_73 3_71_83 3_72_82 3_74_74 3_73_81 3_74_78 3_77_74 3_79_74 3_66_83 3_70_84 3_69_82 3_80_77 3_82_75 3_78_79 3_74_82 3_84_76 3_82_79 3_85_78 3_88_79 3_86_81 3_58_74 3_62_77 3_60_77 3_71_74 3_68_81 3_71_79 3_79_82 3_86_79 3_56_78 3_56_79 3_64_75 3_67_82 3_74_81 3_78_77 3_88_75 3_86_82 3_59_72 3_60_75 3_59_82 3_72_72 3_64_82 3_83_80 3_52_81 3_60_74 3_61_79 3_60_76 3_71_72 3_75_74 3_85_81 3_85_82 3_80_75 3_66_73 3_82_74 3_56_82 3_62_78 3_81_74 3_87_80 3_52_76 3_51_80 3_52_79 3_52_82 3_55_73 3_59_73 3_60_73 3_61_72 3_63_73 3_65_73 3_66_72 3_68_72 3_67_73 3_71_73 3_54_80 3_57_77 3_56_77 3_57_78 3_57_75 3_58_76 3_55_81 3_57_79 3_57_74 3_55_83 3_54_83 3_59_75 3_63_75 3_63_74 3_64_74 3_58_78 3_59_77 3_59_76 3_59_79 3_61_76 3_62_76 3_61_78 3_62_79 3_63_78 3_63_77 3_63_76 3_64_76 3_65_78 3_64_78 3_65_76 3_66_74 3_68_75 3_68_74 3_69_74 3_66_75 3_67_75 3_65_77 3_66_76 3_67_76 3_69_76 3_71_76 3_70_75 3_68_77 3_66_78 3_67_79 3_69_78 3_68_79 3_69_79 3_70_79 3_70_78 3_71_78 3_65_80 3_61_80 3_62_80 3_63_80 3_64_80 3_66_80 3_68_80 3_67_80 3_66_81 3_71_81 3_71_80 3_70_80 3_60_82 3_64_81 3_65_81 3_66_82 3_68_82 3_69_80 3_72_71 3_70_81 3_73_72 3_73_73 3_74_73 3_72_78 3_72_79 3_72_80 3_72_76 3_72_74 3_72_75 3_72_77 3_72_81 3_73_80 3_73_76 3_73_74 3_73_75 3_74_75 3_73_78 3_73_79 3_74_76 3_74_77 3_74_79 3_74_80 3_68_83 3_65_83 3_75_73 3_76_73 3_76_74 3_75_75 3_75_76 3_75_77 3_75_78 3_76_78 3_76_77 3_76_75 3_77_77 3_77_78 3_77_76 3_77_75 3_78_76 3_79_73 3_79_75 3_80_73 3_80_74 3_78_74 3_78_73 3_78_75 3_78_78 3_79_78 3_79_79 3_80_78 3_81_75 3_79_77 3_80_76 3_79_76 3_75_79 3_75_80 3_76_81 3_67_83 3_69_83 3_70_83 3_81_76 3_81_77 3_80_79 3_81_79 3_81_78 3_82_78 3_82_77 3_82_76 3_77_79 3_77_80 3_78_80 3_78_81 3_79_80 3_77_82 3_75_82 3_80_80 3_81_80 3_80_82 3_81_82 3_81_81 3_82_82 3_82_81 3_82_80 3_76_80 3_76_79 3_83_75 3_83_76 3_83_77 3_83_78 3_83_79 3_84_77 3_84_75 3_83_74 3_84_74 3_84_79 3_84_80 3_85_80 3_85_79 3_84_78 3_85_77 3_86_78 3_87_79 3_86_80 3_89_74 3_89_75 3_89_79 3_87_78 3_87_77 3_86_75 3_85_74 3_85_76 3_86_76 3_86_77 3_83_81 3_84_81 3_84_82 3_88_77 3_88_76 3_88_74 3_87_75 3_87_74 3_85_83 3_56_83 3_52_78
+Sok	Atatürk Cd. 121.Sok No:1, Kemer	3056229	3659924	17	9
+Sok	Zübeyde Hanım Cd. NO:67/ 20, İncirliova	2772891	3784855	17	9
+Şok Market	Kuğu Sk. NO: 2/A, Ayvalık	2670717	3933923	17	9
+Şok Market	3049. Sk. No: 37, Kepez	3067122	3691771	17	4
+Şok Market	Yasemin Cd. NO:8 D:5,6, Kepez	3066990	3692362	17	9
+Şok Market	Kuzdere Cd. NO: 19 Z101, Kemer	3053785	3659024	17	9
+Şok Market	Şeyh Şamil Cd. NO:14, Manavgat	3142756	3679243	17	9
+Şok Market	Kamil Tunca Cd NO:193/A, Bornova	2719683	3843097	17	9
+Şok Market	ÇELEBİOĞLU MAHALLESİ, PARK MEYDANI NO:2, Sultanhisar	2821484	3788840	17	9
+Şok Market	AHMET TANER KIŞLALI BLV KARATAŞ APT NO: 42/A, Nilüfer	2891501	4022474	17	9
+Şok Market	Bursa Cd. A BLOK 56 A-B, Nilüfer	2892188	4017286	17	9
+Şok Market	48043 SOKAK SARAR APT NO:4A-4B, Onikişubat	3688262	3759479	17	9
+Şok Market	ABDULKADİR ERİŞ CADDESİ NO: 10/2A, Yeşilyurt	3829310	3835284	17	9
+Şok Market	Yıldızlı Mah.Yıldızlı Cad.Yıldız Apt.Nu:1/D, Akçaabat	3960273	4097158	17	9
+Susam Sokağı	Büyükdere Cd. No:3, Şişli	2898829	4106178	33	9
+Düşler Sokaği	Tarihi Ayazma Caddesi 14A, Kartal	2923274	4091416		9
+Arka Sokak	169. Sk. No:14/A, Bornova	2721247	3846003		4
+L'avare Sokak	16/1, Üsküp Cd, Çankaya	3285806	3989470	1	9
+Garanti Söke Şubesi	Aydın Caddesi 1, Söke	2740346	3775264	12	9
+Halkbank Söke Şubesi	Cumhuriyet Cd. No: 2, Söke	2740411	3775275	12	9
+TEB Söke Şubesi	Aydın Cd. No: 19, Söke	2740463	3775354	12	9
+Söke Yıldız Lokantası	Konak, Saraçlar Caddesi, Manavlariçi, No:21, Söke	2740439	3775225	1	9
+Kahve Duragi Söke	Aydın Cd. No:67, Söke	2740826	3775624	2	9
+VakıfBank Söke Şubesi	İstasyon Cd. No: 45, Söke	2740587	3775222	12	9
+Söke Akalın Hotel	Soke	2741137	3775043	4	4
+IF Sokak Ankara	Tunus Caddesi 46, Çankaya	3285832	3990798	1	9
+Ziraat Bankası Söke Şubesi	Aydın Cd. No:12, Söke	2740416	3775309	12	9
+Gunaltay Pazaryeri Sok Magazasi	4095. Sokak 151, Karabağlar	2711771	3838015	17	9
+Söke Pet Veteriner Kliniği	Abdi İpekçi Cd. No:24/A, Söke	2741035	3775745	33	9
+Şok İstanbul Yıldız Tepe	YILDIZ TEPE MAH.ŞEHİT YILMAZ KAAN CAD. NO:30/6 SOK.NO:2, Bağcılar	2885357	4102822	17	9
+Sokullu Mehmet Paşa Medresesi	Şht. Mehmetpaşa Sok, Fatih	2897184	4100494	32	9
+Yapı Kredi Bankası Söke Şubesi	Basmacılar Cd. No: 7B, Söke	2740444	3775290	12	9
+Lüleburgaz Sokullu Mehmet Paşa İlçe Halk Kütüphanesi	Umurca Sk. No:4, Lüleburgaz	2735868	4140661	26	9
+Şok	Cumhuriyet Mahallesi Latif Bağ men Bulvarı no:5/7 Uzunköprü E	2668268	4124747	17	9
+Şok	KASAPÇAYIR MH.ADNAN MENDERES BULV GÖZDE AP.NO 3/A, KUMLUCA	3028889	3636639	17	9
+Şok	Yeşilyurt Mah. Atatürk cad. No: 5A Finike/Antalya	3012929	3634777	17	9
+Şok	ELMALI MAH.46.SOK PINARBAŞI İŞHANI NO:10/2-3 ANT, MURATPAŞA	3070260	3688913	17	9
+Şok	DENİZ Mah. KIBRIS Cad. EUPHRAT ES RESORT Sit. C Apt. No: 16 D, MEZİTLİ	3444132	3668749	17	9
+Şok	Yeni mah.Atatürk bulvarı no:138/302, DİDİM	2726852	3737040	17	9
+Şok	1052/2 SOK.NO:8/A BUCA-İZMİR	2717913	3839401	17	9
+Şok	YEŞİL MAHALLE 658. SOKAK NO:42 A NAZİLLİ	2834330	3791669	17	9
+Şok	Yenimahalle cumhuriyet caddesi no:77/1 Yatağan/MUĞLA	2814113	3733842	17	9
+Sok	241. Sk. NO:108/A, Karacabey	2835891	4020448	17	4
+Şok	HASAN HALIFE MAH. AKDENIZ CAD. NO:95 FATIH/ISTANBUL	2894380	4101746	17	9
+Şok	RASIMPASA MAH. KARAKOLHANE CAD. NO:12-10 KADIKOY/ISTANBUL	2903030	4099370	17	9
+Şok	Doğanbey Cd. No:104, Güngören	2887148	4103754	18	9
+Şok	Kayacık Araplar Mahallesi Ali Ulvi Kurucu Caddesi Akipek Sit, KARATAY	3250669	3788462	17	9
+Şok	ESENTEPE MAHALLESİ ŞAİR ALİ TÜ RK KESKİN CADDESİ NO:26 A-B, MERKEZ	3055930	3873025	17	9
+Şok	Şht. Recep Koç Cd, Adalar	2913030	4087453	17	9
+Şok	Erzurum Mah.Talatpaşa Bulvarı No:164/A Çankaya/Ank	3287569	3993440	17	9
+Şok	ORHANGAZİ MAH.207. SK. NO:2 A, B, C, DİLOVASI	2954184	4078401	17	9
+Şok	YILDIRIM BEYAZIT CADDE No: 85 YENI Mahallesi, HENDEK, SAKARY	3073177	4078577	17	9
+Sökefit	Faik Kocagöz Caddesi 38, Söke	2739772	3776349	24	9
+Şok Market	5113. Sk. No:1/A, Kemer	3055053	3654801	17	4
+Şok Market	TEKİROVA MAH. MUSTAFA KEMAL ATATÜRK BLV. NO: 18/A, 7004 SK NO:24/A, Kemer	3052190	3650589	17	9
+Şok Market	Alaiye Cd. No:34, Alanya	3200709	3655109	17	9
+Şok Market	Cumhuriyet Cd. NO:100 Z01, Serik	3110514	3692441	17	9
+Şok Market	Çetin Emeç Cd. :42/A, Manavgat	3143568	3678346	17	9
+Şok Market	MAHALLESİÇANDARLI TATİL KÖYÜ SOKAK NO:35/A, Dikili	2697897	3893021	17	9
+Şok Market	MİMAR SİNAN MAH, Şair Eşref Blv. MAH NO:72, Konak	2714440	3843331	17	9
+Şok Market	ATATÜRK CADDESİ NO:18/1, Yenipazar	2819769	3782348	17	9
+Şok Market	16. Sk, Akhisar	2783551	3891855	17	4
+Şok Market	258. Sk. 47/1A D:1B, Akhisar	2785232	3891393	17	4
+Şok Market	Yaymacılar Cd. NO:25, Karesi	2788269	3964826	17	9
+Şok Market	Celal Atik Cd. N:30/A, Bandırma	2798632	4034794	17	9
+Şok Market	Şht. İlhan Güncan Cd NO:41-41/A, Bandırma	2797852	4034775	17	9
+Şok Market	Necip Fazıl Kısakürek Cd NO:19, Esenyurt	2864435	4102394	17	9
+Şok Market	Süleyman Seba Cd. ZÜMRÜT PALAS APT N0:56/A-56/B-56/C, Beşiktaş	2899995	4104261	17	9
+Şok Market	Çakır Köy Garajı Meydanı No:30, Sandıklı	3026625	3846329	17	9
+Şok Market	Hilmi Kürklü Blv. NO:48/1-A, Çukurova	3526062	3703514	17	9
+Şok Market	AB-AC İÇ KAPI, Üniversite Cd. NO:13/AA NO:13-14-15, Karasu	3071504	4109727	17	9
+Şok Market	Aydınlık Cd. NO: 62/A - 62/B, Atakum	3625292	4133302	17	9
+Şok Market	NEFSİ PULATHANE MAH.İNÖNÜ CAD.NU:169, Akçaabat	3956466	4102440	17	9
+Şok Market	Yedi Kaldırım Sk. No:22, Ortahisar	3973407	4098948	17	9
+Şok Market	Şehitlik Cd. KRİSTAL KENT SİTESİ NO:29A/1 A BLOK, Kars	4309325	4059368	17	9
+Şok Marketler	Hanımseti Sok. No:35 B D:1, Üsküdar	2906931	4102144	17	9
+Sokak kahvecisi	Çanakkale Asfaltı 40/1, Menemen	2701502	3867850	2	9
+Sokak Kahvecisi	Atatürk Bulvarı Dr. Sami Yağız cad. Florya Park apt altı, Niğde	3466626	3796344	2	9
+Sokak Kahvecisi	Esmer Kuyu Sk. 23 A, Bartın	3233677	4163856	2	9
+Susam Sokağı	Abide-i Hürriyet Cad, Şişli	2898672	4106658	2	9
+Kahve Sokağı	Kamil Demircioğlu Cd. 3 A D:3 A, Kastamonu	3377408	4142749	2	9
+Söke Belediyesi	Kocacami Sk. No:9, Söke	2740436	3775164		9
+Sokak Burger	Kuşadası	2725866	3786189	3	4
+Söke Un	Fabrika Sokak 2, Söke	2746432	3778348	1	9
+Söktaş Tekstil	Akeller Caddesi 44, Söke	2741172	3773962		9
+Sok Tekstil	85/15. Sk. No:22 D:B, Zeytinburnu	2890991	4099968	33	4
+Sokak Suavi	Nihal Sk. No: 2E, Kadıköy	2902993	4098936	2	9
+Nargile Sokağı	Bahçelievler Mahallesi / İbni Sina Caddesi, Burdur	3027479	3771577		9
+Sokak Kültür	Gazi Cad, Çorum	3496442	4055347	1	9
+Hilmi Sokak Lezzetleri	Akdeniz Blv. 176/A, Konyaaltı	3063770	3686174	1	9
+Hurma Şok Market	Hurma Konyaalti	3061036	3685575	17	9
+Çıkmaz sokak meyhane	1795. Sk. No:8, Muratpaşa	3074223	3687604	1	4
+Gsm Dünyası Söke	Saraçlar Cd. no:16, Söke	2740462	3775147	33	9
+Tezcan mobilya söke	Tezcan Sokak 15, Söke	2740496	3773855	33	9
+Arka Sokak Cafe	Hüsnü Elçin Yıldırım Cd. kaya evleri alti no:27, Edremit	2701743	3959177	2	9
+Meydan Sokak Lezzetleri	Taşlık Sokak 10, Bodrum	2743158	3703342		9
+Aski Soke Santiyesi	Aydın Caddesi 36, Söke	2740599	3775418		9
+Söke Uğur Lİsesi	Konak Mah. Kavakdibi Cad. Kazım Pasajı Kat:2, Söke	2740547	3775297	10	9
+Söke Petek Evler	Eren Yıldırım Sokak 18, Söke	2741547	3775326	4	9
+Söke Park Evleri	İncir Sokak 15/2, Söke	2741247	3775266		9
+Novada Soke Outlet	Atatürk Mh Aydın Yolu, Söke	2742628	3776722	19	9
+Sokak Tavuk Izgara	Limon Sk. No:2/1, Nilüfer	2884883	4022303	1	9
+Tayfur Sökmen İlkokulu	Gece Sefası Sk. No:13, Küçükçekmece	2877887	4100283	10	9
+Sok Necip Fazil	Necip Fazıl Cd. NO:43, Arnavutköy	2874583	4118427	17	9
+Galata Sokak Kulübü	Balkon Çk. 2A, Beyoğlu	2897458	4102695	2	9
+Sokullu Paşa Hotel	Şht. Mehmetpaşa Sok. No:3, Fatih	2897258	4100382	4	9
+Antikacılar Sokağı / Üsküdar	Görümce Sokak 7, Üsküdar	2903019	4102451	33	9
+Sokak Lezzetleri Korkuteli	Alpaslan Caddesi, 836. Sk. No:6, Korkuteli	3019579	3706714	3	9
+Şok Girne caddesi	Gökçe Sk. No:18, Ataşehir	2913466	4098624	17	9
+Şok Market Sümer	Sümer Mah, Bolu	3159295	4072637	19	9
+Kahve Sokağı Zonguldak	Üniversite Cd. No:83, Zonguldak	3176398	4145007	2	9
+Kahve Sokağı Adıyaman	Yavuz Selim Mahallesi Atatürk Bulvarı Yeni Adliye Yanı Kız meslek, Adıyaman	3827044	3776264	2	9
+Golkoy Sok Market	Garaj Sokak 33, Gölköy	3761374	4068828		9
+ODA Pub Sahne Sokak	96. Sk. No:4 D:16, Fethiye	2910966	3662142		4
+Sokak Books and Coffee House	1912. Sk. 9/B, Yenişehir	3458841	3678305	33	4
+Söke Tak Eğitim Kurumları	İsmet İnönü Caddesi 7, Söke	2735793	3776066	10	9
+ADÜ Söke İşletme Fakültesi	89. Sokak, Söke	2739356	3776807	11	9
+Söke Meslek Yüksek Okulu	Hilmi Meydan Caddesi 1, Söke	2739569	3776091	11	9
+Firuze Hamam Söke ve Kuşadası	Sekiler Caddesi 15, Söke	2740764	3775035	33	9
+Söke İlçe Sağlık Müdürlüğü	Aydın Cd. No:60, Söke	2740825	3775600		9
+Söke Sosyal Güvenlik Merkezi	Eren Yıldırım Sokak 20, Söke	2741582	3775298		9
+Dynobil Söke Oto Ekspertiz	Bağarası Caddesi no:26, Söke	2741598	3775034		9
+Sokollu Mehmet Paşa Camii	İnönü Cd. No:5, Lüleburgaz	2735105	4140786	8	9
+Sadri Alisik Sokagi Pastanesi	Tak-ı Zafer Caddesi, Sadri Alışık Sk, Beyoğlu	2898122	4103401	33	9
+Sokak Restaurant Cengizin Yeri	Köyiçi Mektep Sk. No:6, Beşiktaş	2900489	4104401	1	9
+Dil Sokağı İngilizce Anaokulu	Amasya	3580373	4064779	10	4
+Şerif Baba Sokak Lezzetleri	3036. Sk. 89/A, Atakum	3624789	4134911	1	4
+Sokak Eat&Drink (BEŞİRLİ)	Mh, Sahil Yolu Cd. No:493A, Ortahisar	3967409	4099621	1	9
+Sokak Usulu Kokorec Et Döner	Turgut Reis Cd. no:6/A, Edremit	2692463	3958380	2	9
+Sok Izmir Bornova Park Magazasi	162. Sk. NO:16, Bornova	2721404	3846027	17	4
+Söke Mesleki ve Teknik Anadolu Lisesi	Aydın Cd. No:151, Söke	2741484	3776300	10	9
+Tarihi Ekmek İçi Sokak Köftecisi	Çimen Sk. No:14/B, Küçükçekmece	2879597	4099496	1	9
+Sokullu Mehmet Pasa High School	Sokullu Mehmet Paşa Cd. No:71, Çankaya	3283691	3988767	10	9
+Sakallının Yeri Sokak Lezzetleri – Gölbaşı	şehr-i göl konutları Seğmenler Cemal Gürsel Caddesi No:141CA, Gölbaşı	3282418	3978662	1	9
+Durali Alıc Mahallesi 928 Sokak	928 Cadde, Mamak	3293067	3990390	33	9
+Lc Waikiki Trabzon Uzun Sokak	Uzun Sokak 35, Ortahisar	3972927	4100501	33	9
+Söke Kız Anadolu İmam Hatip Lisesi	Hoca Ahmet Yesevi Sk. No:5, Söke	2742002	3776218	10	9
+Meşhur Ortaklar Sultan Çöpşiş Söke/argavlı	sultan çöp-şiş izmir otaban çıkışı söke karayolu sağ tarafta, Uzunkum	2751598	3783290	1	9
+Cafe'm Sokağı "Kahve Keyfinin Son Durağı"	Hilmi Ergin Sokak 2B, Soma	2760709	3918331	2	9
+Buca Belediyesi Sokak Hayvanları Rehabilitasyon ve Sahiplendirme Merkezi	Doğuş Cd. No:267, Buca	2719514	3837176	33	9
+Şok	Memurevleri Mh Turgut Reis Cd. No:66/1-2-3-4, MURATPAŞA	3068803	3689366	17	9
+Sok	ÖZGÜRLÜK MAH.MEHMET AKIF CAD.NO:46 DOKUMA/MERKEZ, Kepez	3068436	3691150	17	9
+Şok	ŞEKERHANE MAH. ÇİNAL SK. DEFNE APT. NO: 16 - 16C -16D, ALANYA	3200093	3654927	17	9
+Şok	Ilıca Mahallesi 55 Sokak No:1/ 1-2 Manavgat / Antalya	3136678	3681755	17	9
+Şok	ÇIKRIKÇI CADDESİ NO:18, Edremit	2701606	3958480	17	9
+Şok	CUMHURIYET MAH.ATATÜRK CAD. NO:29 ŞARKÖY/TEKIRDAĞ	2711603	4061331	17	9
+Sok	ATATURK MAH. KIRAZ SOK. NO:21/1A SOKE	2741690	3776220	17	9
+Şok	Reşatbey Mahallesi 167 sokak N o: 26/C ve 168 Sokak No:2 Akhi, AKHİSAR	2782972	3892305	17	9
+Şok	Hamzabey Mahallesi Hamzabey Caddesi No:29 - 31/ A / B / C, OSMANGAZİ	2904332	4019149	17	9
+Şok	KOSUYOLU MAH. KOSUYOLU CAD. NO:9/1 KADIKOY/ISTANBUL, ÜSKÜDAR	2903855	4101127	17	9
+Şok	BEBEK İSTANBUL, BEŞİKTAŞ	2904485	4107934	17	9
+Şok	SARAYALTI MAH NURİ ŞEKER CAD N O 158 A MERKEZ/UŞAK	2941935	3867958	17	9
+Şok	Kuloğlu Sk. NO:9, Çankaya	3285643	3989379	17	9
+Şok	Erenler Sk. NO :2, Söğüt	3018036	4002153	17	9
+Şok	Kemaliye Mahallesi.Gülbaharhat un Caddesi.Bina No:264 Daire:Z, VAKFIKEBİR	3928726	4104969	17	9
+Sok	Çoruh Cd. NAZAR APT, Borçka	4167706	4136319	17	9
+Şok Market	Atatürk Blv. NO : 76, Ayvalık	2669005	3931364	17	9
+Şok Market	Hürriyet Cd. NO: 2 1, Kaş	2941271	3626805	17	9
+Şok Market	1304 Sk NO: 1B D:19-20-21, Konyaaltı	3063339	3689985	17	4
+Şok Market	SİTELER MAH, 1321. Sk. NO:13/62, Konyaaltı	3063186	3689513	17	9
+Şok Market	Adrasan MAH. DENİZ(MERKEZ) CAD . NO:48-1/A-B, Kumluca	3043864	3633022	17	9
+Şok Market	GAZİ MUSTAFA KEMAL CADDESİ NO: 11/ 1, Kemer	3055724	3656713	17	9
+Şok Market	Derya Cd. NO:16/A, Muratpaşa	3068827	3689800	18	9
+Şok Market	3938. Sk. NO:68/A 68/B, Kepez	3070140	3691758	17	4
+Şok Market	108. Sk. KEMAL EVRENCİ APT.NO:16A, Muratpaşa	3069794	3689411	17	9
+Şok Market	Necip Fazıl Kısakürek Cd NO: 13/7, Kepez	3071578	3691771	17	9
+Şok Market	Mehmet Atay Cd. NO:32/A, Kepez	3071945	3692292	17	9
+Şok Market	Emiroğlu Sk. NO:3/1A D:B, Alanya	3201682	3654562	17	9
+Şok Market	İNÖNÜ MAH, 4.CAD.1407 SOK İREM APT. ALTI NO:4/13, Yenişehir	3459659	3678264	17	9
+Şok Market	MESUDIYE MAH.NO:62 BEYAZ KÖŞK APT. MERKEZ, Akdeniz	3463011	3680325	17	9
+Şok Market	VALI RAHMI BEY MAH.FORBEST CAD, Forbes Sk. NO:114, Buca	2715955	3838875	17	9
+Şok Market	AHMETBEYLİ DENİZYOLU MEVKİ DÖRTYOLAĞZI, İzmir Cd. NO:380, Menderes	2718831	3799456	17	9
+Şok Market	Mithatpaşa Cd. NO:57/A, Torbalı	2735849	3815512	17	9
+Şok Market	Ali İhsan Paşa Blv. NO:43/A, Efeler	2781527	3785173	17	9
+Şok Market	Cumhuriyet Cd. NO:69/A, Ödemiş	2797335	3822489	17	9
+Şok Market	Atatürk Cd. NO:10, İvrindi	2748614	3958205	17	9
+Şok Market	Cumhuriyet Cd. 55-57/A, Altıeylül	2789743	3961829	17	9
+Şok Market	Yeni Mah. Eski Bursa Asfaltı Cad. C Blok Apt. No: 56, D:62Cc, Mudanya	2890944	4035835	17	9
+Şok Market	Maksem Cd. NO:49, Osmangazi	2906179	4018011	17	9
+Şok Market	1. Fatih Cd NO:61/A-61/B, Osmangazi	2899659	4025169	17	9
+Şok Market	2. Derman Cd. NO: 93, Osmangazi	2906928	4024666	17	9
+Şok Market	Camiikebir Okis Apt, Kırklareli Cad No:45, Pınarhisar	2751463	4162867	17	9
+Şok Market	Bulgurlu Cd. No:77, Üsküdar	2907262	4101716	17	9
+Şok Market	Ordu Cd. NO:270, Gaziosmanpaşa	2893159	4105895	17	9
+Şok Market	LİMON SOKAK NO: 1-2-3, Çavdır	2981824	3703279	17	9
+Şok Market	SIRAKAPILAR MAH. ŞEHİT ŞÜKRÜ CAD. NO: 5/1 AYSATUR İŞ MERKEZİ MERKEZ, Merkezefendi	2908421	3777920	17	9
+Şok Market	Yeniyol Cd. No:2A/A, Başmakçı	3000691	3789609	17	9
+Şok Market	5401 SK NO:17 / 1-2, Isparta	3053911	3781387	17	4
+Şok Market	HAMZAOĞLU MAHALLESİ KÜÇÜK KUMKÖPRÜ CADDESİ, İŞYERİ NO:68A-(1, Karatay	3252000	3786009	17	9
+Şok Market	Uluoymak Cd. NO:83, Gediz	2939162	3898819	17	9
+Şok Market	Öğretmenler Blv NO:31/A, Odunpazarı	3051016	3976795	17	9
+Şok Market	Mustafa Kemal Paşa Blv. No:153, Akşehir	3142846	3836079	17	9
+Şok Market	Cumhuriyet Mahallesi Günçarlar Caddesi No:17/Z01, İhsaniye	3049927	3893531	17	9
+Şok Market	Erenler Mah. 2806 Sokak Dışkapı No: 6/A Merkez, Afyonkarahisar	3053749	3882227	17	9
+Şok Market	Ordu Blv. No:15/A, Afyonkarahisar	3054264	3875909	17	9
+Şok Market	Seyit Ahmet Arvasi Sk B APT NO:20 B/5, Ceyhan	3581893	3701167	17	9
+Şok Market	Seyran Sk. NO:6/A, Gürsu	2919442	4021687	17	9
+Şok Market	AKDERE MAH. 381. SOK, 33 SOK NO:7, Mamak	3288739	3992064	17	9
+Şok Market	Serdar Köseoğlu, Suadiye Camii Sk. şevki bey apt D:6/c, Kadıköy	2908060	4096265	17	9
+Şok Market	ATAY SOK SOYAK YENİŞEHİR TİC.MERKEZİ ÜMRANİYE /İS	2911717	4100756	17	9
+Şok Market	NAZAN SOKAK NO : 1, Bilecik	2999931	4012874	17	9
+Şok Market	İÇ KAPI, Marmara Cd. NO:7 NO:1-2, Karapürçek	3053839	4064248	17	9
+Şok Market	YENİBATI MAH. 2422. SOKAK, 607. Sk. NO:12/C, Yenimahalle	3268912	3998766	17	9
+Şok Market	232. Sk. NO: 2 /A-B, Keçiören	3283309	3999620	17	4
+Şok Market	Kurtuluş Cd. NO: 64 D:1/A, Erzin	3619904	3695943	17	9
+Semsiyeli Sokak	Sarraflar Caddesi, Yozgat	3480757	3982202	2	9
+Sokakagzi Motel	Ayvacık	2620781	3946587	4	4
+Şok Marketler	1. Sokak 2, Kaş	2965233	3620016		9
+Şok Marketler	Cumhuriyet Caddesi 99, Eleşkirt	4267811	3979813		9
+Şok Marketler	Vali Konağı Caddesi 75B, Ağrı	4304863	3972240		9
+Sokak Cafe	12. Sk. No:10, İlkadım	3633318	4128497	2	4
+Kahve Sokagi	İnönü Blv 1409 Sk, Yenişehir	3459542	3678043	2	9
+Kahve Sokağı	Önder Özokumuşoğlu Cd. No:847, Söke	2739181	3776841	2	9
+Kahve Sokağı	36. Sk. No:49, Bornova	2722431	3846802	2	4
+söke kaymakamlığı	Aydın Cd. No:9, Söke	2740319	3775340		9
+Tostcular Sokağı	İstasyon Cd. No:2/A, Tire	2773191	3809002	1	9
+Sokak Tadında	Defne sok Ataköy Suit no:1/1D, Bakırköy	2884661	4098466	3	9
+Sokak Simit'i	Değirmenbahçe Cd. No: 34 Giriş Kat, Bahçelievler	2881697	4101115	2	9
+Sokakk Cafe	Nil Sok. No:15 D:7, Bahçelievler	2884397	4099364	2	9
+Dürüm Sokağı	Mahmutbey Caddesi 9, Bağcılar	2883767	4102438	1	9
+Esen Sokak	Gazi Osman Paşa Mahallesi Esen Sokak, Çerkezköy	2799755	4128349		9
+Sokak Kahvesi	No:, Tramvay Sk. No:3, Beyoğlu	2897424	4102803	2	9
+Ada Sokağı	Ihlamur Yıldız Cd. No:11, Beşiktaş	2900588	4105094	1	9
+Balyoz Sokak	Istiklal Mahallesi Balyoz Sokak, Ümraniye	2909968	4102113		9
+Ayvalik Tostcular Sokagi	Ayvalık Tost Dünyası	2669130	3931609	3	9
+Sokakağzı Özlem Motel	Sokakağzı Ayvacık Çanakkale	2620793	3946509	4	9
+Tezgah Sokak Lezzetleri	2047. Sk. No:7, Muratpaşa	3076582	3684858	3	4
+Söke Outlet / Nike	Milas Karayolu, Söke	2738093	3769096	33	9
+Keyif Kafe Söke	88. Sokak No:2, Söke	2739311	3776835	2	9
+Aras Kargo Soke	Söke	2740265	3775241	33	4
+Söke Garnizon Komutanlığı	Söke - Didim Arası	2739701	3773282		9
+Bornova Sokagı Alsancak	1469. Sokak 100A, Konak	2714620	3843904	1	9
+Hacı Sokakta İzmir	1593/1 Sok Lider Centrio 4R, Bayraklı	2718064	3845189	3	9
+Söke Kahve Diyarı	Kubilay Caddesi 15B, Söke	2740900	3775523	2	9
+Söke Ticaret Odası	Yıldırım Sokak 22, Söke	2740634	3775378		9
+Uydukent Sitesi Söke	Konak Mah, Söke	2740907	3776197		9
+Yakuplu 19 Sokak	19. Sokak, Beylikdüzü	2867989	4098599	2	9
+Şok Market Tüyap	555. Sokak 1A, Esenyurt	2862769	4102619	17	9
+Kahve Sokağı - Beylikdüzü	Adnan Kahveci Mah, Beylikdüzü	2863282	4100296	2	9
+Kulaksız Yağhanesi Sokağı	Nalıncı Bayırı Sokak 100/c, Beyoğlu	2896279	4103705		9
+Sokullu Pizza Restaurant	Suterazisi Sok. 11/A, Fatih	2897334	4100524	1	9
+Kadıköy Antikacılar Sokağı	Tellalzade Sk. 31/A, Kadıköy	2902648	4098932	33	9
+Kahve Sokağı Kınıklı	Hüseyin Yılmaz Cd. No:66, Pamukkale	2909617	3774284	2	9
+Düşler Sokağı Anaokulu	81066. Sk. No:11, Çukurova	3531497	3704265	10	4
+Sokullu Semt Evi	İlke Sk. No: 10/A, Çankaya	3283810	3988230		9
+Çocuk Hakları Sokağı	Parkı yanı, Adapazarı	3038647	4077987	32	9
+Tezgah Sokak Lezzetleri Konyaaltı	605. Sk. No: 2, Konyaaltı	3065626	3687389	1	4
+Soke Doganbey Karina Restaurant	Söke doğanbey	2711766	3763185	1	9
+Soke Ceza Infaz Kurumu	"Günbatımı Güllübahçe Restoran, Samsun Caddesi 1", Söke	2728335	3765318		9
+Söke Yeni Nesil Anaokulu	Kuşadası Söke Yolu	2736800	3776219	10	9
+Bahçeşehir Koleji Söke Kampüsü	Kemalpaşa Caddesi 14, Söke	2737244	3776006	10	9
+Özel Yeni Söke Okulları	Söke	2737551	3776217	10	4
+Sınav Koleji Söke Kampüsü	İsmet İnönü Caddesi 68A, Söke	2740563	3775168	10	9
+Egeden Pide Pizza Söke	Futbol Sk. NO: 3/B, Söke	2740408	3775035	1	9
+Kemalpasa Sanayi Sokak Kokorec	küçük sanayii sitesi, İzmir Cd. no 149, Kemalpaşa	2740271	3843464	1	9
+Kuveyt Türk Söke Şubesi	İstasyon Cd. No: 89, Söke	2740833	3775411	12	9
+Özel Söke Egemed Hastanesi	Nihat Aşkın Cd. No:9, Söke	2741579	3774820	5	9
+Sokullu Mehmet Pasa Mosque	Tersane Cd, Beyoğlu	2896765	4102505	8	9
+Primitif Sokak Yemekleri Eskişehir	Hatboyu-1 Caddesi 13A, Tepebaşı	3051578	3978145	3	9
+Mutlu ÇAKIR Sokak Lezzetleri	Ziyabey Cd. No:12/B, Çankaya	3282050	3991140	1	9
+Elif Sökmen Beauty Studio	Nenehatun Cd No:77 Daire:3, Çankaya	3286852	3989763	33	9
+Zafer Mahallesi Aralık Sokak	Gürsu	2919478	4022016		4
+Şok Market Hanlı Şubesi	Merkez Caddesi 12/a, Arifiye	3039444	4072740	33	9
+Susam Sokağı Kreş ve Anaokulu	Mendil Sk. No:24, Keçiören	3283682	3997296	10	9
+Crakers Pizza Uzun Sokak	Şht. Onur Fikret Dülger Cd No:18A, Ortahisar	3972685	4100460	1	9
+Söke Özel Eğitim Meslek Okulu	Mehmet Esin Sokak 2, Söke	2740037	3774599	10	9
+Söke Ağız Ve Diş Sağlığı Merkezi	Baygür Sk. No:1, Söke	2740907	3775572	6	9
+Antep Sah Kunefe Ve Katmer Soke	Yeni camii mahallesi Adnan Kahveci caddesi no:28 iç kapı no:z01, Söke	2741600	3775789	33	9
+Bol Bol Çiğköfte ve Sokak lezzetleri	Pınar Blv 82/b, Kapaklı	2797560	4132821	1	9
+Sokullu Mehmet Pasa Ilkogretim Okulu	Eski Toptaşı Cd. No:106, Üsküdar	2902224	4101781	10	9
+Şok Market Denizli Dağıtım Merkezi	Vali Münir Güney Cd, Honaz	2924131	3781203		9
+Susam Sokagı Nargile Cafe&Bistro	Turgut Özal Bulvarı 92A, Onikişubat	3683821	3759069	2	9
+ÖZel Aydin GÖZ SÖKe Tip Merkezİ	Faik Kocagöz Cd. No:27 D:1, Söke	2740186	3776358	5	9
+Yeni Sok Depo Adana Ceyhan Yolu	Adana Caddesi 15, Ceyhan	3552737	3697089	33	9
+Yomumu Frozen Yoğurt & More Alsancak Meksika Sokağı	Meksika Sok. 2-6, Konak	2714000	3843340	33	9
+Pati Sokağı Pet Shop & Pet Kuaför & Pet Butik	Turan Mah. Mustafa Piyancı Cad. No:14 zemin1, Nazilli	2833011	3791544	33	9
+Şok	Atatürk Blv. No:10, Konyaaltı	3061537	3685112	17	9
+Şok	Abdülhamit Yavuz Cd. NO:59, Gaziemir	2713095	3831704	17	9
+Şok	ATATÜRK MAH. MILLI PARK CAD. NO: 86/1GÜZELÇAMLI, KUŞADASI	2722428	3771496	17	9
+SOK	Minare Sk. NO:9, Kuşadası	2726706	3785802	17	9
+Şok	282/8. Sk. NO:18/A, Buca	2717407	3837574	17	3
+Şok	YENI MAH. SAKARYA CAD. NO: 11/A, HAVRAN	2710078	3955862	17	9
+Sok	Ordu Cd. NO:184/A, Nazilli	2830238	3790966	17	9
+Şok	CIHANNUMA MAH. MAZHARPASA SOK. NO:5-7/A BESIKTAS/ISTANBUL	2900790	4104470	17	9
+Şok	887. Sk. NO:4/A B-C, Pamukkale	2908984	3777327	17	3
+Şok	İSTİKLAL MAH.6 MART CAD. NO 9 ISPARTA, MERKEZ	3055412	3777100	17	9
+Şok	İnönü Cd. No:65, Kadıköy	2908886	4097963	17	9
+Şok	Değirmenbaşı Cd. NO:212 D:220A, Çarşamba	3671648	4118483	17	9
+Şok	Atatürk Blv. :39/A, Keşap	3851273	4091578	17	9
+Şok Market	ÖZLÜOĞLU IŞMERKEZI, Kuyucak Cd. NO:5/5, Karaburun	2651312	3864150	17	9
+Şok Market	Atatürk Blv. NO:13/A, Kaş	2963911	3620033	18	9
+Şok Market	ASLI GULER APT, Pınarbaşı Cd NO:46/1-2-3, Konyaaltı	3064787	3688532	17	9
+Şok Market	Şht. Üsteğmen Gökhan Korkut Cd NO:139/A, Kepez	3066301	3694053	17	9
+Şok Market	6380. Sk. NO:4A/13, Kepez	3067813	3693644	17	3
+Şok Market	Akdeniz Cd. NO:4/A, Kemer	3055648	3659898	17	9
+Şok Market	2263. Sk. NO:19A D:19B, Kepez	3072157	3691875	17	3
+Şok Market	Salkım Evler Mah.Ulukapı Cad.No:12/A-B-C-D-E, Manavgat	3147309	3679908	17	9
+Şok Market	MERSİN (FATİH) CAD NO: 215/A, Erdemli	3442702	3668803	18	9
+Şok Market	6732. Sk. NO:160A, Karşıyaka	2709922	3848854	17	3
+Şok Market	1035. Sk. NO:7/10, Menemen	2708241	3860975	17	3
+Şok Market	Atatürk Blv, Bergama	2716652	3910505	17	9
+Şok Market	Eşrefpaşa Cd. NO:396 A-B, Konak	2712906	3840421	17	9
+Şok Market	Mürefte ŞANLI Kurtuluş Caddesi NO: 113, Şarköy	2724310	4066680	17	9
+Şok Market	DENİZLİ KARAYOLLARI CAD NO:38, Nazilli	2831618	3790873	17	9
+Şok Market	Atatürk Blv. NO: 107, Köyceğiz	2868857	3696581	17	9
+Şok Market	Özen Sk. NO:1/A, Hayrabolu	2710546	4121740	17	9
+Şok Market	Halil Fahri Orman Cd. NO:89 B, Esenyurt	2863477	4107470	17	9
+Şok Market	Cumhuriyet Cd. 17/A, Burdur	3028251	3771703	17	9
+Şok Market	MAHELLESİ, 9127 SK NO: 39 A, Kepez	3065152	3697459	17	9
+Şok Market	ŞEKER MAH. ŞEHİT ALİ BAĞCI SOK, Giriş Sk. NO:7F SİTESİ 2, Selçuklu	3246315	3788241	17	9
+Şok Market	Kaymaz Mahallesi Yörükzade Ahmet Mehmet, Halil Efendi Sk. No:30, Bolvadin	3104492	3870717	17	9
+Şok Market	Girne Sk. NO:34/27 D:28-29, Niğde	3467263	3795982	17	9
+Şok Market	Saatçi Hoca Cd. NO:9/A, Nevşehir	3471521	3862824	17	9
+Şok Market	GOZTEPE MAH. GOKSU EVLERI CAMLIK CAD. NO:5 ANADOLUHISARI, Beykoz	2908596	4108192	17	9
+Şok Market	Sultan Aziz Cd. NO:247/A, Beykoz	2909576	4115813	17	9
+Şok Market	Fatih Sultan Mehmet Cd. NO:38/A-B, Pursaklar	3291846	4007204	17	9
+Şok Market	Atatürk Cd. NO:273, Osmaniye	3624669	3707139	17	9
+Şok Market	Ülkü Sk. NO:26/1-2-3, Şarkışla	3642559	3935197	17	9
+Şok Market	Refik Cesur Blv. NO:65/A, Düziçi	3646658	3725327	17	9
+Şok Market	3217. Sk NO:1, Atakum	3623838	4134735	17	3
+Şok Market	Meydan Eteği Sk. NO:10/A, Sinop	3514938	4202720	17	9
+Şok Marketler	Yakup Şevki Paşa Caddesi 2, Altıeylül	2788075	3962689	33	9
+Şok Marketler	Şeyh Şamil Bulvarı 59A, Afyonkarahisar	3057001	3874258		9
+Şok Marketler	Gazlıgöl Caddesi 68B, Afyonkarahisar	3054108	3876274	33	9
+Kahve Sokağı	Anıt Sok. No:6, Üsküdar	2903566	4102466	2	9
+Kahve Sokagi	Cumhuriyet Cd. No:98/A, Gölhisar	2950775	3714271	2	9
+Kahve SokaĞI	Sandıklı	3027347	3846454	2	3
+Gül Sokak	Ümran Baradan Sokak 4B, Konak	2714039	3843241	33	9
+Nest Of Söke	Aydın Caddesi 194, Söke	2742878	3777048		9
+ChefBörek Söke	Konak Mahallesi Aydın Caddesi No:77	2740872	3775688	33	9
+Soke Egemed	Egemen Devlet Hastanesi, Söke	2741580	3774827		9
+Asma Sokak	Asma Sokkak, Ödemiş	2797289	3822954	19	9
+Sokak Berberi	Eker Meydanı, Nilüfer	2899122	4020271	33	9
+Aykırı Sokak	Gültepe mahallesi, Küçükçekmece	2878900	4099741		9
+Sokak Kafe	Caferağa Mescidi Sk. No:9, Kadıköy	2902450	4098916	2	9
+Seyhan Sokak	Ertuğrulgazi Mah, Çankaya	3287867	3992664	4	9
+Tamerbey Sokağı	Ulus Cd. No:25, Midyat	4137626	3741527	2	9
+Sok Cesme Reısdere	6001. Sokak 37A, Çeşme	2641725	3831580	17	9
+Urla Sanat Sokağı	Zafer Cd, Urla	2676559	3832219	21	9
+Retro Sokak Lezzetleri	3832. Sokak 1A, Kepez	3065857	3690417	3	9
+SÖKER Isıtma Soğutma	Evliya Çelebi Caddesi 28B, Muratpaşa	3070301	3690105		9
+Silifke Gazi Şok	Silifke	3392712	3638285	19	3
+Mavi Söke Outlet	Söke Outlet. Söke Milas Karayolu 5 Km Opet Benzin Istasyonu, Milas	2738114	3769042	33	9
+SÖKE Yenidoğan MAH.	aydin söke yenidoğan mah	2739401	3772577	17	9
+SÖKE Yenidoğan MAH.	aydin söke yenidoğan mah	2738781	3772087	17	9
+Söke Kemalpaşa Mahallesi	Kemalpaşa Mahallesi, Söke	2740004	3775127	32	9
+Soke Tapu Mudurlugu	İsmet İnönü Caddesi 9, Söke	2740374	3775322		9
+Söke Sanayi Sitesi	Ertürk Sokak 11, Söke	2740259	3773801		9
+Söke Askerlik Şubesi	Korhan Cad, Söke Merkez	2740859	3774286		9
+Söke Ziraat Odası	Kurtuluş Cad. No:42, Söke	2740780	3774929		9
+Söke Uğur Kurs	Konak mah. Kavakdibi cd. Kazım Pasajı, Kat 1/23, Söke	2740558	3775292	10	9
+Söke Anadolu Lisesi	Aydın Cad No:13/2, Söke	2741122	3776030	10	9
+Sevgi Sokağı Bahçe	1910. Sk. No: 30, Efeler	2784053	3785070	2	3
+NİLBEL Sokak Lezzetleri	Muammer Aksoy Cd. No:91, Nilüfer	2891020	4022538	1	9
+Denizkızı Sokak Meyhanesi	west istanbul marina, Beylikdüzü	2865287	4096308		9
+Mimaroba Barlar Sokağı	Büyükçekmece	2854198	4100275		3
+DİMES Kahvaltıcılar Sokağı	Şair Veysi Sk. No:15 D:17, Beşiktaş	2900261	4104378	1	9
+Camlik Kahve Sokagi	Çamlıca Apartmanı, Çamlık Blv. No: 27/A, Pamukkale	2908695	3774710	2	9
+Şok Market Gelendost	Fevzi Paşa Cd. No: 50/1, Gelendost	3101714	3811857	17	9
+Hera Sokak Kafe	Cami Sk. No:1/A, Odunpazarı	3051542	3977605	2	9
+Sokak Kahvecisi Kayseri	Atatürk Bulvarı 17A, Talas	3554240	3869507		9
+Sarp Sokak Kahvecisi	İsmet Paşa Cd, Pendik	2923370	4087642	2	9
+Envai Sokak Lezzetleri	Kazım Özalp Sk. No:23/C, Kadıköy	2907541	4096156	1	9
+Sokak Başı Restoran	Çelebi Sk. No ; 1/A, Serdivan	3037858	4077048	1	9
+Tostland Sokak Lezzetleri	cem çerkezoğlu cd no 3 a, Hendek	3074216	4079668	3	9
+Uzman Dr.M.Fatih SöKMEN	İstiklal Caddesi 177, İlkadım	3634461	4127868	6	9
+Batman sanat sokağıı	batman sanat sokağıı	4112699	3788755	2	9
+Cumhuriyet Şok Market	Cumhuriyet Mah, Altınordu	3796320	4098021	17	9
+Sınav Koleji Söke Kampüsü	İsmet İnönü Caddesi 68A, Söke	2738054	3776218	10	9
+Soke Halk Egitim Merkezi	Enstitü Sk No:9, Söke	2740153	3775077	10	9
+Söke Özel Ders Merkezi	Atatürk mahallesi Turunç Sokak, Söke	2740500	3775336	11	9
+Ziyafet Çiğ Köfte Söke	Aydın Caddesi 99A, Söke	2741042	3775884	3	9
+Yavuz Optik Söke Çarşı	İstasyon Cd. No:60 D:1, Söke	2740638	3775256	33	9
+Sokullu Mehmet Paşa Cami	Fatih Cd. No:182, Havsa	2682370	4154976	8	9
+Antakya İşi Sokak Lezzetleri	Hüseyinağa Sahne Sokak No:18A, Beyoğlu	2897716	4103478		9
+Şok Market Hacı Mustafa	Türkmen K, Hacı Mustafa Cd. 66/A-B, Ereğli	3405030	3752123	17	9
+Güler Midye Sokak Lezzetleri	Bakımyurdu Cd. No:26/C, Seyhan	3531985	3698790	1	9
+Medine Tayfur Sokmen Ilkokulu	Mahalle, Sokullu Mehmet Paşa Sk. No:4, Kartal	2919055	4091737	10	9
+Sokmenogullari Group and Ergul Mobilya	PTT KARŞISI, Sıhke Cd. NO:75, İpekyolu	4338906	3850344	33	9
+Söke OSGB İş Sağlığı ve Güvenliği	Acar Caddesi 14-1, Söke	2740337	3776445	6	9
+Elmo Susam Sokağı Çocuk Evi	8019/3. Sk No:1, Çiğli	2706203	3848940	10	3
+Soke Anadolu Ticaret Meslek Lisesi	Başkan Adil Azbazdar Sokak 18, Söke	2741652	3776014	10	9
+Söke Hilmi Fırat Anadolu Lisesi	Reis Mustafa Ersoy Sk. No:22 09220, Söke	2741148	3774354	10	9
+Susam Sokağı Unlu Mamüller ve Cafe	Edremit Caddesi, Karesi	2785485	3965606	33	9
+Sokak Lambasi Yardimlasma ve Dayanisma Dernegi	Öksüzce Cami Sk. No 5 D:B, Fatih	2893004	4100612		9
+Pendik Dogu Mah Papatya Sok	Papatya Sokak 5, Pendik	2923655	4087979	33	9
+Söke Amerikan Kültür Koleji Konferans Salonu	Yenikent Mah, Söke	2738356	3776209		9
+Şok Market Yaka Meram - Konya Mağazası	Yaka Caddesi 30A, Meram	3245320	3787135	33	9
+Otorapor Niğde Bor Sokubaşı Oto Ekspertiz	sokubaşı mahallesi çevreyolu Caddesi No:23 A/29, Bor	3455516	3789534		9
+Aydem Perakende Faturamatik - Söke Yetkili Hizmet Noktası	Konak Mahallesi Aydın Caddesi No:22	2740503	3775365		9
+Şok	Esenler Mahallesi Abdi İpekçi Caddesi No:10 Merkez / ÇANAKKA	2641513	4016429	17	9
+Şok	Şafak Mah.Şehit Binbaşı Erdoğan Özdemir Cd.No:42/1, KEPEZ	3063981	3691051	17	9
+Şok	Yenimahalle .2449 SK.No:11-A, 1 1-B, KEPEZ	3071296	3692169	17	9
+Şok	HÜSNÜ KARAKAŞ MAH. ELMALILI HA MDİ YAZIR CAD. NO: 4C/A-B-C, KEPEZ	3073403	3693138	17	9
+Şok	Ayanoğlu mah. Süleyman Demirel bulvarı No: 4/7 Kepez/ANTALYA	3070916	3694583	17	9
+Şok	Yeşilyurt Mah. Atatürk Bulvarı No:49/C-D(BAĞIMSIZ BÖLÜM 33 VE 34), ANAMUR	3283274	3607575	17	9
+Şok	Anıt Mah. Necip Fazıl Kısakürek Cad, TARSUS	3488134	3691735	17	9
+Şok	ZAFER MAHALLESİ ATATÜRK BLV. N O: 34 A, BERGAMA	2717263	3911158	17	9
+Şok	CUMHURİYET MAH.AHMET YESEVİ CA D.NO 8/B, MİLAS	2778352	3730248	17	9
+Şok	KETKÜDA MAH.44 SOKAK N-109, AKHİSAR	2783410	3892597	17	9

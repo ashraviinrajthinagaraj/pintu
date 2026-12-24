@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_53_79 3_53_78 3_52_79 3_65_80 3_53_81 3_53_83 3_53_82 3_52_82 3_61_79 3_56_73 3_59_72 3_60_72 3_80_75 3_65_79 3_61_73 3_58_73 3_54_82 3_72_74 3_58_72 3_62_73 3_63_73 3_65_72 3_64_73 3_67_72 3_66_72 3_66_73 3_68_73 3_69_73 3_58_81 3_64_72 3_70_73 3_54_76 3_57_80 3_54_75 3_54_74 3_54_73 3_59_81 3_54_77 3_54_79 3_54_80 3_54_81 3_54_78 3_57_82 3_55_74 3_55_75 3_55_76 3_55_77 3_56_75 3_56_74 3_57_76 3_55_78 3_60_76 3_55_79 3_55_80 3_57_77 3_56_77 3_57_78 3_56_76 3_60_81 3_84_74 3_56_80 3_57_81 3_82_79 3_57_79 3_58_80 3_58_82 3_75_81 3_70_74 3_72_82 3_55_81 3_58_75 3_55_82 3_54_83 3_56_82 3_74_74 3_68_76 3_59_74 3_60_75 3_61_74 3_63_74 3_64_75 3_65_75 3_61_75 3_58_77 3_59_79 3_58_79 3_62_77 3_60_79 3_61_77 3_63_78 3_59_78 3_62_76 3_60_78 3_63_76 3_64_79 3_60_77 3_65_76 3_66_74 3_68_75 3_68_74 3_67_76 3_69_75 3_69_77 3_70_77 3_70_76 3_71_77 3_68_77 3_68_78 3_70_78 3_72_73 3_76_76 3_74_82 3_67_79 3_66_79 3_69_79 3_59_80 3_79_81 3_60_80 3_61_81 3_63_81 3_64_81 3_66_80 3_69_80 3_69_81 3_60_82 3_62_81 3_62_82 3_63_82 3_65_82 3_66_81 3_67_82 3_71_72 3_72_72 3_76_81 3_74_73 3_72_80 3_73_80 3_73_76 3_71_83 3_73_74 3_73_75 3_73_81 3_73_82 3_74_79 3_71_81 3_73_79 3_74_76 3_78_77 3_64_83 3_64_82 3_75_74 3_76_75 3_77_74 3_81_74 3_78_79 3_81_75 3_82_75 3_67_83 3_68_83 3_82_77 3_70_84 3_70_83 3_71_82 3_69_82 3_77_81 3_79_80 3_77_82 3_79_82 3_78_82 3_75_82 3_80_81 3_81_82 3_76_79 3_82_82 3_83_77 3_84_77 3_85_75 3_85_77 3_86_78 3_88_79 3_86_77 3_86_81 3_83_82 3_86_76
+KAP GRUP	Osman Şeker Sk. NO:2/B D:1, Bodrum	2739941	3705545		9
+EGD Emir Grup	İstasyon Cd. No: 98/A, Yunusemre	2733320	3865649		9
+Form Şirketler Grubu	Quick Energy by Telligrup, Sümer Sokak 3, Sarıyer	2901668	4110936		9
+Düzen Laboratuvarlar Grubu	Tunus Caddesi 95, Çankaya	3285973	3990392		9
+İşeri Grup Otomotiv	Beyaz Fulya Sokak 5, Ataşehir	2910870	4096458		9
+Gunerler Grup Yapi Malzemeleri	Çiftlik Mahallesi, Aşık Veysel Cad. No:33, Beykoz	2913927	4107333	33	9
+Nokta Grup Rent A Car	İstasyon Cad. No:223 D:B, Etimesgut	3263535	3995388		9
+Back House Grunge and Rock Bar	İnkılap Sk. No:5 D:16, Çankaya	3285594	3992292		9
+Görele Nebioğlu AVM - Nebioğlu Grup	Şht. Yzb. Temel Kuğuoğlu Blv. No: 67/A, Görele	3898544	4103454	33	9
+Ozel Ozgun Yetenekler Anaokulu ve Oyun Grubu	Tevfikbey Mahallesi, Süreyya Sokak Tevfik Bey Profesör Doktor M., Küçükçekmece	2879657	4100827	10	9
+Beyaz İnci Ağız ve Diş Sağlığı Grubu	495. Sokak 11, Merkezefendi	2908181	3778202	6	9
+A Life Sağlık Grubu - Ankara Hastanesi	1934. Sk. No:4, Etimesgut	3262837	3995406	5	4
+Sanita Sağlık Grubu - Şişli Ağız Ve Diş Sağlığı Merkezi	Darülaceze Cd. No :18, Şişli	2897903	4106517	5	9
+Esas Oto VAG Grup DSG Onarım Merkezi Özel Servis	Turhan Cemal Beriker Blv. No: 342, Seyhan	3527560	3699532	27	9
+Uygar Grup	Esenköy Mahallesi Sol Sokak 657/5 No:33, Fethiye	2923210	3663205	1	9
+Harmanoğlu Grup	5811. Sk. No:19, Karabağlar	2714044	3838303	33	4
+Gürbüz Grup	Ercan Han, Büyükdere Caddesi 121, Şişli	2900185	4107003	33	9
+Atasoy Grup	556. Sk. No:16/A, Pamukkale	2908608	3777919	6	4
+ALZ Grup A.Ş.	Dumlupınar Blv. Armada İş Merkezi No: 6 D:6. Kat, Yenimahalle	3280897	3991211		9
+Altuğ Grup	Bülbülderesi Cd. No: 75, Çankaya	3286650	3991126		9
+Yüzyıl Grup	Kavak Cd. No:32, Gebze	2944129	4080624		9
+The Local Pub and Grub	Cumhuriyet Cd. No:39/B, Fethiye	2913328	3657208	1	9
+Akkaşoğlu Grup Enerji	Baha Şıkman Cd. No:201/A, Fethiye	2914516	3661808		9
+Barcın Grup Sigorta	Alaiye Caddesi 28A, Alanya	3200816	3655111		9
+Işık Grup Estetik	Gazi Mah. Önder Caddesi 45/1 D:1 K:1, D:1, Gaziemir	2713210	3832258	33	9
+Bazekol Sağlık Grubu	8019/16. Sokak 4, Çiğli	2705975	3848544	5	9
+Aksoy Grup İnşaat	Akçay Mahallesi 108. Sokak NO:4/B Mert Apartmanı, Ömür Otel Karşısı, Edremit	2692498	3958436		9
+Elit Grup Koleji	Erengül Sokak 6, Merkezefendi	2905701	3776945	10	9
+Demkop Grup Demir	10. Cadde 15/a, Beylikdüzü	2865884	4100237		9
+Atlas Grup Optik	Sarayardı Cd. NO:5/B, Kadıköy	2903293	4099781	33	9
+Kaptan Şirketler Grubu	2, Bestekar Saadettin Kaynak Sk, Üsküdar	2904647	4102010		9
+Echomar Sağlık Grubu	Ressam Salih Erimez Caddesi 1, Kadıköy	2906143	4098388	6	9
+Turkuvaz Medya Grubu	15 Temmuz Şehitler Caddesi, Güzeltepe Mahallesi, Eyüpsultan	2895239	4109269		9
+Doğuş Yayın Grubu	Ahi Evran Caddesi 4, Sarıyer	2902147	4111475		9
+Oran Grup Sigorta	Oğuz Yılmaz Cd. No:86/B, Sincan	3258080	3995408		9
+Elektroser Şirketler Grubu	Büyükdereboyu Sk. No.8, Ataşehir	2910985	4098314		9
+Sentez Grup Ambalaj	Demirciler Köyü Mah 5. Cad, Makine Organize Sanayi Bölgesi 9/2, Dilovası	2955434	4083669		9
+FD Grup Makina	1475. Sk. No: 24, Yenimahalle	3273979	3999118	27	4
+Çevsa Teknik Grup	Çiftlik Sokak No:15A, Çekmeköy	2918792	4102596		9
+Şahinler Grup Gayrimenkul	Çark Cd. No:190/3, Serdivan	3037789	4077332		9
+Uzman Diş Grup	Nazerinn İş Merkezi, Şht. Ali İhsan Çakmak Sk. No:46/B, İzmit	2996893	4077137	6	9
+Şahinteks Grup Tekstil	2015. Sokak, Çarşamba	3668383	4121051		9
+Mef Dental Grup	Malatya Cd. No:1/4, Elazığ	3918795	3867038	6	9
+Sarikaya Grup Auto Muratpasa	Pınar Cd. No:47/A, Muratpaşa	3067347	3690057	33	9
+Kirpi Grup Reklam&Medya	Zamanoğlu Cd. No:70 /D, Alanya	3198285	3655636		9
+Efor Otomotiv Grup Servis	4927. Sk. No:14, Akdeniz	3461987	3680933	33	4
+Ferhat Değer Şirketler Grubu	307. Sokak 22, Gaziemir	2713805	3832175		9
+Gozde Grubu Head Office	372/13. Sokak, Bornova	2721265	3844833		9
+Bayburt Grup Merkez Ofisi	Kennedy Cad, Bakırköy	2888314	4097715		9
+Besob Davet by ALMEN GRUP	29. Sokak, Nilüfer	2894179	4020621		9
+Artı Grup Motorlu Araçlar	Yeni Yol Ara Sokak 6, Beyoğlu	2896788	4103611	33	9
+Watton Bigem Grup Aydınlatma	Balkapanı Sk. No:18, Fatih	2896859	4101686	33	9
+Gaziosmanpaşa İtfaiye Grup Amirliği	1058. Sk. No:42, Gaziosmanpaşa	2889291	4107958		4
+Besiktas Itfaiye Grup Amirligi	Yıldız Korusu Yıldız Parkı İçi, Beşiktaş	2901927	4104896		9
+Alfa Grup Eğitim Kurumları	1860. Cadde 30B, Yenimahalle	3266207	3998623	10	9
+ALKAN GRUP SÜRÜCÜ KURSU	Mareşal Çakmak Sıra Sokak No:4/4, Sincan	3258576	3996049	10	9
+Yeni Yüz Grup Eğitim	İzmir 2. Cadde 43, Çankaya	3285138	3992114	10	9
+TMS Grup Industrial Refrigerations	Ensar Cd. No:26 İç Kapı No:1, Pendik	2929602	4090372		9
+Michelin - Ertürk Grup Lastik Euromaster	506/59 Selpa Sanayi Sitesi, Orhaniye, Fatih Sultan Mehmet Blv No:, Ankara	3262796	4010766	28	9
+Adli Tıp Ankara Grup Başkanlığı	Dr. Besim Ömer Cd. No:61, Keçiören	3288126	3997714		9
+Vergi Denetim Kurulu Bursa Grup Baskanlıgı	703. Sokak 4, Nilüfer	2899356	4020342		9
+Akseki Arçelik & Mondi Mağazası - Gündoğdu Grup	Demirciler Mahallesi Rasih Kaplan Caddesi Akseki / Antalya	3179131	3704788	33	9
+İş Teftiş Kurulu Ankara Grup Başkanlığı	İnönü Bulvarı 42, Çankaya	3282026	3991552		9
+İdeal Göz Estetik Diş Sağlık Grubu	Osman Kavuncu Bulvarı Yan Yolu 273/a, Melikgazi	3542315	3874014	6	9
+Dentap Grup Ağız ve Diş Sağlığı Polikliniği	Levent Kuşoğlu Cd. no:7/A, Elbistan	3719452	3820305	6	9
+Grupcam	No:10 Dumlupınar Caddesi, Sincan	3240038	3979974		9
+Zehra Grup	194. Sk. 1-7, Fethiye	2913506	3657453	4	4
+Diya Grup	Kızılsaray Mh. 67. Sokak NO:26/301 ÇOLAKLI İŞMERKEZİ KAT:2-3-4-5, Muratpaşa	3069811	3689021	10	9
+Tiryaki Grup	Cebesoy Caddesi 39A, Muratpaşa	3071391	3688300	33	9
+Açı Grup	5945. Sk. No:6, Akdeniz	3464842	3683358	33	4
+Nesan Grup	İbrahim Turan Cd. No:170, Menderes	2713430	3824211		9
+Liva Grup	10008. Sokak 5, Menderes	2720432	3820323		9
+Dikkaya Grup	İşçiler Caddesi 124, Konak	2715729	3842849		9
+Zirve Grup	106. Sk, Kemalpaşa	2740702	3843319		4
+Dilek Grup	Dudullu Organize Sanayi Bolgesi, Ümraniye	2918180	4099652		9
+Grupsan Mobilya	Fatih Cd. No:135/A, Merkezefendi	2907165	3777250	20	9
+Tasdemir Grup	Cumhuriyet Cd No:20, Esenyurt	2866404	4102531	17	9
+Erkul Grup	Tavukçu Sk. No:13-15, Bahçelievler	2884390	4100781	32	9
+Yiğitsan Grup	İsmet İnönü Cd. No:42, Arnavutköy	2876786	4119279	33	9
+Lidya Grup	Şht. Sk. No:6, Ümraniye	2914918	4100151	33	9
+Sencer Grup	Sultanşah Caddesi 46, Selçuklu	3248460	3787548		9
+Kuyucu GRUP	Kafkas Cd. No:9, Odunpazarı	3058110	3974666	33	9
+EMFA Grup	Selçuk Blv. No: 67/A, Aksaray	3402311	3836095		9
+AKL GRUP	Fatih Sultan Mehmet Bulvarı 412, Yenimahalle	3271582	3994574		9
+Doruk Grup	978. Cad Miraç Kule No:23/1, Yenimahalle	3277155	3998407		9
+Bulutoğlu Grup	Cumhuriyet Caddesi 36A, Gemlik	2917025	4042759	33	9
+Özata Grup	Evren Cd No:252, Maltepe	2914487	4097218		9
+Semizoğlu Grup	Malatya Elazığ Yolu	3847104	3833200	1	9
+LİEm Emlak Grup	Ulusal Egemenlik Caddesi 1, Marmaris	2826700	3685545		9
+LİEm Emlak Grup	Ulusal Egemenlik Caddesi 1, Marmaris	2827061	3685860		9
+Onder Grup Emlak	Tahılpazarı Mahallasi 468. Sok. Durukan Apt. No:1, D:109, Muratpaşa	3070215	3689411		9
+Dilek Grup Antalya	Aksekili Sk. No:17, Kepez	3076373	3691287	33	9
+Arcity Şirketler Grubu	32182. Sokak 7BA, Yenişehir	3454414	3678730		9
+Elektro Şirketler Grubu	İstiklal Caddesi 29A, Akdeniz	3462990	3679992		9
+Uygun Grup Telekomünikasyon A.Ş.	206/6. Sk. No:1, Buca	2717852	3837626	33	4
+GrupA Medikal Ltd.Sti.	Buca OSB mh. Doğuş Caddesi, 3/19. Sk. No:6, Zemin Kat, 35400	2719003	3837867	6	9
+Metropol Sağlık Grubu	1846/7. Sokak 3, Bayraklı	2711344	3846992	6	9
+Fazilet Züccaciye GRUP	7098/4. Sk. No:94-96 D:98, Bornova	2726044	3843734	33	4
+Odak Grup Emlak	Kıbrıs Şehitleri Caddesi 345, Bodrum	2741531	3703885		9
+Odak Grup Emlak	Kıbrıs Şehitleri Caddesi 345, Bodrum	2740843	3704113		9
+Kırdağ Şirketler Grubu	154. Sokak 4A, Milas	2759901	3723859		9
+Platin Endüstriyel Grup	Nilüfer Trade Center, 67. Sk. No:19	2893594	4020823		9
+PATONET medikal grup	9. Manolya Sk. No:1, Osmangazi	2901992	4020998	6	9
+Burtom Sağlık Grubu	Hamza Bey Caddesi 108, Osmangazi	2903948	4019424	6	9
+Kara Grup İnşaat	Karagrup İş Hanı, İnönü Cad. No:99, Osmangazi	2907063	4018830		9
+Atalay Grup Plaza	Selimdede Sokak 12, Osmangazi	2907467	4019452		9
+ÜÇGE Grup Şirketleri	Bursa Organize Sanayi Bölgesi Kahverengi Cad. No:16 16450, Nilüfer	2894832	4022767	33	9
+Göz Grup Optik	Acıbadem Fatih Caddesi, Tepe Nautilus Avm No:1, Kadıköy	2903153	4100002	33	9
+Şentürk Otomotiv Grup	İstanbul Cd. No:397, Osmangazi	2906250	4023816	33	9
+Etiman Grup İnşaat	Çakmaklı Mahallesi Behçet Kemal Çağlar Caddesi, Kaymak Sokak No:15, Büyükçekmece	2862240	4105917		9
+Nanolab Laboratuarlar Grubu	Çankaya Cd, Esenyurt	2863099	4101318		9
+Grup Cetinler Sigorta	Hacı Pervane Cd. NO:39 D:1, Silivri	2824722	4107464		9
+Atahan Grup Sigorta	M, HaydarASLAN İşMerkezi N:5K:1D:9 (eski Chp Parti Binası Yanı)Burçin, Silivri	2824624	4107342		9
+3K Grup Gayrimenkul	Mandıra Cd. 38c, Kadıköy	2905041	4099403		9
+Cengiz Grup Mobilya	8. Cd, Döşemealtı	3060810	3708214	33	4
+Kayalar Grup Emlak	Döşemealtı	3057327	3698127		4
+Efe Grup Gayrimenkul	Darüşşafaka Cd. no:15/A, Sarıyer	2903515	4112808		9
+Genç Grup Gayrimenkul	Ulusal Egemenlik Blv. No.184/D, Tepebaşı	3046563	3977969		9
+Onur Grup Insaat A.S.	31039. Sk No:4/A, Akşehir	3142043	3834906		4
+Esil Grup Gayrimenkul	Ali Rıza Efendi Blv No:35, Odunpazarı	3054874	3976285		9
+Pamukoglu Motor Grup	Atatürk Blv. No:37, Afyonkarahisar	3054962	3875973	33	9
+Ege Grup Otomotiv	2526. Sk. No:6, Etimesgut	3271498	3993615		4
+Grup Sanat Galerisi	Sukarno Cd. no44, Çankaya	3285534	3987302	21	9
+Liberte Yayın Grubu	Gazi Mustafa Kemal Blv. No:108 D:16, Çankaya	3284380	3993166		9
+ICT Yayın Grubu	Bişkek Cd. 83/4, Çankaya	3281834	3992518		9
+Coşkun Şirketler Grubu	Üzeri 13.Km, Çalatlı Mevkii, Adnan Menderes Blv, Yozgat Merkez	3493155	3986052		9
+Çelik & Çesa Grup	Cemal Gürsel Cd. No:32/2, Pendik	2924212	4088636	33	9
+Turmot Şirketler Grubu	Kayışdağı Cd. No:292, Ataşehir	2914703	4097690	33	9
+Otopratik Akdemir Grup	AKDEMİR PLAZA, Ankara Cd. NO:486/2, Pendik	2931840	4092715	27	9
+Saykın Grup Sandalye	Yukarı Dudullu Kıbrıs Caddesi, Bağlaraltı Sk. No:41/A, Ümraniye	2914931	4101105	33	9
+Alper Grup İletişim	Seval Caddesi 41A, Keçiören	3281316	3998413	33	9
+Polatlar Grup Otomotiv	Köprübaşı Mahallesi Muhsin Yazıcıoğlu bulvarı devlet hastanesi yolu, Elbistan	3717600	3820724	28	9
+Grup Gelişim Sigorta	Lise Caddesi 1B, Altınordu	3787703	4098367		9
+MC Grup Emlak & Gayrimenkul	157. Sk. no36 b, Kemalpaşa	2741804	3843090		4
+Otopratik Grup Oto Lastik	Nilüfer Ticaret Merkezi, 65. Sk. No:1/A	2893344	4021170	27	9
+Çalışkan Grup 2. El	Ata Blv Gizemler 3 Plaza No:5, Nilüfer	2895169	4021708	33	9
+Atalay Grup Nilufer Salonu	Yılmaz Akkılıç Caddesi 54, Nilüfer	2896112	4022375		9
+Ziylan Grup Genel Müdürlük	Taşocağı Yolu 25/1A, Bağcılar	2881342	4105346		9
+Yeni Asya Medya Grup	6, 1505. Sk, Bağcılar	2881236	4104173		4
+Demireller Grup Yapı İnşaat	6001. Sk. No:46, Marmaraereğlisi	2786230	4098318		4
+Elit Grup Eğitim Kurumları	Yaren Sokak 3, İnegöl	2949854	4007087	10	9
+Bm NİSsa Grup OtomotİV	Huzur Hoca Cd No:45, Ataşehir	2911131	4096368	33	9
+Teknik Grup Savunma Havacılık	Babürşah Cd. No:7, Sincan	3255108	3998212		9
+Ugur Grup Orman Ürünleri	Gültepe Mah. 2. Sanayii Sok. No:2, Sivas	3700627	3972769		9
+Bahadır Mühendislik - Grundfos Yetkili Servisi	Kepez, Muratpaşa	3069610	3691087	33	9
+Çelik Pen / Çelik Grup Doğ.İnş.Ltd.Şti	1165. Sk, Didim	2728916	3737915		4
+Rng Grup Ford Yedek Parça	Güngören - Bağcılar Sanayi Sitesi 13/A blok no:15, Başakşehir	2880842	4107697	33	9
+Öner Grup Opet Konya İstasyonu	Ankara Caddesi no:380, Selçuklu	3267183	3805726	14	9
+Pratikev Tanriver Grup Yapi Market	Çavuşoğlu Oto Sanayi Sitesi No:2 D:4, Nevşehir	3469832	3861432	33	9
+Özel Elit Grup İlkokul ve Ortaokul	Ahmet Türkel Çevreyolu No:23/25-1, İnegöl	2949107	4008524	10	9
+Narkotik Suçlarla Mücadele Grup Büro Amirliği	Saray Mah, Alanya	3198906	3655595	22	9
+Iki Grup Vestel Muhasebe ve E-Ticaret Ofisi	Kutsal Sk. No:15 D:12, Sincan	3258232	3996218	33	9
+Sayem Grup Otomotiv insaat Yedek parça	Özçelik Sk. no:3/a, Ümraniye	2918580	4101415		9
+Byz Grup Rent A Car Otomotiv	D100, Düzce	3121661	4081398		4
+Mnk Kabul Grup Sigorta Aracılık Hizmetleri Ltd. Şti.	283. Sokak 5/c, Haliliye	3879956	3717802		9
+Cerrahi Grup Avcilar Agiz ve Dis Sagligi Poliklinigi	E-5 Yanyol No:143/A, Avcılar	2872774	4098207	6	9
+Armonia Düğün Davet Şirketler Grubu Bosphorus Şubesi	Çayırbaşı Cd. NO:34, Sarıyer	2903925	4115930		9
+Nokta Grup Dijital Bas Mak San Ticaret L S	Atb Iş Merkezi I Blok No:225 Macunköy, Yenimahalle	3276976	3994809	33	9
+Eke Grup Boya Sistemleri Ve Ekipmanları İml İth San Tic AŞ	1453. Cadde 76, Yenimahalle	3273348	3999171		9
+Tuhal toki 190 konut toki kınaylar grup inş	Turhal	3606009	4040302		4
+Şehit Serdar Ege Kur'an Kursu / 4-6 Yaş Grubu	derman caddesi, Tepebaşı	3052535	3978728	10	9
+İhtiyaroğlu Grubu	Rıza Efendi Mahallesi Atalar Caddesi, Bayındır Apartmanı No: 31, Uzunköprü	2668617	4126745		9
+Likya Grup	Ulusoy Caddesi 20, Kepez	3065956	3690823		9
+DNZ Grup	GLK PLAZA, Termesos Blv. NO 42 A2 11, Muratpaşa	3073545	3690139		9
+Hotel Grun	kızılot bel manavgat antalya	3156921	3670915	4	9
+Mk Grup	Mimar Sinan Blv. No:47, Yunusemre	2741737	3861737		9
+Finans Grup	Akçalar Mahallesi Kaptan Sokak No:20 Nilüfer	2874656	4018440		9
+Sedef GRUP	Şehit Uğur Hancı Sokak 7, Avcılar	2869732	4099154		9
+Essa Grup	15 Temmuz Mahallesi 1498. Sokak no:28 PK:34212, Bağcılar	2881157	4103184	33	9
+ADALI GRUP	Muratlı	2751661	4119529		3
+Yüceller Grup	Maya Sokak No: 4-6, Arnavutköy	2864338	4114244		9
+ÇAĞ GRUP	PTT-Gürpınar, İnönü Caddesi 10, Beylikdüzü	2860432	4099512		9
+Ado Grup	Antalya Organize Sanayi Bölgesi 3. Kısım, Döşemealtı	3062094	3705653	33	9
+Galen Grup	Büyükgöz Sk. No:20, Karatay	3252179	3792644	33	9
+Demiral Grup	İstiklal, Ertuğrul Bey Sk. Esnaf Sarayı B Girişi A 061, Odunpazarı	3051719	3977392	33	9
+Mapa Grup	Silistre Sk. No:3/A, Tepebaşı	3050935	3978559		9
+Girişim Grup	3158. Cadde 73, Çankaya	3265279	3986404		9
+Gokdemir Grup	2330. Sk. No:1, Yenimahalle	3268781	3996335		3
+Akay Grup	Haymana Yolu Bulvarı 260/b, Gölbaşı	3277024	3976933	17	9
+Ansa Grup	Çetin Emeç Blv No:54, Çankaya	3281975	3989666	33	9
+Çırağan Grup	Okullar Caddesi 3, Altınova	2950919	4069405	33	9
+Vizyon Grup	Bosna Blv No:31, Üsküdar	2908037	4102836		9
+Pasa Grup	Beher Caddesi 20A, Çubuk	3303697	4021964		9
+Aksakal Grup	Organize Sanayi Bulvarı 2, Tekkeköy	3643007	4123344	33	9
+Aksakal Grup	Organize Sanayi Bulvarı 2, Tekkeköy	3643166	4122955	33	9
+İlke grup	satıbeyler mahallesi, Gökçebey	3208660	4134408		9
+Tev Grup	GÖLDAĞI SOKAK NO : 1 D, Yeşilyurt	3829088	3835309	33	9
+Başaranlar Grup	İnönü Caddesi 42E, Akçaabat	3957019	4102183	33	9
+Başaranlar Grup	İnönü Caddesi 42E, Akçaabat	3957729	4102034	33	9
+Kent Sağlık Grubu	8229/1. Sokak 56, Çiğli	2705246	3848992	6	9
+Talatpaşa Laboratuvarlar Grubu	Mimar Sinan Mahallesi, Ziya Gökalp Blv. No: 28A, Konak	2714693	3843320		9
+PM Oto Grup	1561. Sk. No:126, Konak	2717957	3844220	27	3
+Çarıkçı Grup Mühendislik	Akhisar	2783787	3891751		3
+Ayaz Grup Otomotiv	Karesi Cd. no:12/A, Altıeylül	2788804	3962416		9
+Şimşek Grup Sigorta	1000 Sk. No:2, Bandırma	2797185	4035262		3
+HK Lider Grup	Sam, Alaaddinbey Ayfatma Caddesi, 3 Plaza No:11 B/A, Nilüfer	2892316	4021099	28	9
+Gastro Grup Endüstriyel	Me-Se Ticaret Merkezi, Ayfatma Caddesi 5B, Nilüfer	2892662	4021228	33	9
+Grup Oto Servis	Nilüfer Ticaret Merkezi, 63. Sk. No:1A	2893363	4021167	27	9
+KDG GRUOP İnşaat AŞ	ataevler mah MAVİ İNCİ KONAKLARI C BLOK, Nilüfer	2895919	4021712		9
+KDG GRUOP İnşaat AŞ	ataevler mah MAVİ İNCİ KONAKLARI C BLOK, Nilüfer	2900082	4020807		9
+Atlas grup gayrimenkul	2120. Sk No1, Esenyurt	2866554	4101312		3
+Bizim Grup Gayrimenkul	Ispartakule Blv No: 6F, Avcılar	2870983	4106313		9
+T-Grup Sigorta	60074. Sk. Şehide Hatun Apt D:10/A, Seyhan	3531060	3700062		9
+Kadesan Grup Pazarlama A.Ş.	29 Mayıs Caddesi 25, Arnavutköy	2861226	4114615	33	9
+Dentur Avrasya Grup	Tophanelioğlu Caddesi 3, Üsküdar	2904605	4102104		9
+Ufay Grup İnşaat	T Cd. No:24, Sultangazi	2886976	4110791		3
+Etik Grup Eğitim	Yeni Sülün Sk. NO:26/A, Beşiktaş	2901767	4108264	10	9
+Alas Grup Sigorta	75.Yıl. mah. Karabük Sok Emko sanayi sitesi B10 blok no:4, Odunpazarı	3062146	3973994		9
+Ölmez grup ticaret	Onur Cd No:30, Sincan	3258381	3996009	33	9
+TK Grup Danışmanlık	Koşuyolu Sokak 50, Sincan	3260271	3995084		9
+Bedirhan Sirketler Grubu	Organize Sanayi Bölgesi Girisi Demirciler Sitesi Yani No:17, Melikgazi	3537130	3875009		9
+Alagöz Grup Mobilya	Tezcan Sk. No:17/3, Altındağ	3290701	3995684	33	9
+Doğuş Grup Emlak	Yozgat	3480893	3982291		3
+Çağlar Grup Otomotiv	Garajaltı Sokağı No:26, Kartal	2919254	4090705	33	9
+Can Gruop Avm	Ankara Cd, Pendik	2925004	4089605	33	9
+Oğuşlar Grup Otomotiv	Armağan evler mahallesi akdeniz caddesi, Dere Sokağı No:153, Ümraniye	2910695	4101199	27	9
+Topaloğlu Grup Orman	Alemdağ Cd No:427, Ümraniye	2915676	4101687	33	9
+Bölünmez Grup Hırdavat	1/2. Sokak 7, Sultanbeyli	2929796	4095175		9
+Semerkand Şirketler Grubu	Sancaktepe	2922671	4098589		3
+Yek Kent Grup	İnönü Blv. No:12-B D:C, Sincan	3252703	4000056		9
+Engin Grup Elektrik	İvedik OSB 1467. Cadde, Abdülkadir Geylani Cd. Elektrokent İş Merkezi, Yenimahalle	3273882	3998444	33	9
+Eren Grup Enerji	İvedik Caddesi 1, Yenimahalle	3276817	4002037	33	9
+Ensar Melik Grup	Tarhanlar Cd. :9/2, Keçiören	3284561	3999847	10	9
+Kocalar Şirketler Grubu	Özal Bulvarı No: 58, Pursaklar	3291479	4004155		9
+Çebi Grup Aytemiz	Eski Kantar Yolu Yalı Sokak No:5, Ereğli	3140947	4122142	14	9
+Kahvecioğlu Grup Sigorta AŞ	İpek Yolu Cd. No:65, İpekyolu	4337433	3850575		9
+Grup Emlak Gayrmenkul Edirne	DİAMOND CİTY, İbrahim Zagra Cd. NO:22/B DAİRE:13, Edirne	2660249	4166156		9
+Hk Grup Emlak Danışmanlığı	Baha Şıkman Cd. No: 113/1, Fethiye	2913343	3661948		9
+Agrobest Grup Tarım Ürünleri	O.S, Kemalpaşa, Kazım Karabekir Cd. No:61	2735873	3846766		9
+May Grup Yapı Malzemeleri	Ahmetbey Mahallesi Nilüfer Caddesi No:322 Osmangazi / Bursa	2900411	4028851	33	9
+Aymet Grup Etiket ve Matbaa	İPKAS Plastikçiler Sanayi Sitesi, Başakşehir	2879795	4108643		9
+Yankı Grup Gayrimenkul Hizmetleri	Nuhkuyusu Cd No:91/B, Üsküdar	2902997	4101673		9
+Kagıthane Uygulama Grup Mudurlugu	Darülaceze Caddesi 7, Şişli	2898137	4106370		9
+Alfa Grup Eğitim Kurumları	2453. Cadde 15, Etimesgut	3271455	3993623	10	9
+Kutupplex - Kutup Şirketler Grubu A.Ş	Kutupplex, Dumlupınar Bulvarı 274	3275336	3990873	33	9
+Erşah Grup Dondurma Külahları	Şht. Cüneyt Yıldız Cd. No:163, Gürsu	2918477	4020576	33	9
+Akalın turizm & SMT Grup	Mahallesi, 1161. Sk. No:4, Gebze	2945720	4080947		9
+Vural Grup Inşaat ve Emlak	Orhangazi Cd. No:54, Sincan	3251772	4000519		9
+Aksoy grup Otomotiv Bismil	Dicle Caddesi 45A, Bismil	4066054	3784334	27	9
+SigortaShop-Mert Grup Sigorta-Çanakkale	Pirireis Cd. NO:37, Çanakkale	2641344	4015371		9
+Aksay Grup Sigorta Aracilik Hizmetleri	Adnan Menderes Cd. 30/D, Dikili	2688950	3907093		9
+Özel Grup Medika Tıp Merkezi	Hasat Sokak 2, Nilüfer	2894675	4026844	6	9
+Oga Grup Gayrimenkul Değerleme ve Danışmanlık A.Ş.	Ataköy 7-8-9-10.Kısım Mh Çobançeşme AOfis Avrupa Rezidans No:8-1 Ofis, Bakırköy	2882767	4099216		9
+Dinc Grup Sirketleri Merkez Ofis	İstoç 1 Ada No:102-104-106-108, Bağcılar	2882977	4106740	33	9
+Smb Grup Dondurma Algıda Eskısehır	Esti̇m Toptancilar Si̇tesi̇ F Blok No 4 Eski̇şehi̇r, Odunpazarı	3060700	3974366	33	9
+Tamguc Grup Sigorta Aracilik Hizmetleri	Vatan Cd. Belediye Durmaz İş Merkezi Kat:4 No:406, Melikgazi	3548903	3871904		9
+Mamur Grup Gölbaşı Araç Kiralama	Ankara Cd. No: 27/F, Gölbaşı	3280635	3979757		9
+Cevher Modesto Grup Kuafor Mobilyalari	Bağdat Cad. No:619, Maltepe	2915337	4091268	33	9
+Efe Grup Mobilya Dogalgaz Insaat	İbni Sina Cd. 52/B, Darıca	2938577	4078569	33	9
+Düzen Laboratuvarlar Grubu Ataşehir Şubesi	Mor Sümbül Sokak 7, Ataşehir	2910007	4099739		9
+CemİL Alkan Ca Grup OtomotİV	Remzi Efendi Cd. No:75, Hendek	3074412	4079204		9
+Vodafone Gül Grup Adıyaman Merkez	Atatürk Cd. No:38 D:B, Adıyaman	3827715	3776075		9
+Hafele Kalite Noktası - Beyaz Grup	Körük Cd. No: 116, Batman	4115523	3789173	33	9
+Tirebolu Nebioğlu AVM - Nebioğlu Grup	Körliman Mahallesi Amiral Şükrü Okan Caddesi No: 11, Tirebolu	3883658	4100587		9
+Kent Saglık Grubu Bayraklı Tıp Merkezi	286. Sokak 10, Buca	2714510	3837558	6	9
+Gürbüz Grup Gayrimenkul İnşaat Limited Şirketi	Balat Mah. Sanayi Cad. No:435 İnallar Cadde İş Merkezi Kat:2 Ofis 202, Osmangazi	2895095	4026054		9
+Favori Grup Plastik ve Makine Sanayi Ticaret A.Ş.	Selahaddin Eyyubi M 1629. Sokak No:3/3, Esenyurt	2865055	4105214		9
+Yore Grup Peynir Fabrikası Besyol Koyu Eceabat	Beşyol köyü, Eceabat	2635251	4032937	33	9
+Onurcan Grup Insaat Sanayi ve Ticaret Limited Sirketi	Kagir Sk. 68/a, Şarköy	2710909	4061382		9
+Özdemir Grup Sigorta Aracılık Hizmetleri Limited Şirketi	Eski Kırklareli Cd. 22/A, Lüleburgaz	2735269	4140904		9
+First Class Grup Gayrimenkul & Rent A Car	sail Inn, Ankara Cd. No:289 A/Blok Kat:8, Pendik	2929707	4091074		9
+Göğüs Cerrahi Servisi Grü Eğitim Araştırma Hastanesi	Atatürk Bulvarı 323, Giresun	3834840	4090904		9
+Özel EK-VA Grup Ağız ve Diş Sağlığı Polikliniği	Rahmi Üstel Cd. No:9 NOLU DÜKKAN NO: 49 A, Yalova	2925977	4064359	6	9
+Alfa Grup Ankara - Batikent Ozel Caglar Temel Lisesi	Batıkent, 1860. Cd No:31/4, Yenimahalle	3271808	3996722	10	9
+The Grungy	Teşvikiye Mahallesi, Hüsrev Gerede Cd. No:72, Şişli	2899627	4104775	3	9
+Topbaş Grup	Ege Sanayi Sitesi 1103E, Çiğli	2703603	3851827		9
+GURpinar Grup	Cevat Yıldırım Sokak 35, Aliağa	2701911	3867669		9
+Dağlı Grup	Kepsut Cd. 171 A, Altıeylül	2790463	3965092	33	9
+AKTAY GRUP	Erenler Caddesi 1, Beylikdüzü	2867196	4099376		9
+Seyidoğlu Grup	1. Mimar Sinan Caddesi 64, Küçükçekmece	2880621	4105865	33	9
+SMZ GRUP	ZAGREP OTEL NO.1, Fatih	2895577	4101099	33	9
+Albayrak Grubu	Fetih Caddesi 6, Zeytinburnu	2891796	4101983		9
+Turuncu Grup	Sarayardı Cd. No:92/B, Kadıköy	2903793	4099535		9
+Demir Grup	501. Sk. 10A, Aksaray	3402743	3837357		3
+Bilkay Grup	Akabe Ticaret Merkezi, Likör Yanı Sk. No:1 Kat:7 D:22, Şişli	2900148	4106622		9
+Arsal Grup	Gülbahar Mah, Cemal Sururi Sk. No:2, Şişli	2900078	4106980		9
+1C Grup	Çelik Sokak 5, Sarıyer	2904353	4112861	33	9
+Bastas GRUP	Eskişehir Karayolu Bulvarı 138/1, Kütahya	3003555	3947988	33	9
+Selcan Grup	Mevlana Cd. Konya Yolu Ege Plaza No:50 D:182/50, Çankaya	3281229	3989050	33	9
+Gesa Grup A.Ş	Ceyhun Atuf Kansu Caddesi 106, Çankaya	3281661	3989505		9
+CSM Grup	Doğanbey Mahallesi Rüzgarlı Sokak, Ulus Eser İş Hanı D:14/64, Altındağ	3285136	3994343		9
+ALTUĞ GRUP	Asya Sokak, 52300, Liseler, Ünye, Türkiye	3728365	4112268	33	9
+Grundfos Turkey	Gebze Organize Sanayi Bolgesi, Çayırova	2942813	4084211		9
+Ekcan Grup	Yahya Kaptan Sokak 5, İzmit	2997509	4075965	33	9
+NEKA GRUP	D-100 Karayolu Sokak 18A, Düzce	3108553	4084729		9
+İlke grup	satıbeyler mahallesi, Gökçebey	3208685	4135603		9
+Canoğlu Grup	Mevlana Cd. No:30, Haliliye	3880944	3715442		9
+Canbeyli Grup	Şehir yolu caddesi No:16, Haliliye	3882791	3713710		9
+Proanaliz Laboratuvarlar Grubu	Gazi Bulvarı 351, Kepez	3072247	3691369		9
+Ümit Grup Sigorta	Ataturk Bulvari, Bodrum	2738713	3705030		9
+Pehlivanoğlu Şirketler Grubu	6910. Sokak 4, Torbalı	2725971	3821144		9
+Tınaztepe Sağlık Grubu	250. Sokak 23, Bayraklı	2720137	3846471	5	9
+Tahtalı Grup İnşaat A.Ş.	Sanayi Cd. No:834/1, Osmangazi	2894220	4027421		9
+Orakçı Şirketler Grubu	Üçevler Mahallesi Tanay Caddesi, Esra Sok No:12, Nilüfer	2894893	4021059		9
+Demir Grup Fotoğrafçılık	Hacı Bektaş, Hacıbektaş Cd. No:52, Osmangazi	2899594	4024584		9
+Oluç Grup Sigorta	Kordonboyu Caddesi 27, Büyükçekmece	2858772	4101788		9
+Er Grup Mühendislik	Çermen Cd. No:21, 39750, Lüleburgaz	2736638	4139981		9
+Demir Grup İnşaat	Necati Kalfa Caddesi 193e, Silivri	2814513	4107523		9
+60 Grup Emlak	Fatih Cd. No:266 D:268A, Başakşehir	2875154	4108950		9
+Çetin Grup İnşaat	Mimar Sinan Cd. No:8, Kapaklı	2798312	4132128	33	9
+Eba Grup OptİK	Atatürk Caddesi 107A, Çatalca	2846536	4113636	33	9
+Esginler Grup Gayrimenkul	Sevban Mehmet Cd. 163 C, Arnavutköy	2874469	4121417		9
+Zeno Grup Optik	Oruç Reis Mahallesi, Tekstilkent Caddesi, B Blok, NO:12 A İç Kapı No:, Esenler	2886160	4106790	33	9
+Grup Form Matbaacılık	Davutpaşa Cad. Emintaş Matbaacılar Sit, No:101/16, Zeytinburnu	2891383	4101921		9
+Hayat Yayın Grubu	Molla Gürani mah. Oğuzhan cad. No:15 Yuvam Apt. Kat: 3 Da:5, Oğuzhan, Fatih	2893983	4101389		9
+EFS Yayın Grubu	eski karakol sokak, Ölçü Çk. Sk. 14 d D:13, Kadıköy	2904198	4098250		9
+Ozen Medya Grup	Emre Apartmanı, 2. İstasyon Cd. No:65, Karaman	3321565	3719081		9
+UZELLİ Şirketler Grubu	Ali Şir Nevai Cd 9C, Çankaya	3270960	3986305		9
+Turgut Ceylan Grup	Somuncuoğlu Pasajı, Belediye binası arkası Z06, Aksaray	3402724	3837329		9
+Yozgat Novo Grup	Adnan Menderes Blv. 154B, Yozgat	3481818	3982356		9
+BGM GRUP Gayrimenkul	Ahmet Pembegüllü Bulvarı 26, Gebze	2943675	4079165		9
+Eren Grup Enerji	İvedik Caddesi 1, Yenimahalle	3277868	4001108	33	9
+Üstaş Grup İnşaat	İzmit Caddesi 81, Sapanca	3024730	4068879	33	9
+Ekopet Grup Akaryakıt	Saray Osmangazi Mahallesi Özal Bulvarı No:172 Pursaklar Ankara	3294259	4007239	14	9
+Kaşıkçı Grup İletişim	Kahramanmaraş Caddesi 2, Ortahisar	3972989	4100554	33	9
+Tuğra Grup Yapı	1 Nolu Beşirli Mah Sahil Cad No:208/A, Ortahisar	3966650	4099458		9
+Güvensoy Grup Plaza	Muş Bitlis Şosesi no: 260	4154175	3873858	33	9
+Pi Grup Emlak Gayrimenkul	Kazım Karabekir Cd. No: 45/C, Bornova	2722334	3846452		9
+Beylikduzu Itfaiye Grup Amirligi	Enver Adakan Cd. No:30, Beylikdüzü	2864351	4099830		9
+Göze Grup Demir Çelik A.Ş	Topçular Mahallesi , Rami Kışla Caddesi, Topçular Oto Sanayi Sitesi, Eyüpsultan	2892110	4103754		9
+Sali Grup Gayrimenkul ve Ticaret	Çırçır Cd. 3A, Eyüpsultan	2894197	4107672		9
+Siemens Meram - NİSan Grup	Beyşehir Cd. NO:85A, Meram	3245803	3787886	33	9
+Nadir Avcan Şirketler Grubu	Çakırlı Caddesi 16, Selçuklu	3250253	3790090	14	9
+Çınar Grup Emlak Ofisi	Kumcu Sokak No:8/A, Çay	3102200	3859245		9
+Çam Grup Dış Ticaret	Gazi Mustafa Kemal Blv. No: 137/1, Çankaya	3284019	3993346		9
+Pendik Uygulama Grup Müdürlüğü	Hürriyet Mah, Pendik	2923030	4089539		9
+Elba Grup Rattan Ankara	İvedik Organize Sanayi Bölgesi Ağaç İşleri Koop. 1333. Cad. No:26, Yenimahalle	3275691	3998999	33	9
+Aktas Grup Insaat Gayrimenkul	Kartal Sk. No:10 D:c, Çubuk	3303519	4022319		9
+Z GRUP Emlak&gayrimenkul	Reşadiye Caddesi 111, Fatsa	3750623	4102829		9
+Solmaz Grup Insaat Mimarlik Muhendislik	Atatürk Blv. No:58/1, Milas	2778074	3730669		9
+Ege Grup Elektrik İnşaat Ltd.Şti.	13 Eylül Caddesi, Soma	2760448	3918306	33	9
+Kripto Grup Elektrik Elektronik Limited ŞTİ	Hasanpaşa Mahallesi Kurbağalıdere Caddesi No:26/B, Kadıköy	2903868	4099446		9
+Teşvikiye Kulak Burun Boğaz Grubu	Teşvikiye Cd. No:17 Kat 1/Daire 5, Şişli	2899347	4104934		9
+Denizli Grup Market ve Mağaza Ekipmanları	Ahi Sinan Cd. No:23, Merkezefendi	2908341	3778817	33	9
+HepİYİ SİGorta Konya-NİSan Grup	Aziziye Cd. No:/C, Karatay	3250146	3787301		9
+Kayra Grup Emlak İnşaat Oto	MERKEZ, Afyonkarahisar	3051216	3877697		9
+Çelik Grup LPG Otogaz Mühendisliği	No:, 25. Sk, Kocasinan	3544695	3873217	33	3
+Bika Grup Gayrimenkul ve Emlak Danismanligi	Yağcı Han, Süleyman Bey Mahallesi Cumhuriyet Caddesi no:5 Daire: 24, Yalova	2927043	4065780		9
+Business Yurtdışı Eğitim ve Aydem Şirketler Grubu	856. Sokak, Aksaray	3402573	3837078	10	9
+Vergi Denetim Kurulu Maltepe Grup Başkanlığı	Çilek Sokak 10, Maltepe	2914156	4093531		9
+A Life Sağlık Grubu - Pursaklar Hastanesi	Yavuz Blv. No : 15, Pursaklar	3290636	4004274	5	9
+Şahinler Grup John Deere-McCormick Bayii	Gölbaşı Caddesi 12, Adıyaman	3813610	3771275		9
+Referans Grup Hayvancılık Gida Otomotiv ıth ıhr San Ve Tic Ltd	1832. Sokak 2B, Yenişehir	3459660	3678781	33	9
+Özel Egedent Grup Ağız ve Diş Sağlığı Polikliniği	Atatürk Cd. No:65, Selçuk	2737134	3795331	6	9
+Cerrahi Grup Kartal Ağız ve Diş Sağlığı Polikliniği	Topselvi Caddesi 100AA, Kartal	2921854	4089953	6	9
+Vergi Denetim Kurulu Bursa Grup Baskanlıgı Ek Hizmet Binası	Ahmet Vefik Paşa Caddesi 25/1, Nilüfer	2898480	4021752		9
+Grupdent	Levent Cad, İstanbul	2901443	4107786	6	9
+ESTO GRUP	Hayrabolu Caddesi 14A, Uzunköprü	2668654	4126888	33	9
+Ocaklar Grup	Gökçebel Mah, Bodrum	2730614	3711336		9
+Orge Grup	Tralles Bulvarı 176, Efeler	2787843	3783952		9
+Grup Gazinosu	Karabağlar	2713511	3837936		3
+Dizayn Grup	Adnan Menderes Cd. No:6 Kıraç, Esenyurt	2862735	4103697		9
+Unl Grup	Fatih Caddesi 119/1, Babaeski	2708363	4143465	33	9
+Reklamart Grup	Çerkezköy	2798820	4128606		3
+Hayat Grup	Öztrak Cd. No:57, Çerkezköy	2800101	4128758		9
+ÇAĞ GRUP	PTT-Gürpınar, İnönü Caddesi 10, Beylikdüzü	2861898	4099590		9
+Katamaran Grup	Ali Nazime Sk. No:27, 34718, Kadıköy	2903761	4100788		9
+İmamoğlu Grup	Rami Kışla Caddesi 86, Eyüpsultan	2891709	4104433	33	9
+Temurlar Grup	Afyonkarahisar	3054167	3881485		3
+Engin Grup	Anafartalar Mahallesi Rüzgarlı Caddesi No:25, Altındağ	3286129	3993405	33	9
+Engin Grup	Anafartalar Mahallesi Rüzgarlı Caddesi No:25, Altındağ	3285859	3990460	33	9
+Oze Grup	Mahatma Gandi Caddesi 49, Çankaya	3287477	3989125		9
+Kocaman Grup	Kaplan Caddesi 101, Darıca	2943565	4079694		9
+Argiza Grup	Bilgi Plaza, Kayışdağı Cd. No:111 K:3 D:5, Ataşehir	2912009	4097853		9
+Bulut Grup	Mehmet Akif Ersoy Cd. 71/A, Sincan	3258942	3999197	33	9
+Gülsan Grup	Erkunt Caddesi Ankara Sincan 1. Organize Sanayi Bölgesi No : 4	3255276	3998264		9
+CDF Grup	D130 No:185, İzmit	2995940	4075150		3
+VAROL GRUP	Söğütözü Caddesi 4, Çankaya	3287298	3996592		9
+Demiray Grup	Satım Sk. Dervişoğlu İş Hanı Kat: 4, Giresun	3838420	4091632	33	9
+ES Grup A.Ş.	3. Cadde, Onikişubat	3675473	3760096		9
+MALİA GRUP	Ortahisar	3972020	4100280	33	3
+Turan Grup	Mehmet İzmen Cd. NO: 32, Giresun	3843735	4090876		9
+Fersa Grup	Emek Bulvarı 42, Batman	4120855	3788995		9
+Adakan Grup	İpekyolu Bulvarı, Havalimanı Kavşağı Adakan Grup Plaza |, Edremit	4334792	3846849		9
+AkdaĞ Grup İNŞAat	Mustafa Kemal Blv. No:139, Fethiye	2912410	3664431		9
+GrupakdenİZ SİGorta Ltd.ŞTİ	Azra Karabulut Apartmanı, 1424. Sokak, Konyaaltı	3062401	3688959		9
+Medcem Çimento Grubu	Bağalanı Mevkii, Akdere, Silifke	3373055	3625879		9
+Alanya Grup Emlak	Alanya Grup Emlak, Eski Gazipaşa Cd. 42/2	3204391	3653693		9
+Irmak Grup Sigorta	1801. Sk. No:4, Yenişehir	3459982	3678521		3
+Grupkent Sahil Sitesi	9. Sk, Dikili	2687074	3910832		3
+Öztürk Grup İnşaat	İzmir Caddesi 49d, Menemen	2706929	3860867		9
+Menemen İtfaiye Grubu	1043. Sk, Menemen	2707475	3861140		3
+Vav Grup Gayrimenkul	Mehmet Akif Ersoy Caddesi 61-63B, Karesi	2788980	3966626		9
+Rk Grup Otomotiv	Hakan Sepetçi Cd No: 11/A, Nilüfer	2888883	4021682	33	9
+Güngör Grup Gayrimenkul	Esenyurt İstanbul TR, Ertuğrul Gazi Cd	2866692	4100846		9
+Gitassi Medya Grubu	Adnan Kahveci, Alemdağ Cd Perlavista Residence B Blok Kat:11 D:104-105, Beylikdüzü	2862671	4101582		9
+Aycan Grup Gayrimenkul	Abdi İpekçi Cd No:9/C, Avcılar	2871445	4106141		9
+Lavin Grup Danışmanlık	Çalışlar Sokak 1, Bahçelievler	2883541	4099450		9
+BESS GRUP Gayrimenkul	Ihlamur Cd, Beylikdüzü	2863232	4099733		9
+Totem Turizm Grubu	Kemal Paşa Atatürk Bulvarı No:148 D:A, Atatürk Blv. no: 34 K:6, Fatih	2895379	4101170		9
+Alfa Yayın Grubu	Ticarethane Sk. No:15, Fatih	2897594	4100872		9
+İstanbul Genetik Grubu	Nüzhetiye Cd. No:38, Beşiktaş	2900022	4104718		9
+BaHay Grup Çolakoğlu	Şanlı Sk, Üsküdar	2905441	4103841		9
+Konya Tapu Grubu	Çimendağı Sokak 26, Meram	3247847	3785933		9
+Abk Şirketler Grubu	Mimar Muzaffer Caddesi 3, Meram	3249332	3787115		9
+Asır Grup Mobilya	İstasyon Cad. No:120, 06790, Etimesgut	3265086	3995097	33	9
+Metropol Grup Turizm	Zahit Akdağ Bulvarı 4, Çukurova	3526463	3704079		9
+Uzunnu Şirketler Grubu	Karakoyunlu Cd No:4, Sincan	3252493	3995564		9
+Neva Global Grup	46/1 OSB 4 Cadessi, Incesu	3516383	3855847		9
+Taktim Grup Medikal	Macun Mahallesi Atb İş Merkezi A Blok No: 13, Yenimahalle	3276899	3994938		9

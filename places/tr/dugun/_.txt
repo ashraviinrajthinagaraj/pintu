@@ -1,0 +1,401 @@
+#2_29_40 2_26_40 2_28_37 2_26_38 2_26_39 2_27_39 2_36_41 2_34_36 2_28_41 2_41_37 2_30_36 2_27_38 2_38_37 2_33_37 2_36_37 2_28_40 2_27_37 2_35_38 2_34_39 2_43_39 2_29_39 2_32_39 2_40_41 2_36_39 2_26_41 2_36_40 2_38_36 2_28_38 2_32_38 2_38_40 2_39_41 2_28_36 2_27_36 2_29_36 2_31_36 2_37_39 2_36_36 2_30_39 2_32_36 2_29_38 2_33_36 2_34_38 2_34_37 2_30_40 2_29_41 2_32_37 2_43_38 2_32_40 2_30_41 2_27_40 2_39_40 2_35_36 2_37_40 2_40_37 2_41_39 2_31_38 2_37_37 2_31_41 2_27_41 2_39_38 2_29_37 2_30_38 2_33_39 2_31_39 2_42_38 2_35_41 2_33_41 2_42_40 2_38_38 2_36_38 2_39_37 2_33_40 2_37_41 2_39_39 2_34_40 2_30_37 2_44_39 2_28_39 2_32_41 2_31_40 2_41_41 2_41_38 2_35_42 2_37_38 2_35_40 2_31_37 2_34_41 2_33_38 2_35_37 2_40_38 2_40_40 2_43_40 2_35_39 2_36_35 2_37_36 2_38_39 2_40_36 2_42_39 2_38_41 2_44_37 2_42_37 2_42_41 2_43_37 2_41_40
+Teras Düğün Salonu	Ovaeymir, Çine Cd. No: 7 , 09020, Giriş Arkadan, Efeler	2783853	3781749		9
+Masal Düğün Salonu	Şht. Mehmet Kopar Cd. No:11, Kırşehir	3416482	3917378		9
+Ugurlu Dugun Salonu	Eğitim Cd. No:5, Yıldırım	2910916	4018848		9
+Karalar Düğün Sarayı	1115. Sk. No:10/H, Muratpaşa	3072459	3689876		4
+Hayal Düğün Salonu	Akyazı Cd No:33, Ataşehir	2914251	4098125		9
+Çınar Düğün Salonu	1. Tan Sk. No:11/A, Uşak	2940392	3868225		9
+Kent Düğün Salonu	Dernek Cd. No:4 D:3, Kağıthane	2899593	4107940		9
+Burcu Düğün Salonu	Mahmutbey Cd. No:10, Küçükçekmece	2879177	4103557		9
+Çiçek Düğün Salonu	Manas Blv. No: 91, Bayraklı	2717420	3845895		9
+İmza Düğün Salonları	2108/13. Sk. No:1, Bayraklı	2717977	3846828		4
+Safir Düğün Salonu	Aydın - Muğla Karayolu üzeri 1.km, Efeler	2783856	3781599		9
+Yıldız Dugun Salonu	77. Sokak 10, Palandöken	4124658	3987691		9
+Ozan Düğün Salonu	1. Okul Sk. No:4, Dinar	3016191	3806803		9
+Çağrı Düğün Salonu	Katlı Otopark Üstü, Fevzi Çakmak Cd. Kat:9 No:56, Osmangazi	2906100	4019043		9
+Davetce Düğün Salonu	306. Sk. No: 7, Osmangazi	2904064	4021174		4
+Can Düğün Salonu	İstasyon Cd. No:29, Lüleburgaz	2733504	4135774		9
+Koc Dugun Salonu	Eren Sokak 28B, Bayrampaşa	2889481	4105918		9
+Starbucks Düğün Sarayı	Faruk Nafiz Çamlıbel Cd No:44, Avcılar	2871277	4106404	2	9
+İpek Düğün Salonu	Köşk Sokak 19, Küçükçekmece	2879671	4101098		9
+Gözde Düğün Sarayı	Kiliçarslan Caddesi, Cevizkent İş Merkezi Kat:3 GÖZDE DÜĞÜN SARAYI, Karabük	3261531	4119964		9
+Apaydın Düğün Salonu	Mercan Sk. No:17 Kat:3, Küçükçekmece	2879994	4104960		9
+Öznur Düğün Salonu	Namık Kemal Caddesi 61, Bağcılar	2885294	4105485		9
+Yuvam Düğün & Davet	Bağcılar Caddesi 50	2885664	4102893		9
+Ömür Düğün Sarayı	İnönü Caddesi 62, Silivri	2823678	4107898		9
+Altınsaray Düğün Salonu	Kuruçay Caddesi 10, Şişli	2896317	4105369		9
+Bahar Düğün Salonu	Ihlamurkent Mahallesi Kartopu Caddesi No:75, Odunpazarı	3053156	3974062		9
+Tarcinci Dugun Salonu	Dedepaşa Sok. No:5, Fatih	2894193	4101177		9
+Kristal Düğün Salonu	Cerrahpaşa Cd. No:24, Fatih	2894646	4100852		9
+Lemar Düğün Salonu	Turabi Baba Cd. No:107, Beyoğlu	2896651	4103151		9
+Aktürk Düğün Sarayı	Halk Cd. 17/A, Üsküdar	2901562	4102087		9
+Neşe Düğün Sarayı	İcadiye Bağlarbaşı Cd. No:2 D:C, Üsküdar	2903737	4102412		9
+Simge Düğün Salonları	Fatih Sultan Minberi Cd. No:98, Beyoğlu	2895871	4104909		9
+Yüksel Düğün Sarayı	Atışalanı Cd. No:143 / 1, Esenler	2887534	4105076		9
+Guler Dugun Salonu	Buhara Caddesi 1C, Sincan	3256700	3995884		9
+Yurdakul Dugun Salonu	Ordu Cd. No:270 A, Gaziosmanpaşa	2893156	4105894		9
+Yılmazlar Düğün Sarayı	Doğanevler Cd. No:58, Sarıyer	2904129	4110990		9
+Sarıyer Düğün Salonu	Boğazkent Konakları, Tuğrul Sokak 12, Sarıyer	2904508	4117882		9
+Öncü Düğün Salonu	Yaka Cd, Meram	3243525	3786846		9
+Şehzade Düğün Salonları	Atatürk Bulvarı 144, Pamukkale	2915228	3781149		9
+Deda Düğün Salonları	Ankara Asf. 5. km, Merkezefendi	2912123	3781759		9
+Fuar Dugun Salonu	Fuar Alanı İçi, İsmet Atilla Cd, Afyonkarahisar	3056348	3876290		9
+Havuzbası Dugun Salonu	Vefa Mah, Kütahya	3000221	3943366		9
+Yeşilay Düğün Salonu	Defne Sk. No:19, Kütahya	3001861	3940972		9
+Mavi Düğün Salonları	1904. Sk. no:19/D, Etimesgut	3263925	3993433		4
+Sena düğün salonu	Ereğli Yolu, Karaman	3325132	3720059		9
+İpekyolu Düğün Sarayları	Migros Avm Üstü, Atatürk Blv, Aksaray	3402846	3836764		9
+Ezgi Dugun Salonu	Küçüksu Caddesi 10, Ümraniye	2910096	4102550		9
+Emrah Düğün Sarayı	İstasyon Cd. 15 A, Pendik	2928032	4085810		9
+Altinpark Dugun Salonu	yeni havalimanı kavşağı, Kamışlı Blv, Bağlar	4017229	3791276		9
+Suleymaniye Dugun Salonu	Tülay Sokak 21, Maltepe	2913060	4093985		9
+Saz Düğün Salonu	No:160, Aydos Cd, Pendik	2926780	4091940		9
+Arslan Dugun Salonu	Ferhatpaşa Mah Karadeniz Cad G101 Sok. No:56, Ataşehir	2917335	4099012		9
+Yenimahalle Düğün Sarayları	Oğuzlar Sokak 204, Yenimahalle	3280569	3996636		9
+Mamikler Düğün Salonu	Kurnaz Sk. No:5 D:7, Derince	2983454	4075743		9
+Cati Dugun Salonu	Hürriyet Cd. No:55, Derince	2984396	4075874		9
+By Fatih Düğün Sarayı	Çebioğlu Gold Residence, Ali İrfan Büyükbaş Cd, Karabük	3264839	4122033		9
+Ozturkler Düğün Salonu	highway Öztürkler junction, Kültür, D100, Düzce	3115374	4084813		9
+Yağız Düğün Salonu	Hacı Murat Cd. 15/A, İlkadım	3633734	4127170		9
+İstasyon Dügün Salonu	Tren Gari, Dulkadiroğlu	3693049	3756451		9
+Cevizaltı Düğün Salonu	Mah.Kartalkaya Bulv No:308, Pazarcık	3731367	3749681		9
+Çırağan Düğün Sarayı	Yenişehir Mahallesi.25.cadde.1726.sokak, Şanlıurfa	3975911	3721002		9
+Movapark Düğün Salonu	Movapark, Kızıltepe	4063919	3723717		9
+Şatopark Düğün Salonu	Bağcılar Mahallesi Yeni Hal 3. Cadde No 11, Bağlar	4016719	3792352		9
+Onur Düğün Salonu	Kilise Sk. No:1, Palandöken	4127589	3991327		9
+Aşgana Düğün Salonu	Dere Mevkii Küme Evler 16/1, Espiye	3887191	4101036		9
+Glory Düğün Salonu	1. Sokak 47, Altınordu	3782560	4100985		9
+Konfor Dugun Sarayi	Ayder Yolu, Ardeşen	4097594	4117135		9
+Tarsus Aşiyan Düğün Salonu	Yavuz Donat Bulvarı 50B, Tarsus	3488991	3693016		9
+Asoss Garden Düğün Sarayı	Dostluk Cd, Efeler	2779944	3783758		9
+Ceylan Kır Düğün Salonu	mugla karayayolu 3 km no 63, Efeler	2783937	3781307	1	9
+gümüş garden düğün salonu	Kooperatif Durağı, Kemalpaşa	2744526	3842437		9
+Bandırma Kurtulus Dugun Sarayı	Kapalı Pazar Yeri Kat 2, Bandırma	2798243	4035082		9
+Fatih Düğün Salonu Bursa	2. Karahan Sokak 17, Osmangazi	2905649	4021646		9
+Atapark Life Kır Düğünü	Tesisler Yolu Cd. No:7, Avcılar	2871046	4097403		9
+Onurum Davet ve Düğün Salonları	Onur Plaza, Osmanlı Cd. NO:25 KAT:3, Beylikdüzü	2862939	4100625		9
+Asya Düğün Davet Salonu	Güneşli, Bağlar Mahallesi Atatürk Caddesi 29.sok, Bağcılar	2882776	4102992		9
+Beyaz Saray Düğün Salonu	Hasköy	4168322	3868422		4
+Ersin Düğün Salonu Lüleburgaz	Acı Çeşme Sokak 44, Lüleburgaz	2734956	4140620		9
+gold wedding düğün salonu	kavaklı yolu üzeri royal bilginç hotel karşısı kale seramik kat, D:2, Kırklareli	2721613	4172047		9
+Yıldızlar Düğün & Davet Salonu	114. Sokak 2, Zeytinburnu	2890369	4099766		9
+Ercan Prestij Düğün Salonu	Nine Hatun Mh Çinçindere Cad, 149. Sk. No:6 D:A, Esenler	2887595	4103452		9
+Yunus 3 Düğün Salonu	1102. Sokak 1A, Esenler	2888514	4103716		9
+500 Evler Düğün Sarayı	100. Yıl Cd No:15, Bayrampaşa	2888939	4107071		9
+Besler Plaza Düğün Salonu	Çamlıca Mahallesi Gazi Caddesi,1725. Sokak, No:5, Bucak	3058085	3745029		9
+Cristal kına ve düğün salonu	Karşehir Ulu Cami, Saydamlar Sokak 9, Karatay	3254418	3787226		9
+Crystal Gold Düğün Salonu	Öztekinler Sk. no:39, Selçuklu	3249551	3795565		9
+Yeni Ezgi Dugun Sarayi	Vatan Sokak No:8, Sandıklı	3025207	3846918		9
+Hanzade Düğün Salonları Organizasyon	Kütahya	3002570	3940998		4
+Zafertepe Ozdilek Düğün Salonu	Taç Mahal Cd, Kütahya	3004979	3939005		9
+Şelale Park Düğün Salonu	Çimşit Muhtarlığı Yanı, Çimşit Küme Evleri No: 346/346 B, Sincan	3255340	3994826		9
+Liza Garden Kır Düğünü	82002. Sk. 63-1, Çukurova	3529050	3706255		4
+Dikmen Royal Düğün Salonu	HIlker mah, İlker Cd, 792. Sk. No:165/11-A, Çankaya	3283689	3986324		9
+Altıntepe Düğün ve Ziyafet Salonları	Abacıoğlu sokak No:170, Kocasinan	3544046	3881663		9
+Mega Belsin Dugun Salonu	Anafartalar, anafartalar mah pazaryeri karsisı, Postahane Sk, Melikgazi	3539111	3874263		9
+Ezgim Düğün Salonu Bursa	Kurtuluş Cd. 26 /A, Yıldırım	2907688	4018573		9
+Vaha Park Dugun ve Davet	Kaplan Cd. No:105, Darıca	2937818	4075787		9
+Düğün Salonu Royal VIP	Atalar, Kartal	2916729	4089715		9
+Aşk - I Hüma Düğün Salonu	1231. Sk. no 6, Gebze	2943544	4080057		4
+HAN SARAY Düğün salonu	Millet Caddesi 16E, Kartal	2920241	4091436		9
+Hayat 1 Düğün Salonu	Sakızağacı Cd. No:38, Kartal	2920627	4092210		9
+Senfoni Garden Kır Düğünü	Senfoni Garden Kır Düğünü, Polonezköy Yolu no:3, Beykoz	2918014	4110966		9
+Nevi Mekan Düğün Sarayı	Polenez Cd No:14-18, Sultanbeyli	2925783	4098165		9
+Ala Davet ve Düğün Salonu	Atatürk Cd. No: 333 Kat: 2, Sancaktepe	2924072	4100824		9
+Terrasse Dugun ve Toplanti Salonu	BORAZANLAR MH D100 CD.ARDIHAN PLAZA NO:26, Bolu	3158397	4073441		9
+Tek Taş Düğün Salonları	Serhat mahallesi 1307 sokak No :7 ( Huzur Cami yanı ) Yenimahalle /	3275967	3998494		9
+Rota Kır Düğün Bahçesi	631. Sk. No:83, Düzce	3114695	4091068		4
+Melodi Düğün Salonu & Organizasyon	Ertan Yülek bulvarı · Erzin	3621952	3693311		9
+Adıyaman ELİT DÜĞÜN Salonu	Atatürk BLV, Adıyaman	3831551	3776821		9
+Grand Siverek düğün salonu	Unnamed Road, Siverek	3929772	3775385		9
+Siverek Paris Düğün Salonu	Esmerçayır Mh, Siverek	3933383	3776016		9
+Kent Düğün Salonu Trabzon	Seragölü Cd.,Demirtaş Mahallesi, 61170, Akçaabat	3960198	4097099		9
+Armada Düğün ve Kongre Salonu	5. Sk. No:17, Palandöken	4124479	3988775		4
+Antalya Çiçek Düğün ve Davet Organizasyon	Güzeloba Mh. Rauf Denktaş Caddesi, Muratpaşa	3079142	3686196	33	9
+Seydi Bahçe Kır Düğün Salonu	39/2 Sokak No:13, Gaziemir	2711988	3831964		9
+Sahra Düğün Davet ve Balo Salonları	Başak Mahallesi Hürriyet Bulvarı, Yiğitler Sk No:1, Başakşehir	2879409	4110236		9
+Bulut 3 Vip Düğün Salonu	merkez mah emirgan cad no:5, imarbilokları, Eyüpsultan	2894362	4108230		9
+Bizim Ora Kir Dugun Bahcesi	Hatip Cd. D:No 273, Meram	3243351	3781224		9
+Ikonia Garden Dugun ve Kongre Merkezi	Harmancık Sk. No:22, Meram	3244545	3783196		9
+Ada Düğün Salonu Cafe Restaurant	Ada Stadı Mesire Alanı Çardaklı Yolu, Tavşanlı	2948538	3953394		9
+Tozman Düğün Salonu Ve Eğlence Merkezi	Değirmen Sokak 13, Odunpazarı	3052075	3977440		9
+Turkmenoglu Plaza Dugun Ve Kongre Merkezi	Ortaköy Sk. No:6, Selçuklu	3252608	3799006		9
+Royal A Class Düğün Salonu	Milli İrade Cad No:79, Nevşehir	3472591	3862990		9
+Çe Ontule Kır Düğünü Mekanı	Okan Saraçoğlu Sokak No:3, Yalova	2925131	4061379	1	9
+Gala Garden Kir Dugun Salonu	Orduzu Mahallesi Fuarcılık ve Tabiat Parkı Yolu, Battalgazi	3837358	3835043		9
+Kral Palace Dugun ve Konferans Salonu	153, Malatya Cd, Elazığ	3914880	3865269		9
+Borçka Gözde Toplantı & Düğün Salonu	Hopa yolu üzeri küme evleri, Borçka	4166976	4136481		9
+Alyans Garden Plus Kir Dügün Salonlari	7033. Sk. No:15, Bornova	2726099	3842812		4
+Yıldız Kır Düğün Bahçesi ve Davet Evi	Yılmazköy Mahallesi Yılmaz Köy Yolu Üzere, No:370, Efeler	2788642	3784628		9
+Doğa Restaurant Afrodisias & Kır Düğün Bahçesi	dandalaz mevki, Karacasu	2864359	3773006	1	9
+Laodikya Atlı Spor Klubü Düğün&Davet	3. Sokak No:150, Pamukkale	2913773	3776528		9
+Eskişehir Düğün Salonu - Umutoğlu Düğün Sarayı	Ertaş Blv. No:69, Odunpazarı	3056247	3975512		9
+Kasr-i Sultan Dugun Davet Balo Salonu	Sultan Orhan Mahallesi.Kışla Caddesi, 1130/2. Sk. No:18/A, Gebze	2944591	4079987		9
+Çamlıca Tesisleri Restoran Cafe ve Düğün Salonu	520, Nolu Sokak No:9, Karabük	3262230	4117693	1	9
+Gölbaşı - Adıyaman Kıyı Restaurant & Düğün Salonu	Malatya Yolu Üzeri, Yavuz Selim Mahallesi, No:145/A, Gölbaşı/Adıyaman	3766095	3779749	1	9
+Afyon Emir Murat Ozdilek Uygulama Oteli ve Dugun Salonu	Atatürk Blv. no:6, Afyonkarahisar	3055339	3875695	4	9
+Vizyon Dugun	Vizyon Düğün Salonu, Kütahya	3001971	3940995		9
+Düğün Park	Ereğli Cd. No:69, Karaman	3325070	3720108		9
+Görgülü Düğün Salonu	Trafik Sokak 11, Keşan	2662857	4087078		9
+Köşk Düğün Salonu	Dostlar Cd. No:187, Batman	4110878	3786238		9
+Teras Düğün Salonu	Eski Edirne Cd. No:1310, Arnavutköy	2874668	4117917		9
+Çamlıca Düğün Salonu	Aşık Seyrani Caddesi, Develi	3548022	3838742		9
+Masal Düğün Salonu	Deniz Market, Atakan Çelik Caddesi 35, Erciş	4336816	3902224		9
+Yıldırım Düğün Salonu	3466 Sokak No.4, Konyaaltı	3060685	3688929		9
+Aşiyan Düğün Salonu	Talat Paşa Cd. NO:132, Edirne	2656163	4167302		9
+Turkuaz Dugun Salonu	Necip Fazıl Kısakürek Cd No:98 D:E, Kepez	3072860	3691763		9
+Gold Dugun Salonu	Gündoğdu Mah, Kepez	3070746	3692862		9
+Köseoğlu Düğün Salonu	Aksu	3084461	3695140		4
+Kaplan Düğün Salonu	Konya Manavgat Yolu No:5600	3151927	3675240		9
+Bahçesaray Düğün Salonu	Adana Caddesi 110/1, Ereğli	3405334	3752586		9
+Söz Düğün Salonu	Alparslan Türkeş Blv. No:93, Erdemli	3428051	3658833		9
+Söz Düğün Salonu	Genç Osman Cd. No:37, Arnavutköy	2873909	4118179		9
+Gazipaşa Düğün Sarayı	Gazipaşa	3231118	3626290		4
+Ece DÜĞÜN Salonu	37. Sk. No:12, İnegöl	2951361	4009219		4
+Tığlı Düğün Sarayı	SSK Kampı Kavşağı, Çolaklı, Manavgat	3132820	3682933		9
+Kervan Düğün Salonu	Kuvayi Milliye Cd, Akdeniz	3462394	3680436		9
+Hayal Düğün Salonu	F.S.M Bulvarı, Kahramankazan	3268747	4018314		9
+Hayal düğün salonu	Sahilyolu Caddesi No:4/A, Kocaali	3083582	4107177		9
+Asrın Düğün Salonu	Fındıkpınarı Cd. No:66, Mezitli	3451923	3675379		9
+Marvelous Düğün Salonu	Vatan Cd. No:28, Mezitli	3451728	3674822		9
+Gökçe düğün sarayı	Abdi ipekçi cd, yolu, Akdeniz	3468519	3683949		9
+Gokce Dugun Sarayı	Ordu Karayolu Üz. 1064 Sok, Çarşamba	3675725	4121162		9
+Kardelen Dugun Salonu	Piyade Mahallesi 1915/1. Sk. KARDELEN APARTMANI NO 10, Etimesgut	3263750	3995378		9
+Kumsal Düğün ve Davet	Yağmur Sk. No: 14, Balçova	2703101	3839685		9
+Çınar Düğün Salonu	Hayat Sk. No:15, Avcılar	2872958	4105938		9
+Çınar Düğün Salonu	Kurucuova Sk, Selçuklu	3247952	3791631		9
+KALE Kır Düğünü	1368. Sokak 4, Didim	2725734	3737553		9
+Yunus Dugun Salonu	Ertuğrul Gazi Cd. No:2, Tarsus	3489804	3690821		9
+Rüya Düğün Salonu	D855 Yol Eskipazar Mevkii, Altınordu	3788846	4094198		9
+Sevgi Düğün Salonu	706. Sk. No:1, Keçiören	3281976	4001662		4
+Elit Düğün Salonu	şahinali mah. terminal 2 sk. murat zeren hizmet binası kat:4, Niğde	3468441	3797158		9
+Hanedan Düğün Salonu	Eyüpsultan	2894642	4106952		4
+Çamlık Düğün Salonu	Çamlık Blv, Pamukkale	2908668	3774731		9
+Kilim Düğün Salonu	Atatürk Blv. 248/1, Bergama	2712059	3908584		9
+İmza Düğün Salonları	Sağduyu Cd. No:2/6, Mamak	3295792	3991178		9
+Kocakıran Düğün Salonu	Fatih Cd. No:48, Bornova	2718074	3843793		9
+Pınar Düğün Salonu	Pınar Düğün Salonları, 7033 sokak no:3 Pınarbaşı, 35000, Pınarbaşı Sk, Bornova	2726460	3842786		9
+Pırlanta Dügün Salonu	Tepeüstü Mh. Tavukcuyolu Cd, Tepeüstü Özgür Sk, Ümraniye	2912753	4101854		9
+Pırlanta Düğün Salonu	Kızıltepe	4064149	3724300		4
+Okçu Düğün Salonu	4076. Sk. No:19, Bornova	2720420	3843544		4
+Bıcakcılar Dugun Salonu	Saim Çıkrıkçı Caddesi 105, Karabağlar	2711951	3839442		9
+Zekican Düğün Salonu	Kevser Özengil Cd. no:18, Biga	2724386	4023076		9
+Yağmur Düğün Salonu	No:, Yavuz Cd. No:28, Çarşıbaşı	3938199	4107565		9
+Saray Dugun Salonu	58. Bulvar Cd. No:149, Zeytinburnu	2890439	4098613		9
+Saray Dugun Salonu	Onur Cd 19-11, Sincan	3258526	3996171		9
+Saray Düğün Salonu	YAVUZTÜRK MAHALLESİ KARADENİZ CADDESİ BAŞBAYDAR, Karadeniz Cd. İş, Üsküdar	2908548	4104028		9
+Genceroğlu Düğün Salonu	Bayındır Yolu Cd. No:133	2762166	3820802		9
+Palmiye Düğün Salonu	Turgutlu	2769309	3848861		4
+Mütevelli Düğün Salonu	Unnamed Rd, Saruhanlı	2758280	3868275		9
+Yıldız Düğün Salonu	Ulu Sk. No.2/A, Köşk	2805169	3784623		9
+Yıldız Düğün Salonu	Ruşenler Sk. No:32, Çorlu	2779365	4115833		9
+Yıldız Düğün Salonu	Recep Yazıcıoğlu Sokak 4, Fatih	2894853	4100882		9
+kardeşler düğün salonu	hekimbaşı yolu çiflik caddesi, Beykoz	2907935	4106572		9
+Zeytinpark düğün salonu	374. Küme evler serpme evler no 54, Akhisar	2783619	3894416		9
+Gonca Dugun Salonu	Sanayi Mah Sultan Selim Cad, Lalegül Sokağı No:2 D:2, Kağıthane	2900378	4109050		9
+Prenses Düğün Salonu	Osmangazi Cd. No:131, Bağcılar	2885963	4104449		9
+Alyans Düğün Salonu	Panayır mahallesi Akçetin sokak 3, İstanbul Cd. No:427, Osmangazi	2906278	4024408		9
+Alyans Düğün Salonu	33. Sk, Niğde	3469031	3796614		4
+Papatya Düğün Salonu	Akpınar Cd. No:8, Pendik	2928639	4086192		9
+Keskin Düğün Salonu	816. Sk. No:8, Bandırma	2798460	4034449		4
+Açelya Düğün Salonu	Sırma Cd. No:42, Mustafakemalpaşa	2840208	4004305		9
+Sarper Düğün salonu	1. Sarper Sk. No:2, Osmangazi	2907150	4019096		9
+Davet Dugun Salonu	Akdoğan Caddesi 15, Osmangazi	2899690	4024296		9
+Tekirdağ Düğün Salonları	Hükümet Cd. No:340, Süleymanpaşa	2749610	4097528		9
+Taha Dügün Salonu	Karacabey Sogan Pazari Yani	2834591	4020547		9
+Can Düğün Salonu	3039. Sk. No:2, Ataşehir	2909382	4100446		4
+Muradım düğün salonu	Sultaniye Mahallesi 621.Sokak 4/2 Zuanka Rezidanz Eskule Arkası, Esenyurt	2868242	4103396		9
+Güneş Düğün Salonu	452. Sk. 13/B, Merkezefendi	2908957	3778492		4
+Sultanlı Düğün Sarayı	Tiryaki Suyu Cd. no 54, Avcılar	2870690	4102184		9
+Mert Düğün Salonu	Karanfil Sk. No:3, Küçükçekmece	2877477	4099625		9
+Isildak Dugun Evi	Ziraat Bankası Şubesi, Bağcılar Caddesi 43A	2886253	4103337		9
+Özgür Düğün Sarayı	İst, Merkez mah Bağcılar Cad 11/A, Bağcılar Cd. No:9	2885664	4103331		9
+Gün Düğün Salonları	Acı Çeşme Sk. NO:50/A, Lüleburgaz	2734907	4140632		9
+Pınarbaşı Düğün Salonu	Elbistan Pınarbaşı	3720803	3818914		9
+Unsal Dugun Salonu	New Center Avm Ici, Silivri	2824449	4107453		9
+Vatan Düğün Salonu	Derecik Sk. No:4, Odunpazarı	3052982	3976733		9
+Lidya Düğün Salonu	bp benzinlik, Kapaklı	2798814	4131821		9
+Dekor Düğün Sarayi	Fatih Caddesi 15, Çerkezköy	2799693	4128956		9
+Beylice Düğün Salonu	Atatürk Caddesi 89, Çerkezköy	2799815	4129211		9
+Altınsaray Düğün Salonu	Kırca Sk. No:1/A, Tepebaşı	3049471	3979641		9
+Renk Düğün Salonları	Halıcılar Caddesi 7, Fatih	2894821	4101815		9
+Kartallar Düğün Salonu	85/9. Sk. No:3, Zeytinburnu	2891077	4099902		4
+Gürses Düğün Sarayı	101. Sk. No:1, Esenler	2888218	4103728		4
+Cevre Dugun Sarayi	Çevre Tiyatrosu Sk. no8/B, Fatih	2893032	4100692		9
+Kristal Düğün Salonu	orhangazi mahallesi nedim helvacıoğlu bulvarı uydukent iş merkezi, Afyonkarahisar	3051535	3878455		9
+Fatih Düğün Sarayi	Ali Kuşçu Mahallesi, Fevzi Paşa Cad, Başmüezzin Sk. No: 14, Fatih	2894767	4102153		9
+Fatih Dugun Sarayi	Bankalar Cd. 2 A, Kartal	2916185	4090645		9
+Royal Düğün Salonu	4. Sk. no:53, Körfez	2979358	4075801		4
+Nazar Düğün Salonu	Atatürk Cd. No: 741, Ferizli	3048130	4092191		9
+Sinem Düğün Salonu	ESENTEPE MAHALLESI 2396SK NO 7 KAT3 SINEM DÜĞÜN SALONU/YİĞİT PLAZA, Sultangazi	2888174	4110527		9
+Nokta Düğün Davet	Salih Paşa Cd No:7, Gaziosmanpaşa	2891065	4105486		9
+Kartaltepe Düğün Sarayı	Çaldıran Sk. No:8 D:10C, Bayrampaşa	2889925	4105527		9
+2000 Düğün Sarayı	Şht. Kamil Balkan Cd. No:62, Bayrampaşa	2889456	4106342		9
+Hira Düğün Salonu	567. Sk. No:4, Sultangazi	2889320	4109019		4
+Cem Düğün Salonu	Yunus Emre Mahallesi Adem Yavuz Caddesi, 1396. Sk. No 1, Sultangazi	2889172	4109752		9
+Beyazkosk Dugun Salonu	İmam Hatip Lisesi Cd. 1/A, Gaziosmanpaşa	2891564	4108234		9
+Labella Düğün Sarayı	Fulya Sokak 15A, Kağıthane	2897145	4106533		9
+Kral Düğün Salonu	Namazgah Cd. 11/2, Üsküdar	2907121	4104617		9
+Katipoğlu Dügün Salonu	Zeytinköy Mahallesi Acıpayam Bulvarı No:35, Pamukkale	2911846	3773621		9
+Karaca Düğün Salonu	Aşık Veysel Cd. No:2, Sancaktepe	2921133	4101028		9
+Artı Düğün Salonu	2930. Sk, Bucak	3056494	3746983		4
+Özdemir Düğün Salonu	Ressam Cevdet Ahmet Şemsioğlu Sk. no:4, Pamukkale	2908602	3777656		9
+Başak Düğün Salonu	3586. Cadde 9, Yenimahalle	3277262	4002956		9
+Şehzade Düğün Salonları	Bayırlı Cd. No:29, Suluova	3567272	4081533		9
+Iyaşpark Düğün Salonları	3013. Sokak 23, Isparta	3054331	3778107		9
+Hayal Düğün Salonları	Kelebekler Vadisi Yanı, Ahmet Yesevi Cd. D:500 Evler, Selçuklu	3246244	3795376		9
+Manzara Düğün Sarayı	Selahhaddin Eyyübi Mahallesi, İsmail Kaya Caddesi No:263, Selçuklu	3246068	3795381		9
+Gökkuşağı Düğün Salonu	Yenigün Sokak 1, Yenişehir	4018134	3792338		9
+Şehrar düğün salonu	tarhan petrol karsisi , cukurkoy mevki, Tavşanlı	2953787	3954012		9
+Levent Düğün Salonu	Tavşanlı	2949200	3953926		4
+ÖZkan DÜĞÜN Salonu	Atatürk Caddesi 188, Bozüyük	3001442	3992173		9
+The Pera Düğün Salonları	Kayalıtepe Sk. No:28, Odunpazarı	3050773	3974902		9
+Öncüller düğün salonu	Veysel, Afyonkarahisar	3059927	3878025		9
+Huner Dugun Salonu	İstiklal Mah Demirciler Sokak Hüner İş Merkezi Kat:3, Odunpazarı	3051550	3977171		9
+Kralin Dugun Sarayi	SELÇUKLU, KOSAVA MAH. İSTANBUL CAD. KRALİN DÜĞÜN SARAYI NO:1/C BLK:1	3251663	3796949		9
+Özcanvip Düğün&Organizasyon	Özcan Plaza, Karaman	3317730	3718763		9
+Aybala Kir Düğünü	EFENDİBEY MAHALLESİ/AMAS BAĞLARI/NİĞDE-MERKEZ	3470487	3799567		9
+İmparator Düğün Salonu	Kozan Yol, Yüreğir	3536470	3700124		9
+Imparator Dugun Salonu	Kars	4310125	4060211		4
+Yeşilhisar Düğün Salonu	Yeşilhisar Kadın Ve Gençlik Merkezi	3508376	3835595		9
+Kelebek Düğün Salonu	D.S.İ. altı yüceer camii yanı, Kuyubaşı Cd, Kırşehir	3415061	3916339		9
+Safir Düğün Salonları	3048.sokak küme evleri iş merkezi no 26, Melikgazi	3538145	3873526		9
+Altındamla DÜĞÜN Salonu	ŞOK, Mustafa Kemal Paşa Bulvarı 121C, Kocasinan	3561742	3878368		9
+Elegance Düğün Salonu	Aziziye mahallesi mimar sinan caddesi, 300. Sk. no:46/A, Karasu	3070017	4109626		9
+Diva Dugun Salonu	Türkiye Petrolleri A. O. Blv, Batman	4116869	3787910		9
+Sakallı Dugun Salonları	Orhangazi	2931347	4049691		4
+Gökçe Düğün Salonu	Üsküdar Cd. No:151, Kartal	2915961	4090751		9
+Simsir Dugun Salonu	Fahri Korutürk Cd. No:35, Kartal	2919443	4089822		9
+Altınpark Düğün Salonu	Türkiş Girişi Altınpark içi D:27.Aralık Kapısı, Altındağ	3288183	3996397		9
+Gözdağı Düğün Salonu	Gözdağı Cd 17a, Pendik	2925336	4089576		9
+Ruyam Dugun Sarayı	Gençlik Cd. No:57, Gebze	2943919	4081229		9
+Mutlu Dügün Sarayı	Şoförler Odası Üst Katı, Sakarya Cd, Erenler	3041503	4075492		9
+Siva Düğün Salonları	Alemdağ Cd No:459, Ümraniye	2916040	4101662		9
+Semazen Düğün Salonu	Alemdağ Caddesi 551, Ümraniye	2917018	4101825		9
+Dayılı Düğün Salonu	Ataşehir	2917453	4098438		4
+Hanzade Düğün Sarayı	Mimar Sinan Cd. No:50/1, Sancaktepe	2924905	4098805		9
+Batakköylü Düğün Salonu	Yahyalı Caddesi 42, Akyazı	3062274	4068512		9
+Elmas Düğün Sarayı	İstanbul İzmit Yolu No:379, Derince	2980368	4075708		9
+Şaheser Düğün Sarayı	Şht. İlhan Aras Cd. No:76-A, Erenler	3040088	4074688		9
+Elissa Düğün Salonu	309. Cadde 41, Altındağ	3298190	3996550		9
+Almira Düğün Salonu	Mustafa Asım Köksal Cd, Keçiören	3285727	3998462		9
+Çınaraltı Düğün Salonu	Çekirge Cd. 50 E, Keçiören	3286664	3998819		9
+Azelya Düğün Salonu	Karakaya Cd. No: 2/A, Keçiören	3284929	4003694		9
+Şahsenem Düğün Salonları	Karakaya Caddesi 60, Keçiören	3285260	4003436		9
+Protokol Düğün Salonu	Protokol Yolu, Yeşiltepe Mahallesi Kuzey Yıldızı Parkı Şht. Ömer, Keçiören	3289522	4000140		9
+ESEN DÜĞÜN Saraylari	Piri Caddesi 80, Yenimahalle	3279877	3998820		9
+Payitaht Düğün Salonu	Medeniyet Bul 7 Cad, Serdivan	3035306	4075938		9
+Aygınlar Düğün Salonu	Mehmetçik Sk. No: 12, Serdivan	3037399	4077155		9
+Mimoza Düğün Salonu	Necatibey Cd, Karabük	3261704	4120284		9
+Elibol Düğün Salonu	Şehit Adnan Uluışık Caddesi No:145, Vezirköprü	3545569	4113268		9
+Şahinler Düğün Salonu	Ereğli	3150044	4127441		4
+Platin Düğün Salonu	Kanal Sk, Kırıkhan	3635530	3649681		9
+Yüksel düğün salonu	Akşemsettin Caddesi 55, Kadirli	3608816	3736488		9
+Korupark Dugun Salonu	Sulu Tarla Küme Evler No:8/A, Onikişubat	3692079	3760817		9
+Malia Düğün Davet	Yenişehir, D200, Sivas	3701947	3973136		9
+Garden Düğün Salonu	Şht. Astsubay Hakan Şahbaz Sk. No:23, Sivas	3701012	3974557		9
+Zirve Düğün Sarayı	70-Çamlık 2. Sk, Sivas	3696341	3971078		9
+Yaşampark Düğün Salonu	218. Cd. No:160, Bartın	3235109	4162988		4
+Lara Düğün Salonu	Merveşehir Gazikent, Şehitkamil	3741080	3708977		9
+Ercanlar Düğün Salonu	E-90 Karayolu Üzeri, Nizip	3777695	3699344		9
+Ordubahçe Düğün Salonu	44050 Orduzu mahallesi Malatya caddesi, Çınar Sk. No:49, Battalgazi	3836228	3836686		9
+Hazar Düğün Salonu	Kazım Karabekir Cd. No:60, Elazığ	3923560	3866732		9
+Solhan Düğün Salonu	1059. Sk. No 7 D:1, Kızıltepe	4061757	3720947		4
+Amed Düğün salonu	Fırat mahallesi mem u zin BLV no 1, Bismil	4065828	3784409		9
+diwan düğün salonu	Şanlıurfa yolu bulvarı baran plaza no:217, Bağlar	4013655	3791796		9
+Hazal Düğün Salonu	Zübeyde Hanım Cd. No:256, Altınordu	3789883	4096705		9
+Ofran düğün salonu	Bulancak	3828287	4094505	1	4
+Palmiye Dugun Salonlari	150. Sk, Giresun	3833546	4091135		4
+Diamond Düğün Sarayı	Yeşilyurt Cd, Bingöl	4049908	3887476		9
+Kalıntaş Düğün Salonu	Düzköy Cd. No:5, Akçaabat	3958749	4100671		9
+Rebina Düğün&Davet	Saadettin Kaynak Bulvarı 14, Derepazarı	4042315	4102554		9
+Prestij Dugun Salonu	Nihat Bey Caddesi 16, Giresun	3841974	4091074		9
+Anemon Düğün Salonu	Fındıklı	4114531	4126447		4
+Lisa Düğün Salonu	Fatih Mah, Ağrı	4305145	3973029		9
+Denizkuşu Kır Düğün Salonu	Kore Kahramanlar Cd. No:125, Gelibolu	2665416	4041192		9
+Salon Etiler Düğün Salonu	882. Sk. no42/A, Muratpaşa	3070988	3690398		4
+EDE KIR DÜĞÜN Salonu	Çopurlu Mahallesi 33250, Toroslar	3458012	3685986		9
+Mersin Masal Düğün Salonu	Barış, Bahçeler Cad, 4534. Sk, Akdeniz	3461592	3680127		9
+Ilıca Alyans Düğün Salonu	Gültepe 430 Sok. No:2, D:1, Manavgat	3138280	3681102		9
+Manolya Mersin Düğün Salonu	Zeytinlibahçe Cd, Akdeniz	3462051	3680490		9
+Yarmacı Kır Düğün Bahçesi	Adnan Menderes Blv. No:179, Didim	2725369	3737628		9
+Aşk Olsun Düğün Salonları	Taşdelen Caddesi 148, Altındağ	3290650	3997121		9
+Esinti Kır Düğün Salonu	2213. Sk, Buca	2723846	3835096		4
+Yeni Mahalle Düğün Salonu	Anadolu Cd. No:40, Aliağa	2697935	3878997		9
+Sarkoy Belediye Dugun Salonu	Istiklal Mah, Şarköy	2711711	4061090		9
+Sofra Restoran ve Düğün Salonu	Mimar Sinan Blv. 286/A, Yunusemre	2735939	3860396	1	9
+Özilkem KIR DÜĞÜN Bahçesi	hayıtlı mahallesi menteş köyü bulvarı, Milas	2780543	3730217		9
+Esinti Kır Düğün Bahçesi	Menteş Mahallesi Merkez Sokak, Mrkez Sokak No 178 D:1, Milas	2781723	3729480		9
+Işıktaş Düğün Salonu & Organizasyon	152. Sokak 14/6, Nazilli	2832463	3792021		9
+Florya Kır Düğün Salonu	Yeşil mh. Arslanlı Yolu, Nazilli	2835831	3792194		9
+Yeşilyurt Belediye Düğün Salonu	Yeşilyurt Mah, Menteşe	2827786	3719104		9
+Biyer Garden Dugun Salonlari	Zambak Sk. No:19, 45400, Turgutlu	2771210	3849131		9
+Saklıbahçe Kır Düğün Salonu	Karşıyaka, Gönen	2763674	4011350		9
+Rüya Kır Düğün Salonu	bandırma caddesi 3.km total benzin istasyonu karşısı, Gönen	2765326	4010536		9
+Onur Dugun Ve Toplanti Salonu	Zağnos Paşa Cd, Karesi	2787760	3964990		9
+Kalina Davet ve Düğün Salonlari	Fevzi Çakmak Cd. No:77, Altıeylül	2789784	3964084		9
+Anatolia Kır Düğün Bahçesi	1046. Sk, Bandırma	2795168	4033936		4
+Altinkalp Restoran ve Dugun Salonu	Ova Yolu No:5, Menteşe	2836741	3719715	1	9
+Sadabad Sarayı Düğün&Davet	Kültürpark Güney Kapısı, Osmangazi	2904354	4019386		9
+Kristal Park Düğün Salonu	Çelebİ Mehmet Blv. No:217 A, Osmangazi	2903948	4021101		9
+Denizli Harmony Düğün Salonları	Denizli Aydın Yolu No:14, Merkezefendi	2904081	3783994		9
+Beyaz İnci Düğün Salonu	Merkezefendi	2904044	3784066		4
+Beyaz İnci Düğün Salonu	Dr. Zeki Acar Cd. No:75, Darıca	2940684	4077243		9
+Ozer Saray Dugun Salonu	Fatih Sokağı No: 4/A, Avcılar	2872240	4097815		9
+Kültür Sitesi Düğün Salonu	2001. Sk. No:64, Merkezefendi	2898646	3778817		4
+İbiza Garden Düğün Davet	E-5 Kuzey Yanyol Cd. No:31, Büyükçekmece	2846545	4102650		9
+Taşcı Plaza Düğün Salonu	Merkez, 19 Mayıs Blv. No:20, 34517, 34517 Esenyurt/İstanbul	2867630	4103292		9
+Aden Royal Düğün Salonu	Doğan Araslı Blv. No:228, Esenyurt	2867781	4104138		9
+Beyaz Saray Düğün Salonu	Elazığ Bingöl yolu 7 km Akçakira	3927865	3862193		9
+TÖRE Düğün Sarayı 2	Şehit Yılmaz Kaan Caddesi 1, Bağcılar	2885555	4102984		9
+Beyaz Saray Düğün Salonları	Hayri Batur Cd. No:96, Çerkezköy	2798596	4127928		9
+Güneşler DÜĞÜN Salonu Çerkezköy	Atatürk Caddesi 51, Çerkezköy	2799893	4128733		9
+Nota 2 Düğün Salonu	K Cd. No:27 34265, Sultangazi	2886327	4110215		4
+Pera Dugun Davet Salonu	Eski Edirne Asfaltı, 2720/1. Sk. No: 3 Kat: 2, Sultangazi	2883595	4113249		9
+Elit Yıldız Düğün Salonu	50. Sk. No:42, Zeytinburnu	2890483	4098697		4
+Sahra Sultan Dugun Salonu	Akpınar Cd. No:95, Bayrampaşa	2889826	4104039		9
+Zara Ekinli Düğün Salonu	Atatürk Bulvarı 11, Sultangazi	2887794	4110629		9
+DÖRT Mevsim DÜĞÜN Salonu	Atışalanı Caddesi 139, Esenler	2887567	4105013		9
+Şelale Cafe & Düğün Salonu	Gazi Mah, Sultangazi	2889979	4109596		9
+Mavi Köşk Düğün sarayı	Sadabad Cd. 36/3, Kağıthane	2897341	4108126		9
+İpek Yolu Düğün Salonu	Atatürk Bulvarı 36, Acıpayam	2915272	3773044		9
+Relax Kır Düğün Salonu	Kocakır Küme Evler 27, Pamukkale	2916039	3773864		9
+Şehr-i İnci Düğün Sarayı	Antalya çevre yolu caddesi Dumlupınar Dinlenme Tesis İçi, Seydişehir	3184590	3741660		9
+Şehr-i İnci Düğün Sarayı	Antalya çevre yolu caddesi Dumlupınar Dinlenme Tesis İçi, Seydişehir	3184268	3742036		9
+Seydişehir Belediyesi Düğün Salonu	Seydişehir	3184886	3742444		4
+Begonya Garden Düğün Salonu	Hatip Cd. No: 322/1, Meram	3243242	3781038		9
+Diltas Dugun ve Kongre Merkezi	Çakılharmanlar cad, Samuray Sk. No:60, Meram	3246144	3783518		9
+Yade Kir Düğün Organizasyonlari	cumhuriyet mah 1891 sokak, Pamukkale	2911694	3776713		9
+Oluç Plaza Düğün Salonları	Merkezefendi	2910220	3779293		4
+Aşkı-ı Meram Düğün Sarayı	Laleci Sokak 25, Meram	3248883	3783693		9
+ModaPark Kongre Ve Düğün Salonu	Halıkent Mahallesi, Isparta	3057983	3774931		9
+Kırlangıç Kır Düğün Salonları	212, Hisarkapı Uluyolu Sk, Uşak	2940102	3869332		9
+Cagri Dugun ve Toplanti Salonlari	1. Dere Sk. No:46, Uşak	2940847	3867569		9
+Erenler Düğün ve Yemek Organizasyonu	Gürbudak Sk. No:5, Selçuklu	3249417	3789280		9
+royal ütopya düğün salonu	1. Cd. No:18, Bozüyük	3006474	3989040		4
+Dilan düğün davet salonu	Ali Çetinkaya Caddesi 51B, Odunpazarı	3050618	3975193		9
+TwentySix Eskişehir Düğün Salonları	Harbiye Sk. No:62, Tepebaşı	3045759	3979177		9
+Botanik Park Düğün ve Davet	Karacaşehir Mah. Regülatör Park yanı, Odunpazarı	3046169	3974263		9
+Masir Dugun ve Etkinlik Salonu	Fabrika Cd. No:76, Yalvaç	3119165	3830095		9
+Mayas Dugun and Davet Salonu	Vefa Mahallesi Kütahya Eskişehir Karayolu 2.km Shell Mayaş Petrol	3000015	3943562		9
+Esnaf Kefalet Düğün Salonu	Sivrihisar-1 Cd. No:83, Tepebaşı	3052594	3977642		9
+Nazar Boncugu Dugun Salonu	Mh, 75.Yıl, Selami Vardar Cd. No:6, Odunpazarı	3061083	3973753		9
+Grand Atılgan Düğün Salonu	Ertaş Cad, Odunpazarı	3058023	3974224		9
+Saklı Bahçe Düğün Salonu	Üçpınar Mahallesi Yukarı Üçpınar Küme Evleri No:62, D:2, Ankara	3208906	3958250		9
+Florya Wedding Düğün Merkezi	Güneş Sk. No:1, Selçuklu	3252071	3798355		9
+Nazar grand düğün sarayı	Ankebut Sk, Selçuklu	3251483	3797479		9
+Durmuşoğulları Düğün Sarayları and Mobilya	İstasyon Cad. No:120, Etimesgut	3265078	3995094		9
+Medcezir Cafe ve Düğün Salonu	Ihlamur Sk. No:16, Eskil	3341319	3839503	2	9
+Niğde Bahar Düğün Salonu	Muhsin Yazıcıoğlu Caddesi 3, Niğde	3465873	3796307		9
+Bor Toki Düğün Salonu	Bor Toki 282 Sok	3459209	3793598		9
+Nur Sultan Düğün Sarayı	Bir Şeker Fabrikası, Bor Kemerhisar Yolu, karşısı Üzeri	3456721	3784224		9
+Esnaf ve Kefalet Düğün Sarayı	Yalım Sk, Nevşehir	3472539	3862667		9
+Gönül VIP Düğün Salonu	Kozan Caddesi 1, Yüreğir	3536762	3700353		9
+Yess Forever Düğün Salonu	Haymana Yol, Gölbaşı	3279115	3978899		9
+Yenimahalle Belediyesi Düğün Salonu	Yenimahalle	3280983	3996189		4
+Yıldız Park Düğün Salonu	Samsun Yolu Bulvarı 44, Çorum	3502480	4057634		9
+Alize Deluxe Düğün Salonu	Aşık Hasan Cd. no60, Kocasinan	3545129	3879422		9
+Sâdâbad Âlâ Düğün Salonu	Mehmet Tarman Cd 7/E, Kocasinan	3545510	3878098		9
+GÜL BAHÇE KIR Düğünü	1. Sokak 2, Orhangazi	2930966	4047599		9
+Royal DÜĞÜN Davet Balo	Atalar Mahallesi Büklü Sokak &, Üsküdar Cd. No:2, Kartal	2917013	4089955		9
+Kartal Manolya Dugun Salonu	Spor Caddesi 3, Kartal	2919018	4089045		9

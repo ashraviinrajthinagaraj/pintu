@@ -1,0 +1,401 @@
+#3_52_76 3_53_78 3_54_76 3_53_76 3_52_80 3_53_80 3_57_82 3_53_79 3_52_79 3_77_76 3_78_75 3_84_77 3_53_81 3_53_82 3_52_83 3_53_83 3_56_73 3_57_73 3_60_80 3_59_72 3_59_73 3_60_73 3_61_73 3_58_73 3_56_78 3_60_81 3_60_72 3_61_72 3_72_80 3_62_73 3_64_72 3_63_73 3_64_73 3_65_72 3_66_72 3_59_74 3_67_72 3_68_72 3_66_73 3_68_73 3_56_74 3_69_73 3_54_75 3_54_74 3_72_73 3_54_77 3_53_77 3_54_79 3_54_80 3_54_78 3_55_74 3_62_82 3_55_75 3_59_81 3_57_76 3_55_76 3_56_75 3_55_77 3_66_81 3_56_76 3_55_78 3_55_79 3_60_75 3_56_77 3_76_76 3_69_77 3_56_80 3_59_80 3_55_80 3_57_80 3_56_79 3_58_79 3_58_80 3_57_81 3_58_81 3_55_81 3_58_75 3_54_82 3_55_82 3_72_72 3_54_83 3_55_83 3_56_82 3_65_81 3_58_82 3_59_75 3_60_74 3_61_74 3_69_75 3_61_75 3_63_74 3_64_75 3_64_74 3_65_75 3_74_76 3_58_76 3_59_78 3_58_77 3_58_78 3_59_76 3_60_79 3_61_76 3_62_76 3_62_77 3_61_79 3_61_77 3_62_78 3_65_79 3_64_79 3_64_78 3_60_78 3_66_74 3_68_75 3_69_74 3_70_74 3_70_73 3_67_76 3_68_76 3_68_77 3_67_75 3_69_76 3_70_76 3_70_77 3_71_77 3_77_74 3_68_78 3_69_79 3_65_82 3_62_80 3_65_80 3_63_81 3_66_80 3_69_81 3_71_81 3_70_81 3_60_82 3_61_82 3_61_81 3_79_82 3_62_81 3_63_82 3_64_81 3_66_82 3_71_72 3_67_82 3_74_73 3_71_74 3_71_80 3_72_82 3_72_74 3_72_76 3_74_75 3_71_83 3_73_74 3_73_75 3_74_74 3_73_80 3_73_82 3_84_82 3_73_76 3_74_79 3_74_81 3_74_80 3_74_82 3_74_78 3_64_83 3_75_73 3_75_74 3_75_75 3_75_76 3_77_77 3_77_75 3_76_75 3_78_77 3_79_74 3_78_73 3_80_75 3_81_74 3_80_77 3_79_76 3_82_75 3_75_79 3_75_81 3_66_83 3_69_83 3_70_84 3_81_77 3_81_78 3_77_81 3_78_81 3_80_81 3_78_80 3_77_82 3_79_81 3_79_80 3_75_82 3_80_80 3_81_82 3_81_81 3_81_79 3_82_79 3_76_81 3_82_74 3_83_75 3_84_74 3_84_80 3_85_80 3_86_79 3_87_80 3_88_79 3_88_78 3_82_80 3_84_81 3_83_82 3_86_81
+Söğüşçüm	5065. Sk. No: 9A, Çeşme	2636163	3830788	1	4
+Barlas Sogutma	İzmir-Aydın Cad. No:28 Kısıkköy, Menderes	2720373	3828078		9
+Asmaalti Soguscusu	851. Sk. No:49/B, Konak	2713177	3841710	1	4
+Değer Söğüş	Uğur Mahallesi 848. Sokak, Şakir İşhanı No: 68/A, Konak	2713104	3841681	3	9
+Söğüt Belediyesi	Eskişehir 2. Küme Evler 4, Söğüt	3018587	4001342		9
+Soğuksu Restaurant	Piknik Sk, Başiskele	2992346	4066666	1	9
+Salkım Söğüt Alacatı	11043 Sk No:4, Çeşme	2637527	3828500	1	4
+Ala Söğüş Meyhane	3047. Sk. 3/A, Çeşme	2630350	3832509	1	4
+Manzara Restaurant Söğüt	Unnamed Road, Marmaris	2809826	3665402	1	9
+Esinti Söğüt Restaurant	Söğüt Mah. Cumhuriyet Sok. 105/A Söğüt Köyü Sahili, Marmaris	2809535	3664595	1	9
+Orhanoğulları Kokoreç ve Söğüş	Erdem Cd. No 3/1, Buca	2718496	3837975	3	9
+Bizim Soguscu Murat	1488. Sk. No:10/b, Konak	2714407	3843598	1	4
+Söğütalan Alabalık Restoran	b.m sokak no 154, Bursa	2857806	4006056	1	9
+Soğanlı Merkez Camii	Sevinç Sk. no 11/a, Bahçelievler	2885821	4101274	8	9
+Kartal Soganlik Ilkokulu	Cantürk Sk. No:3, Kartal	2920448	4092125	10	9
+Garanti BBVA Soğuksu Şubesi	Kazım Karabekir Cd. 27/A, Muratpaşa	3068009	3689540	12	9
+Vakıfbank Soğuksu Antalya Şubesi	Kazım Karabekir Cd. No: 76, Muratpaşa	3068025	3689359	12	9
+Loresima Soguk Sandvic ve Salata Evi	Tekke Sk. 56 A, Çanakkale	2640209	4014824	2	9
+Söğüt Devlet Hastanesi Acil Servis	Söğüt	3017605	4003059	5	4
+Ziraat Bankası Söğüt/Bilecik Şubesi	Orta Mahallesi Osmangazi Caddesi No: 16 11600 Söğüt Bilecik	3018327	4001331	12	9
+Türkiye İş Bankası Soğanlık Kartal Istanbul Şubesi	Atatürk Cd. No:83B, Kartal	2920096	4091584	12	9
+Söğütlük	Karaağaç Yol, Edirne	2654312	4166207		9
+SöğüşçüArabınYeri	61007. Sokak, Seyhan	3532487	3699155	1	9
+Soğanlıdere Şehitliği	İstiklal Cd. No:112, Eceabat	2630526	4011671		9
+ÖZDE Soğutma	Kazanli mahallesi 321045 sokak no:5, Akdeniz	3464974	3681402		9
+Söğüşçü Mira	Mithatpaşa Caddesi No : 1073/B Güzelyalı - Konak / İZMİR Göztepe	2707960	3839875	3	9
+Söğüş City	6410. Sk. no:18c, Karşıyaka	2709354	3846936	1	4
+Söğüşcü Aco	Cemal Bülbül Sk. No: 11/a, Karşıyaka	2709766	3845838	1	9
+Sogancilar Mobilya	Şehitlik Cd. No:39, Malkara	2690298	4089161	33	9
+Söğüşçü Cimbom	855, Konak Mahallesi, Sokak No:17/A Kemeraltı, 855. Sk	2713175	3841926	1	9
+Söğüşcü Orhan	Haşim İşcan Cd. No:19, Osmangazi	2906739	4018736	1	9
+Watsons Sogutlucesme	Kurbağalıdere Cd. No:17, Kadıköy	2903557	4099325	7	9
+Damla Soğutma	İnönü Dolapdere Caddesi &, Şahin Sk. No:88, Şişli	2898411	4104633		9
+Kamer Soğutma	Dolapdere Cd. No:119/B, Şişli	2898398	4104616		9
+Sogutonu Alabalik	Bursa Yolu 3. Km. Söğütönü Alabalık No:29, Tepebaşı	3042978	3980548	1	9
+Çetinkaya Soğutma	Mahfesığmaz Mah, Çukurova	3530705	3704435	33	9
+Söğütaltı Cafe	Atatürk Sahil Yolu No:10, Gölbaşı	3280460	3978657	2	9
+Söğütözü Köftecisi	Kızılırmak Mah, 1443. Cd. No:15 D:1 A, Çankaya	3281050	3991082	1	9
+Bauhaus Söğütözü	İnönü Bulvarı 47, Çankaya	3281765	3991291	33	9
+Söğütlü Bahçe	Mehmet Akif Ersoy Cd. No:6/1, Yenimahalle	3276905	3997495	1	9
+Soğuksu İlkokulu	Mehmet Akif Ersoy Cd. No:132, Beykoz	2911011	4111419	10	9
+Kartal Soganlık	"33 Mersin Tantuni - Pendik, Dilden Sokak", Kartal	2919465	4091731	1	9
+Soğanlık Mezarlığı	Atatürk Caddesi 171, Kartal	2921056	4091743		9
+Sogukpinar Tesisleri	D 400 Karayolu Sokak 6/1, Bahçe	3661159	3718905	1	9
+Söğütlü Park	Kengerli, Karakoçan Elazığ TR, Elazığ Bingöl Yolu	4007310	3892506	1	9
+Sogukçeşme Kavurma	Bingöl Merkez Temel Yapı Karayolari Karsisi	4052089	3889819	1	9
+Tumis Sogutma	Şehit Pilot Mete Esat Sokak 4, Ortahisar	3971344	4100689	33	9
+Soğuk Kahve	Çevik Sk. No : 31, Cizre	4219147	3733058	2	9
+Söğüt Suna House	Söğüt, Marmaris	2809781	3664329	4	9
+Carpe Diem Sogut	Cumhuriyet Blv. No.119, Marmaris	2809644	3664725		9
+Sogutlupinar Balik Restaurant	Sögütlüpınar tatil sitesi, 49229. Sk. No:17, Mezitli	3446130	3669944	1	9
+Sögüşçü Aco Güzelyalı	Güzelyalı Mahallesi Mithatpaşa Caddesi, No 1045/D, Konak	2708055	3839884	3	9
+Söğüşçü Mustafa Usta	79. Sk. No:40, Buca	2717442	3838772	1	4
+Söğüşçü Murat Amca	4212. Sk. No:18, Bornova	2720226	3842945	1	4
+Metro Söğüş Üçyol	İnönü Cd. 173 A, Karabağlar	2711964	3840477	1	9
+Söğütlü Dinlenme Tesisi	Orhaneli Harmancık Yol 15 Km Büyükorhan Yol Kavşağı	2900847	3980397	1	9
+Sogutlucesme Secondary School	Fevzi Çakmak Cd. 2 / 1, Küçükçekmece	2878657	4101480	10	9
+Söğütlüçeşme Metrobüs Durağı	Söğütlüçeşme, Kadıköy	2903795	4099162	30	9
+Kızıklıoğlu Endüstriyel Soğutma	Beşikkaya Cd. No:1, Kütahya	2997949	3941269		9
+Söğütlü Çeşme Cami	Şht. K. Kurt Cd. No:12, Kütahya	2999463	3941658	8	9
+SoĞUcak - Toroslar / MersİN	Cumhuriyet Caddesi 142, Toroslar	3455371	3696639	33	9
+Soğanlı Kapadokya Restaurant	Kapadokya Restaurant Soğanlı, Yeşilhisar	3497263	3834352	1	9
+Söğütaltı Et Lokantası	10.cad No:4, Melikgazi	3536717	3873568	1	9
+Gemlik Kelle Söğüş	Özkan Sk. no:19, Gemlik	2916049	4043204		9
+Soğukpınar Köyü - Uludağ	Soğukpınar Köyü, Osmangazi	2912335	4005579	4	9
+Soğanlık Ulu Cami	Barbaros Hayrettin Paşa Caddesi 54, Kartal	2920180	4091263	8	9
+Halkbank Soğanlık Şubesi	Atatürk Cd. No: 141B, Kartal	2920557	4091701	12	9
+Soguksu Cam Otel	Soğuk Su, Kızılcahamam	3262610	4046428	4	9
+Protek Panel Soğutma	Tekel Sokak 16/1, Sivas	3701286	3974551		9
+Söğütlü Katık Döner	Adnan Kahveci Bulvarı 54A, Akçaabat	3960276	4101441		9
+Söğütlü Merkez Camii	söğutlü beldesi sögütlü mah. sögütlu merkez camii, Akçaabat	3960401	4101208	8	9
+Star Nirvana Söğütlü	Adnan Kahveci Blv. 88 A, Akçaabat	3960760	4101275	1	9
+Crakers Pizza Söğütlü	Söğütlü Mh, Atatürk Blv. No82GI, Akçaabat	3961119	4100695	1	9
+Söğüt Market/Karacasöğüt Köyü	Karaca Mah. Söğüt Sok. No:102, Marmaris	2818657	3694101	17	9
+Atiker Isıkar Soğutma Ltd.Şti.	Gazi Bulvarı 87D, Konak	2713988	3842431	33	9
+Eremiz Isıtma Soğutma Ltd.Şti	6174. Sokak 9, Bornova	2721992	3843428		9
+Imbat Iklimlendirme Ve Sogutma Sistemleri	62. Sk. no:14, Kemalpaşa	2736159	3846803		4
+Meşhur Tarihi Agora Söğüşçüsü	Eşrefpaşa Caddesi Güzelyurt mah Mahallesi No:36A, Eşrefpaşa Cd. 36A, Konak	2713675	3841929	3	9
+VakıfBank Soğanlı İstanbul Şubesi	Soğanlı Mahallesi Mustafa Kemal Paşa Caddesi No:133/A, Bahçelievler	2885704	4101338	13	9
+Faruk Atay SÖĞÜŞ BeŞİKtas	Şht. Asım Cd. 35/A, Beşiktaş	2900441	4104426	1	9
+GÜLtaŞ Isitma SoĞUtma SİStemlerİ	Karyağdı Sk. no:11, Burdur	3028697	3772353		9
+Kuzu Kelle Söğüş Konya	Sivaslı Ali Kemal Caddesi 25B, Meram	3245785	3787069	3	9
+Kaplanlar Soğutma AŞ / Kaplanlar Refrigeration	Demirtaş Organize Sanayi Bölgesi Kardelen Sokak No:18, Osmangazi	2907865	4025641		9
+Dündar Soğuk Hava Deposu	Hürriyet mahallesi Kemerköprü cad.No:20, Altınova	2950379	4069277		9
+Söğüt Mimoza Çiçek Evi	Edebali Cd. No:14/B, Söğüt	3018237	4001865	33	9
+Söğütlü Bahçe Piknik Yeri	Paşa Mandıra Cd. No:23, Beykoz	2923001	4119270		9
+Sapanca Soğucak Dağ Evi	Muradiye Sokak 53, Sapanca	3023728	4065536	4	9
+Bld. Soğuksu Termal Otel	Kazım Karabekir Cd. No:50, Kızılcahamam	3263353	4046955	4	9
+Salkım Söğüt Garden Park	100. Yıl Bulvarı 164/1, Yenimahalle	3274237	3998101		9
+Salkım Söğüt Kır Bahçesi	100. Yıl Blv No: 153/1, Yenimahalle	3274239	3998103		9
+Soğuksu Hz Ömer Camii	Zonguldak	3178358	4145145	32	4
+Tokat Reşadiye Soğukpınar Köyü	Tokat Reşadiye Soğukpınar Köyü	3731139	4038956	4	9
+Babadan yadigar çorbacı sogukkuyu karşıyaka	1830/2. Sokak 2B, Karşıyaka	2711550	3846712	1	9
+Osmangazi Belediyesi Soğanlı Hizmet Birimi	2. Sevimli Sokak 3/5, Osmangazi	2903578	4021641		9
+Küçükçekmece Belediyesi Soğuksu Sosyal Tesisleri	Aşık Veysel Cd. No:117, Küçükçekmece	2877146	4100282	1	9
+Beyoğlu kelle söğüş muammer usta	Kamer Hatun Cd. No:11A, Beyoğlu	2897684	4103493	1	9
+Kartal Soganlık Aile Saglıgı Merkezi	Çam Ağacı Sokak 3, Kartal	2920526	4091524	6	9
+Gestaş Geyve Soğuk Hava Deposu	Geyve	3028014	4049266		4
+Ziraat Bankası Soğanlı-Bahçelievler/İstanbul Şubesi	Cumhuriyet Mahallesi Sakıp Sabancı Caddesi No: 113 A 34180, İstanbul	2885464	4101458	12	9
+TC Kartal Belediyesi Soganlik Kultur Merkezi	Yusuf Efendi Sk. No:8, Kartal	2920514	4091532		9
+Özel Soğanlık Ağız ve Diş Sağlığı Polikliniği	Gazi Osman Paşa Sk. No:6-A, Kartal	2920307	4091448	6	9
+Çınar Mühendislik Isıtma Soğutma Klima Sistemleri	Şehit Erdem Kayaklı sokak, Kartal	2921080	4093581	33	9
+Ziraat Bankası Söğütlü-Akçaabat/Trabzon Şubesi	Söğütlü Mahallesi Adnan Kahveci (Söğütlü) Bulvari No: 54 61300, Trabzon	3960272	4101383	12	9
+Niş Söğüt	Cumhuriyet Sk Cumhuriyet Küme Evler No: 170, Marmaris	2809592	3664792	4	9
+Söğüt Kuyumcu	Tekin Apartmanı, Mehmet Akif Cd. 10/B, Kepez	3068059	3691002	33	9
+Gökalp Soğutma	Piri Reis Caddesi 35B, Muratpaşa	3068259	3689018	33	9
+Ada Söğüşçüsü	50. Yıl Cd. No:47B, Kuşadası	2726440	3785977	1	9
+Söğüş Kulübü	Burak Reis Cd. No:241, Bornova	2719999	3844123	1	9
+Bulut Soğutma	Cemal Sk. No: 4, İzmit	2995513	4074572	33	9
+Rumeli Söğüşçüsü	Cumhuriyet Cd, Şehzadeler	2743180	3861646	3	9
+Soğanlı Evleri	Nilüfer Cad, Osmangazi	2904196	4020947		9
+Sogut Yapi	SÖĞÜT YAPI, Gazi Osman Paşa Cd. NO:18/A, Güngören	2887179	4102278		9
+Cantaş Soğutma	Kore Şehitleri Cd. No:53, Şişli	2901334	4107090		9
+Söğütlü Gross	Şht. Ali Vasfi Güney Cd. No:28, Selçuklu	3249494	3795755	17	9
+Akkaya Sogutma	Havuçcu Çeşme Sokak No:27/A, Afyonkarahisar	3054217	3875437		9
+Dilsizler Sogutma	Şehit Cevdet Çelenk Caddesi 1, Pendik	2930557	4090785	33	9
+Soğuksu Lokantası	Mehmet Akif Ersoy Cd. no 131, Beykoz	2910932	4111444	1	9
+TIRTILPark Söğüt	Göktepe Caddesi 7, Söğüt	3018115	4002226	20	9
+Nurdil Soğutma	Türkistan Cd. No:9, Sincan	3255294	3996706		9
+İNANÇ Soğutma	262. Sokak 44, İskenderun	3617658	3658099	33	9
+Sogutlu Helvacizade	Söğütlü, Akçaabat	3960213	4101396	33	9
+Söğütlü Ortaokulu	SÖĞÜTLÜ MAH. ATATÜRK BULVARI BUL. SÖĞÜTLÜ ORTAOKULU BLOK NO 68 İÇ, Akçaabat	3960527	4100784	10	9
+Sogutlu Anaokulu	Adnan Kahveci Blv. Erkek yurdu sit no:110/14, Akçaabat	3960796	4100741	10	9
+Teras Söğüt Restaurant	Cumhuriyet Sk No:41, Marmaris	2809939	3665239	1	9
+Panjur Hotel Söğütköy	Cumhuriyet Sk No:252, Marmaris	2809602	3664801	4	9
+Soğuksu Çelebi Restaurant	Yenikaş Mahallesi, Merkez Sk. No 3, Aydıncık	3329515	3613617	1	9
+Hisarönü Söğüş ve Kokoreççisi	Forbes Sk. No 70/C, Buca	2715613	3838933	1	9
+Meşhur Söğüşçü Celal	Eşrefpaşa Cd. No:24 D:A, Konak	2713679	3841949	3	9
+Soguscusu Goz Goz	5753. Sk. No: 19, Buca	2713636	3838463	1	4
+Tramec Soğutma Sistemleri	Kayapa OSB, 10. Sk. No:6, Nilüfer	2881366	4017513		9
+Soganlı Mahallesi Muhtarlığı	14. Pınar Sk. No:4, Osmangazi	2904269	4020813		9
+Soganli Mahallesi Muhtarligi	Mustafa Kemal Paşa Cd. No:101, Bahçelievler	2885551	4101102		9
+Sögüt Hotel & Spa	Bukalidede Sokak, Şehzadebaşı Cd. No:11, Fatih	2895528	4101273	4	9
+Sogan Aga Cami	Nur Sk. 34/2, Fatih	2896272	4100785	8	9
+Yüksel Teknik Soğutma A.ş.	Irmak Cd. No:36A, Beyoğlu	2897986	4104115		9
+Simav Söğüt Köyü	Söğüt Köyü	2908070	3912547	32	9
+Toki Söğütönü Anaokulu	Tepebaşı	3044562	3981175	10	4
+Söğütlü Piknik Restaurant	Karaisalı Yolu, Adana	3513472	3708561	1	9
+Afitap Meyhane Söğütözü	Beştepe Mahallesi 1. Cadde 7/ B Söğütözü Yenimahalle	3280789	3991329	1	9
+Gemak Genel Sogutma	Cumhuriyet Cd. No: 64, Gebze	2944028	4084420		9
+BLAK Coffee Co. Soğanlık	Millet Cd. No:49A, Kartal	2919654	4091741	2	9
+Soğanlık Merkez Camii	Kartal	2919966	4091611	8	4
+Soğanlık Et Mangal	Gümüşpınar mahallesi Ataturk caddesi, Mabeyn Sk. No:6, Kartal	2920291	4091553	1	9
+Sogut Hamidiye Kulliyesi	Hamidiye Külliyesi, Söğüt	3018158	4001597	21	9
+Erkan Usta Söğüt	Osmangazi Cd. No:8 D:a, Söğüt	3018304	4001347	3	9
+Mamaş Köyü - Soğukpınar	Soğukpınar Köyü, Kangal	3732398	3933224	32	9
+Kahve Diyarı Söğütlü	Adnan Kahveci Bulvarı 34A, Akçaabat	3960144	4101413	2	9
+Söğüt Park Otel	Hızır Bey Sk. No:3, Akçaabat	3959958	4101316	4	9
+Soğuksu İstiklâl İlkokulu	Asırlık Sk. No:28, Ortahisar	3969972	4098352	10	9
+Antalya Patates Soğan Hali	Altınova Cad Patates Soğan Haki, Kepez	3073782	3692388		9
+Coskun Kasap Doner Sogus	Abdülhamit Yavuz Cd. No:36/1-C, Gaziemir	2713073	3831696	3	9
+Timpaş Isıtma Soğutma Sistemleri	Yunus Emre 7513/2 Sokak No:2E D:Pınarbaşı, Bornova	2722977	3844044	33	9
+Domino Soğutma ve Endüstriyel Mutfak	OSB Yeşil cd no 33 Nilüfer bursa, Osmangazi	2906555	4021894		9
+Nutti Endüstriyel Soğutma Sistemleri	10753. Sokak 30/1, Karatay	3255697	3794407		9
+Arkas Suzuki Ankara Söğütözü	Turgut Özal 2 Blv No:32 D:1, Altındağ	3288834	3995730	33	9
+Sogut Halk Egitim Merkezi	Akçakoca Cd. No:52, Söğüt	3018438	4002055	10	9
+Soğancı Park Düğün Salonu	Terme	3694374	4121268		4
+Sogutlu Ilkokulu Akcaabat Trabzon	Söğütlü Mahallesi Akçaabat Trabzon	3960706	4100745	10	9
+Soguk Su Alabalik Tesisleri	Akçaabat	3962289	4099096	1	4
+Söğüt Gün Batımı Butik Otel	Marmaris Bozburun Yolu	2810195	3664787	4	9
+Frigoblock Soğutma Sistemleri Sanayi Ticaret AŞ	Orhan Gazi Mah ISISO Sanayi Sitesi &, 15. Yol Sk. No:37, Esenyurt	2864436	4108728		9
+S2000 Endüstriyel Mutfak Soğutma Sistemleri	Erciyes Sk. No:12, Arnavutköy	2877243	4119468		9
+Diktaş Endüstriyel Mutfak ve Soğutma Sanayi	1232. Cadde 55, Yenimahalle	3274376	3997742		9
+Söğütlü Gürses Aile Çay Bahçesi	Atatürk Cd. No:639, Söğütlü	3047391	4090622	2	9
+AĞRI SAYGI Mühendislik Isıtma&Sogutma/Doğalgaz/Kombi/Proje/Tesisat/Radyatör	Yavuz mahallesi yüzüncü yıll cadesi Bayram apartmanı B blok /1, Ağrı	4305092	3972207	33	9
+SOĞANLI	Kayseri yesilhisar soğanlı köyü ikinci bahar bahçe restaurant	3548339	3873322		9
+çiloğlu soğutma	2469. Sokak 20B, Kepez	3071150	3692630		9
+Doğuş Soğutma	Sugözü Caddesi 45, Alanya	3199349	3655257	33	9
+by Sögüşcü Hakan	1798. Sk. 11/a, Karşıyaka	2709983	3845752	1	3
+Frigoduman Sogutma	2818. Sk. No:24, Konak	2717330	3843222		3
+Söğütlü Cami	270. Sk. No:76, Akhisar	2785254	3892582	8	3
+Savastepe Sogutcuk	Savaştepe	2769709	3950330		9
+Sogutlucesme Mosque	Söğütlüçeşme Cad. No:182 D:184, Kadıköy	2903333	4099215	8	9
+SogÖ KuafÖR	Gayrettepe Mahallesi Vefabey Sokağı No:2 D:Apt. No:13, Vefabey Sokağı, Beşiktaş	2900654	4106548	33	9
+Söğüt Gölgesi	Gölbaşı	3273478	3966072	1	3
+Soğuksu Gayrimenkul	PTT Sk. Tezel İş Merkezi, Kestel	2921186	4019961		9
+Sendeo Soğanlık	Gümüşpınar Mahallesi Zühre Sokak No:12C, İstanbul	2920280	4091600		9
+Sogutlu Akcakamıs	Akçakamış Mah köyü sögütlü Sakarya	3042032	4090437		9
+Söğüt Garden	Hüseyin İbrahim İzmirli Cd no:120/1, Ereğli	3150899	4127131		9
+Soguksu Dergahı	Soğuksu Mahallesi̇ Gür Sokak, Canik	3635543	4126483	4	9
+Proser Sogutma Sanayi	Uzun Kaldırım Cd, Edirne	2656310	4166854	33	9
+Söğüt Köyü / Marmaris	Söğüt Köyü / Marmaris / Muğla	2809557	3664358		9
+Söğüt Narçiçeği Pansiyon	Cumhuriyet Sk No: 68, Marmaris	2809571	3664431	4	9
+Yuvam Villa Söğüt	Cumhuriyet Küme Evleri No:47 48700, Marmaris	2810034	3665261	4	9
+Star Elektronik & Sogutma	Şehit M. Öncül Sokak 9, Demre	2998670	3624013	33	9
+Soguksu Koyu - Fethiye	Fethiye	2908254	3656324	31	3
+SÖKER Isıtma Soğutma	Evliya Çelebi Caddesi 28B, Muratpaşa	3070301	3690105		9
+Yılmaz Teknik Soğutma	Türkistan Cd. No:31/A, Tarsus	3490075	3691653		9
+Nhr Soğutma Sistemleri	10012/2. Sk. No:14 a, Menemen	2702748	3853534		3
+Soğukkuyu Merkez Camii	1830/2. Sokak 2/1, Karşıyaka	2711794	3847178	8	9
+Tepeleme Söğüş Alsancak	Cumhuriyet Bulvarı. No:163 Kordon, Konak	2713734	3843238	1	9
+Söğüşçü Aco Bornova	Mustafa Kemal Cd. No:149/1 D:C, Bayraklı	2719728	3846025	1	9
+Sogancılar Mahalle Muhtarlıgı	Soğancılar Mahallesi 189 Sokak, Çine	2806183	3761918		9
+Aykar Soğutma ve Ticaret	Belediye Cd. No:243, Salihli	2814591	3848784		9
+Soganlı Kultur Merkezi	Dr. Sadık Ahmet Caddesi 388, Osmangazi	2904641	4020303		9
+Sogukkuyu Cem Hipermarketleri	Süleymanpaşa	2751790	4098226	18	3
+Soğanlı Özdamla / Arabic	Necatibey Caddesi 12, Bahçelievler	2885788	4101308	10	9
+Sogut Kervan Gozleme	Söğüt, Çavdır	2984105	3704512	1	9
+Bozkir SÖĞÜT KÖYÜ	BOZKİR SÖĞÜT KÖYÜ, Selçuklu	3252655	3796391	33	9
+Soğanli Vadisi, Yeşilhisar	Yeşilhisar	3496999	3834472		3
+Söğütözü Börek Cafe	Merdivenli Sk. No:9, Kartal	2918319	4088891	2	9
+Soğuksu Spor Tesisleri	Yasemin Sk. No:33, Beykoz	2910497	4111470	24	9
+Soğuksu Merkez Camii	Tuna Cd, Beykoz	2911120	4111382	8	9
+Atlas Soğutma Sistemleri	Eyüp Sultan Mahallesi, Yadigar Sokak No:40 / 13, Sancaktepe	2921249	4098134		9
+Söğüt anadolu lisesi	Akçakoca Cd. No:54, Söğüt	3018481	4002122	10	9
+Soğukpınar Er Evleri	Gençlik Cd. No:32, Çekmeköy	2923494	4102054	32	9
+Söğütyolu - Danı'u'n/Zennun	Söğütyolu, Çorum	3517588	4050341	24	9
+Şenpiliç Söğütlü Kesimhane	Soğucak OSB Mahallesi 5. Sokak No:15, Sakarya	3051949	4090465		9
+Söğütlü Tapu Müdürlüğü	"Adnan Menderes Cad Hükümet Konağı Kat: 2, Söğütlü Merkez, Söğütlü"	3047320	4090498		9
+Yildiz SoĞUtma SİStemlerİ	İsmetpaşa MAH 228 Nolu SOK 1/1 Zonguldak, Devrek	3198234	4123943		9
+Mamaş Köyü - Soğukpınar	Soğukpınar Köyü, Kangal	3732092	3932814	32	9
+Gökhan Soğancı Otomotiv	60120. Cd, Şehitkamil	3744672	3708273	33	3
+Espiye Soğukpınar Ilkokulu	Espiye	3874612	4082109	10	3
+Başkent Simit Fırını Soğuksu	Hamidiye Caddesi 51, Muratpaşa	3068118	3689462	1	9
+Hisaronu Soguscusu Rahmi Usta	372/24. Sk No:4/A, Bornova	2720856	3844833	1	3
+Aras Kargo Soğukpınar Şubesi	Mehmet Akif Ersoy Mahallesi Kirazlı Caddesi No:142 Kemalpaşa, İzmir	2742000	3842990		9
+Dortler Sogutma Endustriyel Mutfak	MARMARİS KARAYOLU ÜZERİ NO: D:143/A, Menteşe	2836761	3714128		9
+Ercili Soguk Hava Deposu	Akçapınar Köyu	2805895	4026464	33	9
+Ercili Soguk Hava Deposu	Akçapınar Köyu	2806320	4026392	33	9
+Soğuk Dere Et Mangal	Selimiye Köyü Armutlu Yalova Köyiçi satım Armutlu	2898640	4052161	1	9
+Kuzuguncuk Kelle Sogus & Kokorec	İcadiye Hamamı Sokak 3A, Üsküdar	2903201	4103277	1	9
+Sogucak Mustafa Yamaner Ortaokulu	Konya	3227675	3709081	10	3
+Aras Kargo Söğütözü Şubesi	Mustafa Kemal Mahallesi 2127. CaddesiNo: 36/A, Ankara	3276740	3991520		9
+Ulusoy & Varan Söğütözü Terminali	Eskişehir Yol Söğütözü, Yenimahalle	3281015	3991103	30	9
+Soğukpınar orman işletme şefliği	Osmangazi	2911682	4005531		3
+VakıfBank Soğanlık İstanbul Şubesi	Orta Mahallesi Kaptanıderya Caddesi No:6/A Kartal/İstanbul	2920456	4091516	12	9
+Öz Maraş Dondurma Söğüt	Ertuğrul Gazi Cd, Söğüt	3018107	4001677	33	9
+Soğuksu Lezzet Pide ve Lahmacun	Melise Cd. 40 A, Karabük	3260264	4118980	1	9
+Sastaş Samsun Soğutma Tesisin	İlkadım	3622713	4129007		3
+Sögütpınar Köyü Ayvacık Carşamba	Soğukpınar Mahallesi, Ayvacık	3664453	4104719		9
+Sögütpınar Köyü Ayvacık Carşamba	Soğukpınar Mahallesi, Ayvacık	3663750	4106013		9
+Korkmaz Panel Soğutma Sistemleri	Organize Sanayi Bölgesi 2.Kısım 4.Cadde 9.Sokak No:11, Sivas, Sivas Belediyesi	3709083	3979373		9
+Soğuksu Şölen Dinlenme Tesisleri	Maden	3965700	3840441	1	3
+Remzi Dugun Salonu Sogutlu	Sögütlü Beldesi, Akçaabat	3959521	4101146		9
+Söğütlü KD Katık Döner	Adnan Kahveci Blv. No:108, Akçaabat	3960864	4101237	3	9
+Akcaabat Söğütlü Fatih Cami	Akçaabat	3961274	4100735	8	3
+Oksuzoglu Oto Elektrik Isitma ve Sogutma	Selçuklu	3251828	3793774		3
+Özşenol Soğutma ve Isıtma Teknik Servis	5001 Sokak no :14, Emirdağ	3115132	3901933		9
+Tarım Ve Orman Bakanlıgı Sogutozu Yerleskesi	Söğütözü, Çankaya	3280089	3992229		9
+Sogut Anadolu Imam Hatip Lisesi	Musaoğlu Sk. No:14, Söğüt	3018432	4002003	10	9
+Spor Park Sogutlu Hali Saha	Fatih Sultan Mehmet Cd, Akçaabat	3959573	4101101	24	9
+Söğüt Vacide Tugay İlk-Orta Okulu	Marmaris	2809810	3665833	10	3
+Koko House Kokorec Midye Kelle Sogus	Hürriyet cad. 3806. sok. Tavşancı Apt. No:6/C, Kepez	3066172	3690105	1	9
+Altın Kürek Cafe & Bistro Söğüt Nargile	Kepez	3071000	3694053		3
+Ay-Pas Metal Soğutma Sanayi ve Ticaret A.Ş.	Pancar Organize Sanayi Bölgesi 3. Caddesi No:2, Torbalı	2725163	3821307		9
+Bengi Kombi Mühendislik Isıtma Soğutma Sistemleri	Demirciler Sitesi 2. Cadde 76, Zeytinburnu	2890112	4100660	4	9
+Kapadokya Soğanli Ziya Baba Pansiyon Restaurant	Yukarıkümeevler soğanlı yeşilhisar kayseri	3496884	3834438	4	9
+Kordon Kuzu Kelle Sogus ve Soguscu Reco	Gençlik Cd. No:10 10, Çankaya	3284207	3992421	1	9
+Ziraat Bankası Soğanlık-Kartal/İstanbul Şubesi	Gümüşpınar Mahallesi Atatürk Caddesi No: 95 34880 Kartal İstanbul	2920189	4091533	12	9
+Sayarlar Oto Elektrik Ve Isıtma Soğutma Webasto Sistemleri	Horozluhan Mahallesi Büyükşahin Caddesi No: 9 (Tırsan Sanayi Sitesi, Selçuklu	3252284	3794144		9
+Ozel Soganlik Toprak Agiz ve Dis Sagligi Poliklinigi	Yalnız Selvi Caddesi, Orta Mahalle, No:43A, Kartal	2920613	4091681	6	9
+Söğüt Özel Dursun Fakih Erkek Öğrenci Yurdu	Göktepe Caddesi 7/1, Söğüt	3018186	4002269	4	9
+Öztekın Isıtma Soğutma Alarko Carrier Toshiba Bayi ve Yetkili Servis	Cemilbey Cd. No:45, Çorum	3495294	4054114		9
+SoguksuPark	Soğuksu Köyü, Sakarya	3058316	4085146	20	9
+Söğüt Mobilya	75. Yıl Caddesi 10, Arnavutköy	2862813	4113995	33	9
+Soğuksu Cami	Yonca Sk, Sapanca	3021313	4069798	8	9
+Site Söğüş	220. Sk. No:3D, Karabağlar	2710085	3839873	1	3
+by kelle söğüş	Şirinyer Unlu Mamulleri, Menderes Caddesi 350, Buca	2714880	3839655	3	9
+Can Soğutma	4110. Sk, Tarsus	3488951	3691809	33	3
+Söğüşçü Sedo	İkizler petshop, Koşukavak Kamil Tunca Cd, Ziraat bankası karşı, Bornova	2719652	3843089	1	9
+Söğüşçü Coşş	Burak Reis Cd. No:219 A, Bornova	2719930	3844097	3	9
+Sogukkuyu Pastanesi	218. Sk. no:3/D, Efeler	2785025	3784450	33	3
+ATA SÖĞÜŞ	İzmir Caddesi 48F, Şehzadeler	2742561	3861007	1	9
+Ada Soğutma	31/1. Sk. 26 B, Altıeylül	2793018	3967146		3
+Saray Soğutma	Hacı Ali Sk, Bandırma	2797222	4035173	33	9
+PizzaLazza Soğanlı	Soğanlı 3 Meltem Sokak No:12, Bursa	2904619	4021412	1	9
+ÖZBUZ Soğutma	Kebir Sokak 21, Osmangazi	2906840	4021761		9
+Uludag Sogutma	Hayırlı Cd. 48/A, Küçükçekmece	2880219	4100235		9
+Yildiz Soğutma	Azerbeycan Cd. No:29, Elbistan	3718554	3820018	33	9
+Esersan Soğutma	Turanoğlu Sk. No:26F, Karatay	3256570	3787444	33	9
+Kurtlar Soğutma	Mehmet Akif Mah. Zembilli Cad. Sakarya Sit. Altı 63/C KONYA, Selçuklu	3247486	3790420	33	9
+Ozbekistan Sogutma	31017. Sk. No:5, Seyhan	3531981	3698205		3
+Soğanlı Vadisi	Soğanlı Köyü, Yeşilhisar	3496637	3835096	32	9
+YDA Söğütözü	2185. Cadde 20, Çankaya	3278916	3991613	4	9
+Soğuksu Köyü	Soğuksu Köyü	2951074	4023410		9
+İCE Soğutma	Yavuz Caddesi 16, Beykoz	2913806	4113932		9
+Bilecik,Söğüt	Söğüt	3018139	4001861	32	3
+Söğüt Yukaridere	Söğüt	3018487	4000536		3
+Söğütlü Kaymakamlığı	Cami Cedit Mahallesi, Atatürk Cad. Hükümet Konağı, Söğütlü	3047285	4090492		9
+Çağdaş Soğutma	Sait Paşa Caddesi 8B, Sivas	3702279	3974973	33	9
+Yildizbey SoĞUtma	Bahçe Yolu Caddesi 44, Haliliye	3880546	3715010	33	9
+De-Kaya Soğutma Sistemleri	Muğla Fethiye Yolu No:257/C, Ortaca	2879039	3682471		9
+Massi Söğüt Villa	KaygıSeki Sok, Marmaris	2810337	3665028	4	9
+SÖKER Isıtma Soğutma	Evliya Çelebi Caddesi 28B, Muratpaşa	3070950	3689877		9
+Soğucaksu Mahallesi Muhtarlığı	Aksu	3082150	3694221		3
+Soğukkuyu Merkez Camii	1830/2. Sokak 2/1, Karşıyaka	2711595	3846692	8	9
+Eshot Soğukkuyu Atölye	Bayraklı	2712368	3847430	30	3
+Aday Iklimlendirme ve Soğutma A.Ş	1203/4. Sokak 10A, Konak	2716513	3842934		9
+Bekso Soğutma Sanayi	Başkışla Sk. No:69, Selçuklu	3250432	3790395		9
+Söğütözü Bayrak Tepesi	Çankaya	3279369	3991092	32	3
+TEB Söğütözü Şubesi	Dumlupınar Blv. No: 94/G, Çankaya	3279804	3990951	12	9
+Söğüt Oto Cam	Değirmen Yolu Caddesi 12, Ataşehir	2910715	4096721		9
+Söğütlüçayır Molla Cami	Ataşehir	2908613	4101135	8	3
+Soğanlık Orta Mah.	Kartal	2920713	4091593		3
+Soganlık Mezarlıklar Mudurlugu	Elmaağacı Sokak 2, Kartal	2921056	4091815		9
+Soganlik Hudayi Camii	Akmar Sk. No:6, Kartal	2919140	4091766	8	9
+Toki Soganlik Ortaokulu	Kartal	2919427	4091912		3
+Söğüt İlçe Stadyumu	Ertuğrul Gazi Cad, Söğüt	3017915	4002046	24	9
+Söğüt Kuyulu Mescid	Cumhuriyet Caddesi 37, Söğüt	3017975	4001190	8	9
+C.S Isıtma Soğutma	Bosna Cd, Sincan	3258487	3996548	33	9
+Er-Can Soğutma	Müneccim Arif Sk. No:8, İzmit	2993701	4076422		9
+Çözüm Isıtma Soğutma	çözüm ısıtma soğutma, Yeni mahalle İş, Yeni Yeni mahalle, 163.sokak, Samandağ	3597839	3607905		9
+Alemdar Soğutma Samsun	Atatürk Bulvarı 114, Tekkeköy	3640852	4123860		9
+AK Towers Sogutlu	Sedef Sk. No:9, Akçaabat	3961075	4100607	4	9
+SÖĞÜTlÜ Pegem Akademİ	Söğütlü, s. PTT üstü no9, Akçaabat	3960699	4101251	10	9
+Taşpınar Isıtma Soğutma Sistemleri	6108/1. Sokak 9/2, Bornova	2724355	3842826		9
+Soguscu Nigdeli Muammer Usta	1305. Sk, Konak	2713942	3842041	1	3
+Neves Baklava & Soğuk Kadayıf	İnönü Cd. No:107A, Bağcılar	2883114	4105853	33	9
+Ercanlar SOGUK HAVA Deposu	Altiayak Mah. Gaziler Yolu Uzeri, Kepez	3075257	3698575	2	9
+Ercanlar SOGUK HAVA Deposu	Altiayak Mah. Gaziler Yolu Uzeri, Kepez	3075896	3698577	2	9
+KarexTech Endüstriyel Soğutma Sistemleri	10753. Sokak 29, Karatay	3255702	3794434		9
+Tezel Isitma Sogutma Havalandirma	Yakacık Cad. No:80, Sancaktepe	2921513	4096124		9
+Söğüt Bahçem Kreş ve Anaokulu	Söğüt Bahçe, Ata Mahallesi, 3773. Sk. Sitesi No:1, Yenimahalle	3259535	3999933	10	9
+Soguk Su Tesisleri Taraklı	D-160, Geyve	3036166	4045215	1	3
+Söğütlü İl Toplum Mer.	Atatürk Cd, Söğütlü	3046918	4089423	6	9
+Sögütpınar Köyü Ayvacık Carşamba	Soğukpınar Mahallesi, Ayvacık	3663804	4105813		9
+Gaziantep Sogutma ve Raf Sistemleri	03074 Nolu Cadde No:34, Şehitkamil	3740574	3710501		9
+Sogutlu Cok Programlı Lisesi	Mardin Midyat Söğütlü Beldesi	4122085	3745219	10	9
+Uysal Teknik Isitma Sogutma Sistemleri	Manolya Sk. 79/A, Urla	2675784	3831879		9
+Karpuzcu Ibo - Antalya Soguk Karpuz	3386. Sk. No:14, Kepez	3065266	3693853	17	3
+Albaraka Türk Bahçelievler Soğanlı Şubesi	No: B, Mustafa Kemal Paşa Cd. No:176, Bahçelievler	2885723	4101328	12	9
+Star OtomotİV Isitma SoĞUtma SİStemlerİ	Altınok Geçidi Sk. NO:10, Melikgazi	3537666	3875626	27	9
+Frigobien Endüstriyel Soğutma Sistemleri San. Tic. Limited Şti.	Esentepe Mahallesi Erkılıç Caddesi No:6 Karizmakule D: 402, Kartal	2918555	4090874		9
+Işık Dağı Soğuksu Dinlenme Tesisleri	Işık Dağı Soğuksu Dinlenme Tesisleri, Sincan	3270768	4066106	1	9
+Atılım Isıtma Soğutma Sist. Ve Mühendislik	Necatibey Cd. No:8, Dörtyol	3622562	3683369		9
+Söğütlü Kanuni Sultan Süleyman Sitesi	Akçaabat	3960301	4100501	32	3
+Reptile Cars soğuk yay pres işlemleri	Pazaryolu Sokak 16, Küçükçekmece	2880402	4100686	27	9
+Esen Soğutma Yedek Parça ve Soğutma Ekipmanları	İsteks San Sit, Başakşehir	2879709	4109603		9
+Atılım Isıtma Soğutma Sis. - Şahin Özer - Dörtyol Daikin Bayi	Numune Evler, özer elektronik yanı, Necatibey Cd., 31600 Dörtyol/Hatay	3622842	3683749		9
+Highend Clinic Cool Shape Soguk Lipoliz Bolgesel Incelme Bolgesel Zayiflama	Rolex Saat Üstü, Abdi İpekçi Cd. No:40 Kat:1, Şişli	2899284	4104847		9
+Soguscum	Kültür Merkezi karşısı Deniziçi APT No:370/A, Ayvalık	2670140	3933202	1	9
+Sogukoluk	Soğukoluk Kınalıtepe, Belen	3615428	3653031	1	9
+Akdeniz Soğutma	Kemalpaşa Cd No:308 Pınarbaşı, Kemalpaşa Mahallesi, Bornova	2726294	3843951	33	9
+Pınar Soğutma A.Ş.	Pakistan Bulvari No:40 D:J, Konak	2716673	3843095	33	9
+Hisarönü Söğüşçüsü	902. Sk. No:26, Konak	2713309	3842174	1	3
+Söğütlü Cami	Tüccarlar Sok. No:2, Battalgazi	3831941	3834949	8	9
+Söğütalan Mustafakemalpaşa	mustafakemalpaşa	2840713	4003735	32	3
+Sogutlucesme Mah.	Atatürk Cad.Söğütlüçeşme Mah.No:54 Küçükçekmece 34000 İstanbul	2878697	4102097	13	9
+Simirna Söğüş	Davutpaşa Cd. B Blok No10/2 İç Kapı No: 21, Beylikdüzü	2863855	4099805	1	9
+Emsa soğutma	Haseki Sultan Sokak 2B, Bayrampaşa	2891649	4104409		9
+Sarinox Soğutma	Kazım Karabekir Cd. No:37 D:35, Altındağ	3284899	3994690		9
+Gürsoy Soğutma	Sarıca Sokak 22, Altındağ	3288932	3995852	33	9
+TANGÜN Soğutma San Tic Ltd Şti	3. Cadde 5, Dilovası	2956541	4087595	33	9
+Sogukpinarlilar Dernegi	407. Sk. No:61/A, Gebze	2939743	4081163		3
+Söğüt Noterliği	Kurtuluş Sk. Pk:11655, Söğüt	3018402	4001239		9
+Soğucakpınar Köyü		3018066	4033773		3
+Erdemler Soğutma A.Ş.	Sorgun Mevki Kümeevler No: 152, Ankara	3262899	4011209		9
+Kızılcahamam Soğuksu	KIZILCAHAMAM SOĞUKSU	3264603	4047084		9
+Soğuksu Mahallesi	Selahattin Eyyubi Caddesi, Canik	3635592	4126416	4	9
+Yildizbey SoĞUtma	Bahçe Yolu Caddesi 44, Haliliye	3880278	3715138	33	9
+Sogutlu Sahili	Söğütlü, Akçaabat	3960233	4100694	31	9
+Sogutlu Sahili	Söğütlü, Akçaabat	3959948	4101411	31	9
+Söğüt taş Otel	Kızılyer Küme evler no:239/4, Marmaris	2808996	3666298	4	9
+Villa MASAL - Söğüt	Cumhuriyet Sk No:290, Marmaris	2809495	3664898	4	9
+LEVENT BÖREK - Soğuksu	Yıldız mahallesi, Kazım Karabekir Cd. No:112/A, Muratpaşa	3068042	3689660	33	9
+Özdere Anadolu Sogutma	Atatürk Bulvarı 137, Başakşehir	2709856	3801910	33	9
+Ortada Meyhane ve Sogus	Renna Alışveriş Merkezi, Camikebir Mah. 48. Sk, Park No:3 Kat:4, Seferihisar	2683706	3819534	1	9
+Alaçatı söğüş Midye	Forbes Sokak 185, Buca	2716321	3838754	1	9
+Tarihi Alsancak Söğüşcüsü	Kıbrıs Şehitleri Caddesi İrfan Boyuer Sokak No.11/D-E, Dönerciler, Konak	2714234	3843518	1	9
+Soğanlı altınsabanspor kulübü	Meltem Sokak 3, Nilüfer	2898515	4022829	24	9
+Mona Davet Soğanlı	1. Sk, Osmangazi	2904108	4022322		3
+Capri Sogutma ve Mutfak	1. Cd. No:10, Nilüfer	2878566	4017843		3
+Yataş Bedding I Soğanlı	Siyavuşpaşa Mahallesi Mustafa Kemal Paşa Caddesi Beyaz Konakları, Bahçelievler	2885223	4100379	33	9
+Söğütlüçeşme Spor Tesisleri	Sazli Sokak & Kömürcü Yolu cd. No:3, Küçükçekmece	2878579	4102487	24	9
+Erka Sogutma Merkez	Harbiye Muhallebicisi, Cumhuriyet Caddesi 151, Şişli	2898562	4104506	33	9
+Istanbul Sark Sog	Irmak Caddesi 69, Şişli	2898126	4104268	33	9
+Salkim Sogut Aktar	Belediye Cd. No:26/z, Eyüpsultan	2888449	4118021	33	9
+Karaman Soğuk Muhafaza	Organize Sanayi Bölgesi, Karaman	3330870	3721962		9
+Söğütözü Bayrak Tepesi	Çankaya	3279913	3991055	32	3
+Söğüt Oto Cam	Aydınlı Caddesi 95, Pendik	2927752	4087017		9
+KARTAL SOGANLIK METRO	Soğanlık mah. Yeni Metro İstasyonu M4 - Soğanlık, İstanbul	2919259	4091241	13	9
+Zorlu Iletişim Söğüt	Cami Sokak 2C, Söğüt	3018376	4001376		9
+Soğukkuyu Köyü Nallıhan	Soğukkuyu Köyü, Nallıhan	3103762	4008918		9
+Soğukkuyu Köyü Nallıhan	Soğukkuyu Köyü, Nallıhan	3105625	4010150		9
+Demirsan Soğuk Çekme San ve Tic A.Ş	Ömer Yalçın Caddesi 11, Kartepe	3011712	4071767		9
+Soğuksu Toki Konutları	Soğuksu Mah, Karabük	3260210	4118925		9
+Söğütlü durağı küçükören.	küçükören gölbaşı, Pazarcık	3729303	3749194		9
+Soguk Cesme Kavurma	Bingöl	4078951	3905826	1	3
+Sogukpınar Koyu Guce	Soğukpınar, Keşap	3882322	4090400	4	9
+Kurucesme Soguksu Sitesi	Çiçekli Sokak, Ortahisar	3970097	4099094	4	9
+Söğütaltı Perşembe Ordu	Düz Mh. 214 Eğitim Caddesi, Ordu	3777188	4107147	17	9
+Time Out Saranda Söğüt	Söğüt Cumhuriyet Küme Evler 258, Marmaris	2809577	3664669	2	9
+Meşhur Söğüşçü Gafur Usta	oto kent, Buca	2714192	3834786	1	9
+Gürmar Soğuk Hava Depoları	29 Ekim 2174. Sokak No: 4 D:1Kaynaklar, Buca	2724116	3835592		9
+Soğucak KÖYÜ Yenice Çanakkale	SOĞUCAK KÖYÜ, Yenice	2737595	4001432		9
+Soğucak KÖYÜ Yenice Çanakkale	SOĞUCAK KÖYÜ, Yenice	2737147	4001842		9
+SOĞUKKUYU KENT PARKI/BURS	SOĞUKKUYU MAH. FAKÜLTE CAD. NO:9 OSMANGAZİ/BURSA 000000 OSMANGAZİ /	2900606	4021757	13	9
+Frigoblock Soğutma Sistemleri - Fabrika	İstiklalkurtpınar OSB Mahallesi 7.Sokak No: 5/1, Muratlı	2751737	4119188		9
+Kartal Teknik Isıtma & Soğutma	Barbaros Caddesi 156B, Uşak	2939454	3867720		9
+SÖĞÜTÖZÜ TOBB HASTANESİ/A	YAŞAM CAD. NO:5 SÖĞÜTÖZÜ 000000 YENİMAHALLE / ANKARA	3280605	3991298	13	9
+Yezda Soğuk Hava Depoculuğu	Gazi Talip Sk, Gürsu	2915802	4022754		9
+Aras Kargo Soğanlık Şubesi	Orta Mahallesi Kaptanıderya Caddesi No: 8/A, İstanbul	2920440	4091499		9
+Söğüt Kapalı Pazar Yeri	Alperen Sk. No:2, Söğüt	3018570	4001496	33	9
+Arkom Isıtma Soğutma Sistemleri San Tic Ltd Şti	Bağdat Caddesi 102, İzmit	2994836	4076741		9
+Söğütlü Belediyesi Nikah Dairesi	Söğütlü	3047295	4090471		3
+Kavalcıoğlu Endüstriyel Mutfak ve Soğutma	66 Akif Saruhan Caddesi, Ortahisar	3975803	4099446	33	9
+Gree Klima Kepez Çiloğlu Soğutma	2469. Sokak 20, Kepez	3071179	3692651	33	9
+İklimsa-Işın Soğutma Isıtma Ltd.Şti	İsmet İnönü Bulvarı 111A, Yenişehir	3459981	3679147	33	9
+Söğüt Çay Kahve Tost Salonu	1583. Sk. No:1, Merkezefendi	2908384	3777919	2	3
+Mamak Kelle Söğüş & Kelle Tandır	Natoyolu Caddesı No:20, Mamak	3290485	3992115	1	9

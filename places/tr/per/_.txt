@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_79 3_52_80 3_51_80 3_53_79 3_53_78 3_69_75 3_56_80 3_62_73 3_61_77 3_78_75 3_59_81 3_57_82 3_55_79 3_54_77 3_55_80 3_68_76 3_56_75 3_58_81 3_54_76 3_61_73 3_55_78 3_62_81 3_74_74 3_52_81 3_54_82 3_53_81 3_76_81 3_53_83 3_53_82 3_54_75 3_56_73 3_55_73 3_58_73 3_57_81 3_57_73 3_59_72 3_59_73 3_73_80 3_58_72 3_64_73 3_70_74 3_62_76 3_60_72 3_71_81 3_79_82 3_61_75 3_69_73 3_71_77 3_60_79 3_70_76 3_64_75 3_77_75 3_56_82 3_63_73 3_59_78 3_64_72 3_73_75 3_65_72 3_68_73 3_54_74 3_55_82 3_65_79 3_67_79 3_72_82 3_67_72 3_66_72 3_66_73 3_68_72 3_65_76 3_71_83 3_82_75 3_74_82 3_70_73 3_70_77 3_63_82 3_79_81 3_58_82 3_54_73 3_80_81 3_63_81 3_72_73 3_60_81 3_77_74 3_71_80 3_58_80 3_58_75 3_78_77 3_54_79 3_54_80 3_54_81 3_58_77 3_88_79 3_56_76 3_54_78 3_57_80 3_59_80 3_62_80 3_61_79 3_56_74 3_64_83 3_55_74 3_55_75 3_55_76 3_55_77 3_57_76 3_57_77 3_56_77 3_57_75 3_75_82 3_56_79 3_69_81 3_65_82 3_82_82 3_76_75 3_54_83 3_55_81 3_72_72 3_55_83 3_66_74 3_79_78 3_72_74 3_71_74 3_73_82 3_80_75 3_58_74 3_59_75 3_60_75 3_61_74 3_60_74 3_62_74 3_64_74 3_65_75 3_58_76 3_60_76 3_58_78 3_78_79 3_59_76 3_58_79 3_62_77 3_64_82 3_61_78 3_62_78 3_77_81 3_63_76 3_64_76 3_64_79 3_68_75 3_68_74 3_65_77 3_67_76 3_82_79 3_69_77 3_67_77 3_68_78 3_66_78 3_69_78 3_68_79 3_61_81 3_69_79 3_70_79 3_66_79 3_81_82 3_68_81 3_78_82 3_65_80 3_59_82 3_60_80 3_63_80 3_66_80 3_69_80 3_60_82 3_61_82 3_62_82 3_71_82 3_67_82 3_71_72 3_73_72 3_74_73 3_72_80 3_72_78 3_72_83 3_83_82 3_80_82 3_73_79 3_73_76 3_74_79 3_70_81 3_74_81 3_74_76 3_74_77 3_68_82 3_68_83 3_75_74 3_75_73 3_75_75 3_76_76 3_81_74 3_78_78 3_79_77 3_80_77 3_80_76 3_81_75 3_75_81 3_66_83 3_67_83 3_69_83 3_70_84 3_70_83 3_78_81 3_78_80 3_76_80 3_82_74 3_82_77 3_83_75 3_84_76 3_84_75 3_85_75 3_84_74 3_83_80 3_86_76 3_86_77 3_84_81 3_86_81 3_84_82 3_85_82
+Pervane	2. Murat Cd. No: 28, Osmangazi	2904725	4019091	2	9
+Perlavista	Alemdağ Caddesi 1, Beylikdüzü	2862756	4101606	19	9
+Perdue Hotel	Kizilcakaya Mevkii, D:87, Fethiye	2910918	3648186	4	9
+Paloma Perissia	Kumköy Yolu Bingeşik Mevkii Üzeri, Manavgat	3137499	3678986	4	9
+Ege Perla	Ozan Abay Cd. No:8, Konak	2717416	3844738	19	9
+Perama Hotel	Ordu Cd. No:24/1, Bandırma	2796865	4035062	4	9
+Perihan Meyhane	Bağdat Cad. No:235, Kadıköy	2906001	4097162	1	9
+Watsons Perlavista	Adnan Kahveci Mah. Yavuz Sultan Selim Bulv. No:116 D:10 K:-1, Beylikdüzü	2862687	4101612	7	9
+Pertevniyal Lisesi	Atatürk Blv. No:1, Fatih	2895304	4101067	10	9
+Perfektup Ambalaj	Gümüşsuyu Cd. No:1, Zeytinburnu	2890951	4102176		9
+Emin Percussion	Galip Dede Cd. 2/d, Beyoğlu	2897442	4102836	33	9
+Pera Thai	Meşrutiyet Cd. No:94/A, Beyoğlu	2897290	4102816	1	9
+Eftalikus Pera	Meşrutiyet Cd. no: 70/A, Beyoğlu	2897297	4102918		9
+Perapolis Hotel	No:, Amiral Taftil Sok. No:42, Fatih	2897926	4100389	4	9
+Pizzeria Pera	Mahallesi, Gönül Sk. No:6/A, Beyoğlu	2897477	4103042	1	9
+Pera Antakya	Balyoz Sok. No:14, Beyoğlu	2897474	4103099	1	9
+New Pera	Topçekenler Sk. No:3, Beyoğlu	2897735	4103536	4	9
+Veranda Pera	Gümüşsuyu, Asker Ocağı Cd. No:6, Beyoğlu	2899287	4104045	1	9
+Selcuk Perde	Toptan Manifaturacılar Çarşısı, Kazım Ayvaz Sk. No:97, Selçuklu	3250312	3789687	33	9
+La Liberta Performance	Vural Sk. No:9, Tepebaşı	3051641	3977819		9
+Prenses Peruk	İzmir 1 Cad. İzmir Apt. No:20/18 Kat:5, Çankaya	3285314	3992280	33	9
+Peracity Hotel	Rüzgarlı Cd. No:10, Altındağ	3285282	3994337	4	9
+Eyiler Perde	Saray Cd. No:70 D:72C, Çekmeköy	2923941	4104704	33	9
+Güldeko Perde	Gazi Cd. No: 135, İlkadım	3633856	4128423	33	9
+Hotel Perla	Yaşar Doğu Cd. no:6, Çaycuma	3209259	4142561	4	9
+Pera Bungalov	Rize Ardeşen Duygulu Köyü Topaloğlu Mevkii	4103258	4110875	4	9
+Urla Pera Hotel	Yorgo Seferis Sk. No:10, Urla	2677018	3836512	4	9
+Peramis Hotel & Spa	2299. Sk. No:7, Muratpaşa	3080433	3685123	4	4
+SoldOut Performance Hall	Mavişehir mah. Caher dudayev blv. A apt. No:40, D:304, Karşıyaka	2707523	3847445		9
+Perestan Pide Salonu	1005. Sk. No: 16 D:C, Selçuk	2737058	3794947	1	4
+Çelik Perde Sarayı	Sarıkız Mah, Cumhuriyet Blv. No:36/B, Edremit	2692587	3958725	33	9
+The Saloon Ege Perla	Ege Perla, Adalet Mahallesi Ozan Abay Caddesi No:8 D:8, Ozan Abay Cd., Konak	2717422	3844753	33	9
+MACFit Ege Perla	Ozan Abay Cd. No:8 D:309, Bayraklı	2717542	3844678	24	9
+Pera Bistro & Lounge	Cumhuriyet Cd, Bodrum	2743694	3703250	1	9
+Milyon Performance Hall	Azerbaycan Caddesi 41, Çankaya	3282671	3992764		9
+Pera Cafe & Restaurant	Çakallar Cd. No:133, Amasya	3582072	4064714	2	9
+Pera Rasso Hotel	Orhan Adlı Apaydın Sk. No:13, Beyoğlu	2897454	4103073	4	9
+Pera Tulip Hotel	Meşrutiyet Cd. No:103, Beyoğlu	2897311	4102959	4	9
+Novus Pera Hotel	Jurnal Sk. No:7, Beyoğlu	2897378	4102953	4	9
+Pera Adalı Restaurant	Grand Hotel Haliç, Refik Saydam Cd. No:37 Kat 8, Beyoğlu	2897206	4102910	1	9
+Sanat Hotel Pera	Balyoz Sok. No:7, Beyoğlu	2897506	4103086	4	9
+Rixos Pera Istanbul	Meşrutiyet Cd. No:44, Beyoğlu	2897508	4103342	4	9
+Hotel The Pera Hill	Meşrutiyet Cd. No:37-39, Beyoğlu	2897528	4103326	4	9
+Grand Hotel de Pera	Meşrutiyet Cd. No:55, Beyoğlu	2897523	4103238	4	9
+The Golden Pera's Hotel	Tarlabaşı Blv No:109, Beyoğlu	2897630	4103548	4	9
+Pera Bosphorus Hotel	Denizciler Sk. No:7, Beyoğlu	2898178	4102516	4	9
+Pera Center Hotel	Billurcu Sk. No:14 Kat:8, Beyoğlu	2898367	4103423	4	9
+Pera Sanat Akademi	Gazi Cd. No:76, İlkadım	3633369	4128847	21	9
+Bala Per Restaurant	Çavuşin Köyü Yolu, Avanos	3484217	3866699	1	9
+IF Performance Hall	Tunus Cd 14/A, Çankaya	3285610	3991170		9
+Espresso Perfetto TR	Rüzgarlıbahçe Mahallesi, Bozkurt Sk No:3/3, Beykoz	2909662	4109275	2	9
+Pera Palas Hotel	Kahyaoğlu Sokak 4, Şahinbey	3737987	3706436	4	9
+Villa Perla Boutique Hotel	Hesapçı Sk. No:26, Muratpaşa	3070699	3688390	4	9
+Maraşlioğlu Performance Oto Servis	Kepez	3072619	3694011	27	4
+Ege Mobilya, Halı & Perde	21. Sokak 27, Efeler	2784590	3784868	33	9
+Zeytinli&Peralı By Asmanlı Meyhane	Asmalı Mescit Cd. Asmalı Han D:19/a, Beyoğlu	2897463	4103006	1	9
+Hafiz Mustafa 1864 Pera	İstiklal Cd. No:121, Beyoğlu	2897976	4103447	33	9
+Villa Pera Suite Hotel	Feridiye Cd. No: 80, Beyoğlu	2898236	4103956	4	9
+IF Performance Hall Eskişehir	Cassaba Modern, Tepebaşı	3049869	3978344		9
+Radisson Blu Hotel Istanbul Pera	Refik Saydam Cd. No:19, Beyoğlu	2897198	4103042	4	9
+Göktaş Branda Çadır Pergola Tente Sistemleri	Kovacılar Sk, Fatih	2895532	4101672	33	9
+Adalet Bakanlığı EDB Yozgat Personel Eğitim Merkezi	Nilüfer Sokak 5, Yozgat	3478404	3980050	10	9
+Perspective	Kazım Orbay Caddesi 37, Şişli	2898342	4106018	33	9
+Peradays	Hamalbaşı Caddesi 32, Beyoğlu	2897595	4103521	4	9
+Persona	Yunus Nadi Sk. 11/A, Çankaya	3285503	3988480		9
+Peride	Taşdelen Sırrı Çelik Bulvarı No:4 D:ük, D:12, Çekmeköy	2923181	4103052	1	9
+Perdix Şarapçılık	İzmir-Çeşme Yolu No 14, Urla	2657010	3829271		9
+Perdikia Hill	Oludenız caddesi Ovacık mahallesi 49.sok no:7, Fethiye	2915900	3658091	4	9
+Aktif Perde	Belediye Cd, Fethiye	2911099	3662030	33	9
+Perge Hotel	1311. Sk. No:5, Muratpaşa	3070685	3687755	4	4
+La Perla Restaurant	611. Cd no:36, Alanya	3200846	3655793	1	4
+Daç Perde	Sultaniye Sk. No:12, Alanya	3200959	3655090	20	9
+Hayal Perde	KIZILKANAT BELEDİYE SU VEZNESI YAN TARAFI, Barbaros Hayrettin Cd. 23 E, Kırıkkale	3350681	3984406	33	9
+Peri Hotel	Seymen Otel, Kızkalesi Köyü Yolu, Erdemli	3414565	3646187	4	9
+Pera Bakery	Yemenici Abdüllatif Sk. no:1, Beyoğlu	2897309	4102939	33	9
+Pera Kurukahvecisi	30018. Sk. No:32, Mezitli	3454959	3675879	2	4
+Peruk Market	672. Sk. No:76-78, Buca	2714157	3835768	33	4
+Ege Perde	Mithatpaşa Cd. No:195, Narlıdere	2701362	3839396	33	9
+Pergo Medikal	2/20. Sokak 9, Buca	2719767	3839025	6	9
+La Mère Peri	Nebil Susup Sk. No:160, Karşıyaka	2710109	3845615	2	9
+Seçkin Perde	Gazi Blv. 28 B, Konak	2713414	3842424	33	9
+Perla Hotel	Şht. Sami Akbulut Cd. No:101 D:Ş, Dikili	2688535	3906685	4	9
+Pergamon Meyhanesi	Aliağa	2706112	3888783	3	4
+Aymet Peruk	Kıbrıs Şehitleri Cd. No:30, Konak	2714309	3843629	33	9
+Pera Cafe	Keramet Sk. No:11, Avcılar	2871635	4098286	2	9
+Perde 48	Büyük İskender Cd. No:27, Bodrum	2740868	3703432	33	9
+Perla Coffee	Sevinç Sk. No:13B, Tire	2772008	3809784	2	9
+Perdeci Emrah	Şht. Zeki Karakız Cd. No:8, Dulkadiroğlu	3692760	3758668	33	9
+Konak Peruk	904. Sk. No: 43, Konak	2713388	3842155	33	4
+Pera Coiffeur	Hasan Ali Yücel Sk. No:15, Kadıköy	2905440	4097237	33	9
+Nine Performance	Caddebostan Plajyolu Sok. No:4 D:6 Kat:1, Kadıköy	2906401	4096860	24	9
+Pera Teras	Denizyolu Cd. No:19, Beylikdüzü	2859830	4097102	1	9
+Perola Residence	Bahar Cd. No:89, Bağcılar	2881172	4103136	4	9
+Perdecimert Metrajj	Öztürk Yan Sokak 7, Kırklareli	2722262	4173565	33	9
+Platin Peruk	Kuşdili Cd. No:44, Kadıköy	2903296	4098865	33	9
+Tren Pera	Meşrutiyet Caddesi 69A, Beyoğlu	2897465	4103158		9
+The Marmara Pera	Asmalı Mescit Meşrutiyet Caddesi No:15, Beyoğlu	2897418	4103113	4	9
+Abone Pera	Oteller Sk. No:17, Beyoğlu	2897425	4103053	1	9
+Minoa Pera	Art On Istanbul, Meşrutiyet Caddesi 90/A, Beyoğlu	2897326	4102992	1	9
+Dirimart Pera	Meşrutiyet Cd. No:99, Beyoğlu	2897327	4102993	21	9
+Yarimada Pera	Mahallesi, Orhan Adlı Apaydın Sk. No:3B, Beyoğlu	2897501	4103054		9
+Pera Museum	Meşrutiyet Cd. No:65, Beyoğlu	2897503	4103188	21	9
+Mornings In Pera	Asmalı Mescid Mah.İstiklal Cad, Kallavi Sk. no:4, Beyoğlu	2897611	4103235	2	9
+Lokal Pera	İstiklal Cd. Mısır Apartment D:163/1, Beyoğlu	2897642	4103240	1	9
+Pera Döner	İstiklal Cd. No: 131 / A, Beyoğlu	2897929	4103431	1	9
+Perdesor_Concept	Bağlar Caddesi 5, Kağıthane	2897368	4108230	33	9
+Tiyatro Pera	Blackout 211  C Blok, Abide-i Hürriyet Cd, Şişli	2898710	4106533		9
+Totem Performans	Salihefendi Sk. No:6, Beşiktaş	2900667	4104352	1	9
+Pervin Dincer	Tikveşli Apt, Teşvikiye Cd. No:33 D:7, Şişli	2899295	4105030	33	9
+Anason Pera	Zeytinköy, Acıpayam Blv. No:14, 20160 Denizli Merkez, Pamukkale	2911561	3773678	1	9
+Sarıyer Perde	Ferahevler Mahallesi Adnan Kahveci Caddesi No:46A, Sarıyer	2904169	4113024		9
+però Yenikoy	Köybaşı Caddesi Daire Sokak no:5/A Mualla Hanım Yalısı Yeniköy, Sarıyer	2907122	4112259	1	9
+Narin Perde	Nişantaş Rauf Denktaş Caddesi Efes Sitesi 11/b :a blok, Selçuklu	3248713	3788272	33	9
+Modern Perde	Şemsettin Günaltay Caddesi, Kaptan Arif Sok. No:61/A, Kadıköy	2908375	4096998	33	9
+Delux Perde	Ada Cd. No:20A D:1, Tavşanlı	2948878	3954079	33	9
+Pera Plus	Fazlı Meto Blv. 29-5, Çukurova	3525258	3703538	4	9
+Doğaner Perde	Konya Cd. 92/A, Cihanbeyli	3292371	3865669	33	9
+Peruna Cave	Kazım Eren Sk. No:14, Nevşehir	3482810	3864133	4	9
+Perissia Otel	Mehmet Dinler Blv. No:25, Ürgüp	3493029	3863421	4	9
+Gülsem Perde	Toros Mahallesi 78190 sokak Hatice Ana Apt.Altı No:1A Doğal Park, Çukurova	3529002	3704651	33	9
+Perfect English	Meşrutiyet Mahallesi Meşrutiyet Caddesi, Kök İşhanı, Kat 2-3, Çankaya	3285466	3991749	10	9
+Felekler Perde	Suluova Sk. No:1, Kocasinan	3543838	3872912	33	9
+Cube Performance	Tunalı Hilmi Caddesi, Büklüm Cd No:71/A, Çankaya	3286256	3990747		9
+Peralab Coffee	3. Cad. no:14 AN, Osmangazi	2908047	4024520	2	9
+Perdesen Perde	Demirhendek Cd, Altındağ	3290901	3995290	33	9
+Beyrut Performans	Meltem Sk. no:16, Kartal	2917150	4089384		9
+Armoni Perde	İnönü Cd. No:24/B, Maltepe	2913585	4092339	33	9
+Perla WeddİNg	12. Cd. PASAJ ERYAMAN D:9/144, Etimesgut	3261678	4000310		9
+Pera Psikoteknik	Üniversite Bulvarı 393B, Şahinbey	3731297	3702831	10	9
+Pera Çarşamba	Sungurlu Caddesi 158, Çarşamba	3670480	4120494	11	9
+Performance Sound	Atatürk Cd. 272/a, Rize	4051289	4102885	33	9
+Hotel Peronti	Turgay Ciner Cd. ،, Hopa	4142482	4139923	4	9
+Peri Art Hotel	13045 Sk. No:3, Çeşme	2638004	3828583	4	4
+Villa Peri Alaçatı	11092 Sok no:5/1, Çeşme	2637056	3828984	4	9
+Perusun Meyhane Lezzetleri	3047. Sk. No: 11/B, Çeşme	2630309	3832529	1	4
+Perios Beach House	60 Evler Cd. No: 8, Marmaris	2824806	3677742	4	9
+The Pera Hotel Marmaris	91. Sokak 29, Marmaris	2826709	3685612	4	9
+The Sponge Performance Hall	Akdeniz Blv. no:158, Konyaaltı	3064331	3686525		9
+Perast City Hotel	307. Sk. No: 14/1, Konyaaltı	3063208	3686229	4	4
+Perla Home Mobilya	702. Sk. No:35, Muratpaşa	3069379	3690821	33	4
+Perla Dental Clinic	1964. Sokak 7, Muratpaşa	3075318	3685038	6	9
+Atalay Performance Club	1421. Sk. No:7/2, Anamur	3285411	3606050	1	4
+Peri İç Giyim	Tabak Sk. No:4, Söke	2740559	3775338	33	9
+Perle Apart Hotel	Şekerhane Mahallesi Tevfikiye Cd, 1117. Sk. No:7, Alanya	3199738	3654605	4	9
+Pera Side Ocakbaşı	1003. Sokak 16, Manavgat	3139810	3677913	1	9
+Gülfer Kocabaş Perde	İnönü Cd. No:102/B, Bodrum	2731682	3710510	33	9
+Karga Performance HaLL	Ali Stair Cd. No: 107, Foça	2683381	3874326		9
+Perla Beauty Center	ADALET MAH. ŞEHİT POLİS FETHİ SEKİN CADDESİ GÜREL İŞ MERKEZİ, NO:2/A, Bayraklı	2717887	3845081	33	9
+Pergamon Ancient City	Akropol Cd. No:6, Bergama	2718955	3912558	21	9
+Mabolla Performance Club	Recai Güreli Cd. No:29, Menteşe	2835984	3721702		9
+Milyon Performance Hall	İsmet İnönü-1 Blv No:113, Tepebaşı	3050632	3978254		9
+DROPS Cafe Perlavista	Sultan Celebı, Adnan Kahveci Bulvarı 50B, Bahçelievler	2862739	4101655	2	9
+Alacati Muhallebicisi Perlavista	Yavuz Sultan Selim Blv. No:116, Beylikdüzü	2862764	4101585	2	9
+Pera Dil Akademisi	Salih Omurtak Cd. Sefa İş Merkezi No:37 Kat:3 No: 305, Çorlu	2782122	4115432	10	9
+Cage Performance Hall	Babaeski Yolu No:39, Kırklareli	2721700	4172174		9
+Pera Cafe Restaurant	İSmetpaş, Kapaklı	2797874	4132023	2	9
+Periodonta Master Klinik	İncirli Cd. No:86, Bakırköy	2887020	4099268	6	9
+Periodent Dental Clinic	Turgut Özal Millet Cd. No:110 B, Fatih	2893700	4101371	6	9
+Cok Cok Pera	Meşrutiyet Cd. No:54/B, Beyoğlu	2897322	4103061	1	9
+Continental Hotel Pera	Meşrutiyet Cd. No:96, Beyoğlu	2897272	4102817	4	9
+The Story Hotel Pera	Kumbaracı Yokuşu Sok. No:66, Beyoğlu	2897556	4102945	4	9
+Roof 7 Pera	Asmalı Mescit Cd. No:7, Beyoğlu	2897500	4102971	1	9
+Nexthouse Pera Hotel	Asmalı Mescit Mahallesi İstiklal Caddesi, Kallavi Sk. No:4, Beyoğlu	2897610	4103239	4	9
+Taxim Pera Suites	Halas Sk. No:10, Beyoğlu	2897942	4103590	4	9
+Peranet Bilgi Teknolojileri	Altunizade Mh Ord. Prof. Dr. Fahrettin Kerim Gökay Caddesi No:18, Üsküdar	2904366	4102048		9
+Grand Pera AVM	İstiklal Cd. No:56/58, Beyoğlu	2897963	4103473	19	9
+Pera Balik Gismando	Katip Mustafa Çelebi İstiklal Cad, İpek Sk. No:11, Beyoğlu	2898333	4103525	1	9
+Garanti Perpa Şubesi	Yüzer Havuz Sk. Perpa Ticaret Merkezi No: 1 A Blok Kat: 8 No: 689, Şişli	2897002	4106117	12	9
+Pozitera Perakende Geliştirme	No 11 Cedidiye Sokak, Beşiktaş	2900732	4105131	33	9
+Pertevniyal Aziziye Hotel	Alay Cd. No:6 D:1, Meram	3247732	3786732	4	9
+Pergel Eğitim Gereçleri	1. OSB Horozluhan Mah, Selçuklu	3251048	3792573	9	9
+Paşa Performance Hall	Gece kulübü Paşa performance DÜLGEROGLU OTEL (paşa bar) (paşa, Uşak	2940363	3867982		9
+The Pera Düğün Salonları	Kayalıtepe Sk. No:28, Odunpazarı	3050773	3974902		9
+Yuvam Toptan Perakende	Kütahya	2998075	3941740	33	4
+Peron Cafe Mood	Mehmet Arpacıoğlu Cd. No:6, Afyonkarahisar	3054627	3875457	2	9
+MM Performance Store	2473. Cad. 18/A, Etimesgut	3271450	3993312	33	9
+Pera Kebap & Steakhouse	Turgut Özal Blv. No:3, Gölbaşı	3271018	3981240	1	9
+Mine Perde Cihanbeyli	İnönü Bulvarı Medaş Yanı, Cihanbeyli	3292544	3865528	33	9
+Mine Perde Cihanbeyli	İnönü Bulvarı Medaş Yanı, Cihanbeyli	3292960	3865406	33	9
+Adana Performance Garage	Mustafa Kemal Paşa Bulvarı 4, Seyhan	3531653	3700488	33	9
+Peri Cave Hotel	Gaferli, Avcılar mahallesi, Müze Cd. No:44 D:11, Nevşehir	3483310	3864427	4	9
+Perla Wedding & Events	Yukarı Yurtçu Yolu No:58, Ankara	3256487	3982814		9
+Perimasali Cave Hotel	mevkii, Şht. Aslan Yakar Sk. No:6, Ürgüp	3489809	3858236	4	9
+Pera Group Gayrimenkul	Kurttepe Caddesi 35, Çukurova	3531135	3704200		9
+Performa Bilgi Teknolojileri	Via Flat İş Merkezi, Nergiz Sk. No:7/2/87, Yenimahalle	3280901	3991393		9
+IF Performance Hall	Ataşehir Blv. No:216	2911026	4099413		9
+Özuğurlu Perde Sistemleri	Kopça Sk. NO:30, Altındağ	3289717	3995747	33	9
+İstanbul Pergola Tente	Çanakkale Caddesi No:49 Atalar, Kartal	2917554	4090504		9
+Maçk Hali ve Perde	Kasım Efendi Cd. D:no 33, İnegöl	2951304	4007587	33	9
+Perla Verde Park	Durak Sk. No:1, Çayırova	2937207	4086218	24	9
+Per La Food&Coffee	Ülkü Sk. 8b, Kadıköy	2907690	4096111	1	9
+Hepsi Perde Yıkama	Şenel Cd. No:77, Ümraniye	2914458	4101033		9
+Efor Perde Sistemleri Ltd. Şti.	Apaydın Sokak 6, Ataşehir	2909666	4098775	33	9
+Perla Gastro Restaurant	Doğa 2, Necip Fazıl Kısakürek Cd. No:15 D:H, Serdivan	3035709	4074734	1	9
+Powerzone Performance Shop	Keçiören	3283064	3997168	27	4
+Safranbolu Peri Konak	Safranbolu	3269400	4124538	4	4
+La Perla Boutique Hotel	47. Sokak 47/a, İskenderun	3616969	3658981	4	9
+Perşembe Merkez Camii	Çaycuma	3215268	4141956	8	4
+Perre Antik Kenti	Pirin, Adıyaman	3827687	3776815	21	9
+Perre Uygulama Oteli	Adıyaman	3825576	3778654	4	4
+Pervanoğlu Dinlenme Tesisleri	Hamsiköy Köyü Bekçiler Mevkii, Maçka	3942005	4067450	1	9
+Pera Cafe Guzellik	Devlet Sahil Yolu Cd. NO:419/B, Ortahisar	3967711	4099716	33	9
+Nur Pastaneleri Perge Subesi	Muratpaşa	3073941	3688151	33	4
+Aras Kargo Perge Şubesi	Tarım Mahallesi Perge Bulvari No:27, Antalya	3073990	3688440		9
+Yapı Kredi - Perge Şubesi	Kızıltoprak Mahallesi Aspendos Bulvari No:35, Antalya	3073453	3688754	12	9
+Real Fit Personal Studio	Bağdat Cad. No:15, Kadıköy	2907146	4096220	24	9
+CoreZone Personal Training Studio	Bağdat Cad. No:343, Kadıköy	2907369	4096435	24	9
+Kfc Perlavista Avm Istanbul	Alemdağ Caddesi 1, Beylikdüzü	2862702	4101527	1	9
+Peradent Ağız ve Diş Kliniği	Beycity Residans, Atatürk Blv. C19 Dükkan 47, Beylikdüzü	2864266	4101180	6	9
+Pera Dugun Davet Salonu	Eski Edirne Asfaltı, 2720/1. Sk. No: 3 Kat: 2, Sultangazi	2883595	4113249		9
+Pera Line Residence Hotel	Pelesenk Sk. No:6, Beyoğlu	2898180	4103704	4	9
+CLK Boğaziçi Elektrik Perpa	Halil Rıfat, Şişli	2896985	4105992		9
+Aytuğ Peruk & Miss Hair	Tarlabaşı Bulvarı 28, Beyoğlu	2898348	4103753	33	9
+Özel Perpa Sürücü Kursu	No:, Talatpaşa Mahallesi, Akçalı Sokak No:4 Kat:2, Kağıthane	2896798	4106404	10	9
+IF Performance Hall Beşiktaş	Cihannüma Sokak 26, Beşiktaş	2900642	4104398		9
+SportandMore Personal Training Studio	Zekeriyaköy, Kilyos Cd. arifane sokak, No:6, Sarıyer	2903686	4119183	24	9
+Peren Fen ve Anadolu Lisesi	Eski Meram Cd. No:211	3244198	3785564	10	9
+Peran Private Education Course	Kocadağ Sk. No:10, Meram	3246283	3786634	10	9
+Sinanlı Halı Mobilya Ve Perde	Aziziye Cd. No:49 D:B, Karatay	3250168	3786792	33	9
+Holly Stone Performance Hall	Süleyman Demirel Cd. No:81, Isparta	3054668	3778022		9
+Değişim Mobilya & Hali & Perde	Yunus Emre Camisi Arkası, Karaman	3322102	3718200	33	9
+NRL Home Mobilya Perde	Zübeyde Hanım Cd. No:42, Nevşehir	3473071	3863900	33	9
+MBT Personal Training Studio	Kazbaşı Restaurant arkasında, Güzelyalı mh 81180 sokak, Süleyman, Çukurova	3529219	3705161	24	9
+Vetrina Perde ve Döşemelik Kumaşlar	Demirhendek Caddesi 124, Altındağ	3290193	3995539	33	9
+Mutlu Lastik - Lastikpark Performans	Prof. Dr. Ali Nihat Tarlan Cd No:91-A, Kadıköy	2910299	4096230	28	9
+Perfect Body Sport Club	Mahallesi, Atatürk Blv. No:345, Darıca	2937170	4079350	24	9
+Atasehir Pilates and Personal Training	Ataşehir Demir Plaza, 3. Cd	2913289	4098678	24	9
+Persembe Ilce Devlet Hastanesi	Kacalı Mh, Fevzi Çakmak Cd. Pk:52750, Perşembe	3777470	4106281	5	9
+Perre Delta Hotel Resort and Spa	Alparslan Türkeş Blv No:281, Manavgat	3165149	3666514	4	9
+Ozcan Mefrusat Manavgat Perde ve Hali	7508. Sk. no: 10/A, Manavgat	3144249	3679440	33	4
+Perla Art Music and Drama Course	174. Sk. 39/A, Karabağlar	2710074	3840055	10	4
+P-Line Personal Training Studio	Yalı mah, 6502. Sk. No. 16/A, Karşıyaka	2708773	3847567		9
+Burger King - Ege Perla Avm	Ege Perla AVM, Çınarlı Mah.Ozan Abay Cad. No: 8 İç Kapı No: 313, Konak	2717421	3844754	3	9
+Perfetti Van Melle Uretim Tesisi	3125. Sokak, Esenyurt	2862945	4105014	33	9
+Reactive Personal Training & Pilates Studio	Kışlalı Caddesi 33, Çankaya	3267940	3986977	24	9
+ISB Kuaför Güzellik ve Peruka Salonu	Lale Cd. 1/3, Sincan	3258353	3996395	33	9
+Pera Ağız ve Diş Sağlığı Polikliniği	Adnan Menderes Blv. no:37/39, İnegöl	2950197	4007329	6	9
+Pera Kafe Kitap ve Parti Evi	Pera Mista, Şakacı Sk. No:21-23, Kadıköy	2909316	4096872		9
+Pera North Hotel - Lounge & Restaurant	249. Sokak No: 4/A, Kocaali	3085197	4107653	4	9
+Peron Doyuranadam Butik Steak House	Bargah Rezidans, Sadri Artunç Cd. No:153, Safranbolu	3267332	4125751	2	9
+Pera Özel Eğitim Ve Rehabilitasyon Merkezi	Aydınlık Cd. No:28/A, Atakum	3625671	4133809	10	9
+Ergin KOse Personal Training Studio	344. Sk. No:8, Atakum	3628903	4132485	24	4
+Peri Konağı Kahvaltı ve Yemek Evi	Gaziosmanpaşa Blv. No:214/a D:850, Tokat	3655196	4031180	1	9
+Pertek Termal Otel & Sahil Restoran	Elazığ Pertek Yolu	3929376	3884590	4	9
+Özel Perşembe Vona Sürücü Kursu	Düdükçü sokak no:7, Perşembe	3777274	4106778	10	9
+La Perla Steak House & Sky Sports Bar	lıca Mh. Kumköy Sahil Caddesi Numara: 9/D, Kumköy Cd, Manavgat	3136149	3680252	1	9
+Aydem Perakende - Egemenlik Müşteri İlişkileri Merkezi	Cuma Mahallesi Egemenlik Bulvari No:33-35, Aydın	2784663	3784827		9
+Jenya Permanent Makeup Art Studio & Academy	Ok İş Merkezi, Demiryolu Caddesi 7, Bakırköy	2882280	4095940	33	9
+Pera Kampüs Rehabilitasyon ve Özel Eğitim Merkezi	Pınartepe Mah. Turgut Özal 1. Cad, Uçurtma Sk. N0:55, Büyükçekmece	2861682	4100136	10	9
+Pera Rose Hotel & SPA Special Category	Meşrutiyet Cd. No:87, Beyoğlu	2897352	4103046	4	9
+ATA PERA Ağız ve Diş Sağlığı Merkezi	Kamer Hatun Caddesi 7, Beyoğlu	2897660	4103470		9
+Army34 Personal Trainer PT Gym Fitness	Sílahtaroğlu Sokağı No:7, Kağıthane	2900542	4108923	24	9
+Smellgarden Perfume kışla Mah güllük cad No:36/c muratpaşa Antalya Turkey	Güllük Caddesi 36C, Muratpaşa	3069625	3688877	33	9
+Perispri	Mahallesi, Dr. Sadık Ahmet Cd. No:10, Fatih	2895307	4102847	1	9
+Permalisalon	Karkuyusu Sk. No:3, Şişli	2899166	4106752	33	9
+Perver	Konaklar mahallesi, Akçam caddesi, no:3E, Beşiktaş	2900764	4108681	1	9
+Nezel Performance	Cumhuriyet mahallesi Tavuş caddesi, Lapseki Feribot İskelesi No:12	2668420	4034787		9
+Perşembe Pazarı	Niğde	3467761	3796706	33	4
+Perge Ofset	Üçgen Mahallesi, Dolaplıderere Caddesi, 107. Sk. No:24/A, Muratpaşa	3069750	3689306		9
+Zeynep Peruk	Eren Apt, Teoman Paşa Cd. No:2, Muratpaşa	3069541	3688936		9
+Mk Peruk	İsmet Gökşen Cd. No:91/5, Muratpaşa	3074103	3685870	33	9
+Perli Construction	Avsallar Mah Ataturk Cad. Perli Towers, No: 41, Alanya	3177608	3662375	32	9
+Perfect Dental	Karakış apt, Atatürk Blv. No:5, Didim	2727580	3735653	6	9
+Okyanus Perde	Hoca Ahmet Yesevi Cd. No:13, Buca	2717871	3837631	33	9
+Alp Perde	221. Sk. 11/A, Buca	2717512	3838188	33	4
+Çınar Perde	Dinçerler caddesi Şeyhali mahallesi No:17 Tokat/Zile Dinçerler	3588149	4029973		9
+Perde Akbulut	6418/1. Sk. NO:5/A, Karşıyaka	2709014	3846663	33	4
+Bargello Perfume	İsmet Paşa Caddesi 73A, Uşak	2940603	3867414	33	9
+Tiyatro Peron	1561. Sk. No:28, Konak	2716946	3843799		4
+Pera Cafe	Ağaköy köyü no:298, D:1b, Biga	2715001	4027475	2	9
+Peron Medya	519. Sk. No:4 D:A, Efeler	2785207	3783616		4
+Perla Cafe	Mehmet Topçu Sk No:3/1, Soma	2760600	3918374	2	9
+Emir Perde	Mehmet Hafız Bulvarı 47, Karaköprü	3879999	3720926	19	9
+Perfect kuaför	Nene Hatun Caddesi 93, Çankaya	3286850	3989623	33	9
+Perran Ocakbaşı	Haldun Taner Sk. No:3/1, Kadıköy	2906578	4096702	1	9
+Pera Avcılar	Firuzköy Blv. No: 71/A, Avcılar	2871259	4100013	10	9
+Nehir Perde	Şht. Selim Ayaydın Cd. yasemin konakları no: 1A/4c, Bahçelievler	2882565	4101514	33	9
+Venüs Pera	No:3, Basın Şehitleri Cd, Lüleburgaz	2737375	4140092		9
+Public Performance	Salih Omurtak Caddesi 79A, Çorlu	2781557	4115543		9
+Sultan Perde	Şimşek Sk. 19A, Sultanbeyli	2926338	4097820	33	9
+Çerkezköy Pera	Atatürk Caddesi 63, Çerkezköy	2799864	4128959	3	9
+Crm Performance	Aydın Sk. No:29, Bayrampaşa	2889825	4103249	27	9
+The Peak Performance	Oteller Sokak 1, Beyoğlu	2897448	4103112	24	9
+Perazre Pansiyon	Kıblelizade Sk. No:6, Beyoğlu	2897264	4102861	4	9
+Misela Pera	Meşrutiyet Cd. 107E, Beyoğlu	2897308	4102916	33	9
+Pera Family	41, Galip Dede Cd, Beyoğlu	2897435	4102761	33	9
+Perri Karaköy	Bankalar Cd. No:21 K:2, Beyoğlu	2897258	4102411	1	9
+Lucy Pera	asmalı mescit mahallesi istiklal caddesi, Korsan Çıkmazı Sok. no2, Beyoğlu	2897568	4103126	1	9
+Pera Sanat	Kadiriler Yokuşu Sok. No:49, Beyoğlu	2898047	4102982	21	9
+PERAST Coffee Co.	Şht. Kamil Balkan Cd. No:76b, Bayrampaşa	2889276	4106381	2	9
+Begen Perde	Kerkük Cd. Nimet Sitesi No:13 no11/A, Selçuklu	3248775	3788558	33	9
+Pile Perde	Kanuni Sultan Süleyman Bulvarı 139, Çankaya	3268714	3987531	33	9
+Perveran Kapadokya	Belediye Meydanı No: 3, Nevşehir	3480394	3862830	33	9
+Performans Binicilik	Haymana Yolu Blv. 16. km, Gölbaşı	3273521	3967178		9
+Perla Firin	Şehitler Blv No:91, Ceyhan	3582249	3701468	33	9
+Perla Lounge	Terme Cd. No:5, Kırşehir	3416034	3914558	2	9
+Tarzım Peruk	Tınaztepe, Tunalı Hilmi Cd. 99/3, Çankaya	3286071	3990535		9
+Kilicoglu Perde	İstasyon Cd. No:524, Darıca	2940938	4078069	33	9
+Perdeci Mustafa	Cumhuriyet Cd. No:160, İlkadım	3634523	4128241	33	9
+PERA Ataşehir	Ferhatpaşa Yolu Caddesi 75, Ataşehir	2917255	4097715	10	9
+Paristore Perfume	Albay Burak Cd. 11/B, Gölcük	2982294	4071973	33	9
+Perçem Köyü	Alaca / Perçem Köyü	3484251	4016827	32	9
+Perada Gayrimenkul	Boğazova Cd No: 13 B, İzmit	2995763	4078757		9
+Peri Fizyoterapi	Şehit Ali İhsan Çakmak Sokak 22, İzmit	2996859	4076930		9
+saadet perde	1254 Sk No:1/A, Düzce	3116234	4085268	33	4
+Peri Çikolata	30. Sokak 13A, Atakum	3626871	4133539		9
+Peri Restaurant	Yeni Mah, Karakoçan	4003624	3895620	1	9
+Perşembe Belediyesi	Cumhuriyet Meydanı No:1 52750, Perşembe	3777333	4106608		9
+Pervane Köyü	Pervane Köyü Araklı Trabzon	3998658	4082451	4	9
+Performance GYM	Eski Cezaevi Caddesi 1A, İpekyolu	4338383	3850071	24	9
+PereMere Alaçatı Otel	2080. Sk. No:51, Çeşme	2637007	3828094	4	4
+Stor perde tül	Elit pastanesi yanı, Mediha Üçsu Sk. No:8 D:17, Edirne	2658511	4167338	33	9
+PERA BALIK Konyaaltı	Akdeniz Bulvarı 88, Konyaaltı	3065577	3687360	1	9
+Pasaj Performans Sahne	Uzun Çarşı Sk. No:14, Muratpaşa	3070525	3688578	1	9
+Perge Park Restaurant	1618. Sokak 9, Muratpaşa	3074004	3688103	1	9
+Eklercİ Batu (Perge)	Perge Blv. Erüst apartmanı D:25/C, Muratpaşa	3073997	3688460	33	9
+Rengin Perde Aspendos	Perge Blv. no:4/C, Muratpaşa	3073890	3688707	33	9
+Pera Balık Restaurant	İsmet İnönü Cd. No:58, Silifke	3387829	3631786	1	9
+Pera Inn Hotel	Molla Osman Caddesi 3, Alanya	3201261	3654884	4	9
+Poseidon Performance Hall	ılıca mahallesi, 07600 manavgat/antalya poseidon performans hall	3134700	3680795		9
+Yüksek Performans Koleji	Mithatpaşa Cd. No:289, Güzelbahçe	2689934	3837854	10	9
+Adı Perla Meyhane	Kadınlar Denizi Cd. No:66, Kuşadası	2724412	3784732	3	9
+Beysu Ambalaj Perakende	Adnan Menderes Bulvarı, Kuşadası	2726542	3785639	33	9
+Perla Pura Hotel	Gazi Blv. No:81, Konak	2713889	3842416	4	9
+Perla Arya Hotel	1253. Sk. no1, Konak	2715075	3842263	4	4
+Haus Pera Coffee	305. Sk. No: 24, Konak	2712125	3840952	2	4
+Çıngırock Performance Hall	161. Sk. no:29/a, Bornova	2721317	3845935		4
+Su Perisi Otel	Küme evleri No 1 /1, Kemalpaşa	2745012	3839375	4	9
+Perihan Abla Restoran	2686. Sokak, Çine	2813458	3765322	1	9
+Ozan Tekstil Perde	Altıntaş Mahallesi, 139, Nazilli	2832751	3791624	33	9
+Kumbara Performance Hall	Sıtkı Koçman Cd No:62/a, Menteşe	2838311	3716761		9
+Pera Plaza Çarşı	Nilüfer	2897261	4022285	33	4
+Pergola Tente Sistemleri	Fidan Sokağı No: 80 / A, Avcılar	2870378	4099980		9
+Pera Hotel Luleburgaz	Fetfane Sk, Lüleburgaz	2735227	4140720	4	9
+Hotel Pera Capitol	Asmalı Mescit Cd. No:24, Beyoğlu	2897435	4103040	4	9
+Cafe Marmara Pera	Meşrutiyet Caddesi 1, Beyoğlu	2897313	4103001	2	9
+Pera İstanbul Restaurant	Asmalı Mescit Cd. No:21, Beyoğlu	2897455	4103008	1	9
+Art Nouveau Pera	Yolcuzade İskender Cd. No:34, Beyoğlu	2897071	4102728	4	9
+Pera Standard Rooms	Ömer Hayyam Cd. No:6, Beyoğlu	2897567	4103574	4	9
+Walton Gardens Pera	Hamalbaşı Cd. No:22, Beyoğlu	2897606	4103498	4	9
+Pera Cafe and Bar	Ayhan Işık Sk. No:24, Beyoğlu	2898062	4103374		9
+Deringuvenlik Perpa Subesi	Perpa Ticaret Merkezi, Yüzer Havuz Sokak 1, Şişli	2896914	4105962	33	9
+Faal Perde Tasarımları	1114. Sk. No:3, Gaziosmanpaşa	2888239	4107654	33	4
+Proper Perde Sis	Çelik Cd. No:68, Kağıthane	2900275	4109912	33	9
+Bargello Perfume Burdur	Gazi Cd. no:20, Burdur	3028353	3771832	33	9
+Perge Doğa Evleri	Karabük Köyü Yolu, Manavgat	3118600	3717490	4	9
+Pera Sunset Park	Kilyos Cd, Sarıyer	2903846	4121187	4	9
+PERDECE Curtain Wallpaper	Garanti Bankası Sanayi Şubesi Yanı, İzmir Yolu Bulvarı, Dalbudak İş, Merkezefendi	2907960	3779615	33	9
+Pera Egitim Kurumlari	Dr. Ahmet Özcan Cd. No:100 C, Meram	3249000	3785275	10	9
+Perfect Fitness World	Kobak Cd. No:68/C, Kütahya	2997453	3942372	24	9
+Aslı Peruk Kozmetik	Sökmener Sk. No : 9 / B, Odunpazarı	3051491	3977435	33	9
+Peri 26 Otel	Esen Sk. No:25, Odunpazarı	3051554	3977443	4	9
+Tunalı Persembe Pazarı	Barişmak Sokak, Tepebaşı	3052260	3978551	33	9
+YZR Tekstil & Perde	Hasan Polatkan Cd. 44a, Tepebaşı	3052505	3977956	33	9
+Guryapi Toptan Perakende	MERKEZ, 1842. Sk. No:19, Karaman	3323242	3718303		9
+Peristyle Cave Cappadocia	Gedik Sk. No:37, Nevşehir	3480587	3862851	4	9
+Perili Ozanlar Vadisi	Goreme Uçhisar yolu uzeri, Nevşehir	3482313	3864632		9
+Zelve Peri Bacaları	"Zelve, Nevşehir, Turkey", Avanos	3485564	3867745		9
+Kaya Perde Ve Mobilya	Turgut Özal Blv, Çukurova	3528523	3704842	33	9
+Gölbaşi Su Perisi	Mogan Parkı Küme Evler 23, Gölbaşı	3278547	3977027	2	9
+Perfect Kuaför Küçükyalı	Kadir Has Caddesi 1, Maltepe	2911597	4094275	33	9
+Banu Moda Perisi	İstiklalim Sok. No:1, Maltepe	2910036	4095416	33	9
+Ares Performance Academy	Rumeli Caddesi 45/c, Gaziosmanpaşa	2914770	4098231	24	9
+Athletic Performance Center	Vitir Sk, Ümraniye	2913827	4100243	24	9
+Basiskele Persembe Pazarı	Millet Cad, Başiskele	2993239	4071268	17	9
+PERA Kır Bahçesi	Sarı Gonca Sokak 2, Kartepe	3000731	4073604	2	9
+Rookz Pera Gayrimenkul	Muhsin Yazıcıoğlu Blv. No:1/6, Serdivan	3036486	4076023		9
+Brillant Karadeniz Perde	Kemal Güneş Cd, Karabük	3261855	4119482	33	9
+Peri Sürücü Kursu	Harbiye Cd. No:219/B, Defne	3615292	3618676	10	9
+Atakum Perde Storcity	İsmet İnönü Blv. No:165, Atakum	3627633	4133068		9
+Vitrin Concept Perde	Atatürk Mah.süleyman Kamçı Caddesi No 43, Yelizevler Apt Altı, Şehitkamil	3733503	3708326	33	9
+Elaziğ Pertek AUTO	Rızaiye elaziğ Rizaiye mah kibris şehidi Mehmet güçlü caddesi 56.A	3922818	3867968		9
+Pervane Kahvecibaba Sinop	Meydankapı mahallesi pervane medresesi, Sinop	3514807	4202710	2	9
+Tarihi Pervane Medresesi	Sinop Pervane Medresesi	3514822	4202698	32	9
+Perla Blanca Hotel	Cami Küme Evleri No:25/1, Ortahisar	3971505	4097581	4	9
+La Perla's Cafe Restaurant	Ata Caddesi 2A, Fatsa	3749827	4103269	2	9
+Rapunzel Peruk and Tattoo	Osman Fikret Topallı Sk No:27 Z08, Giresun	3838670	4091797		9
+Pera'ca Cafe ve Bistro	Atatürk Blv. No:110, Muş	4149578	3873991	2	9
+Pervari Devlet Hastanesi	Beyazıt Caddesi 10, Pervari	4254691	3793338	5	9
+Erzurum Pervizoğlu Camii	Yakutiye	4127432	3990939	8	4
+Wyndham Datca Perili Bay	Sokak No:357, Datça	2777929	3675894	4	9
+Pera Organizasyon ve Düğün Merkezi	İnönü Blv. No:122, Kuşadası	2725916	3785043		9
+Ege Perla Konut ve Ofis	Ege Perla, Çınarlı Mah. Ozan Abay Cad, AVM No:8 Kat 2, Konak	2717431	3844749		9
+KARpark Halı Avize Perde	Aydın-Muğla Karayolu 2. Km (Kahve Bahane Yanı), Efeler	2783871	3781857	33	9
+Huzur Perde Home Aydin	Huzur Perde Mobilya, Doğu Çevre Bulvarı 39F, Efeler	2785668	3783278	33	9
+Ocaklar Perde ve Ev Tekstili	MALKOÇ MAH. MÜFTÜ ŞEVKET CAD. NO:26/B, Gönen	2765040	4010529	33	9
+Peri Parya Güzellik Salonu	Fatih Sultan Mehmet Blv. No:86, Nilüfer	2898059	4022775	33	9
+Pera Kız Öğrenci Yurdu	Cerrahpaşa Fırını, Koca Mustafapaşa Caddesi 16/A, Fatih	2894361	4100810	4	9
+Oba Perdesan Perde Sanayi A.Ş.	Nar Sokak 1, Çekmeköy	2897834	4100823	33	9
+Perihan Yerşen Güzellik Salonu	Liva Sk. No:13A, Beyoğlu	2898275	4103284	33	9
+Isper Istanbul Personel Yonetim AS	Silahtarağa Cd. NO:83, Eyüpsultan	2894383	4105879		9
+Pera GÜZel Sanatlar LİSesİ	Emirhan Cd, Beşiktaş	2900749	4105869	10	9
+Çizgi Perde Emre Türkmen	Kurtuluş Cd. No:105/A, Afyonkarahisar	3054683	3875076	33	9
+Yenice Perihan Coskun Ilkokulu	559. Sk, İnegöl	2941906	4009458	10	4
+Hekim Perde-Perde Doktoru	Uzayan Sk. No:116/A, Altındağ	3288489	3996000	33	9
+Elite Perla Palace Suites	Osmanlı Blv. NO: 13, Pendik	2930679	4093045	4	9
+Cilbab Eşarp Toptan Perakende	Cahar Dudayev Sokak 2A, Sultanbeyli	2926983	4096644	33	9
+Arsper Interior - Perde Sanatı	Gök Sokak 5A, Serdivan	3036688	4077939	33	9
+Zümra Perde Çeyiz Avize	saray, Mimar Sinan Cd 8/A, Pursaklar	3292566	4007078	33	9
+Central Perk Veteriner Kliniği	Şht. Basri Sk. No:42 Evler No 14, İzmit	2994979	4076021	33	9

@@ -1,0 +1,401 @@
+#3_53_80 3_53_76 3_52_76 3_53_77 3_52_80 3_54_82 3_65_80 3_58_80 3_62_76 3_58_82 3_58_81 3_53_79 3_53_78 3_57_73 3_65_82 3_54_76 3_52_79 3_65_79 3_78_82 3_72_72 3_84_74 3_53_83 3_57_80 3_54_80 3_86_79 3_57_81 3_55_74 3_69_81 3_52_78 3_52_81 3_53_81 3_52_83 3_53_82 3_56_73 3_55_73 3_59_72 3_59_73 3_61_73 3_58_73 3_59_81 3_57_82 3_68_76 3_73_79 3_72_74 3_78_79 3_72_80 3_76_73 3_69_73 3_81_74 3_60_72 3_58_72 3_55_80 3_56_75 3_69_75 3_74_79 3_56_76 3_82_75 3_82_79 3_56_80 3_72_73 3_64_75 3_76_76 3_73_75 3_60_81 3_62_73 3_63_73 3_65_72 3_64_73 3_65_73 3_67_72 3_67_73 3_66_73 3_68_73 3_58_77 3_60_77 3_65_76 3_71_74 3_70_77 3_75_81 3_80_75 3_72_82 3_56_82 3_55_82 3_59_77 3_55_75 3_79_79 3_54_75 3_54_74 3_63_81 3_61_79 3_60_78 3_64_82 3_86_77 3_54_77 3_70_74 3_67_79 3_57_76 3_76_81 3_61_81 3_59_80 3_81_82 3_54_79 3_54_78 3_71_81 3_55_81 3_88_79 3_57_74 3_75_75 3_78_80 3_60_75 3_55_76 3_62_82 3_55_77 3_74_81 3_79_74 3_56_74 3_55_79 3_55_78 3_56_78 3_56_77 3_57_78 3_58_78 3_74_74 3_57_75 3_77_73 3_69_79 3_54_83 3_70_84 3_54_81 3_80_81 3_75_74 3_70_73 3_58_75 3_68_75 3_55_83 3_77_74 3_56_83 3_73_80 3_82_74 3_66_74 3_61_74 3_59_74 3_60_74 3_63_74 3_65_75 3_61_75 3_79_82 3_60_76 3_67_81 3_59_78 3_59_79 3_60_79 3_61_76 3_62_77 3_61_77 3_62_78 3_63_78 3_63_77 3_64_79 3_64_77 3_64_78 3_65_74 3_69_74 3_68_74 3_66_75 3_67_75 3_69_76 3_69_77 3_80_74 3_70_76 3_71_77 3_65_78 3_79_81 3_68_78 3_66_79 3_67_78 3_68_79 3_70_79 3_70_78 3_68_80 3_71_80 3_59_82 3_64_80 3_62_81 3_66_80 3_69_80 3_60_82 3_61_82 3_63_82 3_68_82 3_70_82 3_71_72 3_70_81 3_70_83 3_69_83 3_67_82 3_73_72 3_73_73 3_74_73 3_71_79 3_72_77 3_72_76 3_71_83 3_73_74 3_73_81 3_73_82 3_73_76 3_74_82 3_74_76 3_66_82 3_68_83 3_64_83 3_75_73 3_76_75 3_77_76 3_77_75 3_78_76 3_78_73 3_80_73 3_78_75 3_78_77 3_79_78 3_79_77 3_79_76 3_81_75 3_69_84 3_69_82 3_80_77 3_81_77 3_77_80 3_77_81 3_78_81 3_77_82 3_86_81 3_84_82 3_75_82 3_80_80 3_82_80 3_76_80 3_82_82 3_82_77 3_83_75 3_83_77 3_84_75 3_84_76 3_84_77 3_85_78 3_84_78 3_86_78 3_87_80 3_88_80 3_89_74 3_88_78 3_85_74 3_86_76 3_83_83 3_83_82 3_88_76 3_88_74 3_86_82 3_87_81
+Sinpaş	Temaşa Sokak 17, Ümraniye	2916542	4102856		9
+Sinebu	Boğaziçi Üniversitesi Kuzey Kampüs, Beşiktaş	2904389	4108644	25	9
+Sincan	Atatürk Cad, Sincan	3258345	3996477	30	9
+Sincap Kamp	Sokakağzı mevkii no:77, Ayvacık	2620955	3946857		9
+Sinav Koleji	200/17. Sk. No:45-47, Buca	2717486	3837078	10	4
+Sinan Eczanesi	Alkü Eğitim Araştırma Hastanesi Yanı, Fidanlık Cd. No 88/A, Alanya	3204119	3653976	7	9
+Ciğerci Sinan	Etiler Cd. No:1, Gaziemir	2713563	3832413	1	9
+Batı Sineması	257. Sk. No:1, Bayraklı	2719821	3845886	25	4
+Sinop Mantı	İstasyon Cd. No:14, Bakırköy	2882381	4096049	1	9
+Sinop Mantı	Bağdat Cad. No:203/B, Kadıköy	2905569	4097381	1	9
+Sinop Mantı	Nailbey Sok. No:38/A, Kadıköy	2902749	4098856	3	9
+Sinop Mantı	Tellioğlu İş Hanı, Sinanpaşa Köprüsü Sok. D:4, Beşiktaş	2900347	4104308	1	9
+Sinopia Mantı	Bağdat Caddesi 168, Kadıköy	2905023	4097596	1	9
+Altın Sini	Dr. Sadık Ahmet Cd. No:230 D:1, Avcılar	2871928	4097212	1	9
+Sinenas Sinemaları	Kemal Kaynaş Cd. No:57, Karaman	3321574	3718498	25	9
+Opet Sincan	1464. Cad. No: 1/A, Etimesgut	3261539	3995652	14	9
+Sincan Kaymakamlığı	155. Cadde, Sincan	3257633	3996551		9
+Canpark Sinemaları	Canpark Sinema, Alemdağ Cd No:169 Kat:3, Ümraniye	2910655	4102486	25	9
+Sinop Valiliği	"Muammer Aksyon Cad, Hükümet Konağı, Merkez", Sinop	3515158	4202662		9
+Mimar Sinan Ortaokulu	Yeşil Meydan Cd. No:20, Tepebaşı	3051485	3979613	10	9
+Sini Köşk Restaurant	Uğur Mumcu Cd. No:53, Buca	2716986	3838486	1	9
+Karşıyaka Sınav Koleji	Anadolu Cd. Balatçık Mevkii No:1325, Çiğli	2704281	3851498	10	9
+Mimar Sinan Anaokulu	Ünal Özgödek Blv. No 1, Efeler	2781421	3785794	10	9
+Sini Muğla Restaurant	Atatürk Blv. No:37A-B, Menteşe	2835622	3721096	1	9
+Ödemiş Sınav Koleji	Kirazyolu Cad No:7, Ödemiş	2800157	3822495	10	9
+Balıkesir Sınav Koleji	225. Sk. No:58, Karesi	2788940	3967044	10	4
+Sinasi Yurek Camii	Park Cd. No:9, Nilüfer	2894340	4022219	8	9
+Sinpaş Aquamall AVM	Menderes Blv. No:185, Merkezefendi	2905803	3781903	19	9
+Sinerji Kız Koleji	Bahçetepe Hobi Bahçeleri Üstü Kayaşehir, Mahallesi, Başakşehir	2877021	4110022	10	9
+Sinop balık evi	Fermeneciler Cd. No:23/a, Beyoğlu	2897243	4102222	1	9
+Sini Konya Gıda San. ve Tic. A.Ş.	15. Sk. No: 7/A, Selçuklu	3261475	3799064	1	4
+Dünyagöz Sincan Hastanesi	24. Sokak 23, Sincan	3258527	3995990		9
+Sinasos Star Hotel	Mevkii, Zafer Cd. No:13, Ürgüp	3489676	3858249	4	9
+İbni Sina Hastanesi	Çankaya	3285918	3993171	5	4
+Ankara Sınav Koleji	2080. no:, 1257. Sk, Çankaya	3273939	3991041	10	4
+Karamürsel Belediye Sinemasi	Cumhuriyet Cad, Kent Meydanı, Karamürsel	2961461	4069331	25	9
+Üsküdar Sınav Koleji	MEHMET AKİF ERSOY CAD. BOSNA BULVARI NO:61 ÜSKÜDAR / İSTANBUL (ASYA	2907882	4103516	10	9
+Koru Sincan Hastanesi	Huzur Sk. No:1, Sincan	3258759	3996511	5	9
+Sinop Antik Otel	Ordu Cd, Sinop	3512469	4201556	4	9
+Metropol a.v.m sinop	sakarya caddesi no 29, Sinop	3514886	4202614	19	9
+Sinop ikinciel kitapevi	Bostanoğlu Pasajı, Sakarya Cd. No:22, Sinop	3514942	4202642	33	9
+Edirne Mimar Sinan Vakfı	Hatice Hatun Sk. No:6 D:2, Edirne	2655919	4167969		9
+Sinan Kök Hair Studio	Ali Çetinkaya Cd. No:72, Muratpaşa	3071532	3688869	33	9
+Sini Et Balık Restaurant	İstanbul Cd. 32 34290, Küçükçekmece	2877212	4098991	1	9
+Küçükçekmece Sınav Anadolu Lisesi	Karanfil Sk. No:1, Küçükçekmece	2877480	4099600	10	9
+Sinema Akademi Oyunculuk Kursu	Alpay İzer Sokak 4B, Bakırköy	2887055	4099646	10	9
+Ziraat Bankası Sinanpaşa Şubesi	Cumhuriyet Cd No:10, Sinanpaşa	3024649	3874781	12	9
+Sinan Balcı Barber's Club	Kanuni Sultan Süleyman Bulvarı 1g, Çankaya	3271295	3986007	33	9
+Yapı Kredi Sincan Şubesi	Ankara Cd. No:15A, Sincan	3258107	3996207	12	9
+Sınav Koleji Doğu Kampüsü	Çavuşoğlu Sk. No:1, Kestel	2919788	4019888	10	9
+Sinanın Yeri Et Mangal	Aydınlı Mahallesi Aydınlı Yolu Caddesi &, Kovan Sk. No:7, Tuzla	2933577	4086996	1	9
+Eryaman Sınav Anadolu Lisesi	1414. Cd. NO:10/D, Etimesgut	3265638	3996761	10	4
+Farfara Kahvalti ve Sinirsiz Kanat	Şht. Hakan Turan Cd. No:28, Keçiören	3285815	3999996	2	9
+Mimar Sinan Ortaokulu Bekirdere	Turan Güneş Caddesi 355, İzmit	2995678	4077259	10	9
+Özel İbn-i Sina Hastanesi	7520. Sk. No:1, Osmaniye	3626276	3708105	5	4
+Sinop Doğa Apart Otel	Sarıgüzel Mevkii No:54/1, Sinop	3511740	4201063	4	9
+Garanti BBVA Sinop Şubesi	Sakarya Cd. No: 48, Sinop	3514650	4202599	12	9
+Sinop Fermest Restoran (S Çalıkuşu)	Kurtuluş Cd. No:27, Sinop	3514986	4202466	1	9
+Mimar Sinan Middle School	Üniversite Mahallesi Hastane cad. No:4, Farabi Hst. karşısı, Ortahisar	3976520	4099128	10	9
+Sinema Hotel Ordu Otel	Duz Mah. Ataturk Blv. Yıldırım Cd. No:134/A Merkez, Altınordu	3787816	4098669	4	9
+Mimar Sinan Güzel Sanatlar Üniversitesi	M, Meclis-i Mebusan Cd. No:24, Beyoğlu	2898849	4102964	11	9
+Çankaya İlkokulu 2/B Sınıfı	Şehit Ersan Caddesi 1, Çankaya	3286136	3989344	10	9
+Ziraat Bankası Mimar Sinan Çekmeköy	Mimar Sinan Cd. No:15C, Çekmeköy	2917562	4103280	12	9
+Giresun Mimar Sinan Anadolu Lisesi	158. Sk. No:23, Giresun	3832092	4091739	10	4
+Sinop Üniversitesi Gerze Meslek Yüksekokulu	Sinop Üniversitesi Gerze Meslek Yüksekokulu	3518382	4180783	11	9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+Mimar Sinan Güzel Sanatlar Anadolu Lisesi	Turistik Çamlıca Cd. No:25, Üsküdar	2906746	4102371	10	9
+Tekirdag Limani Veteriner Sinir Kontrol Noktasi Mudurlugu	Gazi Hasan Paşa Cd. No:114 Kat:1-4, Süleymanpaşa	2748728	4094336		9
+Diyarbakır İl Milli Eğitim Müdürlüğü E-Sınav Merkezi	Yaradanakul Cd. 6 A, Yenişehir	4021672	3790731		9
+Bursa Teknik Üniversitesi Mimar Sinan Yerleşkesi G Blok	Mimar Sinan Mah. Mimar Sinan Bulvarı, Eflak Cd. No:177, Yıldırım	2912976	4018940	11	9
+Sınav	486. Sk. No:9, Çankaya	3288002	3987780	10	4
+Sınav	Ayvalı Caddesi, Sancaktar Sokağı No:1, Keçiören	3282320	3997881	10	9
+Sinpaş	Demirtaş Cumhuriyet Caddesi 4, Osmangazi	2908778	4024549		9
+Sinek	52. Sokak, Artuklu	4074266	3731386	2	9
+Sini Restaurant	Yalı sokak (street) No;10 Dalyan, Ortaca	2863877	3683235	1	9
+Aksin Sinemaları	Dumlupınar Blv. Yanyolu 49/1, Kepez	3066445	3690725	25	9
+Sinemis Hotel	Çavuşköy (Adrasan Sahil) Kumluca	3046492	3631156	4	9
+Sınav Kurs	Evyapan Sk. No : 12, Bandırma	2797023	4035281	10	9
+Sınav Koleji	İzmir Yolu Cd No:388, Nilüfer	2890399	4021561	10	9
+Sına Tekstil	10007 Sokak No:7 Ulukent Sanayi Bölgesi, Menemen	2703122	3853991		9
+Vizyon Sinemaları	Torbalı Kipa	2735143	3818333	25	9
+Kuaför Sinan	Başıbüyük Yolu Caddesi 3, Maltepe	2912346	4096841	33	9
+Site Sinemaları	Köyaltı Mevkii Merkez Mh, Değirmenbahçe Cd. No:34, Bahçelievler	2881582	4101163	25	9
+Site Sinemalari	Çiçekli Vadi Cd. ArenaPark Alışveriş Merkezi No:1/S, Küçükçekmece	2879055	4105462		9
+Sinem Pastanesi	Necip Hablemitoğlu Cd. B Blok No 3, Nilüfer	2889887	4021602	33	9
+Sinanbey İlkokulu	Kız Mektep Sk. No:1, İnegöl	2951254	4007983	10	9
+Coffee Sinky	Hande Apartmanı No:63/A, Osmangazi	2903184	4020281	2	9
+CKM Sineması	Kültür Merkezi, Haldun Taner Sk. No:11, Kadıköy	2906486	4096753	25	9
+Mucco Sinyalteknik	C Blok Giyim Sanatkarları San. Sit No:122 D:2.Ada, Başakşehir	2880773	4107075		9
+Sinemasal House	Fener ve Balat Balat Mahallesi Yıldırım Caddesi No:128, Eyüp	2894863	4103190		9
+Moda Sinemasi	Gen. Asım Gündüz Caddesi 34/27, Kadıköy	2902843	4098703		9
+Sinan Lokantası	Yeni Çarşı Cd. No:80, Cizre	4218909	3732449	1	9
+Sina Clinic	Karadolap Mahallesi, Neşeli Sk. No: 14/A, Eyüpsultan	2892791	4107913	6	9
+Şinas Mutfak	Maden Mh. Kilyos Cd, Gediz Sk. No:3, Sarıyer	2904204	4118624	3	9
+Saraç Sineması	Gazi Kemal mh, 1306. Sk. No: 33 D:23, Isparta	3055637	3776078	25	9
+Avşar Sinema	Kule Cd. Kulesite Avm No:8, Selçuklu	3249324	3788953	25	9
+Sinema Anadolu	Yunus Emre Kampüsü, Tepebaşı	3050126	3979055	25	9
+Single Burger	Kemal Çelik apt, 64012. Sk. 5/A, Seyhan	3531791	3700104	3	9
+Sincan İlkokulu	Bilen Sokağı No:21, Sincan	3259848	3995315	10	9
+Sinasos Evleri	Yılmaz Sk. No:10, Ürgüp	3489853	3858217	4	9
+Sinpaş Altınoran	Galip Erdem Cd, Çankaya	3285550	3984780		9
+Sini Kebap	Güney Sk. No:2, Kocasinan	3551807	3873154	1	9
+Kafe Sinan	3305. Sk. No:8, Kocasinan	3547401	3874091	2	4
+Hotel Sinan	Alma Sokak 1, Altındağ	3285905	3995228	4	9
+Sınırsız Kanat	Filistin Cd. 43/A, Çankaya	3287263	3989713	1	9
+Sınal Otel	Cumhuriyet Cd. No: 46, İzmit	2992284	4076251	4	9
+Sini Sofram	Kazimkarabekir Mah, İlkadım	3632673	4126338	1	9
+Cinemas Sinemalari	İnönü Cd. No:112, Giresun	3837051	4090827	25	9
+Sinop Otogar	Korucuk Mah, Sinop	3508640	4200716	30	9
+Sinop Adliyesi	Hükümet Meydanı No:4, Sinop	3515099	4202676		9
+Sinema Lara	Kasımoğlu Çk. no:5, Ortahisar	3972780	4100483	25	9
+Sindoma halısaha	Hopa	4142822	4138631		4
+Sinasi Ilk Okulu	Fahri Korutürk Cd. No:85, Uzunköprü	2668641	4126372	10	9
+Edirne Buyuk Sinagogu	Dilaverbey Mah, Edirne	2655134	4167164	9	9
+Mimar Sinan İlkokulu	Burç Sk. No:7, Körfez	2975110	4076733	10	9
+Sindrella APART HOTEL	Ovacık Cd. No:85, Fethiye	2915096	3657290	4	9
+Sinyal Sürücü kursu	23. Sk. No:22, Salihli	2814107	3848524	10	4
+Sine Wedding Hall	2616. Sk. No:5, Kepez	3069033	3691518		4
+Serik Sinav Koleji	Belek Cd. 69/1, Serik	3108029	3690663	10	9
+Anamur Sınav Koleji	Alparslan Türkeş Blv. No:248, Anamur	3283118	3606775	10	9
+Serik Sınav Kurs	Atatürk Caddesi 254, Serik	3109687	3691566	10	9
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454618	3678193	33	9
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454824	3677350	33	9
+Mimar Sinan Cami	Emniyet Cd. No:62, Yıldırım	2912504	4018164	8	9
+Sınav Kurs Merkezi	Fahri Kayahan, Güngör Cd. No: 21, Yeşilyurt	3826542	3833606	10	9
+İbn-i Sina Ortaokulu	954. Sk. No:184, Konak	2714874	3841977	10	4
+Mimar Sinan Ortaokulu	1134. Sk. No:9, Konak	2716160	3841665	10	4
+Sini Ev Böreği	Arap Hasan Mh, İnönü Cd. No:199/E, Karabağlar	2711633	3840298	33	9
+Sinem Hanım Konağı	Fevzi Çakmak Mahallesi, Soylu Sk. No:32, Foça	2683690	3874079	4	9
+Dr. Sinan Akkurt	372/8. Sokak 48, Bornova	2721535	3844695	6	9
+Ege sini börek	No:, Okul Sk. No:39, Bornova	2725342	3844521	33	9
+Kumrucuibo mimar Sinan	Efekent Bulvarı 31C, Efeler	2780473	3785126	33	9
+Nazilli Belediye Sineması	Hürriyet Caddesi 180, Nazilli	2832474	3791693	25	9
+Sındırgı Devlet Hastanesi	Sındırgı	2817690	3924613		4
+Sındırgı Gölbaşı Balık	Sındırgı	2820465	3925437	1	4
+Sınav Koleji Bademli	Eski Mudanya Cd. No:6	2893148	4028403	10	9
+Muğla Sınav Koleji	15. Sk. NO: 7/1, Menteşe	2836209	3720556	10	4
+Sinop Mantı Evi	İhsaniye Mahallesi Ömür Sokak N:4A D:1, Nilüfer	2898191	4022152	1	9
+Kurtbaş Kasap since1990	2. Derman Cd. NO:65/A, Osmangazi	2906673	4024576	33	9
+Mimar Sinan COLLEGE	İnönü 2 Cd No:89, Büyükçekmece	2855602	4101175	10	9
+Sinan Erdem Dome	Ataköy Blv. No:14, Bahçelievler	2885395	4098840	24	9
+Midyeci Eşref ve Sinan	Piri Mehmet Paşa Mh. Atatürk Cd, Yoğurthane Sk. No:3, Silivri	2824368	4107426	1	9
+The Coffee Factory Sinanoba	Sinanoba Mahallesi, Mustafa Kemal Bulvarı, B Blok, No: 47G, Büyükçekmece	2854043	4099625	2	9
+Arnavutköy Sınav Koleji	Bayraktepe Sk. No:2, Arnavutköy	2873116	4119188	10	9
+Fatih Sınav Koleji	Şeyhülislam Sk. No:28/1, Fatih	2892928	4102252	10	9
+Sinan Pasha Tomb	Bileyciler Sk. No:57, Fatih	2896864	4100874	32	9
+Mimar Sinan Roof	Fetva Ykş. 34F, Fatih	2896420	4101736	1	9
+İBB Beyoğlu Sineması	İBB Beyoğlu Sineması, İstiklal Cd. Halep iş hanı No:62	2897920	4103436	25	9
+Sınav Kurs Üsküdar	Nuh Kuyusu No:, Nuhkuyusu Cd No:104, Üsküdar	2903509	4102045	10	9
+Sinem Düğün Salonu	ESENTEPE MAHALLESI 2396SK NO 7 KAT3 SINEM DÜĞÜN SALONU/YİĞİT PLAZA, Sultangazi	2888174	4110527		9
+Bayrampaşa Sınav Koleji	Abdi İpekçi Cd. No:82/1, Bayrampaşa	2891249	4104590	10	9
+Burdur Oscar Sinemalari	Prof. Dr. Metin Özata Sok. no:6, Burdur	3028723	3771709	25	9
+Kule Sini Restaurant	Musalla Bağları Mahallesi Kule Cad. Kule Plaza, D:37-39, Selçuklu	3249445	3788887	1	9
+Angora Sınav Koleji	Mutlukent Mah. Yıldızlı Cad, Angora Evleri NO:2, Çankaya	3271380	3987990	10	9
+Sinpaş İncek Green	Alacaatlı Cad, Çankaya	3271210	3983011	32	9
+Adana Sinema Müzesi	Seyhan Cd	3533198	3698846	21	9
+Sincan İlçe Müftülüğü	Melek Sk. No:31, Sincan	3258450	3996173		9
+VakıfBank Sincan Şubesi	Atatürk Mahallesi Onur Sokak No:17/A-B Sincan/Ankara	3258504	3996199	12	9
+Mimar Sinan İöo	Şht. Er Muharrem Taş Sk. No:31, Iğdır	4402369	3992011	10	9
+Sinop Tarihi Cezaevi	Sinop	3514359	4202529	32	4
+Çukurambar Sınav Okulları	1502. Sokak, Çankaya	3280437	3988916	11	9
+Acity cinevizyon sinemaları	ACity No:244, Yenimahalle	3276170	3994598	25	9
+Kırşehir Sınav Koleji	2434. Sokak No:13, Kırşehir	3415325	3917589	10	9
+Sinema Genel Müdürlüğü	Anafartalar Caddesi 67, Altındağ	3285981	3993839		9
+Gemlik Venüs sineması	Gemlik	2915646	4043030	25	4
+Sindoman Cafe and Restaurant	Gazipaşa Caddesi No71/A, Yalova	2926242	4065717	1	9
+Bahcede Sinek Cafe	Yılmaz Türk Cd. No:110, Adalar	2912996	4086139	2	9
+Karamürsel Sınav Koleji	Amiral Cd. No:312, Karamürsel	2957607	4068874	10	9
+Kurtköy Sınav Kurs	Yeşilırmak Cd. NO:2, Pendik	2930039	4091435	10	9
+Çekmeköy Sınav Koleji	Hoşbağ Sokak 2, Çekmeköy	2917564	4104759	10	9
+Sancaktepe Sınav Okulları	Termal Sk. No:5, Sancaktepe	2921299	4100984	10	9
+Batıkent Sınav Koleji	Turgut Özal Mahallesi 2209. Cad. 2297. Sk. No:1, Çakırlar /Batıkent, Yenimahalle	3270223	3999822	10	9
+Sincan Tıp Merkezi	Ayaş Cd. NO 34, Sincan	3258031	3996925	5	9
+Coffee 1919 Sincan	Ayaş Cd. no:13, Sincan	3257964	3996828	2	9
+Arasta Avm Sincan	Ayaş Caddesi 13, Sincan	3257844	3996862	19	9
+Habitat Sincap Cafe	Yedigöller Yolu, Merkeşler, Bolu	3174757	4094472	2	9
+Samsun Sincap Anaokulu	Dokuzpınar Sokak 1, Canik	3637066	4125998	10	9
+Samsun Sınav Koleji	899. Sk. NO:22, Atakum	3626176	4132828	10	4
+Erbaa SINAV Koleji	Kelkit Sokak 5, Erbaa	3656893	4067325	10	9
+Sinan Bey Konagi	Sinanbey Sk. No:14, Kastamonu	3377446	4137273	4	9
+Otel Sindoma Bartın	Kemerköprü Sokak 67, Bartın	3233757	4162851	4	9
+Grand Sinan Hotel	Atatürk Cd. No:6, Battalgazi	3832053	3834919	4	9
+SinopSis Resort Otel	Yalıboyu Mevkii No:2, Sinop	3509075	4196554	4	9
+Sinop Koru Otel	Küme Evleri, Korucuk Mh, Babacan Yolu, Sinop	3510957	4199931	4	9
+Esra'nın Mutfağı / Sinop	Okullar Cd. Valilk İş Geliştirme Merkezi 34/46 Kat:2 No:21, Sinop	3515722	4202848	1	9
+Sinop Harbour Otel	Ortayol Sk. No:19, Sinop	3514879	4202474	4	9
+Vitrin Club Sinop	Değirmen Sk. No:7, Sinop	3515029	4202461		9
+Sinop Çatı Cafe	Kıbrıs Caddesi 2, Sinop	3514961	4202489	2	9
+Sinop Türk Telekom	Yeni Mh Atatürk Cad No:33 Merkez/SİNOP	3515178	4202480	13	9
+Sinop Fatih Ilkokulu	Ahmet Muhip Dranas Caddesi 16, Sinop	3513212	4202142	10	9
+Bayburt Sınav Koleji	Kombina Cd. no:21, Bayburt	4025570	4023956	10	9
+PembeKöşk Sinemaları - Rize	ATATÜRK CAD. PAŞAKUYU MAH. ALİ METİN KAZANCI RİZE LİSESİ KARŞISI	4052980	4102367	25	9
+Bombus Sınav Merkezi	Haşıl, Şerif Efendi Cd. Karadayı İş Merkezi Kat:1 No:8, Yakutiye	4127115	3990350	10	9
+Sini Türk Mutfağı	Mng Avm, Terminal Cd, Yakutiye	4125068	3991252	1	9
+Sinir Pastanesi Golet Subesi	Gülsüm Hanım Apartmanı, Abdi İpekçi Cd, Edirne	2659297	4167160	33	9
+Serde-SİN Kahvalti & Mangal	Yalı Cd, Muratpaşa	3073890	3686908	1	9
+Lezzet-i Şinas Ev Yemekleri	Alaiye Cd, Alanya	3200909	3655104	1	9
+Rotana Erkek Kuaförü Sinan	Burhan Felek Cd. no 45, Akdeniz	3462081	3679883	33	9
+Mor Sincap Organizasyon ve Danışmanlık	Şht. İlhami Yılmaz Cd. No:19/A, Güzelbahçe	2686847	3834105		9
+Mavisehir Sinav Anadolu Lisesi	Flamingo Cd. No:93, Karşıyaka	2707137	3847750	10	9
+Edremit Sınav Kurs Merkezi	831. Sk No 5, Edremit	2702900	3958582	10	4
+Mimar Sinan İlköğretim Okulu	Mehmetpaşa Yokuşu Sokak 3, Fatih	2896239	4101767	10	9
+ÖSYM İzmir Sınav Koordinatörlüğü	1480. Sk. No:12, Konak	2714305	3843867		4
+Yenipazarlı Mimar Sinan Usta	Efekent Blv. NO:55/A, Efeler	2781612	3784966	1	9
+Sini Ev Böreği Baklava	Arda Sk. NO : 60, İzmit	2995994	4076368	2	9
+Ibni Sina Tip Merkezi	4012. Sk. No:53, Karabağlar	2713223	3837730		4
+Ödemiş Cine1Can Sinemaları	Atatürk Cd. No:3, Ödemiş	2797641	3822831	25	9
+Durasilli Mimar Sinan Ortaokulu	Salihli	2824028	3851268	10	4
+Ibni Sina Ilkogretim Okulu	5. Güler Sk. 16a, Osmangazi	2906804	4019201	10	9
+Özel Sinanoba Rüya Anaokulu	Kuşburnu Sk, Büyükçekmece	2852978	4100480	10	9
+Haznedar Sınav Kurs Merkezi	Bağcılar Cd. No:1, Güngören	2886752	4101036	10	9
+Sınav Özel Öğretim Kursu	Cengiz Topel Caddesi No:6/A, Çerkezköy	2800219	4127769	10	9
+Bakirkoy Sinav Anadolu Lisesi	İncirli Cd. No:20, Bakırköy	2887272	4098356	10	9
+Sultangazi Sınav Kurs Merkezi	Eski Edirne Asf. No: 577/5, Sultangazi	2886285	4109965	10	9
+Türvak Sinema-Tiyatro Müzesi	Yeni Çarşı Caddesi 24, Beyoğlu	2897769	4103262	21	9
+Sinpaş Yapı Tasarruf Sandığı	2. Ticari Yol No:36, Merkezefendi	2908688	3778511		9
+Sınav Koleji Anaokulu-Altunizade	Bayramağa Sokak 11, Üsküdar	2904183	4101909	10	9
+Adana İl Sınırı Nişantaşı	Mim Kemal Öke Cd. İkizler Apt. Bodrum Kat. No:14A, Şişli	2899115	4104897	1	9
+Sinanlı Halı Mobilya Ve Perde	Aziziye Cd. No:49 D:B, Karatay	3250168	3786792	33	9
+Tarihi Mimar Sinan Camii	Mimar Sinan Cd. No:24, Isparta	3055479	3776440	8	9
+Sinav Koleji Bozuyuk Subesi	803. Sk, Bozüyük	3005741	3990265	10	4
+Adana İl Sınırı Ocakbaşı	2467. Sk. No: 1B, Çankaya	3269263	3990124	1	4
+Bolu mangal evi Sincann	Sıra Sk. 3 A, Sincan	3258572	3996058	1	9
+Gratis Sincan Onur Caddesi	Onur Cd No:9/A A Blok, Sincan	3258534	3996260	33	9
+Hanzade Künefe Sincan Şube	Oğuz Yılmaz Cd. No:86, Sincan	3258066	3995404	33	9
+Elvankent Sınav Koleji Anaokulu	Şehit Celal İşen Caddesi 12, Etimesgut	3261079	3995343	10	9
+Sinasos Palace Cave Hotel	Manastır Sokak 14, Ürgüp	3489540	3858115	4	9
+FAMEO Caffè, sinonimo di fratellanza	1597. Cd. No:3 D:3, Çankaya	3275708	3988319	2	4
+Aura Vip Sinema Tunalı	mahhallesi, Bestekar Cd 74/5, Çankaya	3285957	3990766	25	9
+Ibn Sina Secondary School	34944, Gündoğdu Sokağı, Tuzla	2929928	4084138	10	9
+Sinop Sofrası Halime Şahin	Prof. Dr. Necmettin Erbakan Cd No: 8 D:B, Ataşehir	2911696	4096987	1	9
+Adana İl Sınırı Ataşehir	Barbaros Mah. Ihlamur Bulvarı No: 3, İç Kapı: No:242, Ataşehir	2910443	4099154	1	9
+Tuzla Mimar Sinan Ilkokul	Mimar Sinan Mahallesi Muhtarlığı, Kalyon Sokak 50, Tuzla	2936273	4083864	10	9
+Sıncan Termal Aqua Park	Çatalca Sokağı NO65, Sincan	3258247	3997636	24	9
+Big Baker SİNcan Arasta	Ayaş Cd. NO:13 CR, Sincan	3257914	3996762	3	9
+Keçiören Sınav Anadolu Lisesi	57. Sokak 28, Keçiören	3287569	3997509	10	9
+Cekmekoy Sinav Kurs Dershane	Refah Sk. No:9, Çekmeköy	2918756	4101483	10	9
+Sinop Atatürk Devlet Hastanesi	Otopark, Sinop Erfelek Yolu	3507773	4200475	5	9
+Sinop Erfelek Selbeyi Köyü	Selbeyi, Sinop	3488565	4194159	4	9
+Sinop Meteoroloji İstasyon Müdürlüğü	Meteoroloji Sk. No:41, Sinop	3515454	4202969		9
+Loca Butik Hotel Sinop	Enverbahadir Cad 217 Sok, Sinop	3518823	4201894	4	9
+Ziraat Bankası Sinop Şubesi	Meydankapı Mahallesi Kurtuluş Caddesi No: 10 / 1 57000 Sinop	3514919	4202461	12	9
+Trabzon Mimar Sinan Ortaokulu	Hastane Caddesi 8, Ortahisar	3976981	4098891	10	9
+Vural Sineması Nejat Uygur Sahnesi	Vural Pasajı, Cumhuriyet Alanı, Ayvalık	2669242	3931832	25	9
+Mimar Sinan Kongre Ve Sergi Merkezi	HALİDE EDİP CADDESİ, Kepez	3067615	3691729		9
+Anamur -Ortaköy Hidayet Sinanoğlu Ortaokulu	Ortaköy Mh. Ortaköy Cd. Anamur/mersin	3279467	3604903	10	9
+Anamur -Ortaköy Hidayet Sinanoğlu Ortaokulu	Ortaköy Mh. Ortaköy Cd. Anamur/mersin	3278175	3604903	10	9
+Mimar Sinan Kapalı Spor Salonu	No:, Ünal Özgödek Blv. No:16, Efeler	2781487	3785691	24	9
+Op. Dr. Cem Berkay SINACI	Bağdat Cad. No:306/4, Kadıköy	2906730	4096716		9
+Op. Dr. Sinem Albayrak Kaya	Zeynel Bey Is Merkezi Kat:3 59100 Tekirdag TR, Hüseyin Pehlivan Cd, Süleymanpaşa	2751204	4097762	6	9
+Corlu Mimar Sinan Anadolu Lisesi	Bülent Ecevit Blv. No:37/C, Çorlu	2783473	4114110	10	9
+Mimar Sinan Guzel Sanatlar Lisesi	Mamak	3297781	3989850	10	4
+ERD Alüminyum Duşakabin ve Sineklik Sistemleri	Şıngır Sk. no:18, Odunpazarı	3053160	3977277	33	9
+Pamuk center düğün salonları Sincan	Pazar Sokak 5, Sincan	3259830	3996290		9
+Bursa Sınav Koleji İnegöl Kampüsü	Mahallesi, Ertuğrul Gazi, Nurhan Sk. no 4, İnegöl	2949265	4009007	10	9
+Istanbul Ibni Sina Tıp Merkezi	Merkez Mh, Talat Bey Sok. No:28/B, Maltepe	2911335	4094789	5	9
+Sincan Fatih Anadolu Lisesi (SFAL)	Akça Caddesi 6, Sincan	3258275	3999358	10	9
+Mimar Sinan İmam ve Hatip Ortaokulu	Ulubatlı Hasan Cd, Çekmeköy	2918140	4102513	10	9
+Turyap Çekmeköy Mimar Sinan Temsilciliği	Mimar Sinan Cd. No:69 Daire:5, Çekmeköy	2918110	4103200		9
+Imam Ibn Sina Secondary School	Çakar Sk. No:37, 41050, İzmit	2995361	4076878	10	9
+Sinek Cayı Aile Cay Bahcesi	Çüngüş Caddesi 6, Çermik	3945486	3817267	2	9
+İstanbul Koleji Anaokulu - Sinop Anaokulu	Korucuk Mh. Yolu Saraç Küme Evleri No: 29, Sinop	3510845	4201448	10	9
+vodafone coruh iletisim-sinan ARSLAN	PTT Cd. no:10, Borçka	4167780	4136322	33	9
+Mimar Sinan Mesleki ve Teknik Anadolu Lisesi	2. Meral Sk. No:3, Yıldırım	2912634	4018174	10	9
+Emlak Konut Mimar Sinan Anadolu Lisesi	Şükran Cd. No:1, Büyükçekmece	2853796	4099886	10	9
+Yaman A Sınıfı Cerrahi Tıp Merkezi	Atatürk Cd. No:45, Bağcılar	2882945	4102746		9
+MEB Mimar Sinan Mezunlari Resim Kursu	İstanbul Cd. No: 107, Bakırköy	2888304	4097942	10	9
+Kocasaban Sınai ve Tibbi Gazlar Teknik Hırdavat	625. Sk. No:13/A, Afyonkarahisar	3055341	3875034	33	4
+Sincan Kız Anadolu İmam Hatip Lisesi	Yavuz Sk. No:108, Sincan	3259234	3995641	10	9
+Ziraat Bankası Saraycık-Sincan/Ankara Şubesi	Pınarbaşı Mahallesi Vatan Caddesi No: 70 B 06930 Sincan Ankara	3257733	3995321	12	9
+Yükselen Yeni Nesil Sınav ve Destek Merkezi	Kenan Evren Bulvarı, 78032. Sk. No:12, Çukurova	3530714	3703384	10	9
+Istanbul Erenkoy Ruh Ve Sinir Hastaliklari Hastanesi	Sinan Ercan Cd. No:23, Kadıköy	2908879	4097366	5	9
+Mimar Sinan İmam Hatip Ortaokulu Çekmeköy	ÇEKMEKÖY, Ümraniye	2917495	4103545	10	9
+Ziraat Bankası Fatih-Sincan/Ankara Şubesi	Ulubatlı Hasan Mahallesi Gazi Mustafa Kemal Bulvari No: 30 / 7 06933, Ankara	3259527	3999007	12	9
+Keçiören Özel Sınav Anaokulu, İlkokul, Ortaokul	57. Sk. No:5, Keçiören	3287168	3997755	10	4
+Etken Eğitim Kurumları (Sınavlara Hazırlık-Yahyakaptan)	Gazi Mustafa Kemal Blv. No:148 D:13, İzmit	2996610	4076762	10	9
+Doç. Dr. Özgür Akşan / Beyin ve Sinir Cerrahisi	Ziya Gökalp Bulvarı 28, Konak	2714793	3843254	6	9
+Bornova Mimar Sinan Mesleki ve Teknik Anadolu Lisesi	Bornova Mimar Sinan Anadolu Teknik ve Endüstri Meslek Lisesi	2720711	3842573	10	9
+Simav Ibn-i Sina Mesleki ve Teknik Anadolu Lisesi	Hisarardı Mahallesi Hisarardı 1 Sokak No : 2 İç Kapı : 2, Simav	2896827	3908695	10	9
+Mimar Sinan Guzel Sanatlar Universitesi Bomonti Yerleskesi	Silahşör Cd. No: 71, Şişli	2898011	4105777	10	9
+Sınav	Lizbon Cd. No/27, Çankaya	3282348	3989091	10	9
+Sınav	Hacı Ziya Habiboğlu Cd. No:34, Vakfıkebir	3927900	4104588	10	9
+Sinpaş	Yenidoğan Sokak 36, Beşiktaş	2900853	4105579		9
+Siniborekankara	201. Cadde 8, Yenimahalle	3276354	3994664	33	9
+Sinemis Hotel	Adrasan Mah. 242 Sok. No:1 Kumluca, Muratpaşa	3068130	3689556	4	9
+Sınav Kurs	İstasyon Cd. Yeşil Sitesi No:57/4 A blok K:1 D:2, Lüleburgaz	2735387	4139837	10	9
+Sina Pırlanta	Şerefefendi Sok. No:59, Fatih	2897152	4101045	33	9
+Hotel Sinatra	Turizm Blv, Kemer	3056391	3655610	4	9
+Sınav Koleji	Aspendos Blv. No:164, Muratpaşa	3075531	3689340	10	9
+Sınav Koleji	Akasyalar Caddesi 9-11, Mustafakemalpaşa	2837612	4003553	10	9
+Sinan Iletisim	Çankaya mahallesi istiklal caddesi kırmızı lacivert, işhanı NO:22, Akdeniz	3462741	3679869	33	9
+Sinan Ortaokulu	6068. Sk. No:2, Akdeniz	3464861	3682146	10	4
+Sinci reklam	137. Cd. No:80, Akdeniz	3464501	3681084		4
+Sinan Ticaret	İmtaş park işhanı, Tekin Sk. no.4, Kocasinan	3548515	3872400	33	9
+Sincer Otel	Kadınlar Denizi Cd. No:23, Kuşadası	2724697	3785015	4	9
+Sinergy Kuaför	İzmir Cd. No:14 D:1, Şehzadeler	2742865	3861269	33	9
+Sındırgı Belediyesi	Atatürk Cd. No:34, Sındırgı	2817503	3923835		9
+Siner Büfe	Öğretmenler Sk. No:3, Menteşe	2836212	3721101	17	9
+Avsar Sinemalari	Mareşal Fevzi Çakmak Bulvarı Sanko Park AVM No:28 S345, Şahinbey	3736099	3706330	25	9
+Sinopia Mantı	Bağdat Caddesi 168, Kadıköy	2904400	4097424	1	9
+Altın Sini	İnönü Cad. 27/A, Osmangazi	2907567	4019748	33	9
+Sinem Kuaför	Sehit Teğmen Yavuzer Cad Arca Ismerkezi, Çorlu	2779970	4116089	33	9
+Sinyor Hairdresser	Bayram Yeri Sk. No:28, Beyoğlu	2896897	4103514	33	9
+Alkazar Sineması	İstiklal Cd. No:179, Beyoğlu	2898022	4103465	25	9
+Sinan Patisserie	Mimar Sinan Cd No:34c, Gaziosmanpaşa	2888820	4107502	33	9
+Sinavkurs Mecidiyekoy	Kervan Geçmez Sk. No: 12, Şişli	2899567	4106758	10	9
+SİNPA AVM	Yukarı mahalle Atatürk caddesi, Keçiborlu	3030413	3794733	19	9
+Sinan Kompresör	34. Sk. NO:12, Kütahya	2997741	3943460		4
+Sincan Kaymakamlığı	155. Cadde, Sincan	3261583	3994902		9
+Mustafapaşa Sinasos	Lokal Sinasos, Muhtar Ekrem Karagöz Sokak 15A, Ürgüp	3489671	3858390		9
+Kavaklıdere Sineması	Tunalı Hilmi Cd. No:105 D:A, Çankaya	3286057	3990479	25	9
+Milfit2 Sinandede	13. Cami Sk. 1/37, Yıldırım	2908539	4018556	24	9
+Büyük Sinema	Lise Cd. No:6, Yozgat	3480872	3982213	25	9
+Sinbadمطعم سندباد	Ziya Ül-Hak Caddesi 2, Sultanbeyli	2927117	4096525	1	9
+Sinpaş liva	Sinpaş Liva Turkuaz, Polenez Caddesi 11, Sultanbeyli	2925832	4098293	32	9
+SincanSüha Eczanesi	Ulubatlı Hasan Mh. Candan Sk.1/2 Pk:06932 FATİH, Sincan	3259426	3999205	7	9
+Sincan Aquapark	Çatalca Sokak 59, Sincan	3258252	3997649	24	9
+Sincan Tercüme	1. OSB. Ahi Evran Mah. ASO Bulvarı Sinova İş Merkezi Kat:1 No:4/52, Sincan	3255643	3998430		9
+Sinem Karakaş	Arda Sk. No:38, İzmit	2996004	4076478	33	9
+Sinan Enerji	Hesna Sunter Sk. No:15, Adapazarı	3040616	4078036	33	9
+Sinek Garaj	135025 nolu sok No:126A TİC, Şahinbey	3738760	3699395	27	9
+Sincik Belediyesi	Belediye Caddesi 6, Ermenek	3862014	3802795		9
+Sîn Cafe	249. Sk. No:9, Kayapınar	4018084	3794357	2	4
+Sinop Beton	Ayancık	3458065	4192854		4
+Sinop Belediyesi	Sinop Belediye Başkanlığı	3515117	4202541		9
+Acente Sinop	Kurtuluş Cd. No2, Sinop	3514853	4202436	2	9
+Sina Cafe	Bitlis	4212493	3842295	2	4
+CinePlus Sinemaları	Serhat mahallesi Cumhuriyet Caddesi vali sokak yörük alışveriş, İpekyolu	4339385	3849583	25	9
+Sinan Erkek Kuaförü	Karakeçili Cd. No:69, Keçiören	3280606	4000036	33	9
+Sincerity Apart Hotel	No:54, Şht. Ahmet Benler Cd. No:54, Marmaris	2824327	3684972	4	9
+Mimar Sinan Ilkokulu	Sazlı Sok, Kömürcü Yolu Cd, Küçükçekmece	2878424	4102367	10	9
+Sinyal Surucu Kursu	Tonguç Cd. Yapan Apt D:24/ 1, Muratpaşa	3069135	3689419	10	9
+Şeyh Sinan Camii	Çaybaşı Mahallesi Muratpaşa/Antalya	3071893	3688691	8	9
+Didim Sınav Liseleri	827. Sk. No:13, Didim	2726742	3737252	10	4
+Mimar Sinan Ortaokulu	139. Sk. No:3, Atakum	3628054	4133165	10	4
+Aliağa Sınav Koleji	Huzur Cd. No:3, Aliağa	2695658	3878398	10	9
+Milas Sınav Koleji	Beçin Mah. Karayolları Bulvarı no:37, Milas	2779097	3727709	10	9
+Kumrucuibo mimar Sinan	Efekent Bulvarı 31, Efeler	2781633	3785113	33	9
+Sinem Uçar Optik	Saraçoğlu Cd. NO:33/B, Ödemiş	2797571	3823092	33	9
+Sinço pizza cafe	323. Sokak 19B, Nilüfer	2891644	4022466	1	9
+Sinço pizza cafe	323. Sokak 19B, Nilüfer	2894841	4019581	1	9
+Kırklareli Sınav Kurs	Yayla Cd. No:20, Kırklareli	2722400	4173644	10	9
+Sinax Sineklik Sistemleri	Dersankoop Sanayi Sitesi S-1 D Blok No:201, Başakşehir	2879081	4108398	20	9
+Pirincci Sinan Cami	Yedi Emirler Sk. 53/A, Fatih	2894566	4102225	8	9
+Katip Sinan Mosque	Çoban Çavuş Sok. No:8, Fatih	2896072	4100784	8	9
+Mimar Sinan Türbesi	Mimar Sinan Cd. No:52, Fatih	2896384	4101728	32	9
+Dr. Sinem Demircan	Tekin Sokak 8, Kadıköy	2904418	4100547	6	9
+Sinerji Bilgisayar - Sinerji.gen.tr	Kısıklı Caddesi 35/2B, Üsküdar	2903943	4102468	33	9
+Şair Şinasi İlkokulu	Piri Reis Sk. No:29, Bayrampaşa	2888927	4106577	10	9
+Dt. Şinasi Eryürek	Kadırgalar Caddesi 8, Şişli	2899187	4104889	6	9
+Sinefekt Post Production	Lotus World, Ambarlıdere Yolu Sokak 6, Beşiktaş	2902494	4105894	25	9
+Sinerji Kitabevi Denizli	Çaybaşı Cd. Kültür sitesi No:91/A, Merkezefendi	2908375	3776945	33	9
+Sinanpasa Devlet Hastanesi	"Asımkocakıyık Cad,, Sinanpaşa , Sincanlı"	3023440	3874220	6	9
+Premıum Sigorta Sincan	Malazgirt Sokak 14/a, Sincan	3257100	3995396		9
+DenizBank Sincan Şubesi	Ankara Cd. No:32, Sincan	3257969	3996337	12	9
+Simitçi Dünyası Sincan	Vatan Cd. 6/128, Sincan	3257980	3996440	33	9
+Sincan Bilgisayar Kursu	Ankara Caddesi 16, Sincan	3257955	3996422		9
+Şekerbank Sincan Şubesi	Ankara Cd. No:18, Sincan	3257951	3996417	12	9
+Elitkuaförgüzelliksalonu sincan/ankara	Lale Caddesi 14, Sincan	3258284	3996328	33	9
+Mimar Sinan İöo	Kazım Başer Cd. No:100, Yüreğir	3534757	3699647	10	9
+Alfa Optik Sincan	Ahi Mesut Blv No:214/A, Sincan	3258606	3995035	33	9
+Sincan İmkb Ortaokulu	Soysal Sk. No:15, Sincan	3259181	3994639	10	9
+İbni Sina Hastanesi	Nuh Naci Yazgan Cd. No:3, Melikgazi	3549277	3871868	5	9
+Sinan Chef Dönerium	Mevlana Cd. No:27, Talas	3554486	3869046	1	9
+Sinav Koleji Anaokulu	1424. Cd. No:26, Çankaya	3280688	3990063	10	4
+Öveçler Sınav Koleji	Kabil Cd. No:2, Çankaya	3282918	3989421	10	9
+Sinpaş Marina Ankara	İlkbahar Mahallesi Galip Erdem Caddesi, (MSB Lojmanları Arkası), Ankara	3285385	3985410		9
+Ankara Musevi Sinagogu	Birlik Sk. No:1, Altındağ	3286048	3993549	9	9
+Sınav Anadolu Lisesi	Ihlamurkuyu Mah, Malazgirt Cd No:5, Ümraniye	2913194	4101954	10	9
+Bursa Inegol Sinanbey	Sinanbey mah yenişehir cd, İnegöl	2951258	4008129	1	9
+Çiğköfteci Sinanın Yeri	Yeni Bağdat Cd. No:371/c, Gebze	2941130	4079548	1	9
+Sinan Aydın Academy	Bulgurlu Mah. Gürpınar Caddesi Gürpınar Sitesi F5 Blok, No:18E, Üsküdar	2907557	4101811	24	9
+Maltepe Sinav Koleji	Pamukkale Sk. No:20, Kartal	2918520	4092052	10	9
+SINAV KURS Sultanbeyli	Fatih Blv. No:167 Kat:1-2-3-4, Sultanbeyli	2926857	4096682	10	9
+Sınav Akademi Ümraniye	Alemdağ Caddesi 188, Ümraniye	2909951	4102507	10	9
+Ford - Başer Sincan	Sincan Ayaş Yol No: 199, Plevne	3259638	3997353	33	9
+Elvankent Sınav Koleji	Selimiye Cd, Sincan	3260578	3996578	10	9
+Akyazi Singapur Evleri	Fatih Mahallesi, Akyazı	3061360	4068342		9
+Sincan Arçelik Servisi	Eda Sokak 6A, Sincan	3258109	3997283	33	9
+Gimsa Sincan Merkez	İstasyon Mh. Ayaş Cd. No:8 Sincan/ANKARA	3258041	3996689	13	9
+Etlik Sınav Kurs	İncirli, ETLİK, Yunus Emre Cd, Melike Sokağı No:2, Keçiören	3284298	3997413	10	9
+Sinerji Kitabevi Çubuk	Stad Cd. No:33, Çubuk	3302762	4023259	33	9
+Pursaklar Sınav Koleji	Abacı Sk. No: 2/1, Pursaklar	3291473	4005394	10	9
+GKM Karasu Sinemaları	Ankara Caddesi 251C, Karasu	3073707	4108830	25	9
+Erbaa Aile Sineması	İsmet Paşa Mah, Erbaa	3656781	4067120	25	9
+Sivas Sınav Koleji	Sultanşehir Bulvarı 100, Sivas	3705696	3975401	10	9
+Gazikent E-Sınav Merkezi	6041. Cd. No:51, Şehitkamil	3743079	3709631		4
+Kızıltepe Sınav Koleji	1034 Sk No:5, Kızıltepe	4061526	3720439	10	4
+Sinop Ormantepe Köyü	Ormantepe	3483897	4174640		4
+Sinop Ormantepe Köyü	Ormantepe	3484224	4174068		4
+Sinop PAŞA Tabyalari	Sinop	3517979	4201690	32	4
+Pervane Kahvecibaba Sinop	Meydankapı mahallesi pervane medresesi, Sinop	3514807	4202710	2	9
+Sinop Hükümet Konağı	Hükümet Meydanı 4, Sinop	3515190	4202688		9
+Sahaf Kitap Sinop	Dolma Sk. no:2, Sinop	3514731	4202576	33	9
+Sinop Balık Izgara	Bülent Ecevit Caddesi 4, Sinop	3514999	4202394	1	9
+Sinop Orman Kampı	Plaj Yolu 1-1, Sinop	3513652	4202188		9
+Batman Sınav Koleji	Batman	4113657	3794645	10	4
+Trabzon Sınav Koleji	Hasan Turfanda Cad No:32, Ortahisar	3973289	4097541	10	9
+Sindy Beauty Center	Maraş Caddesi Meydan Hamam Sokak Doktorlar İş Hanı, Kat:1 No:22, Ortahisar	3972927	4100525	33	9
+Şato Köfte Sinan	Yıldızlı-Merkez Mah Sahil Yolu Cad., yıldızlı TOKİ Konutları yanı 15/A, Akçaabat	3960844	4099021	1	9

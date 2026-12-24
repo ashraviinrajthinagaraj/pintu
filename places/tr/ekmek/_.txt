@@ -1,0 +1,401 @@
+#2_26_38 2_26_40 2_39_40 2_27_41 2_28_39 2_29_40 2_28_38 2_26_41 2_27_39 2_27_40 2_29_41 2_34_39 2_34_36 2_27_38 2_36_39 2_43_40 2_30_40 2_39_41 2_31_37 2_33_39 2_32_39 2_32_41 2_36_36 2_29_37 2_28_41 2_25_40 2_36_41 2_38_40 2_28_37 2_26_39 2_27_37 2_30_39 2_30_36 2_28_40 2_36_40 2_41_39 2_28_36 2_27_36 2_29_36 2_35_38 2_31_40 2_33_40 2_40_39 2_29_39 2_31_36 2_37_41 2_32_36 2_36_37 2_33_36 2_32_40 2_35_37 2_40_38 2_35_36 2_34_40 2_29_38 2_31_38 2_32_38 2_40_37 2_35_40 2_30_38 2_35_41 2_30_37 2_40_41 2_34_38 2_32_37 2_33_37 2_39_39 2_42_41 2_31_41 2_34_37 2_31_39 2_33_38 2_30_41 2_33_41 2_37_40 2_34_41 2_37_36 2_38_37 2_36_38 2_37_37 2_37_39 2_37_38 2_38_38 2_39_38 2_39_37 2_41_37 2_35_42 2_38_41 2_40_40 2_41_41 2_41_38 2_42_38 2_42_37 2_43_39 2_44_39 2_43_38 2_42_40
+Rustik Ekmek	Geriş mahallesi Şeyhul İslam Ömer Lütfü Caddesi No:111-2 İç kapı no:1, Bodrum	2727910	3709843	1	9
+Balik Ekmek	Osmangazi	2905653	4018861	1	4
+Kazdal Ekmek	Eski Edirne Asf. No:980, Sultangazi	2883399	4113327	33	9
+Karacilar Balık Ekmek	Ertuğrul Mahallesi, Unnamed Road, Süleymanpaşa	2751637	4097528	1	9
+Boran Etli Ekmek	ZİYA GÖKALP MAH. ATATÜRK CADDESİ, Dolapdere Sanayi Sitesi GİRİŞİ, Başakşehir	2880918	4107598	1	9
+Mevlana Etli Ekmek	Bayar Cd. No:42, Kadıköy	2909498	4097345	1	9
+Ocakbaşı Etli Ekmek	Yeni Sille Cd. no:40, Selçuklu	3247146	3789775	1	9
+Altın Ekmek Patısserıe	Karadeniz Cd. No:4, Canik	3634425	4127367	33	9
+Memiş Etli Ekmek	Belediye Caddesi 1, Daday	3346416	4147652	1	9
+Konyalı Etli Ekmek Marmaris	48. Sk. No:6, Marmaris	2827192	3685578	1	4
+Konyali Kardesler Etli Ekmek	Atatürk Blv, Odunpazarı	3050355	3976451	1	9
+Vatan Pasta Cafe & Ekmek	Vatan Cd. No:50, Tuzla	2930524	4082949	33	9
+Konyalı Etli Ekmek Fırın Kebabı	Çetek Sk. No: 2, Bolu	3161107	4073658	1	9
+Fatsalı Temel Reis Balık Ekmek Ve Balık Restaurant	Sahil Cad No: 422/A, Fatsa	3750177	4103048	1	9
+Ekmekçi	Şht. Hikmet Alp Cd. No:36, Maltepe	2912267	4093479	33	9
+Dörtler Ekmek	Reha Midilli Cd. NO:18, Foça	2675480	3866704	33	9
+Ekmek Teknesi	Çan	2705301	4003091	2	4
+Ekmek Teknesi	İcadiye Cd. No:17, Üsküdar	2902992	4103585	1	9
+Ekmek Teknesi	Müftülük Cd, Kırşehir	3416156	3914734	1	9
+Antalya Ekmek	2059. Sokak 11, Muratpaşa	3077599	3685227	33	9
+Ekmek Konağı	1754. Sk. No:3, Yenişehir	3460074	3679183	33	4
+Çakabey Ekmek	Atatürk Cd, Selçuk	2737053	3795164	33	9
+Yarım Ekmek	454. Sk. No. 6 D:C, Bornova	2721952	3846806	3	4
+Ekmek Sarayı	Küpçüler Cd. No:1, Erenler	3041341	4076205	33	9
+Kabacam Ekmek	Mahallesi, Cumhuriyet Cd. 9/B, Milas	2778072	3731266	33	9
+Ekmekçioğlu Lokantası	1. Sk. No:67, Kula	2864547	3854610	1	4
+Park Ekmek	1. Özgen Sk. No:11, Osmangazi	2905082	4019116	3	9
+Çıtır Ekmek	Mustafa Kemal Aykurt Cd. No:17, Merkezefendi	2905832	3774992	33	9
+Ekmekiçi Köftecisi	Kemal Atatürk Cd. No:1051, Büyükçekmece	2857866	4102001	1	9
+Güvenler Ekmek	Yayla Cd, Arnavutköy	2872112	4121124		9
+Reyhanoğlu Ekmek	Mehmet Alpay Sok. No:46, Zeytinburnu	2890789	4099307	33	9
+Omur Ekmek	Çimen Sk. No:10, Üsküdar	2907478	4100809	33	9
+Doner Ekmek	Yalbı Sk. No:13, Odunpazarı	3051827	3977504	3	9
+Hotel Ekmekçiler	Ağacık Çeşme Sk. No:3, Tosya	3403956	4101643	4	9
+Konyalim Etli Ekmek	Hükümet Cd. No: 17, Bozüyük	3003632	3990653	1	9
+Konyalim Etli Ekmek	Bağdat Cad. No:68/B, Maltepe	2910233	4095110	1	9
+Yıldız Ekmek Fırını	Kerim Kaptanlar Cd, Alanya	3200544	3654694	33	9
+Buluklu Ekmek Fabrikasi	Akbelen Blv, Toroslar	3458961	3683401	33	9
+Kale Pasta ve Ekmek	297. Sk. no:6, Bornova	2718309	3844276	33	4
+Bodrum Balık Ekmek	Belediye Meydanı No:10, Bodrum	2742959	3703485	1	9
+Kumbalı Balık Ekmek	1021. Cd, Didim	2743184	3738727	1	4
+Ayyavuz Pırlanta Ekmek	Zahire Pazarı Cd. No:18/A, Sarayköy	2892230	3792525	33	9
+Konak Ekmek Fırını	Kocakonak Mah, Sındırgı	2815983	3923718	33	9
+Nurettin Ekmekçioğlu İlkokulu	Gündoğdu-turgut Mh., Kazım Karabekir Caddesi, Bezirgan Sokak, No:1, Süleymanpaşa	2752547	4098470	10	9
+Istanbul Halk Ekmek	Savaklar Caddesi 3, Eyüpsultan	2893770	4103378	33	9
+Fırıncı Ekmek Fırını	Başkomutan Cd No:53, Silivri	2824605	4107413	33	9
+Ekmekcim Unlu Mamulleri	Uzunkum Caddesi 55A, Zonguldak	3180441	4147298	33	9
+Mevlana Etli Ekmek	Akşemsettin Cd. Aslı Bahçe Sitesi 4/5 No:56, Kartal	2921668	4093405	1	9
+Mevlana Etli Ekmek	Tevfik Bey Cd. 23/A, Bilecik	2997907	4014465	1	9
+Havzan Etli Ekmek	Telgrafçı Hamdi Bey Cd. No:8/A, Selçuklu	3249696	3788706	1	9
+Cemo Etli Ekmek	Piyale Sokak 1, Meram	3244570	3786226	1	9
+Fatih Etli Ekmek	Selçuklu Caddesi 5	3251362	3794163	1	9
+Fishy balık ekmek	Vural Sk. No:19, Tepebaşı	3051578	3977861	1	9
+Anatolia Etli Ekmek	Osmanlı Cd. 3/D, Selçuklu	3252325	3801042	1	9
+Kardeşler Etli Ekmek	Suskun Sk, Sultanhanı	3354973	3824708	1	9
+Sivasli'm Etli Ekmek	Abdi İpekçi Cd. No:196, Pendik	2928650	4088458	1	9
+Ekşioğlu Ekmek Fırını	166, Kandıra Kefken Yolu	3022769	4116997	33	9
+Bugdayım Ekmek Pasta	Mektep Caddesi 37A, Maltepe	2911203	4095025	33	9
+Çamlık Ekmek Fırını	Atatürk Cd. No:45, Maltepe	2914397	4094225	33	9
+42 Etli Ekmek	Aşıroğlu Cd. No: 121/A, Darıca	2937472	4079261	1	9
+Numune Ekmek Pasta	Muzaffer Işın Cd. No:38, Bolu	3159637	4073488	33	9
+Kozanlar Kandirali Ekmekci	Adnan Menderes Blv. No:142, İzmit	2995462	4077191	33	9
+Kersendüz Ekmek ve Sağlık	Kıvılcım Sk. No: 15/A, Düzce	3116368	4084877	33	9
+Sekizler Ekmek Fırını	82079. Cd. No:26, Şehitkamil	3737259	3709028	33	4
+İnebolu Ekmek Teknesi	Karagülle Caddesi, İnebolu	3376035	4197752	1	9
+Sahin Ekmek Firini	Kabacakuz Sk. No:6, Giresun	3837392	4090929	33	9
+Unsal Ekmek Fırını	Fatih Cd. No:32A, Ortahisar	3969679	4100010	33	9
+Otogar Ekmek Fırını	329. Sk, Altınordu	3789281	4097832	33	4
+Can Büfe Balık Ekmek	Mithatpaşa Cd. No:111, Urla	2677186	3836326	1	9
+Burçak Ekmek Unlu Mamülleri	25, Kasımpaşa-Beyoğlu, Kulaksız Cd	2896524	4103535	33	9
+Miray Pastanesi Ve ekmek fırını	Aktaş-2 ap, Uncalı Cd, Konyaaltı	3062795	3689483	33	9
+Totoş Ekmek ve Unlu Mamülleri	1488. Sokak 16, Muratpaşa	3073348	3686260	33	9
+Onur Ekmek Çarşı Şube	Hükümet Cd. NO 3, Menderes	2713328	3825175	33	9
+Kadıoğlu Ekmek Ve Unlu Mamulleri	Saim Çıkrıkçı Cd. No:226, Karabağlar	2711814	3839051	33	9
+Babayigit Ekmek ve Unlu Mamuller	6, Altı Eylül Cd. No:12, Gömeç	2684044	3939072	33	9
+Beksan Kemer Ekmek Firini	2783. Cd. No:36 B, Burhaniye	2696693	3950725	33	4
+Ekmek Teknesi Kokoreç & Izgara	1593/4. Sokak, Bayraklı	2718114	3845611	1	9
+Has Ekmek ve Unlu Mamuller	5351/1. Sk. No:56, Bornova	2720077	3844039	33	4
+Balıkesir Köftesi Ekmek Arası	Yeni Sanayi Sitesi 4.Kapı, Karesi	2793228	3967649	3	9
+Mysa Pasta Cafe Ekmek	Şht. Bedir Karabıyık Cd. No:29, Bandırma	2794472	4034363	33	9
+ÖZer’İN Yerİ Balik Ekmek	Burgaz Cd 7 Sk Akasya Apt A-B Blok No:1/C, Mudanya	2892798	4035491	1	9
+Hedef Odun Ekmek Fırını	1. İkitelli Cad. No:68, Küçükçekmece	2879405	4105532	33	9
+Tasci Ekmek ve Unlu Mamulleri	Akıncılar Ayancık Sok. No:68, Ayvacık Sk. No:68, Güngören	2886807	4101604	33	9
+Cumhuriyet Odun Ekmek Fırını	İstanbul Caddesi 56, Saray	2792402	4144281	33	9
+Nazar Odunlu ekmek Fırını	Saray	2791499	4144735	33	4
+Çamlık Ova Pasta & Ekmek	İncirli Caddesi & Ülkü Sokak 3/BC, Bakırköy	2887223	4098866	33	9
+Mis Ekmek & Pasta Fırını	Kazım Karabekir Cd. 3/D, Beylikdüzü	2861822	4099899	33	9
+Maya Ekmek Simit Fırını	Tepecik Cd. no:39, Bucak	3059205	3746009	33	9
+Kibar etli ekmek salonu	153962. Sk No:6/A, Seydişehir	3184537	3741838	1	4
+Celal Bey Etli Ekmek	Türbe Cad. 37a, Karatay	3250060	3787021	1	9
+Karatay Halk Ekmek Fırını	Umut Sokak 2, Karatay	3252234	3784999	33	9
+Aydoğdu Ekmek Saraçoğlu Şubesi	Saraçoğlu Caddesi 98, Karatay	3255311	3783011	33	9
+Meşhur Konyalı Etli Ekmek	Org. Asım Gündüz Cd. No:10, Kütahya	2998281	3941790	1	9
+Es Trabzon Ekmek Fırını	Serengül Sk. No:19, Odunpazarı	3058179	3975635	33	9
+Miran Etli Ekmek ve Köfte	2127. Cd No:34/b, Çankaya	3276741	3991505	1	4
+Behçet Kaptan Balık Ekmek	İskele Cd, Gemlik	2915226	4043204	1	9
+Şimşek Fırın Ekmek Pasta	Alanaldı Cd. No: 7/A, Ataşehir	2911547	4096889	33	9
+Emin Ekmek - Pasta & Cafe	Ulusu Caddesi 4, Ataşehir	2912776	4097827	33	9
+Halk Ekmek Atlantis Cafe	Kardelen, Başkent Blv. No:26/1, Yenimahalle	3271228	3996938	33	9
+Kolçak Ekmek,pasta,bistro,pide	29 Mayıs Caddesi, Ayvalık	2671232	3933094	33	9
+Konyalılar etli ekmek -Osman Acar	Ahmet Ali Ağa Blv. no:61, Kumluca	3028455	3636136	1	9
+İsmail Ekmekçi Kuruyemiş Kahve Şekerleme	Ödemiş/İzmir Enstitü Cad No :1/B	2797518	3822900	33	9
+Yaylalılar Lezzet Etli Ekmek & İzgara	Konak Mahallesi, Lefkoşe Cd. Bauhaus Karşısı No:28, Nilüfer	2899192	4020859	1	9
+Tarihi Ekmek İçi Sokak Köftecisi	Çimen Sk. No:14/B, Küçükçekmece	2879597	4099496	1	9
+Kazım Çakır Konyalı Etli Ekmek	İsmet İnönü-2 Blv No:97 D:B, Tepebaşı	3047490	3979071	1	9
+MyKonyalim Etli Ekmek Bunyamin Usta	Kınav Sk. 13/A, Odunpazarı	3052235	3977378	1	9
+Veysel Usta Etli Ekmek Izgara	Kartopu Cd. 65/B, Odunpazarı	3052992	3974313	1	9
+Karadeniz Pide ve Ekmek Fırını 2	kırımlı mh. no 314, Aksaray	3398372	3828947	1	9
+Kazancim Hizmet Etli Ekmek Salonu	Dikmen Cd No:481, Çankaya	3281583	3985978	1	9
+Ay Pide Kebap Salonu Ekmek Fabrikasi	1846. Sk, Muratpaşa	3076346	3687288	33	4
+Inceoglu Ekmek ve Un Urunleri Merkez Sube	Mahallesi, Uğur Mumcu Cd. No:80, Buca	2716883	3838409	33	9
+Yeşil Karadeniz Taş Fırını Ekmek Fabr	Yıldırım Beyazıt Cd, İncirliova	2772559	3785028	33	9
+Nilufer Konya Etli Ekmek Ve Pide Salonu	Yıldırım Cd. 101/B, Nilüfer	2898171	4020909	3	9
+Konya Etli Ekmek Pide Lahmacun Çerkezköy	Cengiz Topel Caddesi No,93/A, Çerkezköy	2801416	4127151	3	9
+Ozbasak Ekmek Unlu Mamulleri Hocacihan Subesi	Anadolu Cd. No:25, Selçuklu	3245797	3790335	33	9
+Onur Taş Fırın Ekmek Pasta Cafe	Ertaş Blv. No:264 / A, Odunpazarı	3057663	3974673	33	9
+Konyalı Kardeşler Etli Ekmek Fırın Cafe	962. Sokak 24, Yenimahalle	3278050	3998257	1	9
+Konyalılar Etli Ekmek Fırın Kebap Tandır Salonları	Şemsettin Günaltay Caddesi 150G, Kadıköy	2908480	4096971	1	9
+Asrın Kardesler 3 Ekmek Unlu Mamuller Pıde&Lahmacun	Türkün Caddesi 30, Silivri	2824684	4108491	33	9
+Birlik Ekmek	Osb Alanya Yolu 2. Km., Manavgat Merkez, Manavgat, Antalya	3147843	3677877	33	9
+Ekmek Gemisi	Mezitli	3452139	3674089	33	4
+Afacan Ekmek	Ürkmez Cd, Seferihisar	2695627	3807818	33	9
+Didyma Ekmek	Cumhuriyet Cd. No:212, Didim	2727837	3737982	33	9
+Özcan Ekmek	5499/1. Sk. No:12, Bornova	2720181	3843548	33	4
+PanPan Ekmekçi	Cafer Paşa Cad, 1520. Sk. No:33, Bodrum	2741783	3703391	33	9
+Sümer Ekmek	Hürriyet Cd. No:382, Nazilli	2832267	3790145	1	9
+Kocayusuf Ekmek	Tatlısu Köyü İç Yolu No:10, Erdek	2791961	4040802	33	9
+Peynir Ekmek	No:, Çelebi Oğlu Sk. No:14, Beşiktaş	2900292	4104347	1	9
+Konyalı Ekmek	Etibank sokak no 3/A, Uşak	2940644	3867391	1	9
+Yıldız Ekmek	FATİH MAHALLESİ SÖĞÜTLÜ BELDESİ ATATÜRK BULVARI No: 85/A, Akçaabat	3961300	4100709	33	9
+Hipodrom Ekmek	İnönü Cad. No:165, Osmangazi	2908013	4020600	33	9
+Ekin ekmek	Yüzyıl Cd. No:57, Kartal	2922130	4090731	33	9
+Ekmek Dünyası	Muammer Aksoy Cd. No:101, Çayırova	2938683	4083717	33	9
+Çınar Ekmek	Taşkın Sk. No:6, Yenimahalle	3281082	3996566	33	9
+Beşgöz Ekmek	Karasu Cd. No:602, Amasya Merkez	3580297	4071014	33	9
+Ay Ekmek	İstasyon Cd. No:11, Zonguldak	3179243	4144939	17	9
+Trabzon Ekmek Firini	D-100 Kuzey Yanyolu No:78, Avcılar	2871011	4099311	33	9
+Trabzon Ekmek Fırını	Edirne Cd, Ergene	2776659	4118879	33	9
+Merkez Ekmek Fırını	Namık Kemal Sk. No:9, Vakfıkebir	3927670	4104816	33	9
+Çağlayan EKMEK Firini	ALİÇO PEHLİVAN KÖYÜ, İpsala	2644009	4084108	1	9
+Konyalı Etli Ekmek	Halide Edip Adıvar Cd. No:4 D:B, Beykoz	2906651	4110036	1	9
+Danelli Pasta & Ekmek	Kazım Karabekir Cd, Muratpaşa	3068040	3689819	33	9
+Karadeniz Ekmek Firini	Tarım Kredi Ar. No:711, Süleymanpaşa	2751747	4097743	33	9
+Yılmaz Ekmek Fabrikası	112. Sk, Alanya	3202707	3655064	33	4
+Mesna'nin Ekmek Teknesi	Zeytinli Cd, Mezitli	3451349	3673682	33	9
+Yücel'in Ekmek Teknesi	Ali Mutlu Kaya Cad No:37, Yenişehir	3458051	3679898	33	9
+Sosyete Sucuk Ekmek	1593. Sk. No:24, Manavgat	3141139	3678663	1	4
+Kılçıx Balık Ekmek	Mithatpaşa Cd. No: 42, Güzelbahçe	2689569	3837856	1	9
+Kardeşler Ekmek Fırını	4/A, Mehmetçik Sk. No:4, Osmangazi	2896512	4025549	33	9
+Balık Ekmek Kuşadasi	Atatürk Blv, Kuşadası	2725647	3786122	1	9
+İstanbul Ekmek Fırını	2589. Sk. No:24/A, Konak	2718391	3841255	33	4
+Paşa Ekmek and Patisserie	Haluk Alpsü Blv. 43-46, Torbalı	2735339	3815916	33	9
+Alaybey Ekmek Fabrikasi	1864. Sk. No:8/A, Karşıyaka	2712225	3846187	33	4
+DİKİLİ ÇItir Ekmek	10. Sokak 6, Dikili	2688841	3906845	33	9
+Kuzu Ekmek Fırını	Çan	2704831	4002669	33	4
+Osmangazi Ekmek Fırını	587. Sk. No:1/A, Bayraklı	2718638	3847270	33	4
+Ayaskent Ekmek Fırını	Bergama	2733479	3918901	33	4
+Ehlice Etli Ekmek	5349. Sokak 25, Yunusemre	2738243	3861475	1	9
+Şişman Ekmek Fırını	Kıbrıs Cd, İncirliova	2772913	3785439	33	9
+Somuncubaba Ekmek Fırını	Çay	3102162	3859826	33	4
+Uludağ Ekmek Sarayı	Zağnos Paşa Cd, Karesi	2787992	3964834	33	9
+Karacalar Ekmek Fırını	Salihli	2814698	3848631	33	4
+İzmir Balık Ekmek	Halitpaşa Cd. No:6/B, Mudanya	2888456	4037715	1	9
+İpek Pasta Ekmek	Fatih Sultan Mehmet Cd. No:72, Esenyurt	2867342	4102185	33	9
+Konya Etli Ekmek	Albay Reşat Çiğiltepe Cd. 7/a, Afyonkarahisar	3053978	3875835	1	9
+Balıkça Balık Ekmek	Köyiçi Cd No:20, Beşiktaş	2900461	4104355	1	9
+Uniş Ekmek Fırını	Hüsrev Gerede Cd. No:100, Şişli	2899490	4104847	33	9
+Etli Ekmek Dünyası	Seydişehir	3184822	3742041	1	4
+Mevlana Etli Ekmek	Kızılay Blv. No:78, Kartal	2918528	4089590	1	9
+Emirsultan Ekmek Fırını	Karaman Cd. No:388, Meram	3251437	3783471	33	9
+Yeniçağ Etli Ekmek	Selçuklu	3248639	3794885	1	4
+Çolakoğlu Ekmek Fırını	Zübeyde Hanım Cd. No:18, Uşak	2940200	3867700	33	9
+Ozbasak Ekmek Fabrikası	Hat Caddesi 39, Selçuklu	3248125	3793020	33	9
+Çamtepe Ekmek Fırını	Eser Sk. No:16, Uşak	2939366	3867723	33	9
+Hilal Etli Ekmek	Selçuklu	3249137	3788771	1	4
+Çağrı Etli Ekmek	Düz Yayla Sk. No:5, Selçuklu	3249711	3788786	1	9
+Ganioğlu Ekmek Fabrikası	Zengin Sk. No : 1, Kadınhanı	3221309	3824054	33	9
+Makas Etlı Ekmek	Mahallesi, 2. Cd. No:52, Aksaray	3400196	3837477	1	9
+Ankara Halk Ekmek	Anadolu Bulvarı 25, Yenimahalle	3277018	3995510	33	9
+Toros Ekmek & Pasta	Cumhuriyet Cd. No:90, Yalova	2927088	4065472	33	9
+Bağdat Ekmek Ve Pasta	No:213, Bağdat Cad, Maltepe	2911579	4094129	33	9
+Yepaş Ekmek Fabrikası	Çatalca Sk. No:11, Sincan	3257497	3997541	33	9
+Ekpa Ekmek ve Pasta	Mimar Sinan Cd. No:38/a, Çekmeköy	2918387	4103104	33	9
+Baged Ekmek Fabrikası	Bağlum Blv No:63, Keçiören	3284270	4004219	33	9
+Ergül Ekmek Fırını	Zeki Öz Sk, Kastamonu	3378458	4141133	33	9
+Rıhtım Balık Ekmek	İskele Caddesi 13, Gerze	3515097	4202366	1	9
+Çavuşlu Ekmek Fırını	Sahil Cad. Çavuşu Bld.,Görele-GİRESUN	3906634	4104024	33	9
+İslamoğlu Ekmek ve Şarküteri	Beşikdüzü	3921383	4106769	33	4
+Beşiroğlu Ekmek Fırını	Trabzon Cad. no:70/A, Araklı	4005653	4093863	33	9
+Çeşme Ekmek Fırını	Mustafa Kemal Bulvarı 192, Giresun	3842237	4091252	33	9
+Bizum Ekmek Fırını	İnönü Blv, Arhavi	4130225	4135028	33	9
+Arda Ekmek Unlu Mamülleri	Dr. Ahmet Zafer Sk, Edirne	2659365	4165586	33	9
+Demra Karadeniz Ekmek Firini	Finike Cd, Demre	2998822	3623925	33	9
+Miray Konyalı Etli Ekmek	Uncalı Çevik Kuvvet Karşısı, Konyaaltı	3062621	3689206	1	9
+Öz Trabzon Ekmek Fırını	Antalya Cd. 118/A, Serik	3106830	3691707	33	9
+Aşağı Oba Ekmek Fırını	Kemal Reisoğlu Cd, Alanya	3199744	3655440	33	9
+Kale Ekmek ve Simit Fırını	Kızkalesi Kasabası Merkez Mahallesi Silifke Caddesi No:41/A, Erdemli	3414287	3646248	33	9
+Burcu Ekmek Cafe and Patisserie	Akbelen Blv. No:152, Toroslar	3459015	3683331	33	9
+Elit Ekmek ve Unlu Mamüller	Atatürk Blv. No:21, Menderes	2710185	3801696	33	9
+Gedik Kardesler Ekmek Firini	29 ekim mahallesi no:3 ulukent merkez, Menemen	2703882	3854555	33	9
+Bereket Ekmek ve Unlu Mamulleri	Ulus Cd. No: 2, Ayvalık	2678696	3921529	33	9
+Somuncu Baba Ekmek Fırını	Arabzade Mah, Orhangazi	2930846	4049186	33	9
+Ozburcu Ekmek Firin ve Cafe	Servergazi Mah. No:16 Denizli, 402. Sk, Merkezefendi	2905001	3775435	33	9
+Konya Etli Ekmek Sarayi	Kılıçoğlu Danış Towers, Çorlu	2783331	4115599	1	9
+Köprülü Kardeşler Ekmek Fırını	Şehir Parkı Caddesı No:105, Bayrampaşa	2889233	4105500	33	9
+Şehzade Etli Ekmek RESTAURANT	Şehzade Etli Ekmek, Prof. Dr. Yılmaz Muslu Cd. 12/A, Beyşehir	3172351	3768330	1	9
+Ankara Numune Ekmek Fabrikası	İnönü Cd. No:153, Pamukkale	2908517	3776026	33	9
+Can Ekmek Unlu Mamüller	Gazze Caddesi 44, Meram	3247167	3784693	33	9
+Mutluerler Ekmek ve Unlu Mamülleri	Baba Nimetullah Sk. No:18, Karatay	3250389	3789021	33	9
+Konya Etli Ekmek Salonu	Niğde	3464594	3796205	1	4
+Konya Meram Etli Ekmek	Derbent Sk. No:19, Kütahya	2998546	3942130	1	9
+Ayrancı Cınar Ekli Ekmek	Atatürk Caddesi 41, Ayrancı	3368901	3736169	1	9
+Sultan Lahmacun & Etli Ekmek	Vatan Bilgisayar Yanı, Aksaray	3402444	3836561	1	9
+Cumhuriyet Ekmek Ve Pasta Fırını	Yeni Ankara Sk. No:14, Çankaya	3287560	3993176	33	9
+Sivas köfte ve etli ekmek	Alemdağ Caddesi 850A, Ümraniye	2916637	4101715	1	9
+Köseköy Özçelik Ekmek Fırını	Osman Gazi Cd. No:1, Kartepe	3001197	4074158	33	9
+Ovalı Etli Ekmek Ostim	Orhan Boran Parkı, Mehmet Akif Ersoy Cd. No:23, Yenimahalle	3276678	3997475	1	9
+Karabük Ata Ekmek Fırını	Yeşilmahalle Şehit Mehmet Esen Sok, Esentepe Cd. 2/B, Karabük	3262645	4120431	33	9
+Mavi Yesil Ekmek Fırını	Giresun - Trabzon Yolu, Tirebolu	3875194	4097080	1	9
+Benlitas Ergul Ekmek Firin	Egemen Sk. 11a, Ortahisar	3969471	4099916	1	9
+Somuncu Ekmek ve Unlu Mamülleri	Dr. Sadık Ahmet Cd. No:11 D:B, Altınordu	3788325	4098054	33	9
+Velioglu Trabzon Ekmek Firini	İsmet Paşa Cd. No:141/A, Altınordu	3789804	4098043	33	9
+42 Konyalilar Etlİ Ekmek DÜNyasi	Aşağı, Zübeyde Hanım Cd. No:12, Manavgat	3145597	3678627	1	9
+Çınarönü Unlu Mamüller ve Ekmek Fırını	Bilginler Cad. 124/C, Nilüfer	2895725	4020377	33	9
+Ekmek Arası Kokoreççisi Şaban Usta	semt pazarı yeri, Eski İstasyon Cd. No:14 AF, Lüleburgaz	2734481	4139982	3	9
+Özlem Karadeniz Odun Ekmek Fırını	75/3. Sk. No:34, Zeytinburnu	2890025	4099641	33	4
+Sefikcan Capata Ekmek&Unlu Mamulleri	Uzunyol Sokak 8A, Selçuklu	3247435	3787982	33	9
+Konyalı Ertuğrul Çakır Etli Ekmek	Gündüz Ökçün Blv. No : 149/A, Tepebaşı	3045060	3978459	1	9
+Çıtır Ekmek Premium Unlu Mamüller	Dr. Sıddık Özmerzifonlu Cd. NO:45 H BLOK, Selçuklu	3250897	3797149	33	9
+Furuni Ekmek & Pasta Cafe Bistro	Yeni, Mamak	3298471	3990701	33	9
+Cumhuriyet Ekmek Pasta Unlu Mamuller	General Zeki Doğan, Mamak	3290081	3991681	33	9
+Konyalı Kazancım Hizmet Etli Ekmek	D100 Yolu Üzeri No:5, Bolu	3165469	4073757	1	9
+Konya Etli Ekmek Hanzade 06	General Dr. Tevfik Sağlam Caddesi 109, Keçiören	3283844	3997844	1	9
+Kuşçuoğlu Unlu Mamulleri - Çıtır Ekmek	Çankırı	3363248	4059958	33	4
+Selamoğlu Etli Ekmek ve Pide Salonu	selamoğlu Pide salonu, Cebrail Mahallesi Uzun Sokak No:4 askerlik, Kastamonu	3377850	4137638	1	9
+Düzel Ekmek Fırını Ve Unlu Mamülleri	Ulus Cd. no:56a, Altınordu	3790868	4097206	33	9
+Çıtır Ekmek Taş Fırın Odun Ekmek	Piri Reis Cd, Çanakkale	2641388	4015732	33	9
+Öz Konya Etli Ekmek Kebap Sofrası	Ölüdeniz Mahallesi Atatürk Caddesi, Hisarönü Kavşağı No:1 D:5C, Fethiye	2914101	3657040	1	9
+Alanya Harman Ekmek Fırını ve Unlu Mamüller	201. Sk, Alanya	3202722	3654701	33	4
+Has Konya Etli Ekmek Pide Salonu	Zengin Cd. No:48, Kapaklı	2798223	4132828	1	9
+Konyalı hacı Vehbi usta etli ekmek	Damat İbrahim Paşa Blv. 13/A, Nevşehir	3471980	3862770	1	9
+Ismail Usta Trabzon Vakfikebir Ekmek Firini	Orbay Sokak 1, Serdivan	3037363	4074828	33	9
+Yiğit Çayeli Vakfıkebir Trabzon Ekmek Fırınları Unlu Gıda	Karakulak sok no 1, Çarşamba	3660647	4122089	33	9
+As Ekmek	Hilal Mah, Kocasinan	3547175	3875082		9
+Ekmekçi	Ali Rıza Çevik Sk. 1/A, Maltepe	2912031	4093768	33	9
+Ekmek Teknesi	Atatürk Caddesi 16, Tarsus	3487805	3692179	33	9
+Yeşilköy Ekmek	Cumhuriyet Cd. No:151, Ortaca	2876416	3683341	33	9
+Bi'Dünya Ekmek	Abdi İpekçi Cd, Muratpaşa	3069574	3689802	33	9
+Tığ Ekmek	Efeler	2784645	3784334	33	3
+Saf Ekmek	Marmara Mh Hürriyet Bulvarı, 1. Sk. No:11/2, Beylikdüzü	2867306	4098260	17	9
+Balipaşa Ekmek	Bâlipaşa Cad. NO: 148, Fatih	2894218	4102044	33	9
+Hubub Ekmek	Müneccimbaşı Sk. No:3, Üsküdar	2903066	4102875	33	9
+Yakut Ekmek	Melikşah Sk. No:48, Şişli	2897662	4106201	33	9
+Seçkin Ekmek	3207. Sk, Isparta	3055075	3777266	33	3
+İlhan Ekmek	Baraj Cad. 72/A, Seyhan	3532262	3701331	2	9
+Pasakoy Ekmek	Aşıklar Cd. No:23, Bolu	3158529	4073138	33	9
+Başak Ekmek Fırını	Alparslan Türkeş Bulvarı 5/A, Kepsut	2815656	3968712	33	9
+Başak ekmek fırını	Teleferik Caddesi 14, Yıldırım	2908116	4017574	33	9
+Fethiye Ekmek Sanayi	274. Sk. No:9, Fethiye	2914073	3662715	33	3
+Karadeniz Ekmek Fırını	İstasyon Cd, Yeşilhisar	3509031	3836747	33	9
+Lüks Ekmek Fabrikası	1735. Sokak 13/a, Yenişehir	3460123	3679232	33	9
+Dr. Cemalettin Ekmekçioğlu	Mithatpaşa Cd. No 263/A, Balçova	2703829	3839393		9
+Aküren Ekmek Fırını	Uğur Mumcu Cd, Söke	2739476	3773668	33	9
+Bir Somun Ekmek	Onat Cd. No:41/A, Buca	2715268	3839462	33	9
+Altıyol Ekmek Fırını	Cami Sk. No:23, Biga	2723956	4022684	33	9
+Arzu Ekmek Fabrikası	Cami Sk. No:3, Germencik	2760696	3786975	33	9
+Asri Ekmek Fırını	Uzunyol Cd. No:31A, Şehzadeler	2743570	3861200	33	9
+Kale Ekmek Firini	İstiklal Cd. No:124, Alaşehir	2851394	3834943	33	9
+HAS Emek Ekmek	Address: Siteler İstiklal Caddesi No:156, Sarıgöl	2868827	3824085	33	9
+Akol Ekmek & Pasta	İnönü Caddesi 11A, Manyas	2796981	4004745	33	9
+Edemoğlu Ekmek Pasta	Esenyurt	2867453	4102115	1	3
+Konya Etli Ekmek	Akpınar Cd. No:64, Bayrampaşa	2889825	4103857	1	9
+Bii Ekmek Arası	Sevinç Cd. no 9/b, Eyüpsultan	2894706	4107511	3	9
+Yarım Ekmek Arası	Ulvikale Mahallesi 114, Hastane Cd. No2, Şarkikaraağaç	3136707	3808119	3	9
+Bosna Çıtır Ekmek	Sümeyye Cd. 28/A, Selçuklu	3253283	3800507	33	9
+Arslan Ekmek & Pide	Pazar yeri, Demokrasi Mahallesi Adnan Menderes Caddesi, karşısı Toki, Melikgazi	3559997	3876651	33	9
+Esenler Ekmek Fırını	Esenler Mah, Pendik	2927281	4088575	33	9
+Gaye Ekmek Fırını	İçli Sokak 7, Altındağ	3288131	3995441	33	9
+Şelale Ekmek Fırını	Deniz Caddesi 12, Pendik	2925111	4087762	33	9
+Köyüm Ekmek Firini	Köyiçi Cd. No:13, Beykoz	2911666	4115313	33	9
+Beykoz Balık Ekmek	Kelle İbrahim Cd, Beykoz	2909373	4113024	1	9
+Darıçayırı Ekmek Fırını	Sakarya/Karasu/Darıçayırı	3064409	4103752	33	9
+Ubaylar Ekmek Fırını	Atatürk Blv. No:85, İzmit	2994749	4076537	1	9
+Gunduz Ekmek Firini	Ankara Cd. No:326, Adapazarı	3042794	4079232	33	9
+Modern Ekmek Fabrikası	Dere Sk, Aziziye	4111094	3994685	33	9
+Gürgenpınarı Ekmek Fırını	Kaynarca Cd. NO:1, Bartın	3234415	4164091	33	9
+Çaldağ Ekmek Fırını	Çaldağ Beldesi Giresun	3831091	4077742	9	9
+Öz Trabzon Ekmek Firini	Pınarhisar	2751375	4162706	33	3
+Öz Trabzon Ekmek Firini	Özpınar Sk. No:8, Canik	3634591	4127559	33	9
+Şirin Ekmek ve Unlu Mamülleri	Mithatpaşa Cd. No:311, Narlıdere	2700601	3839434	33	9
+Nur Ekmek Unlu Mamulleri	Atatürk Cd. 185 /A, Bodrum	2738482	3711639	1	9
+Ağaçlı Ekmek ve Unlu Mamüller	no:, Gavaklı Sarnıç Cd. No:2, Bodrum	2739837	3704218	33	9
+Somuncu Baba Ekmek Firini	3108. Sk, Didim	2743910	3738938	33	3
+Nazilli Bereket Ekmek Fabrikası	260. Sokak 41, Nazilli	2833058	3790416	33	9
+Ekmekci Gurme Mavera Sube	Başak şehir evleri, Başakşehir	2878249	4110570	33	9
+Gunbatimi Cafe ve Balik Ekmek	Beylikdüzü	2859938	4098094	2	3
+Coskunlar Etli Ekmek Kebap	57/6. Sk. No:10, Zeytinburnu	2889995	4099102	1	3
+Kesici Ekmek Ve Unlu Mamülleri	1477. Sokak 7/1, Merkezefendi	2907853	3776922	33	9
+Kardeşler Etli Ekmek Salonu	Konya Cd. 14 A, Aksaray	3400561	3836432	1	9
+Oz Kose Ekmek Fabrikasi	3647. Sk. No:40/A, Yüreğir	3536600	3702363	33	3
+Mevlana Etli Ekmek & Kebap	"Haymana Cad, 264 Sok, No: 1 / B", Gölbaşı	3280170	3980452	1	9
+Ekmekistan Firin ve Undan Mamuller	Dikmen Cd No:140 D:A, Çankaya	3284130	3989305	33	9
+Uydukent Karagöz Ekmek Fırını	Millet Caddesi 3, Pendik	2929765	4092955	33	9
+Besler Ekmek ve Unlu Mamulleri	Huzur Cd. No:5, Sultanbeyli	2927551	4096709	33	9
+Mevlana ekmek unlu mamümleri	7. Sokak 6A, Söğüt	3018426	4001320	33	9
+Erenler Aykut Ekmek Pasta	1206. Sokak, Erenler	3040565	4074923	33	9
+Koblay Ekmek Unlu Mamüller	1540. Cd. NO:20, Keçiören	3283081	4000023	33	3
+Afşin Ekmek Unlu Mamülleri	Afşin Bey Caddesi 1	3691571	3824329		9
+82 Has Konya Etli Ekmek	Adliye Cd, Alanya	3200935	3655209	3	9
+Ekmek Teknesi Kuyu Kokorec and Kofte	Kavşağı, Kuyucak	2868460	3795202	3	9
+İsa Usta Konyalı Etli Ekmek	Demirciler Sk. 55/A, Odunpazarı	3051624	3977399	1	9
+Adana Buyuksehir Belediyesi Ekmek Fabrikası	Adana Halk Ekmek Fabrikası, Seyhan	3524978	3699530		9
+Kazancım Hizmet Etli Ekmek Salonu	Haymana Yolu Blv. No: 18/B, Gölbaşı	3280115	3980415	1	9
+Can Kardesler Pide ve Ekmek Firini	Ziya Gökalp Cd. No:4, Kocasinan	3546811	3872025	33	9
+İstanbul Konya Sofrası Etli Ekmek	Çetin Cd. No:61, Ümraniye	2914018	4099960	1	9
+Aydın Fırın Ekmek ve Unlu Mamüller	Köroğlu Cd, Başiskele	2995965	4074509	33	9
+Benlioglu Etli Ekmek Pide Salonu	Cumhuriyet Cd. No:76, Kastamonu	3377584	4137285	33	9
+Altinbasak Tas Fırın Odun Ekmek	Altınbaşak Ekmek Fırını, Asmalı Sokak 18C, Daday	3346272	4147591		9
+Uno Akdeniz Bölge Müdürlüğü-Antalya Halk Ekmek	Aksu	3086805	3694531		3
+Çakıroğulları Etli Ekmek ve Et Lokantası ve Kasap Ağlı	Gençlik Meydanı Sk. No:2, Ağlı	3355356	4168734	1	9
+Somuncu Aba Ekmek Fabrikası Kahveler mevkii Bucak Hüseyin Buldanlioglu	Barboros Yavuz Sultan Selim Caddesi No:2 0 248 315, D:6262, Bucak	3055951	3745564	1	9
+Ekmek Teknesi	İstasyon Cd. No:31, Tire	2772969	3809225	33	9
+Senit Ekmek	Keciler Mevkii Kayakoy, Fethiye	2908821	3658716	1	9
+Akinlar Ekmek	Cumhuriyet Cd. No:13, Serik	3105479	3686547	33	9
+AYAZ EKMEK	Bademli Sokak 21, Dikili	2689054	3907113	33	9
+Ilıpınar Ekmek	Ilıpınar Köy Yolu 66 C, Foça	2691812	3868521	1	9
+Tureksan Ekmekcilik	1620/12. Sk. No:86, Bayraklı	2716695	3847535	33	3
+Ekmek Sarayi	Kuvayi Milliye Cd. No:36, Milas	2778159	3729625	33	9
+Çıtır Ekmek	1471. Sk. No:2, Merkezefendi	2908098	3776848	33	3
+Ekmekçi Gurme	Faruk Nafız Çamlıbel Sk. No:38, Avcılar	2871195	4106415	33	9
+Şenpak Ekmek	Bâlipaşa Cad. 11/A, Fatih	2894694	4101591	33	9
+Aksaray Ekmek	Ragıp Bey Sk. No:22, Fatih	2894913	4101257	33	9
+Ata Ekmek	Acıpayam Blv. No: 46/1, Pamukkale	2912222	3773390	33	9
+Ata Ekmek	Pamukkale	2910295	3779249	33	3
+Osmanli Ekmek	1213. Sk, Bucak	3057980	3745225	33	3
+Ünal Ekmekçilik	Mehmet Akif Ersoy Caddesi 41, Seyhan	3528814	3699876	33	9
+yıldız ekmek	İstanbul Caddesi 83, Yalova	2927667	4065621	33	9
+Somun Ekmek	Eskişehir yolu üzeri 30. Km TUNA TAN TESİSLERİ YANI GÖKGÖZ MAHALLESİ, Sakarya	3022044	4052050	33	9
+Nasip Ekmek Fırını	Çanakkale	2641836	4014979	33	3
+Ekmek Sanayi Bayramic	Kıbrıs Caddesi 126, Bayramiç	2659871	3981236	33	9
+Konyalım Etli Ekmek	60. Yıl Caddesi 26, Bayrampaşa	2890082	4103273	1	9
+Taşkin EKMEK Fabrikalari	2357. Sokak 6, Yenişehir	3455524	3677260		9
+Ekmekçiler Otel Ekipmanları	Akçay Cd. No:284/1-A, Gaziemir	2714136	3831519	33	9
+Neriman Tokdil Ekmek	Atatürk Cd. No:33, Seferihisar	2683718	3819500	33	9
+Çapa Ekmek ve Pasta	510. Sk. No:31/A, Karabağlar	2712235	3840133	33	3
+Karadeniz ekmek fabrikası	İstiklal Caddesi 92, Tepebaşı	3050586	3979635	33	9
+Güneş Ekmek Fırını	Sakarya Cd, Fatsa	3749078	4102916	33	9
+Göneksan Ekmek Fırını	Balya Cd. No:76, Gönen	2764977	4010059	33	9
+Mevlana Ekmek Fırını	Kavaklar Cd. No:66, İzmit	2995557	4076601	33	9
+Akgul Ekmek Fırını	Havuzlu Meydan, Erdek	2779169	4039838	33	9
+Emek ekmek Fabrikası	124 Nolu Sokak 76, Menteşe	2837268	3719673	28	9
+Yamaç Ekmek Fırını	Mahallesi, Lütfü Vardar Cd No:12, 34580, Silivri	2804300	4105059	33	9
+Babaeski Birlik Ekmek	İstanbul Cd, Babaeski	2710575	4142757	33	9
+Konya etli ekmek	Şht. Musa Taşdemir Sokak 1, Nevşehir	3473822	3866775	1	9
+Çaputçu Ekmek Fabrikası	Akçeşme Cd. No: 104, Merkezefendi	2908802	3779492	33	9
+Vekil Etli Ekmek	Küçük Kumköprü Caddesi 17, Karatay	3251566	3786430	1	9
+Yedişehitler Ekmek Fırınları	Hilmi Çakmakçı Cd, Isparta	3053823	3777874	33	9
+Usak Dortler Ekmek	1. Çömlekçi Sk. No:97, Uşak	2938892	3868328	33	9
+Mercan Ekmek Fırını	41. Sk, Erenler	3040824	4076416	33	3
+Hanzade Etli Ekmek	Atatürk Cd, Sultanhanı	3354918	3824754	1	9
+Yalova Ekmek Firini	İstanbul Cd. No:3, Yalova	2927153	4065580	33	9
+Pelit Ekmek Fabrikası	Teşvikiye Yol Pelit Apt. No/19, Çınarcık	2908610	4064214	33	9
+Tatsan Ekmek & Pasta	Dedeoğlu Cd. No:2, Beykoz	2908863	4110694	33	9
+Yedigöl Ekmek Fırını	Kosova Sokak 3A, Sincan	3259840	3996595	33	9
+Altinkent Ekmek Firini	İbni Sina Cd. No:4, Başiskele	2994047	4070332	33	9
+Cürezade Ekmek Fırını	Civril Mahallesi D-100 Karayolu Caddesi, Bolu	3154409	4072950	33	9
+Abant Ekmek Fırını	Bolu	3158223	4073296	33	3
+Mis Ekmek ve Pasta	Aydınpınar Cd. No:126, Düzce	3115216	4082869	33	9
+Narintip Ekmek Fırını	Düzce	3118236	4084621	33	3
+Kareks Ekmek Simit	Rıhtım Boyu Cd. No:10, Tosya	3403821	4101704	33	9
+Sondaj Ekmek Fırını	Sondaj Mah, Havza	3566061	4097607	33	9
+İmren Ekmek Fırını	Çeşme Sk. No:7, İlkadım	3632400	4129513	33	9
+Akkardeşler Ekmek Fabr.	374. Sk, Çarşamba	3671584	4119865	33	3
+Arzu Ata Ekmek	Arzu Ata Et Lokantası, Yeşilyurt	3825877	3833943	33	9
+Demirtaş Ekmek Fırını	Kültür Mah, Tatvan	4227917	3850917	33	9
+Sefa Ekmek Fabrikasi	Zuhal Sk, Yakutiye	4127577	3992587	33	9
+Göle Ekmekci Süt	Anafartalar Cd. No:26, Göle	4260935	4079242	33	9
+Ekmek Teknesi Unlu Mamulleri	Şeker Apt, 4378. Sk. D:3, Kepez	3063709	3691029	33	9
+Kepez Vakfı Kepez Ekmek	Seyhan Cd. No:27, Kepez	3070372	3692427	33	9
+Antalya Ekmek Emek Şubesi	Işık Cd. No:104 D:A, Kepez	3070928	3691528	33	9
+Konya Etli Ekmek Mahmutlar	Barbaros Cd. No:147, Alanya	3210342	3648163	1	9
+Yagcilar Ekmek Ve Unlu Mamuller	3152. Sk. No:7, Serik	3110337	3691908	33	3
+Inceoglu Ekmek ve Un Urunleri	Ahmet Piriştina Blv, Buca	2718984	3836998	33	9
+Buca Ekmek Ve Unlu Mamüller	61. Sokak 14, Buca	2718165	3838094	33	9
+Ozel Ekmek Ve Un Mamülleri	Bülent Ecevit Cd. No:63, Çan	2704972	4002686	33	9
+Boztepe 1 Balık Ekmek	Akbuk Harbour, Didim	2743184	3738804	1	9
+Gürkanbey Etli Ekmek - Lahmacun	Erdal Çerçi Caddesi 104, Milas	2776316	3733097	1	9
+Bereket Ekmek Unlu Mamulleri	Cumhuriyet Blv. 128 A, Aksaray	3402436	3837841	33	9
+Çatalca Ekmek Unlu Mamüller	Fetih Cd. No:26, Çatalca	2845323	4115077	33	9
+Tarihi Eminönü Balık Ekmek	Kalyatai Barbaros, Rüstem Paşa Mahallesi, 34116, Fatih	2897126	4101830	3	9
+Özdemirler Fırın Ekmek Pasta	Şht. Eyüp Gönen Cd No:50, Sultangazi	2887845	4109957	33	9
+Altın Taş Ekmek Fırını	Bala	3312437	3955222	33	3
+Cumhuriyet Ekmek Unlu Mamuller	723. Sk. No:56, Mamak	3291059	3990551	33	3
+Uydukent Karagöz Ekmek Fırını	Millet Caddesi 3, Pendik	2930556	4093007	33	9
+Ekmek Teknesi Köfteci Baba	Tatlısu, Şenol Güneş Blv, Ümraniye	2913086	4099856	1	9
+Timana Cafe balık ekmek	Mendirek Yolu No:12, Beykoz	2913216	4120469	1	9
+Baget Ekmek Pasta ve Cafe	Suryapı Şehir Konakları, Kürkçüler Cd. no:51/A, Ümraniye	2917301	4100911	33	9
+Kirinti Ekmek Ve Unlu Mamuller	3004. Cd. No:10, Ataşehir	2908984	4099761	33	3
+Nurhanım Nallıhan Ekmek Fırını	Cumhuriyet 3. Sokak 50, Nallıhan	3134935	4018494	1	9
+Pasakoy Ekmek - çiğ KÖFTE	Cumhuriyet Caddesi 197, Bolu	3158893	4072480	2	9

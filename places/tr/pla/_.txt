@@ -1,0 +1,401 @@
+#3_53_81 3_52_80 3_52_76 3_56_74 3_53_80 3_59_81 3_77_82 3_60_75 3_54_75 3_53_77 3_70_84 3_57_73 3_53_76 3_54_74 3_63_73 3_62_82 3_64_83 3_68_72 3_61_82 3_53_79 3_52_79 3_70_73 3_61_73 3_69_73 3_55_79 3_57_81 3_55_81 3_55_75 3_57_82 3_58_81 3_58_80 3_72_82 3_54_76 3_58_75 3_60_81 3_55_82 3_58_82 3_65_80 3_72_73 3_74_74 3_73_80 3_77_74 3_51_80 3_53_78 3_59_82 3_52_78 3_52_81 3_70_74 3_67_78 3_53_83 3_56_73 3_55_73 3_55_80 3_61_75 3_54_81 3_59_72 3_60_72 3_58_72 3_58_73 3_65_75 3_70_77 3_80_75 3_65_79 3_71_80 3_73_75 3_64_72 3_62_73 3_71_73 3_63_81 3_66_72 3_67_72 3_65_72 3_64_73 3_65_73 3_60_79 3_66_73 3_68_73 3_57_80 3_81_74 3_79_81 3_69_81 3_81_82 3_83_79 3_86_77 3_64_75 3_82_79 3_54_82 3_55_83 3_61_74 3_56_75 3_66_74 3_78_77 3_54_73 3_67_82 3_54_77 3_62_77 3_54_79 3_54_80 3_82_75 3_54_78 3_58_77 3_88_79 3_55_74 3_55_76 3_55_77 3_72_72 3_57_76 3_55_78 3_56_77 3_57_78 3_56_76 3_57_75 3_56_79 3_56_80 3_86_79 3_56_82 3_57_79 3_61_79 3_74_73 3_73_82 3_54_83 3_60_77 3_59_78 3_56_83 3_65_82 3_71_77 3_59_74 3_59_75 3_58_74 3_60_74 3_63_75 3_63_74 3_60_76 3_59_77 3_59_79 3_58_79 3_61_77 3_62_78 3_63_79 3_62_76 3_60_78 3_63_76 3_64_79 3_64_78 3_65_76 3_68_75 3_67_75 3_65_77 3_66_76 3_68_76 3_67_76 3_69_75 3_69_77 3_70_76 3_71_74 3_68_78 3_69_79 3_70_79 3_84_77 3_67_79 3_66_80 3_66_79 3_86_76 3_61_81 3_60_80 3_59_80 3_75_73 3_63_80 3_67_81 3_69_80 3_71_81 3_60_82 3_80_80 3_62_81 3_63_82 3_64_81 3_68_82 3_70_82 3_71_72 3_70_81 3_71_79 3_72_74 3_72_80 3_71_83 3_72_83 3_73_74 3_74_75 3_73_81 3_74_79 3_74_82 3_74_76 3_63_83 3_80_81 3_65_83 3_64_82 3_75_74 3_76_74 3_76_73 3_74_78 3_76_78 3_76_76 3_76_75 3_77_75 3_78_75 3_78_76 3_77_73 3_80_73 3_79_74 3_81_75 3_79_78 3_78_79 3_79_79 3_80_76 3_75_81 3_76_81 3_68_83 3_67_83 3_69_83 3_69_84 3_70_83 3_69_82 3_80_77 3_77_81 3_78_80 3_79_80 3_79_82 3_78_82 3_75_82 3_80_82 3_82_81 3_82_82 3_82_74 3_83_77 3_83_75 3_82_77 3_84_76 3_83_74 3_84_74 3_85_74 3_85_78 3_85_77 3_87_78 3_86_78 3_88_78 3_83_81 3_86_81 3_88_75 3_87_75 3_83_82
+Plaj Otel	Çıralı Yolu, Kemer	3048190	3641962	4	9
+Ramada Plaza	Fevzi Çakmak Cd. No:22, Muratpaşa	3070824	3687677	4	9
+Platin Antalya	Bülent Ecevit Blv. 43B, Muratpaşa	3075445	3685802	33	9
+Demir Plaza	Sütçüler Cd. No:239, Kepez	3071981	3693682		9
+Plage soleil	Mercan Otobüs Durağı, Barbaros Cd, Foça	2684662	3874680	1	9
+Cafe Plaza	Dr. Mustafa Enver Bey Cd. No:3/A, Konak	2713949	3843287		9
+Plaza Cubes	Esentepe Mah, Büyükdere Cd. No:175, İstanbul	2901359	4107689		9
+Alkoç Plastik	2. Dilan Sk. No:14 D:f, Nilüfer	2895053	4020198	33	9
+Plaza 16	Şht. Zeki Burak Okay Cd. No:19, Nilüfer	2898710	4021805	1	9
+Süzer Plaza	Asker Ocağı Caddesi 3A, Şişli	2899209	4104031		9
+Şule Plastik	İkitelli Organize Bölgesi Eskoop Sanayi Sitesi C3 No:125, Başakşehir	2880275	4108469		9
+Hair Planet	Tarabya Bayırı Cad. / Han Çayırı Yolu Sok. Adalet Sitesi 1. Blok 64-1, Sarıyer	2903576	4113809	33	9
+Sun Plaza	Bilim Sk. No:5, Sarıyer	2901924	4111000		9
+Eti Plaza	Kızılcıklı Mahmut Pehlivan Caddesi 11, Tepebaşı	3051334	3977832	25	9
+nirvana playstation	yüzbaşı akalın apartmanı no: 41/b, Yzb. Bayburtlu Agah Cd, Afyonkarahisar	3054423	3875624	2	9
+Yelken PLAZA	Ankara Caddesi 289, Pendik	2929724	4091098		9
+Kids Planet	Yavuztürk Mahallesi Tarih Caddesi, Lodos Sokak 14/2, Üsküdar	2908713	4104282	24	9
+Altek Plaza	Altek Plaza, Şht. Turgut Çiçek Cad. No:1, Kartepe	3002338	4075551		9
+Mazi Plak	Cebesoy Sk. No: 5/A, İzmit	2993241	4076334	2	9
+Nergiz Plaza	Başpınar Mahallesi adana yolu bulvarı no:147, Şehitkamil	3729934	3714063	33	9
+Kepkep Plaza	36006. Cadde 19, Şehitkamil	3737346	3706858		9
+Efeler Plaza	141, Tüfekçi Yusuf Blv, Şehitkamil	3739377	3706707		9
+Yetimoğulları Plaj	Atatürk Blv. No: 26 D:E, Giresun	3832662	4091863	1	9
+The Plaza Hotel Edirne	Armoni Sk. No:1/1, Edirne	2657116	4166411	4	9
+Crowne Plaza Antalya	Akdeniz Blv. 304. Sokak, Konyaaltı	3063104	3685828	4	9
+Ağca Motors Plaza	Gazi Blv. No:369 D:A, Muratpaşa	3072553	3691352	33	9
+Rubi Platinum Sign	Gölcük Cad No:21, Alanya	3177644	3660600	4	9
+Club Aqua Plaza	Alanya	3166227	3665612	4	4
+Toyota Plaza Göçmentürk	Merkez Mah., İbrahim Bilgen Cad., No:9, Alanya	3204823	3653003	33	9
+Toyota Plaza Boranlar	Yeni Mahalle G.m.k Bulvarı, 33174. Sk. NO:1, Mezitli	3453924	3675569	33	9
+Toyota Plaza Tokullar	Akçay Cd. No:267, Gaziemir	2714265	3831133	33	9
+Ramada Plaza Izmir	Mürselpaşa Blv. No: 12/104, Konak	2714570	3842403	4	9
+Toyota Plaza Borovalı	286/10. Sk No:2, Bayraklı	2718903	3845143	33	4
+Toyota Plaza Çetaş	Kuşlubahçe Mimar Sinan Boulevard, Mimar Sinan Blv. No: 59, Şehzadeler	2743723	3862999	33	9
+Bursa Plakacı Murat	Hürriyet mahallesi 1, Namik Kemal Sk. No:1, Osmangazi	2900597	4022011		9
+Toyota Plaza Akkoyunlu	Fuat Kuşçuoğlu Caddesi, Osmangazi	2905335	4027330	33	9
+Toyota Plaza Yarımca	Menderes Bulvarı 167, Merkezefendi	2906220	3781346	33	9
+Crowne Plaza Bursa	Akpınar Cd. No:17, Nilüfer	2899864	4021016	4	9
+Ramada Plaza Silivri	Hacı Nurettin Akbulut Cd. No13, Silivri	2811492	4106651	4	9
+Honda Plaza Marmara	Yakuplu Mah. Sanayi Cd, Haramidere Sanayi Sitesi No:1/B, Beylikdüzü	2868401	4100418	33	9
+Toyota Plaza Mezcar	Hadımköy Yolu Cd No:46, Esenyurt	2862836	4104872	33	9
+Toyota Plaza Aktoy	Firuzköy Blv. No:30, Avcılar	2871681	4099402	33	9
+Toyota Plaza Gürses	İstoç, 1. Cd. No:8, Bağcılar	2883749	4106401	33	9
+MACFİT Life Plaza	Şair Orhan Veli Sokak, Mahallesi No:22, Bahçelievler	2887344	4099884	24	9
+Ramada Plaza Tekstilkent	Cad No:3, Esenler	2886783	4106966	4	9
+Toyota Plaza Kar	Fethi Çelebi Cd. No: 45, Eyüpsultan	2893420	4103571	33	9
+Honda Plaza Cem	E5 Londra Asfaltı 9, Zeytinburnu	2891230	4101662	33	9
+Euro Plaza Hotel	Refik Saydam Cd. 20/1, Beyoğlu	2897399	4103471	4	9
+Hookah Place Kadikoy	Yoğurtçu Şükrü Sk. No:13, Kadıköy	2902580	4099229		9
+Toyota Plaza Otojen	Çevreli Sk. No: 2B, Karatay	3252337	3792228	33	9
+Ramada Plaza Eskişehir	Şahin Cd. 738. SOKAK NO:7, Tepebaşı	3049696	3978365	4	9
+3D Playstation Cafe	Mehmet Osman Sk. no:86/A, Odunpazarı	3049487	3975546		9
+Toyota Plaza Hisar	Merkez Afyon TR, Izmir Devlet Karayolu 4. Km, Afyonkarahisar	3049031	3877870	33	9
+Adana Plaza Otel	Hastaneler Kavşağı, 69168. Sk. No:1, Seyhan	3532248	3701291	4	9
+Crowne Plaza Cappadocia	Milli Irade Caddesi No 2/1, Nevşehir	3471561	3862482	4	9
+Hyundai Noyaner Plaza	Levent mh. Girne Blv, Eski Ceyhan Yolu no:264/A, Yüreğir	3538138	3698310	33	9
+Toyota Plaza Efe	Dumlupınar Blv. No:186/A, Çankaya	3274530	3990752	33	9
+Toyota Plaza Toyan	Yukarı Öveçler Mah, Çetin Emeç Blv No:75, Çankaya	3282367	3989442	33	9
+Crowne Plaza Ankara	171. Sk. 2/1, Yenimahalle	3276810	3994670	4	4
+Ankara Plaza Hotel	Bestekar Cd No:5, Çankaya	3285720	3991211	4	9
+Toyota Plaza Aykon	1460. Sk. No:17, Gebze	2941502	4078757	33	4
+Toyota Plaza ALJ	Erenler Cd No:20/2, Çekmeköy	2916138	4103566	33	9
+Platin Veteriner Kliniği	Güzelyalı mahallesi Atatürk Bulvarı kısım 3, no:118, Atakum	3624654	4134777	33	9
+Hyundai Akbak Plaza	Şht. Ömer Halisdemir Blv No:201, Keçiören	3288549	3997985	33	9
+Toyota Plaza Göktepe	Ören Mah., Hüseyin İbrahim İzmirli Cad., No:, D:7, Ereğli	3149802	4127623	33	9
+Toyota Plaza Öztoprak	E5 Karayolu Üzeri, Belen	3614613	3653503	33	9
+Honda Plaza Kamer	Samsun Bulvarı 8, Tekkeköy	3641174	4123735	33	9
+Ramada Plaza Samsun	Rıhtım Blv. No:3, İlkadım	3633224	4130252	4	9
+Toyota Plaza Toymar	Migros Yanı Mehmet Akif Mah, Doğu Çevreyolu Bulvarı No:99/A, Dulkadiroğlu	3694459	3756330	33	9
+Gamepoint Playstation Cafe	Milli Egemenlik Blv. No 31, Şehitkamil	3735188	3707195	2	9
+Toyota Plaza Muhittinoğlu	Havuzlu Kavşağı, Zübeyde Hanım Blv. No:38, Şehitkamil	3736860	3706894	33	9
+Baraka Cafe plaj	Diyarbakır karayolu 35. Km Dsi kampı bitişiği, Elazığ	3937792	3849838	2	9
+Ramada Plaza Ordu	Zübeyde Hanım Cd. No:211, Altınordu	3789386	4097246	4	9
+Toyota Plaza Ayyıldız	Trabzon Rize Yolu Dsi Lojmanları Karşısı, Ortahisar	3983147	4097697	33	9
+Ramada Plaza Rize	TEMİZEL TURİSTİK TESİSLERİ, SEVGİ CAD NO18, Rize	4058240	4104611	4	9
+Toyota Plaza İkbal	Erzurum-Tortum Yolu No:155 D:157, Yakutiye	4128465	3993759	33	9
+Toyota Plaza Atlas Keşan	İstanbul Yolu Cad No:34/A, Keşan	2666366	4087444	33	9
+Blue Bay Platinum Hotel	Cumhuriyet Blv. No:1, Marmaris	2825115	3684225	4	9
+MADO Fethiye Çalış Plaj	Çalış Plajı, 1085. Sk. No:24, Fethiye	2910825	3666282	1	9
+D La Plaza Restaurant ve Bar	Hacıhamdioğlu Cd. No:17, Alanya	3198802	3654594	1	9
+Toyota Plaza Köşkdere Tekirdağ	İsmet İnönü Bulvarı 30, Süleymanpaşa	2747954	4095410	33	9
+Crowne Plaza Istanbul - Florya	Şenlikköy Mahallesi Yeşilköy Halkalı Cad 95 Florya, Bakırköy	2880210	4096387	4	9
+Ramada Plaza Istanbul Sultanahmet	Fevziye Cd. No:1, Fatih	2895739	4101244	4	9
+Piraye Taş Plak Meyhanesi	Osmanağa Mahallesi, Serasker Cad. Mimar Çıkmazı No:8/A, Kadıköy	2902835	4098966	1	9
+Divan Residence at Bomonti Plaza	İncirli Dede Cd. No: 4, Şişli	2897929	4105617	32	9
+Crowne Plaza Istanbul Harbiye	Dolapdere Cd. No:161, Şişli	2898520	4104873	4	9
+Estecenter Plastik Cerrahi Merkezi	Hakkı Yeten Caddesi, Kıvanç Sk. No:24, Şişli	2900003	4105278		9
+Besler Plaza Düğün Salonu	Çamlıca Mahallesi Gazi Caddesi,1725. Sokak, No:5, Bucak	3058085	3745029		9
+Ramada Plaza by Wyndham Konya	Yeni İstanbul Cd. No:58, Selçuklu	3251157	3793520	4	9
+Usta Dönerci - Kent Plaza	Ziya Ülhak Cd, Selçuklu	3249453	3790550	3	9
+Toyota Plaza ALJ Ankara	İnönü Mah. İstanbul Yolu 9. Km Fatih Sultan Mehmet Bulvarı Batıkent, Yenimahalle	3273473	3994575	33	9
+Crowne Plaza Yalova by IHG	Kadı Cd. No: 96/A, Yalova	2923510	4063617	4	9
+Keyf-i Alem Playstation Cafe	Şht. Taner Çelikdemir Sk No: 1 D:B, Maltepe	2912824	4093268		9
+Crowne Plaza Istanbul Oryapark	Küçüksu Cd. No58, Ümraniye	2910768	4103013	4	9
+MACFit Maltepe Pasco Plaza	Altayçeşme Karayolu Üstü Çamlı Sokak Ofispark, Maltepe	2913511	4093818	24	9
+Ramada Plaza by Wyndham Izmit	Şht. Ergün Köncü Sk. No:10, İzmit	2996967	4077061	4	9
+Toyota Plaza Kocaeli Kaya	Karayolu Sk. No:24, İzmit	2996125	4076180	33	9
+Toyota Plaza Öztoprak Hatay	Odabaşı Beldesi, Akademi Hastanesi Yanı, İskenderun Yolu, 1.km Üzeri, Antakya	3616999	3623615	33	9
+SMS Metal Plastik Boru A.Ş	Atatürk Bl. No: 346/1, Tekkeköy	3645683	4122475		9
+Ramada Plaza by Wyndham Mardin	Beldesi Omerli Caddesi No 31 3.km, Artuklu	4075362	3732695	4	9
+Yilgin hotel plaj restaurant	yılgın köyü bük altı mevkii, Tirebolu	3878057	4099045	4	9
+Ramada Plaza by Wyndham Trabzon	Rize Cd. No:23, Ortahisar	3981719	4098548	4	9
+Datca Masal Gibi Plaj&Restaurant	Mesudiye Hayitbuku mevkii No:31, Datça	2757379	3668531	1	9
+Rubi Platinum Spa Resort & Suites	İncekum Cd. No:38, Alanya	3176476	3662321	4	9
+Crowne Plaza Istanbul Old City	Fethibey Cd. Laleli, Fatih	2895755	4100977	4	9
+Ramada Plaza Istanbul City Center	Halaskargazi Cd. No:63, Şişli	2898727	4105110	4	9
+Crowne Plaza Istanbul - Ortakoy Bosphorus	Dereboyu Cd. No:10, Beşiktaş	2902621	4104931	4	9
+Klinik Anka Estetik ve Plastik Cerrahi	Kadırgalar Cd. No:8 Açık Hava Apt Kat:5 No:16, Şişli	2899174	4104898	6	9
+Analog Plak & Kahve Evi Denizli	Kınıklı Cd. No:5, 20160, Pamukkale	2909321	3774591	2	9
+Analog Plak & Kahve Evi Isparta	Adarlar Sitesi, 3102. Sk. No: 1-3 C, Isparta	3054630	3778595	2	9
+Alpen Plastik PVC Kapi Pencere	Rical Sk. No:13, Karatay	3254380	3789549		9
+Decathlon Konya Kent Plaza AVM	Ataseven Cd. No:2 Kat:1, Selçuklu	3249457	3790489	33	9
+Turkmenoglu Plaza Dugun Ve Kongre Merkezi	Ortaköy Sk. No:6, Selçuklu	3252608	3799006		9
+Vintage Hi-Fi & Plak Cafe	Pirinç Sokak 7C, Altındağ	3286338	3993631	2	9
+Ramada Plaza Istanbul Asia Airport	Muhsin Yazıcıoğlu Cd, Çayırova	2939672	4085555	4	9
+Crowne Plaza Istanbul - Asia by IHG	Dedepaşa Cd No:15, Pendik	2932273	4093836	4	9
+Regus - Istanbul, Maslak Beybi Giz Plaza	99 Maslak Meydan Sk, Istanbul	2902053	4110999		9
+Crowne Plaza Kayseri, an IHG Hotel	Osman Kavuncu Blv. No: 425, Melikgazi	3540110	3874749	4	9
+Crowne Plaza Istanbul Tuzla Viaport Marina	Balıkçılar Sokak 20, Tuzla	2931782	4081408	4	9
+Ramada Plaza by Wyndham Malatya Altın Kayısı	İstasyon Cd. No:24, Yeşilyurt	3828532	3834774	4	9
+İzmir Lüks Araç Kiralama - Platin Oto Kiralama	Kemal Reis Cd. No:7/B, Gaziemir	2713321	3832268		9
+Red Playstation Cafe PS5 PRO / Ümitköy - Ankara	Ümit Mah. (Kocatepe 1919 Coffee yanı) 2496.sokak, Çankaya	3270121	3989598	32	9
+Op. Dr. İlsun Aka Plastik, Rekonstrüktif ve Estetik Cerrahi	393. Sk, Serdivan	3036456	4076033		4
+Playland	Optimum Outlet AVM, Hacı Sabancı Blv. No:28 D:2M08, Yüreğir	3534016	3699039	20	9
+PlayStüdyo	Atay Cd. No: 80, Ümraniye	2911127	4100889	24	9
+Hukuk Plaza	Tekin Sokak 6, Kocasinan	3548513	3872416		9
+Uluç Plaza	Atatürk Blv. No:162, Konyaaltı	3062908	3686240		9
+Platin Antalya	839. Sk. No:17, Muratpaşa	3071151	3689818		4
+Platform Antalya	2107. Sk. SOSYAL TESİS No:25 NO: 25, Muratpaşa	3078758	3685469	1	9
+ONUR PLAZA	Mevlüt Çavuşoğlu Bulvarı No:19, Alanya	3202080	3655025		9
+Jack's Place	green peace hotel yanı, Alanya	3209055	3649367	1	9
+Platin Kuaför	Aydınlı Yolu Cd 94 A, Pendik	2924594	4087668	33	9
+Kayalar Plastik	Kayalar Cd. No:5, Büyükçekmece	2852443	4102386		9
+Park Plaza	Eski Büyükdere Cd. No:14 Kat 11, Sarıyer	2901820	4110806		9
+Ceyhunlar Plastik	4308. Sk. No:4, Karabağlar	2713636	3836263		4
+Mr.moons place	Kahramanlar Cd. 30-40, Kuşadası	2725893	3785849	1	9
+Platinmob Atölye	Saim Çıkrıkçı Cd. No:93, Menderes	2719140	3827093	33	9
+Ağapark Plajı	Plaj Cd, Aliağa	2696953	3883842	31	9
+Erena Plaza	6166. Sk. no:32, Bornova	2722423	3843838		4
+Ege Plaza	Mevlana Blv. No:182/B, Çankaya	3281216	3989077		9
+İzmir Plakçısı	871. Sk. kızlarağası hanı No:19 2.Kat D:115, Konak	2713270	3842129	21	9
+Halil's Place	İnişdibi Cd. No:48, Ula	2833697	3705593	1	9
+Garden PLANT	Özer Sokak 3, Ödemiş	2792749	3821954	33	9
+Playland Bowling	381. Sokak, Altıeylül	2789221	3961282		9
+Kurtdereli Plaza	Karesi	2791470	3966466	33	4
+Platonya Davet	Alaaddinbey Cd. No:102/2, Nilüfer	2891988	4018748		9
+Demo Plastik	Ceviz Cd. No:15, Nilüfer	2892876	4024572		9
+Ceyhan Plaza	Ahmet Yesevi Mah. Sanayi Cad. No:563, Osmangazi	2894424	4027125		9
+Smart Play	Sanayi Cd. Yanyolu Korupark AVM, Osmangazi	2895802	4025174		9
+R Plaza	Akpınar Cd. No:21, Nilüfer	2899866	4021085		9
+Turkuaz Plaza	Turkuaz, Menderes Blv. No:290, Merkezefendi	2905191	3783035	33	9
+Mihraplı Plaza	Mihraplı Cd, Nilüfer	2899352	4020695	32	9
+Özgünen Plastik	2637. Sk, Merkezefendi	2906962	3780595		4
+Kılıçoğlu Plaza	İsmet İnönü 1 Cd. No:13, Tepebaşı	3051750	3977723		9
+Delta Plaza	Sultan Ahmet Cd Delta Plaza No:3B A2 Blok K:3 D:6, Beylikdüzü	2865579	4101196		9
+Bora Plastik	Petrol Ofisi Cd. No:11, Avcılar	2869869	4099036		9
+Planie Kitchen	Doğa Parkı Cd K Blok No:8, Avcılar	2869719	4106333	1	9
+Aktem Plaza	Istoc Trade Center, 1. Yol Sk, Bağcılar	2883015	4106509		9
+Planet Cafe	Köyceğiz Sk. No:20, Bağcılar	2882860	4102921	2	9
+Canel Plaza	Yavuz Sultan Selim Cd. No:15, Bağcılar	2881775	4102799		9
+Başkule Plaza	İnönü Cd. No:122, Bağcılar	2883362	4106234		9
+Platin Peruk	Kuşdili Cd. No:44, Kadıköy	2903296	4098865	33	9
+Omur Plaza	Şair Orhan Veli Sokak 22, Bahçelievler	2887369	4099860	25	9
+Play pizza	Ensiz Sk. No:4, Beyoğlu	2897369	4102892	1	9
+Kontra Plak	Galatasaray Lisesi Yanı, Yeni Çarşı Cd. 60/A, Beyoğlu	2897847	4103166	33	9
+Plan Tourism	Cumhuriyet Cd. No:83, Şişli	2898636	4104281		9
+DedeoĞLu PlastİK	Fabrikalar Cd. Özşahin İşmerkezi No:13 - 15 İçkapı No: 16, Bayrampaşa	2890921	4105128		9
+Mir Plastik	Abdi İpekçi Caddesi 163, Bayrampaşa	2891390	4104539		9
+Platform Turizm	Kızılay Sokağı No:39 Kat:1, Bayrampaşa	2891621	4103770		9
+Kar Plaza	Kayışdağı Cad. Karaman Çiftlik Yolu, Ataşehir	2910609	4097869		9
+Papirus Plaza	Ayazma Cad. No:37, Kağıthane	2898235	4108345		9
+Platin Nişantaşı	Pilatespointstudio Nişantaşı, Vali Konağı Caddesi 3/A, Şişli	2898808	4104932	33	9
+Beytem Plaza	Büyükdere Cd. Cevahir AVM D:301, Şişli	2899073	4106302		9
+Barbaros Plaza	Emirhan Cd. No:113, Beşiktaş	2900798	4105876		9
+Vodafone Plaza	Büyükdere Caddesi 251, Sarıyer	2902439	4111299		9
+Link Plaza	Maslak, Sarıyer	2901486	4110835	1	9
+Plan A	Orjin Maslak İş Merkezi, Eski Büyükdere Cd. No:27 D:4 -2. Kat, Sarıyer	2901872	4110872	24	9
+Polaris Plaza	Ahi Evran Cd. No:21, Sarıyer	2901848	4111255		9
+Deplasman Playstation	Feritpaşa mah. Malazgirt sok. Ergen sit, Selçuklu	3249131	3788750	2	9
+Bey Plaza	Şht. Furkan Doğan Cd, Karatay	3254233	3786201	19	9
+Somuncu plaza	Şht. Ömer Ali Ağaoğlu Sk. 12a, Selçuklu	3249271	3789558	32	9
+Akinci Plaza	YAŞAMKENT MAHALLESİ 3158 CADDE Akıncı plaza, D:12B, Çankaya	3265185	3986477	19	9
+Yargıçlar Plaza	84176. Sk, Çukurova	3526450	3704928		4
+MNS Plaza	Cumhuriyet Caddesi 48, Seyhan	3531878	3699532	6	9
+Sarmat Plastik	2401. Sk. No:6/A, Yüreğir	3535398	3698948		4
+Elit Plaza	Protokol Yol Lokoil Karşısı, Şahinbey	3741095	3705552		9
+Şimşek Plaza	Şebboy Cd. No:91, 16400, İnegöl	2950800	4008729		9
+La Plage No.14	Plaj Yolu Sk. no:14B, Kadıköy	2908076	4095736	1	9
+Üner Plaza	ÜNER PLAZA, Erkut Sk. NO:4, Ataşehir	2910342	4097243		9
+Ar Plaza	Gülbahar Sokak 13, Kadıköy	2909859	4097359		9
+Neşe Plastik	TOSB 5. Cadde no:3 Şekerpınar Mh, Gebze	2941247	4087155		9
+Zümrüt Plato	Mehmet Yavuz Caddesi 56, Beykoz	2909484	4113434		9
+Çerkes Plaza	Polonezköy Yolu No:52, Beykoz	2915908	4111014		9
+Plaza Baff	Petrol Mah	3003745	4075500		9
+Dosima Plaza	Mehmet Akif Ersoy Cd. 9/A, Yenimahalle	3277235	3997397		9
+PlayStudio Cekmekoy	Gaziler Cd. No:2, Çekmeköy	2919142	4101679	24	9
+Tınmazol Plaza	Kültür Sk. No:226, Gerede	3220065	4078822		9
+Akra Plaza	100. Yıl Blv. No:2, Canik	3634967	4127253		9
+Neco Plaza	Kale Mah. No:10, Samsun Merkez, Samsun, İlkadım	3634257	4128942		9
+Kanaat Plaza	İslahiye	3665274	3702589		4
+Şahinbey Plaza	102232. Sk. No:10, 27470, Şahinbey	3731723	3702626		4
+Yılmazlar Plaza	Bülbülzade mahallesi 93 nolu cadde, Yeşilvadi Blv no:105/G, Şahinbey	3734634	3703673		9
+Ottoman Plaza	8 Şubat Mah 94 Nolu Cad No:24, Şehitkamil	3737475	3709485		9
+Morev plaza	4049. Sk. No:7/c, Karaköprü	3879545	3721228		4
+Platoda Mola	Pokut-Şenyuva Yolu, Çamlıhemşin	4102224	4096170	4	9
+Platin Kids Akademi	3. Sokak, Edirne	2658041	4168217	10	9
+By Brothers Eat&Play	3805. Sk. No:42, Kepez	3065617	3690290	2	4
+Elegant Plaza Antalya	4261. Sk. No : 4, Kepez	3064492	3691205		4
+Corendon Playa Kemer	Başkomutan Atatürk Caddesi 195, Kemer	3057087	3668773	4	9
+Ambassador Plaza Hotel	Kavaklı Cd. No:14, Kemer	3056563	3660248	4	9
+Paul's Place Cafe	Yeni Kapı Sk. No:24, Muratpaşa	3070683	3688246	2	9
+Ali Peçen Plaza	Kızılırmak Cd. No:22, Muratpaşa	3071639	3690068		9
+2 Brothers Place	Best Homes East, Şirinevler Sk. B Block No:16/1, Alanya	3198468	3654976	1	9
+Osman's Place Restaurant	Fatih Cd. No:14, Alanya	3203884	3653444	1	9
+Dent Plaza Group	Sorgun Mah, Akın Cad No: 100, Manavgat	3143435	3677666	6	9
+Hyundai Derya Plaza	Gazi Mustafa Kemal Blv. No:623/A, Mezitli	3454483	3675834	33	9
+Gürel Oto Plaza	Akçay Cd. No:28, Gaziemir	2713583	3835873	33	9
+Plaza Otel İzmir	Mithatpaşa Cd. No:285, Balçova	2703366	3839298	4	9
+Egn Fittings and Plastik	Aydınlar Cd. No:85, Bornova	2723677	3841543	33	9
+Platon Beach Club	Gülkent Ege Cd. 2/1, Dikili	2681264	3915804		9
+45'lik Plak Evi	Mirkelam Hanı, Hisarönü, 914. Sk. No:12, Konak	2713374	3842236	33	9
+Çiçek Plaza Izmir	Fatih Caddesi 1/23, Bornova	2718069	3844084		9
+Hoi coffee and plants	331. Sk. No:5 D:1, Konak	2712153	3841046	2	4
+Turkcell İzmir Plaza	367/7. Sokak 12, Bornova	2720472	3844930		9
+GL Platform Fuarcılık	Ankara Cd. No:97, Bayraklı	2719377	3845317		9
+Dark Playstation Cafe	Kıbrıs Şehitleri Cd. No:210/6, Bodrum	2741080	3704187		9
+Akın Playstation Salonu	32. Sk. No:29/B, Efeler	2784528	3784501		4
+Toyota Plaza Altan	İZMİR YOLU 5.KM ÇAYIRHİSAR MEVKİİ, BALIKESİR	2790570	3960540	27	9
+Baştaş Hyundai Plaza	1056 Sokak No:1, Bandırma	2797737	4034153	33	9
+Plaza Erkek Kuaförü	Dere Mahallesi Ordu caddesi adıgüzelpasajı, Bandırma	2796859	4035186	33	9
+Honda Plaza İnallar	İnallar Özlüce Plaza, İzmir Yolu Cd No: 356, Nilüfer	2891920	4021388	33	9
+Tepsan Tekirdağ Plastik San ve Tic. AŞ	100. Yıl Caddesi 5, Malkara	2748160	4097297		9
+Evkur Bursa Plaza	Atatürk Cd. No:67, Osmangazi	2906320	4018337	33	9
+Sun Planet Solaryum	Nilüfer Hatun Cad. Balkar Apt. No:146 Nilüfer	2897771	4022498	33	9
+Denizatı Camping - Plaj	Kapaklı Köyü, Armutlu Gemlik Yolu Üzeri, Yalova	2900240	4047043		9
+Violet Garden Planter	Cemil Topuzlu Cad. Mehtap Sk. Mehtap Apt. No:22/A, Kadıköy	2906004	4096663	33	9
+Green White Plaza	Green White Plaza, Akpınar Cd. No:5, Nilüfer	2899928	4020740		9
+Turex Turizm Plaza	140. Sk. No:35, Esenyurt	2868114	4102118		4
+Toyota Plaza Sonkar	Çobançeşme Mahallesi, Kımız Sokaği No: 50, Bahçelievler	2882492	4099376	33	9
+Toyota Plaza Köşkdere	Önerler Köyü Yolu 4, Çorlu	2786662	4114108	33	9
+Coko-Werk Plastik	Zafer Sk. No:11, Çerkezköy	2798318	4129976		9
+Üstün Plastik ~ Plastmore	25. Cadde No:14, Başakşehir	2879122	4109461		9
+Milya Plastik Showroom	İstoç Toptancılar Çarşısı 2417. Sokak, Z Blok, No:, D:109, İstanbul	2882899	4106799	33	9
+Marmara Place Hotel	Mithatpaşa Cd. :11/15, Fatih	2895327	4100687	4	9
+Hyundai Odak Plaza	Londra Asfaltı Caddesi 42, Zeytinburnu	2890739	4101494	33	9
+Berlin Platz Pub	Pavlonya Sk. no:22, Kadıköy	2902607	4098954		9
+Planet Paprika Hostel	Taksim Akarcası Sk. No:3, Beyoğlu	2898309	4103680	4	9
+PALP Play and Learn	Ofton Elysium Fantastic Residence, İncirli Dede Cd. No: 2E, Şişli	2898063	4105521		9
+Hyundai Erk Plaza	67. Sk. no:2, Bayrampaşa	2890222	4106007	33	4
+İstanbul Plastik Ambalaj San Tic Ltd Şti	Ferhatpaşa Caddesi 8, Bayrampaşa	2891567	4104195	33	9
+River Plaza İstanbul	Büyükdere Caddesi 181, Şişli	2900944	4107725		9
+Planet Veteriner Kliniği	Atatürk Cd. aydın plaza D:323B daire: 5 zemin kat, Döşemealtı	3059698	3700039	33	9
+1. Levent Plaza	Büyükdere Cd. No:173, Şişli	2901385	4107662		9
+Sarıyer Korusu Plato	Eski Sular Cd. No:19, Sarıyer	2904551	4117258		9
+Boğaziçi Et Plaza	Küçük Kumköprü Cd. 12/A, Karatay	3251514	3786434	33	9
+Hyundai Öntur Plaza	Ankara Caddesi 198/a, Karatay	3252079	3791676	33	9
+Tek Metal Plastik	İ. Şenlikçi Cd. No:4, Odunpazarı	3065325	3974420		9
+Ş.Altınsoy Hyundai Plaza	İstanbul Yolu 12. km. Bahçekapı 6. Cadde No: 1 2 Şaşmaz ANKARA, Yenimahalle	3271306	3994486	33	9
+Toyota Plaza Mıçı	Mersin Yolu, Sasa Fabrikası, Karşısı 10 km, Seyhan	3519629	3699379	33	9
+Mars Playstation Cafe	İnönü Blv. 77/B, Cihanbeyli	3292913	3865419	2	9
+Ata Hyundai plaza	Mevlana Bulvarı 148, Çankaya	3281352	3989947	33	9
+Alsa Alüminyum ve Plastik	Numara 50, Ankara Yolu Cd, Osmangazi	2907784	4019178	33	9
+Toyota Plaza ASF	Soğanlik D-100 Kuzey Yanyol No: 30/B, 34880, Kartal	2920023	4091046	33	9
+Turkcell Kartal Plaza	Dipçik Sokak 31, Kartal	2921054	4089926		9
+Toyota Plaza Baykar	Çınardere Mah., E-5 Yanyol Kavşağı, Dumankaya Plaza, Pendik	2923833	4088952	33	9
+Şenel Plastik Cerrahi	Suadiye, Bağdat Cad. Mine Apt. No:450 / 2, Kadıköy	2908518	4095798	6	9
+Sıtkı Bey Plaza	Atatürk Cd. 82-1, Kadıköy	2909234	4098070		9
+Else Kablo Ve Plastik	13. Cadde 12, Gebze	2945511	4083083		9
+Toyota Plaza Nataş	Mümindere Cad No:43, Kadıköy	2908705	4098640	33	9
+UNILEVER PLAZA ÜMRANİYE/İ	Saray Mah. Dr. Adnan Büyükdeniz Cad. No: 13 Ümraniye/İstanbul 000000	2911984	4103517	13	9
+The Place Suites Ataşehir	Hüner Sokak 24, Ümraniye	2912803	4100216	4	9
+Hyundai Coşkun Plaza	Barbaros Cd. No:9, Ümraniye	2917865	4102470	33	9
+Plan B Cafe	Yurtsever Sk. No: 34, Beykoz	2908802	4108950		9
+Meydan Playstation Cafe	Fatih Blv. No:170/2, Sultanbeyli	2926527	4096737	2	9
+Toyota Plaza Sandıkçı	Eskişehir Cd. NO:78, Arifiye	3038200	4072110	33	9
+Sanibey Lastik Plaza	1158. Sk, Yenimahalle	3275251	3996861	28	4
+Hyundai Fertan Plaza	Nazar Sk. no:18, İzmit	2995468	4073573	33	9
+Fatih Platin Pastanesi	Osmangazi Cd 63/B, Keçiören	3285752	4001619	33	9
+PlayPark Arasta Avm	Akasyalar Caddesi 22, İzmit	2997673	4076665		9
+Livane PlayStation Cafe	Hasan Kahya Sk. No:5/C, Akçakoca	3112319	4108772	2	9
+Toyota Plaza Hızel	E 80 Karayolu Altınpınar Mevkii 6.Km, Düzce	3122653	4080961	33	9
+Platin Düğün Salonu	Kanal Sk, Kırıkhan	3635530	3649681		9
+Toyota Plaza Özdemir	Bulvar Üzeri Sanayi Çarşısı No:33, Osmaniye	3622425	3706319	33	9
+Ramada Plaza Kahramanmaraş	Prof. Dr. Necmettin Erbakan Blv, Onikişubat	3682111	3760056	4	9
+Toyota Plaza Çayırcıoğlu	Recep Tayyip Erdoğan Bulvarı No:338, Haliliye	3885769	3716125	33	9
+Erdem Auto Plaza	Güneydoğu Galericiler Sitesi, 8200 Sk No 4, Kızıltepe	4060398	3718343	33	9
+Toyota Plaza Timurağaoğlu	Mardin Cd. No: 365, Kızıltepe	4063623	3723734	33	9
+Sato Kutay Plaza	Mahabat Bul Lunapark Karşısı, Kayapınar	4015530	3793449		9
+Honda Ateş Plaza	Atatürk Bulvarı 526, Altınordu	3792176	4097530	33	9
+Honda Plaza Kardelen	Şanlıurfa yolu 63/B, Kayapınar	4019427	3793268	33	9
+Toyota Plaza Kardelen	Mevlana Halit Mahallesi, Urfa Bulvarı No:53 21080 Bağlar	4019467	3793303	33	9
+Toyota Plaza Akten	Mustafa Kemal Blv. No:129, Altınordu	3795303	4097749	33	9
+Toyota Plaza Atlas Edirne	E-5 Karayolu Caddesi No:59, Edirne	2662158	4162741	33	9
+Toyota Plaza Bakırcılar Fethiye	Sarıkız Mevki Muğla Yolu Üzeri, Fethiye	2912271	3668048	33	9
+Muar Cafe ve Plaj İşletmesi	İskele Sk. No:47, Kaş	2941653	3626155	2	9
+33'lük Plak Cafe&Bar	Hamam Sokak 6, Muratpaşa	3070744	3688271		9
+Toyota Plaza Bakırcılar Antalya	Serik Cd. No:255, Kepez	3077893	3691616	33	9
+Cangarlar Hyundai 4S Plaza	Serik Cd. No:243, Kepez	3077721	3691507	33	9
+MACFit Mersin Örs Plaza	Mahallesi, 2224. Sk, Yenişehir	3456923	3677558	24	9
+Smyrna Plato & Wedding Hall	9556. Sk No:2, Menderes	2713712	3822471		4
+Oda Plant Coffee Shop	Mustafa Kemal Sahil Blv. No:625/A, Konak	2708911	3839842	2	9
+Toyota Plaza Yatu Bodrum	Kötekli Mh. 200. Sk. 1. Kısım No:16/2 Menteşe/Muğla 02523639677	2736870	3705579	27	9
+Jasmin pansiyon- plaj oteli	(İASOS) kıyıkışlacık/zeytinlikuyu, Milas	2752334	3725520	4	9
+Toyota Plaza Yatu Muğla	200. Sk. No:16 D:2, Menteşe	2837225	3717495	33	4
+Panorama Plaza Hotel Restaurant	Yüksekkum Cd. NO:1, Köyceğiz	2867930	3695909	4	9
+Yerce Kosk Fotograf Platosu	Iştınlı Sk. No:9, Karesi	2788089	3964621		9
+Analog Plak and Kahve Evi	657. Sk. No: 11, Merkezefendi	2902626	3779543	2	4
+Taşcı Plaza Düğün Salonu	Merkez, 19 Mayıs Blv. No:20, 34517, 34517 Esenyurt/İstanbul	2867630	4103292		9
+Planet Pet Veterinary Clinic	Süleymanbey Sk. Ay Apt 4/9, Beşiktaş	2900678	4106537	33	9
+Çarşı İnternet ve Playstation Cafe	Cengiz Toytunç Cd, Korkuteli	3020064	3706731	2	9
+Maslak Kuaför No 1 Plaza	Eski Büyükdere Cd. No:1, Sarıyer	2901430	4110785	33	9
+Oluç Plaza Düğün Salonları	Merkezefendi	2910220	3779293		4
+Çakmak Plaza Alışveriş Merkezi	Çakmak Cd. No:37, Seyhan	3532536	3698890	19	9
+Ankara Ticaret Merkezi Plazası	Ankara Ticaret Merkezi, 1450. Sokak 1E, Çankaya	3281192	3989913		9
+Planet Sports & Health Club	3 Melikgazi Melikgazi Mahallesi sivas bulvarı, İpeksaray AVM no:182	3552625	3873217	24	9
+Plaza Premium Bosphorus Lounge	Sabiha Gökçen Havaalanı, Pendik	2930657	4090457		9
+Marmaray Süreyya Plajı İstasyonu	Maltepe	2912425	4092677		4
+Filifu Cafe N' Play	Hacı Bayram Veli Cd No:19E, Maltepe	2915819	4094488	2	9
+PlayStation Batıkent Arena Cafe	Kentkoop Mah 1864.sok yeşimcan sitesi b1 blok No 17-23/c, Yenimahalle	3271431	3996608		9
+Arka Plan Sanat Galerisi	Cumhuriyet mah. Çark cad, Menekşe Sk. No:3, Adapazarı	3039329	4077760	2	9
+Sivas Ford Plaza - Otokurt	Sultan Şehir Blv No:146, Sivas	3706790	3975804	33	9
+Ayintap Hyundai 4S Plaza	52009. Cd. No:30, Şehitkamil	3736823	3707615	33	4
+İnci Plaza Düğün Salonu	Biriketçiler Sit, Nizip	3777146	3699619		9
+ANNA RESTAURANT - Çalış Plajı, Fethiye	Curry Palace Indian Cuisine Çalış Beach, 1054. Sokak 38, Fethiye	2910998	3665961	1	9
+Game House Playstation & Internet Cafe	Alanya	3201154	3654822		4
+Esen Butik Otel Cafe Plaj	Leman Akpınar Caddesi 56, Edremit	2693096	3957871	4	9
+Bodrum Platinum Otel Restaurant & Beach	Cumhuriyet Cd. No127, Bodrum	2743707	3703248	4	9
+Aydin Adnan Menderes Plastik Cerrahi	Tıp Fakültesi, Efeler	2785987	3785473		9
+Estetik ve Plastik Cerrah Ayhan Okumuş	İlknur Sk. D:224 B Blok No: 1/B Kat: 6 D:10, Nilüfer	2897864	4021985		9
+Crowne Plaza Istanbul - West by IHG	Ali Çebi Cd. No:5, Büyükçekmece	2862656	4104816	4	9
+Ustun Kazan Plastik Tel Orme	Başakşehir	2879850	4106801		4
+Crowne Plaza Istanbul Zeytinburnu by IHG	Basketbol Gelisim Merkezi, 10. Yıl Cd. No:2/1, Fatih	2891963	4099733	4	9
+Reel Kart Plastik Kart Sistemleri	10453. Sk No. 14, Karatay	3252782	3790503		4
+Nur Plastik Otomotiv Ürünleri Sanayi	Kaynarca Cd. No:15/1, Pendik	2928539	4090295		9
+TURKCELL KÜÇÜKYALI PLAZA B BLOK	Aydınevler Mahallesi İnönü Caddesi no:20 (Turkcell Genel Müdürlük B	2911811	4095527	13	9
+Tisan Engineering Plastics Industry and Trade Ltd. Şti.	Yavuz Selim Caddesi 86.Sk, Çekmeköy	2923489	4103466		9
+Belsa Plaza Izmek Kurs Merkezi	Belsa Plaza, İzmit	2992953	4076534		9
+Beyaz Saray Grand Plaza Nizip	Taşköprü Cd. No:6, Nizip	3777026	3699555		9
+Dilek Ağacı Butik Otel - Plaj - Restoran	Yahşi Mah. Yalı Cad. No:58 Ortakent, Bodrum	2734015	3701918	4	9
+ACK Plastik Balonlu Naylon Balonlu Torba	Şehit Uğur Hancı Sokak 10, Avcılar	2869595	4099248	33	9
+Atelye 70 Şehir Planlama Anonim Şirketi	Tomtom Mahallesi Kumbaracı Yokuşu, Tercüman Çk. No:12, Beyoğlu	2897702	4102892		9
+Lp Yagmur Plastik Mobilya Ayak ve Aksesuar	Tikveşli Sk, Eyüpsultan	2891803	4103853	33	9
+Op. Dr. Mehmet Kartal - Plastik Cerrahi	Venüs Apartmanı, Teşvikiye Cd. No:24 Kat 5 Daire 14, Şişli	2899178	4105136	6	9
+Çankaya Plastik Sanayi Ticaret Limited Şirketi	Ağrı Cd. No:114, Sultanbeyli	2930954	4095961		9
+Can Plastik Koruge Dranaj Boru imalatı	3706. Sokak 43, Yenimahalle	3274038	4001213	33	9
+Alkan Plaza Düğün Salonu ve Kongre Merkezi	Birecik çıkışı Muayene İstasyonu yanı	3800644	3703372		9
+Oz Yildirim Kardeşler Plastik Dograma Isi Cam	Sanayi Sitesi 20. Sk, Edirne	2657918	4166069	33	9
+Üçsan Plastik ve Kalıp Sanayi ve Ticaret Limited Şirketi	Millet Cd. No: 16, Silivri	2810418	4107294		9
+Şeffaf Kartvizitci ( Plastik Kart Üretim - Matbaa - Promosyon )	Gümüşsuyu Cd. Cevteks Çarşı No:64/36, Zeytinburnu	2891444	4103022		9
+Op. Dr. M. Hakan Bulam Estetik Plastik Cerrahi	Nişantaşı, Vali Konağı Cd. No:26 Kat:5, Şişli	2899096	4105117		9
+Barbaros Koçak Honda Ufuk Plaza Servis Müdürü	Cumhuriyet Blv. No:214, Odunpazarı	3056088	3976230	33	9
+Kayalar Plaza Otomotiv Kia Servis ve Yedek Parça	Karamürsel Cd. No: 366, Başiskele	2995461	4072520	33	9
+Saray Plaza ( Düğün ve Toplantı Salonu & Gösteri Merkezi )	Hatay otogar yani, Antakya	3613502	3623267		9
+Op. Dr. Bahadır Çelik Estetik ve Plastik Cerrahi Uzmanı	Şenol Çimen apartmanı, Tekelioğlu Cd. No:9 D:2. Kat Daire 6, Muratpaşa	3074707	3685621		9
+Op. Dr. Levent Ates Estetik Plastik ve Rekonstruktif Cerrahi	2360. Sk. No:7A, Efeler	2781043	3785106		4
+Mehmet Surmeli MD Board Certified Plastic Surgery Clinic	Mim Kemal Öke Cd. Kristal apt No:17 Kat:2 D:4, Şişli	2899101	4104957		9
+Doç. Dr. Yalçın Bayram Estetik ve Plastik Cerrahi Kliniği	Bostan Sk. No: 2, Şişli	2899300	4105006		9
+Op. Dr. H. Seçkin Okşar Estetik, Plastik ve Rekonstrüktif Cerrahi Kliniği	Metin Kasapoğlu Cd. No:19-A D:9, Muratpaşa	3071940	3687134	6	9
+Playbowling	Doğan Demircioğlu Cd. No:2, Pamukkale	2908946	3775392		9
+Plastherm	Ömerli Tuna Sok. No:12, Arnavutköy	2863248	4111488		9
+Platinumdentclinic	Sarayaltı Caddesi 35A, Dulkadiroğlu	3693133	3758330	6	9
+Playa Tropical	Pamukova Mevkii Kume Evleri No: 922/3, Çeşme	2624969	3826920	1	9
+Plastform Mimarlık	Barbaros Mah. Şehit Gürsoy Cad. No:121, Çanakkale	2641312	4013150		9
+Edirne Plaza	İstasyon mah. Şehit Emniyet Müdürü Ertan Nezihi Turan cad. No:46, Edirne	2657140	4166423		9
+Platinum Jewellery	Halley Shopping Center, Cumhuriyet Cd. No:30 D:M, Marmaris	2823067	3680194	33	9
+Gabaklar Plajı	Datça	2757854	3668400	31	4
+Büyükçakıl Plajı	Kaş	2965158	3619162	31	4
+Çınarlar Plajı	Hükümet Cd, Kaş	2964432	3619714	1	9
+Platin Yachting	Fevzi Çakmak Caddesi 31A, Fethiye	2910327	3662248		9
+Recep Place	Belediye Cd. No:96, Fethiye	2911105	3662094	1	9
+Kargıcak Plajı	Antalya	3056765	3675230		4
+Keskin Plastik	No:84, Ali Çetinkaya Cd, Muratpaşa	3071661	3688869	20	9
+Rasmus Place	pop in restouran, Spor Cd. No:15, Alanya	3198655	3655374	1	9
+Jack's Place	3144. Sk, Bodrum	2740690	3703467		4
+Pamuk Plaza	1443. Sk. No:10, Konak	2717232	3842893		4
+Platin Kuaför	Barbaros Cd. No:229, Alanya	3211401	3647272	33	9
+Medikal Plaza	Medikal Plaza, 1919. Sk. D:No : 3/1, Yenişehir	3459304	3678631	6	9
+Uğur Plaza	Ahmet Paşa Cd. No:28, Kocasinan	3549285	3872453		9
+Dağ plaza	Hastane Cd. No:43, Manavgat	3144110	3679091		9
+Play Bowling	Akçay Cd. No:101, Gaziemir	2713517	3833837		9
+Ada plaza	Kahramanlar Cd. No15, Kuşadası	2725868	3785888	19	9
+Ase plastik	10025. Sk. No:22, Menderes	2720441	3819900		4
+Batili Plastik	Estim Sanayi Sitesi Metal İşleri 1. Cad. No: 25-27 Kısıkköy, Menderes	2719544	3827533		9
+Sertsan Plastik	10009. Sk. NO:14, Menemen	2702627	3853648		4
+Esen Plastik	Hacı Sabancı Osb Atatürk Bulv. D:55, Sarıçam, Adana	3562224	3698497		9
+Arslan Plaza	16 nolu cadde No:141, Şahinbey	3733862	3703670		9
+Plaj Cafe	Şaşkın Bakkal, Kadıköy	2907147	4095899	2	9
+Lar Plastik	Malkara Organize Sanayi Bölgesi Metsab Karısı	2701268	4088485		9
+Planet Yazılım	İsmet Kaptan Mahallesi Şair Eşref Bulvarı Montrö İş Merkezi No :35/1, Konak	2714071	3842759		9
+İnce Plaza	288/5. Sk. No:2, Bayraklı	2718038	3845239		4
+Plaza Cubes	Palladium Tower, Kardelen Sokak 2, Ataşehir	2910050	4098433		9
+Platin Eczanesi	kazımdirik mh. 367/7 sk. no:14I, Bornova	2720591	3844763	7	9
+Aydemir Plaza	286/6. Sokak 1, Bayraklı	2718345	3845306		9
+Petek Plastik	Vali İhsan Dede Cd. No:16, Selçuklu	3261268	3799659		9
+The Plaza Bodrum	Herodot Bulvarı, Bodrum	2749142	3709982	4	9
+İZMİR Platform	Akalan mahallesi 1556 sokak no 26 Kemalpaşa İzmir	2748712	3844381	33	9
+Evran Plak	8 Eylül Cd. 3 B, Şehzadeler	2742886	3861400	33	9
+Plaza Turizm	Oulu Cd. no:33/A, Osmangazi	2901979	4021043		9
+Platini Spor	Ressam Şefik Bursalı Cd. No:9, Osmangazi	2906554	4018261	33	9
+Berk Platin	Mudanya Yolu, Sanayi Cd. No: 521, Nilüfer	2894683	4026920		9

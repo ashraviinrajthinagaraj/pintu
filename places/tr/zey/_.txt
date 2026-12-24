@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_52_77 3_54_75 3_53_76 3_53_79 3_52_79 3_52_80 3_54_76 3_55_76 3_59_81 3_58_72 3_65_79 3_72_73 3_54_74 3_51_80 3_57_73 3_58_75 3_53_78 3_58_82 3_58_81 3_56_82 3_74_73 3_67_72 3_55_79 3_52_78 3_53_81 3_53_82 3_53_83 3_56_73 3_57_82 3_55_73 3_64_73 3_59_80 3_57_81 3_59_72 3_61_73 3_82_82 3_56_75 3_58_73 3_57_80 3_72_82 3_70_74 3_55_82 3_60_72 3_56_76 3_62_73 3_63_73 3_64_72 3_65_72 3_67_73 3_68_72 3_80_75 3_76_75 3_66_72 3_55_77 3_66_73 3_68_73 3_69_73 3_58_80 3_62_74 3_71_73 3_55_74 3_54_79 3_74_74 3_54_77 3_60_79 3_86_76 3_54_78 3_56_74 3_54_80 3_54_81 3_71_81 3_54_82 3_62_81 3_75_81 3_72_72 3_64_75 3_56_77 3_63_81 3_61_79 3_60_81 3_55_75 3_70_81 3_55_78 3_60_76 3_57_75 3_57_76 3_55_80 3_57_77 3_57_78 3_56_78 3_58_77 3_56_80 3_55_81 3_56_79 3_57_74 3_78_79 3_61_74 3_87_75 3_76_81 3_60_75 3_60_74 3_63_74 3_63_75 3_64_74 3_65_75 3_61_75 3_59_78 3_59_77 3_59_76 3_58_79 3_61_77 3_62_76 3_64_79 3_60_78 3_60_77 3_65_76 3_66_74 3_68_75 3_69_74 3_70_73 3_68_76 3_69_75 3_69_77 3_70_77 3_71_74 3_70_78 3_68_78 3_71_77 3_69_79 3_60_80 3_65_80 3_61_81 3_63_80 3_64_80 3_66_80 3_67_81 3_69_81 3_62_82 3_65_82 3_69_82 3_71_72 3_63_82 3_78_82 3_73_72 3_73_73 3_72_80 3_72_74 3_71_83 3_73_74 3_73_75 3_73_80 3_73_82 3_74_79 3_73_79 3_74_82 3_64_83 3_75_73 3_75_74 3_76_76 3_75_76 3_77_74 3_78_73 3_77_73 3_79_74 3_80_73 3_78_77 3_80_74 3_81_74 3_81_75 3_82_75 3_70_84 3_81_77 3_80_77 3_78_81 3_79_81 3_79_80 3_79_82 3_75_82 3_80_81 3_81_82 3_82_74 3_83_75 3_82_79 3_84_74 3_86_78 3_89_74 3_86_77 3_86_81 3_83_82 3_88_75
+Zeytinpark	No:, Rauf Denktaş Cd. No:12, Zeytinburnu	2890473	4099934	20	9
+Zeytuna	Hayriye Cd. No:12, Beyoğlu	2897944	4103181	1	9
+Zeydali Hotel	Zeytinli Köyü, No:168, Gökçeada	2587149	4018982	4	9
+Zeytin Restaurant	Bozdoğan Nazilli Yolu	2833239	3771013	1	9
+Zeytinlik Bodrum	Konacık Mahallesi Atatürk Bulvarı No: 114/B1 Pamir İş Merkezi Muğla, Bodrum	2738877	3704985	17	9
+Zeytinpark Tesisleri	Manisa Cd. No:151, Yunusemre	2735586	3865014		9
+Zeytinburnu Belediyesi	Belediye Caddesi 5, Zeytinburnu	2890985	4099637		9
+Zeyrek Cafe	Atatürk Blv. No:23/1, Fatih	2895894	4102057	2	9
+Sakar Zeybek	Kalfa Çeşmesi Sk. No:20, Kadıköy	2904038	4101096	1	9
+Zeyno Pasta	Kızlar Pınarı Caddesi 73B, Keçiören	3287527	3998774	33	9
+Zeytin Han	Gümrük Cd. No:34, Şahinbey	3738453	3706561	17	9
+Alacati Zeynep Hotel	1009. Sk. No:1, Çeşme	2637492	3828379	4	4
+Urla Zeytin Otel	Neyzen Tevfik Cd. No:517, Urla	2676831	3836369	4	9
+Adatepe Zeytinyağı Müzesi	Sahil mah. Küçükkuyu, Ayvacık	2660098	3954745	21	9
+Zeytin Cafe Küçükkuyu	Liman İçi Küçükkuyu, Ayvacık	2660232	3954602	2	9
+Zeytinada Pansiyon ve Gözleme	Gazipaşa-Anamur yolu (D-400 no 32, Gazipaşa Antalya TR, Kışla mevkii	3248364	3613102	4	9
+Zeytindalı Kahvalti Mangal	Buca	2727037	3832590	1	4
+Mydanose Meze ve Zeytinyağlı	Girne Blv No 69/C, Karşıyaka	2710696	3845744	1	9
+Apama Zeytinli Bahçe	Foça İzmir Karayolu No:2	2690491	3867663		9
+Nermin Hanım Zeytinliği	Havran Mescit Mah. Edremit - Balıkesir Yolu Cad. No: 32/4-5	2711274	3955557	1	9
+The New Hotel Zeybek	Fevzipaşa Bulvarı, 1368. Sk. No: 5, Konak	2714206	3842293	4	9
+Zeynel İnegöl Köftecisi	İnegöl Bursa Karayolu 6.km	2944433	4011821	1	9
+Zeynel Inegol Koftecisi	Zeynel ®️ilk i negöl Köftecisi 1961 TEK ŞUBE, Bursa Eskişehir Yolu, İnegöl	2948964	4009238	1	9
+Zeytinlik Balık Restaurant	WEST İSTANBUL MARİNA, Ulusum Cd. No:22 İç Kapı No:6, Beylikdüzü	2865605	4096377	1	9
+Novotel Istanbul Zeytinburnu	Kennedy Cad. No:56, Zeytinburnu	2890170	4098021	4	9
+Cafe Teras Zeytinburnu	58. Bulvar Cd. No:149, Zeytinburnu	2890445	4098613	2	9
+Arkas Volvo Zeytinburnu	Abay Cd. No:62, Zeytinburnu	2890944	4098859	33	9
+Zeytin Kafe Bar	Moda Cd. 30/A, Kadıköy	2902498	4098828		9
+Zeynep Sultan Hotel	Zeynep Sultan Cami Sk. No:17, Fatih	2897806	4101001	4	9
+ibis Istanbul Zeytinburnu	Kennedy Cad. N56, Zeytinburnu	2890212	4098043	4	9
+Zeytin Kahvaltı Salonu	Org. Kıvrıkoğlu Cd. No:70, Tepebaşı	3044288	3979652	2	9
+Muhsine zeynep ortaokulu	15, Mektep Cd, Maltepe	2910867	4094872	10	9
+Zeynep Gökalp Atelier	Ertuğrul Gazi Sk. Metropol İstanbul C1 Blok K:27 D:393, Ataşehir	2912021	4099430	33	9
+Zeynepp Cafe & Patisserie	Polonezköy Mahallesi, Beykoz	2921144	4111304	2	9
+Alacati Zeytin Konak Hotel	Fahrettin Altay Caddesi 4, Çeşme	2637981	3828253	4	9
+Zeytinli Konak Butik Otel	Şirince Köyü 209, Sokak No:10, Selçuk	2743173	3794313	4	9
+Hasan Tefik Restoran ve Zeytinyağı	Alsancak Sk. No:2, Bozcaada	2606987	3983478	1	9
+Zeytinseli Zeytin Ve Zeytinyağı Fabrikası	Balat Köyü, Söke	2727260	3750460		9
+Zeynep Okçu Ballet School	Atatürk Bulvarı, Yahya Çavuş Cd. No:6, Bodrum	2738617	3704900		9
+Offal Lokanta Zeytinyaglilar ve Meze	Caher Dudayev Blv No:157/c, Karşıyaka	2709082	3846474	1	9
+Havran Zeytindalı Wedding Hall	Cumhuriyet Cd. No:175, Havran	2708203	3955930		9
+Zeynel Ergin Gevrek Fırını	1466. Sk. no: 2, Konak	2714512	3843843	33	4
+Zeytinburnu İstasyon Mevlana Pide	Meydan Sk, Zeytinburnu	2890449	4098587	1	9
+Hampton by Hilton Istanbul Zeytinburnu	Prof. Muammer Aksoy Cad. No:3, Fatih	2891911	4099377	4	9
+Zeytinli&Peralı By Asmanlı Meyhane	Asmalı Mescit Cd. Asmalı Han D:19/a, Beyoğlu	2897463	4103006	1	9
+İstanbul Reklam Ajansı Zeymedya	3 Latif Sokak, Kağıthane	2897961	4107985		9
+Zeyniler Köyü Çalıkuşu Evi	Zeyniler köyü, Yıldırım	2911040	4016367	2	9
+Zai Zeytincilik Araştırma İstasyonu Müdürlüğü	ZAİ Zeytincilik Araştırma İstasyonu Md, Bornova	2719741	3845226		9
+Yapı Kredi - Zeytinburnu Bulvar Şubesi	Yenidoğan Mahallesi Zübeyde Hanım Caddesi No:3, İstanbul	2890475	4098566	12	9
+Zeynep Kamil Kokoreç Recep Usta	Zeynep Kamil, Dr. Fahri Atabey Cd. 69/1, Üsküdar	2902233	4101736	1	9
+Zeydem Suites - Luxury Cave Cappadocia	Mahallesi, Esbelli Sk. No:5, Ürgüp	3490373	3863526	4	9
+Zeyno'nun Yeri Meşhur Burhan Usta	merkez cami karşısı, Kavak	3611762	4114310	1	9
+Zeytinburnu Evlilik Ajansi - Kazlicesme Kultur Merkezi	Abay Cd. No:165, Zeytinburnu	2890830	4098717		9
+Ziraat Bankası Zeynep Kamil/İstanbul Şubesi	Barbaros Mahallesi Nuhkuyusu Caddesi No: 18 / 0 34572 Üsküdar İstanbul	2902949	4101581	12	9
+Kavlak Zeytin Gemlik Oksijen Tesisleri Bursa Istikameti	1 Nolu Engürücük Sokak 12, Gemlik	2913990	4039006	17	9
+MEB Ozel Zeybek Sanat Bale Dans ve Muzik Okulu - Ucyol Subesi	324. Sk. No:27/B, Konak	2711562	3840548		4
+Zeytinaltı	12080/2 sokak no 34, Çeşme	2636514	3827296	1	9
+Zeytinpark	Kepez	3065348	3692686		4
+Zeykek	Turgut Reis Cd. 50/A, Karesi	2789429	3965358	33	9
+Zeyrekhane	İbadethane Arkası Sk. No:10, Fatih	2895766	4101979	1	9
+Zeytuni	Güvenlik Cd. No:89 D:B, Çankaya	3285362	3989976	1	9
+Zeytin Okulu	İnecik Köyü İç Yolu No:1, İzmir	2656543	3855042	10	9
+Zeynep Kuafor	Zübeyde Hanım Sk. No:52/A, Çanakkale	2641113	4015836	33	9
+Zeybek Giyim	Lise Cd. no:57/A, Pamukkale	2908475	3776931	33	9
+Zeytinli Firin	Zeytinli Sk. No: 11, Ezine	2620572	3980470	33	9
+Zeytin Ağacı	Ceyhun Atuf Kansu Caddesi 168A, Çankaya	3281493	3988132	1	9
+Zeynel Hotel	610. Sk. No:9, Konyaaltı	3065387	3687294	4	4
+Zeytin Restaurant	Özbey Mahallesi 4034 Sk. Torbalı	2732244	3814702	1	9
+Zeynebim Göcekiçi	Göcek Mahallesi, Çomarcı Caddesi. No: 3/3, Fethiye	2894004	3675513	33	9
+zeytin camping	Deniz Cd. No:278, Kumluca	3045878	3630263		9
+Zeytin Pansiyon	Olympos Sokak 30, Kumluca	3046834	3639108	2	9
+Zeyma Hotel	Menderes Cd. No:58, Silifke	3392543	3637681	4	9
+Ciğerci Zeynel	Alparslan Türkeş Blv. No: 382, Silifke	3403388	3638167	1	9
+ZeyTea'L Cafe	Ulaştırma Cd. No:8, Gaziemir	2713720	3832637	2	9
+Zeytin Altı	Bodrum	2726297	3708720	1	4
+Hayber Zeytinyağı	Philsa Caddesi 90, Torbalı	2736981	3821617		9
+Cem Zeytin	Edremit - Balıkesir Asfaltı 4.km, Havran	2705691	3956688	33	9
+Cem Zeytin	Edremit-Balıkesir Yolu Caddesi 16, Havran	2706712	3956528	33	9
+Zeytinyağlı Alsancak	Nevvar Salih İşgören Sk 4 A, Konak	2714211	3843394	1	9
+Bafa Zeytinyağı	Atatürk Bulvarı 61, Milas	2754362	3744389	1	9
+Zeybek Kokoreç	Cumhuriyet Cd. No:10, Efeler	2784298	3784626	3	9
+Zeytin Kahvaltı	Efeler	2776354	3786946	1	4
+Zeynar Tekstil	220. Sokak 6, Ergene	2786973	4121821		9
+Zeyrek Akademi	Fazilet Sok. No:45, Fatih	2895692	4101999		9
+Zeytinburnu Kitapçısı	Hamam Çk. 4-9, Zeytinburnu	2891965	4101499	33	9
+Zeynep'in Mutfağı	Atabey Sk. No:2-A, Odunpazarı	3049438	3975334	1	9
+Zeynel Kebap	Harem Sahil Yolu Cd. No:15 D:17, Üsküdar	2901365	4102527	1	9
+Zey Butik	Çaybaşı Cd. No:43, Merkezefendi	2908432	3777236	33	9
+Çorbacı Zeyrek	Erpolat Apartmanı, Nişantaş Mahallesi Vatan Caddesi, 42060 No:28/B, Selçuklu	3248092	3787392	1	9
+Zeynep Usta	69049. Sk. No:3, Seyhan	3531478	3702156	33	4
+Zeytin restorant	Üniversiteler Mah No:27 K:Zemin Galyum Blok Teknokent, Çankaya	3277401	3989751	1	9
+Zeynkuaför Ankara	Ahmet Rüstem Cd. 7/A, Çankaya	3281338	3985030	33	9
+Zeyno Optik	Portakal Çiçeği Sk. Ansera AVM D:17/4, Çankaya	3284945	3988958	33	9
+Zeynel1925simonbolivar	Simon Bolivar Cd, Abidin Daver Sk. No:2 D:A, Çankaya	3285616	3988350	1	9
+Kuyumcu Zeynel	Anafartalar Cd No:53/B, Altındağ	3285956	3993974	33	9
+Zeynep Ayvaz	Kavaklıdere, Tunus Cd 93/2, Çankaya	3285971	3990411	1	9
+Gemlik Zeytini	Rıfat Minare Zeytin hali, Gemlik	2917102	4042448	33	9
+Zeynel Muhallebicisi	Kadıköy	2908804	4098125	33	4
+Zeytin Konağı	Harbiye yolu üzeri Mansuroğlu petrol (BP)civarı, Posedion Yüzme, Antakya	3614067	3617315	2	9
+Alaçatı Zeytin Tarla	14015. Sk No1, Çeşme	2636488	3828497	1	4
+Zeytuni Meyhane & Kahvaltı	194. Sk. No:2, Foça	2675453	3866876	1	4
+Kostem Zeytinyagi Muzesi	no:8, Urla	2655593	3828980	21	4
+Zeytunihan Butik Otel	Subaşı Cd. 2. Sk. No:1, Edremit	2672678	3957870	4	9
+Zeytin Cafe & Bungalows	Kum Kamp, Kabatepe Limanı Mevkii, Levrek Sokak, Eceabat	2624811	4016262	4	9
+Ayvalık Köklü Zeytincilik	Çarşı Caddesi 13D, Ayvalık	2665900	3933168	17	9
+Zeytindalı Kır Bahçesi	Aliçetinkaya mah. Atatürk Bulvarı Lukoil petrol karşısı, Ayvalık	2672881	3933424	1	9
+Zeytin Pansiyon Apart	Palamutbükü sokak no: 229, Datça	2750416	3667366	4	9
+Zeytin Ev Yemekleri	133. Sokak 23A, Buca	2716635	3838557	1	9
+Zeytin Pansiyon & Otel	Sığliman Sokak No: 2/1, Marmaris	2808638	3671409	4	9
+Zeybek 2 Pansiyon	Gelemiş, Gelemiş Mahallesi Tömler Mevkii No, D:28A, Kaş	2931597	3627339	4	9
+Cafe Zeytin Dali	Helvacı Cd. no:33, Alanya	3199642	3653695	2	9
+Babaoğlu Zeytinyağı Fabrikaları	Oba, Alanya	3206205	3654915		9
+Babaoğlu Zeytinyağı Fabrikaları	Oba, Alanya	3206687	3654584		9
+Zeytinaltı Kahvaltı ve Mangal	İhsaniye Küme Evleri No:44, İzmir	2681141	3827309	1	9
+Zeyn Pilates Studio	Camikebir Mahallesi Başarerguvan Sokak Prestij İş Merkezi Kat:2 No:14, Kuşadası	2726052	3785603		9
+Seroliva Organic Zeytinyağları	Sazlı Mahallesi 17.Sokak No:6 ( Gaye Sanayii Sitesi yanı) SÖKE	2745025	3777417	33	9
+Kızıklı Zeytin Yağları	Çırçır Cd. No:9, Burhaniye	2696839	3949623		9
+Grand Zeybek Hotel	1368. Sk. no :6, Konak	2714215	3842290	4	4
+Çakıl Zeytin Cafe	Yzb. Şerafettin Bey Sokak No:38, Konak	2714471	3843782	2	9
+Zeynep Sanat Galerisi	Ali Baba Sokak 31A, Bodrum	2743243	3703625	21	9
+Zeytin Cafe & Restaurant	Gökçeali Cd. No:1 D:3, Çatalca	2845445	4116132	2	9
+Zeytinpark düğün salonu	374. Küme evler serpme evler no 54, Akhisar	2783619	3894416		9
+Özel Zeynep Anaokulu	Ağaçlı Sokak 5, Nilüfer	2890559	4023076	10	9
+Marmara Zeytin Otel	köyiçi sokak no:8, Marmara	2758603	4058175	4	9
+Zeytin Dalı Meze	Hürriyet mahallesi, Gazi Osman Paşa Cd. No:48/A, Bağcılar	2883044	4102793	3	9
+Zeytinburnu İzci Evi	Davutpaşa Cd, Zeytinburnu	2890424	4102062		9
+Zeytinburnu Ilce Muftulugu	Okul Sk. No:2, Zeytinburnu	2891080	4100541		9
+Zeytinburnu Merkezefendi Ilkokulu	Sabri Ülker Sokak 5, Zeytinburnu	2891292	4100928	10	9
+Zeytinburnu Veterinary Clinic	The İstanbul, Sümer mahallesi Prof. Dr. Turan Güneş. caddesi, G1, Zeytinburnu	2889380	4099130	33	9
+Beşiktaş Zeytindalı Kahvaltı	Çelebi Oğlu Sk, Beşiktaş	2900283	4104357	1	9
+Zeynep Erdoğan Nişantaşı	Teşvikiye Mahallesi Güzelbahçe Sokak Şenyuva apt. No:5 D:5 Kat:2, Şişli	2899344	4105249	33	9
+ZeytİNkÖY Mahallesİ (DenİZlİ)	Yıldırım Beyazıt Caddesi 14, Pamukkale	2912180	3773986		9
+Dentists Serkan ZEYBEK	Saltak Cd. No:28/1, Merkezefendi	2908242	3778178	6	9
+Ulku Zeynep Pharmacy	Keloğlan Sk. No:65/A, Etimesgut	3264894	3994448	7	9
+Zeynep Tekdal Beauty	2480. Sk. No:4, Çankaya	3269254	3989792	33	4
+Zeynel Abidin Camii	Yıldırım	2912033	4017613	8	4
+ZEY Reklam Ajansı	Köroğlu Cd. No:12/A, Kartal	2917312	4091004		9
+Hotel Zeytin Bahcesi	Selçuk Mahallesi Kutalmış Oğlu Süleymanşah Cad No:119, İznik	2970742	4041646	4	9
+Zeynep Hanim Mansion	Eski Sinema Sk. No:17, Şahinbey	3737767	3706182	4	9
+Zeytinoğlu Et Market	Sabri Dilek Cd. 61/C, Beşikdüzü	3922857	4105271	33	9
+Park Zeytindalı Restaurant	Sahil Parkı Devlet Karayolu Cd No:5 Z-7, Arsin	3992608	4095451	1	9
+Zeynel Bey Tomb	Hasankeyf	4142266	3772483	32	4
+Zeytinci Olivera Resort Hotel	Atatürk Blv No:20, Ayvalık	2666932	3926834	4	9
+Ali Kemal Bey Zeytincilik	Atatürk Blv. No:222, Ayvalık	2669359	3932191		9
+Op. Dr. Zeynep Korkmaz	Mi'Marin Medical, Ziya Gökalp Blv. No:28 D:3, Konak	2714696	3843326		9
+Prof. Dr. Zeynep Demirçay	Bağdat Cad. No:189 D:5, Kadıköy	2905421	4097463	6	9
+Zeytinburnu çırpıcı şehir parkı	çırpıcı caddesi, Zeytinburnu	2889120	4100065	20	9
+Zeytinburnu Cerrahi Tıp Merkezi	50. Sk. No:22, Zeytinburnu	2890446	4098878	5	4
+Yeşilçam Kahve Evi Zeytinburnu	Depo Durağı, Yenidoğan mahallesi 58-1 No:2/1, 58. Bulvar Cd, Zeytinburnu	2890409	4098833	2	9
+Zeytinburnu İlçe Emniyet Müdürlüğü	Prof. Muammer Aksoy Cad. No:75, Zeytinburnu	2890639	4099453	22	9
+Zeytinburnu Kültür ve Sanat Merkezi	Temmuz Meydanı, Semiha Şakir Cd. No:15, Zeytinburnu	2890330	4099596	21	9
+Zeytinburnu Özdamla Sürücü Kursu	Rauf Denktaş Caddesi 63, Zeytinburnu	2890430	4100325	10	9
+Türkiye İş Bankası Zeytinburnu Şubesi	Merv Cd. No:46A, Zeytinburnu	2890148	4098799	12	9
+Zeytinburnu Yeşilyol Sürücü Kursu	Merv Cd. no:60/A, Zeytinburnu	2890064	4098787	10	9
+Zeynep Demir Beauty & Aesthetic	Teşvikiye Caddesi Vasfı Gürelli Apt, No:108A Kat :1, Şişli	2899444	4104862	33	9
+Orzim Zeytin İşleme Merkezi	İznik Yolu Caddesi 4/10, Orhangazi	2931177	4048986		9
+Dr. Zeynep Gökalp Muayenehanesi	Ertuğrul Gazi Sk. Metropol İstanbul A Blok Kat:44 D570, Ataşehir	2912163	4099475	6	9
+Zeytindalı Yayla Otel Restaurant	Haçkalı Baba Yaylası, Düzköy	3942479	4082550	4	9
+Zeynel Abidin Mosque Complex	Zeynel Abidin Sk, Nusaybin	4121406	3706707	8	9
+Şükrü Usta Zeytinyağlı Ev Yemekleri	ÇINAR ÇARŞI CADDESİ NO:54, Bozcaada	2607003	3983472	1	9
+Zeytinli Bahçe Sitesi Terzioğlu Apartmanı	Erdemli	3430248	3661230	32	4
+Zeynep Özel Eğitim Ve Rehabilitasyon Merkezi	Barbaros Mahallesi Kuvay-i Milliye Cad, 464. Sk. No:1-9, Menderes	2712985	3824985	10	9
+Edremit Zeytincilik Üretme İstasyonu Müdürlüğü	İstasyon Cd. No:52/1, Edremit	2702216	3958844		9
+Dr. Yağcı Zeytinyağı Edremit Şubesi	Çayiçi Cd. No:3, Edremit	2702138	3959447	33	9
+Ali Pekin Zeytin Zeytinyağı Mağazası	ALİ PEKİN GIDA, Güre Mahallesi, İzmir Çanakkale Yolu, 10300, Edremit	2688087	3958683		9
+Garanti BBVA Zeytinburnu Meydan Subesi	Prof. Dr, Prof. Muammer Aksoy Cad. No:97 İç Kapı No: 4, Zeytinburnu	2890353	4099455	12	9
+Crowne Plaza Istanbul Zeytinburnu by IHG	Basketbol Gelisim Merkezi, 10. Yıl Cd. No:2/1, Fatih	2891963	4099733	4	9
+Merkez Efendi Mevlevihane Köftecisi / zeytinburnu	Merkez Efendi Tekke Sokak 10, Zeytinburnu	2891746	4101297	1	9
+Zeynep Rüya Hatun Düğün Salonları	Kayı mahallesi Fsm bulvarı istanbul yolu üzeri No:944, Kahramankazan	3269181	4019673		9
+Ayvalık Zeytin Özel Eğitim Ve Rehabilitasyon Merkezi	Zübeyde Hanım Cad. Sahilkent Mah , Ayvalık	2672751	3934459	10	9
+Cayirli Balik Lokantasi Zeytinburnu Istasyon Subesi	Eski Tren Istasyon, 14. Sk. No:3, Zeytinburnu	2890409	4098545	1	9
+Zeytinburnu 100. Yıl Ticaret Meslek Lisesi	Balıklı Kazlıçeşme Yolu Sokak 61, Zeytinburnu	2891567	4099970	10	9
+Ziraat Bankası Seyitnizam-Zeytinburnu/İstanbul Şubesi	Seyitnizam Mahallesi Seyitnizam Caddesi No: 51 /3B 34015 Zeytinburnu, İstanbul	2890796	4100446	12	9
+Üsküdar Zeynep Kamil Sağlık Meslek Lisesi	Nuh Kuyusu Caddesi No:41, Üsküdar	2902706	4101462	10	9
+Zeynep Salih Alp Anadolu ve Meslek Lisesi	İvedik Caddesi 19, Yenimahalle	3281532	3995926	10	9
+Zeynep Gülin Öngör Kız Teknik Ve Meslek Lisesi	Akhisar	2780404	3890258	10	4
+Zeytin Reklam Işıklı Tabela & Dijital Baskı Merkezi	Çetin Sokak 7B, Avcılar	2870763	4100417		9
+Zeydan&Co	2033. Sokak 19, Muratpaşa	3077091	3685631		9
+Zeytincir	Güzelbahçe	2686017	3835193	1	4
+Zeytinhane	Çengelhan M.Rahmi Koç Müzesi Dükkanları No.1/10, Altındağ	3286397	3993736	33	9
+Dalgıç Zeytinyağları	Baliğ Sk. No:5, Bayramiç	2661306	3980933		9
+Zeytin Arası	Ayvalık	2670714	3926767	4	4
+Zeynep Butik	Çavuşbaşı Cd. no:27/B, Çekmeköy	2917359	4103532	33	9
+Fehmibey Zeytincilik	📍Fevzipaşa Vehbibey Mahallesi Muradiye Çarşı Aralığı No:25, Ayvalık	2669441	3931864	33	9
+Zeyno Kokorec	Mezarlık Sk, Edirne	2656304	4166634	1	9
+Zeynep Peruk	Eren Apt, Teoman Paşa Cd. No:2, Muratpaşa	3069541	3688936		9
+Zeytinada (Seyfe)	Zeytinada Mahallesi, Gazipasa	3247972	3613353	2	9
+Zeybek Baharat	Cuma Pazarı, Tevfikiye Cd. No:20 D:F, Alanya	3199949	3654631	33	9
+Ciğerci Zeynel	Lise 4. Sk. No:8, Yenişehir	4022923	3791837	1	9
+Zeybekoğlu Mandıra	Sanayi 11. Sokak 27, Seferihisar	2682655	3822368		9
+Zeybek Hotel	Hürriyet Cd. No:21, Edremit	2702330	3959340	4	9
+Zeybek Mahallesi	Konak	2716998	3841754		4
+Simyazen Zeytincilik	Yaya Mah. Atatürk Cad. Sabri Nizamoğlu Parkı Yanı No:4, Gömeç	2683271	3938179	33	9
+Zeytinli Park	Hükümet Caddesi 20, Aliağa	2697226	3880257	20	9
+Zeybekcayır Koyu	Zeybekçayır Köyü, Çan	2700931	3988118		9
+Zeybekcayır Koyu	Zeybekçayır Köyü, Çan	2701068	3987972		9
+Fora Zeytin	Yeni Mahallesi Havran Balıkesir Karayolu 3 Km	2713449	3955940		9
+Bombacı Zeydan	Kıbrıs Şehitleri Cd. no:165/A, Konak	2714376	3843973	33	9
+Zeytin Deryası	Halilbey Blv. No:79 D:1A, Milas	2778153	3729691		9
+Zeybek Ziraat	Muğla Blv. no : 40/A, Efeler	2784291	3782898		9
+MUTSO Zeytinpark	800. Sk. No:2/1, Yatağan	2815714	3734424	33	4
+Zeybek Lokantası	Yiğit Sk. No:1, Ödemiş	2797424	3822921	1	9
+Şenol Zeytinoğlu	Capacity Alışveriş Merkezi Ataköy 1.Kısım Mah, Fişekhane Cd. No:7, Bakırköy	2887124	4097803	33	9
+Zeyd Jewelry	Marmara Cd. No: 22 D:1B, Avcılar	2872232	4098173	33	9
+Zeynep's Waffle	Adnan kahveci Bulvarı, Röntgen Sokağı 2/A, Bahçelievler	2886326	4100218	33	9
+Zeytinburnu Malmüdürlüğü	Prof. Muammer Aksoy Cad. No:36, Zeytinburnu	2890900	4099461		9
+ZEYNO Kuaför	Bağlar İçi Sk. No:7A, Üsküdar	2908250	4101407	33	9
+Zeybek Hipermarket	Aslangazi Cd. No:28, Kağıthane	2896574	4106443	17	9
+Zeynep Ticaret	Barış Cd. No:34, Pamukkale	2909288	3777354	33	9
+Zeytin Dünyası	Aziziye Mahallesi Aziziye Caddesi, Karatay	3250169	3787076	33	9
+Zeynel Cilli	ODTÜ Kampüsü, Çankaya	3278777	3989217	1	9
+Zeytin Tuzla	Cumhuriyet Cd. No:64, Tuzla	2930459	4081522	1	9
+Zeytinli Koru	Taşcı Cd. No 27, Karamürsel	2959875	4068500		9
+Nicaea Zeytinyağı	Atatürk Cd. No:123, İznik	2972004	4043181		9
+Zeynepcik parkı	Halil Sezai Erkut Cad, Yenimahalle	3282350	3996829	20	9
+Diamond Zeynep	Hakkı Bey Sokak 6, İlkadım	3632872	4128809	33	9
+Zeytinlik Konağı	Jandarma Okul Sk. No:6, Giresun	3839175	4091816	2	9
+Zeynep Güzellik Merkezi	Taş Köprü Sokak 14, Ezine	2651676	3990056	33	9
+Monte İda Zeytinyağı	Atatürk Bulvarı 268A, Ayvalık	2669456	3932357	17	9
+Coskun Zeytincilik Ayvalik	150 Evler Mah. Edremit Cad, Atatürk Blv. Zümrüt Apt B-390, Ayvalık	2670413	3933263	17	9
+Zeytindalı Kır Bahçesi	Gazitepe Mahallesi Taşar Çıkmazı, Silivri	2829817	4111222	1	9
+Zeytin Dalı Restaurant	Sok No:114, Kaş	2942359	3631211	3	9
+Zeyda Hotel Kemer	Kiriş Cd. No:86, Kemer	3058080	3657626	4	9
+Zeybek Sürücü Kursları	Kızılırmak Caddesi 2, Muratpaşa	3069517	3689007	10	9
+Babaoglu Zeytinyağ Fabrikası	emişbeleni merkez, Alanya	3187542	3662543		9
+Atakent Zeytinyağı Fabrikası	Kubat Cd, Silifke	3406157	3640714		9
+Koprucay Zeytinyag Fabrikası	Aspendos Kavşağı Yıldırımlar Petrol Arkasi, Serik	3114433	3691385		9
+Kuafor yunus zeynep	Fındıkpınarı Cd. No 49/C, Mezitli	3452116	3675169	33	9
+Adaaltı Restaurant Zeytinalanı	4155. Sk. No.19, Urla	2684169	3837072	1	4
+Zeytin Ağacı İlkokulu	Çakmaklı Sk. No:13/1, Bodrum	2735206	3703567	10	9
+Erçevik Zeytin Zeytinyağı	Avcılar Mh. Bağarası Sk. No:64, Edremit	2682551	3956795	33	9
+Akçay Zeytinli Yolu	E-77 Yol, Edremit	2700566	3959880		9
+Zeynep Hatun Otel	Şht. Kanibey Sk. No:8, Biga	2724086	4022724	4	9
+Hotel Zeytinada Restaurant	Mevkii, 48400, Bodrum	2745576	3707979	4	9
+Şenköy Zeytin Ormanları	Milas	2758689	3744296		4
+Zeytin Ağacı Cafe	Saim Falakalı Cd. No:2/A, Tire	2772220	3809750	2	9
+İbrahim Pınar zeytincilik ltd şti	19. Sokak, Akhisar	2768937	3898315		9
+Zeytinova teksen Zeytincilik	Eroğlu Köyü Büyükağıl Mevkii	2775535	3894648	17	9
+Zeynep Kırker Polikliniği	fsm bulvarı, Nilüfer	2897772	4021427		9
+Dr. Zeynep Genç	MİMAR KEMALETTİN BLV NO: 16 A, Başakşehir	2878212	4111116		9
+Zeyhan Pilates Beylikdüzü	Yavuz Sultan Selim Blv. Yeşilkent 3 İlkyükseliş Ap No: 2, Beylikdüzü	2862630	4100293		9
+Marmaray Zeytinburnu Istasyonu	Zübeyde Hanım Caddesi, Zeytinburnu	2890554	4098627	30	9
+Zeytinburnu Sosyal Tesisler	Gratis Zeytinburnu 58 Bulvar Caddesi, 58. Bulvar Caddesi 145/A	2890507	4099129		9
+Domino's Pizza Zeytinburnu	Prof. Muammer Aksoy Cad. No:75/A, Zeytinburnu	2890533	4099404	1	9
+Zeytinburnu Dikilitaş Kasabı	85. Cadde 52b, Zeytinburnu	2891188	4099923	18	9
+Zeytinburnu Sirinler Anaokulu	elit ata plaza, İmam hatip yolu sokak no:5 1/C, Zeytinburnu	2891770	4100017	10	9
+Molla Zeyrek Mosque	İbadethane Sk. No:2, Fatih	2895720	4101970	8	9
+DİSleksİ Merkezİ ZeytİNburnu	Mevlevihane Caddesi 23/3F, Zeytinburnu	2891907	4101429	10	9
+YAREN Zeybek Kulübü	İçerenköy Mahellesi, Bahçelerarası Sokak No:31 Kat:4 NEVSAN İş Merkezi, Ataşehir	2911380	4096054		9
+Zeytinkoy Mahallesi Muhtarlıgı	Zeytin Caddesi 1, Pamukkale	2912122	3774173		9
+Zeytin Garden Breakfast	Trafo Sokağı No:19, Sarıyer	2903651	4110965	1	9
+Zeytin Dalı Restorant	Nurullah Ercan Sk. No:8, Akören	3236323	3745871	1	9
+Zeynep Kokoreç Dünyası	İstasyon Cad. No:166, Etimesgut	3264515	3995228	3	9
+Zeytinlik Ulu Cami	Sevil Sk. No:14, Kartal	2916446	4090752	8	9
+Zeytinin Başkenti Narlıca.	NARLICA KÖYÜ ORHANGAZİ BURSA	2948092	4038730		9
+Coiffeur Zeynel Ali	1209/2. Sk. No:4/A, Gebze	2943523	4079608	33	4
+Dondurmacı Zeynel'in Yeri	Kozyatağı Mahallesi Kayasultan Sokak Zarbun Sitesi No : 57 / C, Kaya, Kadıköy	2909447	4096802	33	9
+Zeynepp Cafe & Patisserie	Polonezköy Mahallesi, Beykoz	2921344	4111032	2	9
+Alican Taşan Zeytincilik	Sofuoğlu Cd. No : 10, Çarşamba	3672821	4119746		9
+Zeytin Coffee House	Kaleardı, Mum Baba Cd. No:9, 58030 Sivas Merkez	3701229	3974231	2	9
+Zeytinlik Kara Konakları	Kurtuluş Sok, Giresun	3839155	4091934	4	9
+Zeynep Aksu Shop Window	İstiklal Sk. No: 33, Bozcaada	2606861	3983578	21	9
+Özel Manavgat Zeytin Anaokulu	Kemer Cd. No:39, Manavgat	3142035	3677493	10	9
+Zeynep Örgü Evi Tuhafiye	4534. Sk. No:35 Z01, Manavgat	3144478	3678219	21	4
+Tekiş Tarım Zeytinyağı Fabrikası	Ak-Yeniköy Mahallesi 2031 Sokak No: 4 Didim / AYDIN	2729065	3749214		9
+Güven Asa & Asiltane Zeytinyağları	Merkez Mahallesi Yunus Emre Caddesi No:2, Çekmeköy	2917406	4103541	17	9
+Mayko Zeytinyağlı Ev Yemekleri	Turgut Reis Cd, Edremit	2692427	3958379	1	9
+Saribas Sut ve Zeytin Urunleri	263. Sk, Burhaniye	2696714	3949324	33	4
+Re/max Zeytin Akbük	1018. Sokak 17/1, Didim	2743314	3739066		9
+Kocarlı Taris Zeytinyagı Kooperatifi	Koçarlı Tariş Zeytinyağı Fabrikası	2770376	3776063		9
+Merve Zeybek Beauty Center	Çimentepe Cd. 35/1, Şehzadeler	2742952	3861344	33	9
+Aydın Yenipazar Zeybek Pide	Yeni Mahalle, Atatürk Caddesi, No:18/A AYdın, Yenipazar	2819658	3782338	1	9
+Zeytinlik Sabahattin Şenocak Ortaokulu	Ödemiş	2800502	3827103	10	4
+Zeytin Dalı Ev Yemekleri	11, Sağlık Sk, Menteşe	2836733	3721301	2	9
+Zeynep Bedia Kılıçlıoğlu İlkokulu	Bağcılar, İstanbul, Türkiye	2886352	4103323	10	9
+Zeytinburnu 58 Bulvar Caddesi	58 Bulvar Caddesi, Zeytinburnu	2890395	4098913		9
+Zeytinburnu Net Sürücü Kursu	Shock. Özkökler İş Merkezi, 58. Bulvar Cd. No:56 No:1, Zeytinburnu	2890352	4099015	10	9
+Zeytinburnu Ilce Tapu Mudurlugu	Prof. Muammer Aksoy Cad. No:81, Zeytinburnu	2890488	4099405		9
+Zeytinburnu Semiha Sakir Huzurevi	6 İMAM HATİP YOLU SK KAZLIÇEŞME MH, Zeytinburnu	2891696	4100309	28	9
+Zeytinburnu 75. Yıl Ortaokulu	Sabri Obenik Sk. No:5, Zeytinburnu	2891461	4101101	10	9
+Zeynep Kamil Ilkogretim Okulu	34672, Harmanlık Sk. No:28, Üsküdar	2902434	4101516	10	9
+Zeynel Muhallebicisi İstanbul Yeniköy	Köybaşı Caddesi 136, Sarıyer	2906346	4111670	1	9
+Zeybek Balık ve Izgara Evi	mahallesi, Ankara Cd. No:137 D:1, Karatay	3250676	3789802	1	9
+Zeynep Telekom Vodafone Bayi	Akçaköy Cd. 2a, Osmangazi	2909302	4027252	33	9
+Deniz Et Yücel Zeytünlü	Gümüş Cd. No:3, Gümüşhacıköy	3521573	4087316	33	9
+EkomİNİ Market Zeynel Akman	Yavşan Cd, Turhal	3607875	4039841	17	9
+Zeytinaltı Extra Cafe Bar and Bistro	Serik	3106045	3686181	2	4
+Zeytinlibahçe Mesleki ve Teknik Anadolu Lisesi	Zeytinlibahçe Cd. No:111, Akdeniz	3461850	3680587	10	9
+Oleatrium Zeytin ve Zeytinyağı Tarihi Müzesi	5122 Sokak No: 2, Kuşadası	2728955	3775938	21	9
+Kara Müdür Zeytin ve Zeytinyağı Ticareti	Orta Mahalle, Koçarlı	2770662	3776023		9
+Bakırköy Zeynep Bedia Kılıçoğlu İlkokulu	Adakale Sk, Bakırköy	2880004	4096971	10	9
+Zeytinburnu Mesleki ve Teknik Anadolu Lisesi	Merkezefendi Cevizlibağ Mevkii G75 Sok. No:15, Zeytinburnu	2891525	4101739	10	9
+Nihat Zeybekçi Kongre ve Kültür Merkezi	3397. Sk. No:10, Pamukkale	2909613	3775866		4
+Zeytin Cafe Ev Yemekleri Restaurant	Atatürk Blv. No:31, Ürgüp	3491189	3863109	1	9
+Zeynel Güler VIP Eğitim Merkezi	Park Sitesi, Turgut Özal Bulvarı, 78200. Sk, Çukurova	3528759	3704779	10	9
+Şehit Zeynep Sağır Anadolu Lisesi	9. Sk. No:12, Ceyhan	3577955	3704658	10	4
+Aymis Zeytin Ve Zeytinyağı Entegre Üretim Tesisi	Cumhuriyet Cd. 43/1, Erdek	2776518	4043723	33	9
+Zeytinburnu Merkezefendi Anadolu Imam Hatip Lisesi	Mevlevihane Cd. 22/1, Zeytinburnu	2891501	4101509	10	9
+Zeytin Ilıcası Vali Saim Çotur Kaplıcaları	Onikişubat	3687192	3784719	33	4
+T.C. Tire Belediyesi Kuvayi Milliye ve Zeybek Müzesi	Türkocağı Cd. No:16, Tire	2773601	3808680	21	9
+Byb Otomotiv-Zeymir - CATALCA ­ ( ERDEM TIR PARKI )	Güney yan Girişi Caddesi Erdem Tır PArkı İçi No:8/1, Çatalca	2850732	4108788	28	9
+ZeyOptik	Atatürk Cd. No:36/A, Bağcılar	2882922	4102726	33	9
+zeynelyenikoy	İstanbul Yapı, Adnan Kahveci Caddesi 115, Sarıyer	2904727	4112885	1	9
+Zeytindalı Maslinka	Çeşme	2637492	3828369	1	3
+Zeytin Otel	Narlı Mah. Mıhlı Mevkii Çanakkale Bulvarı 22156 Sokak. No:801, Edremit	2665945	3955558	4	9
+Sırçaköşk Zeytincilik	Mimar Sinan Caddesi 4, Ayvalık	2665238	3927032	33	9
+Zeytin Cafe	Yaka Mahallesi Palamutbükü, Datça	2751355	3667691		9
+Zeytin Meyhanesi	Akkaya Apt, 416. Sk. No:16, Konyaaltı	3063554	3686506	1	9
+Kuaför Zeyno	37.A, 728. Sk. No:37, Muratpaşa	3068685	3690672	33	3
+Büyükakça Zeytincilik	Çobanlar Caddesi 12, Gazipaşa	3235138	3624627	33	9
+Aydoğanlar Zeytinyağı	Karşıyaka, Atatürk Blv, Mut	3342597	3664978	33	9
+İzorya Zeytinyağı	Atatürk Bulvarı 113, Mut	3344664	3663616		9
+Zeybekoğlu Mandırası	Atatürk Cd. No:31/A, Seferihisar	2683737	3819508	33	9
+Otel Zeybek	6243. Sokak 12, Seferihisar	2694277	3807735	4	9
+Zeybek Yapi	Atatürk Blv. NO:118/8, Bodrum	2738617	3705090		9
+Sendag Zeytinyagi	Atatürk Blv No:327/1, Tarsus	3484251	3694075		9
+Biberiye Zeytinyağlı	Donanmacı 1721. Sokak, Cami sokağı No:28, Karşıyaka	2711725	3845504	1	9
+Zeybek Kuyumculuk	Kemal Paşa Cd. No:58 D:119, Karşıyaka	2711842	3845630	33	9
+Zeytin Anaokulu	7383/2 sk. No:12/A C Blok, Karabağ Konakları Körfez Evleri, Bayraklı	2713504	3849503	10	9
+Aktepe Zeytinyaglari	Aktepe Zeytinyağı Fabrikası, Altınova Mah İsmet, İnönü Cd. No:166, Ayvalık	2677455	3922295		9
+Seyitoğlu Zeytincilik	Eski Hükümet Blv. No:15, Burhaniye	2698151	3950343		9
+ZeybekoĞLu Mutfak	Yeni san. Mah, 533. Sk. No:53 D:55, Nazilli	2831680	3789795	33	9
+Zeybek Restoran	Seyit Ali Mahallesi No:157 45170 Manisa, Yunus Emre Cd, Kula	2864231	3854102	1	9
+Korkmazlar Zeytincilik	272. Sk. No:159, Akhisar	2785209	3893327		3
+Armutlu Zeytincilik	Zafer Cd, Armutlu	2882475	4051913	17	9
+Zeybek Sineması	Turgut Reis Cd. No:5, Menteşe	2836370	3721642	25	9
+Zeytin Atölyesi	Engürücük Köyü, Osmangazi	2906223	4018885		9
+Zeytinbagi Ortaokulu	Karacabey Cd. No:61, Mudanya	2879125	4038978	10	9
+Zeynep Bufe	Barbaros Blv. No:151 D:1, Beşiktaş	2901073	4106021	3	9
+Zeymed Medikal	Orgeneral Şahap Gürler Caddesi 14A, Kadıköy	2902580	4099658	6	9
+Zeytuna Restaurant	Şht. Muhtar Bey Cd. No:2, Beyoğlu	2898485	4103827		9
+Zeytinkoy Tarla	Zeytin Caddesi 30, Pamukkale	2911929	3774044	17	9
+Zeybek Motor	Hasanköy Caddesi 21, Meram	3248975	3782319	33	9
+Zeybek Motor	Hasanköy Caddesi 21, Meram	3249495	3784209	33	9
+Zeynepin Yöresi	3424. Sk. No:2, Isparta	3057170	3775634	1	3
+ZEYBEK medikal	ZEYBEK medikal, Dumlupınar Blv. 175 A, Kütahya	3002767	3939606		9
+Zeynel Cilli	Eskişehir Yolu 7. Km. 2/309, Çankaya	3277860	3990997	1	9
+Zeynel Ocakbaşı	63005. Sk. No:16, Seyhan	3532461	3700271	3	3
+Sarı Zeybek	İstiklal Caddesi 161, İlkadım	3634254	4127997	2	9
+Zeytin Sigorta	Bağdat Cad. Ercan İş Hanı, No:350/21, Maltepe	2913160	4092432		9
+Zeynonun yeri	Turan Sokak 9, Keçiören	3282932	4007583	1	9
+Demirkollar Zeytinyağı	2. Mahrukatçılar Cd. No: 28, Onikişubat	3691780	3755843		9
+Kanyon Zeytin ve Zeytinyagi	Altınoluk Mah. 9 Eylül Cad. No: 30, Edremit	2671743	3956429	17	9
+İda Çam Zeytincilik	1, İzmir Çanakkale Yolu, Ayvacık	2661027	3954821		9
+Ayvalık Köklü Zeytincilik	Tellikavak Caddesi 32. Sokak 3/1, Ayvalık	2670916	3929380		9
+Kürşat Zeytin Evi	Ayvalık	2670648	3928755	1	3
+Zeytinli Bahçe Datça	Zeytinli Bahçe Datça	2756083	3668703	4	9
+Zeyda Hotel Lara	32027. Sokak 16/2, Aksu	3089454	3686409	4	9
+Zeytinalani Yesilvadi Evleri	4102. Sokak 39, Urla	2683574	3836389	4	9
+Zeytun Balık Restaurant	1120. Sk. No:1 D:No 66, Bodrum	2723533	3705523	1	3
+Zeyni Hanım Ortaokulu	Karabağlar, Buca	2731614	3831773	10	9
+Zeyni Hanım Ortaokulu	4058. Sk. No:32, Karabağlar	2713290	3837565	10	3
+Zeybek fast food	1006. Sk. 2 C, Selçuk	2737132	3794973	3	3
+Zeynep Sanat Evi	Gün Sazak Bulvari No:69/A, Karşıyaka	2710863	3846772	33	9
+Tuncay Zeybek Haırdresser	M.Toygar Apt, Sarıkız Mah, Sakarya Cd. No:28/a, Edremit	2692782	3958281	33	9
+Zeybek Yapı Market	Barbaros Cd. No:593, Foça	2689210	3872966	33	9
+Ören Zeytin and Zeytinyağı	Dr. Kamil Emin Güneş Cd, Edremit	2701576	3958867		9
+Zeytinli Tost Evi	28066 sok no:5/A, Edremit	2694763	3961404	3	9
+Karataşlar Zeytinyağı Fabrikası	Cumhuriyet Cd. No:12, Karpuzlu	2783625	3755870		9
+Zeytinliova Anadolu Lisesi	Vatan Cd. Pk:45200, Akhisar	2767823	3898786	10	9
+Zeytinburnu Sınav Kurs	58. Bulvarı Caddesi, 55. Sk. No:1, Zeytinburnu	2890343	4098981	10	9
+Merray Güzellik Zeytinburnu	Yeşiltepe mahallesi 58. Bulvar caddesi G1 sokak no1 kat1 ofis4, Zeytinburnu	2890365	4099073	33	9
+Helvacı Ali Zeytinburnu	58. Bulvar Cd. No: 8, Zeytinburnu	2890378	4099370	33	9
+Zeynel Erkek Kuaförü	Hissedar Sk. No:30, Fatih	2894442	4101549	33	9
+Ribbon kids ( Zeytinburnu)	Telsiz Mahallesi 85/15 no 4, Zeytinburnu	2891041	4099894	33	9
+Big Mamma's Zeytinburnu	Mevlana Cd. No:94, Zeytinburnu	2890863	4101024	2	9
+Zeytinburnu Atatürk İlkokulu	Zeytinburnu	2891047	4101038	10	3
+Zeyrek Çinili Hamam	Zeyrek İtfaiye Caddesi No:44, Fatih	2895628	4101817	21	9
+Zeytinburnu Gümrük Müdürlüğü	"Sahil Yol, Kennedy Cad, Liman Sok, No: 1", Bakırköy	2889465	4098115		9
+Hasan Zeyneb Cami	Çobanoğlu Sk. No:68, Şişli	2897846	4104979	8	9
+Öğün Zeytin Göktürk	Belediye caddesi no 21 Larus loft sitesi 122 İstanbul TR, Eyüpsultan	2888488	4117992	17	9
+ZeytİNkÖY Mahallesİ (DenİZlİ)	Yıldırım Beyazıt Caddesi 14, Pamukkale	2912404	3774101		9
+Mualla Zeyrek İlkokulu	Ahmet Rasim Cd. No:8, Tepebaşı	3047779	3977637	10	9
+Zeynel Abidin Türbesi	Kocasinan	3549046	3872187	9	3
+Zeyrek Efendi Kahvecisi	Postalar Gç. No:23, Melikgazi	3549104	3872154	2	9
+Gemlikland Zeytin Diyarı	Fishermen And ZeytinCiler Çarşısı, Turist Yolu Cd. No:2/13, Orhangazi	2931026	4048397	33	9
+Zeytinlik Cafe Restaurant	Akgün Sk. No:29, Kartal	2917935	4090383	1	9
+Zeyn Kafe Coffee	MÜSİAD KARŞISI, DEYDİNLER YOLU, İnegöl	2951944	4006345	2	9
+Zeytin Veteriner Klinigi	Kurtköy Mahallesi, Bakü Caddesi, No:3AC Optimum Meydan Sitesi, Pendik	2930283	4091824	33	9
+Zeytin ve Peynir Diyarı	Atatürk Cd. No:68, Arifiye	3036443	4071638		9
+Samsun Zeytinlik Mahallesi	Bostancı Sokak, İlkadım	3632309	4128876	4	9
+Zeynep Gençten Anaokulu	24010. Sk. No:20, Şehitkamil	3735177	3706662	10	3
+Zeyn Atölye & Butik	113. Sokak 4A, Haliliye	3879080	3716442	33	9
+Batman Zeyrekoğlu Baklava	GAP Mahallesi Lavanta Sokağı Meva Life Yapı Altı No:8, Batman	4113302	3790294	33	9
+Zeytinlik Koyu - Sirya	Artvi̇n	4186488	4112605	4	3
+By Zeyno Alaçatı butik otel	12068. Sokak 3/1, Çeşme	2637668	3827785	4	9
+Mehmet Akyalı Zeytinyağı Fabrikası	cunda adası, Namık Kemal Mah. Zafer Sok. No:7 (CUNDA PAZAR YERİ, Ayvalık	2665838	3933221	21	9
+Patara Zeybek 1 Pension	Patara, Kaş	2931843	3626967	4	9
+ZEYNEL's Grand NOAH Hotel	Ayaş, Erdemli	3419133	3650081	4	9
+Güven Asa & Asiltane Zeytinyağları	Artur Tatil Köyü Yolu, Karaağaç	2683880	3942546	33	9
+Zeytinli Nazım Hikmet Kültürevi	Edremit	2694219	3957048	26	3
+Zeynep Bodur Okyay Anaokulu	Çan	2704583	4002473	10	3
+Özel Zeybek Tıp Merkezi	İnönü Cd. No:225/A, Konak	2711416	3840225		9
+İğdebağları Zeytin Butik Otel	iğdebağları mah, iğdeler cad 93/1, Şarköy	2714919	4063496	4	9
+Bekiroglu Zeytin yag Fabrikası	Yalı Mah. Çiftlik, Bodrum	2756356	3703198		9
+Zeytin Cafe Kır Bahçesi	Çakırbeyli Yolu Üzeri Tariş Zeytinyağı Tesisleri, Aydın	2783064	3776027	2	9
+Aydın Zeybek Özel güvenlik	1951. Sokak 4, Efeler	2784346	3784687		9
+Alhatoğlu Zeytinyağları Merkez Fabrika	5. Cd. No:5, Akhisar	2773934	3889168	33	3
+Avni Ozturk Zeytinyagi Fabrikasi	Doğu Denizli Bulvarı No:128, Nazilli	2834378	3791260		9
+Zeybek Beach Hotel - Marmaris	Cumhuriyet Caddesi 35, Marmaris	2841693	3710284	4	9

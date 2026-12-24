@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_63_73 3_52_80 3_65_79 3_56_73 3_53_77 3_53_76 3_75_82 3_52_79 3_53_79 3_61_73 3_51_80 3_53_78 3_72_82 3_64_83 3_59_78 3_58_81 3_61_75 3_55_73 3_62_73 3_54_74 3_51_79 3_52_78 3_52_81 3_70_83 3_55_80 3_53_83 3_54_75 3_57_73 3_55_74 3_58_73 3_54_73 3_64_73 3_56_74 3_59_72 3_60_72 3_58_72 3_59_81 3_76_81 3_54_81 3_61_72 3_54_76 3_80_75 3_57_82 3_69_73 3_57_81 3_58_82 3_61_79 3_57_80 3_70_73 3_58_80 3_64_72 3_65_72 3_66_72 3_67_72 3_68_72 3_66_73 3_68_73 3_71_73 3_61_82 3_60_75 3_59_82 3_74_74 3_54_77 3_54_79 3_54_80 3_70_84 3_67_75 3_60_78 3_54_78 3_62_81 3_72_74 3_55_75 3_55_76 3_55_77 3_56_75 3_55_78 3_57_76 3_55_79 3_57_77 3_56_76 3_57_78 3_71_77 3_56_80 3_55_81 3_56_79 3_68_75 3_67_82 3_55_82 3_58_75 3_56_82 3_61_77 3_54_82 3_54_83 3_55_83 3_78_77 3_75_81 3_59_74 3_58_74 3_61_74 3_60_74 3_63_75 3_64_75 3_65_75 3_58_77 3_60_76 3_59_77 3_59_76 3_58_79 3_60_79 3_62_77 3_62_78 3_62_79 3_62_76 3_64_79 3_65_76 3_66_74 3_70_74 3_68_76 3_69_75 3_79_78 3_69_77 3_70_77 3_71_74 3_67_77 3_68_78 3_66_78 3_70_79 3_69_78 3_67_79 3_69_79 3_59_80 3_60_81 3_65_80 3_61_81 3_63_81 3_69_81 3_71_81 3_60_82 3_62_82 3_63_82 3_65_82 3_71_72 3_72_73 3_72_72 3_73_80 3_73_75 3_74_73 3_73_82 3_73_81 3_74_79 3_70_81 3_74_82 3_74_76 3_63_83 3_64_82 3_75_74 3_76_76 3_77_77 3_77_75 3_77_74 3_78_76 3_82_75 3_65_83 3_68_83 3_69_83 3_71_83 3_82_76 3_77_81 3_78_79 3_77_82 3_79_82 3_78_82 3_79_81 3_80_80 3_80_81 3_81_81 3_81_82 3_82_82 3_82_74 3_83_75 3_84_76 3_82_79 3_84_77 3_84_75 3_84_74 3_85_76 3_86_76 3_86_77 3_83_82 3_83_83 3_88_75
+Dilaila Beach	30. Sokak 7, Çeşme	2628196	3830677	31	9
+Ataol Beach	Tuzburnu mevkii, Bozcaada	2607711	3980355	31	9
+Vamos Beach	Siteler Mahallesi Uzunyalı Caddesi 207. Sokak No:96, Marmaris	2825414	3684230	1	9
+Bean of coffee	Barbaros Cd. No:125 D:07460, Alanya	3210095	3648381	2	9
+Sahil Beach	Tuzla Cd. 87-5, Seferihisar	2680604	3816966		9
+Sandal Beach	14. Sk, Kuşadası	2723671	3783947		4
+elani beach	Bodrum	2724352	3703490	1	4
+Beatrice Restaurant	Teras Katı, General Yazgan Sk. No: 14, Beyoğlu	2897327	4102913	1	9
+Beacon IST	Ülkü Sk. No:8 A, Kadıköy	2907678	4096117	2	9
+Sky Beach	Atatürk Bulvarı 18/3, Giresun	3833955	4091483	2	9
+Rooms Hotels & Beach	3424. Sokak 9, Çeşme	2633525	3832335	4	9
+Mamba Beach & Lounge	Fatih Cd. No: 27, Edremit	2674160	3956715		9
+Gargaron Beach & Hotel	Sahil Sokak 15a, Ayvacık	2660954	3954544	2	9
+Palm Beach Hotel	Yatırım Cd No:19, Ayvacık	2661093	3954646	4	9
+Hotel Gölmar Beach	Kayabal Cd. No:69, Marmaris	2823769	3679927	4	9
+Turkuaz Beach Bistro	Hotelgölmar Önü No:71, Marmaris	2823839	3679960	1	9
+L'Etoile Beach Hotel	Kenan Evren Blv. No:31, Marmaris	2823228	3680236	4	9
+Fortuna Beach Hotel	Menderes Cd. No:48, Marmaris	2823167	3680524	4	9
+Class Beach Hotel	2. Sk. No:36, Marmaris	2824321	3682828	4	4
+Romance Beach Hotel	209. Sk. No:16, Marmaris	2825401	3684330	4	4
+Ekincik Beach Hotel	2. Sokak 18A, Köyceğiz	2855157	3683170	4	9
+linda beach hotel	Hükümet Cd. no: 29, Kaş	2964429	3619783	4	9
+Nur Beach Hotel	Hükümet Cd. No:49, Kaş	2964517	3619693	4	9
+The Beaver Coffee Shop	25 nolu beach, Akdeniz Blv, Konyaaltı	3063820	3686182	2	9
+The Beaver Coffee Shop	Akdeniz Blv. No:10/2, Muratpaşa	3066571	3687917	2	9
+Acropol Beach Hotel	Akdeniz Blv. No:130, Konyaaltı	3064852	3686855	4	9
+Jiva Beach Resort	1112. Sk. No:14, Fethiye	2910212	3667397	4	4
+Uras Beach Hotel	Foça Mahallesi, 1085 Sokak, Aegean Region, Çalış Plajı No: 19, Fethiye	2910692	3666591	4	9
+Sugar Beach Club	Ölüdeniz Cd. No:63, Fethiye	2911593	3655325	4	9
+Tonoz Beach Hotel	Çarşı Cd. no3, Fethiye	2912366	3654665	4	9
+Belcekiz Beach Club	227. Sk. No: 2A, Fethiye	2912531	3654635	4	4
+Palm Beach Club	Palm Beach Club, Zeytinkayası, Kömürlük Mevkii, Kaş	2941771	3625795	31	9
+Blanca Beach Hotel	AndifliY Mahallesi Cukurbag Yarimadasi, Hidayet Koyu No: 21, Kaş	2961202	3619710	4	9
+Tal Beach Hotel	Başkomutan, Atatürk Cd. No:154, Kemer	3056168	3673040	4	9
+Armas Beach Hotel	Atatürk Blv. No:21, Kemer	3055627	3661502	4	9
+Romeo Beach Otel	Deniz Cd. No:29, Kemer	3056666	3660151	4	9
+Miarosa Kemer Beach	Miarosa Kemer Beach Otel, Sahil Cd. No:48	3057456	3656633	4	9
+Crystal Tat Beach	Üçkum Tepesi No: 12, Serik	3098510	3685953	4	9
+Nar Beach & Bistro	Bahçelievler, Konyaaltı Cd,Atatürk Parkı İçi R-03 D:No:25/4, Muratpaşa	3069054	3688404	1	9
+Angel Beach Club	Dalgıçoğlu Mehmet Çelebi Sk, Bodrum	2739897	3703053	4	9
+Venessa Beach Hotel	Keleş Sk No:4, Alanya	3177671	3661100	4	9
+Granada Luxury Beach	İncekum Cd. No:72, Alanya	3176807	3662058	4	9
+Caretta Beach Hotel	No:5, Nergiz Sk, Alanya	3187550	3658307	4	9
+Kleopatra Beach Hotel	Mh, Atatürk Blv. No:194 D:A, Alanya	3197722	3655181	4	9
+Flora Garden Beach	Sahil Sk No:52/2, Antalya	3159122	3669506	4	9
+Meridia Beach Hotel	Okurcalar Mahallesi Karaburun Mevkii Sok: No:1021 No:1021, Alanya	3166872	3665186	4	9
+Alaaddin Beach Hotel	Atatürk Blv. No:161, Alanya	3198024	3654901	4	9
+Elysee Beach Hotel	145, Atatürk Blv, Alanya	3198217	3654802	4	9
+Green Beach Restaurant	Güzelyalı Cd. No:33, Alanya	3198274	3654744	1	9
+Palmera Beach Hotel	368-1 Sk No:46, Silifke	3390926	3631128	4	4
+Kupala Beach Hotel	Atatürk Sokak No:4, Gülnar	3357836	3615931	4	9
+Moonbow Beach Hotel	Yenilmez Cd. No:6, Alanya	3201125	3654433	4	9
+Daraldım Beach Cafe	6282. Sk. NO:11, Seferihisar	2694667	3807555	2	4
+MAIA Beach Hotel	Oteller Cd no: 63, Kuşadası	2721848	3771581	4	9
+Martı Beach Hotel	Deniz Tutum Sk. No: 2, Kuşadası	2724093	3784176	4	9
+Red's Beach Club	234. Sokak 15, Didim	2732476	3735320	4	9
+Charm Beach Hotel	Charm Beach Hotel, Akyarlar Kemer Mevki No:115, Turgutreis, Bodrum	2727106	3696397	4	9
+Dozo Beach and Restaurant	Kızılburun Cd. 26. Sok No:1, Bodrum	2733987	3714018	1	9
+Escape Beach and Lounge	Kızılburun Cd. No 72, Bodrum	2733828	3713740		9
+Selvi Beach Hotel	No:42, Akdeniz Cd, Bodrum	2739406	3711837	4	9
+Iconic Beach Bodrum	Kaşif Ertekin Sk. 12/7, Bodrum	2739683	3702977	1	9
+Bodrum Beach Resort	Osman Nuri Bilgin Cd. No:37 D:1, Bodrum	2740994	3703050	4	9
+Nagi Beach Hotel	Ayaz Cd. No:10, Bodrum	2740332	3703294	4	9
+Yakamoz Beauty Park	2040. Sk. No:3, Karşıyaka	2708037	3846849		4
+Tropicana Beach Hotel	Dolgu Mevkii, Bodrum, 48400	2740909	3702790	4	9
+Kiraz Beach Otel	Zeytin Mahallesi Arif Kalıpsızoğlu caddesi no:80, Erdek	2784009	4039309	4	9
+Emma Beauty Salon	Hisar Sok. Selova 1, Apt. No:2, Nilüfer	2897410	4021666	33	9
+BALKAN HAİR & BEAUTY	23/2A Soğancılar Caddesi, Süleymanpaşa	2752278	4098890	33	9
+Sandal Beach Restaurant	Halkevi Caddesi No:45/A, Silivri	2822813	4107825	1	9
+Parla Beauty İstanbul	İstanbul Cad. Pelin İş Hanı No:3 Kat:2 Bakırköy	2887464	4097855	33	9
+Galata No5 Beauty	Galip Dede Caddesi 99A, Beyoğlu	2897496	4102597	33	9
+Aylin Çetinkaya Beauty	Şht. Mehmet Sok. No:9A, Şişli	2899746	4104681	33	9
+Celons Bear Cafe	Selahattin Pınar Cd. Diley Pasajı D:2/14, Şişli	2899752	4106691	2	9
+Uzunya Beach Restaurant	Plaj Yolu Cd, Sarıyer	2907080	4124791	1	9
+Yu Beauty Palace	Ankara Cd. No:285 D, Pendik	2929700	4091081	33	9
+Çiğdem Köroğlu Beauty	Ak Zambak Sok. Varyap Meridian Grand Tower 1 No:2 Kat:7 D:82, Ataşehir	2910298	4100089	33	9
+Palm Beach Şile	Halay Sk. No:5, Şile	2963419	4117060	4	9
+Palm Bungalows Beach Club	Mavi Plaj Cd. 223 Sk. No:14 Çeşmealtı, Urla	2674007	3840588	4	9
+Maya Bistro Hotel Beach	Akkum Cd. no:177, Seferihisar	2677136	3819051	4	9
+Ayşe Beach Restaurant Cafe	Küçükkuyu-Assos. Sahil yolu Sazlı altı mevkii, Ayvacık	2644678	3951843	2	9
+Assos Troy Beach Hotel	Kadırga Koyu No:15, 17860, Ayvacık	2636853	3948832	4	9
+Club Munamar Beach Resort	Marmaris	2823356	3679959	4	4
+Faros Premium Beach Hotel	Kayabal Cd. No:61, Marmaris	2823524	3680019	4	9
+Marmaris Begonville Beach Hotel	207. Sk. No:84, Marmaris	2825630	3684420	4	4
+Premier Nergis Beach Hotel	Çıldır Mahallesi, 232. Sokak Nergis 1 Apt, No: 3, Marmaris	2825748	3684600	4	9
+Yeshill Boutique Hotel & Beach	207. Sk. No:8, Marmaris	2826269	3684929	4	4
+Marimare Beach & Bungalow Hotel	Orhaniye Mahallesi AŞAĞI KEÇİBÜKÜ KÜME EVLER Kapı No:140 /1, Marmaris	2812935	3676517	4	9
+Voxx Marmaris Beach Resort	Hisarönü Mahallesi Limanbaşı Sok. No:26, Marmaris	2812904	3679855	4	9
+Metto Bozburun Bungalov Beach	Marmaris	2804993	3668567	4	4
+Magic Tulip Beach Hotel	224. Sk, Fethiye	2912308	3654726	4	4
+Rizom Beach Hotel Kumluca	101. Sk. No:2/B, Kumluca	3026383	3631898	4	4
+Dakapo Beach Club Kemer	Ayışığı Parkı İçi Dakapo, Yalı Cd, Kemer	3057440	3659916	1	9
+L'Oceanica Beach Resort Hotel	Çamyuva Mah. Ağa Ceylan No:9, Kemer	3056717	3655619	4	9
+White City Beach Hotel	Arıkan Sk. No:1, Alanya	3191601	3656651	4	9
+Kleopatra Dreams Beach Hotel	Atatürk Blv. No:2, Alanya	3197477	3655397	4	9
+Cleopatra Golden Beach Hotel	Atatürk Bulvarı 178, Alanya	3197927	3655022	4	9
+Kleopatra Beach Yildiz Hotel	Atatürk Blv. No:176, Alanya	3197961	3655025	4	9
+İllusion Beach Club Hotel	Akhan Sk No:9, Alanya	3194474	3656186	4	9
+Royalisa Palmiye Beach Hotel	Saray Mahallesi Atatürk Bulvarı, 900. Sk. No:6, Alanya	3198083	3654826	4	9
+Willis Kneipe Coco Beach	Güzelyalı Cd. No:25, Alanya	3198590	3654530	1	9
+Gölgen Hair Beauty Saloon	Atatürk Blv. No:93, Alanya	3199015	3654576	33	9
+Calamie Hotel and Beach Club	Atatürk Cd. No: 1, Silifke	3411279	3644442	4	9
+Sey Beach Hotel & Spa	Sahil Caddesi 121, Alanya	3207296	3650911	4	9
+Royal Atlantis Beach Hotel	ROYAL ATLANTİS BEACH HOTEL, Manavgat	3128891	3681942	4	9
+Q Beach Restaurant Lounge	beach park, Evrenseki, Manavgat	3133671	3680783	1	9
+Side Beach Club Otel	Sarmaşık Sk. No:39 D:39, Manavgat	3139198	3677391	4	9
+Side Star Beach Hotel	Selimiye Mh. Side Manavgat	3139088	3677759	4	9
+Batıhan Beach Resort & Spa	Batıhan Otel, Karaovaplajı Kümesi No:2, Kuşadası	2727183	3780950	4	9
+Yelken Bay Beach & Hotel	Küdür Cd. No:39, Bodrum	2727974	3712154	4	9
+Swissôtel Resort Bodrum Beach	Gazi Mustafa Kemal Bulvarı 42-1, Bodrum	2725777	3698062	4	9
+Lugga Boutique Hotel & Beach	Eren Sk. No:12, Bodrum	2734772	3702080	4	9
+Le Monde Beach Resort	Çetin Emeç Cd. No:2, Dikili	2687970	3909462	4	9
+Ma'KARA Bungalow & Beach & Restaurant	Yalıdağ Cd No:3754, Bodrum	2753283	3699134	1	9
+Erdek Sun Beach Hotel	Piri Reis Caddesi 72/3, Erdek	2778115	4041265	4	9
+Anıl Erdogmus Hair Beauty	Denizköşkler Cd. No:26, Avcılar	2872469	4097738	33	9
+Grand Koru Otel Beach	İlkiz Caddesi 4, Çınarcık	2914266	4065242	4	9
+Serhan Oguz Beauty Center	Kızılay Blv. No:44, Kartal	2918235	4089283	33	9
+Naz Ustuner Beauty Center	Bağlar Cd. No:223/D, Çankaya	3287593	3989940	33	9
+Boncuk Yılmaz Beauty Center	Alemdar Cd. No:5, İzmit	2992865	4076254	33	9
+North Beach Boutique Otel	Black Sea Region, 3022. Sk. no:25, Atakum	3625061	4134740	4	9
+Design Plus Seya Beach Hotel	Çeşme	2638232	3824662	31	4
+Pırıl Hotel Thermal Beauty Spa	Çevre Karayolu, Çeşme	2631178	3832207	4	9
+Berdush Butik Otel Restoran Beach	Yaka Mahallesi, Palamutbükü Küme Evleri, No:84, Datça	2750646	3667279	1	9
+Keci Buku Beach & Yacht Club	Kızılyer Küme Evleri No: 145, Marmaris	2808308	3666087	1	9
+Kaş Old Town Hotel & Beach	Necipbey Cd. No:26, Kaş	2963787	3619926	4	9
+Lims Bona Dea Beach Hotel	Atatürk Blv, Kemer	3055669	3661466	4	9
+Quattro Beach Spa & Resort Hotel	Sahil Sk. No:4, Alanya	3188625	3657955	4	9
+Big Blue Hotels Beach No:20	Alanya Milli Egemenlik Stadı Karşısı	3202989	3653793	1	9
+Doğan Beach Resort & Spa Hotel	8025. Sokak 1, Menderes	2705498	3804484	4	9
+Cape Bodrum Luxury Hotel & Beach	Gündoǧan/Bodrum Muğla TR, Kızılburun Cd. No:72	2733944	3713858	4	9
+Royal Asarlik Beach Hotel and Spa	Ethem Kaptan Sk. No: 4, Bodrum	2739840	3703125	4	9
+KoruMar Ephesus Beach and Spa Resort	Pamucak Mevkii No:16, Selçuk	2727857	3793636	4	9
+GÖRKEM ÖZGÜL HAİR&BEAUTY ATELİER	117A Girne Bulvarı, Karşıyaka	2710765	3846065	33	9
+TOKA Bodrum Hotel & Beach Club	İsmet İnönü Cd. No:64, Bodrum	2746148	3708073	4	9
+Osmanlı Cafe Nargile & Arya Beach	Ali haydar sahil bandı Gün motel önü, Erdek	2778632	4040669	2	9
+Royal Derm Beauty Salon & Spa	Ferruha Güpgüp Cd. no: 11/A, Kocasinan	3552451	3873475	33	9
+Kıyı Park Cafe Restaurant Beach	Prf. Dr. İskender Sayek Caddesi No:37/A, Arsuz	3589129	3641356	2	9
+Rüya Motel Assos Beach Restoran & Butik Otel	Assos, Yolu, Ayvacık	2645869	3952100	4	9
+Beat	Yeşilçam Sk. no:9/A, Beyoğlu	2897937	4103526		9
+Boheme Beach	İkiçeşmelik Küme Evler 9	2630459	3831673	31	9
+Voodoo Beach	307. Sk. No: 3, Foça	2674106	3868303		4
+Milk Beach	Palmiye Sokak 5, Keşan	2647443	4061457	31	9
+Doğa Beach	Liman Caddesi, Yayla-Sahil, Keşan	2638160	4060822		9
+The Beachfront Hotel	Çıldır, Uzunyali Mevkii No 38, Marmaris	2826035	3684738	4	9
+N.Ottoman Beach	207. Sokak 12, Marmaris	2826300	3684939	2	9
+Moyda Beach	Yaka Mahallesi, Palamutbükü Mevkii, No:120, 48900 Palamutbükü, Datça	2751066	3667573	1	9
+Cennetköy Beach	Datça	2767602	3669778	1	4
+Fam Beach	Ortaca sarıgerme sarçed plajı	2869767	3670179		9
+Derya Beach	Hükümet Cd, Kaş	2964404	3619767		9
+Leymona Beach	Hastane Caddesi No:33, Kaş	2963685	3619923	1	9
+Bahar Beach	Kumsal Sk. 26/1, Fethiye	2909679	3667749	31	9
+Rosary Beach	1054. Sk. No:70, Fethiye	2910820	3666374	4	4
+Ölüdeniz Beach	Fethiye	2912177	3654659	31	4
+Haci Beach	Aktaş cadde No 42, Kumluca	3035123	3628274		9
+Carelta Beach	Sahil Yolu Beldibi No:2, Kemer	3056278	3672005	4	9
+Ring Beach	Başkomutan, Atatürk Cd. No:103/1, Kemer	3056170	3672258	4	9
+Qualista Beach	Ayışığı Koyu, Kemer	3057528	3659674	1	9
+L'arena Beach	Lara Cd. no : 236, Muratpaşa	3083886	3684994	31	9
+Pull & Bear	TAHILPAZARI MAH. SARAMPOL CAD. MURATPASA, 88, ANTALYA	3070432	3688972	33	9
+Pull&Bear	Tekelioğlu Cd. 55 /1, Muratpaşa	3075624	3685263	33	9
+Pull&Bear	Paşa Cd, Bayrampaşa	2889685	4104647	33	9
+Sheina Beach	Lara Cad, Muratpaşa	3074249	3685446	4	9
+Fosforlu Beach	Gezi Yolu Cd. No:50, Muratpaşa	3080278	3684780	1	9
+Beat and Groove	Ismetpaşa Caddesi No:11, Muratpaşa	3070679	3688832		9
+Beyaz Beach	Bodrum	2737128	3702213	31	4
+Yildiz Beach	Yenilmez Cd. No:2 D:16, Alanya	3201179	3654339	1	9
+Flex Beach	Flex Beach, Ahmet Tokuş Blv. No: 32, Alanya	3203465	3653475		9
+Oba Beach	Oba Sitesi, Haşim Çağatay Sk, Milas	2758379	3721939	1	9
+Imaj Beach	6266. Sk. No:13, Seferihisar	2695159	3807729	4	4
+Mocha Beach	Altınkum Mah, 3.Koy Yanı, Aytepe Cd, Didim	2726506	3734364		9
+Magi Beach	Tilkicik Koyu, Denizli Sok, Bodrum	2730111	3711558	31	9
+Estevilla Beauty	1729. Sokak, Karşıyaka	2711466	3845793	33	9
+Carina Beach	İskele 1. Sokak no:2, Dikili	2679650	3916350	1	9
+Rose Beach	Kumsal, Fabrika Caddesi 16, Burhaniye	2693238	3950095	31	9
+Berna Beauty	Atatürk Cd. Dilkum Sitesi No:55/C D:5. Blok, Kadıköy	2908745	4098151	33	9
+Nazife Beach	Şarköy	2712202	4061141	1	4
+Angel Of Beauty	1586/3. Sk. No:13/A 35535, Bayraklı	2717863	3845330	33	4
+Pizza Bears	İnönü Caddesi 28, Biga	2724263	4022942	1	9
+STK Beauty	Çimen Sokak 4, Köyceğiz	2868828	3695703	33	9
+STK Beauty	Çimen Sokak 4, Köyceğiz	2869605	3697046	33	9
+Manastır Beach	Turan mahallesi, Erdek	2780263	4051349	4	9
+Esteliza Beauty	Kutun, Hocaalizade Mah. Ressam Şefik Bursalı Cad, Fevzi Çakmak Cd. İş, Osmangazi	2906552	4018258	33	9
+BeanQ Coffee	Halitağa Cd. No:70, Kadıköy	2903104	4099359	2	9
+Niz Beauty	Niz Beauty Akasya Acıbadem Mahallesi Çeçen Sokak No:25 Daire:257 A2, Üsküdar	2905507	4100124	33	9
+Goga Beach	Yaprak Sok No: 41/1, Sarıyer	2900023	4124688	31	9
+Forever Beauty	Seyhan Atatürk Caddesi Gülbahçesi Sitesi B Blok Kat:2 D:71	3532329	3700003	33	9
+NK Beauty	Piyade Sk. 32/4, Çankaya	3285464	3988535	33	9
+Çamlık Beach	Çamlık Mevkii, Metin Aslan Cd. No:57, Çınarcık	2913431	4064794	31	9
+Nail Beauty	19 Mayıs Mahallesi, İnönü Caddesi,EnyaÇaykent, Kadıköy	2908921	4097918	33	9
+Özlem Beauty	İlk yerleşim mahallesi 1997 sokak, Batıkent Blv. No:1, Yenimahalle	3272586	3997133	33	9
+Emsoins Beauty	Köseoğlu Sokak 18, İzmit	2993391	4076337	33	9
+Fly-Inn Beach	Şehit Mehmet Mah. Pamukova Mevkii Altınkum, Çeşme	2624939	3826923	31	9
+Dharma Beach Club	Cavuskuyu Mevkii No:6, Çeşme	2627267	3826880		9
+Before Sunset Beach	Azmak Koyu No:381/A, Çeşme	2630277	3825630		9
+White Beach & Restaurant	Otowatt, 14, Çeşme	2631399	3833992		9
+OM Paparazzi Beach	Venzi Ayayorgi (Adult Only +15), 3126. Sokak 11, Çeşme	2631307	3833730	31	9
+Seal Beach&Club	Ayıbalığı Caddesi 53, Karaburun	2662354	3852609		9
+Marika Beach Club	Altınköy Küme evleri no 3/292, Urla	2672153	3821202	2	9
+Maçka restaurant beach	Celalettin Topçu Caddesi No:19 Küçükkuyu, Ayvacık	2658892	3954319	1	9
+DenİZ Cafe Beach	Sarımsaklı Sahil, Ayvalik	2667365	3926746	2	9
+Royal Beach Hotel	Kaptanpaşa sokak no:33, Ayvalık	2667285	3926769	4	9
+Rio Beach Bar	Sarımsaklı Plajı, Fatih bulvarı, Ayvalık	2667177	3926768		9
+Mola Beach Cunda	köy Cunda Adası, Pateriça Mevki No:1, Ayvalık	2662612	3938052	4	9
+ADAPARK Beach House	Mimar Sinan Cad No:4, Ezine	2616433	3982030	4	9
+Tavakli Troas Beach	TAVAKLI İSKELESİ, Ezine	2616505	3968179	4	9
+Tavakli Troas Beach	TAVAKLI İSKELESİ, Ezine	2616394	3967575	4	9
+Palm Beach Edirne	İstasyon 1. Cadde 19, Edirne	2658234	4165703	2	9
+N and G Beauty	KOCASİNAN MAHALLESİ ŞEVKİ ARMAN CAD.40.SOK.HATİCE EKŞİ APT, K:1/D:2, Edirne	2659826	4165305	33	9
+Perios Beach House	60 Evler Cd. No: 8, Marmaris	2824806	3677742	4	9
+Marbas Select Beach	Kayabal Cd. No:67, Marmaris	2823723	3679956	4	9
+La Querida Restaurant & Beach	101. Sk. No:3, Marmaris	2824282	3682610	1	4
+Heaven Beach Otel	Barbaros Cd. No:34, Marmaris	2824308	3682801	4	9
+B&B Yüzbaşı Beach	Siteler Mahallesi Şehit Polis Memuru Mehmet Çetin Cad. No:22, Marmaris	2824304	3682910	4	9
+Uysal Motel Beach	Armutalan mah 100. Sok, Turban Kavşağı No:1, Marmaris	2824302	3682923	4	9
+Cettia Beach Resort	Cumhuriyet Blv. No:51, Marmaris	2824315	3683130	4	9
+Lightroom Beach Marmaris	Cumhuriyet Blv. No:4, 48700, Marmaris	2824681	3683475	2	9
+Pasa Beach hotel	Cumhuriyet Blv. No:4, Marmaris	2824580	3683525	4	9
+Orka Lotus Beach	Atatürk Cd. No:56, Marmaris	2824012	3681269	4	9
+Moda Beach Hotel	209. Sk. No:17, Marmaris	2825320	3684280	4	4
+Aurasia Beach Hotel	238. Sokak 9, Marmaris	2825591	3684401	4	9
+Aida Beach Marmaris	207. Sk. No: 50, Marmaris	2825926	3684646	1	4
+Marmaris Beach Hotel	207. Sk. No: 32, Marmaris	2826073	3684782	4	4
+Mehtap Beach Otel	207. Sk, Marmaris	2826098	3684790	4	4
+Honeymoon Beach Hotel	Uzun Yali Cad. No:28, Marmaris	2826114	3684809	4	9
+Roma Beach& Cafe	207. Sokak 14, Marmaris	2826244	3684892	1	9
+Bonito Beach Restaurant	Palamutbükü Sahilyolu No: 345, Datça	2750912	3667476	1	9
+Kargilos Hotel and Beach	Kargı Koyu, Datça	2767505	3669991	4	9
+Point Beach Hotel	Uğur Mumcu Bulvarı 24, Menteşe	2836800	3720592	4	9
+Andriake Beach Club	Büyükkum Mah. Sülüklü Mevkii, Çamlık 2 / No:4, Demre	2998277	3622115	4	9
+Yakamoz Beach Restaurant	Büyükçakıl plajı, Büyük Çakıl Cd, Kaş	2965194	3619147	1	9
+The Beaver Coffee Shop	2600 Sok No:2, Antalya	3058201	3683450	2	9
+Crown Beauty Salon	924. Sk. No:5 D:1, Konyaaltı	3063980	3687250	33	4
+Kristal Beach Hotel	Akdeniz Blv. No:88/B D:1, Konyaaltı	3065383	3687218	4	9
+Gemile Beach Lodge	Kabak (Frl) Sokak 125, Fethiye	2912087	3646286	4	9
+Chakra Beach Kabak	Faralya mahallesi Uzunyurt Köyü no 40, Fethiye	2912557	3646151	4	9
+The Bay Beach Club	Günlüklü koyu, Sığla, Fethiye	2901868	3671613	4	9
+Petunya BEACH CLUB	çiftlik mah.142/1 13-AKOCAÇALIŞ/FETHİYE	2909739	3667604	31	9
+HotelLetoon Calis-Beach	1054. Sokak 30, Fethiye	2910989	3666012	4	9
+Sea Me Beach	Boncuklu Koyu, Fethiye	2907681	3662741	31	9
+Beach 222 - Ölüdeniz	Ölüdeniz Mah. Ölüdeniz Cad. No:73 Fethiye/MUĞLA	2911331	3655429	31	9
+Belcehan Beach Hotel	Kıdırak Cd. no:4 48340, Fethiye	2912344	3655037	4	9
+Akdeniz Beach Hotel	Fethiye	2912224	3654918	4	4
+Buzz Beach Bar	Denizpark Cd. No:7/B, Fethiye	2912272	3654666		9
+Şey Beach Lounge	Belcekız mahallesi, Denizpark Cd, Fethiye	2912250	3654683		9
+Marcan Beach Hotel	Çarşı Cd. No:4, Fethiye	2912440	3654758	4	9
+Lush Beauty Hisarönü	Cumhuriyet Cd. No:30/A, Fethiye	2913733	3657253	33	9
+Rose's Beauty Salon	Muğla Fethiye, 194. Sk. No:2 D:C	2913541	3657420	33	9
+Schiller Kaffeerösterei Beach	Meltem, Beach Park No:8 Konyaaltı, Muratpaşa	3066841	3688018	2	9
+1983 Beyoğlu Beachpark	Akdeniz Bulvarı 19, Muratpaşa	3066449	3687828	2	9
+Ali's Beach Park	Demre	3002329	3624015	1	4
+Semiramis Beauty Studio	yaman, Boğaçay Cd. no: 56 apartmanı kat2 daire4, Konyaaltı	3061135	3685540	33	9
+Maviay Beach Hotel	Sahil Cadesi No:190, Kumluca	3046871	3629791	4	9
+Rios Beach Hotel	Beldibi Mahallesi Başkomutan, Atatürk Cd. No:516, Kemer	3057039	3669076	4	9
+Armas Gül Beach	Atatürk Blv. No:81, Kemer	3055487	3661557	4	9
+Valeri Beach Hotel	Deniz Cd. 9/1, Kemer	3056552	3660406	4	9
+Fame Beach Hotel	Deniz Cd. NO:25, Kemer	3056654	3660207	4	9
+Larissa Sultan Beach	Uzuncinar Mh. Turizm Cad. 90.Sokak, Antalya, 11, Kemer	3056326	3655413	4	9
+Labada Beach Hotel	Kemer	3056837	3655637	4	4
+Beso Beach Hotel	Necmi Can Caddesi No:4, Kemer	3056436	3655532	4	9
+Sailor's Beach Club	Sahil Cd. No:1, Kemer	3058148	3657569	4	9
+Pine Beach Belek	Kongre Caddesi No:122/1, Serik	3108665	3684370	4	9
+Secos Beauty Center	Fener mahallesi Tekelioglu Cad Astur Ceylan Sitesi G Blok No:88/B, Muratpaşa	3075817	3685158	33	9
+Isis Beauty Form	Fener Cd. Ayşe Atmaca Apt. D:3, Muratpaşa	3076326	3685561	33	9
+Nazar Beach Hotel	Lara Cd. No:144, Muratpaşa	3078939	3685340	4	9
+Lara Beach Homes	2382. Sk. No:12, Muratpaşa	3083335	3686105	4	4
+Merve Yılmaz Beauty	İsmaıl Ogan Cd No:31 D:5, Aksu	3084552	3695104	33	9
+Asrın Beach Hotel	Alanya	3180319	3660091	4	4
+Adin Beach Hotel	Akdeniz Bulvarı No:41, Alanya	3178500	3660809	4	9
+Maryam Beauty Center	Zafer Cd. no:4/D, Alanya	3176777	3662293	33	9
+Incekum Beach Resort	İncekum Mevkii, Yeni Cami Karşısı, Alanya	3172677	3664016	4	9
+Palmeras Beach Hotel	İskele Cd. 7/a, Alanya	3186429	3658716	4	9
+Atlas Beach Hotel	İskele Mevkii Teletiye Köyü, Alanya	3185552	3659081	4	9
+Naula Lounge & Beach	Alanya	3191036	3656884	1	4
+Doğanay Beach Club	Alanya	3191567	3656768		4
+Goya Beach Club	Mersin - Antalya Yolu No:11C, Alanya	3196648	3655714	1	9
+Floria Beach Hotel	Emirgan Blv No: 19, Alanya	3196572	3655729	4	9
+Pemar Beach Resort	Mevkii, Örenşehir, Manavgat	3164623	3666908	4	9
+Gardenia Beach Hotel	ilifos cad No:22, Alanya	3166932	3665276	4	9
+Sunmelia Beach Resort	Yeni̇ Yerleşi̇m Alani, No:221, Manavgat	3152061	3673224	4	9
+Orange Bean Coffee	29 Ekim Cd Karakaya Apt No:8/A, Anamur	3283758	3607520	2	9
+Sorti by Neşe Beach	Mahalle, İzzet Azakoğlu Cd. Devlet Su İşleri Karşısı, Alanya	3200511	3654322	1	9
+Lui Beach & Lounge	Ahmet Tokuş Blv. No:55, Alanya	3201350	3654324	1	9
+Altid Beach Park	"Karayolları Karşısı,Başkanlar Parkı", Alanya	3202562	3653927		9
+Parador Beach Hotel	Sanayi Cd. No:2, Alanya	3202102	3654185	4	9
+Kaila Beach Hotel	25151 Sk. No:4, Alanya	3204168	3653152	4	4
+Konak Beach Pier	Mahmutlar Mahallesi D-400 karayolu Caddesi No: 10 26 Nolu Büfe, Alanya	3208887	3649289	31	9
+Galaxy Beach Hotel	mahmutlar mah. D 400 Karayolu, üzeri no 187, Alanya	3211298	3647165	4	9
+Bıdı Bıdı Beach	Antalya	3228763	3625302	31	4
+Miramare Beach Hotel	277. Sk. No:8, Manavgat	3135392	3680298	4	4
+İdole Beauty Lounge	Park Asya Suit, 31060. Sk. No: 5 D:5 No: 3A-3B, Mezitli	3455115	3676481	33	9
+Bera Beauty Center	Zen Platinum Office, Gmk bulvarı, 33184. Sk. kat 8 daire 31, Mezitli	3453651	3675362	33	9
+Akkum Beach Otel	Sığacık Mahallesi Akkum Caddesi No:155D, Seferihisar	2677415	3819123	4	9
+Rainbow Beach Pub	Denizkent Sitesi, Hıdırlık mahallesi 2104 sokak, Akarca Cd. no:29/54, Seferihisar	2682056	3816131	2	9
+Hovarda Beach Club	6278. Sk. No:20, Seferihisar	2694755	3807585	1	4
+Sabri Cafe Beach	Kumsal sahil sitesi 116/57 Güzelçamlı mah. kuşadası, Sabricafe	2724590	3773475	1	9
+Ladies Beach Restaurant	Kadınlar Denizi Cd. 47/B, Kuşadası	2724356	3784561	1	9
+Blue Beach Club	Akdeniz Otel Yolu No:22, Kuşadası	2726904	3780077	2	9
+Turunç beach restaurant	İdareciler Sitesi İsmail Güzeliş Sk No:27, Kuşadası	2726920	3780145	31	9
+Talin Beach Club	Nazilli Sitesi 883, Kuşadası	2726755	3779029	4	9
+Emyr beach restaurant	Çamlı Yol Sitesi Önü No:55, Kuşadası	2726525	3777932	1	9
+Yelken Beach Otel	Aegean Region, 256. Sk. no:15 A, Didim	2732005	3735928	4	9
+Mood Beach Hotel	Yalı Cd. No:56, Didim	2728933	3735778	4	9
+Topkapi the Beach Restaurant	Yalı Cd. No:73, Didim	2727868	3735609	1	9
+Bendis Beach Hotel	Kemer Mevkii No: 24, Bodrum	2726778	3696592	4	9
+Tiki Beach Bodrum	Tarik Akan Sk, Bodrum	2729396	3696825		9
+La Mer Beach Bodrum	La Mer Beach, Barış Manço Cd. No:39, Bodrum	2730012	3696912	31	9
+Petunya Beach Resort	Yalı Cd. No:72, Bodrum	2733826	3701838	4	9
+Mausolos Beach Hotel	Yalı Cd. No:78, Bodrum	2733768	3701786	4	9
+Ali's Hotel Beach	Aegean Region, Yahşi Mahallesi Yalı Caddesi No :10/a, Bodrum	2734540	3702087	4	9
+Herodot Beach Hotel	Yalı Caddesi 52A, Bodrum	2734287	3702016	4	9
+Hotel Marma Beach	Hurma Sk. No:37, Bodrum	2734910	3702111	4	9
+Surfer Caravan Beach	Müskebi Cd. No:193, Bodrum	2735451	3702173		9
+Serdar Beach Otel	Farilya Cd. No:1, Bodrum	2735647	3714068	4	9
+Haylaz Beach Club	Sahte Cennet, Didim	2738103	3740710		9
+UzHan Beach Hotel	Şah Cd. No:14, Bodrum	2737601	3702842	4	9
+Sami Beach Hotel	Ayaz Cd. No:18, Bodrum	2740398	3703236	4	9
+Divaform Beauty Center	Bahçearası Sk. No:6 No: No 1, Kuşadası	2726133	3786110	33	9
+Tusan Beach Resort	Kuştur Önü Yolu Cd. No:19, Kuşadası	2727038	3790675	4	9
+Platon Beach Club	Gülkent Ege Cd. 2/1, Dikili	2681264	3915804		9
+Paradise Beach Hotel	Denizkent Mah. Avcılar Altı Emek Evler No:10, Edremit	2682401	3956644	4	9
+Saka Cafe Beach	Turgut Reis Cd. No:95, 10300, Edremit	2690957	3958310	2	9
+Motolife Beach Club	Cumhuriyet mah inönü cad sevgi yolu no 10 Pilaj yönü deniz yanı, Şarköy	2711959	4061110	31	9
+Hollywood Beauty Concept	Şair Eşref Blv. 54 A, Konak	2714339	3843189	33	9
+Clinic ATM Beauty	Atatürk Caddesi 286, Konak	2714117	3843726	33	9
+Perla Beauty Center	ADALET MAH. ŞEHİT POLİS FETHİ SEKİN CADDESİ GÜREL İŞ MERKEZİ, NO:2/A, Bayraklı	2717887	3845081	33	9
+Salon elit beauty	5216. Sk. 52 A, Bornova	2719196	3843710	33	4
+1ruj1highlighter Beauty	Barbaros Cad. No:374 A, Bornova	2721602	3848778	33	9
+Berna Tasdelen Beauty	258. Sk. No:10 D:b, Bayraklı	2719805	3845916	33	4
+Siesta Beach Apart	Dayılar sok No: 31 Degirmenalti, Bodrum	2740875	3702769	4	9
+Akkan Beach Hotel	Paşatarlası Sk. No:5, Bodrum	2744024	3702924	4	9
+Luna Beauty Saloon	Atatürk Caddesi 72, Bodrum	2743756	3703339	33	9
+Marvel Beach Hotel	Güvercin Sk. No:334, Bodrum	2757505	3712897	4	9
+Roseira Beach Resort	Çamlık Cd. No:15, Milas	2759472	3723566	4	9
+Sardunya Cafe & Beach	Ovacık Sokak 35, Milas	2784647	3701944	2	9
+Cleo Beach Club	Marmaris	2820583	3698337	1	4
+Tanz Beach & Restaurant	Atatürk Caddesi Kapı No: 12, Marmara	2749590	4050869	1	9
+The Lavington Beach Hotel	Kocadere Yalı mevkii liman caddesi sahil sokak no : 10/5 Kocadere, Çınarcık	2905884	4064549	4	9
+Canels Beauty Face	Hürriyet Mahallesi Tepe Bası Sokak Rodosto Cadde Dükkanları, Süleymanpaşa	2756459	4098824	33	9
+E-Life Beauty Center	Büklüm Cd Yıldız Park Sitesi B Blok, 18-20BD, Lüleburgaz	2736953	4139856	33	9
+Silivri Beach Club	Kumluk Mevkii Mimar Sinan Köprüsü, Silivri	2823074	4107801	2	9
+GNA Beauty Bakırköy	İstanbul Caddesi 6, Bakırköy	2887488	4097837	33	9
+Magic Beauty Club	Zuhuratbaba Mah. Hür Sokak Hürriyet Apt. No:1 / Kat: 1 Daire : 3, Bakırköy	2887135	4098895	33	9
+Kumsal Beach Club	Cadirkent, Kumsal Sk, Marmaraereğlisi	2784090	4099255		9
+Lavinia Beauty Kadıköy	Palmiye Apartmanı, Söğütlüçeşme Cad. No:107/2, Kadıköy	2903216	4099171	33	9
+Coffee Beans Tr	Sümbül Sokak 2, Kadıköy	2905862	4099505	2	9
+Dia Beauty House	Halaskargazi mahallesi Rumeli caddesi Nişantaşı iş merkezi №1, D:C, Şişli	2899127	4105180	33	9
+Büşra Tekel Beauty	H. Akıncılar iş merkezi, Ayla Algan Sok. No:55 K:2 D:8, Şişli	2899070	4105197	33	9
+Melsy Beauty Lounge	Eti B blok Daire:5, Selçuklar Sk. no:12, Beşiktaş	2902701	4107822	33	9
+BRC Beauty Nail	Ayazma Yolu no:1/A, Beşiktaş	2903237	4107827	33	9
+Nurten Akın Beauty	Yanarsu Sk. Yıldız 1. Blok no :9, Beşiktaş	2903576	4108373	33	9
+Dilek Kuafor and Beauty	Yörük Hamza Sk, Uşak	2940753	3867208	33	9
+3A The Beauty Lounge	Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Park Cd. Dragos Villaları, Çankaya	3268182	3987209	33	9
+Ata Beauty & Wellness	Orun Villaları, 2716. Cd No:11, Çankaya	3269432	3987294	33	9
+Zeynep Tekdal Beauty	2480. Sk. No:4, Çankaya	3269254	3989792	33	4
+AsMi Beauty Center	Karanfil Sk. No:39 D:1, Çankaya	3285556	3991722	33	9
+Seven Beauty Center	Tunalı Hilmi Cd. No:70/14 Kat:2, Çankaya	3286129	3990760	33	9
+H.Yasar's Beauty Parlor	Mahallesi no:, Tecerdağı Cd No:83 Kat 2-3, Kartal	2917589	4090873	33	9
+Tuğçe Akdemir Beauty	Bostancı mahallesi, Bağdat caddesi No: 472 Belkıs hanım apt. kat 4, Kadıköy	2908807	4095656	33	9
+Mellezza Beauty Club	20 Bağdat Caddesi &, Kazım Özalp Sk, Kadıköy	2907696	4096324	33	9
+Luxury Beauty Center	19 Mayıs Mahallesi, Atatürk Caddesi, Yamaç Sokak, Şeref Yazgan İş, Kadıköy	2909001	4098079	33	9
+L'uva Beauty Academy	Karanfil Sokak 7, Ataşehir	2909903	4099967	33	9
+Şile Aqua Beach	Balibey Mahallesi Ağlayankaya Caddesi, Halay Sk, Şile	2963614	4117065	31	9
+Marin Beach Hotel	Üretken Sk. No:4, Şile	2959392	4116799	4	9
+vadi beach kamp	başkaya caddesi no 155, İstanbul	2952339	4118136	4	9
+North Beach Şile	Meşrutiyet Mahallesi Selçuklu Caddesi No:11, Şile	2956277	4117331		9
+Tiryaki Cafe & Beach	Ağlayan Kaya Cd No:19, Şile	2962789	4117396	1	9
+Elisa Beauty Clinic's	Cumhuriyet Cd. No:180, İzmit	2993337	4076434	33	9
+Gate Beach and Club	Kara, 45. Sk. No:1, Arsuz	3608443	3655180	1	9
+Mandalin Beach Cafe	Çamlık tesisleri, Atakum	3619905	4139709	2	9
+Tuğba Ateş Beauty	15 Temmuz Mahallesi 148038 Nolu Sokak DNO:10 15 Temmuz, Şehitkamil	3732758	3705754	33	9
+Çağla Tuncay Beauty	Çukur Mahalle Fatihsultan Mehmet Caddesi, Kazancı Tepe Sk. No:5A, Çermik	3945005	3813305	33	9
+Sofia Beach Residence	YALINCAK, Deniz Sk. NO 32, Ortahisar	3982413	4098505	4	9
+Boyalık Beach Hotel and Spa	Mevkii, 3200. Sk. No:1, Çeşme	2632461	3832581	4	9
+MW Phokaia Beach Resort	354. Sokak 2, Foça	2673818	3868811	4	9
+Kayalar Blue Beach & Hotel	Assos sahil yolu üzeri Kayalar Köyü mevkii altı, Ayvacık	2645397	3954091	4	9
+Set Beach Cafe & Restaurant	Cevdet Sunay Cd No:69/A, Edremit	2673800	3956744	1	9
+Anda Beach Bistro Rooms	15 Eylül Cd. 10. Sk. No:23, Ayvalık	2667691	3934296	4	9
+Golden Rock Beach Hotel	Cumhuriyet Blv. No:41 D:41, Marmaris	2824448	3683294	4	9
+Tigers Tavern Beach Club	207. Sk. No:80, Marmaris	2825708	3684472		4
+Candan City Beach Hotel	Atatürk Cd. No: 46, Marmaris	2826292	3684983	4	9
+Çelik Maxas Beauty Salon	Beldibi Cd, Marmaris	2826651	3687109	33	9
+Kargı Restaurant Green Beach	Datça	2767579	3669806	4	4
+Chillos Beach Hotel & Lounge	Aşağı Keçibükü Küme Evleri no. 158, Marmaris	2812993	3676816	4	9
+İliman Restoran Camping Beach	Köyü, Marmaris	2813127	3679512	1	9
+Selimiye Garden Beach Hotel	Armutçuk Sokak No: 110, Marmaris	2809083	3669826	4	9
+Hera Beach Hotel Fethiye	Köçek Mustafa Cd. No:40, Fethiye	2910489	3667075	4	9
+Calis Beach Indian Restaurant	Barış Manço Blv. No:76, Fethiye	2910748	3666444	1	9
+Paradise Beach Bar and Restaurant	Blue Lagoon, Ölüdeniz Cd, Fethiye	2911372	3655437	1	9
+Oba Beach Hotel & Restaurant	Ölüdeniz Cd, Fethiye	2911559	3655344	4	9
+Virgo Beach Restaurant Ölüdeniz	Kumburnu Tabiat Parkı, Ölüdeniz Cd. no:59, Fethiye	2911846	3654874	2	9
+Kalkan Beach Park & Hotel	Kışla Cd. 41 - 41/a - 41/b, Kaş	2941428	3624967	1	9
+Lures Hotel and Beach Club	Karanfil Sk. A Blok No:30, Kaş	2939760	3626253	4	9
+Hülya Yürekli Beauty Center	1420. Sk, Konyaaltı	3062501	3689185	33	4
+For Face Beauty Rooms	Siteler Mahallesi Şehit Polis Memuru Muhammet Oğuz Kılınç Sokak No:8D, Antalya	3062976	3689059	33	9
+Balmy Beach Resort Kemer	Atatürk Cd. No:41 Blok A, Kemer	3056568	3673590	4	9
+Crystal Flora Beach Resort	Atatürk Caddesi 2, Kemer	3057815	3680072	4	9
+Club Boran Mare Beach	Club Boran Mare Beach, Kemer	3056291	3666691	4	9
+Don Vito Beach Club	Ay Işığı Plajı, Yalı Cd. No:/69, Kemer	3057446	3659863		9
+Casa Fora Beach Resort	No:178, Manavgat	3162229	3668098	4	4
+Yağmur Çakmak Beauty Center	Eşref Bitlis Cd 112/A, Kepez	3070606	3694568	33	9

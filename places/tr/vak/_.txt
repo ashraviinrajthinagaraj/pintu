@@ -1,0 +1,401 @@
+#3_61_73 3_54_76 3_56_75 3_57_82 3_63_75 3_60_76 3_61_79 3_60_81 3_88_79 3_63_73 3_58_80 3_58_79 3_70_74 3_61_81 3_72_82 3_63_82 3_79_74 3_55_75 3_58_81 3_68_75 3_55_82 3_72_74 3_52_76 3_67_72 3_55_78 3_55_79 3_57_80 3_58_75 3_57_81 3_58_82 3_65_75 3_61_77 3_70_73 3_65_79 3_59_80 3_59_82 3_63_81 3_67_81 3_69_81 3_73_82 3_74_74 3_76_76 3_76_75 3_79_81 3_57_73 3_54_74 3_55_76 3_76_80 3_85_82 3_65_80 3_59_81 3_69_73 3_77_74 3_54_77 3_53_80 3_53_76 3_53_79 3_52_79 3_52_81 3_53_82 3_55_73 3_56_73 3_59_72 3_59_73 3_58_73 3_64_72 3_62_73 3_54_75 3_53_81 3_53_77 3_54_79 3_53_78 3_54_78 3_54_80 3_55_74 3_55_77 3_57_76 3_56_76 3_57_78 3_56_78 3_55_80 3_56_79 3_57_79 3_55_81 3_56_82 3_54_82 3_58_74 3_60_75 3_61_74 3_60_74 3_64_75 3_61_75 3_58_77 3_60_79 3_62_76 3_60_77 3_67_75 3_68_76 3_69_75 3_69_77 3_71_73 3_70_76 3_71_77 3_68_78 3_66_78 3_67_78 3_68_79 3_70_78 3_70_77 3_67_79 3_69_79 3_66_80 3_62_82 3_65_82 3_62_81 3_70_82 3_71_72 3_72_72 3_72_73 3_72_78 3_72_80 3_73_80 3_71_83 3_73_74 3_73_75 3_73_76 3_74_79 3_70_81 3_73_79 3_73_81 3_74_76 3_75_74 3_74_77 3_76_78 3_75_75 3_77_75 3_78_75 3_81_74 3_79_78 3_79_79 3_81_75 3_79_76 3_80_76 3_82_75 3_80_75 3_75_81 3_76_81 3_80_77 3_78_82 3_80_81 3_81_82 3_82_74 3_83_75 3_84_76 3_84_75 3_82_79 3_84_74 3_85_78 3_86_78 3_86_77 3_86_81 3_64_73 3_62_77 3_59_78 3_67_76 3_71_74 3_66_79 3_71_81 3_74_73 3_67_82 3_70_84 3_86_76 3_87_75 3_53_83 3_56_80 3_54_83 3_64_79 3_66_74 3_68_80 3_61_82 3_64_82 3_78_77 3_69_82 3_79_82 3_63_74 3_62_78 3_67_77 3_70_79 3_60_82 3_68_82 3_83_82 3_68_81 3_78_80 3_75_82 3_83_81 3_52_80 3_52_83 3_60_72 3_65_72 3_68_72 3_68_73 3_56_74 3_56_77 3_57_77 3_54_81 3_55_83 3_59_75 3_63_76 3_64_80 3_63_80 3_69_80 3_71_80 3_74_82 3_64_83 3_68_83 3_77_73 3_79_77 3_70_83 3_78_79 3_80_82 3_81_81 3_83_77 3_84_77 3_85_79 3_86_79 3_87_80 3_82_82 3_65_73 3_66_73 3_73_72 3_57_75 3_57_74 3_59_74 3_64_74 3_59_76 3_61_78 3_62_79 3_64_78 3_60_78 3_65_76 3_71_76 3_65_78 3_71_78 3_81_80 3_61_80 3_62_80 3_64_81 3_72_71 3_72_76 3_76_73 3_74_78 3_78_73 3_67_83 3_65_83 3_66_84 3_81_76 3_81_77 3_77_81 3_78_81 3_77_82 3_80_80 3_81_79 3_82_77 3_83_79 3_84_82
+Vakıfbank	Deniz Cd. 41/B, Kemer	3056741	3660074	12	9
+VakıfBank	Eşrefpaşa Cd. No:254, Konak	2712872	3840889	12	9
+Vakifbank	Hürriyet Cd. No: 189, Nazilli	2832525	3791597	12	9
+Vakıfbank	Küçükçekmece	2879450	4103436	12	4
+Vakıfbank	Bağcılar Cd. No: 86A	2885716	4102462	12	9
+Vakifbank	Nur-u Osmaniye Cd. No: 26, Fatih	2897373	4101034	12	9
+Vakifbank	Lütfullah Sk. No:8/A, Beyşehir	3172454	3767839	12	9
+Vakıfbank	Camikebir Mh., Cengiz Topel Cad., Kelteler Sok. No 2, Dinar	3016779	3806781	12	9
+Vakıfbank	Yunus Emre Cd. No:41/A-B, Odunpazarı	3052530	3976981	12	9
+VakıfBank	Çark Cd. No: 295/1-2, Serdivan	3037149	4077261	12	9
+Vakıfbank	Ankara Caddesi 21A, Adapazarı	3040285	4077885	12	9
+Vakıfbank	İbrahim Bozyel Caddesi 71, Iğdır	4404404	3992089	12	9
+Vakko	Libadiye Cd. No:88, İstanbul	2907070	4100390	33	9
+Vakko	Nisbetiye Cd No:122, Beşiktaş	2902760	4107729	33	9
+VakıfBank ATM	1.Murat Mahallesi Talat Paşa Caddesi No:82, Edirne	2657441	4166603	12	9
+VakıfBank ATM	Özgürlük Mahallesi Mithat Paşa Caddesi No:75/A, Kepez	3068728	3691423	12	9
+VakıfBank ATM	Yeşilbahçe Mahallesi Avni Tolunay Caddesi No:82/A-B, Muratpaşa	3073356	3687032	12	9
+VakıfBank ATM	Tahılpazarı Mahallesi Adnan Menderes Bulvari No:31/1-2, Muratpaşa	3070597	3689470	13	9
+VakıfBank ATM	Bahçelievler Mahallesi Gazi Mustafa Kemal Bulvari No:318/A, Yenişehir	3460000	3678484	13	9
+VakıfBank ATM	Cami Şerif Mahallesi İsmet İnönü Bulvari No:96/A, Akdeniz	3463180	3679834	12	9
+VakıfBank ATM	Demokrasi Blv. No:67 Z01, Manavgat	3143858	3678049	13	9
+VakıfBank ATM	Kozağaç Mahallesi 255. Sokak No:9/A, Buca	2716801	3838296	12	9
+VakıfBank ATM	Atatürk Mahallesi Cengiz Topel Caddesi No:35, Selçuk	2737012	3795065	12	9
+VakıfBank ATM	Tiyatro SokakNo:51B, Karşıyaka	2711855	3845770	13	9
+VakıfBank ATM	Mehmet Yavaş Cd. No:12, Çine	2805977	3761489	13	9
+VakıfBank ATM	Akçaali Mahallesi Atatürk Caddesi No:17, Gönen	2765067	4010641	12	9
+VakıfBank ATM	Hamzabey Mahallesi Bursa Caddesi No:80-88, Mustafa Kemalpaşa	2840749	4003801	13	9
+VakıfBank ATM	Üçevler Mahallesi İzmir Yolu Caddesi No:271A, Nilüfer	2893565	4021192	13	9
+VakıfBank ATM	İhsaniye Mahallesi İzmir Yolu Caddesi No:23, Nilüfer	2898088	4021175	12	9
+VakıfBank ATM	Hükümet Cd. No:101, Süleymanpaşa	2750979	4097747	12	9
+VakıfBank ATM	Atatürk Mahallesi İkitelli Caddesi No:138/B, Küçükçekmece	2879621	4105239	12	9
+VakıfBank ATM	Karakaş Mahallesi Cumhuriyet Caddesi No:52, Kırklareli	2722298	4173381	13	9
+VakıfBank ATM	Profesör Doktor, Prof. Muammer Aksoy Cad. No:45, Zeytinburnu	2890846	4099459	13	9
+VakıfBank ATM	Anadolu Üniversitesi Yunus Emre Kampüsü, Tepebaşı	3050296	3979105	13	9
+VakıfBank ATM	Eti Caddesi No:16, Polatlı	3214457	3958375	12	9
+VakıfBank ATM	Büyükkayacık OSB Kırım Caddesi No:16, Selçuklu	3260233	3798517	13	9
+VakıfBank ATM	İsmet Paşa Caddesi No:20, Merkez	3321640	3718291	12	9
+VakıfBank ATM	44/ Mehmet Altınsoy Cd. No:53, Aksaray	3402798	3837297	13	9
+VakıfBank ATM	Çınarlı Mahallesi Atatürk Caddesi No:45/B, Seyhan	3532484	3699501	12	9
+VakıfBank ATM	Ankara Caddesi No:96, Gölbaşı	3280615	3979332	13	9
+VakıfBank ATM	Batı Mahallesi Hatboyu Caddesi No:46/B, Pendik	2923134	4087978	13	9
+VakıfBank ATM	Örnek Mahallesi Şehit Cahar Dudayev Caddesi No:22/A, Ataşehir	2907712	4099562	12	9
+VakıfBank ATM	Atatürk Cd. No:53/1, Kartal	2919614	4091705	12	9
+VakıfBank ATM	Halk Caddesi No:67, Ataşehir	2910051	4098771		9
+VakıfBank ATM	Aşağı Eğlence Mahallesi General Doktor Tevfik Sağlam Caddesi No:61, Keçiören	3284228	3997253	12	9
+VakıfBank ATM	Şekerpınar Mahallesi Muhsin Yazıcıoğlu Caddesi No:113/E, Sungurlu	3437791	4016444	13	9
+VakıfBank ATM	İnönü Cd. No:38, Çorum	3495128	4054620	13	9
+VakıfBank ATM	Alemdağ Caddesi No:31, Çekmeköy	2919242	4101363	12	9
+VakıfBank ATM	Mevlana Caddesi No:29A-19, Karasu	3068955	4109401	12	9
+VakıfBank ATM	Raufbey Mahallesi Adnan Menderes Bulvari No:20/D, Osmaniye	3623604	3706494	12	9
+VakıfBank ATM	Güneş Müftüoğlu Cd. No:2-C, Çaycuma	3207600	4142725	13	9
+VakıfBank ATM	Şanlıurfa Defterdarlığı Kadri Erdoğan Caddesi, Haliliye	3879365	3715961	13	9
+VakıfBank ATM	Yeşildirek Mahallesi Emniyet Caddesi No:88/B-1, Haliliye	3881263	3717241	13	9
+VakıfBank ATM	Kültür Mahallesi Vali Fahri Bey Caddesi No:79/B, Merkez	3921391	3867474	12	9
+VakıfBank ATM	Sakarya Cd. No:26/A, Sinop	3514911	4202632	13	9
+VakıfBank ATM	Camikebir Mah. Adnan Menderes Bul. No:19/A, Boyabat	3476916	4146738	13	9
+VakıfBank ATM	İnönü Caddesi Varlıbaş Önü No:201, Ortahisar	3971603	4100479		9
+VakıfBank ATM	Merkez Mahallesi Sahil Caddesi No:128/Z, Ardeşen	4099247	4119285	12	9
+VakıfBank ATM	Pelit Meydan Cd. No:1, Yakutiye	4127329	3991058	13	9
+Vakko L'Atelier	Bahçelerarası mahallesi sehit bnb ali resmi tufan sk No:3/Z24+Z25+Z26, Balçova	2706897	3839884	1	9
+Vakko L'Atelier	Abdi İpekçi Cd. No:43, Şişli	2899280	4104878	1	9
+Vakko Patisserie	Çeçen Sokağı, Akasya Avm No:25, Üsküdar	2905477	4100195	33	9
+Vakıfbank Kepez	Sakarya Blv. No: 352A, Kepez	3071382	3691762	12	9
+Vakıfbank İlkokulu	599. Sk. No:66, Altınordu	3789849	4096486	10	4
+Manisa Vakfı	Küçük Langa Cd. No:140, Fatih	2894520	4100514		9
+Süleymaniye Vakfı	Şifahane Caddesi 14, Fatih	2896142	4101581		9
+Vakifbank Aydinlikevler	Çevreli Cd. No: 31, Altındağ	3287673	3996239	12	9
+Vakıflar Bankası	Orta Mah, Bartın	3233789	4163219	12	9
+Vakfıkebir Belediyesi	Gülbahar Hatun Cad. Belediye Binası, Vakfıkebir	3927589	4104812		9
+VakıfBank Edirne Şubesi	Sabuni Mahallesi Darüleytam Sokak No:14 Merkez/Edirne	2655357	4167664	12	9
+VakıfBank Fethiye Şubesi	Cumhuriyet Mahallesi Çarşı Caddesi No:6 Fethiye/Muğla	2910916	3662168	12	9
+VakıfBank Konaklı Şubesi	14100. Sok No:9/F, Alanya	3186627	3658913	12	9
+VakıfBank Mut Şubesi	Atatürk Blv. No: 23A, Mut	3343799	3664485	12	9
+VakıfBank Erdemli Şubesi	Alparslan Türkeş Blv. No: 260, Erdemli	3431208	3660648	12	9
+Vakifbank-Didim Subesi	Didima Evleri, Atatürk Blv. Sitesi No:122	2726956	3736863	12	9
+Gümüşlük Akademisi Vakfı	Gümüşlük Akademisi Vakfı, Bodrum	2725914	3704218	21	9
+VakıfBank Alaybey Şubesi	Şht. Asım Aksoy Cd. No: 51, Karşıyaka	2712251	3846080	12	9
+VakıfBank Burhaniye Şubesi	Kocacami Mahallesi Cumhuriyet Meydanı No:16/A, Burhaniye	2697977	3950282	12	9
+VakıfBank Söke Şubesi	İstasyon Cd. No: 45, Söke	2740587	3775222	12	9
+Vakıfbank Tire Şubesi	Gümüş Pala Cd. No: 47, Tire	2773481	3808737	12	9
+VakıfBank Kula Şubesi	Dörteylül Mahallesi Turgut Özal Bulvari No:2 Kula/Manisa	2864451	3854551	12	9
+VakıfBank Muğla Şubesi	Orhaniye Mahallesi Cumhuriyet Caddesi No:13/A Menteşe/Muğla	2836515	3721364	12	9
+VakıfBank Cumhuriyet Şubesi	Çırpan Mahallesi İlkbahar Caddesi No:25 Osmangazi/Bursa	2905790	4019530	12	9
+Vakıf Tenis Cafe	Caddebostan Mahallesi, Operatör Cemil Topuzlu Caddesi No:100 D:1/a, Kadıköy	2905876	4096476	2	9
+VakıfBank Beylikdüzü Şubesi	Hürriyet Blv. No: 1/42-43, Beylikdüzü	2866048	4100752	12	9
+VakıfBank Babaeski Şubesi	Fatih Cd. No: 17, Babaeski	2709602	4142829	12	9
+VakıfBank Kadıköy Şubesi	Osmanağa Mahallesi Söğütlüçeşme Caddesi No:5 Kadıköy/İstanbul	2902486	4099139	12	9
+VakıfBank Üsküdar Şubesi	Ahmediye Mahallesi Dr. Fahri Atabey Caddesi No:10-12, Üsküdar	2901683	4102145	12	9
+VakıfBank Spor Kulübü	Vakıf Sk. No:8, Üsküdar	2903506	4102516		9
+Kalem Vakfı Okulları	Demet Sk. No:7, Üsküdar	2907103	4102738	11	9
+VakıfBank Esenler Şubesi	Fevzi Çakmak Mahallesi Atışalanı Caddesi No:52D Esenler/İstanbul	2888161	4104079	12	9
+Sosyal Doku Vakfı	67. Sk. No: 24, Bayrampaşa	2889755	4105947		4
+Turk Kalp Vakfı	19 Mayıs Caddesi 8, Şişli	2899244	4105893	5	9
+Türkiye Sigorta Enstitüsü Vakfı	Maçka Cad. No:35C K:2, Şişli	2899435	4104803	10	9
+VakıfBank Gültepe Şubesi	Ortabayır Mahallesi Talatpaşa Caddesi No:54A, Kağıthane	2900470	4107897	12	9
+Terakki Vakfı Okulları	Öztürk Sokak 2, Beşiktaş	2902334	4108160	10	9
+VakıfBank Bucak Şubesi	Mutlu Alış Veriş Merkezi, Süleyman Demirel Blv. No:7, Bucak	3058929	3745638	12	9
+İstanbul Lale Vakfı	Koru Yolu Sokak 2, Sarıyer	2905530	4110686		9
+VakıfBank Konya Şubesi	Şems-İ Tebrizi Mahallesi Mevlana Caddesi T.C Vakıflar Bölge Müd. 33/C, Karatay	3249936	3787191		9
+VakıfBank Eskişehir Şubesi	İsmet İnönü 1 Cd. No: 3, Tepebaşı	3051935	3977606	12	9
+VakıfBank Akşehir Şubesi	Cevdet Köksal Cd. 800. Yıl Çarşısı No: 22A, Akşehir	3141664	3835785	12	9
+Eskişehir Birlik Vakfı	Acı Çeşme Sokak 2, Odunpazarı	3052452	3976345		9
+VakıfBank Afyonkarahisar Şubesi	Dumlupınar Mahallesi Karagözoğlu Sokak No:12A-12B, Afyonkarahisar	3054057	3875674	13	9
+VakıfBank Çumra Şubesi	Alparslan Türkeş Cd. No: 38A, Çumra	3278238	3757159	12	9
+VakıfBank Niğde Şubesi	Yenice Mahallesi Ayhan Şahenk Bulvari No:17/B Merkez/Niğde	3467737	3797107		9
+Vakıfbank Abidinpaşa Adana	Abidinpaşa Cd. No: 19A, Seyhan	3532729	3698656	12	9
+VakıfBank Ürgüp Şubesi	Cumhuriyet Mahallesi Atatürk Bulvari No:42 Ürgüp/Nevşehir	3491334	3863171	12	9
+VakıfBank Ceyhan Şubesi	Türlübaş Mahallesi Atatürk Sokak No:246/Z2 Ceyhan/Adana	3581184	3702700	12	9
+VakıfBank Dikmen Şubesi	İlkadım Mahallesi Dikmen Caddesi No:227/B Dikmen Çankaya/Ankara	3283960	3988290	12	9
+Vakko L'Atelier Atakule	Atakule AVM, Cinnah Cd, Çankaya	3285556	3988582	1	9
+Milli Eğitim Vakfı	Kasım Gülek Sokağı, Çankaya	3282460	3993143		9
+VakıfBank Başkent Şubesi	Atatürk Blv No: 87, Çankaya	3285429	3992206	12	9
+VakıfBank Mamak Şubesi	Harman Mahallesi Mamak Çarşı İçi Caddesi No:20/A	3291009	3993325	12	9
+VakıfBank Yalova Şubesi	Rüstempaşa Mahallesi Cumhuriyet Caddesi No:54/A Merkez/Yalova	2927054	4065602	12	9
+VakıfBank Kurtköy Şubesi	Ankara Cd. No: 239A, Pendik	2928871	4090676	12	9
+VakıfBank Ümraniye Şubesi	Atatürk Mahallesi Alemdağ Caddesi No:44/A Ümraniye/İstanbul	2908710	4102471	12	9
+VakıfBank Dudullu Şubesi	Aşağı Dudullu Mahallesi Alemdağ Caddesi No:449-457H Ümraniye/İstanbul	2916069	4101636	23	9
+VakıfBank Pursaklar Şubesi	Merkez Mahallesi Sun Sokak No:31 Pursaklar/Ankara	3290139	4003461	12	9
+VakıfBank Safranbolu Şubesi	Atatürk Mahallesi Misaki Milli Meydanı No:17/A-B-C Safranbolu/Karabük	3268187	4125134	12	9
+VakıfBank Dörtyol Şubesi	Sanayi Mahallesi Çaylı Caddesi No:32 Dörtyol/Hatay	3622693	3683714	12	9
+VakıfBank Sivas Şubesi	Atatürk Blv. No: 8, Sivas	3701658	3975029	12	9
+VakıfBank Mardin Şubesi	13 Mart Mahallesi Vali Ozan Caddesi No:76/A Artuklu/Mardin	4071924	3732475	12	9
+Vakfıkebir Devlet Hastanesi	vakfıkebir devlet hastanesi	3926899	4104735	5	9
+Vakfıkebir Fen Lisesi	523 Sk No:1D, Vakfıkebir	3928319	4104868	10	4
+VakıfBank Ordu Şubesi	Hükümet Cd. No: 15, Altınordu	3787813	4098507	12	9
+VakıfBank Rize Şubesi	Yeniköy Mahallesi Cumhuriyet Caddesi No:172/A, Rize	4052036	4102475	12	9
+VakıfBank Giresun Şubesi	Sultan Selim Mahallesi Arif Bey Caddesi No:8-10/A, Giresun	3838539	4091753	12	9
+VakıfBank Hopa Şubesi	Merkez Kuledibi Mahallesi Turgay Ciner Caddesi No:7/B, Hopa	4142157	4139594	13	9
+VakıfBank Truva/Çanakkale Şubesi	İsmetpaşa Mahallesi İnönü Caddesi No:141/1, Çanakkale	2640605	4014846	12	9
+Edirne Mimar Sinan Vakfı	Hatice Hatun Sk. No:6 D:2, Edirne	2655919	4167969		9
+Vakıfbank Soğuksu Antalya Şubesi	Kazım Karabekir Cd. No: 76, Muratpaşa	3068025	3689359	12	9
+Vakifbank Antalya Adliyesi ATM	Dumlupınar Blv. No:175, Muratpaşa	3066616	3689518	13	9
+VakıfBank Sarnıç İzmir Şubesi	Fatih Mahallesi Ege Caddesi No:4D, Gaziemir	2715875	3830813	12	9
+VakıfBank Manisa Sanayi Şubesi	75.Yıl Mahallesi Bahri Sarıtepe Caddesi No:15/A Yunusemre/Manisa	2738260	3862140	12	9
+VakıfBank İncirliova/Aydın Şubesi	İstiklal Mahallesi Prof. Dr. Türkan Saylan Caddesi No:45, İncirliova	2772305	3785303	12	9
+Bozarmut Vakıflar Opet Petrol	Yatağan	2817923	3729894	14	4
+Bursa Vakiflar Bolge Mudurlugu	F. Korutürk Cd. No: 129/4, Osmangazi	2905816	4019554		9
+Vakıfbank Trakya Bölge Müdürlüğü	Cennet Sk, Süleymanpaşa	2754874	4097906	12	9
+VakıfBank Bereketli Denizli Şubesi	Adalet Mahallesi 10043 Sokak No:6/B Merkezefendi/Denizli	2903219	3777895	12	9
+Vakko L'Atelier Aqua Florya	Aqua Florya AVM, Yeşilköy Halkalı Cd. No:93 D:24A, Bakırköy	2879803	4096561	33	9
+VakıfBank Lüleburgaz Cadde Şubesi	İstasyon Cd. No: 37A, Lüleburgaz	2735481	4140104	12	9
+Aksa Eğitim ve Dayanışma Vakfı	Hulusi Noyan Sk. No: 11/13, Fatih	2895111	4101740		9
+VakıfBank Karagümrük İstanbul Şubesi	Hırka-i Şerif Mahallesi Fevzi Paşa Caddesi No:223/E, Fatih	2894121	4102464	12	9
+BJK Kabataş Vakfı Okulları	Şeker Maslak Sk. No: 11, Üsküdar	2906973	4100973	10	9
+Vakkas'ın Et ve Uykuluk Yeri	Damar Sk. No:2/1, Beyoğlu	2894099	4104816	1	9
+Çınarlı Vakfı - Mecidiyeköy Lokali	Mevlüt Çvş. Sokağı Meriç Han Apt No:16 Dükkan: 1, Şişli	2899862	4106936		9
+Vakıfbank Kınıklı Denizli Branch	Süleyman Demirel Cd. No: 52A, Pamukkale	2910924	3774433	12	9
+VakıfBank Alacaatlı Ankara Şubesi	Prof.Dr.Ahmet Taner Kışlalı Mahallesi S. Saltoğlu Bulvari No:35/6, Çankaya	3268908	3987388	12	9
+Vakifbank Derbent Nigde Subesi	Dr. Sami Yağız Cd. No: 79A, Niğde	3466876	3796291	12	9
+VakıfBank Adana/Yüreğir Şubesi	Cumhuriyet Mahallesi İlbey Güneş Caddesi No:22/A Yüreğir/Adana	3533871	3698662	12	9
+VakifBank Saraycik Ankara Subesi	Ahi Mesut Blv No: 268AB, Sincan	3257670	3995335	12	9
+VakıfBank Kurttepe Adana Şubesi	Çukurova/Adana	3528810	3704833	12	9
+VakıfBank Hoşdere Ankara Şubesi	Aziziye Mahallesi Hoşdere Caddesi No:89/B, Çankaya	3284717	3989372	12	9
+VakıfBank Ankara Kurumsal Şubesi	Atatürk Blv No: 207, Çankaya	3285800	3990650	12	9
+VakıfBank Gürsu/Bursa Şubesi	Zafer Mahallesi Celalbey Sokak No:24/A, Gürsu	2918777	4021750	12	9
+VakıfBank Yeşilyayla Bursa Şubesi	Değirmenlikızık Mahallesi Teyyareci Mehmet Ali Caddesi No:266, Yıldırım	2910845	4017942	12	9
+VakıfBank Atalar İstanbul Şubesi	Atalar Mahallesi Üsküdar Caddesi No:110A/B Kartal/İstanbul	2917093	4089815	12	9
+VakıfBank Köroğlu Ankara Şubesi	Büyükesat Mahallesi Uğur Mumcu Caddesi No:58, Çankaya	3287637	3989322	12	9
+Imdat Vakfi Dumlupinar Ortaokulu	Serap Cd. No:60, Maltepe	2912346	4093361	10	9
+VakıfBank Mecidiye Ankara Şubesi	Güçlükaya Mahallesi Cumhuriyet Caddesi No:5/A Keçiören/Ankara	3286999	3997848	12	9
+Vakıfbank Alaplı Zonguldak Şubesi	Hükümet Cd. No: 41, Alaplı	3138803	4117902	12	9
+VakıfBank Kozlu Zonguldak Şubesi	19 Mayıs Mahallesi Şehit Polis Ramazan Tavşancı Caddesi No:25/B, Kozlu	3174851	4143422		9
+VakıfBank Amasra-Bartın Şubesi	Kum Mahallesi Amiral Celal Eyiceoğlu Caddesi No: 6/F-G Amasra /Bartın	3238616	4174752	12	9
+VakıfBank Cetvel Tarsus/Mersin Şubesi	Şehit İshak Mahallesi Atatürk Bulvari No:108A, Tarsus	3488016	3692080	12	9
+VakıfBank Bursa Hukuk İşleri Müdürlüğü	Atatürk Cd. No: 48 Kat: 2, Osmangazi	2906582	4018321	12	9
+GSD Eğitim Vakfı Bahçelievler İlkokulu	Hastane Cd No:4/8, Bahçelievler	2884381	4101027	10	9
+VakıfBank Çalışlar Cad. İstanbul Şubesi	Bahçelievler Mahallesi İzzettin Çalışlar Caddesi No:36/A	2887053	4100113	12	9
+Vakıfbank Gaziosmanpaşa Çarşı Istanbul Şubesi	Bağlarbaşı Cd. No: 47A, Gaziosmanpaşa	2891365	4106084	12	9
+Turk Egitim Vakfi Anadolu Lisesi	Mimar Sinan Cd, Pamukkale	2912451	3772987	10	9
+VakıfBank Maslak Bulvar İstanbul Şubesi	Maslak Mahallesi Büyükdere Caddesi Nurol Plaza B Blok No:257/F, Sarıyer	2902354	4111774	12	9
+Vakıfbank İç Anadolu Bölge Müdürlüğü	Ankara Cd. No:232/1, Karatay	3252856	3792558	12	9
+Odtü Geliştirme Vakfı Özel Lisesi	İhsan Doğramacı Bulvarı 5A, Çankaya	3276842	3990381	10	9
+Türk Japon Vakfı Kültür Merkezi	Ferit Recai Ertuğrul Caddesi 2, Çankaya	3282769	3984798		9
+VakıfBank Eski Sanayi Kayseri Şubesi	Sanayi Mahallesi 6004. Caddesi No:73 Kocasinan/Kayseri	3547635	3872597	12	9
+Vakıfbank Elektronik Bilgi Sistemleri Binası	Dr. Adnan Büyükdeniz Caddesi 4, Ümraniye	2911166	4103292	33	9
+Kartal Milli Egitim Vakfi Ortaokulu	Akşemsettin Cd. NO:62, Kartal	2921668	4093243	10	9
+VakıfBank Atatürk Üniversitesi Erzurum Şubesi	Üniversite Mahallesi Atatürk Üniversitesi Lojmanları Küme Evleri, Yakutiye	4125309	3990340	12	9
+ODTÜ Geliştirme Vakfı Özel Denizli Okulları	4001. Sk. No:36, Merkezefendi	2901978	3777397	10	4
+Cafer Sadık Abalıoğlu Eğitim ve Kültür Vakfı	Sümer Mah. No:116, Çal Cd, Merkezefendi	2909676	3779268		9
+VakıfBank Tuzla Organize Sanayi Bölgesi Şubesi	Aydınlı-Birlik Osb Mahallesi 1 Nolu Caddesi No:1/1 Tuzla İstanbul	2938835	4087764	12	9
+Cam Ocağı Vakfı / The Glass Furnace Foundation	Seniye İsmail Hanım Caddesi 72A, Beykoz	2926612	4117667	33	9
+İTÜ Eta Vakfı Ordu Doğa Koleji	Turnasuyu, Gülyalı	3799696	4097712	10	9
+Beykoz Konakları Vakfı Ortaokulu ve Imam-Hatip Ortaokulu	Soğuksu Caddesi 24, Beykoz	2910436	4110855	10	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+ÖZel EtİLer Elev EĞİTİM Vakfi Ted Ad Okullari	Yeşim Sk. NO: 4 D:6, Beşiktaş	2902605	4107893	10	9
+Vakıfbank	Atatürk Blv. No: 75A, Alanya	3199223	3654512	12	9
+Vakıfbank	DOĞANBEY MAHALLESİ FEVZİ ÇAKMAK CADDESİ NO:52 A OSMANGAZİ/BURSA	2906090	4018947	12	9
+Vakıfbank	AKŞEMSETTİN MAH.ADNAN MENDERES VATAN BULVARI NO:36 FATİH/İSTANBUL	2894170	4101664	12	9
+Vakıfbank	YENİ MAH. ADA CAD. NO:10/A TAVŞANLI/KÜTAHYA	2948920	3954113	12	9
+Vakıfbank	Damar Arıkoğlu BLV. . Sok, Çukurova	3531272	3703910	12	9
+Vakıfbank	Osman Yılmaz Cd. No:23, Hendek	3074792	4079837	13	9
+Vakıfbank	Kale Mh. Kaptanağa Sk. Pk:55030 İlkadım/samsun	3633080	4129072	12	9
+Vakıfbank	İnönü Cd. No:1, Kilimli	3183800	4148665	12	9
+VakıfBank	Ceylanpınar Cad. No: 19, Viranşehir	3976168	3723057	12	9
+Vakkorama	Aqua Florya Avm, Yeşilköy Halkalı Cd. No:93, Bakırköy	2879830	4096510	33	9
+Vakko	Tekelioğlu Cd. NO:22, Muratpaşa	3074646	3685614	33	9
+Vakko	CAROUSEL AVM AVRUPA, Fişekhane Cd. NO: 5, Bakırköy	2887331	4097795	33	9
+Vakko	1655. Sk No:6, Esenyurt	2866657	4105649	33	4
+Vakko	AVRUPA, KANYON ALIŞVERİŞ MERK.138-139-140A MECİDİYEKÖY MAH, Büyükdere, İstanbul	2901289	4107798	33	9
+Vakko	KENTPLAZA AVM, Ataseven Cd. NO: 2, Selçuklu	3249443	3790480	33	9
+Vakko	Bağdat Cad. No:422, Kadıköy	2908158	4095966	33	9
+VakıfBank ATM	Kemeraltı Mahallesi Ulusal Egemenlik Caddesi No:23, Marmaris	2827063	3685760	13	9
+VakıfBank ATM	İskele Mahallesi Atatürk Caddesi No:44/A, Datça	2768538	3672530	12	9
+VakıfBank ATM	Andifli Mahallesi Atatürk Bulvari No:17/4, Kaş	2963881	3620066	13	9
+VakıfBank ATM	Fener Mahallesi Tekelioğlu Caddesi No:37/B, Muratpaşa	3075172	3685312	12	9
+VakıfBank ATM	Balbey Mahallesi Ali Çetinkaya Caddesi No:5, Muratpaşa	3070810	3688770	12	9
+VakıfBank ATM	Aydın Mahallesi Atatürk Caddesi No:5/D, Gazipaşa	3231624	3626837	12	9
+VakıfBank ATM	Merkez Mahallesi Atatürk Caddesi No:50/Z101, Serik	3110364	3691730	12	9
+VakıfBank ATM	Adnan Menderes Bulvari, Akdeniz	3456817	3677127	13	9
+VakıfBank ATM	Side Mahallesi Atatürk Bulvari No:25/B, Manavgat	3139620	3677764	13	9
+VakıfBank ATM	Mithatpaşa Cad. Vakıf1 Apt, D:1044A, Konak	2708598	3839753	13	9
+VakıfBank ATM	Mehmet Hilmi Caddesi No:42/2, Bodrum	2726141	3700793	12	9
+VakıfBank ATM	Atatürk Bulvari No:23/A-1, Bodrum	2740155	3704518	12	9
+VakıfBank ATM	Menderes Caddesi No:92/A, Buca	2716449	3839044	12	9
+VakıfBank ATM	İnönü Mahallesi Koca Mimar Sinan Caddesi No:2/A, Torbalı	2727736	3823885	12	9
+VakıfBank ATM	Atatürk Caddesi No:1, Çiğli	2706671	3849127	12	9
+VakıfBank ATM	Birlik Mahallesi Kemalpaşa Caddesi No:257/A-B, Bornova	2720255	3842570	12	9
+VakıfBank ATM	Kazımdirik Mahallesi 351. Sokak No:1 C, Bornova	2719126	3844846	13	9
+VakıfBank ATM	Umurbey Mahallesi Mithatpaşa Caddesi, Ödemiş	2797020	3822779	12	9
+VakıfBank ATM	Üçevler Mahallesi 1. Dumlupınar Caddesi No:83/A, Nilüfer	2894834	4020118	12	9
+VakıfBank ATM	Fethiye Mahallesi Fatih Sultan Mehmet Bulvari No:185/A, Nilüfer	2898175	4023013	12	9
+VakıfBank ATM	İstiklal Mahallesi 1. Hürriyet Caddesi No:86-88, Osmangazi	2900604	4022072	12	9
+VakıfBank ATM	Akpınar Caddesi No:6/1, Nilüfer	2899913	4020977	12	9
+VakıfBank ATM	Dizdariye Mahallesi Mimar Sinan Caddesi No:1/A, Büyükçekmece	2858038	4102316	12	9
+VakıfBank ATM	Fevzi Çakmak Mahallesi Halkalı Caddesi No:195/A-B, Küçükçekmece	2879566	4100716	12	9
+VakıfBank ATM	Küçükçekmece İkitelli OSB İmsan Sanayi Sitesi 1. Sokak No:22	2878885	4106127	12	9
+VakıfBank ATM	Kahya Mahallesi Tekirdağ Caddesi No:20/Z1, Hayrabolu	2710748	4121220	13	9
+VakıfBank ATM	Muhittin Mahallesi Atatürk Bulvari No:1/A-B, Çorlu	2781344	4115554	12	9
+VakıfBank ATM	Alibey Mahallesi Fevzi Çakmak Caddesi No:17A, Silivri	2824933	4107491	13	9
+VakıfBank ATM	İkitelli OSB Süleyman Demirel Bulvari No:17/A, Başakşehir	2879464	4107128	12	9
+VakıfBank ATM	Akçaburgaz Mahallesi Hadımköy Yolu Caddesi No:154-156, Esenyurt	2862351	4107432	12	9
+VakıfBank ATM	Gazi Osman Paşa Mahallesi Atatürk Caddesi No:45/B, Çerkezköy	2799929	4128671	12	9
+VakıfBank ATM	İkitelli OSB Atatürk Bulvari No:72/D, Başakşehir	2880946	4107669	13	9
+VakıfBank ATM	Ferhatpaşa Mahallesi Hasan Akın Sokak No:2/A, Çatalca	2846072	4114328	13	9
+VakıfBank ATM	Uğur Mumcu Mahallesi Eski Edirne Asfaltı Caddesi No:560/B, Sultangazi	2886366	4109539	12	9
+VakıfBank ATM	Merkez Mahallesi Posta Caddesi, Güngören	2887699	4101608	12	9
+VakıfBank ATM	Sanayi Mahallesi Sancaklı Caddesi, Güngören	2888032	4102627	12	9
+VakıfBank ATM	Numunebağ Caddesi No:15, Bayrampaşa	2891272	4103447	12	9
+VakıfBank ATM	Teceddüt Sokak No:3, Fatih	2895290	4100896	12	9
+VakıfBank ATM	Mimar Kamalettin Mahallesi Ordu Caddesi No:5, Fatih	2896389	4100924	12	9
+VakıfBank ATM	Şehremini Mahallesi Turgut Özal Millet Caddesi No:177/A, Fatih	2893031	4101653	13	9
+VakıfBank ATM	Evliya Çelebi Caddesi . No:14, Beyoğlu	2896649	4103052	13	9
+VakıfBank ATM	Kısıklı Caddesi No:28A/4, Üsküdar	2904219	4102317	13	9
+VakıfBank ATM	Çarşı Caddesi No:8B, Üsküdar	2902991	4103656	13	9
+VakıfBank ATM	Barbaros Hayrettinpaşa Mahallesi Eski Edirne Asfaltı Caddesi No:216A, Gaziosmanpaşa	2889279	4107029	12	9
+VakıfBank ATM	Yıldız Mahallesi Çırağan Caddesi No:95A, Beşiktaş	2902436	4104805	12	9
+VakıfBank ATM	Özgür Mahallesi Gazi Caddesi No:37, Burdur	3028669	3771944	12	9
+VakıfBank ATM	Mustafa Alper Caddesi, Pamukkale	2908775	3775337	12	9
+VakıfBank ATM	Seyitharun Mahallesi 1505. Sokak No:7/A, Seydişehir	3184593	3741843	13	9
+VakıfBank ATM	Camii Mahallesi Doktor İsa Köklü Caddesi No:4/3, Eğirdir	3085069	3787403	13	9
+VakıfBank ATM	İncili Mahallesi Eskişehir Caddesi No:13/A, Emirdağ	3115098	3902055	12	9
+VakıfBank ATM	Sultandere 75. Yıl Mahallesi 1. Caddesi No:1/A2, Odunpazarı	3061823	3974248	12	9
+VakıfBank ATM	Kazım Karabekir Mahallesi 2052. Caddesi No:10/A, Etimesgut	3265937	3994751	13	9
+VakıfBank ATM	Yeşiloba Mahallesi Adana İş Merkezi No:1-Z/13, Seyhan	3525380	3699645	12	9
+VakıfBank ATM	Üniversiteler Mahallesi ODTÜ Kampüsü No:146, Çankaya	3278823	3989279	12	9
+Vakıfbank Atm	Balgat Osmanlı Caddesi No:25, Çankaya	3282030	3990637	13	9
+VakıfBank ATM	Güzeltepe Mahallesi Hoşdere Caddesi No:222/1, Çankaya	3285420	3988491	12	9
+VakıfBank ATM	Kale Mahallesi Ankara Caddesi No:15, Şereflikoçhisar	3354424	3893853	12	9
+VakıfBank ATM	Bahçelievler Mahallesi Cumhuriyet Caddesi No:56/A, Sorgun	3518866	3981010	13	9
+VakıfBank ATM	Osman Kavuncu Bulvari 7.Km, Melikgazi	3542749	3873853	13	9
+VakıfBank ATM	Emek Mahallesi Bişkek Caddesi No:171, Çankaya	3281753	3992021	12	9
+VakıfBank ATM	Anafartalar Mahallesi Anafartalar Caddesi No:106/A, Altındağ	3286177	3993441	13	9
+VakıfBank ATM	Duaçınarı Mahallesi 1. Selçuk Sokak No:151, Yıldırım	2909546	4019179	13	9
+VakıfBank ATM	Postane Mahallesi İstasyon Caddesi No:49/A, Tuzla	2930541	4081853	12	9
+VakıfBank ATM	4 Temmuz Mahallesi Atatürk Caddesi No:77, Karamürsel	2961567	4069371	13	9
+VakıfBank ATM	Kuzey Mahallesi Cahit Zarifoğlu Caddesi No:41A, Körfez	2978935	4076044	13	9
+VakıfBank ATM	Hacıhalil Mahallesi Atatürk Caddesi No:34A, Gebze	2943067	4079555	13	9
+VakıfBank ATM	Sahrayı Cedit Mahallesi Atatürk Caddesi No:16/A, Kadıköy	2907962	4098090	12	9
+VakıfBank ATM	Erenköy Mahallesi Şemsettin Günaltay Caddesi No:189/A, Kadıköy	2907938	4097633	13	9
+VakıfBank ATM	İçerenköy Mahallesi Profesör Doktor Necmettin Erbakan Caddesi, Ataşehir	2911769	4097158	12	9
+VakıfBank ATM	Alemdağ Caddesi No:301/1, Ümraniye	2913871	4101676	13	9
+VakıfBank ATM	Dere Mahallesi Mustafa Kemal Paşa Caddesi, Amasya	3583280	4065131	12	9
+VakıfBank ATM	Rüstempaşa Mahallesi Ersin Caddesi No:46/A-B, Sapanca	3026430	4069319	12	9
+VakıfBank ATM	Burç Mahallesi Seval Caddesi No:96/A, Yenimahalle	3280045	3998997	13	9
+VakıfBank ATM	Cumhuriyet Caddesi, Kandıra	3015308	4106873	12	9
+VakıfBank ATM	Kültür Mahallesi İstanbul Caddesi No:102, Düzce	3115834	4083956	12	9
+VakıfBank ATM	Dilküşa Mahallesi Çanakkale Şehitleri Caddesi No:1/A, Tosya	3403915	4101627	12	9
+VakıfBank ATM	Büyükkütah Mahallesi Cumhuriyet Caddesi No:161, Kilis	3711675	3671674	13	9
+VakıfBank ATM	İstiklal Mahallesi Atatürk Caddesi No:167/A, Osmaniye	3625229	3707357	12	9
+VakıfBank ATM	İstasyon Mahallesi Doğu Çevre Yolu Bulvari No:38/J, Dulkadiroğlu	3693087	3756577	13	9
+VakıfBank ATM	Hocasüleyman Mahallesi Cumhuriyet Caddesi No:86, Merzifon	3546298	4087304	12	9
+VakıfBank ATM	Plevne Caddesi No:38/C, Merkez	3377773	4137915	12	9
+VakıfBank ATM	Şair Nabi Mahallesi 156. Sokak No:18/A-1, Haliliye	3879965	3716107	12	9
+VakıfBank ATM	Batman Park Avm Diyarbakır Caddesi, Merkez	4113153	3790411	13	9
+VakıfBank ATM	Akyazı Mahallesi Atatürk Bulvari No:361/A, Altınordu	3791450	4097621	13	9
+VakıfBank ATM	Bulancak Mahallesi Hükümet Caddesi No:16	3823148	4093887	12	9
+VakıfBank ATM	İnönü Mahallesi İnönü Caddesi No:2, Bingöl	4049715	3888610	12	9
+VakıfBank ATM	Kemaliye Mahallesi Gülbahar Hatun Caddesi No:178/B, Vakfıkebir	3927846	4104836	13	9
+VakıfBank ATM	Kemerkaya Mahallesi Kahramanmaraş Caddesi No:25, Ortahisar	3972757	4100584	12	9
+VakıfBank ATM	Sehit Ali Gaffar Okkan Caddesi No:9, Altınordu	3790543	4097860	13	9
+VakıfBank ATM	Aydınlar Mahallesi Cumhuriyet Bulvari No:110, Tatvan	4228432	3849757	12	9
+VakıfBank ATM	Atatürk Caddesi No:216, Merkez	4309318	4060837	13	9
+VakıfBank ATM	Cumhuriyet Caddesi No:1, Merkez	4182033	4118131	12	9
+Vakko L'Atelier	Downtown AVM İstiklal Mah. Yunuseli Blv. No: O7-1, Osmangazi	2901198	4021994	33	9
+Vakko Latelier	Kemankeş Cd, Beyoğlu	2898125	4102476	2	9
+Vakıf Katılım	Kuruköprü Mah. Sefa Özler Cad. Veli Gözcan İş Hanı No: 6/A Seyhan /, Adana	3532463	3698756	12	9
+Vakıf Katılım	Kiçikapı Cd. No:18/A, Melikgazi	3548785	3871823	12	9
+Vakko Patisserie	6522. Sk. No:3, Karşıyaka	2707531	3847806	33	4
+Vakko Patisserie	Z-001, Cendere Cad. No:109/C Z-002, Sarıyer	2898589	4110472	2	9
+Vakko Bistrot	Zülfü Tigrel Caddesi 1A, Çankaya	3282320	3985053	1	9
+Vakif Bank	Girne Blv No: 136A, Karşıyaka	2710862	3846263	12	9
+Ensar Vakfı	Süleymaniye Cd. No:11, Fatih	2896170	4101385		9
+Vakıfbank İlkokulu	803. Sk. No:4, Nazilli	2834241	3791641	10	4
+Vakko Wedding	Zorlu Center - Shopping Mall, Koru Sk. No:2, Beşiktaş	2901748	4106528	33	9
+Kebap Vakti	1. İkitelli Cad. No:45 D:1, Küçükçekmece	2879321	4105248	1	9
+Yetim Vakfı	Muhtar Muhiddin Sokak 11, Fatih	2893520	4102818		9
+Türkiye Fotoğraf Vakfı	Dere Sokak 10, Zeytinburnu	2891913	4101504		9
+Erenler Vakfı	Kovacı Camii Sok. No:17, Fatih	2894688	4102568		9
+Tarih Vakfı	Ragıp Gümüş Pala Caddesi 10, Fatih	2896873	4101894		9
+Siyasal Vakfi	Darülelhan Sokak 8, Fatih	2895850	4101376		9
+Maarif Vakfı	Erdem Sokak 5, Üsküdar	2904446	4102044		9
+Türkiye Diyabet Vakfı	Abide-i Hürriyet Cd No:66, Şişli	2898580	4105738	5	9
+Siyer Vakfı	Vezir Tekkesi Sk. No: 2/1, Eyüpsultan	2893011	4104574		9
+Düldül Vakıftepe	Tepeüstü Sk. No:12, Sarıyer	2905025	4109288	1	9
+Vakko Panora	Oran Mahallesi Turan Güneş Bulvarı Dikmen Caddesi Panora Avm No:182, Çankaya	3283389	3984798	33	9
+Türkiye Diyanet Vakfı	Dr. Mediha Eldem Sk. 72/B, Çankaya	3286115	3991600		9
+Kasev Vakfi	Elmadağ Sk No:1, Tuzla	2929570	4085806		9
+Osmaniye Vakfı	Kahramanlar Sk. No:10, Altındağ	3286712	3993493		9
+Sebat Vakfı	Şht. Abdullah Horoz Cd No:92, Gebze	2940333	4078646		9
+Beykoz Vakfi	Ahmet Mithat Cd. 18/1, Beykoz	2908650	4113688	10	9
+Divanev Vakfıkebir	Gülbahar Hatun Cd. Mirilli Küme Evleri No: 1, Vakfıkebir	3925817	4104670	33	9
+hacısalihoğlu vakfı	Bilge Cd. no:6, Akçaabat	3960101	4101328		9
+VakıfBank Keşan Şubesi	Ismail Saraç Cd Vakıflar Bankası Apt No:22/1 No:22/1, Keşan	2663100	4085307	12	9
+Turk Loydu Vakfi	Tersaneler Cd. No:26, Tuzla	2927718	4083325		9
+VakıfBank Uzunyalı Şubesi	Cumhuriyet Blv. No: 14A, Marmaris	2824905	3684077	12	9
+VakıfBank Aksu Şubesi	Macun Mahallesi İsmail Ogan Caddesi No:11 Aksu/Antalya	3084547	3695062	12	9
+VakıfBank Manavgat Şubesi	İbrahim Sözen Cd. No: 8 Z01, Manavgat	3144879	3678728	12	9
+VakıfBank Nokta Şubesi	Basın Sitesi Mahallesi İnönü Caddesi No:405/A Karabağlar/İzmir	2710090	3840147	12	9
+Vakıfbank Sirinyer Subesi	Menderes Caddesi, Buca	2714944	3839251		9
+VakıfBank Çan Şubesi	Cumhuriyet Mahallesi Çanakkale Caddesi No:60	2704849	4002917	12	9
+Vakıfbank - Menemen Şubesi	Mermerli Mahallesi Mithatpaşa Caddesi No:51A, Menemen	2706877	3860895	12	9
+Ege Saglik Vakfi	Işılay Saygın Sokağı No:17, Konak	2714861	3843261		9
+VakıfBank Bergama Şubesi	Maltepe Mahallesi Böblingen Caddesi No:68 Bergama/İzmir	2717815	3911355	13	9
+VakıfBank Bornova Şubesi	Kazım Dirik Mahallesi Mustafa Kemal Caddesi 29/A, Bornova	2721524	3846452	12	9
+VakıfBank Yatağan Şubesi	Atatürk Cd. No: 23/2, Yatağan	2813798	3734277	12	9
+VakıfBank Bandırma Şubesi	Kaşif Acar Cd. No: 25, Bandırma	2797202	4035441	12	9
+Somuncu Baba Vakfı	Reyhan Mah. Mahallesi 3, Hoşgör Sk. No:9, Osmangazi	2906346	4018734		9
+VakıfBank Çiftehavuzlar Şubesi	Caddebostan Mahallesi Operatör Cemil Topuzlu Caddesi No:40/3A, Kadıköy	2905289	4097010	13	9
+VakıfBank Firuzköy Şubesi	Mustafa Kemal Paşa Mahallesi Firuzköy Bulvari No:139, Avcılar	2870856	4100374	12	9
+VakıfBank Başakşehir Şubesi	Başakşehir/İstanbul	2879248	4109609	12	9
+VakıfBank Bakırköy Şubesi	Zeytinlik Mahallesi Fahri Korutürk Caddesi No 19, Bakırköy	2887429	4097896	12	9
+Haseki Kadın Vakfı	Haseki Kadın Sk. No:1, Fatih	2894250	4100876		9
+Bezmialem Vakıf Üniversitesi	Adnan Menderes Vatan Blv, Fatih	2893508	4101884	11	9
+Bilim ve İnsan Vakfı	Fevzipaşa Cd. No:146, Fatih	2894084	4102539		9
+Yeni Asya Vakfı	Tahtakale Vefa, Cemal Yener Tosyalı Cd. No:61, Fatih	2896076	4101359		9
+VakıfBank Karaköy Şubesi	Arapcami Mahallesi Bankalar Caddesi No:1 Beyoğlu/İstanbul	2897480	4102367	12	9
+VakıfBank Salıpazarı Şubesi	Pürtelaş Hasan Efendi Mahallesi Meclis-İ Mebusan Caddesi No:63/A, Beyoğlu	2898911	4103148	12	9
+Vakıflar Genel Müdürlüğü	İnönü Cd. No:2, Beyoğlu	2898702	4103595		9
+Yeni Dünya Vakfı	Tülbentçi Muhittin Sokak 7, Eyüpsultan	2893203	4104768		9
+Vakıfbank Fulya Şubesi	Teşvikiye Hakkı Yeten Caddesi, Şişli	2899866	4105536		9
+CANOBA Vakfıkebir Ekmeği	Yalnız Selvi Cd. No:44, Üsküdar	2906562	4106150	33	9
+VakıfBank Levent Şubesi	Levent Mahallesi Çayır Çimen Sokak No:7, Beşiktaş	2901411	4107958	12	9
+VakıfBank Sarıyer Şubesi	Merkez Mahallesi Şehit Mithat Yılmaz Caddesi No:7 Sarıyer/İstanbul	2905658	4116792	12	9
+Vakıflar Bölge Müdürlüğü	Muammer, Şehitkamil	3737581	3706664		9
+VakıfBank Uşak Şubesi	İsmet Paşa Cd. No: 41A, Uşak	2940551	3867623		9
+VakıfBank Bolvadin Şubesi	Bekir Ağa Mahallesi Santral Caddesi No:15, Bolvadin	3104557	3871109	12	9
+Akşehir Akademisi Vakfı	Dudu Kadın Sk. No: 2, Akşehir	3141093	3835631		9
+Türk Dünyası Vakfı	Şeyh Şemsettin Sokak No:10, Odunpazarı	3052664	3976339		9
+Türk Dışticaret Vakfı	Ankaralılar Cd. No:5, Çankaya	3269256	3989988		9
+VakıfBank Şaşmaz Şubesi	Bahçekapı Mahallesi Sanayi Bulvari 7/F Blok No:1-2 Etimesgut/Ankara	3271259	3994265	12	9
+Vakıfbank Çayyolu Şubesi	Ümit Mahallesi 2432. Caddesi No:76 Çankaya/ Ankara	3270200	3989246	12	9
+VakıfBank Sincan Şubesi	Atatürk Mahallesi Onur Sokak No:17/A-B Sincan/Ankara	3258504	3996199	12	9
+İlim Hikmet Vakfı	Kanal Caddesi 23, Kocasinan	3548891	3872638		9
+Ankara Vakıf Museum	Atatürk Blv No:23, Altındağ	3285477	3993576	21	9
+VakıfBank Gemlik Şubesi	Hamidiye Mahallesi İstiklal Caddesi No:22 Gemlik/Bursa	2915581	4042997	12	9
+Bursa Vakıf Külliyesi	Çınarönü Cd. No:117, Yıldırım	2913439	4020095	9	9
+VakıfBank Kartal Şubesi	Kordonboyu Mahallesi 23 Nisan CaddesiNo: 11, Kartal	2918797	4088911	12	9
+Goz Vakfı Idealtepe	Kestane Sokak 3, Maltepe	2911927	4094045	5	9
+İmdat Vakfı Camii	Şht. Hikmet Alp Cd. No:36, Maltepe	2912268	4093465	8	9
+VakıfBank Ataşehir Şubesi	Atatürk Mahallesi Ataşehir Bulvari No:4B	2911706	4099222	12	9
+Vakıfbank Kavacık Misafirhanesi	Sağlık Sk. No:1, Kartal	2922335	4091737	4	9
+VakıfBank Sultanbeyli Şubesi	Abdurrahmangazi Mahallesi Bosna Bulvari No:6/A Sultanbeyli/İstanbul	2926228	4096914	12	9
+Çağrı Eğitim Vakfı	Gazi Cad, Kerebi Gazi 1. Sk. No: 9/1, Çorum	3495490	4055057		9
+VakıfBank Demetevler Şubesi	Demet Lale Mahallesi 406. Caddesi (Eski 3. Caddesi No:7/7-8, Yenimahalle	3279147	3996674	12	9
+VakıfBank Yenikent Sakarya	Camili Mah. Şehit Kaymakam Muhammet Fatih Safitürk Cad. No: 2, Adapazarı	3031441	4085199	12	9
+VakıfBank Karabük Şubesi	Bayır Mahalle Fevzi Fırat Caddesi No:115 Merkez/Karabük	3261477	4119634	13	9
+VakıfBank Gerede Şubesi	Demirciler Mahallesi Fevzi Paşa Caddesi No:2/Z-2, Gerede	3219943	4080120	12	9
+VakıfBank Zonguldak Şubesi	Terraki Mahallesi Cumhuriyet Caddesi No:15 Merkez/Zonguldak	3178644	4145153	12	9
+VakıfBank Antakya Şubesi	Haraparası Mahallesi İstiklal Caddesi No:1 Antakya/Hatay	3616242	3620473	12	9
+VakıfBank Kadirli Şubesi	Savrun Mahallesi Atatürk Caddesi No:53/A/Z+1 Kadirli/Osmaniye	3609744	3736959	12	9
+VakıfBank Ellialtılar Şubesi	Kılıçdede Mahallesi İstiklal Caddesi No:179/1A, İlkadım	3634460	4127874	13	9
+VakıfBank Tokat Şubesi	Kabe-i Mescid Mahallesi Gaziosmanpaşa Bulvari No:170/A, Tokat	3655150	4031532		9
+VakıfBank Ünye Şubesi	Kaledere Mahallesi Belediye Caddesi No:12 Ünye/Ordu	3728675	4113012	12	9
+VakıfBank Şehitkamil Şubesi	İncirlipınar Mahallesi Muammer Aksoy Bulvari No:19, Şehitkamil	3737262	3706854	12	9
+VakıfBank Nizip Şubesi	Fevzi Paşa Mahallesi Necip Mahmut Caddesi No:70/B Nizip/Gaziantep	3779396	3700927	12	9
+Hulusi Efendi Vakfı	Hulusi Efendi Caddesi 47, Darende	3749137	3857483		9
+VakıfBank Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:1/A Kızıltepe/Mardin	4059156	3719419	12	9
+VakıfBank Erzincan Şubesi	Karaağaç Mahallesi Fevzipaşa Caddesi No:20/Z1-101-201 Merkez/Erzincan	3949368	3974644	12	9
+VakıfBank Diyarbakır Şubesi	Yenişehir Mahallesi Lise Caddesi No:25/A-B Yenişehir/Diyarbakır	4022592	3791556	12	9
+VakıfBank Gümüşhane Şubesi	Karaer Mahallesi Atatürk Caddesi No:31 Merkez/Gümüşhane	3948080	4045890	12	9
+Vakfıkebir Uygulama Oteli	Cumhuriyet Cd, Vakfıkebir	3926734	4104579	4	9
+Vakfıkebir Sürücü Kursu	Büyükliman Mah. Gülbaharhatun Cad. no:338/A, Vakfıkebir	3929382	4105116	10	9
+Crakers pizza vakfıkebir	Gülbahar Hatun Cd. No:109A, Vakfıkebir	3928161	4104876	1	9
+Tatli Dukkan Vakfikebir	Gülbahar Hatun Cd, Vakfıkebir	3927668	4104820		9
+VakıfBank Yomra Şubesi	Kaşüstü Mahallesi Devlet Karayolu Caddesi Köleoğlu İş Merkezi, Yomra	3983918	4096370	12	9
+VakıfBank Bayburt Şubesi	Şeyhheyran Mahallesi Cumhuriyet Cd No:27, Bayburt	4022701	4025945	12	9
+Vakıfbank - Muş Şubesi	Minare Mahallesi Cengiz Topel Caddesi No:3/1, Muş	4149092	3873434		9
+VakıfBank Ağrı Şubesi	Yavuz Mahallesi Cumhuriyet Caddesi No:37 Merkez/Ağrı	4305237	3972063	12	9
+VakıfBank Kumluca Antalya Şubesi	Yeni Mahallesi Hasan Tuna Caddesi No:15 Kumluca/Antalya	3028356	3636721		9
+VakıfBank Antalya Ticari Şubesi	Muratpaşa/Antalya	3072781	3688694	12	9

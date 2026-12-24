@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_57_82 3_58_82 3_53_77 3_53_76 3_53_79 3_52_79 3_52_80 3_51_80 3_54_79 3_53_78 3_52_81 3_53_81 3_66_72 3_53_83 3_53_82 3_52_82 3_69_73 3_65_79 3_56_73 3_74_74 3_54_73 3_55_73 3_57_80 3_57_73 3_71_81 3_58_81 3_59_72 3_67_81 3_59_73 3_80_75 3_78_77 3_77_74 3_58_75 3_56_74 3_70_82 3_61_73 3_70_74 3_84_74 3_68_73 3_86_76 3_74_73 3_58_73 3_54_76 3_65_75 3_73_80 3_67_78 3_58_80 3_76_81 3_82_79 3_55_75 3_75_74 3_61_74 3_62_76 3_64_73 3_60_81 3_58_72 3_60_72 3_62_73 3_63_73 3_64_72 3_65_72 3_55_77 3_72_73 3_65_73 3_67_72 3_61_75 3_68_72 3_66_73 3_61_79 3_72_74 3_71_73 3_54_77 3_71_74 3_57_81 3_54_74 3_54_75 3_72_82 3_56_75 3_60_78 3_54_81 3_54_80 3_54_78 3_55_74 3_55_76 3_55_82 3_83_75 3_59_81 3_62_82 3_55_81 3_55_78 3_72_72 3_54_82 3_56_76 3_57_75 3_57_76 3_55_79 3_55_80 3_57_77 3_67_82 3_57_78 3_56_80 3_56_78 3_56_79 3_57_79 3_54_83 3_86_81 3_68_76 3_58_74 3_56_82 3_79_81 3_77_73 3_78_73 3_78_75 3_82_74 3_74_79 3_62_81 3_71_77 3_70_77 3_55_83 3_81_75 3_70_73 3_79_74 3_73_79 3_60_75 3_59_74 3_60_74 3_63_75 3_63_74 3_64_75 3_76_76 3_59_75 3_78_81 3_58_76 3_58_77 3_60_76 3_59_78 3_58_78 3_59_77 3_59_76 3_59_79 3_58_79 3_60_79 3_62_77 3_61_77 3_61_78 3_62_78 3_69_75 3_69_77 3_63_76 3_63_78 3_64_79 3_65_80 3_60_77 3_64_76 3_65_76 3_68_78 3_66_74 3_68_75 3_68_74 3_67_75 3_65_77 3_66_76 3_67_76 3_69_76 3_71_76 3_70_76 3_67_77 3_66_78 3_68_79 3_69_79 3_70_79 3_70_78 3_68_77 3_67_79 3_66_79 3_81_82 3_85_78 3_73_75 3_59_80 3_81_80 3_61_80 3_60_80 3_59_82 3_63_80 3_64_81 3_63_81 3_62_80 3_64_80 3_61_81 3_66_80 3_68_80 3_69_81 3_68_81 3_69_80 3_60_82 3_61_82 3_63_82 3_65_82 3_66_81 3_66_82 3_68_82 3_69_82 3_71_82 3_70_80 3_71_72 3_72_71 3_70_81 3_73_72 3_71_79 3_71_80 3_72_80 3_72_77 3_74_82 3_73_82 3_72_75 3_71_83 3_73_74 3_74_75 3_73_81 3_75_81 3_73_76 3_74_76 3_64_82 3_63_83 3_64_83 3_75_73 3_76_74 3_76_73 3_75_75 3_76_78 3_76_75 3_77_75 3_77_76 3_79_75 3_78_74 3_80_74 3_81_74 3_78_78 3_79_78 3_78_79 3_79_79 3_79_77 3_79_76 3_80_76 3_82_75 3_74_81 3_66_83 3_65_83 3_67_83 3_69_83 3_70_83 3_70_84 3_80_77 3_81_77 3_77_80 3_77_81 3_79_80 3_78_80 3_77_82 3_78_82 3_79_82 3_75_82 3_80_80 3_80_81 3_80_82 3_81_79 3_76_80 3_83_74 3_82_76 3_82_77 3_83_77 3_84_76 3_84_77 3_86_78 3_86_79 3_88_79 3_86_77 3_82_82 3_85_80 3_83_82 3_87_75 3_85_82 3_83_81 3_87_81
+Vilanel Bakery	turkish apt, 414. Sk. no:5/a, Konyaaltı	3063530	3686415	33	9
+Acemoglu Baklavalari	Ankara Cd. No:243, Fatih	2897626	4101611	33	9
+Baklavaci Fatih	Akçay Cd. No:41, Kütahya	3002874	3940066	33	9
+Bakış Anaokulu	247. Sk. No: 4, Nilüfer	2894646	4021970	10	4
+Fıstıkbeyi Baklava	Odunluk Mah. Lefkoşe Cad. Eker İş Merkezi A Blok No:19 A, D:H, Nilüfer	2899217	4020412	33	9
+Seyidoğlu Baklava	Çiçek Sokak No:3/C, Yomra	3983612	4096641	33	9
+No 17 Bakery	Ata Sitesi, Deniz Sokak, Site Arkası Sk No:17 D:3 Blok No, Bakırköy	2884780	4098479	33	9
+Baklavacı Şemsettin	Seyhan Sk. E-5 Yan Yol No:13 Şirinevler Meydan Metro Durağı Karşısı, Bahçelievler	2884417	4099219	33	9
+Baklava Durağı	Fatih Cd. No : 62/A, Babaeski	2709287	4142962	33	9
+Baazen Baklava	Atatürk Blv. İkitelli Organize Sanayi Sitesi No: 110, İç Kapı No: Z01, Başakşehir	2880296	4108749	33	9
+Kahvely Bakırköy	Yakut Sk. 13/A, Bakırköy	2887185	4097886	2	9
+Lokmacho Bakırköy	İncirli Caddesi 28C, Bakırköy	2887254	4098446	33	9
+Bakirkoy Koftecisi	Hüsreviye Sk. No:10, Bakırköy	2887490	4097957	1	9
+Espressolab Bakırköy	Fahri Korutürk Cd. No:2B/1, Bakırköy	2887473	4097853	2	9
+macfit Bakirkoy	Cem Karaca Kültür Merkezi, Yanık Ses Sk. 2C, Bakırköy	2888078	4098057	24	9
+Ada Bakirkoy	Şirin Sk. No:28/a, Bakırköy	2887616	4099524	2	9
+Baklavaci Koskeroglu	& Keresteciler Sitesi, Mehmet Nesih Özmen Fatih Caddesi, Merter Sok., Güngören	2888579	4101110	1	9
+Baklavacı Mehrizade	50.Yıl Mah. Eski Edirne Asfaltı Cad. Hayırlıoğlu İş Merkezi Blok No:, Sultangazi	2886856	4108709	33	9
+Big Baker	17, Yüksel Cd, Çankaya	3285722	3991977	3	9
+Big Baker	Prof. Muammer Aksoy Cd No:10, Çankaya	3282631	3993145	3	9
+Merci Baku	Altıntaş Sokak 2A, Beşiktaş	2900444	4104486	2	9
+Bakırda Kuru	Başlık Sokak 2, Beşiktaş	2901900	4107504	1	9
+Kebapçı Baki	Eski, Sarayköy Cd. No:15/B, Merkezefendi	2908318	3778535	1	9
+Eseroğlu Baklava	Sultan Cem Cd. No:4 D:A, Selçuklu	3248468	3787093	33	9
+Baklavacı Hacıbaba	Necatibey Cd. 20/d, Çankaya	3285323	3992568	33	9
+Mint Bakes	Nenehatun Cd No:18/D, Çankaya	3286732	3990389	2	9
+Gazibey Baklava	Mehtap Sk. No:2, Serdivan	3036338	4075953	33	9
+Zenka Baklava	Şht. Ali İhsan Çakmak Sk. No:48, İzmit	2996908	4077181	1	9
+Bakacakkadı Belediyesi	Bakacakkadı Beldesi Merkez Mahallesi İnönü Caddesi Gökçebey zonguldak	3209348	4133715		9
+Fidesa Künefe & Baklava	Fethiye	2913289	3662046	33	4
+Pavlova Bakery&Cake	1593/1. Sk. NO:6/D, Bayraklı	2718167	3845172	33	4
+Titanic Port Bakırköy	Fişekhane Cd. No: 7/3, Bakırköy	2887009	4097788	4	9
+Acıbadem Bakırköy Hastanesi	Halit Ziya Uşaklıgil Cd. No:1, Bakırköy	2887276	4097760	5	9
+Veranda Coffee & Bakery	17045 Sk. No:1, Bandırma	2794691	4034247	2	4
+Öz Bakırköy Dürümcüsü	Ebuziya Cd. No:47 D:C, Bakırköy	2887531	4097555	1	9
+Sopung Kore Bakırköy	Mor Sümbül Sk. No:26A, Bakırköy	2887562	4097699	1	9
+Baklavacı Mehmet Yıldırım	Atatürk Blv. No:74 E, Başakşehir	2880893	4107757	33	9
+Bakucha Vineyard Hotel	Arcadia Bağları, Lüleburgaz	2729939	4154354	4	9
+Cantat Pasta ve Baklava	Kaptan Sk. 2/A, Çerkezköy	2798933	4128784	33	9
+Çardak Restaurant Bakırköy	Kartaltepe Mahallesi İncirli Cd, Teyyareci Hayrettin Sk. No:16/A, Bakırköy	2887324	4098251	1	9
+Halil İbrahim Baklava	Dantelacı Sk, Bakırköy	2887503	4097878	33	9
+Mercure Istanbul Bakirkoy	İstanbul Cd. No71, Bakırköy	2887852	4097881	4	9
+Ofis Karat Bakırköy	Yenimahalle Mah. İstanbul Cad. General Kani Elitez Sok.No: 1 34142, Bakırköy	2888136	4097966		9
+Muzipo Kids Bakırköy	Referans Bakırköy D Blok, Cami Sokak 77	2888263	4099076	33	9
+Smoky Lounge Bakırköy	İncirli Caddesi 81, Bakırköy	2886986	4099263	1	9
+Bakirkoy Veteriner Klinigi	Kartaltepe Mah. Başarı Sok. Güngör Apt. No:17/1, Bakırköy	2887254	4099259	33	9
+Sirin Firin Bakery	Büyük Hendek Cd. No:16/A, Beyoğlu	2897341	4102631	33	9
+Qahwah Coffee & Bakery	Sarraf Ali Sk. No:37, Kadıköy	2902335	4098838	33	9
+180 Coffee Bakery	Caferaga mahallesi Dr. Esat Işıl Cad. Erdal apartmani no:36 Moda Asya, Kadıköy	2902677	4098482	2	9
+Hilton Istanbul Bakirkoy	Kennedy Cad. No:103, Bakırköy	2888665	4097971	4	9
+Şair Baki İlkokulu	1, Kıvanç Sk, Bayrampaşa	2889945	4103858	10	9
+Vıola Cafe & Bakery	Toptancılar Cd. No:1, Isparta	3054317	3778236	2	9
+Hazine ve Maliye Bakanlıgı	İnönü Bulvarı 36, Çankaya	3281834	3991491		9
+Karamehmet Araç Bakım	No:, Ankara Cd. No:1, İnegöl	2951760	4007921	14	9
+Bekiroğlu Baklava Pasta	Cumhuriyet meydanı, Atatürk Cd. 12/A, Gebze	2943227	4079765	33	9
+Hacibasar Kebap and Baklava	Vedat Günyol Cd. No:24, Ataşehir	2910639	4098325	1	9
+Ada Bakimevi ve Huzurevi	Hazar Sk. No:10, Ataşehir	2911214	4098650	28	9
+Bakkaloğlu İnşaat Malzemeleri	Akyazı Cd No:66, Ataşehir	2914319	4098335	33	9
+Gaziantepli Bozkaya Baklavalari	Gaziantepli Bozkaya Baklavaları - Şerifali, Turgut Özal Blv No:, Ümraniye	2914186	4100190	33	9
+Gaziantepli İslamoğlu Baklavaları	Çark Cd. No: 260, Serdivan	3037006	4077301	33	9
+Deck Coffee & Bakery	Cebesoy Sokak 13/a, İzmit	2993254	4076330	2	9
+Propratik Baki Otomotiv	Anadolu Bulvarı (Samsun-Ankara Karayolu 14.km) Toybelen Mah. No:216, İlkadım	3624427	4129292	27	9
+Bülent Aktaş Baklava	İbrahimli Metro Gross market arkası, 56073 Nolu Cd No:9/G, Şehitkamil	3733101	3706651	33	9
+Gaziantepli Baklavaci Haciogullari	Dulkadiroğlu Caddesi, Elbistan	3719125	3820160	33	9
+Kare Baklava (Gaziantep)	Gazi Muhtar Paşa Bulvarı 35B, Şehitkamil	3736613	3707101	33	9
+Baklavaci Zeki İnal	Atatürk Blv. No: 38/B, Şahinbey	3737288	3706221	33	9
+Çulcuoğlu Baklava ve Restaurant	Recep Tayyip Erdoğan Blv. No:13, Haliliye	3879862	3716735	1	9
+Oba Kırbaşı Kebab ve Baklava	Fabrika Cd. No:44/1, Alanya	3204412	3653717	1	9
+Yayla Bakliyat Mersin Fabrika	B-1 Cd, Toroslar	3464877	3683812		4
+Not Bad Coffee&Bakery	İnönü Cd. No:347, 35150, Karabağlar	2710549	3840139	2	9
+Bono Bostanlı Coffee and Bakery	1809. Sk. No:33, Karşıyaka	2709541	3845879	33	4
+Kokoreççi Baki Usta - Bostanlı	Cemal Gürsel Cd. 500 / B, Karşıyaka	2709764	3845773	1	9
+Nilüfer Yaşam Bakım Merkezi	Şht. Krm. Yb. İlker Çelikcan Caddesi 1, Nilüfer	2893826	4019085	28	9
+Veni Vidi Eye Bakirköy	Milliyetçi Sk. No: 4/1, Bakırköy	2887181	4097848	6	9
+Marmaris Büfe Bakırköy 1964	İncirli Cd. No:38 D:B, Bakırköy	2887239	4098600	3	9
+YDS Academy Bakırköy Subesi	İncirli Cd. No:13, Bakırköy	2887241	4098365	10	9
+Dilko Bakirkoy Ingilizce Kursu	Cevizlik Mahallesi, Cumhuriyet Meydanı Hat Boyu Cad. No:16, Bakırköy	2887511	4098059	10	9
+Kangoo Club Bakırköy - Pilates	Dörtler Apartmanı, Ahu Sokağı Numara 30B, Bakırköy	2887515	4099326	24	9
+İdis İşitme Cihazları- Bakırköy	64 İncirli Caddesi, Bakırköy	2887161	4098941	33	9
+Okyanus Yaşlı Bakım Merkezi	Bayraktar Blv. No:11, Ataşehir	2914260	4099310	28	9
+Göçmen Nişantaşı Artisan Bakery	Vali Konağı Cd. No:30/1, Şişli	2899118	4105129	2	9
+Denizli Yaşam Bakım Merkezi	2045. Sokak 18, Pamukkale	2910093	3778902		9
+Papatyam Kreş ve Gündüz Bakımevi	Üstad Sk. No:5 D:A, Selçuklu	3249082	3793722	10	9
+Uşak Harran Kebap Baklava	1. Pırlanta Sk. No:15, Uşak	2939046	3867107	1	9
+Saturn Ops Coffee Bakery	2079. Sk. no:2C D:11, Çankaya	3274365	3990819	2	4
+T.C. Tarım ve Orman Bakanlığı	Dumlupınar Bulvarı 161, Çankaya	3275154	3990583		9
+Big Baker Tepe Prime	Tepe Prime, Çankaya	3275504	3990920	3	9
+Imam Cagdas Kebap Ve Baklava	Uzun Çarşı Caddesi No:49, Şahinbey	3738520	3706344	1	9
+Renklinurlar Kres ve Gunduz Bakimevi	Dolunay Mahallesi Gökçem Sokak No:4, Fatsa	3747807	4105274	10	9
+Bornova Cem Bakioglu Anadolu Lisesi	126. Sokak 3, Bornova	2724790	3846600	10	9
+Ciğerci Baki Edirne Tava Ciğer	Beycity Çarşı, Atatürk Bulvarı 3, Beylikdüzü	2864306	4101205	1	9
+Yaşar Usta Burma Kadayıf ve Baklava	Mahallesi, Alemdağ Cd No:470, Ümraniye	2911992	4102101	33	9
+Ismail Polat Baklava ve Adana Boregi	Şht. Selim Ayaydın Cd. No:8, Bahçelievler	2882602	4101504	33	9
+Kumsal Yaslilar Bakim Merkezi ve Huzurevi	Prof. Dr. Muammer Aksoy Cd. No:73, Silivri	2822296	4107867	28	9
+Bakırköy Meyhanesi Yeni Nesil Meyhane	İncirli Cd. No:34/D, Bakırköy	2887234	4098532	1	9
+British Time Bakırköy İngilizce Kursu	Halkçı Sk. No: 4, Bakırköy	2887337	4097864	10	9
+Garanti BBVA Incirli Bakirkoy Subesi	İncirli Cd. 50/A, Bakırköy	2887240	4098746	12	9
+Yaşar Usta Burma Baklava Kadayıf	Mevlana Cd. No:52, Zeytinburnu	2890492	4100669	33	9
+Vezirogulları Börek Ve Baklava Güveç Salonu	Muhtar Camii Sokak 4, Eyüpsultan	2891795	4107519	33	9
+Gaziantepli Tanınmış Baklava Sarıyer Zekeriyaköy	Kilyos Cd. no:171, Sarıyer	2903962	4118777	33	9
+Icisleri Bak Egitim Dairesi Bask	122. Sk. No:2, Yenimahalle	3278894	3995605		4
+Başkent Bağdat Kebap ve Baklava Sarayı	Sümer-1 Sk. No: 6/A, Çankaya	3285230	3992382	1	9
+Bostancı El ve Ayak Bakım Merkezi	Altıntepe Mahallesi Hüsniye Caddesi Vakıf Han, Maltepe	2910157	4095169		9
+Gumruk Ve Ticaret Bakanlıgı Egitim Tesisleri	Balıkhisar Köy İçi Küme Evleri No:792 Akyurt	3298240	4009909		9
+Sağlık Bakanlığı Karasu Devlet Hastanesi	350. Sokak 27, Karasu	3073812	4108993	5	9
+Dört Mevsim Huzurevi ve Palyatif Bakım Merkezi	460. Sokak 56, Konyaaltı	3063357	3687120		9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758554	3868715		9
+Özel Dilek Ağacı Gündüz Bakım Evi	429/1. Sk. no:57, Merkezefendi	2905572	3777521	10	4
+Beyzade Ateşbaşı (Kebap Künefe Baklava Kahvaltı)	Salih Omurtak Sk. No: 103, Kadıköy	2903637	4100593	1	9
+Özel Çınar Huzurevi ve Yaşlı Bakım Merkezi	2129. Sk. No:15, Çankaya	3276936	3991303	28	4
+İçişleri Bakanlığı İller İdaresi Genel Müdürlüğü	Kavaklıdere, Atatürk Blv No:191 06680, Çankaya	3285688	3990902		9
+T.C İçişleri Bakanlığı Ek Hizmet Binası	İnönü Bulvarı 2, Elmadağ	3285269	3991459		9
+Giresun Valiliği Özel Giresun Bakım Merkezi	Baltama Sanayi Caddesi 222, Giresun	3834592	4089012	6	9
+Tereci Yöresel Bakkal - Mavişehir Mağazası & Kahvaltı Salonu	Caher Dudayev Bulvarı 9/a, Çiğli	2706704	3847721	33	9
+Özel Güre Huzur Evi ve Yaşlı Bakım Merkezi	ÇAMLIBEL MAHALLESİ ZÜBEYDE HANIM CADDESİ NO : 3 GÜRE, Edremit	2686991	3958684	28	9
+Fibabanka Bakırköy Şubesi / Bakırköy Özel Bankacılık Merkezi	Aydın İşhanı, İncirli Cd. No:90, Bakırköy	2887009	4099310	12	9
+Adalet Bakanlığı EDB Yozgat Personel Eğitim Merkezi	Nilüfer Sokak 5, Yozgat	3478404	3980050	10	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Podocity İstanbul Anadolu Ayak Sağlığı ve Ayak Bakımı Merkezi	Narlı Sk. No:3A, Çekmeköy	2917286	4103228		9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Podocity Ankara Ayak Sagligi Ayak Bakimi ve Yurume Analizi Merkezi	Gold'N State Business Center, 2673. Cd. No:38/43 Kat:9 No:43, Çankaya	3269486	3988521		9
+Bakırcılar	Bakırcılar Çarşısı, Osmangazi	2906084	4018471	1	9
+Bakırcılarköyü	Bakırcılar Köyü, Maçka	3962347	4081015		9
+Bakırcılarköyü	Bakırcılar Köyü, Maçka	3963108	4080781		9
+Kayaoğulları Baklavacısı	17100, Demircioğlu Cd. Cumhuriyet Meydanı No: 49, Çanakkale	2640319	4014937	33	9
+Artizan Bakkal	Barbaros Caddesi 103, Ayvalık	2669266	3931534	33	9
+Tat Bakliyat	Güngören Cd. No:31, Bağcılar	2886308	4103077		9
+Bahadiroglu Baklava	İsmet Kamil Öner Cd. No:15/2, Marmaris	2825482	3684742	33	9
+Baklavaci Anteplioğlu	Atatürk Blv. No:123, Ortaca	2876898	3683711	2	9
+Villa Bakacak	Selimiye mah. Gemecit sok. B Blok 104-1, Marmaris	2808546	3671101	4	9
+Bozoğlu Baklava	Antalya TR, Atatürk Blv. No:65 D:67	3065195	3688003	33	9
+Şerbetçi Baklava	Balbey Mah 403. Sok. Mehmet Ali Göne İş Mrk. D:3/C, Muratpaşa	3070610	3688861	33	9
+SadoRoyal Baklava	Belek Cd. No:14, Serik	3108246	3691269	33	9
+Pera Bakery	Yemenici Abdüllatif Sk. no:1, Beyoğlu	2897309	4102939	33	9
+Serttaş Bakliyat	Cumhuriyet Bulvarı 102A, Akdeniz	3468066	3682775	1	9
+Ağam Baklavaları	Anadolu Cd. No:951/C, Çiğli	2706478	3849205	33	9
+Ağam Baklavaları	1722. Sk. No:5, Karşıyaka	2711862	3845579	33	4
+Mia Bakery	Şht. Onur Akarsu Cd No:17/B, Narlıdere	2701316	3839468	33	9
+Bakan Pide	239. Sokak 4, Karabağlar	2710625	3840245	1	9
+Acemoglu Baklavalari	Şevket Özçelik Sk. No:14 D:B, Konak	2714028	3843165	33	9
+Bakioğlu Holding	10000. Sokak 8, Çiğli	2704447	3848230		9
+Baklavaci Özhacilar	İnönü Caddesi 179, Karabağlar	2711928	3840460	33	9
+Bakış Gazetesi	Muammer Aksoy Cd. No: 2 D:3, Milas	2778144	3729753		9
+Baklavacim Milas	Migros karşısı BAKLAVACIM, Halilbey Blv. No:54/B, Milas	2778129	3729989	33	9
+Sıroğlu Baklavaları	Adnan Menderes Blv. NO:33, Efeler	2784449	3784414	33	9
+Üstat Baklava	Kirazlı Cd. 98/A, Kemalpaşa	2741446	3843119	33	9
+Fahir Baklavaları	Adnan Menderes Blv. D:no.143, Çine	2805929	3761278	33	9
+Kaledo Baklava	13 Eylül Cd, Soma	2760508	3918282	33	9
+Bakırköy Otel	Ömer Naci Sk. No:25, Bakırköy	2887461	4097615	4	9
+Cleopatraink Bakırköy	Ebuziya Caddesi 31A, Bakırköy	2887511	4097659		9
+Frango Bakırköy	Mor Sümbül Sk. No:3, Bakırköy	2887572	4097755	3	9
+Ender Baklava	1. Yeşil Cd. No:23/1, Yıldırım	2907161	4018078	33	9
+Atelier Bakery	Ona 202, Köroğlu Cd. A Blok No: 24AC, Nilüfer	2894460	4022069	33	9
+Nona Bakery	Ahmet Mithat Efendi Cd. No:19 D:21F, Kadıköy	2904550	4097466	33	9
+Boite Bakery	Kazım Özalp Sokak 29A, Kadıköy	2907480	4096081	1	9
+La' Navas Bakery	Üzüm Sk. No:5/1, Merkezefendi	2904836	3776474	33	9
+Gazişehir Baklavaları	Mimar Sinan Cd. No:34, Merkezefendi	2908222	3777573	33	9
+Kilimli Baklava	101. Sokak 3, Merkezefendi	2908937	3776273	33	9
+Özerbey baklavaları	1828. Sk. no:32/b, Esenyurt	2866710	4101622	33	4
+Baklavaci Şemsettin	Açıksu Cd. 227/B, Haliliye	3877235	3717612	33	9
+Baklavacı Şemsettin	Urfa yolu üzeri elma inşaat altı, Akçakale	3894821	3671466	33	9
+Gazi Baklava	Muhittin Mah. S. Omurtak Cad. M. Atasever Apt. B Blok No: 77/A, Çorlu	2781592	4115540	33	9
+Anteplioğlu Baklava	Sivas 1. Cadde 50, Sarıoğlan	3550132	3872525	33	9
+Göçmen Baklavacim	Atatürk Blv. No:92, Çorlu	2779361	4115777	33	9
+Gurmania Bakırköy	Yakut Sk. No:28, Bakırköy	2887191	4097896	33	9
+MOC Bakırköy	Erçetin Plaza, Yakut Sk. No:24 D:E, Bakırköy	2887261	4097905	2	9
+Bakırkoy Kaymakamlıgı	İncirli Caddesi 2, Bakırköy	2887120	4098138		9
+Bakırköy Kuyumcusu	Fahri Korutürk Cd. No:14, Bakırköy	2887438	4097929	33	9
+Bakırköy İskender	İstanbul Cd. 20/A, Bakırköy	2887567	4097845	1	9
+Meguiars Bakirkoy	İstanbul Cd. No:119, Zeytinburnu	2888457	4098001		9
+Bakirtaş garaj	Kartaltepe Mah. Parkönü Cad. Avcı Sok. No:1, Bakırköy	2887809	4098380	33	9
+Focaccia Bakırköy	Giyimkent, Bakırköy	2886928	4099287	2	9
+Bakırkoyspor Tesisleri	Çolak İbrahim Sok, Bahçelievler	2888096	4099745	24	9
+Tekinoğlu Baklavaları®	İkbal Sk. No:11, Güngören	2887147	4102554	1	9
+Şerifoğlu Baklavaları	Sarıgüzel Cd. 30/c, Fatih	2894739	4101764	33	9
+Seç Baklava	Turgut Özal Blv. Şükran Apt D:152/A, Çukurova	3529309	3704856	33	9
+Pikta Bakery	Hasırcı Başı Cd 38/A, Kadıköy	2903120	4098698	33	9
+Emiroğlu Baklava	Nuhkuyusu Cd No:289, Üsküdar	2903618	4102293	33	9
+Big Baker	Ukrayna Cd. 10/A, Çankaya	3286028	3986594	3	9
+Big Baker	Kayapınar Cd. No:4	4017091	3792929	1	9
+Dedeoğlu Baklava	Ergenekon Cd. No:15, Şişli	2898657	4105159	2	9
+B.Blok Bakery	Şair Nedim Cd. 35A D:1, Beşiktaş	2900192	4104366	33	9
+Gun Bakery	No:34, Şair Nedim Cd, Beşiktaş	2900159	4104405	33	9
+Mama's Bakery	Nil apt, Mevlüt Pehlivan Sk. No:16, Şişli	2900063	4106355	2	9
+Bagel Bake	Yeniköy mahallesi köybaşı caddesi, Çelebi Deresi Sk. No:9 D:A, Sarıyer	2906392	4111814	2	9
+Bakirköy Pazari	İhsaniye, Sevilir, Kaleönü Sk No:1 D:Apartman no:20, Abdül Ezel Paşa, Konya	3248677	3787192	17	9
+Bakkal Rüstem	Vatansever Sk. 5/B, Karatay	3250323	3787524	17	9
+Mells bakery	3159. Sk. no:19/14, Isparta	3054958	3778055	2	4
+Bakırlar Kundura	Org. Asım Gündüz Cd. No:37, Kütahya	2997993	3941729	33	9
+Denizli----baklan	Baklan	2960507	3797736		4
+Unvermis Baklava	Konya Sokak 11, Altındağ	3285960	3994088	33	9
+Baklavacı Hacıbaba	Mevlana Blv. No:176, Çankaya	3281249	3989252	1	9
+Baklavacı Hacıbaba	Fatih Cd. No:22, Keçiören	3286570	3997382	33	9
+Kiz Bakkal	Mücahitler Cd. 216/A, Seyhan	3529662	3701948	18	9
+Bakalım Nolcak	Dikmen Caddesi 300, Çankaya	3283586	3987663	2	9
+Eyüpoğlu Bakery	Hoşdere Cd. No:110 D:A, Çankaya	3284699	3989265	33	9
+Karagöz Baklavacısı	Sakarya Cd. 21/A, Çankaya	3285722	3992193	2	9
+Von Bakery	Fatih Cd. No:72/B, Yalova	2926162	4065615	2	9
+Büyükada Bakery	Şht. Recep Koç Cd. No:16, Adalar	2912975	4087461	33	9
+Lâl Bakery	Mimar Sinan Cd. No:32/34, İnegöl	2949722	4007816	33	9
+KEKS Bakery	Teknik Gayrimenkul Sitesi, Tepeören Mah. Eski Ankara Asfaltı Cad, Tuzla	2939314	4090548	33	9
+Sütoğlu Baklavaları	Fevzi Çakmak Cd. No:5, Pendik	2926377	4087743	1	9
+Zarifzade Baklavaları	Kürkçüler Cd. No:25/B, Ümraniye	2916922	4101136	33	9
+Baklavacı Anteplim	Özgürel Apartmanı No:12/B, Cumhuriyet Cd, Bolu	3160376	4073006	33	9
+Bakay MakİNa	Mimar Sinan 5. Sokak, Çorum	3494601	4051947	33	9
+Lilium Bakehouse	708. Sokak no:2B, Serdivan	3036727	4075898	2	9
+Baki Serdivan	Dağköy Sk. No:5, Serdivan	3035791	4076190	1	9
+Baki Konakları	Şht. Ergün Köncü Sk, İzmit	2997055	4077254		9
+Bakkaloglu Tekstil	Yuvam Sk. No:19/D, Adapazarı	3039725	4077678		9
+Anlaroğlu Baklava	Çevre Yolu Caddesi 114, Antakya	3615872	3620337	33	9
+Hacıfadıloğulları Baklava	Cumhuriyet Caddesi 6, Kilis	3711394	3671625	33	9
+Yüzügüleç Baklava	Tunaş Helva Fabrikası Önü Başpınar, Gaziantep Kahramanmaraş Yolu, Şehitkamil	3728366	3716197	33	9
+Fıstıkzade Baklava	Gazi Muhtar Paşa Blv. No:29/G, Şehitkamil	3736672	3706987	33	9
+Boztoprak Baklava	Atatürk Blv. No:63, Şahinbey	3737516	3706217	33	9
+Tahmis Baklava	Şehitler Cd. No.21, Şahinbey	3738757	3706111	33	9
+Baklavaci Bulguroglu	Gatem Toptancılar sitesi Beyaz ada No:2, Küsget, Şehitkamil	3743898	3708476	33	9
+Belkıs Baklava	Fatih Sultan Mehmet Mah., Mustafa Kökmen Bulvarı No:36, Nizip	3780181	3701125	33	9
+Gökçin Baklavaları	201. Sk, Karaköprü	3879977	3720889	33	4
+Tanrıkulu Bakırcılık	Kazancılar Sk. 1S, Sur	4023558	3791130	33	9
+Huna Bakery	Ziyad Nemli Sanat Sk. No:2 Kat:7, Ortahisar	3972875	4100623	2	9
+Bakkaloglu Pharmacy	Ocak Sk. No:4, Ortahisar	3969464	4099987	7	9
+Baksı Müzesi	Bayraktar Köyü Yolu, Bayburt	4056654	4038515	21	9
+Bakan Kuyumculuk	Ferit Melen Cd No:3, İpekyolu	4339604	3850395	33	9
+Baklava Sarayi	Cumhuriyet caddesi Asur oteli altı, İpekyolu	4339399	3849831	33	9
+Pizza Bakkal	Turgay Ciner Cd. No: 17/A, Hopa	4142220	4139688	1	9
+No:11 Artisan Bakery	Ayhan Özerden Cd No:8, Ayvacık	2660373	3954644	2	9
+Stoneco Coffee and Bakery	İstasyon Mahallesi Yeni Adliye Sarayı Karşısı Özen Plaza No:1/11, Edirne	2657192	4166291	2	9
+Hacı Ömer Baklava	Yunusemre Cd. No:5/c, Nilüfer	2893925	4021645	33	9
+Soulmate Coffee & Bakery	Mithat Saraçoğlu Cd. No:2, Seyhan	3532283	3700112	2	9
+Gaziantep Ünlüoğlu Baklavaları	Metin Kasapoğlu Cd. No:1 D:B, Muratpaşa	3071905	3687327	33	9
+July Coffee Bakery	432. Sk. no:5A/1, Konyaaltı	3063522	3686791	2	4
+Hurma Bakery Cafe	252. Sk. No:17/A, Konyaaltı	3060089	3685751	33	4
+Farklı Bakış Anaokulu	ACISU (ÇAMLIK CAD, NO:57/Z1, Serik	3105379	3686577	10	9
+Tutku Bakım Merkezi	Şarampol Caddesi 189, Muratpaşa	3069481	3689768	6	9
+Türkmenoğlu Baklava & Dondurma	Uğur Mumcu Cd, Gazipaşa	3230958	3626780	33	9
+Yulia Gurme bakkal	Demokrasi Blv. No:54, 07600, Manavgat	3143974	3678238	17	9
+Öz Gaziantep Baklavacım	Konacık İpekyolu Caddesi atatürk bulvarı 36 konacık ısıklar, Bodrum	2739836	3704706	33	9
+Cemil Baba Baklavaları	Menderes Cd. 90/A, Buca	2716467	3839031	33	9
+Develiler Baklava Merkez	Atatürk Cd No:2, Tarsus	3489487	3691677	33	9
+Casual Coffee & Bakery	160. Sk. NO: 4, Buca	2717574	3838776	2	4
+Şışman Dondurma ve Baklava	Şahabettin Dede Blv, Selçuk	2737089	3794732	33	9
+Sultan Baklava Dondurma	1799. Sk. No:10, Karşıyaka	2709945	3845747	33	4
+Joyart Coffee & Bakery	Donanmacı Mahallesi, Yalı Bulvarı No:316/A, Karşıyaka	2711552	3845221	2	9
+Kokorecci Baki Usta	Erdoğan Akkaya Sk. No:8/2, Karşıyaka	2710097	3847534	1	9
+Dinotti Coffee&Bakery	1434. Sokak 4B, Konak	2714541	3843551	2	9
+Chia Coffee & Bakery	Sanayi Cd. No:17, Bornova	2720306	3845339	2	9
+Gülderenler Anaokulu Bakirköy	İstanbul Caddesi 40, Bakırköy	2883007	4095939	10	9
+Bakırköy Havuzlu Hamam	Yeni Fişekhane Caddesi 68/1, Bakırköy	2887022	4097780	33	9
+Cafe Laf Bakırköy	Halit Ziya Uşaklıgil Cd. No:34 D:C, Bakırköy	2887238	4097588	2	9
+Pandora Tattoo Bakırköy	Ebuziya Cd. n:41 kat:2, Bakırköy	2887531	4097571		9
+Amerikan Kültür Bakirköy	Ebuziya Caddesi 63, Bakırköy	2887546	4097497	10	9
+Özdemiroğlu Kebap Baklava	Özlüce Blv No:11, Nilüfer	2891422	4021999	1	9
+Bakgor Yasam Evleri	İzmir Yol Metro Market Arkası Nilüfer Bursa	2894294	4021974	4	9
+House of Jas Bakery	Turkuaz Garden Çarşı, Hürriyet Cd. No:25 D:E, Nilüfer	2894387	4026560	33	9
+Ven Estetik Bakım	251. Sokak 16A, Nilüfer	2894441	4021820	33	9
+Fiyonk Bakery and Cafe	Bağdat Cad. No:198/A, Kadıköy	2905272	4097496	1	9
+Flân Bakery & Coffee	Prof. Dr. Hulusi Behçet Caddesi 28B, Kadıköy	2905889	4096943	33	9
+Hacıbaşar Kebap ve Baklava	Tütüncü Mehmetefendi Cd. No:48, Kadıköy	2906423	4097555	1	9
+CansuKeser Gündüz Bakımevi	Azimli Sokak 1, Nilüfer	2896379	4019976	10	9
+Er-Bakır Kariyer	Ahmet Nuri Erikoğlu Caddesi 27, Merkezefendi	2906115	3782869		9
+Jules Bakery & Eatery	Şht. Öğretmen Yusuf Batur Cd. No:7/A, Merkezefendi	2905348	3776521	2	9
+Pandora Bakırköy Kuaför	Turanlı Sk. No:8 B, 34147, Bakırköy	2886820	4099367	33	9
+Cangöz Müzik Bakırköy	Zuhurat Baba Mahallesi Gençler Caddesi No:56/1, Gençler Cad. No:56 D:1, Bakırköy	2886856	4098019	33	9
+Şehr-i Zadem Baklavacısı	Büklüm Caddesi 38/a, Lüleburgaz	2736865	4139680	33	9
+Hamido Baklava Çorlu	Çetin Emeç Blv. No:142 D:144, Çorlu	2783231	4114853	33	9
+Ebruli Doğal Bakkal	Bahçeşehir 1. Kısım mah. ⁷Vaditepe gölevleri sitesi no : 50CC, Başakşehir	2869280	4107307	17	9
+Cappadocia Coffee & Bakery	Uncular Cd. No:7/A, Üsküdar	2901506	4102400	2	9
+Cangöz Akademi Bakırköy	Cumhuriyetçi Sk. No:4, Bakırköy	2887116	4097858	10	9
+Emsal Doğan Bakırköy	Erçetin Plaza, Yakut Sokak No/24 Kat4 Daire/20, Bakırköy	2887251	4097907	33	9
+Bakırköy Kavurmacısı by Yılmaz	Türkçü Sk. Acar İş Merkezi No:14/B, Bakırköy	2887244	4097941	1	9
+Terrace Life Bakırköy	Teyyareci Nurettin Sokak 7D, Bakırköy	2887308	4098270	2	9
+Bakırköy Kartaltepe İlkokulu	General Şükrü Kanatlı Cd. No:3, Bakırköy	2887504	4098190	10	9
+Bakırköy Özgürlük Meydanı	Bakırköy	2887336	4098096		4
+VakıfBank Bakırköy Şubesi	Zeytinlik Mahallesi Fahri Korutürk Caddesi No 19, Bakırköy	2887429	4097896	12	9
+GNA Beauty Bakırköy	İstanbul Caddesi 6, Bakırköy	2887488	4097837	33	9
+Bakırköy İtfaiye İstasyonu	Koşuyolu Cd. No:45, Bakırköy	2888153	4098732		9
+Bakırköy Balık Evi	Cami Sk. No:60, Bakırköy	2888226	4099074	1	9
+Bakirköy Botanik Park	Bahçelievler	2888010	4099969	20	4
+Bakırköy Adalet Sarayı	Bakırköy	2887883	4099564		4
+Kumkaya Bakery Equipments	Harbiye Caddesi 17, Beylikdüzü	2863423	4099299	33	9
+Bakirkoy Probation Directorate	Gazi Osman Paşa Cd. 28/A, Güngören	2887212	4102179		9
+Yusufpaşa Baked Goods	Turgut Özal Millet Cd. No:20, Fatih	2894635	4101040	33	9
+Baklali Kemalettin Mosque	Tiryaki Hasanpaşa Sok. No:61, Fatih	2895043	4100755	8	9
+Pikta Bakery and Cafe	Kuşdili Caddesi 61A, Kadıköy	2903290	4098899	33	9
+Köşkeroğlu Baklava Tophane	Kemeraltı Caddesi 46A, Beyoğlu	2897963	4102630		9
+Bret Artisan Bakery	Çağla Sok. No:1D, Üsküdar	2906609	4100534	33	9
+Bakırkoy 38. Noteri	Atışalanı Caddesi 214, Esenler	2887522	4105188		9
+Sespresso Coffee & Bakes	Haliç Panorama Rezidans, Ordu Cd. 101A, Gaziosmanpaşa	2892112	4105807	2	9
+Dedeoglu Baklavalari Nisantasi	Hacı Mansur Sk. No:1, Şişli	2899211	4105264	33	9
+Ali Usta Baklavalari	Şht. Ertuğrul Kabataş Cd. 43/C, Şişli	2899853	4107188	33	9
+Eseroğlu Baklava Meram	Coşkun Sokak 4/a, Selçuklu	3247549	3785021	33	9
+Eseroglu Baklava Büsan	Karatay	3252426	3792070	33	4
+Loba Coffee and Bakery	UMT Aura, Atatürk Blv. Apt. Altı, Niğde	3465302	3796194	2	9
+Loba Coffee and Bakery	33. Sk. No: 26 A, Nevşehir	3473915	3866974	2	4
+Efeoğlu Baklava Kütahya	Erdoğan Atasoy Caddesi 10B, Kütahya	2999269	3942430		9
+Baki Gümüş Akşehir	Şifa Hamamı Yanı, Batı Karagah Cephesi Müzesi Karşısı, İnönü Cd. No:31, Akşehir	3141530	3835836	33	9
+Bakkallar Esnaf Odasi	1. Kader Sk. NO:3 KAT:4 DAİRE:43, Yıldırım	2908383	4019212	17	9
+Nil's Artisan Bakery	1943. Cadde 3/a, Çankaya	3270430	3989455	1	9
+Fa’Mira Bakery Pastry	Turgut Özal Bul, Çukurova	3525460	3705181	33	9
+Fırında Cafe&Bakery	Ebulfeyz Elçibey Cd. 22/A, Aksaray	3401569	3836660	2	9
+Şahinoğlu Gaziantep Baklavaları	Meydan, No: 8 cumhuriyet bulvarı 30 mt yol üzeri, Cumhuriyet Blv, Aksaray	3402151	3837799	33	9
+T.C. Adalet Bakanlığı	Kızılay, Ziya Gökalp Caddesi 12, Çankaya	3285234	3991803		9
+Millî Eğitim Bakanlığı	Atatürk Blv No:98, Çankaya	3285361	3991757		9
+Buta Baku Restoran	Haydar Aliyev Parkı, 1626. Sk. No:70, Yenimahalle	3273975	3995736	1	9
+Müslüm Ak Baklava	Erciyes İşyerleri Sanayi Sitesi 187. Cadde, Macunköy No:101, Yenimahalle	3276376	3995286	33	9
+Hacıoğlu Baklava pastries	187. Cd. No:57, Yenimahalle	3276386	3995017	33	4
+Puff's Bakery & Coffee	İvedik Cd. 11/B, Yenimahalle	3281696	3995811	2	9
+Ufuk Baklava Kayseri	Hasbülbül Sk. No:5/A, Kocasinan	3549458	3872538	33	9
+Anteplioglu Baklava Kayseri	Kızılırmak Cd. 80/A, Melikgazi	3551074	3872433	33	9
+Sancar Bakery and Cafe	Milli Cd 79/D, Yıldırım	2909847	4021563	2	9
+Karahan pasta Baklava	Saraylar Cd. 80/a, Kartal	2916859	4091088	33	9
+Baklavacı Necip Baba	No:, Kutlugün Cd. No:2, Çankaya	3287619	3993123	33	9
+Big Baker Gop	Uğur Mumcu Cd. No:83, Çankaya	3287806	3989514	3	9
+Bakraç Sanat Galerisi	Öztor Sitesi No:38, Kadıköy	2909052	4097254	21	9
+Avrasya Yaşlı Bakımevi	Kayışdağı Caddesi Küçükbakkalköy Başar Sokak 2, Elvan Sk. No: 6, Ataşehir	2910540	4097989	28	9
+Nicel bakes & Scoops	Dumlupınar Cd. 19/A, Maltepe	2912432	4092833	33	9
+Tivoli Bakery and Cafe	Orhan Gazi Cd. No:17, Maltepe	2914685	4091989	33	9
+Bonamade Bakery & Eatery	Beykoz	2913171	4111069	2	4
+Asiloğlu Baklava ve Kadayıf	Yenişehir Mahallesi Selçuklu Caddesi Helenium Boutique Sitesi, No.1 B, Pendik	2928391	4093504	33	9
+Baklavacı Müslüm Polat	Malkoçoğlu Cd. no :81, Sancaktepe	2923183	4096984	33	9
+Has Baklava Börek	Dr. İlhan Gürel Cd. No:25, Çorum	3496286	4057094	33	9
+Ustalar Artisan Bakery	Huzur Cd. No:1 BD/27, Karasu	3072823	4109682	33	9
+ilkadım Gündüz Bakımevi	Kaşıyaka Mahallesi Yenişehir Caddesi, 6. Sokak No:24, Tokat	3654308	4033735		9
+Bakrach Cafe ve Restaurant	Dr. Devlet Bahçeli Blv. D:2.etap No:48, Osmaniye	3624744	3706870	2	9
+Merzifon Antep Baklavacısı	Kaymakamlık konutu karşısı, Cumhuriyet Cd. No170/a, Merzifon	3546021	4087817	33	9
+Tadım Pasta ve Baklava	Dört Eylül Cd. No:11/a, Sivas	3699565	3974717	33	9
+Yeşil Burç Baklava	Samlı Hacı Ökkeş Cd. No : 121 / A, Şahinbey	3735339	3705241	33	9
+Koçak Baklava Şube	Akbank Karşısı, Gazi Muhtar Paşa Blv. No:29 D:G, Şehitkamil	3736673	3706985	33	9
+Line coffee bakery	line cafe, Nişantaşı Sk, Şehitkamil	3737034	3706799	2	9
+Hacı usta baklavaları	Karagöz Cd. 21/A, Şahinbey	3738160	3706319	1	9
+Tarihi Bakircilar Kahvesi	Çamurcu Sk. No:28, Şahinbey	3738208	3706531	2	9
+Karaelmas Bakım Merkezi	Uzun Ahmetler Cd. No:52, Gökçebey	3215575	4131124		9
+Üstad Börek & Baklava	İskenderpaşa Mah. Taksim Cad, Limonlu Sk. No:7, Ortahisar	3973164	4100443	33	9
+Maya Bakery and Workshop	Devlet Sahil Yolu Cd. 80/1, Ortahisar	3966992	4099522	2	9
+Zemu Swiss Bakery	Manolya Cd. No:47, Ortahisar	3970420	4099142	33	9
+Erzurum Bakırcı Camii	Yakutiye	4127240	3990899	8	4
+Nacaroglu Baklavaları Edremit	Sahil Cad No: 189/A, Edremit	4326096	3842559	33	9
+Ayperi Guzellik ve Kisisel Bakim	Demircioğlu Cd. No:39/2, Çanakkale	2640719	4014715	33	9
+Bozcaada Vasil Coffee and Bakery	Cumhuriyet Çınarçarşı Caddesi, no :38, Bozcaada	2607024	3983516	2	9
+Komşu Düşler Bakery and Cafe	Dr. Ahmet Zafer Sk. No:28, Edirne	2659254	4165653	2	9
+Tiriktrak Kreş ve Gündüz Bakımevi	231. Sokak, Marmaris	2826900	3686246	10	9
+Salon Serhat Güzellik & Bakım	Hasan Efendi Cd No:6, Datça	2768699	3672670	33	9
+06 Oto Bakim Servisi	Ahmet Hamdi Akseki Cd No:20, Kepez	3064393	3691703	27	9
+Toyota Plaza Bakırcılar Fethiye	Sarıkız Mevki Muğla Yolu Üzeri, Fethiye	2912271	3668048	33	9
+Toyota Plaza Bakırcılar Antalya	Serik Cd. No:255, Kepez	3077893	3691616	33	9
+Mesut Usta Baklava Salonu	16. Cadde 8D, Yenişehir	3460003	3678618	33	9
+Savranoğlu Oto Bakım Servisi	Savranoğlu Oto Bakım Servisi, Serik	3112133	3691242	27	9
+Loba Coffee & Bakery Mezitli	Vatan Caddesi 4, Mezitli	3451702	3674757	2	9
+SGK Narlıdere Dinlenme Ve Bakımevi	Öğretmenler Sokak 7, Narlıdere	2699519	3839361	4	9
+Çilek Gündüz Bakım Evi	Yalı Mah, Bostanlı, 6402. Sk. No:38/B, Karşıyaka	2709361	3846633	10	9
+Bergama Hacıoğlu Baklava ve Künefe	Atatürk Blv. no:26, Bergama	2717305	3911198	33	9
+Q-ba Coffee and Bakery	Cumhuriyet Cd. No:117, Bergama	2717520	3911406	33	9
+Sini Ev Böreği Baklava	Arda Sk. NO : 60, İzmit	2995994	4076368	2	9
+Bostanlı Balık Bakırköy sahil	Kennedy Caddesi 81A, Bakırköy	2888403	4097823	1	9
+Side Kreş ve Gündüz Bakımevi	Muammer Aksoy Caddesi 6/1, Nilüfer	2892487	4022762	10	9
+Afacan Kreş ve Gündüz Bakımevi	4. Dar Sokak 3, Osmangazi	2905667	4018350	10	9
+Hasan Efendi Baklava ve Börek	Sanayi Cd. No:788, Osmangazi	2894544	4027121	33	9
+Şengül Çardaklı Güzellik ve Bakım	9. Sk. No:5, Merkezefendi	2903644	3776415	33	4
+Osman Nuri Bakırcı Ortaokulu	Atatürk, Esenyurt	2864840	4102687	10	9
+Özel Alya Gündüz Bakimevi	Yeni mahalle, Düz Sk. No:61/3, Küçükçekmece	2878117	4099868	10	9
+Seyidoglu Baklava Pasta Cafe	Çamlıbel Sk. Sefaköy No:20, Küçükçekmece	2879547	4099480	33	9
+Kent Egitim Koleji Bakirkoy	Yeniyol Sk No:1, Bakırköy	2886526	4099520	10	9
+Hamdİ Akverdİ İLkokulu BakirkÖY	Demirkapı Cd. NO:34, Bakırköy	2886682	4098540	10	9
+Daily Dose Bakery & Chocolate	Köknar Sk. No:10-12/A, Çorlu	2782534	4115056	2	9
+Kurtoğlu Bakır Kurşun Sanayi A.Ş.	Mahallesi, Velimeşe, Velimeşe Organize Sanayi Bölgesi, 224. Sk No 6/1, Ergene	2786433	4121975		9
+Bakırköy İlçe Sağlık Müdürlüğü	Milliyetçi Sk. No:1, Bakırköy	2887163	4097848		9
+Bakirkoy Sinav Anadolu Lisesi	İncirli Cd. No:20, Bakırköy	2887272	4098356	10	9
+Yapı Kredi - Bakırköy Şubesi	Fahri Korutürk Caddesi No:16/4 İstanbul	2887420	4097940	12	9
+Bakirkoy Aci LGS Hazirlik	Niyazi Bey Sokağı No:1, Bakırköy	2887708	4097858	10	9
+Bakirkoy Guzel Sanatlar Lisesi	Yeni Cd. No:11, Bakırköy	2887805	4098562	10	9
+Hospitadent Bakırköy Diş Hastanesi	İncirli Caddesi 113, Bakırköy	2886967	4099548	6	9
+Göçmen Artisan Bakery Galata	Galata Kulesi Sk. :2/a, Beyoğlu	2897396	4102554	33	9
+Hacibasar Kebap ve Baklava Acibadem	Acıbadem Cd. 67/A, Kadıköy	2903845	4099971	1	9
+Wake N Bake Acıbadem	Acıbadem Cd. 87/A, Kadıköy	2904153	4100213	1	9
+Elim Ayağım Bakım Salonu	Acıbadem Cd. No:149, Üsküdar	2905159	4101041	33	9
+Yalçın Lostra Tamir ve Bakım	Acıbadem caddesi No:161 Dükkan:A, Acıbadem Cd. No:161, Üsküdar	2905268	4101171		9
+Seçkin Kişisel Bakım Merkezi	The İstanbul, Veliefendi, Prof. Dr. Turan Güneş Cd. No:57/P, Zeytinburnu	2889389	4099112	33	9
+Kulaksizlar Pastry And Bakery Products	Yay Meydanı Cd. No:7, Şişli	2897530	4105105	33	9
+Beyzade Baklava ve Unlu Mamülleri	Prof. Dr. Yılmaz Muslu Cd, Beyşehir	3172468	3768915	33	9
+Aras Kargo Bakırlı Şubesi	İlbade Mahallesi İzmir Bulvari No:213 /B Denizli	2907740	3779879		9
+Soulmate Coffee & Bakery Meram	Şehir Cd. no:15A, Meram	3246231	3786477	2	9
+Hasanoglu Baklava Kızılcıklı Subesi	Kızılcıklı Mahmut Pehlivan Caddesi 3B, Tepebaşı	3051428	3977851	33	9
+Pozitif Bakış Kurs Merkezi	Güzelyalı Mahallesi 81115 Sokak, Turgut Özal Blv. No:5, Çukurova	3530659	3704673	10	9
+SAĞLIK BAKANLIĞI YENİ BİNA	ÜNIVERSITELER MAH. 1604 CAD. NO: 9 BILKENT, ANKARA	3275236	3990335	13	9
+TSK Rehabilitasyon ve Bakım Merkezi	1655. Sokak 28, Çankaya	3275741	3989167	24	9
+Dışişleri Bakanlığı Arşiv Binası	1549. Cadde, Çankaya	3280689	3988348		9
+T.C. Kültür ve Turizm Bakanlığı	İsmet İnönü Blv. No:32, Çankaya	3282275	3991570		9
+T.C. Ulaştırma ve Altyapı Bakanlığı	Hakkı Turayliç Caddesi 5, Çankaya	3282394	3991606		9
+Jandarma Genel Komutanlığı Bakanlıklar	İsmet İnönü Blv. No:6, Çankaya	3285052	3991476		9
+UN Bakery Tea and Coffee	Alaçam Sk. No:19, Çankaya	3285494	3989588	2	9
+Hacı Baki Gimat Merkez	187. Cd. No: 107, Yenimahalle	3276373	3995311	33	4
+Let's Bake Artisan Bakery	Yeşilyurt Apartmanı, Yeşilyurt Sk. No:5/A, Çankaya	3285730	3989748	2	9
+Farro Artisan Bakery Yıldız	Rabindranath Tagore Cd. 6/B, Çankaya	3286111	3987874	33	9
+Gaziantep Künefe Baklava Kebap	Şht.Yaşar Kuş Cd. no:65/8-B, Yalova	2925642	4064101	33	9
+Akbal Yaşlı Bakım Merkezi	Sahil Bulvarı 19, Pendik	2926406	4086903	6	9
+Abooov Kebap Küçük Bakkalköy	Küçükbakkalköy Mahallesi Kayışdağı Caddesi No:129A, Ataşehir	2912248	4097816		9
+Dilly Dally Bakery & Pastery	Ercan İş Hanı No:350/15, Maltepe	2913147	4092447	33	9
+Orhan Kıratlı Baklava Maltepe	Bağdat Cad. No:481, Maltepe	2913840	4092029	33	9
+Buket Yaşlı Bakım Merkezi	Mümin Deresi Sk No:31, Kadıköy	2908483	4098620	28	9
+Zuma Up Cafe and Bakery	Site Yolu Cd No:18 D:20, Ümraniye	2911643	4102857	2	9

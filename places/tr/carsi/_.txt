@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_29_40 2_32_39 2_32_36 2_31_40 2_28_39 2_27_38 2_27_40 2_30_40 2_30_41 2_28_41 2_29_39 2_30_39 2_35_36 2_31_41 2_32_37 2_29_41 2_25_40 2_31_38 2_44_39 2_26_39 2_35_38 2_39_41 2_41_37 2_26_41 2_36_36 2_28_38 2_42_38 2_34_38 2_29_37 2_27_39 2_28_36 2_27_36 2_29_36 2_40_37 2_39_38 2_38_37 2_28_37 2_35_41 2_30_36 2_31_36 2_38_38 2_29_38 2_30_38 2_34_39 2_36_37 2_39_39 2_37_40 2_32_41 2_34_41 2_33_36 2_34_36 2_27_41 2_37_37 2_27_37 2_35_39 2_41_39 2_36_40 2_28_40 2_33_39 2_31_37 2_38_41 2_32_38 2_40_41 2_42_40 2_37_41 2_34_40 2_30_37 2_38_40 2_40_40 2_34_37 2_31_39 2_33_37 2_35_40 2_35_37 2_33_41 2_32_40 2_33_40 2_43_40 2_37_36 2_36_41 2_36_39 2_36_38 2_37_39 2_37_38 2_38_36 2_43_38 2_39_36 2_39_37 2_40_38 2_41_38 2_39_40 2_41_40 2_40_39 2_38_39 2_42_37 2_42_39 2_43_39 2_41_41 2_42_41 2_44_37 2_43_37
+Mısır Çarşısı	Mısır Çarşısı 81, Fatih	2897119	4101653	32	9
+Çarşı Pastanesi	İsmet İnönü Cd. No:45, Keşan	2663172	4085294	33	9
+Çarşı Optik	İnönü Cd, Büyükçekmece	2858080	4102145	33	9
+Uzun Çarşı	3. Kaya Sk. No:1, Afyonkarahisar	3053869	3875668	33	9
+Levent Çarşı	Çarşı Caddesi 11A, Beşiktaş	2901578	4107613	33	9
+Babadağlılar Çarşısı	Enverpaşa Cd. No:9, Merkezefendi	2908525	3778321	19	9
+Lokmahane Çarşı	Meram	3245129	3787139	1	4
+Osmanbey Carsisi	2346. Sk, Yenimahalle	3270176	3996207	33	4
+Çarşı Hamamı	Ali Münif Yeğenağa Cd. No:143, Seyhan	3532998	3698394	33	9
+Çay Çarşısı	Eminettin, 53020 Rize Merkez/Rize	4051878	4102906	33	9
+Edirne Alipaşa Çarşısı	Mithatpaşa Mah. Saraçlar Cad, Edirne	2655253	4167548	33	9
+Bazlama İstasyonu Çarşı	No:7, Fethiye	2911107	3662128	3	4
+Ekdağ Balık Carşısı	Çağlayan Mahallesi Barınaklar Bulvarı Düden Park içi, Muratpaşa	3078212	3685204	1	9
+Alphard Çarşı AVM	Turgutlu	2770700	3849074	19	4
+Kemeraltı Antikacılar Çarşısı	874. Sk. 17 H, Konak	2713382	3841931	33	4
+Üsküdar Balıkçılar Çarşısı	Selamiali Efendi Cd, Üsküdar	2901602	4102447		9
+Polat Piyalepaşa Çarşı	Piyalepaşa Bulvarı 32, Beyoğlu	2896799	4104247	19	9
+Büyük Beşiktaş Çarşısı	Ortabahçe Cd. 10-1, Beşiktaş	2900571	4104298	19	9
+Çarşı Pub Sahne	Abbasağa Sokak 4A, Beşiktaş	2900708	4104482		9
+Kayserİ Hunat ÇArŞIsi	Uçak Sokak 21, Melikgazi	3549308	3872176	19	9
+Büyük Çarşı İşhanı	Çankaya	3285474	3992389	33	4
+Dörtler Kebap Çarşı	Kültür Sanat ve Gençlik Merkezi, Atatürk Blv, İnegöl	2950969	4007809	1	9
+Çarşı Metro Istasyonu	Ümraniye	2909711	4102589		4
+Akdeniz Üniversitesi Yakut Çarşısı	Kepez	3065311	3689801	19	4
+Akbank Gaziemir Carsi Subesi	Kemal Reis Cd. No:11/A, Gaziemir	2713266	3832413	12	9
+Garanti BBVA Gaziemir Çarşı	Prof. Dr. Türkan Saylan Cd. No: 51/A, Gaziemir	2713072	3832203	12	9
+Garanti BBVA Tarsus Çarşı	İsmet Paşa Bulvarı 11A, Tarsus	3489497	3691622	12	9
+Çilek Pastanesi Karşıyaka Çarşı	1721. Sk. no:4/B, Karşıyaka	2711806	3845594	33	4
+Çarşı çay ve gözleme evi	1710. Sk. no:3/a, Karşıyaka	2711931	3845580	1	4
+Migros - Çarşı Karşıyaka Şubesi	Ulvi Başman Sk. No:51/A, Karşıyaka	2711620	3845613	17	9
+Sevinc Pastanesi Gida Carsisi	1082. Sk. 12/A, Konak	2717284	3842844	33	4
+Halkbank Bodrum Çarşı Şubesi	1000. Sk. No: 1, Bodrum	2743072	3703425	12	4
+TEB Balıkesir Çarşı Şubesi	Anafartalar Cd. No: 25/B, Altıeylül	2788005	3964557	12	9
+Galleria Ülkü Gelinlikçiler Çarşısı	Fevzipaşa Cd. No:179, Fatih	2894375	4102290	33	9
+Kovan Fırın Kadıköy Çarşı	Yasa Cd. No:17, Kadıköy	2902460	4099081	1	9
+Tarihi Taşhan Alem-i Çarşı	Taşhan Sk No:6, Afyonkarahisar	3053658	3875517	19	9
+Garanti BBVA Yalova Çarşı	Cumhuriyet Cd. No: 50, Yalova	2927061	4065625	12	9
+Garanti BBVA İnegöl Çarşı	Nuri Doğrul Caddesi 66, İnegöl	2951448	4007973	12	9
+Garanti BBVA Sultanbeyli Çarşı	Bosna Blv. No: 7/A, Sultanbeyli	2926200	4096961	12	9
+QNB Finansbank Mersin Carsi Subesi	İstiklal Cd. No:35/1, Akdeniz	3462936	3679975	12	9
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+QNB Finansbank Bodrum Çarşı Branch	Kale Cd. No: 26, Bodrum	2742992	3703380	12	9
+Yapı Kredi - Avcılar-Çarşı Şubesi	Merkez Mahallesi Çiğdem Caddesi No:30 İstanbul	2872286	4098178	12	9
+Yapi Kredi Çerkezköy Çarsi Subesi	Öztrak Cd. No:61A, Çerkezköy	2800103	4128789	12	9
+Kuveyt Türk Merter Çarşı Şubesi	Nar Sk. No: 14/A, Güngören	2889030	4101093	12	9
+Vakıfbank Gaziosmanpaşa Çarşı Istanbul Şubesi	Bağlarbaşı Cd. No: 47A, Gaziosmanpaşa	2891365	4106084	12	9
+Garanti BBVA Kavacik Carsi Subesi	Fatih Sultan Mehmet Cd. No: 26/A, Beykoz	2909033	4109356	12	9
+Garanti BBVA Dudullu Çarşı Şubesi	Alemdağ Cd No: 838/A, Ümraniye	2916401	4101604	12	9
+Thor Gym Fitness - Çarşı Şube	Sarayaltı Cd. No:49 D:E, Dulkadiroğlu	3693282	3757894	24	9
+Türkiye İş Bankası - Çarşı-Üsküdar / İstanbul Şubesi	Mimar Sinan Sokak 3/a, Üsküdar	2901888	4102387	12	9
+Bfit Kartal Çarşı Pilates ve Fitness Salonu	Kadıyoran Sk. No:2, Kartal	2918919	4089169		9
+Cleopatra Ink Tattoo and Piercing Belek Carsi Studio	Belek Belek Atatürk Cd. no:2 07506, Serik	3105748	3686084		9
+Çarşı Kahvecisi	Atatürk Cd. No:28, 17500, Gelibolu	2667274	4040658	2	9
+Çarşı Lokantası	Eczacılar Sk. No:7, Alanya	3200010	3654442	1	9
+Kapalı Carsı	Minarecik Mah, Aksaray	3402733	3837224	33	9
+Balıkcılar Carsısı	Caddebostan-Pendik Sahil Yol	2923178	4087494	33	9
+DİDİM ÇARŞI	Cumhuriyet Cad. Yeni Cami Karşısı	2726762	3737695	13	9
+Carsi Camii	Sarayköy	2892313	3792449		4
+Çarşı Camii	Hamam Yolu Cd No:20, Odunpazarı	3051920	3977396	8	9
+Kuyumcular Çarşısı	Sencer Sk. No:5, Odunpazarı	3051791	3977272	33	9
+Kuyumcular çarşısı	Atatürk Cad, Seyhan	3532467	3699753	33	9
+İnciler Çarşısı	Beylikdüzü	2865484	4101242	33	4
+Spotçular çarşısı	Çalışlar Sk. 47-25, Bahçelievler	2882408	4099466	33	9
+Fatih Çarşısı	Mevlana Cd. No:51, Karatay	3250060	3787179	33	9
+Çarşı Muhallebicisi	Nuru Osmaniye Cad, Cağaloğlu Yokuşu Sok. No:28, Fatih	2897368	4101030	33	9
+İmç Çarşısı	Atatürk Blv, Katip Çelebi Cd, Fatih	2895877	4101858	33	9
+Sünnet Çarşısı	Sururi Mahallesi Hocahanı Sokak Hamdibey Geçidi Han No:21 Kat:3/93, Fatih	2897174	4101430	33	9
+Leblebi Çarsisi	Serinhisar	2926956	3758373	18	4
+Denizli Çarşısı	Gazi Mustafa Kemal Blv, Merkezefendi	2908578	3777747		9
+Çarşı Seramik	Çarşı seramik pttkarşısı, İnönü Cd. No:17, Avanos	3484832	3871937	21	9
+ODTÜ Çarşı	ODTÜ Kampüsü, Çankaya	3278828	3989267	19	9
+Kök Çarşısı	Atatürk Blv No:123, Çankaya	3285466	3991719		9
+Moda Çarşısı	İzmir-1 Cd. No:12, Çankaya	3285283	3992357	19	9
+Kazancılar Çarşısı	Kazancılar Cd. No:20, Melikgazi	3548804	3871994	33	9
+Zafer Çarşısı	Emniyet, Atatürk Blv No:67 D:96, Çankaya	3285540	3992460	33	9
+Kent Çarşı	Ardıç Sk. No:6, Ataşehir	2910425	4099721	19	9
+Botanik Çarşı	Meriç Cd. No:30, Ataşehir	2913801	4098836	33	9
+Akkent Çarşı	2167.Sokak C Blok, Yenimahalle	3270857	3999050	19	9
+Erdem Çarşısı	1901. Cd, Yenimahalle	3271670	3997266	19	4
+Yabancılar Çarşısı	Kale, Fuar Cd, İlkadım	3633990	4129114	33	9
+Çarşı Konağı	Cevatpaşa mh varol sk no:3 çarşı krakolu arkası diyarbakır sur içi	4023758	3791349	2	9
+Çarşıbaşı Öğretmenevi	Avni Akkan Caddesi 2, Çarşıbaşı	3937524	4108129		9
+Marketim Çarşı	Cumhuriyet Cd. No:20, Artvin	4181827	4117960	17	9
+Keşan ARTI Çarşı	Keşan Artı Çarşı	2663281	4085228	33	9
+Antalya Kuyumcular Çarşısı	Şht. Binbaşı Cengiz Toytunç Cd, Muratpaşa	3070455	3688839	33	9
+Villamarine Carsi Subesi	İnönü Blv. No: 34/ A, Kuşadası	2726067	3786088		9
+İstanbul Çarşı AVM	Mevlana Celaleddin Rumi Cd. D:İ, Başakşehir	2881050	4110062	33	9
+Gıda Carsısı Aydın	Gıda Çarşısı, Efeler	2786667	3784531	17	9
+YATAĞAN ÇARŞI/MUĞLA	ÇARŞI YATAĞAN AVM 15400 YATAĞAN / MUĞLA	2813539	3734079	13	9
+Irgandı Çarşılı Köprü	Gökdere Blv. No:13, Yıldırım	2907079	4018191	32	9
+Elit Cadde Çarşı	Yavuz Sultan Selim Blv. NO: 4/A, Beylikdüzü	2862449	4100693	33	9
+Ağaoğlu Kuyumcular Çarşisi	Şerefefendi Sok. No:32, Fatih	2897197	4101055	33	9
+üsküdar kapalı çarşı	MİMAR SİNAN MAHALLESİ ATLAS ÇIKMAZI SOKAK 13/1, Kassam Çeşme Sok. 12/A, Üsküdar	2901815	4102383	33	9
+Üsküdar Antikacılar Çarşısı	Bulgurlu Mescit Sokak 21, Üsküdar	2901785	4102345	33	9
+Kartaladam Çarşı Store	Sinanpaşa Mahallesi, Sinanpaşa Köprülü Sokak No   10 / C, Beşiktaş	2900282	4104304	33	9
+Uniş Levent Çarşı	Çarşı Cd. No:31 E, Beşiktaş	2901639	4107628	33	9
+Ptt Çarşı şubesi	Demirciler Cd. no : 1, Merkezefendi	2908464	3778482	23	9
+Çarşı balık market	Sencer Sk. No:9, Odunpazarı	3051816	3977269	1	9
+1. Belediye Carsisi	Tuz Pazarı Cd. No:43, Afyonkarahisar	3053735	3875414	33	9
+Bedesten Kapalı Çarşı	Kocacık Sk. No:29, Amasya	3583163	4065107	33	9
+Tostçu Mahmut Çarşı	Kuruköprü mh, İnönü Cd. 73/A, Seyhan	3532455	3699012	3	9
+TOKI Carsı Konutları	İstiklal Caddesi, Kaman	3372567	3935611		9
+KAYSERİ YERALTI ÇARŞISI	Park Blv. 2A Camikebir Melikgazi/Kayseri 000000 MELİKGAZİ / KAYSERİ	3548525	3872148	13	9
+Çarşı Et&Balık	Şehit Recep Koç Caddesi 19A, Adalar	2912965	4087468	1	9
+Pendikli Çarşı Kebap	48, Gazi Paşa Cd, Pendik	2923405	4087761	1	9
+Kervan KuruyemİŞ ÇArŞIsi	Talatpaşa Cd NO:6/A, Üsküdar	2908623	4101799	33	9
+İnhisar Çarşı Camii	Güner Orbay Mh. Zübeyde Hanım Cd, İnhisar	3038546	4004993	8	9
+4. Etap Çarşı	208. Sk. 4/A, Etimesgut	3262440	3998899	33	4
+Aksu Carsi - Izmit	İstiklal Caddesi 130, İzmit	2992869	4076437	33	9
+Ada Çarşi Avm	Kökçü Çk Sk. No:5, Adapazarı	3040151	4078101	33	9
+Xalo Heyran Çarşı	1008. Sk. No:7, Batman	4112167	3788089	1	4
+Aktaşlar Pide Çarşı	Fatih Cd. No:3, Altınordu	3787935	4098571	1	9
+Taşhan Rüstempaşa Çarşısı	Adnan Menderes Cad, Yakutiye	4127373	3990876	32	9
+Akdeniz Üniversitesi Olbia Çarşısı	Akdeniz üniversitesi, Konyaaltı	3065881	3689338	2	9
+Onur Ekmek Çarşı Şube	Hükümet Cd. NO 3, Menderes	2713328	3825175	33	9
+VakıfBank Kuşadası Çarşı Şubesi	Camikebir Mahallesi İnönü Bulvari No:54/A Kuşadası/Aydın	2726086	3785696	12	9
+Çarşı Cafe - Bodrum Belediye A.Ş.	Çarşı Sk No:2/11, Bodrum	2743201	3703576	2	9
+Carsibasi Kayhan Pideli Kofte	Kayhan Cd. No:5, Osmangazi	2906900	4018433	1	9
+Akbank Esenyurt Çarşı Şubesi	Sultaniye Mahallesi Doğan Araslı Bulvari No:123, İstanbul	2868089	4103339	12	9
+Garanti Yenibosna Çarşı Şubesi	Köyceğiz Sokak No:71, Bahçelievler	2883419	4100194	12	9
+Ataköy 5. Kısım Çarşısı	Bakırköy	2885519	4097895	33	4
+Döner Bank Kapalı Çarşı	Hüseyin Ağa Cami Sk. No:1, Fatih	2896891	4100932	1	9
+Abed Han Elektronikçiler Çarşısı	Erişteci Sk. No:3, Beyoğlu	2897588	4102250	33	9
+Çarşı İnternet ve Playstation Cafe	Cengiz Toytunç Cd, Korkuteli	3020064	3706731	2	9
+Karaca Denizli Çarşı Mağazası	Selçuk Cd. No:5A/1, Merkezefendi	2908350	3778417	33	9
+TEB Uşak Çarşı Şubesi	İslice Sk. No: 12/A, Uşak	2940574	3867893	12	9
+Çukur Çarşı Kahve Evi	Tepebaşı	3051972	3977509	2	4
+İkbal Lokantası Uzun Çarşı	Burmalı Mah. Millet Cad, Uzun Çarşı Gç. No:19/A, Afyonkarahisar	3053845	3875621	1	9
+Salim Usta Uzun Çarşı	Uzun Çarşı Gç. No:27 A, Afyonkarahisar	3053826	3875605	1	9
+TEB Adana Çarşı Şubesi	Kızılay Cd. No:14, Seyhan	3532652	3698573	12	9
+QNB Finansbank Adana Çarşı	Özler Caddesi 1.Yağlıcı İş Merkezi No: 1/A Küçüksaat, Seyhan	3532495	3698644	12	9
+Elmacıoğlu İskender - Çarşı Şube	Çarşı, Millet Cd. No:5, Melikgazi	3549013	3872031	1	9
+Kamelya Carsi Parti Malzemeleri	Meriç Cd. Kamelya Çarşı No:16.,Giriş Kat, Ataşehir	2913013	4099016	33	9
+Mozaik Çarşı Ataşehir İstanbul	Atatürk Mh. 41-5C 3. Cadde, İstanbul	2913575	4099034	17	9
+Çınar Lokantası Çarşı yapı	Sanayi mah. Çarşı yapı sitesi H-5, İzmit	2995351	4075468	1	9
+Çarşı Kaptan Sürücü Kursu	Eyyübiye	3878876	3715629	10	4
+Erzincan Çarşı Döner Kebap	Ordu Caddesi 9, Erzincan	3949104	3974819	1	9
+Profet Restaurant ve Kasap (Çarşı)	Kahramanmaraş Cd. No:58C, Ortahisar	3972366	4100628	1	9
+Garanti BBVA Fethiye Çarşı Şubesi	Atatürk Cd. No:28, Fethiye	2910855	3662206	12	9
+VakıfBank Gaziemir Çarşı/İzmir Şubesi	Gazi Mahallesi Önder Caddesi No:11/1 Gaziemir/İzmir	2712749	3832169	12	9
+Yapı Kredi - Kuşadası Çarşı Şubesi	Cumhuriyet Mahallesi Adnan Menderes Bulvari No:44 Aydın	2726312	3785704	12	9
+Kuveyt Turk Gida Carsisi Subesi	1202. Sk. No: 81, Konak	2716866	3842632	12	4
+Garanti BBVA Bodrum Carsi Subesi	Kale Cd. No:16, Bodrum	2743009	3703382	12	9
+Bursa-Uluyol Cep Telefoncular Carsisi	Kıbrıs Şehitleri Cd. No:48, Osmangazi	2906474	4019506		9
+Yapı Kredi - Tekirdağ Çarşı Şubesi	Aydoğdu Mahallesi Hükümet Caddesi No:150 Tekirdağ	2750803	4097706	12	9
+Yapı Kredi - Güneşli Çarşı Şubesi	Bağlar Mahallesi Atatürk Caddesi No:4 İstanbul	2882685	4103119	12	9
+QNB Finansbank Gaziosmanpaşa Çarşı Şubesi	Halitpaşa Cd. No:93, Gaziosmanpaşa	2891308	4105755	12	9
+VakıfBank Beşiktaş Çarşı İstanbul Şubesi	Sinanpaşa Mahallesi Beşiktaş Caddesi No:1-A	2900369	4104153	12	9
+Besler Inegol Kofteci Carsi Ici	Belediye Cd. No:57, İnegöl	2951161	4007818	1	9
+Kuveyt Türk Gebze Çarşı Şubesi	Zübeyde Hanım Cd. No:36, Gebze	2943444	4079875	12	9
+QNB Finansbank Ümraniye Çarşı Şubesi	Sütçü İmam Cd. STREET, NO. 113 - 117 A, Ümraniye	2909414	4102365	12	9
+Carsi Src ve Psikoteknik Egitim Merkezi	Kuruçeşme Ziraat Bankası Hakmar Market Üzeri, İzmit	2987689	4076497	10	9
+Pöç Kasabı / Uzun Çarşı Antakya	Uzun Çarşı Caddesi 152, Antakya	3616551	3620303	1	9
+Çarşı Cafe Aile Çay Bahcesi	İsmail Say Sk. No:5, Şahinbey	3738113	3706274	2	9
+Tarihi Aynalı Çarşı Pide ve Çantik Salonu	Kapalı Çarşı, Başlıkçılar Sok Eski Aynalı Çarşı İçi No: 19, Osmangazi	2906277	4018437	1	9
+Gimat Gıda Toptancıları Carsısı N Y	711/8. Sokak 184, Altındağ	3276688	3995760	1	9
+Tarihi Caferpaşa Beylik Hanı Kadınlar Çarşısı	Belediye Meydanı Sokak 22, İnegöl	2951069	4007856	33	9
+Nilüfer Hatun Çini Çarşısı İznik - niluferhatuncinicileri	Kılıcaslan Cad. Nilüfer Hatun Çini Çarşısı, İznik	2972576	4042888	33	9
+Ziraat Bankası Çarşı-Ümraniye/İstanbul Şubesi	İstiklal Mahallesi Sütçü İmam Caddesi No: 151 34762 Ümraniye İstanbul	2909764	4102404	12	9
+Ziraat Bankası Sanayi Çarşısı/Sivas Şubesi	Pulur Mahallesi Eski Garajlar Sokak No:7B, Sivas	3702483	3974452	12	9
+Özel Çarşı İdealdent Ağız ve Diş Sağlığı Polikliniği	İstiklal Cd. No: 84/A, Akdeniz	3462600	3679814	5	9
+Dentholding Ela Ağız Ve Diş Sağlığı Polikliniği Çarşı Şube	Bayram Apartmanı, Alaiye Cd. No:8, Alanya	3201041	3655127	6	9
+Çarşı Cafe	Şevki Özgönül Sokak, Polatlı	3214571	3958531	2	9
+Aynalı Çarşı	Aynalı Çarşı, Çanakkale	2640396	4014629	32	9
+Sahaflar Çarşısı	"Valilik Arkası, Subaş Cad", Muratpaşa	3070196	3688771	33	9
+Mavi Çarşı	Kemal Sunal Cad, Başakşehir	2868802	4106341	33	9
+Çarşı Bazaar	Kuşadası	2727449	3789708	33	4
+Çarşı camii	Cumhuriyet Cd, Siirt	4194299	3792688	8	9
+Turkcell Carsi	1721. Sokak 4, Karşıyaka	2711888	3845538	33	9
+Kuyumcular Çarşısı	931. Sk. No:2 D:4, Konak	2713552	3842076	33	4
+Çarşı Cami	Çarşı Cami Sk. 4 A, Ortahisar	3972338	4100784	8	9
+Latmos ÇArŞI	Latmos çarşı Yenicami Mah. Malkoç Sok. E Blok Z08, Söke	2741133	3775190	33	9
+Gönen Çarşıcamii	Akçaali Mh Karatan İş Mrk, Gönen	2765051	4010694	8	9
+Nalbantoğlu Çarşısı	2. Bademli Sk, Osmangazi	2906366	4018282	19	9
+Emek Çarşı	Osmangazi	2895490	4025597		4
+Karacabey Çarşı	Karacabey	2835943	4021636		4
+Aksu Çarşı	Davutpaşa Cd. No:11, Esenler	2888315	4103673	33	9
+Çarşı Konakları	Nalbant 2. Sk. No:11, Lüleburgaz	2735245	4141209	32	9
+SultangAzi çArşı	Muhsin Yazıcıoğlu Cd, Sultangazi	2886339	4110489		9
+Vip Çarşı	Sinan Oba, Büyükçekmece	2853663	4099677	2	9
+Bisikletçiler Çarşısı	Macar Kardeşler Cd, Fatih	2895435	4101471	33	9
+Avizeciler Çarşısı	Sultangazi	2888407	4109525	33	4
+Hürriyet Çarşısı	Mahmutpaşa Ykş. No:45, Fatih	2897038	4101225	33	9
+Hurdacılar Carsısı	Kepez Hurdacılar Sitesi 4090 Sok	3074811	3695383	2	9
+Oylat Çarşı	İnegöl	2958807	3992746	19	4
+Çarşı Home	Ertaş Blv. No:170, Odunpazarı	3056607	3975257	33	9
+Erk Çarşı	Kütahya	3003701	3938889	19	4
+Baş Çarşı	Bosna, Selçuklu	3251844	3801518	19	9
+Şuhut Çarşısı	Cumhuriyet Caddesi 1/9, Şuhut	3054476	3853328	19	9
+Kozan Çarşısı	4038. Sk. No:14, Yüreğir	3533920	3698777	33	4
+Urgancılar Çarşısı	Urgancilar Carsisi, Melikgazi	3548648	3871967		9
+Asagı Carsı	Mahmut, Kozan	3581707	3744677	33	9
+Ambrosia Çarşı	Muhsin Yazıcıoğlu Cad, Çankaya	3280750	3990748	19	9
+Çiçek Çarşısı	Ceyhun Atuf Kansu Caddesi 151A, Çankaya	3281572	3988471	33	9
+Adalet Çarşısı	1714.Cadde No:105 Adelet Çarşısı D:2. Kat, Yenimahalle	3272785	3995063	2	9
+Ata Çarşı	Sedef Cd. No:27, Ataşehir	2912516	4099233	33	9
+Fuaye Carsi	Ertuğrul Gazi Cd No:10, Maltepe	2916384	4094946	19	9
+Nadir Çarşı	Hilal Cd. No:22/A, Sancaktepe	2923315	4098574	33	9
+Atakent Çarşı	279. Sk. No:430, Etimesgut	3263081	3997380	19	4
+Göynük Çarşı	Göynük	3078485	4039875	19	4
+Dostluk Çarşısı	Yenimahalle	3272936	3996633	19	4
+Acik Carsi	Yüzbaşı İzzet Dura Sk. No:13, Ereğli	3142899	4127488	33	9
+Acik Carsi	Gazi Paşa Cd. No:11, Zonguldak	3179010	4145312	33	9
+Suluova ÇARŞI	Atatürk Bulvarı, Suluova	3564582	4083503	19	9
+Büyük Çarşı	Erzincan	3949667	3974653	33	4
+Gerze Çarşı	Gerze	3520016	4180328		4
+Çarşıbaşı Trabzon	Merkez Mah. Avni AKKAN Cad, Trabzon	3938072	4108195	17	9
+Çarşıbaşı Ortaokulu	çarşıbaşı ortaokulu	3940210	4108560	10	9
+CarSibaSi Belediyesi	Cumhuriyet Myd. No:1, Çarşıbaşı	3937742	4108259		9
+Çarşıbaşı Kuyumculuk	Avni Akkan Cd. NO:76/A, Çarşıbaşı	3938004	4108205	33	9
+Bambi Yatak Çarşı	Tahıl Pazarı Mahallesi, Adnan Mendere Bulv. Emel İş Hanı, No:15 D:6, Muratpaşa	3070431	3689417	33	9
+Antalya Dönerciler Çarşısı	Atatürk Caddesi, 2. İnönü Sokak, Muratpaşa	3070750	3688705	1	9
+Mısır Çarşısı/Antalya	Teomanpaşa Mahallesi Yeşilırmak Caddesi No:2/1 KEPEZ, ANTALYA	3071561	3691399	12	9
+Carsı Mahallesi Muhtarlıgı	Çarşı Mah. Türkkuyusu Cad, Bodrum	2743110	3703425		9
+Güven Optik Çarşı	Cumhuriyet Cd. No:19, Milas	2778073	3731306	33	9
+Mısır Carsısı milas	Pazar Sokak 11, Milas	2777794	3731583	17	9
+İzmir Kemeraltı Çarşısı	Kemeraltı Çarşısı, 870. Sokak 11, Konak	2713421	3842144		9
+Çarşı Büfe Bandırma	Şehit Süleyman Bey Caddesi 19, Bandırma	2797161	4035403	33	9
+Karapürçek Çarşı Camii	Karapürçek Köyü İç Yolu, Susurluk	2822058	3997438	8	9
+Saygın Kent Çarşı	Nilüfer	2890333	4022301		4
+Bedesten Kuyumcular Carsisi	Cumhuriyet Cd. No:121, Osmangazi	2906246	4018578	33	9
+Pera Plaza Çarşı	Nilüfer	2897261	4022285	33	4
+Çarşım Alışveriş Merkezi	Ertuğrul Gazi Cd, Esenyurt	2866701	4101090	33	9
+Çarşı-Güneşli/İstanbul	15 Temmuz Mahallesi Gülbahar Caddesi No:36A BAĞCILAR, İSTANBUL	2881456	4103308	12	9
+Club Luka Çarşı	Okullar Cd. No:13, Lüleburgaz	2735440	4140433		9
+ÇErkezkÖY ÇArŞI Petshop	Gazi Mustafa Kemal Paşa mah. özcan sok, Belediye Arkası 8/b, Çerkezköy	2800022	4128745	33	9
+Aysallar Carsi Cami	263. Sk. No: 7, Gaziosmanpaşa	2889702	4106798	8	4
+Ser Mobilyacılar Çarşısı	Gazi Osmanpaşa Cd No:152, Eyüpsultan	2893248	4106935	33	9
+Mecidiyeköy Antikacılar Çarşısı	Tomurcuk Sokak 1, Beşiktaş	2898913	4106828	33	9
+Kilim-ışık Çarşı	Hoca Ahmet Yesevi Blv, Bucak	3059463	3745877	33	9
+Çarşı Ev Yemekleri	4. Cd. No:4, Sarıyer	2902213	4120853	1	4
+Sarraflar yeraltı çarşısı	hükumet meydanı, Mevlana Cd, Karatay	3249977	3787156	33	9
+Tarihi Bedesten Çarşısı	Kebapcılar Sokak 23, Meram	3249984	3786997	32	9
+Seyitgazi Çarşı Camii	İkiçeşme Mh. Hamamyolu Cd, Seyitgazi	3069659	3944364	8	9
+Polatlı Çarşı Cami	Garnizon Cd. No:2, Polatlı	3214443	3958540	8	9
+Ala Konak Çarşı	Mehmet Bıyık Sk. No:2 D:a, Bor	3456020	3791429		9
+Ulus Şehir Çarşısı	Ulus, Altındağ	3285550	3994209	19	9
+Gürsu Mini Çarşı	Recep Yazıcıoğlu Cd. No:4, Gürsu	2919689	4021923	1	9
+Pendik çarşı camii	Namık Kemal Cd. No:27, Pendik	2923526	4087793	8	9
+Gebze_spotçular_çarşısı	Güney Yanyol Caddesi 42, Gebze	2938530	4079681	33	9
+Tarihi Yukarı Carsı	Büyük cami, Bolu	3160999	4073360	33	9
+Büyük Zafer Çarşısı	Kubbeli Caddesi 13, Çorum	3495370	4054816	19	9
+afife çarşı lounge	Atatürk Blv. no:11, İzmit	2993887	4076553	2	9
+Çarşı Katık Döner	İskenderun	3616996	3659015	1	4
+Tarihi Bedestan Çarşısı	Namık Kemal Cd. No:2, İlkadım	3633234	4129246	33	9
+Kapalı Çarşı Gaziantep	Çukur, Gaziler Cd. No:74-C, Şahinbey	3738303	3706108	33	9
+Darende Hamidiye Çarşısı	Hulusi Efendi Cad Darende	3749453	3856041	17	9
+Tarihi Ayyakabıcılar Çarşısî	Haşimiye Apt, 575. Sokak 8, Haliliye	3879057	3714875	17	9
+Çarşıbaşı Büyük Cami	Büyük Cami Sk. No:1, Of	4026847	4094479	8	9
+Çarşı Metro Sürücü Kursu	1728. Sokak, 35580, Donanmacı, Karşıyaka, İzmir, Türkiye	2711516	3845678		9
+Çarşi Balik Ve Midye Alaybey	1672/1. Sokak 15, Karşıyaka	2712481	3846038	3	9
+Şeyhmus Usta Çarşı Şube	İstiklal Cd no 14-16A, Bandırma	2797108	4035559	1	9
+Yukari Pazar Uzun Carsi	Yukari Pazar Uzun Çarşı, Burdur	3028614	3771807	28	9
+Carsı Izgara Et Balık	İki Eylül Cd. No:46, Odunpazarı	3051797	3977214	1	9
+Oval Çarşı Terzi Semra	oval çarşı giriş kat, Selçuklu	3252634	3800959		9
+Piri Mehnet Pasa Carsisi	Bediüzzaman Cd. No:30 D:32, Aksaray	3402901	3836897	19	9
+PTT - Adana Çarşı Şubesi	Seyhan	3532684	3698552	23	4
+Carsibasi Sut Mamulleri ve Sekerleme	Şekerciler Cd. No:3, Melikgazi	3548696	3871942	33	9
+Ankara Ulus Suluhan Carsisi	Suluhan Carsisi, Altındağ	3285841	3993961	4	9
+Çarşı Börek & Kahvaltı Kafe	Güneş Sokak 5, Ümraniye	2909010	4102562	2	9
+Carsı Dalyan Balik Evi	CUMHURİYET MEYDANI NO:5, Akçakoca	3112244	4108891	1	9
+Ciğerci Mustafa Çarşı Şube	Hakim Mehmet Uygun Cd. No:15, Şahinbey	3738226	3706200	1	9
+Garanti BBVA Karşıyaka Çarşı Şubesi	Kemal Paşa Cd. No: 25, Karşıyaka	2711934	3845554	12	9
+İzmir Karşıyaka Çarşı Uğur Kurs	Uğur Kurs, Tuna Mahallesi Kemalpaşa Caddesi 1717 sokak Numara:140, Karşıyaka	2711685	3845719	10	9
+Tarihi Aynalı Çarşı Pide ve Cantık	Üçevler Mah. İzmir Yolu Cad. West Point No: 241, Nilüfer	2894064	4021128	1	9
+Köfteci Ramiz Levent Çarşı Şubesi	Çarşı Cd. No: 35 1, Beşiktaş	2901645	4107657	1	9
+Tayyar Atiker Dugun ve Çarsi Yemekleri	Aziziye Mahallesi, Aziziye Cd. No:38/e, Karatay	3250155	3786954	1	9
+Dudu Kadın Çarşısı Yaşam Merkezi	Akşehir	3141510	3835824	33	4
+Ahiler El Sanatları/Antikacılar Çarşısı	Salman Sokak 23, Altındağ	3286311	3993637	33	9
+Gebze Mobilyacılar Çarşısı ve Düğün Salonları	Güney Yanyol Caddesi 42/1, Gebze	2938525	4079698	33	9
+Kumrucu İso Mısır Çarşısı - Doyumluk Lezzetler	Mısır Çarşısı A/1, Muratpaşa	3071568	3691450	1	9
+Mitsubishi Electric Manisa Elit Çarşı Klima	Kitapsaray karşısı-Denizbank bitişiği, Cumhuriyet Cd. No:35/A, Şehzadeler	2743168	3861630		9
+Chaplin Espor Arena / İnternet Cafe Çarşı	Hacı Gaybı Sk. no:6/A, Karesi	2788490	3964602	2	9
+Bursa Tarihi Çarşı ve Hanlar Birliği Derneği	Borsa Sk. No:5 D:6, Osmangazi	2906349	4018489		9
+Akvaryum ve Kuş Evi Çarşıbaşı Ergin Petshop	gazi ilköğretim okulu önü, Avni Akkan Cd. No:24 D:b, Çarşıbaşı	3937640	4108155	33	9
+Safranbolu Camlica Konagi Carsi Evi - Standard Room	Safranbolu	3269741	4124586	4	4
+Meşhur Sarıyer Börekçisi Manavgat Çarşı Atatürk Kültür Merkezi Karşısı	1005. Sk, Manavgat	3145268	3678792	1	4
+Vize Mobilya Fabrika Satış Mağazası Kırklareli Çarşı Şubesi - Furnella	İstiklal Cd. No:41, Kırklareli	2721754	4172990	33	9
+Cesme Carsısı	2001. Sokak 16, Çeşme	2630625	3832648	33	9
+Çarşı Lokantası	Şerefiye Mahallesi. Gaziantep Caddesi. Depo Sokak.No:15 Düzce	3115969	4083962	1	9
+Bakırcılar Çarşısı	Melik Ahmet Cd. No:1/3, Sur	4023540	3791093	33	9
+ÇArŞI Bazaar	Şelale Cd. No:54/B, Manavgat	3144332	3678933	33	9
+Çarşı Camii	İstasyon Cad, Etimesgut	3266313	3994773	8	9
+Carsi Reklam	İstiklal Cd. Gakko İşhanı No:85 Kat:5 Daire:61, İzmit	2992673	4076405		9
+Kavaflar Çarşısı	Fevzipaşa Bulvarı 62, Konak	2713576	3842243	33	9
+Kuyumcular Çarşısı	1806. Sk. :8/A, Şehzadeler	2743181	3861265	33	3
+Kuyumcular Çarşısı	Merkez Camii, Cumhuriyet Caddesi 13, Tokat	3655143	4031627	33	9
+Kuyumcular Çarşısı	Cumhuriyet Çarşısı Sk. No:10, Battalgazi	3831962	3834930	33	9
+Çarşı cami	Çarşı Camii Yanı, Kurtuluş Caddesi, Nazilli	2832203	3790340	8	9
+Carsı Cami	Hamam Sokak 7, Bakırköy	2887531	4097884	9	9
+Çarşı Cami	611. Sk. No:3, Kırıkkale	3350671	3984330	8	3
+Çarşı Oto	1145/1. Sk, Konak	2716235	3842553		3
+Çarşı İletişim	Serasker Cd. No:21 D:1A, Kadıköy	2902555	4098996	33	9
+Urganlı Carsı	İnkılap Mah, Turgutlu	2783809	3852016	2	9
+Arasta Çarşısı	Arasta Sk, Menteşe	2836520	3721842	33	9
+Pembe Çarşı	6. Başaran Sokak 4, Osmangazi	2902368	4020871	19	9
+Aksu Çarşı	İsmet Paşa Cd. No:52, Altınordu	3788704	4098003	33	9
+Çarşı Konakları	Hürriyet mh, Çorlu	2784905	4115806		9
+Ak Çarşı	Yakut Sk. No:26, Bakırköy	2887214	4097900	33	9
+Fatih Çarşısı	Zonguldak Cd. No:6, Karabük	3261799	4119440	19	9
+Balin Çarşı	Fatih	2896599	4100846	33	3
+Gumus Carsisi	Show Market Yanı, Peykhane Sok. Büyük Birol İş Hanı No:104 D:8, Fatih	2897166	4100758	33	9
+Bulvar Çarşısı	Söğütlüçeşme Cad. No:64, Kadıköy	2902756	4099067	33	9
+Çarşı İskender	Atatürk Caddesi No:2, Ereğli	3404872	3751257	1	9
+Onur Çarşısı	Gazi Mustafa Kemal Blv. No:12, Çankaya	3285117	3992240	33	9
+Murat Carsisi	Kazım Karabekir Caddesi 41, Altındağ	3284956	3994772		9
+Çarşı Fırın	Yaşam Sok. 2/c, Ataşehir	2907961	4099505	33	9
+Pazaryeri Çarşı	Pazaryeri	2990319	3999552		3
+Mudurnu Çarşı'dan	Seyrancık Mahallesi Demirciler Caddesi No: 8, Mudurnu	3121144	4046565	33	9
+Ege Çarşısı	Güzey Sk. No:3, Bolu	3160246	4073000	33	9
+Atkaracalar Carsı	Atkaracalar	3307542	4081513	17	3
+Foto Çarşı	Battalgazi	3832274	3834470	33	3
+Çay Çarşısı	Eminettin, 53020 Rize Merkez/Rize	4052569	4102435	33	9
+Bayramiç Çarşı Camii	Merkez, Bayramiç	2661267	3980944	8	9
+Cafe Meritallia Çarşı	Gündoğdu İskender, Silifke Caddesi 4A, Akdeniz	3462906	3679834	2	9
+Ege Carsi Magazalari	Menderes Cd. No:67/B, Buca	2716613	3838990	2	9
+Megapol Çarşı Kule	1203/11. Sk. No:5-7, Konak	2716231	3842970		3
+Marina Açıkhava Çarşısı	Neyzen Teyfik Cad, Bodrum	2742278	3703534	19	9
+Çarşı Veteriner Kliniği	İmar Sk. No:18/A, Saruhanlı	2756803	3873534	33	9
+Ege Optik Çarşı	Atatürk Blv. No:2/A, Nazilli	2832566	3791748	33	9
+Pastacım uzun çarşı	Uzun Çarşı Sk. 29/A, Nazilli	2832659	3791580	33	9
+Eski Bıçakçılar Çarşısı	Osmangazi	2906888	4018646	33	3
+Kule Çarşı AVM	Beylikdüzü	2865621	4100418	33	3
+Yusufoğlu Mısır Çarşısı	Kemal Atatürk Cd, Büyükçekmece	2857887	4102098	33	9
+Sefaköy Çarşı Camii	Namık Kemal Cd. No:6, Küçükçekmece	2879840	4100324	8	9
+Çarşı Rezidans Kırklareli	Yayla, Yayla Cd. No:15, Kırklareli	2722222	4173632		9
+İkitelli Mobilyacılar Çarşısı	Ziya Gökalp District 23.cadde, Süleyman Demirel Blv, Başakşehir	2879433	4106776	33	9
+Telsiz Çarşı Cami	94/5. Sk. No:11, Zeytinburnu	2891318	4099982	8	3
+Kethuda Çarşı Camii	Serasker Cd. No:16, Kadıköy	2902530	4098999	8	9
+Timsahlı Mısır Çarşısı	Yasa Cd. No:46, Kadıköy	2902504	4099047	17	9
+Alan Tarama Çarşısı	terim han, Yüksek Kaldırım Cd. no;43, Beyoğlu	2897497	4102468	33	9
+Kaleici Carsisi Denizli	Bayramyeri Kaleici, Merkezefendi	2908464	3778700	19	9
+bolvadin çarşı meydanı	Elektrik Cd. No:16, Bolvadin	3104746	3871074		9
+Es çarşi hamami	Asarcıklı Cd. no:1, Odunpazarı	3052050	3977277	33	9
+Oval Çarşı Bosna	Oval Çarşı Bosna, Osmanlı Caddesi 14, Selçuklu	3252624	3800983	19	9
+Konutkent 1 Çarşısı	Çankaya	3266411	3987959	19	3
+Çarşı (Fatih) Camii	Şehir Merkezi, Ereğli	3404632	3751429	8	9
+Bedesten Kapalı Çarşı	Sokubaşı Sk. No:23, Bor	3456065	3789342	33	9
+Umurbey Çarşı Cami	Cumhuriyet Cd, Gemlik	2918302	4041494	8	9
+Maltepe Kuyumcular çarşısı	Orta Meydan Sk, Maltepe	2913166	4092363	33	9
+Sütlü Cup Çarşı	Rauf Orbay Sk. No:7, İzmit	2993321	4076357	33	9
+Hatay Uzun Çarşı	Hatay, Antakya	3622030	3624205	2	9
+Benim Çarşım AVM	Şehit Mehmet Eroglu Caddesi 73, Osmaniye	3625346	3707432	33	9
+Çarşı Maraş Avm	Bahçeci Hoca Blv. 56 C, Onikişubat	3686370	3758113	19	9
+Gurcuoglu Pastanesi Carsı	Hükümet Caddesi, Ünye	3728828	4112719	2	9
+Bakırcılar Carsısı Mardin	Mardin	4072598	3732082	33	9
+Ordu Altın Çarşı	Kıbrıs Cd, Altınordu	3790572	4097453		9
+Afyon Çarşı Et ve Şarküteri	97. Sk. No:4, Marmaris	2826847	3685392	33	3
+Denizbank Alanya Carsi Subesi	Şevket Tokuş Cd. No: 35/A, Alanya	3199987	3654716	12	9
+Blackspade Karşıyaka Çarşı Mağaza	Kemal Paşa Cd. No:37, Karşıyaka	2711888	3845581	33	9
+Sevimler Kuruyemiş Gıda Çarşısı	Yenişehir Gıda Çarşısı, 1203/1. Sk. No:1, Konak	2716555	3842781	33	9
+Yavuz Optik Söke Çarşı	İstasyon Cd. No:60 D:1, Söke	2740638	3775256	33	9
+Denizbank Avcilar Carsi Subesi	Reşit Paşa Cd. No:39 D:1B, Avcılar	2872431	4097922	12	9
+Bakırköy Antikacılar ve Sanatkârlar Çarşısı	Hüsreviye Sk. No:16, Bakırköy	2887452	4097971	33	9
+Diamond Lumiere Kapalı Çarşı	İnan İş Hanı, Prof. Kazım İsmail Gürkan Cd. Kapalıçarşı No:37 Kat:2, Fatih	2897479	4101074		9
+Batıkent Çarşı Yaşam Merkezi	Tepebaşı	3045837	3979215	19	3
+Şirince Tatlar Çarşı Şubesi	Nar Caddesi 37, Nevşehir	3471406	3862560	33	9
+Eminevim Pendik Çarşı Şube	23 Nisan Cd. No:52/A, Pendik	2923536	4087765		9
+Çarşı Camii Çayırova Kocaeli	139. Sokak, Gebze	2936643	4082032	8	9
+Garanti Ümraniye Çarşı Şubesi	Sütçü İmam Caddesi 121, Ümraniye	2909437	4102360	12	9
+Pablo Artisan Coffee Çanakkale/Çarşı	Çarşı Caddesi 1, Çanakkale	2640075	4014837	2	9
+Güzelbahçe Yukarı Çarşı Merkez Cami	714. Sk. No:5, Güzelbahçe	2688785	3835699	8	3
+Türkiye İş Bankası Çarşı Kuşadası Şubesi	Sabucalı Sokak No:7, Kuşadası	2725951	3785880	12	9
+Yapı Kredi - Yalıkavak Çarşı Şubesi	Yalıkavak Mahallesi Kayacık Caddesi No:2, Muğla	2729313	3710342	12	9
+Işıkkent Ayakkabıcılar Sitesi Merkez Çarşı	6121. Sokak, Bornova	2723965	3842751	19	9
+Ziraat Katılım Gıda Çarşısı Şubesi	Yenişehir Mahallesi Gaziler Caddesi No:355A, İzmir	2716854	3842461	12	9
+Corumi Mustafa Bey Carsi Cami	Malkara Cd. No:20, Hayrabolu	2710663	4121302	9	9
+Yapı Kredi - Levent Çarşı Şubesi	Çarşı Caddesi No:18 İstanbul	2901585	4107600	12	9
+Firdevs Bey Bedesten Kapali Carsisi	Hasan Fehmi Cd. No:1, Isparta	3055560	3776379	33	9
+Cabacı Gayrimenkul Gebze Çarşı Şubesi	Hükümet Cd. no.95 kat.4, Gebze	2943577	4079762		9
+Yapı Kredi - Ümraniye Çarşı Şubesi	Atatürk Mahallesi Sütçü İmam Caddesi No:125, İstanbul	2909441	4102354	12	9
+QNB Finansbank Duzce Carsi Subesi	Bolu Cd. No: 12/A, Düzce	3116378	4083834	12	9
+ÇARŞI UNLU Mamülleri(AYKUT ALPER	Atatürk Caddesi 27, Erzin	3619877	3695501	33	9
+Ayancık Yeni Sanayi Çarşı Camii	Cévizli Mahallesi, Ayancık	3458765	4193079	8	9
+Çarşıbaşı İlçe Tapu Sicil Müdürlüğü	212. Sk. No:10, Çarşıbaşı	3937614	4108082		3
+Çarşıbaşı İlçe Milli Eğitim Müdürlüğü	Milli Egemenlik Cd. No:10, Çarşıbaşı	3937600	4108065		9
+Ziraat Bankası Çarşıbaşı/Trabzon Şubesi	Cumhuriyet Meydanı No: 7 61420 Çarşıbaşı Trabzon	3937763	4108229	12	9
+Akbank Yeni Gıda Çarşısı/İzmir Şubesi	Yenişehir Mahallesi 1202/1. Sokak No:2, İzmir	2716990	3842561	12	9
+Ziraat Bankası Çarşı-Esenyurt/İstanbul Şubesi	Bağlarçeşme Mahallesi 1115. Sokak No: / 34517 Esenyurt İstanbul	2867861	4103712	12	9
+Ziraat Bankası Çarşı-Güneşli/İstanbul Şubesi	Güneşli Mahallesi Cumhuriyet Caddesi No: 40 C 34212 Bağcılar İstanbul	2882808	4103157	12	9
+Kapalı Çarşı Halı Mağazası(Gülsaray Halı)	Kapalıçarşı Cebeci Han No:15 Fatih / İstanbul	2896633	4101071	33	9
+Hayat Su Gıda Çarşısı Bayi Su Perisi Ticaret	Zeytinlik Caddesi 56, Konak	2716325	3842076	33	9
+Tarihi SEYFO USTA Ocakbaşı -Büyük Saat Kazancılar çarşısı-	23008. Sokak 17, Seyhan	3532965	3698338	1	9
+Profilo Yetkili Satıcı - AKSU CARSI MAGAZACILIK ANONIM SIRKETI	Kunduracılar Cd. No:78A, Ortahisar	3972820	4100642	33	9
+Gül Ticaret - Eyyüp Çarşı - Beyaz Eşya Küçük Ev Aletleri	Akçakale Cd, Eyyübiye	3879833	3714762	33	9
+Say Studio-Kadınlara Özel Spor Salonu-Ümraniye Çarşı Merkez Şube	Alemdağ Caddesi 140, Ümraniye	2909589	4102551		9
+Çarşı Lokantası	210. Sk. No:18, Foça	2675527	3866916	1	3
+Misir carsisi	Mısır Çarşısı Sk, Kütahya	2997583	3941956	33	9
+Aynalı Çarşı	Çınar Sokak 3, Güngören	2888680	4101037	19	9
+Kapalı Carsı	Halil Lütfü Dördüncü İş Merkezi, Ankara Caddesi 32, Fatih	2897681	4101374	19	9
+Bakırcılar Çarşısı	Bakırcılar Sk. No:65, Elazığ	3922429	3867260		9
+Ayakkabıcılar Çarşısı	Düzce	3116041	4083899	33	3
+Buca Çarşı	256. Sokak 10B, Buca	2717015	3838199	19	9
+Kuyumcular Carsısı	1 Cadde, Artuklu	4074006	3731361	33	9
+Merkez Çarşı	1203/12. Sk. 1 J, Konak	2717230	3842743		3
+Carsi Iletisim	Konuk Cd. 69/C, Şehzadeler	2742792	3861474	33	9
+Havuzlu Çarşı	Atatürk Bul, Acıpayam	2935185	3742581	19	9
+Havuzlu Çarşi	Merkezefendi	2908627	3778666		3
+Çarşı Kokoreç	Okullar Cd, Susurluk	2815711	3991455	1	9
+Çarşım AVM	Çarşim avm, Tülin Cd. no52, Maltepe	2914986	4093697	19	9

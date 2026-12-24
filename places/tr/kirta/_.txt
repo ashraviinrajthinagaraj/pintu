@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_32_39 2_28_41 2_31_36 2_34_36 2_37_37 2_26_39 2_27_37 2_40_41 2_35_37 2_28_40 2_27_38 2_30_40 2_27_41 2_32_40 2_26_41 2_43_38 2_33_36 2_28_36 2_34_39 2_27_39 2_30_39 2_30_38 2_39_41 2_29_36 2_27_40 2_36_40 2_36_41 2_41_41 2_34_38 2_29_40 2_36_36 2_30_36 2_43_39 2_38_40 2_31_41 2_37_38 2_35_42 2_35_38 2_36_37 2_32_41 2_28_37 2_35_40 2_29_37 2_29_41 2_30_37 2_40_38 2_28_39 2_32_37 2_32_36 2_37_41 2_35_36 2_35_41 2_31_40 2_31_38 2_39_38 2_33_40 2_29_39 2_38_37 2_28_38 2_39_40 2_34_40 2_41_38 2_44_37 2_41_37 2_42_39 2_33_39 2_39_37 2_37_39 2_43_40 2_40_37 2_39_39 2_42_38 2_33_41 2_38_38 2_34_37 2_29_38 2_41_39 2_32_38 2_36_39 2_31_37 2_31_39 2_36_38 2_33_37 2_33_38 2_35_39 2_38_41 2_37_40 2_30_41 2_34_41 2_37_36 2_38_36 2_39_36 2_40_36 2_40_40 2_42_37 2_44_39 2_42_41
+Ersan Kırtasiye	kırmızıgül cd No 3, Edirne	2656298	4166659	33	9
+Önal Kırtasiye	4075. Sk. No:5, Manavgat	3145136	3678836	33	4
+Emek Kırtasiye	Mardin Caddesi 33/2, Savur	4088744	3753533	33	9
+Yıldırım Kırtasiye	Ergenekon Cd. No:10 D:1, Şişli	2898689	4105159	33	9
+Barker Kırtasiye	N:, Tütüncü Mehmetefendi Cd. No:73, Kadıköy	2906675	4097919	33	9
+Hece Kirtasiye	Emniyet Evleri, Akarsu Cd. No:10 4, Kağıthane	2900513	4108629	33	9
+ENYA Kırtasiye	Süleyman Demirel Cd. No:92, Isparta	3054758	3777943		9
+Aka Kırtasiye	İstiklal Caddesi 20, İlkadım	3633096	4129016	33	9
+Sönmez Kitap Kirtasiye	88. Sk. No:15, Muratpaşa	3069812	3689010	33	4
+Yeni Merhaba Kırtasiye	356. Sokak 2/a, Merkezefendi	2908204	3778411		9
+Selcuk Kitap Kirtasiye	Yeşilçam Sk. 15/A, Selçuklu	3249030	3791145	33	9
+Alfa Toner Kırtasiye	Atatürk Bulvarı 42/c, Odunpazarı	3051813	3976835	33	9
+Rana Kitap Kirtasiye	Melikgazi	3550879	3872263	33	4
+Aksoy Kırtasiye Pendik	Kavakpınar Mahallesi Abdi İpekçi Caddesi, Çağdaş Sk. No:6/A, Pendik	2928050	4087242	33	9
+Panel Kırtasiye Mağaza	İnönü Cd. No:15, Kadıköy	2907986	4098013	33	9
+Akkaymak Kırtasiye Ziraat Şube	Zübeyde Hanım Mahallesi, 657. Sk. 11/A-B, Altındağ	3285497	3995587	10	9
+Rize Urpak Kitabevi ve Kırtasiye	Kıbrıs Cd. 11/A, Rize	4052112	4102522		9
+Selamet Kitap Kırtasiye Oyuncak Promosyon Dijital Baskı	Necip Bey Cd. No:55/A, İlkadım	3633117	4129642	33	9
+Çilli Kırtasiye	hacı isa mahallesi, bülent baratalı bulvarı, no 52:D, Urla	2676690	3832557	33	9
+Atac Kirtasiye	48. Sk. Uysaler İş merkezi NO:1/E, Marmaris	2827138	3685541	33	9
+Ilkem Kirtasiye	Atatürk Cd. No:106 / A, Fethiye	2911743	3662192	33	9
+Eray Kirtasiye	Atatürk Cd. no:90, Fethiye	2911646	3662206	33	9
+Ogretmen Kirtasiye	Yıldız 512. Sokak No:7 D:B, Çankaya	3286348	3987312	33	9
+Yagmur Kirtasiye	Kanarya Cd. No:10, Güngören	2888316	4102027	33	9
+Doruk Kırtasiye	Kurtuluş Cd. No:150/A, Şişli	2898050	4104827	33	9
+Bahar Kirtasiye	Tahsin Soylu Cd. No:97, Anamur	3283763	3608045	33	9
+Gölge Kirtasiye	D400, Gazipaşa	3231280	3626991	33	4
+Ersel Kirtasiye	Mithatpaşa Cd. 361 A, Narlıdere	2700270	3839483	33	9
+Akdogan Kirtasiye	Mahallesi 297/A, Karabağlar	2710993	3840154	33	9
+Sahin Kirtasiye	İstasyon Cd. No:26/B, Zile	3588689	4030057	33	9
+Dünya Kırtasiye	Köşk Cd. 68 A, Melikgazi	3551474	3871999	33	9
+Deniz Kırtasiye	Barbaros Cd. No:82/A, Küçükçekmece	2877833	4099139	33	9
+İrem Kırtasiye	Gıdacılar 2. Cd. 2, Ata, 09010 Efeler, No:6/d	2786785	3784566	33	9
+Okul Kırtasiye	Saraylar Mahallesi 2.Ticari Yol, 466. Sk. No:5/b, Merkezefendi	2908555	3778452	33	9
+Masal Kırtasiye	Volkan Cd. no: 53/B, Yıldırım	2908836	4018774	33	9
+Erol Kirtasiye	Sağlık Cd. No:32, Ödemiş	2798120	3823450	33	9
+Gözde Kirtasiye	Hacı Hasan Efendi Cd, Yahyalı	3535793	3809895	33	9
+Melek Kırtasiye	Barış Nilüfer Hatun Cad. Nilüfer Kent St. 1/A D:B Blok, Körfez Sk.	2896966	4021630	33	9
+Hakikat Kirtasiye	Hobyar, 28/1, Ankara Caddesi, Cağaloğlu Ykş. Saadet İş Hanı, Fatih	2897509	4101283	33	9
+Özer Kırtasiye	Hal Caddesi 26A, Bandırma	2797452	4035386	33	9
+Yıldızlı Kırtasiye	Hancı Cd No:16 D:18, Osmangazi	2897370	4024231	33	9
+Şentürk Kirtasiye	Kereviz Sk. No:9, Lüleburgaz	2735273	4140574	33	9
+Öztürk Kırtasiye	İsmet Paşa Mahallesi levent cd. Corner park avm, Kapaklı	2797918	4131954	33	9
+Maber Kirtasiye	27. Yol Sk. No:115, Bağcılar	2882191	4106973	10	9
+Meydan Kırtasiye	Zeytinoğlu Cd. No:1, Beşiktaş	2902707	4108181	33	9
+Bedir Kırtasiye	Ak Fatma Sevük Sk. No:14, Isparta	3055542	3776594	33	9
+Şakir Kırtasiye	Erol Apt, mahallesi Gündüz sokak No:10/b, Yalvaç	3118094	3829738	33	9
+Giriş Kırtasiye	Turhan Cemal Beriker Bulv, Seyhan	3532612	3699162	33	9
+Reel Kırtasiye	Şehit Cengiz Karaca Kabil Caddesi No:107 D:A, Kabil Cd. No:107 D:A, Çankaya	3282713	3987793	33	9
+Yaşam Kırtasiye	Adnan Kahveci Cd. No:24, Kartal	2922353	4091066	33	9
+Zorlu Kırtasiye	Cumhuriyet Blv. Dumankaya Cadde Sitesi No:115 No:12 A114, Pendik	2930508	4093090	33	9
+Edebali Kırtasiye	Tevfik Bey Cd. No:50/A, Bilecik	2998087	4014202	33	9
+Kaya Kırtasiye	İnönü Cd. no:1/2, Akçakoca	3112095	4108860	33	9
+Akoluk Kirtasiye	MEYDAN İŞ MERKEZİ, Kızılay Sk. NO:5, Ortahisar	3972976	4100468	33	9
+Pozitif Kırtasiye	Saray Bosna Cd. 37/B, Yakutiye	4126876	3990397		9
+Bayramiç ARTI Kırtasiye	CAMİCEDİT MAHALLESİ İSTİKLAL SOKAK NO:20/1, Bayramiç	2660835	3981073	33	9
+Eray Kitap Kırtasiye	Atatürk Blv. No:117/B, Ortaca	2876818	3683754	33	9
+Konya6 Kitap Kırtasiye	1420. Sk. No:17/B, Konyaaltı	3062501	3689207	33	4
+Turkuaz Kitap & Kirtasiye	Orman İşletme Sk. No:60, Mut	3343911	3664248	33	9
+Eğitim Kırtasiye Selçuk	Tahsin Başaran Cd. 13 A, Selçuk	2737115	3794830	33	9
+Kılavuz Kırtasiye Bilgisayar	Güzelhisar, Güzelhisar Mahallesi Adnan Menderes Bulv, 37. Sk. No:12/B, Efeler	2784482	3784565	33	9
+Elpa Kitap Kırtasiye	Ortaç Sk. 6 / B iç kapı no 5, Ödemiş	2798567	3823198	33	9
+Mehmet İkiz Kırtasiye	Abdulgafur Efendi Cd. 5 A, Karesi	2788250	3964661	33	9
+Hedef Kitap Kırtasiye	Selçuklu Mah. Dr. Sait Bulvarı No : 40/A Tekzen İlerisi, Onikişubat	3689245	3759070	33	9
+Kırtay Otel Tatlısu	Tatlısu Mahallesi, Erdek	2793752	4041343	4	9
+Notet Kırtasiye & Kitap	Doğan Avcıoğlu Cd. 2A, Nilüfer	2892549	4021840	33	9
+Eylül Kitap Kırtasiye	Bilginler Cad. No:159, Nilüfer	2895908	4020385	33	9
+Minnoş Dükkan Kırtasiye	İhsaniye Mah. Fatih Sultan Mehmet Bulvarı Bulvar, 224, Sitesi No:38, Nilüfer	2897818	4021982	33	9
+Kıdemli Kırtasiye Kitabevi	İlhami Soysal Blv. No:5, Pendik	2923716	4087815	33	9
+Genc Ofis Kirtasiye	e5 yanyol üzeri, Küçükçekmece	2879509	4099239	33	9
+Volkan Kitap Kırtasiye	74. Sk. 55/B, Zeytinburnu	2889925	4099413	33	4
+Hilal Kitap Kırtasiye	Cumhuriyet Cd. No:169, Gölhisar	2950937	3714649	33	9
+Anadolu Kitabevi Kırtasiye	185. Sk, Acıpayam	2935138	3742760		4
+Özer Kardeşler Kırtasiye	498. Sk. no:10/B, Merkezefendi	2908353	3778385	33	4
+DKM Kitap Kırtasiye	Merkezefendi	2908699	3777393	33	4
+Teknik Kitap Kırtasiye	İstiklal Cd. No:128 D:C, Pamukkale	2909661	3776631	33	9
+Seyfi Kıtabevi ve Kırtasiye	İlker 752.cd, Dikmen, Dikmen Cd NO:29, Çankaya	3284021	3987431	33	9
+Erhan Kitap Kirtasiye	Kadir Has Cd. No:125, Kocasinan	3549244	3875766	33	9
+Özgürlük Kitap Kırtasiye	619/2. Sk. 19/A, Gebze	2941356	4079271	33	4
+Eren Ofis Kırtasiye	Bayar Gold, Bağdat Caddesi 272, Kadıköy	2909820	4097160	33	9
+Aydemir Kırtasiye ve Kitap	Bosna Blv. No:117/A, Sultanbeyli	2926608	4098124	33	9
+Yenbu Kitap Kırtasiye	Kürşat Tüzmen Blv. No: 21, Şehitkamil	3733340	3707555	33	9
+Çilek Kitap Kırtasiye	Çetin Emeç Cd. No:104, Şehitkamil	3736625	3709129	33	9
+Şenses Kırtasiye Batman	Turgut Özal Bulvarı 284/a, Batman	4113133	3790006	33	9
+Aytaç Kitap Kırtasiye Oyuncak	Mahallesi, Şükrü Paşa, Hoca Ahmet Yesevi Cd. No:43, Edirne	2658567	4167144	33	9
+ÖZgÜN KİTap KirtasİYe Narlidere	Güngören Cd. 46/A, Narlıdere	2701356	3839354	33	9
+Kum Kitabevi Cafe Kirtasiye	30 Ağustos Mh 7112 Sokak No:2/30 Egekent 2, Menemen	2704473	3855475	2	9
+Op. Dr. Seyithan Kırtay	1593/1 sok Mansuroğlu mah. Lider Centrio B blok No:4 K.2 D, D:20, Bayraklı	2718138	3845169		9
+Green Love Kitap Kirtasiye	Aydın Cd. No:89/B, Söke	2741006	3775901	33	9
+BKM Kitap Kırtasiye Kafe	İnönü Caddesi 13, Osmangazi	2906808	4018261	33	9
+Harf Kırtasiye Kitap Teknoloji	Tuna Cd. 161E, Nilüfer	2898211	4022425	33	9
+Çetinkaya Elektronik Kırtasiye Oyuncak	İstoç Toptancılar Çarşısı 17. Ada No:149, Bağcılar	2882010	4106562	33	9
+Fırat Kitabevi Kırtasiye Oyuncak	Hasan Ali Yücel Cd. NO:17, Çorlu	2781923	4114878	33	9
+Jokey Ambalaj Ve Kırtasiye Ürünleri	Şair Nigar Sk. Mustafa Saraç İşHanı No:44-46 Zemin Kat. Daire1, Şişli	2899018	4105344	33	9
+21 Haziran Kirtasiye Ve Reklam	Küçük Osman Sokak 23, Adapazarı	3040441	4077565	33	9
+Emir Kitap Kırtasiye Oyuncak	Nergiz Sk. No 1, Safranbolu	3267494	4124588	33	9
+Muti Copy Center Kırtasiye	Ptt Sk. no:11/A, Tekkeköy	3645538	4122184		9
+Gunes Kitap Kırtasiye Batman	Eflatun Caddesi 61, Batman	4113205	3791687	33	9
+Arkadas Ofis Kitap Kirtasiye	Fatih Sultan Mehmet Cd. No:22/A, Akçaabat	3960666	4101217	33	9
+Yaren Kırtasiye ve Dijital Baskı Merkezi	Alparslan Türkeş Blv, Erdemli	3431382	3660824	33	9
+Ada Kitap Kırtasiye ve Müzik Aletleri	Karaova Sok No:6/2-1, Kuşadası	2727689	3780958	33	9
+Ofis Kırtasiye ve Dijital Baskı Merkezi	35210 FEVZİPAŞA BUL. NO:151, D:N, Konak	2714206	3842262		9
+Sepya KirtasİYe OfİS Market Oyuncak	Hal Cd. no: B7, İncirliova	2772223	3784965	33	9
+Gezi Kitap Kırtasiye Fotokopi Bilgisayar	Muhsin Yazıcıoğlu Caddesi 24, Ilgın	3191713	3828132	33	9
+Nezih Kitap Kırtasiye Sanayi Ve Ticaret A S	Ahmet Tevfik İleri Caddesi 17, Ümraniye	2911241	4102864		9
+K12 Kitap Kırtasiye Oyuncak Nizip Şubesi	Kanuni Sultan Süleyman Bulvari no 22/A, Nizip	3781056	3701728	33	9
+Temel Yapa Cocuk Gazikent Sube Kitap Kirtasiye Oyuncak	27046. Sk. Pınar Apt No:15 No 25 c, Şehitkamil	3742429	3709018	33	9
+Ufuk Kırtasiye	Prof. Dr. Yılmaz Büyükerşen Cd, Süleymanpaşa	2757803	4098833	33	9
+İStİKbal KirtasİYe	501. Sk. DEMİRCİ İŞHANI NO:17/A, Fethiye	2911367	3662246	10	9
+Antalya Kırtasiye	703. Sk. No:43 D:43, Muratpaşa	3069375	3690888	33	4
+Güngör Kırtasiye	2460. Sk. No:52, Kepez	3070437	3692859	33	4
+Son Kirtasiye	Milli Egemenlik Bulv. No:136, Gazipaşa	3231095	3627237	33	9
+Uyan Kırtasiye	1912. Sk. No:7 D:a, Yenişehir	3458871	3678278	33	4
+Nokta Kırtasiye	Kent Plus 8, Ataşehir	2910432	4099811	33	9
+Kent Kirtasiye	İnönü Bulv./mustafa Vapurlu Sok. 25/B, Kuşadası	2726126	3785625	33	9
+Kubilay Kirtasiye	İMREN KAPAP SIRASI, Adnan Menderes Blv. NO:39/A, Kuşadası	2726534	3785643	26	9
+Şirin Kırtasiye	448. Sk. 19/B, Buca	2714496	3839347	10	4
+Mana Kırtasiye	Hoca Ahmet Yesevi Cd. No:9 D:1a, Buca	2717825	3837663	33	9
+Dünya Kırtasiye	Cumhuriyet Cd. No:149, Merzifon	3546095	4087585	33	9
+Sevgi Kırtasiye	Derepazarı	4042287	4102392	33	4
+Özgül Kırtasiye	7055 Sok, Pınarbaşı Sk. No: 86/A, Bornova	2727435	3843026	33	9
+Afacan Kırtasiye	275. Sokak, Bayraklı	2719051	3846304	33	9
+Çetinkaya Kırtasiye	Mahmutbey Mah 30. Ada. İstoç Ticaret Merk. 31-33-35-37, Bağcılar	2881932	4106633	33	9
+Hülya Kırtasiye	Namık Kemal Cd. No:8, Germencik	2760191	3787175	33	9
+Genç Kırtasiye	29 Ekim Caddesi 15, Tire	2773140	3808719	33	9
+Levent Kırtasiye	Milli Egemenlik Cd. 4/B, Domaniç	2961160	3980142	33	9
+Ulas Kirtasiye	122 SOKAK NO 4, Sultanhisar	2821452	3788810	33	9
+Ipek Kirtasiye	4237. Sk. No: 6, Karabağlar	2712867	3837082	33	4
+Erol Kırtasiye	Bağlarbaşı Cd. No:26 D:B, Gaziosmanpaşa	2891378	4106013	33	9
+Kipa kırtasiye	Hürriyet Cd. No:8, Ödemiş	2797481	3822907	33	9
+Özlü Kırtasiye	Kurtuluş Caddesi 1, Gönen	2765554	4010615	33	9
+Tunalılar Kırtasiye	Cumhuriyet Meydanı No:37, Demirci	2865433	3904493	33	9
+Okulix Kırtasiye	Gürdal Caddesi 39, Osmangazi	2905786	4020737	33	9
+Sema Kırtasiye	Prof. Dr. Necmettin Erbakan Cd 9/B, Başakşehir	2878876	4110070	33	9
+Kerem Kırtasiye	Şht. Hasan Demirsoy Sk, Süleymanpaşa	2750351	4097675	33	9
+Hayat Kirtasiye	Tavşanlı Mahallesi Bandırma Caddesi, Bandırma Cd. No:35, Karacabey	2835773	4021503	33	9
+Atakul Kirtasiye	İstiklal Cd. No:99 D:101, Avcılar	2870393	4100175	33	9
+Serkan kırtasiye	ŞOK, 1823. Sokak 5, Bağcılar	2884355	4104787	10	9
+Bülent Kırtasiye	Alpullu Cd. No:4, Hayrabolu	2710692	4121361	33	9
+Eren Kırtasiye	Gazi Osman Paşa Cd. 30-32/b, Kapaklı	2797367	4132257	33	9
+Bereket Kirtasiye	Erler Cd. No:8, Çatalca	2846195	4114383	33	9
+Rota Kırtasiye	1555. Sokak 7, Darıca	2941513	4078128	33	9
+Boncuk Kırtasiye	İbrahim Karaoğlanoğlu Cd. No:141, Kağıthane	2899240	4109934	33	9
+Aykuş Kırtasiye	Cumhuriyet Cd. NO:39, Döşemealtı	3060736	3702649	33	9
+Lolipop Kırtasiye	Kuğu Cd. No:18, Sarıyer	2904039	4118649	33	9
+Piroğlu Kırtasiye	Abdulmumin sokak, Meram	3248992	3786928	10	9
+Anadolu Kırtasiye	Yılmaz Büyükerşen Blv No:94/A D:22, Tepebaşı	3050976	3978577	33	9
+İhsan Kırtasiye	Kıbrıs Şehitleri Cd. No:27, Odunpazarı	3051857	3977032	33	9
+Aydınlar Kırtasiye	Sakarya-2 Cd. No: 16/B, Tepebaşı	3051847	3978268	33	9
+ASD Kırtasiye	Kabil Caddesi 25A, Çankaya	3282927	3989042	33	9
+Ar Kırtasiye	Küçükesat Mh. Muhtarlığı, Çankaya	3286655	3990987	33	9
+Eroglu Kirtasiye	Kavakpınar Mahallesi Abdi İpekçi Cad, Burçak Sk. No:3, Pendik	2928550	4087642	33	9
+Kuveloğlu Kırtasiye	Cemal Bey Cd. No:14.12 A Blok, Maltepe	2913815	4092165	33	9
+Başarı Kırtasiye	321. Sokak, Çayırova	2937534	4083231	10	9
+Baykal Kirtasiye	Necatibey Sk, Düzce	3116058	4084191	33	9
+Ünlem Kırtasiye	Şükrü Balcı Cd. No:134, Antakya	3613931	3622655	33	9
+Boğaziçi Kırtasiye	Akyar Cd. No: 1141, Osmaniye	3624926	3706927	33	9
+Sürmeli Kırtasiye	Hacı Rahat Cd. No:6, Merzifon	3546282	4087233	33	9
+Ant Kırtasiye	Şht onur fikret dülger caddesi no:18/A, Ortahisar	3972694	4100447	33	9
+Tora Kırtasiye Kitap	Gazi Cd. No:79 D:A, Uzunköprü	2668679	4126756	33	9
+Ozgun Kitap Kirtasiye	İlhan Akgün Cd. 4/B, Silifke	3392580	3638042	33	9
+07 Çizgi Kırtasiye	Toroslar Cd. 3/C, Muratpaşa	3067964	3689664	33	9
+akademi kırtasiye alanya	Bostancıpınarı Cd. 49/d, Alanya	3199628	3654671	33	9
+ŞEker KirtasİYe Buca	ŞEKER KIRTASİYE, 118/3. Sk. No:9A, Buca	2716914	3839101	33	9
+Emin Kitap Kirtasiye	Eşref Hoca Cd. No:44, 19030, Çorum	3496185	4056324	33	9
+Ege Kitap Kirtasiye	Camivasat Mahallesi İnönü Caddesi, 9. Sk. No:3/A, Edremit	2702169	3959286	33	9
+Poseidon Kirtasiye ve Kafe	799. Sk, Edremit	2703151	3958416	10	4
+Uysal Kitap Kirtasiye	Çanakkale Cd. No:47	2704693	4002842	33	9
+Anka Kitap ve Kırtasiye	Çankırı Sk. No:11A, Söke	2741382	3775953	33	9
+Aydın kırtasiye kitabevi	Mehmet Akif Ersoy Mahallesi 161 Sokak 2/A atatürk bulvarı, 161. Sk., Kemalpaşa	2741761	3842739	33	9
+Barman KİTap KirtasİYe	Uray Sk. no:3/a, Turgutlu	2770681	3849841	10	9
+6 eylül kırtasiye	144. Cadde 107, Akhisar	2784179	3891671	33	9
+Balıkesir Kitap Kırtasiye	Yeşilli Cd. 64/ A, Karesi	2788459	3964692	33	9
+ENT Kitap Kırtasiye	Dörtler Sk. no:18 a D:1, Nilüfer	2894878	4019735	33	9
+Eylül Kitap Kırtasiye	İnönü Cd. Sönmez İş Sarayı Giriş Katı No:128, Osmangazi	2907212	4019103	33	9
+Yüksel16 Kitap-Kırtasiye	Kubilay Sk. Geylani Apt No:34/B-C, Nilüfer	2896688	4021474	33	9
+Kıdemli Kırtasiye Kitabevi	Bağcılar Cd. No:31	2885665	4103113	33	9
+Kaya Kırtasiye İSTOÇ	İstoç 2451. Sokak No:1-15, Bağcılar	2881982	4106593	33	9
+Ugur Ofis Kırtasiye	Levent Caddesi 25, Beşiktaş	2901711	4107612	33	9
+Cengizler Kırtasiye Kitabevi	Afiyet Sk. No:36 D:c, Sarıyer	2905454	4116948	33	9
+Nihle Kitap Kırtasiye	Çeçenistan Caddesi 89A, Meram	3248656	3785215	33	9
+3X Kırtasiye Kütahya	Belediye Sokak 11A, Kütahya	2998547	3941829	33	9
+Saray Kırtasiye Matbaacılık	38. Sk. No: 13/A, Karaman	3321669	3718364		4
+Yasin Kitap Kırtasiye	Atatürk Cd. No:17, Eskil	3341244	3840178	33	9
+Alp Bilgisayar Kırtasiye	Büyük Bölcek Cd, Aksaray	3401801	3837244	32	9
+Güven Kitap Kırtasiye	İlhami Ertem Cd. No:7, Kovancılar	3986606	3871823	33	9
+Coşkun Kitap Kirtasiye	İnönü Caddesi 101, İzmit	2992673	4076502	33	9
+Abdullahoğlu Kitap Kırtasiye	Kıbrıs Şehitleri Cd. No:16/A, Karabük	3261683	4119659	33	9
+Atlas Kitap ve Kirtasiye	Rasim Betir Paşa Blv. NO:17A, Düzce	3116234	4084423	2	9
+Özlem Kitap ve Kırtasiye	Org. Safter Necioğlu Blv. No:11/A, Kilis	3713659	3671103	33	9
+Gözde kırtasiye ekinözü	Şair Yazar Abdurrahim Karakoç Caddesi 17C, Ekinözü	3718855	3805895		9
+Levent Kitap Kırtasiye	Oktay Olcay Yurtbay Cd. No:13, Çaycuma	3208244	4142476	10	9
+İlkyaz Kitap Kırtasiye	Yeni Cami Sk. No:7, Gökçebey	3214264	4130538	33	9
+Kelkit Kitap & Kırtasiye	Aydın Doğan Caddesi 13/a, Kelkit	3943304	4013092	33	9
+D&K Kitap Kırtasiye	Atatürk Caddesi 248, Ardeşen	4098218	4119108	33	9
+Taksan Kitap Kırtasiye	Cumhuriyet Caddesi 72, Nusaybin	4121072	3707246	33	9
+✏ ÇElebİ KİTap KirtasİYe	Beko Bayii Çaprazı, Zeylan Cd, Erciş	4335902	3902985	33	9
+Mert Kırtan Haır Studıo	MERT KIRTAN HAİR STUDİO, Erdem Cd. No:230 D:A, Buca	2717131	3839317	33	9
+Ay - Ka Kitap Kirtasi̇ye	Atatürk Blv, Muş	4149014	3873370	33	9
+Hep Oku Kitabevi Kirtasiye	5356. Sokak 31C, Bornova	2719846	3843677	33	9
+Renk Kırtasiye - Betül Tokat	Ünal Özgödek Bulvarı 38, Efeler	2781320	3784898	33	9
+Çetinkaya Elektronik Kırtasiye Oyuncak	İstoç Toptancılar Çarşısı 17. Ada No:149, Bağcılar	2881972	4104527	33	9
+Arkadaş Kırtasiye ve Seramik Malzemeleri	Kutlu Sokağı No:58, Bayrampaşa	2889956	4103920	33	9
+Sar-Bo Kitap ve Kırtasiye	Adnan Kahveci Caddesi 53, Sarıyer	2904155	4113193	33	9
+Merkezsen Kitap Kirtasiye Kulubu	Çelebiler Mahallesi, Şht. Fethi Bey Caddesi (119. Cd.) No:6, Isparta	3055413	3776197	33	9
+Tancanstore Kitap Kırtasiye Oyuncak	Yayla Mahallesi 118. Cadde meydan avm 1. Kat Gift Shop, Isparta	3055541	3776110	33	9
+Çağ Kırtasiye Ofis Market	Gazlıgöl Cd. 90/A, Afyonkarahisar	3054207	3876423	33	9
+Gunes Kitap Kirtasiye Oyuncak	31. Sk. No: 7/B, Karaman	3321743	3718387	33	4
+DÜNya KİTap KirtasİYe 11.2019	Alparslan Türkeş Cd. No:28, Çumra	3278193	3757198	33	9
+E-Ofis Kırtasiye Kopyalama Merkezi	Çukurambar, 1425. Cd. 27/B, Çankaya	3280873	3990125		9
+Gemlik Coruh Kitap Kirtasiye	Atatürk Cd, Gemlik	2916518	4042629	33	9
+Gençler Kırtasiye Kitap Oyuncak	Başkomutan Cd. no 53, Tuzla	2932801	4086776	33	9
+Diyarbakır Şehir Kitap Kırtasiye	Fırat Mah. Baba Tahir Cad. Yılsa Elit Sit. Altı No: 10/AA Yeni, Diyarbakır	4012140	3793602	33	9
+Deniz Kırtasiye - Eğitim Kart Geçerlidir	6410. Sk. no:16/A, Karşıyaka	2709353	3846923	33	4
+Endülüs Kitabevi Kırtasiye (KR STORE)	Osmaniye Cd. No:21/B, İlkadım	3633509	4128801	33	9
+Enfal Kitap Kırtasiye ve Dijital Baskı Merkezi	Belediye Sk. No:11, Kütahya	2998594	3941837		9
+Onc Kırtasiye Bilgisayar Oyuncak Bilgisayar Malzemeleri	Gazi Mustafa Kemal Cad. No:140 D:A, Maltepe	2913934	4097106		9
+Kardelen Kırtasiye	Gönül Sk. NO:7, Lüleburgaz	2735192	4139824	33	9
+Ufuk Kırtasiye	Demirel Bulvarı 108, Elmalı	2992029	3673579	33	9
+Kirtasiye Dunyasi	Marmara Cd. No:30, Avcılar	2872264	4098260	33	9
+Arkadas Kirtasiye	506. Sk. No:6/1, Finike	3014530	3630017	33	3
+Yağmur Kırtasiye	Meşrutiyet mahallesi 2052. Sokak No :1/B, Efeler	2783431	3784863	33	9
+Önal kırtasiye	Necip Fazıl Kısakürek Caddesi 5F, Alanya	3185622	3659233	33	9
+Özkan Kırtasiye	Şekerhane, No:44 Özkan Plaza Şekerhane Mahallesi, Tevfikiye Cd, Alanya	3199652	3654655	33	9
+Seçkin Kırtasiye	İlhan Akgün Cd. No:8/B, Silifke	3392599	3638072	33	9
+Cukurova Kırtasiye	Huzurevleri Mh. Turgut Özal Blv. Tuna Sitesi Altı, Çukurova	3529838	3704732	33	9
+Umut Kırtasiye	Sümer Oral Caddesi 104, Alaşehir	2851486	3835096	33	9
+Başak Kırtasiye	Orta Mah Sait Halimpaşa Cad, Dolayoba Cd. No:14 D:C, Pendik	2924118	4089032	33	9
+Seher Kırtasiye	Cumhuriyet Cd. No:25/B, Yatağan	2813932	3734211	33	9
+Orhun Kırtasiye	Dr. Tibet Kızılcan Sk. No:14/A, Karşıyaka	2712193	3845689	33	9
+Bilge Kırtasiye	Çan	2704712	4002791	33	3
+Mega Kırtasiye	1479. Sk. no:15/b, Konak	2714461	3843988	33	3
+Emek Kırtasiye	75. Sk. No:1 D:B, Bornova	2722154	3846526	33	3
+Kayra Kırtasiye	Doğu Aydın Blv. No:14/b, Efeler	2784657	3783475	33	9
+Odak Kirtasiye	İbrahim Gökçen Blv. 9/A, Şehzadeler	2742743	3861217	33	9
+Levent Kirtasiye	Hükümet Cd. NO:5, Karesi	2788347	3964585	33	9
+Cem Kırtasiye	2434. Sokak 132, Bağcılar	2882056	4106612	33	9
+Güven Kırtasiye	Akhisar	2783326	3891301	33	3
+kibar Kırtasiye	kibar seç market, İnönü Blv. no:105a, Yatağan	2814635	3734222	33	9
+Töre Kırtasiye	İstasyon Cd. No: 14, Bor	3456010	3789074	33	9
+Mine Kırtasiye	Sırrı Atalay Cd, Karabağlar	2712951	3837254	33	9
+Odemis Kirtasiye	Saraçoğlu Cd. No:21/A, Ödemiş	2797544	3823023	33	9
+İdeo Kırtasiye	A. Taner Kışlalı Bulvarı 27, Nilüfer	2891465	4022654	33	9
+Yazman Kırtasiye	Kıbrıs Şehitleri Cd. No:79, Osmangazi	2906493	4019487	33	9
+Çilek Kırtasiye	Hancı Cd No:28/AA, Osmangazi	2896994	4024547	33	9
+Cilek Kirtasiye	Çam Sk. No:72, Bayrampaşa	2889560	4106334	33	9
+Ayşegül Kırtasiye	Karaman Karaman mah. Sokullu cad. Doğuşkent Sit. B/blok Canaydın, Nilüfer	2899106	4021348		9
+Doğan Kırtasiye	Ömer Nasuhi Bilmen Mah. Korg. Zekai Aksakallı Cad, Yakutiye	4127234	3992702	33	9
+Birlik Kırtasiye	30, İstanbul Cd, Lüleburgaz	2735434	4140536	33	9
+Güneş Kırtasiye	Zübeyde Hanım Meydanı No:5/1, Çarşamba	3672280	4119895	33	9
+Rana Kırtasiye	Cumhuriyet Cd. No:39/A, Gölhisar	2950997	3714771	33	9
+İlhan Kırtasiye	Hastane Cd, Acıpayam	2935111	3742839	33	9
+Meydan Kırtasiye	Ord. Prof, Or. Prof. Sadi Irmak Cd. No:5/A, Seydişehir	3184418	3741998	33	9
+Alfabe Kırtasiye	İstiklal Cd. No:126 D:B, Pamukkale	2909652	3776641	33	9
+Öğren Kırtasiye	Belediye Cd. No:30, Dinar	3016611	3806823	33	9
+Bati Kirtasiye	Vali Fahri Bey Cd, Elazığ	3922120	3867407	2	9
+Kare Kırtasiye	Musa Şahin Blv. No:138 D:B, Osmaniye	3623716	3706959	33	9
+ADEM Kırtasiye	Ayhan Şahenk Bulvarı 27D, Niğde	3467849	3797268	33	9
+Polen Kırtasiye	Hükümet Cd. No:89/A, Ceyhan	3581400	3702670	33	9
+Mikro Kirtasiye	Mehmet Akif Mah. Elalmış Caddesi Tarık Buğra Sokak No :23 Ümraniye	2913442	4100774	33	9
+Ailem Kırtasiye	Şht. Bilal Temur Sk. No:56/c, Keçiören	3287171	3999451	33	9
+Çalışkan Kırtasiye	Mahallesi, Sadık Ahmet Cd. No: 66, Amasya	3580641	4064451	33	9
+Birol Kırtasiye	Güngör Apt, Fulya Sk. No:4B, Dörtyol	3622315	3683867		9
+Coşkun Kırtasiye	İsmail Şenoğlu Cd. No:39, Kandıra	3015178	4106937	33	9
+Yamac Kirtasiye	Eski İstanbul Cad. Otopark Cami Altı No:1, Düzce	3115134	4084024	33	9
+Demet Kirtasıye	Org. Ahmet Çörekçi Cd. No:39, Osmancık	3479914	4097350	33	9
+Kılavuz kırtasiye	Atatürk Caddesi 217D, Reyhanlı	3657034	3624539	33	9
+Karakuş Kırtasiye	Sanayi Mah. Özel Cadde Migros karşısı, Dörtyol	3620870	3682926	33	9
+Orca Kirtasiye	Atatürk Blv. No:435 No:435, Altınordu	3792044	4097580	33	9
+Secil Kirtasiye	Okullar Cd. No:6, Sinop	3515208	4202803	33	9
+Altas Kirtasiye	Farabi Cd. No:24 D:A, Ortahisar	3976322	4099601	33	9
+Yaman Kırtasiye	Şht. Tarkan Biber Caddesi 13A, Altınordu	3790419	4097783		9
+Akyildiz KirtasİYe	Atatürk Cd, Rize	4050183	4103859	33	9
+Tatar Kirtasiye	M.K.Atatürk CAD 18B, Kemalpaşa	4152579	4148265	10	9
+Ofiscopy kırtasiye ayvalık	Gümrük Cd, Ayvalık	2669302	3931907	33	9
+Kardelen Kitap Kırtasiye	Gürsu Gazi Mustafa Kemal Bulvarı Bağlarbaşı Apt, D:47/B, Konyaaltı	3063024	3686856	33	9
+Palet Sanatsal kırtasiye	Hasan Subaşı Caddesi 27B, Muratpaşa	3070238	3688977	33	9
+Küçük Ağaç Kırtasiye	Müftüler Sk. NO: 36/B, Erdemli	3430794	3660817	33	9
+Pastel Kitabevi & Kırtasiye	Gazi Mustafa Kemal Blv. Sunguroğlu Atıf apt D:802/C, Mezitli	3452626	3674677	33	9
+Paşa Kırtasiye ve Oyuncak	Bağlar Cd. No:24, Bergama	2717887	3911878	33	9
+Poy-Er Kırtasiye	İnönü Cd. No:68/A, Konak	2712595	3840826	33	9
+Artshop Sanatsal Kırtasiye	Dr. Faik Muhittin Adam Cd. No:13/A, Konak	2713157	3841750	33	9
+Mert kitap kirtasiye	Kazım Karabekir Cd. no:31/A, Bornova	2722198	3846500	33	9
+Ada Kitabevi & Kırtasiye	Yeni Mahallesi Ordu Caddesi No:43/A, Nazilli	2831808	3791566	33	9
+Model Kitap Kırtasiye	141. Sk. No:22, Nazilli	2832651	3791605	33	3
+Tunalılar Kırtasiye-Kitap	Çevre Yolu Bulvarı 20, Demirci	2866139	3904094	33	9
+Balıkesir Zirve Kırtasiye	Paşa Sokak 7, Karesi	2788738	3965526	33	9
+Buse Kitap Kırtasiye	Ahmet Kaya Cd. 73/A, Avcılar	2873404	4097598	33	9
+ÖZÇİÇEk KirtasİYe - Atakent	226. Çıkmaz Sk. No:1 D:6, Küçükçekmece	2878422	4105059	33	9
+Rasyonel Kırtasiye Çanta	2435. Sokak 28, Bağcılar	2882196	4106406	33	9
+Rasyonel Kırtasiye Çanta	2435. Sokak 28, Bağcılar	2882117	4104958	33	9
+Çamlıca Kitap Kırtasiye	Arden Market Yanı, 62. Sk. No:1/81, Bağcılar	2882367	4102088	33	9
+UYSAL Concept Kirtasiye	30, Edirne Cd, Lüleburgaz	2735134	4140880	33	9
+Parantez Kitap-Kırtasiye	Atatürk Caddesi 154A, Ardeşen	4099327	4119339	33	9
+Abc Kırtasiye Bayrampaşa	Demirkapı Caddesi 16/18, Bayrampaşa	2891013	4103631		9
+Nezih Kitap Kırtasiye	Tepe Nautilus, Fatih Sokak 1, Kadıköy	2903172	4100009	33	9
+Pegasus Oyuncak ve Kırtasiye	Mısırlıbahçe Sok. No:3, Beşiktaş	2900240	4104489	33	9
+Hilal Kitap Kırtasiye	Yağlıdere	3862443	4086143	10	3
+Kent Kitap Kırtasiye	1. Doğan Sk No:6, Uşak	2940357	3867430	33	9
+Yaren Kitap Kırtasiye	Sayın Sk, Selçuklu	3251229	3795648	33	9
+Uc Mart Kirtasiye	Alipaşa Mahallesi Cumhuriyet Caddesi Akadem Sokak Esrek Sultan İşhanı, Kütahya	2998421	3941891	33	9
+Haluk Kitap Kırtasiye	Ayhan Kılıç Apartmanı, Atatürk Blv. 127 B, Aksaray	3403198	3837415	33	9
+Özen Kitap ve Kırtasiye	Emin Erişingil Blv, Niğde	3467950	3797273	33	9
+Çizgi Kitap Kırtasiye	Lise Cd. no:21/c, Sungurlu	3437554	4016278		9
+Atılgan Kitap Kırtasiye	Belediye Cd. No:3, Çankırı	3361673	4060067	33	9
+Guven Kitap Kirtasiye	23, Turan Güneş Cd, İzmit	2993612	4076738	33	9
+Hakikat Kırtasiye Adapazarı	Saray Bosna Caddesi 95A, Adapazarı	3039697	4076860	33	9
+Yedirenk Kitap Kırtasiye	Yeşilpınar Ortaokulu Yanı, Yeşilyurt Caddesi, Defne	3612123	3613734	33	9
+Tanrıverdi Kitap ve Kırtasiye	Hükümet Blv. No:33, Dulkadiroğlu	3692835	3757795	33	9
+YDS KİTAP Kirtasiye	Çınarlık Caddesi 13A, Ünye	3728549	4112808	33	9
+Umut Kitap Kırtasiye	710. Sk, Adıyaman	3827299	3776052	33	3
+Tunç Kitap Kırtasiye	Erbakan Caddesi 22, Solhan	4105612	3896826	33	9
+Dr. Funda Kırtay Tütüncüler	Pehlivanoğlu İş Merkezi, Atatürk Caddesi 60, Çanakkale	2640800	4014656	6	9
+Demir Kırtasiye Nilüfer Ataevler	Bakgor Residence, Ali Rıza Bey Cd. No:20, Nilüfer	2896064	4022049	33	9
+Özkan Ozalit Fotokopi Kırtasiye	1714. Sk. No:25/4, Isparta	3055212	3776694		3
+Caglayan Iletisim Kirtasiye Kurtulus	Kurtuluş Cd. NO:159/A, Afyonkarahisar	3054935	3874893	33	9
+Hilal Kitap Kırtasiye Niğde	Selçuk, Selçuklu Cd. 51100 Niğde Merkez/Niğde	3467828	3795980	33	9
+My Vip Kitap Kırtasiye	MAHFESIĞMAZ MAH. TURGUT ÖZAL BLV. NO: 85/A ŞEREF APT. ALTI, Çukurova	3531034	3704374	33	9
+Hakikat Sanat Kitap Kırtasiye	Cemal Gürsel Cad. No:38/15-B, Çankaya	3286934	3992833	33	9
+Gedikli Kitap Kırtasiye oyuncak	Nasuhpaşa Mahallesi, Olukbaşı sokak no:1, Nallıhan	3135100	4018631	33	9
+Furkan Bilgisayar Kırtasiye Oyuncak	Atatürk Blv. No:27, Bafra	3590381	4156602		9
+Sivas Emin Kitabevi&Kırtasiye	Çarşıbaşı Mahallesi Atatürk Caddesi Paşa Cami Altı Kuyumcular Çarşısı, Sivas	3701881	3975020	33	9
+Hani Bana Hediyelik Oyuncak Kirtasiye	Galenos Cd. 10/D, Bergama	2717642	3911869	33	9
+Han Kitap Kirtasiye Copy Center	121. Sk. No:3, Haliliye	3879323	3716386	33	3
+Toy and Joy Kitap Kirtasiye Oyuncak	Menderes Blv. No:410 D:A, Rize	4055359	4103042	33	9
+Çetin Kırtasiye Toner Kartuş Dolum Merkezi	Aynalı Çeşme Sk. No:8, Çanakkale	2640537	4014698	33	9
+Kısmet Kırtasiye Ve Tel Cekme Camdibi Subesi	Burak Reis Caddesi 120, Bornova	2719013	3843752	33	9
+Enfal Kitap Kırtasiye ve Dijital Baskı Merkezi	Belediye Sokak 11A, Kütahya	2998769	3942014		9
+Panter Kirtasiye Ic ve Dis Ticaret Limited Sirketi	İstiklal Caddesi No:185/C D:No:185, D:C, Beyoğlu	2897623	4103171	33	9
+Orkun Kitabevi Kirtasiye Muzik Aletleri Oyuncak Hobi	Şht Hüseyin Soydan Cd. no:43/a, Kozan	3581198	3746135	33	9
+Elif Kırtasiye	Hacı Özcan Sinağ Caddesi 1/c, Sarıçam	3542228	3703872	33	9
+Elif Kırtasiye	Hacı Özcan Sinağ Caddesi 1, Sarıçam	3542452	3704482	33	9
+Kardelen Kirtasiye	Seferşah Cd. No:61, Ezine	2633686	3978585	33	9
+Neşe Kırtasiye	Sayılı Sitesi, Edirne	2659594	4165856	33	9
+Efe Kırtasiye	İstasyon Cd. Doğa Apt No:10/A, Edremit	2702891	3958414	33	9
+Ufuk Kırtasiye	Dr. Ziya Durmuş Cd. No:51, Erbaa	3656858	4067144	33	9
+Bilgi Kırtasiye	2076. Sk, Bayraklı	2717064	3846682	33	3
+Bilgi Kirtasiye	Timuçin Cd. No:12, Talas	3554473	3869742	33	9
+Akın Kırtasiye	Süleyman Demirel Bulvarı 95, Bucak	3056335	3745556	33	9
+Çukurova Kırtasiye	52031. Sk. tekin 6 apartmanı no 24, Mezitli	3452166	3674755	33	9
+Çetiner Kırtasiye	otopark karşısı Kızmeslek lisesi ve 5.noter yanı, Yukarı Pazarcı, Manavgat	3145416	3679033	33	9
+Tayfun Kirtasiye	İnönü Cd. 669/B, Karabağlar	2708677	3839293	33	9
+Seval Kirtasiye	52/1. Sk. No:203, Karabağlar	2709616	3839013	33	3
+Itimat Kirtasiye	Ömer Koyunoğlu Cd. 33b, Söke	2740257	3775257	33	9
+Atlas Kırtasiye	Mahallesi, Avni Akyol Blv, Başakşehir	2868896	4107189	33	9
+Renkli Kırtasiye	ADLİYE CADDESİ, ADLİYE KARŞISI ADALET İŞ MERKEZİ D:17/B-4, Bodrum	2738203	3704847	19	9
+Nöbetçi Kırtasiye	Gazi Osman Paşa Cd. 194-a, Buca	2718036	3839227	33	9
+Çağdaş Kırtasiye	Kubilay Cd, Selçuk	2736924	3794556	33	9
+Çağdaş Kırtasiye	Mahallesi, 1533. Cadde, Çankaya	3279839	3989637	33	9
+Papağan Kırtasiye	Papağan Kırtasiye, 14 Kasım Cd. no:22/b, Malkara	2690184	4089204		9
+Mim Kırtasiye	Bülent Ecevit Cd. No:15, Çan	2705044	4002901	33	9
+Deniz Kırtasiye	Acısu Cd. No:62c, Ümraniye	2914771	4100952	33	9
+Sevgi Kırtasiye	1420. Sk. No:18, Konak	2715195	3842775	33	3
+Dinçay Kırtasiye	1201/4. Sk. No:2, Konak	2716857	3842831	33	3
+güçlü kırtasiye	Serhat Abdülkadir Geylani Caddesi No:10/a Ostim Osb/Yenimahalle, Ankara	3274490	3998425	33	9
+Sargın Kırtasiye	Şükrü Saraçoğlu Cd, Konak	2711625	3840615	33	9
+Özkol Kırtasiye	6169. Sk. No:9/B, Bornova	2722004	3843618	33	3
+Eylül Kırtasiye	6213. Sk. No:16/A, Bornova	2720576	3844291	33	3
+Eylül Kırtasiye	Akhisar	2783100	3892290	33	3
+Mert KirtasİYe	Harbiye Caddesi 67A, Defne	3615471	3619036	33	9
+Gümüş Kırtasiye	Albayrak Cd. No:53/B, Efeler	2785032	3784011	33	9
+Nehir Kırtasiye	Evrensekiz Yolu, Lüleburgaz	2749512	4137500	33	9
+Masal Kırtasiye	Yazıkent Cd, Bozdoğan	2831250	3767258	33	9
+Güven Kırtasiye	Üçkardeşler apartmanı, Nigahi Soykan ilkokulu arkası, 81171. Sk. 10/C, Çukurova	3529536	3705106	33	9
+Hedef Kırtasiye	Koca Mustafa Efendi Cd. No:3 D:5, Menteşe	2836538	3721648	33	9
+mine kırtasiye	4139. Sk. NO : 26, Karabağlar	2712897	3837615	33	3
+Soma Kırtasiye	Fatih Cd, Soma	2760713	3918206	33	9
+Külahcı Kırtasiye	Mahallesi, Yunus Emre Cd. No:69, Kula	2864555	3854561	33	9
+Turgut Kırtasiye	Iştınlı Sk, Karesi	2788053	3964633	33	9
+Melek kırtasiye	Halitpaşa Mah.Yeni Cad. Uluçınar Sitesi A blok Zemin kat ikbal Betül, Mudanya	2888220	4037529	33	9
+Şekercioğlu Kırtasiye	61. Sk. No:5-6, Nilüfer	2893598	4021058	33	3
+Sema Kırtasiye	2. Bey Sk. No:8, Osmangazi	2907167	4020861	33	9
+Merve Kırtasiye	Ragıp Tüzün Cd. 110/A, Yenimahalle	3281457	3996439	33	9
+Gencer Kirtasiye	10. Sk. 59-61 b, Esenyurt	2869350	4101067	33	3
+Dicle Kırtasiye	İsmet Paşa Caddesi No. 251, Yeşilyurt	3826904	3831129	33	9
+Sinan Kirtasiye	Yenibosna Kocasinan Yolu Cd. No:26, Bahçelievler	2883659	4101840	33	9
+Bilgin Kırtasiye	Veysel Karani Mahallesi İnönü Caddesi Vaha Sokak No:2/4, Osmangazi	2908524	4021484	33	9
+Yeşil Kırtasiye	Ortatepe Sk. 3/A, Mamak	3289510	3992799	33	9
+Yenidogan Kirtasiye	İçinde, Halil Rıfat Paşa Mah. Perpa Ticaret Merkezi B Blok K:8, Şişli	2897117	4106033		9
+Acıpayam Kırtasiye	Acıpayam	2934971	3742641	33	3
+Akademi Kırtasiye	Kardelen Sk. no:9, Turhal	3608324	4038699	33	9
+Faysal Kirtasiye	Sivrihisar Cd. No:14, Polatlı	3214333	3958470	33	9
+Saydam Kırtasiye	29022. Sk. No:15, Seyhan	3532498	3698233	33	3
+Handan Kırtasiye	Çukurova	3529834	3704330		3
+Not Kırtasiye	Abdullah Gül Blv No:199/A, Atakum	3625999	4133256	33	9
+Gölbaşı Kırtasiye	374. Sk. No:11/A, Gölbaşı	3280433	3979175	33	3
+Objektif Kırtasiye	Ceyhun Atuf Kansu Caddesi 20, Çankaya	3281622	3990506		9
+Ekare Kirtasiye	Ahievran Cd. 29/b, Kocasinan	3549517	3872504	33	9
+Özalp Kırtasiye	Şht. Polis Şaban Arıcan Sk, Melikgazi	3561935	3878748	33	9
+Yalin KirtasİYe	Demokrasi Cd. No:38/A, Kartal	2921471	4089014	10	9
+Teknik Kırtasiye	Ali Rıza Efendi Cd. No:30/C, Gebze	2943646	4079937	33	9
+Artı Kırtasiye	Beşevler Sk. No:25/B, Maltepe	2913334	4092434	33	9
+Epsilon Kırtasiye	Mert Sokak No:30A/1, Serdivan	3036714	4077555	33	9
+Epsilon Kırtasiye	Mert Sokak 30A, Serdivan	3036669	4077716	33	9
+SİNem KirtasİYe	Bahadır Yalçın Caddesi 38B, Akçakoca	3112424	4108761	33	9
+Mesut Kırtasiye	Şehit Pamir Caddesi 113B, İskenderun	3616870	3658373	33	9
+Burak Kırtasiye	Recep Tayyip Erdoğan Blv No:19/D, Atakum	3625994	4133797		9
+Bayramiç ARTI Kırtasiye	CAMİCEDİT MAHALLESİ İSTİKLAL SOKAK NO:20/1, Bayramiç	2661210	3980839	33	9
+ezgi kırtasiye edirne	Bahriye Üçok Caddesi, Edirne	2659679	4165718	33	9
+ezgi kırtasiye edirne	Bahriye Üçok Caddesi, Edirne	2658819	4166357	33	9

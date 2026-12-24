@@ -1,0 +1,401 @@
+#2_26_40 2_27_40 2_29_40 2_36_36 2_27_36 2_28_36 2_26_38 2_30_40 2_31_40 2_31_41 2_36_41 2_27_37 2_29_41 2_43_37 2_27_41 2_26_41 2_28_37 2_28_41 2_36_40 2_30_39 2_29_36 2_38_37 2_33_36 2_31_36 2_42_40 2_32_39 2_37_37 2_41_37 2_32_41 2_41_39 2_30_36 2_35_36 2_27_38 2_29_37 2_38_40 2_30_41 2_26_39 2_32_36 2_34_37 2_35_37 2_41_41 2_35_38 2_34_41 2_30_37 2_32_37 2_28_40 2_34_38 2_37_41 2_25_40 2_40_38 2_34_36 2_39_41 2_38_38 2_44_39 2_28_38 2_40_40 2_37_40 2_35_42 2_35_40 2_30_38 2_34_40 2_35_41 2_42_38 2_32_40 2_31_37 2_40_41 2_43_38 2_42_37 2_36_37 2_27_39 2_40_37 2_29_38 2_39_40 2_41_40 2_39_39 2_33_41 2_33_39 2_33_40 2_29_39 2_32_38 2_41_38 2_36_38 2_38_41 2_37_38 2_36_39 2_38_36 2_39_38 2_43_41 2_31_38 2_37_39 2_42_41 2_34_39 2_33_37 2_33_38 2_43_39 2_37_36 2_43_40 2_28_39 2_35_39 2_31_39 2_36_35 2_44_37 2_39_37 2_40_39 2_38_39 2_39_36 2_42_39
+As Restaurant	Turgut Reis Cd. No:29, Edremit	2691875	3958413	1	9
+Langusta Restaurant	18. Sk. No: 33, Çeşme	2627912	3829444	1	4
+Kumsal Restaurant	Çamlık Cd, Kuşadası	2726987	3781037	1	9
+Balkan Restaurant	Dr. Sadık Ahmet Cd. No:41, Osmangazi	2906736	4019596	1	9
+Rihtim Restaurant	16 Eylül Hürriyet Cad, 310. Sk. 42/B, Çeşme	2629978	3832718	1	9
+Çapa Restaurant	68009. Sk. 9/A, Seyhan	3532285	3702121	1	4
+Damaki Restaurant	3051. Sk. 6/A, Çeşme	2630280	3832546	1	4
+Giritli Restaurant	Yeni güvey sokak no:9, Fatih	2898072	4100364	1	9
+Safran Restaurant	Gümüşsuyu Mahallesi Asker Ocağı Caddesi No:1 D:kat 15/B, Beyoğlu	2898797	4103992	1	9
+Avlu Restaurant	Tevkifhane Sk. No:1, Fatih	2897999	4100636	1	9
+Sahil Restaurant	Büyük Bakraç Tatlısu Köyü, Erdek	2793340	4041247	1	9
+Yakamoz Restaurant	Barış Sk, Edremit	2687780	3958559	1	9
+Urit Restaurant	2122. Sk. No:18, Urla	2677231	3836342	1	4
+Yengec Restaurant	Yes Marina, 2.karagozler street no 42, Fethiye	2909289	3662075	1	9
+Gulet Restaurant	Assos yolu 700. Metre, Ayvacık	2658042	3954056	1	9
+Kale Restaurant	FATİH MAHALLESİ BARBAROS CAD. NO:42/1 KALEKÖY MERKEZ, Gökçeada	2589497	4023188	1	9
+liman restaurant	Atatürk Meydanı No:5, Seferihisar	2678391	3819419	1	9
+Liman Restaurant	Camikebir Liman Cad. Belediye İş Merkezi No:1, D:2, Kuşadası	2725301	3786082	1	9
+Şayka Restaurant	Ziveriye Sk. Diker Apt No:1/1, Çanakkale	2640617	4015211	1	9
+Köşk Restaurant	KÖŞK RESTAURANT, CUMHURİYET MAH, Vize	2809686	4163345	1	9
+Doğa Restaurant	Subaşı Cd. No: 90, Edremit	2671454	3957670	1	9
+Hasanaki Restaurant	Narlı Mahallesi, Mıhlı Asfaltı Altı sokak No:83, Edremit	2666581	3955729	1	9
+Yalova Restaurant	Gümrük Sk. No:7, Çanakkale	2640044	4014936	1	9
+Çiftlik Restaurant	Gaziantep Cd. No:6, Düzce	3116095	4083934	1	9
+İlyosta Restaurant	Mevlana Cd, Ayvalık	2665865	3933168	1	9
+Yalı Restaurant	8. Sk, Marmaris	2824846	3677579	1	4
+Yalı Restaurant	Gümüşlük Cd. No:20, Bodrum	2724950	3703154	1	9
+Manzara Restaurant	Sahil Yolu Cd. No:10, Bakırköy	2884334	4096455	1	9
+Manzara Restaurant	Yokuşbaşı Cd. No: 3/A, Merzifon	3546337	4087272	1	9
+Güntepe Restaurant	Ali Saim Kayaalp Blv. No:137, Ezine	2635106	3977121	1	9
+Sonkan Restaurant	Çanakkale Yolu, Bahçeköy İç Yolu Üzeri, Keşan	2667559	4078395	1	9
+Grabuna Restaurant	Keşan Gelibolu karayolu 9.km Akaryakıt istasyonu karşısı/Keşan Edirne	2668104	4078746	1	9
+Sivrikaya Restaurant	İstasyon Cd. No:30, Edirne	2658102	4165624	1	9
+Nostalji Restaurant	Sunguroğlu İlköğretim Okulu, Sunguroğlu Mahallesi, Atatürk Meydanı, Sungurlu	3437504	4016242	1	9
+Ponsetya Restaurant	Duvan Pen, İstasyon Mahallesi İstasyon Mah. Şehit Emniyet Müdürü, Edirne	2657203	4166430	1	9
+Doğan Restaurant	Mah. Balıkçılar Çarşısı, Kennedy Cad. No:5/H C Blok, Fatih	2896086	4100193	1	9
+Saray Restaurant	Meydankapı Mahallesi İskele Caddesi, Rıhtım Sokak No : 18, Sinop	3514963	4202402	1	9
+Terrace Restaurant	Yunus Emre Cd. No:74, Şarköy	2711376	4062810	1	9
+Demir Restaurant	Uzunyalı Cad No :132, Marmaris	2825151	3683932	1	9
+Kiyi Restaurant	Harran üniversite yanı Saray Yolu Üzeri, Birecik	3797399	3703300	1	9
+O'yes Restaurant	Yat Limanı, Barbaros Cd. No:9, Marmaris	2827349	3685094	1	9
+Ziyade Restaurant	Eski Yağcılar Sk. No:1, Giresun	3838463	4091792	1	9
+Payam Restaurant	Palamutbükü 82, D:1, Datça	2750616	3667274	1	9
+Kekik Restaurant	Kumluk Yolu No:3, Datça	2768650	3672385	1	9
+Maradona Restaurant	Kumluk Yolu No:30, Datça	2768640	3672401	1	9
+Golbası Restaurant	Borçka Artvin Karayolu 3 Km	4170129	4133917	1	9
+EYLÜL Restaurant	Villa de Pelit, Ayder Yukarı Ambarlik Küme Evler 87, Çamlıhemşin	4110229	4095222	1	9
+Âla Restaurant	Atatürk Blv. No:180/B, Ortaca	2876878	3683684	3	9
+Loryma Restaurant	Ege Bölgesi	2801157	3657640	1	4
+Köşem Restaurant	Şht. Recep Koç Caddesi, Balıkçı Cd. No:47 / C, Adalar	2913104	4087438	1	9
+Dolphin Restaurant	Süleyman Sandıkçı Sk. No:7, Kaş	2964242	3619901	1	9
+Zeytin Restaurant	Bozdoğan Nazilli Yolu	2833239	3771013	1	9
+Sofra Restaurant	Atatürk Blv. No:25, Ürgüp	3491177	3863107	1	9
+Yosun Restaurant	İskele Meydanı Sok No:1, Beykoz	2908846	4117376	1	9
+Zümrüt Restaurant	Şekersuyu Sokak 8, Kartal	2923320	4091362	1	9
+Güverte Restaurant	Turgut Özal Cd. No:13, Fethiye	2893862	3675534	1	9
+Alibaba Restaurant	46. Cadde, Artuklu	4070932	3733368	2	9
+Oben Restaurant	Çalış Plajı, 1054. Sk. 120/B, Fethiye	2910517	3666842	1	9
+Lukka Restaurant	1054. Sk. 102/A, Fethiye	2910538	3666851	1	4
+Ada Restaurant	Fethiye Adası - Şövalye Adası No: 61, Sovalye Island	2910537	3665276	1	9
+Konyalılar Restaurant	Namık Kemal Bl. 19/1, Kepez	3068016	3690868	1	9
+Mori Restaurant	Yacht Classic Hotel, 1, Fevzi Çakmak Cd. No:24, Fethiye	2909945	3662196	1	9
+Nara Restaurant	Nadir Nadi Cd. No:7, Fethiye	2908791	3657674	1	9
+Antik Restaurant	Unnamed Road, Fethiye	2908713	3657537	1	9
+Kassandra Restaurant	224. Sk. No:12, Fethiye	2912360	3654868	1	4
+Ahtapot Restaurant	Abbasağa Mah., Köyiçi Cad. Kilise Meydanı. Balık Pazarı 2/B, Beşiktaş	2900490	4104383	1	9
+Oztoklu Restaurant	Fish And Vegetables Market, No.111, Fethiye	2911178	3662119	1	9
+Boğaziçi Restaurant	Etap Sahil Bandı, Cahit Gündüz Cd. No:2 No:7, Fethiye	2911881	3663188	1	9
+Boğaziçi Restaurant	Boğaziçi Restaurant, Ereğli Cd No:35/1, Akçakoca	3114532	4109010	1	9
+Hilmi Restaurant	Sahil bandı, Cahit Gündüz Cd. No:13 no:19, Fethiye	2912009	3663339	1	9
+Kardeşler Restaurant	Atatürk Blv. No:130, Bergama	2715827	3910034	1	9
+Şelale Restaurant	Ahmetpınar No:38, Bilecik	3002128	4003535	1	9
+Çınaraltı Restaurant	Çayboyu Mahallesi, Kavaklıdere	2834419	3748279	1	9
+Değirmen Restaurant	Uludağ Caddesi 8, Osmangazi	2902331	4018015	1	9
+Değirmen Restaurant	3167. Sk. No:14, Kepez	3072794	3696308	1	4
+Han Restaurant	Bağdat Cad. No:351, Kadıköy	2907458	4096377	1	9
+Kaşkarlı Restaurant	Bayram Karabulut İş merkezi, Gazi Mustafa Kemal Blv. No:74/a-B, Konyaaltı	3062580	3688344	1	9
+Doyum Restaurant	501. Sk. No: 4, Kumluca	3028351	3634750	1	4
+Meşelik Restaurant	Meşelik Mevki, Çandır Caddesi No:50, Konyaaltı	3058525	3685008	1	9
+Baykal Restaurant	Yalı Cd. 6 / A, Kemer	3056812	3659918	1	9
+Sultan Restaurant	Bitez mahalesi çökertme cad no: 58, Bodrum	2737819	3702774	1	9
+Caglayan Restaurant	Kemer	3043073	3644967	1	4
+Star Restaurant	Galata Köprüsü No:4, Beyoğlu	2897412	4102160	1	9
+Alara Restaurant	Konyaaltı Cd. Atatürk Parkı İçi D:25/8, Muratpaşa	3068880	3688385	1	9
+İskele Restaurant	Selçuk Mah No:29, Muratpaşa	3070210	3688528	1	9
+İskele Restaurant	İskele Cd. No:2, Büyükçekmece	2856251	4101523	1	9
+Parlak Restaurant	1. Sk. Zincirli Han İçi, Muratpaşa	3070544	3688754	1	9
+Mermerli Restaurant	Selçuk Mah Iskele Cad. Bathroom Sokak, Uzun Çarşı Sk. No:25, Muratpaşa	3070300	3688324	1	9
+Lanthe Restaurant	1311. Sk. No: 5, Muratpaşa	3070691	3687752	1	4
+Asmani Restaurant	10, Akra Hotel, Lara Cd. No:24, Muratpaşa	3072605	3686440	1	9
+Buhara Restaurant	Çağlayan Mahallesi Barınaklar Bulvarı, Düden Park İçi No:126/2, Muratpaşa	3078288	3685337	1	9
+Vanilla Restaurant	Hesapçı Sk. No:33, Muratpaşa	3070659	3688348	1	9
+Sedir Restaurant	Esenyurt	2864465	4101324	1	4
+Baron Restaurant	Söğüt Caddesi 13/A, Alanya	3176961	3662120	1	9
+Sofram Restaurant	Mahallesi, Özdemirler Sitesi İç Yolu No:30, Niğde	3465482	3796255	1	9
+Guney Restaurant	Şahkapısı Sk. No:2 D:B, Beyoğlu	2897462	4102606	1	9
+Lavash Restaurant	Sugözü mahallesi D400 yol üzeri, Keykubat Blv. no:55 /A, Alanya	3199810	3655745	1	9
+Sunpark Restaurant	Sunpark Hotel, Atatürk Cad No:5, Alanya	3198076	3654890	1	9
+Vikingen Restaurant	Hacıhamdioğlu Cd. No:24, Alanya	3198910	3654761	1	9
+Address Restaurant	Atatürk Blv. No:61, Alanya	3199398	3654430	1	9
+Sila Restaurant	Adnan Menderes Blv. Aparı Apt. Altı No:58/A, Yenişehir	3459961	3678062	1	9
+Günay Restaurant	Büyükdere Cd. Beytem Plaza D:20/A, Şişli	2899083	4106296		9
+Baba Restaurant	Mektep Sokak 13, Beykoz	2908791	4117439	1	9
+Maldan Restaurant	Kale, Yamaç Sk. No: 31, Alanya	3199497	3653692	1	9
+La Luna Restaurant	Rıhtım Cd, Alanya	3200004	3654117	1	9
+Ev Restaurant	Atatürk Blv. No:8, Alanya	3200074	3654382	1	9
+Viking Restaurant	Alanya	3204185	3653251	1	4
+Yasemin Restaurant	Gezinti Yolu Cd. 27/A, Adalar	2906861	4088235	1	9
+Daphne Restaurant	Vidinli Tevfikpaşa Caddesi 21, Fatih	2895829	4101191		9
+Kiremithane Restaurant	4308. Sk. No:5A, Akdeniz	3462192	3679306	1	4
+Denizden Restaurant	Adnan Menderes Blv. no:25, Yenişehir	3459511	3677957	1	9
+Conny's Restaurant	opposite Arnor Hotel, 511. Sk. 4 (Located, Manavgat	3140254	3677229	1	9
+Boheme Restaurant	Barbaros Cd, Manavgat	3138748	3676420	3	9
+Aphrodite Restaurant	Liman Cd, Manavgat	3138567	3676599	1	9
+Karinas Restaurant	Fatih Mahallesi, Adnan Menderes Bulvarı Ersoy Okutan Apt. Altı No:, Mezitli	3454989	3675908	1	9
+Ozkonya Restaurant	Zübeyde Hanım Cd. No:60, Manavgat	3145818	3678186	1	9
+Alican Restaurant	Atatürk 62. Cadde no: 76/3, Antakya	3619205	3624070	1	9
+Ümit Restaurant	Mithatpaşa Cd. No: 467/B, Güzelbahçe	2688581	3837761	1	9
+Careme Restaurant	Wyndham Grand İzmir Özdilek Thermal & Spa, İnciraltı Cd. No:67, Balçova	2703159	3841078	1	9
+Careme Restaurant	Wyndham Grand İstanbul Levent, Büyükdere Cd. No:181, Şişli	2901249	4107729	1	9
+Burc Restaurant	mustafa kemal atatürk meydanı no:6, Seferihisar	2678415	3819417	1	9
+Palmiye Restaurant	Neyzen Tevfik Cd. No:2, Bodrum	2742987	3703469	1	9
+Smyrna Restaurant	Milli Park Cd, Kuşadası	2721393	3771220	1	9
+Mahzen Restaurant	İstiklal Cd. Çiçek Pasajı No : 172/4A, Beyoğlu	2897804	4103392	1	9
+İkbal's Restaurant	Yalı Cd. No:118/A, Didim	2727845	3735596	1	9
+Restaurant Karçiçegi	Yalı Caddesi 178, Didim	2727476	3735001	1	9
+Upstairs Restaurant	5028 Sokak No:9/A, Didim	2726122	3734021	1	9
+Savarona Restaurant	Çamlı Şerif mah. İskele Cad. No:1 Zeytinbağı, Mudanya	2879906	4039284	1	9
+Çardaklı Restaurant	İskele Cd. 13/A, Bodrum	2729305	3710690	1	9
+Akbalık Restaurant	Sahil Şeridi Küme Evler No:14/A, Bodrum	2734733	3713033	1	9
+Yelken Restaurant	İnönü Cd. 7/1-2, Silivri	2824169	4107557	1	9
+Mert Restaurant	Şht. Astğm. Kemal Yüzgeç Blv. No:102, Seyhan	3531527	3695867	1	9
+Hortma Restaurant	Yalı Cd. No:44, Bodrum	2734165	3701990	1	9
+Çetimek Restaurant	83. Sk. no1/1, Bodrum	2738016	3712814	1	4
+Annalivia Restaurant	Şakir Esendemir Sk. No:6/B, Bodrum	2740329	3703474	1	9
+Porteras Restaurant	Enver Reis Sk. no:5, Kuşadası	2726844	3787003	1	9
+Tat Restaurant	Cengiz Topel Cd. 19B, Selçuk	2737086	3795058	1	9
+Eray Restaurant	Ali Stair Cd. No:39, Foça	2683902	3874146	1	9
+Inta Restaurant	İntaland Sevgi Köyü, Gömeç	2680280	3941472	1	9
+Topçu Restaurant	Vali Kazım Dirik Cd. No:3 D:B, Konak	2713303	3842601	1	9
+Egebeyi Restaurant	Sezer Doğan Sokağı No:20/B, Konak	2713822	3842640	1	9
+Yayla Restaurant	Fethiye Mahallesi, Denizli Aydın Yolu, Kuyucak	2853714	3790197	1	9
+Umut Restaurant	tekirdağ cad, Malkara	2700172	4081714	1	9
+Ena Restaurant	Yalı Cd. No:8, Aliağa	2706537	3888055	1	9
+İkizler Restaurant	Atatürk Cd. No: 10/A, Beyşehir	3172288	3767987	1	9
+Potkal Restaurant	Biga	2730404	4039957	1	4
+Köfteci Restaurant	4. Sk. No:12, Bodrum	2743039	3703380	1	4
+Trança Restaurant	Cumhuriyet Cd. no:32, Bodrum	2743293	3703345	1	9
+Artemis Restaurant	Artemis Cd. No:10, Bodrum	2743470	3703635	1	9
+Kalamare Restaurant	Sanat Okulu Cd. No:9, Bodrum	2743445	3703397	1	9
+Demeter Restaurant	district, Dere Sk. No:45, Bodrum	2743804	3703529	1	9
+Gemibaşı Restaurant	Fırkateyn Sk. No:132, Bodrum	2742317	3703596	1	9
+Antakya Restaurant	Divan-1 Ali Sok. No:12 A, Fatih	2896821	4100840	1	9
+Taylan Restaurant	Mimar Sinan Bulvarı 209A, Yunusemre	2737170	3861180	1	9
+Vira Restaurant	Kayıkhane Sk. No:17, Şile	2960902	4117894	1	9
+Tünel Restaurant	Bozüyük-Bilecik Karayolu 15.km Ahmetpınar Köyü Mevkii	3002670	4002744	1	9
+Kırçın Restaurant	Hermias Cd, Milas	2759523	3723734	1	9
+Orfoz Restaurant	Sarıoğlu Sk. No:48, Ula	2833556	3705610	1	9
+Zafer Restaurant	Küçükköy Yolu Cd. No:4, Gaziosmanpaşa	2891336	4105917	1	9
+Ogün Restaurant	Kalemkar Sk. No:3, Bakırköy	2882137	4095714	1	9
+Eleos Restaurant	İstiklal Cd. No:231, Beyoğlu	2897534	4102940	1	9
+Gelik Restaurant	Kennedy Cad. No:20, Bakırköy	2887409	4097393	1	9
+Golab Restaurant	Kennedy Cad. Ataköy Marina Park AVM, Bakırköy	2887552	4097290	1	9
+Tola Restaurant	Aydoğdu Sk. No:1 NO:3, Mudanya	2892043	4028971	1	9
+Ustad Restaurant	Kız Kulesi Sk. No :22, Çankaya	3287039	3989016	1	9
+Obam Restaurant	Denizli Aydın Yolu Üzeri, Kuyucak	2854158	3790259	1	9
+Selçuk Restaurant	Gaziakdemir Mah Stadyum Cad Reşat Oyal Kültürparkı, Osmangazi	2904525	4019452	1	9
+Kınalı Restaurant	Ataevler Mahallesi Ata 230. Cadde Park Evleri Sitesi C Blok No:10c, Nilüfer	2895281	4021951	3	9
+Balıkçım Restaurant	Kilpa market yanı, Kaşüstü Mahallesi Okullar Caddesi, Hastane Yolu, Yomra	3983362	4096530	1	9
+Antebi Restaurant	Operatör Cemil Topuzlu Cd. No:36, Kadıköy	2905188	4097162	1	9
+Kalpazankaya Restaurant	Kalpazankaya Yolu Sok. No:42 Burgazada, Adalar	2905369	4087831	1	9
+HaNi Restaurant	Bağdat Cad, Beyaz Akasya Sk. No:2/C, Kadıköy	2906608	4096782	1	9
+Antigoni Restaurant	Yalı Cd. no:4/A, Adalar	2906969	4088084	1	9
+Etoba Restaurant	Büşra Sk. No:4, Süleymanpaşa	2756748	4098223	1	9
+Teo Restaurant	Eski İstanbul Cd. No:2, Süleymanpaşa	2751857	4097779	1	9
+Majestic Restaurant	İzzet Gürçay Cd. No:58, Silivri	2837072	4105357		9
+Hazal Restaurant	Hazal Restaurant, Şirinköy Yolu No:3, Merkezefendi	2903673	3776937	1	9
+Kaynarca Restaurant	Namık Kemal Cd. No: 128/A, Merkezefendi	2905059	3778624	1	9
+Vadi Restaurant	Çınarlı Mahallesi, Vadisi, Alabalık Sk. No:22, Kartepe	3012575	4069135	1	9
+Yudum Restaurant	Hüsnü Eken Sk. No 10, Karacabey	2835859	4021648	20	9
+Capari Restaurant	Selimpaşa mah.Kadir Has Cad, Liman içi.Balıkçı barınağı No:35, Silivri	2836722	4105289	1	9
+Çapari Restaurant	Çapariz Sk. No:16 D:18, Fatih	2896495	4100372	1	9
+Yazicioglu Restaurant	Kemal Atatürk Cd. 1/A, Büyükçekmece	2858119	4102333	1	9
+BalıkOsman Restaurant	Cumhuriyet Cd. No:42, Büyükçekmece	2856229	4101491	1	9
+Olimpia Restaurant	Rüstem Paşa Mahallesi Vakıf Caddesi Şentürk Sokak, Sahil Şeridi No:2, Sapanca	3026738	4069720	1	9
+Devran Restaurant	Şahin Cd. No:5B, Küçükçekmece	2877348	4101111	1	9
+Köşkeroğlu Restaurant	Değirmenbahçe Cd. No:17, Bahçelievler	2881483	4100889	1	9
+ChangCheng Restaurant	Elit Life Rezidans, Avrupa Cd. No 106/B, Beylikdüzü	2862360	4100725	1	9
+Phoenix Restaurant	Pınartepe, Kirazlı Sk. No:20, Büyükçekmece	2859861	4100546	1	9
+Piramit Restaurant	Adnan Kahveci Bulvarı 111, Bahçelievler	2886160	4100012	1	9
+Seraf Restaurant	Peyami Safa Cd. 38/D, Bağcılar	2881990	4105793	1	9
+Jasmine Restaurant	Pelikan Sk. No:3, Silivri	2819670	4107839	1	9
+Gölköy Restaurant	Köy Yolu Üzeri, Büyükçekmece	2858575	4110733	1	9
+Etbeyi Restaurant	Gazi Mustafa Kemalpaşa Mahallesi Atatürk Cad, Sülün Sk. No:4, Çerkezköy	2800022	4128526	1	9
+Tokoçin Restaurant	Cengiz topal Cad No:141, Çerkezköy	2803164	4126664	1	9
+Bonkor Restaurant	Oya Sk. No 8, Arnavutköy	2862107	4115775	1	9
+Aygüller Restaurant	25 & 4.Etap 1.Kısım Başak Mahallesi Başakşehir İstanbul Turkey 34480	2881037	4110203	1	9
+Ataköy Restaurant	Bakırköy	2887011	4097864	1	4
+Abdulkadir Restaurant	İstanbul Cd. 28/A, Bakırköy	2887656	4097852	1	9
+GençBey Restaurant	Terkos Karaburun Caddesi No:5, Arnavutköy	2866077	4127509	1	9
+Ferida Restaurant	Büyükyalı İstanbul Sitesi, Kennedy Cad. No:52, Zeytinburnu	2890598	4098374	1	9
+Melodi Restaurant	Eğirdir	3086953	3788199	1	4
+Balatkapı Restaurant	Yıldırım Cd. No:61, Fatih	2895009	4103055	2	9
+Kroren Restaurant	a, Turgut Özal Millet Cd. No:170, Fatih	2892962	4101741	1	9
+Yakup2 Restaurant	Asmalı Mescit Cd. No:21/B, Beyoğlu	2897457	4103012	1	9
+Beatrice Restaurant	Teras Katı, General Yazgan Sk. No: 14, Beyoğlu	2897327	4102913	1	9
+Havuzlu Restaurant	Gani Çelebi Sk. Kapalıçarşı No:3, Fatih	2896713	4101065	1	9
+Aslan Restaurant	Vezirhan Cd. No:66, Fatih	2897124	4100980	1	9
+Dehliz Restaurant	Vezirhan Cd. No:48, Fatih	2897123	4100924	1	9
+Rakofoli Restaurant	Kürekçiler Sok No:12, Beyoğlu	2897365	4102263	1	9
+Peninsula Restaurant	Tersane Caddesi 111, Beyoğlu	2897009	4102381	1	9
+Lalesultan Restaurant	Kadırga Limanı Caddesi 108, Fatih	2897136	4100447	1	9
+Afrodit Restaurant	Çaparız Sokak 51, Fatih	2896539	4100342	1	9
+Pandeli Restaurant	Rüstempaşa Mah. Balık Pazarı kapısı Sokağı Mısırçarşı İçi 1, D:2, Fatih	2897127	4101713	1	9
+BirBen Restaurant	Eminönü, Arpacılar Cd. No:13, Fatih	2897320	4101623	1	9
+Falyanos Restaurant	Kennedy cad Sultanahmet, Sahil Yolu No:34, Fatih	2898108	4100310	1	9
+Tamara Restaurant	Küçük Ayasofya Cd. No:14, Fatih	2897605	4100397	1	9
+By Kinyas Restaurant	Tevkifhane Sk. No:18, Fatih	2898005	4100612	1	9
+Seher Restaurant	İbn-i Kemal Cd. No:18, Fatih	2897661	4101331	1	9
+Panoramic Restaurant	Yerebatan Cd. No:37, Fatih	2897646	4100967	1	9
+Matbah Restaurant	Caferiye Sk. No:6 D:1, Fatih	2897913	4100926	1	9
+Odessa Restaurant	Kemankeş Cd. No:15, Beyoğlu	2897625	4102194	1	9
+Muaf Restaurant	No:, Lütfübey Sok. No:1, Kadıköy	2902254	4098126	2	9
+Ficcin Restaurant	Asmalı Mescit Mh İstiklal Cad. &, Kallavi Sk. No:13/1, Beyoğlu	2897550	4103255	1	9
+Mürver Restaurant	Kemankeş Cd. No:57-59, Beyoğlu	2898015	4102470	1	9
+Kikirik Restaurant	Ali Paşa Medresesi Sk. No:1, Beyoğlu	2898118	4102565	1	9
+Pehlivan Restaurant	Fener Yolu Cd. No:6, Karamürsel	2955936	4068665	1	9
+Bridge Restaurant	Nakkaştepe Yolu No:56, Üsküdar	2903555	4103290	1	9
+Nagehan Restaurant	Şht. Serhat Emre Sk. No:35, Üsküdar	2906063	4101692	1	9
+Çamlıca Restaurant	İnönü Sanat Sokağı, İnönü Cd. No:1, Yeşilyurt	3829183	3834792	1	9
+Zarifi Restaurant	Mahallesi, Çukurlu Çeşme Sk. 11/A, Beyoğlu	2898289	4103445	1	9
+Astek Restaurant	Bilezikçi Sk. 13/a, Şişli	2898590	4105146	1	9
+By Flamingo Restaurant	Recep Paşa Cd. No:9, Beyoğlu	2898532	4104010	1	9
+Sahmaran Restaurant	1331. Sk. No:8, Sultangazi	2890033	4109801	1	4
+La Mensa Restaurant	İstanbul Cd. Arcadium Life 2 No:26 T, Eyüpsultan	2888630	4117713	1	9
+Sarıgül Restaurant	No:, Küçükköy Yolu Cd. no 139, Gaziosmanpaşa	2890827	4106666	1	9
+34 Restaurant	Asker Ocağı Cd, Beyoğlu	2898827	4104044	1	9
+Dragon Restaurant	Cumhuriyet Cd. No:50, Şişli	2898950	4104528	1	9
+Zervan Restaurant	Abide-i Hürriyet Cd NO: 150-C, Şişli	2898679	4106638	1	9
+Sabrosa Restaurant	Acısu Sk. 19 Macka, Beşiktaş	2899721	4104234	1	9
+Tuğra Restaurant	Ciragan Palace Kempinski Hotel, Ciragan Caddesi 32, Çiragan Cd, Beşiktaş	2901500	4104358	1	9
+Aqua Restaurant	Çırağan Cd. NO. 28, Beşiktaş	2901259	4104234	1	9
+Mondes Restaurant	Ortaköy, İskele Sk. No:26, Beşiktaş	2902527	4104761	1	9
+Banyan Restaurant	Yıldız Muallim Naci Caddesi &, Salhane Sk. No:3, Beşiktaş	2902508	4104766	1	9
+Şırıltı Restaurant	Pınar Küme Evler 47, Pamukkale	2913712	3774533	1	9
+Kile Restaurant	Sekbanlar Sk. No:77 B-2, Beşiktaş	2902773	4107531	1	9
+Oba Restaurant	Anıt Park karşısı, Osmaniye Cd. No:1, İlkadım	3633640	4128866	1	9
+Kav Restaurant	Cami Arkası Sk. No:13, Sarıyer	2905782	4116872	1	9
+Korukent Restaurant	Konya	3232276	3776607	1	4
+Hazbahçe Restaurant	Hatip Cd. No:304, Meram	3243301	3781258	1	9
+Harbiye Restaurant	738 Sokak 2/A, Tepebaşı	3049923	3978268	1	9
+Sifa Restaurant	Mevlana Cd. No : 69/A, Karatay	3250257	3787131	1	9
+Alis Restaurant	Uşak, Türkiye	2938793	3867068	1	9
+Sikago Restaurant	Cumhuriyet Cd. No:127/A, Çivril	2973583	3829229	1	9
+Noon Restaurant	İsmet İnönü-1 Blv no:102, Tepebaşı	3050733	3978254	1	9
+Teho Restaurant	Hoşnudiye Mahallesi. Vural Sk, Barlar Sokağı No:9/1, Tepebaşı	3051640	3977816	1	9
+GAGA Restaurant	Özleyiş Sk. No:1, Odunpazarı	3048046	3975657	1	9
+Çağlar Restaurant	Haymana Yolu Blv. no: 127, Gölbaşı	3279134	3978755	1	9
+Asya Restaurant	Ramazanoğlu Cd. No:20, Seyhan	3531942	3699803	1	9
+Lila Restaurant	Eski, Göreme Cd. No:1, Nevşehir	3480679	3863343	1	9
+Piraye Restaurant	9/D, Süleyman Demirel Blv, Çukurova	3529489	3705229	1	9
+Livane Restaurant	841. Sk. 8/1, Çankaya	3281654	3986296	1	4
+Suslu Restaurant	Süslü Sk. No:2, Çankaya	3283604	3993163	1	9
+Ruhe Restaurant	Nenehatun Cd No:123 D:A, Çankaya	3286895	3989324	1	9
+Karaüzüm Restaurant	Nenehatun Cd no:75, Çankaya	3286845	3989779	1	9
+Arafta Restaurant	Abay Kunanbay Cd. No:4/1, Çankaya	3286083	3990369	1	9
+Sepetçioğlu Restaurant	Bursa Yolu 6. Km, Yalova	2927040	4060359	1	9
+Barbayani Restaurant	Ayyıldız Cd. No:35, Adalar	2910034	4087807	1	9
+Lunapark Restaurant	Nizam Mahallesi, Birlik Meydanı No1 Büyükada, Adalar	2912033	4085754	1	9
+Milto Restaurant	Gülistan Cd. No:16, Adalar	2912932	4087509	1	9
+Milano Restaurant	Gülistan Cd. No:95A, Adalar	2912959	4087497	1	9
+Vesta Restaurant	Kordonboyu Mahallesi Turgut Özal Bulvarı No:57 Dragos, Nehir Sk, Kartal	2917130	4089350	1	9
+Adli Restaurant	Şehitler Cd. No:33 No:33, Tuzla	2931344	4081734	1	9
+Lipa Restaurant	Mimar Sinan Cd. No:25, Pendik	2922415	4088681	1	9
+Niki Restaurant	Hafta Sk. No:16, Çankaya	3287196	3989629	1	9
+Trilye Restaurant	Kuleli Sokağı No: 32, Çankaya	3287206	3989406	1	9
+Hatay Restaurant	Bağdat Cad. No:526, Kadıköy	2909366	4095396	1	9
+Pescheria Restaurant	İskele Cd. No:2, Sarıyer	2907576	4118334	1	9
+L'Olivetto Restaurant	Ataşehir Blv	2911589	4099240	1	9
+Yedigül Restaurant	Macar Tabya Cd. 6 A, Beykoz	2908861	4117343	1	9
+Efendi Restaurant	Yalı mahallesi Atatürk bulvarı No:80 GİRESUN	3831084	4092786	1	9
+Madalyalı Restaurant	Ferhatpaşa Yolu Sk. No:133, Ataşehir	2917822	4097711	1	9
+Acar Restaurant	Bilecik- Bozüyük yolu 7. km	2999812	4010191	1	9
+Leonardo Restaurant	Cumhuriyet Cd. No:1, Beykoz	2921200	4111030	1	9
+Digma Restaurant	Bozhane Yolu Sok. No:9, Beykoz	2927830	4113369	1	9
+İskandil Restaurant	Fener Cd. No:11, Şile	2961558	4117791	1	9
+Soğuksu Restaurant	Piknik Sk, Başiskele	2992346	4066666	1	9
+Menzara Restaurant	Çiçekli Sk No:10, Sapanca	3022748	4068291	1	9
+Alasara Restaurant	Kayalar Memduhiye Mahallesi No:188, Erenler	3046945	4067876	1	9
+Tekem Restaurant	Şht. Yzb. Yusuf Ziya Ertem Cd. No:13, Ayaş	3233227	4001906	1	9
+Bitur Restaurant	İzzet Baysal Cd. No:97/6, Bolu	3160801	4073317	1	9
+Mercani Restaurant	Özek Sk. No:3, Bolu	3160510	4073085	1	9
+Süslübahçe Restaurant	Erge Sk. No:1, Çekmeköy	2918428	4101648	2	9
+Celebi Restaurant	Esenboğa Havalimanı Yolu 22. Km, Akyurt	3296578	4007910	1	9
+Iscimen Restaurant	SAMSUN AMASYA KARAYOLU 8.KM	3577863	4072891	1	9
+Kilimli Restaurant	Büyükbucaklı Mevkii Kilimli Koyu, Şile	2987215	4114177	1	9
+Kare Restaurant	Adnan Menderes Blv. No:8/1, İzmit	2995952	4076414	1	9
+DOSB Restaurant	Organize Sanayi Bölgesi 6.Cadde, Düzce	3113439	4078382	1	9
+Kamelya Restaurant	No:, Atatürk Cd. No:1, Akçakoca	3112691	4108986	1	9
+Tuzcuhan Restaurant	Akpınar sokak no:2, Safranbolu	3269319	4124323	1	9
+Taşev Restaurant	Hıdırlık Ykş. Sk. No:14, Safranbolu	3269450	4124380		9
+Destina Restaurant	Arsuz	3592001	3643532	1	4
+Kule Restaurant	4445. Sok No: 1, Defne	3612898	3613322	1	9
+Ramses Restaurant	3021. Sk. 59/A, Atakum	3625099	4134721	1	4
+Müdavim Restaurant	Adnan Menderes Blv. No:135, Atakum	3624431	4135125	1	9
+Restaurant Hut	Adnan Menderes Blv. No:9, Atakum	3625849	4134340	1	9
+Galya Restaurant	202. Sokak 6, Atakum	3629365	4133048	1	9
+Gümüşhan Restaurant	Yamaçtepe Mah. Doktor Mustafa Bey Cad. Kapı No:1 Kahramanmaraş Baro, Onikişubat	3684056	3759828	1	9
+Pirhan Restaurant	Meydan Cd. No:16/A, Tokat	3655331	4031762	1	9
+Taşsaray Restaurant	147. Sk. No:10, Haliliye	3880017	3715894	3	4
+Sando Restaurant	Kızıltepe	4053883	3719102	1	4
+Goşt Restaurant	YENİKENT MAH. MARDİN CAD. ANKA İŞ OFİS MERKEZİ, Kızıltepe	4063154	3723206	1	9
+Eksisu Restaurant	Ekşisu Mesire Alanı Park İç Yolu, Erzincan	3961616	3973430	1	9
+Çorbahane Restaurant	Atatürk Blv. No:378 / A, Altınordu	3790536	4097627	1	9
+Lazvegaz Restaurant	yıldızlı merkez km.evl no:30 iç kapı no:1, Akçaabat	3962664	4100214	1	9
+Suvva Restaurant	Ortahisar	3964983	4099237	1	4
+Sultan's Restaurant	Devlet Karayolu Cd No.29, Yomra	3983810	4096608	1	9
+Serender Restaurant	Şaircan Sk. No:16, Giresun	3838588	4091802	1	9
+Ferdi Baba Restaurant	1016. Sk. No:2/22, Çeşme	2630099	3831999	1	4
+Günay Restaurant Çeşme	5232 Son No:1, Çeşme	2638350	3831224		9
+2Kapı Restaurant and Lounge	12012. Sk. No:7, Çeşme	2637357	3828215	1	4
+Ayasaranda İmren Restaurant	3014. Sk. No:81, Çeşme	2629598	3833244	1	4
+Denizaltı Cafe & Restaurant	İskele Tanju Okan Parkı No:56, Urla	2676848	3836522	2	9
+Kokina Restaurant Gökçeada	Kadri Üçok Cd. No:22, Gökçeada	2590420	4019296	1	9
+Saklıgöl Restaurant ve Cafe	Küçükköy Mahallesi Yonca 1 Mevki, No:11, Ayvalık	2667601	3927285	1	9
+Cunda Körfez Restaurant	Namık Kemal Mahallesi Belediye Blk. No 17 Cunda / Ayvalık	2665802	3933249	1	9
+Cunda Deniz Restaurant	Ayvalık	2665827	3933172	1	4
+Munzur Talay Restaurant	hürriyet mahallesi odunluk iskelesi, Ezine	2615729	3978251	1	9
+Mavi Boncuk Restaurant	Mavikent Sitesi, Kumluca	3031406	3630652	1	9
+Müdavim Bistro Restaurant	Hakim Çağlar Işık Cd. No:2, Edirne	2657081	4166177	1	9
+Rafet Baba Restaurant	Çiftlik Koyu Mevki, Marmaris	2823718	3671655	1	9
+Ali Usta Restaurant	228. Sk. no:6A, Marmaris	2825956	3684716	1	4
+Şahin Tepesi Restaurant	Acıpayam Asfaltı Üzeri 10. Km, Pamukkale	2916813	3772994	1	9
+Delikyol Deniz Restaurant	Turgutköy Köyü 7. Sok No:158, Marmaris	2813016	3672617	1	9
+Denizkızı Restaurant Pansiyon	CUMHURİYET KÜME EVLERİ NO331/1A, Marmaris	2809537	3664380	1	9
+Yalıbaşı Yasemin Restaurant	Marmaris	2809554	3664427	1	4
+Manzara Restaurant Söğüt	Unnamed Road, Marmaris	2809826	3665402	1	9
+Esinti Söğüt Restaurant	Söğüt Mah. Cumhuriyet Sok. 105/A Söğüt Köyü Sahili, Marmaris	2809535	3664595	1	9
+Marina Restaurant Cafe	Cumhuriyet Meydanı, Kaş	2964142	3619936	1	9
+Bi Lokma Restaurant	Uğur Mumcu Cd. No:21, Kaş	2963679	3620208	1	9
+Sedir Restaurant Konyaaltı	Atatürk Blv. 66/A, Konyaaltı	3064422	3687626	1	9
+Zoi Fish Restaurant	FOÇA MAH 1085 SOK, Barış Manço Blv. No:19, Fethiye	2910696	3666569	1	9
+Barracuda Restaurant Hisaronu	Fethiye Cad, 127. Sk. No:2	2914077	3656949	1	9
+Dragonaro Chinese Restaurant	193. Sk. No:5, Fethiye	2913449	3657313	1	4
+Mozaik Bahçe Restaurant	91. Sk. 2/A, Fethiye	2911141	3662172	1	4
+Chef Alaaddin Restaurant	Sadi Pekin Cd. No:4, Fethiye	2911899	3663099	1	9
+Kalamaki Restaurant ve Bar	Hasan Altan Cd No47/A, Kaş	2941580	3626307	1	9
+Sunset restaurant kalkan	kalkan, Atatürk Cd. no 19, Kaş	2941573	3626226	1	9
+The Leaves Terrace Restaurant	Hasan Altan Cd No: 61/A, Kaş	2941542	3626265	1	9
+Village Cafe&Restaurant	Kaş	2942707	3631490	1	4
+Kas Marin Restaurant	Andifli Mah. Bucak Denizi Acısu Mevki Fener Yanı No 60, Kaş	2961530	3620805	4	9
+Kumas Balikcilik Restaurant	Toroslar Cd. City Life-1 Sitesi, Konyaaltı	3063189	3688348	1	9
+Basoglu Balik Restaurant	Atatürk Blv. 126/A, Konyaaltı	3063583	3686678	1	9
+Saide Cafe & Restaurant	Sahil, Deniz Cd. No:150, Kumluca	3046700	3629944	1	9
+Ceneviz Hotel ve Restaurant	Sahil Cd, Kumluca	3046627	3630111	4	9
+Balamir Cafe & Restaurant	Molla Musa Cd. No:26/1, Kemer	3055995	3673563	1	9
+Qualista Restaurant Marina	Yalı Cd. 5/A, Kemer	3057092	3659944	1	9
+Çıralı Bellerofon Restaurant	Çıralı Sk No:405, Kemer	3048207	3641542	1	9
+NEMO Restaurant & Lounge	Atatürk_3 Cad No:1/11, Serik	3100393	3687653	1	9
+Asil Restaurant Antalya	Atatürk Cd. 515-1, Serik	3100452	3687670	1	9
+Hasan Antalya Restaurant	20. Sokak Zincirli Han İçi numara 10, Muratpaşa	3070534	3688745	1	9
+Marco Terrace Restaurant	Hıdırlık Sk. No:54, Muratpaşa	3070390	3688152	1	9
+Sedir Restaurant Lara	Falez Cd. No:3, Muratpaşa	3075548	3685279	1	9
+Bella Vita Restaurant	Lara Cd. 315/1, Muratpaşa	3077412	3684901	1	9
+İncekum Kır Restaurant	İncekum Mevki, Alanya / Antalya	3175553	3662614	1	9
+Teras Cafe ve Restaurant	Bektaş Cd. no:47, Alanya	3200859	3656028	1	9
+Park Orman Restaurant	Dönme Mevkii Gedevet Yaylası, Alanya	3205700	3664013	1	9
+Green Beach Restaurant	Güzelyalı Cd. No:33, Alanya	3198274	3654744	1	9
+Old House Restaurant	Utangaç Sk. No:23, Fatih	2897939	4100611	1	9
+Le Chevy Restaurant	Damlataş Cd. No:76, Alanya	3198945	3654368	1	9
+Şehzade Cafe Restaurant	Cerrah Paşa Mahallesi HEKİMOĞLU ALİPAŞA, Park İçi Yolu NO:121, Fatih	2893375	4100581	2	9
+Yengeç Cafe&Restaurant	112_1 sokak No:14/A, Silifke	3393116	3637695	1	9
+Villa Okan Restaurant	Bostancıpınarı Cd. No:28, Alanya	3199761	3654360	1	9
+Bumbabalık Restaurant ve Bistro	Rıhtım Cd. 11/C, Alanya	3199859	3653700	2	9
+Konak Cafe ve Restaurant	Alanya	3199731	3653488	3	4
+Öztürk Kolcuoğlu Restaurant	Kaleyolu Cd. No:74, Alanya	3199595	3653931	1	9
+Yönet Bamse Restaurant	Rıhtım Cd. No:8, Alanya	3200017	3654136	1	9
+Narlıkuyu Cakıl Restaurant	"Cennet Cehennem yolu, Narlîkuyu", Silifke	3410542	3644762	1	9
+Şefin Yeri Restaurant	Ahmet Tokuş Blv. 107/A, Alanya	3201391	3654372	1	9
+Kiyi Balik Restaurant	Milli Park Cd. No:228, Kuşadası	2721454	3771227	1	9
+Kavaklıdere Restaurant Alkolsüz	Yavuzlar Sokak No:31, Erdemli	3437099	3670553	1	9
+Eiffel Cafe Restaurant	Polis Evi yanında, Çeşmeli Mahallesi, Milli Egemenlik Caddesi, Erdemli	3443930	3667969	1	9
+Olta Balık Restaurant	Akdeniz mahallesi 39660 sokak No:9DA, Mezitli	3450551	3672485	1	9
+Olta Balık Restaurant	İnişdibi Cd. No:46, Ula	2833596	3705604	1	9
+Olta Balık Restaurant	Hüseyin Tufan Sk, Silivri	2824363	4107045	1	9
+Pura Vida Restaurant	Barbaros Cd. No:189, Alanya	3210899	3647693	1	9
+EDE CAFE & Restaurant	Çopurlu, Toroslar	3457987	3686017	1	9
+Nefes Cafe Restaurant	Orman Parkı, Feshane Cd. No:3, Sancaktepe	2921881	4097548	3	9
+Deniz Yıldızı Restaurant	No:9, Kara Sk, Üsküdar	2905233	4105051	1	9
+Mersin Hatay restaurant	Adnan Menderes Blv. Dağıstan II Apartmanı 64/B, Yenişehir	3459144	3677953	1	9
+Iskele Marin Restaurant	mersin marina, Yenişehir	3457130	3677159	1	9
+Elia Restaurant Lounge	Side Mahallesi Nar Sokak 15/4, Manavgat	3138602	3676541	1	9
+Surf Bar restaurant	Sarmaşık Sk. No:18, Manavgat	3139337	3677359		9
+Küçükoğlu Restaurant side	Side Bulvari No:53 D:B, Manavgat	3139529	3678597	1	9
+Dersu Side Restaurant	Side Bulvari No: 63/A, Manavgat	3139756	3678671	1	9
+Manavgat Oba Restaurant	Demokrasi Blv, Manavgat	3143702	3677905	1	9
+Karina Balık Restaurant	Erol Kaya Cd No:193/A, Pendik	2923830	4087731	1	9
+Meba Balık Restaurant	Siteler Mahallesi, Mithatpaşa Cd. No:2 No:188, Güzelbahçe	2686520	3837370	1	9
+Simge Balık restaurant	Mithatpaşa Cd. No:156, Güzelbahçe	2688740	3837743	1	9
+Times Restaurant İzmir	Yıldırım Kemal Cd. No: 11/2, Narlıdere	2699602	3840013	1	9

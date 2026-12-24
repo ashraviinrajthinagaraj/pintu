@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_52_77 3_53_77 3_57_82 3_53_76 3_58_81 3_63_73 3_62_82 3_64_83 3_52_79 3_52_80 3_58_78 3_57_80 3_53_83 3_57_81 3_54_74 3_58_82 3_65_79 3_71_77 3_67_81 3_60_81 3_73_75 3_74_74 3_82_75 3_64_73 3_54_76 3_53_79 3_56_82 3_70_73 3_68_78 3_62_81 3_78_82 3_69_73 3_58_80 3_59_81 3_82_79 3_61_73 3_54_77 3_60_75 3_75_81 3_53_82 3_69_77 3_72_82 3_78_77 3_80_75 3_79_81 3_82_77 3_59_72 3_67_72 3_55_79 3_58_75 3_70_77 3_59_80 3_78_79 3_76_81 3_55_80 3_55_82 3_61_77 3_72_73 3_54_75 3_74_79 3_53_78 3_71_81 3_80_77 3_54_80 3_76_76 3_68_73 3_72_74 3_77_74 3_62_73 3_61_79 3_70_74 3_55_81 3_73_81 3_63_81 3_64_75 3_61_75 3_65_82 3_81_82 3_79_82 3_56_73 3_54_82 3_55_77 3_81_74 3_51_80 3_56_75 3_65_75 3_55_75 3_55_74 3_52_78 3_52_81 3_73_79 3_54_73 3_55_73 3_57_73 3_59_73 3_58_72 3_58_73 3_60_72 3_60_73 3_68_76 3_65_72 3_64_72 3_66_72 3_65_73 3_69_81 3_74_82 3_68_72 3_66_73 3_66_74 3_75_82 3_60_78 3_71_73 3_71_72 3_68_75 3_54_79 3_54_81 3_74_76 3_68_79 3_54_78 3_60_77 3_73_80 3_55_76 3_55_78 3_56_74 3_59_78 3_56_76 3_57_76 3_57_77 3_56_78 3_56_77 3_57_78 3_56_79 3_56_80 3_57_74 3_57_75 3_61_81 3_86_81 3_54_83 3_63_78 3_55_83 3_56_83 3_58_74 3_61_74 3_63_75 3_62_74 3_63_74 3_83_79 3_83_81 3_80_80 3_62_76 3_59_75 3_64_74 3_58_76 3_58_77 3_60_76 3_59_79 3_58_79 3_60_79 3_62_77 3_65_76 3_61_78 3_62_78 3_63_76 3_64_76 3_64_79 3_64_78 3_69_74 3_68_74 3_67_75 3_67_76 3_69_75 3_70_75 3_70_76 3_71_76 3_71_74 3_67_77 3_66_79 3_67_78 3_69_78 3_70_78 3_70_82 3_80_81 3_71_78 3_69_80 3_67_79 3_70_84 3_63_82 3_59_82 3_60_80 3_65_80 3_61_80 3_63_80 3_64_81 3_62_80 3_65_81 3_66_80 3_67_80 3_66_81 3_68_81 3_60_82 3_61_82 3_64_82 3_66_82 3_68_82 3_67_82 3_72_72 3_70_81 3_76_75 3_73_72 3_73_73 3_74_73 3_71_75 3_71_80 3_72_80 3_72_81 3_72_79 3_72_76 3_72_75 3_72_78 3_71_83 3_72_83 3_73_74 3_73_78 3_73_82 3_74_81 3_73_76 3_74_80 3_75_73 3_75_74 3_76_74 3_75_75 3_74_78 3_76_78 3_77_76 3_77_75 3_78_75 3_79_74 3_80_73 3_78_73 3_80_74 3_78_74 3_79_75 3_78_78 3_79_78 3_79_79 3_81_75 3_79_77 3_80_76 3_82_74 3_75_80 3_76_80 3_65_83 3_66_83 3_68_83 3_69_83 3_69_82 3_70_83 3_71_82 3_81_77 3_80_78 3_81_78 3_77_81 3_78_81 3_77_80 3_78_80 3_79_80 3_77_82 3_80_79 3_81_81 3_82_82 3_82_81 3_81_80 3_82_76 3_83_77 3_82_78 3_84_75 3_84_76 3_84_77 3_84_74 3_85_80 3_85_78 3_86_77 3_86_78 3_86_79 3_86_80 3_88_79 3_87_77 3_86_75 3_86_76 3_84_81 3_85_81 3_83_82 3_84_82 3_87_76 3_87_75 3_88_74 3_85_82 3_86_82 3_87_81
+Kale	Talatpaşa Caddesi Hacılar Ezanı Mevki, Edirne	2658324	4165827	33	9
+Kale	Abay Cd. No:76 34020, Zeytinburnu	2890024	4098211	33	9
+Kalimera	871. Sk. No:10, Konak	2713241	3842157	1	4
+Kalamissia	Fener Kalamış Cd. No:59 D:1a, Kadıköy	2904242	4097449		9
+Kalekent	Anadolu Caddesi 22, Beylikdüzü	2863427	4100267	4	9
+Kalabalık By Stathis	Balıkhane Sk. No:10, Gelibolu	2667157	4040525	1	9
+Kale Restaurant	FATİH MAHALLESİ BARBAROS CAD. NO:42/1 KALEKÖY MERKEZ, Gökçeada	2589497	4023188	1	9
+Kalevera Hotel	28. Sk. No:5, Edirne	2657512	4166676	4	4
+Kalamar Hotel	Yalıboyu mah, Akdeniz Cd. No:51, Kaş	2939969	3626211	4	9
+Kalamar Balık	Lara Cd. No: 323/1, Muratpaşa	3077629	3684990	1	9
+Kale Market	Atatürk Cd. No: 312, Rize	4051496	4102632	17	9
+Black kaleiçi	129. Sk. No:9, Seferihisar	2678647	3819382		4
+Kalamış Meyhanesi	1484. Sk. 15/a, Konak	2714419	3843773	1	4
+Kalamare Restaurant	Sanat Okulu Cd. No:9, Bodrum	2743445	3703397	1	9
+Salon Kalamış	Fener Kalamış Cd. 91/A, Kadıköy	2903828	4097016		9
+Kalpazankaya Restaurant	Kalpazankaya Yolu Sok. No:42 Burgazada, Adalar	2905369	4087831	1	9
+Kale Otel	Kalecik Cd. No:61, Sarıyer	2903555	4124804	4	9
+Kalbur Balık	Oran, Oran Çarşı Merkezi, Rafet Canıtez Cd. no:23/24 C3 blok, Çankaya	3282179	3984898	1	9
+Kalender Zebra	Farabi Sk. 32/A, Çankaya	3285727	3989668	1	9
+Kaliruha Ocakbaşı	Bestekar Cd 86/A, Çankaya	3285991	3990645	1	9
+KALE Restoran	uğurlu mah. hasan uğurlu barajı yanı, Ayvacık	3664474	4094063	1	9
+Kastamonu Kalesi	Atabeygazi Mh, Kastamonu	3376973	4137471	32	9
+Kalkandere Belediyesi	Kalkandere	4044239	4092840		4
+Kalevium AVM	Menderes Blv, Rize	4050892	4103545	19	9
+Acıktım Izgara Kalkan	Akasya Sk. No:5	2941138	3627309	1	9
+Kalamaki Restaurant ve Bar	Hasan Altan Cd No47/A, Kaş	2941580	3626307	1	9
+Sunset restaurant kalkan	kalkan, Atatürk Cd. no 19, Kaş	2941573	3626226	1	9
+Mini Bar Kalkan	Mustafa Kocakaya Cd, Kaş	2941515	3626475		9
+Likya Residence Kalkan	Kalkan Likya Bay Hotel, Kalkan Akdeniz Cad, Sümbül Sk. No:1, Kaş	2940788	3626374	4	9
+Kalkan Regency Hotel	Gonca Sk. 2/6, Kaş	2940654	3626369	4	9
+Karaf Bistro Kaleiçi	Selvi Hanim Konagi, Kılınçarslan Mahallesi 2, Sakarya Sk. No:14, Muratpaşa	3070617	3688213		9
+Kaleiçi Meyhanesi Alanya	İskele Cd. No:80, Alanya	3199809	3653791	1	9
+Adaaltı Restaurant Kalabak	Şht. Kemal Cd. No:50, Urla	2681669	3836227	1	9
+Halkbank Kale Şubesi	İstiklal 1 Bulv No: 16, Kale	2884455	3744152	12	9
+Kalamış Paysage Restaurant	Yat Limanı içi, Münir Nurettin Selçuk Cd, Kadıköy	2903608	4097411	1	9
+Kalikratya Balık Restaurant	İskele Cd. No:31, Büyükçekmece	2856234	4101669	1	9
+Kale Outlet Center	Adnan Kahveci Blv. No:89, Güngören	2887824	4101559	19	9
+Kalem Vakfı Okulları	Demet Sk. No:7, Üsküdar	2907103	4102738	11	9
+Tarihi Kalkanoglu Pilavcisi	Ayhan Işık Sk. 16/A, Beyoğlu	2898024	4103411	1	9
+Kalisas Night Club	Halaskargazi Cd. No:55/A, Şişli	2898744	4105049		9
+Turk Kalp Vakfı	19 Mayıs Caddesi 8, Şişli	2899244	4105893	5	9
+Kalender Tepe Restaurant	Atadan Sk. 1/3, Sarıyer	2905688	4113039	1	9
+Kaleiçi Balık Barida	Süleyman Demirel Cd. No:81, Isparta	3054683	3778011	1	9
+Kalenderoğlu Kebap Bağlıca	Bağlıca Blv. No:40/A, Etimesgut	3265122	3989764	1	9
+Kale Konak Cappadocia	Kale Sk. No:9, Nevşehir	3480566	3862980	4	9
+Deniz Kalbi Restaurant	Batı, Sahil Blv. L iskelesi, İstanbul	2923935	4086803	1	9
+Kalispera Ege Restaurant	Kuleli Sokağı no:28b, Çankaya	3287226	3989500	1	9
+Kalbur Et Kebap	Şerifali Mahallesi Turcan Caddesi, Atabek Sk. No:25, Ümraniye	2914314	4099990	1	9
+Tarihi Kalkanoğlu Pilavı	Tophane Cami Sk. No:3, Ortahisar	3972112	4100816	1	9
+Domino's Pizza Kalkınma	Milli Egemenlik Cd. No:16/B, Ortahisar	3975964	4099812	1	9
+Kale Cafe ve Restaurant	Şht. Hulusi Aytekin Cd. No:13, Kars	4309022	4060939	1	9
+Yapı Kredi Kalkan Subesi	Şehitler Cd. No:43, Kaş	2941394	3626612	12	9
+39 Kalamiş Marina Hotel	Münir Nurettin Selçuk Cd. No:28-30, Kadıköy	2904119	4097587	4	9
+Mita Kalip ve Dokum Sanayi A.S.	Deniz Aktaş Cd. No:17, Beylikdüzü	2863391	4098771		9
+Kızılhisar Kalesi Dinlenme Tesisleri	Denizli Muğla Yolu, Serinhisar	2927980	3756670	4	9
+Efe İskele Kalıp Sistemleri	Kibar Sokak 5, Tuzla	2936597	4090799	33	9
+Kalipso Park Butik Otel	Maşuklu Mahallesi, Ataturk Caddesi, Vali Utku Acun Parkı No:14, Antakya	3618315	3622387	4	9
+Orta Karadeniz Kalkınma Ajansı	Yaşar Doğu Cd. No: 62, Tekkeköy	3643340	4124103		9
+True Blue Boutique Hotel Kalkan	Begonvil Sk. No:25, Kaş	2939920	3626425	4	9
+Michelin - Kalmaz Rot Balans Euromaster	15 Cumhuriyet Mah. Eski Sanayi Sitesi 680. Sok. No:, Antalya	3069342	3690549	28	9
+Kaledent Oral and Dental Health Clinic	Anadolu Cd. 24/1, Beylikdüzü	2863333	4100315	6	9
+KVC Acil (Kalp ve Damar Cerrahisi)	Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesi Kalp Merkezi, Yıldırım	2912954	4018434	5	9
+Sancaktepe İlçe Emniyet Müdürlüğü Kalekol	Kaymakam Dursun Ali Şahin Parkı İçi Yolu, Sancaktepe	2921527	4100930		9
+GAP Bölge Kalkınma İdaresi Başkanlığı	Doğukent Mah. 104. Cad, 1155. Sk. No: 2, Karaköprü	3881113	3720065		9
+Wyndham Grand Istanbul Kalamis Marina Hotel	Fener Kalamış Cd. No:38, Kadıköy	2904148	4097728	4	9
+Kale	Timurhan Caddesi 3, Bodrum	2739929	3705631	2	9
+Kale	Cendere Caddesi 50, Kağıthane	2898422	4109333	33	9
+Kale	Büyükdere Cad. Kale Seramik Binası, Levent, Beşiktaş, Kağıthane	2901203	4108175	33	9
+Kale	Atisan Demirciler Sitesi 1571. Cad. D:7, Ostim, Yenimahalle	3275161	3995806	33	9
+Kale	Kızılırmak Caddesi 16A, Melikgazi	3550204	3872187	33	9
+Kale	Alemdağ Cd No 564, Ümraniye	2913167	4101888	33	9
+Kale	Şile Yolu Caddesi 46, Çekmeköy	2924491	4102684	33	9
+Kale	Şht. Selim Çelikel Sk. No:16 Sitesi Db Blok, Çankırı	3362710	4059987	33	9
+Kale	Çark Caddesi 280A, Serdivan	3036855	4077282	33	9
+Kale	Doğu Çevre Yolu Bulvarı 43, Dulkadiroğlu	3693136	3756629	33	9
+Kale	Mareşal Fevzi Çakmak Bulvarı 36A, Şehitkamil	3736244	3706562	33	9
+Kale	Ahmet Necdet Sezer Bulvarı 100, Batman	4111911	3790636	33	9
+Kaleroom	İnönü Cd. No.37, Edirne	2654908	4167451	4	9
+Kalinka	Sofyalı Sk. No:2, Beyoğlu	2897456	4102981	1	9
+Kalamare	Mithatpaşa Caddesi 20, Güzelbahçe	2691216	3838127	1	9
+Kalyon	Cumhuriyet Blv No:219/A, Konak	2714066	3843528		9
+KALEMAK	Ulubatlı Hasan Bulvarı 99, Osmangazi	2907140	4019453	33	9
+Kalabalık	Oran Rafet Canıtez Caddesi, Çarşı Merkerzi No:20, Çankaya	3282115	3984904	1	9
+Kalekim	Firuzköy Blv. No:188, Avcılar	2870263	4100938		9
+Kalepark	Amasya kalesi, Kolbaşı Sk. No:39/A	3582749	4065777	1	9
+Kumrucu Kale	Kemalpaşa Cd, Çeşme	2637585	3828485	1	9
+Kal Urla	2112. Sk. No:9, Urla	2676965	3836494		4
+Numan Kaleli AS	İzmir Yolu Cd No: 435/C, Nilüfer	2888760	4021568	33	9
+Kalif Hotel	Hürriyet Caddesi 19, Ayvalık	2667314	3926935	4	9
+Çimenlik Kalesi	Merkez, Çanakkale	2639993	4014824	32	9
+Kale Mola	Havuzlar Küme Evler 1/1, Eceabat	2637930	4014702	2	9
+Ola Kala	İlker Motel, Halk Cd. No:14, Ayvalık	2665890	3933247		9
+Kale Pansiyon	İnönü Cd. No:69, Bozcaada	2606825	3983628	4	9
+Kalimera Bar	Terzi Sk, Kaş	2964189	3619980		9
+Kalimera Meyhane	Barış Manço Blv. No:59, Fethiye	2912053	3666235	1	9
+Kalkan Ayapa	Kışla Mevkii, Payam Sk. No:18, Kaş	2941510	3624863	4	9
+Happy Kalkan	Akdeniz Caddesi Palmiye Sokak 35-41, Kaş	2940000	3626304	4	9
+Kalender Meyhane	Atatürk Bulvarı 160, Konyaaltı	3062958	3686272	1	9
+Kalispera Hotel	569. Sk. no:10, Muratpaşa	3070310	3689510	4	4
+Kiana Kaleici	Zeytin Gç, Muratpaşa	3070414	3688174	4	9
+Kaleiçi Kumrucusu	Zafer Sokak, Kaleiçi No:1, Muratpaşa	3070583	3688396	3	9
+Kaleiçi Kebapçısı	Kazım Özalp Cd. No:1, Muratpaşa	3070563	3688740	1	9
+Kalay Optik	Atatürk Blv. Kemal Gülen Apt No:92/B, Alanya	3199007	3654609	33	9
+Kale Garden	351. Sk. No:105/A, Gaziemir	2713582	3835384	32	4
+Güvercinada Kalesi	Kuşadası	2724764	3786366	32	4
+Hotel Kalehan	Atatürk Cd. No:98, Selçuk	2737136	3795476	4	9
+Kallinos Kafe	1045. Sk. No:6, Selçuk	2736851	3795080	2	4
+Kale Izmir	Gazi Osman Paşa Blv. No:1, Konak	2713594	3842701	33	9
+Chateau Kalpak	Esen Sokak 4, Şarköy	2705525	4065360		9
+Kale Manzara	Zeytinlik Mh. Kaleler Mevkii Karabiga	2731648	4040936	1	9
+Kalamar Hamsinoz	Cumhuriyet Mahallesi, 27. Sk. No:6 Kat:4, Efeler	2784468	3784822	1	9
+Kaledo Baklava	13 Eylül Cd, Soma	2760508	3918282	33	9
+Kalyan Lounge	Rauf Orbay Cd. 2/1, Bakırköy	2885676	4097542		9
+Kale Belediyesi	Atatürk Cd. No:19 D:15, Kale	2884465	3744169		9
+Kalemdar Külliyesi	2. Çınar Cd. No:33, Osmangazi	2901064	4025856	8	9
+Misi Kalesi	Misi Cd, Nilüfer	2897142	4017631	2	9
+Kalamış Sitesi	Başakşehir 5 Etap	2880630	4109777	4	9
+kalyan cafe	Fatih Cd. No:123, Arnavutköy	2873901	4118617	2	9
+Akyüz Kalıp	Maltepe Mah. Davutpaşa Cad, Çiftehavuzlar Sk. Mutlu Aksu Sanayi, Zeytinburnu	2890615	4102736		9
+Kalite Jewellery	Nuru Osmaniye Cd. No:38, Fatih	2897332	4101025	33	9
+Kalem Restaurant	İstanbul fatih, Klodfarer Cd. No:2	2897313	4100616	1	9
+Kale Han	Perşembe Pazarı Cd, Beyoğlu	2897123	4102274		9
+Kalkedon Hostel	İskele Sk. No:86, Kadıköy	2902963	4099640	4	9
+Fatel Kalamış	Itridede Sokak 24A, Kadıköy	2903917	4098271	1	9
+Kalenderoğlu Köfte	Keçeci Piri Mah Müverrih Ali Cad Uğur Sok.2 Dörtyol, Okmeydanı, Beyoğlu	2895814	4104362	1	9
+Kale Seyahat	Büyük İstanbul Otogarı Peron: 139-140, Bayrampaşa	2889337	4103948		9
+Kalyon Kültür	Şair Nigar Sokak 20, Şişli	2899082	4105233	21	9
+Kale Otel	Kazancılar Sk. no:22, Giresun	3838649	4091855	4	9
+Kale Mobilya	Halk Cd. 19/A, Pamukkale	2908953	3778392	33	9
+Kaldırım Cafe	Sultan Cem Cd. No:14, Selçuklu	3248484	3787149	2	9
+Kale Psikoteknik	Abdurrahman Paşa Cd. No:13 Kat:1, Kütahya	2998038	3941738	10	9
+Kale İlkokulu	523. Sk. No:10, Karaman	3320305	3718162	10	4
+Kaleli Metal	Ankara Yolu Cd. No:15, Bor	3454992	3787029		9
+Kalıpçızade Konağı	Gürbüz Sk. No:14, Altındağ	3286522	3993530	1	9
+Ocak Kalip	Gebze Organize Sanayi Bölgesi 700. Sokak No:706/1 P.K	2942587	4085179	1	9
+Kalyon Garage	Sena Sk. No: 55, Pendik	2929298	4092085		9
+Kalender Piknik	Gerede	3232558	4066409	1	4
+Anka Kalibrasyon	Melih Gökçek Bulvarı 1476. Sok. İvedik İş Merkezi No:8 / 7, Yenimahalle	3274332	3999129		9
+Kalaba Lisesi	Fatih Caddesi 24, Keçiören	3286618	3997443	10	9
+Kalemli At Çiftliği	Mevlâna Mahallesi 17088 Sokak No:40, Osmaniye	3626963	3709439		9
+Kalemli At Çiftliği	Mevlâna Mahallesi 17088 Sokak No:40, Osmaniye	3627422	3709978		9
+Kaleoğlu Mağarası	Gümrük Cd. No:4, Şehitkamil	3738494	3706400	2	9
+Kaleşah İlkokulu	Kaleşah Mh. İsmet İnönü Cd. Pk:74300 Amasra/bartın	3239305	4173627	10	9
+Birecik Kalesi	Cumhuriye Mah, Birecik	3797902	3703110		9
+Gerger Kalesi	Oymaklı Köyü Gerger	3901777	3795259	1	9
+Andoz Kalesi	Yağlıdere - Espiye Yol	3869193	4093962		9
+Kalıntaş Gold	düz köy yolu üzeri kayalar fırını karsisı, Akçaabat	3958083	4100238		9
+Kalamış Restoran	Ortahisar	3978819	4099215	1	4
+Erzurum Kalesi	Yakutiye	4127718	3990754	21	4
+Kars Kalesi	Kars	4309037	4061351		4
+Güneyli Kal Pansiyon	ipay sit no 19/22, Gelibolu	2670226	4050603	4	9
+Kalanora Resort Hotel	Sütlüce Köyü Altı Kalanora Mevkii, Gelibolu	2662678	4036576	4	9
+Kalinda Inn Otel	5136. Sokak 2, Çeşme	2636234	3830722	4	9
+Kalyon Hotel Çeşme	3452. Sk. No:1, Çeşme	2634848	3831445	4	4
+Hotel Kale Palace	Atatürk Cd. No:54, Gökçeada	2590664	4019451	4	9
+Ada Kale Pansiyon	Kemalyeri Sk, Çanakkale	2640272	4014861	4	9
+Kale Muptela Ocakbasi	17100, Yalı Cd. No:47/2, Çanakkale	2640049	4014910	1	9
+Villa Kale Suites	Büyük Çakıl Caddesi 103, Kaş	2965300	3618986	4	9
+Mehtap Kaleköy Otel	Kekova Yolu, Antalya	2985913	3619000	4	9
+Harbor Lights Kalkan	Harbour, İskele Sk. No:11, Kaş	2941458	3626285	2	9
+Kalkan Han Hotel	Süleyman Yılmaz Cd. No:3, Kaş	2941572	3626404	4	9
+Garanti Kalkan Şubesi	Şehitler Caddesi 6, Kaş	2941315	3626691	12	9
+Kalkan Veteriner Kliniği	Cumhuriyet Cd. No 46, Kaş	2940673	3626529	33	9
+Kalkan Saray Suites	Cumhuriyet Cd. No:47, Kaş	2940749	3626506	4	9
+Kalkan Dive Centre	Kalamar beach, Kaş	2939674	3626305		9
+Balıkçı Meyhanesi Kaleiçi	Hıdırlık Sk. No:17, Muratpaşa	3070454	3688284	1	9
+Pizza V Kaleiçi	Paşa Cami Sk. No:18/A, Muratpaşa	3070639	3688579	1	9
+Kaliye Aspendos Hotel	Serik Cd. No: 176, Manavgat	3121077	3689999	4	9
+Kalabalık Meyhane ve Bistro	Kadınlar Denizi Cd. No:66, Kuşadası	2724419	3784729	1	9
+KALE Kır Düğünü	1368. Sokak 4, Didim	2725734	3737553		9
+Bodrum kalabalık meyhane	Şht. Barış Akay Cd. 30/5, Bodrum	2740154	3704345	1	9
+Kalpakçı Sports Akademi	1. İstasyon Geçidi Sokak 3, Menemen	2707523	3860328	24	9
+Kalabalık Balık Evi	Eskihisar, 1710. Sk. No:12/A, Karşıyaka	2711962	3845577	1	9
+Kalkan Hukuk Bürosu	Şair Eşref Bulv. No: 80, Güneş Apt K: 7, D: 20, Konak	2714512	3843419		9
+Kale Pasta ve Ekmek	297. Sk. no:6, Bornova	2718309	3844276	33	4
+Kalyan Nargile Evi	Süvari Cd. No: 50 / A, Bornova	2721334	3846185	2	9
+Kalami Balık Restaurant	12 Eylül Cd. No:96, Mudanya	2887812	4038174	1	9
+Kale Toki Evleri	Ulu Cami, Muş	4148759	3872996		9
+Kalamış Yelken Kulübü	ŞOK, Fener Kalamış Caddesi 59, Kadıköy	2903334	4097134	24	9
+Divan Brasserie Kalamış	Münir Nurettin Selçuk Cd. No:15, Kadıköy	2904073	4097632	1	9
+5 Masa Kalamis	Fener Kalamış Cd. no:82, Kadıköy	2904217	4097435	1	9
+Trakya Kalkinma Ajansi	Süleymanpaşa	2754636	4097860		4
+Kale Kayabası Koyu	Denizli, Merkezefendi	2903464	3779723		9
+Avcılar Kalkandelen Cami	Turna Sk. No:6, Avcılar	2873081	4097421	8	9
+Kalabalık Şeker Ev	Yalı Sk No 9, Mudanya	2879765	4039305	1	9
+Çocuk Kalbi Anaokulu	Çanakkale Şehitleri Cd. No:33, Büyükçekmece	2859266	4102171	10	9
+Masal Kalesi Anaokulu	2299. Sk No:5A, Esenyurt	2864197	4102367	10	4
+Dilhayat Kalfa Hotel	Tomurcuk Sk. no:1, Fatih	2897668	4100351	4	9
+Denizli Beyaz Kalem	Hüseyin Yılmaz Cd. No:84, Pamukkale	2909449	3774136	10	9
+Beyaz kale hotel	Pamukkale	2912012	3791607	4	4
+Kalender Hane Cami	Ümran Sk. No:10, Karatay	3249840	3788416	8	9
+KalDer Eskişehir Şubesi	Nayman Sokak 1, Tepebaşı	3051553	3977892		9
+Kaliruha Ocakbaşı Oran	Kudüs Cd. No: 1/21-65, Çankaya	3283507	3984867	1	9
+Neru Kalıp Sistemleri	Konya Yolu 26. Km Karaoğlan Mahallesi Karaoğlan Küme Ev, Gölbaşı	3281538	3973729		9
+Kalehöyük Arkeoloji Müzesi	Çağırkan Köyü İç Yolu, Kaman	3378992	3934558	21	9
+Kalori Bursa Şubesi	11 Eylül Blv. NO:228/A, Osmangazi	2908369	4022258		9
+Öncü Kale Seramik	Soğanlik D-100 Kuzey Yanyol No:10, Kartal	2920738	4090808	33	9
+İntek Kalıp İskele	Dr. Zeki Acar Cd. No:8, Gebze	2944201	4078866	1	9
+Kaloni Ayvalık Restaurant	Atatürk Caddesi & Esin Sokak 9/B, Kadıköy	2909135	4098043	1	9
+Kalyoncu Spor Merkezi	Ankara Cd. 45/ D, Gebze	2938844	4080772	24	9
+KALICI KONUTLAR/BOLU	Kılıçarslan Mah. İzzet Baysal Devlet Hastanesi Blv. No:46 000000 BOLU	3157731	4074081	13	9
+Kalaba Sürücü Kursu	Cumhuriyet Caddesi 10, Keçiören	3287052	3997852	10	9
+Kalecik Beyazsaray Gazinosu	Kalecik	3342101	4008884		4
+Kalp ve Aritmi Kliniği	Özel Focus Göz Tıp Merkezi, 402. Sokak No:5, Serdivan	3037892	4076899		9
+Kaleevi Boutique Hotel	Köprübaşı Sokak 2, Şahinbey	3738200	3706646	4	9
+Kale Belediyesi Malatya	Soğukpınar Mah. Mahmut Dursun cad. Malatya Elazığ Yolu 37. Km, Kale	3876863	3841703		9
+Merkez Kale Anaokulu	121. Sk. No:1306, Giresun	3836781	4090583	10	4
+Gerze Kaldı Cafe	Gerze	3520436	4180230	2	4
+Kalender Lokanta ve Kafe	Şehit Onur Fikret Dülger Cad No:14, Ortahisar	3972686	4100475	1	9
+Kalıntaş Düğün Salonu	Düzköy Cd. No:5, Akçaabat	3958749	4100671		9
+Kalyera Balık Restoran	Devlet Sahil Yolu Cd. No:361, Ortahisar	3968635	4100003	1	9
+Kale Balık Lokantası	Dağınıksu Mahallesi, Rize	4062855	4105880	1	9
+Kale'de Cafe Erzurum	rabia ana mahallesi tebriz kapı caddesi 2.vakıf iş hanı, Yakutiye	4127861	3990709	2	9
+Kalem Sürücü Kursu	Defterdarlık Cd. No:22, İpekyolu	4339574	3850513	10	9
+Kale Dondurma - Allaatin Usta	Hürriyet Cd, Çeşme	2630246	3832416	33	9
+Akarsu Kalyopi Butik Otel	Gürsel Sk. No:36, Bozcaada	2606967	3983591	4	9
+Pasaport Pizza Kalkan Şubesi	Kalkan Şehitler Caddesi, Kaş	2941248	3626789	1	9
+Atlantis dondurma waffel kalkan	Mustafa Kocakaya Cd. no:30, Kaş	2941477	3626356	33	9
+Kalkan Beach Park & Hotel	Kışla Cd. 41 - 41/a - 41/b, Kaş	2941428	3624967	1	9
+Kaleiçi Marina Hotel & Restaurant	Mermerli Sokak 4, Muratpaşa	3070410	3688461	1	9
+Kaleici Steak Gastro Bar	Hesapçı Sk. No:64, Muratpaşa	3070463	3688164	1	9
+Kargıpınarı Anadolu Lisesi (K.A.L.)	Mahallesi Muhtarlığı, Mehmet Günaydın Caddesi 5, Erdemli	3440709	3667147	10	9
+Kargıpınarı Anadolu Lisesi (K.A.L.)	Mahallesi Muhtarlığı, Mehmet Günaydın Caddesi 5, Erdemli	3441035	3665950	10	9
+Sıgacık Avlu Kaleici Kafe	128. Sokak 14, Seferihisar	2678613	3819419	2	9
+İnan Çelik Kalıp Montaj	Manisa OSB 4. Kısım Keçiliköy Mahallesi İsmailsarıgözoğlu Caddesi No:9, Yunusemre	2731879	3862317		9
+Feride Raşit Kalkan Ortaokulu	Namık Gedik Cd. No:40, Çine	2806435	3761600	10	9
+Fevzipaşa Sevim Kalkan İlkokulu	332. Sk. No: 53, Çine	2805463	3760652	10	4
+Hill Sity Kalbişen İnşaat	1572 Sok, Bandırma	2799247	4035271		9
+Kalina Davet ve Düğün Salonlari	Fevzi Çakmak Cd. No:77, Altıeylül	2789784	3964084		9
+Güney Marmara Kalkınma Ajansı	A. Gaffar Okkan Caddesi 28/1, Karesi	2791183	3966272		9
+Mudanya Kalyon Balık Restaurant	Halitpaşa Cd. No:21, Mudanya	2888482	4037701	1	9
+Kaleli Pideci Ali Usta	Kaleli Pideci Ali Usta, Gümüşler Blv. no:70, Merkezefendi	2905664	3780237	1	9
+Samet Kalıp ve Madeni Eşya	Adnan Menderes Cd. No:8 D:13, Esenyurt	2862876	4103693		9
+Kurşun Kalem Anaokulu - Beykent	Çoruh Sokak 10, Büyükçekmece	2862242	4101783	10	9
+MACFit City Kale Center	Eski Londra Asfaltı Cd. No:89, Güngören	2887774	4101603	24	9
+Kalıcı Değerler ve Maarif Vakfı	Şehzade Camii Sok. No:3, Fatih	2895821	4101490		9
+Kalamış Cundalı Ayvalık Balıkçısı	Münir Nurettin Selçuk Cd. No:62, Kadıköy	2903792	4098146	1	9
+Ildizim KÖYÜ Kalkindirma Vakfi	Özbey Caddesi 49, Kadıköy	2904855	4099446		9
+Op. Dr. Hayati Kale	Halaskargazi Cd. No: 38-66, Şişli	2898773	4105154		9
+Sarıyer Hüseyin Kalkavan Lisesi	Şehit Mithat Yılmaz Caddesi 87, Sarıyer	2905341	4117107	10	9
+Continental Kale Oto Lastik	İzmir Asfaltı 2. Sanayi Sitesi, Merkezefendi	2908109	3779511	28	9
+Meltem Seren Kalıcı Makyaj	Çaybaşı Cd. No:25, Merkezefendi	2908468	3777411	33	9
+Özel Minik Kalpler Koleji	Hacıköy Sk. No:16, Meram	3245657	3787809	11	9
+Kaleli Sanat Merkezi Meram	a, Havzan Cd. No:6, Meram	3247407	3786768	21	9
+Kali Bay ve Bayan Kuaförü	Samimiyet Sk, Odunpazarı	3048593	3976893	33	9
+Kalite 1 Karadeniz Pideleri	Şht. Barış Kırıcı Sk. No:3C, Çankaya	3284422	3993034	1	9
+Eurorepar Bursa Kalkin Otomotiv	Otosansit 1. blok no:156, Yıldırım	2916948	4019633	27	9
+Twins Güzellik Kalıcı Makyaj	1. Cadde 26, Çankaya	3287870	3993357	33	9
+Auto Kale Oto Ekspertiz	Noter Yanı, 100. Yıl Blv. Baran Plaza Altı 3, Canik	3635162	4127152	27	9
+Uzer Makina ve Kalıp Sanayii	OSB 5.Sokak No:10, Kartepe	3004386	4071455		9
+Kale Aile Çay Bahçesi	Sivas Kalesi	3701358	3974415	2	9
+Kalealtı Çorbacısı Mehmet Usta	Kadı Osman Sokak 18, Şehitkamil	3738340	3706825	1	9
+Kalafat Köyü - Gideros Koyu	Kalafat Köyü, Cide	3288634	4186353	4	9
+Kale Burç Cafe Bar	Bülent Ecevit Cd. No:13, Sinop	3515089	4202376		9
+Kalecik Yalı Balık Evi	Hisarüstü Köyü Yolu No:1, Keşap	3861166	4096386	1	9
+Doğu Karadeniz Kalkınma Ajansı	Nemlioğlu Sokak 3, Ortahisar	3973088	4100283		9
+Kalkınma Aile Sağlığı Merkezi	Kayabaşı Sk. No:6, Ortahisar	3975796	4099381	5	9
+T.C. Serhat Kalkınma Ajansı	Atatürk Caddesi 117, Kars	4309496	4060692		9
+Kalkan Suites Coffee House and Hotel	Nilüfer Sk. No:1, Kaş	2941315	3626543	1	9
+Suna ve Inan Kirac Kaleici Muzesi	Barbaros Mah. Kocatepe Sok, Kaleiçi No: 25, Muratpaşa	3070750	3688420	21	9
+Tarsus Üç Kalem Eğitim Kurumları	Tarsu AVM Arkası Fatih Konutları Yanında, 1515. Sk. No:2, Tarsus	3490327	3692299	10	9
+Kız Kalesi - Tarihi Pelit Kafe	Toptepe, Tire	2774241	3808228	2	9
+Ziraat Bankası Kale/Denizli Şubesi	Cumhuriyet Mahallesi İstiklal_1 Bulvari No: 20 20570 Kale Denizli	2884496	3744378	12	9
+Özel Çekirge Kalp ve Aritmi Hastanesi	Konca Sokak 2, Osmangazi	2902072	4020523	5	9
+Asli Kalit Kas Tasarim Uzmani	Cami Sk. No:54/A, Nilüfer	2898494	4021816	33	9
+Özel Kalev Yabancı Dil Kursu	Hasırcı Başı Cd No: 12, Kadıköy	2903207	4098860	10	9
+Eskişehir Adalet Sarayı Savcılık Kalemi	Odunpazarı	3053431	3976791		4
+Aykut Kalemogullari Tarim Hayvancilik Merkezi	Gülbahçe Sk. No: 1 / C, Karapınar	3355135	3771511		9
+Yilmaz Ve Mehmet Oztaskin Kalp Hastanesi	Fakülte İçi Küme Evleri, Melikgazi	3552583	3870446	5	9
+Uzman Doktor Umran Gokgoz Kale	YDA Center, Dumlupınar Blv. No: 9A Kat: 7/234, Yenimahalle	3280959	3991054	6	9
+Dr. Dt. Seda Deniz Kalkan	Mercan Apt, 1441. Cd. No:5/13, Çankaya	3281059	3990800	6	9
+Çankaya Teğmen Kalmaz İlköğretim Okulu	Çankaya	3286435	3990336	10	4
+Kalia Bahçe Kır Bahçesi ve Restoran	Handan Sk. No:2, Maltepe	2917183	4096112	1	9
+Kalkanca Bolge Yatili Kuran Kursu	Kalkanca mahallesi Funda sokak, İlkadım	3631489	4131955	10	9
+Giresun Belediyesi Sosyal Tesisleri Kale	Mesiresi, Hasan Ali Yücel Cd. No:98, Giresun	3838995	4092192	1	9
+Kaledibi Amfora Balık Restaurant ve Midye Evi	balıkhane meydanı no 5, Gelibolu	2667191	4040601	1	9
+Ayşegül Kaya Estetisyenlik ve Kalıcı Makyaj Kursu	Güllük Cd. Hüseyin Eren Apt No:83/5, Muratpaşa	3069373	3689234	33	9
+Kale Pratt&Whitney Ucak Motoru Fabrikası	Çamlık Sokak, Gaziemir	2712405	3834460		9
+Kalabalik Et Balik Deniz Urunleri Restorani	658. Sk. No:3 D:1A, Merkezefendi	2902749	3779449	1	4
+Şair Fevzi Kutlu Kalkancı Middle School	Mehmet Akif Ersoy Cd. No:1, Esenyurt	2866820	4100924	10	9
+Yayladere KÖYÜ Sosyal YardimlaŞMa Ve Kalkindirma DerneĞİ	Gümüşhane Cd. No:45/A, Kağıthane	2899402	4108928		9
+Şehit Ali İhsan Kalmaz Anadolu Lisesi	İstasyon Caddesi 1, Isparta	3055729	3776567	10	9
+Ankara Üniversitesi Tıp Fakültesi Kalp Merkezi	Düğün Sk. No:8, Mamak	3288240	3993498	5	9
+Körleri Eğitim ve Kalkındırma Derneği Samsun Şubesi	100. Yıl Blv. No:78 D:51, İlkadım	3632842	4129311		9
+Kalkan Mustafa Kocakaya Kiz Teknik Meslek Lisesi	Kaş	2941389	3626559		4
+KALE Yapı Ticaret A Plus Concept Mağaza	Hüseyin Okan Merzeci Bulvarı 138, Yenişehir	3457407	3678481		9
+Akut Kalp Damar Hastanesi Koroner Yoğun Bakım	343/1. Sokak 6, Gaziemir	2713730	3833204	5	9
+Üçsan Plastik ve Kalıp Sanayi ve Ticaret Limited Şirketi	Millet Cd. No: 16, Silivri	2810418	4107294		9
+Dr. Ogretim Uyesi Murat Kalayci - Genel Cerrahi Uzmani	Işıklar Cad. Sahil Sk. No:2 Kat:1 D:3, Gülibrişim Cd, Ataşehir	2911322	4098454	6	9
+Kale	Şirin Sokak 11L, Alanya	3200372	3654594	33	9
+Kale	Akçay Caddesi 247, Gaziemir	2714169	3831564	33	9
+Kale	Edremit Caddesi 45, Ayvacık	2687664	3958611	33	9
+Kale	Alibey Mah. Turgut Özal Bulvarı, Adliye Yanı No:38/A, Silivri	2825704	4107193	33	9
+Kale	İnönü Caddesi 98, Güngören	2886967	4101595	33	9
+Kale	Hakkı Yeten Caddesi 13, Şişli	2899884	4105512	33	9
+Kale	Gazipaşa Bulvarı 16, Seyhan	3532846	3699961	33	9
+Kale	Eski Buğday Pazarı No: 4, Kırşehir	3416672	3914683	33	9
+Kale	Turan Güneş Blv. No:45, Çankaya	3286004	3986944	33	9
+Kale	Mimar Sinan Cd. No:87, Düzce	3116843	4083333	33	9
+Kale	Kunduracılar Cd. No:14/A, Vakfıkebir	3927653	4104799	33	9
+Kalkansuntravel	Şehitler Cd. No:41/A, Kaş	2941372	3626632		9
+Kalebahçe	Dutluk Sokak No 30 30, Tire	2752826	3801829	20	9
+Kalabalık	Denizyolu Caddesi 15, Beylikdüzü	2859863	4097141	1	9
+Kaltur	Çamlıdere Sk. No:23 D:25, Altındağ	3285015	3995487		9
+Kalamar Restaurant	Sahne Sk. No:19, Beyoğlu	2897720	4103459	1	9
+Kalinihta Otel	İnönü Caddesi 24, Bozcaada	2606793	3983511	4	9
+Kalkan Villa	Yayla Cd. No : 8, Kaş	2941135	3627339		9
+Kalamaki Dragon	Süleyman Yılmaz Cd. no:27/1, Kaş	2941663	3626329	1	9
+MOC Kalkan	Cumhuriyet Cd. No:44/2, Kaş	2940754	3626513	2	9
+Kaleiçi Meyhanesi	Balıkpazarı Sk. No:14, Muratpaşa	3070547	3688439	1	9
+Kaleiçi Buda	No:24 Tuzcular, Mescit Sk, Muratpaşa	3070659	3688577	2	9
+Kalabalık Restaurant	Anamur	3289984	3608339	1	4
+Yeniyurt Kalesi	Yeniyurt, Erdemli	3413087	3662643		9
+Kalburoğulları Gayrimenkul	Uğur Mumcu Cd. 123/A, Gazipaşa	3228891	3626476		9
+Kaledibi Cafe	Cafeler Cad, Manavgat	3144581	3677820	1	9
+Kalender Meşrep	Havuzbaşı Sokak 2, Balçova	2703756	3839061	1	9
+Villarima Kaleköy	5201. Sk. No.57, Menemen	2692586	3860096		4
+Kalyon Giyim	Ambar Giyim, Akıncılar Asma Sokak, Yan Sokağı No:3/A, Ödemiş	2797291	3822935	33	9
+Karadeniz Kalender	Atatürk Cd. No:71, Nilüfer	2884548	4022716	1	9
+Dna Kalıp	Ömer Biltekin Cd. No:30, Nilüfer	2892436	4017775		9
+Bursa Kalite	Üçevler Mah 1. Dumlupınar Caddesi, D:4 Kunhan plaza No:4B K:1, Nilüfer	2894825	4020081		9
+Kalmaz mabilya	Eski Yiğit Sk. No:1, Osmangazi	2907025	4018464	33	9
+Kala Avm	1. Kahraman Sk. No:1, Osmangazi	2907375	4020935	17	9
+Force Kalamış	Fener Kalamış Cd. No:85 D:a:1, Kadıköy	2903865	4097063	2	9
+Kalamış Posh	Münir Nurettin Selçuk Caddesi 34, Kadıköy	2904122	4097606	1	9
+Kalamış/İstanbul	Fenerbahçe Mahallesi Fener Kalamış Caddesi Koral B Apartmanı No:66A/1, İSTANBUL	2904250	4097565	12	9
+Kalo's Coffee	Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5, Yan Yol C No: 22/3F, Bakırköy	2883524	4099031	2	9
+Kaleiçi Mezarlığı	Mehmet Şanlı Caddesi 8, Çatalca	2845143	4114759		9
+Kalem Kutusu	Ankara Cd. No:49D, Fatih	2897505	4101408	33	9
+Kalamış Bistro	Reşitpaşa Sok. No:32/1, Kadıköy	2903531	4098595	3	9
+Kale Antik	Faik Paşa Cd. No:6 D:1A, Beyoğlu	2898136	4103292	33	9
+Yoros Kalesi	Anadolu Kavağı Mh, Beykoz	2909687	4117870	32	9
+Kalimera İstanbul	Park Hyatt Istanbul - Macka Palas, Bronz Sk. No:4, Şişli	2899387	4104744	1	9
+hilal kalıp	Okyar Caddesi 20d, Karatay	3253133	3791378		9
+hilal kalıp	Okyar Caddesi 20d, Karatay	3257784	3794178		9
+Kallista Eskişehir	Başer Sk. No: 5, Tepebaşı	3045798	3978975	2	9
+Karaman Kalesi	karaman	3320736	3718350		4
+Kalender mobilya	Mimar Sinan Caddesi 91, Ümraniye	2915077	4102007	33	9
+Kalinos Balık	Kurttepe Mahallesi, Adnan Menderes Bulvarı, Devlet Hastanesi Arkası, Çukurova	3528139	3706602	1	9
+KALE HOTEL	Alataş Sokak 13, Altındağ	3286068	3994057	4	9
+Kalegül Medikal	Zafer Cd. 29a, Kırıkkale	3350576	3984148	5	9
+Oskar Kale	Podium AVM Erenler Mah. Bağdat Cad. No:6/36, Yahşihan	3348249	3985625	1	9
+Kalite Sitesi	Tekel Caddesi 42, Kartal	2916439	4090217	4	9
+Dalgıç Kalıp A.Ş	İstanbul Anadolu Yakası Organize San.Bölg. Aydınlı Mah, Gazi Blv., Tuzla	2938185	4088150		9
+Mehmet Kalkan	Derya Apt, Marmara Cd. 23/A, Kadıköy	2909127	4096696	33	9
+Desa Kalıp	Çerkeşli Osb Mah. 20 Cd. No:2, Dilovası	2956742	4082491		9
+Aydos Kalesi	Mehmet Akif, Aydos Orman İçi, 34920 Sultanbeyli/İstanbul	2926375	4095371	21	9
+Kalender piknik	Bahçelievler mahallesi 113 sokak no 12:A, Gerede	3221301	4079118	1	9
+Başgimpa Kalıcıkonutlar	İzzet Baysal Devlet Hst. Blv. No:22/25, Bolu	3158035	4073986	17	9
+Kalem Emlak	HM COMMERCE CENTER, Melih Gökçek Blv. No: 63/128, Yenimahalle	3274555	3999161		9
+Kalecik Belediyesi	Hüseyin Sağırkaya Bulvarı 39, Kalecik	3340832	4010186		9
+Kaleici Konak	Amasya	3582841	4065207	4	4
+Kalyoncuzade Pastanesi	Gölyaka	3099721	4077563	33	4
+Kurşunlu Kalesi	Kale Mah, Kurşunlu	3325904	4083745		9
+Kalyon Cafe	Dulkadiroğlu	3693098	3757473	2	4
+Kale Cafe	Yeni Mahalle Hayati İncekul Caddesi Çanakkale Şehitleri Parkı İçi, Merzifon	3544294	4087418	2	9
+Kala Yoga	Vezir Apartmanı, 326. Sk. No:3/1, Atakum	3629413	4132859		9
+Kale Restoran	Lise Caddesi No:2, Çarşamba	3661268	4121827	1	9
+Harput Kalesi	Harput, Elazığ	3925187	3870431	32	9
+Kalkan Teknoloji	Seyran Cd. No:10, Batman	4112210	3788035	33	9
+Kale Serenti	Amiral Şükrü Okan Cd, Tirebolu	3882091	4100662	2	9
+Kalpi Pide	Osman Ağa Cd. 6/B, Tirebolu	3885274	4100542	1	9
+Kalpakcioglu Gida	Gedikkaya, 33 Nolu Sokak No:24/39, Giresun	3842120	4090620		9
+Ardahan Kalesi	Ardahan	4270475	4111778		4
+Kalkankale Koyu	Kars Akyaka	4372135	4071584	4	9
+Antalya, Kalkan, Patara	Kaş	2941291	3626826	31	4
+Nova restaurant kalkan	Hasan Altan Cd No:3, Kaş	2941505	3626364	1	9
+Kalkan The White House	Süleyman Yılmaz Cd. No:24, Kaş	2941655	3626312	4	9
+Kalkan Dream Hotel	Gül Sk. No:8, Kaş	2941464	3626646	4	9
+Cafe Vita Kalkan	Cumhuriyet Cd. No:91, Kaş	2940223	3626598	1	9
+Kale Erkek Kuaförü	Yeni 2418. Sokak, doğan apt No : 4, Kepez	3070357	3691911	33	9
+Lizo Hotel, Kalkan	Kalamar Yolu, Milli Egemenlik Cad, Muratpaşa	3069776	3689002	4	9
+Colombia Coffee Kaleici	Kandiller Çıkmazı Sokak 12, Muratpaşa	3070853	3688231	2	9
+Kaleiçi Ozkavak Hotel	Civelek Sk. No:6, Muratpaşa	3070727	3688519	4	9
+Alanya Kalesi Bedesten	Alanya Tours, Seral Sokak 10/B	3199208	3653400	32	9
+Tek Kalem VIP	1939. Sk. No:22/A, Yenişehir	3458649	3678674	10	4
+Çukurova Kalkınma Ajansı	Turhan Cemal Beriker Blv. No:138, Seyhan	3530943	3699344		9
+Kalemlik Orman Kampi	ÖZDERE Çukuraltı Mah. Efetur Cad, Kalemlik Mevki Jandarma Karakolu, Menderes	2707330	3802094		9
+Kale Garden Restaurant	129. Sk. No : 26, Seferihisar	2678649	3819405	1	4
+Kaliteci Unlu Mamuller	Hacıfeyzullah Mh. İnönü Blv. 80/H, Kuşadası	2726043	3785337		9
+Bilge Kaligrafi Atölyesi	848. Sokak Dr.Şevki Uğur işhanı. No:80, D:206, Konak	2713094	3841766	21	9
+Kalayoğlu Alışveriş Merkezi	Testici Sokak 10, Milas	2778097	3731832	19	9
+Kalyon Çöp Şiş	Ortaklar mahallesi Mevkii Opet yanı Ortaklar No:72, Germencik	2750774	3788336	1	9
+Kalender Moto Market	92. Sk. No:1, Nazilli	2832104	3791005	33	4
+Kale Devlet Hastanesi	Hastane Cd, Kale	2884794	3743975	5	9
+Minikler Kalesi Anaokulu	lalezar caddesi no:42, Çerkezköy	2803515	4128044	10	9
+Bedri Usta Kalamış	Münir Nurettin Selçuk Cd. no :52, Kadıköy	2903924	4098002	1	9
+Altın Kalpler Anaokulu	Tulumba Sk. No:31, Eyüpsultan	2894406	4107314		9
+Kalaycıoğlu Tahin Değirmeni	Fevzi Paşa Cd. No:41, Bozkır	3223944	3718865	17	9
+Fatih Kalmaz Gayrimenkul	Ardıçdalı Sk No:24/A, Selçuklu	3248939	3795990		9
+Kalehan Ecdat Bahçesi	Saray Bosna Sokak 4, Selçuklu	3250069	3794917	20	9
+Kalkan İnşaat & Gayrimenkul	Fahri Efendi Caddesi 52B, Selçuklu	3246770	3791088		9
+Eramold Plastik Kalıp	10756 Sk No:2/D, Karatay	3254657	3793274		4
+Kalite Unlu Mamülleri	Ahmet Hilmi Nalçacı Cd. No:100/C, Selçuklu	3249664	3789008	33	9
+Polatlı Kale Emlak	Menteşe Cd. NO:36/1, Polatlı	3214172	3958165		9
+Kalem Kırdı Camii	Hoca Ahmet Yesevi Blv. No:48, Melikgazi	3549815	3871569	8	9
+Kırım Kalkınma Vakfı	695. Sk. 15/4, Çankaya	3285459	3986693		4
+Dr Tekin Kale	592. Sk. No:8/A, Kırıkkale	3350489	3984133	6	4
+Kale Meydan Cafe	Gözcü Sk. No:17, Altındağ	3286383	3993756	2	9
+Kale 1969 Restoran	Bağdat Caddesi 539, Kadıköy	2909295	4095557		9

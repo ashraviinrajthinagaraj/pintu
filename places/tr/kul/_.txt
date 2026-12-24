@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_56_74 3_55_81 3_54_77 3_59_81 3_80_75 3_78_77 3_64_75 3_65_75 3_56_73 3_63_82 3_74_74 3_69_77 3_68_76 3_81_82 3_53_76 3_53_79 3_52_80 3_70_77 3_77_74 3_82_75 3_61_73 3_70_83 3_69_81 3_82_76 3_55_76 3_84_75 3_65_80 3_65_79 3_82_79 3_51_80 3_63_81 3_58_81 3_54_76 3_72_73 3_72_82 3_57_82 3_58_80 3_53_78 3_52_79 3_59_77 3_86_77 3_55_79 3_68_75 3_52_78 3_52_81 3_53_81 3_53_83 3_57_81 3_55_82 3_58_75 3_61_77 3_71_77 3_70_74 3_75_81 3_53_82 3_52_82 3_58_77 3_54_82 3_62_80 3_67_81 3_59_76 3_60_81 3_87_75 3_55_73 3_57_73 3_59_72 3_62_73 3_74_73 3_58_73 3_61_79 3_65_82 3_70_73 3_61_75 3_79_82 3_60_75 3_54_74 3_58_72 3_59_73 3_60_72 3_56_75 3_69_73 3_84_77 3_54_81 3_55_80 3_69_75 3_58_79 3_80_80 3_82_74 3_59_78 3_62_77 3_78_75 3_55_75 3_56_76 3_70_84 3_79_74 3_63_73 3_64_72 3_65_72 3_56_82 3_72_74 3_76_76 3_64_73 3_65_73 3_54_83 3_67_72 3_66_72 3_68_72 3_66_73 3_75_74 3_68_73 3_78_76 3_68_77 3_58_82 3_54_75 3_60_79 3_54_73 3_71_73 3_62_79 3_81_74 3_54_79 3_54_80 3_56_80 3_54_78 3_57_80 3_67_79 3_61_74 3_69_79 3_55_74 3_55_77 3_55_78 3_78_79 3_75_82 3_57_75 3_57_76 3_57_77 3_56_77 3_56_78 3_57_78 3_60_76 3_76_75 3_62_76 3_85_78 3_56_79 3_57_79 3_73_75 3_86_76 3_72_72 3_71_83 3_64_74 3_62_81 3_55_83 3_54_84 3_60_82 3_80_81 3_67_82 3_58_74 3_59_74 3_63_75 3_60_74 3_63_74 3_59_75 3_58_76 3_58_78 3_59_79 3_61_78 3_62_78 3_63_78 3_60_78 3_63_76 3_64_76 3_64_79 3_60_77 3_65_76 3_61_76 3_66_74 3_65_74 3_69_74 3_67_75 3_66_76 3_67_76 3_69_76 3_70_75 3_64_83 3_70_76 3_83_75 3_65_78 3_83_82 3_71_76 3_71_74 3_65_77 3_66_77 3_67_77 3_68_78 3_66_78 3_66_79 3_68_79 3_67_78 3_70_79 3_70_78 3_78_82 3_59_80 3_81_80 3_74_79 3_60_80 3_59_82 3_61_81 3_61_80 3_64_80 3_63_80 3_76_78 3_67_80 3_65_81 3_66_80 3_68_80 3_68_81 3_71_81 3_70_81 3_70_80 3_61_82 3_62_82 3_64_81 3_66_81 3_66_82 3_68_82 3_70_82 3_69_80 3_71_72 3_72_71 3_73_72 3_72_75 3_72_78 3_71_78 3_71_79 3_71_80 3_72_80 3_72_76 3_72_77 3_73_80 3_73_74 3_73_81 3_73_82 3_73_79 3_73_76 3_74_80 3_74_82 3_74_81 3_74_76 3_74_77 3_68_83 3_64_82 3_74_75 3_75_75 3_75_77 3_74_78 3_76_77 3_75_76 3_76_74 3_77_76 3_77_75 3_80_73 3_78_73 3_80_74 3_79_78 3_79_79 3_79_76 3_81_77 3_75_80 3_76_81 3_67_83 3_65_83 3_69_82 3_80_77 3_82_77 3_81_76 3_77_81 3_78_81 3_79_81 3_78_80 3_79_80 3_77_82 3_81_81 3_82_82 3_83_77 3_82_78 3_84_76 3_84_74 3_83_80 3_84_79 3_85_80 3_86_78 3_86_79 3_85_79 3_88_79 3_87_79 3_89_74 3_86_81 3_84_82 3_88_75 3_85_82 3_83_81
+Kulp	Şehbender Sk. No:14, Beyoğlu	2897423	4102981		9
+Kule Hotel	Ilgın Sokak 5, Arnavutköy	2861400	4127987	4	9
+Saat Kulesi	Cumhuriyet Caddesi 47, Muratpaşa	3070556	3688732	32	9
+Kaybedenler Kulübü	Hürriyet Cd. No:1/1, Erdek	2779069	4039647		9
+Konak Kültürevi	Yakut Sk. No:2, Nilüfer	2897868	4020890		9
+Kültür Koleji	Nilüfer Sk. No:2 D:1, Bakırköy	2884485	4099013	10	9
+Kuleli İlkokulu	Yıldırım Beyazıt Cd. No:3 D:2, Bahçelievler	2883456	4099682	10	9
+Konuşma Kulübü	Miralay Şefikbey Sk. No:11, Beyoğlu	2898956	4103735	10	9
+Koç Kuleleri	Söğütözü Cd. No:2, Yenimahalle	3280386	3991265		9
+Kartal Kule	147, İnönü Cd, Kartal	2919118	4090956		9
+Buyuk Kulup	Çamlık Cd. No:2, Karabük	3261640	4120191	1	9
+Kule Restaurant	4445. Sok No: 1, Defne	3612898	3613322	1	9
+Sporland Kule	Bünyan Cd. No:61, Atakum	3627878	4131204	24	9
+Sarızeybek Kule	Gökdelen kule. Büyük kolpınar mah, Alaçam Cd. No 163 b, Atakum	3627784	4131170	1	9
+Atatürk Kültür Merkezi	Sakıp Sabancı Bulvarı, Atatürk Kültür Parkı İçi, Muratpaşa	3066914	3688490		9
+Ataturk Kultur Merkezi	"Atatürk Meydanı, No: 49, Merkez", Uşak	2940097	3866843	21	9
+Atatürk Kültür Merkezi	Erol Kaya Cd No:201, Pendik	2923931	4087711		9
+Amerikan Kültür Konyaaltı	Banio Market, Uncalı Mh. Gazi Mustafa Kemal Bulvarı 121/11 Hasan, Konyaaltı	3062569	3688175	10	9
+Kulak Isitme Cihazlari	135 D:1 2 Kıllıoğlu Apt, Güllük Cd, Muratpaşa	3069065	3689775	6	9
+Antalya Kültür Sanat	Şht. Binbaşı Cengiz Toytunç Cd. No:60, 07100, Muratpaşa	3070487	3688827	21	9
+Alanya Kültür Merkezi	İsmet Hilmi Balcı Caddesi 2, Alanya	3198902	3654447		9
+Mersin Tenis Kulubu	Pri̇rei̇s Mah İsmet İnönü Blv Hi̇lton Oteli̇ Yani, Yenişehir	3461519	3678337		9
+İçel Sanat Kulübü	Mücahitler Cd. No:40, Akdeniz	3462969	3679917	21	9
+Kulahcioglu Narlidere Izmir	Mithatpaşa Cd. No:196, Narlıdere	2700835	3839442	33	9
+ETV Tenis Kulübü	Korutürk Mahallesi Vali Hüseyin Öğütcan Caddesi, Sportmen Sk. No:53/1, Balçova	2703930	3839080		9
+TED Spor Kulübü	Tarabya Bayırı Caddesi 68, Sarıyer	2903294	4113939	24	9
+Kule Seafood Restaurant	Güvercinada Sk. 19/C, Kuşadası	2725375	3786077	1	9
+Kuşadası Yat Kulübü	Türkmen Mahallesi Atatürk Bulvarı 101, Yat Limanı, Kuşadası	2726379	3787003		9
+Leman Kultur Bistro	Cumhuriyet Cd. No:161, Bodrum	2743844	3703146		9
+Kule Rock City	Çarşı Mh Cumhuriyet Caddesi, Barlar Sokağı No:55, Bodrum	2743329	3703362		9
+Kula Lezzet Sarayı	Lezzet Sarayı, Şehitler Cd. No:29/A, Kula	2864689	3854116	1	9
+Halkbank Kula Şubesi	Yunus Emre Cd. 112/A, Kula	2864458	3854374	12	9
+VakıfBank Kula Şubesi	Dörteylül Mahallesi Turgut Özal Bulvari No:2 Kula/Manisa	2864451	3854551	12	9
+Kula pide Salihli	mt ilerisi, Sağlık mahallesi şüheda caddesi;78 Sağlık mh. Şüheda cd., Salihli	2813842	3847979	3	9
+Kültürpark Dörtler Restaurant	87, Gaziakdemir Mahallesi Çekirge Cad Reşat Oyal Kültürparkı D:4, Osmangazi	2904677	4019377	1	9
+Tayyare Kültür Merkezi	Osmangazi Atatürk Cad 6, 6. Uçak Sk. No:1	2906495	4018351		9
+Ördekli Kültür Merkezi	Haşim İşcan Cd, Osmangazi	2906830	4018768		9
+Istanbul Yelken Kulubu	Fener Kalamış Yolu No:12 No:12, Kadıköy	2903545	4096934		9
+Caddebostan Kültür Merkezi	Haldun Taner Sk. No:11, Kadıköy	2906469	4096749		9
+Merkezefendi Kültür Merkezi	Yenişehir Mah. Şehit Öğretmen Yusuf Batur Cad. Fesleğen Sok, Merkezefendi	2905569	3776576		9
+İstanbul Kültür Üniversitesi	E5 Karayolu Üzeri Ataköy Yerleşkesi, Bahçelievler	2883213	4099130	11	9
+Esenler Kültür Merkezi	Mahmutbey Cd. No:33, Esenler	2886372	4105230		9
+Bahane Kültür Atölye	Elmalıçeşme Sok. 46A, Kadıköy	2903257	4099206	2	9
+Aden Tenis Kulubu	Dr. Fahri Atabey Cd. No:4, Kadıköy	2904807	4098288		9
+VakıfBank Spor Kulübü	Vakıf Sk. No:8, Üsküdar	2903506	4102516		9
+Trabzon Kultur Dernegi	5, Fıstıklı Mescit Sk, Üsküdar	2904543	4103613		9
+Geoaktif Kültür Merkezi	Atıf Yılmaz Cd. No 16 Kat: 4, Beyoğlu	2898003	4103592		9
+Husamettin Kulakli Ilkokulu	Vatan Cd No:166, Pamukkale	2913501	3773582	10	9
+Levent Tenis Kulübü	Çöl Kaplanı Fahreddin Paşa Sok. No:3, Kağıthane	2901168	4108629	24	9
+Aikizen Spor Kulübü	Aikizen Spor Kulübü, 27. Sk. No:04/A, Döşemealtı	3060085	3703060		9
+Sarıyer Spor Kulübü	Orta Çeşme Caddesi 3, Sarıyer	2905834	4116896	24	9
+Atlantis Kültür Sanat	Aziz Mahmut Hudai Cd. No:199, Meram	3243319	3788082		9
+Kurşunlu Cami ve Külliyesi	Mücellit Sk, Odunpazarı	3052580	3976302	8	9
+Aksaray Kültür Merkezi	E-90 KARAYOLU ÜZERİ, Aksaray	3399821	3838021		9
+Niğde Kültür Merkezi	Dr. Sami Yağız Cd. No:55/A, Niğde	3467271	3796601		9
+Ata Spor Kulubu	Tesviyeciler Cd. No: 3 D:19, Altındağ	3284912	3994966		9
+Kore Kültür Merkezi	Paris Caddesi 74, Çankaya	3285715	3990110		9
+Doğuşlu Binicilik Kulübü	Gemlik Yolu Üzeri, Dürdane Mevkii, 16. Km No:843, Osmangazi	2909830	4033815	24	9
+Tuzla Yat Kulübü	Cafer Bey Sk. No:12, Tuzla	2927526	4081981	1	9
+MT Binicilik Kulübü	Yemişalan Sk. NO:8, Darıca	2936494	4077271	2	9
+Hamam Mavi Kule	Aydınlı Yolu Cd no:137 H, Pendik	2925345	4087570	24	9
+Aktunç Spor Kulübü	Kayışdağı Caddesi 48, Ataşehir	2911366	4097881		9
+İKra Spor KulÜBÜ	yenibatı mahallesi genel iş 11 sitesi 2349. sokak MESA - BATIKENT, Yenimahalle	3270296	3997046		9
+Silla Spor kulübü	Batıkent, 2209. Cd. No:47 D:B, Yenimahalle	3269830	3999527	24	9
+SEN Kültür Sanat	544. Sokak No:5/A, Serdivan	3036581	4078005	21	9
+Seyir Kule Restoran	Cumayeri	3094074	4088220	1	4
+Çilek Spor Kulubü	kültür sürücü kursu üstü, Şerefiye Gaziantep Caddesi, Çınlar Sk. no:6, Düzce	3116115	4083918	24	9
+Samsun Dans Kulübü	Atatürk Bl. No:166, Atakum	3622670	4137274		9
+Kule Hotel & Spa	400. Cd. NO:8, Şahinbey	3733987	3702105	4	4
+Erdem Bayazıt Kultur Merkezi	Sakarya Bulvarı 235, Kepez	3070035	3691924		9
+Türkan Şoray Kültür Merkezi	1455. Sk. No:8, Muratpaşa	3072483	3686974		4
+Antalya Lara Tenis Kulübü	Zeybek Sk. No 117, Muratpaşa	3079367	3687384		9
+Afrodit İda Tenis Kulübü	Edremit	2680096	3957191		4
+Manisa Atlı Spor Kulubü	Barbaros, Bahçeler mevki no:30, Yunusemre	2742006	3863335		9
+Rahmi Kula Anadolu Lisesi	Balıkesir Edremit Yolu üzeri, Karesi	2784484	3965810	10	9
+Özel Bursa Kültür Okulları	322.Sokak 18/A, Nilüfer	2891998	4022405	10	9
+Muğla Teknoloji ve Kültür Koleji	37 Nolu Sok No:4, Menteşe	2836811	3719851	10	9
+Tekirdağ Yelken Spor Kulübü	Eski, Barbaros Cd. No:3, Süleymanpaşa	2750708	4097113		9
+Önder Babat Kültür Merkezi	Gönül Sk. No:16, Beyoğlu	2897451	4103058	2	9
+İstanbul Atatürk Kültür Merkezi	Mete Caddesi 2, Beyoğlu	2898805	4103665		9
+MediaMarkt Konya Kulesite AVM	Simit Sarayı Konya Kule Site AVM, Kule Cd. Konya Kule Site AVM No:8, Selçuklu	3249301	3788972	33	9
+Museum Kültür Sanat Pub	İsmetinönü-1. Cadde 105, Tepebaşı	3050707	3978228		9
+Hazım Kulak Anadolu Lisesi	2411. Sk, Aksaray	3401392	3837032	10	4
+Kivilcim Kultur Sanat Merkezi	AVGUNLU MEDRESESİ, GEVHERNESİBE MH. MİMARSİNAN PARKI İÇİ KÜMEEVLERİ, Kocasinan	3548331	3872368	33	9
+Besa Kule İş Merkezi	1480. Sokak 2B, Çankaya	3280381	3990936	19	9
+Çukurambar Kültür Sanat Merkezi	Safa Camii Külliyesi, 1428. Sk. No:2, Çankaya	3280913	3989584	21	9
+Bursa Atli Spor Kulubu	Atıcılar, Cad, Yıldırım	2908377	4020086	24	9
+Dragos Amerikan Kültür Koleji	Piri Reis Cd. No:2, Maltepe	2914283	4091616	10	9
+Kovan Spor Kültürü Merkezi	Hızır Reis Sk. No:16, Maltepe	2915414	4091301	24	9
+Etik Akdoğan Spor Kulübü	836. Sk. 5/A, Yenimahalle	3279151	3998014		4
+Düzce Belediyesi Kültür Merkezi	Fevzi, Düzce	3119297	4082523	21	9
+Atatürk Kültür Parkı Restaurant	Zübeyde Hanım Blv. No:87, Gümüşhacıköy	3521915	4088125	1	9
+Kültür Cafe ve Kahvaltı Restoranı	kültür kafe, no 52 a, Kemaliye	3849677	3926147	2	9
+Trabzon Şehir Kulübü Restaurant	Cumhuriyet, Nemlioğlu Cemal Sk. No:1, Ortahisar	3972483	4100523	1	9
+Fatsa Belediyesi Kültür Sarayı	Sahil Cad, Fatsa	3749331	4103548	21	9
+Kültür Tost Çay Evi	Piriçelebi Çarşı, Anafartalar Cd. NO:5, Rize	4051701	4102480	2	9
+Dadya Dostane Kultur Sanat Evi	65. sk No:9, Datça	2768636	3672319	1	4
+Yenişehir Belediyesi Atatürk Kültür Merkezi	Ali Kaya Mutlu Cad No:11, Yenişehir	3458734	3680421		9
+Şevket Sabancı Kültür ve Sanat Merkezi	Gazi Mustafa Kemal Bulvarı 77, Bodrum	2725960	3700128	21	9
+Pir Sultan Abdal Kültür Derneği	Uysal Sok. No:2 D:4, Ataşehir	2911646	4096889		9
+İzmir İl Kültür ve Turizm Müdürlüğü	1334. Sk. No:2, Konak	2713164	3842419		4
+Kula Hukuki Danışmanlık ve Avukatlık Bürosu	Adalet Mahallesi , 1593/1. Sk. No: 65 D:K:4, D:7, Bayraklı	2718089	3845533		9
+Beylikdüzü Atatürk Kültür ve Sanat Merkezi	Cumhuriyet Caddesi, Beylikdüzü	2864218	4100193		9
+Beylikdüzü Rüzgar Sörfü Spor Kulübü	Sahil, Dalyan Cd. 8/1/1, Beylikdüzü	2859743	4099070		9
+Tulya Kurtulan Atlı Spor Kulübü	NEFER SK NO 1, Sarıyer	2898259	4123162	24	9
+Biksad Bilim Kultur ve Sanat Dernegi	Mihrabat Cd. No:91, 34810, Beykoz	2907497	4109715	21	9
+Nar-ı Aşk Kültür ve Sanat Kafe	Mimar Sinan Sokak 6, Karatay	3250319	3786954	2	9
+Ilhan Kul Kuaför ve Güzellik Salonu	63005. Sk. No:19, Seyhan	3532467	3700185	33	4
+Türk Japon Vakfı Kültür Merkezi	Ferit Recai Ertuğrul Caddesi 2, Çankaya	3282769	3984798		9
+Arif Nihat Asya Kültür Merkezi	Papağan Sk. No:3, Pendik	2926719	4087444	24	9
+İstanbul Şavkar Cimnastik Spor Kulübü	Akdeniz Cd. No:34, Ümraniye	2910472	4100794	24	9
+Maltepe Yaşar Kemal Kültür Merkezi	Kışlalı Cd, Maltepe	2913209	4093158		9
+Sezai Karakoç Canik Kültür Merkezi	Canik	3635197	4126287		4
+Ardahan Dursun Akcam Kultur Evi	Koca Mustafa Paşa Caddesi 20, Ardahan	4270247	4111090	10	9
+Türkiye İş Bankası Kültür Yayınları Karşıyaka Kitabevi	Tuna Mahallesi Cemal Gürsel Caddesi No:218, İzmir	2711980	3845539	33	9
+Dokuz Eylül Üniversitesi Sabancı Kültür Merkezi	Mithat Paşa Caddesi 112, Konak	2712328	3841436		9
+Türk Balıkadamlar Spor Kulübü Sahil Tesisleri	Caddebostan Mah. Çetin Emeç Bulvarı, Mendirek İçi, Kadıköy	2906733	4096284		9
+Istanbul Kultur Universitesi Basın Ekspres Kampüsü	Bağcılar	2881024	4103608	11	4
+Özel Silivri Amerikan Kültür Dil Kursu	Havuzlu Kahve Sk. 5b Kat 4, Silivri	2824619	4107342	10	9
+Zeytinburnu Evlilik Ajansi - Kazlicesme Kultur Merkezi	Abay Cd. No:165, Zeytinburnu	2890830	4098717		9
+Kadıköy Barış Manço Kültür Merkezi-BMKM	Caferağa, Nailbey Sokak 27, Kadıköy	2902575	4098867		9
+MSGSÜ Tophane_i Amire Kültür Sanat Merkezi	Boğazkesen Caddesi 2, Beyoğlu	2898218	4102712	21	9
+Uskudar Amerikan Kultur Yabanci Dil Kursu	Selmani Pak Cd. No:32, Üsküdar	2901746	4102511	10	9
+Cafer Sadık Abalıoğlu Eğitim ve Kültür Vakfı	Sümer Mah. No:116, Çal Cd, Merkezefendi	2909676	3779268		9
+Demet Hanımın At Çiftliği Binicilik ve İhtisas Kulübü	Abdurrahman Gazi mahallesi, Türbe yolu, Şair, Nedim sokak no 3, Erzurum	4130119	3987431		9
+Büyük Ustalar Satranç Kulübü Antalya Satranç Merkezi	Hızır Reis Caddesi 34, Muratpaşa	3068717	3688933		9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Kulunkoglu	Talat Paşa Cad, Kağıthane	2899658	4107900		9
+Kulis	Tiflis Cd. no:54/A, Çankaya	3286126	3986745	33	9
+Kulübe	Kemankeş Caddesi 21/b, Beyoğlu	2897663	4102221	1	9
+Kulubemoda	Moda Caddesi 9A, Kadıköy	2903031	4098621	2	9
+Kulindağ	Mahmut Şevket Paşa Köyü, Beykoz	2918734	4116099	4	9
+Kulvar	Giresun Cd. 13/B, Keçiören	3284014	3997205	33	9
+Sehir Kulubu	Kordon, Çanakkale	2640707	4015252		9
+Kule Hotel	Cumhuriyet Blv. 61/55, Çanakkale	2640285	4014968	4	9
+Kule Hotel	Namazgah Caddesi 72, Yıldırım	2907319	4017898	4	9
+Dardanelspor Kulubu	Deniz Sk. No:1, Çanakkale	2640146	4013983	24	9
+Leman Kultur	Tuz Pazarı Sk. No:14, Osmangazi	2906668	4018393	2	9
+Külah dondurma A.Ş	Külah dondurma, Atatürk Blv. No:126 D:a, Ortaca	2876350	3683976	33	9
+Köyüm Kültür	3821. Sk. No:36, Kepez	3065683	3690232		4
+Kule Kokoreç	Gürağaç Sk. No:28, Selçuklu	3249331	3788745	1	9
+Kültür Pansiyon	3807. Sokak, Kepez	3066158	3690483	4	9
+Kulube Hotel	Kalamar Koyu, Funda Sk. No:13, Kaş	2939627	3626476	4	9
+Saat Kulesi	Akşemsettin, Fevzipaşa Cd. No:119/B, Fatih	2894558	4102131	33	9
+Külhane Restoran	Güllüpınar Cd. No:6, Muratpaşa	3071167	3689149	1	9
+Kulüp Meyhane	Cemal Bülbül Sk. No:15B, Karşıyaka	2709764	3845818	1	9
+Kulis Bilişim	65/3. Sk. no:20/B, Karabağlar	2707312	3839515	33	4
+Kültür Kafe	Pamukkale	2909487	3776797	2	4
+Külliye Camii	2192. Sk. No:6, Efeler	2782022	3784908	8	4
+Cafe Kule	Stadyum Caddesi 42/5, Osmangazi	2904932	4020094	2	9
+Cafe Kule	Sahil Caddesi No:24, Edremit	4330641	3843065	2	9
+Kalemdar Külliyesi	2. Çınar Cd. No:33, Osmangazi	2901064	4025856	8	9
+Demsal kültürsanat	Barış mah. Peyami Safa sok. Semerkant Lıne AVM çarşı 1/9 85.dükkan, Beylikdüzü	2865062	4100574	33	9
+Galata Kulesi	Beyoğlu Bereketzade	2897394	4102504	21	9
+Kule Oto	Yeni Sanayi Sitesi, Çorlu	2784148	4114807	27	9
+Kuleli Meyhanesi	Büyük Kuleli Sk. No:32 A, Fatih	2893247	4100005		9
+Kul Sofrası	Bican Bağcıoğlu Ykş. Sok. No:7, 34093, Fatih	2893280	4102073	1	9
+Kulis Vintage	Vodina Cd. 91/A, Fatih	2894740	4103224	33	9
+Analog Kültür	Seraskerci Çk. No:4 D:A, Beyoğlu	2897643	4102817	33	9
+Camlicaspor Kulubu	Sarıgazi Cd. No:1, Üsküdar	2906883	4102034		9
+Çamlıca Kulesi	Çilehane Sokak 5, Üsküdar	2906541	4101628	32	9
+Acıbadem Kulis	Balözü Sokağı No:2/B, Üsküdar	2905212	4101034	33	9
+Kalyon Kültür	Şair Nigar Sokak 20, Şişli	2899082	4105233	21	9
+Kulis Maslak	Aksoy Plaza, ahi evran caddesi, G Katı no: 6, Sarıyer	2901939	4111228		9
+Kule AVM	Fatih, 68100 Aksaray Merkez/Aksaray	3403224	3835642	17	9
+Akustik Kültür	Aöf Adana Seyhan Bürosu, 62010. Sokak 16	3532901	3699527		9
+Arma Kule	2121. Sk. No:5, 06510, Çankaya	3280980	3990830		4
+Yildirim Kule	Mevlana Blv. No:221, Çankaya	3281264	3988214		9
+Anadolu Kulubu	İzmir Caddesi 18, Nallıhan	3285331	3992292	1	9
+Anadolu Kulübü	23 Nisan Cd. No:44, Adalar	2912518	4087281	4	9
+Kuleli Ocakbaşı	Kızkulesi Sokak 18, Çankaya	3287022	3989061	1	9
+Kedi Kulübesi	Üsküdar Cd. No:188 D:z, Kartal	2916325	4090467	33	9
+Süleymaniye külliyesi	Ayvalı Caddesi 113C, Keçiören	3282239	3998005	9	9
+Semerkand külliyesi	706. Sk. No:1, Keçiören	3282018	4001727	9	4
+Sokak Kültür	Gazi Cad, Çorum	3496442	4055347	1	9
+TCCB Külliyesi	Ankara, Canik	3635497	4126208		9
+Deniz Kulübü	100. Yıl Gezi Yolu Sk. No:51, Zonguldak	3179224	4146581	1	9
+Foça Pizza Kulübü	A, Reha Midilli Cd. No:32, Foça	2675484	3866809	1	9
+Kulüp laka 1969	Sefa Çamlık ceynur karagözoğlu 1 Sokak no 1, Ayvalik	2667584	3930190	4	9
+Colombia Coffee Kültür	3805. Sk. 15 A, Kepez	3065956	3690273	2	4
+Mokka Cafe Kültür	3805. Sk, Kepez	3065863	3690276	2	4
+Ohannes Burger Kültür	3805. Sk. no:38/A Kaymakçıkaya Apt, Kepez	3065640	3690294	3	9
+Kültür Çorbacı Restaurant	Bahtılı Köyü Köyü/, 75. Yıl Cd. No:70, Kepez	3064903	3690758	1	9
+LİKya Spor KulÜBÜ	Barış Manço Blv. no: 79, Fethiye	2911766	3666198		9
+erken çocuk kulübü	Atatürk Cd. 73 a, Fethiye	2911910	3662208	10	9
+Bilginler Cocuk Kulubu	Dilek Tuncer Apartmanı, 1132. Sk. No:12/3, Konyaaltı	3062860	3687408	10	9
+Antalya Yelken Kulübü	Akdeniz Bulvarı 53, Konyaaltı	3061885	3684706		9
+Amerikan Kültür Antalya	422. Sokak, Muratpaşa	3070629	3688977	10	9
+Alanya Tenis Kulübü	Güzelyalı Cd. NO:25, Alanya	3198597	3654524		9
+Leman Kültür Alanya	Mahallesi, Ahmet Tokuş Blv. No:42, Alanya	3201028	3654377		9
+Erdemli Kültür Merkezi	kultur merkezi alti, Erdemoğlu Blv. no 44, Erdemli	3430975	3660201		9
+Altay Spor Kulübü	Hizzlan, Gazi Atatürk Bulvarı 10/1, Gaziemir	2713638	3831538	24	9
+Güzelyalı Kültür Merkezi	32. Sokak 4, Konak	2708242	3839741		9
+Sira Spor Kulubu	108/6. Sk. no:34, Karabağlar	2709505	3838987		4
+Yalıkavak Yelken Kulübü	Plaj Cd, Bodrum	2728395	3711985		9
+Leman Kultur Buca	Erdem Caddesi 122, Buca	2717523	3838865	2	9
+Gültepe Kültür Merkezi	2572. Sk. No:7, Konak	2717804	3841175		4
+Karşıyaka Spor Kulübü	Yeni Havaalanı Cd. No:13, Çiğli	2707375	3848523		9
+Arkas Spor Kulübü	7532/1. Sk No:6, Karşıyaka	2710761	3848635	24	4
+Fransız Kültür Merkezi	Cumhuriyet Blv No:152, Konak	2713719	3843153		9
+Fransız Kultur Merkezi	İstiklal Caddesi 4, Beyoğlu	2898384	4103629	1	9
+İzmir Tango Kulübü	1392. Sk. tuna apt no:20 kat 3 D4, Konak	2714378	3843312		9
+İtalyan Kültür Merkezi	Meşrutiyet Caddesi 75, Beyoğlu	2897453	4103127		9
+Bergama Kültür Merkezi	Bergama	2717580	3911391		4
+Biga Amerikanca Kültür	Teceddüt Sokak 7, Biga	2724214	4022776	10	9
+Açı Çocuk Kulübü	Köknar Sok No:5/2, Milas	2778245	3729949	10	9
+Beyce Spor Kulübü	Hürriyet Mah. İzmir Cad. No:103, Simav	2893666	3909902		9
+Amerikan Kültür Bakirköy	Ebuziya Caddesi 63, Bakırköy	2887546	4097497	10	9
+Alfa Spor Kulübü	Dide, Bursa - Mudanya Yolu apt no:154	2890846	4036013	24	9
+Mudanya Kültür Sanat	Hanımeli Sk, Mudanya	2890434	4036168		9
+Kaplan Spor Kulübü	Uzgurlu İbrahim Sokak 13, Mustafakemalpaşa	2840852	4003809	24	9
+Pembe Kule Anaokulu	1. Barbaros Sk. No:7/1, Mudanya	2893554	4029252	10	9
+Kültürpark Metro İstasyonu	Kükürtlü, Osmangazi	2904067	4020031	30	9
+Yaşam Spor Kulübü	Zeki Müren Cd. no:12/A, Bafra	3591289	4156300	24	9
+6.45 Kaybedenler Kulübü	Fatih Sultan Mehmet Blv. no:147/a D:1, Nilüfer	2898000	4022782		9
+Kalamış Yelken Kulübü	ŞOK, Fener Kalamış Caddesi 59, Kadıköy	2903334	4097134	24	9
+Tirilye yelken kulüp	tirilye yat limanı sonu, Mudanya	2880239	4039127	1	9
+Adali Spor KulÜBÜ	Pelikan Sk. no 7, Küçükçekmece	2877659	4101047	24	9
+Ispirtohane Kultur Merkezi	8. Kısım, Bakırköy	2884441	4098493		9
+Sefaköy Kültür Merkezi	Tevfikbey Mh. Maslak Çeşme Cd. No:32-38 Küçükçekmece/İSTANBUL	2879760	4101524	13	9
+Keskin Spor Kulübü	Gültepe Mah.Bağlar Cad, Zeybek Sk. No:2/A, Küçükçekmece	2879142	4099657		9
+Yıldız Satranç Kulübü	Bahçeşehir 2. Kısım mahalle Mercedes Bulvarı 1.blok No: 24AG/07, Başakşehir	2864938	4108971	24	9
+Spradon Kuleler Bahçeşehir	Bahçeşehir 2. Kısım Mahallesi Şelala Caddesi Nisa Sokak No:5, Şamlar köyü/başakşehir	2868310	4107480		9
+Beyin Sporlari Kulubu	Ihlamur Sk. NO:1, Bahçelievler	2887129	4100357		9
+Beylikdüzü Yüzme Kulübü	Vatan Cd. No:22, Beylikdüzü	2860942	4098508	24	9
+İksd Binicilik Kulübü	Pirinççi Köy Yolu Sokak 77, Eyüpsultan	2885733	4116234		9
+Akşemsettin Kültür Merkezi	Şair Cem Sokak 26, Fatih	2894087	4101782		9
+İstanbul Okçuluk Kulübü	Necip Uysal Spor Kompleksi, Güneştel Sk. No:3/A K:-2, Bayrampaşa	2889980	4102854		9
+Gures Ihtisas Kulubu	Çıngıraklı Bostan Sk. NO.39, Fatih	2895222	4101165	24	9
+Kulaçoğlu Hukuk Bürosu	Eser İş Merkezi, Esentepe Mahallesi Kasap Sokak No:18 Kat: 8 Daire:, İstanbul	2901194	4106756		9
+Galata Sokak Kulübü	Balkon Çk. 2A, Beyoğlu	2897458	4102695	2	9
+Kule Optik&Lens	NO:5/A İST, Bereketzade Medresesi Sk, Beyoğlu	2897420	4102462	33	9
+Goblin Oyun Kulübü	Nailbey Sok. No:48/2, Kadıköy	2902566	4098876		9
+Marmara Spor Kulübü	Ekin Sk. No: 1/A, Şişli	2899754	4106898	24	9
+Bağlarbaşı Cimnastik Kulübü	Bağlarbaşı / Setbaşı / Üsküdar, Cumhuriyet Cd. No:39 Kat:3	2902712	4102813	24	9
+Saat Kulesi Üsküdar	Cumhuriyet Cad No:19/C, Üsküdar	2901710	4102544	33	9
+Kulunkoglu Unlu Mamuller	Mavi Atlas Sk. 15/A, Üsküdar	2901653	4102497	33	9
+Altunizade Kultür Merkezi	Sırma Perde Sk. No:23, Üsküdar	2903863	4101837		9
+HalisKurtça Kültür Merkezi	Ressam Salih Erimez Cad No:46, Kadıköy	2907177	4098618		9
+Ekol Spor Kulubu	Altunizade, Validebağ, Kalfaçeşme Sokak No:1, Kadıköy	2904205	4101234	24	9
+360 Kule Restoran	Küçük Çamlıca Mahallesi, Oyma Sokak, Televizyon Kulesi No:1, Üsküdar	2906546	4101595	1	9
+Kulaksız Taş Kavhe	Kulaksız Cad, Beyoğlu	2896341	4103815		9
+Amerikan Kültür Gaziosmanpaşa	Asil Sokak 2, Gaziosmanpaşa	2891275	4105814	10	9
+Kafkara Kültür ve Sanat	Güllü Sk. 3/A, Gaziosmanpaşa	2891441	4105910	2	9
+Kasımpaşa Spor Kulübü	Mimarsinan Bahçeköy Caddesi Çatal Çiftlik Sok No:26, Eyüpsultan	2892141	4115669		9
+Kemerköy Tenis Kulübü	Kemerburgaz Pirinççi Yolu No:14, Eyüpsultan	2890785	4116170		9
+Rusya Kültür Merkezi	Eski Osmanlı Sk. Dilan Sit. A Blok No:4 Kat:5 D: 9, Mecidiyeköy Yolu, Şişli	2899521	4106709	10	9
+Burdur Kültür Merkezi	Güzelleştirme Cd. No:3, Burdur	3028855	3772580		9
+Burdur Saat Kulesi	Ulucami Cad, Burdur	3028664	3771796	32	9
+Akatlar Kültür Merkezi	Zeytinoğlu Caddesi 8, Beşiktaş	2902750	4107856		9
+Levent Spor Kulubu	Hacı Adil Cd. No:20, Beşiktaş	2901495	4108283		9
+Garanti Kültür Merkezi	Cengiz Topel Caddesi 2, Beşiktaş	2903902	4108604	21	9
+Levent Kultur Merkezi	Çalıkuşu Sokak 10, Beşiktaş	2901862	4107623		9
+Kule İstanbul Cafe	Sarıyer Rumeli Feneri Yolu No:4359, İstanbul	2907358	4119239	1	9
+Boss Kültür Sanat	Melikşah Caddesi 64, Meram	3246450	3786881	2	9
+Süleyman Demirel Külliyesi	Atabey	3065822	3792621	21	4
+Aspark Kulekonakları Sitesi	Sarı Yakup Cad, Karatay	3251803	3785809		9
+Üçgen Çocuk Kulübü	1106. Sk. no:33/1, Isparta	3055816	3776940	10	4
+Erbil Spor Kulübü	1769. Sk. No: 21, Isparta	3054816	3776761		4
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3058195	3775340	10	9
+Kültür Koleji Isparta	124. Cadde 103, Isparta	3057489	3775472	10	9
+Boyner Konya KuleSite	Kule Site AVM, Kule Cd. No:8, Selçuklu	3249314	3788934	33	9
+Konya Kulesite Sbarro	Kule Cd. No:8 D:207, Selçuklu	3249315	3788943	1	9
+Kule Sini Restaurant	Musalla Bağları Mahallesi Kule Cad. Kule Plaza, D:37-39, Selçuklu	3249445	3788887	1	9
+Eskisehir Bilardo Kulübü	Mustafa Kemal Atatürk Cd No:184, Tepebaşı	3050853	3977843		9
+Emirdağ Kültür Evi	Çam Sk. No:1, Emirdağ	3115393	3901973		9
+Altıntaş Spor Kulübü	Garnizon Cd. 14/ b, Polatlı	3214540	3958564	10	9
+Amerikan Kültür Etimesgut	2052. Cadde 8, Etimesgut	3265968	3994762	10	9
+MotİF KÜLtÜR Merkezİ	Nevşehir Caddesi 28/1, Ürgüp	3485119	3862595		9
+Ankara Tenis Kulübü	575.Cad 8/32, Gölbaşı	3275934	3978104		9
+Atakule Amerikanca Kültür	Simon Bolivar Blv 5/2, Çankaya	3285598	3988493	10	9
+Kulu Konya Mutfagi	Ankara Caddesi 2098C, Kulu	3307376	3909228	1	9
+Midasin Kulakligi Studyolari	Başak Sk. 50/A, Çankaya	3286693	3990855		9
+Elazığ Kültür Derneği	Şht. Barış Kırıcı Sk. No:99/2, Çankaya	3284404	3993102		9
+Deniz Spor Kulübü	Şht. Gönenç Cd. 16/B, Çankaya	3284572	3992472	24	9
+Altan Kültür Merkezi	Kış Sk. No:66/5, Yalova	2928233	4064227		9
+Incirli Kultur Merkezi	1. Karıncadere Sokak 4, Yıldırım	2907785	4018382		9
+Bursa Vakıf Külliyesi	Çınarönü Cd. No:117, Yıldırım	2913439	4020095	9	9
+Adalar Kültür Derneği	Çınar Cd. No:86, Adalar	2913233	4087272		9
+Vadi Kule Kartal	Çanakkale Caddesi 58, Kartal	2917678	4090645	4	9
+Pendik Yelken Kulubu	Batı Mah, Pendik	2923447	4087148		9
+Hürriyet Kültür Merkezi	Abdi İpekçi Caddesi 31, Kartal	2922863	4090176		9
+Efsane06 Spor Kulubu	No:47, Mamak Cd	3288623	3993485	24	9
+Degirmendere Kultur Merkezi	Yali Mah, Gölcük	2977188	4071760		9
+Karlıtepe Kule Restaurant	Kirazlı Yayla Caddesi 136/1, Beykoz	2912259	4112422	2	9
+Bulgurlu Spor Kulübü	Ayçiçek Sk. No:9, Üsküdar	2908328	4101743		9
+Yenidünya SPOR Kulübü	Ender Sokak 1A, Üsküdar	2908167	4102118	24	9
+Beykoz Tenis Kulubu	Sarıkaya Cd. No:8, Beykoz	2909687	4111088		9
+Yakacık Kültür Merkezi	Samandıra Caddesi 1, Kartal	2922529	4091873		9
+Bilecik Saat Kulesi	İstiklal Mah, Bilecik	2998247	4013765	32	9
+Atevi Binicilik Kulübü	Cömert Sokak 16, Çekmeköy	2931228	4110032	24	9
+Çağlar Spor Kulübü	HASKÖY MAHALLESİ BAKIRLI SOKAK 2A HASKÖY MERKEZ CAMİİ ALTI, Keçiören	3287986	3997621	24	9
+Eser Spor Kulübü	Esertepe Mah 282. Cd. No:3 Şehit Erkan Ataman Parkı İç Saha, Keçiören	3283701	3999374	24	9
+Özok Spor Kulübü	Osmangazi Cd 11 /B, Keçiören	3285639	4000768	24	9
+Arena Spor Kulubu	55 evler mah terminal cad yalçın apt no17, Amasya	3584513	4066631	24	9
+Balkan Kültür Evi	Mehmet Ali Kağıtçı Sokak 59, İzmit	2990566	4076066		9
+Adıge Kultur Evi	Köprübaşı Ömer Efendi Köyü, Düzce	3103121	4082562	21	9
+Denef Tenis Kulübü	Hendek	3066888	4077792		4
+Kultur Surucu Kursu	Atatürk Blv. No:31/B, Düzce	3116332	4084106	10	9
+Samsun Tenis Kulübü	Samsun 2017 - Samsun Tennis Club -, Yenimahalle Mahallesi Çarşamba, Canik	3635886	4127660		9
+Samsun Şehir Kulübü	İstiklal Cd. No:56, 55030, İlkadım	3633250	4128706	1	9
+Bartın Kültür Merkezi	Hendek Yanı Caddesi 198, Bartın	3234920	4162919		9
+Diyarbakir Kültür EVİ	Telgrafhane Sokak 17, Sur	4023565	3791339		9
+Mardin Kültür Koleji	Kültür Caddesi 17, Artuklu	4071527	3733017	10	9
+Taşköprü Kültür Evi	Gizlice Cami Sk. No:5, Taşköprü	3421119	4151059		9
+Kültür Eğitim Kurumları	Gültepe Mahallesi Eflatun Caddesi No:20 ESF Center Kat:2, Batman	4113600	3791523		9
+Kulüp Bahçe Kafe	Fabrika Çk. No:3, Ortahisar	3972426	4100510	1	9
+Karadeniz Kulüp Restaurant	61100, Önder Sk, Ortahisar	3973072	4100606	1	9
+Çaykara Binicilik Kulübü	Çaykara binicilik at çiftliği	4023549	4072599		9
+Çayeli Kültür Merkezi	Karadeniz Sahil Yol Yanı, Çayeli	4071763	4108570		9
+Kulakkaya Aile Sofrası	Giresun Yavuzkemal Kulakkaya Yaylası, Dereli	3833929	4069954	1	9
+İl Kültür Ve Turizm Müdürlüğü	Cumhuriyet Caddesi 22A, Menteşe	2836643	3721132		9
+İl Kültür ve Turizm Müdürlüğü	Fatih Sultan Mehmet Blv. No:8, Süleymanpaşa	2752977	4097926		9
+Çeşmealtı Windsurf Ve Yelken Kulübü	No:, Yalı Cd. No:63, Urla	2675729	3838633		9
+Türkan Saylan Kültür Merkezi	Nar Sokak 5, Maltepe	2915660	4092458		9
+Uzunköprü Atatürk Kültür Merkezi	Uzunköprü	2668340	4124992		4
+Fethiye Atlı Spor Kulübü	Belen Kuyubaşı Sokak, D:26, Fethiye	2908749	3658203		9
+Pembe Kule Montessori Anaokulu	6783. Sk. No:56, Çiğli	2707992	3849189	10	4
+Elazıglılar Kultur Ve Dayanisma Dernegi	Yüzüncü Yıl, Muratpaşa	3069521	3689124		9
+Antalya Cimnastik Spor Kulübü	Doğuyaka mh.Termesos Blv. Günoğur Ap. 36/A Muratpaşa	3075164	3685099		9
+Acapella Kültür ve Sanat Akademisi	Güzeloba Mah. Çağlayangil Cad. No:19/A, Muratpaşa	3078445	3686145	10	9
+Silifke Cimnastik Spor Kulübü	Palmiye Sk. No:16, Silifke	3394087	3638383	24	9
+Mersin Kültür Eğitim Kurumları	52040. Sokak 15, Mezitli	3452629	3674942	10	9
+Yunus Emre Kültür Merkezi	64. Sokak 8, Etimesgut	3284732	3997906		9
+Hara Atlı Spor Kulübü	825. Sk. no:30, Güzelbahçe	2686700	3836396		4
+DİDİM AtatÜRk KÜLtÜR Merkezİ	1463. Sk. no:4, Didim	2726763	3736785		4
+Altın Raket Tenis Kulübü	698. Sk. No:5, Gaziemir	2714495	3830747		4
+Amerikan Kültür Dil Okulu	Güven mahallesi Onat Caddesi No:1 Kat:1-2 Şirinyer, Buca	2715232	3839208	10	9
+Kozalak Kultur Kitap ve Kafe	120. Sk. No:8/B, Buca	2716962	3839005	2	4
+Eren Kültür ve Sanat Merkezi	1403. Sokak 2A, Buca	2718239	3836821	21	9
+Mustafa Necati Kültür Merkezi	Ordu Cd. No:110, Karabağlar	2711191	3839757		9
+Ugur Kaya Spor Kulubu	8229/1. Sk. No:14, Çiğli	2705107	3849260		4
+Ahmet Piriştina Kültür Merkezi	6223. Sokak 24, Karşıyaka	2709732	3847385		9
+Reha Yurdakul Kültür Merkezi	Şehit Turan Bayraktar Parkı, Burhaniye	2697711	3950291		9
+Elazığ Kültür ve Dayanışma Derneği	Bozkurt Cd. 29 A, Konak	2714745	3842429		9
+Sanart Kültür ve Sanat Merkezi	Mimar Sinan Mahallesi, Ziya Gökalp Bulvarı Alsancak Mahallesi 1434., Konak	2714776	3843541	10	9
+Alsancak Su Sporları Kulübü	1420. Sokak 106D, Konak	2714936	3843388		9
+Nazim Hikmet Kültür Merkezi	Bahariye Caddesi, Ali Suavi Sk. No: 7, Kadıköy	2903040	4098923		9
+Nazım Hikmet Kültür Merkezi	Nazım Hikmet Kültür Mrk. İç Yolu, Yenimahalle	3277858	3996070		9
+Amerikan Kultur Dil Okullari	Mithatpaşa Cd No:34, Kütahya	2998454	3942209	10	9
+Bergama Kültür ve Sanat Vakfı	Atatürk Blv. No:54, Bergama	2717164	3911058		9
+EgeÜniversitesi Atatürk Kültür Merkezi	Mithatpaşa Caddesi 44, Balçova	2712596	3841550		9
+İzmir Sahne Spor Kulübü	Ali Rıza Avni Blv no:80/A, Karabağlar	2712294	3839915		9
+İzmir Deha Satranç Kulübü	Dumlupınar Cd. 48-1 A, Bayraklı	2719598	3845665		9
+Biga Atatürk Kültür Merkezi	Kıbrıs Şehitleri Caddesi, Biga	2725135	4022915		9
+Özel Amerikan Kültür Anaokulu	2393. Sk. No:16, Efeler	2780883	3785012	10	4
+Cihanoğlu Bilgi Ve Kültür Evi	Çankaya Caddesi 50, Efeler	2783983	3785324		9
+Bülent Ciğeroğlu Kültür Salonu	Akhisar	2782825	3892406		4
+Kula Zühtü Bey Konağı	Ahmet Atay Sk. No:13, Kula	2864888	3854788	1	9
+Manisa Kula Zafer İlkokulu	Zaferiye Mah. Divlit Cd, Kula	2865424	3855068	10	9
+Ozel Mini Kulup Anaokulu	280. Sk. No:6, Altıeylül	2789967	3962873	10	4
+Memlük Atlı Spor Kulübü	Bursa Çanakkale Yolu, Bandırma	2804586	4028511		9
+Baris Manco Kultur Merkezi	Reşit Paşa Cd. No:63, Avcılar	2872034	4098016		9
+Burç Kültür & Gösteri Merkezi	Altıparmak Caddesi 53, Osmangazi	2905226	4018967		9
+Bursa Yasam Kulturu Muzesi	3. Başar Sokak 9, Osmangazi	2905817	4018101	21	9
+Karabaş-ı Veli Kültür Merkezi	5. Çardak Sokak 2, Osmangazi	2906353	4017910		9
+Bursa Gokdere Kultur Merkezi	Kayhan Mh. Kayhan Cd, Osmangazi	2907163	4018383	21	9
+Bursa Nilufer Kültür Koleji	Bayraktepe Sk. No:6, Nilüfer	2895200	4021099	10	9
+FSM Kültür Kurs Merkezi	Neşe Sk. No:4, Nilüfer	2898168	4022865	10	9
+Buyuk Kulup Safran Restorant	Büyük Kulüp, Operatör Cemil Topuzlu Caddesi 42, Kadıköy	2905231	4096920	1	9
+Parlayan Yildizlar Spor Kulubu	Bağdat Caddesi 238, Kadıköy	2905779	4097229	24	9
+Bayburtlular Kültür ve Yardımlaşma Derneği	Osman Kavrakoğlu Sk, Süleymanpaşa	2750094	4098414		9
+Özgecan Aslan Kültür Merkezi	Bahadır Sk, Beylikdüzü	2867348	4097713	10	9
+Yuksek Rota Cocuk Kulubu	672. Sk. 1 B, Merkezefendi	2902705	3779211		4
+Kültür Sitesi Düğün Salonu	2001. Sk. No:64, Merkezefendi	2898646	3778817		4
+Avrupa Yelken Spor Kulübü	Çiroz Plajı, Bakırköy	2881029	4095670		9
+İkiz Efsane Spor Kulübü	Avcılar İstanbul TR, Yıldırım Beyazıt Cd. No:55	2870391	4100621	24	9
+Kul Erkek Öğrenci Yurdu	Su Yolu Cd. No:5, Esenyurt	2869826	4100313	4	9
+Büyükçekmece Atatürk Kültür Merkezi	Gazi Mustafa Kemal Cad No:43, Büyükçekmece	2859226	4101752		9
+Özdemir Taekwondo İhtisas Kulübü	İstanbul Cd. No:16/9, Küçükçekmece	2877128	4099026		9
+Evren Gök Spor Kulubü	Erdir Sk. No:1, Küçükçekmece	2879107	4100335	24	9
+Özel Bilim Kültür Koleji	Şht. Öğretmen A. Nafız Özbağrıaçık Sk. No:14, Bahçelievler	2886844	4100632	10	9
+Trakya Satranç Spor Kulübü	Adnan Doğu Cd. Emlak Konutları İş Merkezi D:1. Kat, Çorlu	2783869	4115752		9
+Çerkezköy Atatürk Kültür Merkezi	İstasyon Cd. No:1, Çerkezköy	2799704	4127798		9
+Cem Karaca Kültür Merkezi	"Carousel, Halit Ziya Uşaklıgil Caddesi 1", Bakırköy	2888077	4098055		9
+Zeytinburnu Kültür ve Sanat Merkezi	Temmuz Meydanı, Semiha Şakir Cd. No:15, Zeytinburnu	2890330	4099596	21	9
+Of Hayrat Kültür Ve Yardımlaşma Derneği	Ahmediye Cd. No:44, Fatih	2894582	4101381		9
+Araştırma Ve Kültür Vakfı (AKV)	Horhor Caddesi 4, Fatih	2895144	4101396		9
+Erdem Beyazıt Kültür Merkezi	Çinçin Dere Caddesi 78, Güngören	2887718	4102867		9
+İbb Bağcılar Kültür Merkezi	Ebubekir Kuran Kursu, Esenler Caddesi 50, Bağcılar	2886980	4103352		9
+Akabe Kültür Ve Eğitim Vakfı	Kahalbaşı Sokak 51-55, Fatih	2892925	4102292		9
+İhya İslami İlimler Külliyesi	Mevlanakapı Cd. No:61, Fatih	2892621	4101357	10	9
+İstanbul İlim ve Kültür Vakfı	Cüce Çeşmesi Sokak 6, Fatih	2895909	4101385		9
+Samil Egitim ve Kultur Vakfi	Bahariye Cd. Yeğiner Sitesi A Blok No:37 D:70, Kadıköy	2902855	4098704		9
+Istanbul Kafkas Kultur Dernegi	Nuhkuyusu Cd No: 110, Üsküdar	2903523	4102059		9
+DSI Spor Kulubu Libadiye	Libadiye Caddesi 54, Üsküdar	2906789	4100893	24	9
+Sadri Alisik Kultur Merkezi	Cihangir, Ağahamam Cad. Ağa Han No:1, Beyoğlu	2898199	4103172		9
+İstanbul Marmara Spor Kulübü	Barışık Sokak 18, Üsküdar	2903845	4101338		9
+Çınar Kültür ve Sanat Merkezi	Atıf Bey Sk. No:5, Üsküdar	2904261	4100991	21	9
+Kulaksizlar Pastry And Bakery Products	Yay Meydanı Cd. No:7, Şişli	2897530	4105105	33	9
+Gazi Eğitim ve Kültür Vakfı	İsmetpaşa Caddesi 53, Sultangazi	2889704	4110363		9
+Trump Kültür ve Gösteri Merkezi	Mecidiyeköy Yolu Cd. Trump Alışveriş Merkezi No:12, Şişli	2899260	4107012		9
+Pausa Enstitü Satranç Kulübü	Camlaralti mahallesi 6024 sokak, Kınıklı Cd. no: 29, Pamukkale	2909093	3774666	24	9
+Yeni Levent Spor Kulübü	Levent Anadolu Lisesi, Konaklar Mahallesi , Faruk Nafiz Çamlıbel, Beşiktaş	2901209	4108961		9
+Mustafa Kemal Kültür Merkezi	Uğur Mumcu Caddesi 8, Beşiktaş	2902794	4109232		9
+Yenikoy Spor Kulubu Tesisleri	Yeniköy mah Köybaşı Cad, Yalı Sk. No:3, Sarıyer	2906529	4111725	3	9
+Sosyal Yasam Ve Kultur Merkezi	Pelitlibağ Mah, Pamukkale	2909493	3776813	2	9
+Isparta Belediyesi Kultur Merkezi	Hilmi Çakmakçı Cd. No:51, Isparta	3054831	3776471		9
+Uşak Raket Tenis Kulübü	Kurşunluk Mah. Millet Cad. No:13 Uşak Merkez	2937722	3862941		9
+Aras Kargo Kulesite Şubesi	Feritpaşa Mahallesi Gürağaç Sokak No: 44, Konya	3249360	3788780		9

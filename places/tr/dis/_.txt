@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_76 3_52_80 3_53_78 3_64_79 3_52_79 3_53_81 3_53_83 3_53_82 3_52_83 3_56_73 3_69_77 3_55_73 3_61_73 3_58_73 3_57_73 3_59_72 3_65_79 3_59_73 3_57_80 3_53_79 3_68_75 3_66_74 3_75_81 3_82_79 3_61_74 3_69_73 3_72_72 3_70_77 3_57_82 3_77_74 3_54_76 3_58_72 3_60_72 3_60_73 3_61_72 3_62_73 3_54_74 3_70_74 3_72_82 3_63_73 3_64_72 3_65_72 3_64_73 3_67_72 3_58_81 3_66_73 3_67_73 3_68_73 3_61_77 3_59_81 3_57_81 3_88_79 3_54_75 3_74_74 3_54_73 3_58_77 3_71_73 3_58_82 3_53_77 3_54_77 3_74_76 3_54_79 3_71_77 3_71_74 3_55_75 3_56_76 3_54_80 3_54_81 3_54_78 3_81_82 3_55_74 3_79_81 3_76_81 3_55_76 3_55_77 3_56_75 3_56_74 3_57_76 3_55_78 3_55_80 3_56_77 3_57_78 3_55_79 3_56_80 3_56_79 3_55_81 3_58_80 3_55_82 3_58_75 3_61_75 3_54_82 3_74_73 3_63_82 3_59_80 3_69_75 3_71_81 3_79_82 3_54_83 3_56_82 3_76_76 3_64_82 3_79_78 3_64_75 3_83_82 3_63_81 3_59_74 3_75_75 3_58_74 3_60_75 3_60_74 3_63_75 3_63_74 3_70_73 3_65_75 3_59_75 3_64_74 3_60_81 3_58_76 3_59_78 3_59_76 3_58_79 3_60_79 3_62_77 3_61_79 3_62_78 3_63_77 3_62_76 3_60_78 3_63_76 3_60_77 3_65_76 3_60_76 3_68_74 3_67_75 3_68_76 3_67_76 3_69_76 3_70_84 3_70_76 3_68_77 3_67_77 3_68_78 3_69_79 3_68_79 3_70_79 3_70_78 3_73_75 3_67_79 3_66_79 3_81_74 3_65_80 3_59_82 3_61_81 3_63_80 3_62_80 3_67_82 3_66_80 3_67_81 3_69_81 3_60_82 3_61_82 3_62_81 3_62_82 3_65_82 3_64_81 3_68_82 3_70_81 3_70_82 3_71_72 3_72_73 3_73_72 3_71_80 3_72_80 3_72_74 3_78_75 3_73_80 3_72_76 3_71_83 3_73_74 3_73_81 3_73_82 3_73_76 3_74_79 3_74_82 3_64_83 3_75_74 3_76_73 3_76_75 3_77_75 3_78_77 3_77_73 3_80_75 3_80_74 3_79_74 3_79_79 3_80_77 3_81_75 3_79_76 3_80_76 3_82_75 3_68_83 3_67_83 3_70_83 3_81_77 3_77_81 3_78_81 3_78_80 3_78_79 3_78_82 3_75_82 3_80_80 3_80_81 3_80_82 3_82_74 3_82_77 3_83_75 3_83_77 3_84_76 3_84_75 3_83_74 3_84_74 3_85_78 3_86_78 3_86_79 3_85_74 3_86_77 3_86_76 3_82_82 3_86_81 3_83_83 3_88_75 3_87_75 3_84_82 3_85_82 3_86_82
+Efedent diş	Fatih Sultan Mehmet Cd. No:18/A, Bornova	2720620	3846423	6	9
+Turkuaz Dis Poliklinigi	Caddebostan Mahallesi Bağdat Caddesi Park Ap, D:242/A, Kadıköy	2905861	4097194	6	9
+DENTRAM Diş Klinikleri	Caddebostan Mahallesi, Bağdat caddesi, Hulusibey apt. No:253/4, Kadıköy	2906239	4097035	6	9
+Galaksi Diş Kliniği	Çobançeşme E5 Yan Yol Caddesi 20, Bakırköy	2883389	4099072	6	9
+Gülenyüz Diş Polikliniği	Salih Omurtak Caddesi 1, Çorlu	2783132	4115276	6	9
+İnci Diş Başakşehir	Başakşehir Mh Yeşilvadi Cad. Metrokent AVM D:1 3/2F	2880345	4110688	6	9
+Swisstanbul Diş Kliniği	Bağdat Cad. Cin Apt No:124-2, Kadıköy	2904558	4097867	6	9
+BDD Boğaziçi Diş	Cumhuriyet Caddesi 63, Üsküdar	2902968	4102798	6	9
+Dentart Diş Kliniği	Koşuyolu Cd. No:57, Kadıköy	2903707	4100928	6	9
+Alman Diş Polikliniği	Geçit Sokağı 4/A, Şişli	2898784	4106627	6	9
+İnci Diş Levent	Sultan Selim Cd. No:22/A, Kağıthane	2900364	4109063	6	9
+Şefikcan diş polikliniği	şefikcan, Selçuklu	3247431	3788162	6	9
+Klas Diş Polikliniği	Zübeyde Hanım Blv No:113 / A, Tepebaşı	3052496	3978302	6	9
+Labordent Diş Polikliniği	Ahievran Blv. no:9, 40200, Kırşehir	3415770	3915467	6	9
+Koray Diş Klinik	Bahçelievler Mah. Aydınlı Yolu Cad, Fulya Sk. No:1 D:1, Pendik	2923893	4088142	6	9
+İstanbul Diş Akademisi	Hanımeli Cd. No:3/B, Maltepe	2914068	4093513	6	9
+Keşan Devlet Diş Hastanesi	Necati İşcan Cd. No:7, Keşan	2663832	4084922	5	9
+Dentoper Fethiye Diş Kliniği	Mustafa Kemal Blv. No:102, Fethiye	2912434	3663649	6	9
+Beyaz İnci Diş Kliniği	Gazi Mustafa Kemal Blv. Salih Derkuş Apt No.4, Mezitli	3453605	3675279	6	9
+Diş Hekimi Uğur Erçiftci	Menderes Cd. No: 164/A, Buca	2715840	3839127	6	9
+İzmir Eğitim Diş Hastanesi	Fevzi Paşa bulvarı akıncı mah.No:172/2, Basmane Garı, Konak	2714173	3842232	6	9
+Ertugrul Ozyurek Dis Klinigi	Doğan Avcıoğlu Cd. 22 A D:5, Nilüfer	2891538	4021886	6	9
+Bahçeşehir Dinamik Diş Kliniği	Mercedes Bulvari No:28 İç Kapı No 16, Başakşehir	2864644	4109153	6	9
+Kadıkoy Verem Savası Dispanseri	Kızılay Sokak 7, Kadıköy	2903323	4099292	6	9
+Uskudar Verem Savası Dispanseri	Bestekar Selahattin Pınar Sokak 17, Üsküdar	2901175	4101815	6	9
+Hospitadent Camlica Dis Hastanesi	Kısıklı Mah, Alemdağ Cd No:77, Üsküdar	2907437	4102277	6	9
+Dentgroup Koşuyolu Diş Kliniği	Kalfa Çeşmesi Sk. No:28, Kadıköy	2904082	4101053	6	9
+Cem Alanya Diş Hekimi	Şafak Ap, Ihlamurdere Cd. No:93/B D:3, Şişli	2900220	4104726	6	9
+Hospitadent Mecidiyekoy Dis Hastanesi	Akıncı Bayırı Sk. No:8, Şişli	2899733	4106598	6	9
+Özel Kütahya Uzman Diş	Çinigar Cd. No:9 D:B, Kütahya	2998852	3942542	6	9
+7'den 70'e Diş Kliniği	Hat Boyu Caddesi 32C, Pendik	2922942	4087948	6	9
+Dentes Estetik Diş Kliniği	Bağdat Cad. No:449/5, Kadıköy	2908328	4095913	6	9
+Erdal Ultav Diş Kliniği	Mehmet Şevkipaşa Sokak 5B, Kadıköy	2910117	4095797	6	9
+Ümran Diş Namık Kemal	Talatpaşa Cd No: 54, Ümraniye	2909516	4101577	6	9
+Lumident Ağız ve Diş Sağlığı	Atatürk Sokak 14, Safranbolu	3268185	4125183	6	9
+Zileli Ağız ve Diş Sağlığı Polikliniği	Demircioğlu Cd. No:93/1, Çanakkale	2641271	4014582	6	9
+Akdeniz Universitesi Dis Hekimligi Fakultesi	P.K.10 Dumlupınar Bulvarı Kampüs, Kepez	3065939	3689949	6	9
+Antalya Ağız ve Diş Sağlığı Hastanesi	75. Yıl Cd. No:148, Kepez	3064690	3691576	5	9
+Aladağ Diş ve Ağız Sağlığı Polikliniği	Kumluca	3029140	3636594	6	4
+Rengarenk Ağız ve Diş Sağlığı Polikliniği	Gazi Mustafa Kemal Blv. 93/A, Konyaaltı	3062629	3687369	6	9
+Can Agiz ve Dis Sagligi Poliklinigi	20. Sk. Aktaş Apt No:1/1, Konyaaltı	3061754	3685315	6	9
+Ozel Alaiye Beyaz Dis Poliklinigi	Şekerhane Mah. Halimağa Cd. Lale Plaza İş Merkezi No:6, Alanya	3200020	3654538	6	9
+Alanya Ağız ve Diş Sağlığı Merkezi	Fidanlık Caddesi 83D, Alanya	3204602	3654036	6	9
+Dişpark Ağız ve Diş Sağlığı Polikliniği	Çetin Emeç Cd. 52/A, Manavgat	3143665	3678279	6	9
+Bornova Ağız ve Diş Sağlığı Merkezi	293/1. Sk No:2, Bayraklı	2718235	3844966	5	4
+Nazilli Ağız ve Diş Sağlığı Merkezi_	Yedi Eylül Caddesi 32, İncirliova	2830966	3791039	6	9
+Baldent Ağız ve Diş Sağlığı Polikliniği	Paşa Alanı, Paşa Alanı mah. 200. sok. kamçı apt. D:no:7A, 200. Sk, Karesi	2790982	3966633	6	9
+Dentaplan Ağız ve Diş Sağlığı Kliniği	Berk Plaza, Sanayi Cd. 592/2, Osmangazi	2895369	4025572	6	9
+Dentipol Ağız ve Diş Sağlığı Polikliniği	İstiklal Cd. No:52, Avcılar	2870854	4099927	6	9
+Esendent Ağız ve Diş Sağlığı Merkezi	Pazaryolu Sokak Sedai İş Merkezi 2/E, Esenyurt	2866746	4102784	6	9
+Korudent Ağız ve Diş Sağlığı Polikliniği	Cennet Mahallesi E 5, D-100 Kuzey Yanyolu No:108, Küçükçekmece	2878115	4098563	6	9
+Bağcılar Ağız ve Diş Sağlığı Hastanesi	Velioğlu Cd. No:93, Bağcılar	2884192	4105034	5	9
+Dr. Mehmet Eker Dis Klinigi	615. Sk. NO:2-4 D:11/A, Bağcılar	2885849	4102094	6	4
+Kirklareli Agiz ve Dis Sagligi Merkezi	Çamlık Sk. No:49/2, Kırklareli	2722562	4174324	6	9
+Yuvam Istanbul Disabled Care Center	Ahmet Hamoğlu Cd, Silivri	2820813	4108021		9
+İlkdent Ağız ve Diş Sağlığı Polikliniği	Esenler Cd. No:105/A, Bayrampaşa	2890167	4103408	6	9
+Dentetik Ağız ve Diş Sağlığı Polikliniği	Şht. Cahar Dudayev Cd. No:15, Ataşehir	2907499	4099586	6	9
+Göztepe Ağız ve Diş Sağlığı Merkezi	Merdivenköy Caddesi 28, Kadıköy	2906019	4098718	6	9
+İstanbul Kent Üniversitesi Diş Hastanesi	Sıraselviler Cd. No:71, Beyoğlu	2898406	4103343	6	9
+Allianoi Ağız ve Diş Sağlığı Kliniği	Vali Konağı Cd. No: 97 Kat: 2 Da: 3-4, Şişli	2899142	4105180	6	9
+İkiyaka Ağız Ve Diş Sağlığı Polikliniği	Şarlı İş Merkezi, Büyükdere Caddesi 103, Şişli	2900261	4106710	6	9
+İstanbul Okan Üniversitesi Diş Hastanesi	Oya Sk. 23/A, Şişli	2900242	4106937	5	9
+Adalya Agiz ve Dis Sagligi Poliklinigi	Atatürk Blv. NO:430, Döşemealtı	3060155	3702111	6	9
+Adent Ağız ve Diş Sağlığı Polikliniği	Bilgin Sk. No:1 D:4, Beşiktaş	2902049	4107583	6	9
+Burdur Ağız Diş Sağlığı Merkezi	Kışla Caddesi 4, Burdur	3033231	3775271	6	9
+Klident Ağız ve Diş Sağlığı Polikliniği	Karaman Cd. No:51 D:E, Karatay	3250122	3786216	6	9
+Dentpremium Ağız ve Diş Sağlığı Polikliniği	Enntepe Alışveriş ve Eğlence Merkezi, Kahraman Sokak No:1/7 A Blok, Karatay	3249907	3788637	6	9
+Eskişehir Ağız ve Diş Sağlığı Merkezi	Piri Reis Cd. No: 28, Odunpazarı	3052053	3974962	5	9
+Kütahya Ağız ve Diş Sağlığı Hastanesi	Hayme Ana Caddesi 26, Kütahya	3001431	3940968	5	9
+Akademya Agiz ve Dis Sagligi Poliklinigi	Güzelyurt, Vefa Küçük Cd. No: 21/A, Nevşehir	3473431	3864573	6	9
+Parladent Ağız ve Diş Sağlığı Polikliniği	Park Apt, Mustafa Kemal Paşa Blv. 24/A, Melikgazi	3550135	3871646	6	9
+Denttera Ağız ve Diş Sağlığı Polikliniği	Mustafa Kemal mahallesi Maidan iş Merkezi 2118. Cadde , B blok ofis, Çankaya	3276474	3991019	6	9
+Flydent Ağız ve Diş Sağlığı Polikliniği	Beştepe Mah. Nergiz Sk. No: 7 A İç Kapı No: 56, Yenimahalle	3280898	3991427	6	9
+Gönül Ağız ve Diş Sağlığı Polikliniği	Mimar Cd. 54-C, Çankaya	3283279	3988347	6	9
+Ersoz Ağız ve Diş Sağlığı Merkezi	Şht. Adem Yavuz Sk. No:12, Çankaya	3285159	3992028	6	9
+Gürses Dental Kayseri Diş Hastanesi	Atatürk Blv. No:49/A, Kocasinan	3548084	3872419	6	9
+Uzdent Ağız ve Diş Sağlığı Merkezi	Çiçek Sokak 25B, Kocasinan	3548154	3872388	5	9
+Vatan Ağız ve Diş Sağlığı Polikliniği	Yüksekoba Modern Sitesi, Derya Cd. No:103/D E Blok, Yıldırım	2909522	4021553	6	9
+Duaçınarı Diş ve Ağız Sağlığı Merkezi	3. Hastane Sk. No:11, Yıldırım	2909165	4018971	5	9
+Bursa Ağız ve Diş Sağlığı Merkezi	Emniyet Caddesi 13, Yıldırım	2912790	4018555	5	9
+Kartal Ağız ve Diş Sağlığı Merkezi	Barbaros Hayrettin Paşa Caddesi 50, Kartal	2920143	4091208	6	9
+Inegol Agiz ve Dis Sagligi Merkezi	Alanyurt Cd No:132, İnegöl	2951431	4010753	5	9
+Alpi Ağız ve Diş Sağlığı Hastanesi	Akdeniz Caddesi 46, Pendik	2925764	4087952	6	9
+Melan Agiz ve Dis Sagligi Poliklinigi	Suadiye Mah. Bağdat Cad. Ark 399 B Blok No:399, D:1C, Kadıköy	2907878	4096136	6	9
+Dentropol Ağız ve Diş Sağlığı Merkezi	Prof. Dr. Necmettin Erbakan Cd no:51, Ataşehir	2912049	4097419	6	9
+Special Çamlıca Dent Diş Kliniği	Hacı Arif Bey Sk. No:41, Üsküdar	2908003	4102713	6	9
+Dentakademi Ağız ve Diş Sağlığı Merkezi	Atatürk Cd. No:122, Maltepe	2913613	4093184	6	9
+Ümran Ağız ve Diş Sağlığı Merkezi	Zübeyde Hanım Cd. No:28 D:1A, Üsküdar	2907623	4105317	6	9
+Beykoz Ağız Ve Diş Sağlığı Merkezi	Vatan Caddesi 32, Beykoz	2909163	4109714	6	9
+Dentalpark Ağız ve Diş Sağlığı Polikliniği	Yunus Emre Cd. No:2 D:1, Üsküdar	2909056	4101699	6	9
+Aliadent Ağız ve Diş Sağlığı Kliniği	Mustazaf Sk. No:10, Sultanbeyli	2926593	4096820		9
+Maksident Agiz ve Dis Sagligi Poliklinigi	Turgut Özal Cd. No:139/1, Çekmeköy	2922894	4103143	6	9
+DentBolu Ağız ve Diş Sağlığı Polikliniği	3, İzzet Baysal Devlet Hst. Blv. Gazi Konutları No 35A, Bolu	3158125	4073899	6	9
+Seymet Ağız ve Diş Sağlığı Polikliniği	Ayvalı Cd. NO:41/A, Keçiören	3282782	3997288	6	9
+Çankiri Agiz Ve Dis Sagligi Merkezi	Tuncay Okulu Karşısı, Çankırı	3360572	4060360	6	9
+Doğa Ağız ve Diş Sağlığı Polikliniği	Şahinbey Cd. 97/a, Çekmeköy	2919361	4102251	6	9
+Hayat Ağız Ve Diş Sağlığı Polikliniği	Vatan Cd. 25/3, Yenimahalle	3279173	3996623	6	9
+Marjinal Agiz ve Dis Sagligi Poliklinigi	NO:55 İÇ KAPI, ÖMERAĞA MAHALLESİ ŞAHABETTİN BİLGİSU CADDESİ DOSTLUK, İzmit	2992941	4076204	6	9
+Samsun Ağız Ve Diş Sağlığı Hastanesi	Lise Cd. No:83, İlkadım	3633558	4127621	6	9
+Karaköprü Ağız ve Diş Sağlığı Hastanesi	Atatürk Blv. No:59, Karaköprü	3880602	3722046	5	9
+Bayburt Ağız Ve Diş Sağlığı Merkezi	Vali Nihat Üçyıldız Cd. No:13, Bayburt	4022383	4025383	6	9
+Ozel Dincalya Agiz ve Dis Sagligi Poliklinigi	Güvenlik Mahallesi Vatan Bulvarı, 282. Sk. 45/B, Muratpaşa	3068316	3690477	6	9
+Moon Ozel Agiz ve Dis Sagligi Poliklinigi	Fabrika Cd. 14/2, Alanya	3204749	3654180	6	9
+Özel Çağlayan Ağız Ve Diş Sağlığı Polikliniği	Taşocağı Caddesi 50A, Kağıthane	2898444	4107655	6	9
+Esdent Didim Ağız ve Diş Sağlığı Polikliniği	1. Sk. No: 6/A, Didim	2727709	3735654	6	4
+Zirve Dental Agiz ve Dis Sagligi Poliklinigi	Karakol Cd. No:3/A, Didim	2727692	3735615	6	9
+Özel Şifa Ağız ve Diş Sağlığı Polikliniği	Atatürk Blv. No:166, Didim	2726690	3737298	6	9
+Ozel Estetik Agiz ve Dis Sagligi Poliklinigi	Gazi Blv. No:31/A, Uşak	2941066	3867078	6	9
+Lozan Dent Agiz ve Dis Sagligi Poliklinigi	Şair Eşref Blv. No:3, Konak	2713860	3842535	6	9
+Diş Hekimi Gürkan Metin - Dream Smiles	Ali Çetinkaya Blv No:9, Konak	2714122	3843491	6	9
+Ozel Ilke Agiz ve Dis Sagligi Poliklinigi	Halide Edip Adıvar Cd. No:22, Üçyol, Konak	2712238	3840422	6	9
+Pro Estetik Ağız ve Diş Sağlığı Polikliniği	375. Sk. No:16/A, Bornova	2718981	3845006	6	4
+Özel Smyrna Ağız ve Diş Sağlığı Polikliniği	283/14. Sk, Bayraklı	2718519	3845616	6	4
+Diş Hekimi Hatice Yağmur Dilek Yalkın	İbrahim Gökçen Blv. Cihan Apt No:60/2, Şehzadeler	2742759	3861667	6	9
+Özel Mola Ağız ve Diş Sağlığı Polikliniği	Vatan Sokak No: 2, Alaşehir	2851884	3835809	6	9
+Klinik Bursa Ağız ve Diş Sağlığı Polikliniği	Metro istasyonu çıkışı, Fethiye Mahallesi Sanayi Caddesi No:327/B, Nilüfer	2897538	4023657	6	9
+Özel DM Ağız ve Diş Sağlığı Polikliniği	Sanayi Cd. No:173 D:F, Nilüfer	2898397	4023032	6	9
+Smartdent Akademi Ağız ve Diş Sağlığı Polikliniği	Fatih Sk. No:1/1, Bahçelievler	2884262	4099668	6	9
+Dentaliva Basaksehir Agiz ve Dis Sagligi Poliklinigi	Hürriyet Bulvari 131/A, Başakşehir	2879124	4109813		9
+Bahcelievler Dentopia Dis Hastanesi - Cocuk Dis	No:, Ömür Sk. No:1, Bahçelievler	2887065	4099843	5	9
+İstanbul Ortodonti Ağız ve Diş Sağlığı Polikliniği	Anadolu Caddesi 12, Beylikdüzü	2862944	4100304	6	9
+Özel Eliz Ağız Ve Diş Sağlığı Polikliniği	Koyuncu Sk. No:20/A Kat:1, Fatih	2893058	4101621	6	9
+Dent-10 Ağız ve Diş Sağlığı Polikliniği	Koşuyolu Caddesi 30, Kadıköy	2903801	4101091	6	9
+Ozel Naturadent Agiz ve Dis Sagligi Poliklinigi	Eski Edirne Asf. No:80 D:1, Gaziosmanpaşa	2890190	4106264	6	9
+Dent Nis Implantoloji ve Estetik Dis Klinigi	Narin Apartmanı, Vali Konağı Cd. 167/4, Şişli	2899563	4105543	6	9
+Mebadent Sisli Agiz ve Dis Sagligi Poliklinigi	Somer Apt, Büyükdere Cd. No:64C, Şişli	2899690	4106638	6	9
+Klinik İstanbul Ağız Diş Sağlığı Polikliniği	Büyükdere Cd. No: 95/3, Şişli	2900142	4106688	6	9
+Özel Deltadiş Ağız ve Diş Sağlığı Polikliniği	BLN Levent, Talatpaşa Cd. no:80/A, Şişli	2900230	4107880	6	9
+Özel DentalClinic Ağız ve Diş Sağlığı Polikliniği	Levent, Akçam Cd No:20 K:2 D:3 4, Kağıthane	2900931	4108667	6	9
+Ege Sümer Ağız ve Diş Sağlığı Merkezi	Prof. Dr. N.H. Fişek Sk. No:11, Merkezefendi	2908261	3778071	6	9
+Diş Hekimi Fethi Bayar Dental Clinic	Saltak Cd. Haznedar İş Merkezi No:63 Kt.6-7, Merkezefendi	2908238	3777902	6	9
+Özel Sadem Ağız ve Diş Sağlığı Polikliniği	491. Sk. No:5, Merkezefendi	2908198	3778161	6	4
+Beyaz İnci Ağız ve Diş Sağlığı Grubu	495. Sokak 11, Merkezefendi	2908181	3778202	6	9
+Özel Yiğit Ağız ve Diş Sağlığı Polikliniği	Şair Seyfi Sk. No:10/A, Selçuklu	3248031	3788746	6	9
+Beyaz Meram Ağız ve Diş Sağlığı Polikliniği	Yeni Meram Cd. No: 33/A	3247102	3786882	6	9
+Özel Oldcitydent Ağız Ve Diş Sağlığı Hastanesi	Yüceler Sokak 9, Tepebaşı	3052333	3977641	6	9
+Cemal Sisman Agiz ve Dis Sagligi Poliklinigi	Türkmenbaşı Blv. No: 66 A, Çukurova	3527255	3704488	6	9
+Ercan Uzun AĞIz Ve DİŞ SaĞLiĞI PolİKlİNİĞİ	Ali Bozdoğanoğlu Blv HILMI KARAÖRS SITESI B BLOK NO: 42 B, Seyhan	3528167	3702139	6	9
+Erol Toklu Ağız ve Diş Sağlığı Polikliniği	Yeşilköşe Sitesi, Güzelyalı 81151. Sokak, Turgut Özal Blv. A Blok K:1, Çukurova	3529977	3704802	6	9
+Maya Dis Oral and Dental Health Center	Mahallesi, Lalezade Cd. 23/A, Melikgazi	3549369	3871580	6	9
+Viadent Kocatepe Ağız ve Diş Sağlığı Polikliniği	Bankacı Sk. No:2 D:1, Çankaya	3285907	3991499	6	9
+HF Dental Ağız ve Diş Sağlığı Polikliniği	Remzi Oğuz Arık Mahallesi Tunalı Hilmi Caddesi No.80 Kat.3 Daire No.2, Çankaya	3286099	3990670	6	9
+Elzem dent ağız ve diş sağlığı polikliniği	Bostancık Cd. 129/A, Altındağ	3294148	3996378	6	9
+ASM Dent Ağız ve Diş Sağlığı Polikliniği	Muhsin Yazıcıoğlu Cd 61 A, Pendik	2927436	4089485	6	9
+Gebze Çapa Ağız ve Diş Sağlığı Polikliniği	İbrahim Ağa Cd. No:40, Gebze	2943103	4080356	6	9
+Mayra Diş Kliniği (Mayra Dental Clinic)	Aziz Tokgöz İş Merkezi, Kıymetdar Sk. No:3 D:5 D:6, Ümraniye	2908356	4102398	6	9
+His Dental Agiz ve Dis Sagligi Merkezi	Alemdağ Cd. No:583, Ümraniye	2917554	4101758	6	9
+Özel Aydosdiş Ağız ve Diş Sağlığı Polikliniği	Şanlıurfa Cd. No:62, Sultanbeyli	2926046	4096728	6	9
+Yeni Diş Ağız ve Diş Sağlığı Merkezi	Atatürk Cd. No:118 D:1B, Sancaktepe	2921544	4100808	6	9
+Klinik 14 Dis Estetigi ve Implant Poliklinigi	Akşemseddin Sk. B Blok No:14/9 Kat: Zemin, Bolu	3159078	4073280	6	9
+Ozel Teras Agiz ve Dis Sagligi Poliklinigi	İdealist Kent Cd. No: 5 D:13, Ümraniye	2918018	4101380	6	9
+Özel Mavi Ağız ve Diş Sağlığı Merkezi	ÖZEL MAVİ AĞIZ ve DİŞ SAĞLIĞI MERKEZİ, Demokrasi Cd. No:22, İzmit	2996809	4076604	6	9
+Özel Marka Ağız ve Diş Sağlık Merkezi	Arastapark AVM, Akasyalar Cd. No:24/1-11, İzmit	2997588	4076738	6	9
+Zonguldak Ereğli Ağız Ve Diş Sağlığı Merkezi	Kaynarca Caddesi 305, Ereğli	3145681	4126798	6	9
+Dentomed Şana Ağız ve Diş Sağlığı Polikliniği	Devlet Karayolu Caddesi Sabırlar İş Merkezi D:45/52, Yomra	3984218	4096208	6	9
+Özel Avrupadent Güzelbahçe Ağız ve Diş Sağlığı Polikliniği	Mithatpaşa Cd. No:108/B, Güzelbahçe	2689140	3837824	6	9
+Özel Klinik Aydın Ağız ve Diş Sağlığı Polikliniği	İzmir Blv. no:31/15, Efeler	2784049	3783821	6	9
+Atadent Balikesir Ozel Agiz ve Dis Sagligi Poliklinigi	100. Yıl Teknik Lisesi Cd. No:99/A, Altıeylül	2789899	3962881	6	9
+Özel Çağdaş Yaşam Ağız ve Diş Sağlığı Polikliniği	Konak Mah, Nilüfer	2898124	4020932	6	9
+Dent X Küçükköy Ağız ve Diş Sağlığı Polikliniği	Turgut Reis Cd. No:2-6 D:C, Gaziosmanpaşa	2891373	4108749	6	9
+Sarıyer Beyaz İnci Ağız ve Diş Sağlığı Polikliniği	Şht. Mithat Yılmaz Cd. Kayadibi Sok D:2-3, Sarıyer	2905574	4116794	6	9
+Canpol Ağız ve Diş Sağlığı Polikliniği (Dental Clinic)	734 sokak. Hoşnudiye Mah. Cassaba Modern Avm Karşısı, Tepebaşı	3050044	3978473	6	9
+Özel Kütahya Dumlupınar Ağız ve Diş Sağlığı Polikliniği	Atatürk Blv. No: 18 / A, Kütahya	2998740	3942164	6	9
+Ozel Yakup Andac Agiz ve Dis Sagligi Poliklinigi	Cemalpaşa Mah. Toros Cad. No: 8 Kardeşler Apt A Blok Kat: 1 D: 2, Seyhan	3533131	3700253	6	9
+Gordion Dent Ankara Agiz ve Dis Sagligi Poliklinigi	Mekik Plaza, 1443 Sk B Blok 49-G, Çankaya	3281158	3989968	6	9
+Dt. Aysegul Ozturk Agiz ve Dis Sagligi Klinigi	Yeni Bağdat Cd. No:452, Gebze	2943707	4080177		9
+Ozel Eryaman Dentestetik Agiz ve Dis Sagligi Poliklinigi	285. Sk. Dolphin İş Merkezi (Eryaman Evleri No:3/42, Etimesgut	3262218	3997409	6	9
+Ozel Eryaman Baskent Agiz ve Dis Sagligi Poliklinigi	1419. Cd. No:18, Etimesgut	3265761	3996892	6	4
+Özel Klinik 27 Ağız ve Diş Sağlığı Polikliniği	Maraşal Fevzi Çakmak Blv. No:90-B, Şehitkamil	3735665	3707485	6	9
+Sanita Sağlık Grubu - Şişli Ağız Ve Diş Sağlığı Merkezi	Darülaceze Cd. No :18, Şişli	2897903	4106517	5	9
+Uskudar Ahmet Yuksel Ozemre Agiz ve Dis Sagligi Merkezi	Prof. Dr. Beynun Akyavaş Cd. No:94, Üsküdar	2906844	4105251	6	9
+Confidental by Uzm.Dt.Burak İrfan İçten Ağız Dış ve Çene Cerrahisi Uzmanı	563. Sk. no:10/a, Fethiye	2912425	3662475	6	4
+Panel-İş Display Lcd Led Tv Panel Tamir Merkezi	İbrahim Paşa Türbesi Sk. 42b, Fatih	2892471	4100484		9
+Maltepe Bilim Diş Kliniği ( Nöbetçi Dişçi Maltepe ) ( Maltepe Diş Hekimi )	Bağdat Cad. No:244A, Maltepe	2912341	4093558	6	9
+Disleksi	1403. Sk. No:6, Buca	2718295	3836846	10	4
+Diş	Abdi İpekçi Caddesi 55A, Bayrampaşa	2891225	4103730	6	9
+DiscusShops	Mahallesi, Kabil Cd. No: 103/A, Çankaya	3282746	3987852	33	9
+Dışkapı	Şht. Ömer Halisdemir Blv No:1, Altındağ	3285891	3995339	5	9
+Dişvest	06420 Cumhuriyet Mahallesi, Selanik Cd No:1/9-10, Çankaya	3285517	3992288	6	9
+Dişmer27	Abdulkadir Aksu Bulvarı 130A, Şehitkamil	3733075	3705652	6	9
+Tanz Disco	Marmara	2750115	4050320		4
+Disa Otomotiv	Ulaş OSB Mah, İstanbul Edirne Yolu, No:139, D100 Caddesi No:139, Ergene	2766184	4126105		9
+Fabba Display	Büyük Coşkun Sk. Ali Enderer İş Merkezi Sit No: 1/101, Bayrampaşa	2891074	4104632	33	9
+Mutlu Dişler	Akkavak Sok. No:13, Şişli	2899254	4105167	6	9
+Dışkapı Ruspazarı	Dışkapı, Altındağ	3286119	3995347	33	9
+Portakal Dis	Tazegül Sok. No:9, Pendik	2924505	4088204	6	9
+Anadolu Diş	D-100 Yanyolu No:1, Pendik	2926188	4087724	6	9
+Diş Arena	M1 Kartal, Yalnız Selvi Caddesi 6	2920326	4091502		9
+Discovery Hotel	Kule Sk. No:17, Ümraniye	2914299	4099809	4	9
+Nano Diş	Şeyh Şamil Caddesi 13CT, Kartal	2921382	4093138	6	9
+Bora Diş Deposu	Piri Reis Cd. 24A, Muratpaşa	3068280	3688778		9
+Kumluca Dis Hastanesi	Kumluca	3028137	3633396	6	4
+Zorlu Dis Poliklinigi	Güllük Cd. No: 95/ C, Muratpaşa	3069306	3689364	6	9
+Buyukgebiz Dis Poliklinigi	Mevlana Cd. No:54/BB B Blok, Muratpaşa	3071595	3689304	6	9
+Bodrumdent Diş Polikliniği	Jandarma kavşağı şok market arkasi gediz sok no 4 konacik, Bodrum	2740347	3704366	6	9
+Beyaz Diş Polikliniği	Cemali Dağyaran Sk. No:8/A, Kuşadası	2726638	3785941	6	9
+Gürkaynak Diş Kliniği	Kültür Mahallesi, Cumhuriyet Bulvarı, No:135 Adil Bey Apt. D:1, D:2, Konak	2713583	3843053	6	9
+Kuyumcu Diş Kliniği	Plevne Blv. No:19 K:3 D:7, Konak	2714148	3843087	6	9
+MyndosDent Diş Kliniği	Eskidere Sk No:24 A D:1, Bodrum	2741659	3703740	6	9
+Diş Hekimliği Fakültesi	Bahçelievler	2887076	4100166	6	4
+Noorzad Diş Polikliniği	Atatürk Blv. No:4/2, Esenyurt	2867168	4105578	6	9
+Birinci Diş Bahçeşehir	No: Bahçeşehir 2. Kısım Mahallesi O-3, Başakşehir	2868278	4106383	6	9
+Lotus Diş Kliniği	Centro Beykent, Alemdağ Cd. No:2 D:2 No:41, Büyükçekmece	2862650	4101466	6	9
+Dişhekimi Murat ÇAVUŞ	muhittin mah. omurtak cad.kazım inan apt.kat.1 d.4, Çorlu	2781758	4115512	6	9
+Atakan Diş Kliniği	yeni mah. istanbul cad. hacer üstüner apt no:91 k:1 d:4, Lüleburgaz	2735899	4140421	6	9
+Medica Diş Kliniği	Murat Hüdavendigar Cd. No:104 D:106A, Lüleburgaz	2735900	4140197	6	9
+Dip Disco Kadıköy	Güneşlibahçe Sok. 53/A, Kadıköy	2902386	4098866		9
+Kuzey Diş Deposu	Sıra Cevizler Caddesi 142, Şişli	2898662	4106154	6	9
+DENTDESIGN Diş Polikliniği	DENTDESIGN AĞIZ VE DİŞ SAĞLIĞI POLİKLİNİĞİ, Merkez Mahallesi, Şişli	2898705	4105944	6	9
+Atlas Diş Hastanesi	Anadolu Caddesi 40, Kağıthane	2897937	4109694	6	9
+Fundental Diş Kliniği	Abide-i Hürriyet Cd No:148 Kat:2 Daire:5, Şişli	2898694	4106613	6	9
+Dentistanbul Diş Hastanesi	Yıldız Cd. No:71, Beşiktaş	2900785	4105103	6	9
+Tuncer Diş Kliniği	Bahçe Ofis, Fulya mah. Büyükdere cad 74/A Torun Center, A Blok Ofis, Şişli	2899866	4106576	6	9
+Esentepe District Polyclinic	Köprülü Sok. No:16, Şişli	2900767	4107734	5	9
+Dentmeram diş kliniği	Çakılharmanlar Cd. No:32, Meram	3247224	3785305	6	9
+Sır Dis Klinigi	Sultanşah Caddesi 11, Selçuklu	3249045	3787698	6	9
+Zafer Dis Deposu	Şerafettin Cd. Hekimler İş Hanı No:19 D:1, Karatay	3249940	3787304	6	9
+Türk Dışticaret Vakfı	Ankaralılar Cd. No:5, Çankaya	3269256	3989988		9
+Çankaya Disleksi Merkezi	Özveren Sk. NO:22/8, Çankaya	3284669	3992257	10	9
+Dışkapı meydan hamamı	Altındağ Caddesi 2	3285926	3995125	33	9
+Essem Diş Polikliniği	203, Yeni Bağdat Cd, Gebze	2938644	4080164	6	9
+Uzman Diş Grup	Nazerinn İş Merkezi, Şht. Ali İhsan Çakmak Sk. No:46/B, İzmit	2996893	4077137	6	9
+Çelen Diş Kliniği	Ahmet Yesevi Cd, Adapazarı	3038763	4079031	6	9
+Seküçoğlu Diş Kliniği	Kanatlı Caddesi 91/2, İskenderun	3616729	3658959	6	9
+Elit Dis Klinigi	Barbaros Cd. No:52A, Onikişubat	3687014	3758421	6	9
+32 Diş Polikliniği	13 Mart Caddesi, Artuklu	4071167	3733075	6	9
+Estetik Diş Polikliniği	ESTETİK İŞ MERKEZİ, Yakutiye Cd. NO:58	4127181	3990688	6	9
+Dent La Vie Diş Polikliniği	Yelaltı mahallesi Nur Dikmen Caddesi, Yakut Sokak No:3/2, Urla	2676833	3832788	6	9
+Diş Hekimi Eren Uslu	Nokta Sokak 1A, Keşan	2663160	4085258	6	9
+Antalya Diş Hekimleri Odası	3808. Sokak 18, Muratpaşa	3067001	3689173		9
+Mavi Yeşil Diş Polikliniği	Toroslar Caddesi 82, Konyaaltı	3062575	3688223	6	9
+Panoramik İmplant Diş Merkezi	Boğaçay Cd. 71/A, Konyaaltı	3061092	3685541	6	9
+Diş Hekimi Gökhan Yavuz	Saray Mahallesi Oral Sokak No: 15/1, Alanya	3198675	3654889		9
+The Love Coctails Bar Disco	Yalı Cd. No:97, Didim	2728293	3735681		9
+Diş Hekimi Can Sağlat	Cumhuriyet Cd. No: 72/1, Bodrum	2737871	3704267	6	9
+Diş Hekimi Mustafa Vardar	108. Sokak 3A, Buca	2717319	3838838	6	9
+Çelikiş Dişli Otomotiv Sanayi	10032. Sk. No:14, Çiğli	2704029	3850029		4
+Özel Ca Diş Polikliniği	1671. Sk. 188/A, Karşıyaka	2710367	3846073	6	4
+Bayındır Alsancak Diş Kliniği	Kültür Mahallesi, Talatpaşa Blv No:27 Kat:7, Konak	2714158	3843433	6	9
+Agiz ve Dis Sagligi Poliklinigi	Palmiye Apt, Talatpaşa Blv 16. Sok D:1, Konak	2714017	3843351	6	9
+Dent Risus Diş Polikliniği	1593/1. Sk. No:51A, Bayraklı	2718059	3845388	6	4
+Dentgroup Aydin Dis Klinigi	Mimar Sinan Mah. Ali İhsan Paşa Bulvarı, 2360. Sk. No:1/C, Efeler	2781047	3785126	6	9
+Diş Hekimi Taner ÇAVUŞ	FSM Bulvarı,Yağmur sok.Elmasevler sit.D/Blok No:26/3, Cumhuriyet, Nilüfer	2897756	4022134	6	9
+Diş Hekimi Fuat Meşeli	Köroğlu Caddesi 15B, Nilüfer	2894482	4021960	6	9
+Işık Diş Dental Clinic	Bağdat Cad. No:206/2, Kadıköy	2905369	4097458	6	9
+Diş Hekimi Yılmaz Yorulmaz	10103 Sk. No:10B, Merkezefendi	2902790	3778304	6	4
+Avcılar Vera Diş Polikliniği	Fatih Sokağı No:2/C, Avcılar	2872240	4097808	6	9
+Esenyurt Verem Savaş Dispanseri	1131. Sokak 1/2, Esenyurt	2867665	4103895	6	9
+Peradent Ağız ve Diş Kliniği	Beycity Residans, Atatürk Blv. C19 Dükkan 47, Beylikdüzü	2864266	4101180	6	9
+Klinik Plus Diş Kliniği	Uzun Sk. No:2, Küçükçekmece	2879816	4100412	6	9
+Diş Hekimi Sertaç Kızılkaya	Cennet Mah, E-5 Yanyol No:108, Küçükçekmece	2878112	4098560	6	9
+LAST TEKSTİL San. ve Dış Tic. Limited Şti.	Mahmutbey Mahallesi 2650. Sokak No:22 Mia Plaza, Bağcılar	2882257	4105356		9
+Buse Çolpan Diş Polikliniği	Konak Lounge, Esentepe Mahallesi Çamlıbel Caddesi Nova City Sitesi, Çorlu	2784550	4115733	6	9
+Beyaz Işık Diş Poliklinikleri	58. Bulvar Caddesi 133, Zeytinburnu	2890446	4098714	6	9
+Hospitadent Bakırköy Diş Hastanesi	İncirli Caddesi 113, Bakırköy	2886967	4099548	6	9
+Erax Sanayi Dış Ticaret	Numunebağı Caddesi 44, Bayrampaşa	2891617	4103497	33	9
+Diş Hekimi Ceyda Ünal	Feneryolu Mahallesi Fahrettin Kerim Gökay Caddesi, Bina No: 68/1, Kadıköy	2904649	4098676	6	9
+Yedikule Ağız ve Diş Sağlığı	Merv Cd. No:109, Zeytinburnu	2889656	4098748	6	9
+Diş Hekimi Serhan Tavas	Fahrettin Kerim Gökay Cd. Çeviköz Apt, No:169/6, Kadıköy	2905991	4098403	6	9
+Klinik Bomonti Dis Klinigi	Abide-i Hürriyet Cd No:72/B, Şişli	2898603	4105813	6	9
+Modulbey Dişli Kesici Takımları	Muratpaşa Mah. Uluyol Cad. İstanbul Tower No:17, D:19N, Bayrampaşa	2891117	4104696		9
+Güldiş Ağız ve Diş Sağlığı	Kocatepe Mah. Kocatepe Cad, 32. Sk. No:34 D:C, Bayrampaşa	2889808	4105145		9
+Diş Hekimi Hamza Keskin	Küçükköy Yolu Cd, Gaziosmanpaşa	2890685	4107002	6	9
+Eyüp Verem Savaş Dispanseri	Gaziosmanpaşa Caddesi 80-84, Eyüpsultan	2893842	4107154	6	9
+Armağan Ağız ve Diş Sağlığı	Cendere Cad. No:85 D:2A, Kağıthane	2898109	4109758	6	9
+Diş Hekimi Çağrı Altuntaş	Teşvikiye Cd. No:17, Şişli	2899347	4104934	6	9
+Dentgroup Maslak Diş Kliniği	Büyükdere Cd. No:239 D:10, Sarıyer	2902492	4111059	6	9
+Diş Hekimi Sefa ÖZKAVAK	mh, 2. Sk. Histaş iş merkezi, Karaman	3321901	3718231	6	9
+Diş Hekimi Serdal Çelik	Karadayı Apt, Cemalpaşa Mh. Gazipaşa Blv. 01120 No.20, Kat:3 No:3, Seyhan	3532633	3699978	6	9
+Diş Hekimi Devrim AYNAL	Çınarlı Mahallesi 61022 Sk. Ova Apt. No:9 İç Kapı No:1 (Zemin Kat, Seyhan	3532378	3699530	6	9
+Dışişleri Bakanlığı Arşiv Binası	1549. Cadde, Çankaya	3280689	3988348		9
+Diş Hekimi Burcu Aksoy	Ragıp Tüzün Cd. No :76, Yenimahalle	3281563	3996287	6	9
+Özel Dünya Diş Polikliniği	Sivas Bulvarı 74A, Melikgazi	3550456	3872616	6	9
+Diş Hekimi ALİ ÖZGÜR	Millet Cd. No:1 No:1, Yıldırım	2910203	4021120	6	9
+Okan Üniversitesi Diş Hastanesi	Prof. Dr. Necmettin Erbakan Cd No: 2, Tuzla	2930155	4085914	6	9
+Kartal Verem Savaş Dispanseri	Kızılay Bulvarı, Atayurt Sk. No:1, Kartal	2918170	4089015		9
+Dentaklinik Ağız ve Diş Polikliniği	23 Nisan Cd. No:77, Pendik	2923838	4087867	6	9
+Pendik Verem Savası Dispanseri	Flurya Sokak 9, Pendik	2923586	4087933	6	9
+Sabit Disk Bilişim Hizmetleri	Ali Hatipoğlu Sk. No:43, İnegöl	2951036	4007486		9
+Baydent Ağız ve Diş Sağlığı	Gülşen Sk. No:10/B, Pendik	2923664	4088293	6	9
+Özel Nova Diş Polikliniği	Cahit Zarifoğlu Cd. No: 33/A, Körfez	2978897	4076064	6	9
+Klinik Akademi Diş Kliniği	Yavuz Selim Cd. No:15-A, Kartal	2919979	4091494	6	9
+Özel Hedef Diş Polikliniği	Acısu Cd. No:92/A, Ümraniye	2914659	4100675	6	9
+Asadent Ağız ve Diş Sağlığı	Osmangazi Cd No:137/A, Sancaktepe	2922738	4098635	6	9
+PremiumDent-Gölcük Diş Kliniği	Donanma Cd. No:5, Gölcük	2981812	4072118	6	9
+Dent Metro Diş Polikliniği	Ostim OSB Mah. 100. Yıl Bulvarı Ostim Prestij İş Merkezi A Blok No:, Yenimahalle	3274586	3996957	6	9
+Dentgroup Çekmeköy Diş Kliniği	Mimar Sinan Cd. No:59/A, Çekmeköy	2918017	4103208	6	9
+Çark Ağız ve Diş Polikliniği	Semerciler Mahallesi Çark Caddesi, Anbarli Sk. No:7/B, Adapazarı	3039397	4077676	6	9
+Dodurga District State Hospital	Entegre İlçe Devlet Hastenesi, Dodurga	3480020	4086880	5	9
+OMU Diş Hekimliği Fakültesi	Kurupelit Kampüsü, Atakum	3620389	4136672	6	9
+SmileDent Atakum Dis Poliklinigi	Albayrak Apartmanı, 144. Sk. No: 33/2, Atakum	3627218	4133428	6	9
+Hayat Ağız Ve Diş Kliniği	Cumhuriyet Sk. No:5, Kastamonu	3377766	4138006	6	9
+Diş Hekimi Kaya Demirdaş	Kazım Hoca Sk. No 17 Kat 1, Elazığ	3922492	3867612	6	9
+Yudum Restaurant & DİSCO & BAR	Şht. İbrahim Karaoğlanoğlu Caddesi 42, Ortahisar	3973438	4100600		9
+Profdent Ağız ve Diş Polikliniği	Garanti Bankası Yanı, Kazım Karabekir Cd. No:100, Kars	4309520	4060866	6	9
+İdadent Agiz ve Dis Sagligi Poliklinigi	Paragon Luxury Living, Özgürlük Cd. No:7 A Blok No:1, Çanakkale	2641547	4015886	6	9
+Distress Call Tattoo Piercing Studio	Dibek Sk. No: 18/4, Çanakkale	2640300	4014881		9
+Markasya Agiz ve Dis Sagligi Poliklinigi	Kurgu 1 Plaza, 805. Sk. 14/1, Konyaaltı	3064786	3687923	6	9
+Arya Ağız ve Diş Sağlığı Polikliniği	Pınarbaşı Caddesi 17, Konyaaltı	3064762	3688527	6	9
+Erenköy Ağız ve Diş Sağlığı Polikliniği	Şht. Üsteğmen Gökhan Korkut Cd No:14/A, Kepez	3067138	3692751	6	9
+Fethiye Ağız Ve Diş Sağlığı Merkezi	1986-Fethıye Kesıkka, Mustafa Kemal Bulvarı 48	2912383	3662455	6	9
+Özel Panoramik Ağız ve Diş Sağlığı	Barınaklar Blv. 153B, Muratpaşa	3078769	3685752	6	9
+Diş Hekimi Huseyin Kenan Ozkan	Derya Cd. No:1 D:6, Muratpaşa	3069006	3689854	6	9
+Barışdent Ağız ve Diş Sağlığı Polikliniği	Şelale Cd. no:57/B, Kepez	3068767	3692256	6	9
+Alpagan Ağız ve Diş Sağlığı Polikliniği	ALPAGAN DENTAL CLİNİC, İsmet Gökşen Cd. 99/3, Muratpaşa	3074201	3685860	6	9
+Antmodern Agiz ve Dis Sagligi Merkezi	Bülent Ecevit Blv. No:58, 07160, Muratpaşa	3075760	3685761	6	9
+Orion Ağız ve Diş Sağlığı Merkezi	Bülent Ecevit Blv. No:72, Muratpaşa	3075966	3685758	6	9
+Dentroya Ağız ve Diş Sağlığı Polikliniği	2010. Sk. No: 15/101, Muratpaşa	3076518	3685075	6	4
+Mevsim Diş Ağız ve Diş Sağlığı	Kardeş Kentler Cd. No:49 A, Muratpaşa	3081912	3687191	6	9
+Betadent Agiz ve Dis Sagligi Poliklinigi	919. Sk. No:23/A, Muratpaşa	3073158	3688843	6	4
+Moral Ağız ve Diş Sağlığı Polikliniği	3630. Sk. No:149/D, Kepez	3072331	3693700	6	4
+Pulpa Ağız ve Diş Sağlığı Polikliniği	Nezihe Soydan Sk. No:1/1, Alanya	3198982	3655587	6	9
+Alya Agiz Ve Dis Sagligi Poliklinigi	Küçüker Plaza, Yüzbaşıoğlu Sk. No:15 D:1A, Alanya	3204066	3654102	6	9
+DentaMer Ağız ve Diş Sağlığı Polikliniği	34. Cadde No: 49/A, Yenişehir	3454618	3677987	6	9
+Manavgat Ağız Ve Dış Sağlığı Merkezi	Manavgat	3139355	3677883	6	4
+Mersin Ağız ve Diş Sağlığı Hastanesi	Mimar Sinan Blv. No:75, Toroslar	3461966	3684143	6	9
+Narlıdere Ağız ve Diş Sağlığı Merkezi	no, Egemen Sk. No:2, Narlıdere	2699573	3839594	6	9
+Üçkuyular Agiz ve Dis Sagligi Poliklinigi	fahrettin altay mah Mithatpsa Cad. no: 1199 daire:1 F, Karabağlar	2706549	3839684	6	9
+Polidea Ağız ve Diş Sağlığı Polikliniği	Mehmetçik Blv. No:8 Selin Blok, Karabağlar	2706945	3839613	6	9
+Deva Ağız ve Diş Sağlığı Polikliniği	İnönü Cd. 564/C, Konak	2708263	3839361	6	9
+Dentada Agiz ve Dis Sagligi Poliklinigi	Karabağlı Cd No 36/1, Bodrum	2725992	3700516	6	9
+Dentist Fatma Ildem Dis Hekimi	Atatürk Blv. No:2, Bodrum	2740425	3704395	6	9
+Torbalı Ağız ve Diş Sağlığı Merkezi	Doğan Bursalıoğlu Cd. No: 20, Torbalı	2735455	3815312	5	9
+Sigma Ağız ve Diş Sağlığı Polikliniği	Ordu Blv No:131, Karşıyaka	2710227	3847002	6	9
+Demirköprü Ağız Ve Diş Sağliği Hastanesi	6178/2. Sokak 3, Karşıyaka	2709913	3847049	6	9
+Diş Hekimi Merve Koçak Işık	1372 Sokak No: 13 Kat: 1 Daire: 1, Konak	2713867	3842620	6	9
+Agro Servis Dis Ticaret A S	Karaköy Karanfil Sokak 2, Aliağa	2692392	3873438		9
+Değirmen Ağız ve Diş Sağlığı Polikliniği	Dr. Kamil Emin Güneş Cd. No:7-B, Edremit	2701416	3959008	6	9
+Bergama Ağız Ve Diş Sağlığı Merkezi	Hastane Yokuşu No:12, Bergama	2717524	3911633		9
+Üçyol Ağız ve Diş Sağlığı Polikliniği	İnönü Cd. No:185, Karabağlar	2711807	3840371	6	9
+Dent232 Ağız ve Diş Sağlığı Polikliniği	Kazımdirik Mh. 166 Sk.(Metro Sokağı) No:7 K:1/3- Küçükpark, Bornova	2721397	3845978	6	9
+Bodrum Ağız Ve Diş Sağlığı Merkezi	Bodrum	2743189	3704242	6	4
+Aydın Ağız ve Diş Sağlığı Merkezi	İzmir Bulvarı 118, Efeler	2782030	3784663	6	9
+Akhisar Ağız ve Diş Sağlığı Merkezi	Şehit Murat Öztürk Cad No:167 D:126/2, Akhisar	2780789	3891759	6	9
+Dentalp Ağız Ve Diş Sağlığı Polikliniği	Atatürk-1. Bulvar 29, Menteşe	2835645	3721100	6	9
+Soma Ağız Ve Diş Sağlığı Merkezi	Hüseyin Özkılınç Sk. No:3, Soma	2760978	3918517	5	9
+Salihli Ağız ve Diş Sağlığı Merkezi	Ziya Gökalp Caddesi 46/2, Salihli	2813978	3848001		9
+Balıkesir Ağız Diş Sağlığı Merkezi	Bahçelievler Mahallesi 100. Yıl Cad 289 Sk, Altıeylül	2790056	3962796	5	9
+Bandirma Agiz ve Dis Sagligi Merkezi	Ordu Cd. Eski SSK Hastanesi No:2, Bandırma	2796816	4034102	6	9
+Diş Hekimi Dr. Ender Mertoğlu	Okul Cd. No:6 D:1, Erdek	2779187	4039697	6	9
+DentBalat Agiz ve Dis Sagligi Poliklinigi	Piknik Cd. 48D D:a, Nilüfer	2894036	4026700	6	9
+Milim Ağız ve Diş Sağlığı Polikliniği	Fatih Sultan Mehmet Blv. No:177, Nilüfer	2898127	4022968	6	9
+Sistem Ağız Ve Diş Sağlığı Polikliniği	Barış mah. Akdeniz Cad. Albayrak Piramit Blokları B1 Blok Daire 2, Beylikdüzü	2865722	4100478	6	9
+Akva Agiz ve Dis Sagligi Poliklinigi	Hürriyet Blv. 1d, Beylikdüzü	2866059	4100761	6	9
+Yüceler Ağız ve Diş Sağlığı Polikliniği	19 Mayıs Mah. D100 Karayolu Cad, Büyükçekmece	2858391	4102248	6	9
+Kristaldent Agiz ve Dis Sagligi Poliklinigi	Kıraç Köyü Yolu No:6, Esenyurt	2863566	4102120	6	9
+Dişhanı Ağız ve Diş Sağlığı Polikliniği	Cumhuriyet, Cumhuriyet Mahallesi aşıkveysel caddesi no 53 Aşık Veysel, Küçükçekmece	2876940	4099600	6	9
+Zirkondent Ağız ve Diş Sağlığı Polikliniği	Ikitelli Cd. No:48, Küçükçekmece	2880151	4104823	6	9
+Prodens Ağız ve Diş Sağlığı Polikliniği	Avrupa Cd. Vista4 rezidans no:83L/8, Büyükçekmece	2862237	4100653	6	9
+Bahçelievler Oral ve Diş Sağlığı Merkezi	Adnan Kahveci Blv. No 141/2, Bahçelievler	2885574	4099684	6	9
+Dentaylin Ağız ve Diş Sağlığı Polikliniği	Fatih Cd. No:28, Küçükçekmece	2879448	4103439	6	9
+AFK Agiz ve Dis Sagligi Poliklinigi	Maslak Çeşme Cd. No:207, Küçükçekmece	2879627	4102690	6	9
+Lüleburgaz Ağız Ve Diş Sağlığı Merkez	Mehmetçik Cd. no4, Lüleburgaz	2737310	4139694	5	9
+Medicine Ağız ve Diş Sağlığı Polikliniği	Bağcılar Cd. 99/A	2885736	4102633	6	9
+Alkent Ağız ve Diş Sağlığı Kliniği	Hadımköy Yolu Caddesi 151/2B, Büyükçekmece	2862293	4107481	6	9
+Dentartika Ağız ve Diş Sağlığı Polikliniği	Narin Caddesi 10, Çerkezköy	2800234	4129829	6	9
+EsIstanbul Agiz ve Dis Sagligi Poliklinigi	İzzettin Çalışlar Cd. No:32A, Bahçelievler	2887057	4100148	6	9
+Esnan Agiz ve Dis Sagligi Merkezi	Eski Edirne Asf. No:577 K:1, Sultangazi	2886282	4109969	6	9
+Güngören Ağız Ve Diş Sağlığı Merkezi	Ünlü Sokak 6, Güngören	2887090	4102161	6	9
+Diş Hekimi Halil Gürsel Ayşit	Şair Fuzuli Sk. No:17, Fatih	2894431	4101506	6	9
+Sardent Agiz ve Dis Sagligi Poliklinigi	Şehremlni Mahallesi Başvekil Cad No:5 Kat:1 Daire:1 CAPA, Fatih	2893352	4101469	6	9
+Özel Çapa Ortodonti Diş Polikliniği	Deniz Abdal Camii Sok. No:23 / A, Fatih	2893201	4101440	6	9
+Vizyon Ağız ve Diş Sağlığı Polikliniği	Kasımpaşa Zincirlikuyu Cd. No: 17/A, Beyoğlu	2896697	4103482	6	9
+Marmara Agiz ve Dis Sagligi Poliklinigi	Sarayönü Cd. No:40/A, Kadıköy	2905000	4098662	6	9
+Yağmurdent Ağız ve Diş Sağlığı Polikliniği	Eğitim Mah. Poyraz Sok. Tunçludemir İş Hanı No:5 Kat:5 Daire: 11-12, Kadıköy	2904008	4099191	6	9
+MedicaDent Ağız ve Diş Sağlığı Polikliniği	Ardıç Sk. Varyap Meridian Grand Tower 1 Sitesi G1 Blok Kat 4, Daire, Ataşehir	2910116	4099915	6	9
+Diş Hekimi Nermin Özer Cantekinler	Ekși İș Merkezi, Ord. Prof. Dr. Fahrettin Kerim Gökay Cd. No:12 K:1, Üsküdar	2904189	4102136	6	9
+Altunident Ağız ve Diş Sağlığı Polikliniği	Mahir İz Cd. No:43, Üsküdar	2904371	4102237	6	9
+Acibadem Agiz ve Dis Sagligi Poliklinigi	Acıbadem Cd. 226I, Üsküdar	2905498	4101373	6	9
+Seçkin Ağız ve Diş Sağlığı Polikliniği	Yıldıztabya Alibeyköy Cd 34/A, Gaziosmanpaşa	2892848	4106144	6	9
+Eyüpsultan Ağız ve Diş Sağlığı Merkezi	Vardar Blv. No:40, Eyüpsultan	2894099	4107410	5	9
+Okmeydanı Ağız Ve Diş Hastalıkları Hastanesi	Darülaceze Caddesi 26, Kağıthane	2897400	4106641	5	9
+Vadident Agiz ve Dis Sagligi Merkezi	Ayazağa Mahallesi, Vadi İstanbul Bulvar No:109/1 Ofis 2A, Kat:3, Sarıyer	2898707	4110563	6	9
+Dentlotus Agiz ve Dis Sagligi Poliklinigi	Lotus A Girişi, Halaskargazi Mah. Halaskargazi Cad Lotus Nişantaşı, Şişli	2898739	4105466	6	9
+Flor Agiz Ve Dis Sagligi Poliklinigi	Büyükdere Cd. No79A, Şişli	2899938	4106681	6	9
+Ozel Burdur Agiz ve Dis Poliklinigi	Işıldak Sk. No:1, Burdur	3029062	3772196	6	9
+Diş Hekimi Alp Burak Cücenoğlu	Nisbetiye Mah. Nisbetiye Cad, Levent Cd. Levent İş Merkezi No:6 A, Beşiktaş	2901627	4107370	6	9
+Sarıyer Ağız ve Diş Sağlığı Merkezi	Araba Yolu Caddesi 29, Sarıyer	2903160	4114476	6	9
+Onur Şahin Uzman Diş Hekimi	Saltak Cad. Denizbank Yanı Babiroğlu İş Merkezi, No:49 Kat 2, Merkezefendi	2908243	3778008	6	9
+Dent20 Agiz ve Dis Sagligi Merkezi	1771. Sk. 5 A, Merkezefendi	2908030	3778146	6	4
+Asudent Ağız ve Diş Sağlığı Polikliniği	Fatih Cd, Meram	3245036	3787743	6	9
+Dentium Ağız ve Diş Sağlığı Polikliniği	Yeni Meram Cd. No:94	3246294	3786715	6	9
+DentİNol AĞIz DİŞ SaĞLiĞI PolİKlİNİĞİ	Ulaşbaba Cd. 28/1, Selçuklu	3249220	3788029	6	9
+Konya Ağız ve Diş Sağlığı Merkezi	Beyhekim Cd. No:3, Selçuklu	3249261	3794943	5	9
+Tamerdent Agiz ve Dis Sagligi Poliklinigi	Demırcan Cd. 19/A, Selçuklu	3248819	3792905	6	9
+Beta Ağız ve Diş Sağlığı Polikliniği	Dorya Residence, Ayşen Sk. No:26 B/17, Tepebaşı	3049313	3978329	6	9
+İpek Ağız ve Diş Sağlığı Polikliniği	İsmet İnönü-1 Blv No:119, Tepebaşı	3050534	3978249		9
+Germiyan Ağız ve Diş Sağlığı Polikliniği	Merkez Sk. No:17, Kütahya	2998658	3942233	6	9
+Selçuk Üniversitesi Diş Hekimliği Fakültesi	Selçuk Üniversitesi Diş Hekimliği Fakültesi. Alaeddin Keykubat, Selçuklu	3250970	3802189	6	9
+Fildent Ağız ve Diş Sağlığı Polikliniği	Yaşamkent Mah. 3250 Cadde Ankabatı Dükkanları No:11, D:108, Çankaya	3263828	3986420	6	9
+Astrodent Ağız ve Diş Sağlığı Polikliniği	Beyler Cd. no:36 D:17, Çankaya	3269514	3986370	6	9
+Ziyapaşa Ağız Ve Diş Sağlığı Polikliniği	Kurtuluş Mahallesi 64009. Sokak No:8 Atakan apt Blok kat2 D:4, Seyhan	3531908	3699862	6	9
+Dentaren Ağız ve Diş Sağlığı Polikliniği	Üniversite Blv. No: 220 A İç kapı no : 22, Şahinbey	3732740	3704571	6	9
+Kuzey Agiz ve Dis Sagligi Poliklinigi	Adnan Menderes Cd. No:207/A, Akçaabat	3956397	4102686	6	9
+Wind Dent Çayyolu Diş Kliniği	No:2M Daire No:135 YaşamKule Yaşamkent, 3408. Sk, Çankaya	3263616	3984825	6	9
+DentGroup Adana Çukurova Diş Kliniği	Canoğlu Plaza, Türkmenbaşı Blv. No:60/D, Çukurova	3527303	3704238	6	9
+Erciyes Üniversitesi Diş Hekimliği Fakültesi	Prof. Dr. N. Taker Cd, Melikgazi	3552600	3870792		9
+Estedent Agiz Ve Dis Sagligi Poliklinigi	Ali Nadi Ünler Blv. No:9/A, Şehitkamil	3735386	3706631	6	9
+Balgat Ağız Ve Diş Sağlığı Merkezi	Barış Manço Caddesi 22, Çankaya	3281749	3990315	33	9
+Nokta Ağız ve Diş Sağlığı Polikinliği	Cevizlidere Cd. 40/A, Çankaya	3281783	3988589	6	9

@@ -1,0 +1,401 @@
+#3_52_76 3_80_75 3_53_80 3_53_83 3_53_77 3_53_76 3_52_80 3_53_79 3_53_78 3_52_79 3_52_78 3_52_81 3_53_81 3_53_82 3_58_75 3_52_83 3_70_73 3_64_79 3_61_74 3_57_82 3_55_79 3_58_80 3_56_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_74_74 3_73_79 3_65_75 3_63_82 3_58_72 3_60_72 3_68_73 3_58_81 3_72_72 3_62_73 3_63_73 3_64_72 3_65_72 3_64_73 3_65_73 3_67_72 3_68_72 3_56_75 3_66_72 3_66_73 3_69_73 3_66_74 3_54_77 3_87_79 3_59_77 3_65_79 3_54_81 3_60_82 3_54_83 3_79_81 3_54_78 3_71_73 3_54_76 3_54_75 3_54_74 3_64_83 3_69_75 3_60_78 3_58_82 3_74_82 3_89_74 3_54_79 3_54_80 3_56_76 3_70_74 3_55_80 3_82_75 3_55_74 3_55_75 3_55_76 3_59_78 3_55_77 3_72_82 3_55_78 3_56_74 3_63_81 3_81_82 3_57_75 3_57_76 3_57_81 3_57_77 3_71_77 3_56_77 3_57_78 3_80_77 3_58_76 3_56_78 3_57_80 3_79_79 3_56_80 3_56_79 3_57_79 3_55_81 3_80_79 3_73_74 3_81_74 3_54_82 3_56_82 3_61_75 3_55_82 3_60_79 3_72_73 3_61_81 3_69_77 3_55_83 3_69_83 3_80_81 3_61_79 3_69_82 3_78_77 3_65_80 3_64_75 3_59_81 3_60_81 3_59_74 3_58_74 3_59_75 3_60_75 3_60_74 3_63_75 3_63_74 3_64_74 3_74_81 3_66_82 3_74_76 3_58_77 3_60_76 3_60_77 3_59_80 3_58_78 3_59_76 3_59_79 3_58_79 3_61_76 3_62_76 3_61_77 3_62_77 3_62_78 3_63_78 3_63_76 3_64_76 3_63_79 3_65_76 3_68_75 3_68_74 3_65_77 3_66_76 3_68_76 3_67_76 3_68_77 3_67_75 3_66_79 3_71_74 3_70_77 3_70_76 3_75_73 3_68_78 3_67_78 3_68_79 3_70_79 3_70_78 3_69_78 3_62_81 3_71_78 3_67_79 3_69_79 3_76_76 3_74_73 3_59_82 3_60_80 3_61_80 3_64_80 3_63_80 3_62_80 3_69_81 3_66_80 3_68_80 3_67_80 3_67_81 3_68_81 3_69_80 3_70_81 3_71_81 3_61_82 3_82_79 3_62_82 3_65_82 3_64_81 3_68_82 3_70_82 3_71_82 3_67_82 3_72_71 3_75_81 3_77_82 3_84_78 3_73_73 3_72_80 3_72_74 3_72_75 3_72_78 3_73_80 3_73_81 3_71_83 3_73_75 3_73_82 3_73_76 3_74_79 3_67_83 3_64_82 3_75_74 3_77_74 3_75_75 3_74_77 3_74_78 3_76_75 3_76_77 3_75_76 3_77_75 3_77_76 3_83_79 3_78_73 3_77_73 3_79_74 3_80_74 3_79_78 3_81_75 3_79_76 3_80_76 3_76_81 3_68_83 3_65_83 3_77_81 3_70_83 3_70_84 3_81_77 3_78_80 3_78_79 3_79_82 3_78_82 3_75_82 3_80_82 3_81_81 3_82_80 3_76_80 3_82_77 3_83_75 3_84_76 3_84_77 3_84_75 3_84_74 3_85_74 3_84_80 3_85_80 3_85_79 3_85_78 3_85_77 3_87_80 3_88_79 3_89_79 3_87_78 3_88_77 3_86_76 3_86_77 3_83_81 3_85_81 3_86_81 3_83_82 3_88_76 3_84_82 3_85_83 3_86_82
+Asiltat Gida	Atatürk Bulvarı 121, Sultangazi	2887612	4110869	33	9
+Altincezve Gıda San Tic Ltd	Bursa, Yunusemre Mh. 80.Yıl Sk. No:33, Yıldırım	2910798	4020161	2	9
+Ecevitler Gıda Pazarı	Güneşlibahçe Sok. No:14 D:16, Kadıköy	2902474	4098997		9
+Bogazici Gida ve Sarkuteri	Akçeşme Mahallesi Aziziye Caddesi 48, Melike Hatun Çarşısı Yeni, Karatay	3250152	3786835		9
+Sini Konya Gıda San. ve Tic. A.Ş.	15. Sk. No: 7/A, Selçuklu	3261475	3799064	1	4
+Sevinc Pastanesi Gida Carsisi	1082. Sk. 12/A, Konak	2717284	3842844	33	4
+De Gidim Dee Restaurant & Kahvaltı	Muğla - Bodrum Karayolu Üzeri, Beypınarı Mevkii, Milas	2789708	3730635	1	9
+Namet Gıda Sanayi ve Ticaret A.Ş.	Fevzi Çakmak Cd. No:132, Çayırova	2940672	4083786		9
+Akşam Güneşi Gıda Turizm Otelcilik	Yalı Cd. NO:136/B, Aliağa	2706117	3888777	1	9
+Konya Gıda Kontrol Laboratuvarı Müdürlüğü	Karacihan Cami Sk. 1 A, Meram	3247375	3786010		9
+Almaci Pazari Dogal Gida Urunleri	Değirmiçem Mh Ali Fuat Cebesoy Bulv, Çınar Apt No:58, Şehitkamil	3736474	3707335		9
+Osmaniye Il Gida Tarim ve Hayvancilik Mudurlugu	Kadirli Yolu Otoban Girişi, Osmaniye	3624517	3709924		9
+Yiğit Gıda	Battal Gazi Cd, Polatlı	3214310	3957657	17	9
+Taş Gıda	Ulusoy Caddesi 2, Kepez	3065167	3690912	17	9
+Avcı Gıda	No:14, 67. Sk, Gaziemir	2713658	3832089	17	4
+Sergen Gıda	4219. Sk. No:49/B, Bornova	2719873	3842802	17	4
+Sante Gıda	Kanalaltı Küme Evler Sokak 26, Nazilli	2836114	3792392	1	9
+Kurşunoğlu Gıda	İmaret Cd. No:13 D:2, Küçükçekmece	2877304	4099160	33	9
+Bahçıvan Gıda	E-5 Karayolu Kırıkköy Sapağı, Lüleburgaz	2722307	4141688	33	9
+Zambo Gida	Hadımköy Yolu No:192, Esenyurt	2862538	4107795	33	9
+Beyda Gıda	Kavaklı, İstanbul Cd. No:15, Beylikdüzü	2863515	4098456	12	9
+Cankurtaran Gıda	Mısır Çarşısı İçi No: 33, Fatih	2897073	4101658	17	9
+Acarlar Gıda	abdülhamithan cad. no:53/A kemerburgaz/eyüp, Eyüpsultan	2891417	4115748	17	9
+Murat Gida	1606. Sk. No:4, Isparta	3054887	3776310	17	4
+Tos Gıda	Toptancılar Çarşısı, Hammer Sk. No 40, Selçuklu	3249340	3789153	33	9
+Güzeloglu Gıda	T.ZİYAEDDİN CAD, ZEVK YAĞLARI, 7. Sk. NO:32-34, Selçuklu	3263176	3797801	33	9
+Gülsan Gıda	Organize Sanayi Bölgesi 8.Cadde No:17 Melikgazi/Kayseri	3537082	3873405		9
+Nakış Gıda	Eski Ankara Asfaltı Cad. 136/D, Tuzla	2938398	4091001	33	9
+TayaŞ Gida A.Ş.	İhsan Dede Caddesi 122, Gebze	2942208	4085899	2	9
+OGEM GIDA	İstanbul Caddesi 134B, Düzce	3114954	4084040	1	9
+Altun Gıda	Çarşı Mahallesi Naipli Sokak No:11, Tirebolu	3881507	4100805	33	9
+Işıklı Gıda	Korgan	3734328	4082833	17	4
+Ozsari Gida	Taşköprü Cd. No:83/A, Nizip	3777467	3699708		9
+Çalıkoğlu Gıda	Orta Sokak 71/1, Ünye	3738538	4110530		9
+Itimat Et ve Gida Ltd. Sti.	Güllerpınarı mah. Saraçoğlu sok. Develi Apartmanı altı No:125/A, Alanya	3201630	3654667	33	9
+Burgaz Gıda Alsancak	1440. Sk. No: 16A, Konak	2714360	3843568		4
+Gıda Carsısı Aydın	Gıda Çarşısı, Efeler	2786667	3784531	17	9
+Sardes Gıda Sanayi LTD.	Salihli Organize Sanayi Bölgesi Organize Sanayi Bulvarı No:, D:5	2832108	3851173		9
+SavaŞ Yem Gida	Zahire İçi Sokak 33, Karesi	2788587	3965504	33	9
+Seckin Onur Gida	Lefkoşe Cd. No:80, Nilüfer	2899109	4020047	33	9
+Elvan Gida Yenibosna	Arif Ağa Sokak 3, Bahçelievler	2882131	4101413	1	9
+Uzunlar Yöresel Gıda	Ferit Selimpaşa Cd No:35, Bahçelievler	2885908	4100491	1	9
+Nur Gıda Baharat	Bahçelievler Mahallesi Ferit selimpaşa Caddesi Mahmut Ardıç Sokak	2885983	4100123	18	9
+Altınkılıç Gıda ve Süt A.Ş.	Gümrük İskelesi Caddesi 79, Bayrampaşa	2889154	4105151	33	9
+Tellioğlu Gıda Mamülleri	Anayurt Caddesi 8, Talas	3556089	3870652	33	9
+Öz Gimat Gıda	Anadolu Bulvarı, Macunköy, 177. Cd No:15/101, Yenimahalle	3276766	3995346	17	9
+Ersan Gıda Ve Yem	Seyit Onbaşı Cd. No:6, Tuzla	2930255	4084692	33	9
+Aktaş Yem Ve Gıda	Gazneli Mahmut Cd. No:6, Ümraniye	2910482	4103791	33	9
+Çamlıca Gıda - Erpiliç	Beyan Sokak 11-13, Ümraniye	2913093	4100489	1	9
+Eprotein Sporcu Gidalari	Mimar Sinan Mahallesi Mimar Sinan Caddesi, Özdil Sk. No:3A, Çekmeköy	2917980	4103230	33	9
+Ercanlar Gida Tarim	Kotko toptancilar sitesi. eski hal önü, İzmit	2994549	4075933	33	9
+Afiyet Unlu Gıda	Lozan Cd. No:54, Atakum	3626009	4133712	33	9
+Aykılıç Gross Gıda	Sanayi mahallesi , Gatem Beyaz Ada Sokak 60423 no:8, Şehitkamil	3743797	3708509	33	9
+Uzermak Gıda End Mak San ve Tic A.Ş.	Fatma Tonkuş Caddesi 15/1, Torbalı	2732437	3822335		9
+Esude gıda ltd.şti.Ekomini Market	Yiğitler Sk. No:31, Söke	2741460	3774806	33	9
+Selay Baharat / Kutluer Gıda	Bayındır Caddesi 11, Arnavutköy	2860001	4118562	17	9
+Paşam Tarım Turizm Gıda San. Ve Tic. Ltd. Şti.	Solak mah. 4007 sok, Aksu	3088556	3695936		9
+Konya Gıda ve Tarım Üniversitesi	Beyşehir Caddesi 9, Meram	3247425	3787628	11	9
+Çağlayan Gıda Pastacılık Malzemeleri	2002/3. Sokak 6, Pamukkale	2909973	3778146	17	9
+Yağcı Gıda Gurme Mağazası	Camikebir Mahallesi Camikebir caddesi Melikgazi No:13-9	3548574	3871918		9
+Kayseri Gıda Kontrol Laboratuvarı	Kazım Karabekir Cd, Kocasinan	3547635	3872163		9
+Ankara Kahve Hazır Gıda Ltd Şti	Organize sanayi bölgesi 2. kısım, Tokat	3650294	4032617		9
+Kalafat Köyü - Gideros Koyu	Kalafat Köyü, Cide	3288634	4186353	4	9
+Edirne Gıda Kontrol Laboratuvar Müdürlüğü	Kocasinan Mah. E-5 Karayolu Üzeri 8.Km T.Tarımsal Arş.Ens.Md. yanı, Edirne	2659678	4164607		9
+Ege Hazır Gıda Sanayi ve Ticaret A.Ş.	İzmir Aydın Karayolu, Kabakulak Mevkii, 2588. Sk. No:5 1, Torbalı	2734645	3819811		9
+Kuveyt Turk Gida Carsisi Subesi	1202. Sk. No: 81, Konak	2716866	3842632	12	4
+Bizim Tavukçu ve Gıda Beypiliç Güllük	145. Sk. No: 1/A, Milas	2760021	3723842		4
+Pazar Pazarı Kanaat Gıda Pazarlama	Cami Sokak 3, Akhisar	2783241	3892208	33	9
+Matas Gida Makinalari Sanayi ve Ticaret AS	Eflatun Cd. No:14, Nilüfer	2892728	4017403		9
+Tekirdag Gida Kontrol Laboratuvar Mudurlugu	Hükümet Cd. No:212, Süleymanpaşa	2750081	4097682		9
+Malatya Yoresel Urunleri Ulu Gida	Sakarya Cd. NO:65/B, Esenler	2886286	4104914	33	9
+Fatih Kadınlar Pazarı-Doğal Gıda	İtfaiye Caddesi 19B, Fatih	2895481	4101721	33	9
+Cihan Gıda Donuk Unlu Mamulleri	Çobançeşme Caddesi 16, Kağıthane	2896758	4108207	33	9
+GTHB Ulusal Gida Referans Laboratuvari	Yenimahalle	3280711	3995421		4
+Ödemiş Gıda Tarım ve Hayvancılık İlçe Müdürlüğü	Cumhuriyet Caddesi 23, Ödemiş	2797433	3822673		9
+Odunpazarı Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Kütahya Yol Üzeri, Odunpazarı	3047950	3976768		9
+Gimat Gıda Toptancıları Carsısı N Y	711/8. Sokak 184, Altındağ	3276688	3995760	1	9
+Bilecik Il Gıda Tarım Ve Hayvancılık Mudurlugu	Ertuğrulgazi Caddesi 38, Bilecik	2998434	4013611		9
+Cankırı Gıda Tarım Ve Hayvancılık Il Mudurlugu	Yapraklı Bul, Çankırı	3363148	4060377		9
+Sahinbey İlce Gıda Tarim ve Hayvancılık Müdürlüğü	Üniversite Bulvarı 136/a, Şahinbey	3734225	3705676		9
+Aksa Gıda Et ve Süt Ürünleri Merkez Şube	Gümrük İskelesi Caddesi 95, Bayrampaşa	2889060	4104997		9
+Denizli İl Gida Tarim Ve Hayvancilik Müdürlüğü Lokali	Denizli Tarim Il Mudurlugu, İncilipınar Caddesi 2, Pamukkale	2909861	3776414		9
+Kütahya Valiliği İl Gıda Tarım ve Hayvancılık Müdürlüğü	Adnan Menderes Blv. Köyişleri İl Tarım Müdürlüğü, Kütahya	2996532	3942793		9
+Annaclar Gıda Tem Mad Mak Hizm Teks Limited Sti	Papatya Sokak 14, Osmangazi	2907273	4027191	1	9
+Ali Alevcan İnşaat Gıda Sanayi Ticaret Limited Şirketi	Mabet Sokak 15A, Sultanbeyli	2929806	4094051		9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+Gidiyorum.com	111. Sk. No:3 D:1, Marmaris	2826402	3685398		4
+Akbal Gıda	Gazi Paşa Cd. No:6, Zonguldak	3178858	4145428	33	9
+Elmalılar Gıda	1883. Sk. No:94, Muratpaşa	3075998	3687235	17	4
+Şekerler Gıda	Şair Adem Dede Cd. No:19/B, Muratpaşa	3070718	3689698	33	9
+EgetuĞ Gida	Güzelyalı Cd, Alanya	3198523	3654581	3	9
+Tatoğlu Gıda	3502. Sk. 7/A, Tarsus	3489400	3691641	17	4
+Naturak GIDA A.Ş.	7227. Sokak 8A, Bornova	2724855	3842202		9
+Tereci Gıda	Şehitler Blv No:21, Karşıyaka	2709901	3845819	17	9
+Bariş Gida	Taşocağı Cd. No:82, Kağıthane	2898658	4107748	17	9
+Damsak Gıda	1203/11. Sk. Meyva İş Merkez No:2/N, Konak	2716388	3842815	33	9
+Bozbey Gıda	5179/1. Sk. 10 A, Bornova	2719978	3844138	17	4
+Karpuzoglu Gida	Kaymakam, İstiklal ADRES, Hasanbey Sk. no:8/A, Biga	2724264	4022598	33	9
+Yonca Gida	Organize Sanayi Bölgesi 2. Kısım, Mustafa Kemal Blv, Yunusemre	2735016	3861671		9
+Kolcu Gıda	Atatürk Cd. No:121 45800, Saruhanlı	2755476	3873378	17	9
+Euro Gıda	Kemalpaşa	2754253	3842256		4
+Kayseri Gıda	İsmet İnönü Cd. no:46, Bandırma	2797026	4035307		9
+Faruk Gıda	Çarşısı Peynirciler Hali Heykel, Çömlekçiler Cd, Osmangazi	2906504	4018485	17	9
+Temaş Gıda	3069. (72.) Sokak 21/34513, Esenyurt	2862880	4106533		9
+Tadser Gıda	Firuzköy Mah, Avcılar	2870075	4101701		9
+Altınoğulları Gıda	Dumlupınar Caddesi 50, Bahçelievler	2883386	4099314	33	9
+Ören gıda	Turgutbey Cd. 48a, Lüleburgaz	2735405	4140951		9
+Karaoğlan Gıda	Şht. Eyüp Gönen Cd No:47, Sultangazi	2887836	4109996	17	9
+Odak Gıda	Kocatepe Mh. Mega Center Toptan Ticaret Merkezi A-Blok No:1464-1465, Bayrampaşa	2889183	4105138		9
+Oktan Gida	2049. Sk. No:14, Pamukkale	2910246	3779070	17	4
+Hastel Gida	Milli Egemenlik Cd (Boyacıoğlu Cd.) No:40, Burdur	3031933	3775505	17	9
+MURAT GIDA	Fatsa Caddesi 39, Kabataş	3745010	4075234	33	9
+Sade Gıda	Musallabağları mh. Harsuva Toptancılar caddesi, No :19, Selçuklu	3249527	3789146	33	9
+Ozbesin Gida	Yılmaz Büyükerşen Blv, Tepebaşı	3050885	3978633	17	9
+Başak Gıda A.Ş	Seyran Mh. Yeni İstanbul Cd. N:34, Akşehir	3144773	3836442		9
+Seda Gıda A.Ş.	Cemal Gürsel Bulvarı 100, Tarsus	3505873	3697199		9
+Harun Gıda	Şehit Halil Kömür Sokak/4210.cad No:6, Şehitkamil	3736811	3708086	17	9
+GIDA AVM	6209. Sokak 30, Kocasinan	3550969	3874356	33	9
+Minatoglu Gıda	Batı Sokak 30, Pendik	2922932	4087959		9
+Tafe Gıda	12. Sk. No: 6, Gebze	2944042	4084132		4
+Aydınoğulları Gıda	Mahalle, Haldun Taner Sk. No: 8/A, Kartal	2919633	4091950		9
+Embi Gıda	Sultangazi Cd. No:141, Sancaktepe	2923853	4101688		9
+Arolez Gıda	Türkmenistan Caddesi 9, Sincan	3255922	3998172	17	9
+Sude Gıda	8071. Sk, Erenler	3039383	4074036	17	4
+Haleplioğlu Gıda	Atatürk Blv. No:33, Şahinbey	3737696	3706301		9
+Konac Gida	Eski, Gümrük Cd. No:32 D:C, Şahinbey	3738448	3706551	33	9
+Hassan Gida	Aydınlar Mh. 03065. Cd. No:11/1, Şehitkamil	3741130	3709573	17	9
+Kalpakcioglu Gida	Gedikkaya, 33 Nolu Sokak No:24/39, Giresun	3842120	4090620		9
+Yılancıoğlu Gıda San Ve Tic Ltd Şti	Fatih Caddesi 14, Şebinkarahisar	3842409	4029041	17	9
+Kanaat Gıda Pazarı	İstasyon Cd, Yunusemre	2733024	3865274	17	9
+SU Gıda Ltd.Şti.	23 Nisan Bulvarı 4I, Milas	2778573	3732039	33	9
+Balköse GURME GIDA	Teknik Lise Caddesi 108/1, Altıeylül	2789831	3962975	17	9
+Bupiliç Entegre Gıda San. Tic. A.ş.	Balıkesir Asfaltı 10.km, Bandırma	2804408	4029106	1	9
+Destim Gıda Çiftliği	29 Ekim Blv. 42/A, Merkezefendi	2906549	3778006	33	9
+Çorlu Gıda Sitesi	Yılmaz Alpaslan Cd. No:5-5, Çorlu	2786299	4113568	33	9
+Bayrampaşa Kamet Gıda	Emre Sokak 5, Bayrampaşa	2890071	4103400		9
+Zambo Gıda Eminönü	Büyükbaş Sk. No:3/E, Fatih	2896941	4101748		9
+Savcun Gıda Turizm	Sokullu Mehmet Paşa Cd. 1/a, Gaziosmanpaşa	2890813	4106684	17	9
+Bulvar Gıda Ltd.Şti.	10446. Sokak, Karatay	3252491	3790496		9
+Çöğenler Gıda Sanayi	Harsuva Sokak 45, Selçuklu	3249341	3789173	17	9
+Pehlivanoğlu Gıda ve Tarım	Kobak Caddesi 31, Kütahya	2997617	3942339	33	9
+Şahin Gıda Balıkçılık	Köprübaşı Caddesi 11, Odunpazarı	3051977	3977518	1	9
+Yayaroğlu Gıda Market	Fatih mah. Kaputaş yay.Eskil Aksaray	3323758	3833927	17	9
+ÇEÇEn Gida+ Cafe	NEVŞEHİR CAD KEMAL SOK, Aksaray	3436266	3842349	2	9
+Bor Çınar Gıda	İstasyon Cd. müftüoğlu apartmanı altı no 26 A, Bor	3456059	3788985		9
+Güngördü Gıda Toptan	Macun mahallesi 187 Cadde Gimat Türeli Gross Hall, No:54/116, Yenimahalle	3276479	3995874	33	9
+Başak Ankara Gıda Tic. A.Ş.	Gimat Toptancılar Sitesi 16. Blok No:478 Macunköy, Yenimahalle	3276491	3995675	33	9
+Kasap Kocaoglu Gida	Kıbrıs Cd. No:64, Çankaya	3287127	3992190	33	9
+Alp Gida Tedarik	Hak Sk. NO:2, Sancaktepe	2925014	4101210	33	9
+Fatih Gıda kuzuluk	Sakarya, Akyazı	3065552	4062839		9
+Arslanbey Tahıl Gıda	Başaran Caddesi 133, İzmit	3002102	4070889	1	9
+Nisan Gıda Sakarya	1242. Sokak, Erenler	3041232	4074728	33	9
+Zafer Gıda AVM	Kamil Demircioğlu Cd. No:27/1, Kastamonu	3378667	4142964		9
+Özgün Gıda Market	İnönü Cd. NO:207/B, Dörtyol	3617921	3685726	17	9
+Sepetçioğlu Süt Gıda	HALİFE KÖYÜ ORGANİZE SANAYİ BÖLGESİ, MERKEZ, Halime Çavuş Caddesi, Kastamonu	3375610	4152028		9
+Binbir Çeşit Gıda	Mimar Sk. NO:20, Nizip	3780469	3701156	33	9
+BODUR GIDA Market	Gazi Mustafa Kemal Cd, Espiye	3871869	4094742	17	9
+Bodur Unlu Gida	bodur apt kat/1 d/2, Sürmene	4020618	4092142	33	9
+Ufuk Gida Pazari	Taş Sk. No:31, Giresun	3838286	4091280	17	9
+Incesu Gıda Sanayi Ticaret A.Ş.	Özen Sokak 63, Kepez	3077095	3692717		9
+Arslanlar Gıda Hal Şube	Hacı Kadiroğlu Cd. Sahil Apt No: 3, Alanya	3198715	3655412		9
+Antalya Gida Sanayİ & TİCaret A.Ş	20. Sokak 2/1, Muratlı	2752025	4119714		9
+Mergen Gıda San Ve Dıs Ticaret	Yüksek Sokak 17, Güngören	2888474	4101334	33	9
+Malatya Arapgir Gıda Pazarı	Mevlanakapı Cd. No:31, Fatih	2892372	4101344	33	9
+Elek Doğal Gıda-Acıbadem	Acıbadem Caddesi 17, Kadıköy	2903461	4099540		9
+Saka Gida ve Temizlik Urunleri	Hoca Paşa Mahallesi, Ankara cad.Halil Lütfü Dördüncü İş Merkezi, Fatih	2897512	4101391	33	9
+Mucahitoglu Gida Cash and Carry	Lütfi Aykaç Blv. No:5, Sultangazi	2888678	4109109	1	9
+Konya Gıda ve Tarım Üniversitesi	Beyşehir Caddesi 9, Meram	3247412	3787472	11	9
+Bahri Gıda Tarım Hayvancılık Ltd Şti.	Zafer Caddesi 60, Bolvadin	3105039	3871080		9
+Karaaytaçlar Pastacılık Malzemeleri ve Gıda	Mimar Sinan Cd. No:1, 43040, Kütahya	2995922	3943363	33	9
+Mesa Makina Dokum Gida San Tic As	Selçuklu	3261556	3799307		4
+Yükseller lider gıda market	Defne Cd. No:102, Seyhan	3529723	3700745	17	9
+Madenci Gida Üretim Tesisleri	Girne BLV. Ceyhan Yol 7 Km, Yüreğir	3541354	3698212		9
+Antep Doğal Gıda Pazarı	Dikmen Caddesi, Migros Karşisi 322/C, Çankaya	3283415	3987465	18	9
+Sarkıt Gıda Doğadan Sofranıza	Yenimahlle, Yenimahalle	3282693	3995274	17	9
+UZUNGÖL GIDA SAN.ve TİC.LTD.ŞTİ.	27. Mobilya Sk. No:29, İnegöl	2953719	4006857		9
+Bulaycı Kardeşler Gıda San.Tic.Ltd.Şti.	İstanbul E-5 Karayolu 30.Km. Dağyaka Mevkii, Kahramankazan	3261935	4007453		9
+Gürcüoğlu Unlu Gıda Mamülleri	Alparslan Blv. No:78, Atakum	3626818	4132767	33	9
+Elmacı Pazarı Kasapbaşı Gıda	Şahinbey Merkez Suyabatmaz Mah. Nasıroğlu Çarşı İçi Elmacı Pazarı No:9	3738690	3706134	33	9
+Arpacioglu Gida Sanayi ve Ticaret	Mehmet Kurt Sk. No:13, Şehitkamil	3738711	3707169	33	9
+Provitanya Sporcu Gıda ve Fitness Mağazası	Yunus Emre Cd. No: 15/A, Alanya	3199265	3654731	33	9
+Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Saglik Sok, Gemlik	2915687	4042505		9
+Melsa Et Balık Ve Gıda Tük.Mad	Aydınlar Caddesi 122, Bornova	2723607	3841235	4	9
+Kelemençe Gıda Tüketim Maddeleri Pazarlama	Gazi Osman Paşa Mah. OSB 4. Cadde No:6, Altıeylül	2785410	3958654		9
+Yame gıda toplu tuketim urunleri	112. Sokak 20, Nilüfer	2892847	4021393		9
+Ayyıldız Alışveriş Hizmetleri Gıda İnşaat.	351. Sokak 8, Esenyurt	2868749	4102227		9
+Nitelik muhendislik insaat ve gida san tic Limited sti	Akalar mah balkan Caddesi no 11/1 merkez, Kirklareli	2722524	4173644		9
+Beysa Gida Pastane ve Otel Ekipmanlari	Cem-kes, Uğurelli Sk Uras İş Merkezi No:5 D:2 Mağaza, Kadıköy	2904148	4099247	33	9
+Uşak Gıda Tarım ve Hayvancılık Müdürlüğü	1. Tarım Sokak 2, Uşak	2942935	3867477		9
+Eskişehir Gıda Kontrol Laboratuvar Müdürlüğü	sazova mah.kütahya yolu üzeri, Odunpazarı	3047954	3976773		9
+Kampotu Ilac Gida Sanayi ve Ticaret AS	İAYOSB, Gazi Blv. No:50/A, Tuzla	2939616	4088836	33	9
+Çaça Yıldız Et Gıda Sanayi	Korutürk Caddesi 224, Şehitkamil	3737511	3707840	33	9
+MRB Bingol Gıda Ve Temizlik L S	Mobilyacılar Sitesi Bitişigi No:25, Şehitkamil	3744222	3709296	1	9
+Aydıncık Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Gülnar Caddesi 11, Aydıncık	3333971	3615404		9
+Toroslar İlçe Gıda Tarım ve Hayvancılık Müdürlüğü	5120. Sk, Akdeniz	3462424	3680581		4
+Hazerpak Ambalaj Kağit Gıda İns Turz San Tic Ltd Şti	Özgürlük Mh. Turgut Özal Blv. 139. Cd. Mertoç Gıda Top. Sit. F blok, Akdeniz	3465912	3682364	33	9
+Karabaglar Ilce Gida Tarim ve Hayvancilik Mudurlugu	2904. Sk. No:4, Karabağlar	2712716	3839919		4
+Karacasu Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Sevenler Cad, Karacasu	2861007	3773267		9
+Yıldırım Gıda Insaat Turizm San Ticaret Limited Sti	Malazgirt Sokak 26, Başakşehir	2874878	4107725	33	9
+Goldpera Yapı Gıda Mobilya Ürünleri San.Tiç.Ltd.Şti	Kardelen Sk, Gaziosmanpaşa	2891507	4105860		9
+Banaz Ilce Gıda Tarım Ve Hayvancılık Mudurlugu	Atatürk Caddesi 34, Banaz	2975296	3873641		9
+Arpacı Süt ve Gıda Mamulleri Sanayi ve Ticaret Ltd. Şti.	Mehmet Akif Caddesi 21, Ereğli	3404828	3748803		9
+Kafemar Gıda Sanayi Ticaret Limited Şirketi	Soğukpınar, Bilim Sk, Sogukpınar mah, Adnan Kahveci Cd. No:4, Çekmeköy	2923403	4102147		9
+Emel&Burcu toptan gida hendek/sakarya	Yeni mahalle. 2074 sokak, Hendek	3073441	4079432	33	9
+Alaca Ilce Gıda Tarım Hayvancılık Mudurlugu	Ayhan Mah, Alaca	3483492	4016909		9
+Kastamonu Sebze Meyve Gida Toptancilar Sitesi	Kastamonu Sebze Meyve Gıda Toptancılar Sitesi No:63	3377713	4141714	17	9
+Samsun Beyaz Firin Unlu Gida Mamulleri	Gençlik Cd. No:3, İlkadım	3633004	4130263	33	9
+Gumushane Il Gıda Tarım Ve Hayvancılık Mudurlugu	"Tarım Ve Köyişleri Müd, Gümüşhane, Hasanbey"	3946942	4046191		9
+Davutağa Tekel Gıda Kömür Ofisi Pet Shop	Fevzi Paşa Cd. No:68, Aliağa	2697434	3879976	33	9
+Koza Gıda Dağıtım Sanayi ve Ticaret AŞ Merkez Ofis	Çelik Cd. No:47-49, Kağıthane	2900357	4109759		9
+Meysüt Meyve Süt ve Gıda Mamülleri Sanayi Ticaret A.Ş	2. Cadde, Onikişubat	3397504	3756287		9
+Akarlar Temizlik Gıda Ambalaj Plastik Hırdavat Malzemeleri	MAHLESİ, Genç Osman Cd. NO:20, Tuzla	2929606	4084312	33	9
+Ak Gida Fast Food Gida İHtİYaÇ Malzemelerİ	Yosun Sokak 9, İzmit	2994296	4076107	3	9
+Uygun gıda süt ve süt ürünleri. Yayladağ tereyağı	Sanayi 1. Cadde 2. Sokak 14, Yeşilyurt	3830171	3835415		9
+Gıda Tarım ve Hayvancılık Bakanlıgı Viransehir Ilce Mudurlugu	Şanlıurfa - Mardin Yolu, Viranşehir	3976031	3722778		9
+Gülmez Petrol Ürünleri Nakliye Gıda İnşaat Turizm	Rızaiye Mahallesi Yukarı Mezra Mevkii, Elazığ	3922458	3868608	14	9
+Kar Maboto Otomotiv Gida Ve Insaat Sanayi Ticaret Ltd Sti Dacia	Sanayi Cd. No:7, Karaman	3323649	3718203	33	9
+Bakırcıoğlu Orman Ürünleri Inşaat Gida Turizm Sanayi ve Ticaret	Gebze	2950401	4080765		4
+Yiğit Çayeli Vakfıkebir Trabzon Ekmek Fırınları Unlu Gıda	Karakulak sok no 1, Çarşamba	3660647	4122089	33	9
+Kale Gida	Bursa Yol 2 Km, Çanakkale	2644020	4014979		9
+Kaplan Gıda	Muhittin Bağlar Cd. No:48, Uzunköprü	2670222	4126520	18	9
+Şengöz GIDA	Hal Cd. 5/1, Fethiye	2921185	3664064	17	9
+ERKA GIDA	Girne Cd. No:87/3, Konyaaltı	3056539	3687476		9
+Antgül Gıda	665. Sk. No:19, Muratpaşa	3069442	3690462	17	3
+Akçan Gida	Manolya Sk. NO:86, Muratpaşa	3077658	3690379	33	9
+Tadsüt Gıda	5113. Sokak No:4, Menderes	2713818	3828784		9
+Tatar Gıda	Prof. Dr. Türkan Saylan Cd. No:6/A, Narlıdere	2702283	3839238	17	9
+Ürper Gıda	Bergama	2713116	3909133		3
+MSY Gıda	Atatürk Caddesi 69-71, Dikili	2689502	3907837	33	9
+Burcu Gida	Eski Hükümet Blv. No:69, Burhaniye	2698513	3950759	17	9
+Tezel Gıda	Sakarya Cd. No:10, Yunusemre	2736292	3861425		9
+Dolaz Gıda	40. Sk. No:12/A, Şehzadeler	2747265	3861184	33	3
+Ontad Gida	Mehmet Akif Ersoy Mahallesi 1. Öteyaka, Küme Evleri No:66/3, Kemalpaşa	2743496	3845268	1	9
+Özenir Gıda Ltd. Şti	Atatürk Bulvarı 72, Nazilli	2833146	3791854	17	9
+Yildirim Gida	Kasaplar Cd. No:13, İlkadım	3633165	4129398	17	9
+CeyPa Gıda	Alaşehir İstasyon mahallesi no.14	2852810	3837212		9
+Altınlar Gida	Altınlar Market, Şht. Kadir Aslan Cd, Gönen	2764247	4011185	18	9
+Hermos Gıda	Organize Sanayii, Salihli	2832166	3850930	33	9
+Nur Gida	bursa caddesi, Mustafakemalpaşa	2840849	4003761	18	9
+Afacan Gıda	Bağlar Cd, Susurluk	2815287	3991851	17	9
+Burden Gıda	283. Sk, Osmangazi	2900703	4025407	33	3
+Samanci Gida	1. Akarsu Sk. No:52, Osmangazi	2906310	4027723		9
+Çetinler Gıda	Şht. Rüştü Ökeler Cd. Sembol Sitesi A blok, Süleymanpaşa	2754778	4098082	17	9
+Polen Gıda	3142. Sk No:15, Esenyurt	2863367	4105686		3
+Aydın Gıda	Çiğdem Cd. No:57, Büyükçekmece	2855283	4102547	17	9
+Tiryakioğlu Gıda	Setüstü Sk. 17/A, Bahçelievler	2885608	4100843	17	9
+Zırhlıoğlu Gıda	Atatürk Mahallesi, Küçükçekmece	2879310	4105668	17	9
+Kars Gida	Ataköy 5.kısım Çarşı No:18, Bakırköy	2885513	4097899		9
+Pirim Gıda	Halkalı Caddesi 259, Küçükçekmece	2879069	4101947		9
+Emin gıda	Öğükler Sokak 40, Lüleburgaz	2736006	4140899	33	9
+Reis Gıda A.Ş.	3051. Sk. No:7, Esenyurt	2862519	4106758	17	3
+Derya Gida	Atatürk Blv. no:48, Pamukkale	2915467	3773038	33	9
+Semercioğlu Gıda	4248 Sokak No:30, Döşemealtı	3062983	3701201		9
+RumenPA Gıda	Yakamoz Caddesi 1, Karatay	3254418	3793163	33	9
+RumenPA Gıda	Yakamoz Caddesi 1, Karatay	3253957	3793317	33	9
+Erdoganlar Gida	26. Cd. NO :14, Odunpazarı	3067356	3975176	17	3
+Yolgeçen Gıda	Bakımyurdu Cd. 17 A, Seyhan	3532059	3698846	17	9
+Asah Gıda	Bahçekapı Mah, Etimesgut	3276329	3994016		9
+Serpa Gıda	118. Sk. No:8/A, Etimesgut	3271906	3994128		3
+Gurme Gida San Tic Ltd Sti	Anadolu Caddesi 18, Çayırova	2939342	4086463	1	9
+Cankar Gıda	Seher Sk. No:13, Maltepe	2914791	4093819		9
+Donipa Gıda	Uzungöl Caddesi 8, Sancaktepe	2924660	4100298	2	9
+Çuhadar GIDA	Fidanlık Caddesi 29, Arifiye	3036831	4070050	19	9
+Uyanıkerler Gıda	Kırıkkale Çorum Yolu No:34, Sungurlu	3435305	4015718	33	9
+Ergün Gıda	Mevlana Cd. No:164, Körfez	2979816	4077420	17	9
+Funda Gıda	Zübeyde Hanım Cd. no:202, İzmit	2995537	4079381	33	9
+Albedo Gıda	129. Sokak No:18, Çilimli	3105869	4088612		9
+Şiraze Gıda	Fevzi Paşa Sk. no:9/A, Zonguldak	3178954	4145283	33	9
+Kömürcüler Gıda San. ve Tic A.Ş.	Aydınlar Mah. 6 nolu Cadde No:10, Şehitkamil	3740582	3709381	33	9
+Alagözler Gıda	Nizip Organize Sanayi Sitesi	3777415	3694375	33	9
+Atak Gıda	Fevzi Çakmak Cd, Adıyaman	3827477	3776596	17	9
+Dedeoğlu gıda	1214. Sk. No:2, Eyyübiye	3878983	3714901	33	3
+Şenocak Gıda	M. Kemal Cad No::94, Altınordu	3794688	4097640	33	9
+Demcay Gida	Uzungöl Anayol üzeri 4. km, Trabzon	4027795	4091354	2	9
+Sefa Gıda	Atatürk Caddesi 100, Rize	4051466	4102646	18	9
+Sami Arda Gıda	Talatpaşa Mah. Neboysa Sk. Bozkurt Apt, Uzun Kaldırım Cd. No:20/A, Edirne	2656174	4167004	33	9
+Alanya İrem Gıda	Heseoğlu Sk. No:28, Alanya	3206192	3653800		9
+Marti 34 Gida	LEYLAK SOKAK T BLOK NO:42A-44A, Akdeniz	3465790	3682761	33	9
+Pelin Gıdık Beauty	Simge Apartmanı ( Mersin Nara Lounge Yan Sokağı, 34304. Sk. No: 6/20, Mezitli	3454626	3675015	33	9
+Kardeşler Gıda Market	Kocaseyit Cd, Edremit	2699303	3960382	17	9
+Sen-Is Gida	Pakistan Bulvari No:6, Konak	2716059	3842839	1	9
+Zengin ZNG Gıda	1202/2. Sk. No:7, Konak	2716605	3842760	33	3
+Sultan Gıda Sanayi	Taşağıl Mevkii	2740388	3910603		9
+Hatipoğlu Toptan Gıda	Reddi İlhak Cd. No:83, Alaşehir	2851660	3835152	17	9
+Remzi Çakar Gida San Tic AŞ	Gümüşçeşme Mah. Ağır Sanayi Bölgesi 164. Sokak, Altıeylül	2791074	3964795	17	9
+Ahigüven Donmuş Gıda A.Ş	Ahi Güven Donmuş Gıda Konserve İmalat ve Ambalaj Sanayi Ticaret A.Ş, Susurluk	2816701	4003857		9
+Seyran Gida San. Ve Ticaret A.Ş.	3157. Sokak 4, Merkezefendi	2903851	3784040		9
+YİLMAZ GIDA Karacabey	Bursa Caddesi 13, Karacabey	2835877	4021452	33	9
+Hadımkoy Makbul Gida	3127. Sokak 9-11, Esenyurt	2862981	4105126	33	9
+Sancarlar Gıda Eminönü	Hasırcılar Caddesi 28, Fatih	2896980	4101685	33	9
+Ocak Gıda Pazarlama	Megacenter Sitesi A Blok No:508-510, Bayrampaşa	2889057	4105309	33	9
+Derya Gıda Ltd.Şti.	Atatürk Bulvarı 39, Pamukkale	2915467	3773038	17	9
+Nokta Gıda Market	Ş. Mürsel Gürlek Sk. No:8, Melikgazi	3546066	3871272	17	9
+İNCİ Gıda Sanayi	23. Sk. No:30, Melikgazi	3536175	3872141		3
+Karaca gıda & market	Rıhtım Sk. No:2, Kocasinan	3548389	3872163	17	9
+Paşa Poyraz Gıda	İstasyon Cd. No:7, Pendik	2928019	4085756	18	9
+Gusto Gıda İthalat	Serpil Sk. No : 15/A, Beykoz	2908651	4108900	1	9
+Dondo Marmara Gıda	Anıl Kaan Berköz Sk. No:2, Maltepe	2919972	4096893	33	9
+Er-Sa Gida	Çankırı	3363443	4060079	17	3
+Çiçek Unlu Gıda	Alparslan Blv. No:23, Atakum	3627123	4133293	33	9
+Fika Fidan Gıda	petrol mahallesi 149. sokak, bahçeşehir konutları karşısı no:13, Batman	4115905	3787986	33	9
+Gideros - Gündoğdu Pansiyon	kalafat köyu gideros koyu gün dogdu pansiyon, Cide	3286197	4186113	4	9
+Cirav Gıda / Fındık	arsin organize sanayi bölgesi	3996128	4095917		9
+Edremit Dogal Gida Urunleri	Tekel Sk. 4a, Uzunköprü	2668540	4126821	17	9
+MelİH Gida Tarim TurİZm Ltd. ŞTİ.	420. Cd. Belediye Hali No: 28, Ortaca	2876647	3685204	33	9
+Ogaretco Gıda Free Zone	Yalçın Alaybeyoğlu Blv. SAFİR TEKSTİL BLOK NO:19 .İÇ KAPI NO:2, Akdeniz	3466790	3681361		9
+Unat Yağ Gıda ve Sanayi A.Ş	Mersin Tarsus Organize Sanayi Bölgesi Gelişme Alanı Burhan Osb Mah., Akdeniz	3474911	3688957		9
+Belediye Gıda A.ş Farilya Cafe	27. Sokak 3/29, Bodrum	2734599	3713056	2	9
+Aras Kargo Gıda Şubesi	Halkapınar Mahallesi 1203/3 Sokak No:6/H-K, İzmir	2716740	3842980		9
+Sevimler Kuruyemiş Gıda Çarşısı	Yenişehir Gıda Çarşısı, 1203/1. Sk. No:1, Konak	2716555	3842781	33	9
+Adres Gıda Yöresel Market	561 Sk. No:3/B, Merkezefendi	2902494	3778660	33	3
+Elvan Gida Seker Fabrikasi	Bahçelievler	2880734	4101274	4	3
+Gözde Gıda Unlu Mamülleri	Turgut Özal Blv, Silivri	2825888	4107188	33	9
+Guzel Un Ve Gida Sanayi	Ankara Konya Yolu No:356, Selçuklu	3264893	3803706		9
+Kapadokya Otomat Gıda San ve Tic Ltd.Şti.	Nevşehir Organize Sanayi Bölgesi 1. Sokak 12	3462254	3855671	2	9
+Kapadokya Otomat Gıda San ve Tic Ltd.Şti.	Nevşehir Organize Sanayi Bölgesi 1. Sokak 12	3462568	3856048	2	9
+Vitamins Gıda Market Manav	Veyselkarani Mah.1.Zaferbulvarı Cad.No:9/AOsmangazi	2908116	4020523	17	9
+Ataygeldi Gıda DEPO girişi	17. Ay Sk. No:60, Osmangazi	2907766	4020901	33	3
+AK Gıda mini market	Tavukçuyolu Cd 63/a, Ümraniye	2912907	4101707	17	9
+Başak Gıda Dağıtım Pazarlama San. ve Tic. A.Ş.	Uzungöl Caddesi 10-12A, Sancaktepe	2924619	4100273	17	9
+Öz Göle Yem Gıda	Menderes No:43, Ayaş Ankara Yolu Blv. üzeri, Sincan	3252891	4000233	33	9
+Parkdo Gıda Üretim ve Pazarlama	Akşemsettin Cd, İskilip	3447273	4073219	1	9
+Havza, Gidirli, Karaçayır Mah.	Gidirli Köyü, Samsun	3570682	4116188		9
+Havza, Gidirli, Karaçayır Mah.	Gidirli Köyü, Samsun	3568563	4114294		9
+Geciroglu Halk Gida Pazari	Fatsa Cd. No:85, Kumru	3726595	4087520	17	9
+Dogan Ciftligi Konserve ve Gida	Kenan Aydın Cd, Çaycuma	3209427	4142060		9
+Ali Ercan Gıda Tarım ve Turizm	Tavaklı Küme Evler 190, Ezine	2619472	3967165	33	9
+Antalya Gıda Kontrol Laboratuvar Müdürlüğü	Yeni Hal & Altınova Caddesi, Kepez	3074254	3691899		9
+Gezer Gıda Tarım ve Orman Ürünleri	Yazıbaşı Mahallesi 9231 Sokak No:3, Torbalı	2731847	3821307		9
+Ziraat Katılım Gıda Çarşısı Şubesi	Yenişehir Mahallesi Gaziler Caddesi No:355A, İzmir	2716854	3842461	12	9
+Ayyıldız Alışveriş Hizmetleri Gıda İnşaat.	351. Sokak 8, Esenyurt	2865136	4099480		9
+Eksun Gıda Tarım San Ve Ticaret A S	Ord. Prof. Fahrettin Kerim Gökay Caddesi 47, Üsküdar	2904733	4102000		9
+Sandal Gida Organic Frozen Foods	Aksedir Sokak 20, Sandıklı	3129139	3847223	1	9
+Ay-Sez Gıda Market Ekomini	Melikgazi 2. Sk. No:2 D:12, Çorum	3497115	4055481	17	9
+Uzuner Gıda ve Tüketim Maddeleri San. Ve Tic. Limited Şti	Üniversite Mahallesi Uzuner Sokak Uzuner İş merkezi No:1, Karabük	3264970	4121991		9
+Beşiroğlu Cafe Restaurant Cide/Gideros	Besıroglu Cafe Campı, Gideros Sokak 11, Cide	3285441	4185804	2	9
+TMMOB Gıda Mühendisleri Odası Antalya Şube	Meltem Bulvarı 27, Muratpaşa	3067324	3689231		9
+Bodrum Lokum. K plus Gıda Sanayi	Atatürk Bulvarı No:207/2 Konacık (Bitez Kavşağı), Bodrum	2739468	3704804	33	9
+Akbank Yeni Gıda Çarşısı/İzmir Şubesi	Yenişehir Mahallesi 1202/1. Sokak No:2, İzmir	2716990	3842561	12	9
+Lermioğlu Un Gida San Ve Tic Ltd Şti / Lermioglu Flour Mills	Çiftlikköy Yol Sapağı Karşısı E-5 Karayolu üzeri, Lüleburgaz	2750323	4131529	2	9
+TMMOB Gıda Mühendisleri Odası İstanbul Şubesi	Halitağa Cd. No:24 K:3 Daire: 13-14, Kadıköy	2902932	4099194		9
+ZMG Ambalaj Gıda İnşaat Otomotiv San.Tic.Ltd.Şti.	Dr. Sadık Ahmet Blv NO: 4, Odunpazarı	3050086	3976395	33	9
+Etimesgut İlçe Gıda,Tarım ve Hayvancılık Müdürlüğü	Akasya Caddesi 5A, Etimesgut	3266930	3994611		9
+Ak Gıda San Ve Tic A Ş Pamukova Fabrikası Lactalis Türkiye	Gökgöz Köyü, Pamukova	3023069	4051239		9
+Rize Il Gıda tarım ve Hayvancılık Mudurlugu	Gulbahar Mahallesi, Rize	4053954	4102587		9
+Gıda Tarım ve Hayvancılık Bakanlığı Şehitkamil İlçe Müdürlüğü	Maraşal Fevzi Çakmak Blv, Şehitkamil	3735340	3707980		9
+Araban Gıda Tarım ve Hayvancılık Bakanlıgı Ilce Mudurlugu	Gürbüz Cd, Araban	3768563	3742370		9
+Hayat Su Gıda Çarşısı Bayi Su Perisi Ticaret	Zeytinlik Caddesi 56, Konak	2716325	3842076	33	9
+Zeybek Süt Mamulleri Gıda Sanayi Ticaret Limited Şirketi	Karacaoğlan Sk. No:10, Ödemiş	2796409	3823467	33	9
+Kimlik Makina Paslanmaz Süt ve Gıda Proses Makinaları KONYA	Demirtepe Sk. No:14, Selçuklu	3251278	3793164		9
+Özcan Kardeşler Market Gıda Pazarlama ve Şans Oyunları Ticaret Limited Şirketi	İmrahor İlyasbey Cd. no : 93, Fatih	2892670	4099566	33	9
+SONA Gıda İnşaat Otomotiv Turizm ve Tekstil Sanayi Ticaret Limited Şirketi	Elmadağ Caddesi 6, Şişli	2898760	4104366		9
+Beytullah Gıda LTD. ŞTİ.	ÇTSO İş Merkezi, İnönü Cd. No:141 D:22, Çanakkale	2640615	4014850	17	9
+Gıdışımlar Kıraathanesi	Ay Sokak Barbaros Mahallesi, Çanakkale	2640618	4013517	33	9
+Kulaksizlar Gida	Eski Antalya Cad. No : 213 Kaş Merkez, Kaş, Antalya	2966185	3619913	33	9
+Akbal Gıda	Karadere Mahallesi Toptancı Hali No: 33, Seydikemer	2926724	3634363	33	9
+Yüce Gida	Karakaya, Mersin Karaman Yolu, Silifke	3375976	3643590	18	9
+EKNC GIDA	İsmail Beşikçi Caddesi 13, Bismil	3460549	3678916		9
+Kayıkçılar Gıda	HAL A/ BLOK : 18, Akdeniz	3465465	3682789	33	9
+Burak Gida	0329. Sk. No:6, Tarsus	3487600	3691962	33	3
+Kurtuluş Gıda	Ulupınar Cd. No:7, Gürsu	2918769	4020856	17	9
+Avcı Gıda	Paşaçayırı Caddesi 78-80A, Gaziosmanpaşa	2889780	4106993	33	9
+Çalışkan Gıda	9116/2. Sk. No:9A, Karabağlar	2711745	3839811	17	3
+Jefe Gıda	10031 Sok. No:11 AOSB, Çiğli	2704515	3849405		9
+Beyazı Gıda	Fazıl Paşa Caddesi 49, Bornova	2719258	3842910	17	9
+ÇOBAN GIDA	ivrindi buyukyenice mahallesi, Balıkesir	2737680	3944125	33	9
+Çamlar Gıda	Kurtuluş Caddesi 32, Germencik	2761370	3787057	33	9
+Akyeloğlu Gıda	Gıda Çarşısı, Efeler	2786509	3784570	18	9
+Merdilay Gıda San tic ltd	Aygören Mahallesi Sunak Sok No:3, Karesi	2787822	3964708		9
+Kiztasi Gida	Bölgesi Başkale Cad No:3, Nilüfer	2883126	4021945	33	9
+Dink Gıda	Fevzipaşa Cd. No:149, Mustafakemalpaşa	2839910	4003360	33	9
+Dardagan Gıda	Fevzipaşa Caddesi, Mustafakemalpaşa	2841077	4003545	33	9
+Mazlumlar Gida	Mazlumlar Köyü İç Yolu, Bursa	2877251	3966645	17	9
+Kervan Gıda	Yakuplu Mh Beysan Sitesi Fuar Cd No:11 Haramidere Beylikdüzü/İSTANBUL	2868006	4100012	13	9
+Güneş Gıda	Şht. Ünal Demir Cd. No:15, Bozüyük	3004409	3989524	33	9
+Bazaar Gıda	Atatürk Mah, Küçükçekmece	2879314	4105663		9
+Pırıltı Gıda	Dereboyu Caddesi 32, Küçükçekmece	2880741	4103413		9
+Bahçıvan Gıda	"Gıda Sitesi İzmir Yol 103 Sok, O BLK. Daire: 21", Kağıthane	2898733	4110352	1	9
+Furkan gıda	seyitömer mak no.12, Fatih	2893463	4100669	17	9
+Damak Gida	6. Sk. No:6, Selçuklu	3262478	3796925	1	3
+Akyol Gıda	7. Çağlayan Sk. No:16, Osmangazi	2907642	4019670		9
+Dolfin Gida	Kar Plaza, Otakçılar Cd. No:80 KAT:1 D:9, Eyüpsultan	2893326	4103801	33	9
+TAB Gıda	Emirhan Caddesi 115, Beşiktaş	2900722	4105838	1	9
+Karakaya gıda	5054. Sk No:2/A, Pamukkale	2911553	3774059	17	3
+Secen Gıda	4. Cadde 15, Döşemealtı	3060629	3707806	1	9
+Huzursan Gıda A.S.	Metin Oktay Caddesi 14, Kepez	3070309	3696978		9
+Selek Gıda	Çancı Cd. No:106, Karatay	3252489	3784163	17	9
+Toptan Gıdacılar	Krrkük Cad Gökçebay Sok No:13, Selçuklu	3249525	3789329	33	9
+Ada Gıda	Özdemirler Hills Sitesi, Atatürk Blv, Altı (Sabancı kavşağı 54/C, Niğde	3465562	3796276		9
+Samur Gıda	3408. Sk. No:11, 01250, Sarıçam	3541035	3702642	18	3
+Zengibar Gıda	105. Sk. No:57, Yüreğir	3538533	3701167	17	3
+Kardelen Gıda	6202. Sokak 18, Kocasinan	3550760	3874116	33	9
+Kupa Gıda	Milangaz Caddesi 71, Kartal	2919843	4090724	33	9
+Cizmeci Gıda	11. Sokak 8, Gebze	2943814	4083635	33	9
+Onder Gida	Cengiz Topel Cd. 49-A, Ataşehir	2911911	4098093	17	9
+Akpey Gıda	Küçükbakkalköy Mah. Kocasinan Cad, Uzay Sk. No:56A, Ataşehir	2912552	4098082	33	9
+Köymen Gida	Bağdat Cad. No:359 D:A, Maltepe	2912912	4092996	33	9
+Aydınoğulları Gıda	Yamaç Sk. No:52/A, Sancaktepe	2921624	4096278	33	9
+Karadeniz Gida	İzmit	2993111	4076403	17	3
+Albayrak Gıda	Adapazarı Bolu Yolu, Düzce	3107250	4084707	17	9

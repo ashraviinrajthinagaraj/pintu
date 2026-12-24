@@ -1,0 +1,401 @@
+#3_60_81 3_52_76 3_53_80 3_80_75 3_53_83 3_53_77 3_53_76 3_58_81 3_74_79 3_60_79 3_55_75 3_61_79 3_61_73 3_77_74 3_54_76 3_61_77 3_58_75 3_54_74 3_81_74 3_57_82 3_57_80 3_55_82 3_63_82 3_56_74 3_54_80 3_65_75 3_83_82 3_55_76 3_61_75 3_58_80 3_67_76 3_54_77 3_58_82 3_70_82 3_73_74 3_73_75 3_76_75 3_53_79 3_52_79 3_72_82 3_64_75 3_56_75 3_62_81 3_52_80 3_58_73 3_67_72 3_51_80 3_56_82 3_60_78 3_70_73 3_71_83 3_82_74 3_65_82 3_71_77 3_65_79 3_57_78 3_70_77 3_53_78 3_83_75 3_70_74 3_74_74 3_69_73 3_54_81 3_72_73 3_68_78 3_64_79 3_52_78 3_52_81 3_55_80 3_86_78 3_53_81 3_57_81 3_55_79 3_69_77 3_53_82 3_54_79 3_79_82 3_52_82 3_52_83 3_56_73 3_73_79 3_55_73 3_65_73 3_57_73 3_59_72 3_59_73 3_62_73 3_58_72 3_55_78 3_55_77 3_60_82 3_73_82 3_56_76 3_59_77 3_58_79 3_54_78 3_64_82 3_88_79 3_74_76 3_64_73 3_60_72 3_64_83 3_78_79 3_61_72 3_56_80 3_77_75 3_76_76 3_60_75 3_54_75 3_55_74 3_59_78 3_63_73 3_64_72 3_65_72 3_66_73 3_68_72 3_68_73 3_59_81 3_71_80 3_59_80 3_72_74 3_67_77 3_84_76 3_57_76 3_55_81 3_78_76 3_75_80 3_63_75 3_76_81 3_69_81 3_66_74 3_55_83 3_79_81 3_71_73 3_71_72 3_69_75 3_86_81 3_84_74 3_62_82 3_72_72 3_68_79 3_58_77 3_65_80 3_74_82 3_83_74 3_57_79 3_61_74 3_60_76 3_69_82 3_75_81 3_65_78 3_57_77 3_58_78 3_57_75 3_56_77 3_56_78 3_56_79 3_54_83 3_82_82 3_62_76 3_61_82 3_58_74 3_59_82 3_57_74 3_78_77 3_60_80 3_78_82 3_54_82 3_81_82 3_65_76 3_67_79 3_59_74 3_59_75 3_75_82 3_69_79 3_68_76 3_67_82 3_60_74 3_62_74 3_64_74 3_60_77 3_59_76 3_59_79 3_61_76 3_62_77 3_82_79 3_62_78 3_63_78 3_63_76 3_64_76 3_63_77 3_64_78 3_75_74 3_71_81 3_68_75 3_68_74 3_69_74 3_67_75 3_66_76 3_69_76 3_64_81 3_70_76 3_71_74 3_68_77 3_67_78 3_66_78 3_66_79 3_70_79 3_70_78 3_69_78 3_73_80 3_67_81 3_61_80 3_61_81 3_63_80 3_62_80 3_63_81 3_66_80 3_68_80 3_69_80 3_68_81 3_65_81 3_66_81 3_66_82 3_68_82 3_72_71 3_70_81 3_67_83 3_73_72 3_74_73 3_72_80 3_72_81 3_72_76 3_72_75 3_72_77 3_72_78 3_73_73 3_73_78 3_73_81 3_80_81 3_73_76 3_74_81 3_74_77 3_75_73 3_76_73 3_74_75 3_75_75 3_75_77 3_76_78 3_78_73 3_77_73 3_79_74 3_79_75 3_80_73 3_78_75 3_80_74 3_81_75 3_79_78 3_79_79 3_79_77 3_79_76 3_80_76 3_82_75 3_75_79 3_68_83 3_65_83 3_69_83 3_70_83 3_70_84 3_71_82 3_80_77 3_81_77 3_82_77 3_82_76 3_81_76 3_77_81 3_78_80 3_78_81 3_79_80 3_77_82 3_80_79 3_80_82 3_81_81 3_82_81 3_83_76 3_83_77 3_84_77 3_84_75 3_83_79 3_85_78 3_84_78 3_85_77 3_86_77 3_86_79 3_86_80 3_87_78 3_87_74 3_85_75 3_86_76 3_82_80 3_83_81 3_85_80 3_87_77 3_88_75 3_87_75 3_85_82
+Yeşil Sera	Lozan Cd. No:30, Edirne	2653307	4165764	1	9
+Serin Hotel	Kemal Seyfettin Elgin Blv. No:37, Marmaris	2825776	3684610	4	9
+Serpme Balıkevi	2000. Sk. No:2, Muratpaşa	3076328	3684783	1	4
+Serez Dondurmacısı	Acıbadem Caddesi 139, Üsküdar	2905088	4100941	33	9
+Serez Dondurmacısı	Kordonboyu, İpekböceği Sk. 4/A, Kartal	2916761	4089674	33	9
+Serez Dondurmacısı	Atatürk Cd. No:36/40, Kadıköy	2908221	4098122	33	9
+Kuafor Serkan	D:Sitesi 3.Blok No:17, Ataköy 7. - 8. Kısım Martı Sitesi, Bakırköy	2885005	4098306	33	9
+Yurtbay Seramik	Oklubalı Köyü No:22, Eskisehir	3022370	3981577	33	9
+Serafina Tour	Nokta Apartmanı, Ahmet Hilmi Nalçacı Cd. No: 27/A, Selçuklu	3248980	3788242		9
+Sera Pastanesi	Direkli Çarşı Sk. No:4, Kadıköy	2903911	4101145	33	9
+Serpina Hotel	Mister Hadi Sk. no1, Bodrum	2740839	3703246	4	9
+Canuyar SeraPark	Akhisar Cd. 65-61, Şehzadeler	2744175	3863108	33	9
+Server Apart	Atatürk Cd. No:15 D:3Ula	2832578	3705688	4	9
+Serander Park	Beylikdüzü Kaymakamlık Yanı No:, Hürriyet Blv. 20/A	2866759	4098997	1	9
+Serhat Optik	Hastane Caddesi No:76/A, Kocasinan	3548041	3872585	33	9
+Seraf Restaurant	Peyami Safa Cd. 38/D, Bağcılar	2881990	4105793	1	9
+Seraf Vadi	Kemerburgaz Cd. No:7G İç Kapı No: 7, Sarıyer	2898617	4111127	1	9
+Serafina Akmerkez	Etiler Nispetiye Caddesi Akmerkez AVM No:206-207 Beşiktaş	2902668	4107736	1	9
+Sermiogullari Ticaret	Süleyman Demirel Cd. No:8, Sivrihisar	3153767	3944815	33	9
+Kokoreçci Serkan	Atatürk Blv. No:88/A, Kütahya	2999241	3942743	1	9
+Sera Kütahya	Eskişehir Karayolu Bulvarı 1, Kütahya	2999635	3943481	19	9
+Venessa Seramik	Kapadokya Cd. No:74, Avanos	3484229	3870316	21	9
+Keskin Servis	GÜZELYALI MAH 81185 SK, 81185. Sk. HAZAR APT B BLK NO:10, Çukurova	3529018	3705051		9
+Turkuaz Seramik	Organize San. Bölgesi 6. Cad. No:15, Melikgazi	3537370	3873468		9
+Sergah Hotel	Çankırı Cd. No:48, Altındağ	3285565	3994735	4	9
+Ayvalı Sera	19 Mayıs Blv. No:51, Mamak	3295612	3991292	33	9
+Serdivan Gölpark	Adapazarı İzmit Yolu, Serdivan	3031903	4073588	20	9
+Serdar Burger	Namık Kemal Sk. no:22/C, Düzce	3115710	4084270	3	9
+Serender Restaurant	Şaircan Sk. No:16, Giresun	3838588	4091802	1	9
+Serinyer Cafe and Bungalow	Küçükçetmi Köyü Yolu, Ayvacık	2659037	3955516	1	9
+Otorapor Antalya Serik	Serik Cd. 93-89	3110053	3691213	27	9
+TEB Serik Şubesi	Hürriyet Cd. No:8 No: 6, Serik	3110602	3691763	12	9
+Varsa Şerefine Meyhane	Mithatpaşa Cd. No:174, Güzelbahçe	2686668	3837400	1	9
+Ozel Serena Poliklinigi	Yayger Ap, Kültür Mh, Talatpaşa Blv No:17/2, Konak	2714048	3843385		9
+Hacı Şerif Aydın	1. Hasırcılar Sk. No:6, Söke	2740533	3775233	1	9
+Grand Serenay Hotel	40 Merdiven Sokak No:21, Bandırma	2797142	4035285	4	9
+Serkan Et ve Mangal	Beşevler Küçük Sanayi Sitesi, Nilüfer Cd. No:47	2894782	4020250	1	9
+Datassist Bordro Servisi	Bankalar Cad. Bozkurt Han No:3 Kat:1-2, Beyoğlu	2897471	4102364		9
+Hacı Şerif Eminönü	34112, Yeni Camii Cd. No:19, Fatih	2897144	4101511	33	9
+Patika Seramik Atölye	Zühtüpaşa mah. Bağdat Cad, Rüştiye Sk. No:32/A, Kadıköy	2903893	4098208	10	9
+Serbetci Ali Baba	Kurbağalıdere Caddesi 101/1A, Kadıköy	2904127	4099485	1	9
+Cumhuriyet Sergi Salonu	İstiklal Caddesi 2, Beyoğlu	2898482	4103609	21	9
+Dilmen Translation Services	Hüsrev Gerede Cd. No: 100 K:3 D:3, Şişli	2899499	4104841		9
+Serdar Bora Bayraktaroğlu	Teşvikiye mah. Maçka Cad. Erhan apt, No:16 D:5, Şişli	2899450	4104809		9
+Karaca Ford Servisi	Fevzi Çakmak Mah, 10636. Sk. Büsan Sanayi Sitesi No: 6, Karatay	3253164	3792552	27	9
+Garanti Ozel Servis	Horozluhan Mahallesi, Selçuklu	3251756	3793372	27	9
+Vaden Yetkili Servis	Ayça Sokak 5A, Selçuklu	3252098	3793081	33	9
+Serbalik Meze&Et	Kurtuluş Şinasi Efendi Caddesi No:3 D:G-F, Seyhan	3532133	3699929	1	9
+Nüans Seramik Atölyesi	975. Sokak 7A, Çankaya	3283345	3985979	21	9
+Grand Sera Otel	Denizciler Cd. No:16, Altındağ	3285887	3993693	4	9
+Grand Ser Otel	Adnan Menderes Blv. No:30, Yozgat	3478984	3981717	4	9
+Sergüzeşt Otel Büyükada	Hamidiye Camii Sk No:19, Adalar	2913201	4087112	4	9
+Ankara Sereserpe Köftecisi	Prof. Dr. Ali Nihat Tarlan Cd No:81, Kadıköy	2910248	4096120	1	9
+Garanti Teknik Servis	Tariki Has Sokak 12/b, Kadıköy	2909797	4095578	33	9
+Garanti Serdivan Şubesi	Çark Cd. 247/A, Serdivan	3037573	4077290	12	9
+MediaMarkt Sakarya Serdivan	Mert Sk. 25/A, Serdivan	3036609	4077860	33	9
+Sercan ATEŞ Firini	Asma Caddesi 104, Bartın	3232716	4162764	33	9
+The Serra Restaurant & Garden	Diyarbakır Çevre Yolu 12.Km, Elâzığ	3925112	3855146	1	9
+Serüven Kitap ve Cafe	Süleyman Felek Cd. No:46, Altınordu	3787913	4098546	33	9
+MS Motors Servis Hizmetleri	M.kemal Paşa Bulvarı No:73, Altınordu	3794633	4097768	27	9
+Seraser Fine Dining Restaurant	Karanlık Sokak 18, Muratpaşa	3070626	3688594	1	9
+Maraşlioğlu Performance Oto Servis	Kepez	3072619	3694011	27	4
+Kuveyt Türk - Serik Şubesi	Atatürk Cd. No:170A, Serik	3109807	3691570	12	9
+Güçkar Şehrinn Oteli Serik	Güçkar Plaza, 1033. Sk. No:7, Serik	3109971	3691501	4	9
+Michelin - Servet Ticaret Euromaster	Çilek Mah. Tırmıl Sanayi Sitesi, 63125. Sok, Mersin	3466694	3683732	28	9
+Güven Oto Servisi Sarnıç	Büyük Menderes Caddesi 118A, Gaziemir	2717123	3829824	33	9
+Şeref Usta Kebap Salonu	Ali Rıza Avni Blv No: 15 A, Karabağlar	2711903	3840168	1	9
+Can Digital Printing Services	Şehitler Cd. No:141/1, Konak	2715949	3843790		9
+Karakaşlar Nissan Yetkili Servis	Ankara Asfaltı No:86, Bornova	2719364	3845248	33	9
+Serkan BALLI hair style	541. Sk. no:9/A, Osmangazi	2895541	4026965	33	4
+İstanbul Hospital Acil Servis	Küçükçekmece	2880286	4105032	5	4
+Ünallar İletişim Teknik Servis	Tutkunlar Pasajı, Kara Umur Bey Cd, Kırklareli	2722318	4173596		9
+Netron Bilgisayar Teknik Servis	Zincirlikuyu Cad No:60/B, Kırklareli	2722143	4173582	33	9
+Başakpazar Fuar ve Sergi Alanı	Yunus Emre Caddesi 17, Başakşehir	2880978	4111143	19	9
+Euroasia Global Visa Services	Körkadı Sok. No:6 D:4, Beşiktaş	2903130	4107090		9
+Usta Dönerci - Sera Avm	Akkent Mah.Eskişehir Yolu Üzeri 1. Km No:1 K:1 D:37 Sera Kütahya AVM	2999539	3943549	3	9
+Salih Usta Full Service	İstanbul Yolu 12. Km Ergazi Mah.Başkent Oto Sanayi Sit 1808. Cadde, Yenimahalle	3271132	3994819	27	9
+Onat Translation and Consulting Services	Meşrutiyet Cd. No:5 D:12, Çankaya	3285516	3991765		9
+ÖZre Marine Services DenİZcİLİK A.Ş.	Akgül Sk. No:4/A, Tuzla	2929395	4084365		9
+Serhan Oguz Beauty Center	Kızılay Blv. No:44, Kartal	2918235	4089283	33	9
+Şerif Usta'nın Yeri Aydınlıkevler	Şht. Mustafa Baş Cd. 8/D, Altındağ	3287139	3996263	1	9
+Artı Tek Oto Servis	Refah Sk. No:34/C, Maltepe	2914785	4092700	27	9
+Erenay Eğitim Kurumları Şerifali	Turgut Özal Bulvarı 54, Ümraniye	2913208	4100589	10	9
+Garanti BBVA Şerifali Şubesi	Tavukçuyolu Cd No: 126/B, Ümraniye	2913897	4100977	12	9
+AutoTeam Bosch Car Servis	Necip Fazıl Blv. No:47, Ümraniye	2916458	4101057	27	9
+Yapi Kredi - Serdivan Subesi	Çark Cd. No:239A, Serdivan	3037708	4077311	12	9
+Serpmeköy Trabzon Köy Kahvaltısı	Demokrasi Cd. 68/A, İzmit	2996327	4076328	1	9
+Sera Lake Resort Hotel	Yıldızlı Mahallesi, Mavra Küme Evleri, No:235, Akçaabat	3961329	4099239	4	9
+Tevfik Serdar Anadolu Lisesi	Kayalık Türbe Sk. No:1, Ortahisar	3971010	4100191	10	9
+Özay Oto Quartz Auto Services	664. Sk. No:3, Muratpaşa	3069420	3690334	27	4
+Mer Ser Otomotiv Mercedes Benz	Barış Sk. No:6, Kepez	3076666	3690953	27	9
+Renault – Dacia Ren-Ser Izmir	Mustafa Kemal Sahil Bulvarı 12, Narlıdere	2701858	3839672	33	9
+ENA Serenity Boutique Hotel Ephesus	1064. Sk. No:14, Selçuk	2736670	3794932	4	4
+Öz Servet Girne Pide Kebap	6046. Sk, Karşıyaka	2710842	3846508	1	4
+Edremit Devlet Hastanesi Acil Servis	Edremit	2704339	3957645		4
+Kestelli Serife Eczacıbası Ilkogretim Okulu	431. Sokak, Konak	2713148	3841335	10	9
+Bigadiç Devlet Hastanesi Acil Servis	Gazi Blv. No: 4, Bigadiç	2812730	3939975		9
+Servergazi Devlet Hastanesi Acil Servis	Merkezefendi	2901902	3777731		4
+Özaydın Kia Yetkili Satıcı ve Servisi	E5, Londra Asfalti No: 63, Büyükçekmece	2855070	4101481	33	9
+İstanbul Oto BMW Yetkili Servisi	Çobançeşme Mahallesi Sanayi Caddesi, İstanbul	2882266	4100156		9
+Burdur devlet hastanesi acil servis	Burdur	3023062	3771302	5	4
+Usla Uluslararasi Servis ve Lezzet Akademisi	Kanyon AVM Levent Mah. Büyükdere Cd No:185 G Katı, Şişli	2901052	4107825	10	9
+Gümüşler Bosch Oto Servisi Konya	Elmalı Caddesi 14, Selçuklu	3249720	3789521	27	9
+Or-Ay Renault Yetkili Servisi	1730. Cadde 5, Yenimahalle	3272835	3994691	33	9
+Söğüt Devlet Hastanesi Acil Servis	Söğüt	3017605	4003059	5	4
+Sandıkçı Oto Bmw Yetkili Servisi	Kartopu Sokak No:19/A, Arifiye	3038431	4072852	33	9
+Ahlatci Otomotiv Volkswagen Audi Servis	Ankara Yolu No:92/1, Çorum	3489985	4049107	33	9
+Özel Echomar Hastanesi Acil Servis	Şht. Ömer Halisdemir Blv Yan Yolu No:18, Ereğli	3143154	4127358	6	9
+Mitsubishi Motors Yetkili Servisi - Güleç	Diyarbakır Elazığ Yolu No: 52	3925528	3861428	33	9
+Opcar Opel and Chevrolet Service and Spare Parts	5006. Sk. No:103, Kepez	3064211	3692278	27	4
+Garanti BBVA Ege Serbest Bölge Şubesi	Yalçın Yolu Sk, Gaziemir	2712641	3833601	12	9
+Otokoç Tarsus Volvo Yetkili Satıcı ve Servis	4572 Sk No:2, Tarsus	3486861	3690162	33	4
+Izmir Serbest Muhasebeci Mali Musavirler Odasi	1456. Sk. No:15, Konak	2714479	3843995		4
+Otokoç İzmir Ford Yetkili Satıcı ve Servis	Kazımdirik Mahallesi 296. Sokak No:1, İzmir	2718542	3844569		9
+STM Cagdas Otomotiv Bosch Car Service	2. Dilan Sk. No: 4, Nilüfer	2894858	4020149	27	9
+FRT Saglam Acil Oto Servis Beylikdüzü	Hürriyet Blv. No:90, Beylikdüzü	2866943	4099834	27	9
+Borusan Oto Corlu Mini Yetkili Servisi	İstanbul Caddesi No:39-41 E-5 Karayolu Üzeri, Çorlu	2786283	4114262	33	9
+Hırka-i Şerif Yatılı Erkek Kuran Kursu	Mahallesi, Akseki Cd. No:3, Fatih	2894133	4102240	9	9
+Özel İstanbul Medipol Hastanesi Acil Servisi	Özel İstanbul Medipol Hst. No:1, Kadıköy	2903395	4100488	6	9
+Kadikoy Motor & Piaggio Vespa Yetkili Servisi	Poyraz Sk. No: 22/B, Kadıköy	2904194	4099176		9
+Dr Serkan Aygın Hair Transplant Clinic	İstiklal Sokağı 11/A, Şişli	2898822	4106398		9
+Fizyorad Cerrahi Tip Merkezi Acil Servis	506. Sk. No: 19, Merkezefendi	2908040	3778227		4
+Konya Ağır Vasıta - Scania Yetkili Servisi	Dr. Sadık Ahmet Caddesi 27, Selçuklu	3253137	3794855	33	9
+Otokoç Konya Ford Yetkili Satıcı ve Servis	Sancak Mahallesi Büyük Irmak Sokak No:1, Konya	3251583	3796433		9
+Ankara Oto Kia Yetkili Satici ve Servisi	Dumlupınar Blv. No:424, Etimesgut	3268050	3989708	33	9
+Otokoç Ankara Ford Yetkili Satıcı ve Servis	Dumlupınar Blv. No:350, Çankaya	3269925	3990560	33	9
+Aykan Audi Osmaniye Yetkili Satıcısı ve Servisi	İskender Türkmen Cd. No: 249, Osmaniye	3623970	3710286		9
+MG Odabaşı Diyarbakır Yetkili Satıcı ve Servis	MG Plaza, Diyarbakır-Şanlıurfa Yolu 10 km, Bağlar	4010405	3791229	33	9
+Erol Taş Oto Servis Yol Yardım Hizmetleri	İzmir Asfalti No:38, Ali Saim Kayaalp Blv. No:30, Ezine	2634207	3978754	27	9
+Tek-Kar Otomotiv Kia Yetkili Satis Ve Servisi	Esentepe Mahallesi, D-100 Güney Yanyolu No: 15, Kartal	2919847	4091002	33	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Kocaeli Derince Eğitim Ve Araştırma Hastanesi Acil Servis	Derince	2981274	4076133	6	4
+Yeşil Batman Otomotiv Kia Yetkili Satıcı ve Servisi	Kia- yeşil, Batman	4116731	3787949	33	9
+Metin Sabancı Baltalimanı Kemik Hastalıkları Hastanesi Acil Servisi	Baltalimanı Hisar Cd. 56-1, Sarıyer	2905360	4109655	6	9
+Birollar Otomotiv Eskişehir Mercedes-Benz Yetkili Acentesi ve Servisi	Çevre Yolu Sokak No:750 3/3, Tepebaşı	3041573	3980597	33	9
+Borusan Oto Balgat BMW Yetkili Satıcısı Ve Yetkili Servisi	Ehlibeyt Mahallesi Mevlana Bulvari, Ankara	3281371	3989523		9
+Borusan Oto Esenboğa BMW Yetkili Satıcısı Ve Yetkili Servisi	Balıkhisar Mahallesi Özal Bulvari, Ankara	3297457	4008773		9
+Motrio Servisi Sadrettin Şengül Otomotiv Renault & Dacia Özel Servisi	İzmir Yolu Cd No:329, Nilüfer	2891277	4021347	27	9
+Teknik Oto Bursa 1 BMW Yetkili Satıcısı Ve Yetkili Servisi	Ovaakça Çeşmebaşı Mahallesi İstanbul Caddesi, Bursa	2906185	4030680		9
+Esas Oto VAG Grup DSG Onarım Merkezi Özel Servis	Turhan Cemal Beriker Blv. No: 342, Seyhan	3527560	3699532	27	9
+Serenita	Dedepaşa Cd no:19, Pendik	2932272	4093837	33	9
+Serkanhamza	Başak Sk. No:53, Balçova	2703332	3841167	1	9
+Seramiksan	Alemdağ Cd No:694, Ümraniye	2914638	4101608	33	9
+Serbethane	Sultanahmet Mahallesi Arasta Çarşısı Sokağı No:98, Fatih	2897674	4100432	1	9
+Serince	Cemal Gürsel Cd. No:26 D:F, Gölbaşı	3280936	3979119	3	9
+Serpmekoy34	Şemsettin Günaltay Caddesi 96, Kadıköy	2908769	4096571	1	9
+Şerefe Alaçatı	Cumhuriyet Caddesi No:11/A, Çeşme	2637567	3828411	1	9
+Serin Otel	48. Sk. No:13, Urla	2675623	3838617	4	4
+Acil Servis	Tıp Fakültesi Hastanesi, Odunpazarı	3049221	3975177		9
+Serdal & Kaya	İnönü Cd. no: 65/A, Çanakkale	2640918	4015196	33	9
+Sernis Pansiyon	Sivrice, Ayvacık	2623379	3947260	4	9
+Sera Cafe	Hastane Cad Şehitlik Çay Bahçesi, Maltepe	2918317	4095741	2	9
+Serazat Kafe	93. Sok no:4 F, Fethiye	2910971	3662093	2	9
+Serenity Village	The Land of Legends Karşısı, 225 Sk No:8, Serik	3100628	3687658	4	9
+Serdar Ozalit	76. Sk. No:16, Muratpaşa	3070164	3689183		4
+Kuaför Sercan	1457. Sk. murat Hafız apt D:5/A, Muratpaşa	3072595	3686758	33	9
+Sera Park	göller yolu caddesi no:65, Muratpaşa	3074499	3686995	1	9
+Şerbetçi Baklava	Balbey Mah 403. Sok. Mehmet Ali Göne İş Mrk. D:3/C, Muratpaşa	3070610	3688861	33	9
+Cafe Sera	Antalya Airport, Dış Hatlar Terminal 1, Muratpaşa	3080225	3691390	2	9
+Serik Otogar	Serik Belediye Otogari	3108388	3691273	30	9
+Serra Palace	Ada Mevkii, Manavgat	3155788	3671574	4	9
+serik optik	Prof. Dr. Yaşar Uçar Cd. no:39, Serik	3110527	3691512	33	9
+Serdar Pide	Hürriyet Cd, Serik	3110649	3691782	1	9
+Serez Dondurmacısı	47, Begonya Sk, Maltepe	2912884	4093781	33	9
+Serenis Hotel	11. Sk. No:1A/1, Manavgat	3137293	3679978	4	4
+Serttaş Bakliyat	Cumhuriyet Bulvarı 102A, Akdeniz	3468066	3682775	1	9
+Nissan Servis	Menekşe Sk. No:41, Gaziemir	2713667	3832918	27	9
+Kuaför Serkan	1437. Sk. 6/A, Konak	2714406	3843499	33	4
+Şerif Balıkçılık	Liman Cd. No:9, Seferihisar	2678516	3819300	1	9
+Sergent Hotel	Kadınlar Denizi Caddesi 57, Kuşadası	2724397	3784612	4	9
+Saloon Sergen	Abdi İpekçi Cd. No:37, Tarsus	3489808	3691322	33	9
+Kuaför Serap	Dolap Caddesi 1, Fatih	2895070	4101542	33	9
+Sergür - BEKO	Kızılay Caddesi 6B, Selçuk	2737237	3794955		9
+Kofteci Serif	Postane Sk. No:11, Dikili	2693538	3893538	1	9
+SERA Pastanesi	Yeşiloğlu Blv. No:12, Karaköprü	3880145	3719840	33	9
+Sergen Gıda	4219. Sk. No:49/B, Bornova	2719873	3842802	17	4
+serdal kuaför	Burak Reis Cd. No:221 a çamdibi, Bornova	2719936	3844106	33	9
+Ata Servis	403. Sokak 34, Bornova	2718393	3844533	27	9
+Hacı Şerif	Mücibur Rahman Sokak 6D, Konak	2712993	3841993	33	9
+Hacı Şerif	Süleyman Demirel Bulvarı 20, Pamukkale	2910652	3774945	33	9
+Serhoş Bodrum	Cumhuriyet Caddesi 20, Bodrum	2743221	3703354		9
+Huzur Seramik	Ankara Asfaltı Cd. No:60, Kemalpaşa	2736973	3846234	33	9
+Serel Seramik	"Osb Atatürk Cad, Daire: 14", Yunusemre	2736957	3862217	33	9
+Serdar Optik	Karanfil Sk. No:5 D:44, Çankaya	3285571	3992030	33	9
+Suzuki Servis	Kutlugün mah Hacı mehmet ortaküme no:21/a, Ortahisar	3974394	4095078	33	9
+Peynirci Serdar	316. Sk, Akhisar	2782498	3892773		4
+Serhat Motel	Ortayol Çayırönü, Yalı Mahallesi, Armutlu	2888225	4048299	4	9
+SerLe Sanat	Ertuğrul Mah . 138 Sk. Selvi Apt, No:6/15, Nilüfer	2892345	4021634	21	9
+Serkır Oto	Ertaş Sk. No:45, Nilüfer	2893729	4020889	27	9
+Kardeşler Seramik	28033. Sokak, Onikişubat	3691652	3756847	33	9
+Serinova Dürümcüsü	Fırın Sk. No:17, Orhangazi	2930911	4049048	1	9
+Serkan Çiçekçilik	Köroğlu Cd, Nilüfer	2894492	4021656	33	9
+Serhat Market	1. Bilginler Sk. No:55, Osmangazi	2900525	4020533	18	9
+Serhat Stationery	Reyhan Cd. No:54, Küçükçekmece	2878951	4099299	33	9
+Kokoreççi şerefusta	Muammer Aksoy Cd. No:1, Bağcılar	2880724	4102676	1	9
+Seramik Dental	Kayabaşı, Kayabaşı mahalesi ,Evliya Çelebi Cad. Emlak Konut evleri, Başakşehir	2876965	4111597	6	9
+Ser Elektronik	Lefkeli Sk. No:5/A, Karatay	3250008	3787237	33	9
+Şerifoğlu Baklavaları	Sarıgüzel Cd. 30/c, Fatih	2894739	4101764	33	9
+Şerefiye Sarnıcı	Piyer Loti Caddesi 23, Fatih	2897233	4100721	21	9
+Hotel Seraglio	Amiral Taftil Sok. No: 32, Fatih	2897928	4100410	4	9
+VespaGo Service	Reşitpaşa Sok. No:1 D:1B, Kadıköy	2903568	4098675		9
+Sercan Oto	Esentepe Mahallesi Sanko Sanayi Sitesi 2982. Sokak, B2 Blok No:61, Sultangazi	2888342	4109274	27	9
+Şeref Emlak	Ordu Cd. No:143-145/C, Gaziosmanpaşa	2892462	4105820		9
+Seref Duran	Göktürk Merkez Mh., İstanbul Cd Artell Forum Çarşısı, No: 38, D:j, Eyüpsultan	2888318	4117980	33	9
+Silah Servisi	İba Blokları, Beşiktaş	2901041	4105775	33	9
+Fantasia Seramik	Ortaklar Cd. No:14, Şişli	2899619	4106468	33	9
+Serafina Kanyon	Kanyon AVM, Büyükdere Cd. No:185 Kat:1, Şişli	2901052	4107815	1	9
+Balikci Seref	Plaj Yolu Cd. No:28, Sarıyer	2903469	4124763	1	9
+Seranade Etliekmek	Elmalı Cd. No:254, Selçuklu	3250357	3789948	1	9
+Serdivan Cafe	Altın Sokak 13, Tepebaşı	3051127	3977720	2	9
+Servo Elektronik	Şair Fuzuli Cd. 19/A, Odunpazarı	3051459	3977445	33	9
+Şeref Kuyumculuk	Keçeciler Cd, Afyonkarahisar	3053781	3875551	33	9
+Sergen Ocakbaşı	Has Apt, 62031. Sk. Has Apt No:6/1, Seyhan	3532504	3699846	1	9
+Çarşı Seramik	Çarşı seramik pttkarşısı, İnönü Cd. No:17, Avanos	3484832	3871937	21	9
+Sercan Restaurant	Süleyman Demirel Blv. No:40, Çukurova	3528810	3705479	1	9
+Sercan Makina	Cıngıllıoğlu Apt, Gülük Mah. İnönü Bulv, Karakuş Sk. No: 3A, Melikgazi	3548492	3871761		9
+Şereflikoçhisar Lisesi	Sağlık Sokak 6, Şereflikoçhisar	3354198	3893741	10	9
+Serdem Cafe	Kırım Cd. 36/A, Çankaya	3281815	3992812	2	9
+Servis Bilgisayar	Ziya Gökalp Cd. No:32, Çankaya	3286021	3992191	33	9
+Şeref Hotel	Cengiz Koçal Cad. no:19 Merkez, Yalova	2927127	4065840	4	9
+Şeref Pastanesi	Orhangazi Mh. Yeşilırmak Sk. Pk:34903 Pendik/istanbul	2928680	4086618	33	9
+Sera Estetik	Beyazköşk Cd No:1, Kartal	2917191	4089755		9
+İdevit Seramik	Şekerpınar Caddesi 10, Tuzla	2936085	4085456		9
+Serander Cafe	Dedepaşa Cd Viaport AVM D:19 19, Pendik	2932368	4093880	2	9
+Ser Halı	Alemdağ Cd No:297 D:C, Ümraniye	2913870	4101676	33	9
+Serdivan Restaurant	Fatih Mah. Yakacık Cad, Durak Sk. No:33, Sancaktepe	2921959	4097518		9
+Sermin Avm	Unnamed Rd, Nallıhan	3167194	4009430	33	9
+Galen Servis	6. Sokak 4, Yenimahalle	3274736	3997268		9
+Ser Teknoloji	Şht. Ömer Halisdemir Blv No:203 / A, Keçiören	3288558	3998012	33	9
+Baki Serdivan	Dağköy Sk. No:5, Serdivan	3035791	4076190	1	9
+Serdivan Akademi	2. Cd. No:55 D:B, Serdivan	3036333	4076305	10	4
+SERDİVAN BELEDİYESİ	İSTİKLAL MAH BAĞLAR CAD NO 55, SAKARYA	3036281	4077213	13	9
+Serbesler Dondurma	Cevdet Dengel Hoca Cd. No:11, İzmit	2992505	4076277	33	9
+Serdivan Turizm	Eski Kazım Paşa Cd Meydan Serdivan İş Merkezi N:82-2 Kat: 1	3036618	4077960		9
+Bike Service	Eser Sokak 17A, Ereğli	3143649	4127359	33	9
+Şeraffettin Cafe	42. Sokak 11A, İskenderun	3616995	3659062	2	9
+Dolce Sera	Bekirpaşa Cd. No:15, Giresun	3838721	4091739	2	9
+Şerefe Hotel Alaçatı	İnönü Cd. No:53, Çeşme	2638145	3828289	4	9
+Serin Konak Hotel	12001 sok no.48, Çeşme	2637323	3828121	4	9
+Sarımsaklı Dürümcü Serko	Ayvalık	2666582	3926975	1	4
+Serdar Erkek Kuaförü	Lizbon Cd. No:128 D:C, Çankaya	3282304	3987519	33	9
+Serin Beton Kesan	Keşan	2668772	4087413		4
+SERAY Deluxe HOTEL	Marmaris	2824620	3684186	4	4
+Seren Sarı Hotel	244. Sk. No:1, Marmaris	2825214	3684290	4	4
+Serkul Chinese Restoran	Çalış plajı No:1054, Fethiye	2910887	3666193	1	9
+Fethiye Hacı Şerif	502. Sokak 7, Fethiye	2911435	3662376	33	9
+Gökbük Serenity Hotel	Gökbük Mah. Akyokuş Mevki No: 211/A, Finike	3012315	3645036	4	9
+Kasap Şeref Izgara	Toroslar Cd, Konyaaltı	3063162	3688340	1	9
+Serenity Bungalows-ÇIRALI	ulupınar köyü çıralı mahallesi, Kemer	3048118	3641680	4	9
+Karakaya Oto Servis	674. Sk. No : 5, Muratpaşa	3069817	3690700	27	4
+GSM Servis Noktası	Şengün Apart, 86. Sk. 16/A, Muratpaşa	3069948	3689179		9
+Serhat Erkek Kuaförü	90. Sk. No:27, Muratpaşa	3069904	3689481	33	4
+Başkent Iphone Servisi	Yener Ulusoy Blv. No:19/f, Muratpaşa	3069765	3689187	33	9
+Serik Devlet Hastanesi	2026. Sk, Serik	3108894	3691986	5	4
+Serik Sinav Koleji	Belek Cd. 69/1, Serik	3108029	3690663	10	9
+Tost-u Ala Serpil	936. Sk. 1/A, Alanya	3198902	3655079	1	4
+Serdar Cengiz Jewellery	Alaaddin Gaybi Sk. No:20, Alanya	3199965	3654303	33	9
+Sette Serenity Hotel	8. Sk. Göl Mevkii No:8, Alanya	3203507	3653647	4	9
+Serpil Orman Okulları	3574 Sk, Yenişehir	3450583	3683443	10	4
+Gloria Serenity Resort	Turzim Cad No:74/57, Serik	3110768	3684043	4	9
+Cafe Barcelona Serik	Atatürk Cd. No, Serik	3110102	3691623	2	9
+Serik Sınav Kurs	Atatürk Caddesi 254, Serik	3109687	3691566	10	9
+Serenis Hotel Side	Ilıca Bulvarı 18, Manavgat	3136671	3681706	4	9
+SC Auto Service	Akdeniz Cad, 5614. Sk. 4/A	3464389	3681651	27	9
+Kardesler Renault Servisi	Akdeniz	3464490	3681313	27	4
+Serter Oto Servis	677/36. Sk. No:6, Buca	2713991	3834777	27	4
+İzmir Ambulans Servisi	Mithatpaşa Cd. 465-1, Narlıdere	2699519	3839613		9
+Yüzbaşı Şerafettin Parkı	Ortanca Sk, Balçova	2704358	3839303	20	9
+Serdar Beach Otel	Farilya Cd. No:1, Bodrum	2735647	3714068	4	9
+Seroliva Organic Zeytinyağları	Sazlı Mahallesi 17.Sokak No:6 ( Gaye Sanayii Sitesi yanı) SÖKE	2745025	3777417	33	9
+İstikbal Sergör mobilya	Anadolu Cd. No: 778, Çiğli	2706726	3849090	33	9
+Serkan Kahya Kuaför	Güney Apartmanı, 1724. Sk. no:15 daire:1, Karşıyaka	2711837	3845536	33	9
+Sony Yetkili Servisi	Latife Hanım Sk. No:61/A, Karşıyaka	2711092	3845876	33	9
+Alfa Rosso Servıce	406. Sk. No:30, Bornova	2718139	3844623	27	4
+Yağmur Serigrafi Promosyon	KÜÇÜK KARDEŞLER İŞHANI, 1145/8. Sk. NO:28 D:G, Konak	2716879	3842540		9
+Akser Oto Servis	360/1. Sk. No:9, Bornova	2719551	3844393	27	4
+Fıat Merkez Servis	Sanayi Caddesi 25, Bornova	2720173	3845221	27	9
+Bodrum Jewellery by Serkan	Cevat Şakir Cd. No: 37c D:2, Bodrum	2743311	3703647	33	9
+Honda Servis Tire	Resulzade Blv. No:4, Tire	2773804	3809406	33	9
+Hacı Şerif Bursa	Kozahan Uzun Çarşı Cad. Kozahan Alt Kat No Z 36, Osmangazi	2906318	4018424	33	9
+Bosch Car Service	Şht. Necmettin Bayhatun Sok. No:5, Gaziosmanpaşa	2891130	4105386	27	9
+Bosch Car Service	Yeni Sanayi, İnegöl	2952740	4007629	27	9
+PhoneProof Apple Servis	Cumhuriyet Cd. Apolyont Han A-104, Osmangazi	2906009	4018646	33	9
+Serkan sever kuafor	Kültür Cd. Özbir 2 Sitesi D:16/A, Nilüfer	2899483	4021614	33	9
+Serinoğulları Et Lokantası	Gülpare Sk. no:34/2, Süleymanpaşa	2755319	4098132	1	9
+Serpil Kıyak Akademi	Yaşam Plaza, Dekanlar Sk. No: D:4, Süleymanpaşa	2757105	4098366	10	9
+Adanalı Serhan Usta	Hadımköy Yolu Cd No:143, Büyükçekmece	2862173	4106443	1	9
+Bisgen Otomotiv Servis	Haramidere Sanayi Sitesi, Beylikdüzü	2868562	4100187	27	9
+SERAY Iskender parseller	Mareşal Cd. No:50, Avcılar	2871042	4099977	1	9
+Serhat Beyaz Eşya	Serhat Beyaz Eşya, Cumhuriyet mah. Hilal cad, Spotçular Çarşısı, Büyükçekmece	2861888	4102636	33	9
+Yalçinlar Self Servis	Ahmet Kocabıyık Sk. No:9, Küçükçekmece	2879588	4100541	1	9
+Kuaför serdar Yılmaz	Ekşi Nar Sokak 37, Bakırköy	2878874	4098452	33	9
+Serenity Suites Hotel	Zeynebiye Cd. 107-1, Küçükçekmece	2880266	4103178	4	9
+Sersem Uyku Dünyası	Barbaros Cad. NO:32/C, Çerkezköy	2799407	4128782	33	9
+eral auto service	Zeytinburnu	2890906	4101875	27	4
+Sercan barber's club	Nalıncı Bayırı Sk. Kasımpaşa D:8, Beyoğlu	2896635	4103552	33	9
+Seri Derya Cafe	21, Rıhtım Cd. No:21 D:11, Beyoğlu	2897632	4102195	3	9
+Gedikler Oto Servis	Hasanpaşa Uzunçayır Cad, Mirim Çelebi Sokağı No:3, Kadıköy	2904592	4099652	27	9
+Serçe Hatun Mescidi	Üsküdar	2901947	4102522	8	4
+Sera House Cafe	Cemil Meriç Sk. No:31, Üsküdar	2903422	4102729	2	9
+Garage Auto Service	No:1/64, İncirlik Sk, Eyüpsultan	2892035	4104165	27	9
+Etiler Sera Botanik	İstanbul Cd. No:190 Mithatpaşa 34075 Pirinççi/Eyüp/İstanbul, Eyüpsultan	2890317	4117113	33	9
+Nur Oto Servis	Atatürk Oto Sanayi Sitesi 3, Sarıyer	2901961	4111738	33	9
+Genç BMW Servisi	Atatürk San.sit. 2.kısım 21.sok. No: 683-684-685-686, Sarıyer	2901743	4111793	27	9
+Acıpayam komagene serdar	Cumhuriyet Caddesi 9, Acıpayam	2934955	3742628	1	9
+Kardelen PİDe SerİNhİSar	İstiklal Caddesi 16, Serinhisar	2926397	3758084	1	9
+Serinhisar Mal Müdürlüğü	Ortaokul Cd, Serinhisar	2926416	3757995		9
+Rota Tarım Seracılık	Fettahlı 18002 Sokak, Aksu Cd. No:14	3081262	3698964		9
+Serhan Surucu Kursu	MEHMET AKİF MAH. 2596.SK NO: 3, 2596. Sk. No:3, Bucak	3056764	3746459	10	9
+Yuke Servis - Euromaster	Atatürk Oto Sanayi Sitesi, Istanbul	2902353	4111919	28	9
+Dentists Serkan ZEYBEK	Saltak Cd. No:28/1, Merkezefendi	2908242	3778178	6	9
+Bayramyeri Haci Şerif	saraylar mahellesi, Merkezefendi	2908572	3778442	1	9
+Keçiborlu Serdar Yapı	Atatürk Caddesi 37, Keçiborlu	3030277	3794403	33	9
+Güneyli oto Servis	3230. Sk. No:4, Isparta	3055597	3777816	27	4
+Fiat pürlü servis	D:685, Isparta	3060176	3776183	27	4
+Konanka Scania Servisi	Öksüz Cd. No:305/D, Selçuklu	3251915	3794492		9
+Nüans özel servis	Bakacak Sk. no:6, Selçuklu	3250181	3790785	27	9
+Recep Serin Otomotiv	Gönülveren Sk. No : 2/1, Selçuklu	3253574	3795155	33	9
+Wosser Profesyonel Servis	Yenice Mah. 1238 Sok, PTT Arkası No:1A, Afyonkarahisar	3057430	3876619	27	9
+Watsons Sera Kutahya	Akkent Mah. Eskişehir Yolu 1. Km. No:1 Sera Kütahya AVM	2999526	3943536	7	9
+Serince Çiğ Kofte	Ankara Cd, Şereflikoçhisar	3354224	3894072	3	9
+Şerife Akkanat Ortaokulu	Ulusal Sk. No:123 D:B, Selçuklu	3251645	3798582	10	9
+Elite Car Service	Başkent Oto Sanayi Sitesi Ottoman Center, Yenimahalle	3270895	3994883	27	9
+Otomot Ozel Servisi	Karaisalı Sk NO:4/A, Seyhan	3531740	3699127	27	9
+Serenus Cave Suites	Dere Sk. No:9, Ürgüp	3486423	3862191	4	9
+Turkcell Communication Services	Eskişehir Yolu 9.Km No:264, Çankaya	3275691	3990849		9
+Paksoy Technical Services	Balgat Mah. Ziyabey Cad, 1416. Sk. No: 24, Çankaya	3281604	3990618		9
+Serdar auto switch	Dikmen Cd No:152, Çankaya	3284124	3989167		9
+Alfa Jeep Servis	Erciyes İş Yerleri Sitesi, 197. Cadde No: 32 İstanbul Yolu 8. km., Yenimahalle	3276357	3994830	27	9
+Arma Seramik Yapi	İstanbul Caddesi, Ulus No:8, Altındağ	3284900	3994157	33	9
+T.C. Şereflikoçhisar Belediyesi	Şereflikoçhisar / Ankara : Ankara Caddesi	3354292	3893930		9
+Serçeönü Sürücü Kursu	Serçeönü sahabiye mah saray cad ırmak apt 12/A, Kocasinan	3549509	3872888	10	9
+Fiat Yetkili Servisi	İran Caddesi 6D, Çankaya	3286215	3989979	27	9
+Serince Çiğköfte Kızılay	kızılay, Ziya Gökalp Cd. No:24/a, Çankaya	3285902	3992144	1	9
+Hacı Şerif Yalova	Fatih Cd. 34 A, Yalova	2926756	4065631	33	9
+Serüven Wedding Hall	Altınevler Mahallesi Plevne Caddesi, Aslanağzı Sok. No:3, Mamak	3289635	3994979		9
+Şerif Artış İlkokulu	Hüseyin Sokak 16, Yıldırım	2907708	4018390	10	9
+Öncü Kale Seramik	Soğanlik D-100 Kuzey Yanyol No:10, Kartal	2920738	4090808	33	9
+Serander Nargile Kafe	Arıkan Çk. No:12, Tuzla	2931805	4081752		9
+İznik Şerefiye Mahallesi	ŞEREFİYE MAHALLESİ, İpekyolu	2975810	4038770		9
+Oto Beyin Servisi	Ertaç Sk. No:30, Ataşehir	2911322	4096563	27	9
+Master Car Servis	Fatih Caddesi 5A, Maltepe	2914029	4092022		9
+Volvo Financial Services	Fatih Sultan Mehmet Balkan Cd. No:47, Istanbul	2912217	4102625		9
+Sürücü Kursu Şerifali	Turcan Cd. 36/A, Ümraniye	2914452	4100153	10	9
+Tekser Teknik Seramik	Yukarı Dudullu Mahallesi Necip Fazıl Bulvarı Keyap Sitesi F1 Blok, Ümraniye	2915607	4100428		9
+Akgün Seramik Pazaryeri	Pazaryeri	2996158	3998585		4
+Serbahce Restaurant and Accommodation	Servetiye Karşı Mah. Hacı Haliller Dere Mevkii No:59 , Yuvacık, Başiskele	2992960	4063489	1	9
+Şerefiye Alabalik Tesisi	sakarya / akyazı / şerefiye köyü	3067446	4061964	1	9
+Şerefiye Alabalik Tesisi	sakarya / akyazı / şerefiye köyü	3067667	4061677	1	9
+Serince Çiğköfte İmalat	262. Cd. 38 b, Sincan	3256582	3998993	1	4
+NO 1 ÖZEL SERViS	Kahraman Sokak 1, Başiskele	2995959	4074706	27	9
+Sermak Tarım Makinaları	Karacaağaç Mah. Uluyol Sok. No:1/4B, 14100 BOLU - Merkez	3166745	4073857		9
+Dacia Ernaz Servis	Karasu Yolu 70 Küpçüler Mahallesi Yeni Karasu Yolu 1. Km. No:70, Erenler	3042139	4075978		9
+Pizza V Serdivan	İstiklal Mahallesi Muhsin Yazıcıoğlu Bulvarı Royal Blue İş Merkezi, Serdivan	3036856	4076277	1	9
+Serdivan Trafik Park	İstiklal Caddesi 5, Serdivan	3036769	4076503	20	9
+Yıldırım Et Serdivan	Çark Cd. No:246 D:F, Serdivan	3037221	4077275	33	9
+Ünbay Serdivan Konakları	324. Sokak 8A, Serdivan	3034432	4077411		9
+Seray Driving Course	Akça Cami Cd. no:20 kat:1 daire:4, İzmit	2992904	4076562	10	9
+Serdivan Halı Saha	Serdivan	3034955	4078463		4
+Nuri Kurukahve Serdivan	Mert Sk. No:42, Serdivan	3036697	4077681	2	9
+Serkan Karadaş Pastaneleri	Hendek	3073117	4078590	33	4
+Şerbetçi Garden Konak	Akçasu Sk. No:29, Safranbolu	3269839	4124712	4	9
+Serince Çiğköfte Zile	Dinçerler Cd. No:28, Zile	3588086	4029945	3	9
+Servet Kurt Coiffure	Atatürk Bl. No:364, Atakum	3626339	4134026	33	9
+Serkan Bey Restaurant	11-Belediye Sk. No:8, Sivas	3701737	3975082	1	9
+Servi Erdemoğlu Ortaokulu	24. Cad No:6, Şehitkamil	3742128	3709336	10	9
+Kabataş Teknik Servis	Niyazi Çavuşoğlu Cd. No:17 A 53200, Çayeli	4072336	4108731		9
+Kasr-i Sercehan Hotel	Cumhuriyet Cd, Nusaybin	4121655	3706804	4	9
+Grand Serhadhan Otel	110. Sk. No:1, Bulanık	4227133	3909172	4	4
+Buğra's Serenity Alaçatı Otel	12102. Sokak No:5, Çeşme	2636940	3828328	4	9
+Serkan İletişim Merkez Şubesi	Talatpaşa Cd. No:49/A, Ayvalık	2669222	3931860	33	9
+Ayvalık Serap Pet Shop	Atatürk Blv. No: 114 / D, Ayvalık	2669071	3931569	33	9
+Özlem Özkişi Seramik Atölyesi	Hüseyin Solmaz Sk. No:5 D:100, Edirne	2659265	4166854	21	9
+Salon Serhat Güzellik & Bakım	Hasan Efendi Cd No:6, Datça	2768699	3672670	33	9
+06 Oto Bakim Servisi	Ahmet Hamdi Akseki Cd No:20, Kepez	3064393	3691703	27	9
+MTN Suzuki Özel Servisi	5008. Sk. No:16, 07010, Kepez	3064087	3691910	27	4
+Sertil Deluxe Hotel & Spa	Fethiye Ölüdeniz	2913425	3656479	4	9
+Meşhur Antalya Serpme Börekçisi	Gazi Mustafa Kemal Blv. No:66, Konyaaltı	3063038	3686881	33	9
+Antalya Acil Bilgisayar Servisi	2596. Sk. No:5/5, Kepez	3069813	3692764		4
+Yigit Serpme Borek Salonu	"Sanayi Karakolu Ateşli Silahlar Birimi, 703. Sokak 5A", Muratpaşa	3069832	3690973	1	9
+Serdar Kayra erkek kuaförü	468. Sk. 1/F D:1/F, Muratpaşa	3070205	3689363	33	4
+Serdar Uzunlar Saç Tasarım	Yesilbahce mahallesi 1446 sokak emirçam apt, no. 5/b, Muratpaşa	3072027	3687185	33	9
+Serde-SİN Kahvalti & Mangal	Yalı Cd, Muratpaşa	3073890	3686908	1	9
+Ihsan Yapi ve Sera Malzemeleri	KONAKLI MAHALLESİ İSTİKLAL CADDESİ HAL YOLU ÜZERİ İHSAN YAPI & SERA, Alanya	3185562	3659396	33	9
+Aydınlar Yapı Sera Hafriyat	Alparslan Türkeş Bulvarı 27, Anamur	3285792	3608628		9
+Club Calimera Serra Palace	Ada Mevkii, Manavgat	3155895	3671595	4	9
+Serin Pet Shop Escom	İlhan Akgün Cd. No:24, Silifke	3392662	3638208	33	9
+Tanlak GSM ve Teknik Servis	1901. Sk. no:15/b, Yenişehir	3459444	3678362	33	4
+Serdal Ticaret Motosiklet&Bisiklet	Cengiz Topel Cd. No:128, Akdeniz	3461435	3679797	33	9
+Serik Akcaalan Ilkogretim Okulu	Akcaalan İlköğretim Okulu, Serik	3111215	3690128	10	9
+Savranoğlu Oto Bakım Servisi	Savranoğlu Oto Bakım Servisi, Serik	3112133	3691242	27	9
+Özel Serik Yön Koleji	4112. Sokak, Serik	3111917	3691174	10	9
+Brew Mood Coffee Serik	İşler Cd. No:22/A, Serik	3109817	3691500	2	9
+Mehmet Serttaş Anadolu Lisesi	80016. Sk No:46, Toroslar	3460892	3681444	10	4
+Efor Otomotiv Grup Servis	4927. Sk. No:14, Akdeniz	3461987	3680933	33	4
+Serintepe Aile Balık Restoran	Karataş	3537794	3655762	1	4
+Gençel Otomotiv Mekanik Servisi	514/1 sk, 6. Sanayi Sitesi No:4, Gaziemir	2713951	3834448	28	9
+Birollar Fiat Yetkili Servis	Adana Blv. no:126/a, Tarsus	3492450	3692247	27	9
+Op. Dr. Serife Dikayak	1420. Sk. no:9, Konak	2715183	3842758		4
+Ali Çalışkan Servis Hizmetleri	Aydınlar Caddesi 1, Bornova	2722387	3843062		9

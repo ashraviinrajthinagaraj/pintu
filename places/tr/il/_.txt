@@ -1,0 +1,401 @@
+#3_52_76 3_56_74 3_55_81 3_54_77 3_59_81 3_80_75 3_78_77 3_64_75 3_65_75 3_56_73 3_63_82 3_74_74 3_69_77 3_68_76 3_53_77 3_81_82 3_52_80 3_83_75 3_60_81 3_53_79 3_73_75 3_58_77 3_86_77 3_52_79 3_53_83 3_65_79 3_82_75 3_81_74 3_59_72 3_61_73 3_58_73 3_61_77 3_82_79 3_76_76 3_54_83 3_57_81 3_76_75 3_67_72 3_69_73 3_54_76 3_54_74 3_55_74 3_55_75 3_72_72 3_55_79 3_61_75 3_58_81 3_57_80 3_73_79 3_68_78 3_55_77 3_56_78 3_54_81 3_57_79 3_58_80 3_70_84 3_58_75 3_69_81 3_67_82 3_60_77 3_79_81 3_57_82 3_58_82 3_55_82 3_72_82 3_59_74 3_60_75 3_61_74 3_67_76 3_74_73 3_79_78 3_66_74 3_61_79 3_86_76 3_70_77 3_62_81 3_59_78 3_60_79 3_60_78 3_80_77 3_65_74 3_70_73 3_69_75 3_69_76 3_70_74 3_86_79 3_63_81 3_71_77 3_59_80 3_67_77 3_69_79 3_70_79 3_67_79 3_66_79 3_68_80 3_60_80 3_65_80 3_67_81 3_71_81 3_88_79 3_62_82 3_65_82 3_68_82 3_70_81 3_72_73 3_72_74 3_73_80 3_73_74 3_74_79 3_64_83 3_75_75 3_75_77 3_77_74 3_78_80 3_78_79 3_79_79 3_80_76 3_75_81 3_76_81 3_70_83 3_81_77 3_79_82 3_80_80 3_80_81 3_81_81 3_83_76 3_82_77 3_83_77 3_84_76 3_84_75 3_84_74 3_85_79 3_86_81 3_83_82 3_87_75 3_85_82
+Il Cortile	Galata Kulesi Sk. No:14 D:20, Beyoğlu	2897344	4102502	1	9
+Il Vicino Pizzeria	Paşa Cami Sk. No:8, Muratpaşa	3070612	3688615	1	9
+trattoria il mandarino	Fatih Sultan Mehmet Cd. no:16, Bodrum	2739481	3704290	1	9
+Pizzeria Il Pellicano	Kalfaoğlu Sk. No:17/A, Kadıköy	2902957	4098808	1	9
+Pizza Il Forno	Üniversiteler Mah 1597. Cad. Bilkent Center Avm, D:3/74, Çankaya	3275923	3988362	1	9
+Çanakkale İl Özel İdaresi	Atatürk Cd. No:215, Çanakkale	2641114	4012055		9
+Il Milli Egitim Mudurlugu	K.maraş, Dulkadiroğlu	3692688	3757242	10	9
+Edirne Il Ozel Idaresi	İstasyon Cd, Edirne	2658472	4165869		9
+Antalya Il Saglık Mudurlugu	"Atatürk Bul No: 74, Arapsuyu", Konyaaltı	3064951	3687982		9
+Manisa İl Emniyet Müdürlüğü	Mimar Sinan Blv. No:173, Yunusemre	2738474	3861311	22	9
+Aydın İl Halk Kütüphanesi	Efeler	2784329	3784668	26	4
+Bursa İl Sağlık Müdürlüğü	Hat Caddesi 4, Osmangazi	2901689	4020822		9
+SGK Istanbul Il Mudurlugu	Meclis-i Mebusan Caddesi 43, Beyoğlu	2898776	4102956		9
+Uşak İl Özel İdare	Atatürk Bulvarı 102, Uşak	2939102	3867587		9
+Afyonkarahisar İl Genel Meclisi	Dörtyol mah.Küçükçobanlı yolu Üzeri Küme Evler no:1 Afyonkarahisar	3050743	3879160		9
+Afyonkarahisar Il Saglik Mudurlugu	Dr. Mahmut Hoca Cd. No:26, Afyonkarahisar	3054413	3876385		9
+Karaman Il Saglik Mudurlugu	703. Sk. No:12, Karaman	3323318	3718670		4
+Nevşehir İl Sağlık Müdürlüğü	ZÜBEYDE HANIM CAD, 149. Sk, Nevşehir	3472967	3865632		9
+Adana İl Sağlık Müdürlüğü	Mustafa Kemal Paşa Bulvarı 8, Yüreğir	3533959	3700868		9
+Bilecik İl Emniyet Müdürlüğü	Tevfikbey Caddesi 101, Bilecik	2998103	4014100	22	9
+Bilecik Ticaret İl Müdürlüğü	Dumlupınar Boulevard No:151, Bilecik	2997724	4015538		9
+Amasya İl Sağlık Müdürlüğü	Çelebi Mehmet Cd. 10/3, Amasya	3583202	4064878		9
+Turk Telekom Il Mudurlugu	Orhan Gazi Caddesi 136, Tokat	3654573	4033812		9
+Kahramanmaraş İl Sağlık Müdürlüğü	Gazi Mustafa Kuşçu Caddesi 22A, Onikişubat	3692424	3759433	6	9
+Adıyaman İl Emniyet Müdürlüğü	Atatürk Blv. Yanyolu 313 A, Adıyaman	3827954	3776390	22	9
+Ordu İl Sağlık Müdürlüğü	Bekir Sıtkı Pamuk Cd. No:39, Altınordu	3788084	4097821		9
+Van İl Sağlık Müdürlüğü	Cambazoğlu Sk, İpekyolu	4336912	3849084		9
+Çanakkale İl Tarım ve Orman Müdürlüğü	Atatürk Caddesi 33, Çanakkale	2641059	4014880		9
+Antalya İl Tarım ve Orman Müdürlüğü	Tarım Kampüsü, Vatan Blv. 2 A, Muratpaşa	3068666	3690260		9
+Mersin İl Göç İdaresi Müdürlüğü	Uray Caddesi 17, Akdeniz	3463229	3679968		9
+İzmir İl Kültür ve Turizm Müdürlüğü	1334. Sk. No:2, Konak	2713164	3842419		4
+İzmir Çevre Ve Şehircilik İl Müdürlüğü	Anadolu Caddesi 41/5, Bayraklı	2716667	3845901		9
+Izmir Il Milli Egitim Mudurlugu	Öğretmen Sokak No:1, Konak	2713043	3841575		9
+Balıkesir İl Milli Eğitim Müdürlüğü	Sındırgı Caddesi 1/a, Altıeylül	2788170	3964046		9
+Denizli İl Milli Eğitim Müdürlüğü	29 Ekim Blv. No:174/1, Merkezefendi	2904165	3777841		9
+İstanbul İl Millî Eğitim Müdürlüğü	Sultanahmet Adliyesi, İmran Öktem Caddesi 1, Fatih	2897416	4100705		9
+Eskisehir Il Milli Egitim Mudurlugu	Atatürk Blv. No:247, Odunpazarı	3049424	3975647		9
+Adnan Ötüken İl Halk Kütüphanesi	Kumrular Cd. No:3, Çankaya	3285080	3991972	26	9
+Ankara Sosyal Güvenlik İl Müdürlüğü	Atatürk Bulvarı 225, Çankaya	3285867	3990442		9
+Karabük Gençlik ve Spor İl Müdürlüğü	Nilüfer Sokak 3A, Karabük	3261902	4120462		9
+Malatya Gençlik ve Spor İl Müdürlüğü	Alparslan Türkeş Bulvarı 3, Yeşilyurt	3827435	3834818		9
+İzmir İl Emniyet Müdürlüğü Kurum Tabipliği	Milli Kütüphane Cd. No:10, Konak	2712940	3841774	22	9
+Burdur Aile ve Sosyal Hizmetler İl Müdürlüğü	Stadyum Cd. No:27, Burdur	3027655	3772061		9
+Kütahya Gençlik Hizmetleri ve Spor İl Müdürlüğü	Abdurrahman Karaa Blv. Otopark No:6, Kütahya	2999094	3941928		9
+Osmaniye Il Gida Tarim ve Hayvancilik Mudurlugu	Kadirli Yolu Otoban Girişi, Osmaniye	3624517	3709924		9
+Van Aile ve Sosyal Hizmetler İl Müdürlüğü	Halilağa Mahallesi Gölbaşı 1. Sk. No: 14 İpekyolu	4337272	3849795		9
+Diyarbakır İl Milli Eğitim Müdürlüğü E-Sınav Merkezi	Yaradanakul Cd. 6 A, Yenişehir	4021672	3790731		9
+İstanbul İl Afet ve Acil Durum Müdürlüğü - AFAD İstanbul	15 Temmuz Şehitleri Caddesi, Eyüpsultan	2897695	4101208		9
+T.C. Sosyal Güvenlik Kurumu İstanbul İl Müdürlüğü Şişli Sosyal Güvenlik Merkezi	Küçük Bahçe Sk. No:10, Şişli	2898819	4105689		9
+Il Boccalino34	Operatör Cemil Topuzlu Cd. No:35, 34726, Kadıköy	2905208	4097187	1	9
+Il Giardino Fethiye	Yerguzlar Cd. No:26/D, Fethiye	2912251	3665516	1	9
+İzmir İl Müftülüğü	"Konak, Yenigün"	2713768	3842046		9
+Il Sud Giardino	Agah Efendi Sk. No:7, Kadıköy	2907287	4096197	1	9
+Il fico gelato	Feneryolu Mah. Mustafa Mazhar Bey Sok. Gökalp Apt, no:43/A, Kadıköy	2905299	4097974	33	9
+Il Sud Moda	Sarraf Ali Sk. No 15, Kadıköy	2902474	4098775	1	9
+İl Capriccio Pizza	Hattat Tahsin Sk. No:56, Beşiktaş	2900106	4104459	1	9
+İl Jandarma Komutanlığı	Çamlık Blv, Pamukkale	2908360	3775671		9
+Pizza İl Forno	Cassaba Modern, 770. SK NO: 3/A, Tepebaşı	3050038	3978400	1	9
+Pizza Il Forno	Incek Bulvar Loft, Yavuz Sultan Selim Blv A1 Blok No: 7A/5, Gölbaşı	3273160	3983245	1	9
+Pizza Il Forno	720. Sk. No:2 D:B, Çankaya	3286044	3987653	1	4
+SGK İl Müdürlüğü	Alaeddin Cd. No:8, Odunpazarı	3052331	3976665		9
+CHP İl Başkanlığı	Yüzbaşı Bayburtlu Agah Caddesi No42, Afyonkarahisar	3054383	3875616		9
+Aksaray İl Müftülüğü	Şht. Mehmet Ali Demir Cd. No:43, Aksaray	3401549	3836841		9
+Ankara Il Defterdarligi	Ahmet Hamdi Cd. No:48, Yenimahalle	3280070	3996086		9
+Zonguldak İl Jandarma	TERAKKİ MAHALLESİ VATAN CADDESİ NO:68/MERKEZ, Zonguldak	3177998	4145198		9
+Da Enzo Il Ristorante	Alaçatı Mah 13013 Sok. D Blok No: 11 B, Çeşme	2637896	3828239	1	9
+İl Kültür Ve Turizm Müdürlüğü	Cumhuriyet Caddesi 22A, Menteşe	2836643	3721132		9
+İl Kültür ve Turizm Müdürlüğü	Fatih Sultan Mehmet Blv. No:8, Süleymanpaşa	2752977	4097926		9
+Çanakkale İl Sağlık Müdürlüğü	Kocatepe Sokak 1, Çanakkale	2641623	4015892		9
+Il Milli Egitim Mudurlugu	İbrahim Tahtakılıç Cd. No: 45/1, Uşak	2939297	3865920	10	9
+Edirne İl Halk Kütüphanesi	İbrahim Soyan Sokak No:4, Edirne	2658340	4166354	26	9
+CHP Antalya İl Başkanlığı	İbni Sina Caddesi 85, Muratpaşa	3069166	3689570		9
+Mersin İl Jandarma Komutanlığı	Merkez Bankası Yanı, İstiklal Cd. 21/A D:2, Akdeniz	3463158	3680085	22	9
+Cevre Ve Sehircilik Il Mudurlugu	Bayındırlık Bulvarı 20, Efeler	2782114	3784641		9
+Çevre Ve Şehircilik İl Müdürlüğü	Karanfil Sokak 1, Karesi	2786282	3965495		9
+Cevre ve Sehircilik Il Mudurlugu	Atatürk Blv, Isparta	3056797	3778263		9
+Manisa Il Saglik Mudurlugu	İzmir Cd. No: 291, Yunusemre	2740895	3861176		9
+AYDIN İL JANDARMA KOMUTANLIĞI	ATA MAHALLESİ JANDARMA CADDESİ NO2 İL JANDARMA KOMUTANLIĞI, AYDIN	2787099	3784560	13	9
+TKDK Aydin Il Koordinatorlugu	Astim Organized Industrial Zone, Ata, Havaalanı Blv. No:98, Efeler	2788554	3784374		9
+Balıkesir İl Jandarma Komutanlığı	Yakup Şevki Paşa Cd. 2-18, Altıeylül	2788132	3962512		9
+İl Halk Kütüphanesi Müdürlüğü	İpekçilik Cd. No:40, Yıldırım	2906906	4017889	26	9
+Bursa İl Emniyet Müdürlüğü	Nilüfer	2897861	4021246	22	4
+Tekirdağ İl Emniyet Müdürlüğü	Süleymanpaşa	2753122	4097985	22	4
+Istanbul Il Saglik Mudurlugu	Adnan Kahveci Blv. No:141, Bahçelievler	2885636	4099723		9
+İstanbul İl Sağlık Müdürlüğü	Peykhane Sokak 8, Fatih	2897196	4100717		9
+Kırklareli Il Emniyet Mudurlugu	İstiklal Cd. No:2, Kırklareli	2721796	4173119	22	9
+Adana İl Sınırı Nişantaşı	Mim Kemal Öke Cd. İkizler Apt. Bodrum Kat. No:14A, Şişli	2899115	4104897	1	9
+Burdur İl Sağlık Müdürlüğü	İsmet İnönü Bulvarı 42, Burdur	3029254	3772531		9
+Burdur Il Emniyet Mudurlugu	İkinci Tuna Sk. No:8, Burdur	3028196	3771694	22	9
+Burdur İl Halk Kütüphanesi	Ulubatlı Hasan Caddesi 10, Burdur	3027296	3771734	26	9
+Denizli İl Sağlık Müdürlüğü	Şehit Albay Karaoğlanoğlu Caddesi 2, Tavas	2907790	3778279		9
+Denizli İl Halk Kütüphanesi	892. Sk. No:3 D:3, Merkezefendi	2908924	3777237	26	4
+BBP Denizli il başkanlığı	3370. Sokak 6, Pamukkale	2909338	3775974		9
+Konya İl Sağlık Müdürlüğü	Kazım Karabekir Caddesi 12, Selçuklu	3248755	3787094		9
+Il Sosyal Hizmetler Müdürlüğü	Hami Efendi Cd. No:49 D:51, Siirt	4194327	3793194		9
+Ak Parti Il Baskanlıgı	Sakarya Cad, Sinop	3514589	4202561		9
+Eskisehir Il Saglik Mudurlugu	Şair Fuzuli Cd. No:1, Odunpazarı	3051740	3977645		9
+Adana İl Sınırı Ocakbaşı	2467. Sk. No: 1B, Çankaya	3269263	3990124	1	4
+Aksaray İl Halk Kütüphanesi	Hacı Hasanlı Mh Sk. Pk, Kalealtı Cd. No:12 No:717, Aksaray	3402921	3837373	26	9
+Aksaray Il Emniyet Mudurlugu	E90 Karayolu, Aksaray	3400106	3837303	22	9
+Aksaray İl Sağlık Müdürlüğü	Nevşehir Cd. No:115, Aksaray	3402491	3839429		9
+Adana İl Emniyet Müdürlüğü	Seyhan	3531061	3699856	22	4
+Genclik Ve Spor Il Mudurlugu	Gazipaşa BLV. Vali Yol Cad, Seyhan	3533084	3700015		9
+Kayseri İl Sağlık Müdürlüğü	Nuh Naci Yazgan Cd. No:2, Melikgazi	3549406	3871881		9
+KAYSERİ İL JANDARMA KOMUTANLIĞI	KİÇİKÖY MAH HOCA AHMET YESEVİ CAD İL JANDARMA KOMUTANLIĞI, KAYSERİ	3555656	3869650	13	9
+Kırşehir İl Özel İdaresi	Şht. Fedekar Yiğit Cd. No:2, Kırşehir	3415238	3916891		9
+Kayseri İl Emniyet Müdürlüğü	Erkilet Blv. No:12, Kocasinan	3547851	3873839	22	9
+TKDK Ankara Il KoordiNatorlugun	Rabindranath Tagore Caddesi 66, Çankaya	3285702	3986784		9
+Yalova İl Özel İdaresi	Şehit Ömer Faydalı Caddesi 202, Yalova	2925766	4065244		9
+Yozgat Il Saglik Mudurlugu	Şehit Kınalı Hasan Cad No:32, Yozgat	3480625	3981573		9
+Yozgat Tarim Il Mudurlugu	Hüzni Sk. No:35, Yozgat	3481542	3982470		9
+Adana İl Sınırı Ataşehir	Barbaros Mah. Ihlamur Bulvarı No: 3, İç Kapı: No:242, Ataşehir	2910443	4099154	1	9
+Amasya SGK İl Müdürlüğü	Macit Zeren Caddesi 34, Amasya	3580780	4065874		9
+Kocaeli Ticaret Il Mudurlugu	Gazi Mustafa Kemal Blv. No:114/3 D:4, İzmit	2996079	4076750		9
+Karabük İl Sağlık Müdürlüğü	20. Cd. No:4, Karabük	3266296	4123067		4
+Zonguldak Sgk İl Müdürlüğü	Uzun Mehmet Cd. No:9, Zonguldak	3178819	4145425		9
+Kastamonu İl Özel İdaresi	Kastamonu	3379308	4141448		4
+Kilis İl Sağlık Müdürlüğü	Öncüpınar Mahallesi, Çevre Yolu Üzeri, Kilis	3710370	3670677		9
+Sivas il Özel idaresi	Mehmet Akif Ersoy Cd. No :1, Sivas	3701698	3976132		9
+Bartın il Sağlık Müdürlüğü	Bartın Gümrük Müdürlüğü Kırtepe Mahallesi Cumhuriyet Caddesi	3233544	4163526		9
+Bartın İl Emniyet Müdürlüğü	40. Sokak 1/3, Bartın	3232132	4162702	22	9
+Bartın SGK Il Mudurlugu	Elmalık Sokak 10A, Bartın	3232742	4162498		9
+Malatya Il Emniyet Mudurlugu	İnönü Mah. İstasyon Cad, Yeşilyurt	3828417	3834992	22	9
+Malatya İl Jandarma Komutanlığı	D300, Malatya	3840499	3834537		4
+Türkiye Işkurumu Malatya Il Mūdurlüğü	Turgut Temelli Caddesi, Battalgazi	3831413	3835219		9
+Malatya İl Özel İdaresi	Ankara Asfaltı Karakavak Mevkii MAŞTİ Karşısı, Yeşilyurt	3825607	3834023		9
+Dedas Urfa Il Mudurlugu	Akçakale Caddesi 6, Eyyübiye	3881758	3711629		9
+Mardin İl Jandarma Komutanlığı	Diyarbakırkapı Mh. Yeni Yol Cd. No:9ARTUKLU ARTUKLU/MARDİN	4072712	3731141	13	9
+Mardin İl Sağlık Müdürlüğü	İl Sağlık Müdürlüğü, Vali Ozan Blv. Cd No:104, Artuklu	4071294	3732805	6	9
+Diyarbakır İl Sağlık Müdürlüğü	Elazığ Yol Üzeri, Yenişehir	4019830	3794712	5	9
+Batman Il Emniyet Mudurlugu	2608. Sk. No:27, Batman	4112979	3790152	22	4
+Ordu Il Emniyet Mudurlugu	Akyazı Mah, Altınordu	3791871	4097553		9
+Trabzon İl Sağlık Müdürlüğü	Ahmet Can Bali Sokak 15, Ortahisar	3971355	4100505		9
+Rize İl Sağlık Müdürlüğü	Zübeyde Hanım Caddesi 1, Rize	4052826	4102309		9
+Muş İl Sağlık Müdürlüğü	Murat paşa cad, Muş	4148814	3873327	6	9
+Şırnak İl Emniyet Müdürlüğü	Şırnak	4245242	3752060		4
+Şırnak İl Sağlık Müdürlüğü	Cumhuriyet Mahallesi İl Özel İdare Karşısı Eski Hastane Binası 73000, Şırnak	4245615	3752387		9
+Ağrı İl Özel İdaresi	1025. Sk, Ağrı	4301434	3972094		4
+Ağrı İl Sağlık Müdürlüğü	Hürriyet Mahallesi, Ağrı	4305951	3972327		9
+Iğdır İl Emniyet Müdürlüğü	Doğu Beyazıt Cad, Iğdır	4406144	3989949	22	9
+Kars Il Saglik Mudurlugu	Haydar Aliyev Cd. No:28, Kars	4309142	4060633		9
+Kars Il Emniyet Mudurlugu	Yenişehir Mahallesi Merkez Ali, A. Gaffar Okkan Blv. No:94, Kars	4310017	4057893	22	9
+SGK Kars İl Müdürlüğü	Şht. Er Asım Akçay Sk. No:65, Kars	4310900	4059229		9
+Çanakkale İl Göç İdaresi Müdürlüğü	Çanakkale	2639281	4009504		4
+Edirne Gençlik ve Spor İl Müdürlüğü	Şükrüpaşa Mahallesi Talat Paşa Caddesi, Edirne	2657204	4166790		9
+IL Ponte Italian Kitchen & Bar	Atatürk Cd. No: 74, Fethiye	2915173	3657768	1	9
+Antalya İl Jandarma Alay Komutanlığı	Muratpaşa	3066666	3689742		4
+Antalya İl Kültür Ve Turizm Müdürlüğü	Anafartalar Caddesi 31, Muratpaşa	3069626	3688818		9
+Mersin Gençlik ve Spor İl Müdürlüğü	Edip Buran Spor Salonu Yanı, Yenişehir	3461235	3678982		9
+İzmir Tarım ve Orman il Müdürlüğü	Sanayi Caddesi 34, Bornova	2719713	3844932		9
+Aydın Kültür ve Turizm İl Müdürlüğü	Hisar Cd. No: 2, Efeler	2782944	3785110		9
+Aydin Il Milli Eğitim Müdürlüğü	Kültür Cd. No:20, Efeler	2783653	3785118		9
+Manisa İl Sosyal Hizmetler Müdürlüğü	3316. Sk. No:15/A, Yunusemre	2741717	3861490		4
+Manisa Sosyal Güvenlik İl Müdürlüğü	8 Eylül Caddesi 135, Yunusemre	2741481	3861274		9
+Balıkesir Turk Telekom Il Mudurlugu	Atalar caddesi, Altıeylül	2788161	3964631		9
+Bursa İl Milli Eğitim Müdürlüğü	Yeni Hükümet konağı, İlkbahar Cd. No:38 A Blok, Osmangazi	2905790	4019513		9
+Il Mem Ar-Ge Birimi	2. Nilüfer Cd. No:43, Osmangazi	2898512	4023352	10	9
+İstanbul İl Tarım ve Orman Müdürlüğü	Bağdat Cad. 309/12, Kadıköy	2906903	4096683		9
+Tekirdağ Gençlik ve Spor İl Müdürlüğü	Cumhuriyet Meydanı 1, Şarköy	2751814	4097767		9
+Denizli İl Sosyal Güvenlik Müdürlüğü	Hasan Gönüllü Caddesi No:9, Merkezefendi	2903057	3777770		9
+Il Afet ve Acil Durum Müdürlüğü	Adalet 10050 sok No:1, Merkezefendi	2902959	3777803		9
+Kırklareli İl Milli Eğitim Müdürlüğü	Paşa Çeşme Cd. No:4, Kırklareli	2722559	4173526		9
+Denizli Gençlik ve Spor İl Müdürlüğü	Hüseyin Yılmaz Caddesi 53, Pamukkale	2909831	3774359		9
+AK Parti Denizli İl Başkanlığı	Fevzi Cakmak Bulvarı 98, Pamukkale	2909796	3777708		9
+Konya İl Tarım ve Orman Müdürlüğü	Larende Cd. No:14, Meram	3248044	3786295		9
+Isparta İl Milli Eğitim Müdürlüğü	Hacı İbrahim Parlar Cd. No:108, Isparta	3056029	3777282		9
+Uşak Sosyal Güvenlik İl Müdürlüğü	Mehmet Topaç Blv. No:164, Uşak	2939939	3866526		9
+Konya İl Nüfus ve Vatandaşlık Müdürlüğü	No:1, Ülke Sk, Selçuklu	3247951	3790002		9
+Eskişehir İl Tarım ve Orman Müdürlüğü	Süleyman Çakır Cd. No:26, Odunpazarı	3051833	3976922		9
+Ülkü Ocakları Eskişehir İl Başkanlığı	Reşadiye Caddesi 2, Odunpazarı	3051713	3977230		9
+Eskisehir Cevre Ve Sehircilik Il Mudurlugu	Şahin Caddesi 1, Tepebaşı	3048557	3977879		9
+Kütahya Sosyal Güvenlik İl Müdürlüğü	Fatin Rüştü Zorlu Caddesi 1, Kütahya	2996784	3942843		9
+Kütahya Il Milli Egitim Mudurlugu	Erdoğan Atasoy Cd. No:37, Kütahya	2999525	3942044	10	9
+Karaman Il Milli Eğitim Müdürlüğü	Fevzi Paşa Cd. No:18, Karaman	3322620	3718249		9
+Aksaray İl Tarım Orman Müdürlüğü	Kurtuluş Caddesi 8, Aksaray	3404545	3835558		9
+Niğde İl Milli Eğitim Müdürlüğü	Niğde	3467240	3797014	10	4
+Kayseri İl Kültür ve Turizm Müdürlüğü	Hoca Ahmed Yesevi Bulvarı 42, Melikgazi	3549841	3871745		9
+Adana Çevre ve Şehircilik İl Müdürlüğü	81021. Sk. No:4, Çukurova	3531828	3703588		4
+Çankaya İl Genel Meclisi Ortaokulu	Nakış Sk. No:15, Çankaya	3283794	3988696	10	9
+Ankara İl Tarım ve Orman Müdürlüğü	Şehit Cem Ersever Caddesi 14, Yenimahalle	3281391	3995761		9
+Kayseri Gençlik ve Spor İl Müdürlüğü	Ahmet Gazi Ayhan Blv. No:201, Melikgazi	3542094	3873453		9
+Yozgat Il Milli Egitim Mudurlugu	H.Ahmet Yesevi Cad Yeni Valilik Hizmet Binası No57 Kat 2, Yozgat	3482109	3982773		9
+Yozgat İl Tarım ve Orman Müdürlüğü	Mevlana Caddesi 5, Yozgat	3481507	3982451		9
+Yalova İl Kültür ve Turizm Müdürlüğü	Kurtuluş Sk. No:3, Yalova	2927183	4065790		9
+Bilecik Çevre Ve Şehircilik İl Müdürlüğü	Ormancılar Sokak 6, Bilecik	2997567	4013874		9
+Sakarya Tarim ve Orman Il Mudurlugu	Sakarya Cd No:373, Erenler	3041580	4074438		9
+Bolu Gençlik ve Spor İl Müdürlüğü	Konuralp Caddesi, Bolu	3160678	4073717		9
+Cankiri Genclik ve Spor Il Mudurlugu	Tuğgeneral Zeki Durlanık Cd. No:1, Çankırı	3361893	4059623		9
+T.C. Amasya Il Ozel Idaresi	İhsaniye Mahallesi Zübeyde hanım caddesi Amasya	3583371	4066595		9
+Amasya İl Tarım ve Orman Müdürlüğü	Kirazlıdere Mahallesi, Kirazlıdere Sokak No:25 Merkez, Kirazlı Dere, Amasya	3584425	4066172		9
+Amasya İl Kültür ve Turizm Müdürlüğü	Atatürk Caddesi 39, Amasya	3583659	4065611		9
+Amasya İl Milli Eğitim Müdürlüğü	İstasyon Cad. No:72, Amasya	3581123	4065395		9
+Aile ve Sosyal Hizmetler İl Müdürlüğü	Nebil Oktay Caddesi No:15, Siirt	4194383	3793243		9
+Aile Ve Sosyal Hizmetler Il Mudurlugu	Emek Mah, Iğdır	4403740	3991817		9
+Sakarya Il Kultur ve Turizm Mudurlugu	İstiklal Mah. Sanayi Cad. Necdet Bel İş Merkezi, No:10 Kat:2, Serdivan	3037971	4077272		9
+Duzce Il Kultur Ve Turizm Mudurlugu	İstanbul Cd, Düzce	3115548	4083995		9
+Zonguldak Gençlik ve Spor İl Müdürlüğü	Kurtuluş Sokak 4, Kilimli	3173195	4143210		9
+Osmaniye Çevre ve Şehircilik İl Müdürlüğü	Unnamed Road, Toprakkale	3617697	3705157		9
+Osmaniye İl Kültür ve Turizm Müdürlüğü	45102. Sk No:4, Osmaniye	3622393	3705489		4
+Osmaniye Il Milli Egitim Mudurlugu	Yeni Vilayet Konağı, Osmaniye	3623308	3706617		9
+Samsun Cevre Ve Sehircilik Il Mudurlugu	Lise Caddesi 41, İlkadım	3633841	4128152		9
+Kastamonu İl Kültür ve Turizm Müdürlüğü	10 Aralık Caddesi 22/1, Kastamonu	3377870	4137646		9
+TC Bartın İl Özel İdaresi	Mh, Bartın	3233683	4162260		4
+Malatya İl Kültür ve Turizm Müdürlüğü	Kongre ve Kültür Merkezi, İnönü Cd. No:197, Yeşilyurt	3828687	3834731		9
+Malatya İl Tarım ve Orman Müdürlüğü	Turgut Özal Bulvarı 157/1, Yeşilyurt	3824787	3833795		9
+Şanlıurfa İl Milli Eğitim Müdürlüğü	Osmangazi Cd. No 14, Karaköprü	3880758	3718069		9
+AK Parti Trabzon İl Başkanlığı	Merkez, Belediye Cd. 21/A, Ortahisar	3973149	4100484		9
+Trabzon İl Tarım ve Orman Müdürlüğü	Mimoza Sokak 4, Ortahisar	3970291	4100294		9
+Trabzon Gençlik ve Spor İl Müdürlüğü	Fatih Konak Caddesi 6, Ortahisar	3978014	4100029		9
+Turk Telekom Il Mudurlugu Ordu	297. Sokak 1, Altınordu	3789789	4097978		9
+Ağrı İl Milli Eğitim Müdürlüğü	934. Sk. No:2, Ağrı	4303118	3971801		4
+Iğdır İl Milli Eğitim Müdürlüğü	Bahçeli Caddesi 3, Iğdır	4402507	3990836	10	9
+Çevre ve Sehircilik Van Il Mudurlugu	10. Etap Küme Evleri D:20, Edremit	4326326	3841545		9
+Artvin Gençlik ve Spor İl Müdürlüğü	Öğretmen Süleyman Yurttaş Sokak 3A, Artvin	4181710	4117937		9
+Antalya Aile ve Sosyal Hizmetler İl Müdürlüğü	3815. Sokak, Kepez	3066237	3690658		9
+Mersin Aile Ve Sosyal Politikalar Il Mudurlugu	4716. Sokak, Akdeniz	3462725	3679658		9
+Izmir Genclik Hizmetleri Ve Spor Il Mudurlugu	7447/13. Sk. No: 10, Karşıyaka	2711527	3849520		4
+İzmir Aile ve Sosyal Hizmetler İl Müdürlüğü	İsmet Kaptan Mahallesi Çankaya, Gazi Blv. No:97, 35260, Konak	2714169	3842411		9
+Bursa Valiliği Çevre ve Şehircilik İl Müdürlüğü	1. Kara Osman Sk, Osmangazi	2904966	4019400		9
+Kırklareli Genclik Hizmetleri Ve Spor Il Mudurlugu	İstasyon Cad, Kırklareli	2721660	4173153		9
+İstanbul Valiliği İl Göç İdaresi Müdürlüğü	Vatan Caddesi 64, Fatih	2893639	4102108		9
+İstanbul Valiliği İl Nüfus ve Vatandaşlık Müdürlüğü	Adnan Menderes Vatan Blv. No:64, Fatih	2893640	4102076		9
+İstanbul İl Sivil Toplumla İlişkiler Müdürlüğü	Bankalar Caddesi 14, Beyoğlu	2897352	4102406		9
+Sosyal Güvenlik Kurumu Burdur İl Müdürlüğü	Özgür, Ahmet Taner Kışlalı Cd. No:2, Burdur	3029010	3772279		9
+Konya İl Aile ve Sosyal Politikalar Müdürlüğü	Pirebi Sk. No:14, Meram	3248989	3786290		9
+Gedik Ahmet Paşa İl Halk Kütüphanesi	Asım İzmirli Caddesi 1, Afyonkarahisar	3054501	3875719	26	9
+Calisma Ve Is Kurumu AfyonkarahiSar Il Mudurlugu	Hamm Şehri Bulvarı 17A, Afyonkarahisar	3054247	3877343		9
+Aksaray Aile Ve Sosyal Politikalar Il Mudurlugu	Zafer Mahallesi, Aksaray	3403435	3836485		9
+Kırıkkale Çalışma ve İş Kurumu İl Müdürlüğü	Şair Nedim Cd. NO: 10, Kırıkkale	3351958	3984013		9
+Bilecik Il Gıda Tarım Ve Hayvancılık Mudurlugu	Ertuğrulgazi Caddesi 38, Bilecik	2998434	4013611		9
+SGK Bilecik Sosyal Güvenlik İl Müdürlüğü	Bahçelievler Mah. Cad. No: 188 BİLECİK MERKEZ, Eski Bursa Cd	2997547	4016668		9
+Cankırı Gıda Tarım Ve Hayvancılık Il Mudurlugu	Yapraklı Bul, Çankırı	3363148	4060377		9
+Mardin İl MEM AR-GE Birimi	Vali Ozan Bulvarı, Hükümet Konağı, Artuklu	4072250	3732340	10	9
+Mardin Gençlik Hizmetleri ve Spor İl Müdürlüğü	Cumhuriyet Mah. Stadyum Cad. Stadyum Sokak. No:1 Artuklu	4072645	3731621		9
+Erzincan Aile ve Sosyal Hizmetler İl Müdürlüğü	Hacı Bektaşi Veli Caddesi 6, Erzincan	3951072	3974572		9
+Il Afet Ve Acil Durum Mudurlugu Hasdal Yerleskesi	Kemerburgaz Yolu 1, Eyüpsultan	2894859	4109450		9
+Denizli İl Gida Tarim Ve Hayvancilik Müdürlüğü Lokali	Denizli Tarim Il Mudurlugu, İncilipınar Caddesi 2, Pamukkale	2909861	3776414		9
+Konya Çalışma ve İş Kurumu İl Müdürlüğü (İŞKUR)	Mürşit Pınar Sokak 4, Selçuklu	3249676	3788777		9
+Kütahya Valiliği İl Gıda Tarım ve Hayvancılık Müdürlüğü	Adnan Menderes Blv. Köyişleri İl Tarım Müdürlüğü, Kütahya	2996532	3942793		9
+Kayseri Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü	Kocasinan Blv. No: 155	3549150	3873392		9
+Amasya Cevre Sehircilik Ve Iklim Degisikligi Il Mudurlugu	Kemal Ilıcak Caddesi 6, Amasya	3585229	4066837		9
+Karabük Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü	5000 Evler Bahçeli Evler Mah. 2 Nolu Cadde No: 2-3, Karabük	3266148	4122580		9
+Tokat Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğü	Tokat	3653119	4034530		4
+Mugla Cevre Sehircilik ve Iklim Degisikligi Il Mudurlugu Hizmet Binası	Hasat Sokak 5, Menteşe	2835540	3721442		9
+il Padre	Cumhuriyet Mektep Arkası Geçici Sokak, Bozcaada	2606879	3983657	4	9
+Il Mondo	1168. Sk. 15A, Esenyurt	2867534	4103492	1	4
+Antalya İl Müftülüğü	279. Sokak 19, Muratpaşa	3068716	3690016		9
+Öz-İl Mobilya	3. Cd. No:4, Menemen	2704155	3855524	33	4
+Tekirdağ İl Müftülüğü	Öğretmenler Cd. No:25, Süleymanpaşa	2756254	4098476		9
+İL-Ay ÇİÇEk	Andiçen Mahallesi Hürriyet Caddesi 36 A-E, Sincan	3259083	3995359	33	9
+Trabzon İl Müftülüğü	Amasya Cami Sk. No:11, Ortahisar	3971957	4100539		9
+Bayburt İl Müftülüğü	Ekmeleddin Bayburdi Cd. No:21 Pk:69000, Bayburt	4023040	4025193		9
+Giresun Il Muftulugu	Yasemin Sk. Müftülük Sitesi No:1, Giresun	3836894	4090710		9
+Çanakkale İl Özel İdaresi	Kayserili Ahmet Paşa Caddesi 17, Çanakkale	2640326	4015078		9
+MHP Edirne İl Başkanlığı	Hükümet Caddesi 3, Edirne	2655272	4167728		9
+Antalya İl Sağlık Müdürlüğü	506. Sk. Devlet Hastanesi Yerleşkesi No: 1, Kepez	3072753	3693150		9
+Antalya İl Emniyet Müdürlüğü	Anadolu Cd No:197, Konyaaltı	3063713	3689107	22	9
+Mersin Il Emniyet Mudurlugu	2457. Sokak, Yenişehir	3459061	3680218	22	9
+Mersin il tarım müdürlüğü	1303. Sk. No:26, Yenişehir	3460419	3678102		4
+Mersin İl Sağlık Müdürlüğü	İsmet İnönü Blv. No: 84, Akdeniz	3463400	3680009		9
+Adana il sınırı bodrum	Adliye Cd. No:83, Bodrum	2737652	3703841	1	9
+Buca İl Jandarma Lojmanları	İzmir Buca Lojmanları	2720368	3840305		9
+İzmir İl Sağlık Müdürlüğü	451. Sokak 2, Konak	2712929	3841515		9
+Çevre ve Şehircilik İl Müdürlüğü	Rahmi Üstel Caddesi Kumru Sokak No:2, Yalova	2926227	4064906		9
+CHP Manisa İl Başkanlığı	Belediye Cd. 12/1, Şehzadeler	2743223	3861528		9
+Manisa İl Halk Kütüphanesi	Cumhuriyet 1. Cadde 28, Şehzadeler	2743200	3861595	26	9
+Balıkesir İl Sağlık Müdürlüğü	5124 Sk No:3/3, Altıeylül	2790158	3962807		4
+Muğla İl Sağlık Müdürlüğü	İsmet Çatak Cd. 22-6, Menteşe	2836971	3721507		9
+Mhp Bursa Il Baskanlıgında	Çekirge Caddesi 101, Osmangazi	2903466	4019901	24	9
+Bursa İl Jandarma Komutanlığı	İstanbul Cd No:487, Osmangazi	2905807	4026373		9
+Tekirdağ İl Halk Kütüphanesi	Fatih Sultan Mehmet Bulvarı 5, Süleymanpaşa	2753015	4097898	26	9
+Kırklareli İl Sağlık Müdürlüğü	Bademlik Caddesi 43, Kırklareli	2722274	4173472		9
+Kırklareli İl Sağlık Müdürlüğü	Bademlik Caddesi 43, Kırklareli	2721751	4173606		9
+Kırklareli İl Halk Kütüphanesi	Dere Üstü Sk. No:7, Kırklareli	2722400	4173410	26	9
+İstanbul Ticaret İl Müdürlüğü	Odakule Taksim, İstiklal Cd. No:142 Kat:2, Beyoğlu	2897554	4103183		9
+Burdur İl Jandarma Komutanlığı	Karasenir Cd, Burdur	3027765	3771307		9
+Isparta İl Emniyet Müdürlüğü	Süleyman Demirel Cd. No:131, Isparta	3054425	3778822	22	9
+Il Sosyal Hizmetler Müdürlüğü	Muhsin Yazıcıoğlu Cd No:48, Uşak	2941354	3866860		9
+Konya Ticaret İl Müdürlüğü	Musalla Bağları Mahallesi, Gazi Ahmet Değerli Sk. No:55, Selçuklu	3249957	3789298		9
+Eskişehir İl Jandarma Komutanlığı	Devtepesi Sok, Odunpazarı	3051966	3975975		9
+Eskişehir MHP İl Başkanlığı	İki Eylül Caddesi 1, Odunpazarı	3051826	3977589		9
+Afyonkarahisar Il Nufus Mudurlugu	Dervişpaşa Cd. No:12, Afyonkarahisar	3053740	3875722		9
+TKDK Afyonkarahisar İl Koordinatörlüğü	Albay Reşat Çiğiltepe Caddesi 9, Afyonkarahisar	3054031	3875945		9
+Karaman Il Ozel Idaresi	İbrahim Öktem Cd. No:142, Karaman	3326249	3717885		9
+Aksaray İl Genel Meclisi	Aksaray	3402790	3839202		4
+Ankara İl Jandarma Komutanlığı	Şehit Cem Ersever Cd. No:4, Yenimahalle	3279319	3995601		9
+Ankara Mhp Il Baskanligi	İstanbul Caddesi 10, Altındağ	3284874	3994164		9
+Kırsehir Il Saglık Mudurlugu	472. Sokak, Kırşehir	3416069	3915824		9
+CHP Kayseri İl Başkanlığı	Mete Caddesi 26, Kocasinan	3548764	3872580		9
+Kırıkkale İl Sağlık Müdürlüğü	Ağabey Pehlivanlı Blv. No: 9 D:i, Kırıkkale	3349652	3983632		9
+Kırıkkale Tarım Il Mudurlugu	850. Sokak, Kırıkkale	3348972	3981437		9
+CHP Yalova İl Başkanlığı	İsmet Acar Cd. No:10, Yalova	2926849	4065705		9
+Yozgat İl Halk Kütüphanesi	Yazar Abbas Sayar Sk. No:3, Yozgat	3480900	3982161	26	9
+Yalova İl Halk Kütüphanesi	Yalı caddesi, Kurtuluş Sk. No: 3, Yalova	2927153	4065789	26	9
+Yalova Il Emniyet Mudurlugu	Yalova	2927352	4065791	22	4
+Bolu İl Sağlık Müdürlüğü	Hattat Emin Barın Caddesi 32, Bolu	3158890	4072760	5	9
+Bolu İl Sağlık Müdürlüğü	Hattat Emin Barın Caddesi 32, Bolu	3159786	4072898	5	9
+Çankırı İl Sağlık Müdürlüğü	Ankara Caddesi 45, Çankırı	3362022	4058484		9
+Çorum İl Sağlık Müdürlüğü	Çorum	3497078	4055562		4
+Düzce İl Halk Kütüphanesi	Rıhtım Sk. No:3 81000, Düzce	3115431	4083810	26	9
+Hatay İl Sağlık Müdürlüğü	Antakya	3615885	3620110		4
+Zonguldak İl Özel İdaresi	Merkez. Küme Evler 109, Zonguldak	3179140	4145163		9
+Kilis İl Özel İdaresi	Tibil Evleri No:1997, Kilis	3710149	3671039		9
+Osmaniye SGK İl Müdürlüğü	İskender Türkmen Caddesi 104, Osmaniye	3625064	3708758		9
+Osmaniye SGK İl Müdürlüğü	İskender Türkmen Caddesi 104, Osmaniye	3625314	3707899		9
+Tokat İl Özel İdaresi	26 Haziran Atatürk Kültür Sarayı, Orhan Gazi Bulvarı 13, Tokat	3654301	4033879		9
+Samsun Tarim Il Mudurlugu	Abdülhak Hamit Cd. No:5, İlkadım	3634477	4128119		9
+Cedas Tokat Il Mudurlugu	Naci Özen Caddesi 63, Tokat	3656658	4033096		9
+Chp Gaziantep Il Baskanlıgı	Ordu Caddesi, Şahinbey	3735727	3705950		9
+SGK Gaziantep İl Müdürlüğü	Fevzi Çakmak Blv. 25/A, Şehitkamil	3736205	3706396		9
+TKDK Malatya Il Koordinatorlugu	Milli Egemenlik Caddesi 57, Battalgazi	3831338	3834502		9
+Sinop İl Özel İdaresi	Fatih Cd. No:18, Sinop	3513816	4202382		9
+Gümüşhane İl Özel İdaresi	Emirler Cd. No:24, Gümüşhane	3949756	4044984		9
+Trabzon Il Dernekler Mudurlugu	İnönü Cd, Ortahisar	3971206	4100552		9
+Bayburt Il Saglık Mudurlugu	Hastane Caddesi, Bayburt	4020737	4026690		9
+Erzurum Il Emniyet Mudurlugu	Cumhuriyet Cad, Yakutiye	4126763	3990456	22	9
+T.C. Erzurum İl Müftülüğü	Dr, Refik Saydam Cd. No:1, Palandöken	4126550	3989942		9
+Ağrı İl Emniyet Müdürlüğü	Vali Konağı Cd. No:50, Ağrı	4305810	3972144	22	9
+Hakkari il Sağlık Müdürlüğü	Dağgöl Mahallesi, Hakkari	4373313	3757375	6	9
+Hakkari İl Jandarma Komutanlığı	Merkez, Hakkari	4374098	3757765		9
+Hakkari İl Özel İdaresi	Sümbül Mahallesi Vanyolu Üzeri, Hakkari	4374886	3756448		9
+Ardahan Il Emniyet Mudurlugu	İnönü Mah. Oltu Cad, Ardahan	4268664	4110467	22	9
+Çanakkale İl Tarım ve Orman Müdürlüğü	Atatürk Caddesi 33, Çanakkale	2640781	4011224		9
+Aile Ve Sosyal Politikalar Il Mudurlugu	Mimarsinan Mah, Onikişubat	3687909	3758915		9
+Antalya İl Milli Eğitim Müdürlüğü	Hamidiye Cd. No:59, Muratpaşa	3067819	3689439		9
+Antalya Il Goc Idaresi Mudurlugu	Gazi Bulvarı Yan Yolu 2, Muratpaşa	3066819	3690086		9
+Antalya Tekelioğlu İl Halk Kütüphanesi	96. Sk. No:54, Muratpaşa	3069297	3689781	26	4
+Zafer Partisi Antalya İl Başkanlığı	Meydankavağı mh.Aspendos bul, 1599. Sk. no:1, Muratpaşa	3073633	3688767		9
+Aydın Sosyal Güvenlik İl Müdürlüğü	Atatürk Blv. No:73, Efeler	2783333	3784238		9
+Manisa İl Milli Eğitim Müdürlüğü	700. Sk. No:10, Şehzadeler	2743830	3862072		4
+Manisa Tarım Orman İl Müdürlüğü	1521. Sk. No:16, Şehzadeler	2743691	3862349		4
+Balıkesir İl Tarım ve Orman Müdürlüğü	Altıeylül	2790748	3966072		4
+TEKİRDAĞ İL TARIM ve ORMAN MÜDÜRLÜĞÜ	Stadyum Sk. No:3, Süleymanpaşa	2749990	4096601		9
+Muğla İl Sosyal Güvenlik Müdürlüğü	Haluk Özsoy Cd. No:31, Menteşe	2837078	3721351		9
+Saadet Partisi Bursa Il Baskanlıgı	Şencan Sokak 1, Osmangazi	2905806	4019598		9
+İstanbul İl Kültür ve Turizm Müdürlüğü	Bab-ı Ali Caddesi 28, Fatih	2897403	4100967		9
+Burdur Gençlik ve Spor Il Müdürlügü	Şeker Caddesi B Blok No:7, Burdur	3027777	3771909		9
+İyi Parti Denizli İl Başkanlığı	854. Sk. No:24, Merkezefendi	2908534	3777344		4
+Denizli İl Tarım ve Orman Müdürlüğü	İncilipınar, Pamukkale	2910101	3775774		9
+Konya Sosyal Güvenlik İl Müdürlüğü	Fevzi Çakmak Mahallesi Ankara Caddesi No:202, Karatay	3247872	3787058		9
+Konya Sosyal Güvenlik İl Müdürlüğü	Ankara Caddesi 202, Karatay	3252199	3791771		9
+Konya İl Tarım ve Orman Müdürlüğü	703. Sk. No:11, Karaman	3323123	3718671		4
+Konya İl Milli Eğitim Müdürlüğü	Garaj Cd. No:4, Karatay	3250211	3786502		9
+Konya Il Kultur ve Turizm Mudurlugu	Mevlana Cd. No:73, Karatay	3250323	3787141		9
+Isparta Genclik ve Spor Il Mudurlugu	116. Cd. No: 12, Isparta	3056140	3776698	24	4
+Karaman İl Kültür ve Turizm Müdürlüğü	Ahmet Yesevi Caddesi 26, Karaman	3322586	3717253		9
+Aksaray İl Kültür ve Turizm Müdürlüğü	800. Sokak 3, Aksaray	3402322	3837100		9
+Niğde Sosyal Güvenlik İl Müdürlüğü	Deniz Sk. No:9, Niğde	3467299	3796518		9
+Nevşehir Sosyal Güvenlik İl Müdürlüğü	Selimiye Cd. No:58, Nevşehir	3472340	3862253		9
+Nevşehir Sosyal Güvenlik İl Müdürlüğü	Gürbüz Sk. No:9, Nevşehir	3472044	3862871		9
+Saadet PartİSİ Adana İL BaŞKanliĞI	Kuruköprü, Dr. Ali Menteşoğlu Cd. , Çınarlı mahallesi taşa işhanı, Seyhan	3532111	3699123		9
+Nevsehir Genclik ve Spor Il Mudurlugu	Şehit Furkan, Demir Sk. No:4, Nevşehir	3472705	3862679		9
+Kayseri İl Göç İdaresi Müdürlüğü	Mah Okur Sokak No:1, Kocasinan	3547905	3872278		9
+Ankara Genclik ve Spor Il Mudurlugu	Ön Cebeci, Kıbrıs Caddesi No:4 Kurtuluş, Kıbrıs Cd, Çankaya	3286769	3992641		9
+Yalova İl Tarım ve Orman Müdürlüğü	Cengiz Koçal Caddesi, Yalova	2928470	4065360		9
+Yalova İl Tarım ve Orman Müdürlüğü	Cengiz Koçal Caddesi, Yalova	2927197	4065845		9
+Yozgat Gençlik ve Spor İl Müdürlüğü	Hoca Ahmet Yesevi Caddesi, Yozgat	3481821	3982166		9
+Istanbul Cevre Ve Sehircilik Il Mudurlugu	Begonya Sokak 9A, Ataşehir	2910140	4100155		9
+Sakarya Sosyal Guvenlik Il Mudurlugu	Kışla Cd. No:21, Adapazarı	3038603	4075324		9
+Bolu İl Nüfus Ve Vatandaşlık Müdürlüğü	İzzet Baysal Caddesi 2, Bolu	3160048	4072937		9
+Amasya Gençlik ve Spor İl Müdürlüğü	Fırat Yılmaz Çakıroğlu Caddesi No:72/b, Amasya	3579627	4065007		9
+Ülkü Ocaklari Amasya Il Baskanligi	Mustafa Kemal Paşa Cd. No:74, Amasya	3582888	4065015		9
+Sakarya İl Milli Eğitim Müdürlüğü	Unnamed Road, Adapazarı	3031812	4085416		9
+Kocaeli Gençlik ve Spor İl Müdürlüğü	42 Evler Körfez Mahallesi Yanı, Oramiral Salim Dervişoğlu Cd., İzmit	2994618	4076107		9
+Sakarya Ülkü Ocakları İl Başkanlığı	Bakırcılar Çarşı, Adapazarı	3040075	4078125		9
+Karabuk Sosyal Guvenlik Il Mudurlugu	Aktaş Caddesi 25, Karabük	3261162	4119339		9
+Düzce Gençlik ve Spor İl Müdürlüğü	Bolu Caddesi 100, Düzce	3115184	4084319		9
+Sedas Il Hizmet Binası Duzce	Hastane Sokak 1, Düzce	3114287	4084036		9
+Düzce İl Tarım ve Orman Müdürlüğü	Merkez, 737. Sk. No:11, Düzce	3114804	4084365		9
+Zonguldak Gençlik ve Spor İl Müdürlüğü	Kurtuluş Sokak 4, Kilimli	3179183	4146078		9
+Genclik Ve Spor Il Mudurlugu Hatay	Atatürk Caddesi, Antakya	3615967	3621070		9
+Hatay İl Tarım ve Orman Müdürlüğü	Mahallesi, Yüzbaşı Asım Cd No: 49, Antakya	3615856	3621645		9
+AK Parti Kilis İl Başkanlığı	Org. Safter Necioğlu Blv, Kilis	3714369	3670916		9
+Kilis İl Kültür Ve Turizm Müdürlüğü	Alaeddin Yavaşça Cultural Center, Ekrem Çetin Mahallesi, Vali Güner, Kilis	3709769	3672326		9
+T.C. Osmaniye İl Özel İdaresi	Adnan Menderes Bulvarı 19, Osmaniye	3623472	3706578		9
+Kahramanmaraş Çevre ve Şehircilik İl Müdürlüğü	Onikişubat	3686029	3759364		4
+Kahramanmaraş İl Kültür ve Turizm Müdürlüğü	100. Yıl Cd. No:12, Dulkadiroğlu	3693639	3757053		9
+Sivas İl Kültür ve Turizm Müdürlüğü	Turgut Özal Caddesi 11, Sivas	3701101	3974389		9
+Bartın İl Tarım ve Orman Müdürlüğü	560. Sokak 10, Bartın	3232848	4163294		9
+İl Sağlık Müdürlüğü İstatistik Birimi	Haliliye	3878305	3716359		4
+Ak Parti Tunceli İl Teşkilatı	Atatürk Mah, Tunceli	3953637	3907979		9
+Batman Il Milli Egitim Mudurlugu	2503. Sk. no:3, Batman	4113170	3789769		4
+Ordu Cevre Ve Sehircilik Il Mudurlugu	Atatürk Bul No: 172 Merkez, Altınordu	3791569	4097563		9
+T.C. Batman İl Özel İdaresi	Silvan Yolu 7. km. Merkez BATMAN	4113602	3793064		9
+Ülkü Ocakları Gümüşhane İl Başkanlığı	Hasanbey Mahallesi, Cumhuriyet Caddesi, İşhanı No: 47, Gümüşhane	3947801	4045913		9
+Gümüşhane Gençlik ve Spor İl Müdürlüğü	Aydın Doğan Caddesi 46, Gümüşhane	3948987	4045784		9
+Zafer Partisi Ordu Îl Başkanlığı	Kazım Karabekir Caddesi 5, Altınordu	3787991	4098542		9
+Rize İl Genel Meclisi Başkanlığı	Adliye Caddesi 4, Rize	4051620	4102570		9
+Siirt Çevre ve Şehircilik İl Müdürlüğü	Adil Yasa, Siirt	4194475	3793184		9
+AK Parti Iğdır İl Başkanlığı	Seçkin Sk. No:17, Iğdır	4404290	3992218		9
+Van İl Milli Eğitim Müdürlüğü	İskele Caddesi, 65100, Selimbey, İpekyolu, Van, Türkiye, Tuşba	4335694	3851212		9
+Kars Il Tarim ve Orman Mudurlugu	Şht. Er Asım Akçay Sk. No:43, Kars	4310920	4059253		9
+Mersin İl Afet ve Acil Durum Müdürlüğü	2357. Sk. No:2/E, Yenişehir	3455704	3677377		4
+T.C. Bilim, Sanayi ve Teknoloji Il Mudurlugu	Elçin Apartmanı, Cumhuriyet Blv No:118, Konak	2713304	3842668		9
+Aydın Aile Ve Sosyal Politikalar Il Mudurlugu	Hükümet Bulvarı 65, Efeler	2784384	3785217		9
+Manisa Gençlik Hizmetleri ve Spor İl Müdürlüğü	Şehitler Mah. Halil Erdoğan Cad. Akhisar Yolu Üzeri- MANİSA / MERKEZ, Şehzadeler	2743851	3862244	24	9
+Balıkesir İl Milli Eğitim Müdürlüğü Bahçesi	Sındırgı Caddesi 1a, Altıeylül	2788165	3964045	11	9
+Bursa Aile ve Sosyal Hizmetler Il Mudurlugu	Mudanya Cd. No:141, Osmangazi	2902587	4020810		9
+Denizli İl Emniyet Çocuk Şube Müdürlüğü	Yenişehir mah. Ziya Tıkıroğlu Cad. No:39, Merkezefendi	2903730	3776385	22	9
+Bem-BİR-Sen İStanbul İL BaŞKanliĞI	Kakmacı Sk. No:8 D:3, Fatih	2895050	4101084		9

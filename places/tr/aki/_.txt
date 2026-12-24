@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_52_80 3_53_79 3_53_78 3_61_74 3_54_76 3_53_81 3_57_82 3_62_78 3_71_83 3_74_76 3_55_78 3_54_81 3_60_80 3_63_81 3_65_79 3_66_73 3_62_73 3_55_80 3_58_80 3_78_79 3_54_80 3_58_82 3_68_74 3_60_82 3_67_75 3_70_76 3_77_76 3_58_72 3_76_73 3_84_77 3_86_79 3_61_77 3_86_77 3_70_82 3_83_74 3_67_83 3_83_79 3_74_81 3_52_79 3_55_75 3_69_73 3_65_73 3_52_81 3_87_77 3_80_73 3_81_77 3_75_75 3_69_82 3_68_83 3_55_74 3_53_83 3_53_82 3_65_80 3_74_80 3_83_82 3_61_79 3_56_73 3_59_73 3_61_73 3_57_73 3_55_83 3_64_75 3_58_73 3_58_77 3_74_74 3_59_81 3_80_75 3_63_75 3_62_76 3_60_75 3_60_72 3_70_74 3_54_78 3_69_77 3_65_82 3_70_81 3_82_79 3_72_74 3_70_77 3_67_79 3_65_75 3_79_82 3_59_74 3_55_82 3_57_75 3_58_79 3_56_76 3_69_81 3_63_82 3_63_73 3_56_82 3_60_79 3_76_81 3_72_73 3_75_82 3_79_81 3_74_82 3_66_78 3_82_74 3_83_78 3_84_74 3_54_79 3_76_76 3_68_77 3_63_76 3_64_79 3_65_72 3_64_73 3_67_72 3_68_72 3_68_73 3_61_75 3_64_72 3_58_81 3_60_81 3_74_79 3_54_75 3_54_74 3_58_75 3_54_77 3_84_82 3_59_80 3_53_77 3_55_77 3_55_76 3_82_75 3_68_78 3_71_74 3_66_74 3_56_75 3_56_74 3_57_76 3_60_76 3_88_79 3_66_75 3_75_79 3_61_81 3_57_77 3_55_79 3_57_78 3_66_80 3_60_74 3_68_82 3_78_77 3_80_80 3_77_74 3_61_82 3_80_74 3_73_75 3_56_78 3_57_80 3_70_84 3_57_81 3_54_82 3_69_75 3_56_80 3_56_79 3_57_79 3_55_81 3_73_82 3_76_78 3_75_73 3_64_83 3_87_75 3_54_83 3_70_73 3_72_82 3_59_77 3_58_74 3_59_75 3_63_74 3_65_76 3_58_76 3_59_78 3_58_78 3_59_76 3_78_75 3_64_76 3_61_78 3_68_75 3_68_76 3_69_76 3_71_75 3_72_80 3_71_77 3_71_76 3_70_75 3_65_77 3_67_78 3_68_79 3_70_79 3_70_78 3_69_78 3_69_79 3_82_82 3_67_82 3_73_73 3_73_79 3_76_80 3_59_82 3_75_81 3_63_80 3_68_80 3_68_81 3_71_81 3_76_75 3_62_81 3_62_82 3_64_81 3_72_71 3_72_72 3_73_72 3_74_73 3_71_78 3_71_80 3_72_75 3_72_78 3_73_74 3_73_80 3_73_81 3_64_82 3_75_74 3_74_77 3_77_75 3_81_74 3_77_78 3_80_76 3_80_77 3_77_80 3_77_81 3_77_82 3_78_82 3_80_81 3_81_82 3_82_77 3_83_75 3_83_77 3_84_80 3_84_78 3_87_79 3_87_80 3_86_76 3_85_82
+Waffle'cı Akin	Gazi Atatürk Blv. 17/B, Gaziemir	2713525	3831588	2	9
+KÖFtecİ AkİF	Mücteba Şallı Sk. No:16, Biga	2724177	4022661	1	9
+Akın Restoran	Tersane Cd. No:120 D:A, Beyoğlu	2896943	4102532	1	9
+Moto Akira	Uğurelli Sk Sadıkoğlu 1 İş Merkezi no:1 E, Kadıköy	2904134	4099254	33	9
+Wafflec Akin	6055. Sk. No:4/B, Pamukkale	2909577	3774292	2	4
+Akil Okullari	Şerifali, Osmangazi Cd. No:49, Ümraniye	2913813	4100401	10	9
+Akın Veteriner Polikliniği	Cumhuriyet Cd. No:1 D:B, Bodrum	2736110	3705627	33	9
+Akira Back Istanbul	Rauf Orbay Caddesi 2/1, Bakırköy	2885667	4097545	1	9
+Akın Ertürk Koleji	2071. Sokak 4, Bandırma	2794026	4035533	10	9
+İKÜ Akıngüç Oditoryumu	E5 Karayolu Üzeri 34156 Bakırköy / İstanbul, Bahçelievler	2883219	4099123		9
+Mehmet Akif Ortaokulu	Karafatma Cd. No:122, Seyhan	3531487	3701794	10	9
+Bolu Akın Lokantası	No:, 187. Cd. No:8, Yenimahalle	3276441	3994675	1	4
+Bolu Akın Lokantası	Etlik Garajı No:85, Keçiören	3284736	3996218	1	9
+Midyat Akitu Hotel	Cizre Caddesi 1, Midyat	4138442	3740377	4	9
+Mehmet Akif Ersoy İlkokulu	Konak Mh. 23 Nisan Cd. Pk:15300 Bucak/burdur	3057510	3745920	10	9
+Emin Akin Ilkogretim Okulu	517. Sk. No:11, Finike	3014521	3630448	10	4
+Akın Dil Eğitim Merkezi	Kavaklıdere Mahallesi, Atatürk Blv Atayurt İşhanı No: 169, Çankaya	3285494	3991216	10	9
+Akif Paşa Primary School	Bulgur İmam Cd. No:22, Karatay	3250265	3788042	10	9
+Çocukça Bir Akıl Butik Anaokulu	narlı mahallesi cem sokan no 2 A, Narlıdere	2700395	3839672	10	9
+Mehmet Akif Ersoy Middle School	Örsan Sk. No:8, Tepebaşı	3048620	3978848	10	9
+Nişantaşı Nuri Akın Anadolu Lisesi	Maçka Cd. No:8, Şişli	2899450	4104604	10	9
+LSV Dükkan ve Akıllı Çocuk Dünyası	Filistin Caddesi 45, Çankaya	3287273	3989698	33	9
+Burdur Ercan Akın Fen Lisesi	Samanyolu Sokak 7, Burdur	3030517	3773653	10	9
+Mehmet Akif Ersoy Sanat Merkezi	İsmet Paşa Cd. No:2, Pendik	2923225	4087893	21	9
+Tegmen Ali Rıza Akıncı Anadolu Lisesi	8114/1. Sokak 2, Çiğli	2707708	3849363	10	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Şanlıurfa Mehmet Akif İnan Eğitim ve Araştırma Hastanesi	Ertuğrul Gazi Mah., 308. Sok., No:2/A Haliliye, Şanlıurfa	3881199	3718321		9
+akınakıncı	Gençlik Cd. 6/A, Kuşadası	2726405	3786315	33	9
+Akıncan Meyhanesi	İstasyon Cd. No:1, Edirne	2652189	4165263	1	9
+Waffleci Akin	İrfan Boyuer Sk. No:16 D:C, Konak	2714214	3843517	33	9
+Waffle'cı Akın	Süvari Cd. No:67, Bornova	2721198	3846021	33	9
+Akinvan Karavan	Kervan Sk. 11/E, Söke	2740538	3773360	33	9
+Akıncı Kuyumculuk	Ulucami Cd. No:55, Osmangazi	2906126	4018503	33	9
+Akın Kuaför	Ulucanlar Cd. No:88 D:14, Altındağ	3287579	3993538	33	9
+Akıncılar mobilya20	Atatürk Caddesi 80A, Çivril	2973925	3830106	33	9
+Akinci Plaza	YAŞAMKENT MAHALLESİ 3158 CADDE Akıncı plaza, D:12B, Çankaya	3265185	3986477	19	9
+Akın Şarküteri	Kömürcüler Sk. No:2, Yahyalı	3535938	3810199	33	9
+Akınlar Otomotiv	2. Çalışır Sokak 3, Üsküdar	2907985	4100980	33	9
+akifallaryapi Gayrimenkul	Yeni Okul Sokak 38/c, Gerede	3219353	4079968		9
+Akıncı Özel Güvenlik	Büyük Hamam Sk. No:26, Çanakkale	2640492	4014536		9
+AKIN Iletişim&SİGORTA	Atayurt Belediyesi Alti, Silifke	3403048	3638152	33	9
+Akıncıoğlu Yapı İzolasyon	Oba Mah Eczacılar Caddesi No:20/A Oba Mah Eczacılar Caddesi No:20/A, Alanya	3204922	3653908		9
+Akın Playstation Salonu	32. Sk. No:29/B, Efeler	2784528	3784501		4
+Akide Butik Pansiyon	Mudanya Cd	2879569	4039132	4	9
+Mehmet Akif Cami	Köroğlu Cd. No:45, Kartal	2917717	4090802	8	9
+Akincilar Mahallesi MuhtarlIgI	Taşçılar Sk. No:77, Güngören	2886976	4101672		9
+Dürümcü Akın Baba	72. Sk. No:53, Zeytinburnu	2891120	4099807	1	4
+Dr. Tamer Akin	Büyükdere Cd. Nadide Apt No:73 D:1, Şişli	2899879	4106678	6	9
+Nurten Akın Beauty	Yanarsu Sk. Yıldız 1. Blok no :9, Beşiktaş	2903576	4108373	33	9
+Özel Akıllım Anaokulu	İbrahim Tahtakılıç Cd. No:144, Uşak	2938708	3866899	10	9
+Ülkü Akın İlkokulu	Mh, 1526. Sk. No:5, Çankaya	3279969	3989764	10	4
+Dönerci Akif Usta	Deniz Caddesi 64, Pendik	2925755	4087480	1	9
+Davut Akidil İlkokulu	34775 Dudullu, Ümraniye	2915253	4101453	10	9
+Sivas AKın Kellecisi	Atatürk Caddesi 10, Sivas	3702065	3974867	1	9
+Akif Bey Konağı	Honsalar Cd. No:5, Kastamonu	3377127	4137915	4	9
+Akınal Gar Restaurant	İstasyon Meydanı TCDD Gar Binası Akınal Gar Restaurant, Şehitkamil	3738078	3707323	1	9
+Akif Usta Bıçakçılık	Sürmene	4009436	4091681	33	4
+Akınlar Balkaya Pastanesi	Suat Akgün Sk. No:4, Giresun	3838713	4091687	33	9
+Mehmet Akif Ersoy ilkokulu	40. Sk. No:8, Konak	2708342	3839732	10	4
+Mehmet Akif Ersoy İlkokulu	İstiklal Sk. Pk:59300, Malkara	2690707	4089237	10	9
+Mehmet Akif Ersoy Ilkokulu	242. Sk. No:17, Esenler	2886726	4104054	10	4
+Mehmet Akif Ersoy İlkokulu	Furkan Sk. No:4, Emirdağ	3116830	3902076	10	9
+Mehmet Akif Ersoy İlkokulu	İshaklı Cd. No:18, Bafra	3591132	4156625	10	9
+Ali Akın bayan Kuaförü	4784. Sk. No:151, Kepez	3067326	3692582	33	4
+Akın Dil Eğitim Merkezi	The Port Residence, Alsancak Mahallesi Kıbrıs Şehitleri Caddesi, Konak	2714369	3844065	10	9
+Mehmet Akif Ersoy Ortaokulu	Kadri Duymaz Sk, Çatalca	2847092	4113865	10	9
+Sevgi Ferit Akın Ortaokulu	206/5. Sk. No:86, Buca	2717832	3837059	10	4
+Lezzet Kokoreç AKIN USTA	180. Sokak 2/1A, Menemen	2703861	3854595	1	9
+Akin Ova Kahvalti Bahcesi	3091. Sk. No:43, Edremit	2696114	3958042	1	4
+Süstaş Akıllı Reklam Çözümleri	Gıda Çarşısı, Konak	2716360	3842565	33	9
+Mehmet Akif Mahallesi Muhtarlıgı	Mahallesi İsmek, Akasya Sokak 38, Çekmeköy	2918479	4101910		9
+Mehmet Akif Ersoy Park	Esenyurt	2868852	4102920	20	4
+Happy Center Mehmet Akif	Ikitelli Cd. 64 A D:1, Küçükçekmece	2880036	4104882	17	9
+Op. Dr. Fakı AKIN	İncirli Cd. 89b, Bakırköy	2886981	4099377	6	9
+Akın Dil Eğitim- İstanbul	Kıvanç Sokak 9, Kadıköy	2902824	4099229	10	9
+Akın Language Education Center	Kazaruni Sk. No:4, Selçuklu	3248789	3787162	10	9
+Dr. Dt. Akın Pişiren	Atatürk Bulvarı 108A, Odunpazarı	3050225	3976510		9
+Akıncılar Polis Merkezi Amiri	Kozan Cad. Caddesi No:698, Yüreğir	3534866	3699221	22	9
+Akın Özkan Hair Saloon	İşçi Blokları Mahallesi, Hasan Celal Güzel Cd. No: 7 D:2, Çankaya	3280605	3989382	33	9
+By Akin Oren Hair Saloon	Balgat Ziyabey Cad Nasuh Akar Mah, 1407. Sk. Dostlar Sitesi C Blok 1/c, Çankaya	3282324	3991345	33	9
+Akinci Opel Chevrolet Servisi	Esentepe Kartal Oto Sanayi Sitesi A/4 Blok No:2	2919583	4090903	27	9
+Mehmet Akif İnan Vakfı	Talatpaşa Blv 105-101, Altındağ	3286674	3993339		9
+Henza Akın Çolakoğlu Lisesi	Kurudere Sokağı No:14, Üsküdar	2908328	4102256	10	9
+Özel Akıllı Karıncalar Anaokulu	Maral Sk. N:46, Beykoz	2908108	4108871	10	9
+mehmet akif primary school	Mehmet Akif Mh. Okay Cd, Şefaat Sk. No:9, Ümraniye	2913880	4100478	10	9
+Mehmet Akif Primary School	Keçiören	3286854	3996959	10	4
+Akıl Bahçesi Kurs Merkezi	Teraziler Cd. 1-2, Çekmeköy	2919672	4101326	10	9
+Mehmet Akif Inan Ilkokulu	TOKİ Memurlar Sitesi No:15, Altınordu	3789043	4094993	10	9
+Bayramiç Mehmet Akif Ersoy İlkokulu	Ağaç Sokak 29, Bayramiç	2660007	3981071	10	9
+Burhaniye Mehmet Akif Ersoy İlkokulu	Uğur Mumcu Blv. No:17, Burhaniye	2697874	3949991	10	9
+Op. Dr. Ayşe Öznur Akidil	Lider Centrio, 1593/1. Sk. b blok kat:8 d:85, Bayraklı	2718075	3845195		9
+Soma Mehmet Akif Ersoy İlkokulu	Rıfat Karaca Caddesi 43, Soma	2760367	3919034	10	9
+Mehmet Akif Ersoy İlkogretim Okulu	mehmet akif ersoy, Büyükçekmece	2842523	4104758	10	9
+Mehmet Akif Ersoy İlköğretim Okulu	Şehitler Cd. No:12, Giresun	3839308	4091978	10	9
+Mehmet Akif Ersoy Middle School	Hacı Bektaş Veli Cd No:6, Esenyurt	2867998	4104278	10	9
+Mehmet Akif Ersoy Kultur Merkezi	"Bağcılar Teknik ve Endüstri Meslek Lisesi, 197. Sokak"	2884695	4102954	21	9
+Akın Gym Fitness Spor Salonu	Hürriyet Blv. No:155, Beylikdüzü	2866844	4099078	24	9
+Mehmet Akif Ersoy High School	Hasan Ali Yücel Cd. No:12, Çorlu	2781983	4114831	10	9
+Akin Suites Istanbul Suite Hotel	No:18, Kadıköy	2902613	4099363	4	4
+Bayrampaşa Mehmet Akif İnan Ortaokulu	Atlas Sk. No:12, Bayrampaşa	2889019	4106269	10	9
+Sarıyer Mehmet Akif İlköğretim Okulu	Pinar Mahallesi, Sarıyer	2903224	4111441	10	9
+LSV Dükkan ve Akıllı Çocuk Dünyası	Güvercin Sokak 7, Beşiktaş	2902082	4107698	33	9
+Akincilar Mahallesi Ahmet Hashas Ilkokulu	Sözer Sk. No:8, Selçuklu	3247073	3790477	10	9
+Ciftlikkoy Mehmet Akif Ersoy Mahallesi	Çiftlik Köy, Çiftlikköy	2931417	4066145	24	9
+Toki Mehmet Akif Ersoy İlkokulu	İnegöl	2946239	4012973	10	4
+Gebze Mehmet Akif Ersoy Ilkokulu	Dr. Zeki Acar Cd. No:7, Gebze	2943263	4078388	10	9
+Tuğgeneral Hikmet Akıncı İlkokulu/Ortaokulu	Yazıbağları Mahallesi Kışla Caddesi, Amasya	3579864	4061242	10	9
+Akıl Küpü Kreş ve Gündüz Bakımevi	Atatürk Blv, Giresun	3834338	4091275	10	9
+Canakkale Mehmet Akif Ersoy Devlet Hastanesi	Rauf Denktaş Caddesi 19, Çanakkale	2641696	4009878		9
+Mehmet Akif Ersoy Çok Programlı Lisesi	Yaver Sokak 4, Arnavutköy	2873934	4119411	10	9
+Level Bilişim - Akınsoft Edirne Ana Bayi	Sabuni Camii Sokak 2, Edirne	2655549	4167440	33	9
+Nazilli Mehmet Akif Ersoy Anadolu Lisesi	161. Sk. No:122, Nazilli	2831598	3791315	10	4
+Bursa Özel Akın Kız Öğrenci Apartı	Kamelya Caddesi 33, Nilüfer	2884970	4022994	4	9
+Merkezefendi Mehmet Akif Ersoy Anadolu Lisesi	Hüdai Oral Caddesi 218, Merkezefendi	2906338	3778917	10	9
+Güner Akın Anadolu İmam Hatip Lisesi	Kumbarahane Cd. No:24, Beyoğlu	2894715	4104446	10	9
+Mehmet Akif Ersoy Universitesi Veteriner Fakultesi	Antalya Burdur Yolu	3034790	3769304	11	9
+Hacettepe University Mehmet Akif Ersoy Salonu	Çankaya	3273708	3986796	11	4
+İZmİT ElİF Akinci PozİTİF YaŞAm Merkezİ	üzülmez iş merkezi, D100 no 127 k 2, İzmit	2994411	4076273	24	9
+Ardahan TOKI Mehmet Akif Ersoy Ortaokulu	Sugöze Mevkii, Kongre Caddesi, Ardahan	4266856	4109692	10	9
+Mehmet Akif Ersoy Teknik ve Endüstri Meslek Lisesi	Celal Nuri İleri Cd. No:1, Gelibolu	2667512	4041768	10	9
+ÖZel MİLas Mete Anaokulu (Akillim BenİM EĞİTİM)...	Alkım Sk. NO:1 D:1A, Milas	2778332	3729594	10	9
+Mehmet Akif Inan Anadolu Imam Hatip Lisesi	Cengizhan Cd. No:15, Yıldırım	2909683	4021027	9	9
+Akıllı Cep Dünyası Teknoloji Mağazası Kvk Bayii	Mustafa Kökmen Bulvarı 5/j, Nizip	3779828	3701038	33	9
+Akinsoft	AKINSOFT Plaza, Gümüş Pala Mahallesi E-5, D-100 Kuzey Yanyolu No: 194, Avcılar	2872860	4098233		9
+Akınalbellaistanbul	Emin Sinan Mahallesi Karababa Türbe Sok, Gedikpaşa Cd. No:7, Fatih	2896926	4100815	33	9
+Akın Restaurant	Mustafa Kocakaya Cd. No:10 D:10, Kaş	2941497	3626277	1	9
+Akıncıoğlu Residence	Cikcilli No:12, Hisariçi Mahallesi, 210. Sokak, Alanya	3203113	3654549		9
+Waffle'cı Akın	Yalı Blv. 480/A, Karşıyaka	2709923	3845617	2	9
+Waffle'cı Akın	Esas 67 Burda Avm, Milli Egemenlik Caddesi 130, Zonguldak	3176424	4145464	33	9
+Kadriye Akın	Şht. Fethi Bey Cd. 99 Basamak İş Merkezi Zemin Kat No: 43/A-B, Konak	2713306	3842494	33	9
+Akınoğlu Doğaltaş	Gençlik Caddesi 26, İncirliova	2771529	3785276		9
+Akincilar Oto	Seyfi Demirsoy Sk. No:52, Turgutlu	2769840	3849008	33	9
+Akin Hali	Anavatan Cd. No:183 D:A, Keçiören	3287740	4000943	33	9
+Akiş Boya	Ali Osman Sönmez Caddesi 5, Osmangazi	2906830	4026916	33	9
+Akin Kuafor	Bağdat Cad. Erguvan apt no:327 kat :2 daire:5, Kadıköy	2907207	4096525	33	9
+Akın Anaokulu	Üniversite Caddesi, Sinop	3508909	4200630	10	9
+Akışık Elektrik	Ankara Cd. 214/D, Karatay	3252580	3792242	33	9
+Akim Metal	2. Sanayi Cd. Anadolu Yakası Organize San. Bölg No:7, Tuzla	2939633	4088940		9
+Akınsoft Gaziantep	Kemal Köker Caddesi 21A, Şahinbey	3736835	3706367	33	9
+Akın Suit Otel	Sarımsaklı Blv 41/1, Ayvalık	2667731	3927075	4	9
+Waffle'cı Akın Marmaris	56. Sk. no:7/b, Marmaris	2827014	3685435	2	4
+Akıncı Çınar Restoran	3142. Sokak 28, Eyyübiye	3454827	3683894	1	9
+Akın Özdemir Parkı	Alparslan Türkeş BLV, Çukurova	3528257	3703891	20	9
+Akış Öğütçü Ortaokulu	8819. Sokak 2, Çiğli	2706274	3850221	10	9
+Mehmet Akif Mosque	1035. Sk. No:2, Bornova	2721572	3849121	8	4
+Wafflci Akin Odemis	Göksenin Sk. No:3/A, Ödemiş	2797999	3823524	2	9
+Akin Spor Giyim	Çarşı İçi 2030 Sokak Numara: 6, Gönen	2764973	4010721	24	9
+Akın Trend Evleri	260 Sok, Nilüfer	2893959	4022383		9
+Mehmet Akif Cami	Çarşamba	3671091	4120424	8	4
+Mehmet Akif Mahallesi	MEHMET AKİF MAHALLESİ, Arapgir	3849163	3904744		9
+Lüleburgaz Akım Koleji	İstasyon Caddesi 108, Lüleburgaz	2735029	4139167	11	9
+Akıl Fikir Yayınları	Alayköşkü Cd, Fatih	2897744	4101048	33	9
+Akıntıburnu Balık Restaurant	Bebek Arnavutköy Caddesi 115, Beşiktaş	2904574	4106797	1	9
+Uzm.Dr. Akif Mehmetoğlu	Karanfil Sokak 7, Beşiktaş	2901593	4107747		9
+Akın balık lokantası	Nalbant Çeşme Cd. No:12, Sarıyer	2905155	4117288	1	9
+Akın Art Gallery	Mevlana Cd. 50/AA, Karatay	3250188	3787105	33	9
+Dalgıçoğlu Akın Ticaret	Yeni Saraçlar Çarşısı Sk, Afyonkarahisar	3053867	3875492	33	9
+Özel Akirfan Koleji	2802. Sk. No:16, Aksaray	3401586	3837926	10	4
+Yozgat Mehmet Akif	Mehmet Akif Ersoy Ilkokulu, Yozgat	3480437	3981783	10	9
+Akira Sushi Etc.	Mustafa Kemal Caddesi 66b, Kartal	2918025	4091188	1	9
+Mehmet Akif İlkokulu	KAYABAŞI MAH., BİŞKEK CAD., SEZİM SOK. NO:2, Karabük	3260812	4118521	10	9
+Mehmet Akif İlkokulu	50. Sk. No:10, Hopa	4142273	4138726	10	4
+AkİFzade ÇÖP&CİĞEr	Akdağ Cd. no:72, Ümraniye	2913828	4100163	1	9
+Metin AKIN Metal	Necip Fazıl Caddesi 2, Sancaktepe	2925150	4100592		9
+A.101 Akıncı Depo	Saray Küme Evleri No: 150, Kahramankazan	3260249	4006501		9
+Akınlar Sürücü Kursu	Akın Cd. No: 35/1, Yenimahalle	3280858	3996577	10	9
+Izmit Mehmet Akif	Çukurbağ Mah, İzmit	2993300	4076834	10	9
+Akın Dil Kocaeli	Tokoğlu sokak no:7, İzmit	2992584	4076524	10	9
+Hikmet Akın Ortaokulu	Hamidiye Mah Merkez, Düzce	3116204	4084935	10	9
+Akik Gümüş Osmangazi	Ahmet Şireci Blv No:16 D:F, Şehitkamil	3732936	3706433	33	9
+Akıncıoğlu Baklavaları Merkez	Tüfekçi Yusuf Blv. No:146, Şehitkamil	3739426	3706966	33	9
+Akın Dil Erzincan	Polat İş Merkezi, Nermi Tombul Caddesi 5, Erzincan	3949289	3974741	10	9
+Mehmet Akif Ersoy İlkokulu	Atatürk Blv, Ayvalık	2671191	3933204	10	9
+Mehmet Akif Ersoy İlkokulu	Mehmet Akif Ersoy Cd, Elbistan	3720888	3819987	10	9
+Mehmet Akif Ersoy Ortaokulu	Mehmet Akif Cd. No:40, Efeler	2784077	3783405	10	9
+Mehmet Akif Ersoy Ortaokulu	860. Sk. No:2, Bozüyük	3005825	3990628	10	4
+Mehmet Akif Ersoy Ortaokulu	Badem Sokak 1, Suruç	3842988	3698343	10	9
+Mehmet Akif Ersoy Ortaokulu	Bulancak	3822319	4093276	10	4
+Mehmet Akif İnan Ortaokulu	Başakşehir	2868976	4105552	10	4
+Mehmet Akif Ersoy Cami	Mehmet Akif Ersoy Cd. No:32, Gebze	2941901	4079390	8	9
+Mehmet Akif Ersoy Cami	Ortahisar	3971818	4099659	8	4
+Mehmet Akif Ersoy Lisesi	Doğu Aydın Blv. No:49, Efeler	2783364	3783566	10	9
+Mehmet Akif Ersoy camii	Akasya Sk. No:1, 58700, Zara	3775834	3989459	8	9
+Akif Emre Kültür Merkezi	Kandil Sk. No:6, Bahçelievler	2883222	4101926		9
+Akın Usta Steak House	Yasemin Konakları, Atatürk Cd. 2 A D:3F, Bahçelievler	2882484	4101585	1	9
+Şehit Akın Acar İlkokulu	Çorlu	2781147	4114622	10	4
+Vatbuz Akıllı İklimlendirme Sistemleri	Orhan Gazi Mah. ISISO Sanayi Sitesi, 13. Yol Sk. No: 16-18, Esenyurt	2864398	4108679		9
+Akın Dil Eğitim Bakırköy	Reyhan Sok. No:2, Bakırköy	2887569	4097929	10	9
+Özel Akıncılar Sürücü Kursları	Abdi İpekçi Cd. No:63/A, Güngören	2886967	4101829	10	9
+Op. Dr. Akın Zengin	Çukurçeşme Cd. No: 57 D:59, Gaziosmanpaşa	2890751	4105935	6	9
+Oya Akın Yıldız Koleji	Turan Güneş Bulvarı, 635. Sk. No:11, Çankaya	3284453	3985118	10	9
+Şehit Akif Hatunoğlu Anaokulu	3872. Sk, Yüreğir	3536483	3701054	10	4
+Akıl Küpü Kreş Kayseri	825. Sokak 32, Kocasinan	3559395	3877227	10	9
+Darıca Mehmet Akif Ortaokulu	Eğitim Cd. No:50, Darıca	2940636	4077417	10	9
+Akıllı Kalpler Çocuk Akademisi	İvedik Caddesi 274, Yenimahalle	3279119	3996780	10	9
+Akın Tepe Dugun Salonu	Cami Sokak Küme Evler 34, Karabük	3265984	4123213	24	9
+Zile Mehmet Akif ilkokulu	Fırtıman caddesi, Zile	3587005	4030338	10	9
+Akin Bulgur Emek Subesi	Ali Nadi Ünler Blv. No:120, Şehitkamil	3734979	3708170	17	9
+Nilgün İsmet Akınalan İlkokulu	Nakıb Ali Cd. No:2, Şehitkamil	3735881	3706727	10	9
+Nezahat Kemal Akınal Ortaokulu	Şehitkamil	3741120	3707415	10	4
+Mehmet Akif Ersoy Al	Şht. J. Yzb. Yalçın Aydın Sk. No:2, Maçka	3961297	4081500	10	9
+Mehmet Akif Ersoy Anadolu Lisesi	1643/29. Sk, Bayraklı	2717978	3846439	10	4
+Akiş Makina Otomatik Kapı Sistemleri	5004. Sk. No:124, Kepez	3064413	3692391		4
+Adrasan Mehmet Akif Ersoy Ortaokulu	Adrasan Mh. Hal Cd. Pk:07370 Kumluca/antalya	3043740	3633064	10	9
+Akıncıoğulları Yapı Çatı ve İzolasyon Malzemeleri	Eğriköprü Cd. No:50, Alanya	3203099	3654469	33	9
+Akın Dil Eğitim Merkezi - Mersin	aydınlık evler 2001 sok, Yenişehir	3458648	3678132	10	9
+FLO Edremit Akin AVM Magazasi	Yolören Mah. Çanakkale Cad. Edremit Akın AVM No: 24 Daire: A23-A24	2697350	3959818	33	9
+Akhisar Mehmet Akif Ersoy Ilkokulu	335. Sokak No:20, Akhisar	2782640	3892434	10	9
+Mehmet Akif Ersoy İlköğretim Okulu	Ersoy Sk. No:4, Süleymanpaşa	2748590	4094264	10	9
+Mehmet Akif Ersoy Ilkogretim Okulu	"Mehmet Akif Ersoy İöo, Kaledere Mah, Çınarlık Cad, No: 71", Korkuteli	3020094	3706610	10	9
+Mehmet Akif Ersoy İlköğretim Okulu	Yenidoğan 2. Sk. No:33 No:33, Çorum	3494999	4053773	10	9
+Op. Dr. Öznur Dündar Akın	Ataköy Route Residance Ataköy 7-8-9-10. Kısım Mahallesi, E-5, Yan Yol, Bahçelievler	2882557	4099254		9
+Mehmet Akif Ersoy High School	Sarayburnu Cd. No:20 No:20, Selçuklu	3249804	3793209	10	9
+Mehmet Akif Ersoy Orta Okulu	Kurtpınar Mah, Muratlı	2749577	4117574		9
+Kağıthane Mehmet Akif Ersoy Ortaokulu	Kağıthane	2895374	4106129	10	4
+Mehmet Akif Ersoy Halk Kutuphanesi	Mahmut Şevket Paşa Cd. No:2, 34413, Kağıthane	2899995	4108366	26	9
+Yatağanlı Akif Nemutlu Etliekmek ve Lahmacun	Şeker Mahallesi Şehit Ali Bağcı Sokak 1.2.3.4, Giriş Sk. 7/D, Selçuklu	3246333	3788268	33	9
+Gülağaç Mehmet Akif Ersoy İlkokulu	Enerji Sokak 4, Gülağaç	3433348	3839326	10	9
+Şehit Mehmet Akif Sancar İlkokulu	1464. Cad. No:75, Etimesgut	3261191	3994874	10	9
+Ürgüp Yeni Sanayi Akın Büfe De	Necdet Güner Caddesi 17, Ürgüp	3491689	3862832	17	9
+Kapuzbaşı Şelalesi Akif Motel ve Restoran	Şelalesi AKİF MOTEL, Aladağ	3538967	3776801	4	9
+Hamamonu Mehmet Akif Ersoy Kutuphanesi	Sarıkadı Sk. No:47, Altındağ	3286751	3993071	26	9
+Beykoz Mehmet Akif Ersoy Müzesi	Beykoz	2909285	4113372	21	4
+Çarşamba Mehmet Akif Ersoy Ilkokulu	Çarşamba	3670851	4119925		4
+AKIN Dil Eğitim Merkezi Malatya	İnönü Caddesi Neyzen Sokak No: 7 (Doğa Cadde AVM Karşısı Sevgi Tıp, Battalgazi	3842510	3822450	10	9
+Adiyaman Akincioglu Home Concept Mobilya	Hastane Cd. No:23, Adıyaman	3827193	3776490	33	9
+Reşit Akif Paşa Ortaokulu Zara	Reşit Paşa Caddesi 50, Zara	3775362	3989676	10	9
+Mehmet Akif Ersoy Sosyal Bilimler Lisesi	Kıbrıs Cd. Pk:35678, Buca	2717662	3838371	10	9
+Yazibasi Toki Mehmet Akif Ersoy Ortaokulu	Bahçeli Evler Toki, Torbalı	2729135	3822436	10	9
+AKIN DIL Egitim Merkezi Bursa Subesi	Fevzi Çakmak Cd. No:73, Osmangazi	2905978	4019457	10	9
+Haydar Akın Teknik ve Endüstri Meslek Lisesi	Hilal Sokak 69, Avcılar	2870326	4099754	10	9
+Mehmet Akif Ersoy Halk Egitim Merkezi	Murat Sk. No:1, Burdur	3028011	3771285		9
+Akış Asansör Makina Motor Döküm Sanayi	Konya Organize Sanayi Bölgesi T. Ziyaeddin Akbulut Caddesi, 6. Sk., Selçuklu	3262322	3797112		9
+Akin Madeni Yaglar Mobil1 Lube Express	Nazim Hikmet Cd Pendik Sanayi Sitesi No:44	2923443	4088845		9
+Altındağ Mehmet Akif Ersoy Anadolu Lisesi	405. Cd. No:81, Altındağ	3297158	3997369	10	4
+Mekke Mescidi Hanife Akın Kuran Kursu	1530. Sk. No:4, Adapazarı	3039799	4077222	9	4
+Özel Akıllı Çocuklar Kreş ve Gündüz Bakımevi	Boztepe Mahallesi Çamlıçeşme Sokak Dostaş Villaları C Villa No.15, Ortahisar	3972723	4099247	10	9
+Canakkale Mehmet Akif Ersoy Il Halk Kutuphanesi	100. Yıl Cd. NO:49, Çanakkale	2640948	4013325	26	9
+Ali Fahri Akillioglu Agiz Ve Dis Sagligi Merkezi	Dereyolu Cad No:55, Edremit	2702561	3960394	5	9
+Kayseri Üniversitesi Tomarza Mustafa Akıncıoğlu Meslek Yüksekokulu	Cumhuriyet Şehit Uz. Çvş. Deniz Aydın Cad. No:5, Tomarza	3580973	3845819	10	9
+Nizip Mehmet Akif Ersoy Halk Egitim Merkezi ve ASO	Fatih Sultan Mehmet Blv, Nizip	3780147	3700145	10	9
+Mersin - Mut Özel Akin Çelik Kamu Personeli Seçme Sinavi Kursu	Mut	3343941	3664227	10	4
+Akıncılar	Tarakçılar sokak No:13, Karesi	2788913	3964951		9
+Akın'ın Yeri	6077. Sokak 16, Urla	2668243	3837516	1	9
+Akin Kuyumculuk	28 Nisan Cd, Kağıthane	2897313	4106978	33	9
+Akın Ticaret	Saim Tokatlı Caddesi 2, Taşköprü	3421497	4150800	17	9
+Akin Market	İnönü Caddesi 169, Uzunköprü	2668042	4125675	17	9
+Akıncı Eczanesi	Atatürk Blv. No:3, Antalya	3066041	3688289	7	9
+Akıskalı Ciftligi	Hasyurt Mahallesi Finike	3021957	3633926		9
+Akıl Ticaret	Hürriyet Caddesi 46, Serik	3110838	3691902		9
+Wafflecı Akin	134. Sk. No:8, Kemalpaşa	2741356	3843172	2	3
+Aybala Akıl	Cumhuriyet Cd. no: 91, Bodrum	2735071	3705292	6	9
+Berber Akif	Hakimiyet Cd. No:18, Tire	2773704	3809017	33	9
+Akin Ofset	3206. Sk. No:8, Merkezefendi	2904984	3784557		3
+Akın Anaokulu	Elmalı Sokak 29, Bahçelievler	2882805	4100388	10	9
+Akınsoft Kırklareli	Fatih 3. Ara Sk. No:13, Lüleburgaz	2735707	4140591		9
+Akın Bilgisayar	Yenibayır Sk. No:9/B, Arnavutköy	2873849	4118357	33	9
+Koray akın	Turgutoğlu Sokak 5B, Meram	3248156	3786856	33	9
+Akıncılar Giyim	Karatay	3249840	3786909	33	3
+Akın Motorsiklet	Alparslan Türkeş Blv. 299/A zemin kat, Çukurova	3528821	3703436	24	9
+Üstün Akıl	Aşık Veysel Blv. Ersu sitesi No:14/B, Melikgazi	3552565	3872677		9
+Akın Sigortacılık	İstiklal Cd. Gürle İş Merkezi, Gemlik	2915549	4043117		9
+Akış Yapı	Alemdağ Caddesi 564, Ümraniye	2913130	4101884		9
+Sefa Akın Ortaokulu	3810. Sk. No2, Kepez	3066090	3690427	10	3
+Akın Ödemiş Köfte	Berkin Elvan Sok. No:13/A, Narlıdere	2702347	3839384	1	9
+Akın Oto Tamir	Kaplan Sk, Söke	2740116	3773651	27	9
+Funda Akin Sigorta	Azerbaycan Blv No:4B, Edremit	2701546	3959316		9
+Akın Sitesi Edremit	Akın Sitesi Gazi Celal Mahallesi, Edremit	2701520	3959698		9
+Akın Avm Sineatlas	Çanakkale Caddesi 5, Edremit	2697348	3959838	25	9
+Akin Elektrik Pano	656. Sk. No:22, Salihli	2813685	3849260	33	3
+Akif Kasaboğlu Heykel	Tuz Pazarı Cd. No:29, Osmangazi	2906757	4018435	33	9
+Akın Oto Servis	Okul Sokak 3, Osmangazi	2906564	4021766	27	9
+Gulsem Akil Kupleri	No:2, Karanfil Sk, Merkezefendi	2905560	3776422	10	9
+Ragip Akin Ilkokulu	1648. Sk. No:49, 34214, Bağcılar	2883644	4105237	10	3
+Akincilar Doner ve Kebap	Dumlupınar, Hızırbey Cd. No:207, Kadıköy	2905768	4098772	1	9
+Akin kaporta market	2417. Sokak 3a, Sultangazi	2888354	4110330	17	9
+Akın Spor Gym	Bornova Sok. No:10, Kağıthane	2900544	4108672	24	9
+Gülbin & Selami Akıncı	Can İş Merkezi, Saltak Cd. No:43/5, Merkezefendi	2908248	3778061	6	9
+Mehmet Akif Ortaokulu	Gölcük	2978330	4070971		3
+Akın Global Medical	Oran, 620. Sk. No:5, Çankaya	3285536	3985139		9
+Akif turna cami	Yalova	2926609	4064914	8	3
+Akif Baso Kuafor	Yalı Bağdat Cad. Nevzat Bey İş Hanı No:368, D:55, Maltepe	2913286	4092390	33	9
+Akıncı Eğitim Kurumları	Yücel Sk. No:3, Pendik	2928264	4091373	10	9
+Akif Otomotiv Otonomi	SARACALAR MAH. ÖZAL BULVARI OTONOMİ GALERİCİLER SİTESİ NO.351/23 F2, Akyurt	3296315	4008203	33	9
+Susehri Akıncı Koyu	Akıncı Köyü, Suşehri	3811757	4026628	4	9
+Engin Akın Sigorta	1. Cadde 25, Yakutiye	4126380	3991205		9
+Mehmet Akif Ersoy İlkokulu	Atar Sk, Savaştepe	2764728	3938175	10	9
+Mehmet Akif Ersoy Ilkokulu	Tekirdağ Altınova, Süleymanpaşa	2748825	4096521	10	9
+Mehmet Akif Ersoy İlkokulu	Başakşehir	2873863	4109277	10	3
+Mehmet Akif Ersoy İlkokulu	Osmangazi mah., Mezarlık Sk. No:1, Bilecik	3000069	4012075	10	9
+Mehmet Akif Ersoy Ilkokulu	Kalıcı Konutlar, İzzet Baysal Devlet Hst. Blv. 6.Ada No:6, Bolu	3157031	4074471	10	9
+Mehmet Akif Ersoy İlkokulu	Sivas Cd. No:1, Yenimahalle	3281052	3997719	10	9
+Mehmet Akif Ersoy Parkı	Avcılar	2870700	4100312	20	3
+Mehmet Akif Ersoy Parkı	Çukurova	3527060	3705001	20	3
+AKIN DİL Eğitim Merkezi	Yavuz Sultan Selim Cd. No:235, Şahinbey	3732182	3703910	10	9
+Akın Kuaför/Güzellik Salonu	Mithat Paşa Cd, Kepez	3068529	3691729	33	9
+Halil Akın Hair Studio	çavuş oğlu apartmanı, Sinanoğlu Cd. 60/A, Muratpaşa	3074274	3686357	33	9
+Mehmet Akif Ersoy Anaokulu	6420. Sk. No:78, Kepez	3072145	3692567	10	3
+Mehmet Akif Ersoy Ortaokulu	987. Sk. No:3 No:3, Yenimahalle	3277578	3998210	10	3
+Mehmet Akif Ersoy Ortaokulu	578. Sk. No:5, İskenderun	3615352	3656534	10	3
+Mehmet Akif Ersoy Ortaokulu	Sevgi Cd, Fatsa	3751242	4102532	10	9
+Ahmet Akın Kültür Merkezi	Enver Güreli Cd, Burhaniye	2696020	3950301		9
+Akın Oto - Bakım & Servis	Ozan Abay Caddesi 44, Bayraklı	2717193	3845272		9
+Pinarhisar Mehmet Akif Ersoy I	Mehmet Akif Ersoy İlköğretim Okuku, Pınarhisar	2752359	4162706	10	9
+Şehit Akif Altay Ortaokulu	Burdur	3027837	3771849	10	3
+Adana Akıncılar Metro Istasyonu	Yüreğir	3534440	3698860		3
+Akif Palalı Anadolu Lisesi	Sarıçam	3539071	3703221	10	3
+Kayseri Akin Yazır Koyu	Yazır köyü, Kocasinan	3551870	3885046	32	9
+QAR Akıllı Menü Sistemleri	Haciseyfettin Mahallesi Sağlam Sokak No:4 Yıldırım / Bursa	2908192	4018359		9
+Samsun Akın Dil EXCLUSIVE	Özkök ofis binası, Cumhuriyet mahallesi Abdullah gül bulvarı No: 138, Atakum	3626284	4133100	10	9
+Akif Şekerleme Yatılı Bölge	İsmet Paşa Mah. Yeni Hükümet Cad, Onikişubat	3688602	3758867	33	9
+AKIN Dil Eğitim - Kastamonu	Vali Enis Paşa Caddesi 19, Kastamonu	3377625	4137926	10	9
+Ismail Akin Erkek Öğrenci Yurdu	Tevfik Fikret Cd No:53, Kepez	3068257	3691581	4	9
+Bergama Akif Ersezgin Anadolu Lisesi	10. Sokak 4, Bergama	2714903	3909996	10	9
+Mehmet Akif Ersoy Middle School	Atay Cad, 177. Sk. No:1, Altıeylül	2791039	3964322	10	9
+Mehmet Akif Ersoy Middle School	Okul Caddesi, Sinop	3515421	4202835	10	9
+Şehit Öğretmen Şekip Akın İlkokulu	Ulu Cd. No:7, Nilüfer	2897482	4023199	10	9
+Mehmet Akif Ersoy High School	Köroğlu Cd. No:8, Kırıkkale	3350136	3985230	10	9
+Mehmet Akif Ersoy High School	Mimar Sinan Cd. No:15, Palandöken	4126793	3988807	10	9
+Güngören Yeni Akıncılar Spor Kulübü	Soğanlı Cd. 54/A, İstanbul	2886572	4101989	24	9
+Toki Mehmet Akif Ersoy Ortaokulu	Adnan Kahveci Mahallesi Yavuz Sultan Selim Bulvarı, Uludağ Cd. No:2, Beylikdüzü	2862667	4100082	10	9
+Mehmet Akif Ersoy Kültür Evi	Akif Ersoy Cad, No: 119, Merkez, Burdur	3028728	3771504	32	9
+Mehmet Akif Ersoy İlkokulu Müdürlüğü	Turgut Özal Caddesi 12, Ağlasun	3053184	3765034	10	9
+Mehmet Akif Ersoy İlkokulu Müdürlüğü	Turgut Özal Caddesi 12, Ağlasun	3052893	3765151	10	9
+Mehmet Akif Ersoy İlk-Ortaokulu	Hançalar Mahallesi	2939085	3812220		9
+Akıl Küpü Özel Öğretim Kursu	Şht. Polis Şükrü Koçak Cd. No:21, Aksaray	3402570	3836345	10	9
+Ömer Emine Akın Anadolu Lisesi	Kayseri Cd. No:231, Yahyalı	3536405	3812464	10	9
+Mehmet Akif Inan Anadolu Lisesi	3629. Sk. No:10, Yüreğir	3536863	3701983	10	3
+Mehmet Akif Ersoy Primary School	Okul Cad, Sincan	3259844	3996508	10	9
+Alemdag Mehmet Akif Ersoy Ortaokulu	Saray Cd. 42. Sok No:14, Çekmeköy	2924524	4103051	10	9
+Şehit Akif Akçadağ Anadolu Lisesi	66018. Sokak NO:1/A, Onikişubat	3688266	3758111		9
+Hacı Ahmet Akıncı Anadolu Lisesi	Halep cad Büyük Mustafa paşa mah. No:7, Battalgazi	3830572	3834479	10	9
+Ziraat Bankası Akıncılar/Sivas Şubesi	Yukarı Mahallesi Fikret Tekin Caddesi No: 14 / A 58550 Akıncılar Sivas	3834647	4007896	12	9
+Diyadin Mehmet Akif Ersoy Ilkokulu	Atatürk Mah rüya sokak, Diyadin	4367161	3954009	10	9
+Hüseyin Akif Terzioglu Sevkat Yuvasi Vakfi	Dede Musa, Samyeli Sk. Baştürk İş Merkezi No:17 Kat:3 No:41, Çanakkale	2641996	4012247		9
+Mehmet Akif Ersoy İmam Hatip Ortaokulu	Gelibolu Cd. No:31, 34762, Ümraniye	2910361	4101749	10	9
+Özel Dr Mustafa Akın Çocuk Kliniği	Kazım Karabekir Sokak 71, Erdemli	3430505	3660767	6	9
+Mehmet Akif Ersoy Sosyal Bilimler Lisesi	31112. Sokak, Yenişehir	3455443	3679188	10	9
+Mehmet Akif İnan İmam Hatip Ortaokulu	Cumhuriyet Mahallesi 2. Arıkuşu Sokak No:48 PK:, Leylek Cd. 2-1, Küçükçekmece	2877542	4100648	10	9
+Mehmet Akif İnan İmam Hatip Ortaokulu	Kadir Pasa Bul, Onikişubat	3690183	3758952	10	9
+Ziraat Bankası Mehmet Akif/Burdur Şubesi	Burç Mahallesi Atatürk Caddesi No: 17 15200 Burdur	3027901	3771793	12	9
+T.C. Burdur Mehmet Akif Ersoy Üniversitesi	Mehmet Akif Ersoy Üniversitesi Bahçeli Evler Mahallesi 15100, Burdur	3026920	3771602	11	9
+Rustu Akin Mesleki ve Teknik Anadolu Lisesi	Nispetiye Cad. Cengiz Topel Durağı No:136, Beşiktaş	2903996	4108404	10	9
+Burdur Mehmet Akif Ersoy Üniversitesi - MAKÜ	Burdur Mehmet Akif Ersoy Üniversitesi, İstiklal Yerleşkesi	3034504	3769313	11	9
+Akin Madeni Yaglar - Mobil Ticari Subesi	Düz Sk. Pendik Sanayi Sitesi No:10	2923632	4088836		9
+Mehmet Akif Ersoy Gasmek Kurs Merkezi	Nail Bilen Cd. No:11, Şehitkamil	3737123	3707036	10	9
+Mehmet Akif Ersoy Mesleki ve Teknik Anadolu Lisesi	Alan Sk. No:26, Lüleburgaz	2734887	4139950	10	9
+Mehmet Akif Ersoy Anadolu Imam Hatip Lisesi	123. Sk. No :16, Sultangazi	2885451	4110382	10	3
+Burdur Mehmet Akif Ersoy Ünversitesi Diş Hastanesi	Bahçeli evler mahallesi mithat paşa caddesi, Burdur	3027161	3771545	6	9
+FethİYe Mehmet AkİF Ersoy Anadolu İMam HatİP LİSesİ	Atatürk Cd. No:70/D, Fethiye	2911288	3662151	10	9
+Mehmet Akif Ersoy Kız Anadolu İmam Hatip Lisesi	Zümra Sokak No:3, İzmit	2997131	4079608	10	9
+Aksu Aysel Akın-Klaus Wagner Mesleki ve Teknik Anadolu Lisesi	Yeni Dumanlar Mh.156 Sk. Aksu	3090003	3697466	10	9
+Aksu Aysel Akın-Klaus Wagner Mesleki ve Teknik Anadolu Lisesi	Yeni Dumanlar Mh.156 Sk. Aksu	3089769	3697601	10	9
+Mehmet Akif Ersoy Gogus Kalp Ve Damar Cerrahisi Egitim Ve Arastirma Hastanesi	Turgut Özal Bulvari No:11, Küçükçekmece	2877687	4103309	5	9
+Akıltepesi	Dispanser Caddesi 28, Fatsa	3749058	4102740	32	9
+Akin Market	İnönü Caddesi 169, Uzunköprü	2668742	4126682	17	9
+Akıllı Kapak	5018. Sk. No:88, Kepez	3063659	3692219	33	3
+Akinlar Ekmek	Cumhuriyet Cd. No:13, Serik	3105479	3686547	33	9
+Akın Kırtasiye	Süleyman Demirel Bulvarı 95, Bucak	3056335	3745556	33	9
+Wafflecı Akin	Forum Bornova	2721213	3845109	2	9
+Akin Pide	Atatürk Cd. No:103, Pamukkale	2909627	3777807	1	9
+Akif Eczanesi	No:, İnönü Cd. No:10, Biga	2724121	4023095	7	9
+Akın Halı	Yıldırım Cd. No:9, Karesi	2788278	3965001	33	9
+Akin Tekstil	Şehit Süleymanbey Cad No:42, Bandırma	2797222	4035352	33	9
+Akın Bakkaliye	Zübeyde Hanım Blv, Susurluk	2815178	3991442	17	9
+Akit TV	Dereboyu Cd. No:65, Küçükçekmece	2880644	4103680	25	9
+Akin Saatci	459. Sk, Merkezefendi	2908520	3778318	33	3
+Akın Optik	Uğur Mumcu Cd. belediye çarşısı no:1135, Bulancak	3823077	4093839	33	9
+Akın Pen	Kemal Türkler Mahallesi, Uysal Cd. No:8 D:B, Sancaktepe	2921615	4100644	33	9
+Akıs Elektronik	Cengiz Topel Cd. 22/B, Kocasinan	3546953	3872113	33	9
+Akıncıtürk Sitesi	Kütüphane Sk. AKINCITÜRK SİTESİ 7 A NO8/A-B, Yıldırım	2908927	4019021	32	9
+Akın Plywood	225. Cadde 4, Sincan	3256963	3996701	1	9
+Akinci Elektronik	Dr.Remzi Topçam Cd. no:6, Tokat	3655312	4031232	33	9
+Akin Pompa	Orta mahalle Dr.Ata Giritli Cad No 36/A, AKIN POMPA, Çarşamba	3672793	4120120	33	9
+Akın coiffeur unisex	Atatürk Cd. no:29/1, Kemer	3056275	3659805	33	9
+Akınalbella Mersin Şube	5026. Sk. No:1, Akdeniz	3462423	3680629	33	3
+Akıncılar Unlu Mamülleri	İnönü Cd. No:585, Karabağlar	2709276	3839533	33	9
+Akın Humus Tarsus	0801. Sk. No:27, Tarsus	3489454	3691497	1	3
+Ali Akin Sigorta	23009 Sk 11 / A, Edremit	2701959	3959245		3
+Teco Akıllı Petrol	Söke	2740757	3773931	14	3
+Akıncılar unlu mamüller	Gaziler Cd, Demirci	2866056	3905220	33	9
+Akinci Kuyumculuk Mudanya	Mustafa Kemal Paşa Cd. No:7/6, Mudanya	2888379	4037759	33	9
+Akın Pasta Malzemeleri	Ptt yanı Bahçeşehir Esenkent, Çarşı Pazar Avm İçi, Süleyman Demirel, Esenyurt	2867656	4106094	33	9
+Vize Akin Tuhafiye	AKIN TUHAFİYE, Atatürk Cd. No:173, Vize	2776910	4157180	33	9
+Semahat Akıncı Muayenehanesi	Fatih	2893769	4100901	6	3
+Akınlar Otel Tekstili	2 Saraylar Mahallesi Şht.M.Korkut Sokak, Merkezefendi	2908398	3778307		9
+Ali Akin Otomotiv	10643. Sk NO:2, Karatay	3253836	3791679	33	3
+Akifcan Teknik Hırdavat	Odunpazarı	3062698	3973903	33	3
+Havva Akinci Bridal	Cumhuriyet Cd. No:41, Şuhut	3054733	3853365	33	9
+Akin Tobacco Shop	Krizantem Sk, Maltepe	2912931	4092460	33	9
+Mehmet Akif Ilkokulu	Çayırova	2937408	4082759	10	3
+Mehmet Akif İlkokulu	Şht. Atilla Bakşi Sk. Pk:31440, Kırıkhan	3635760	3650099	10	9
+Akıllı Çocuklar Anaokulu	Açıkyüz Sk. No:25, Ümraniye	2914762	4100417	10	9
+Akiner Mimarlik ve Sehircilik	Üsküdar Cd. No:16, 34980, Şile	2961150	4117875		9
+Akıl Küpü Önokul	323. Sk. No:15, Etimesgut	3261573	3997342	10	3
+Akif Yılmaz Tesisleri	Sakarya Bilecik Yolu, Geyve	3030490	4054955	10	9
+Akın İş Merkezi	Turan Güneş Cd. No:767, İzmit	2997556	4079261		9
+Akit Çimento Ltd.Şti.	14. Toptancılar Sokak 7, Sivas	3700135	3973322	33	9
+Mardin Akıncı Ortaokulu	AKINCI KÖYÜ MARDİN/ARTUKLU	4069859	3720903	10	9
+Bolaman Akise Semti	bolaman mahallesi, Fatsa	3759687	4103065		9

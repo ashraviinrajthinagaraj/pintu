@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_32_36 2_31_40 2_28_39 2_27_38 2_27_40 2_30_40 2_30_41 2_29_37 2_29_40 2_43_40 2_25_40 2_28_40 2_35_40 2_27_41 2_38_40 2_38_41 2_40_40 2_28_41 2_27_39 2_31_41 2_31_38 2_36_40 2_26_39 2_30_39 2_32_39 2_33_41 2_42_39 2_33_39 2_29_41 2_39_41 2_29_38 2_28_36 2_34_37 2_40_38 2_39_38 2_36_37 2_32_38 2_36_41 2_34_36 2_41_39 2_35_41 2_42_37 2_26_41 2_34_40 2_28_38 2_39_37 2_38_38 2_32_41 2_27_37 2_31_39 2_30_37 2_30_38 2_41_38 2_35_36 2_37_40 2_37_41 2_33_36 2_35_37 2_41_37 2_41_41 2_42_38 2_37_37 2_28_37 2_39_40 2_33_40 2_40_41 2_27_36 2_29_36 2_32_37 2_31_37 2_31_36 2_35_38 2_30_36 2_36_36 2_40_39 2_29_39 2_39_39 2_34_38 2_38_37 2_38_39 2_35_39 2_40_37 2_36_38 2_43_38 2_32_40 2_33_37 2_34_41 2_34_39 2_36_39 2_37_39 2_43_37 2_37_38 2_44_39 2_44_37 2_33_38 2_42_40 2_37_36 2_38_36 2_40_36 2_35_42 2_41_40 2_43_39 2_42_41
+Avrasya Lokantası	Uğur Mumcu Cd. No:22, Çeşme	2637493	3828740	1	9
+Bogazici Lokantasi	Denizciler Cd. no 1/A, Altındağ	3285916	3993788	1	9
+Kanaat Lokantası	Selmani Pak Cd. No:9, Üsküdar	2901648	4102581	1	9
+Saray Lokantası	Cumhuriyet Cd. No:82, Ortaca	2876445	3683797	1	9
+Tadım Lokantası	Göllüce Cd, Şehitkamil	3743217	3708299	1	9
+Balkan Lokantası	Ankara Cd. 35/A, Fatih	2897476	4101360	1	9
+Mevlana Lokantası	Mevlana Lokantası, Evliya Çelebi Cd. Gülin Apt 839 Sokak, Muratpaşa	3070954	3689877	1	9
+Mevlana Lokantası	41. Sk. No:16, Merkezefendi	2909277	3779345	1	4
+Konak Lokantasi	Şht. Recep Koç Cd. No:43, Adalar	2913074	4087444	1	9
+DOYUM Lokantasi	Türk Telekom arkası, 2300. Sk, Şehzadeler	2742661	3861503	1	9
+Merkez Lokantası	Muratlı Cd. No:17/C, Süleymanpaşa	2751116	4097890	1	9
+Merkez Lokantası	3 304. Sokak, Yenimahalle	3277171	3996784	1	9
+Safahat Lokantası	Özdilek Bursa Geçit Avm Geçit Mah, Mudanya Yolu 6. km, Osmangazi	2894892	4026757	1	9
+Safahat Lokantası	Dörtyol Mh, Afyonkarahisar-Kütahya Yolu	3045404	3879189	1	9
+Safahat Lokantası	Rauf Denktaş Bulvarı No : 30, Bolu	3157051	4073404	1	9
+Sığacık Lokantası	Akkum Caddesi 3, Seferihisar	2678615	3819303	1	9
+Değirmen Lokantası	Gazi Mustafa Kemal Blv. No:14B, Bodrum	2725798	3700509	1	9
+Şehir Lokantası	Cumhuriyet Mahallesi 50.Yıl Caddesi Topay Apartmanı No:28/A zemin kat, Kuşadası	2726473	3785950	1	9
+Beyturan Lokanta	1. Cd, Menderes	2719670	3827558	1	4
+Ege Lokantasi	Bayer Sk. No:6, Burdur	3028985	3772081	1	9
+Dinar Lokantası	Aydın Cd. No:66, Nazilli	2831297	3790824	1	9
+Lale Lokantası	Müze Sk. No:8, Beyoğlu	2894995	4104252	1	9
+Çiçek Lokantası	2176. Sk. 5/45, Çankaya	3279871	3991014	1	4
+Fener Lokantası	Yeşilyurt mahallesi. Feneryolu caddesi. Fener çıkmazı no:18 A/Bakirköy	2883876	4095870	1	9
+Muğla Lokantası	İsmet İnönü Cd. 21 A, Menteşe	2836547	3721755	1	9
+Şadırvan Lokantası	Süleymanpaşa	2752243	4098119	1	4
+Uluşar Lokantası	Başkomutan Cd, Silivri	2824600	4107416	1	9
+Gönlübol Lokantası	Hatip Sokak 4, Çerkezköy	2800174	4128841	1	9
+Deniz Lokantası	Çaydanlık Sk. No:2, Beyoğlu	2896630	4103255	1	9
+Mahkeme Lokantası	Perşembe Pazarı Cd. No:14, Beyoğlu	2897203	4102373	1	9
+Müdavim Lokantası	Uzunhafız Sok. 104 A, Kadıköy	2902951	4099525	1	9
+Kadı Lokantası	Halitağa Cd. No:44, Kadıköy	2903011	4099300	1	9
+Lokanta 1741	Prof. Kazım İsmail Gürkan Cd. No:34, Fatih	2897529	4101059	1	9
+Balıkçı Lokantası	Tayyareci Sami Sk. No:20 D:B, Kadıköy	2902568	4099376	1	9
+Yeni Lokanta	Kumbaracı Yokuşu Sok. No:66/B, Beyoğlu	2897560	4102949	1	9
+Lokanta Lobi	Balyoz Sok. 11/A, Beyoğlu	2897485	4103083	1	9
+Nato Lokantası	Karanlık Fırın Sokak 4, Beyoğlu	2897798	4102457	1	9
+Karaköy Lokantası	Kemankeş Cd. No:57, Beyoğlu	2898023	4102468	1	9
+Durak Lokantası	Atatürk Caddesi 23A, Çaycuma	3215371	4141912	1	9
+Durak Lokantası	Osman Karavin Cd No:6G, Rize	4051852	4102541	1	9
+Mahir Lokantası	Tavukçu Fethi Sok. 28/B, Şişli	2898714	4105295	1	9
+Hüsrev Lokantaları	Yıldız Posta Cd. No:48/1, Beşiktaş	2900967	4106447	1	9
+Akgül Lokanta	İsmet İnönü Cd. No:2, Bozkır	3224718	3718988	1	9
+Çeçen Lokantası	KOSGEB Cd. No:90, Karatay	3253902	3792202	1	9
+Husnuniyet Lokantasi	Konuk Sk. No:13, Odunpazarı	3051678	3977299	1	9
+Tavukçu Lokantası	Alacaatlı Cd, Çankaya	3268520	3986775	1	9
+Çankaya Lokantası	Hoşdere Cd. No:228, Çankaya	3285471	3988486	1	9
+Titiz Lokantası	Tuzla Şifa Mahallesi İnönü Cd, Mormenekşe Sk. No:1	2935398	4082456	1	9
+Calikusu Lokantasi	Taşkın Sk. 29/B, Yenimahalle	3281054	3996548	1	9
+Lefkoşe Lokantası	Atatürk Caddesi 47B, Çubuk	3303230	4023874	1	9
+Bizimkiler Lokantası	Gazi 3. Sk, Çorum	3495546	4055081	1	9
+Semt Lokantası	Adnan Menderes Cd. NO:179/B, Adapazarı	3039009	4076006	1	9
+Konakoğlu lokantası	Niyazi sürmen bulvarı No:60a, Ortahisar	3974935	4099738	1	9
+Liman Lokantası	Osman Karavin Caddesi No:4 D:e, Rize	4051812	4102580	1	9
+Urla Meydan Lokantası	Urla	2676767	3832434	1	4
+Kestanbol Et Lokantası	Işıklar Köyü Dörtyol Mevki Çan Yolu, Çanakkale	2648471	4014427	1	9
+Ege Girit Lokantası	Şht. Ceysu Ceylan Sk. No:96/B, Karabağlar	2710569	3840201	1	9
+Söke Yıldız Lokantası	Konak, Saraçlar Caddesi, Manavlariçi, No:21, Söke	2740439	3775225	1	9
+Lokanta Bahar Edremit	Ş. Tanju Baytekin Sk, Edremit	2702126	3959471	1	9
+Sevince Lokantası ve Meyhanesi	1471. Sk. No:20/A, Konak	2714462	3843948	1	4
+Emin Et Lokantası	Muammer Aksoy Cd. No:32, 17200, Biga	2724317	4022397	1	9
+Dilek Et Lokantası	Ordu Cd. No:8, Nazilli	2832375	3791725	1	9
+Dede 2 Lokantası	Turgut Reis Cd, Ödemiş	2797115	3822787	1	9
+Eray Balik Lokantasi	İstasyon Cd. 41 A, Mudanya	2889510	4037037	1	9
+Sağıroğlu Et Lokantası	Odunluk Caddesi 9/1, Nilüfer	2899689	4020361	1	9
+Uludağ Et Lokantası	Şenlikköy, Florya Sahili, Çekmece İstanbul Cd No:2, Bakırköy	2878578	4097283	1	9
+Heybet Döner Lokantası	Cemalpaşa Cad, Esenyurt	2867230	4105521	1	9
+Heybet Doner Lokantasi	Alkent, Esenyurt	2862020	4106902	1	9
+Heybet Döner Lokantası	Avni Akyol Blv, Başakşehir	2868931	4107225	1	9
+Ova Et Lokantası	E-5 Karayolu Üzeri, Büyükçekmece	2852277	4100933	1	9
+Yılmaz Et Lokantası	İstanbul Cd. No:28, Küçükçekmece	2877190	4099015	1	9
+Bahceli Et Lokantasi	29 Ekim Cd. No:54, Bahçelievler	2881999	4102015	1	9
+Güldiken Et Lokantası	Babaeski	2710232	4135131	1	4
+Saydanlar Kanaat Lokantası	Dumlupınar Cd. No:4 D:1C, Çorlu	2783464	4115526	1	9
+Kübra Et Lokantası	Doğu Sk. No:32/A, Silivri	2837752	4110137	1	9
+Doğa Kır Lokantası	Terkos Yolu Üzeri Tayakadın Piknik Alanı, Arnavutköy	2870059	4123304	1	9
+Marmara Balık Lokantası	Çağla Sok. no:25, Üsküdar	2906541	4100550	1	9
+Sirkeci Lokantası 1912	Rahvancı Sk. No:5, Fatih	2897240	4101558	1	9
+Yanyalı Fehmi Lokantası	Yağlıkçı İsmail Sok. No:1, Kadıköy	2902552	4099075	1	9
+Ayaspaşa Rus Lokantası	İnönü Caddesi 59A, Beyoğlu	2899003	4103660	1	9
+Kavala Balık Lokantası	Fahrettin Kerim Gökay Cd, Kadıköy	2906510	4098290	1	9
+Hacı Abdullah Lokantası	Atıf Yılmaz Cd. No:9/A, Beyoğlu	2898025	4103542	1	9
+Hayata Sarıl Lokantası	İpek Sk. no:21, Beyoğlu	2898295	4103501	1	9
+Şen Balık Lokantası	Derecik Sok No:2, Çengelköy Mahallesi Üsküdar Çengelköy	2905333	4105016	1	9
+Maruf Türbeönü Lokantası	Şht. Nazım Bey Cd. No:13, Karatay	3250462	3787172	1	9
+Aspava 1973 Lokantası	Hacı Bayram Veli Blv. 18/B, Polatlı	3214650	3957669	1	9
+YUNUS EMRE Lokantasi	Rasim Erel Cd. No:27, Ereğli	3404990	3751022	1	9
+Bolu Akın Lokantası	No:, 187. Cd. No:8, Yenimahalle	3276441	3994675	1	4
+Bolu Akın Lokantası	Etlik Garajı No:85, Keçiören	3284736	3996218	1	9
+Marlinda Lokanta & Cafe	Dumlupınar Blv. No:164, Çankaya	3277562	3990908	1	9
+Hamsi Balık Lokantası	Ceyhun Atuf Kansu Cd. No:12, Çankaya	3281654	3990582	1	9
+Hamsi Balık Lokantası	İstanbul Cd. No:120, Akçakoca	3111074	4108844	1	9
+Yeni Tavukçu Lokantası	Gimart awm, 171. Sk. no:2/70, Yenimahalle	3276962	3994640	1	9
+Tarihi Çiçek Lokantası	Necatibey Cd. No:15, Çankaya	3285221	3992490	1	9
+Esat Mutlu Lokantası	Esat Cd. No:125 D:B, Çankaya	3286702	3990637	1	9
+Heyamola Ada Lokantası	Heybeliada mahallesi Rıhtım caddesi 45A Rıhtım caddesi, sahil yolu, Adalar	2910014	4087822	1	9
+Kıraça Balık Lokantası	Cumhuriyet Cd. No:74, Tuzla	2930484	4081503	1	9
+Sarıca Et Lokantası	Cumhuriyet Yavuz Sultan Selim Cad, 120/2. Sk. No:3, Dilovası	2953926	4078194	1	9
+Kök Kardeşler Lokantası	Hacı Alibey Sk. No:6, Beykoz	2909270	4113416	1	9
+Karaçam Et Lokantası	Orta Sk No 1, Geyve	3033650	4064100	1	9
+Merkez Lokantası Kaynaşlı	İstanbul Cad No:3, Kaynaşlı	3131918	4077330	1	9
+Tarihi Muşta Lokantası	Atatürk Bulvarı No:42, 19 Mayıs	3610474	4147034	1	9
+Çulcuoğlu Et Lokantası	Cemil Cahit Güzelbey Caddesi 38, Şehitkamil	3734827	3707550	1	9
+Teke Et Lokantası	Somuncubaba Blv. No:8, Darende	3749096	3855624	1	9
+Ziyade Et Lokantası	Batman	4113710	3790881	1	4
+Öz-En Et Lokantası	Yeni, 22880, Keşan	2669357	4085785	1	9
+Veys_Et & Aksoy Lokantası	Muz Sokak 12, Alanya	3203526	3654211	1	9
+Offal Lokanta Zeytinyaglilar ve Meze	Caher Dudayev Blv No:157/c, Karşıyaka	2709082	3846474	1	9
+Sofra Et Balık Lokantası	Onat Kutlar Sk. No:19 D:D, Aliağa	2697232	3880191	1	9
+Mega Yıldız Aile Lokantası	Cumalı Cd, Karesi	2788922	3964891	1	9
+Yeşilçam Kurufasulye Ve Et Lokantası	GİNZA LAVİNYA, İzmir Cd. No:30 E-338, Beylikdüzü	2865630	4100722	1	9
+Can Baba Balik Lokantasi	Liman sok No:10, Büyükçekmece	2856241	4101444	1	9
+Tarihi Demirci Doner Lokantasi	Halıcılar Cd. No:98/1, Fatih	2894357	4101507	1	9
+Altinkapi Iskender Et Lokantasi	Turgut Özal Millet Cd. No:139 D:B, Fatih	2893250	4101546	1	9
+Derya Deniz Balık Lokantası	Atlas Sk. No:27, Üsküdar	2901608	4102451	1	9
+Dursun Emmi Et Lokantası	Talatpaşa Caddesi 127C, Kağıthane	2900011	4107870	10	9
+Dalyan Balık & Lokantası -Etimesgut	2071. Cadde 2A, Etimesgut	3265064	3994371	1	9
+Usta ve Şef Et Lokantası	Billur Bağları Cd. No:1/B, Melikgazi	3551382	3869370	1	9
+Marina Balık Lokantası Kozyatağı	Can Sokak 2A, Kadıköy	2909272	4096718	1	9
+Tasdelen Karadeniz Et Lokantasi	Habitat Meydan, Sırrı Çelik Blv. 4E, Çekmeköy	2923154	4103054	1	9
+Rizeli Kardeşler Balık Lokantası	19 mayıs cadde, balıkçılar pasajı Adnan Menderes İş Merkezi 54/7, Gölcük	2982301	4071840	1	9
+Akçakoca Dalyan Balık Lokantası	Misafir Sk. No:8 B, Akçakoca	3112333	4108944	1	9
+Şükrü Baba 1 Lokantası	Dr. Devlet Bahçeli Blv. NO: 14, Osmaniye	3624334	3707196	1	9
+Karsu Et ve Balık Lokantası	K.Maraş - Kayseri Yolu, Onikişubat	3679596	3761014	1	9
+Hacı Milcan Et Lokantası	Hoca Ahmet Yesevi Blv. No:7/A, Dulkadiroğlu	3693353	3757086	1	9
+Şükrü Usta Bayram Lokantası	Haliliye	3881077	3715851	1	4
+Inebolu Kristal et Lokantasi	Hacı Numan Cd. No: 2, İnebolu	3376093	4197797	1	9
+Yado Çeşmesi Et Lokantası	Bingöl - Elazığ Yolu 8. Km	4041342	3891636	1	9
+Tarihi Adil Müftüoğlu Uğur Lokantası	Mithatpaşa Cd. No: 159, Balçova	2705027	3839386	1	9
+Volkan Et Mangal Kır Lokantası	Kavaklı Cd. No:63, Kırklareli	2721296	4171753	1	9
+Tarihi Süleymaniye Kurufasülyecisi Beydağı Lokantası	Süleymaniye Camii Karşısı, Prof. Dr. Sıddık Sami Onar Cd. No:23-27, Fatih	2896299	4101562	1	9
+Hacı Ali 2 Et Lokantası	Karadut Sk. No:5, Kadıköy	2903074	4099098	1	9
+Uludag Et Lokantasi Cayyolu Subesi	Alacaatlı Cd. No:3, Çankaya	3268831	3987343	1	9
+Kasap Halil Usta Fırınlı Et Lokantası	22024. Sk. No:9, Şehitkamil	3734911	3708101	1	4
+Gölyazı GÖL GÖREN Et Balık Lokantası ve Pansiyon	Gölyazı Mh. Sahil Yolu Nilüfer	2868335	4016803	1	9
+LokantaLimu	Köybaşı Cd. No:158 D:B, Sarıyer	2906409	4111756	1	9
+Çarşı Lokantası	Eczacılar Sk. No:7, Alanya	3200010	3654442	1	9
+Esnaflar Lokantası	Miralay Şefik Bey Cd, Çanakkale	2641195	4014501	1	9
+Yavuz Lokantasi	yavuz lokantası, Zübeyde Hanım Myd. No:42, Eceabat	2635972	4018337	1	9
+Yavuz Lokantası	4103. Sk. No:1, Menemen	2697442	3858176	1	4
+Meydan Lokantası	Eski Mahkeme Cd, Menemen	2706658	3860853	1	9
+Meydan Lokantası	Lefkoşe Cd. No:76, Nilüfer	2899116	4020284	1	9
+Kanaat Lokantası	Akçay Cd, Gaziemir	2713693	3832513	1	9
+Kanaat Lokantası	Turan Cd. No:4, Karesi	2788035	3964896	1	9
+Kanaat Lokantası	Bolu Cd. No:2, Mudurnu	3121162	4046598	1	9
+Lokanta Yağmur	Kunduracılar Cd. 100.yıl pasajı no:27, Keşan	2663103	4085251	1	9
+Esnaf Lokantası	1145. Sk, Altınordu	3792624	4097184	1	4
+İmren Lokantası	İstiklal Cd. No:50, İnebolu	3375961	4197781	1	9
+Tadım Lokantası	Rüya Sk, Çerkezköy	2800058	4128495	1	9
+Tadım Lokantası	İnönü Cd. No:30, 61300, Akçaabat	3956992	4102227	1	9
+Bereket Lokantası	Aziziye Cd. No:4, Edirne	2655232	4167608	1	9
+Bereket Lokantası	Atatürk Cd. No:2, 10440, Bigadiç	2813203	3939220	1	9
+Lezzet Lokantasi	Arif Şenol Sözer Cd, Alaşehir	2851485	3835075	1	9
+Balkan Lokantası	Valide Camii Sok. No:19 D:1, Fatih	2895163	4100845	1	9
+Balkan Lokantası	No:, Akmaz Çeşme Sk. No:8, Beşiktaş	2900628	4104357	1	9
+Balkan Lokantası	Ulusal Egemenlik Blv. No:68, Tepebaşı	3046248	3978648	1	9
+Seckinler Lokantasi	Cumhuriyet, Atatürk caddesi çalıca, Fethiye	2917458	3664220	1	9
+Bizim Lokanta	911. Sk. No:4, Konak	2713403	3842112	1	4
+Bizim Lokanta	Akasya Acıbadem AVM 1.Bodrum Kat No: 72, Üsküdar	2905458	4100149	1	9
+Bizim Lokanta	Balkan Cd. No:62, Ümraniye	2912669	4102436	1	9
+Bolkepçe Lokantası	Akarca mahallesi Yerguzler caddesi, 893. Sk. No:25, Fethiye	2912069	3665408	1	9
+Kardeşler Lokantası	İstanbul Cd. No:84, Eyüpsultan	2891306	4115952	1	9
+Kardeşler Lokantası	Tansa Sk. No:17, Dinar	3016770	3806745	1	9
+Neşeli Lokanta	PTT Cd. No:17, Finike	3014470	3629811	1	9
+Lokanta Mia	Metin Kasapoğlu Cd. 36/A, Muratpaşa	3072082	3686903	1	9
+Üstat lokantası	Recep Peker Caddesi 12A, Muratpaşa	3071061	3688544	1	9
+Can Lokantası	"Atatürk BLV. 21 Kutlukent, Tekkeköy"	3642891	4122596	1	9
+Kent lokantasi	Gaziemir	2716805	3829736	1	4
+Kent Lokantası	Aksaray	3402964	3836883	1	4
+Güleryüz lokantası	Kurtuluş Cd. No:178, Yıldırım	2908343	4019022	1	9
+Derya Lokantasi	Bedesten Sk. No:27, Çankırı	3361796	4060201	1	9
+Yıldız Lokantası	Atatürk Blv, Alanya	3198932	3654629	1	9
+Yıldız Lokantası	Niyazi Çavuşoğlu Cd, Çayeli	4072426	4108831	1	9
+Ailem Lokantasi	Handan Sk. 16/A, Altıeylül	2788975	3963554	1	9
+KONAK LOKANTASi	Topkapı Cd. No:26, Fatih	2892824	4102029	1	9
+Emek Lokantası	Ürgen Paşa Cd, Bozüyük	3003353	3990606	1	9
+Toros Lokantası	Oğuz Sokak No:9, Burdur	3028397	3771886	1	9
+Dostlar Lokanta	Dostlar Otel, Mersinli Ahmet Cd. No:25, Akdeniz	3463937	3681045	1	9
+Bursa Lokantası	İbrahim Turan Cd. No:13/B, Menderes	2713281	3825090	1	9
+Merkez Lokantası	Hükümet Cd. No:2 D:2A, Seferihisar	2683855	3819555	1	9
+Merkez Lokantası	1913. Sk. No:30, Efeler	2784326	3784938	1	4
+Merkez Lokantası	Cumhuriyet Bulvarı, Aybastı	3739837	4068399	1	9
+Safahat Lokantası	Özdilek Bursa Avm, İstanbul Cd. No.343 D:345, Osmangazi	2906156	4022706	1	9
+Kısmet Lokantası	Çelebi Kaptan Sk. No: 3/A, Bodrum	2739762	3704634	1	9
+Kismet Lokantasi	1140. Sk. No:6, Konak	2715855	3841904	1	4
+Sanayi Lokantası	Bahçeli Evler 1. Sokak 2, Yeşilova	2980208	3745008	1	9
+Dereköy Lokantası	Dereköy Camii, Dereköy 12. Sokak 9, Bodrum	2728569	3704288	1	9
+Çakıltaşı Lokantası	Bodrum	2734087	3713171	1	4
+Nilüfer Lokantasi	Kazım Karabekir Cd. no:24, Bodrum	2739349	3704548	1	9
+Işık Lokantası	Mehmet Akif Cd. No:19, Buca	2714782	3839294	1	9
+Çapa Lokantası	Uğur Mumcu Cd. No:10, Buca	2717287	3838761	1	9
+Şehir Lokantası	Akkanat Sk. No:6 D:3, Burdur	3028366	3771820	1	9
+Şehir Lokantası	Sıralı Sk. No:6, Niğde	3467825	3796970	1	9
+Şehir Lokantası	Dr. Ata Giritli Cad. 28/1, Çarşamba	3672760	4119964	1	9
+Özlem Lokantası	1722. Sk. No 7 / A, Karşıyaka	2711835	3845570	1	4
+Özlem Lokantası	Osmanlı Cd. No:2, Karapürçek	3053729	4064197	1	9
+Bahar Lokantasi	Emirgan Koru Cd. No:6, Sarıyer	2905412	4111457	1	9
+Sezer Lokantası	Yurt Sk. No:8, Kağıthane	2898272	4107092	1	9
+Gözde Lokantası	No:, Aşık Seyrani Cd. No:9, Develi	3549221	3838973	1	9
+Lokanta Mahalle	Mustafa Münir Birsel Sokak 8A, Konak	2713652	3843003	1	9
+Pitane Lokantasi	Hürriyet Meydanı No:26, Dikili	2693467	3893591	1	9
+Sirin Lokantasi	Salih Tozan Cd. No:16, Karesi	2788442	3964730	1	9
+İzmir Lokantası	Camikebir Sk. No:3, Çorum	3495328	4055136	1	9
+Sevim Lokantası	372/25. Sk. no 20/A, Bornova	2720793	3844849	1	4
+Özüm Lokantası	Fatih Cd. No:21, Bornova	2718058	3843872	1	9
+Güleçoğlu Lokantası	5638. Sk. no21/A, Yunusemre	2736183	3861150	1	4
+Sağlık Lokantası	türk ocağı caddesi no.59, Milas	2778025	3731667	1	9
+Birtat Lokantası	Nadir Erin Cd. No:23, Alaşehir	2851483	3835091	1	9
+Birtat Lokantası	Bor Caddesi 8, Niğde	3460909	3793652	1	9
+Vehbi Lokantasi	Doğu Gazi Blv. 15 A, Efeler	2784474	3784996	1	9
+Özen Lokantası	Şht. Komiser Günaydın Sok. No:135, Zeytinburnu	2890424	4098972	1	9
+Bolu Lokantası	Aziziye Cd. no:25/E, Karatay	3250171	3787105	1	9
+Lale Lokantası	Mürüvet Hızlıkol Cd. No:1, Akhisar	2783809	3891812	1	9
+Nur Lokantası	24. Sk. 11/A, Afyonkarahisar	3053824	3875550	1	4
+Paşa Lokantası	Balıkavdan Sk. No:10, Karesi	2788042	3964797	1	9
+Ulus Lokantası	Ulus Meydanı No:4, Ödemiş	2797760	3822851	1	9
+Ekmekçioğlu Lokantası	1. Sk. No:67, Kula	2864547	3854610	1	4
+Pinar Lokantasi	Dumlupınar Cd. No:4, Bayrampaşa	2891442	4103272	1	9
+Sayan Lokantası	Anafartalar Cd. No:92, Altıeylül	2788089	3964335	1	9
+Çağlayan Lokantası	Devlet Karayolu Cd No:72, Ortahisar	3974896	4099738	1	9
+Yörem Lokantası	Kayacan Cd, Simav	2897750	3908947	1	9
+Yörem Lokantası	Barbaros Cd. No:11/A, Altınordu	3787926	4098404	1	9
+Ferah Lokantası	Cumhuriyet Cd, Altıeylül	2792845	3967165	1	9
+Çiçek Lokantası	75. Sokak No 3/A, Karesi	2792548	3967094	1	9
+Güneş Lokantası	Güneş Sokağı 26/A, Ümraniye	2909005	4102633	1	9
+Çerkezoğlu Lokantası	Beşevler Küçük Sanayi Sitesi 12. Sokak 2. Blok Yanı No:2, 1. Nilüfer	2894353	4021017	1	9
+Hayat Lokantası	Etibank Cd. No:42 D:4, Osmangazi	2904930	4020119	1	9
+Karış Lokantası	Ulucami Cd. No:84, Osmangazi	2906114	4018588	1	9
+Engin Lokantası	Yeniyol Tek Sok. 18/C, Osmangazi	2906793	4018386	1	9
+Zengin Lokanta	5. Vatan Sk. No:3, Osmangazi	2900457	4022103	1	9
+Sebat Lokantası	Değirmenbahçe Cd. No:23, Bahçelievler	2881441	4100895	1	9
+Köşebaşi Lokanta	Fevziye Cd No:27, Babaeski	2709629	4142797	1	9
+Cihan Lokantasi	Yakut Sokak 36A, Çorlu	2783347	4115251	1	9
+Rumeli Lokantası	İstanbul Cd. No:25, Bakırköy	2887605	4097860	1	9
+Yüksel Lokantası	Koca Mustafapaşa Cd. No:196, Fatih	2893202	4100402	1	9
+Kazan Lokantası	Değerli Sk No:19/A, Pendik	2923418	4087862	1	9
+Deniz Lokantasi	Akbaba Cd. 6 1/A, Beykoz	2908816	4114841	1	9
+Hira Lokantası	Kadırga Limanı Cd. no.13/B, Fatih	2896566	4100476	1	9
+Massa Lokanta	Nailbey Sok. No:10, Kadıköy	2902825	4098844	1	9
+Yeni Lokanta	Şht. Pamir Cd. 48 Sok, İskenderun	3617118	3658952	1	9
+Ozbolu Lokantasi	Atlas Sk. No:11, Üsküdar	2901680	4102515	1	9
+Hatipoğulları Lokantası	Tuna Cd. No:56, Bayrampaşa	2890629	4104527	1	9
+Sinan Lokantası	Yeni Çarşı Cd. No:80, Cizre	4218909	3732449	1	9
+Ensar Lokantası	Arasta Çarşısı, Kalenderhane Caddesi, Eyüp Sultan Blv No:100, Eyüpsultan	2893330	4104694	1	9
+Feriye Lokantası	Çırağan Cd. No:44, Beşiktaş	2902406	4104736	1	9
+Sarı Lokanta	Hacı Emin Efendi Sok. No:63/B, Şişli	2899419	4105273	1	9
+Muskulpesent Lokantası	Mim Kemal Öke Caddesi 33A, Şişli	2899220	4104819	1	9
+Gülistan Lokantası	Cumhuriyet Cd, Burdur	3028255	3771624	1	9
+Kazımağa Lokantası	Aşık Ömer Sk. 1/A, Meram	3249252	3787022	1	9
+Anadolu lokantası	Yusufağa Sk. No:15, Karatay	3250105	3787079	1	9
+Petek Lokantası	Sanayi 3308 No:5, Isparta	3056520	3778727	1	9
+Trakya Lokantası	Değirmen Sk. No:10, Odunpazarı	3051966	3977451	1	9
+Duru Lokantası	Basın Şehitleri Cd. No:313/B, Odunpazarı	3048916	3977204	1	9
+Yildiz Lokantalari	Alanur Sk. No:5 D:A, Tepebaşı	3052114	3977633	1	9
+Saydam Lokantası	Nevzat İspir Cd. No:18, Ilgın	3191677	3828180	1	9
+Arzu Lokantasi	Atatürk Cd. No:70, Pozantı	3487303	3742453	1	9
+Süslü Lokantası	Atatürk Cd, Sultanhanı	3354885	3824765	1	9
+Faris Lokantası	Yeşilyurt Mh. Abdi İpekçi Cd. No:70518 Sk. Cemil Gözü Yeşil Apt. Altı, Seyhan	3530529	3701225	1	9
+Gül Lokantası	6. Sk. No:8, Sultanbeyli	2929919	4095102	1	4
+Bankalar Lokantası	Abidinpaşa Cd. No:10, Seyhan	3532619	3698637	1	9
+Petnak Lokanta	YEŞİLHİSAR, Kayseri	3510534	3828356	1	9
+Gökyurt Lokantası	2134. Sk. No:2/A, Çankaya	3277163	3991133	1	4
+Şövalye Lokantası	Haymana Yolu 3. Km, Gölbaşı	3279044	3978368	1	9
+Verçenik Lokantası	Haymana Yolu Blv. No:144 D:B, Gölbaşı	3279663	3979600	1	9
+Karagedik Lokantası	Talatpaşa Blv No:7, Çankaya	3285756	3993380	3	9
+Feyzan Lokanta	Menekşe Sk. No:16, Gemlik	2915699	4042994	1	9
+Lalezar Lokantası	Erzincan Cd. No:120/C, Pendik	2926523	4088737	1	9
+Lokanta Çila	İnönü Cd. 87/B, Kadıköy	2909165	4097878	1	9
+Alibaba Lokantası	Trabzon Cad. No:51, Araklı	4005458	4094041	1	9
+Mehtap LOKANTASI	Alparslan Türkeş Blv. no:7/b, Zile	3588791	4030227	1	9
+Acıoğlu Lokantası	BAŞPINAR (ORGANİZE) OSB Mah. O.S.B. 2. Bölge, 83215 Nolu Cad. No: 12, Şehitkamil	3731434	3716587	1	9
+Bahçeli lokanta	Oğuzeli	3751005	3696536	1	4
+Arzun Lokantasi	Fatih Cd, Çaycuma	3209477	4142509	1	9
+Akçay Lokantası	Cumhuriyet Cd. No:9, Ortahisar	3972573	4100653	1	9
+Volkan Lokantasi	Belediye Cd. No:8, Ortahisar	3973183	4100565	1	9
+Zafer Lokantasi	Unutulmaz Cd. No:2, Bayburt	4022784	4026047	1	9
+Devran Lokantası	Yılmaz Cebi Cd. No:16/A, Araklı	4005518	4094056	1	9
+Liman Lokantası	Eski Yağcılar Sk. No:18, Giresun	3838501	4091782	1	9
+Hüsrev Lokantası	Amiral Hasan Sarıoğlu Cd. No:51/A, Çayeli	4073611	4109941	1	9
+Çarkçı Lokantası	Dumlupınar Cd, Hopa	4141952	4139405	1	9
+Hiç Lokanta - Urla	Sanat Sokağı, Zafer Cd. No:52, Urla	2676494	3832219	1	9
+Peçka Kır Lokantası	Yerlisu 96a, Keşan	2673201	4072622	1	9
+Yeniköy Et Lokantası	Uzunköprü	2676885	4134769	1	4
+Gölbaba Et Lokantası	Büyükdöllük Köyü İç Yolu, Edirne	2659517	4175753	1	9
+Balkan Piliç Lokantası	Darüleytam Sk, Edirne	2655285	4167665	1	9
+İnkılap İçkili Lokanta	Belediye Cd. No:32/A, Konyaaltı	3065198	3687403	1	9
+Oksas Kardesler Lokantasi	90. Sk. No:4, Fethiye	2911166	3662142	1	4
+Çorbacı Şafak Lokantası	Narenciye Sk, Kumluca	3028560	3636546	1	9
+Sabah Et Lokantası	Gazi Mustafa Kemal Blv. No:306, Yenişehir	3459437	3678316	1	9
+Efsus Et Lokantası	Çakmak Cad. Buğdaycı İş Merkezi No:27, D:b, Akdeniz	3463150	3680345	1	9
+Birtat Et Lokantası	İsmet İnönü Blv. 272/B, Akdeniz	3463259	3680147	1	9
+Ana Oğul Lokantası	4009. Sk. 22a, Bodrum	2725940	3700603	1	4
+Gaziantep Et Lokantası	Bülen ecevit Caddesi No:16, Söke	2740369	3775178	1	9
+Altın Kardeşler Lokantası	Kısıkköy, Hasan Tahsin Cd, Menderes	2719484	3827816	1	9
+Başçeşme Merkez Lokantası	Kurtuluş Cd. No:36/A, Malkara	2690541	4089288	1	9
+Kardeşler Balık Lokantası	Millet Cd. No:35 D:G, Çan	2705252	4002889	1	9
+Balmumu Dükkan Lokanta	Kültür Mah, 1388. Sk. No: 5 D:C, Konak	2714161	3843280	1	9
+Kosova Et Lokantası	Garaj Cd No:19, Salihli	2814173	3848821	1	9
+Sami Aşkı Lokantası	Bayram Sk. No 33, Biga	2724175	4022473	1	9
+Ahmet Usta Lokantası	Denizli Bulvarı 56, Efeler	2785182	3784035	1	9
+PAŞA Et Lokantası	Unnamed Road, Efeler	2776827	3785398	1	9
+Tarihi Sarioglu Lokantasi	Aydın Muğla Yolu No:9, Efeler	2783857	3781688	1	9
+Borsa Et Lokantasi	Tenekeciler Sk. No:12, Turgutlu	2770905	3849987	1	9
+Omur Balik Lokantasi	900. Sk. No:20, Konak	2713261	3842189	1	4
+Okyanus Lokanta&Çorba	Atatürk BulvarıNo:31, Menteşe	2835728	3721049	1	9
+Bahar Lokantası ivrindi	m, Zübeyde Hanım Cd. No:2/a, İvrindi	2748440	3958144	1	9
+Alançeşme Kartal Lokantası	Yunus Emre Cd. No:116, Kula	2864457	3854375	1	9
+Buhara Aile Lokantası	Mahallesi, Mekik Sk. No:6, Karesi	2788243	3964648	1	9
+Kurucu Nevzat Lokanta	Zahire İçi Sk, Karesi	2788630	3965371	1	9
+Filiz Aile Lokantası	Ekin Sk, Karesi	2788720	3965504	1	9
+Mavi Köşe Lokantası	Mustafakemalpaşa	2840785	4003773	1	4
+Mavi Kose Lokantası	Bayramyeri Emlak, 358. Sokak 7, Merkezefendi	2908407	3778422	1	9
+Kaburga Et Lokantası	Bey Sk. No:21, Nilüfer	2893365	4027073	1	9
+Uysal Et Lokantası	Menekşe Sk. 3-1, Nilüfer	2893859	4024511	1	9
+Serinoğulları Et Lokantası	Gülpare Sk. no:34/2, Süleymanpaşa	2755319	4098132	1	9
+Arabul Et Lokantası	Bartın Sokak No:6, Süleymanpaşa	2748611	4098312	1	9
+Uludag Et Lokantasi	Kırlangıç Sk 12/B, Çankaya	3286650	3989572	1	9
+Kevser Et Lokantası	Tavukçuyolu Cd No:273, Ümraniye	2915291	4100326	1	9
+Çoruh Et Lokantası	İstiklal Cd. No:59 D:B, Avcılar	2870700	4100003	1	9
+Aşikar İstanbul Lokantası	Alemdağ Cd 164 A, Ümraniye	2909786	4102552	1	9
+Konya Mevlana Lokantası	Florya Cd. No:1, Bakırköy	2879383	4098129	1	9
+Kars Iğdır Lokantası	Talatpaşa Cd No:16, Bahçelievler	2886706	4099976	1	9
+Doyum mutfak lokantası	Dr. Tevfik Sağlam Cd No:17, Bakırköy	2886806	4099315	1	9
+Alzide Et Lokantası	Bosna Cd. No:24, Bağcılar	2883097	4105686	1	9
+Avcı Et Lokantası	Hamitabat köyü, Lüleburgaz	2728259	4150689	1	9
+Kirvem Et Lokantası	Namık Kemal Cd. 18/A, Bağcılar	2885046	4104407	1	9
+Köprübaşı Et Lokantası	Çağlayan Cd. No:15, Terme	3697289	4120799	1	9
+Ünal Et Lokantası	1 ORGANİZE SANAYİ BÖLGESİ BAŞPINAR GAZİANTEP, Şehitkamil	3729410	3714792	1	9
+Bolu Lezzet Lokantası	Konuk Sk. No:18, Odunpazarı	3051643	3977294	1	9
+Kasapoğlu Et Lokantası	Silivri	2808423	4107779	1	4
+Garden Et Lokantası	E-5 Üzeri, Silivri	2830167	4106853	1	9
+Barış Et lokantası	Celal Bayar Caddesi 11A, Silivri	2837632	4110121	1	9
+Fatih Damak Lokantası	1. İkitelli Cad. Simpaş İş Modern H/17-B, Başakşehir	2879479	4107120	1	9
+Uğrak Et Lokantası	Büyükçavuşlu Yolu, Silivri	2805128	4126702	1	9
+Çağla Et Lokantası	Hamam Sk. No:11, Bakırköy	2887546	4097889	1	9
+Güngör Et Lokantısı	Sahil Sk. No:16/1, Büyükçekmece	2859859	4100144	1	9
+Emirhan Et Lokantası	Kızılelma Cd. 17/A, Fatih	2893864	4101118	1	9
+Fatih esnaflar lokantası	Özel Sos, Fatih Caddesi No:31, Zorno Bulvarı	2894792	4102138	1	9
+Koroglu Et Lokantasi	Akşemsettin Cd. 4/A, Fatih	2894281	4102113	1	9
+Dostlar Et Lokantasi	Vakıfbank Yanı, Somuncubaba Blv, Darende	3749064	3855612	1	9
+Taksim9 Lokanta & Bar	Sıraselviler Cd. No:7 Kat:9, Beyoğlu	2898520	4103640	1	9
+Karadeniz Et Lokantası	Öncü Sk. No:7, Sincan	3258204	3996363	1	9
+Balkan Lokantası Taksim	Katip mustafa çelebi mh istiklal cd, Büyük Parmakkapı Sk. no : 9/1, Beyoğlu	2898225	4103509	1	9
+Saray Et Lokantası	Meclis Mh. Eski Ankara Cd. Pk:34785 Sancaktepe/istanbul	2921210	4100948	1	9
+Lokanta Safderun Feshane	Yavedut Caddesi, Eyüpsultan	2893738	4104391	1	9
+Küçük Saray Lokantası	Lokmacı İbrahim Sk, Eyüpsultan	2893270	4104723	1	9
+Şen Kardeşler Lokantası	Sadabad Cd. No:42, Kağıthane	2897313	4108110	1	9
+Lezzet Et Lokantası	Kemal Atatürk Cd 9/A, Kağıthane	2899866	4109161	1	9
+Tadim Aile Lokantası	Cumhuriyet Cd, Gölhisar	2950897	3714538	1	9
+Guven Et Lokantasi	Talatpaşa Cd. No:9, Kağıthane	2900707	4107966	3	9
+Set Balık Lokantası	Mısır Cd. No:8, Sarıyer	2904658	4114834	1	9
+Altıntabak Lokanta ve Köfte	2555. Sokak 3A, Pamukkale	2908876	3775448	1	9
+Kabakcı Ali Lokantası	Müneccim Başı Sokak 16, Selçuklu	3248603	3787394	1	9
+Hafizoglu Et Lokantasi	10693. Sk. No:17 D:17, Karatay	3253389	3792858	1	4
+Nazar Et Lokantasi	Alemdağ Cd 702 C, Ümraniye	2914752	4101598	1	9
+Üç Kardeşler Lokantası	Ertuğrulgazi Cd. A D:no.27, Tepebaşı	3047191	3977557	1	9
+Şelale Park Lokantasi	Anlar Sk. No:11, Selçuklu	3252209	3801297	1	9
+Taşmekan Et Lokantası	HİSARCIK ERCİYES MAH.ERCİYES BULV.NO:700 Hisarcik, Melikgazi	3551257	3862264	1	9
+Sümela Et Lokantası	Hoşdere Cd. No: 56/B, Çankaya	3284882	3989851	1	9
+Çalıbey et lokantası	Kocasinan	3519871	3885376	1	4
+Tecikler ET Lokantası	Küme evler, Kocasinan	3520905	3882384	1	9
+Söğütaltı Et Lokantası	10.cad No:4, Melikgazi	3536717	3873568	1	9
+Abakay Ocakbaşı Lokantası	Atatürk Blv, Kocasinan	3547974	3872626	1	9
+Mutlu Kayalar Lokantasi	16 Lale Apt 15 Akay Cad, Bakanlıklar, Çankaya	3285746	3991343	1	9
+Ulus Çiçek Lokantası	Hacı Bayram Mh, Çankırı Cd. D:56/B, Altındağ	3285602	3994801	1	9
+Kocaman Kardesler Lokantasi	Atmaca Sk. No:4, Altındağ	3285965	3995277	1	9
+Tarihi Mutfak Lokantası	Mithatpaşa Cd. No:64 D:B, Çankaya	3285956	3991883	1	9
+Site 2 Lokantası	Karacakaya Cd. No:161 D:C, Altındağ	3290926	3995505	1	9
+Eda Et Lokantası	Kartalcık Sk. No:58, Altındağ	3289922	3995749	1	9
+Burak Et Lokantası	Taşdelen Cd. No:30, Altındağ	3289682	3996070	1	9
+Dört Mevsim Lokantası	Fevzi Çakmak Cd. No:8, Orhangazi	2930622	4048374	1	9
+Erzincan Et Lokantası	Çırçır Cd. No:3, Kartal	2918476	4088935	1	9
+Şehir Lokantası İnegöl	Atatürk Blv. No:3, İnegöl	2950962	4007966	1	9
+Şanlı Urfalım Lokantası	Hamamönü Sk. No:12, Altındağ	3286563	3993334	1	9
+Karadeniz Balık Lokantası	Bağdat Cad. No:177 D:I, Maltepe	2911200	4094496	1	9
+Tarihi Şen Lokantası	Vukela Cd. No:10, Kadıköy	2909433	4095509	1	9
+Seda Lokanta Restaurant	Ertaç Sk. 20 a, Ataşehir	2911173	4096618	1	9
+Konak Aile Lokantası	Beşçeşmeler Sk. No:14, Maltepe	2912902	4092187	3	9
+Hamsilos Balık Lokantası	Bulgurlu Cd. No:120 D:1B, Üsküdar	2907742	4101686	1	9
+Gözde Et Lokantası	Aşıroğlu Cd. No:71, Darıca	2937299	4078811	1	9
+Has Degirmencioglu Lokantasi	Beypazarı	3192006	4016852	1	4
+İpek Yolu Lokantası	Ankara Nallıhan Yolu	3134969	4018632	1	9
+Onur Et Lokantası	Cumhuriyet Meydanı 26, Akyurt	3308690	4013073	1	9
+Reis Balık Lokantası	Liman Yolu Cad No:15, Kandıra	3022623	4116854	1	9
+Huzur Esnaf Lokantası	Turan Güneş Cd. No:224 D:3A, İzmit	2994881	4077123	1	9
+Kibar kardeşler lokantası	1268. Sk. No:5, Adapazarı	3042176	4079619	1	4
+Sakarya 79 Lokantası	Cross it, Çark Cd. No:1, Adapazarı	3040029	4077811	1	9
+Değirmen Kır Lokantası	Düzce Organize Sanayi, 1. Bölge Sokak	3112916	4079003	1	9
+Bolu Kardeşler Lokantası	Bahadır Yalçın Cd. No:3, Akçakoca	3112232	4108875	1	9
+Coşkun Et Lokantası	İstanbul Samsun Yolu No:11060, Kargı	3445049	4107564	1	9
+Saymın Et Lokantası	31. Sk No:30-A, Antakya	3616857	3625175	1	4
+Ulutan Et Lokantası	İstiklal Cd. No:123, İlkadım	3633714	4128316	1	9
+Mangal Et Lokantası	Fevzi Paşa Caddesi 24/a, Onikişubat	3662373	3788658	1	9
+Neyzen Et Lokantası	Fevzi Çakmak Bulvarı, Kalyon Kavşağı, No:67/A, Şehitkamil	3735684	3707354	1	9
+Kilim Et Lokantası	Çankaya No:118 D:118, Karaköprü	3879764	3721333	1	9
+Zertaslar Et Lokantasi	Km, Harput Yolu No:4, Elazığ	3925467	3869891	1	9
+Zülfüoğlu Et Lokantası	İzzet Paşa Cd. 4 A D:4 A, Elazığ	3922437	3867476	1	9
+Şoray Balık Lokantası	yalıköy bulancak, Giresun	3830227	4093488	1	9
+Boyabat Merkez Lokantası	Boyabat Sinop Yolu No:2 D:10	3476768	4146828	1	9
+İpekyolu Et Lokantası	Gümüştay market karşısı, Diyarbakır Cd, Silvan	4100938	3814466	1	9

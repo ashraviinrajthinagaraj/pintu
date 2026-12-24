@@ -1,0 +1,401 @@
+#3_39_79 3_39_80 3_40_80 3_40_79 3_38_80 3_39_82 3_38_81 3_39_81 3_41_81 3_42_82 3_40_81 3_38_82 3_38_84 3_36_87 3_35_88 3_38_83 3_37_84 3_38_85 3_44_82 3_37_89 3_38_89 3_33_89 3_35_86 3_39_85 3_39_84 3_39_83 3_41_82 3_36_88 3_43_84 3_41_83 3_32_90 3_40_84 3_41_84 3_42_84 3_42_83 3_43_83 3_45_82 3_43_82 3_42_85 3_36_89 3_40_82 3_44_83 3_45_83 3_31_89 3_45_84 3_44_84 3_40_85 3_41_85 3_40_83 3_43_85 3_36_85 3_36_90 3_34_89 3_38_86 3_37_85 3_31_90 3_34_86 3_37_87 3_39_86 3_33_87 3_34_90 3_37_88 3_36_86 3_35_89 3_38_88 3_34_87 3_35_87 3_32_88 3_34_88 3_32_89 3_33_88 3_37_90 3_33_90 3_35_90 3_41_86
+Salas 23	Velje brdo bb, Podgorica	1923200	4248780	1	9
+Salon Boldy	Pilanska bb, Banja Luka	1720741	4478438		9
+Villa Salvia Mostar	Karlo Afan De Rivera 1, Mostar	1780895	4333713	4	9
+Hotel Salis	Soli 4, Tuzla	1864481	4453294	4	9
+Castle Svadbeni salon	Vrapčići bb, M-17, Mostar	1785162	4337766		9
+Svadbeni salon La Viva	Trn, Zavoznik, Siroki Brijeg	1755922	4337214		9
+Svečani salon Sofija	Knez Mihajlova 47, Opština Kotor Varoš	1736642	4462255	4	9
+Marić-svadbeni salon	Donje Ravne bb, Zepce	1801045	4442442		9
+Svecani Salon Torlakovic	Industrijska zona, Ugljevik	1898498	4468944		9
+Svečani salon Evropa	Svetog Save bb, Prnjavor	1766294	4486839	33	9
+Backstage Hair and Beauty Saloon	Беличица 17, Гостивар	2091463	4179766	33	9
+Cibus Frizerski Salon Ljepote Sarajevo	Ćumurija 1, Sarajevo	1842598	4385746	33	9
+Duo Hair Style Concept Salon ljepote	Bulevar Meše Selimovića 35, Sarajevo	1837587	4385017	33	9
+Beauty Salon Talijan (Kozmetički Salon - Salon Ljepote)	Braće Mažar i Mjake Marije 35, Banja Luka	1718429	4476863		9
+Salon Prive	Ulica 21. Novembra, Tivat	1869772	4242917		9
+Hairshop Salon	hairshop salon, 11 Октомври 23/2-1, Скопје	2143509	4199111	33	9
+Bar Saloon	Bul Kliment Ohridski, Скопје	2142528	4199370		9
+Optika Salihbegović	Sime Milutinovića Sarajlije 12, Sarajevo	1842675	4385814	33	9
+Semberski Salaš	Pavlovića put, Bijeljina	1927783	4478619	1	9
+Svadbeni Salon Olimpik	Čaušlije bb, Općina Bugojno	1744684	4408110	1	9
+Sapica Grooming Salon	Ulica Marije Dimić 7a, Banja Luka	1719809	4478946	33	9
+Frizerski salon Loreal	Dr. Abdulaziza Aska Borića 15, Zenica	1790481	4420580	33	9
+Svečana sala PUPIN	Pločnik bb, Doboj	1805650	4475711	1	9
+Frizerski Salon Joy	Marka Marulića 7 (od zgrade UNIPROMET, Marka Marulića, Sarajevo	1838302	4385591	33	9
+Svečani salon Šumice	Donja, Bijeljina	1916214	4476801	1	9
+Stars M Hair Salon	Njegoševa 57, Bijeljina	1921828	4475918	33	9
+Frizerski Salon ML	Dzemala Bijedica St 33, Sarajevo	1836991	4385039	33	9
+Svadbeni salon "AURORA"	Draže Mihailovića bb, Istočno Novo Sarajevo	1836341	4383054	2	9
+Restoran Edi Svadbeni Salon	Safeta Zajke 241, Sarajevo	1831117	4386948	1	9
+Dajmond Grand "Svadbeni Salon"	Rovine, Bosanska Gradiska	1729652	4507680		9
+Gastro centar Banket Sala	Plazulje bb, Brcko	1875905	4490422	1	9
+Aladzovi l Salon za mebel	Industriska zona Vasilevo\n, Strumica	2263719	4147396	33	9
+Frizerski Salon Studio Magic by Aida	Dr. Fetaha Bećirbegovića, Sarajevo	1837184	4385284	33	9
+The Saloon	Shëtitorja Taulantia 2, Durrës	1944125	4131062		9
+Salčinović	Mehmedalije Tarabara 8, Zenica	1790740	4420027	1	9
+Green Salad	Qendra Tregtare Albi Mall Prishtinë	2115245	4263259		9
+Salla Europark	Gjyrakovc - Klinë, Komuna e Klinës / Opština Klina	2054081	4266109		9
+Salt Bistro	Fushë Kosovë, Shefki Kuleta, Kosovo Polje 10000, Dardania	2109875	4264027	1	9
+Frizerski Salon Lejla	Улица Даме Груев 32, Охрид	2080201	4111587	33	9
+Berberski Salon 'BIS'	Dabnichki Zavoj 125, Прилеп	2155661	4135627	33	9
+Hair Salon Popeye	Blvd. Partizanski Odredi 151/1-17, Скопје	2137077	4200724	33	9
+Bube In Hair Salon	Aminta Treti Broj 59 MK, Скопје	2142192	4199714	33	9
+Elio Beauty Salon	Rruga Muhamet Deliu 2, Tiranë	1985702	4134636	33	9
+Svadbeni salon Havana	Blagaj bb, Mostar	1786655	4326916		9
+Salon ljepote Nela	Fra Didaka Buntića 18, Posušje	1733814	4346885	33	9
+Frizerski Salon Almy	1 mart 31, Usora	1795970	4465458	33	9
+Svadbeni Salon Dzungla	Nikole Pašića bb, Doboj	1809156	4472894		9
+Kozmetički Salon Kleopatra	Shoping Centar "Etna" ul. Branilaca kule grada bb, Gračanica	1830580	4469690	33	9
+Frizerski salon " Merkica "	Ulica 1. Tuzlanske brigade 26	1871241	4453180	33	9
+Frizerski Salon Sandra	IV A2, Naselje Luke, Visoko	1817643	4399604	33	9
+Frizerski salon Majda	Branilaca Bosne 15, Visoko	1817906	4399189	33	9
+Hollywood Svadbeni salon	Podlugovi b.b, Sarajevo	1824702	4397447		9
+Svecani salon Monaco	Ulica Stefana Dečanskog 245, Bijeljina	1918532	4476130	33	9
+Frizerski salon Milan	Majora Dragutina Gavrilovića 41, Bijeljina	1921214	4475736	33	9
+Salon Vjencanica Hills	Otoka, Džemala Bijedića 25/E Sarajevo	1836918	4384986	33	9
+Frizerski Salon E&R	Azize Šaćirbegović 44, Sarajevo	1837996	4384864	33	9
+Frizerski salon Harisa	Ćoralići BB, Cazin	1588724	4498299	33	9
+Frizerski salon OM	Prvomajska 5, Prijedor	1672237	4498241	33	9
+Svecani Salon Agape	Handici bb, Foča	1877798	4351803		9
+Svečani salon Krin	Omladinska 20a, Laktaši	1728945	4488262		9
+“LUG” Svadbeni Salon	Donji Štrpci bb, Prnjavor	1774784	4488905		9
+Salus Spitali Italian Tirana	TR-DR, Rruga Vidhe Gjata 16, Mëzez-Kashar, Autostrada, Tiranë	1976199	4134471	5	9
+Bam Bam Grooming Salon	Zagrebska 28B, Скопје	2141177	4199226	33	9
+Restaurant Arxhendi Salle Dasmash	Komuna e Ferizajt / Opština Uroševac	2109858	4239789	1	3
+Svadbeni Salon Nas Dom	Industrijska bb, Bijelo Polje	1970633	4308672	1	9
+Western Saloon Tattoo Studio	Aleja Svetog Save 17, Banja Luka	1720077	4477415		9
+Salon namještaja Domea - Zenica	1. sprat bb, Zenica	1790706	4419953	33	9
+Miracle V Hair and Beauty Salon	Žrtava Fašizma, Budva	1883846	4229294	33	9
+Svadbeni salon OAZA - Banja Luka	Bukvaluk 82, Banja Luka	1714871	4475951	1	9
+Muzej i Sahat Kula Salema Sehovica	Vukeljići, br 33, Općina Fojnica	1789218	4402005	21	9
+Arena Motors Auto Salon Sarajevo	Ive Andrića 6, Istočno Novo Sarajevo	1836464	4382792	33	9
+Svadbeni salon & caffe bar Bakus	Avde Ćuka, Gradiska	1724055	4513686	2	9
+Restoran i svadbeni salon “Taxi-Bar”	Brestovčina, Gradiška	1728226	4511954	1	9
+Restaurant Kripë Dhe Piper (salt and pepper)	Rr. Sami Frashëri 44, Tiranë	1981493	4131667	1	9
+Sarajevo Waves apartments for sale, Compact Invest	Barska 59-I, Ilidža	1829745	4383818	32	9
+sallon albi	Shetitorja Kongresi i Lushnjes	1970747	4093728		9
+Salon Vina	50 Njegoševa, Podgorica	1926273	4244317		9
+Salakovski Ezera	Црн Врв	2136514	4175764		3
+Illyrian Saloon	Rruga Perlat Rexhepi, Tiranë	1981819	4131824		9
+Salon 2A	TC Sjenjak 15. maja Tuzla Bosna i Hercegovina	1869713	4453351	33	9
+Boutique Hotel Salina	Ulica Turizma bb Rruga turizmi pn, Ulcinj	1923921	4191770	4	9
+Salon ljepote Altabella	Hotel Montenegro, Becici bb, Budva	1887668	4228528	33	9
+Frizerski Salon Sfinga	br: 8 21.Novembra, Tivat	1870026	4242920	33	9
+Name Boden-Saliu	ul, Sedek Kostoski br.28, Гостивар	2091103	4180206	33	9
+V-Hair Salon	Rruga Qemal Stafa, Tiranë	1981952	4133302	33	9
+Frizerski salon 'Dani'	osogovska b.b\n\n, Orizari	2245185	4192043	33	9
+Salku Serviced Rooms	Rruga Bardhok Biba 56, Tiranë	1981876	4133221	4	9
+Svadbeni Salon Afrodita	Sretnice bb, Mostar	1774068	4327848	1	9
+Frizerski salon Martina	Trg Gojka Šuška 2c, Široki Brijeg	1759421	4338322	33	9
+Trend Frizerski Salon	Mula Mustafe Bašeskije 7, Sarajevo	1842355	4385937	33	9
+Frizerski salon Jovana	Petra Petrovića Njegoša 17, Prijedor	1671397	4497944	33	9
+Frizerski Salon Sanela	Frizerski Salon Sanela, Prijedorska 91, Sanski Most	1665556	4476770	33	9
+Svadbeni salon ''Speed''	Rekavice bb, Banja Luka	1714101	4470147		9
+Svadbeni Salon Beged	Kakanj karaulsko polje	1809315	4412764	1	9
+Frizerski Salon Glamour	Trg Zlatnih Ljiljana, Cazin	1593977	4496513	33	9
+Kozmetički Salon Kleopatra	Shoping Centar "Etna" ul. Branilaca kule grada bb, Gračanica	1830836	4468697	33	9
+Salon Ljepote Mirc	Ul. 21. Srebreničke brigade, Srebrenik	1849151	4470653	33	9
+AD Frizerski salon	Avenija stupine B8, Tuzla	1869300	4452929	33	9
+Salon Ljepote Merima	24. juna 5, Vogošća	1835491	4390013	33	9
+Frizerski salon RAZA	Ul 25. Novembar blok br 3, Živinice	1865309	4445151	33	9
+Svadbeni salon GRAND	Bijeljina	1916437	4476826		3
+Svecani salon Monaco	Ulica Stefana Dečanskog 245, Bijeljina	1918012	4476382	33	9
+Frizerski Salon Stella	Filipa Višnjića 83, Bijeljina	1920986	4475397	33	9
+Restoran "Salihovića HAN"	Binježevo bb, Hadžići, Sarajevo	1823332	4384698	4	9
+Restoran "Salihovića HAN"	Binježevo bb, Hadžići, Sarajevo	1822044	4385116	4	9
+Feniks Frizerski Salon	Emira Bogunića Čarlija 51, Ilidža	1830520	4383162	33	9
+Frizersko Kozmeticki Salon Elle	27 Piperska, Podgorica	1926405	4245612	33	9
+Dukley Gardens Sales Office	Zavala Peninsula, Dukley Gardens, Budva	1885856	4228098	32	9
+Beauty Salon Nefertiti K	Marko Cepenkov 50, Скопје	2143779	4198367	33	9
+Hotel Nafron, Sallon Dasmor	Rr. Dardania (ish Jaglinica) 25, Komuna e Prizrenit / Opština Prizren / Prizren Belediyesi	2071675	4224829	4	9
+Salon ljepote Diamond Touch	Ulica Hamdije Kreševljakovića 61, Sarajevo	1842605	4385629	33	9
+EM Style Frizerski Salon	Bentbaša 3, Sarajevo	1843495	4385937	33	9
+Kozmeticki Salon Glow Spa	Braće Pantića 9, Banja Luka	1718663	4477135	33	9
+Restoran i Svadbeni salon Memix	Vrbanja bb, Bugojno	1745126	4404278	1	9
+Frizerski salon Zlatni ljiljan	126. ilijaške brigade	1826652	4396133	33	9
+Frizerski salon Retro studio	Humska 630c, Sarajevo	1838135	4386300	33	9
+AUTO SALON Talovic Company	Plane, Tuzla	1859528	4452094	33	9
+Svečani salon Imperial, Podromanija, Sokolac	Podromanija bb, Sokolac	1877360	4391636	1	9
+Beauty centar & frizerski saloni DENI	Bihackih branilaca 17	1587696	4481457	33	9
+Likoven Salon	Alekso Demnievski Bauman, Велес	2177856	4171818	21	9
+Grand Salon	Rruga Abdi Toptani, ndertesa 2-kateshe, kati i dyte, perball Hotel, Tirana	1982150	4132738		9
+Grace Beauty Salon	Rruga Antipatrea, Tiranë	1981149	4130641	33	9
+Auto Salon Kramar	Hrašljani 5, Ljubuški	1758167	4319965	33	9
+Frizerski Salon Maja	Uskočka, Prijedor	1670711	4497605	33	9
+Frizerski salon Diva	Mramorska bb, Općina Breza	1825860	4399044	33	9
+V-Hair Salon	Rruga Qemal Stafa, Tiranë	1982357	4133073	33	9
+Million frizerski salon	Ul. Kralja Petra I Oslobodioca br.55, Trebinje	1834497	4271210	33	9
+Frizerski Salon M-Art	Mula Mustafe Bašeskije 25, Sarajevo	1842660	4385997	33	9
+Frizerski Salon Kristina	Kralja Petra Krešimira IV, Općina Vitez	1779183	4414894	33	9
+Masažni Salon Balans	Kralja Petra I Karađorđevića 68, Banja Luka	1719040	4477145	33	9
+Svadbeni salon Maja	b.b, Općina Travnik	1772382	4420247	33	3
+Frizerski salon SAMRA	Dzemala Bijedica St 42, Sarajevo	1837308	4385091	33	9
+Frizerski Salon Dijana	Gavrila Principa 69, Bijeljina	1921213	4475567	33	9
+Grande Intermezzo Salon	203. brigade 32, Doboj jug	1805395	4469777		9
+Gimnastički klub Salto	Slavinovići 6A, Tuzla	1871441	4453106	24	9
+Svadbeni SALON "kovač"	GORNJA JOŠANICA I 7, Vogošća	1834575	4390807		9
+Kozmeticki salon Jelena	76300, Srpske dobrovoljačke garde 39, Bijeljina	1922601	4476157	33	9
+Frizerski Salon Rekord	71000, Trg heroja 8, Sarajevo	1838398	4384897	33	9
+Salon Vjencanica Dreams	Generala Mehmeda Alagića 18, Sarajevo	1836300	4384885	33	9
+Frizerski Salon Freestyle	Tržni centar, Zuhdije Žalića bb, Općina Velika Kladuša	1580618	4518048	33	9
+Hair & Beauty Salon Fantasy	157 Jadranska magistrala, Herceg Novi	1865635	4245535	33	9
+Shkolla Sali Halili Rrajce	Në qendër të fshatit Rrajcë, Prrenjas	2054783	4107160	10	9
+Image - Frizersko - Kozmetički salon	Zelenih beretki 16, Sarajevo	1842537	4385799	33	9
+Svadbeni salon Fil-Mar	Rade Radića bb, Banja Luka	1725461	4475402	1	9
+Frizersko Kozmeticki Salon Exclusiv	Karađorđeva 53, Doboj	1809129	4473304	33	9
+Salon Vjencanica Lovely Bride	Stupine A2, Nova zgrada do B3, Tuzla	1868826	4453070	33	9
+Svadbeni salon DeLuxe Robinzon	Lukavac, jezero Modrac	1850134	4450705	33	9
+Hair and Beauty Salon Fiore	Neznanih junaka 25, Bijeljina	1920908	4475614	33	9
+Beauty Salon Madam Me	Omladinskih radnih brigada br 1, Sarajevo	1834760	4383004	33	9
+Beauty First Salon & Spa	71000, Stupska 1D, Ilidža	1832560	4384121	33	9
+Svecana sala "Bob-exclusive"	Miljevici BB, Sarajevo	1840796	4384209		9
+Svadbeni Saloni Tesla i Dvor	76100, Braće Ćuskića 31, Brčko	1881186	4486460	3	9
+Gomisteri Tani - Konvergjencë - Drejtim/Saldim Disqesh	Bulevardi Bajram Curri, Nr 280, Tirana	1983414	4132999	28	9
+SallonBellaSposa	Bulevardi Ismail Qemali, Vlorë	1948937	4046212	33	8
+Coffee Sallareva	Cvetan Dimov Caircanka, Скопје	2144299	4200881	2	8
+Salon La Mer	Maršala Tita 56, Sarajevo	1842138	4385878	33	8
+Frizerski salon As	Zmaja od Bosne 66, Sarajevo	1838631	4385304	33	8
+Instyle Hair Salon	Nikola Tesla 126, Битола	2134089	4102577	33	8
+Salon ljepote Spotlight	80 Đoka Miraševića, Podgorica	1923825	4245206	33	8
+Salon Vjencanica Bianca	68b Ulica Slobode, Podgorica	1926394	4244190	33	8
+Balon Sala Central	Kod hotela Aleksandar, Budva	1884919	4228680	24	8
+Frizerski salon Baf	Donji bulevar bb, Budva	1884151	4228586	33	8
+Salida Aqua Park	Прилеп	2155441	4133253		3
+Hair Salon Sener	Лермонтова, Скопје	2142804	4199571	33	8
+Charm Beauty Salon	luj paster, Скопје	2143070	4199314	33	8
+Hotel Y. Salla	Labinot-Fushe, Elbasan, Labinot Fushë	2014982	4114083	4	8
+Alegria Salloni Dasmave	66 Mazllum Kastrati, Komuna e Prizrenit / Opština Prizren / Prizren Belediyesi	2075199	4224183	4	8
+Sera Hair Salon	Zagrebi, 116, Prishtinë	2115526	4266511	33	8
+Svadbeni salon STEFAN	Кика Стевановића бб, Nevesinje	1812710	4324893	4	8
+Svecani salon Stela	Ulica Ljevčanska 34a, Banja Luka	1717277	4478856	33	8
+"Frizerski Salon "Paris""	Ulica Vojvode Stepe Stepanovica 132, Banja Luka	1720761	4476570	33	8
+Harmony Salon Ljepote	Ulica Srpska 103, Banja Luka	1719779	4476992	33	8
+Krojacki Salon Duska	Nikole Pašića 19, Banja Luka	1719659	4477028	33	8
+Frizerski salon Timica	Zanatska, Općina Banovići	1852275	4440430	33	8
+Frizerski Salon “Eny”	Zanatska 23, Banovići	1852185	4440392	33	8
+Svadbeni salon OMS	Nikole Pašića, Opština Lopare	1884567	4464010		8
+Kozmeticki Salon Princess	126. ilijaške brigade 63e	1826701	4396196	33	8
+Frizerski Salon Headline	Meander, Bulevar Meše Selimovića 81b, Sarajevo	1836165	4384687	33	8
+Frizerski Salon KS	Rustem-pašina 1, Ilidža	1830765	4383107	33	8
+Svečani salon Kosta	Gomjenica bb, Prijedor	1671785	4495222	1	8
+Sofija Kozmeticki Salon	Svetosavska 23, Modriča	1830145	4496091	33	8
+Karmen Exclusive Hair Salon	Blazhe Rogozinarot, Битола	2134015	4103133	33	8
+Frizersko Kozmeticki Salon Dado	Rista Lekića, Bar	1910168	4210160	33	8
+Frizerski Salon Ars Amandi	Ядрянский Путь, Budva	1884117	4228802	33	8
+Frizerski salon Studio Princess	ul.Mladen Grujoski, Гостивар	2091136	4179443	33	8
+Salon për dasma Inxhi	Ruga İndustriale, Тетово	2097109	4199903	1	8
+Frizerski salon "Black & White"	Ulica Franjevačka 16a, Mostar	1781021	4333645	33	8
+Frizerski salon My dreams	Crkvice 54, Zenica	1792326	4420593	33	8
+Frizerski salon Fresh Hair	Braće Kotorić 33, Općina Tešanj	1796310	4465330	33	8
+Dr Salem Dental Clinic	Prva ulica bb, Živinice	1864493	4445289	6	8
+Svečani salon "Royal" Tabanci	Tabanci	1912155	4448580		3
+Svečani salon "Royal" Tabanci	Tabanci	1908662	4447318		3
+Frizerski Salon Cosmo Hair	Miloša Crnjanskog 39, Gradiška	1726108	4514964	33	8
+Infinity Beauty Salon and Coffee Shop	Rruga, Durrës	1951774	4127180	2	8
+Sportska Sala RK Alkaloid-Autokomanda	Sports Complex Avtokomanda, Jani Lukrovski 6, Скопје	2146514	4200237	24	8
+Kozmeticki Salon Solo Per Te	Zgrada Zinik 2, Ul, bb Nikole Tesle, Niksic	1895068	4277721	33	8
+Frizerski salon "Queen"-Shopping Grbavica	Ulica Behdžeta Mutevelića 2b, Sarajevo	1839113	4384933	33	8
+ŠALJIĆ Crna Gora Boško Šaljić-porodica	24 Serdara Jola Piletića, Podgorica	1925962	4245070	33	8
+Sallon Nevi	Uan Kondakciu, Lushnje	1970298	4094179	33	8
+Salt Prishtina	Rruga, nr 2 Rrugë Fehmi Agani, Prishtinë	2116220	4266319	1	8
+Salon Caffe	Ulica Malta 25, Sarajevo	1837760	4385342	2	8
+Azalea Beauty Salon	Grigor Prlicev 3 -A1, Битола	2134030	4103109	33	8
+Anatolia Sale Office	ANATOLIA - (BUIL'D DOO, S42 Nova Ulica, Budva	1887567	4228471		8
+Kozmeticki Salon Bibi	Улица Иван Манолев 107, Скопје	2145487	4202071	33	8
+Frizerski salon Slađa	Vojvode Mišića 10, Celinac	1732914	4471690	33	8
+Salon namjestaja Royal	Bišće polje bb, Mostar	1783024	4331157	33	8
+Frizerski Salon Vertigo	Bistrik 44, Sarajevo	1843008	4385430	33	8
+Frizerski Salon VIKI	Bosanska 38, Bugojno	1744579	4405458	33	8
+Frizerski Salon Chersa	Bosanska 103, Travnik	1766215	4422671	33	8
+Frizerski salon Adnan	Braće Pobrić 85, Tešanj	1798715	4460715	33	8
+Frizerski Salon Sića	Bulevar Nesib Malkic 5\n, Srebrenik	1849267	4470554	33	8
+Frizerski Salon Gracie	Ulica Vogošćanskih odreda 2a	1834564	4390544	33	8
+Salon Ljepote Karma	25 Novembar Čardaklija bb, Živinice	1865119	4445137	33	8
+Frizerski salon Giselle	Ulica Azize Šaćirbegović 84, Sarajevo	1837964	4384815	33	8
+Frizerski salon Be In	Ulica Paromlinska 55a, Sarajevo	1837104	4385309	33	8
+Svečani saloni Globus	Karadjordjeva, Dvorovi, Bijeljina	1926040	4480594		8
+Frizerski salon Kaca	Jovana Raškovića 10, Brod	1799922	4514771	33	8
+Svecana sala CALYPSO	M14.1, Opština Modriča	1831934	4494135	1	3
+Tivatska solila/Tivat salina	Solila - Rezervat Prirode / Nature Reserve Krtoli, Tivat	1870551	4242507		8
+Hair and Makeup Salon Maja	Улица 1 128, Скопје	2161396	4193748	33	8
+Frizerski salon Nina Fashion	Emile Zola 6, 1000, Скопје	2143692	4198552	33	8
+Salon za masaza Japan	Иван Козаров, Скопје	2143750	4198500	33	8
+Svadbeni salon i apartmani "Delfina"	Ilindanska bb, Motike, Banja Luka	1715423	4480411	33	8
+Svadbeni salon California-Radovlje	Radovlje, Žepče, Bosna	1808518	4449154	1	8
+Frizersko Kozmetički Salon Sany	Jošanička 5, Vogošća	1833662	4390145	33	8
+Motel and Wedding Salon L'Amour	Husino 42, Tuzla	1861500	4450813		8
+Svadbeni Salon "Amore" Banovići	Banovići, Federacija Bosne i Hercegovine, Bosna i Hercegovina	1853069	4441200		8
+Frizerski salon "Brilliant hair"	Grbavička ulica 7b, Sarajevo	1839587	4385236	33	8
+Salon “Beauty & the Beast” Sarajevo	Ulica Azize Šaćirbegović 128, Sarajevo	1837877	4385133	33	8
+IMS - Investment Marketing Sales	Trg solidarnosti bb, Penny zgrada, Sarajevo	1834965	4384608		8
+Svadbeni salon "Vila Borik"	Knezica bb, Kozarska Dubica	1667650	4510865	1	8
+VRBAS caffe-restoran i svadbeni salon	14 SEPTEMBAR, Donji Vakuf	1739340	4414525		8
+Frizerski salon "Nevena I Goca" - Gradiška	Ul. Mitropolita Georgija Nikolajevića 32, Gradiška	1725361	4514120	33	8
+Hotel Saly	Rruga Pavaresia, Durrës	1948043	4131185	4	8
+Sallon Seni	Bajram Curri Blvd, Tiranë	1980792	4132161	33	8
+Poliklinika SALUS	Zahir Pajaziti, Prizren	2073665	4221554	6	8
+Salillari Home Center	7000, E86, Korçë	2076394	4063472	33	3
+Salon Gracia Podgorica	Ulica 27. Marta 9, Podgorica	1924968	4242509	33	8
+Kozmeticki salon Kashmir	Sretko Krsteski 41, Гостивар	2091323	4180021	33	8
+Salloni Dasmash Trion	Nerashtë / Tetovë 1203 Tetovë, Tetovo, Macedonia, Neraste	2109422	4210606		8
+Beauty Salon 4U	Улица Христо Татарчев 27А, Скопје	2144218	4197836	33	8
+"Berberski Salon "Frizura""	Скопје	2146705	4198694	33	3
+Hair Salon Sax	Roza Luksemburg 21, Скопје	2141562	4199541	33	8
+Aparate Degjimi Salaj	Rruga Reshit Çollaku 2, Tiranë	1981713	4132454		8
+Idea Hair Salon	Zija Shemsiu, Prishtinë	2115908	4264904	33	8
+Svecana sala M Zvecan	Zvecan	2083875	4291041	1	3
+Rustikana Svadbeni Salon	Podhum 41, Livno	1699051	4372671	1	8
+Rustikana Svadbeni Salon	Podhum 41, Livno	1699840	4371906	1	8
+Salon Obuće Stelo	71000, Trg djece Sarajeva 1, Sarajevo	1841693	4385821	33	8
+Frizerski Salon Arnela	Obala Isa-bega Ishakovića 8, Sarajevo	1843162	4385799	33	8
+Frizerski salon Elvir	Mejtaš 6, Sarajevo	1842011	4386140	33	8
+Image Frizerski Salon	Zaima Imamovića, Goražde	1897479	4366380	33	8
+Kozmetički salon Lei	Ivana Franje Jukića, Banja Luka	1719156	4477000	33	8
+Kozmeticki Salon MIA	Albina I Franje Herljevića, Tuzla	1866567	4454206	33	8
+Frizerski Salon Hardy	Alije Izetbegovića, Kakanj	1811674	4412571	33	8
+Salon zavjesa Sultanija	Maršala Tita 48, Zenica	1790833	4419867	33	8
+Salon BESTY Tesanj	Kralja Tvrtka 6, Tešanj	1798779	4461291	33	8
+Frizerski Salon Piric	Ul, Bosne Srebrene bb, Tuzla	1866205	4453806	33	8
+Frizerski salon " Starlet "	Ulica Alojza Benca 1, Sarajevo	1837953	4385445	33	8
+Frizerski salon TWINS	Grbavička 107, Sarajevo	1839715	4385031	33	8
+Frizerski Salon Marelja	Majevička 96, Bijeljina	1921916	4475998	33	8
+Frizerski salon Burduš	Braće Gavrića 3/1, 76300, Bijeljina	1922235	4475951	33	8
+Frizerski salon Atos	Hilandarska 28, Istočno Novo Sarajevo	1836242	4381749	33	8
+Svadbeni salon SARAJ	Ulica Donji Zovik 10, Hadžići	1818130	4379227	1	8
+Glamour Hair Salon	Karađorđeva, Laktaši	1730078	4490558	33	8
+Salon namjestaja BALON	Prve muslimanske brigade bb, Velika Kladusa	1581611	4517203	33	8
+Restorant Salillari & Guest House	Fushe, Poliçan	2004726	4064132	1	8
+Salon za ubavina UltraLook	Улица Костурски херои 6, Скопје	2141712	4199934	33	8
+Beauty Salon Laura & Eleni	RRUGA E BOGDANEVE, Tiranë	1984749	4134228	33	8
+Kozmeticki Salon i Solarijum Maja	Mis Irbina 22, Sarajevo	1841669	4385788	33	8
+Bet Šalom Centar Doboj	Ulica Kralja Aleksandra 3, Doboj	1808480	4473494	9	8
+Malaga DOO frizerski i kozmetički salon	Prva ulica 1 TC Bingo, Živinice	1864835	4445222	33	8
+Frizerski salon Smiley Vlasenica	Ulica Kralja Petra 23, Vlasenica	1894398	4417851	33	8
+Kozmeticki salon “Denira 387”	43. drinske brigade 4b, Goražde	1897825	4366415	33	8
+Frizerski salon Alma i Maja	Omerbegovača 59, Brčko	1879134	4483915	33	8
+AMC Viba – Auto salon Tuzla	Zvonka Cerića 19 Husino, Tuzla	1861701	4452269	33	8
+Salon Dea	Rruga Shtojit, Rrethinat	1951385	4212521	33	8
+Kri Salon	Rruga Vangjush Furxhi, Tiranë	1980918	4132404	33	8
+Salon Extreme	72260 Željeznička Busovača, Općina Busovača	1788043	4409746	33	8
+Salaš Ribarski San	Srbački put, Troselji	1736082	4505882	1	8
+Vanity Salon Durrës	Street Pal Engjelli , Neighborhood Nr.3 Durres AL	1944693	4131244	33	8
+Salon Vjencanica Glamour	Bulevar Pera Ćetkovića, Podgorica	1928417	4243292	33	8
+Frizerski salon LELA	Ive Andrića 18, Општина Нови Град / Opština Novi Grad	1638446	4504681	33	8
+𝕃𝕦𝕩 𝕙𝕒𝕚𝕣 𝕤𝕒𝕝𝕠𝕟	Улица Христо Татарчев 43А, Скопје	2143330	4200000	33	8
+Frizerski salon Tomi	Улица Атинска 13, Скопје	2140996	4199733	33	8
+Sallon Ondulimi CETI	Brigada 173, Viti	2135739	4231758	33	8
+Sportska sala Timi	Кеј 8 ми Ноември 26, Струга	2067748	4118257		8
+Auto Salon Dalmi	Klobuk bb, Ljubuški	1744955	4327502	33	8
+Frizerski salon Zdravka	Novo Naselje 2, Tomislavgrad	1722447	4371975	33	8
+Frizerski salon Azra	Invest 2000 - Prijedorska, Sanski Most	1665415	4476808	33	8
+Svadbeni salon Ladan	Slavka Jelice Švabe Pijavice, Jajce	1726517	4433931		8
+Kozmetički Salon Exclusive	Stjepana Tomaševića, Novi Travnik	1766530	4417751	33	8
+Frizerski salon Magic	Božićka Banovića 6, Općina Banovići	1852488	4440760	33	8
+Mesnica Braća Salihović	21. srebreničke brigade, Srebrenik	1849122	4470707	33	8
+Frizerski salon Still	Azize Šaćirbegović, Sarajevo	1837761	4384785	33	8
+Frizerski Salon Soleaa	Ulica kralja Tomislava, Prozor	1761285	4381863	33	8
+Kozmeticki Salon Vedrana	Trg solidarnosti 21, Sarajevo	1835059	4384525	33	8
+Frizerski salon Željka	Prve Sarajevske brigade 12, Istočno Novo Sarajevo	1836673	4382111	33	8
+Svečani Salon Millennium	Komitska, Bijeljina	1923175	4478032		8
+Svadbeni salon Srbac	Crnaja bb, Srbac	1748853	4506140		8
+Svečana sala MIJAT	Prijedorska ulica 114, Banja Luka	1717558	4483053	1	8
+Frizerski salon Pahuljica	Kozaračka BB, Velika Kladuša	1580530	4518832	33	8
+Delta M Kozmeticki Salon	Trg mladih, Brčko	1880972	4487714	33	8
+Hair Salon Aleksandra Image	Sretko Krsteski бр.31 1230, Гостивар	2091334	4179945	33	8
+Shkolla Fillore "Sali Lisi"	Fshati Dobridoll, Toplica	2088992	4186197	10	8
+Bella Donna Beauty salon	Улица Димо Гавроски Кара 50, Тетово	2097618	4200857	33	8
+Frizerski Salon Studio Madonna	Ulica Mula Mustafe Bašeskija 29, Sarajevo	1842682	4385989	33	8
+Frizerski salon"COSMO" Zenica	ulica Reisa Čauševića br. 1, Zenica	1791137	4419985	33	8
+Ela Hair Beauty and Nails Salon	Pallatet Agimi, Nr 3, Bajram Curri Blvd, Tiranë	1981593	4132291	33	8
+Društveni Salsa Klub El Paso	Kolodvorska 11a, Sarajevo	1838766	4385390		8
+Dodir Ljepote-Frizerski Salon i Frizer Shop	Ulica maršala Tita 34, Tuzla	1868354	4453465	33	8
+KM Studio - muški i ženski frizerski salon	Miloša Obilića 11, Novi Grad	1637733	4504676	33	8
+Sali Elektrik	Rruga E Durrësit 7, Tiranë	1974202	4135526		8
+Salon Adea	Rade Bitange 46, Mostar	1780969	4333975	33	8
+DI hair salon	Trg Alije Izetbegovića bb, Zenica	1791283	4419879	33	8
+Frizerski Salon M & S	Pašage Gogića bb, Živinice	1865164	4444683	33	8
+Delight Hair Salon	Улица Васко Каранѓелевски 1, Битола	2131476	4102740	33	8
+Salon Ljepote Sandra	Piperska 369, Podgorica	1926392	4245631	33	8
+Supreme nails salon	Varsavska 4/1-16, Скопје	2140276	4200025	33	8
+Salon29 Office Furniture	Улица Брадфордска 3, Скопје	2140390	4199556	33	8
+Salvatore - Italian Restaurant	Улица Славејко Арсов 37, Скопје	2143330	4200000	1	8
+Hair Salon Nuki	MK, 29-ti Noemvri Rd 1A, Скопје	2141933	4200210	33	8
+Frizerski Salon Alexia	7 noemvri br 10, Гевгелија	2250897	4114498	33	8
+Frizerski Salon Alexia	7 noemvri br 10, Гевгелија	2250250	4113920	33	8
+Frizerski Salon Izabel	Кавадарци	2201134	4143092	33	3
+Hair Saloon Alex	Strasho Pindzhur 14, Кавадарци	2201185	4143016	33	8
+Frizerski Salon “Lena”	Hrvatskih Branitelja B. B, Stolac	1795246	4308134	33	8
+Kozmeticki Salon Ivana	Tržni centar Lakting II drugi sprat, Karađorđeva 48, Laktaši	1730170	4490657	33	8
+"Svadbeni salon "Venera""	Rodoč b.b, Mostar	1782225	4331593	1	8
+Frizerski salon NINA	Vukovarska 78, Posušje	1732757	4346381	33	8
+Frizerski salon "Sabina"	Ulica Višnjik 35, Sarajevo	1841817	4386664	33	8
+Frizerski Salon FANCY	17. viteške krajiške brigade, Općina Sanski Most	1665748	4477032	33	8
+Krasiva Kozmeticki Salon	Vidovdanska 2, Banja Luka	1719078	4477384	33	8
+Frizerski Salon Aspetto	Svetozara Markovića 5c, Banja Luka	1719218	4477773	33	8
+Svadbeni salon Gala	Dolac n/L, Travnik	1769245	4422057	2	8
+Frizerski salon Cuperak	Ljudevita Gaja, Novi Travnik	1766094	4417248	33	8
+Frizerski Salon CRNI	311. lahke brigade, Kakanj	1810977	4412189	33	8
+Frizerski Salon Ibriša	Crkvice 32, Zenica	1792201	4420102	33	8
+Frizerski salon Tajma	Braće Kotorić 16, Usora	1796125	4465392	33	8
+Kozmeticki Salon Natasa	Bosne Srebrene bb, Tuzla	1866177	4453792	33	8
+Salon Vjenčanica Exclusive	SAFETA ZAJKE 243, Sarajevo	1831111	4386948	33	8
+Iverdom Salon Namještaja	Industrijska zona Ciljuge 2, broj 11, Živinice	1867729	4443714	33	8
+Frizerski salon The Feel	Kranjčevićeva 31, Sarajevo	1840360	4385783	33	8
+Salon Namjestaja Oglavina	TC Belamionix, Pelagićevo	1879779	4487087	33	8
+Svečani salon "Colosseum"	Svetog Save bb, Bratunac	1933737	4418657	33	8
+Svečani salon "Colosseum"	Svetog Save bb, Bratunac	1932605	4417640	33	8
+Kozmeticki Salon Stella	Trg Barcelone 3, Sarajevo	1834614	4383873	33	8
+Beauty Salon Zana	Zuhdije Zalica br.20\n, Velika Kladuša	1580858	4518375	33	8
+Antique Art Sales Museum	Trg Bokeljske mornarice, Kotor	1877137	4242480	33	8
+Masnica Hair Salon Budva	Rozino bb, Budva	1883946	4229390	33	8
+Beauty Salon Eleonora ES	Вељко Влаховиќ бр.28, Неготино	2208174	4148071	33	8
+Frizerski Salon Hair Design	Ulica Svetozara Markovića 5, Banja Luka	1719261	4477813	33	8
+Roštilj i Nacionalni Restoran Salčinović	Crkvice 35, Zenica	1792282	4420514	1	8
+Rostilj i Nacionalni Restoran Salcinovic	72000, Dr. Abdulaziza Aska Borića 20, Zenica	1790885	4420883	1	8
+Salon Ljepote ViVa Tuzla	Ulica Đure Đakovića 1, Tuzla	1869557	4452834	33	8
+Kozmetički salon Beauty JOLI	Ulica Nušićeva 40, Bijeljina	1921415	4475504	33	8
+Bella frizersko-kozmetički salon	Ulica Gradačačka 29, Sarajevo	1837088	4384877	33	8
+Kozmeticki salon Glam Girl	Zmaja od Bosne 95, Sarajevo	1838021	4385161	33	8
+Real Estate Agency Saljic	Envera Šehovića 25, Sarajevo	1837924	4385277		8
+Salon za Vjencanja Arsic	Cara Dušana,Kralja Petra bb, Herceg Stefana bb Foča	1878545	4350264	1	8
+Frizerski Salon Eurostil Dzinovic	Josipa Šibera bb, Gradačac	1842689	4487593	33	8
+Law office Dr. Mimoza Saltirova	Vodnjanska 5/2, Скопје	2142288	4199174		8
+Salon za vjencanje Sara i Stanisic	Pale	1856583	4381387	33	3
+Hotel Salida	513, Прилеп	2154004	4135471	4	3
+Salt Rest	Rruga Pjetër Bogdani, , Albania, Tiranë	1981721	4132181		8
+Saluga Hidrosanitare	Rruga Zenel Bastari Nr 31(Ish blloku i magazinave të tregtisë, Rruga, Tiranë	1982031	4134092	33	8
+Frizerski salon	Stjepana Radica bb, Stolac	1795720	4308284	33	8
+FS Salby	Bulevar Meše Selimovića 33, Sarajevo	1837523	4385022	33	8
+Tunnel of Salvation	Tuneli 1, Ilidža	1833734	4381978	21	8
+SALT - Green Coast	Green Coast Resort, Himarë	1958749	4016895	1	8
+Sallon Arbi Lushnjë	Bulevardi Kongresi i Lushnjes	1970623	4094150	33	8
+Azalea Beauty Salon	Grigor Prlicev 3 -A1, Битола	2132782	4102207	33	8
+Laurel Beauty Salon	Solunska 99, Битола	2132723	4102641	33	8
+Estetic Salon Impuls	Bulevar Dinastije Petrović H 14, Bar	1909812	4209967	33	8
+Salon & Spa “Afërdita”	Lagja 9, Aleksander Goga, prane Muzeut te Deshmoreve, 2000, Durres	1944427	4133794	33	8
+Frizerski Salon Mladen	Улица Димитар Влахов 61А, Охрид	2080526	4111306	33	8
+𝕃𝕦𝕩 𝕙𝕒𝕚𝕣 𝕤𝕒𝕝𝕠𝕟	Улица Христо Татарчев 43А, Скопје	2144415	4197567	33	8
+Frizerski SALON NANA	Улица Иван Хаџиниколов 81Б, Скопје	2151678	4193926	33	8
+Erdi Hair Salon	Ilindenska 19, Куманово	2171721	4213356	33	8
+Salle Eventesh Kadafi	Selim Brahja, Tiranë	1983116	4130186		8
+Caffe IN - Salerno,Plav	Racina, Plav	1993837	4259871		8
+Hair Salon CETI	Rrugë 11 Marsi, Viti	2135756	4231759	33	8
+Mudita Colors & Saldime	Rruga e Barrikadave, Pallati Nr. 216, Tiranë	1981824	4133511		8
+Frizerski salon MODA	Bratstvo Edinstvo 1, Струмица	2264099	4143852	33	8
+Elektro Promet Salon	Marshal Tito 108, Struga 6330, Струга	2067136	4117776	33	8
+Hair Salon Bleron	Rexhai Surroi, Prizren	2073875	4220842	33	8
+Svecana Sala Insomnia	Gračanica	2118637	4260229		3
+Frizerski Salon ALMA	Harmanska 12, Bihać	1586757	4481331	33	8
+Frizerski salon Tajci	Ulica Relje Kneževića 40, Banja Luka	1716774	4478212	33	8
+Frizerski salon Goran	Vase Pelagića, Banja Luka	1719544	4477079	33	8
+Svadbeni salon Kedar	Radnička, Mrkonjić Grad	1708518	4442307		8
+Kozmetički Salon Queen	75000, Maršala Tita 34, Tuzla	1868386	4453375	33	8
+Kozmeticki salon La'Maskate	Matije Gupca br 19, Tuzla	1867309	4454043	33	8
+Game Saloon Wizzard	Ulica Univerzitetska 16, Tuzla	1866438	4453853		8
+Frizerski salon VIVA	Braće Begić 32, Sarajevo	1840541	4386781	33	8
+Frizerski salon Sani	71000, Gradačačka 24, Sarajevo	1837041	4384795	33	8
+Kozmeticki Salon Charme	Antuna Branka Šimića 2A, Sarajevo	1837542	4384776	33	8
+Salon ljepote Amore	Butmirskog bataljona 86, Ilidža	1832804	4381596	33	8
+Frizerski salon Edita	Ulica Harmanska 49, Bihać	1587114	4481373	33	8
+Frizerski salon Edita	Ulica Harmanska 49, Bihać	1587999	4481710	33	8

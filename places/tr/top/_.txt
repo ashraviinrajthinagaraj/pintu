@@ -1,0 +1,401 @@
+#3_52_76 3_60_72 3_53_77 3_53_76 3_52_80 3_55_82 3_56_82 3_57_80 3_51_80 3_70_74 3_59_81 3_61_73 3_53_79 3_53_78 3_65_72 3_71_77 3_53_81 3_57_82 3_78_77 3_72_82 3_70_77 3_69_75 3_58_73 3_65_79 3_88_79 3_56_76 3_76_75 3_55_79 3_58_81 3_58_75 3_67_76 3_65_82 3_82_75 3_61_75 3_67_82 3_72_73 3_63_81 3_58_80 3_58_82 3_61_77 3_54_76 3_55_80 3_61_79 3_86_81 3_59_80 3_63_82 3_82_74 3_69_73 3_62_81 3_73_82 3_76_81 3_78_79 3_54_77 3_64_79 3_69_79 3_71_83 3_81_82 3_71_81 3_73_75 3_54_83 3_65_75 3_72_72 3_73_81 3_78_82 3_86_77 3_74_79 3_75_81 3_52_79 3_52_81 3_53_83 3_53_82 3_56_73 3_57_73 3_55_73 3_57_78 3_69_82 3_60_76 3_77_74 3_72_74 3_66_80 3_59_72 3_59_73 3_58_72 3_60_73 3_62_73 3_74_74 3_82_79 3_63_73 3_71_74 3_68_75 3_54_81 3_60_75 3_64_72 3_64_73 3_61_74 3_66_72 3_67_72 3_66_73 3_64_83 3_68_73 3_57_81 3_60_81 3_72_80 3_60_80 3_56_75 3_85_79 3_70_73 3_68_76 3_80_75 3_54_75 3_54_74 3_65_80 3_54_79 3_59_78 3_58_77 3_54_80 3_54_78 3_74_73 3_62_78 3_65_76 3_73_74 3_67_81 3_81_74 3_55_74 3_55_75 3_77_76 3_72_81 3_78_80 3_55_76 3_55_77 3_55_78 3_56_74 3_57_74 3_57_76 3_57_77 3_56_77 3_57_75 3_58_76 3_56_78 3_56_80 3_60_79 3_56_79 3_55_81 3_76_76 3_54_82 3_55_83 3_67_75 3_56_83 3_75_74 3_80_81 3_66_79 3_85_82 3_58_74 3_59_75 3_59_74 3_60_74 3_62_74 3_63_75 3_63_74 3_64_75 3_64_74 3_62_75 3_59_77 3_58_78 3_59_76 3_59_79 3_58_79 3_62_76 3_62_77 3_62_79 3_63_78 3_60_78 3_64_76 3_60_77 3_66_74 3_65_74 3_69_74 3_79_81 3_66_75 3_65_77 3_66_77 3_66_76 3_73_80 3_69_76 3_69_77 3_71_73 3_70_76 3_71_76 3_88_75 3_67_77 3_68_78 3_68_79 3_67_78 3_69_78 3_70_79 3_67_79 3_59_82 3_61_81 3_63_80 3_62_80 3_64_81 3_66_81 3_69_81 3_69_80 3_60_82 3_61_82 3_80_76 3_62_82 3_68_82 3_66_82 3_71_82 3_71_72 3_73_72 3_71_80 3_72_77 3_72_75 3_72_78 3_72_76 3_80_82 3_74_75 3_73_79 3_74_82 3_70_81 3_74_76 3_63_83 3_68_83 3_64_82 3_76_73 3_75_76 3_77_78 3_77_75 3_78_76 3_78_73 3_79_74 3_80_73 3_78_75 3_79_79 3_79_78 3_79_77 3_75_79 3_74_81 3_67_83 3_66_83 3_65_83 3_66_84 3_69_83 3_70_84 3_70_83 3_70_82 3_81_76 3_81_77 3_80_77 3_77_80 3_77_81 3_77_82 3_79_82 3_75_82 3_80_80 3_82_82 3_82_77 3_83_75 3_83_78 3_86_76 3_84_76 3_84_74 3_84_80 3_85_80 3_85_78 3_84_78 3_85_77 3_86_79 3_87_80 3_89_74 3_83_81 3_85_81 3_83_82 3_86_82
+Topçu Restaurant	Vali Kazım Dirik Cd. No:3 D:B, Konak	2713303	3842601	1	9
+Topraktan patisserie	159. Sk. 9 A, Bornova	2721493	3846116	33	4
+Hotel Topkapi	Oğuzhan Cd. No:20, Fatih	2893982	4101389	4	9
+Tophane Suites	Boğazkesen Caddesi 28, Beyoğlu	2897990	4102864	4	9
+Toprak Sahne	Mahallesi, Büyük Parmakkapı Sk. No:21, Beyoğlu	2898264	4103459		9
+Olympos Toprak evleri	Kiliseyakası Sokak 147/1, Kumluca	3044051	3638387	4	9
+Toprak Unlu Mamuller	Abdi İpekçi Cd. No:190/B, Bornova	2720283	3843558	33	9
+Topaloğlu Balık Restaurant	Gümrük Sokak 110, Süleymanpaşa	2749705	4096582	1	9
+Metro Toptancı Market	Turhan Cemal Beriker Blv, Seyhan	3525067	3699507	33	9
+Espressolab Topkapi Universitesi	Prof. Muammer Aksoy Cad. No: 10, Zeytinburnu	2891781	4099616	2	9
+Toprak Seker Kuafor	Fahrettin Kerim Gökay Caddesi 50, Kadıköy	2904391	4098779	33	9
+Falls in Galata Tophane	Kumbaracı Yokuşu Sok. No:1, Beyoğlu	2897839	4102706	1	9
+TEB Topçular Şubesi	Topçular Mah. Rami Kışla Cad. Koçbay İş Merkezi No: 25/B D: 7-8, Eyüpsultan	2892111	4104007	12	9
+Antalya Toplum Koleji	Palmiye Cd. No 10/A, Döşemealtı	3064556	3701868	10	9
+Topuzlu Han Restoran	Naryolu Sk No:76, Nevşehir	3471503	3863699	1	9
+Topdeck Cave Restaurant	Hafız Abdullah Efendi Sk. No 15, Nevşehir	3482758	3864178	1	9
+Avukat Çağrı Toprak	Kayseri Boşanma Avukatı Kayseri Ağır Ceza Avukatı Kayseri Deport, Kocasinan	3548565	3872486		9
+Migros - İzmir Migros Toptan	Ankara Cd. No:81/A, Bayraklı	2718738	3845090	17	9
+Nurettin Topçu Anadolu Lisesi	2196. Sk. No:3, Bağcılar	2885628	4106862	10	4
+Tryp by Wyndham Istanbul Topkapi	Mevlana Cd. No:79, Zeytinburnu	2890598	4100882	4	9
+DoubleTree by Hilton Istanbul Topkapi	Anıt Sokağı No:1, Bayrampaşa	2892058	4102629	4	9
+Grand Makel Hotel Topkapı	Serçekale Sk. No:11, Zeytinburnu	2890989	4101949	4	9
+Kuveyt Türk Topçular Şubesi	Topçular Mah. Rami Kışla Cad. Gündoğar 1 İş Merkezi, No: 84, Eyüpsultan	2891928	4104205	12	9
+Garanti BBVA Topçular Şubesi	Rami Kışla Cd. No: 19 D:F, Eyüpsultan	2892160	4103934	12	9
+Terrasse Dugun ve Toplanti Salonu	BORAZANLAR MH D100 CD.ARDIHAN PLAZA NO:26, Bolu	3158397	4073441		9
+Tree Tops Park Hotel	Yakuplu Cd. Mevkii Yeniköy Altı No:6 Ağva, Şile	2984990	4112214	4	9
+Tiki Roof Top Bar and Restaurant	Çarşı Cd. No:1A, Fethiye	2912348	3654621		9
+Swandor Hotels and Resort Topkapi Palace	Yaşar Sobutay Bulvarı No:100, Aksu	3091628	3685693	4	9
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+Pilot Cengiz Topel Ilkogretim Okulu	Asmalı Sakız Sk. No:2, Bakırköy	2887692	4097586	10	9
+Garanti Bankasi Topkapi Maltepe Subesi	İbrahimağa Caddesi 1, Bayrampaşa	2891609	4103069	12	9
+Turkiye Is Bankasi Topcular Istanbul Subesi	Rami Kışla Cd. No:19A, Eyüpsultan	2892183	4103902	12	9
+NevGross Toptan Market / Macunköy Şubesi	204. Cadde 74, Yenimahalle	3275920	3995415	33	9
+Metro Toptanci Market Ankara - Mamak	Doğukent Cd, Mamak	3293296	3989173	33	9
+Borçka Gözde Toplantı & Düğün Salonu	Hopa yolu üzeri küme evleri, Borçka	4166976	4136481		9
+MSGSÜ Tophane_i Amire Kültür Sanat Merkezi	Boğazkesen Caddesi 2, Beyoğlu	2898218	4102712	21	9
+Toptancimburada	Pertev Paşa Sokak 9, Fatih	2896972	4100800	33	9
+Bizim Toptan	Hoca Ahmet Yesevi Bulvarı 56, Anamur	3284156	3607195	17	9
+Bizim Toptan	Sivas Bulvarı 244, Melikgazi	3554508	3874452	17	9
+Topcu Kebap	Kazım Özalp Cd. No:21, Muratpaşa	3070531	3688799	1	9
+Topaylar Home	Perge, Perge Blv. No:102/A, Muratpaşa	3073438	3687634	33	9
+Toprak Garden	603. Sk. No:4, Döşemealtı	3060098	3702163	33	4
+Toprak Anaokulu	İzmir Aliağa Yalı Mah 202 sok, Bornova	2720886	3847272	10	9
+Topraktan Patisserie	Hasan Ali Yücel Cd. No: 10B, Bornova	2723152	3846808	33	9
+Topuzlar Yapı	146. Sokak 27, Esenyurt	2868059	4101736		9
+Toptansarf Bilgisayar	Kadıoğlu Sok. no:6/a, Bahçelievler	2884214	4099773	33	9
+İnistanbul Topkapı	Marlet Davutpasa, Askeri Fırın Sokak 3A, Zeytinburnu	2890053	4102585		9
+Topside Bar	Kemankeş Cd. No:34, Beyoğlu	2897792	4102301		9
+Topkapı Sarayı	Topkapı Sarayı, Fatih	2898261	4101070	32	9
+Topkapı Sarayı	İmam Hüseyin İncioğlu Cd. No:2, Şehitkamil	3736303	3707323	1	9
+Topçular İlkokulu	Düğmeciler Mh. Şeyh Raşit Cd. Pk:34055 Eyüp/istanbul, Şeyh Raşit Cd., Eyüpsultan	2892287	4104369	10	9
+Hunhar Topağacı	Ihlamur Yolu Sk. No:28, Topağacı, Şişli	2899591	4105128		9
+Efendi Topağacı	Hacı Emin Efendi Sok. No:28, Şişli	2899579	4105135		9
+barrio. Topağacı	Poyracık Sok. No:45 D:7, Şişli	2899521	4105268		9
+Kronotrop Topağacı	Gücer Apt, Prof. Dr. Orhan Ersek Sok. D:18C, Şişli	2899511	4105099	2	9
+Topal Kadir	Pamukkale	2909486	3774572	33	4
+Topaloğlu Otel	DENİZLİ Denizli TR, Pamukkale Cd. No.21	2910437	3795840	4	9
+Topaloğlu Otomotiv	Yeni Camii, Erenler	3040695	4077039	33	9
+Alıcıoğlu Toptan	Golden Han Çarşısı, Karakuş Sk. No:46, Melikgazi	3548447	3871749	33	9
+Mevlüt Topbaş	Set Apt, Dr. Mediha Eldem Sk. No:73 D:12, Çankaya	3286139	3991727	6	9
+Topagaci Cami	Doğu Cd. No:4, Ümraniye	2910181	4104692	8	9
+Topaz Kennels	Beykoz Cd. no: 21/2	2925814	4112729	33	9
+Toptepe Panorama	Şelalesi yolu üzeri 2.km, Gölyaka	3105469	4074959	1	9
+Topçuğlu Süpermarket	Atatürk Cd. No:7, Osmancık	3480092	4097573	17	9
+Topaloğlu Cami	Vişne Sk. No:1, Fatsa	3750195	4102965	8	9
+Cengiz Topel İlkokulu	Cengiztopel İÖO Sk. No:16, Demirci	2865779	3904926	10	9
+Cengiz Topel İlkokulu	Büyük Sinan Cd. No:37, Karatay	3250669	3789370	10	9
+Cengiz Topel Ilkokulu	Lale Sk. No:13, Defne	3614955	3619851	10	9
+Toprak Emlak İnşaat	Ankara Blv. 30/A, Çubuk	3303295	4023463		9
+Topgözü PINAR Restaurant	Yuvarlakçay kenarı, Köyceğiz	2881064	3693890	1	9
+Topçuoğlu Balık Ocakbaşı	678. Sk, Kepez	3069514	3690710	1	4
+Topkapı Hamam and Sauna	Havaalanı Caddesi 72, Muratpaşa	3078956	3686248	33	9
+Topkapi the Beach Restaurant	Yalı Cd. No:73, Didim	2727868	3735609	1	9
+Özel Toprak Anaokulu	Hürriyet Caddesi 280/1, Aliağa	2697857	3881008	10	9
+Toprak Mahsulleri Ofisi	Milli Müdafa Cd. No:18, Çankaya	3285186	3991898		9
+Efe Toplu Konutları	1003. Sk, Ödemiş	2798656	3824250		4
+Tophane Yamaç Cafe	Cemal Nadir Cd. No:5, Osmangazi	2905902	4018695	2	9
+Nurettin Topçu İlkokulu	Mehmet Akif Ersoy Cad, 2. Etap No:17, Başakşehir	2878669	4110804	10	9
+Şaşmaz Elektronik Toptan	Soğanlı Cd. No:11, Güngören	2886219	4101649	33	9
+Metro Toptancı Market	Afra Cd No:2, Keçiören	3282418	3997080	33	9
+Istanbul Topkapi Universitesi	Prof. Muammer Aksoy Cad. No: 10, Fatih	2891744	4099485	11	9
+Eresin Hotels Topkapı	Turgut Özal Millet Cd. No:186, Fatih	2892639	4101904	4	9
+Maltepe-Topkapı/İstanbul	Davutpaşa Cad. Emintaş Kazım Dinçol Sanayi Sitesi No:81/135 -136, İSTANBUL	2891677	4102213	12	9
+Uranus Istanbul Topkapi	Mevlana Cd. No:112/1, Zeytinburnu	2890744	4101362	4	9
+Ladure İpek Toptan	Akbank Sultanhamam şubesi, Rüstempaşa mahallesi Marpuççular caddesi, Fatih	2897110	4101529	33	9
+Köşkeroğlu Baklava Tophane	Kemeraltı Caddesi 46A, Beyoğlu	2897963	4102630		9
+Üsküdar Toptanci Iletişim	Selmanı Pak Caddesi 58E, Üsküdar	2902077	4102563		9
+Halkbank Topçular Şubesi	Rami Kışla Cd. 77/A, Bayrampaşa	2891694	4104393	12	9
+Anadolubank Topçular Şubesi	Rami Kışla Cd. No:40 D:44G, Eyüpsultan	2892113	4104023	12	9
+Tophane Keyifli Nargile	Ayazmaderesi Cd No 15, Beşiktaş	2900674	4106107		9
+Toprak Özel Öğretim	Keykubat Sokak 7, Meram	3248888	3786988	10	9
+Birlik Toptan Market	TAŞCAMİ UZUNHARMANLAR CADDESİ NO 72-A, 42, Meram	3249255	3786124	17	9
+Şaban Topal İnşaat	Fetih Cd. No:78/D, Karatay	3252283	3788813		9
+Güzeller Ayakkabı Toptan	10694. Sk. No:6, Karatay	3253369	3792831	33	4
+Yuvam Toptan Perakende	Kütahya	2998075	3941740	33	4
+salon büşra topuz	3. Sk. No:2, Yıldırım	2912355	4018025	33	4
+Topuzlar Prefabrik & Konteyner	Aydınlı Mahallesi Aydınlık Caddesi Tan Sokak No: 4, Tuzla	2931946	4086110		9
+Topçuoğlu Halı Saha	Eşref Bitlis Cd. No:21, Ümraniye	2909734	4103633		9
+Topçular Ulu Camii	Narinli Sk No:5, İzmit	2993256	4078081	8	9
+Topçuoğlu Et Restaurant	Cinci Han Sk. 17/1, Safranbolu	3269353	4124487	1	9
+Topçu Oto Galeri	Atatürk Blv, Karabük	3264012	4120962	33	9
+Tiritci Topal Usta	Arslançayırı Köyü Yolu, Samsun	3566499	4101589		9
+Cengiz Topel Mahallesi	cengiz Topel Mahallesi, Kadirli	3608147	3735279	25	9
+Topaloğlu Et Lokantası	Perşembe	3778918	4104782	1	4
+Gökçeada Toplum Sağlığı Merkezi	Kızılay Caddesi 17, Gökçeada	2591578	4020260	5	9
+Topkapi Kuyumculuk Jewellery Ayvalık	Talatpaşa Caddesi 49, Ayvalık	2669271	3931856	33	9
+Selimiye Dagıtım ve Toplama Mudurlugu	İstasyon Cd. 1A, Edirne	2658313	4165783		9
+Topkaralar Rent a Car	Lara Cd. Oğuzcan Apt No:377/A, Muratpaşa	3079589	3685461		9
+Netfit Diyetisyen Necati Topal	Alanya	3202525	3654678	6	4
+Cengiz Topel High School	Müzeyyen Senar Cd. No:34, Güzelbahçe	2688366	3836621	10	9
+Tire Toptepe Aile Gazinosu	Tire	2774522	3808295	1	4
+Şehit Cengiz Topel Anaokulu	131. Sk. No:4, Gönen	2766130	4010430	10	4
+Onur Dugun Ve Toplanti Salonu	Zağnos Paşa Cd, Karesi	2787760	3964990		9
+Remax Toprak Emlak ve Gayrimenkul	Ali Çebi Cd. No: 44 / 1, Beylikdüzü	2865691	4099988		9
+Topkapi Inter Istanbul Hotel	Topkapı Cd. No:8, Fatih	2892811	4101917	4	9
+Topkapı Endüstri Malları Ticaret A.Ş.	Millet Caddesi 180, Fatih	2892846	4101796	10	9
+Demet Pilates by Demet Topa	Dr. Esat Işık Cd. No:49, Kadıköy	2902826	4098375		9
+Konyalı Topkapı Sarayı Lokantası	Topkapı Sarayı Müzesi Sultanahmet, Fatih	2898589	4101359	1	9
+Toprak Türkü Bar II	Beyoğlu Taksim Ticaret Meslek Lisesi, Tel Sokak 21	2898266	4103461	1	9
+Beyazgül Davet ve Toplantı Merkezi	Rami Kışla Cd. No:52, Eyüpsultan	2892107	4104057		9
+Balcı mobilya cengiz Topel	Cengiz Topel Cd. No: 13 34070, Eyüpsultan	2892841	4108232	33	9
+Cemil Topuzlu Açıkhava Tiyatrosu	Taşkışla Caddesi 8, Şişli	2899019	4104616		9
+Üzümlü Cengiz Topel Ortaokulu	Üzümlü, Beyşehir	3160410	3754049	10	9
+Topal Kadir Unlu Mamülleri	497. Sk. No:30, Merkezefendi	2908332	3778259	33	4
+MAYDA GOLD Toptan ALTIN	Yüzük Taşı İş Hanı, Mevlana Cd. Kat:1, No:110, Meram	3249966	3787151	33	9
+Cagri Dugun ve Toplanti Salonlari	1. Dere Sk. No:46, Uşak	2940847	3867569		9
+Tophane Semavi Kahve Evi	Bazu Sk. No:4, Selçuklu	3249852	3789168	2	9
+Nar Gross Toptan Market	Ahmet Hilmi Nalçacı Caddesi 108, Selçuklu	3249708	3789059	17	9
+Toprak Ana Kır Sofrası	Afyon Uşak Yolu, Banaz	2975521	3874134	1	9
+Topcu Ve Fuze Okulu Komutanlıgı	Topcu Ve Füze Okulu, Polatlı	3214972	3958404	10	9
+Opet Öztürk Toptan Petrol	İnönü Blv. No:346, Ceyhan	3581072	3705128	14	9
+Funda Avcı Toplum Merkezi	Şeyh Şamil Sk. No:65, Ceyhan	3580766	3701566		9
+Ersin Topcu Hair Studio	Barbaros, Bulvar216 AVM Kat, D:1, Ataşehir	2911067	4099461	33	9
+Şile Toplum Sağlığı Merkez	Üsküdar Cd. No:190 No:190, Şile	2960728	4117336		9
+Taraklı Toplum Sağlığı Merkezi	Kozcağız Sk. No:1, Taraklı	3049543	4039759		9
+Kocaeli Sivil Toplum Merkezi	Kocaeli Fuarı İçi, İzmit	2993805	4075961		9
+Alyans Toplanti ve Düğün Salonu	Sahil yolu caddesi, Kocaali	3083917	4107136		9
+Bemol Düğün Ve Toplanti Salonu	Çayli Mah, Dörtyol	3619217	3683448		9
+Sarikisla Toplum Sagligi Merkezi	Hastane Cd. No:27, Şarkışla	3641200	3935516	5	9
+Eskici Ayakkabı Toptan Satış	Malatya Cd. No:204, Adıyaman	3828811	3777671	33	9
+Çakırbey Toplantı ve Düğün Salonu	Kaşüstü Mahallesi, Devlet Karayolu Cd No:19/3, Yomra	3983718	4096663		9
+Cengiz Topel İmam Hatip Ortaokulu	Cami Cd. No:44, Kocasinan	3546832	3874519	10	9
+Nesli Bahar Düğün ve Toplantı Salonu	85242. Sokak 11B, Toroslar	3458900	3684443		9
+Tarsus Belediyesi Meclis Ve Toplanti Salonu	Tarsus	3492127	3692643		4
+Sancar Maruflu Sivil Toplum Yerleskesi	1851/10. Sk. No:3, Karşıyaka	2712077	3846743		4
+Topcuomer Konagi Tarihi Konak Lokantasi	Mahallesi, Sodra Sk. No:13, Milas	2777953	3731364	1	9
+Sandikli Nazmi Topcuoglu Ilkogretim Okulu	Sandıklı Mahallesi Sandıklı Caddesi No:1 İncirliova - AYDIN	2773061	3784349	10	9
+Asil Davet Düğün ve Toplantı Salonları	Panayır Öğretmen Aralığı Sokak No:38, Osmangazi	2906944	4024692		9
+Galeri Yazıcı Toptan Yapay Çiçek	İstoç 7. ada 23 numara, Bağcılar	2882803	4106818	33	9
+Topkapı Teknik Oto Sanayi Sitesi	Yılanlı Ayazma Yolu No:22, Zeytinburnu	2890991	4101747	27	9
+Erkani Tekstil Toptan Iç Giyim	Çilingir Sokak 4A, Meram	3249955	3786884	33	9
+Toprak Mahsulleri Ofisi Uşak Ajans	1. Ofis Sokak 2, Uşak	2940887	3866691		9
+Mavi Ay Topkapı Düğün Salonu	Tavşanlı	2946660	3955649		4
+Topalak Asmalı Aile Çay Bahçesi	Dörtler Mah. Topalak Sokak, Çukurova	3528052	3709554	1	9
+Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı	Mevlana Bulvarı 145, Çankaya	3281444	3990154		9
+NevGross Toptan Market / Gimat Şubesi	187. Cadde 129, Yenimahalle	3276390	3995752	17	9
+Topselvi Motorlu Taşıtlar Sürücü Kursu	Ayberk Sk. No:20/A, Kartal	2921668	4089899	10	9
+FENERBAHCE SK Topuk Yaylasi Tesisleri	"Bolu Dagi, Duzce", Maltepe	2909779	4095147	24	9
+Ali Toprak Sanayi Gayrimenkul Danismanligi	Mor Sumbul Sokagi Deluxia Palace No:5A D:388, Ataşehir	2910038	4099532		9
+Refika Baysal Toplum Sağlığı Merkezi	İkizler Sk, Bolu	3159509	4072814	6	9
+Yıldız Düğün Davet Toplantı Salonu	Hasret Sk. No:4, Bolu	3161741	4072544		9
+Kardan Beyaz Dugun ve Toplanti Salonu	5038. Sokak No:1, Adapazarı	3043471	4078634		9
+Ruh-u Revan Düğün Ve Toplantı Salonu	Mehmet Akif Ersoy Cd, Serdivan	3037141	4078711		9
+Toprakköprü Hacının Yeri Kuyu Kebabı	İnebolu Yolu, Kastamonu	3379246	4145047	1	9
+Saime Toptan Sosyal Bilimler Lisesi	Zonguldak	3179693	4146090	10	4
+Anpa Gross Mega Toptan Market AVM	38. Sk. No:6 E-5, Esenyurt	2867436	4100685	19	4
+Özel Topkapı Levon Vartuhyan Ermeni Okulu	Emin Molla Sokak 6, Fatih	2892811	4102251	10	9
+İstanbul İl Sivil Toplumla İlişkiler Müdürlüğü	Bankalar Caddesi 14, Beyoğlu	2897352	4102406		9
+Nar Gross Toptan Market Yaka Sube	Sivaslı Ali Kemal Cd. No:44 D:C, Meram	3245832	3787135	17	9
+Garanti BBVA Toptancilar Sitesi Konya Subesi	Adana Çevre Yolu Cd. No: 26, Karatay	3252691	3790762	12	9
+Kuveyt Turk Konya Yeni Toptancilar Şubesi	Karakayış Cd. No:287, Karatay	3252563	3790778	12	9
+Gimat Gıda Toptancıları Carsısı N Y	711/8. Sokak 184, Altındağ	3276688	3995760	1	9
+SETA: Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı	Nenehatun Cd No:66, Çankaya	3286777	3989902		9
+Beniz Kids Toptan Bebek ve Çocuk Giyim	Vişne Cd. No:146/A, Yıldırım	2910298	4019565	33	9
+Ankara Topraklık Ağız ve Diş Sağlığı Merkezi	Orhun Sokak 3, Çankaya	3287270	3992035		9
+İbb Sancaktepe Dr.Kadir Topbaş Kültür Merkezi	Barbaros Caddesi 4, Sancaktepe	2924492	4101491		9
+Toprakçılar Konak Butik Otel & Restauran Kastamonu	Mağara Sokak 2, Kastamonu	3377572	4138210	4	9
+Erzincan 59'uncu Topçu Eğitim Tugay Komutanlığı	59’uncu Topçu Eğt. Tug. K.lığı, Erzincan	3947684	3976985		9
+GoyaHub Hazır Ofis Sanal Ofis Toplantı Odaları	Deren Plaza, Şht. Nevres Blv. No: 10, Konak	2714048	3842796		9
+Esnan Ağız ve Diş Sağlığı Merkezi - Topkapı Şubesi	Merkezefendi Mahallesi Mevlana Caddesi No:94 Kiptaş Merkezevler, Zeytinburnu	2890879	4101018	6	9
+Saray Plaza ( Düğün ve Toplantı Salonu & Gösteri Merkezi )	Hatay otogar yani, Antakya	3613502	3623267		9
+Didi M3anu Topluca Köyü Çamlıhemşin Rize	Rize çamlıhemşin topluca köyü	4102434	4106383		9
+Özlüce Nurettin Topçu Kız Anadolu İmam Hatip Lisesi	Açelyalı Sokak No:2, Nilüfer	2888951	4022291	10	9
+Mosaic Lamp Manufacturer Karlık Turistik Telkari Mozaik Lamba Imalat Toptan	Aslantepe Sokak 18A, Bayrampaşa	2889929	4104123	21	9
+Bizim Toptan	Zanaatkarlar Caddesi 7, Keşan	2661549	4085984	33	9
+Bizim Toptan	Belgradkapı Yolu 12, Zeytinburnu	2891952	4100125	19	9
+Bizim Toptan	Kazım Karabekir Caddesi 68, Elazığ	3923784	3866629	33	9
+Topuz Nalburiye	Sarıca Paşa Cd. No:25, Edirne	2655974	4167620	33	9
+Toprak Otel	978. Sk No.14, Muratpaşa	3072466	3689310	4	4
+TopÇU İNŞAat	Erzurum Kongre Cd. No:116, Esenyurt	2866079	4104195		9
+TOPÇU AUTO	BUCA, İNÖNÜ MAH. 677/19 SK NO:123/Z025, Otokent Zemin Kat A Kapı	2714062	3835102	33	9
+Topac Anaokulu	Caher Dudayev Blv No:162/A, Karşıyaka	2709542	3846406	10	9
+Toprak Turizm	Fevzipaşa Cd. No:133, Fatih	2894488	4102214		9
+Seher Toptan	Kestelli Cd. Harputlu İş Hanı No :120/7, Konak	2713414	3841796	33	9
+Bereketli Topraklar	Yaprak Sk. No:3, Mudanya	2893246	4028380		9
+Topkapı Okulları	Başakşehir	2879409	4107399	10	4
+Topkapi Okullari	Başakşehir	2880741	4108019	10	4
+Topkapi Museum	Cankurtaran Mah, Fatih	2898056	4100571	21	9
+Toprak Yayıncılık	Neşet Ömer Sk. No:15/4, Kadıköy	2902253	4098933		9
+Topçuoğulları Baklava	Rami Kışla Cd. rami Gündoğar iş merkezi no:68 kapı:124 34055, Eyüpsultan	2891960	4104186	33	9
+Petra Topağacı	Prof. Dr. Orhan Ersek Sok. 18/7, Şişli	2899506	4105106	2	9
+topbaş otomotiv	İbrahim Öztürk caddesi 1260 sokak no:9/B, Pamukkale	2910761	3775723		9
+Toprak Landart	Atatürk Blv. No:209 D:1A, Odunpazarı	3049882	3976134	33	9
+Topraklık/Ankara	Kıbrıs Cad. No:21 Topraklık ÇANKAYA, ANKARA	3286916	3992427	12	9
+İsmail topal	Tunalı Hilmi Cd. No:70 D:12, Çankaya	3286128	3990754	33	9
+Topaloğlu Yapı	adapazarı caddesi no:21, Karasu	3065723	4110246		9
+Topaloğlu Balıkçılık	19 Mayıs	3608252	4149377	1	4
+Topçam Turizm	Tokat Otogarı	3655894	4032854		9
+Topçuoğlu Mosque	Topçuoglu cami karsisi, Şehitkamil	3735293	3706882	8	9
+Topuzlar Kıraathanesi	Kelkit	3943540	4012788	1	4
+toparlak köyü	merkez köyü, 107-14adanın yeri, Erzurum	4139935	3989821	4	9
+Topal Group	Silopi Yolu Bölge Trafik Karşısı, Cizre	4221791	3732348		9
+Cengiz Topel İlkokulu	3043. Sk, Torbalı	2736261	3815380	10	4
+Cengiz Topel İlkokulu	Ahmet Mor Sk. Pk:57200, Boyabat	3476514	4146951	10	9
+Paşa Çadırı Tophane	Cumhuriyet Cd. No:78, Muratpaşa	3070184	3688662	2	9
+Medstar Topçular Hastanesi	Tarım Mh. Perge Blv. No:19 MURATPAŞA/ANTALYA	3073972	3688542	13	9
+Cengiz Topel Ortaokulu	Saray Cd, Silifke	3393030	3637187	10	9
+MUPO Toptan-Pazarlama	EGE MAH.408 SOKAK ÖZSÜRÜCÜ SUİTES A BLOKA Blok, Kuşadası	2727918	3786275		9
+Turhan Avm Toptan	Ağalar Cd. No:7, Torbalı	2736393	3815019	33	9
+Toptancı Hali Burhaniye	Geriş Mahallesi, Burhaniye	2697643	3951187		9
+Atça Toptancı Hali	Sultanhisar	2821684	3788436		4
+Toprak Kebap Salonu	Ödemiş	2798628	3823591	1	4
+Nadide Topkapı Anaokulu	501. Sk. No:2, Nilüfer	2890657	4021656	10	4
+Viapot Toprak Ürünleri	Mustafakemalpaşa Organize Sanayii, Mustafakemelpasa	2830172	4000419		9
+Mehdi Toprak FSM	Fatih Sultan Mehmet Blv, Nilüfer	2897945	4022524	33	9
+Alp Toptan Denizli	Menderes Bulvarı 11, Merkezefendi	2904232	3783646		9
+Toprak Fight Club	TOPRAK FIGHT CLUB, Bağdat Cd no34 F dükkan 6, Esenyurt	2866753	4101900		9
+Toprak Emlak Ofisi	Demir Romance Sitesi - Zümrüt, Fedakar Sk. No:11 D:9, Esenyurt	2863516	4101445		9
+Uyar Şirketler Topluluğu	Çalışkan Sokak 4, Küçükçekmece	2880822	4103156		9
+Toprak Gayrimenkul ve Yatırım	Fevzi Çakmak Blv. NO:47 K:1, Kırklareli	2722039	4173385		9
+Metro Toptancı Market	Ankara Cd. No:273 D:273, Kartepe	2999435	4075592	33	9
+Topkapı Odin Center	Gümüşsuyu Cd. No:28, Zeytinburnu	2890987	4102474		9
+Doğa Koleji Topkapı	Topkapı Mah. Bican Bağcıoğlu Yokuşu, Topkapı Meydanı No:53, Fatih	2892969	4101975	10	9
+Topkapı Liderim Anaokulu	Kalburcu Mehmet Çeşmesi Sk. No:6, Fatih	2892634	4101749	10	9
+Topkapı Fatih Veteriner	Millet Caddesi 118, Fatih	2892956	4101736	33	9
+Topkapi Sarayi Harem	Kemeraltı Caddesi, Beyoğlu	2898000	4102644	21	9
+Toptan Bikini Mayo	Giyimkent 8. Sk. no: 100 A, Esenler	2887244	4106817	33	9
+Topçular Semt Polikliniği	Abdi İpekçi Cd. No:197, Bayrampaşa	2891363	4104774	5	9
+Guryapi Toptan Perakende	MERKEZ, 1842. Sk. No:19, Karaman	3323242	3718303		9
+Topspin Tenis Akademisi	1601. Cadde, Çankaya	3276359	3988359		9
+Güngördü Gıda Toptan	Macun mahallesi 187 Cadde Gimat Türeli Gross Hall, No:54/116, Yenimahalle	3276479	3995874	33	9
+Ankara Toptanci Hali	Toptanci Hal No 116, Yenimahalle	3282653	3995262	33	9
+Kestel Toplu Konutlar	Yeni Mah, Kestel	2920915	4018983	4	9
+10 Numara Toptan	Kasım Önadım Blv. No:128/A, Yıldırım	2908871	4018655	33	9
+By Kuaför Şaban Topçu	Zeytín Dali Cd No:7, Pendik	2925385	4089419	33	9
+Toprak Reklam Ajansı	Yeşilova Eczanesi, Dağ Çiçeği Sokak 17, İzmit	2997339	4079174		9
+Topuzoğlu Veteriner Kliniği	Muradiye Cd. No:9/2, Safranbolu	3267471	4124962	33	9
+Toprak Veteriner Kliniği	İsmailbey, İsmailbey Mahallesi Kışla Caddesi Necatibey Apartmanı, Kastamonu	3377964	4138759	33	9
+Grostan Toptan Market	Çeçenistan Cd. No:150, Tokat	3653759	4033254	18	9
+Lider Toptan Market	Orhan Sezal Blv, Onikişubat	3691669	3756503	33	9
+Topçam Sürücü KURSU	Tokat Nova da konutları	3655278	4033706	10	9
+Topçuoğlu Düğün Salonu	32. Sk, Seydiler	3371889	4161988		4
+Toprak Beach Cafe PANSİYON	Edremit	2665839	3955325	2	4
+Cengiz Topel Orta Okulu	506. Sk, Finike	3014560	3630131	10	4
+Antalya Topcular Vatan Okullari	Aspendos Blv. No:147, Muratpaşa	3075966	3689651	10	9
+Cengiz Topel Ilkogretim Okulu	Hamit Deniz Sk. No:15, Adapazarı	3040219	4079690	10	9
+Cengiz Topel İlköğretim Okulu	Onur Sk, Turhal	3606347	4038474	10	9
+Şehit Selim Topal Ortaokulu	268/2. Sk. No:2, Buca	2716639	3837957	10	4
+Tarsus Cengiz Topel Lisesi	Atatürk Cd, Tarsus	3488268	3691968	10	9
+Doğanay Toprak Sanayi ve Ticaret A.Ş.	8. Cd. No:15, Torbalı	2740303	3812148		4
+Topkapı Garden Düğün Salonları	7033/1 sokak no:8 D:Pınarbaşı, Bornova	2726438	3842895		9
+Saltanat Kebap Bursa Tophane	Osmangazi Mah. 2.Osmangazi Cad, Haraçcı Çk. No:7	2905828	4018545	1	9
+Kıvanç Yapı Malzemeleri Toptan	2. Mutlular Cd. No:61, Osmangazi	2901950	4022700	33	9
+Topkapi Beylikduzu Campus Schools	330. Caddesi No:10, Esenyurt	2864940	4102655	10	9
+Uğur Okulları Topkapı Kampüsü	Cebe Ali Bey Sk. no:12, 34010, Zeytinburnu	2890665	4102183	10	9
+Topkapı Ticaret Merkezi 1	Yedikule Çırpıcı Yolu No:3/5, Zeytinburnu	2891068	4101758		9
+Topkapı Müzesi Alay Köşkü	Alemdar Cd, Fatih	2897832	4101100	21	9
+Çal Toplum Sağlığı Merkezi	Sağlık Caddesi 3, Çal	2939674	3808220	5	9
+Armada Avm - Toptancı Marketi	Karababa Sokak 28/a, Selçuklu	3248855	3789680	19	9
+Soz Toplu Tuketim Magazalari	MİLLİ, Birlik Cd. NO:98, Afyonkarahisar	3053294	3876242	17	9
+Toprak Ağız ve Diş Polikliniği	61030. Sk. No:5, Seyhan	3532500	3699324	6	4
+Topkapı Sarayı Apart Rezidans	Saatçi Hoca Cd. No:57, Nevşehir	3472045	3862925	4	9
+Topalak Kasabı ve Kebap Salonu	Topalak Sokak no.225, Çukurova	3527673	3709444	1	9
+Prof. Dr. Onur Topçu	Dumlupınar Bulvarı 274, Çankaya	3274577	3990734	6	9
+Prof. Dr. Onur Topçu	Dumlupınar Bulvarı 274, Çankaya	3275341	3990820	6	9
+Adalar Toplum Sagligi Merkezi	Lalahatun Sk No:55 D:43, Adalar	2912763	4086973	6	9
+Ayba Toptan Boya Hirdavat	Altındağ	3289520	3996048	33	4
+Şht. Cengiz Topel İöo	3145. Sk, Gölcük	2978250	4071705	10	4
+Gebze Toplum Sağlığı Merkezi	1120. Sokak 21, Gebze	2944130	4080007	6	9
+Cilbab Eşarp Toptan Perakende	Cahar Dudayev Sokak 2A, Sultanbeyli	2926983	4096644	33	9
+Cengiz Topel Spor Tesisleri	Billur Sk. No:30, Ümraniye	2909462	4101837	24	9
+Zırhlıoglu Toplu Tuketim Izmit	D-130 Karayolu Cad No:213, Başiskele	2996077	4075527	33	9
+Topel Deniz Hava Ussu	Tepe Tarla Mh, Kartepe	3007670	4073114		9
+Kömürcü Toprak Sanayi ve Ticaret	Çevre Yolu Blv. No:193, Çorum	3493738	4055748		9
+İzci Düğün ve Toplantı Salonu	Kökçü Sk, Adapazarı	3040133	4078103		9
+Ovacık Toplum Sağlığı Merkezi	Pk:78500, Çatalyol Cd, Ovacık	3291991	4107537	6	9
+Suruç Toplum Sağlığı Merkezi	11 Nisan Caddesi 186, Suruç	3842612	3698222	6	9
+Eyübiye Toplum Sağlık Merkezi	Karanfil Sk. No:2, Eyyübiye	3878618	3715405	6	9
+Seydiler Toplum Sağlığı Merkezi	Şht. Yasin Ölmez Cd, Seydiler	3372189	4161556	6	9
+Durağan Toplum Sağlığı Merkezi	Yusuf Kemal Tengirşek Cd, Durağan	3505290	4141953		9
+Topraklar Otomotiv-New Holland	Cumhuriyet Caddesi 124, Ardahan	4270464	4111182		9
+İrce Takı Tasarım imalat toptan	Tonguç Caddesi 9D, Muratpaşa	3068939	3689397	33	9
+Midu Coffee & Tea - Kahve Toptancısı	1202. Sk. Gıda Çarşısı No:57/E, Konak	2716279	3842768	2	9
+Balıkesir Grand Düğün ve Toplantı Salonu	Gülmez Sokak 3, Karesi	2788104	3966475		9
+Çırağan Bademli Düğün ve Toplanti Salonlari	Otobüs Durağı, Sanayi Caddesi No 49/a, Mudanya	2893502	4028772	1	9
+Yame gıda toplu tuketim urunleri	112. Sokak 20, Nilüfer	2892847	4021393		9
+Selimoğulları Plaza Düğün ve Toplantı Sarayı	Recep Tayyip Erdoğan Blv NO: 40, Osmangazi	2900357	4024405		9
+Engross Toptan ve Perakende Alemdar Şubesi	Çelebİ Mehmet Blv. No:212, Osmangazi	2904064	4021128	33	9
+Cengiz Topel& Meşhur Sarıyer Börekçisi	Aksemsettin Mah, Eyüpsultan	2892776	4108156	1	9
+Göksu iletişim toptan & perakende satış	İstanbul Caddesi 58, Karatay	3250134	3787415	33	9
+Çünür Toplu Konut İdaresi İlkokulu	5444. Sk. No:2, Isparta	3053821	3781916	10	4
+Mehmet Şen Topal Hoca Camii	Ekinciler Sk. No:4, Karatay	3251502	3786672	8	9
+Seranet Toptan Seramik Fayans İmalatı	Adana Çevre Yolu Caddesi 97, Karatay	3254426	3788369	33	9
+Aksesuar Dünyasi Konya Toptan Perakende	Fatih Mahallesi Sanayi Caddesi, Eski sanayi No:63/65, Selçuklu	3249451	3789870	33	9
+Açıköğretim Fakültesi Öğrenci Topluluğu AÖF	Anadolu Üniversitesi Eskişehir, Tepebaşı	3050019	3979105	11	9
+Nurettin Topçu İmam Hatip Ortaokulu	Yüreğir	3536756	3699446	10	4
+Seshane Sürdürülebilir Toplantı ve Etkinlik Oteli	Seniye İsmail Hanım Caddesi 4, Beykoz	2926694	4116240		9
+Toplu Konut İdaresi Anadolu Lisesi	1. Meşrutiyet Caddesi 3, Etimesgut	3262720	3997487	10	9
+Çekmeköy Toplum Ruh Sağligi Merkezi	Bahar Sokak 19, Çekmeköy	2919285	4101435		9
+Ekol Gross Toptan Satış Mağazaları	Bolu Caddesi 195, Düzce	3118689	4082807	19	9
+Has Otel Toplantı ve Düğün Salonu	Eski Sümerbank Cd, Reyhanlı	3657029	3626861	4	9
+Duru Düğün, Davet ve Toplantı Salonu	Altınkaya Cad No:93, Bafra	3588315	4156579		9
+Antalya Büyükşehir Belediyesi Tophane Çay Bahçesi	Cumhuriyet Meydani, Muratpaşa	3070245	3688611	2	9
+İbb Deniz Köşk Toplantı Ve Davet Salonu	Kemal Sunal Caddesi 9, Avcılar	2874298	4097395		9
+MSGSÜ Tophane_i Amire Kültür Sanat Merkezi	Boğazkesen Caddesi 2, Beyoğlu	2898083	4102746	21	9
+Atiker Deluxe Karatay Toplantı Ve Düğün Merkezi	Alaaddin Kap Caddesi 126, Karatay	3253502	3786630		9
+Bizim Toptan Satıs Magazaları Karaman Subesi	Sanayi Cad No:40, Karaman	3323531	3718474	17	9
+Ataşehir salon trio toplantı ve davet salonları	3004. Cadde 16, Ataşehir	2909065	4099778		9
+Emel&Burcu toptan gida hendek/sakarya	Yeni mahalle. 2074 sokak, Hendek	3073441	4079432	33	9
+Kastamonu Sebze Meyve Gida Toptancilar Sitesi	Kastamonu Sebze Meyve Gıda Toptancılar Sitesi No:63	3377713	4141714	17	9
+İki Bey Toptan İç ve Dış Ticaret	60429. Sk. No:30, Şehitkamil	3744105	3708474	33	4
+Batman Toptancı ve Sebze Meyve Hal Kompleksi	Pazaryeri, Batman	4110180	3790417	17	9
+Lice Halis Toprak Vakfı Devlet Hastanesi	Diyarbakır Caddesi 152/19, Lice	4064268	3845416	6	9
+İBB Toplu Ulaşım Hizmetleri Müdürlüğü Ruhsat Birimi	Fatih	2893168	4102828		4
+Celalettin Adıyaman Adaklık Kurban Toptan Satış ve Kesimi	Lalebahçe Mahallesi İlkokul Sokak No :18/ A, Meram	3243214	3784140		9
+Dündarlar Bebe (Bursa toptan bebe çocuk giyim)	Vişne Cd. No:178-1, Yıldırım	2910585	4019574	33	9
+Ün Tarım Antalya - Toptan Çiçek - Toptan Kesme Çiçek	Antalya Cd. No:340, Kepez	3076160	3694184	33	9
+TRSM Toros Devlet Hastanesi Toplum Ruh Saglıgı Merkezi	5122. Sokak, Akdeniz	3462678	3680190	6	9
+Nilüfer Nefes Restaurant & Bahçe & Toplantı Salonları Nilüfer/BURSA	Agora Çarşısı, Nilüfer	2898406	4021502	1	9
+Nilüfer Nefes Restaurant & Bahçe & Toplantı Salonları Nilüfer/BURSA	Agora Çarşısı, Nilüfer	2898421	4021788	1	9
+Irdas PVC Pencere Aksesuarlari Hirdavat ve Nalburiye Toptan ve Perakende	Çakırcalı Cd. No:14, Gaziosmanpaşa	2888216	4107787		9
+Alpu Bozan Veli Topçu Ortaokulu & Bozan Bey İlkokulu	Atatürk Mah.Fatih Cad.Bozan Kasabası ALPU	3110156	3978746	10	9
+Hanezza Wholesale Plus Size Women's Clothing - Büyük Beden Toptan Bayan Giyim	Merkez Mahallesi Abdi İpekçi Caddesi No:22/A GÜNGÖREN İSTANBUL	2887054	4101803	33	9
+Toparlar Ortaokulu	Hacı Molla Mehmet Caddesi, Koycegiz	3017782	3658773		9
+Tophane Parkı	Meclis-i Mebusan Cd, Beyoğlu	2898181	4102692	20	9
+Toprak Garden	Oymapınar yolu 7 km, Antalya	3149292	3683910		9
+Toprak Optik	3. Meltem Sk. 43/A, Osmangazi	2904779	4021434	33	9
+Topkapı Restaurant	Topkapı cad, fatih ist No:44	2892748	4102119	1	9
+Toprak elektronik	Atatürk Bulvarı 37A, Kemalpaşa	2741898	3842702	33	9
+Toprak Restorant	8f3f60234ce2aa3, Nazilli	2834861	3793283	1	3
+Topcuoğlu kuruyemiş	Hacıbey mahallesi Sümer oral caddesi Barışmanço parkı çaprazı, Alaşehir	2851099	3835086	33	9
+Topcan Pompa	539. Sk. Yavuz Sanayi Sitesi No:27, Salihli	2814796	3849011	27	9
+Tophane İlkokulu	Osmangazi Çk. Sk. No:1	2905692	4018684	10	9
+Avlu Tophane	Osmangazi	2905735	4018582	2	3
+Toprak Emprime	3/4, Bağlar Mh., Çeşmealtı sokak No:21, Bağcılar	2882469	4102881		9
+Topkapılı Otomotiv	topkapı maltepe mah.yılanlı ayazma yolu cad.türkkan san sit, Zeytinburnu	2890571	4101659	28	9
+Tattoo Toprak	Nisbetiye Cd no:14/C, Beşiktaş	2901700	4107460		9
+Topya Güzellik	Mıra Guzellık Merkez, Yavuz Sultan Selim Caddesi 15B, Merkezefendi	2908527	3776355	33	9
+Topkaya Koyu	Topkaya Köyü, Mahmudiye	3101017	3963071		9
+Tophane Sanat	Adana Nargile Cafe Tophane Adana Buz, 68045. Sk. No:10, Seyhan	3531659	3702335		9
+Topçam Mobiliya	İzmit	2995143	4077046	33	3
+AdemoĞLu Toptan	Cevdet Komit Cd. no:32, Düzce	3115947	4083350	33	9
+Yonca Toptan	yeni çarşı bostan sokak, Zonguldak	3179010	4145140	33	9
+Topaktaş Yaylası	Ç. Topaktaş Sokak 5, Dörtyol	3633323	3682512		9
+Topaloğlu Ticaret	Hal Cd, Bafra	3589932	4157223	33	9
+Topçu Dondurma	Ünye	3728743	4112867	33	3
+Toprak parfumeri	Mehmet Ünlütürk Cd. no:2B, Kilimli	3183921	4149133	33	9
+Cengiz Topel İlkokulu	Atatürk Blv. No:109, Ortaca	2876699	3683850	10	9
+Cengiz Topel İlkokulu	Kudret Döşeme Cd. No:38, Dinar	3016912	3807246	10	9
+Cengiz Topel Ilkokulu	Şehit Yzb. T. Güngör Caddesi 33, Odunpazarı	3051544	3975740	10	9
+Cengiz Topel İlkokulu	Cengiz Topel Cd. 36-1, Haliliye	3878913	3716117	10	9
+Binbaşıoğlu Toptan Ayakkabı	61. Sk. No:8, Muratpaşa	3070172	3689229	33	3
+MUPO Toptan-Pazarlama	EGE MAH.408 SOKAK ÖZSÜRÜCÜ SUİTES A BLOKA Blok, Kuşadası	2726946	3786106		9
+Neşeli Topluluk Anaokulu	2040/2. Sokak 3, Karşıyaka	2708202	3846934	10	9
+TopÇU Tekel Bayİ	Hacıevhat Mahallesi Uzunköprü Caddesi, Malkara	2689863	4089303	33	9
+Utaem Toplantı Salonu	Menemen	2704292	3862518	10	3
+Bizim Toptan Market	617. Sk. No:3, Bayraklı	2718365	3846606	33	3
+Ege tarım toptankesmeçiçek	1561. Sokak 38, Konak	2717045	3843847	33	9
+Kuaför Ömer Topsakal	Mimar Sinan Cd. No:34, Nazilli	2832768	3791827	33	9
+Hatipoğlu Toptan Gıda	Reddi İlhak Cd. No:83, Alaşehir	2851660	3835152	17	9
+Tophane Şahadet camii	Osmangazi	2905530	4018869	8	3
+Tophane Şahadet camii	Osmangazi	2905603	4018636	8	3
+Toprak Sahne Avcilar	Marmara Sahil Sokak 13, Avcılar	2871354	4097243		9
+Nurettin TopÇU Ilkokulu	Karadeniz Cd. No:88 D:88, Ümraniye	2915554	4103078	10	9
+Toprakhan Doğal Tarım	Eskitaşlı, Lüleburgaz, Kırklareli, Türkiye	2740113	4149143	17	9
+Op.Dr. Mithat Topal	Süleyman Demirel Bulvarı 7E, Başakşehir	2879368	4107452	6	9
+Metro Toptancı Market	Üst, Çamçeşme Mah, Tersane Cd, Pendik	2927786	4086704	19	9
+Beyaz Park Topkapı	Davutpaşa Caddesi 34, Zeytinburnu	2890376	4102076		9
+Topkapı Sur Içj	Gazi Kemal Caddesi 20, Bayrampaşa	2892557	4102179		9
+Öz Topaloğulları Makina	İ.M.Ç. 6. Blok, Unkapanı Caddesi 15A, Fatih	2895812	4101790	33	9
+Bondy (Toptan Mağaza)	Hobyar Kendros Han Hocahanı Sokak No:24/B, Fatih	2897285	4101307	33	9
+Toplum Tıp Merkezi	İsmet Paşa Cd. No:44, Sultangazi	2889813	4110252	5	9
+Izzetpasa Toplum Merkezi	Vefa Poyraz Caddesi 1, Şişli	2898738	4106821		9
+Dr. Murat Topoğlu	Akın İş merkezi, Geçit Sokağı No:4, Şişli	2898783	4106627	6	9
+Topağacı gurme şarküteri	Fargo Apt, Nişantaşı Ihlamur Yolu Sok. No:24/A, Şişli	2899557	4105117	1	9
+Toprak Kardeşler Restaurant	Mahmudiye\n, Sivrihisar	3155007	3943400	1	9
+Topuzoğulları Turizm Taşıma	167. Sk. No:17 D:E, Karaman	3321234	3718186		3
+Kasım Topak Ortaokulu	Mezarlık Ardı Sk. No:1, Ereğli	3403875	3751983	10	9
+Yeni Toprak Otel	559. Sk. 30 C, Aksaray	3402565	3837193	4	3
+Kuaför Metin Topaloğlu	Uslu Sokağı 38/B, Mamak	3289430	3993424	33	9
+Topaloğlu Grup Orman	Alemdağ Cd No:427, Ümraniye	2915676	4101687	33	9
+Acarlar Şirketler Topluluğu	Acarlar Mahallesi Acarkent Sitesi, Acarlar İş Merkezi No:22, Beykoz	2914713	4112175		9
+Krs Toptan Market	Esentepe Cd. no:96, Körfez	2979745	4076564	17	9
+Topçular İlk Okulu	Uygar Sk. No:113, İzmit	2994013	4077668	10	9
+Toprak Perde Site	Işık Yönder Cd. 47/1, Zonguldak	3177070	4145087	33	9
+Dostlar Lokantasi Toprakkale	Atatürk Caddesi 27, Toprakkale	3609551	3705431	1	9
+Dostlar Lokantasi Toprakkale	Atatürk Caddesi 27, Toprakkale	3614557	3706750	1	9
+Toprakkale-Ceyhan Yolu	Toprakale Ceyhan Yol, Toprakkale	3611935	3700502		9
+Galgamaç-Toprakhisar Kanyonu	TOPÇALI MAHALLESİ, Kahramanmaras	3652918	3754078		9
+Topçam Sürücü KURSU	Tokat Nova da konutları	3655354	4033232	10	9

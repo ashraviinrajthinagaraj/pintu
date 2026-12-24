@@ -1,0 +1,401 @@
+#3_53_81 3_79_74 3_79_75 3_51_80 3_64_83 3_78_81 3_53_80 3_52_80 3_73_82 3_68_83 3_58_80 3_59_80 3_55_79 3_52_76 3_56_73 3_53_78 3_65_79 3_52_77 3_53_77 3_56_80 3_52_79 3_53_76 3_59_81 3_55_73 3_67_72 3_54_77 3_60_81 3_59_82 3_60_72 3_55_75 3_60_82 3_53_79 3_52_78 3_64_80 3_69_77 3_65_80 3_72_74 3_61_76 3_74_79 3_75_80 3_76_74 3_57_74 3_69_82 3_73_76 3_57_73 3_53_82 3_54_80 3_77_81 3_56_76 3_69_78 3_81_81 3_83_81 3_59_79 3_69_73 3_75_79 3_51_79 3_76_81 3_58_73 3_58_72 3_61_72 3_55_80 3_66_82 3_70_81 3_59_77 3_77_76 3_78_75 3_84_77 3_62_81 3_63_73 3_61_79 3_72_73 3_75_81 3_52_81 3_62_82 3_54_74 3_56_82 3_54_82 3_69_75 3_76_76 3_69_74 3_53_83 3_64_72 3_75_76 3_78_82 3_52_82 3_65_83 3_79_80 3_71_78 3_64_79 3_60_79 3_67_74 3_59_78 3_52_83 3_55_78 3_57_80 3_54_73 3_73_81 3_65_82 3_63_76 3_56_75 3_57_81 3_67_82 3_58_81 3_66_78 3_54_75 3_59_72 3_59_73 3_57_76 3_80_76 3_71_81 3_61_73 3_60_76 3_55_83 3_69_76 3_63_81 3_68_76 3_68_77 3_58_82 3_65_78 3_55_74 3_54_78 3_66_76 3_63_79 3_77_78 3_68_73 3_55_76 3_60_80 3_64_82 3_61_74 3_60_73 3_70_74 3_70_73 3_61_81 3_57_82 3_76_79 3_62_76 3_61_82 3_56_74 3_66_81 3_58_78 3_54_79 3_70_80 3_80_80 3_62_73 3_68_75 3_72_82 3_61_80 3_71_73 3_60_75 3_73_79 3_72_81 3_66_83 3_87_80 3_82_82 3_65_72 3_82_74 3_69_81 3_66_72 3_64_73 3_71_80 3_57_79 3_65_73 3_66_73 3_62_77 3_63_82 3_76_75 3_67_73 3_80_81 3_68_72 3_80_74 3_63_75 3_58_77 3_59_75 3_56_78 3_77_74 3_72_77 3_65_74 3_62_74 3_83_82 3_70_79 3_72_76 3_85_79 3_56_79 3_72_75 3_54_76 3_54_81 3_79_81 3_74_74 3_69_83 3_73_80 3_78_76 3_82_75 3_71_72 3_63_74 3_76_80 3_63_77 3_84_82 3_68_82 3_58_74 3_57_78 3_67_81 3_70_78 3_55_81 3_79_76 3_71_82 3_64_74 3_70_82 3_84_81 3_62_75 3_59_76 3_67_83 3_78_77 3_64_76 3_75_75 3_74_76 3_76_78 3_66_80 3_88_79 3_58_76 3_55_82 3_74_82 3_55_77 3_72_79 3_57_75 3_77_73 3_70_77 3_61_77 3_74_81 3_79_82 3_56_77 3_57_77 3_58_75 3_77_80 3_58_79 3_75_74 3_65_75 3_78_80 3_64_81 3_67_79 3_64_75 3_77_75 3_77_79 3_87_79 3_85_80 3_73_73 3_60_78 3_70_83 3_73_74 3_71_83 3_62_80 3_61_78 3_81_82 3_81_80 3_70_76 3_54_83 3_86_81 3_71_76 3_69_79 3_54_84 3_59_74 3_56_83 3_62_79 3_60_74 3_65_76 3_80_73 3_69_80 3_61_75 3_66_79 3_72_80 3_74_77 3_64_77 3_60_77 3_80_75 3_83_75 3_65_77 3_74_80 3_62_78 3_67_75 3_75_82 3_75_78 3_84_80 3_63_78 3_78_74 3_64_78 3_65_81 3_66_74 3_75_73 3_68_74 3_66_75 3_67_76 3_71_74 3_67_77 3_85_77 3_70_75 3_71_75 3_71_77 3_67_78 3_68_78 3_68_79 3_74_73 3_71_79 3_67_80 3_78_73 3_85_82 3_68_81 3_63_80 3_68_80 3_81_78 3_81_79 3_72_72 3_73_78 3_83_76 3_72_78 3_73_72 3_71_71 3_72_71 3_83_77 3_85_81 3_79_79 3_82_78 3_85_76 3_73_75 3_74_78 3_74_75 3_72_83 3_73_77 3_81_74 3_63_83 3_84_79 3_76_73 3_81_75 3_75_77 3_76_77 3_77_77 3_85_78 3_78_79 3_78_78 3_79_77 3_80_79 3_79_78 3_80_77 3_81_76 3_66_84 3_83_78 3_70_84 3_81_77 3_80_78 3_82_77 3_82_76 3_77_82 3_83_80 3_80_82 3_84_78 3_82_81 3_82_79 3_83_74 3_84_76 3_84_75 3_85_75 3_84_74 3_85_74 3_82_80 3_83_79 3_86_77 3_87_77 3_86_78 3_86_79 3_86_80 3_88_80 3_89_74 3_88_78 3_87_78 3_87_74 3_86_74 3_86_75 3_86_76 3_87_76 3_88_77 3_88_76 3_88_75 3_87_75 3_88_74 3_86_82 3_87_81
+Koyluce	Çavuşbaşı Cd. No:12/C, Çekmeköy	2917277	4103078	17	9
+Bizim Köy	Çakırlar Yolu Üzeri No:188 Bahtılı Mevkii Merkez, Antalya	3058812	3689379	1	9
+Koyuncuoglu Improvement	Atatürk Blv. No:216, Bodrum	2737115	3705636	33	9
+Flamingo Köy	Cevizlik Sk No:43, Çatalca	2844579	4118921	1	9
+Köyüm Pide	Neighborhood, Atatürk Street No: 11-B, Kadıköy	2908014	4098129	1	9
+Alabağ köyü	Alabağ köyü, Konya	3226185	3821041	4	9
+Çiçek Köy	Şambayadı mahallesi, şambayado unnaned road 01170 çukurova/adana	3518809	3704174	1	9
+marmara Köylüce	Dedepaşa Cd No:34, Pendik	2932753	4093501		9
+Assos Kadırga Koyu	Kadırga Mevkii No: 14, Ayvacık	2636782	3948492	4	9
+Datca Kızılbuk Koyu	Datça kızılbük	2757799	3668422	1	9
+Kaptan Koy Orhaniye	Orhaniye Koyu, Marmaris	2812965	3676471	1	9
+Çatıaltı Köy Kahvaltısı	İstiklal Caddesi No:9/A, Manavgat	3145168	3680864	1	9
+Aktuğ Köy Kahvaltısı	Çiçekliköyü, Akasya Sk No:23, Bornova	2728988	3849667	1	9
+Eski Köy Restaurant	Severcan Cd. No:2, Bodrum	2741305	3703968	1	9
+Papara Koy kahvaltisi	Bodrum	2748980	3703440	1	4
+Köyceğiz Devlet Hastanesi	Fevzi Çakmak 1.Sokak No:1, Köyceğiz	2867996	3698021		9
+Birgi Köy Evi	İmam Birgivi Sk. No:6, Ödemiş	2806745	3825706	33	9
+Eski Köy Kahvesi	Ray Sk. No 2 D:G, Bakırköy	2887342	4098000	2	9
+Köyce Gurme Restaurant	Yıldız Apt, Dersaadet Cd. No:38D, Tuzla	2933260	4087289	1	9
+Papuli Köy Evi	Küme Evleri No:232, Karamürsel	2963166	4067799	4	9
+Koylum Manti Evi	Adatepe Cd. No:21, Maltepe	2915179	4093187	1	9
+Köy Konağı Restoran	Leyla Atakan Cd. No:25, Kartepe	3013012	4069475	1	9
+Asagı Orenseki Koyu	Aşağı Örenseki Köyü, İskilip	3438248	4068109	24	9
+Köy Kahvesi Samsun	Niksar Sokak 1, Canik	3636287	4124597	2	9
+Marina Tatil Köyü	Ormanlı Köyü Urzuma Mevkii 26. Sokak, Artvin	4177932	4124067	24	9
+Ege Üniversitesi Öğrenci Köyü	Ege Üniversitesi 16, Bornova	2721674	3845237	4	9
+Frigya Organik Köy Evi	No:246, İhsaniye	3042746	3908955	1	4
+Zeyniler Köyü Çalıkuşu Evi	Zeyniler köyü, Yıldırım	2911040	4016367	2	9
+Esma Sultan Köy Kahvaltısı	4. Pınar Sk. No:18, Yıldırım	2917178	4017763	1	9
+Serpmeköy Trabzon Köy Kahvaltısı	Demokrasi Cd. 68/A, İzmit	2996327	4076328	1	9
+Gündüz Köymen Çocuk Kliniği	Bayır mah. Menderes cad. Çebioğlu Twin Towers Kat:5 No:504, Karabük	3261537	4119567	6	9
+Koyu Mavi Balık Restaurant	121071 Nolu Sokak Alleben Göleti içi, Şahinbey	3727112	3707639	1	9
+Aşağı İçme Köyü - Elazığ	Aşağı İçme Köyü, Elazığ	3954143	3862348		9
+Çeşme Cennet Vadisi Tatil Köyü	Altinkum Mah.ÇIFTLIKKÖY ÇESME, 35590 ÇESME/İzmir	2627696	3827216	4	9
+Şah inn Paradise Tatil Köyü	Kazım Yeşil Cd, Kumluca	3032311	3630081	4	9
+Dim Çayı Anadolu Köyü Restaurant	Dimçayı Bölgesi, Alanya	3210303	3654239	1	9
+LÖSEV Bodrum Turgutreis Tatil Köyü	Şevket Sabancı Cd. No:7, Bodrum	2725029	3702307	4	9
+Etrim Doğa Restaurant & Köy Kahvaltısı	Etrim Doğa Restaurant, Bodrum	2759118	3705476	1	9
+Doyuran Köftecisi Turgutbey Koyu / Lüleburgaz	Turgutbey Cami, D-565 163, Lüleburgaz	2738947	4146096	1	9
+Kadınhanı Refik Saime Koyuncu Devlet Hastanesi	Konya Caddesi 15, Kadınhanı	3223326	3823808	6	9
+Grand Ozgul Termal Spa Tatil Koyu	Çakmak Sok No:10, İhsaniye	3051345	3893421	4	9
+Emret Et Tavuk Ve Dogal Koy Ürünleri	2 Nolu Abalı Sokak No: 18/C, Ereğli	3142669	4128645	33	9
+Laşet Motel Restoran Bungalov Tatil Köyü	Ardahan Yolu Caddesi 25, Şavşat	4242978	4123220	4	9
+DoubleTree by Hilton Bodrum Isil Club Her Şey Dahil Tatil Köyü	Kaynar Mevkii No:11, Bodrum	2747723	3708550	4	9
+Op Dr Egemen Koyuncu Kadın Hastalıkları Doğum ve Tüp Bebek Uzmanı	Bağdat Cad. No:189 D:7, Kadıköy	2905371	4097495	6	9
+Kangırlı Koyu	Kangırlı Köyü, Lapseki	2657722	4023047	4	9
+Gökçebayır Köyü	gökçebayır köyü, Ezine	2625504	3979018	4	9
+Paşaköy Köyü	Çanakkale/Ayvacık/Paşaköy	2632141	3952552		9
+Celtik Köyü	Çeltik Köyü	2655758	4068401		9
+Koyuncu et	İsmail Saraç Caddesi 43I, Keşan	2663075	4085343	17	9
+Muratçalı Köyü	muratçalı köyü edirne	2661592	4180312	24	9
+Köylü Pazarı	heykel nilüfer köylü pazarı, Osmangazi	2906538	4018441	33	9
+Köyüm Kültür	3821. Sk. No:36, Kepez	3065683	3690232		4
+Koyuncu Elektronik	Motif Sokağı No:2, Sancaktepe	2919352	4100143	33	9
+Bozyer Köyü	Bozyer Mahalleai, Fethiye	2923879	3662108		9
+Köy Sofrası	Ali Bozdoğanoğlu Blv Dinçerler Plaza D:125/A, Seyhan	3527715	3702523	1	9
+Karatepe koyu	Karatepe Köyü, Kartepe	3000965	4068925		9
+Turkuaz Köy	Tekzeytinli Sok., Orta Mahalle, Finike	3017109	3633086		9
+Alacasu Koyu	Çamyuva, D400, Antalya	3055683	3653527		9
+Köyüm Lara	Metin Kasapoğlu Caddesi 52, Muratpaşa	3072400	3686767	2	9
+Cıglık Koyu	Çığlık köyü Doğanşehir	3792318	3811516		9
+Elvanlı Koyu	Elvanlı Köyü, Erdemli	3437236	3670650	1	9
+Kuzucu koyu	Kuzucu Köyü, Çumra	3280073	3741235		9
+Gümüldür Köysofrasi	Deniz Caddesi 17, Menderes	2701239	3805896	1	9
+Köyiçi Bodrum	Bitez, Bitez Belediyesi, Adliye Cd. 35/C, Bodrum	2737920	3704308	1	9
+Koyu Meyhane	1600/3. Sk. No. 3/D, Bayraklı	2717657	3845291	1	4
+Koyuncu Emlak	156. Sk. 5/A, Bornova	2721671	3846149		4
+Ergenli Köyü	Ergenli Köyü, Bayındır	2769155	3824093		9
+Korubaşı Köyü	Korubaşı Köyü, Nilüfer	2875006	4010836		9
+Altıntaş Köyü	Altıntaş Köyü İç Yolu	3017756	3906793		9
+Esençay köyü	esençay Mahallesi menteşe MUĞLA	2860643	3740639	33	9
+Çamlıdere KÖYÜ	Bozdoğan, Aydın	2843728	3761634	4	9
+Dambaslar Köyü	türkiye, Hayrabolu	2724823	4122459	24	9
+Hasbuğa KÖYÜ	HASBUĞA KÖYÜ, Vize	2773800	4151780	24	9
+Karacadağ Köyü	KARACADAĞ KÖYÜ, Demirköy	2771307	4170836	24	9
+ÇAKIL KÖYÜ	Mahalle Muhtarlığı, Yunus Emre Caddesi 5A, Çatalca	2844955	4112400	4	9
+Köyüm At Çiftliği	Hudut Yol Üzeri No:1, Bayrampaşa	2888547	4106301		9
+Alibeyli Köyü	Mareşal Fevzi Çakmak Caddesi 2, Eyüpsultan	2895139	4107802		9
+Doğancık Köyü	Afyonkarahisar - Sultandağı - Doğancık Köyü	3100958	3859204	4	9
+Gecek Koyu	Gecek Köyü, Osmancık	3492198	4097758		9
+Çimen Köyü	Çimen Köyü Mahallesi / Cihanbeyli, Konya	3254563	3900943		9
+Darboğaz Köyü	Darboğaz Köyü, Ulukışla	3455959	3747083		9
+Darboğaz Köyü	Darboğaz Köyü, Ulukışla	3456322	3747432		9
+Semiramis Köy	Can Vadisi Sok, Çukurova	3524207	3706318	4	9
+Kuzukuyu Koyu	Kuzukuyu Mahallesi, Ereğli	3396905	3770610	24	9
+Koyunlu Köyü	Koyunlu Köyü © 2016, Niğde	3459060	3798135		9
+Köylüm Döner	565. Sk. No:67, Yüreğir	3534501	3697596	1	4
+Kiraz Köy	Bacı. Küme Evler 9, Sincan	3231732	3976610		9
+Subaşı Köyü	Subaşı/Sincik, Adıyaman	3871130	3801823	4	9
+Kadıobası Köyü	Kadıobası Köyü, Sereflikochisar	3370965	3890207	4	9
+Çamsarı köyü	Çamsrı köyü, Kırıkhan	3644809	3657161	4	9
+Karsak Köyü	karsak Mahallesi, Orhangazi	2925797	4040174	4	9
+Saman Köyiçi	Yalova-Bursa Yolu Caddesi 4	2922929	4064161	2	9
+Cemos Köy	Çınarcık	2907717	4061393	1	4
+Cadde Köy	Küçükbakkalköy Yolu Caddesi 80A, Ataşehir	2911423	4097829	1	9
+Tomara Köyevi	Beykoz Caddesi 181, Çekmeköy	2929197	4111838	1	9
+Tavşansuyu Köyü	Bolu/Mudurnu/Tavşansuyu Köyü	3089272	4057375	4	9
+Uruş Köyü	Beypazarı Uruş	3210273	4021796		9
+Yasayan Köy	Macun Mah. Macun Sk. No:104, Beypazarı	3201406	4020785	4	9
+Çiller Köyü	Ankara/Nallıhan/Çiller Köyü	3126908	4032125	4	9
+Örcün köyü	Gölcük	2979417	4070315	32	4
+Samandere Koyu	Samandere Köyü, Çilimli	3125230	4070009		9
+Köylü Bungalov	Uzunkum Mahallesi, Sakarya Caddesi, Göl Kenarı mevkii, Sapanca	3031011	4070420	4	9
+KayiÖRen KÖYÜ	Çankırı Orta KAYIÖRENKÖYÜ Meydan	3295456	4057809	4	9
+Orubagı Koyu	Örübağı Köyü, İskilip	3455354	4071665		9
+Hakkaniye Koyu	Hakkaniye Köyü, İzmit	2997692	4089640	10	9
+Koprubasi Koyu	Sairler Deresi Koprubasi Koyu, Çayeli	4079074	4105607		9
+Cayagzı Koyu	Çayağzı Köyü, Hanak	4284592	4119868		9
+Sümenler Köyü	Kastamonu Araç	3328413	4106148		9
+Yaginözü Köyü	Yağınözü Köyü, Vezirköprü	3539581	4117324	4	9
+Çemçi Köyü	eflani karabük	3306492	4145145		9
+Cetenli Koyu	Altınözü	3629602	3611320	2	4
+Kumtarla köyü	Kumtarla Köyü, Zonguldak	3179663	4144577	4	9
+Tiyek köyü	tiyek köyü..hassa	3650220	3680412		9
+Kızılomerli Koyu	Kızıloğlak Köyü Canik	3600059	3739518	4	9
+Kızılomerli Koyu	Kızıloğlak Köyü Canik	3598886	3738604	4	9
+Karamuk Köyü	Karamuk Köyü Taşova Amasya	3611356	4088185	24	9
+Karamuk Köyü	Karamuk Köyü Taşova Amasya	3614543	4087214	24	9
+Saralan Köyü	Saralan Köyü, Kavak	3598423	4102150		9
+Yenikaracalı Koyu	Yeni Karacalı Köyü, Çarşamba	3663244	4125071	4	9
+Kuşhane köyü	Samsun,Çarşamba,Kuşhane Köyü	3666301	4121149	4	9
+Kuşhane köyü	Samsun,Çarşamba,Kuşhane Köyü	3666744	4120033	4	9
+Akgüney Köyü	Akgüney Köyü, Gerze	3531819	4167661	4	9
+'Akçahatipler Köyü'	Zonguldak	3226026	4138708	32	4
+Bulduk Köyü	Bulduk Köyü	3911294	3703144		9
+Karacaresul Koyu	Cemal Gürsel Caddesi 147/a, Bulancak	3822504	4093738	4	9
+Çorakyüzü Köyü	Çorakyüzü Köyü, Duragan	3524792	4139703	4	9
+Sarıkoç Köyü	Sarıkoç Köyü, Refahiye	3885176	3976654	4	9
+Gerdekhisar Koyu	Gümüşhane	3934348	4010069		9
+Kusculu Koyu	Köy Camii, Özdemir Küme Evler 1, Görele	3895866	4101307	4	9
+Kusculu Koyu	Köy Camii, Özdemir Küme Evler 1, Görele	3895921	4102346	4	9
+Çamarası Köyü	Ordu, Perşembe	3783762	4101863		9
+Ovacık Köyü /Of		4041751	4088182		4
+Latifli Koyu	Latifli köyü, Çayeli	4075912	4106207	32	9
+Uzkara Köyü	Batlama Küme Evler 17, Giresun	3831992	4080981		9
+Kızıltaş Köyü	Kızıltaş Köyü, Dereli	3828138	4057437		9
+Hasanhan Köyü	Hasanhan Köyü, Aralık	4434492	3995652	4	9
+Golebakan Koyu	Gölebakan Köyü Çıldır Ardahan	4313162	4105102		9
+Club Baba Köyiçi	Alaçatı 3013. Sokak No:9, Çeşme	2637767	3828279	19	9
+Barbaros Köy Evi	Urla	2658029	3832378	1	4
+Kargıcak Koyu Dalyan	Kargıcak Koyu, Kargıcak Sokak No:41, Ortaca	2863412	3675753	1	9
+Tatlı köy durağı	Atatürk Blv. No:176, Fethiye	2917249	3664092	33	9
+Koyuncular Mobilya Fethiye	Şht. Fethi Bey Cd. NO:42, Fethiye	2913778	3662396	33	9
+Gizli Koy Hotel	4001 Sokak No: 5/1, Kemer	3056217	3674287	4	9
+Odaönü Köyü Manavgat	Odaönü Köyü, Manavgat	3168315	3668239	4	9
+Köylü Sıkma Evi	2. İstiklal Cd. Merkez Konutları No:1/A, Mezitli	3447679	3671584	1	9
+Zeki Koyuncu İlkokulu.	61530. Sk, Mezitli	3448933	3674775	10	4
+Bademler Köyü Koleji	15003. Sk. No:21, Urla	2682899	3827805	10	4
+Bademler Sanat Köyü	Bademler Cd. No:8, Urla	2683428	3827715		9
+Ormancılar Tatil Köyü	"Kadıkalesi, Turgutreis", Bodrum	2723580	3703733		9
+Millipark Aydınlık Koyu	Kusadasi Milli Park	2717451	3769974	24	9
+Millipark Aydınlık Koyu	Kusadasi Milli Park	2722251	3771501	24	9
+Soytaş Tatil Köyü	Bodrum	2725827	3699299	4	4
+Çetilik Köy Kahvaltısı	Kavakderesi Caddesi No:22, Bodrum	2728653	3704527	1	9
+Dirmil Köy Kahvaltısı	Bodrum	2732260	3710846	1	4
+Bitez Köy Mantıcısı	Adliye Cd. No: 40/C, Bodrum	2737856	3704283	1	9
+kozak köyüm Cafe	Bergama okçular mah	2697229	3928777	2	9
+Musacalı Köyü Kınık	İzmir Kınık musacalı	2723205	3902937		9
+Musacalı Köyü Kınık	İzmir Kınık musacalı	2723809	3903606		9
+Köyüm Bahçe Restoran	Yaka Cd. No:2, Bornova	2732810	3850955	1	9
+Yıldız Köy Kahvaltısı	Belevi İzmir-Aydın otoyolu Selkçuk gişeleri çıkışında, Kale, Selçuk	2743415	3801111	1	9
+Hamzahocalı Köyü / Kınık	Hamzahocalı Köyü, Kınık	2746055	3912397		9
+Elmadere Köyü / Kınık	Elmadere Köyü, Kınık	2748531	3902728		9
+Arpaseki Köyü Kınık	Kınık Arpaseki Köyü	2749009	3909715		9
+Manisa Apak Koyu	Appak Köyü, Şehzadeler	2763160	3879834	1	9
+Kavaklı Köy Kebapçısı	Kabaca, Kabaca-çiftekahve, Sultanhisar	2813869	3787720	1	9
+Tarihi kavaklı köyü	Kavaklı Mahallesi Sultanhisar	2814307	3792865		9
+Köyceğiz Apart Otel	Osman Ağa Cd. No:4, Köyceğiz	2868929	3696367	4	9
+Köyceğiz SIĞLA PARK	Atatürk Bulvarı 75A, Köyceğiz	2868843	3696236	19	9
+T.C Koycegiz Noterligi	Atatürk Bulvarı 14A, Köyceğiz	2868842	3695821		9
+Mudanya Mursel Koyu	Mudanya Mürsel Köy	2889535	4030650		9
+KÖYMAK Tarım Makineleri	KARATOPRAK MEVKİİ KARATOPRAK MEVKİİ No:94, Baldırma	2788168	4033065		9
+Çukurlar Mahallesi/Köyü	İvrindi, Erdek	2779825	4038916	4	9
+HADİ GARİ Köyceğiz	Yangı Köyceğiz MUĞLA	2871123	3696624	1	9
+Fethiye Köy Kahvesi	Fethiye mah. Fethiye Meydan Yanı, Nilüfer	2897191	4023183	2	9
+Gündoğdu Köyü Emlak	7 Gündoğdu Köyü Atatürk Cad, Osmangazi	2902662	4033312		9
+Doğancı Köy Sofrası	Doğancı Köyü İç Yolu, Bursa	2896296	4013199	1	9
+Doğancı Köy Sofrası	Doğancı Köyü Orhaneli yolu üzeri 8. Km, Nilüfer	2897720	4018296	1	9
+Kale Kayabası Koyu	Denizli, Merkezefendi	2903464	3779723		9
+Yakamoz TATİL KÖYÜ	Boyran Mah. İsmet Paşa Cad. Yakamoz Tatil Köyü, İnebolu	3374868	4197699	4	9
+Kastamonu Köy Pazarı	İcadiye Cd. No:34, Üsküdar	2903024	4103547	33	9
+Çilingoz Tatil Koyu	Yalıköy Sahil, Çatalca	2821997	4152304	31	9
+Köyüm İşkembe Salonu	Düldül Sk. No:1 D:A, Arnavutköy	2873801	4118426	1	9
+Fatih Koyunbaba Parkı	Mütercim Asım Sok. No:1, Fatih	2894388	4102136	20	9
+Ağaçlı Köyü / İstanbul	Ağaçlı Köyü Eyüp, Eyüpsultan	2890590	4109393		9
+Ağaçlı Köyü / İstanbul	Ağaçlı Köyü Eyüp, Eyüpsultan	2893275	4104681		9
+Orfe Tatil Köyü	Ersin Taranoğlu Cd. No:60, Döşemealtı	3059560	3698629	4	9
+Çukurkent Köyü / HÜYÜK	Çukurkent Köyü, Hüyük	3157679	3789044	4	9
+Isparta Köy Garajı	Isparta	3057413	3776460		4
+Koyuncu Oto Pazarı	10404. Sk, Karatay	3251300	3790422	33	4
+Ozkarakas Tatil Koyu	Baraj Cd. No:280, Selçuklu	3238048	3794160	1	9
+Sandıklı Dodurga Koyu	Dodurga Köyü, Afyonkarahisar	3016851	3851228		9
+Keles Akcapınar Koyu	Akçapınar Köyü, Bandırma	2916736	3987227		9
+Madenli Koyu Gelendost	Madenli Köyü, Gelendost	3110256	3818196	10	9
+Değirmen Köy İlkokulu	Değirmenköy İç Yolu, Akşehir	3130330	3845150	10	9
+Köşkönü Köyü Muhtar'lığı	Köşkönü Köyü /ulukışla /NİĞDE	3465574	3752546		9
+Almira Sanat Köyü	Bahçelievler Mah, Almira Toy Park, Kırşehir Koleji Yanı	3416280	3914544	2	9
+Bektaşlı köyü Muhtarlığı	bektaşlı köyü, Yozgat	3509236	3921106		9
+Karapürçek Köy Parkı	Mamak	3294885	3996268	20	4
+Soğukpınar Köyü - Uludağ	Soğukpınar Köyü, Osmangazi	2912335	4005579	4	9
+Geyikdere Koyu Camii	Geyikdere Köyü Camii, Altınova	2947089	4066055	8	9
+Inegöl Hayriye Köyü	Köyü Cami, Bahariye Caddesi 27, İnegöl	2955377	3996714		9
+Gölköy Tatil Köyü	Kutalmış Oğlu Süleymanşah Caddesi 35C, İznik	2971006	4042218	4	9
+Köylüm Mantı Evi	Atatürk Cd. No:9, Pınarbaşı	3311136	4160368	1	9
+Otto Karavan Köyü	Kurtdoğmuş yolu caddesi, 34916 Pendik/İstanbul	2937758	4096539		9
+Kadilli Koyu Gebze	3813. Sokak 6/2, Gebze	2948108	4092841	4	9
+Mudurnu Köy Pazarı	Örencik Köy Yolu Küme Evler 6, Mudurnu	3128083	4057545	17	9
+Hendek Dikmen Köyü	Hendek Dikmen Köyü	3090169	4069841	4	9
+Bıçkıyanı Köyü Cami	Bıçkıyanı Köyü Yolu, Kaynaşlı	3135924	4071716	8	9
+Cansu Tatil Koyu	Maşukiye mahallesi Çiftlik Caddesi, Asmalı Sk. No:20, Sapanca	3015492	4070579	4	9
+Sapanca Köy Bungalov	Sapanca	3017469	4069754	4	4
+Cavuscu Koyu Muhtarligi	Merkez, Çavuşcu Köyü, Sungurlu, Çorum	3420133	4033515	4	9
+Çankırı Çatalelma Köyü	Merkez, Cankırı	3375317	4032659		9
+Kandira Avdan Koyu	Avdan Köyü, Kandıra	2993906	4106708	17	9
+Köydeyiz Kır Bahçesi	Köprübaşı Köyü İç Yolu, Düzce	3102923	4082626	1	9
+Dokuz Değirmen Köyü	CUMAYERİ	3095024	4090826	4	4
+Altınozu Buyukburc Koyu	Büyükburç köyü	3628357	3616142		9
+Amasya Yesiloz Koyu	Yeşilöz Köyü Merkezi, Amasya	3615310	4054369	4	9
+Çağşak Köyü, Osmaniye	Çağşak Köyü, Merkez / OSMANİYE	3635829	3714194	4	9
+Tokat Madas Köyü	madas köyü, Tokat	3643885	4018042		9
+Akkus Cokek Koyu	Çökek Akkuş Ordu hava, İlkadım	3632910	4128658	4	9
+Kucuk Sır Koyu	Küçük Sır Köyü	3661889	3748405		9
+Dedeli Köyü-Tokat	dedeli köyü, Tokat	3659761	4035544		9
+Kuşcuğaz Köyü Samsun	Kuşcuğaz Köyü, Samsun	3687221	4106596	4	9
+Ünye Çataltepe Köyü	Çataltepe, Ünye	3722989	4104977	4	9
+Çaycuma Köy Sofrası	Fevzi Çakmak Cd, Çaycuma	3207766	4142187	1	9
+Eyüpoğlu Köyü Bartın	Eyüpoğlu Köyü, Bartın	3239491	4138064	4	9
+Divriği Akmeşe Köyü	AKMEŞE KÖYÜ, Divrigin	3802478	3946981	24	9
+Sanliurfa Havsanli Koyu	Sanliurfa	3909972	3706722	10	4
+Elazığ / Poyraz Köyü	Elazığ	3904560	3869078	24	4
+Balcıklı Koyu Piraziz	Balcikli Koyu, Piraziz	3807922	4088668	4	9
+Balcıklı Koyu Piraziz	Balcikli Koyu, Piraziz	3807954	4088938	4	9
+Dereli Yıldız Köyü	Giresun Dereli Yıldız Köyü	3847973	4070671		9
+Kırıklı Köyü - Gümüşhane	Gümüşhane Merkez Kırıklı Köyü	3955983	4035138	4	9
+Yeşilköy Köyü Muhtarlığı	Güneysu Yeşilköy	4059585	4095893		9
+Rize Aktaş Köyü	Aktaş Köyü Mahllesi Aktaş Caddesi Merkez /, Rize	4060814	4102046	4	9
+Sevdaluk Köy Evi	Şenyuva Köyü, Çamlıhemşin	4097411	4099765	4	9
+Gulut Köy Evi	Meydanköy Köyü Yolu, Çamlıhemşin	4093349	4089191	4	9
+Akmescit Koyu Carcivat	Akmescit Köyü, Pazar	4087759	4114996	4	9
+Danzot Tatil Köyü	Aydın Köyü, Ardanuç	4209478	4104330	4	9
+Dergiz Tatil Köyü	Elmalı Mevkii No:11, Artvin	4187468	4119481	1	9
+S S Ormen Sahil Tatil Koyu	16. Sokak 3, Efeler	2628507	3835506	4	9
+Kucukbahce Koyu Karaburun Izmir	Küçükbahçe Küme Evler 81, Karaburun	2637370	3856433		9
+Urla Şavkar Yaşam Köyü	Yıldıztepe Sokak 1, Urla	2676315	3832864	24	9
+Club DatÇA TatİL KÖYÜ	Hürriyet Caddesi 25, Datça	2769022	3673122	4	9
+Club Datca Tatil Koyu	Datça	2769172	3673201	4	4
+Kızlan Tatil Köyü Datça	Kızlan köyü, Datça	2769273	3677405		9
+Söğüt Market/Karacasöğüt Köyü	Karaca Mah. Söğüt Sok. No:102, Marmaris	2818657	3694101	17	9
+Atgv Kundu Tatil Koyu	Merkez Özlü Köyü Tesisler Cad No:422, Aksu	3090201	3685510		9
+EZGİ Cafe/Toslaklar KOYU	MERSİN/BOZYAZI	3302577	3609391	2	9
+Anamur Atalay Tatil Koyu	Güzelyurt mahallesi, Anamur	3285384	3606101	4	9
+Barbaros Koyu Güvercin Adası	Boğsak tüneli çıkışı, Eğribük mevkii yolu, Silifke	3381076	3624759		9
+Barbaros Koyu Güvercin Adası	Boğsak tüneli çıkışı, Eğribük mevkii yolu, Silifke	3380799	3625267		9
+Gumuldur Lebedos Tatil Koyu	Lebedos Caddesi 1, Menderes	2700428	3806372	4	9
+Al Yazmalı Köy Sofrası	Kirazlı Mahallesi Merkez Sokak No:687 Aydın Kuşadası Yolu Üzeri	2735888	3783013	1	9
+Artemis Ören Tatil Köyü	Uğur Cd. No:2 No :2, Burhaniye	2693523	3949492	4	9
+Kurfallı Köyü Bergama/İzmir	kurfallı, Bergama	2707215	3901779		9
+Çürükbağ Köyü Bergama / İzmir	Çürükbağ Köyü Bergama	2717386	3910647		9
+SarmaŞIk Lokantasi (KÖYlÜMÜN Yerİ)	İstiklal meydanı no 9, Bergama	2718068	3912229	1	9
+Ürkütler Köyü Bergama/İzmir	Ürkütler Köyü Bergama	2737229	3935664		9
+Köyüm Konak Boutique Otel	Yaka Cd. no:134, Bornova	2732778	3851012	4	9
+Şirince Köy Pansiyon & Restaurant	Selçuk, Şirince Köyü	2743127	3794400	4	9
+Magnezkoy Termal Tatil Koyu	Gümüşköy Köyü İç Yolu No:77, Germencik	2749047	3786190	4	9
+Aydın Germencik Kızılcapınar Koyu	Germenci̇k	2754870	3788157	4	4
+Çomakdağ Köy Meydanı-Kızılağaç	Kızılağaç Köyü, Milas	2774433	3741270		9
+Mugla Milas Selimiye Koyu	Milas-Söke Karayolu Üzeri Selimiye Çıkışı	2765740	3740194	1	9
+DUTLU BAHÇE Köy Sofrası	Aydın - Muğla Karayolu Dorumlar, Çine	2796395	3769022	1	9
+Darkale Köyü Trakhoula -Tarhala	Darkale Köyü, Soma	2759660	3915946		9
+Manisa Kırkagac Gebeler Koyu	Gebeler Köyü Manisa/Kırkağaç	2781094	3916638		9
+Köyceğiz İmam Hatip Lisesi	Çetin Emeç Cd, Köyceğiz	2869112	3697790	10	9
+İzmir Tire Osmancık Köyü	Osmancık köyü, Tire	2789013	3806779	4	9
+Avşa Adası Yiğitler Köyü	Avşa Adası Yiğitler Mahallesi No:11, Marmara	2752310	4049881	4	9
+Özel Ayça Koyutürk Anaokulu	224. Sk. No:3, Nilüfer	2892907	4022289	10	4
+Mackbear Coffee (MuĞLa-KÖYceĞİZ)	Atatürk Kordonu, Köyceğiz	2869283	3695623	2	9
+Bursa Karacabey Beylik Koyu	Karacabey	2835846	4021439	4	4
+Hatipoğlu Osmanlı Köyü Köftecisi	Köy Merkezi, Havsa	2683765	4158601	1	9
+Kestanelik Köyü İstanbul Kasabı	Karacaköy Caddesi 2, Çatalca	2849714	4122963	1	9
+Köyüm Balıkçılık Şaban oğuz	103. Sokak 4, Sultangazi	2884945	4111002	1	9
+Ildizim KÖYÜ Kalkindirma Vakfi	Özbey Caddesi 49, Kadıköy	2904855	4099446		9
+Köyüm Kebap and Lahmacun Salonu	Çobançeşme Cd. No:8, Kağıthane	2897199	4108157	1	9
+Sonsuz Sukran Koyu Cavus	Hüyük Çavuş Kasabası	3154892	3796536		9
+Koyuncu Motorlu Araçlar Fiat	Ankara Cd. Büsan Sanayi Girişi No:216 N 0:216, Karatay	3252630	3792284	33	9
+Çamlıca Köyü Köy Konağı	Domaniç	2953761	3976778	2	4
+Akşehir Çamlı Köyü - Bisse	Konya Akşehir Çamlı Köyü	3152389	3826023		9
+Kütahya Güzelyurt Öğrenci Köyü	Pilot Cd. 1-3, Kütahya	2999042	3941426	4	9
+Çayırbaşı Köyü- Yunak/Konya	ÇAYIRBAŞI KÖYÜ YUNAK KONYA	3223923	3887162	4	9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3304360	3771793	4	9
+Karatay Termal Tatil Köyü	21867. Sokak 80B, Karatay	3309911	3768346	4	9
+Örencik Köyü Talas/KAYSERİ	Örencik Köyü (Örencik Mahallesi), Talas	3568267	3855112	4	9
+Örencik Köyü Talas/KAYSERİ	Örencik Köyü (Örencik Mahallesi), Talas	3568398	3855174	4	9
+NevŞEhİR Avanos " İGdelİKiŞLa KÖYÜ "	Avanos - igdelikisla köyü	3471824	3889018		9
+Safran Doğal Yaşam Köyü	Safran Köyü Yolu No:25/1, Yalova	2925954	4060645	4	9
+Doga Restaurant Mahmutsevketpasa Koyu	Zerzevatçı Köyü, Beykoz	2917451	4114467	1	9
+Doga Tatil Koyu Sile	Ağva Caddesi 2, Şile	2962784	4115409	4	9
+Tarakli Termal Tatil Köyü	sakarya, Taraklı	3047886	4039974	4	9
+Sopeli Doğal Yaşam Köyü	Dereiçi Caddesi 61, Sapanca	3021622	4066125	1	9
+Mor Koyun CaĞ Kebap	Ayaş Yolu No:452A, Sincan	3253261	3999982	1	9
+Deredüzü köyü derneği kırıkkale	71902 Deredüzü/Sulakyurt/Kırıkkale	3364491	4007202		9
+ÇAnkiri / EldİVan / ÇİFtlİK KÖYÜ	Çiftlik Köyü, Eldivan	3349522	4053035		9
+Koprubası Omer Efendi Koyu	Koprubasi Omer Efendi Koyu, Düzce	3103288	4082852		9
+Kdz Ereğli Karakavuz Köyü	Kdz Ereğli Karakavuz Köyü, Karadenizereglisi	3166663	4113442	4	9
+Samsun Asarcik Akyazi KÖYÜ	Samsun Asarcık Akyazi köyü tek galeri sitesidir	3623450	4103664		9
+Samsun Ayvacık Yeniköy Köyü	Samsun/Ayvacık yeniköy mahallesi	3649519	4100387	4	9
+Samsun Ayvacık Yeniköy Köyü	Samsun/Ayvacık yeniköy mahallesi	3650228	4100436	4	9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3652050	3695322		9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3651975	3696237		9
+Çatak Köyü Uzunkırık Mahallesi	Uzunkırık Mahallesi, Ünye	3713587	4108289	4	9
+Tokat Reşadiye Soğukpınar Köyü	Tokat Reşadiye Soğukpınar Köyü	3731139	4038956	4	9
+Elazığ Ağın Kaşpınar Köyü	Elazığ Ağın Kaşpınar Köyü	3872526	3892443	4	9
+Yüceli Köyü - Gurs vadisi	Yüceli köyü, Kızıltepe	4063609	3729404		9
+Cevizlik Koyu Ulubey Ordu	Cevizlik köyü/ULUBEY-ORDU/TR	3779281	4088829	4	9
+Cevizlik Koyu Ulubey Ordu	Cevizlik köyü/ULUBEY-ORDU/TR	3779340	4088166	4	9
+Ordu Mesudiye Yeşilyurt Köyü	Yeşilyurt, Mesudiye	3779417	4052815	4	9
+Kalafat Köyü - Gideros Koyu	Kalafat Köyü, Cide	3288634	4186353	4	9
+Beşevler Köyü Cide Kastamonu	Beşevler köyü	3324125	4195771	4	9
+Sinop Erfelek Selbeyi Köyü	Selbeyi, Sinop	3488565	4194159	4	9
+Musti Pizza Cetmi Koyu	Çetmi Köyü, Kargı	3468150	4126258	3	9
+Eymur koyu Tirebolu GIRESUN	Tirebolu EYMÜR KÖYÜ	3887208	4084938		9
+Trabzon MAÇKA /Ormanüstü köyü	Ormanüstü Köyü, Maçka	3952868	4079312	4	9
+Giresun Görele boğalı köyü	Boğalı Köyü Yolu, Görele	3894244	4100155		9
+Yiğitözü Köyü / Araklı - Trabzon	Yiğitözü Mahallesi, Araklı	4001838	4090417		9
+Erzurum İspir Yeşilyurt Köyü	Yeşilyurt Mahallesi, Ispir	4104079	4055395		9
+Koy Sofrasi Balik Lokantasi	Balıkçıları köyü aşağı mevkii, Rize	4064251	4106530	1	9
+Mcora Tatil Köyü & Restorant		4095238	4116586		4
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4456640	3730000	4	9
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4457405	3730400	4	9
+Danzot - Ardanuç, Aydın Köyü	Aydın Köyü ( DANZOT ) / Ardanuç	4208225	4104287		9
+Danzot - Ardanuç, Aydın Köyü	Aydın Köyü ( DANZOT ) / Ardanuç	4209478	4104330		9
+Yıldız Koy Arkadia Kamp Alanı	Gökçeada	2590356	4023418		4
+Badem Tatilevi - Selimiye Köyü Marmaris	www.bademtatilevi.com, Marmaris	2810059	3670373	4	9
+Yörükbeyi Kardeşler Doğal Köy Kahvaltısı	Karabel Sokak No:43/3, Seydikemer	2950395	3680639	1	9
+Dutlu Bahçe Köy Kahvaltısı ve Mangal	1907. Sk. No: 55/1, Muratpaşa	3075417	3686158	1	4
+Toslaklar Koyu Sultan Cafe & Pub	Toslaklar Koyu, 1005. Sk. No:68, Bozyazı	3302614	3609449		9
+Bornova Suphi Koyuncuoğlu Anadolu Lisesi	Gençlik Cd. 24/3, Bornova	2722404	3846189	10	9
+Efe Köy Kahvaltisi Ve Cay Bahcesi	köprü başı, Efeler	2784295	3788400	1	9
+Bigadiç Hera Termal Tatil Köyü	Hera Termal, Bigadiç	2809900	3941135	4	9
+Yulaflı Köyü Yazlık Düğün Salonu	Atatürk Cad, Marmaraereğlisi	2783311	4121472		9
+Yoncalı Yöresel Köy Ekmeği Fırını	Mehmet Akif Ersoy Cd No:4, Saray	2792808	4137853	33	9
+Balkaya Köyü Mesire ve Kamp Alanı	Aksicim yolu üzeri, Vize	2798233	4161206		9
+Köyceğiz Meram Kızılören et Mangal	Köyceğiz Caddesi 39, Meram	3242542	3786580	1	9
+Necmettin Erbakan University Campus Koycegiz	Demeç Sk. No:42 D:C, Meram	3241967	3786566	11	9
+Gödet Saklı Cennet Güldere Köyü	Karaman Güldere Köyü	3347041	3702393	4	9
+Çiftehan- Sarayhan Termal Tatil Köyü	Ulukışla	3476644	3751411	4	4
+İstanbul Köy Hizmetleri Anadolu Lisesi	Hasbahçe Sokak 4, Kartal	2918912	4091154	10	9
+Havva Hanım Trabzon Köy Kahvaltısı	Şemsettin Günaltay Cd, Kadıköy	2908805	4096473	1	9
+KB Koyum Borek Baklava Cafe	Bağdat Cad. No:155 D:A, Maltepe	2910923	4094653	33	9
+Riva Hilal Köy Kahvaltısı & Mangal	Riva Yolu Sokak 24, Beykoz	2917587	4116392	1	9
+Beykoz Köy Kasabı Et & Mangal	Beykoz	2917736	4116944	1	4
+At Köyü Binicilik Spor Kulübü Derneği	şile avcıkoru, Beykoz	2928308	4112936	24	9
+Kefken Karaagac Koyu Kandıra kocaeli	Kefken, Kandıra	3031077	4114499	4	9
+Mevren Çanakçılar Köyü Merkez köy	MevrenÇanakçilar köyü, Bartın	3249915	4170816	4	9
+Koyulhisar Cevizli Mahallesi (sivas 58)	Köyü Cevizli Mahallesi Cami, Kayaören Küme Evler 44, Koyulhisar	3781253	4028500	4	9
+Gafulluk Tatil Koyu Bungalov and Cafe	Trabzon	4003432	4086511	4	4
+Süles - Aşağı Koyunlu Köyü - Şavşat	Aşağı Koyunlu Köyü, Savsat	4249380	4129448	4	9
+Cınaraltı Kafe Kahvaltı Urla Yagcılar Koyu	Demircili Yolu Üzeri, Urla	2670046	3824154	2	9
+Caferli Koyu N. Deniz Kahvaltı Evi	Mahallesi Cami, Davutlar Caddesi 25A, Yunusemre	2731738	3775806	1	9
+Çiçekli Köy Kahvaltı Şelale Restoran Cafe	Yaka Caddesi 2, Bornova	2729323	3849874	2	9
+Şehit Zafer Koyuncu İmam Hatip Ortaokulu	Zafer Sk. No:8, Nilüfer	2897420	4022328	10	9
+Ziraat Bankası Köyiçi-Halkalı/İstanbul Şubesi	Halkalı Merkez Mahallesi Fatih Caddesi No: 2 A / 1 34303 Küçükçekmece, İstanbul	2879278	4103547	12	9
+Büyük Erseven Levent Tatil Köyü Sahil	Semizkum, Silivri	2817238	4107485	31	9
+Atatürk Spor Ve Yaşam Köyü Tenis Kortlari	Bahçelievler	2888250	4099806	24	4
+Yayladere KÖYÜ Sosyal YardimlaŞMa Ve Kalkindirma DerneĞİ	Gümüşhane Cd. No:45/A, Kağıthane	2899402	4108928		9
+Kiziloren Kuzuhan Et Mangal ve Koy KahvaltIsI	Konya - Beyşehir Yolu 28.km Kızılören Mevki, Beyşehir Cd. No:514, Meram	3215660	3789671	1	9
+Mahdumlar Koyu Alabalık Uretim Tesisi Ve Restaurant	Mahdumlar köyü, Taraklı	3056449	4044790	1	9
+Serife Baci Ogretmenevi Doga Kultur Koyu	Budamis Mah, Kastamonu	3376606	4131627	1	9
+Niyazi Usta Hamsiköy Sütlacı Köy kahvaltısı	Hamsiköy Mh, Maçka	3947955	4068820	1	9
+Çiçekli Köy Asmalı Kahvaltı Evi & Kır Düğünü	Çiçekli Köy, Bornova	2731639	3851364	1	9
+Çemrek büfe köy Kahvaltı gözleme köy ürünleri	Milas Yatağan karayolu üzerinde	2792250	3730423	1	9
+Özel Köyceğiz Güney Özel Eğitim Ve Rehabilitasyon Merkezi	Güreli Cd. No:54, Köyceğiz	2869733	3696579	10	9
+Didi M3anu Topluca Köyü Çamlıhemşin Rize	Rize çamlıhemşin topluca köyü	4102434	4106383		9
+Alis Farm Boutique Hotel & SPA Sivrice Koyu-ASSOS	Sivrice koyu, Assos, Ayvacık	2623104	3947706	4	9
+Ordu İli Aybastı İlçesi Kayabaşı Köyü Kültür Sosyal ve Yardımlaşma Derneği	Deniz Sk. No:11, Çekmeköy	2919264	4101863		9
+EZE Ankara Kelle Paça, Dana Paça, Kuzu Paça, Pöç Haşlama, Köy Mantısı	Şht. Sadık Erişen Sk. No:46, Çankaya	3288138	3988036	1	9
+Köyüm Alaçatı	3048. Sk. No:7 D:7, Çeşme	2637858	3828520	2	4
+Hacettepe Koyu		2631815	3834669	31	4
+Mercan Koy	"Mercankoy, izmir", Karaburun	2641844	3848517		9
+Karacaören Köyü	Güdül, Karacaören	3222942	4024776	4	9
+Kaykılar Koyu	Bayramiç Kaykılar, Ezine	2673619	3984012		9
+Koyuncuoğlu Tesisat	Cumhuriyet mahallesi hamidiye caddesi.22, Hamidiye Cd. no:22A, Çanakkale	2639531	4009596		9
+Derbentbaşı Köyü	Derbentbaşı köyü Ezine Çanakkale	2633334	3988927		9
+Köşeler Köyü	Selalmaz, Daday, Kastamonu	3317542	4147238	4	9
+Paşaköy Köyü	Çanakkale/Ayvacık/Paşaköy	2632725	3952685		9
+Karadiken Koyu	Bademli Köyü İç Yolu, Ayvacık	2619668	3946162	31	9
+Kiremitçisalih KÖYÜ	KİREMİTÇİSALİH, Uzunköprü	2661493	4131147		9
+Kurtbey Köyü	Kurtbey Köyü , Namık Kemal Mevkii, Uzunköprü	2658571	4114162		9
+Baklabuku Koyu	Kumlubük Yolu, Muğla	2828908	3674945	31	9
+Koy Kahvesi	Ziyabey Caddesi 24C, Çankaya	3281953	3991050	2	9
+Kocabahçe Koyu	Kuş Adası Bld. Huzur Evi, Ege Bölgesi	2800819	3669812	2	9
+Tarzan Koyu	Fethiye, Atatürk Caddesi 8	2906329	3661638	31	9
+Frenk Koyu	"PTT Kalkan, Süleyman Yılmaz Caddesi 9", Kaş	2940830	3624406	24	9
+Frenk Koyu	"PTT Kalkan, Süleyman Yılmaz Caddesi 9", Kaş	2941931	3625370	24	9
+Köy Sofrası	Kirazlı Camlık Yolu Üzeri, Kuşadası	2737428	3783067	1	9
+Köy Sofrası	35009. Sk. 31 B, Seyhan	3532007	3698761	1	4
+Kargicak Koyu	Mumcular-Bodrum Yolu	2757190	3699315	31	9
+Sazak Köyü	Sazak, Topçu/Bayramören/Çankırı	3308712	4099014	4	9
+HasanAga Koyu	Hasanağa Köyü, Kumluca	3031380	3640100		9
+Teke koyu	tekirova antalya likya yolu, Kemer	3052409	3650293		9
+Guney Koyu	Güney köyü, Çorum	3509981	4062786	33	9
+Lalezar Koyu	Kaledibi Sahili, Bozyazı	3300406	3609753	31	9
+Karapınar Köyü	karapınar, Adapazarı	3030112	4085199	4	9

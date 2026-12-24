@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_52_80 3_64_75 3_53_78 3_58_79 3_65_75 3_83_77 3_53_79 3_53_81 3_53_83 3_53_82 3_61_79 3_59_77 3_69_82 3_56_73 3_57_73 3_59_72 3_65_82 3_73_82 3_61_73 3_58_73 3_62_73 3_59_81 3_55_75 3_86_76 3_60_72 3_79_81 3_73_80 3_85_78 3_63_73 3_64_72 3_65_72 3_54_79 3_72_82 3_65_73 3_66_72 3_67_72 3_64_73 3_68_73 3_69_73 3_54_76 3_73_75 3_57_82 3_72_73 3_70_82 3_76_76 3_54_75 3_54_74 3_57_79 3_62_76 3_65_83 3_61_81 3_54_77 3_55_77 3_61_77 3_54_81 3_54_80 3_65_79 3_54_78 3_55_74 3_71_81 3_61_75 3_81_77 3_57_81 3_55_76 3_56_75 3_55_78 3_58_77 3_59_80 3_69_79 3_54_83 3_67_82 3_55_79 3_56_74 3_57_76 3_56_76 3_55_80 3_57_77 3_56_77 3_57_78 3_74_82 3_57_75 3_57_80 3_56_80 3_55_82 3_66_74 3_58_80 3_58_81 3_55_81 3_58_75 3_82_74 3_72_72 3_54_82 3_56_82 3_55_83 3_69_81 3_85_74 3_56_83 3_58_82 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_63_75 3_63_74 3_58_76 3_60_76 3_59_78 3_58_78 3_59_76 3_59_79 3_60_79 3_62_77 3_63_78 3_63_77 3_70_77 3_63_76 3_64_79 3_60_78 3_82_79 3_68_75 3_68_74 3_70_74 3_67_75 3_67_76 3_68_76 3_69_75 3_70_73 3_69_77 3_65_80 3_71_77 3_70_76 3_71_74 3_68_77 3_67_77 3_68_78 3_66_78 3_68_79 3_70_79 3_69_78 3_86_77 3_67_79 3_66_79 3_60_80 3_60_81 3_72_78 3_61_80 3_63_80 3_62_80 3_64_80 3_63_81 3_66_80 3_67_81 3_68_81 3_60_82 3_61_82 3_62_82 3_64_81 3_63_82 3_64_82 3_62_81 3_65_81 3_68_82 3_69_80 3_71_72 3_70_81 3_73_72 3_74_73 3_71_80 3_72_80 3_72_76 3_72_75 3_72_74 3_72_81 3_71_83 3_73_74 3_74_74 3_74_75 3_73_81 3_73_76 3_74_79 3_74_81 3_81_82 3_74_76 3_64_83 3_76_75 3_75_73 3_75_74 3_76_73 3_76_74 3_77_74 3_75_75 3_77_75 3_78_77 3_78_76 3_77_73 3_79_74 3_79_75 3_80_73 3_80_75 3_78_75 3_80_74 3_81_74 3_78_79 3_79_79 3_80_77 3_79_77 3_79_76 3_80_76 3_82_75 3_75_79 3_75_81 3_76_81 3_67_83 3_69_83 3_70_84 3_77_81 3_78_80 3_77_82 3_79_82 3_78_82 3_75_82 3_80_80 3_80_81 3_81_81 3_76_80 3_82_77 3_83_75 3_84_76 3_84_77 3_84_75 3_84_74 3_84_80 3_86_78 3_88_79 3_86_81 3_88_76 3_88_75 3_87_75 3_85_82
+Atlas Rehab Center	Zuhuratbaba Mah. Yücetarla Cad. Sütunlu Konak.41 D, D:15, Bakırköy	2886865	4098774	6	9
+Özel Kuantum Rehabilitasyon Merkezi	Çankaya	3284190	3993263	6	4
+Şanlıurfa Rehberlik ve Araştırma Merkezi	Atatürk Bulvarı 57, Haliliye	3879174	3715844	10	9
+Hedefim Özel Eğitim ve Rehabilitasyon Merkezi	2501. Sk. No:46, Kepez	3070642	3692955	10	4
+Dolunay Özel Eğitim ve Rehabilitasyon Merkezi	Dolunay Sokak 8, Fatsa	3745407	4106982	10	9
+Fizyorom Fizik Tedavi ve Rehabilitasyon Merkezi	Şükran Çiftliği Sk. No:29, Bakırköy	2887070	4098107		9
+Beylikdüzü Özel Eğitim ve Rehabilitasyon Merkezi	Doğuş Sk. No:8, Beylikdüzü	2860161	4099217	10	9
+Algı Özel Eğitim ve Rehabilitasyon Merkezi	Otello Kamil Sk. No:6, Şişli	2900218	4106841	10	9
+Akdemir Özel Eğitim ve Rehabilitasyon Merkezi	İmam Gazali Cd. No:11, Kütahya	3004578	3938523	10	9
+Çamlıca Özel Eğitim ve Rehabilitasyon Merkezi	Alemdağ Yan Yolu 16, Üsküdar	2908007	4102391	11	9
+Mimosa Özel Eğitim ve Rehabilitasyon Merkezi	Atatürk Caddesi, Nane Sk. No:6, Maltepe	2914261	4093892	10	9
+Beyazpınar Fizik Tedavi ve Rehabilitasyon Merkezi	Ragıp Tüzün Cd. No:118, Yenimahalle	3281364	3996503	24	9
+Paksoy Özel Eğitim ve Rehabilitasyon Merkezi	Yunus Emre Cad. Mimar Sinan Mah. Tepe Sk. No:4, Pursaklar	3289034	4003397	10	9
+Ilkadimlar Özel Eğitim Ve Rehabilitasyon Merkezi	Kemal Çetindağ Sokak 4, Ereğli	3141482	4129074	10	9
+Varyant Özel Eğitim ve Rehabilitasyon Merkezi	3040. Sk. No:4, Atakum	3624549	4134895	10	4
+Özel Keşan Özel Eğitim ve Rehabilitasyon Merkezi	Mahallesi, Cihan Sk. No:7, Keşan	2663162	4085987	10	9
+Ozel Empati Ozel Egitim ve Rehabilitasyon Merkezi	662. Sk. No:24, Muratpaşa	3069617	3690437	10	4
+Alanya Maviay Ozel Egitim ve Rehabilitasyon Merkezi	Azaklar Sk. No:7, Alanya	3200013	3654817	6	9
+Özel Esma Özel Eğitim ve Rehabilitasyon Merkezi	Bahçelievler mah. 5030 sokak No:2, Manavgat	3143480	3678535	10	9
+Şükrü Balcı Özel Eğitim ve Rehabilitasyon Merkezi	Atça Mahallesi şehit uzman onbaşı Ufuk DEMİRKIRAN Bulvarı no3/1, Sultanhisar	2821378	3789458	10	9
+Yeni Gün Özel Eğitim ve Rehabilitasyon Merkezi	4. Aycan Sk. No:2, Osmangazi	2897771	4023987	10	9
+Özel Eser Özel Eğitim ve Rehabilitasyon Merkezi	Uysal Sokak 4, Başakşehir	2880853	4111533		9
+Özel Diafiz Fizik Tedavi ve Rehabilitasyon Merkezi	Güzelkent Mah. Lozan Barışı Cad. 720. Sok. No 2, Eryaman ANKARA, Etimesgut	3260419	3998867		9
+Özgür Adımlar Özel Eğitim ve Rehabilitasyon Merkezi	Ada Caddesi 486, Akyazı	3061958	4069709	10	9
+Daylight Samsun Özel Eğitim ve Rehabilitasyon Merkezi	773. Sk. no:21, Atakum	3627822	4132215	10	4
+Ozel Iz Ozell Egitim ve Rehabilitasyon Merkezi	34, Nur Sk, Ünye	3731217	4111359	10	9
+Özel Mersin Fizyomed Fizik Tedavi ve Rehabilitasyon Merkezi	1610. Sk. No:4, Yenişehir	3461052	3678963	6	4
+Ozel Fatma Cigdem Ozel Egitim Ve Rehabilitasyon Merkezi	Bahattin Tatış Sk. No:4, Konak	2710004	3840507	10	9
+Özel Mutlu Gelişim Özel Eğitim Rehabilitasyon Merkezi	Kazım Karabekir Caddesi 11, Alaşehir	2850384	3835540	10	9
+Bursa İlker Çelikcan Fizik Tedavi ve Rehabilitasyon Hastanesi	1. Murat Cd, Osmangazi	2901847	4020123	5	9
+Ozel Beymer Tip Merkezi Fizik Tedavi ve Rehabilitasyon	Devlet Hastanesi Arkası Üst Geçit bitimi, 384/2 No:4/A, Merkezefendi	2907617	3778288	6	9
+Özel Yenidoğan İlgi Özel Eğitim ve Rehabilitasyon Merkezi	Veysel Karani Cd. No:303, Sancaktepe	2925945	4100758	10	9
+Ozel Duzce Gunes Ozel Egitim ve Rehabilitasyon Merkezi	İstanbul Cd. No:239, Düzce	3112965	4084120	10	9
+Özel Arnavutköy Uzman Eğitimciler Özel Eğitim ve Rehabilitasyon Merkezi	Vahdet Sokak No:6, Arnavutköy	2872634	4120301		9
+Özel Gebze Mavi Rota Özel Eğitim ve Rehabilitasyon Merkezi	574. Sk. No:11/1, Gebze	2940930	4079230	10	4
+Cemre Rehabilitasyon	Çamsakızı Sokak 6, Selçuklu	3249041	3791753		9
+Rehavi Konağı	REHAVI MANSION, Divanyolu Cd. 1a, Eyyübiye	3879079	3715243	4	9
+Reha Midilli İöo	Foça	2674682	3866350	10	4
+Fizik Tedavi ve Rehabilitasyon	Hanedan Sk. No:4, 41100, İzmit	2997200	4077444	5	9
+Rehber Emlak Ofisi	Konyaaltı	3063327	3689307		4
+Aydın Rehber Koleji	Mimar Sinan Blv. No:83/1, Efeler	2781230	3786012	10	9
+Rehberlik Ve Arastirma Merkezi	Karaoğlanoğlu Sk. No:3, İlkadım	3633147	4128745		9
+Refleks Rehabilitasyon Merkezi	Türk Telekom, Ali Galipbey Caddesi 3A, Gaziosmanpaşa	2891383	4105655	6	9
+Ozkalp Rehabilitasyon Merkezi	Yunus Emre Bulvarı 62/a, Sandıklı	3027124	3846033	10	9
+Aydınlı Rehabilitasyon Merkezi	Güneşli Sokak 65, Tuzla	2931889	4087824	10	9
+Yenifoca Reha Midilli Ilkokulu	Yeni foça Reha Midilli İlkokulu	2683502	3873003	10	9
+Medworld Health and Rehabilitation Center	Muratpaşa Antalya TR, Sakıp Sabancı Blv. No: 3	3067441	3688659		9
+Menemen Rehberlik ve Araştırma Merkezi	Menemen Anaokulu, Atatürk Cd. No: 110	2707436	3860516	10	9
+Reha Yurdakul Kültür Merkezi	Şehit Turan Bayraktar Parkı, Burhaniye	2697711	3950291		9
+Nilufer Rehberlik ve Arastırma Merkezi	Fethiye Mah. Nilüfer Hatun Cad	2897474	4022614	10	9
+Yesil Cilek Rehabilitasyon Merkezi	fevzi çakmak mahallesi, yıldırım beyazıt caddesi, Emre Sk. No:3, Bahçelievler	2883389	4100163		9
+Rehamer Fizik Tedavi Merkezi	1. Çınarlı Sokak, Şişli	2897376	4105681	6	9
+Pamukkale Rehberlik Ve Arastirma Merkezi	Ulus Cd. D:No/78, Pamukkale	2909663	3775413		9
+Develi Rehberlik Ve Araştırma Merkezi	Maviler Sk. No:15 Kat:3-4, Develi	3548965	3838574		9
+TSK Rehabilitasyon ve Bakım Merkezi	1655. Sokak 28, Çankaya	3275741	3989167	24	9
+İlkim Arya Rehabilitasyon Merkezi	Neşeli Sokak 6/1, Kartal	2919890	4088765	10	9
+Reha Alemdaroğlu High School	Reha Alemdaroğlu, Anadolu Lisesi No, 450. Cadde No:42, Çankaya	3288359	3987808	10	9
+Çorum Rehberlik ve Araştırma Merkezi	Cemilbey Cd. No:26, Çorum	3495266	4053758	10	9
+Foca Reha Midilli Kultur Merkezi	Foça	2675546	3866872		4
+Balkan Özel Eğitim ve Rehabilitasyon Merkezi	Bozkır Sk. No: 2, Keşan	2664018	4084701	10	9
+Anamed Ozel Egitim ve Rehabilitasyon Merkezi	Akdeniz Mah. Alpaslan Türkeş Bul. Karadağ Apt D:Altı, Anamur	3283512	3607186	6	9
+Zeynep Özel Eğitim Ve Rehabilitasyon Merkezi	Barbaros Mahallesi Kuvay-i Milliye Cad, 464. Sk. No:1-9, Menderes	2712985	3824985	10	9
+Dengem Ozel Egitim ve Rehabilitasyon Merkezi	Önder Cd. No:119/A, Gaziemir	2713844	3832588		9
+Ay ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	Şht. Vedat Yılmaz Sk. NO:4/1, Tarsus	3487659	3691768	10	9
+Fizirem Physical Therapy and Rehabilitation Center	Batı Aydın Blv. 8 A, Efeler	2784439	3783521		9
+SevgiElim Ozellik Egitim ve Rehabilitasyon Merkezi	Zübeyde Hanım Caddesi, Gördes	2829036	3892558	10	9
+Tekirdağ Özel Eğitim Ve Rehabilitasyon Merkezi	Şehit Alper Tunga Sokak 4, Süleymanpaşa	2749661	4096172		9
+Deha Ozel Egitim ve Rehabilitasyon Merkezi	Sancaklıbey Sk No:33, Meram	3244010	3787473	10	9
+Türkoğlu Özel Eğitim ve Rehabilitasyon Merkezi	1. Kavaklı Cd. No:48, Osmangazi	2897675	4024208	10	9
+Egecan Özel Eğitim ve Rehabilitasyon Merkezi	Kamelya Cd. No:36, Osmangazi	2900615	4025851		9
+Ecemer Özel Eğitim ve Rehabilitasyon Merkezi	Kartopu Sk. No:3, Nilüfer	2898643	4020873	10	9
+Şirinevler Özel Eğitim Rehabiltasyon Merkezi	Mahmutbey Caddesi 46, Bahçelievler	2884293	4099575	10	9
+Bağcılar Özel Eğitim ve Rehabilitasyon Merkezi	423. Sk, Bağcılar	2885248	4103754		4
+Cagrısım Ozel Egitim Ve Rehabilitasyon Merkezi	Mimar, Silivri	2820734	4107972	10	9
+Alptekin Fizik Tedavi ve Rehabilitasyon Merkezi	Nisbetiye Cd No:4, Beşiktaş	2901650	4107332		9
+Şeffaf Özel Eğitim ve Rehabilitasyon Merkezi	Feyz Sk. No:3, Meram	3242869	3787361	10	9
+Denge Rehabilitasyon ve Özel Eğitim Merkezi	Halkalı Sk. No:7, Meram	3244706	3786511	10	9
+Kiraz Özel Eğitim ve Rehabilitasyon Merkezi	Hüseyin Kabasakal Cd. No:13 D:1, Honaz	2926289	3775814	10	9
+bolvadin özen eğitim rehabilitasyon merkezi	çevre yolu üzeri bolova konutları karşısı, Bolvadin	3104578	3873708	10	9
+Eylül Özel Eğitim ve Rehabilitasyon Merkezi	Karakaya Sokak 8, Odunpazarı	3049192	3977209	10	9
+Yoncalı Fizik Tedavi Ve Rehabilitasyon Hastanesi	Orgeneral Asım Gündüz Cad, Kütahya	2983841	3949370	5	9
+Uyum Özel Eğitim ve Rehabilitasyon Merkezi	1573. Sk, Karaman	3324417	3717624		4
+Doğuş Özel Eğitim ve Rehabilitasyon Merkezi	7447. Sokak, Aksaray	3398349	3840426	10	9
+Cappadocia Special Education and Rehabilitation Center	108. Sk (8. Sk.) No:49, Nevşehir	3473735	3865033	10	4
+Günebakan Özel Eğitim ve Rehabilitasyon Merkezi	1948. Sk. No:3, Etimesgut	3263284	3995426	10	4
+Berksoy Özel Eğitim ve Rehabilitasyon Merkezi	Melikgazi	3559982	3871172	10	4
+Özay Özel Eğitim ve Rehabilitasyon Merkezi	Yagmur Apartmanı, 169. Sk. No: 8, Kırıkkale	3348949	3982891	10	9
+Fark Özel Eğitim ve Rehabilitasyon Merkezi	Samanlı Köyü Termal Yolu üzeri, Yalova	2922580	4063749	10	9
+Ayça Özel Eğitim ve Rehabilitasyon Merkezi	Sahil Blv No: 147, Pendik	2928021	4085635	10	9
+Destek Özel Eğitim ve Rehabilitasyon Merkezi	Sümbüllük Sk. No:12, Yenişehir	2964496	4026977	10	9
+Denizyildizi Ozel Egitim ve Rehabilitasyon Merkezi	Güleryüz Sk. NO:23 KAT.1, Ümraniye	2910635	4102423	10	9
+Darüşşafaka Fizik Tedavi ve Rehabilitasyon Merkezi	Mercan Sk. No:37, Maltepe	2914608	4093671		9
+Kurtköy Özel Eğitim ve Rehabilitasyon Merkezi	Kehribar Sk No:30, Pendik	2930875	4091566	10	9
+Gelişim Özel Eğitim Rehabilitasyon Merkezi	Azim Sk. No: 2, Bolu	3158435	4073764		9
+Özel Deren Özel Eğitim ve Rehabilitasyon	Şahin Sokak 6, Çorum	3496403	4053989	10	9
+Adayasam Ozel Egitim ve Rehabilitasyon Merkezi	Mehmet Akif Ersoy Cd. No: 6, Erenler	3040542	4076167	10	9
+Özel Sevgi Çiçeği Rehabilitasyon Merkezi	Fatih Sultan Mehmet Caddesi 4, Adapazarı	3042842	4078905	10	9
+Feyza Özel Eğitim ve Rehabilitasyon Merkezi	Özlem Sk. NO:2, Gümüşhacıköy	3520947	4087360	10	9
+Deva ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	224. Sokak 29, Kırıkhan	3635836	3648289		9
+Pera Özel Eğitim Ve Rehabilitasyon Merkezi	Aydınlık Cd. No:28/A, Atakum	3625671	4133809	10	9
+Elele Ozel Egitim ve Rehabilitasyon Merkezi	Sarıçam Caddesi, İlyas Sk. No:14, Battalgazi	3831020	3835715		9
+Yeniay Özel Eğitim ve Rehabilitasyon Merkezi	125. Yıl Atatürk Cd. 49 A, Kastamonu	3377472	4137110	10	9
+Özel Umutyolu Eğitim ve Rehabilitasyon Merkezi	Fatih Cd. No:98, Batman	4112244	3789331	10	9
+Özel Şebnem Eğitim Ve Rehabilitasyon Merkezi	Kadayıf Sk, Bulancak	3820821	4093298	5	9
+Ilgaz Özel Eğitim ve Rehabilitasyon Merkezi	Metin Yuvarlak Sokak 10, Abana	3399770	4197904	10	9
+Fizyon Fizik Tedavi Rehabilitasyon Merkezi	Ali Emiri 1. Sk, Sur	4023255	3791739	6	9
+Atasev Özel Eğitim ve Rehabilitasyon Merkezi	kaşıkçı camii yanı, gedikkaya mah, Ertürk Sk. no:5, Giresun	3841047	4091377	10	9
+Cizmelioglu Ozel Egitim ve Rehabilitasyon Merkezi	Sancak Cad. No:11 D:1, Palandöken	4127702	3988547	10	9
+Ayvalık Zeytin Özel Eğitim Ve Rehabilitasyon Merkezi	Zübeyde Hanım Cad. Sahilkent Mah , Ayvalık	2672751	3934459	10	9
+Özel Dalaman Özel Eğitim ve Rehabilitasyon Merkezi	Seyfettin İnce Cd. 41. sokak no: 12/1, Dalaman	2880633	3678373	10	9
+Özel Atılım Özel Eğitim ve Rehabilitasyon Merkezi	802. Sk. No:4, Fethiye	2912457	3663275	10	4
+Özel Eğitimpark Özel Eğitim Ve Rehabilitasyon Merkezi	520. Sk, Finike	3014436	3630530	10	4
+Özel Sevgibagi Özel Eğitim ve Rehabilitasyon Merkezi	Belek Cd. No:41, Serik	3108039	3690722		9
+Özel Özgüven Özel Eğitim ve Rehabilitasyon Merkezi	Yalı Evleri Mah.1611.Sk.No:3 (Askerlik Şubesi Yanı), Anamur	3286376	3606973		9
+Özel KOZA Özel Eğitim ve Rehabilitasyon Merkezi	1603. sokak 1/1, Manavgat	3140491	3678372	10	9
+Mavi Dere Ozel Egitim ve Rehabilitasyon Merkezi	Malazgirt Sk. No:43, Narlıdere	2699898	3839335	10	9
+Özel Hisar Özel Eğitim ve Rehabilitasyon Merkezi	Adnan Menderes Blv. No: 337, Didim	2724520	3739322	10	9
+Özel Dilek Özel Eğitim Ve Rehabilitasyon Merkezi	6783. Sk. No:29, Çiğli	2707961	3848910	10	4
+DİLGEM Çiğli Özel Eğitim ve Rehabilitasyon Merkezi	6783. Sk. No: 28 35640, Çiğli	2707966	3848933	10	4
+Fizimer Fizik Tedavi ve Rehabilitasyon Tıp Merkezi	8708/2 Sok. No :2A, Kat :3, Çiğli	2705938	3849689		9
+Onan Bilgi Özel Eğitim ve Rehabilitasyon Merkezi	Cevdet Bilsay Cd. No:120/ C, Karşıyaka	2711675	3846668	10	9
+Özel Uçurtma Özel Eğitim Ve Rehabilitasyon Merkezi	Uğur Mumcu Cd. No:33, Bergama	2718346	3910417	10	9
+Ozel Ufuk Ozel Egitim ve Rehabilitasyon Merkezi	1141. Sk. No:8, Efeler	2783423	3783315	10	4
+Özel Mutlu Özel Eğitim Rehabilitasyon Merkezi	Celal Atik Cd. No:65, Bandırma	2798767	4034991	10	9
+Aktif Yasam Ozel Egitim ve Rehabilitasyon Merkezi	Sevindik Sk. No:13, Nilüfer	2895398	4019973	10	9
+Romatem Bursa Fizik Tedavi ve Rehabilitasyon Hastanesi	Dr. Sadık Ahmet Cd. No:65, Osmangazi	2903736	4020069		9
+Özel Kelebek Özel Eğitim Ve Rehabilitasyon Merkezi	Doğan Araslı Blv. No:5, Esenyurt	2870441	4100719	10	9
+Mavi Ilmek Ozel Egitim ve Rehabilitasyon Merkezi	Ahlat Sk, Bahçelievler	2884314	4101292	10	9
+Luleburgaz Umut Ozel Egitim Ve Rehabilitasyon Merkezi	Murat Hüdavendigar Cd. No:69, Lüleburgaz	2736313	4140269	10	9
+Artı Bir Özel Eğitim Rehabilitasyon Merkezi	Nilgün Sk. No:14, Silivri	2822407	4108008	10	9
+Ozel DogaicI Ozel Egitim ve Rehabilitasyon Merkezi	Fatih Mahallesi Yekta Sokak No:8 Ambardere Mevkii, Çerkezköy	2803171	4128344	10	9
+Pera Kampüs Rehabilitasyon ve Özel Eğitim Merkezi	Pınartepe Mah. Turgut Özal 1. Cad, Uçurtma Sk. N0:55, Büyükçekmece	2861682	4100136	10	9
+Özel Detay Özel Eğitim ve Rehabilitasyon Merkezi	Manav Sk. No:4, Arnavutköy	2874532	4118031	10	9
+Rüyam 2 Özel Eğitim ve Rehabilitasyon Merkezi	Çinçindere Cd. NO:91, Güngören	2887729	4102939	10	9
+Özel Güngören Özel Eğitim ve Rehabilitasyon Merkezi	Doğanbey Cd. 44/1, Esenler	2887249	4103102	10	9
+Tek Çözen Özel Eğitim ve Rehabilitasyon Merkezi	Bulgurlu Bulgurlu Mahallesi, Hasat Sokak, Bina No:1, Üsküdar	2907246	4101743	10	9
+Özel Umutseli Özel Eğitim ve Rehabilitasyon Merkezi	Eski Edirne Asfaltı Caddesi 288, Gaziosmanpaşa	2888735	4107290	10	9
+Yıldız Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	İkizler Sk. No:51, Bayrampaşa	2889337	4106453	10	9
+6. His Özel Eğitim ve Rehabilitasyon Merkezi	259. Sk. No:11, Gaziosmanpaşa	2889864	4106683	10	4
+GÜLen GÜNeŞ ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	1328. Sokak 30, Sultangazi	2890295	4109486	10	9
+Dora Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Girne Caddesi 11, Eyüpsultan	2891960	4108025	10	9
+Berke Disleksi Özel Eğitim ve Rehabilitasyon Merkezi	Şht. İsmail Çetin Cd. 31 /1, Uşak	2941976	3868068	10	9
+Özel Çare Özel Eğitim ve Rehabilitasyon Merkezi	Yunus Emre Cd. No:40, Selçuklu	3247088	3790990		9
+Özel Yonca Özel Eğitim ve Rehabilitasyon Merkezi	Erdir Sokak 9, Tepebaşı	3045533	3977686	10	9
+Özel Aba Şahika Eğitim ve Rehabilitasyon Merkezi	1403. Sokak 11, Karaman	3322783	3719378	10	9
+Çukurova Mavi Özel Eğitim ve Rehabilitasyon Merkezi	79101. Sokak, Çukurova	3531471	3704229		9
+Gülen Çocuk Rehabilitasyon ve Özel Eğitim Merkezi	1981. Sk. 2/A, Kırşehir	3417096	3915072		4
+Gazi Efe Özel Eğitim ve Rehabilitasyon Merkezi	Yeni, 657. Sk. No:4, Altındağ	3285320	3995697	10	9
+Ozel Kardes Ozel Egitim ve Rehabilitasyon Merkezi	Tayyibe Sk. No:4, Tuzla	2928881	4081850	10	9
+Özel Artı Özel Eğitim ve Rehabilitasyon Merkezi	Mutlu Sk. No:21, İnegöl	2950415	4007430	10	9
+Pendik Engelsiz Yasam Bakım Ve Rehabilitasyon Merkezi	Hasret Sokak 1, Pendik	2926230	4088848	6	9
+Palmer&Still Fizik Tedavi ve Rehabilitasyon Merkezi	Mimar Sinan Cd. no:170, Ataşehir	2910204	4099025		9
+Ilkem Can Ozel Egitim ve Rehabilitasyon Merkezi	Özgür Sk, Üsküdar	2908120	4102060	10	9
+Özel Nesem Özel Egitim Ve Rehabilitasyon Merkezi	Mahallesi, Sait Havva Cd. 73/1, Sultanbeyli	2927479	4093662	10	9
+Yeni Rotam Ozel Egitim ve Rehabilitasyon Merkezi	Yeni Batı Mahallesi, 2402. Sk. No:6, Yenimahalle	3268810	3997784	10	9
+Özel Gülenyüzelele Özel Eğitim Ve Rehabilitasyon Merkezi	Hüyük Caddesi 2/a, Çorum	3496990	4054060	10	9
+Özel Öncü Özel Eğitim ve Rehabilitasyon Merkezi	Başak Sokak 6, Çekmeköy	2919186	4101434	10	9
+Sedat Tas Special Education and Rehabilitation Center	Gürler Sk. No:114, Yenimahalle	3280065	3996515	10	9
+Karabük şafak özel eğitim ve rehabilitasyon merkezi	Atatürk Bulvarı 31, Karabük	3262869	4120180	10	9
+Ozel Koprululer Ozel Egitim ve Rehabilitasyon Merkezi	Kulebaşı Cd, Vezirköprü	3545633	4113472	10	9
+Özel Seçkin Özel Eğitim ve Rehabilitasyon Merkezi	No: 7, Eker Sk, Dörtyol	3622865	3684019		9
+Gaziantep Fizyomer Özel Eğitim Ve Rehabilitasyon Merkezi	15 Temmuz Mah. 148076. Sok No:11, Şehitkamil	3732588	3705434		9
+Özel Diriliş Özel Eğitim Ve Rehabilitasyon Merkezi	İlyas Caddesi 10, Yeşilyurt	3831021	3835716	10	9
+Özel Karaköprü özel eğitim ve rehabilitasyon merkezi	Karaköprü rehabilitasyon merkezi, 6224 sokak	3880917	3723215	10	9
+Özel Cerrah Özel Eğitim Ve Rehabilitasyon Merkezi	Akçakale Caddesi 242, Eyyübiye	3880587	3713013	10	9
+Özel Urfa Özel Eğitim ve Rehabilitasyon Merkezi	673. Sk. No : 28, Haliliye	3881676	3716078	10	4
+Diyarbakır Zirve Özel Eğitim ve Rehabilitasyon Merkezi	250. Sk. No:22, Kayapınar	4018137	3794407	10	4
+Yavuz Selim Kemik Hastalıkları ve Rehabilitasyon Hastanesi	Boztepe Mah, Ortahisar	3972600	4099506	5	9
+İlk Akyol Özel Eğitim ve Rehabilitasyon Merkezi	Cumhuriyet Cd. no:8, Altınordu	3788447	4098330	10	9
+Ozel Mavi Yonca Ozel Egitim ve Rehabilitasyon Merkezi	Ruhi Yalçın Cd. No:82, Bayramiç	2662077	3981097	10	9
+Gaziemir İz Duyum Özel Eğitim ve Rehabilitasyon Merkezi	28/30. Sokak 19B, Gaziemir	2713497	3832860	10	9
+ÖZEL Bodrum İdeal Özel Eğitim ve Rehabilitasyon Merkezi	müskebi mahallesi deniz caddesi, Servi Çk. no:4, Bodrum	2734693	3702329	10	9
+Buca Belediyesi Sokak Hayvanları Rehabilitasyon ve Sahiplendirme Merkezi	Doğuş Cd. No:267, Buca	2719514	3837176	33	9
+Özel Deniz Yıldızı Özel Eğitim ve Rehabilitasyon Merkezi	372/14. Sk. No:20, Bornova	2721198	3844844		4
+Özel Renkli İşler Özel Eğitim ve Rehabilitasyon Merkezi	Alev Sk. No:4/1, Germencik	2760122	3786660	10	9
+Özel Fizipol Fizik Tedavi ve Rehabilitasyon Tıp Merkezleri	Kenzi Cd. No:62/A, Şehzadeler	2741982	3861791	6	9
+Özel Köyceğiz Güney Özel Eğitim Ve Rehabilitasyon Merkezi	Güreli Cd. No:54, Köyceğiz	2869733	3696579	10	9
+Sen Değilim Özel Eğitim Rehabilitasyon ve Yaşam Merkezi	Ürgüp Caddesi 1, Beylikdüzü	2866113	4098870		9
+Ozel Akademik Terapi Ozel Egitim Ve Rehabilitasyon Merkezi	Kadir Özdemir Cd. No:17, Avcılar	2871297	4100651		9
+Istanbul Fizik Tedavi Ve Rehabilitasyon Egitim Ve Arastırma Hastanesi	Karadeniz Caddesi 40, Bahçelievler	2884472	4100595		9
+Bağcılar Derin Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	Mahmutbey, 2. Sk. 21a, 34218 Bağcılar/İstanbul	2882080	4106073	10	9
+Özel Aktif Çağrışım Özel Eğitim ve Rehabilitasyon Merkezi	Feyyaz Altınorak Caddesi 90, Silivri	2824091	4107921	10	9
+Özel Aktif Çağrışım Özel Eğitim ve Rehabilitasyon Merkezi	Feyyaz Altınorak Caddesi 90, Silivri	2818827	4107787	10	9
+Özel Çerkezköy Aygüneş Özel Eğitim Ve Rehabilitasyon Merkezi	Gülsevim Sk, Çerkezköy	2800986	4128537	6	9
+Özel Çerkezköy Uzman Özel Eğitim Ve Rehabilitasyon Merkezi	Metem Lisesi, Bağlık Mahallesi Çamlıbel Sokak, Karşısı no:26/1, Çerkezköy	2800641	4129575	10	9
+Ozel Arnavutkoy Ruyam Ozel Eğitim ve Rehabilitasyon Merkezi	türbe sokak no:6, Arnavutköy	2871793	4120749	10	9
+Özel Mutluluğun Adresi Özel Eğitim ve Rehabilitasyon Merkezi	Şirin Sk. No:58, Sarıyer	2904709	4110284	10	9
+Uşak Melekler Diyarı Özel Eğitim ve Rehabilitasyon Merkezi	No:, 2. Kaya Sk. No:7, Uşak	2941607	3868034	10	9
+Özel Serter Akbuz Özel Eğitim ve Rehabilitasyon Merkezi	Mehmet Topaç Blv. No: 132, Uşak	2939602	3866672	10	9
+Özel Meliha Girgin Özel Eğitim Ve Rehabilitasyon Merkezi	Merkez Sokak 62, Kütahya	2998775	3942384	10	9
+Yoncalı Fizik Tedavi ve Rehabilitasyon Merkezi Semt Polikliniği	Ziya Örnek Sk. No:2, Kütahya	2999007	3941965	5	9
+Özel İnci Seçkin Özel Eğitim ve Rehabilitasyon Merkezi	Yaşar Kemal Cd. Street, Number 102, Sincan	3256867	3994926	10	9
+Ankara Şehir Hastanesi Fizik Tedavi Rehabilitasyon Merkezi	Bilkent Bul No: 1, Çankaya	3276055	3989902	6	9
+Özel Feza Nur Özel Eğitim ve Rehabilitasyon Merkezi	2. Ufuk Sokak 10, Yıldırım	2910573	4019025	10	9
+Kartal Umut Işığı Özel Eğitim ve Rehabilitasyon Merkezi	Kartal	2920006	4089540	10	4
+Tuzla Gelişim Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Postane Sokak 21, Tuzla	2930289	4081702	10	9
+Ataşehir Bizim Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	Kainat Caddesi 49, Ataşehir	2913476	4097688	10	9
+Erva Mutlu Yuzler Ozel Egitim ve Rehabilitasyon Merkezi	Çiftlik mah.Atatürk Bulvarı.325, Gölcük karayolu üzeri	2984614	4070884	10	9
+Özel Saygı Esertepe Özel Eğitim ve Rehabilitasyon Merkezi	Çambaşı Cd, Keçiören	3283707	4000156	10	9
+Özel Çorum Algı Özel Eğitim ve Rehabilitasyon Merkezi	Zafer 10. Sk. No:2, Çorum	3497248	4053792	10	9
+Osmaniye özel öykü özel eğitim ve rehabilitasyon merkezi	raufbey mahallesi 9566 sok no 4 merkez osmaniye	3624702	3706273	10	9
+Bafra Yeniden Dogus Ozel Egitim Ve Rehabilitasyon Merkezi	Cevher Çk. No:3, Bafra	3591933	4156240		9
+Özel Samsun Günışığım Özel Eğitim Ve Rehabilitasyon Merkezi	188. Sokak, Atakum	3627966	4132992	10	9
+Mavi Işıklar Eğitim, Dinlenme ve Rehabilitasyon Merkezi Kampı	186. Sok No:5, Canik	3637348	4127129		9
+Özel Gaziantep Papatya Özel Eğitim ve Rehabilitasyon Merkezi	19059 Nolu Sokak 13, Şehitkamil	3734704	3707383	10	9
+Sivas Akran Akademi Özel Eğitim ve Rehabilitasyon Merkezi	melek Reşid hanım cad no 29, Sivas	3705260	3975821	10	9
+Özel Yuvamız Özel Eğitim Okulu ve Rehabilitasyon Merkezi	Kuvayi Milliye Cd. No:192, Elazığ	3916825	3865554	10	9
+Ozel Akcaabat Alp Ozel Egitim ve Rehabilitasyon Merkezi	Söğütlü Mektep Sokak No: 8, Akçaabat	3960223	4101357		9
+Özel Beşinci Mevsim Özel Eğitim ve Rehabilitasyon Merkezi	Bahçeşehir Sokak 12, Fatsa	3746481	4106229	10	9
+Özel Uzunköprü El Ele Özel Eğitim ve Rehabilitasyon Merkezi	Mustafa Çakmaklı Cd. No: 60, Uzunköprü	2669997	4126553	10	9
+Dr Ayten Bozkaya Spastik Cocuklar Hastanesi Ve Rehabilitasyon Merkezi	Yolgör Sokak 20, Osmangazi	2906751	4021450	5	9
+Özel Melikgazi Yaşam Pınarı Özel Eğitim ve Rehabilitasyon Merkezi	Dilekyolu Sokak 2, Melikgazi	3549177	3869184	10	9
+Özel Osmaniye Akran Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Albay Neşet Dinçer Sokak 26, Osmaniye	3623866	3707385	10	9
+Uzm. Dr. Mehmet Kerem Uzun Fizik Tedavi ve Rehabilitasyon Kliniği	Melikşah Cd. NO:106/A, Meram	3246014	3786683	6	9
+Uzm. Dr. Hatice Erguner Fizik Tedavi Rehabilitasyon and GETAT Klinigi	Dönmez Sk. No: 25, İzmit	2996582	4076535		9
+Rehub Yaşam	53. Sokak 21, Çankaya	3283004	3992984	24	9
+Rehberlik ve Arastirma Merkezi	İbrahim Tahtakılıç Cd. No:45, Uşak	2939305	3866006	10	9
+Rehber Veteriner Muayenehanesi	64. Sokak 23/1A, Esenyurt	2869427	4100150	6	9
+Boğaziçi Rehabilitasyon Merkezi	Yıldırım Beyazıt Cd. No:227, Bahçelievler	2882694	4101218	6	9
+Anaeli Rehabilitasyon Merkezi	İstiklal Cd. No:23, Bağcılar	2881991	4103436	10	9
+İstanbul Rehabilitasyon Akademisi	Piyalepaşa Bulvarı, No.4, Şişli (Memorial Şişli Hastanesi)	2897802	4106641	6	9
+Reha Et Mangal	Seydişehir	3186299	3739663	1	4
+Irem Rehabilitasyon Merkezi	Akasyalar Cd. No:15, İzmit	2997535	4076696	6	9
+SevgiYolu Rehabilitasyon Merkezi	Kırçiçeği Sokak 4, Yeşilyurt	3828521	3831923	10	9
+SevgiYolu Rehabilitasyon Merkezi	Kırçiçeği Sokak 4, Yeşilyurt	3827421	3831571	10	9
+Akçakale Rehabilitasyon Merkezi	arabalı sokak No:14 D:1, Akçakale	3894659	3673609	10	9
+Yenifoca Reha Midilli Ilkokulu	Yeni foça Reha Midilli İlkokulu	2683277	3873583	10	9
+Bornova Özel Rehabilitasyon Merkezi	848. Sokak 21, Bornova	2720696	3847562	10	9
+Başka Antika Rehabilite Merkezi	876. Sk. No:14 D:106, Konak	2713397	3841930	21	4
+Atilim Fizyoterapi ve Rehabilitasyon Merkezi	1334. Sk. no:5/4, Ödemiş	2798880	3823246		4
+Özel Yaşameli Rehabilitasyon Merkezi	143. Sk, Karacabey	2835910	4021149	10	4
+Sisli Rehberlik ve Arastirma Merkezi	Ali Sami Yen Sk. No:11, Şişli	2900094	4106467	6	9
+Karaman Rehberlik ve Arastirma Merkezi	Hamidiye Mah, Fevzi Paşa Cd, Karaman	3322672	3718248	10	9
+Kartal Rehberlik ve Arastirma Merkezi	Akmecit Sokağı, Kartal	2919549	4089055	10	9
+Pendik Rehberlik ve Arastırma Merkezi	Cumhuriyet Bulvarı 32, Pendik	2931659	4093124		9
+Onikişubat Rehberlik ve Araştırma Merkezi	Necip Fazıl Mahallesi Kadir Paşa Bulvarı No :3 İç kapı No :1, Onikişubat	3690285	3758811	10	9
+Bayramiç Özel Eğitim ve Rehabilitasyon Merkezi	Kıbrıs Cd. No:62, Bayramiç	2660466	3981152	10	9
+Ayvalık Özel Eğitim ve Rehabilitasyon Merkezi	Muammer Aksoy Cd. 5. Sk. No:2, Ayvalık	2671199	3933389		9
+Vefa Özel Eğitim ve Rehabilitasyon Merkezi	Mustafa Masatlı Cd, Demre	2999356	3624460	10	9
+Büyükgebiz Özel Eğitim Ve Rehabilitasyon Merkezi	Şarampol Caddesi 193, Muratpaşa	3069410	3689774	10	9
+Aksoylu Ozel Egitim ve Rehabilitasyon Merkezi	Yıldırım Beyazıt Cd. No:38, Kepez	3069543	3691560	6	9
+Bilgem Özel Eğitim Ve Rehabilitasyon Merkezi	2005. Sk. No: 8/1, Muratpaşa	3076410	3684945	10	4
+İzem Özel Eğitim Ve Rehabilitasyon Merkezi	2709. Sokak 13, Yenişehir	3457880	3679278		9
+Manavgat Ozel Egitim ve Rehabilitasyon Merkezi	Alparslan Türkeş Bulvarı, 1502. Sk. No:3, Manavgat	3145577	3678003	10	9
+İnsancıl Özel Eğitim ve Rehabilitasyon Merkezi	228. Sk. No:14, Menderes	2712846	3825932	10	4
+Sevgi Ozel Egitim ve Rehabilitasyon Merkezi	Cumhuriyet Cd No:74A, Akşehir	3142670	3836780	10	9
+Nazlım Özel Eğitim Ve Rehabilitasyon Merkezi	Yıldız Mahallesi 206/5. Sokak No:40 K:1-2-3-4 Pk:35678, Buca	2717763	3837544	10	9
+İzmir Buca Rehberlik ve Araştırma Merkezi	Dumlupınar Mah. Uğur Mumcu Cad. Kalender Yılmaz Sokak No2 Buca/İZMİR	2717205	3838691		9
+Çağnur Özel Eğitim Ve Rehabilitasyon Merkezi	İzmir-Çanakkale Asfaltı Cd. No. 266, Menemen	2707373	3858833	10	9
+Marti Ozel Egitim ve Rehabilitasyon Merkezi	569. Sk. 2/1, Afyonkarahisar	3056380	3873881	11	4
+Ufuk Ozel Egitim ve Rehabilitasyon Merkezi	Kazım Dirik Mah, Bornova	2721839	3844744	10	9
+Coşkum Özel Eğitim ve Rehabilitasyon Merkezi	Köknar Sk No:11, Milas	2778271	3729936	6	9
+Sempati Özel Eğitim ve Rehabilitasyon Merkezi	Emek Mah. Profesör Doktor Şadan Gökovalı Cad. No: 49 D: 1, KYK, Milas	2776673	3729045	10	9
+Lidya Sardes Bakim Ve Rehabilitasyon Merkezi	5 Nolu Sk. No:59, Salihli	2804962	3849637	28	9
+Şirince Özel Eğitim ve Rehabilitasyon Merkezi	2. Murat Cd. No:1/3, Osmangazi	2904988	4018997	10	9
+Biz Özel Eğitim ve Rehabilitasyon Merkezi	65. Sk. No:31, Beylikdüzü	2866669	4100537		4
+Yuvam Ozel Egitim ve Rehabilitasyon Merkezi	Gazi Cd. No:77, Esenyurt	2865025	4103426	10	9
+Bahçelievler Özel Eğitim ve Rehabilitasyon Merkezi	Saray Cd. No:39, Bahçelievler	2884791	4099916	10	9
+Empatim Özel Eğitim Ve Rehabilitasyon Merkezi	Adnan Kahveci Bulvarı 49a, Bahçelievler	2886392	4100201		9
+Marmaram Özel Eğitim ve Rehabilitasyon Merkezi	Kocatepe Caddesi 12, Çorlu	2781795	4115942	10	9
+Trakya Özel Eğitim ve Rehabilitasyon Merkezi	İnönü Cd. No-39, Kırklareli	2721826	4175213	10	9
+Cebeci Özel Eğitim Ve Rehabilatasyon Merkezi	2587. Sokak 2-4, Sultangazi	2885752	4111338	10	9
+Oxfordturca Evren Çocuk Rehabilitasyon Merkezi	10. Yıl Cd. No:45/4, Fatih	2892011	4100420		9
+Nokta Ozel Egitim ve Rehabilitasyon Merkezi	Küçük Mühendis Sk. No:19, Fatih	2894458	4100869	10	9
+Metod Özel Eğitim Ve Rehabilitasyon Merkezi	Kartaltepe Mah. Fide Sk. No:10, Fatih	2893677	4101659	10	9
+Erenköy Physical Therapy and Rehabilitation Hospital	Ressam Salih Erimez Cad No:21, Kadıköy	2906620	4098515	5	9
+Özel Bağımsız Yaşam Rehabilitasyon Merkezi	653. Sokak 2C, Gaziosmanpaşa	2889426	4108327	10	9
+Empati Özel Eğitim ve Rehabilitasyon Merkezi	Vaniköy Cd No33, Üsküdar	2905760	4106600	10	9
+Bulut Özel Eğitim ve Rehabilitasyon Merkezi	Örsan Sk. NO:25, Tepebaşı	3048541	3978875		9
+Defne Ozel Egitim ve Rehabilitasyon Merkezi	Antakya Samandağ Cad. Sümbül Sokak No:2	3604448	3613715	10	9
+Su Özel Eğitim ve Rehabilitasyon Merkezi	Akşemsettin Cd. No:5, Kütahya	3004585	3938611	6	9
+Beyhekim Fizik Tedavi ve Rehabilitasyon Kliniği	Selçuklu	3248498	3799347		4
+Degisim Ozel Egitim ve Rehabilitasyon Merkezi	1645. Sk. no 64, Afyonkarahisar	3054082	3878382	10	4
+Özgüler Özel Eğitim Rehabilitasyon Merkezi	Çetmi Mahallesi Pınarbaşı Caddesi, 129142. Sokak No 2, Karapınar	3355219	3770416	6	9
+Gülşah Özel Eğitim ve Rehabilitasyon Merkezi	6616. Sk. No:3, Aksaray	3402367	3838113	10	4
+Elit Özel Eğitim Ve Rehabilitasyon Merkezi	Ertuğrul Gazi Cd. No:22/1, Melikgazi	3553560	3868672	10	9
+Hermos Sağlık ve Spor Rehabilitasyon Merkezi	Muhsin Yazıcıoğlu Cd. No:5 No:49, Çankaya	3281161	3989362		9
+Kozaklı Fizik Tedavi ve Rehabilitasyon Hastanesi	Kaplıca Cd. No:121/ PK:, Kozaklı	3485849	3920973	5	9
+Sarem Özel Eğitim ve Rehabilitasyon Merkezi	No:, Zafer Blv. No:169, Osmangazi	2908389	4019878	10	9
+Sürmeli Özel Eğitim ve Rehabilitasyon Merkezi	Menekşe Sk. no: 25, Yozgat	3484649	3982640	10	9
+Egitimci Ozel Egitim Rehabilitasyon Merkezi	Kaptan Gazi Cd. No:63, Yıldırım	2914017	4017991	10	9
+Vaha Özel Eğitim ve Rehabilitasyon Merkezi	Bedri Rahmi Sokağı No:5, Ümraniye	2910443	4100819	10	9
+DKA Özel Eğitim ve Rehabilitasyon Merkezi	Gülşen Sokak 11, Kartal	2923117	4091442	10	9
+Mavi Ev Eğitim ve Rehabilitasyon Merkezi	Düzce Sokak 8, Sultanbeyli	2928077	4093527	10	9
+Sancaktepe Fizyoetik Ozel Egitim Ve Rehabilitasyon	Atatürk Cd. No:62, Sancaktepe	2920911	4100879	10	9
+Özgüven Özel Eğitim Ve Rehabilitasyon Merkezi	6061. Sokak, Akyazı	3061909	4066559	10	9
+Çorum Özel Eğitim ve Rehabilitasyon Merkezi	Anadolu 2. Sk. No:10, Çorum	3496179	4055791	10	9
+Uğurcan Özel Eğitim ve Rehabilitasyon Merkezi	Şht. Er Ahmet Yayman Cd. Pk:31200, İskenderun	3615404	3658697	10	9
+Özel Selinay Eğitim ve Rehabilitasyon Merkezi	Samsun Blv. No:34, Tekkeköy	3645261	4121959	5	9
+Özel Hilvan Özel Rehabilitasyon Merkezi	karacurun mah inonu cad no 123, Hilvan	3895815	3758885	10	9
+Elit 17 Ozel Egitim ve Rehabilitasyon Merkezi	4, Cumhuriyet Cd. No:12, Çanakkale	2641662	4016113	10	9
+Özel Saygın Özel Eğitim ve Rehabilitasyon Merkezi	325. Sk. No.19, Fethiye	2914534	3662252	10	4
+Limon Agaci Ozel Egitim ve Rehabilitasyon Merkezi	1055/1. Sk. Fatma Günsev Sitesi No:2A, Muratpaşa	3071501	3689739	10	9
+Özel Özgüven Özel Eğitim ve Rehabilitasyon Merkezi	701. Sokak 6, Edremit	2701361	3958600		9
+Özel İlgi Özel Eğitim ve Rehabilitasyon Merkezi	1770. Sk. No:13, Yenişehir	3459620	3679240	10	4
+Özel İlgi Özel Eğitim ve Rehabilitasyon Merkezi	Kazımdirik Mahallesi, Kurtuluş Caddesi, 219. Sk No: 18-18 / A, Bornova	2720453	3845848	10	9
+Özel Özlem Özel Eğitim ve Rehabilitasyon Merkezi	Muhittin Ersoy Bulvarı 47, Manavgat	3142395	3680467	10	9
+Special Hatay Fizik Tedavi ve Rehabilitasyon Merkezi	Eski İzmir Cd. No:425, Karabağlar	2710883	3837697		9
+Gülen Yüzler Özel Eğitim ve Rehabilitasyon Merkezi	409. Sk. No:39, Akhisar	2783486	3890827	10	4
+Ozel Vefa Ozel Egitim ve Rehabilitasyon Merkezi	Yılmaz Akpınar Cd. No:17/1, Edremit	2699328	3960087	10	9
+Ozel Evrenbey Ozel Egitim ve Rehabilitasyon Merkezi	Köyyolu Sk No:226, Malkara	2702839	4095358	10	9
+Romatem İzmir Fizik Tedavi ve Rehabilitasyon Merkezi	Ozan Abay Cd. No:8 D:307, Konak	2717423	3844751		9
+Evrim Satioğlu Özel Eğitim ve Rehabilitasyon Merkezi	4200. Sk. No:16, Şehzadeler	2743211	3862457		4
+Ozel Yıldızlar Ozel Egitim ve Rehabilitasyon Merkezi	4205. Sokak 19, Şehzadeler	2742959	3862476	10	9
+Yeni Umut Özel Eğitim ve Rehabilitasyon Merkezi	639. Sk. No:19, Efeler	2785692	3783404	10	4
+Melek Çelik Özel Eğitim ve Rehabilitasyon Merkezi	787 Sk No:20, Yatağan	2816398	3734975	10	4
+Sevgi Çocukları Özel Eğitim ve Rehabilitasyon Merkezi	409. Sokak 16, Akhisar	2784346	3892625	10	9
+Balıkesir Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi	150. Sokak 2/1, Karesi	2785661	3964988		9
+Özel Karagöz Özel Eğitim ve Rehabilitasyon Merkezi	Uydu Sk. No:12, Altıeylül	2789039	3963421	10	9
+Özel Özkocaman Özel Eğitim ve Rehabilitasyon Merkezi	62 Sk. No:30, 16500, Mustafakemalpaşa	2838364	4003600		4
+Özel Altınova Özel Eğitim ve Rehabilitasyon Merkezi	Salih Bey Sokak 1, Süleymanpaşa	2748395	4094064	10	9
+Karacabey Hayat Ozel Egitim ve Rehabilitasyon Merkezi	243. Sk. No:114, Karacabey	2835816	4020237	10	4
+Özel Küçükçekmece Özel Eğitim ve Rehabilitasyon Merkezi	Yel Değirmeni Cd, Küçükçekmece	2879799	4101204		9
+Özel Doğa Özel Eğitim Ve Rehabilitasyon Merkezi	Barbaros Caddesi 4, Çorlu	2782120	4115586		9
+Ozel Cerkezkoy Ozel Egitim ve Rehabilitasyon Merkezi	Bakanoğlu Sk. no:9, Çerkezköy	2800365	4128437	10	9
+Özel Bolluca Özel Eğitim ve Rehabilitasyon Merkezi	Yıldırım Beyazıt Cd. No:209 D:1, Arnavutköy	2876390	4119803		9
+Krm Koşuyolu Özel Eğitim ve Rehabilitasyon Merkezi	Mehmet Akfan Sokağı No:33, Kadıköy	2904022	4100879	10	9
+Çamlıca Papatya Özel Eğitim ve Rehabilitasyon Merkezi	Şenocak Sk. No:23, Üsküdar	2906685	4101126	10	9
+Özel İçgörü Özel Eğitim ve Rehabilitasyon Merkezi	Murat Çelebi Cd, Sultangazi	2889762	4109622	10	9
+Beyaz İnci Özel Eğitim ve Rehabilitasyon Merkezi	Dereiçi Sokağı No:22, Eyüpsultan	2893626	4107879	10	9
+Özel Ada Özel Eğitim ve Rehabilitasyon Merkezi	6665. Sk. No:5, Pamukkale	2911204	3774313	10	4
+Istanbul Gorme Engelliler Rehabilitasyon Merkezi Mudurlugu	63, Tuncay Artun Cd, Sarıyer	2904370	4110506		9
+Mavi Işıklar Özel Eğitim ve Rehabilitasyon Merkezi	Aziz Mahmut Hudai Cd. no 138, Meram	3244411	3787701	10	9
+Nobel Fizik Tedavi ve Rehabilitasyon Tıp Merkezi	120. Sağlık sokak No:5/1, Pamukkale	2910733	3796324		9
+Son Umut Özel Eğitim ve Rehabilitasyon Merkezi	500 sok No:6, Korkuteli	3020047	3708485	10	9
+Can Özel Eğitim Ve Rehabilitasyon Merkezi Konya	Tanık Sokak 9, Selçuklu	3247013	3790849	10	9
+Ozel Gumus Ozel Egitim ve Rehabilitasyon Merkezi	Melike Sk No:7, Tepebaşı	3048690	3980139	10	9
+Özel Koza Rehberlik ve Psikolojik Danışma Merkezi	Şirintepe Mahallesi Turgut Sokak, Camii karşısı No:62, Tepebaşı	3048235	3979192		9
+Eskisehir Ahenk Ozek Egitim ve Rehabilitasyon Merkezi	Görker Sk. No: 7, Tepebaşı	3047938	3977481	10	9
+Umut Evi Özel Eğitim ve Rehabilitasyon Merkezi	Kuvayi Milliye Cd. No:55, Akşehir	3142631	3835297	10	9
+Karaman Umut Özel Eğitim ve Rehabilitasyon Merkezi	1821. Sk. No:5, Karaman	3325555	3716301	10	4
+Ozel Mevsim Ozel Egitim ve Rehabilitasyon Merkezi	Süvari Mh. İstasyon Cd, 1684. Sk. No: 4, Etimesgut	3264355	3995209	10	9
+Gonul Dostları Ozel Egitim ve Rehabilitasyon Merkezi	1305. Sokak 11/1, Aksaray	3403217	3836948	10	9
+Nuriye Balcik Özel Eğitim ve Rehabilitasyon Merkezi	58215. Sk No:4, Seyhan	3531106	3700367	6	4
+Özel Gama Özel Eğitim ve Rehabilitasyon Merkezi	Sincan İmkb Lisesi, Karşısı	3258369	3995031	10	9
+Tuba Hanım Özel Eğitim ve Rehabilitasyon Merkezi	Tufanbeyli Bulvarı 75, Kozan	3579827	3745270	10	9
+Ozel Enerji Fizik Tedavi ve Rehabilitasyon Merkezi	Ziyabey Cd. No:34, Çankaya	3281853	3990984		9
+Yeni Doğuş Özel Eğitim ve Rehabilitasyon Merkezi	İlkbahar Mah.Galip Erdem cad, 607. Sk. No:7, Çankaya	3285305	3985645		9
+Aktif Yasam Fizik Tedavi ve Rehabilitasyon Merkezi	Necatibey Cd. 62/A, Çankaya	3284896	3992352		9
+Gülşehir Belediyesi Fizik Tedavi ve Rehabilitasyon Merkezi	Karavezir Mahallesi Mustafa Kemal Atatürk Bulvarı No:22, Gülşehir	3462388	3874850		9
+Gizemli Düşler Özel Eğitim ve Rehabilitasyon Merkezi	Akçalı Sk No:8/1 İç Kapı No:1, Yıldırım	2913959	4017876	10	9
+Ozel Referans Ozel Egitim Ve Rehabilitasyon Merkezi	Fevzi Çakmak Cd. No:53, Pendik	2926665	4088044	10	9
+Özel Beşyıldız Özel Eğitim Ve Rehabilitasyon Merkezi	Osman Yılmaz Mahallesi Mehmet Akif Ersoy Cad, 626/3. Sk. No:6, Gebze	2941628	4079056	10	9
+Gulen Gozler Ozel Egitim ve Rehabilitasyon Merkezi	Ferah mah. Nato Yolu Cad, Gökhan Sk. No:59 / B-1, Üsküdar	2907923	4103157	10	9
+Özel Tercih Özel Eğitim ve Rehabilitasyon Merkezi	Bağdat Caddesi 460, Maltepe	2914135	4091893	10	9
+BİZİM Ev ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	50. Yıl Cd. NO:7, Ataşehir	2908452	4098978	10	9
+Elit Samyelim Özel Eğitim ve Rehabilitasyon Merkezi	Merkez Çavuşbaşı Caddesi, Vezir Sokağı No:6, Çekmeköy	2917233	4103146	10	9
+Umraniye Onur Ozel Egitim Ve Rehabilitasyonu Merkezi	Bağdagül Sokak 3, Ümraniye	2917059	4102353		9
+Ana Şefkat Özel Eğitim ve Rehabilitasyon Merkezi	Fatih Blv. No:494, Sultanbeyli	2929704	4095238		9
+İstanbul Asya Özel Eğitim ve Rehabilitasyon Merkezi	Evran Sk, Ümraniye	2909039	4102221	10	9
+Kaptan Dogus Ozel Egitim ve Rehabilitasyon Merkezi	Bayrak Sk. No: 3, Kahramankazan	3268297	4020706		9
+Fatih Gama Özel Eğitim ve Rehabilitasyon Merkezi	331. Sk, Sincan	3255826	3999192	10	4
+Özel Besduyu Özel Eğitim ve Rehabilitasyon Merkezi	MAHALLE, Leylek Sk. NO : 12, Gölcük	2987352	4070234	10	9
+Ozel Ozden Ozel Egitim ve Rehabilitasyon Merkezi	Kızılcık Sk, Bolu	3158574	4071907	10	9
+Can Yaren Ozel Egitim Ve Rehabilitasyon Merkezi	Serdar Sokak 117, Yenimahalle	3281034	3996487	10	9
+Özel Su Özel Eğitim ve Rehabilitasyon Merkezi	Keçiören	3283533	3998669	10	4
+Ozel Pusula Ozel Egitim ve Rehabilitasyon Merkezi	Denizhan Sk. No:7, Amasya	3579585	4065319	10	9
+Ümmü Kumru Özel Eğitim ve Rehabilitasyon Merkezi	Dönmez Sk. No:19, İzmit	2996590	4076559	10	9
+Pozitif Yaşam Özel Eğitim ve Rehabilitasyon Merkezi	565 Sk. No:5, Düzce	3115092	4083314	10	4
+Yeşeren Kalpler Özel Eğitim Ve Rehabilitasyon Merkezi	316. Sk, Reyhanlı	3658225	3625067		4
+Turhal Care Ozel Egitim Ve Rehabilitasyon Merkezi	Yıldırım Sk. No:7, Turhal	3607460	4039944	10	9
+Bafra Alfabe Özel Eğitim ve Rehabilitasyon Merkezi	samsun caddesi NO 186, Bafra	3591586	4155511	10	9
+Özel Değer Özel Eğitim ve Rehabilitasyon Merkezi	29073. Sk. No:3, Şehitkamil	3733989	3709170	10	4
+Melisa Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Beyazıt Blv. No:14/1, Karaköprü	3878336	3721412	10	9
+Dost Eli Ozel Egitim ve Rehabilitasyon Merkezi	343. Sk. No:16, Altınordu	3788335	4098065		4
+Mersin Özel Emin Özel Eğitim Ve Rehabilitasyon Merkezi	Hürriyet mah. 1795 sok. No:1 Yenişehi/MERSİN, Yenişehir	3460067	3679434	10	9
+Özel Yedi Eylül Özel Eğitim ve Rehabilitasyon Merkezi	135. Sokak 7, Efeler	2785036	3785004	10	9
+Ozel Bir Dilek Ozel Egitim Ve Rehabilitasyon Merkezi	127. Sk. No:23, Kemalpaşa	2741214	3843119	10	4
+Bandirma Yeni Hayat Ozel Egitim Rehabilitasyon Merkezi	1075. Sk No:1, Bandırma	2794357	4034108	11	4
+Özel Öğrenme Güçlüğü Özel Eğitim ve Rehabilitasyon Merkezi	21052 sokak No:5, Karesi	2788485	3966798	10	9
+Özel Nilüfer İlk Bursa Özel Eğitim ve Rehabilitasyon	Beşevler Caddesi 216, Nilüfer	2896080	4021112	10	9
+Özel Bursa Doruk Özel Eğitim ve Rehabilitasyon Merkezi	660. Sk, Osmangazi	2901561	4025118	10	4
+Özel Esenyurt Ardıçlı Özel Eğitim ve Rehabilitasyon Merkezi	Ispartakule Caddesi 75, Esenyurt	2868653	4104515	10	9
+Özel Mavi Umut Özel Eğitim ve Rehabilitasyon Merkezi	Yay Sk. No:7, Bahçelievler	2882773	4101332	10	9
+Özel Burgaz Irmak Özel Eğitim Ve Rehabilitasyon Merkezi	Öğretmen Sokak 21, Lüleburgaz	2734912	4139631	10	9
+Çatalca Özel Kayra Özel Eğitim ve Rehabilitasyon Merkezi	Tevfik Erdönmez Cd. 33/2, Çatalca	2845827	4114275	10	9
+Başakşehir Sosyal Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Zeytin Çıkmazı Sokak 5, Başakşehir	2880897	4110450	10	9
+Özel Denizli Ayyıldız Özel Eğitim Ve Rehabilitasyon Merkezi	6078. Sokak 16, Pamukkale	2909370	3774580	10	9
+Konya Terapi Dünyası Özel Eğitim ve Rehabilitasyon Merkezi	Ulupınar Sk. No: 9 D:9A, Selçuklu	3245217	3791154	10	9
+Özel Ceylanpınar İlgi Özel Eğitim Ve Rehabilitasyon Merkezi	İlker Rehabilitasyon Merkezi, 1001. Cadde 20, Ceylanpınar	3191369	3828484	10	9
+Özel Ereğli Yaşam Özel Eğitim ve Rehabilitasyon Merkezi	Türbe Cd. No:19, Ereğli	3405537	3750237	6	9
+Özel Mavi Barış Özel Eğitim ve Rehabilitasyon Merkezi	Kırağı Sokak 9, Çankaya	3284258	3992633	10	9
+Özel Öz Uzmaneller Özel Eğitim ve Rehabilitasyon Merkezi	Bahçelievler Mahellesi Yeşilöz Caddesi 1231 Sk Merkez/kırıkkale	3354120	3984402	10	9
+Özel Bursa Hayat Özel Eğitim Ve Rehabilitasyon Merkezi	Şirinevler, Ankara Yolu Cd 1. Sok No:641, Yıldırım	2915350	4019450	10	9
+Özel Darica Kardelen, Özel Eğitim ve Rehabilitasyon Merkezi	Dr. Zeki Acar Caddesi 7, Darıca	2939809	4076937	10	9
+Dr. Cagatay Ulucay Eklem Cerrahisi ve Rehabilitasyonu Klinigi	Elmalı Sk. No:6, Ataşehir	2911076	4098669	6	9
+Ozel Cevizli Degisim Ozel Egitim ve Rehabilitasyon Merkezi	Fatih Caddesi, Mete Sk. No:2, Maltepe	2914515	4092296	10	9
+Ozel Degisim Akademi Ozel Egitim Ve Rehabilitasyon Merkezi	Canver Sk. No:10, Çekmeköy	2917468	4103833	10	9
+Başkent Üniversitesi Çekmeköy Fizik Tedavi ve Rehabilitasyon Polikliniği	Vezir Sokağı No:5, Çekmeköy	2917252	4103138		9
+Özel Rüya Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Bulut Sk. No:94, Ümraniye	2916914	4102990		9
+Özel Binbir Umut Özel Eğitim ve Rehabilitasyon Merkezi	Ulubatlı Hasan Caddesi, Cafer Enes Sk. No:20, Sancaktepe	2922229	4098371	10	9
+Özel Duyusal Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Kuloğlu Sk. No:6, Başiskele	2995869	4069315	10	9
+Özel İz Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Berrak Sk. No:3, Bolu	3162488	4073296	10	9
+Özel Altın Damla Özel Eğitim ve Rehabilitasyon Merkezi	Kapaklı 17. Sk. No:25, Çorum	3496572	4052922	10	9
+Karabük Umut Işığı Özel Eğitim ve Rehabilitasyon Merkezi	Sevinç Sk. No:23, Safranbolu	3267900	4125768	10	9
+Özel İskenderun Turkuaz Özel Eğitim Ve Rehabilitasyon Merkezi	E-5 Altı Üzeri Sokak No:71/1, İskenderun	3621296	3664459	10	9
+Ozel Can Mart Ozel Egitim Ve Rehabilitasyon Merkezi	özel can Mart özel eğitim ve rehabilitasyon merkezi, Düziçi	3646873	3724732	10	9
+Gelişen Özgür Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	50010. Sk. No:15, Onikişubat	3689807	3758962		4
+Pera Yeşil Çınar Özel Eğitim Ve Rehabilitasyon Merkezi	Zeki Savcı Cd. No:54, Şehitkamil	3734086	3707064	6	9
+Ozel Akkus Kardelen Ozel Egitim Ve Rehabilitasyon Merkezi	İnönü Caddesi 49, Akkuş	3701625	4079137	10	9

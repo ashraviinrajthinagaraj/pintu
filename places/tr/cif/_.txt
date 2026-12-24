@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_52_77 3_54_76 3_54_81 3_53_76 3_53_77 3_53_79 3_58_81 3_52_79 3_58_73 3_52_80 3_51_80 3_62_81 3_60_81 3_74_82 3_61_73 3_53_78 3_57_75 3_56_82 3_65_75 3_52_78 3_53_81 3_52_81 3_75_81 3_55_81 3_63_81 3_55_82 3_57_82 3_58_82 3_61_81 3_76_81 3_54_79 3_59_81 3_72_82 3_70_81 3_65_82 3_59_80 3_64_83 3_63_82 3_69_81 3_70_79 3_57_80 3_58_75 3_76_76 3_53_83 3_60_72 3_53_82 3_52_83 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_69_73 3_65_79 3_54_75 3_80_75 3_58_72 3_60_73 3_67_82 3_86_76 3_62_73 3_63_73 3_65_72 3_64_73 3_65_73 3_67_72 3_66_73 3_68_73 3_71_77 3_72_80 3_82_82 3_64_72 3_63_74 3_71_73 3_70_73 3_55_75 3_56_75 3_54_74 3_56_76 3_75_80 3_71_72 3_54_83 3_74_73 3_60_80 3_59_82 3_54_77 3_55_78 3_58_77 3_68_82 3_84_82 3_58_74 3_73_74 3_54_78 3_54_80 3_58_79 3_55_74 3_55_76 3_55_77 3_56_74 3_68_76 3_57_76 3_72_78 3_56_77 3_55_79 3_55_80 3_57_77 3_80_74 3_58_80 3_57_78 3_58_76 3_56_78 3_78_79 3_57_81 3_56_80 3_56_79 3_75_82 3_64_76 3_68_75 3_57_79 3_79_81 3_54_82 3_64_75 3_55_83 3_56_83 3_60_79 3_72_75 3_69_77 3_61_79 3_60_76 3_59_74 3_59_75 3_59_77 3_60_75 3_60_74 3_61_74 3_61_75 3_62_74 3_63_75 3_68_74 3_64_74 3_65_74 3_59_76 3_59_78 3_59_79 3_61_76 3_62_77 3_61_77 3_61_78 3_62_78 3_60_78 3_62_76 3_63_76 3_64_77 3_64_79 3_64_78 3_60_77 3_65_76 3_66_74 3_67_75 3_69_75 3_69_74 3_70_74 3_66_75 3_66_76 3_67_76 3_67_77 3_73_72 3_69_76 3_70_76 3_71_74 3_70_77 3_63_80 3_68_78 3_67_78 3_65_78 3_66_79 3_67_79 3_70_78 3_69_78 3_78_77 3_71_82 3_71_78 3_69_79 3_61_80 3_65_80 3_62_80 3_64_81 3_64_80 3_78_80 3_66_80 3_68_80 3_67_81 3_66_81 3_71_81 3_71_80 3_60_82 3_61_82 3_62_82 3_65_81 3_68_81 3_70_82 3_69_80 3_70_80 3_66_82 3_72_71 3_72_72 3_72_73 3_72_74 3_82_78 3_72_77 3_72_76 3_72_79 3_73_80 3_73_76 3_71_83 3_72_83 3_73_82 3_73_73 3_73_75 3_74_74 3_73_79 3_73_81 3_73_78 3_74_79 3_74_81 3_74_80 3_74_76 3_64_82 3_75_74 3_75_73 3_76_73 3_75_75 3_74_77 3_74_78 3_75_76 3_76_78 3_76_77 3_76_74 3_76_79 3_77_78 3_77_76 3_77_75 3_77_74 3_81_74 3_77_73 3_80_73 3_78_75 3_79_74 3_78_76 3_79_79 3_80_77 3_81_75 3_79_77 3_79_76 3_82_75 3_75_79 3_68_83 3_67_83 3_69_83 3_70_84 3_70_83 3_69_82 3_77_81 3_77_82 3_79_82 3_80_81 3_80_82 3_81_80 3_81_81 3_81_82 3_82_81 3_82_79 3_82_74 3_83_76 3_82_77 3_83_75 3_84_76 3_84_75 3_83_74 3_84_78 3_84_77 3_86_77 3_86_78 3_88_79 3_86_81 3_83_82 3_85_82 3_83_81
+Naturla Çiftlik	8034. Sk. Kuşçular Köyü, Urla	2674996	3825557	1	9
+Çiftlik Restaurant	Gaziantep Cd. No:6, Düzce	3116095	4083934	1	9
+Çiftlik Kokoreç	Silahtar Cd. No:117, Yenimahalle	3279618	3993966	1	9
+Ciftlik Doner	Şht. Asım Cd. No:18, Beşiktaş	2900432	4104370	1	9
+Sevgi Çiftliği	1907. Sk. No:52, Muratpaşa	3075150	3686069	1	4
+Kimbuldu Çiftliği	Çavuşköy, Malkara	2696649	4087740	1	9
+Balkır Çiftliği	Süleymanpaşa	2766699	4101001	1	4
+Ciftlik Belediyesi	Belediye Sk. Pk:51800, Çiftlik	3448433	3817554		9
+Giritli Çiftliği	Çiftlik Cd. No.:23, Sarıyer	2909905	4123306	1	9
+Koçal Çiftliği	Önder Sokak 43, Başiskele	2997893	4067169	1	9
+Çiftlik Izgara	Şht. Mehmet Karabaşoğlu Cd. No:64, Serdivan	3035538	4077568	1	9
+Nallı Bahçe At Çiftliği	Göller Cd. No:31, Muratpaşa	3073814	3687087	1	9
+Ege Çiftliği Restoran	Cumhuriyet Mah. 75. Yıl Bulvarı No:144 / c3 LALE KULE EVLERİ, Yunusemre	2739512	3862807	1	9
+Aysun Ablanın Çiftliği	Aysun Ablanın Çiftliği, Büyük Kılıçlı Köyü, Vatan Perver Sokak No :5, Silivri	2818804	4116188		9
+Sait Çiftçi İlkokulu	Şakayık Sok. No:10, Şişli	2899578	4104955	10	9
+Manyas Çiftliği Gurme	Akçam Cd No:5, Beşiktaş	2900811	4108665	33	9
+Akalp Çiftliği Angora	Çağdaş market yanı, Mutlukent Mahallesi Angora Bulvarı, 2015.Cd 4/7, Çankaya	3271643	3988673		9
+Çifa Cafe & Restaurant	Cennet Sk. No:1, Ataşehir	2915170	4097554	1	9
+Şengül Çiftliği Restaurant	NEHİRBOYU CADDESİ NO:5, Şile	2983926	4113413	1	9
+Akbank-çiftlik Şubesi	İstiklal Cd. No:133, İlkadım	3633779	4128273	12	9
+Sağlık Alabalık Çiftliği	Sağlık Alabalık Çiftliği, Fatsa	3750283	4096189	1	9
+Atabeyoğlu Lezzet Çiftliği	No:, Atatürk Blv. No:71, Altınordu	3789698	4097881	1	9
+Ata Ciftligi Dogal Yasam	Elmalı Sk. No:18, Bursa	2887625	4025372	1	9
+Çiftlik Kasap Et Mangal	Mustafa Kemal Atatürk bulvarı no:187, Marmaraereğlisi	2785262	4102011	1	9
+Halil Ural Sut Ciftligi	Sadik Onbasi Sokak No 9, Çatalca	2855738	4118694		9
+Datca Murat Ciftligi Cengelkoy	Çengelköy, Çengelköy Mahallesi Hz. Hamza Cami Sokak No: 2 11 İç Kapı, Üsküdar	2906008	4104917	17	9
+Çifteler Halk Eğitim Merkezi	SAKARYA MAHALLESİ ESKİŞEHİR CADDESİ, Çifteler	3103604	3938104		9
+Aktif International Çiftlikköy Hastanesi	Çiftlik mahallesi Kemer caddesi No:5 Çiftlikköy	2932066	4066324	5	9
+Mengen Ciftlik Et Mangal	Zonguldak cad No:186, Mengen	3208528	4095739	1	9
+Havzan Çiftlik Tantuni Kokoreç Salonu	Derbent Sk. No:11, Meram	3246872	3786301	1	9
+Demet Hanımın At Çiftliği Binicilik ve İhtisas Kulübü	Abdurrahman Gazi mahallesi, Türbe yolu, Şair, Nedim sokak no 3, Erzurum	4130119	3987431		9
+Çiftlik1974	Kaya Sultan Sokak 39B, Kadıköy	2909238	4096706		9
+Ciftekuyu Hotel	12038. Sokak 26, Çeşme	2637285	3827929	4	9
+Urlachi Ciftligi	8012. Sk. No.12, Urla	2675743	3829676	4	4
+Çiftlik Restaurant	Alçıtepe, Yolu No:3, Eceabat	2621061	4007178	1	9
+Ataol Ciftligi	Tekirbahçe mevkii no 34, Bozcaada	2606776	3981285	4	9
+Kaya Ciftligi	İsmet Paşa Cd. No:89, Altınordu	3789006	4097974		9
+Çiftlik İlkokulu	3271. Sk. Pk:33343, Yenişehir	3454183	3677713	10	4
+Çiftlik Pişiricisi	Atatürk Blv. No:31 D:1, Fethiye	2909261	3669037	1	9
+Ciftlik Gurme	köylü market yanı, Alanya	3202684	3654696		9
+Çiftlik Restoran	Tokat Amasya Yolu, Turhal	3620264	4032161	1	9
+Pekdemir Ciftligi	Pamukkale	2909375	3776867	17	4
+Saman Çiftliği	Hıdırlar Köyü Yolu, Yenice	2716147	3984113	4	9
+Yalıköy Çiftliği	Yüzüncü Yıl Mahallesi, Prof. Dr. Erdal İnönü Cd. No:47, Nilüfer	2890856	4022704	33	9
+Yalikoy Cifligi	Fethiye Mahallesi Fatih Sultan Mehmet Bulv, Ateş Sk. No:157, Nilüfer	2898079	4022905		9
+Çiftehavuzlar Ortaokulu	Bağdat Cad. No:219/1, Kadıköy	2905776	4097288	10	9
+Ciftsan Etiket	Necip Fazıl Kısakürek Cd. No:5, Avcılar	2871826	4099876		9
+Gönenli Çiftliği	Kelebek Sokağı KC Çarşı G Blok No:21, Başakşehir	2868563	4106245		9
+Beyaz Çiftlik	ayvacık yolu kümeevler no 1, Saray	2793700	4147132	1	9
+Köyüm At Çiftliği	Hudut Yol Üzeri No:1, Bayrampaşa	2888547	4106301		9
+Barni At Çiftliği	Bülent Ecevit Caddesi 34/2, Tire	3019885	3769441	1	9
+Konya At Çiftliği	Sulubahçe Sk. no.9, Meram	3245254	3781572		9
+Han Çiftliği	Ceren Apartmanı, Şht. Fethi Bey Cd. No:57/A, Isparta	3055711	3775990		9
+Çiftlikzade Konağı	Özgüven Sk. No:10, Selçuklu	3241299	3792470	2	9
+Cifteler Belediyesi	Hastane Cd. no: 32, Çifteler	3103718	3937730		9
+Çiftlik Kaymakamlığı	"Kurumlar Cad Hükümet Konağı Kat: 3, Özyurt", Çiftlik	3448339	3818494		9
+Gastro Çiftlik	Saydam Cd. No:268, Seyhan	3531989	3697307		9
+Çiftlik Garden	730. Sokak 4, Gölbaşı	3277377	3977282		9
+Çiftlik Garden	730. Sokak 4, Gölbaşı	3278835	3978645		9
+Beybaba Çiftliği	Şht. Gökhan Hüseyinoğlu Cd. No:1, Darıca	2941579	4078187	1	9
+Cifte Kuyumculuk	Kuyumcular Sk. No:26, İnegöl	2951163	4007753	33	9
+Çifa Bosphorus	Anadolufeneri Mahallesi Menekşe Sokak(Akçakent Sokak, No:2/1, Beykoz	2915653	4121468	1	9
+King Çiftliği	Nebi Sokak 72, Şile	2958878	4112791	24	9
+Özkan At Çiftliği	Merkez mevkii, Demirciler köyü, köy yolu küme evleri no:26, Bolu	3167570	4069628	1	9
+Kalemli At Çiftliği	Mevlâna Mahallesi 17088 Sokak No:40, Osmaniye	3626963	3709439		9
+Kalemli At Çiftliği	Mevlâna Mahallesi 17088 Sokak No:40, Osmaniye	3627422	3709978		9
+Watsons Ciftlik	İstiklal Cd. No:77 D:1, İlkadım	3633414	4128542	7	9
+Çift Elma	Dayızade Mehmet Efendi Caddesi 6, Dulkadiroğlu	3693146	3757442	1	9
+Çakmak Çiftliği	Merkez, Atatürk Cd. NO:101, Kars	4309445	4060731	33	9
+Genç Ağa Çiftliği	Mimar Sinan Cd. No:8, Edremit	2674448	3956911	17	9
+Çift Geyik Karaca	Cemal Ulusoy Cd. No: 39, Bahçelievler	2881146	4102193		9
+Başar Kasap Çiftlik	1, 105. Sk, Aksu	3084821	3694735	33	4
+Taşatan Balık Çiftliği	taşatan sokak, Alanya	3213437	3666468	33	9
+İdaköy Çiftlik Evi	Çamlıbel Köyü Yolu, Edremit	2685933	3959582	4	9
+Hayal Çiftliği Mandıra	Köroğlu Cd. No:1B, Nilüfer	2894499	4021638	33	9
+Rüzgarlı Bahçe At Çiftliği	5. Aygün Sk. no:12, Osmangazi	2902308	4025105		9
+VakıfBank Çiftehavuzlar Şubesi	Caddebostan Mahallesi Operatör Cemil Topuzlu Caddesi No:40/3A, Kadıköy	2905289	4097010	13	9
+Pelit Pastanesi Çiftehavuzlar	Operatör Cemil Topuzlu Cd. No:46/1, Kadıköy	2905373	4096933	33	9
+TEB Çiftehavuzlar Şubesi	Bağdat Cad. Aziz Kaya İş Merkezi No: 193/A K: Zemin, Kadıköy	2905463	4097432	12	9
+Toka Kuaför Çiftehavuzlar	Senil Apt, Hasan Ali Yücel Sk. No:36/1, Kadıköy	2905504	4097274	33	9
+Kum Çiftlik Restaurant	Demirhattı caddesi No: 10, Lüleburgaz	2733523	4135581	1	9
+Catalca Basarır At Ciftligi	Bentler sokak, Çatalca	2851252	4116651	1	9
+Yalçın Çiftçioğlu İlkokulu	Aktay Cd, Büyükçekmece	2853719	4099270	10	9
+Derin Orman Çiftliği	Habibler Pirinççi Köyü Yolu no:106/2a, Eyüpsultan	2885387	4116189		9
+Yeşil Çiftlik Restoran	Kilyos Cd. No:300, Sarıyer	2903313	4122128	1	9
+Çiftehan Termal Otel	Kaplıca Cd. No:16, Ulukışla	3476923	3751228	4	9
+Meyrem Ana Çiftliği	Adana	3551566	3711879	1	4
+Çiftlik Kasabı Kızılcahamam	Şehit Mehmet Erdem Caddesi 16, Kızılcahamam	3264735	4047120	33	9
+Berra Hanımın Çifliği	orhaniye köyü, Akören	3266306	4009623	1	9
+Demirkapı Besi Çiftliği	Kamışlı Cd. No:54200, Erenler	3047032	4071463		9
+Balabanağa Çiftliği Camping	İnciğez Köyü Hüsema Mahallesi No:1, Daday	3352936	4148675		9
+Yoncalı Alabalık Çiftliği	BAYBURT YONCALI KÖYÜ MERKEZ CAMİ YANI	4056304	4049656	1	9
+Olivya Ciftlik Evleri Gaziemir	703 Sok, Gaziemir	2712055	3832174	2	9
+Küçük Çiftlik Pet & Garden	Çırkan Caddesi 22, Bodrum	2739952	3704678	33	9
+Op. Dr. Ali Çiftçi	295/2. Sokak 1, Bayraklı	2718177	3844951	6	9
+Onder Ciftci Kooperatif Market	Ruşen Güneş Sk. No:4/D, Süleymanpaşa	2750379	4097674	33	9
+Çiftlik Demircan Merkez Camii	Velioğlu Cd. No:1, Bağcılar	2884702	4104296	8	9
+İpek Hanım Çiftliği Balmumcu	Hoşsohbet Sokaği No:1, Beşiktaş	2901058	4106026	17	9
+Sizin Bahçe Çiftliği Çeltikçi	Adnan Menderes Blv, Çeltikçi	3050630	3752539	1	9
+Yalçın Babaoğlu Çiftlik restoran	Karahayit 1 km Haytabey mah.Pamukkake, Denizli	2910602	3798023	1	9
+Şehit Sami Çifci İlkokulu	Afyonkarahisar	3054648	3875007	10	4
+Ekotepe Ekolojik Yaşam Çiftliği	Ekotepe Ekolojik Yaşam Çiftliği Kuzgun köyü, Karaisalı	3509646	3714391	1	9
+Kesici Çiftliği Kasap Izgara	Cumhuriyet Cd. No: 47/1, Tuzla	2930219	4081623	1	9
+Kelebek Çiftliği Düğün & Davet	10. Cadde 11, Beykoz	2915697	4112446		9
+Et Evi - Bolu Çiftliği	Hürriyet Cd. No:120, Bolu	3158788	4073068	1	9
+ÇAnkiri / EldİVan / ÇİFtlİK KÖYÜ	Çiftlik Köyü, Eldivan	3349522	4053035		9
+Çiftçioğlu Ltd Arçelik ve Mondi BAYİİ	Yüzbaşı Asım Caddesi 1B, Antakya	3615958	3621292	33	9
+Raşot Vadisi Alabalık Çiftliği	rıze çayelı raşot vadisi	4071873	4098250	1	9
+Eko Ciftciler Hastane Yani	Mardin Şırnak Yolu No:9	4244321	3751680	17	9
+Lome Ciftligi Otel ve Restoran	İç Yolu, Arhavi	4128805	4129961	4	9
+Tursucu Baba Kahvalti Salonu-At Ciftligi	Ortaköy Mevkii No:106, Mersin	3342106	3667415	1	9
+Menekşe Et Çiftlik Park Şubesi	Mimar Sinan Bulvarı 6, Şehzadeler	2736974	3861136	1	9
+Fatih Çiftehavuzlar Kapalı Yüzme Havuzu	Karaca Cd. No:62, Osmangazi	2905549	4021033	24	9
+Beşiktaş Sait Çiftçi Devlet Hastanesi	Barbaros Bulvarı 107, Beşiktaş	2900851	4105182		9
+Dilek Çiftçi Güzellik ve Lazer Epilasyon	Şht. Ali Vasfi Güney Cd, Selçuklu	3249458	3795731	33	9
+Ziraat Bankası Çifteler/Eskişehir Şubesi	Sakarya Mahallesi Girne Caddesi No: 4 /1 26700 Çifteler Eskişehir	3103776	3937572	12	9
+Çiftehan- Sarayhan Termal Tatil Köyü	Ulukışla	3476644	3751411	4	4
+Ciftlikkoy Mehmet Akif Ersoy Mahallesi	Çiftlik Köy, Çiftlikköy	2931417	4066145	24	9
+Uzun Çiftlik Eşref Uslu İlkokulu	Başaran Sk. No:66, Kartepe	3003873	4074250	10	9
+Abu Su Ürünleri Çiftliği ve Lokantası	Çağlayan Köyü FINDIKLI	4123195	4125588	1	9
+Sabiha Çiftçi Mesleki ve Teknik Anadolu Lisesi	4935. Sk. No:7, Akdeniz	3461775	3680320	10	4
+Ali Baba'nın Çifliği / Ladik Opet Tesisleri	Cumhuriyet Caddesi 30, Sarayönü	3241024	3827060	1	9
+Şahin Mangal/Şahin Çiftlik Kahvaltı Yeri	Oylat Tahtaköprü Yolu 14. km. İnegöl Bursa	3757688	4103003	1	9
+Çiftlik Restaurant	Sapanca	3022589	4069785	1	4
+Kaya Çiftliği	Hükümet Cd. no:140, Süleymanpaşa	2750427	4097698		9
+Kaya Çiftliği	Yıldırım Cd. No:4, Sultanbeyli	2926676	4097642		9
+Kaya Çiftliği	İzzet Baysal Cd. No:101, Bolu	3160820	4073259		9
+Veziroğlu Çiftliği	1482. Sk. No:3, Muratpaşa	3073120	3687175		4
+Hara Çiftlik	1607. Sk. No:23, Anamur	3285558	3606995	1	4
+Kocaçam Çiftliği	Çakaltepe Mahallesi, İzmir	2721846	3807683	33	9
+Akkaya Çiftliği	İhsaniye Sokak No:48/1, Geyve	3032101	4048019		9
+Saraca Çiftliği	Kadıköy Mahallesi, Köyyolu Sokak No:229, Malkara	2696593	4092151		9
+Kismet Çiftligi	250. Sokak 3/2A, Bayraklı	2720035	3846429	17	9
+Arslan Çiftliği	Kırovası Küme Evler 58/1, Kemalpaşa	2740148	3844643	32	9
+Çiftçi Otel	Atatürk Cd. No:35, Ödemiş	2797941	3822811	4	9
+Şimşir Çiftliği	2. İğde Sokak 60, Osmangazi	2901629	4017769	1	9
+ilhanlar çiftliği	Bayramlı Köyü, Kadınhanı	3232290	3834076		9
+Beşevler Çiftliği	Ahıska Cd. No:51, Nilüfer	2893237	4019070		9
+Haflinger Çiftliği	Yeniyol Caddesi 29, Osmangazi	2902250	4024002		9
+Haflinger Çiftliği	Yeniyol Caddesi 29, Osmangazi	2903022	4024667		9
+Karadağ Çiftliği	Gazze Cd No:13 D:L, Meram	3247158	3785429		9
+Çiçekbağı Çiftliği	Pınarbaşı Mahallesi, Ergene	2762245	4138583		9
+çift makas	Erim Sk, Çorlu	2784200	4115781	33	9
+Alp çiftliği	BUYUKDELİLLER köyü, Osmangazi	2920923	4001264	33	9
+Çiftalalan Köyü	Eyüp	2891064	4125496		4
+Mercan Çiftliği	Tepecik Yolu Sokak 13, Beşiktaş	2903210	4108871	33	9
+Çifteçınarlar avm	Antalya Çevre Yolu Cd. No:102, Meram	3248397	3783098	17	9
+Safkanlar At çiftliği	Yukarı Küme Evleri, 32005 deregümü köyü Isparta Merkez Isparta	3050845	3779494		9
+Safkanlar At çiftliği	Yukarı Küme Evleri, 32005 deregümü köyü Isparta Merkez Isparta	3050908	3778766		9
+Altındağ Çiftliği	1092. Sokak 150, Tepebaşı	3034554	3980800	33	9
+Çifte Minare	Karaisalı Sk 3 52, Seyhan	3531874	3699495	8	9
+Gemiç Çiftliği	Gemiç Köyü Orhangazi, Bursa	2928109	4042238		9
+Ciftlikkoy Kaymakamligi	Atatürk Cd. No:83, Çiftlikköy	2932506	4066046		9
+Velioğlu Çiftliği	Cad No: 146/1, Gebze	2967378	4094519		9
+Doğan'ın Çiftliği	Çavuş Mah, Şile	2961891	4116339		9
+Kartepe At Çiftliği	Kartepe	3012237	4071669		4
+Alpbey At Çiftliği	Köprücüler Köyü, Bolu	3159471	4068903	1	9
+İzbeli Çiftliği	Merkez Yol Sk No:2, Kastamonu	3378706	4133049	1	9
+Hatay Çiftliği	Ulu Camii Caddesi 104, İskenderun	3617412	3658984	17	9
+Balabanağa Çiftliği	İnciğez Köyü Hüsema Mahallesi No:1, Daday	3352962	4148724	1	9
+Çift Mağara	2862. Sk. No:8, Eyyübiye	3878598	3714607	1	4
+Karaaslan'Lar Ciftligi	Ersoy Lu Kubike, Kızıltepe	4054983	3720636		9
+Mangaloğlu At Çiftliği	Mangaloğlu At Çiftliği mevkii, Ağlı	3357928	4166391	4	9
+Çiftlik90TÜRKELİ	Şehit Fehmi Tan Sokak 15, Türkeli	3433748	4194727	1	9
+Urla Ciftlik Otel	624. Sk. No:7, Urla	2673746	3832732	4	4
+Aral Tatil Ciftligi	Çayır Yol 2 Kilometre Aşıklar Çeşmesi Karşısı Bozcaada	2604539	3983447		9
+Datca Damyan Ciftligi	KUME EVLERI, Datça	2762877	3676098	4	9
+Ciftlik Gurme Mahmutlar	Barbaros Cd. No: 90 D:c, Alanya	3209689	3648732		9
+Yahşi Batı At Çiftliği	Kocataş Cd. 78 B, Bodrum	2733881	3704001	1	9
+Eren Çiftliği Düğün	2205. Sokak 32, Buca	2728006	3831162		9
+Ergenekon Alabalık Çiftliği	Barış Manço Cd. No:171, 35860, Torbalı	2727811	3825050		9
+Emre Vural Çiftliği	Girne Blv no:24/b, Karşıyaka	2710546	3845299	33	9
+Reçine At Çiftliği - Homeros	Homeros Vadisi, Çamiçi Cd. No:4, Bornova	2722230	3851041		9
+Arda Besi Çiftliği	Sarıçalı Köyü İç Yolu Halilbeyli Mahallesi 35730 Kemalpaşa/İzmir	2769558	3844042		9
+Altın Efe Çiftliği	Zümrüt Sokak 15, Köşk	2805301	3785443		9
+Kaptanin Ceviz Ciftligi	Aydın Muğla Yolu,48500 Yenikarakuyu Köyü, Yatağan	2819404	3728153		9
+Trakpet Şarköy Çiftlik	"Karevli Köyü, Deniz Boyu Mevki, İstanbul Yol No: 340", Süleymanpaşa	2765293	4099837	1	9
+Destim Gıda Çiftliği	29 Ekim Blv. 42/A, Merkezefendi	2906549	3778006	33	9
+Altın Patiler Çiftliği	Gökhan Kalaycıoğlu Sokağı No.14, Çatalca	2843648	4116039		9
+Fatih Şahin Çiftliği	Şair Necmettin Halil Onan Blv. No:10, Çatalca	2845476	4116154		9
+Basarir At Ciftligi and Restoran	karlıova cad.Bentler Sokak no:31, Çatalca	2851234	4116645	1	9
+Hanice Çiftlik Restoran	Bağdere Çıkmazı Sokak 5, Çatalca	2853131	4123039	1	9
+Çiftçi Fırın Acıbadem	ACIBADEM CAD.NO:50/A DÖRTYOL IŞIKLAR, Sarayardı Cd. No:60 D:f, Kadıköy	2903573	4099644	33	9
+Kumlu Çiftlik Camiİ	16. Sk. No:50, Gaziosmanpaşa	2890646	4106461	8	4
+Firuzan Hanım Çiftliği	Hekim Ata Cd. No:29A, Sarıyer	2905338	4110199	1	9
+Dacia Çiftçioğlu Uşak	Gazi Blv. NO:100/A, Uşak	2943416	3867476	33	9
+Çifteler Devlet Hastanesi	İbrahim Dede Cd. No:2, Çifteler	3103468	3936750	5	9
+Çiftehan Tren İstasyonu	Çiftehan, Ulukışla	3477351	3751159	30	9
+ÇİFtlİKkÖY VeterİNer Muayenehanesİ	ULUÇINAR APT, Barbaros Blv. C BLOK NO:61B, Çiftlikköy	2932084	4066646	33	9
+Istanbul Kelebek Çiftliği	İstanbul Caddesi 13, Beykoz	2915638	4112436		9
+Ihsaniye Ciftlik Mahallesi	İhsaniye Çiftlik Mahallesi, Gölcük	2983690	4069920		9
+Çiftlik Antep Sofrası	Prof. Muammer Aksoy Cd. No:92, Gölcük	2979107	4072160	1	9
+Dagkent Besi Ciftligi	7. Ada Sokak 20, Bolu	3151903	4073091		9
+Pamuk Ana Çiftliği	Maden Deresi Sokak 32, Karasu	3072800	4097218		9
+Çiftlik Kır Bahçesi	Cahit Mavilioğlu Sk. No:25, Düzce	3116579	4077896		9
+ERLER BESİ Çiftliği	yukarı aksu köyü, Samsun	3615083	4134086		9
+Çiftliğim Et Evi	29023. Cd. No:3, Şehitkamil	3734595	3708356	33	4
+Gaziantep Köpek Çiftliği	Glasis Garden Yüzme Havuzu Yanı, Şahinbey	3730714	3701058	33	9
+Çiftlik Lokantası - 1	Bismil Girişi	4066349	3784975	1	9
+Köroğlu Alabalik Çiftliği	Ilıca Yolu Üzeri Fatsa/Ordu	3760992	4097281	1	9
+Çiftlik Sarıca Köyü	çiftlik sarıca köyü, Mesudiye	3777250	4046249	24	9
+Dedemin Çiftliği Alaçatı 1923	Alaçatı mahallesi 18026/4 sokak. No:62 ÇEŞME İZMİR	2637535	3828841	1	9
+PEKİN Ördeği Çiftliği Kircamii	1795. Sokak 6, Muratpaşa	3074213	3687597	33	9
+Ali Babanin Ciftligi Petshop	Saraybeleni Cd, Alanya	3202874	3654779	33	9
+Özdemir et besi cifligi	Halilbeyli, Kemalpaşa, İzmir, Türkiye	2766682	3843977	33	9
+Ciftcınar Aile Cay Bahcesi	Ocaklar Sahili, Erdek	2775485	4044170	2	9
+Dede Yumurta Çiftliği-TEKİRDAĞ	malkara asfaltı 5.km, Süleymanpaşa	2742685	4094977		9
+Paşa Çiftliği Metro İstasyonu	Kükürtlü, Osmangazi	2902449	4020914	30	9
+Uçak Restaurant Yurdanurlar Çiftlik	Tekirdağ Muratlı Caddesi No 62, Süleymanpaşa	2761333	4099211	1	9
+Fatih Çİftliği Kır Bahçesi	Su Deposu Sokağı no : 1, Çatalca	2845477	4116230	1	9
+Kartaltepe Çift Şerefeli Cami	Orhangazi Sokağı No:72, Bayrampaşa	2890199	4105405	8	9
+Bölme Doğal Lezzet Çiftliği	Uşak	2937609	3861068	1	4
+Göktürk At Çiftliği ve Binicilik Merkezi	Ovademirler Köyü - Merkez/Uşak	2940257	3864426	32	9
+Göktürk At Çiftliği ve Binicilik Merkezi	Ovademirler Köyü - Merkez/Uşak	2931582	3861747	32	9
+TıkırOğlu Hayvancılık Besi çiftliği	Bostancı sk no 18, Çobanlar	3079122	3870045		9
+Halil Ciftci Anadolu Lisesi	Kazım Karabekir Cd. No:100, Ceyhan	3581371	3701074	10	9
+Ciftlikkoy Belediyesi Kultur Merkezi	Belediye Sk. No:15, Çiftlikköy	2932388	4066063		9
+Çiftlikköy Mesleki Eğitim Merkezi	Martı Sokak 1, Çiftlikköy	2933377	4066156		9
+Çekmeköy Sultan Çiftliği Ortaokulu	Atatürk Cd. No:22, Çekmeköy	2922371	4103300	10	9
+İhsaniye Çiftlik İlkokulu Anasınıfı	Gölcük	2984109	4071045	10	4
+Bageni Kafe Restoran ve At Çiftliği	309. Sk. No:63 D:41255, Kartepe	3015883	4073265	1	4
+ÇAnkiri / EldİVan / ÇİFtlİK KÖYÜ	Çiftlik Köyü, Eldivan	3350012	4058606		9
+Akmeşe Organik Süt Çiftliği	Çiftlikler Yolu Sk. No: 101, İzmit	3025673	4086310	17	9
+Kaya Çiftliği Ereğli Şube	MÜFTÜ MAH, MEYDANBAŞI CAD, UNPAZARI SOK NO:15, Ereğli	3142326	4127928		9
+Ozel Selim Ciftci Ortaokulu	19501. Sokak 15A, Osmaniye	3623191	3705851	10	9
+Birecik Kelaynak Üretme Çiftliği	Kelaynak İstasyonu karşısı, Kelaynak yolu no.7, Birecik	3798347	3704638	24	9
+Tatuta Yalçıner Çiftliği / Kemaliye	Bağlar Sokak 4, Karataş	3850317	3924048	1	9
+Taskin Alabalik Uretim Ciftligi	Taşkın alabalık üretim çiftliği, Torul	3926429	4040477	1	9
+ÖNDER HALI SAHA Çiftekavak	Çiftekavak Mahallesi, Rize	4047856	4103378		9
+Erzurum Cifte Minareli Medrese	Erzurum, Yakutiye	4127689	3990617	21	9
+Ayvalık Sural Çiftliği Since 1899	Ayvalık	2676212	3924511	4	4
+Çoraman Alabalik Çiftliği Ve Piknik Alani	Çayyazı mahallesi küçük Şelale yolu üzeri ırmak kenarı (Şelale erkek, Manavgat	3145122	3681570	1	9
+Esentepe Gazi Engin Çiftçioğlu İlkokulu	Adalet Cd. No:105, Konak	2716650	3840716	10	9
+Tire Çiftçi Malları Koruma Başkanlığı	Sakarya Cd. No: 25, Tire	2773429	3808865		9
+Kurular Çiftliği Osmanlı Mahallesi Tekirdag	Osmanlı Mahallesi, Süleymanpaşa	2739128	4104588		9
+Baba Nakkas Dogal Sut Ciftligi	Çarşı Cad No:17, Çatalca	2855620	4118763		9
+Çiftlikköy İlçe Milli Eğitim Müdürlüğü	Atatürk Caddesi 83, Çiftlikköy	2932522	4066023	10	9
+Cennet Tepesi Ali Baba Ciftligi	40.895377, 29.549292, Kocaeli Çayırova Yolu üzeri no:100, Gebze	2954828	4089540	1	9
+Esat Bey Çiftliği Mandıra Filozofu	otobüs durağı yani, Cumhuriyet Mahallesi Beykoz Caddesi No:72 karşısı	2927164	4113469	1	9
+Meles Yeşilçam Çifteköprüköyü İkizdere Rize	Çifteköprü, Rize	4059185	4059414	4	9
+Uzunlar Çiftliği Kir Düğün Ve Kahvaltı Mekanı	Paşaköy CD, Safran Köyü Yolu No :23, Yalova	2924014	4060750	1	9
+Çiftlikköy 75.Yıl Namık Kemal İlkokulu / Ortaokulu	Bayrak Caddesi, Çiftlikköy	2932924	4064665	10	9
+Ayaş Şehit Mehmet Çifci Devlet Hastanesi	Ankara Yolu No: 1, Ayaş	3231821	4002097	5	9
+Kestane Balı Beykoz Akbaba. - Gürel Arı Çiftliği	Mahmudiye Çıkmazı No:1, Beykoz	2911659	4115630		9
+Çiftlikköy Kahvesi	18. Sk. 43/A, Çeşme	2627786	3829392	2	3
+Tabiat Çiftliği	Çanakkale	2644606	4012115	1	3
+Çatalçam Çiftliği	Çatalçam köyü - Bayramiç, Çanakkale	2658200	3987553		9
+Manici Çiftlik	Köy Sokağı No 152-8, Ayvacık	2634616	3955942	1	9
+Kaya Çiftliği	ŞİNASİ KURŞUN CAD, AKBAL AP, ZEMİN KAT NO :1, Çorlu	2780476	4115778		9
+Kaya Çiftliği	Eski İstanbul Cd No:49 D:E, Avcılar	2872671	4107078		9
+Kaya Çiftliği	Mahallesi, Koç Cd. No:59, Kadıköy	2908883	4098670		9
+Kaya Ciftligi	Fatih Blv. No:140, Sultanbeyli	2926323	4096788		9
+Kaya Çiftliği	Mimar Sinan Caddesi 82, Sancaktepe	2922295	4103505		9
+Kaya Ciftligi	Ada Cd. No:273, Akyazı	3062424	4068049		9
+Kaya Ciftligi	Cemal Gürsel Cd. No:82 D:88, Giresun	3838276	4091471		9
+Öztrakya Çiftliği	İskender Köy, Edirne	2667286	4162886		9
+Tavuk Ciftligi	Konyaaltı Beach Park, Muratpaşa	3066767	3688040	1	9
+Akıskalı Ciftligi	Hasyurt Mahallesi Finike	3021957	3633926		9
+Alpşahin Çifliği	Kızıltaş mevkii Kızıltaş Sokak no:1, Antalya	3216088	3648657		9
+Çamönü Çiftliği	677/31. Sk. NO: 2, Buca	2713800	3835086		3
+Gulgonul Ciftligi	Torlak kümeevleri No:35, Seferihisar	2680048	3824207		9
+Fesleğen Çiftlik	1036. Sk. No:51, Didim	2727115	3737861	2	3
+Ciftlik Koyu	Çiftlik Köyü	2798481	3949023	24	9
+Erdem ÇİFtlİĞİ	Atatürk Cd. No:238, Selçuk	2736362	3793866	2	9
+Kaanbey Çiftliği	Kızılcaköy, Efeler	2777119	3787026	1	9
+Çalayır Çiftliği	Efeler	2777136	3786602		3
+Sinoforoglu Ciftligi	Yakapınar Köyü, Bayındır	2753712	3821017		9
+Palivor Çiftliği	Avcılar Köyü Palivor Mahallesi Yolu Demirköy	2785120	4192909		9
+Balkaya Çiftliği	Balkaya Köyü İç Yolu, Vize	2795431	4162934		9
+Karaca At Çiftliği	Kurfallı, Sancaktar Cd No:32, 34582, Silivri	2826089	4118608		9
+Aksoylar Çiftliği	Atatürk Caddesi 47B, Çatalca	2845532	4114650	33	9
+Aksoylar Çiftliği	Atatürk Caddesi 47B, Çatalca	2846421	4113958	33	9
+Ciftecevizler Cami	Tanır Sk. No:36, Şişli	2897622	4106244	8	9
+Kılınc Ciftligi	İslam Mahallesi, Banaz	2975422	3873874		9
+Ciftcioglu Otomotiv	Gazi Blv. NO:86/A, Uşak	2942907	3867371	33	9
+Babacan At Çiftliği	859. Sokak 2, Tepebaşı	3039229	3985288	32	9
+Körükcü At Çiftliği	Bahçelievler Mahallesi Damönü Mevkii Avanos	3485365	3871698		9
+Burak At Çiftliği	Endürlük Yolu, Talas	3555574	3865100		9
+Sürmeli At Çiftliği	B. Hayrettin Cd. No:7, Kırıkkale	3347686	3981208		9
+Horozoğlu çiftliği	Buğdaylı mahallesi 4232.sokak no:4 Kocasinan/Kayseri	3552843	3880341		9
+Efesbey Çiftliği	Gardenya Sk. NO:4D, Yıldırım	2909359	4021209		9
+Muhsinbey Ciftligi	Bursa, Orhangazi	2930759	4051672		9
+Altuntaş Çİftliği	Pendik, İstanbul, Türkiye	2923432	4087624	33	9
+Altuntaş Çİftliği	Pendik, İstanbul, Türkiye	2924710	4089713	33	9
+Leziz Çiftliği	Ahmet Cevdet Paşa Caddesi 21, Ümraniye	2914588	4102351	17	9
+Rita Çiftlik	Trabzon Cd. No:32, Beykoz	2929590	4113793	1	9
+Candarli Ciftligi	Candarlı Sokak 5, İznik	2983806	4053831	4	9
+Yigitler Cifligi	Kocaeli Ishakcılar Köyü Cancılar Yiğitler Cifliği, Derince	2985013	4094815		9
+Ciftci Emlak	Tekin Sk No:3 Kat:1, Adapazarı	3040348	4077607		9
+Binef At Çiftliği	2644 Cd. No:9, Düzce	3113926	4085551		3
+Ayrancı Çiftliği	Çobanören köyü, Merzifon	3554252	4089016		9
+Milenyum Çiftliği	1. Cadde 8. Sokak 21/1B, Yeşilyurt	3828534	3834596		9
+Kaydibek Çiftliği	Alaylı mevkii No: 10, Sinop	3500666	4188691		9
+Şahinoğlu Çiftliği	Dere Küme Evler 47, Saraydüzü	3473427	4129884		9
+Şahinoğlu Çiftliği	MEVKII Dıs kapı, Saraydüzü Sinop TR, DERE KÜME EVLERİ no:47 Iç kapı, Karadeniz Bölgesi	3472392	4129969		9
+Köstem Organik Çiftliği	Çeşme Yolu Caddesi 8, Urla	2655550	3828922		9
+Dağbaşı Tatil Çiftliği	kazdaglari - yaniklar köyü - bayramic	2661007	3981283	4	9
+Doğa Çiftlik & Konaklama	Hisarönü Mahallesi Altınkum Sokak, Marmaris	2813761	3679032	4	9
+Çiftlik Orta Okulu	Dalaman	2880204	3677295	10	3
+Durupark At Çiftliği & Restoran	Palamut Sokak 1, Kaş	2935731	3639079	1	9
+OasİS Ranch & At ÇİFtlİĞİ	koca orman caddesi no 99, Konyaaltı	3054416	3687672		9
+Çiftçiler Hububat ve Yem	223. Cadde 166A, Toroslar	3458989	3684816		9
+Ali Baba'nın Çiftliği	M. Osmanlar Sk No:360, İvrindi	2746821	3960701	1	9
+Alangezenler Besi Ciftligi	Şair Başaran Caddesi 10, Edremit	2693608	3957811		9
+Eker Oba Çiftlik	Tekirdağ İpsala Yolu, Malkara	2695422	4087938	1	9
+Naturalife Ciftlik Evi	Şehit Hasan Sokak No:27, Tire	2749149	3800491	4	9
+Kırbasogulları Besi Ciftligi	Manisa Saruhanlı Paşaköy	2752663	3877216		9
+Ümit uzun çiftliği	Yağlar Köyü No:49, Kiraz	2819959	3818159		9
+Çiftehavuzlar Spor Tesisleri	Karaca Cd. No:5/13, Osmangazi	2905560	4020951		9
+Anadolubank Çiftehavuzlar Şubesi	Caddebostan Mahallesi Operatör Cemil Topuzlu Caddesi No:40A, İstanbul	2905310	4097052	12	9
+Karakuş Kardeşler Çiftligi	1. Alan Sokak 6, Osmangazi	2900316	4018707		9
+Sinan Baba Çiftliği	Karacabey	2831643	4023756	1	3
+Cift Kurt Silah	Adnan Kahveci Blv. No:90/B, Bahçelievler	2885861	4099920	33	9
+Seven Süt Çiftliği	Lüleburgaz Alçaktarla mevki Ovacık Köyü	2739587	4131545		9
+Dedemli Alabalık Çiftliği	Konya	3229813	3701798	1	3
+Denizbank Kocatepe Çiftçievi	Dumlupınar Mah. Kadınana Cad Gök Apt. Sit, No: 81 A, Afyonkarahisar	3055016	3875562	12	9
+Ciftehan Bozdağ Pansiyon	ÇİFTEHAN KAPLICALARI BOZDAĞ PANSİYON, Ulukışla	3477050	3751270	4	9
+Hamidiye Ciftligi Balikcisi	Ankara Cd. No:213, Şereflikoçhisar	3354708	3893627	1	9
+Çiftlikköy Merkez Camii	Çiftlikköy	2932348	4066062		3
+Çiftlikköy Erzurumlular Derneği	Ay Sk. No: 6, Çiftlikköy	2931777	4066251		3
+Çiftlikköy SAHİL CAMİİ	Çiftlikköy	2931258	4066331	9	3
+By Çiftçi Pasta Cafe	Vatansever Cd. No:76, Kartal	2923045	4091206	2	9
+Halisogullari Besi Ciftligi	Sarılar Köyü, Kahramankazan, Ankara	3257946	4022443	33	9
+Buyukannenin Ciftlik Anaokulu	Demiryolu Cd. No:332, Başiskele	2998803	4074659	10	9
+Rasit Kose Ciftligi	Kocaeli Kartepe Sultaniye Köyü Hanlar Mahallesi Küme Evleri	3000441	4073539		9
+Hayri Babanın Çiftliği	Üçüncü Sk. No:36, Başiskele	2999527	4072985		9
+Fatih Çiftçi Gayrimenkul	İvedik Cd. 592/A, Yenimahalle	3277909	3997956		9
+Togay Besi Ciftligi	Kurudere, Kurudere Köyü İç Yolu, 54500 Karasu/Sakarya yakınında	3073628	4097758		9
+Çiftlik Adıyörem Çiğköfte	İstiklal Cd. No:82/B, İlkadım	3633402	4128540	1	9
+Çiftçi oto aksesuar	Haliliye	3879795	3716112	33	3
+Çiftçi Dinlenme Tesisi	Karaköprü	3879588	3727329		3
+Köprübaşı Çifteköprü Köyü	Köprübaşı	4015154	4079910	4	3
+Çağlayan Alabalık Çiftliği	Çalayan Köyü Cami, Merkez Küme Evler 12, Fındıklı	4123142	4125600	1	9
+Arili Alabalik Ciftligi	Fındıklı	4117799	4120425	1	3
+Ata Orman Çiftligi Uncali	Uncalı Konyaaltı	3062617	3688357		9
+Seferihisar Çiftlik Kahvaltı ve Restoran	Araplar Kümeevleri No:61, Seferihisar	2680933	3825053	1	9
+Ak Yeniköy Balova Cifligi	Didim akyenikoy, Yenihisar	2736721	3746611	1	9
+Ipek At Ciftligi Kahvalti Bahcesi	Tarsus Otoyolu	3496860	3693827	1	9
+Uluğlu Besi Çiftliği Ve Tarım	ülkü yolu üzeri 2 km edremit	2698671	3958350		9
+Esme Ciftligi Kasap ve Sarkuteri	borkoop sitesi, 121. Sk. No:42/D, Bornova	2724312	3846383	33	9
+Yalı Çiftlik Seç Market	Aktoprak Küme Evleri, Bodrum	2755722	3701015	17	9
+Alaş Kazak Kımız Çiftliği	Kımız Kemalpaşa	2743758	3839369		9
+ÇINAR BESİ çiftliği armutlu	Kemalpaşa armutlu carsikli çınar besicilik	2755284	3841190	33	9
+Metet Közde Döner Çiftehavuzlar	Operatör Cemil Topuzlu Cd. No:35, Kadıköy	2905184	4097203	1	9
+BrightKids Çiftehavuzlar Uluslararası Anaokulu	Yeşilbahar Sok. No:9, Kadıköy	2905734	4097425	10	9
+Ciftlikkoy Merkez Mahallesi Muhtarlıgı	Ihlamur Caddesi 10, Çatalca	2840723	4134055		9
+Semerline Kennel Köpek Çiftliği	İdeal Çıkmazı Sok No:15/d, Çatalca	2850127	4122239	33	9
+İsmet Beyin Çiftliği Göztepe	Tütüncü Mehmetefendi Cd. no:77, Kadıköy	2906687	4097935	17	9
+Şehit Ferhat Çiftçi İlkokulu	3112. Sk. No 16, Isparta	3054908	3778838	10	3
+Konak Çiftliği Et Mangal	Meram	3254406	3774877	1	3
+Ankara Golbası Eminbesi Ciftligi	Yurtbeyi Küme Evler 264, Gölbaşı	3285065	3977051	32	9
+Gazi Orman Çiftliği Parkı	Çiftlik Cd, Yenimahalle	3279625	3993882	20	9
+Çiftlikköy Kültür Spor Kulübü	Rüya Sk. No:1, Çiftlikköy	2932690	4066170	10	9
+Darica Ramo Besi Ciftligi	Yemişalan Sk. No:49/2, Darıca	2936492	4077266		9
+Ismet Beyin Ciftligi Maltepe	Gazipaşa Sokağı no:1/A, Maltepe	2913436	4093044	33	9
+Çifte Minareli Hamidiye Cami	Hamidiye Sk. No:4, Söğüt	3018170	4001575	8	9
+Özpelit Çiftliği Mudurnu/Bolu	KARATAŞ KÖYÜ MERKEZ MAHALLESİ, Mudurnu	3121200	4046605	33	9
+Özpelit Çiftliği Mudurnu/Bolu	KARATAŞ KÖYÜ MERKEZ MAHALLESİ, Mudurnu	3123255	4050615	33	9
+İhsaniye Çiftlik İlkokulu Anasınıfı	Gölcük	2984446	4070594	10	3
+Ciftciler and Gonca Dugun Salonlari	Postane Sk. Havuzlu Çarşı İş Hanı Kat:3, Adapazarı	3040044	4077739		9
+Saraloğlu BEKİR AĞA Çiftliği	sarıköy, Bafra	3598907	4159327		9
+Dogan Ciftligi Konserve ve Gida	Kenan Aydın Cd, Çaycuma	3209427	4142060		9
+Vahapbey Ciftligi Akcadag Malatya	Cobanusagi Mahallesi Merkez Sokak No 43 Akcadag Malatya	3783562	3842627	1	9
+Vahapbey Ciftligi Akcadag Malatya	Cobanusagi Mahallesi Merkez Sokak No 43 Akcadag Malatya	3783147	3842008	1	9
+Tat Çiftliği Satış Magazaları	Emniyet Caddesi Levent Börek Karşısı, Haliliye	3876647	3717505	33	9
+Zeytinler Ciftlik Evleri Izmir/Urla	Kocadere Caddesi 41/1, Urla	2674971	3836919	4	9
+Çiftlik Ali Rıza Köse İlkokulu	Çiftlik Beldesi.Cumhuriyet Mah., Atatürk Cad. No:2, Fethiye	2909010	3669679	10	9
+Çiftçi GROUP Yapı İnşaat-Emlak	Atatürk Bulvarı 92, Didim	2727102	3736573		9
+Bodrum Yalı Çiftlik Halk Plajı	Bodrum	2752890	3699240	31	3
+Elifoglu Ciftligi Kapalı Pazaryeri Girisi	Menteşe Kapalı Pazar Yeri	2836599	3721524	33	9
+Ziraat Bankası Çiftehavuzlar/İstanbul Şubesi	Fenerbahçe Mahallesi Bağdat Caddesi No: 202 / 9 34726 Kadıköy İstanbul	2905324	4097492	12	9
+Soydanoglu Besi Ciftligi Adaklik Ve Kurbanlik	Ambardere Yurt karşısı, Çerkezköy	2805299	4128263		9
+Vadi Çiftliği Kasap ve Doğal Ürünler	İbrahim Karaoğlanoğlu Cd. No:75/A, Kağıthane	2899850	4110061	33	9
+Bakırlı Pekdemir Çiftliği Alışveriş Merkezi	No:27, Merkezefendi	2907534	3780145	19	3
+Hamzaoğulları Tarihi Su Değirmeni ve Çiftliği	Değirmenderesi / ÇAL, Denizli	2943707	3805298		9
+Eskişehir Patişah Köpek Oteli ve Çiftliği	793. Sok no 29, Eskişehir	3032530	3971571	4	9
+Biyolog Serap Çifçi Güzellik ve Bakım	Yeşil Yol Cd. Şeref Apt K: 1 Da: 2, Afyonkarahisar	3054399	3875774	33	9
+Ziraat Bankası Çiftlik/Niğde Şubesi	Çarşı Mahallesi Eski Belediye Meydanı No: 31 51800 Çiftlik Niğde	3448668	3817463	12	9
+Kapadokya Organik Çiftlik evi restaurant	Kayabaşı Küme Evler 50, Avanos	3484486	3873371	4	9
+Ciftlikkoy Mustafa Kemal Anadolu Lisesi	Öğretmen Sk. No:15, Çiftlikköy	2931862	4066144	10	9
+Ziraat Bankasi Ciftlikkoy Yalova Subesi	Yalova İzmit Karayolu Cd No: 100 / 34, Çiftlikköy	2931596	4066344	12	9
+Hanımağa Beyaz Ev Kurban Çiftliği	Cumhuriyet caddesi 3362. sok Cumaköy, Gebze	2948707	4091587		9
+Rizee Çiftekavak Eskitoğlu Alabalık Çiftliği	Eskitoglu dinlenme tesisleri dedeman oteli karsisi no/6 rize	4054564	4101099	1	9
+Ayder Alabalık Çiftliği ve Dinlenme Tesisleri	Ayder Yolu Üzeri, Çamlıhemşin	4108083	4096002	1	9
+Hatice'nin Doğal Çiftliği - Ezine Lezzetleri ve Kahvaltı	Ali Saim Kayaalp Blv, Ezine	2634156	3978967	33	9
+Özel Güvençer&Çiftçi Kadın Sağlığı Merkezi	Kıbrıs Şehitleri Caddesi 355, Bodrum	2740479	3704372	6	9
+Sehit Uzman Cavus Mehmet Ciftci Ilkokulu	mhk., 4765. Sk. No:42 no : 38, Karabağlar	2711610	3837842	10	9
+Kırıtaklar Çiftligi Mustafa Kırıtak Süt Ürünleri	No:86/1, Selçuk	2737144	3795539		3
+Tarfaş Sütaş Idari Bina Eğitim Çiftliği	Bursa Karacabey	2841826	4019892		9
+GSD Eğitim Vakfı Çiftlikköy İlköğretim Okulu	Okul 2 Sk. No:4, Çiftlikköy	2932684	4066005	10	9
+Bayrak Tepe Sosyal Tesisleri Ciflikkoy Yalova	Güney caddesi, Çiftlikköy	2931837	4065464	3	9
+Jaluzisan Çift Cam Arası Jaluzi Perde Sistemleri	Akdeniz Bulvarı 215, Döşemealtı	3064416	3692323		9
+25 ÖZkaya Besİ ÇİFtlİĞİ Et Ve SÜT ÜRÜNlerİ	Kadıoğlu Ekmek Fırını, Saim Çıkrıkçı Cad, Karşısı NO:153, Karabağlar	2711837	3839052	33	9
+Beypazarı Şehit Mehmet Çifci İmam Hatip Ortaokulu	Gümüş Sk. No : 6/1, Beypazarı	3191138	4014571	10	9
+Şehit Mehmet Şenol Çiftçi İmam Hatip Ortaokulu	130. Sokak 3A, Antakya	3613079	3621648	10	9
+Ciftlikevikokorec	zübeyde hanım cad, Edirne	2657332	4166742	17	9
+Ciftlik BOtel	Ali Oren Sancak Mevkii No: 1603 Ciftlikkoy Cesme /ızmir	2627946	3828616	4	9
+Kaya Çiftliği	Paşa Yiğit Cd. No: 3, Keşan	2663334	4085165		9
+Kaya Çiftliği	IŞIK YOLU CAD, ÖRS APT, NO:3/12, Edremit	2701985	3958897		9
+Kaya Çiftliği	MERKEZ MAH, ESKİ EDİRNE CAD, NO1255/A, Arnavutköy	2874100	4118349		9

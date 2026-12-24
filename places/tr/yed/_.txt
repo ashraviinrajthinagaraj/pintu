@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_64_81 3_53_79 3_53_78 3_52_79 3_53_81 3_53_83 3_53_82 3_56_73 3_55_73 3_57_73 3_59_73 3_58_72 3_61_73 3_58_73 3_70_74 3_58_81 3_60_72 3_68_78 3_54_77 3_54_76 3_62_73 3_63_73 3_67_72 3_64_73 3_68_73 3_64_72 3_69_73 3_60_76 3_54_75 3_54_74 3_54_79 3_54_78 3_54_80 3_55_74 3_55_75 3_55_76 3_55_77 3_56_75 3_56_74 3_57_76 3_55_78 3_57_77 3_56_76 3_57_78 3_55_79 3_56_78 3_57_80 3_56_80 3_55_80 3_57_81 3_56_79 3_54_81 3_57_79 3_57_75 3_58_80 3_58_75 3_55_81 3_55_82 3_57_82 3_80_73 3_70_73 3_54_82 3_55_83 3_54_83 3_56_82 3_58_82 3_63_81 3_61_81 3_59_74 3_58_74 3_60_75 3_61_74 3_63_75 3_64_75 3_59_75 3_72_73 3_65_75 3_61_75 3_58_77 3_59_76 3_58_79 3_60_79 3_62_76 3_62_77 3_61_77 3_61_79 3_63_78 3_63_76 3_59_78 3_60_78 3_64_76 3_64_79 3_64_78 3_60_77 3_65_76 3_66_74 3_65_79 3_68_75 3_68_74 3_67_75 3_65_77 3_67_76 3_69_75 3_69_77 3_70_77 3_70_76 3_71_77 3_71_75 3_71_74 3_68_79 3_70_79 3_70_78 3_62_81 3_67_79 3_66_80 3_59_80 3_59_81 3_64_83 3_73_75 3_60_80 3_59_82 3_60_81 3_65_80 3_63_80 3_69_81 3_62_82 3_82_80 3_83_81 3_63_82 3_65_82 3_66_81 3_67_81 3_69_80 3_72_72 3_67_82 3_82_79 3_74_73 3_71_80 3_72_80 3_72_76 3_72_74 3_72_82 3_73_80 3_71_83 3_73_74 3_74_75 3_74_74 3_73_82 3_73_81 3_74_79 3_70_81 3_71_81 3_74_82 3_74_76 3_64_82 3_75_73 3_76_76 3_75_75 3_77_74 3_78_76 3_77_73 3_79_74 3_78_77 3_78_75 3_80_75 3_81_74 3_81_75 3_75_81 3_68_83 3_76_81 3_69_83 3_70_84 3_80_78 3_81_78 3_82_75 3_77_81 3_78_82 3_79_82 3_79_81 3_75_82 3_80_80 3_80_81 3_81_82 3_81_81 3_76_80 3_82_74 3_82_76 3_83_75 3_82_77 3_84_77 3_84_74 3_85_80 3_86_76 3_82_82 3_83_82 3_85_82
+Yedieylül İlkokulu	Egemenlik Blv. No 40, Efeler	2784731	3784562	10	9
+Yedigül Restaurant	Macar Tabya Cd. 6 A, Beykoz	2908861	4117343	1	9
+Ozel Yedisu MTAL	Konak, Serik Cd. 145/1, Aksu	3083882	3694772	10	9
+Yedi Kardeşler Restoran	Vatan Cd. No:1, Mezitli	3451497	3675084	1	9
+Yedi Vadi Okulları	Gürçay Cd. No:1, Osmangazi	2897075	4024980	10	9
+Yedikule Anadolu Lisesi	Eğridut Sk. No:18, Fatih	2892511	4099752	10	9
+Yeditepe Üniversitesi Hastanesi	Hastane Sokak No: 2/ C, Ataşehir	2910278	4096938	5	9
+İzmir Opel Yedek Parça	346. Sk. 2.Sanayi Sitesi No:2A, Bornova	2719157	3844495	33	9
+Fuat Oto Yedek Parca	İKİTELLİ O.S.B. ESENLER SANAYİ SİTESİ ORTAKLAR İŞ MERKEZİ, A BLOK, Başakşehir	2880108	4108001	33	9
+Yeditepe Universitesi Kosuyolu Hastanesi	Koşuyolu Cd. No: 168, Kadıköy	2903172	4100402	5	9
+Yedigun Medical Center Camdibi Subesi	5454. Sk. 23/3, Bornova	2719234	3843476	5	4
+Ecem Opel Orjinal Çikma Yedek Parça	5037. Sk. No:30, Bornova	2719048	3844176	33	4
+Yeditepe Universitesi Goz Hastalıkları Arastırma ve Uygulama	Gazi Umur Paşa Sokak 28, Beşiktaş	2901222	4106025	6	9
+Murat Ticaret Madeni Yag ve Yedek Parca	Karakaş Sk. No:42, Selçuklu	3251950	3793074	33	9
+Ditas Dogan Yedek Parca Imalat ve Teknik A.S.	Kayseri Yolu No:3, Niğde	3470512	3797662		9
+Yedi Cafe	Kemer	3047202	3640443	2	4
+Yediiklim Akademi	Turka Vizyon Yanı, Yenice Mahallesi, Sadettin Doğangün, Atatürk Cd., Kırşehir	3416167	3914286	10	9
+Yedibilim Koleji	54. Sk. No:17, Alanya	3204150	3653623	10	4
+Yedo Köfte	Salih Paşa Cd No:10 Bereç, Gaziosmanpaşa	2891086	4105430	1	9
+Burdur Yediiklim	Cümbüşlü Cd. No:32, Burdur	3028787	3772107	10	9
+Yediler Parkı	Hamam Yolu Cd No:90, Odunpazarı	3052127	3977034	20	9
+Yediselviler Restaurant	Teyyareci Mehmet Ali Cd. No:100 D:A, Yıldırım	2909457	4018276	3	9
+Yeditepe Üniversitesi	Kayışdağı Caddesi 326a, Ataşehir	2915186	4097242	11	9
+Yedpa Cami	İstanbul	2916238	4098520	8	4
+Yediler Mosque	Bilecik	2998220	4013324	8	4
+Yedigöller Kahvecisi	Highway AVM Merkez, Anadolu Otoyolu 227. Km, Bolu	3146476	4072274	2	9
+Yedigöller Pansiyonu	Yazıcık Köyü(Dirgine) No:34, Devrek	3190788	4103034	4	9
+Yedigöller Cafe & Restaurant	Dede Korkut Caddesi 5, Buca	2719136	3839865	2	9
+Yeditepe Dogaltas ve Maden	9. Cd. No: 19, Nilüfer	2877546	4017043		4
+Yediyol Pide Ve Kebap	Üçgen Sk, Osmangazi	2904395	4020579	1	9
+Şeneroto Yedek Parça	Ekin Cd. No: 9, Esenyurt	2868787	4100864	33	9
+Sanki Yedim Camii	Kırbacı Sk. No:45, Fatih	2895327	4101882	8	9
+Yedoy Pide Kebap	Hocalı Cd 26/A, Mamak	3291980	3991267	1	9
+Yedigöller Dinlenme Tesisi	Yedigöller Park Dinlenme Tesisleri, Dörtdivan	3185972	4074370	1	9
+Yedigöller Dağ Evi	Kemaller köyü Yeniçağa Bolu	3196230	4077465	4	9
+Yediiklim Akademi/Kahramanmaraş	Elifhan İşhanı, Moda Sokak No:13 Kat 4, Dulkadiroğlu	3692987	3757781	10	9
+Gaziantep Yediiklim Akademi	Akyol Mahallesi Körükçü Hafız Sokak Akyol Apt. No: 1 D. No: 1, Şahinbey	3737114	3706173	10	9
+Özel Yedi Renk Anaokulu	Gazi Blv. No:236, Muratpaşa	3070951	3691231	10	9
+Alanya Yedi İklim Klima	D400 20-28, Alanya	3197418	3655593		4
+Oto Derkuş Yedek Parça	Oto Derkuş Yedek Parça, Mezitli Sanayi Sitesi	3453902	3676206	33	9
+Mühendis Oto Yedek Parça	2832. Sk. No: 6, Konak	2718013	3843166	33	4
+Yedi Renkli Çınar Okulları	Eski Mudanya Caddesi 167A	2892801	4030301	10	9
+Özel Saray Yedirenk Anaokulu	Fatih Cd. No:62, Saray	2790732	4144464	10	9
+Yedikule Kuş Cenneti Parki	Hacı Piri Sk. No:70, Fatih	2892316	4099896	20	9
+Ulus Oto Yedek Parça	İmrahor İlyasbey Cd. No:43, Fatih	2892874	4099708	33	9
+Yedikule Ağız ve Diş Sağlığı	Merv Cd. No:109, Zeytinburnu	2889656	4098748	6	9
+Umut Oto Yedek Parça	Kehribarcı Sk. No:33/A, Gaziosmanpaşa	2891163	4105339	27	9
+Istanbul Oto Yedek Parca	153. Cd. No:13, Isparta	3055526	3777460	33	4
+Ünlü Oto Yedek Parça	1345. Sk. No:8, Yenimahalle	3276191	3999416	33	4
+Özel MEB Yedirenk Anaokulu	542. Sokak 8B, Mamak	3290765	3991217	10	9
+Dogan Opel Chevrolet Yedek Parca	8780/23 Sokak, Ata Sanayi Sitesi No27, Çiğli	2704681	3850188	33	9
+Albay Motor Motosiklet Yedek Parça	Küçük Sanayi Sitesi F Blok 110 Sk. No:29, Turgutlu	2771275	3849191	33	9
+Özdur Teknik Servis ve Yedek Parça	Eski Belediye Caddesi 10, Kağıthane	2899730	4107817		9
+Model Oto Servis ve Yedek Parça	3234. Sk. no 19, Isparta	3055541	3777557	27	4
+Yenigür Traktör Yedek Parçaları Ankara	Büyük Sanayi 1. Cadde Sedef Sokak Sonborsan İşhanı No :13/17, Ankara	3283778	3995164	33	9
+Rakkas Fasil and Meyhane Yedi Kapi	Aşkabat Cd. No:46/16, Çankaya	3282667	3992032		9
+Oto Yücel Otomotiv ve Yedek Parça	Yasemin Sokak 2, Ataşehir	2910925	4096473	33	9
+Oto Ahmet Renault Ve Dacia Yedek Parca	1546. Sk. NO:20, Yenimahalle	3275874	3999938	33	4
+Yıldırım Otomotiv Japon - Kore Yedek Parça	1341. Cadde No: 43/3, Yenimahalle	3276437	3999448	33	9
+Birlik Oto Yetkili LADA Servisi ve Yedek Parça	Sanayi Sitesi Sokak 10, Edirne	2658100	4165760	33	9
+Yeditepe Üniversitesi Diş Hekimliği Fakültesi ve Diş Hastanesi	Bağdat Cad. No:238, Kadıköy	2905787	4097225	5	9
+Yedikule Ilce Emniyet Mudurlugu Asayis Buro Amirligi	Yedikule Meydanı Sokak 15, Fatih	2892434	4099382	22	9
+Kayalar Plaza Otomotiv Kia Servis ve Yedek Parça	Karamürsel Cd. No: 366, Başiskele	2995461	4072520	33	9
+Başlar Oto Cam San ve Tic Ltd Şti Tofaş Fiat Oto Yedek Parça	Celal Bayar Caddesi 112B, Osmangazi	2906404	4019295	33	9
+Ozyolu Ticaret BMW Yedek Parca Mercedes Yedek Parca	Yıldız Sanayi Sitesi 2. Blok No, D:1, Yenimahalle	3275108	3996310	33	9
+Yediiklim Dershanesi	Örücüler Cd. No:26 D:B, Karesi	2788115	3964925	10	9
+Yedi Bahçe	kumruyalı caddesi 4-a, Erdek	2778865	4039785	1	9
+Yedikule Konakları	Hacıevhaddin Cad, Fatih	2892369	4099500	4	9
+Yedikule Ortaokulu	Fatih	2892568	4099709	10	4
+Pilav Yedi	Tevfik Fikret Cd. No:42/A, Ataşehir	2910893	4098278	1	9
+Yedigül Börek	Çocuk Parkı, Çınar Caddesi 15, Maltepe	2913967	4097129	1	9
+Yediiklim Koleji Antalya	Aspendos Blv. no:186, Muratpaşa	3075885	3689547	10	9
+Yedieylül Sürücü Kursu	Eski Manisa Yolu No:102/A, Turgutlu	2770032	3849971	10	9
+Balıkesir Yediiklim Okulları	210. Sokak 36, Karesi	2788862	3967042	10	9
+Hisar Yediemin Otoparkı	70. Sk. No: 38, Nilüfer	2893743	4020061	16	4
+Yedikule Animal Shelter	Çırpıcı Yolu, Mermerkule Sk, Fatih	2892100	4099047		9
+Merkez Yedek Parca	Ömür Sk. No:10, Şişli	2899154	4106790	33	9
+Yeditepe Sanat Merkezi	Cihannüma Mahallesi, Barbaros Bulvarı, Cem Aygül Apt. No:65 Kat:5, Beşiktaş	2900710	4104710		9
+Isparta Yedişehitler Ortaokulu	2922. Sokak 20, Isparta	3054205	3777602	10	9
+Konoto Yedek Parça	No:, Burak Sk. No:33, Selçuklu	3251403	3793232	33	9
+Tunc Yedek Parca	Bahçeli Sk. NO:7, Selçuklu	3250091	3790808	33	9
+Kemerkaya Yedikapı Barajı	Kemerkaya Kasabası Yedikapı Yaylası	3111085	3891809		9
+Yediler butik kasap	İki Eylül Cd. No:101 A, Odunpazarı	3052311	3976777	33	9
+Rize Yediiklim Kurs	Hal Sokak 12, Rize	4051865	4102307	10	9
+Kutay Oto Yedek Parçaları	KUTAY OTO YEDEK PARÇALRI, 254. Sk. no:26, Fethiye	2913370	3662382		9
+Alanya Yediiklim Kpss Kursu	SARAY MAH. FEVZİLER SOK. BOSTANCI İŞH. NO:18 MİGROS YANI, Alanya	3199230	3654626	10	9
+Silifke Yediiklim Eğitim Kurumları	1. Sk. ince apartmanı no:21/a, Silifke	3392527	3638205	10	9
+Atik Yedek Parça - Gaziemir	6/4. Sokak 3A, Gaziemir	2713055	3832149	33	9
+Kusadası Yedi Eylul Ilkokulu	Yasakçı Sokak 1, Kuşadası	2725566	3785489	10	9
+Yeditepe Folklor Egitim Merkezi	Üsküdar	2902310	4100314		4
+Yedişehitler Aile Sağlık Merkezi	Yedişehitler Mh. 2922. Sk. Pk:32200 Isparta Merkez/ısparta	3054050	3777653	6	9
+Karataş Otomotiv Yedek Parça	Karatay Sn. Fatih Mh, Bozköy Sk. No:42/A, Selçuklu	3250061	3790383	33	9
+Oto Hikmet Yedek Parça	Nevşehir Merkez Yeni Sanayi Sitesi 12. Blok No: 15	3469572	3861358	33	9
+ASR Yedek Parça ve Motors	Eşref Dinçer Mahallesi 3, Ata Sk. No : 33/C, Gemlik	2916861	4043357	33	9
+Nevpa OES Yedek Parça	Gebze	2946766	4080500	33	4
+Oto Semih Yedek Parca	E5 Karayolu Üzeri, Kozluk Cd. No:28, Erenler	3043763	4074087	33	9
+Yedigöller Çengel Alabalık Restaurant	BEKİRLER KÖYÜ YIĞILCA	3150364	4096217	1	9
+Yedigöller Çengel Alabalık Restaurant	BEKİRLER KÖYÜ YIĞILCA	3152139	4095575	1	9
+Yedi İklim KPSS Kursu	Eski Kale mahallesi, Sirer caddesi No:3 (Bankalar caddesi Garanti, Sivas	3701628	3974959	10	9
+Mak Oto Klima Yedek Parça	5041. Sk. No:48, Kepez	3064342	3692762	33	4
+Suzuki Çakır Oto Yedek Parça	5029. Sk. No:91, Kepez	3063690	3692358	33	4
+Cetiner Oto Servis ve Yedek Parça	3038. Sk. NO:8/C, Erdemli	3432471	3661978		4
+İzmir Buca Yedigöller Akşemsettin Camii	Ali Şir Nevai Caddesi 10, Buca	2718696	3839379	8	9
+Er Gocen Yedek Parca Servis	8780/23. Sk. NO:9, Çiğli	2704538	3850115	27	4
+Ünallar Oto Çıkma & Yedek Parça	35040, Üniversite Cd, Bornova	2718150	3844260	33	9
+İlkar Özel Servis & Yedek Parça	Cansel Sokak 1, Nilüfer	2893821	4020378	27	9
+Yepsan Yedek Parça Sanayi ve Ticaret	Kayapa Mah. 13.(530) Sok. No:7A, Nilüfer	2881363	4017673	33	9
+Çokgezen yediemin otopark ve oto kurtarıcı	babaeski bölge trafik karşısı	2711872	4142405	16	9
+Rng Grup Ford Yedek Parça	Güngören - Bağcılar Sanayi Sitesi 13/A blok no:15, Başakşehir	2880842	4107697	33	9
+Yeditepe Atlas Özel Eğitim Merkezi	A. Elmas Sokak 44, Şişli	2898100	4106324	11	9
+Kaan Fiat Çıkma Yedek Parça	1584. Cadde 20, Yenimahalle	3274993	3996230		9
+BMG Otomotiv BMW Yedek Parça	1575. Sk Yıldız Sanayi Sitesi No:39, Yenimahalle	3275279	3996226	33	9
+Tokyo Japon Kore Yedek Parça	Sebze Bahçeleri Cd. no:56/A, Altındağ	3284344	3994726	33	9
+Toyota Türkiye Yedek Parça Ve Eğitim Merkezi	Üniversite Caddesi 35, Tuzla	2937866	4088379		9
+BMW Cisem Otomotiv Yedek Parça	İçerenköy Mahallesi Bostancı Sanayi Sitesi, Yasemin Sk. No:2/A, Ataşehir	2910929	4096468	33	9
+Oto Serkan Otomotiv Yedek Parça	Çorum TR, Sanayi Sitesi 15. Sk. no:13	3493856	4052108	33	9
+Teknik elektirik otomotiv yedek parca	Akçaabat	3959408	4101331	33	4
+Elmali Yedicinar Sut ve Sut Urunleri-Tereyaglari	Ünal Özgödek Cd. No:122/B, Elmalı	2991342	3673512	17	9
+Marsan Yedek Parça Yalıtım Otomotiv Petrol	Çilek Mah. Tırmıl San. Sit. Karş. 63128 Sok. No:5, Akdeniz	3466623	3683261	33	9
+aksoy oto özel servis yedek parça	129/11. Sokak, Bornova	2725203	3846315	33	9
+ÖMsa SÜT SaĞIm MakİNelerİ Ve Yedek ParÇA	Piri Esat Cd. No:17, Karatay	3250494	3786658	20	9
+Hedef & Yetik Tarım Makinaları ve Yedek Parçaları	Yakamoz Caddesi 36, Karatay	3255636	3792424		9
+Uzman Otomotiv Yedek Parça Tofas Fiat	FATİH MAHALLESİ ESKİ SANAYİ ÇARŞISI, Gündoğdu Sk. NO:89, Selçuklu	3249379	3789949	33	9
+Emre Otomotiv Peugeot Citroen Yedek Parça	Ostim OSB Mah. 1577. cadde No:36, Yenimahalle	3275262	3996150	33	9
+Ataşehir Yeditepe Veteriner Kliniği - TRENDİST ATAŞEHİR	Trendist Ataşehir Sitesi, Atapark Cd B5 Blok No:3IA	2914087	4098932	33	9
+RELAX ERKEK KUAFÖRÜ Yeditepe Üniversite Kayışdağ	Uslu Cd. No:98/A, Ataşehir	2915303	4098008	33	9
+Sayem Grup Otomotiv insaat Yedek parça	Özçelik Sk. no:3/a, Ümraniye	2918580	4101415		9
+Atan KardeŞLer Oto ElektrİK Ve Yedek ParÇA	Saimbeyli Cd No:22, Tufanbeyli	3622014	3826062		9
+Bartın BiLim Teknik Servis / Yedek Parça	GÖLBUCAĞI MAHALLESİ, Bartın	3233333	4163229	33	9
+Er-ol Otomotiv Ford Yedek Parça Merkezi	Kazımdirik Mahallesi üniversite cad no : 69, Bornova	2718717	3844581	33	9
+Üçbirlik Motorlu Araçlar Yedek Parça Servis Hizmetleri Ltd. Şti.	1511. Sk. 3. SAN. SİTESİ NO:15, Efeler	2781741	3784417	33	9
+Cagtek BMW Mercedes Oto Servis Yedek Parca	Efeler	2781973	3784256	27	4
+Özel Yedi Eylül Özel Eğitim ve Rehabilitasyon Merkezi	135. Sokak 7, Efeler	2785036	3785004	10	9
+Yusuf Uysal Otomotiv Yedek Parca Tedarik Merkezi	Reşadiye Cd. Anadolu Sanayi Sitesi No:59, Selçuklu	3251360	3793086	33	9
+Aden Otomotiv Kore Japon Oto Yedek Parça	3. Sezer Sk. No:9, Osmangazi	2907685	4020113	33	9
+Alfe Otomotiv İş Makinaları Filtreleri ve Yedek Parçaları	324. Sokak 25B, İskenderun	3618288	3657680		9
+İlker Otomotiv Peugeot & Citroen Özel Servis ve Yedek Parça	5002. Sk. No:107, Kepez	3064088	3691803	27	4
+Nurgül Otomotiv Kamyon Tır Çekici Yedek Parça ve Aksesuar	Ulus Sokak 13, Selçuklu	3251315	3793506	33	9
+Ersoy Oto Elektrik Yedek Parça Akü Klima Servisi	Sapanca	3023806	4068781	27	4
+Manisa Madeni Yağ Filtre Yedek Parça Akü ve Özel Servis	5307. Sk. No:49/A, Yunusemre	2737822	3861455		4
+Marmaray Oto Jaguar Land Rover Özel Servisi ve Yedek Parça	Tahsin Kaya Sanayi Sitesi, E-5 Yanyol No:2 C Blok D:1, Kartal	2919356	4091053	27	9
+Bosch Car Service Sivas Otohan Oto Servis Yedek Parca	Eski Tofaş Mevkii, Halfelik Cd. No:40, Sivas	3703146	3974574	27	9
+YediHilal	Uncular Caddesi 12, Üsküdar	2901472	4102418		9
+Yedo Döner	Yeni Ptt Cd. NO:9/A, Alanya	3199635	3654306	3	9
+Yedekpar Otomotiv	Dişçi Sk. no 23, Susurluk	2816407	3991579	33	9
+Yedıkule Hısarı	"Yedıkule Medıkal, Asım Kazancıgil Caddesi 5A", Zeytinburnu	2891852	4099102	17	9
+Yediren Adam	Çengelköy Cd. No:17 / A, Üsküdar	2905325	4105039	2	9
+Yediden İstinyepark	İstinye Park AVM, Sarıyer	2903437	4111109	1	9
+Doksan yedi	Gazeteciler Sitesi No:3 B/Blok, Sarıyer	2903313	4112295	33	9
+Yediler Mezarligi	Ali Ulvi Kurucu Cd, Karatay	3251194	3788038		9
+Yediler Cami	Kaya Sk. No:8, Kütahya	2994776	3943248	8	9
+Yeditepe Optik	merkez ziraat bankası karşısı, Başkomutan Cd. No:50 g.7, Tuzla	2932819	4086784	33	9
+yeditepe furniture	Ankara Cd. no:67, Pendik	2925275	4089682	33	9
+Yedekler Yapı	Dikmen Cd. No:3, İlkadım	3633072	4130074	33	9
+Yedisu Meydanı	Yedisu	4054432	3943430		3
+Özel Yedirenk Anaokulu	306. Sk. NO: 6-8/A, Buca	2715994	3838647	10	3
+Yedigün Tıp Merkezi	Fehmi Yiğin Cd. No:7, Bornova	2719203	3847539		9
+Aksoy Yedek Parça	5. Sk, Çine	2804408	3762811	27	3
+Yeditepe Truck Park	Cemal Ulusoy Cd. No:35, Bahçelievler	2881149	4102087		9
+Turnalar Yedek Parça	Bakım Onarım 4. Sokak 43, Çorlu	2784093	4114777	33	9
+Yedikule Sur Kapısı	Yedikule Cad, Fatih	2892257	4099414		9
+Yedi Oto Mamülleri	Atatürk Oto San.Sit, Maslak, 28. Sk. No:1124-1126, Sarıyer	2902047	4111798	28	9
+Yedisehitler Mahallesi Muhtarlığı	Yedisehitler mahallesi 109 cadde mirac cami dukkanlari no:1, Isparta	3054203	3777217		9
+Yediler Mahalle Konağı	Bozüyük	3003793	3989363		3
+Gaziantepli Yedilioglu Pastanesi	Ertaş Blv. No:228, Odunpazarı	3057211	3974928	33	9
+Aydınlı Yeditepe Optik	Başkomutan Caddesi 50, Tuzla	2932819	4086784		9
+Yeditepe İşkembe Salonu	Başıbüyük Yolu Caddesi 159, Maltepe	2914153	4096862	1	9
+Yedirenk Kitap Kırtasiye	Yeşilpınar Ortaokulu Yanı, Yeşilyurt Caddesi, Defne	3612123	3613734	33	9
+Yediiklim KPSS Diyarbakır	Ali Emiri Caddesi 3, Yenişehir	4022940	3791158	10	9
+Yedieylül Efeler Aydın Migros	Yedi Eylül Mah. İzmir Bul. Es-ko İş Hanı Zemin Kat A blok No:21, Efeler	2784242	3783780	33	9
+Yedi Fil Eğitim Kurumu	Yunus Emre Cd. No:47, Merkezefendi	2903292	3778561	10	9
+Sanra Kombi Yedek ParÇA	Hürriyet Bulvarı 71, Beylikdüzü	2866902	4100034		9
+Uluğ Oto Yedek Parça	1545.Sk. No:8/A, Bağcılar	2883591	4104396	33	3
+Essa Kombi Yedek Parça	Bedrettin Dalan Bulvarı 39, Başakşehir	2879631	4107802		9
+Gua Coffee Company-Yedimavi	Kennedy Cad. Yedi Mavi Sitesi Safir No:54 AF A Blok, Zeytinburnu	2890423	4098163	2	9
+Esenler Yediiklim-Benim Hocam	Fevzi Çakmak Mahallesi, İstanbul Caddesi Cumhuriyet Meydanı No:1, Esenler	2888320	4103738	10	9
+Hugpar Oto Yedek ParÇA	Havuzbaşı Sk. no:35/A, Gaziosmanpaşa	2891629	4105536	33	9
+Güzelyer Yedigün Balık Lokantası	Karakütük Cd. No: 96, Sarıyer	2907290	4117637	1	9
+PC Yedek Bilgisayar Servisi	Gazi Mustafa Kemal Paşa Bulvarı Merkez Bankası Karşısı Denizli, Merkezefendi	2908570	3777740		9
+Yedoy -yemek-ızgara salonu	25. Sk. No:52, Merkezefendi	2909227	3779640	1	3
+Çelik Oto Yedek Parça	3237. Sk. No:17, Isparta	3055563	3777625	33	3
+Gemici Servis ve Yedek Parça	Gemici / Servis & Yedek Parça, Büyükşahin Cd. No:10, Selçuklu	3252355	3794077	27	9
+İkon Otomotiv Yedek Parça	Gündoğdu Sk. No:20, Selçuklu	3249628	3790152	33	9
+Özbaşkent oto yedek parça	1753 cad 1/3 Başkent Sanayi Sitesi, Yenimahalle	3271739	3994709	33	9
+Tavuk Dünyası 34 Yeditepe	Kayışdağı Mahallesi Kayışdağı Caddesi No:1, İstanbul	2915300	4097580	1	9
+Yuksel Otomotiv Orjinal Yedekleri	1334. Sk, Yenimahalle	3276538	3999261	33	3
+Ege Otomotiv Yedek Parça	İstiklal Cd. No:126/B, Derince	2983671	4075730	33	9
+Diyarbakır Özel Yediiklim Okulları	Kayapınar	4012721	3793090	10	3
+Avşar Motor Yedek Parça Ve Aksesuarlar	30 Ağustos Caddesi 51/a, Serik	3110334	3691542	33	9
+Japon Oto Cempar Yedek Parça	8780/27. Sk. ATA SANAYİ SİTESİ NO 34, Çiğli	2704703	3850098	33	9
+Oto Kurt Traktör Yedek Parça	Koprubasi San. Sit. 9.blok No:8, Lüleburgaz	2734187	4140813	33	9
+Oto İlayda Çıkma Yedek Parça	5A/16 2-A, 2. Sk, Çorlu	2783889	4114692	33	3
+Işık Oto Yedek Parça Aksesuar	Dolapdere Sanayi Sitesi 9 Ada D:25, Başakşehir	2880599	4107207	33	9
+Custom Vespa 2.el Yedek Parca	Kürekçiler Kapısı Sokak 47, Beyoğlu	2897288	4102246	33	9
+Yeditepe Üniversitesi Hastanesi GETAT Merkezi	İstek Vakfı Genelk Müdürlük, Bağ Sk. No:4 Zemin Kat, Kadıköy	2903683	4100224		9
+Adem Otomotiv Subaru Yedek Parça	İsmet Paşa Caddesi 12A, Bayrampaşa	2890951	4103963	33	9
+Adem Otomotiv Subaru Yedek Parça	İsmet Paşa Caddesi 12A, Bayrampaşa	2891072	4104075	33	9
+Hamle Oto Yedek Par-CaBucak	1. Sokak 39, Bucak	3056412	3746617	33	9
+Isparta Parçacım Oto Yedek Parça	3240. Sk. No:21, Isparta	3055383	3777491	33	3
+Aslanata A.S BMW Yedek Parça bmwyedek.com	Bahçekapı 2525. Sokak No:9 B, Etimesgut	3271448	3993633		9
+ANKA Makina Ve Yedek Parca &Servis	1201. Cadde 55, Yenimahalle	3274140	3997127	33	9
+Oto Market Oto Yedek Parça	Profil Doğramacılar Cd. KÜÇÜK SANAYİ SİTESİ no: 2/A, Dulkadiroğlu	3695882	3756353	33	9
+Yedi Renk Cay Evi Cafe	Zahitler Sk. No:4/A, Elazığ	3915752	3865643	2	9
+Coşkun Trafik Otopark Çekici ve Yediemin Deposu	yeni mahalle toptancı hali karşısı no:64 Antalya/, Elmalı	2993090	3671672		9
+6.sanayi Uludağ Oto Klima yedek parça	514/1. Sokak 18, Gaziemir	2713987	3834430	27	9
+HİLAL OTO Özel Servis Yedek parça	Yavuz Selim Caddesi 73, Soma	2762323	3918485	27	9
+Cevat Otomotiv Japon Korea Yedek Parçaları	No:, 47. Sk. No:27, Nilüfer	2893862	4020647	33	3
+MBS AUTO Mini Cooper Yedek Parça	Maslak mahallesi, 10. Sk. 343-3 No25 Kat 1, Sarıyer	2901753	4111637	33	9
+Ozgur Otomotiv Oto Yedek Parca Servis	3240. Sk. no : 24, Isparta	3055427	3777444	33	3
+Nazar Opel Özel Servis ve Yedek Parça	Cevherabat Sk. no:69, Selçuklu	3249376	3790002	27	9
+Korkmaz Ticaret Oto Yedek Parça ve Servis	Yeni Sanayi Sitesi 11. Sokak No:19, Kütahya	2997466	3943042	33	9
+Emir Aras Japon Korea Yedek Parça	2514. Sk. No:3, Etimesgut	3271445	3993859	33	3
+Kardeşler Teknik Matbaa Makina Ve Yedek Parça	İvedik organize sanayi bölgesi matbaacılar sitesi 1514/9 İvedik Ankara, Altındağ	3284456	3994618	33	9
+Kardem Oto Ford Servis ve Yedek Parça	621. Sokak, Gebze	2941692	4079300		9
+Kardem Oto Ford Servis ve Yedek Parça	621. Sokak, Gebze	2941837	4079316		9
+Çevik İş Ticaret - Tamir, Bakım ve Yedek Parça	Sanayi Sitesi Caddesi 4, Uzunköprü	2668876	4124403		9
+Özkaymakçi TORNA sondaj yedek parça imalatı ve satışı	Ankara Caddesi 218, Bornova	2746542	3845267	33	9
+Kral Kauçuk Otomotiv Yedek Parça Sanayi ve Ticaret	Ahmet Petekçi Caddesi 10, Karatay	3256188	3793192		9
+Akman Otomotiv Fiat Tofaş Orjinal Yedek Parça	Fatih Mahallesi Eski Sanayi Çarşısı Yeni Sanayi Caddesi No: 62, Selçuklu	3249533	3789945	33	9
+Beton Market Beton Pompası Mikser Yedek Parça	Beton market beton pompa mikser santral yedek parça ltd şti, 1229., Yenimahalle	3274711	3997452	33	9
+Oto ÇElİK Zafer ÇElİK TofaŞ Renault Yedek ParÇA	5007. Sk. No:85, Kepez	3064117	3692191	33	3
+Net Otomotiv Scania Volvo DAF Renault Yedek Parça	Uzay Çağı Cd. No:26, Yenimahalle	3275266	3996952	33	9
+Ankara Özdemir İş Makineleri ve Yedek Parça Sanayi Ticaret Limited Şirketi	1271. Sk. No:23, Yenimahalle	3275049	3997635		3
+Gökar Otomotiv Kayseri Alfa Romeo&Lancıa&Fıat & Jeep Servis ve Yedek Parça	6110. Sokak 9, Kocasinan	3543795	3873527	33	9
+Taner Auto Service - Antalya Volkswagen Audi Skoda Seat Özel Servis Yedek Parça	Antalya Cd. No:273/B, Kepez	3076491	3692837	33	9
+Zana Oto Elektrik Akü Klima Arac Takip Sistemleri Yedek Parça ve Onarim Servisi	6. Sk. P/2 No:10C, Kayapınar	4013976	3792253	27	3
+Uludağ Yedigöller	Nilüfer	2897298	4023190		3
+Yedikule Mezarligi	İBB Soğanlı Bitkiler Park İçi Yolu No:1149, Fatih	2892133	4099237		9
+Yedikule Bahçe	Hacı Evhaddin Caddesi 78, Fatih	2892481	4099915		9
+Yediler Mahallesi	Karatay	3251305	3787700		3
+Yedikule Residences	Onikişubat	3685258	3759233	32	3
+Yedoy Pastanesi	Çarşıbaşı Sk. No: 8 A, Of	4026842	4094722	33	9
+YeŞİLoĞLu Yedek ParÇA	sanayi sitesi, Antalya, 500. Sk, Kumluca	3028191	3634568	33	9
+Yediiklim Kurs Antalya	1269. Sk, Muratpaşa	3071141	3688759	10	3
+Ata Otopark Yediemin	96065 sokak No:6, Toroslar	3459459	3684818	16	9
+Yedigoller Dugun Salonu	Türkmenistan Caddesi, Buca	2718911	3839611		9
+Yedi Bilgeler Vineyards	Gökçealan Köyü, Selçuk	2738103	3787704		9
+Tv Yedek Parçaları	Cevdet Bilsay Caddesi 90C, Karşıyaka	2711924	3846632	33	9
+Yeditepe İnşaat & Emlak	554. Sk. no:8/c, Bornova	2721520	3846544		3
+Bursa Yediiklim Akademi	3. Eğitim Sokak 4, Osmangazi	2906101	4018956		9
+Kombi Yedek Parça	İncir Sokak 16A, Esenyurt	2866433	4100938		9
+Et Yedi Burger	Cumhuriyet Cd. No:30, Bağcılar	2882974	4103113	3	9
+Yeditepe Akademi OSGB	Tekstilkent Caddesi 10Y, Esenler	2886656	4106617		9
+Yedikule Primary School	Hacı Evhaddin Cd. No:74, Fatih	2892433	4099802	10	9
+YeDa Bilgisayar ve Telekom	Tuncay Artun Cd. No:24 D:B, Sarıyer	2904307	4110588		9
+Yedişehitler Ekmek Fırınları	Hilmi Çakmakçı Cd, Isparta	3053823	3777874	33	9
+Yediler Kültür Merkezi	İbrahim Karaoğlanoğlu Cd No:10, Odunpazarı	3052183	3977059	33	9
+Kismet YEDEK PARÇA	Hamidiye Sokak 1, Kocasinan	3548404	3872162	33	9
+Kayseri Yediiklim Akademi	Vatan Caddesi 32, Melikgazi	3549438	3872330		9
+Yediselviler Spor Kulübü	Kültür Merkezi Yanı, İncirli Cd. No:134/A, Yıldırım	2908500	4018270		9
+Carmelo Coffee Yeditepe	Kayışdağı Cd. No:227, Ataşehir	2915289	4097560	2	9
+Ercan Burger Yeditepe	Kayışdağı Cd. No: 221, Ataşehir	2915237	4097578	3	9
+Yedigöl Ekmek Fırını	Kosova Sokak 3A, Sincan	3259840	3996595	33	9
+Yedigöller Kamp Alanı	Bolu	3174673	4094225		3
+Samsun Yediiklim Akademi	Cumhuriyet Cd. No:14, İlkadım	3633538	4128928	10	9
+Yediiklim Orman Okulları	Yiğit çavuş mahallesi. Cemil Özgür İlköğretim Okulu Yanı. Dicle, Sur	4026437	3792145	10	9
+Motopark Motor & Yedek Parça	İstasyon Cd. NO:57/B, Tire	2772690	3809510	33	9
+Karagoz Saat ve Yedek Parca	1322. Sk. Kemeraltı 6-8, Konak	2713545	3842142	33	9
+Öz Ticaret Yedek Parça	Tamirci Sk. No:2, Süleymanpaşa	2748738	4096959	33	9
+Toksan Yedek Parça İmalat Tic ve San A.Ş	Erguvan Caddesi 18, Nilüfer	2892996	4023003		9
+Otak Otomotiv - Yedek Parça	Turgut Özal Bulv Sanayi Sit G Blok No:201, Tavas	2906091	3756124	33	9
+Güven Oto Servis & Yedekparça	İçel Caddesi 40K, Büyükçekmece	2856024	4102338	33	9
+Berkay Oto Yedek Parça	Halkalı Cd sefaköy iş merkezi no:209/N, Küçükçekmece	2879355	4101001	33	9
+Dizayn Makina Yedek Parca	Çayır Sk. 27/A, Bayrampaşa	2889965	4103000	33	9
+Vespa & Piaggio Yedek Parça	Yüzer Havuz Sokak 1-1, Şişli	2896701	4105801	33	9
+Kayıhan Yedi emin Otoparkı	Fevzi Çakmak Cd. No:151, Pamukkale	2913257	3773907	16	9
+Zirve Otomotiv Yedek Parça	680. Sk. no :30, Karaman	3323737	3718147	33	3
+Ankpar Volvo Yedek Parça	2531. Sk. Şaşmaz Oto Sanayi Sitesi No : 7, Etimesgut	3271382	3993544	33	9
+KÜÇÜK Motor Yedek ParÇA	72203. Sk. No:10, Seyhan	3530112	3702176	33	3
+Yediekim Sigorta Aracılık Hizmetleri	Özkar iş Merkezi, Kiçikapı Cd, Melikgazi	3548788	3871737		9
+Taşdemirler Oto Yedek Parça	Taşdemirler Oto Yedek Parça, 2542. Sk. No: 2, Etimesgut	3271797	3993388	33	9
+Özder Oto Yedek Parça	Bahçekapı Mah. 2542 Sk, Şaşmaz Blv. No:21, Etimesgut	3271919	3993465	33	9
+Oto Hakan Yedek Parca	1584. Sokak 4. Blok No:7, Yenimahalle	3275016	3996170	33	9
+Yeditepe Üniversitesi İletişim Fakültesi	26 Ağustos Mevki Kayışdağı Cad., Kayışdağı, Ataşehir, İstanbul, Maltepe	2915321	4097086	11	9
+Yedam Yesilay Danısmanlık Merkezi	"Tantavi, Bosna Bulvarı 23", Üsküdar	2909139	4103643		9
+West Oto Yedek ParÇA	Esenşehir, Kadosan Oto San. Sit N blok no:17/19, 34760 Ümraniye, Çekmeköy	2923047	4102712	33	9
+Furkan Oto Yedek Parca	Sanayi Çarşısı D Blok Sk, Ereğli	3143938	4126154	33	9
+Site Ticaret Yedek Parça	sanayi sitesi 2. blok no2, Bismil	4068907	3784667	33	9
+Yılmazlar Kaporta Ve Yedek Parça	Artvin	4184321	4118097	33	3
+Suzuki Cakir Oto Yedek Parca	Meriç Sk No:27, Ataşehir	2911173	4096634	33	9
+Özgür Motor Yedek Parça ve Aksesuar	Değirmendere, Süleyman Demirel Blv., 09400, Kuşadası	2725978	3784131	33	9
+Yılmazlar Oto Yedek Parça & Aksesuar	Prof. Dr. Türkan Saylan Caddesi 151, İncirliova	2771442	3785381	33	9
+Durmuşlar Bisiklet&Motorsiklet Yedek Parça	Gökseller Blok Sokak 8, Saruhanlı	2757425	3872955	33	9
+Bey Moto Servis&Yedek Parça	Mithatpaşa Cd. rızvanoğlu plus sitesi D:3/A B blok no:1, Nilüfer	2894188	4021725		9
+Ecrin Otomotiv BMW Yedek Parca	Beşyol Mahallesi İnöünü Caddesi, 2.Cami Sk No:6, Küçükçekmece	2879731	4099355	33	9
+Çağlar Bilgisayar Tamir ve Yedek Parça	Göktürk Cd. No:27/C, Eyüpsultan	2888957	4117997		9
+lider Peugeot Citroen Yedek Parça	Saka Sk. No:31, Selçuklu	3250194	3790694	33	9
+Ufuk Oto - Ford Yedek Parca	Kızılay Cd. No:44, Seyhan	3533007	3698502	33	9
+Yedi Selviler Yeni Merkez Cami	Yıldırım	2909275	4018318	8	3
+ER-SA Ticaret YEDEK PARÇA	Çapa Sokak 21, Darıca	2939012	4077787	33	9
+Yedaş Tarım ve Otomotiv Sanayi ve Ticaret A.Ş.	Şerifali Açıkyüz Sokak 34 B, Dudullu Osb/Ümraniye	2914820	4100364		9
+Oto Ugur Cikma Yedek Parca	1140. Sokak Ayyıldız Sanayi Sitesi No:10, Yenimahalle	3275906	3997214	33	9
+İvedik Japon Oto Yedek Parça	İvedik Merkez Sanayi Sitesi 1354. Cadde, 589/2. Sk. No:6, Yenimahalle	3276067	3999511	33	9
+Oz Kardesler Dorse Yedek Parca	71. Sk. D:4/1, Tekkeköy	3642435	4123206		3
+Renopar Oto Servis & Yedek Parça	TOYBELEN SAN.SİTESİ 68-7, Canik	3636230	4127253	33	9
+Egeiz Otomotiv BMW ve Mercedes Yedek Parça	402. Sk. No:63, Bornova	2718413	3844567	33	3
+Davas Ticaret Oto Yedek Parca Aksesuar	566. Sk. No:37 D:19, İncirliova	2771424	3785465	33	3
+M. Abdul Vahhab Yedi Kardesler Cami Serifi	Zeybek Sk, Beylikdüzü	2860848	4096727	8	9
+Doğaçoğlu Yedek Parça ve Oto Bakım Servisi	Kapaklı	2796541	4133221	33	3
+Esen Soğutma Yedek Parça ve Soğutma Ekipmanları	İsteks San Sit, Başakşehir	2879709	4109603		9
+Erpar Otomotiv Opel Chevrolet Yedek Parça	12. Sokak No:321, Başakşehir	2879539	4108486	33	9
+Bemsan Otomotiv Yedek Parça ve Servis Hizmetleri	Yedikule Çırpıcı Yolu, Zeytinburnu	2890952	4101796	33	9
+ÇAĞ Kardeşler tır servisi ve yedek parça	Selleri Bulvarı 9, Acıpayam	2934910	3742583	33	9
+Uğur Otomotiv Çıkma Orjinal Yedek Parça	2467. Sk. No:6 D:3san, Merkezefendi	2908739	3779607	33	9
+Karatas Oto Ağır Vasıta Yedek Parça	3303. Sk. No:7, Isparta	3056356	3778315	33	3
+EŞMESAN İLAÇLAMA MAKiNALARI VE YEDEK PARÇALARI İMALATI	10756. Sokak 2, Karatay	3254599	3793297		9
+Kia Harman Özel Servis ve Yedek Parça	Oto Sanayi Sitesi 2551. Cadde 2519 Sokak No:13, Etimesgut	3271420	3993637	27	9
+Firat Oto Yedek Parca Sifir ve Cikma	48046 sokak No: 29/A, Seyhan	3527454	3699789	33	9
+Oto Nuri Fiat Çıkma Yedek Parça	1584. Cad No:27, Yenimahalle	3274953	3996216	33	9
+Gkm Balcı Otogaz Tamir yedek parça	1475. Sokak, Gebze	2943161	4079346	27	9
+ZF Honda Japan Oto Yedek Parça	İzmit Sanayi Sitesi No:417 Blok No:13	2995063	4074622	33	9
+Führer Hidrolik Lift İmalatı ve Traktör Yedek Parçası	513 Nolu Sokak No:12, Selçuklu	3263117	3799407		9
+Yeniköy Yedi Değirmenler Mağarası Ve Doğa Tabiat Parkı		3876022	4077769	20	3
+Aymotorsiklet .fatsa yedekparca aksesuar toptan ve parakende satış	Fatsa	3751062	4102589	33	3
+Ozel Cizre Yedirenk Ozel Egitim Ve Rehabilitasyon Merkezi	morkan sokak no 13, Cizre	4219949	3733427	10	9
+Lonata Makina ve Yedek Parça İthalat İhracat Limited Şirketi	Güneş Cd. 29/1, Bayrampaşa	2890064	4103134	33	9
+Tuna Otomotiv Ordu Mercedes Volkswagen Yedek Parça ve Ekspres Bakım	1139. Sk, Altınordu	3792934	4097345	27	3
+Yedigoller	Yedigöller, Uzundere	4100434	4049253		9
+yeditepeavm27	85280 Nolu Cadde 22, Şahinbey	3733158	3702748	33	9
+Yedirenk Kırtasiye	19. Sk. No:76, Akhisar	2783808	3892060	2	3
+Yedimavi reklamcılık	Çavuşpaşa Caddesi 15, Bahçelievler	2885024	4101275		9
+Yeditepe Ortopedi	Tatlıpınar Caddesi 32/b, Fatih	2893214	4101869	6	9
+Yedicam Sigorta	Alinazime Sok. No:40, Kadıköy	2903791	4100811		9
+Yediler Mahallesi	Karatay	3251723	3789082		3
+Yedisehitler Pharmacy	108. Cd. No:36, Isparta	3053988	3777665	7	3
+Yedideniz Gourmet	Sille Mah, Selçuklu	3241838	3792735	1	9
+Yedihan Sofrasi	Konya Cd. No:226 c, Kadınhanı	3221018	3824047	1	9
+YediHilal Kartal	Mithatpaşa Caddesi 2, Kartal	2923288	4089646		9
+Yeditepe Eczanesi	No:15EA, Gümrük Sk. Yalı Mevkii güneyakrabaoğlu sitesi, Bartın	3233358	4163717	7	9
+Depo Yedek Parça	İstasyon mah Talatpaşa cad No 53/6, Eski Sanayi Sitesi D:2, Edirne	2657656	4166100	33	9
+Şef Yedi Burger	Kushimoto Sokak 12, Yenişehir	3459582	3678176	3	9
+Erka Yedek Parça	Gökevler Mh. 2312. Sk. (E-5 Hadımköy Kavşağı), B Blok No:6 Ginza, Büyükçekmece	2863025	4102073	33	9
+Yedikule Spor Kulübü	Şok, 72. Sokak 11, Zeytinburnu	2892028	4099168		9
+Yeşilay Üsküdar Yedam	Serçe Sok Sağlık Ocağı Üstü, Üsküdar	2903220	4101703		9
+Otoban Yedek Parça	Baksan Sanayi Sitesi 81/1, Tepebaşı	3046944	3978368	33	9
+Yedi İklim Akademi	Atatürk Blv. No:28, Düzce	3116343	4084090		9
+Yediocak Diyaliz Merkezi	14080. Sk, Osmaniye	3622764	3706639	6	3
+Kayalar Oto Yedekparça	73020. Sk, Dulkadiroğlu	3695631	3756534	33	3
+Bayburt Yedigoze Koyu	Yedigöze Köyü, Bayburt	4034770	4036533	20	9
+Giresun Yediiklim Akademi	Hacısıyam Mh. İnönü Cd. No:1 Kat: 5-6-7, Giresun	3838255	4091387	10	9
+Acar Oto Yedek Parça	İsmetpaşa Mh. troya caddesi küçük sanayi sitesi, Çanakkale Sanayi	2642596	4014876	33	9
+Çöpelli Oto Yedek Parça	5010. Sk. No:6-8, Kepez	3064182	3692297	33	3
+İzmir BMW Yedek Parça	412. Sokak 6, Bornova	2718264	3844571	33	9
+Yüceler Oto Yedek Parça	Kemalpaşa 7410. Sk.No:39/CDK, 5.sanayi sitesi, Bornova	2727769	3844165	33	9
+Erdağ Otomotiv & Yedek Parça	Altınova mahallesi, Süleymanpaşa	2748459	4095585		9
+Önder Oto Yedek Parça	Hoca Ahmet Yesevi Cd. 186/A, Bağcılar	2883549	4103110	33	9
+Yaldiz oto yedek parca	Küçük Sokak 2, Kapaklı	2797417	4132980	33	9
+Yaldiz oto yedek parca	Küçük Sokak 2, Kapaklı	2796523	4133183	33	9
+Kardeşler lastik ve yedek parça	AOS 35. Sokak 1452-1453, Sarıyer	2902184	4111973	27	9
+Kardeşler Servis & Yedek Parça	Reşadiye Caddesi 82, Selçuklu	3251472	3793044	33	9
+Serpa Bmw Yedek ParÇA	Kanaat Sokak, Selçuklu	3252042	3793834	33	9
+İZ Kombİ Yedek ParÇA	Karakayış Caddesi 17A, Karatay	3250090	3788358		9
+Özel Yedi Bilim Anaokulu	Afyon Uşak Yolu Pk:03030, Afyonkarahisar	3047545	3878322	10	9
+ZNT Otomotiv Yedek Parça	Officium Şaşmaz, Sanayi Bulvarı 22, Etimesgut	3271464	3994221	33	9
+Solmaz OTO YEDEK PARÇA	Yeni Sanayi 14. Blok Sokak, Nevşehir	3469570	3861354	33	9
+Sınar Otomotiv Yedek Parça	Asır Otomotiv Yanı, Celaleddin Cd. No:46, Kocasinan	3543937	3873550	33	9
+Bolu Yedigöller Milli Parkı	Bolu	3174682	4094293		3
+Yediiklim Okulları Çekmeköy Kampüsü	Durak Sk. No:2, Çekmeköy	2922285	4103188	11	9
+Ankapar Otomotiv Yedek Parça	1162. Sk. NO : 9, Yenimahalle	3275088	3996763	33	3
+Nural Oto Yedek Parça	Ostim Bağdat Caddesi, Çağrı Sk No:10, Yenimahalle	3275256	3996548	33	9
+Cihat Hyundai Yedek Parça	1126. Cadde 14, Yenimahalle	3275687	3997009		9
+Badıllı Yedikuyu Baklava ve Fıstık	Gölgen Mahallesi GAP havalimanı Giden Yolcu katı, Karaköprü	3890553	3744481	33	9
+Basari Japon Oto Yedek Parca	Eski Sanayi Sitesi, 680. Sk. no:14, Muratpaşa	3069345	3690574	33	9
+Aktif Japon Oto Yedek Parça	676. Sk. No:61, Muratpaşa	3069480	3690610	33	3
+Alİ ÇAliŞKan ServİS &Yedek ParÇA	Aydınlar Cd. 1-1A, Bornova	2722561	3843056	33	9
+İzmir Yediiklim Akademi KPSS Kursu	Konak 859. Sokak No:1 k:1 35210 Konak/İzmir	2713069	3842085	10	9
+ELİT AUTO BMW Yedek Parça	301. Sk. sanayi sitesi no:5 2, Bornova	2719103	3844480	33	9
+MDS Oto Çıkma Yedek Parça	232. Sk. NO:47, Esenyurt	2868963	4101848	33	3
+İstanbul Oto Ford Yedek Parça	Bahçelievler	2884444	4101141	33	3
+Yed-i Beyza Zeliha Hatun Aşevi	Selvi Sk. No:5, Bağcılar	2883511	4105938	8	9
+Guardi Mario Fellini Yedili Ayakkabı	Sanayi Çarşı Sokak Osman Emanet İş Merkezi 24-26, Güngören	2888354	4102212	33	9
+Et Yedi Steak Burger and Cafe	Cemal Yener Tosyalı Cd. No:70, Fatih	2896071	4101349	3	9
+Kardeşler Oto Servis ve Yedek Parça	Bozkurt Sanayi Sitesi No 534	2960911	3782983	27	9
+SezgİNturk Oto 03 Yedek Parca	1151. Sk. 9 h, Afyonkarahisar	3059964	3877338	33	3
+Şimşek Otomotiv Yedek Parça Servis	Yeşiloba Mah. 46087 sok. No 52/a Seyhan Adana	3524726	3698693	27	9
+Volvo Yedek Parça Enok Grup	2534. Sk. No:17, Etimesgut	3271510	3993502	33	3
+Yedi Yore Zeytincilik Dogal Urunler	Güvenlik Cd. No: 46/B, Çankaya	3285341	3989946	33	9
+Okan Oto Ford Yedek ParÇA	Nazim Hikmet Cd NO:68 D, Pendik	2923644	4088641	33	9
+Önce Oto Yedek Parça ve Aksesuar	Küçük Sanayi Sitesi, Bilecik	2997975	4016147	33	9
+Ermaksan Makina Dişli Yedek Parça	Özbekistan Caddesi 6A, Sincan	3254440	3996972	33	9
+Enpar iş Makine Yedek parça	Kumru Sokak 12B, İzmit	2995336	4075056	33	9
+UZUN Oto Aksesuar ve Yedek Parça	8. Sokak 6, Elbistan	3720094	3820920	27	9
+Yeni Oto As Amerikan Oto Yedek Parca	Kazımdirik, 2 sanayi sitesi, 308. Sk. No: 4 D:2, Bornova	2718903	3844311	33	9
+Oto Fahri Amerikan Oto Yedek Parça	Afa İşhanı, 351. Sk. No:5/G, Bornova	2719249	3844578	33	9
+Teknikel Kombi Yedek Parca Kart Tamiri	Tahtaravancı Sokak 7, Üsküdar	2902760	4101809	33	9
+Yetgin Oto Fiat Yedek Parca - Opar	Meydani Ahmetbey Sk No:44, Selçuklu	3249640	3790072	33	9
+AYD Otomotiv Endustri San ve Tic. A.S - Aydinlar Yedek Parca	Vali İhsan Dede Caddesi 7, Selçuklu	3260842	3799332		9
+Yazman Otomotiv Mercedes Benz Yedek Parça	Oto sanayi sitesi 2. Cadde 2563 sok.no:5 şaşmaz/Ankara Oto sanayi, Etimesgut	3271682	3993223	27	9
+Özçelikler Otomotiv Opel - Volkswagen Yedek Parça	BAHÇEKAPI MAH.2551 CADDE, 2575. Sk. No:18, Etimesgut	3271881	3993469	33	9
+Hakan Otomotiv Japon Kore Yedek Parca	2. Sanayi Cd. No:9, Yıldırım	2916075	4019286	33	9
+Altıntaş Motorsiklet Tamir Yedek Parça ve Aksesuar	Ela Bahriye Oral Blv. no:83/B, Düzce	3115058	4082945	33	9
+Badilli Köyleri Cemal Yedikuyu Gölgen - Eyman	Cemal yedikuyu eyman köyü, Sanlıurfa	3887645	3744131		9
+Akarsu Teknik Kombi Yedek Parça Marketi	MUSA ANTER CAD. TEKGÜL SİT.12/CB, Yenişehir	4021048	3792210		9
+Erzurum Ford Yedek Parça Coşkunlar Otomotiv	1. Sanayi Cd, Yakutiye	4128277	3992369	33	9
+Oto Çağlar Isuzu Yetkili Servis Ve Yedek Parça	2830 No 50, Bornova	2718169	3842873	27	3
+Oto ŞErİF Ford Yedek ParÇA AkhİSar ŞUbe	Şht. Polis Cemal Ilgaz Cd, Akhisar	2783811	3890770	27	9
+Balıkesir Marmara Otomotiv Renault & Dacia Yedek Parça	Altıeylül	2792062	3966586	33	3
+Tekirdağ Otomotiv Ford Özel Servis Yedek Parça	Demetevler Sk, Seyhan	3528780	3699551	27	9
+Volkan Otomotiv Bakim Onarim ve Yedek Parca Servisi	Millet Cd. No:8, Ataşehir	2909756	4098648	33	9
+Atamer Ticari Araçlar Yedek Parça Hizmet Merkezi	1153. Cadde 38A, Yenimahalle	3275063	3996710		9

@@ -1,0 +1,401 @@
+#3_200_10 3_199_12 3_232_11 3_200_12 3_200_13 3_202_5 3_202_6 3_203_5 3_206_3 3_203_6 3_201_8 3_204_4 3_205_3 3_226_6 3_207_2 3_202_9 3_206_10 3_206_7 3_228_8 3_207_3 3_223_4 3_203_4 3_204_5 3_204_6 3_232_12 3_230_9 3_232_10 3_231_10 3_201_9 3_220_2 3_221_2 3_233_13 3_233_12 3_204_8 3_231_11 3_200_11 3_203_7 3_206_6 3_234_13 3_200_9 3_201_10 3_201_11 3_201_7 3_202_8 3_204_12 3_202_7 3_236_11 3_201_12 3_202_10 3_205_4 3_204_11 3_204_7 3_207_4 3_206_2 3_203_8 3_203_9 3_203_11 3_203_12 3_204_10 3_203_10 3_204_9 3_208_3 3_208_2 3_206_4 3_205_6 3_205_7 3_206_5 3_205_5 3_205_11 3_207_5 3_205_9 3_205_10 3_206_9 3_206_8 3_206_11 3_208_5 3_221_1 3_219_2 3_221_3 3_222_2 3_223_2 3_223_3 3_220_3 3_222_3 3_222_4 3_222_5 3_223_5 3_224_4 3_224_3 3_225_3 3_225_4 3_225_5 3_226_5 3_225_6 3_224_5 3_219_3 3_226_7 3_227_8 3_227_7 3_227_6 3_227_5 3_226_4 3_226_3 3_227_3 3_231_9 3_229_5 3_228_6 3_229_6 3_228_7 3_229_9 3_232_9 3_233_10 3_233_11 3_228_9 3_230_10 3_229_8 3_229_7 3_230_6 3_234_11 3_234_12 3_235_11 3_235_10 3_235_8 3_238_10 3_237_10 3_237_8 3_236_10 3_236_8 3_236_9 3_234_14
+Klinik Kesihatan Beseri	Klinik Kesihatan Beseri, Paya	10023048	651452	5	9
+Kesum Art Restaurant	104, Jln Masjid Kapitan Keling, George Town	10033733	541616	1	9
+Klinik Kesihatan Kuang	Jalan Kampung Sungai Serai, Rawang	10155187	325915	6	9
+Klinik Kesihatan Luyang	Jalan Gunung Bintang, Kota Kinabalu	11609129	594625	5	9
+Klinik Kesihatan Bayan Baru	Jalan Tengah, Bayan Lepas	10028030	532038	5	9
+Klinik Kesihatan Sungai Bertek	Jln Tepi Sungai, Klang	10142768	304908	5	9
+Klinik Kesihatan Kelana Jaya	Petaling Jaya	10160076	309923	6	4
+Klinik Kesihatan Bakar Arang	Lebuh Intan, Sungai Pasir	10047808	563451	5	9
+Makmal Kesihatan Awam Kebangsaan	Lot 1853, Kampung Melayu, Sungai Buloh	10157645	322085		9
+Kesuma Villa Exclusive Stay	3, Lorong Haji Kaprawi, Parit Raja	10310545	186312	4	9
+Poliklinik UKM Kesihatan Puncak Alam	PUSAT PERDAGANGAN, Jalan Puncak Alam Jaya 10	10143478	324129		9
+Klinik Kesihatan Kg. Melayu Majidee	Jalan Tebrau Lama, Kampung Melayu Majidee, Johor Bahru	10375759	151444		9
+Klinik Kesihatan Ibu & Anak Kinarut	Jalan Kinarut Spur, Papar	11603745	582969	5	9
+Klinik Pakar Kesihatan USIM - USIM Healthcare	193 Jalan Nilai Square 6	10179348	282404	5	9
+Klinik Kesihatan Jalan Masjid, Kuching Sarawak	Jalan Masjid, Kuching	11034282	155712	5	9
+Klinik Kesihatan	Simpang Renggam	10330547	182625	5	4
+Kementerian Kesihatan Malaysia	Kompleks E, Persiaran Sultan Salahuddin Abdul Aziz Shah, Putrajaya	10170753	294204		9
+Kopi & Kesum	27, Jalan Balakong Jaya 2, Seri Kembangan	10173652	300529	1	9
+Klinik Kesihatan Kuah	Kuah	9984803	632551	6	4
+Klinik Kesihatan Kangar	Jalan Tun Abdul Razak, Kangar	10019044	643979	6	9
+Klinik Kesihatan Puchong	20 Jalan BPU 1, Puchong	10161955	299418	5	9
+Klinik Kesihatan Jenjarom	Kuala Langat, Jenjarom	10150063	287852	5	9
+Poliklinik UKM Kesihatan	8, Jalan Perak P15, Putrajaya	10172412	294715		9
+UKM Kesihatan Poliklinik	43900, Pusat Perdagangan Klia Avenue, No 12, Ground Floor, Jalan KLIA, Bandar Baru Salak Tinggi	10169512	280712		9
+Klinik Kesihatan Rantau	Klinik Kesihatan, Rantau	10196208	260053	6	9
+Klinik Kesihatan Sendayan	Felda Sendayan, Labu	10184578	267895	5	9
+Klinik Kesihatan Ampangan	Jalan Seremban - Kuala Pilah, Ampangan	10198736	272357		9
+Klinik Kesihatan Sg.Chua	Kajang	10177193	298592	6	4
+Klinik Kesihatan Rasah	12, Klinik Kesihatan Rasah, Jalan Rasah, Seremban	10194040	270842	5	9
+Klinik Kesihatan Tanglin	Jalan Cenderasari, Bandar Kuala Lumpur	10169109	314470	5	9
+Klinik Kesihatan Cheras	Jalan Yaacob Latif, Cheras, Wilayah Persekutuan Kuala Lumpur	10172646	310666	5	9
+Klinik Kesihatan Ampang	Jalan Ampang Mewah 1, Pekan Ampang	10176127	314516	5	9
+Klinik Kesihatan Kulim	09000 Kulim, Kedah	10055779	536747	6	9
+Klinik Kesihatan Jelapang	Jalan Jelapang, Ipoh	10105696	461449	6	9
+Makmal Kesihatan Awam	Lot 39052, Jalan Jelapang, Ipoh	10105692	461366		9
+Klinik Kesihatan Keluarga	312M, Bakar Arang, Sungai Petani, Kuala Muda, Kota Setar, Sungai Pasir	10047786	563413	5	9
+Klinik Kesihatan Penaga	13100 Penaga, Pulau Pinang	10038008	553594	6	9
+Klinik Kesihatan Naka	Pekan Naka, Tekai	10066878	614036	6	9
+Kelinik Kesihatan Segambut	Batu	10165449	318261	5	4
+Klinik Kesihatan Ijok	JKR 1087, Jalan Simpang Tiga Ijok, Bestari Jaya, 45600, Ijok	10141463	331758	5	9
+Klinik Kesihatan Sentul	189 Jalan Perhentian, Bandar Kuala Lumpur	10169161	318361	6	9
+Klinik Kesihatan Sentul	Tingkat 2, Kompleks Perniagaan & Komuniti, Jalan 3/48a, Bandar Kuala Lumpur	10169748	318114	5	9
+Klinik Kesihatan Jinjang	3 Jalan Jinjang Setia 3, Batu	10165491	322033	6	9
+Pusat Tuisyen Kesuma	23, Jalan Genting Kelang, Setapak	10172009	320774		9
+Klinik Kesihatan Suppayah	No 5, (Ground Floor, Jalan Satu, Hulu Kinta	10116040	466476		9
+Klinik Kesihatan Bentong	28700 Bentong, Pahang	10190194	353967	5	9
+Klinik Kesihatan Tapah	Klinik Kesihatan Tapah Jalan Damai, Batang Padang	10126531	418716	5	9
+Klinik Kesihatan Lintang	Lintang	10110068	493505	5	9
+Klinik Kesihatan Tampoi	81200 Johor Bahru, Johor	10370595	149253	6	9
+Klinik Kesihatan Kempas	Jalan Persiaran Tanjung, Johor Bahru	10370728	150770	5	9
+Klinik Kesihatan Larkin	Jalan Sentosa, Johor Bahru	10374877	149696	5	9
+Klinik Kesihatan Tebrau	Jalan Kerambit, Taman Sri Tebrau, Johor Bahru	10377055	148833	5	9
+Klinik Kesihatan Umbai	KLINIK KESIHATAN UMBAI	10234206	215972	6	9
+Klinik Kesihatan Masai	Jalan Sekolah, Masai	10388603	149133	5	9
+Klinik Kesihatan Senggarang	Klinik Kesihatan Senggarang, Jalan Batu Pahat	10304613	174949	5	9
+Klinik Kesihatan Layang	Layang-Layang	10347383	181810	5	4
+Klinik Kesihatan Pagoh	Pagoh	10277489	215149	5	4
+Klinik Kesihatan Peringat	Klinik Kesihatan Peringat	10228493	602064	5	9
+Klinik Kesihatan Gaal	Klinik Kesihatan, Jln Gaal - Kampung Bukit, Pasir Puteh	10241693	578918	5	9
+Klinik Kesihatan Maran	Jalan Kampung Berkat, Luit	10277421	358488	5	9
+Klinik Kesihatan Pahi	Kuala Krai Gua Musang	10222296	548597	5	9
+Klinik Kesihatan Kurnia	Kampung Belukar Maju, Kuantan	10328565	378011		9
+Klinik Kesihatan Lenga	Kampung Saujana	10283230	225941	5	9
+Klinik Kesihatan Hiliran	Jalan Sultan Mohamad, Cabang Tiga	10313460	531369	5	9
+Kolej Kesihatan Awam	Batu Rakit	10305854	542726		4
+Klinik Kesihatan Manir	Klinik Kesihatan Manir	10307797	531755	5	9
+Klinik Kesihatan Chempaka	Panji	10227524	613669		4
+Klinik Kesihatan Beserah	Beserah	10336248	384995	6	4
+Klinik Kesihatan Debak	Debak	11142453	156456	5	4
+Klinik Kesihatan Putatan	Putatan	11604670	589900	6	4
+Pusat Kesihatan Gadong	Rimba, Bandar Seri Begawan	11490659	493146	5	9
+Klinik Kesihatan Penampang	Klinik Kesihatan Penampang, KM 12, Jalan Tambunan-Penampang	11611764	591571	5	9
+Klinik Kesihatan Kiulu	Kiulu	11628097	606009	5	4
+Klinik Kesihatan Tandek	Pekan Tandek, Kota Marudu	11685186	653363	5	9
+Klinik Kesihatan Tanjung Bungah	Jalan Lembah Permai, Tanjong Bungah	10027966	546201	5	9
+Klinik Kesihatan Bukit Jambul	Jalan Tun Awang, Timur Laut, Bayan Lepas	10028799	533654	5	9
+Klinik Kesihatan Pdg. Matsirat	Pdg Matsirat, Padang Matsirat	9973146	635025	5	9
+Klinik Kesihatan Sungai Dua	13800 Butterworth, Pulau Pinang	10043074	544208	5	9
+Klinik Kesihatan Ibu and Anak	Jalan K.K. Bypass, Pusat Bandar, Kota Kinabalu	11607558	597989	5	9
+Klinik Kesihatan UTC, Perlis	5 Jalan Seri Sena 2	10020190	643621	5	9
+Jabatan Kesihatan Negeri Perlis	Lot 217, Jalan Raja Syed Alwi, Mukim Utan Aji	10020014	640862		9
+Klinik Kesihatan Kuala Perlis	Jalan Besar, Pekan Kuala, Kuala Perlis	10013404	639753	5	9
+Klinik Kesihatan Alor Janggus	Jalan Alor Setar-Kangar, Padang Lalang	10030797	617272	5	9
+Klinik Kesihatan Pelabuhan Klang	Persiaran Raja Muda Musa, Kawasan 13, Pelabuhan Klang	10139445	300093	6	9
+Klinik Kesihatan Bukit Kuda	Jalan Batu Tiga Lama, Kapar	10145814	305090	5	9
+Jabatan Kesihatan Negeri Selangor	1 Jalan Tengku Ampuan Zabedah J 9/J, Shah Alam	10152430	308369		9
+Pejabat Kesihatan Daerah Klang	Jalan Langat, Klang	10144611	299018	6	9
+Klinik Kesihatan Bukit Changgang	Klinik Kesihatan Bukit Changgang,Jalan Labohan Dagang,Banting	10162067	282706	6	9
+Pejabat Kesihatan Daerah Sepang	Jalan, Labu	10175004	278904	5	9
+Klinik Kesihatan Kuarters KLIA	Klinik Kesihatan Kuarters KLIA, Nilai	10176479	276651	5	9
+Pusat Kesihatan Universiti UKM	Jalan Nik Ahmed Kamil, Bangi	10177803	292588	5	9
+Pejabat Kesihatan Port Dickson	Pejabat Kesihatan, Port Dickson	10179724	253849		9
+Klinik Kesihatan Masjid Tanah	Klinik Kesihatan, Masjid Tanah	10210091	235589		9
+Klinik Kesihatan Ibu dan Anak	Unnamed Road, Petaling	10165950	306316	5	9
+Poliklinik UKM Kesihatan Seremban	LOT 3, Jln S2 B15, Rasah	10190552	269430	5	9
+Klinik Kesihatan Jalan Macalister	56 Jalan Macalister, George Town	10032584	541478	5	9
+Klinik Kesihatan Butterworth ,SPU	Butterworth	10036826	540680		4
+Klinik Kesihatan Teluk Intan	Jalan Bandar, Teluk Intan	10102062	402881	6	9
+Klinik Kesihatan Pokok Assam	34000, Taiping, Perak, Tupai	10074181	483431	5	9
+Klinik Kesihatan Kubang Semang	Jalan Tanah Liat, Bukit Mertajam	10046447	539736	5	9
+Klinik Kesihatan Pokok Sena	Klinik Kesihatan Pokok Sena, 06400 Alor Setar, Kedah, Jabi	10051896	616770	5	9
+Klinik Kesihatan Bukit Cherakah	Jalan Rizab Masjid, Jeram	10136489	327226	5	9
+Klinik Kesihatan Sungai Buloh	Lot 1853, Sungai Buloh	10157801	321927	5	9
+Klinik Kesihatan Tanjung Rambutan	Jalan Tanjung Rambutan, Hulu Kinta	10115485	466655	5	9
+Klinik Kesihatan Kuala Lumpur	Klinik Kesihatan Kuala Lumpur, Jalan Temerloh, Bandar Kuala Lumpur	10171094	317782	6	9
+Klinik Kesihatan Meranti KKM	Klinik Kesihatan Meranti, Kubang Gadong	10210125	609617		9
+Hotel Denai (KESEDAR Inn)	8, Kampung Keriting, Gua Musang	10196016	488194	4	9
+Klinik Kesihatan Tanah Merah	5, Jln Pasir Mas - Tanah Merah	10214783	580914		9
+Klinik Kesihatan Gunung Rapat	Ipoh	10111198	456258		4
+Klinik Kesihatan Kulai Besar	Batu 19, Jalan Air Hitam, Kulai	10362144	164080	5	9
+Klinik Kesihatan Tanjong Kling	Kg Gelam, Tangga Batu	10215788	224273	5	9
+Klinik Kesihatan Ayer Molek	Jalan Ayer Molek/Jasin, Bukit Lintang	10231593	220741	6	9
+Klinik Kesihatan Parit Raja	JKR 1957, Kampung Parit Raja Parit Raja	10310950	186360	6	9
+Klinik Kesihatan Parit Sulong	Parit Sulong	10288127	197714	5	4
+Jabatan Kesihatan Negeri Melaka	JKNM, Ayer Keroh	10228865	227357		9
+Klinik Kesihatan Kubang Kerian	Lot 1820, Jalan Istana Mahkota, Lundang	10227252	609131	6	9
+Klinik Kesihatan Kedai Lalat	Jalan Long Sulaiman, Sering	10230548	611433	5	9
+Klinik Kesihatan Jaya Gading	Batu 10, Jalan Gambang, Kuantan	10320413	375338	5	9
+Klinik Kesihatan Paya Besar	Jalan Pintasan, Kuantan	10323882	378957	5	9
+Klinik Kesihatan Cherang Ruku	Tabika Perpaduan Cherang Ruku, 2 D7, Semerak	10248647	586784	5	9
+Klinik Kesihatan Bukit Besi	Bandar Bukit Besi, Jerangau	10318578	475511	5	9
+Klinik Kesihatan Bukit Goh	Klinik Kesihatan Bukit Goh , 26050 Kuantan , Pahang	10325682	391290	5	9
+Klinik Kesihatan Batu Rakit	Jalan Batu Rakit	10305882	542631	6	9
+Klinik Kesihatan Seberang Takir	Seberang Takir, Kuala Nerus	10311664	537573	6	9
+Klinik Kesihatan Bukit Waha	Felda Bukit Waha, Sedili Kechil	10407404	175220	5	9
+Klinik Kesihatan Pengkalan Chepa	Jalan Maktab, Melaka, Panji	10228057	616313	5	9
+Klinik Kesihatan Pasir Akar	JalanáKuala Terengganu, Pasir Akar	10250464	563809	5	9
+Klinik Kesihatan Batu Kawa	jalan batu kawa, Kuching	11031329	152262	5	9
+Klinik Kesihatan Tanah Puteh	Tanah Puteh, Pending, Kuching	11038037	155135	6	9
+Klinik Kesihatan Jalan Lanang	Lorong Lanang Barat 7, Sibu	11184187	224642		9
+Klinik Kesihatan Telaga Air	5a Jalan Telaga Air, Kuching	11020869	167526	6	9
+Klinik Kesihatan Taman Malihah	Jalan Batu Kawa - Matang, Kuching	11025445	155513	6	9
+Klinik Kesihatan Jalan Merbau	Jalan Merbau, Miri	11399164	439580	5	9
+Klinik Kesihatan Petra Jaya	Klinik Kesihatan Petra Jaya, Kuching	11033968	159110	5	9
+Pejabat Kesihatan Daerah Kuching	Jalan Tun Ahmad Zaidi Adruce, Kuching	11033701	153581	5	9
+Pejabat Kesihatan Daerah Papar	Jalan Hospital Lama, Papar	11593287	573701	5	9
+Klinik Kesihatan Lahad Datu	Lahad Datu	11832679	502566	5	4
+Pejabat Kesihatan Daerah Barat Daya	JKR 2761 , Air Putih, Balik Pulau	10021655	536437		9
+Klinik Kesihatan Putrajaya Presint 9	1, Jalan P9e, Putrajaya	10167616	294153		9
+Pejabat Kesihatan Daerah Hulu Langat	Lot 7523 Jalan Hentian 1C, Jln TB 1/1, Bandar Baru Bangi	10179071	295642	6	9
+Klinik Kesihatan Bandar Tun Razak	16 Jalan Jujur 3, Kuala Lumpur	10172049	308689	7	9
+Pejabat Kesihatan Daerah Hilir Perak	Pejabat Kesihatan Daerah Hilir Perak, Jalan Maharajalela, 36000 Teluk, Teluk Intan	10101186	400128		9
+Klinik Kesihatan Daerah Kuala Kangsar	Kuala Kangsar	10094005	477919		4
+Poliklinik UKM Kesihatan Tanjung Malim	No.2 Jalan Sri Tanjong Taman Sri Tanjong Tanjong Malim, Tanjung Malim	10152369	369164		9
+Klinik Kesihatan Rantau Panjang Kelantan	Gual Tinggi, Rantau Panjang	10200309	600189	5	9
+Pejabat Kesihatan Daerah Johor Bahru	Jalan Abd Samad, Johor Bahru	10374218	147986		9
+Klinik Kesihatan Air Tawar 2	Kampung Felda Air Tawar 2, Johor Lama	10402138	167846	6	9
+Jabatan Kesihatan Negeri Sarawak (Rasmi)	Jabatan Kesihatan Negeri Sarawak, Kuching	11037208	158916		9
+Klinik Kesihatan Taman Malihah (Baru)	Kuching	11025638	155462	6	4
+Klinik Kesihatan Bandar Baru Air Itam	No 8, Jalan Angsana, Air Hitam	10028532	538956	5	9
+Jabatan Kebudayaan Dan Kesenian Negara Negeri Sembilan	Kompleks Jabatan Kebudayaan Dan Kesenian Negara Negeri Sembilan, Rasah	10192015	271682		9
+Klinik Kesihatan Batu 14, Hulu Langat	Klinik Kesihatan Jinjang, 3 Jalan Jinjang Setia, Batu	10181497	311125	5	9
+Institut Latihan Kementerian Kesihatan Malaysia Sungai Buloh	Jalan Hospital, Sungai Buloh	10158612	322069		9
+Klinik Kesihatan Ibu dan Anak Pasir Pinji	Jalan Bunga Raya, Ipoh	10108528	457530		9
+Klinik kesihatan	Jalan sungai tua, Batu Caves	10167367	324532	5	9
+Masjid Kesang	Jln Melaka, Kesang	10251023	211420	8	9
+Klinik Kesihatan Pandamaran	Jalan Sukma, Pelabuhan Klang	10141287	301408	6	9
+Institut Kesihatan Negara	26 Jalan Setia Murni U13/AG, Shah Alam	10145229	310991		9
+Pejabat Kesihatan Putrajaya	Jalan Pf11/18, Putrajaya	10166761	296194		9
+Klinik Kesihatan Senawang	2 Persiaran Sri Mawar 2, Ampangan	10198840	269182	5	9
+Petronas Jalan Kesas	306, KESAS, Petaling	10166300	306572	14	9
+Klinik Kesihatan Parit	Klinik Kesihatan Parit, Belanja	10090952	447623		9
+Klinik Kesihatan Langgar	Batu 5 1/2, Langgar	10042503	614774	5	9
+Makmal Kesihatan Awam	Jalan Persiaran Tanjung Tampoi, Johor Bahru	10370696	150970		9
+Klinik kesihatan pedu	Klinik Desa, Pedu	10068450	623411	5	9
+Klinik Kesihatan Jeram	Jalan Klang, Jeram	10131500	323342	5	9
+Klinik Kesihatan Rawang	Jalan Rawang Perdana, Taman Rawang Perdana	10159573	331522	5	9
+Klinik Kesihatan Chemor	31200, Chemor, Perak	10113682	472805	5	9
+Klinik Kesihatan Serkat	Serkat	10348592	130439	5	4
+Pusat Kesihatan UTM	Pusat Kesihatan Universiti, Skudai	10362704	155948	6	9
+Klinik Kesihatan Tengkera	Jalan Lorong Pandan 75250 melaka, Melaka	10223015	221350	5	9
+Klinik Kesihatan Bahau	Klinik Kesihatan Bahau, Rumah Rakyat Jambu Lapan	10237790	280325	5	9
+Klinik Kesihatan Rembia	KLINIK KESIHATAN REMBIA	10220821	232502	5	9
+Klinik Kesihatan Bachok	Bachok	10239957	605719	5	4
+Klinik Kesihatan Ketereh	Lot 1327, Jalan Kuala Krai-Kota Bharu, Ketereh	10225487	595767		9
+Klinik Kesihatan Cheneh	Cheneh, Kemaman, Bandi	10324326	412424	5	9
+Klinik Kesihatan Engkelili	Klinik Kesihatan Engkelili, Engkilili	11166841	113633		9
+Klinik Kesihatan Sebangan	Simunjan	11077093	155755	5	4
+Klinik Kesihatan Bintangor		11163758	216355		4
+Klinik Kesihatan Kapit	Kapit	11292568	201416	6	4
+Klinik Kesihatan Nabawan	klinik kesihatan nabawan	11644445	504993	5	9
+Klinik Kesihatan Jalan Perak	Jalan Perak, Jelutong	10031448	540276	5	9
+Klinik Kesihatan Padang Besar	Klinik Kesihatan Padang Besar, Perlis	10031553	665663	6	9
+Klinik Kesihatan Air Hitam	D/A Pejabat Kesihatan Daerah Kubang Pasu, Jerlun	10024598	624042	5	9
+Klinik Kesihatan Utc Selangor	Anggerik Mall, Shah Alam	10151977	307144	5	9
+Klinik Kesihatan BUKIT NAGA	Jalan Klinik, Seksyen 32, Bukit Naga, 40460 Shah Alam, Selangor	10151162	299727		9
+Klinik Kesihatan Bandar Kuantan	Jalan Bukit Sekilau, Kuantan	10332322	381994		9
+Jabatan Keselamatan dan Kesihatan Pekerjaan	3 Jalan 4/7, Seri Kembangan	10170480	293768		9
+Pusat Kesihatan Universiti UPM	PUSAT KESIHATAN UNIVERSITI, UNIVERSITI PUTRA MALAYSIA, Seri Kembangan	10170841	299153	6	9
+Klinik Kesihatan Seri Kembangan	Poliklinik Komuniti Seri Kembangan Jalan Muhibah 8	10171151	302773		9
+Klinik Kesihatan Lubok China	Lubok China	10207107	245406	5	4
+Klinik Pergigian Damai Kesuma	21, Jln Kesuma 3/11, Beranang	10186515	290575	6	9
+Klinik Kesihatan Ibu dan Anak	Klinik Kesihatan Ibu dan Anak Cheras Baru, Jalan 49, Kuala Lumpur	10175324	311199	5	9
+Jabatan Kebudayaan Dan Kesenian Negara	Kompleks JKKN Pahang, Lot 571, Jalan Telok Sisek, Pahang, Kuantan	10333533	381651		9
+Klinik Kesihatan Bukit Minyak	820, Jalan Persekutuan, Pusat Perniagaan Juru Jaya, Bukit Mertajam	10044875	532598	5	9
+Klinik Kesihatan Ibu & Anak	Kota	10037337	558834		4
+Klinik Kesihatan Kuala Kurau	Kuala Kurau	10043561	502560	5	4
+Klinik Kesihatan Seri Iskandar	Klinik Kesihatan seri Iskandar, Bota	10095325	436926	6	9
+Klinik Kesihatan Seri Iskandar	Klinik Kesihatan seri Iskandar, Bota	10093095	437252	6	9
+Klinik Kesihatan Padang Rengas	Jalan Taiping, Perak, Kampung Buaya	10085002	477558		9
+Klinik Kesihatan Simpang Kuala	05400 Alor Setar, Kedah	10036136	609643	5	9
+Klinik Kesihatan Jalan Putra	Alor Setar, 134 Jalan Timah 2/2	10034227	613610	6	9
+Klinik Kesihatan Guar Chempedak	Klinik Kesihatan, Sala Besar	10045961	585373	5	9
+Kolej Sains Kesihatan Bersekutu	Kementerian Kesihatan Malaysia, Jalan Hospital, Sungai Buloh	10158561	322110	11	9
+Klinik Kesihatan Taman Ehsan	Vistra, Kepong	10162290	322429	5	9
+Klinik Kesihatan Batu Gajah	Jalan Grik - Pasir Puteh, Kampung Ayer Asahan	10198267	581105		9
+Poliklinik Kesihatan Pasir Gudang	JKR 5376, Jalan Kejiranan 8/1, Pasir Gudang	10390623	146372	5	9
+Klinik Kesihatan Jalan Gereja	Jalan Gereja, Melaka	10224986	219442	5	9
+Klinik kesihatan Simpang Empat	M10, Taman Rumah Awam, Melekek	10217844	243607	5	9
+Klinik Kesihatan Ayer Hitam	Jalan Yong Peng, Ayer Hitam	10317733	192566	5	9
+Klinik Kesihatan Ulu Belitong	Jalan Cemara, Renggam	10347449	194850	5	9
+Klinik Kesihatan Parit Bakar	Jalan Temenggong Ahmad, Parit Bakar	10260892	199987	5	9
+Pejabat Kesihatan Kota Tinggi	Jalan Lombong, Kota Tinggi	10389769	174122	6	9
+Klinik Kesihatan Bukit Pasir	Jalan Muar-Labis, Bukit Pasir	10263986	209895		9
+Klinik Kesihatan Batu Mengkebang	RPT Batu Mengkabang Kuala Krai	10227554	551805		9
+Jabatan Kesihatan Negeri Kelantan	Wisma Persekutuan, Tingkat 5, Jalan Bayam, Kelantan, Kubang Kerian	10224637	612246		9
+Klinik Kesihatan Beris Panchor	Tawang	10235104	612874	5	4
+Pejabat Kesihatan Bahagian Sarikei	Tingkat 3, Wisma Persekutuan, Sarikei	11152276	212039		9
+Pejabat Kesihatan Bahagian Bintulu	Jalan Tun Ahmad Zaidi, Bintulu	11303922	317959		9
+Klinik Kesihatan Nanga Mujong	Klinik Kesihatan Nanga Mujong, Kapit	11317190	202378	5	9
+Pejabat Kesihatan Daerah Tenom	Pejabat Kesihatan Daerah Tenom, Peti Surat No.97	11594175	512324	6	9
+Pejabat Kesihatan Daerah Semporna	Sabah, Semporna	11860600	448104	6	9
+Pejabat Kesihatan Kawasan Kudat	Pejabat Kesihatan Kawasan Kudat, No.6, Beg Berkunci	11684843	690395		9
+Pejabat Kesihatan Pergigian Daerah Klang	Jalan Tengku Kelana, Klang	10144636	303762	6	9
+Klinik Kesihatan Putrajaya Presint 11	Jalan P11 J, Presint 11, 62300 Putrajaya, Wilayah Persekutuan	10167735	295283		9
+Klinik Kesihatan Bandar Baru Bangi	43650 Bandar Baru Bangi, Selangor	10177402	293533	5	9
+Fakulti Perubatan dan Sains Kesihatan, UPM	43400 UPM Serdang, Seri Kembangan	10171732	297683	11	9
+Klinik Kesihatan Taman Bandar Baru	Taman Bandar Baru, Sungai Petani	10053468	571568	5	9
+Klinik Kesihatan Merbau Pulas - KKMP	Klinik Kesihatan Merbau Pulas, Padang Meha	10063531	555367	5	9
+Pejabat Kesihatan Daerah Hulu Selangor	PKD Hulu, Kuala Kubu Baru	10165406	356504		9
+Klinik Kesihatan Taman Seri Orkid	Klinik Kesihatan Skudai Baru, \nPTD 4418,Jalan Hang Lekir 1, \nTaman	10363829	150722		9
+Klinik Kesihatan Beris Kubor Besar	Kubor Besar, Tanjong Pauh	10236485	607370		9
+Klinik Kesihatan Ibu dan Anak Tenom	Jalan Kolam, Tenom	11594399	512520		9
+Jabatan Kebudayaan dan Kesenian Negara Sabah	Kota Kinabalu, Malaysia	11607764	595703		9
+Kementerian Kesejahteraan Bandar, Perumahan dan Kerajaan Tempatan	28 Persiaran Perdana, Putrajaya	10168144	290296		9
+Klinik Pergigian Mantin (Klinik Kesihatan Mantin)	Taman Permai Jaya, Mantin	10189276	282507	6	9
+Jabatan Kesihatan Wilayah Persekutuan Kuala Lumpur	Jalan Cenderasari, Bandar Kuala Lumpur	10169057	314625		9
+Klinik Kesihatan Bandar Tun Hussein Onn	Jalan Sua Damai, Cheras	10175700	305507	5	9
+Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	11610520	594669	11	9
+Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	11610635	594303	11	9
+Kolej Sains Kesihatan Bersekutu Sultan Azlan Shah		10115150	468560	11	4
+Klinik Kesihatan Ibu Dan Anak Taman Tun Dr Ismail	Jalan Tun Mohd Fuad, Taman Tun Dr. Ismail, Kuala Lumpur	10162959	314016	5	9
+Universiti Kebangsaan Malaysia Fakulti Sains Kesihatan Kampus Kuala Lumpur	61, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur	10170074	316821	11	9
+Klinik. Kesihatan	390, KAMPUNG SEBERANG PADANG, Pengkalan Baharu	10063068	444405		9
+Klinik Kesihatan	Mantin, Tampin	10223428	248516	5	9
+Daun Kesom	1, Plaza Crystal Ville, D-G-1, Jalan Vita, Lingkaran Cyber Point Timur, Cyberjaya	10165175	291857	1	9
+Klinik Kesihatan Meru	Jalan Kenangan, Kapar	10144141	313648	5	9
+Klinik Kesihatan Pedas	71400 Pedas, Negeri Sembilan	10206183	262927	5	9
+Klinik Kesihatan Nilai	58, Jalan Besar Nilai	10179810	280290	5	9
+Klinik Kesihatan Sikamat	Jalan Kurshiah Atas, Ampangan	10195376	273572	5	9
+Klinik Kesihatan Jelebu	Kuala Klawang	10205997	295490	5	3
+Klinik Kesihatan Tronoh	Lebuhraya Ipoh - Lumut, Belanja	10099313	442335	5	9
+Klinik Kesihatan Menglembu	13 Jalan Menglembu Timur, Ipoh	10104491	455898	5	9
+Klinik Kesihatan Mahang	Mahang	10075002	532636	5	3
+Klinik Kesihatan Sauk	Chegar Galah	10092519	493146	5	3
+Klinik Kesihatan Sungkai	Jalan Pekan Lama, Sungkai	10130890	399845	5	9
+Taman Etnobotani Kesedar	Lebuhraya Kuala Lumpur - Gua Musang	10196289	483976	20	9
+Klinik Kesihatan Benta	Bandar Benta	10196072	401353	5	9
+Klinik Kesihatan Peringgit	Jalan Pantai Peringgit, 75400 Melaka, Bachang	10225434	222227	5	9
+Klinik Kesihatan Gemencheh	Jalan Gemencheh Lama	10239976	253268	5	9
+Klinik Kesihatan Temerloh	Perak	10242374	344590	5	3
+Klinik Kesihatan Semerah	Jalan Muar, Semerah	10278481	188141	6	9
+Klinik Kesihatan Chekok	Chetak	10218761	591892	5	3
+Klinik Kesihatan Mahligai	Peringat	10230104	595545	5	3
+Klinik Kesihatan Perol	Jalan Kuala Krai, Kadok	10224245	601701		9
+Klinik Kesihatan Chini	Penyur	10294548	337434	5	3
+Klinik Kesihatan Ajil	Jalan Ajil - Kuala Berang, Tanggul	10308519	508093	5	9
+Klinik Kesihatan Jerangau	felda jerangau, Dungun	10319004	490513	5	9
+Klinik Kesihatan Jerangau	felda jerangau, Dungun	10311670	492239	5	9
+Klinik Kesihatan Kabong	KLINIK KESIHATAN KABONG	11111525	181204		9
+Klinik Kesihatan Biawak	kampung biawak, Lundu	10968113	161916		9
+Klinik Kesihatan Santubong	Pegawai Kesihatan Bahagian, Bahagian Kuching, Jalan Tun Ahmad Zaidi	11031487	171832	6	9
+Klinik Kesihatan Telupid	Peti Surat 11, Telupid	11711700	565000	5	9
+Klinik Kesihatan Air Hangat	Address Jalan Padang, Matsirat, Ayer Hangat	9980319	642281	5	9
+Klinik Kesihatan Kuala Sanglang	Klinik Kesihatan Kuala Sanglang, Simpang Empat	10019594	626250	6	9
+Klinik Kesihatan Pelabuhan Klang	1 Persiaran Batu Nilam, Klang	10140833	297842	6	9
+Jabatan Psikiatri & Kesihatan Mental	Persiaran Kayangan Seksyen 7, Shah Alam	10149007	307147		9
+Klinik Kesihatan Bukit Pelandok	Bukit Pelanduk, Jimah	10176161	263723	6	9
+Klinik Kesihatan Port Dickson	1 Jalan Seremban, Port Dickson	10179132	252832	5	9
+SMK Bandar Tasik Kesuma	Jalan Kesuma 7/1 ,Bandar Tasik Kesuma, Beranang	10187473	289835	10	9
+Poliklinik UKM Kesihatan Semenyih	5-1, Jalan Eco Majestic 3A/1, Beranang	10185155	291000	5	9
+Pejabat Kesihatan Daerah Seremban	Jalan Lee Sam, Seremban	10193623	272491	6	9
+Klinik Kesihatan Sg. Aceh	Nibong Tebal	10042265	515024	5	3
+Klinik Kesihatan Ibu Anak	58, Jalan Gambut, Kuantan	10332578	380830		9
+Klinik Kesihatan Nibong Tebal	Jalan Klinik, Taman Nuri, Nibong Tebal	10047375	516361	5	9
+Klinik Kesihatan Changkat Kruing	Changkat Keruing, Pengkalan Baharu, Perak, Malaysia	10068718	437606	6	9
+Klinik Kesihatan Hutan Melintang	Jalan Hutan Melintang	10093490	387648	6	9
+Klinik Kesihatan Taman Selasih	No2668 jalan selasih 1.Taman selasih.kulim.kedah., Kulim, Keladi	10053810	537842	5	9
+Klinik Kesihatan Sungai Bayor	Rantau Panjang Larut Matang, Selama	10078197	525903	5	9
+Klinik Kesihatan Tanjung Karang	Jalan Sungai Kajang, Tanjung Karang	10117372	342120	5	9
+Klinik Kesihatan Tanjung Malim	Tanjung Malim	10152415	368870	5	3
+Klinik Kesihatan Pos Brooke	Bertam	10148951	467156	5	3
+Pejabat Kesihatan Daerah Pontian	Jln. Alsagoff, Pontian	10338563	149707		9
+Klinik Kesihatan Pekan Nenas	Pekan Nanas	10351418	152215	5	3
+Klinik Kesihatan Ulu Tiram	Jalan Kota Tinggi, Ulu Tiram	10382042	159693	5	9
+Klinik kesihatan kahang timur	Kluang	10349690	208044	5	3
+Klinik Kesihatan Bandar Tenggara	bandar tenggara, Ulu Sungai Johor	10362298	186356	5	9
+Klinik Kesihatan Sg. Mati	Sungai Mati	10256320	214681	5	3
+Klinik Kesihatan Padang Rumbia	klinik kesihatan padang rumbia, Pekan	10320248	353042	5	9
+Kuarters Kesihatan Peramu Jaya	26600, Jalan Pekan-Kuantan	10338411	354664		9
+Klinik Kesihatan Kota Bharu	Jalan Hospital, Kota Bharu	10224236	612490	5	9
+Klinik Kesihatan Air Putih	Kg Air Putih, Kemaman	10321214	427097	6	9
+Klinik Kesihatan Ketengah Jaya	Ketengah Jaya Dungun, Rasau	10331148	457150	5	9
+Pejabat Kesihatan Pergigian Limbang	KLINIK PERGIGIAN BESAR LIMBANG	11501866	476476		9
+Pejabat Kesihatan Pergigian Limbang	KLINIK PERGIGIAN BESAR LIMBANG	11500874	475488		9
+Klinik Kesihatan Jawi Jawi	Klinik Kesihatan Jawi Jawi, Kota Belud	11643866	640089	6	9
+Klinik kesihatan Nilai, Nilai Square	LOT 166 & 167, Nilai Square, Nilai	10179250	282387	6	9
+Poliklinik UKM Kesihatan, Petaling Jaya	18B Jalan 14/20, Petaling Jaya	10163560	311011	6	9
+Klinik Kesihatan Sungai Limau Dalam	Klinik Kesihatan, Sungai Daun	10038148	590117		9
+Pusat Kesihatan UTM Kuala Lumpur	Pusat Kesihatan UTM Kuala Lumpur, Jalan Sultan Yahya Petra, Setapak	10172073	317306	6	9
+KēSa House, The Unlimited Collection by Oakwood	55 Keong Saik Road, Singapore	10384154	128075	4	9
+Klinik Kesihatan Batu Berendam, Melaka	Klinik Kesihatan Batu Berendam\n	10225458	225733	6	9
+Kincir Air Kesultanan Melayu Melaka	Melaka	10224781	219381	32	3
+Pusat Pengajian Sains Kesihatan USM	Pusat Pengajian Sains Kesihatan, Kubang Kerian, Kampus Kesihatan, Lundang	10228516	610041	11	9
+Klinik Kesihatan Pulau Bum-bum	D/A29 Pejabat Kesihatan Kawasan Tawau, P/S No. 990 Semporna	11866947	446403		9
+Jabatan Kebudayaan Dan Kesenian Negara Pulau Pinang	Kompleks Pustaka Warisan Negeri, Lot. No. 2180, Jalan Lintang, George Town	10031351	541014		9
+Klinik Kesihatan Ibu dan Anak Pantai Indah	No 7, Jln 2/ 112 F, Taman Pantai Indah, Jln Pantai Dalam, Bangsar, Kuala Lumpur	10166927	309400		9
+Ibu Pejabat Jabatan Kesihatan Negeri Sembilan	Jalan Rasah, Seremban	10193974	271021		9
+Klinik Kesihatan Ibu Dan Anak Kota Damansara	58, Jalan Pekaka 8/3, Petaling Jaya	10157567	317647	5	9
+Klinik Pakar Psikiatri Dan Kesihatan Mental, Hkl	Aras 4, Specialist Clinic & Ambulatory Care Centre, Kuala Lumpur	10169911	317037		9
+Pejabat Kesihatan Daerah Kota Bharu - PKDKB	Jalan Doktor, Kota Bharu	10224005	612731		9
+Institut Latihan KKM, Kuching-Kesihatan Awam	Chan Furniture Kota Sentosa, 1 Jalan Stakan, Kuching	11032970	146149		9
+Institut Latihan Kejururawatan Kementerian Kesihatan Malaysia Sibu	Batu 5 1/2, C.D.T 118, 96009, Jalan Ulu Oya, Sibu	11188960	229688	10	9
+MFlex Klinik Methadone Klinik Kesihatan Taman Medan	Petaling Jaya	10163449	307916	5	3
+Klinik Kesihatan Ibu Dan Anak Bandar Tun Razak	Blok 92, Flat Sri Kota, Kuala Lumpur	10171339	308884	5	9
+Klinik Kesihatan Tawau, Jalan Chong Thien Vun.	JALAN CHONG THIEN VUN, Tawau	11790294	426002	5	9
+Jabatan Kebudayaan Dan Kesenian Negara Wilayah Persekutuan Kuala Lumpur	Kompleks Jkkn Wilayah Persekutuan Kuala Lumpur, Jalan Tun H.S Lee, Bandar Kuala Lumpur	10169566	314082		9
+Bahagian Pencegahan Jenayah Dan Keselamatan Komuniti IPD Ampang Jaya	3 Jalan Manis 3, Kuala Lumpur	10175648	314673	22	9
+Asrama Pelatih Kolej Sains Kesihatan Bersekutu Sungai Buloh	Asrama pelatih kskb sg.buloh, Sungai Buloh	10159191	321934	11	9
+Klinik Kesihatan Setapak Taman Sri Rampai Kuala Lumpur	Kumon, 40 Jalan Rampai Niaga 4, Setapak	10173154	319522	5	9
+Petron Kesas Eastbound	Lebuhraya Kesas Arah Timur, Subang Jaya	10156202	304928	14	9
+KESM Industries Berhad	4, Jalan SS 8/4, Petaling Jaya	10161156	308690		9
+Klinik Kesihatan Seremban	Persiaran S2 D8, Seremban 2, Rasah	10191597	268455	5	9
+Klinik Kesihatan Lunas	Jalan Ara Kuda, Lunas	10053036	543028	6	9
+Klinik Kesihatan Sekinchan	Jalan Pekan, Sekinchan	10110290	350790	5	9
+Klinik Kesihatan Karak	Sabai	10203025	341852	5	3
+Klinik Kesihatan Penerok	Jalan Kukup, Pontian Pontian, Kampung Penerok, Ayer Masin	10344197	137937	6	9
+Klinik Kesihatan Jeli	Klinik Kesihatan Jeli, Jalan Grik - Pasir Puteh	10184368	570097	5	9
+Klinik Kesihatan Dong	Ulu Dong	10189496	390105	5	9
+Klinik Kesihatan Selandar	Jalan Selandar	10237280	238813	5	9
+Klinik Kesihatan Kemendor	77000, Kemendor, Kesang	10240651	235232	5	9
+Klinik Kesihatan Sanggang		10242358	352857	6	3
+Klinik Kesihatan Chemomoi	Triang, Pelangai	10224684	326465	5	9
+Klinik Kesihatan Payamas	Jalan Payamas, Tangkak	10254568	227502	5	9
+Klinik Kesihatan Berek	Kampung Berek, Banggu	10230185	605191	5	9
+Klinik Kesihatan Balai	Perupok	10237296	610606	5	3
+Klinik Kesihatan Chanis	Felda Keratong 7, Kampong Bukit Serok	10298616	285706	5	9
+Klinik Kesihatan Bunohan	Jal Besar	10211644	618268		3
+Klinik Kesihatan Chendering	Pengadang Buluh	10315631	526289	5	3
+Klinik Kesihatan Siburan	Siburan	11040455	136069	6	3
+Klinik Kesihatan Asajaya		11060404	154471	5	3
+Klinik Kesihatan Chemanong	Klinik Kesihatan Chemanong, Song	11255111	201069	5	9
+Klinik Kesihatan Sebauh	Bintulu	11327026	311002	5	3
+Klinik Kesihatan Weston	Beaufort	11560245	521460		3
+Klinik Kesihatan Tenghilan	Jalan Tuaran-tenghilan, Tamparuli	11633596	625572	5	9
+Klinik Kesihatan Kundasang	Ranau	11657835	599038	5	3
+Pejabat Kesihatan Daerah Kangar	Pejabat kesihatan, Kangar	10019087	644363		9
+Pusat Kesihatan Pulau Indah	Kg Telok Nipah, Pelabuhan Klang	10132504	293777	5	9
+Klinik Kesihatan Rantau Panjang	Kapar	10141138	306899		3
+Klinik Kesihatan Kg Bandar	Bandar	10144454	285154	5	3
+Klinik Kesihatan Sg. Pelek	Sepang	10171873	264472		3
+Klinik Kesihatan Permatang Batu	Jalan Permatang Batu, Bukit Mertajam	10042913	536427	5	9
+Klinik Kesihatan Kampung Pandan	JALAN BELANGKAS, Bandar Kuala Lumpur	10173237	314423		9
+Klinik Kesihatan Chenderong Balai	Labu Kubong	10110299	413256	5	3
+Klinik Kesihatan Bota Kiri	Bota Kiri	10087167	435659	5	9
+Poliklinik Kesihatan Sungai Sumun	Jalan Bagan Datoh, Bagan Datuk	10085432	389031		9
+Klinik Kesihatan Tanjung Tualang	Jalan Klinik, Tanjong Tualang	10105383	432621	5	9
+Klinik Kesihatan Serdang, Kedah	jalan pecah batu, Serdang	10061574	521213	5	9
+Klinik Kesihatan Padang Serai	Klinik Pergigian Padang Serai, 09400 Padang Serai, Kedah	10055375	551033		9
+Klinik Kesihatan Kuala Ketil	Tawar	10065308	560503		3
+Klinik Kesihatan Pengkalan Hulu	Pengkalan Hulu	10099883	570508	5	3
+Klinik Kesihatan Gombak Setia	Jalan Kenangan Utama, Taman Kenangan, Setapak	10171395	321566	5	9
+Klinik Kesihatan Malim Nawar	Jalan Malim Nawar, Kampar	10112218	435783		9
+Klinik Kesihatan Felda Mempaga	Bentong	10196049	353669	5	3
+Klinik Kesihatan Kuala Betis	Jalan Kuala Betis, Bertam	10180961	490351	5	9
+Klinik Kesihatan Ayer Baloi	Ayer Baloi	10333139	159271		3
+Klinik Kesihatan Taman Universiti	Jalan Kebudayaan 28, Skudai	10362560	153701		9
+Klinik Kesihatan Sultan Ismail	Jalan Persiaran Mutiara Emas Utama, Taman Mount Austin, Johor Bahru	10376852	154987	5	9
+Klinik Kesihatan Bukit Rambai	Jalan Bukit Rambai	10218003	225480		9
+Klinik Kesihatan Bandar Mas	92, Sungai Mas New Village, Tanjung Surat	10415408	161185	11	9
+Klinik Kesihatan Padang Sebang	Klinik Kesihatan Padang Sebang, Padang Serbang	10224918	242606	5	9
+Klinik Kesihatan Kuala Pilah	Jalan Macpherson, Kuala Pilah	10224888	273715	5	9
+Klinik Kesihatan Padang Luas	Triang	10246165	329562	5	3
+Klinik Kesihatan Pekan Awah	Bukit Segumpal	10253133	349317	5	3
+Pejabat Kesihatan Batu Pahat	Jalan Mohamad Khalid, Batu Pahat	10293063	185200	32	9
+Klinik Kesihatan Bukit Gambir	Grisek	10265511	221287	6	3
+Klinik Kesihatan Kok Lanas	Ketereh	10224443	592117	5	3
+Klinik Kesihatan Kok Lanas	Ketereh	10224451	591650	5	3
+Klinik Kesihatan Kuala Rompin	Hospital Kuala Rompin Kuala Rompin Pahang	10348058	280132	7	9
+Klinik Kesihatan dan Pergigian Jerantut	Kampung Sungai Jan, Jerantut	10236223	393527	5	9
+Klinik Kesihatan Chiku 3	bandar chiku 3	10227525	500650	6	9
+Klinik Kesihatan Buloh Kasap	Segamat	10277033	254482	5	3
+Klinik Kesihatan Kuala Telemong	Pekan Kuala Telemong, Kuala Telemung, Terengganu, Malaysia	10303217	522099	5	9
+Klinik Kesihatan Pengkalan Berangan	T2, Kampung Pengkalan Berangan	10313915	510972	6	9
+Klinik Kesihatan Kampung Raja	84, Kampung Raja	10256462	579681	5	9
+Jabatan Kesihatan Negeri Terengganu	Tingkat 5, Wisma Persekutuan, Jalan Sultan Ismail, Kuala Terengganu	10314260	532842		9
+Klinik Kesihatan Tanjung Sedili	Tanjung Sedili, Sedili Besar	10410877	192559	5	9
+Klinik Kesihatan Kota Samarahan	Kota Samarahan	11049247	145776	5	3
+Klinik Kesihatan Lubok Antu	Jalan Arundell, Lubok Antu	11183624	104176	5	9
+Klinik Kesihatan Long Lama	Marudi	11439109	377094	5	3

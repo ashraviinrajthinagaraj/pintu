@@ -1,0 +1,401 @@
+#3_61_73 3_64_73 3_54_76 3_55_75 3_61_75 3_59_78 3_65_79 3_69_79 3_86_76 3_56_73 3_63_73 3_69_73 3_54_75 3_55_76 3_55_78 3_57_82 3_55_82 3_56_82 3_58_82 3_63_75 3_60_79 3_61_79 3_65_76 3_70_73 3_63_81 3_59_81 3_60_81 3_65_82 3_73_80 3_74_74 3_64_83 3_77_74 3_81_74 3_82_75 3_84_74 3_53_81 3_53_83 3_59_72 3_58_73 3_67_72 3_64_72 3_53_79 3_54_80 3_55_81 3_58_75 3_64_75 3_68_75 3_69_75 3_70_77 3_58_80 3_58_81 3_72_73 3_80_75 3_78_80 3_86_79 3_88_79 3_86_81 3_60_72 3_54_74 3_57_80 3_69_77 3_70_74 3_72_74 3_64_82 3_76_81 3_54_81 3_55_80 3_62_77 3_72_82 3_82_74 3_53_77 3_53_78 3_54_77 3_56_75 3_57_81 3_55_83 3_65_75 3_58_79 3_61_77 3_66_74 3_71_74 3_59_80 3_65_80 3_69_81 3_73_75 3_74_76 3_79_78 3_79_82 3_74_82 3_80_80 3_81_82 3_82_79 3_82_82 3_52_76 3_57_73 3_59_73 3_65_73 3_71_77 3_62_81 3_63_82 3_71_83 3_73_81 3_78_82 3_84_76 3_66_73 3_56_79 3_54_82 3_54_83 3_75_74 3_56_76 3_78_77 3_62_73 3_57_76 3_74_79 3_56_80 3_56_74 3_76_76 3_83_82 3_88_75 3_68_78 3_67_82 3_75_82 3_58_78 3_53_76 3_62_76 3_61_74 3_77_75 3_52_79 3_53_80 3_54_78 3_55_74 3_55_77 3_63_74 3_58_77 3_59_76 3_63_76 3_64_79 3_60_76 3_66_78 3_59_82 3_61_81 3_60_82 3_62_82 3_70_82 3_72_72 3_74_73 3_72_80 3_73_82 3_70_81 3_76_75 3_78_75 3_81_75 3_79_76 3_69_82 3_80_77 3_75_81 3_82_77 3_83_75 3_84_75 3_86_78 3_87_75 3_85_82 3_67_81 3_55_79 3_52_80 3_60_75 3_54_79 3_53_82 3_68_76 3_73_72 3_70_84 3_67_75 3_60_73 3_65_72 3_68_72 3_68_73 3_71_73 3_56_77 3_57_77 3_57_75 3_56_78 3_57_79 3_78_74 3_79_81 3_58_74 3_59_75 3_60_74 3_59_74 3_58_76 3_59_77 3_63_77 3_64_76 3_64_77 3_60_77 3_69_74 3_65_77 3_66_76 3_69_76 3_68_77 3_67_77 3_67_78 3_70_79 3_67_79 3_66_79 3_60_80 3_68_81 3_71_81 3_64_81 3_71_80 3_72_75 3_73_74 3_77_81 3_87_79 3_73_79 3_74_77 3_68_83 3_75_76 3_77_73 3_78_76 3_77_76 3_78_73 3_79_74 3_80_74 3_78_79 3_67_83 3_69_83 3_82_76 3_79_80 3_80_81 3_76_80 3_83_77 3_84_79 3_85_78 3_85_77 3_88_78 3_87_77 3_88_76
+Teleteknik	Kızılsaray Yener Ulusoy Bulv Kalaycı Apt. No:22/J, Yener Ulusoy Blv., Muratpaşa	3069835	3689181	33	9
+Türk Telekom	Cumhuriyet Cd. No:14, Muratpaşa	3070620	3688713		9
+Türk Telekom	Şevket Tokuş Cd. No:10/C, Alanya	3200471	3654745		9
+Türk Telekom	Kazım Dirik Cd. No:44, Torbalı	2736162	3815275		9
+Türk Telekom	İnönü Cd. No:167/D, Karabağlar	2712033	3840526		9
+Türk Telekom	Adnan Menderes Blv. No:4/B, Efeler	2784355	3784722		9
+Türk Telekom	Iyaşpark Shopping Center, Ertokuş Cd. No:3, Isparta	3054422	3778131		9
+Türk Telekom	Cumhuriyet Cd. No:17/A, Kütahya	2998328	3941870		9
+Türk Telekom	Tunalı Hilmi Cd. No:111, Çankaya	3286050	3990441		9
+Türk Telekom	Medrese Mah. Meydanyeri Cad. No:23/A, Yozgat	3480762	3982177		9
+Türk Telekom	Giresun Cd. No:13, Keçiören	3284016	3997209		9
+Türk Telekom	Cumhuriyet Caddesi 108/B Bahçıvan Mahallesi, İpekyolu	4339377	3849907		9
+Telefon Hastanesi	Adakale Sk. No:32, Çankaya	3285892	3992204	33	9
+ÖZGEM Telekom	Dolaplıdere Caddesi 28B, Muratpaşa	3069837	3689299		9
+BİRcell Telekom	Fevzi Çakmak Caddesi 7, Osmangazi	2906097	4018641	33	9
+Tella Kebap	Bahçeşehir 1. Kısım Mah. Doğa Parkı Cad. E Blok. No: 13/15ED, Başakşehir	2869443	4106541	1	9
+Türk Telekom Müdürlüğü	715. Sk. No:4/A, Aksaray	3402874	3837239		4
+Türk Telekom Müdürlüğü	Mukaddime Sokağı No:4, Pendik	2922808	4088130		9
+Türk Telekom Müdürlüğü	Şht. Mesut Birinci Cd. No:109, Canik	3635234	4126460		9
+Antalya Telefon Tamiri	78. Sokak 20D, Muratpaşa	3069903	3689260	33	9
+Yenisehir Turk Telekom	Bağlar Caddesi 212, Çankaya	3287331	3990114		9
+Tella Kebap, Esenkent	Aşık Veysel Mh, Opet Yanı, Cemalpaşa Cad. No:5 A D:163, Esenyurt	2867245	4105537	1	9
+Tellioğlu Spor Tesisi	Karlıbayır Mh. Muhtarlığı, Arnavutköy	2870940	4118288	24	9
+Telve Cafe&Bistro	3102. Sk. NO:47, Isparta	3054547	3778896	2	4
+Teleferik Aile Çay Bahçesi	Sakarya Cd. No:135/1, Balçova	2704357	3838739	2	9
+Çelik Halat Ve Tel Sanayii A.Ş	Şehitler Caddesi 2, Kartepe	3004320	4075125		9
+Turk Telekom Il Mudurlugu	Orhan Gazi Caddesi 136, Tokat	3654573	4033812		9
+AK İletişim Turkcell Telekom	Ruspazarı Durak yanı, Atatürk Blv. 458 / 1, Altınordu	3791308	4097589	33	9
+Mustafa Patar Tel Kadayıf	Fatih Cd. No:21/B, Giresun	3838385	4091664	33	9
+Erzurum Türk Telekom Binası	Cumhuriyet Cad, Yakutiye	4126754	3990536		9
+Türk Telekom Bursa Bölge Müdürlüğü	İstanbul Caddesi 6, Osmangazi	2906172	4019851		9
+Türk Telekom Prime Espressolab Roastery	General Ali Rıza Gürcan Cd. No: 2, Güngören	2889873	4101063	2	9
+Turk Telekom Adana Bolge Mudurlugu	64019. Sokak, Seyhan	3532014	3700248		9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Telezzüz	Koç Group Sports Club, Kuşbakışı Cd. No:16, Üsküdar	2904223	4102741	1	9
+Telefix	Şair Eşref Blv. No:24, Konak	2713956	3842598		9
+Televizyonkartı	Cumhuriyet Mahallesi Karlıdere Caddesi, Kocasinan Sk. No:5/b, Üsküdar	2907973	4100851	33	9
+Türk Telekom	Z02 TEPE MAH. ULUSAL EGEMENLİK CAD. RODOSLU KEMAL İŞ MERKEZİ, MUĞLA	2827095	3685603	33	9
+Türk Telekom	Alaaddin Keykubat Blv No:6, Alanya	3186430	3659105		9
+Türk Telekom	Şevket Tokuş Cd. No:61/C, Alanya	3199548	3654719		9
+Türk Telekom	1. Cd. No:120, Yenişehir	3458799	3678568		4
+Türk Telekom	Cengiz Topel Cd. No:4 D:C, Tarsus	3489225	3691651		9
+Türk Telekom	Menderes Cd. No:4, Buca	2717338	3838816		9
+Türk Telekom	Eski İzmir Cd. No:190, Karabağlar	2712555	3839201		9
+Türk Telekom	B ESENLİK MAH. ORDU CAD. YEŞİLYURT, İZMİR	2711353	3839704	33	9
+Türk Telekom	ALTINDAĞ, Kemalpaşa Cd. No: 74 No: A, Bornova	2719750	3842577	33	9
+Türk Telekom	A RAFETPAŞA MAH. ABDİ İPEKÇİ CAD, İZMİR	2720212	3843753	33	9
+Türk Telekom	Eşrefpaşa Cd. No: 341 D:A, Konak	2712843	3840729	33	9
+Türk Telekom	İstasyon Cd. No:70, Söke	2740687	3775292	33	9
+Türk Telekom	Atatürk Blv. No:137/A, Turgutlu	2770821	3849968		9
+Türk Telekom	A NİHAT DANIŞMAN MAH. ATATÜRK CAD, MANİSA	2760612	3918294	33	9
+Türk Telekom	UNKNOWN BARIŞ MAH. SAKARYA CAD. MİGROS AVM, İSTANBUL	2865702	4100669	33	9
+Turk Telekom	Salih Omurtak Caddesi 11, Çorlu	2783426	4115030		9
+Türk Telekom	Fevzi Çakmak Cd. No:22, Silivri	2824996	4107521		9
+Türk Telekom	X AKŞEMSETTİN MAH. AKDENİZ CADDESİ, İSTANBUL	2894568	4101871	33	9
+Türk Telekom	1 MİMAR SİNAN MAH. TAVUKÇUBAKKAL SOKAK TÜRK TELEKOM, İSTANBUL	2901751	4102195	33	9
+Türk Telekom	Antalya Cd No:21/A, Beyşehir	3172633	3767880		9
+Türk Telekom	A YENİ MAH. İSMET İNÖNÜ CADDESİ, BİLECİK	3004139	3990577	33	9
+Türk Telekom	14 ESKİ BAĞLAR MAH. ÜNİVERSİTE CAD, ESKİŞEHİR	3051112	3978379	33	9
+Türk Telekom	Osmanlı Cd. No:3, Selçuklu	3252320	3801041		9
+Türk Telekom	1 SAKARYA MAH. TURHAN CEMAL BERİKER BULVARI, ADANA	3530436	3699333	33	9
+Türk Telekom	X SARIÇAM MAH. GİRNE BULVARSİ, ADANA	3534504	3698897	33	9
+Türk Telekom	C ATAKENT MAH. ŞEHİT MURAT ÜÇÖZ CAD, ANKARA	3261218	3995175	33	9
+Türk Telekom	Ceyhun Atuf Kansu Cd. No:25/B, Çankaya	3281644	3990386		9
+Türk Telekom	111 GAZİ MAH.MEVLANA BLV. KONYA DEVLET YOLU ANKAMALL AVM, ANKARA	3283138	3995234	33	9
+Türk Telekom	Kızılay Mah. Atatürk Blv, AVM No:96, Çankaya	3285371	3992147		9
+Türk Telekom	X KARAÇAYIR MAH. AYDIN SOKAK, BOLU	3160685	4073072	33	9
+Türk Telekom	UNKNOWN ÖMERAĞA MAH. CUMHURİYET CAD, KOCAELİ	2992910	4076343	33	9
+Türk Telekom	C TIĞCILAR MAH. ATATÜRK BLV, SAKARYA	3040224	4077598	33	9
+Türk Telekom	A BAYIR MAH. KEMAL GÜNEŞ CAD, KARABÜK	3261621	4119608	33	9
+Türk Telekom	TOKAT	3655188	4031926	33	4
+Türk Telekom	76 YAPRAK MAH. İSTASYON CAD. FORUM AVM, GAZİANTEP	3738054	3706928	33	9
+Türk Telekom	155. Cd. No:4/B, Bartın	3233746	4163057		4
+Türk Telekom	X SELHATTİN EYYUBİ MAH. RECEP TAYİP ERDOĞAN BUL, ŞANLIURFA	3880046	3716695	33	9
+Türk Telekom	A YENİ MAH. ATATÜRK BLV. DÜNDARLAR SİT, MARDİN	4058478	3719180	33	9
+Türk Telekom	A KÜLTÜR MAH. TURGUT ÖZAL BLV. KALKAN APT. A BLOK, BATMAN	4113012	3789706	33	9
+Türk Telekom	UNKNOWN ŞAH MAH. ORHAN DOĞAN CAD, ŞIRNAK	4218877	3732799	33	9
+Cosgun Telekom	Ahmet Aliağa Bulvarı No:43/B, Kumluca	3028517	3636374	33	9
+Tela Butik	1452. Sk. 7/A, Muratpaşa	3072148	3686936	33	4
+rüzgar telekom	İsmet İnönü Cd. No:62, Bandırma	2797049	4035338	33	9
+Telve Cafe	Mimar Sinan mahallesi 119.sokak Kürkçüoğlu apt, No;44/A, Haliliye	3879202	3716176	2	9
+Telis Cafe	Büyük Kuleli Sk. No:42, Fatih	2893227	4099929	2	9
+Mestel Telekom	ANTALYA DÖŞEMEALTI YENİKÖY MAH	3060098	3702573		9
+Telli Baba	Karakütük Cd, Sarıyer	2907136	4117514	9	9
+YILTEL Telekom	Sıla Cd. No:1 D:G, Karatay	3254086	3792246	33	9
+Telephone & Coffee	Müjde Sk. No:23, Uşak	2940040	3867505	2	9
+Tel Dolap	63010. Sk. Sümer Towers Sit No:2/2c, Seyhan	3532978	3700019	17	9
+Telwe Bar	İnkılap Sk. No:6 D:C, Çankaya	3285582	3992246		9
+Hancı Telekom	İzzet Baysal Cd. No:15/27, Bolu	3160118	4073053	33	9
+Telefoncu Ali	PTT Cd, Bolu	3160689	4073115	33	9
+Telveli Kahvecisi	Bağdat Cd. No:4, Sivas	3703259	3973726	2	9
+Kesenekler Telekomünikasyon	Merkez CUMHURIYET CD, Molla Sk. BEKIRBEY PASAJI No:22 NO:47/B, Merzifon	3546286	4087310		9
+Türk Telekom Müdürlüğü	205. Sk. No:2, Marmaris	2824879	3684542		4
+Türk Telekom Müdürlüğü	16. Cadde No:2/B, Yenişehir	3460045	3678524		9
+Türk Telekom Müdürlüğü	273/4. Sk. Mansuroğlu Mh. Muhtarlığı No:4, Bayraklı	2719166	3845678		9
+Türk Telekom Müdürlüğü	Adalar Sk. No:3, Güngören	2887193	4100775		9
+Türk Telekom Müdürlüğü	Acıbadem Cd. No:150, Üsküdar	2904862	4100703		9
+Türk Telekom Müdürlüğü	Tarabya Bayırı Cd. No:5, Sarıyer	2905345	4113781		9
+Türk Telekom Müdürlüğü	İki Eylül Cd. No:70, Odunpazarı	3051968	3977051		9
+Türk Telekom Müdürlüğü	Belediye Cd. No:11, İnegöl	2950987	4007877		9
+Türk Telekom Müdürlüğü	Küçüksu Cd. No:56, Ümraniye	2910745	4103026		9
+Türk Telekom Müdürlüğü	Cephane Sk. No:3, İlkadım	3633312	4129276		9
+Türk Telekom Müdürlüğü	Malatya Cd. No:118, Elazığ	3916246	3865993		9
+Turkcell Tüzün telekom	Atatürk Blv. No:241/B, Konyaaltı	3061877	3685355		9
+TÜRK TELEKOM GÜLLÜK	Deniz Mahallesi Anafartalar Cad. No:7 Muratpaşa	3069702	3688677	13	9
+Lefke Bilgisayar ve Telefon	Mustafa Kazançişhanıaltı, Uray Cd. 31/B, Akdeniz	3463081	3679861	33	9
+Penguen Bilgisayar & Telekom	Çakmak Caddesi 15, Akdeniz	3463228	3680265	33	9
+Teleferik Unlu Mamulleri	Demirci Efe Sk. 89/A, Balçova	2705177	3838764	33	9
+Karşıyaka Telekom Müdürlüğü	Cevdet Bilsay Caddesi 88, Karşıyaka	2711969	3846618	23	9
+Karabaglar Telekom Mudurlurlugu	4158. Sokak 1B, Karabağlar	2713433	3837231		9
+Buyukcekmece Telekom Mudurlugu	Büyük Şehir Caddesi, Beylikdüzü	2864813	4101171		9
+Tella Kebap, Beylikdüzü	Cumhuriyet Mah. Aytekin Kotil Sok, Bizim Çarşı No: 2, Beylikdüzü	2864190	4101016	1	9
+TÜRK TELEKOM BAĞCILAR	Güneşli Merkez Mah. Kirazlı Cad. No:15	2883097	4103216	13	9
+Tellioğlu Copy Center	Mahallesi, Hacı Rıza Sk No:1/A, Eyüpsultan	2889005	4117905		9
+Telve Cafe Bulvar	Atatürk Blv. No:171/B, Odunpazarı	3050405	3976443	2	9
+Tellioğlu Gıda Mamülleri	Anayurt Caddesi 8, Talas	3556089	3870652	33	9
+Türk Telekom Küçükbakkalköy	Aydın Sokak 25, Ataşehir	2911661	4097247		9
+Türk Telekom Ortaokulu	Alparslan Türkeş Bulvarı 23A, Onikişubat	3688936	3758540	10	9
+Tellioğlu Yapı Market	Terme	3698952	4121045	33	4
+Telvin Sanat Akademi	Tuzcular Cd. No:25 D:1, Sinop	3514703	4202496	10	9
+Sinop Türk Telekom	Yeni Mh Atatürk Cad No:33 Merkez/SİNOP	3515178	4202480	13	9
+Telsan İletişim Ltd.Şti.	Sanayi Çarşısı Cd. No: 52, Ortahisar	3975114	4099902		9
+Tellioğlu Değirmen Cafe & Restaurant	Bursa Yolu 17. KM, Karesi	2800059	3975046	1	9
+Ozyurt CEP Telefonu Hastanesi	Eski Edirne Asf. No:543/C, Sultangazi	2886300	4109741	33	9
+Türk Telekom Göztepe Ofisi	Çimenzar Sokak 25, Kadıköy	2906468	4098212		9
+Radyo ve Televizyon Üst Kurulu	1597. Cadde 13, Çankaya	3275555	3988460		9
+Türk Telekom Sibel İletişim	Saimbeyli Cd. No:79/A, Kozan	3581855	3745130	33	9
+Telif Hakları Genel Müdürlüğü	1290. Sokak 4, Çankaya	3282133	3989439		9
+Turk Telekom Anadolu Lisesi	Işıklar Sk. No:3, Sultanbeyli	2928299	4098444	10	9
+Teleferik Çamlık Koşu Parkuru	Yıldırım	2908438	4017155	20	4
+Turk Telekom A.S. Genel Mudurlugu	Turgut Özal 2. Bulvar 6, Altındağ	3286768	3995814		9
+Yenimahalle Türk Telekom Müdürlüğü	401. Cadde, Yenimahalle	3278705	3996910		9
+KDZ. Ereğli Telekom Müdürlüğü	Filtepe Sokak 11, Ereğli	3142731	4127457		9
+Trabzon Akcaabat Telekom Mudurlugu	Söğütlü Caddesi 6A, Akçaabat	3960025	4101144		9
+Antalya Anadolu Telekom İ.Cem Görmez	470. Sokak 8B, Muratpaşa	3070314	3689412		9
+Telefon Kulübesi Design by Apple Recep	Kumludere Caddesi, Şehzadeler	2742317	3861462		9
+Balıkesir Turk Telekom Il Mudurlugu	Atalar caddesi, Altıeylül	2788161	3964631		9
+Bursa-Uluyol Cep Telefoncular Carsisi	Kıbrıs Şehitleri Cd. No:48, Osmangazi	2906474	4019506		9
+Ustun Kazan Plastik Tel Orme	Başakşehir	2879850	4106801		4
+Turk Telekom Gayrettepe Genel Mudurluk	Yıldız Posta Caddesi 40, Beşiktaş	2900860	4106499		9
+Ata İletişim Türk Telekom Mağazası	90465. Sokak 3, Ereğli	3404982	3750726	33	9
+Türk Telekom Diyarbakır Bölge Müdürlüğü	Yenişehir	4023007	3791323		4
+Turk Telekom Il Mudurlugu Ordu	297. Sokak 1, Altınordu	3789789	4097978		9
+Muş Türk Telekom İlkokulu / Ortaokulu	Hürriyet mahallesi hükümet caddesi, Muş	4148912	3873415	10	9
+Siirt Turk Telekom Fen Lisesi	Şeyh Musa Cd. TÜRK TELEKOM FEN LİSESİ BLOK NO 18/1 İÇ KAPI NO 3, Siirt	4193312	3791636	10	9
+Eriş bilgisayar & Telefon & Güvenlik Kamerası Sistemleri	238. Sokak 18A, Karabağlar	2710673	3840029		9
+Telsa İletişim Ticaret ve Sanayi Limited Şirketi	D100 karayolu Cumhuriyet mh İstanbul Qutlet Park İş merkezi Kat 4, Büyükçekmece	2863169	4101812	33	9
+Başak Tel Kadayıf Beyrancı Kadir Usta	Söğütlü Çeşme Caddesi & Mahmut Baba Sokak 15/A, Kadıköy	2903397	4099153	33	9
+Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Fırat, Şanlıurfa Blv. No:3, Yenişehir	4020380	3793577	10	9
+Demirhan Tel Çit Sistemleri / Spor Sahaları	Balkaya Sokak 3, Çayırova	2940484	4085799	24	9
+Türk Telekom - Nevzat Başaran-Cengiz Başaran Adı Ort	Cumhuriyet Meydanı 12, Karacabey	2835871	4021603		9
+Konya Turkish Telecom Erol Güngör Lisesi Sosyal Bilgiler	Alaaddin Kap Cd. No:114, Karatay	3252806	3786633	10	9
+Tuğra GSM Center - Cep Telefonu ALIM&SATIM TEKNİK SERVİS	Hürriyet Cd. No:19 D:1, Küçükçekmece	2878126	4098710	33	9
+Mosaic Lamp Manufacturer Karlık Turistik Telkari Mozaik Lamba Imalat Toptan	Aslantepe Sokak 18A, Bayrampaşa	2889929	4104123	21	9
+Telateks	Çeşme Caddesi 14, Tuzla	2935703	4089192	33	9
+Türk Telekom	Kurtuluş Caddesi 42, Keşan	2663008	4085862		9
+Türk Telekom	UNKNOWN MİTHAT PAŞA MAH. SARAÇLAR CAD, EDİRNE	2655299	4167575	33	9
+Türk Telekom	Bahçe Sk. No:1, Kaş	2964011	3620022		9
+Türk Telekom	X CUMHURİYET MAH. 502 (CMH) SOKAK TÜRK TELEKOM, MUĞLA	2911465	3662309	33	9
+Türk Telekom	A SARAY MAH. MENDERES CAD, MERSİN	3392593	3637743	33	9
+Türk Telekom	Menderes Blv, Alanya	3209704	3648888	33	9
+Türk Telekom	C MENDERES MH. GMK BULVARI NO: 731/C MEZİTLİ / MERSİN	3452630	3674617	33	9
+Türk Telekom	A EĞİTİM MAH. ATA CAD, İZMİR	2705814	3839140	33	9
+Türk Telekom	Burhaniye Myd. No:14	2697991	3950276		9
+Türk Telekom	X İstiklal Mh Kurtuluş Cad, ÇANAKKALE	2724235	4022742	33	9
+Türk Telekom	Hükümet Cd. No:70, Süleymanpaşa	2751091	4097803		9
+Türk Telekom	2 ALTUNİZADE MAH. MAHİR İZ CAD. CAPİTOL AVM KAT:2 NO:102, İSTANBUL	2903897	4102100	33	9
+Türk Telekom	21. Caddesi 11/A Şelale Mahallesi, Kepez	3072782	3696677		9
+Türk Telekom	A TOPRAKLIK MAH. GAZİ MUSTAFA KEMAL BULV. SARIKAYA İŞ MERKEZİ, DENİZLİ	2908635	3778366	33	9
+Türk Telekom	A İHSANİYE MAH. ALAADDİN BLV, KONYA	3249028	3787333	33	9
+Türk Telekom	İstasyon Cad. No:27, Etimesgut	3266329	3994864		9
+Türk Telekom	Rasim Erel Cd. No:2, Ereğli	3404868	3751228	33	9
+Türk Telekom	Ayhan Şahenk Blv. No:8/A, Niğde	3467738	3797078		9
+Türk Telekom	Çukurova Cd No:211/B, Yüreğir	3536639	3698083		9
+Türk Telekom	Vatan Cd. No:17, Sincan	3258112	3996333		9
+Türk Telekom	Z01 FSM BLV. ACITY AVM İSTANBUL YOLU, ANKARA	3276151	3994646	33	9
+Türk Telekom	A GEVHER NESİBE MAH. İSTASYON CAD, KAYSERİ	3548623	3872437	33	9
+Türk Telekom	X HACI BAYRAM MAH. ALSANCAK SOKAK, ANKARA	3285671	3994114	33	9
+Türk Telekom	B ZAFER MAH. ŞEHİT CÜNEYT YILDIZ CAD. B BLOK APT, BURSA	2918843	4021868	33	9
+Türk Telekom	İstasyon Cd. No:48 D:F, Tuzla	2930446	4081768		9
+Türk Telekom	Denız Caddesı No:34/B, Pendik	2926000	4087655	33	9
+Türk Telekom	AVM, İçerenköy Mah. Çayır Cad, İçrenköy Carrefour No:1, Kadıköy	2909941	4097921		9
+Türk Telekom	Alemdağ Cd No:16/A, Ümraniye	2908522	4102450		9
+Türk Telekom	B NUMUNE EVLER MAH. ÇAYLI CAD, HATAY	3622614	3683693	33	9
+Türk Telekom	15 Temmuz Mah. 148070. Sok. No:3, D:1, Şehitkamil	3732928	3705650		9
+Türk Telekom	Diclekent Blv. No:104/B, Kayapınar	4017521	3795022		9
+Türk Telekom	X HASANBEY MAH. CUMHURİYET CADDESİ, GÜMÜŞHANE	3947722	4045961	33	9
+Türk Telekom	Cumhuriyet Cd. No:144, Ağrı	4305315	3972195		9
+Türk Telekom	F CUMHURİYET MAH. AVUKAT İBRAHİM BOZYEL CAD, IĞDIR	4404393	3992066	33	9
+Türk Telekom	X YUSUF PAŞA MAH. ATATÜRK CAD, KARS	4309378	4060793	33	9
+Merkez Telekom	Merkez Mh, Kumluca	3028603	3636705	33	9
+Alcom Telefon	Azaklar Sk. No:4/B, Alanya	3199980	3654787		9
+Tela Concept	Şelale Cd. No:6, Manavgat	3144533	3678727	33	9
+Telvecem Cafe	Talatpaşa Blv NO:80, Konak	2714616	3843610	2	9
+Teleperformance Balıkesir	10.Cd No:9/A, Altıeylül	2784410	3958799		4
+Telli Guitars	Kırmızı Şebboy Sokak 10, Bakırköy	2887693	4097749		9
+Telli Guitars	Kırmızı Şebboy Sokak 10, Bakırköy	2887076	4098130		9
+ErDaL TeLeKoM	Ulu Mah Kıbrıs Şehitleri Cd, Altın Han No:48, Osmangazi	2906446	4019517	33	9
+Telve Cafe	Mustafa Oğuzhan Sk, Silivri	2823962	4107634	2	9
+Site Telekom	Cömert Sokak 5, Üsküdar	2907258	4102287		9
+Voip Telekom	Abide Murat, Leylak Sk. B Blok, Şişli	2898928	4107038		9
+Telefon Kulübesi	Çengelköy Cd. no:36/b, Üsküdar	2905355	4105005	33	9
+Elisa Telekom	Gazze Cd No:15 D:F, Meram	3247210	3785323	33	9
+Anadolu Telekom Ltd Stİ	Adana Çevre Yolu Caddesi 29, Karatay	3252089	3791364	23	9
+İzel Telekom	İnönü Cd. no39 z02, Akşehir	3141525	3835830		9
+Telcon Bilişim	Türkocağı Caddesi 50, Çankaya	3282190	3990257	33	9
+NetVis Telekom	Ethem Sokak 4, Ümraniye	2915504	4100225		9
+Türkyılmaz telekom	Kahramanmaraş Cd. No:62, Ortahisar	3972338	4100639	33	9
+Telkari Marketi	Kocamanoğlu Caddesi 16, Midyat	4137463	3741519	33	9
+Telkari Marketi	Kocamanoğlu Caddesi 16, Midyat	4137342	3741501	33	9
+Telli Çeşme Meydanı	Gazi Cd. No:37 D:45, Uzunköprü	2668536	4126856	20	9
+Türk Telekom Müdürlüğü	TÜRK TELEKOM, Vasıf Çınar Cd. No: 23 No: X, Fatih	2896836	4101512		9
+Türk Telekom Müdürlüğü	1117. Sk. No:15, Gebze	2944262	4079844		4
+Telatiye Resort Hotel	Ayışığı Sokak No:4, Alanya	3187346	3658456	4	9
+Uygun Grup Telekomünikasyon A.Ş.	206/6. Sk. No:1, Buca	2717852	3837626	33	4
+Telve Cafe Muğla	Recai Güreli Cad PTT Karşısı, Menteşe	2836028	3721695	2	9
+Çamlıca Televizyon Kulesi	Küçük Çamlıca, Üsküdar	2906377	4101656		9
+Atasoy Telefon & Aksesuar	Kızılay Cd. No:70/B, Ceyhan	3581676	3702493	33	9
+ALİ TEL İstikbal	KÖŞESİ, Altınay Cd. NO:28, Altındağ	3290351	3995698	33	9
+A Plus Telekom	Kocaeli Sk. No:11, Ataşehir	2912036	4098257		9
+Samsun Bölge Telekom	Öcal Sokak 56, İlkadım	3633988	4127817		9
+Diş Hekimi Halil Tellioğlu	504 sokak Erkin Apt. No:18, D:4, Fethiye	2911547	3662401	6	9
+Masal Bilgisayar ve Telefon Dünyası	Başöğretmen Cd. No:21/a, Serik	3110245	3691556		9
+Bodrum Türk Telekom Müdürlüğü	Bodrum	2738491	3705050		4
+Hekimoğlu Kırathanesi Tellidede Şb	Osman, Efeler	2783615	3783104		9
+Ustun Tel ve Civi Makinalari	Gazitepe Mahallesi, Fabrikalar Caddesi, Üstün Sk. No:3, Silivri	2833685	4113144		9
+Erkin Telekom Güvenlik Network	Tamer Sokak 9/a, Selçuklu	3248233	3787865		9
+Turk Telekom Turksezer Iletisim	Telgrafçı Hamdi Bey Caddesi 21, Selçuklu	3249703	3788698	33	9
+ÇErkezoĞLu İLetİŞİM Telefon TamİRİ	Konya Cd. NO:187, Kadınhanı	3221074	3824012	33	9
+Tellidere Aile Saglik Merkezi	72081. Sk. No:10, Seyhan	3529403	3702274	5	4
+Türk Telekom Anadolu Lisesi	Mevlana Cd. No:2/A, Sorgun	3518157	3980764	10	9
+Zeynep Telekom Vodafone Bayi	Akçaköy Cd. 2a, Osmangazi	2909302	4027252	33	9
+Turk Telekom Spor Kulubu	Turgut Özal Bulv. Türk Telekom Genel Müdürlük Binası, Altındağ	3286669	3995850	24	9
+ESBI Bilisim ve Telekomunikasyon Hizmetleri	Sakarya Cad. Yeni Mh. 2033 Sk. No:325, Erenler	3041543	4075256		9
+GÜMÜŞ ELMA Cep Telefonu Aksesuar	Yeni Yol Caddesi 5, Marmaris	2827310	3685497	33	9
+Kepez Turk Telekom Anadolu Lisesi	Tarık Akıltopu Cd. No:22, Muratpaşa	3067467	3689529	10	9
+Turkcell Uncalı şubesi (yuvam telekom)	Gazi Mustafa Kemal Blv. No:9, Konyaaltı	3062572	3688319	33	9
+Manavgat Tatli Telaşlar Şeker Evi	Hastane Caddesi 15, Şarkışla	3144168	3678887	33	9
+Ege Boreklik Yufka ve Tel Kadayif	Ömer Koyunoğlu Cd. No:1, Söke	2740404	3775083	33	9
+sim iletişim (Türk Telekom Magazası)	Anadolu Caddesi 933, Çiğli	2706639	3849108	33	9
+Türk Telekom Magazası-Ayhan iletişim	Gazi Caddesi 20, Burdur	3028374	3771859	33	9
+SY Telefon Hastanesi Vodafone Bayi	Atatürk Cd. no 497/4, Döşemealtı	3060119	3702271	33	9
+Tamirane Cep Telefonu Tamiri Servisi	Yazır Mahallesi Doçent Doktor Halil Ürün Caddesi Real Avm M1 İçi No, Selçuklu	3249637	3794997	33	9
+Turk Telekom Ahlatlibel Spor Tesisleri	Türk Telekom Spor tesisleri, Incek Şht. Savcı Mehmet Selim Kiraz Blv, Ankara	3278175	3984978		9
+Bosch Cadde 54 AVM Telemarket	Arabacıalanımahallesi,54,cadde,cadde54 sitesi avm, no;3, Serdivan	3036448	4077428	33	9
+Elbirlik Iletisim Turk Telekom Bayii	BELEDİYE BİNASI KARŞISI, AYDIN AYAYDIN CAD NO:63/B, Derik	4027005	3736471	33	9
+Gümüşhane Türk Telekom Fen Lisesi	Bağlarbaşı Mah. Behçelidibi Mevkii No: 47, Gümüşhane	3950314	4043585	10	9
+Tekno Ali iletisim Cep Telefonu Tamiri	Hükümet Cd. No:21, Fethiye	2911234	3662073	33	9
+Türk Telekom Ödemiş Müşteri İlişkileri Ofisi	Ödemiş Hürriyet Meydanı 50	2796840	3822778		9
+Venüs İletişim Cep Telefonu Aksesuar Tamir	Uğur Mumcu Cd. No:56, Çerkezköy	2799984	4128324	33	9
+Maxis Bilgisayar Sistemleri & Cep Telefonu Hastanesi	Abdi İpekçi Caddesi 21B, Gaziosmanpaşa	2890469	4108527	33	9
+Altın İletişim Telefon Bayii Teknik Servis	İslice Sk. No:1/J, Uşak	2940596	3867930	33	9
+Turk Telekom Sandıklı Anadolu Ogretmen Lisesi	Çakır Mah. Taşlikır Mevki Afyon Yolu 5. Km, Afyonkarahisar	3049150	3878629	10	9
+İletişimce Cep telefonu & cep telefonu Aksesuarları	Postahane aralıgı 2000 pasaj girişi, Adapazarı	3040406	4077788	33	9
+Suak iletisim Telefon Tablet Tamir Ekran Değişim	Karadeniz Cd. 79 D, Ümraniye	2908422	4103630	33	9
+Erta Teknoloji Bilgisayar Cep Telefonu ve Güvenlik Sistemleri	Posta Kodu:55500, Yunus Emre Cd. No:59/B, Çarşamba	3671867	4119853	33	9
+KA Bilişim Bursa Bilgisayar Telefon TV Alan Yerler	İnönü Caddesi 10, Osmangazi	2906847	4018360		9
+DenizBank TÜRK TELEKOM ATAKÖY 9/10 KISIM ATM	ATAKÖY MAH. 9/10. KISIM ATRİUM KARŞISI, Bakırköy	2884515	4098802	12	9
+EFE GSM ALANYA TELEFONCU Аланья телефонный магазин Phone Shop	Güllerpınarı Mahallesi Yenilmez Caddesi Barış Apartmanı No:18/B, Alanya	3201136	3654536	33	9
+Han iletişim Gaziemir Cep Telefonu Tamiri Teknik Servis Yazılım Hizmetleri	Abdülhamit Yavuz Cd. no 7 /a, Gaziemir	2712702	3832067	33	9
+Telefoncu	Haşim İşcan Caddesi 30A, Bayraklı	2719884	3845899	33	9
+Telgrafhane	Toplarönü Sk No:1, Beykoz	2906647	4108243	2	9
+Telform	Gebze Plastikçiler Organize Sanayi Bölgesi Atatürk Bulvarı No30	2945241	4083492		9
+Telefoncum	Bahabey Cd. NO:10/D, Çorum	3496221	4055190		9
+Türk Telekom	Mehmet Akid Caddesi 23/A Özgürlük Mahallesi, Muratpaşa	3068200	3691092		9
+Türk Telekom	Halil Çıvgın Cd No:5, Kumluca	3028697	3636684		9
+Türk Telekom	Gazi Mustafa Kemal Blv. No:375/B, Yenişehir	3459757	3678380		9
+Türk Telekom	Kurtuluş Cd. No:1/B, Didim	2726564	3737559		9
+Türk Telekom	Kemal Arıkan Sk. No:34/A, Kuşadası	2726053	3786100		9
+Türk Telekom	Fevzi Paşa Blv No:138/A, Konak	2713823	3842242	33	9
+Türk Telekom	Emek Adnan Menderes Mah. Mudanya Cad, Korupark AVM No:2, Osmangazi	2895832	4025075		9
+Türk Telekom	Atatürk Caddesi 50C Gazi Mustafa Kemalpaşa Mahallesi, Tekirdağ	2799940	4128769		9
+Türk Telekom	Milli İrade Cad No:22/K, Nevşehir	3471741	3862582		9
+Türk Telekom	78074. Sk, Çukurova	3530418	3703928	33	3
+Türk Telekom	Saip Molla Cd. No:4, Beykoz	2909581	4111602		9
+Türk Telekom	Atlantis AVM, Başkent Blv. No:224, Yenimahalle	3271510	3997057	33	9
+Türk Telekom	Yunus Emre Cd. No:133/C, Keçiören	3285419	3998399		9
+Türk Telekom	Atatürk Cd. No:221/C, Osmaniye	3624847	3707270		9
+Türk Telekom	Suburcu Cd. No:13 D:H, Şahinbey	3738006	3706319		9
+Türk Telekom	Nihat Kantarcı Caddesi 12/A Çay Mahallesi, Çaycuma	3207549	4142561		9
+Türk Telekom	Cemal Gürsel Cd. No:42, Giresun	3838477	4091629	33	9
+Speed Telekom	Seyfettin İnce Cd. No:57/7, Dalaman	2880905	3677137		9
+Telpost OKTH	Akdeniz Ünv., Teknokent AR-GE, Hürriyet Cd. 1 Binası No:3B D:31, Kepez	3064566	3690039		9
+Tel Mağazacılık	Keykubat Blv. No:63, Alanya	3199974	3655714	33	9
+Telli Kozmetik	Bostancıpınarı Mah Köseoğlu Apt, Alanya	3199650	3654686	33	9
+Guney Telefon	Cami Şerif Mahallesi Uray Cad. Sezer İş Hanı, D:35/A, Akdeniz	3463044	3679827		9
+Sarnet Telekom	Cumhuriyet Cd. :47 A, Sarayköy	2892328	3792696		9
+Keles Telekom	Maksem Cd. No:93, Osmangazi	2906145	4018305	33	9
+Tele1 TV	Ahmet Bayman Caddesi 2, Sarıyer	2900618	4109803	25	9
+Elit Telekomunikasyon	Atatürk Blv. No:44 D:E, Afyonkarahisar	3053836	3876655	33	9
+Telecan Iletisim	Atatürk Cad, Pozantı	3487231	3742396		9
+Netses Telefon	Ceyhan	3581434	3702535	33	3
+Güvennet Telekomünikasyon	Macunköy, 204 Cad. No:9, Yenimahalle	3275836	3996149		9
+Telbıs Teksktil	Kestel	2919809	4019536	19	3
+Tela Ofis	Değirmenönü mah, Osmangazi	2908188	4021286	33	9
+Telsizler Ortaokulu	Hazım Körmükçü Caddesi 4B, Altındağ	3287667	3995419	10	9
+Arvato Teleservice	Bağlarbaşı Mahallesi Atatürk Caddesi, Akım Sok. No:9, Maltepe	2913689	4093255		9
+Bati Tel	1200. Sk. No:67, Yenimahalle	3274082	3997026	33	3
+Tellesvet köyü	ş.urfa akçakale karatepe köyü, Sanlıurfa	3886446	3690357	4	9
+Telpa iletişim	Hafiziye mahallesi Kadir Saruhan caddesi no: 7B Başkale/van	4401854	3804469		9
+Türk Telekom Müdürlüğü	Salih Omurtak Cd. No:145, Çorlu	2780026	4116162		9
+Türk Telekom Müdürlüğü	Atatürk Blv. No:101, Batman	4112821	3788631		9
+Türk Telekom Müdürlüğü	15 Temmuz Şehitler Meydanı No:1, Çayeli	4072539	4108901		9
+Telmessos Gold Center	fevzi çakmak caddesi, 45. Sk. No:4, 48300, Fethiye	2910701	3662129	33	9
+Telmessos Açıkhava Tiyatrosu	Atatürk Cd. No:2, Fethiye	2910642	3662103		9
+Tatlı Telaş Organizasyon	Yıldırım Sk. No:7 / B, Söke	2740595	3775345		9
+Tekirdağ Ören Tel	Kumbağ Caddesi 2, Süleymanpaşa	2748511	4097871	33	9
+Nida Telekomunikasyon Hizmetleri	Yakuplu Mah. Hürriyet Bulv. No:1 Skyport Residence Kat:25 D:203, Beylikdüzü	2866055	4100754		9
+Telsiz Çarşı Cami	94/5. Sk. No:11, Zeytinburnu	2891318	4099982	8	3
+Tek Rumeli Televizyonu	Havuzbaşı Sk, Bayrampaşa	2891304	4105000	25	9
+Sıhhiye telefon borsası	Necatibey Cd. No:9, Çankaya	3285277	3992524	33	9
+Teletek Bulut Bilişim	Çetinkaya Sokak 16, Ataşehir	2911188	4096333	1	9
+Sapanca Teleskop Suit	cad no14, Sapanca	3027597	4067039	4	9
+Keçiören Telekom Müdürlüğü	Mustafa Asım Köksal Caddesi 27, Keçiören	3285960	3998432		9
+Uludağlar Telefon Tamircisi	Cumhuriyet Cd. No:11, Düziçi	3645505	3724226		9
+Tele TeknİK ServİS	Halitpaşa Caddesi 3, Erzincan	3948957	3974670	33	9
+Besikduzu Teleferik Santiyesi	Beşikdüzü/Beşik Dağı	3923637	4105177		9
+Artuklu Telkari ve Gümüşçülük	Kocamanoğlu Cd. No:24B, Midyat	4137460	3741586	33	9
+Tatlı Telaş Süs Evi	saray mah. 211 sok, Akdeniz Cd. no:211, Anamur	3283494	3607862		9
+Bergama Türk Telekom Müdürlüğü	Ertuğrul Sokak 3, Bergama	2717767	3911812		9
+Bursa Teleferik Merkez Ofis	Çekirge Caddesi 101, Osmangazi	2903466	4019901		9
+Wifi Telekom Bilişim San.Tic.A.Ş	Muhittin Seyfi Atun Çetin Emeç Bulvari 60A D:Apt. No:58, Çorlu	2781990	4115059		9
+Özgenç Televizyon Tamiri & Servisi	nuripaşa mahallesi nuripaşa mahallesi 60 sk no:4A, Zeytinburnu	2890244	4098803	33	9
+Her Model Telefon parçası	Altın Çarşısı Pasajı, Söğütlüçeşme Caddesi 56, Kadıköy	2902722	4099085		9
+Bulut Santral VodaSES Telekom	Perpa Ticaret Merkezi B Blok Kat 13 Ofis 2553 Halil Rıfat Paşa, Şişli	2897047	4106060		9
+Teleskop Akvaryum ve Pet Urunleri	Barbaros Blv. No:24/A, Beşiktaş	2901019	4105680	33	9
+Türk Telekom Bölge Müdürlüğü	Yıldız Posta Caddesi 40, Beşiktaş	2900796	4106467		9
+Oztel Tel Orgu Cit	Kobi Organize Sanayi Bölgesi 106.Cadde No:6, Odunpazarı	3064908	3972866		9
+Teleskop Bilgisayar & Bilisim Teknolojileri	Mermeroğlu Caddesi 66F, Etimesgut	3263511	3988836	33	9
+Kurbaga Kaya Teleferik Istasyonu	Osmangazi	2914208	4011011		3
+Balcı Bilgisayar ve Telefon aksesuarları	Mihrap Sokak 3B, Darıca	2940469	4077853	33	9
+Türk Telekom Emir İletişim	Osmangazi Cd No:55/B, Keçiören	3285735	4001544	33	9
+Özinan Telekom ve Güvenlik Sistemleri	100. Yıl Blv. No:82, 55030, İlkadım	3632851	4129254		9
+Türk Telekom AR Teknoloji	Yunus Emre Cd. NO:22, Çarşamba	3672070	4119861		9
+Kargipinari Turk Telekom Ozkan Iletisim	Çakmak Sk NO:55/A, Erdemli	3440977	3667540	33	9
+Turk Telekom Etiler Bolge Mudurlugu	Prof. Dr. Kaya Çilingiroğlu Caddesi 8, Beşiktaş	2902819	4108060		9
+Sandikli Turk Telekom Fen Lisesi	Sandıklı	3025630	3848435	10	3
+Nolto Teknoloji AŞ - Telekom Ürünleri Distribütörü	Yukarı Dudullu Mahallesi Alemdağ Caddesi No:806 Kat:4 D:14 Dalçık İş, Ümraniye	2916124	4101608		9
+Teltaks İstanbul Dudullu Apple Servisi	Dervişoğlu İş Merkezi No3/20, Ümraniye	2916411	4101538	33	9
+Emtel Emaye Tel ve Kablo Sanayi	Esenşehir Mahallesi Organize Sanayi Bölgesi DES Sanayi Sitesi C16, Ümraniye	2918114	4100295		9
+Nart Elektronik Telekomünikasyon ve Güvenlik Sistemleri	Pınar Sk. No:13, Düzce	3116065	4083535		9
+Samsun Turk Telekom High School	Şht. Mesut Birinci Cd. No:148 D:1, Canik	3635313	4126178	10	9
+Gaziantep Turk Telekom High School	133391 Nolu Cadde No:2, Şahinbey	3733630	3701546	10	9
+Modern Bilişim Apple&Samsung Telefon Servis	Fatih Mah, Ümran Akkan Cd. 30. Sok Sitesi A/12, Edirne	2659464	4166111	33	9
+İzmir Onur İletişim Cep Telefonu Tamircisi	2143. Sk. NO:39/A, Bayraklı	2717877	3847485	33	3
+Kısmet Kırtasiye Ve Tel Cekme Camdibi Subesi	Burak Reis Caddesi 120, Bornova	2719013	3843752	33	9
+Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Odunpazarı	3061838	3973735	10	3
+Samsung Ankara Mobil Telefon Teknik Servisi	Hacettepe Talatpaşa Bulvari No:138 D, Altındağ	3287198	3993399		9
+Mersin Turkuaz Bilgisayar Tablet ve Telefon Onarım Merkezi	Zeytinlibahçe Cd. 93/A, Akdeniz	3462304	3680264	33	9
+Telvin Dental Oz... (length: 2079 characters) … liklinigi	Ayhan Gülcüoğlu Cd. No:4/3 A, Tire	2772752	3809660	6	9
+Furkan Elektronik ve İletişim Cep Telefonu Teknik Servisi	Siyavuşpaşa Mahallesi Ferit Selim Paşa Cd &, Yıldız Sk. No:3/c, Bahçelievler	2885863	4100593	33	9
+Acıbadem Türk Telekom Şehit Mete Sertbaş Ortaokulu	Çeçen Sok. No:6, Üsküdar	2905154	4100826	10	9
+Tamirane Cep Telefonu Tamiri Servisi Otogar Şubesi	Yazır Mahallesi Sultan Caddesi No: 10/B, Selçuklu	3250870	3795245	33	9
+Eylül Elektronik Trabzon Televizyon TV Tamir Servisi	EYLÜL ELEKTRONİK, Yavuz Selim Blv. NO:257/A, Ortahisar	3971466	4100347		9
+Tamirane Cep Telefonu Tamiri Servisi Novaland Outlet Şubesi	Sancak Mahallesi Veysel Karani Caddesi No: 6 Kat: -1, Selçuklu	3252492	3794864		9
+Teleteknik	Gazi Cd. No:128, İlkadım	3633699	4128524		9
+Teleset	Mahallesi Cami, Çakır Sokak 11, Silivri	2819962	4108477	33	9
+Telehome	Ordu Caddesi Selimoğlu İşhanı Bodrum Kat Telehome, B19, Erzincan	3949065	3974770		9
+Türk Telekom	Enver Paşa Cd. No:3/A, Şarköy	2711559	4061406		9
+Türk Telekom	TELEKOM, Tevfik Pelvan Cd. No: 14 No: X, Gönen	2765128	4010625		9
+Türk Telekom	Vali Muammerbey Cd. No:4/C, Meram	3249433	3787186		9
+Türk Telekom	Lala Sinanpaşa Mah, Bankalar Cd No:6, Bolvadin	3104724	3871098		9
+Türk Telekom	X AYDINLAR MAH. MİMAR CADDESİ, ANKARA	3283628	3988222	33	9
+Türk Telekom	Kumrular Cd. No:2/B, Çankaya	3285198	3991944		9
+Türk Telekom	1 DEMİRSUBAŞI MAH. GAZHANE CADDESİ, BURSA	2915442	4043138	33	9
+Türk Telekom	14-5 ŞENLİK MAH. NURİ PAMİR CAD, ANKARA	3286696	3999892	33	9
+Türk Telekom	1 MİMARSİNAN MAH. ALPARSLAN BULVARI TÜRK TELEKOM, SAMSUN	3627223	4133503	33	9
+Türk Telekom	Kayapınar Cd. Ceylan Karavil Park AVM No:130	4017146	3792849		9
+Türk Telekom	C ZEYNEL ABİDİN MAH. LOZAN CAD, MARDİN	4121414	3706949	33	9
+Telefon Hastanesi	Sevgi yolu emnalar pasaji no21, Efeler	2784286	3785015		9
+Telefon Hastanesi	Atatürk Cd. 4/b, Burdur	3028099	3771828	33	9
+Ege Telgraf	1371. Sk. Kasman İş Merkez No:2, Konak	2713746	3842562		9
+Güven Telekom	Gündoğmuş Sokak No:2, Ereğli	3404824	3751266	33	9
+Mg Telekom	Reyhan 4. Nane Sokak kısmet iş hanı girişi No:10, Osmangazi	2906165	4018672		9
+EtkİN Telafİ	Atatürk Blv. ADM İş Merkezi Kat: 3 No: 27, Beylikdüzü	2863874	4100424	10	9
+Telve Cafe	Atatürk Bulvarı 51, Odunpazarı	3051992	3976551	2	9
+Güneş Telekom	Aksaray Cd. No:24/C, Fatih	2895436	4100788	33	9
+Telfreik Bursa	Gazi Mustafa Kemalpaşa Caddesi 4, Fatih	2895403	4100610	4	9
+Telsan Kablo	Tencere Karaköy, Buğulu Sokak 11, Beyoğlu	2897207	4102494	33	9
+Tellalzade Antiques	Sakız Sk. No:15-A, Kadıköy	2902687	4098933	33	9
+Akçay Telekom	Şht. Kamil Balkan Cd. No:25/b, Bayrampaşa	2889732	4106252	33	9
+Teleperformance Turkey	Flat Ofis, Otakçılar Caddesi 78, Eyüpsultan	2893245	4103804		9
+TELUS Digital	Kent Caddesi 2, Kağıthane	2897554	4107795		9
+Umay Telekomünikasyon A.Ş.	Metehan Sk. Yapıcı Sitesi C BLOK NO:35, Selçuklu	3248466	3787594		9
+yollarbaşı telekom	İmaret Caddesi 16B, Karaman	3321379	3718082		9
+Kartepe teleferik	Sapanca Yolu Caddesi 621, Kartepe	3013734	4070716		9
+Çağla Telekom	Merkez, 1002 Nolu Cadde 1/A, Karabük	3266024	4121674		9
+Telvin Sahaf	Osman Nuri Saygılı Caddesi 53, Kadirli	3610025	3737376	33	9
+Sefa Telecom	İlkadım	3633245	4129420	33	3
+Telli Köyü	İslahiye	3662599	3702789		3
+Tella Hotel	YENİŞEHİR.MAH.E-90, 2.GEÇİT.SOKAK OTEL.APT NO:2/1, Viranşehir	3975737	3722693	4	9
+Yarımada Telekom Müdürlüğü	Urla	2676956	3836328		3
+Türk Telekom Müdürlüğü	Albay Reşat Çiğiltepe Cd. No:2, Afyonkarahisar	3053830	3875868		9
+Türk Telekom Müdürlüğü	Atatürk Cd. No:6, Reyhanlı	3656712	3626794		9
+Telmessos Neva Hotel	Muğla/Fethiye/Hisarönü, Hisarardı Sokak No:4, 48340 Fethiye/Muğla, Alanya	3170947	3664413	4	9
+Telmessos Select Hotel	Likya Cd. No:1, Fethiye	2913459	3657564	4	9
+Telmessos Antik Kent	Fethiye	2913169	3662340	32	3
+Yönder Telekom Belek	Atıf Zengin Cd. 27. Sokak, Serik	3105729	3686242	33	9
+Teleferik Sehir Tepesi	Balçova	2705382	3837928	32	3
+Tatlı telaş süsleme	Genç İzzet Caddesi, Tarsus	3487327	3693805	33	9

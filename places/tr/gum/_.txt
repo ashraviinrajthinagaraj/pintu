@@ -1,0 +1,401 @@
+#3_60_76 3_57_73 3_53_80 3_52_76 3_55_80 3_57_81 3_52_77 3_53_79 3_53_76 3_55_75 3_52_80 3_68_72 3_71_72 3_52_79 3_53_78 3_52_81 3_53_81 3_58_80 3_53_83 3_84_74 3_53_82 3_52_83 3_56_73 3_61_75 3_59_72 3_61_73 3_58_73 3_54_74 3_78_80 3_60_81 3_59_78 3_58_72 3_59_73 3_60_72 3_57_82 3_55_82 3_72_73 3_64_72 3_65_72 3_63_73 3_66_73 3_67_72 3_68_73 3_64_73 3_69_73 3_75_81 3_65_79 3_70_73 3_54_76 3_59_81 3_54_75 3_58_82 3_78_79 3_62_82 3_67_75 3_70_77 3_58_75 3_54_73 3_88_79 3_53_77 3_65_75 3_54_79 3_54_81 3_54_80 3_54_77 3_79_80 3_70_84 3_54_78 3_58_81 3_55_74 3_55_76 3_73_82 3_63_81 3_62_77 3_55_79 3_76_76 3_55_77 3_56_75 3_69_79 3_56_74 3_61_74 3_62_81 3_65_82 3_80_75 3_57_76 3_55_78 3_56_76 3_56_78 3_54_82 3_54_83 3_73_75 3_57_80 3_56_80 3_59_76 3_57_79 3_74_74 3_62_76 3_55_81 3_57_75 3_58_74 3_56_82 3_72_72 3_73_80 3_55_83 3_69_81 3_80_82 3_59_74 3_80_73 3_60_75 3_63_75 3_63_74 3_64_75 3_59_75 3_60_74 3_58_77 3_63_80 3_61_77 3_59_77 3_58_79 3_61_79 3_60_79 3_71_77 3_63_78 3_60_78 3_65_76 3_66_74 3_68_75 3_68_74 3_69_75 3_69_74 3_70_74 3_66_76 3_67_76 3_68_76 3_72_82 3_69_76 3_69_77 3_64_79 3_70_76 3_71_76 3_71_74 3_67_77 3_70_78 3_68_78 3_66_79 3_64_83 3_59_80 3_78_81 3_75_74 3_61_81 3_74_79 3_65_80 3_59_82 3_64_80 3_66_80 3_70_81 3_71_81 3_61_82 3_63_82 3_70_82 3_67_82 3_73_72 3_71_80 3_72_78 3_72_80 3_72_76 3_72_74 3_74_82 3_71_83 3_81_74 3_73_74 3_73_81 3_74_81 3_74_76 3_63_83 3_76_75 3_74_73 3_64_82 3_75_73 3_76_73 3_75_75 3_76_74 3_77_77 3_77_75 3_77_74 3_78_77 3_77_73 3_79_74 3_78_75 3_79_78 3_81_75 3_79_76 3_82_75 3_84_76 3_75_79 3_76_81 3_68_83 3_69_83 3_82_74 3_69_82 3_68_82 3_82_76 3_77_80 3_77_81 3_79_81 3_79_82 3_75_82 3_80_80 3_80_81 3_81_82 3_83_76 3_83_75 3_82_79 3_84_77 3_83_74 3_84_78 3_86_79 3_89_75 3_88_78 3_89_79 3_85_74 3_87_74 3_86_77 3_82_82 3_83_83 3_86_81 3_83_82
+GümüşKonak1927	Talat Uğur Caddesi 7, Akçakoca	3111360	4108259	1	9
+Club Gümüşlük	Yalı Mevkii, 1120. Sk, Bodrum	2723600	3705319	1	9
+Otel Gümüşlük	Yalı Mevkii, Kilimci Sk. No: 28, Bodrum	2723793	3705310	4	9
+Karaköy Gümrük	Gümrük Sk. no: 4, Beyoğlu	2897577	4102287	1	9
+Sauna Gümüşkapı	Nişantaş Sk. No:3, Selçuklu	3249175	3788640	33	9
+Gümüşcü Otomotiv	Osman Kavuncu Bulvarı 468, Melikgazi	3537544	3875660	33	9
+Gümüşhan Restaurant	Yamaçtepe Mah. Doktor Mustafa Bey Cad. Kapı No:1 Kahramanmaraş Baro, Onikişubat	3684056	3759828	1	9
+Ramada Gümüşhane	Kale Deresi Mevki No:14, Gümüşhane	3946284	4046557	4	9
+Nergiz Gumusculuk	Akçakaya mah kocamanoğlu cad :12/B, Midyat	4137480	3741517	33	9
+Deniz Kızı Gümüldür	Meryem Ana Cd. No:35, Menderes	2703478	3805589	1	9
+Gümüşlük Fırın Pastane	Bodrum	2723548	3705416	33	4
+Fenerci Restaurant Gümüşlük	Kültür Sk. no:3/2, Bodrum	2723517	3705374	1	9
+Gümüşlük Akademisi Vakfı	Gümüşlük Akademisi Vakfı, Bodrum	2725914	3704218	21	9
+Gloria Tibi Gumbet	Bitez Cd. No:7, Bodrum	2739453	3703249	4	9
+Haydarpaşa Gümrük Müdürlüğü	"Burhan Felek Cad, Haydarpaşa"	2901678	4100315		9
+Ali Ocakbasi Gumussuyu	İnönü Cd. No:22, Beyoğlu	2899038	4103654	1	9
+Gümüş Et Restaurabt	Bilgili Cd KYK ) KREDİ YURTLAR KURUMU KARŞISI, Niğde	3464332	3796189	1	9
+LCM Gümüş Nota	İvedik Cd. No 232/4, Yenimahalle	3280602	3996382	21	9
+Atalay Otel Gümüşhane	Atatürk Caddesi 41A, Gümüşhane	3948136	4045902	4	9
+Yemen Kahvesi Gümüşhane	İmamoğlu Sk. No:8/2, Gümüşhane	3948279	4045842	2	9
+Gümüldür Mavi Deniz Otel	Deniz Cd. No:28, Menderes	2701165	3805827	4	9
+Gümüldür Yalı Castle Aquapark	Sahil Cd. No:47, Menderes	2700340	3806448	4	9
+gümüş garden düğün salonu	Kooperatif Durağı, Kemalpaşa	2744526	3842437		9
+Liman Hotel Gümüslük (Adult only)	5120. Sk No 52, Bodrum	2723596	3705459	4	4
+Hasan Sabriye Gumus Anadolu Lisesi	Sait Girgin Cd. No:23, Silivri	2825963	4108484	10	9
+Gümüşler Bosch Oto Servisi Konya	Elmalı Caddesi 14, Selçuklu	3249720	3789521	27	9
+Pırıltı Gümüş Tesbih Saat Pil	Gümüşpınar Mahallesi, ATATÜRK CAD, Zühre Sk. GAZOĞLU İŞ HANI NO:4 / B, Kartal	2920239	4091528	33	9
+Gumruk Ve Ticaret Bakanlıgı Egitim Tesisleri	Balıkhisar Köy İçi Küme Evleri No:792 Akyurt	3298240	4009909		9
+Zigana Gumushayak Yaylakent Hotel Bungalow	Erzurum Trabzon Eski Tarihi Yolu Zigana Geçidi Eski Zigana Tüneli, Torul	3940376	4064076	4	9
+Gümüşlü kardeşler oto lastik sıfır ve 2el lastik	Zübeyde Hanım Blv, Tepebaşı	3052149	3978197	28	9
+Gumgymfitnessclub	İsmet Paşa Mahallesi Bülent Ecevit Caddesi Sokak, 33. Sk, Kapaklı	2797935	4131898	24	9
+Gümüş Otel	Silifke	3408097	3641482	4	4
+Gümüldür Köysofrasi	Deniz Caddesi 17, Menderes	2701239	3805896	1	9
+Teras Gümüşlük	5120 sokak no 52, Bodrum	2723573	3705473	1	9
+Fonda Gümüşlük	1120. Sk. No:52/2, Bodrum	2723561	3705455	1	4
+Mayhoş Gümüşlük	Cumhuriyet Cd. No:85/2, Bodrum	2725178	3705321	33	9
+Gümüşlük Belediyesi	Bodrum	2725162	3705309		4
+Social Gümüşlük	Gümüşlük mah. Atatürk, Cad No:6/2, Bodrum	2724869	3705295		9
+Ayyıldız Gümüş	Kapalı Çarşı No:2, Bergama	2717951	3912122	33	9
+Gümüşsu Eczanesi	Dr. Sadık Ahmet Cd. No:101A, Şehzadeler	2743042	3861292	7	9
+Gumus Otomotiv	Vakıfgeçitveren Köyü Mevkii Kabakçı Kırı No:4, Bolu	3169700	4073745	33	9
+Gümüşlü kave	Osmangazi	2905770	4018737	2	4
+Gumus Mobilya	34. Sk. no 41, Kütahya	2997515	3943623	33	4
+Gümüşvadi Restaurant	Gümüştepe Mahallesi.. Orhaneli Yolu üzeri, Misi Cd. No 86/ 1, Nilüfer	2897300	4017544	1	9
+Gümüş Referans	1993. Sk, Esenyurt	2865354	4102050		4
+Alara Gümüş	2419. Sokak No:2 ADA No:135, İstanbul	2882831	4106734		9
+Ozcan Gumus	Kürkçüler Pazarı Sk. 4b, Fatih	2896949	4100878	33	9
+Elite Gumus	Bahariye Cad & Sakızgülü Sok. 20/C, Kadıköy	2902721	4098739	33	9
+Gümüşsuyu Ortaokulu	Bestekar İbrahimağa Sokak 1, Eyüpsultan	2893686	4105930	10	9
+Nedim Gümüş	Bayramyeri, Demirciler Cd, Merkezefendi	2908462	3778506	33	9
+Gümülcine Mosque	Safiyet Sk. No:43, Tepebaşı	3051048	3977839	8	9
+Mercan Gumus	MERCAN GÜMÜŞ, Konya, İnönü Cd. İnceler İşhanı NO:39/D, Akşehir	3141551	3835835	33	9
+Gumusler Monastery	Niğde	3477221	3799809	32	4
+Gumus Parke	Sırma Sokak, Siteler - 1 Kavşağı No:9, Altındağ	3289011	3995878	33	9
+Gümüşova Kaymakamlığı	"Hürriyet Cad Hükümet Konağı, Gümüşova Merkez"	3093751	4084558		9
+Gümüşhacıköy Öğretmenevi	İmren Sokak 2, Gümüşhacıköy	3521772	4088073		9
+Gümüş Emlak	Hakkı Bey Sk. NO:53, İlkadım	3633322	4128506		9
+Akyüz Gümüş	Merkez, 1. Cadde No:425, Artuklu	4073246	3731300	33	9
+Gümüşhane Valiliği	Hükümet Caddesi 1, Şiran	3948066	4045955		9
+Saray Gumus	Ayasofya Cd. No:58, Ortahisar	3969586	4100216	33	9
+Gümüş Yazar Hotel	Gümüş Yazar Hotel, Andifli mah, Beyhan Cenkçi Cd. No:59, Kaş	2958769	3618932	4	9
+Hazal Gumus Evi	Mithatpaşa Cd. no: 1092- C, Konak	2708422	3839800	33	9
+Spilos Gumuldur Hotel	6223. Sk. No:5, Menderes	2700847	3806218	4	4
+Gümüşlük Balık Evi	1135. Sk. No:1 D:1, Bodrum	2723717	3705423	1	4
+Yalı cafe Gümüşlük	1120. Sk, Bodrum	2723559	3705457	2	4
+Gümüşlük Atli Spor	Çukurbük Seyir Sok. No:1396/4 Gümüşlük Bodrum	2723736	3706497	24	9
+Gümüş Suite Otel	Menderes cd 269/A, Kuşadası	2726910	3772899	4	9
+Masal Evi Gümüşlük	Karakaya Mevkii, Ağaçlı Sk. No:4, Bodrum	2725267	3706233	1	9
+Gümüşlük Kebap Gurme	Atatürk Cd. No: 8, Bodrum	2724681	3705305	1	9
+Oda Bodrum Gümüşlük	Atatürk Cd. No: 54, Bodrum	2724279	3705327	4	9
+Cool Runnings Gumbet	Zengin Hüseyin Sokak 23, Bodrum	2739853	3703251		9
+The Temple Bar Gumbet	Erguvan Sk, Bodrum	2740325	3703357		9
+Hane Ocakbaşı Gümbet	Ayaz Cd. No:77 B02, Bodrum	2740368	3703513	1	9
+Gümüşpala Veteriner Kliniği	7020. Sk 24/A, Bayraklı	2713678	3846838	33	4
+Gumus Balık Restaurant	Vali Kazım Dirik Caddesi 1A, Konak	2713221	3842622	1	9
+Seyri gümüş han	Çamlıbel 70. Sokak No:46/1, Edremit	2686576	3959168	4	9
+İzmir Gümrük Başmüdürlüğü	Atatürk Cad, Konak	2714686	3844025		9
+Retas Gumruk Musavirligi	1479. Sokak 15, Konak	2714453	3843991		9
+Gümüşdoğa Su Ürünleri	Akyol Köyü, Güllük, Milas	2769494	3722380		9
+Bandırma Gümrük Müdürlüğü	Bandırma	2796584	4035220		4
+Gümüş ve Taş Evi	Osmangazi Cumhuriyet Caddesi Köken İşhanı 133 B, D:1	2906174	4018592	33	9
+Bursa Gümrük Müşavirliği	1. Fırın Sk. No:86/4, Nilüfer	2895669	4022914		9
+Odes Gümrük Müşavirliği	Akpınar 367. Sokak Efe Plaza NO:2 16160, Osmangazi	2897711	4023771		9
+Zekai Gümüşdiş Ortaokulu	2. Akçay Sk. No:2, Nilüfer	2898557	4020984	10	9
+Ambarlı Gümrük Müdürlüğü	Ambarlı Liman Tesisleri Yakuplu-Beylikdüzü	2867604	4096926		9
+Narin Gümrük Müşavirliği	Sezen Sokak 1, Küçükçekmece	2879389	4099336		9
+Gümüş Bar Güngören	Eski Londra Asfaltı Caddesi 85, Güngören	2887782	4101429		9
+Gumus Palace Hotel	Ali Galip Bey Cd. No:20, Gaziosmanpaşa	2891271	4105706	4	9
+Gumussuyu Ilkogretim Okulu	Bestekar Tahirağa Sokak 2, Eyüpsultan	2893688	4105932	10	9
+Gümüşsuyu Askeri Hastanesi	Miralay Şefik Bey Sokak 11, Beyoğlu	2898955	4103735	5	9
+Gümüş Et - Izgara	Sarıgöl Cd. No:4, Kağıthane	2900409	4107919	1	9
+Gümüş Yalı Restaurant	Anadoluhisarı Mah. Toplarönü sk.2, Beykoz	2906656	4108260	1	9
+Ahsen Gümüş ve Saat	Kazım Karabekir Caddesi, Fevzi Çelik Çarşısı, Selçuklu	3248923	3787079	33	9
+Tuğra Gümüş Ve Tesbih	DUMLUPINAR MAHALLESİ LALE CADDESİ AKÇARŞI NO=5/E, Selçuklu	3250586	3792845	33	9
+Baki Gümüş Akşehir	Şifa Hamamı Yanı, Batı Karagah Cephesi Müzesi Karşısı, İnönü Cd. No:31, Akşehir	3141530	3835836	33	9
+Eskişehir Gümrük Müdürlüğü	8f2d308b2625580, Odunpazarı	3064375	3975346		4
+Teknik Saat ve Gümüş	927. Sk. 3/A, Gölbaşı	3280855	3979184	33	4
+Gemlik Gumruk Mudurlugu	Serbest Bölge Yanı, Ata, Limanyolu Caddesi, Gemlik	2912121	4041132		9
+Erenkoy Gümrük Müdürlüğü	Kayışdağı Yolu Cd, Ataşehir	2913457	4098239		9
+Ayaz Tesbih ve Gümüş	Sanatoryum Cd. No : 179/A, Keçiören	3285919	3998972	33	9
+Ayşe Gümüşer İlkokulu	Haydar Aliyev Bul, Onikişubat	3692164	3757170	10	9
+Imren Gumus ve Altin	İstasyon Cd. 18/A, Şahinbey	3737885	3706406	33	9
+VakıfBank Gümüşhane Şubesi	Karaer Mahallesi Atatürk Caddesi No:31 Merkez/Gümüşhane	3948080	4045890	12	9
+Kırıklı Köyü - Gümüşhane	Gümüşhane Merkez Kırıklı Köyü	3955983	4035138	4	9
+Sarp Gümrük Müdürlüğü	Sarp Sınır Kapısı, Kemalpaşa	4154625	4151733		9
+Palm Garden Gumbet Hotel	Oramiral Kemal Kayacan Cd. No:27, Bodrum	2739781	3703486	4	9
+Gumuldur Lebedos Tatil Koyu	Lebedos Caddesi 1, Menderes	2700428	3806372	4	9
+Gümüldür Pide Kebap Salonu	Gazi Mustafa Kemal Paşa Blv No:140, Menderes	2701726	3807222	1	9
+NedİM GÜMÜŞ Barber Shop	Ziya Gökalp Bulvarı 13B, Konak	2714694	3843449	33	9
+Gumuscay Ataturk Ilkogretim Okulu	Gümüşçay, Biga	2728236	4028392	10	9
+Has Konyalı Gümbet Bodrum	Turgut Reis Cd. No: 233, Bodrum	2741286	3703870	1	9
+Gumus Mobilya Tasarim Ugulama	154. Sk. no 3/ 1 /a, Akhisar	2783774	3891936	33	4
+Ali gümüş süt mamülleri ltd. Şti.	Mandıralar cad No.31, Mustafakemalpaşa	2840155	4002215	33	9
+Gümüş Raket Balık Restaurant	Eski Mudanya Cd. No:38, 16960	2892754	4028640	1	9
+BOSB Gümrüklü Tır Parkı	Hipodrom Caddesi 2, Nilüfer	2893637	4022540		9
+Uğur İş Gümüş Kuyumculuk	Hamam Yolu Cd No:57, Odunpazarı	3052083	3977151	33	9
+Gumus Pasta Cafe Bistro	Kızılırmak Mah. Ufuk Üniversitesi Cad., A Blok No: 11 Çukurambar, Çankaya	3281018	3990842	1	9
+Loca Fitness Club gümüşhane	İnönü Mahallesi, Gümüşhane	3948911	4045622	24	9
+Gümüş Otel Düğün Salonu	Hasanbey Mah, Gümüşhane	3947734	4045881		9
+Gümüşhane Final Eğitim Kurumları	Cumhuriyet Caddesi 68, Gümüşhane	3947369	4046115	10	9
+Gümüş İletişim Turkcell İletişim Merkezi	Atatürk Caddesi 31A, Fethiye	2911309	3662226	33	9
+Şehit Ali Gümüş Anadolu Lisesi	Yatırtaş Caddesi 39, Mut	3342890	3663540	10	9
+Gumuldur Niyazi Hepyılmaz Dugun Salonu	İzmir Cad Atatürk Mahllesi, Menderes	2701441	3808568		9
+Yel Degirmenleri Gümbet-Bodrum Arası	Değirmenler Mevkii Eski Çeşme Mahallesi, Bodrum	2741430	3702590	32	9
+Gümüşhacıköy İlçe Milli Eğitim Müdürlüğü	Zübeyde Hanım Blv, Posta Kodu: No: 36, Gümüşhacıköy	3521685	4087453		9
+Bellona Gümüşsuyu Doqu Home Öğütler	Merkez:Mimar Sinan Mah. Selçuk Sokak No: 24, Abdülhamit Mahallesi, Nizip	3779915	3701106	33	9
+Ziraat Bankası Kelkit/Gümüşhane Şubesi	Bahçelievler Mahallesi Zübeyde Hanım Caddesi No: 26 -1 / 1 29600, Gümüşhane	3943488	4012671	12	9
+Gurler Gumusculuk Oltutasi and Hediyelik Esya	Yakutiye	4127790	3990873	33	4
+Gumbet Dragon Chinese Restaurant & Sushi Bar	Ayaz Cd. No:41/A, Bodrum	2740608	3703299	1	9
+Bursa Uludag Gumruk Ve Ticaret Bolge Mudurlugu	"Organize Sanayi Bölgesi, Sarı Cadde, No: 1 / A", Nilüfer	2896877	4023608		9
+Gümüşsuyu Askeri Hastanesi Fizik Tedavi Salonu	Miralay Şefik Bey Sokak 11, Beyoğlu	2898954	4103735		9
+Denizli Gumruk Mudurlugu Organize 2. Kisim	Ali Rıza Öztürk Cd. No:3, Honaz	2924327	3780410		9
+Gumruk Ve Ticaret Bakanlıgı Ek Hizmet Binası	Gazi Mustafa Kemal Bulvarı 4, Çankaya	3285269	3992125		9
+Güçlü Gümüş Takı Tasarım ve Tamir Atölyesi	Anafartalar Caddesi, Köklü Kuyumcular Çarşısı No:14/33, Altındağ	3285847	3994100	33	9
+Gümülcine Kuru Kahve Sanayi ve Ticaret A.Ş. Bursa Şubesi	Cumhuriyet Cd. No:192, Osmangazi	2906027	4018614	2	9
+Has Gümüş Ä°nÅaat YapÄ± Market	Atatürk Cd. No:49, Şuhut	3054854	3853075		9
+Yalova Gümrük Muhafaza Kaçakçılık ve İstihbarat Bölge Amirliği	Yalova-Kocaeli Yolu Cad No:4/1, Çiftlikköy	2943246	4068916		9
+Gumbet 17 Nolu Aile Saglıgı merkezi Saglık ocagı	Zakkum Caddesi 16, Bodrum	2740695	3703691	6	9
+Gümüşhane	Gümüşhane İnönü Mahallesi	3942127	4050991	32	9
+Gümüş Otel	Sahil Mahallesi suleyman sakallı cad Limaniçi No:45 Küçükkuyu, Ayvacık	2660452	3954607	4	9
+Gümüş Otel	Arsuz	3590605	3642382	4	4
+Gümrük Lojmanları	37. Sk, Edirne	2659761	4165365		4
+Selin Gümüş	Saraçlar Cd. Vakıf İş Hanı No:1 Zemin Kat No:34, Edirne	2655342	4167607	33	9
+GÜMÜŞ KlİMa	1007. Sk. No:27/C, Muratpaşa	3073021	3689663		4
+Gumuldur Hipocamp	Gümüldür, Menderes	2704073	3805358		9
+Mimoza Gümüşlük	Yalı Mavkii No:104, Bodrum	2723443	3705677	1	9
+Güzelev Gümüşlük	Bodrum	2723612	3705630	1	4
+Gümüş Kasap	Kayalık Sk. No:41, Ereğli	3142465	4127986	33	9
+Gümüş Anaokulu	697/14. Sk. No: 10/B, Buca	2715192	3835994	10	4
+Osmanlı Gümüş	Melek İşhanı, 1721. Sk. 4 K D:4 D.406, Karşıyaka	2711801	3845589	33	9
+Nadir Gümüş	152. Sk, Kemalpaşa	2741748	3842888	33	4
+Gumus Konak	Koyuncu Sk. No 22, Ula	2832988	3705422	4	9
+Gümüş Sitesi	30. Edirne Sokak 3A, Kırklareli	2720576	4172108		9
+Gümüşpala Anaokulu	Üçgen Sk. No:16, Avcılar	2873623	4098007	10	9
+Gum GYM	İnönü Caddesi 24/1, Kapaklı	2796700	4132074	24	9
+Ortaköy Gümüşçüsü	Demirkapı Cd. Paşan Çarşisi No:15, Bayrampaşa	2891035	4103535	33	9
+Gumus Bufe	İmes Sanayi Sitesi 3.sosyal Tesisleri C Blok No: 5, Ümraniye	2915881	4099891	1	9
+Gumussuyu Restaurant	Büklüm Cd No:71, Çankaya	3286265	3990751	1	9
+Gümrük Avm	Eyüp Caddesi 38, Gaziosmanpaşa	2893582	4106599	19	9
+Nasya Gumus	Çınar Eflatun Sok. 12/A, Merkezefendi	2908583	3777462	33	9
+Toys Gümüş	Ferit Paşa Mah. Kule Cad, Selçuklu	3249259	3788963	33	9
+Peker Gümüş	Yeşil Çınar Blv. 23/B, Yalvaç	3118000	3829649		9
+Gümüştaş Madencilik		3438151	3761607		4
+Pier Gümüş	Ziyapaşa Blv. Akdemir Apt D:28/B, Seyhan	3532032	3699923	33	9
+Gumush Kuafor	Mehmet Akif Ersoy Cd. No :54, Körfez	2973957	4077278	33	9
+Gümüşdere Kıraathanesi	Gümüsdere Köyü Meydan, Pazaryeri	2981806	4002109	24	9
+Karacan Gümüş	Karacan Gümüş, Akın Cd. No:42/D, Yenimahalle	3280874	3996674	33	9
+Gümüş Optik	Yavuz Blv. No:38/A, Pursaklar	3290091	4004351	33	9
+VIP Gumus	Sarayönü Cd. No:36, Eyyübiye	3879113	3715535	33	9
+Gümüş Bilgisayar	Medine Blv. No:23/A, Bağlar	4020033	3792204		9
+Gumushane Lisesi	Valibey Sk. No:23, Gümüşhane	3948825	4045845	10	9
+Gümüşhane DKMP	Aydın Doğan Caddesi 6, Gümüşhane	3948797	4045879		9
+Gumustugra Sitesi	"Müze Sok, Ss. Gümüştuğra Konut Yapı Kooperatifi", Gümüşhane	3946590	4046414		9
+Cesme Gumruk Mudurlugu	Atadağ Cd. No:2, Çeşme	2629712	3832228		9
+Canakkale Gumruk Mudurlugu	Kepez Limanı, Çanakkale	2637957	4010211		9
+Gümüldür Tatil evi	6409. Sk. No:11, Menderes	2699162	3807233		4
+Limon Gümüşlük Restaurant	Kardak Sk. No: 7, Bodrum	2723612	3705943	1	9
+Tashev Gumusluk Restaurant	Ümit Sk. No:26, 48970, Bodrum	2724123	3707339	1	9
+Üç Çeyrek Gümüşlük	Cumhuriyet Cd. No: 63, Bodrum	2725510	3705314	3	9
+Gümbet Anıl Beach	Yarbay Sabri Ergüden Sk, Bodrum	2740205	3703359	4	9
+Gossip Bar/Gumbet	Adnan Menderes Caddesi 1, Bodrum	2740219	3703472		9
+Gümbet Pazar Yeri	Pınar Sk. No:22 D:22, Bodrum	2740373	3703967	33	9
+No Name Bar gümbet	Ayaz Caddesi 8, Bodrum	2740391	3703259		9
+Eraydin Gümrük Müşavirliği	SEVİL 2 İŞ MERK, 1476/1. Sk. 10 K D:1 D 11, Konak	2714338	3844172		9
+Manısa Gumruk Mudurlugu	Yunusemre	2734279	3862882		4
+Özel Gümüştepe Koleji	Nilüfer	2897160	4019092	10	4
+Silivri Gümüşyaka Ortaokulu	Cahit Arf Caddesi 14, Silivri	2804015	4104793	10	9
+Gümüş Bayan Kuaförü	Büyük Fırın Cd. No:27, Yıldırım	2912232	4019282	33	9
+Gümüş Oto Ekspertiz	Hürriyet Blv. No:53/7, Beylikdüzü	2866878	4100174	27	9
+ANC Gümrük Müşavirliği	Adnan Kahveci Blv. Pak Apt No:214 Kat:6 D:11, Bahçelievler	2884789	4099236		9
+Çerkezköy Gümrük Müdürlüğü	Otogar Yanı, İnönü Caddesi No:5, Çerkezköy	2799856	4127853		9
+İmrahor Gümüş Eczanesi	Sevban Mehmet Cd. no 142, Arnavutköy	2874547	4121473	7	9
+Tepe Gümrük Müşavirliği	Kemeraltı Cd, Beyoğlu	2897729	4102501		9
+Doğruer Gümrük Müşavirliği	Yeşilce Mah., Yunus Emre Cad. Doğruer Plaza No:4, Kağıthane	2900365	4109288		9
+Gümüşoğlu Tarım ve Hayvancılık	Ticaret Bölgesi Bulvarı 319, Bolvadin	3103251	3871239		9
+Gümüşçü Tamirci Şevket	Kuyumcular Sk. No:29, Odunpazarı	3051845	3977301	33	9
+Gilhan Gümüş & Saat	İsmet İnönü 1 Cd. Kanatlı Alışveriş Merkezi No:57 k:1, 26130, Tepebaşı	3051379	3977893	33	9
+Firuze Gümüş ve Saat	Çevre Yolu Bulvarı 2, Afyonkarahisar	3053625	3877826	33	9
+Aşçi Gümüş Köfteci	Süleyman Gönçer Sk. No:38, Afyonkarahisar	3054063	3875524	1	9
+RP Taner Gümüş	Perşembe Pazarı Girişi Eski Belediye Yanı, Saat Kulesi Karşısı, Niğde	3467873	3796825	10	9
+Adana Gümrük Müdürlüğü	Barış Blv, Seyhan	3529816	3698304		9
+Reyhan Coskun Gumus	Sivas Blv. 24/1, Melikgazi	3549791	3872340	33	9
+Gümüşler Ahşap AVM	Çamlıtepe Caddesi 220, Altındağ	3291014	3995845	33	9
+Gümüş Panjur ve Cam	23 Nisan Cd. 3 A, Pendik	2923142	4087607	33	9
+Gümüş Optik Gebze	İlyasbey Cd. No: 43/2, Gebze	2943979	4080215	33	9
+Gebze Gümrük Müdürlüğü	Terminal Caddesi 1, Gebze	2946010	4080259		9
+Mavera Gümüş ve Tesbih	Orhan Kemal Cd. No:156 D:F, Altındağ	3294668	3996667	33	9
+Gümüş Yılmaz Yapı	Adatıp Hastanesi Yanı, Şht. Mehmet Karabaşoğlu Cd. No : 71, Serdivan	3035363	4077664	33	9
+Samsun Levent Gümüş	Kale Mah, İlkadım	3633373	4128741	33	9
+Samsun Gumruk Mudurlugu	Liman Içi, İlkadım	3633477	4130037		9
+Akik Gümüş Osmangazi	Ahmet Şireci Blv No:16 D:F, Şehitkamil	3732936	3706433	33	9
+Furkan Gumus Sarayi	Osmanpaşa Cd No:11, Sivas	3701591	3974920	33	9
+Gümüşhane Ülkü Ocakları	Cumhuriyet Caddesi 47, Gümüşhane	3947794	4045917		9
+Gumus Pide Ve Lahmacun	Cami Sk. no 3/B, Gümüşhane	3947960	4045834	1	9
+Gümüşhane DÖLEK KÖYÜ	Dölek Köyü, Gümüşhane	3971228	4048353	24	9
+Gümüşhane DÖLEK KÖYÜ	Dölek Köyü, Gümüşhane	3969436	4046909	24	9
+Mira Gümüş Trabzon	Kahramanmaraş Caddesi 30/1, Ortahisar	3972638	4100621	33	9
+Gumus Nargile Cafe	Bahçeli, Siirt	4193319	3793476	2	9
+Tasis Gaziemir Gumruk Bakanlıgı	Tasiş, Gaziemir	2713854	3830215		9
+Karina Tarihi Gümrük Restaurant	karina, Aydın, 4700 sokak no :330, Söke	2711841	3763186	1	9
+Alora Beach Club Gümbet	Bodrum	2740007	3703185		4
+Royal Pastanesi GÜMBET Şube	Turgut Reis Cd. Avni Kaya İş Merkezi No: 251 / A, Bodrum	2741183	3703892	33	9
+Gümüş Marina Pide Ve Kebap	Burgaz Caddesi 7, Mudanya	2892734	4035521	1	9
+Emek Zekai Gumusdis Muhtarligi	Emek Zekai Gümüşdiş Mahallesi Fevzi Çakmak Caddesi, Posta kodu No:4, Osmangazi	2895421	4025570		9
+Daimon Gümrük & Yeniay Lojistik	Aker Plaza A Blok Kat:5, Bahçelievler	2884970	4099283		9
+Gümüşçü Güney Kuyumcu Tamircisi	Barbaros Cd. No:90, Esenler	2885488	4106100	33	9
+Gümüş Bahçe Kahvaltı salonu	5. Sokak 25, Niğde	3475665	3799746	1	9
+Gümüş Pasta Cafe Bistro	Gazi Mustafa Kemal Blv. 110/A, Çankaya	3284293	3993242	2	9
+Kestel Gümüş Düğün Salonu	Musa Coşkun Sokak 2, Kestel	2921092	4019429		9
+Alkan Kuyumculuk Gümüş ve Otomotiv	Zafer Myd. No:16580 no 5, Gürsu	2919108	4021883	33	9
+Melek Gumus Taki Tasarim	Bağdat Caddesi, Biçener Çarşısı No 355/C D:1, Kadıköy	2907511	4096334	33	9
+Ferdi gümrük malları deposu	Ferdi gümrük malları deposu, Cumhuriyet Cd. 226/A, Bolu	3158203	4072067		9
+Gümüşhane İl Özel İdaresi	Emirler Cd. No:24, Gümüşhane	3949756	4044984		9
+Gümüşhane Merkez Atatürk Ortaokulu	Aydın Doğan Caddesi 45, Gümüşhane	3949029	4045764	10	9
+İkram Saat Gümüş Parfüm	MAHALLE, Hükümet Cd. NO:70/B, İdil	4189328	3733995	33	9
+GÜMÜŞ ELMA Cep Telefonu Aksesuar	Yeni Yol Caddesi 5, Marmaris	2827310	3685497	33	9
+Pera Gümüşlük Evleri Satış Ofisi	Karakaya Mahallesi Sancak Sokak, Bodrum	2723861	3707969		9
+Özel Gümüş Özel Öğretim Kursu	Analiz Apartmanı, İstasyon Cd. No:32/B, Edremit	2702676	3958543	10	9
+Mehmet Yaren Gumeli İlköğretim Okulu	Seyit Onbaşı Caddesi 2, Başakşehir	2878718	4107547	11	9
+Istanbul Teknik Universitesi Gumussuyu Yerleskesi	Beşiktaş	2899585	4104591	10	4
+Gümüşsu Arıtma A.Ş ve Gümüşsu Çevre Laboratuvarı	Değirmen Caddesi 41A, Merkezefendi	2907965	3781045		9
+Elmas Is Gumus Tasarim Atolyesi	Kale Mahallesi Anafartalar Caddesi, Konya Sk. No:25, Altındağ	3286003	3993980	33	9
+Gumruk Ve Ticaret Bakanlıgı Egitim Tesisleri	Balıkhisar Köy İçi Küme Evleri No:792 Akyurt	3299602	4011616		9
+Gümüştaş Hazır Beton Adapazarı Tesisi	Köprübaşı Köyü No:365, Adapazarı	3043412	4079748		9
+Gümüş Tadım Hakiki Et Döneri	Usta Ev Yanı Sk. No: 1/B, Devrek	3195774	4121946	1	9
+Gumushacikoy 2 Etap Toki Konutları	Artıkabat Mahallesi Köprülü Sokak, Gümüşhacıköy	3521984	4088357	4	9
+Mehmet Gümüş Anatolian High School	100. Yıl Cd. No:14, Dulkadiroğlu	3693741	3756660	10	9
+Ülkü Ocakları Gümüşhane İl Başkanlığı	Hasanbey Mahallesi, Cumhuriyet Caddesi, İşhanı No: 47, Gümüşhane	3947801	4045913		9
+Gümüşhane Ağız Ve Diş Sağlığı Merkezi	Halit Zarbun Sk. No:5, Gümüşhane	3948271	4045780	6	9
+Gsb GÜMÜŞHane Merkez GenÇLİK Merkezİ	Fuadiye Cd. No:13, 29000, Gümüşhane	3948561	4045857		9
+Gümüşhane Gençlik ve Spor İl Müdürlüğü	Aydın Doğan Caddesi 46, Gümüşhane	3948987	4045784		9
+Gümüşhane Şehirler Arası Otobüs Terminali	İnönü Cad, Gümüşhane	3947259	4046067	30	9
+Gümüşhane Türk Telekom Fen Lisesi	Bağlarbaşı Mah. Behçelidibi Mevkii No: 47, Gümüşhane	3950314	4043585	10	9
+Ziraat Bankası Köse/Gümüşhane Şubesi	Fatih Mahallesi Mahmut Oltan Sungurlu Caddesi No: 322 29650 Köse, Gümüşhane	3965303	4021080	12	9
+Gümrük Müşteşarlığı Nusaybin Gümrük Müdürlüğü	Nusaybin	4125181	3708022		4
+Gumruk Mustesarligi Tasucu Gumruk Muhafaza Mudurlugu	Silifke	3387785	3631715		4
+Orta Akdeniz Gumruk Ve Ticaret Bolge Mudurlugu	"İsmet İnönü Bul, 5307 Sok", Akdeniz	3463783	3680088		9
+Gumuspala Hizmet Izmir Islami Ilmeler Federasyonu	Emek Mahallesi, 7239 Sok Nu:27, Bayraklı	2713049	3847232	9	9
+Gumuscay Sehit Mehmet Yalcin Ilk ve Ortaokulu	Alaşehir	2864871	3836262	10	4
+Ozel Gumus Ozel Egitim ve Rehabilitasyon Merkezi	Melike Sk No:7, Tepebaşı	3048690	3980139	10	9
+Unsped Gumruk Musavirligi Ve Lojistik Hizmetler A S	Azot Nakliye Ofisleri, No:18, Gemlik	2912086	4041158		9
+Şehit Hüseyin Gümüş İmam Hatip Ortaokulu	01926. No:, 58001. Sk, Şehitkamil	3734538	3707700	10	4
+Gumushane Il Gıda Tarım Ve Hayvancılık Mudurlugu	"Tarım Ve Köyişleri Müd, Gümüşhane, Hasanbey"	3946942	4046191		9
+Dogu Anadolu Gumruk Ve Ticaret Bolge Mudurlugu	TCDD Yanı Tasiş Sundurma Sahası, Tuşba	4338334	3851832		9
+Lastikçi Nöbetçi Lastikçi Gümüşlü Kardeşler Oto Lastik	Canaslan Sk. No:17A, Tepebaşı	3051456	3979502	28	9
+Gümüştel	Gümüştel Sokak 1B, Kemalpaşa	2744833	3845774	33	9
+Gümüşhane	Gümüşhane İnönü Mahallesi	3942291	4050619	32	9
+Gümrük Urla	2126. Sk. No:17, Urla	2677153	3836388	4	3
+Gümüşler Kuruyemiş	22158. Sk, Yenişehir	3456384	3677771	33	3
+SURİ GÜMÜŞ	Mehmetçik Bulvarı 23, Karabağlar	2706944	3839539	33	9
+No.12 Gümüşlük	Kilimci Sokak 12, Bodrum	2723651	3704945	4	9
+LigaLiga Gümüşlük	1120 sokak No:16/5, Bodrum	2723699	3705106		9
+Begonvil Gümüşlük	Kırçiçeği Sk. No:4, Bodrum	2723742	3705208		9
+Gumbet-Bodrum	Gumbet/ BODRUM	2740197	3703587		9
+Nisa Gümüş	Şemsitap Sk. No: 5/A, Kadıköy	2902861	4099113	33	9
+Kardelen Gümüş	Konak Mah, 871 Sk, No:19, P:25, Kızlarğası İş Hanı, Kameralfı	2713341	3842120	33	9
+The Concept Gümüşkonak	Bandırma	2794543	4034350	32	3
+Minel Gümüş	2. Bademli Sk. No:5, Osmangazi	2906284	4018289	33	9
+Gümüş Mobilya	1. Afacan Sk. No:100, Nilüfer	2898818	4022858	33	9
+Gümüştepe Villaları	Ata Cad, Nilüfer	2897051	4019751		9
+Miraç Gümüş	Yıldırım Beyazıt Caddesi 144, Bahçelievler	2883466	4100572	33	9
+Gümüşyalı Sitesi	39. Cd. 5. Sk, Silivri	2803883	4104213	4	3
+Gümüs Makina	Billur sok Trakya Sanayi Sitesi D:3012/B7, Çorlu	2776760	4114302		9
+Derekoy Gumusalan	Dereköy, Kırklareli	2736671	4193281		9
+Gumus Giyim	Hastane Cd. No:10 No:10, Kırklareli	2722027	4173663	33	9
+Tutku Gümüş	Gazi Mustafa Kemal Paşa Mahallesi Atatürk Caddesi, Nar Sk. NO:4/A, Çerkezköy	2800018	4128553	33	9
+Gümüş eğitim	Yüce Tarla Caddesi 58, Bakırköy	2886983	4099033	10	9
+Class Gümüş	Beyazıt Karakol Sokak 3, Fatih	2896532	4100832	33	9
+Gumus Carsisi	Show Market Yanı, Peykhane Sok. Büyük Birol İş Hanı No:104 D:8, Fatih	2897166	4100758	33	9
+Canbay Gümüş	Şemsitap Sk. No: 5/A, Kadıköy	2902861	4099113	33	9
+Gümüşsuyu Ortaokulu	Bestekar İbrahimağa Sokak 1, Eyüpsultan	2894097	4105952	10	9
+İstanbul gümüş	İhsaniye mahallesi Kazımkarabekir caddesi no:8/E Selçuklu, Konya	3248880	3787078	33	9
+Cazibe Gümüş	Ali Galip Kaya Sk. No:16, Uşak	2940502	3867484	33	9
+Gumus Sarayi	Avlu Bostanları Sk. No:8, Beypazarı	3192094	4016677	33	9
+Gumuslu Otomotiv	Camibaşı Sk. no:8, Selçuklu	3251474	3793155	27	9
+Gümüş Sini	Tepebağlar Cd. No:1/E, Talas	3555466	3868693	33	9
+R&S Gümüş	Katip Çelebi Caddesi, Üstkaynarca No:10, Pendik	2926984	4087140	33	9
+Gumusel Restaurant	İstasyon Cad. No:30, Sapanca	3022323	4069410	1	9
+Akyildiz Gümüs	Bankalar Cd, Adapazarı	3040064	4077927	33	9
+Gümüşova Belediyesi	Hürriyet Caddesi 138, Gümüşova	3093719	4084659		9
+Gumusova Ortaokulu	Gümüşova	3093908	4084824	10	3
+Jan Gümüş	İsmet İnönü Cd. 57/A, İskenderun	3616720	3658435	33	9
+Varlik Gümüş	Cumhuriyet Cd. No:218, Artuklu	4073970	3731347	33	9
+Derya Gümüşçülük	Cumhuriyet Cd, Artuklu	4074037	3731359	33	9
+Emir gümüşcülük	Pirinç Sk. No:10/A, Espiye	3871179	4094936	33	9
+MÜSİAd GÜMÜŞHane	Atatürk Caddesi 1, Gümüşhane	3947844	4045875		9
+Gümüşhane University	Kazım Karabekir Cd. No:65, Gümüşhane	3951439	4043619	11	9
+Gümüşkale Pestil	Merkez Mevkii Köy Sok. No:31, Gümüşhane	3969028	4038784	17	9
+VUCA GÜMÜŞ	Çarşı mah.kemeralti sök.bedesten çarşı kat.1, Ortahisar	3972366	4100732	33	9
+Gümüştaş çilingir	Rüzgarlı Sokak 13, Araklı	4005394	4093802	33	9
+Gümüş Su Çanakkale	İsmet Paşa Mah.Trutaş Depoları No:4, Çanakkale	2642699	4014660	1	9
+Aras Gümrüklü Antrepo	No: 34, 136. Cd, Akdeniz	3466754	3682452		3
+Muber Hotel Gümüldür	6221. Sokak 16, Menderes	2700844	3806160	4	9
+Gumuldur Gulkent Sitesi	Barış Caddesi 69, Menderes	2703932	3806308	4	9
+Gümüşlük atlı spor	Çukurbük, Seyir Sokak 1396/4 Gümüşlük, Şişli	2899429	4104882	24	9
+Divers Restaurant Gümbet	Ayaz Caddesi 4, Bodrum	2740303	3703370	1	9
+Yavuz Gümüş Evi	Sevgi Yolu, Atilla Eraslan Sk. No:3 D:A, Buca	2715264	3839095	33	9
+Gürsoy Gümrük Müşavirliği Ltd. Şti.	1472. Sokak 20, Konak	2714575	3843983	4	9
+Kordon Gümrük Müşavirliği A.Ş.	1476. Sokak, Konak	2714409	3844096		9
+Gumus Plaza Optimus	5003. Sokak 2, Bornova	2718118	3844102		9
+Bodrum Gümrük Müdürlüğü	Cumhuriyet Cd. No:4, Bodrum	2743296	3703346		9
+Ricks place gumbet	Ayaz Cd. No:55, Bodrum	2740606	3703451	1	9
+Tekirdag Gumruk Mudurlugu	Atatürk Bulvarı 100, Süleymanpaşa	2749577	4096496		9
+Mine Gumus Taki	Bağdat Cad. 355/C D:2, Kadıköy	2907511	4096350	33	9
+Atlas Gümüş Yarımamul	Molla Fenari Mah. Kürkçüler Pazarı Sok. No:12 / 40 Yeşil Saray İş, Fatih	2896957	4100944	33	9
+Gümüş Alyans Modelleri	Molla Feneri Mahallesi, İskender Boğazı Sk. Karadeniz işhanı No:18/45, Fatih	2896803	4100945	33	9
+SYK Gümrük Müşavirliği	Sarayardı Caddesi, Haydar Yücebaş Sk. No:17, Kadıköy	2903632	4099544		9
+Gür Gümrük Müşavirlik	Yumurtacı Abdi bey Cad, Kadıköy	2906309	4099457	33	9
+Zeytinburnu Gümrük Müdürlüğü	"Sahil Yol, Kennedy Cad, Liman Sok, No: 1", Bakırköy	2889465	4098115		9
+Elif Gumus ve Saat	alifut Başgil metro durağı, Eski Edirne Asf. no:229/a, Bayrampaşa	2889608	4106792	33	9
+Gümüşdere Ilkokulu ve Ortaokulu	Gümüşdere Caddesi 33, Sarıyer	2898522	4123552	10	9
+Gümüş Emlak Gayrimenkul	Bayır Sk. No:8, Beyşehir	3172379	3767597		9
+Güzelyurt Gümüş ve Saat	İsmet Paşa Cd. No:8, 64100, Uşak	2940470	3867944	33	9
+Konya Gümrük Müdürlüğü	Selçuklu	3259330	3798246		3
+Gümüş Alabalık tesisi	Gümüşler, Niğde, Türkiye	3475636	3800146	1	9
+Kayseri Gümrük Müdürlüğü	Melikgazi	3537228	3874023		3
+Ceyhan Gümürdülü Köyü	Ceyhan Gümürdülü Köyü	3566945	3720779	4	9
+Nazar Gümüş Alyans	Sahabiye Mahallesi Boylar Sokak 50/B, Kocasinan	3549237	3872704	33	9
+Gümüştat / Gümüşoğlu Kuruyemiş	Yiğitler Mahallesi 33. Caddesi C/7 Sokak, Yıldırım	2916385	4019220	33	9
+Erbabacan Tesbih ve Gümüş	Kılıçaslan Cd. no:171, İznik	2972403	4042925	33	9
+Dilovası Gümrük Müdürlüğü	608. Sokak 2, Dilovası	2952600	4079427		9
+Gumussuyu Spor Tesisi	Beykoz, Ümraniye	2908196	4103676		9
+Gumussuyu Spor Tesisi	Beykoz, Ümraniye	2908592	4111316		9
+Tak Saat Gümüş	Alemdağ Cd no 74, Ümraniye	2908937	4102485	33	9
+Yildiz Kuyumculuk ve Gumus	Fatih Blv. No:190/b, Sultanbeyli	2926734	4096684	33	9
+Gumusova High School	Merkez Mah., Menderes Cad. No: 15, Gümüşova	3094448	4084588	10	9
+Yagmur GÜMÜŞ Kastamonu	BARUTCUOGLU AVM, Kastamonu	3378073	4138276	33	9
+Selçuklu Gümüş Galerisi	Atatürk Blv, Şahinbey	3737839	3706291	33	9
+Gümrükhanı ciğer salonu	G, 1214. Sk. No:2, Eyyübiye	3878803	3714780	1	3
+Karaköprü Gümrükhanesi Ciğer	Narlık Cd. 33A, Karaköprü	3880908	3722087	1	9
+Gümüşhane İl Müftülüğü	15 Şubat Caddesi 7, Gümüşhane	3948848	4045586		9
+Midyat Nurtaş Gümüş	104. Sk. No:8/C, Midyat	4137539	3741608	33	3
+Artuklu Telkari ve Gümüşçülük	Kocamanoğlu Cd. No:24B, Midyat	4137460	3741586	33	9
+Sadi saat gumus hediyelik	Teomanpaşa Mh Yeşilırmak Cd Mısır Çrş No:B68, Muratpaşa	3071591	3691426	33	9
+T.C. Gümrük ve Ticaret Bakanlığı	Akdeniz	3463786	3680110		3
+Sirius Mi Hotel Gümüldür	Deniz Cd. no:26, Menderes	2701185	3805869	4	9
+Maja Beach Resort Gümbet	Ayaz Caddesi 5, Bodrum	2740342	3703326	4	9
+Bolulu Hasan Usta Gumbet	İsmet İnönü Caddesi 26, Bodrum	2740420	3703757	1	9
+Serap Gumus Sanat Merkezi	313/3. Sokak 12, Buca	2715208	3839167	10	9
+Kuyumcu Ramazan Gümüş Gözlük	143. Sk. No:15, Nazilli	2832690	3791595	33	3
+Salihli Belediyesi Gümüş Kafeterya	Gümüşçayı Cd. No:196, Salihli	2816226	3847237	2	9
+Meşhur Gümülcine Kurukahveci Ahir	Durak Cd. 13A, Osmangazi	2906056	4018709	2	9
+Çatalca Muratbey Gümrük Müdürlüğü	Çatalca	2850828	4107411	22	3
+Şehit Serdar Gümüş Ortaokulu	Dülgeroğlu Sk, Talas	3555135	3868771	10	9
+Ankara Gumruk Musavirleri Dernegi	Mebusevleri Mahallesi Anıt Caddesi Şafak Apt. 8/7 Tandoğan Anadolu, Çankaya	3283707	3993460		9
+Nilgün Design- Osmanlı Gümüş	54. Cadde 9B, Çankaya	3282463	3992456	33	9
+Es Gümüş Saat ve Çanta	22, Prof. Muammer Aksoy Cd, Gölcük	2978458	4072178	33	9
+Emre Gümüş Saat maltepe	Yeniyol Sk. No:1, Maltepe	2913441	4092369	33	9
+Gümüş Cam Balkon Sistemleri	vezir çiftliği mahallesi vezir caddesi no :13/A Başiskele/Kocaeli	2995781	4074175		9
+Gumushacıkoy Saraycık Koyu Yaylası	Gümüşhacıköy	3521577	4087172	4	3
+Gumushacıkoy Saraycık Koyu Yaylası	Gümüşhacıköy	3521523	4087384	4	3
+Özel Gümüş Eğitim Kurumları	Talimhane Cd. No:53, İlkadım	3633423	4128558	10	9
+Karkamış Gümrük Sınır Kapısı	Karkamış Yolu	3799629	3683168		9
+Kırıntı Köyü - Şiran/GÜMÜŞHANE	Kırıntı Köyü, Siran	3899731	4028716	4	9
+Gümüşhane Üniversitesi İlahiyat Fakültesi	Bağlarbaşı Gümüşhane Üniversitesi İlahiyat fakültesi	3951841	4043703	10	9
+Ziraat Bankası Gümüşhane Şubesi	Karaer Mahallesi Atatürk Caddesi No: 56 / A 29000 Gümüşhane	3948155	4045886	12	9
+Aras Kargo Gümüşhane Şubesi	Hasanbey Mahallesi Osmanbey Caddesi No:33A, Gümüşhane	3948288	4045766	21	9
+Sultan Sofrası Şiran-Gümüşhane	Şiran-Kelkti Yolu Üzeri,Şiran Süt A.Ş Karşısı Şiran/GÜMÜŞHANE	3912418	4017866	1	9
+Ögütlü Köyü Kelkit/Gümüşhane	Öğütlü Köyü Kelkit Gümüşhane	3936624	3995626		9
+Kapıkule Tır Gumruk Sahası Mudurlugu	Kapıkule Tır Gümrük Müdürlüğü Sahası, Edirne	2635589	4171790		9
+Ziraat Bankası Gümüşpala/İzmir Şubesi	Gümüşpala Mahallesi 7020 Sokak No: 22 A 35510 Bayraklı İzmir	2713663	3846814	12	9
+Gümüş Kasap Et ve Izgara Salonu	Hava Pilot Yüzbaşı Murat Aydın Cd. No:67 D:1, Menemen	2714561	3862106	1	9
+Gümüşdoğa Su Ürünleri Füme Tesisi	Kızılcakuyu Mevkii Selimiye Yol, Milas	2768062	3736661		9
+Bursa Gumruk Mudurlugu Yeni Tesisler	Bursa Organize Sanayi Bölgesi, Nilüfer	2893748	4022626		9
+İstanbul Gümrük ve Ticaret Bölge Müdürlüğü	Atatürk Cd. No:4, Bakırköy	2882378	4098382		9
+Prof. Dr. Seyit Ali Gümüştaş	Hakkı Yeten Cd. Doğu İş Merkezi No:15 Kat:7, Şişli	2899868	4105528		9
+Tarık Kuyum Gümüş Altın Tamir	Saraçhane Sk. No:10 D:c, Kütahya	2997632	3941998	33	9
+Ankara Tır Gümrük G kapısı	Ankara Lojistik Üssü, Kahramankazan	3259942	4011080		9
+Ziraat Bankası Gümüşova/Düzce Şubesi	Yeni Mahallesi İstanbul Caddesi No: 142 C 81850 Gümüşova Düzce	3093700	4084526	12	9
+Ziraat Bankası Gümüşhacıköy/Amasya Şubesi	Hacıyahya Mahallesi Kemal Paşa Caddesi No: 11 05700 Gümüşhacıköy, Amasya	3521287	4087435	12	9
+Merzifon Dis Hekimi Muammer Gumus	Merzifon Belediyesi Şehit İlker Atan iş merkezi, Yaren Sokak no:2/z3	3546008	4087475	6	9
+Ziraat Bankası Torul/Gümüşhane Şubesi	Kaledibi Mahallesi Cumhuriyet Caddesi No: 5 -1 / 101 29800 Torul, Gümüşhane	3929348	4055650	12	9
+Ziraat Bankası Kürtün/Gümüşhane Şubesi	Aşağı Uluköy Mahallesi Transit Caddesi No: 63 / Z3 29830 Kürtün, Gümüşhane	3908570	4070112	12	9
+Gümüşhane Üniversitesi Kürtün Meslek Yüksekokulu	Gümüşhane Üniversitesi Kürtün Yerleşkesi	3914227	4067237		9
+Gümüşhane Yağlıdere Köyü ve Olucak Köyü	Köyü Parti Mahellesi Cami, Aşağı Dışbudak Küme Evler 17, Gümüşhane	3948319	4045915		9
+Ziraat Bankası Gümüldür-Menderes/İzmir Şubesi	Gümüldür Fevzi Çakmak Mahallesi Gümüldür İzmir Caddesi	2701782	3807419	12	9
+Alfa Gümüş Takı Saat Hediyelik Eşya	Vezir Cd. 28/A, Fatih	2893135	4101041	33	9
+Gümüşhane E Tipi Kapalı Ceza İnfaz Kurumu	Atatürk Caddesi 5, Erzincan	3965118	4040570		9
+Customs Academy GÜMrÜK Ve DiŞ TİCaret EĞİTİM DaniŞManlik Ltd. ŞTİ.	İstanbul Cd. No:83 Kat:5, Bakırköy	2887905	4097877	10	9
+Gümüşhane İl Milli Eğitim Aysın Rafet Ataç Eğitim ve Kültür Vakfı Eğitim Merkezi	Lale Sk. No:3, Gümüşhane	3948164	4046069	10	9

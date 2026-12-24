@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_72_82 3_52_76 3_53_76 3_65_79 3_70_73 3_73_73 3_55_74 3_54_81 3_62_82 3_54_74 3_54_77 3_54_75 3_61_73 3_63_73 3_52_80 3_60_72 3_54_76 3_56_73 3_75_81 3_72_74 3_68_73 3_62_73 3_57_82 3_58_75 3_64_83 3_74_74 3_57_80 3_54_82 3_69_77 3_63_80 3_57_75 3_58_81 3_83_75 3_69_73 3_57_76 3_66_80 3_55_75 3_65_75 3_60_74 3_52_77 3_53_77 3_53_78 3_56_75 3_73_75 3_76_76 3_79_81 3_64_73 3_55_77 3_55_79 3_55_80 3_60_76 3_70_74 3_61_82 3_79_82 3_86_81 3_58_72 3_55_76 3_54_79 3_58_80 3_55_83 3_58_82 3_59_74 3_60_75 3_61_75 3_58_77 3_61_79 3_62_76 3_60_77 3_61_77 3_71_74 3_59_80 3_61_81 3_72_73 3_59_72 3_54_78 3_57_73 3_64_75 3_62_77 3_69_75 3_65_80 3_72_78 3_70_84 3_66_74 3_60_81 3_67_81 3_72_72 3_55_81 3_82_75 3_74_81 3_57_81 3_65_76 3_88_79 3_52_81 3_64_72 3_60_78 3_59_81 3_76_75 3_80_75 3_85_80 3_86_77 3_58_73 3_70_77 3_55_82 3_56_82 3_62_81 3_63_81 3_53_83 3_59_78 3_67_82 3_67_72 3_52_79 3_68_75 3_63_74 3_74_79 3_56_74 3_72_76 3_80_80 3_71_83 3_73_82 3_62_79 3_69_81 3_74_73 3_71_77 3_60_80 3_80_76 3_70_82 3_75_82 3_71_81 3_73_79 3_65_74 3_55_78 3_56_76 3_57_77 3_76_81 3_78_82 3_64_74 3_60_79 3_69_82 3_73_80 3_73_74 3_60_73 3_68_79 3_54_80 3_69_79 3_58_78 3_51_80 3_62_78 3_74_82 3_59_73 3_67_76 3_53_79 3_64_79 3_77_74 3_75_74 3_82_76 3_80_81 3_68_83 3_64_81 3_73_81 3_59_77 3_53_82 3_60_82 3_71_80 3_68_76 3_52_78 3_63_83 3_72_83 3_61_74 3_59_76 3_83_81 3_81_82 3_56_80 3_54_83 3_57_79 3_74_76 3_68_78 3_59_79 3_63_75 3_66_84 3_64_82 3_80_73 3_78_77 3_74_80 3_83_82 3_52_82 3_52_83 3_77_82 3_63_82 3_77_78 3_81_74 3_82_74 3_83_77 3_78_80 3_86_78 3_67_79 3_65_82 3_67_75 3_55_73 3_85_82 3_85_79 3_86_79 3_68_72 3_66_73 3_85_78 3_72_81 3_61_76 3_84_77 3_65_81 3_71_73 3_56_79 3_65_72 3_59_75 3_84_76 3_61_72 3_74_77 3_57_78 3_64_76 3_76_73 3_84_74 3_56_78 3_82_77 3_78_75 3_56_77 3_66_79 3_66_72 3_65_73 3_88_75 3_76_74 3_78_79 3_68_74 3_70_83 3_67_73 3_65_83 3_70_80 3_81_75 3_76_80 3_66_83 3_75_73 3_58_79 3_58_76 3_72_80 3_63_76 3_82_79 3_70_76 3_66_76 3_86_76 3_54_73 3_77_81 3_85_77 3_69_83 3_59_82 3_71_78 3_67_78 3_63_78 3_69_74 3_61_80 3_75_80 3_77_75 3_78_81 3_57_74 3_68_82 3_75_76 3_69_76 3_58_74 3_73_72 3_56_83 3_75_77 3_79_78 3_62_75 3_62_74 3_75_75 3_69_78 3_63_79 3_63_77 3_74_78 3_61_78 3_65_78 3_64_78 3_80_77 3_79_74 3_66_75 3_65_77 3_66_77 3_71_76 3_68_77 3_67_77 3_66_78 3_70_79 3_70_78 3_71_79 3_62_80 3_67_83 3_73_76 3_79_76 3_77_73 3_64_80 3_68_80 3_66_81 3_68_81 3_69_80 3_70_81 3_71_82 3_71_72 3_72_71 3_71_75 3_72_77 3_72_79 3_72_75 3_74_75 3_75_78 3_76_77 3_77_76 3_77_77 3_78_76 3_80_74 3_78_73 3_78_74 3_87_79 3_79_79 3_79_77 3_81_77 3_77_80 3_79_80 3_80_79 3_80_82 3_81_81 3_82_81 3_82_80 3_82_82 3_83_74 3_83_76 3_82_78 3_85_75 3_84_75 3_83_79 3_84_80 3_84_78 3_86_80 3_87_80 3_89_75 3_86_75 3_85_81 3_84_82 3_87_75 3_85_83
+Marisoll	Atatürk Blv. 62a, Kuşadası	2726290	3786475	2	9
+Marriott	Abide-i Hurriyet Caddesi No.142 , Sisli	2898791	4106388	4	9
+Marcello	The Stay Boulevard Nişantaşı Hotel, Harbiye, Teşvikiye Cd. No:41, Şişli	2899269	4105058	1	9
+Marin Hotel	16 Eylül mahallesi, Hürriyet Caddesi, 3053 sokak No: 10/A, Çeşme	2630223	3832475	4	9
+Marda Hotel	Kuyucak Cd. No:32, Karaburun	2651442	3864356	4	9
+Şok Market	Kuğu Sk. NO: 2/A, Ayvalık	2670717	3933923	17	9
+Şok Market	3049. Sk. No: 37, Kepez	3067122	3691771	17	4
+Şok Market	Yasemin Cd. NO:8 D:5,6, Kepez	3066990	3692362	17	9
+Şok Market	Kuzdere Cd. NO: 19 Z101, Kemer	3053785	3659024	17	9
+Şok Market	Şeyh Şamil Cd. NO:14, Manavgat	3142756	3679243	17	9
+Şok Market	Kamil Tunca Cd NO:193/A, Bornova	2719683	3843097	17	9
+Şok Market	ÇELEBİOĞLU MAHALLESİ, PARK MEYDANI NO:2, Sultanhisar	2821484	3788840	17	9
+Şok Market	AHMET TANER KIŞLALI BLV KARATAŞ APT NO: 42/A, Nilüfer	2891501	4022474	17	9
+Şok Market	Bursa Cd. A BLOK 56 A-B, Nilüfer	2892188	4017286	17	9
+Şok Market	48043 SOKAK SARAR APT NO:4A-4B, Onikişubat	3688262	3759479	17	9
+Şok Market	ABDULKADİR ERİŞ CADDESİ NO: 10/2A, Yeşilyurt	3829310	3835284	17	9
+Şok Market	Yıldızlı Mah.Yıldızlı Cad.Yıldız Apt.Nu:1/D, Akçaabat	3960273	4097158	17	9
+Onur Market	Atakent Mahallesi Kuşlar Tepesi Caddesi, No:3/A Atakent, Küçükçekmece	2878984	4105624	17	9
+Onur Market	Büyükşehir Mahallesi Cumhuriyet Caddesi, Ceylan Sokak No:1, Beylikdüzü	2864326	4100264	17	9
+Onur Market	Fatih Cd. No:132 D:134, Arnavutköy	2874022	4118566	17	9
+Cakmak Market	Atatürk Cd. No:71, Dörtyol	3623057	3683690	17	9
+Margi Hotel	Atatürk Blv No:208 D:H, Edirne	2658121	4166070	4	9
+Kervansaray Marmaris	316. Sk. No:2, Marmaris	2825377	3685575	1	4
+Tespo Marmaris	Mustafa Kemal Paşa Blv. No:3, Marmaris	2825485	3685758	17	9
+UFit Marmaris	145. Sk. No:9, Marmaris	2825762	3685374	24	4
+Netsel Marina	Netsel Marina, Marmaris	2827808	3685171		9
+Alice Marmaris	Barbaros Cd. No:209, Marmaris	2827575	3685257		9
+Tostkolik Marmaris	48. Sk. No:12, Marmaris	2827216	3685648	3	4
+Maradona Restaurant	Kumluk Yolu No:30, Datça	2768640	3672401	1	9
+Hotel Mare	Hürriyet Cd. No:29, Datça	2768991	3673078	4	9
+By Marrakech Cafe	3805. Sk. No:23/B, Kepez	3065858	3690278	2	4
+Hotel Marsala	Çukurbağ Yarımadası, Demokrasi Cd. Melih Temiz Yürek Sk. No:12, Kaş	2959200	3618678	4	9
+Meyhane Marina	Liman Cd. No:40/A, Konyaaltı	3060697	3683389	1	9
+Alya Market	1017. Sk. No: 48, Muratpaşa	3075683	3689693	17	4
+MACFit MarkAntalya	Kazım Özalp Caddesi, Selçuk Mah No:84, Muratpaşa	3070409	3689320	24	9
+MarkAntalya Mall	Kazım Özalp Cd. No:84, Muratpaşa	3070431	3689270	19	9
+The Marmara Antalya	Lara Cd. No:56, Muratpaşa	3073864	3685676	4	9
+Marks and Spencer	Suadiye Mahallesi, Bağdat Caddesi.368, Şaşkınbakkal, Kadıköy	2907661	4096265	33	9
+Kale Market	Atatürk Cd. No: 312, Rize	4051496	4102632	17	9
+Mersin Marina	Adnan Menderes Blv. No:33, Yenişehir	3457094	3677163		9
+Maren Karaoke	Güllerpınarı Mah Ahmet Asım, Ahmet Tokuş Blv. no:32, Alanya	3200901	3654376		9
+Çetinler Market	2, Gıdacılar 3. Cd, Efeler	2786661	3784533	17	9
+Marde Hotel	H. Okan Merzeci Bulvarı No:580, Yenişehir	3457378	3678472	4	9
+Club Marvy	Cumhuriyet Mah. 3008 Sokak, No: 1 Kesre Koyu, Menderes	2711023	3800734	4	9
+Media Markt	Akçay Cd. No: 101, Gaziemir	2713475	3833871	33	9
+Media Markt	Mithatpaşa Cd. No:1442, Balçova	2705518	3839535	33	9
+Media Markt	Merkez Mah, Müze Blv. No:1, Efeler	2786094	3784520	33	9
+Media Markt	Yeni Yalova Blv. Anatolium AVM No:487, Osmangazi	2905420	4026694	33	9
+Media Markt	Marmara Park, 1. Sok No:31, Beylikdüzü	2866050	4100916	33	9
+Media Markt	İsmail Erez Blv, Bakırköy	2888454	4099949	33	9
+Media Markt	Paşa Cd Forum İstanbul AVM, Bayrampaşa	2889861	4104559	33	9
+Media Markt	AXİS Avm, Cendere Cad. No:48, Kağıthane	2898204	4108623	33	9
+Media Markt	Mecidiyeköy Yolu Cd. Trump Towers No:12, Şişli	2899210	4106809	33	9
+Media Markt	Hacı Sabancı Blv. Optimum AVM No:22, Yüreğir	3534020	3699076	33	9
+Media Markt	Sivas Blv. Forum AVM No:24, Melikgazi	3549703	3872339	33	9
+Media Markt	Güney Yanyol Caddesi 310, Gebze	2944215	4079556	33	9
+Media Markt	Demokrasi Cd. 2/B, Ataşehir	2908564	4098867	33	9
+Media Markt	Outlet AVM, Optimum, Ayaş Ankara Yolu Blv. D:93A/208, Etimesgut	3263167	3996523	33	9
+Media Markt	Burda AVM, Ömer Türkçakal Blv. 7 41, İzmit	2994625	4075685	33	9
+Media Markt	Yozgat Bulvarı 99 Ovacık Mevkii Etlik Ovacık Mevkii Etlik, Keçiören	3282407	4001721	33	9
+Media Markt	Somunoğlu Caddesi, MNG AVM No:83, Yakutiye	4125151	3991121	33	9
+Marko Pasa	İnciraltı Cd, Balçova	2703503	3840845	1	9
+Marko Paşa	Adnan Menderes Caddesi, 45615 No:101/A, Alaşehir	2851570	3836051	33	9
+Marchica Brasserie	Lebedos Caddesi 3A, Menderes	2700435	3806509		9
+E Havuz Market	Farilya mah, İnönü Cd. 3/6, Bodrum	2734348	3711726		9
+Maride Cafe	Adliye caddesi , Adalet İş Merkezi c blok 17 /6, Bodrum	2738254	3704812	33	9
+HongKong Marina	Atatürk Bulvarı 190, Kuşadası	2726447	3786926	4	9
+Mardin Mutfagi	Nazmi İlker Sk. No:5, Maltepe	2914129	4093749	1	9
+Kafe Mare	1483. Sk. No: 3 / B, Konak	2714357	3843735	2	4
+The Marmara Bodrum	Sulu Hasan Cd. No:18, Bodrum	2744099	3704213	4	9
+Av Market	İzmir Blv. No:81, Merkezefendi	2908697	3778883	33	9
+Marmara Forum	Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888617	4099695	19	9
+Marina meyhanesi	Yeşilköy mahallesi istasyon caddesi, Mürvetli Sk. No:4, Bakırköy	2882256	4095834	1	9
+JW Marriott	Atakoy 2-5-6 Kisim Mah Rauf Orbay Caddesi No 2/1 L B, Bakirkoy	2885271	4097471	4	9
+JW Marriott	Kemankes Karamustafa Pasa, Kemankes Caddesi No 49/8, Beyoglu	2897924	4102409	4	9
+JW Marriott	Kizilirmak Mah. Muhsin Yazicioglu Cad. No: 1 Sogutozu, Çankaya	3280700	3990959	4	9
+Marmara Park	Çelebi Mehmet Cad. 33A, Esenyurt	2866008	4100924	19	9
+Marmaraereğlisi Belediyesi	Perinthos Caddesi No:1, Marmaraereğlisi	2795340	4097639		9
+Biçen Market	Belediye Cd. NO:1, Küçükçekmece	2879970	4100153	17	9
+Mari Lüleburgaz	Ayvalı Köy Yolu Küme Evler 111, Lüleburgaz	2729988	4144006	1	9
+Mare Optik	Vezir Cd. 47/A, Fatih	2893147	4101017	33	9
+Martinenz Hotel	Koska Cd. No:6, Fatih	2895737	4100911	4	9
+Maranda Döner	Hamidiye Cd. No:4, Fatih	2897545	4101496	1	9
+Üçler Market	Kurtuluş Cd. No:5/A, Şişli	2898435	4105227	17	9
+Onda Marina	Mersin Balığı Sk. No:1, Sarıyer	2897622	4125222	1	9
+The Marmara Şişli	Mecidiyeköy, Ortaklar Cd. No:30, Şişli	2899704	4106334	4	9
+Da Mario	Etiler Mah. Nispetiye Cad, Dilhayat Sk. No:7, Beşiktaş	2903222	4107871	1	9
+Maraş Çorbacısı	Şehir Cd. No:29, Meram	3246379	3786322	1	9
+Marwa Hotel	Asarcıklı Cd. No:80, Odunpazarı	3052533	3977354	4	9
+Tetik Market	Belediye Cd. No:40, Sandıklı	3027293	3846613	33	9
+Güney Marina	Adnan Menderes Bulvarı, 82072. Sk. No:12, Çukurova	3529922	3706459	1	9
+Maromi Ankara	Jose Marti Cd. No:2 Divan, Çankaya	3285870	3987774	1	9
+Marrakesch Hotel	Manastır Yolu Cd No:28, Tuzla	2929467	4081660	4	9
+Marka Market	Kurtuluş Sokak 66, İnegöl	2951082	4006572	17	9
+Viaport Marina	Cami Mh Balıkçılar Sokak U Blok 20 U, D:226, Tuzla	2931751	4081579	19	9
+Marina Aquapark	Balıkçılar Sokak 20, Tuzla	2931205	4081468	32	9
+The Marmara Suadiye	Bağdat Cad. No:435, Kadıköy	2908187	4096000	32	9
+Marin Gurme	metropol avm cadde katı, Ertuğrul Gazi Sk, Ataşehir	2912238	4099396	3	9
+marmara Köylüce	Dedepaşa Cd No:34, Pendik	2932753	4093501		9
+Marin Balık	Liman Sk. No : 20, Şile	2960953	4117832	1	9
+Shell Marina	Metro Dinlenme Tesisi, Dörtdivan	3207573	4075351	14	9
+Boztepe Market	Ahmet Uncu Caddesi 112, Onikişubat	3690586	3757770	17	9
+Başak Market	1018. Sk. No:1, Silopi	4246540	3724377	17	4
+Mardinpark Hastanesi	13 mart mahallesi yenişehir, Artuklu	4072093	3732442	20	9
+Maridin Hotel	1. Cadde 455, Artuklu	4073046	3731311	4	9
+Marangozlar Kahvesi	75. Akın sokak no 47, Artuklu	4074085	3731322	2	9
+Mardin Kebapçısı	Ferhat Yılmaz Cd. 6/a, Altınordu	3789589	4097524	1	9
+Afta Market	İnönü Cd. No:32, Giresun	3837970	4091302	33	9
+Marenda Cafe	Plaj Sk. No:5, Akçaabat	3960266	4101545	3	9
+Kirmizi Market	4 Cihad Sok Mustafa Kemal Paşa Mah Fatsa	3749839	4103116	17	9
+Strawberry Marina Hotel	1065. Sk. No:10, Çeşme	2630345	3831731	4	4
+Elite World Marmaris	İstiklal Cd. No:6, Marmaris	2823365	3680091	4	9
+Labranda Mares Marmaris	Atatürk Cd. No:64, Marmaris	2824269	3682381	4	9
+Marmaris Gold Center	Sirinyer Mah Altıntas Sok. No:1, Marmaris	2824862	3684039	33	9
+Marmaris Park Hotel	İçmeler Mah. Atatürk Cad. No:60, Marmaris Park Otel	2824195	3681626	4	9
+Marmaris Begonville Hotel	170. Sk. No:4, Marmaris	2825678	3684842	4	4
+Supreme Marmaris Hotel	171. Sk. No:6, Marmaris	2825386	3684975	4	4
+MBA Okulları Marmaris	İnönü Cd. No:34, Marmaris	2825709	3685143	10	9
+Club Karakas Marmaris	112. Sokak 25, Marmaris	2826287	3685657	4	9
+Trio Tours Marmaris	20. Sk, Marmaris	2827768	3685535		4
+Ottowatch Netsel Marina	Netsel Marina, Avm 11 Z2 No: 38, Marmaris	2827849	3685362	33	9
+Books & Coffee Marmaris	Barbaros Cd. No: 203, Marmaris	2827538	3685239	2	9
+TEB Marmaris Şubesi	Ulusal Egemenlik Cd. No:24, Marmaris	2827087	3685708	12	9
+MarmarİS TİCaret Odasi	350. Sokak, Marmaris	2824558	3685770		9
+TT Emlak Marmaris	Adnan Menderes Cd, 263. Sk. No:2, Marmaris	2824394	3685536		9
+Marmaris Go Karting	Fatih Sultan Mehmet Caddesi 8A, Marmaris	2824697	3684145		9
+DeLboy Market Marmaris	Şht. Ahmet Benler Cd. no:44, Marmaris	2824610	3684956	17	9
+Marmaris Yacht Marina	Marmaris Adaköy Yolu	2830945	3681805		9
+Marmaris Bay Resort	Yolu no:47, Marmaris	2831384	3682104	4	9
+Angel's Marmaris Hotel	Merkez Küme Evleri No:52, Marmaris	2811263	3676976	4	9
+Marmaris Bal Evi	Marmaris	2820443	3675863	21	4
+Marina Restaurant Cafe	Cumhuriyet Meydanı, Kaş	2964142	3619936	1	9
+Casa Margot Hotel	Abdi İpekçi Cd. No:23, Fethiye	2910417	3662138	4	9
+Mara Palace Hotel	504. Sokak 8, Fethiye	2911396	3662405	4	9
+Kas Marin Restaurant	Andifli Mah. Bucak Denizi Acısu Mevki Fener Yanı No 60, Kaş	2961530	3620805	4	9
+Banio Yapı Market	Uncalı Mahallesi 32.Cadde Çayırlı Pınarlar Sitesi, A-1/A-2 Blok 1, D:2, Konyaaltı	3062615	3688175	33	9
+Adrasan Margarita Otel	Deniz Cd, Kumluca	3046682	3629480	4	9
+Metro Market Antalya	Sarısu Mahallesi 154 Sokak No:4, Konyaaltı	3059495	3684207		9
+Gypsophila Club Marine	Başkomutan, Atatürk Cd. No:151, Kemer	3057030	3670406	4	9
+Qualista Restaurant Marina	Yalı Cd. 5/A, Kemer	3057092	3659944	1	9
+Club Marco Polo	Club Marco Polo Tatil Köyü, Kemer	3055765	3654776	4	9
+Puding Marina Hotels	Selçuk Mahallesi Mermerli Sokak, Kaleiçi No:17, Muratpaşa	3070416	3688393	4	9
+Marco Terrace Restaurant	Hıdırlık Sk. No:54, Muratpaşa	3070390	3688152	1	9
+Simply Vegan Market	Mustafa Kök Sitesi No:21, Muratpaşa	3076770	3685518	1	9
+Titanic Mardan Palace	Kundu Mahallesi Yaşar Sobutay Bulvari No: 450/1, Aksu	3092026	3685884	4	9
+Mary Hotels Alanya	Marina Sk No:7, Alanya	3178280	3660683	4	9
+Mare Bungalow Büyükeceli	Site İç Yolu, Gülnar	3357892	3615961	4	9
+Sahil Martı Hotel	Mersin - Silifke Otoyolu 825/A, Mezitli	3450761	3672777	4	9
+Eco Marine Residence	Kemal Uysal. Sk no 10, Alanya	3212986	3646096		9
+Iskele Marin Restaurant	mersin marina, Yenişehir	3457130	3677159	1	9
+Midpoint Mersin Marina	Adnan Menderes Blv. Marina AVM No: 33F, Yenişehir	3457048	3677093	1	9
+Vox Maris Resort	508. Sk. No:1, Manavgat	3140458	3677075	4	4
+Özsüt Mersin Marina	Adnan Menderes Blv. No:33 D:F, Yenişehir	3456970	3677060	2	9
+Port Marina Hotel	Yeni Mahallesi, Orman Caddesi No:62, Karataş	3539049	3656840	4	9
+Metro Market İzmir	Maltepe Mahallesi Anadolu Caddesi 8108 Sokak, Çiğli	2707158	3848970		9
+Ada Marin Otel	Neyzen Tevfik Cd. No:142, Urla	2679565	3835490	4	9
+Martı Beach Hotel	Deniz Tutum Sk. No: 2, Kuşadası	2724093	3784176	4	9
+Marla Didim Otel	Çamlık mah, Yunus Cd. no:14/1, Didim	2727292	3735388	4	9
+Club Marma Hotel	4275 Sok, Bodrum	2729854	3697045	4	9
+SEPHORA YALIKAVAK MARINA	Çökertme Caddesi, Muğla	2728411	3710215	33	9
+Ayan Yapi Market	Atatürk Cd. No:16 D:1, Bodrum	2730530	3710011	33	9
+Suadiye Marmaris Kuşadası	Sevgi Sokak 5A, Kuşadası	2725916	3786105	2	9
+Kılıç Balık Market	Kemikler Mh. Milas Bodrum Karayolu 18.km, Güvercinlik Yolu No:15/A	2764966	3720825	1	9
+Izmir Marriott Hotel	Akdeniz Mahallesi Gazi Bulvari No 1 Alsancak, Konak	2713194	3842481	4	9
+Marilen Atelier Pâtisserie	1387 Ümran Baradan Sokak No: 1 / E, Konak	2713958	3843238	33	9
+Unal Peynircilik Market	Londra Asfaltı Cd No:73, Malkara	2691814	4088514	33	9
+Güre Marina Restaurant	İzmir Çanakkale Yolu No:23, Edremit	2687843	3958615	1	9
+Hotel Marin Hoşköy	Şarköy	2731707	4071373	4	4
+Etiler Marmaris Büfe	Nisbetiye Cd 34/A, Beşiktaş	2901929	4107574	3	9
+Espressolab Bodrum Marina	Neyzen Tevfik Cd. No: 142/1, Bodrum	2742270	3703563	2	9
+Sarıoğlu Maraş Dondurma	Adnan Menderes Blv. No:50, Efeler	2784447	3784297	33	9
+Marmara Fish Restaurant	2, Sahil Yolu Cd, Bakırköy	2883861	4095914	1	9
+Marmara Ağrı Merkezi	Bakırköy	2887708	4097741	6	4
+FURPA Marketler Zinciri	Çiçek Caddesi 17, Nilüfer	2891212	4023203	17	9
+Halkbank Marmaraereğlisi Şubesi	Atatürk Bulvarı, Palmiye Sk. No: 1, Marmaraereğlisi	2794834	4097098	12	9
+West Istanbul Marina	Ulusum Cd. No:28, Beylikdüzü	2865958	4096368		9
+Maryco Cafe Restaurant	Barış mah ,Samsun CAD. -B4 blok no:14/4 iç kapı no:14/4, Kır Sk., Beylikdüzü	2865436	4100491	1	9
+Metro Gross Market	İMES Cumhuriyet Bulvarı 1, Ümraniye	2916063	4100322	17	9
+Honda Plaza Marmara	Yakuplu Mah. Sanayi Cd, Haramidere Sanayi Sitesi No:1/B, Beylikdüzü	2868401	4100418	33	9
+Marmara Suit Hotel	Marmara Cd. no:16, Avcılar	2872205	4098061	4	9
+Ekomini Market VE TEKEL	1. Cadde 13, Kapaklı	2797258	4133437	18	9
+San Marco's Caffe Shop	Türkçü Sk. NO:9 C D:1, Bakırköy	2887237	4097889	2	9
+Sephora Marmara Forum	AVM MALL, Osmaniye Mah. Çobançesme Kosuyolu Blv. No:3 Bakirköy 3	2888583	4099681	33	9
+Metro Toptancı Market	Turhan Cemal Beriker Blv, Seyhan	3525067	3699507	33	9
+Marmara Balık Lokantası	Çağla Sok. no:25, Üsküdar	2906541	4100550	1	9
+Mare Mosso Coffee	Leblebiciler Sk. No:40/b, Fatih	2894642	4103418	2	9
+Marbella CAFE Restaurant	Çayıroğlu Sokak 32, Fatih	2897481	4100269	1	9
+Resat Balik Market	Sahne Sk. 8/B, Beyoğlu	2897739	4103452		9
+Reşat Balık Market	Bağdat Cad. no 476/c, Kadıköy	2908833	4095652		9
+Maria's Cheesecakes Gayrettepe	Süleymanbey Sokak 5/1, Beşiktaş	2900636	4106489	2	9
+Marie Antoinette Chocolatier	Barbaros Blv. No:2, Beşiktaş	2901671	4106681		9
+Sarıyer Market Bahçeköy	Adnan Menderes Cd. No :45, Sarıyer	2899278	4117978	17	9
+Sarıyer Market Maden	Kilyos Cd. No:189, Sarıyer	2903816	4118863	17	9
+Marla Restaurant&Bistro	Karakurt Yolu 3. Km, Pamukkale	2911836	3776389	1	9
+Maruf Türbeönü Lokantası	Şht. Nazım Bey Cd. No:13, Karatay	3250462	3787172	1	9
+Cappadocia Marriott Hotel	Ürgüp Cd. No:98, Nevşehir	3475258	3863108	4	9
+Karaca Av Market	Abdi İpekçi Cd. 10/A, Seyhan	3531709	3701739	33	9
+Marlinda Lokanta & Cafe	Dumlupınar Blv. No:164, Çankaya	3277562	3990908	1	9
+Kahvecioğlu Oto Market	Büyük Oto Ticaret Merkezi Sanayi Cd. No.18, Otosansit Sanayi Merkezi, Yıldırım	2916012	4019299	33	9
+Hotel Blue Marine	Yakut Sokağı No:6, Pendik	2928206	4085570	4	9
+Dodo Marin Restaurant	Çınarlı Sokağı No:54, Tuzla	2927867	4082402	1	9
+Sanatkar Marmara Et	Nazan Sokağı, Tuzla	2929627	4083854	1	9
+Marmaracik İMren Izgara	Marmaracık, Marmaracık Köyü İç Yolu, Yenişehir	2944204	4023986	1	9
+Marin balık restaurant	Üsküdar-İçerenköy Yolu Cd. No:22, Ataşehir	2910426	4097353	1	9
+Media Markt Hilltown	Hilltown, Siteler Yolu No:1 No:29, Maltepe	2912217	4095247	33	9
+Kepez Yapı Market	Eryaman Optimum Avm Kavsagı, Altındağ	3263579	3996702	33	9
+Konca Av Market	Gazi Erdoğan Gürkan Cd. No:11/A, İzmit	2995020	4077142	33	9
+Open Cafe Marina	Belediye Cd. No:6, Atakum	3623016	4136802	2	9
+Marin Otel ve Restaurant	Atatürk Bl. No:202, Atakum	3628210	4133365	4	9
+Metro Market Samsun	Muhammet İkbal Cd, Canik	3634822	4126444	17	9
+Marina Otel Amasra	Gen. Mithat Ceylan Cd, Amasra	3238783	4174888	4	9
+Taşdemir Detay Market	60011 Nolu Cadde No:150 D:2, Şehitkamil	3743669	3707816	33	9
+Mardin Airport Hotel	Mardin Havalimanı Yanı, Kızıltepe	4063700	3723607	4	9
+Anemon Mardin Otel	Yenikent 9153 sokak 11, Kızıltepe	4063550	3723829	4	9
+VakıfBank Mardin Şubesi	13 Mart Mahallesi Vali Ozan Caddesi No:76/A Artuklu/Mardin	4071924	3732475	12	9
+Sadık Künefe Mardin	Samanyolu apartmanı, Yenişehir SSK Caddesi, Kardelen Sk. 1/A, Artuklu	4072407	3731943	33	9
+Park Dedeman Mardin	Ömerli Cad No:29, Artuklu	4075659	3732772	4	9
+Mardin Osmanlı Konağı	1. Cadde No:157, Artuklu	4074232	3731409	4	9
+Metro Market Diyarbakır	Bağcılar Şanlıurfa Bulvari No:207 D:207, Kayapınar	4014206	3791826		9
+Revan Restoran Mardin	152. Sokak, Artuklu	4073502	3731263	2	9
+Mardin Ulu Camii	91. Sk. No:26, Artuklu	4073953	3731275	8	4
+Caffe Del Marnero	Hamamçimeni çarşısı, Atatürk Blv. no 75/B, Akçaabat	3956565	4102479	1	9
+Ordu İdeal Market	Zübeyde Hanım Cd, Altınordu	3788908	4097656	19	9
+Marina Tatil Köyü	Ormanlı Köyü Urzuma Mevkii 26. Sokak, Artvin	4177932	4124067	24	9
+Mars Otel Artvin	Çiftlik Sk. No:49, Artvin	4181462	4116707	4	9
+Maruf Kahvaltı & Unlu Mamülleri	Pr. Ahmet Taner Kışlalı Sokak 24, Çanakkale	2641349	4013726	1	9
+Atlantis Waterpark (Marmaris Waterpark)	212. Sokak 3, Marmaris	2825475	3684311		9
+Marmaris Begonville Beach Hotel	207. Sk. No:84, Marmaris	2825630	3684420	4	4
+Halkbank Marmaris Sahil Subesi	Atatürk Cd. No:50 D:1, Marmaris	2826328	3684997	12	9
+Marmaris Sabanci High School	Atatürk Cd. No:2, Marmaris	2827025	3685333	10	9
+Bono Good Times Marina	Barbaros Cd. No:269, Marmaris	2827750	3685342	1	9
+Why Not Bar - Marmaris	Siteler mah, kemal seyfettin elgin blv\n, Marmaris	2827568	3685212		9
+Pizza Locale Marmaris Marina	Barbaros Cd. No:257, Marmaris	2827705	3685327	1	9
+Konyalı Etli Ekmek Marmaris	48. Sk. No:6, Marmaris	2827192	3685578	1	4
+Marmaris Çağdaş Bilim Koleji	245. Sokak 38, Marmaris	2826672	3686046	10	9
+My Marina Select Hotel	Hürriyet Cd. No:27, Datça	2769009	3673090	4	9
+Marimare Beach & Bungalow Hotel	Orhaniye Mahallesi AŞAĞI KEÇİBÜKÜ KÜME EVLER Kapı No:140 /1, Marmaris	2812935	3676517	4	9
+Voxx Marmaris Beach Resort	Hisarönü Mahallesi Limanbaşı Sok. No:26, Marmaris	2812904	3679855	4	9
+MediaMarkt Antalya MarkAntalya AVM	84 Abdi İpekçi Caddesi, Muratpasa	3070336	3689238	33	9
+Residence Inn by Marriott Antalya	Burhanettin Onat Cd. NO:76, Muratpaşa	3071718	3688019	4	9
+Mareşal Fevzi Çakmak İlkokulu	Cihangir Mh., Kirazlı Cd., Kartopu Sk. No:9, Avcılar	2870829	4098380	10	9
+Maraşlioğlu Performance Oto Servis	Kepez	3072619	3694011	27	4
+Mary Palace Resort and Spa	Cumhuriyet Cd. No:2/1, Manavgat	3130539	3682212	4	9
+Burger King - Marina Avm	Mersin Marina, Adnan Menderes Blv. No:33, Yenişehir	3456856	3677056	3	9
+D-Marin Turgutreis Marina	Gazi Mustafa Kemal Blv. No:24, Bodrum	2725808	3700186		9
+Delta Hotel Marriott Bodrum	Sanatçı Evleri Cd. No:29, Bodrum	2729475	3712165	4	9
+Yenifoça Meşhur Dondurmacım Maraş	Ali Stair Cd. No:81, Foça	2683514	3874252	33	9
+Burhaniye Marina Boutique Hotel	Ayhan Özerdem Cd. No:14, Burhaniye	2692710	3948319	4	9
+Cumhuriyet Balık & Av Market	Sanayi Caddesi 9, Efeler	2785095	3784277	33	9
+Akyaka Villa Marine Otel	İnişdibi Cd. No:65, Ula	2833680	3705616	4	9
+Marigold Thermal and Spa Hotel	1.murat Cad.57 16070, Osmangazi	2901866	4020104	4	9
+39 Kalamiş Marina Hotel	Münir Nurettin Selçuk Cd. No:28-30, Kadıköy	2904119	4097587	4	9
+Media Markt Tekira Branch	Tekira AVM, Hükümet Cd. No:186, Süleymanpaşa	2750433	4097783	33	9
+Marmara Kavakli Kent Sitesi	Mustafa Kemal Cd. Marmara Kavaklıkent Sitesi Hasdenk Apartmanı D:4, Beylikdüzü	2865515	4097572		9
+Balkon Cafe Etiler Marina	Kocatepe Cd. No:287, Beylikdüzü	2865427	4097404	2	9
+Beylikdüzü Marmara Akademi Cimnastik	Akdeniz Cd. NO:8, Beylikdüzü	2865746	4100501	24	9
+Swatch Marmara Park Mall	33A Çelebi Mehmet Caddesi, Esenyurt	2866010	4100928	33	9
+Happy Moons Marmara Park	Mevlana Mah. Çelebimehmet Cad. No:33A Marmarapark AVM No:C409, Esenyurt	2865749	4101041	1	9
+Kumburgaz Marin Princess Hotel	Kamiloba Mah. İstanbul Cd. No:478/1 – Kumburgaz / B.Çekmece /, Büyükçekmece	2843745	4103667	4	9
+Marmaris Büfe Bakırköy 1964	İncirli Cd. No:38 D:B, Bakırköy	2887239	4098600	3	9
+Swatch Marmara Forum AVM	3 Çobançeşme Koşuyolu Caddesi, Bakırköy	2888621	4099675	33	9
+Mövenpick Istanbul Marmara Sea	Abay Cd. No:167, Zeytinburnu	2890724	4098630	4	9
+Aloft by Marriott Istanbul Karakoy	Bankalar Cd. No 33, Beyoğlu	2897191	4102473	4	9
+Super Mario Emin Usta	Makaracılar Cd. No:17, Beyoğlu	2897068	4102241	1	9
+Marmara Üniversitesi İlahiyat Fakültesi	Mahir İz Cd, Üsküdar	2903642	4102015	11	9
+Uğur Yapı Market Ortaköy	Dereboyu Cd. No:91/B, Beşiktaş	2902456	4105117	33	9
+Da Mario Ristorante and Pizzeria	Pınar Mahallesi, Katar Caddesi, İstinye Park AVM No:11 D:519, Sarıyer	2903162	4110976	1	9
+Istanbul Marriott Hotel Pendik	Tevfik İleri Cd No:209, Pendik	2927056	4086953	4	9
+ÖZre Marine Services DenİZcİLİK A.Ş.	Akgül Sk. No:4/A, Tuzla	2929395	4084365		9
+Burger Yiyelim Viaport Marina	Balıkçılar Sokak U Blok 20 U, Tuzla	2931702	4081700	3	9
+Marina Balık Lokantası Kozyatağı	Can Sokak 2A, Kadıköy	2909272	4096718	1	9
+Istanbul Marriott Hotel Asia	Kayışdağı Cd. No:3, Ataşehir	2910168	4098079	4	9
+Paça Evi Maraş Paçacısı	Poyraz Cd. No:5/B, Ümraniye	2912824	4102034	1	9
+Anatolium Marmara Alisveris Merkezi	Soğanlik D-100 Kuzey Yanyol No:72, Kartal	2917581	4091824	19	9
+Markabahce Et Mangal Kahvaltı	Ömerli Cd. No:153, Çekmeköy	2934060	4108728	1	9
+Emir Balik Market and Restaurant	Alparslan Blv. 36/A, Atakum	3627057	4133272	1	9
+Hilton Garden Inn Mardin	Barış Cd. No:29, Artuklu	4071409	3731857	4	9
+Mardin Eğitim ve Araştırma Hastanesi	Mardin Training and Research Hospital, Vali Ozan Blv. No:4 Sk No:3, Artuklu	4070697	3733674	5	9
+Ramada Plaza by Wyndham Mardin	Beldesi Omerli Caddesi No 31 3.km, Artuklu	4075362	3732695	4	9
+Residence Inn by Marriott Trabzon	Muratlı Cd, Yomra	3982943	4096426	4	9
+Alacati Marina Palace Butik Otel	Alaçatı Mahallesi 18000 Sokak, Liman Mevkii No:39, Çeşme	2638017	3825717	4	9
+Casa De Maris Spa & Resort Hotel	100. Sokak 2, Marmaris	2824245	3682948	4	9
+Sunset Marmaris Boutique Hotel and Spa	Barbaros Cd. No:39, Marmaris	2827394	3685009	4	9
+Ziraat Bankası Marmaris Muğla Şubesi	Kordon Cd. No:14, Marmaris	2827283	3685205	12	9
+Comet Deluxe Hotel & Resort Marmaris	No:, Mehmet Akif Ersoy Cd, Marmaris	2824273	3685373	4	9
+Blu Brezza Butik Marin Hotel	Limanbasi Mevkii, küme evleri no 130, Marmaris	2812764	3679931	4	9
+Ship Inn Marina Restaurant ve Bar	2 Cadde, Konyaaltı	3060753	3683371	1	9
+Ege Bahçesi Pet Bahçe Market	Yıldırım Kemal Cd. No:16, Narlıdere	2699623	3840091	20	9
+DoubleTree by Hilton Bodrum Marina Vista	Neyzen Tevfik Cd. No:168, Bodrum	2742183	3703464	4	9
+Tavuk Dünyası Bursa Marka Avm	Mihraplı Cd. 6/A, Nilüfer	2899651	4020657	1	9
+İşlek Yapı Market Mesut İŞLEK	Atatürk Caddesi 23, Çerkezköy	2800022	4128419	33	9
+Gloria Jean's Coffees Marmara University	Gazi Muhtarpaşa Sok. No:1, 34724, Kadıköy	2905335	4098439	2	9
+Marmara Anadolu Imam Hatip Lisesi	Mahallesi, Şekerkaya Sk. No:13, Üsküdar	2907334	4101470	10	9
+Delta Hotels by Marriott Istanbul Levent	Büyükdere Cd. No:187, Şişli	2901195	4107890	4	9
+Rio's World Pet Kuaför ve Market	Akat Mah. Uğur Mumcu Cad. Mustafa Kemal Kültür Merkezi No: 8 K: Giriş, Beşiktaş	2902750	4109218	33	9
+NevGross Toptan Market / Macunköy Şubesi	204. Cadde 74, Yenimahalle	3275920	3995415	33	9
+Metro Toptanci Market Ankara - Mamak	Doğukent Cd, Mamak	3293296	3989173	33	9
+Residence Inn by Marriott Istanbul Ataşehir	Nenehatun Sokağı 8-10, Ataşehir	2915062	4097539	4	9
+Marjinal Agiz ve Dis Sagligi Poliklinigi	NO:55 İÇ KAPI, ÖMERAĞA MAHALLESİ ŞAHABETTİN BİLGİSU CADDESİ DOSTLUK, İzmit	2992941	4076204	6	9
+Media Markt Antakya Primemall AVM	Şükrü Balcı Cd. Primemall AVM No:203, Antakya	3613686	3622908	33	9
+Tekno Market Vodafone Cep Merkezi	Palalı Süleyman Cd. No:20, Osmaniye	3624949	3707381	33	9
+Marathon Special Samsun Driving Course	İstiklal Cd. No:183, İlkadım	3634507	4127825	10	9
+Aydemir Otel Restoran Cafe ve Market	Mugada bartın 00074 Mugada Bartın 0007400	3215631	4161276	4	9
+Media Markt Malatya Park AVM	Park AVM, İnönü Cd. No:178, Yeşilyurt	3829672	3834858	33	9
+Sakıp Sabancı Mardin Kent Müzesi	Hükümet Cd. No:10, Artuklu	4074620	3731469	21	9
+AL HAYAAL (Geleneksel Mardin Mutfağı)	kasım tugmaner camii, 1. cadde, karşısı No:242, Artuklu	4073829	3731329	1	9
+Nusr-Et Steakhouse D Maris Bay	D Maris Bay, Hisarönü Mevki, Marmaris Datça Yolu 35. Km No: D:119	2805278	3676624	1	9
+Marjinal Sigorta - Allianz Yetkili Acentesi - İzmir	Yıldırım Beyazıt Mah, Fatih Cd. Karahan İş Merkezi No:1 Daire:201, Bornova	2718049	3843968		9
+Wyndham Grand Istanbul Kalamis Marina Hotel	Fener Kalamış Cd. No:38, Kadıköy	2904148	4097728	4	9
+Roman Catholic Church of Santa Maria Draperis	İstiklal Cd. No:215, Beyoğlu	2897564	4103025	9	9
+Crowne Plaza Istanbul Tuzla Viaport Marina	Balıkçılar Sokak 20, Tuzla	2931782	4081408	4	9
+Tavuk Dünyası Viaport Marina Tuzla Avm	Cami Mh. Şehitler Cd, Balıkçılar Sk. No:20 D:108, Tuzla	2931674	4081666	1	9
+Özel Marka Ağız ve Diş Sağlık Merkezi	Arastapark AVM, Akasyalar Cd. No:24/1-11, İzmit	2997588	4076738	6	9
+Miro Mara Butik Hotel&lounge Bar	Eski ihtisas hastanesi yanı, İpek Yolu Cd, Edremit	4328421	3842241	4	9
+Dokuz Eylül University Marine Science Technology Institute	Haydar Aliyev Blv. No:22, Balçova	2704347	3840866	11	9
+Koc Av - Pet Shop, Aricilik, Kamp ve Avcilik Marketi	Cami Cd. No:47/B, Bozüyük	3004256	3990659	33	9
+Marmarisinfo	Kemal Seyfettin Elgin Bulvari No 54 Kat 1 Daire 19 Karacan Plaza, Marmaris	2825537	3684568		9
+Maraspark	Ulusoy Cd. No:64, 07090, Kepez	3065380	3690899	33	9
+Marka	Demokrasi Cd. No:72/A, İzmit	2996250	4076341		9
+Markamixoutlet	Zamanoğlu Cd. No:84, Alanya	3198214	3655666	33	9
+Mardeluz	1717. Sokak 45, Karşıyaka	2711871	3845599	33	9
+Mariza	Ahmet Taner Kışlalı Blv. No:25, Nilüfer	2891457	4022402	3	9
+Marangoz	Demet Sk. No:15, Avcılar	2870869	4099633	33	9
+Mar	Corner Plaza, Florya Cd. No:67/2, Bakırköy	2879616	4098705	33	9
+Marmaray	Kazlıçeşme Mh, Fatih	2891710	4099271	30	9
+Marla	Bahriye Cad. & Eski Bayramyeri Sokak No:14, Beyoğlu	2896951	4103488	33	9
+The marist	Nüshetefendi Sok. No:52, Kadıköy	2902667	4099367	4	9
+Marinera Çeşme	3317. Sk No: 4, Çeşme	2628858	3834260		4
+Çamlık Market	Nizamettin Cd. No:68, Altınordu	3787192	4097831	17	9
+Martı Restaurant	Bayındır 1. Sokak 29, Çankaya	3285822	3992058	1	9
+Çeşme Marina	1016. Sk. 2/24, Çeşme	2630137	3832129		4
+Otel Maro	3053 Sokak No:68, Çeşme	2629801	3832808	4	9
+Marinda Otel	Atatürk Blv. No:2 D:18, Çeşme	2630334	3832436	4	9
+Dalyan Marina	Tunalı Hilmi Cd. No:90 D:f, Çankaya	3286043	3990516	1	9
+Şok Market	5113. Sk. No:1/A, Kemer	3055053	3654801	17	4
+Şok Market	TEKİROVA MAH. MUSTAFA KEMAL ATATÜRK BLV. NO: 18/A, 7004 SK NO:24/A, Kemer	3052190	3650589	17	9
+Şok Market	Alaiye Cd. No:34, Alanya	3200709	3655109	17	9
+Şok Market	Cumhuriyet Cd. NO:100 Z01, Serik	3110514	3692441	17	9
+Şok Market	Çetin Emeç Cd. :42/A, Manavgat	3143568	3678346	17	9
+Şok Market	MAHALLESİÇANDARLI TATİL KÖYÜ SOKAK NO:35/A, Dikili	2697897	3893021	17	9
+Şok Market	MİMAR SİNAN MAH, Şair Eşref Blv. MAH NO:72, Konak	2714440	3843331	17	9
+Şok Market	ATATÜRK CADDESİ NO:18/1, Yenipazar	2819769	3782348	17	9
+Şok Market	16. Sk, Akhisar	2783551	3891855	17	4
+Şok Market	258. Sk. 47/1A D:1B, Akhisar	2785232	3891393	17	4
+Şok Market	Yaymacılar Cd. NO:25, Karesi	2788269	3964826	17	9
+Şok Market	Celal Atik Cd. N:30/A, Bandırma	2798632	4034794	17	9
+Şok Market	Şht. İlhan Güncan Cd NO:41-41/A, Bandırma	2797852	4034775	17	9
+Şok Market	Necip Fazıl Kısakürek Cd NO:19, Esenyurt	2864435	4102394	17	9
+Şok Market	Süleyman Seba Cd. ZÜMRÜT PALAS APT N0:56/A-56/B-56/C, Beşiktaş	2899995	4104261	17	9
+Şok Market	Çakır Köy Garajı Meydanı No:30, Sandıklı	3026625	3846329	17	9
+Şok Market	Hilmi Kürklü Blv. NO:48/1-A, Çukurova	3526062	3703514	17	9
+Şok Market	AB-AC İÇ KAPI, Üniversite Cd. NO:13/AA NO:13-14-15, Karasu	3071504	4109727	17	9
+Şok Market	Aydınlık Cd. NO: 62/A - 62/B, Atakum	3625292	4133302	17	9
+Şok Market	NEFSİ PULATHANE MAH.İNÖNÜ CAD.NU:169, Akçaabat	3956466	4102440	17	9
+Şok Market	Yedi Kaldırım Sk. No:22, Ortahisar	3973407	4098948	17	9
+Şok Market	Şehitlik Cd. KRİSTAL KENT SİTESİ NO:29A/1 A BLOK, Kars	4309325	4059368	17	9
+Martı Cafe	Kemalpaşa Mahallesi, 7033 Sokak, Pınarbaşı Sk. No:2, Bornova	2726378	3842837	2	9
+File Market	Kırcami Mah. Sinanoğlu Sok. No:5, Muratpaşa	3073498	3686985	17	9
+File Market	Sakarya Mah. Akçay Cad. 28/31 Sok, No:8, Gaziemir	2713492	3833001	17	9
+File Market	Süleyman Demirel Blv. No:179, Kuşadası	2728291	3780943	17	9
+File Market	Kuşadası Davutlar Yolu No:16/2	2728068	3779690	17	9
+File Market	File İstasyon, İstasyon Cd. No:123, Lüleburgaz	2735074	4139137	33	9
+File Market	İçerenköy Mah Kayışdağı Yolu Cad, Selimbey Sk. No:3, Ataşehir	2911926	4097724	17	9
+Marina Otel	193. Sk. No:1, 33900, Silifke	3388150	3631849	4	4
+Şahin Market	Atatürk Blv. No:126 Z01, Suluova	3565560	4082249	17	9
+KarŞIyaka Market	Eldirek mahallesi Karşıyaka sokak No:126, Fethiye	2919948	3667533	17	9
+Marmara Optik	Gülsor İş Merkezi, Aziz Sk. D:19, Silivri	2824873	4107391	33	9
+TURAN Market	Kervansaray Sokak 17A, Çekmeköy	2918467	4102696	17	9
+Onur Market	Hayrabolu Cd. No:35, Uzunköprü	2668762	4126868	17	9
+Onur Market	Şht. Üstteğmen Efkan Yıldırım Cd. No:22, Edirne	2658863	4166611	17	9
+Onur Market	Akçay Sk. No:1, Nilüfer	2884595	4022697	17	9
+Onur Market	Şeker Sk. 9/A, Mudanya	2891507	4035806	17	9
+Onur Market	Altınşehir Parkı No:8, Nilüfer	2892410	4022741	17	9
+Onur Market	Gümüşdere Cd. No:105, Nilüfer	2895361	4020354	17	9
+Onur Market	Demet Sk. No:2, Osmangazi	2901017	4020057	17	9
+Onur Market	Çekirge Cd. No:17, Osmangazi	2905022	4019045	17	9
+Onur Market	Hükümet Cd. No:173, Süleymanpaşa	2750368	4097704	17	9
+Onur Market	Çekmece Cd. 21/A, Bakırköy	2881907	4096124	17	9
+Onur Market	Ortaokul Cd. No:69, Karacabey	2836113	4020976	17	9
+Onur Market	Sakarya Cd. No:16, Beylikdüzü	2865553	4100597	17	9
+Onur Market	Kıraç Köyü Yolu No:125, Esenyurt	2865152	4103996	17	9
+Onur Market	Fevzi Çakmak Mahallesi 1, Fevzi Çakmak Cd. No:11 Sefaköy, Küçükçekmece	2878691	4101369	17	9
+Onur Market	Mustafa Kemal Paşa Cd. No:56, Bahçelievler	2885247	4100455	17	9
+Onur Market	Atatürk Mahallesi, Ikitelli Cd. No:90/B, Küçükçekmece	2879873	4104979	17	9
+Onur Market	Maslak Çeşme Cd. No:125 Sefaköy, Küçükçekmece	2879710	4102066	17	9
+Onur Market	Okullar Cd. No:7, Lüleburgaz	2735167	4140549	17	9
+Onur Market	Hastane Cd. 31/A, Kırklareli	2721710	4173876	17	9
+Onur Market	Ömerli Mahallesi Terme Sokak, Kiptaş 2. Etap Konutları No:1 Hadımköy, Arnavutköy	2863904	4111114	17	9
+Onur Market	Başakşehir Mahallesi İshakpaşa Sokak, Bahçetepe İstanbul Sitesi No:7	2877456	4109390	17	9
+Onur Market	Artan Sk. No:17, Çerkezköy	2799520	4128720	17	9
+Onur Market	İstasyon Cd. No:6, Çerkezköy	2800301	4127921	17	9
+Onur Market	Atatürk Cd. No:73, Çerkezköy	2799832	4129097	17	9
+Onur Market	Şehitler Cd. No:16, Çatalca	2846320	4114374	17	9
+Onur Market	Uğur Mumcu Mahallesi, Eski Edirne Asf. No:592, Sultangazi	2886328	4109794	17	9
+Onur Market	Cengiz Topel Cd. No:1, Büyükçekmece	2860503	4099720	17	9
+Onur Market	Fatih Cd. No:302, Arnavutköy	2872683	4119843	17	9
+Onur Market	Şht. İlhan Yurt Sk. No:71, Sarıyer	2900006	4112034	17	9
+Onur Market	Petek Sokak 3, Gürsu	2919022	4021890	17	9
+Onur Market	Demirtaş Cumhuriyet Caddesi 51A, Osmangazi	2909652	4026923	17	9
+Onur Market	Ankara Yolu Cd No:208, Yıldırım	2909231	4019149	17	9

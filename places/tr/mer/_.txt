@@ -1,0 +1,401 @@
+#3_53_81 4_131_159 4_130_159 4_130_158 4_131_158 3_74_74 3_52_76 3_53_80 3_54_76 3_58_73 3_68_73 4_114_164 5_230_328 5_231_328 5_231_329 5_230_329 4_114_165 4_115_165 4_116_163 4_117_163 4_117_162 4_116_162 3_62_73 3_55_82 3_66_73 3_57_81 3_70_78 3_58_80 3_72_73 3_72_82 3_54_75 3_70_82 3_74_76 3_75_74 3_77_74 3_65_72 3_80_75 3_64_73 3_63_81 3_75_81 3_88_79 3_58_74 3_60_81 3_59_81 3_78_82 3_83_82 3_54_78 3_69_75 3_82_82 3_54_80 3_64_79 3_59_80 3_81_82 3_66_78 3_63_82 3_81_75 3_55_74 3_58_77 3_73_82 3_78_80 3_62_82 3_86_80 3_61_77 3_53_82 3_56_79 3_69_81 3_71_81 3_76_76 3_84_74 3_68_80 3_52_80 3_61_73 3_63_73 5_276_294 5_277_294 5_276_295 5_277_295 4_139_147 4_138_146 3_54_74 3_54_79 3_54_77 3_55_75 3_55_77 3_56_74 3_57_76 3_55_79 3_55_81 3_57_80 3_54_82 3_56_82 3_58_82 3_58_75 3_63_74 3_64_75 3_65_75 3_62_76 3_66_74 3_70_74 3_70_73 3_70_77 3_71_77 3_65_80 3_66_80 3_72_72 3_74_73 3_71_80 3_72_74 3_74_79 3_80_73 3_82_75 3_79_82 3_76_80 3_82_79 3_86_77 3_86_76 3_87_75 3_85_82 3_78_79 3_60_79 3_64_82 3_67_72 3_56_73 3_53_77 3_78_75 3_53_76 3_61_82 3_53_78 3_58_79 3_83_77 3_79_78 3_51_80 3_53_83 3_76_81 3_60_78 3_69_79 3_64_83 3_57_73 3_53_79 3_61_74 3_68_78 3_71_83 3_70_76 3_80_81 3_62_81 3_78_73 3_68_75 3_59_72 3_79_74 3_76_79 3_80_76 3_73_74 3_81_77 3_56_80 3_80_77 3_81_74 3_79_76 3_70_84 3_61_81 3_78_77 3_67_82 3_71_74 3_56_75 3_63_75 3_74_82 3_68_76 3_56_78 3_61_79 3_73_75 3_88_75 3_61_75 3_52_79 3_52_78 3_52_81 3_52_82 3_86_81 3_86_79 3_68_79 3_73_80 3_55_76 3_60_72 3_70_83 3_59_73 3_60_75 3_70_81 3_77_82 3_55_80 3_54_83 3_52_83 3_62_80 3_67_81 3_59_76 3_54_81 3_59_77 3_69_82 3_55_83 3_77_81 3_69_77 3_65_81 3_54_73 3_55_73 3_72_71 3_60_76 3_60_80 3_65_82 3_74_81 3_58_72 3_63_78 3_73_72 3_67_75 3_60_73 3_67_79 3_79_81 3_85_78 3_66_79 3_65_76 3_64_72 3_66_72 3_59_74 3_83_74 3_65_73 3_68_72 3_67_73 3_89_74 3_82_77 3_73_81 3_79_80 3_72_80 3_72_78 3_57_75 3_64_81 3_68_83 3_59_75 3_87_79 3_69_74 3_75_82 3_68_74 3_68_77 3_85_75 3_84_80 3_59_82 3_62_78 3_75_75 3_86_78 3_71_73 3_71_72 3_66_83 3_57_79 3_55_78 3_65_83 3_77_75 3_59_78 3_84_76 3_57_77 3_56_76 3_76_75 3_60_77 3_77_76 3_72_81 3_84_77 3_58_78 3_85_80 3_64_76 3_77_80 3_56_77 3_57_78 3_73_76 3_67_76 3_57_74 3_82_74 3_76_73 3_88_77 3_67_83 3_85_74 3_60_74 3_62_75 3_64_74 3_58_76 3_59_79 3_61_76 3_62_77 3_61_78 3_62_79 3_63_79 3_63_77 3_82_76 3_63_76 3_65_78 3_65_77 3_65_74 3_67_74 3_72_75 3_66_75 3_66_77 3_66_76 3_67_77 3_69_76 3_70_75 3_71_76 3_67_78 3_69_78 3_70_79 3_71_78 3_77_73 3_66_82 3_61_80 3_63_80 3_64_80 3_73_79 3_71_79 3_67_80 3_66_81 3_68_81 3_69_80 3_74_80 3_60_82 3_68_82 3_70_80 3_73_73 3_71_75 3_79_79 3_72_76 3_72_77 3_71_82 3_72_83 3_74_75 3_74_78 3_74_77 3_63_83 3_75_73 3_76_74 3_75_76 3_75_77 3_76_77 3_83_75 3_77_78 3_77_77 3_78_76 3_78_74 3_79_75 3_80_74 3_78_78 3_79_77 3_75_79 3_75_80 3_80_82 3_66_84 3_69_83 3_81_76 3_80_79 3_81_79 3_77_79 3_78_81 3_80_80 3_81_81 3_82_81 3_82_80 3_81_80 3_83_76 3_83_78 3_82_78 3_83_79 3_84_75 3_83_80 3_84_79 3_85_79 3_84_78 3_85_77 3_87_80 3_89_75 3_88_78 3_87_78 3_87_77 3_86_74 3_83_81 3_84_81 3_85_81 3_84_82 3_88_76 3_88_74 3_85_83 3_86_82
+Mert Otomotiv	Atatürk Cd. No:150, Sultanbeyli	2927713	4096255	33	9
+Merakli Cadi	Çarşı Cd, Ayvalık	2668885	3928897	1	9
+Merve Optik	Akasya Sk. No:4, Bakırköy	2879556	4098736	33	9
+Mermerli Restaurant	Selçuk Mah Iskele Cad. Bathroom Sokak, Uzun Çarşı Sk. No:25, Muratpaşa	3070300	3688324	1	9
+Mert Pazarlama	Menekşe Sk. No:17, Muratpaşa	3077992	3690540	33	9
+Meryan Hotel	Meryan Hotel, Alara Turizm Merkezi No:269, Alanya	3165428	3666311	4	9
+Mersin Marina	Adnan Menderes Blv. No:33, Yenişehir	3457094	3677163		9
+Mersin Üniversitesi	Mersin Ünv, Yenişehir	3452481	3678746	11	9
+Antipasto Mersin	13. Cd, Yenişehir	3458335	3680134	1	4
+Mersin Hilton	Palmiye Mahallesi1225 Sok. No 1, Mersin	3461292	3678297	4	9
+TiKO Mersin	Palmiye Mh Adnan Menderes Blv. Onur Ap. 6/A, Yenişehir	3461091	3678288	3	9
+Espressolab Mersin	Kushimoto Sk. No:18/C, Yenişehir	3459546	3678273	2	9
+Buğday Mersin	2182. Sk. No:8, Yenişehir	3457372	3677588	2	4
+Chefmezze Mersin	Mersin Marina, Yenişehir	3457119	3677160	1	9
+Divan Mersin	Gazi Mustafa Kemal Blv. No: 612, Yenişehir	3455497	3676641	4	9
+Merkez Lokantası	Muratlı Cd. No:17/C, Süleymanpaşa	2751116	4097890	1	9
+Merkez Lokantası	3 304. Sokak, Yenimahalle	3277171	3996784	1	9
+Mert Restaurant	Şht. Astğm. Kemal Yüzgeç Blv. No:102, Seyhan	3531527	3695867	1	9
+Banco Merkez	Mustafa Kemal Atatürk Blv. No:48 A O.S.B, Çiğli	2703736	3849555		9
+Mersinli akaryakıt	Fatih Cd. No:232, Konak	2717985	3842930	14	9
+Merlin Pub	169. Sk. No: 22/A, Bornova	2721166	3845968		4
+Merakli Kofteci	Cumhuriyet Cd. No:71, Tuzla	2930329	4081588	1	9
+Merih Hotel	Atatürk Cd. 94/1, Bodrum	2743830	3703272	4	9
+Le Méridien	Bogazici Mahallesi, Yazlik Siteler Sokak, No 60, Milas	2754228	3717207	4	9
+Mervegül Patisserie	Sıtkı Yırcalı Cd. No:48, Karesi	2790023	3966016	33	9
+Merlin Hotel	Beyaz Zambak Sk. No:16, Bakırköy	2887675	4097797	4	9
+Merkez Veteriner	2. Bilim Sokak 6, Osmangazi	2905543	4019437	33	9
+Surtaş Mermer	2. Cd. Mermerciler Sanayi Sitesi No:21, Beylikdüzü	2866390	4099116		9
+Merhaba Pastaneleri	Başakşehir 1. Etap 131, Hürriyet Bulvari	2879126	4109815	33	9
+Citroën Mersa	Sancaklı Cd. No:26, Güngören	2888090	4102391	33	9
+Merkezefendi Mosque	Merkez Efendi Cd. No:4, Fatih	2891997	4101587	8	9
+Meric Egitim	Salih Paşa Caddesi, Sanayi Sk. No:13 D:10, Gaziosmanpaşa	2891160	4105538	10	9
+Merci Baku	Altıntaş Sokak 2A, Beşiktaş	2900444	4104486	2	9
+Mer's Yeniköy	Köybaşı Arkası Sk. No:9 D:1, Sarıyer	2907002	4112484	1	9
+Haspaça Meram	Sivaslı Ali Kemal Caddesi 15, Meram	3245895	3786709	1	9
+Meram Belediyesi	Azerbaycan Caddesi 13, Meram	3247219	3785571		9
+Künefeza in Meram	Yeni Meram Cd. 16/A	3247377	3786976	33	9
+Mersu Alabalık	Mersu Alabalık Tesisleri, Bozüyük - Bursa Karayolu 8. Km/Bozüyük	2998327	3988745	1	9
+mersintantuni aksaray	Minarecik Mah. 43 Ankara Caddesi Sancak İşhanı No.12/B, Aksaray	3402632	3837054	3	9
+Sanat Merkezi	Ragıp Tüzün Cd. 61/A, Yenimahalle	3281520	3996319	10	9
+Başgimpa Merkez	Yeşil Kuşak Cd. No:49, Altındağ	3297190	3995844	17	9
+Rönesans Mercan	Cafer Bey Sk. No:25/1, Tuzla	2927318	4081991	1	9
+Onkoloji Merkezi	Dr. Lütfi Kırdar Kartal Eğitim Ve Araştırma Hastanesi	2917380	4091707	6	9
+Mercani Restaurant	Özek Sk. No:3, Bolu	3160510	4073085	1	9
+Merzifon Sofrası	Şehit Astsubay Selçuk Erdoğan Caddesi No:1, Merzifon	3545175	4088598	1	9
+Mer Hotel	Uzun Mehmet Cd. No:5, Zonguldak	3178852	4145382	4	9
+Turkcell İletişim Merkezi	SEMT OTOGAR IS MERKEZI, NO:7, Fethiye	2913242	3662395		9
+Turkcell İletişim Merkezi	OZMENLER ISHANI, Menderes Sk ZEMIN KAT NO:1-2, Erdemli	3431008	3660629		9
+Turkcell İletişim Merkezi	SEMT, İnönü Cd. NO:213/B-C, Karabağlar	2710691	3840128	33	9
+Turkcell İletişim Merkezi	İnönü Cd. No:10, Büyükçekmece	2858074	4102148		9
+Turkcell İletişim Merkezi	35.Cad No:101, Ataşehir	2908073	4099560		9
+Halk Egitim Merkezi	Maviler Sk. No:15, Develi	3548986	3838581	10	9
+Vodafone Cep Merkezi	276. Sk. No:13/A, Aliağa	2697397	3880083	33	4
+Vodafone Cep Merkezi	Bursa Cd. No: 27, Mustafakemalpaşa	2840994	4003655	33	9
+Vodafone Cep Merkezi	Yeniçeriler Cd. No: 38, Fatih	2896812	4100883	33	9
+Vodafone Cep Merkezi	Atatürk Cd. No: 206, Ceyhan	3581225	3702822	33	9
+Vodafone Cep Merkezi	Çark Cd. No: 67/B, Adapazarı	3039613	4077758	33	9
+Volkswagen - Mercan Keşan	Hasan Tahsin Cad No: 43, Keşan	2666253	4087527	33	9
+Kipa Alısveris Merkezi	Akıncı Sokak 5, Keşan	2663713	4087433	19	9
+Atatürk Kültür Merkezi	Sakıp Sabancı Bulvarı, Atatürk Kültür Parkı İçi, Muratpaşa	3066914	3688490		9
+Ataturk Kultur Merkezi	"Atatürk Meydanı, No: 49, Merkez", Uşak	2940097	3866843	21	9
+Atatürk Kültür Merkezi	Erol Kaya Cd No:201, Pendik	2923931	4087711		9
+Mert Seaside Hotel	Kemal Seyfettin Elgin Blv. No:2, Marmaris	2825510	3684419	4	9
+Merkez Ilkogretim Okulu	Cami Cd. No:11, Sultanbeyli	2926552	4096424	10	9
+Mercure Antalya Konyaaltı	Belediye Cd. No: 35, Konyaaltı	3065096	3687294	4	9
+Antalya Arabuluculuk Merkezi	Antalyaspor Stadı Altı, İsmail Baha Sürelsan Cd. No:4, Muratpaşa	3066730	3688890		9
+Orbit Tıp Merkezi	882. Sk. No:5, Muratpaşa	3070894	3689936	5	4
+Meridia Beach Hotel	Okurcalar Mahallesi Karaburun Mevkii Sok: No:1021 No:1021, Alanya	3166872	3665186	4	9
+Alanya Kültür Merkezi	İsmet Hilmi Balcı Caddesi 2, Alanya	3198902	3654447		9
+Novacity Alışveriş Merkezi	Merkez Mah. Alpaslan, Alparslan Türkeş Blv. No:78, Erdemli	3430856	3660499	19	9
+Mersin Şehir Hastanesi	Korukent Mah. 96015 Sok. Mersin Entegre Sağlık Kampüsü, Toroslar	3460939	3685635	5	9
+Başkan'ın Yeri Mersin	Başkan'ın Yeri Mersin, Emirler, 33110, Yenişehir	3453085	3683016	1	9
+Yenişehir Merkez Koleji	19. Cadde No:56, Yenişehir	3455391	3680617	10	9
+Mersin GALA Concept	Palmiye mh. 1205 sk. Koluman Plaza, Yenişehir	3460838	3678247		9
+Mersin Tenis Kulubu	Pri̇rei̇s Mah İsmet İnönü Blv Hi̇lton Oteli̇ Yani, Yenişehir	3461519	3678337		9
+Sephora Mersin Forum	1. Cadde 120, Yenişehir	3458789	3678539	33	9
+Garanti Bank Mersin	Gazi Mustafa Kemal Blv. No:292/A, Yenişehir	3460323	3678589	12	9
+Akbank Mersin Şubesi	Atatürk Cd. No:103, Akdeniz	3462910	3679692	12	9
+Sivas Köftecisi Mersin	Uray Caddesi 34, Akdeniz	3463164	3679950	1	9
+YDS Academy Mersin	Güvenevler Mah. Dumlupınar Cad. Doğan Yıldız İş Sit. A Blok Kat: 2, Yenişehir	3458739	3678244	10	9
+Mersin Hatay restaurant	Adnan Menderes Blv. Dağıstan II Apartmanı 64/B, Yenişehir	3459144	3677953	1	9
+Katılımevim Mersin Şube	Zeytinlibahçe Cd. No: 98 D:2, Akdeniz	3462139	3680452		9
+Radisson Hotel Mersin	Hüseyin Okan Merzeci Blv No:685, Yenişehir	3456386	3677716	4	9
+Anemon Mersin Otel	İstemihan Talay Cd. No:205, Yenişehir	3454717	3677661	4	9
+Midpoint Mersin Marina	Adnan Menderes Blv. Marina AVM No: 33F, Yenişehir	3457048	3677093	1	9
+Royal Mersin Otel	5429. Sk. No:1, Akdeniz	3463812	3681104	4	4
+Mersin Sanayi Sitesi	Mersin Sanayi Sitesi Adıbelli Tel Örgü San. Tic. C-12 Blok No:21, Akdeniz	3464695	3681368	27	9
+Özsüt Mersin Marina	Adnan Menderes Blv. No:33 D:F, Yenişehir	3456970	3677060	2	9
+Öz Mersin Tantuni	Milli Egemenlik Cd. 11 F, Mezitli	3453151	3674800	1	9
+Öz Mersin Tantuni	Şair Fuzuli Cd. 28/A, Odunpazarı	3051589	3977552	1	9
+Sultasa Otel Mersin	Eğriçam Mahallesi Eğriçam Mahallesi Gazi Mustafa Kemal Bulvarı, 22107, Yenişehir	3456196	3676951	4	9
+Kahve Deposu Mersin	34301. Sk. 18/A, Mezitli	3454561	3674865	2	4
+Midtown Alışveriş Merkezi	Cumhuriyet Caddesi 6, Bodrum	2735823	3705779	19	9
+Medlife Tıp Merkezi	Atatürk Blv. No: 203 B, Bodrum	2738212	3705191		9
+Atıl Tantuni Mersin	4. Sk. 4 A, Buca	2718210	3838294	1	4
+Kent Onkoloji Merkezi	8229/1. Sokak 56, Çiğli	2705146	3848952	5	9
+Merve Plus Restaurant	Fevzi Çakmak Mh, Aydın İzmir Cad No:8, Torbalı	2728936	3823629	1	9
+Merve Pide TORBALI	İzmir Aydın Cd. No:184, Torbalı	2736298	3815981	1	9
+Çizgi Eğitim Merkezi	Şehit Astsubay Hilmi Öz İlkokulu, Bestekar Sadi Hoşses Sokak 58, Karşıyaka	2708783	3846403	10	9
+Karşıyaka Satranç Merkezi	1813. Sk. No:28, Karşıyaka	2709934	3846266		4
+Burhaniye Merkez Otel	Eski Hükümet Blv. No:40, Burhaniye	2698382	3950405	4	9
+Mersinli Ciğerci Apo	Haydar Aliyev Cd. No:53/B, Bayraklı	2717948	3845573	1	9
+Mersinli Ciğerci Apo	Mutlukent Mahallesi Doğan Taşdelen Bulvarı no :97, Ümitköy No:11 D:b, Çankaya	3270360	3989483	1	9
+Mersinli Ciğerci Apo	Barbaros Cd. No:239, Ataşehir	2910233	4098919	1	9
+Karyel Gayrimenkul Merkez	İzmir TR, Ali Çolakoğlu Sitesi, Bayraklı	2718353	3845325		9
+Karabulutlar Giyim Merkezi	Doğu Gazi Blv. no:6, Efeler	2784455	3784984	33	9
+Bozdoğan Merkez İlkokulu	Okullar Caddesi 55, Bozdoğan	2831242	3767260	10	9
+Gramer Mermer Granit	644. Sk. No:4, Buca	2714253	3837182		4
+Trio Yaşam Merkezi	Atatürk Cd. Yurt Sitesi No:101 D:101/A, Nilüfer	2885055	4022216	32	9
+Marmara Ağrı Merkezi	Bakırköy	2887708	4097741	6	4
+Soğanlı Merkez Camii	Sevinç Sk. no 11/a, Bahçelievler	2885821	4101274	8	9
+Ziraat BankasÄ± Merinos	2. Kanal Cd. No:1A, Osmangazi	2904739	4020278	12	9
+Aktif Eğitim Merkezi	Elif Apartmanı, Ermutlu Sk. No:16 Kat 4, Osmangazi	2905987	4019235	10	9
+Tayyare Kültür Merkezi	Osmangazi Atatürk Cad 6, 6. Uçak Sk. No:1	2906495	4018351		9
+Burtom Goruntume Merkezi	İnönü Cad. No:19/C K:1, Osmangazi	2906825	4018356	6	9
+Ördekli Kültür Merkezi	Haşim İşcan Cd, Osmangazi	2906830	4018768		9
+İhsaniye Merkez Camii	Cami Sk. No:1, Nilüfer	2898673	4022033	8	9
+Yadigar Sanat Merkezi	4. Dere Sk. No:2, Osmangazi	2901100	4021672	21	9
+Lifemed Tıp Merkezi	Bağdat Cad. No: 191/A, Kadıköy	2905452	4097450	5	9
+Caddebostan Kültür Merkezi	Haldun Taner Sk. No:11, Kadıköy	2906469	4096749		9
+Anatolium Alışveriş Merkezi	İstanbul Cd. No:487, Osmangazi	2905416	4026770	19	9
+Ptt Çağrı Merkezi	Şht. Teğmen Kalmaz Posta Cd No:2, Altındağ	3285468	3993988	23	9
+Merkezefendi Kültür Merkezi	Yenişehir Mah. Şehit Öğretmen Yusuf Batur Cad. Fesleğen Sok, Merkezefendi	2905569	3776576		9
+Burcistanbul İş Merkezi	Hadımköy kavşağı, E-5 karayolu üzeri, 2312 Sk. 18. Blok, Esenyurt	2863070	4102153		9
+Eresin yaşam merkezi	Cumhuriyet Caddesi 10a, Beylikdüzü	2862878	4101907		9
+Espressolab Avcılar Merkez	Reşit Paşa Cd. No: 86/A, Avcılar	2871910	4098061	2	9
+Mert Wedding Palace	Mahmutbey Cd. No:176 D:1, Bahçelievler	2884148	4100916		9
+Esfira Güzellik Merkezi	Adnan Kahveci Bulvarı 107A, Bahçelievler	2886194	4100078	33	9
+Pedamed Psikiyatri Merkezi	No:, Yüce Tarla Cd. No:11, Bakırköy	2886822	4098372		9
+Atakoy Spor Merkezi	Ray Sk. No:1 No:49, Bakırköy	2886782	4097930	24	9
+Ekingen Elektronik Merkez	Mahmutbey Mahallesi Küçük Halkalı Caddesi, 2650.Sokak No:15, Bağcılar	2882150	4105308	33	9
+Ihlamur Alışveriş Merkezi	Ihlamur Evleri Site Sk 40/B, Küçükçekmece	2879006	4104062	19	9
+İDM Diyaliz Merkezi	Mahmutbey Cd. No:16, Esenler	2885812	4105367	6	9
+Esenler Kültür Merkezi	Mahmutbey Cd. No:33, Esenler	2886372	4105230		9
+Orion Alışveriş Merkezi	Salih Omurtak Caddesi 8, Çorlu	2783398	4115027	19	9
+Elit Spor Merkezi	İstanbul Cd, Lüleburgaz	2735510	4140509	24	9
+Mercure Istanbul Bakirkoy	İstanbul Cd. No71, Bakırköy	2887852	4097881	4	9
+Regus - Istanbul, Merter	8 Eski Çırpıcı Yolu, İstanbul	2890253	4101314		9
+The Meretto Hotel Istanbul	Selimpaşa Sok. No:25, Fatih	2895395	4101058	4	9
+Yeldegirmeni Sanat Merkezi	İskele Sokak 43/1, Kadıköy	2902785	4099629		9
+Mercure Istanbul Sirkeci	Muhzirbaşı Sk. No6, Fatih	2897510	4101450	4	9
+Akademililer Sanat Merkezi	Balo Sk. No:37, Beyoğlu	2897826	4103575	21	9
+MADO Üsküdar Merkez	Selmanağa Sok, Üsküdar	2901604	4102605	1	9
+Mercure Istanbul Altunizade	Altunizade Mah. Kisikli Cad, Oymacı Sk. No:9, Üsküdar	2904181	4102490	4	9
+Güneş Hotel Merter	Günay Sk. No:1, Güngören	2889360	4100768	4	9
+Geoaktif Kültür Merkezi	Atıf Yılmaz Cd. No 16 Kat: 4, Beyoğlu	2898003	4103592		9
+Medipoint Tıp Merkezi	Şair Arşi Cd. No:6, Kadıköy	2907127	4098241		9
+Nacar Alisveris Merkezi	Fatih Sultan Minberi Cd. No:104, Beyoğlu	2895887	4104941	33	9
+İtalyan Dil Merkezi	Halaskargazi Cd. no: 143 / 4, Şişli	2898679	4105616	10	9
+Mercure Istanbul Bomonti	Ergenekon Cd. 62 A, Şişli	2898213	4105434	4	9
+Bunkai Spor Merkezi	Lala Şahin Sk 83/A, Şişli	2897922	4105201	24	9
+Axis Alışveriş Merkezi	Cendere Caddesi 28, Kağıthane	2898182	4108645	19	9
+Nişantaşı Ortopedi Merkezi	Süleyman Seba Kompleksi, Hakkı Yeten Cd. No: 10 - D, Beşiktaş	2899994	4105399		9
+Goranga Yoga Merkezi	Ayşe Hanım Apartmanı, Naci Kasım Sk. No:6B, Şişli	2899877	4106714		9
+Boğaziçi Yaşam Merkezi	Orhan Seyfi Orhon Caddesi 72/1, Üsküdar	2905903	4103891		9
+Özgün Eğitim Merkezi	No:6A, Havuzbaşı Cd, Beykoz	2908390	4109476	10	9
+Mer Balık Kireçburnu	Haydar Aliyev Cd. No:32, Sarıyer	2904052	4115282	1	9
+Yeni Merhaba Kırtasiye	356. Sokak 2/a, Merkezefendi	2908204	3778411		9
+Konya Sofrası Meram	Beyşehir Cd. No:271, Meram	3243082	3787885	1	9
+Hacı Şükrü Meram	Dutlu Cd. No:5 B D:T, Meram	3242013	3785102	1	9
+Akademi Meram Hospital	Beyşehir Cd. No:181, Meram	3244863	3787945	5	9
+Barbers Club Meram	Fatih Cd. No:120/B BarbersClubMeram	3244984	3787610	33	9
+Makromarket Alısveris Merkezi	Kemerli Caddesi 15, Selçuklu	3248546	3787838	19	9
+Sare Güzellik Merkezi	Enntepe AVM, A Blok 3. Kat No:302, Karatay	3249878	3788646	33	9
+The Merlot Hotel Eskişehir	Hoşnudiye Mahallesi, 738 Sokak, No:2, Tepebaşı	3049910	3978278	4	9
+Su Sporları Merkezi	Alpar Sk, Tepebaşı	3047801	3977735	24	9
+Haller Gençlik Merkezi	Yılmaz Büyükerşen Blv Haller Gençlik Merkezi no 2, Tepebaşı	3051331	3978129	19	9
+Aksaray Kültür Merkezi	E-90 KARAYOLU ÜZERİ, Aksaray	3399821	3838021		9
+Aksaray Bilim Merkezi	Değirmen Sk, Aksaray	3399706	3836617	21	9
+MADO Niğde Merkez	Dr. Sami Yağız Cd. No:71A, Niğde	3466941	3796347	2	9
+Niğde Kültür Merkezi	Dr. Sami Yağız Cd. No:55/A, Niğde	3467271	3796601		9
+Çağrı Alışveriş Merkezi	İstasyon Caddesi 33A, Bor	3456218	3788831	19	9
+MADO Nevşehir Merkez	Zübeyde Hanım Cd. No:86A, Nevşehir	3473116	3864241	2	9
+Olga Tırnak Merkezi	1071 Usta Plaza, 1443. Cd. C Blok no:25 kat:5 ofis no:40, Çankaya	3281286	3990725	33	9
+Gama Is Merkezi	Atatürk Bulvarı 97, Çankaya	3285427	3991986	19	9
+Mercure Ankara Kizilay	Demirtepe, Yeşilırmak Cd. No:14, Çankaya	3284871	3992507	4	9
+Kore Kültür Merkezi	Paris Caddesi 74, Çankaya	3285715	3990110		9
+Çağdaş Sanat Merkezi	Selanik Caddesi 41, Çankaya	3285754	3991828	10	9
+Çığ Gösteri Merkezi	Esat Cd. 37/21 D:C, Çankaya	3285946	3991257		9
+Atlantis Spor Merkezi	Kültür Mh, Mithatpaşa Cd. No:61 D:Z, Çankaya	3285951	3991937	24	9
+Gemlik Mert Balık	Kumsal Sk. no:3a, Gemlik	2915436	4043051	1	9
+Kaynarca Diyabet Merkezi	Anibal Sk, Pendik	2926702	4087457		9
+Cihan Tıp Merkezi	Marmara Cd. 54/B, Pendik	2927157	4087864	5	9
+İstanbul Kahve Merkez	Sanayi Mah, Bilim Sk. No:43, Pendik	2930113	4090791	2	9
+Kartal Merkez Cami	Ankara Cd. No:1, Kartal	2918624	4088894	8	9
+Merkez Pide Salonu	Cami Pasajı, Merkez 305. sokak D:33, Ortahisar	3975563	4099979	1	9
+Pendik Tıp Merkezi	Altındal Sok. No:3, Pendik	2923769	4087874	5	9
+Yenişehir Merkez Emlak	Palabıyık Sk No:4, Yenişehir	2965129	4026467		9
+The Meridian Fitness Club	Dr. Mithat Süer Sk 3/1, Kadıköy	2907572	4097958	24	9
+Mer-Kar Otomotiv	1184. Sokak, Gebze	2946382	4080863	27	9
+Mercure İstanbul Ümraniye	Alemdag Cad, Site Yolu Cd No:20, Ümraniye	2911657	4102918	4	9
+Kurtköy Diyaliz Merkezi	Ankara Cd. No:389 D:6, Pendik	2930721	4091800	6	9
+Çamlık Tıp Merkezi	Muhsin Yazıcıoğlu Cd. No:16, Çekmeköy	2919616	4101398	5	9
+Dolphin Alışveriş Merkezi	Dolphin AVM, Etimesgut	3262251	3997425	19	9
+Artemis Güzellik Merkezi	Yeni Batı Mahallesi Sezai Karakoç Caddesi Başak Şehir 2 Sitesi No 3 M, Yenimahalle	3266002	3998630	33	9
+Ada Alışveriş Merkezi	Sakarya Caddesi 325, Erenler	3041357	4074576	19	9
+Kartepe Spor Merkezi	İsmet Paşa Cd. no 45, Kartepe	3004573	4074129	24	9
+Köfteci Mert Steakhouse	Atatürk Caddesi 12, Arifiye	3036820	4072028	1	9
+Metrogarden Alışveriş Merkezi	Alemdağ Cd. No:940, Ümraniye	2917884	4101562	19	9
+Antares Sanat Merkezi	Afra Cd, Ankara	3282246	3996967		9
+Güneşevler Merkez Camii	135. Sk. Güneşevler Cami, No:25, Altındağ	3288535	3997374	8	9
+Ankasu Göz Merkezi	Geziyolu Sokak 12A, Keçiören	3286937	3997530	6	9
+Kocaeli Kongre Merkezi	Kocaeli Kongre Merkezi Sekapark, İzmit	2989576	4076111		9
+Merkez Lokantası Kaynaşlı	İstanbul Cad No:3, Kaynaşlı	3131918	4077330	1	9
+Çamaşır Yıkama Merkezi	Büklüm Sokak 3, Safranbolu	3267480	4125214		9
+Ilkadım Genclik Merkezi	Hürriyet Sokak 7, İlkadım	3633619	4128804		9
+Mutfak Sanatları Merkezi	Zübeyde Hanım Blv. No:39, Şehitkamil	3735124	3706429	1	9
+Erva Güzellik Merkezi	Hamdi Kutlar Cd. No: 144, Şahinbey	3739564	3706431	33	9
+Pekünlü Merkez Pide	Ticaret Mektep Sk. No:4A, Ortahisar	3972799	4100534	1	9
+Pekünlü Merkez Pide	Devlet Sahil Yolu Cd. No:337, Ortahisar	3969265	4100223	1	9
+Mercure Trabzon Otel	Rize Cd. No:50, Ortahisar	3982879	4098234	4	9
+Medicana Çeşme Tıp Merkezi	5003. Sokak 58, Çeşme	2635639	3830616	5	9
+Edirne Halk Eğitimi Merkezi	Kargı Baba Tekke Sokak, Kıyık Cd. No:1, Edirne	2656057	4167683	10	9
+Yancıkçışahin Aile Sağlığı Merkezi	Atatürk Blv No:10, Edirne	2656973	4166983	6	9
+Dost Veteriner Sağlık Merkezi	Bahriye Üçok Cd. No: 53/B, Edirne	2659266	4166969	33	9
+Datca Ucanbalik Dalis Merkezi	Datça Limanı Uçanbalık Teknesi, Atatürk Cd	2768921	3672320		9
+Akdeniz Üniversitesi Merkez Kütüphanesi	Dumlupınar bulvarı, Konyaaltı	3065899	3689603	26	9
+Erasta Antalya Alışveriş Merkezi	Dumlupınar Bulvarı 49, Kepez	3066421	3690691	19	9
+Meltem Mert Eczane- Optik	Meltem Blv. Pk:07030, Muratpaşa	3066856	3689274	7	9
+Akın Dil Eğitim Merkezi	Kavaklıdere Mahallesi, Atatürk Blv Atayurt İşhanı No: 169, Çankaya	3285494	3991216	10	9
+Meşhur Mersin Deli Tantuni	104. Sk, Kemer	3056035	3659957	3	4
+Merry Bungalow & Tent Hotel	Çıralı Sk No: 445/2, Kemer	3047983	3641420	4	9
+Çallı Meydan Tıp Merkezi	Gazi Bulvarı 78, Muratpaşa	3068628	3690704	5	9
+Erdem Bayazıt Kultur Merkezi	Sakarya Bulvarı 235, Kepez	3070035	3691924		9
+Türkan Şoray Kültür Merkezi	1455. Sk. No:8, Muratpaşa	3072483	3686974		4
+PetVet Veteriner Sağlık Merkezi	Fener Zümrütova Mah. Aygaz Bayi, 1946. Sokak 24/C, Muratpaşa	3075191	3685711	33	9
+Beyaz Dünya İş Merkezi	Fener Caddesi 14, Muratpaşa	3076138	3685109	19	9
+Mersin Princess Hotel&spa	Alparslan Türkeş Bulvarı. Bozyazı Yat Limanı Karşısı BOZYAZI MERSİN	3294285	3610349	4	9
+Alanya Mercan Balık Evi	Kızlarpınarı Mahallesi , Spor Caddesi , Ucuz Halk Pazarı Balık hali , Alanya	3198916	3655313	1	9
+Mersin Vetlife Veteriner Kliniği	35418. Sk. Kıvılcım 3 Apartmanı Altı, Mezitli	3452537	3673932	33	9
+Özel Mersin Akademi Hastanesi	Menteş, Menteş Mah. Barbaros Cd, 140.Sk, No:105, Yenişehir	3458249	3679227	5	9
+Mersinli Hasan Usta Tantuni	İsmet İnönü Blv. Çekmez Apt No:292/A, Yenişehir	3459936	3679280	1	9
+Zeki Usta Kebap Mersin	Hürriyet Mahallesi İsmet İnönü Bulvarı Kerem Cebi Apt. Zemin Kat No, Yenişehir	3459902	3679334	1	9
+Mersin System Surgery Center	Atatürk Cd. No:66, Akdeniz	3462223	3679062	5	9
+Mersin Devlet Opera ve Balesi	Atatürk Cad. Cumhuriyet Meydanı, Akdeniz	3462477	3679393		9
+Mersin Ticaret ve Sanayi Odası	Çankaya Mh. Atatürk Cd. MTSO Hizmet Binası Kat:3, Akdeniz	3462799	3679568	10	9
+MediaMarkt Mersin Forum AVM	1 20. Cad, Mersin	3458837	3678645	33	9
+Ziraat Bankası Mersin Şubesi	Kuvayi Milliye Cd. No:4A, Akdeniz	3463018	3679767	12	9
+Kuveyt Türk - Mersin Şubesi	Kuvayi Milliye Cd. No:10B, Akdeniz	3462961	3679826	12	9
+İdis İşitme Cihazları - Mersin	387/C Gazi Mustafa Kemal Bulvarı, Yenisehir	3459345	3678246	33	9
+Özel Mersin Yenişehir Hastanesi	Güvenevler Mah. 20.Cad No:4 Forum Karşısı, Yenişehir	3459193	3678302	5	9
+Mersin Vergi Dairesi Başkanlığı	Kuvayi Milliye Caddesi 78, Akdeniz	3462381	3680458		9
+Park Dedeman MersİN Hotel	Gazi Mustafa Kemal Blv. No:503, Yenişehir	3456875	3677424	4	9
+Mersin Toros Devlet Hastanesi	Akdeniz	3463455	3680569	5	4
+Michelin - Mert Otomotiv Euromaster	Sanayi Sitesi B19 Blok Merkez, Mersin	3464791	3681416	28	9
+Günaydın Kebap and Steakhouse Mersin	Eğriçam Mah, Adnan Menderes Blv Marina Mersin No:128, Yenişehir	3456813	3676984	1	9
+Özel Mersin Ortadoğu Hastanesi	Vali Şenol Engin Caddesi 11, Mezitli	3454819	3676376	5	9
+MediaMarkt Mersin Sayapark AVM	Sayapark AVM, H. Okan Merzeci Bulvarı No:107, Yenişehir	3455311	3676816	33	9
+Cemilbaba Balık Restauran Mersin	İsa Öner Blv, Akdeniz	3469135	3680832	1	9
+Yayla Bakliyat Mersin Fabrika	B-1 Cd, Toroslar	3464877	3683812		4
+Mercedes-Benz Mengerler Egemar	Akçay Cd. 698 Sokak, Gaziemir	2714314	3830758	33	9
+Mert Sürücü Kursu (Didim)	825. Sk. 9/A, Didim	2726956	3737619	10	4
+Vodafone RV Cep Merkezi	Yalıkavak mah. Şeyhul islam ömer lütfü cad No:22E2, Bodrum	2729262	3710450		9
+Dünya Özel Eğitim Merkezi	Gazeteci Rauf Lütfü Aksungur Sokak 28, Karşıyaka	2712272	3845673	10	9
+Özel Çankaya Tıp Merkezi	Gazi Blv. No:56 D:58, Konak	2713578	3842415	5	9
+Ismet Inonu Sanat Merkezi	"Lozan Kapısı, Kültürpark Fuar Alanı", Konak	2714389	3843050	21	9
+Konak Halk Eğitim Merkezi	Mithatpaşa Cad, Konak	2712133	3841005	10	9
+Özel Derman Tıp Merkezi	5453. Sk. No:24 Çamdibi, Bornova	2719040	3843325	5	9
+Acıbadem Bodrum Tıp Merkezi	Kıbrıs Şehitleri Cd. No:60/1, Bodrum	2743252	3704228		9
+Derimer Dermatoloji Dal Merkezi	Muğla Blv. No:5 Kat:2, Efeler	2784589	3783691	6	9
+Turgutlu Odak TIP Merkezi	Raşit Akan Sk No:26, Turgutlu	2770517	3849042	5	9
+Akhisar Merkez Radikal Kurs	126. Sk. no:11, Akhisar	2784052	3892151	10	4
+Mavi Deniz Tip Merkezi	Şirinyer Nato Kavşağı, Mehmet Akif Cd. No:101, Buca	2714159	3839345	5	9
+Buldan Halk Eğitim Merkezi	Cumhuriyet Mah. Celal Bayar 3. Çıkmazı No:34, Buldan	2884148	3804519	10	9
+Meral Muammer Ağım Ortaokulu	Özcan Sk. No:32, Nilüfer	2890837	4023206	10	9
+Nilüfer Yaşam Bakım Merkezi	Şht. Krm. Yb. İlker Çelikcan Caddesi 1, Nilüfer	2893826	4019085	28	9
+Bursa İstanbul Kurs Merkezi	Cemal Nadir Caddesi 30, Osmangazi	2905893	4018766	10	9
+Özel Pedmer Tıp Merkezi	220, İzmir Yolu Cd, Nilüfer	2895737	4021369	5	9
+Prof. Dr. Mert Dumantepe	Bağdat Cad. No:250, Kadıköy	2906089	4097076	6	9
+Bey Konagi Organizasyon Merkezi	Soğanlı Botanik Parkı D:4/D, Osmangazi	2904023	4021826		9
+Usta Dönerci - As Merkez Avm	Sönmez Plaza Tesisleri, Yeni Yalova Yolu, As Merkez AVM 9. Km, Osmangazi	2906238	4025564	3	9
+Bursa Bilim Ve Teknoloji Merkezi	Fuar Cd. No:23, Osmangazi	2906971	4022833	21	9
+Tekirdağ Dini İhtisas Merkezi	Dil Sokak 31, Süleymanpaşa	2749126	4098696		9
+Mersinli Ciğerci Apo Bursa	Odunluk Mahallesi Lefkoşe Cad.Ofis 16 İş merkezi No:4/5, Nilüfer	2899284	4020630	1	9
+Abat Cerrahi Tıp Merkezi	İbrahim Müteferrika Caddesi 3, Beylikdüzü	2866030	4098895	5	9
+Yeni Hayat Tıp Merkezi	Cumhuriyet Cd No: 86, Esenyurt	2865699	4103568	5	9
+Akbatı Alışveriş ve Yaşam Merkezi	1655. Sokak, Esenyurt	2866770	4105649	19	9
+Elitium Cerrahi Tıp Merkezi	Süleyman Demirel Cd. No:17, Esenyurt	2867603	4106034	5	9
+Acibadem Bahcesehir Tip Merkezi	Kemal Sunal Cd. No:6, Başakşehir	2868846	4106276	5	9
+Özel Esenşehir Tıp Merkezi	Doğan Araslı Blv. No:197, Esenyurt	2867486	4104482	5	9
+Esenyurt Halk Egitim Merkezi	410. Sk. No:45, Esenyurt	2868902	4102994	10	4
+İstanbul Dünya Ticaret Merkezi	Atatürk Havalimanı 10, Bakırköy	2883067	4098562		9
+Elit Istanbul Tıp Merkezi	Yan Sk. No:1, Bakırköy	2879308	4098079		9
+Özel Kaş Tıp Merkezi	Üsküp Cd No:48, Bağcılar	2882685	4103575	5	9
+Bağcılar Sosyal Güvenlik Merkezi	1215. Sokak, Bağcılar	2883454	4103335		9
+Istoc Oto ve Ticaret Merkezi	Göztepe Mh.İstoç 3.Cad.No:3d, İstanbul	2883378	4106628	33	9
+Medikare Bagcilar Diyaliz Merkezi	Osmangazi Cd. No:189, Bağcılar	2885867	4105054	6	9
+Lider Ilkyardim Egitim Merkezi	674. Sk Cebel Pasajı No:25 İç Kapı No:14, Bağcılar	2886056	4103360	10	9
+Silivri Yaşam Tıp Merkezi	Çelebi Sk. No 1, Silivri	2825597	4107875		9
+Apikal Kardiyoloji Tıp Merkezi	Kartaltepe mah. incirli cad, İhsan Kalmaz Sk. No: 02, Bakırköy	2887264	4098677		9
+ibis Styles Istanbul Merter	Kasım Sok. NO:32, Güngören	2888541	4100877	4	9
+Avrasya Cimnastik Spor Merkezi	Filika Sk. No:11, Arnavutköy	2873728	4118451	24	9
+İyitem Görüntüleme ve Tanı Merkezi	Dr. Adnan Adıvar Cd. No:5, Fatih	2894522	4100870	6	9
+Özel Çarşamba Tıp Merkezi	Manyasizade Cd. No:18, Fatih	2894811	4102633	5	9
+Önder Babat Kültür Merkezi	Gönül Sk. No:16, Beyoğlu	2897451	4103058	2	9
+İlter's Coffee - Kamondo Merdivenleri	Bankalar Caddesi, Bereketzade Medresesi Sk. No:10, Beyoğlu	2897381	4102394	2	9
+Kadikoy Sosyal Guvenlik Merkezi	Fahrettin Kerim Gökay Cd No:161, Kadıköy	2905487	4098507		9
+Japon Sanat Merkezi / JSM	Vişne Sokak 50, Kadıköy	2903147	4098973	21	9
+Sonomed Tıbbi Görüntüleme Merkezi	Optimist Residence, Yıldırım Sk. No:10, Kadıköy	2905134	4099510	6	9
+İstanbul Atatürk Kültür Merkezi	Mete Caddesi 2, Beyoğlu	2898805	4103665		9
+İstanbul Tüp Bebek Merkezi	Dersan Han, İnönü Caddesi 46, Beyoğlu	2899279	4103723		9
+Hampton by Hilton Istanbul Merter	Nadide Cd. No:1 D:1, Güngören	2889350	4100627	4	9
+MMM Migros - Merter Şubesi	Sapağı Merter, Abdurrahman Nafız Gürman Mah.Gen.Alı Rıza Gürcan Cad, Güngören	2889388	4100585	17	9
+Kahve Dünyası-Merter Migros	General Ali Rıza Gürcan Cd, Zeytinburnu	2889420	4100630	2	9
+Radisson Hotel Istanbul Merter	Eski Çırpıcı Yolu Sk. No: 2/4, Zeytinburnu	2889825	4100885	4	9
+Okyanus Yaşlı Bakım Merkezi	Bayraktar Blv. No:11, Ataşehir	2914260	4099310	28	9
+Adile Mermerci Anadolu Lisesi	56. Sk. No:2, Zeytinburnu	2889819	4099089	10	4
+Özel Halıcıoğlu Tıp Merkezi	Kumbarahane Cd. No:46, Beyoğlu	2894581	4104480	5	9
+Acıbadem Göktürk Tıp Merkezi	Belediye Cd. No:26A, Eyüpsultan	2888588	4117992		9
+Chateau Eğitim Merkez Şube	Rumeli Cd. Melek Apt No:4, Şişli	2899110	4105205	10	9
+Estanbul Espor ve Oyun Merkezi	Aytekin Kotil Cd. No:1, Şişli	2899319	4106426	2	9
+Estecenter Plastik Cerrahi Merkezi	Hakkı Yeten Caddesi, Kıvanç Sk. No:24, Şişli	2900003	4105278		9
+Kuveyt Türk Merkez Şubesi	Büyükdere Cd, İstanbul	2900715	4106833	12	9
+Kağıthane Halk Eğitim Merkezi	Abdi İpekçi Cd. No:10, Kağıthane	2899167	4108094	10	9
+Şişli Mesleki Eğitim Merkezi	Cemal Sururi Sokak 42, Şişli	2900245	4107247	10	9
+Psikoklinik Psikiyatri ve Psikoterapi Merkezi	Nispetiye Cd, Aysu Sk. No:1 K:1 D:7, Beşiktaş	2902499	4107773		9
+Le Méridien Istanbul Etiler	Cengiz Topel Cd. No: 39, Beşiktaş	2903493	4108894	4	9
+Orjin Maslak İş Merkezi	Eski Büyükdere Cd. No:27, Sarıyer	2901939	4110883		9
+Acıbadem Zekeriyaköy Tıp Merkezi	Arıköy, Kardelen Cd. No:2, Sarıyer	2904170	4120559		9
+Tümevarım Akademi Kurs Merkezi	Aziz Sk. No:1, 34450 D:m, Sarıyer	2904141	4118553	10	9
+Novafertil Tüp Bebek Merkezi	Yeni Meram Cd. No:75	3244931	3786293		9
+Ziraat Bankası Meram Şubesi	Sivaslı Ali Kemal Cd. No:6, Meram	3245980	3786657	12	9
+Ekopi Dijital Baskı Merkezi	Nişantaş Mh. Dr. Mehmet Hulisi Baykal Cd. Sehavet St. Selçuklu Konya	3248422	3787934		9
+Ehil Fırın Kebap Meram	Ibrahim Sur Sk 2/E, Meram	3247474	3785120	1	9
+Denizli Yaşam Bakım Merkezi	2045. Sokak 18, Pamukkale	2910093	3778902		9
+Selcuklu Halk Egitim Merkezi	Eyüp Sultan Cd. 62-64, Selçuklu	3250271	3793758	10	9
+Özel Eylül Tıp Merkezi	Tatlıcak Sk. No:7, Selçuklu	3249422	3793041		9
+Novaland Outlet Alisveris Merkezi	Sancak, Veysel Karani Cd, Selçuklu	3252486	3794883	19	9
+Çifteler Halk Eğitim Merkezi	SAKARYA MAHALLESİ ESKİŞEHİR CADDESİ, Çifteler	3103604	3938104		9
+Experix Oto Ekspertiz Merkez	Çanakkale Sokak 1, Odunpazarı	3061854	3974238	27	9
+Kartaltepe Alışveriş Ve Yaşam Merkezi	Polatlı-Ankara Karayolu 2. km Elifkent Yanı	3215770	3958137	19	9
+Merkez Atatürk İlköğretim Okulu	Aydın Doğan Cd. No:45, Gümüşhane	3949064	4045768	10	9
+Hasandağı Cerrahi Tıp Merkezi	Nevşehir Caddesi 11, Aksaray	3402873	3837650		9
+GSB Nevşehir Gençlik Merkezleri	Demir Sokak 4, Nevşehir	3471797	3862259		9
+Aydede Çocuk Tıp Merkezi	Vatan Cd. 44/A, Sincan	3257756	3995668	5	9
+YEK Akademi Kurs Merkezi	Yeşilyurt mahallesi 70687 sokak Gözelce 2, apartmanı No. 9/A, Seyhan	3529303	3703123	10	9
+Kivilcim Kultur Sanat Merkezi	AVGUNLU MEDRESESİ, GEVHERNESİBE MH. MİMARSİNAN PARKI İÇİ KÜMEEVLERİ, Kocasinan	3548331	3872368	33	9
+Besa Kule İş Merkezi	1480. Sokak 2B, Çankaya	3280381	3990936	19	9
+Çukurambar Kültür Sanat Merkezi	Safa Camii Külliyesi, 1428. Sk. No:2, Çankaya	3280913	3989584	21	9
+Yeni Med Tıp Merkezi	Dikmen Cd no 395, Çankaya	3282670	3986950	5	9
+Aura Wellness Güzellik Merkezi	Şht. Adem Yavuz Sk. NO:17/18, Çankaya	3285144	3991971	33	9
+Mülkiyeliler Birliği Genel Merkezi	Konur Sok. No:1, Çankaya	3285625	3991934		9
+Anatolia Tup Bebek Merkezi	Cinnah Cd. No:54, Çankaya	3285636	3989299		9
+Özel Kuantum Rehabilitasyon Merkezi	Çankaya	3284190	3993263	6	4
+Metropol Turkce Ogretim Merkezi	İller Caddesi 4, Çankaya	3283652	3993235	10	9
+İsa Alataş Tıp Merkezi	75. Yıl Cumhuriyet Blv. 5 A, Yüreğir	3537662	3701098	5	9
+Düvenönü Merkez Pide Salonu	Atatürk Blv. No:19, Kocasinan	3548186	3872213	1	9
+Mix Kayseri Yaşam Merkezi	Aşık Veysel Blv. No:22, Melikgazi	3552663	3872341	1	9
+Freya Estetik ve Güzellik Merkezi	Alpaslan Mah Mustafa Şimşek Bulv, Hisarönü Sk. Arıburnu Apt No:132/C, Melikgazi	3552863	3872786		9
+Mahall Balo ve Kongre Merkezi	Sivas Blv. No:230, Melikgazi	3554113	3874036		9
+Ruzgarli Sosyal Guvenlik Merkezi	Plevne Sk, Altındağ	3285322	3994340		9
+Centrum Tüp Bebek Merkezi	Nene Hatun Caddesi 102, Çankaya	3286846	3989523	6	9
+Yildiz Aspava Esat Merkez	Esat Cd. No:110, Çankaya	3286666	3990652	1	9
+Prestige Veteriner Tıp Merkezi	Bişkek Cd. 47/A, Çankaya	3281907	3992766	33	9
+Ankara Merkez Vilayetler Evi	Gençlik Cd. No:18, Çankaya	3284234	3992362	4	9
+Merve Coşkun Güzellik Merkezi	Tunalı Hilmi Cd. No:68/19 D:4. Kat, Çankaya	3286132	3990769	33	9
+Yildirim Halk Egitim Merkezi	Prof. Tezok Cd. No:89, Yıldırım	2911019	4018702	10	9
+Akdere Polis Merkezi Amirligi	720. Sk. No:1, Mamak	3290902	3990725	22	4
+Mamak Halk Eğitim Merkezi	265/10. Sk. No1, Mamak	3291602	3993124	10	4
+Emarnet Goruntuleme Tani Merkezi	Zümrüt Cd. No:6/3, Pendik	2923623	4088406	6	9
+Köfteci Yusuf Genel Merkez	Yenişehir	2966173	4026697		4
+Gebze Halk Eğitimi Merkezi	Osman Yılmaz Mahallesi Barbaros Cad. 616, 1. Sokak No:4, Gebze	2941745	4079465	10	9
+Fox Veteriner Sağlık Merkezi	Şakacı Sk. No:5/AA, Kadıköy	2909470	4097129	33	9
+Maltepe Belediyesi Tip Merkezi	Başakçı Sokak 5, Maltepe	2911233	4094518	6	9
+Turkan Saylan Tip Merkezi	Vedat Günyol Cd. No:4, Ataşehir	2910398	4098007		9
+GOSB Meydan Alışverişin Merkezi	GOSB, Çayırova	2942448	4084738	19	9
+Özel Ümran Tıp Merkezi	İzzettinbey Sokak 3, Üsküdar	2908064	4102292	6	9
+Özel Otağtepe Tıp Merkezi	Otağtepe Caddesi 56, Beykoz	2908032	4108994	6	9
+Anatolium Marmara Alisveris Merkezi	Soğanlik D-100 Kuzey Yanyol No:72, Kartal	2917581	4091824	19	9
+Sultanbeyli Mesleki Eğitim Merkezi	Esra Sokak 1, Sultanbeyli	2929036	4094017	10	9
+Kovan Spor Kültürü Merkezi	Hızır Reis Sk. No:16, Maltepe	2915414	4091301	24	9
+Merry Lounge Cafe Restaurant	Merve Mahallesi, Furkan Sok. No:2, Sancaktepe	2923654	4100820	1	9
+Merve Çelik Güzellik Merkezi	Osmangazi Cd no:32A, Sancaktepe	2921577	4100597	33	9
+Polonezköy Cam Sanat Merkezi	75. Yıl Caddesi 12, Beykoz	2921166	4111295	33	9
+Işıl Bozca Spor Merkezi	Aydınlar Sokak 23, Derince	2980801	4075560	24	9
+Fizyokent Sağlıklı Yaşam Merkezi	Taşhancılar Cd. No:41/18, Bolu	3161014	4072871		9
+Feza Gürsey Bilim Merkezi	Şht. Ömer Halisdemir Blv No:154, Altındağ	3287982	3996839	21	9
+23 Nisan Spor Merkezi	İrfan Baştuğ Caddesi 198, Altındağ	3288045	3996962	24	9
+Etlik Birey Kurs Merkezi	Yunus Emre Cd. No:11, Keçiören	3284337	3997478	10	9
+Meşhur Meriç Islama Köftecisi	Sakarya Cd. No: 8/A, Adapazarı	3040492	4077172	1	9
+Düzce Belediyesi Kültür Merkezi	Fevzi, Düzce	3119297	4082523	21	9
+Muscle Fit Spor Merkezi	Atatürk Bulvarı 3, Atakum	3624430	4134988	24	9
+FBM Estetik Tıp Merkezi	Atatürk Bl. No:400, Atakum	3625879	4134195		9
+Özel İlgi Tıp Merkezi	İstiklal Cd. No:9, İlkadım	3633109	4129066	5	9
+Diyarbakır Ocakbaşı Merkez Şubesi	Letafet Cd. NO 46-A, İlkadım	3633685	4128424	1	9
+Garanti BBVA Merzifon Subesi	Cumhuriyet Cd. No: 38/A, Merzifon	3546474	4087067	12	9
+Gaziantep Form Spor Merkezi	DEĞİRMİÇEM MAH.GAZİMUHTARPAŞA BUL.VAKIFLAR FERHADİYE İŞ MERKEZİ NO:701, Şehitkamil	3737038	3706535	24	9
+Michelin Mergen Auto Euromaster	Buhara Bulvarı No:184/A, Yeşilyurt	3830843	3835140	27	9
+Şanlıurfa Rehberlik ve Araştırma Merkezi	Atatürk Bulvarı 57, Haliliye	3879174	3715844	10	9
+Bağlar Halk Eğitim Merkezi	Gökkuşağı Düğün Salonu, Bağcılar Karanfil 7. Cadde 1129. Sokak, Bağlar	4018141	3792109	10	9
+Akçaabat Halk Eğitim Merkezi	Korkuteli Sk. No:1, Akçaabat	3960210	4101302	10	9
+Novada Ordu Alisveris Merkezi	Kazım Karabekir Cd. No:40-46, Altınordu	3788237	4098416	19	9
+Akyazı Aile Sağlık Mer.	817. Sk, Altınordu	3791046	4098187	6	4
+Nusaybin Halk Eğitim Merkezi	Lozan Cd. No:73, Nusaybin	4121768	3706907	10	9
+Mercan Garaj-Mustafa Mercan Otomotiv	İstanbul Yolu Üzeri, Keşan	2664661	4087550	27	9
+Türk Kızılayı Kan Bağışı Merkezi	Kemal Köker Cd, Şahinbey	3737120	3706379		9
+İz Güzellik ve Kişisel Gelişim Merkezi	Pınarbaşı Cd No:6 Kat:4 Daire:7, Konyaaltı	3065025	3688046	33	9
+Antalya Ozalit Dijital Baski Merkezi	Milli Egemenlik Cd. No:53, Muratpaşa	3070193	3689103		9
+Mer Ser Otomotiv Mercedes Benz	Barış Sk. No:6, Kepez	3076666	3690953	27	9
+Hedefim Özel Eğitim ve Rehabilitasyon Merkezi	2501. Sk. No:46, Kepez	3070642	3692955	10	4

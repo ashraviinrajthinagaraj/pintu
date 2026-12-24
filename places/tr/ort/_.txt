@@ -1,0 +1,401 @@
+#3_53_81 3_53_79 3_57_80 3_53_80 3_52_76 3_76_75 3_53_76 3_52_80 3_65_72 3_70_82 3_76_76 3_71_73 3_58_80 3_67_81 3_55_76 3_57_81 3_55_83 3_71_83 3_62_76 3_77_81 3_57_73 3_67_79 3_62_81 3_79_74 3_80_73 3_80_81 3_56_76 3_63_76 3_70_80 3_54_83 3_72_74 3_52_79 3_59_78 3_73_82 3_85_77 3_64_73 3_59_80 3_74_81 3_70_75 3_58_82 3_66_79 3_83_75 3_69_81 3_71_78 3_54_79 3_68_78 3_81_74 3_60_81 3_59_81 3_88_79 3_61_81 3_62_82 3_76_81 3_75_81 3_57_82 3_58_81 3_76_78 3_66_81 3_81_82 3_55_82 3_69_73 3_61_77 3_64_75 3_84_74 3_79_82 3_54_81 3_74_73 3_75_79 3_86_76 3_54_74 3_56_74 3_65_82 3_74_74 3_78_79 3_64_83 3_79_81 3_88_75 3_69_79 3_78_77 3_56_78 3_76_80 3_62_73 3_71_80 3_82_75 3_71_81 3_82_77 3_72_82 3_67_77 3_66_76 3_83_79 3_64_72 3_54_82 3_53_78 3_62_80 3_69_75 3_55_81 3_56_75 3_52_81 3_52_82 3_53_83 3_65_79 3_53_82 3_85_80 3_77_74 3_65_75 3_58_79 3_69_77 3_75_74 3_61_73 3_61_82 3_68_76 3_77_73 3_86_79 3_77_75 3_56_73 3_55_73 3_59_72 3_59_73 3_58_73 3_63_81 3_54_78 3_54_76 3_66_74 3_64_81 3_72_72 3_55_78 3_80_75 3_63_75 3_58_77 3_71_77 3_67_76 3_55_74 3_58_72 3_60_72 3_59_74 3_54_75 3_56_82 3_60_73 3_70_74 3_60_76 3_60_78 3_68_75 3_75_75 3_61_74 3_70_79 3_84_77 3_72_73 3_83_81 3_63_73 3_55_75 3_60_79 3_76_73 3_75_82 3_74_82 3_66_78 3_82_74 3_83_78 3_70_76 3_68_77 3_64_79 3_74_76 3_67_75 3_63_82 3_66_72 3_62_77 3_63_74 3_64_76 3_73_75 3_70_81 3_54_77 3_68_74 3_65_73 3_66_73 3_70_77 3_67_72 3_58_74 3_58_75 3_83_74 3_68_72 3_68_73 3_82_79 3_56_80 3_70_73 3_80_74 3_78_81 3_54_73 3_61_79 3_64_82 3_86_77 3_71_74 3_53_77 3_84_81 3_73_81 3_78_80 3_54_80 3_86_81 3_57_78 3_80_77 3_65_80 3_69_82 3_55_79 3_68_80 3_80_76 3_72_79 3_55_77 3_78_82 3_83_82 3_57_74 3_69_83 3_57_76 3_55_80 3_57_77 3_78_76 3_56_77 3_58_78 3_58_76 3_57_75 3_56_79 3_57_79 3_73_80 3_61_75 3_88_76 3_63_80 3_84_76 3_69_78 3_73_79 3_60_75 3_81_75 3_60_74 3_62_74 3_64_74 3_59_75 3_65_74 3_72_80 3_86_78 3_59_76 3_60_77 3_81_81 3_59_77 3_59_79 3_61_76 3_61_78 3_62_78 3_84_80 3_62_79 3_63_78 3_63_79 3_63_77 3_64_78 3_64_77 3_65_78 3_65_76 3_85_78 3_67_74 3_69_74 3_78_75 3_66_75 3_65_77 3_79_76 3_66_80 3_69_76 3_83_77 3_72_76 3_82_82 3_73_74 3_71_75 3_71_76 3_67_78 3_68_79 3_70_78 3_71_79 3_59_82 3_74_79 3_71_72 3_60_80 3_61_80 3_64_80 3_73_73 3_65_81 3_85_79 3_70_83 3_68_81 3_69_80 3_60_82 3_81_77 3_66_82 3_68_82 3_71_82 3_67_82 3_72_71 3_73_72 3_72_75 3_72_78 3_72_81 3_72_77 3_72_83 3_87_79 3_73_76 3_73_78 3_73_77 3_74_78 3_74_75 3_74_77 3_63_83 3_75_73 3_76_74 3_75_76 3_75_78 3_75_77 3_77_77 3_77_76 3_78_74 3_78_73 3_79_75 3_79_73 3_79_78 3_79_77 3_75_80 3_68_83 3_65_83 3_67_83 3_70_84 3_81_76 3_80_79 3_81_78 3_81_79 3_82_76 3_77_79 3_79_80 3_79_79 3_77_82 3_80_80 3_80_82 3_82_80 3_81_80 3_76_79 3_83_76 3_82_78 3_84_75 3_85_75 3_85_74 3_83_80 3_84_78 3_86_80 3_87_80 3_88_78 3_87_77 3_89_79 3_86_74 3_85_76 3_85_81 3_84_82 3_88_77 3_87_75 3_87_74 3_88_74 3_85_82 3_87_81
+Ortakahve246	Samanlıkkıranı Cd, Giresun	3840904	4089854	1	9
+Atatürk Ortaokulu	Göktaş M. 601s, Anamur	3283329	3608110	10	9
+Cumhuriyet Ortaokulu	Faik Dranaz Cd, Ortahisar	3970890	4100497	10	9
+Çamköy Ortaokulu	Fethiye	2918539	3666367	10	4
+Gazi Ortaokulu	Yakup Şevki Caddesi 40, Elazığ	3922881	3867726	10	9
+Necatibey Ortaokulu	230. Sk. No:3, Konak	2710625	3840316	10	4
+Kayra Ortopedi	Ankara Cd. Yanyolu 231/B, Bornova	2720860	3845842		9
+Aydoğdu Ortaokulu	Akasya Sk. No: 1, Süleymanpaşa	2750692	4097977	10	9
+Hayırseverler Ortaokulu	Ibrahim Cengiz Cd. No:43, Merkezefendi	2905276	3774985	10	9
+Bahçeşehir Ortodonti	Istanbul Bahçeşehir 1. Kısım Mahallesi Kemal Sunal Caddesi. Defne 03, Başakşehir	2868672	4106433		9
+İkitelli Ortaokulu	Şehit Albay Rıdvan Özden Caddesi No:3, Küçükçekmece	2879933	4105998	10	9
+Bahariye Ortaokulu	Caferağa Mh Bahariye Cd, Kuzu Kestane Sk. No:3, Kadıköy	2902881	4098611	10	9
+Ortak Bilgisayar	Modabağ A Sk. No :22A, Zeytinburnu	2889886	4100062	33	9
+Orhangazi Ortaokulu	Millet Cd. No:16, Pendik	2929883	4092519	10	9
+Dobruca Ortaokulu	Sipahiler Caddesi 29, Gaziosmanpaşa	2891278	4106167	10	9
+Mado Ortaköy	Mecidiye Mahallesi, İskele Sk. No:24, Beşiktaş	2902576	4104762	1	9
+Ortakoy Oven	Eski Bahçe Sk. 26/A, Beşiktaş	2902516	4104982	33	9
+Rasathane Ortaokulu	Rasathane Cd. No:35, Üsküdar	2906658	4106815	10	9
+İSOM Ortopedi	Karanfil Sokağı No:8, Beşiktaş	2901636	4107718		9
+Sarıyer Ortaokulu	Şht. Mithat Yılmaz Cd. No: 95, Sarıyer	2905366	4117094	10	9
+Ortaköy Çorbacısı	Turgut Özal Blv. No:111 D:A, Çukurova	3530614	3704587	1	9
+Anıttepe Ortaokulu	Önder Cd. No:6, Çankaya	3283095	3993249	10	9
+Kılıçaslan Ortaokulu	Şht. Fethi Cd. NO:69, Pendik	2923075	4088836	10	9
+Petkim Ortaokulu	Mimar Sinan Mah. M. Akif Ersoy Cad, Dalbastı Sk. No :4, Körfez	2974594	4077108	10	9
+Tokatköy ortaokulu	Tokatköy mahallesi, Sultan Aziz caddesi 214 BEYKOZ	2909610	4115833	10	9
+Ortunc Cunda Island	Ayvalik Adalari Tabiat Parki	2661722	3933590	4	9
+Alper Yazoglu Ortaokulu	Fatih Mh., Alparslan Yalkın Cad., Burhan Işıkseren Cd. Tunca Sitesi, Edirne	2658874	4165956	10	9
+Edirne Atatürk Ortaokulu	Lise Bayırı Sokak 4, Edirne	2655871	4167325	10	9
+Ortaca Çözüm Koleji	410. Cadde 45, Ortaca	2877733	3685236	10	9
+Kahve Deryası Ortaca	Fener Sokak 9, Ortaca	2876865	3684348	2	9
+Dtm Outlet Ortaca	Mehmet Pirinç Sk No:2 Z-2, Ortaca	2876429	3683904	33	9
+T.C. Ortaca Belediyesi	Atatürk Blv, Ortaca	2876607	3683888		9
+Yanıklar İlkokul Ve Ortaokulu	Yanıklar Köyü, Fethiye	2905256	3670589	10	9
+Ertugrul Gazi Ortaokulu	Ertuğrul Gazi Sokak 4, Balçova	2705869	3839439	10	9
+Orty Airport Hotel	Adnan Menderes Havaalanı, Gaziemir	2714363	3829614	4	9
+Mimar Sinan Ortaokulu	Yeşil Meydan Cd. No:20, Tepebaşı	3051485	3979613	10	9
+Murat Germen Ortaokulu	Yeşiltepe Cd. No80, Şehzadeler	2742474	3860960	10	9
+Dilek Özer Ortaokulu	Nilüfer Hatun Caddesi 2	2897572	4022433	10	9
+KadİR OrtaÇ GayrİMenkul	1. Hürriyet Cd. No:1 90 İç kapı : 3, Osmangazi	2898320	4023207		9
+Nurettin Teksan Ortaokulu	Gazi Mehmetçik Sk. No:2, Kadıköy	2904280	4097343	10	9
+Fidan Demircioğlu Ortaokulu	Atışalanı Mh Füze Sokak, Dere Mevkii No:4, Esenler	2886433	4105482	10	9
+Şükrü Savaşeri Ortaokulu	741. Sk. No:5, Bağcılar	2885954	4103917	10	4
+Abdülhamit Han Ortaokulu	Adnan Doğu Cd. No:30, Çorlu	2785081	4115395	10	9
+Nurullah Narin Ortaokulu	Gazi Mustafa Kemal Paşa Mah Narin Caddesi, Kartal Sk, Çerkezköy	2800136	4129366	10	9
+Sancaktar Hayrettin Ortaokulu	Gümrükçü Sk. no:9, Fatih	2893543	4100401	10	9
+Ali Ülker Ortaokulu	İbrahimağa Cd. No:2, Bayrampaşa	2891570	4103039	10	9
+Aktif Protez Ortez	Köprülüzade Sk. No: 93/A, Fatih	2893343	4101219		9
+Melahat Şefizade Ortaokulu	Şefizade Sk. No:1, Kadıköy	2904569	4098490	10	9
+Ortak Cafe & Pub	Karadut Sk. no15/A, Kadıköy	2903069	4099052	2	9
+Çamlıca Final Ortaokulu	Turistik Çamlıca Cd. No:55, Üsküdar	2907091	4102655	10	9
+Huzur Medikal ve Ortopedi	Dr. Erkin Cd. 18/C, Kadıköy	2905968	4098595	6	9
+Ortakoy Princess Hotel	Dereboyu Caddesi 10, Beşiktaş	2902623	4104931	4	9
+Ortaköy Kuru Fasulyecisi	Dereboyu Cd. No:52, Beşiktaş	2902483	4105098	1	9
+Ortaköy Cafe Kahvaltı	Eski Bahçe Sk. No:31 D:33, Beşiktaş	2902505	4104984	2	9
+Nişantaşı Ortopedi Merkezi	Süleyman Seba Kompleksi, Hakkı Yeten Cd. No: 10 - D, Beşiktaş	2899994	4105399		9
+Vadi Medikal ve Ortopedi	Ayazağa Mah. Kemerburgaz cad. 6B Blok No: 7Y Vadi, Sarıyer	2898721	4111230	6	9
+AYSE SAK Ortaokulu	Fatih Caddesi 36, Bucak	3057738	3745444	10	9
+Seher Pehlivanoğlu Ortodonti	Nispetiye Mahallesi, Fecri Ebcioğlu Sokak Konak, Palas Apt 17/2, Beşiktaş	2901954	4107351	6	9
+Bucak Oğuzhan Ortaokulu	Okullar Cd. No:28, Bucak	3059562	3745874	10	9
+ortoPATİ HAYVAN HASTANESİ	İnönü Cd. no:154/A, Pamukkale	2908567	3776090	33	9
+Gençlik İlkokulu / Ortaokulu	Büyükçiçek Sokak 11, Meram	3241773	3783634	10	9
+Borsa İstanbul Ortaokulu	Itır Sk. No:12, Selçuklu	3251020	3796448	10	9
+Melahat Ünügür Ortaokulu	Çolpan Sk, Odunpazarı	3050272	3976617	10	9
+Suzan Gurcanli Ortaokulu	Tepebaşı	3052661	3978217	10	4
+Eskisehir Ataturk Ortaokulu	Gazi Yakup Satar Caddesi 25, Tepebaşı	3052150	3977773	10	9
+Sabri Kılıçoğlu Ortaokulu	Yavuzlar Sk. Pk:26060, Odunpazarı	3054050	3975446	10	9
+Sami Sipahi Ortaokulu	Kağıthane Sk. No:48, Odunpazarı	3054931	3976769	10	9
+Mehmet Akif Ortaokulu	Karafatma Cd. No:122, Seyhan	3531487	3701794	10	9
+Ayten Takışık Ortaokulu	Barış Manço Cd. No:40, Çankaya	3281945	3989988	10	9
+Orta Dunya Cafe	Hatay Sk. No:15 D:B, Çankaya	3285854	3991804	2	9
+Tevfik Ileri Ortaokulu	Ziya Gökalp Cd. No:90, Çankaya	3286749	3992671	10	9
+Kardelen İlkokulu Ortaokulu	Bronz Sk, Yalova	2926713	4059000	10	9
+Cemil Çopuroğlu Ortaokulu	Muhsin Yazıcıoğlu Cd No :114, Pendik	2927415	4089421	10	9
+Abdullah Acar Ortaokulu	Basiret Sk No:30, Pendik	2929133	4086247	10	9
+Tezer Taşkıran Ortaokulu	Batu Sk. No:53, Tuzla	2929918	4085666	10	9
+Ergenekon İlkokulu-Ortaokulu	Güneysu Sk. No:23, Pendik	2931138	4086979	10	9
+Metin Oktay Ortaokulu	196. Sk. No:4, Çankaya	3287848	3991117	10	4
+Muhsine zeynep ortaokulu	15, Mektep Cd, Maltepe	2910867	4094872	10	9
+Fethi Gemuhluoğlu Ortaokulu	Aydos Cd, Pendik	2925618	4091335	10	9
+Ortakoy Kumpir and Tantuni	Ertuğrul Gazi Caddesi 10, Maltepe	2916300	4094950	1	9
+Zübeyde Hanım Ortaokulu	Sütçü İmam Caddesi, Ptt Çıkmazı Kırçeşme Sokak No:2, Ümraniye	2908870	4102443	10	9
+Cumhuriyet İlk ve Ortaokulu	Hüsün Sk. No:17, Sultanbeyli	2927364	4094000	10	9
+Samsun Hacettepe Ortopedi	100. Yıl Blv. No:151/3, İlkadım	3633027	4128662	6	9
+Beşirli İMKB Ortaokulu	Beşirli Mah. Nurettin Doğan Cad. 917 No'lu Sk, Ortahisar	3967150	4099409	10	9
+Sidika Kelami Ertan Ortaokulu	2052. Sk. No:1, Çeşme	2630883	3832521	10	4
+Fatih Sultan Mehmet Ortaokulu	fatih sultan mehmet ortaokulu, Karasu	3068636	4109793	10	9
+Yapı Kredi - Ortaca Şubesi	Gazi Sk. No:6, Ortaca	2876468	3683841	12	9
+Konyaaltı Ayten Çağıran Ortaokulu	Anadolu Caddesi 162, Konyaaltı	3063693	3689428	10	9
+Mustafa Asım Cula Ortaokulu	1562. Sk, Muratpaşa	3072547	3688111	10	4
+Özel Mersin Ortadoğu Hastanesi	Vali Şenol Engin Caddesi 11, Mezitli	3454819	3676376	5	9
+Hasan Ali Yücel OrtaOkulu	Cami Cd. No 9, Sultanbeyli	2926558	4096474	10	9
+Emlak Kredi Bankası Ortaokulu	19 Mayıs Cd No:14, Bakırköy	2885315	4097821	10	9
+Meral Muammer Ağım Ortaokulu	Özcan Sk. No:32, Nilüfer	2890837	4023206	10	9
+Nihat Sami Banarlı Ortaokulu	Zembil Sk. No:2, Ümraniye	2910343	4101020	10	9
+Dr. Ayla Savaş Ortaokulu	Derviş Eroğlu Cd. No:16, Beylikdüzü	2863665	4100954	10	9
+Hacı Mehmet Cingil Ortaokulu	2531/2. Sk. No:1, Sultangazi	2886451	4111394	10	4
+Prof. Muharrem Ergin Ortaokulu	69. Sk. No:19, Bayrampaşa	2889865	4105643	10	4
+Ali Fuat Cebe Ortaokulu	Kemerburgaz Cd. No:15, Kağıthane	2897107	4108434	10	9
+Konyalı Ferdi Usta Ortaköy	Muallim Naci Cd. No:25/A, Beşiktaş	2902611	4104849	1	9
+Uğur Yapı Market Ortaköy	Dereboyu Cd. No:91/B, Beşiktaş	2902456	4105117	33	9
+Boğazköy Veysel Mutlu Ortaokulu	Boğazköy Köyü, Bucak	3050266	3726613	10	9
+Iki Eylul Orta Okulu	Temel Sk. No:5, Tepebaşı	3051560	3978081	10	9
+Orgeneral Halil Sozer Ortaokulu	Posta Kodu No:12, Çamkoru Sk, Odunpazarı	3054024	3976476	10	9
+Beyhekim İmam Hatip Ortaokulu	Büyükşehir Caddesi 38, Selçuklu	3249032	3798355	10	9
+Şehit Adil Erdoğan Ortaokulu	Şht. Hasan Öztürk Cd. No:4, Etimesgut	3265416	3994478	10	9
+Ahmet Hamdi Tanpınar Ortaokulu	İpekyolu Sitesi Sk, Yenimahalle	3270554	3995955	10	9
+Acıbadem Adana Ortopedia Hastanesi	Döşeme Mahallesi Cumhuriyet Caddesi No:64, Seyhan	3531540	3699530		9
+Osmangazi Imam Hatip Ortaokulu	No:, Bal Sk. No:12, Maltepe	2913263	4093424	10	9
+Ortatepe İmam Hatip Ortaokulu	Ortatepe Sk. No:1, Mamak	3289476	3993092	10	9
+Imdat Vakfi Dumlupinar Ortaokulu	Serap Cd. No:60, Maltepe	2912346	4093361	10	9
+Çengelköy Fen Bilimleri Ortaokulu	Bahçelievler Mah, Zübeyde Hanım Cd. No:26, Üsküdar	2907632	4105286	10	9
+Tuzla Barış Manço Ortaokulu	Mimar Sinan Mh. İğde Sokak, Tuzla	2936079	4083996	10	9
+Hüseyin Avni Sipahi Ortaokulu	Erik Sokak /vatan caddesi No:7, Çekmeköy	2923003	4102145	10	9
+Mimar Sinan Ortaokulu Bekirdere	Turan Güneş Caddesi 355, İzmit	2995678	4077259	10	9
+Izmit Kazim Karabekir Ortaokulu	Ergün Sk. No:13/1 No:13/1, İzmit	2994986	4076951	10	9
+Orta Karadeniz Kalkınma Ajansı	Yaşar Doğu Cd. No: 62, Tekkeköy	3643340	4124103		9
+Meşhur Ortaklar Çöpşiş Kemer/Beldibi	Molla Musa Cd. no:40/A, Kemer	3055639	3673658	3	9
+Izmir Karsiyaka Imam Hatip Ortaokulu	Yaşar Aksoy Sk. 30-3, Karşıyaka	2711904	3846295	10	9
+MeŞHur Ortaklar ÇÖP ŞİŞ Aydin	Muğla karayolu üzeri, Efeler	2790346	3772412	1	9
+Yunus Emre İmam Hatip Ortaokulu	2138. Sk. No:1, Sultangazi	2886880	4109885	10	4
+Michelin - Seçkin Ortaklar Otomotiv Euromaster	Mahmutbey Mah. 2661 Sok, İstanbul	2881210	4104998	28	9
+Türkan Sabancı Görme Engelliler Ortaokulu	Denizmen Sk. No:25 No:25, Üsküdar	2903127	4101242	10	9
+Özel Feriköy Ermeni İlkokulu ve Ortaokulu	Çobanoğlu Sk. No:4, Şişli	2898179	4105335	10	9
+Crowne Plaza Istanbul - Ortakoy Bosphorus	Dereboyu Cd. No:10, Beşiktaş	2902621	4104931	4	9
+TOKİ Ümit Yaşar Oğuzcan Ortaokulu	Bamsi Sk no:1, Odunpazarı	3054604	3973937	10	9
+Fatma-Mustafa Hascalik Ilk ve Ortaokulu	Soylular 1. Sk. No:31, Talas	3554296	3868772	10	9
+Ahmet Vefik Paşa İlk ve Ortaokulu	Çankaya	3285504	3989988	10	4
+Ziraat Bankası Ortaköy/Aksaray Şubesi	İstiklal Mahallesi Şht.Mesut Çiftçi Caddesi No: 19 / A 68400 Ortaköy, Aksaray	3403902	3873602	12	9
+Prof. Dr. Erol Güngör Ortaokulu	Bediüzzaman Cd No:13, Pendik	2926621	4087514	10	9
+Ortoperio Oral and Dental Health Clinic	Tekin Sk. No:4 D:19, Kocasinan	3548543	3872396	6	9
+IMKB Alpaslan Imam Hatip Ortaokulu	Mareşal Fevzi Çakmak Cd. No:70, Çankaya	3283145	3992620	10	9
+Atasehir Sehit Cengiz Hasbal Ortaokulu	Fatin Rüştü Zorlu Cd No:12, Ataşehir	2908639	4100694	10	9
+Kartal Milli Egitim Vakfi Ortaokulu	Akşemsettin Cd. NO:62, Kartal	2921668	4093243	10	9
+Kuzuluk Akşemsettin İmam Hatip Ortaokulu	Kuzuluk Köyü İç Yolu, Akyazı	3066077	4063615	10	9
+Prof. Dr. Mehmet Sağlam Ortaokulu	1867. Cad No:3, Yenimahalle	3270995	3996513	10	9
+Hacı Bektaş-ı Veli İlkokulu ve Ortaokulu	2125. Sk. No:7, Yenimahalle	3271973	3998790	10	4
+Bedri Rahmi Eyuboglu Ilkokulu Ortaokulu	Eyüboğlu Cd. 10/A, Ortahisar	3966602	4099133	10	9
+Buyuksehir Belediyesi Vali Enver Salihoglu Ortaokulu	Süleymanpaşa	2755302	4099147	10	4
+İstanbul Ortodonti Ağız ve Diş Sağlığı Polikliniği	Anadolu Caddesi 12, Beylikdüzü	2862944	4100304	6	9
+İstanbul Gaziosmanpaşa 23 Nisan İlkokulu/Ortaokulu	Abdi İpekçi Caddesi 27, Gaziosmanpaşa	2890333	4108581	10	9
+Şehit Mehmet Çetin İmam Hatip Ortaokulu	1. Kardelen Sk. 37 A, Uşak	2940874	3864879	10	9
+OD Clinic Turkey / Orthodontics and Dental Clinic Alanya	ALKÜ Hastane cad NO 8/5, Alanya	3204111	3654036	6	9
+Şehit Muharrem Kerem Yıldız İmam Hatip Ortaokulu	Altın Ordu Cd. No:42, Sarıyer	2905234	4112453	10	9
+Beykoz Konakları Vakfı Ortaokulu ve Imam-Hatip Ortaokulu	Soğuksu Caddesi 24, Beykoz	2910436	4110855	10	9
+Mecidiyekoy Nazmi Arikan Fen Bilimleri Ortaokul ve Anadolu Lisesi	Çiçekli Bahar Sk. No:2, Şişli	2900328	4106908	10	9
+Ortodent	Bahçelievler Mah. Hastahaneler Cad. Devlet Hastahanesi Karşısı, Niğde	3464448	3797034	6	9
+Ortaya Alaçatı	12015 Sokak No 6, Çeşme	2637468	3828251	1	9
+Egiad Ortaokulu	Yelaltı Mh. Avni Erdoğan Cd. Pk:35430 Urla/izmir	2677235	3832558	10	9
+Atatürk Ortaokulu	541. Sk. No:25, Vezirköprü	3546558	4114148	10	4
+Atatürk Ortaokulu	Beşkonaklar Cd, Battalgazi	3832315	3834642	10	9
+Orta Cami	Altı, Adapazarı	3040146	4077959	8	9
+Cumhuriyet Ortaokulu	Dumlupınar Cd. No:53/1, Şarköy	2712066	4061258	10	9
+Cumhuriyet Ortaokulu	Üç Eylül Mh. Ordu Cd. Pk:35757 Ödemiş/izmir	2796273	3822652	10	9
+Mithatpasa Ortaokulu	mithatpaşa ortaokulu, Maltepe Cd. no:22, Adapazarı	3037897	4075374	10	9
+İstiklal Ortaokulu	Ortakapı Cd. No:25A, Edirne	2655018	4167564	10	9
+Istiklal Ortaokulu	Sedirler Cd. NO:185, Karatay	3251929	3788129	10	9
+Ölüdeniz Ortaokulu	Unnamed Road, Fethiye	2913952	3657580	10	9
+Güneşli Ortaokulu	Gaffar Okan Cad No:12, Kocasinan	3562346	3889770	10	9
+Barbaros Ortaokulu	Şehit Mehmet Özel Cad. No:83, Seyhan	3529690	3700145	10	9
+Dumlupınar Ortaokulu	Kılınçarslan Mh. Kadir Paşa Sk. Pk:07100 Muratpaşa/antalya	3070674	3688183	10	9
+Altınova Ortaokulu	Okul Sk. No:14, Kepez	3076599	3692249	10	9
+Gedik Ortaokulu	Gedik Cd, Serik	3108768	3691224	10	9
+Gazi Ortaokulu	Talatpaşa Blv No: 22, Konak	2714093	3843377	10	9
+Ayaş Ortaokulu	Kızılören Cd. No:84, Erdemli	3417983	3650536	10	9
+Üstay Ortaokulu	92062. Sk. No:2, Toroslar	3461232	3683168	10	4
+60.Yıl Ortaokulu	3519. Sk. No:6 D:1, Manavgat	3146591	3679364	10	4
+Mevhibe Ortaokulu	046. Sok. No:124, Karabağlar	2707752	3838715	10	9
+Ufuk Ortaokulu	864. Sk. Pk:35370, Buca	2716302	3840186	10	4
+Boğaziçi Ortaokulu	Adem Yavuz Cd. No:137, Konak	2717833	3841927	10	9
+Ortaköy Çaycısı	Salah Birsel Sk. No:51 D:B, Karşıyaka	2711803	3845813	2	9
+Orta Kahve	Osman Fikret Topallı Sk No:1, Giresun	3838654	4091725	2	9
+Gaziosmanpaşa Ortaokulu	Ordu Cd. No:204, Gaziosmanpaşa	2892780	4105855	10	9
+Ortaköy İlkokulu	Milas	2786573	3743009	10	4
+Bayır Ortaokulu	Bayır Ortaokulu, Necmi Yener Cd, Menteşe	2821165	3726852	10	9
+Haliller Ortaokulu	Merkez Sokak No:185, Kiraz	2828939	3818460	10	9
+Ödemiş Ortaokulu	İnönü Mh. Zafer Cd. Pk:35761 Ödemiş/izmir	2797211	3823143	10	9
+Çiçekli Ortaokulu	çiçekli kasabası, Gördes	2821855	3906346	10	9
+Orta Büfe	Cumhuriyet Myd. No:9, Bandırma	2796911	4035386	2	9
+Koç Ortaokulu	Yusuf Büyükbaşaran Cd. No:4, Nilüfer	2891695	4021597	10	9
+Şâhidi Ortaokulu	Poyraz Sk. No:2, Menteşe	2836365	3720916	10	9
+Osmangazi Ortaokulu	1779. Sk. No:122, Altındağ	3293954	3997797	10	4
+Çiftehavuzlar Ortaokulu	Bağdat Cad. No:219/1, Kadıköy	2905776	4097288	10	9
+Orta Mosque	Süleymanpaşa	2751472	4097815	8	4
+Karacabey Ortaokulu	125. Sk. No:50, Karacabey	2836391	4021268	10	4
+Kirac Ortaokulu	Gazi Cd. No:40, Esenyurt	2864607	4103643	10	9
+Tevfikbey Ortaokulu	Tonguç Baba Cd. TEVFIKBEY ORTA OKULU NO: 19, Esenyurt	2869048	4100393	10	9
+Ortaköy Börekçisi	Bahçe Yolu Cd. No:26, Esenyurt	2868070	4103099	33	9
+Cihangir Ortaokulu	Talatpaşa Cd. No:49, Avcılar	2871080	4098979	10	9
+Cihangir Ortaokulu	Kumrulu Sk. No:20 D:2, Beyoğlu	2898480	4102971	10	9
+Ortadirek Tiyatrosu	Merkez Cami Sokak 23/1, Avcılar	2872090	4098140		9
+Alpaslan Ortaokulu	355. Sk. No:27 D:25, Esenyurt	2868874	4102533	10	4
+Ata Ortaokulu	Nagihan Sk. No:1, Bahçelievler	2882495	4100906	10	9
+Ata Ortaokulu	Ceyhan Sk. Pk:26220, Tepebaşı	3052311	3978938	10	9
+Emirsultan Ortaokulu	Bahçelievler	2883275	4101095	10	4
+Hisar Ortaokulu	Sadiye Kıyak Tuncelli Cd. NO: 1, Hayrabolu	2710905	4121729	10	9
+Kaynarca Ortaokulu	Zübeyde Hanım Sokak 35, Pınarhisar	2747660	4165833	10	9
+Ortaköy Sitesi	Başakşehir 5. Etap 1. Kısım	2880504	4111254	4	9
+Kutay Ortodonti	Bingül Sokağı No:4/B, Bakırköy	2887122	4098812	6	9
+Köroğlu Ortaokulu	Bayrak Cd. No:79, Arnavutköy	2871186	4118174	10	9
+İncirlibahçe Ortaokulu	Şht. Er Mustafa Kemal Akça Sok. NO:3, Güngören	2887842	4102543	10	9
+Bilimer Ortopedi	Ziya Gökalp Sok. No:42/B, Fatih	2893426	4101114		9
+Atışalanı Ortaokulu	Kemer Cd. No:1, Esenler	2887531	4105354	10	9
+Sultangazi Ortaokulu	2391/2. Sk. No:54, Sultangazi	2888008	4110524	10	4
+Gümüşsuyu Ortaokulu	Bestekar İbrahimağa Sokak 1, Eyüpsultan	2893686	4105930	10	9
+Alibeyköy Ortaokulu	ALİBEY M.H, Eyüpsultan	2893978	4107234	10	9
+Dürümce Ortaköy	Çırağan Cd. No:50, Beşiktaş	2902467	4104811	1	9
+İstanbul Ortaokulu	Selahattin Pınar Cd. No:30, Şişli	2900005	4106887	10	9
+Mehmetçik Ortaokulu	376. Sokak, Gediz	2938567	3899650	10	9
+Kızılcadağ Ortaokulu	Antalya Denizli Yolu	2996464	3701494	10	9
+Alaaddin Ortaokulu	Hastane Cd. No:4/A, Beyşehir	3172404	3767603	10	9
+Ortaklar Emlak	676. Sk. No:2/B, Pamukkale	2908972	3777845		4
+Hürriyet Ortaokulu	İstiklal Cd. No :17, Pamukkale	2908942	3777297	10	9
+Çağlayancerit Ortaokulu	Fatih Mah, Kahramanmaras	3374993	3771859	10	9
+Beytepe Ortaokulu	beytepe lodumlu köy yolu, Çankaya	3273679	3986409	10	9
+Kızıklar Ortaokul	2. Okul Cd. No:3, Yıldırım	2917620	4019363	10	9
+Ortaklar Hortum	C10. Sokak 16, Yıldırım	2916088	4019197	33	9
+Emek Ortaokulu	Volkan Cd. No:9 D:11, Yıldırım	2908889	4018767	10	9
+Ortakçı Glass	İnegöl Mobilya Ağaç İşleri İhtisas Organize Sanayi Bölgesi, 1. Cadde 9	2950014	4009499		9
+Selcuk Ortaokulu	Çayır Sokak No:5, İznik	2971490	4042886	10	9
+Tepetarla Ortaokulu	Okul Cd. Pk:34820, Beykoz	2914665	4114404	10	9
+Kazan Ortaokulu	Saraylı Sk. No:5, Kahramankazan	3267265	4020332	10	9
+Göynük Ortaokulu	Hacı Abdi Mahallesi, Değirmendere Sokak No:10, Göynük	3078514	4039701	10	9
+Akşemseddin Ortaokulu	7, Hemşire Handan Kurtuluş Cd, Beypazarı	3195038	4015764	10	9
+Erenler Ortaokulu	No:6 4021. Sk, Erenler	3041201	4076244	10	4
+Taşkısığı Ortaokulu	Taşkısığı Mah. Taşkısığı Cad, Adapazarı	3039709	4086065	10	9
+Kozlu Ortaokulu	Körfez Sk. No:1, Kozlu	3173434	4143137	10	9
+Balaç Ortaokulu	Bünyen Sok, Atakum	3627089	4131193	10	9
+Arslanbey Ortaokulu	Namık Kemal, Kahramanmaraş, Türkiye, Dulkadiroğlu	3695600	3757356	10	9
+Danişment Ortaokulu	Danişment Gazi Cd, Sivas	3700005	3974873	10	9
+Korgan Ortaokulu	Kumru Korgan Asfaltı Cad. 142a	3734615	4082399	10	9
+Kabalı Ortaokulu	Kabalı, Sinop	3505885	4184759	10	9
+Yiğitler Ortaokulu	Yiğitler Köyü, Kemalpaşa	4080216	3918291	10	9
+Çayırbağı Ortaokulu	Düzköy	3935211	4084398	10	4
+Ortabüyük Camii	Fatsa	3750016	4102919	8	4
+Durugöl Ortaokulu	Durugöl Mahallesi 1061 Nolu Sokak No:1 52200, Altınordu	3792171	4097851	10	9
+Ortaköy Burger	Stadyum Sk. No:10, Giresun	3836952	4090940	3	9
+Erdemkent Ortaokulu	Erdemkent mahallesi, Edremit	4327225	3840777	10	9
+Çanakkale Gazi Ortaokulum	Küçük Sanayi 1. Sokak 4, Çanakkale	2642429	4014605	10	9
+Ahmet Yenice Ortaokulu	Keşan	2663246	4085070	10	4
+Orta Kahve Karaağaç	İstasyon Cd. No:6, Edirne	2652223	4165252	2	9
+Burger King - Ortaca	Atatürk Blv. No:96, Ortaca	2876129	3684078	3	9
+Ortaca Veteriner Kliniği	Cevat Şakir Cd. No:1, Ortaca	2875493	3684355	33	9
+Akbank Ortaca Şubesi	Cengiz Topel Caddesi 61A, Ortaca	2876611	3683625	12	9
+English Time Ortaca	296. Sk. No: 7/A, Ortaca	2876805	3683688	10	4
+Ortaca 2. Noterliği	Atatürk Blv. No:127, Ortaca	2876910	3683704		9
+100. Yıl Ortaokulu	Ahmet Vefik Paşa Caddesi 19, Kepez	3066192	3693425	10	9
+Cumhuriyet Orta Okulu	Adatepe Caddesi 6, Maltepe	2915072	4093140	10	9
+Finike Atatürk Ortaokulu	Eski Gümrük Caddesi 77, Finike	3014277	3629388	10	9
+Özel Işıklar Ortaokulu	19 Mayıs Cd. No:26, Muratpaşa	3071262	3687821	10	9
+Ortodent Dental Clinic	Metin Kasapoğlu Cd. No:21/6, Muratpaşa	3071969	3687097	6	9
+Kim Jennie Ortaokulu	Muratpaşa	3072057	3687147	10	4
+Ortodontist Kemal Doğan	Metin Kasapoğlu Caddesi 65, Muratpaşa	3072626	3686644	6	9
+Ertugrul Gazi Ortaokulu	Dr. Sadık Ahmet Cd. KİPTAŞ 1. Etap Konutları No:4, Silivri	2825079	4108006	10	9
+Ertuğrul Gazi Ortaokulu	Avcılar	2871395	4107645	10	4
+Ertuğrul Gazi Ortaokulu	23 Nisan Caddesi 8, Bucak	3056331	3747435	10	9
+Ertuğrul Gazi Ortaokulu	23 Nisan Caddesi 8, Bucak	3056835	3747548	10	9
+Silifke Gazi ortaokulu	Silifke	3392618	3638161	10	4
+Alanya Kargıcak Ortaokulu	286. Sok, Alanya	3213274	3647855	10	9
+Namık Kemal Ortaokulu	Vize	2776598	4157326	10	4
+Namık Kemal Ortaokulu	Lale Sk. No:4, Bünyan	3585840	3884641	10	9
+Adnan Menderes Ortaokulu	378.Sokak No:1, Karacabey	2835669	4021819	10	9
+Kaşgarlı Mahmut OrtaOkulu	Ümit Kaftancıoğlu Cd. No:48, Maltepe	2915655	4093417	10	9
+Müşerref Hepkon Ortaokulu	78/7. Sokak 1, Seferihisar	2684252	3819432	10	9
+Meşhur Ortakent Simitçisi	Atatürk Cd. No:58, Bodrum	2730109	3710416	33	9
+İbn-i Sina Ortaokulu	954. Sk. No:184, Konak	2714874	3841977	10	4
+Mimar Sinan Ortaokulu	1134. Sk. No:9, Konak	2716160	3841665	10	4
+Meşkure Şamlı Ortaokulu	Menderes Mh. 118/3. Sk. Pk:35370, 118/2. Sk. 18a, Buca	2716872	3839047	10	9
+İsmet Yorgancılar Ortaokulu	Murathan Mahallesi Türkmenistan Caddesi No:16 Evka, Buca	2718594	3839835	10	9
+September 23 Ortaokulu	Atatürk Cd. No:33, Çan	2705108	4002942	10	9
+Bahçelievler Orta Okulu	Mustafa Urcan İlköğretim Okulu, 494. Sokak 12, Karabağlar	2711974	3840184	10	9
+Yıldırım Beyazıt Ortaokulu	1313. Sk. No:7, Gebze	2943517	4079380	10	4
+Fevzi Çakmak Ortaokulu	2906. Sk. No:39, Karabağlar	2712486	3840070	10	4
+Ortaköy Mesire Alanı	Manisa Yunusemre	2721465	3874371	20	9
+Cemal Ergenekon Ortaokulu	2011. Cd, Didim	2743917	3739596	10	4
+Ortaklar Adabelen Ortaokulu	Ortaklar, Germencik	2749922	3788660	10	9
+Ortopedi Ve Travmatoloji Klinigi	"Adnan Menderes Üniversitesi Uygulama ve Araştırma Hastanesi, Hastane, Efeler	2785991	3785432	6	9
+Akhisar Gazi Ortaokulu	44. Sokak, Akhisar	2783974	3892652	10	9
+Yunus Emre Ortaokulu	Güden Sk. No:2, Esenler	2887210	4105621	10	9
+Demirciler İlkokulu-Ortaokulu	Demirciler Mahallesi, Nazilli	2844026	3797830	10	9
+Hacı Kelepirci Ortaokulu	Porsuk Sk. No:19, Alaşehir	2853336	3834705	10	9
+Şazimet Uysal Ortaokulu	489. Sk. No: 1, Salihli	2815770	3848540	10	4
+Karaorman Ilkokulu ve Ortaokulu	Merkez, Mustafakemalpaşa	2845570	3997607	10	9
+Tekirdağ Hacıilbey Ortaokulu	Şok Market Çiftlikönü, Özyurt Sokak 20, Süleymanpaşa	2745936	4089561	10	9
+CARIA Ortopedi Kliniği	Atatürk Blv. No:1 KAT 3 Daire 23, Menteşe	2836661	3720435		9
+Sadettin Türkün Ortaokulu	Nilüfer Hatun Cd. No:29 No:29	2897084	4021653	10	9
+Cavit Çağlar Ortaokulu	Okul Cd, Nilüfer	2898722	4021974	10	9
+İnönü Orta Okulu	Raziye Hatun Çk, Süleymanpaşa	2750976	4097822	10	9
+Nilufer Sehitleri Ortaokulu	Adalar Sk, Nilüfer	2895997	4020464	10	9
+Zekai Gümüşdiş Ortaokulu	2. Akçay Sk. No:2, Nilüfer	2898557	4020984	10	9
+Yusuf Özvatan Ortaokulu	1941. Sk No:7, Esenyurt	2866019	4101516	10	4
+Ekrem inci ortaokulu	1882. Sk. No:1, Esenyurt	2866162	4101901	10	4
+Ali Karay Ortaokulu	Karol Sk. No:2, Avcılar	2870215	4101545	10	9
+Atakoy Ataturk Ortaokulu	Ataköy Mh Yunus Emre Kültür Merkezi Yanı, 9.Kısım, Hanımeli Çiçeği, Bahçelievler	2884732	4098926	10	9
+Zaferler İlkokulu ve Ortaokulu	Fatih Sk. No:22, Bahçelievler	2884004	4099670	10	9
+Mustafa Pars Ortaokulu	Reyhan Cd. No :23, Küçükçekmece	2879047	4099292	10	9
+Şair Zihni Ortaokulu	Kazım Karabekir Cd. No:29, Bahçelievler	2884596	4099743	10	9
+Pinarkule Orta Okulu	Osmanlı Cd. No:22, Beylikdüzü	2862907	4100525	10	9
+Peyami Safa Ortaokulu	Kaplıkaya Mh. Kutlu Sk. Yıldırım	2911712	4017263	10	9
+Kurtdereli Mehmet Ortaokulu	Üsküp Cd No:113, Bağcılar	2882771	4104047	10	9
+Piri Reis Ortaokulu	Velioğlu Cd. No:125, Bağcılar	2883912	4105254	10	9
+Piri Reis Ortaokulu	Yalıboyu Cd. No:49 34940, Tuzla	2929150	4081906	10	9
+Emrullah Efendi Ortaokulu	İstanbul Cd. No:28 Zemin Kat D:1, Lüleburgaz	2735408	4140551	10	9
+Veliköy Belediyesi Ortaokulu	Cumhuriyet Mah, Çerkezköy	2794154	4125778	10	9
+Kapaklı Belediyesi Ortaokulu	Rüzgar Sokak 6, Çayırova	2797687	4133802	10	9
+Yusuf Şenel Ortaokulu	Turgut Sokak 6, Çerkezköy	2800875	4128450	10	9
+Kestanelik İlkokulu Ortaokulu	Çatalca	2849500	4123575	10	4
+Great Reşitpaşa Ortaokulu	Adem Yavuz Sk. No:25, Fatih	2897219	4101124	10	9
+Ortaklar Kebap Restaurant	Peykhane Sok. No:27/a, Fatih	2897211	4100723	1	9
+Vizyon Medikal Ortopedi	Dr erkin cad, Karaman Sk. 28 b, Kadıköy	2905978	4098523	7	9
+Saffet Çebi Ortaokulu	Bodrumi Cami Sk. No:15, Üsküdar	2906781	4101219	10	9
+Tülin Manço ortaokulu	Darülaceze Cd. No:44, Kağıthane	2895969	4105378	10	9
+Joyfull club ortaköy	Mecidiye) de İstanbul TR, Osmanzade Sk. No:27, Beşiktaş	2902572	4104787		9
+Ya Sonra Ortaköy	Portakal Ykş. Cd. No: 2, Beşiktaş	2902763	4105047	1	9
+Ortaköy Polis Evi	Muallim Naci Cd. No:59, Beşiktaş	2902929	4104958	1	9
+Aurora Restaurant Ortaköy	Portakal Ykş. Cd. No:17, Beşiktaş	2902849	4105234	1	9
+Ortakoy Nesem Emlak	Dereboyu Pasajı, Dereboyu Cd. No: 60 B Dükkan: 8, Beşiktaş	2902456	4105152		9
+Anafartalar Ilkokulu ve Ortaokulu	Arıköy Sitesi, Uskumruköy Köyü, Sarıyer, İstanbul	2900902	4123197	10	9
+Türkan Şoray Ortaokulu	Cami Sk. No:55, Sarıyer	2904552	4108757	10	9
+Lütfi Banat Ortaokulu	Sümbül Sk. No:14/2, Beşiktaş	2901722	4107970	10	9
+Zekeriyaköy İlkokulu Ortaokulu	Zekeriya İÖO İç Yolu, Sarıyer	2903536	4120977	10	9
+Sevil Kaynak Ortaokulu	1524. Sk. No:10, Merkezefendi	2908071	3777990	10	4
+Kadir Boylu Ortaokulu	4576. Sk. No:23, Isparta	3053674	3779045	10	4
+Sofular İlk ve Ortaokulu	Sofular Köyü, Pazarlar	2916140	3894939	10	9
+Altınkent İlkokulu & Ortaokulu	Fatih Mahallesi Altınkent Beldesi, Gediz	2948109	3911445	10	9
+Orhangazi Orta Okulu	Basın Şehitleri Caddesi 335, Odunpazarı	3048488	3976986	10	9
+Orsa Ortopedi Medical	Kobi, 102. Cad No:1, Odunpazarı	3064783	3973102	6	9
+Hasan Polatkan Ortaokulu	Odunpazarı	3053642	3974213	10	4
+Cahit Zarifoğlu Ortaokulu	Hekimoğlu Sk. No:40, Odunpazarı	3057531	3975323	10	9
+Şerife Akkanat Ortaokulu	Ulusal Sk. No:123 D:B, Selçuklu	3251645	3798582	10	9
+Özel Ortadoğu Hastanesi	İvedik Cd. No:41, Yenimahalle	3280067	3996396	5	9
+Oguzhan Orta Okulu	Eski polis karakolu yanı, Çukurova	3525561	3705014	10	9
+Göçü İlkokulu&Ortaokulu	Göçü, Konya	3291322	3786667	10	9
+Ahmet Sapmaz Ortaokulu	41015. Sk. No:7, Seyhan	3530283	3698951	10	4
+Espressolab Nevşehir Ortahisar	Hal İç Meydan No: 2/1, Ürgüp	3486489	3862050	2	9
+Ortahisar Cave Hotel	Ortahisar Cave Hotel - Eski Mah. Mizanoğlu Alibey Sok No :29, Ürgüp	3486718	3862273	4	9
+Yavuz Selim Ortaokulu	Seyhan	3528102	3701507	10	4
+Dosteller Orta Okulu	72005. Sokak 10, Seyhan	3530271	3701563	10	9
+Adana Ortodonti Kliniği	Turgut Özal Blv. No:22 Kat 2 Daire 3, Çukurova	3531489	3703770		9
+Türkiye Emlak Bankası Ortaokulu	Flamingo Cd. No:141, Çankaya	3275281	3988366	10	9
+Yasemin Karakaya Ortaokulu	2128. Sk, Çankaya	3277078	3991135	10	4
+Salih Alptekin Ortaokulu	Selimiye Cd. No:54, Çankaya	3284733	3989908	10	9
+Rauf Orbay Ortaokulu	Galip Erdem Caddesi, 618. Sk. No:14, Çankaya	3284972	3984728	10	9
+Ankara Orthodontic Clinic	Cinnah Cd. 106/5, Çankaya	3285511	3988606	6	9
+Yenimahalle Atatürk Ortaokulu	Yahya Kemal Cd. No:24, Yenimahalle	3281837	3996387	10	9
+Erdogan Şahinoğlu Ortaokulu	Hollanda Cd, Çankaya	3285544	3987013	10	9
+Paşaköy İlkokulu-Ortaokulu	Paşaköy, Sefaatli	3492104	3951587	10	9
+Orta Anadolu Fabrikası	Aydınlıkevler Mevkii, Melikgazi	3545927	3872158		9
+Şükrü Başyazıcıoğlu Ortaokulu	Uzay Cd. No:32, Melikgazi	3553097	3872565	10	9
+Gemlik Ortopedi ve Medikal	Kuvayi Milliye Bl. No :18 D:B, Gemlik	2915779	4043093	6	9
+Sevim Göğez Ortaokulu	No:, Fesleğen Sk. No:1, Yalova	2925873	4065064	10	9
+AKKÖY İlk/Ortaokulu	AKKÖY İlkokulu, Yalova	2927053	4065675	10	9
+Altınova Subaşı Ortaokulu	Atatürk Caddesi 2, Altınova	2950042	4069127	10	9
+Aydinli Ilkokulu ve Ortaokulu	Aydınlı İöo, Firuz Sk. No:1 D:1, Tuzla	2932153	4088012	10	9
+Tuzla Osmangazi Ortaokulu	Mutlu Sokak 12, Tuzla	2933051	4087235	10	9
+HASAN Tahsin Ortaokulu	Leman Sk. No.11, Çayırova	2937467	4086440	10	9
+Kütükçü Alibey Ortaokulu	Umut Mahallesi, Mihallıççık Sokak No 13, Çankaya	3287482	3990741	10	9
+Büyükhanlı Kardeşler Ortaokulu	Büyükesat Mah, Koza Sk. No:95, Çankaya	3287770	3989231	10	9
+Rotary Yeşiltepe Ortaokulu	İlhanlı Sk. No:3, Mamak	3289192	3991622	10	9
+Fatih Orta Cami	Akşemsettin Cd. No:33, Darıca	2940640	4078399	8	9
+Ataşehir Ortopedi Medikal	Küçükbakkalköy Mahallesi Kayışdağı cd, Ali Ay Sk. No:5/B, Ataşehir	2910805	4097967	6	9
+Bostancı Atatürk Ortaokulu	Prof. Dr. Ali Nihat Tarlan Cd No:40, Kadıköy	2909793	4095768	10	9
+Kemal Berktan Ortaokulu	Tanzimat Sok. No:1, Ataşehir	2911548	4097983	10	9
+Emlak Konut Ortaokulu	Ak Zambak Sok. No:4 D:B, Ataşehir	2910446	4100051	10	9
+Karlıtepe İlkokulu Ortaokulu	Gümüşsuyu Mh. Çırak Sk. No:1 Pk:34820 Beykoz/istanbul, Karlıtepe Sk.	2912367	4112393	10	9
+Ülkü Bora Ortaokulu	Gümüşpınar ATATÜRK CAD, Kızılçam Sk. NO:14/1, Kartal	2920035	4091670	10	9
+Çamlık Ilkokulu ve Ortaokulu	Meşe Sokağı, Pendik	2928056	4092005	10	9
+Erol Yuksel Ortaokulu	Turgut Reis, No:, Mehter Sk. No:18, Sultanbeyli	2928419	4096709	10	9
+Ahmet Yener Ortaokulu	Hat Cd. Pk:34920, Sultanbeyli	2925002	4096543	10	9
+Estetik & Ortodonti Batıkent	Başkent Bulvarı 213, Yenimahalle	3271321	3996952	6	9
+Özel Asaf Ortaokulu	İstiklal Cd. No:180, Derince	2983161	4075629	10	9
+Cozum Akademi Ortaokulu	Refah Sk. No:25-27, Çekmeköy	2918613	4101453	10	9
+Özel Vera Ortaokulu	Şht. Savaş Batu Cd No:15, Altındağ	3297054	3997280	10	9
+Şentepe Final Ortaokulu	Kızılcahamam Cd. No:70, Yenimahalle	3280553	3998038	10	9
+Saray orta okulu	Bay Sokak No:1, Pursaklar	3293945	4007679	10	9
+Orta Sekerli Coffe	Çarşamba Pazarı Cd. Yunus Çankırı No:4	3362027	4059832	2	9
+Meşhur Ortaköy Midyecisi	İstasyon Cd. No:18, İzmit	2992012	4076230	1	9
+Çelik İş Ortaokulu	Atatürk Mah. Sorgun cad. Okul Sok. No :1, Karabük	3260754	4120252	10	9
+Nasirli Ilkokulu&Ortaokulu	"Nasırlı İöo, Nasırlı Köy", Düzce	3122776	4092520	10	9
+Kabalı İlkokulu-Ortaokulu	Merkez Sokak, Vezirköprü	3556089	4121402	10	9
+Canik Hasköy Ortaokulu	Üsküp Caddesi 87, Canik	3636538	4125380	10	9
+Bafra Yeşilyazı Ortaokulu	Yeşilyazı Mah. Gerçeme Mevkii, Bafra	3597744	4168502	10	9
+Türk Telekom Ortaokulu	Alparslan Türkeş Bulvarı 23A, Onikişubat	3688936	3758540	10	9
+Hüseyinoğlu İlkokulu/Ortaokulu	hüseyinoğlu köyü, Musabeyli	3691859	3688641	10	9
+Kastamonu Merkez Ortaokulu	Cumhuriyet Caddesi 66, Kastamonu	3377529	4137458	10	9
+Servi Erdemoğlu Ortaokulu	24. Cad No:6, Şehitkamil	3742128	3709336	10	9
+Fuat Simsek Ortaokulu	Akkent Mh, Şahinbey	3743201	3704136	10	9
+Kayıkçılar İlkokulu Ortaokulu	MEVKİİ KATIRCI SK NO: 54, Çaycuma	3210032	4138076	10	9
+Viranşehir Göl Ortaokulu	VİRANŞEHİR	3975905	3723315	10	4
+Diyarbakır Ortadoğu Koleji	Barış Mahallesi Talay Tepe Caddesi, Kayapınar	4012313	3791903	11	9
+Cakırlı Ilkokulu&ortaokulu	Çakırlı Mahallesi Abidinoğlu Sokak No1/AYBASTI	3739330	4067971	10	9
+Giresun - Çıtlakkale Ortaokulu	Citlakkale Mahallesi Muhtarlii, Petek Sokak 15/1, Giresun	3835557	4090637	10	9
+Alazlı İlkokulu / Ortaokulu	Alazlı Mahallesi, Düzköy	3938105	4085528	10	9
+Işıklar Ortamahalle Ortaokulu	Akçaabat	3945781	4089612	10	4
+Osman Altıntaş Ortaokulu	Güler Sk. No:39, Ortahisar	3972350	4099718	10	9
+Rize Orta Camii	Rize	4051912	4102306	8	4
+Midyat Atatürk Ortaokulu	Midyat	4137167	3741485	10	4
+Çukurca İlk-Ortaokulu	Yeniköy, Çukurca mezrası, Silopi	4239721	3725214	10	9
+IĞDIR İnönü Ortaokulu	1201. Sokak 27, Iğdır	4402615	3993654	10	9
+Muradiye Ataturk Ortaokulu	Fevzi Çakmak Mahallesi Ziraat Bankası Yanı, Muradiye	4376505	3899321	10	9
+Urla İmam Hatip Ortaokulu	Uygar Sk. No:6, 35430, Urla	2676735	3832848	10	9

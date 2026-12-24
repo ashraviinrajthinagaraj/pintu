@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_55_75 3_56_82 3_53_77 3_53_76 3_52_79 3_52_80 3_56_75 3_55_79 3_58_82 3_58_81 3_65_79 3_72_82 3_86_76 3_55_81 3_54_76 3_57_82 3_58_77 3_69_73 3_58_75 3_70_77 3_63_82 3_61_73 3_54_77 3_54_74 3_60_79 3_59_78 3_61_79 3_70_73 3_55_80 3_73_75 3_55_82 3_71_77 3_82_79 3_57_80 3_60_81 3_72_72 3_63_81 3_62_73 3_62_78 3_51_80 3_53_79 3_53_83 3_71_81 3_53_78 3_70_74 3_52_81 3_53_81 3_53_82 3_56_73 3_55_73 3_55_77 3_57_73 3_66_80 3_59_72 3_60_72 3_59_73 3_58_73 3_68_73 3_71_83 3_58_72 3_60_73 3_73_82 3_61_75 3_56_78 3_62_76 3_55_78 3_63_73 3_64_72 3_59_80 3_65_72 3_64_73 3_54_82 3_66_73 3_62_81 3_67_72 3_66_72 3_68_72 3_68_75 3_64_83 3_69_75 3_65_75 3_57_81 3_82_74 3_54_79 3_81_82 3_74_82 3_54_75 3_67_76 3_54_73 3_55_74 3_64_75 3_64_76 3_74_74 3_72_73 3_86_81 3_77_82 3_58_80 3_67_79 3_61_77 3_69_83 3_72_74 3_54_81 3_54_80 3_56_76 3_75_81 3_54_78 3_55_76 3_59_81 3_66_74 3_56_74 3_60_74 3_57_76 3_56_77 3_57_77 3_74_73 3_57_78 3_58_78 3_57_75 3_56_79 3_56_80 3_63_74 3_65_82 3_75_82 3_78_77 3_57_74 3_66_83 3_68_83 3_70_82 3_61_82 3_54_83 3_55_83 3_69_81 3_58_79 3_80_75 3_71_80 3_68_76 3_76_81 3_71_74 3_86_77 3_59_77 3_58_74 3_59_74 3_60_75 3_61_74 3_63_75 3_62_74 3_64_74 3_84_82 3_59_75 3_73_79 3_60_76 3_70_81 3_88_75 3_58_76 3_60_77 3_60_78 3_59_76 3_59_79 3_61_76 3_62_77 3_62_79 3_69_79 3_63_79 3_63_78 3_63_76 3_64_79 3_64_77 3_65_77 3_65_76 3_68_74 3_69_74 3_67_75 3_66_76 3_69_76 3_69_77 3_65_80 3_77_74 3_70_76 3_77_81 3_71_73 3_68_77 3_67_77 3_68_78 3_67_78 3_66_78 3_65_78 3_69_78 3_70_79 3_70_78 3_66_79 3_68_82 3_76_76 3_68_79 3_67_82 3_60_80 3_61_80 3_59_82 3_61_81 3_63_80 3_64_80 3_64_81 3_71_79 3_67_80 3_67_81 3_69_80 3_60_82 3_72_80 3_62_82 3_66_81 3_70_80 3_71_72 3_73_72 3_73_73 3_71_78 3_72_78 3_72_75 3_72_76 3_72_81 3_73_81 3_73_80 3_73_76 3_73_74 3_79_81 3_74_75 3_73_78 3_74_79 3_74_81 3_86_78 3_74_80 3_74_76 3_74_77 3_67_83 3_75_74 3_64_82 3_75_73 3_76_73 3_76_74 3_75_75 3_75_77 3_75_78 3_76_77 3_76_75 3_75_76 3_77_75 3_78_76 3_77_73 3_79_74 3_79_75 3_80_73 3_78_73 3_78_75 3_80_74 3_81_74 3_81_75 3_79_77 3_79_78 3_78_79 3_79_76 3_80_76 3_82_75 3_75_79 3_65_83 3_70_83 3_70_84 3_69_82 3_80_77 3_81_77 3_82_76 3_77_79 3_78_81 3_78_80 3_79_79 3_79_82 3_78_82 3_80_80 3_80_81 3_80_82 3_76_80 3_82_82 3_76_79 3_82_77 3_83_75 3_83_76 3_83_77 3_84_76 3_84_77 3_84_75 3_84_74 3_85_79 3_85_78 3_87_77 3_87_79 3_86_79 3_88_79 3_88_80 3_87_78 3_84_81 3_83_82 3_88_77 3_88_76 3_85_82
+Insomnia	Mumcu Bakkal Sokak 8A, Beşiktaş	2900389	4104356		9
+Goethe-Institut	Atatürk Blv No: 131, Çankaya	3285462	3991646	10	9
+İnsta Karaköy	Karaköy Bando, Denizciler Sokak 2, Beyoğlu	2898101	4102574	1	9
+American Collegiate Institute	İnönü Cd. No:476, Konak	2709098	3839508	10	9
+Kılınçoğlu İnşaat & Gayrimenkul	Dumlupınar Mahallesi Atatürk Caddesi No : 35/A, Nilüfer	2884145	4022759		9
+Orient-Institut Istanbul	Galip Dede Cd. No:65, Beyoğlu	2897458	4102706	26	9
+Instituto Cervantes Istanbul	Tarlabaşı Blv No:9, Beyoğlu	2898271	4103683	10	9
+NRT Gayrimenkul İnşaat	Vatan Cd. No:6 D:601, Selçuklu	3248509	3787473		9
+Sakarya Education Institutions	Mah. 1527 Cad No:68, Tepebaşı	3044796	3981079	10	9
+Çukurova Gayrimenkul İnşaat	Çukurova Residence, Özdemir Sabancı Blv. No :23 K:1 D:1	3532048	3703431		9
+Bakkaloğlu İnşaat Malzemeleri	Akyazı Cd No:66, Ataşehir	2914319	4098335	33	9
+Aytac İnşaat Ticaret Bilişim	Atatürk Cd. No:36, Ezine	2634091	3978600	33	9
+TUVTURK Motorcycle Inspection Station	Adnan Menderes Blv. No: 45F, Fethiye	2913165	3662983	27	9
+TÜVTÜRK Vehicle Inspection Station	Bahçesaray Mah. 135 Necmettin Erbakan Bulv. No:, D:174, Aksaray	3397896	3831485		9
+TÜVTÜRK Vehicle Inspection Station	Battalgazi Cd. No:29, Sultanbeyli	2924813	4097602	27	9
+TÜVTÜRK Vehicle Inspection Station	Çerçiler Mah. No:7, Fatih Sultan Mehmet Blv, Karabük	3263982	4116858	27	9
+American Life Language Institute	Alemdağ Cd 54 A, Ümraniye	2908799	4102477	10	9
+Mustafa Ülker İnşaat Emlak	Maaşkuyu Cd. No : 232, Şehitkamil	3741249	3706700		9
+Berlin Institut Yabancı Dil Okulları Manavgat	Antalya Cd. No: 83, Manavgat	3143570	3678707	10	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+Dokuz Eylül University Marine Science Technology Institute	Haydar Aliyev Blv. No:22, Balçova	2704347	3840866	11	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+InStreet	Forum Aydın, Müze Bulvarı 1, Efeler	2786102	3784567	33	9
+InstaSports	Yüzbaşı İbrahim Hakkı Cd. No:121, Bornova	2721227	3846608	24	9
+Insancıl	Porsuk Bulvarı 46, Tepebaşı	3051510	3977805	33	9
+Özberk İnşaat	Kazım Yılmaz Cd. NO:81 Z/1, Datça	2767540	3673837		9
+Mutaş İnşaat A.Ş.	5070. Sk. No:6, Kepez	3064493	3693165		4
+Seba İnşaat	Mimar Sinan Sokak 21, Sarıyer	2899308	4110966		9
+Özer İnşaat	Adnan Menderes Blv. no 111, A, Didim	2725791	3737087		9
+Inspera Bodrum	Müskebi Caddesi 16, Bodrum	2734738	3704643		9
+Saloon Inside	Menderes Cd. 93/a, Salihli	2814882	3847742	33	9
+Alpis Insaat	Çilek Sk. No:4, Nilüfer	2898143	4021221		9
+Mekanlılar İnş.Malz.Ltd.Şti.	Polat Caddesi 120, Osmangazi	2899585	4022224	33	9
+YogaKioo Institute	Tahtakale Mah, Fırat Cd. No:2 B-6, Avcılar	2869993	4106496		9
+Insan Kitap	İstiklal Cd. No:96, Beyoğlu	2897712	4103350	33	9
+Özcan İnşaat	Çancı Cd. no:2A, Karatay	3251248	3783989		9
+Okkalar İnşaat A.Ş.	Babür Sk. No:7, Selçuklu	3249770	3789144		9
+Ünlü İnşaat	Yeni İstanbul Cd. No:228 D:c, Selçuklu	3252020	3799970		9
+Capella İnşaat	Gençlik Bulvari No:41, Odunpazarı	3049701	3974998		9
+Gülsoylar İnşaat	Prof. Dr. Orhan Oğuz Cd. No:24, Tepebaşı	3051654	3978973		9
+Altek İnşaat	Güzelevler Mah. Girne Bulv, Ceyhan Yolu 5. Km No:282/A, Yüreğir	3538753	3698288	33	9
+Aksu İnşaat A.Ş	694. Sk. No:7 D:3, Çankaya	3285682	3986906		4
+Makay İnşaat	Şht. Cüneyt Yıldız Cd. No:28, Gürsu	2918777	4021703		9
+Meşe Inşaat A.Ş.	Bağlaraltı Mah Meşe Apartmanı 2. Caddesi, Yıldırım	2913187	4018018		9
+Kolin Insaat	Horasan Sokak 14, Çankaya	3287239	3989832		9
+Yildizlar Insaat	Tahıl Cd. No:23, Yenişehir	2964778	4026227	33	9
+Crossfit Insignia	Ulusu Caddesi 131, Ataşehir	2914365	4097603	24	9
+Ergenekon İNŞAat	Paşaköy Caddesi 12, Sancaktepe	2927366	4102862	33	9
+Mazharoglu Insaat	D100 No:338, Bolu	3162576	4073581		4
+Ergün İnşaat	Bolaman Yolu No:280 D:C, Perşembe	3777333	4106805		9
+Dönmez İnşaat	Çevre Yolu Cd. No:180, Adapazarı	3040314	4080019		9
+Kotanoğlu İnşaat	Muhsin Yazıcıoğlu Blv. no:73/A, Serdivan	3037878	4077032		9
+Burgazlar Inşaat	Atatürk Blv. No:37, Çaycuma	3207938	4142665		9
+Ramadanlar İnşaat	71/A, Turgut Özal Blv, Altınordu	3789497	4097321		9
+Çağkent Educational Institutions	Bankalar Cd. Ziraat Bankası Yanı, Tel: (0286) 77 000 77, Çanakkale	2640178	4014655	10	9
+Toprak Emlak İnşaat	Ankara Blv. 30/A, Çubuk	3303295	4023463		9
+Arkadaş İnşaat Emlak	eskicami mah. küstür sokak.2 kumluca antalya, 07365	3028851	3636762		9
+Fazilet Metal İnşaat	682. Sk. Maden işleri bölümü No: 43, Muratpaşa	3069187	3690654		9
+Önaçan İnşaat Malzemeleri	663. Sk. No:1, Muratpaşa	3069362	3690313	33	4
+YogaKioo Institute İzmir	6347. Sk. No:7 D:2, Karşıyaka	2709246	3846024		4
+Aksoy Grup İnşaat	Akçay Mahallesi 108. Sokak NO:4/B Mert Apartmanı, Ömür Otel Karşısı, Edremit	2692498	3958436		9
+YÜKsekkum GayrİMenkul İNŞAat	Aydın Alay Sk, Köyceğiz	2868900	3695722		9
+Yıldız İnşaat - Bursa	Beşevler Mahallesi Yıldırım Caddesi Özkök Sokak No : 3, Nilüfer	2896004	4021274	33	9
+Murat Özer İnşaat	Sanayi Cd. no:344, Osmangazi	2898013	4023389		9
+Baran inşaat gayrimenkul	baran inşaat gayrimenkul, Enis Sülün Cd. No:50, Marmaraereğlisi	2795522	4097416		9
+yogakioo institute denizli	52. Sk. no19, Merkezefendi	2903149	3776691		4
+B.K. İnşaat Emlak	Turan Şahin Sk. No:2 D:4A, Küçükçekmece	2878610	4102164		9
+Kadıoğlu emlak & inşaat	Gaziosmanpaşa Cd. No:6/1, Arnavutköy	2874513	4118135		9
+Bilim ve İnsan Vakfı	Fevzipaşa Cd. No:146, Fatih	2894084	4102539		9
+Hokka İnsan Kaynakları	Dünya Sağlık Sokak 3, Beyoğlu	2898759	4103502		9
+Eyup Keleş İnşaat	info@eyupkelesinsaat.com, Baraj Yolu Sk. no:6, Üsküdar	2907478	4100686		9
+ÖZdemİR İNŞAat GayrİMenkul	Şht. Yücel Demirtaş Sk. 3 A, Aksaray	3402545	3836968		9
+EyeSTAR LASIK Institute	Cumhuriyet Cd, Taksim No:13, Beyoğlu	2898571	4103971	6	9
+EMAY GROUP İnşaat	1327/1. Sokak 8B, Sultangazi	2890534	4109387		9
+İTÜ İnşaat Fakültesi	Ayazağa Yerleşkesi İnşaat Fakültesi Binası, Sarıyer	2901884	4110487	11	9
+Karul Gayrimenkul & Inşaat	Pamukkale	2908837	3776777		4
+ÖZoklar GayrİMenkul & İNŞAat	Özoklar Gayrimenkul, Uluırmak Mahallesi Taşcami Uzunharmanlar Caddesi, Meram	3249428	3785221		9
+Konessa İnşaat Gayrimenkul	Dr. Ahmet Özcan Cd. No:201 D:a, Meram	3250506	3784887		9
+Şaban Topal İnşaat	Fetih Cd. No:78/D, Karatay	3252283	3788813		9
+Camplaza Cam Inşaat San ve Tic. A.Ş	Sıla Caddesi 6, Karatay	3254121	3792250		9
+Gürbüz İnşaat Emlak	Haşim Benli Blv. No: 37/A, Tavşanlı	2949396	3954354		9
+Karagoz Insaat ve Dekorasyon	İsmet İnönü Cd. ülkü apt no 112/C, Bozüyük	3004577	3990468	33	9
+Insancil Sahaf Kitabevi	Yeşiltepe Sk. 24/A, Odunpazarı	3051455	3977380	33	9
+Gürış Inşaat ve Mühendislik	Ankara Caddesi No:222, Gölbaşı	3280432	3974207		9
+ÇÖLoĞLu GayrİMenkul & İNŞAat	Dikmen Caddesi 169, Çankaya	3284089	3988908		9
+Ozbay Educational Institutions	Ankara Yolu Cd No:237, Yıldırım	2911006	4019174	10	9
+Özten İnşaat Emlak	Rüstempaşa Mah. Fatih Cad, Gezi Yolu Sk. Osmanoğlu Apt No: 7/A, Yalova	2926734	4065578		9
+Miray AS Insaat Malzemeleri	11 Eylül Blv. NO:111, Yıldırım	2915213	4020002	33	9
+AE Mimarlik Insaat	Üsküdar-İçerenköy Yolu Cd. Bodur İş Merkezi No:8 D:26, Ataşehir	2910166	4097443		9
+Yılka Yapı İnşaat	Atabey Cd. 31A, Çekmeköy	2923509	4104078	33	9
+Egemir Balaban İnşaat	ihsaniye Merkez mah. 4343. Sok. Ford MYO Karşısı, Gölcük	2984088	4070214		9
+Asya Emlak İnşaat	Bursa Cd. No:77, Başiskele	2994086	4072037		9
+Yilmazer İnşaat Emlak	FERİDUN ÇELİK MAHALLESİ 1762 CADDE 1/A ALTINDAĞ-ANKARA	3293409	3997870		9
+Karasu Kuzey İnşaat	Plaj Cd. 136/B, Karasu	3069275	4110841		9
+Karasu Emlak İnşaat	Batı Karadeniz Cd. No:23/4, Karasu	3068925	4111098		9
+Yalcinkaya Insaat Malzemeleri	Cemil Karakadılar Cd. 23/A, İzmit	2993039	4076326	33	9
+YÜCelen Yapi İNŞAat	Bebek Sk. 5/ C, Akçakoca	3112119	4108836		9
+SAM Medikal & İnşaat	İsmet İnönü Caddesi 1, İskenderun	3615793	3656373	6	9
+Görgülü Emlak ve İnşaat	GÖRGÜLÜ EMLAK VE İNŞAAT, Hasanlı Cd. No:35/C, Çarşamba	3671558	4119619		9
+Efekan EMLAK VE Inşaat	134007. Sokak 4CA, Şahinbey	3736118	3701625		9
+Çeşme Acar Emlak ve İnşaat	1039. Sk. 4/A, Çeşme	2630515	3831660		4
+Izmir Institute of Technology Library	Gulbahce Kampusu Urla/izmir	2663987	3831977	26	9
+Kirmizi Insaat Emlak Otomotiv	Mustafa Kemal Blv. No:65/B, Fethiye	2912391	3663151		9
+Demak Suit Homes İnşaat	136. Sk 5 A, Konyaaltı	3058710	3684014	4	4
+AK&DAĞ İnşaat Mersin	Muhsin Yazıcıoğlu Caddesi 33A, Erdemli	3430963	3660666		9
+Gök Hafriyat ve İnşaat Malzemeleri	8229/2. Sk. No:1, Çiğli	2705033	3849285		4
+Asel Gayrimenkul Yatırım İnşaat	Eski çeşme Mh, Sadi Irmak Cd. No: 27, Bodrum	2740965	3703672		9
+Hill Sity Kalbişen İnşaat	1572 Sok, Bandırma	2799247	4035271		9
+Özçelik İnşaat Gayrimenkul Otomotiv	Köse Cd. No:40, Merkezefendi	2907266	3779960		9
+Furkan İnşaat Yapı Gayrimenkul	1380. Sk. 36 / B, Esenyurt	2867022	4104493		4
+ALÂ İnşaat ve Gayrimenkul Danışmanlığı	Melike Sokak 12A, Küçükçekmece	2880383	4103230		9
+Turhan İnşaat Emlak Otomotiv	Vatan Cd. No:73, Kapaklı	2798311	4133202		9
+Turhan Emlak Otomotiv İnşaat	FARUK ILGAZ CAD NO:365, Kapaklı	2800457	4133631		9
+İHH İnsani Yardım Vakfı	Taylasan Sokak 3, Fatih	2895125	4101781		9
+Uğurlugil İnşaat Gayrimenkul Danışmanlık	Yoğurtçu Parkı Cd No:48, Kadıköy	2903308	4098517		9
+Sanka Ticaret Tekstil İnşaat	Oruçreis Mah. Ticaret Cad. Giyimkent Sit. B116A No:153/A, Esenler	2887346	4107087	33	9
+British Institute Dil Kursu	British Institute, Lati Lokum Sk. No:2 Kat:7, Şişli	2899457	4106716	10	9
+Dorukhan Yapı Sistemleri ve İnşaat	Taşkent Sk. 13C D:13D, Kağıthane	2900360	4108525		9
+Keleşler Gayrimenkul İnşaat ve Otomotiv	Fetih Cd. No:199, Karatay	3252570	3786909		9
+Gespa Gediz Egzoz ve Insaat	719. Sk. no:1, Gediz	2938998	3897816		4
+Aşgın İnsaat yapı malzemeleri	İnönü Caddesi 56A, Polatlı	3214753	3958164	33	9
+Global Gayrimenkul & Danışmanlık & İnşaat	Seyfi Demirsoy Caddesi 54A, Afyonkarahisar	3054925	3876273		9
+YogaKioo Institute Ankara - Çayyolu	Park Cd. No:15-5, Çankaya	3267496	3986267		9
+Altınkaynak Insaat Emlak Otomotiv	zincirli mah.vehbibey cad. us iş merkezi kat:2 no:59/60, Aksaray	3402649	3837279		9
+Gemlik Soylu Emlak ve Insaat	Eski Pazar Cd. no:13 / a, Gemlik	2915809	4043319		9
+Birlik Çatı İnşaat İzolasyon	İnönü Cad. No: 120, Osmangazi	2907818	4020183	33	9
+Dengizek İnşaat Orman Ürünleri	NO:, Mareşal Fevzi Çakmak Cd. No:52, Maltepe	2913877	4091673	33	9
+Enc Yatirim İNŞAat MİMarlik	Emir Cd. No:17, Sultanbeyli	2926010	4097017		9
+SelİM HanefİOĞLu İNŞAat Emlak	Ankara Blv. 27/A, Çubuk	3303330	4023623		9
+NE-KA Atilim Insaat	Halit Rıfat Paşa Cd. No:2, Kastamonu	3379221	4140957		9
+ŞAnverdİ TİCaret İNŞAat Yapi	Rıfat Bahadırlı Cd. No:58, 31500, Reyhanlı	3657630	3626886		9
+Türkmen İnşaat Yapı Malzemeleri	Ergün Sokak 15A, Dörtyol	3622610	3683972		9
+Kılıç Elektrik İnşaat Malzemeleri	Çaycılar Sk. No:72, Bafra	3589074	4156496	33	9
+H. Karakaya Insaat ve Spor Yapilari	2610. Sokak Meridyen Plaza No: 5/5, Elazığ	3918410	3867089		9
+VitrA Artema Konut Inşaat	İl Özel İdaresi Müdürlüğü Karşısı, Atatürk Blv. No:188 D:1, Altınordu	3792356	4097531	33	9
+Feyzoğlu İnşaat Cam Balkon	Çamlık Sahil - Çamlık Sitesi Altı, Vakfıkebir	3927234	4104787		9
+Pak Metal Müh. Mim. İnş. Ltd. Şti.	Kepez mahallesi İnşaat Malzemecileri Sitesi No:12, 5074. Sk	3064228	3693125		9
+Gazipaşa Azra Emlak Gayrimenkul İnşaat	Belediye Is Merkezi, Gazipaşa	3232113	3627377		9
+Öz Atacan Emlak İnşaat Yapı	2005. Sk. 66/A, Bağcılar	2885843	4104490		4
+Doğan Yapı İnşaat ve Emlak Dekorasyon	Cumhuriyet mah. Vatan cad. Gökdağ sok. No:135/A, Vatan Cd. No:124, Kapaklı	2798703	4133736		9
+Aras İnşaat Yeni Yaşam Konakları	Kıbrıs Caddesi 260, Arnavutköy	2874752	4119866		9
+Tufan Çınar Gayrimenkul Yatırım İnşaat	81153. Sk. No:3, Çukurova	3530137	3704803		4
+Eltemtek Electrical Installations and Engineering Services	Ziyabey Cd. No:14, Çankaya	3281738	3991048		9
+Torun İnşaat Mobilya Emlak Şirketi	Sanayi 13. Sk. 17-5, Kaman	3373279	3935917	33	9
+İnsan Kaynakları - Ümraniye Bilgiyolu Koleji	Samanyolu Cd. No 19, Ümraniye	2912090	4101214	10	9
+Sem-Mak İnşaat & Yapı Malzemeleri	Bolu	3162933	4073643		4
+VitrA - Artema - Süer Dekoratif İnşaat	Cumhuriyet Caddesi 106, İlkadım	3633999	4128611	33	9
+Semosan Mobilya Insaat Mimarlik Tasimacilik	Ramazan Yıldırım Caddesi 28/A, Dulkadiroğlu	3698887	3754187	33	9
+Sivas İHH İnsani Yardım Derneği	Paşabey Mah.Atatürk Cad.Vakıflar Sok.C BL 1, D:2, Sivas	3702167	3974846		9
+Gen Yatirim Gayrimenkul Insaat Yatirim Danismanligi	M, Nurol Tower, Yeni Yol Cd. C. N.3 K.3 303, Şişli	2898634	4106791		9
+ITU Gemi Insaati ve Deniz Bilimleri Fakultesi	İTÜ Ayazağa Kampüsü Maslak Gemi İnşaat, Sarıyer	2902729	4110275	11	9
+Akşehir Devlet Hastanesi İnsan Kaynakları Birimi	Akşehir	3144250	3834515		4
+Ankara Etlik Saglik Kampüsü Inşaat Alani	Akşemsettin Caddesi 14, Yenimahalle	3283035	3996052	5	9
+Institut français de Turquie / Türkiye Fransız Kültür Merkezi	Konrad Adenauer Caddesi 30, Çankaya	3286262	3986681		9
+Giresun Sanayicileri ve İş İnsanları Derneği Lokali	Eşref Dizdar Cd. no13, Giresun	3838637	4092024	1	9
+Özel Gazi Osman Pasa Final Education Institutions	Ferah Sk. No:7, Gaziosmanpaşa	2891251	4105849		9
+Keskinbiçak Petrol Inşaat Nakliyat Tarim Aletleri Santicltdşti	ŞANLIURFA MARDİN YOLU ÜZERİ 10. KM PARK GÖBEKLİTEPE AKARYAKIT, DEV	3893114	3715968	33	9
+Konyıl Yapı İnşaat Malzemeleri - Jotun Karatay Satış Noktası	Demir Cd. No:29, Karatay	3254613	3791553	33	9
+Ali Alevcan İnşaat Gıda Sanayi Ticaret Limited Şirketi	Mabet Sokak 15A, Sultanbeyli	2929806	4094051		9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+InStreet	Bamboo Avm, 11. Cadde 34, Nazilli	2827823	3789854	33	9
+InStreet	381. Sokak, Altıeylül	2789306	3961358	33	9
+InStreet	Canpak Avm, Alemdağ Caddesi 169, Ümraniye	2910649	4102493	33	9
+InStreet	Dedepaşa Caddesi 2, Pendik	2932544	4093742	33	9
+Kutlu Insaat	Okatan Sk. No:11, Çanakkale	2640909	4013773		9
+Seleksan İnşaat	Çankaya Mahallesi Barışmanço Bulvarı No :241 / 4, 6469. Sk. No:62, Kepez	3067918	3694940		9
+Sarginlar Insaat	Burhanettin Onat Cd. Çobanoğlu Apt. 80/A, Muratpaşa	3071784	3688125		9
+Erşa İnşaat	2005. Sk. No:26, Muratpaşa	3076383	3685077		4
+Özdemiremlak Inşaat	Mehmet Atay Caddesi 13A, Kepez	3071651	3692303		9
+TopÇU İNŞAat	Erzurum Kongre Cd. No:116, Esenyurt	2866079	4104195		9
+Santra İnşaat	Ege Mah. 470 Sk. Santra İnşaat No:10A/C, Kuşadası	2727446	3785685		9
+Han İnşaat	Deri Org. Yan. San. Bölgesi, YC 11, Tuzla	2934104	4087253	33	9
+Veka Inşaat	Torbalı	2734976	3818074		4
+Avci İNŞAat	1831/13. Sokak 6, Karşıyaka	2711252	3846839		9
+Yıltur İnşaat	Azerbaycan Blv Şerif Duru Apt No.12, Edremit	2701567	3959243		9
+Barankaya İnşaat	286/7. Sk No:19, Bayraklı	2718463	3845351		4
+Aksoy İnşaat	İnönü Cad, Seyhan	3532613	3699013		9
+Başlarsan İnşaat	4739. Sk. No:4 D:A, Yunusemre	2741797	3862100		4
+Borcim Insaat	Abacı Mh. Ovaucu Mevkii, Bigadiç	2812719	3939754	33	9
+Kose Insaat	Bandırma Cd. No:67/A, Karesi	2789669	3965339		9
+Erdaş İnşaat	Hürriyet Mahallesi Atatürk, Gazi Cd, Leylek Sk. No: 34 /A, Esenyurt	2864617	4103512		9
+Yılmaz İnşaat	Sokullu Mehmet Paşa Cd. No:37 Merkez, Gaziosmanpaşa	2890617	4106367		9
+YogaKioo Institute	1988. Sk No:6, Esenyurt	2864543	4101805		4
+Merdanoğlu İnşaat	Varnalı Caddesi 32, Silivri	2824855	4108641		9
+Kahvecioğlu İnşaat	Kazım Karabekir Cd. 23/A, Esenler	2887725	4104446		9
+İnşaat Mühendisliği	Pamukkale	2909820	3773920	11	4
+Beyaz İnşaat	Gümüş Sokak 5, Beşiktaş	2902690	4107142		9
+Eryılmazlar İnşaat	Dr. Ahmet Özcan Cd. No: 140/A, Meram	3249751	3784922		9
+GÖZeller İNŞAat	Karaman Cd. No:256 D:A, Meram	3250864	3784764		9
+Yilmazlar Insaat	Uğur Mumcu Cd. No:53 D:38, Bulancak	3822831	4093833	33	9
+HASSA İnşaat	6. Kasapoğlu Sokak 1/a, Uşak	2938372	3867282		9
+Kantar İnşaat	Pancarlı Mahallesi 58023, 58020 Nolu Sk No:5 İç Kapı No:1, Şehitkamil	3734019	3707011		9
+Üçortaklar Insaat	Esenli Sokak 39A, Tepebaşı	3051725	3979419	2	9
+Koseoglu Insaat	Kocatepe Cd. No:41, Afyonkarahisar	3056067	3874709		9
+Sadıkoğlu inşaat	Ayaz Sokak 8, Kartal	2919578	4088829		9
+Keskin İnşaat	The Corner Business, 79154. Sk. No:14 Asma Kat, Çukurova	3530230	3704288		9
+Gena İnşaat A.Ş.	Hoşdere Cd, Çankaya	3285374	3988472		9
+Dağtekin İnşaat	Erkilet bulvarı, Kocasinan	3547627	3874202		9
+Kibaroğlu İnşaat	Kahire Caddesi 42A, Çankaya	3286710	3987078		9
+Akmen İnşaat	Osmangazi Cd. No:65	2908835	4027122		9
+Şua İnşaat	Kızkalesi Sokak 1, Ümraniye	2914037	4099785		9
+Dumanlar Insaat	Acarlar Acarkent D Kapısı Karşısı, istanbul cad no:87/A, Beykoz	2914015	4111167	33	9
+Elvan Insaat	Battalgazi Cd. No:10, Sancaktepe	2923891	4097781	33	9
+Urduc Insaat	Gazi Süleyman Paşa Mah, Akyazı	3062530	4068178	33	9
+Tekmen İnşaat	İzzet Baysal Cd. Emel Apt D:45/5, Bolu	3160365	4073048		9
+Eko Emlak İnşaat	6400 Sokak No 38/B, Kepez	3068471	3694658		9
+Cenk İnşaat Emlak	Ulubatlı Hasan Caddesi 58, Kepez	3070427	3694874		9
+Altınpınar Boya İnşaat	Çağdaş Sk. No:48, Kepez	3078111	3691884	33	9
+Kasımoğlu Ümit İnşaat	Atatürk Blv. No:151, Alanya	3198153	3654860		9
+Zirve Emlak & İnşaat	1011. Sk. No:1, Erdemli	3430524	3660581		4
+ZAFER İnşaat Emlak	Hacı Kadiroğlu Cd. no 13 A, Alanya	3204102	3653556		9
+Derya İNŞAat Malzemelerİ	224. Cd, Sincan	3256542	3996467	33	4
+Detay İNŞAat TİCaret Ltd. ŞTİ.	zeytinalanı, Urla	2685344	3837094	33	9
+Aksa Yapı ve İnşaat	Mithatpaşa Cd. 260/B, Narlıdere	2700363	3839495		9
+Mustafa Filiz İnşaat	Atatürk Caddesi 2, Kuşadası	2728144	3776556		9
+Özkan Emlak İnşaat	Ege Cd. No:108 A, Didim	2726781	3736170		9
+Soyalp Insaat Emlak	Çamlık Mahallesi Akdeniz Caddesi No: 4/A, SOYALP İNŞAAT EMLAK, Didim	2727129	3735884		9
+Atayolu Gayrimenkul İnşaat	müsgebi mahallesi kemer mevkii zırhlıoğlu iş merkezi no:1/F, Bodrum	2736090	3705630		9
+DEMİR İnşaat/Ticaret	Atatürk Caddesi 170, Tarsus	3487252	3692695	33	9
+Berhem İnşaat Emlak	İsmetpaşa, Ş, Şht. Sami Akbulut Cd. No:4-6k, Dikili	2688898	3907441		9
+Aktaylar İnşaat Malzemeleri	Melih Pabuçcuoğlu Blv. no:38, Burhaniye	2696832	3949291		9
+Balser Yapı İnşaat	23 Nisan Bulvarı 163, Milas	2778164	3730072		9
+ümit aydınlatma &İNŞAAT	Hürriyet Cd. No:164, Nazilli	2832507	3791644	33	9
+Cemre Emlak ve İnşaat	Hürriyet Caddesi 151A, Nazilli	2832501	3791956		9
+Çıtak emlak inşaat	Mühendis Caddesi 21C, Salihli	2813442	3848429		9
+Coskun Tarım Ve Insaatt	Alaşehir Cad, Sarıgöl	2868582	3824120	33	9
+Kılınçoğlu İnşaat & Gayrimenkul	Atatürk Caddesi 37, Nilüfer	2884815	4022472		9
+Bursa City İnsaat	Emek Sk. 4/A, Nilüfer	2892149	4021477		9
+Kara Grup İnşaat	Karagrup İş Hanı, İnönü Cad. No:99, Osmangazi	2907063	4018830		9
+Abdullah Burkay Insaat A.S.	Sarı Cd. No:8/A, Nilüfer	2895627	4024374		9
+Etiman Grup İnşaat	Çakmaklı Mahallesi Behçet Kemal Çağlar Caddesi, Kaymak Sokak No:15, Büyükçekmece	2862240	4105917		9
+Belen Inşaat Gayrimenkul	Adnan Kahveci Blv, Esenyurt	2864590	4103529		9
+Durak Gayrimenkul İnşaat	Hürriyet mahallesi , sazlık sokak , no:7 , dükkan 2 , esenyurt/kıraç	2864638	4103455		9
+Altıntaş İnşaat & Emlak	Yaşar Kemal Caddesi 35, Esenyurt	2866914	4103389		9
+Elit Konak İnşaat	354. Sk. No:22 D:24 B, Esenyurt	2868893	4102433		4
+Fazlıoğlu Gayrimenkul ve İnşaat	Erdal İnönü Cd, Çorlu	2781536	4115826		9
+Çorlu Sağlam İnşaat	Atatürk Bulvarı 20B, Çorlu	2780337	4115698		9
+Yavuzhan İnşaat Emlak	Veliköy Mahallesi, Çerkezköy	2794270	4126087		9
+Yuvakuran Inşaat Gayrimenkul	Emre Sk. No:3/B İşyeri :29, Çerkezköy	2800982	4128439		9
+Azizoğlu Gayrimenkul ve İnşaat	2404. Sk. No:32, Saray	2793668	4137554		4
+Yiğit Emlak ve İnşaat	Yahya Kemal Cd. NO:132, Arnavutköy	2870395	4121403		9
+Vefa Group Insaat	Tramvay Durağı, İsmetpaşa Eski Edirne Asfaltı Caddesi, Karşısı No:729, Sultangazi	2885782	4111163		9
+Eyüpoğulları İnşaat Emlak	Eyüpoğulları İş Hanı, Demirkapı Cd. D:23/12, Bayrampaşa	2891019	4103586		9
+Scharf Fue Instruments	Çağanak Sokak 1, Fatih	2893973	4101316	6	9
+Insta Hotel Karakoy	Hacımimi Mahallesi, Necatibey Caddesi, Karanlık Fırın Sk. No:63/B, Beyoğlu	2897793	4102481	4	9
+Plus Insan Kaynaklari	Balmumcu Mah. Barbaros Bulvarı Eser Apt. No:78 Kat:2 Daire:9, Beşiktaş	2901175	4106225		9
+ENKA İnşaat ve Sanayi A.Ş.	Zincirlikuyu Sk. No:10, Beşiktaş	2901695	4105811		9
+YogaKioo Institute Maslak	Büyükdere Cd. Noramin İş Merkezi no:237, Sarıyer	2902438	4111018		9
+Toklu Insaat Emlak	826. Sk, Korkuteli	3020080	3706583		4
+Soytürk Emlak ve İnşaat	SOYTÜRK EMLAK & İNŞAAT, AYANOĞLU MAHALLESİ SÜLEYMAN DEMİREL BULVARI, Kepez	3071425	3697169		9
+Alkur Emlak ve Insaat	Saltak Cd. No:116 20010, Merkezefendi	2908257	3777477		9
+Elibol Yapı Inşaat	Azerbeycan Caddesi 70, Meram	3246916	3785558	33	9
+Lenux Gayrimenkul&İnşaat A.Ş	Yeni Meram Caddesi 16	3247377	3786975		9
+Sarpmar İnşaat ve Gayrimenkul	Uluğbey Mah ALPARSLAN 222/D, Meram	3249092	3783899		9
+Karagöz Emlak İnşaat	Sezin Life Bolatlar Sitesi, Bağlar Mahallesi 2780 Sokak 2 B blok Kat, Isparta	3054825	3776252		9
+Kalkan İnşaat & Gayrimenkul	Fahri Efendi Caddesi 52B, Selçuklu	3246770	3791088		9
+Dal insaat Ltd.şti.	Vatan Caddesi 66, Banaz	2974233	3873175	33	9
+eyüp inşaat ve hafriyat	No:, Girne Cd. No:137, Emirdağ	3116943	3902231	33	9
+Onur Grup Insaat A.S.	31039. Sk No:4/A, Akşehir	3142043	3834906		4
+Doğan Education Institutions	Atatürk Blv. No:2, Kütahya	2998606	3942006	10	9
+İNSU Dinlenme Tesisleri	Cumhuriyet Caddesi 49, Sarayönü	3237505	3820841	1	9
+Sarsu Emlak ve Insaat	Atatürk Cd. No:22, Pozantı	3487204	3742203		9
+Artu Insaat Emlak	Atatürk Cd. No:26, Pozantı	3487194	3742084		9
+ÇOLAK inşaat ve PETROL	İstiklal Cd. No:21, Çumra	3277917	3757214	14	9
+Alper Educational Institutions	İnönü Caddesi (Çarşı Adliye Binası Karşısı) Kızılay İş Merkezi K:2, Seyhan	3532746	3699011	10	9
+Yıldırım Uluğ İnşaat	80 Yıl BLV, Çukurova	3528083	3703347	33	9
+Flight Service Institute	2016/1. Sk. No:12 Beysukent, Çankaya	3271515	3988596	10	9
+Samim Emlak Insaat	Burhaniye Mahallesi Mehmet Şerif Yiğit Sokak, Özsoy Apt. No.1 Ceyhan	3581509	3702322		9
+Odtü Inşaat Mühendisliği	Çankaya	3278366	3989051		4
+Mesart Mimarlık ve İnşaat	Mevlana Blv. No: 139A D:37, Çankaya	3281563	3990441		9
+Naki Demir Insaat	Abdul Halik Renda Cd. No:58, Yenimahalle	3275371	3995645	33	9
+Feridun Ulusoy İnşaat	Sivas Blv. 64/2, Melikgazi	3550310	3872566		9
+Baldemir Insaat Gayrimenkul	991. Sk. no14/A, Mamak	3293555	3989994		4
+Aras Deniz Insaatı As	Rauf Orbay Caddesi 233, Tuzla	2927203	4081620		9
+İNCİ Emlak & İnşaat	Atatürk Bulvarı 1, Altınova	2950956	4069452		9
+Umit Insaat Malzemeleri	Spor Cd. No:55, Kartal	2920182	4089544		9
+DemİR-TaŞ İNŞAat	İstiklal Cd, İnegöl	2949599	4008990		9
+Beyaz Insaat ve Gayrimenkul	Zafer Cd. No22/A, İnegöl	2951156	4008108		9
+Bioritm Beauty Institute	Bağdat Cd, Suadiye Sk. No:451 K:1 D:4, Kadıköy	2908344	4095910	33	9
+Akbaş Otomotiv ve İnşaat	Şht. Yılmaz Argon Cd. no: 113/a, Gebze	2942948	4080258	33	9
+CVS MAKINA Ins. San. Tic A.Ş	Muallimkoy Cad, Gebze	2949306	4079725		9
+prestij emlak inşaat	cahar dudayev caddesi, işbank bitişiği 23/3, Ataşehir	2907573	4099584		9
+Turkey P&I Insurance	Finans Cd No:46/3, Ümraniye	2910574	4100250		9
+Riva Gayrimenkul inşaat	Beykoz Cd. No:35	2927097	4113280		9
+Doğanlar İnşaat Malzemeleri	740. Sk. No:2, Keçiören	3283147	4002781		4
+Aslan İnşaat Gayrimenkul	Sami Efendi Sk. 12/A, Çubuk	3302732	4023447		9
+Kılınc Inşaat Emlak	Kavaklıdere Cd. 68/A, Akyurt	3307704	4012697		9
+Uzay Gayrimenkul ve Insaat	Gazi Caddesi Mahmut Akaydın İş Merkezi, 17/15, Çorum	3495574	4055047		9
+Elit Emlak Insaat	Plaj Cd. No:121 D:A, Karasu	3069253	4110845		9
+SAM Medikal & İnşaat	İsmet İnönü mahallesi 720/1 no 1 palmiye hastanesi karşısı, İskenderun	3615777	3655642	6	9
+Melisa Emlak Inşaat	Akyar Cd. No:99 D:c, Osmaniye	3625302	3707126		9
+Moda Konut Insaat	Nişantaşı Cd. No:115, Atakum	3627945	4131844		9
+MLA Enerji İnşaat San Tic Ltd Şti	Adnan İnanıcı Caddesi 1, Şehitkamil	3732399	3705596		9
+Nida emlak inşaat	87001. Cd. No:115 D:B, Şahinbey	3735809	3703619		4
+Millioglu Insaat ve Gayrimenkul	Karacaahmet mah.55024, Nolu Cd Emine hatun apt. no:36/A, Şehitkamil	3738950	3709672		9
+Pırlanta inşaat&otomotiv	Mohaç Sokak 4, Nizip	3781219	3701580		9
+Altun Yapı İnşaat	Elibol Sokak 5, Yeşilyurt	3827797	3832239		9
+Borsa Insaat ve Emlak	Çorak Cd. No:7/C, Boyabat	3477171	4146367		9
+Fatsa Beyaz İnşaat	Numune Caddesi 24, Fatsa	3749555	4103082		9
+Karakılıç Otomotiv İnşaat	Atatürk Blv, Giresun	3842223	4091298	33	9
+Bora İnşaat and Emlak	Saltuklu mah milli egemenlik cad ozdogu kent yapi kop.alti a4 blok no, Aziziye	4118962	3991621		9
+Hc Aydin İNŞAat Ltd ŞTİ	Mem U Zin Blv, Cizre	4218433	3732747	33	9
+Ünal Onur İnşaat Gayrimenkul	194. Sokak 57, Karaburun	2661750	3850895		9
+Мармарис Ичмелер Турагентство İNSU	Kenan Evren Bulvarı 18, Marmaris	2826201	3686988		9
+İBrahİM DaĞ İNŞAat Ltd.ŞTİ.	Ege Cad. No:8 D:4, Dalaman	2880131	3676743		9
+TMMOB Insaat Muhendisleri Odasi	Bayraktepe Sk. No:22, Odunpazarı	3049706	3975753		9
+Yetizler Narenciye Plastik İnşaat	3300 Sk No:70/1, Konyaaltı	3056562	3689104		4
+Yüksel Gayrimenkul İnşaat Otomotiv	Fener Mahallesi 1941 Sokak No: 9 A1 blok no:9 kat:11/23, Muratpaşa	3075024	3685682		9
+Artı Emlak İnşaat Otomotiv	Kızılarık mahallesi köroğlu bulvarı yavuz evleri sitesi B/blok 65/A, Muratpaşa	3072681	3690368		9
+Erenler İnşaat Emlak Otomotiv	6518. Sk. 5/1, Kepez	3071382	3692767		4
+Didim Berfin emlak inşaat	1398. Sokak, Didim	2726536	3737432		9
+Köşk Inşaat Emlak Ofisi	İnönü Blv, Didim	2726537	3738528		9
+Tulice Insaat ve Gayrimenkul Danismanligi	511. Sk. No: 10, Buca	2714789	3839176		4
+Tarsus İnşaat Harita Tarım San. Tic. Ltd. Şti.	Şehitmustafa mh, Tarsus	3489042	3691592		9
+Erhan Keskin Gayrimenkul ve İnşaat	Gökçeşme Sk. NO:20/A, Malkara	2690383	4089207		9
+Durmaz İnşaat Gayrimenkul Danışmanlığı	Çanakkale Asfaltı-Türkelli Cd. No:597/2, Menemen	2702488	3866703		9
+Açıt Mimarlık Dekorasyon İnşaat	2131/19. Sk. No:19, Bayraklı	2717964	3845688		4
+ÇInarli Emlak Yapi İNŞAat	Cüneyt Sivari Oğulları Sk. no:7/B, Bayraklı	2716342	3846587		9
+Güler Mühendislik Elk. İnş. San. ve Tic. Ltd. Şti.	1145/2. Sokak, Konak	2716667	3842564		9
+Denizatı Emlak İnşaat Biga	Gümüşçay Beldesi Denizatı Sitesi Sosyal Tesisler, Biga	2736742	4034617		9
+Yiğit inşaat yapı market	Eski Manisa Yolu no:90, Turgutlu	2770137	3849978	33	9
+Simav Ramada Resort İnşaatı	Simav Eynal Kaplıcaları	2901649	3912847	4	9
+RA İnşaat Gayrimenkul Danışmanlık	1985. Sk. SAFIR RESIDANCE NO 7 İÇ KAPI NO : 32, Esenyurt	2864896	4101737		9
+Handere İnşaat - Kirazlı Evleri	Mısırlı Sk, Bağcılar	2884314	4103650		9
+Metaksan Elektrik ve Insaat Malzemeleri	ORTAKÖY SANAYİ BÖLGESİ İLTER BULVARI 16/1, Silivri	2836119	4108465	33	9
+Eryildiz Inşaat & Emlak & Otomotiv	Artan Sokak 2A, Çerkezköy	2799325	4128625		9
+Yuşa Gayrimenkul - Harita İnşaat	Su Deposu Sokağı No: 1, Çatalca	2845503	4116216		9
+Wall Street Institute Bakırkoy	İncirli Caddesi 6, Bakırköy	2887287	4098281	10	9
+Demireller Grup Yapı İnşaat	6001. Sk. No:46, Marmaraereğlisi	2786230	4098318		4
+Hicret hırdavat ve inşaat malzemeleri	Demirciler Sitesi 8. Cadde 17, Zeytinburnu	2889713	4100325	33	9
+Korkuteli Kornova Emlak Inşaat	856. Sk. NO 30, Korkuteli	3019818	3706746		4
+Simsek Insaat Eftelya Sitesi	Muradiye Mah, Meram	3248433	3785120	4	9
+PNR Insaat Yapi Malzemeleri	Eski Çal Yolu No:31, Merkezefendi	2909479	3779047	33	9
+YNS ALTIN Gayrimenkul & İnşaat	Fetih Caddesi 115H, Karatay	3252763	3788093		9
+VitrA Artema Güvercinler İnşaat	3209/1 sokak Şeker Apt No:1/31, Isparta	3054984	3777471	33	9
+Bağyap Mimarlık İnşaat Emlak	Sayılan Sk. No:2/D, Selçuklu	3250731	3795160		9
+OruÇ İNŞAat Emlak Auto	865. Sk. No:32, Korkuteli	3019648	3706641		4
+Mis Yapı Özkanlar İnşaat	Sultan Caddesi 15, Selçuklu	3250842	3795282		9
+Kutru Insaat Limited Sirketi	Kıbrıs Şehitleri Caddesi Adliyeciler Sokak Adliye İşhanı Kat : 3 No :, Odunpazarı	3051888	3977075		9
+Beyaz Inci Yapi & Inşaat	Afyon Caddesi 3, İscehisar	3074907	3886120	33	9
+BK Kılıçay İnşaat Gayrimenkul	2715. Cadde No:22/2, Etimesgut	3267946	3989577		9
+Tüvturk Vehicle Inspection Station	Eski Ankara Yolu Cad. No:2, Pendik	2933986	4093142	27	9
+Kırmızıtoprak inşaat ve inşaat malzemeleri	Demir Hafız Caddesi 37, Nevşehir	3470997	3862531		9
+Hakan İnşaat ve Otomotiv ve Gayrimenkul	Bardak Sk. no:31/C, Melikgazi	3547647	3871345		9
+Çörtoğlu İnşaat ve Yapı Malzemeleri	Dikmen Caddesi 255C, Çankaya	3283937	3988087	33	9
+Vial İnşaat Gayrimenkul Otomotiv	Çankaya Cd. NO:26 D:A, Kocasinan	3549509	3872663		9
+YK Yusfeli Insaat Gayrimenkul	KAZIM KARABEKİR MAH YUNUSEMRE BULVARI TERAS 2 EVLERİ A BLOK 21 D, Yıldırım	2909739	4020605		9
+Turung İnşaat Emlak & Konut	İstasyon Caddesi 412, Darıca	2939566	4077798		9
+Myk Group İnşaat - Otomoti̇v	Mustafa Kemal Atatürk Caddesi 17/1, Maltepe	2911530	4094899		9
+Celepoğlu İnşaat Gayrimenkul Danışmanlığı	Sülün Cd. No:18 D:1B, Ataşehir	2913489	4098428		9
+Aksoy İnşaat Gayrimenkul Otomotiv	Yeşil Cd. No:34, Sultanbeyli	2926001	4096526		9
+Acar Dekor Yapı İnşaat Tic Ltd Şti	Belediye Sk. No:9, Geyve	3029064	4051037	33	9
+Gazi Prestij Emlak İnşaat	Melih Gökçek Bulvarı 33C, Sincan	3252547	4001900		9
+Vurallar İnşaat Paradise City	Furkan Sok Kocaeli Değirmendere, Gölcük	2979581	4070593		9
+Altintaslar Insaat Geri Donusum	Yakacık Bulvarı No:9, Yenimahalle	3277485	4001884		9
+Aydoğdun Inşaat Kıbrıs Villaları	Defne Sokak 43/2, İzmit	2991777	4078689		9
+Orjin Mühendislik ve İnşaat Sanayi	Fuzuli Cd. NO:14/1, Serdivan	3037354	4078629	33	9
+Yılmaz Ticaret İnşaat Malzemeleri	Ptt yanı Yenihayat Mahallesi Gemerek Sivas	3609501	3921034	33	9
+Kaplan İNŞAat Emlak OtomotİV	4021 sk okurak iş merkezi, Osmaniye	3625180	3707219		9
+Çelikerler Çelik Konstrüksiyon İnşaat	Terkehatipler Köyü Yağcı Mah Çelikerler Fabrikası No:8, Bartın	3234476	4154676		9
+Feyzoğlu İnşaat Cam Balkon	Çamlık Sahil - Çamlık Sitesi Altı, Vakfıkebir	3925093	4104696		9
+Ayyıldız İnsaat Malzemeleri Deposu	Kalecik Mevkii Santiye İyidere	4039952	4096249		9
+İnsancıl Özel Eğitim ve Rehabilitasyon Merkezi	228. Sk. No:14, Menderes	2712846	3825932	10	4
+Didim Sayan Yapi Insaat Emlak	Aydın, Manastır Cd. No:18 D:b, Didim	2726983	3736175		9
+Engil Yapı İnşaat Ve Gayrimenkul Danışmanlığı	DİDİM EFELER	2725965	3737862		9
+Ema Enerji Endüstri Makina Inşaat	10016. Sk. No:24, Çiğli	2704550	3849601		4
+KEKLİK DEKORASYON TİCARET SANAYİ VE İNŞAAT	Yenişehir 1145/13. Sokak no:8, Konak	2716687	3842585	33	9
+Simya Metal Demir Celik Insaat	129/10 Sok. No:76 4. Sanayi sitesi, Bornova	2725787	3846111		9
+Limel Elektrik İnş Mühendislik San Ve Dış Tic Ltd Şti	618. Sokak 3H, Nilüfer	2892675	4020989	33	9
+Bacom Bursa İnşaat Yapı Tasarım	63. Blok No:, 35. Sk. No:33, Nilüfer	2894341	4020291	33	9
+Ayyıldız Alışveriş Hizmetleri Gıda İnşaat.	351. Sokak 8, Esenyurt	2868749	4102227		9
+Aygün Group Gayrimenkul Insaat Otomotiv	911. Sk. No:4 BM C1 blok, Esenyurt	2868326	4102761		9
+Görpeci Oğlu İnşaat-Emlak Ve Gayrimenkul	Amasyalılar Caddesi 59, Avcılar	2869708	4104156		9
+Nitelik muhendislik insaat ve gida san tic Limited sti	Akalar mah balkan Caddesi no 11/1 merkez, Kirklareli	2722524	4173644		9
+İnsan Hakları Derneği İstanbul Şubesi	￼\n\nKatip Mustafa Çelebi, Çukurlu Çeşme Sk., 34433, Beyoğlu	2898311	4103443		9
+Es İnşaat Emlak Gayrimenkul ve Danışmanlığı	Ordu Cd. No:155, Bayrampaşa	2890017	4105385		9
+YTU Gemı Insaatı ve Denizcilik Fakultesi	YTÜ No:25, Beşiktaş	2900991	4105243		9
+Adapark Konakları Adem Bulut İnşaat	Beyhekim Cad Selçuklu	3249047	3796761		9
+Rızaoğulları İnşaat Nergis Park Konutları	Keçeciler Cd. No:247, Karatay	3252450	3789078		9
+SÜRÜM Tarim MakİNalari İNŞ. Oto. San. TİC. Ltd. ŞTİ.	523 Nolu Sokak 6, Selçuklu	3261032	3798341		9
+Altuntaş İnşaat Taahhüt Emlak Otomotiv	Bolu, Türkiye	3159881	4073044		9
+İdeal Home İnşaat Yapı Gayrimenkul	Yeniyol mah. Sepetçi sok. no:4/b, Çorum	3495656	4055072		9
+Erkaya Laboratory Instruments & Flour Improvers	1515. Cadde 6, Yenimahalle	3276513	3999724		9
+Pelenkoğlu İnşaat Endüstriyel ve Tıbbi Gazlar Ltd. Şti.	Köyün Kendisi Küme Evler 4, Safranbolu	3270437	4122209		9
+Hasan Sever Insaat Gaziantep Ofisi	Alleben Mah, Şahinbey	3736870	3706167		9
+Primer Hospital Ek Bina Insaati	Şehitkamil	3736927	3707612	5	4
+Turkeli Istikbal Mobilya&insaat Buro	Yaşar Topçu Caddesi Türkeli	3433519	4194827	33	9
+Erzincan İHH İnsani Yardım Derneği	Refik Aras Sokak No:25/B, Erzincan	3948780	3975035		9
+Trabzon IHH Insani Yardım Dernegi	Gümrükçü Sokak 5, Ortahisar	3972340	4100552		9
+Şeref Karaoğlu Inşaat ve Gayrimenkul Yatırım Danışmanlığı	2051. Sk. No:14/D, Çeşme	2630948	3832381		4
+BİAro MobİLya Dekorasyon Ambalaj İNŞ.San. Ve TİC.Ltd.ŞTİ.	Turgut Özal Blv. No:77 D:2b, Fethiye	2913824	3666018	33	9
+Hazerpak Ambalaj Kağit Gıda İns Turz San Tic Ltd Şti	Özgürlük Mh. Turgut Özal Blv. 139. Cd. Mertoç Gıda Top. Sit. F blok, Akdeniz	3465912	3682364	33	9
+Çağdaş Mühendislik Teknik Müşavirlik Proje Ve İnş Ltd Şti	Çerkezköy Caddesi 106, Saray	2791838	4143909		9
+Yıldırım Gıda Insaat Turizm San Ticaret Limited Sti	Malazgirt Sokak 26, Başakşehir	2874878	4107725	33	9
+GEA Arama Kurtarma Ekoloji Insani Yardim	Çifteçınar Sk No: 30, Üsküdar	2903030	4102961		9
+İHH İnsani Yardım Vakfı Konya Şubesi	Şerafettin Cd. No:36, 42030, Konya	3249695	3787312		9
+İHH İnsani Yardım Vakfı İnegöl Temsilciliği	Hastane Meydanı Sk. No: 9, İnegöl	2951065	4007459		9
+Ürmaksan Mak. İnş. Taah. San. Ticaret Limited Şti.	Uluyol Caddesi 19, Erenler	3040162	4073982		9
+Sayem Grup Otomotiv insaat Yedek parça	Özçelik Sk. no:3/a, Ümraniye	2918580	4101415		9
+Realty World Garanti Emlak İnşaat Ofisi	Mahallesi İsmek, Akasya Sokak 38, Çekmeköy	2918997	4101389		9

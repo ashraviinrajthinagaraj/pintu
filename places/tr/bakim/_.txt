@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_26_39 2_26_41 2_28_36 2_27_36 2_35_40 2_29_36 2_30_36 2_31_36 2_32_36 2_33_36 2_34_36 2_36_37 2_27_38 2_27_37 2_29_37 2_35_37 2_36_41 2_28_37 2_32_37 2_29_40 2_27_39 2_27_40 2_28_38 2_28_39 2_28_40 2_41_39 2_28_41 2_27_41 2_29_41 2_30_37 2_31_37 2_40_37 2_29_38 2_30_38 2_29_39 2_30_39 2_35_38 2_31_39 2_31_38 2_32_39 2_32_40 2_32_38 2_33_37 2_34_37 2_35_36 2_33_38 2_34_38 2_34_39 2_33_39 2_35_39 2_42_39 2_30_40 2_31_40 2_33_40 2_34_40 2_30_41 2_31_41 2_32_41 2_33_41 2_34_41 2_35_41 2_36_36 2_36_40 2_37_36 2_37_37 2_36_39 2_37_40 2_36_38 2_37_39 2_37_41 2_37_38 2_38_36 2_38_39 2_38_38 2_38_37 2_39_37 2_39_38 2_39_39 2_40_38 2_41_37 2_38_40 2_39_40 2_38_41 2_39_41 2_40_40 2_40_41 2_41_38 2_42_38 2_42_37 2_43_39 2_44_39 2_41_41 2_43_40 2_43_38 2_43_37 2_42_41
+Karamehmet Araç Bakım	No:, Ankara Cd. No:1, İnegöl	2951760	4007921	14	9
+Ada Bakimevi ve Huzurevi	Hazar Sk. No:10, Ataşehir	2911214	4098650	28	9
+Nilüfer Yaşam Bakım Merkezi	Şht. Krm. Yb. İlker Çelikcan Caddesi 1, Nilüfer	2893826	4019085	28	9
+Okyanus Yaşlı Bakım Merkezi	Bayraktar Blv. No:11, Ataşehir	2914260	4099310	28	9
+Denizli Yaşam Bakım Merkezi	2045. Sokak 18, Pamukkale	2910093	3778902		9
+Papatyam Kreş ve Gündüz Bakımevi	Üstad Sk. No:5 D:A, Selçuklu	3249082	3793722	10	9
+Renklinurlar Kres ve Gunduz Bakimevi	Dolunay Mahallesi Gökçem Sokak No:4, Fatsa	3747807	4105274	10	9
+Kumsal Yaslilar Bakim Merkezi ve Huzurevi	Prof. Dr. Muammer Aksoy Cd. No:73, Silivri	2822296	4107867	28	9
+Bostancı El ve Ayak Bakım Merkezi	Altıntepe Mahallesi Hüsniye Caddesi Vakıf Han, Maltepe	2910157	4095169		9
+Dört Mevsim Huzurevi ve Palyatif Bakım Merkezi	460. Sokak 56, Konyaaltı	3063357	3687120		9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758554	3868715		9
+Özel Dilek Ağacı Gündüz Bakım Evi	429/1. Sk. no:57, Merkezefendi	2905572	3777521	10	4
+Özel Çınar Huzurevi ve Yaşlı Bakım Merkezi	2129. Sk. No:15, Çankaya	3276936	3991303	28	4
+Giresun Valiliği Özel Giresun Bakım Merkezi	Baltama Sanayi Caddesi 222, Giresun	3834592	4089012	6	9
+Özel Güre Huzur Evi ve Yaşlı Bakım Merkezi	ÇAMLIBEL MAHALLESİ ZÜBEYDE HANIM CADDESİ NO : 3 GÜRE, Edremit	2686991	3958684	28	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Podocity İstanbul Anadolu Ayak Sağlığı ve Ayak Bakımı Merkezi	Narlı Sk. No:3A, Çekmeköy	2917286	4103228		9
+Podocity Ankara Ayak Sagligi Ayak Bakimi ve Yurume Analizi Merkezi	Gold'N State Business Center, 2673. Cd. No:38/43 Kat:9 No:43, Çankaya	3269486	3988521		9
+Tutku Bakım Merkezi	Şarampol Caddesi 189, Muratpaşa	3069481	3689768	6	9
+Ven Estetik Bakım	251. Sokak 16A, Nilüfer	2894441	4021820	33	9
+CansuKeser Gündüz Bakımevi	Azimli Sokak 1, Nilüfer	2896379	4019976	10	9
+Avrasya Yaşlı Bakımevi	Kayışdağı Caddesi Küçükbakkalköy Başar Sokak 2, Elvan Sk. No: 6, Ataşehir	2910540	4097989	28	9
+ilkadım Gündüz Bakımevi	Kaşıyaka Mahallesi Yenişehir Caddesi, 6. Sokak No:24, Tokat	3654308	4033735		9
+Karaelmas Bakım Merkezi	Uzun Ahmetler Cd. No:52, Gökçebey	3215575	4131124		9
+Ayperi Guzellik ve Kisisel Bakim	Demircioğlu Cd. No:39/2, Çanakkale	2640719	4014715	33	9
+Tiriktrak Kreş ve Gündüz Bakımevi	231. Sokak, Marmaris	2826900	3686246	10	9
+Salon Serhat Güzellik & Bakım	Hasan Efendi Cd No:6, Datça	2768699	3672670	33	9
+06 Oto Bakim Servisi	Ahmet Hamdi Akseki Cd No:20, Kepez	3064393	3691703	27	9
+Savranoğlu Oto Bakım Servisi	Savranoğlu Oto Bakım Servisi, Serik	3112133	3691242	27	9
+SGK Narlıdere Dinlenme Ve Bakımevi	Öğretmenler Sokak 7, Narlıdere	2699519	3839361	4	9
+Çilek Gündüz Bakım Evi	Yalı Mah, Bostanlı, 6402. Sk. No:38/B, Karşıyaka	2709361	3846633	10	9
+Side Kreş ve Gündüz Bakımevi	Muammer Aksoy Caddesi 6/1, Nilüfer	2892487	4022762	10	9
+Afacan Kreş ve Gündüz Bakımevi	4. Dar Sokak 3, Osmangazi	2905667	4018350	10	9
+Şengül Çardaklı Güzellik ve Bakım	9. Sk. No:5, Merkezefendi	2903644	3776415	33	4
+Özel Alya Gündüz Bakimevi	Yeni mahalle, Düz Sk. No:61/3, Küçükçekmece	2878117	4099868	10	9
+Elim Ayağım Bakım Salonu	Acıbadem Cd. No:149, Üsküdar	2905159	4101041	33	9
+Yalçın Lostra Tamir ve Bakım	Acıbadem caddesi No:161 Dükkan:A, Acıbadem Cd. No:161, Üsküdar	2905268	4101171		9
+Seçkin Kişisel Bakım Merkezi	The İstanbul, Veliefendi, Prof. Dr. Turan Güneş Cd. No:57/P, Zeytinburnu	2889389	4099112	33	9
+TSK Rehabilitasyon ve Bakım Merkezi	1655. Sokak 28, Çankaya	3275741	3989167	24	9
+Akbal Yaşlı Bakım Merkezi	Sahil Bulvarı 19, Pendik	2926406	4086903	6	9
+Buket Yaşlı Bakım Merkezi	Mümin Deresi Sk No:31, Kadıköy	2908483	4098620	28	9
+Epilady Kişisel Bakım Merkezi	Fatih Bulvarı 152, Sultanbeyli	2926393	4096770	33	9
+Elif Otomobil Satis Ve Bakim San. Tic. Ltd. Sti.	Bahcelievler Mah Kastamonu Yolu Cad. Bostanbuku Mevkii No. 4-2 Merkez, Safranbolu	3267617	4121667	33	9
+Funda Özener Güzellik & Bakım	Damla Sitesi, İtfaiye Sk. No:4D B Blok Altı, Rize	4051144	4103167	33	9
+Doga Kreş ve Gündüz Bakım Evi	Ufuk Sk. no:14, Çanakkale	2640144	4010281	10	9
+Podologum Ayak Bakim Ve Podoloji Merkezi	6. Cd. No:20 Kat:1 D:1, Konyaaltı	3064746	3687338		9
+Ulu Panorama Kreş ve Gündüz Bakımevi	Mazıdağı/6375 Sokak, Kepez	3067486	3693847	10	9
+Omur YaslÄ± ve Hasta Bakim Merkezi	91/8. Sk. No:3, Seferihisar	2683147	3820773		4
+Cici Melekler Kreş ve Gündüz Bakımevi	5/A Şahan Apt 24, 525. Sk, Edremit	2701453	3959237	10	9
+Ozel Ilkem Kres ve Gunduz Bakimevi	Rüştiye Mektebi Sk. No:8, Mudanya	2888295	4037629	10	9
+As Car Bakim Onarim Servis Hizmetleri	Avrupa Konseyi Blv. No:279 D:f, Osmangazi	2905532	4022043	27	9
+Özel Maşalacı Kreş ve Gündüz Bakımevi	Mehmet Maşalacı Sk, Silivri	2826868	4106452	10	9
+Özel Huzurevi ve Yaşlı Bakım Fiyatları	Moda Cd. No:7/2, Büyükçekmece	2860838	4102352	28	9
+Artı Oto Bakım Onarım Hizmetleri	Zafer Mh. Yüzbaşı Yücel Cd. Bakım Onarım 6. Sok. No:8 2A 7 Blok Yeni, Çorlu	2783730	4114618		9
+Bedriye Ipci-Kadin Bakim Sanati	Mahallesi, Mütercim Asım Sok. No:4 Daire:1, Fatih	2894463	4102205	33	9
+TSK Çamlıca Özel Bakım Merkezi	Çilekli Sok No:888 Acıbadem, Üsküdar	2905600	4100899		9
+Özel Sandıklı engelli bakim merkezi	Eflatun Sk. No:1, Sandıklı	3026922	3844896		9
+Globowax Oto Yikama ve Bakim Merkezi	Cumartesi pazarı girişi, ÇUKURBAHÇE OTOPARK İÇİ, 339. Sk, Karaman	3322396	3718344		9
+Özel Kayseri Yaşlı Bakım ve Huzurevi	Etiler Sk. No:15, Melikgazi	3549308	3871427	28	9
+Hilal Kaya Ayak Bakım Podoloji	Büklüm Caddesi 47, Çankaya	3286017	3990870	33	9
+Nuri Sac Tasarım ve Bakım Salonu	Postane mah Barbaros Hayrettinpaşa cad Nafiye hanım 1 apartmanı no:7D, Tuzla	2929910	4082001	33	9
+Özel Özcan Huzurevi ve Yaşlı Bakımevi	Ulubey Sk. No:14, Çankaya	3287747	3990104	28	9
+Medica Veteriner Tedavi&Bakım Merkezi	448. Cd. 73/A, Çankaya	3287945	3987817	33	4
+Beyaz Sakal Bay Bakım Salonu	İnönü Caddesi 44/1, Kadıköy	2908813	4097942	33	9
+Sevpa Motosiklet Servis Ve Bakım Hizmetleri	Gülpınar Sk. No:5, Ataşehir	2909645	4098289	33	9
+Harikalar Dünyası Kreş ve Gündüz Bakımevi	1726. Sk. No:14/A, Gebze	2942017	4081683	10	4
+Cinar 2 Engelli Bakim Merkezi	Seyit Onbaşi Sokaği No:28, Pendik	2930241	4091650	28	9
+Özel BİRR Çocuk Gündüz Bakımevi	Zübeyde Hanım Cd. NO: 70, Başiskele	2989146	4070735	10	9
+Art City Erkek Bakım Merkezi	159. Cd. No:21, Keçiören	3281550	3997351	33	4
+Otopratik Altunay Lastik Oto Bakım	Gazi Mustafa Kemal Blv. No:28, Onikişubat	3692276	3755976	27	9
+Akıl Küpü Kreş ve Gündüz Bakımevi	Atatürk Blv, Giresun	3834338	4091275	10	9
+Autobkm - Otomobil Bakım Koruma Merkezi	Taşlıdere Mah. Eski Hopa Yolu Aytemiz Petrol Karşısı, Rize	4059159	4104472	33	9
+Ozel Aden Huzurevi ve Yasli Bakim Merkezi	18, Barbaros Cd, Karaburun	2662927	3851233	28	9
+Atatürk Devlet Hastanesi Palyatif Bakım Merkezi	Gazi mahallesi, Vali, Recep Yazıcıoğlu Caddesi No:7, itfaiye yanı, Kepez	3071295	3694244	5	9
+Arti Yasam Yasli Bakim Merkezi ve Huzurevi	Çamlıcay Mah, 5184. Sk. No:2, Urla	2684733	3837047	28	9
+Ozel Burcu Huzurevi ve Yasli Bakim Merkezi	1809. Sk. No:27, Karşıyaka	2709603	3845863	28	4
+LA Custom Shop Gitar Tamir Bakım Modifiye	İsmet Kaptan Gazi Bulvarı susuzlu işhanı 112 B no:112, B:103, Konak	2713988	3842384	33	9
+Ozel Kucuk Melekler Kres ve Gunduz Bakimevi	1461. Sk. No:1/11, Efeler	2782581	3783680	10	4
+Uludağ Medikal El ve Ayak Bakım Merkezi	Altınşehir mahallesi Abdi İpekçi caddesi, 312. Sk. No:9, Nilüfer	2892077	4022741		9
+Şehit Bakım Onbaşı Tolga Taştan İlkokulu	İstiklal Cd. No:2, Osmangazi	2900700	4022169	10	9
+Gülenyüz Kreş, Gündüz Bakımevi ve Eğitim Hizmetleri	Tepe Başı Caddesi 18, Süleymanpaşa	2756631	4098700	10	9
+Neslim Güngen Bahçeşehir Güzellik ve Bakım Merkezi	Vaditepe Gölevleri, Vali Recep Yazıcıoǧlu Cd No: 50, Başakşehir	2869268	4107325	33	9
+MAVEB Medikal Ayak Vucut El Bakimi	Vali Konağı Cd. Asri Apt No:137/3, Şişli	2899380	4105365	6	9
+Özel Düşler Vadisi Yaşlı Bakım Evi	Hacıyatmaz Sk. No:61, Odunpazarı	3055969	3975569	28	9
+Altıncatı Gordion Huzurevi Yaşlı Bakım Evi	Ümit Mahallesi 2539. Sokak, Ümitköy No:3, Çankaya	3269768	3989544	28	9
+Ata Evi Yaşli Bakim Ve Dinlenme Evi	81005. Sokak 12, Çukurova	3531555	3703468		9
+4 Mevsim Çocuk Kreş ve Gündüz Bakımevi	Yalova Merkez, Kadı Cd. No:182	2923980	4064760	10	9
+Pendik Engelsiz Yasam Bakım Ve Rehabilitasyon Merkezi	Hasret Sokak 1, Pendik	2926230	4088848	6	9
+Gebze Eliz Kreş ve Gündüz Bakım Evi	1205. Sk. no:4/A, Gebze	2943112	4079549	10	4
+Camlıca Asude Huzurevi Ve Yaslı Bakım Merkezi	Gurbet Sokak 6, Üsküdar	2908057	4102750		9
+Estesite Spaterapi – Masaj ve Cilt Bakımı Merkezi	Narlı Sk. No:3/A, Çekmeköy	2917290	4103219		9
+Başak Pınar Kreş Gündüz Bakım Evi	Billur Sk. NO:10/1, Çubuk	3303519	4023468	10	9
+İskenderun Devlet Hastanesi Dahiliye Yoğun Bakım	İskenderun	3617400	3658173	5	4
+Bilge Cocuk Kres ve Gunduz Bakim Evi	Bornova Cd. No:59, Atakum	3628679	4132191		9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3671389	4117756	10	9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3672698	4118964	10	9
+53. Bölge Oto Bakım ve Yıkama Merkezi	Akşemsettin Cd. No:53, Ardeşen	4099720	4119392		9
+Ocean Man Yeni Nesil Berber ve Bakım Salonu	Şükrüpaşa Mahallesi 14.cadde ulusoy gölbasi evleri no:1/23, Tevfik, Edirne	2658834	4166941	33	9
+Özel Imc Hastanesi Koroner Yoğun Bakım Ünitesi	İstiklal Caddesi 198, Akdeniz	3461602	3679412		9
+Akut Kalp Damar Hastanesi Koroner Yoğun Bakım	343/1. Sokak 6, Gaziemir	2713730	3833204	5	9
+Gulenyuz Kres ve Gunduz Bakimevi Ozel Egitim Hizmetleri	Tepebaşı Cd No:12, Süleymanpaşa	2756608	4098682	10	9
+Eskişehir 1. Hava İkmal Bakım Merkezi İlkokulu	Şölen Sokak 19, Odunpazarı	3056126	3975367	10	9
+Özel Sardunya Anaokulu-Kreş ve Gündüz Bakım Evi	Ravza Caddesi 15, Sancaktepe	2923021	4100179	10	9
+A.C. Aksan Otomotiv Araç Bakım ve Fren Servisi	1069. Sk. No:12, Düzce	3112964	4084634	28	4
+Okul Türk Eğitim Kurumları Kreş ve Gündüz Bakımevi	50-5. Sk. No:4, Sivas	3703882	3974258	10	4
+Özel Beşirli Yeni Dünya Gündüz Bakımevi ve Anaokulu	Mah, Eşref Bitlis Cd. No:10/A, Ortahisar	3967377	4099472	10	9
+Bağcılar Mesleki ve Teknik Anadolu Lisesi Uçak Bakım Bölümü	201. Sk. No:11, Bağcılar	2883940	4102495	10	4
+Glory Güzellik Merkezi Denizli - Lazer Epilasyon - Cilt Bakımı	Gazi Mustafa Kemal Bulvarı 15 Mayıs Mahallesi Bozkurthan İşhanı, Pamukkale	2908599	3777625	33	9
+Viptek Konya Beyaz Eşya Tamir Bakım Yetkili Servisi	Köprübaşı Cd. No: 1/C, Karatay	3250198	3787375		9
+istanbul gaziosmanpaşa ayakkabı çanta bavul tamir bakım servisi serezli lostra	İnce Sokak no 3 /a, Gaziosmanpaşa	2891567	4105938		9
+Konjen Konya Jeneratör Satış Tamir ve Bakımı (Aksa Jeneratör Yetkili Bayii)	Fevziçakmak Hüdai Caddesi No: 22, Selçuklu	3252677	3791869		9
+Yavrucan GÜNdÜZ Bakimevİ	Sorgun Blv. NO:92/2, Manavgat	3142752	3677552	10	9
+Simgem Gündüz Bakımevi	233. Sk. 16/A, Menderes	2712799	3826119	10	4
+AYLA BAKIM Salonu	6007. Sk. No:5/A, Karşıyaka	2710547	3846485	33	4
+Ayşegül Bakim Merkezi	Şüheda Cd. No:47, Salihli	2813647	3848053	17	9
+Ata Bakim Merkezi	Millet Cd. No:14, Nilüfer	2882938	4021822	28	9
+Defne Bakım Merkezi	Prof. Dr. Muammer Aksoy Cd. No.79, Silivri	2822159	4107856		9
+Esbalife Estetik ve Bakım	kutlubey mah. 1002 sokak (kafeler caddesi) No:13, Isparta	3055541	3776516	33	9
+Aşiyan Gündüz Bakımevi	83014. Sk. No:3, Çukurova	3527285	3705514	10	4
+Gözde Gündüz Bakımevi	858. Cadde 2, Çankaya	3281312	3986937	10	9
+Derman Bakım Evi	İstasyon Caddesi 1, Maltepe	2915477	4091111	28	9
+Mervelem Bakım Salonu	İstiklal Mah, Mahmudun Fırını, Karaağaç Blv İş Merkezi No/41 Kat/2, Adapazarı	3039944	4078355		9
+Polyanna Gündüz Çocuk Bakımevi	Muammer Aksoy Cd. No:19, Ayvalık	2671176	3933467	10	9
+Sobe Kres ve Gunduz Bakimevi	549. Sk. no:4, Fethiye	2912281	3663094	10	4
+Papatya Kreş ve Gündüz Bakımevi	51. Sk. No:3, Silifke	3393623	3638148	10	4
+Karataraklı Kreş ve Gündüz Bakımevi	537 Sokak No:5, Güzelbahçe	2689156	3836316	10	9
+Epilady Kişisel Bakım Salonu	İsmet Paşa Caddesi, 1209. Sk. No:1, Gebze	2943471	4079684	33	9
+DURU Engelli BAKIM Merkezi	Sadegül Sokak 12, Arnavutköy	2861996	4114973		9
+Universal Ayak Bakımı Merkezi	Fenerbahçe Mah Bağdat Caddesi 84/1 A Blok, Apt. D:2, Kadıköy	2904119	4098104	6	9
+Podimer Ayak Bakım ve Güzellik	Ulaş Baba Caddesi 14, Selçuklu	3249304	3787933	33	9
+Byrox Oto Bakım Ürünleri	10446. Sk. no 11, Karatay	3252464	3790564		4
+Kardelen Kreş Ve Gündüz Bakımevi	458. Sokak 11, Karaman	3319949	3718225	10	9
+Masal Diyari Gunduz Bakimevi	84240. Sk. No:5, Çukurova	3525974	3704982	10	4
+Atay Oto kuaför Bakım	Çatalan Cd, Sarıçam	3540133	3703060		9
+Vip Erkek Bakim Salonu	Süleyman Hacıabdullahoğlu Cd. 19 / B, Çankaya	3282063	3990828	33	9
+Servis Bakım Onarım Hizmetleri A.Ş.	3793. Cad Dempa Sanayi Sitesi No: 20, Yenimahalle	3263889	4002494		9
+Gürler Kreş ve Gündüz Bakımevi	270. Cadde 15, Mamak	3291681	3993045	10	9
+Podoak Ayak Bakim Merkezi	Abdülhalik Renda Cd. No:42/A, Pendik	2922756	4088081		9
+Halen Güzellik ve Bakım Sarayı	Plevne Caddesi 19, Pendik	2922985	4088535		9
+By Nel Tırnak Bakım Merkezi	Yoruk Sk. No:12/A, Adapazarı	3039244	4077517	33	9
+Bilgi Köprüsü Gündüz Bakımevi	Karanfilli Sk. No:9 41050, İzmit	2996376	4076389	10	9
+Stenella kuaför güzellik ve bakım	Atatürk Bulvarı 63, Defne	3614300	3613663	33	9
+Özel Mutlu Bakım Merkezi	Atatürk Bl. no:173, Atakum	3620021	4139274	28	9
+Nova Kreş ve Gündüz Bakimevi	Gültepe Mahallesi Sanayi Bulvarı No:443, Batman	4114024	3790756	10	9
+Oyun Sarisi Kres ve Gunduz Bakimevi	2897. Sk. No:2, Kepez	3068361	3692275	10	4
+Maya Kreş ve Gündüz Bakım Evi	27218. Sk. No:10, Yenişehir	3457009	3680527	10	4
+İda Yaşlı Bakım Merkezi ve Huzurevi	İstikbal Cd. No:16, Güzelbahçe	2689204	3837697	28	9
+Anılar Huzurevi ve Yaşlı Bakım Merkezi	No:, İzmir-Seferihisar Yolu No:68, Güzelbahçe	2686308	3833715	28	9
+Özel Bizim Ev Bakım Merkezi	Atatürk mah. 452. cadde No:1 Canik	3632142	4125386		9
+Güneş Kreş ve Gündüz Bakım Evi	3122. Sk. No:20, Tarsus	3491027	3691787	10	4
+Özel Sobe Kreş ve Gündüz Bakımevi	4544. Sk. No :8, Karabağlar	2712286	3838179	10	4
+Albay Oto Tamir Bakım Servisi	8780/33 Sk, Ata Sanayi Sitesi No:26, Çiğli	2704616	3849789	27	9
+Aysun Bilici Kişisel Bakım Merkezi	Katipzade Osman Bey Sokak 9A, Burhaniye	2697194	3950203	33	9
+Dönder Kreş ve Gündüz Bakım Evi	Baygür Sk, Söke	2740886	3775561	10	9
+Özel Aydın Yaşlı Bakım Merkezi	Evliya Çelebı Camıı, İzmir Bulvarı 91	2782666	3784204	28	9
+Masal Gemisi Kreş Gündüz Bakımevi	Barbaros Sk, Turgutlu	2770347	3849816	10	9
+Cocukca Kres ve Gunduz Bakim Evi	Savaş Sk. no:64, Turgutlu	2769818	3849557	10	9
+Güneş Huzurevi ve Yaşlı Bakım Merkezi	Fevzi Çakmak Cd. No: 1, Efeler	2795132	3784989	28	9
+Özel Mucit Çocuklar Gündüz Bakımevi	214. Sk. no:48/A, Akhisar	2782560	3890820	10	4
+Lidya Sardes Bakim Ve Rehabilitasyon Merkezi	5 Nolu Sk. No:59, Salihli	2804962	3849637	28	9
+Mor Koza Kreş ve Gündüz Bakımevi	Plevne, Plevne Mah. 32 Yeni İzmir Cad. Adalet İşhanı No:79, Altıeylül	2789009	3961927	10	9
+Özel Altınçağ Kreş ve Gündüz Bakımevi	Hüseyin avni ulaş mahallesi Akabe villaları F1-F2 Blok, Palandöken	4124674	3988313	10	9
+SG Podoloji ve Ayak Bakım Merkezi	Acar Sk. No:1 Kat:3 Daire:3, Nilüfer	2897664	4021022		9
+Live Foot Ayak Bakim Merkezi	Brand Istanbul Park, Beylikdüzü Cd. A Blok No: 5J - 217	2864668	4101246		9
+S&G Güzellik Salonu kişisel bakım	LİSE CAD. SUBAY GAZİNOSU KARŞISI, Pamukkale	2908135	3776665	33	9
+Arya Gündüz Bakımevi ve Çocuk Kulübü	59. Sokak 22, Merkezefendi	2909029	3774842	10	9
+Ege Kreş ve Gündüz Bakım Evi	111. Cd. No: 193, Isparta	3053761	3776480	10	4
+Oley Kreş ve Gündüz Bakımevi - Bağlıca	Mermeroğlu Caddesi 32D, Etimesgut	3264365	3989238	10	9
+Oley Kreş ve Gündüz Bakımevi - Bağlıca	Baglıca Cıcek, Mermeroğlu Caddesi 32D, Etimesgut	3261680	3989137	10	9
+Özel Ömür Yaşlı Bakım Merkezi	1961. Cadde 32, Çankaya	3271146	3989580	28	9
+Özel Yaşam Kırşehir Bakım Merkezi	Güldiken Mah. Şehit Bektaş Bilir Caddesi Özel Bakım Merkezi A+B Blok, Kırşehir	3417052	3908677	28	9
+Sefa Huzurevi ve Yasli Bakim Merkezi	323. Sk. No:9, Çankaya	3288558	3988913	28	4
+Med and Care Güzellik ve Bakım Salonu	Necmettin Erbakan Cd No:116 Kat:2 D:7, Pendik	2929545	4086510	33	9
+Çankaya Belediyesi Martı Gündüz Bakımevi	Büyüktepe Sk. No:5, Çankaya	3287495	3991206	10	9
+Özel Masal Kreş ve Gündüz Bakımevi	İkizdere Apt, İkizdere Sk. 14/B, Çankaya	3287980	3990036	10	9
+Tatlı Hayat Yaşlı Bakım Merkezi	Vatansever Caddesi 3, Kartal	2923836	4090697	28	9
+Ozel Sevgi Kres ve Gunduz Bakimevi	620/3. Sk. No:7, Gebze	2941446	4079116	10	4
+Podiest El ve Ayak Bakım Merkezi	19 Mayıs Mah.Semsettin Günaltay Cad 122.Daire 2 Kazasker, Kadıköy	2908699	4096745		9
+İşmaktaş Makina İmalat Bakım Onarım	Bağdat Cad. No:530-532, Maltepe	2914808	4091539		9
+Lotus Huzurevi Ve Yaşlı Bakım Merkezi	İlbey Sokak 53, Ataşehir	2913090	4098737	6	9
+Podoes El Ayak Bakım Merkezi	ıhlamurkuyu mahallesi alemdağ caddesi, Huzur Sk. no:5 kat:1, Ümraniye	2913509	4101788		9
+Irmak Huzurevi ve Yaşlı Bakım Merkezi	Morsalkım Sokak 21, Ümraniye	2915129	4102337		9
+Ankara Özel Engelli Bakım Merkezi	375. Cadde 10, Kahramankazan	3269312	4018148	6	9
+Asil Cocuk Kres ve Gunduz Bakimevi	144. Sk. No:2, Gölcük	2983089	4071873	10	4
+Protokol Oto Servis Tamir Bakım	Şht. Ömer Halisdemir Blv 274A, Altındağ	3288634	3998048	27	9
+Ozel Irmak Kresi ve Gündüz Bakimevi	Kuruçeşme Fatih Mahallesi Barış Caddesi, 36. Sk. No:86/A, İzmit	2986411	4076524	10	9
+Nrc El Ayak Bakim Salonu	Küçük Osman Sk No:19 D:B, Adapazarı	3040372	4077572	33	9
+Otom Kuaför Araç Bakım Merkezi	19 Mayıs Sanayi Sitesi Cami, Adnan Kahveci Bulvarı 34, Tekkeköy	3609706	4149194		9
+Otom Kuaför Araç Bakım Merkezi	19 Mayıs Sanayi Sitesi Cami, Adnan Kahveci Bulvarı 34, Tekkeköy	3608001	4149451		9
+Gül Kuaför Bay Bakım Salonu	Dr.Ata Giritli Cad No:38/A, Çarşamba	3672755	4120013	33	9
+Mavi Göl Özel Bakım Merkezi	Erek Mah. Menekşeoğlu Cad. No:134, Almus	3690556	4037446	28	9
+Altınçağ Kreş ve Gündüz Bakım Evi	90. Sk. Akabe Evler D:7/2, Palandöken	4124690	3988244	10	9
+Özel Minik Kalpler Kreş ve Gündüz Bakımevi	Mustafa Kemal Blv. No:142, Fethiye	2912437	3664195	10	9
+Kemer Belediyesi Sahipsiz Hayvan Bakım Evi	Çamarası Cd. 308. SOKAK, Kemer	3052172	3658822	33	9
+Ilk Adim Kres ve Gunduz Bakim Evi	ALİÇETİN CADDESİ NO:5, Anamur	3283823	3607963	10	9
+Mersin Çocuksu Düşler Kreş ve Gündüz Bakımevi	2530. Sk. No:6, Yenişehir	3457352	3678741	10	4
+Hekimoglu Huzur Evi ve Yaslilar Bakim Merkezi	3263 SK NO:2 KALABAK URLA İZMİR (Eski Adres Balık Restoran Karşısı)	2681095	3835143	28	9
+Özel Hayaller Vagonu Gündüz Bakım Evi	459. Sk. No:33, Buca	2714768	3839625	10	4
+Natural Foot El ve Ayak Bakim Merkezi	Menderes Caddesi No 193 Kat2 D3 Efeler Mah Şirinyer, Buca	2715489	3839153		9
+Motorcu İbrahim Motorsiklet Bakım Onarım Servisi	377. Sk, Aliağa	2696703	3879901	33	4
+Dort Mevsim Anne Kucağı Gündüz Bakımevi	Sanayi Altı Cd. 39/A, Efeler	2781524	3784187	10	9
+Minik Dahiler Kres ve Gunduz Bakim Evi	Dış kapı, 1137. Sk, Efeler	2782951	3783492	10	9
+Ozel Bahar Cicekleri Kres ve Gunduz Bakimevi	617 sokak, Zübeyde Hanım Cd. no:18, İncirliova	2772444	3784736	10	9
+EGE YEM & Güvercin ve Tavuk Bakım Ürünleri	Şht. Pyd. Er Mehmet Ali Tosun Bulvarı 120, Efeler	2786605	3783104	33	9
+X Drive Oto Bakım-Koruma Ürünleri	609. Sokak 24, Efeler	2785305	3783894		9
+Özel Hayat Şifa Yurdu Bakım Merkezi	Akşemsettin Sokak 19, Saruhanlı	2758232	3868099		9
+Balıkesir Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi	150. Sokak 2/1, Karesi	2785661	3964988		9
+5 Parmak Ozek Kres ve Gunduz Bakimevi	Atatürk Cd, Döşemealtı	3060156	3702837	10	9
+FTL Motors Araç Bakım Uygulama Merkezi	Nuri Paşa Cd. no30, Sarıyer	2905220	4112105		9
+Denizli Yasam Bakim Merkezi Asmalievler Subesi	6613. Sk. N2, Pamukkale	2910889	3775019	28	4
+Yazır Sağlık Evde Bakım ve Sağlık Merkezi	Sultan Cd D:31F, Selçuklu	3250861	3795832		9
+Dore Guzellik Lazer Epilasyon ve Cilt Bakimi	arifiye mah.ikieylül caddesi, Yalbı Sk. yılmazlar işmerkezi kat2, Tepebaşı	3051797	3977515		9
+Aksaray Neş'e Erberk Kreş ve Gündüz Bakımevi	Şht. Ramazan Eroğlu Sk. No:8, Aksaray	3401405	3840034	10	9
+Gönül Yılmaz Huzurevi ve Yaşlı Bakım Merkezi	391. Cd. No:13, Çankaya	3287238	3988351	28	4
+Monde Bayan Kuaför, Bakim ve Guzellik Salonu	Kozyatağı Bayar Caddesi Paker Sitesi D:No: 89/B Blok, Kadıköy	2909738	4097176	33	9
+Golcuk Belediyesi Makina Bakım Ikmal Amirligi	İhsaniye Adnan Menderes Caddesi, Gölcük	2984028	4070114		9
+Özel Birce Kreşi ve Gündüz Bakım Evi	ÖZEL BİRCE KREŞİ, Akçakoca	3114064	4108589		9
+Proevaunye Footbalance Ayak Analiz ve Bakim Merkezi	Tepe Yolu Sk. 56B, Ünye	3728091	4113855		9
+Özel Akıllı Çocuklar Kreş ve Gündüz Bakımevi	Boztepe Mahallesi Çamlıçeşme Sokak Dostaş Villaları C Villa No.15, Ortahisar	3972723	4099247	10	9
+Özel Ada Yaşam Huzurevi ve Yaşlı Bakım Merkezi	İskele, 2220. Sk. No:2, Urla	2679682	3835585	28	9
+Ozel Kucuk Mucizeler Cocuk Akademisi ve Gunduz Bakimevi	2539 Sokak No:7, Güzelbahçe	2686146	3832864	10	9
+Özel Sevgi 2 Huzurevi ve Yaşlı Bakım Merkezi	Aydınlıkevler Mah, 6782. Sk. No:40, Çiğli	2707887	3848936	6	9
+Yikici Saloon Protez Sac ve Erkek Bakim Merkezi	Ulus Meydanı No:57/A, Ödemiş	2797770	3823212	33	9
+Sarıyer Belediyesi Derbent Sümeyye Boyacı Gündüz Bakımevi	Güngör Sk. 17-5, Sarıyer	2903836	4112905	10	9
+Özel Yalova Huzur Evi ve Yaşlı Bakım Merkezi	Ali Şener Cd. No:37, Yalova	2925632	4064941	28	9
+Samsun Nar Taneleri Kres ve Gunduz Bakim Evi	654. Sk. No:34, Atakum	3628534	4131464	10	4
+Özel Ceren Çocuk Dünyası Kreş ve Gündüz Bakımevi	Can Sk. No:2, Elbistan	3719544	3819804	10	9
+Ozel Konyaalti Ingiliz Kultur Gunduz Bakimevi ve Cocuk Kulubu	626. Sk. no:4, Konyaaltı	3065201	3687797	10	4
+Shçek Genel Müdürlüğü Özel Kuşadası Pamuk Bakım Merkezi	426. Sk. No:2, Kuşadası	2727572	3786515		4
+Medipodo Ayak Bakım Merkezi Bağlıca - Podolog Serdar Ceylan	Mert Cd. Mermer Plaza No 4/2 Kat 1, Etimesgut	3264827	3989697		9
+S Clinic Ankara - Saç Çoğaltma, Saç Bakım ve Estetik Merkezi	2155. Cadde 4, Çankaya	3278046	3991230		9
+Şanlıurfa Özel Atom Karıncalar Kreş ve Gündüz Bakım Evi	Karşıyaka mahallesi dede Osman avni caddesi, Hilal Sitesi 2C, Haliliye	3883546	3716802	10	9
+Erdemli Belediyesi Şehit Musa Özalkan Kreş ve Gündüz Bakım Evi	Çiftçiler Caddesi 26A, Erdemli	3431742	3660896	10	9
+Erdemli Belediyesi Şehit Musa Özalkan Kreş ve Gündüz Bakım Evi	Çiftçiler Caddesi 26A, Erdemli	3431293	3661428	10	9
+Estedermal 2. Sube - Lazer Epilasyon Cilt Bakimi Zayiflama Merkezi	İnönü Blv. Özkahya Apt Kat 1 Kat 1 Daire 3, Sivas	3701034	3974476	33	9
+Erzurum Altın Küre Eğitim Kurumları Kreş ve Gündüz Bakım Evi	Halit Paşa Caddesi 18, Palandöken	4127939	3989043	10	9
+Mehmet Ergon Kres, Gündüz Bakim Evi ve Çocuk Kulübü Etüt Merkezi	Özel Mehmet Ergon Kreş, Gün Bak Evi Ve Etüt Çocuk Kulübü 78/7 Sok No, Seferihisar	2684320	3819382	10	9
+Aslı Zan Güzellik Merkezi - Soprano Lazer Epilasyon - Hydrafacial Cilt Bakımı	Nazer INN İş Merkezi, Şht. Ergün Köncü Sk. No:45/D, İzmit	2996921	4077097	33	9
+Başarı Gündüz Bakımevi	Kaktüs Sokak 9, Bahçelievler	2885835	4100283	10	9
+Mio Güzellik&Bakım	Kartaltepe Mah. İncirli Caddesi, Kıbrıs Sk. No:9 D:4, Bakırköy	2887274	4098427	33	9
+Nezih Yaşlı Bakımevi	Gürbüztürk Sokak 50, Kadıköy	2902253	4098436	28	9
+Mert Oto Bakım	10. Site Sk. No:55, Uşak	2939231	3867187	27	9
+Titiz Kişisel Bakım	Ihlamur Cd. No:11 D:1, Şile	2961212	4117641	33	9
+Beylerbeyi bakım merkezi	Vadi mahallesi bahçeci hoca bulvarı sarkent apt.altı 21/C, Onikişubat	3687339	3758289	33	9
+Nadire İlkin Bakım Merkezi	6510 sokak, Akdeniz	3463264	3684858	5	9
+Motoklinik tamir&bakım servisi	Yeni Havaalanı Caddesi 6, Çiğli	2694436	3849018	33	9
+Akın Oto - Bakım & Servis	Ozan Abay Caddesi 44, Bayraklı	2717193	3845272		9
+Ozel Doga Bakim Merkezi	Gündoğdu Sokak No:26, Bornova	2724034	3851950	6	9
+Afacan Mucitler Gündüz Bakımevi	Alinda Rezidans Altı, Adnan Menderes Mahallesi, Çevre Blv. NO:51-A, Efeler	2785216	3783179	10	9
+Özel Sadıkoğlu Bakım Merkezi	20063. Sokak 7, Karesi	2784824	3966547	28	9
+Özel Huzur Bakım Merkezi	Bucak Sk. No:9, Nilüfer	2898977	4020657		9
+Duru Hasta Bakım Merkezi	Arnavutköy	2861996	4114973		3
+Özel Nur Bakım Merkezi	Dereağzı Mh. Korukent Cd, İnanç Sokak No:13, Beylikdüzü	2861359	4098029	10	9
+Podoworld Ayak Bakım Merkezi	Sahra Apt, Cumhuriyet Cd. No:8, Üsküdar	2902550	4102737		9
+Elisa World Güzellik ve Bakım	Bayraktar Pasajı, Selmani Pak Cd. No:19, Üsküdar	2901709	4102544	33	9
+Özlem Delen Bakım Merkezi	Zeytinoğlu Cd, Beşiktaş	2902742	4108344	33	9
+Emekli Sandigi Dinlenme Ve Bakimevi	Nisbetiye Caddesi 117, Beşiktaş	2903768	4108320		9
+Piyano Kids Gündüz Bakımevi	Alacaatlı Mahallesi Küme Evler 35, Çankaya	3267317	3984713	10	9
+Altın Kalpler Gündüz Bakımevi	No:2, 1749. Sk. ŞEREFLI APT, Etimesgut	3264576	3994201	10	9
+Ozel Aksaray Bakım Merkezi	Topakkaya Kasabası, Aksaray	3397218	3842464	6	9
+Özel Güven Bakım Merkezi	Niğde, Altunhisar	3436293	3800189		9
+Ankara Ayak Bakım Merkezi	ARMA KULE PLAZA, Ufuk Ünv. Cd No:11 B Blok Kat:15 No:53, Çankaya	3280965	3990806		9
+Doğalife Kişisel Bakım ve Güzellik	Şehit Fethi Caddesi 23, Pendik	2923325	4088388	33	9
+Gloria Guzellik ve Bakim Salonu	Karanfil Sk. No:12, Maltepe	2913363	4092205	33	9
+Taşkın Bakım ve Yaşam Merkezi	Namık Kemal Caddesi 66, Maltepe	2915482	4098897	6	9
+Tebessüm Kreş ve Gündüz Bakımevi	A101 ve ŞOK Maket Karşısı, Beyazgül Sokak No: 2, Serdivan	3035917	4073929	10	9
+Hacettepeliler Kresi ve Gunduz Bakimevi	Osmanlı Sk. NO:4, Bolu	3158540	4074564	10	9
+Ugurcuklar Kres ve Gunduz Bakimevi	Stad 4. Sk. No:7, Çorum	3496303	4055546	10	9
+Bereket Oto Lastik Ve Bakim	1090. Sk. No:2 D:4, Yenimahalle	3279554	3999074	28	3
+Kışgülü Engelli Bakım Merkezleri	Kastamonu Caddesi 6, Araç	3334467	4125227		9
+Zirve Kres ve Gunduz Bakimevi	Ekinci Mahallesi, İnönü Blv, Antakya	3614622	3623198	10	9
+Demir Clinic Güzellik & Bakım	İstiklal Cd. No:105 K:1, İlkadım	3633608	4128403	33	9
+Şenarslan Yaşlı Bakım Merkezi	Drama Caddesi 8, İlkadım	3628448	4129683	6	9
+Aslan oto bakım onarım	60068. Cd. No:17, Şehitkamil	3744094	3707965	27	3
+Sevgi Kres ve Gunduz Bakimevi	Mimar Sinan Cd. Ötüken Villaları No:30 D:D, Palandöken	4124608	3987857	10	9
+Dejavue Kisisel Bakim Ve Yasam Merkezi	Troya Cd. No:69 No: 2, 17100, Çanakkale	2641280	4013757	33	9
+Özel Ay Kreş ve Gündüz Bakımevi	Papatya Sokak 21/1, Çanakkale	2641605	4014690		9
+Özel Huzurlu Yaşam Bakım Merkezi	2115. Sk, Muratpaşa	3079422	3685696	28	3
+Ozel Deha Kres ve Gunduz Bakimevi	Hastane Cd. Yılmaz Apt No :10/ 1, Alanya	3202410	3654729	10	9
+İnci Yaşam Engelli Bakım Merkezi	37546 SK, Mezitli	3449284	3677456		3
+Sevcanlar Kreş ve Gündüz Bakım Evi	özel sevcanlar kreş ve gündüz bakımevi, 22106. Sk. No:20, Yenişehir	3456208	3677285	10	9
+K Sac Bakım Ve Guzellik Merkezi	52070. Sokak 10, Mezitli	3452353	3674825	33	9
+Kaplanlar Oto Tamir Bakım Servisi	Kemalpaşa Mahallesi 2545 Sokak Kemalpaşa Sanayi Sitesi C Blok No:3/I, Tarsus	3492110	3693617	27	9
+Vefa Huzurevi & Yaşlı Bakım Merkezi	Torbalı	2735019	3817152		3
+Emir Oto Tamir Bakım Servisi	1256. Sk. No:4 D:c, Aliağa	2696667	3874738	27	3
+İzmir Bakım Onarım ve İstihkam Komutanlığı	Bayraklı	2715044	3846778		3
+Balikesir Ordu Donatım Bakım Okulu	Altıeylül	2790289	3960690		3
+Küçük İmzalar Çocuk Gündüz Bakımevi	Uruz Bey Caddesi 31, Karesi	2790100	3966422	10	9
+Selma Yıldız El Ayak Bakımı	Leventler Sk. No:8 işyeri no:1, Bakırköy	2886806	4098799		9
+Havsa Otoyol Bakim Isletme sefligi	Havsa	2684814	4161423		3
+Sibel Balcı Kuaför Güzellik Bakım	caddesi No 21, Kağıthane	2896844	4109263	33	9
+Medico plus ayak bakımı merkezi	19 mayıs mah halakargazi caddesi, Küçük Bahçe Sk. yıldız han No:1 kat, Şişli	2898717	4105704	33	9
+Aileden Biri Evde Bakım Merkezi	Yıldız Posta Cd. 2.Blok, Akın Sitesi No:8 D:24, İstanbul	2900448	4106634	6	9
+Akdkids Kütahya Kreş ve Gündüz Bakımevi	Sırma Sk. No:4, 43100, Kütahya	3001687	3939899	10	9
+Biyolog Serap Çifçi Güzellik ve Bakım	Yeşil Yol Cd. Şeref Apt K: 1 Da: 2, Afyonkarahisar	3054399	3875774	33	9
+Emin Oto Tamir ve Bakim Servisi	Vefa Cad, Seyhan	3527553	3699714	27	9
+Ezgi Atalan Vip Guzellik ve Bakim	Arma Kule, Ufuk Ünv. Cd No: 11B D:19, Çankaya	3280973	3990821	33	9
+Mavi İnci Kreş ve Gündüz Bakımevi	1588 Kültür Birlik Sitesi umut çarşısı içi D:22/1, Yenimahalle	3274683	3996144	10	9
+İnci Tanesi Kreş ve Gündüz Bakımevi	Dr. Sadık Ahmet Blv. no:6, Kırşehir	3416107	3913505	10	9
+Ozel Pinar Yasli Bakim Evi	Menekşe Sk. No:4, Kocasinan	3548160	3872969	28	9
+Kuaför Aliosman Güzellik & Bakım Salonu	Çay Sokak 7B, Kocasinan	3552241	3873227	33	9
+Elay el ayak bakım merkezi	Güneş Sk. No:8, Orhangazi	2931080	4050213	33	9
+Doktor Elit Yaşlı Bakım Merkezi	Atalar Mahallesi Zeytinlik Caddesi Manolya Sokak No:1, Kartal	2916882	4090497		9
+RabİA Teke KİŞİSel Bakim Merkezİ	Kızılay Blv. no:74 H, Kartal	2918469	4089545	33	9
+Yüksel Güzellik ve Kişisel Bakım Salonu	Atatürk Cd. İş Merkezi No:11/2, Gebze	2943196	4079858	33	9
+Ozel Kumlu Kres ve Gunduz Bakimevi	Gaye Sk. No:9, Körfez	2979745	4075055	10	9
+Özel Şehzade Kreş ve Gündüz Bakımevi	İhlas Sk. No:9, Bolu	3160892	4074952	10	9
+Pafuli Kreş Ve Gündüz Bakım Evi	Sefa Sk. No:17, Adapazarı	3038772	4078045	10	9
+Yagmur Oto Tamir Bakim Servisi	Kavak	3602034	4106954	33	3
+Ugurbocegi Kres ve Gunduz Bakim Evi	Yunus Emre Sk. No:29 D:1, İlkadım	3634473	4128001	10	9
+Pozitif Cocuk Kres ve Gunduz Bakimevi	21019. Sk. No:5, Dulkadiroğlu	3692879	3757109	10	3
+Sivas Çilek Kreş ve Gündüz Bakımevi	Yamaçlı Sk. anatolia life sitesi altı 6/1 B, Sivas	3705070	3972680	10	9
+Su Cilt Bakımı ve Güzellik Salonu	119. Sk. 41 A, Haliliye	3879225	3716195	33	3
+Edirne Özel Özen Kreş ve Gündüz Bakımevi	Şükrüpaşa Mahallesi Abdi İpekçi Caddesi Sadık Ergel Apartmanı Numara, Edirne	2659039	4167388	10	9
+Edirne Özel Özen Kreş ve Gündüz Bakımevi	Abdi İpekçi Caddesi 16, Edirne	2659552	4166855	10	9
+Münür Özkul Kreş Ve Gündüz Bakım Evi	Soğuk, Muratpaşa	3067910	3690268	10	9
+4 Mevsim Kreş ve Gündüz Bakım Evi	74. Sk. No:8, 33960, Silifke	3393319	3638890	10	3
+Özel Nuriye Çakır Kreş ve Gündüz Bakımevi	Akıncılar Cd. No:47, Silifke	3394854	3638679	10	9
+Gun Pirltisi Gunduz Bakimevi ve Cocuk Kulubu	Hasan Ali Yücel Cd. No:3/1, Manavgat	3142982	3678581	10	9
+Özel Gökkuşağı Kreş ve Gündüz Bakım Evi	Şehitler Tepesi Mahallesi Tunç Petrol Arkası, Tarsus	3486079	3693900	10	9
+Özel Gökkuşağı Kreş ve Gündüz Bakım Evi	Şehitler Tepesi Mahallesi Tunç Petrol Arkası, Tarsus	3486715	3693574	10	9
+Özel İzmir Yaşlı Bakım ve Dinlenme Evi	No:8, 101. Sk. Profesörler Sitesi, Bornova	2724139	3846646	28	9
+Turnalar Oto Bakım & Egzoz Muayene İstasyonu	Mimar Sinan Cd, Çorlu	2778524	4115968	27	9
+Semra Kozan El ve Ayak Bakım Salonu	Bakırköy	2887695	4097955	33	3
+Ülkü 55 Oto Tamir ve Bakım Servisi	funda sokak no 12/A, Arnavutköy	2874103	4118637	33	9
+4K Bilgisayar Laptop Tamir ve Bakım Servisi	108. Cd. No:22, Isparta	3054134	3777852		3
+Özel Asrın Kreş ve Gündüz Bakım Evi	Karalar Sk. No : 50, Ereğli	3404745	3750497	10	9
+Dursun Can Erkek Kişisel Bakım Merkezi	Osman Tiryaki Caddesi 4/c, Kırıkkale	3350613	3984047	33	9
+Ada Otomatik Şanzıman Tamir Bakım Servisi	8033. Sk. No:11, Erenler	3038811	4073877	27	3
+BERİŞAH TURBO TAMİR AYAR BAKIM SERVİSİ	Modern Sanayi Sitesi Yeşiltepe Mahallesi 8018 Sokak No : 12 ADAPAZARI, Erenler	3038724	4073988		9
+Şirinler Anaokulu Kreş ve Gündüz Bakım Evi	Diyar Sk. No:24, Keçiören	3286269	3998191	10	9
+Kocaeli Bakım Rehabilitasyon ve Aile Danışma Merkezi	17 Ağustos Blv. no 130/ a, İzmit	2994917	4080017		9
+Neseli Yuzler Kres ve Gunduz Bakim Evi	Göktürk Apt, Reşat Nuri Güntekin Sk. No:4 D:2, İlkadım	3634241	4127941	10	9
+Binbir Çocuk Kreş ve Gündüz Bakım Evi	Mehtap Cd. No:46, İlkadım	3631523	4131728	10	9
+Özel Çocuk Dünyası Kreş ve Gündüz Bakımevi	Gökçehan Sitesi, 93001.Sokak No:1 H Blok, Onikişubat	3685326	3759288	10	9
+Gül Seren Özel Kreş ve Gündüz Bakımevi	Türk Telekom Karşısı Ramazanoğlu Apt. Altı, Artuklu	4071149	3733155		9
+Ordu Valiliği Özel Ordu Bakım Merkezi	Cumhuriyet Sokak 1, Bulancak	3796361	4097744	28	9
+Artvin Devlet Hastanesi Palyatif Bakim Servisi	Çarşı Mah, Artvin	4181870	4118214		9
+Çevik İş Ticaret - Tamir, Bakım ve Yedek Parça	Sanayi Sitesi Caddesi 4, Uzunköprü	2668876	4124403		9
+Özel Sevgican Huzur Evi Ve Yaşlı Bakım Merkezi	5108. Sk. No:5, Karabağlar	2712754	3836411	28	3
+MEN Bay & Bayan Kuaför, Epilasyon ve Bakım Merkezi	130/2. Sokak 11, Buca	2716609	3838880	33	9
+Biga Belediyesi Hamdi Gençoğlu Kreş ve Gündüz Bakımevi	Hamdibey Sokak 18, Biga	2723399	4023307	10	9
+Minik Dünyam Kreş ve Gündüz Bakım Evi Salihli	Park Cd. No: 24, Salihli	2813065	3848233	10	9
+Duygu Kerman Güzellik Ve El Ayak Bakım Merkezi	Paşakonak Mah, Bandırma	2795476	4034151		9
+6. Bölge Yol Bakım ve Onarım Müdürlüğü Yardımcılığı	Tepe Sk. No:2, Esenyurt	2862105	4103490		9
+Robot Süpürge Tamir ve Bakım Servisi Robot İstasyonu	Halit Ziya Türkkan Sk. No:3, Şişli	2897257	4106418		9
+Durusu Mini Akademi Kreş ve Gündüz Bakım Evi	Feridun Şavlı Sk. No:2, Burdur	3027311	3771593	10	9
+Selçuk Üniversitesi Tıp Fakültesi Kardiyoloji Yoğun Bakım	Selçuklu	3251266	3802049	5	3
+İlk Minik Eller Kreş ve Gündüz Bakım Evi	Bağlar Cd. No:54, Şereflikoçhisar	3353019	3893859	10	9
+Eski Dostlar Huzur Evi ve Yaşlı Bakım Merkezi	Bahçelievler Mahallesi, Ata 2 Sitesi Erguvan Caddesi No:6971, Üsküdar	2908008	4104556	28	9
+Onur Oto Renault Dacia Özel Bakım Servisi	Vali Zekai Gümüşdiş Blv. No:31 D:H, Tokat	3654380	4033517	33	9
+Ozel Yeni Rekor Kres ve Gunduz Bakim Evi	21019. Sokak 5, Dulkadiroğlu	3692899	3757102	10	9
+Ozel Denizli Bap Ilke Cocuk Kulubu ve Gunduz Bakimevi	10077 Sk. No:3, Merkezefendi	2903258	3778618	10	3
+Ozel Mutlu Dunyam 2 Kres ve Gunduz Bakim Evi	1934. Sk. Giriş Kat 9, Esenyurt	2866075	4101639	10	9
+Çerkezköy İlkfrekans İşitme Cihazları Satış-Tamir-Bakım Merkezi	Atatürk Cd. HÜSEYİN GÖKÇE APT NO:109 KAT:1 DA:2, Çerkezköy	2799766	4129420	6	9
+Pedicare Ayak Sağlığı Medikal El Ayak Bakım Ünitesi	Sedef Caddesi 3, Ataşehir	2912258	4099275	33	9
+Aslanhanlar Kumlama & Boya ve Dorse Karoser Römork İmalat Tamir Bakım	Cumhuriyet Mahallesi Garaj Caddesi, Sanayi Sitesi No:2, Sultanhanı	3356602	3825310		9
+Özel İlk Eğitim Kreş ve Gündüz Bakım Evi, Bursa Yıldırım	Emlak Sk. No:12, Yıldırım	2910621	4018166	10	9
+Han Garaj Oto Mekanik Tamir Bakım Servisi İstanbul Sancaktepe	Eyüp Sultan Mahallesi Yadigar Sokak Otomer Galericiler Sitesi B Blok, Sancaktepe	2921088	4098172		9
+Pembe Bakim	Zeytinoğlu Cd. No:45/B, Beşiktaş	2902694	4108310	33	9
+Bakım Yurdu	Yeşil Yuva Mah Bakım Yurdu Caddesi	3531312	3698745	4	9
+Oto Bakımhane	Atatürk Blv. No: 115/A, Karabük	3264051	4121006	27	9
+Merkom Servis Bakım	Serdar Ömerpaşa Cd. No:83, Beyoğlu	2897698	4103887	27	9
+Ayklas Bakım Merkezi	1001 KİLİSE SOKAK, Karaman	3318653	3732104	28	9
+Kreş Marka Bakımevi	Göreme Caddesi 8, Çankaya	3285964	3989901		9
+Bozdemir Bakım Merkezi	sultan mehmet sok no 52, Yahşihan	3340044	3993866		9
+ShowMaster Güzellik ve Bakım	Atalar Sk. No:10, İnegöl	2950872	4008183	33	9
+Artemis kişisel bakım	Güvercin apt, Buğracan sk No:6, Maltepe	2912211	4093568	33	9
+Luna Kreş ve Gündüz Bakımevi	Kartal Sk. No:12, Çanakkale	2640506	4010829	10	9
+Ozel Hayatagaci Bakim Merkezi	HAYAT AĞACI YAŞLI BAKIM MERKEZİ, Arapsuyu Caddesi 12/1, Konyaaltı	3065261	3687615	28	9
+byTEKİN ERKEK BAKIM MERKEZİ	Atatürk Caddesi 3. Sokak No:1/C, Dalaman	2880376	3676641	33	9
+Lotus Kişisel Bakım Merkezi	Ahmet Taner Kışlalı Caddesi 42, Milas	2777969	3730733	33	9
+Naturaliz Saç Bakım Merkezi	Eski Kuyumcular, Çavuş Sk. No:13/1, 10010 Balıkesir Merkez, Karesi	2788322	3964704	33	9
+Mostar Oto Bakım Hizmetleri	Soğukkuyu Caddesi 14, Osmangazi	2901063	4021545		9
+Sisli Ayak Bakim Merkezi	Halaskargazi Cd. No:199, Şişli	2898697	4105941		9
+Charm Nails Güzellik ve Bakım	Alibeyköy caddesi, Yıldıztabya Alibeyköy Cd No: 15 B, Eyüpsultan	2893527	4106588	33	9
+Tatli Hayat Bakim Merkezi	78061. Sk. No:3, Çukurova	3530382	3703618		3
+TSK Rehabilitasyon ve Bakım Merkezi	1655. Sokak 28, Çankaya	3275937	3988349	24	9
+Cocuk Duragi Gunduz Bakimevi	Öğretmen Sk. no:13, Kozan	3581858	3745444	10	9
+Ozel Cinar Bakim Merkezi	Kayışdağı Cad./menekşecik Sok. No:4, Ataşehir	2915730	4098147		9
+Can Otomotiv Bakım Servisi	Derince Eskiyol	2984058	4075812		9
+Özel Atakum Bakım Merkezi	Atatepe Mahallesi, 3504. Sokak, No:2 Atakum, İlkadım	3632647	4130826	6	9
+S.Mahmut Özpınar Bakım Merkezi	Akbağ Küme Evler 237, Artuklu	4062097	3736629	6	9
+Veysel Sac Bakım Merkezi	Lise Cad Çamlıca, Yenişehir	4023008	3791897	33	9
+Dilek Altuntaş güzellik ve bakım	Nazar Apartmanı, Çiftlik Cd. No:A/6, Akçaabat	3961316	4101077	33	9
+Ay Yıldız Oto Bakım Servisi	5002. Sk. No: 82, Kepez	3064178	3691817	27	3
+Atlantis Kreş Gündüz Bakım Evi	Villa Hakan, 448. Sk. No:39, Konyaaltı	3062992	3687116	10	9
+Gaziemir Gokkusagi Kres ve Gündüz Bakimevi	64/1. Sk. NO: 26 3-A, Gaziemir	2713540	3831762	10	3
+Green Life bahçe bakım ve peyzaj	Dirmil mah. Erol cümert cad. No 68, Bodrum	2731491	3710246	33	9
+Podoturk El ve Ayak Bakim Merkezi	Rıfat Arın Sk. No:14, Kuşadası	2726283	3785960	33	9
+Ayzer Forklift Akü Bakım ve Yenileme	8780/7. Sk. No:1, Çiğli	2704552	3849784	33	3
+Albay oto tamir bakım servisi	Beykent Sk, Selçuklu	3250225	3790986	27	9
+Özel Harika Çocuklar Gündüz Bakımevi	1849/1. Sk. No:17, Karşıyaka	2711774	3846537	10	3
+Mini Seçkinler Kreş ve Gündüz Bakımevi	2433. Sk. No:40, Efeler	2780214	3784885	10	3
+Özel Renault Tamir Bakim Servisi	Atatürk Cd, Simav	2899692	3908448	27	9
+Şanlı Erkek Kişisel Bakım Merkezi	Hal Caddesi 7A, Bandırma	2797289	4035279	33	9
+Iris Guzellik ve Kisisel Bakim Salonu	Ahmet Taner Kışlalı Bulvarı No:25, Nilüfer	2891449	4022366	33	9
+Özel Masal Bahçem Gündüz Bakımevi	Köseilyas, Üniversite Cd. No:19, 59000 Tekirdağ Merkez, Süleymanpaşa	2757672	4099917	10	9
+Ozel Husnu Ayik Bakim Merkezi	Hasan Tahsin Caddesi 147, Beylikdüzü	2860352	4097073		9
+Silivri Özgün Yaşlı Bakım Merkezi	Çelebi Sk. No:5, Silivri	2825623	4107854	28	9

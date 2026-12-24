@@ -1,0 +1,401 @@
+#3_200_10 3_202_9 3_206_7 3_203_6 3_202_8 3_199_12 3_200_12 3_202_6 3_203_5 3_201_10 3_204_4 3_202_7 3_201_9 3_207_3 3_207_2 3_202_5 3_204_12 3_220_3 3_232_11 3_203_4 3_204_5 3_205_4 3_204_11 3_201_8 3_201_7 3_201_11 3_200_11 3_201_12 3_202_10 3_203_7 3_204_6 3_203_9 3_206_10 3_206_2 3_206_4 3_226_6 3_208_2 3_206_3 3_205_3 3_204_7 3_205_5 3_205_7 3_206_6 3_207_4 3_206_8 3_206_9 3_220_2 3_222_2 3_223_2 3_223_4 3_225_4 3_224_5 3_219_3 3_227_8 3_231_10 3_228_8 3_232_10 3_229_9 3_228_9 3_236_10 3_230_10 3_230_9 3_232_12 3_235_8 3_237_8 3_236_8 3_236_9 3_236_11 3_233_12
+Keeper's Ground	Ground Floor, tHe Spring Shopping Mall, Persiaran Spring, Kuching	11035878	153590	1	9
+Hock Kee Kopitiam	108, Jalan Sutera Tanjung 8/3, Skudai	10366966	151562	2	9
+Hock Kee Kopitiam	15, Jalan Molek 1/9, Johor Bahru	10379105	153025	2	9
+Thong Kee Cafe	35 Jalan 21/1, Petaling Jaya	10162274	310841	2	9
+Ming Kee Porridge	No. 13, Jalan Puteri 2/3, Puchong	10161575	302229	1	9
+Old Chang Kee	65 Airport Boulevard, Terminal 3, Singapore	10398692	135606	3	9
+Sing Kee Kitchen	61A, Jalan Desa Bakti, Kuala Lumpur	10168298	310350	1	9
+Restaurant Sin Kee	194, Jalan Tun Sambanthan, Bandar Kuala Lumpur	10168591	313113	1	9
+Lim Kee Cafe	1st Floor, 66-68, Jalan Sultan, Bandar Kuala Lumpur	10169859	314381	2	9
+Restoran Han Kee	46, Jalan Sultan, Bandar Kuala Lumpur	10169859	314313	1	9
+Pau Kee Restaurant	10 Jalan Utara, Bandar Kuala Lumpur	10171555	314540	1	9
+Restoran Peng Kee	17, Lorong Tampoi 8, Bukit Mertajam	10047379	534911	1	9
+Lok Kee Kopitiam	19 Jalan Chow Thye, George Town	10032138	542537	1	9
+Sun Yoon Kee	37 Lebuh Cintra, George Town	10033385	541838	1	9
+Restoran Yung Kee	16-17, Jalan Maharajalela, Taiping	10074440	485027	1	9
+Yau Kee Restaurant	55 & 57, Jln Idris, Kampar	10115236	431163	1	9
+Tuck Kee Restaurant Sdn. Bhd.	1-3, Jalan King, Jalan Pasir Pinji, Ipoh	10108684	458233	1	9
+Wee Nam Kee	101 Thomson Rd,  01-08 United Square, Singapore	10384392	131708	1	9
+Boon Tong Kee	425 River Valley Rd, Singapore	10382942	129521	1	9
+Boon Tong Kee	233 Ang Mo Kio Ave 3,  01-1194, Singapore	10383713	136747	1	9
+Boon Tong Kee	34 Whampoa W,  01-93, Singapore	10386221	131979	1	9
+Chung Fatt Kee	13, Jalan Pantai, Kota Kinabalu	11607706	598505	33	9
+Ipoh Tuck Kee 怡保德記	61 Jalan Yau Tet Shin, Ipoh	10108441	459376	1	9
+Yee Kee Porridge Restaurant	43, Jalan Temenggung 9/9, Cheras	10178806	305140	1	9
+Ipoh Tuck Kee Restaurant	84-G, Jalan SS 21/39, Petaling Jaya	10162151	313425	1	9
+Seng Kee Chicken Rice	No. 8, Jalan Solaris 3, Batu	10165956	317492	1	9
+Yap Hup Kee Palace	39, Jalan Kuchai Maju 7, Kuala Lumpur	10168625	308931	1	9
+Yee Kee Beef Noodles	44, Jalan Dato Lee Fong Yee, Seremban	10193815	272487	1	9
+Kamm Kee Vegetarian Restaurant	1172, Jalan Rasah, Seremban	10194057	270723	1	9
+Restoran Hau Kee Seafood	18 Jalan Kaskas 2, Kuala Lumpur	10174137	309990	1	9
+New Leng Kee Seafood	21, Jalan Manis 7, Kuala Lumpur	10174266	308822	1	9
+New Fook Kee Restaurant	No. 4, Jalan 17/42, Kuala Lumpur	10174725	310611	1	9
+Soong Kee Beef Noodles	86, Jalan Tun H S Lee, Bandar Kuala Lumpur	10169676	314730	1	9
+Sun Ming Kee Restaurant	137, Jalan Sarjana, Cheras (Kuala Lumpur)	10173741	308230	1	9
+Lim Kee Noodles House	210, Jalan Youth, Pandan Indah	10176358	313726	1	9
+Ng Kee Cake Shop	61, Lebuh Cintra, George Town	10033337	541738	33	9
+Man Kee HK Beef	14, Jln Telawi 4, Kuala Lumpur	10167162	313148	1	9
+Kedai Kopi Fatt Kee	7 Jalan Tun Sambanthan, Ipoh	10107648	459795	2	9
+Restoran Sun Fei Kee	17, Hala Datuk 5, Ipoh	10107823	458921		9
+Ming Kee Cantonese Menjalara	23, Jalan 3/62a, Batu	10162927	319510	1	9
+文記冰室 Man Kee Cafe	5 Jalan Metro Perdana 7, Batu	10164338	321737	2	9
+Keedsflix Campus Wangsa Maju	KLSC II, 35, Jalan Wangsa Delima 5, Setapak	10174557	319901	10	9
+Keng Eng Kee Seafood	124 Bukit Merah Lane 1,  01-136, Singapore	10380378	128574	1	9
+Toyota Leng Kee Showroom	33 Leng Kee Rd, Singapore	10381034	129054	33	9
+Sin Heng Kee Porridge	685 Hougang St. 61,  01-150, Singapore	10388595	137504	1	9
+Teochew Restaurant Huat Kee	02-01 RELC Building, 30 Orange Grove Rd, Singapore	10382598	131296	1	9
+Teck Kee Chicken Rice	The Rail Mall, 450 Upper Bukit Timah Rd, Singapore	10376753	135970	1	9
+Weng Kiang Kee Porridge	335 Smith St,  02-082, Singapore	10384368	128241	1	9
+Chiew Kee Noodle House	30 Upper Cross St, Singapore	10384511	128413	1	9
+Chew Kee Eating House	8 Upper Cross St, Singapore	10384563	128372	1	9
+Han Kee Fish Soup	7 Maxwell Rd,  02-129, Singapore	10384666	127917	1	9
+Ipoh Tuck Kee 怡保德记炒粉	Multi Storey Car Park, 31 Kelantan Ln, Singapore	10385683	130630	1	9
+Sin Hin Chuan Kee	798 N Bridge Rd, Singapore	10386031	130379	33	9
+Liang Kee Teochew Restaurant	556 MacPherson Rd, Singapore	10388506	133251	1	9
+Nasi Ayam Kee Chup	24A, Jalan Dato Dalam, Johor Bahru	10376081	146122	1	9
+You Kee XO Singapore	43 Joo Chiat Pl, Singapore	10390079	131350	1	9
+Sin Hoy Kee Restaurant & Pub	497, Jalan PJU 1/1, Petaling Jaya	10159860	311705	1	9
+Heng Kee Bak Kut Teh	16, Jalan 1/10, Petaling Jaya	10164691	308556	1	9
+Restaurant Sin Chua Kee 新蔡记海鲜饭店	47 Jalan Kuchai 1, Petaling	10167907	309097	1	9
+Kee Kee Bentong Chicken Rice	No. 33, Jalan SS 4D/2, SS 4, Petaling Jaya	10159975	311330	1	9
+Heun Kee Claypot Chicken Rice	20, Jalan Cerdik, Cheras (Kuala Lumpur)	10173886	308094	1	9
+Restoran Meng Kee Grill Fish	39, Jln Alor, Bandar Kuala Lumpur	10170865	314555	1	9
+Fatt Kee Roast Duck and Chicken	42, Jalan Landak, Off, Jln Pudu, Bandar Kuala Lumpur	10171310	313703	1	9
+Loke Thye Kee Heritage Hotel	326, Jln Penang, George Town	10033029	541710	4	9
+福记海鲜楼 Restoran Pangkor Fock Kee	Sg. Pinang Kecil, Lumut	10057450	422740	1	9
+Loong Kee Ipoh Dried Meat	39 & 41, Jalan Yau Tet Shin, Ipoh	10108381	459407		9
+Choong Kee Pokok Besar Restaurant	1213, Jalan King, Ipoh	10108572	458224	1	9
+Sum Kee Food (Telok Blangah)	2 Telok Blangah Street 31, Singapore	10380636	127251	1	9
+Boon Tong Kee Kway Chap	70 Zion Rd,  24, Singapore	10383132	129242	1	9
+Nam Kee Chicken Rice Restaurant	201 Upper Thomson Rd, Singapore	10383525	135194	1	9
+Chuan Kee Boneless Braised Duck	20 Ghim Moh Rd,  01-04, Singapore	10378786	131127	1	9
+Beng Thin Hoon Kee Restaurant	65 Chulia St,  05-02 OCBC Centre, Singapore	10384904	128501	1	9
+Old Chang Kee Coffee House	19/21/23 Mackenzie Rd,  01-01, Singapore	10384971	130459	1	9
+Old Chang Kee Coffee House	1 Tampines Walk,  01-105 Our Tampines Hub, Singapore	10394122	135382	1	9
+Loy Kee Best Chicken Rice	342 Balestier Rd, Singapore	10385171	132409	1	9
+Song Kee Fishball Noodle Bishan	151 Bishan St.11, Block 151, Singapore	10385594	134514	1	9
+Golden Mile Thien Kee Steamboat	6001 Beach Rd, B1-20, Singapore	10386401	130208	1	9
+Finest Song Kee Fishball Noodles	532 Upper Serangoon Rd, Singapore	10387149	134592	1	9
+Restoran Yang Kee • OUG • 营记大埔面家 • 牛肉面	52, Jalan Hujan Rahmat 2, Petaling	10167276	307274	1	9
+Moon Kee Fish Head and Seafood Noodles	48, Jln 19/3, Petaling Jaya	10162920	311984	1	9
+Soo Kee's Son Prawn and Beef Noodle	12, Jalan Utara, Off, Jln Imbi, Bandar Kuala Lumpur	10171568	314542	1	9
+Lower Delta Seafood Chuan Kee Seafood	1091A Lower Delta Rd, Singapore	10382305	128138	1	9
+Chye Kee Goldhill Roasted Chicken Rice	151 Thomson Rd,  01-151 Goldhill Shopping Centre, Singapore	10384391	131815	1	9
+Hock Kee Kopitiam 福气安康 Toppen Mall	33A Jalan Harmonium, Tebrau	10379886	155285	2	9
+Seng Kee Black Chicken Herbal Soup	475 Changi Rd, Singapore	10391309	131933	1	9
+Kee Hiong Bak Kut Teh at Setia Alam	1 Jalan Setia Prima D U13/D, Shah Alam	10144509	309580	1	9
+Keong Kee Seafood Restaurant (Selayang) 强记海鲜酒家 (士拉央)	6A, Jalan Bidara 2/4, Batu Caves	10164289	324171	1	9
+Tang Kay Kee Fish Head Bee Hoon	531A Upper Cross St,  01-70, Singapore	10384588	128513	1	9
+Chok Kee Porridge Cafe 粥記咖啡店 豬腸粥 皮蛋粥 艇仔粥	83 Lebuh Cintra, George Town	10033379	541852	2	9
+kees.sg	21 Carpenter St, Singapore	10384734	128855	1	9
+Heng Kee	Jalan C180/1, MY Selangor Cheras dataran c180 B-18-G/B-19-G, Dataran	10176547	303648	1	9
+Hung Kee	28-5 & 28-6, Jalan Loke Yew, Bandar Kuala Lumpur	10170741	313309	1	9
+Cheang Kee	36 Lebuh Leith, George Town	10033447	541903	1	9
+Hua Kee	32, Jalan SILC 1/14, Iskandar Puteri	10359478	145878	1	9
+Pets Keepers	131 Marsiling Rise, Singapore	10377885	143840	33	9
+Kim Kee Restaurant	Bagan, 115, Jalan Bagan 4, Sekinchan	10109827	350476	1	9
+Restoran Huat Kee	5, Lintang Gelugor, Kapar	10145199	304999	1	9
+Kee Hong Restaurant	Kapar	10137343	313846	1	4
+Hock Kee Kopitiam	GF-02, Ground Floor, Plaza Tuah 1895, 2, Jln Hang Tuah, Bandar Kuala Lumpur	10170719	314128	2	9
+Thong Kee Cafe	13, Jalan Juruaudit U1/37, Shah Alam	10155991	308118	2	9
+Ming Kee Porridge	25, Jalan Dataran Cheras 2	10176323	303418	1	9
+Ming Kee Porridge	No. 99, Jln Rimbunan Raya 1, Batu	10164899	321159	1	9
+Syarikat Hor Kee	22-G, Jalan SS 3/31, Petaling Jaya	10161152	309482	1	9
+Ho Kee Restaurant	1, Jalan Intan 15, Jenjarom	10149722	287040	1	9
+Old Chang Kee	313 Orchard Road,  B3-24, 313@Somerset, 313 Orchard Rd,  B3 - 24, Singapore	10383846	130090	3	9
+Old Chang Kee	460 Alexandra Rd,  02 - 36 Alexandra Retail Centre (ARC), Singapore	10380150	127341	1	9
+Old Chang Kee	450 Telok Blangah Street 31,  01-02 Telok Blangah Community Club, Singapore	10380794	127468	3	9
+Old Chang Kee	70 Jellicoe Rd,  01-06/07 V Hotel Lavender, Singapore	10386255	130799	1	9
+Old Chang Kee	60 Paya Lebar Rd,  01-47 Paya Lebar Square, Singapore	10389240	131850	3	9
+Old Chang Kee	1 Sengkang Sq,  01-27 Compass One, Singapore	10389516	139168	1	9
+Old Chang Kee	78 Airport Boulevard,  B2-247, Jewel, Singapore Changi Airport	10398922	136019	3	9
+Restoran Koon Kee	105, Jalan SS 21/37, Petaling Jaya	10162389	313417	1	9
+Sun Fatt Kee	2, Jalan 21/11b, Petaling Jaya	10162228	310991	1	9
+Phang Kee Restaurant	86, Jalan Radin Tengah, Petaling	10169070	306847	1	9
+Restoran Kee V	No. S-01 (GR, Plaza Indah, 1, Taman Sepakat Indah, Kajang	10178399	298353	1	9
+Restoran Yi Kee	223 Jalan Sarjana, Cheras (Kuala Lumpur)	10173397	308229	1	9
+Ho Weng Kee	Lot 10, Jln Bukit Bintang, Bandar Kuala Lumpur	10171191	314639	1	9
+Hong Kee Seafood	3, Jalan Pandan 3/6, Pandan Indah	10174201	313507	1	9
+Hing Kee Restaurant	60, China St, George Town	10033958	541795	1	9
+Kim Kee Noodles	6G, Jalan Cempaka SD 12/2, Petaling Jaya	10160611	319332	1	9
+Restoran Hoi Kee	Jalan Kelab NO 1, Batu	10165890	321229	1	9
+Xin Yuen Kee	22, Jalan Dato Muda Jaafar, Kuala Kubu Baru	10165907	356410	1	9
+Soo Kee Restaurant	369, Jln Ampang	10174689	315859	1	9
+Restoran Heng Kee	86, Jln Idris, Kampar	10115245	431247	1	9
+Hung Kee Kopitiam	17, Jalan Medan Ipoh 1	10111899	461886	1	9
+New Heong Kee	446 Batu 7½, Jalan Ulu Klang, Melawati	10176115	320100	1	9
+Nam Kee Pau	68 Orchard Road,  B2-25, Plaza Singapura, Singapore	10384505	130064	33	9
+Sin Hup Kee	17,19, 21, Jalan Leong Sin Nam, Ipoh	10108481	459716	1	9
+Boon Tong Kee	18 Cheong Chin Nam Rd, Singapore	10377515	134338	1	9
+Boon Tong Kee	1 Sengkang Sq, Unit 01- 34, Singapore	10389478	139178	1	9
+Kee Yong Auto	160 Sin Ming Dr,  03-09 Sin Ming AutoCity, Singapore	10383940	135970	33	9
+Hiong Kee Dumplings	531A Upper Cross St,  02-37, Singapore	10384580	128530	1	9
+Wah Kee Noodles	7 Maxwell Rd,  02-125, Singapore	10384666	127938	1	9
+Chun Tat Kee	10 N Bridge Rd, Singapore	10386337	130572	1	9
+Ho Seng Kee	36, Jalan Harimau Tarum, Johor Bahru	10376429	148097	1	9
+Restoran Wee Kee	2, Jalan Persiaran Damai 1, Perak	10241608	344033	1	9
+Sam Kee Kopitiam	8-1, Jalan Ibrahim, Muar	10256521	204240	1	9
+Yik Kee Cafe	279D, Jalan Dato Syed Abdul Kadir, Segamat	10282602	250444	2	9
+Hong Kee Restoran	6, Jalan Utama 2/6, Segamat	10282310	250953	1	9
+豪记麵食 How Kee	How Kee Noodles, Kota Bharu	10223464	612943	1	9
+Min Hong Kee	Lorong 14, Kuching	11035652	155513	2	9
+Teck Kee Restaurant	Penampang	11607731	592440	1	4
+Teck Kee Restaurant	Lot 41(DBKK No. 16-0) Ground Floor Block F, Inanam Business Centre, Kota Kinabalu	11612905	599358	1	9
+Restaurant Wong Kee	Lot 1, Kolombong, Kota Kinabalu	11612363	598907	1	9
+Goh Teow Kee Restaurant	Taman Sri Nibong, Bayan Lepas	10029850	533629	1	9
+Restoran Hoo Yee Kee	111-G, Block F, Tanming Boulevard, Jalan Meranti Jaya 3/1, Puchong	10160699	297942	1	9
+Restoran Sun Loong Kee	7652, Jln. Pekan Subang, Shah Alam	10153308	313966	1	9
+Meng Kee Char Siew	30, Jalan Pekedai U1/36, Shah Alam	10156034	308147	1	9
+Restoran Tinsum Chang Kee	14-16, Jalan USJ 14/1l, Subang Jaya	10158897	303857	1	9
+Restoran Fong Kee 豐記燒臘粥面飯店	27, Jalan PJS 8/18, Petaling Jaya	10161214	307716	1	9
+Ho Kee Seafood Steamboat	01-01, Jalan Kenari 18b, Puchong	10162240	304485	1	9
+Hock Kee Kopitiam 福气安康	7 Jalan Kerinchi, Kuala Lumpur	10166569	310972	1	9
+Restoran Boon Min Kee	35G, Lorong Batu Nilam 3A, Klang	10143477	300884	1	9
+Shiang Kee Foods Trading	46, Jalan Anggerik Vanilla W 31/W, Shah Alam	10153794	300597	17	9
+Meng Kee Steam Soup	store 9 Jalan 20/16 Sea Park, Taman, Petaling Jaya	10162402	310760	1	9
+Seong Kee Mantin Restaurant	PT 19071,Tingkat Bawah, Jalan Besar, Mantin	10190009	282019	1	9
+Lian Kee Pan Mee	1, Old Klang Rd, Kuala Lumpur	10167532	309555	1	9
+Restaurant Bo Kee & You	169-170, Jalan A.S Tambaiyah 6, Seremban	10192847	272521	1	9
+Tow Kee Hakka Mee	Stall 178A, Jalan Besar, Seremban	10193639	273081	1	9
+Gerai Makanan Sai Kee	72, Jalan Sultan, Bandar Kuala Lumpur	10169825	314389	1	9
+Chuan Kee Hakka Restaurant	14, Jalan Pudu Ulu, Kuala Lumpur	10172984	312052	1	9
+Yeng Kee Noodle House	116-117, Block P/ C, Jln Kaskas, Kuala Lumpur	10174277	310169	1	9
+Ming Chun Kee Restaurant	Jalan 17 / 1A 46, Petaling Jaya	10163355	311915	1	9
+Yik Kee Restaurant TTDI	38, Jalan Datuk Sulaiman, Kuala Lumpur	10162958	314183	1	9
+Loong Kee Hokkien Mee	20-6, Jalan Pahang, Bandar Kuala Lumpur	10169862	317133	1	9
+Loong Kee Dried Meat	No. 4409, Jalan Raja Uda, Butterworth	10038500	543375	18	9
+Restaurant Sin Hiap Kee	32, Lengkungan Brunei, Bandar Kuala Lumpur	10171159	313867	1	9
+Fun Kee Bamboo Noodle	174 Jalan Sungai Besi, Bandar Kuala Lumpur	10171076	312606	1	9
+Sin Hooi Kee Steamboat	60 Tingkat Binjai 12, Bukit Mertajam	10044612	534622	1	9
+Yoong Kee Eating Shop	Cheok Sah Square, 207, Jalan Teh Cheok Sah, Bukit Mertajam	10046071	536264	1	9
+Ming Kee Chicken Rice	511 Bishan St. 13,  01-522 Kim San Leng Coffee Shop, Singapore	10385001	134924	1	9
+Restoran Wei Kee Sdn Bhd @Pudu	50, Lorong Yap Hin, Bandar Kuala Lumpur	10171581	313597	1	9
+Chan Thoong Kee Restaurant	11 Jalan Barat, Bandar Kuala Lumpur	10171504	314559	1	9
+Sun Kee Oyster Mee	16, Solok Sungai Pinang 3, Jelutong	10032508	539999	1	9
+Ipoh Soo Kee Motors	9, Hala Perusahaan Menglembu 4, Ipoh	10106362	457473	27	9
+Yong Kee Seafood Restaurant	43 Jln Besar, Singapore	10385473	130476	1	9
+Weng Kee Seafood Restaurant	20, Tingkat Taman Ipoh 6	10111982	460611	1	9
+Fatt Kee Kepong Restaurant	79, Jln 5/62a, Batu	10163045	319469	1	9
+溏记海南茶室 Thong Kee Kopitiam	1 Jalan Ambong Kiri, Batu	10164745	321066	1	9
+Zheng Kee Chicken Rice	19, Jalan 17/42, Batu	10166548	319595	1	9
+Restoran SIN KEE 新记海鲜饭店	8 Jalan Sg 1/6, Batu Caves	10169711	323872	1	9
+Heong Kee Seafood Restaurant	No.33, Jalan SJ 1, Batu Caves	10165086	323814	1	9
+Restoran Hen Kee 兄记茶餐室	51, Jalan Negara, Melawati	10175058	320971	1	9
+Keedsflix Preschool Wangsa Maju	35D Jalan 2/27F, Setapak	10174557	319920		9
+Por Kee Eating House	69 Seng Poh Ln,  01-02, Singapore	10383282	128420	1	9
+Restoran Sun Tuck Kee	65 Jalan Yau Tet Shin, Ipoh	10108454	459391	1	9
+Eng Kee Noodle House	254 Jurong East St 24,  01-10, Singapore	10373757	134372	1	9
+Borneo Motors Leng Kee	33 Leng Kee Rd, Singapore	10381071	129082	33	9
+Mazda Leng Kee Showroom	23 Leng Kee Road, Singapore	10381258	129053		9
+Eng Kee Chicken Wings	117 Commonwealth Dr,  01-711, Singapore	10380002	130665	1	9
+Din Kee Beef Noodle	56, Jalan Indah 1, Iskandar Puteri	10366352	148603	1	9
+You Kee XO Restaurant	Lot LG-33, KSL CITY Mall, 33, Jalan Seladang, Johor Bahru	10376181	148600	1	9
+Restoran Onn Kee Jaya	78, Jalan Dato Mohammed Seth, Johor Bahru	10370158	149771	1	9
+New Chua Kee Restaurant	Jalan Nusaria 3, Iskandar Puteri	10358371	145538	1	9
+Old Chang Kee Singapore	2 Woodlands Ter, Singapore	10380536	145006		9
+Huat Kee Kway Chap	Block 123 Yishun Street 11, Singapore	10383182	143456	1	9
+Hoo Kee Rice Dumpling	Amoy Street, 7 Maxwell Rd,  01-18 Food Centre, Singapore	10384686	127937	1	9
+Poh Kee Chicken Rice	206 Toa Payoh N,  01-1197, Singapore	10384673	134220	1	9
+Hao Kee Seafood Deluxe	203 Toa Payoh N, Singapore	10384958	134222	1	9
+Chye Kee Cooked Food	527 Ang Mo Kio Ave 10,  01-122, Singapore	10385428	137276	1	9
+Kee Chong Auto Trading	218 Syed Alwi Rd, Singapore	10385826	130728		9
+Kee's Crispy Goreng Pisang	Golden Mile Food Centre, 505 Beach Rd, Singapore	10386397	130321	1	9
+Hock Kee Fried Oyster	49A Serangoon Garden Wy,  01-19 Serangoon Garden Market, Singapore	10386673	136311	1	9
+Kim Kee Coffee Shop	Blk 4A Jln Batu, Singapore	10388393	130225	1	9
+Hey Kee HK Seafood	102 Guillemard Rd,  01-01, Singapore	10388238	131020	1	9
+Kee Ann Care Centre	31, Jalan Kee Ann, Melaka	10225007	219890	6	9
+Han Kee Cake & Cafe	48, Jalan Jelawat, Batu Pahat	10293892	186582	2	9
+Yean Kee Beef Noodle	4, Jln Murni 1, Kluang	10331807	205018	1	9
+Fatt Kee Seafood Restaurant	3rd Floor, Suria Sabah Shopping Mall, Jln Tun Fuad Stephens, Kota Kinabalu	11607684	598738	1	9
+Syn Kau Kee Restaurant	Prima Square, Lot 121, Block 13, Lor Prima 2, Batu 4, Jalan Utara, Sandakan	11807457	585658	1	9
+Sin Boon Kee Packaging Factory	354, Jalan Jelutong	10031606	539457	2	9
+Restoran Soon Kee Telok Gadong	28 Jalan Hilir 1, Klang	10142570	303285	1	9
+Thong Kee Cafe 溏记海南茶室 @ Puchong	G-01 Puchong Square, Jalan Layang - Layang 5, Bandar Puchong Jaya	10162074	303974	2	9
+Choong Kee Kampar Claypot Rice	80 Jalan SS 22/25, Petaling Jaya	10161657	312542	1	9
+Kee Hiong Bak Kut Teh	72, Jalan SS 2/67, SS 2, Petaling Jaya	10162125	312043	1	9
+CHAN MENG KEE Restaurant 陳明記燒臘	35 Jalan SS2/75, Petaling Jaya	10162050	311962	1	9
+Yuen Kee Home Town Cafe	41, Jln 20/16, Petaling Jaya	10162399	310669	1	9
+源记号咖啡 Chop Guan Kee Coffee	355, Kampung Baru, Sepang	10171340	264103	2	9
+Petaling Kam Kee Seafood Restaurant	No. 9 & 10, Jalan 5/44, Petaling Garden, Petaling Jaya	10165481	308645	1	9
+Lol Soon Kee Desserts 囉信記糖水	plaza prima setapak	10171299	319815	1	9
+Lim Kee Pan Mee 林记板面	53 Jalan Dato Haji Harun, Kuala Lumpur	10173704	308797	1	9
+Kheong Kee Bak Kut Teh	Jalan Pandan Indah 4/6b	10175394	313161	1	9
+Mun Kee Steam Fish Head	4926A, Jalan Seladang, Bandar Kuala Lumpur	10171567	313718	1	9
+Hong Kee Kopitiam 豐记 @ BM	2461, Jln Kulim, Bukit Mertajam	10047149	535347	1	9
+Ipoh Onn Kee Tauge Ayam	7, Medan Seri Impian 3, Bukit Mertajam	10047536	531751	1	9
+Tuck Kee Dried Meat Shop	39, Jalan Kuala Kangsar, George Town	10033229	541748		9
+Restoran Wong Koh Kee • 黄高記	3, Jalan Panglima, Ipoh	10107819	459645	1	9
+Koo Kee Ipoh Old Town	23, Jalan Panglima, Ipoh	10107832	459668	33	9
+Lim Kee Bak Kut Teh	2, Jalan Burung Pucung, Batu	10163223	320183	1	9
+Hing Kee Bak Kut Teh	121, Jalan Kepong, Batu	10163713	321384	1	9
+宋溪财记海鲜酒家 Restoran Choy Kee Sungkai	No. 1, Jln Sungkai Perdana 1	10130501	400975	1	9
+Hock Kee Yong Tao Fu	Blk 964 Jurong West Street 91,  01-340, Singapore	10369256	134206	1	9
+Poy Kee Yong Tau Foo	32 New Market Rd,  01-1066, Singapore	10384229	128479	1	9
+Sin kee Famous Chicken Rice	159 Mei Ling St,  02-22, Singapore	10380303	129308	1	9
+Subaru Leng Kee Service Center	25 Leng Kee Rd, Singapore	10381196	129047	33	9
+Meng Kee Fried Kway Teow	22A Havelock Rd,  01-07, Singapore	10382959	128806	1	9
+Malaysian Hup Kee Fishball Noodle	158 Ang Mo Kio Ave 4,  01-590, Singapore	10383896	137486	1	9
+Chye Kee Hainanese chicken rice	226H Ang Mo Kio Street 22, Singapore	10384002	136726	1	9
+Rendezvous Restaurant Hock Lock Kee	6 Eu Tong Sen St,  02-72 to 75/77/92 The Central, Singapore	10384620	128915	1	9
+Hollywood Lian Kee Duck Rice	49 Sims Pl, Singapore	10387931	131705	1	9
+Hwa Kee Barbeque Pork Noodle	East Coast Lagoon Food Village, 1220 East Coast Pkwy, Singapore	10393468	130702	1	9
+Hee Kee Pastry & Bakery House	45, Ground Floor, Jalan Ong Kim Wee, Melaka	10224391	220275	33	9
+Heng Hong Tin Kee Restaurant	62, Jln Tengkera, Melaka	10224248	219864	1	9
+Hoe Kee Chicken Rice 和记鸡饭	4, 6, 8, Jalan Hang Jebat, Melaka	10224821	219525	1	9
+Proton Hoi Keen 4S - Kuantan	Lot 6, Jalan Indera Mahkota 3/1, Bandar Indera Mahkota, Kuantan	10328484	381452	33	9
+Shin Kee Goldsmith [Kedai Emas]	31, China St, Kuching	11034595	155839	33	9
+Kedai Kopi Loi Kee 來記牛雜茶室	Lot 14 GRD FLR ,Jalan kolam, Bornion centre, Kota Kinabalu	11608681	595824	1	9
+Yu Kee Bak Kut Teh	74, Jalan Gaya, Kota Kinabalu	11607755	598481	1	9
+Ho Kee Hainanese Chicken Rice	Shophouse No.9, Jalan Kolombong, &, Lor Terap 2, Kota Kinabalu	11612473	598954	1	9
+Restoran Yu Kee Bak Kut Teh	54, Jalan SS 14/2, Subang Jaya	10159035	307277	1	9
+Soong Kee Charcoal Fried Hokkien Mee	47, Jalan Bandar 16, Puchong	10161626	303608	1	9
+Hiong Kee Hainanese Chicken Rice Shop	59 & 61, Jln Batu Nilam 5, Klang	10143412	301007	1	9
+Restoran Loong Kee • Fish Noodles • 鱼丸粉	1106, Jalan SK 9/6, Seri Kembangan	10170487	302724	1	9
+Restoran Nasi Ayam Kam Kee 雞容海南雞飯	42, Jalan Sultan, Bandar Kuala Lumpur	10169860	314309	1	9
+Leong Kee 梁记 -Ming Yang Kopitiam	24 jalan menara gading 1 taman connaught, Cheras (Kuala Lumpur)	10173277	308062		9
+Imbi Road Fatt Kee Hokkien Mee	183, Jln Imbi, Bandar Kuala Lumpur	10171500	314551	1	9
+旺记祖傳豆腐花 Woong Kee Bean Curd Penang	471 Jalan Penang, George Town	10033070	541726	33	9
+Goh Swee Kee Teo Chew Restaurant	no.271, Jalan Machang Bubok 1, Bukit Mertajam	10050386	533096	1	9
+Heng Kee Delights Bak Kut Teh	No 31, Jalan 3/62a, Batu	10162970	319511	1	9
+Heng Kee Tua Jiu Thou Restaurant	No 4,Jalan Mahagoni 2A/7 Sek 4,Selangor, Pekan Baru, Batang Kali	10166071	345864	1	9
+Bak Kee Teochew Satay Bee Hoon	85 Redhill Ln,  01-40 Redhill Food Centre, Singapore	10381816	128739	1	9
+Hong Kong Street Old Chun Kee	117 Commonwealth Dr, Singapore	10380055	130647	1	9
+Song Kee Kway Teow Noodle Soup	75 Lor. 5 Toa Payoh,  01-20, Singapore	10385301	133612	1	9
+Johore Road Boon Kee Pork Porridge	638 Veerasamy Rd,  01-101, Singapore	10385520	130704	1	9
+Zhou Kee Hainanese Chicken & Roasted Rice	527 Ang Mo Kio Ave 10,  01-146 Cheng San Market & Cooked Food Centre, Singapore	10385429	137285	1	9
+Kok Kee Wonton Noodle (Foch Road)	30 Foch Road,  01-02, Singapore	10386013	131246	2	9
+Hock Kee Kopitiam 福气安康 (City Square)	J4-21, Ibrahim International Business District, Johor Bahru City	10376374	146216	2	9
+强记肉骨茶 Kiang Kee Bak Kut Teh	Batu 8, Jalan Mawai	10395848	182753	1	9
+Sin Kee Bah Kut Teh Restaurant	26, Jalan Pantai, Kota Kinabalu	11607659	598461	1	9
+Hock Kee Ulu Yam Loh Mee Restaurant	3, Jalan USJ 1/1a, Subang Jaya	10160462	305522	1	9
+Restoran Hock Kee Ulu Yam Loh Mee	17G, Jalan PJU 5/21, Petaling Jaya	10159253	315461	1	9
+Yee Kee Porridge Restaurant • 余记粥馆 • Seri Kembangan	No. 42, 1 & 43-1, Jalan 4/1, Seri Kembangan	10170071	301985	1	9
+发记烧腊饭店 Fatt Kee Roast Duck & Chicken Restaurant	21 Jalan Radin, Petaling	10169495	307020	1	9
+Sin Kiew Yee Shin Kee Beef Noodles	7a, Jalan Tun Tan Cheng Lock, Bandar Kuala Lumpur	10169698	314510	1	9
+Bercham Fai Kee Porridge and Noodle House 巴占辉记	274, JALAN BERCHAM, MEDAN BERCHAM, Ipoh	10112646	463053		9
+Yuen Kee Dumplings - 313 Somerset Food Republic	313 @ Somerset, 313 Orchard Rd, Singapore	10383572	130091	1	9
+Hong Kong Street Chun Tat Kee 881	412 Balestier Rd, Singapore	10384972	132569	1	9
+Long House Soon Kee Braised Duck Rice	531 Ang Mo Kio Ave 10,  01-2429, Singapore	10385445	137340	1	9
+Cheng Mun Chee Kee Pig Organ Soup	24 Foch Rd, Singapore	10386000	131223	1	9
+Ipoh Onn Kee Tauge Ayam @ Gurney Paragon mall	LG-01, Level LG, Gurney Paragon Mall, 163d, Gurney Dr, George Town	10031142	543568	1	9
+Kie Kee Chicken Rice 祺記雞飯 - PJ Old Town	PJ Old Town Food Court, 32 Jalan Othman, Petaling Jaya	10164606	308752	1	9
+Koon Kee Wan Tan Mee 冠记云吞面 (Petaling Street)	95, Jalan Hang Lekir, Lorong Petaling, Bandar Kuala Lumpur	10169804	314437	1	9
+Gou Lou Hong Kee Chao Sar Hor Fun & Noodles	89, Lebuh Campbell, George Town	10033395	541783	1	9
+Hoong Kee Seafood Noodle House @ Taman Maluri, Cheras, Kuala Lumpur	27 Jalan Jejaka 5, Ampang	10173037	312829	1	9
+Yap Kee	26 Jalan Besar, Klang	10144878	304312	1	9
+Restoran San Kee	541, Jalan Riang 11, Petaling	10168221	308380	1	9
+Kee Kee	No. 33, Jalan SS 4D/2, SS 4, Petaling Jaya	10159975	311330	1	9
+Keedsflix Preschool	No 95A, 97A, 99, 99A, 101 & 101A, Jalan Utama 34, Skudai	10363554	152306	10	9
+Choy Kee	36, Jalan Temenggung 10, Skudai	10365276	150934	1	9
+Pang Kee	66, 46, Jln Dato Undang Johol, Kuala Pilah	10225004	273978	1	9
+Restoran Hup Kee	306H, Jalan Burma, George Town	10031070	543248		9
+Restoran Yew Kee	50, Jalan Kapar	10144780	305172	1	9
+Restoran Chuan Kee	Usj 4, Subang Jaya	10157608	305082	1	9
+Ming Kee Porridge	No. 7G & 7-2, Jalan Jalil Jaya 3, Petaling	10167364	305854	1	9
+Restoran Meng Kee	Food Products, Kuala Lumpur	10167547	309436	1	9
+Old Chang Kee	302 Tiong Bahru Road,  B1-119, Tiong Bahru Plaza, Singapore	10382696	128647	3	9
+Old Chang Kee	238 Thomson Rd,  01-70/71 Velocity@Novena Square, Singapore	10384384	131992	3	9
+Old Chang Kee	930 Yishun Ave 2,  01-04 Northpoint City North Wing, Singapore	10383571	142931	3	9
+Old Chang Kee	23 Serangoon Central,  B2-12 NEX, Singapore	10387206	135100	1	9
+Restoran Hiing Kee	No.1G & 2G, Jalan J-avenue, 43000 Cheras	10176313	303319	1	9
+Ming Kee Restaurant	15 Jalan Lazat 1, Petaling	10168073	307737	1	9
+Restoran Teak Kee	6-0-16, Block 6, Meadow Park, Jln 1/130, Petaling	10167867	308377	1	9
+Hong Kee Dessert	Pasar Sentosa, Jalan 17/27, Petaling Jaya	10163464	312875	33	9
+San Yun Kee 新潤記	20c, Lorong Aboo Sittee, George Town	10033386	541843	1	9
+Restaurant Yong Kee	Unnamed Road, 34100, 34120, Selama	10069144	522068	1	9
+Lim Kee Restaurant	No39, Jalan 15/38D, Batu	10165151	318902	2	9
+Restaurant Beng Kee	Jalan Awan, Ampang	10175114	316515	1	9
+Laksa Kee Poh	29, Lorong Gunung Rapat 5, Ipoh	10111481	457256	1	9
+Nam Kee Pau	380 Upper Bukit Timah Rd, Unit 444, Singapore	10376757	135960	33	9
+Woong Kee Beancurd	32-38A, Jalan Ali Pitchay, Ipoh	10108472	459125	33	9
+Caltex Kee Fatt	Caltex, Skudai	10367815	152350	14	9
+Rong Kee Restaurant	16, Jln Kota 1/2, Masai	10384342	149217	1	9
+Zheng Swee Kee	25 Seah St, Singapore	10385458	129628	1	9
+Cho Kee Noodle	51 Old Airport Rd,  01-04 Food Centre, Singapore	10388571	130807	1	9
+Sing Kee Restaurant	No. 124-126, Jalan Chengal, Taman Melodies, Johor Bahru	10376518	149514	1	9
+Lee Kee 李记柔佛辣沙	Kedai Makanan Kee Kim Huat, 80 Jalan Badik, Johor Bahru	10376887	148709	1	9
+Tadika Keembong 红太阳幼儿园	22, Jalan Keembong 38, Johor Bahru	10380316	153616	10	9
+On Kee Restaurant	84, Jln Permas 10, Masai	10381544	149952	1	9
+Weez Keed Kindergarten	1A Jalan Mangga 2, Bachang	10224121	222661	10	9
+Mao Kee Kopitiam	11, Jalan Perdana 3, Triang	10242120	325209	2	9
+Yeow Kee Kopitiam	63, Jalan Kempas, Kuching	11035522	151538	2	9
+Yip Kee Roasted	Jalan Kolam, Kota Kinabalu	11608784	595799	1	9
+Wo Yen Kee	Lorong Inanam Kapital 6, Kota Kinabalu	11613002	598795	1	9
+Keedsflix Islamic Preschool	B22-1, Lorong 11, Kota Kinabalu	11615419	606008	10	9
+Soon Kee Seafood Restaurant	10-1-1, Jln. Setia Prima G U13/G, Shah Alam	10144494	309660	1	9
+Chan Meng Kee DaMen	1 Persiaran Kewajipan, Subang Jaya	10159241	305841	1	9
+Yee Kee Porridge Restaurant	27 & 29, Jalan Kenari 22, Puchong	10162226	304285	1	9
+Yee Kee Porridge Restaurant	82G, Jalan Pandan Indah 4/6b	10175468	313156	1	9
+Hock Kee Kopitiam 福气安康	22 Jalan EKO Botani 3/2, Iskandar Puteri	10361848	144053	1	9
+Seng Kee Chicken Rice	Jalan Nakhoda 7, Skudai	10365823	151702	1	9
+Kam Kee Cafe 金记冰室	Rhine PRO, 19 Jalan SS 21/1A, Petaling Jaya	10162325	313568	2	9
+Lol Soon Kee Desserts	57 Jalan Radin Tengah, Petaling	10169202	306877	33	9
+Restoran Serdang Kien Kee	D1, Jalan SK 10/3, Seri Kembangan	10170487	302216	1	9
+Restoran Fai Fei Kee	1097, Jalan Kuyuh, Kampung1097, Jalan Kuyuh, Kampung Baru Seri, Seri Kembangan	10170481	302862	1	9
+Yap Hup Kee Steamboat	B-28G, Jalan C180/1, Cheras	10176513	303714	1	9
+Yee Kee Seremban 2	Rasah	10190379	269182	1	4
+Seng Kee Fruit Nursery	Lot 195, B13 Kwan Tong Baru , Sungai Chua, Jalan Kwan Tung, Kajang	10177697	298173	20	9
+Yin Kee Fishball Noodle	32, Jalan Pudu Ulu, Kuala Lumpur	10172956	312112	1	9
+Restoran Suntex Hing Kee	15, Jalan Orkid 3, Taman Orkid, Cheras	10176684	307733	1	9
+Choy Kee Food Court	1 Jalan SP 6/1, Cheras	10176262	309074		9
+Keong Kee Herbal Soup	Changkat Thambi Dollah, Bandar Kuala Lumpur	10171247	314046	1	9
+Kwan Kee Porridge & Chicken	Jalan Seladang, Bandar Kuala Lumpur	10171555	313532	1	9
+Restoran Xin Cheang Kee	1078, Jalan Besar, Nibong Tebal	10048164	517518	1	9
+Keepers Wellesley Assisted Living	22, Tingkat Kurau 8, Perai	10039553	538417	28	9
+Kafe Ho Kee 和記茶餐室	5C-5F, Jalan Ah Cheong, Teluk Intan	10101738	402703	1	9
+Teck Kee Dim Sum	28, Jalan Sithambaram Pillay, Teluk Intan	10101671	402935	1	9
+Restoran Sin Yuen Kee	12, Medan Stesen 18/11, Ipoh	10107136	454421	1	9
+Yong Kee Seafood Restaurant	1, Jalan 1, Bukit Rotan	10128740	330199	1	9
+Chiang Kee Chicken Rice	PT 5, Jalan Besar, Kuala Selangor	10125231	335086	1	9
+Weng Kee Seafood Restaurant	8E, Jalan Menteri, Sekinchan	10110611	350645	1	9
+Sin Loong Kee Noodles	30a, Jalan Pekan 1, Rawang	10151463	327864	1	9
+黄记烧腊面饭店 Wong Kee Restaurant	28g Jalan Pusat BCH 1/3, Rawang	10152562	332511	1	9
+Seng Kee Hokkien Mee	Kepong, Wilayah Persekutuan, 9, Jalan Burung Jentayu, Batu	10163308	320067	1	9
+Pong Kee Seafood Noodles	1, Jalan Selingsing 2, Batu	10167189	319663	1	9
+Restoran Fong Kee 冯记茶室	7, Jalan 24, Batu Caves	10166835	325072	1	9
+Restoran Sin Lem Kee	456, Persiaran Muhibbah Jaya 20, Sungai Siput	10109747	481247	1	9
+Xin Yong Kee Restaurant	P1, Jalan Permai, Bentong	10177390	338668	1	9
+Restoran Fei Kee • Gopeng	15, Teja	10116396	446695	1	4
+Tuck Tuck Kee Restaurant	23 Persiaran Hulu Bercham, Ipoh	10114722	465910	1	9
+Restoran Tuck Tuck Kee	23, Persiaran Medan Bercham 5, Ipoh	10113485	463718	1	9
+威记瓦煲老鼠粉 Wai Kee Restaurant	17 Jalan Medan Ipoh 7	10112154	461595	1	9
+Koo Kee - Jurong Point	1 Jurong West Central 2,  03-08, Singapore	10370698	133948	1	9
+Tan Cha Kee - 嘆茶記	38, Jalan Lee Swee Hoe, Ipoh	10108469	458415	2	9
+Tian Jin Fong Kee	49A Serangoon Garden Wy, Singapore	10386684	136317	1	9
+Qun Kee Biscuit & Bakery	68, Jalan Raja Ekram, Ipoh	10108641	459937	33	9
+Wai Kee Wanton Noodles	505 Jurong West Street 52,  01-14, Singapore	10371815	134964	1	9
+Soh Kee Cooked Food	505 Jurong West Street 52,  01-44, 505 Market & Food Centre, Singapore	10371832	134969	1	9
+Restoran Fook Kee 福记	Kg. Baru Rimba Panjang, Sungai Siput	10109993	480076	1	9
+Recess Time Leng Kee	24 Leng Kee Rd,  01-05, Singapore	10381299	129118		9
+Leng Kee Community Centre	Leng Kee Community Centre, 400 Lengkok Bahru, Singapore	10381460	128953		9
+Tai Sun Lim Kee Co.	255 Pandan Loop, Singapore	10374966	131355	1	9
+Wai Kee Noodle House	Blk 163 Bukit Merah Central, Singapore	10381696	128357	1	9
+Sin Heng Kee Porridge	101 Yishun Ave 5, Singapore	10382764	143069	1	9
+Restoran Lai Kee 来來記西刀魚丸	88, Jalan Pahlawan 2, Skudai	10366463	152259	1	9
+Boon Tong Kee Restaurant	399 Balestier Rd, 401 & 403, Singapore	10384945	132554	1	9
+Soon Kee Wanton Mee	Blk 41A Cambridge Rd,  01-44, Singapore	10385046	131615	1	9
+Restoran Sun Yau Kee	167, Jalan Harimau, Johor Bahru	10376009	148644	1	9
+葆记 Poh Kee Restaurant	No. 52, Jalan Harmonium 23/13, Tebrau	10379601	155411	1	9
+Cheok Kee Duck Rice	East Coast Lagoon Food Village, 1220 East Coast Pkwy, Singapore	10393485	130720	1	9
+Song Kee Fishball Noodle	100 Yio Chu Kang Rd, Singapore	10387478	135834	1	9
+源記茶餐室 Juan Kee Kopitiam	96, Jalan Hang Kasturi, Melaka	10224873	219688	1	9
+Restoran Bakut Soon Kee	28, Jalan Kijang, Taman Mohamad Yassin, Simpang, Simpang Renggam	10331511	182155	1	9
+Soon Kee Restoran 顺记海鲜餐馆	81 Jalan Besar, Yong Peng	10305939	201173	1	9
+Restoran Chuan Kee Seafood	19, Jalan Ismail, Kluang	10331855	202827	1	9
+Restoran Chuan Kee 全记鸡饭	11, Jalan Kota Lama, Kuala Terengganu	10313464	532923	1	9
+Hoi Keen Auto Spray Sdn Bhd	No. A551, Kuantan, Malaysia, Jalan Padang Lalang	10333529	381192		9
+Kee Lung Auto Works	137, Jalan Laruh, Kuching	11031623	156490	27	9
+Kee Lung Car Care	Ground Floor,SL18, Jln Datuk Haji Daud Bin Abdul Rahman, Kuching	11030441	157507		9
+威记烧腊小厨 Wee Kee Restaurant	inanam, Kota Kinabalu	11613528	599024	1	9
+Chang Kee Fish Noodle	144, Lorong Putera Perdana Ph.2C, Kota Kinabalu	11619043	608338	1	9
+强记77猪肉粉 Restoran Keong Kee	63g Jalan Puteri 5/3, Puchong	10161581	301399	1	9
+Sen Kee White Coffee Restaurant	33, Jalan Mewah 25/63, Shah Alam	10153555	303089	2	9
+Keedsflix Premium Preschool Vista Alam	BG-19, Bangunan Vista Alam, 14/1, Jalan Ikhtisas, Shah Alam	10152468	307180	10	9
+Restoran Meng Kee @USJ 明记家乡小食店	22, Jalan USJ 11/3j, Subang Jaya	10158021	304718	1	9
+Restoran Keong Kee Bakuteh - 强记肉骨茶	99 Speed Mart-HICOM Glenmarie, 5 Jalan Juruaudit U 1/37, Shah Alam	10156031	308125	1	9
+Zhang Kee Bak Kut Teh	7, Jalan SS 2/1, Petaling Jaya	10161123	311134	1	9
+Soong Kee Beef Noodles Restaurant	21, Jalan 21/12, Petaling Jaya	10162379	310893	1	9
+Kee Hiong Bak Kut Teh	15, Jalan Pantai, Kota Kinabalu	11607694	598485	1	9
+洪记鲜虾云吞鸡河粉 Hong Kee Hor Fun	Hong Kee Chicken Rice Restaurant | Restoran Hong Kee Chicken Rice, Petaling Jaya	10159911	312002	1	9
+Kie Kee Chicken Rice & Porridge	77, OG Business Park, Jalan Taman Tan Yew Lai, Petaling	10166330	307239	1	9

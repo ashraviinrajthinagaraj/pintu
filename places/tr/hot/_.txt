@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_57_73 3_57_82 3_55_82 3_54_74 3_53_78 3_61_73 3_58_73 3_60_75 3_65_79 3_58_81 3_76_76 3_62_73 3_52_77 3_53_77 3_78_75 3_53_76 3_56_73 3_65_72 3_53_79 3_52_79 3_52_78 3_52_80 3_51_80 3_80_81 3_59_81 3_63_82 3_86_81 3_55_79 3_54_81 3_54_76 3_58_80 3_84_76 3_61_74 3_74_74 3_64_73 3_52_81 3_79_81 3_69_77 3_56_75 3_53_83 3_70_77 3_53_82 3_52_83 3_72_72 3_72_82 3_56_74 3_59_72 3_80_75 3_59_76 3_63_73 3_70_73 3_54_75 3_55_73 3_54_73 3_76_81 3_60_72 3_61_72 3_68_72 3_81_82 3_61_75 3_62_81 3_58_75 3_69_73 3_55_75 3_57_81 3_57_80 3_70_74 3_77_74 3_82_75 3_86_76 3_58_72 3_73_80 3_54_82 3_61_79 3_56_82 3_55_80 3_59_74 3_64_72 3_65_82 3_60_81 3_60_73 3_59_77 3_64_83 3_64_75 3_77_75 3_83_82 3_66_72 3_81_74 3_58_82 3_65_73 3_67_72 3_66_73 3_68_73 3_86_77 3_62_74 3_82_82 3_54_79 3_55_81 3_70_78 3_59_78 3_86_79 3_79_78 3_57_74 3_71_73 3_71_72 3_54_77 3_59_80 3_54_78 3_74_73 3_54_80 3_55_74 3_78_77 3_55_76 3_55_77 3_59_82 3_57_76 3_55_78 3_57_77 3_56_77 3_56_76 3_57_78 3_57_75 3_56_78 3_56_79 3_88_75 3_56_80 3_84_80 3_54_83 3_55_83 3_56_83 3_83_77 3_71_81 3_76_75 3_59_79 3_88_79 3_75_80 3_60_76 3_80_77 3_65_75 3_58_74 3_59_75 3_72_73 3_63_75 3_67_77 3_63_74 3_85_82 3_63_76 3_68_75 3_58_77 3_58_78 3_58_79 3_69_78 3_60_79 3_61_77 3_60_77 3_61_78 3_63_77 3_62_77 3_62_76 3_64_79 3_60_78 3_64_78 3_65_76 3_66_74 3_68_74 3_69_75 3_69_74 3_66_75 3_66_76 3_67_76 3_68_76 3_69_76 3_70_76 3_71_77 3_71_74 3_74_76 3_65_77 3_68_77 3_68_78 3_66_78 3_66_79 3_69_79 3_70_79 3_75_81 3_69_80 3_67_79 3_79_82 3_82_79 3_61_82 3_65_80 3_61_81 3_61_80 3_62_80 3_63_81 3_63_80 3_64_80 3_66_80 3_67_81 3_69_81 3_71_80 3_60_82 3_62_82 3_65_81 3_64_81 3_66_81 3_67_82 3_68_82 3_70_81 3_73_72 3_71_79 3_72_80 3_72_74 3_73_82 3_73_75 3_73_79 3_74_79 3_73_81 3_74_82 3_66_82 3_68_83 3_64_82 3_75_74 3_74_77 3_75_77 3_76_78 3_76_74 3_87_77 3_79_74 3_80_73 3_78_79 3_79_79 3_81_75 3_79_76 3_75_79 3_74_81 3_66_83 3_67_83 3_69_83 3_70_83 3_70_84 3_71_83 3_69_82 3_80_79 3_81_77 3_81_78 3_82_78 3_77_80 3_77_81 3_78_81 3_78_80 3_77_82 3_81_81 3_78_82 3_75_82 3_80_80 3_80_82 3_82_81 3_76_80 3_82_74 3_83_75 3_82_76 3_82_77 3_84_74 3_83_80 3_83_79 3_85_80 3_85_78 3_86_78 3_83_83 3_85_81 3_87_75 3_84_82
+The And Hotel	Yerebatan Cd. No:18, Fatih	2897755	4100904	4	9
+VE Hotels	gaziosman paşa mahallesi 366. sok,no:6, Ankara Konya Yolu 22. Km, Gölbaşı	3280091	3977318	4	9
+Port Hotel	Hacımemiş Mah., 8001 Sok. No:4, Çeşme	2638096	3825658	4	9
+Bellapietra Hotel	Alaçatı Cumhuriyet Caddesi 57, Çeşme	2637702	3828017	4	9
+Gaia Hotels	13002. Sokak 11, Çeşme	2637738	3828431	4	9
+Engin Hotel	Site 1. Sk. No:4, Gelibolu	2667363	4041597	4	9
+Flora Hotel	Dayılar Sk. No:3, Bodrum	2740993	3702953	4	9
+The ABC Hotel	12008 Street No:9/A, Çeşme	2637246	3828137	4	9
+Chigdem Hotel	11016. Sk. No:19, Çeşme	2637304	3828289	4	4
+Saatlı Hotel	2133. Sk. no 2, Çeşme	2631089	3832095	4	4
+Marin Hotel	16 Eylül mahallesi, Hürriyet Caddesi, 3053 sokak No: 10/A, Çeşme	2630223	3832475	4	9
+Bonapart Hotel	2037. Sokak 32, Çeşme	2630871	3832487	4	9
+Sarezya Hotel	4125. Sokak 3, Çeşme	2631848	3835702	4	9
+Ladin Hotel	Üniversite Mahallesi, 4392 Sokak No:1, Çeşme	2631417	3836558	4	9
+Marda Hotel	Kuyucak Cd. No:32, Karaburun	2651442	3864356	4	9
+Şenyıldız Hotel	İsmet paşa mah, Reha Midilli Cd. No :66, Foça	2675510	3867038	4	9
+Hotel Karacam	Reha Midilli Cd. No:70, Foça	2675521	3867044	4	9
+Lithos Hotel	200. Sokak 26, Foça	2675610	3867282	4	9
+Çetmihan Hotel	Ayvacık Yeşiyurt Köyü Kazdağları	2657161	3955783	4	9
+Parion Hotel	Demircioğlu Cd. No : 130, Çanakkale	2641348	4014534	4	9
+Zeydali Hotel	Zeytinli Köyü, No:168, Gökçeada	2587149	4018982	4	9
+Hotel Caeli	Bahşi Mevkii, No: 423, Eceabat	2638322	4026550	4	9
+TJ's Hotel	Cumhuriyet Cd. No:5/A, Eceabat	2635907	4018547	4	9
+Avec Hotel	bursa karayolu, Çanakkale	2645758	4015458	4	9
+Hotel Helen	Cumhuriyet Blv. No:57, Çanakkale	2640294	4014956	4	9
+Kule Hotel	Ilgın Sokak 5, Arnavutköy	2861400	4127987	4	9
+Temizay Hotel	Cumhuriyet Blv. No:9, Çanakkale	2640453	4014840	4	9
+Hotel Erol	Mevlana Cd. 46. Sk. no:20, Ayvalık	2668249	3933959	4	9
+Sozer Hotel	İnönü Cd. No:71, Ayvalık	2667728	3931169	4	9
+Kolin Hotel	Atatürk Cd. No:2, Çanakkale	2640612	4011258	4	9
+Hotel Zileli	İbrahim Terzioğlu Caddesi 7, Çanakkale	2640735	4011030	4	9
+Iris Hotel	Mola Caddesi No: 68, Çanakkale	2633909	4004094	4	9
+Ada Hotel	ADA HOTEL, Ramazan Selen Blv. No:50, Bucak	3059404	3745835	4	9
+Delos Hotel	No:17, Murat Bey Sk, Bozcaada	2607191	3983332	4	9
+Alicante Hotel	Çınarçarşı Cad No:34, Bozcaada	2607029	3983527	4	9
+DADA HOTEL	DADA OTEL, Sahil Cd. No:225, Ezine	2615794	3978908	4	9
+Dost Hotel	Mustafa Kemal Blv. No:195, Fethiye	2911539	3665592	4	9
+Margi Hotel	Atatürk Blv No:208 D:H, Edirne	2658121	4166070	4	9
+Ramada Hotel	Atatürk Blv No:41, Edirne	2663241	4161997	4	9
+Hilly Hotel	Kıyık Cd. No:254, Edirne	2658175	4168079	4	9
+Kalevera Hotel	28. Sk. No:5, Edirne	2657512	4166676	4	4
+Tuna Hotel	65.sokak No : 24, Menteşe	2837223	3717648	4	9
+Lale Hotel	Küçük Çakıl Sok, Hükümet Cd. No: 19, Kaş	2964393	3619808	4	9
+Portofino Hotel	Kayabal Cd. No:82, Marmaris	2823528	3679983	4	9
+Hotel Devamli	Cumhuriyet Cd. No:26, Marmaris	2822999	3680255	4	9
+Majestic Hotel	Ölüdeniz Cd, Fethiye	2912339	3655154	4	9
+Hotel Aqua	İçmeler mahallesi Cumhuriyet caddesi, Sahil Sk. no :25, Marmaris	2823208	3680342	4	9
+Hotel Adler	114. Sk. NO:4, Marmaris	2824263	3683210	4	4
+Amos Hotel	Cumhuriyet Blv. No:47, Marmaris	2824363	3683219	4	9
+Poseidon Hotel	Uzunyalı Cad, 207. Sk. No:114, Marmaris	2825303	3684085	4	9
+Sunway Hotel	209. Sk. No:21 D:15, Marmaris	2825337	3684299	4	4
+Serin Hotel	Kemal Seyfettin Elgin Blv. No:37, Marmaris	2825776	3684610	4	9
+Sonnen Hotel	4, 230. Sk, Marmaris	2825794	3684660	4	4
+Yunus Hotel	228. Sokak 5, Marmaris	2826005	3684725	4	9
+Asdamaris Hotel	178. Sk. No :2, Marmaris	2825478	3684906	4	4
+Myra Hotel	Maraş Cd. No:68, Ortaca	2863734	3682861	4	9
+Ketenci Hotel	Siteler, Kemal Seyfettin Elgin Blv. No:9, Marmaris	2826192	3684929	4	9
+Ceylan Hotel	Kıbrıs Şehitleri Cd. No:56, Osmangazi	2906333	4019551	4	9
+Çarıkçı Hotel	Osmanağa Cd. No: 12, Giresun	3838462	4091815	4	9
+Berg Hotel	Kaunos Sk, Ortaca	2863540	3682835	4	9
+Sirius Hotel	Kemer	3052621	3649618	4	4
+Turay hotel	Tufan Cd. No:61, Ortaca	2863756	3683897	4	9
+Metin Hotel	Maraş Mahallesi, Sulungur Cd, Ortaca	2864019	3683158	4	9
+Hotel Binlik	Sulungur Cd, Ortaca	2864399	3683206	4	9
+Rota Hotel	Demirtaş Sk. No:8, Ortaca	2864471	3683560	4	9
+Smyrna Hotel	Gülpınar Cd. No: 44, Ortaca	2864158	3683715	4	9
+Basar Hotel	Dalyan Şavkar Sok No:26-27, Ortaca	2864351	3682982	4	9
+Bora Hotel	Atatürk Cd, Datça	2768806	3672279	4	9
+Hotel Mare	Hürriyet Cd. No:29, Datça	2768991	3673078	4	9
+Orcey Hotel	85. Sk. No:8, Datça	2768908	3672988	4	4
+Winecity Hotel	Cumhuriyet Caddesi D:No 1, Demre	2998824	3623858	4	9
+Gardenia Hotel	Hükümet Cd. No 41, Kaş	2964466	3619727	4	9
+Gardenia Hotel	Güzelyalı Cd. No:38, Alanya	3198488	3654643	4	9
+Narr Hotel	Küçükçakıl Mahallesi, Hükümet Caddesi, Kaş	2964525	3619689	4	9
+Hotel Kayahan	Koza Sokak 9, Kaş	2964483	3619784	4	9
+Hideaway Hotel	Anfi Tiyatro Sk. No:7, Kaş	2963674	3620013	4	9
+Kent Hotel	Atatürk Blv. No:11, Didim	2727530	3735728	4	9
+Beyond Hotel	Kızılay Cd. No:5, Konak	2713624	3842971	4	9
+Pearly Hotel	Akdeniz Blv. no:104, Konyaaltı	3065117	3687058	4	9
+Olbia Hotel	603. Sk. NO:1, Konyaaltı	3065671	3687437	4	4
+Lissiya Hotel	No:16, Fethiye	2912798	3647046	4	4
+Perdue Hotel	Kizilcakaya Mevkii, D:87, Fethiye	2910918	3648186	4	9
+Nautical Hotel	Kizilcakaya Mevkii, D:88, Fethiye	2910852	3648110	4	9
+Gunduz Hotel	642. Sk. No:22, Konyaaltı	3064967	3687483	4	4
+Konyaaltı HOTEL	552. Sk. No:11, Konyaaltı	3064800	3687226	4	4
+Nirvana Hotel	Fethiye	2894323	3675593	4	4
+Deniz Hotel	Orgeneral Şahap Gürler Cd. No:2, Kadıköy	2902492	4099604	4	9
+Oykun Hotel	1314. Sk, Fethiye	2911146	3666235	4	4
+Aymes Hotel	Foça, 48300, Fethiye	2910896	3666390	4	9
+Simsek Hotel	Fethiye	2911018	3665996	4	4
+Hotel Berlin	sol yanı, Foça mahallesi. 1054 sokak, çalış köprüsü No:28, Fethiye	2910998	3666002	4	9
+Olimpia Hotel	Çalış Plajı No:50, Fethiye	2910907	3666142	4	9
+Hotel Unique	Fevzi Çakmak Caddesi 1, 30. Sk. No: 43/A, Fethiye	2910300	3662203	4	9
+Aygul Hotel	AYGÜL HOTEL, Ölüdeniz Cd. No:2, Fethiye	2912626	3655689	4	9
+Bronze Hotel	Adnan Menderes Cd. No:49, Bodrum	2739756	3703249	4	9
+Tunacan Hotel	TUNACAN HOTEL, 170. Sk No:6, Fethiye	2915147	3657491	4	9
+Celay Hotel	42. Sk. no:9, Fethiye	2915856	3657819	4	4
+Balkaya Hotel	Org. Mustafa Muğlalı Cd. No:31, Fethiye	2914991	3658003	4	9
+Hotel Cypriot	112 Sok No:3, Fethiye	2914576	3657277	4	9
+Ramos Hotel	131. Sk, Fethiye	2914247	3657098	4	4
+Tolay Hotel	191. Sk. No: 10, Fethiye	2913232	3657315	4	4
+Hotel Eroglu	İnönü Blv. No:6, Fethiye	2912200	3662172	4	9
+Hotel Leytur	Ulubatlı Hasan Caddesi Hotel Leytur Ovacık/Ölüdeniz, Fethiye	2915641	3658879	4	9
+Hotel Greenland	Ölüdeniz Sokak:3 No:3, Fethiye	2915722	3659022	4	9
+Pırat Hotel	Kalkan Mahallesi İskele Sokak Marina, No:3, Kaş	2941411	3626355	4	9
+Kalamar Hotel	Yalıboyu mah, Akdeniz Cd. No:51, Kaş	2939969	3626211	4	9
+Hotel Sema	Patara, Kaş	2931876	3627562	4	9
+Hotel Marsala	Çukurbağ Yarımadası, Demokrasi Cd. Melih Temiz Yürek Sk. No:12, Kaş	2959200	3618678	4	9
+Lycia Hotel	Arman Talay Sk. No:20, Kaş	2958966	3618530	4	9
+Amphora Hotel	Kaş	2959538	3618921	4	4
+Gülizar Hotel	414. Sokak 2, Konyaaltı	3063514	3686387	4	9
+Zel Hotel	Barış Manço Cd. No:11, Konyaaltı	3062013	3685131	4	9
+Kybele Hotel	Yerebatan Cd. No:23, Fatih	2897684	4100932	4	9
+Hotel Narcicegi	Narçiçeği Otel, Deniz Cd. 114. Sokak No:39, Kumluca	3045680	3631065	4	9
+Aybars Hotel	Çavuşköy Köyü Yolu No:14 D:241, Kumluca	3046214	3631274	4	9
+Selçukhan Hotel	Beldibi mah.Başkomutan, Atatürk Cd. No:48, Kemer	3056326	3673666	4	9
+Seagull Hotel	Atatürk Cd. No:173, Kemer	3057081	3669448	4	9
+BelSun Hotel	Başkomutan Atatürk cad, 4020 sok, Kemer	3056260	3673201	4	9
+Agon Hotel	karayel cad, 132. Sk. no: 3, Kemer	3056441	3659639	4	9
+Parus Hotel	Karayer Cd. No:7, Kemer	3056468	3659699	4	9
+Nar Hotel	117. Sk. No:9, Kemer	3056393	3660041	4	4
+Moms Hotel	Hürriyet Cd, Kemer	3056220	3655723	4	9
+Kibala Hotel	Ulupınar Alasini mevki no 81, Kemer	3047083	3640581	4	9
+Ekinoks Hotel	No: 82, Çıralı Yolu, Kemer	3047023	3640554	4	9
+Olympia Hotel	Olympos Mevki, Kiliseyakası sokak, 07350, Kumluca	3045638	3638348	4	9
+Odile Hotel	Çıralı Sk No:521, Kemer	3047900	3640962	4	9
+San Simon Hotel	Çıralı Yolu no:92, Kemer	3047490	3640869	4	9
+Mutado Hotel	Gazi Bulvarı, 3927. Sk. No:6 D:1, Muratpaşa	3070090	3691255	4	9
+Exporoyal Hotel	567. Sk. No:53, Muratpaşa	3069870	3689698	4	4
+Hotel Antroyal	Güllük Cd. No:66, Muratpaşa	3069473	3689130	4	9
+Doğan Hotel	Mermerli Banyo Sk. No:5, Muratpaşa	3070491	3688383	4	9
+La Paloma Hotel	Kılınçarslan, Tabakhane Sk, Kaleiçi No:3, Muratpaşa	3070611	3688181	4	9
+Hotel Karyatit	Kadir Paşa Sk. No:7, Muratpaşa	3070654	3688135	4	9
+Privado Hotels	441. Sokak 2, Muratpaşa	3070989	3689148	4	9
+Oscar Hotel	1302. Sk. No:16, Muratpaşa	3070959	3688184	4	4
+Triana Hotel	1330. Sk. No:1, Muratpaşa	3071482	3687529	4	4
+Akra Hotels	Lara Caddesi 24, Muratpaşa	3072606	3686431	4	9
+Delta Hotels	Sirinyali Mahallesi, Lara Caddesi No 40 , Muratpasa	3073241	3685836	4	9
+Delta Hotels	Merkez Mahallesi Ayazma Caddesi Cuha Sokak No.3, Kagithane	2898044	4108292	4	9
+Qinn Hotels	1537. Sk. No:19, Muratpaşa	3074647	3685323	4	4
+Esperanza Hotel	2293. Sk, Muratpaşa	3080215	3685205	4	4
+RuinAdalia Hotel	Barbaros Mah. Hesapçı Sok, Kaleiçi No:18, Muratpaşa	3070725	3688412	4	9
+Tuvana Hotel	Karanlık Sokak 18, Muratpaşa	3070612	3688583	4	9
+Hotel Twenty	İmaret Sk. No:9, Muratpaşa	3070703	3688667	4	9
+Crystal Hotels	Havaalanı Yolu 11. km, Serik Cd. No: 113, Kepez	3079132	3692359		9
+Rubi Hotel	No:4, Konak Cd No:15, Alanya	3177304	3661652	4	9
+Balik Hotel	1, Atatürk Blv. No:220, Alanya	3197238	3655449	4	9
+Nagidos Hotel	Kumtepe Mevkii, Beyreli Mahallesi Alparslan Türkeş Bulvarı, Yat, Bozyazı	3294366	3610336	4	9
+AnemurİOn Hotel	ALPARSLAN TÜRKKEŞ BULV. KUM TEPE MEVK, Bozyazı	3294322	3610279	4	9
+Ünlüselek Hotel	Fahri Görgülü Caddesi, Anamur	3285807	3606359	4	9
+Hotel Rumana	Mehmet Akif Ersoy Cad, Anamur	3285566	3606382	4	9
+Ergün Hotel	Ergün Otel, Alabacak Sk. No:1, Alanya	3199738	3654269	4	9
+Meryan Hotel	Meryan Hotel, Alara Turizm Merkezi No:269, Alanya	3165428	3666311	4	9
+Selcuklu Hotel	kızılalan sk no:6, Ermenek	3290474	3662810	4	9
+Kahya Hotel	Saray Mahallesi Nergiz Sokak, Güzelyalı Cd. No:24, Alanya	3198631	3654565	4	9
+Gallion Hotel	Atatürk Blv. No:109, Alanya	3198766	3654638	4	9
+Alin Hotel	Hacıhamdioğlu Cd, Alanya	3198750	3654502	4	9
+Gunaydin Hotel	Kültür Cd, Alanya	3199574	3654263	4	9
+Temiz Hotel	İskele Caddesi 8, Alanya	3199795	3654096	4	9
+Effe Hotel	Susanoğlu Yapraklı Koy, Silifke	3409001	3641756	4	9
+Alluvi Hotel	Avcılar Sk no:6, Erdemli	3414318	3646067	4	9
+Gold Hotel	Şair Haşmet Sok. No:11, Fatih	2895890	4100861	4	9
+Büyük Hotel	Eşref Kahvecioğlu Cd. No:2, Alanya	3200790	3654404	4	9
+Buyuk Hotel	İnönü Blv. No:55, Melikgazi	3548646	3871776	4	9
+Ak Hotel	Mahallesi, İmamdayı Sk. No:4, Alanya	3201189	3654506	4	9
+Arsi Hotel	Selam Sk. No:13, Alanya	3202097	3654283	4	9
+Acar Hotel	Fatih Cd. No:13, Alanya	3203694	3653616	4	9
+Semiz Hotel	18. Sk. No:7, Alanya	3203796	3653426	4	4
+Aktas Hotel	İstiklal Cd. No:126, Akdeniz	3462323	3679610	4	9
+Michell Hotel	Kestel Bld, Alanya	3206263	3651762	4	9
+Vista Hotel	39600. Sk. No:10, Mezitli	3451696	3673361	4	4
+Drita Hotel	Gazipaşa Cd. No:30, Alanya	3212033	3646431	4	9
+Özyiğit hotel	cumhuriyet mah. ulusal egemenlik bulvarı, Gazipaşa	3231168	3627100	4	9
+Nobel Hotel	İstiklal Cd. No:73, Akdeniz	3462624	3679796	4	9
+Othello Hotel	İstiklal Cd. İleri İlköğretim Okulu yanı, 5248. Sk. No:3, Akdeniz	3462951	3680095	4	9
+Noax Hotel	Gazi Mustafa Kemal Blv. 275 / A, Yenişehir	3461300	3679140	4	9
+Hostapark Hotel	Kuvayi Milliye Cd. No:90-A, Akdeniz	3462430	3680415	4	9
+Marde Hotel	H. Okan Merzeci Bulvarı No:580, Yenişehir	3457378	3678472	4	9
+Kar Hotel	Galomat Mevkii, Çaykara, Trabzon	4027777	4062049	4	9
+Gondol Hotel	Mithatpaşa Mahallesi 114.cad. GONDOL OTEL, Gazi Mustafa Kemal Bulvarı, Akdeniz	3463752	3681216	4	9
+Febeach Hotel	Side, Ilıca Mahallesi Sahil Caddesi, Kumköy Cd, No: 230/1, Manavgat	3137221	3679560	4	9
+Dosi Hotel	1132. Sk. no:8/1, Manavgat	3138119	3679200	4	4
+Palmiye Hotel	No:, Ali Fuat Cebesoy Blv, Şehitkamil	3737524	3707198	4	9
+Nil Hotel	Tavukçu Fethi Sok. No:21, Şişli	2898659	4105246	4	9
+Nil Hotel	Başaralı Cd. No:26, Meram	3249624	3787135	4	9
+Svalinn Hotel	Akçay Cd. No:172, Gaziemir	2713482	3833166	4	9
+Extenso Hotel	Akçay Cd. No:218, Gaziemir	2713620	3832635	4	9
+Viona Hotel	Tunç Sk. No:2, Narlıdere	2693737	3838387	4	9
+Lizbon Hotel	Mithatpaşa Cd. No:885, Narlıdere	2692510	3838396	4	9
+Hotel Akbulut	Milli Park Cd. No:47, Kuşadası	2721836	3771401	4	9
+Melike Hotel	OTEL MELİKE, 9. Sk. NO: 46, Kuşadası	2724049	3784102	4	9
+Carina Hotel	Yılancı Burnu Sk No:1, Kuşadası	2724792	3785688	4	9
+Palmin Hotel	Kuşadası	2724665	3784007	4	4
+Arora Hotel	deniz sitesi çıkmazı no:10, Kuşadası	2726572	3781966	4	9
+Hotel Altinersan	5. Sokak 6, Didim	2727690	3735702	4	9
+LIV Hotel	Karaincir, Akyarlar, Bodrum	2730098	3697404	4	9
+No 81 Hotel	Göltürkbükü Mah. Keleşharım Cad. 104. Sok. No, D:6, Bodrum	2737825	3713547	4	9
+Daphnis Hotel	37. Sokak, Akdeniz Cd. No: 1, Bodrum	2738837	3711953	4	9
+Babana Hotel	29th Street, Akdeniz Street No: 5, Bodrum	2739265	3711864	4	9
+Madda Hotel	Gölköy Mah. Sahil Sokak No:56, Bodrum	2739227	3711960	4	9
+Hotel Stella	Bezirgan Sk. No:44, Kuşadası	2725315	3786035	4	9
+Saturn Hotel	Ant Sk. No:, 18. Sokak, Kuşadası	2726814	3785944	4	9
+Avwan Hotel	8787/4. Sokak 29, Çiğli	2704445	3850966	4	9
+Nazar Hotel	Şht. Polis Metin Tavaslıoğlu Cd. No:34, Selçuk	2736991	3795272	4	9
+Hotel Akay	AKAY HOTEL, 1054. Sk. No:3, Selçuk	2736605	3795171	4	9
+Ayasoluk Hotel	1051. Sk. NUMARA:12, Selçuk	2736758	3795027	4	9
+Nicea Hotel	Uğur Mumcu Sevgi Yolu Sokak 14, Selçuk	2736852	3794946	4	9
+Key Hotel	Atatürk Cd. No:1, Konak	2713119	3842371	4	9
+Zeniva Hotel	Kızılay Cd. No:1, Konak	2713588	3842911	4	9
+Renaissance Hotels	Gazi Osman Paşa Bulvarı 16, Konak	2713565	3842665	4	9
+Omur Hotel	Sakarya Cd. No:1, Edremit	2692546	3958414	4	9
+Aterna Hotel	Uğur Mumcu Cd. NO:7 SK:407, Dikili	2688471	3908939	4	9
+Agz Hotel	321. Sk. No:7, Dikili	2688828	3907850	4	4
+Emen's Hotel	1364. Sk. No:4, Konak	2714036	3842295	4	4
+Walk In Hotel	9 Eylül Myd No:2, Konak	2714274	3842329	4	9
+Greymark Hotel	Mürselpaşa Blv. No:8, Konak	2714482	3842387	4	9
+Armis Hotel	Mürselpaşa Blv. No:157, Konak	2714868	3842474	4	9
+Asude Hotel	Atatürk Blv. No:111, Bergama	2716515	3910301	4	9
+Anil Hotel	Hatuniye Cd. No:4, Bergama	2717691	3911651	4	9
+Berksoy Hotel	Berksoy Hotel, Atatürk Blv. No:128, Bergama	2715977	3910098	4	9
+Serpina Hotel	Mister Hadi Sk. no1, Bodrum	2740839	3703246	4	9
+Merih Hotel	Atatürk Cd. 94/1, Bodrum	2743830	3703272	4	9
+Hot Pub	Eski Hükümet Sk. No:22, Bodrum	2743114	3703536		9
+Lvzz Hotel	3159. Sk No: 4/1, Bodrum	2743307	3704261	4	4
+Laden Hotel	Eski Türk Sk. No:2, Bodrum	2743429	3704019	4	9
+Atrium Hotel	Üçkuyular Caddesi 31, Bodrum	2743583	3703590	4	9
+Su Hotel	1201. Sokak, Turgut Reis Cd, Bodrum	2742755	3703822	4	9
+Hotel Torbahan	Mustafa Kemal, Atatürk Cd. No:159, Bodrum	2745481	3708609	4	9
+Efeler Hotel	73. Sk. No:13, Efeler	2784648	3783950	4	4
+Giritligil Hotel	Konuk Cd. no:8, Şehzadeler	2743338	3861461	4	9
+Fayton Hotel	648 SOK NO:18, Akhisar	2779779	3891376	4	9
+Nysa Hotel	Çamlı Tepe Küme Evleri, Sultanhisar	2815564	3789501	4	9
+Kaunos Hotel	Cengiz Topel Cd. No:29, Köyceğiz	2868354	3695750	4	9
+Kaya Hotel	Molla Gürani Millet Caddesi, Fındıkzade Sok. No: 86, Fatih	2893973	4101244	4	9
+Liman Hotel	Liman Sk. No:3, Ula	2832479	3705145	4	9
+Totelya Hotel	Atatürk Cd. No:33, Ula	2832233	3705496	4	9
+Baga Hotel	Gümrük Sokak No 3, Ula	2831207	3705167	4	9
+Willmont Hotel	20049. Sk, Karesi	2784578	3965909	4	4
+Koza Hotel	Atatürk Blv. No36, Nilüfer	2884112	4022802	4	9
+Kavala Hotel	Pamukkale Cd. No:17, Nilüfer	2884648	4022371	4	9
+Perama Hotel	Ordu Cd. No:24/1, Bandırma	2796865	4035062	4	9
+Merlin Hotel	Beyaz Zambak Sk. No:16, Bakırköy	2887675	4097797	4	9
+Hotel İşçen	Mektep Sk, Mustafakemalpaşa	2840991	4003734	4	9
+Hotel Avşa	Deniz Sk, Marmara	2749700	4051539	4	9
+Hande Hotel	Setboyu Sk. No:17, Mustafakemalpaşa	2841235	4003439	4	9
+Hotel Yayoba	malkara yolu 4.km, Süleymanpaşa	2744381	4094686	4	9
+The Berussa Hotel	No:, Uludağ Cd. No:16, Osmangazi	2901611	4019590	4	9
+Hotel Anatolia	Zübeyde Hanım Cd. No 1, Osmangazi	2902267	4020253	4	9
+Safran Hotel	Osmangazi Mahallesi, Ortapazar Cad 9, 9. Ara Sk. No:3	2905740	4018579	4	9
+Almira Hotel	Ulubatlı Hasan Blv. No:7, Osmangazi	2905773	4019770	4	9
+Artic Hotel	Maksem Cd. No:95/B, Osmangazi	2906135	4018318	4	9
+Cesmeli Hotel	Gümüşçeken Cd. no:6, Osmangazi	2906576	4018362	4	9
+Güner Hotel	General, Gn. Şükrü Nailli Cd. No:10, Yıldırım	2907090	4017960	4	9
+Adranos Hotel	No:, Aysel Sk. No:12, Nilüfer	2894889	4021192	4	9
+Broyt Hotel	Bağdat Cad. No: 290, Kadıköy	2906524	4096840	4	9
+Rodosto Hotel	Tekirdağ Limanı, Süleymanpaşa	2751555	4097656	4	9
+Magia Hotel	Prof. Dr. Mehmet Safa Karatay Sokağı No: 6, Avcılar	2872055	4097141	4	9
+Gardan Hotel	Zafer Cd. no:4/B, Beylikdüzü	2865458	4100142	4	9
+Loss Hotel	Fatih Cd. No:73, Esenyurt	2866433	4100787	4	9
+Vespia Hotel	Haramidere Cd. No: 6 D:8, Beylikdüzü	2866467	4100634	4	9
+Midmar Hotel	Mithatpaşa Caddesi 25, Bahçelievler	2882677	4100201	4	9
+Rox Hotel	&, Bahçelievler Merkez Çobançeşme Mah, Kımız Sokaği No:24	2882801	4099319	4	9
+Alrazi Hotel	Birlik Cd. No: 8, Küçükçekmece	2879551	4099148	4	9
+STS HOTEL	Turgutbey Caddesi 52, Lüleburgaz	2735410	4140984	4	9
+Operla Hotels	Kıbrıs Caddesi 169, Arnavutköy	2873957	4119914	4	9
+Berr Hotel	Akdeniz Cd. No:78, Fatih	2894396	4101777	4	9
+Hotel Vicenza	Fevziye Cd. No:3, Fatih	2895726	4101228	4	9
+Valens Hotel	Sorguççu Sok. NO 4, Fatih	2894918	4100906	4	9
+Hotel Sila	Fatih	2895045	4101057	4	4
+Hotel Zagreb	Kemalpaşa Mahallesi, Gençtürk Caddesi, Çukurçeşme Sokak, Şehzadebaşı, Fatih	2895566	4101104	4	9
+Guven Hotel	Oylat Cd No:8, İnegöl	2958682	3992772	4	9
+Sagcanlar Hotel	Mermerciler Cd. No:25, Fatih	2895384	4100512	4	9
+Selenay Hotel	Tavşantaşı Sk. No:12, Fatih	2896206	4100782	4	9
+Hanna Hotel	Dullar Çk. No:3, Fatih	2892755	4101891	4	9
+Monaco Hotel	Şair Fitnat Sk. No:20, Fatih	2895831	4100854	4	9
+Hotel Venera	Mesihpaşa Cd. No:72, Fatih	2895872	4100809	4	9
+Darkhill Hotel	Koca Ragıp Paşa Caddesi 9, Fatih	2895945	4100893	4	9
+Hotel Bazaar	Ordu Cd. No:59, Fatih	2895798	4100945	4	9
+Hotel Sahinler	Koska Cd. No:8, Fatih	2895746	4100887	4	9
+Martinenz Hotel	Koska Cd. No:6, Fatih	2895737	4100911	4	9
+Eyfel Hotel	Kurultay Sk. 19 A No:19, Fatih	2895819	4101034	4	9
+Hotel Sureyya	Ahmet Şuayip Sk. No:14, Fatih	2895788	4101072	4	9
+Kecik Hotel	Fethibey Cd. No:6, Fatih	2895740	4101046	4	9
+Barin Hotel	Fevziye Cd. No:7, Fatih	2895680	4101170	4	9
+Klas Hotel	Harikzedeler Sk. No:34, Fatih	2895838	4101158	4	9
+Hotel Genova	Zeynep Kamil Sk. 5-7, Fatih	2895915	4101102	4	9
+Elibol Hotel	Tavşantaşı Sk. No:10, Fatih	2896209	4100787	4	9
+Hotel Topkapi	Oğuzhan Cd. No:20, Fatih	2893982	4101389	4	9
+Elan Hotel	Ardeşen belediyesi yanı, Atatürk Cd. NO: 130/A	4099195	4119238	4	9
+RUZ Hotels	GALATA TAKSİM ISTIKLAL, General Yazgan Sk. No:6, Beyoğlu	2897429	4102893	4	9
+Fer Hotel	Türbedar Sk. No: 12, Fatih	2897292	4100978	4	9
+Hotel Nena	Klodfarer Cd. No:6, Fatih	2897333	4100792	4	9
+Rast Hotel	Klodfarer Cd. No:4, Fatih	2897336	4100803	4	9
+Sultanhan Hotel	Piyer Loti Cd. No:7, Fatih	2897281	4100763	4	9
+Kupeli Hotel	Emin Sinan Hamamı Sk. No:4, Fatih	2897060	4100708	4	9
+Miran Hotel	Gedikpaşa Camii Sok. No:66, Fatih	2897153	4100739	4	9
+The Gift Hotel	Yolcuzade İskender Cd. No22, Beyoğlu	2897015	4102707	4	9
+Galatahan Hotel	Bankalar Cd. NO:22, Beyoğlu	2897247	4102442	4	9
+Aprilis Hotel	Binbirdirek Mah.peykhane Sok. No:4 Cemberlitas, Fatih	2897156	4100774	4	9
+Enderun Hotel	Tiyatro caddesi Esirci Kemalettin sokak, Gedikpaşa Cd. No:4, Fatih	2896591	4100704	4	9
+Lika Hotel	Kadırga Hamamı Sk. no.18, Fatih	2896845	4100553	4	9
+Fors Hotel	Kadırga Hamamı Sk. No:10, Fatih	2896876	4100554	4	9
+Hotel Bronte	Cilavcı Sok. No: 19, Fatih	2896602	4100546	4	9
+Baykal Hotel	Üsklüplü Cd, Fukara Babası Sk. No:3/a, 34083, Fatih	2896039	4102326	4	9
+Lucky Hotel	Yoğurtçu Nuri Sk. No:7, Fatih	2896290	4102002	4	9
+Hotel Mosaic	Vidinli Tevfikpaşa Cd. NO:21, Fatih	2895823	4101200	4	9
+Asmali Hotel	Mustafapaşa Sok. No:25, Fatih	2897489	4100308	4	9
+Mula Hotel	Çayıroğlu Sk. No:46, Fatih	2897530	4100291	4	9
+Katelya Hotel	Oğul Sokağı No: 21, Fatih	2897575	4100313	4	9
+Hotel Sphendon	Akbıyık Değirmeni Sk. No:44, Fatih	2897709	4100329	4	9
+Perapolis Hotel	No:, Amiral Taftil Sok. No:42, Fatih	2897926	4100389	4	9
+Avicenna Hotel	Cankurtaran Mahallesi, Mehmet Ağa Cd. no:19, Fatih	2897978	4100415	4	9
+Osmanhan Hotel	Çetinkaya Sk. No:1, Fatih	2898035	4100515	4	9
+Acra Hotel	Mimar Mehmet Ağa Cad./amiral Tafdil Sok. Acra Hotel No:5, Fatih	2898012	4100455	4	9
+Hotel Sümengen	Mimar Mehmet Ağa Caddesi 9, Fatih	2898030	4100436	4	9
+Historia Hotel	Mimar Mehmet Ağa Caddesi 11, Fatih	2897992	4100440	4	9
+Sarnıç Hotel	Küçük Ayasofya Cd. No:26, Fatih	2897551	4100381	4	9
+Anthemis Hotel	Hacı Tahsin Bey Sk. No:11, Fatih	2897519	4100864	4	9
+Nomade Hotel	Ticarethane Sokak 15, Fatih	2897629	4100837	4	9
+Premist Hotel	İshak Paşa Cd. No: 12 D:14, 16, Fatih	2898185	4100626	4	9
+Side Hotel	Utangaç Sk. No:22 No:20, Fatih	2897972	4100623	4	9
+Royan Hotels	Akbıyık Cd. No:42, Fatih	2898031	4100569	4	9
+Spinel Hotel	Terbıyık Çıkmazı Sokak 6, Fatih	2898164	4100562	4	9
+Bebek Hotel	Cevdetpaşa Caddesi 34, Beşiktaş	2904418	4107790	4	9
+Glamour Hotel	Vezir Camii Çıkmazı Sokak 4, Fatih	2897632	4101449	4	9
+Safir Hotel	İpekyolu Üzeri, Sani Konukoğlu Blv. D:No : 38, Şehitkamil	3736588	3708023	4	9
+Askoç Hotel	İstasyon Arkası Sk. No:15, Fatih	2897789	4101460	4	9
+Hotel Evsen	İbn-i Kemal Cd. No:9, Fatih	2897725	4101286	4	9
+Hotel Akçınar	serdar Sok, Nöbethane Cd. No:12, Fatih	2897733	4101419	4	9
+The Maestro Hotel	Meclis-i Mebusan Cd. No: 45, Beyoğlu	2898820	4103005	4	9
+Cihangir Hôtel	Aslan Yatağı Sok. No:17, Beyoğlu	2898540	4103341	4	9
+Innpera Hotel	Sıraselviler Cd. 15a, Beyoğlu	2898496	4103574	4	9
+Hammamhane Hotel	Çukur Cuma Cd. No:45, Beyoğlu	2898056	4103176	4	9
+The Soul Hotel	Faik Paşa Cd. No:28, Beyoğlu	2898029	4103199	4	9
+Numi Hotel	Rumeli Cd. No:104 D:1, Şişli	2898586	4105413	4	9
+Adelmar Hotel	Dolapdere Cd. No:217, Şişli	2898676	4105085	4	9
+Regard Hotel	Bozkurt Mahallesi Dolapdere Caddesi, Dere 2 Sok. No:7, Şişli	2898656	4105082	4	9
+Feronya Hotel	Abdülhak Hamit Cd. no:58, Beyoğlu	2898364	4104091	4	9
+Riva Hotel	Aydede Caddesi 8, Beyoğlu	2898515	4103923	4	9
+Hotel Crystal	Recep Paşa Cd. No:10, Beyoğlu	2898555	4103997	4	9
+Lamartine Hotel	Lamartin Cd. No:25, Beyoğlu	2898471	4103957	4	9
+The Elegant Hotel	Bestekar Nihat İncekara Sok. No:9, Eyüpsultan	2893054	4104859	4	9
+Selini Hotel	Zümrüt Sk. No:64, Eyüpsultan	2891974	4115834	4	9
+Hotel Favori	Matbaacı Osmanbey Sokak 11, Şişli	2898858	4105506	4	9
+Halifaks Hotel	Küçük Bahçe Sk. No:25, Şişli	2898874	4105696	4	9
+Lampa Hotel	Opr. Raif Bey Sk. No:35, Şişli	2898871	4106002	4	9
+BUKE HOTEL	Samanyolu Sokak 82, Şişli	2898768	4105764	4	9
+Upsuites Hotel	Kore Şehitleri Cd. No: 18, Şişli	2901169	4107237	4	9
+A'Jia Hotel	Halide Edip Adıvar Caddesi 27, Beykoz	2906689	4110315	4	9
+Mellday Hotel	Turan Güneş Cd. No:55, Pamukkale	2909075	3778348	4	9
+Yıldızhan Hotel	Menderes Cd. 11/A, Pamukkale	2911760	3791871	4	9
+Hotel Sahin	Traverten Sk. No: 13, Pamukkale	2912104	3791871	4	9
+Ayapam Hotel	Bahçe Sk. No:2/1, Pamukkale	2911813	3791811	4	9
+Basak Hotel	Şerafettin Cd. No:45, Karatay	3249574	3787325	4	9
+Garre Hotel	Köprübaşı Cd. No:10, Karatay	3250220	3787365	4	9
+Baykara Hotel	İstanbul Cd. No:133, Karatay	3250129	3787405	4	9
+Hotel Köşk	Rasim Erel Cd. No:1, Ereğli	3404890	3751210	4	9
+Hotel Ney	Azizeye Caddesi, Ayan Bey Sk. No:13, Karatay	3250284	3787196	4	9
+Balikcilar Hotel	Mevlana Sokak 2, Karatay	3250381	3787019	4	9
+Rumi Hotel	Fakıh Sk. No:3, Karatay	3250467	3787216	4	9
+Hotel Artan	Kutlubey Kutlubey Mah. 1006 Sok, Kafeler Caddesi İçi No:12/B, Isparta	3055566	3776545	4	9
+Çakabey Hotel	Demirci Sk. no:1E, Uşak	2940400	3867844	4	9
+Nest Hotel	Fatih Cd. No:93, Uşak	2941084	3867889	4	9
+Kremon Hotel	Muhsin Yazıcıoğlu Cd No:20, Uşak	2940936	3867010	4	9
+Maykon Hotel	İsmet İnönü Blv, Çivril	2973697	3830195	4	9
+SRF Hotel	Reşadiye Esnafı Sokak 39, Odunpazarı	3051411	3977348	4	9
+Tymbris Hotel	Komsoy Sk. No:10, Tepebaşı	3051422	3978042	4	9
+Marwa Hotel	Asarcıklı Cd. No:80, Odunpazarı	3052533	3977354	4	9
+HOTEL Psidia	Mescit Cd. No:2, Yalvaç	3118153	3829432	4	9
+Hotel Mds	Sivrihisar Caddesi 25, Polatlı	3214191	3958426	4	9
+Mirel Hotel	İnönü Cd. No:35 D:35, Ereğli	3404919	3751219	4	9
+Özkoçlar Hotel	Atatürk Caddesi No:13/A, Ereğli	3405503	3750745	4	9
+Nenessa Hotel	Ebulfeyz Elçibey Cd. 42/A, Aksaray	3402013	3836931	4	9
+Süvari Hotel	800. Sk. No:3, 68100, Aksaray	3402382	3837101	4	4
+Sedef Hotel	Turhan Cemal Beriker Blv. No: 95, Seyhan	3531488	3699229	4	9
+Taskonaklar Hotel	Gedik Sk. No:8, Nevşehir	3480529	3862757	4	9
+Caldera Hotel	Karlık Sk. No:6, Nevşehir	3480401	3862973	4	9
+Ciner Hotel	Çiner Cd, Nevşehir	3483393	3864947	4	9
+Miras Hotel	MİRAS HOTEL, Ünlü Sk. No: 24, Nevşehir	3483188	3864191	4	9
+Heybe Hotel	Merkez Nevşehir TR, Uzundere Cad No:27	3482638	3864319	4	9
+Gevher Hotel	Necip Fazıl Blv. NO:39, Melikgazi	3548214	3871609	4	9
+Masel Hotel	Adnan Kahveci Blv. No:46, Çukurova	3531969	3703393	4	9
+Ulasan Hotel	Konya Yolu 3, Gölbaşı	3280293	3975569	4	9
+Kronos Hotel	Gaziosmanpaşa Mah. Sahil Yolu Cad, Ankara Konya Yolu No:363 No:2, Gölbaşı	3280395	3977465	4	9
+Hotel golpark	Ankara Cd. no:118/1, Gölbaşı	3280608	3979199	4	9
+Dafne Hotel	1545. Sk. No:7, Çankaya	3281028	3988572	4	4
+Grandwork Hotel	Hoşdere Cd. No:142, Çankaya	3284676	3988948	4	9
+Hotel Monec	Esat Özoğuz Sk. No:5, Çankaya	3282647	3984945	4	9
+Hotel Midi	40, Andrey Karlov Sok, Çankaya	3285287	3989104	4	9
+Days Hotel	Abidin Daver Sk. No:33, Çankaya	3285282	3988272	4	9
+Esila Hotel	Gazi Mustafa Kemal Blv. No:109, Çankaya	3284353	3993159	4	9
+Buğday Hotel	İstanbul Cd. No:18, Altındağ	3284812	3994193	4	9
+Hotel Akyüz	Rüzgarlı Cd. no: 22, Altındağ	3285037	3994292	4	9
+Manhattan Hotel	Kazım Karabekir Cd. No:74, Altındağ	3284944	3994638	4	9
+Evrim Hotel	Hacı Bektaş'ı Veli Bulvarı No:78/1, Hacıbektaş	3455757	3894943	4	9
+Altınpark Hotel	Güllübahçe Cd. No:301, Melikgazi	3541824	3874158	4	9
+Bent Hotel	Atatürk Blv. no:40, Kocasinan	3548146	3872352	4	9
+Pietra Hotel	Tiflis Cd. No:16, Çankaya	3286456	3987441	4	9
+Peracity Hotel	Rüzgarlı Cd. No:10, Altındağ	3285282	3994337	4	9
+SPOR HOTEL	Rüzgarlı Caddesi 6, Altındağ	3285342	3994359		9

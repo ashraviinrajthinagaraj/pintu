@@ -1,0 +1,401 @@
+#3_200_10 3_203_5 3_202_8 3_205_4 3_199_12 3_203_6 3_206_4 3_200_12 3_206_3 3_200_13 3_204_5 3_202_5 3_202_6 3_203_12 3_203_7 3_206_9 3_228_8 3_206_10 3_220_3 3_204_12 3_207_2 3_232_11 3_202_9 3_204_4 3_203_4 3_201_9 3_220_2 3_206_7 3_206_8 3_235_8 3_201_10 3_201_7 3_201_8 3_202_10 3_232_12 3_201_11 3_202_7 3_205_3 3_200_11 3_204_11 3_201_12 3_205_11 3_202_11 3_207_3 3_204_6 3_204_7 3_203_8 3_203_9 3_206_2 3_203_10 3_203_11 3_204_8 3_204_9 3_204_10 3_208_3 3_205_5 3_208_2 3_207_4 3_205_7 3_205_6 3_206_5 3_207_5 3_206_6 3_205_9 3_205_10 3_236_11 3_206_11 3_208_5 3_209_4 3_221_2 3_221_3 3_222_2 3_223_2 3_223_3 3_222_4 3_222_5 3_223_5 3_223_4 3_222_3 3_224_4 3_225_3 3_225_4 3_224_5 3_225_5 3_226_6 3_219_3 3_227_9 3_227_8 3_227_7 3_226_4 3_227_4 3_231_10 3_231_11 3_229_5 3_228_6 3_228_7 3_232_10 3_229_9 3_232_9 3_233_8 3_233_11 3_233_10 3_228_9 3_230_9 3_230_10 3_229_7 3_230_7 3_234_8 3_234_13 3_234_12 3_234_11 3_235_11 3_237_10 3_238_10 3_237_8 3_236_10 3_236_8 3_236_9 3_232_13 3_233_13 3_233_12
+Restoran Sekinchan	1395, Jalan Young, Pelabuhan Klang	10142109	301253	1	9
+Sekeping Tenggiri	No. 48, Off, Kuala Lumpur, Jalan Tenggiri	10166970	312162	4	9
+Kafe Empat Sekawan	BLOK 19, Medan Kampung Relau, Bayan Lepas	10029424	533363	2	9
+Sekolah Kebangsaan Jelempok	Kampung Jelempok, Kurong Anai	10028661	640451	10	9
+SK Seksyen 20	Jalan Rama-Rama 20/2, Shah Alam	10154112	305524	10	9
+Kuppi & Sekut Caffe	Lot G-13, I-Residence, Seksyen 4, Persiaran Surian, Petaling Jaya	10158241	315046	2	9
+Masjid Sungai Sekamat	Jalan Cheras	10177554	302059	8	9
+Sek Yuen Restaurant	313, Jln Pudu, Bandar Kuala Lumpur	10171209	313568	1	9
+Sek Xi Chan	15, Jalan Nagor, George Town	10032638	542153	1	9
+Sekolah Kebangsaan Jeliang	Jalan Baru, Senggang	10087476	462438	10	9
+Sekolah Kebangsaan Nyior Chabang	Sekolah Kebangsaan Nyior Chabang, Bohor	9974876	636290	10	9
+Sekolah Menengah Kebangsaan Abi	Abi	10020586	649495	10	4
+Family Mart Seksyen 7	Seksyen 7, Shah Alam	10148936	306781	1	9
+Sekolah Sultan Alam Shah	327, Jalan Alamanda, Putrajaya	10171154	294654	10	9
+Sekolah Rendah Islam Awfa	355 & 356, Lor Haruan 5/8, Rasah	10191857	270161	10	9
+Sekolah Kebangsaan Leftenan Adnan	Jln Sungai Ramal, Kajang	10176794	298706	10	9
+Sekolah Menengah Stella Maris	D/A Anthony's Church Jalan Robertson, Kuala Lumpur, Bandar Kuala Lumpur	10170332	314346	10	9
+Sekolah Kebangsaan Bukit Bandaraya	SK Bukit Bandaraya,, Jalan Bangkung, Kuala Lumpur	10167092	313788	10	9
+Sekolah Kebangsaan Nong Chik	Jalan Nong Chik, Johor Bahru	10373750	146718	10	9
+Sekolah Kebangsaan Parit Penghulu	KG PARIT PENGHULU, Sungai Rambai	10250175	213603	10	9
+Sekolah Kebangsaan Kota Masai	Jalan Jambu, Kota Masai, Pasir Gudang	10395036	148756	10	9
+Sekolah Kebangsaan Bandar Maharani	Lorong Taha Sharif, Muar	10256904	204425	10	9
+TYREPLUS - LNP Autocare Sdn Bhd (Sek. 9)	No 1-G, Jalan 9/9c, Seksyen 9 Bandar Baru Bangi	10175236	295984	28	9
+Sekolah Menengah Agama Kuala Klawang	Jalan Masjid Lama, Kuala Klawang	10207262	293787	9	9
+Sekolah Jenis Kebangsaan Choong Wen	Bt 4 1, 2, Old Klang Rd, Kuala Lumpur	10167638	309308	10	9
+Sekolah Menengah Agama Persekutuan Kajang	Batu 13, Jalan Cheras, Kajang	10178183	301723	10	9
+TYREPLUS - LNP Autocare Sdn Bhd (Sek. 7)	7 No. 59, Jln 7/7a, Seksyen, Bandar Baru Bangi	10177344	297118	28	9
+Sekolah Kebangsaan Puncak Alam 2	Jalan, Lrg Gugusan Alam 7/1, Puncak Alam	10142609	322670	10	9
+Sekolah Kebangsaan Seri Kota Puteri	Jalan Bayan, Bandar Baru Kota Puteri, Masai	10385275	149874	10	9
+Sekolah Agama Taman Bukit Dahlia	Persiaran Dahlia 1, Pasir Gudang	10390104	148435	10	9
+Sekolah Menengah Sains Kuching Utara	Lot 2666, Lorong Matang Jaya 6A10, Kuching	11030314	158253	10	9
+Sekolah Menengah Kebangsaan Sultan Abdul Samad	15, Jln Landasan, Kapar	10145866	304634	10	9
+Ole-ole Seksyen 18 Shah Alam	Ole-Ole, 7 Jalan Pinang A 18/A, Shah Alam	10151736	304376	3	9
+DTOX Car Service PJ Seksyen 8	2, Lorong 8/1d, Petaling Jaya	10164182	309996		9
+Sekolah Menengah Teknik Kuala Terengganu- Rasmi	Sekolah Menengah Teknik Kuala Terengganu Jln Lapangan Terbang , Kuala, Kuala Nerus	10309299	536320	11	9
+Sekolah Menengah Sains Tun Syed Sheh Shahabudin	34, Jln Damai, Bukit Mertajam	10047421	534166	10	9
+SeaLion Firefly Concept Hotel K.Selangor/Sekinchan 瓜雪/适耕庄 海狮萤火虫概念酒店	21 Jalan Seri Temenggung 3, Kuala Selangor	10125947	332997	4	9
+Empat Sekawan	Jalan Sentral Jaya, Perai	10043462	534082	2	9
+Sek Bao	14A, Jalan Eko Botani 3/2, Iskandar Puteri	10361826	144071	2	9
+Sekilau Donut	Swiss Garden Residence Shopping Lot, Balok	10336419	390216	33	9
+Geylang Sekama	Section 60, 323, Sekama Road, Sectin 60, 323, Sekama Road, Kuching	11036654	154782	2	9
+Sekolah Al Furqan	2a, Jalan Kota Raja M 27/M, Shah Alam	10156412	301366	10	9
+Sekolah Kebangsaan SS19	Jln SS19/6, Subang Jaya	10157665	306600	10	9
+Sekolah Integrasi As-Syakirin	14, Jalan G, Shah Alam	10155447	308804	10	9
+Sekolah Al-Faizeen	No.1, Jalan P18 F, Putrajaya	10169921	291724	10	9
+Thai Hou Sek	Lot S132, 2nd Floor, 1 Utama Shopping Centre, No.1, Lebuh Bandar, Petaling Jaya	10161559	314795	1	9
+Sekolah Memandu Mazris	1, Jalan 1/2a, Bandar Baru Bangi	10176775	294301	10	9
+Sekolah Kebangsaan Beranang	Jalan Bukit Kepong, Beranang	10187106	286859	10	9
+Sekolah Seri Suria	Lot 271, Jalan Hulu Langat	10180051	310282	10	9
+Sekinchan Fish Head	24, 8, Jalan 18, Kuala Lumpur	10174550	310594	1	9
+Sekeping Kong Heng	75 Jalan Bandar Baru Tambun, Ipoh	10107773	459641	2	9
+Sekinchan Kayapo 适耕庄加椰婆海鲜餐馆	Site B, 187-247, Lrg 4 Site C, Sekinchan	10110570	350567	1	9
+Sekolah Kebangsaan Jernang	RPS JERNANG SUNGKAI	10141916	405100	10	9
+Sekolah Menengah Anderson	Smk Anderson, Jalan Hospital, Ipoh	10108897	460474	10	9
+Sekolah Rendah Imtiyaz	5 Jalan Dato Seri Shaari, Ipoh	10110451	459420	9	9
+SekBao Eco Botanic	3 Jalan EKO Botani 2/22, Iskandar Puteri	10361813	144042	2	9
+Sekolah Henry Gurney	Keningau	11616149	530601	10	4
+Sekolah Kebangsaan Senadin	Lot 3104, Blok 5, KBLD, Jalan Pulasan, Desa Senadin, Miri	11401336	448784	10	9
+Sekolah Kebangsaan Kubang Gajah	KM 7, JALAN BESAR ARAU Arau, Sungai Adam	10025060	644656	10	9
+Sekolah Kebangsaan Pulau Indah	Jalan Dato' Harun, Pelabuhan Klang	10131929	293185	10	9
+Sekolah Kebangsaan Pelabuhan Klang	Jalan Sekolah, Pelabuhan Klang	10140048	300026	10	9
+Sekolah Rendah Islam Hira'	Lot 237-S, Jalan Istimewa, Kg, Kapar	10143843	307190	9	9
+Sekolah Kebangsaan Seksyen 7	Jalan Plumbum 7/100, Shah Alam	10148555	307343	10	9
+Klinik Veterinar Seksyen 17	31, Jalan Gelama 17/24, Shah Alam	10150594	304625	33	9
+Pasar Moden Seksyen 6	Jalan Paku 16/6, Shah Alam	10150623	305589	33	9
+Balai Polis Seksyen 15	Seksyen 15, Shah Alam	10152151	305931	22	9
+Sekolah Kebangsaan Seksyen 18	Jalan Cucur 18/13, Shah Alam	10152023	304929	10	9
+Sekolah Kebangsaan Bukit Jelutong	Jalan Serambi U8/21, Bukit Jelutong, Shah Alam	10153133	310681	10	9
+Uni Klinik Seksyen 7	36 G, Jalan Zirkon E7/E, Shah Alam	10149730	307668		9
+Tadika Dian Seksyen 13	4 Jalan Bola Sepak 13/11, Shah Alam	10153908	308258		9
+Klinik Ajwa Seksyen 13	20, Jalan Boling Padang F 13/F, Shah Alam	10155164	307640	5	9
+Sekolah Kebangsaan Kampung Lindungan	Jalan PJS 10/11A, Petaling Jaya	10160677	308074	11	9
+Sekolah Kebangsaan Damansara Utama	Jalan SS 21/50, Petaling Jaya	10162325	314021	10	9
+Sekolah Dato Abdul Razak	Sungai Gadut 71450 Seremban, Rantau	10198915	264630	10	9
+Sekolah Kebangsaan Jimah Baru	Labu	10186663	266035	10	4
+Sekolah Kebangsaan Seri Sekamat	Jalan Cheras	10177950	302425	10	9
+Sekolah Kebangsaan Seri Tasik	Jalan 6/106, Kuala Lumpur	10171050	309660	10	9
+Sekolah Kebangsaan Taman Midah	22, Jalan Midah 11c, Kuala Lumpur	10172989	309548	10	9
+Pasar Tani Seksyen 17	88, Jalan 17/1a, Petaling Jaya	10163542	311925	33	9
+Sekolah Kebangsaan Ampang Campuran	Jln Ikan Jelawat, Ampang	10176785	313304	10	9
+Sekolah Kebangsaan Taman Kosas	36, Jalan Kosas 3/9, Ampang	10177372	314790	10	9
+Empat Sekawan - Parit Buntar	15 Jalan Taiping, Parit Buntar	10049001	512882	2	9
+Empat Sekawan - Seberang Jaya	Doraku Japanese Restaurant, 49 Jalan Todak 6, Seberang Jaya	10039974	539663	2	9
+Sekolah Kebangsaan Sungai Dua	13800 Butterworth, Pulau Pinang	10043217	544882	10	9
+Sekolah Kebangsaan Sungai Petani	Jalan Sekerat, Sungai Petani	10049596	564343	10	9
+Sekolah Menengah Kebangsaan Kamunting	34600 Kamunting, Perak, Asam Kumbang	10072012	490165	10	9
+Sekolah Kebangsaan Seri Pinang	Sekolah Kebangsaan Seri Pinang, Pinang Tunggal	10054207	559660	10	9
+Sekolah Kebangsaan Merbau Pulas	Sekolah kebangsaan Merbau Pulas, Padang Meha	10063472	555664	10	9
+双喜面家 The Double Happiness Sekinchan	21 Jalan Peria, Sekinchan	10110302	350766	1	9
+华仔芒果园 Sekinchan Mango King	248, Lorong Empat, Sekinchan	10113934	352791	33	9
+Sekolah Kebangsaan Kepong Baru	Jalan Api - Api 4, Batu	10164542	320611	10	9
+Sekolah Kebangsaan Segambut Makmur	Jalan 2/60a, Batu	10165730	318140	10	9
+Seksyen 5, Kota Puteri	Kota Puteri, Batu Arang	10144856	330568	4	9
+Sekolah Bimbingan Jalinan Kasih	39, Lrg Haji Hussein 2, Bandar Kuala Lumpur	10170061	316692	10	9
+Sekolah Kebangsaan Selayang Baru	Jalan 45, Batu Caves	10166598	325463	10	9
+Sekolah Kebangsaan Sungai Raya	Jalan Raja Dr Nazrin Shah, Sungai Raya	10113396	451998	10	9
+Sekolah Raja Perempuan Taayah	Jalan Raja Dihilir, Ipoh	10110197	459696	10	9
+Sekolah Kebangsaan Taman Molek	Persiaran Molek Utama, Taman Molek, Johor Bahru	10378328	152193	10	9
+Sekolah Kebangsaan Taman Rinting	Jalan Angsana 10, Masai	10387365	148512	10	9
+Sekolah Kebangsaan Seri Duyong	KM 6, Duyong	10230648	220334	10	9
+Sekolah Kebangsaan Seri Telok	Jalan Kampung Parit Banyumas, Linau	10302825	194944	10	9
+Sekolah Menengah Sains Johor	KM 1, Jalan Batu Pahat, Kluang	10330943	201536	10	9
+Sekolah Kebangsaan Kuala Pilah	Jalan Bahau, Kuala Pilah	10224860	274454	10	9
+Klinik Famili Bukit Sekilau	80 Jalan Bukit Sekilau, Kuantan	10332257	382083	5	9
+Sekolah Kebangsaan Kuala Dungun	SK Kuala Dungun	10341308	476855	10	9
+Sekolah Kebangsaan Encik Buyong	125, Jalan Astana, Kuching	11034129	157066	10	9
+Sektor Sumber Dan Teknologi Pendidikan	Penampang	11610181	592100		4
+Sekolah Rendah Islam Al Ansar	George Town	10020390	537070	10	4
+Sekolah Menengah Kebangsaan Telok Kumbar	119200, Jalan Teluk Kumbar, Bayan Lepas	10024132	528679	10	9
+Sekolah Menengah Vokasional Batu Lanchang	No. 1, Lorong Batu Lancang, George Town	10029785	540035	10	9
+Sekolah Kebangsaan Taman Putra Perdana	Sekolah Kebangsaan Taman Putra Perdana, Jalan Putra Perdana 3B, Taman, Puchong	10162211	294197	10	9
+Sekolah Rendah Islam Al Amin	No. 108-B, Lorong 1 Kanan, Lorong Balai Besar, Sura	10341169	474313		9
+Masjid Al Ehsan Seksyen 24	Jalan 24/1f, Seksyen 24, Shah Alam	10152075	303508	9	9
+Klinik Siti Seksyen18, Shah Alam	8 Jalan Pinang D 18/D, Shah Alam	10151649	304457	5	9
+Surau Al Ansor Seksyen 2	6 Jalan Bunga Kemunting 2/10, Shah Alam	10150729	306998	8	9
+Klinik Ibu dan Anak Seksyen 19	Jalan Gelora 19/46, Shah Alam	10153320	304984	5	9
+Sekolah Sri Al-Amin Cyberjaya	No. EG - 3, Jalan GC 4, Glomac, Cyberjaya	10165630	292399	10	9
+Sekolah Kebangsaan Taman Paroi Jaya	Jalan Merak, Ampangan	10198992	272730	10	9
+Seksyen 6, Bdr Bkt Mahkota	Bangi	10181047	287543		4
+Sekolah Kebangsaan Taman Warisan Puteri	Taman Warisan Puteri, Jalan Warisan Puteri A 1, Ampangan	10197595	274237	10	9
+Sekolah Menengah Sains Tuanku Munawir	Jalan Sikamat, Seremban	10196259	273595	10	9
+SMK Seksyen 1 Bandar Kinrara	Jalan Kinrara 3, Puchong	10164323	305136	10	9
+SMK Seksyen 4 Bandar Kinrara	Smk Seksyen 4 Bandar Kinrara, Jalan Kinrara 5a, Puchong	10164659	304574	10	9
+Sekolah Kebangsaan Taman Dato Harun	Km 12, Sekolah Kebangsaan Taman Dato Harun , Jalan Klang Lama, Petaling Jaya	10163553	307734	10	9
+Sekolah Menengah Kebangsaan Saujana Impian	Persiaran Impian Perdana, Kajang	10178828	301323	10	9
+New Sek Yuen Restaurant 新適苑酒樓	5, Batu 2, Jln Sungai Besi, Bandar Kuala Lumpur	10171267	313230	1	9
+Sekolah Kebangsaan Taman Bukit Indah	Jalan Bukit Indah Utama, Ampang	10177557	315649	10	9
+Sekolah Menengah Kebangsaan Bertam Indah	No. 1, Taman Bertam Indah, Kepala Batas	10043555	552332	10	9
+Sekolah Jenis Kebangsaan Tai Tong	1121, Lorong Kempas 3/10, Pinang Tunggal	10047903	559411	10	9
+Sekin Fisherman Village Hotel & Resort	Pantai Redang, Sekinchan	10109359	350685	4	9
+Sekolah Kebangsaan Taman Koperasi Polis	Jalan 29/10, Batu	10169269	322063	10	9
+Sekolah Menengah Kebangsaan Taman Keramat	Jalan Enggang Timur 4, Ampang	10174366	317087	10	9
+Sekolah Menengah Agama Persekutuan Bentong	Sabai	10197400	353234	10	4
+Sekolah Agama Bandar Baru Uda	63, Jalan Padi Ria, Johor Bahru	10371679	149810	9	9
+Sekolah Rendah Islam Al-Jannah	9-02, Jalan SILC 1/11 Kawasan Perindustrian SILC Nusajaya. Gelang, Iskandar Puteri	10358732	146059	9	9
+Sekolah Menengah Teknik Johor Bahru	Jalan Tun Abdul Razak, Johor Bahru	10372926	149302	10	9
+Sekolah Agama Pasir Gudang 1	4, Jalan 10/19, Pasir Gudang	10390894	145792	10	9
+Char Kuey Teow Kambing Sekilo	PTD 1340 TL JM 153 Jalan Muar, Simpang 5, 83020, Batu Pahat	10288634	185208	1	9
+Sekolah Kebangsaan Kubang Kerian 1	Jalan Istana Mahkota, Lundang	10227335	609185	10	9
+Sekolah Berasrama Penuh Integrasi Kuantan	Jalan KOMTUR, Kuantan	10328815	382666	10	9
+Institut Oseanografi dan Sekitaran - INOS UMT	Kuala Nerus	10308632	541415	11	4
+Sekolah Menengah Sains Sultan Mahmud	Jalan Tok Jembal, Kuala Nerus	10309262	536065	10	9
+Sekolah Kebangsaan Sultan Sulaiman II	Jalan Batas Baru, Kuala Terengganu	10314057	532341	10	9
+Sekolah Menengah Kebangsaan Tawau II	SMK TAWAU II, PETI SURAT 1980	11791349	425374	10	9
+Klinik Ajwa Seksyen 7 (Shah Alam)	Persiaran Bestari, 20, Jalan Kristal J7/J, Shah Alam	10148619	307455		9
+Klinik Mediviron Seksyen 7 Shah Alam	Pusat Komersial, PG19, Jalan Plumbum U 7/U, Shah Alam	10148917	306718	5	9
+Sekolah Agama Menengah Tinggi Sultan Hisamuddin	Jalan Kota Raja, Klang	10146866	302797	10	9
+Autohaus KL - Shah Alam Seksyen 15	43 Jalan 15/23, Shah Alam	10154263	306328	27	9
+Klinik Lyana (Seksyen 22, Shah Alam)	G-12, Alam Idaman Service Apartment, Jln Budiman 22/3, Shah Alam	10155476	306691	5	9
+Sekolah Kebangsaan Seksyen 6 Kota Damansara	5 Jalan Cecawi 6/26, Petaling Jaya	10157604	315632	10	9
+Sekolah Rendah Islam Integrasi Al-Iman	24 Jalan Cahaya 14, Ampang	10175919	314441	10	9
+Sekolah Kebangsaan Seksyen 11 Kota Damansara	2, Jalan Kenyalang 11/13, Petaling Jaya	10159472	315988	10	9
+Sekolah Menengah Kebangsaan Bandar Tasik Puteri	Bandar Tasik Puteri, Rawang	10147342	328697	10	9
+Sekolah Jenis Kebangsaan Chong Hwa 2	90, Jalan Lambak, Kluang	10331947	202625	10	9
+Sekolah Kebangsaan Bukit Gambir, Tangkak, Johor	Grisek	10265121	221018	10	4
+Sekolah Rendah Islam Tahfiz Integrasi Mahkota	11517, Lorong Bukit Setongkol Maju 47, Kuantan	10329599	380073	10	9
+Klinik Pergigian Firdaus Sek 7 Shah Alam	2a, Jalan Plantinum E7/e, Shah Alam	10149302	308185	6	9
+Sekolah Menengah Kebangsaan Dato Abu Bakar Baginda	Bandar Baru Bangi	10174948	295069	10	4
+Sekolah Menengah Agama Daeratul Ma'arifil Wataniah 1	No. 1, Jalan Perak, Kepala Batas	10042404	551401	10	9
+Sekolah Menengah Kebangsaan Taman Bunga Raya 1	Taman Bunga Raya, Bukit Beruntung	10155204	343909	10	9
+Sekolah Menengah Kebangsaan Taman Setiawangsa Kuala Lumpur	sekolah kebangsaan setiawangsa,jalan setiawangsa 13,taman setiawangsa, Hulu Kelang	10174335	318483	10	9
+Sekolah Rendah Islam Dar Al Huffaz Sandakan	Lot D3 Bandar Labuk Jaya D Fasa 1 Batu, 7, Sandakan	11804977	587909	9	9
+Masjid Al-Faizin Taman Alam Megah Seksyen 28	5 Jalan Dengkil 28/21, Shah Alam	10156041	300714	8	9
+Sekinchan Catch	1 Utama Shopping Centre, 1, Lebuh Bandar Utama, Petaling Jaya	10161648	314866	1	9
+Sekolah Seni Malaysia	Jalan Seladang, Off, Jalan Pasar, Bandar Kuala Lumpur	10171593	313745	10	9
+Petron Sekinchan	Sungai Burung, Lot 17100, Jalan Besar, Tanjung Karang	10111514	348800	14	9
+Seksyen U5	Jalan Bumi U5/137, Shah Alam	10153262	316629	4	9
+Sekepeng Penarek	SekepengPenarek- Kg Mangkok, Caluk	10279623	562502	4	9
+Sekolah Agama Ridwaniah	1338, Jalan Sungai Batu, Bayan Lepas	10024084	528572	10	9
+Sekolah Kebangsaan Sg.Gelugor	Jalan Sultan Azlan Shah, Gelugor	10031168	536391	10	9
+Sekolah Rendah Islam At	km 10 Jalan Kaki Bukit, Beseri	10022920	651852	9	9
+Sekolah Safinatun Najah	Jalan Plumbum 7/98, Shah Alam	10148534	306942	10	9
+Kopitiam 4 Sekawan	G126, Ground, 8, Jalan Batu Tiga Lama, Kapar	10146284	305282	2	9
+SRA Seksyen 24	24/a Jalan Timun E 24/E, Shah Alam	10151884	303671	10	9
+SMK Seksyen 19	Jalan Gelora 19/46, Shah Alam	10153300	305119	10	9
+SMK Seksyen 7	No. 1, Jalan Platinum 7/37, Shah Alam	10149463	308226	10	9
+SMK Seksyen 9	Sekolah Menengah Kebangsaan Seksyen 9, Jalan Tengku Ampunan Rahimah, Shah Alam	10152208	308879	10	9
+Sekolah Kebangsaan Kajang	Jalan Low Ti Kok, Kajang	10179070	299406	10	9
+Sekolah Kebangsaan Alma	SK ALMA, Bukit Mertajam	10047392	533209	10	9
+Sekolah Kebangsaan Tronoh	Sekolah Kebangsan Tronoh, Jalan Bota Lama, Belanja	10098628	441887	10	9
+Sekolah kebangsaan langgar	Pekan Langgar	10043156	614447	10	9
+Sekolah Kebangsaan Mahang	Sekolah Kebangsaan Mahang, Karangan	10074889	532132	10	9
+Sekolah Kebangsaan Singkir	Singkir	10037373	573064	10	4
+Redang Beach Sekinchan	15 Jalan JPT, Sekinchan	10109539	350122	31	9
+Klinik Mediviron Sekinchan	7, Jalan Peria, Sekinchan	10110315	350727	6	9
+Sekinchan MIMI Fishball	Bagan, 172A, Jln Bagan, Sekinchan	10109792	350649		9
+Masjid Seksyen 4	Jalan Sepag Puteri 5/21, Kota Damansara, Petaling Jaya	10158731	316156	8	9
+Sekolah Kebangsaan Tasek	No. 1, Jalan Sultan Azlan Shah Utara, 31400, Ipoh, Perak	10111395	463856	10	9
+Sekolah Kebangsaan Kempas	Jalan Lurah 15, Johor Bahru	10371651	152775	10	9
+Sekolah Madinatul Ilmi	Lorong Pak Tih Soh, Lundang	10228129	610590	9	9
+Sekolah Kebangsaan Jelawat	Jln Jelawat - Tangok, Gunong	10237287	601087	10	9
+Sekolah Kebangsaan Sabak	Jalan Sabak Off Jalan Pulau Gajah, Pengkalan, Kemumin	10232636	617413	10	9
+Sekolah Kebangsaan Kemasek	Jalan Ayer Jernih, Kemasik	10344971	442645	10	9
+Sekolah Kebangsaan Pusa	SK Pusa	11129833	161444	10	9
+Sekolah Kebangsaan Pusa	SK Pusa	11129037	162184	10	9
+Sekolah Rendah Sengkurong	Sengkurong Primary School, Jln Tutong	11484156	488664	10	9
+Sekolah Kebangsaan Sungai Korok	722, Jalan Baru, Balik Pulau	10020963	535281	10	9
+Sekolah Kebangsaan Tanjung Bunga	Jln Lembah Permai, Tanjong Bungah	10027982	546165	10	9
+Sekolah Kebangsaan Kampong Salang	KM 4, Jalan Kaki Bukit, Sena	10021058	646651	10	9
+Sekolah Rendah Islam 1	Kilometer 3, Jln Abi Tok Hashim, Kangar	10019372	646457	10	9
+Sekolah Kebangsaan Tunku Laksamana	Tunjang	10028825	627067	10	4
+Sekolah Kebangsaan Haji Ismail	Jalan Tok Pasai, Kuala Kedah	10029106	610542	10	9
+Medan Selera Seksyen 7	Jalan Plumbum 7/98, Shah Alam	10148542	306830	1	9
+Sekolah Kebangsaan Pelabuhan Utara	14 Jalan Sultan Abdul Samad 1, Pelabuhan Klang	10138068	303196	10	9
+Sekolah Rendah Islam Al	Klang	10144683	301437	10	4
+Klinik Pergigian Seksyen 7	2, Persiaran Kayangan, Shah Alam	10149111	307229	6	9
+Medan Selera Seksyen 2	Medan Makan, Jalan Bunga Melur 2/18, Shah Alam	10150813	307151	1	9
+SRA Integrasi Seksyen 19	Jalan Gelora 19/46, Shah Alam	10153207	305314	10	9
+Sekolah Kebangsaan Seksyen 9	Jalan Tengku Ampuan Rahimah 9/20, Shah Alam	10152161	308784	10	9
+Klinik Aurora Seksyen 13	Shah Alam	10154770	307832		4
+Empat Sekawan (Puchong Jaya)	32, Jalan Serindit 2, Puchong	10162290	304043	2	9
+Sekolah Rendah Agama Sijangkang	1, Jalan Batu 8, Telok Panglima Garang	10145862	293961	10	9
+Sekolah Kebangsaan Kampung Pendamar	SK Kg Pendamar, Klang	10143024	297919	10	9
+Sekolah Kebangsaan Bukit Rimau	PANGSAPURI KENANGAN, 11, Persiaran Sungai Congkak 32/41, Shah Alam	10152685	299157	10	9
+Klinik Syifa Seksyen 3	25, Jalan 3/69, Bandar Baru Bangi	10177428	293792	6	9
+Sek Hao Fu Restaurant	9947, Jalan BBN 1/3l, Nilai	10179275	282150	1	9
+Bandar Teknologi Seksyen 5	12b Jalan 5/4, Semenyih	10181455	295751	4	9
+Sekolah Kebangsaan Amar Penghulu	Sekolah Kebangsaan Amar Penghulu, Ulu Klawang	10202823	289775	10	9
+Medan Selera Seksyen 8	Seksyen 8, Petaling Jaya	10163991	309743	1	9
+Sekolah Rendah Islam Ubudiyah	No.9, Jalan 1/2, Bandar Baru Bangi	10177180	297443	10	9
+Sekolah Kebangsaan Lembah Keramat	5c Jalan Pudu Hulu, Bandar Kuala Lumpur	10172923	312128	10	9
+Sekolah Kebangsaan Titi Serong	Titi Serong, Parit Buntar	10046680	510400	10	9
+Sekolah Kebangsaan Cochrane Perkasa	Jalan Cochrane, Bandar Kuala Lumpur	10172727	313380	10	9
+Sekolah Rendah Setiabudi - RASMI	8 Jalan Gombak, Setapak	10171306	313354	10	9
+Sekolah Kebangsaan Seri Pangkor	Jalan Pasir Bogak, Lumut	10057285	421167	10	9
+Sekolah Menengah Agama Irshadiah	Batu 26, 36100 Bagan Datoh, Selekoh	10078145	395213	9	9
+Sekolah Kebangsaan Bukit Pantai	Jalan Chanderai, Kuala Lumpur	10166652	312859	10	9
+Sekolah Dalam Hospital PPUM	Aras 7, Jabatan Pediatrik, Kompleks Kesihatan Wanita & Kanak-Kanak, Kuala Lumpur	10165350	311256	5	9
+Jabatan Alam Sekitar Perak	Bangunan Seri Kinta, Tingkat 7 & 9, Jalan Sultan Idris Shah, Ipoh	10108002	459783		9
+Sekolah Kebangsaan Sungai Batu	Serdang	10069835	530704	10	4
+Sekolah Kebangsaan Simpang Lima	Jln Sg Besar, Sungai Besar	10106252	363646	10	9
+Sekolah Kebangsaan Simpang Lima	Jln Sg Besar, Sungai Besar	10105347	362585	10	9
+sekolah menengah kebangsaan hosba	Lebuhraya Utara Selatan, Husba	10042581	636832	10	9
+Sekolah Kebangsaan Seri Perdana	300 Jalan Shahab 1, Shahab Perdana, Alor Setar	10034947	613919	10	9
+Sekolah Kebangsaan Kuala Kenas	SK KUALA KENAS, Senggang	10092777	467301	10	9
+Sekolah Kebangsaan Kampung Jawa	Alor Setar	10037528	597902	10	4
+Sekolah Menengah Kebangsaan Merbok	K150, Kampung Pengkalan Batu, Merbok	10041628	571525	10	9
+Faridah mentarang bakar sekinchan	Pasir Panjang, Sekinchan	10108598	353431	1	9
+Sekolah Agama Rakyat Khairaa	no.5 jalan pusat bch, jalan pusat bch, 1/2, Rawang	10152473	332353	9	9
+Sekolah Kebangsaan Sungai Penchala	Kuala Lumpur	10162601	316488	10	4
+Restaurant Mei Sek Ka	Bentong	10182184	335008	1	4
+Restoran Mei Sek Wan	1A, 3A, 5A, 7A & 9A, Persiaran Wira Jaya Timur 23A, Taman Panglima, Ipoh	10113808	457105	1	9
+Sekolah Kebangsaan Haji Mahmud	Lot 322, Jalan Sekolah, Chemor	10112027	472072	10	9
+Seksyen 5 Wangsa Maju	Setapak	10174665	319546	19	4
+Sekolah Kebangsaan Batu 24	Jalan Johor - Pontian, Pekan Nanas	10353528	150216	10	9
+Sekolah Agama Taman Nusantara	Jalan Nusaria 7, Iskandar Puteri	10358078	146686	9	9
+Sekolah Kebangsaan Tasek Utara	Unnamed Road, Johor Bahru	10372914	149642	10	9
+Kempas Baru Sekolah Agama	Jln Persiaran Kempas Baru, Johor Bahru	10371400	153210	9	9
+Sekolah Agama Mutiara Rini	Skudai	10363862	152064	9	4
+Sekolah Rendah Agama Peringgit	Jalan Solok Panai Peringgit, Bukit Peringgit, Bachang	10225653	221897	10	9
+Sekolah Kebangsaan Parit Penghulu	KG PARIT PENGHULU, Sungai Rambai	10250510	215363	10	9
+Sekolah Kebangsaan Taman Cendana	SK TAMAN CENDANA, JALAN PERSIARAN CENDANA, TAMAN CENDANA, Pasir Gudang	10390591	148693	10	9
+Sekolah Kebangsaan Chengkau, SKK	SK Chengkau(SKK),Fasa 7, 71300, Rembau, Negeri Sembilan	10213594	254436	10	9
+Sekolah Kebangsaan Chengkau, SKK	SK Chengkau(SKK),Fasa 7, 71300, Rembau, Negeri Sembilan	10213197	254955	10	9
+Sekolah Kebangsaan Bukit Kenangan	Batu 41, Jalan johor, Simpang Renggam	10335918	178014	10	9
+Sekolah Kebangsaan Parit Raja	Sekolah Kebangsaan Parit Raja, Parit Raja	10311556	185559	10	9
+Sekolah Kebangsaan Parit Raja	Sekolah Kebangsaan Parit Raja, Parit Raja	10311998	186748	10	9
+Sekolah Kebangsaan Ayer Manis	KM 48, Jalan Ayer Hitam, Sedenak	10348282	170269	10	9
+Sekolah Kebangsaan Parit Nawi	Parit Nawi, Muar	10271854	195511	10	9
+Sekolah Agama Bukit Gambir	Jalan Taman Cempaka, Grisek	10265670	221554	9	9
+Sekolah Kebangsaan Wira, Kuantan	SK Wira, Jalan Panching, Kuantan	10319302	376267	10	9
+Sekolah Kebangsaan Lata Rek	Sekolah Kebangsaan Lata Rek, Olak Jeram	10231608	531375	10	9
+Sekolah Kebangsaan Seberang Jerteh	Kampung Pengkalan Sentol, Pelagat	10249157	574302	10	9
+Sekolah Kebangsaan Pogoh, Segamat.	Kampung Pogoh 2, Segamat	10282370	249235	10	9
+Sekolah Kebangsaan Bandar Mersing	288 jalan aminah, Mersing	10384340	243182	4	9
+Sekolah Menengah Kebangsaan Tumpat	SMK TUMPAT	10216085	618953	10	9
+Sekolah Kebangsaan Bukit Bayas	Kampung Bukit Bayas, Kuala, Bukit Besar	10313491	528210	10	9
+Sekolah Menengah Teknik Kuantan	Jalan Tengku Muhammad, Kuantan	10335219	382710	10	9
+Sekolah Kebangsaan Parun Suan	Sekolah Kebangsaan Parun Suan, Jalan Baki-Riih, Serian	11047092	116267	10	9
+Sekolah Kebangsaan Tabuan Hilir	Jalan Kampung Tabuan Melayu, Kuching	11038574	153726		9
+Sekolah Menengah Kebangsaan Kanowit	SMK Kanowit, Jalan Kanowit-Sibu	11214505	209785	10	9
+Sekolah Rendah Katok B	Jalan Nenas Sanggol, STKRJ Kawasan 2, BE1918, Simpang 52-86-16, Bandar Seri Begawan	11487883	490145	10	9
+Sekolah Kebangsaan Tudan Jaya	6, Kuala Baram By Pass Rd, Miri	11404955	447942	10	9
+Sekolah Alif Kuala Belait	Kuala Belait	11420509	458401	9	4
+Depot Makan 3 Sekawan	38, Jalan Haji Karim, Tawau	11789299	424657	1	9
+Sekolah Rendah Islamiah Tawau	Sekolah Islamiyah Tawau	11788256	425755	9	9
+Sekolah Menengah Kebangsaan Balung	Peti Surat 60070, Tawau	11809967	436339	10	9
+Sekolah Menengah Kebangsaan Kunak	1KM, Jalan KG Getah, Kunak	11824477	468023	10	9
+Sekolah Kebangsaan Permatang Damar Laut	Jalan Batu Maung	10027296	527972	10	9
+Sekolah Jenis Kebangsaan Hun Bin	Jalan Bunga Kaca Piring, Tanjong Tokong	10030447	545851	10	9
+Sekolah Kebangsaan Padang Besar Selatan	Jalan Kuala Perlis	10015121	638688	10	9
+Sektor Sumber Teknologi Pendidikan Perlis	Jalan Padang Behor, Sena	10022179	642887		9
+Puspakom Shah Alam, Seksyen 28	2 Jalan Jijan 28/35, Shah Alam	10155634	300607	4	9
+Sekolah Rendah Islam Al-Amin	Pusat Bandar Shophouse, Lot 6091 & 6092, Jln Desa Pujut 1, Miri	11403336	445070	10	9
+Sekolah Kebangsaan Pendidikan Khas Selangor	Jalan Pinang Raja 18/2, Shah Alam	10151545	304816	10	9
+Medifeet Shah Alam Sek 13	27 Jalan Tinju 13/50, Shah Alam	10154082	307078	6	9
+Sekolah Kebangsaan Taman Klang Utama	Jalan Haji Sirat, Kapar	10142162	308394	10	9
+Sekolah Rendah Islam Az-Zahrawi	88 Jalan Setia Gemilang BJ U13/BJ, Shah Alam	10147057	312634	10	9
+Careclinics Shah Alam - Seksyen 13	8 Jalan Boling Padang F 13/F, Shah Alam	10155135	307641	5	9
+Sekolah Rendah Agama Pandamaran Jaya	Jalan Pandamaran Jaya, Pandamaran Jaya, 42000 Pelabuhan Klang	10142597	300330	10	9
+Sekoplas Industries Sdn Bhd - Plastic Bag Manufacturer	1, Jalan Seruling 57, Klang	10145311	300922		9
+Sekolah Kebangsaan Kampung Johan Setia	Jln Johan Setia, Klang	10149018	297832	10	9
+Sekolah Rendah Islam Awfa Cyberjaya	4807-1-20, CBD PERDANA, CBD 2, Persiaran Flora, Cyberjaya	10165091	292667	9	9
+SMK Seksyen 3 Bandar Kinrara	Jalan Bk5b, Puchong	10164173	303798	10	9
+Bahagian Pengurusan Sekolah Berasrama Penuh	Jalan Usahawan 1, Cyberjaya	10166343	292513		9
+Eureka Pharmacy Bangi Seksyen 4	Jalan 4/11, Bandar Baru Bangi	10178013	296514	7	9
+Seksyen 4, Bandar Baru Bangi	Bandar Baru Bangi	10178137	295879	32	4
+Sekolah Menengah Teknik Tuanku Jaafar	No. 1, Jalan Seremban - Kuala Pilah, Ampangan	10196684	272314	10	9
+Sekolah Menengah Arab Darul Falah(Official)	Kuala Sungai Baru	10202447	236383	10	4
+Sekolah Menengah Arab Darul Falah(Official)	Kuala Sungai Baru	10203941	236028	10	4
+Sekolah Rendah Kebangsaan Sungai Kantan	Kampung Sungai Kantan, Kajang	10179139	300216	10	9
+Klinik Sekasih Bandar Teknologi Kajang	50 Jalan 5/2, Semenyih	10181413	295901		9
+Sekolah Menengah Agama Persekutuan Labu	No. 1, Jalan Labu	10186103	274101	10	9
+Sekolah Kebangsaan Seri Suria - Rasmi	Jln 8A Taman Tan Yew Lai Off Jln Puchong, Petaling	10166133	307496	10	9
+Sekolah Kebangsaan Petaling 1 & 2	20, Jalan 18/17, Petaling	10165923	307975	10	9
+Sekolah Kebangsaan Bandar Sri Sendayan	Sekolah Kebangsaan Bandar Sri Sendayan, Labu	10188184	266346	10	9
+Sekolah Menengah Sains Alam Shah	Jalan Yaacob Latif, Bandar Tun Razak 56000 Kuala Lumpur	10172535	310649	10	9
+Ivy Sekinchan Seafood Noodle House	No. 73, Jalan 1/154, Taman Bukit Anggerik, Cheras, Cheras (Kuala Lumpur)	10174870	306572	1	9
+Sekolah Rendah Islam Al-Hasanah	Jalan Titi Serong, Mukim Parit Buntar	10045494	510025	10	9
+Sekolah Menengah Agama Al-Falah	SMA AL-FALAH KEMAMAN, Cukai	10342027	424136	10	9
+Sekolah Menengah Agama Al-Falah	SMA AL-FALAH KEMAMAN, Cukai	10342296	420194	10	9
+Sekolah Menengah Tahfiz Darul Ridzuan	Lenggong	10102416	514558	9	4
+Sekolah Menengah Islam Ad Diniah	Jln. Sungai Rambai, Sungai Duri, Seberang Perai	10053851	520743	9	9
+Sekolah Tahfiz Sains An-Najihin	1447, Jalan Sultan Abdul Hamid, Kulim	10054489	535987	10	9
+Sekolah Rendah Bistari Darul Mulkan	Jalan Taiping - Kuala Sepetang, Sungai Limau	10066699	482753	10	9
+Sekolah Rendah Islam Darul Aman	Sultan Abdul Halim Hwy, Alor Setar	10036289	608911	10	9
+Sekolah Rendah Islam Al-Ihsaniah	Lot 701, Pekan, Pekula	10043912	558580	10	9
+Sekolah Menengah TM Alor Setar	Kompleks, 264, Jalan Shahab 1, Alor Setar	10035247	614179	10	9
+Sekolah Menengah Kebangsaan Bukit Merchu	Jln Sultan Iskandar Shah, Kuala Kangsar	10093127	476065	10	9
+Sekolah Kebangsaan Seri Amar Diraja	Jalan Sekolah, Alor Setar	10037207	615847	10	9
+Sekolah Menengah Kebangsaan Bakar Arang	Bakar Arang, Sungai Pasir	10047176	562824	10	9
+Sekolah Menengah Kebangsaan Bukit Selambau	218, Jalan Cempaka Indah 11, Telui Kiri	10063173	567927	10	9
+SMK Seksyen 10 Kota Damansara	Jalan Merbah 10/1, Petaling Jaya	10158009	316920	10	9
+Sekolah Rendah Agama Nurul Iman	Jalan 11c, Batu Caves	10166915	324944	10	9
+Sekolah Menengah Kebangsaan Taman Selayang	Jln Sungai Tua, Batu Caves	10167373	324368	10	9
+Sekolah Kebangsaan Sungai Marong, Bentong	Sekolah Kebangsaan Sungai Marong, Bandar Kuala Lumpur	10191786	351125	10	9
+SMK Seksyen 5 Wangsa Maju	Jalan 8/27a, Setapak	10174625	319763	10	9
+Sekolah Menengah Agama Alulum Addiniah	Pahang, Dong	10189554	389868	9	9
+Sekolah Jenis Kebangsaan Pei Hwa	Jln Persisiran Perling 1, Johor Bahru	10368327	149535	10	9
+Sekolah Jenis Kebangsaan Kuo Kuang	Batu 8 1/2, Skudai Hwy	10366962	152739	10	9
+Sekolah Kebangsaan Kota Masai 3	Jalan Ciku Utama 1, Pasir Gudang	10392812	148954	10	9
+Sekolah Menengah Agama Parit Raja	Sma Parit Raja, 86400 Parit Raja	10311994	184823	10	9
+Sekolah Menengah Agama Parit Sulong	Jalan Muar Parit Sulong	10287602	198439	10	9
+Sekolah Menengah Agama Parit Sulong	Jalan Muar Parit Sulong	10288249	197617	10	9
+Sekolah Kebangsaan Felda Bukit Jalor	Felda Bukit Jalor, Ayer Kuning	10253806	251125	10	9
+Sekolah Kebangsaan Tanah Merah 2	Kilometer 3, Jalan Machang, Kusial	10214489	578445	10	9
+Sekolah Menengah Agama Darul Ulum	SMA Darul Ulum, Jln Serom 4	10259277	220689	9	9
+Sekolah Menengah Tengku Aris Bendehara	17, J15, Kluang	10334576	205262	10	4
+Sekolah Kebangsaan Kubang Kerian 3	Jln Raja Perempuan Zainab II, Lundang	10227720	609944	10	9
+Sekolah Rendah Islam Al-Irsyad	Jalan Kempadang Utama 1, Kuantan	10331635	377367	10	9
+Sekolah Kebangsaan Ismail Petra 1	SK Ismail Petra 1, Kota Bharu	10224544	613531	11	9
+Sekolah Menengah Kebangsaan Sultan Sulaiman	Kuala Terengganu, Kuala Ibai	10316447	529968		9
+Sekolah Menengah Kebangsaan Bukit Lima	Jalan Kenari Selatan, Sibu	11185535	226987	10	9
+Sekolah Menengah Kebangsaan Bukit Assek	Lot 107, 109 & 122, 124, Jln Tun Ahmad Zaidi Adruce, Sibu	11187394	227447	10	9
+Sekolah Rendah Islam Al-Hafidz	Bandar Sierra, Kota Kinabalu	11618534	605846	9	9
+Sekolah Rendah Islam Ar Raudhah	Jalan Lintas Sibuga, Sandakan	11803675	586257	10	9
+Sekolah Jenis Kebangsaan (C) Sin Kang	SRJK Sin Kang, Air Hitam	10029092	540032	10	9
+Klinik Siti Seksyen 16, Shah Alam	6 Jalan Dawai 16/2, Shah Alam	10149121	305707	5	9
+Klinik mediviron seksyen 15 shah alam	JALAN PAHAT G15/G, Shah Alam	10152634	306358		9
+Mydin Mart Seksyen 18 Shah Alam	4-16, Jalan Pinang G 18/G, Shah Alam	10151578	304511	19	9
+Sek. Keb. Taman Dato' Harun Satu	KM 12, Jalan Klang Lama, Petaling Jaya	10163592	307786	10	9
+Sekolah Kebangsaan Tun Abdul Aziz Majid	Jalan Hulu Langat	10181357	311622	10	9
+Sekolah Menengah Sains Sultan Mohamad Jiwa	Jalan Badlishah, Sungai Petani	10050188	565521	10	9
+Sekolah Menengah Kebangsaan Tun Sharifah Rodziah	Jalan Kuala, Alor Setar	10035065	609647	10	9
+Sek Men Keb Dato Syed Omar	Smkdso, Alor Setar	10038601	614219	10	9
+Sekolah Kebangsaan Kuala Kubu Bharu Satu	Kuala Kubu Baru	10165800	356749	10	4
+Sekolah Rendah Agama Integrasi Sungai Chinchin	Jalan Gombak, Batu 7, 53100 Kuala Lumpur, Selangor	10171524	324716	10	9
+Sek keb Tmn Sri Rampai,Setapak	Taman sri rampai, Setapak	10173327	319858	10	9
+Srsp - Sekolah Rendah Seri Presbyterian 博恩私立小学	57, Jalan Ledang, Batu Pahat	10295824	182763	10	9
+Sekolah Menengah Tun Aminah Batu Pahat	Batu Pahat	10297996	186847	10	4
+Sekolah Rendah Islam Al-Hafidz Tuaran	Jln Lama Tuaran	11622987	617308	9	9
+Sek. Keb. Guar Nangka, Mata Ayer, Perlis	Sekolah Kebangsaan Guar Nangka 02500 Mata Ayer, Padang Siding	10028864	647509	10	9
+Klinik Metro Medics Seksyen 26 Shah Alam	26, Jalan Perbahan Satu 26/2a, Shah Alam	10155130	303740	6	9
+D'Apple Fried Chicken - Seksyen 13 Shah Alam	no. 20, Jalan Renang 13/26, Shah Alam	10154481	308832	1	9
+Sekolah Rendah Islam Integrasi Pintar Saujana Utama	1, Jalan Bidara 6/1, Ijok	10148611	320435	10	9
+池哥适耕庄风味小炒 Chi Ge Sekinchan Style Stir-Fry	p27, Jalan Permai 2, Bentong	10177475	338706	1	9
+Sekolah Rendah Islam Hidayah Pasirris Batu Pahat	Sekolah Rendah Islam Hidayah Batu Pahat, 83, Kampung Olak Batu, Parit	10313728	193310	10	9
+Sekolah Menengah Sains Sultan Haji Ahmad Shah	Masjid, KM12 Masjid, Jln Gambang, Kuantan	10323335	376890	10	9
+Sekolah Rendah Islam - SRI Kiblah KB - SKKB	691,JALAN TELIPOT,KOTA BHARU KELANTAN, Kubang Kerian	10224496	610873	10	9
+Sekolah Rendah Islam - SRI Kiblah KB - SKKB	691,JALAN TELIPOT,KOTA BHARU KELANTAN, Kubang Kerian	10224591	610323	10	9
+Sekolah Rendah Integrasi Tahfiz Nadi Al Baghdadi Putrajaya	1 Jalan Diplomatik 2, Putrajaya	10172375	294410	10	9
+Sekolah Menengah Agama Majlis Agama Islam Wilayah Persekutuan	2, Jalan Sri Permaisuri 9, Kuala Lumpur	10171230	309476	9	9
+Sekolah Menengah Agama Al-Ittifaqiah Guai Bera Pahang	Jalan Sek Agama, Kampung Guai	10248849	338006	10	9
+SeKitchen	Poolside cafe, Tivoli villas condominium, Jalan Medang Tanduk, Kuala Lumpur	10166003	313974	2	9
+Sekolah Tinta	1, Jalan Kajibumi U1/70, Temasya Niaga, Shah Alam	10158290	309120	10	9
+Sekinchan集美啦啦煎	124 Jalan Melor, Sekinchan	10109846	350703	1	9
+Sekolah Baru	15 ATAS Jalan Dhoby Bandaraya, Johor Bahru	10376368	145692		9
+Sekolah Indonesia	Sekolah Indonesia Singapura, 20A Siglap Rd, Singapore	10392588	131067	10	9
+Farmasi Sekilau	B-124 Ground Floor, Jalan Bukit Sekilau, Kuantan	10332198	382237	7	9
+Jabatan Alam Sekitar	28 Persiaran Perdana, Putrajaya	10168575	291421		9
+Sekolah Kebangsaan Temonyong	Mukim Kedawang, Langkawi	9973735	629722	11	9
+Sekampung Event Space	No 3 - 5 Kompleks EB Adina Jalan Persiaran Putra Kuah	9985056	631815		9
+Sekolah Kebangsaan Pauh	Jalan Pauh, Kurong Anai	10030124	643964	10	9
+Sekolah Kebangsaan Jejawi	SEK KEB, Jejawi	10022942	644683	10	9
+Sekolah Sri Acmar	Sekolah Menengah Sri Acmar, PT21151, Persiaran Rajawali, Kapar	10146310	306145	10	9
+Sekolah Kebangsaan Methodist	Jalan Lengkungan, Pelabuhan Klang	10140708	301429	10	9
+SK Seksyen 18	Jalan Cucur 18/13, Shah Alam	10152087	304897	10	9
+Maybank Sek 23	Lot G-01, Unity Square, Hap Seng Business Park, 12, Persiaran, Shah Alam	10154138	305058	12	9
+Sekolah Kebangsaan Meru	Kapar	10140849	313765	10	3
+Sekolah Sri UCSI	Jalan SS 13/4, Subang Jaya	10159684	306925	10	9
+Sekolah Kebangsaan Jenjarom	Jalan Sekolah, Jenjarom	10151740	288590	10	9
+Sekolah Kiblah-Rasmi	Lot 30774 Jalan Sentosa, Bukit Unggul, Jenderam Hulu, Dengkil	10173608	287882	9	9
+Sekolah Kebangsaan Ampang	No. 1, Jalan Merbau, Ampang	10176009	315267	10	9
+Petronas Bukit Sekechong	Kampung Bukit Sekechong	10051478	607157	14	3
+Starlight Hotel Sekinchan	29A, Jalan Menteri Besar 2, Sekinchan	10110284	350747	4	9
+Sekolah Rendah Huffaz	54 Jalan Bidara 6/3, Ijok	10148728	320308	10	9
+Sekolah Seni Malaysia Perak	Sungai Siput	10108866	482505	10	3
+Sek Tong Gai	Singapore	10379796	130068	1	3
+Sekolah Kebangsaan Terentang	Km 34, Jalan Chin Chin, Jasin	10245998	228933	10	9
+Sekolah Kebangsaan Senggarang	SK Senggarang, Jalan Ismail, Batu Pahat	10305061	174831		9

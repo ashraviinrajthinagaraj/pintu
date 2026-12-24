@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_54_76 3_55_76 3_55_79 3_58_75 3_64_75 3_58_81 3_59_81 3_62_81 3_77_74 3_54_75 3_57_81 3_58_80 3_57_82 3_74_74 3_57_80 3_71_77 3_76_76 3_55_82 3_60_75 3_68_75 3_65_79 3_60_81 3_86_76 3_65_76 3_64_73 3_58_82 3_83_75 3_72_82 3_61_73 3_69_73 3_55_75 3_61_75 3_61_79 3_70_74 3_69_77 3_67_82 3_54_77 3_53_77 3_53_76 3_56_75 3_57_73 3_56_82 3_52_80 3_72_74 3_56_76 3_56_80 3_53_79 3_51_80 3_53_78 3_52_79 3_52_78 3_52_81 3_53_83 3_53_82 3_56_73 3_73_75 3_55_73 3_80_75 3_54_79 3_64_72 3_70_73 3_55_74 3_59_75 3_70_77 3_72_72 3_73_82 3_74_73 3_78_77 3_76_81 3_79_81 3_82_79 3_59_72 3_74_76 3_59_73 3_63_73 3_58_72 3_58_73 3_59_80 3_60_72 3_60_73 3_61_72 3_62_73 3_67_81 3_61_77 3_65_72 3_65_73 3_66_73 3_66_72 3_67_72 3_63_80 3_67_73 3_68_72 3_68_73 3_82_75 3_63_74 3_73_79 3_63_82 3_57_78 3_73_80 3_66_74 3_65_80 3_54_74 3_54_73 3_65_75 3_54_80 3_54_81 3_54_78 3_69_79 3_65_82 3_74_79 3_55_77 3_56_74 3_55_78 3_57_76 3_55_80 3_57_77 3_56_78 3_56_77 3_56_79 3_55_81 3_57_79 3_72_73 3_57_75 3_57_74 3_75_75 3_54_82 3_69_80 3_55_83 3_54_83 3_56_83 3_69_81 3_58_74 3_59_74 3_61_74 3_60_74 3_62_75 3_59_78 3_62_74 3_63_75 3_64_74 3_58_76 3_73_81 3_65_74 3_67_75 3_78_81 3_58_77 3_60_76 3_60_78 3_59_77 3_59_76 3_58_79 3_59_79 3_60_79 3_61_76 3_62_76 3_62_77 3_60_77 3_61_78 3_62_78 3_63_76 3_64_76 3_63_79 3_64_79 3_64_78 3_64_77 3_75_81 3_68_74 3_63_81 3_69_74 3_69_75 3_70_75 3_65_77 3_67_76 3_68_76 3_69_76 3_68_77 3_72_79 3_70_76 3_71_75 3_71_76 3_71_74 3_67_77 3_68_78 3_67_78 3_69_78 3_70_78 3_71_78 3_71_79 3_67_79 3_66_79 3_64_83 3_85_82 3_68_79 3_78_82 3_61_81 3_81_74 3_70_84 3_60_80 3_61_80 3_59_82 3_62_80 3_64_81 3_64_80 3_65_81 3_82_82 3_66_80 3_68_80 3_70_81 3_71_81 3_71_80 3_70_80 3_60_82 3_61_82 3_62_82 3_64_82 3_68_82 3_69_82 3_70_82 3_71_82 3_66_82 3_71_72 3_72_71 3_73_72 3_73_73 3_71_73 3_72_75 3_72_80 3_72_81 3_72_77 3_75_74 3_72_76 3_72_78 3_73_76 3_71_83 3_72_83 3_73_74 3_74_82 3_74_81 3_68_83 3_75_73 3_84_79 3_76_74 3_76_73 3_75_76 3_74_77 3_75_78 3_75_79 3_76_77 3_76_75 3_77_78 3_77_77 3_77_76 3_78_76 3_77_75 3_78_73 3_77_73 3_79_74 3_79_75 3_80_74 3_78_75 3_78_79 3_78_78 3_79_77 3_79_78 3_79_79 3_80_77 3_81_75 3_79_76 3_80_76 3_75_80 3_74_80 3_65_83 3_67_83 3_83_78 3_69_83 3_70_83 3_81_77 3_82_78 3_77_80 3_77_79 3_78_80 3_77_81 3_77_82 3_79_80 3_79_82 3_75_82 3_80_80 3_81_80 3_80_81 3_80_82 3_81_82 3_81_81 3_82_81 3_76_80 3_82_74 3_83_74 3_82_76 3_83_76 3_82_77 3_83_77 3_84_75 3_84_77 3_84_76 3_84_74 3_82_80 3_83_79 3_85_80 3_85_78 3_84_78 3_85_77 3_86_78 3_86_77 3_88_77 3_86_79 3_86_80 3_87_80 3_87_79 3_88_79 3_89_74 3_85_74 3_87_74 3_85_76 3_83_82 3_83_81 3_86_81 3_84_82 3_87_77 3_87_75
+Alarcha	Tepealtı Mevkii, Manavgat	3164926	3666627	4	9
+Ahali Alaçatı	Çark Plajı, Liman Mevkii, 18 Sokak No:11 Alaçatı Mahallesi 35950‎, Çeşme	2638577	3824622		9
+Veranda Alaçatı	Çark Plajı, Liman Mevkii, 18010 Sokak No:11, İz, Çeşme	2638381	3824669		9
+Alaçatı Lodos	13080. Sokak 10, Çeşme	2638045	3828813	4	9
+Lime Alaçatı	13069 sokak no:1/A, Çeşme	2637604	3828503	1	9
+Vodina Alaçatı	Fahrettin Altay Cd No:37, Çeşme	2638055	3828421	4	9
+Pachamama Alaçatı	13024. Sokak 12, Çeşme	2637877	3828077	4	9
+Müptela Alaçatı	12070 Sk No: 31, Çeşme	2637780	3827778	4	4
+Rikas Alaçatı	2068. Sk. no:3/1, Çeşme	2637672	3827769	4	4
+Limoni Alacati	Cumhuriyet Cd. no:39, Çeşme	2637629	3828187	4	9
+Signature Alaçatı	2057. Sk. No:58, Alaçatı, 35930, Çeşme	2637697	3828071	4	9
+Mahalle Alaçatı	Alacatı Mahallesi, Cumhuriyet Caddesi, Numara:28/A, Çeşme	2637597	3828289	3	9
+Cahide Alaçatı	Kemalpaşa Cd. No:76, Çeşme	2637627	3828492		9
+Sota Alaçatı	11039. Sokak No:18, Çeşme	2637628	3828579	1	9
+Karina Alaçatı	13002. Sok No:6, Çeşme	2637720	3828482	1	9
+Fava Alacati	Kemalpaşa Cd. No:108, 35930, Çeşme	2637824	3828505	1	9
+Asmalı Alaçatı	Kemalpaşa Cd. No:101, Çeşme	2637807	3828507	1	9
+Ala Otel	3046. Sk. No: 9/A, Çeşme	2637978	3828595	4	4
+Pom Alaçatı	3063. Sk. No:16, Çeşme	2637850	3828719	4	4
+Eritrina Alaçatı	16020. Sokak, Çeşme	2637553	3829291	4	9
+Alacati Belediyesi	Atatürk Blv. No:17, Çeşme	2637499	3828809		9
+Derin Alaçatı	12099. Sokak No:8, Çeşme	2637000	3828295	4	9
+Faro Alaçatı	2000. Sk. No: 42, Çeşme	2637299	3828248	4	4
+Alaköy Pastanesi	No:, 1020. Sk, Çeşme	2637406	3828327	33	4
+Octobar Alaçatı	12000 sok no:27 hacımemiş, Çeşme	2637384	3828254		9
+Fehmibey Alaçatı	2056/1. Sk. No:10, Çeşme	2637526	3827797	4	4
+Yasemin Alacatı	HaciMemis Mahallesi, Alacati, 2081 Sokak No:2, Çeşme	2637006	3827670	4	9
+Tarla Alaçatı	7152. Sokak NO. 145, Çeşme	2636312	3827583	1	9
+Âla Restaurant	Atatürk Blv. No:180/B, Ortaca	2876878	3683684	3	9
+Alara Restaurant	Konyaaltı Cd. Atatürk Parkı İçi D:25/8, Muratpaşa	3068880	3688385	1	9
+Alanya TAPU	Hacıkadiroğlu Sokak 16, Alanya	3198852	3655545		9
+Swatch Alanya	23/A Bostancıpınarı Caddesi, Alanya	3199764	3654308	33	9
+Altdent Alanya	Şekerhane Mh. Şevket Tokuş Cd. M. Helvacı Apt. Kat.2 No: 15 3/4, Alanya	3200343	3654710	6	9
+Alaiye Pilavcısı	Hacet Caddesi 21C, Alanya	3200393	3654551	1	9
+Alanya University	Saraybeleni Cd. No:7, Alanya	3203200	3654814	11	9
+Lezzet-i Ala	Akçay Cd. No:176/1, Gaziemir	2713514	3833068	1	9
+Galata Alacarte	4433 CADDE NO:4/A, Nazilli	2827333	3790273	1	9
+Alan Kadıköy	Muhittin Üstündağ Caddesi 2/1, Kadıköy	2903688	4100542		9
+Alar Dent	İ.Ayazaağa Mah. Kemerburgaz Cad. No: 10/E İç Kapı No: 6, Sarıyer	2898567	4111362	6	9
+Alaf Kuruçeşme	Kuruçeşme Cd. No:19, Beşiktaş	2903660	4106023	1	9
+Mersu Alabalık	Mersu Alabalık Tesisleri, Bozüyük - Bursa Karayolu 8. Km/Bozüyük	2998327	3988745	1	9
+Alabağ köyü	Alabağ köyü, Konya	3226185	3821041	4	9
+ALA Mezze	Süleyman Demirel Blv. 19E, Çukurova	3529268	3705215		9
+Masklavi Alaçam	Alaçam Köyü, Bursa	2929507	4013244	1	9
+Alasara Restaurant	Kayalar Memduhiye Mahallesi No:188, Erenler	3046945	4067876	1	9
+Alapli Belediyesi	İskele Cd. No:27, Alaplı	3138542	4118152		9
+Zigana Resort Alaçati	Alaçatı Mahallesi 18001. Sokak No: 6 Alaçatı - ÇEŞME - İZMİR	2636247	3823087	4	9
+Varka Alaçatı Meyhane	13010. Sk No:11, Çeşme	2637860	3828293	1	4
+Alaçatı Pazar Yeri	3020. Sk, Çeşme	2637708	3827982	33	4
+Alaçatı Casa Bella	13016 Sokak No:8, Çeşme	2637758	3828150	4	9
+Design Hotel Alacati	Alaçatı Mah. 13010 Sk, Çeşme	2637634	3828294	4	9
+Viento Alaçatı Hotel	11039. Sokak No:18, Çeşme	2637626	3828583	4	9
+Provence Mansion Alacati	1047. Sk. No:9, Çeşme	2637569	3828609	4	4
+Şişarka Meyhane Alaçatı	Kemalpaşa Caddesi 97, Çeşme	2637780	3828506	1	9
+Suess Otel Alaçatı	14041. Sokak 27/1, Çeşme	2635694	3829466	4	9
+Göbene Otel Alaçatı	14052. Sk no:3, Çeşme	2636606	3829704	4	4
+Salkım Söğüt Alacatı	11043 Sk No:4, Çeşme	2637527	3828500	1	4
+Palas Alacati Otel	1061. Sk. No:11/1, Çeşme	2637130	3828749	4	4
+Alacaat Butik Otel	2073. Sk. No:2, Çeşme	2637245	3827828	4	4
+Alacati Zeynep Hotel	1009. Sk. No:1, Çeşme	2637492	3828379	4	4
+Hotel POP Alacati	2020. Sk. No:13, Çeşme	2637484	3828175	4	4
+Kybele Suites Alaçatı	12017. Sk. No:19/1, Çeşme	2637441	3828221	4	4
+Alacati Gubiba Evleri	Hacı Memiş No:, 2056. Sk. No:12, Çeşme	2637415	3827863	4	9
+Alacati Viola Hotel	2056. Sk. no:9, Çeşme	2637465	3827769	4	4
+Bağ Bostan Alaçatı	5011. Sk. No:24, Çeşme	2634704	3830106	1	4
+Alaçatı Tatlıcısı İmren	Atatürk Blv. No : 27/A, Çeşme	2630419	3832542	33	9
+Ala Söğüş Meyhane	3047. Sk. 3/A, Çeşme	2630350	3832509	1	4
+Chef Alaaddin Restaurant	Sadi Pekin Cd. No:4, Fethiye	2911899	3663099	1	9
+Mary Hotels Alanya	Marina Sk No:7, Alanya	3178280	3660683	4	9
+Bera Alanya Hotel	Kuyumcu Cad No:12, Alanya	3188547	3657970	4	9
+Calimera Sunpark Alanya	Odabaşı Sokak 14E, Alanya	3199585	3655094	4	9
+Alaaddin Beach Hotel	Atatürk Blv. No:161, Alanya	3198024	3654901	4	9
+Cook's Club Alanya	Atatürk Blv, Alanya	3198123	3654913	4	9
+The Irish Pub Alanya	Atatürk Blv. No:155, Alanya	3198128	3654910		9
+Alaiye Kleopatra Hotel	Atatürk Blv. No:150, Alanya	3198256	3654840	4	9
+Alanya Kültür Merkezi	İsmet Hilmi Balcı Caddesi 2, Alanya	3198902	3654447		9
+Alanya Archaeological Museum	İsmet Hilmi Balcı Cd. No:2, 07400, Alanya	3198867	3654381	21	9
+Grand Alanya Hamam	Damlataş Cd. No:74/A, Alanya	3198963	3654367	33	9
+Cizgi Sigorta Alanya	Sugözü Caddesi 5B, Alanya	3199450	3654784		9
+Karga Pub Alanya	Kalgidim Sk. no:5/A, Alanya	3199821	3654217		9
+Havana Club Alanya	Müftüler Sk, Alanya	3199878	3654155		9
+Kaleiçi Meyhanesi Alanya	İskele Cd. No:80, Alanya	3199809	3653791	1	9
+Harry's Pub Alanya	Mahallesi, 10. Sk. No:5, Alanya	3200047	3654216		9
+Yemen Kahvesi Alanyumavm	Alanyum AVM, Keykubat Blv. No:219, Alanya	3203180	3654327	2	9
+Cup Store Alanya	Barbaros Cd. No:55/C, Alanya	3209294	3649179	1	9
+Lezzet-i Ala Ataşehir	Atatürk Cd. No:36/A, Çiğli	2706120	3848683	1	9
+VakıfBank Alaybey Şubesi	Şht. Asım Aksoy Cd. No: 51, Karşıyaka	2712251	3846080	12	9
+Köfteci Alaaddinin Yeri	Ticaret Odası Yanı No:160, 23 Nisan Blv, Milas	2778312	3730377	1	9
+TEB Alaşehir Şubesi	Sekine Evren Cd. No:87, Alaşehir	2851367	3835020	12	9
+Manisa Alasehir Tepekoy De	Tepeköy, Alaşehir	2855756	3841370	4	9
+Söğütalan Alabalık Restoran	b.m sokak no 154, Bursa	2857806	4006056	1	9
+Ciğer-i Ala Restaurant	Adnan Kahveci Blv. No: 79A, Bahçelievler	2886450	4100242	1	9
+Ala Rahi Restaurant	Sıraselviler Cd. NO: 12, Beyoğlu	2898446	4103447	1	9
+Alaçatı Kafası Suadiye	Plaj Yolu Sokak 27, Kadıköy	2908054	4095670	1	9
+Istanbuldere Alabalik Evi	istanbuldere cad, Sapanca	3023331	4064268	1	9
+Altındere Alabalık Tesisleri	Bıçkıdere Sk. no:63, Akyazı	3070241	4068228	1	9
+Kavaklidere Piknik Alani	İlhan Köyü No: 39, Ankara	3225114	4009755	1	9
+Maşukiye Değirmen Alabalık	Alabalık Vadisi, Kartepe	3012766	4069511	1	9
+Kyk Alaplı Yurdu	Alaplı	3140401	4117181		4
+ÂLÂ Restaurant & Kafe	Ekrem Çetin Mah. Ahmet Taner Kışlalı Cad, Kilis	3710191	3672500	2	9
+Kastamonu Ala Pastirma	Cumhuriyet Cd. No:54, 37100, Kastamonu	3377609	4137672	1	9
+Sağlık Alabalık Çiftliği	Sağlık Alabalık Çiftliği, Fatsa	3750283	4096189	1	9
+Berweuli Ala Carte	Sarayatik Cami Sk. no:22, Ortahisar	3972095	4100534	3	9
+Alacatı Port Ladera Hotel	18018. Sokak 13, Çeşme	2638099	3825484	4	9
+Alaçatı Kapari Butik Otel	Alaçatı Mahallesi, 8024 Sokak No.4, Çeşme	2637920	3825778	4	9
+Bel Canto Alaçatı Hotel	İnönü Cd. No:69, Çeşme	2638053	3828111	4	9
+Alaçatı Villa Fora Hotel	3028. Sk. No:14, Çeşme	2638047	3828182	4	4
+Alacati Zeytin Konak Hotel	Fahrettin Altay Caddesi 4, Çeşme	2637981	3828253	4	9
+Manastır Alaçatı Butik Otel	13008. Sok No:3, Çeşme	2637862	3828387	4	9
+Alacati Bay C Hotel	Fahrettin Altay Caddesi 50, Çeşme	2637777	3828184	4	9
+Cumbali Konak Hotel Alacati	13013 Sok No:6, Çeşme	2637704	3828215	4	9
+Garanti Bank Alaçatı Branch	Kemalpaşa Cd. 50/A-B, Çeşme	2637440	3828473	12	9
+Le Vent Alaçatı Otel	12082. Sok No:2, Çeşme	2636980	3827740	4	9
+Alanya Carmen Suite Otel	Kızlarpınarı mah.güzeloğlu sok.1, Güzeloğlu Sk. No:2, Alanya	3198751	3655159	4	9
+Alanya Mercan Balık Evi	Kızlarpınarı Mahallesi , Spor Caddesi , Ucuz Halk Pazarı Balık hali , Alanya	3198916	3655313	1	9
+Alanya Computest Oto Ekspertiz	Keykubat Bulvarı,Güller Pınarı mah.,No:152 /A, Alanya	3201506	3655124	27	9
+Alanya ink Tattoo piercing	Damlataş Cd. No:46, Alanya	3199320	3654328		9
+Garanti BBVA Alanya Şubesi	Atatürk Blv. No: 78-A, Alanya	3199192	3654565	12	9
+Ramazan Ustanın Yeri Alanya	Gazi Abdurrahman Doğuş Sk. No:12, Alanya	3199834	3654878	1	9
+Lc Waikiki Antalya Alanya	Atatürk Bulvarı 29A, Alanya	3199726	3654408	33	9
+MK Hair Saloon Alanya	106. Sk. 30/D, Alanya	3202472	3654699	33	4
+Gloria Jean's Coffees Alanya	Keykubat Blv. No:274/A, Alanya	3203270	3654233	2	9
+Kiraz Cayagzi Alabalık Restorant	Kiraz-alaşehir Yolu	2832168	3821441	1	9
+Alaşehir Cumhuriyet ve Demokrasi Meydanı	Beşeylül Cd. no:28/3, Alaşehir	2851608	3835441		9
+Brew Mood Coffee Alaşehir	Adnan Menderes Caddesi 79A, Alaşehir	2852024	3835766	2	9
+OKCU Petrol Shell Alaşehir	Alaşehir Denizli karayolu araç muayene istasyonu yanı ALAŞEHİR/MANİSA	2853259	3836044	14	9
+Alaşehir Manisa Devlet Hastanesi	Sarısu Caddesi Ulupınar Bağ Yolu Küme Evleri No:9, Alaşehir	2853337	3834152	5	9
+Alaşehir Tarım Kredi Kooperatifi	Atatürk Blv. Pk:45600 Alaşehir/manisa	2851675	3835337		9
+Ziraat Bankası Alaşehir Şubesi	Sekine Evren Cd. No:67, Alaşehir	2851435	3835135	12	9
+Alaçatı Et Balık Restaurant	Pazar Cd. No:65, Büyükçekmece	2857354	4102106	1	9
+Alacati Muhallebicisi Arenapark AVM	Atakent & İstanbul Alt Çarşı Lezzet Sokağı, Atakent Mahallesi Çiçekli, Küçükçekmece	2879036	4105386	2	9
+Başakpazar Fuar ve Sergi Alanı	Yunus Emre Caddesi 17, Başakşehir	2880978	4111143	19	9
+Cem Alanya Diş Hekimi	Şafak Ap, Ihlamurdere Cd. No:93/B D:3, Şişli	2900220	4104726	6	9
+Beşoluk Canlı Alabalık Restoran	Antalya Denizli Yolu	2923409	3716459	1	9
+Kuveyt Türk Alaaddin Şubesi	Mevlana Cd. No:3, Karatay	3249462	3787267	12	9
+Konya Sürücü Kursu Aladdin	Sarı Hafız Sk. No: 14/A, Karatay	3250197	3787561	10	9
+Alaska Av ve Balık Malzemeleri	Sivrihisar-1 Cd. No:76, Tepebaşı	3052445	3977599	33	9
+VakıfBank Alacaatlı Ankara Şubesi	Prof.Dr.Ahmet Taner Kışlalı Mahallesi S. Saltoğlu Bulvari No:35/6, Çankaya	3268908	3987388	12	9
+İsa Alataş Tıp Merkezi	75. Yıl Cumhuriyet Blv. 5 A, Yüreğir	3537662	3701098	5	9
+Tospiş Oyun Alanı and Cafe	2. Vatan Cd. No:304 D:1 A BLOK, Yıldırım	2910547	4021202	20	9
+Ala Davet ve Düğün Salonu	Atatürk Cd. No: 333 Kat: 2, Sancaktepe	2924072	4100824		9
+Vakıfbank Alaplı Zonguldak Şubesi	Hükümet Cd. No: 41, Alaplı	3138803	4117902	12	9
+ZUZU Cafe&bistro Alapli	Ali Alp Cd. no:49a, Alaplı	3138811	4117999	2	9
+Yapi Kredi - Alapli Subesi	Hükümet Cd. No:5, Alaplı	3138648	4118018	12	9
+Keyf-i Ala Nargile Kafe	Kampüs Girişi, Orgeneral Atilla Ateş Paşa Cd. No:68, Kastamonu	3376999	4143155		9
+Saglam Pide ve Alabalik Salonu	Fiskobirlik Cd No6 /B, Terme	3697114	4120855	1	9
+Ayder Pınar Alabalık Tesisleri	Çamlihemsin Yolu Uzeri 9. Km Pinar Alabalik Tesisleri, Ardeşen	4102511	4113298	1	9
+Alacati Marina Palace Butik Otel	Alaçatı Mahallesi 18000 Sokak, Liman Mevkii No:39, Çeşme	2638017	3825717	4	9
+Alaçatı Sultan Konak Butik Otel	Alaçatı Otelleri, 12076 Sokak No:4, Çeşme	2637114	3827736	4	9
+Aladağ Diş ve Ağız Sağlığı Polikliniği	Kumluca	3029140	3636594	6	4
+Grand Alanya Hamam & Spa Center	Özmüftüoğlu Sk. No:3/D, Alanya	3198536	3655198	33	9
+Ozel Alanya Sifa Tip Merkezi	Sugözü Cd. Zeki Emmi Apt B Blok No:46, Alanya	3199409	3655254	5	9
+Ziraat Bankası Alanya/Antalya Şubesi	Çarşı, İzzet Azakoğlu Cd. No:50, Alanya	3200062	3654179	12	9
+Sheriff Western Bar&Food Alanya	Açıkalın Sokak, 07400, Güller Pınarı, Alanya, Türkiye	3200370	3654410	1	9
+Alanya Golden Eye Jewelery Shop	Atatürk Blv. No:11 D:B, Alanya	3200064	3654356	33	9
+Ozel Alaiye Beyaz Dis Poliklinigi	Şekerhane Mah. Halimağa Cd. Lale Plaza İş Merkezi No:6, Alanya	3200020	3654538	6	9
+Garanti BBVA Alanya Sanayi Şubesi	Keykubat Blv. No:222, Alanya	3202556	3654474	12	9
+Kuveyt Türk Alanya Sanayi Şubesi	Keykubat Blv. No:222/B, Alanya	3202577	3654468	12	9
+Alanya Ağız ve Diş Sağlığı Merkezi	Fidanlık Caddesi 83D, Alanya	3204602	3654036	6	9
+Scylax Family Club Hotel - Alanya	Mahmutlar Mah. D-400 Karayolu üstü, Atatürk Cd. 291/A-B, 07450, Alanya	3211549	3647027	4	9
+Alacaatlı Veteriner - Westvet Hayvan Hastanesi	Dükkan Alacaatlı, Şht. Eren Bülbül Cad. no:1/2, Çankaya	3267513	3985992	33	9
+Yeşil Çağlayan Aile Piknik Alanı	Der, Riva Cd, Beykoz	2917762	4117215	4	9
+Dereli Vadi Resturant ve Piknik alanı	Beykoz Caddesi 10	2923868	4112376	1	9
+Gölet Cafe, Restaurant and Kamp Alanı	Omurlar Mevkii, Küme Evler No:16, Derince	2989729	4090962	1	9
+Uysallar Geminderesi Alabalık Dinlenme Tesisi	Selimler Köyü, Suşehri	3804160	4004443	1	9
+Alanya Kız Anadolu İmam Hatip Lisesi	Güller Pınarı Mh, Alanya	3201426	3655050	10	9
+Alanya Maviay Ozel Egitim ve Rehabilitasyon Merkezi	Azaklar Sk. No:7, Alanya	3200013	3654817	6	9
+Alanya Cemal Bey Apart Otel Konaklama	Navalıoğlu Sk. No:3, Alanya	3200652	3654436	4	9
+Tavuk Dünyası Alanya Cadde 2 Mahmutlar	Mahmutlar Mahallesi Menderes Bulvari No:11/A, Antalya	3209658	3648885	1	9
+Gokpinar Canli Alabalik Saim Ustanin Yeri	Değirmenbaşı Mevkii Küme Evleri No:1, Pamukkale	2916404	3773841	1	9
+OD Clinic Turkey / Orthodontics and Dental Clinic Alanya	ALKÜ Hastane cad NO 8/5, Alanya	3204111	3654036	6	9
+Alavya	13003. Sk. No:1, Çeşme	2637675	3828436	4	4
+Alafranga	Şirinyalı Mahallesi Eski Lara Caddesi, 1512. Sk. No:2, Muratpaşa	3074332	3685547	1	9
+Alavara	Kıbrıs Şehitler Cad, Can Yücel Sk. No:12, Konak	2714242	3843677	1	9
+Alaaddin	Maslak Mah. Ahi Evran Cad. 42 Maslak, Ofis:1, Kat:1, Sarıyer	2902055	4111325		9
+Alafortanfoni	Maslak Mah., Ahi Evran Caddesi Ata Center Kat 5, Sarıyer	2902033	4111179		9
+Avalon Alaçatı	6095. Sk. No:17, Çeşme	2638040	3829471	4	4
+Rakish Alacati	1081. sokak No:3-1C, İzmir	2636726	3823093	1	9
+Lime Alaçatı	Bahçelerarası Mah. Şehit Binbaşı Ali Resmi Tufan Sok, Pazaryeri Katı, Balçova	2706763	3839984	1	9
+Alakapı Otel	13033 Sok. No:22/1 Alaçatı Çeşme - İZMİR	2638251	3828452	4	9
+Pürlen Alacatı	13024. Sokak No:11, Çeşme	2637899	3828060	4	9
+Kaipo Alaçatı	Cumhuriyet Cad No:53, Çeşme	2637687	3828044	4	9
+La Bien Alacati	12067 Sok No:6, Çeşme	2637732	3827815	4	9
+Zahide Alacati	2057. Sk. No:9, Çeşme	2637543	3827980	2	4
+Şerefe Alaçatı	Cumhuriyet Caddesi No:11/A, Çeşme	2637567	3828411	1	9
+Korto Alaçatı	Kemalpaşa Cd. no 59, Çeşme	2637572	3828493	1	9
+Mahzen Alacati	13053 sokak no 11, Çeşme	2637693	3828556	4	9
+Zuzu Alaçatı	Kemalpaşa Caddesi 102, Çeşme	2637774	3828500		9
+Arven Alaçatı	Kemalpaşa Cd. No:106, Çeşme	2637796	3828502	1	9
+Hazz Alaçatı	13050. Sk. No:1, Çeşme	2637785	3828547		4
+KestelINN Alaçati	Kemalpasa Caddesi No: 113, Cesme	2637913	3828534	4	9
+Alle Alaçatı	13082 Sk No: 4, Çeşme	2638033	3828695	4	4
+D'Core Alaçatı	3083. Sk. No:1, Çeşme	2637981	3828694	4	4
+Villamer Alaçatı	16005. Sk. No 11, Çeşme	2637876	3828940	4	4
+Pan Alaçatı	3079. Sk. no:8, Çeşme	2637927	3828813	4	4
+Alacope Alaçatı	11080 Sk No:4, Çeşme	2637624	3829057	4	4
+Fitlab Alaçatı	6000. Sk. No: 27/A, Çeşme	2637622	3829157	24	4
+AlaNarin Konak	11071 Sokak No: 6, Çeşme	2637388	3828865	4	9
+Alaçatı Muhallebicisi	Uğur Mumcu Cd. No: 16/B, Çeşme	2637490	3828648	1	9
+Alaçatı Muhallebicisi	209. Sk. No:26, 10100, Altıeylül	2789175	3961226	2	4
+Alaçatı Muhallebicisi	Adnan Menderes Bulvarı No: 185, Merkezefendi	2905738	3781868	2	9
+Alacati Muhallebicisi	Kent Plaza Avm, Ataseven Cd. No:2, Selçuklu	3249405	3790534	2	9
+Alaçatı Muhallebicisi	Marinturk İstanbul City Port, Pendik	2923444	4087142	2	9
+Alaçatı Muhallebicisi	Ahlat Sk. No:2C D:3, Ataşehir	2909966	4099755	33	9
+Alacati Muhallebicisi	Rauf Orbay Sk. No:21, İzmit	2993337	4076300	2	9
+Alaçatı Muhallebicisi	Kültür mahallesi Spor sokak No:29/A Düzce / Merkez	3115451	4084144	1	9
+Alacati Muhallebicisi	Beşyıldız İlhan İnşaat Altı, Mehmet Hafız Blv. No:47/BE, Karaköprü	3880011	3721001	1	9
+Nine Alaçatı	11057 Sok No:1/7, Çeşme	2637246	3828661	24	9
+Zeren Alaçatı	Alaçatı Mahallesi, Alaçatı mah Kemalpaşa cad, 11054, sok No:1, Çeşme	2637285	3828500	4	9
+Sandal Alaçatı	Alaçatı Mahallesi, 12072. Sokak No:4, Çeşme	2637209	3827703	4	9
+Sunrise Alaçatı	12073. Sk No: 3, Çeşme	2637180	3827798	1	4
+Dud Alaçatı	2500. Sokak No:43/A, Çeşme	2637191	3827966	4	9
+Eflatun Alaçatı	12012. Sk. No:9, Çeşme	2637353	3828201	1	4
+Rhea Alaçatı	11024. Sk 3/1, Çeşme	2637377	3828389	4	4
+Ortaya Alaçatı	12015 Sokak No 6, Çeşme	2637468	3828251	1	9
+Alaçatı Eldoris	12017. Sk. No:13, Çeşme	2637501	3828226	4	4
+Sailors Alaçatı	12012. Sk. 51/A, Çeşme	2637477	3828036	1	4
+Faw Alaçatı	12047 Sk No: 31, Çeşme	2637304	3827792	1	4
+Alancha Otel	Barbaros Cd. no :109, Ayvalık	2669268	3931537	4	9
+Alaybey Cami	Erbagcı Tuhafıye, Gaziler Caddesi 31, Şahinbey	3738317	3706078	8	9
+Âlâ Cafe	Çay camii karşısında, Hükümet Cd. D:No:56, Selçuklu	3241678	3792653	2	9
+Alâ Restaurant	6. Cadde No:8, Yenişehir	3459063	3677988	1	9
+Alacasu Koyu	Çamyuva, D400, Antalya	3055683	3653527		9
+Mall Of Alanya	Mustafa Kemal Bulvarı No: 81 A D:E, Alanya	3187134	3658757	19	9
+Alanya Otogarı	Alanya	3197694	3655350		4
+Alanya Sofrası	Şekerhane Mahallesi Alaiye Caddesi, Takavit Amat Sk. No : 83/A, Alanya	3199906	3655116	1	9
+Cozy Alanya	Damlataş Cd. No:51, Alanya	3199258	3654329	1	9
+Hatemoğlu Alanya	Şevket Tokuş Cd. No:47/5, Alanya	3199786	3654716	33	9
+Socıal Alanya	İzzet Azakoğlu Caddesi 23, Alanya	3199942	3654148		9
+Alanya Belediyesi	İzzet Azakoğlu Caddesi 58, Alanya	3200276	3654265		9
+Lost in Alanya	Tevfikiye Cd. No:4, Alanya	3200214	3654586	1	9
+GIZIA Alanya	Şekerhane Mahallesi Yaylayolu Caddesi Çon Sokak Uygun Center Blok 2, Alanya	3200232	3654448	33	9
+MediaMarkt Alanya	Keykubat Bulvarı, Alanya	3202727	3654506	33	9
+Otokoc Alanya	İbrahim Bilgen Cd No: 1, Alanya	3204692	3653196	33	9
+Espressolab Alanya	Akdeniz Park, 130 Nolu Sok No: 3, Alanya	3209874	3648893	2	9
+Waldorf Alanya	Yaşam Cad. Oba Mah. ALANYA	3207028	3653860	10	9
+Alanya Kasabı	1901. Sk. No:17/A, Yenişehir	3459420	3678358	33	4
+Lezzet-i Âla	Hacı Mustafa Keleş Cd. No:48, Demirci	2865678	3904710	3	9
+Tören Alanı	Selçuk	2736998	3794335		4
+Alaçatı Wood	Cumhuriyet Blv No:159/c, Konak	2713724	3843202	33	9
+Durmaz Alabalık	Yolu, İvrindi	2746852	3960736	1	9
+Alaçatı Cafe	Güneş Sk. No:19, Yozgat	3480997	3982384	2	9
+Alaçatı Ocakbaşı	372/24. Sokak 4C, Bornova	2720847	3844814	1	9
+Alay Parkı	İbni Melek Cd. No:22, Tire	2773062	3808570	20	9
+Kebabı Ala	899. Sk. no16, Konak	2713337	3842192	1	4
+Aladag Tourism	Santral Garaj Mah. Kıbrıs Şehitleri Cd, Bursa Kent Meydanı AVM No:64, Osmangazi	2906102	4019646		9
+Aylak Alaturka	Mithatpaşa Cd. No:21A D:A, Nilüfer	2894252	4022259	2	9
+Alagöz Tarım	Lefkoşe Cd. No:184, Nilüfer	2898555	4019247	33	9
+Âlâ Meyhane	Aksu Cd. No:1 D:B, Bakırköy	2888438	4098201	1	9
+Alara Gümüş	2419. Sokak No:2 ADA No:135, İstanbul	2882831	4106734		9
+Alaturka Hamam	Kw Beyoğlu, Refik Saydam Caddesi 23	2897209	4102911	33	9
+Arkadaş Alabalık	Düden Şelalesi, Kepez	3072811	3696278	1	9
+Alana Poliklinik	Alt Zeren Sk. No:5, Beşiktaş	2902144	4107786	6	9
+Alaaddin Ortaokulu	Hastane Cd. No:4/A, Beyşehir	3172404	3767603	10	9
+Alaylar 1	Alaylar 1 Mahallesi, Seydişehir	3184195	3742292	3	9
+Sogutonu Alabalik	Bursa Yolu 3. Km. Söğütönü Alabalık No:29, Tepebaşı	3042978	3980548	1	9
+Alaz Restoran	Alacaatlı Cd. No:22, Çankaya	3268447	3986628	1	9
+Akköprü Alabalık	Akköprü piknik alani, Karaman	3343584	3715305	1	9
+Alaturca House	Karşı Bucak Cd. No:36/A, Nevşehir	3482591	3864341	4	9
+Sporium Alança	Yeni Bursa Yolu 24, Yalova	2928413	4059068	1	9
+Pehlivaniar Alabalık	Dağdibi Köyü / Keles, Bursa	2923438	3999633	1	9
+Menemenci Alaattin	Tersaneler Bölgesi, Altınova	2946780	4068484	1	9
+Alaz Optik	Tevfik Fikret Cd. No:42/b, Ataşehir	2910893	4098279	33	9
+Alaattin Camii	Sakarya Cad, Sinop	3514815	4202649	9	9
+Şilma Alabalık	Reşadiye Cd, İstanbul	2926925	4111868	1	9
+Karacasu Alabalık	Unnamed Rd, karacasu mah.taskesti	3102156	4060600	1	9
+Paşadağ Alabalık	Huripaşa Cd, Başiskele	2999404	4070136	1	9
+Akasya Alabalık	Alabalık Sk. No:45/A, Kartepe	3012600	4068906	1	9
+Kasap Alaattin	Serdar Sk. No:36/C, Sapanca	3026622	4069407	33	9
+KaplanoĞLu Alabalik	aydınpınar köyü, Düzce	3110592	4076010	1	9
+Konuralp Alabalık	Düzce	3113964	4090137	1	4
+Alaca Kaymakamligi	Can Sk. NO: 01, Alaca	3484292	4017025		9
+Alaturka Restoran	Devlet Sahil Yolu No:713/A, Ünye	3727634	4114399	2	9
+Alaybey Mosque	Camii, Şıhcan Cd. Alay Bey Camii No:6, Şahinbey	3738317	3706078	8	9
+Port Vista Alaçatı	18018 Sokak No:19, Çeşme	2638176	3825365	4	9
+Teddy Hotel Alaçatı	Atatürk Bulvarı 72, Çeşme	2638271	3828859	4	9
+My Adress Alaçatı	Fahrettin Altay Cd No:19, Çeşme	2638081	3828707	4	9
+Nefes Alaçatı Hotel	İnönü Cd. No:43, Çeşme	2638128	3828362	4	9
+Şerefe Hotel Alaçatı	İnönü Cd. No:53, Çeşme	2638145	3828289	4	9
+Alâ Anka Alacatı	13024sok no:3, Çeşme	2637971	3828037	4	9
+Albeon hotel alacati	İnönü Caddesi 83, Çeşme	2638026	3827945	4	9
+Sedirli Ev Alaçatı	Alaçatı Mahallesi 12067 sokak no 5, Çeşme	2637721	3827816	4	9
+Mercan Köşk Alaçatı	2058. Sk. No: 9, Çeşme	2637610	3827842	4	4
+Windtown Deluxe Alaçatı	12017. Sk. No:7, Çeşme	2637538	3828233	4	4
+Kayezta Otel Alaçatı	Alaçatı Cumhuriyet Caddesi 35, Çeşme	2637638	3828220	4	9
+Gaia AlaÇAti Bazaar	3000. Sk, Çeşme	2637637	3828154	4	4
+Lotus Alaçatı Bahçe	3065. Sk. NO:12, Çeşme	2637723	3828704	4	4
+Ariel Hotel Alaçatı	13004. Sokak No:3, Çeşme	2637897	3828458	4	9
+Neva Hotel Alaçatı	Alaçatı Mah. 13081 sok. A1 Apt. No:5, Çeşme	2637992	3828757	4	9
+Alaçatı King Petshop	Atatürk Bulvarı 33A, Çeşme	2637668	3828861	33	9
+Alaçatı Pegasos Veteriner	11056. Sokak 2T, Çeşme	2637541	3828846	33	9
+Bambu Alaçatı Hotel	14067 sokak no 12, Çeşme	2636375	3830213	4	9
+Galano Suites Alaçatı	Rıza Ertan Cd. No:83, Çeşme	2636712	3829390	4	9
+Tarcin Alacati Otel	5006. Sk. no:2, Çeşme	2637243	3829269	4	4
+Alaçatı Turizm Derneği	Atatürk Blv. No:12, Çeşme	2637504	3828775		9
+Kumrucu Erol Alaçatı	Uğur Mumcu Cd. no:16 D:1F, Çeşme	2637497	3828658	3	9
+Alaçatı Cafe De Sky	12012. Sokak 49/a, Çeşme	2637434	3828067	2	9
+Alasonya Otel Alaçatı	11058 sokak No:5, Çeşme	2637162	3828665	4	9
+Villa Peri Alaçatı	11092 Sok no:5/1, Çeşme	2637056	3828984	4	9
+fizzio alacati hotel	11065 sok no:21, Çeşme	2637129	3828977	4	9
+Binax Gayrimenkul Alaçatı	11500. Sokak 49/1, Çeşme	2636798	3829018		9
+Pupa Alaçatı Otel	14000. Sk No:20, Çeşme	2636709	3828574	4	4
+Arkas Sanat Alaçatı	12500. Sk. No:2, Çeşme	2636976	3828481	21	4
+Balambaka Otel Alaçatı	12080 Sokak No:53, Çeşme	2636992	3828156	4	9
+Alalucca Butik Hotel	12103. Sk 12/A, Çeşme	2636795	3828394	4	4
+Denizkabuğu Hotel Alaçatı	12080. Sokak 6, Çeşme	2637096	3827787		9
+Etiz Hotels Alaçatı	2074. Sk. No:8, Çeşme	2637251	3827684	4	4
+Bom Dia Alaçatı	12500. Sk. No:38, Çeşme	2637127	3828018	1	4
+Kerme Ottoman Alacati	12002 Sok D:No 22, Çeşme	2637111	3828164	4	9
+Hotel de gold Alaçatı	12500. Sk. No:20, Çeşme	2637050	3828231	4	4
+Volta Alaçatı Otel	12010. Sk. No: 7, Çeşme	2637293	3828173	4	4
+Alaçatı Zeytin Tarla	14015. Sk No1, Çeşme	2636488	3828497	1	4
+Alaçatı Barbarossa Hotel	5011. Sk. no:34, Çeşme	2634894	3829942	4	4
+Assos Alarga Hotel	88, Ayvacık	2633670	3949305	4	4
+Alarga Restaurant Edirne	Burçak Sokak No 9, Edirne	2657373	4165703	1	9
+Ala Aksam Restaurant	Atatürk Cd. No:100, Serik	3100507	3687221	1	9
+Çobann ET Alanya.	Fuğla Mevkii, Alanya	3178310	3660958	1	9
+Feniks Hotel Alanya	Alparslan Türkeş Bulvarı 8, Alanya	3170984	3664337	4	9
+NİMet AlaettİNoĞLu LİSesİ	Alanya	3198037	3655547	10	4
+Lapponia Homes Alanya	Mehmet Akif Ersoy Cd. No:21, Alanya	3198400	3655024		9
+Tost-u Ala Serpil	936. Sk. 1/A, Alanya	3198902	3655079	1	4
+Fatma Alaettinoglu Ilkokulu	Yüksel Sk, Alanya	3199267	3655045	10	9
+Alanya Tadım Tantuni	Stad Cd. No:13, Alanya	3199182	3655386	1	9
+Alanya Anadolu Hastanesi	Stad Caddesi 28A, Alanya	3199059	3655548		9
+Alanya Köroğlu Künefe	Dereli Hatip Sok.Çamlıca Orhan Usta Arkası, Alanya	3200259	3655230	2	9
+Hotel La Finca Alanya	Akhan Sokak 9, Alanya	3194475	3656189	4	9
+Alanya Bungalow Evleri	Obaalacamii mah. Merkez sk. Bungalov no : 2, Antalya	3208188	3659183	4	9
+Manavgat Mesire Alanı	Manavgat Boğaz Mevki	3146948	3674894		9
+Alanya Tenis Kulübü	Güzelyalı Cd. NO:25, Alanya	3198597	3654524		9
+Queen's Point Alanya	Güzelyalı Cd. 17-9, Alanya	3198650	3654460	2	9
+Sedir Emlak Alanya	İsmet Hilmi Balcı Cd. No:7, Alanya	3198849	3654428		9
+Elite Restaurant Alanya	Hacıhamdioğlu Cd. No:2, Alanya	3198727	3654431	1	9
+Alanya Belediye Tiyatrosu	İsmet Hilmi Balcı Cd. No:4, 07400, Alanya	3198940	3654432		9
+DenizBank Alanya Şubesi	Atatürk Blv. No:89A, Alanya	3199047	3654572	12	9
+İnci Otel Alanya	Atatürk Cad. Saray Mh. Borazanlar Sk., Kuveyt Türk Bankası Aralığı), Alanya	3199096	3654657	4	9
+𝐌𝐢𝐬𝐬𝐢𝐨𝐧 𝐂𝐨𝐢𝐟𝐟𝐞𝐮𝐫 𝐀𝐋𝐀𝐍𝐘𝐀	Saray mah.Gülen sok.Turan Güney apt.No:13 Kat:1 Başkent hastanesi, Alanya	3199193	3654655	33	9
+Domino's Pizza Alanya	Kültür Cd. Afitaphanim Apt A Blok D:11 / B, Alanya	3199522	3654587	1	9
+Alanya Vergi Dairesi	Sugözü Cad, Alanya	3199469	3654802		9
+Sun Optik Alanya	Hayate Hanım Cd. No:21/C, Alanya	3199821	3654301	33	9
+Freedom Tattoo Alanya	Cimrin İşhanı, Bostancıpınarı Cd. 24/A, Alanya	3199751	3654311		9
+Alanya Diving Center	İskele Cd. No:56, Alanya	3199789	3653964		9
+Dejavu Bar Alanya	Çarşı Mah, Alanya	3199883	3654091		9
+1st Bar Alanya	1. Sk. No:9, Alanya	3199883	3654112		4
+Sky Bar Alanya	İskele Caddesi 80, Alanya	3199805	3653798		9
+Hisariçi Restaurant Alanya	Alanya	3199495	3653232	1	4
+Rich Bar Alanya	İzzet Azakoğlu Cd. 37/A, Alanya	3199979	3654156		9
+American Life Alanya	Yayla Yolu Caddesi 7, Alanya	3200207	3654432	10	9
+Cafe Dutdibi Alanya	Ev Restaurant Arkası, Alanya	3200112	3654414	2	9
+Mezze Lounge Alanya	Çarşı 10. Sokak No:1, Alanya	3200037	3654228	1	9
+Helvacı Yakub Alanya	Şekerhane, Şevket Tokuş Cd. No:44, Giriş Kat, 3. Noter altı Denizbank, Alanya	3199968	3654739	33	9
+Alanya Yaşam Hastanesi	Refik Bakalım Sokak 3, Alanya	3200174	3654778	5	9
+Alanya Veteriner Kliniği	Özel Hayat Hastanesi Arkası, Ayşe Ulusoy Sk. 1/D, Alanya	3200106	3654782	33	9
+Verçenik Pastanesi Alanya	Şevket Tokuş Cd. 26/B, Alanya	3200220	3654729	33	9
+Hisar otel alanya	Eşref Kahvecioğlu Cd, Alanya	3200769	3654694	4	9
+Cemre Kuaför Alanya	Kaptaner Sokak 16A, Alanya	3200995	3654811	33	9
+Leman Kültür Alanya	Mahallesi, Ahmet Tokuş Blv. No:42, Alanya	3201028	3654377		9
+Alanya Kristal Cam	Hasan Akçalıoğlu Caddesi 72, Alanya	3201615	3654671		9
+Irmak Kreş Alanya	323. Sokak 3A, Alanya	3201823	3654872		9
+Vatan Bilgisayar Alanya	Keykubat Blv. No:223 D:223, Alanya	3203348	3654248	33	9
+Nevas Outlet Alanya	Keykubat Blv. No:274/A, Alanya	3203270	3654233	33	9
+Kahveland Alanya Premium	Yüzbaşıoğlu Sk, Alanya	3204063	3654074	2	9
+Group Alaiye Homes	ALTIN ÖREN APT, 20. Sk. NO:2/D, Alanya	3203863	3653316		9
+Alanya Medical Helper	Fatih Cd. Toprak Apt No:23 D:42/1, Alanya	3203959	3653377	6	9
+Alanya Dental Help	No:42,07400, Fatih Cd. Toprak Apt No:42/A, Alanya	3203945	3653380	6	9
+Dacia Göçmentürk Alanya	İbrahim Bilgen Cd No:11, Alanya	3204821	3652967	33	9
+Healthy Smile Alanya	Çelikler Sk, Alanya	3205471	3654253	6	9
+LABRANDA Alantur Resort	Sahil Cd. No:2, Alanya	3205644	3652066	4	9
+Alanya Dental Hospital	Kestel mahallesi, Sahil Caddesi, No:21 ( Eski Kestel Belediyesi, Alanya	3205976	3651929	6	9
+Alanya Kestel İlkokulu	Kestel Mh. İlköğretim Cd. No:16A Pk:07425, Alanya	3207951	3650805	10	9
+Bağ Evi Alanya	Sigorta Cd. No:171, Alanya	3208302	3653067	1	9
+Alanya Kargıcak Ortaokulu	286. Sok, Alanya	3213274	3647855	10	9
+İYOM Restaurant Alanya	288. Sokak 14/a, Alanya	3212928	3647918	1	9
+Manavgat alara park	Bucakşeyhler Mahallesi Nardibi Sokak No:30, Manavgat	3146084	3683215		9
+Side Alaçatı Kokoreç	Manavgat	3141219	3678850	1	4
+Baris Gross Alaybey	Şht. Asım Aksoy Cd. NO:38/A, Karşıyaka	2712382	3846064	17	9
+Alacahan Bungalov Evleri	39°36'56.7"N 26°52'54.3"E, Edremit	2688132	3961573	4	4
+Ortaköy Mesire Alanı	Manisa Yunusemre	2721465	3874371	20	9
+Tirmanlar Alabalik Restorant	Tırmanlar, Bergama	2727133	3931027	1	9
+Ala Altın Pırlanta	Dr. Sadık Ahmet Cd. 73 a, Şehzadeler	2743160	3861288	33	9
+Kemalpaşa Rekreasyon Alanı	Kemalpaşa	2741543	3842972	24	4
+Degirmendere Alabalık Restourant	Tire Yol	2832164	3821423	1	9
+Alaşehir Tren İstasyonu	İstasyon Meydanı, Alaşehir	2851485	3835757	30	9
+Alaşehir Yemen Kahvesi	Süleyman Demirel Bulvarı 83A, Alaşehir	2851971	3835777	2	9
+Alasehir Ilce Stadyumu	Merkez, Alaşehir Merkez, Alaşehir, Manisa	2852158	3835948	24	9
+Alaşehir Soylu Kundura	Atatürk Bulvarı 79, Alaşehir	2851731	3835233	33	9
+Alaşehir Otobüs Terminali	Akarca Mahallesi Alaşehir D-585 Karayolu	2853809	3835752	30	9
+Alançeşme Kartal Lokantası	Yunus Emre Cd. No:116, Kula	2864457	3854375	1	9
+Alâ Avşa Otel	Deniz Mah. İskele cad. No: 7, D:1, Marmara	2749667	4050986	4	9
+Alacati Muhallebicisi Perlavista	Yavuz Sultan Selim Blv. No:116, Beylikdüzü	2862764	4101585	2	9
+Cenmax Oto Alarm	Eren Sk. No:4, Bahçelievler	2882599	4100135	33	9
+Alaçatı Kahvaltı ve Kafe	Garanti Bankası yanı, Gazi Mustafa Kemal Paşa Mahallesi Şeker Sok, Çerkezköy	2800178	4128707	1	9
+Balkaya Alabalık Restorant	Vize	2798261	4161577	1	4
+Çiçekçiler Mesire Alanı	Göktürk Merkez, Habibler Pirinççi Köyü Yolu, Eyüpsultan	2886629	4117731		9
+Hüsnü Ala Cafe	Demirtaş, Süleymaniye, Fetva Yokuşu, İzzet, Nazır, Ferhatağa Sok., Fatih	2896488	4101766	2	9
+Ala Kadıköy Meyhane	Yasa Cd. 58/A, Kadıköy	2902543	4099031	1	9
+Dodurga Zerenler Alabalik	Dodurga Denizli, Acıpayam	2958299	3738734	1	9
+Yeşil Vadi Alabalık	Çayırbağı Çayırbağı, Antalya Çevre Yolu Cd. 42002 No 351/Ğ, Meram	3234795	3776646	1	9
+Korkuteli Baraj Alabalık	Korkuteli Barajı	3016747	3707882	4	9
+Karafırın Alabalık Tesisleri	Karasu Değirmenler Mevkii Türbin Mesire Bölgesi, Bozüyük	2998388	3985413	1	9
+Ala Cafe Restorant	Şht. Albay Mehmet Nazım Bey Cd No: 20, Kütahya	2999994	3943546	2	9

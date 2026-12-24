@@ -1,0 +1,401 @@
+#3_53_81 3_64_83 3_52_76 3_57_81 3_53_80 3_76_81 3_57_82 3_53_77 3_73_76 3_60_81 3_66_73 3_54_75 3_56_76 3_72_82 3_54_76 3_52_80 3_54_77 3_55_73 3_62_73 3_59_81 3_74_74 3_74_82 3_61_73 3_64_75 3_68_76 3_54_80 3_55_79 3_58_81 3_54_81 3_54_74 3_60_79 3_61_79 3_59_78 3_58_80 3_65_79 3_54_78 3_66_80 3_61_81 3_64_73 3_59_80 3_73_80 3_55_82 3_73_81 3_53_79 3_55_77 3_52_79 3_53_76 3_72_72 3_75_81 3_67_83 3_55_78 3_60_80 3_64_82 3_61_82 3_60_72 3_62_76 3_68_83 3_56_82 3_72_78 3_69_73 3_65_83 3_63_80 3_63_81 3_51_80 3_78_82 3_56_80 3_53_78 3_54_82 3_55_80 3_58_77 3_80_73 3_80_80 3_70_82 3_56_75 3_79_81 3_52_81 3_61_74 3_69_81 3_71_74 3_82_82 3_57_80 3_58_82 3_63_73 3_65_75 3_69_77 3_55_76 3_53_83 3_67_72 3_74_76 3_67_81 3_58_75 3_53_82 3_70_77 3_52_83 3_64_72 3_69_75 3_70_84 3_77_74 3_55_81 3_62_77 3_61_75 3_79_77 3_68_78 3_77_81 3_77_75 3_60_82 3_77_73 3_80_81 3_86_79 3_66_74 3_68_79 3_82_74 3_68_77 3_76_76 3_56_73 3_57_75 3_58_73 3_71_83 3_73_72 3_70_74 3_76_75 3_86_80 3_57_73 3_59_72 3_59_73 3_64_76 3_74_79 3_60_76 3_73_79 3_63_76 3_69_79 3_80_75 3_64_79 3_65_80 3_79_82 3_65_72 3_65_73 3_66_72 3_70_81 3_71_81 3_88_79 3_57_77 3_61_77 3_71_77 3_73_75 3_88_76 3_69_83 3_65_82 3_68_73 3_64_80 3_60_74 3_55_75 3_58_76 3_66_78 3_60_78 3_74_81 3_55_74 3_57_76 3_62_78 3_73_82 3_67_79 3_56_77 3_67_77 3_81_82 3_54_79 3_62_81 3_55_83 3_69_82 3_81_74 3_83_75 3_68_80 3_80_76 3_83_74 3_72_79 3_80_77 3_78_80 3_59_77 3_56_74 3_78_76 3_78_79 3_57_78 3_62_82 3_56_78 3_63_82 3_57_79 3_54_83 3_70_73 3_58_74 3_60_75 3_63_75 3_63_74 3_78_75 3_64_74 3_59_75 3_70_78 3_68_75 3_59_76 3_58_79 3_61_76 3_72_73 3_82_75 3_65_76 3_68_74 3_79_79 3_66_75 3_67_75 3_83_79 3_66_76 3_69_76 3_75_74 3_78_77 3_70_76 3_71_76 3_70_79 3_66_79 3_82_79 3_61_80 3_85_78 3_59_82 3_64_81 3_65_81 3_66_81 3_66_82 3_68_82 3_71_80 3_71_72 3_67_82 3_72_75 3_74_73 3_72_80 3_72_74 3_72_77 3_72_76 3_73_73 3_73_74 3_74_75 3_75_73 3_81_79 3_76_73 3_75_75 3_75_76 3_81_75 3_75_82 3_70_83 3_82_78 3_78_81 3_79_80 3_77_82 3_82_80 3_76_80 3_82_77 3_83_77 3_84_75 3_84_74 3_85_80 3_84_77 3_87_79 3_87_77 3_86_77 3_86_76 3_83_82 3_88_75 3_87_75 3_84_82
+Fatih Cami	Çanakkale	2640129	4014656	8	4
+Baklavaci Fatih	Akçay Cd. No:41, Kütahya	3002874	3940066	33	9
+Fatih Polyester	Kazım Karabekir Cd. No:63, Kemalpaşa	2735858	3846704		9
+Fatih Parkı	Park İçi Yolu 14/B, Eyüpsultan	2891813	4103445	2	9
+Fatoş'un Meyhanesi	Ziya Bey Sk. 8/A, Kadıköy	2902812	4098923	1	9
+Fatih Apart Hotel	Ortaca	2864171	3684226	4	4
+Op.Dr.Kadir Fatih Uçar	1408. Sk. no:7 D:5, Konak	2714463	3843339		4
+Fatih Bayan Kuaförü	Deli Orman Cd. 83-A, Küçükçekmece	2878833	4099360	33	9
+Fatma Arıkan Okulları	Aziz Mahmut Hudai Cd. No :38, Meram	3245744	3787445	10	9
+Fatih Sabri Pastaneleri	Sultan Cem Cd. 11/A, Selçuklu	3248487	3787191	33	9
+Fatih Sabri Pastanesi	Real No:22, Selçuklu	3249739	3795061	33	9
+Fatih Anadolu Lisesi	Işıyan Sk. No:27, Odunpazarı	3050942	3974871	10	9
+Fatih Moda Tekstil	Uzun Çarşı Caddesi 74, Emirdağ	3114845	3901858	33	9
+Dr. Tural Fatullayev	Mustafa Kemal Mah. 2118. Cad. No: 4 Maidan İş Merkezi, C Blok Kat:7, Çankaya	3276519	3990962		9
+Fatma Celebi Cami	Lefke Sk. No:6, Maltepe	2915436	4092622	8	9
+Beypazarı Fatma Teyze	Kuyumcular Sk. no:2, Beypazarı	3191902	4016943	1	9
+By Fatih Düğün Sarayı	Çebioğlu Gold Residence, Ali İrfan Büyükbaş Cd, Karabük	3264839	4122033		9
+Volkswagen - Fatih Giresun	Pazarsuyu Köyü Çardaktepe Mevki No: 1/AA, Piraziz	3816855	4094494	33	9
+Fatsa Safir Otel	Sahil cad 243/A, Fatsa	3747692	4105726	1	9
+Fatsalı Hünkar Restaurant	Akyazı, Ahmet Cemal Mağden Cd. No:209, Altınordu	3790362	4097922	1	9
+Fatih Sultan Mehmet Ortaokulu	fatih sultan mehmet ortaokulu, Karasu	3068636	4109793	10	9
+Kuaför Iva Bariş & Fatma	Savaştepe Cd. No:35, Altıeylül	2789408	3962080	33	9
+Fatih Düğün Salonu Bursa	2. Karahan Sokak 17, Osmangazi	2905649	4021646		9
+Fatih Gelenbevi Anadolu Lisesi	33, Yesarizade Cd, Fatih	2895324	4102189	10	9
+Garanti BBVA Fatih Şubesi	Fevzipaşa Caddesi 64, Fatih	2894567	4102161	12	9
+Birikim Okulları Fatih Kampüsü	Şeyhülislam Sk. No:24, Fatih	2892956	4102214	10	9
+Özel Sultan Fatih Koleji	Yahyazade Sk. No:7, Fatih	2894385	4102795	10	9
+Eskişehir Fatih Fen Lisesi	Yenikent Küme evleri, Odunpazarı	3052304	3974469	10	9
+Fat Boys Bar & Cafe	Turgut Ozal Meydani, Nevşehir	3482937	3864293		9
+Fat Boy Bar and Grill	Dumlupınar Blv. No:6, Yenimahalle	3280954	3991383		9
+Pendik Fatih Anadolu Lisesi	Barış Sokağı No:19, Pendik	2924174	4088477	10	9
+Fatin Hoca Ilkogretim Okulu	Sultaniye Cd. No:75, Beykoz	2910158	4112478	10	9
+Özel Fatma Hatun Hastanesi	Gövem Sk, Bolu	3160218	4073283		9
+Fatsa Termal & Spa Otel	Zafer Caddesi No:20, Fatsa	3761100	4097276	4	9
+Fatsa Belediyesi Kültür Sarayı	Sahil Cad, Fatsa	3749331	4103548	21	9
+Garanti BBVA Fatsa Şubesi	Hacı, Hulusi Baba Cd. No: 31/A, Fatsa	3749833	4103014	12	9
+Kuveyt Turk Fatih Akdeniz Subesi	Akdeniz Cd. No: 5, Fatih	2894719	4101947	12	9
+MADO Fatih Ali Kuşçu Mah.	Fevzipaşa Cd, Fatih	2894683	4102047	3	9
+Fatma-Mustafa Hascalik Ilk ve Ortaokulu	Soylular 1. Sk. No:31, Talas	3554296	3868772	10	9
+Fatma Kemal Timuçin Anadolu Lisesi	Kiçiköy Mah., Atatürk Bulv. No:75/B, Dirmit 1. Sk. No:3, Talas	3556131	3868907	10	9
+Fatin Rüştü Zorlu Anadolu Lisesi	Lise Sk. No:14, Kartal	2921118	4090158	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+KTU Fatih Eğitim Fakültesi Eğitim Bilimleri	Akçaabat	3960905	4101035		4
+Ozel Fatma Cigdem Ozel Egitim Ve Rehabilitasyon Merkezi	Bahattin Tatış Sk. No:4, Konak	2710004	3840507	10	9
+Fatsalı Temel Reis Balık Ekmek Ve Balık Restaurant	Sahil Cad No: 422/A, Fatsa	3750177	4103048	1	9
+Fatihhac	576. Sokak 39, Pamukkale	2908771	3778396	33	9
+Kuaför Fatih	Hafız Avni Öğütçü Sk. No:12, Giresun	3838556	4091675	33	9
+Fatih Camii	Sönmez Sk. No:51, Giresun	3835452	4090209	8	9
+Fatih Iletişim	Çilingirler Cd. No:41, Edirne	2655384	4167465	33	9
+Kuaför Fatoş	Org. Mustafa Muğlalı Cd, Marmaris	2826452	3685354	33	9
+Fatih Mahallesi	9024. Sokak 31/1, Akyazı	3061664	4068970	4	9
+Fatih İLKOKULU	Puna ortaköy mah, Merkez Sk. No:4, Hendek	3068491	4073888	10	9
+Fatih İlkokulu	1424. Sk. Pk:60200, Tokat	3655320	4033698	10	4
+Hotel Fatih	Bedrettin Simavi Sk. no:4, Fatih	2894485	4102161	4	9
+Fatihin Yeri	Mersin Antalya yolu, Silifke Cd. No:33, Erdemli	3421812	3652788	1	9
+Fatih Elektronik	Adnan Mendere Blv. No:3 D:E, Çubuk	3302611	4023858	33	9
+Fırıncı Fatih	205/3. Sk. No:10/A, Buca	2719306	3836839	33	4
+Fatih Sarrafiye	Batı Gazi Blv. No:10, Efeler	2784356	3785027	33	9
+Fatih Acar AS	Muğla Marmaris Karayolu Gökbük Mevkii No:28	2828537	3696668	33	9
+Kafe Fatih-i	Koşuyolu Sk. no53a, Nilüfer	2891529	4017097	2	9
+Fatih Kuafor	Hattat Tahsin Sokak 13, Beşiktaş	2900348	4104458	33	9
+Fatih Pastaneleri	İstanbul Caddesi 147, Lüleburgaz	2736798	4140245	33	9
+Fatih Cam	Gazi Mustafa Kemalpaşa Mahallesi Öztrak Cad. izbul sok, no:16/B, Çerkezköy	2800179	4128434	33	9
+Fatinoglu Holding	Kavakli Mah, Beylikdüzü	2863340	4098478		9
+Fatih Çarşısı	Mevlana Cd. No:51, Karatay	3250060	3787179	33	9
+Fatih İşkembecisi	Macar Kardeşler Cd. no:21, Fatih	2895206	4101579	1	9
+Fatih Kofte	Gedikpaşa Cd. No: 8 D:B, Fatih	2896734	4100853	1	9
+Emniyet - Fatih	Fatih	2893900	4101815		4
+Fatel Kalamış	Itridede Sokak 24A, Kadıköy	2903917	4098271	1	9
+Fatih Büfe	İznik Caddesi 56B, Yenişehir	2965679	4028063	33	9
+Fatih Sabri	Ankara Cd. No:21, Aksaray	3402423	3837110	33	9
+Fatıma'nın Sofrası	Açık pazar yeri, Mithat Dülge Cd. 2/A, Avanos	3484464	3871492	1	9
+Fatma Baci	314. Cd. No:30, Çankaya	3288728	3988770	1	4
+Fatih Macit	Kurtuluş Cd. No:195/A, Yıldırım	2908619	4019071	33	9
+Fatih Vinç A.Ş.	Kirazpınar Mahallesi, Şehit Ali Gaffar Okkan Caddesi No:17, Gebze	2945695	4081597		9
+Fatih Restaurant	Yakacık Cd., Fatih Sultan Mehmet Parkı içi, Sancaktepe	2921383	4095477	1	9
+Fatsa Ogretmenevi	Hükümet Cd No:25, Fatsa	3749921	4103288	4	9
+MondiHome Fatsa	Reşadiye Cd. No:90, Fatsa	3750404	4102891	33	9
+Fatsa Muhendislik	Sahil caddesi No:482/A, Fatsa	3750553	4102875		9
+Fatih Erkek Kuaförü	Kızanlık Cd. No:11/A, Fatih	2894983	4101559	33	9
+Fatmagül'ün Özpınar İlkokulu	173. Sk, Muratpaşa	3068497	3688872	10	4
+Fatih Hotel Kleopatra	Dinek Sokak 5, Alanya	3197282	3655535	4	9
+Fatma Özkan Sigorta	Huriler Sk. No:8/B, Alanya	3199039	3655068		9
+Fatma Alaettinoglu Ilkokulu	Yüksel Sk, Alanya	3199267	3655045	10	9
+Su Börekçisi Fatmazel	2228. Sokak 1, Yenişehir	3456591	3677869	1	9
+Fatih Kebap Salonu	Anafartalar Cd. No 699, Konak	2714286	3842064	1	9
+Fatih Akyol Sigorta	Kırcaalı Cd No:29/A, Osmangazi	2906197	4019353		9
+Salon Fatih Tamam	Fatih Sultan Mehmet Bulvarı 55A, Nilüfer	2897784	4022126	33	9
+Fatih Resim Çerçeve	Tuna Cd. No:81 D:E, Nilüfer	2899118	4022045	21	9
+Fatih Halı Sahası	Güçlü Caddesi 11, Osmangazi	2905839	4021704	24	9
+Fatma Sensoy Ilkokulu	Oğuzhan Cd. No:18, Beylikdüzü	2865565	4097981	10	9
+Fatih Damak Lokantası	1. İkitelli Cad. Simpaş İş Modern H/17-B, Başakşehir	2879479	4107120	1	9
+Fatih Bilgisayar İletişim	Canbazlar Cd. No:4, Kapaklı	2797514	4133001	33	9
+Fatisa et tavuk	Namık Kemal Blv. No:74, Çerkezköy	2798449	4128306	33	9
+Fatma İçiren Akademi	Faik Köksal Sokak 2, Bakırköy	2887179	4098925	33	9
+Fatih Sayanora Wedding	Öksüzce Hatip Sokak 34A, Fatih	2894235	4101646		9
+Fatih Merkez Kütüphanesi	Adnan Menderes Vatan Bulvarı 54, Fatih	2894067	4101765	26	9
+şah hotel fatih	Öksüzce Hatip Sokak 29, Fatih	2894249	4101625	4	9
+Fatih Spor Kompleksi	Kaleboyu Caddesi 111, Fatih	2893154	4102549	24	9
+Fatih Resadiye Hotel	Büyük Karaman Cd. No:4, Fatih	2895118	4101765	4	9
+Fatih Damak Pide	Haydarbey Cd. No:7, Fatih	2895234	4101627	1	9
+Fatih Arzu Pastanesi	Nevşehirli İbrahim Paşa Cd. No: 35A, Fatih	2895362	4102095	33	9
+Fatih Düğün Sarayi	Ali Kuşçu Mahallesi, Fevzi Paşa Cad, Başmüezzin Sk. No: 14, Fatih	2894767	4102153		9
+Fatih Dugun Sarayi	Bankalar Cd. 2 A, Kartal	2916185	4090645		9
+Fatih esnaflar lokantası	Özel Sos, Fatih Caddesi No:31, Zorno Bulvarı	2894792	4102138	1	9
+Fatih Sınav Koleji	Şeyhülislam Sk. No:28/1, Fatih	2892928	4102252	10	9
+Fatih Koyunbaba Parkı	Mütercim Asım Sok. No:1, Fatih	2894388	4102136	20	9
+Otorapor Fatih Unkapanı	Beyoğlu	2896050	4102276	33	4
+GALLADA by Fatih Tutak	Kemankeş Cd. NO:34, Beyoğlu	2897794	4102298	1	9
+Fatih Sultan Konağı	Sultan Selim Caddesi 15, Fatih	2895847	4104494	2	9
+Turk Fatih Tutak	Cumhuriyet Hacıahmet Silahşör Cad, Yeniyol Sk. No:2, Şişli	2897795	4105828	3	9
+Fatoş Flok Emprime	Esen Sokak 17, Kağıthane	2898081	4107815		9
+Fatih Yıldırım Hairdresser	Şahbaz Sk. No:3 D:B, Meram	3246391	3786756	33	9
+Fatih Etli Ekmek	Selçuklu Caddesi 5	3251362	3794163	1	9
+Fatma Sultan Konağı	Taşcami Uzunharmanlar Caddesi 198, Meram	3249438	3784751	21	9
+Fatih Sabri Pastanesi	İkonia İş Merkezi, Sultan Cd No:27, Selçuklu	3250870	3795667	33	9
+Fatih Pazar Yeri	Fatit Mah, Uşak	2940890	3865960	3	9
+Fatih Anadolu Lisesi	Fatih Sultan Mehmet Mahallesi (Eski Orhan Tepe) 605. Sok, İskenderun	3620932	3661605	10	9
+Aksaray Fatih Parki	Fatih Mh, Aksaray	3403635	3835602	20	9
+Köfteci Fatoş Abla	Ulu Cami Cd. :10/c, Seyhan	3532977	3698558	1	9
+Fatih Mehmet İlkokulu	İnönü Cd. No:83, Elazığ	3922459	3868304	10	9
+Fatih kokoreç kayseri	Kuveyttürk-Düvenönü, Atatürk Bulvarı 34/A, Kocasinan	3548326	3872111	1	9
+Vodafone-Fatih Iletisim	Şht. Cüneyt Yıldız Cd, Gürsu	2918798	4021788		9
+Fatih Sports Facility	Ulubay Sk, Tuzla	2931211	4081800	24	9
+Fatih Orta Cami	Akşemsettin Cd. No:33, Darıca	2940640	4078399	8	9
+Kuaför Ömer ve Fatih	19 Mayıs Mah. İnönü Cad. Mehpare Sok, A Blok Sk. Girişenler Sitesi, Kadıköy	2908931	4097863	33	9
+Fatih Şahin Luxury	Yeni Bağdat Cd. No:537, Gebze	2942869	4079876	33	9
+Esenkent Fatih Camii	Esenkent Mahalle Muhtarlığı, Kani Paşa Caddesi 161A, Maltepe	2916898	4092266	8	9
+Fatih Otomotiv Tarim	Mimar Sinan Mahallesi Üsküdar caddesi No: 1, E caddesi Yedpa Ticaret, Ataşehir	2916424	4098331		9
+Fatih Ülkü Ocakları	İnönü Cd. No:71, Sincan	3259112	3998915		9
+Fatih Platin Pastanesi	Osmangazi Cd 63/B, Keçiören	3285752	4001619	33	9
+Kuaför Fatih Çorum	Üçtutlar 3. Sk. No:20/A, Çorum	3495592	4055571	33	9
+Fatihler Petrol - Şentürkler	Cumhuriyet Caddesi 91, Gölyaka	3099459	4078151	14	9
+Fatos Sivaslı Solaryum	Cad. Ankara Market, Üstü 2. Kat, İlkadım	3633371	4128583	33	9
+Fatma Bayram Anaokulu	Mehmet Akif Ersoy Cd. No:47, İlkadım	3631401	4130626	10	9
+Fatma Balci Mosque	Karasu Blv. No:8, Onikişubat	3686844	3758332	8	9
+Sinop Fatih Ilkokulu	Ahmet Muhip Dranas Caddesi 16, Sinop	3513212	4202142	10	9
+Torul Fatih Anaokulu	Okullar Sk, Torul	3929165	4055695	10	9
+Fatsalı Hünkar Restoran	Dolunay Mah. Samsun Asfaltı Cad. No:209, Fatsa	3747852	4105456	1	9
+Fatsa Meslek Yüksekokulu	Ordu Üniversitesi, Fatsa	3748587	4104468	11	9
+Motto Restoran Fatsa	Motto Sokak No:12, Fatsa	3749986	4103252	1	9
+Watsons Fatsa City	City Avm, Hükümet Cd No:13/3, Fatsa	3749965	4103170	7	9
+Kahve Ateşi Fatsa	Hükümet Cd No:5, Fatsa	3750010	4103131	2	9
+Merkez Fatih İlkokulu	Sahil Cd. No:114, Ardeşen	4099377	4119311	10	9
+Şemsettin Fatma Çamoğlu Ortaokulu	Tuğsavul Cad. Yesari Asım Ersoy Sok. No:3, Çanakkale	2642009	4014856	10	9
+Fatih Sultan Mehmet İlkokulu	Fatih Mh. Oruç Reis Cd. Pk:15300 Bucak/burdur	3056363	3745355	10	9
+Fatih Sultan Mehmet Cami	Akasya Sk. No:2, Nilüfer	2897680	4021702	8	9
+Fatih Sultan Mehmet Cami	Çerkezköy	2797197	4126541	8	4
+Fatih Sultan Mehmet Ortaokulu	Selimiye Devlet Hastanesi Yanı, Talat Paşa Cd. No:94, Edirne	2657045	4167014	10	9
+Fatih Sultan Mehmet Ortaokulu	Yıldırım	2912380	4019801	10	4
+Fatih Polis Merkezi Amirligi	Çukurova	3528648	3704633	22	4
+Fatih İmam Hatip Ortaokulu	Şelale Cd No:6, Ümraniye	2911613	4100667	10	9
+Fatih Mehmet Ilkogretim Okulu	715. Sokak 24, Konak	2713846	3840986	10	9
+Esenyurt Fatih Oto Sanayi	Fatih Sanayi Sitesi 4a, Esenyurt	2869505	4101398	27	9
+Tayyar Father Künefe Katmer	HÜRRİYET MAH. ÇAMLIBEL CAD. DREAMCİTY DÜKKAN 7, Çorlu	2784668	4115755	33	9
+Başakşehir Fatih Terim Stadyumu	4.Etap Fatih Teri̇m Stadı Başakşehir, Yunus Emre Cd	2880871	4112278	24	9
+Fatih Sosyal Guvenlik Merkezi	Mahmudiye Çeşmesi Sokak 5, Fatih	2895724	4101266		9
+Fatih Sultan Mehmet Dormitory	Ensar Cd. No:2, Esenler	2888646	4103208	4	9
+İstanbul Fatih Gençosman İlkokulu	Hacı Hüseyin Ağa Cami Sokak No:25, Fatih	2893040	4099630	10	9
+Fatih İlçe Halk Kütüphanesi	Kariye Camii Sokak 20, Fatih	2893820	4103157	26	9
+Bozdoğan Kemeri Fatih Saraçhane	Fatih Saraçhane	2895543	4101615	32	9
+Fatihli Kurufasulyeci Ali Baba	Büyük Karaman Cd. No:14, Fatih	2895152	4101735	1	9
+Albaraka Türk Fatih Şubesi	No:, Macar Kardeşler Cd. No:30, Fatih	2895102	4101662	12	9
+Fatih Halk Eğitimi Merkezi	Akseki Cd. No:13, Fatih	2894248	4102179	10	9
+Fatih Sultan Konak Cami	Fatih Sultan Minberi Cd. No:26, Beyoğlu	2895885	4104466	8	9
+Fatima 1932 Deniz Müzesi	Beşiktaş Cd	2900541	4104160	1	9
+Fatih Özhan Hair Studio	Lati Lokum Sk. No:26A, Şişli	2899518	4106943	33	9
+FatİH AİLe SaĞLiĞI Merkezİ	1905. Sk, Pamukkale	2910252	3776504	6	4
+Cigerci Fatih / Anadolu Şube	Ferhatlı Cd. No:10, Selçuklu	3251234	3793337	1	9
+Fatih Endustri Meslek Lisesi	Fatih Işıklar, Selçuklu	3248650	3789811	10	9
+Özel Fatoş Abla Koleji	Etimesgut Blv. no:114	3264722	3989526	10	9
+Fatma Mithat Gürsoy Ilkokulu	3121/28 Nolu Sk. No2, Aksaray	3401789	3838763	10	9
+Fatih Aile Çay Bahçesi	Mehmet Özhaseki Bulvarı, Tennuri Sk. No:9, Melikgazi	3551571	3863083	1	9
+Cayırova Fatih Devlet Hastanesi	232. Sokak, Çayırova	2938382	4082539	6	9
+Fatma Özkan Güzellik Salonu	Oral Sk. no:11B, Kadıköy	2908780	4096765	33	9
+Fatma Hatun Evleri Atakum	No:10, Atakum	3626041	4133918	4	4
+Ordu Fatsa Devlet Hastanesi	Ordu Fatsa Devlet Hastanesi, Korgan	3734477	4082909	6	9
+Şehit Fatih Efiloğlu İlkokulu	No:24, Çoldur 1. Sk, Ünye	3726936	4112440	10	9
+Trabzon Fatih Devlet Hastanesi	Trabzonspor Bulvarı 119, Ortahisar	3970153	4100145		9
+Fatih Sürücü Ve Operatörlük Kursu	inonu mah, Ortahisar	3969973	4100157	10	9
+Nil Spor Okulu Fatsa	Ülkü Sokak 2B, Fatsa	3749546	4103269	24	9
+Şahan Oto Kiralama Fatsa	Hükümet Cd 23/a, Fatsa	3749892	4103281		9
+Dynomark Fatsa Oto Ekspertiz	Kurtuluş mah. Sahil Cad. No:622/a, Fatsa	3751389	4102667		9
+Fatih Demir Çelik & Sera Malzemeleri	Gödene Caddesi 291, Kumluca	3029239	3639075	33	9
+Dentist Fatma Ildem Dis Hekimi	Atatürk Blv. No:2, Bodrum	2740425	3704395	6	9
+Fatma Çetin Beauty Nail Studio	1733. Sk. No:14B, Karşıyaka	2711394	3845699	33	4
+Fatih Anadolu İmam Hatip Lisesi	Mahalle Yıldırım Caddesi, Kartopu Sk. No:6, Nilüfer	2898590	4020920	10	9
+Fatih Çiftehavuzlar Kapalı Yüzme Havuzu	Karaca Cd. No:62, Osmangazi	2905549	4021033	24	9
+Fatih Karadeniz Pidecisi Ibrahim Usta	Büyük Karaman Cd. no 40, Fatih	2895220	4101666	1	9
+Fatoş Gamze Beauty Güzellik Merkezi	Cemal Akın Plaza, Adnan Kahveci Blv. 194/A K:8 D:14, Bahçelievler	2885011	4099272	33	9
+AK Parti Fatih İlçe Başkanlığı	Albay Cemil Sakarya Sk. No. 3 Kat 3, Fatih	2894185	4101675		9
+Fatih Kadınlar Pazarı-Doğal Gıda	İtfaiye Caddesi 19B, Fatih	2895481	4101721	33	9
+Turk Hava Kurumu Fatih Subesi	Yeşil Tekke Kuyulu Sk. No:24, Fatih	2895021	4101524		9
+Fatıh Ali Emiri Kültür Merkezi'Nde	Laviola Istanbul, Akşemsettin Caddesi 52, Fatih	2893975	4101955		9
+Fatih Ilce Milli Egitim Mudurlugu	Akseki Caddesi 1, Fatih	2894226	4102168		9
+Fatih Belediyesi Catladikapi Sosyal Tesisleri	Kennedy Cad. No:8, Fatih	2897330	4100187	1	9
+Fatih Ataturk Imam Hatip Ortaokulu	1, Mehmethan Sok, Fatih	2895808	4101705	10	9
+Bellona Afyon Bayii Fatih Mobilya	Gazlıgöl Cd. No: 121 /C, Afyonkarahisar	3054181	3876419	33	9
+Fatih Mesleki ve Teknik Anadolu Lisesi	173. Sk, Düzce	3117404	4083182	10	4
+Dr. Abdullah-Fatma Kaykaç Poliklinik	Reşatbey Mh Seyhan Seyhan Vali Yolu Cad, 62030. Sk. M.er Apt No:4	3532550	3699886	6	9
+Sincan Fatih Anadolu Lisesi (SFAL)	Akça Caddesi 6, Sincan	3258275	3999358	10	9
+Fatih Teknik Ve Endüstri Meslek Lisesi	Fevzi Paşa Bul No: 75, Erzincan	3951047	3974460	10	9
+Zonguldak Fatih Halk Eğitimi Merkezi	Cumhuriyet Caddesi 70, Zonguldak	3177882	4144602	10	9
+Zonguldak Fatih Halk Eğitimi Merkezi	Cumhuriyet Caddesi 70, Zonguldak	3178306	4144999	10	9
+Fıstık Ağacı Pastanesi-Fatih Şube	Nükhet Celal Ersoy Caddesi 12A, Şehitkamil	3734933	3708207	33	9
+Fatih Sultan Mehmet Mahalle Muhtarlığı	311. Sk, Ceylanpınar	4004716	3685902		4
+Özel Fatma Baş Eğitim Kurumları	Cumhuriyet Bulvarı No:22, Akçaabat	3959572	4101287	10	9
+Lifefitness Sports Centre (Fatsa-Turkey)	Numune Caddesi 27, Fatsa	3749442	4103114	24	9
+Fatsa Belediyesi Fen Isleri Mudurlugu	MKP Mah, Fatsa	3749932	4103037		9
+Gold Sigorta Fatsa Aracılık Hizmetleri	DUMLUPINAR MH. GÜRSEL SK, Reşadiye Cd. NO:3/A, Fatsa	3750208	4102984		9
+Fatoş Man Woman Beauty Center	Fatma Hatun Sk. 27-29, Altınordu	3788072	4098312	33	9
+Fatma Aliye Mesleki ve Teknik Anadolu Lisesi	40040 Sokak Davultepe No.6, Mezitli	3448886	3672331	10	9
+Fatma Aliye Mesleki ve Teknik Anadolu Lisesi	Rıfat Karaca Caddesi 94, Soma	2760356	3919292	10	9
+Fatma Ramadan Bukusoglu-Menderes Anadolu Lisesi	264. Sk. No:4, Menderes	2712850	3826329	10	4
+Buca Fatih Sultan Mehmet Anadolu Lisesi	No: 35400, 210. Sk, Buca	2720435	3840001	10	4
+Ziraat Bankası Fatih Bulvarı/Bursa Şubesi	İhsaniye Mahallesi Fatih Sultan Mehmet Bulvari No: 54 16170 Nilüfer, Bursa	2897865	4022284	12	9
+Fatih Mert Karahan Eğitim Uygulama Okulu	Müstakbel Şair Baki Sk. No:5, Fatih	2895530	4102272	10	9
+Fatih Kaymakamlığı Tüketici Hakem Heyeti Başkanlığı	Adnan Menderes Vatan Blv. Hükümet Konağı No:66 A Blok, Fatih	2893403	4102208		9
+Fatih Atatürk Çok Programlı Anadolu Lisesi	Karanfilli Çavuş Sokak 1, Fatih	2892775	4101733	10	9
+Fatih Sultan Mehmet İmam Hatip Ortaokulu	Sedef Sk. No:29, Eyüpsultan	2891985	4107791	9	9
+Karatay Büyüksinan Mehmet-Fatma Dalan İlkokulu	Perdeli Sk. No:6, Karatay	3251347	3789024	10	9
+Ziraat Bankası Fatih-Sincan/Ankara Şubesi	Ulubatlı Hasan Mahallesi Gazi Mustafa Kemal Bulvari No: 30 / 7 06933, Ankara	3259527	3999007	12	9
+Fatsa Artı Hedef Özel Öğretim Kursu	Plevne Cd, Fatsa	3749951	4103017	10	9
+Fatsa Kurtulus Hatice Bahaettin Sener Ilkokulu	Kurtuluş Mh. Öner Seyfettin Cd. Fatsa/Ordu	3751568	4102494	10	9
+Yeşilyurt Şehit Komando Er Fatih Özcan Ilkokulu	Karabağlar	2711289	3839876	10	4
+Kuveyt Turk Fatih Sultan Mehmet Bulvari Subesi	Fethiye Mah. Fatih Sultan Mehmet Bulv. Bulvar İş Merkezi No: 199, Nilüfer	2898221	4023090	12	9
+Haseki Eğitim Ve Araştırma Hastanesi Fatih Semt Polikliniği	Fevzipaşa Cd. No:96, Fatih	2894444	4102269	5	9
+Şehit Muhammed Fatih Safitürk İmam Hatip Ortaokulu	Malkoç Bey Sk. no:6, Tepebaşı	3047851	3978932	10	9
+Fatma Yaşar Önen Mesleki ve Teknik Anadolu Lisesi	Münzeviler Cd. No:83, Çankaya	3288053	3992385	10	9
+Gebze Fatih Sultan Mehmet Anatolian High School	Şehit Yılmaz Argon Caddesi, 748 Sokak No:1, Gebze	2942461	4079846	10	9
+Kartepe Fatih Sultan Mehmet Mahallesi Fatih Camii	Köseköy, Kartepe	3001311	4073848	8	9
+Kartal Fatma Aliye Mesleki Ve Anadolu Teknik Meslek Lisesi	Akmecit Sokak 2, Kartal	2919614	4089079	10	9
+Fatih sultan Mehmet eğitim ve araştırma hastanesi poliklinik yaya Girişi	Üsküdar-İçerenköy Yolu Cd. No:45, Ataşehir	2910763	4097216	5	9
+Fatih Cami	8702. Sk. 27 B, Çiğli	2705780	3850051	8	4
+Fatih Cami	1004. Sk. No:1, Esenyurt	2867310	4102603	8	4
+Fatih Camii	Mezitli	3454687	3676286	8	4
+Fatih Iletisim	Mimar Sinan Cd. No:2, Isparta	3055499	3776381	33	9
+Fatih Market	Tarsus	3486370	3693505	17	4
+Fatih Optik	Cumhuriyet Cd. 16/B, Şehzadeler	2743019	3861481	33	9
+Fatih Ozalit	Hasan Subaşı Cd, Muratpaşa	3070227	3689056		9
+Fatih Çetin	Usluhan Apt, Alanya	3198947	3655005	33	9
+Fatih İlkokulu	Cami Cd. No:28, Bağcılar	2884338	4105197	10	9
+Fatih İlkokulu	Varan Cd. No:4, Ümraniye	2912675	4101723	10	9
+Fatih İlkokulu	Baloğlu Sk. Pk:05300, Merzifon	3544369	4087016	10	9
+Fatih Elektronik	Çakmak Cd. No:92/A, Akdeniz	3462634	3680946	33	9
+Fatih Ortaokulu	Mimar Sinan Cd. No:20, Tire	2772350	3809460	10	9
+Fatih Ortaokulu	Gürdal Caddesi 12, Osmangazi	2905817	4020628	10	9
+Fatih Ortaokulu	Tevfik Demir Sk, Düzce	3117420	4083346	10	9
+Fatih Parkı	Taksim Cd, Ortahisar	3973145	4100315	20	9
+Köftecim Fatoş	Yeşillik Caddesi 230p, Karabağlar	2713415	3838916	1	9
+Salon Fatih	Kemerçeşme Cd. No:171, Osmangazi	2906503	4020938	33	9
+Fatoş Cosmetics	No:, Atatürk Blv. No:38, Karacabey	2835950	4021849	33	9
+Fatih Kuaför	Yaşar Doğu Cd. 49/A, Gebze	2939610	4079992	33	9
+Fatma kasap	Çerkezköy Caddesi 56, Saray	2791901	4143940	33	9
+Fatih Ökçe	Eski Turgut Özal Cd. No:1, Başakşehir	2881222	4107109		9
+Karagumruk Fatih	Fevzipaşa Cad, Fatih	2893971	4102608	4	9
+Fatih Veteriner	Macar Kardeşler Cd. No: 15, Fatih	2895213	4101572	33	9
+Fatih Sarmacısı	Aslanhane Sk. 14/A, Fatih	2895062	4101772	33	9
+Döneristanbul Fatih	Fevzipaşa Cd. No:76, Fatih	2894522	4102210	3	9
+Fatih Otopark	Başimam Sk. No:6 D:4, Fatih	2894756	4102052	16	9
+Fatih Tekstil	351. Sk. No:12, Merkezefendi	2908163	3778827	33	4
+FATİH PİDE	Fatih PİDE, 1925. Sk. 88A, Pamukkale	2910345	3776636	1	9
+FatİH Hotel	Cumhuriyet Cd. No:27/1, Yalova	2927073	4065664	4	9
+Fatih Steakhouse	Yakut Cd. No:9/1, Ataşehir	2911567	4099054	3	9
+Fatih Optical	Hastane Sk. 77/A, Düzce	3114996	4084029	33	9
+Fataş Platinum	Malatya Caddesi 237A, Elazığ	3913179	3864553	33	9
+Fatih Lisesi	Medeniyet Sk. No:3, Ortahisar	3969449	4099950	10	9
+Fatsa Anaokulu	Liman Sk, Fatsa	3748096	4103837	10	9
+Fatsa Kaymakamligi	Anadolu Sk. No:1, 52400, Fatsa	3749602	4103326		9
+Fatsa Optik	Fatsa	3749956	4103083	33	4
+Daikin Fatsa	Sevgi Caddesi 34A, Fatsa	3750299	4102758	33	9
+Fatih Talebe Yurdu	1342/1. Sk, Gebze	2943823	4079457	4	4
+Fatma Bacının Yeri	Çakırlar Sosyete Pazarı, Konyaaltı	3053419	3686057	1	9
+Fatma Bacının Yeri	mesire alanı, Çekmeköy	2937531	4108996	1	9
+Fatoş Fatih Kuaför	Fazlı yıldırım apt, Göksu Cd. 19/A, Kepez	3070705	3692733	33	9
+Fatma Koşay İlkokulu	Vali Kutlu Aktaş Cd, Menemen	2708886	3858419	10	9
+Nazilli Fatih Ortaokulu	68/1. Sk. No:14, Nazilli	2831807	3791486	10	4
+Fatih Primary School	Dut Sk. No:20/B, Karesi	2789267	3966410	10	9
+Stella Fatmazel Butik	Aziz Nesin Caddesi 5, Nilüfer	2890774	4023159	1	9
+Fatih Pen Bursa	Dolmuş durağı karşısı, Hüdavendigar Mahallesi kanal caddesi, HAYYAM, Osmangazi	2900906	4020037		9
+Çorbacı Fatih Usta	Turgut Reis Caddesi 43, Küçükçekmece	2877733	4099004	1	9
+Fatih Şahin Çiftliği	Şair Necmettin Halil Onan Blv. No:10, Çatalca	2845476	4116154		9
+Kazlıçeşme Fatih Camii	Demirhane Cd, Kazlıçeşme Sultan Mehmet Cami karşısı, Zeytinburnu	2891522	4099047	8	9
+English Time Fatih	Akdeniz Caddesi 102, Fatih	2894245	4101693	10	9
+Saraçhane Parkı Fatih	NERDEYİZ ADRES Adres: Zeyrek mh Ömer Efendi sk. No:9/C Fatih İstanbul	2895447	4101468		9
+İstanbul Fatih BTK	Murat Paşa Sokak 8, Fatih	2894759	4101074		9
+Sopung-kore Fatih	Kaleboyu Caddesi 49, Fatih	2893249	4102720	1	9
+VakıfBank Fatih Şubesi	Ali Kuşçu Mahallesi Macar Kardeşler Caddesi No:42, Fatih	2895047	4101694	12	9
+Malta Fırını Fatih	Fatih Cd. No:13	2894827	4102070	33	9
+Roma dondurma fatih	Fevzipaşa Cd. 189/B, Fatih	2894307	4102334	33	9
+Topkapı Fatih Veteriner	Millet Caddesi 118, Fatih	2892956	4101736	33	9
+Fatih Cibali Ortaokulu	Şair Baki Sokak 18, Fatih	2895631	4102516		9
+Fatima Sultan Restaurant	Küçük Ayasofya Cd. No:59, Fatih	2897431	4100327	1	9
+Üsküdar Fatih Ortaokulu	Küçük Namazgah Caddesi 4, Üsküdar	2906347	4104594	10	9
+Fatih Kalmaz Gayrimenkul	Ardıçdalı Sk No:24/A, Selçuklu	3248939	3795990		9
+Fatmazel Market 1	Tatlınar Sk, Selçuklu	3252695	3796915	17	9
+Fatih Mehmet İlkokulu	73187. Sk. No:26, Seyhan	3529996	3701381	10	4
+Fatoş Büyükkuşoğlu Anaokulu	1618. Sk, Melikgazi	3552135	3872102	10	4
+Ankara Fatih Tekstil	Plevne Cd. No:79 B-A, Mamak	3289673	3994930	33	9
+Fatih Gıda kuzuluk	Sakarya, Akyazı	3065552	4062839		9
+Şentepe Fatih Mosque	Piri Cd. No:125, Yenimahalle	3279840	3998700	8	9
+Fatma Seher Okulu	TOKİ Depremzede Konutları Sokak 22, İzmit	2987152	4079263	10	9
+Gerede Fatih Camii	Seviller Mah. İmam Hatip Lisesi Karşısı, Gerede	3218970	4079952	8	9
+Kozlu Fatih Camii	Kozlu fatih camii, Zonguldak	3173179	4143089	8	9
+özel fatih anaokulu	Hilmi Tunalı Cd, Havza	3567243	4097001	10	9
+Fatih Temiz ilkokulu	Ok Sk. No:47, Canik	3636248	4126498	10	4
+Fatih Jant Lastik	40. Sk. No:33 D:2, Canik	3635920	4127264	28	4
+Fatih Kuruyemiş and Çikolata	m.oğuz, Göğüş Cd. no:146/A, Şahinbey	3734159	3704414	17	9
+Etolog Fatih Usta	Çevik Kuvvet Karşısı, Şehitkamil	3731400	3705556	1	9
+Fatih mobilya Bartın	Sanayi Caddesi 10, Bartın	3231692	4164217	33	9
+Fatih Sunta MDF	KAHVECİ APRT, Çimen Sk. SİTESİ NO: 13, Espiye	3871497	4094748	33	9
+Fatih Can Optik	HocaYalısı Sk No: 10/B, Tirebolu	3881588	4100676	33	9
+Fatsalı Hünkar Restoran	Sakarya Cd. No:4, Fatsa	3749984	4103110	1	9
+Fatsa Gazi Mtal	Gazi Mesleki Ve Teknik Anadolu Lisesi, Fatsa	3748850	4103907	10	9
+Fatsa Beyaz İnşaat	Numune Caddesi 24, Fatsa	3749555	4103082		9
+Fatsa Adalet Sarayı	Mustafa, Fatsa	3749701	4103316		9
+Fatih Iletisim Fatsa	Cihat Sk. No:30, Fatsa	3749835	4103209		9
+Fatsa Mobilya Dünyası	Nihat Kutsal Sk. No:28 D:a, Fatsa	3749828	4102879	33	9
+Karamustafa Fatsa Arçelik	Yeni Kumru Caddesi 10A, Fatsa	3749939	4103131	33	9
+Fatsa 2.El Dünyası	Sevgi Caddesi 111A, Fatsa	3750847	4102654	33	9
+Fatsa Kardelen Çiçekçilik	KAVLAN AĞACI ALTI, Meydan Sokak No:25/A, Fatsa	3750134	4103009	33	9
+Fatsa Anadolu Lisesi	Güvercinlik Mah. Şht. Ergül Gebeş Cad. No:23, Fatsa	3756235	4102292	10	9
+Fatih Sultan Mehmet Ilkokulu	Ahçılar 16. Sk, Çorum	3496684	4055954	10	9
+Fatih Sultan Mehmet Ortaokulu	Kamelya Sk. No:3, Küçükçekmece	2877736	4105782	10	9
+Fatih Sultan Mehmet Ortaokulu	2431. Sk, Aksaray	3400874	3837177	10	4
+Fatih Sultan Mehmet Ortaokulu	Dumlupınar Mh İnönü Cad, Sadik Sokaǧi No: 1, Pendik	2925696	4089314	10	9
+Fatih Sultan Mehmet Ortaokulu	Özge Sk. No:6, Çekmeköy	2923101	4101376	10	9
+Fatih Sultan Mehmet Ortaokulu	93. Sk, Atakum	3626337	4133230	10	4
+Fa HaİR FatoŞ Aysel	115. Sokak 16A, Ortaca	2876468	3683661	33	9
+İzmir Özel Fatih Koleji	Güzelyalı Oto Yıkama, 18. Sokak 2, Konak	2707763	3839746	10	9
+Fatma Sevim Kıyakoğlu Anaokulu	Cennet Ayağı Cd, Edremit	2701452	3958376	10	9
+Bizim Fatoş Ev Börekleri	Kışla Cd. No:50, Milas	2778244	3731754	33	9
+Görükle Fatma Yavuz Camii	Nilüfer	2884701	4022861	8	4
+Balıkesir Karesi Fatih Ortaokulu	Dut Sokak 20, Karesi	2789413	3966409	10	9
+BAHÇELİEVLER FATİH SPOR KULÜBÜ	Siyavuşpaşa Mahallesi Kaman Sokak No:33, Bahçelievler	2884918	4100366	24	9
+Fatih Çİftliği Kır Bahçesi	Su Deposu Sokağı no : 1, Çatalca	2845477	4116230	1	9
+Fatih Mestan Saç Tasarım	Mustafa Kemal Bulvarı 39, Büyükçekmece	2854134	4099847	33	9
+Fatih Sultan Mehmet Üniversitesi	Merkezefendi Mah Yenikapi Mev No:25, Zeytinburnu, Istanbul	2895317	4101629	26	9
+Lc Waikiki Istanbul Fatih	Fevzipaşa Caddesi 60, Fatih	2894562	4102180	33	9
+Kuveyt Türk Fatih Şubesi	Ali Kuşçu Mah. Fevzi Paşa Cad. Bilgili Apt, No: 42/A, Fatih	2894634	4102094	12	9
+Gelincicegimcom Fatih Buse Çiçekçilik	Fevzipaşa Cd. No:126, Fatih	2894223	4102420	33	9
+Fatih Ozcanlar Kebap Salonu	Canfeda Cami Sokak, Fatih	2894058	4102636	1	9
+Ozel Fatih Altinbahce Anaokulu	Koltukçu Sk. no:20, Fatih	2894527	4102802	10	9
+Fatih KURT Hair Artist	Yıldıztabya Alibeyköy Cd No:5, Eyüpsultan	2893436	4106583	33	9
+Diş Hekimi Fatih Eşki	Yanarsu Sokak Yıldız 2 Blok No:7 D:3, Etiler Sk, Beşiktaş	2903596	4108361	6	9
+Fatih Police Station Chief	Küçük Kumköprü Cd. No:109, Karatay	3252432	3785549	22	9
+Fatih Gayrimenkul Sigorta Enerji	Rauf Denktaş Cd. no:39 E:e, Selçuklu	3248186	3788675		9
+Fatin Rustu Zorlu Ortaokulu	Mayıs Mahallesi, 1062. Sk. No:11, Yüreğir	3536543	3697987	10	9
+Fatin Rüştü Zorlu İlkokulu	Toki Konutları, Atayurt Mahallesi Evliya Çelebi Cad, 4471. Cd No:6, Etimesgut	3254203	3984076	10	9
+Kozan Fatih Anadolu lisesi	Varsaklar Mah. Sırkıntı Cad. Buğday Pazarı Civarı KOZAN / ADANA	3577538	3743610	10	9
+Şehit Fatih Mehmethan İlkokulu	Kazım Karabekir, ordu caddesi, Özdem Sk. No:9, Ümraniye	2910667	4104049	10	9
+Fatih Kuaför erkek Salonu	Örnek mahallesi Semerkant caddesi, Ebrar Sk. No:22, Ataşehir	2907768	4099612	33	9
+Fatih Uslu Hair Design	Göztepe Mahallesi, Semazen Sok. No:2 D:A, Beykoz	2908135	4108148	33	9
+Şehit Fatih Alpaslan Ortaokulu	Söğüt Cd. No:18, Kahramankazan	3268130	4022329	10	9
+Fatih Gül Mali Muhasebe	Gocur Pehlivan Sk. No:28-1, Amasya	3582780	4064925		9
+Derince Fatih Sultan Mahallesi	Fatih Sultan Mahallesi Çenedere Caddesi, Derince	2981912	4077356		9
+Nur İletişim Faturamatik Vodafone	Kaynarca	3030571	4103370	33	4
+Toki Fatma Seher Ortaokulu	İzmit	2987022	4079188	10	4
+SMMM Mehmet Fatih BAŞAR	Namık Kemal Caddesi 30, İskenderun	3617068	3658685		9
+Dortyol Hatay Fatih Ortaokulu	"Çay Mahallesi Yeni Camii, Gül Sokak 6", Dörtyol	3622189	3681895	10	9
+Fatma Abla Manti Evi	37. Sk. No:31, Atakum	3626174	4133772	1	4
+Fatair Kasr Al Nile	Binevler, Şht. Emre Bakırcı Cd. No:9، شاہین بے/غازي انتيب،, Şahinbey	3733438	3705326	1	9
+Fatih Çiçekçilik ve çikolata evi	Ahmet beg caddesi no 60A, Siverek	3932642	3775613	33	9
+Fatoş Güzellik Merkezi - Akyazı	Adalet Sarayı, Akyazı mahallesi Atatürk bulvarı, karşısı no:441/B, Altınordu	3792065	4097580	33	9
+Fatsa Uzay ve Astronomi Atölyesi	Anadolu Lisesi, Ahmet Sırımsı, Seyitoğlu Sokağı, Fatsa	3747470	4105461	10	9
+Fatsa Belediyesi Asri Mezarlık	Ceylan Sk, Fatsa	3748527	4103522		9
+Hacer Yücel Anaokulu FATSA	Yunus Emre Sokak 4, Fatsa	3749250	4103185	10	9
+Fatsa Anadolu Öğretmen Lisesi	Yeni Kumru Cd. 13b, Fatsa	3749877	4103419	10	9
+Fatsa Sakarya Orta Okulu	Gökalp Sokak 4, Fatsa	3749999	4102784	10	9
+Fatsa City Premier Sinemalari	Yeni Kumru Cd. No:4, Fatsa	3749959	4103138	25	9
+Fatsa Sahili Çay Evi	Dumlupınar Mah, Fatsa	3750827	4102858	2	9
+Rize Fatih Anadolu Lisesi	Demokrasi Sk. No:1, Rize	4058466	4104450	10	9
+Afta Market Fatih Sb	Fatih Cd. No:75, Giresun	3838271	4091593	17	9
+Diş Hekimi Fatih Dizdar	Osmaniye Mh Sinema Cd No.7 Giriskat, Giresun	3839227	4091552	6	9
+Fatih oto bosch car servis	Sanayi sitesi 512 sokak no 2, Kumluca	3028230	3634456	27	9
+Alanya Fatih Sultan Mehmet Ortaokulu	Kocaherif Sk. No:14, Alanya	3205443	3653887	10	9
+Hasan Fatma Önal Anadolu Lisesi	Değirmendere Mah., Süleyman Demirel Bulvarı No: 213, Uydukent Altı, Kuşadası	2727846	3781570	10	9
+Hasan Fatma Önal Anadolu Lisesi	Uydukent Yanı, Kuşadası	2728647	3781928	10	9
+Bornova Fatih Sultan Mehmet Ilkokulu	183. Sk. No:9 D:2, Bornova	2720919	3846021	10	4
+Manisa Fatih Anatolian High School	Merkez, 3813. Sk. No:10, Yunusemre	2741401	3861470	10	9
+Fatih Anadolu İmam Hatip Lisesi	Kartopu Sokak 6, Nilüfer	2883615	4022137	10	9
+Fatih Anadolu İmam Hatip Lisesi	Gümüşhane	3946563	4046774	9	4
+Op. Dr. Fatma Bilge Köse	23 Nisan Mah. Mithat Paşa Cad. Gökçadır İş Merkezi, No: 22/17, Nilüfer	2894280	4022082		9
+Beylikdüzü Fatih Sultan Mehmet Camii	Çamlık Cd. No: 1, Beylikdüzü	2864286	4100938	8	9
+Abidin Nesimi Fatinoğlu Anadolu Lisesi	Eğitim Vadisi Blv. No:26, Beylikdüzü	2864742	4098762	10	9
+Fatih Sağlık Optik Lens Merkezi	Bayramyeri Sok. no:23/A, Kadıköy	2903005	4099148	33	9
+Fatih Mesleki ve Teknik Anadolu Lisesi	RECEP TAYYİP ERDOĞAN BUL, Erzincan	3951025	3974394	10	9
+Op. Dr. Fatih Akgündüz Klinik	Çınarlı Mah. Sunar Nuri Çomu İş Alışveriş Merkezi 61027 Sk. No:16, B, Seyhan	3532099	3699347	6	9
+SB-Fatih Sultan Mehmet Parkı	73160. Sk. No:2, Seyhan	3529406	3702048	20	4
+Fatih Geyik Özel Öğretim Kursu	81104. Sokak 5, Çukurova	3530928	3704644		9
+Fatih Sultan Mehmet Han Cami	1042/2. Sk. No:19, Gebze	2944824	4081083	8	4
+İzmit Bekirpaşa Merkez Fatih Camii	28 HAziran Mah, İzmit	2995188	4077409	8	9
+Dr. Fatih Karaokur Çocuk Kliniği	Üngüt mah. Prof. Dr. Necmettin Erbakan Bulv. HG HOSPITAL , 46050, Onikişubat	3684522	3759659	6	9
+Fatso - Fatsa Ticaret ve Sanayi Odası	Kumru Korgan Caddesi 18A, Fatsa	3748734	4103541		9
+Fatsa Erkan Kara Araç Kiralama	Şehit Polis Erkan Alışır Caddesi no:20, Fatsa	3749505	4103082		9
+Ziraat Bankası Fatsa/Ordu Şubesi	Reşadiye Cd. No:57A, Fatsa	3750300	4102944	12	9
+Uzm. Dr. Fatma Kucuker Klinigi	1068. Sk. Uzaykent Sitesi D:11/A, Altınordu	3792378	4097903	6	9
+Fa Hair Fatoş&Aysel Kadın Kuaförü	115. Sk. no:4, Ortaca	2876252	3683977	33	4
+Fatma Nur Çelik İmam Hatip Ortaokulu	2228. Sokak 5, Kepez	3072365	3691600	10	9

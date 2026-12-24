@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_35_37 2_26_39 2_26_41 2_40_41 2_30_36 2_29_40 2_27_38 2_30_39 2_36_40 2_30_37 2_34_39 2_41_39 2_35_41 2_36_41 2_38_38 2_32_41 2_28_37 2_28_40 2_32_37 2_27_41 2_28_38 2_40_37 2_28_36 2_27_36 2_29_36 2_27_39 2_37_39 2_28_41 2_36_37 2_33_37 2_34_38 2_27_40 2_38_37 2_31_36 2_32_36 2_33_36 2_34_36 2_32_39 2_35_36 2_27_37 2_29_37 2_42_38 2_28_39 2_37_41 2_38_40 2_33_38 2_41_41 2_34_40 2_33_40 2_43_37 2_40_38 2_29_38 2_39_38 2_29_39 2_29_41 2_30_38 2_31_39 2_41_37 2_41_38 2_34_37 2_35_38 2_39_40 2_36_36 2_33_41 2_37_37 2_31_37 2_30_40 2_31_38 2_32_40 2_32_38 2_39_39 2_39_41 2_33_39 2_35_39 2_34_41 2_31_40 2_31_41 2_35_40 2_30_41 2_37_36 2_36_39 2_36_38 2_37_38 2_37_40 2_38_39 2_38_36 2_39_37 2_39_36 2_35_42 2_38_41 2_40_40 2_42_37 2_42_40 2_42_39 2_43_38 2_43_39 2_44_39 2_43_40 2_44_37 2_42_41 2_41_40
+Sanayi 313	Maslak, Maslak, Ataturk Oto Sanayi Sitesi, 2.Kisim-10. Sokak. No: 313, Sarıyer	2901772	4111388	3	9
+Sanayi-1A	Organize Sanayi Sitesi 1. Sokak No:1, Sarıyer	2901853	4111290	20	9
+Sanayi Bahçe	AOS 35. Sokak 1449, Sarıyer	2902159	4111982	1	9
+Mersin Sanayi Sitesi	Mersin Sanayi Sitesi Adıbelli Tel Örgü San. Tic. C-12 Blok No:21, Akdeniz	3464695	3681368	27	9
+Karsan Otomotiv Sanayii ve Tic. Aş	Hasanağa Organize Sanayi Bölgesi, Sanayi Cd. Nilüfer	2877341	4017466		9
+Haramidere Sanayi Sitesi	Yakuplu Haramidere San. Sit, E-5 Yanyolu No:328 A Blok, Beylikdüzü	2868430	4100279		9
+Büsan Organize Sanayi	Kosgeb Caddesi 36, Karatay	3253741	3791971		9
+Eskişehir Sanayi Odası	Organize Sanayi Bölgesi, Odunpazarı	3062156	3974339		9
+Ankara Sanayi Odası	Kavaklıdere Koleji, Atatürk Bulvarı 197, Çankaya	3285698	3990849		9
+Garanti Ümraniye Sanayi	Alemdağ Cd No:352, Ümraniye	2911146	4102338	12	9
+Eposet Ambalaj Sanayi	Ergün Sk. No: 6, Ümraniye	2909403	4102394		9
+Çanakkale Küçük Sanayi Sitesi	Ismet pasa mahallesi 15. Sokak, Çanakkale	2642662	4014681		9
+Fethiye Ticaret ve Sanayi Odası	144. Sk. 119/1, Fethiye	2912157	3662106		4
+Han Civata Hırdavat Sanayi	sanayii sitesi, Kumluca	3028217	3634785	33	9
+Halkbank Sanayi Sitesi Şubesi	662. Sk. No:28/A, Muratpaşa	3069650	3690465	12	4
+Antalya Ticaret ve Sanayi Odası	Gazi Bulvarı 481, Kepez	3075917	3690208		9
+Mersin Ticaret ve Sanayi Odası	Çankaya Mh. Atatürk Cd. MTSO Hizmet Binası Kat:3, Akdeniz	3462799	3679568	10	9
+Süperform Matbaacılık Sanayi ve Ticaret A.Ş.	8-12 5619. Sokak, Bornova	2718538	3842551		9
+VakıfBank Manisa Sanayi Şubesi	75.Yıl Mahallesi Bahri Sarıtepe Caddesi No:15/A Yunusemre/Manisa	2738260	3862140	12	9
+Turgutlu Ticaret Ve Sanayi Odasi	Fatih Cd. No:2, Turgutlu	2772178	3849403		9
+Bursa Ticaret ve Sanayi Odası	Mavi Caddesi 5, Nilüfer	2896319	4024452		9
+Doğancam Mamulleri Sanayi ve Ticaret	Ali Gülmez Cd. No:6, Avcılar	2870119	4101225		9
+Zirve Otomotiv Yeni Sanayi	Bakım Onarım 2. Sokak 38, Çorlu	2783972	4114824	33	9
+Öztaş Çorap Sanayi ve Ticaret A.Ş.	Mercedes Bulvarı 7, Esenyurt	2865226	4107908	33	9
+Mita Kalip ve Dokum Sanayi A.S.	Deniz Aktaş Cd. No:17, Beylikdüzü	2863391	4098771		9
+Usak Ticaret ve Sanayi Odasi	No:1, Odalar Caddesi, Uşak	2944016	3867710		9
+Halkbank Karatay Sanayi Şubesi	Erkan Cd. No: 26, Selçuklu	3250412	3790921	12	9
+Tavşanlı Ticaret ve Sanayi Odası	Arifağa Sokak No:2, Tavşanlı	2949360	3954281		9
+Eskişehir Ticaret ve Sanayi Müzesi	Işıklar Sk. No:7, Odunpazarı	3052321	3976490	21	9
+Akbank Organize Sanayi Subesi	Atatürk Bl. No:225, Tekkeköy	3641655	4123410	13	9
+Nelpa Demir Ticaret Sanayi	Vila Sk. No:4 D:9, Osmangazi	2908503	4021377		9
+İnegöl Ticaret ve Sanayi Odası	OSB 1. Cadde, İnegöl	2949857	4009243		9
+Namet Gıda Sanayi ve Ticaret A.Ş.	Fevzi Çakmak Cd. No:132, Çayırova	2940672	4083786		9
+Sultanbeyli Oto Sanayi Sitesi	4. Sk. No:5, Sultanbeyli	2929845	4095137	27	4
+Rüzgaras Metal Sanayi ve Ticaret	RÜZGARAS METAL SANAYİ, 1242 Sk No:7, Erenler	3041213	4074784		9
+Çelik Halat Ve Tel Sanayii A.Ş	Şehitler Caddesi 2, Kartepe	3004320	4075125		9
+Şanlıurfa Ticaret ve Sanayi Odası	Adalet Caddesi 9, Haliliye	3880092	3715770		9
+Elazığ Ticaret ve Sanayi Odası	Şht. Krgnrl. Hulusi Sayın Caddesi 117, Elazığ	3916738	3867412		9
+Trabzon TİCaret Ve Sanayİ Odasi	Pazarkapı Mahallesi, Orhan Karakullukçu Bulvarı, No:85, Ortahisar	3971964	4100884		9
+Van Ticaret Ve Sanayi Odası	İskele Caddesi 83, İpekyolu	4338723	3850539		9
+Yapı Kredi Akdeniz Sanayi Şubesi	5007. Sk. No:52, Kepez	3064153	3692120	12	4
+Garanti BBVA Akdeniz Sanayi Subesi	Şafak Mah. 5009. Sok, 5037. Sk. No: 108, Kepez	3063953	3692266	12	9
+Yapi Kredi Antalya Sanayicarsi Subesi	678. Sk. No:9, Muratpaşa	3069351	3690644	12	4
+Garanti BBVA Alanya Sanayi Şubesi	Keykubat Blv. No:222, Alanya	3202556	3654474	12	9
+Kuveyt Türk Alanya Sanayi Şubesi	Keykubat Blv. No:222/B, Alanya	3202577	3654468	12	9
+Garanti BBVA Manavgat Sanayi Şubesi	Zübeyde Hanım Cd. No: 78/A, Manavgat	3146101	3677937	12	9
+Garanti BBVA Manisa Sanayi Şubesi	Bahri Sarıtepe Cd. No: 69 / A, Yunusemre	2738198	3861497	12	9
+Yapı Kredi Sanayi Sitesi Şubesi	Altıeylül	2792800	3967148	12	4
+Türkiye İş Bankası Sanayi Denizli Şubesi	İzmir Blv. No:135/1, Merkezefendi	2908118	3779408	12	9
+Garanti BBVA Denizli Sanayi Subesi	Garanti Bankası Sitesi Garanti Bankası Apartmanı, İzmir Blv. No: 181, Merkezefendi	2907961	3779615	12	9
+Garanti BBVA Isparta Sanayi Şubesi	3236. Sokak, Isparta	3055375	3777621	12	9
+Garanti BBVA Eskişehir Sanayi Şubesi	1. Cd. Teksan Sanayi Sitesi No: 64/D, Odunpazarı	3062712	3973946	12	9
+VakıfBank Eski Sanayi Kayseri Şubesi	Sanayi Mahallesi 6004. Caddesi No:73 Kocasinan/Kayseri	3547635	3872597	12	9
+QNB Finansbank Kayseri Sanayi Subesi	6. Cd. No: 6, Kocasinan	3547328	3872343	12	4
+Garanti BBVA Oto Sanayi Sitesi	E3 Sk. No:13 D:15, Yıldırım	2916243	4019382	12	4
+Garanti BBVA 1. Sanayi Sitesi Şubesi	2822. Sk. 1.sanayi Sitesi D: 91, Konak	2717445	3843119	12	9
+Yapı Kredi Manisa Sanayi Sitesi Şubesi	Bahri Sarıtepe Cd. No:63A, Yunusemre	2738195	3861581	12	9
+Acar Muhendislik Sanayi ve Ticaret Limited Sirketi	Nazif Balkan Cd. 57/1 A, Lüleburgaz	2736329	4139268		9
+Garanti BBVA Antalya Organize Sanayi Şubesi	Aosb1Kısım Mah. Atatürk Bulv. Antalya OSB Alışveriş Merkezi No: 18, Döşemealtı	3061362	3707965	12	9
+Kuveyt Turk Zafer Sanayi Konya Subesi	Selçuklu Cd. No: 35 D:37	3251478	3794157	12	9
+Türkiye İş Bankası Kartal Sanayi Bölgesi Şubesi	Başkent Cd. No:37, Pendik	2922775	4089441	12	9
+VakıfBank Tuzla Organize Sanayi Bölgesi Şubesi	Aydınlı-Birlik Osb Mahallesi 1 Nolu Caddesi No:1/1 Tuzla İstanbul	2938835	4087764	12	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+Cakirlar Matbaacilik Ambalaj Sanayi ve Ticaret Limited Sirketi	İkitelli Organize Sanayi Bölgesi Suleyman Demirel Bulvarı kısım, Başakşehir	2879643	4107410		9
+Mevlana Baskül Kantar Terazi Tartı İmalatı Sanayi	10619. Sokak 12, Karatay	3254869	3790786		9
+Hilal Metalurji Demir Celik ve Madencilik Enerji Sanayi Ticaret	Resul Sk. No:10, Karatay	3254717	3789612		9
+İnegöl Mobilya ve Ağaç İşleri İhtisas Organize Sanayi Bölge Müdürlüğü	İnegöl	2953240	4014952		4
+Sanayi Lokantası	Bahçeli Evler 1. Sokak 2, Yeşilova	2980208	3745008	1	9
+Davutlar Sanayisi	Davutlar Sanayi Sitesi, Kuşadası	2729978	3774965		9
+Sanayi Köftecisi	Malkara	2692698	4088523	1	4
+Ekomini Sanayi	1322. Sokak, Bandırma	2799716	4032235	33	9
+Şan Oto Sanayi Ve Tic. A.Ş.	Dolapdere Sanayi Sitesi 18.Ada No:34, Başakşehir	2880765	4107550	33	9
+İskenderun Sanayi	İskenderun	3617964	3657900		4
+Edirne Giyim Sanayi A.S.	Edirne Giyim Sanayi A.S., Kapikule Yolu Uzeri, Karaismailce Mevki	2641669	4170401	33	9
+TEB Sanayi Şubesi	Gazi Bulv No: 123, Kepez	3069252	3690959	12	9
+Tostçu Mami Sanayi	676. Sk. No:72, Muratpaşa	3069504	3690580	3	4
+Karaarslan Tekne sanayi	Aspendos Bulvarı 106, Muratpaşa	3075773	3688908	33	9
+Kardemir Çelik Sanayi A.Ş.	Yeni Foça Yolu Üzeri, 19. Cadde No:3, Aliağa	2693860	3873697		9
+Emas Makina Sanayi	Mustafa Kemal Blv. No:13, Yunusemre	2734052	3861774		9
+Bodrum Sanayi Sitesi	Bodrum Sanayi Sitesi	2743226	3704128		9
+Aydın Sanayi Odası	610. Sk. No.: 3, Efeler	2785581	3783424		4
+Atça Sanayi Sitesi	Çelebioğlu Mah. Atça, Sultanhisar	2820919	3788451		9
+Sardes Gıda Sanayi LTD.	Salihli Organize Sanayi Bölgesi Organize Sanayi Bulvarı No:, D:5	2832108	3851173		9
+Mauri Maya Sanayi A.Ş.	Kavakpınarı, Küme Evleri No:5, Bandırma	2812195	4012167	33	9
+Passan Mutfak Sanayii	Takunyacılar Sk, Osmangazi	2906328	4019381	1	9
+Biksan Sanayi Sitesi	Biksan Sanayi Sitesi, Başakşehir	2879410	4108834		9
+İstanbul Sanayi Odası	Meşrutiyet Caddesi 62, Beyoğlu	2897278	4102962		9
+Halkbank Sanayi Levent	Sultan Selim Cd. 31/A, Kağıthane	2900220	4109055	12	9
+Afiyet Et Sanayi	Sanayi Mahallesi Muhtarlığı, Şenkardeşler Sokak 20, Kağıthane	2899633	4109111	1	9
+Sanovel İlaç Sanayi	Sarıyer Caddesi 68	2905076	4112010		9
+Beyşehir Sanayi Camii	Beyşehir	3174270	3767946	8	4
+Kofs Silah Sanayi	Süleyman Demirel Organize Sanayi Bölgesi, Gönen	3041158	3788578	33	9
+Konya Hortum Sanayi	21 Nolu Sokak 2/1, Selçuklu	3254555	3791293		9
+Konya Sanayi Odası	İstikamet Caddesi 2, Selçuklu	3251227	3791805		9
+Teksan Metal Sanayi	1141. Sk. no:109A, Afyonkarahisar	3060157	3877312		4
+Motor Sanayi Ticaret	10. Sokak 11, Kütahya	2997249	3942973	33	9
+Kayseri Organize Sanayi	Organize, Melikgazi	3536497	3873582	33	9
+Savunma Sanayi Müsteşarlığı	"İnönü Bul, Süleyman Emin Cad, No: 6-7, Bahçelievler", Çankaya	3283474	3991281		9
+Yerköy Sanayi Sitesi	Yerköy	3445504	3963566		4
+Kayseri Sanayi Odasi	Kocasinan Bulvarı 161	3549436	3873499		9
+Gemlik Gübre Sanayii A.Ş.	Sanayi Cad No:6, Gemlik	2911471	4041177		9
+Digalpa Kimya Sanayi A.Ş.	Tuzla Kimya Sanayicileri Organize Sanayi Bölgesi Melek Aras Bulvarı	2938686	4088045		9
+Ümraniye Oto Sanayi	Saray Mah, Ümraniye	2911808	4102406	33	9
+Kocaeli Sanayi Odası	Kocaeli Sanayi Odası, Fuar içi İzmit-Kocaeli	2993942	4076093		9
+Özfen Makina Sanayi	Sit., Organize Sanayi Cd. No:44, Tekkeköy	3642498	4123952	33	9
+Bulancak Sanayi Sitesi	Bulancak	3819258	4093673		4
+Edirne Ticaret ve Sanayi Odası	Atatürk Caddesi 1, Edirne	2657516	4166594		9
+Acarlar Ticaret Sanayi ve Turizm A.Ş.	Atakent Mah. Şehit İlbey Sok. No:3/A Dalaman, Muğla	2881070	3679794	33	9
+TEB Akdeniz Sanayi Şubesi	Şafak Mah. 5009. Sok. 36. Blok Daire: 114 Akdeniz Sanayi Sitesi, Kepez	3063939	3692310	12	9
+Akdeniz Sanayi Şubesi 1	Şafak Mh Akdeniz Sanayi Sitesi 5007 Sk No:52 Kepez/ANTALYA	3063891	3692291	13	9
+Alanya Ticaret Ve Sanayi Odasi	Atatürk Bulvarı 19, Alanya	3199944	3654350		9
+Cimsa Cimento Sanayi Ve Ticaret	Tekke Cad, Akdeniz	3476309	3686964	33	9
+ANADOLU CAM SANAYİ/MERSİN	ANADOLU CAM SANAYİ TEKKE KÖYÜ CİVARI 33004 AKDENİZ / MERSİN	3476496	3686663	13	9
+Tarsus Ticaret Ve Sanayi Odası	3416. Sokak 37, Tarsus	3489631	3691553		9
+VakıfBank Ata Sanayi Şubesi	Yeni Mahalle Mahallesi 8780/1 Sokak No:6 Çiğli/İzmir	2704995	3849551	13	9
+Atatürk Organize Sanayi Halısahası	Bankacılar Sok, Çiğli	2703938	3849303		9
+Çelikiş Dişli Otomotiv Sanayi	10032. Sk. No:14, Çiğli	2704029	3850029		4
+Spot Tekstil Sanayi ve Ticaret AS	10002. Sokak, Aosb No: 10, Çiğli	2704780	3848633		9
+Edremit Yeni Sanayi Sitesi	Zeytinli Mahallesi, Beşçınarlar Mevki Edremit, Balikesir	2695757	3959861		9
+Teknojet Makina Sanayi Ve Ticaret	5627/2. Sokak 32, Bornova	2718549	3842866	33	9
+Beser Balatacilik Sanayi ve Ticaret AS	Ankara Cd. No: 309, Bornova	2725250	3845755	2	9
+HMS Makina Sanayi, Manisa	Ahmet Nazif Zorlu Bulvarı 7, Yunusemre	2730881	3862119		9
+Manisa Ticaret ve Sanayi Odası	Mimar Sinan Bulvarı 127, Yunusemre	2741002	3861638		9
+Turgutlu Organize Sanayi Bölgesi	1299 cadde no:3, Turgutlu	2765546	3848340		9
+Jantsa Jant Sanayi ve Ticaret A.Ş.	Cadde No:, Organize Sanayi Bölgesi D:59-58/1, Efeler	2798499	3785601		9
+Muğla Ticaret ve Sanayi Odası	Zübeyde Hanım Caddesi 3, Menteşe	2835910	3720823		9
+Gözde Baza ve Yatak Sanayı	661. Sk. No:12, Buca	2713973	3837652	33	4
+Küçük Sanayi Metro istasyonu	Nilüfer	2894169	4021183	30	4
+Organize Sanayi Metro İstasyonu	Akpınar Mh Organize Sanayi Metro İstasyonu İçi Osmangazi/BURSA	2896713	4024335	13	9
+Akbank Denizli Sanayi Şubesi	Akçeşme Mahallesi Menderes Bulvari No:93, Denizli	2907063	3780748	12	9
+Esenyurt Fatih Oto Sanayi	Fatih Sanayi Sitesi 4a, Esenyurt	2869505	4101398	27	9
+NEKO OTOMOTİV Sanayi ve Ticaret A.Ş.	Çınar Cd. No:8, Bağcılar	2881252	4102261	33	9
+Elso Kimya Sanayi ve Ticaret	Doğu Sanayi Sitesi D:11 Blok No:9, Bahçelievler	2882077	4101963		9
+Kurtoğlu Bakır Kurşun Sanayi A.Ş.	Mahallesi, Velimeşe, Velimeşe Organize Sanayi Bölgesi, 224. Sk No 6/1, Ergene	2786433	4121975		9
+Kırklareli Ticaret ve Sanayi Odası	Karakaş Bey Sk. Ticaret ve Sanayi Odası No:10, Kırklareli	2722271	4173476		9
+Metal-Is Sanayi Sitesi	24. Cd, Başakşehir	2880242	4106941		4
+Atatürk Oto Sanayi Sitesi	Atatürk Oto Sanatkarları Sanayi Sitesi, Başakşehir	2879058	4108680	33	9
+Erax Sanayi Dış Ticaret	Numunebağı Caddesi 44, Bayrampaşa	2891617	4103497	33	9
+Tezmaksan Makina Sanayi ve Ticaret A.Ş.	Abdi İpekçi Caddesi 129, Bayrampaşa	2891153	4104268		9
+Maksem Yapı Sanayi Ticaret AŞ	İmrahor Cd. Kervansaray Sk. Maksem İş Mrk. No: 30 Sütlüce, Beyoğlu	2894962	4106242		9
+Burdur Ticaret ve Sanayi Odası	Burdur Ticaret ve Sanayi Odası - Yeni Mah. Şehit Teğmen Halil	3029112	3772353		9
+Nesa Tekstil Sanayi ve Ticaret AS	Nevzat Koru Cd. No:6, Honaz	2924807	3781478		9
+Isparta Ticaret ve Sanayi Odası	Süleyman Demirel Bulvarı, 102. Cadde Isparta Ekonomi Kampüsü No:185	3053721	3780200		9
+Uşak Organize Sanayi Bölgesi	Uşak Organize Sanayi Bölgesi No:365	2922005	3867716		9
+Demmak Demireller Makina Sanayi	Mermer Organize Sanayi Bölgesi, İscehisar	3077854	3886389	33	9
+EJS Eskişehir Jant Sanayi A.Ş.	Eskişehir Organize Sanayi Bölgesi, Odunpazarı	3063790	3974210		9
+TEB Eskişehir Sanayi Şubesi	75.yıl (Sultandere) Mah. 1.Cad. (Küçük Org. Sanayi) Cad. No:9/A, Odunpazarı	3062804	3973925	12	9
+Tepe Asansör Sanayi ve Ticaret Ltd. Şti.	33. Cadde 12, Odunpazarı	3069225	3975823		9
+Kütahya Ticaret ve Sanayi Odası	Bekir Sıtkı Paşa Caddesi 37, Kütahya	3002217	3939864		9
+Afyonkarahisar Ticaret ve Sanayi Odası	2078. Sokak 10E, Afyonkarahisar	3045888	3878865		9
+Kütahya Organize Sanayi Bölgesi	2. Cadde 3, Kütahya	3055265	3880770		9
+Konya Organize Sanayi Bölgesi	Evrenköy Caddesi 12, Selçuklu	3260922	3797680		9
+Adana Oto Sanayi Sitesi	46153. Sk. No:13 D:14, Seyhan	3524210	3699142	27	4
+VakıfBank Nevşehir Sanayi Şubesi	Sümer Mahallesi Yeni Sanayi Caddesi 11.Blok Sokak No:2, Merkez	3469637	3861400	12	9
+Tevfik ORAL Karoser Sanayi	yeni sanayi sitesi 9.blok no 47, Nevşehir	3469577	3861766		9
+Nero Endüstri Savunma Sanayi A.Ş.	30 Ağustos Caddesi 18, Sincan	3240829	3979788		9
+Orhangazi Ticaret ve Sanayi Odası	Bursa Yalova Yolu Caddesi 40, Orhangazi	2930334	4047615		9
+Akbank Sanayi İnegöl Şubesi	Mahmudiye Mahallesi Ertuğrul Gazi Caddesi No:36, Bursa	2952514	4007466	12	9
+İznik Ticaret Ve Sanayi Odasi	İznik Belediyesi, Kılıç Arslan Caddesi 97	2972061	4042928		9
+Kulte Civata Hirdavat Sanayi	Sultan Orhan, Hasköy Sanayi Sitesi No:6 D:Blok No 35, Gebze	2946883	4080461	33	9
+Güngör Otomobil Yan Sanayi	700. Sk. No:726/1, Gebze	2942469	4085731		4
+ASAŞ Alüminyum Sanayi ve Ticaret A.Ş.	Asaş İş Merkezi, ASAŞ Alüminyum Sanayi ve Ticaret A.Ş. Rüzgarlı Bahçe, Beykoz	2909644	4109214		9
+Anadolu Mermer Sanayi Ticaret AŞ	Mermerciler Cd. No:6, Çekmeköy	2923743	4102050		9
+Bilecik 1. Organize Sanayi	2. Caddesi 1. Organize Sanayi Bölgesi/Bilecik Merkez, Hürriyet Sk.	2997817	4016996		9
+Uzer Makina ve Kalıp Sanayii	OSB 5.Sokak No:10, Kartepe	3004386	4071455		9
+Eskasan Makina Imalat Ve Sanayi A.ş	Üçyol Caddesi 10, Elmadağ	3316261	3996637	27	9
+Obal Aluminyum Sanayi ve Ticaret AS	Obal Sokak No 5, Ereğli	3144912	4120636		9
+Karabük Ticaret ve Sanayi Odası	Kemal Güneş Caddesi 139, Karabük	3261731	4119576		9
+Kilis Organize Sanayi Bölgesi	Kilis OSB	3722152	3672651		9
+Osmaniye Ticaret ve Sanayi Odası	9546. Sk. No:70, Osmaniye	3623624	3706496		4
+Domak Pompa ve Makina Sanayi A.Ş	Organize Sanayi Bölgesi Adnan Kahveci Bulvarı No:46, Tekkeköy	3642527	4124050		9
+SANAYİ/TOKAT ŞUBESİ-1	Yeniyurt Mahallesi Vali Zekai Gümüşdiş Bulvarı No:45/D 60030 TOKAT	3654018	4033413	13	9
+Meray Yağ Sanayi ve Ticaret A.Ş.	Gümüşhacıköy Asfaltı 2. Km, Merzifon	3543309	4086393	4	9
+Çaycuma Ticaret ve Sanayi Odası	Atatürk Bulvarı 38, Çaycuma	3207709	4142689		9
+Malatya Ticaret ve Sanayi Odası	Buhara Bulvarı No:195, Battalgazi	3830830	3835069		9
+Batman Ticaret ve Sanayi Odası	İnsan Hakları Blv. No:3, Batman	4113142	3789639		9
+Barbaros Motor Makina Sanayi	yeni mah.sinop cad.no 165, Gerze	3517433	4181209	33	9
+Rize Ticaret ve Sanayi Odası	Atatürk Cd. 474a, Rize	4052456	4102443		9
+Batman OrganIZe SanayI BOLgesI	Batman Siirt Çevre yolu üzeri Beşiri kiradağı Mezrasi No 1	4124586	3789569		9
+Cimenler Otomotiv Ticaret Ve Sanayi	Erzurum-Tortum Yolu NO:94, Yakutiye	4128569	3993778	33	9
+Sirnak Ticaret ve Sanayi Odasi	Şht. Üst Teğmen Mehmet Esin Cd. No:16, Şırnak	4245681	3751976		9
+Iğdır Ticaret ve Sanayi Odası	Nihat Polat Caddesi 14, Iğdır	4405217	3992614		9
+Kuveyt Türk Akdeniz Sanayi Şubesi	5036. Sk. No: 22, Kepez	3064039	3692543	12	4
+Kestaneciler Orman Urunleri Akdeniz Sanayi	5016. Sk. No:19, Kepez	3063853	3691864	33	4
+Aras Kargo Eski Sanayi Şubesi	Sedir Mahallesi Akın Caddesi No: 40/C, Antalya	3069230	3690369		9
+Yapı Kredi - Manavgat Sanayi Şubesi	Örnek Mahallesi Zübeyde Hanım Caddesi No:70 Antalya	3145994	3678051	12	9
+Abalioglu Yag Sanayi Ve Ticaret A S	Ögretmenler Mah, Akdeniz	3485873	3690205	33	9
+İmpo Motor Pompa Sanayi ve Ticaret A.Ş.	Zeki Öztaş Caddesi 58, Torbalı	2726806	3822576		9
+Ege Hazır Gıda Sanayi ve Ticaret A.Ş.	İzmir Aydın Karayolu, Kabakulak Mevkii, 2588. Sk. No:5 1, Torbalı	2734645	3819811		9
+Tekirdağ Malkara Organize Sanayi Bölgesi	Tekirdağ Malkara Osb	2701252	4088472		9
+Matas Gida Makinalari Sanayi ve Ticaret AS	Eflatun Cd. No:14, Nilüfer	2892728	4017403		9
+Orfa Endustriyel Mamuller Sanayi ve Ticaret	Nilüfer Ticaret Merkezi, 64. Sk. No: 18/20	2893579	4020964		9
+Akbank Beşevler Sanayi/Bursa Şubesi	Üçevler Mahallesi Nilüfer Caddesi No:4, Bursa	2893907	4020969	12	9
+Kükürtlü Ticaret ve Sanayi Odası İlkokulu	Kükürtlü Cd. No:25 D:1, Osmangazi	2902494	4020605	10	9
+DenizBank Bursa Küçük Sanayi Şubesi	Nilüfer Cd. No:4/3	2893899	4021046	12	9
+Aras Kargo Pilot Sanayi Şubesi	Fethiye Mahallesi Sanayi Caddesi No: 323/B, Bursa	2897580	4023610		9
+Altan Yildiz Tarim Sanayi ve Ticaret A.S.	ÇINARLI MAH. HÜKÜMET CADDESİ NO:216 SÜLEYMANPAŞA/TEKİDAĞ	2749991	4097626		9
+KolunSag Muflon Sanayi Limited Sirketi	3113.Sokak No: 2, Esenyurt	2862821	4105905		9
+Müstakil Sanayici ve İşadamları Derneği - MÜSİAD	Ataköy 7-8-9-10 Mah, Yan Yol No:4, Bahçelievler	2882469	4099243		9
+Enkay Moda Konfeksiyon Sanayi ve Ticaret AS	Merkez Mah.29 Ekim Cad, Sedir Sk. No:8/1, Bahçelievler	2881835	4101823		9
+Halic Oto Ticaret Ve Sanayi A.S. Fiat	İstanbul Cd. No:10, Çorlu	2785142	4114597	33	9
+Mesan Metal Alüminyum Sanayi ve Ticaret A.Ş.	Metin Oktay Cd. NO:8/1, Arnavutköy	2863511	4115089		9
+Topkapı Teknik Oto Sanayi Sitesi	Yılanlı Ayazma Yolu No:22, Zeytinburnu	2890991	4101747	27	9
+Al Nalburiye Hırdavat Ticaret Ve Sanayi	Kürekçiler Caddesi No:11, Beyoğlu	2897388	4102243	33	9
+Garanti BBVA Sultangazi Sanayi Subesi	2375. Sk. Sanko Sanayi Sitesi No:1, Sultangazi	2888424	4109182	12	9
+Simeks Medical Systems Sanayi ve Ticaret A.S.	Suna Sk. No:7, Beşiktaş	2903459	4107511		9
+QNB Finansbank Denizli Sanayi Şubesi	Örnek Cd. No:169, Merkezefendi	2907874	3779721	12	9
+İMalsan Masa Sandalye İMalat Sanayİ	2506. Sk. No:3, Merkezefendi	2909462	3779222	33	4
+Burdur 2 Organize Sanayi Bolgesi	Gökçebağ, Burdur	3038141	3780643		9
+Hantaş Hidrolik Makine Sanayi Ticaret AŞ	Atabey Sk. No:9, Selçuklu	3251178	3792257		9
+Garanti BBVA Anadolu Sanayi Şubesi	Yeni İstanbul Cd. No: 74 D:E, Selçuklu	3251240	3794112	12	9
+Garanti BBVA Karatay Sanayi Şubesi	Köprü Sk. No:35, Selçuklu	3250255	3790701	12	9
+Afyon 2. Küçük Sanayi Sitesi	Afyon-Ankara Karayolu 6 Km İdare Binası, Afyonkarahisar	3059804	3877511		9
+Hatipoğlu Güneş Kiremit Ve Tuğla Sanayi AŞ	İnköy Mah. Eskişehir Karayolu Bulvarı Güneş Kiremit Sit. No:63, D:1, Kütahya	3001448	3945602	33	9
+Experix Kurumsal Oto Ekspertiz Sanayi	Emek Mah. 2, Arabacılar Blv. No101, Odunpazarı	3055668	3975901		9
+Genç Değirmen Makinaları Sanayi ve Ticaret AŞ	Ankara Cd. No:245, Selçuklu	3261587	3800997		9
+Hacı Sabancı Organize Sanayi Bölgesi	Ceyhan Yolu 25. Km, Sarıçam	3559395	3697369		9
+Ziraat Bankası Sanayi/Nevşehir Şubesi	Sümer Mahallesi Yeni Sanayi 11.Blok Sokak No: 1 / Z01 50100 Nevşehir	3469606	3861377	12	9
+DenizBank Kayseri Eski Sanayi Subesi	Osman Kavuncu Blv. No:82, Kocasinan	3547356	3872297	12	9
+Garanti BBVA Yeni Sanayi Şubesi	Anafartalar Mah. Kazım Karabekir Cad. No: 91 D: 20-21, Başkent İş, Altındağ	3285177	3994952	12	9
+Nur Plastik Otomotiv Ürünleri Sanayi	Kaynarca Cd. No:15/1, Pendik	2928539	4090295		9
+Kartal Oto Sanayi Sitesi Camii	Kartal Oto Sanayi Sitesi No:15	2919434	4090926	8	9
+Sayron Elektronik Enerji Savunma Sanayi	Kahraman Sokağı 35/1, Tuzla	2932941	4087054	33	9
+Akcelik Demir Celik Sanayi ve Ticaret AS	Taysad OSB, 4. Cd. No:10, Çayırova	2941047	4086164		9
+Ali Toprak Sanayi Gayrimenkul Danismanligi	Mor Sumbul Sokagi Deluxia Palace No:5A D:388, Ataşehir	2910038	4099532		9
+Sakarya Ticaret ve Sanayi Odası - SATSO	Şehit Onbaşı Zekeriya Gözyuman Caddesi 27A, Arifiye	3041318	4073364		9
+Akbank Ostim Sanayi Sitesi Şubesi	100. Yıl Blv No:47, Yenimahalle	3274596	3996779	12	9
+MMK Metalurji Sanayi Ve Liman Işletmeciliği A.Ş.	Özerli Mah. Alparslan Türkeş Bulvarı No.346 -91, Payas	3620782	3678233		9
+Osmaniye Organize Sanayi Bölgesi OOSB	B.Tüysüz Mh.E.Ayhan Tosyalı cad. No:22 Tüysüz - Toprakkale/Osmaniye	3611017	3700840		9
+Kuveyt Turk Samsun Sanayi Subesi	30. Sk. No: 11, Canik	3635478	4127428	12	4
+Samsun Ticaret Ve Sanayi Odasi Ortaokulu	Gezi Cd. No:16, İlkadım	3633305	4130736	10	9
+Akbank Organize Sanayi/G.antep Şubesi	Başpınar OSB Mahallesi OSB 2. Bölge Celal Doğan Bulvari No:8, Gaziantep	3732667	3716692	13	9
+Şanlıurfa Organize Sanayi Bölge Müdürlüğü	1281. Sokak 16, Eyyübiye	3862853	3709360		9
+Yapı Kredi - Malatya Sanayi Şubesi	Çavuşoğlu Mahallesi Kömür Tevzi Yolu Sokak No:53 Malatya	3829861	3835319	12	9
+Mina Galvaniz Sanayi ve Ticaret AS Fabrika	Elazığ Yolu 22. KM, Organize Sanayi 2. Etap 15.Cadde 106 Ada No:11, Yenişehir	4006151	3807521		9
+Cizre Sanayi ve Ticaret Odası Başkanlığı	Belediye Cd. No:25, Cizre	4219285	3732617		9
+Halkbank Kemalpaşa Organize Sanayi Bölgesi Şubesi	Kemalpaşa OSB Mah, Ankara Cd No: 44/4	2736031	3846302	12	9
+Parma Reklam Sanayi Ticaret Limited Sirketi	Belediye Cd. No:54, Salihli	2813464	3848463		9
+Oerlikon Balzers Kaplama Sanayi Ve Ticaret Limited Sti	NOSAB No16/A Ihlamur Caddesi, Nilüfer	2892751	4024376		9
+Semih Makina Sanayi Takim Tezgahlari Ticareti	48/D, 637. Sk, Nilüfer	2893426	4020833		4
+Maktem Makina Sanayi ve Ticaret Limited Sirketi	Kıbrıs Şehitleri Cd. 63/A, Osmangazi	2906599	4019442	33	9
+QNB Finansbank Bursa Organize Sanayi Subesi	Mahallesi, Sanayi Cd. No: 540/A, Osmangazi	2895596	4025214	12	9
+Garanti BBVA Bursa Organize Sanayi Subesi	Balat OSB Mah. Ali Osman Sönmez Bulv, Bankalar Cad No:23, Nilüfer	2895458	4024986	12	9
+Ziraat Katılım Bankası - Sanayi Denizli Şubesi	Akçeşme Mahallesi 2002. Sokak No:1, Denizli	2907226	3780627	12	9
+Elopar Elektrik ve Otomotiv Parçaları Sanayi Ticaret A.Ş.	Kavaklı Caddesi 13, Beylikdüzü	2865246	4098877		9
+Telsa İletişim Ticaret ve Sanayi Limited Şirketi	D100 karayolu Cumhuriyet mh İstanbul Qutlet Park İş merkezi Kat 4, Büyükçekmece	2863169	4101812	33	9
+Otorapor Çorlu Yeni Sanayi Oto Ekspertiz	Zafer Bakım Onarım 7. Sokak Yeni Sanayi Sitesi No:25 59860 D:No:25, Çorlu	2783836	4114575		9
+Deri Sanayicileri Mesleki Ve Teknik Anadolu Lisesi	Mehmet Akif Ersoy Caddesi 50, Ergene	2777555	4118975	10	9
+Klüber Lubrication Yağlama Ürünleri Sanayi ve Ticaret A.Ş. Türkiye	Organize Sanayi Bölgesi Karaağaç Mahallesi Atatürk Caddesi 10. Sokak, Kapaklı/Çerkezköy	2795548	4129951		9
+Garanti BBVA Ikitelli Organize Sanayi Subesi	Atatürk Blv. 86/B, Başakşehir	2880739	4108082	12	9
+Zeria Tekstil Sanayi ve Dİs Ticaret Limited Sti	M.nesih Özmen Mahallesi Fatih Caddesi Yildirim Sokak No 21/A, Gungoren - Merter	2888443	4101022		9
+DISSİAD - Dis Malzemeleri Sanayici ve Isadamlari Dernegi	Turgut Özal Millet Cd. No:41/A, Fatih	2894145	4101115		9
+Denizli Organize Sanayi Bolgesi Sanayicileri Vakfi	Yaşar Özcan Cd. No:1, Honaz	2924592	3780635		9
+Ziraat Bankası Doruk Sanayi/Konya Şubesi	Fevziçakmak Mahallesi Özlem Caddesi No: 22 A / 1 42050 Karatay Konya	3254543	3792038	12	9
+Çalışır Ayakkabi Sanayi ve Ticaret Limited Şirketi	Fevzi Çakmak Mahallesi Aykent Aykent, 10719. Sk. Ayakkabıcılar Sanayi, Karatay	3253831	3792611	33	9
+Garanti BBVA Usak Organize Sanayi Subesi	102. Cd. No:103C, Uşak	2921893	3867592	12	4
+Garanti BBVA Eskişehir Organize Sanayi Şubesi	75.Yıl (Sultandere) Mah. İş ve Ticaret Merkezi Cad. No: 21, Odunpazarı	3064073	3975216	12	9
+Garanti BBVA Konya Organize Sanayi Subesi	Büyükkayacık Mah. Kırım Cad. No: 24 Konya OSB, Selçuklu	3260273	3798489	12	9
+Davut Panel Adana Organize Sanayi Bolgesi	Haci Sabanci Organize Sanayi Bolgesi Bakkali Yolu No:22, Sarıçam	3562780	3698644	4	9
+AİMSAD - Ağaç İşleme Makine Sanayicileri Derneği	Esentepe Mah. Marmara Kule Kelebek Sok. No:2 Kat: 22 Büro No:, Kartal	2919749	4091048		9
+Istanbul Deri Organize Sanayi Bölgesi / Tuzla	İDOSB, Tuzla	2935236	4087952		9
+Western Union - Akbank Tuzla Organize Sanayi	Istanbul Tuzla Kimya San. Org., San. Bolgesi Melek Aras Bulv. No:2	2938635	4087879		9
+Kartal Bombe ve Basınçlı Kaplar Sanayi ve Ticaret A.Ş.	Ceyhan Caddesi 25, Gebze	2950483	4080235		9
+QNB Finansbank Gebze Organize Sanayi Subesi	GOSB Bankalar ve Çarşı Merkezi, 1600. Sk. No: 1601 D:3, Gebze	2942432	4084830	12	9
+Nezih Kitap Kırtasiye Sanayi Ve Ticaret A S	Ahmet Tevfik İleri Caddesi 17, Ümraniye	2911241	4102864		9
+Otorapor Umraniye Oto Sanayi Oto Ekspertiz	Sanayi Cd. No: 6 D:C, Ümraniye	2911920	4102238	33	9
+Çankaya Plastik Sanayi Ticaret Limited Şirketi	Ağrı Cd. No:114, Sultanbeyli	2930954	4095961		9
+Ziraat Bankası Sanayi Çarşısı/Sivas Şubesi	Pulur Mahallesi Eski Garajlar Sokak No:7B, Sivas	3702483	3974452	12	9
+Giresun Sanayicileri ve İş İnsanları Derneği Lokali	Eşref Dizdar Cd. no13, Giresun	3838637	4092024	1	9
+Biga Mavi Cam Sanayi Ticaret Limited Şirketi	27 sokak no 18, Biga	2725202	4023763		9
+Reta Mühendislik Depo Raf Sistemleri Sanayi ve Ticaret AŞ	Muradiye Organize Sanayi Bölgesi 10 sokak No:30 Muradiye, Yunusemre	2733977	3864157		9
+Yapı Kredi - Manisa Organize Sanayi Ticari Şube	Keçiliköy OSB Cumhuriyet Bulvari No:18, Manisa	2736476	3861636	12	9
+Gümülcine Kuru Kahve Sanayi ve Ticaret A.Ş. Bursa Şubesi	Cumhuriyet Cd. No:192, Osmangazi	2906027	4018614	2	9
+Üçsan Plastik ve Kalıp Sanayi ve Ticaret Limited Şirketi	Millet Cd. No: 16, Silivri	2810418	4107294		9
+Sena Bant Ve Ambalaj Ticaret Sanayi Limited Sirketi	Revani Çelebi Sokak 2, Fatih	2895683	4101606	33	9
+Knorr Bremse Rayli Sistemler Turkey Sanayi ve Ticaret Ltd.	28 Anadolu Bulvarı, Yenimahalle	3277222	3995995		9
+Ertaş Raf Sistemleri Sanayi Ticaret Limited Şirketi	Turgut Özal Caddesi 47, Çayırova	2937988	4085821		9
+Tekno Kauçuk Sanayii Anonim Şirketi GOSB Tesisi	Doğan Lastik Fabrikası, İhsan Dede Cd. No:126, Gebze	2942416	4086499		9
+Tecer Metal Sac Sanayi Ticaret Limited Sirketi	SOK NO : 19 A BLOK 101, Ümraniye	2916190	4100620		9
+BMS Mobilya Dekorasyon Sanayi ve Ticaret Limited Sirketi	Atatürk Cd. No:41/B, Sancaktepe	2919709	4100814	33	9
+HHS Otomatik Kapı Sanayi ve Ticaret Limited Şirketi	Erenler Merkez Mahallesi 1210 Sokak No:12	3040699	4074448		9
+Basatli Boru Profil Sanayi Ve Ticaret A Sirketi	Ali İslam Caddesi 84, Başiskele	2998019	4073770	1	9
+Mercan Teknoloji Makina Sanayi ve Ticaret Anonim Şirketi	5.Organize Sanayi Bölgesi 83511 Nolu Cad. No:12, Şehitkamil	3733510	3715469	33	9
+Manisa Organize Sanayi Bolgesi Mesleki ve Teknik Anadolu Lisesi	Organize Sanayi Bölgesi İsmail Tiryaki Cad.No:12 Manisa, Yunusemre	2733048	3862640	10	9
+Turkiye Is Bankasi Demirtas Organize Sanayi Bolgesi Bursa Subesi	Mustafa Karaer Cd. No:18/5, Osmangazi	2906737	4026784	12	9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+Ziraat Bankası Kestel Organize Sanayi/Bursa Ticari Şube	Ahmet Vefik Paşa OSB Mahallesi Bursa Caddesi	2920253	4019767	12	9
+ByOguzFurniture Orkun Dekorasyon Mobilya Sanayi ve Ticaret Limited Şirketi	Şen Sk. No:3 / A, Ümraniye	2914852	4101319	33	9
+Ali Alevcan İnşaat Gıda Sanayi Ticaret Limited Şirketi	Mabet Sokak 15A, Sultanbeyli	2929806	4094051		9
+GENÇLER PET. ÜRÜ. VE OTO. SANAYİ TURZ. TAAH. TİCARET LİMİTED ŞİRKETİ	Dağbeli Beldesi Mahallesi ( Ada:-, Pafta:-, Parsel:2176 ), DÖŞEMEALTI	3050666	3721984	14	9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+Sanayi Cami	Sanayi Sitesi No:1987, Rize	4057859	4104382	8	9
+Turunçova Sanayi	Finike	3013092	3635377	33	4
+Gastro Sanayi	Atatürk Blv. No:2 /2 D:5, Nilüfer	2893068	4023882	1	9
+Muğla Sanayi	Sanayi Sitesi 122 Sok No: 13, Menteşe	2837171	3719889	33	9
+Sanayi Gazetesi	1 Nolu Cd. No:1 D:6, Tuzla	2938893	4087727		9
+Sanayi Ocakbaşı	Yakutiye	4128525	3993056	1	4
+Yusufeli Sanayi	Yusfeli, Yusufeli	4154824	4081427		9
+Eski Sanayi Sitesi	Edirne Cad, Lüleburgaz	2734299	4140699	33	9
+HCS Cam Sanayi	Adnan Menderes Blv, Dalaman	2881352	3680284		9
+Fethiye Sanayi Sitesi	Fethiye	2913632	3662484		4
+Kemer Sanayi Sitesi	Kemer	3054606	3657699		4
+Anamur Sanayi Sitesi	Anamur	3285883	3608675		4
+Ayrancılar Sanayi Sitesi	Torbalı Ayrancılar Sanayi Site	2728324	3823572		9
+Ege Sanayi Sitesi	1671/1. Sk, Çiğli	2703677	3851746		4
+Şanlı İlaç Sanayi A.Ş.	10046. Sk. No:6 A.O.S.B, Çiğli	2704180	3847216		4
+Abaloğlu Yağ Sanayi A.Ş.	10006/1. Sokak 19, Çiğli	2703722	3847554		9
+Yeni Sanayi Sitesi	1411. Sokak, Menemen	2706441	3861526	1	9
+Sarıgöl Eski Sanayi	Halis Selçuk Cad, Sarıgöl	2870004	3824147	27	9
+Meta Etiket Sanayi	Çiftlik Caddesi 5/m, Nilüfer	2892572	4021080		9
+Yavuz Elektrik Sanayi	635. Sk. Otomasyon Plaza No:13/1, Nilüfer	2893255	4020949		9
+Demirciler Sanayi Sitesi	Demirciler Sanayi Sitesi, Sosyal Tesis No:2 No:1 D:8, Başakşehir	2880610	4106898		9
+Tarihi Sanayi Köftecisi	Ömer Paşa Sk. Çamlık apt No:38/1C, Kadıköy	2906892	4097242	1	9
+Modern Sanayi Merkezi	Ahmet Yesevi Cd No:35, Esenyurt	2864230	4105500		9
+Güldallar Sanayi Sitesi	Küçükçekmece, 901 Sok, Fevziçakmak	2879247	4101065	27	9
+Silivri Sanayi Sitesi	Güllüce Sokak 2C, Silivri	2820857	4108264		9
+Sanayiciler Ilkogretim Okulu	Atatürk Caddesi 41, Çerkezköy	2799962	4128535	10	9
+Confetti Hali Sanayi A.S.	Eski Turgut Özal Cd. No:34, Başakşehir	2881076	4107745	33	9
+Kadifeteks Mensucat Sanayi	Eski Turgut Özal Cd. No:40, Başakşehir	2880950	4107998	33	9
+SaraÇLar Sanayİ SİTesİ	Saraçlar Sanayi Sitesi, Başakşehir	2878679	4108450		9
+ENKA İnşaat ve Sanayi A.Ş.	Zincirlikuyu Sk. No:10, Beşiktaş	2901695	4105811		9
+Köroğlu Kauçuk Sanayi	Kadızade Sk. No:10, Selçuklu	3251788	3792408		9
+Aspak Sanayi Sitesi	Fevziçakmak Mah, Karatay	3255249	3793622	2	9
+Çöğenler Gıda Sanayi	Harsuva Sokak 45, Selçuklu	3249341	3789173	17	9
+Kutahya Porselen Sanayi A.S.	Atatürk Blv. No:8, Kütahya	2998668	3942081	33	9
+Ekerler Makina Sanayi	737. Sk. No : 51, Karaman	3324048	3718275		4
+Elektroland Savunma Sanayi	Yildirim Akbulut Cad, Gölbaşı	3268286	3978713	33	9
+Eskil Küçük Sanayi	Toki Yol, Eskil	3339356	3839306	33	9
+Bor Bakir Sanayİ AŞ	Niğde Bor Sanayi Sitesi	3446080	3785915		9
+Alpharms Savunma Sanayi	Yavuz Selim Bulvarı 157, Ortahisar	3972815	4100441	24	9
+Kartal Oto Sanayi	Kartal Oto Sanayı Sıtesı 19AA	2919238	4090958	1	9
+Birmes Sanayi Sitesi	Demokrasi Cad, Tuzla	2934537	4088203		9
+Bilgeinox Sanayi ve Ticaret A.Ş.	8. Sokak 3, Dilovası	2956634	4084607		9
+Kroman Çelik Sanayii A.Ş.	Aşıroğlu Cad, No: 155, Darıca	2937307	4080236		9
+Ahşap Ürün Sanayi A.Ş	Sıvat Caddesi 7, Sancaktepe	2919541	4099596		9
+Kocaeli Sanayi Odası	Kocaeli Sanayi Odası, Fuar içi İzmit-Kocaeli	2994653	4074997		9
+HCTEK Savunma Sanayi A.Ş.	Ahi Evran Cd. No:141, Yenimahalle	3274803	3997805		9
+Bolu Sanayi Sitesi	Sanayi Sitesi Sokak 6, Bolu	3162590	4073793		9
+Des Sanayi Sitesi	DES 1. Cadde 18, Ümraniye	2918051	4100069		9
+Ticaret Ve Sanayi Odası	Sadri Artunç Cd. No:1, Safranbolu	3268274	4124949		9
+Yeni Sanayi Camii	Antakya	3617954	3623868	8	4
+Ticaret Sanayi Ortaokulu	19 Mayıs Cd. No: 54, Bafra	3589578	4156157	10	9
+Afşin Sanayi Sitesi	Afşinbey Cd. No:118	3695183	3822640	27	9
+Gaziantep Sanayi Odası	İstasyon Cd. No:43, Şehitkamil	3737949	3707124		9
+Nizip Sanayi Sitesi	Near E-90, Nizip	3778307	3699746	27	9
+Trabzon Sanayi Sitesi	Sanayi̇ Caddesi̇ · Degirmendere, Trabzon, Ortahisar	3975433	4099872	27	9
+Yildiz Karoser Sanayİ	Sahil yolu üzeri, Ünye	3743489	4107605	33	9
+ÜStÜN ÇAy Sanayİ	Vali Recep Yazıcıoğlu Cd. No:133-1, Trabzon	4010892	4089401	2	9
+Of Ticaret ve Sanayi Odası	4, Sulaklı Mahallesi Yıldız Sokak No:2 K:3, Of	4026889	4094749		9
+Acarlar Ticaret Sanayi ve Turizm A.Ş.	Atakent Mah. Şehit İlbey Sok. No:3/A Dalaman, Muğla	2879660	3682053	33	9
+Kumluca Ticaret ve Sanayi Odası	Yeni Mahalle. Ahmet Ali Ağa Bulvarı. No:84, Ahmet Ali Ağa Blv, Kumluca	3028359	3635938		9
+Incesu Gıda Sanayi Ticaret A.Ş.	Özen Sokak 63, Kepez	3077095	3692717		9
+Doğanay Toprak Sanayi ve Ticaret A.Ş.	8. Cd. No:15, Torbalı	2740303	3812148		4
+İzmir Demir Çelik Sanayi	Mahallesi, Şair Eşref Blv. No:23 D:3, Konak	2713974	3842667		9
+Izmir Sanayici Ve Isadamlari Dernegi	İsmet Kaptan Mah., Şair Eşref Bulv, Huzur İşhanı No 27/2, Konak	2714015	3842700		9
+Kemalpasa Sanayi Sokak Kokorec	küçük sanayii sitesi, İzmir Cd. no 149, Kemalpaşa	2740271	3843464	1	9
+Muradiye Organize Sanayi Bölgesi	Manisa Caddesi 1, Yunusemre	2733999	3865756		9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762924	3848934		9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762456	3849278		9
+Meşhur Sanayi Çorbacısı ve Pidecisi	513. Sk. No: 1J, Nazilli	2831450	3790384	1	4
+Nostalji Catering Yemek Sanayi	5907. Sokak 16, Karabağlar	2713541	3838991	1	9
+Salihli Organize Sanayi Bölgesi	Salihli Uşak yolu 16.km	2813807	3848811		9
+Verim Kabin Sanayi ve Ticaret Ltd. Şti.	Yeni Sanayi 2. Sokak 3, Susurluk	2783202	3958741		9
+Küçük Sanayi Sitesi Cami	305. Sk. 33 A, Ortahisar	3975513	4099992	8	4
+Yemmak Makina Sanayi ve Ticaret	No:96, 600 Evler Mh. Balıkesir Asf. Sol Taraf, Bandırma	2803786	4029944		9
+Pay-Mak Makine Sanayi ve Tic Ltd Şti	Cansel Sokak 4, Nilüfer	2893831	4020396	33	9
+Merinos Tekstil Sanayi Müzesi	Merinos Atatürk Kongre Kültür Merkezi Doğu Kapısı Girişi 2. Kat, Osmangazi	2904954	4020114	21	9
+Vega Makina Sanayi ve Ticaret A.Ş.	2647. Sokak 15, Esenyurt	2863753	4104974		9
+Tüccar ve Sanayiciler Derneği İlkokulu	Selçuklu Cd No:22, Küçükçekmece	2879631	4104187	10	9
+Gold İlaç Sanayi ve Ticaret Aş	Bahariye Caddesi 93, Küçükçekmece	2881016	4105788	33	9
+Yeni Sanayi Sitesi Luleburgaz	Yeni Sanayi 1. Sokak 12, Lüleburgaz	2737861	4139901	33	9
+Yeni Sanayi Sitesi Luleburgaz	Yeni Sanayi 1. Sokak 12, Lüleburgaz	2737741	4139904	33	9
+Yeni Sanayi Sitesi Çorlu	Puma Çorlu, Gölcük Meydanı Sokak 5/	2784147	4114755		9
+Corlu Ticaret Ve Sanayi Odasi	Şehitler Cd. No:6, Çorlu	2783695	4114897		9
+Polifarma Ilac Sanayi ve Ticaret A.S.	Sanayi Cad No: 22/1, Ergene	2759415	4127316		9
+Antalya Gida Sanayİ & TİCaret A.Ş	20. Sokak 2/1, Muratlı	2752025	4119714		9
+Ayakkabı Yan Sanayi Derneği	Osb Aymakoop Ayakkabıcılar Sanayi Sitesi Aymakoop Ticaret Merkezi K:6, Başakşehir	2878767	4108036		9
+Aymakoop Ayakkabıcılar Sanayi Sitesi	Aymakop Sanayi Sitesi Yolu 1, Başakşehir	2878838	4107970		9
+Arlon Iplik Sanayi ve Ticaret	Akçaburgaz Mah. No: 1573, 1573. Sk, D:8B, Esenyurt	2864313	4107151	33	9
+Oba Perdesan Perde Sanayi A.Ş.	Nar Sokak 1, Çekmeköy	2897834	4100823	33	9
+Deha Tech Makina Sanayi	Kemeraltı Cd. No:28, Beyoğlu	2897714	4102483	33	9
+Petes Makina Sanayi ve Ticaret A.Ş.	Selanik Bulvarı 13, Eyüpsultan	2891883	4114920		9
+Bereket Bambu Mobilya Sanayii	Burak Cantürk İETT Durak Karşısı, Çengelköy Cd. No: 83/A, Üsküdar	2905326	4104734	33	9
+Kuveyt Türk Levent Sanayi	Sultan Selim Cd. No: 12/A, İstanbul	2900437	4109068	12	9
+Keçiborlu Küçük Sanayi Sitesi	Dörtyol Mevkii, Keçiborlu	3030278	3791764	33	9
+Atiker 1. Sanayi Sitesi	Aslım Cad, Karatay	3255753	3791750		9
+Bozüyük Ticaret Ve Sanayi Odası	Orgeneral Hüseyin Kıvrıkoğlu Caddesi 12, Bozüyük	3003703	3990680		9
+Demmak Demireller Makina Sanayi	Mermer Organize Sanayi Bölgesi, İscehisar	3081720	3888335	33	9
+Akşehir Ticaret ve Sanayi Odası	32810 Sk No:10, Akşehir	3141532	3836014		4
+Koçlar Un Sanayi ve Ticaret A.Ş.	119013 Sokak No:2, Ilgın	3191924	3829280		9
+Türkiye İş Bankası Sanayi Şubesi	1. Cd. No:35, Odunpazarı	3062182	3974134	12	4
+Ateş plastik sanayi ticaret ltd. şti	Organize Sanayi Bölgesi 1.cad 9.sokak No:10, Afyonkarahisar	3055417	3879575	33	9
+Karaman Ticaret ve Sanayi Odası	Alparslan Türkeş Bulvarı 2, Karaman	3322307	3716747		9
+Şaşmaz Oto Sanayi Sitesi	2470. Sk. NO:2/A, Etimesgut	3271148	3994041	27	4
+Talip Plastik ve Ambalaj Sanayi	Ova Mah Tekel Cd 44374, sk Modern San Sitesi No:67/g-h, Seyhan	3526231	3697753		9
+Nevşehir Ticaret ve Sanayi Odası	Nevşehir	3470550	3861811		4
+Mkek Sanayi Ve Teknoloji Muzesi	MKEK Genel Müdürlüğü yerleskesi Tandoğan Ankara. Türkiye, Yenimahalle	3283806	3993964	21	9
+Paraguay Ticaret ve Sanayi Dernegi	Şht. Adem Yavuz Sk. No:3/1, Çankaya	3285227	3992072		9
+Efor Isı Ürünleri Sanayi	4. Gülşen Sokak 9, Yıldırım	2909946	4019504	33	9
+Pendik Oto Sanayi Sitesi	Yaz Sokak 2F, Pendik	2923598	4088728		9

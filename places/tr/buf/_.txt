@@ -1,0 +1,401 @@
+#3_53_81 3_54_77 3_53_80 3_58_82 3_61_73 3_57_82 3_53_83 3_53_77 3_64_83 3_55_75 3_66_74 3_59_81 3_53_79 3_54_75 3_70_73 3_55_76 3_74_74 3_54_82 3_52_78 3_54_74 3_54_76 3_58_81 3_53_76 3_52_80 3_51_80 3_62_76 3_57_77 3_56_82 3_80_80 3_77_74 3_70_74 3_66_73 3_57_80 3_76_76 3_55_80 3_53_82 3_53_78 3_65_79 3_58_80 3_65_75 3_56_80 3_55_74 3_52_79 3_52_81 3_72_82 3_55_79 3_54_80 3_59_82 3_82_82 3_56_73 3_58_73 3_55_73 3_81_82 3_57_73 3_55_82 3_57_81 3_60_81 3_59_72 3_59_73 3_73_76 3_70_82 3_79_82 3_72_74 3_61_77 3_54_79 3_55_77 3_73_75 3_72_73 3_60_72 3_60_77 3_55_83 3_59_75 3_62_73 3_56_74 3_59_78 3_69_73 3_65_82 3_63_73 3_64_72 3_65_72 3_67_72 3_64_73 3_74_82 3_68_73 3_57_76 3_77_75 3_61_75 3_55_81 3_63_82 3_75_81 3_56_75 3_86_78 3_54_73 3_75_74 3_60_75 3_54_81 3_79_81 3_73_82 3_58_75 3_86_76 3_72_72 3_70_83 3_78_77 3_54_78 3_69_75 3_89_74 3_57_78 3_80_75 3_74_73 3_55_78 3_63_81 3_54_83 3_57_79 3_56_78 3_56_77 3_56_76 3_57_75 3_58_77 3_56_79 3_57_74 3_78_76 3_60_76 3_67_82 3_64_79 3_84_74 3_61_79 3_72_76 3_81_77 3_76_81 3_78_80 3_75_82 3_60_78 3_59_80 3_61_74 3_60_74 3_69_77 3_63_75 3_62_74 3_63_74 3_64_75 3_62_82 3_58_76 3_62_81 3_59_77 3_59_76 3_60_79 3_62_77 3_63_79 3_69_74 3_67_76 3_69_76 3_78_79 3_70_76 3_71_77 3_71_74 3_66_78 3_68_78 3_70_77 3_66_79 3_73_72 3_73_80 3_60_80 3_65_80 3_61_81 3_69_81 3_71_81 3_60_82 3_61_82 3_71_72 3_71_83 3_74_75 3_74_79 3_70_81 3_77_81 3_74_76 3_63_83 3_65_83 3_74_77 3_76_75 3_77_73 3_79_74 3_81_74 3_80_77 3_81_75 3_79_76 3_82_75 3_84_82 3_67_83 3_69_83 3_70_84 3_78_81 3_77_82 3_78_82 3_80_82 3_80_81 3_82_74 3_82_77 3_83_75 3_82_79 3_86_77 3_88_75 3_83_82
+Piknik Büfe	Güzel Bahçe Sok. 18/4, Şişli	2899446	4105310	3	9
+Mavi Bufe	Büyük Postane Cd. No:11, Fatih	2897360	4101485	3	9
+Baris Bufe	Bağdat Cad. 379/A, Kadıköy	2907470	4096376	3	9
+Volkan Bufe	Volkan Büfe 1984, Reşatbey mah. 62031 Sok, Onur Apt No:11/B, Seyhan	3532533	3699798	3	9
+Bahçe Büfe	İncirli Caddesi 79, Bakırköy	2887013	4099174	3	9
+Express Büfe	Muallim Naci Cd. No:16 D:B, Beşiktaş	2902641	4104845	1	9
+Çimen Büfeterya	Av.Süreyya Ağaoğlu Sk Köşe Apt N:8/A, Teşvikiye Şişli İstanbul	2899605	4105009	3	9
+Acarlar Büfe	Akyazı Cd 44/A, Ataşehir	2914275	4098170	3	9
+Buffalo Steakhouse & Bar	prenses hotel yani, Inönü bulvari, Side Bulvari no: 29, Manavgat	3138922	3678390	1	9
+Etiler Marmaris Büfe	Nisbetiye Cd 34/A, Beşiktaş	2901929	4107574	3	9
+Kristal Büfe Göztepe	Bağdat Caddesi 229, Kadıköy	2905938	4097190	3	9
+Kristal Büfe Pangaltı	Ergenekon Cd. No:19, Şişli	2898656	4105161	1	9
+Marmaris Büfe Bakırköy 1964	İncirli Cd. No:38 D:B, Bakırköy	2887239	4098600	3	9
+Bufsad	Yıldırım Caddesi 255/5, Nilüfer	2896570	4021253	24	9
+Aktas Bufe	Aşıklar Cd. No:1, Foça	2675457	3866890	2	9
+Çağdaş Büfe	1787/1. Sk. no:35d, Karşıyaka	2709928	3845795	33	4
+Yiğit BÜFE	Gebi Caddesi 136, İlkadım	3632603	4127835	33	9
+Bedesten Büfe	Muaffıklarhane Sk, Edirne	2655497	4167617	1	9
+Evren Büfe	1975. Sk A Blok 1, Muratpaşa	3071686	3687322	33	9
+Yolcu büfe	97. Sk, Fethiye	2911517	3662185	1	4
+Taraftar Büfesi	Metin Kasapoğlu Cd, Muratpaşa	3072653	3686619	1	9
+Çağlar Büfe	Eğri Boyun Cd. NO:6, Beykoz	2908875	4117386	3	9
+Aynali Bufe	Gediz Cd. No: 16/C, Bornova	2720973	3846163	33	9
+Marmaris Büfe	Büyükşehir Mahallesi Atatürk Bulvarı Parktera, Beylikdüzü	2863827	4100308	3	9
+Eren Büfe	1809. Sk. no: 16 A, Karşıyaka	2709656	3845859		4
+Eren Büfe	Pazaryolu Sk. No:2/B, Karatay	3251025	3785137	18	9
+Hisar Bufe	Gazi Mustafa Kemalpaşa Caddesi 13, Fatih	2895346	4100706	3	9
+Kardeşler Büfe	1382. Sk. 4c, Konak	2713735	3843232	3	4
+Kardeşler Büfe	Sanayi Cd, Süleymanpaşa	2748718	4096653	1	9
+Durak Büfe	Gayrettepe Mahallesi Yıldız Posta Cad. &, Süleymanbey Sk. 4/A, Beşiktaş	2900686	4106528	3	9
+Altay Büfe	Bayraklı Sevgi Yolu, Ord. Prof. Ekrem Akurgal Cd	2716647	3846460	33	9
+Birlik Bufe	2821. Sk. 1.SANAYİ SİTESİ 4 C, Konak	2717966	3842958	1	9
+Bufe Ugur	Tire Tostçular Sokağı	2773176	3809082	3	9
+Vitamin Büfe	Hürriyet Caddesi 1/2, Ödemiş	2797229	3822913		9
+Elif Büfe	Gökçeyazı Lisesi Karşısı, İvrindi	2762193	3962877	2	9
+Sarıoğlu Büfe	Koca Mustafapaşa Cd. No:204, Fatih	2893124	4100377	1	9
+Orta Büfe	Cumhuriyet Myd. No:9, Bandırma	2796911	4035386	2	9
+Ayvazlar Büfe	Nilufer Organized Industrial Zone, Dökümcüler Sitesi, Şeftali Cd.	2892645	4023857	1	9
+Yılmaz Bufe	Garanti Bankası, Dereboyu Caddesi 47, Sandıklı	3027296	3846492	17	9
+Barış Büfe	Bağdat Cad. No: 211, Kadıköy	2905689	4097325	1	9
+Kowboy Büfe	Armada Cıty Sıte Yon, Cumhuriyet Bulvarı 17, Çorlu	2783301	4114552	2	9
+Başaran Büfe	Atatürk Blv, Çorlu	2780449	4115559	3	9
+Korkmaz Bufe	Moda Cd. 120/8, Kadıköy	2902433	4098442	3	9
+İstanbul Büfe	Pelinli Sk. no 26 D:f, Bakırköy	2887295	4099710	33	9
+Morgül Büfe	Dantelacı Sk. No:45, Bakırköy	2887500	4097864	3	9
+Morgül Büfe	Ortabahçe Cd. No:21, Beşiktaş	2900430	4104272	1	9
+Çapa büfe	Turgut Özal Millet Cd, Fatih	2893090	4101690	3	9
+Petek Büfe	Büyük Hendek Caddesi 7A, Beyoğlu	2897392	4102591	1	9
+Kakşioğlu Büfe	Kakşioğlu Büfe, Sultan Hamamı Cd. no:6/ b, Fatih	2897162	4101505	3	9
+Emrah Bufe	Rıhtım Cd. No:4, Kadıköy	2902355	4099233	3	9
+Susam Bufe	Halil Paşa Sokak 20A, Beyoğlu	2897548	4102216	3	9
+Çin Büfe	Turnacıbaşı Cd. No:6, Beyoğlu	2897892	4103384	1	9
+Ozturkler Bufe	Sıraselviler Cd. 2/D, Beyoğlu	2898475	4103611	3	9
+Fatih Büfe	İznik Caddesi 56B, Yenişehir	2965679	4028063	33	9
+Burc Bufe	Baruthane Cd. No:68/A, Şişli	2898217	4105168	3	9
+Define Bufe	Ortabahçe Cd. No:27, Beşiktaş	2900408	4104301	1	9
+Kazım Büfe	Toros Caddesi 42B, Seyhan	3532721	3700158	1	9
+Oskar Büfe	Kore Şehitleri Cd. 52/A, Şişli	2901348	4107075	2	9
+Gurme Büfebu	Nisbetiye Caddesi 9B, Sarıyer	2904590	4108538	3	9
+Terzioglu Bufe	Baltalimanı Hisar Cd. No:62, Sarıyer	2905330	4109656	3	9
+Fayton Büfe	Eflakidede Sk. No:6, Karatay	3250651	3787103	2	9
+Aydin Buf	Güven Cd, Selçuklu	3251990	3793805	17	9
+Havuç Büfe	Pandora Sk Petek, Ramazanoğlu Cd. Apt No:37, Seyhan	3532331	3699883	2	9
+Osman Büfe	Kızılay Cd. No:62, Ceyhan	3581654	3702491		9
+Lale Bufe	Çınar Cd. No:68/A, Adalar	2913083	4087301	1	9
+Saray Bufe	Bağdat Cad. No:541A, Kadıköy	2909504	4095333	3	9
+Necatibey Büfe	Arsuz	3610607	3656048	17	4
+Çayelispor Büfe	Sinan Kutlu Blv. No:11, Çayeli	4072538	4109002	1	9
+Liman Büfe Enez	Liman Cd. No:1, Enez	2605503	4069537	33	9
+Emir Pamuk Büfe	1004. Sk. No:1, Selçuk	2737030	3794957	3	4
+Etiler Park Bufe	48, Adnan Kahveci Bulvarı, Röntgen Sokağı, Bahçelievler	2886306	4100203	1	9
+Tiryaki Döner ve Büfe	Tersane Cd. 66/A, Beyoğlu	2897130	4102335	3	9
+Neslihan Büfe Sirkeci	Büyük Postane Cd. No:7, Fatih	2897361	4101493	3	9
+Arda Büfe Kadıköy	Sakız Sk. No:5, Kadıköy	2902648	4098832	1	9
+Aydın Büfe Döner	Küçükköy Yolu Cd. No:2, Gaziosmanpaşa	2891335	4105899	1	9
+EtİLer BariŞ BÜFe	Nisbetiye Caddesi 86, Beşiktaş	2903222	4107964	3	9
+Gel de İçme Büfe	Karabük	3266254	4121608	1	4
+Can Büfe Balık Ekmek	Mithatpaşa Cd. No:111, Urla	2677186	3836326	1	9
+Güneş Büfe Kahvaltı Evi	İskele Mahallesi Atatürk Caddesi No:13AD, Datça	2768640	3672654	1	9
+Ekomini Market-Bulvar Büfe	Atatürk Bulvarı 114A, Mut	3344422	3663768	17	9
+Ayaküstü büfe vitamin bar	Atatürk Caddesi 14, Bodrum	2743293	3703486	2	9
+Yıldız Büfe Döner Kebap	Yıldız Büfe, Hacı Küçük Camii Sok, Fatih	2897059	4101403	3	9
+Çengelköy Patsocu Durak Büfe	Çengelköy Caddesi 16, Üsküdar	2905271	4105059	3	9
+Bermuda Büfe & Çay Bahçesi	Atatürk Blv, Kütahya	2998959	3942407	2	9
+İnegöl Tostçusu - Saray Büfe	Burhaniye Mh, Cami Sk. No:10 B, İnegöl	2950702	4008067	3	9
+Marmaris Büfe 1964 Kavacık	Orhan Veli Kanık Cd. No:88, Beykoz	2908950	4109455	3	9
+Erdal Abinin Yeri - Örnek Büfe	Uygarlık Sokak, Selçuklu	3250559	3792720	2	9
+Çemrek büfe köy Kahvaltı gözleme köy ürünleri	Milas Yatağan karayolu üzerinde	2792250	3730423	1	9
+Buffalo	Atatürk Caddesi 101, Menderes	2713247	3825587	3	9
+Büfeterya	Ferit Selim Paşa Cad, No: 52, Simav	2891756	3910246	2	9
+Bufette	3047. Sokak No:2, Esenyurt	2862251	4106541	1	9
+Büfex	Vali Zekai Gümüşdiş Bulvarı 9, Tokat	3655023	4033434	2	9
+Deniz Büfe	8f3f6499626eb94, Burhaniye	2693377	3950089	3	4
+Yıldız Büfe	366. Sk. No: 2/A, Bornova	2720106	3845237	3	4
+Yıldız Büfe	Fidan Sk. No:2 D:3, Bahçelievler	2882140	4102114	2	9
+Eymen Bufe	Tostçular Çarşısı, Atatürk Bulvarı 124, Ayvalık	2669192	3931805	1	9
+Asya Büfe	Yeni Çarşı Cd. No:3 D:C, Beyoğlu	2897822	4103218	1	9
+Buyruk Büfe	Mustafa Kemal Pasa Mahalesi, Keşan	2663746	4085310		9
+Yorulmaz Büfe	FATİH MAH. MUAMMER AKSOY CAD. BİNEVLER SOSYAL TESISLERI BLOK NO:9 İÇ, Edirne	2658932	4165862	3	9
+Çakır Büfe	Direk Çarşısı Sokak 1, Edirne	2655259	4167678	18	9
+Emirler Büfe	Yoğurtçular Sk. No:2, Edirne	2655333	4167608	3	9
+Emre Büfe	Vardar Cd. No:125, Osmangazi	2907572	4020148	1	9
+Atom Büfe	Postane Cd. No:11, Seyhan	3532660	3698536	2	9
+Şelale Büfe	Duden Park, Barınaklar Blv. 126/2, Muratpaşa	3078208	3685601	2	9
+örnekköy büfe	Örnekköy Cd. No:5/A, Muratpaşa	3080360	3685027	1	9
+Aksel Büfe	Silifke Cd, Erdemli	3422037	3653063	1	9
+Tadım Büfe	Galip Dede Cd. No:74, Beyoğlu	2897475	4102615	3	9
+Güven Büfe	1775. Sokak 139B, Karşıyaka	2710505	3845919	3	9
+Pınar Büfe	302. Sk. 27/A, Buca	2715993	3839112	3	4
+Tondo Büfe	10031. Sokak 11, Çiğli	2704502	3849407	3	9
+Marmaris Bufe	Üsküdar	2904580	4104453	3	4
+Marmaris Bufe	Yenişehir mahallesi Cumhuriyet Bulvarı Dumankaya Cadde sitesi No: 12, Pendik	2930524	4093125	1	9
+Altinay Büfe	Tahsin Başaran Cd. No:16, Selçuk	2737094	3794897	3	9
+Kartal Büfe	72, 5227. Sk, Bornova	2719029	3843256	1	4
+Dal Büfe	5109. Sk. No:2/A, Yunusemre	2740108	3862153	18	4
+Mert Büfe	Demirtaş Organize Sanayi Bölgesi, Osmangazi	2906770	4026871	2	9
+Ada Büfe	Ordu Cd. No:188, Nazilli	2830158	3790935	17	9
+Akasya Bufe	Ödemiş	2797345	3822916	33	4
+Siner Büfe	Öğretmenler Sk. No:3, Menteşe	2836212	3721101	17	9
+Yeşil Büfe	Özgür Cd. No:97, Seyhan	3528791	3700379	1	9
+Yılmaz Büfe	Nene Hatun Cd. No:8, Osmangazi	2899505	4024229	17	9
+Marmarmaris Bufe	Ethemefendi Caddesi 64A, Kadıköy	2907481	4097354	2	9
+Onur Büfe	Menderes Cd. No:50, Bağcılar	2883043	4102850	1	9
+Onur Büfe	Çarşı Cd. 33.A, Beşiktaş	2901647	4107636	3	9
+Nur Bufe	Çakmakçılar Ykş. No:92, Fatih	2897003	4101389	1	9
+Aydın Büfe	Hz. Süleyman Cd. No:10, Sur	4023766	3791480	3	9
+Dallas Bufe	Tiyatro Caddesi 3, Fatih	2896611	4100881	2	9
+Gumus Bufe	İmes Sanayi Sitesi 3.sosyal Tesisleri C Blok No: 5, Ümraniye	2915881	4099891	1	9
+Taksim Bufe	Abide-i Hürriyet Cd No:151/B, Şişli	2898732	4106147	3	9
+Avan Büfe	Ordu Cd. No:162 a, Bayrampaşa	2889965	4105345	3	9
+Kazım Büfe	Çırağan Cd. 4a, Beşiktaş	2900890	4104239	1	9
+Abbas Büfe	Mehmet Akif Ersoy Cd. No:10A, Üsküdar	2905255	4103901	2	9
+Oken Büfe	253. Cd, Isparta	3053248	3781915	3	4
+Sekerciler Büfe	Şekerciler büfe, 10550. Sk. 1/c, Karatay	3253216	3790775	17	9
+Kiliçarslan Büfe	Kılıçarslan Köyü İç Yolu, Sinanpaşa	3034325	3873214	1	9
+Kantur Büfe	Eminağa Caddesi 28, Seyhan	3532950	3697639	1	9
+Koza Büfe	1.nolu cocuk parki, Süleyman Demirel Blv, Çukurova	3527766	3705558		9
+Ulaş Büfe	Turgut Özal Blv. No:68, Çukurova	3530917	3704536	2	9
+Eylül Büfe	İller Bankası Kavşağı, Çukurova	3531303	3703271	3	9
+Marmaris Buffe	Mahallesi, Atatürk Cd. No:61 D:4, Kadıköy	2908937	4098119	3	9
+Demlik Büfe	İpekyolu Sk. No:14, Sultanbeyli	2926271	4096771	2	9
+Büfem Şeyhcui	Şeyhcui Mah İlteriş Sk. No:6/A Şehit Piyade Uzman Onbaşı Ferhat Erdin, Amasya	3579860	4065684	2	9
+Yalçın Büfe	Ankara Bartın Yolu, Amasra	3254074	4178502	18	9
+Medical Büfe	Tunalı Hilmi Bey Cd, Altınordu	3790591	4097886	2	9
+Öztekinler Durak Bufe	Şefik Vehbi Kaya Caddesi 4, Enez	2639506	4060726	17	9
+Buffalo Steak House	Adnan Menderes Cd. 12/d, Marmaris	2825258	3685532	20	9
+Yaren Çerez & Büfe	Patlangic, Fethiye	2914616	3663042	17	9
+Büyüksular METRO BÜFE	ESATPAŞA MAHALLESİ NİYAZİ KAPLANGI CADDESİ, Menemen	2707704	3860376	2	9
+Etiler Marmaris Büfe	Surmen Center, Atatürk Blv 51/3, Beylikdüzü	2864712	4100031	3	9
+Akkuzu Tekel Büfe	Yıldız Sk. No:6, Demirci	2865764	3903496	20	9
+Çarşı Büfe Bandırma	Şehit Süleyman Bey Caddesi 19, Bandırma	2797161	4035403	33	9
+Cagla Cafe Buffet	Soğanlı Botanik Parkı, Osmangazi	2903976	4021939	2	9
+İhe Menekşe Büfe	İstanbul Halk Ekmek Menekşe Büfe\nAtakent Mahallesi, 4. Cd. No:50, Küçükçekmece	2877081	4099809	33	9
+İhe Menekşe Büfe	İstanbul Halk Ekmek Menekşe Büfe\nAtakent Mahallesi, 4. Cd. No:50, Küçükçekmece	2877461	4104934	33	9
+Ali Baba Büfe	Turan Cd, Beyoğlu	2898234	4103790	1	9
+Turuncu Marmaris Büfe	1/B, Ulus, Sevil Sk, Beşiktaş	2902926	4107354	33	9
+Sahil Büfe Tarabya	Tarabya Bayırı Caddesi 1, Sarıyer	2905379	4113794	2	9
+Tarihi Bedesten Büfe	Akmescit Sokak 8/a, Afyonkarahisar	3053694	3875484	18	9
+Nur-ay Büfe	Kestel	2920795	4020260	2	4
+Şaşkınbakkal Marmaris Büfe	Konaklar mahallesi, n:5, Şht. Asteğmen Orhan Sancar Cd, Ortahisar	3977988	4099246	3	9
+Saray Kokoreç Büfe	Üsküdar-İçerenköy Yolu Cd. No:11/A, Ataşehir	2910419	4097366	3	9
+Öztürkler Büfe Kozyatağı	öztürkler büfe, Bayar caddesi, Şht. İlknur Keleş Sk. No:2, Kadıköy	2910118	4096989	1	9
+Marmaris Büfe Maltepe	Bağdat Cad. 345 B, Maltepe	2912850	4093164	3	9
+Kumcağız Önder Büfe	Akarsu Sokak 2, Kandıra	3022676	4116143	33	9
+Mola Cafe Büfe	Şehitler Cd. No:35, Rize	4057236	4103935	2	9
+Apollon Camping&Restaurant&Büfe	Duha Assos Restaurant, Kadırga Köyü Yolu 55/36, Ayvacık	2636968	3948990		9
+Mekan22 Büfe-Tekel&Fastfood	Alparslan Türkeş Caddesi 14, Edirne	2655342	4167380	1	9
+Muğla Fethiye Hello Büfe	Çarşı, Fethiye	2911641	3662706	2	9
+Texas Buffalo Burger Kırcami	Avni Tolunay Caddesi 62B, Muratpaşa	3073106	3687296	3	9
+Etiler Marmaris Büfe Yeşilköy	Seyit Ali Sokak 55A, Bakırköy	2882277	4095917	3	9
+Hamit Büfe ve Çay Evi	Kumbağ Sahil, Süleymanpaşa	2745989	4087042	2	9
+Savas Bufe Fast Food	Adil Acat Sk. No:2/8, Süleymanpaşa	2748667	4096959	17	9
+Şener Büfe Tavuk Döner	Esenler Cd. 83/A, Bayrampaşa	2890268	4103429	3	9
+Güneş Büfe tekel bayi	Topkapı Meydanı No:48/A, Fatih	2892724	4102143	33	9
+Kahramanmaraş Etiler Marmaris Büfe	Adnan Menderes Bulvarı 86A, Onikişubat	3689916	3758622	3	9
+Akdeniz Universitesi Adrasan Sahil Bufesi	Adrasan Sahili, Kumluca	3046537	3630433	3	9
+Kepsutlu Kardeşler Fast Food Büfe	Cumhuriyet Cd. No:65, Karesi	2791592	3966344	3	9
+Emre Büfe Aile Yüzme Havuzu	Develi Sokak No: 15, Pamukkale	2909966	3792832	24	9
+Şener Açık Büfe Kahvaltı Salonu	260. Sokak 3B, Karaman	3321946	3718407	1	9
+Ürgüp Yeni Sanayi Akın Büfe De	Necdet Güner Caddesi 17, Ürgüp	3491689	3862832	17	9
+Tatdoy Sınırsız Açık Büfe Kahvaltı Salonu	1001. Sk. NO:20, Isparta	3055512	3776657	1	4
+Buffet	Fikri Erten Cd. Özdilekpark D:225, Kepez	3067790	3691089	1	9
+Uğrak Büfe	İstiklal Cd. No:41, Aliağa	2697158	3880027	1	9
+Dede Bufe	5. İnönü Cad. No:22 D:24, Küçükçekmece	2880751	4105454	3	9
+Deniz Büfe	Öztürk Sk, Kuşadası	2726260	3785712	3	9
+Sercan Büfe®	Atatürk Cd. no: 76/A, Çiftlikköy	2932450	4066085	3	9
+Asya Büfe	4. Cadde 17, Çanakkale	2640261	4010902	18	9
+Park Büfe	Şenlikköy Yolu, Bakırköy	2878934	4097264	3	9
+Park Bufe	İsmet Paşa Cd. No:10 D:B, Pendik	2923274	4087841	1	9
+Park Büfe	Eshab-ı Kehf Blv. no:7.1A, Afşin	3691399	3824361	17	9
+Şahin Büfe	29 Ekim Cd. 59/A, Tuzla	2932802	4086825	1	9
+Stop Büfe	İnönü Cd. No:570 D:B, Konak	2708213	3839365	1	9
+Söylemez Büfe	Anadolu Cd. No:820 D:B, Çiğli	2706328	3849336	1	9
+Turuncu Büfe	Yeni PTT arkası b-26 İzmir, Tire	2773195	3809051	33	9
+MAFIS BÜFE	İnönü Cd. No:180, Konak	2712071	3840582	2	9
+Ozan Bufe	Dumlupınar Cd. No:39, Bayraklı	2719646	3845716	2	9
+İnci Büfe	"Hürriyet Cad, Okul Sok, No: 1 / A", Menteşe	2835945	3721012	1	9
+Orfe Büfe	Erler Cd. 1 A, Şehzadeler	2742868	3861294	1	9
+Sanayi Büfe	sultanhisar sanayi sitesi	2815811	3788760	1	9
+Matrak Büfe	Coşkun Kale Sk. No: 68/A, Karabağlar	2712824	3838915	1	9
+Öcal Büfe	629. Sokak 27C, Buca	2713957	3837868	1	9
+Canli Büfe	Ferah Yolu Sk. No:12, Üsküdar	2907238	4103500	2	9
+Cengiz Bufe	Turgut Özal Blv, Çukurova	3529566	3704803	1	9
+Çam Büfe	Bursa Harmancık-Balıkesir Dursunbey Yol 16 Km	2896708	3961119	2	9
+Doğal Büfe	A Blok Dr. Ekrem Beyazit Apt, Ethem Ekin Sk. 20/C, Seyhan	3532423	3700114		9
+Aşçı Büfe	Şamlı Sk. 33/B, Avcılar	2872026	4098122	3	9
+Zeynep Bufe	Barbaros Blv. No:151 D:1, Beşiktaş	2901073	4106021	3	9
+Güçlü Büfe	Org. Abdurrahman Nafiz Gürman Cd. No:81, Fatih	2893686	4100218	2	9
+Sedef Büfe	Divanyolu Cd. No:21, Fatih	2897378	4100815	1	9
+Minik Büfe	Beyoğlu	2897213	4102736	3	3
+Durum Bufe	Hasırcılar Cd. No:38 D:E, Fatih	2896908	4101724	1	9
+Onder Bufe	Akçam Cd No:17 D:J, Kağıthane	2901008	4108685	3	9
+Kazım Bufe	Seyhan Adana	3525519	3699735	1	9
+Kenan Büfe	Cumhuriyet Mah, Atakum	3626222	4134014		9
+Ferah Büfe	Borsa Cad, Sarıyer	2903977	4111112	2	9
+Büfecim Cafe	Ferit Paşa mahallesi telgrafçı Hamdi bey caddesi otoparçacılar no3, Selçuklu	3249721	3788676	2	9
+aksay_bufe	1995. Sokak 32, Karaman	3328498	3717401	17	9
+Yelkenci Büfe	Çankaya	3283461	3982475	1	3
+Meltem büfe	Ayyıldız Cd. 27 A, Adalar	2909989	4087772	3	9
+Doyum Bufe	Atatürk Cd. 27 B, Maltepe	2913031	4092356	1	9
+Kaçkar Büfe	Şile	2939935	4120960		3
+akdağlılar büfe	Ortaokul Cd. No 28, Suluova	3565057	4082349	17	9
+Kepenç Büfe	Cıhanpol Tıp Ozel Sa, Hastane Caddesi 23, Kızıltepe	4061425	3721429	1	9
+Reyhan Büfe	Kutluhan Pasajı, Kazım Karabekir Cd. No:103, Rize	4051857	4102447	1	9
+Velioglu Büfe	Menderes Blv. no:192/a, Rize	4052054	4102577	3	9
+Didim Büfe	Şht. Ömer Halisdemir Cd, Rize	4052331	4102484	3	9
+Şahin Tekel Büfe	Çanakkale Merkez Çanakkale Türkiye, Hacı Karagöz Sk. No.10	2639752	4009485	18	9
+Buffalo Bar Icmeler	329 sokak No:12/B, Marmaris	2823281	3680046		9
+Buffalo Bar Icmeler	buffalo bar İÇMELER MARMARİS, Tuzla	2929711	4084882		9
+Texas Buffalo Burger	Adarlar Sitesi, B Blok 1/3, Isparta	3054644	3778552	3	9
+Etiler Marmaris Bufe	Kelebek Sokak 2, Başakşehir	2868571	4106284	3	9
+Hobi Paket Bufe	Altıparmak Cd. Saner Apartmanı A Blok, Osmangazi	2905248	4019001	3	9
+Bahçeli Köşk Büfe	75. Yıl Blv. No:1, Nilüfer	2895222	4022099	1	9
+Marmaris Büfe 53	Bağdat Cad. No:211 D:3, Kadıköy	2905672	4097336	1	9
+Bahçe Büfe Beylikdüzü	Beylikdüzü Cd. 5/2 No:113	2864757	4101188	3	9
+Beykent Marmaris Büfe	Avrupa Caddesi 61, Büyükçekmece	2861908	4100250	3	9
+Bahce bufe / cafe	çukurambar Mahallesi ogretmenler caddesi çansera parkı (Çankaya	2900755	4104196	2	9
+Meshur Zeki Büfe	Seyhan	3532489	3698206	1	3
+Atom Büfe Barajyolu	Şht. Yüzbaşı Bülent Angın Bulvarı 93C, Seyhan	3531464	3702397	3	9
+Meskenim Cafe ve Büfe	Prof. Tezok Cd. No:58, Yıldırım	2911129	4018006	2	9
+Onur Büfe Shop	Numan Kahya Sokak 5b, İzmit	2991348	4076505	33	9
+Aydin Tekel BÜFe	EKİNCİ MAHALLESİ ATATÜRK CADDESİ, Antakya	3613540	3624578	17	9
+Gül Büfe ve Kahvaltı	Ebilli Sokak 13, Elbistan	3718976	3820126	1	9
+Oko and Cego Büfe Cafe	Büyükşehir Belediye Büfesi, 100 Yıl Blv No:64 D:1, Muratpaşa	3068498	3688937	2	9
+zincirli kuyu tekel büfe	Erdemli	3422750	3653244	1	3
+Çakır Caddesi Portakal Büfe	Alanya	3210432	3647854	2	3
+Koç Büfe & Ödemiş Köfte	Mithatpaşa Cd. No:65/A, Güzelbahçe	2691777	3838267	1	9
+Ramiz Baba Cafe and Buffet	177/7. Sk. No:2/A, Karabağlar	2710540	3839743	2	3
+Kardeş Büfe and Cafe Beach	Sahil siteleri karaova mahallesi morel sitesi sahili, Kuşadası	2726931	3780278	3	9
+Altay Büfe Tekel & Çerez	Asklepion Caddesi 2, Bergama	2716745	3910990	18	9
+Emekli BÜFE TEKEL BAYİİ	hayıtlı mah.inönü cad.balavca dereüstü no 2.a, Milas	2778348	3731241		9
+İstasyon Büfe ve Çay Bahçesi	Nazilli	2832707	3791431	2	3
+Marmaris Büfe 1964 Maslak	Maslak Mahallesi Taş Yoncası Sokak No : 1 / B7, Sarıyer	2900921	4111874	3	9
+Marmaris Büfe 1964 Ataşehir	Kayışdağı Caddesi No 31/B, Küçükbakkalköy	2910671	4097927	3	9
+Antalya Gazete Bayi ve Bufeciler Odasi	Fabrikalar Mahallesi 3006 Sokak No: 18 Kat: 2 D: 6, Kepez	3067754	3690777		9
+Yasin Buffe ve Aile Cay Bahcesi	Çanakkale Asfaltı Cd, Menemen	2707717	3859786	2	9
+Marmaris Bufe Rıhtım Kadıkoy Istanbul	Rıhtım Caddesi 8, Kadıköy	2902473	4099242	3	9
+Bolu Tadım Çay Evi ve Büfe	Sigorta Sokak 27, Bolu	3160878	4074211	3	9
+Gür Büfe ve Emlak Otomotiv Taşımacılık Ticaret	Meydan Polis Karakolu, Çaybaşı Mah. Ali Çetinkaya Cad, Karşısı, Muratpaşa	3072613	3688697		9
+Buffet	İstanbul Cd. No:1, Bakırköy	2887468	4097850	3	9
+Buftuning	5201. sokak no:7/c, Adapazarı	3042469	4079180	33	9
+2012 Bufe	Necati Cumalı Cd. No: 16/B, Urla	2676553	3832415	3	9
+Asya Büfe	Türkiye Topalak Mahallesi, Çukurova	3528455	3709770	17	9
+Montana Büfe	Huzurevi Cd. No:6, Edirne	2657259	4166930	2	9
+Köşem Büfe	Atatürk Blv, Fethiye	2894147	3675641	1	9
+köşem büfe	Mahallesi, Arpalık 2. Sk. No:13, Çorlu	2779530	4115781	33	9
+Köşem Büfe	Bayrampasa hal	2888766	4105156	2	9
+Köşem Büfe	Yakakent Cd. No:2 a, Kartal	2922462	4091917	3	9
+Beykoz Büfe	Cukurbağlılar Cd No:4, Kaş	2964069	3620082	3	9
+Gencay Büfe	Mehmet Akif Ersoy Caddesi 2, Elmalı	2991788	3673865	33	9
+Yağmur Büfe	Alaşehir	2861545	3837986		3
+Hilton Büfe	Pirireis Mah, Yenişehir	3461374	3678397	33	9
+Hisar Büfe	Selahattin Pınar Cd. 31/B, Şişli	2899568	4106691	3	9
+Kardeşler büfe	Kocatepe Cd. 37/a, Bayrampaşa	2889775	4105156	3	9
+Kardeşler BÜFE	10683. Sk. No:9, Karatay	3253396	3792615	1	3
+Gençtürk Büfe	Rafetpaşa Mah, Burak Reis Caddesi, 5241. Sk. No: 2, Bornova	2719534	3843877	3	9
+Sarmasık Bufe	Cumhuriyet Meydanı, Tire	2773201	3809020	3	9
+Büşram Büfe	Yeni, Ptt Arkası Sk. B-56, Tire	2773192	3809056	1	9
+MoJo Büfe	Belediye Caddesi 47, Şehzadeler	2743202	3861524	3	9
+Basmane Büfe	Anafartalar Cd. No:686, Konak	2714055	3842030	1	9
+Özışık Büfe	Karesi	2761567	3966819	17	3
+Güzel Büfe	Cumhuriyet Caddesi 3, Gönen	2765225	4010404	1	9
+Ayyıldız büfe	Çiftçiibrahim Sokak 85, Kula	2858160	3850928	1	9
+Poyraz Bufe	Demirciler Caddesi 91A, Karesi	2789027	3965337	33	9
+Belvü BÜFE	Hotel panderma karşısı, Bandırma	2796602	4035086	2	9
+Erman Büfe	Şehit Fedai Çakır meydanı, Mustafakemalpaşa	2823034	4006200	3	9
+Deşarj Büfe	Alaaddinbey mahallesi 626.sokak, Nolu Bğmz Tepkar iş merkezi No:1 No, Nilüfer	2892506	4021013	2	9
+Kadir Büfe	Fuat Kuşçuoğlu Cd. 239 C, Osmangazi	2901633	4025068	17	9
+Barış Büfe	202. Cd, Silivri	2838035	4105464	2	3
+Şato Büfe	Başkent Sk. No:55, Nilüfer	2898682	4020342	1	9
+Can Büfe	60/B, Demirtaş Osb Sanayi Cad Tiberina Otomotiv Yanı, Osmangazi	2908035	4026789	1	9
+Semt büfe	Ankara Cd. 39/b, Adapazarı	3040371	4077898	1	9
+Çimen Büfe	Kılıç Sokak 15, Küçükçekmece	2879885	4102919	3	9
+Dönercim Büfe	Maslak Cd. 27 A, Bağcılar	2883645	4105434	1	9
+Elit Büfe	177. Sk. No:54, İnegöl	2946431	4011716	2	3
+Harika Büfe	Harika Büfe, Harem Sahil Yolu Caddesi 34/3, Üsküdar	2901115	4101088	3	9
+Enerji Büfe	Medine Cd. No:64, Isparta	3053569	3778633	1	9
+Aşıroğlu Büfe	Şht. M. Remzi Yersel No:20, Selçuklu	3251849	3795837	17	9
+Köşe'deki Büfe	Kadınana Cd. no:111 D:G, Afyonkarahisar	3055231	3875574	17	9
+Süreyya Büfe	27. Sokak, İsmet Paşa Cd. No 3, Karaman	3321555	3718295	33	9
+Eylül büfe	Polat Peynircilik, 79079. Sokak 1/1, Çukurova	3530691	3704043	33	9
+Saroglu Bufe	Karslı Ahmet Cd. No:10, Ataşehir	2911192	4097110	3	9
+Büfe Bahçeli	Bahçelievler Mahallesi Muzaffer Işın Caddesi Doktor Kutucuoğlu, Bolu	3159850	4073201	3	9
+Tekneci Büfe	Yeni Mahhalle İnönü Bul No:81/1, Atakum	3624613	4134228	33	9
+Kilim Büfe	Kıbrıs Caddesi 26G, Şehitkamil	3737258	3706932	3	9
+Türkü Büfe	Çarşı Sk, Kelkit	3943625	4012810	20	9
+Ayşekadın Meriç Büfe	Edirne	2656334	4167213	1	3
+Buffalo Burger Güzeloba	Rauf Denktaş Cd No:20, Muratpaşa	3079337	3686179	3	9
+Texas Buffalo Burger	Aşağı, Güllük Cd. No:39, Manavgat	3144573	3678016	3	9
+Kuşadası Kimyon Büfe	Kuşadası	2726108	3786290	2	3
+Damarli Kardeşler Büfe	Malkara	2690427	4089175	1	3
+Etiler Marmaris Bufe	Neyzen Tevfik Caddesi 104, Bodrum	2742491	3703634	3	9
+Sanayi DORUK BÜFE	722. Sokak 3, Salihli	2813380	3848923	33	9
+Bandırma Kale Bufe	Kaşif Acar Cd. No:45, Bandırma	2797257	4035391	33	9
+meydan bahçe büfe	Bağcılar Cd. no102/3, Güngören	2886332	4101415	3	9
+Ali Baba Büfe	Şehit Hasan Uzun Sokak 11, Bağcılar	2882619	4102178	3	9
+Bodrum Life Büfe	Litros Yolu Sk No:27, Zeytinburnu	2890870	4102786	1	9
+Berrak Büfe Karagümrük	Fatih	2893916	4102565	33	3
+Sarıoğlu Büfe Patso	Fahrettin Kerim Gökay Cd No:90, Kadıköy	2904939	4098538	3	9
+Spana Organik Büfe	Bahtlı Sk. no:60/B, Kadıköy	2905646	4098965	1	9
+Mk Kristal Büfe	Bağdat Caddesi 406, Maltepe	2913635	4092090	2	9
+Yildiz Market ve Bufe	deniz kartalı küme evleri no 7, Sinop	3519370	4201803	17	9
+Buffalo Burger and Steakhouse	keleşoğlu ak center, Vali Recep Yazıcıoğlu Cd no:24/a B Blok, Yomra	3983586	4096527	3	9
+Çınar Büfe Kokoreç Burger	Birlik Cd. 62/B, Bağcılar	2885223	4103949	1	9
+Marmaris Büfe Batı Ataşehir	Bulvar 216 Avm, Gelincik Sokak 4, Ataşehir	2911025	4099464	3	9
+Mercan Büfe ve Çay Bahçesi	İzmit	2995584	4079999	2	3
+Buffa Ice Cream Bafra	Atatürk Blv. no:74, Bafra	3590589	4156364	33	9
+2 Lokma Fast Food Buf	Buldan	2884112	3804406	3	3
+Cide Güven Turizm Yıldız Büfe	Kalaycı Köyü, Amasra	3254105	4178496	2	9
+Dörtyol Büfe	Ruhi Yalçın Cd. No:74, Bayramiç	2661946	3981089	18	9
+Uğur Büfe	Küçük San. Sit. Çarşı Gurubu, Silivri	2821100	4108228	33	9
+Titiz Büfe	Titiz Büfe, Hayrettinpaşa Mahallesi Barbaros Caddesi 11. Sokak 18 / 7, Ayvalık	2669122	3931616	18	9
+Yiğit Büfe	Yalkır Sk. 11A, Karesi	2788797	3964919	17	9
+242 BÜFE	Pazarcı mah.Deniz yolu üzeri no:80/1, Gazipaşa	3230507	3626713	33	9
+Cep Büfe	Adnan Menderes Blv, Yenişehir	3460313	3678073	33	9
+Bufalo Optik	Sahil Cad No:45 D, Manavgat	3134015	3681210	33	9
+Meydan Büfe	Çayır Cd. No:4 D:B, Sarıyer	2905422	4111433	2	9
+Tadım Büfe	No:, Bayırözü Sk. No:19, Selçuklu	3250494	3789722	1	9
+Pınar Büfe	Ortaokul Cd, Bandırma	2796991	4035593	2	9
+Marmaris Büfe	Bahçelievler	2884409	4099218	3	3
+Burcu Büfe	İstasyon Cd. No:2, Tire	2773191	3809003	1	9
+Görkem Büfe	2822. Sk. No:66, Konak	2717594	3843147	20	3
+Gökhan Büfe	Hasanbey Sk. No:11, Biga	2724284	4022608	2	9
+Doydoy büfe	Enstitü Cd. No:15 D:9, Ödemiş	2797560	3822890	1	9
+Büfe 55	100.Yil Mah Pazar Yeri Karşısı, Gönen	2766585	4010243	2	9
+Atazade Büfe	Atatürk Caddesi 42, Buldan	2882864	3804605	2	9
+Skandal büfe	Atatürk Bulvarı 81, Tavas	2906925	3756731	33	9
+Sünger Büfe	Firuze Çiçeği Sk BİZİMEVLER T2 ÇARŞI NO: 35, Avcılar	2871272	4106213	3	9
+Kowboy büfe	Cumhuriyet Meydanı No:7, Çorlu	2780109	4116147	17	9
+Komşu Büfe	Kereviz Sk. No:4/D, Lüleburgaz	2735300	4140607	3	9
+Egem Büfe	1. Sk. No:17, Çorlu	2784352	4114744	17	3
+Zümrüt Büfe	Sabuncuhanı Sok. No:12, Fatih	2897020	4101616	1	9
+Kosk Bufe	Halkçı Sk. Minik Pasaj No:11 D:1, Bakırköy	2887313	4097862	1	9
+Kampüs Büfe	Karaman	3325519	3718080	2	3
+Lalelim Büfe	Fethi Bey Caddesi, Laleli No:5, Fatih	2895724	4100985	1	9
+Ünlüoğlu Büfe	Yeni Cami Meydanı, Fatih	2897122	4101721	3	9
+ŞEN BÜFE	Kayalık Caddesi 72, Pamukkale	2909094	3777749	1	9
+Büfe Kuzgun	Üryanizade Sokak 1, Üsküdar	2903032	4103667	3	9
+Karakoç Büfe	308. Sk. No:2, Esenler	2888103	4104113	1	3
+Büfe Energy	İstanbul, Şişli	2900143	4106567	1	9
+Avcu Büfe	10581. Sk. No:1/A, Karatay	3253304	3791303	1	3
+Bozkurt Bufe	mahallesi, Mehmet bey, Kenzi Cd. no41, Karaman	3321753	3717433	33	9
+Buffo Bistro	Şemsettin Günaltay Cd, Kadıköy	2909485	4095979		9
+Cevher büfe	Kemalettin Sami Paşa Cd. No:76, Sapanca	3028368	4069075	1	9
+Büfe derman	Zübeyde Hanım Sokak 2, Düzce	3116198	4084011	33	9
+Ay Büfe	Zerek Petrol Karşısı Limontepe Yolu Üzeri Yeni Çamlık İZMİR, Osmaniye	3622577	3704373		9
+Bodur Büfe	Yeni, Terme	3697180	4120037	18	9
+Üçgen Büfe	Haliliye	3879305	3716552	3	3
+Sahil Tekel Bufe	Duha Assos Restaurant, Kadırga Köyü Yolu 55/36, Ayvacık	2637213	3949383	33	9
+Erol Taş Büfe	Sağtur Yol Kamacı Cad, Didim	2723409	3739711	33	9
+Alaybey Büfe ve çaycısı	1671. Sk. No:65/C, Karşıyaka	2712103	3846020	1	3
+Durock Büfe DİKİLİ	Atatürk Cd, Dikili	2689169	3907651	3	9
+Neriman Ak Büfe	Cumhuriyet Blv, Konak	2714355	3844137	1	9
+Denizci Pina Büfe	İzmir Cd. 10 B, Şehzadeler	2742873	3861283	3	9
+Uyguç Büfe and Restoran	6. Sk. No:20, Çine	2804648	3762682	3	3
+Nokta Tekel Bufe	Orhaniye Cd. No:20, Salihli	2813937	3848716	17	9
+Buldan Babacan Bufe	Turan Mah Hastane Karsisi, Buldan	2882521	3804399	2	9
+Son Durak Bufe	Kumyaka Cd. No:17, Mudanya	2887208	4038231	2	9
+Tatlisu ACAR BUFE	tatlisu köyü omerdere mevkii	2790788	4040146	33	9
+59 Sema Büfe	Çiçek Sk. No:5/A, Süleymanpaşa	2751502	4097750	3	9
+The Balkon Bufe Cafe	Gümüşpala Cd 31A, Avcılar	2874048	4097969	1	9
+Umut Büfe Tekel	Yeni Sanayi 3 Sok Cad Blok No:2/6, Lüleburgaz	2737871	4139806	18	9
+Bulvar Büfe ve Fastfood	Bulvar Market, Murat Hüdavendigar Cd. no:150 D:1A, Lüleburgaz	2736397	4140250	1	9
+Balıklı Bahçe Büfe	Balıklı Kazlıçeşme Yolu Sokak 19, Zeytinburnu	2891509	4099561	2	9
+Melek Bufe ve Cafe	Sıraselviler Caddesi, Taksim No:28, Beyoğlu	2898432	4103382	3	9
+Kaptan 2 Büfe	Yunus Emre Caddesi 15, Kağıthane	2900176	4109304	33	9
+Bi Mola Bufe	Pazar Yeri̇ Karşisi, Yalvaç	3117937	3829274	2	9
+Bufi Chocolate & Coffee	1. Cadde 21A, Odunpazarı	3062026	3974189	2	9
+Panzehir Atom Büfe	Dörtler Mahallesi Kenan Evren Bulvarı Yıldırım Apt.&nbsp, D:26, Çukurova	3530726	3703569	1	9
+Çatı Açık Büfe	Çankaya	3272908	3985747	2	3
+Çatı Açık Büfe	Çankaya	3279950	3988929	2	3
+BUF Gayrimenkul İnşaat	Yıldırım Beyazıt Mh. Hulusi Akar Bulvarı, Ardahan Sk. No:13 D:B, Melikgazi	3554438	3871939		9
+YeŞİL SİYah BÜFe	Çark Caddesi, Adapazarı	3039927	4077825	2	9
+YeŞİL SİYah BÜFe	Çark Caddesi, Adapazarı	3039461	4077731	2	9
+Total Petrol Büfe	Osmaniye Oto Sanayii Karşısı	3622358	3706268	1	9
+Corner Büfe & Fast Food	Siteler Mah, Konyaaltı	3063106	3689945		9
+Cengiz Tekel Büfe & Market	Yenişehir	3454222	3676884		3
+Mod Büfe Artizan Mutfak	1382. Sk. No:34 1/E Kültür Mahallesi, Konak	2714175	3843100	33	9
+Aliço Büfe Kahvaltı&fastfood	Mimarsinan merkez mah içel caddesi, Marmara Cd. No:11, Büyükçekmece	2855967	4101851	1	9
+Ataköy Şentürk Semt Büfe	Hanımeli Çiçeği Sokak 1, Bakırköy	2884051	4098573	33	9

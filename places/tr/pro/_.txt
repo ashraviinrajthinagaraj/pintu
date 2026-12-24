@@ -1,0 +1,401 @@
+#3_53_80 3_61_79 3_52_76 3_53_77 3_53_76 3_52_80 3_57_82 3_53_79 3_53_78 3_52_79 3_65_73 3_53_81 3_53_83 3_74_74 3_64_75 3_56_73 3_57_80 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_58_82 3_58_72 3_60_72 3_54_76 3_62_73 3_57_81 3_54_74 3_58_81 3_69_73 3_65_79 3_76_76 3_71_77 3_63_73 3_64_73 3_85_79 3_72_74 3_67_78 3_66_73 3_65_72 3_66_72 3_67_72 3_68_72 3_68_73 3_70_74 3_64_72 3_54_75 3_54_73 3_71_73 3_54_77 3_55_79 3_80_81 3_54_79 3_54_81 3_54_80 3_69_81 3_54_78 3_78_73 3_55_74 3_55_75 3_61_77 3_72_72 3_55_76 3_55_77 3_56_75 3_59_80 3_56_74 3_57_76 3_56_76 3_55_78 3_55_80 3_57_77 3_57_78 3_58_77 3_57_75 3_58_76 3_56_80 3_55_81 3_56_79 3_57_79 3_58_80 3_57_74 3_58_75 3_59_78 3_76_81 3_55_82 3_56_82 3_82_79 3_54_82 3_77_81 3_67_81 3_54_83 3_68_78 3_59_81 3_60_81 3_68_80 3_80_75 3_61_74 3_58_74 3_73_78 3_59_74 3_59_75 3_75_82 3_60_75 3_65_75 3_60_74 3_61_75 3_62_75 3_63_75 3_62_74 3_63_74 3_64_74 3_79_74 3_60_76 3_60_77 3_58_78 3_59_77 3_59_76 3_58_79 3_62_77 3_60_79 3_62_79 3_63_78 3_63_77 3_59_79 3_62_76 3_60_78 3_63_76 3_64_79 3_62_82 3_65_78 3_64_77 3_64_76 3_65_76 3_66_74 3_65_74 3_67_74 3_68_75 3_68_74 3_70_73 3_66_75 3_67_75 3_65_77 3_66_76 3_67_76 3_68_76 3_69_75 3_69_76 3_69_77 3_70_77 3_70_76 3_71_76 3_71_74 3_66_77 3_67_77 3_69_79 3_70_79 3_71_79 3_67_79 3_66_79 3_84_77 3_65_80 3_63_81 3_61_80 3_59_82 3_61_81 3_62_81 3_62_80 3_64_80 3_63_80 3_64_81 3_66_80 3_67_80 3_69_80 3_71_81 3_78_81 3_61_82 3_63_82 3_65_82 3_65_81 3_66_82 3_68_82 3_70_80 3_71_72 3_70_81 3_67_82 3_72_73 3_73_72 3_74_73 3_71_78 3_72_82 3_72_80 3_72_77 3_72_81 3_73_80 3_72_76 3_72_75 3_73_73 3_73_75 3_73_74 3_75_74 3_73_76 3_73_82 3_73_81 3_74_82 3_74_81 3_74_79 3_73_79 3_74_76 3_64_83 3_67_83 3_75_73 3_64_82 3_76_73 3_77_74 3_74_75 3_75_77 3_76_78 3_76_75 3_75_76 3_75_75 3_77_77 3_77_75 3_78_76 3_78_77 3_80_74 3_78_75 3_81_74 3_77_78 3_78_78 3_79_78 3_79_79 3_81_75 3_82_75 3_75_79 3_75_81 3_75_80 3_68_83 3_66_83 3_65_83 3_69_83 3_70_83 3_70_84 3_71_83 3_80_76 3_81_76 3_81_77 3_80_77 3_81_79 3_82_76 3_77_79 3_77_80 3_78_80 3_78_79 3_77_82 3_78_82 3_79_82 3_79_81 3_80_80 3_80_79 3_81_80 3_81_82 3_82_82 3_82_74 3_83_75 3_83_76 3_83_77 3_85_82 3_82_77 3_83_78 3_84_76 3_84_75 3_83_80 3_84_80 3_85_78 3_85_77 3_86_77 3_86_78 3_86_79 3_88_79 3_86_75 3_85_75 3_85_74 3_86_76 3_86_81 3_85_81 3_87_77 3_88_77 3_88_76 3_88_75 3_87_74 3_84_82 3_83_81 3_86_82
+Profit	No:, Gazi Osman Paşa Cd. No:130, Buca	2717623	3839578	24	9
+Pronto	Bey Sk. No:21, Nilüfer	2893328	4027048	2	9
+Prodivers Ayvalık	Atatürk Blv. No:114 D:116, Ayvalık	2669110	3931625		9
+Promax Gayrimenkul	Kemal Seyfettin Elgin Blv. No: 32/9, Marmaris	2825960	3684850		9
+Prof.Dr.Barış MÜLAYİM	Güzeloba Mahallesi, Çağlayangil Caddesi, A9 Center İşmerkezi No:7, Muratpaşa	3078289	3686129		9
+Promil Bar	Cumhuriyet Blv No:192 D:b, Konak	2714083	3843513		9
+Propratik Çerçiler	Atatürk Blv.No:18, 48500 Yatağan	2816444	3732763	27	9
+Beylerbeyi Profiterol	Beylerbeyi Kavşağı No:4, Üsküdar	2904407	4104393	2	9
+Proptik Nimet	ALADDİN BULVARI ZAFER APT.NO:9/1 ZAFER TRAMVAY DURAĞI KARŞISI, Konya	3249005	3787208	33	9
+Profiterol Atölyesi	NO:13Z2 PROFITEROL ATÖLYESI, İNÖNÜ MAH, Atatürk Blv, Gebze	2943457	4084232	2	9
+Pronovias SUADİYE	Bağdat Cad. No:438 / A, Kadıköy	2908358	4095876	33	9
+Provence Mansion Alacati	1047. Sk. No:9, Çeşme	2637569	3828609	4	4
+Pro Dj Antalya	405 Sokak Mehmet Ali Gönen İş Merkezi Kat:1 No:19, Muratpaşa	3070607	3688857		9
+Aktif Protez Ortez	Köprülüzade Sk. No: 93/A, Fatih	2893343	4101219		9
+Üçgen Promosyon Ürünleri	Sebze Bahçeleri Caddesi 99, Altındağ	3284444	3994688	33	9
+Dörtyol Proje ve Danışmanlık	İzmir-1 Cd. Moda İş Hanı A Blok Kat: 3 No: 12 / 135, Çankaya	3285290	3992351		9
+PROD Coffee Roastery	49. Sk. No:14, Çankaya	3282448	3992809	2	4
+Pro Studio Pendik	Starbucks üst katı, Erol Kaya Cd no:197/20, Pendik	2923855	4087733		9
+Propratik Baki Otomotiv	Anadolu Bulvarı (Samsun-Ankara Karayolu 14.km) Toybelen Mah. No:216, İlkadım	3624427	4129292	27	9
+Akköprülü Utts pro	İpekyolu	4336139	3848180	33	4
+Prof. Dr. Taylan Öztürk	Cumhuriyet Meydanı Cumhuriyet Apt No: 12 Kat: 8, Konak	2713462	3842952		9
+Prof. Dr. Ufuk Bilkay	Cumhuriyet Bulvarı No: 135 Adil Bey Apt. Kat 6 Daire: 11, Konak	2713589	3843051		9
+Prof. Dr. Aylin Karalezli	Zübeyde Hanım Caddesi 18A, Menteşe	2836050	3721085		9
+Professor Dr. Murat Sarı	Bağdat Cad. No:146 Kat:2 Daire:6, Kadıköy	2904764	4097717	6	9
+Prof. Dr. Mert Dumantepe	Bağdat Cad. No:250, Kadıköy	2906089	4097076	6	9
+Prof. Dr. Yakup YILDIRIM	Bağdat Cad. No: 351/8, Kadıköy	2907440	4096386		9
+Professional Line Fitness Center	Yahya Kemal Beyatlı Cd. No:22 D:B, Küçükçekmece	2878091	4099223	24	9
+North Production Music Studios	Canfeda Çk. No:9, Beyoğlu	2898939	4103241		9
+Prof. Muharrem Ergin Ortaokulu	69. Sk. No:19, Bayrampaşa	2889865	4105643	10	4
+Prof. Dr. Nurettin Lüleci	Hakkı Yeten Caddesi 18, Şişli	2900069	4105318	6	9
+ProCut's Hair Art Denizli	Kınıklı mahallesi Bursa caddesi 6090 20100 Pamukkale/Denizli	2910305	3774735	33	9
+Prof. Dr. Yüksel Totan	1071 Usta Plaza, Kızılırmak Mh, 1443. Cd. B Blok, Kat: 16, No: 120, Çankaya	3281263	3990667	6	9
+Pegasus Profesyonel Baskı Çözümleri	Çarşı Yapı AVM, Kozalı Cd, İzmit	2995326	4075447		9
+Gympoint Profesyonel Spor Merkezi Kapakli	Tunca Sokak 5, Kapaklı	2797580	4132595	24	9
+Prof. Dr. Veysel Eroğlu Parkı	1469 Sokak, Afyonkarahisar	3051218	3877456	20	9
+Prof. Dr. Erol Güngör Ortaokulu	Bediüzzaman Cd No:13, Pendik	2926621	4087514	10	9
+Kök Wood Profile Industry and Trade	Nato Yolu Cd 119 B, Ümraniye	2915340	4101078	33	9
+Prof. Dr. Mehmet Sağlam Ortaokulu	1867. Cad No:3, Yenimahalle	3270995	3996513	10	9
+Pro Estetik Ağız ve Diş Sağlığı Polikliniği	375. Sk. No:16/A, Bornova	2718981	3845006	6	4
+Prof. Dr. Omer Dincer Primary School	Hürriyet Mah. Ali Rıza Bey Cad, Cami Yanı 70 Kıraç, Esenyurt	2865192	4102791	10	9
+TBMM 85. Yil Cok Programli Anadolu Lisesi	204. Sk. No: 8, Şehzadeler	2745793	3861924	10	4
+Prof. Dr. Mumtaz Turhan Sosyal Bilimler Lisesi	Fatih Cd. No:2, Bahçelievler	2883204	4099528	10	9
+Şehit Demet Sezen Çok Programlı Anadolu Lisesi	Farabi Caddesi, Ziraat Sk. No:2, Arnavutköy	2871173	4119333	10	9
+Prof. Dr. Mete Duren Tiroid Guatr ve Paratiroid	Akaretler Süleyman Seba Cad. 4 No:58, Beşiktaş	2899920	4104277	6	9
+Rhinoplasty Turkey I Assoc. Prof. Dr. Güncel Öztürk	Nişantaşı, Abdi İpekçi Cd. No: 45 Kat:1 Daire:1, Şişli	2899285	4104872		9
+Red Playstation Cafe PS5 PRO / Ümitköy - Ankara	Ümit Mah. (Kocatepe 1919 Coffee yanı) 2496.sokak, Çankaya	3270121	3989598	32	9
+Selamet Kitap Kırtasiye Oyuncak Promosyon Dijital Baskı	Necip Bey Cd. No:55/A, İlkadım	3633117	4129642	33	9
+Prof. Dr. Mehmet Kaplan Ankara Sosyal Bilimler Lisesi	1919. Sokak, Çankaya	3270557	3988939	10	9
+Prof. Dr. Ziya Kapran, Tugrul Altan ve Nur Acar Goz Hastaliklari Klinigi	Valikonağı Caddesi No:85 Kat:1 D:1Nişantaşı, Şişli	2899106	4105151	6	9
+ProDentalia	Öğretmenevleri Mahallesi Atatürk Bulvarı No: 96 Zeki Plaza Kat: 3 No:, Konyaaltı	3064144	3687270	6	9
+Profa	Cicek Plaza, Fatih Caddesi 1/23, Bornova	2718051	3844055		9
+Pronail	Büyükdere Cd. No:171, Şişli	2901349	4107595	33	9
+Profideal	İstasyon Cd. No:26, Lüleburgaz	2735538	4140336	33	9
+Prof.Ekler	Atatürk Bulvarı 76A, Odunpazarı	3050751	3976513	33	9
+Profiterolcity	Turgut Özal Bulvarı No:24, Aksaray	3402066	3836134	33	9
+ProMC	677. Sk. No:44/A, Çankaya	3285676	3987078	33	4
+Profood	Ekin 3. Sokak 3/b, Çorum	3496064	4053708	17	9
+Point Property	Spor Cd. No:17, Alanya	3198631	3655375		9
+Hairstory Professional	Damlataş Cd. 42/A, Alanya	3199389	3654314	33	9
+W Property	15. Cadde 40AA, Yenişehir	3458197	3677703		9
+Didim Profilo	Atatürk Bulvarı 104, Didim	2727078	3736667	33	9
+Didim Profilo	Atatürk Bulvarı 1, Didim	2726682	3737211	33	9
+Process Of Project	1851/4. Sk. No:1b, Karşıyaka	2712224	3846704	2	4
+Protek Medikal	Mimar Sinan Mahallesi, Nilhan Apt, 1357. Sk. No:1, Konak	2714954	3843357	6	9
+Ceramic Pro	Yedi Eylül Mah. Aypet 2/D, Efeler	2784465	3783779		9
+Prokat Otomotiv	Papatya (530) Cad No:1/C, Nilüfer	2882549	4018149	33	9
+Le Pro	İncesu Sokak 2B, Nilüfer	2897923	4022054	33	9
+No Problem Pansiyon	Görkem Sk. No:16, Süleymanpaşa	2755939	4098144	4	9
+Beylerbeyi Profiterol	Tütüncü Mehmetefendi Cd. Yağal Apt. No:115, Kadıköy	2906797	4098129	33	9
+Beylerbeyi Profiterol	Tuncay Artun Cd. 29/A, Sarıyer	2904629	4110446	2	9
+Beylerbeyi Profiterol	Bulgurlu Cd. No:116 D:3, Üsküdar	2907660	4101652	33	9
+Marmara Property	Tahtakale Mah.Firuze Çiçeği Sok. Bizimevler 6 T2 Çarşı No:6, Avcılar	2871059	4106216		9
+The Soul Production	Camiikebir Mahallesi Bahriye Caddesi No:3 D:No:133 4, Beyoğlu	2897056	4103643		9
+Protek Teknik	Okçumusa Cad. Kısmet Han. No: 36 Kat: 2, Karaköy, Beyoğlu	2897178	4102536	33	9
+Promarket Bilgisayar	Hamidiye Cd. NO:16, Fatih	2897428	4101561		9
+Proje Cafe	Lüleci Hendek Cd. 22a, Beyoğlu	2897787	4102652	2	9
+Gold Property	Mahallesi, Doğancılar Cd. No:95/A, Üsküdar	2901037	4102066		9
+Ulus Profiterol	26, İcadiye Cd, Üsküdar	2902988	4103564	33	9
+Probador Colectiva	Kadiriler Yokuşu Sok. No:69, Beyoğlu	2897995	4102893	2	9
+Provideo Teknoloji	Halit Ziya Türkkan Sk. Famas Plaza No:17 A Blok Kat:9 Daire:32, Şişli	2897372	4106275	33	9
+Microp Production	Hark Sk. No:5/1, Şişli	2899639	4106770		9
+Most Production	Eğlence Sk. No:6, Beşiktaş	2904257	4106868		9
+Yilmaz Promosyon	Hasan Polatkan Cd. No 35 A, Tepebaşı	3052492	3977982		9
+Prokopi Restaurant	Tevfik Fikret Cd. No:40, Ürgüp	3490490	3863313	1	9
+Nanomed Protez	1377. Cadde 25B, Çankaya	3281487	3989969	7	9
+Prof.Dr.Sedat Kiraz	Cinnah Cd. No:76, Çankaya	3285509	3988991	6	9
+Asiltürk Proje	Strazburg Cd. No:41, Çankaya	3284853	3992618		9
+Profesör Kokoreç	Gençlik Cd. No:103/C, Çankaya	3284239	3992393	3	9
+Profesor The Pub	Bestekar Cd No:57 D:G, Çankaya	3286007	3990690	1	9
+Profiterol Atölyesi	Evora ET, Prof. Dr. Necmettin Erbakan Cd 3-8, Tuzla	2929832	4085917	33	9
+Profiterole Workshop	Tatlıkuyu Mahallesi Ahmet Pembegüllü Bulvarı No:24 Tel:0262, 641. Sk., Gebze	2943632	4079171	33	9
+Etkin Promosyon	İnönü Mahallesi, Fatih Sultan Mehmet Cd. No:18, Gebze	2943975	4083155		9
+Senem Property	1206. Sk. No:22, Keçiören	3285868	4001388		4
+Proma Avm	Elbistan	3719380	3819692	19	4
+EmKa Profesyonel Tedarik	Saraycık Küme Evler 200, Çanakkale	2648016	4013306	33	9
+EmKa Profesyonel Tedarik	Saraycık Küme Evler 200, Çanakkale	2640322	4014428	33	9
+Prolite Bilişim Teknolojileri	Dörtyol Bulvarı 47E, Kemer	3054965	3659994	33	9
+L'Occitane En Provence	Tekelioğlu Cd. No:55, Muratpaşa	3075769	3685236	33	9
+İkiz pro iletişim	Ali Çetinkaya CD, Kanca 1 pasajı no:53/B, Muratpaşa	3071426	3688894	33	9
+Profit İş Merkezi	4901. Sk. No:108, Akdeniz	3462163	3680428		4
+Prof.Dr Adnan Ünal	8019/16. Sk. No:4, Çiğli	2705947	3848488	6	4
+Propratik Kuban Lastik	İZMİR-ÇANAKKALE ASFALTI CAD NO:15, Menemen	2701875	3867267	27	9
+Yağmur Serigrafi Promosyon	KÜÇÜK KARDEŞLER İŞHANI, 1145/8. Sk. NO:28 D:G, Konak	2716879	3842540		9
+Profiterolcü Nilda Bornova	Mustafa Kemal Cd. No:115 D:C, Bornova	2720518	3846135	33	9
+Le Profitti Ataevler	Efeler Sitesi, Anıt Sk. No: 17 AD, Nilüfer	2896995	4022477	2	9
+Crea Professional Bahçeşehir	Vali Recep Yazıoğlu Caddesi, Mahallesi No:22, Başakşehir	2869756	4106657	33	9
+RTU Proktoloji Kliniği	Hurriyet Mahallesi Atatürk Caddesi No : 13 Kat : 2 Daire : 21-22, Bağcılar	2882790	4103021	5	9
+Birinci Profiterol - merter	Mete Sokak 9A, Güngören	2888561	4100317	33	9
+Anka Ajans Production	Fatih Cad. & Karadal Sokak No:7, Güngören	2888438	4101604		9
+Bakirkoy Probation Directorate	Gazi Osman Paşa Cd. 28/A, Güngören	2887212	4102179		9
+Ziverbey Nazar Profiterol	Fahrettin Kerim Gökay Cd no:56, Kadıköy	2904467	4098751	33	9
+Food Project Moda	Dr. Esat Işık Cd. No:33, Kadıköy	2902764	4098400	17	9
+Beylerbeyi profiterol kısıklı	Kısıklı Caddesi 138, Üsküdar	2906284	4102186	33	9
+Versus Art Project	Gazeteci Erol Dernek Sokak 11, Beyoğlu	2898007	4103407	21	9
+Tual Luxury Property	Ahmet Adnan Saygun Cd. Deniz sitesi No:26 A blok Kat 13 / 25, Beşiktaş	2902858	4107194		9
+Acıbadem Proje Yönetimi	Büyükdere Caddesi No:40, Maslak	2902539	4112826		9
+Acil Promil Tekel	Öner Sokak 29, Honaz	2926969	3775426	33	9
+Wosser Profesyonel Servis	Yenice Mah. 1238 Sok, PTT Arkası No:1A, Afyonkarahisar	3057430	3876619	27	9
+Remaps Professional Chiptuning	145. Sk. No:6, Yenimahalle	3277467	3995871		4
+PROTOKOL TEKEL MARKET	BİRLİK MAHALLESİ 450. Caddesi NO :21/A, Ankara / Çankaya	3287988	3987514	33	9
+Portre Sahil Projesi	Aydınlı Yol Cad, Pendik	2925064	4087510		9
+Suadiye Nazar Profiterol	Şemsettin Günaltay Cd. no:86-88F, Kadıköy	2908813	4096519	33	9
+Kavacık Nazar Profiterol	Kavacık Rüzgarlıbahçe Mh, Cumhuriyet Cd. No:10/B, Beykoz	2909846	4109493	33	9
+Basoglu Kablo ve Profil	İçerenköy Yolu Cad. Keyap San. Sit. E-2 Blok No.82 Yukarı Dudullu, Ümraniye	2915618	4100436		9
+Başoğlu Kablo ve Profil	105. Sokak No:32, Bolu	3171756	4073689		9
+Protokol Düğün Salonu	Protokol Yolu, Yeşiltepe Mahallesi Kuzey Yıldızı Parkı Şht. Ömer, Keçiören	3289522	4000140		9
+Birlik Emlak Proje	Selim Cd. 120/4, Yenimahalle	3279557	3999140		9
+Sekizmilim Project Solutions	Ankara Karayolu Caddesi 109, İzmit	2994119	4076279		9
+Kocal Matbaa ve Promosyon	Şerefiye Mah. Rasim Betir Bulvarı No:7 Varollar İş Mrk Kat:1, Düzce	3116300	4084406		9
+Ertekin Petroleum Products	Anadolu Blv. No:52, İlkadım	3628810	4129225	14	9
+Protek Panel Soğutma	Tekel Sokak 16/1, Sivas	3701286	3974551		9
+Protez işitme merkezi	Alp Sk, Merzifon	3546316	4087376	6	9
+İnci Promosyon Net	3206. Sk. No:4B, Adıyaman	3824197	3779031	1	4
+Cemre Proje Mühendislik Ltd. Şti.	Harran Üniversitesi Caddesi No:46, Haliliye	3879649	3715619	33	9
+One Hair Saç Protezi	Altındağ mahallesi , 146. Sokak, Güllük Cd. toplum 2 apt üzeri K:1 , Muratpaşa	3069481	3689001	33	9
+Prof. Dr. Ömer Yoldaş	Özel Ekol Hastanesi, 8019/16. Sokak 2, Çiğli	2705982	3848550	6	9
+Gelişim Ortopedi Protez Ortez	1413. Sk. No:76/A, Konak	2714936	3842582		4
+Prof. Dr. Murat Arslan	Lider Centrio Plaza C Blok, 1593/1. Sk. No:6 K:1 D:3, Bayraklı	2718164	3845174	6	9
+Truva Proje Mühendislik Danışmanlık	Efekent Bulvarı 30, Efeler	2781555	3784925		9
+Prof. Dr. Alper Pampu	Fatih Sultan Mehmet Blv. Yasemin Gültekin Ap No:58 Kat:2 Daire: 3, Nilüfer	2897901	4022371	6	9
+Prof Dr Eren Ozek	Operatör Cemil Topuzlu Caddesi 30, Kadıköy	2905065	4097240	6	9
+Prof. Dr. Zeynep Demirçay	Bağdat Cad. No:189 D:5, Kadıköy	2905421	4097463	6	9
+Prof. Dr. Ulun Ulug	Birgen İş Merkezi, Bağdat Cad. No:226/4, Kadıköy	2905613	4097327	6	9
+Prof. Dr. Arda Lembet	Palmiye İş Merkezi, Bağdat Cad. No: 225 Kat: 3/A, Kadıköy	2905897	4097224		9
+Prof Dr Cem Yıldırım	Şht. Öğretmen Yusuf Batur Cd. No : 33 Kat : 1, Merkezefendi	2904795	3776531		9
+IVF - Prof. Murat Arslan	Halkalı Cd No: 99, Küçükçekmece	2879650	4099802		9
+Pronail Marmara Forum AVM	Marmara Forum, Çobançeşme Koşuyolu Cd. no:3 Zemin Kat, Bakırköy	2888717	4099673	33	9
+Sade Pazar Natural Products	Bâlipaşa Cad. No:17, Fatih	2894662	4101611	33	9
+Esnan Dental Clinics Pro	Mevlana Caddesi 94, Zeytinburnu	2890895	4101031	5	9
+Proactivium Sport & Health Center	Vezir Cd. No:28, Fatih	2893128	4101044	24	9
+S WELL Protez Saç Merkezi	Gazi Mustafa Kemal Paşa Cad, Fatih	2895376	4100742	33	9
+Prof. Dr. Melih Güven	Fener Kalamış Cd. Oniki apartmanı No: 16-18A, Kat 2, Daire 3, Kadıköy	2904126	4098023	6	9
+Prof. Dr. Turan USLU	Detay İş Merkezi, Poyraz Sokak 32, Kadıköy	2904117	4099348		9
+BCA Professional Car Wrapping	Günaydın Sokağı No:48, Kadıköy	2907208	4098622		9
+DG Art Gallery and Projects	Polat, Piyalepaşa, Baruthane Deresi Sk. No:2 A Blok, Beyoğlu	2896749	4103999	21	9
+Kulaksizlar Pastry And Bakery Products	Yay Meydanı Cd. No:7, Şişli	2897530	4105105	33	9
+Prof Dr Ilhami Uslu	Sezai Selek Sokak 32, Şişli	2899507	4105431	6	9
+Prof. Dr. Barış Çakır	Teşvikiye Caddesi No:3A Güneş Apt. K:1, Şişli	2899430	4104858	6	9
+Prof. Dr. Serdar Dağ	Abdi İpekçi Cad No:57 Reasürans Han 1 Kat:2, Şişli	2899327	4104814	6	9
+Prof. Dr. Ilgaz Yalvaç	Torun Center, Büyükdere Cd. 74/A, Şişli	2899803	4106557	6	9
+LUX Fotoğraf Video Prodüksiyon	Meydan Sokak No: 8B, Kağıthane	2900290	4107943		9
+Prodigital Dijital Baskı Makineleri	Çınarlı Sk. No: 7, Kağıthane	2900000	4109869		9
+1000 Volt Post Production	Krizantem Sk. No:5, Beşiktaş	2902010	4107703		9
+Tarabya Çilingir Profesyonel Anahtarci	Hacıosman'dan 700 metre içerde, Araba Yolu Cd. No:71, Sarıyer	2903441	4114635		9
+Prof. Dr. Cansun Demir	MNS PLAZA, Cumhuriyet Cd. No:50 A/Blok, D:16, Seyhan	3531875	3699514	6	9
+Kocatepe Ortopedi Protez Ortez	Halit Narin Cd. Bahadır Plaza No:7/B, Melikgazi	3549358	3871331		9
+Prof. Dr. Tamer Seyhan	Kenan Evren Bulvarı 78068, Avrupa Hastanesi yanı, Finansbank üstü, Çukurova	3530700	3703519		9
+Prof. Dr. Murat Bozkurt	Dumlupınar Bulvarı 130, Çankaya	3275287	3990829		9
+Professor Dr. Ali ÖZDEK	Maidan iş Merkezi B Blok 110 Nolu ofis, 2118. Cd. No:4, Çankaya	3276406	3990933		9
+Prof. Dr. Timur GÜRGAN	2124. Cd No: 4, Çankaya	3276973	3991310		4
+Prof. Dr. Beril Akman	Yaşam Cd. Neorama İş Merkezi Kat:15 Söğütözü, Yenimahalle	3280502	3991267	6	9
+Prof. Dr. Ali Ünsal	Kızılırmak Mahallesi 1450 sokak Ankara Ticaret Merkezi A blok kat 7, Çankaya	3281227	3989922	6	9
+Prof Dr M Ali Oto	Cinnah Cd. 98/4, Çankaya	3285484	3988717	6	9
+Prof. Dr. Erhan Bilir	Kızılay Meşrutiyet Cad, Bayındır-2 Sk. No:59 D:3, Çankaya	3285575	3991758	6	9
+Prof. Dr. Oktay Banlı	Atatürk Bulvarı No: 185 Kat: 4 (Rixos Hotel Yanı, Çankaya	3285614	3991004	6	9
+Prof. Dr. Huban Atilla	Tahran Cad, Kavaklıdere Cd. 6/2, Çankaya	3286298	3990105	6	9
+Prolas Profesyonel Lastik Hizmetleri	Bp benzinliği içi, Emek Mahallesi, Bişkek Cd. No:99, Çankaya	3281821	3992395	28	9
+Prof. Dr. Murat Emiroğlu	Bestekar Cd No:78, Çankaya	3285963	3990744	6	9
+Prof. Dr. Yeşim Kaymak	Tunalı Hilmi Caddesi 91, Çankaya	3286131	3990596	6	9
+Prof. Dr. Ümit Beden	Şenlik Sokağı No:9 K:6 D:8, Ataşehir	2910839	4098418	6	9
+Beyce Konakları Tantavi Projesi	Tantavi Mah, Ümraniye	2908820	4103271	4	9
+Star Dijital Produksiyon & Medya	Berat Cd, Çubuk	3303304	4023829		9
+Profet Restaurant ve Kasap (Çarşı)	Kahramanmaraş Cd. No:58C, Ortahisar	3972366	4100628	1	9
+Prof. İhsan Koz İlkokulu	902. Sk. No:6A, Ortahisar	3967677	4099530	10	4
+Profdent Ağız ve Diş Polikliniği	Garanti Bankası Yanı, Kazım Karabekir Cd. No:100, Kars	4309520	4060866	6	9
+Prof. Dr. Mustafa Kemal Balcı	Şahin Apt, 100 Yıl Blv No:65 Kat:3 Daire:6, Muratpaşa	3068750	3688935		9
+Status Property: недвижимость в Турции	Bin Aile Bir Aile Derneği / Saray Mahallesi Muhtarlığı, Kültür, Alanya	3198841	3655062		9
+Mersin Efor Profesyonel Atıs Poligonu	Emirler köyü	3450909	3682267	32	9
+Le Professional Kuafor ve Guzellik Salonu	Demirtaşpaşa Mahallesi, Cumhuriyet Cd. Dizdarhan Apartmanı Girişi No:, Osmangazi	2906874	4018525	33	9
+Prof. Dr. Mustafa Şehsuvar Gökgoz	Osmangazi	2898641	4023096	6	4
+Prof. Yücel Yılmaz Pediatric Dentist	EVKE ONYX Offices, 1. Sedir Sk. No:10, Osmangazi	2898629	4023044	6	9
+İnciajansreklam Matbaa, Tabela, Promosyon Ve Tanıtım	Topkapı, Zeytinburnu	2882760	4099997		9
+Prodens Ağız ve Diş Sağlığı Polikliniği	Avrupa Cd. Vista4 rezidans no:83L/8, Büyükçekmece	2862237	4100653	6	9
+Airsoft Pro Poligon Cafe Shop	Türkçü Sk. no: 16 b D:2, Bakırköy	2887235	4097956	24	9
+Prof. Dr. Medaim Yanık Kliniği	Enfiyehane Sok. No:15, Üsküdar	2900991	4102199	6	9
+Prof. Dr. Atilla Gokhan Ozyesil	Mesa Studio Plaza, İstanbul Cd. No:42D, Eyüpsultan	2888264	4118140	6	9
+Profesor Kaya Gursel Ilkogretim Okulu	Badem Sokak 17, Eyüpsultan	2893626	4107499	10	9
+Prof. Dr. Gediz Murat Serin	Harbiye, Harbiye Mahallesi, Teşvikiye Cad. İkbal İş Merkezi, Şişli	2899366	4104938	6	9
+Prof. Dr. Alp Burak Catakoglu	Ahmet Adnan Saygun Cd, Beşiktaş	2902894	4106081	6	9
+Denizli HDC Saç Protez Merkezi	Gazi Mustafa Kemal Bulvarı 112, Merkezefendi	2908659	3777528	33	9
+Prof. Dr. Erol Güngör Kütüphanesi	Selçuklu	3251179	3802414	26	4
+Prof. Dr. Adnan Fuat Büyüklü	Beytepe Mh., Beyler Cd, 5339. Sokak No: 7, Çankaya	3270065	3986502		9
+Gaziköy Çok Programlı Anadolu Lisesi	Okul sok no 1, Kozan	3585742	3729854	10	9
+Profen Akademi Eğitim Kurumları Kızılay	Atatürk Blv No:111, 06420, Çankaya	3285468	3991838	10	9
+Prof. Dr. Murat Tunç Göz	Tunus Cd No:9 Kat 3 Daire 13, Çankaya	3285614	3991212	6	9
+Prof. Dr. Kriton Curi Parkı	Prof. Dr. Kriton Curi Parkı No:24, Kadıköy	2909368	4097653	20	9
+Özgür Irmak Protez ve Ortez Merkezi	Eski Üsküdar Cad, Topçu İbrahim Sk. No: 5/B, Ataşehir	2910038	4097430		9
+MERCars Profesyonel Oto Kuafor Hizmetleri	Kısmet Sk. No:1, Kartal	2920955	4091845		9
+Professor Dr. İbrahim Canan Lisesi	Gürgentepe Sok, Bağlar Cd. No:1, Beykoz	2925136	4113022	10	9
+Iskenderun Yasam Ortopedi Ortez Protez	Berber Muhsin, Barıştepe Mahallesi, 360 sokak, 333. Sk. No: 34, İskenderun	3617407	3657475		9
+Probis Profesyonel Bina ve Site Yönetimi	58004. Sokak 4/1A, Onikişubat	3689724	3759254		9
+Mehmet Akif Ersoy Çok Programlı Lisesi	Yaver Sokak 4, Arnavutköy	2873934	4119411	10	9
+АН Property in Alanya - Недвижимость в Турции	Vatan Caddesi 14, Alanya	3208969	3649471		9
+Eclat Pro Güzellik Salonu ve Satis Merkezi	İbrahim Yılmaz Sk. No:21 D:2, kat:2, Karşıyaka	2711751	3845736	33	9
+Ulfet Onart Anadolu Lisesi Proje Okulu	Menderes Blv. No:21, Bayındır	2764668	3821763	10	9
+Kızılpınar Belediyesi Çok Programlı Anadolu Lisesi	İrgin sokak no 48, Çerkezköy	2797256	4126112	10	9
+Fatih Atatürk Çok Programlı Anadolu Lisesi	Karanfilli Çavuş Sokak 1, Fatih	2892775	4101733	10	9
+2. Mehmet Çok Programlı Anadolu Lisesi	1128. Sk. No:11, Gaziosmanpaşa	2888447	4108264	10	4
+Prof. Dr. Cemil Tascioglu Sehir Hastanesi	Darülaceze Cd. No:27, Şişli	2897537	4106412	5	9
+Erhan Gedikbaşı Multi-Program High School	Fulya Deresi Sk. No:10, Şişli	2900388	4105133	10	9
+Hedef Spine Protez Ortez Uygulama Merkezi	Cemal Sahir Sok. No:29 D:c, Şişli	2900046	4106910		9
+MAKÜ Prof. Dr. İlhan Varank Kütüphanesi	İstiklal Yerleşkesi, Burdur	3034531	3769323	26	9
+Prof. Dr. Turan Yazgan Etnografya Müzesi	Millet Caddesi 4, Eğirdir	3055088	3775501	21	9
+Sevilay profesyonel makyaj,K.makyaj hizmet ve eğitim	Tahran Caddesi 7, Çankaya	3286330	3990210	33	9
+Tuzla Orhanlı Çok Programlı Anadolu Lisesi	Ulubatlı Hasan Caddesi 26, Tuzla	2935295	4090224	10	9
+Prof. Dr. Hulusi Behçet Anadolu Lisesi	Sena Sokak 12, Pendik	2929357	4092075	10	9
+Istanbul Naim Süleymanoğlu Proje Spor Lisesi	Sultanbeyli	2927823	4099851	10	4
+Salıpazarı Hasan Celebi Cok Programlı Lisesi	Bereket Mah, Salıpazarı	3682378	4108391	10	9
+Koroglu Endustri Yapi Proje ve Orman Urunleri	Durdu Yetkin Şekerci Cd. No:18, Şehitkamil	3741261	3708466	33	9
+Prof. Dr. Dolunay Gürses, Çocuk Kardiyolojisi Uzmanı	Park Yaşam Ofisleri Yalı Mah. 6523 Sok. 32/B Kat. 3 Daire. 303, Karşıyaka	2708214	3847873	6	9
+Erkek Kuaförü ve Protez Saç Uzmanı Ceyhan Arslan	M.KUYU, Fatih Sultan Mehmet Cd. No:70 D:E, Bayraklı	2719626	3846224	33	9
+Prof. Dr. Bülent Baydaş Ortodonti Diş Polikliniği	1. Sedir Sk. No:10 D:8, Osmangazi	2898600	4023033	6	9
+Şeffaf Kartvizitci ( Plastik Kart Üretim - Matbaa - Promosyon )	Gümüşsuyu Cd. Cevteks Çarşı No:64/36, Zeytinburnu	2891444	4103022		9
+Goztepe Prof. Dr. Suleyman Yalcin Sehir Hastanesi	Fahrettin Kerim Gökay Cd No:161, Kadıköy	2905589	4098681	5	9
+Hair Hotel Protez Saç ve Saç Sorunları Merkezi	Büyükdere Caddesi, No:15 Ufuk Apartmanı Kat:2, Şişli	2898939	4106255		9
+Cocuk Noroloji Klinigi Prof Dr Burak Tatli	Hakkı Yeten Caddesi 23, Şişli	2899719	4105622	6	9
+Prof. Dr. Nazan Yılmaz Nişantaşı Dermatoloji Kliniği	Hıraman Palas, Abdi İpekçi Cd. No:55/3 Kat 3, Şişli	2899308	4104817		9
+Merit Spor Tenis Proshop - Enka Spor Kulübü	Enka Sadi Gülçelik Spor Tesisleri - Tenis Mağazası - İstinye -, Sarıyer	2903778	4111162	33	9
+Prof. Dr. Osman Balcı Kadın Doğum Muayenehanesi	Enntepe Mall Office, Ali Ulvi Kurucu Cd. B Blok Kat 10 No:117/1002, Karatay	3250069	3788724		9
+Ozel Dental Cok Amacli Dis Protez Laboratuvari	Alemdağ Cd Çamlıca Tokgözler İş Mrk. D:110, Ümraniye	2908310	4102401		9
+Basatli Boru Profil Sanayi Ve Ticaret A Sirketi	Ali İslam Caddesi 84, Başiskele	2998019	4073770	1	9
+Kilis Prof Dr Alaeddin Yavasca Devlet Hastanesi	Avukat, Yaşar AKTÜRK Mahallesi, Şevket Bulut Cd, Kilis	3715374	3672212	5	9
+Prof. Dr. A. İlhan Özdemir Devlet Hastanesi	Teyyaredüzü Mah, Atatürk Blv. No:323, Giresun	3834847	4090924	5	9
+Kuaför ilker bay bayan protez saç ve renklendirme merkezi	Demircioğlu Cd. No:63 D:3, Çanakkale	2640860	4014654	33	9
+İ.B Şehit Şerife Bacı Çok Programlı Anadolu Lisesi	Abdi İpekçi Caddesi 6, Avcılar	2871495	4106002	10	9
+Özel 3D Dent Çok Amaçlı Diş Protez Laboratuvarı	Fabrikalar Cd. No:1 D:6 K:3, Küçükçekmece	2879815	4099124	6	9
+Professor Dr. Cevat Aksit Erkek Ogrenci Yurdu KJC	Vatan Caddesi 106, Pamukkale	2912620	3773964	4	9
+Deniz Mobilya Profilo ve Ugur Derin Dondurucu Yetkili Bayi	633. Sk. No:6/A, Pamukkale	2909031	3778379	33	4
+Prof. Dr. Mahmut Esad Cosan Imam Hatip Ortaokulu	Beste Sk. No:4, Selçuklu	3252769	3795342	9	9
+Prof. Doktor Ömer Dinçer Anadolu İmam-hatip Lisesi	2090. Sk No:5, Karaman	3326569	3717672	10	4
+Prof. Dr. Süleyman Özbek Romatoloji ve İç Hastalıkları Uzmanı	Kurtuluş mahallesi Pakyürek İş merkezi, 64019. Sk No:32 5 D:20, Seyhan	3532211	3700034	6	9
+Ankara Varis Tedavisi Prof. Dr. Nezihi Küçükarslan Muayenehanesi	Tunalı Hilmi Cd. Yavuz İş Merkezi D:81/11, Çankaya	3286126	3990665	6	9
+Dis Hekimi Protez Uzmani Dr. Fidan Akalin Berker	Dudullu Cd. Brandium Rezidans 23-25D R4 Blok Kat:3 Daire15, Ataşehir	2913256	4098173	6	9
+Prof. Dr. Peykan Turkcuoglu Goz Hastaliklari Gaziantep Retina	İnönü Cd. No:6, 27010, Şahinbey	3736592	3705943	6	9
+Prof. Dr. Ayse Aktas Alerji ve Immunoloji ve Gogus Hastaliklari Klinigi	Mansuroğlu, Lider Centrio,1593/1.Sk.No:2 A Blok, Kat:6, D:66, Bayraklı	2718055	3845153	6	9
+Hisar Anadolu İmam Hatip Lisesi Fen ve Teknoloji Proje Okulu	İbrahim Etem Cd. No:79, Bayraklı	2719042	3847191	10	9
+Prof. Dr. Ahmet Cantuğ Çalışkan Kadın Hastalıkları ve Doğum Uzmanı	Büyükdere Mahallesi Ertuna Sokak İçev Apartmanı, no:13 / 5-6, Odunpazarı	3049208	3975602		9
+Bosch Siemens Profilo Beyaz Esya Giresun Hacisiyam Yetkili Servisi	İnönü Cd. :77/b, Giresun	3837629	4091094		9
+Prof Dr Necmettin Erbakan Vocational and Technical Anatolian High School	Trabzonspor Blv. NO:161, Ortahisar	3970559	4100167	10	9
+Edremit Anadolu İmam Hatip Lisesi Fen ve Sosyal Bilimler Proje Okulu	Cennet Ayağı Caddesi 6, Edremit	2703810	3958659	10	9
+Ege Üniversitesi Prof. Dr. Sermed Akgün Olimpik Kapalı Yüzme Havuzu	Ege Üniversitesi Kampüsü, Bornova	2722978	3845689	24	9
+Karatay Prof. Dr. Omer Dincer Kiz Anadolu Imam Hatip Lisesi	Akabe Mah Antalya, Çevre Yolu Caddesi No:2, Karatay	3254471	3785625	10	9
+Paşa Karaca Anadolu İmam Hatip Lisesi Fen ve Sosyal Bilimler Proje Okulu	Modernevler, Şht. J. Per. Astsb. Üçvş. Bekir Çelik Cd., 31300, İskenderun	3619281	3658366	10	9
+Prof. Dr. Birkan Taha Ozkan Uzman Dis Hekimi, Agiz Dis ve Cene Cerrahisi	Limonluk Mah. İsmet İnönü Bulvarı, Yusuf Yiğit Apt. 181/2, Yenişehir	3458465	3680261	6	9
+Profırın	4283. Sk. Gizem Apt B blok No 7, Kepez	3063609	3691158	1	9
+Procity	2340. Sk. No:4/A, Efeler	2781236	3785110		4
+Protel	Haberler Sk. 12-14, Şişli	2900939	4106969		9
+Promsan	Tesviyeci Caddesi 68C, Altındağ	3284841	3995162	33	9
+Promilli Alacati	12015. Sokak, Çeşme	2637483	3828219		9
+Prof Saracoglu	Ferhuniye Mahallesi, Daruşifa Sok Alemdar İş Hanı, No:8/B, Selçuklu	3249001	3787734	6	9
+TKM Property	Kızılırmak Cd. 48/B, Muratpaşa	3071623	3690664		9
+Köseler Province	Aşağıkocayatak mahallesi köseler mevkii, Serik	3097930	3692126		9
+Köseler Province	Aşağıkocayatak mahallesi köseler mevkii, Serik	3097462	3691700		9
+Erkuş Property	Azaklar Sk. Gizem Apt No:3/B, Alanya	3200012	3654793		9
+Promed Clinic	4. Barbaros Caddesi 6, Küçükçekmece	2878991	4098766		9
+Proof Breakfast	1790. Sk. No:3/A, Karşıyaka	2710008	3845614	1	4
+Prolance Gayrimenkul	Çınar Mah., Fatih Cad., No: 1/23, Çiçek Plaza, K: 5, D:, D:521, Bornova	2718044	3844090		9
+Profesör Motor	Dr. Ahmet Toprak Cd. No:111 D:B, Karesi	2787440	3965243		9
+Erbek Proje	Minareli Çavuş Mah. Türen Sok. No:7 Nilüfer / BURSA	2894301	4024534		9
+Promise Turizm	Hacı Mehmet Efendi Sk. Dalyan Konut Sitesi C Blok No:24/3 Daire:1, Kadıköy	2904731	4097281		9
+Proti Restoran	Alsancak Cd. No:21/A, Adalar	2905506	4091063	1	9
+Istanbul Property	EGS Business Park, Yeşilköy Mah Atatürk Caddesi No:12 B1 Blok, Kat 14, Bakırköy	2883253	4098677		9
+Kepirtepe Province	Istanbul Lüleburgaz Yol	2739964	4137892	10	9
+Pro Gym	177. Sk. Örnek Apartmanı Altı No:9, Kırşehir	3416143	3914233	24	9
+ProFit Haznedar	Heybeli Cd. No:3, Güngören	2887202	4100765	24	9
+Luxmed Protez	Turgut Özal Millet Cd. NO:160/A, Fatih	2893017	4101707		9
+Prokom Teknoloji	Hobyar Mah. Hamidiye Cad. Altınhan No:3, D:b, Fatih	2897441	4101542	33	9
+Proturk Property	Abide-i Hürriyet Cd 74/1, Şişli	2898611	4105821		9
+Ortaköy Profiterol	Dereboyu Cd. No:51, Beşiktaş	2902551	4104997	33	9
+Poll Production	Bestekar Şevki Bey Sk. No:19, Beşiktaş	2901800	4105704		9
+City Property	Gülbahar Caddesi meriç pasajı no:15 işyeri no:17 gülbağ, Şişli	2899684	4107298		9
+Anadolu Production	Hükümet Cd. no:7, Burdur	3028324	3771781	33	9
+Probity Gayrimenkul	732. Sk No:28/40, Tepebaşı	3050402	3978301		4
+Protez shop	Atatürk bulvarı, Hafiz Müezzin Sk, Kütahya	2998817	3942244	33	9
+Hotel Prokopi	Hoca Ahmet Yesevi Cd. No:13, Ürgüp	3490804	3864013	4	9
+Protokol Plaza	Muhsin Yazıcıoğlu Caddesi 39, Çankaya	3281071	3989735		9
+Prof.Dr.Alper Ural	VM Medical Park Ankara Hastanesi, Kalaba 30.sok No:5 Keçiören/Ankara	3281768	3990284	6	9
+Prota Mühendislik A.Ş.	Galip Erdem Caddesi 27, Çankaya	3285390	3985386		9
+Profiterol Evi	Çevre Sk. tarhan apartmanı altı no 11 a, Melikgazi	3551452	3872118	33	9
+Hardal Prodüksiyon	Bayramlar iş hanı, Üsküdar Cd. no:9 No:2, Kartal	2918376	4088904		9
+Tilla Profiterol	Erenköy İstasyon Cd. No:18, Kadıköy	2907739	4097165	33	9
+Proofmed Clinic	Işıklar Caddesi 28, Ataşehir	2911007	4098505	6	9
+Protan Turkey	1. Cd, Gebze	2943845	4084133		4
+Pro Gayrimenkul	Polonez Caddesi 2, Beykoz	2913627	4112088		9
+Remax Prof	Remax Sancaktepe, Atatürk Cd. Tepe Plaza No:62/72 Kat 2 Ofis:9	2920898	4100875		9
+PROFİMAK Mak.Oto.San.Tic.AŞ.	Saray Mah. Saraykent Sanayi Bölgesi 53 Cadde No:15, Kahramankazan	3259867	4004450		9
+Protein Center	Tül Sk. No:13 Zemin kat, Adapazarı	3039300	4077900	33	9
+Profesyonel Akademi	Karataş Mh, 103418. Cd. No:4/B, Şahinbey	3735224	3701793	10	9
+Gursu Property	Oğuzeli Yolu No:145 /A	3748816	3698005		9
+Profdent Erzurum	Lalapaşa Mahallesi Polat Sokak Aydın Araz İş Merkezi Dış Kapı No:, Palandöken	4127654	3991296	6	9
+Professional diving Center	Kordon Cd, Marmaris	2827211	3685235		9
+Elsis elektrik proje	Süleyman Demirel Bulvarı 46, Fethiye	2913695	3662683	33	9
+Fethiye Property World	Baha Şıkman Cd. no:7, Fethiye	2913262	3661943		9
+L'Occitane En Provence	Capacity Shopping Center, Fişekhane Cd. No: 7, Bakırköy	2887176	4097788	33	9
+Pro Gym Center	0321. Sk. No:22, Tarsus	3487716	3692147	24	4
+İzmir Protestan Kilisesi	Mahmut Esat Bozkurt Cd. No: 51, Konak	2714707	3843709	9	9
+Madame Prokopp Alsancak	Muzaffer İzgü Sk. No: 2, Konak	2714217	3843780	1	9
+Prof Kokoreçci İbo	Şehit Serkan Atamer Sokak 26, Bayraklı	2718073	3846928	1	9
+Prof Oto Ekspertiz	2823. Sk. 49/a, Konak	2717713	3843247	27	4
+İzmir Konut Projeleri	Cumhuriyet Blv No: 38 7 D:709, Konak	2713107	3842229		9
+FH Fotoğraf ve Prodüksiyon	5518. Sk. No:19/A, Yunusemre	2738522	3860921		4
+Profiterolcü Nilda Aydın	Güzelhisar B, Adnan Menderes Blv. No:17, Efeler	2784423	3784516	33	9
+Güven Reklam professional	765. Sk. No:6 D:F, Efeler	2787109	3784341		4
+PROS.E.M Fizyo Center	Hasat Sk. No:4 Kat:3 Daire:3, Nilüfer	2894638	4026881		9
+Siham Yapı Proje	KILIÇOĞLU PLAZA, 59. Sk. No:76 D:4, Esenyurt	2866720	4100526		9
+B&B Protez Saç	2.Cami Sk No:16, Küçükçekmece	2879587	4099342		9
+Şengün Ekler ve Profiterol	842. Sk. No:17/B, Bağcılar	2886016	4103627	33	4
+Candan AVM-Profilo	Merkez Mah, Arnavutköy	2873627	4118423	33	9
+Artı Pro Audio	Refik Saydam Cd. No : 15, Beyoğlu	2897272	4103080	33	9
+we create project	Tomtom Mahallesi İstiklal Caddesi Turhol Han No:189 K:2 D:3, Beyoğlu	2897607	4103144		9
+Proplus Fitness Gym	Kalaycıbahçe Sk. 39/A, Beyoğlu	2895224	4104360	24	9
+IMAJ Post Production	Hikaye Sokak 9, Şişli	2900752	4106927	25	9
+Sinefekt Post Production	Lotus World, Ambarlıdere Yolu Sokak 6, Beşiktaş	2902494	4105894	25	9
+Proper Perde Sis	Çelik Cd. No:68, Kağıthane	2900275	4109912	33	9
+HMS Otel Programı	Pamukkale Üniversitesi Teknokent D Blok z:3	2909254	3773877		9
+Chicken Project Etiler	Nisbetiye Cd No:104, Beşiktaş	2903489	4108074	3	9
+HDC Protez Saç	Ülgen Sk. No:1 D:100, Beşiktaş	2901988	4108461	33	9
+Roots Post Production	Menekşeli Sk. No:9, Beşiktaş	2901813	4108297		9
+İPD Post Production	Çalıkuşu Sk. No:9, Beşiktaş	2901849	4107636		9
+GM Promil Shop	Vatan Caddesi No:46/B, Banaz	2974385	3873345	33	9
+Eskişehir Protez&Ortez	Cumhuriyet Bulvarı 43B, Odunpazarı	3053035	3976675	5	9
+Çavlan PROFX KAHVE	2759. Sokak 24A, Afyonkarahisar	3054242	3881529	17	9
+Prof.Dr. Muhitdin Eski	Muhsin Yazıcıoğlu Caddesi 33, Çankaya	3281008	3989912	6	9
+PROYAPI Mühendislik ve Müşavirlik A.Ş.	1408. Cadde 2, Çankaya	3281948	3990755	33	9
+Tuzla Protestan Kilisesi	Cumhuriyet Cd. No:2, Tuzla	2930572	4081520	9	9
+Mutluol Proje Gayrimenkul	Bağdat Cad. No : 425 k: 3, Kadıköy	2908100	4096022		9
+Erenköy Profiterol ve Ekler	Sinan Ercan Cd. No:37, Kadıköy	2909142	4097271	2	9
+Maltepe Nazar Profiterol	Bağdat Cad. no:268-270 D:78, Maltepe	2912575	4093387	33	9
+Dudullu English Pro	Alemdağ Caddesi 471, Ümraniye	2916279	4101634	10	9
+Villa Projeler Pazarlama	kw viya karsiyaka, Sancaktepe	2923664	4097772		9
+MMS project Tourism	Ataevler Mh. Özgürlük Cd. No:4/B Sapanca Kavşağı Kartepe	3004150	4074926	4	9
+Samsun Protestan Kilisesi	212. Sokak 7, Atakum	3629778	4132856	9	9
+PRO FSM Makina	66055 Nolu Sokak 40, Şehitkamil	3730206	3715115		9
+Proje Bilişim Teknolojileri	Degirmiçem Mahallesi Süleyman Kuranel Caddesi Elmas Apt, Altı /26, Şehitkamil	3736828	3706662		9
+By Gelgor Media & Production	Sacakli Mah, Şahinbey	3738485	3705069		9
+Mardin Protestant Church	152. tepe sokak no:16, Artuklu	4073452	3731272	9	9
+Promil Bar Pub	Tuşba iş Merkezi, Uzun 6. Sk. kat:1 No:2, İpekyolu	4339280	3849755		9
+Prof Ali Erdogan Clinic	Antalyaspor Stadyumu Altı, İsmail Baha Sürelsan Cd. 2/8, Muratpaşa	3066735	3688859		9
+Prof. Dr. Tuğrul Çakır	Akın Caddesi 16, Muratpaşa	3069017	3690673		9
+Prof. Dr. Mehmet Şimşek	gökhan iş merkezi, Metin Kasapoğlu Cd. blok k.1, Muratpaşa	3071978	3687100		9
+Prof. Dr. Yıldıran Songür	1470. Sk. Kadam 2 İş Merkezi No:10 Daire:1, Muratpaşa	3072421	3686704		9
+Prof. Dr. Serdal Güngör	Bebek Sokak 21, Battalgazi	3830914	3835060	6	9
+Profilo - Merkez Pazarlama Selcuk	Kızılay Cd. No:8 D:B, Selçuk	2737218	3794958	33	9
+Prof. Dr. Ayşin ÖGE	Arpacıoğlu Iş Merkezi, Cumhuriyet Bulvarı 139, Konak	2713621	3843061	6	9
+Prof. Dr. Erol Tavmergen	1436. Sk. No:10, 1436. Sokak, Konak	2713740	3843159	6	9
+Prof. Dr. Atilla Çökmez	Mimar Sinan Cd. No: 26, Konak	2714886	3843068	6	9
+Prof. dr. Nevin Uzuner	Kara Ahmet oğlu, Ali Çetinkaya Blv No:52 D:9, Konak	2714753	3843341	6	9
+Prof. Dr. Murat Arslan	Halkalı Sokak 31, Küçükçekmece	2879650	4099802		9
+Prof. Dr. Murat Arslan	Halkalı Sokak 31, Küçükçekmece	2879615	4098866		9
+Prof. Dr. Ceyhun Ceyhan	Mimar Sinan Mahallesi Ali İhsan Paşa Bulvarı Ümran Sitesi, No 52/B, Efeler	2780974	3785190		9
+Truva Proje Mühendislik Danışmanlık	Efekent Bulvarı 30B, Efeler	2780873	3784839		9
+PRO YEM Sarayköy BAYİİ	Mescitbendi Sokak 7, Sarayköy	2892464	3792700	33	9
+Emar Profil Metal İmalat	Alaaddinbey Köy Yolu Caddesi 28/1, Nilüfer	2891664	4020425	33	9
+Prof. Dr. Ufuk Aydınlı	Bağlarbaşı Mahallesi 1. Sedir Sokak Evke Mediloft 2 No:1-5, D:8, Osmangazi	2898629	4023111		9
+Prof Dr Nihat Sapan	İvazpaşa Sokak 3, Nilüfer	2898963	4022641	6	9
+Prof. Dr. Haluk Duman	Operatör Cemil Topuzlu Cd. No:75 D:9, Kadıköy	2905826	4096669		9
+Dost Proje Gayrimenkul Geliştirme	Bağdat Caddesi 268, Kadıköy	2906291	4096949		9
+Prof. Dr. Yaşar Özkan	Caddebostan, Bağdat Cad. Çam Fıstığı Sk. Caddepalas Apt. No:1/1, B, Kadıköy	2906813	4096770	6	9
+Prof. Dr. Sedat Demir	Liman Cd. Kızılay Plaza İş Merkezi D:17/26, Nilüfer	2899756	4020805	6	9
+SHOW Shoe Care Products	Haramidere Beysan Sanayi Sitesi Dereboyu Caddesi No: 7/1, Beylikdüzü	2868082	4100264		9
+Prof Dr Ersin Kuyucu	Süleyman Demirel Cd. no:1, Esenyurt	2867209	4105801		9
+Prof. Dr. Selman Lacin	Beylikdüzü Cd. No:3	2864522	4101279	6	9
+Prof. Dr. Cüneyt Koças	Halkalı Cd No: 99, Küçükçekmece	2879641	4099789		9
+Prof. Dr. Özgür Pilancı	Ataköy 7-8-9-10 Mahallesi Çobançeşme E-5, Yan Yol Ataköy Towers A, Bahçelievler	2883413	4099150		9
+Bulut Protez Saç Merkezi	1012. Sk. No:20, Küçükçekmece	2879047	4098848		4
+Promet Oto Muzik Sistemleri	Eski Halkalı Cd. FLOR PLAZA NO:10/C A BLOK ZEMİN KAT, Küçükçekmece	2879834	4098852	33	9
+Prof. Dr. Ahmet AKGÜL	Karat 34, Asena Sokak 1, Bahçelievler	2886417	4098683	6	9
+Prof. Dr. Salih Marangoz	Acıbadem Üniversitesi Atakent Hastanesi, Turgut Özal Bulvari No: 16, Küçükçekmece	2877878	4103458	6	9
+Alsan Ortopedi Protez Ortez	673. Sk No:12/A, Bağcılar	2885755	4103261		4
+Safeist Property Management Company	Adnan Menderes Bulvarı 7, Başakşehir	2877250	4111885		9
+Batı Reklam ve Promosyon Ürünleri	Mahmutbey, 31. Yol Sk. No: 120, Bağcılar	2881913	4106799		9
+Prof. Dr. Erşan Aygün	1 Zuhuratbaba Mahallesi İncirli Caddesi &, Vankulu Sk. No:2000, Bakırköy	2887171	4098594		9
+Prof. Dr. Serhan Tanju	Davutpaşa Cd, Zeytinburnu	2891689	4102405	6	9
+Oküler Protez Göz Merkezi	Turgut Özal Millet Caddesi 155, Fatih	2893124	4101601		9
+Prof. Dr. Muhammed Keskin	Acıbadem Mah. Derin Sk. 34660, Üsküdar/İstanbul	2904346	4098017		9
+Denizay Protez Saç Merkezi	Kuşdili Cd. EKŞİOĞLU İSHANI No : 49/1, Kadıköy	2903277	4098924	33	9
+Daisy Protez Tırnak Stüdyosu	Lam, Süleyman Paşa Sokak 1, Kadıköy	2902982	4098908	33	9
+Prof. Dr. Işık Karakaya	Acıbadem Mah. Çeçen Sok. Akasya Kent Etabı (Akasya AVM üstü Kule, Üsküdar	2905437	4100175	6	9
+Prof. Dr. Abut Kebudi	Halaskargazi Cd. Bülbül Apt. No:137 D:15, Şişli	2898683	4105564	6	9
+Ortoport Prosthesis Orthesis Center	Boru Çiçeği Sokağı 19-A/B, Şişli	2897831	4106457		9

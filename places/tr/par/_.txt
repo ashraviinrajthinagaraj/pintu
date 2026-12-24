@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_57_73 3_58_82 3_57_82 3_56_77 3_54_76 3_57_81 3_84_76 3_75_81 3_55_82 3_54_82 3_61_77 3_57_75 3_57_78 3_55_78 3_60_76 3_61_73 3_56_75 3_57_74 3_69_77 3_62_80 3_60_74 3_74_74 3_64_79 3_61_75 3_58_80 3_68_75 3_65_79 3_74_79 3_77_74 3_59_73 3_63_73 3_64_73 3_84_77 3_69_73 3_69_81 3_60_79 3_58_73 3_59_80 3_63_81 3_72_82 3_53_77 3_59_81 3_54_74 3_53_83 3_56_78 3_54_75 3_56_82 3_52_77 3_53_76 3_58_81 3_53_81 3_53_78 3_57_80 3_76_75 3_82_74 3_73_75 3_53_79 3_52_80 3_62_73 3_64_81 3_51_80 3_80_81 3_54_77 3_56_76 3_65_80 3_82_75 3_71_77 3_55_79 3_80_75 3_67_77 3_56_80 3_54_83 3_58_75 3_62_77 3_75_82 3_55_81 3_63_82 3_67_82 3_70_74 3_65_82 3_74_82 3_69_75 3_73_81 3_61_74 3_68_76 3_73_80 3_57_76 3_70_84 3_60_81 3_70_77 3_54_81 3_67_81 3_64_82 3_52_79 3_60_75 3_72_74 3_55_75 3_73_82 3_80_73 3_55_77 3_56_74 3_83_75 3_59_77 3_70_83 3_86_77 3_52_78 3_54_80 3_52_81 3_60_78 3_79_76 3_74_76 3_61_81 3_54_79 3_78_75 3_74_77 3_55_76 3_73_76 3_76_76 3_55_83 3_58_77 3_64_72 3_66_74 3_72_73 3_60_82 3_72_72 3_70_73 3_78_79 3_63_80 3_74_81 3_79_82 3_67_79 3_86_78 3_80_78 3_56_79 3_60_72 3_64_74 3_80_80 3_55_80 3_53_82 3_81_82 3_61_76 3_82_77 3_60_80 3_52_83 3_61_79 3_76_81 3_84_74 3_58_74 3_65_76 3_69_79 3_64_75 3_62_78 3_71_74 3_63_74 3_59_78 3_70_81 3_56_73 3_55_73 3_75_74 3_73_74 3_70_82 3_89_74 3_59_72 3_68_83 3_58_72 3_72_78 3_76_80 3_65_75 3_82_79 3_62_81 3_67_75 3_62_82 3_86_76 3_54_78 3_60_73 3_74_73 3_75_75 3_61_72 3_82_82 3_69_78 3_68_78 3_64_83 3_65_72 3_65_73 3_66_73 3_86_79 3_66_72 3_67_72 3_85_82 3_68_72 3_68_73 3_61_82 3_86_81 3_79_74 3_69_83 3_77_75 3_62_74 3_55_74 3_62_76 3_71_73 3_84_75 3_72_80 3_64_76 3_71_83 3_74_80 3_71_72 3_70_79 3_66_79 3_54_73 3_79_81 3_69_82 3_60_77 3_66_78 3_69_76 3_87_77 3_70_78 3_59_74 3_58_76 3_88_79 3_66_81 3_78_80 3_73_72 3_78_77 3_80_77 3_85_78 3_67_78 3_57_77 3_84_78 3_83_76 3_82_76 3_82_78 3_58_78 3_58_79 3_59_75 3_63_76 3_57_79 3_72_77 3_76_78 3_79_80 3_71_81 3_72_75 3_65_77 3_87_75 3_68_81 3_68_79 3_73_79 3_56_83 3_79_78 3_59_82 3_78_82 3_63_75 3_79_77 3_62_75 3_59_76 3_72_83 3_59_79 3_61_78 3_62_79 3_63_78 3_63_79 3_63_77 3_64_78 3_65_74 3_67_74 3_68_74 3_69_74 3_66_76 3_67_76 3_70_76 3_70_75 3_71_76 3_68_77 3_79_79 3_71_78 3_71_79 3_61_80 3_64_80 3_81_74 3_66_80 3_68_80 3_67_80 3_71_80 3_70_80 3_69_80 3_65_81 3_68_82 3_66_82 3_72_71 3_66_83 3_65_83 3_73_73 3_72_81 3_72_76 3_85_79 3_81_77 3_74_75 3_75_73 3_73_78 3_63_83 3_76_74 3_76_73 3_74_78 3_75_76 3_78_76 3_78_73 3_77_73 3_78_74 3_80_74 3_81_75 3_77_77 3_78_78 3_83_77 3_80_76 3_75_79 3_75_80 3_67_83 3_69_84 3_71_82 3_81_76 3_77_79 3_77_80 3_77_81 3_78_81 3_77_82 3_80_79 3_80_82 3_81_81 3_82_81 3_82_80 3_76_79 3_83_74 3_83_78 3_83_80 3_83_79 3_84_79 3_85_80 3_85_77 3_87_80 3_87_79 3_88_78 3_85_74 3_86_75 3_83_82 3_84_81 3_83_81 3_85_81 3_84_82 3_88_75
+Param	Derem Sokak 9, Üsküdar	2905988	4100296		9
+Parle	Zorlu Center AVM Meydan Katı, Beşiktaş	2901775	4106667	1	9
+ParkLotus	Beyzade Sokak 21, Maltepe	2917731	4095597		9
+Garanti Paramatiği	İstiklal Cd. No:13 D:1, Alanya	3186039	3659175	12	9
+Medical Park	Eski Edirne Asf. No:38, Gaziosmanpaşa	2890767	4105937	5	9
+Parion Hotel	Demircioğlu Cd. No : 130, Çanakkale	2641348	4014534	4	9
+Lydia Park	Çanakkale	2640298	4011197	2	4
+Efeler Park	4540/1 Sokak No:2, Kepez	3063239	3691339		9
+Parus Hotel	Karayer Cd. No:7, Kemer	3056468	3659699	4	9
+Yoruk Park	Kemer	3057577	3660039	20	4
+Parlak Restaurant	1. Sk. Zincirli Han İçi, Muratpaşa	3070544	3688754	1	9
+Park Kokoreç	133. Sk. No:24, Nazilli	2832549	3791663	1	4
+Teos Park	Teos Caddesi 26, Seferihisar	2677913	3818531	2	9
+Sığacık Paradise	Aegean Region, Akkum Cd. no:9, Seferihisar	2678586	3819264	4	9
+Park Brand	Yalı Blv. 268 A, Karşıyaka	2711754	3845392	33	9
+Park Izgara	Sanayi Cd. no:756, Osmangazi	2894901	4026889	1	9
+Stream Park	Pınarlı Sokak 4, Bornova	2728998	3849739	1	9
+Natur Park	5526. Sokak 50, Yunusemre	2738209	3860923		9
+45 PARK	5737. Sokak, Yunusemre	2738822	3862931	19	9
+Fatih Parkı	Park İçi Yolu 14/B, Eyüpsultan	2891813	4103445	2	9
+San Aqua Park	Karayolu Kenarı Küme Evler 2, Sultanhisar	2821831	3788400		9
+Mimoza Park	Bozhane Yolu 16, Beykoz	2927755	4113454	20	9
+Marmara Park	Çelebi Mehmet Cad. 33A, Esenyurt	2866008	4100924	19	9
+Bamboo Park	Bey Sokak 17, Nilüfer	2893341	4027066	32	9
+Ella Park	Atatürk kültür parkı No:10, Karacabey	2834748	4020488	2	9
+Serander Park	Beylikdüzü Kaymakamlık Yanı No:, Hürriyet Blv. 20/A	2866759	4098997	1	9
+Armoni Park	Halkalı Cd No: 130, Küçükçekmece	2879722	4100689	19	9
+Istinye Park	Katar Cd No:11, Sarıyer	2903330	4111039	19	9
+Fitness Park	Yunus Emre Cd. No:24, Çorlu	2779942	4115389	24	9
+Parking Empark	Molla Gürani Mahallesi Özel Vatan Caddesi Önü, Fatih	2894414	4101411	16	9
+Parking Empark	Kazım Orbay Caddesi 1/1, Şişli	2898180	4105464	16	9
+Parking Empark	Seyir Caddesi 1, Kağıthane	2900555	4108554	16	9
+Parole Cafe	İstiklal Cd. No:166/C, Beyoğlu	2897532	4103006	1	9
+Park Mandalin	Yakuplu Cd. No: 246, Şile	2984729	4112772	4	9
+Cihangir Park	Güneşli Sok, Beyoğlu	2898564	4103166	20	9
+Beer Park	Bozkurt Mah. Eşref Efendi Sok. No13/A Pangaltı, Şişli	2898627	4105094		9
+RAMS Park	Huzur Mh., Ali Sami Yen Spor Kompleksi RAMS Park, 34396, Sarıyer	2899105	4110346		9
+Hüni Parke	Levent Cd. No:36, Beşiktaş	2901763	4107884	33	9
+Künefe Park	Beyşehir Cd. NO:130 F, Selçuklu	3245031	3788012	33	9
+Park Afyon	2096 Sokak Güvenevler Mahallesi Mareşal Fevzi Çakmak Bulvari, Afyon	3055490	3875518		9
+Park West	Prof. Dr. Nusret Fişek Sokak 4D, Tepebaşı	3044937	3979043	19	9
+Coffee Parkour	2128. Sokak 14, Çankaya	3276783	3991118	2	9
+Risa Park	Mevlana Bulvarı 108, Çankaya	3281408	3990699	1	9
+Parze Doğaltaş	Güvenlik Caddesi 65A, Çankaya	3285294	3990342	33	9
+Maltepe Park	Tugay Yolu Cd. No:67, Maltepe	2916391	4091914	19	9
+Çiko Park	Mahallesi, 633/2. Sk. No:4/B, Gebze	2941997	4078735	32	9
+Akyaka Park	Dr. Adnan Büyükdeniz Cd. No: 7, Ümraniye	2911277	4103390	19	9
+Cansu Parke	Ayaz Sk. No: 94, Ataşehir	2914762	4098579		9
+Kurtkoy Paragon	Orkide Sok. No:5, Pendik	2930034	4093278		9
+Paris Petshop	Şehit eyüp öksüz caddesi no:28/D, Altındağ	3297019	3997085	33	9
+Sapanca Paradise	1502 sokak 16/A, Sapanca	3029420	4069331	4	9
+Park Forbes	27. Sokak 1, İskenderun	3616003	3659317	19	9
+Parlak Ayakkabı	Şehitler Cd. No:51, Şahinbey	3738837	3705981	33	9
+Novada Park	Çanakkale 18 Mart Caddesi 6, Haliliye	3879442	3716392	19	9
+Park Yirmiüç	Malatya Caddesi 68, Elazığ	3917486	3866556	19	9
+Çaykara Park	belediye sokak no 15, Çaykara	4024206	4074840	1	9
+Central Park Hotel	326. Sk. No:4, Ortaca	2864898	3683929	4	4
+Uğur Mumcu Parkı	Fethiye	2911547	3662498	20	4
+Parion House Hotel	Eski Hükümet Sk. No:5, Çanakkale	2640336	4015014	4	9
+Troy Park AVM	Troya Cd. No:2, Çanakkale	2641065	4012793	19	9
+Assos Park Hotel	Kadırga Koyu, Behramkale, Assos, No:8, Ayvacık	2637107	3949438	4	9
+Blue Paradise Apart	125. Sk. No:2, Marmaris	2824322	3683554	4	4
+Marmaris Park Hotel	İçmeler Mah. Atatürk Cad. No:60, Marmaris Park Otel	2824195	3681626	4	9
+Aegean Park Hotel	Kemal Seyfettin Elgin Blv. No:23, Marmaris	2825973	3684816	4	9
+The Corner Park Hotel	Akdeniz Blv, 603. Sk. No:2, Konyaaltı	3065705	3687443	4	9
+Karacan Park Hotel	Dalaman	2880012	3676268	4	4
+Hanuman Paragliding Turkey	Denizpark Cd. No: 11 B, Fethiye	2912519	3654480		9
+Mirage Park Resort	Ahu Ünal Aysal Caddesi No:29, Kemer	3055880	3665933	4	9
+Viking Park Hotel	Sahil Cd. No: 40, Kemer	3057565	3656907	4	9
+Selfie Park Antalya	1964. Sokak 37, Muratpaşa	3076097	3684870		9
+Lara Park Hotel	Lara Cd. No:198, Muratpaşa	3080566	3685030	4	9
+Grand Park Lara	Lara Caddesi 339, Muratpaşa	3087490	3685690	4	9
+Park Orman Restaurant	Dönme Mevkii Gedevet Yaylası, Alanya	3205700	3664013	1	9
+Ilıca Mangal Park	Mersin - Antalya Yolu, Manavgat	3138220	3680855	1	9
+İzmir Park AVM	Eşrefpaşa Cd. No:408, Konak	2712918	3840355	19	9
+Şevket Sabancı Parkı	4082. Sk. No:17, Bodrum	2725851	3699663	20	4
+Mavi Park Restaurant	Şevket Sabancı Parkı İçi No:34, Bodrum	2725803	3699467	1	9
+Yakamoz Beauty Park	2040. Sk. No:3, Karşıyaka	2708037	3846849		4
+Olimbera Yaşam Parkı	Orta Harmanlar Sokak 24, Edremit	2696083	3957753	1	9
+Hotel Paris Prestige	Alsancak, 1397. Sk. No:38 - 42, Konak	2714782	3842554	4	9
+Parkozak Kahvalti EVİ	Kozak Yaylası, Bergama	2715369	3917430	1	9
+Osman Öksüz Parkı	526/3. Sk. 1 A, Konak	2712448	3840328	20	4
+Yeni Park Restaurant	Ayyıldız Cd. No: 20/A, Adalar	2910036	4087723	1	9
+Bornova Buyuk Park	Pizza Tomato, Süvari Caddesi 15/B, Bornova	2721702	3846287		9
+Lezzet park kınık	Levent sok no:2/B, Kınık	2738179	3908636	1	9
+Aydın Park Otel	Mahallesi, İzmir Blv. No:37, Efeler	2784005	3783831	4	9
+Nazilli Atatürk Parkı	Nazilli	2832187	3791610	20	4
+Rüya Park AVM	Menteşe	2836971	3719289	19	4
+Vodafone Dijital Partner	Hazal Ishani, Hoca Ahmet Yesevi Cd. No:45046, Yenice	3232889	4120089		9
+No.9 Paradoxurus Coffee	Paşakonak Mahallesi, Tepealtı Konutları No:9, Bandırma	2795002	4034012	2	9
+Paradise Pizza Ataevler	Paradise Pizza, Gazi Cd. Ayyıldız Kent Sit. D:26/B, Nilüfer	2897234	4021928	1	9
+Park Residences Cadde	No:, Mehmet Seyda Sk. No:2, Kadıköy	2905458	4097694	4	9
+Espressolab Bursa Parkora	Odunluk Mah. Akpınar Cad. Parkora AVM H Blok No: 12, Nilüfer	2899918	4021046	2	9
+Alparslan Türkeş Parkı	37. Sk. No:3 70100, Karaman	3321766	3718568	20	4
+Respiro Park Hotel	Milli Egemenlik Cd. No:48 D:1, Büyükçekmece	2846249	4103321	4	9
+Land Park Hotel	E5, D-100 Güney Yan Yolu No:131, Avcılar	2873073	4098038	4	9
+Pardi Cafe Restaurant	Uğur Mumcu Bulvarı , Hanımeli Çiçeği Sokak 1/2, Bakırköy	2884049	4098547	2	9
+KITap Cafe Park	Çorlu Kitap Park	2781636	4115585	2	9
+Silivri Park Hotel	Sanatkarlar Cd. No:2, Silivri	2824381	4107534	4	9
+Parlak Resort HOTEL	17. Sokak 26, Demirköy	2798502	4187671	4	9
+Çatalca Park Restaurant	⁸Çatalca TR, Gökçeali Köyü Yolu No:35	2845288	4117331	1	9
+Parla Beauty İstanbul	İstanbul Cad. Pelin İş Hanı No:3 Kat:2 Bakırköy	2887464	4097855	33	9
+Güngören Park AVM	Org. Eşref Bitlis Cd, Esenler	2888375	4103179	19	9
+Samatya Küçük Paris	Gümüş Yüksük Sokak 3, Fatih	2893195	4099998	1	9
+Babel Park Hotel	Şht. Pilot Mahmut Nedim Sokağı No:3, Fatih	2894696	4101177	4	9
+Murat Paşa Park	Adnan Menderes Vatan Blv, Fatih	2894813	4101091	20	9
+Hotel Büyük Paris	Mesihpaşa Cd. No:49, Fatih	2895722	4100830	4	9
+Parlak Lazer Teknolojileri	Giyimkent 20. Sokak 14, Esenler	2887401	4107256		9
+Corner Park Suites	Merkez Mahallesi Abide-i Hürriyet Cad, Nakiye Elgün Sok. No:91, Şişli	2898588	4105762	4	9
+Kafe Park Karadeniz	Eyüp Sultan Bulvarı, Şeyh Raşit Cd. No: 76, Eyüpsultan	2892748	4104131	2	9
+Yeşilpınar Bölge Parkı	Yeşilpınar Mah, Eyüpsultan	2892111	4108125	20	9
+Vialand Tema Park	VİALAND, Şht. Metin Kaya Sk, Gaziosmanpaşa	2892195	4107101	32	9
+Gymstop Eyüp Park	Park AVM, Atatürk Blv No:6, Eyüpsultan	2892888	4107991	24	9
+Alibeyköy Osmanlı Parkı	Sevinç Caddesi 2, Eyüpsultan	2894698	4107398	20	9
+Park Çağlayan Hotel	Ekim Sokağı No:1, Kağıthane	2898113	4107409	4	9
+Park Fora Restaurant	Muallim Naci Cd. 54/A, Beşiktaş	2903416	4105406	1	9
+Parmahal Nuts Mall	Antalya-Denizli Karayolu Üzeri No:27, Serinhisar	2929741	3754193	19	9
+Park Prestij Otel	Nazifbey Sk. No:5, Burdur	3028116	3771957	4	9
+Watsons Istinye Park	Pınar Mah. Katar Cad. No:11 D:55 K:-2, İstinye Park AVM, Sarıyer	2903222	4110998	33	9
+Swatch Istinye Park	73 Katar Caddesi, Sarıyer	2903253	4111025	33	9
+Gölcük Tabiat Parkı	Mesciler Köyü, Bolu	3162969	4065627	20	9
+Eco Family Park	Beşkonak-Köprülü Kanyon, Manavgat	3118516	3717757	4	9
+Angel's Park Hotel	Ankara Blv. No:51, Merkezefendi	2909961	3778917	4	9
+Park Dedeman Denizli	2394 Sok No: D:4, Pamukkale	2911835	3781408	4	9
+Gököz Natural Park	Gököz Mahallesi Bursa Yolu Maremşah Yaylası	2921401	3994821	4	9
+Salon Lidya Park	Karadağ Sk. No:37 Z02, Odunpazarı	3049116	3975708		9
+Park Dedeman Eskişehir	Bayraktepe Sokak 4, Odunpazarı	3049901	3975882	4	9
+Park Kumpir Center	Porsuk Blv no:35/B, Odunpazarı	3051447	3977774	3	9
+Sarnıç Park Avm	Ahmet Taner Kışlalı Mah. 2902. sokak çayyolu sarnıç park avm çayyolu, Çankaya	3268755	3988000	19	9
+Paris Kuafor Beysupark	S.Saltoğlu Blv, Beysupark Beysupark AVM D:209/36, Çankaya	3270588	3987719	33	9
+Çukurova Park Otel	İnönü Cd. no:99, Seyhan	3532197	3698993	4	9
+Wedding Panorama Park	Suna Kan bulvarı no: 37/A, Çukurova	3526893	3706691		9
+New Park Hotel	Mh, Ziya Gökalp Cd. No:58, Çankaya	3286303	3992441	4	9
+Asrin Park Hotel	Dikmen Cd 843. Sokak, Çankaya	3281749	3986365	4	9
+Vadi Park Cafe	Etap Sonu, Dikmen Vadisi, Dikmen Cd No:1, Çankaya	3284386	3989126	2	9
+İldem Park Outlet	Günsazak Cd. No:65, Melikgazi	3560588	3878646	19	9
+Büyükhanlı Park Hotel	Simon Bolivar Blv No:34, Çankaya	3286202	3987885	4	9
+Şelale Garden Park	Novadarı Cd. No:6, Gemlik	2913940	4044589	2	9
+Bursa Şelale Park	Cebel Cd No:1, Yıldırım	2913734	4017880	1	9
+Yalova Dental Park	Gazi Paşa Cd. No:14/2, Yalova	2926837	4065804	6	9
+Paradise Island Hotel	Fatih Sultan Mehmet Cd. No:324, Darıca	2934268	4078841	4	9
+Aslan Park Tuzla	Balıkçılar Sk. U Blok No:20 D:U, Tuzla	2931785	4081817	32	9
+ViaSea Tema Park	Balıkçılar Sokak 20, Tuzla	2931705	4081850	32	9
+Tuzla Karting Park	Şelale Eğitim Parkı, Aydınlı Yolu Cd. No:43/D, Tuzla	2931820	4085857		9
+Cafe De Paris - Suadiye	Plaj Yolu Sk. No:27, 34740 No:27, 34740, Kadıköy	2908068	4095639	1	9
+Millî Hakimiyet Parkı	İnönü Cd. No:19, Kadıköy	2907998	4097919	20	9
+Mami park cafe	Hürriyet Cd. no:43/A, Gebze	2943759	4080015	20	9
+Bostancı Amusement Park	Mehmet Şevki Paşa Cd. No:8, Kadıköy	2910131	4095689	32	9
+MACFit Çengelköy Park	Bosna Bulvarı, Mahallesi No:99, Üsküdar	2907760	4104243	24	9
+Paradise Spor Center	Okul Cd. No:54, Beykoz	2908677	4109419	24	9
+Decathlon Maltepe Park	Tugay Yolu Cd. No:34846, Maltepe	2916397	4091926	33	9
+MediaMarkt Maltepe Park	Park, Tugay Yolu Cd. No:67, Maltepe	2916398	4091890	33	9
+Intercity İstanbul Park	İstanbul Park F1 Pisti, Göçbeyli Bulvarı, Tuzla	2940500	4095166	20	9
+Synosse Park Hotel	dünya caddesi no 22, Beykoz	2921406	4111041	4	9
+Akar Şelale Park	Beykoz Cd. No:40	2925187	4112422	1	9
+Flamingo Park Sakarya	Ahiler Sokak 14, Pamukova	3001230	4046079	32	9
+Abant Park Restaurant	Abant Çayırbıçkı Mevkii, Abant Yolu 16. Km, Bolu	3133821	4063750	1	9
+Anktalya Aqua Park	16, 2113. Cd, Yenimahalle	3272432	3999035	24	4
+Park Balık Çekmeköy	Şehit Ünal Kalafat Caddesi 32, Ümraniye	2917984	4101173	1	9
+Bursa Park İskender	Şht. Ömer Halisdemir Blv No:85, Keçiören	3287513	3996863	1	9
+Parlaten Güzellik Salonu	Sakızağacı Caddesi 76, Keçiören	3286110	3999908	33	9
+Grand Park Hotel	İnönü Cd. No:60, Çorum	3495057	4054508	4	9
+Özkum Park Restoran	Özkum Cd. No:13, Sapanca	3027059	4069539	1	9
+Amasya Park AVM	Mustafa Kemal Paşa Cd. No:154, Amasya	3582103	4065008	19	9
+Green Park Camping	Yolu, Şile	2982312	4114096		9
+Kelesler Park Otel	Süheyla Erel Sk. No:2 D:1, Ereğli	3142472	4127687	4	9
+Mustafa Durgun Parkı	Park Sk, Kozlu	3173196	4143179	20	9
+Armoni Park Otel	Güven Sk. No:18, Kastamonu	3376840	4135508	4	9
+İskenderun Millet Park	İskenderun	3616379	3658733	20	4
+Erzin Atatürk Parkı	Ataturk caddesi, Erzin	3620226	3695494	20	9
+Bahçe Park Otel	Bahçe	3656769	3719164	4	4
+Yılmazoğlu Park Otel	Adnan İnanıcı Cd. No:36, Şehitkamil	3733242	3707915	4	9
+Ayvaz Park Hotel	Asil Nadir Sk No:50, Niksar	3695329	4058065	4	9
+Cakirtepe Pelit Park	Pelitlik Sk. No:36, Ünye	3728618	4113973	1	9
+Sanko Park AVM	Mareşal, Fevzi Çakmak Blv, Şahinbey	3736298	3706339	19	9
+Villa Park Pansiyon	Uzunöz Köyü Yolu, Bartın	3235553	4165345	4	9
+Cevizaltı Cafe Park	Bilek Mah. 41.Nolu Sk, Eski Nizip Yolu No:6, Gaziantep	3753729	3712708	2	9
+Park Dedeman Adıyaman	20155. Sokak, Adıyaman	3830587	3776671	4	9
+Adıyaman Park AVM	2819. Sokak 70, Adıyaman	3823877	3775047	19	9
+Park Dedeman Elazığ	Kulu Öztürk Sokak 41, Elazığ	3921674	3866778	4	9
+Park Dedeman Mardin	Ömerli Cad No:29, Artuklu	4075659	3732772	4	9
+Batman Park Avm	Turgut Özal Blv, Batman	4113137	3790388	19	9
+Park Vadi Hotel	İnönü Caddesi Nebi Cami Mahallesi No: 1 / Dağkapı, Sur	4023656	3791488	4	9
+Fidan Park Hotel	Aydın Doğan Cd, Kelkit	3943607	4013218	4	9
+Temel Park Otel	Cemiyet Sk. NO :02, Akçaabat	3956986	4102227	4	9
+Hanzade Park Hotel	Yeni Sk. No:1, Akçaabat	3959765	4101491	4	9
+Usta Park Hotel	Şht. İbrahim Karaoğlanoğlu Caddesi 6, Ortahisar	3973282	4100569	4	9
+Park Dedeman Trabzon	Kaşüstü Mahallesi, Devlet Karayolu Cd No:49, Yomra	3984366	4096147	4	9
+Colonia Park Otel	Şehir Merkezi, Ptt Cd, Şebinkarahisar	3842363	4028813	4	9
+Siirt Park AVM	1757. Sk. No:10 D:30, Siirt	4192581	3793685	19	4
+Tatvan Park Hotel	Cumhuriyet Caddesi 152, Tatvan	4228647	3849451	4	9
+Saklıkent Natural Paradıse Restaurant	Saklıkent Mevkii, Seydikemer	2940166	3647146	3	9
+Pars Rent A Car	Şehitler Cd. No:47 D:K, Kaş	2941436	3626578		9
+Ulupinar Premium Park Restaurant	Ulupınar, mahallesi merkez sokak No: 52, Kemer	3043099	3644997	1	9
+Robert's Coffee Atatürk Parkı	Konyaaltı Caddesi 25, Muratpaşa	3068985	3688414	2	9
+Anadolu Park Wedding & Event	"Serik Cad, Aksu Çıkışı"	3083531	3694755	1	9
+Lagün Park Cafe Restaurant	Tenis Kortları, Erdemoğlu Blv. no:109/A, Erdemli	3431955	3660418	2	9
+Side West Park Hotel	Evrenseki, Manavgat	3133887	3681319	4	9
+Park Dedeman MersİN Hotel	Gazi Mustafa Kemal Blv. No:503, Yenişehir	3456875	3677424	4	9
+Popeyes - İstinye Park Avm	Şehit Binbaşı Ali Resmi Tufan Cd No:3, Balçova	2706751	3839846	1	9
+Paragadi Bodrum Balık Restaurant	sahil seridi kume evleri no:15, Bodrum	2734749	3713021	1	9
+Sihir Oyun Parkı ve Cafe	Adatepe Mah .28/4 Sokak No:2A Evka-1 Yokuşu, Buca	2718549	3839013		9
+Park İzmir Sürücü Kursu	6070/1. Sk. No:8/B, Karşıyaka	2711118	3847505	10	4
+Park Inn by Radisson Izmir	Cumhuriyet Blv No:124, Konak	2713330	3842714	4	9
+MediaMarkt İzmir Park AVM	Eşrefpaşa Cd. Park AVM No:408, Konak	2712897	3840363	33	9
+İzmir Opel Yedek Parça	346. Sk. 2.Sanayi Sitesi No:2A, Bornova	2719157	3844495	33	9
+Park Bornova Outlet Center	Ankara Cd. No:192, Bornova	2724689	3845687	19	9
+Mavi Inci Park Otel	Yalı Mah. Neyyire Sıtkı Cad. No:5, Erdek	2778898	4039663	4	9
+VM Medical Park Bursa	Fevzi Çakmak Cd. No:76, Osmangazi	2906056	4019290	5	9
+Köşebaşı Bursa - Podyum Park	Podyum Park, Nilüfer Hatun Cd	2897053	4022636	1	9
+Swatch Marmara Park Mall	33A Çelebi Mehmet Caddesi, Esenyurt	2866010	4100928	33	9
+Happy Moons Marmara Park	Mevlana Mah. Çelebimehmet Cad. No:33A Marmarapark AVM No:C409, Esenyurt	2865749	4101041	1	9
+Park Antik Bahce Mobilyalari	D100 Üzeri No:84, Büyükçekmece	2854765	4101501	33	9
+Tavuk Dünyası Armoni Park	Tevfik Bey Mahallesi Halkalı Caddesi No:130, İstanbul	2879680	4100700	1	9
+Orjin Fitness Kubist Park	Avrupa Cd. No:108 K2 D453, Beylikdüzü	2862487	4100807	24	9
+Şehit Erol Güney Parkı	İstasyon Cd. No:108, 39200, Babaeski	2708920	4144038	20	9
+Grand Park Hotel Corlu	Çalışkan Sk. No:9, Çorlu	2779690	4116227	4	9
+Fuat Oto Yedek Parca	İKİTELLİ O.S.B. ESENLER SANAYİ SİTESİ ORTAKLAR İŞ MERKEZİ, A BLOK, Başakşehir	2880108	4108001	33	9
+Çatalca Duru Park Piknik	Muşmula Değirmen Sokak no:33/1, Çatalca	2844877	4122155		9
+Sirkeci Park Hotel Istanbul	Ebussuud Cd. no:24, Fatih	2897677	4101271	4	9
+Parfe Mio Cafe Bistro	Batuhan Çıkmazı Sokak 1, Kadıköy	2903826	4100624	2	9
+The Parma Hotel & Spa Taksim	Abdülhak Hamit Caddesi 22, Beyoğlu	2898380	4103883	4	9
+Üsküdar Park Cafe ve Restaurant	Şenol Güneş Parkı, Üsküdar	2905986	4103791	2	9
+ZEGNA - Istinye Park Istanbul	İstinye Park AVM Katar Cad, Sarıyer	2903718	4111130	33	9
+Garanti Beyşehir Sube Paramatigi	Antalya Cd No:22, Beyşehir	3172559	3767859	12	9
+Gherdan Park Hotel-Konya	Konya Aktar, Doç. Dr. Halil Ürün Caddesi 23/AE, Selçuklu	3249740	3794767	4	9
+Yörükoğulları Banaz Park Otel	Kılınç Aslan Sk. No:15, Banaz	2975494	3873932	4	9
+Akşehir Park Hayat Hastanesi	İstasyon Blv. No:119, Akşehir	3143220	3836510	6	9
+Ak Parti İlçe Başkanlığı	Yunus Emre Cd. No:74, Odunpazarı	3052496	3977151		9
+Özel Parkhayat Kütahya Hastanesi	Dumlupınar Blv. No:26, Kütahya	3002881	3939493	5	9
+Afyon Masal Dunyası Parkı	Masal Parki, Afyonkarahisar	3052972	3878299	32	9
+Medical Park Seyhan Hastanesi	Mustafa Kemal Paşa Blv. No:15, Seyhan	3531529	3700455	5	9
+Adana Şirin Park Otel	Turhan Cemal Beriker Blv. no:17, Seyhan	3532740	3699141	4	9
+Medical Park Adana Hastanesi	61033 Sok No: 1, Seyhan	3532412	3699427	5	9
+Yıldız Park Wedding Halls	Yerel Sk. No:11, Sincan	3256399	3995920		9
+Şelale Park Düğün Salonu	Çimşit Muhtarlığı Yanı, Çimşit Küme Evleri No: 346/346 B, Sincan	3255340	3994826		9
+Emirgan Sütiş Park Zirve	Park, Zirve, 82046. Sk. No:24/A, Çukurova	3530311	3705728	2	9
+Parlak Zihinler Çocuk Akademisi	636. Cadde 11C, Çankaya	3284099	3985080	10	9
+Park Dedeman Kızılay Ankara	Meşrutiyet Mahallesi, Ziya Gökalp Cd. No:8, Çankaya	3285571	3992070	4	9
+Bağlaraltı Sarıkamış Şehitleri Parkı	Eflak Cd, Yıldırım	2913208	4018575	20	9
+Vaha Park Dugun ve Davet	Kaplan Cd. No:105, Darıca	2937818	4075787		9
+Joker Cafe & Oyun Parkı	1051/1. Sk. No:15, Gebze	2944309	4080509	2	4
+Dumankaya İkon Koşu Parkuru	Ercüment Batanay Cad, Ataşehir	2908363	4099271		9
+Park Adana Et Kebap	Meriç Cd. 3-1 C, Ataşehir	2911772	4099075	1	9
+Park Adana Et & Kebap	Çavuşbaşı Cd. No:98, Çekmeköy	2917647	4104940	1	9
+Park Inn by Radisson Kavacik	Ertürk Sk. No: 1, Beykoz	2909494	4109303	4	9
+Haci Arif Simsek Parki	Ümraniye	2909911	4101276	20	4
+Latte Park Nargile Cafe	Bosna Blv. No:5, Sultanbeyli	2926198	4096914	2	9
+Medical Park Ankara Hastanesi	Kent Koop Mah 1868. Sok, Batıkent Blv. No:15, Yenimahalle	3270967	3996639	5	9
+MediaMarkt AHL Park AVM	Kerebi Gazi 1. Sokak, Çorum Merkez	3494743	4054459	33	9
+Tree Tops Park Hotel	Yakuplu Cd. Mevkii Yeniköy Altı No:6 Ağva, Şile	2984990	4112214	4	9
+Karasu Aqua Park Otel	Ankara Cd. No:211, Karasu	3072666	4109167	4	9
+Çevrikköprü Park / Mangal keyfi	Kastamonu Hayat Pıde, Alpaslan Caddesi 4G, Karabük	3276568	4121653	1	9
+Atatürk Kültür Parkı Restaurant	Zübeyde Hanım Blv. No:87, Gümüşhacıköy	3521915	4088125	1	9
+Burger King - Park Forbes	Park Forbes AVM, Atatürk Blv. No:97/1, İskenderun	3615984	3659334	3	9
+Kalipso Park Butik Otel	Maşuklu Mahallesi, Ataturk Caddesi, Vali Utku Acun Parkı No:14, Antakya	3618315	3622387	4	9
+Park Inn by Radisson Samsun	Akal Sk. No:9, Tekkeköy	3645093	4122718	4	9
+Adanis Park Termal Otel	Ali Rıza Kısakürek Caddesi No:80, Onikişubat	3665963	3755153	4	9
+The Green Park Hotel Sivas	Toptancılar Cd. No:1, Sivas	3699651	3973568	4	9
+Devr-i Alem Para Muzesi	Hasırcı Sk, Şehitkamil	3738202	3706463	21	9
+Ulus Doğa Park Otel	Ulus	3264385	4158046	4	4
+Özel Malatya Park Hospital	Şefik Tugay Cd. No:15, Battalgazi	3832976	3834489	5	9
+Siverek Paris Düğün Salonu	Esmerçayır Mh, Siverek	3933383	3776016		9
+Mavişehir Park Cafe & Restaurant	Midyat Yolu 3.Km. otogar Karşısı Mavişehir Konutları, Artuklu	4075511	3733156	3	9
+Medical Park Ordu Hastanesi	Şht. Ali Gaffar Okkan Cd. No:9, Altınordu	3790510	4097828	5	9
+Sarıgerme Paradise Restaurant Bar and Cafe	Cumhuriyet Cd No:55/A, Ortaca	2870332	3671326	1	9
+Orka World Hotel & Aqua Park	Atatürk Cd. No:86, Fethiye	2915030	3657607	4	9
+Patara Green Park Restaurant & Camping	Plajı Seydikemer/	2922716	3632894		9
+Şah inn Paradise Tatil Köyü	Kazım Yeşil Cd, Kumluca	3032311	3630081	4	9
+Queen's Park Le Jardin Hotel	Sahil Caddesi 7, Kemer	3057931	3657084	4	9
+Sedir Park Bungalow Butik Otel	D400 No:17, Antalya	3218639	3638968	4	4
+VM Medical Park Mersin Hastanesi	Gazi Mustafa Kemal Blv. No: 676, Mezitli	3454454	3675924	5	9
+Crystal Paraiso Verde Resort & SPA	36. Sk. No:2, Serik	3116357	3683441	4	4
+Horus Paradise Luxury Resort Hotel	İnönü Blv. No:35-1 D:1, Manavgat	3138747	3678508	4	9
+Burger King - Saya Park Avm	Kipa AVM, Hüseyin Okan Merzeci Blv No:759, Yenişehir	3455300	3676828	3	9
+Burger King - Küçük Park Süvari	175. Sk. No: 1/A, Bornova	2721237	3846119	3	4
+Lion Park Suites and Residence Hotel	Ali İhsan Paşa Blv. No:9, 09100, Efeler	2781932	3785022	4	9
+Burger King - Özdilek Park Avm	Özdilek Park AVM, Alaaddinbey Cd. No: 307 Kat: 2, Nilüfer	2891848	4021253	3	9
+Menteşe Belediyesi Park Ve Bahçeler Müdürlüğü	Uğur Mumcu Bulvarı, Menteşe	2836779	3720047		9
+Soylu Orman Urunleri - Soylu Parke	Dereboyu Cd Beysan Sanayi Sitesi No: 42/1, Beylikdüzü	2868286	4099558	33	9
+Garanti BBVA Parseller Avcilar Subesi	Firuzköy Blv. No: 95/A, Avcılar	2871101	4100164	12	9
+Ziraat Bankası Parseller/İstanbul Şubesi	Mustafa Kemal Paşa Mahallesi İstiklal Caddesi No: 56 A 34320 Avcılar, İstanbul	2870824	4099947	12	9
+Garanti Kurtulus Sube-2 Paramatik	Kurtuluş Cd. 17/A, Şişli	2898381	4105176	12	9
+Park Hyatt Istanbul Macka Palas	Bronz Sk. No:4, Şişli	2899386	4104738	4	9
+Nusr-Et Steakhouse Istinye Park	Pınar Mah. Katar Cad. No: 11/515 İstinye Park AVM Sarıyer	2903293	4111059	1	9
+Prof. Dr. Veysel Eroğlu Parkı	1469 Sokak, Afyonkarahisar	3051218	3877456	20	9
+Parladent Ağız ve Diş Sağlığı Polikliniği	Park Apt, Mustafa Kemal Paşa Blv. 24/A, Melikgazi	3550135	3871646	6	9
+MOP American Car Auto Parts	2536. Sk. No:14, Etimesgut	3271583	3993453	33	4
+Park Inn by Radisson Ankara Çankaya	Alexsander Dubçek Cd. no: 7, Çankaya	3285334	3986478	4	9
+Kayseri Park Alışveriş ve Yaşam Merkezi	Org. Eşref Bitlis Bulvarı 10, Melikgazi	3551819	3872713	19	9
+Tavuk Dünyası Kayseri Park Avm	Mustafa Kemal Paşa Blv. No:24, Melikgazi	3551732	3872657	1	9
+Ak Parti Yıldırım İlçe Başkanlığı	Ankara Yolu Caddesi 164, Yıldırım	2908890	4019142		9
+Garanti E-5 Bostanci Sube Paramatik	Değirmen Yolu Cd. 21/A, Ataşehir	2910839	4096247	12	9
+Park Inn by Radisson Istanbul Atasehir	Kıble Sok. No:25, Ümraniye	2914388	4099710	4	9
+AK Parti Çekmeköy İlçe Başkanlığı	Şahinbey Caddesi 103, Çekmeköy	2919417	4102343		9
+Usta Dönerci - Ahl Park Avm	Kerebi Gazi 1. Sk. No:7, Çorum	3494840	4054469	3	9
+Karasu Green park cafe ve restaurant	Yenimahalle, Karasu	3064561	4111620	2	9
+Arasta Park Alışveriş ve Yaşam Merkezi	Akasyalar Cd. No:24, İzmit	2997640	4076641	19	9
+Park Esentepe Cafe Bistro Restaurant	Esentepe Mesireliği, Gerede	3219096	4080637	1	9
+Kıyı Park Cafe Restaurant Beach	Prf. Dr. İskender Sayek Caddesi No:37/A, Arsuz	3589129	3641356	2	9
+Park Sante Saglikli Yasam Klinigi	Başkonuş Cd, Onikişubat	3687916	3758540	33	9
+Eye Ayintap Park Medical Center	Tüfekçi Yusuf Blv. No:181, Şehitkamil	3739447	3707117	5	9
+Media Markt Malatya Park AVM	Park AVM, İnönü Cd. No:178, Yeşilyurt	3829672	3834858	33	9
+Tavuk Dünyası 02 Adıyaman Park	Yeni Sanayi Mahallesi 2890. Sokak No:161, Adıyaman	3823859	3775020	1	9
+Ceylan Karavil Park Urfa Bulvari	470. Sk. 13 A, Kayapınar	4017099	3792863	19	4
+Opcar Opel and Chevrolet Service and Spare Parts	5006. Sk. No:103, Kepez	3064211	3692278	27	4
+Ecem Opel Orjinal Çikma Yedek Parça	5037. Sk. No:30, Bornova	2719048	3844176	33	4
+Park Inn by Radisson Istanbul Ataturk Airport	Fatih Cd. No:99, Küçükçekmece	2880584	4102947	4	9
+Garanti Emlak Konut Şube-2 Paramatiği	Salih Omurtak Cd. No: 164/A, Çorlu	2780563	4115864	12	9
+Park Inn by Radisson Istanbul Airport, Odayeri	Selçukbey Sk. No:27, Eyüpsultan	2885462	4123714	4	9
+Murat Ticaret Madeni Yag ve Yedek Parca	Karakaş Sk. No:42, Selçuklu	3251950	3793074	33	9
+Ditas Dogan Yedek Parca Imalat ve Teknik A.S.	Kayseri Yolu No:3, Niğde	3470512	3797662		9
+Park Inn by Radisson Yalova City Center	Fahri Tuna Cadessi No. 2, Yalova	2927001	4062888	4	9
+The Green Park Pendik Hotel & Convention Center	Erol Kaya Cd No:204, Pendik	2925127	4087282	4	9
+Ali Baba Life city steak park	Saray Cd. No:111, Çekmeköy	2923575	4103911	1	9
+Prof. Dr. Mete Duren Tiroid Guatr ve Paratiroid	Akaretler Süleyman Seba Cad. 4 No:58, Beşiktaş	2899920	4104277	6	9
+Mavi Rafting Adventure Park & Bungalov Köprülü Kanyon	Köprülü Kanyon, Manavgat	3118205	3718141		9
+Çetinler Sürücü Ve Operatörlük Kursu Trafik Eğitim Parkı	Beykoz Cad Cumhuriyet Koy Beykoz, İstanbul	2926775	4113342	20	9
+MMM Migros - Sanko Park AVM Gazıantep Şubesi	61002 Nolu Cd No:3, Şahinbey	3736067	3706307	17	9
+Rixos Park Belek - The Land Of Legends + Nickelodeon Theme Park Access	Turban Cd No:31, Serik	3108113	3684293	4	9
+Particimiz	Yapı Kredi Bankası-Halk Bank Yanı, Atatürk Blv. No:118 D:1, Bodrum	2738617	3705055	33	9
+ParsFit	3522. Sk, Tarsus	3489093	3691391	24	4
+Parsapart	Pamukkale Caddesi 52, Nilüfer	2883836	4022524		9
+ParkOra	Akpınar Caddesi 12, Nilüfer	2899907	4021214	19	9
+parasutcoffee	Sahil Caddesi 90, Arnavutköy	2870214	4133406	2	9
+Parima	Eski Çırpıcı Yolu Sokak 8, Zeytinburnu	2890256	4101327		9
+ParkDental	Prof. Dr. Turan Güneş Caddesi 140F, Zeytinburnu	2889415	4099200	6	9
+Parkinoks	Turhan Cemal Beriker Blv, 48057. Sk. NO: 5, Seyhan	3527121	3699671	1	9
+Paradiseagvaotel	Yakuplu Caddesi 21, Şile	2985388	4113788	4	9
+Şehitler Parkı	61/A, 2447. Sk, Kepez	3070763	3691920	20	4
+Şehitler Parkı	Ali Zühtübey Sk, Sultanhisar	2815912	3788995	20	9
+Şehitler Parkı	Atatürk Blv. No:114, Nazilli	2833620	3791866	20	9
+Ege Park	Mithatpaşa Caddesi 44, Balçova	2704410	3839514	19	9
+Medical Park	Dumlupınar Cd No:1, Tarsus	3488350	3690857	5	9
+Parion Spa	Demircioğlu Cd. NO:132, Çanakkale	2641377	4014532	33	9
+PAREA Restaurant	Zeytinli Köyü No:13, Gökçeada	2587565	4018968	1	9
+Adalet Parkı	Barış 1. Sk, Ayvacık	2660258	3954975	20	9
+Parna Hotel	Mithatpaşa Mh. Mevlana Cd. 1. Sk. No:3 Cunda, Ayvalık	2666208	3933212	4	9
+Paragon Avm	"Ali Çetinkaya Mahallesi, Atatürk Caddesi No:77", Ayvalık	2671809	3933316	19	9
+Belediye Parkı	Gördes	2828810	3893511	20	4
+Belediye Parkı	Alpullu Cd. No:7, Hayrabolu	2710654	4121392	20	9
+Cafe Park	Hürriyet Meydanı Park Otel No:6, Alanya	3199710	3654171		9
+Atatürk parkı	Keşan	2663076	4085509	20	4
+Atatürk Parkı	Menekşe Sk. No:6, Avcılar	2872163	4097868	20	9
+Park restaurant	M. Akif Ersoy Cd. No:1, Bandırma	2795517	4034730	1	9
+Değirmen Park	Beykoz Cd. no:48/C	2925835	4112719	1	9
+Cumhuriyet Parkı	78196. Sk. No:8, Çukurova	3528519	3705023		4
+Park Cafe	Gazi Mustafa Kemal Bulvarı 48/1, Konyaaltı	3063161	3686781	2	9
+Park Cafe	Kemal Sonunur Parkı içi, Şeyh Şamil mah. Sakarya Zaferi cad, Eryaman, Etimesgut	3262175	3999483	2	9
+Ördekli Park	Süleymanbey Sk. No:8, Çankaya	3284341	3992652	20	9
+Aktur Park	Atatürk Blv. No:4, Antalya	3065927	3688468	32	9
+Saruhan Parkı	2202. Sk. No:2, Şehzadeler	2742791	3860977	20	4
+Doğa Parkı	Doğa Parkı, Gölbaşı	3765151	3778650	20	9
+Matruşka Park	Boğaçayı Caddesi 1, Konyaaltı	3061688	3685121		9
+Kuğulu Park	26. Sk. No:4, Karaman	3321590	3718275	20	4
+Kuğulu Park	Kuğulu Park, Çankaya	3286028	3990204		9
+Partmezzo Residence	Yeni Mahalle 424 sok . No .9, Kemer Belediyesi	3054819	3660152	4	9
+Olympos Park	Kiliseyakası Sokak 192, Kumluca	3044295	3638966	4	9
+Saadet Partisi	MURAT PAŞA MAH. 561. SK HASAN BIÇAKCI İŞHANI NO: 1/56 KAT. 7, Muratpaşa	3070107	3689424		9
+Fasil Park	Muratpaşa	3070296	3688593		4
+Paris in Paris	Xl Burger, Atatürk Caddesi 40B	3071181	3687610	33	9
+Falez Parki	Lara Cd. No:21, Muratpaşa	3071831	3687020	20	9
+Sera Park	göller yolu caddesi no:65, Muratpaşa	3074499	3686995	1	9
+Paradise Restaurant	İmaret Sk. 14a, Muratpaşa	3070683	3688659	24	9
+Paradise Restaurant	Rıhtım Cd. 25/A, Beyoğlu	2897625	4102192	1	9
+Antalya Park	Palmiye Sk. No:14, Aksu	3080688	3694054		9
+Parlayüksel İlkokulu	Alanya	3200803	3655193	10	4
+Parlatan Motor	İnönü Blv. No:91, Silifke	3393433	3637591	33	9
+Pars GYM	Celal Bayar Cd. no:86/14, Silifke	3393511	3638445	24	9
+Şairler Parkı	212. Sk. No:3, Alanya	3210464	3648110	20	4
+Şairler Parkı	Vişnezade Mah. Süleyman Seba Cad, Beşiktaş	2900027	4104217	20	9
+Park Plaza	Eski Büyükdere Cd. No:14 Kat 11, Sarıyer	2901820	4110806		9
+Party Concept	Orhan Gazi Caddesi 13, Manavgat	3144221	3678527	33	9
+Dostluk Parkı	Söğütlü Çayır Cad, Söğütlü Çeşme Sok, Üsküdar	2908076	4101639	20	9
+Yasam Park	6000. Sk, İzmir	2707831	3835999		4
+Gardenia Park	Atatürk Mah. Klaros Bulv, Değirmendere Köyü No:250, Menderes	2715455	3812975	1	9
+Park Pide	Karakızlı Sk. No:3/A, Narlıdere	2702690	3839034	1	9
+Mandalina Park	394 Sok Güzelbahçe	2686964	3837025	1	9
+Nobili Park	Sakarya Cd. No:137, Balçova	2704284	3838750	1	9
+Park Renna	48. Sk. No:3, Seferihisar	2683712	3819532	20	4
+Şirinyer Park	İnkılap Şirinyer, Park İçi Yolu, Buca	2715100	3839181	20	9
+Paris Kuaför	50. Yıl Cd. No:18, Kuşadası	2726410	3785955	33	9
+Paris kuaför	Zübeyde Hanım Cd. 23/A, Uşak	2940212	3867624	33	9
+Paris Kuafor	Paris Kuaför Panora AVM, Turan Güneş Blv. No: 182/291, Çankaya	3283138	3984787	33	9
+Mevlana Parkı	Mevlana Cd. No:59, Bağcılar	2884251	4103593	20	9
+Mevlana Parkı	Yonca Sk. No:1, Ümraniye	2909048	4102736	20	9
+Paribu Cineverse	İstinye Bayırı Cad, İstinye Park AVM No:11, Sarıyer	2903257	4111032	25	9
+Paris Hotel	Cumhuriyet Cd. No:162, Kilis	3711779	3671664	4	9
+Cafe de Paris	Porsuk Blv Eğri Sk No:24, Tepebaşı	3051559	3977777	2	9
+Gülüş Parfümeri	1437. Sk. No: 8/C, Konak	2714417	3843486	33	4
+Rue de paris	2132/2. Sokak 7A, Bayraklı	2717588	3845937	33	9
+Gençbay Parke	Havran	2714967	3957428		4
+Parkfit Fitness	Eşrefpaşa Cd. Park AVM No:408 Kat:4, Konak	2712918	3840359	24	9
+Tadım park	Süvari Cd. No:57, Bornova	2721226	3846054	3	9
+Park Biraver	Süvari Cd. No:68/A, Bornova	2721210	3846055		9
+Şehir Parkı	Biga	2724481	4023005	20	4
+Star Park	Yavuz Sultan Selim Bulvarı 116, Beylikdüzü	2862726	4101613	32	9
+Nova Park	İstikbal Cd, Batman	4113753	3790030	33	9
+Alay Parkı	İbni Melek Cd. No:22, Tire	2773062	3808570	20	9
+Turistik Park	1953. Sk. No:6, Efeler	2784335	3784649	2	4

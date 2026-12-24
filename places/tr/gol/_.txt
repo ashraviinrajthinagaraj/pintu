@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_62_81 3_55_73 3_64_75 3_67_81 3_65_79 3_61_79 3_55_82 3_53_76 3_52_80 3_72_82 3_51_80 3_53_79 3_57_82 3_53_78 3_69_73 3_53_81 3_70_74 3_61_73 3_52_79 3_63_81 3_69_75 3_52_81 3_66_77 3_67_77 3_55_76 3_73_80 3_53_83 3_53_82 3_52_83 3_56_73 3_83_82 3_63_73 3_61_74 3_57_73 3_71_75 3_59_77 3_59_81 3_57_81 3_78_81 3_58_80 3_82_79 3_59_72 3_59_73 3_65_80 3_58_82 3_58_81 3_58_73 3_70_77 3_86_76 3_72_72 3_80_81 3_87_79 3_58_72 3_60_81 3_60_72 3_63_75 3_62_73 3_56_76 3_60_73 3_62_77 3_64_73 3_55_81 3_54_76 3_58_75 3_86_79 3_65_73 3_86_81 3_86_82 3_85_82 3_66_72 3_74_74 3_68_72 3_66_73 3_68_73 3_64_72 3_55_79 3_62_74 3_71_73 3_70_73 3_79_81 3_82_75 3_54_81 3_55_75 3_54_74 3_54_75 3_54_73 3_60_75 3_56_74 3_54_77 3_71_77 3_68_78 3_61_82 3_67_82 3_53_77 3_54_80 3_54_79 3_62_82 3_54_78 3_55_74 3_72_77 3_73_82 3_62_75 3_74_73 3_55_77 3_56_82 3_61_81 3_59_75 3_57_76 3_56_75 3_55_78 3_57_74 3_59_80 3_58_78 3_55_80 3_57_77 3_56_77 3_56_78 3_57_78 3_58_77 3_56_79 3_57_80 3_56_80 3_63_76 3_57_75 3_80_75 3_85_80 3_72_73 3_77_74 3_75_80 3_58_74 3_54_82 3_60_78 3_54_83 3_55_83 3_81_74 3_88_79 3_73_79 3_59_74 3_75_75 3_68_82 3_84_77 3_60_74 3_61_75 3_65_82 3_63_74 3_64_74 3_66_75 3_67_75 3_65_75 3_58_76 3_60_76 3_60_77 3_59_78 3_59_76 3_59_79 3_58_79 3_60_79 3_61_76 3_62_76 3_61_77 3_61_78 3_62_78 3_62_79 3_64_76 3_64_79 3_65_78 3_65_76 3_66_74 3_65_74 3_68_74 3_69_74 3_73_75 3_65_77 3_66_76 3_67_76 3_68_76 3_68_75 3_69_76 3_69_77 3_70_76 3_70_75 3_71_72 3_71_74 3_69_81 3_68_77 3_67_78 3_66_78 3_68_79 3_70_79 3_71_78 3_67_79 3_78_73 3_66_79 3_69_79 3_78_77 3_78_82 3_66_81 3_60_80 3_59_82 3_61_80 3_63_80 3_62_80 3_64_81 3_65_81 3_64_80 3_71_82 3_66_80 3_68_80 3_67_80 3_70_81 3_71_81 3_69_80 3_60_82 3_63_82 3_64_82 3_66_82 3_69_82 3_70_82 3_70_80 3_75_82 3_68_81 3_73_72 3_72_75 3_71_76 3_71_79 3_71_80 3_72_81 3_72_80 3_72_74 3_72_78 3_72_79 3_72_76 3_72_83 3_73_74 3_73_81 3_74_78 3_74_76 3_74_75 3_74_80 3_74_79 3_74_81 3_74_82 3_74_77 3_63_83 3_65_83 3_64_83 3_75_74 3_75_73 3_76_73 3_77_73 3_76_75 3_76_76 3_76_78 3_77_78 3_77_77 3_77_75 3_78_75 3_78_76 3_79_74 3_80_73 3_78_74 3_80_74 3_77_76 3_79_78 3_78_79 3_80_77 3_81_75 3_83_77 3_79_77 3_79_76 3_80_76 3_75_79 3_75_81 3_76_81 3_67_83 3_66_83 3_77_80 3_69_84 3_69_83 3_70_84 3_70_83 3_80_79 3_81_77 3_81_79 3_76_80 3_77_81 3_78_80 3_79_80 3_79_82 3_80_80 3_81_80 3_81_82 3_81_81 3_82_81 3_82_80 3_82_82 3_82_74 3_83_74 3_82_76 3_82_77 3_83_75 3_83_78 3_82_78 3_84_76 3_83_80 3_84_79 3_85_79 3_84_78 3_85_77 3_86_77 3_86_78 3_86_80 3_87_80 3_87_77 3_84_80 3_85_81 3_84_81 3_83_81 3_87_76
+Goldpark	87071. Sk. No : 15/84, Seyhan	3524137	3701833		4
+Gölbaşı Restoran	Keşan	2664778	4087491	1	4
+Golbası Restaurant	Borçka Artvin Karayolu 3 Km	4170129	4133917	1	9
+Gold Hotel	Şair Haşmet Sok. No:11, Fatih	2895890	4100861	4	9
+Golden Dragon	no4/A, Karakol Cd, Didim	2727697	3735598	1	9
+Gold Yengeç	Caher Dudayev Blv, Karşıyaka	2707528	3847342	1	9
+Saklı Göl	Karapınar Cd. No:148, Adapazarı	3030016	4085498	1	9
+Golab Restaurant	Kennedy Cad. Ataköy Marina Park AVM, Bakırköy	2887552	4097290	1	9
+Gold Time	İzmir Yolu Cd No:307, Nilüfer	2891826	4021293	2	9
+Gol Bahce	Çekirge Cd. No:6, Osmangazi	2904312	4019537	2	9
+Gold Otomotiv	Halkalı Cd No:103, Bağcılar	2881582	4104509	27	9
+Gölköy Restaurant	Köy Yolu Üzeri, Büyükçekmece	2858575	4110733	1	9
+Golden Kokoreç	Dereboyu Cd. No:3, Beşiktaş	2902664	4104871	1	9
+Hotel golpark	Ankara Cd. no:118/1, Gölbaşı	3280608	3979199	4	9
+XFİT Gölbaşı	Şht. Selami Atabey Cd. No:43 D:B, Gölbaşı	3281279	3979982	24	9
+Gölcük Öğretmenevi	9. Sokak 4, Gölcük	2981455	4071804	4	9
+Serdivan Gölpark	Adapazarı İzmit Yolu, Serdivan	3031903	4073588	20	9
+Hotel Gölmar Beach	Kayabal Cd. No:69, Marmaris	2823769	3679927	4	9
+Marmaris Gold Center	Sirinyer Mah Altıntas Sok. No:1, Marmaris	2824862	3684039	33	9
+Golden Star Hotel	178. Sk. No:3, Marmaris	2825535	3684880	4	4
+Adaburnu Gölmar Hotel	Emecik Mahallesi, Emecik Mevkii, Datça	2777433	3676072	4	9
+Golden Moon Hotel	Çalış Köprübaşı Mevkii, 982. Sk, Fethiye	2911056	3666183	4	9
+Golden Lighthouse Hotel	Patara Merkez sokak no 39, Kaş	2931748	3627650	4	9
+Amelas Gold Hotel	Amelas Hotel, Akdeniz Cd. No:224, Finike	3016636	3631072	4	9
+Golden Orange Hotel	304. Sk. No. 52, Konyaaltı	3063192	3685947	4	4
+Hotel Golden Sun	Beldibi Mah. Başkomutan Atatürk Cad. No 354 Beldibi-Kemer / Antalya	3056245	3671875	4	9
+National Golf Club	Çamlık Cd, Serik	3098604	3687204		9
+Antalya Golf Club	Belek Turizm Merkezi Üçkum tepesi mevkii Yeni mahalle No: 22, Serik	3099316	3686709		9
+Golden Age Bodrum	Tilkicik Cd. No:85, Bodrum	2730569	3711487	4	9
+Bodrum Golf Club	Kemer Mevki, Bodrum	2734091	3705367		9
+Lavinya Otel Göltürkbükü	Gölköy Mahallesi 34. Sokak No: 20 bina No:1, D:2, Bodrum	2738878	3711971	4	9
+Fakirhane Gölet Kafe	İstanbul Cd. 36/A, Küçükçekmece	2877218	4098967	3	9
+Golden Horn Hotel	Ebussuud Cd. No:26, Fatih	2897671	4101278	4	9
+The Golden Pera's Hotel	Tarlabaşı Blv No:109, Beyoğlu	2897630	4103548	4	9
+GÖLET CAFE & Restaurant	Avrupa konutları tem, Sultangazi	2890456	4108921	2	9
+Hotel Golden Pen	Yeni Hamam Sk. No:9, Beşiktaş	2900356	4104331	4	9
+Gölcük Tabiat Parkı	Mesciler Köyü, Bolu	3162969	4065627	20	9
+Sakli Gol Evleri	Karacaören Köyü Bucak	3083183	3737935	4	9
+Botanik Göl Evleri	Baraj Gölü, Antalya-Isparta Karayolu, Karaören-1, Bucak	3083953	3738874	4	9
+Olympus Gold Club	922. Sk. no 8-A, Pamukkale	2909203	3777134	24	4
+Golden Apple Hotel	Cami Mahallesi Kale Sokak No:9, Isparta, Eğirdir	3085155	3787512	4	9
+Tahtalı Göl Evleri	Yenice Köyü Tahtalı Göleti, Emet	2914925	3930805	1	9
+GolcuoĞLu Kebap Restaurant	Turhan Cemal Beriker Blv. No: 360/B, Seyhan	3527447	3699547	1	9
+Golden Deluxe Hotel	62015. Sk. 15. Sk, Seyhan	3532739	3699709	4	4
+Golden Cappadocia Travel	Ali Çavuş Sk. No:5/A, Nevşehir	3482927	3864128		9
+Anadolu Göl Restaurant	29 Ekim Cd. No:2, Sincan	3239694	3979472	1	9
+Golden Cave Suites	Esbelli Sk, Ürgüp	3490374	3863496	4	9
+Golden Lake Hotel	82068. Sk. No:1, Çukurova	3529923	3705984	4	4
+Botanic Gardens Gölbaşı	Karşıyaka , 4 km Haymana Yolu Bulvarı No:169, Gölbaşı	3277242	3977046		9
+Eymir Gölü Bağevi	Eymir Gölü Kenarı, Çankaya Merkez, Çankaya, Ankara	3282680	3983032	1	9
+Golaz Suit Otel	Toros Sk. No :9, Çankaya	3285244	3992865	4	9
+Golden Lounge Hotel	Uygar Sk. No:27, Tuzla	2929128	4085666	4	9
+Gold Guest Lounge	Site Sokak 8-4, Pendik	2932727	4093375	1	9
+Hisarönü GÖLet Mangalbaşı	çaloğlu mevkii küme evleri No 23, Kartepe	3011479	4076134	1	9
+Rhisos Gold Otel	Cumhuriyet Cd. No.: 195, Rize	4052733	4102363	4	9
+Golden World Suite Hotel	257. Sk. No:3, Konyaaltı	3060179	3686014	4	4
+Golden Rock Hotel Kemer	Kavaklı Cd. No:8/1, Kemer	3056403	3660220	4	9
+Cullinan Links Golf Club	Belek Üçkum Tepesi Mevkii, Serik	3097201	3686283		9
+Cleopatra Golden Beach Hotel	Atatürk Bulvarı 178, Alanya	3197927	3655022	4	9
+Gölgen Hair Beauty Saloon	Atatürk Blv. No:93, Alanya	3199015	3654576	33	9
+Akhisar Golet Kovalık Stadyum	Atatürk Mahallesi Gölet Mevki, Akhisar	2781722	3891531		9
+gold wedding düğün salonu	kavaklı yolu üzeri royal bilginç hotel karşısı kale seramik kat, D:2, Kırklareli	2721613	4172047		9
+Klassis Golf & Country Club	Altıntepe Mevki, Seymen Köyü, Silivri, İstanbul	2815501	4118552		9
+Aspera Hotel Golden Horn	Sadi Konuralp Cd. No:7, Beyoğlu	2897185	4102815	4	9
+Hotel Momento Golden Horn	Tersane Cd. No:24, Beyoğlu	2897364	4102281	4	9
+Golden City Hotel Istanbul	Tersane Cd. No:111, Beyoğlu	2897011	4102390	4	9
+Golden Age Hotel Taksim	Golden Age Hotel, Topçu Cd. No:10, Beyoğlu	2898431	4104012	4	9
+Arise Hotel Golden Horn	Sivaseli Sokak, İmrahor Cd. No:10, Beyoğlu	2895086	4105894	4	9
+Ramada Istanbul Golden Horn	İmrahor Cd. No:12, Beyoğlu	2894557	4105379	4	9
+Golden Tulip Bayrampasa Istanbul	Sahabeler Cd No:13, Bayrampaşa	2891325	4104343	4	9
+Gölhisar Oscar Bistro & Cafe	Cumhuriyet Caddesi 184, Gölhisar	2950805	3714364	2	9
+Crystal Gold Düğün Salonu	Öztekinler Sk. no:39, Selçuklu	3249551	3795565		9
+Yerköy Gold Flower Çiçekcilik	Gold Flower Çiçekcilik, Garaj Cd. No:18, Yerköy	3446463	3963922	33	9
+Göl Seyir Garden Çubuk	Sünlü Mahallesi Ankara Bulvarı Yayla 11 Sokak No 449 Çubuk / Ankara	3301885	4017470		9
+Mavi Gol Otel & Restaurant	Güney Köyü Sivrice	3953308	3848797	4	9
+Golden Inn Hotel Uzungöl	Taşkıran Mahallesi Haraplı Küme Evleri No:61, Haraplı Küme Evleri, Çaykara	4025910	4066512	4	9
+Iğdır Gold Yıldırım Hotel	Mehmet Akif Ersoy Caddesi 28, Iğdır	4404432	3992434	4	9
+Cornelia Diamond Golf Resort & Spa	Turizm Cd. No: 2/A, Serik	3103655	3685747	4	9
+The Montgomerie Maxx Royal Golf Club	Turizm Cd, Serik	3106713	3685364		9
+Alanya Golden Eye Jewelery Shop	Atatürk Blv. No:11 D:B, Alanya	3200064	3654356	33	9
+Kazım Çetin Saç Gölgelendirme Merkezi	1594/1. Sk. no:1 kat 2 daire 28, Bayraklı	2718123	3845708	33	9
+Movenpick Hotel Istanbul Golden Horn	Silahtarağa Cd. No:87, Eyüpsultan	2894389	4105920	4	9
+Millennium Istanbul Golden Horn Hotel	Ayvansaray Kuyusu Sokak 8, Fatih	2894273	4103901	4	9
+Gölet Cafe, Restaurant and Kamp Alanı	Omurlar Mevkii, Küme Evler No:16, Derince	2989729	4090962	1	9
+Gölyazı Gönül Sofrası Et Balık Kahvaltı	Cumhuriyet Cd No:52, Nilüfer	2868003	4017003	1	9
+Dosso Dossi Hotels & SPA Golden Horn	Sütlüce İmrahor Cad, Dutluk Sk. No:3, Beyoğlu	2894935	4105369	4	9
+Gölbaşı - Adıyaman Kıyı Restaurant & Düğün Salonu	Malatya Yolu Üzeri, Yavuz Selim Mahallesi, No:145/A, Gölbaşı/Adıyaman	3766095	3779749	1	9
+Gölyazı GÖL GÖREN Et Balık Lokantası ve Pansiyon	Gölyazı Mh. Sahil Yolu Nilüfer	2868335	4016803	1	9
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Gölpazarı	Gölpazarı	3031722	4028472		4
+Gölge Kitabevi	Tarla Sk. 30/A, Çanakkale	2640308	4014836	33	9
+Gölet Restaurant	27.Alay Bulv No:22/12 Gölpark, Keşan	2664569	4087486	1	9
+Gölpark Outlet	İstanbul Yol Üzeri 2 Km Keşan	2664526	4087459	19	9
+Balcı Gold	Kunduracılar Cd. No:12A, Keşan	2663055	4085338	33	9
+Acar Gold	Kıyık Cd. No:26 D:1, Edirne	2655928	4167705	33	9
+Edirne Gölet	Turhan Dursun Caddesi 26, Edirne	2659050	4166845		9
+Gölbaşı Restaurant	Oymapınar Barajı, Koyu Merkez Mevki, Manavgat	3155216	3685686	1	9
+Gölbaşı Restaurant	Isparta - Antalya Yolu, Bucak	3081329	3731323	1	9
+Gold Semaver	Cahit Gündüz Cd. No:29, Fethiye	2912128	3663801	2	9
+Gold Çiçek	100. Yıl Bulvarı 84, Muratpaşa	3068238	3688890	33	9
+Şimşek Gold	97. Sk. Belediye İş Hanı No:21, Fethiye	2911256	3662097	33	9
+Gold Optik	Şevket Tokuş Cd, Alanya	3199770	3654716	33	9
+Gölge Kirtasiye	D400, Gazipaşa	3231280	3626991	33	4
+Gold Gym	Sakarya Cd. No: 118A, Balçova	2704974	3838703	24	9
+Goldstar Restaurant	Atatürk Blv. No:58/A, Didim	2727317	3736197	1	9
+Göltürkbükü Belediyesi	Hürriyet Cd, Bodrum	2738458	3712028		9
+Göl Pastanesi	Kıbrıs Cd. No:34, Buca	2717884	3838525	33	9
+Göl Restoran	Kırşehir Ankara Yolu 20.km	3411824	3931622	1	9
+Gold Garage	Yedikule Çırpıcı Yol Sokak 11, Zeytinburnu	2890879	4101797	27	9
+Gölge Stüdyo	376. Sk. No:1, Bayraklı	2719061	3844938		4
+Göl Restaurant	Milas	2744777	3747473	1	4
+Gölbaşı Siteler	Merkez Eski Cami, Menteşe Caddesi 48, Bodrum	2766033	3712464		9
+Gölge Bilgisayar	1704. Sk. 1/c, Şehzadeler	2742848	3861571	33	4
+Kamer Gold	Kaşif Acar Cd. NO:55, Bandırma	2797286	4035371	33	9
+Gold Time	ÖzdilekPark İstanbul AVM Esentepe Mah. Büyükdere Cad. No.181 Giriş, Şişli	2901204	4107763	2	9
+BLM GOLD	Yorgancıoğlu Pasajı, Hükümet Caddesi 36, Süleymanpaşa	2748517	4093874	33	9
+BLM GOLD	Yorgancıoğlu Pasajı, Hükümet Caddesi 36, Süleymanpaşa	2751278	4097812	33	9
+Koçak Gold	Dr. Orhan Maltepe Caddesi 52B, Pendik	2923322	4087832	33	9
+Goldhan Hotel	Soysal Sk. No:6, Süleymanpaşa	2751815	4098285	4	9
+Gold Künefe	Rahmi Üstel Cd. no:28 b D:6, Yalova	2925992	4064601	33	9
+Gold Otomotiv	Saray Mah. Sanayi Cad. Güven Sanayi Sitesi, H-Blok No:5, Güven Sanayi, Ümraniye	2911861	4102325	33	9
+Alexandra Gold	Laleli Cd. no:9, Fatih	2895644	4100908	33	9
+Leonardo Gold	Fethibey Cd. No:26 D:74, Fatih	2895745	4101149	33	9
+Gölçek Restaurant	Çapari Sok No:14 D:16, Fatih	2896492	4100377	1	9
+Golden Midye	Sahne Sk. No:3, Beyoğlu	2897763	4103411	3	9
+Oldie's Goldie's	Serçe Sk. No:6, Beyoğlu	2897734	4102455	33	9
+Gold Property	Mahallesi, Doğancılar Cd. No:95/A, Üsküdar	2901037	4102066		9
+Hanedan gold	Martı Sk. No:1, Sultanbeyli	2928148	4096391		9
+Gölgeyele Bistro	Aksu Cd. Veliefendi Hipodromu, Bakırköy	2888636	4098913	3	9
+GÖLhİSar Restaurant	383. Sk No:1, Gölhisar	2951419	3714380	1	4
+Gold lion	Bahçelievler Ertokuş Caddesi Zabıta Md. D:No:3, Isparta	3054364	3778139	2	9
+Golden Chef	2815. Sk. No:7, Çankaya	3268957	3987144	10	4
+Gölbek Kuyumculuk	Meltem Sk. No:35, Sincan	3258376	3996338	33	9
+Gölbaşı Belediyesi	Sahil Caddesi 3, Gölbaşı	3280437	3978922		9
+Gölbaşı Öğretmenevi	Sahil Cd. NO:2, Gölbaşı	3280429	3979026	4	9
+Gölbaşı Kaymakamlığı	Bahçelievler Mah Cumhuriyet Cad. 317.Sok. Hükümet Konağı No:2, Gölbaşı	3280908	3978518		9
+Ericek Gölü	D:No: 49449, Bursa	2928854	4031080		4
+Gölbahçe Tesisleri	Dutluca Yolu 253/1, Bursa	2937098	4041295	1	9
+Göllü Binicilik	Dereboyu Yolu No:52/1, Beykoz	2926927	4118077	24	9
+Lagoon Gölcük	Seben Yolu No:124, Bolu	3162416	4065728	1	9
+Gölcük Otogar	Gölcük	2983754	4071489	30	4
+Gölcük Belediyesi	Atatürk Bulvarı 121, Gölcük	2982315	4071692		9
+Golcuk Sporium	129. Sk. No:3, Gölcük	2983876	4072076	24	4
+Golden Apple	Semerciler Mah Ptt Sokak Havuzlu Çarşı, Adapazarı	3040011	4077719		9
+Gold Yayla	Vatan Cd. No:12, Atakum	3623889	4135200	2	9
+Göllüce Hastanesi	Şehitkamil	3740534	3707309		4
+Narçiçeği Gold	Turgut Özal Bl. 44/1, Yeşilyurt	3825834	3834131	1	9
+Gaga Gölü	Örencik Köyü	3750405	4097359		9
+Kalıntaş Gold	düz köy yolu üzeri kayalar fırını karsisı, Akçaabat	3958083	4100238		9
+Golebakan Koyu	Gölebakan Köyü Çıldır Ardahan	4313162	4105102		9
+Hotel de gold Alaçatı	12500. Sk. No:20, Çeşme	2637050	3828231	4	4
+Gölbaba Et Lokantası	Büyükdöllük Köyü İç Yolu, Edirne	2659517	4175753	1	9
+Mini Golf Marmaris	Yunus Nadi Cd, Marmaris	2825389	3685489		9
+Golden Orange Apart	Adnan Menderes Caddesi 81, Marmaris	2824251	3685533	4	9
+Golden Lotus Hotel	Deniz Cd. No:13, Kemer	3056586	3660343	4	9
+Cornelia Golf Club	Belek, Serik	3108305	3684300		9
+Gold Fitness Center	Emek mahallesi, Sakarya Blv. İŞ MERKEZİ no: 304, Kepez	3070888	3691858	24	9
+Gold Dugun Salonu	Gündoğdu Mah, Kepez	3070746	3692862		9
+Lion Gold Spa	Hacıhamdioğlu Cd. NO:11/A, Alanya	3198774	3654532		9
+Gloria Golf Resort	Turizm Cad No: 74, Serik	3111237	3684050	4	9
+Golden King Hotel	Gazi Mustafa Kemal Blv. NO: 663, Mezitli	3453703	3675357	4	9
+Golden Age Houses	Tilkicik Cd. No:23, Bodrum	2729737	3711352	4	9
+Larissa Göl Evleri	Orman Yolu Mevkii no:46/B, Menemen	2705417	3858475		9
+Gold Fitness Club	Yavuz Caddesi No:123 A, Bornova	2719953	3847299	24	9
+Gold School GYM	Yıldırım Beyazıt Cd. No:44, Simav	2898020	3909118	24	9
+Sındırgı Gölbaşı Balık	Sındırgı	2820465	3925437	1	4
+Resital Gold Gayrimenkul	Bağlarbaşı Mah. Sanayi Cad. No:348F, Nilüfer	2898006	4023411		9
+Gold Real Estate	Orta, Hükümet Cd. No: Z/6, Süleymanpaşa	2751361	4097829		9
+Golden Flower Hotel	Uran Caddesi 40, Avcılar	2871137	4099704	4	9
+Salon Gold Vizyon	Taşçı Plaza, Doğan Araslı Blv. No:210, Esenyurt	2867822	4103896		9
+7 Göl Cafe	Bizim Evler D:7 Sitesi, Avcılar	2871740	4105727	2	9
+Golbasi Invite Hall	İstanbul Cd. No:44, Küçükçekmece	2877241	4098902		9
+Bulvaristanbul Gol Etabı	İshakpaşa Sok, Başakşehir	2876949	4109429		9
+Golden Smile Dent	Başakşehir Mahallesi İshakpaşa Sokak Nidapark basaksehir sitesi F	2877388	4109377	6	9
+Delta White Gold	Erenler Cd. No:24, Beylikdüzü	2863202	4100161	32	9
+Golden Sky Hotel	Tabur Sk. No:18, Fatih	2895910	4100510	4	9
+Carina Gold Hotel	Türbedar Sk. NO: 20, Fatih	2897226	4100887	4	9
+Golden Crown Hotel	Piyer Loti Cd. Çemberlitaş No : 10, Fatih	2897114	4100705	4	9
+Çevik Otel Gölhisar	Atatürk Cd. No:48, Gölhisar	2951105	3714090	4	9
+Golpark Acipayam Restoran	Sok No:18, Denizli	2942492	3747595	1	9
+GÖL Naturel Restaurant	KARACAÖREN BARAJI, Bucak	3081223	3733101	1	9
+Cengizler Gold Garden	Hatip Cd. No:558, Meram	3241573	3777519		9
+Gölkar otomotiv petrol	Dr. İsa Köklü Caddesi 278, Eğirdir	3086356	3784221	14	9
+Göller Bölgesi Teknokenti	Isparta	3052889	3784375		4
+Gherdan Gold Otel	Doç. Dr. Halil Ürün Cd. No:23 /C, Selçuklu	3249740	3794767	4	9
+Gherdan Gold Hotel	BENDE SOKAK 12/1, Selçuklu	3251667	3796655	4	9
+Gold Drop Organizasyon	Arifiye Mahallesi, Belediye Sokak, Vardar İş Merkezi No:2/26 Kat4, Odunpazarı	3051863	3977227		9
+Saray gold aksaray	Atatürk Bulvarı 106, Aksaray	3403107	3836848	33	9
+Gold Vizyon Hotel	Çiftlik Mh. Muhsin Yazıcıoğlu Bulvarı Aksaray Nevşehir Yolu, No:143	3401292	3839788	4	9
+Golden Black Clinic	Süleyman Demirel Blv. no:76, Çukurova	3527824	3705569		9
+GÖLEVİ Balik Restaurant	Kurttepe Mah. Adnan Menderes Blv. Göl Kenarı Yolu, Çukurova	3527911	3706652	1	9
+Mavi Göl Villaları	Süleyman Demirel BLV, Çukurova	3529955	3705595		9
+Gölbaşı Anadolu Lisesi	"Sakarya Cad, Sakarya Cad", Gölbaşı	3278736	3978696	10	9
+Gölbaşı Veterinary Center	Haymana Yolu Blv. No:112 B, Gölbaşı	3279876	3979935	33	9
+Tatilbudur Gölbaşı Ofisi	Ankara Cd. No:106 D:A, Gölbaşı	3280658	3979267		9
+DenizBank Gölbaşı Şubesi	Bahçelievler Mahallesi Ankara Cad, 277. Sk. No:1-A D:B, Gölbaşı	3280713	3979156	12	9
+Gölbaşı Karacan Kurs	Ankara Cd. No:64/A, Gölbaşı	3280570	3979544	10	9
+Golbası Ticaret Merkezi	Yıldız İletişim, Ankara Caddesi 112, Gölbaşı	3280568	3979247	33	9
+Palme Kitabevi Gölbaşı	Cemal Gürsel Caddesi, 275. Sk. No:8/c, Gölbaşı	3280859	3979072	33	9
+Toros Dondurma gölbaşi	Cemal Gürsel Cd. No: 24/E, Gölbaşı	3280896	3979134	33	9
+Golbasi Driving Course	Cumhuriyet Cd. no:, 55/B, Gölbaşı	3281231	3979225	10	9
+Alyans Garden Gölbaşı	Beyşehir Gölü Cd. No:113, Gölbaşı	3283562	3978825		9
+Ankara Gold Hotel	Tunus Cad, Güfte Cd. No:4, Çankaya	3285585	3991262	4	9
+Nasa Gold Hotel	Mimar Sinan Caddesi 12/a, Kırıkkale	3350678	3984036	4	9
+Gold's Gym Yalova	125. Sokak 37, Sultangazi	2930714	4066456	24	9
+Golden Dream Otel	Kanuni Sk. No:8, Kartal	2920330	4090986	4	9
+Gölköy Tatil Köyü	Kutalmış Oğlu Süleymanşah Caddesi 35C, İznik	2971006	4042218	4	9
+Atasehir Golf Club	Atapark Cd, Ataşehir	2914137	4099068		9
+Sultanbeyli Gölet Stadyumu	Nazlıçayır Sk. No:8, Sultanbeyli	2928027	4095519		9
+Golbasi Natural Restaurant	Hisareyn Mh. Fatih Cd. No:185, Gölcük / Kocaeli	2986605	4068316	1	9
+Gölvadi Resort Sapanca	İlmiye Caddesi No:66/1, Sapanca	3027415	4067475	4	9
+abant göl gazinosu	Abant Gol Restoran, Abant Yolu/1. Sokak 4, Mudurnu	3128394	4060450	2	9
+Simit Sarayı Gölcük	ANIT PARK İÇİ, Cumhuriyet Cd. NO: 8-1, Gölcük	2982216	4072030	2	9
+Gölcük Tropikal Akvaryum	Preveze Caddesi, 14. Sk. no 5b, Gölcük	2982297	4071777	33	9
+YÜZbaŞIlar - GÖLcÜK / Kocaelİ	Değirmendere İstiklal Caddesi 28, Gölcük	2979479	4072433	33	9
+GÖLet Restaurant Eftenİ	Cevizlik Mevkii Köy Sk. No: 38 Hamamüstü, Gölyaka	3103793	4075714	1	9
+Vital Göl Sapanca	Vital Göl, Garaj Yolu Sk. No: 101/16, Sapanca	3016090	4070881	4	9
+Gölevi Resort Sapanca	Aktar Sokak 2/3, Sapanca	3022258	4070173	1	9
+Gölyaka Esen Mahalle	Esen Mahalle GÖLYAKA	3100193	4079236		9
+Efteni Gölbaşı Restorant	Hamamüstü, Cevizlik Mevkii No:38 Gölyaka/Düzce	3103799	4075731	1	9
+Gölköy Yaşam Resort	Gölköy 65/A, Kastamonu	3373557	4145237	4	9
+Gölpınar Alabalık Tesisleri	Göksun-elbistan Yolu, Kahramanmaraş	3706366	3819574	1	9
+Golde Cafe Restaurant	perşembe yaylası küme evleri no:110, Aybastı	3729505	4062726	2	9
+Fıstık Gold Kuyumculuk	Sadıklar Cd. no: 5/A, Şahinbey	3738253	3704766	33	9
+Met Gold Hotel	SUBURCU CADDESİ, Çamurcu Sk. NO:1, Şahinbey	3738132	3706342	4	9
+Gold Bekçi Gayrimenkul	Piryamcılar Cd. No:12, Bartın	3233918	4163319		9
+Karapınar göl gazinosu	Gaziantep	3757979	3729266		4
+Viranşehir Göl Ortaokulu	VİRANŞEHİR	3975905	3723315	10	4
+Golkoy Sok Market	Garaj Sokak 33, Gölköy	3761374	4068828		9
+Gölköy Devlet Hastanesi	Mahallesi Cami, Armutluk Küme Evler 49, Gölköy	3762912	4068315	6	9
+Limni Gölü-Zigana	Zigana Köyü, Köse	3941283	4061051		9
+Golbasi Cafe and Restaurant	Unnamed Rd, 61940 Uzungöl, Çaykara	4030294	4061871	2	9
+Gölbaşı Tahta Kahve	Sulak Köyü Yolu, Fındıklı	4120209	4121877	2	9
+Gole Devlet Hastanesi	Oltu Cad. No:93, Göle	4262350	4078819	5	9
+Golden Stone Butik Otel	52. Sk. NO:4, Çeşme	2627746	3829358	4	4
+ÇANAKKALE GOLF ÇAYBAHÇESİ YANI	Cevatpaşa mah. Kayserili ahmetpaşa cad. merkez/Çanakkale	2640967	4015600	13	9
+Ucem Hotel Golden Sea	Barbaros Cd. No:18, Edremit	2674563	3956662	4	9
+Sinir Pastanesi Golet Subesi	Gülsüm Hanım Apartmanı, Abdi İpekçi Cd, Edirne	2659297	4167160	33	9
+Goldenmoon champagne steak house	Kenan Evren Blv, Marmaris	2823039	3680092	1	9
+Golden Rock Beach Hotel	Cumhuriyet Blv. No:41 D:41, Marmaris	2824448	3683294	4	9
+Golden Rose Hotel Kaş	1 Sok 5763, Kaş	2965189	3619661	4	9
+Black and Gold Cocktail Lounge	Hasan Altan Cad, 2. Sk, Kaş	2941535	3626345		9
+Kaya Eagles Golf Club	Üçkum Tepesi Mevki, Serik	3100096	3686312		9
+Sueno Hotels Golf Belek	Turizm Cd, Serik	3102945	3686068	4	9
+Voyage Belek Golf and Spa	Günübirlik Cd. No: 2, Serik	3107240	3684830	4	9
+Hedef Kleopatra Golden Sun	Kızlarpınarı Mah, Alanya	3197747	3655252	4	9
+Didim Golden Beach otel	Altınkum mahallesi Golden Beach Otel Altınkum mahallesi karakol, Didim	2728711	3735851	4	9
+Seyrek Göl Hobi Park	9 Eylül Cd. 108-1, Menemen	2700447	3856329	1	9
+Bafa Gölü Ada Restaurant	Pınarcık mahallesi Çerinin yeri Sokak N0:13/A, Milas	2748617	3747618	1	9
+Golden Pearl Boutique Hotel	Çekirge Cd. No:47, Osmangazi	2904414	4019295	4	9
+Gold Spa & Masaj Bahçeşehir	Koza Mh, 1638 Sokak A Blok No: D:1B, 34538 Esenyurt/İstanbul: 9	2866837	4106065	33	9
+Ceşmeli Gold Cafe and Restoran	Hayrabolu	2711004	4121825	3	4
+Göl Gazinosu - Bahçeşehir & İstanbul	Gölet Mevki, Başakşehir	2869170	4107035		9
+Gol Et Balik Restaurant	Gölet Merkii, Başakşehir	2869170	4107055	1	9
+Salda Gölü Habitat Pide	Okul Caddesi No 1, Yeşilova	2965658	3759626	3	9
+MAYDA GOLD Toptan ALTIN	Yüzük Taşı İş Hanı, Mevlana Cd. Kat:1, No:110, Meram	3249966	3787151	33	9
+Gold Nişan ve Kına Salonu	Saray Bosna Sk. No:11/A, Selçuklu	3249991	3795461		9
+Cafe Golduck Fal ve Kültür	Altın Sk. No:11a, Tepebaşı	3051117	3977735	2	9
+GOLD Ev & Ofis Mobilyaları	Atatürk Blv. No : 63 / 3, Afyonkarahisar	3048455	3878069	33	9
+Panorama Wedding and Event Golbasi	3.km, Haymana Yolu Blv. No:21, Gölbaşı	3278784	3978148		9
+Gold Garden Pool and Wedding	Gölbaşı	3280408	3974796	1	4
+Eymir Golu Cobanoglu Restorant	ODTÜ Eymir Gölü, Çankaya	3283812	3982868	1	9
+yeşil göl nıght clup	Molu Küme Evler 333, Kocasinan	3557689	3879597		9
+Gölyaka Stone Garden Otel	Gölyaka Sokak 333, Orhangazi	2935835	4041593	4	9
+Merit Life Göl Konakları	Şehit Burak Kurtuluş Cad, Ümraniye	2912918	4100551	4	9
+Gölpazarı İlçe Devlet Hastanesi	Fevzi Çakmak Cd. No:23, Gölpazarı	3031392	4028198	5	9
+Gölcük Cafe Et Mangal	Bolu	3163028	4065637	2	4
+Golcuk Science High School	652. Sk. No:1, Gölcük	2983278	4070010	10	4
+Özel Gölcük Diyaliz Merkezi	Hastane Cd. no12/A, Gölcük	2984110	4071043	6	9
+T. C. Gölcük Kaymakamlığı	Mareşal Fevzi Çakmak Cd. No:5, Gölcük	2982114	4072163		9
+PremiumDent-Gölcük Diş Kliniği	Donanma Cd. No:5, Gölcük	2981812	4072118	6	9
+Sapanca Gole Divan Tesisleri	Aşağıdereköy Mahallesi Azim Sokak No: 19 Serdivan/SAKARYA, Sapanca	3028573	4073759	1	9
+Sapanca Göldibi Suit Bungalov	Rüstempaşa Mah. Sahil Cad. Hayruş Sk, No 15, Sapanca	3024495	4070281	4	9
+Golden Life Fitness Center	Mete Aslan Blv No:3 D:1A, İskenderun	3617543	3658909	24	9
+La Gold Cafe Bistro Restaurant	Akdağmadeni Devlet Hastanesi, 171. Sokak 44	3586894	3966357	1	9
+Samsun İnternational Golf Clup	Atakum	3630721	4132867	24	4
+KLAS GOLD mermer ve içdekorasyon	Klas gold yapı enerji sanayi gayrimenkul, Şehitkamil	3733529	3704165	33	9
+Ordu Golkoy Hurriyet Ilkokulu	Aybastı Caddesi Gölköy	3761143	4068618	10	9
+Parkyıldız Tesisleri - Bektaşağa Göleti	bektaşağa göleti SİNOP parkyıldız tesisleri	3498689	4194030	4	9
+White Golden Suite Hotel	113. Sk. No.3, Ortahisar	3976097	4099475	4	4
+Gold Finger Hair Nails and Beauty	Atatürk Cd. No:108 D:A, Fethiye	2914771	3657317	33	9
+Belek Golf Residence Swimming Pool	Yunus Emre Cad, Serik	3103862	3686850	24	9
+Maxx Royal Belek Golf Resort	İskele Cad Maxx Royal Blok No: 21/14 İç Kapı No: Z1, Serik	3107068	3684879	4	9
+Lykia World and Links Golf Antalya	Denizyaka Mah. 1, Kamışlıgöl Küme Evleri No.1, Manavgat	3118775	3683281	4	9
+Melis Gold Park - Melissimo Jewelry	İstikbal Cd. No:1, Güzelbahçe	2689241	3837805	33	9
+Aqua Fön Gold Güzellik Salonu	Erler Cd. No:56, Güzelbahçe	2688513	3836018	33	9
+Ziraat Bankası Gölmarmara/Manisa Şubesi	Atatürk Mahallesi Atatürk Bulvari No: 48 45580 Gölmarmara Manisa	2791596	3871251	12	9
+Göl Restaurant-Buldan Yayla Gölü	BULDAN YAYLA GÖLÜ	2877231	3805652	1	9
+Öz Sami Gold Düğün Salonu	İstiklal Öz Sami Plaza Kıraç, Meşrutiyet Cd. No:4, Esenyurt	2864694	4103587		9
+Prime Tente Gölge ve Cam Sistemleri	MARMARA F BLOK SK MARMARA SANAYİ F BLOK 14, Küçükçekmece	2879344	4106269		9
+Golden Reklam Serigrafi ve Baskı Merkezi	Cemal Yener Tosyalı Cd. Esenler İş Hanı D:7/318, Fatih	2895705	4101579		9
+Gölbaşı Kültür, Sanat ve Eğitim Derneği	377. Sokak 11, Gölbaşı	3280508	3979202	21	9
+SGK Gölbaşı Sosyal Güvenlik Merkezi	914. Sokak, Gölbaşı	3280791	3979430		9
+Sakallının Yeri Sokak Lezzetleri – Gölbaşı	şehr-i göl konutları Seğmenler Cemal Gürsel Caddesi No:141CA, Gölbaşı	3282418	3978662	1	9
+Aselsan Gölbaşı Dinlenme Ve Sosyal Alanı	Gölbaşı	3281749	3971808		4
+Gölcük NECATİ ÇELİK DEVLET HASTANESİ	Amiral Kemal Kayacan Cd. No:1, Gölcük	2979552	4071980	5	9
+Ziraat Bankası Gölcük/Kocaeli Şubesi	Amiral Sağlam Caddesi No: 3 41650 Gölcük Kocaeli	2982081	4071931	12	9
+Gölcük Agiz ve Dis Sagligi Merkezi	Atatürk Blv. No:156, Gölcük	2982365	4071654	6	9
+Ziraat Bankası Gölbaşı/Adıyaman Şubesi	Yeni Mahallesi Atatürk Bulvari No: 50 A 02500 Gölbaşı Adıyaman	3764140	3778279		9
+Göller Şehit Hasan Özdenbaşı İlkokulu	Göller Mahallesi, No:100, 52420, Çatalpınar	3745769	4091938	10	9
+Rüya Gold Düğün ve Konferans Salonu	Giriş Karşısı, Bağcılar Mah. 1084 Sk, Amid Cd. No:6, Bağlar	4018589	3792551		9
+Gold Sigorta Fatsa Aracılık Hizmetleri	DUMLUPINAR MH. GÜRSEL SK, Reşadiye Cd. NO:3/A, Fatsa	3750208	4102984		9
+Ardahan gole 30 eylul Ortaokulu	Okul Sokak, Göle	4260553	4079611	10	9
+Altın Dövüş Gold Fight Spor Kulübü	Ziya ışık apartmanı, 545 sokak :63/1 B, şirinyer lisesi karşısı, 545., Buca	2714314	3838776		9
+Golyazi Golgoren Et Balik Kahvalti ve Pansiyon	GÖLYAZI MAHALLESİ MUSTAFA KEMAL ATATÜRK BULVARI NO:25/A, Nilüfer	2868334	4016795	1	9
+Amerikanca Kültür Dil Okulları Gölbaşı Şubesi	Seğmenler Mah, Gölbaşı	3281281	3979226	10	9
+Şafak Rent A Car Gölcük Şubesi	1, 302. Sk, Gölcük	2982021	4071656		4
+Göl 54 Alkolsüz Aile Restoranı ve Kamp	Vatan (Göl) Caddesi No:45, Ferizli	3055906	4103115	1	9
+Reyhanlı Belediyesi Sosyal Tesisler - Göl Gazinosu	Yenişehir Mah., Abdurrezzak Alkan Cad., Reyhanlı/hatay	3657005	3623640	1	9
+Gold Otomotiv Renault Dacia TSE Yetkili Servisi	4. Sk. 1 Eylül Sanayi Sitesi no:21/A, Uşak	2943863	3867296	33	9
+VKV Ford Otosan Gölcük Sosyal Yaşam Ve Kültür Merkezi	Ali Uçar Caddesi 14, Gölcük	2984980	4071359		9
+Gölland	ZEYTİNLİK GÖLCÜK, Ödemiş	2800544	3827536	2	9
+Gölya	Karaaptiler Mahallesi, Arifiye	3041379	4071545		9
+Golden Horse	Selenium ataköy, Barbaros, Atatürk Cd. No:318/10 D:11, 17020, Çanakkale	2640961	4012322	2	9
+GOLD Gayrimenkul	Alkent 2000, Hadımköy Yolu Cd Seymen iş merkezi no 182. Kat:3, Esenyurt	2862475	4107696		9
+Gölbaşı Restaurant	İztuzu Cd. Üzeri No:36, Ortaca	2864509	3680311	1	9
+Auto Gold	Çankaya	3281871	3992617	33	4
+Elif Gold	Cumhuriyet Cd, Fethiye	2913502	3657256	33	9
+AUTO Gölhisar	Adnan Menderes Bulvarı 67A, Fethiye	2913130	3663295	33	9
+Millennium Golf	Çağlayan Bal Plaza Bülent Ecevit Bulvarı No: 142 D:Kat: 5/10, Muratpaşa	3077524	3685799		9
+Goldsun Delux	Alanya	3211873	3647308		4
+Gold Fitness	meryapi sitesi, Hüseyin Okan Merzeci Blv 629/AA, Yenişehir	3457040	3678189	24	9
+Kuaför Gölge	Y.Hisar mh.tugayoğlu cd vergi dairesi karşısı, Manavgat	3144150	3678758	33	9
+Golden Tenders	Mithatpaşa Cd. no:503, Güzelbahçe	2688147	3837654	3	9
+Gölcük Köyü	Gölcük Mahallesi Köy Yolu Sokak, Şarköy	2709376	4068309		9
+Gold Garden	İznik Sk, Selçuklu	3249440	3790825		9
+Gölköy Suites	Yalı Mah. Akdeniz Cad, 33. Sk. No:5 D:7, Bodrum	2738961	3711958	4	9
+Göl Restoran	Kırşehir Ankara Yolu 20.km	3411138	3932215	1	9
+Göl Restoran	Karasu	3074400	4108832	1	4
+Gol Cafe	Mogan Park, Gölbaşı	3280127	3978856	1	9
+Golden Savoy	Zeytinlikahve Mevkii, Bodrum	2749134	3709990	4	9
+Göl Restaurant	Çarşamba	3672316	4118968	1	4
+Cafe Gold	Merdivenli Sk. No: 6/A, Altıeylül	2787996	3964006	2	9
+Çataldağ Göleti	Susurluk Gürece Mahallesi Bıçki Deresi Caddesi No :1	2826183	3987438		9
+Ayaklı Göl	Atatürk Bulvarı 5, Köyceğiz	2868686	3695629	1	9
+Gold Pub	İbrahim Efendi Sk. No:36, Süleymanpaşa	2751146	4097896		9
+Gölpınar Motors	Ziyagökalp Mahallesi İOSB Bağcılar Güngören San. Sit 12. Blok No:36, Başakşehir	2880700	4107931	27	9
+Anber Gold	Kent Otel 29, Ordu Cd, Fatih	2896100	4100935	33	9
+Gold Hair	Karakolhane Cd. No:20/A, Kadıköy	2903012	4099398	33	9
+Golden Way	Vadi Caddesi 250, Esenler	2887267	4107154		9
+Safir Gold	İsmet İnönü Cd. 19-1, Kağıthane	2900415	4108372	33	9
+Gölhisar Kaymakamlığı	Gölhisar	2950734	3714191		4
+Migros - Gölyolu	Bülent Ecevit Blv. No:2-A, Burdur	3024996	3771492	17	9
+Plaza Gold	Ergüven Sokak 4, Selçuklu	3248501	3787282		9
+Gold Organizasyon	Malazgirt Sk. Ebru Sitesi D:15/A, Selçuklu	3249108	3788859		9
+Lapis Gold	gülperi sokak, Tepebaşı	3047888	3978165	33	9
+Golden Otel	Nevzat İspir Caddesi 36, Ilgın	3191556	3828179	4	9
+GOLD Rezidans	41. Sokak, Nevşehir	3473621	3866643	4	9
+Golden Partner	Butik Angora Apt, Mutlukent, Angora Evleri, Işıklar Sk. No: 12/5, Çankaya	3271695	3987052		9
+Gölbaşı Bilardo	936. Sk. no35/A, Gölbaşı	3281073	3979141		4
+Golbasi Courthouse	Cumhuriyet Cd, Gölbaşı	3280880	3978600		9
+Golden hotel	Çankaya	3286631	3989804	4	4
+Gold Magazin	Tunalı Hilmi Cd. No: 99B, Çankaya	3286073	3990532	33	9
+Gölyaka Köyü	Gölyaka Mahallesi - ORHANGAZİ	2935680	4041711	4	9
+Golden Auto	İnönü kayışdağı cd, Narçiçeği Sk. No:2, Ataşehir	2912956	4097887	33	9
+Gollu Binicilik	Fatih Mah. Göllü Binicilik Tesisleri Göllü Köyü Beykoz	2912655	4108935	24	9
+Turna Gold	Demokrasi Cd. no:19 D:21A, Sancaktepe	2921501	4100940	33	9
+Golpazari Belediyesi	Org. T. Aytaç Yalman Cd. No:22, Gölpazarı	3031673	4028374		9
+Gölcükspor tesisleri	Namık Kemal Cd. No:36, Gölcük	2983874	4072106		9
+Alpsarı Göleti		3350491	4067808		4
+Pelitli Göl	Aydıncık	3518980	4011841		4
+Ateş Gold	Sakarya Cd. NO:119/A, Dulkadiroğlu	3694294	3758185	33	9
+Emek Gold	Ali Nadi Ünler Blv. 49/b, Şehitkamil	3735067	3707187	33	9
+Taiba Gold	Şahintepe Mah. 400 Nolu Cad. Oska Alışveriş Merkezi Blok No: 6j, Şahinbey	3733965	3702141	33	9
+Gölevi Pansiyon	Perşembe Yaylası, Ortaköy Obası Küme Evleri No: 134, Ordu	3728583	4062835	4	9
+Gölkent Emlak	Gölbaşı	3764186	3778335		4
+Göletli Park	Muş	4151254	3874809	20	4
+Gölge Camp	Bolaman Yolu No:23, Perşembe	3771103	4111301		9
+Göle Belediyesi	Belediye Sk, Göle	4260867	4079270		9
+White Jewellery Goldsmith	Kemal Seyfettin Elgin Blv. no 31, Marmaris	2825831	3684740	33	9
+Golden Plate Restoran	Barbaros Cd. No:261, Marmaris	2827726	3685326	1	9
+Golden Key Bordubet	Bördübet Sokak No:5, Marmaris	2806957	3682520	4	9
+Golden Key Bördübet	Bördübet, Marmaris	2808652	3688071	4	9
+Asparan Gölmar Tesisleri	Asparan mevkii, Datça yolu üzeri İçmeler, Marmaris	2818976	3682154	1	9
+Dikmen Gold & Diamond	95. Sk. no 2, Fethiye	2910933	3662179	33	4
+Golden Wok Chinese	Ata Cd. 1 a, Fethiye	2913571	3657311	1	9
+Gölhisar Motorlu Araçlar AŞ	Adnan Menderes Blv. No: 84/A, Fethiye	2913139	3663478	33	9
+Golge Adrasan Camping	240. Sk, Kumluca	3046064	3631524		4
+Gold Coast Hostel	Tabakhane Sk. no:16, Muratpaşa	3070562	3688124	4	9
+EPOS Golf Travel	Avni Tolunay Cd. Alkış Sitesi B Blok No:113 Kat 1 Daire 2, Muratpaşa	3073190	3687287		9
+Gloria Golf Club	Gloria Golf Club, Serik	3109632	3684833	4	9
+Golden Age Crystal	Gümüşlük Mh, Kazım Karabekir Cd. No:74-76, Bodrum	2725371	3707536	4	9
+Burcak Gold and Diamond	1. Sk, Bodrum	2743064	3703404	33	4
+Tralles Gold Residence	Denizli Bulvarı 8, Efeler	2784805	3783838	4	9
+Lemans Gold Store	928. Sk. no:13, Konak	2713582	3842068	33	4
+Golden Elit Hotel	Cumhuriyet Caddesi 17, Bandırma	2797058	4035507	4	9
+Gold Shop Muğla	Avcılar Sokak 10A, Menteşe	2836177	3721281	33	9
+Gold Majesty Hotel	Lefkoşe Cd. No:44, Nilüfer	2899193	4020663	4	9
+Sunroll Golgelendirme Sistemleri	7060. Sk. No:5/1, Merkezefendi	2906682	3784911		4
+Göl Restaurant & Cafe	Küçükçekmece	2877910	4103641	1	4
+Yaşar GOLD Sahne	Yeşilsırt mah. Girişi Yaşar Et Dünyası Üstü Muratlı / TEKİRDAĞ	2748491	4112439		9
+Gölbaşı Gençlik Parkı	Çorlu - Silivri Yol	2788229	4113586	20	9
+Golden Palas Hotel	Atatürk Cd. No:121, Çerkezköy	2799722	4129541	4	9
+Aprilis Gold Hotel	Emin Sinan Hamamı Sk, Fatih	2897021	4100697	4	9
+Golden Siyav Hotel	Rıhtım Caddesi, Reşitefendi Sok. No: 5, Kadıköy	2902547	4099277	4	9
+Klassis Golf Kulübü	Seymen Köyü Altıntepe Mevkii, Silivri, İstanbul	2900422	4106706	24	9
+Gölhisar Devlet Hastanesi	Cumhuriyet Cd, Gölhisar	2950813	3714455	5	9
+Gölhisar Merkez İlkokulu	Burdur Caddesi 13, Gölhisar	2951136	3712839	10	9
+Açıkalın Sahaf Gölhisar	Hilal Sk. No: 7/d, Gölhisar	2950874	3714176	33	9
+Salda gölü plaj	Yeşilova	2971133	3750798	4	4

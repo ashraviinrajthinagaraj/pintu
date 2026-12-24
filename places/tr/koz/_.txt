@@ -1,0 +1,401 @@
+#3_52_76 3_53_76 3_52_79 3_60_79 3_59_80 3_54_75 3_52_80 3_65_79 3_53_79 3_53_78 3_78_79 3_52_78 3_52_81 3_53_82 3_53_81 3_63_73 3_53_83 3_58_80 3_57_82 3_58_82 3_56_73 3_59_72 3_59_73 3_61_73 3_69_73 3_57_81 3_70_77 3_58_73 3_86_77 3_65_80 3_54_74 3_58_72 3_60_72 3_60_73 3_62_73 3_60_75 3_61_75 3_57_80 3_64_73 3_66_73 3_65_72 3_66_72 3_67_72 3_67_73 3_68_73 3_64_72 3_69_77 3_54_76 3_54_77 3_77_82 3_62_81 3_54_78 3_53_77 3_54_79 3_54_80 3_74_79 3_55_74 3_55_75 3_55_76 3_55_77 3_56_74 3_56_75 3_60_78 3_54_81 3_57_73 3_56_76 3_57_76 3_55_78 3_55_80 3_57_77 3_55_79 3_56_77 3_57_78 3_62_82 3_57_75 3_56_78 3_63_75 3_64_75 3_72_82 3_56_80 3_80_81 3_79_74 3_61_81 3_78_77 3_83_75 3_76_76 3_65_75 3_58_81 3_55_81 3_58_75 3_81_74 3_58_74 3_86_79 3_85_80 3_71_83 3_80_77 3_54_82 3_54_83 3_55_83 3_55_82 3_56_82 3_70_73 3_60_81 3_79_82 3_82_75 3_59_74 3_60_74 3_74_82 3_61_74 3_63_74 3_58_77 3_64_74 3_58_76 3_59_77 3_60_76 3_59_78 3_58_79 3_62_76 3_61_79 3_62_78 3_62_79 3_70_74 3_63_76 3_64_76 3_64_79 3_65_76 3_61_77 3_66_74 3_68_75 3_80_76 3_68_76 3_69_75 3_68_77 3_81_82 3_70_76 3_70_75 3_71_74 3_71_75 3_71_77 3_65_78 3_71_73 3_68_78 3_68_79 3_70_78 3_69_78 3_71_78 3_59_81 3_60_80 3_61_80 3_63_80 3_63_81 3_66_80 3_67_81 3_69_80 3_69_81 3_71_81 3_59_82 3_60_82 3_63_82 3_64_82 3_65_82 3_64_81 3_68_82 3_70_82 3_71_72 3_72_72 3_72_73 3_80_75 3_73_72 3_74_73 3_72_75 3_72_74 3_73_73 3_73_74 3_73_75 3_74_74 3_74_75 3_73_80 3_73_81 3_74_81 3_74_76 3_77_74 3_67_82 3_64_83 3_82_77 3_76_75 3_75_74 3_75_75 3_76_78 3_77_75 3_78_75 3_79_78 3_79_76 3_75_81 3_65_83 3_76_81 3_69_83 3_70_83 3_70_84 3_71_82 3_69_82 3_77_81 3_78_81 3_78_80 3_79_81 3_80_80 3_81_80 3_82_79 3_82_74 3_82_76 3_83_76 3_84_76 3_84_74 3_85_79 3_88_79 3_86_76 3_83_81 3_85_81 3_87_77 3_85_82
+Kozmos Gastropub	Mustafa Kemal Bulvarı 242B, Fethiye	2911561	3665620	3	9
+Koza Pide	Mareşal Fevzi Çakmak Blv. No:243, Urla	2683852	3836983	1	9
+Koz Akademi	Korutürk Mahallesi, Sedir Sk, No:14 İş Bankası Evleri, Balçova	2704975	3839326	10	9
+Koza Pastaneleri	Çevreli Cd. No:102 D:A, Altındağ	3288235	3996052	33	9
+Kozbeyli Sofrası	küme evler sokak no:184, Foça	2689404	3871438	1	9
+Köz Meyhane	Atatürk Cd. No:348, Konak	2714231	3843972	1	9
+Koza Hotel	Atatürk Blv. No36, Nilüfer	2884112	4022802	4	9
+Köz Ocakbaşı	Nar Sk. No:2, Merkezefendi	2905141	3776515	1	9
+Kozalak Cafe	Mareşal F. Çakmak Mahallesi, Taşoluk Mesire Alanı, Arnavutköy	2872203	4121547	2	9
+Koza Kebap	Ay Lounge Altı, Şahin Cd. No:76/C, Tepebaşı	3049910	3978185	1	9
+KOZ OPTİK	Kozyatağı Sokak 19, Kadıköy	2909285	4097604		9
+Bauhaus Kozyatağı	Çayır Cd No:1A, Kadıköy	2910164	4097859	33	9
+Kozlu Belediyesi	Şehit Polis Ramazan Tavşancı Caddesi 20, Kozlu	3174611	4143414		9
+Antik Ev Kozbeyli	Küme evleri no:191, Foça	2689494	3871456	1	9
+Güven Közde Kahve	Mahmutbey Cd. No:13C, Bahçelievler	2884293	4099336	2	9
+Acıbadem Kozyatağı Hastanesi	Begonya Sk. No:12, Kadıköy	2909284	4097636	5	9
+Koza Cave Hotel	Aydınlı, Çakmaklı Sk. No:49, Nevşehir	3482573	3864092	4	9
+Köz Kanat Restaurant	Kartal kordonboyu mahallesi, Turgut Özal Blv. no :55	2917082	4089358	1	9
+Metet Közde Döner	Şemsettin Günaltay Cd. No:87, Kadıköy	2908822	4096454	1	9
+Kozyatagi Metro Station	Kadıköy	2909953	4097564		4
+Hilton Istanbul Kozyatagi	Batman Sk. No:4, Kadıköy	2908612	4098706	4	9
+Köz Kebap Ümraniye	Atatürk Cd. No: 1/C, Ümraniye	2909618	4103175	1	9
+Obur Közde Mantı	Rıza Aygün İşhanı, Kemaliye Cd. No22-A, İzmit	2992438	4076365	1	9
+Kozmos Coffee-Pub Bomonti	Halepli Şükrü Sk. No:19, Şişli	2898397	4105754	2	9
+Elit Balo Salonu Kozan	Alptuğ Sokak 4, Kozan	3581877	3746215		9
+Marina Balık Lokantası Kozyatağı	Can Sokak 2A, Kadıköy	2909272	4096718	1	9
+Kuveyt Türk Kozyatağı Şube	Saniye Ermutlu Sk. No: 6/B, Kadıköy	2909796	4097509	12	9
+Acıbadem Sigorta Kozyatağı Şubesi	Saniye Ermutlu Sk. No:12, Kadıköy	2909783	4097560		9
+Köz Evi Kebap Cağ	2386. Cadde, Yenimahalle	3268879	3997831	1	9
+VakıfBank Kozlu Zonguldak Şubesi	19 Mayıs Mahallesi Şehit Polis Ramazan Tavşancı Caddesi No:25/B, Kozlu	3174851	4143422		9
+Gaziantep Közde Künefe Kebap Salonu	Şeyhülislam Hayriefendi Cad. No:4, Fatih	2897285	4101564	1	9
+Cadde Saç Tasarım Kozyatagı Kuafor	Sıtma Pınar Sk. No:15 D:1A, Kadıköy	2909929	4096916	33	9
+Otorapor Kadıköy Kozyatağı Oto Ekspertiz	Sahrayıcedit Mah. Müminderesi Yolu Rüstemoğlu D:Apt. No:42, Kadıköy	2908809	4098572	27	9
+Meryem Ana Közde Balık Yüzer Restoran	Balıkçılar Barınağı, R-2 Rıhtım, Akdeniz	3462502	3679100	1	9
+Bizim Dedenin Yeri Restaurant Kozağaç Şubesi	Hatip Cd. No:402A, Meram	3242516	3779755	1	9
+Kozluhan	Köyiçi Mevkii No:190, Ayvacık	2641327	3953054	4	9
+Kozmonot	Poyracık Sok. No:9-A, Şişli	2899645	4105125		9
+Kozmaoğlu	Yenişehir Mahallesi Irmak cad, Katmerli Sk. No:6, Beyoğlu	2897965	4104150	33	9
+And Kozyatagı	Umut Sokak 10-12, Ataşehir	2910173	4097291	1	9
+KozaRestorant	KOZA RESTORANT, Kemerköprü Mah. Sıtmayanı Cd. No:79 İl Özel İdare, Bartın	3233664	4162290	1	9
+Kozalak Bistro	Çamlık Cd. No:14, Ayvacık	2640806	3961338	1	9
+Hotel Koza	No:25 Hotel Koza, Küçükçakıl mahallesi, Kaş	2964406	3619795	4	9
+Kozak Kafe	Bergama	2691858	3926521	2	4
+Köksal Kozmetik	1145/1. Sk. No:33/A, Konak	2716194	3842727	33	4
+MRT Kozmetik	4195. Sokak 6A, Karabağlar	2713181	3836998	33	9
+Kozde Kofte	353. Sk. No:4, Düzce	3116041	4083869	1	4
+Kozalak Cafe	Mareşal Fevzi Çakmak 1. Sk. no:25B, Bahçelievler	2884875	4099293	2	9
+Koza Firin	Ferit Selimpaşa Cd No:14, Bahçelievler	2885999	4100233	33	9
+Aksan Kozmetik	Deliklikaya Mah. Kısıklı Cad Teskoop San. Sit. No:23-25, Arnavutköy	2866698	4111656	33	9
+Koza İlkokulu	Barbaros Hayrettin Sk. No:20, Güngören	2887469	4100637	10	9
+Kozmar Kozmetik	Şal Sk. No:42/B, Adapazarı	3039632	4077818	33	9
+Közde Kahve	Kafkas Geçidi Çk. No:3, Fatih	2897477	4101481	2	9
+Koz Kuruyemiş	Güneş Sokak 9, Kadıköy	2902511	4099025	2	9
+Sude Kozmetik	Saltak Cd. No:134 D:B, Merkezefendi	2908354	3777388	33	9
+Koza Sigorta	674. Sk. No:3, Pamukkale	2908982	3778127		4
+Deniz Kozanlı	Balgat Mah Ceyhun Atuf Kansu Cd. &, 1368. Sk. No:4, Çankaya	3281869	3989806	1	9
+Hisar Kozluca	Kozluca Yolu no37 No:37, İnegöl	2952053	4009731	1	9
+Koza Eczanesİ	Kozyatağı, Begonya Sk. No: 9/A, Kadıköy	2909290	4097605	7	9
+Mesa Koz	Atatürk Cd. No: 69, Kadıköy	2909179	4098149		9
+Köz Dürüm	Üsküdar-İçerenköy Yolu Cd. 16/3, Ataşehir	2910340	4097386	1	9
+Dinamo Kozmetik	Nursultan Nazarbayev Sk. Gebze Güzeller Organize Sanayi Bölgesi No:8	2944104	4083720	33	9
+Kozanoğlu Eczanesi	100. Yıl Cd. No:14, Tosya	3403934	4101532	7	9
+Kozlu Ortaokulu	Körfez Sk. No:1, Kozlu	3173434	4143137	10	9
+Kozlu Kaymakamlığı	Merkez Mahallesi Ertan Şahin Bulvarı No:37, Kozlu	3174253	4143622		9
+Ufuk Kozmetik	1031. Sk. Örnek Sanayi Sitesi No:1, Tekkeköy	3640823	4124710	33	9
+Koza Pastanesi	Cumhuriyet Cd, Yağlıdere	3862497	4086096	33	9
+KÖZde PİZza	Cumhuriyet Blv, Midyat	4134772	3742192	1	9
+Harems Ottoman Kozmetik	Aspendos Blv. No:157, Muratpaşa	3076083	3689750	33	9
+Közde Kahve Keyfi	Martı Sk, Alanya	3199794	3654245	2	9
+Kozalak Kahvaltı Evi	Çiçekli Cd. No:15, Bornova	2728440	3849923	1	9
+kozak köyüm Cafe	Bergama okçular mah	2697229	3928777	2	9
+Can Pide Kozdibi	Kıbrıs Caddesi 1, Efeler	2784018	3784248	1	9
+Közde Kebap and Dürüm	Esenyurt	2869247	4100349	1	4
+Koza Wos The Club	Garanti Koza Arena, Esenyurt	2866680	4105897	24	9
+Eminönü Közde Kahve	Çınar Cd. 6 A, Kartal	2916040	4090783	2	9
+Kozapark Cafe&restaurant	Türkiye, Kırklareli	2721527	4173105	1	9
+Vi-Vet Kozmetik	2. Kısım, 12. Ada A Blok, Başakşehir	2879742	4107440	33	9
+Köşem Közde Kahve	Mühürdar Cd. 27/a, Kadıköy	2902419	4098948	2	9
+Mola Közde Kahveci	Mühürdar Cd. No:25, Kadıköy	2902417	4098966	2	9
+Kartal Kozde Doner	Beşiktaş Erciyes, Şehit Asım Caddesi 4	2900415	4104309	1	9
+Kasapoğlu Közde Kokoreç	Dalboyunoğlu Cd, Isparta	3055703	3776333	1	9
+Taka Kozmetik Market	Adana İş Mrk. No:1 Z78, Seyhan	3525258	3699542	19	9
+Asik Kozde Doner	84081. Sk. 35 A, Çukurova	3526851	3703879	3	4
+Erkan Optik Kozan	Türkeli mah. Feke cad. No:10, Devlet Hastanesi Karşısı, Kozan	3582601	3746484	33	9
+Koza çay bahçesi	Teşvikiye Cd. No:41, Çınarcık	2908300	4064046	1	9
+Köz Kasabalı Ocakbaşı	Turgut Özal Blv, Kartal	2914566	4090232	1	9
+Çınaraltı közde kahve	Erol Kaya Caddesi 105, Pendik	2923356	4087634	2	9
+Koza Suite Hotel	Koza Sokak 44, Çankaya	3287767	3989179	4	9
+Koza Flowers&Events	Tevfik İleri Caddesi No107 Pendik	2926177	4087863	33	9
+Gourmet Garage Kozyatağı	İnönü Cd. 89/2, Kadıköy	2909191	4097877	17	9
+Kozyatağı Gül Eczanesi	Kürkçü Sk. NO:7 / A, Kadıköy	2909474	4097487	7	9
+Kozyatagi Carrefour Avm	İçerenköy Mah. Çayır Cad.No:1, Kadıköy	2909991	4097986	19	9
+Halkbank Kozyatağı Şubesi	Gülbahar Sk. No:13/1, Kadıköy	2909961	4097338	12	9
+Mekan Közde Döner	Bulgurlu Caddesi 120/1A, Üsküdar	2907731	4101684	1	9
+Maltepe Kozde Kanat	Atatürk Cd. 70/A, Maltepe	2913334	4092683	1	9
+Özel Kozalsk Anaokulu	Sema Sk, Beykoz	2907990	4108128	10	9
+Kozanlar Kandirali Ekmekci	Adnan Menderes Blv. No:142, İzmit	2995462	4077191	33	9
+KÖZZ Ocakbaşı İzmit	Sabancı Kültür Merkezi Yanı, Oramiral Salim Dervişoğlu Cd. No:6, İzmit	2992987	4076071	1	9
+Kozlu Anadolu Lisesi	Bilgi Sk. No:2, Kozlu	3173330	4143197	10	9
+Kozlu Hükümet Konağı	Kozlu	3174222	4143555		4
+Kozmos Coffee Factory	3024. Sk. No:65/A, Atakum	3625049	4134751	2	4
+Zehra Koz Aile Hekimligi	Sütçüler Caddesi 242, Kepez	3072305	3693917	5	9
+Saray KozmetİK & KuafÖR Market	met. yol üzeri, Hayri Emiroğlu Sk. D:25, Alanya	3199890	3654784	33	9
+Dönmezler Halı (Koza Halı)	Akçay Cd. no:165, Gaziemir	2713657	3832777	33	9
+Koza Restaurant – Çorba & Izgara	427. Sk. 3/B, Didim	2727509	3735694	1	4
+Kozalak Kultur Kitap ve Kafe	120. Sk. No:8/B, Buca	2716962	3839005	2	4
+Kozbeyli Konağı Taş Otel	Kozbeyli Köyü Yolu No:188, Foça	2689604	3871386	4	9
+Beşyıldız Kozak Sosyal Tesisleri	İncecikler mahallesi Bergama İzmir	2715179	3916305		9
+Mehmet Kozar Süper Çevirme	Celaliye Köyü, Lüleburgaz	2736270	4153089	1	9
+Kozağaç Hz. Mevlana Cami	Meram	3241640	3779681	8	4
+Kozan Akdam İlkokulu Ortaokulu	Akdam Köyü, Kozan	3562280	3755312	10	9
+Meşhur Kozan Ciğer Evi	Vakıfbank Karşısı, Saimbeyli Cd. No:39 D:B, Kozan	3581748	3744915	1	9
+Tatlıcı Köse Kozan Şubesi	Hasan Basri Demirci Blv, Kozan	3581454	3745874	33	9
+Ç.Ü. Kozan İşletme Fakültesi	Ç.Ü. Kozan İşletme Fakültesi Dekanlığı	3580131	3746679		9
+Vuraltermal Kaplıcası Kozaklı - Nevsehir	241, Sokak no 5/1, Kozaklı	3486020	3920388	4	9
+Kozyatağı Şükran Karabelli İlkokulu	Şakacı Sk. No:25, Kadıköy	2909275	4096845	10	9
+Pelit Pastanesi Kozzy AVM	Buket Sk. No:2071, Kadıköy	2909184	4096970	33	9
+Usta Dönerci - Kozzy Avm	Buket Sk. No: 14, Kadıköy	2909151	4096942	1	9
+Aras Kargo Kozyatağı Şubesi	Kozyatağı Mahallesi Bayar Caddesi No: 97/A, İstanbul	2909880	4097130		9
+Omer Efendi Kozde Kahve	Atatürk Cd. 42 B, Maltepe	2913101	4092438	2	9
+Koza Lounge Cafe Restaurant	Dil Devrimi Cd. 29/b D:c, Etimesgut	3261943	3997354	2	9
+Pekara Közde Boşnak Böreği	Kasım Paşa Cd. Caddesi No:16, Serdivan	3036105	4077184	33	9
+Asmet Ambalaj Kimya Kozmetik	Azmimilli Mh. Gazhane Cd. No: 6 Özsoy İş Merkezi, B Blok, Düzce	3115909	4083663	33	9
+Köz Antep Künefe - Kadayıf	Ali Nadi Ünler Blv. No:116/A, Şehitkamil	3734977	3708113	33	9
+Urhanoğlu Közde Künefe Baklava	98021. Cadde 68, Şahinbey	3741584	3704926	33	9
+Prof. İhsan Koz İlkokulu	902. Sk. No:6A, Ortahisar	3967677	4099530	10	4
+Koza Dinlenme Tesisi Ve Petrol	Aşkale Yol Üzeri	4100779	3998215		9
+Kaptan Közde Çay Keyfi̇	138. Sk, Muş	4148967	3873454	2	4
+Merdinik Köz Çay Evi	Göle	4260741	4079285	2	4
+Kozak Yolu Canlı Alabalık Restaurant	Doğa kır düğün salonu canlı alabalık restaurant, Incecikler	2715318	3918214	1	9
+Özel Kemerburgaz Bilgi Kozası Anaokulu	Zümrüt Sk. No: 70-72, Eyüpsultan	2892014	4115928	10	9
+Kozak Opel Chevrolet Ozel Servis	42300, Düzenli Sk. No:26, Selçuklu	3251229	3793237	33	9
+Kozan İlçe Milli Eğitim Müdürlüğü	Kozan Optık, Saimbeyli Caddesi 255A	3582581	3746795		9
+Kozan İlçe Milli Eğitim Müdürlüğü	Kozan Optık, Saimbeyli Caddesi 255A	3581278	3745109		9
+Ziraat Bankası Kozan/Adana Şubesi	Tufanpaşa Mahallesi Irmak Caddesi No: 24 A 01510 Kozan Adana	3581606	3744841	12	9
+Divaisib Termal Resort & Spa Kozaklı	248. Sokak 3, Kozaklı	3486392	3921198	4	9
+Ziraat Bankası Kozaklı/Nevşehir Şubesi	Altunsu Mahallesi Cumhuriyet Caddesi No: 20 / 1 50600 Kozaklı Nevşehir	3485198	3921497	12	9
+Ekomini Market Kozaklı Murat’ın yeri	Kaplıca Caddesi 77B, Kozaklı	3485418	3921293	33	9
+Ziraat Bankası Kozyatağı/İstanbul Şubesi	Sahrayıcedit Mahallesi Atatürk Caddesi No: 48 34734 Kadıköy İstanbul	2908502	4098122	13	9
+Kozyatağı Kültür Merkezi Konferans Salonu	Buket Sk. No:16, Kadıköy	2909191	4096955		9
+Yurdagül Kızarmış Piliç ve Közde Kanatçı	Sapanca Yolu Cd. no 426, Kartepe	3011194	4071802	1	9
+Ziraat Bankası Kozlu/Zonguldak Şubesi	Atatürk Caddesi No: 6 67600 Kozlu Zonguldak	3174769	4143408	12	9
+Ayşegül Hobi Düğün Evi Kozmetik Bijuteri	hacıpınar mahallesi, Gülnar	3339975	3633865	33	9
+Özel KOZA Özel Eğitim ve Rehabilitasyon Merkezi	1603. sokak 1/1, Manavgat	3140491	3678372	10	9
+Aden Bahçesi Kozbeyli Kahvaltı / Çi Börek	Küme Evler No:78, Foça	2689262	3871532	1	9
+Vali Hayri Kozakcioglu Ticaret Meslek Lisesi	Arife Sokağı No:2, Kağıthane	2897732	4109183	10	9
+Kozanoğlu Kamyoncu Konağı / Mucur Dinlenme Tesisi	Ankara Kayseri Yolu, Hacıbektaş Yol Ayrımı No:48, Mucur	3443594	3905350	1	9
+Garanti BBVA Kozyatağı İnönü Caddesi Şubesi	İnönü Cd. No:58/A, Kadıköy	2909041	4097891	12	9
+Kozzbeer	Sarıkanarya Sokağı, Kadıköy	2909636	4097596		9
+Közde Tavuk	Atatürk Cd, Çanakkale	2639557	4009814	1	9
+Kozluyalı Glamping	Köy Altı, Büyükhüsun/Ayvacık Çanakkale TR	2640910	3950248	4	9
+Koza Cafe	Atatürk Cd. No:66, Osmangazi	2906383	4018357	2	9
+Kozmos Gastropub	Mustafa Kemal Bulvarı 242B, Fethiye	2912422	3662697	3	9
+Eyfel Kozmetik	Atatürk Blv. NO: 59B, Mut	3344015	3664291	33	9
+Kozalak Sığacık	Kozalak Sığacık, Seferihisar	2677507	3818053	1	9
+Koza Avm	koza, Nilüfer	2884315	4023217	19	9
+Koza Pastaneleri	İsmetpaşa Cd. No:8, Torbalı	2736172	3814952	2	9
+Gaia Kozbeyli	Yeniköy Köyü Küme Evler 251, Foça	2689899	3868896	1	9
+Sevinçler Kozmetik	7098/4. Sk. No:15, Bornova	2725822	3843694	33	4
+Közmen Restaurant	6171. Sokak, Bornova	2722355	3843280	1	9
+Kozz Kebap	Hürriyet Caddesi 224, Nazilli	2832503	3791307	1	9
+Kozde Kofte	"Sakarya Parkı, Yüksel Sokak 1", Karesi	2787308	3966815	1	9
+Köz Ocakbaşı	1308. Sk. No:1, Pamukkale	2909129	3776074	1	4
+Köz Döner	Hürriyet Blv. No:183, Beylikdüzü	2866867	4098747	1	9
+Fon Kozmetik	Yeldeğirmeni Caddesi 17A, Küçükçekmece	2836024	4108118	33	9
+Kozapark Çerkezköy	Tepe Emlak Konutları Mevkii, Çerkezköy	2802665	4126560	32	9
+Közde Kebap	Çakmak İkbal Caddesi, Manolya Sk. No:7/B, Ümraniye	2912827	4101426	1	9
+Leta Kozmetik	Çağlayan Mahallesi Sinanpaşa Caddesi, Çayırbaşı Sokağı No:3B, Kağıthane	2898037	4107397	33	9
+Közde Kanat	Cumhuriyet Cd. No:52 D:3, Sultangazi	2890608	4109391	1	9
+Kozde Kanat	Közde Kanat, Çınar Cd. No:6 D:A, Maltepe	2913993	4096928	1	9
+Kozkayı Cami	Unnamed Road, Eskişehir	3049303	3987375	8	9
+Selen kozmetik	eski garaj cad 9 d, Şarkikaraağaç	3136505	3807913	33	9
+Közde Mangal	giriş ışıklarından 200m ileride Kırtızlar Un ve bp petrol, Ankara, Polatlı	3213614	3957436	1	9
+Kozan Çarşısı	4038. Sk. No:14, Yüreğir	3533920	3698777	33	4
+Koza Büfe	1.nolu cocuk parki, Süleyman Demirel Blv, Çukurova	3527766	3705558		9
+Kozan Koleji	10090.4 SOKAK NO:49, Kozan	3579369	3747202	10	9
+Berat Kozmetik	Cihan Sk. no:22, Çankaya	3285215	3992670	33	9
+Kozakli Belediyesi	Kayseri Asfaltı No:1, Kozaklı	3485238	3921450		9
+HRN Kozmetik	Mimar Sinan Cd. No:22/B D:12, Yalova	2927303	4065658	33	9
+San Kuaför Kozyatağı	Şemsettin Günaltay Cd. Beyaz Saray Apt, Kadıköy	2907809	4097905	33	9
+Kozlar Towers	Eryaman, 3773. Sk. No: 4, Yenimahalle	3259422	3999843	32	9
+Otel Kozluca	Şahabettin Bilgisu Cd. No:152, İzmit	2992386	4076217	4	9
+MELKO Kozmetik	Semerciler mah.çark var.aldinç psj no:57/Z10, Adapazarı	3039711	4077762	33	9
+Kozlu Garden	Karaelmas Caddesi 7/a, Kozlu	3173702	4143621	1	9
+Kozlu Garden	Karaelmas Caddesi 7/a, Kozlu	3178498	4145112	1	9
+Pempe Kozmetik	Atatürk Blv No:8, Haliliye	3879396	3716501	33	9
+KÖZde Konak	Dilaver Cebeci Sk, Gümüşhane	3947927	4045905	2	9
+Kozza Boztepe	Deveci Sokak No:34, Altınordu	3785631	4099164	1	9
+Batman kozluk	Kozluk	4150109	3816657	24	4
+Mut Kozlar Yaylası	Kozlar Yaylası, Mut	3351012	3673545		9
+Kozan Veteriner Kliniği	Barbaros Caddesi 39B, Aliağa	2696553	3880200	33	9
+Kozak Yaşam Vadisi	Bergama	2709105	3924371		4
+Kozan City Hotel	1367. Sk. No:1, Konak	2714133	3842263	4	4
+Turgutlu Koza Parkı	Turgutlu	2770928	3850026	20	4
+Köz Düğün Sarayı	C Cd. 54-56, Sultangazi	2887567	4109283		4
+koza iş merkezi	Morbasan Sk. No:12, Beşiktaş	2901194	4105666		9
+yusuf özer kozmetik	1607. Sk. no:3/ a, Isparta	3055064	3776222	33	4
+Kozak Sac Metal Ltd Şti	Özge Sk. No:27, Selçuklu	3252612	3793050		9
+Kozvan Kuyucak Koyu	Kozvan Kuyucak Köyü, Sandıklı	3017658	3849764		9
+Aslı Peruk Kozmetik	Sökmener Sk. No : 9 / B, Odunpazarı	3051491	3977435	33	9
+Küçükdikili Koza Mahallesi	Küçükdikili Çınarlı Mahallesi, Seyhan	3521512	3699936	28	9
+Cosmegen Medikal Kozmetik	Șehit Polis Șahin Polat Aydın Bl. No51/A, Seyhan	3526672	3701582	33	9
+EDEM CAFE/kozan	Turgut Özal Bulvarı 158, Kozan	3582157	3746152	2	9
+Kozan Ilce Muftulugu	İmam Hatip Sk. No:25, Kozan	3581859	3745640		9
+Şahsiyet Akademisi Kozan	Şehit Hüseyin Soydan Caddesi 27, Kozan	3581436	3746098	4	9
+Kozanoglu Lions Anaokulu	3502. Sk. No:21, Sarıçam	3539866	3702814	10	4
+Altinoluk Kozde Pilic	Sivas Blv. No:17, Kocasinan	3549241	3872322	1	9
+MADO Kozyatağı İnönü	İnönü Cd. No:63, Kadıköy	2908866	4097955	2	9
+Küçükyalı Közde Kahvecisi	Atatürk Parkı İçi Yolu, Maltepe	2911233	4094644	2	9
+Öztürkler Büfe Kozyatağı	öztürkler büfe, Bayar caddesi, Şht. İlknur Keleş Sk. No:2, Kadıköy	2910118	4096989	1	9
+Buğlem Kozmetik Market	Gazi Mustafa Kemal caddesi no 5/E, Kahramankazan	3268033	4020445	33	9
+Köz Kestane Kafe	Şht. Cevdet Koç Cd, Sapanca	3023832	4068856	2	9
+Özel Koza Akademi	No:36 Bağçeşme, Hayat Cd, İzmit	2992239	4077577	10	9
+Kozlu Fatih Camii	Kozlu fatih camii, Zonguldak	3173179	4143089	8	9
+Kozlu Ziyafet Çiğköfte	Akbal Yanı, Kozlu merkez mahallesi Uğur Mumcu caddesi no4A, Terminal	3174409	4143516	1	9
+Kozlu Kılıç İlkokulu	Beste Sk. No:62, Kozlu	3175828	4142813	10	9
+Damak közde künefe	64047. Cd. No:46, Şehitkamil	3737766	3709308	33	4
+Zonguldak Kozlu Neslısah	Foça Sokak 10B, Kozlu	3172772	4143143	1	9
+Kozluk merkez cami	İpek yolu üzeri, Kozluk	4150908	3816507	24	9
+Uygun KozmetiK MediKal A S	Yüksekalan Mah, Muratpaşa	3071567	3689246		9
+Ayscha Kozmetik ve Spa Ekipmanları	Etiler Mahallesi Evliya Çelebi Caddesi Mirador İş Merkezi, Evliya, Muratpaşa	3071261	3689706	33	9
+Yenidogan Kozan Restorant Da	Yenidoğan, Söke	2738917	3772147	20	9
+Mad Kozmetik Kuafor Malzemeleri	cabbar apt, Ertuğrul mah peştemalcı cad bayol pasajı giris karşısı, Süleymanpaşa	2751076	4097747	33	9
+Kozmos Yazılım Anadolu Lisesi	Bağlariçi Caddesi 29A, Avcılar	2871877	4099435	10	9
+Koza Halı Gallery Mahmutbey	Mahmutbey Caddesi 22, Bağcılar	2883831	4102360	4	9
+Albayrak Kozmetik ve Kuaför Malzemeleri	İSTOÇ 26.ADA NO:21-23, Bağcılar	2882202	4106787	33	9
+Harput Koz Kebap Salonu	Ulusuluk Sk. No:2, Kadıköy	2904038	4099503	1	9
+Estee Kozmetik Kuaför Market	İki Eylül Cd. ESNAF SARAYI ALIŞVERİŞ MERKEZİ NO 24 ASMAKAT B.30, Odunpazarı	3051721	3977443	33	9
+Tulpar Spor Salonu Kozan	Şht Hüseyin Soydan Cd. No:3/A, Kozan	3581924	3746134	24	9
+Aras Cargo Kozan Branch	Aşaği Çarşi Sk. NO:2/B-C D:b, Kozan	3581691	3744763		9
+Özbaşı Köyü / Kozan-Adana	Özbaşı Köyü, Kozan	3578323	3757127		9
+Kozan Orman İşletme Müdürlüğü	Marmara Sk. No:24, Kozan	3580166	3744660		9
+Kozan Fatih Anadolu lisesi	Varsaklar Mah. Sırkıntı Cad. Buğday Pazarı Civarı KOZAN / ADANA	3577538	3743610	10	9
+Eve KozmetİK - Kartal ŞUbesİ	Ankara Cd. No:7, Kartal	2918658	4088878	33	9
+Yeşil Koza Kozyatağı Anaokulu	Taç Sk. No:3/1, Kadıköy	2908967	4096822	10	9
+Koza Garden Piknik Alanı	Beykoz Cd. No:48	2925714	4112582		9
+Közde Kokoreç Atilla Usta	Beşköprü Cd, Serdivan	3037380	4074899	1	9
+Kozlu Halk Eğitimi Merkezi	Şehit Polis Ramazan Tavşancı Caddesi No:25/1, Kozlu	3174930	4143313	10	9
+Koza Hotel Cafe & Restaurant	Aşkale yolu üzeri 20. Km, Erzurum	4100769	3998224	2	9
+Mor Koza Kreş ve Gündüz Bakımevi	Plevne, Plevne Mah. 32 Yeni İzmir Cad. Adalet İşhanı No:79, Altıeylül	2789009	3961927	10	9
+Tarihi közde eminönü közde kahvecisi	Fahri Korutürk Cd. No:34, Bakırköy	2887441	4098003	2	9
+Kozadent Ağız ve Diş Sağlığı Polikliniği	m, Salih Bozok Cd. 4A, Tepebaşı	3048946	3978917	6	9
+Çukurova Üniversitesi Kozan Meslek Yüksekokulu	Şht. Şefik Uçak Sk, Kozan	3580220	3746590	11	9
+ANAVARZA ANTİK KENTİ (Adana- Kozan)	anavarza köyü, Kozan	3562259	3697623	21	9
+Kozaklı Fizik Tedavi ve Rehabilitasyon Hastanesi	Kaplıca Cd. No:121/ PK:, Kozaklı	3485849	3920973	5	9
+Pendik Koza Gelişim Akademisi Anaokulu	Beyaz, Doğu Mahallesi Erol Kaya Caddesi, Gül Sk. No:3, Pendik	2924327	4087579	10	9
+Kozyatağı Kültür Merkezi ve Meclis Binası	Kültür Merkezi ve Belediye Meclis Binası, Kozyatağı mah. Bayar Cad, Kadıköy	2909227	4096968		9
+Hilton İstanbul Kozyatağı Fitness&Spa	Sahrayı Cedit mah. Buhurbaba Cad, Batman Sk. No:4, Kadıköy	2908600	4098707	33	9
+Koza Et&Mangal Gözleme Evi	Mahallesi, Alemdağ Şile Yolu 171-1	2942450	4110931	1	9
+ZekiZade Közde künefe baklava & dondurma	21 nolu cadde no 84/A, Şahinbey	3741517	3704822	33	9
+Özel Koza Rehberlik ve Psikolojik Danışma Merkezi	Şirintepe Mahallesi Turgut Sokak, Camii karşısı No:62, Tepebaşı	3048235	3979192		9
+Şehit Yakup Kozan İmam Hatip Ortaokulu	Alparslan Türkeş Cd. No:35, Etimesgut	3266446	3994189	10	9
+Kozan Kız Anadolu Imam Hatip Lisesi	Üstün Sokak 124, Kozan	3581697	3745772	10	9
+Prof Ihsan Koz Ilkokulu Gençlik Ve Spor Kulübü	barış mah, Kepez	3072267	3692133	24	9
+Koza Gıda Dağıtım Sanayi ve Ticaret AŞ Merkez Ofis	Çelik Cd. No:47-49, Kağıthane	2900357	4109759		9
+Kozan Sehit Arda Can Mesleki ve Teknik Anadolu Lisesi	Taştekin Sk. No:69, Kozan	3580757	3745898	10	9
+Kozcuoğlu	Reşit Paşa Cd. No:55 D:24, Avcılar	2872233	4097957		9
+Kozlu	Kozlu	3174559	4143489	33	3
+Közzchicken58	Belediye Sokak 11, Sivas	3701746	3975089	1	9
+Koz Kebap	Eski Çınar Sk. Ata Sitesi C-4 D:B Blok, Bakırköy	2884925	4098411	1	9
+Koza Emlak	Aşıkpaşa Cd. No:182, Keçiören	3286525	4001139		9
+Telli Kozmetik	Bostancıpınarı Mah Köseoğlu Apt, Alanya	3199650	3654686	33	9
+Kozacioğlu Ticaret	Gazipaşa Blv. 62/A, Tarsus	3486147	3692665	33	9
+Koza Patisserie	1035. Sk. 26 A, Torbalı	2735575	3816703	33	3
+Kozbeyli İlkokulu	Küme evleri Sokak No 245, Foça	2689301	3871754	10	9
+Koza Anaokulu	Önizler Garden altı.Koza Kreş, Recep Tayyip bulvarı, Sivas	3702363	3973639	10	9
+Mehmet Kozakcı	Bayındır	2764878	3822139		3
+Koza Camping	AKBÜK KOYU, Menteşe	2810023	3704000		9
+Kozanoğlu Optik	Atatürk Blv. no:99/a, Alaşehir	2851831	3835022	33	9
+Kozlu Köyü	Kozlu	2809373	3923825	20	3
+Kozlu Köyü	Kozlu	2809185	3923825	20	3
+Maciter Kozmetik	İstoç 4. Ada 18/20/22/24, İstanbul	2882921	4106504	33	9
+Aşpa Kozmetik	İSTOÇ TİCARET MERKEZİ KUZEY PLAZA NO: 37 /A, Bağcılar	2882006	4107060	33	9
+Kozlu mezarlığı	Zeytinburnu, Fatih	2891761	4101158		9
+Ozbakinclar Kozmetik	Aşirefendi Cd. No:36, Fatih	2897235	4101471	33	9
+Turunch Kozmetik	Eski Oto San. Sitesi, Dalgıç Sk. No:31 D:1B, Kağıthane	2900296	4109556	33	9
+Yagmur Kozmetik	Gazi Cd. 16/C, Burdur	3028332	3771838	33	9
+Köz Master	Bakdem Plaza, Buhara Mahallesi Kerem Sokak No: 9BC, Selçuklu	3248880	3794218	1	9
+İstanbul Kozmetik	Cumhuriyet Cd. no:204/B, Rize	4052258	4102455	33	9
+Koc Kozmetik	Altın Emlak, Kenan Evren Bulvarı 108, Çukurova	3530164	3704449	33	9
+Kozan Otogar .	ÖZ ATAKAN SEYAHAT LTD ŞTİ, Kozan	3582304	3746172		9
+Kozan Belediyesi	Hal Sokak 20/2, Kozan	3581593	3744892		9
+Kozan Belediyesi	Taştekin Sk. No:125, Kozan	3580936	3746023		9
+Kozan Kaymakamlığı	Emniyet Sk. No:3, Kozan	3581288	3745091		9
+Köz Kasabalı	Sahil Yolu Caddesi 15, Kartal	2928235	4085823	1	9
+Közde Dem	Cumhuriyet Cd. No:51, Tuzla	2930239	4081618		9
+Mesa Koza	Koza Sokak 44, Çankaya	3287971	3989271	4	9
+Gri Kozalak	Aydınlı Yolu Cd No:30, Pendik	2923832	4088166	33	9
+Coi Kozyatağı	Feritbey Sokak 32, Kadıköy	2908224	4097921	33	9
+Kozem Gayrimenkul	Hülya Apt, Kadıpaşa Sk. No:23, Kadıköy	2908809	4097058		9
+Kozlu Bahçe	Dağküplü Mah., Kozlu Evleri, Sarıcakaya	3068090	3998944		9
+Çimen Kozmetik A.Ş	35. Sk. No:24, Çekmeköy	2924100	4102775	33	3
+Kozabirlik Ilkokulu	Futbol Sk. No:8, Bilecik	2997644	4014620	10	9
+Koz Pilic	Bağlar Caddesi 34A, Serdivan	3036149	4076911	1	9
+Çorbaci Kozanoğlu	Fazıl Mustafa Paşa Cd, Vezirköprü	3546011	4114363	1	9
+Koza Kafe	Kemer Köprü Mah. Sıtmayanı Cad. Özel İdare Karşısı, Bartın	3233665	4162296	2	9
+Kozlu Camping	Abdullah efendi caddesi no 17, Palu	4001714	3871036		9
+Ezmira Kozmetik	Batman	4112608	3788711	33	3
+Kozagzi Koyu	Kozağzı Köyü, Bafra	3582807	4148403		9
+Tekiner Kozmetik	Karşıyaka Cd. No:5, Ortahisar	3968307	4099579	33	9
+Kozluk Reklam	Tepecik mah. Işık iş merkesi, no 22, Kozluk	4150024	3816587		9
+Kozmoderm Güzellik Merkezi	Asya Kapşır Si̇t Çağlayan 2025. Sokak D:8/A, 2025. Sk. 8/B C Blok, Muratpaşa	3076754	3685249	33	9
+közz et mangal	135. Cd. no11, Alanya	3210054	3648599	1	3
+Kozak Zirve Cafe	Kozak, Bergama	2713684	3923323	2	9
+Közde Konak Kahvecisi	Konak	2712901	3841693	2	3
+Ebru Parfümeri & Kozmetik	İsmetiye Caddesi 30B, Nilüfer	2898092	4022379	33	9
+Marina Közde Döner	Marmara Cd. No:7, Avcılar	2872133	4098014	1	9
+Eminönü közde kahve	Çarşı Cd. no:69-71 D:I, Bağcılar	2885786	4103987	2	9
+Melahat Kozar İlkokulu	Kocatepe Cami Sk. Pk:59850, Çorlu	2780794	4116505	10	9
+Bursa Koza Iskender	Axis, Cendere Caddesi 28, Kağıthane	2898190	4108622	1	9
+Koza Oyun Atölyesi	Turgut Sk. No:62, Tepebaşı	3048239	3979180	20	9
+Horzum Yaylası Kozan	Adana-tufanbeyli Yolu	3584755	3763064		9
+Horzum Yaylası Kozan	Adana-tufanbeyli Yolu	3584838	3762865		9
+Kozan Fen Lisesi	Şht. Polis Abdullah Kocaer Sk. No: 4/A, Kozan	3581768	3746347	10	9
+Kozan Istiklal Gazetesi	Şıh Efendi Blv. NO:121, Kozan	3582129	3745166		9
+Kozan Orta Okulu	Kadirli Yolu, Kozan	3582073	3744153	10	9
+VakıfBank Kozan Şubesi	Aslanpaşa Mahallesi Saimbeyli Caddesi No:32/A Kozan/Adana	3581751	3744884	12	9
+Miraç Kuruyemiş Kozan	Güvenoğlu inşaat, Saimbeyli Cd. No:97, Kozan	3581863	3745116	33	9
+Kozaklı Merkez Cami	Cumhuriyet Cd, Kozaklı	3485320	3921371	8	9
+Hikmet Kozan Ortaokulu	Gündoğan Sk. No:2 No:2, Melikgazi	3540480	3874405	10	9
+Koza Reklam Yalova	Bora Sokak 19A, Yalova	2927502	4065722		9
+Közdede Et Mangal	Kiremitlik Küme Evleri no:10, Bursa	2929013	4014785	1	9
+Can Kozmetik Kartal	Üsküdar Caddesi 1A, Kartal	2918658	4088878	33	9
+Artı Gayrimenkul Kozyatağı	19 Mayıs Mah, Bayar Cd. No:22/1, Kadıköy	2908676	4097698		9
+Araf Közde Kahve	Şura Sk. No:16 D:18, Üsküdar	2908039	4101854	2	9
+Garanti Koza Sitesi	Maltepe	2913751	4091721	32	3
+Meşe Közünde Çay	Develik Sk. No:43, Beypazarı	3191982	4016942	2	9
+Kozlu kılıç kortu	Kılıç mahalesi kılıç kortu dğün salanu, Kozlu	3175725	4142728		9
+Kozlu Aziziye Cami	İstasyon Sk. No:2, Kozlu	3174706	4143376	8	9
+Altınova Közde Künefe	Nolu Cd no:29/2, Şehitkamil	3738104	3709263	2	9
+Kozcagiz Şifa Hamam	Merkez, Bartın	3234224	4147551	33	9
+Koz Kebap Lokantalari	2. Harput Cad No:6/B, Elazığ	3922615	3867408	1	9
+Koz Marigold Apart Hotel	1059. Sk. No: 8, Çeşme	2630623	3831944	4	3
+Metet Közde Döner Çiftehavuzlar	Operatör Cemil Topuzlu Cd. No:35, Kadıköy	2905184	4097203	1	9
+Bahcesehir Garanti Koza Evleri	Garanti Koza Evleri, Esenyurt	2871137	4106129	4	9
+Cosmesa Kozmetik Sanayi ve Ticaret A.Ş.	6. Cadde NO:24, Çerkezköy	2798784	4130130	33	9
+Özel Mor Koza Anaokulu	Kayabaşı Mahallesi Gökçeada Caddesi 24. Bölge Güzelbağ Villaları Y/14, Başakşehir	2877384	4113361	10	9
+Kozabiat Tekstil Zeytinburnu Mağaza	Telsiz Mahallesi Balıklı Yolu No:42, Zeytinburnu	2891025	4100149	33	9
+Sachane Profesyonel Kozmetik Mağazası	Akar Cd. No:6 Kat:-1, Şişli	2897919	4106118	33	9
+Kozağaç İlkokulu / Kozağaç Ortaokulu	Cavdır	2966470	3710585	10	3
+Kozağaç İlkokulu / Kozağaç Ortaokulu	Cavdır	2968737	3715475	10	3
+Royal Rose Kozmetik Burdur	Gölbaşı Shell Benzinlik	3042684	3787780	33	9
+Göktekin Kozmetik Kuaför Market	23. Sk. ağaoğlu apartmanı No:4/A, Karaman	3321664	3718606	33	9
+Kozan Halk Egitim Merkezi	Şht Hüseyin Soydan Cd. No:2, Kozan	3581786	3746140	10	9
+Kozan Ticaret Borsası Başkanlığı	Sırkıntı Cd. 352/A, Kozan	3577434	3744030		9
+Uğrak Eczane&Optik&Kozmetik	Mithatpaşa Caddesi 34A, Çankaya	3285773	3992218		9
+Ehli Dem Közde Kahve	Çınar Cd. no:8/C, Kartal	2916061	4090803	2	9
+Tavuk Dünyası Kozzy İstanbul	Kozyatağı Mahallesi Buket Sokak No:14, İstanbul	2909180	4096920	33	9
+Good for You Kozyatağı	Kürkçü Sokak 22B, Kadıköy	2909606	4097667	2	9
+Kozmos Eğitim Kurumları Anaokulu	Süreyyapaşa Sokağı No:6, Maltepe	2910851	4094498	10	9
+Akbank Carrefoursa Kozyatağı Şubesi	İçerenköy Mahallesi İçerenköy Carrefour No:1, İstanbul	2910037	4097901	12	9
+Kozabiat Tekstil Çekmeköy Fabrika	Merkez Mahallesi Çavuşbaşı Caddesi Aytekin Sokak No:2, Çekmeköy	2917486	4103787		9
+Ilyas Ergezen Farmasi Kozmetik	Preveze Caddesi 37, Gölcük	2981944	4071775	33	9
+Kozluk Merkez Anadolu Lisesi	Lise Cd. No:1, Kozluk	4148839	3819337	10	9
+Özel Akhisar Hastanesi Kozmetoloji Ünitesi	374. Sokak 2, Akhisar	2783474	3892877	5	9
+Durasıllı Şehit Mustafa Kozak İlkokulu	Salihli	2825110	3850990	10	3
+Kozar Otomotiv Jant Lastik Akü	Kozar otomotiv, Halkevi Sk. no:8, Osmangazi	2897518	4024036	28	9
+Çam Koza Özel Öğretim Kursu	İnönü Cd. No:41, Merkezefendi	2900484	3778370	10	9
+Narlı Dem Közde Çay Evi	İmambağevi Sk. No:2, Selçuklu	3248516	3787020	2	9
+Şahin Ayakkabı Kozmetik Tesbih Kadınhanı	Kadınhanı, Konya, Türkiye	3220835	3824088	33	9
+Şahin Ayakkabı Kozmetik Tesbih Kadınhanı	Kadınhanı, Konya, Türkiye	3221275	3823907	33	9
+Kozan İlçe Milli Eğitim Müdürlüğü	Saimbeyli Cd. No:103, Kozan	3581879	3745160		9
+Kozan teknik ve endustri meslek lisesi	Şehit Polis Abdullah Kocaer Sokak 4/1, Kozan	3582029	3746254	10	9
+Koza Altın Himmetdede Altın Madeni	İstasyon 1. Küme Evler 28, Kocasinan	3505743	3894172		9
+Kozlu Şehir Hamamı spa merkezi	Kozlu, Fevzi Çakmak Cd	3174518	4143402	33	9
+Hülya Nazik Dermatoloji ve Kozmetik Kliniği	Akmansoy Apartmanı, 13001. Sk. Kat:1 No:1, Onikişubat	3687381	3759046	6	9
+Ziraat Bankası Kozcağız/Bartın Şubesi	Mustafa Kemal Paşa Caddesi No: 63 A Kozcağız 74400 Bartın	3233917	4148045	12	9
+Kozluk Mesleki ve Teknik Anadolu Lisesi	Ova Caddesi 134, Kozluk	4149503	3817109	10	9
+Ziraat Bankası Kozluk/Batman Şubesi	Tepecik Mahallesi İpekyolu3 Caddesi No: 5 72400 Kozluk Batman	4150250	3816652	12	9
+Semra Kozan El ve Ayak Bakım Salonu	Bakırköy	2887695	4097955	33	3
+Kozan Teknik Lisesi ve Endüstri Meslek Lisesi	Taştekin Sk. No:69, Kozan	3580788	3745858	10	9
+Yapı Kredi - Kozyatağı Atatürk Caddesi Şubesi	Sahrayıcedit Atatürk Caddesi No:43 A Blok 1-3-4 Erenköy İstanbul	2908521	4098140	12	9
+Ordu Gölköy Kozören Köyü Kalkındırma Ve Güzelleştirme Derneği	Ankara Cd, Sancaktepe	2920924	4101150		9
+Közbaba	H, Hüseyin Okan Merzeci Blv No:466/A, Yenişehir	3459397	3679294	1	9
+Kozalak	Payamlı Mah, Seferihisar	2694411	3810419	2	9
+Kozlusan	İstiklal Caddesi 132, Akhisar	2776611	3888575		9
+Kozroyal	Kadıpaşa Sokak 16, Kadıköy	2908779	4097035	33	9
+Yeni Koza	Yeni Koza ocak başı, Kepez	3064190	3692505	1	9
+Yeni Koza	Kuvayi Milliye Cd. 28 A, Akdeniz	3462815	3679955	33	9
+Koza Tekstil	İsmet Paşa Cd. No:53, Muratpaşa	3070522	3689132	33	9
+Koza Tekstil	1605. Sk. No:29, Isparta	3055032	3776250	33	3
+Kozagac Battalzade	254. Sk, Buca	2716935	3837616	1	3
+Diva Kozmetik	Karşıyaka	2711433	3846706	33	3
+BB Kozmetik	Pazar Cd. No:20/A, Bandırma	2797321	4035374	33	9
+Közde Çay	145. Sk, Viranşehir	3976119	3722890	2	3
+Saruhan Kozmetik	Cumhuriyet Cad. Özboyar Han No:99, Osmangazi	2906578	4018555	33	9
+Kozan Börek	167. Sk No:16, Bağcılar	2883887	4103031	2	3
+Smella Kozmtk	2450. Sokak 94, Bağcılar	2882060	4106887	33	9
+Berlin Kozmetik	İSTEKS Sanayi Sitesi No:3, Başakşehir	2879601	4109830	33	9
+Kozan Kitabevi	kadımehmet efendi mah . değirmen arkası sokak 13/a kasımpaşa beyoğlu	2896599	4103464	33	9
+Tanacan Kozmetik	Perpa Ticaret Merkezi B Blok Kat 5 No 410, Okmeydanı Cd, Şişli	2897098	4106062	33	9
+Sevim Kozmetik	çitlembik çoçuk parkının yanı, Semerciler mah 791 nolu sokNo:12/a, Adapazarı	3039709	4077678	33	9
+Mavi Kozmetik	Bostancı Camii Sk No: 9, Kadıköy	2909236	4095560	33	9
+Kozdere Pilavcisi	Bahçeköy Caddesi 66A, Sarıyer	2902574	4115717	1	9
+Koza Mobilya	Dayıoğlu İş Merkezi, Kayalık Cd. No:15, Pamukkale	2908750	3778114	33	9
+Koza Cicekcilik	Kerkük Cd. Sultanşah Sitesi No:25 D:1, Selçuklu	3248851	3788671	33	9
+Kozan Lisesi	Saimbeyli Cd. No:101, Kozan	3581874	3745171	10	9
+Kozan petshop	Hasan Basri Demirci Bulvarı 11, Kozan	3581398	3745855	33	9
+Kozlu Giyim	Alemdağ caddesi, 461/B derya iş merkezi, Ümraniye	2916148	4101665	33	9
+Tekben Kozmetik	Akınalp Sk. No:4 D:1, Çekmeköy	2919237	4101419	33	9

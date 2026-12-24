@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_64_72 3_55_82 3_55_76 3_55_80 3_54_76 3_52_83 3_72_72 3_58_80 3_58_81 3_76_74 3_58_77 3_65_79 3_85_79 3_84_74 3_57_82 3_64_75 3_58_75 3_56_74 3_72_74 3_78_79 3_56_73 3_61_73 3_57_81 3_61_79 3_67_78 3_60_81 3_62_81 3_71_72 3_74_74 3_78_77 3_79_82 3_53_77 3_57_73 3_54_75 3_68_78 3_75_74 3_77_74 3_76_81 3_80_81 3_81_82 3_70_73 3_70_74 3_68_77 3_72_82 3_83_75 3_83_82 3_69_73 3_57_80 3_61_75 3_73_82 3_74_79 3_81_74 3_84_82 3_58_82 3_70_84 3_53_76 3_52_79 3_52_80 3_51_80 3_53_79 3_65_75 3_61_77 3_54_80 3_68_76 3_54_79 3_60_80 3_80_75 3_82_79 3_57_77 3_63_80 3_70_82 3_67_77 3_53_78 3_52_78 3_72_73 3_52_81 3_53_81 3_55_75 3_62_77 3_65_82 3_88_79 3_84_75 3_55_81 3_65_72 3_53_83 3_65_80 3_53_82 3_56_82 3_71_81 3_52_82 3_59_81 3_76_76 3_55_78 3_58_76 3_84_76 3_56_75 3_75_81 3_62_73 3_56_79 3_73_75 3_74_81 3_55_73 3_56_76 3_59_72 3_59_73 3_70_77 3_58_73 3_74_75 3_74_73 3_60_75 3_54_77 3_67_82 3_58_72 3_60_72 3_54_82 3_69_75 3_82_75 3_54_74 3_55_79 3_59_78 3_54_78 3_83_77 3_61_74 3_63_73 3_64_73 3_65_73 3_66_72 3_55_77 3_68_72 3_67_72 3_66_73 3_67_73 3_63_81 3_68_73 3_73_80 3_66_74 3_75_82 3_80_77 3_71_77 3_70_76 3_58_78 3_56_80 3_71_74 3_68_81 3_59_80 3_64_79 3_70_79 3_86_80 3_73_76 3_62_82 3_86_79 3_71_73 3_73_74 3_74_82 3_69_77 3_57_76 3_69_81 3_68_75 3_66_79 3_60_79 3_54_81 3_57_79 3_67_79 3_66_81 3_55_74 3_79_78 3_69_76 3_57_78 3_78_75 3_82_77 3_57_74 3_57_75 3_64_74 3_63_76 3_76_80 3_56_77 3_56_78 3_86_77 3_86_76 3_79_81 3_83_81 3_76_73 3_69_78 3_86_81 3_64_76 3_74_76 3_65_81 3_59_82 3_76_75 3_61_82 3_54_83 3_59_79 3_55_83 3_72_80 3_60_76 3_69_79 3_67_81 3_72_78 3_79_74 3_59_74 3_58_74 3_60_74 3_62_75 3_63_75 3_63_74 3_59_75 3_59_76 3_71_83 3_64_82 3_59_77 3_60_78 3_58_79 3_62_76 3_61_78 3_62_78 3_63_78 3_63_77 3_63_79 3_64_77 3_64_78 3_60_77 3_65_76 3_61_76 3_70_81 3_65_74 3_68_74 3_69_74 3_67_75 3_66_76 3_65_77 3_67_76 3_61_81 3_78_80 3_66_78 3_68_79 3_70_78 3_71_79 3_69_80 3_61_80 3_62_80 3_64_81 3_64_80 3_66_80 3_85_80 3_67_80 3_70_80 3_60_82 3_79_76 3_63_82 3_66_82 3_68_82 3_72_71 3_66_83 3_65_83 3_73_72 3_73_73 3_71_80 3_72_76 3_72_77 3_72_81 3_72_83 3_73_79 3_73_81 3_74_78 3_74_77 3_68_83 3_64_83 3_75_73 3_75_75 3_75_78 3_75_77 3_75_79 3_76_78 3_75_76 3_76_79 3_77_78 3_77_75 3_77_76 3_78_76 3_78_73 3_77_73 3_79_75 3_80_73 3_80_74 3_78_78 3_79_79 3_81_75 3_79_77 3_75_80 3_74_80 3_82_82 3_67_83 3_69_83 3_70_83 3_69_82 3_81_77 3_81_78 3_82_78 3_82_76 3_77_80 3_77_81 3_78_81 3_79_80 3_77_82 3_78_82 3_80_80 3_80_82 3_81_81 3_81_79 3_82_74 3_84_77 3_83_74 3_82_80 3_83_80 3_84_80 3_85_78 3_85_77 3_86_78 3_87_79 3_89_74 3_85_74 3_82_81 3_85_82 3_88_75 3_87_75
+Kural Karadutum	Cumhuriyet Cd. No:52/1, Ayvalık	2669363	3931966	17	9
+Gürbüzler Kuruyemiş	35. Sk. no:7/E, Muratpaşa	3069684	3688897	33	4
+Kurul Bitez	Bitez mahallesi 1936 sok No:2, Bodrum	2737771	3704153	1	9
+Kurtuluş Camii	Buca	2718057	3837946	8	4
+Altay Kuruyemiş	Kadir Albayrak Cad No: 14/A, Malkara	2690419	4088627	33	9
+Acar Kurukahve	Adnan Menderes Blv. No:77/A, Efeler	2784520	3784129	2	9
+Yemen Kurukahve	Mardin avm, Vali Ozan Blv, Artuklu	4071077	3733170	2	9
+Bizce Kuru	Merv Cd. No:7, Zeytinburnu	2890351	4098830	1	9
+Reyhan Kuruyemiş	Mah. Süleyman Çelebi Cad. Arterıum 4, No : 9-11D, Başakşehir	2878724	4110179	33	9
+Selanik Kurufasulyecisi	Moda Caddesi 54, Kadıköy	2902518	4098562	1	9
+canbazoğlu kuruyemiş	Fevzi Çakmak Cd. no.60, Sultangazi	2890563	4109797	33	9
+Civarda Kuruçeşme	Kuruçeşme, Muallim Naci Caddesi, ÖksüzÇocuk Sk No: 7, Beşiktaş	2903523	4105943	1	9
+Alaf Kuruçeşme	Kuruçeşme Cd. No:19, Beşiktaş	2903660	4106023	1	9
+Lux Kuruçeşme	Lux Patisserie & Cafe, Arnavutköy Kuruçeşme mah. Kuruçeşme cad. no:23, Beşiktaş	2903668	4106037	33	9
+Divan Kuruçeşme	Kuruçeşme Cd. No:61A, Beşiktaş	2903917	4106231	1	9
+Bakırda Kuru	Başlık Sokak 2, Beşiktaş	2901900	4107504	1	9
+Özçiğdem Kuruyemiş	4.OSB BÜYÜKKAYACIK MH. 410, Nolu Sk NO:2, Selçuklu	3258921	3796806	33	9
+Rekabet Kurumu	1597. Cd. No:9, Çankaya	3275390	3988322		4
+AS Kurk Deri	İzmir Caddesi 1, Menekşe-1 Sk. No:1, Çankaya	3285314	3992345	33	9
+Kurufasulye Diyari	Ataşehir Blv. ATA 3 D:3 Blok d.6	2912224	4099254	1	9
+Börekle Kurtköy	Selçuklu Cd. No:33/1, Pendik	2929162	4092000	33	9
+Kurtkoy Paragon	Orkide Sok. No:5, Pendik	2930034	4093278		9
+Sezgin Kurukahve	Akyazı	3062463	4068216	2	4
+KurtuluŞ TİCaret	Atatürk Bulvarı 22, Düzce	3116303	4083968		9
+Opet Kursunlu	Yeni Mh. Yazirici Mevki Kursunlu Cankiri	3321652	4084851	14	9
+Lezzet-i Kur	D010 32-38 75000, Ardahan	4269863	4111781	1	4
+AquaWave Yuzme Kursu	Kapalı Yüzme Havuzu, Antalya Yüzme Kursu, Akdeniz Ünv, Konyaaltı	3065154	3689426	24	9
+Altınkum Sürücü Kursu	Gazi Mustafa Kemal Paşa Bulv./344. Sok. No:1 D:3-4, Konyaaltı	3062903	3686972	10	9
+Altinkum Surucu Kursu	Ege Cd. No:174/A, Didim	2726030	3737486	10	9
+Aktan Surucu Kursu	60. Sk. 12/1, Muratpaşa	3069994	3689210	10	4
+Aksu Sürücü Kursu	2009 Sokak No:1 D:5, Aksu	3084533	3695022	10	9
+Yön Eğitim Kurumları	2. İstasyon Cd. No:23, Karaman	3321474	3718562	10	9
+Elit Eğitim Kurumları	2004. Sokak 15, Yenişehir	3458633	3678205	10	9
+Can Sürücü Kursu	Çerdiğin Mahallesi 46/Hashas Caddesi, Yar Ap No:23/A, Aksaray	3402582	3837754	10	9
+Bayraklı Sürücü Kursu	1640. Sokak 5, Bayraklı	2716600	3846468	10	9
+Mentese Surucu Kursu	Mehmet Zekai Özbek Sk. No:27/1, Menteşe	2835639	3721031	10	9
+Sevinç Kurşun İlkokulu	1. Sakarya Mh, Okul Sok No:47, Karesi	2787768	3965819	10	9
+Sapmaz Sürücü Kursu	Mithatpaşa Cd. Akifşahin İş Hanı, Salihli	2813627	3848471	10	9
+Beşeylül Sürücü Kursu	Atatürk Cd, Salihli	2813555	3848339	10	9
+YEK Eğitim Kurumları	İzmir Yolu Caddesi 166, Nilüfer	2896959	4021278	10	9
+Beşevler Sürücü Kursu	Beşevler Cd. No:93 /A, Nilüfer	2897556	4020641	10	9
+Kurtuluş Halı Saha	Kurtuluş Parkı, Çankaya	3286436	3992735		9
+Kuruçeşme Kahvesi Ataköy	Kültür Üniversitesi, Bakırköy	2883011	4099228	2	9
+Yapıcı Sürücü Kursu	Mumhane Sk. No:14 K:3, Silivri	2824597	4107296	10	9
+Sultançiftliği Sürücü Kursu	Eski Edirne Asf. No:632 kat 5, Sultangazi	2886294	4110157	10	9
+Comlek Kuru Fasulye	Turistik Çamlıca Cd. No:50, Üsküdar	2907072	4102604	1	9
+Kurtuluş Anadolu Lisesi	Bozkurt Cd. No:128, Şişli	2898094	4104972	10	9
+Ortaköy Kuru Fasulyecisi	Dereboyu Cd. No:52, Beşiktaş	2902483	4105098	1	9
+Nişantaşı Sürücü Kursu	İnan Apt, Selahattin Pınar Cd. No:3, Şişli	2899772	4106720	10	9
+Bucaklilar Surucu Kursu	Alp.Pasajı, Süleyman Demirel Blv. K:3, Bucak	3058851	3745630	10	9
+Renklibay Sürücü Kursları	Saray Caddesi 87a, Selçuklu	3248271	3787739	10	9
+Mekke Kuran Kursu	2626. Sokak 3, Isparta	3052883	3775210	9	9
+Pema Eğitim Kurumları	Yazma Sk. No:3, Selçuklu	3247491	3794536	10	9
+Mizaç Eğitim Kurumları	Şair Seyfi Sk. No:20/A, Selçuklu	3247711	3788472	10	9
+Vilayet Sürücü Kursu	İnhisar Sokak 1, Odunpazarı	3051862	3977026	10	9
+Adalar Sürücü Kursu	Başan Sokak 1, Odunpazarı	3051763	3977523	10	9
+Kurşunlu Cami ve Külliyesi	Mücellit Sk, Odunpazarı	3052580	3976302	8	9
+Eskişehir Kurtuluş Müzesi	Arifbey Sk. No:6, Odunpazarı	3052335	3976473	21	9
+Dostlar Eğitim Kurumları	Siner Mah. OSB Yolu Üzeri, Kütahya	3006287	3938837	10	9
+Garanti Kurttepe Şubesi	Turgut Özal Blv. No: 187/A, Çukurova	3528888	3704819	12	9
+Kurabiyem Simit Cafe	Angora Blv. No:140, Çankaya	3271622	3988602	2	9
+OYA Surucu Kursu	Kızılay Mahallesi, Gazi Mustafa Kemal Blv. 23/1-2, Çankaya	3284994	3992284	10	9
+Ankara Resim Kursu	Kızılırmak Cd. No:5/3, Çankaya	3285784	3991393	10	9
+Tiyatro Pembe Kurbağa	Büklüm Cd No:8 D:11, Çankaya	3285823	3991212		9
+Türkiye İş Kurumu-İŞKUR	Konya Yolu 42, Yenimahalle	3282519	3994005		9
+Billur Kurukahvecisi Ankara	Azerbaycan Cd. No:76, Çankaya	3282762	3992472	2	9
+ANKA Dil Kursları	Kavaklıdere Koleji, Atatürk Bulvarı 197, Çankaya	3285877	3990436	10	9
+Bayrak Surucu Kursu	Cumhuriyet Cd. No:24, Kırıkkale	3350716	3984138	10	9
+BURAK Kuru Fasulye	Muhsin Yazıcıoğlu Cd No:61/D, Pendik	2927446	4089491	1	9
+VakıfBank Kurtköy Şubesi	Ankara Cd. No: 239A, Pendik	2928871	4090676	12	9
+Körfez Sürücü Kursu	Hızır Reis Cd. No:18, Körfez	2978370	4076270	10	9
+Anabilim Eğitim Kurumları	Çakmak Mahallesi Şenol Güneş Bulv. İkbal Cad, Kahraman Sk. No:1, Ümraniye	2912149	4100138	10	9
+Eyüboğlu Eğitim Kurumları	Dr. Rüstem Eyüboğlu Sokak 8, Ümraniye	2908779	4101717	10	9
+Kurtköy Vefa Anaokulu	G Blok 8/3, Akasyali Sokaǧi, Pendik	2928266	4092294	10	9
+Hook Balık Kurtköy	Yenişehir Mahallesi Millet Cad. No:2Y, Pendik	2931282	4092807	1	9
+Kurtköy Diyaliz Merkezi	Ankara Cd. No:389 D:6, Pendik	2930721	4091800	6	9
+Bilfen Kurtköy İlkokulu	Istanbul Park F1 Yolu, Karadağ Cd No:12, Tuzla	2936808	4093784	10	9
+Gökyüzü Eğitim Kurumları	Nadire Caddesi 57, Maltepe	2916343	4092561		9
+Kurna Nar Ağacı	Ekşisu Sk No:5, Pendik	2933467	4095535	1	9
+TAB Eğitim Kurumları	Yeni Batı Mahallesi 2026. Caddesi, Mesa Çarşısı Karşısı, 2361. Sk., Yenimahalle	3269857	3996696	10	9
+Şentepe Sürücü Kursu	Karaballı Caddesi 45, Yenimahalle	3280399	3998252	10	9
+Ada Kahve Kurukahveci	Postane Sk, Adapazarı	3040058	4077744	2	9
+Şimşek Sürücü Kursu	Dicle Cd. No:89, Ergani	3976852	3826713	10	9
+Hasan Kuru Pide	Erdemir Cd. 10 B, Ereğli	3142789	4127596	1	9
+Özkan Sürücü Kursu	Alaçam Cd. No:148, Bafra	3589467	4156680	10	9
+Kipaş Eğitim Kurumları	Hanefi Mahçiçek Bulvarı 151, Onikişubat	3683878	3759856	10	9
+Genç Sürücü Kursu	NO:64/A, Çarşamba	3671948	4119498	10	4
+Devebatmaz Kuru Kahve	Gaziler Caddesi, Camii Önü No:23 D:G, Şahinbey	3738520	3706107	2	9
+Kure Dag Evi	Yukarı Mah, D:21, Ulus	3262399	4162009	4	9
+Halkbank Kurtalan Şubesi	Yaşar Kemal Cd No: 13/B, Kurtalan	4170097	3792571	12	9
+İlkay Yayan Sürücü Kursu	Şükrüpaşa Mahallesi 101.Sokak Emregür Apt. No:7, Edirne	2658309	4166855	10	9
+Hakan Akan Sürücü Kursu	1808. Sk, Kepez	3070873	3694821	10	4
+Kampüs Fen Bilimleri Kursu	Mehmet Akif Ersoy Cd. No: 15 / 1, Manavgat	3144970	3678842	10	9
+Mert Sürücü Kursu (Didim)	825. Sk. 9/A, Didim	2726956	3737619	10	4
+Park İzmir Sürücü Kursu	6070/1. Sk. No:8/B, Karşıyaka	2711118	3847505	10	4
+Özel Menderes Sürücü Kursu	A/B 27 2017. Sokak Kurtuluş Mahallesi, Efeler	2784242	3784430	10	9
+Elit Sürücü Kursu Manisa	İzmir Cd. No:117,Tunca Mahallesi, 45010 Manisa Merkez/Manisa, Şehzadeler	2742287	3860957	10	9
+Manisa Spil Sürücü Kursu	Mimar Sinan Blv. no:87/A, Yunusemre	2741357	3861686	10	9
+Akhisar Merkez Radikal Kurs	126. Sk. no:11, Akhisar	2784052	3892151	10	4
+Bandırma Kurtulus Dugun Sarayı	Kapalı Pazar Yeri Kat 2, Bandırma	2798243	4035082		9
+Özel Harmoni Yetenek Kursu	Temizel Sk. No:4 D:B, Nilüfer	2890410	4022589	10	9
+Özel Altıparmak Sürücü Kursu	Altıparmak Caddesi 55, Osmangazi	2905256	4018986	10	9
+Bursa İstanbul Kurs Merkezi	Cemal Nadir Caddesi 30, Osmangazi	2905893	4018766	10	9
+Özstar Kuruyemiş Kavurma Makinaları	Bozburun Mah. 7050 Sok. No:19 Merkezefendi	2905704	3783460	33	9
+Yeşilçam Kurufasulye Ve Et Lokantası	GİNZA LAVİNYA, İzmir Cd. No:30 E-338, Beylikdüzü	2865630	4100722	1	9
+Aydın Sarı Sürücü Kursu	Meriç Sokak 11, Bahçelievler	2884523	4099216	10	9
+Yeni Ümit Eğitim Kurumları	Yeni Ümit Kompleks, Bağcılar Cd. No:114 Giriş Kat, Güngören	2886241	4101497	11	9
+Kuyulu Cami Kur'an Kursu	Rüzgarlı Sk. No:14, Güngören	2886678	4101365	8	9
+Özel Mete Sürücü Kursu	Helvacı Sk. no:4, Silivri	2824530	4107454	10	9
+Özel Mete Sürücü Kursu	Pınar Blv no:51 Kat 3, Kapaklı	2797470	4132976	10	9
+Özel Etkin Eğitim Kurumu	İncirli Cd. No:25 D:5, Bakırköy	2887226	4098450	10	9
+Dilko Bakirkoy Ingilizce Kursu	Cevizlik Mahallesi, Cumhuriyet Meydanı Hat Boyu Cad. No:16, Bakırköy	2887511	4098059	10	9
+Sinema Akademi Oyunculuk Kursu	Alpay İzer Sokak 4B, Bakırköy	2887055	4099646	10	9
+Ozel Yagmur Surucu Kursu	2, Girne Cad. No:39, Kağıthane	2897344	4109296	10	9
+Tarihi OKTAY KURABiYE FIRINI	Yaverağa Sk. 1/A, Beşiktaş	2900292	4104597	33	9
+Kurufasulyenin Şefi Göktay Köse	Şakayık Sok. No:62, Şişli	2899290	4105252	1	9
+Tümevarım Akademi Kurs Merkezi	Aziz Sk. No:1, 34450 D:m, Sarıyer	2904141	4118553	10	9
+Ozel Bogazhisar Egitim Kurumlari	Vakıf Sk. No:1, Sarıyer	2904603	4117776	10	9
+Konya Sürücü Kursu Aladdin	Sarı Hafız Sk. No: 14/A, Karatay	3250197	3787561	10	9
+Quickstep Organik Kuru Temizleme	Devlet Hatun Cd No:14/D, Kütahya	2998221	3941969		9
+Enver Kurttepeli Anadolu Lisesi	Mustafa Kemal Paşa Blv, Yüreğir	3535902	3700866	10	9
+Ahmet Kurttepeli Anadolu Lisesi	Belediye Evleri Mh Hilmi Kürklü Cad, 84062. Sk. Kürklü Blv No:1, Çukurova	3526675	3703447	10	9
+VakıfBank Kurttepe Adana Şubesi	Çukurova/Adana	3528810	3704833	12	9
+YEK Akademi Kurs Merkezi	Yeşilyurt mahallesi 70687 sokak Gözelce 2, apartmanı No. 9/A, Seyhan	3529303	3703123	10	9
+Nazar Meslek Edindirme Kursları	Tapınç Ünlü İşMerkezi, İstasyon Cd. No:5 Kat:4, Kocasinan	3548621	3872371	10	9
+Özel Karem Sürücü Kursu	Turan Güneş Bulvarı 9, Çankaya	3286421	3987664	10	9
+VakıfBank Ankara Kurumsal Şubesi	Atatürk Blv No: 207, Çankaya	3285800	3990650	12	9
+Ozel Demirtas Surucu Kursu	Kurtuluş Cd. No:4, Osmangazi	2909296	4027137	10	9
+Mapa Kuruyemis Malatya Pazari	Bizim Sk. No:39, Pendik	2927697	4086235	33	9
+Kuveyt Türk - Kurtköy Şubesi	Ankara Cd, Pendik	2928441	4090576	12	9
+Garanti Bank Kurtköy Şubesi	Ankara Cd. No: 330/A, Pendik	2928586	4090555	12	9
+Özel Göktürk Eğitim Kurumları	Hızır Reis Sk. No:4, Maltepe	2915557	4091201	10	9
+Cemil Türker İlköğretim Kurumu	Süleymaniye Bulvarı 2, Tuzla	2939261	4090683		9
+Gökçe Mesleki Eğitim Kursları	Alemdağ Caddesi 212, Ümraniye	2910168	4102468	10	9
+Özel Günhan Eğitim Kurumları	Mareşal Fevzi Çakmak Cd. No:53, Maltepe	2914056	4091504	10	9
+Coşkun Kurban Bayan Kuaförü	Bağdat Cad. No:523/C, Maltepe	2914264	4091818	33	9
+Regus - Istanbul, Kurtkoy Aeropark	No 11 Osmanlı Bulvarı, Pendik	2930715	4092989		9
+Hampton by Hilton Istanbul Kurtkoy	Millet Cd. No:27, Pendik	2930950	4092755	4	9
+Star Port Residence Kurtköy	Osmanlı Kavşağı 4B, Pendik	2931468	4092661	4	9
+ibis Styles Istanbul Kurtkoy	Kurtköy Bakü Caddesi, Karakaya Sok. No:19, Pendik	2930193	4091855	4	9
+Erenay Eğitim Kurumları Şerifali	Turgut Özal Bulvarı 54, Ümraniye	2913208	4100589	10	9
+Ekol Sürücü Kursu Bolu	İzzet Baysal Caddesi, Vaysal Sokak No:3, Kat:1, Sapmazlar İş Merkezi, Bolu	3160169	4073065	10	9
+Etlik Birey Kurs Merkezi	Yunus Emre Cd. No:11, Keçiören	3284337	3997478	10	9
+Kocaeli Cadde Sürücü Kursu	Körfez Mah. Berk sk. Kavşut Apt. No:8, İzmit	2993974	4076462	10	9
+Kardelen Meşhur Kuru Fasulye	D010 No:60, İyidere	4033933	4099733	1	4
+Özel İlk Kurs Eğitim Merkezi	1898. Sk. No:39, Bayraklı	2716850	3846177		4
+Nazilli MRC Güvenlik Egitim Kurumu	19 Mayıs Bulvarı 16, Nazilli	2833072	3791683	10	9
+ÖZEL Salihli CAN Sürücü KURSU	20/1. Sokak 12, Salihli	2813748	3848598	10	9
+Muğla Açı Özel Öğretim Kursu	Hacı Şerif Ağa Sk. NO:19, Menteşe	2836647	3721585	10	9
+Kanarya Surucu Kursu Esenyurt Subesi	Hacı Bayram Veli Cd No:110, Esenyurt	2866488	4101907	10	9
+British Time Bakırköy İngilizce Kursu	Halkçı Sk. No: 4, Bakırköy	2887337	4097864	10	9
+Tarihi Süleymaniye Kurufasülyecisi Beydağı Lokantası	Süleymaniye Camii Karşısı, Prof. Dr. Sıddık Sami Onar Cd. No:23-27, Fatih	2896299	4101562	1	9
+Meta-Sentez Kurs ve Kocluk Merkezi	Gen. Asım Gündüz Caddesi No:42 D:4.Kat, Kadıköy	2902847	4098859	10	9
+Garanti Kurtulus Sube-2 Paramatik	Kurtuluş Cd. 17/A, Şişli	2898381	4105176	12	9
+Göktaş Sürücü Kursu Gop Yenidoğan	Ordu Cd, Gaziosmanpaşa	2892393	4105815	10	9
+Tulya Kurtulan Atlı Spor Kulübü	NEFER SK NO 1, Sarıyer	2898259	4123162	24	9
+Kurtuluş Savaşı Müzesi - I.TBMM Binası	Cumhuriyet Caddesi 14, Altındağ	3285372	3994191	21	9
+Ziraat Bankası Kayseri Kurumsal Şube	Gevhernesibe Mahallesi Tekin Sokak, Kayseri	3548557	3872389	12	9
+Otorapor Kurtkoy Merkez Oto Ekspertiz	Ankara Cd. No:293 D:B, Pendik	2929774	4091141	27	9
+Yarımca Artı Özel Öğretim Kursu	Mehmet Akif Ersoy Cd. No:131a, Körfez	2975391	4076986	10	9
+ÖZel Kumlu SÜRÜCÜ Kursu DerİNce	Dernek Sk. No:15 Kat:2, Derince	2983193	4075744	10	9
+Fi Akademi Kişisel Gelişim Kursu	Zeki Savcı Cd. No:41, Şehitkamil	3734127	3707056	10	9
+Özel Şenova 2 Sürücü Kursu	Sarayönü Cd. 63/4, Eyyübiye	3879079	3715333	10	9
+İzmir İl Emniyet Müdürlüğü Kurum Tabipliği	Milli Kütüphane Cd. No:10, Konak	2712940	3841774	22	9
+Özel Ceylan Sürücü Kursu / Aydın-Merkez	Vali Konağı Caddesi 50, Efeler	2783911	3784123	10	9
+Goztepe Ihsan Kursunoglu Anatolian High School	Tanzimat Sk. No:55, Kadıköy	2906650	4097546	10	9
+Özel Silivri Amerikan Kültür Dil Kursu	Havuzlu Kahve Sk. 5b Kat 4, Silivri	2824619	4107342	10	9
+Hırka-i Şerif Yatılı Erkek Kuran Kursu	Mahallesi, Akseki Cd. No:3, Fatih	2894133	4102240	9	9
+Uskudar Amerikan Kultur Yabanci Dil Kursu	Selmani Pak Cd. No:32, Üsküdar	2901746	4102511	10	9
+DenİZlİ Modern İŞ MakİNelerİ OperatÖRlÜK Kursu	1546. Sk. No:5 D:1A, Merkezefendi	2907978	3777566	10	4
+US Boston Adana Yabancı Dil Kursu	Turgutözal blv, 81103. Sk. No:3, Çukurova	3531004	3704625	10	9
+Turkiye Is Bankasi Uydukent-Kurtkoy Istanbul Subesi	Osmanlı Blv. Atlantis AVM No:52 A Blok E Giriş 2.Giriş, Pendik	2930954	4092841	12	9
+Özel İzmit Bilgi Köprüsü Eğitim Kurumları	Konak Sokak 13, İzmit	2996644	4076517	10	9
+Yağmur Tur Kurumsal Organizasyonlar Benderli Seyahat Acentası	Arcan Ap, Ayhan Işık Sk. No:16 K:5 D:5, Beyoğlu	2898019	4103409		9
+Çetinler Sürücü Ve Operatörlük Kursu Trafik Eğitim Parkı	Beykoz Cad Cumhuriyet Koy Beykoz, İstanbul	2926775	4113342	20	9
+T.C. Sosyal Güvenlik Kurumu İstanbul İl Müdürlüğü Şişli Sosyal Güvenlik Merkezi	Küçük Bahçe Sk. No:10, Şişli	2898819	4105689		9
+Kurumsalhediyeci	Mahmutbey Mahallesi İstoç 29.Yok Sokak 26.Ada No:121, Bağcılar	2882046	4106900		9
+Kuruyemix	Taşocağı Cd. No:100, Kağıthane	2898758	4107804	17	9
+Kurumsalkiraci.com	Gelincik Sokak 4, Ataşehir	2911075	4099466		9
+Uğur Kurs	858. Sk. 3-1, Merkezefendi	2908592	3777238	10	4
+Harman Kuruyemiş	Ulusal Egemenlik Cd. No:16, Marmaris	2827097	3685588	33	9
+Bogazici Kurs	Anadolu Cd No:154, Konyaaltı	3063842	3688868	10	9
+Sınav Kurs	Evyapan Sk. No : 12, Bandırma	2797023	4035281	10	9
+Gürbüzler Kuruyemiş	Bingöl Yolu Üzeri, Elazığ	3926327	3863423	17	9
+Tuğba Kuruyemiş	Önder Cd. No:79 D:1B, Gaziemir	2713337	3832444	17	9
+Tuğba Kuruyemiş	Kıbrıs Şehitleri Cd. No:1, Konak	2714228	3843475	33	9
+Tuğba Kuruyemiş	Gazi Osman Paşa Blv. 56/A, Konak	2713736	3842229	33	9
+Tuğba Kuruyemiş	Milli Kuvvetler Cd. No:37, Karesi	2788361	3964772	33	9
+Tugba Kuruyemis	Fahri Korutürk Cd. No:3, Bakırköy	2887433	4097850	33	9
+Tuğba Kuruyemiş	İncirli Cd. 55/2, Bakırköy	2887109	4098957	33	9
+Kurtoğlu Restaurant	Maraşal Çakmak Cd. no:63/1, Belen	3619555	3649130	1	9
+Çözüm Kurs	Kolordu Cd. no:16, Süleymanpaşa	2751338	4097870	10	9
+Pera Kurukahvecisi	30018. Sk. No:32, Mezitli	3454959	3675879	2	4
+Kardeşler Kuruyemiş	Yahya Kemal Beyatlı Cd. No:45, Buca	2719046	3838324	33	9
+Kervan Kuruyemiş	İnönü Blv. No:28/A, Kuşadası	2726077	3786128	33	9
+Kürkçüler Petrol	Bornova	2721015	3842771	14	4
+Sude Kuruyemiş	Serinhisar	2927424	3757594	33	4
+Op.Dr.Özgür KURTUL	Doğuş Hastanesi arkası, 214. Sk. No:41, Akhisar	2782662	3891245		9
+1923 As Kurukahvecisi	Şht. Teğmen Tahir Ün Cd. No:137, Akhisar	2783413	3892192	2	9
+Kurtuluş Emlak	Şüheda Cd. No:274/A, Salihli	2816008	3847597		9
+Kurtoğulları Teknoloji	Şehit J. Astsb. Üçvş. Özgür Artunç Bulvarı 142, Gördes	2829026	3893404		9
+Birben Kurukahve	Yaymacılar Cd, Karesi	2788158	3964800	2	9
+Kurtdereli Plaza	Karesi	2791470	3966466	33	4
+Meydan Kurufasulye	Haşim İşcan Cd. No:10, Osmangazi	2906264	4018843	1	9
+Kurnalı Köftecisi	Ferah Sk. no:20, Süleymanpaşa	2750637	4097626	1	9
+As Sürücü Kursu	Merkez Mahalle Marmara Cad, Şamlı Sk. No:32 K.585-86-87-88, Avcılar	2872121	4098110	10	9
+Kurşunoğlu Gıda	İmaret Cd. No:13 D:2, Küçükçekmece	2877304	4099160	33	9
+Stilistlik Kursu	Bağcılar Cd. No:114, Güngören	2886236	4101502	10	9
+Kurtoglu Av	Denktaş Sk. 2/A, Lüleburgaz	2735087	4140545	33	9
+Kürkçübaşı CAMİİ	Kürkçübaşı Çeşmesi Sokak 2, Fatih	2894556	4100713	8	9
+BOKS KURSU	Yavuz Türk Sokak 3, Kadıköy	2903068	4099307		9
+Koz Kuruyemiş	Güneş Sokak 9, Kadıköy	2902511	4099025	2	9
+Hector Kurumsal	İÇ KAPI, TOMTOM MAH. İSTİKLAL CAD. BEYOĞLU IŞ MERKEZI NO: 187, NO: 152	2897622	4103153		9
+HuQQa Kuruçeşme	Muallim Naci Cd. No:56, Beşiktaş	2903458	4105574	2	9
+Galium Kuruçeşme	Kuruçeşme Cd. 5/B, Beşiktaş	2903613	4105971	1	9
+Pozitif Kurs	Araba Yolu Cd. No:57-A, Sarıyer	2903337	4114614	10	9
+Kürkçübaş Mosque	Çayır Cd. No:35, Sarıyer	2905237	4111509	8	9
+Kurultay Gayrimenkul	Gökdağ Sk. No:10/3, Meram	3244854	3787016		9
+Kurukahveci Aziz	Cumhuriyet Cd. No:22/5, Isparta	3055173	3776453	2	9
+Kurtuluş Kuruyemiş	Sakarya-1 Cd. No:39/A, Tepebaşı	3051935	3977837	33	9
+Balkanli Kuruyemis	Sakarya-2 Cd. No:48/A, Tepebaşı	3051868	3978397	33	9
+Kurşunlu Kahvesi	Kurşunlu Cami Sk. No:37, Odunpazarı	3052547	3976390	2	9
+Kurabiyeci Volkan	Savtekin Cd. No:30, Odunpazarı	3052149	3977385	33	9
+Ülkü Kuruyemiş	Taşpazar Mah. 7 Bulv. Piri Mehmet Paşa Çarşısı No:73G/1 Aksaray Merkez	3402928	3836854	33	9
+Şekerci Kuruyemiş	Kayseri Cd. No:7, Nevşehir	3471614	3862548	33	9
+Kurekci Fevzi	Yasemin Sk. No:6, Yüreğir	3539716	3697850	1	9
+Yükseköğretim Kurulu	1600. Cd. No:10, Çankaya	3276049	3987676		4
+Hicret Kuruyemiş	6237. Sokak No:27/29, Kocasinan	3550845	3874232	33	9
+Türkiye İstatistik Kurumu	Necatibey Caddesi 114, Çankaya	3284482	3991624		9
+Sevgi Kurtulmaz	Çankaya Cd. No: 6 D:9	3285629	3988551	6	9
+Canat Kuruyemisçilik	Uludağ Cd. No:9, Kestel	2919988	4019461	33	9
+PizzaLazza - Kurtköy	Cumhuriyet Blv. No:12, Pendik	2930656	4093096	3	9
+Ottomania Kurtköy	Osmanlı Bulvarı 5B, Pendik	2930905	4092786		9
+Avlu Kurtkoy	Bakü Cad, Pendik	2930015	4092147		9
+HacioĞU KurtkÖY	Emir Sultan Cd. No:10, Pendik	2932281	4092806	1	9
+Kahverengi Kuruyemiş	Atatürk Mah Yeşil Sk No:8/B, Ümraniye	2909325	4102490	2	9
+Batıkent Kuruyemiş	1865. Sk. No:7 D:A, Yenimahalle	3271667	3996758	33	4
+Kuruçayırlı Tower	20. Cd. No:81, Yenimahalle	3272892	3998450		4
+Kurtköy Park	Portakal Çiçeği Sokak, Sapanca	3019802	4070480	1	9
+Badem Kuruyemiş	Bahabey Cd. 43/A, Çorum	3496663	4054748	17	9
+Bolkur Kuruyemiş	Akgüvercin Cd No:1/A, Yenimahalle	3279387	3998904	17	9
+Vefa Kurukahve	Aynalı Kavak Çarşısı No 4, Adapazarı	3040203	4077935	2	9
+Kurupelit Corbacisi	Atatürk Bl. No:83/A, Atakum	3623131	4136313	1	9
+Fedakar Kurutemizleme	Necip Fazıl Kısakürek Blv. Çırağan Apt Altı No: 47/J, Onikişubat	3690238	3758661		9
+kavlak kuruyemis	Emek Mah Ali Nadi Ünler Cad No:70/A Şehitkamil/Gaziantep,Türkiye	3734943	3707453	17	9
+Kursunluhan Hotel	Aktarlar Çarşısı, Kastamonu	3377440	4137802	4	9
+Kurtuluş Müzesi	20. Sk. No:11, Haliliye	3878808	3715799	21	4
+Kurukahveci Soner	Alpaslan Cd. No:19/1, Giresun	3838349	4091668	2	9
+Kurtalan Kaymakamligi	Barış Cd. No:34, Kurtalan	4169691	3792441		9
+Kurtalan Belediyesi	Fırat Mah. Beykent Cad. Kurtalan	4169999	3792696		9
+Hedef Surucu Kursu	Pirimehmet Mimar Sinan Cd. Miralay Nuri Bey İş Hanı, Isparta	3055349	3776667	10	9
+Açı Eğitim Kurumları	29/A Sk. No:1, Bağcılar	2885593	4103106	10	4
+Kurtulus Ilkogretim Okulu	Hacı Yusuf Mescit Mahallesi Muhtarlığı, Hilal Caddesi 39/B, Karatay	3253152	3788653	10	9
+Kurtulus Ilkogretim Okulu	Cemal Gürsel Caddesi 32, Çankaya	3286843	3992796	10	9
+Polinom Eğitim Kurumları	Mert Sk No:4, Edirne	2659726	4166870	10	9
+Edirne Sürücü Kursu	Şükrüpaşa Mah 109. Sk Ekin1 Apt, Edirne	2658269	4166711	10	9
+Sosyal Guvenlik Kurumu	Süleyman Demirel Caddesi 17/1, Marmaris	2825157	3685585		9
+Sosyal Güvenlik Kurumu	Ziyabey Caddesi 6, Çankaya	3282140	3991278		9
+Türk Hava Kurumu	Cumhuriyet Cd. no :80 kat 3, Kilis	3711563	3671657		9
+Dalmaz Surucu Kursu	Kiremithane Sk. No:31/B, Kumluca	3028768	3637057	10	9
+Mert Sürücü Kursu	Mithatpaşa Cd. No:192/A, Narlıdere	2700860	3839439	10	9
+Kemer Sürücü Kursu	Arslanbucak Mahallesi Cumhuriyet Caddesi No.16, (İlçe Otogarı Karşısı), Kemer	3054352	3660109	10	9
+Sinyal Sürücü kursu	23. Sk. No:22, Salihli	2814107	3848524	10	4
+Toraman Surucu Kursu	Kazım Özalp Cd. No:107, Muratpaşa	3070230	3689278	10	9
+Lara Kural Psikoteknik	İsmet Gökşen Cd. No:94/3-46, Muratpaşa	3074135	3685840	10	9
+Atlas Kuru Temizleme	Bozkaya Sk. No:8, Yenimahalle	3281298	3996714		9
+Bilbaşar Eğitim Kurumları	Aras Bedesteni, Hüsnü Karakaş Cd. No:5 B:118, Muratpaşa	3071019	3688655	10	9
+Önder Sürücü Kursu	EVLİYA ÇELEBİ CADDESİ ATAOĞLU APARTMANI NO:2 KAT1, Muratpaşa	3071333	3689753	10	9
+Gazipasa Surucu Kursu	Pazaryeri Cd. No:6, Gazipaşa	3231800	3626898	10	9
+Elit Sürücü Kursu	İsmet Paşa Cd. NO:43 K:2, Uşak	2940559	3867609	10	9
+Elit Sürücü Kursu	Yıldırım Cd. 21a, Kocasinan	3548853	3872539	10	9
+Göksu Eğitim Kurumları	Saray Caddesi 1A, Silifke	3393462	3638137	10	9
+Tamur Sürücü Kursu	4702. Sk. no:9/A, Akdeniz	3462928	3679797	10	4
+Serik Sınav Kurs	Atatürk Caddesi 254, Serik	3109687	3691566	10	9
+Ozlem Egitim Kursu	Muhittin Ersoy Bulvari No:31, Manavgat	3142634	3680519	10	9
+Üçler Sürücü Kursu	A.Şeydi Karakuş, Kuvayi Milliye Cd. apt.167/4, Akdeniz	3462144	3680843	10	9
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454618	3678193	33	9
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454824	3677350	33	9
+Tepe Master Kurs	2224. Sk. No:1, Yenişehir	3456997	3677581	10	4
+İdeal Eğitim Kurumu	4079. Sk. No: 8/B, Manavgat	3145508	3678941	10	4
+Deniz Sürücü Kursu	54. Sk. No:8/D, Gaziemir	2712628	3832016	10	4
+Ender Sürücü Kursu	270. Sk. No:53, Menderes	2713070	3826358	10	4
+Guzelbahce Surucu Kursu	113. Sk. no:3-5, Güzelbahçe	2688872	3837660	10	4
+Narlıdere Sürücü Kursu	Güngören Cd. 9 A, Narlıdere	2701660	3839363	10	9
+Narlıbahçe Sürücü Kursu	Tülay Aktaş Sk. No:2/A, Narlıdere	2700360	3839520	10	9
+Kleopatra Güzellik Kursu	Vali Hüseyin Öğütçen Cd No: 31/A, Balçova	2703820	3839235	10	9
+Kuşadası Final Kurs	Onur Sk. NO:2, Kuşadası	2726623	3785623	10	9
+Sınav Kurs Merkezi	Fahri Kayahan, Güngör Cd. No: 21, Yeşilyurt	3826542	3833606	10	9
+Suyolcu Surucu Kursu	şöförler odası üstü, Arzu Sk. No:9 Kat:3, Söke	2740344	3775050	10	9
+Basturk Surucu Kursu	101, Menderes Cd. Eroğlu İş Merkez, Buca	2714915	3839320	10	9
+Atalay Sürücü Kursu	Menderes Cd. No:222, Buca	2715352	3839182	10	9
+Akdogan Surucu Kursu	Menderes Cd. NO:230 KAT:3, Buca	2715316	3839185	10	9
+Yıldırım Sürücü Kursu	60 AŞIK VEYSEL MAH, Hoşdere-Bahçeşehir Yolu, Esenyurt	2866994	4106522	10	9
+Akademi Surucu Kursu	Muğla Yolu, Tavas	2906927	3756718	10	9
+Turan Sürücü Kursu	İç Gören Pasajı, Cengiz Topel Cd. No:4 kat 3, Tarsus	3489326	3691635	10	9
+Zirve Surucu Kursu	Osmancık Cd. 27/48, Çorum	3495242	4055225	10	9
+Başarı Kurs Merkezi	Torbalı	2736314	3815261	10	4
+Tepeköy Sürücü Kursu	1088. Sokak 2, Selçuk	2736573	3794263	10	9
+Bostanlı Sürücü Kursu	2016/3 Sk No: 6/A, Karşıyaka	2710324	3845925	10	4
+No. 10 Eğitim Kurumları	1716. Sk. No: 3, Karşıyaka	2711659	3845808	10	4
+İzmir Sürücü Kursu	Kemalpaşa Cd. No: 263, Bornova	2720478	3842561	10	9
+Gökkuşağı Eğitim Kurumu	Vali Mithat Paşa Cd. No.3/A, Aliağa	2696695	3879529	10	9
+Uzman Sürücü Kursu	Paşasoylu Sk. No:2, Tepebaşı	3048384	3979055	10	9
+Kurufasulyeci sevketin yeri	1212. Sokak 77, Konak	2715813	3842595	1	9
+Alsancak Sürücü Kursu	Aksoy Plaza Ticaret Merkezi, Kıbrıs Şehitleri Cd. No:152 K:2, Konak	2714422	3844161	10	9
+Dostlar Surucu Kursu	Adalet Mahallesi Yzb. İbrahim Hakkı Caddesi, 1645/5. Sk. No: 36/A, Bayraklı	2717684	3846261	10	9
+Bozok Sürücü Kursu	İbrahim Ethem Caddesi 96B, Bayraklı	2719253	3847196	10	9
+Deveci Sürücü Kursu	175. Sk. No:6, Bornova	2721222	3846144	10	4
+Kampüs Sürücü KURSU	458. Sk. No:80, Bornova	2721885	3846843	10	4
+Özmen Sürücü Kursu	357. Sokak No:26,Saraylar Mahallesi, 20010 Denizli Merkez/Denizli, Merkezefendi	2908259	3778424	10	9
+Murat Egitim Kurumlari	Fethiye Cad, Latif Bey Sk. No:5/0, İzmit	2992683	4076295	10	9
+Kurukahveci Esma Sultan	229/2. Sk. no:21/A, Bornova	2720179	3845978	2	4
+Bora Sürücü Kursu	Bayar Cd. No:48-50 B, Kadıköy	2909628	4097195	10	9
+Değişim Kurs Merkezi	Barbaros Cd. Akgün Villaları No:45, Çorlu	2782239	4115603	10	9
+Şehzadeler Sürücü Kursu	Vatan Sokak 3A, Alaşehir	2851829	3835815	10	9
+Kizilates Surucu Kursu	Atatürk Blv. No:57, Kemalpaşa	2742060	3842639	10	9
+Çetin Sürücü Kursu	Turgutlu	2770749	3849857	10	4
+Cadde Sürücü Kursu	İstanbul Cd. Meramlı İş hanı, Karatay	3250144	3787461	10	9
+çılga sürücü kursu	Köroğlu Cd. no:16/A, Ahmetli	2793620	3851442	10	9
+Bandirma Ilke Kurs	H. Keşfettin Cd. No:96, 10200, Bandırma	2797588	4034939	10	9
+Kurucu Nevzat Lokanta	Zahire İçi Sk, Karesi	2788630	3965371	1	9
+Alkan sürücü kursu	Terziler Caddesi 10, Bandırma	2797062	4035259	10	9
+AYAZ Sürücü Kursu	Okul Caddesi 218A, Karesi	2789133	3967030	10	9
+Tempo Sürücü Kursu	İnce Minare Sk. No:23, Selçuklu	3248951	3787217	10	9
+Erdek Sürücü Kursu	Yassı Ada Sk, Erdek	2779252	4039654	10	9
+Masalkent Eğitim Kurumlari	37. Sokak 2, Mustafakemalpaşa	2837930	4003395	10	9
+Dayı Kürek Lahmacun	416. Sk. NO:15, Nilüfer	2890354	4022219	1	4
+Dayı Kürek Lahmacun	Nuhkuyusu Cd 283 A, Üsküdar	2903605	4102274	1	9
+Dayi Kurek Lahmacun	Sante Park Avm, 3263 Sok No:2/8, Gölbaşı	3282779	3979087	1	9
+Dayı Kürek Lahmacun	Osmanlı Blv. No:5 B D:3, Pendik	2930910	4092806	1	9
+Dayi Kurek Lahmacun	Dil Devrimi Cd. No: 47 A D:B, Etimesgut	3261718	3997559	1	9
+Haldun Kural Gayrimenkul	626. Sokak 26B, Nilüfer	2893023	4020916		9
+Han Sürücü Kursu	Cemal Nadir Cd. 13/A, Osmangazi	2905922	4018462	10	9
+Heykel Sürücü Kursu	Kırcaali mah. Tuğcu plaza, Kayalı Sk. D:1 Kat:3, Osmangazi	2906061	4019443	10	9
+Tasarı Eğitim Kurumları	Söğütlüçeşme Caddesi 7, Kadıköy	2902523	4099132	10	9
+Ümit Sürücü Kursu	İnebey Sokak 3, Osmangazi	2906108	4018259	10	9
+Çınar Sürücü Kursu	Arın sokak NO:5A, Samandağ	3605562	3614770	10	9
+Basın İlan Kurumu	Platform Taksi, General Ali Rıza Gürcan Caddesi 27, Güngören	2889444	4100732		9
+Basin Ilan Kurumu	Kıbrıs Caddesi 26G, Şehitkamil	3737306	3706910		9
+Kursunlu Balikçisi Emek	Osman Ağa Cd. no:16, Osmangazi	2896099	4025418	1	9
+3GEN Kolej Kurs	İzmir Yolu Caddesi 115, Nilüfer	2897246	4021126	10	9
+Nak Arama Kurtarma	Feda Sk. Numara: 27, Nilüfer	2897626	4022653		9
+Kavram Kurs Osmangazi	Hamitler/Fethiye Metro İstasyonu yanı, 367. Sk. No.3, Nilüfer	2897618	4023750	10	9
+Çağdaş Öncü Kurs	110. Volkan SK No : 5, Nilüfer	2897793	4021586	10	9
+Nazim Surucu Kursu	1. Hürriyet Cd. No.158, Osmangazi	2898667	4023170	10	9
+Kurtbaş Kasap since1990	2. Derman Cd. NO:65/A, Osmangazi	2906673	4024576	33	9
+Degirmenalti Kurek Lahmacun	Prof. Dr. Yılmaz Büyükerşen Cd. No:22, Süleymanpaşa	2757938	4098608	3	9
+Gozde Tekel and Kuruyemis	Kazım Kaynak Cd. 6/a, Merkezefendi	2906826	3777485		9
+Beykent Sürücü Kursu	Kaya Millenium, Şimşek Sokak 2, Büyükçekmece	2862694	4101910	10	9
+Gözen Sürücü Kursu	Marmara Cd. 19/2, Avcılar	2872224	4098166	10	9
+Kürşat Taşkın Akademi	Göksu Sk. No:23, Avcılar	2869876	4106595	10	9
+Nakipoğlu Kur'an Kursu	İskeçe Cd. No:48, Avcılar	2874317	4098288	9	9
+Karadeniz Kuru Fasülye	Mareşal Fevzi Çakmak 5. Sk. No:2, Bahçelievler	2884540	4099402	1	9
+İhlas Eğitim Kurumları	Fatih Cd. No:1, Bahçelievler	2883082	4099556	10	9
+Cemre Sürücü Kursu	Feyzullah, Mustafa Kemâl Atatürk Cd No:1, Maltepe	2911067	4094621	10	9
+Huzur Sürücü Kursu	40, Fatih Cd. No:40/B, Küçükçekmece	2879572	4103400	10	9
+Kurtdereli Mehmet Ortaokulu	Üsküp Cd No:113, Bağcılar	2882771	4104047	10	9
+Teknik Sürücü Kursu	Atatürk Caddesi 3-5, Bağcılar	2882720	4103151	10	9
+Net Eğitim Kurumları	Yalıncak İstiklal Caddesi 9, Ortahisar	3981773	4098268	10	9
+Enkay SÜRÜCÜ Kursu	Acı Çeşme Sk. No:49-51, Lüleburgaz	2734868	4140638	10	9
+Başarı Sürücü Kursu	Çeçenistan Caddesi No:81/D, Çeçenistan Cd. 81/D, Meram	3248389	3785125	10	9
+Merkez Kuru Temizleme	Eski Hükümet Caddesi 13B, Çorlu	2780061	4116226		9
+Ertan Surucu Kursu	Şht. Teğmen Yavuzer Cd. No:16, Çorlu	2780028	4115960	10	9
+Çorlu Final Kurs	İnan Plaza, Fikir Sk. No:27 Kat 5, Çorlu	2781323	4115539	10	9
+Lider Surucu Kursu	Cumhuriyet Cd. No:5, Turhal	3608515	4038776	10	9
+Kardelen Sürücü Kursu	Lise Cd, Yozgat	3481107	3982291	10	9
+Tulu Sürücü Kursu	Öğretmen Nevzat Tekin Cd No:18/A, Çatalca	2846639	4114406	10	9
+Fetih Sürücü Kursu	Başakşehir 5. Etap, Yeşilvadi Cd. No:1	2880397	4110418	10	9
+Fark Sürücü Kursu	1. Cebeci Yolu No:9, Sultangazi	2886267	4110789	10	9
+Göktaş Sürücü Kursu	Atatürk Blv No: 31 Kat:2, Sultangazi	2886584	4110578	10	9
+Şahin Eğitim Kurumları	Naci Kasım Sk. No:7, Şişli	2899871	4106755	10	9
+Ulu Sürücü Kursları	ULU SÜRÜCÜ KURSU, İstanbul Cd. NO 113 KAT 3, Esenler	2889340	4103429	10	9
+Guler Kuruyemiş 1973	Demirkapı Caddesi 23, Bayrampaşa	2890963	4103521	17	9
+Kurukahveci Mehmet Efendi	Tahmis Sk. No:66, Fatih	2897019	4101655	2	9
+Kızıltoprak Sürücü Kursu	Bağdat Cad. No:47, Kadıköy	2904060	4098293	10	9
+Gelişim Sürücü Kursu	Halitağa Cd. No:12, Kadıköy	2902846	4099142	10	9
+GEN Kurs Merkezi	Osmanağa Mah. Söğütlüçeşme Cad, Nal Sk. No:5, Kadıköy	2902811	4099097	10	9
+GEN Kurs Merkezi	Körler Sokak 6, Kadıköy	2902442	4099111	10	9
+Gauss Eğitim Kurumları	Sivastopol Sk. No:7, Kadıköy	2902415	4098693	10	9
+Derya kuruyemis kadikoy	Yağlıkçı İsmail Sok. No:3, Kadıköy	2902543	4099067	33	9
+Çetinler Eğitim Kurumları	Bereket Han Mimar Sinan Mah, Üsküdar	2901648	4102463	10	9
+Sınav Kurs Üsküdar	Nuh Kuyusu No:, Nuhkuyusu Cd No:104, Üsküdar	2903509	4102045	10	9
+Beyoğlu SRC Kursu	Kumsal Sokak 4, Beyoğlu	2895694	4105328	10	9
+Kurtulus Surucu Kursu	Ergenekon Cd. 73/4, Şişli	2898338	4105304	10	9
+Altunbas Kurtulus-Bellona	Kurtuluş Cd. No: 113/A 34375, Şişli	2898134	4104887	33	9
+Kurtulus Merve Pastanesi	Yenişehir Safa Meydanı Sokak, Kurtuluş Cd. No:46, Beyoğlu	2897776	4104426	33	9
+Polen Sürücü Kursu	İsmet Paşa Cd. No:43, Sultangazi	2889798	4110236	10	9
+Şentürk Sürücü Kursu	Abide-i Hürriyet Cd No:171, Şişli	2898755	4106245	10	9
+Garaj Sürücü Kursu	Ortaklar Cd. H. Yumuşak Apt No:1, D:6, Şişli	2899562	4106559	10	9
+Kurukahveci Fuat bey	Meydan, Kervan Geçmez Sk. No:4/A, Şişli	2899681	4106706	2	9
+Kuruçeşme Parkı İBB	Kuruçeşme Mh. Kuruçeşme Parkı Beşiktaş/İSTANBUL	2903629	4105957	13	9
+Çengelköy Sürücü KURSU	Prof. Dr. Beynun Akyavaş Cd. No:43 D:2a, Üsküdar	2906543	4105188	10	9
+Cengiz Sürücü Kursu	Lalegül Sokağı No:1, Kağıthane	2900336	4109060	10	9
+PEŞEN Sürücü Kursu	İsmet İnönü Cd. No:57 Kat:3, Kağıthane	2900196	4108279	10	9
+Polat Sürücü Kursu	İbrahim Karaoğlanoğlu Caddesi 97, Kağıthane	2899726	4109943	10	9
+Çamlık Kılavuz Kurs	6019. Sk. No:11, Pamukkale	2908879	3774363	10	4
+Vergi Denetim Kurulu	Büyükdere Caddesi 189, Şişli	2901205	4107933		9
+Serhan Surucu Kursu	MEHMET AKİF MAH. 2596.SK NO: 3, 2596. Sk. No:3, Bucak	3056764	3746459	10	9
+Nefis Kuru Fasulyeci	Hastane Cd. No:48, Merkezefendi	2908224	3778270	1	9
+Asya Sürücü Kursu	Onbeş Mayıs Mah. 560 Sok. F&T İş Merkezi K:3, Denizli Merkez, Denizli, Merkezefendi	2908604	3777802	10	9

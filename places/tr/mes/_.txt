@@ -1,0 +1,401 @@
+#3_53_80 3_57_80 3_58_75 3_65_79 3_59_81 3_79_82 3_54_76 3_73_79 3_76_81 3_55_82 3_66_79 3_87_75 3_79_79 3_72_82 3_61_73 3_80_75 3_75_81 3_82_79 3_76_76 3_69_79 3_52_76 3_58_73 3_57_81 3_58_77 3_58_81 3_58_82 3_57_82 3_80_77 3_59_82 3_60_81 3_53_76 3_55_78 3_56_82 3_86_79 3_53_77 3_52_80 3_51_80 3_64_75 3_58_80 3_62_73 3_76_75 3_65_80 3_53_79 3_60_78 3_53_78 3_79_81 3_68_83 3_61_79 3_69_73 3_55_80 3_65_75 3_60_79 3_59_78 3_61_77 3_70_77 3_82_77 3_55_75 3_52_79 3_52_78 3_52_81 3_53_81 3_54_74 3_73_80 3_74_82 3_64_82 3_55_76 3_70_82 3_60_72 3_69_81 3_62_81 3_73_75 3_70_83 3_54_75 3_71_74 3_71_83 3_88_79 3_63_82 3_59_73 3_60_75 3_70_81 3_77_82 3_70_74 3_57_73 3_72_73 3_54_82 3_54_83 3_53_83 3_53_82 3_56_73 3_55_73 3_59_72 3_65_76 3_67_76 3_74_73 3_56_80 3_78_79 3_64_73 3_55_81 3_65_82 3_57_79 3_67_81 3_58_72 3_73_73 3_88_75 3_80_74 3_64_72 3_62_82 3_63_73 3_65_72 3_78_77 3_65_73 3_67_72 3_66_72 3_67_73 3_66_73 3_68_72 3_68_73 3_67_79 3_59_75 3_70_73 3_56_76 3_72_74 3_56_74 3_57_78 3_73_82 3_61_81 3_77_75 3_66_80 3_72_71 3_64_83 3_81_79 3_70_76 3_75_74 3_84_77 3_69_82 3_59_80 3_63_80 3_73_74 3_83_76 3_82_76 3_70_78 3_78_75 3_63_81 3_55_74 3_63_77 3_54_77 3_82_75 3_54_81 3_54_79 3_54_80 3_54_78 3_55_79 3_84_80 3_60_76 3_55_77 3_56_75 3_66_74 3_74_81 3_79_74 3_57_76 3_57_77 3_56_77 3_70_79 3_58_78 3_57_75 3_56_78 3_56_79 3_77_73 3_69_75 3_74_76 3_57_74 3_84_76 3_63_75 3_81_74 3_75_75 3_76_80 3_55_83 3_56_83 3_81_82 3_68_78 3_61_82 3_80_81 3_77_74 3_58_74 3_59_74 3_61_74 3_60_74 3_61_75 3_63_74 3_64_74 3_65_74 3_65_77 3_58_76 3_78_81 3_83_75 3_64_76 3_59_77 3_59_76 3_59_79 3_58_79 3_62_76 3_62_77 3_61_78 3_62_78 3_63_78 3_63_76 3_64_79 3_64_77 3_60_77 3_65_78 3_64_78 3_61_76 3_68_75 3_68_74 3_67_74 3_68_82 3_69_74 3_67_75 3_66_76 3_68_76 3_69_77 3_68_77 3_71_79 3_78_80 3_71_77 3_71_76 3_71_73 3_67_77 3_66_78 3_67_78 3_68_79 3_69_78 3_71_78 3_65_83 3_72_80 3_71_81 3_60_80 3_61_80 3_62_80 3_64_80 3_64_81 3_68_80 3_67_80 3_66_81 3_68_81 3_71_80 3_69_80 3_81_78 3_85_82 3_60_82 3_72_72 3_65_81 3_66_82 3_71_82 3_70_80 3_67_82 3_71_72 3_73_72 3_72_76 3_72_78 3_71_75 3_72_77 3_72_75 3_74_74 3_72_81 3_73_76 3_73_81 3_73_78 3_74_79 3_74_80 3_74_77 3_75_73 3_76_73 3_74_78 3_75_77 3_76_78 3_75_76 3_77_79 3_77_76 3_78_76 3_78_73 3_80_73 3_77_77 3_79_77 3_79_78 3_81_75 3_79_76 3_80_76 3_75_80 3_67_83 3_66_83 3_66_84 3_69_83 3_70_84 3_81_77 3_81_76 3_77_80 3_77_81 3_79_80 3_78_82 3_75_82 3_80_79 3_80_80 3_80_82 3_81_81 3_82_80 3_82_82 3_82_74 3_83_77 3_83_78 3_82_78 3_84_75 3_84_74 3_83_80 3_83_79 3_85_80 3_85_79 3_85_78 3_84_78 3_86_78 3_87_79 3_86_80 3_87_80 3_89_74 3_87_77 3_86_76 3_86_77 3_83_81 3_84_81 3_86_81 3_85_81 3_83_82 3_88_76 3_84_82 3_85_83 3_86_82
+Meşher	İstiklal Cd. No: 211, Beyoğlu	2897575	4103046	21	9
+La Mesa	Kemerburgaz Cd. no:63/A, Kağıthane	2896921	4108566	1	9
+Mesa	Ihlamur Cd. Mesa Plaza Koru Sitesi No:2, Çankaya	3267985	3989315		9
+Gökçe Meşrubat Tic. A.Ş.	Aktur Depo, 12. Sok, Çanakkale	2638317	4007775	33	9
+Meşelik Restaurant	Meşelik Mevki, Çandır Caddesi No:50, Konyaaltı	3058525	3685008	1	9
+Kanatçı Mesut	A. Taner Kışlalı Bulvarı 25, Nilüfer	2891463	4022421	33	9
+Siesta Meşelipark	Işıktepe Osb. Mah, Arıtma Cd. No:2, Nilüfer	2895036	4022653	1	9
+Kasap Mesut	Gündoğdu Mah, Osmangazi	2903046	4033259	1	9
+Meşgul Cafe	Ayşıl Sk. No:40/A, Arnavutköy	2874329	4118278	2	9
+Messe gaggenau	Levent Cd. No:29, Beşiktaş	2901679	4107893	33	9
+Meşrep Meyhane	3317. Sk, Çankaya	3267967	3985804		4
+Mesafe Koleji	Uludağ Caddesi 18, Kestel	2919974	4019290	11	9
+meşhur kavurmacı	Yenişehir, Yenişehir, Feyzullah İzmidi Cd, Şht. Ender Güven Sk., İzmit	2996951	4077609	1	9
+Mesa Country	Cumhuriyet Mah. Beykoz Cad. No:52 PK: 34829 Cumhuriyet Köyü	2926411	4112712	1	9
+Mesa Hotel	Ahmet Arif Blv. No:141, Batman	4113801	3788575	4	9
+Mesmudita Butik Otel	Musalla Mah. Paracık Tepesi No:1 Çeşme/İzmir	2630186	3830582	4	9
+Meşhur Antep Kebapçısı	Barbaros Cd. No:20/A, Alanya	3208788	3649645	1	9
+Meşhur Hisarönü Şambalıcısı	1721. Sk. No:22/B, Karşıyaka	2711741	3845523	33	4
+Mest Et Kasap	Meserret Cd. No:2 D:A, Güzelbahçe	2688799	3835781	33	9
+Didim Meslek Yüksekokulu	Didim	2737999	3740928	10	4
+Yeni Mese Iskembe	Cumhuriyet Mahallesi,34520 Beylikdüzü/İstanbul	2864347	4101247	1	9
+Mesale Cafe and Restaurant	Başak Sokak 4, Beylikdüzü	2864503	4100739	2	9
+Meşhur Bafra Pide	Fabrikalar Caddesi 2, Bakırköy	2888093	4099163	33	9
+Meşhur Safranbolu Lokumcusu	Fil Ykş. Sk. no:42, Maltepe	2915753	4092286	33	9
+Asmalı Mescit Dürümcü	Nergiz Sok. 2 A, Beyoğlu	2897371	4102869	1	9
+Meşhur Filibe Köftecisi	Hocapaşa Camii Sok. No:3, Fatih	2897528	4101407	1	9
+Konyali Meshur Pilavci	İğdelibahçe Sk. No 1/a, Kağıthane	2897416	4106864	1	9
+Meşepalamudu Çocuk Evi	Mecidiye Mah. Palanga Cad, Mütevelli İbrahim Sokağı No:8, Beşiktaş	2902035	4105003	10	9
+Mesut Ayvaz Tattoo	Bayrak Sk. No:13 A, Tepebaşı	3051538	3977906		9
+Kapı Ankara Mesnevi	Mesnevi Sokağı No:35/A, Çankaya	3285244	3989516		9
+Meşhur Aspava Selanik	Kızılay, Karanfil Sk. 17/B, Çankaya	3285531	3991885	1	9
+Meşhur Gülçimen Aspava	Esat Caddesi 110B, Çankaya	3286652	3990660	1	9
+Halkbank Meşrutiyet Şubesi	Meşrutiyet Cd. 34/A, Çankaya	3285952	3991857	12	9
+Meşhur Dürümcü aspava	İnkılap Sk. No:17, Çankaya	3285659	3992160	1	9
+Geyve Meslek Yüksekokulu	Yüksek Okul Sokak 12, Geyve	3028933	4051166		9
+Düzce Meslek Yüksekokulu	Uzun Mustafa Cd No:13, Düzce	3114866	4084476	10	9
+Şarlayık Mesire Yeri	Doluca Köyü, Gumushacıkoy	3532153	4082350	1	9
+La Mess Cafe Restoran	Devlet Karayolu Caddesi 49A, Yomra	3983853	4096567	1	9
+Meşhur Pide Ordu	Düz Mahalle, Yıldız Sk. N0-21/B, Altınordu	3787868	4098557	1	9
+Meshur Donerci Aydin Usta	ADO Park Antalya Stadyumu, İsmail Baha Sürelsan Cd. 2/12 Altı, Muratpaşa	3066740	3688801	1	9
+Meşhur Mersin Deli Tantuni	104. Sk, Kemer	3056035	3659957	3	4
+Meshur Sariyer Borek Simitevi	40/a, Yener Ulusoy Blv, Muratpaşa	3070042	3689233	33	9
+Realty World MES Gayrimenkul	MES GAYRİMENKUL, İsmet Gökşen Cd. no:100, Muratpaşa	3074186	3685831		9
+Meşhur midyeci Ahmet bostanlı	Şehitler Blv no:10B, Karşıyaka	2709886	3845757	1	9
+Yenifoça Meşhur Dondurmacım Maraş	Ali Stair Cd. No:81, Foça	2683514	3874252	33	9
+Meşhur Tavacı Recep Usta	Güzeltepe 747 cadde, Dikmen Vadisi 3. Etap No: 2, Çankaya	3284613	3988482	1	9
+Baycan Beyin Meşhur Kahvesi	Uzunçarşı Cd. Fidan Han NO 40, Osmangazi	2906408	4018493	2	9
+Kırcılar Ticaret Meslek Lisesi	Kestane Sk. No:50, Osmangazi	2907500	4021230	10	9
+Meşhur Tantunici Mesut Usta	Sezer İş Merkezi, Gülbahar Cd. No:55, Bağcılar	2881303	4104289	1	9
+Meshur Cardak Aile Koftecisi	Mahallesi, Başkomutan Cd No:50, Silivri	2824631	4107373	1	9
+Meşhur Dondurmacı Ali Usta	Moda Cd, Kadıköy	2902292	4098166	33	9
+İsa Mesih'in Dirisu Kilisesi	Bilgiç Sk. No:11/B, Şişli	2898317	4105408	9	9
+Mesut GÜRdal HaİR DesİGn	Poyracık Sok. 25/ A, Şişli	2899585	4105203	33	9
+Şişli Mesleki Eğitim Merkezi	Cemal Sururi Sokak 42, Şişli	2900245	4107247	10	9
+Arslan Deri ve Termal Mest	10702. Sk. No: 16, Karatay	3253482	3792976	33	4
+Meşhur Çiçek Balaban Kebap	Kıbrıs Şehitleri Cd. Sipahi iş merkezi, Odunpazarı	3051972	3977153	1	9
+Meserret Inel Ilkogretim Okulu	Çatal Sk. No:4, Odunpazarı	3049733	3976813	10	9
+Meşhur Kebapçı Cahit Usta	5/B, &, 1376. Sokak, Ceyhun Atuf Kansu Cd, Çankaya	3281607	3990046	1	9
+Nazar Meslek Edindirme Kursları	Tapınç Ünlü İşMerkezi, İstasyon Cd. No:5 Kat:4, Kocasinan	3548621	3872371	10	9
+Mesut Çelik Veteriner Muayenehanesi	İstiklal Cd. No:51/B, Yalova	2927915	4065789	33	9
+Gökçe Mesleki Eğitim Kursları	Alemdağ Caddesi 212, Ümraniye	2910168	4102468	10	9
+Meshi Pasta Cafe Restaurant	Atatürk Cd. No:24/1, Maltepe	2914314	4094078	1	9
+Meşhur Denizli Kuzu Tandir	Çavuşbaşı Cumhuriyet Cd. No:78, Beykoz	2915837	4107334	1	9
+Kaymak Donduran Mesire Yeri	Akbaba Köyü Yolu Üzeri Beykoz	2909053	4108871	3	9
+Sultanbeyli Mesleki Eğitim Merkezi	Esra Sokak 1, Sultanbeyli	2929036	4094017	10	9
+Meşhur Meriç Islama Köftecisi	Sakarya Cd. No: 8/A, Adapazarı	3040492	4077172	1	9
+Mesut'un Yeri Balık Restorant	Gölovası Mahallesi Sahili, 01680 Yumurtalık/Adana	3590726	3685636	1	9
+Macka Ticaret Meslek Lisesi	Maçka Cad	3961794	4080493	10	9
+Kardelen Meşhur Kuru Fasulye	D010 No:60, İyidere	4033933	4099733	1	4
+Melsa Anadolu Saglık Meslek Lisesi	Çatalarık, Fethiye	2916491	3667049	10	9
+Meşhur Ortaklar Çöpşiş Kemer/Beldibi	Molla Musa Cd. no:40/A, Kemer	3055639	3673658	3	9
+Meziyet Köseoğlu Mesleki Eğitim Merkezi	Yaşar Doğu Cd. No:48, Alanya	3203078	3654118	10	9
+Edremit Teknik ve Endustri Meslek Lisesi	Akçay Cd. No:170, Edremit	2700632	3959858	10	9
+MeŞHur Ortaklar ÇÖP ŞİŞ Aydin	Muğla karayolu üzeri, Efeler	2790346	3772412	1	9
+Nazilli Teknik Ve Endüstri Meslek Lisesi	Hürriyet Caddesi 399/2, Nazilli	2832187	3790001	11	9
+Yatağan Anadolu Sağlık Meslek Lisesi	128. Sk. No.57, Yatağan	2815474	3734603	10	4
+Ismet Inonu Endustri Meslek Lisesi	Ferit Celal Güven Cd. No:1, Seyhan	3530777	3698944	10	9
+Öztimurlar Mesleki ve Teknik Anadolu Lisesi	Hasan Öztimur Cd. No:1, Osmangazi	2896508	4025265	10	9
+İşlek Yapı Market Mesut İŞLEK	Atatürk Caddesi 23, Çerkezköy	2800022	4128419	33	9
+Uskudar Anadolu Mesleki ve Teknik Lisesi	Selmani Pak Cd. No:65, Üsküdar	2902079	4102588	10	9
+Tarihi Meşhur Eyüp Sultan Güveççisi	Mahallesi, Fahri Korutürk Cd. No:10, Eyüpsultan	2893230	4104806	1	9
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Etiler Mesleki ve Teknik Anadolu Lisesi	Akat Mh. Nispetiye Cd. No:33, Nispetiye Metro Durağı Yanı, Beşiktaş	2902310	4107742	10	9
+Yapı Kredi - Konya Mesnevi Şubesi	Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi No:128/1 Konya	3249799	3789288	12	9
+Meshur Kral Kokorec Kebap Restaurant	Etiler Sk. No:19, Kütahya	3003461	3939468	1	9
+Aksaray Üniversitesi Güzelyurt Meslek Yüksekokulu	Necdet Sağlam Cd, Güzelyurt	3437055	3827773	11	9
+Pendik Teknik Ve Endüstri Meslek Lisesi	Taş Ocağı Sokak 7, Pendik	2927544	4089939	10	9
+Ümraniye Teknik Ve Endüstri Meslek Lisesi	Alemdağ Caddesi 167, Ümraniye	2910428	4102477	10	9
+75 Years Mesut Yılmaz İlkokulu	Millet Cd. No:6, Pendik	2929669	4092924	10	9
+Samandıra Mesleki ve Teknik Anadolu Lisesi	Müslüm Caddesi 2, Sancaktepe	2923262	4098855	10	9
+Ereğli Teknik Ve Endüstri Meslek Lisesi	Atatürk Bulvarı 48, Ereğli	3141315	4128539	10	9
+Zeyno'nun Yeri Meşhur Burhan Usta	merkez cami karşısı, Kavak	3611762	4114310	1	9
+Meşhur Adana Kebapçısı Ahmet Usta	Yeni Sanayi Mahallesi Yeni Mah. Şehit Yüzbaşı Fırat Caddesi No: , Adıyaman	3824747	3775428	1	9
+Sinop Üniversitesi Gerze Meslek Yüksekokulu	Sinop Üniversitesi Gerze Meslek Yüksekokulu	3518382	4180783	11	9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Muğla Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu	Ulusal Egemenlik Cd. No:23, Marmaris	2827014	3685619	11	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Suzan Divrik Kız Teknik ve Meslek Lisesi	1737. Sk. No:68/A, Karşıyaka	2711276	3845592	10	4
+Dokuz Eylül Üniversitesi Bergama Meslek Yüksekokulu	eski sümerbank dokuma fabrikası, Dokuz Eylül Üniversitesi Bergama	2719030	3910927	11	9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Hüseyin Özdilek Mesleki ve Teknik Anadolu Lisesi	Beşevler Mahallesi Beşevler Cad, Cenk Sk. No:22, Nilüfer	2896828	4020845	10	9
+Tarihi Meşhur Eyüp Sultan Güveç Pidecisi	Mareşal Fevzi Çakmak Cd. No:8 D:A, Bahçelievler	2884569	4099272	1	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Cezeri Tuzla Mesleki ve Teknik Anadolu Lisesi	Şinasi Dural Cd. No:51, Tuzla	2930599	4083422	10	9
+Yıldız Köşk Meşhur Erzurum Cağ Kebap	Anadolu Cd. No:15, Çayırova	2939022	4086343	1	9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+Meşhur Çarşamba Köftecisi Şevki Dayinin Yeri	Sungurlu Mah. Yeni Samsun Yolu Dörtyol Mevki, Çarşamba	3672255	4120390	1	9
+Besikduzu Farabi Mesleki ve Teknik Anadolu Lisesi	Şehit Uzman Çavuş Harun Cihan Caddesi 2, Beşikdüzü	3923441	4105132	10	9
+Meşhur Uykuluk ve Kokoreç İzzet Baba Ev Yemekleri	Anadolu Cd. No:324 D:a, Karşıyaka	2710840	3847200	1	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Emir Murat Ozdilek Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv. No:6, Afyonkarahisar	3055339	3875809	10	9
+Necmiye Mehmet Yazıcı Mesleki ve Teknik Anadolu Lisesi	Mahallesi, 5719. Sk. 18-1, Aksaray	3399084	3835973	10	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Giresun Üniversitesi Tirebolu Mehmet Bayrak Meslek Yüksekokulu	Mehmet Bayrak Meslek Yüksekokulu, Giresun Üniversitesi, Mevki, Tirebolu	3884411	4100675	11	9
+Rosvita Timur İmrağ Anadolu-Teknik Ve Endüstri Meslek Lisesi	Nazenin Sokak 8/1, Büyükçekmece	2854077	4101464	10	9
+Kocaeli Üniversitesi Hereke Asım Kocabıyık Meslek Yüksek Okulu	Hereke Asım Kocabıyık MYO, Cumhuriyet cad No:47, Körfez	2961993	4078443	10	9
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Mesire	Ümraniye belediyesi, Saray mah Dr Adnanbüyükdeniz cad, millet bahçesi	2912005	4103608	1	9
+Mesavip	71079. Sokak No:23, Onikişubat	3682870	3759803	10	9
+Mespauto	2.Organize Sanayi Bölgesi, 83216 Nolu Cad. No:20 / Başpınar, Şehitkamil	3731274	3716915	6	9
+Meşrutiyet Aspava	Cumhuriyet Cd. 4B/A, Keçiören	3286979	3997819	1	9
+Mesut Hotel	Mesut Caddesi 2, Alanya	3203595	3653461	4	9
+Kuaför Mesut	Şht. Kemal Cd. No:152, Güzelbahçe	2688575	3835902	33	9
+Meşhur Tostçu	Şht. Kamil Balkan Cd. No:66, Bayrampaşa	2889408	4106356	3	9
+Mesa Mesken	3296. Cadde 10, Çankaya	3265412	3985556		9
+Mesa Mesken	Çağlayanlar Sokak 16, Maltepe	2915471	4094299		9
+Meshur Borekci	İsmet Paşa Caddesi 138B, Altınordu	3789231	4097894	33	9
+Meşhur Köfteci	Evreşe Yolu, Gelibolu	2688272	4066602	1	9
+Mesa Bodrum	Gölköy Mahllesi, Gökburun Mevkii, Bodrum	2743850	3710862	4	9
+Kibar Meşrubat	Egemenlik Blv. No:2, Efeler	2784613	3784980	33	9
+MeŞHur ÇOrbaci	Savaştepe Cd. No:27/A, Altıeylül	2789464	3962103		9
+Meşhur Çorbacı	Adnan Kahveci Cd. No.9, Çayırova	2937679	4082859	1	9
+Çorbacı Mesut	YURTİÇİ KARGO YANI, Beşevler küçük sanayi oto yedek parçacılar sit, Nilüfer	2893762	4020792	1	9
+L'Alibi Meşelipark	Meşeli Park Tesisleri, Işıktepe Mah. Ormanlar Caddesi, Organize, Nilüfer	2895177	4022574		9
+MESA Mobilya	81196. Sk. 5A, Çukurova	3528657	3705080	33	4
+Mesut Balıkçılık	Hürriyet Caddesi 73, Osmangazi	2900110	4022388	1	9
+Meshur Kebapci	Çarşı Meydanı No:19, Tavas	2901493	3761236	1	9
+Meşhale Kafe	Halkalı Caddesi 38, Küçükçekmece	2879828	4100394		9
+Mesken Ocakbaşı	Asmalıevler Mah. 6617. Sokak No.:3, Pamukkale	2910961	3774549	1	9
+Meshur Kanatci	Mahmutbey Cd. No:371, Bağcılar	2883928	4102188	1	9
+Restoran Meşe	Fahri Korutürk Cd. No:12, Çorlu	2778910	4115229	1	9
+Mest Hotel	Çiçek Pazarı Sk. No:22, Fatih	2897158	4101567	4	9
+Mesken Cafe	Üç Pınarlar Caddesi 9, Üsküdar	2906074	4101375	2	9
+Çilehane Mescidi	Duhancı Hacı Mehmet Sok. No:39, Üsküdar	2906880	4101514	8	9
+Hair mess	Eşref Efendi Sk. No:46, Şişli	2898588	4105056	33	9
+Mestel Telekom	ANTALYA DÖŞEMEALTI YENİKÖY MAH	3060098	3702573		9
+Mesut Elektronik	Kazakistan Cd. 37/A, Çankaya	3282324	3992935	33	9
+Masha Meshe	3158. Cd. 67 C, Çankaya	3265153	3985400	2	4
+Mest Kebap	Kurtuluş Mah 64004 Sk, Ramazanoğlu Cd. Gülsüm Apt C Blok No : 17/B, Seyhan	3531898	3699751	1	9
+Mesken Restaurant	82002 Sokak D/1, Çukurova	3527703	3706671	1	9
+Meşk-ü muhabbet	Kazakistan Caddesi (4. Cadde) No:157/A Çankaya Emek (Yukarı	3282435	3991829	1	9
+Meşe Inşaat A.Ş.	Bağlaraltı Mah Meşe Apartmanı 2. Caddesi, Yıldırım	2913187	4018018		9
+Mesa Koz	Atatürk Cd. No: 69, Kadıköy	2909179	4098149		9
+Mesa Orman	Çubuklu Çiftlik Yolu Caddesi 4, Beykoz	2911089	4110500		9
+Mesa AlumİNyum	İMES 15, Ümraniye	2915685	4099970		9
+Meshur Kavurmacı	Ankara-İstanbul Yol 2008 Sok, Kahramankazan	3261313	4007855	3	9
+Meşeli Mangal	Alemdağ Şile Yolu No:2011, Çekmeköy	2934390	4108944	1	9
+Mesiirge Cafe	Eski Hamam Sk. No:15, İzmit	2992299	4076324	2	9
+Baglar Mesrubat	Sadri Artunç Cd. No:3, Safranbolu	3267699	4123814	33	9
+Meshk Patisserie	Adnan Menderes Blv. No:319-A, Atakum	3626519	4134036	2	9
+Meshur Sariyer Borekcisi	Mustafa Kemal Blv. No:5, Fethiye	2912536	3662381	33	9
+Meşhur Sarıyer Börekçisi	İstanbul Cd. No:22, Bakırköy	2887597	4097847	33	9
+meşhur sarıyer börekçisi	İslice Sk. NO 4/B, Uşak	2940535	3867892	33	9
+Meşhur Sarıyer Börekçisi	Cumhuriyet mahallesi Adnan Kahveci Caddesi, Özge Sk. 118/A, Kartal	2922676	4090070	1	9
+Meşhur Sarıyer Börekçisi	Efes Sk. No:54 D:A, Çekmeköy	2919280	4102034	3	9
+Mesleki Egitim Merkezi	Üniversite Cd. No:1, Bodrum	2735724	3705373	10	9
+Mesleki Egitim Merkezi	Izmir Mesleki Eğitim Merkezi - Bornova, Kemalpaşa Caddesi 147	2720868	3842626	10	9
+Mesleki Egitim Merkezi	No:, Mehmet Şahin Cd. No:28, Tokat	3654482	4033430	10	9
+Mesleki Eğitim Merkezi	Sanayi 10. Sk. No:1, Ünye	3726394	4111842	10	9
+Mesleki Egitim Merkezi	774. Sk. No:40, Altınordu	3792542	4096938	10	4
+Meşhur Adıyaman Çiğköftecisi	İnönü Blv, Melikgazi	3548713	3871759	1	9
+Meşhur Fethiye Börekçisi	Dispanser Cd. No:24, Fethiye	2911349	3662284	2	9
+Meşhur Künefeci 07	2. İnönü Sk. No:8, Muratpaşa	3070716	3688703	33	9
+Manavgat Mesire Alanı	Manavgat Boğaz Mevki	3146948	3674894		9
+Meşhur ANTEP KEBAPÇISI	Hükümet Bulvarı 27, Efeler	2784401	3785009	1	9
+MESKİ Genel Müdürlüğü	Silifke Caddesi 55, Akdeniz	3462640	3679585		9
+Meshur Side Balikcisi	Karadeniz balıkçısı, Side Cd. No:40, Manavgat	3139462	3677388	1	9
+Mescidi Aksa Camii	33194. Sk. No:5, Mezitli	3452831	3675583	8	4
+Meshur Seferihisar Sambalicisi	51. Sk. 4/A, Seferihisar	2683827	3819549	33	4
+Meşhur Ortakent Simitçisi	Atatürk Cd. No:58, Bodrum	2730109	3710416	33	9
+Meşealtı Otantik Restoran	5552 Sok No.22/1-2, Bodrum	2725196	3704158	1	9
+Meşhur Bitez Pilavcısı	Saldır Şeyh Cd. No: 1 D:43, Bodrum	2739844	3704179	3	9
+Meşkure Şamlı Ortaokulu	Menderes Mh. 118/3. Sk. Pk:35370, 118/2. Sk. 18a, Buca	2716872	3839047	10	9
+Meşhur Kelleci Pala	7033. Sk. No:10/2, Menderes	2722832	3824656	1	4
+Torbalı Meslek Yüksekokulu	5562. Sokak 9, Torbalı	2736549	3818306	11	9
+Meşhur Nazilli Pide	Salihleraltı Mahallesi Uçar İş Merkezi Şok Market Karşıs, Dikili	2682209	3915770	1	9
+Meşhur Köfteci Ünal	Altı Eylül Cd, Gömeç	2684169	3939001	1	9
+Çan Meslek Yüksekokulu	Çan	2705379	4001091		4
+Ortaköy Mesire Alanı	Manisa Yunusemre	2721465	3874371	20	9
+Meshur Cine Koftecisi	Sanayi Sitesi No:7, Hasan Reşat Öncü Cd, Bodrum	2743261	3703883	1	9
+Mesir Tabiat Parkı	Yunusemre	2738572	3860332	20	4
+Milas Meslek Yüksekokulu	Muğla Sıtkı Koçman Üniversitesi Milas Yerleşkesi	2777927	3728377	11	9
+Yenipazar Meslek Yüksekokulu	Yenipazar	2820477	3782545	11	4
+Mesut Auto Music	Albay İbrahim Karaoğlanoğlu Cd No:60, Nazilli	2832226	3791798	33	9
+Meşhur Köfteci Hulusi	Hisariçi mahallesi Örücüler caddesi bozkurt sokak no:3 Örücüler, Karesi	2788136	3964929	1	9
+Meşhur Adana Sofrası	Atatürk Cd, Nilüfer	2884661	4022600	1	9
+Mestanlılar Lokali Nilüfer	Ata Caddesi 142, Nilüfer	2896122	4022650	1	9
+Mescid-i Aksa Camii	Osmangazi	2897859	4023788	8	4
+Orhaneli Meslek Yuksekokulu	Prf. Dr. Mustafa Yurtkuran Cd. No:24, Orhaneli	2899330	3990366	10	9
+Dönerci Mesut Usta	Dönerci Mesut, Opel otomat yanı, Menderes Blv. No:118, Merkezefendi	2907313	3780516	1	9
+Adana Mestanzade Kebap	Onur Sk. Demir Romance Sitesi Akik 4, Beylikdüzü	2863688	4101450	1	9
+Meşhur Bodrum Döneri	Fetih Cd. No:29 D:B, Bahçelievler	2884578	4099462	1	9
+Mesa - Nurol Yeşilyaka	Sırtköy Bulvarı 16A, Büyükçekmece	2861228	4109147		9
+Mescid-i Aksa Cami	36. Cd. Mescid - i Aksa Cami No:35, Karabük	3265369	4123482	8	9
+Meshk Airport Hotel	Sevban Mehmet Cd. No:44, Arnavutköy	2873064	4120738	4	9
+Çiçekçiler Mesire Alanı	Göktürk Merkez, Habibler Pirinççi Köyü Yolu, Eyüpsultan	2886629	4117731		9
+Burmalı Mescit Mosque	Islah Sk. Burmalı Mescid Cami No:19, Fatih	2895633	4101450	8	9
+Meşhur Fetih İşkembe	Leblebiciler Sk. No:6, Fatih	2894647	4103344	1	9
+Barista Mest Coffee	Turgut Özal Millet Cd. No:97, Fatih	2893535	4101403	2	9
+Meşale Restaurant ve Cafe	Arasta Çarşısı, Kabasakal Cd. No:45, Fatih	2897857	4100541	1	9
+Meserret Palace Istanbul	Ebussuud Cd. No:51, Fatih	2897500	4101365	4	9
+Serçe Hatun Mescidi	Üsküdar	2901947	4102522	8	4
+Meşhur Dondurmacı Erhan	Şair Arşi Cd. No:15, Kadıköy	2907185	4098363	33	9
+Meshur Besiktas Koftecisi	Şair Leyla Sk. No:1/A 1/B, Beşiktaş	2900452	4104330	1	9
+Acıpayam Meslek Yüksekokulu	İnönü Bulvarı 24, Acıpayam	2935894	3741715	11	9
+Meşhur şıkıdım kokoreç	İstinye Caddesi 36A, Sarıyer	2905831	4111485	1	9
+Meşhur Denizli Kebapçısı	Halk Cd. No:22, Pamukkale	2908985	3778328	1	9
+Beyşehir Meşhur Köfteci	40609 Sok No:9/A, Beyşehir	3172677	3767816	1	9
+Emet Meslek Yüksekokulu	Dumlupınar Üniversitesi, Emet	2926804	3933716		9
+Meşhur Dibek Kahve	No:, Avcılar Sk. No:27, Kütahya	2997605	3942385	2	9
+Meşhur Polatlı Çorbacısı	Hacı Bayram Veli Blv. No:3, Polatlı	3214596	3957692	1	9
+Afyon Meslek Yüksekokulu	Ahmet Nejdet Sezer Yerleşkesi, Afyonkarahisar	3054158	3881305		9
+Meşale Lezzet Dünyası	Osmanlı Cd. osmanlı iş merkezi D:36/H, Selçuklu	3252329	3800950	1	9
+Senirkent Meslek Yüksekokulu	Ertuğrul Dokuzoğlu Blv, Senirkent	3056086	3810678	11	9
+Meşhur Yıldızeller Köftecisi	Mutlukent Mahallesi, 1943. Cd. Mutluköy Sitesi No:4, Çankaya	3270430	3989436	1	9
+Meşhur Çorbacı Kokoreç	Atatürk Blv. No:105, Talas	3555646	3868697	1	9
+Meşhur Ülgerler ASPAVA	Şht. Öğretmen Şenay Aybüke Yalçın Cd. No:19, Çankaya	3276906	3991059	1	9
+Uluslararası Meslek Enstitüsü	MEŞRUTİYET KARANFİL SOK. NOK:4, Çankaya	3285487	3991988	10	9
+Meşhur KAMBER Usta	Belediye Cd. 20-22, Yerköy	3446677	3963848	1	9
+Coffee LAB Meşrutiyet	Meşrutiyet Cd. 19/D, Çankaya	3285726	3991816	2	9
+Domino's Pizza Mesken	Selçuk Bey Cd. No: 3F, Yıldırım	2911180	4017997	1	9
+Meşhur Tostçu Necmi	1. Levent Sk. no/13a, Yıldırım	2909009	4019347	33	9
+Meşhur Hipodrom Tavukçusu	İnönü Cad. No:318/a, Osmangazi	2908057	4020648	1	9
+Meşhur Desti Kebapçısı	Fuar Cd. No:7, Yozgat	3481763	3982481	1	9
+Meshur Oltu Kebapcisi	Atpazarı Sk. No:18, Altındağ	3286456	3993735	1	9
+Espressolab Mesa AVM	Bağdat Cad. Mesa AVM No: 286 Daire: 90, Maltepe	2912742	4093220	2	9
+Sapanca Meslek Yüksekokulu	İstanbuldere Cd. No:85, Sapanca	3024941	4067857	10	9
+Meşhur Balıkçı Mithat	Ankara Nallıhan Yolu	3135051	4018769	1	9
+Meşhur Bolu Gözlemecisi	İzzet Baysal Cd. no 76/a, Bolu	3160558	4073047	1	9
+Meşhur Ortaköy Midyecisi	İstasyon Cd. No:18, İzmit	2992012	4076230	1	9
+Meşhur Köfteci Selami	Ankara Asfaltı, Zonguldak Cd. 1. Km No:104, Gökçebey	3208882	4134414	1	9
+Akçadağ Meslek Yüksekokulu	Milli Egemenlik Caddesi 40, Akçadağ	3797980	3835869	11	9
+Meşhur Kahvaltıcı Kadri	Dabanoğlu Mahallesi.Gazi Caddesi.Hasan Paşa Hanı, Sur	4023717	3791286	1	9
+Meşhur Kahvaltıcı Kadri	Diclekent Blv. 86 B, Kayapınar	4018079	3794691	1	9
+Mesur Mersin Atomcusu	Sanat Sk, Kızıltepe	4058559	3719152	2	9
+Mesopotamia Garden Hotel	Ömerli Cad No: 29, Artuklu	4075666	3732778	4	9
+The Ancient Mesopotamia Hotel	Turgut Özal Blv. No: 170, Batman	4112894	3789047	4	9
+Meşhur Gurme Pilavci	Ulus Caddesi 4A, Altınordu	3791219	4097566	1	9
+Beşikdüzü Meslek Yüksekokulu	Vardallı Mahallesi Aydın Dumanoğlu Bulvarı, Beşikdüzü	3924361	4104818		9
+Fatsa Meslek Yüksekokulu	Ordu Üniversitesi, Fatsa	3748587	4104468	11	9
+Meşhur Maraş Paçacısı	Ali Rıza Gürsoy Cd, Altınordu	3791273	4097675	1	9
+Meshur Corbaci Yesilkent	Erzincan Kapı Sk, Yakutiye	4127113	3990542	1	9
+Lapseki Meslek Yuksek Okulu	Lapseki	2664126	4031498	11	4
+Meşhur Kokoreç'ci Hasan Usta	605. Sokak 11, Konyaaltı	3065456	3687504	1	9
+Meşhur Dönerci Aydın Usta	Termesos Blv. NO:34/AA, Muratpaşa	3073620	3689766	1	9
+Altın Fide Mestaş Tarım San ve Tic Ltd Şti	Burunucu Sokak 19-1, Kumluca	3021868	3635258		9
+Meşhur Antalya Serpme Börekçisi	Gazi Mustafa Kemal Blv. No:66, Konyaaltı	3063038	3686881	33	9
+Meşhur Adıyaman Çiğ Köfte	Güllük Cd. Eser Apt. 101/A, Muratpaşa	3069275	3689418	3	9
+Meşhur Adıyaman Çiğ Köfte	19 Mayıs Cd. 31/a, Tire	2772408	3809410	3	9
+Mut Endüstri Meslek Lisesi	İkizler Cd. No:1, Mut	3343559	3665019	10	9
+Mesut Usta Baklava Salonu	16. Cadde 8D, Yenişehir	3460003	3678618	33	9
+Bodrum Denizcilik Meslek Yüksekokulu	Bodrum	2735477	3703191		4
+Söke Meslek Yüksek Okulu	Hilmi Meydan Caddesi 1, Söke	2739569	3776091	11	9
+Kız Teknik Ve Meslek Lisesi	Alan Sokak 24, Lüleburgaz	2734894	4140057	10	9
+Meşhur Künefeci Sadık Usta	3402. Sokak 12B, Tarsus	3489368	3691501	2	9
+Meşhur Ortaklar Çöp Sis	Çanakkale Asfaltı-Ulukent Cd. Yıldız Blokları 13, Blok No:4, Menemen	2704462	3856022	1	9
+Muzaffer Kebapçgil Koruluğu Mescid-i	Yol, Devlet Hastanesinin Arkasi, Torbalı	2735465	3815446	8	9
+Dikili Mesleki Eğitim Merkezi	27. Sk. No:22, Dikili	2688919	3906777	10	4
+Tepecik Motor Meslek Lisesi	Gaziler Caddesi 187, Konak	2715470	3842299	10	9
+Meshur Tavacı Recep Usta	Atatürk Caddesi 364, Konak	2714275	3844044	1	9
+Meşhur Ciğerci Memet Usta	Üniversite Cd. 103/A, Bornova	2718084	3844215	1	9
+Meshur Kofteci Ali Usta	Atatürk Blv. No:21, Süleymanpaşa	2751555	4097658	1	9
+Meshur Corbaci Nalbantin Yeri	514. Sk. No:1 D:A, İncirliova	2771940	3785421	1	4
+Meşhur Şiş Kebapçı Şükrü	Türkocağı Caddesi 13A, Tire	2773603	3808697	1	9
+Meşhur Kuyu Kebapçı Babaoğlu	Hasır Pazarı Sk. No:16, Tire	2773468	3808716	1	9
+Meshur Halikarnas Balık Pişiricisi	900. Sk. 14/A, Konak	2713299	3842211	1	4
+Meşhur Kuyum Pide Salonu	872. Sk. No:72, Konak	2713478	3841962	1	4
+Meşhur Tarihi Agora Söğüşçüsü	Eşrefpaşa Caddesi Güzelyurt mah Mahallesi No:36A, Eşrefpaşa Cd. 36A, Konak	2713675	3841929	3	9
+Meşhur Edirne Yaprak Ciğer	Kemerçeşme Cd. No:25, Osmangazi	2906195	4020134	1	9
+Diş Hekimi Fuat Meşeli	Köroğlu Caddesi 15B, Nilüfer	2894482	4021960	6	9
+Meşhur Köfteci Abdi Özcan	Kolordu Caddesi 5, Süleymanpaşa	2751328	4097827	1	9
+Meshur Ulubat Kasap Halil	Emek Mahallesi Ulubatlı Hasan Camii, Karacabey	2843127	4020380	1	9
+Meshur Inegol Kofte Salonu	Kamiloba İstanbul Cad. Demirkent Sitesi No:25, D:1, Büyükçekmece	2844689	4103431	1	9
+Meshur Dapkapi Ciger ve Kebap	Firuzköy Blv. No:17/8, Avcılar	2871852	4099108	1	9
+Bahcelievler Ticaret Meslek Lisesi	Necati Üçler Cd. No:22 D:24, Bahçelievler	2885413	4101323	10	9
+Anadolu Ticaret Meslek Lisesi	Gazneliler Caddesi 85, Dulkadiroğlu	3693208	3759280	10	9
+Meşhur Köşem Pide Döner	Atakent Cd. C/3, Beylikdüzü	2862531	4099190	3	9
+Mesih Mehmed Pasha Mosque	Prof. Naci Şensoy Cd. 22 A, Fatih	2893964	4102534	8	9
+Mesih Ali Pasa Cami	Mevkufatçı Sk. No:12, Fatih	2894366	4102197	8	9
+Sehremini Meshur Pideci Asım	Büyük Saray Meydanı Caddesi 76, Fatih	2892890	4101488	1	9
+Meshur Sariyer Borekcisi - Unkapani	Cemalettin Efendi Sk. No:14, Fatih	2896046	4102272	33	9
+Meşhur İstanbul Pide ve lahmacun	Tahtaravancı Sk. No:16, Üsküdar	2902697	4101756	1	9
+Alibeyköy endüstri meslek lisesi	Vardar Bulvarı 42, Eyüpsultan	2894166	4107463	10	9
+Meşhur Bursa İnegöl Köftecisi	Dereboyu Cd. No:49A, Beşiktaş	2902551	4104989	1	9
+Meshur Sutluce Uykuluk Durum	Galata Deresi Cd. No:1/a, Şişli	2900059	4107469	3	9
+Anadolu Endüstri Meslek Lisesi	Atatürk Cd. No:42, Burdur	3027701	3771803	10	9
+Meshur Bebek Badem Ezmesi	Cevdet Paşa Cd. No:53/C, Beşiktaş	2904350	4107760	2	9
+Fatih Endustri Meslek Lisesi	Fatih Işıklar, Selçuklu	3248650	3789811	10	9
+Meşhur Çorbacı Koca Usta	Cumhuriyet Mahallesi ipek sok no :2, Sivrihisar	3153878	3944838	1	9
+Meşhur Konyalı Etli Ekmek	Org. Asım Gündüz Cd. No:10, Kütahya	2998281	3941790	1	9
+Mesut Karakuş Cimnastik Okulu	Öztopraklar Sk. No:13 D:302, Selçuklu	3250975	3796882	24	9
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3269493	3988545	10	9
+Mesa koru Sitesi Ilkokulu	Mesa Koru Sitesi Ihlamur Caddesi	3267966	3989396	10	9
+Aksaray Polis Meslek Yüksekokulu	Aratuğ Bahçeli Ahmet davutoğlu caddesi No:142, Aksaray	3395157	3834455	10	9
+Aksaray Endustri Meslek Lisesi	Bediüzzaman Cd. No:42, Aksaray	3403151	3836645	10	9
+Kebapçı Mesut hakim yenigün	Kocavezır mahallesi karacaoğlan caddesi, 32023. Sk. No:41, Seyhan	3532210	3698455	1	9
+Meşhur Kuruköprü Paça Salonu	Şehitler Bulvarı 131/D, Çukurova	3529702	3705223	1	9
+Meşhur Kozan Ciğer Evi	Vakıfbank Karşısı, Saimbeyli Cd. No:39 D:B, Kozan	3581748	3744915	1	9
+MeŞHur GÜLÇİMen Aspava Emek	Bişkek Cd. 74/B D:06490, Çankaya	3281705	3991652	1	9
+Meşhur Yılmaz Burmalı Kadayıf	Kabil Cd. No:64 D:C, Çankaya	3282862	3988527	33	9
+Coffee Code Roasters Mesnevi	Mesnevi Caddesi 38B, Çankaya	3285288	3989538	2	9
+3Bilgi Mesleki Eğitim Kursu	Gazi Mustafa Kemal Blv. NO:16 KAT: 6, Çankaya	3285041	3992284	10	9
+Bogazliyan Meslek Yuksek Okulu	Çandır Boğazlıyan Yolu No:86, Boğazlıyan Belediyesi	3526126	3920264	10	9
+Garanti Meşrutiyet Caddesi Şubesi	Meşrutiyet Cd. 26/A, Çankaya	3285778	3991811	12	9
+Meşhur Paçacı Keyvan Lokantası	Zafer Sk. 18/2-A, Altındağ	3285602	3994070	1	9
+Unvan Meslek Eğitim Kursları	Atatürk Blv No:61/13 Kat:7, Çankaya	3285521	3992533	10	9
+Meşhur Mithatpaşa İşkembecisi ve Kebapçısı	Mithatpaşa Cd. 21/A, Çankaya	3285722	3992355	1	9
+Meşhur Erzurum Oltu Kebap	Plevne Cd. No:91, Mamak	3289952	3995152	1	9
+Kartal Ticaret Meslek Lisesi	Doğu Cd. No:31, Kartal	2917667	4090512	10	9
+Meshur Donerci Dursun Usta	Can Sokak 30, Altındağ	3286519	3993739	1	9
+Pendik Mesleki Eğitim Merkezi	Nazim Hikmet Cd No:20, Pendik	2923211	4088973	10	9
+Karamürsel Meslek Yüksek Okulu	Kocaeli Üniversitesi, Hereke Atatürk Caddesi 31, Körfez	2955771	4068073		9
+Meşhur Köfteci Gökhan Usta	Taşdelen Cd. No:9, Altındağ	3289548	3995861	3	9
+Meshur Boyabat Kuzu Cevirme	Çakmak Uzun Ayna Caddesi, Gurbet Sk. No:18, Ümraniye	2912788	4101479	1	9
+Meşe Yaprağı Restaurant ve Cafe	İshak Paşa Sokak No:14, Pendik	2933518	4095855	1	9
+Meşhur Dürüm Aspava Çakırlar	ŞEHİT KAYMAKAM MUHAMMED, FATİH SAFİTÜRK BULV NO:78, Yenimahalle	3268934	3998222	1	9
+Meşhur Kazımpaşa Köftecisi Erdoğan	Sakarya Kazımpaşa, Serdivan	3029483	4079141	1	9
+Merzifon Meslek Yüksek Okulu	Kolordu Sk. No:25, Merzifon	3546158	4088104	11	9
+Meşhur Melemenci Kelin Yeri	Çakallı Mahmutlu sapağı, Kavak	3611374	4117903	1	9
+Meşhur Kaburgacı Murat Usta	Muhsin Yazıcıoğlu Caddesi no:24/A, Osmaniye	3623532	3706133	1	9
+Samsun Mes Hotel and Spa	1390. sokak no:3, İlkadım	3629400	4127112	4	9
+Meshur Nohutcu Metin Usta	Adnan İnanıcı Cd. 43/D, Şehitkamil	3733141	3707885	3	9
+Çet Dağı Mesire Alanı	Çaloğlu Sokak 11, Ünye	3719619	4106520		9
+Meşhur Mardin Kebap Evi	Dört Ayaklı Minare Karşısı, Yenikapı Sk. No:21, Sur	4023763	3791079	1	9
+Elazığ Mesleki Eğitim Merkezi	Sanayi Sitesi. 28. sokak karşısı, Elazığ	3924775	3866743	10	9
+Ordu Mesudiye Yeşilyurt Köyü	Yeşilyurt, Mesudiye	3779417	4052815	4	9
+Meşeiçi Aile Oteli & Restoran	Bakimli Koyü Köy Başi Sokak Mese İçi Konaklama ve Aile Tesisleri, Maçka	3957121	4073995	4	9
+Meşeiçi Butik Aile Otel	Köybaşı Sokak, Trabzon	3957121	4073995	4	9
+Ortahisar Mesleki EÄŸitim Merkezi	Anadolu Blv. No: 101-D, Ortahisar	3975021	4098280	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Minareli çavuş mah Organize Sanayi Bölgesi, Sarı Cd. No:27, Nilüfer	2894818	4024276	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Üniversite Cd. No: 30, Pamukkale	2909895	3774430	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Çankırı Cd. No:39, Altındağ	3285463	3994550	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Barış Cd. No: 78/2, İzmit	2986732	4076600	10	9
+Atatürk Mesleki ve Teknik Anadolu Lisesi	Yuva Sk. No: 6, Ortahisar	3970525	4100621	10	9
+Meşhur Adıyaman Çiğköftecisi Ömer Aybak	Orhan Kemal Cd. No:66 D:B, Altındağ	3292841	3996946	3	9
+Uzunköprü Teknik Ve Endüstri Meslek Lisesi	Ömer Seyfettin Cd. No:44, Uzunköprü	2669147	4127306	10	9
+Edirne Mesleki ve Teknik Anadolu Lisesi	Horozlu Bayır Sk. No:31, Edirne	2654951	4167941	10	9
+Meshur Ortaklar Çöp Sis Fethiye	Esenköy Mahallesi Sol Sokak No:555 (Çevre Yolu Tüvtürk Karşısı, Fethiye	2923232	3663162	1	9
+Kumluca Otelcilik Ve Turizm Meslek Lisesi	Palmiye Sokak 133A, Kumluca	3027504	3631825	10	9
+Antalya Mesleki ve Teknik Anadolu Lisesi	36, Konyaaltı Cd, Muratpaşa	3069215	3688559	10	9
+Baraj Teknik Ve Endüstri Meslek Lisesi	Baraj Mah, Kepez	3074854	3693396	10	9
+Gazi Mesleki ve Teknik Anadolu Lisesi	Müze Sk. No:2, Odunpazarı	3051384	3976552	10	9
+Gazi Mesleki ve Teknik Anadolu Lisesi	Milas Sk. no:88, Yenimahalle	3281834	3993830	10	9
+Mersin Mesleki Egitim Merkezi Mudurlugu	5788. Sk. No:2, Akdeniz	3463243	3681593	10	4
+Kuyuluk Özel Eğitim Meslek Okulu	Şahmurlu Caddesi 22, Mezitli	3450911	3675767	10	9
+Ada Mesleki ve Teknik Anadolu Lisesi	İsmet İnönü Blv No:69, Kuşadası	2726115	3785820	10	9
+Buyuksehir Belediyesi Meslek Edindirme Kurslari	Şehitler Cd. No: 138-140/1, Konak	2716406	3843564	10	9
+Meshur Bahcelievler Gevrek ve Boyoz Firini	506. Sk. 10-2, Karabağlar	2712005	3840281	33	4
+İçdaş Biga Endüstri Meslek Lisesi	Biga	2722947	4024007	10	4
+Meşhur Selimiye Edirne Tava Ciğeri	80. Sokak, Bornova	2722032	3846549	1	9
+Mopak Teknik ve Endustri Meslek Lisesi	Kemalpaşa	2735552	3846084	10	4
+Söke Mesleki ve Teknik Anadolu Lisesi	Aydın Cd. No:151, Söke	2741484	3776300	10	9
+Ziraat Bankası Mesir/Manisa Şubesi	Yarhasanlar Mahallesi 8 Eylül Caddesi No: 28 45010 Şehzadeler Manisa	2742711	3861422	12	9
+Nazilli Özel Eğitim Meslek Okulu	793. Sk. No:2 D:20, Nazilli	2834622	3791894	10	4
+Selendi Mesleki ve Teknik Anadolu Lisesi	Yaşar Öz Caddesi 131, Selendi	2885487	3873998	10	9
+Mudanya Mesleki ve Teknik Anadolu Lisesi	Mudanya	2885952	4038033	10	4
+İbrahim Bodur Mesleki Eğitim Merkezi	Tarihçi Cemal Kutay Cd. No:1, Karesi	2792850	3968061	10	9
+Uludag Universitesi Mustafakemalpasa Meslek Yuksekokulu	Cumhuriyet Caddesi No : 4 / 1, Mustafakemalpaşa	2839714	4004185	10	9
+Necatibey Kız Teknik Ve Meslek Lisesi	Rakım Sokak 8, Osmangazi	2906648	4018001	10	9
+Ergin Ağaç Ticaret Meslek Lisesi	İnönü Cad. No:11, Osmangazi	2907456	4019588	10	9
+Tekirdağ Mesleki ve Teknik Anadolu Lisesi	Hükümet Cd. No:239, Süleymanpaşa	2749973	4097547	10	9
+Karacabey Teknik ve Endüstri Meslek Lisesi	Bandırma Cd, Karacabey	2835731	4021441	10	9
+Avcılar Mesleki ve Teknik Anadolu Lisesi	E5 Karayolu üzeri Avcılar Yanyol Girişi Metrobüs Avcılar Durağı	2872385	4098410	10	9
+Meshur Sarıyer Borekcisi Buyukcekmece Mimaroba	"Mimarsinan Mahallesi, Mustafa Kemal Bulvarı çarmıklı iş merkezi", Büyükçekmece	2853794	4100767	1	9
+Balkaya Köyü Mesire ve Kamp Alanı	Aksicim yolu üzeri, Vize	2798233	4161206		9
+Mesan Metal Alüminyum Sanayi ve Ticaret A.Ş.	Metin Oktay Cd. NO:8/1, Arnavutköy	2863511	4115089		9
+Kartaltepe Mesleki ve Teknik Anadolu Lisesi	34144, Alpullu Sk. No:1, Bakırköy	2887537	4098467	10	9
+Ehli Mesut Usta Et Mangal	Sofular Cd. No:5A, Fatih	2894828	4101291	1	9
+Selcuk Mesleki ve Teknik Anadolu Lisesi	Turgut Özal Millet Cd. No:87 D:B, Fatih	2893658	4101255	10	9
+Beyoğlu Mesleki ve Teknik Anadolu Lisesi	Refik Saydam Cd. No:34, Beyoğlu	2896901	4102709	10	9
+Haydarpaşa Mesleki ve Teknik Anadolu Lisesi	Tıbbiye Caddesi 29/1, Üsküdar	2902271	4100294	10	9
+Sultangazi Mesleki ve Teknik Anadolu Lisesi	2038. Sk. No:1, Sultangazi	2887966	4109227	10	4
+Küçükköy Kız Teknik ve Meslek Lisesi	1181. Sokak 7, Gaziosmanpaşa	2889817	4107697	10	9
+Kağıthane Mesleki ve Teknik Anadolu Lisesi	Lise Sk. No:8, Kağıthane	2896557	4108282	10	9
+Şişli Meslek Yüksekokulu Maslak Binası	55 sk No:8, Sarıyer	2901943	4111402	11	4
+Acıpayam Mesleki ve Teknik Anadolu Lisesi	Okul Cd. No:2, Acıpayam	2933659	3742975	10	9
+Meshur Tekirdag Koftecisi Irfan Usta	Mitat Paşa Cd. No:2, Burdur	3027616	3771679	1	9
+Sariyer Ataturk Mesleki Egitim Merkezi	Turgut Reis Sok No:3, Sarıyer	2903088	4111448	10	9

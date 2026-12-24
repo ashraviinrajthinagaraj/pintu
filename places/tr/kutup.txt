@@ -1,0 +1,912 @@
+Kutup Pet Shop	Alaçati mahallesi 11500 Sokak, Camlik Yoldaş no: 24/b, Ceşme	2636918	3828812	33	7
+Karaburun İlçe Halk Kütüphanesi	Merkez Mh Cumhuriyet Cd No 36, İzmir	2650870	3863517	26	7
+Halk Kutuphanesi	Postane Sk. No:5, Menteşe	2836778	3721731	26	9
+Halk Kutuphanesi	Atatürk Cad./kütüphane Sok. No:5, Menemen	2707342	3860824	26	9
+Halk Kutuphanesi	Ahmet Yesevi Cd. No: 26, Karaman	3322652	3717189	26	9
+Halk Kutuphanesi	Çarşamba Cd. No:20 Kat:3, Terme	3697052	4121002	26	9
+Halk Kütüphanesi	Kultur Merkezi, Bülent Ecevit Blv, Çorlu	2780204	4114759	26	9
+Halk Kutuphanesi	Ali Rıza Aslan Sok. No:17, Kars	4309520	4060115	26	9
+Halk Kutuphanesi	Atatürk Cad. No:28, Keçiborlu	3030357	3794587	26	9
+Halk Kutuphanesi	Tevfik Bey Cd. No:62, Bilecik	2998103	4014137	26	9
+Halk Kutuphanesi	Atapark İçi No:29, Ortahisar	3971564	4100389	26	9
+Halk Kutuphanesi	505. Sk. No:4, Fethiye	2911735	3662295	26	3
+Halk Kutuphanesi	Hacıhalil Mahallesi Adliye Caddesi, 1209/1. Sk. 16 A, Gebze	2943327	4079619	26	9
+Halk Kutuphanesi	Prof. Metin Sözen Cd. No:10, Safranbolu	3267466	4125335	26	9
+Halk Kutuphanesi	Mithat Paşa Caddesi 6, İskenderun	3616813	3659148	26	9
+Halk Kutuphanesi	Sakarya Cd. No:20, Ceyhan	3581542	3702627	26	8
+Halk Kutuphanesi	Ahmet Lütfi Dağlar Cad. Düziçi Kültür Merkezi	3645621	3725718	26	8
+Halk Kutuphanesi	Atatürk Cd. 68/A, Salihli	2814096	3848294	26	8
+Halk Kutuphanesi	İstiklal Cd. No:65, Keşan	2662297	4085800	26	8
+Halk Kutuphanesi	784. Sk. No:3, Bornova	2721121	3847828	26	3
+Halk Kutuphanesi	150. Sk. No: 5 / A, Kemalpaşa	2741557	3843059	26	3
+Halk Kutuphanesi	D:2 No:1, Avni Arbaş Sk, Foça	2675388	3866669	26	8
+Halk Kutuphanesi	Metin Oktay Sokak 19A, Narlıdere	2700792	3839039	26	8
+Halk Kutuphanesi	Meydan Cad No:2/13, Devrekani	3383978	4160200	26	8
+Halk Kutuphanesi	Menekşe Cd. No:13 D:1, Ermenek	3289375	3663949	26	8
+Halk Kutuphanesi	No:4, Feyzioğlu Mah, Kırbıyık Sk, Yeşilhisar	3509062	3835399	26	8
+Halk Kutuphanesi	Atatürk Blv. No:66/1-2, Ereğli	3141505	4128299	26	8
+Halk Kütüphanesi	Atatürk Cad, Cumhuriyet Meydanı Eski Belediye Binası Kat: 2, Dalaman	2880109	3676685	26	8
+Halk Kutuphanesi	Atatürk Cd. No:28 D:1, Bayındır	2764726	3822123	26	8
+Halk Kutuphanesi	Demokrasi Meydanı No:5, Aliağa	2697344	3880071	26	8
+Halk Kutuphanesi	Atatürk Cd. No:99, Varto	4144979	3917699	26	7
+İZMİR YUKSEK TEKNOLOJİ ENSTİTÜSÜ KÜTÜPHANESİ	Gülbahçe köyü.Urla, İZMİR	2662442	3833593		7
+Urla Tasarım Kütüphanesi	Kapan Camii Sokak 24, Urla	2676956	3832179	26	9
+Urla İlçe Halk Kütüphanesi	Zafer Caddesi, Sanat Sok. No:55, Urla	2676560	3832219	26	9
+Merkez Kütüphane	Çanakkale	2641576	4011205	26	3
+Merkez Kütüphane	Çiğli	2703166	3851373	26	3
+Merkez Kütüphane	Karaman	3325527	3717566	26	3
+Merkez Kütüphane	Ege Üniversitesi, Bornova	2722771	3845589		7
+Merkez Kütüphane	Aydın Adnan Menderes Üniversitesi Merkez Yerleşkesi	2785514	3785337		7
+Merkez Kütüphane	Eskişehir Osmangazi Üniversitesi	3048450	3975093		7
+Merkez Kütüphane	Ankara Üniversitesi Tandoğan Yerleşkesi	3282981	3993540		7
+Merkez Kütüphane	Nişantepe Mah. Şile Yolu, İstanbul	2925914	4103147		7
+ÇOMÜ Kütüphanesi	Terzioğlu Yerleşkesi Merkez Kütüphane Binası, Çanakkale	2642103	4011424	26	9
+ÇOMÜ Kütüphanesi	Terzioğlu Yerleşkesi Merkez Kütüphane Binası, Çanakkale	2641599	4011206	26	8
+Mehmet Akif Ersoy İl Halk Kütüphanesi	Troya Caddesi 123, Çanakkale	2641327	4013641	26	8
+Mehmet Akif Ersoy İl Halk Kütüphanesi	Troya Caddesi 123, Çanakkale	2641711	4014303	26	8
+Çomü İlahiyat Fakultesi Kütüphanesi	Çanakkale	2641923	4012558	26	3
+Uyanık Kütüphane	İnönü Cd. No:31, Çanakkale	2641087	4015366	2	9
+Uyanık Kütüphane	155. Sk. No:11/1, Elazığ	3918249	3867067	26	3
+Uyanık Kütüphane	Karanfil Sokak no:58, Ankara	3285571	3991444		7
+Eğitim Fakültesi Kütüphanesi	Çomü Anafartalar Kampüsü, Çanakkale	2641344	4015524	26	8
+M. A. Ersoy İl Halk Kütüphanesi	Anafartalar Sok, Çanakkale	2640790	4015266	26	7
+Bayramiç İlçe Halk Kütüphanesi	Musannıf Sk. No:22, Bayramiç	2661379	3980865	26	8
+Manfred Osman Korfmann Kütüphanesi	Tıflı Sk. No: 12, Çanakkale	2640280	4014598	26	8
+Canakkale Mehmet Akif Ersoy Il Halk Kutuphanesi	100. Yıl Cd. NO:49, Çanakkale	2640948	4013325	26	9
+Ayvalık İlçe Halk Kütüphanesi	Şehit Üst. Konuralp Özcan Caddesi 2, Ayvalık	2670034	3932818		8
+Ayvacık İlçe Halk Kütüphanesi	Tok Cd, Ayvacık	2640295	3960193	26	7
+Ayvacık İlçe Halk Kütüphanesi	Eyüpsultan Mah, Ayvacık	3662945	4100084	26	7
+Enez Ilce Halk Kutuphanesi	Milli Egemenlik Cd. No:10 D:1, Enez	2608616	4072480	26	7
+Trakya Üniversitesi Merkez Kütüphanesi	Hasan Ali Yücel Blv, Edirne	2661275	4163994	26	9
+Uzunköprü İlçe Halk Kütüphanesi	Gazi Cd. No:1, Uzunköprü	2668394	4126926	26	8
+uzunköprü ilçe halk kütüphanesi	Uzunköprü	2668742	4126682		3
+Trakya Üniversitesi Kütüphanesi	Library, Edirne	2655544	4167707	26	7
+Edirne İl Halk Kütüphanesi	İbrahim Soyan Sokak No:4, Edirne	2658340	4166354	26	9
+Marmaris İlçe Halk Kütüphanesi	Çıldır Mh, Marmaris	2826462	3685104	26	7
+Marmaris Halk Kütüphanesi	Kapalı pazar yeri üstü, Kemeraltı Mh. Org. Mustafa Muğlalı Cd.112 Sok, Marmaris	2826383	3685477	26	9
+Ortaca Belediye Kütüphanesi	Atatürk Blv, Ortaca	2876499	3683939	26	9
+Ortaca Kültür Park Kütüphanesi	Ortaca	2876517	3683965		3
+Akdeniz Üniversitesi Merkez Kütüphanesi	Dumlupınar bulvarı, Konyaaltı	3065899	3689603	26	9
+Antalya Kütüphanesi	3700. Sk. No:4, Kepez	3064958	3690245	26	3
+Dr. Burhanettin Onat Cocuk Kutuphanesi	Fabrikalar Mahallesi, Namık Kemal Bulvarı, Dokumapark No:41/15, Kepez	3067372	3691150	26	9
+Cemil Meriç Kütüphanesi	dokumapark içi, Namık Kemal Bl, Kepez	3067347	3691190	26	9
+Dokumapark Tren Kütüphane	Fabrikalar Mahallesi, Namık Kemal Bulvarı, Dokumapark İçi, Kepez	3067518	3690934	26	9
+Kütüphane Kafe	Sinanoğlu Cd. No:83, Muratpaşa	3074592	3685906	2	9
+Kütüphane kafe	Fethiye	2909947	3662143	2	3
+Kütüphane Kafe	40 3470. Sk, Melikgazi	3550638	3870446	2	3
+Fethiye ilçe Kütüphanesi	Fethiye	2911739	3662289	26	3
+Antalya Büyükşehir Belediyesi Doğan Hızlan Kütüphanesi	sakıp Sabancı bulvarı, Antalya	3066298	3688438		7
+Doğan Hızlan Kütüphanesi	Sakıp Sabancı Blv. No:24, Muratpaşa	3066749	3688389	26	8
+Pi Matematik Kütüphane & Kurs	177. Sk. No:6 D:1, Fethiye	2912904	3662098	10	3
+Seydikemer İlçe Halk Kütüphanesi	Seydikemer	2936397	3664657	26	3
+Konyaalti Belediyesi Halk Kutuphanesi	Atatürk Blv. No:172, Konyaaltı	3062671	3686081	26	8
+Hilmiye Serin İlçe Halk Kütüphanesi	Karayel Cad, 132. Sk. No:3, Kemer	3056478	3659649	26	8
+Kemer HİLmİYe SerİN İLÇE Halk KÜTÜPhanesİ	merkez mah, Kemer	3056446	3660326		8
+Tekelioğlu İl Halk Kütüphanesi	Üçgen Mah. 96 Sk. No:54, Antalya	3069291	3689764	26	7
+Antalya Tekelioğlu İl Halk Kütüphanesi	96. Sk. No:54, Muratpaşa	3069297	3689781	26	4
+1E1 Kütüphane & Kitap & Cafe	Hasan Subaşı Cd. Balcı İş Merkez, Muratpaşa	3070325	3688887	10	8
+Çalışan Kütüphane	Sinan Mahallesi Muratpaşa Antalya Plaza2000 Yanı	3071073	3688619	26	7
+5K Yeni Nesil Kütüphane	Burhanettin Onat Cd. Ekim Sit No:50/A A Blok, Muratpaşa	3071812	3688315	26	7
+Kafama Göre Kütüphane	Mehmet Şengül İşhanı, Muratpaşa	3071058	3688673	26	7
+Antalya Büyükşehir Belediyesi Kitap ve Oyuncak Kütüphanesi	Etiler Mahallesi, İdeal Apartmanı, 829. Sk. No:8 / 43-44-45-46, Muratpaşa	3070883	3689769	26	8
+Taş Kütüphanesi & Stone Library	Gazi Bulvarı 469, Kepez	3075638	3689418	26	8
+Kütüphane Kepez Antalya	Teomanpaşa Mh. Necip Fazıl Kısakürek Caddesi NoN:19/a, Antalya	3071795	3691778	17	7
+Cem Karaca Kütüphanesi	2469. Sk, Kepez	3071095	3692609	26	3
+Gazipasa halk Kütüphanesi	Pazarcı Mah, Gazipaşa	3232074	3628039	26	7
+Akdeniz Üniversitesi Kütüphanesi	Manavgat	3147191	3679000	26	3
+Gündoğmuş İlçe Halk Kütüphanesi	Rasih Kaplan Mah. Belediye Binası K:2, Gündoğmuş Merkez, Gündoğmuş	3199810	3681444	26	7
+Anamur Ilce Halk Kutuphanesi Mudurlugu	Mahhallesi, Anamur İlçe Halk Kütüphanesi Müdürlüğü Akarca, Caddesi	3282746	3607543	26	9
+Alanya İlçe Halk Kütüphanesi	Bostancıpınarı Cd. No:39, Alanya	3199694	3654483	26	9
+Silifke Belediyesi Dr. Ali Su Halk Kutuphanesi	Silifke	3392826	3637955	26	3
+Kutup Eğitim	Güllük Sokak 18, Mut	3344086	3664546		9
+Erdemli İlçe Halk Kütüphanesi	Doğukan Sk. No:3, Erdemli	3431332	3660449	26	9
+Emine Hacıkura Kütüphanesi	Recepli Sk, Alanya	3201243	3654449	26	8
+İnova Kütüphane Cafe	Cevat Kutlu Caddesi 11E, Mezitli	3452512	3674152		8
+Kılıçarslan İlkOkulu Köy Yaşam Merkezi ve Açık Hava Kütüphanesi	Kılıçarslan Cd. No:135, Antalya	3213887	3649930	26	9
+Kütüphane	Nilüfer	2886426	4022307	26	3
+Kütüphane	Toros Üniversitesi, Mersin	3459148	3679521		7
+Kütüphane	Uluoymak Mahallesi, Gediz	2939059	3898046	26	7
+Kütüphane	Çağ Üniversitesi, Mersin	3507709	3697530		7
+Kütüphane	Yalova Üniversitesi Hukuk Fakültesi	2921598	4065174		7
+Kütüphane	Bursa Teknik Üniversitesi Mimar Sinan Yerleşkesi, Yıldırım	2913012	4018708		7
+Kütüphane	Hitit Üniversitesi, Kuzey Kampüs, İBBF, Çorum	3489787	4053093		7
+Kütüphane	Kocaeli Üniversitesi Anıtpark Kampüsü	2994050	4076556		7
+Kütüphane	İsmail Kurtul İlahiyat Fakültesi, Kahramanmaraş	3681288	3758541		7
+Kütüphane	Kahramanmaraş Sütçü İmam Üniversitesi	3681868	3758709		7
+Kütüphane	Gaziantep Üniversitesi, Tıp Fakültesi	3731927	3703961		7
+Kutup Lahmacun Pide Pişirim Firini	MENTEŞ mahallesi, Akdeniz	3457132	3678924	33	8
+Akademoon Kütüphane Cafe	1939. Sk. Karagül Apt 9/1, Yenişehir	3458751	3678719	26	7
+Akdeniz Bilgi Limanı Kütüphanesi	Akdeniz	3461373	3679361	26	3
+Serik Halk Kutuphanesi	1033. Sk. 9/1, Serik	3109957	3691550	26	4
+Nova Kütüphane Cafe	1403. Sk. No: 2B, Yenişehir	3459713	3678170	2	3
+Çıta Kütüphane	Özdiker İnşaat, Hüseyin Okan Merzeci Blv A blok Kat:1, Yenişehir	3457227	3678361	26	8
+Mersin Üniversitesi Kütüphane	Mersin Üniversitesi Çiftlikköy Kampüsü	3452787	3678364	26	7
+Side Turizm Ve Seyahat Kütüphanesi	Side Cd, Manavgat	3138934	3676875	26	7
+Mezitli İlçe Kütüphanesi	Mezitli, Mersin	3451055	3675899	26	7
+Fitnat Gürsoy Kütüphanesi	G.M.K Bulvarı Üzerinde. Mezitli Belediyesi Karşısı	3453199	3675099	26	9
+kütüphane cafe	4609. Sk. No:4, Manavgat	3144382	3678521	2	3
+ADA Kütüphane	1020. Sokak, Manavgat	3145096	3678578	10	8
+Manavgat İlçe Halk Kütüphanesi	4076. Sk. No:25, Manavgat	3145229	3678922	26	3
+Karabağlar İlçe Halk Kütüphanesi	3966. Sokak, Karabağlar	2709987	3835266	26	8
+Müzik Kütüphanesi	Mithatpaşa Cd. no:1087, Konak	2707867	3839847	26	8
+Balçova Halk Kütüphanesi	Amber Sokak 4A, Balçova	2705853	3839481	26	8
+Dokuz Eylül Üniversitesi Kütüphanesi	Balçova	2703503	3839564	26	3
+Dokuz Eylül Üniversitesi Kütüphanesi	İzmir	2717816	3840375		3
+Narlıdere İlçe Halk Kütüphanesi	Can Sk, Narlıdere	2700772	3839031	26	8
+Guzelcamli Bilgievi Kutuphanesi	Nadide Sokak 9, Kuşadası	2722256	3771346	33	8
+Seyakmer Dijital Çocuk Kütüphanesi	Deniz Sk. No:16, Kuşadası	2725733	3785898	26	8
+Hacı Halil Pasa Halk Kutuphane	Kocaçeşme Sk. No:15, Söke	2740327	3775475	26	8
+Kuşadası İlçe Halk Kütüphanesi	Barbaros Hayrettin Paşa Cad./bozkurt Sok. No:5, Kuşadası	2725825	3785945	26	8
+Helena Cafe&Kütüphane	Atatürk, 63. Sk. No: 52/1, Buca	2718126	3838060	2	7
+İZTÜ Kütüphane	Aydoğdu Mahallesi, Buca	2719915	3840467		7
+DEÜ Kütüphane - DEU Library	DEÜ Tınaztepe Kampüsü, Doğuş Caddesi, Kuruçeşme Mah. Buca	2719159	3837566	26	8
+Dokuz Eylül Üniversitesi Merkez Kütüphanesi	Dokuz Eylül Üniversitesi Merkez Kütüphanesi Tınaztepe Kampüsü, 35160, Buca	2720270	3836744	26	9
+Dokuz Eylül Üniversitesi Merkez Kütüphanesi	Dokuz Eylül Üniversitesi Merkez Kütüphanesi Tınaztepe Kampüsü, 35160, Buca	2720659	3836947	26	9
+Prof. Dr. Fuat Sezgin Merkez Kütüphanesi	Dokuz Eylül Üniversitesi Tınaztepe Yerleşkesi, Buca	2720230	3837017		7
+Kütüphane Torbalı İzmir	Ayrancılar Mh. 85. Sokak No:12/17N:12/17, İzmir	2727541	3824261	17	7
+Celsus Kutuphanesi	Efes, Selçuk	2734075	3793913	32	9
+Selcuk Belediyesi Dr Ismail Aka Kutuphanesi Ve Sosyal Etkinlik Merkezi	5017. Sokak, Selçuk	2737173	3794327		8
+Kütüphane Karşıyaka İzmir	Demirköprü Mh. 6178. Sokak No:6, İzmir	2709870	3846951	17	7
+Hoca Mithat İlçe Halk Kütüphanesi	Ulvi Başman Sk. 51 A, Karşıyaka	2711603	3845615	26	9
+Kutup Yıldızı Anaokulu	Karşıyaka	2710106	3847155	10	3
+Malkara İlçe Halk Kütüphanesi	İsmet İnönü Cd, Malkara	2690485	4089530	26	9
+Studiee İnteraktif Kütüphane	1338. Sk. No: 2-8/71, Konak	2713501	3842541	26	3
+Bibliothèque de l'institut français d'İzmir - İzmir FKM Kütüphane	Cumhuriyet Bulvarı 152, Konak	2713732	3843145	26	8
+Kutup Sogutma Isitma	İsmet Demir Sokak 19B, Aliağa	2696837	3879517		7
+Nadir nadi kütüphanesi	kültür mah. hükümet cad. nur plaza k:1, Aliağa	2697082	3880415	26	8
+Nadir nadi kütüphanesi	kültür mah. hükümet cad. nur plaza k:1, Aliağa	2697426	3880279	26	8
+Kütüphane Edremit Balıkesir	Camivasat Mh. İstasyon Caddesi No:16 /1a, Balıkesir	2702758	3958519	17	7
+Dikili İlçe Halk Kütüphanesi	10. Sk. No: 55-59 B, Dikili	2688990	3907077	26	3
+Sarkoy Ilce Halk Kutuphanesi	Nuran Güner Caddesi 45, Şarköy	2712301	4061567		9
+Prof. Dr. İlber Ortaylı Kütüphanesi	Konak	2714384	3842884	26	3
+Kent Kutuphanesi	454, Atatürk Cd, Konak	2714746	3843800	26	9
+Bayrakli Alpaslan Ilce Halk Kutuphanesi	1620/15. Sk. No:2, Bayraklı	2716673	3846984	26	3
+Bergama Halk Kütüphanesi	Bergama	2718193	3912260	33	3
+Şato Kütüphanesi	Halil Rıfat Paşa Cd. No: 37, Konak	2712547	3841365	26	9
+Atatürk İl Halk Kütüphanesi	Mithatpaşa Cd. No: 45, Konak	2712465	3841462	26	8
+Reşat Nuri Gültekin Kütüphanesi	3206. Sokak 12, Karabağlar	2712807	3839635	32	8
+İzmir Milli Kütüphane	Milli Kütüphane Caddesi 39, Konak	2712922	3841629	26	9
+Konak Atatürk İl Halk Kütüphanesi	Konak	2712826	3841947	33	3
+Uyanık Kütüphane İzmir	157. Sk. no:16, Bornova	2721519	3846175	26	3
+Bornova Halk Kutuphanesi	151. Sk. No:8, Bornova	2721757	3846495	26	3
+M.Akif Ersoy Halk Kütüphanesi	784 Sok. No:3 Bornova, İzmir	2721913	3847616	26	7
+İzmir Edebiyat Müze Kütüphanesi	Bornova	2726202	3850742	26	3
+İzmir Edebiyat Müze Kütüphanesi	Bornova	2721994	3846219	26	3
+Hukuk Kütüphanesi	Yaşar Üniversitesi, Bornova	2720135	3845474		7
+Histoloji&Embriyoloji Ad. Kütüphanesi	Bornova	2721154	3845728	6	3
+Ege Üniversitesi Tıp Fakültesi Hastanesi Merkez Kütüphanesi	Üniversite Cd. No: 9/81, Bornova	2721354	3845534	26	8
+Biga Ilce Halk Kutuphanesi	İnönü Cd. Biga Belediyesi Ticaret Merkezi Kat: 3	2724351	4022720	26	9
+Dr. Serdal Uğurlu Kütüphanesi İnecik-Tekirdağ	köy içi yolu,No:32 İnecik Mh.Süleymanpaşa, Tekirdag	2727747	4093662		8
+Cevat Sakir Ilce Halk Kutuphanesi	Cumhuriyet Cd. No:69, Bodrum	2743428	3703341	26	8
+Babun Çocuk Kütüphanesi	Torba, Bodrum	2746082	3707261	26	7
+Çocuk Kütüphanesi	Fevzi Paşa Cd. No:38, Giresun	3839105	4091762	26	8
+Çocuk Kütüphanesi	Eski Valilik Konağı Kat: 1, Beşirli, Milas	2778709	3731055	26	7
+Milas İlçe Halk Kütüphanesi Müd.	Köprüler Sok No:69, Milas	2778419	3731321	26	7
+Lokomotif Kütüphane Cafe	Abdi İpekçi Caddesi 6, Söke	2741007	3775623	2	9
+Sevan Nişanyan Kütüphanesi	Nesin Matematik Koyu, Selçuk	2743248	3794371	26	8
+Sevan Nişanyan Kütüphanesi	Nesin Matematik Koyu, Selçuk	2743057	3795229	26	8
+Germencik İlçe Halk Kütüphanesi	Namık Kemal Cd. No:60, Germencik	2760272	3787170	26	9
+Incirliova Ilce Halk Kutuphanesi	Prof. Dr. Türkan Saylan Cd. No:35, İncirliova	2772371	3785287	26	9
+Aydın İl Halk Kütüphanesi	Efeler	2784329	3784668	26	4
+Aydın Özel Anadolu Kütüphanesi	Hükümet Blv. No:21 Kat:2, Efeler	2784377	3784965	26	9
+Necippaşa Kütüphanesi	İbni Melek Cd. No:20, Tire	2773248	3808632	26	8
+Manisa Yazma Eserler Kütüphanesi	1103. Sk. No:4, Şehzadeler	2743534	3861553	26	3
+Dr. İbrahim Türek Halk Kütüphanesi	Borsa Cd. No:29, Şehzadeler	2743556	3861283	26	8
+Manisa İl Halk Kütüphanesi	Cumhuriyet 1. Cadde 28, Şehzadeler	2743200	3861595	26	9
+Kutup kadınlar kahvesi	45020, Manisa, Türkiye, Şehzadeler	2742323	3861699	1	8
+Saruhanli İlce Halk Kutuphanesi	Saruhanlı	2756991	3873505	26	3
+Bayındır İlçe Halk Kütüphanesi	Baştaş Cd. No:23, Bayındır	2764466	3822273	26	7
+Orta Mahalle Halk Kütüphanesi	Orta Mahalle Caddesi No:49, Aydın	2785161	3784484	10	7
+Turgutlu İlçe Halk Kütüphanesi	Akçakmak Yolu Sk. No:63, Turgutlu	2770462	3849647	26	9
+Turgutlu Belediye Kutuphanesi	Turan mahallesi, Turgutlu	2770603	3849850	26	7
+Recep Tayyip Erdoğan Kütüphanesi	Adnan Menderes Üniversitesi/Merkez Kampüs Yerleşkesi - Recep Tayyip, Aydın	2785413	3785796		7
+Çine Halk Kütüphanesi	Şevketiye Mahallesi 250. Sokak No:13/B.DHLEcommerce KargoYanı, 250., Çine	2806015	3761102	26	9
+Sultanhisar Ilce Halk Kutuphanesi	Nisa Cd, Sultanhisar	2815467	3788826	26	7
+Nazilli İlçe Halk Kütüphanesi	Türkocağı Caddesi 83, Nazilli	2832579	3791842	26	8
+Nazilli İlçe Halk Kütüphanesi	Türkocağı Caddesi 83, Nazilli	2832558	3791666	26	7
+Nazilli İlçe Halk Kütüphanesi	Nazilli	2833110	3790575		3
+Artı Kurs & Kütüphane	Akhisar	2782095	3891697	10	3
+Kutup Plaza Weddings - Akhisar	21. Cadde 47, Akhisar	2783417	3892277		8
+Zeynelzade Halk Kütüphanesi	132. Sk. No:152, Akhisar	2784009	3891752	26	3
+Yatağan Belediyesi Halk Kütüphanesi	Yatağan	2813853	3734197	26	3
+Muğla Sıtkı Koçman Üniversitesi Kütüphanesi	Muğla Ünv, Menteşe	2837227	3716325	26	9
+Ula Ilce Halk Kutuphanesi	Köprübaşı Mahallesi, Cumhuriyet Caddesi, Ula	2841393	3710362	26	7
+Köyceğiz Kütüphanesi	Kütüphane, Köyceğiz	2869229	3697807	26	7
+Yerkesik Halk Kütüphanesi	Kabasakal Cd. No:23, Menteşe	2828392	3713826	26	9
+Kutupak ambalaj oluklu mukavva kutu santicltdsti	710. Sokak 32, Buca	2713859	3836754		7
+CBÜ Alaşehir MYO Kütüphane	Baklacı Mahallesi, Alaşehir	2852776	3837321		7
+Gönen Ömer Seyfettin İlçe Halk Kütüphanesi	Kızılay Cd. 39/D, Gönen	2765529	4010767	26	9
+Alasehir Ilce Halk Kutuphanesi	Kenan Evren Cd. NO:76, Alaşehir	2851532	3834996	26	7
+Köprübaşı İlçe Halk Kütüphanesi Memurluğu	ATATÜRK MAH.NECATİBEY PARKI İÇİ, Köprübaşı	2840678	3874757		8
+Atıf Akın Kütüphanesi	Hisar Sk. No:39, Demirci	2865649	3904451	26	7
+Balıkesir İl Halk Kütüphanesi	Soma Cd. No: 6, Altıeylül	2788047	3964069	26	9
+Balikesir Gazi Osman Pasa Halk Kutuphanesi	Yakup Şevki Paşa Cd. 111-1, Altıeylül	2787950	3961785	26	8
+Buldan Halk Kütüphanesi	Buldan	2883166	3804396	33	3
+Sindirgi Ilce Halk Kutuphanesi	Sındırgı	2817536	3923981	26	3
+Balıkesir Üniversitesi Kültür Merkezi ve Kütüphanesi	Balıkesir Ünv, Bigadiç	2801135	3953859	26	7
+Balıkesir Üniversitesi Mehmet Akif Ersoy Merkez Kütüphanesi	Çağış Kampüsü, Altıeylül	2788607	3964566	26	8
+Balıkesir Üniversitesi Mehmet Akif Ersoy Merkez Kütüphanesi	Çağış Kampüsü, Altıeylül	2794224	3967728	26	8
+Mümin Ceyhan Bursa Araştırma Kütüphanesi	Cemre Sk. No:2, Nilüfer	2884990	4021889	26	8
+Dr. David French Kütüphanesi	Uludağ Üniversitesi Arkeoloji Bölümü, Bursa	2886306	4022274		7
+Uludağ Üniversitesi Prof. Dr. Fuat Sezgin Merkez Kütüphanesi	Görükle Yerleşkesi Üniversite-1 Cad. No:, D:146, Nilüfer	2887279	4022614	26	9
+Mudanya İlçe Halk Kütüphanesi Memur	Su Deposu Cd, Mudanya	2887878	4037789	26	8
+Mustafa Rıza Bey Kütüphanesi	Selahiye Cd, Armutlu	2882681	4052054	26	8
+Nâzım Hikmet Şiir Kütüphanesi	Nazim Hikmet Kültürevi, Bursa	2890087	4021971	26	7
+Bandırma İlçe Halk Kütüphanesi	İstiklal Cd No:3, Bandırma	2797103	4035577	26	9
+Manyas İlçe Halk Kütüphanesi	Cumhuriyet Cd. NO:17 / D, Manyas	2796829	4004603	26	8
+Mustafa Kemal Pasa Halk Kutuphanesi	Hüseyin Özlü Sk. No:5, Mustafakemalpaşa	2840800	4003913	26	7
+Ozel Kutup Isiklari Anaokulu	214. Sk. No: 09, Nilüfer	2892990	4021979	10	4
+Şehbal-Hilmi Şerife Baydur Çocuk Kütüphanesi	Hacı Şerif Ağa Sk. No:11, Menteşe	2836578	3721592	26	8
+Nilufer Cocuk Kutuphanesi	Demirci Cd. No:108, Nilüfer	2893946	4017499	26	8
+Özel Kutup Yıldızı Yetenek Anaokulu ve Kreş	4. Bayındır Sokak 15, Osmangazi	2901074	4019983	10	7
+Bursa Millet Kutuphanesi	Stadyum Cd. 1/2, Osmangazi	2904929	4019197	26	9
+Lala Şahin Paşa Çocuk Kütüphanesi	Ortapazar Cd. No:5, Osmangazi	2905714	4018551	26	9
+İnebey Yazma Eser Kütüphanesi	Tahtakale Mah İnebey Cad, İnebey Sk. No:5, Osmangazi	2906165	4018259	26	9
+Ali Paşa Oyuncak Kütüphanesi	Osmangazi	2906075	4018002	32	3
+Şehbenderler Konağı Kütüphanesi	Akbıyık Cd, Osmangazi	2906340	4018053	26	8
+Setbaşı Şehir Kütüphanesi	Kurtoğlu Mah. Namazgah Cad. No:1, Yıldırım	2907003	4018100	26	7
+Yunus Emre Kütüphanesi	Namazgah, Namazgah Cd. No:1, Yıldırım	2906987	4018090	26	9
+Bursa Arastirma Kutuphanesi	3. Koç Sk. No:10, Osmangazi	2906915	4018321	26	9
+İl Halk Kütüphanesi Müdürlüğü	İpekçilik Cd. No:40, Yıldırım	2906906	4017889	26	9
+Hüsniye Bilşen Halk Kütüphanesi	Hüsniye Bilşen Sk. No : 7, Osmangazi	2907246	4020839	26	8
+Akkılıç Kütüphanesi	Nilüfer	2895903	4021969	26	4
+Nilüfer Oyuncak Kütüphanesi	Tuna Cd. No:27/84, Nilüfer	2899391	4021841	33	8
+Nilüfer Oyuncak Kütüphanesi	Karaman Mh. Tuna Cd. No:27/84 Nilüfer	2898614	4022347	26	7
+Kadıköy Belediyesi Muhtar Özkaya Halk Kütüphanesi	Ömerpaşa Sokak 4B, Kadıköy	2906557	4096892	26	9
+Nilüfer Kütüphane ve Müze	Nilüfer, Osmangazi	2906275	4027042	26	7
+Tekirdağ İl Halk Kütüphanesi	Fatih Sultan Mehmet Bulvarı 5, Süleymanpaşa	2753015	4097898	26	9
+İCSBL Kütüphane	İbrahim Cinkaya Sosyal Bilimler Lisesi, Denizli	2905367	3780480	26	7
+Özgecan Aslan Kütüphanesi	Bahadır Sokak 2, Beylikdüzü	2867342	4097678	26	7
+İpa İstanbul Kütüphanesi	Meteroloji İstasyonu Müdürlüğü, 34153 Bakırköy İstanbul, Türkiye	2878738	4097475	26	7
+Merkezefendi Merkez Kütüphanesi	Adalet Mahallesi 10127 Sokak No:20040, Denizli	2901970	3777979	26	7
+Denizli Merkez Kutuphanesi	Akşemsettin Cd. No:4, Merkezefendi	2901823	3778033	26	8
+Uludağ Kütüphane	Nilüfer	2881542	4021640	26	3
+Tarık Buğra Kütüphanesi	Beylikdüzü	2866232	4097836	26	3
+Faith Universitesi Kutuphanesi	Buyukcekmece, Istanbul	2862228	4105632	26	7
+Sezai Karakoç Öğrenci Kütüphanesi	Reyhan Sk. No:19, Esenyurt	2863966	4103668	26	8
+İBB Sabahattin Eyüboğlu Kütüphanesi	Mustafa Kemal Paşa, Firuzköy Blv. No:89, İstanbul	2871150	4100124	26	7
+Veteriner Fakultesi Kütüphane	İ.Ü. Avcılar Kampüs	2872122	4098983	26	7
+İü Veterinerlik Fak. Kütüphanesi	Tgb-İÜ Avcılar Kampüsü, Cami Sokak 6	2872179	4098884	26	8
+Orhan Veli Kütüphane	Fatih Mah.Kordonboyu Cad, Büyükçekmece	2858775	4101761	26	7
+Kutadgu Bilig Kütüphanesi	Gazi Mustafa Cd No:35, 34500, Büyükçekmece	2859171	4101749	26	8
+Bahcesehir Millet Kutuphanesi	Şht. Polis Gaffar Okkan Cd. No:16, 34488, Başakşehir	2868434	4106252	26	9
+İBB Metin And Kütüphanesi	Bağlar Cd. N:57, Küçükçekmece	2879253	4099770	26	9
+Kutup Ayısı Dag Ve Doga Sporları Merkez Ofis	Yenibosna, Bahçelievler	2882481	4101521		8
+THY A.O Teknik Eğitim Müdürlüğü Kütüphanesi	Atatürk Hava Limani B Kapisi, Bakırköy	2881726	4098867	26	9
+Sefaköy Halk Kütüphanesi	2602. Sokak 1, Küçükçekmece	2878908	4099230	26	8
+Florya Senlikkoy Camii Cay Ocagi Kutuphanesi	Bakırköy	2879421	4098016		3
+Millet Kütüphanesi	Halkalı Merkez Mahallesi Çamlık, İstanbul	2878984	4103291	26	7
+Millet Kütüphanesi	Hürriyet Meydanı 24, Çorum Merkez	3495414	4054989	26	7
+İZÜ Merkez Kütüphanesi	Küçükçekmece	2878398	4103135	26	3
+İstanbul Sabahattin Zaim Üniversitesi Kütüphanesi	Küçükçekmece	2878370	4103093	26	3
+Siyavuşpaşa ÇOCUK Kütüphanesi	kocasinan Merkez mah. kandil sokak, Bahçelievler	2883204	4101992		9
+Lüleburgaz Sokullu Mehmet Paşa İlçe Halk Kütüphanesi	Umurca Sk. No:4, Lüleburgaz	2735868	4140661	26	9
+Buyukkaristiran Halk Kutuphanesi	Lüleburgaz	2754628	4129880	26	3
+Çorlu İlçe Halk Kütüphanesi	Tekirdağ	2780318	4115578	26	3
+Kırklareli İl Halk Kütüphanesi	Dere Üstü Sk. No:7, Kırklareli	2722400	4173410	26	9
+Kolektif Kütüphane Kafe	Nursel Açıkgöz apt, İstasyon Altı Cd. No:6/12, Kırklareli	2721175	4173165	2	9
+Kaynarca Ekrem İmamoğlu Halk Kütüphanesi	Çarşı Cad, Pınarhisar	2747121	4165813	26	9
+AYANA Kütüphanesi	Küçük Yayla Köyü İlköğretim Okulu, Vize	2782733	4163455	26	7
+Konut Kutupyildizi Kapaklı	Gazi Osman Paşa Caddesi, Kapaklı	2797057	4132168	32	8
+Bahçeşehir Boğaziçi Kütüphaneleri Kurs Merkezi	Temer Rezidans, Süzer Blv. No:47 E, Başakşehir	2868384	4106878	10	8
+Kapaklı İlçe Halk Kütüphanesi	Cumhuriyet Mahallesi. Kapaklı, Tekirdağ	2797979	4132537	26	7
+Çerkezköy İlçe Halk Kütüphanesi	Tokuçlar Sok No:19, Çerkezköy	2799950	4128979	26	9
+Andon Arakelyan Kent Kütüphanesi	Cerkezkoy, Tekirdağ Çerkezköy	2799897	4129659	26	7
+Bakırköy Rıfat Ilgaz İlçe Halk Kütüphanesi	Yavuklular Sk. no:2, Bakırköy	2887327	4099389	26	8
+İstanbul Havalimanı Kütüphanesi	Arnavutköy	2871532	4119828		3
+İstanbul Havalimanı Kütüphanesi	Arnavutköy	2874307	4125619		3
+Beylikduzu Belediyesi Cagdas Yasam Kutuphanesi	Adakent, Çadğaş İsokulu Karşış, Beylikdüzü	2864203	4100237	26	9
+Aydın Doğan Anadolu İletişim Meslek Lisesi Kütüphane	Bahçelievler	2888113	4100151	10	4
+Arnavutköy Rıfat Ilgaz Kütüphanesi	Eski Edirne Cd. No:1187, 34275 Arnavutköy/İstanbul	2874596	4117937	26	7
+Kutup Reklam	Kazım Karabekir Cd. No:45, Beylikdüzü	2861755	4099183		8
+İbn Haldun Üniversitesi Kütüphane	Başakşehir, Fenertepe Peronlar, Arnavutköy	2879642	4113833	26	9
+Beyazıt Kütüphanesi	Beyazıt Meydanı Beyazıt Camii Arkası Beyazıt, Güngören	2888152	4101234	26	8
+YTÜ Merkez Kütüphanesi	Yıldız Teknik Üniversitesi - Davutpaşa Kampüsü, İstanbul	2889412	4102187		7
+Gungoren Ilce Halk Kutuphanesi	Fevzi Çakmak Cd. No:17 D:19, Güngören	2887080	4102361	26	9
+Fatih Merkez Kütüphanesi	Adnan Menderes Vatan Bulvarı 54, Fatih	2894067	4101765	26	9
+İBB Osman Nuri Ergin Kütüphanesi	Erdem Beyazıt Kültür Merkezi, Çinçin Dere Caddesi 76, Güngören	2887737	4102873	26	9
+Esenler Dr Kadir Topbaş İlçe Halk Kütüphanesi	Kemal Hatipoğlu Caddesi 4, Esenler	2888325	4103585		8
+Esenler Halk Kütüphanesi	Mehmetçik Sk. No:74, Esenler	2889193	4103606	26	7
+Silivrikapı FANÇO Anne Çocuk Kütüphanesi	Hisaraltı Caddesi 7, Fatih	2896070	4102325	26	8
+Silivrikapı FANÇO Anne Çocuk Kütüphanesi	Hisaraltı Caddesi, No:7, Fatih	2892247	4100561	26	8
+Cerrahpaşa Tıp Kütüphanesi	Fatih	2893655	4100441	26	3
+Fatih İlçe Halk Kütüphanesi	Kariye Camii Sokak 20, Fatih	2893820	4103157	26	9
+Fatih Belediyesi Kariye Refik Halid Karay Kutuphanesi	Kariye Camii Sok. No: 20, Fatih	2893816	4103156	26	7
+Millet Yazma Eser Kütüphanesi	Feyzullah Efendi Sk. No:1, Fatih	2894991	4101702	26	9
+Sultan I. Mahmut Kütüphanesi	Fatih Cami	2894997	4101904	32	7
+Ahmet Kabaklı Kütüphanesi	Tuna Kültür Merkezi, Halıcılar Caddesi 74, Fatih	2893992	4101941	26	9
+Fatih Belediyesi Vatan Kütüphanesi	Çayır Meydanı Cd. No:33, Fatih	2893141	4102206	26	7
+Mismarcı Sucaettin Camii Ve Kütüphanesi	İstanbul, Türkiye, Fatih	2894885	4102750	8	9
+Kadın Eserleri Kütüphanesi ve Bilgi Merkezi Vakfı / The Women's Library	Mürsel Paşa Caddesi 8, Fatih	2895053	4103066	21	9
+İÜ Edebiyat Kütüphanesi	İÜ Edebiyat Fakültesi, İstanbul	2896088	4101020		7
+Lordlar Kamarası (İstanbul Üniversitesi Merkez Kütüphanesi)	İstanbul Üniversitesi	2896292	4101014		7
+İÜ Merkez Kütüphanesi	İstanbul Üniversitesi Merkez (Beyazıt) Kampüsü	2896224	4100964		7
+Orhan Kemal İl Halk Kütüphanesi	Beyazıt, İstanbul	2896252	4100908	26	7
+Fatih Sultan Mehmet Vakıf Üniversitesi Türk Hava Yolları Kütüphanesi	Fatih	2891711	4101427	26	3
+Hulusi Behçet Kütüphanesi	Topkapı Mh., Turgut Özal Millet Cd., Çapa, Fatih	2893207	4101723		7
+Turabi Baba Kütüphanesi ve Bilgi Erişim Merkezi	Camii Kebir Mh Turabibaba Cd Matbaa Arkası Sk No:2 Kasımpaşa, Beyoğlu, İstanbul	2896659	4103217	26	7
+İstiklal Millet Kütüphanesi	Meşrutiyet Cd. No:121, Beyoğlu	2897338	4102822	26	7
+Koprulu Kutuphanesi	No:29, Divanyolu Cd, Fatih	2897250	4100820	26	8
+Süleymaniye Kutuphanesi	Suleymaniye	2896269	4101567		7
+Atıf Efendi Kütüphanesi	Vefa Cd. No:44, Fatih	2896012	4101698	26	9
+Recai Efendi Kütüphanesi	Cemal Yener Tosyalı Cd. No:26, 34134, Fatih	2895782	4101534	26	8
+Kalenderhane Kütüphanesi	Dedeefendi Cd. No:18, Fatih	2895897	4101439	26	9
+İstanbul Üniversitesi Nadir Eserler Kütüphanesi	İstanbul Ünv. Kampüs Yolu No:15, Fatih	2896244	4101310	26	7
+Istanbul Universitesi Merkez Kutuphane	İstanbul Üniversitesi, Fatih	2896209	4101303	22	7
+I. Mahmut Kutuphanesi	Yerebatan Cad. Sultanahmet Meydanı Ayasofya Müzesi, Fatih	2897872	4100817	26	8
+Hukuk Fakültesi Kütüphanesi	Üsküdar	2902035	4100352	26	3
+Prof. Dr. Orhan Oğuz Kütüphanesi	Göztepe Kampüsü, Marmara Üniversitesi, Kadıköy	2905130	4098570	26	7
+Marmara Universitesi Merkez Kutuphanesi, Goztepe	Dans Kampusu, Murat Paşa Caddesi 1/1, Kadıköy	2905136	4098564	11	9
+Afife Batur Kütüphanesi	Gazhane Deresi Sk. No:2, Hasanpaşa, İstanbul	2904369	4099704	26	7
+Özgen Berkol Doğan Bilimkurgu Kütüphanesi	Moda Caddesi No:6/1, İstanbul	2902500	4098943	26	7
+Tarih Edebiyat Sanat Kutuphanesi	Rıhtım Cd. No:2 D:3, Kadıköy	2902216	4099067	26	9
+Kadıköy Şehremaneti Sanat ve Edebiyat Kütüphanesi	Caferağa Mahallesi Haydarpaşa Rıhtım Caddesi, İstanbul	2902219	4099067	26	7
+Doğu Kütüphanesi Yayınları	Çatalçeşme Sokak 44, Fatih	2897598	4100940		8
+Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi	Alay Pavilion, Gülhane Parkı içi No:1, Fatih	2897830	4101105	21	9
+Kutup Moda	Moda Mektebi Sk. No:26, Kadıköy	2902439	4098087	2	9
+İTO Dersaadet Kütüphanesi	Yalı Köşkü Cd. No:9, Fatih	2897504	4101633	26	9
+Kutupayısı	Necatibey Cd. 5/A, Beyoğlu	2897559	4102301	33	9
+TİB - İzcilik Müze ve Kütüphanesi	İstiklal Caddesi, Halep Pasajı, K.5 D.49-50-51 Firuzağa, Beyoğlu, İstanbul	2897911	4103435		7
+İbrahim Hakkı Konyalı Arşiv ve Kütüphanesi(Selimiye Camii Hünkar Kasrı)	Selimiye Kışla Caddesi. No:56, İstanbul	2901641	4100965	26	7
+Selimiye Çocuk Kütüphanesi	Şerif Kuyusu Sokak 54, Üsküdar	2901728	4100980	26	9
+Fatih Sultan Mehmet Üniversitesi Üsküdar Yerleşkesi Merkez Kütüphane	Üsküdar	2902287	4101812	26	3
+Prof. Dr. Haluk Dursun Kütüphanesi	Çavuşdere Cd. No: 35, Üsküdar	2901975	4102057	26	9
+Cinili Cocuk Kutuphanesi	Valide-i Atik Parkı, Üsküdar	2902875	4102000	26	9
+MSGSÜ Merkez Kütüphanesi	Mimar Sinan Güzel Sanatlar Üniversitesi, İstanbul	2898905	4102994		7
+Türkiye Sınai Kalkınma Bankası Kütüphanesi	Meclis-i Mebusan Caddesi 85, Beyoğlu	2898951	4103272	26	8
+İTÜ Ratip Berker Kütüphanesi	İTÜ Gümüşsuyu Yerleşkesi, İstanbul	2899206	4103724		7
+Üsküdar Çocuk Kütüphaneleri	Sultantepe, Selmanağa Sk. No:4, 34672 Üsküdar/İstanbul	2901660	4102669	26	8
+Semsipasa Ilce Halk Kutuphanesi	Mimar Sinan Mah, Üsküdar	2901103	4102588	22	8
+Yedi Guzel Adam ve Onculer Kutuphanesi	Aziz Mahmut Hüdayi Mahallesi Hakimiyet-i Milliye Caddesi, Eski, Üsküdar	2901511	4102319	26	8
+Haci Selimaga Yazma Eser Kutuphanesi	Selami Ali Cad No:17, Üsküdar	2901709	4102481	26	9
+Sükunet Kütüphanesi	16/4 Kuşbakışı Cd, Üsküdar	2904281	4102736	26	7
+Büyük Çamlıca Camii Kütüphanesi	Ferah Yolu Sk. No:47, Üsküdar	2907093	4103381	26	9
+Kadikoy Interaktif Cocuk Kutuphanesi	Perçem Sk. No:2, Kadıköy	2905650	4098035	26	7
+Oğuzhan İlçe Halk Kütüphanesi	Mete Sk. No:83/A, Bayrampaşa	2889945	4103931	26	9
+Bayrampaşa Oğuzhan İlçe Halk Kütüphanesi	Kartaltepe Mah. Okul Cad. No:1 Bayrampaşa, İstanbul	2891174	4104290	26	7
+Saral Akü Kutup Başı	Abdi İpekçi Caddesi 1, Bayrampaşa	2891178	4104371	33	8
+Saral Akü Kutup Başı	Abdi İpekçi Caddesi 1, Bayrampaşa	2891496	4104170	33	8
+Esenler Barış Manço Halk Ve Çocuk Kütüphanesi	857. Sokak 2, Esenler	2887314	4105387	26	7
+Nazmiye Kaya Kutuphanesi	19 Mayıs Cd. No:100, Bayrampaşa	2889408	4105618	26	7
+Sevgi Soysal Kütüphane ve Kültür Evi	Recep Paşa Cd. No:3, Beyoğlu	2898574	4103960	26	8
+Kardelen Lisesi Kütüphanesi	Kardelen Lisesi, 859/1. Sokak 31, Gaziosmanpaşa	2891034	4107946	10	9
+Kardelen Lisesi Kütüphanesi	Kardelen Lisesi, 859/1. Sokak 31, Gaziosmanpaşa	2891607	4105893	10	7
+Kutupsan Aydınlatma	1407/1. Sk. Numara: 17/A, Sultangazi	2889520	4109630	33	8
+Eyüpsultan Belediyesi Ahmet Kekeç Kütüphanesi	Feshane Cd. No:11, Eyüpsultan	2893570	4104686	26	8
+İstiklal Kütüphanesi	Eyüp İskele Cd. No:12, Eyüpsultan	2893567	4104743	26	8
+İBB Eyüpsultan Kütüphanesi	Kızıl Mescit Sk. NO:14, Eyüpsultan	2893611	4104673	26	8
+Korler Kutuphanesi	Sultan Reşat Caddesi No:6, Eyüpsultan	2893565	4104836	26	8
+Ibb Sesli Kutuphane	Eyüp Körler Kütüphanesi, Boyacı Sokak 6, Eyüpsultan	2893527	4104802		9
+Rami Kütüphanesi	Rami Kışla Caddesi 98, Eyüpsultan	2891574	4104935	26	9
+Rami Kütüphanesi	eni Rami Mahallesi, Rami Kışla Cd. 98/1, 34055 Eyüpsultan/	2891330	4104767	26	7
+Erdem Bayazıt Kutuphanesi	Sevgi Sokak 1, Eyüpsultan	2892612	4107891	26	8
+Alibeyköy kütüphanesi	Osmanlı Park İçi Yolu, Eyüpsultan	2894725	4107433	26	8
+Eskici Cay Evi & Kütüphane	Nurtepe Mahallesi 34/A, İstanbul	2896342	4107886	2	7
+Çağlayan Halk Kütüphanesi	Yayla Sok. No:75 Çağlayan Kağıthane, İstanbul	2897886	4107564	26	7
+Axis Avm Kütüphanesi	Axis AVM	2898218	4108679	26	7
+Mimarlık Fakültesi Kütüphanesi	İtü Taşkışla Yerleşkesi, Beyoğlu	2899005	4104051	26	8
+Kutup Yıldızı Beauty	Vali Konağı Caddesi 75, Şişli	2899054	4105122		7
+Kutup Yıldızı Beauty	Valikonağı Cad. No:75/4 Nişantaşı, Şişli	2898743	4105029	33	7
+Kutup Veteriner Kliniği	Operatör Raifbey Sok. No:15, Şişli	2898844	4105884	33	9
+Galatasaray Üniversitesi Kütüphanesi	Çırağan Cd, Beşiktaş	2902067	4104658	26	9
+Yıldız Teknik Üniversitesi Şevket Sabancı Kütüphanesi	YTÜ No:1, Beşiktaş	2900933	4105070	26	9
+Bahçeşehir Üniversitesi Kuzey Yerleşkesi Kütüphanesi	Beşiktaş	2900573	4105012	26	3
+Koç Üniversitesi Hemşirelik Yüksekokulu Kütüphanesi	Güzelbahçe Sokak, Istanbul	2899547	4105352		7
+Seyrantepe Halk Kütüphanesi	Çamözü Sokak 9, Kağıthane	2899556	4109750		8
+Mehmet Akif Ersoy Halk Kutuphanesi	Mahmut Şevket Paşa Cd. No:2, 34413, Kağıthane	2899995	4108366	26	9
+Dogus Holding Kutuphane	Sarıyer	2900076	4111076		3
+Altınyayla İlçe Halk Kütüphanesi	İşletme Sk. No:6/1, Altınyayla	2954608	3699760	26	7
+Pamukkale Ünv. Kütüphanesi	Pamukkale Ünv. 11 C	2910341	3773822	26	9
+Baykuş kütüphane kafe	601. Sk. taşkın apartmanı D:3/10, Döşemealtı	3060192	3702175	2	9
+Burdur İl Halk Kütüphanesi	Ulubatlı Hasan Caddesi 10, Burdur	3027296	3771734	26	9
+Çavdır Şehit Halil Çelik İlçe Halk Kütüphanesi	Şehit, Halil Çelik Sk, Çavdır	2968952	3715550	26	7
+Korkuteli İlçe Halk Kütüphanesi	Eski Antalya Caddesi 41, Korkuteli	3019785	3706379	26	7
+Play by Kütüphane	Nisbetiye Caddesi 108, Beşiktaş	2903558	4108101		7
+Türk Evi Kütüphanesi	Küçük Bebek Cd. No:45 A, Beşiktaş	2904456	4108045	26	8
+İtü Mustafa İnan Kütüphanesi	Sarıyer	2902108	4110400	26	3
+IBB Sarıyer Kutuphanesi	Yazlık Çıkmazı Sokak 14, Sarıyer	2904031	4114777		9
+Bucak Ilce Halk Kutuphanesi	Genç Osman Cd, Bucak	3057792	3745742	26	9
+MAKÜ Prof. Dr. İlhan Varank Kütüphanesi	İstiklal Yerleşkesi, Burdur	3034531	3769323	26	9
+Suna Kıraç Kütüphanesi	Kayıt Kabul Müdürlüğü, Sarıyer	2907327	4120554	26	9
+Strong Roots Istanbul (İngilzce Çocuk Kütüphanesi ve Okuma Kulübü)	Hakkak Yümni Sk. 24/1, Sarıyer	2905227	4110032	26	9
+Avcılar İlçe Halk Kütüphanesi	barış manço, Beykoz	2906523	4109638		9
+Uyanık Kütüphane Denizli	1606. Sokak 5, Merkezefendi	2908464	3777312	26	9
+Denizli İl Halk Kütüphanesi	892. Sk. No:3 D:3, Merkezefendi	2908924	3777237	26	4
+Ahmet Keleşoğlu Kütüphanesi	Demeç Sk, Meram	3241598	3786390	26	7
+Meram Tıp Fakültesi Kütüphanesi	Yunus Emre Mh, Konya	3242911	3787476		7
+Kaktüs Çocuk Kütüphanesi	Yunus Emre Cd. No:19, Pamukkale	2910200	3774995	26	8
+Necmettin Erbakan Üniversitesi Kütüphane Ve Dokümantasyon Daire Başkanlığı	Meram	3245174	3786475	26	3
+Vip Kütüphane	Abdül Ezel Paşa Cd. No:55/D, Selçuklu	3248569	3787195	26	8
+Konya Gar Kütüphanesi	Alay Caddesi, Selçuklu	3247710	3786698		9
+Çardak İlçe Halk Kütüphanesi	Hüsamettin Özcan Cd. No: 8, Çardak	2967676	3782281		8
+Bozkır İlçe Halk Kütüphanesi	İsmet İnönü Cd, Bozkır	3224215	3718818	26	9
+Konya Yazma Eserler Kütüphanesi	Yavuz Selim Cd. No:86, Konya	3248718	3786750	26	9
+Sessiz kütüphane	Abdül Ezel Paşa Cd, Konya	3248700	3787237	26	9
+Konya İl Halk Kütüphanesi	Alaaddin Bulvarı 19, Selçuklu	3249000	3787510	26	9
+Keciborlu Ilce Halk Kutuphanesi	Namık Kemal Sk. No:1, Keçiborlu	3030399	3794698	26	9
+Süleyman Demirel Universitesi Kutuphane	Kütüphane Ve Dokümantasyon Daire Başkanlığı Doğu Kampüsü, Isparta	3053172	3782852	26	9
+Dipnot Kütüphane	3102. Sk. No:1-3, Isparta	3054626	3778659	26	4
+Koyunoğlu Müzesi ve Kütüphanesi	koyunoğlu sokak, Karatay	3251054	3786690	26	8
+Kutup Ayısı Dalış ve Yamaç Paraşütü Kulübü	İstiklal mahallesi Çağlar Sitesi A blok, Isparta	3055949	3776921		7
+Kutup Yildizi	Karatay	3251477	3789477	10	3
+Seyit Kutup Cami	10475. Sk. No:12, Karatay	3252416	3790836	8	3
+Kutup Alüminyum	F.Çakmak Mah. 10558 Sok. No:21, Karatay	3252749	3791724		8
+İlçe Halk Kütüphanesi	Dr. Hasan Akgün Blv. No:2000, Kaynarca	3030516	4103409	26	9
+Ilce Halk Kutuphanesi	Cankorur Paşa Cd. No:9, Çal	2939907	3807890	26	8
+İskender Pala İl Halk Kütüphanesi	Doğan Özkaraman Cd, Uşak	2940184	3867378	26	9
+Evreka Kutuphane	İslice Sk, Uşak	2940525	3867792	26	8
+Vahdet Vakfi Selcuklu Kutuphanesi	Fahri Efendi Cd. NO:23/D, Selçuklu	3247134	3791040	26	9
+Sandikli Halk Kutuphanesi	İstasyon Cd. No:53, Sandıklı	3026908	3846161	26	8
+Sandıklı 100. Yıl İlçe Halk Kütüphanesi	Nilüfer Sokak 1, Sandıklı	3026908	3846161	26	8
+Kütüphane Sandıklı Afyonkarahisar	Çakır Mh. İstasyon Caddesi No:67, Afyonkarahisar	3026888	3846148	17	7
+Mustafa Yeşil Kütüphanesi	Kanaat Sk. No:11, 43030, Kütahya	2997987	3941802	26	8
+Kihmed Şeyh Bahşi Tekkesi Kütüphanesi	Şeyh Müslihiddin Sokak 9, Kütahya	2997868	3941975	26	7
+Uşak Üniversitesi Merkez Kütüphane	İzmir Yolu 8.Km Bir Eylül Kampusü, Uşak	2933045	3867262	26	9
+Ulubey Kütüphane Müdürlüğü	Hüseyin Remzi devecioğlu Cad, Ulubey	2928391	3841883	26	8
+Ulubey Kütüphane Müdürlüğü	Hüseyin Remzi devecioğlu Cad, Ulubey	2929110	3842140	26	8
+Banaz Ilce Halk Kutuphanesi	Banaz	2975094	3873686	26	3
+Çavdarhisar İlçe Halk Kütüphanesi	Mustafa Ertaş Cd. No:15, Çavdarhisar	2961644	3919505	26	8
+Sivaslı Halk Kütüphanesi	Gazi Bulvarı 100, Sivaslı	2968085	3849591	26	8
+Karahallı Myo Kütüphane	karahallı	2953042	3831742		3
+Tavşanlı Zeytinoğlu Halk Kütüphanesi	Milli Egemenlik Cd. No:10, Tavşanlı	2949134	3954247	26	7
+Bozüyük İlçe Halk Kütüphanesi	Saraycık Caddesi 58A, Bozüyük	3002935	3990135	26	8
+Bozüyük İlçe Halk Kütüphanesi	www.bozuyukkutuphane.gov.tr, Bilecik	2998256	4014418	26	7
+Gelendost Hüseyin Avni Paşa Ilçe Halk Kütüphanesi	Kıbrıs Caddesi 11, Gelendost	3101385	3811827	26	7
+Kütüphane Anadolu	Anadolu Üniversitesi Kütüphanesi, Tepebaşı	3049910	3979106	26	9
+Tepebaşı Öğrenci Yurdu Kütüphanesi	Zincirlikuyu Mahallesi, Eskişehir	3046894	3979160		7
+Sıradışı kütüphane	10B Tayfun Sk, Odunpazarı	3051951	3976910	26	7
+Kutup İklimlendirme End. Soğutma	Hakkari Sokak 9/1, Odunpazarı	3048410	3978628		7
+Kutup İklimlendirme End. Soğutma	Hakkari Sokak 9/1, Odunpazarı	3048939	3978496		7
+Odunpazarı İlçe Halk Kütüphanesi	Çakmak Cd. No:1, Odunpazarı	3048586	3976941	26	7
+Mahmudiye İlçe Halk Kütüphanesi Müdürlüğü	Eskişehir Cd. No:44, Mahmudiye	3098606	3949477	26	8
+Eskişehir İl Halk Kütüphanesi	İstiklal Mah. Reşadiye Cad. No:16, Eskişehir	3051565	3977100	26	7
+Nazım Hikmet Halk Kütüphanesi	İki Eylül Caddesi 70, Odunpazarı	3051564	3977109	26	8
+Emirdag Halk Kutuphanesi	Şehit Piyade Üsteğmen Halil Durmaz Caddesi No:17/2, Emirdağ	3115352	3902110	26	7
+Mikrobiyoloji Kütüphanesi	Tıp Fakültesi Hastanesi, Odunpazarı	3049148	3975095	10	8
+DPU Sehit Astsubay Omer Halisdemir Kutuphanesi	DPÜ Evliya Çelebi Yerleşkesi, Kütahya Tavşanlı Yolu 10.km	2990331	3947803	26	9
+Kütahya Dumlupınar Üniversitesi Kütüphanesi	Evliya Çelebi Caddesi 14, Kütahya	2990331	3947803	11	9
+Nasreddin Hoca Çocuk Kütüphanesi	Nasreddin hoca mezarlığı, Akşehir	3141888	3835684	26	7
+Akşehir Kadir Yallagöz Merkez Kütüphanesi	Gazı Mahallesi, Akşehir	3142722	3834766		7
+Kurşunlu Kütüphanesi	Kurşunlu Külliyesi, Odunpazarı	3052540	3976312	26	8
+Hamamyolu Açık Hava Kütüphanesi	Hamamyolu, Eskişehir	3052138	3977031	26	7
+Ninova Kütüphane	Hüseyin Cahit Sk. No:26, Odunpazarı	3052125	3976755	2	8
+Kütahya İl Halk Kütüphanesi	Alipaşa Cumhuriyet Cad Menderes İş Hanı, Kütahya	2998225	3941963	26	7
+100. Yıl Çocuk Kütüphanesi	Alipaşa mah.Menderes işhanı Kat 2, Kütahya	2998268	3941951	26	8
+Vahid Pasa Yazma Eserler Kutuphanesi	Kütahya	2998389	3941823	26	3
+Kütüphane Kafe Park	İnönü, konya	3189755	3827552		7
+Beykavağı Camii ve Kütüphanesi	Beykavağı Köyü İç Yolu, Konya	3225613	3815141	8	8
+Eskişehir Z-Kütüphane	Organize Sanayi Bölgesi Teknoloji Bulvarı İş ve Ticaret Merkezi No: 2, Odunpazarı	3067366	3974320	10	7
+Polatlı İlçe Halk Kütüphanesi	42, Turan Cd, Polatlı	3214296	3957820	26	9
+Sinanpaşa Ilçe Kütüphanesi	Sinanpaşa	3024692	3874616		3
+İhsaniye İlçe Halk Kütüphanesi	Cumhuriyet Caddesi 12, İhsaniye	3041704	3903193		8
+Uykusuz Kafe ve Kutuphane	M. 2761 Sok No:10/B, Afyonkarahisar	3054013	3881686	2	9
+Prof. Dr. Erol Güngör Kütüphanesi	Selçuklu	3251179	3802414	26	4
+Gedik Ahmet Paşa İl Halk Kütüphanesi	Asım İzmirli Caddesi 1, Afyonkarahisar	3054501	3875719	26	9
+Senirkent İlçe Halk Kütüphanesi	Senirkent	3054743	3810852	26	3
+Başkent Üniversitesi Kütüphanesi	Etimesgut	3265639	3988698	26	3
+Karamanoğlu Mehmetbey Ünüversitesi Merkezi Kütüphane 147. Süit Oda	Yunus Emre Yerleşkesi, Merkez	3325249	3717748		7
+Limit Kütüphane & Cafe	Ahmet Taner Kışlalı Mah. Park cad. 2870 Sok. No:3/2 Çankaya / ANKARA	3268261	3987114	26	7
+ON&F Kutuphane Cafe	Park cad, 2870. Sk. No:3/2, Çankaya	3268240	3987108	26	9
+Fakülte Kütüphane Çayyolu	Prof. Dr. Ahmet Taner Kışlalı Mah, Bangabandhu Blv. Özçelik-Pelit İş, Çankaya	3268670	3987516	26	7
+Ereğli Halk Kütüphanesi	Öğretmen Abdurrahim Sk. No:2, Ereğli	3405037	3751139	26	7
+Uyanık Kutuphane Cayyolu	Gordion Konutları, Ankaralılar Cd, Çankaya	3269175	3989784	26	7
+Fakülte Kütüphane Batıkent	Gala, Ergazi mah. Cengiz Aymatov cad, Batıkent 168/H, Yenimahalle	3271197	3995997	26	7
+Kampüs Kütüphane kafe	Mutlukent mah. 1946 sokak, Ümitköy no:9, Çankaya	3270480	3989603	26	9
+Karaisalı İlçe Halk Kütüphanesi	Karaisalı	3505905	3725651	26	3
+Tarsus Üniversitesi Kütüphanesi	Kartaltepe Sokak, Tarsus	3484906	3695330	11	9
+7.Nesil Cafe&Kutuphane&Ofis	begovic bulvarı no 34D, adana	3526350	3702086	26	7
+Yeşil Oba Şehitliği Müzesi ve Milli Mücadele Kütüphanesi	46193 sok. Seyhan	3524018	3699512	21	9
+Çumra İlçe Halk Kütüphanesi	Bakkalbaşı 73455, Hazerfen Sk. No:3, Çumra	3278349	3756294	26	7
+Aksaray İl Halk Kütüphanesi	Hacı Hasanlı Mh Sk. Pk, Kalealtı Cd. No:12 No:717, Aksaray	3402921	3837373	26	9
+Sabiha Şahenk Kütüphanesi 1.Kat	Niğde	3461959	3793801	26	3
+Halil Nuri Bey İlçe Halk Kütüphanesi	No:, 50. Sk. No:2, Bor	3455954	3789293	26	4
+Karacaoğlan Edebiyat Müze Kütüphanesi	Yeşilay Cd No:2, Seyhan	3532951	3697974	26	8
+Sabancı Kültür Merkezi Kütüphane	Seyhan	3533136	3699060	26	3
+Adana Il Halk Kutuphanesi	26028. Sk. No:5, Seyhan	3533176	3699088	26	3
+İktisadi İdari Bilimler Fakültesi Kütüphane	Nevşehir Üniversite	3474794	3867450	26	7
+Nevşehir Üniversitesi Merkez Kütüphanesi	2000 Evler, Nevşehir	3474377	3867450	26	8
+Nevşehir Hacı Bektaş Veli Üniversitesi Kütüphanesi	Nevşehir	3474263	3867719	26	3
+Nev Mekan Cafe&Restaurant Kütüphane	D302, Merkez	3473497	3863013	2	3
+Uçhisar Halk Kütüphanesi	Yukarı Mah. Kale Sk.No:1, Nevşehir	3480378	3862863	26	7
+Sincan Evliya Çelebi Halk Kutuphanesi	Malazgirt Mahallesi, Meral Sk. No:25 Kat : 2, Sincan	3257043	3995362	26	9
+Sincan Ilce Halk Kutuphanesi	Oğuz Yılmaz Cd. No: 23, Sincan	3258450	3995840	26	9
+Aritmetik Kütüphane	Kozan Cad. No:314, Yüreğir	3536127	3699874	2	9
+Avanos İlçe Halk Kütüphanesi	Vatan Cd. No:2, Avanos	3484864	3871862	26	9
+Ahi Elvan Kütüphane	Ayyıldız, Ahi Mesut Blv No:84, 06796, Etimesgut	3263100	3994016	26	7
+Tahsinağa İlçe Halk Kütüphanesi	Kayseri Caddesi No:34 Ürgüp	3491265	3863145	26	7
+Infinity kütüphane cafe	78200. Sk. bina no:1, Çukurova	3528955	3704782	2	7
+Film Kütüphanesi	Guzelyalı Mh. Turgut Özal Blv. 81152. Sk Enver Özkan Apt. Zemin Kat, Adana	3530071	3704845	25	7
+Rasit Efendi Yazma Eser Kutuphanesi	Camikebir Mahallesi Camikebir Avlusu No:8, Melikgazi	3548569	3871966	26	8
+Rasid Efendi Eski Eserler Kutuphanesi	Cami Kebir Mah, Melikgazi	3548630	3871980	22	7
+Kayseri Şehir Kütüphanesi	İnönü Blv. No:79, Melikgazi	3548957	3871728	26	9
+Surp Asdvadzadzin Meryem Ana Kilisesi Arastirma Kutuphanesi	Tennuri Gç. No:6, 38350, Melikgazi	3548982	3871757	32	9
+Kayseri İl Halk Kütüphanesi	Erenköy Mah. 3470.sk. No:40 Millet Bahçesi İçi Melikgazi/Kayseri	3549881	3871645	26	9
+Kayseri İl Halk Kütüphanesi	3470. Sokak İL HALK KÜTÜPHANESİ No:40, Melikgazi	3550595	3870446	26	9
+Pi Kütüphane Kafe	Ali Sepici Cd No:23/01, Çukurova	3530224	3704016	26	9
+Yaşar Kemal İnce Memed Halk Kütüphanesi	Mahfesığmaz Mh.79019 Sk.Şeneller Apt.Zemin Kat Çukurova/ADANA	3531048	3703550	26	7
+Hisarcık Halk Kütüphanesi	Melikgazi	3551702	3863360	26	3
+Seyrani Halk Kütüphanesi	İnönü Cd. no 1, Develi	3549149	3838827	26	8
+Erciyes Üniversitesi Kadir Has Merkez Kütüphanesi	Fakülte İçi Küme Evleri No:58, Melikgazi	3552786	3870596	26	8
+Şehir Kütüphanesi	79092. Sk. 2A, Çukurova	3531314	3704079	26	3
+İnce Memed Halk Kütüphanesi	79019. Sk 39/A, Çukurova	3531237	3703583	26	3
+Bizim Kütüphane	Damar Arıkoğlu Blv. No:48, Çukurova	3531371	3703841	26	8
+Nobetci Kutuphane Noyan Esen Subesi	79016. Sk. No:48, Çukurova	3531397	3703828	26	3
+Nöbetçi Kütüphane	Mahfesığmaz Mah. Damar Arıkoğlu Cad. No:48, Çukurova	3531398	3703840	26	7
+Diş Hekimliği Fakültesi Kütüphanesi	Çukurova	3531717	3703310	26	3
+Atılım Üniversitesi Kadriye Zaim Kütüphanesi	Atılım Ünv. No:8, Gölbaşı	3272364	3981496	26	8
+Bilkent Universitesi Merkez Kampus Kutuphanesi	Beytepe Mah, Çankaya	3274967	3987021	26	9
+15 Temmuz Yerleşkesi Kütüphane	15 Temmuz Yerleşkesi Küme Evler, Kayseri	3555143	3871275		7
+Kutup Mahall Apple	Mustafa Kemal, Dumlupınar Blv. No:274 D:4 İç Kapı No: 9A, 06530, Ankara	3275326	3990947	33	7
+Kutupplex - Kutup Şirketler Grubu A.Ş	Kutupplex, Dumlupınar Bulvarı 274	3275336	3990873	33	9
+Aladağ İlçe Halk Kütüphanesi	Aladağ Merkez	3539486	3754611	26	7
+Merkez Kütüphane Kantini	Çukurova Üniversitesi, Adana	3535537	3706012	2	7
+Cukurova Universitesi Kutuphanesi	Sarıçam	3535500	3705997	26	3
+Odtü Kütüphanesi Furuzan Olşen Sergi Salonu	Çankaya	3278310	3989539	21	3
+Çankaya Üniversitesi Balgat Kütüphanesi	Çankaya	3279628	3990165	26	3
+Çiğdemim Derneği Oğuz Tansel Semt Kütüphanesi	1551. Cd. 14/A, Çankaya	3280039	3988152	26	3
+Gazi Tıp Kütüphanesi	Emek Mahallesi, Bişkek Caddesi 21/A	3280039	3988152	26	7
+Gölbaşı İlçe Halk Kütüphanesi	Gazi Osman Paşa Mh. No:, 377. Sk. No:6, Gölbaşı	3280508	3979129	26	9
+Gölbaşı İlçe Halk Kütüphanesi	Yasemin Cd. No:17/B, Gölbaşı	3765015	3778556	26	8
+Balgat Hüseyin Alpar Halk Kütüphanesi	Ziyabey Cad 19 Sok No:9 Balgat, Çankaya	3281839	3990905	26	7
+Meet N Study Kütüphane	69. Sk. 58/A, Çankaya	3282980	3991944	26	3
+Oran Sevgi Yılı Halk Kütüphanesi	Rasih Kaplan Sk. No:19, Çankaya	3282111	3984955	26	9
+Eymir Mehmet Halis Bozkurt Kütüphanesi	Eymir mh. Fırat Sk. No:3 Prof. Dr. Fuat Sezgin Aile Yaşam Merkezi 1., Gölbaşı	3284252	3979158	26	8
+Kütüphaneler ve Yayımlar Genel Müdürlüğü	Çankaya	3282661	3991626		4
+Milli Kütüphane	İsmet İnönü Blv. No:4, Çankaya	3282695	3991645	26	9
+Adnan Ötüken İl Halk Kütüphanesi	Kumrular Cd. No:3, Çankaya	3285080	3991972	26	9
+Alman Kültür, Kütüphane	Atatürk Bulvari 131, Ankara	3285435	3991654	26	7
+LG Brandshop Kutup - Optimum	Etiler Mahallesi Ayaş Ankara Yolu Bulvari No:93	3277027	3996255	33	8
+Kutup Samsung	Ankara Podium AVM, Bağdat Cd. No:60 D:B, Yenimahalle	3276939	3996214	33	8
+Dijital Tarım Kütüphanesi	Eğitim ve Yayın Dairesi Başkanlığı, Bankacılar Cd No:10, Yenimahalle	3280204	3996140	26	8
+Altı Üstü Kütüphane	Konur Sok. 18 numara kat 1 -2, Çankaya	3285614	3991805	26	7
+Özgür Kütüphane & Cafe	Meşrutiyet Mahallesi Konur Sokak No 27 Dostluk Apartmanı, Ankara	3285659	3991748	2	7
+LG Brandshop Kutup - Arcadium	Koru Mahallesi 2590. Sokak, Ankara	3283096	3995027	33	8
+Ankara YHT Gar Kütüphanesi	Anafartalar Mahallesi Celal Bayar Bulvarı Altındağ, Ankara	3284304	3993468	26	7
+Kültür ve Turizm Bakanlığı İl Halk Kütüphanesi	Kumrular Cd, Çankaya	3284980	3992041	26	9
+Refik Ahmet Sevengil Tiyatro Kütüphanesi	Devlet Tiyatroları Genel Müdürlüğü, Altındağ	3284908	3993558		7
+Ahi Evran Üniversitesi Merkez Kütüphanesi	Terme Cad. Mehmet Çetin Bozkurt Mah. Ahi Evran Üniversitesi Eğitim, Kırşehir	3415588	3913736		7
+Kırşehir Halk Kütüphanesi	Kırşehir	3416331	3914756	26	3
+Kulu İlçe Halk Kütüphanesi	Gündüz Cad No:9, Kulu	3308028	3909356	26	7
+Kulu Öğretmenevi-Kütüphane Şantiyesi	Camıkebir Mah. Kutbettin Gündüz Cad. No:3/1, Konya	3307882	3909497	33	7
+Keskin İlçe Halk Kütüphanesi	Ömer Avundukluoğlu Sk, Keskin	3361367	3967563	26	8
+Ankara Gar Kütüphanesi	Ankara Yüksek Hızlı Tren Garı, Altındağ	3386810	3947900	26	7
+Kaman İlçe Halk Kütüphanesi Müdürlüğü	Elmaoğlu Cd. No:4, Kaman	3372837	3935472	26	8
+Kaman Halk Kütüphanesi	Kaman Kültür Merkezi	3372797	3935545	26	7
+Bozok Üniversitesi Kütüphanesi	Bozok Üniversitesi, Merkez	3479896	3977672		7
+Sarıkaya İlçe Halk Kütüphanesi	Nevzat Şener Bulvarı 168, Sarıkaya	3537272	3948600	26	8
+Hacıbektaş İlçe Halk Kütüphanesi	Bala, Hacıbektaş	3456192	3894157	26	8
+Sezai Karakoç Kütüphanesi	Melikgazi	3539182	3874268	26	3
+Abdullah Gül Müze ve Kütüphanesi	Sümer Yerleşkesi, Abdullah Gül Müzesi, Abdullah Gül Ünv. Sk Küme, Kocasinan	3547230	3873806	21	9
+Kutup Beyaz Eşya	1. Cd. 130/A, Kocasinan	3547025	3872437	33	3
+Abdullah Gul Universitesi Kutuphanesi	Klektronik Kaynaklar Sorumlusu, Kayseri	3548338	3872099	26	7
+Gevher Nesibe Kütüphanesi	Kocasinan	3548205	3872429	26	3
+Orion Yıldızları Kütüphanesi	Yakut Mahallesi, Kayseri	3549988	3874576	26	7
+Necmettin Feyzioglu Halk Kutuphanesi	Birkan Sk. No:17, Kocasinan	3549385	3872386	26	8
+Yeni Nesil Kütüphane Danışmanlık	Yıldırım Beyazıt Mahallesi, Mustafa Şimşek Caddesi, Melikgazi	3554562	3873220	10	7
+Pazarcık İlçe Halk Kütüphanesi	Ahmet Bozdağ Mah. 171. Sokak Pazarcık Gençlik Merkezi Kat: 1	3585938	3936828		7
+Gazi Üniversitesi Merkez Kütüphanesi	Gazi Ünv, Yenimahalle	3282221	3994156	26	9
+TOBB ETÜ Kütüphanesi	TOBB Ekonomi ve Teknoloji Üniversitesi, Çankaya	3279871	3992135	26	8
+T.C. Cumhurbaşkanlığı Millet Kütüphanesi	Cumhurbaşkanlığı Blv, Yenimahalle	3279911	3992482	26	9
+Uyanık Kütüphane Bahçeli 2	50. Sk. No:8, Çankaya	3282522	3992513	26	4
+Ali Dayı Bebek ve Çocuk Kütüphanesi	Nenehatun Cd No:57, Çankaya	3286797	3989946	26	9
+Bişkek Arabica Coffee House&kütüphane	Bişkek Cd. 15/1, Çankaya	3281979	3992966	2	9
+Hypatia Kütüphane Cafe	Bayındır 2 sokak Kocatepe Mahallesi 62/25 Zemin Kat, Çankaya	3285918	3991798	26	9
+TTK kütüphanesi	Kızılay Sk. No:4, 06230, Çankaya	3285628	3993098	26	8
+US'ta Kütüphane Kitap & Kahve	Selanik Cd No:17, Çankaya	3285621	3992052	2	8
+Cahil Kütüphane	İnkılap Sk. No:19 D:1, Çankaya	3285658	3992144	26	8
+Ankara Üniversitesi Tıp Fakültesi Kütüphanesi	Ankara Üniversitesi Tıp Fakültesi Morfoloji Yerleşkesi	3285890	3992829		7
+Gürsu İlçe Halk Kütüphanesi	Bahçe Sk. No:18, Gürsu	2919334	4021770	26	8
+Bursa Il Kültür Kütüphanesi	Yıldırım	2910135	4019323	26	3
+Kırıkkale Üniversitesi Merkez Kütüphane	Yenişehir Yahşihan Yerleşkesi	3344677	3988050	26	9
+Elmadag Ilce Halk Kutuphanesi	İnönü Cd. No: 59 D:3, Elmadağ	3324007	3991617	26	8
+Gemlik Belediyesi Kütüphanesi	İbadet Sk. No:14, Gemlik	2916095	4043233	26	7
+Yalova Universitesi Kutuphanesi	Yalova	2922071	4065207	26	4
+Yalova Üniversitesi Kütüphanesi	Yalova Üniverisitesi Çınarcık Yolu 3.Km Merkez Yerleşke	2927130	4065201		9
+Mümine Şeremet Uyumayan Kütüphanesi	Şükraniye Mahallesi Sinandede Caddesi, 4, Şanlı Sokak No:6, Yıldırım	2908816	4019045	26	9
+Arti Bir Kutuphane	Şht.Yaşar Kuş Cd. No:41 /A, Yalova	2925843	4064495	26	7
+Yalova Cocuk Tiyatrosu ve Kutuphanesi	Rahmi Üstel Cd, Yalova	2926170	4065096		8
+YÜ Kütüphane	Yalova Üniversitesi Merkez Yerleşkesi	2926460	4064429		7
+Süleyman Şah Mesleki Ve Teknik Anadolu Lisesi Kütüphanesi	Karapürçek, Altındağ	3297343	3995884		8
+Süleyman Şah Mesleki Ve Teknik Anadolu Lisesi Kütüphanesi	Karapürçek, Altındağ	3297657	3996275		8
+Dostlar Derneği Hüseyingazi Kütüphanesi	1669.Caddesi No:4/A, Ankara	3295145	3996211	26	7
+Yozgat İl Halk Kütüphanesi	Yazar Abbas Sayar Sk. No:3, Yozgat	3480900	3982161	26	9
+Kutuplar Halı Yıkama	Kamelya Sk. No:7/A, Osmangazi	2907713	4021595	33	8
+Mimar Sinan Uyumayan Kütüphane	Mimar Sinan, Bursa	2912486	4018288	26	7
+Mimar Sinan Uyumayan Kütüphanesi	Mimar Sinan Caddesi 78, Yıldırım	2912624	4018733	26	8
+Fakülte Yeni Nesil Kütüphane Yalova	Arabacılar Sk. No:15, 77100, Yalova	2927136	4065760	26	8
+Yalova İl Halk Kütüphanesi	Yalı caddesi, Kurtuluş Sk. No: 3, Yalova	2927153	4065789	26	9
+Kavakpınar Kütüphanesi	Pendik	2927881	4088065		3
+İTÜ Denizcilik Fakültesi Kütüphanesi	İTÜ Denizcilik Fakültesi, Tuzla	2929279	4081344	11	9
+Piri Reis Üniversitesi Kütüphanesi	Eflatun Sk. No:8, Tuzla	2929049	4081490	26	8
+Orhangazi Ilce Halk Kutuphanesi	Orhangazi	2930955	4048930	26	3
+Büyükada Edebiyat Müze Kütüphanesi	Çınar Cd. No:71, Adalar	2913235	4087272	21	8
+Buyukada Ilce Halk Kutuphanesi	23 Nisan Cad. No:25, Adalar	2912812	4087394	26	9
+Istanbul Buyuksehir Belediyesi Prof. Dr. Halil Inalcik Kutuphanesi	Üsküdar Cd. No:133, Kartal	2916147	4090591	26	7
+Altinova Ilce Halk Kutuphanesi	7. Sk. No:4, Altınova	2951000	4069794	26	3
+Muallim Cevdet Kütüphanesi	Muallim Cevdet Kütüphanesi, Ankara Caddesi 142, Kartal	2919670	4088609	26	9
+Hacettepe Üniversitesi Tıp Merkezi Kütüphanesi	Hacettepe Ünv, Altındağ	3286402	3993256	26	7
+Aydınlıkevler kütüphanesi	Kovan Caddesi 15A, Altındağ	3286916	3996035	26	8
+Hamamonu Mehmet Akif Ersoy Kutuphanesi	Sarıkadı Sk. No:47, Altındağ	3286751	3993071	26	9
+Cebeci Halk Kütüphanesi	Eceabat Sokak 5, Çankaya	3287060	3993077	26	9
+A.Ü. SİYasal BİLgİLer FakÜLtesİ KÜTÜPhanesİ	Ankara Üniversitesi Siyasal Bilgiler Fakültesi - Cebeci Kampüsü Cemal, Çankaya	3287407	3992886	26	8
+İdris Güllüce Kütüphanesi	İcmeler Mahallesi, İstanbul	2930309	4085023	26	7
+Kartal Ilce Halk Kutuphanesi	Abdi İpekçi Cd. No : 31/2, Kartal	2922875	4090170	26	8
+Mamak İlçe Halk Kütüphanesi	Talatpaşa Blv No:167, Çankaya	3287669	3993466	26	8
+Yenişehir Halk Kütüphanesi	Yenişehir	2964958	4026178	26	3
+Hatice Müberra Konuk Kütüphanesi	Velibaba Mahallesi, İstanbul	2925708	4090219	26	7
+Iznik Halk Kutuphanesi	Konak Çarşısı A Blok, İznik	2972230	4043079	26	8
+Mustafa Pasa Kutuphanesi	Mustafa Pasa Camisi, Gebze Kocaeli	2943091	4080185		7
+Gebze Coban Mustafa Pasa Kutuphanesi	Kızılay Cd. No:2, Gebze	2943193	4079770	26	9
+Ömer Faruk Toprak Halk Kütüphanesi	Lemi Atlı Sk. 20/A, Kadıköy	2909469	4096466	26	9
+Özel Büyük Kutup Yıldızı Anaokulu	Gümüş Sokağı No:12, Ataşehir	2911015	4098004	10	8
+Bostancı Serap Sedat Çocuk Kütüphanesi	Vukela Caddesi 15, Kadıköy	2909445	4095649	26	8
+Yüzüncü Yıl Atatürk Müzesi ve Kütüphanesi	Prof. Dr. Necmettin Erbakan Cd No: 101, Ataşehir	2912527	4097829	26	8
+Ahmet Süheyl Ünver Kütüphanesi	Haldun Alagaş Spor Kompleksi, Alemdağ Cd D:167, Ümraniye	2910471	4102481	26	8
+Ümraniye Akyakapark Kütüphanesi	saray, küçüksu caddesi no7 34768 Ümraniye, istanbul	2911263	4103376	26	7
+Maltepe İlçe Halk Kütüphanesi	Orhan Gazi Caddesi 8/1, Maltepe	2914567	4091843	26	9
+İstanbul Medipol Üniversitesi Güney Kampüsü Kütüphanesi	Göztepe Mahallesi, Atatürk Cd. No:20, 34815 Beykoz/İstanbul, Türkiye	2908763	4108780		7
+NGBB Kütüphanesi	Nezahat Gökyiğit Botanik Bahçesi, Ataşehir	2911839	4099628	26	7
+Beykoz Belediyesi Çayır Kütüphanesi	no 1, İstanbul	2908594	4114578	26	3
+Yesilvadi Kütüphane	Yesilvadi, Istanbul	2912616	4102822	33	7
+Gebze Teknik Üniversitesi Kütüphane	Çayırova Mahallesi, Kocaeli	2936698	4080880		7
+Çamlık Kütüphanesi	1 Akasyalı Sk, Pendik	2928699	4092512	26	7
+Kutuphane - Gedik Üniversitesi	Kurtköy, İstanbul	2927681	4091640		7
+Osmangazi Millet Kütüphanesi	Sevin Sok. No:2, Ümraniye	2916168	4101154	26	7
+İstanbulensis Kütüphanesi	Gençlik Merkezi, Pendik Caddesi 44, Sultanbeyli	2929994	4095323	26	8
+Sultanbeyli Ilce Halk Kutuphanesi Mudurlugu	Nazlıçayır Sk. No:6/2, Sultanbeyli	2928092	4095513	26	7
+Maltepe Üniversitesi Kütüphanesi	Maltepe Ünv. Marmara Eğitim Köyü	2918797	4096009	26	9
+IBB Fatma Aliye Kutuphanesi	Reşadiye Caddesi & 145. Sokak, Çekmeköy	2923806	4105297	26	8
+T.c İstanbul Rumeli Üniversitesi Kütüphanesi	irü, Alibahadır Köyü	2922370	4119997	33	7
+Işık Üniversitesi Kütüphanesi	Şile	2956433	4116909	26	3
+Etimesgut Belediyesi Halk Kütüphanesi	Ertuğrulbey Caddesi ve Orhan Bey Caddesi Kesişimi, Etimesgut	3263888	3997677	26	7
+Kızılcahamam Halk Kütüphanesi	Cumhuriyet Cd. No:10, Kızılcahamam	3264619	4046968	26	8
+Kızılcahamam Halk Kütüphanesi	Yenice Mahallesi, Kızılcahamam	3264144	4046953		7
+Kahramankazan İlçe Halk Kütüphanesi	İçviran Sok Kazan Halk Eğitim Merkezi Binası No:10 Kazan Merkez, Kahramankazan	3268744	4021571	26	8
+ON&FF Kütüphane Cafe	ŞEHİT OSMAN AVCI MAH, Malazgirt 1071. Cd. NO:42, Etimesgut	3265554	3998454	2	7
+Yeni nesil kütüphane	Şht. Kaymakam Fatih Safitürk Bulvarı 116/1A, Yenimahalle	3268991	3998281	10	8
+Yeni nesil kütüphane	Şht. Kaymakam Fatih Safitürk Bulvarı 116/1A, Yenimahalle	3269756	3999234	10	8
+KR Ders ve Kütüphane	2412. Sk. No:10, Yenimahalle	3269001	3998092	10	3
+Güdül İlçe Halk Kütüphanesi	İnkılap Caddesi 1, Güdül	3224566	4021017	26	7
+Mehmet Akif Ersoy İlçe Halk Kütüphanesi	Halil Şıvgın Sk. No:5, Beypazarı	3191944	4016476	26	8
+Ayaş İlçe Halk Kütüphanesi	Dispanser Sk. No:5, Ayaş	3233189	4001558	26	7
+Sincan Torekent Halk Kutuphanesi	330. Sk. No:18 D:3, Sincan	3255761	3999028	26	3
+Gölcük İlçe Halk Kütüphanesi	690. Sk. No:3, Gölcük	2982015	4070033	26	3
+Erdoğan Salman Halk Kütüphanesi	Denizciler Caddesi 115/a, Derince	2982872	4075705	26	9
+Bolu Il Halk Kutuphanesi	Stadyum Cd. No:2/A, Bolu	3160647	4073358	26	9
+Saü Kütüphane	Sakarya Serdivan	3033214	4074161		7
+Sakarya Üniversitesi Merkez Kütüphanesi	Sakarya Üniversitesi Kütüphane ve Dokümantasyon Dairesi Başkanlığı, Serdivan	3033203	4074168	26	9
+Kutup TercÜMe BÜRosu	Başak Plaza, 1392. Cd No:1 D:27, Yenimahalle	3274879	3998542		7
+BAİBÜ Kütüphanesi	Bolu	3152097	4071595	26	3
+Hamidiye Kultur Merkezi Kutuphanesi	Hamidiye Mah. Ulubatlı Hasan Cad, Çekmeköy	2918977	4102226		7
+Altındağ İlçe Halk Kütüphanesi	1962. Sk. No:45, Altındağ	3294859	3996988	26	3
+Altındağ Belediyesi Karapürçek Mahalle Kütüphanesi	406. Cadde No:12/1, Altındağ	3296628	3997225	26	7
+Keçiören Belediyesi Kütüphaneleri	Keçiören	3286803	3997863	10	3
+Keçiören Cemil Meriç Ilçe Halk Kütüphanesi	Basın Caddesi 182, Keçiören	3284714	3997919	26	9
+Sağlık Bilimleri Üniversitesi Gülhane Prof.Dr. Fuat Sezgin Kütüphanesi	Şehit Veli Kara Caddesi 10, Keçiören	3283606	3998127	26	9
+Engelli E Kütüphanesi	Keçiören	3286373	3998385	26	3
+KEÇİÖREN FATİH KÜTÜPHANES	Tepebaşı Mah. Fatih Cad. Tepebaşı Ağız ve Diş Hastanesi 000000, ANKARA	3286491	3998508	13	7
+Ankara Üniversitesi Keçiören Kampüsü Kütüphane	Keçiören	3286218	3999643	26	3
+Pursaklar İlçe Halk Kutuphanesi	Alaattin Keykubat Cd. No:4 D:06145, Pursaklar	3290377	4003713	26	8
+Akyurt İlçe Halk Kütüphanesi	Nurettin Cankurtaran Cd. No:27/1, Akyurt	3308078	4012967	26	8
+Çankırı Karatekin Üniversitesi Merkez Kütüphanesi	Cankiri	3362038	4062125		3
+Uçak Kütüphane	Esentepe Cd. No:54, Çankırı	3363435	4059451	26	8
+Tren Kütüphane	Otoyol, Çankırı	3361608	4059583	26	7
+Çankırı İl Halk Kütüphanesi	Atatürk Bulvarı 11, Çankırı	3361615	4060004	26	9
+Kırmızı Kütüphane	MERVE APT, İsfendiyar Sk. NO22, Çankırı	3361052	4060184	26	7
+Çorum İl Halk Kütüphanesi	Mimar Sinan 3. Cd, Çorum	3494957	4052917	26	8
+Hitit Kütüphane	Hitit Üniversitesi Kuzey Kampüsü Sosyal Yaşam ve Kültür Merkezi, Çorum	3498192	4056977	26	9
+Amasya Sultan Bayezid Kütüphanesi	Bayezidhan Konak, Gani Sokak 4, Amasya	3583624	4066700	26	7
+Kütüphane Yenimahalle Ankara	Aşağı Yahyalar Mh. 990. Sokak No:1-211 A-B-CN:211/A, Ankara	3277596	3998399	17	7
+Amasya Beyazıt Kütüphanesi	M.K.P. Cad. Hacı Ilyas Mah. No:5 II. Sultan Bayezid Külliyesi, Amasya	3582629	4065030	26	9
+Amasya Beyazıt Kütüphanesi	M.K.P. Cad. Hacı Ilyas Mah. No:5 II. Sultan Bayezid Külliyesi, Amasya	3583333	4064999	26	7
+Amasya Bayezid Yazma Eserler Kutuphanesi	Mustafa Kemal Paşa Cd, Amasya	3582638	4065015	26	7
+Mecitozu Ilce Halk Kutuphanesi	Şht. Mustafa Eker Cd. No:44, Mecitözü	3529944	4052013	26	8
+Göynücek İlçe Halk Kütüphanesi	Atatürk Caddesi 14, Göynücek	3552390	4039790		8
+Kutup ÇEyİZ	513. Cd. no:9, Yenimahalle	3279080	3996852	33	3
+Kocaeli Üniversitesi Kütüphanesi	umuttepe, İzmit	2991931	4082727	26	8
+Kocaeli Üniversitesi Kütüphanesi	Kocaeli Üniversitesi Umuttepe Kampüsü	2992161	4082156		7
+İbni Sina Kütüphanesi	Baki Komsoğlu Bul, İzmit	2991833	4082571	26	8
+Turan Gunes Halk Kutuphanesi	Karakol Cd. No:38, Kandıra	3015084	4106724	26	7
+Sakarya İl Halk Kütüphanesi	Sakarya Cd. No:176/A, Erenler	3041255	4076264	26	9
+Karasu Ilce Halk Kutuphanesi	İncilli Mah. Belediye İş Hanı, Karasu Merkez, Karasu, Sakarya	3069114	4109404	26	7
+Ferizli İlçe Halk Kütüphanesi	Kemalpaşa, Şht. Hakan Bayram Cd. No: 4D, 54150, Ferizli	3048436	4094021	26	9
+Kocaeli Büyükşehir Belediyesi SEKA Kütüphanesi	İzmit	2990868	4076152	26	3
+Alev Alatlı Kütüphanesi	Park İçi Yolu, İzmit	2993695	4076029	26	7
+Faik Baysal Kütüphanesi	Adapazarı	3039157	4077194	26	3
+Sakarya İl Özel İdare Kütüphanesi	Kentpark , SAKARYA, Adapazarı	3039196	4077193	26	7
+Sabancı Kültür Sitesi Kütüphanesi	Kocaeli, İzmit	2993224	4076023	26	7
+Uyanık Kütüphane İzmit	Alemdar Cd. No:16, İzmit	2992879	4076289	26	9
+Fakülte Kocaeli (Yeni Nesil Kütüphane)	Ömerağa mah. Fethiye cad kat4, Vakıf iş hanı, İzmit	2992624	4076403	26	7
+Nazmi Oğuz Çocuk Kütüphanesi	Hacı Kasım Sk. No:3, İzmit	2992519	4076604	26	7
+Şekerpınar Toki İrşat Camii Kütüphanesi	Şekerpınar, İzmit	3000024	4077453	26	7
+Uyanık Kütüphane Kaptan	Sarı Leylak Sk. No:1/C, İzmit	2997710	4077597	26	9
+İzmit Belediyesi Leyla Atakan Şehir Kütüphanesi	Ömerağa mahallesi belsa sokak, Kocaeli	2992917	4076457	26	7
+Adapazarı Belediyesi Kutuphane Mudurlugu Bilgievi	Yuvam Sokak 18, Adapazarı	3039763	4077702		8
+Hendek Atatürk İlçe Halk Kütüphanesi	Kemaliye Mahallesi, Cumhuriyet Meydanı Cad. No:4/A, Hendek	3074352	4079684	26	8
+AKM Kütüphane	Atatürk Kültür Merkezi, Ereğli	3141515	4128302	26	7
+Safranbolu Uyanık Kütüphane	Emek mahallesi ıhlamur cadesi akarsu apartmanı no 32/A, Safranbolu	3267445	4124889	26	7
+Fakülte Kütüphane Karabük	Yıldız Life Premium, 1025 Sok No:2, Karabük	3265846	4121665	26	7
+Düzce İl Halk Kütüphanesi	Rıhtım Sk. No:3 81000, Düzce	3115431	4083810	26	9
+Kutup Soğutma	Şerefiye Mahallesi Cumhuriyet Sokak 17/A	3116210	4084027	33	7
+Karabuk Universitesi Kamil Gulec Kutuphanesi	Karabük	3265747	4120816	26	4
+Ilgaz Halk Kütüphanesi	Ilgaz	3362323	4092561	26	3
+Düzce Belediyesi Millet Kütüphanesi	kültür mahallesi, düzce	3115690	4084114	26	7
+Tosya Ilçe Halk Kütüphanesi	Tosya	3403777	4101474		3
+Vezirköprü Kütüphanesi	200. Sk. No:41, Vezirköprü	3545797	4114395	26	3
+Belediye Kütüphanesi	Vezirköprü Kültür Merkezi	3546983	4114096	26	7
+Vezirköprü Çocuk Kütüphanesi	Orgeneral Faruk Cömert Parkı, Vezirköprü	3547137	4113690	26	7
+Bogazkale 100. Yıl İlçe Halk Kütüphanesi	Boğazkale	3460843	4002150	26	3
+Bülent Ecevit Üniversitesi Ereğli Eğitim Fakültesi Kütüphanesi	Ereğli	3145463	4126239	26	3
+Kastamonu Üniversitesi Merkezi Kütüphanesi	Kastamonu Üniversitesi Merkez Kütüphanesi Merkez	3377626	4133454	26	9
+Kastamonu Üniversitesi Merkezi Kütüphanesi	Kastamonu Üniversitesi Merkez Kütüphanesi Merkez	3377730	4142301	26	9
+Bilgehan Bilgili Merkez Kütüphanesi	Kastamonu	3376432	4143600		3
+Madenli Halk Kütüphanesi-Arsuz	Arsuz	3598635	3645894	26	3
+Kütüphanem	harbiye, Yeşilpınar Belediyesi	3611387	3613828	26	7
+Akademi Kütüphane	Şehit Ali Karadal Caddesi 15, Defne	3615123	3618729	2	9
+Merzifon İlçe Halk Kütüphanesi	Kolordu Sk. No:27, Merzifon	3546160	4088102	26	9
+Gümüşhacıköy İlçe Halk Kütüphanesi	Gümüşhacıköy	3521483	4087288	26	3
+Prof. Dr. Durmuş Günay Kütüphanesi	Zonguldak Bülent Ecevit Ünv. Yolu No:13	3176279	4144884	26	8
+Devrek İlçe Halk Kütüphanesi	Özel İdare Hükümet Meydanı Sitesi, Müstakimler Köyü/ Devrek, Zonguldak	3178498	4145112	26	8
+Kastamonu Üniversitesi Eğitim Fakültesi Kütüphanesi	Kastamonu	3378039	4138638	10	3
+Bahcesehir Koleji Kutuphanesi	Belen	3614841	3653094	26	4
+İskenderun Teknik Üniversitesi Kütüphanesi	İskenderun Teknik Üniversitesi	3615707	3657737		7
+İskenderun Teknik Üniversitesi Merkez Kütüphanesi	İskenderun Teknik Üniversitesi Merkez Kampüs, Hatay	3615621	3658215		7
+Ninova Proaktif kütüphane	SAVAŞ MAHALLESİ ŞEHİT PAMİR CADDESİ 98, 1. Sk. NO:4, İskenderun	3617068	3658784	26	8
+مكتبة النهضة Diriliş kırtasiye ve kütüphane	Azerbaycan caddesi, Reyhanlı	3656030	3625756	33	8
+Kumlu İlçe Halk Kütüphanesi	Saçar Caddesi 15, Kumlu	3645695	3636446	26	8
+Zeka Kütüphane	26.Sk No: 41/B, İskenderun	3621819	3663745	26	3
+Tarihi Cocuk Kutuphanesi	Kilis	3711950	3671719	26	3
+Kilis Il Halk Kutuphanesi Mudurlugu	Ekrem Çetin Mah., Alaeddin Yavaşça Kültür Merkezi İçinde, Kilis	3709935	3672310	26	9
+Zile İlçe Halk Kütüphanesi	İslim Sokak 1, Zile	3588377	4030061	26	9
+Korkut Ata Üniversitesi Merkez Kütüphane	Fakiusagi Mah, Osmaniye	3622107	3703965		7
+SİGma KÜTÜPhane	Hasan İkiz Cd. Sitesi A Blok, Dörtyol	3622407	3683511	26	7
+dörtyol ilçe halk kütüphanesi	numune evler mahallesi, HATAY-DÖRTYOL	3622386	3683235	26	7
+Hypatia Kütüphane	Numune Evler Mahallesi Hanifi Bosso Caddesi Bina No:1 Kat:1 Daire:2, Dörtyol	3622766	3683509	10	8
+UnİGo KİTap&Cafe KÜTÜPhane	19537. Sk, Osmaniye	3623659	3706310	26	3
+Kutup Sogutma İklimsa	Atatürk Cad, Osmaniye	3624491	3706958	33	8
+Emine Keskiner Il Halk Kutuphanesi	Mahallesi, Osmaniye	3625424	3706924	26	9
+Kahramanmaraş Andırın Şehit Astsubay Ömer Halisdemir İlçe Halk Kütüphanesi	Cumhuriyet Yolu No:4, Andırın	3634858	3757722	26	9
+Tasova İlçe Halk Kütüphanesi	Atatürk Blv. No:27/1, Taşova	3632208	4075932	26	8
+Tekkeköy İlçe Halk Kütüphanesi	Şeyh Zeynettin Caddesi 102, Tekkeköy	3642134	4123711	26	8
+Tekkeköy İlçe Halk Kütüphanesi	Şeyh Zeynettin Caddesi 102, Tekkeköy	3646725	4120853	26	8
+Gop Kütüphane	Tokat	3648073	4033044	21	3
+Göksun İlçe Halk Kütüphanesi	Nevzit Pakdil Bulvar 2D, Göksun	3648351	3802100		8
+Ondokuz Mayıs Üniversitesi Merkez Kütüphanesi	19 Mayıs Ünv. No:60, Atakum	3619000	4136462	26	8
+Omü Merkez Kütüphane Çardak	Atakum	3620914	4136850	26	3
+Petek Kütüphane	Atakum Blv. 18/1	3623060	4137099	26	7
+Zirve Camii Çayevi Ve Kütüphanesi	Atakum	3628346	4132903	8	4
+Samsun İlkadım Atatürk İlçe Halk Kütüphanesi	Atatürk Bulvarı 167, İlkadım	3633453	4129456	26	8
+Gazi İl Halk Kütüphanesi	19 Mayıs Blv. No:23, İlkadım	3633239	4128909	26	8
+Canik İMKB Anadolu Lisesi Kütüphanesi	Canik İmkb Anadolu Lisesi 4.kat, İlkadım	3631262	4128650	10	8
+Ilkadim Ataturk Ilce Halk Kutuphanesi	İlkadım	3631480	4129161	26	3
+Yalı Petek Genç Kütüphane	113. Sk. 1, Atakum	3628703	4133189	26	3
+Kütüphane - Tıp Fak.	Kahramanmaraş Sütçü İmam Üniversitesi Avşar Yerleşkesi,Tıp Fakültesi	3682587	3758678		7
+Sincap Kutuphane Kafe	Hayder bey mh. karasu blv. No:28 FD, Tek Ter Tek zamanlı ticarethane, Onikişubat	3686442	3758476	10	8
+Kahramanmaraş Çocuk Kütüphanesi	Sait Zarifoğlu Blv. No:232, Onikişubat	3691235	3757537	26	9
+Kutup Teknik Soğutma Sunny Skytech Yetkili Servisi	Uzunoluk Cesmesinin Arkasi, Dulkadiroğlu	3692680	3758837	33	7
+Süleyman Çelebi Halk Kutuphanesi	Dulkadiroğlu	3694522	3758161	26	3
+Saçaklızade Halk Kütüphanesi	Dulkadiroğlu	3695012	3757196	26	3
+Gaziantep Matematik Kütüphanesi	Pancarlı, Milli Egemenlik Cd., 27060 Şehitkamil	3734628	3706629	10	8
+Şehitkamil Belediyesi M. Sami Benl Kütüphanesi	Batıkent mah, Gaziantep	3734126	3707471	26	7
+Kütüphane ve Dokümantasyon Merkezi	Gaziantep Üniversitesi	3731177	3703559		7
+Farabi Kütüphanesi	Küçük Hamam Sk. No:9, Çarşamba	3672693	4119550	26	8
+Niksar İlçe Halk Kütüphanesi Müdürlüğü	Çanakçı Sokak 31, Niksar	3694528	4058613	26	7
+Cumhuriyet Üniversitesi Merkez Kütüphane	Cumhuriyet Üniversitesi, Sivas	3702849	3970570		7
+Ziyabey Kütüphanesi	Nalbantlarbaşı Caddesi 3, Sivas	3701953	3975048	26	9
+Merzifon Halk Kütüphanesi	Cumhuriyet Caddesi, Merzifon	3546112	4087453	26	7
+Şemsi Sivasi Kütüphanesi	36-Tekel Sk No:1, Sivas	3701186	3974628	26	9
+Ünye Kütüphane	Belediye Caddesi 48, Ünye	3728782	4112837	33	9
+Ünye İlçe Halk Kütüphanesi Müdürlüğü	Belediye Cd. :48/4, Ünye	3728782	4112837	26	8
+Kumru İlçe Halk Kütüphanesi	Kılıçlı Sokak 23, Kumru	3726302	4087543	26	8
+Mehmet Akif Ersoy Bebek Kütüphanesi	3 61032. Cd, Şehitkamil	3736086	3706313	26	3
+Gaziantep Buyuksehir Belediyesi Cocuk Kutuphanesi	Mehmet Emin Kılıçkale Cd, Şahinbey	3736456	3706373	26	8
+Gaziantep Münif Paşa İl Halk Kütüphanesi	Atatürk Blv. No:121, Şahinbey	3737045	3706127	26	8
+مكتبة عنتاب Gaziantep Kütüphanesi	Çerkez Sokak 30, Şahinbey	3738359	3706332	26	8
+Sahinbey Ilce Halk Kutuphanesi	Mehmet Ali Kaya Alp Sk. NO:1, Şahinbey	3738416	3705853	26	7
+Beü İbn-i Sina Kampüsü Kütüphanesi	Kozlu	3170211	4141498	26	3
+Bartın Üniversitesi Merkez Kütüphane	H73R+35 Kutlubeyyazıcılar, Bartın Merkez/Bartın	3228994	4155260		8
+AmasraNet İnternet & Bilgisayar (Digital Kütüphane)	Tahir Hoca Caddesi 5/d, Amasra	3238677	4174725	26	8
+Taşköprü İlçe Halk Kütüphanesi	Kara Sait Sk. No:2, Taşköprü	3421553	4151097	26	8
+Gençlik Kütüphanesi	merveşehir mahallesi, gaziantep	3739067	3709580	26	7
+Oğuzeli Belediyesi Kütüphane Ve Eğitim Merkezi	Bulduk Mah, Oğuzeli	3751066	3696561	26	8
+Çaycuma Ilçe Halk Kütüphanesi	Çaycuma	3208189	4141662		3
+Nizip Halk Kutupanesi	Mektep Sokak 6, Nizip	3779065	3701015	26	8
+Sadrazam Mehmet Paşa Kütüphanesi	Somuncubaba Blv, Darende	3748725	3856627	26	8
+Divriği İlçe Halk Kütüphanesi	Mercantepe, Mercantepe Sk, Divriği	3811489	3936739		8
+Malatya Yazihan ilçe halk kütüphanesi	Yazıhan	3818029	3859459	26	3
+Milletin Kütüphanesi	İnönü Virajı, Yeşilyurt	3828624	3834832		8
+Uyanık Kütüphane Malatya	Hatipler sokak no:16, Yeşilyurt	3827350	3834224	26	8
+Besni İlçe Halk Kütüphanesi	Yeni Besni Mahallesi\n	3786959	3768686	26	9
+Halfeti Kütüphanesi	Aydın Güven Gürkan Caddesi 8, Halfeti	3794472	3722712	26	8
+Kahta İlçe Halk Kütüphanesi	Ahmet Aydın Caddesi No:33, Kahta	3862096	3778503	26	9
+Şanlıurfa Il Halk Kütüphanesi	Haliliye	3878430	3715350	26	3
+İl halk kütüphanesi	Aslan Sokak No:6 D:g, Gümüşhane	3948329	4045963	26	8
+İl Halk Kütüphanesi	Cengiz Topel Cd. No:38, Haliliye	3878910	3716084	26	7
+Prof. Dr. Abdülkadir Karahan Kütüphanesi	Prf. A. Kadir Karahan Cd. No:17, Haliliye	3880478	3717676	26	9
+Elazığ İl Halk Kütüphanesi	Bosna Hersek Bulv. No:35, Elazığ	3922267	3867107	26	8
+Harran Universitesi El Battani Kutuphanesi	Haliliye	3899599	3716956	26	3
+Mehmet Uzun Kent Kütüphanesi	Yenişehir	4021836	3790664	26	3
+Diyarbakır Esma Ocak Çocuk Kütüphanesi	Kurtismail Paşa 3. Sokak 15, Yenişehir	4022392	3791290	26	9
+Diyarbakır Yazma Eser Kütüphanesi	Avlusu- Mesudiye Medresesi, Cami Kebir, Pirinçler Sk, Ulu Camii Yolu, Sur	4023592	3791284	26	7
+Elazığ Fırat Üniversitesi Kütüphanesi	Rektörlük Kampüsü, Elazığ	3918868	3867374	26	9
+Kutupak Ambalaj	Hilalkent mahallesi 408 sokak no 3/B ELÂZIĞ	3913013	3864879		7
+Nevrada Kütüphanesi	Elazığ	3916631	3866182	26	3
+Tunceli Belediyesi Halk Kütüphanesi	Tunceli	3954643	3910676	26	3
+Bismil El-Cezerî Kütüphânesi	Öğretmen Evi Karşısı Dicle Plaza Kat:1, Diyarbakır	4066291	3784722	26	7
+Mardin İl Kütüphanesi	MeydanBaşı, Mardin	4075446	3731602	26	7
+Ergani İlçe Halk Kütüphanesi	Şafak Sk. No:9, Ergani	3976104	3826928	26	9
+Şehit Şenay Aybüke Yalçın İl Halk Kütüphanesi	Yaşar Kemal Cd. No:6, Batman	4112658	3788993	26	9
+Prof. Dr. Aziz Sancar Kutuphanesi	Mahabad Blv, Kayapınar	4015582	3793723	26	8
+Diyarbakır Prof. Dr. Fuat Sezgin İl Halk Kütüphanesi	Mahabad Blv No:55, Kayapınar	4015593	3793726	26	8
+Koyulhisar Halk Kütüphanesi	CamiKebir Mah, Koyulhisar	3783090	4030077	26	7
+Ordu Üniversitesi Merkez Kütüphanesi	Ordu Üniversitesi Rektörlüğü Cumhuriyet Yerleşkesi, Altınordu	3797083	4097445	26	9
+Kurucaşile Halk Kütüphanesi	Kütüphane Sk, Kurucaşile	3272058	4184338	26	9
+75. Yil Ilce Halk Kutuphanesi	Osmangedikali caddesi no:6, Bulancak	3823613	4093784	26	7
+Öğretmen Hüseyin Hüsnü Tekışık Kütüphanesi	Giresun Üniversitesi Güre Kampüsü	3832288	4091529		7
+Giresun Üniversitesi Merkez Kütüphanesi	Giresun	3832291	4091535	26	3
+Rıza Nur Kütüphanesi	Gazi Cd. No:40, Sinop	3515705	4202129	26	9
+Sinop Dr. Rıza Nur Kütüphanesi	Yeni Mh. Enver Bahadır Cd. MERKEZ/SİNOP	3515678	4202149	13	7
+Kütüphane Çay Bahçesi	No:, Kurt İsmail Paşa 3. Sk. No:26, Yenişehir	4021917	3791753	2	8
+Ofis Kütüphanesi	Ofis, Diyarbakır	4022330	3791843	33	7
+Alaçam İlçe Halk Kütüphanesi	Yeni Cami Mah. Bafra Cad, Sakarya Sk. No:13/2, Alaçam	3559943	4160841	26	8
+Boyabat Yusuf Kemal Tengirşek İlçe Halk Kütüphanesi	Kumluk Mah. Çorak Cad. Boyabat Merkez/Sinop	3477091	4146421	26	7
+Lice ilçe Halk Kütüphanesi	kelvan mah, diyarbakir lice	4064880	3846278		7
+Kiğı İlçe Halk Kütüphanesi	Kiğı, Bingöl/Kiğı	4034933	3931420	26	7
+Bingöl Üniversitesi Selahaddin-i Eyyubi Kütüphanesi	Aydınlık Caddesi 1, Bingöl	4049247	3889970	26	9
+Bingöl Üniversitesi Myo Kütüphanesi	Bingöl Üniversitesi Meslek Yüksek Okulu	4049779	3888438	33	7
+Silvan İlçe Halk Kütüphanesi	Diyarbakır	4100847	3813949	26	3
+Refahiye Ilce Halk Kutuphanesi	Şehit Mete Sertbaş Caddesi No: 8/3, Refahiye	3876904	3989991	26	9
+Keşap İlçe Halk Kütüphanesi	Ismank Sk, Keşap	3851601	4091366	26	8
+Güce İlçe Halk Kütüphanesi	Çayırhan Sokak 5, Güce	3880798	4089352		9
+Alucra Anadolu İmam Hatip Lisesi Osman Erilli Kütüphanesi	İğdecik Küme Evler 54A, Alucra	3884795	4039996	10	8
+Maçka İlçe Halk Kütüphanesi	Prof. Dr. Saadettin Güner Cd. No:2, Maçka	3961398	4081047	26	9
+Erzincan İl Halk Kütüphanesi	Vali Recep Yazıcıoğlu Caddesi 34, Erzincan	3949081	3975263	26	8
+Tirebolu Temel Gündoğdu İlçe Halk Kütüphanesi	Amiral Şükrü Okan Cd. No:28, Tirebolu	3881220	4100658	26	9
+Görele İlçe Halk Kütüphanesi	Yeşiltepe Mahallesi No:5/4, Giresun	3899474	4103419	26	7
+Osmanlı Camii Çay Salonu ve Kütüphanesi	Piknik Alanı Yolu, Semt Sahası Yanı, Boztepe, Trabzon	3972861	4099665	2	7
+Ahmet Hilmi İmamoğlu Kütüphanesi	Karadeniz Teknik Üniversitesi Fatih Yerleşkesi, Akçaabat	3960980	4101075	26	7
+Öz Kutup Yıldızı Özel Eğitim Ve Rehabilitasyon Merkezi	Çiğdem Apt, Çiğdem Sk. No.19, Ortahisar	3969791	4099946	10	9
+Faik Ahmet Barutcu Kutuphanesi	Karadeniz Teknik Üniversitesi Kanuni Kampüsü, Ortahisar	3977204	4099787	26	9
+Altınordu Ilçe Halk Kütüphanesi	Zübeyde Hanım Cd, Altınordu	3788729	4097834	26	9
+Ordu Büyükşehir Belediyesi Ulu Camii Halk Kütüphanesi	299. Sk. No:6, Altınordu	3789594	4098048	26	3
+Ordu Gazi İl Halk Kütüphanesi	Ordu Kültür Sanat Merkezi Gazi İl Halk Kütüphanesi ORDU, Altınordu	3790492	4098310	26	8
+Rteü İlahiyat Fakültesi Kütüphanesi	Zihni Derin Yerleşkesi, Rize	4049470	4103605	26	9
+Güneysu İlçe Halk Kütüphanesi	Merkez Mah. Yusuf Hoca Cad, Güneysu	4061319	4097718	26	7
+Rize İl Halk Kütüphanesi	Cumhuriyet Cd. No:246, Rize	4052510	4102517	26	8
+Çayeli İlçe Halk Kütüphanesi	Eskipazar Mahallesi, Muhammet Yüce Sk. No:1, Çayeli	4071885	4108568	26	8
+Katolik Kilisesi - Çocuk Kütüphanesi	Giresun	3838921	4091895	9	3
+Katolik Kilisesi - Çocuk Kütüphanesi	38. Sokak 34, Giresun	3844049	4090974	9	8
+Giresun İl Halk Kütüphanesi	Gazi Cad. No:153, Giresun	3839188	4091600	26	7
+125 Yil Kutuphanesi	Zeytinlik Sk. No:13, Giresun	3839120	4091946	26	9
+Ardeşen İlçe Halk Kütüphanesi	Merkez Mah. Atatürk Cad. Öğretmen Nuri Kıralioğlu Sok. No: 3, D:1, Ardeşen	4099179	4119268		9
+Fındıklı İlçe Halk Kütüphanesi	Cumhuriyet Cad, Fındıklı	4114737	4126432	26	8
+Nusaybin İlçe Halk Kütüphanesi	Devrim Mahallesi, Nisibis	4121844	3707778	26	7
+Kütüphane Nusaybin Mardin	Devrim Mh. Köprü Sokak No:27, Mardin	4121862	3707840	17	7
+Midyat Halk Kütüphanesi	Mardin Blv. No:37, Midyat	4134235	3742414	26	9
+Kozluk İlçe Halk Kutuphanesi Santiyesi	Yukarigunesli mah, Batman	4150441	3817507	26	7
+Sason İlçe Halk Kütüphanesi	Sason, Batman	4141225	3833723	26	7
+Ziraat Fakültesi Kütüphanesi	ziraat fakültesi, siirt	4184535	3797068	26	7
+Varto Kültür Merkezi/ Halk Kütüphanesi	Varto	4144831	3917760	26	3
+Habib Baba Kütüphanesi	Yeğen Ağa, Gölbaşı Cd. No:26, Palandöken	4128019	3991189	26	7
+Bitlis İl Halk Kütüphanesi	Cumhuriyet Caddesi 29, Bitlis	4211219	3841092	26	7
+Prof. Dr. Fuat Sezgin Kütüphanesi	Atatürk Üniversitesi, Erzurum	4124569	3989735		7
+Merkezi Kütüphane	Atatürk Üniversitesi, Erzurum	4124557	3990105		7
+Hizan ilçe halk kütüphanesi	Kültür Caddesi 20, Hizan	4254733	3814090	26	7
+Sirnak Universitesi Merkez Kutuphanesi	Yoğurtçular, Şırnak	4242746	3750513	10	8
+Erzurum İl Halk Kütüphanesi	Ömer Nasuhi Bilmen Mahallesi, Erzurum	4127459	3990223	26	7
+Erzurum İsmail Saib Sencer İl Halk Kütüphanesi	Farabi Bulvarı 6, Yakutiye	4125942	3991329	26	8
+İsmail Saip Sencer İl Halk Kütüphane	Ömer Nasuhi Bilmen, Farabi bulvarı No:2 25100, Erzurum	4125182	3991275	26	7
+Erzurum Teknik Üniversitesi Merkez Kütüphanesi	Havalimanı Yol 4 Km, Yakutiye	4123582	3991746	33	7
+Bilgi Kütüphanesi	Erciş	4336180	3902810	26	3
+Ağrı İl Halk Kütüphanesi	Cumhuriyet Cad, Ağrı	4305376	3972352	26	8
+Muradiye İlçe Halk Kütüphanesi	154. Sk. No:22, Muradiye	4375870	3898880	26	3
+Yuzuncu YIL Universitesi, Kutuphane DOK	Ferit Melen Merkez Kutuphanesi, Zene Kampusu, Van	4337544	3850821	26	7
+Edremit Halk Kütüphanesi	İpekyolu	4341326	3848180	21	3
+Van İl Halk Kütüphanesi	Şerefiye Mahallesi, İpekyolu	4340072	3850253	26	8
+Uykusuz Kutuphane ve Matematik Atolyesi	Atatürk Blv. No:17, 08200, Arhavi	4131108	4135402	26	8
+Kars Atatürk Çocuk Kütüphanesi	Kars	4309336	4060668	26	4
+Kütüphane - Kent Park	Kent Park, Van	4337919	3850005	26	7
+İaal Kütüphane	Ismet Alkan Anadolu Lisesi, Yuksekova	4427583	3756981	26	7
+Artvin Çoruh Üniversitesi Merkez Kütüphanesi	Artvin	4183424	4118388	26	3
+Artvin İl Halk Kütüphanesi	Halkevi Cd. No:1, Artvin	4181690	4117893	26	8
+Yusufeli İlçe Halk kütüphanesi	Recep Tayyip Erdoğan Cd. No:12, Yusufeli	4152172	4081079	26	9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_52_79 3_52_80 3_51_80 3_53_79 3_55_76 3_60_75 3_59_81 3_84_74 3_56_76 3_57_73 3_53_78 3_53_81 3_79_82 3_78_80 3_54_76 3_53_83 3_61_73 3_53_82 3_52_83 3_56_73 3_59_72 3_59_73 3_58_81 3_57_82 3_58_75 3_58_73 3_74_73 3_65_79 3_58_72 3_60_72 3_70_82 3_60_74 3_63_73 3_64_72 3_65_72 3_64_73 3_73_75 3_62_73 3_67_72 3_68_73 3_69_73 3_74_74 3_70_73 3_54_75 3_54_74 3_54_73 3_70_77 3_64_75 3_73_82 3_56_75 3_63_76 3_59_74 3_54_77 3_53_77 3_54_79 3_55_79 3_54_80 3_54_81 3_54_78 3_55_74 3_55_75 3_55_77 3_55_78 3_56_74 3_57_75 3_57_76 3_57_77 3_55_80 3_56_77 3_57_78 3_57_80 3_57_81 3_56_80 3_56_79 3_57_79 3_57_74 3_58_80 3_64_83 3_55_81 3_72_72 3_67_82 3_59_76 3_82_79 3_56_82 3_75_75 3_69_75 3_54_82 3_85_82 3_55_82 3_55_83 3_60_81 3_61_77 3_54_83 3_82_82 3_58_82 3_61_81 3_58_74 3_59_75 3_61_74 3_63_75 3_63_74 3_65_75 3_61_75 3_58_77 3_60_76 3_59_78 3_59_77 3_60_79 3_62_77 3_61_79 3_62_78 3_63_78 3_63_77 3_62_76 3_63_79 3_64_79 3_60_78 3_64_76 3_65_76 3_66_74 3_65_80 3_71_74 3_68_75 3_69_74 3_67_75 3_65_77 3_67_76 3_68_76 3_70_74 3_69_76 3_69_77 3_71_73 3_71_77 3_70_76 3_81_82 3_66_77 3_68_77 3_67_77 3_68_78 3_66_78 3_70_79 3_70_78 3_67_79 3_66_79 3_59_80 3_59_82 3_61_80 3_63_80 3_63_81 3_82_75 3_66_80 3_67_81 3_69_81 3_68_81 3_71_81 3_61_82 3_62_81 3_62_82 3_63_82 3_65_82 3_64_81 3_71_72 3_77_74 3_72_73 3_73_72 3_72_74 3_71_79 3_71_80 3_72_80 3_72_82 3_72_78 3_73_80 3_71_83 3_73_73 3_73_74 3_73_76 3_76_81 3_74_76 3_74_79 3_74_81 3_70_81 3_74_82 3_64_82 3_75_73 3_75_74 3_76_73 3_76_76 3_76_75 3_77_75 3_78_76 3_78_77 3_77_73 3_79_74 3_80_75 3_78_75 3_80_74 3_81_74 3_78_79 3_79_79 3_81_75 3_80_76 3_75_81 3_67_83 3_70_83 3_70_84 3_69_82 3_80_77 3_82_76 3_78_81 3_78_82 3_79_81 3_77_82 3_75_82 3_80_81 3_82_81 3_82_74 3_82_77 3_83_75 3_86_79 3_87_80 3_87_79 3_88_79 3_85_74 3_86_76 3_83_81 3_86_81 3_83_82
+Şişko Tantuni	Kushimoto Sk, Yenişehir	3459591	3678168	1	9
+NaN Şişhane	Meşrutiyet Cd. No:102a, Beyoğlu	2897227	4102803	1	9
+The Marmara Şişli	Mecidiyeköy, Ortaklar Cd. No:30, Şişli	2899704	4106334	4	9
+Şişçi Hasan	Aydınlıkevler mahallesi yeni sanayi sitesi, 6. Sk. No:27, Burdur	3031249	3774561	1	9
+Sis House	Koru Mahallesi 2432. Cad. Arcadium Alışveriş Merkezi D:192/209, Çankaya	3268576	3988296	1	9
+Şişarka Meyhane Alaçatı	Kemalpaşa Caddesi 97, Çeşme	2637780	3828506	1	9
+Sisus Hotel Çeşme	4137. Sokak, Çeşme	2631469	3835386	4	9
+Şişci Mehmet 2	Ünsal mah. Mustafa Haşmet cad, 5092. Sk. pamukkale apt no:23, Kepez	3063794	3693200	1	9
+Mitsubishi Klima Sistemleri	Değirmenönü Caddesi 28, Muratpaşa	3071555	3688604		9
+Sisci Sebonun Yeri	İç Kapı No:Z1, Lara Cd. No:215, Aksu	3081635	3692081	1	9
+Şişçi Yaşar'ın Yeri	Atatürk Cd. no 107, Selçuk	2736989	3795046	1	9
+Petek Çöp Şiş	Kuşadası Yol Kavşağı, Atatürk Cd, Selçuk	2736831	3794822	1	9
+Resif Eko Sistemleri	1203/11. Sokak 4, Konak	2716352	3842881	33	9
+Memorial Şişli Hastanesi	Kaptan Paşa Mah. Piyale Paşa Bulv, Okmeydanı Cd. No: 4, Şişli	2897237	4106150	5	9
+Sisli Anadolu Lisesi	Paşa Mahallesi, Avukat Cd. No:108, Şişli	2897562	4105533	10	9
+Titanic Comfort Şişli	Operatör Raifbey Sok. No: 40, Şişli	2898880	4105994	4	9
+Ibis Istanbul Sisli	Abide-i Hürriyet Cd No:179, Şişli	2898750	4106281	4	9
+Hamdi Restaurant Şişli	19 Mayıs Cd. No:2, Şişli	2898936	4106113	1	9
+Avantgarde Collection Şişli	İstiklal Sokağı No:3-5/1, Şişli	2898998	4106339	4	9
+Şişli Down Cafe	Cemal Sururi Sokak 6, Şişli	2900060	4107037	1	9
+Girgin Bilgisayar Sistemleri	Tüccar Abdurrahman Sk. No:6, İnegöl	2951398	4007788	33	9
+Şişçi İbo Konyaaltı Şubesi	600. Sk. No:47, Antalya	3065421	3688009	1	4
+Aras Güvenlik ve Otomasyon Sistemleri	Albay Şefik Cd. No:11/c, Efeler	2784678	3783911	33	9
+Yabanoğlu barkotlu terazi ve sistemleri	Davutpaşa Cd. tim 2 iş merkezi no 187, Zeytinburnu	2891002	4102046		9
+Nicecam Nice Güvenlik Sistemleri	Yüzer Havuz Sk. Perpa Ticaret Merkezi A Blok 8.Kat No:750, Şişli	2896874	4105961	33	9
+Hampton by Hilton Istanbul Sisli	Ergenekon Mah. Dolapdere Cad. No: 9Sisli, Istanbul	2898550	4104869	4	9
+Holiday Inn Istanbul Sisli	Halaskargazi Cd. No:206, Şişli	2898769	4105999	4	9
+İdis İşitme Cihazları - Şişli	No:196A Halaskargazi Caddesi, Şişli	2898739	4105935	33	9
+TRYP By Wyndham Istanbul Sisli	Balçık Tarlası Sk. No:4, Şişli	2898849	4106088	4	9
+Echomar Sisli Imaging and Laboratory	19 Mayıs Cd. No:4, Şişli	2898976	4106066	6	9
+Ag Şişli Hotel and Residence	Ayazma Yolu Sk. No:57, Şişli	2898851	4107038	4	9
+Şişli Mesleki Eğitim Merkezi	Cemal Sururi Sokak 42, Şişli	2900245	4107247	10	9
+Omnikel Isı Ve Enerji Sistemleri	Deri, 6. Cadde No : 55, Uşak	2947684	3861478		9
+Efe İskele Kalıp Sistemleri	Kibar Sokak 5, Tuzla	2936597	4090799	33	9
+Van Sisli Ogretmen Evi	Kazım Karabekir Blv. No:46, İpekyolu	4338857	3849994	4	9
+Setpro Bilişim Hizmetleri ve Güvenlik Sistemleri	7033/1. Sokak 25B, Bornova	2726460	3842710	33	9
+MeŞHur Ortaklar ÇÖP ŞİŞ Aydin	Muğla karayolu üzeri, Efeler	2790346	3772412	1	9
+Pioneer Fevzi Oto Müzik Sistemleri	Zafer Mahallesi Yeni Sanayi Sitesi 2A/7.Blok No:7, Çorlu	2783746	4114603	33	9
+Michelin - Emba Otomotiv - Şişli Euromaster	Halil Rıfat Paşa Mah. Piyale Paşa Bulvarı, Dereboyu 1 Sk. No:24 D:2, Şişli	2897158	4105829	28	9
+MD Ses Işık Görüntü Sistemleri	Giyimkent 18. Sk. 15 a, Esenler	2887299	4107221	33	9
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Ramada Hotel and Suites Istanbul Sisli	Abide-i HÃ¼rriyet Cd, No:160, Şişli	2898443	4106816	4	9
+Radisson Blu Hotel Istanbul Sisli	19 Mayıs Cd. Street No 2, Şişli	2898864	4106165	4	9
+Şişli İlçe Milli Eğitim Müdürlüğü	Güzel Bahçe Sok. No:2, Şişli	2899346	4105235		9
+Otorapor Sisli Oto Ekspertiz Mecidiyekoy	Büyükdere Cd. No: 89, Şişli	2900049	4106695	27	9
+Bilen Bilgisayar ve Güvenlik Sistemleri San.Tic.Ltd.Şti.	Kayışdağı Cad, Cengizhan Sk. Soylu İş Merkezi No:3/5, Ataşehir	2910932	4097929		9
+Vakıfbank Elektronik Bilgi Sistemleri Binası	Dr. Adnan Büyükdeniz Caddesi 4, Ümraniye	2911166	4103292	33	9
+teknodus.com Duşakabin,Tekne,Küvet ve Sauna Sistemleri	Anadolu Caddesi 487A, Karşıyaka	2710517	3847365		9
+Hakiki Haci Baba Tire Sis Kofte	Çırapazarı Sokak No : 8/A, Tire	2773372	3808657	1	9
+Göktaş Branda Çadır Pergola Tente Sistemleri	Kovacılar Sk, Fatih	2895532	4101672	33	9
+Knorr-Bremse Ticari Araç Fren Sistemleri Ltd. Şti.	2 Dikyol Sokak, Kadıköy	2906853	4099270		9
+Asude Yaşam ve Sağlık Merkezi Şişli VIP	Alaattin Elmas Sokağı No:7 İç Kapı No.1, Kağıthane	2897774	4106400	28	9
+Mebadent Sisli Agiz ve Dis Sagligi Poliklinigi	Somer Apt, Büyükdere Cd. No:64C, Şişli	2899690	4106638	6	9
+Cemal Sisman Agiz ve Dis Sagligi Poliklinigi	Türkmenbaşı Blv. No: 66 A, Çukurova	3527255	3704488	6	9
+Akman Aile Kebap Salonu Öz Burdur Şiş	Sakarya Bulvarı 42, Kepez	3067513	3692117	1	9
+Sanita Sağlık Grubu - Şişli Ağız Ve Diş Sağlığı Merkezi	Darülaceze Cd. No :18, Şişli	2897903	4106517	5	9
+T.C. Sosyal Güvenlik Kurumu İstanbul İl Müdürlüğü Şişli Sosyal Güvenlik Merkezi	Küçük Bahçe Sk. No:10, Şişli	2898819	4105689		9
+Sistem A.Ş	Azatbey Sitesi, 2558. Cad. No: 4 D:31A, Çankaya	3268907	3989964		9
+SisMila	1977. Sk. no:7, Muratpaşa	3075581	3685971	2	4
+Sisters	Bartın	3233731	4163529	1	4
+Sistem Otogaz	5694. Sk. No:1, Akdeniz	3464447	3681501	27	4
+Şişci barış	Şelale Caddesi 13, Manavgat	3144524	3678753	1	9
+Şişman Kumru	Gen. Dr. Tevfik Sağlam Cd 68/A-B, Keçiören	3284277	3997246	3	9
+Sistem Alüminyum A.Ş.	3055. Sokak 4, Esenyurt	2862655	4106601		9
+Sista Güzellik	Nisbetiye Mahallesi, Fecri Ebcioğlu Sk. Sevgi Sitesi A Blok No:10, Beşiktaş	2901904	4107378	33	9
+Sisu Handmade	Mumhane Cd. 57b, Beyoğlu	2897971	4102538	21	9
+Şişmanoğlu Tantuni	Dr. Fahri Atabey Cd, Üsküdar	2901714	4102092	3	9
+Şişli Belediyesi	Darülaceze Cd. No:8, Şişli	2898335	4106431		9
+Şişli Tiyatrosu	Abide-i Hürriyet Cd Arzu Pasajı No:155/A, Şişli	2898743	4106186		9
+Şişci Mücahit	2 sokak Küçük sanayi sitesi No 21, Burdur	3029228	3772699	1	9
+Bizim Şişçi	Mehmet Akif Cd. no/12, Burdur	3028858	3772093	1	9
+Şişçi Salih	Yeni sanayi sitesi, Burdur	3031264	3774570	1	9
+Sistem Koleji	bayavşar sok, Beyşehir	3180050	3758020	10	9
+Sistem Makina	Köseler Mahallesi, İstanbul Mermerciler Sanayi Sitesi 1. Cad. 26., Dilovası	2956159	4087319		9
+Şişhane Mangal	Yeni Sanayi Cd. No:144 D:152, Selçuklu	3249247	3789730	1	9
+SİStemlİ OtomotİV	45166. Sk. NO:4, Seyhan	3527067	3699481	27	4
+Sis İletişim	Millet 7202. Sk, özerkent sitesi no:8f, Yıldırım	2909533	4021339		9
+Sis Teknoloji	747. Sokak No: 2/3, İlkadım	3627456	4129139		9
+Kaya Güvenlik Sistemleri	Şht. Gürol Cd. No 87, Çanakkale	2641836	4013885	33	9
+Şişçi Ömerin Yeri	Hükümet Cd, Elmalı	2991538	3674148	1	9
+Torun Şiş Köfte	FETHİYE KARAYOLU ÜZERİ, Dalaman	2881226	3681070	1	9
+Umut güvenlik sistemleri	Taşyaka Mahallesi, Fethiye	2912845	3662028		9
+Şişçi Mücahit Antalya	Gürsu mah. 355 sk. No:19M, Konyaaltı	3062404	3686381	1	9
+İlsu Arıtma Sistemleri	Dutlubahçe Mah. 751 Sok. Kocabıyık Apt. N:13, 765. Sk. No:13 D:3, Muratpaşa	3070347	3690790		9
+Şişçi Mustafa'nın Yeri	54. Sk. 6a, Muratpaşa	3069914	3688858	1	4
+Antalya Kamera Sistemleri	Demircikara Mahallesi 1429. Sokak 39, Muratpaşa	3071865	3688052		9
+Efe Güvenlik Sistemleri	Severoğlu apt, Adile Hala Cd. no:10, Tarsus	3489178	3691029	33	9
+Siso Pub & Kitchen	Altınkum mahallesi yalı caddesi, 7. Sk. no=4 D:a, Didim	2727931	3735635	1	9
+Köksallar Tavuk Şiş	Ankara Bl. No:38/C, Tarsus	3492465	3692961	1	9
+Şışman Dondurma ve Baklava	Şahabettin Dede Blv, Selçuk	2737089	3794732	33	9
+3Boyut Enerji Sistemleri	6171. Sokak 4, Bornova	2722453	3843264		9
+Kare Banyo Sistemleri	Gaziler Cd No: 480, Konak	2717043	3842453	33	9
+Adana Ocakbaşı Şişmanoğulları	Büyük İskender Cd. No:13, Bodrum	2741188	3703704	1	9
+Çiçek Çöp Şiş	Körkuyu sokak, İzmir Söke Yolu üzeri	2748935	3782333	1	9
+Zirve Elektronik Sistemler	7. Eylül Sk. No:178/B, Turgutlu	2771623	3849552		9
+Poversun Enerji Sistemleri	KIRCAALİ MAH.ANAFARTALAR SK.NO:4 OSMANGAZİ / BURSA Aladdinbey Mah.	2906269	4019340		9
+Saltduş Duşakabin Sistemleri	Yeni Stadyum Cd. NO:87/22, Nilüfer	2900155	4020539	33	9
+Art Sistem Bilgisayar	Bilge Sokak 1, Küçükçekmece	2879175	4099115	33	9
+Erben Kontrol Sistemleri A.Ş.	Bahariye Caddesi 59, Küçükçekmece	2881019	4105814	33	9
+Avrupa Raf Sistemleri	İstoç 9.Ada No:149-151, Bağcılar	2882518	4106887	33	9
+Atılım Raf Sistemleri	Hastane Mahallesi Şht. Asteğmen Ali Yılmaz Caddesi No:27, Arnavutköy	2862248	4115424		9
+Cafe İtaliano Şişli	Abide-i Hürriyet Cd no:101, Şişli	2898640	4105923	1	9
+Evkur Şişli Şubesi	Quran Business Center, Halaskargazi Cd. D:145/B, Şişli	2898674	4105633	33	9
+Nest Suite Sisli	Nakiye Elgün Sok. No:28, Şişli	2898644	4105485	4	9
+Afanda Barkod Sistemleri	Altınay Cad. no:57, Kağıthane	2898583	4109405	33	9
+Nirvana Davet Şişli	Çifte Cevizler Caddesi 23E, Şişli	2898281	4106258		9
+Sisli Kebap ve Pide	Hasat Sk. No:11, Şişli	2898640	4106175	1	9
+Halkbank Şişli Şubesi	Halaskargazi Cd. No: 214, Şişli	2898760	4106033	12	9
+Şişli Fulya Eczanesi	Marriot Otel Karşısı, Abide-i Hürriyet Cd 193A, Şişli	2898757	4106359	7	9
+Sisli Evlendirme Dairesi	Harbiye Mah, Beyoğlu	2899178	4104237	19	9
+Şişli Terapi Enstitüsü	Barbaros Blv. No:78, Beşiktaş	2901167	4106217		9
+Walton Residence Sisli	Cemal Sururi Sokak 5, Şişli	2900057	4106991	4	9
+Sisçi Turanin Yeri	Manav Sk. no:16/a, Burdur	3028676	3772166	1	9
+Seçil Pide&Şiş	Işıkkent Mahallesi, 244. Cd, Isparta	3052572	3776565	1	9
+Şişci Mehmet Korkuteli	861. Sk. No:45, Korkuteli	3019676	3706673	1	4
+Şişçi Arap Sadi	803. Sk, Korkuteli	3019708	3706602	1	4
+Barış Güvenlik Sistemleri	Hoşdere Cd. 80 E, Çankaya	3284737	3989573		9
+Neru Kalıp Sistemleri	Konya Yolu 26. Km Karaoğlan Mahallesi Karaoğlan Küme Ev, Gölbaşı	3281538	3973729		9
+Özuğurlu Perde Sistemleri	Kopça Sk. NO:30, Altındağ	3289717	3995747	33	9
+Şahin Güvenlik Sistemleri	Seyyar Sokak 29, Pendik	2926693	4089975	33	9
+Karer Güvenlik Sistemleri	Atasever Cd. No:44, Pendik	2926515	4090367	33	9
+Zem Raf Sistemleri	562. Sokak 13, Gebze	2939897	4079305	33	9
+Sisore Karadeniz Mutfağı	Orhan Veli Kanık Cd. No:84, Beykoz	2908906	4109455	1	9
+Efor Perde Sistemleri Ltd. Şti.	Apaydın Sokak 6, Ataşehir	2909666	4098775	33	9
+Sis Dağı Ocakbaşı	Eyüp Sultan Mah, Ulubatlı Hasan Cd. No:11, Sancaktepe	2922206	4098354	1	9
+AlfaNet Güvenlik Sistemleri	Hamit Turan Cd. No:13/B, Kartepe	3001962	4075246	33	9
+Hatüpen Pencere Sistemleri	1354. Cadde, 1421. Sokak No:2, Yenimahalle	3274535	3998578		9
+Şişman Motosiklet YAMAHA	Atatürk Blv. 83 / A, İzmit	2994734	4076534	33	9
+Teknopark Bilgisayar Sistemleri	No:17/a şehitler mah. topaloğlu 2 sok, topaloğlu sok no:17/a, Kilis	3711167	3671637	33	9
+Tuanna Bağ ve Bahçe Sistemleri	Zahireciler Cd No: 101, Keşan	2664697	4080954	20	9
+Sisler Boulevard ART CAFE	İstasyon Cd. No:12, Edirne	2652175	4165267	2	9
+Zirve Bilgisayar ve Güvenlik Sistemleri	Süleyman Demirel Blv. No:105A, Fethiye	2912408	3662984		9
+Sisci Ramazan Uncali Subesi	UNCALI MAH ÇAMLIK CAD PEMBE KÖŞK APT, NO:102/A, Konyaaltı	3063006	3688037	1	9
+Başkent Cam Balkon Sistemleri	Anadolu Caddesi 55, Konyaaltı	3063577	3686705		9
+Gogo Tech Ses Sistemleri	939. Sk. No:16/a, Muratpaşa	3073319	3689080	33	4
+Volkan Şişçi Kadirin Yeri	Yeni Toptancı Hal, Altınova Cd. No:840, Kepez	3074541	3692191	1	9
+Mersin Su Arıtma Sistemleri	Gündoğdu MH 5790 Sokak no 27/a, Akdeniz	3463151	3681845		9
+Nil Otogaz Dönüşüm Sistemleri	Mahallesi, 351. Sk. No:21, 35410 No:21, 35410, Gaziemir	2713798	3835955	27	9
+Göztepe Sistem Eğitim Merkezi	98. Sokak 3, Konak	2709552	3840160	10	9
+Meşhur Ortaklar Çöp Sis	Çanakkale Asfaltı-Ulukent Cd. Yıldız Blokları 13, Blok No:4, Menemen	2704462	3856022	1	9
+Temiz Metal Cephe Sistemleri	Mustafa Kemal Bulvarı 70, Urla	2703736	3850245		9
+Pinar Pide and Cop Sis	1, Siegburg Cd, Selçuk	2737006	3795037	1	9
+Zirve Kapı Pencere Sistemleri	260 ncı cadde No.8, Burhaniye	2696844	3949421		9
+Imbat Iklimlendirme Ve Sogutma Sistemleri	62. Sk. no:14, Kemalpaşa	2736159	3846803		4
+CF Genel Güvenlik Sistemleri	Efeler	2782742	3785656	33	4
+Meşhur Şiş Kebapçı Şükrü	Türkocağı Caddesi 13A, Tire	2773603	3808697	1	9
+Mavi Hifi Müzik Sistemleri	Fenerbahce Mah Cemil Topuzlu Cad, Hacı Mehmet Sk. Tibaş Blokları C, Kadıköy	2904730	4097302	33	9
+Nokta Elektronik ve Bilişim Sistemleri	Yüzer Havuz Sk. Perpa Ticaret Merkezi B Blok Kat:8 No:906-907, Şişli	2896908	4106080	33	9
+Şişli Eskişehir Mahalle Muhtarlığı	Eskişehir Mahallesi Muhtarlığı, Değirmen Sokak 29/A, Şişli	2897966	4104599		9
+İstanbul Şişli Atatürk Ortaokulu	Darülaceze Cd. No:9, Şişli	2898094	4106411	10	9
+Sis Espor İnternet Cafe	Köyiçi Mektep Sk. No:5, Beşiktaş	2900476	4104402	2	9
+Home Stay Home Şişli	Halaskargazi Cd. No:154, Şişli	2898711	4105719	4	9
+Sisli Ilce Emniyet Mudurlugu	Eski Osmanlı Sk. No:1, Şişli	2899514	4106699	22	9
+Sisli Ilce Saglik Mudurlugu	Poyracık Sok. No:49, Şişli	2899506	4105278		9
+Şişli Gençlik Merkezi Derneği	Mecidiyeköy Dereboyu Cd. 66-68, Şişli	2899573	4107214		9
+Sisli Mecidiyekoy Anadolu Lisesi	Eski Osmanlı Sk. No:50, Şişli	2899648	4107069	10	9
+Dorukhan Yapı Sistemleri ve İnşaat	Taşkent Sk. 13C D:13D, Kağıthane	2900360	4108525		9
+GÜLtaŞ Isitma SoĞUtma SİStemlerİ	Karyağdı Sk. no:11, Burdur	3028697	3772353		9
+Şişçi İbo Korkuteli Şubesi	Korkuteli Kiremitli Mah. ŞCengizToytunç Cad. N:3D	3020029	3706641	1	9
+Ares Multimedya ve Goruntu Sistemleri	111. Cd. no 120/1, Isparta	3054614	3776219	33	4
+Sitki Usta LPG Sistemleri	Selçuklu Cd. No:177/C	3252569	3793319	27	9
+Isodoor Otomatik Kapi Sistemleri	Mimarsinan organize sanayi 9 cadde no :1, Melikgazi	3561459	3870575		9
+4B Harita Ölçüm Sistemleri	1416. Sokak 24, Çankaya	3281604	3990619		9
+D&B Sistem Yeminli Tercume	Meşrutiyet Cad./konur Sok. Özsoy İş Hanı, No:25 D:27, Çankaya	3285654	3991770		9
+Palmiye Endüstriyel Baca Sistemleri	Ulunay Caddesi 20A, Kartal	2921112	4088981		9
+Mega Bilgisayar ve Güvenlik Sistemleri	Doğan Cd. No:53/B, Gebze	2943458	4080386		9
+BMT Medikal Sistemleri ve Ürünleri	Sancak Sk. No:26-28/A, Maltepe	2913135	4094715	5	9
+Walmco Pleksi ve Alüminyum Sistemleri	Yapıt Sk. No:19 D:G, Çekmeköy	2921837	4102298		9
+BKS Cam Balkon Sistemleri	Melih Gökçek Bulvarı 123, Yenimahalle	3276025	4000056		9
+Seenergy Elektronik Guvenlik Sistemleri	Alparslan Türkeş Cd. No: 13/A, Çankırı	3361685	4060172	33	9
+Uc Bilgisayar ve Guvenlik Sistemleri	deniz sok no:5, Kocaali	3085227	4105435	33	9
+Yılmaz Bilgisayar ve Güvenlik Sistemleri	95028. Cd. No:2, Şahinbey	3740665	3705266	33	4
+Durupos Otomasyon ve Güvenlik Sistemleri	Orhan Yılmaz Cd. NO:41/B, Giresun	3838923	4091461		9
+Poyraz Bilgisayar Elektronik ve Guvenlik Sistemleri	Asaf Paşa Cd. No:53-55/2, Çanakkale	2640736	4014643	33	9
+Meshur Ortaklar Çöp Sis Fethiye	Esenköy Mahallesi Sol Sokak No:555 (Çevre Yolu Tüvtürk Karşısı, Fethiye	2923232	3663162	1	9
+Sky Ses Isik Goruntu Sistemleri	Ücgen Mahallesi Dolaplıdere Caddesi, 107. Sk. No:22/A/B, Muratpaşa	3069773	3689305	33	9
+Engelli Araç Sistemleri Zafer Otomotiv	418 Sokak No:32 3.Sanayi Sitesi, Bayraklı	2718395	3844673	27	9
+Atbiner Otomotiv Oto Elektrik Sistemleri	5311. Sk. No:11/A, Yunusemre	2738090	3861554	27	4
+Yıldızların Yeri Ortaklar Çöp Şiş	Tariş Küme Evleri	2752447	3783414	1	9
+Gönen Makro Bilgisayar ve Güvenlik Sistemleri	70. Evler Cd. No:20/B, Gönen	2764915	4010591	33	9
+Sarp Metal Otomatik Kapı Sistemleri	1. Gürbüz Sk. No:17, Nilüfer	2894668	4027093		9
+Sistem Ağız Ve Diş Sağlığı Polikliniği	Barış mah. Akdeniz Cad. Albayrak Piramit Blokları B1 Blok Daire 2, Beylikdüzü	2865722	4100478	6	9
+Prime Tente Gölge ve Cam Sistemleri	MARMARA F BLOK SK MARMARA SANAYİ F BLOK 14, Küçükçekmece	2879344	4106269		9
+Altın Şiş Kebap ve Lahmacun Salonu	Mehmet Akif İnan Cd. No:18, Esenler	2886872	4105402	1	9
+Özgür Yapı Cam Balkon Sistemleri	Ergin Sk. no: 6 D:8A, Çerkezköy	2799685	4129081		9
+Tecnopoint İklimlendirme sistemleri - Karteknik otomotiv	Mutsan mutfakçılar sanayi sitesi M8 blok no32, Başakşehir	2879954	4109662	33	9
+Doğa Koleji Şişli Bomonti Kampüsü	Kazım Orbay Cd. No: 21, Şişli	2898285	4105799	10	9
+Ziraat Bankası Şişli/İstanbul Şubesi	Halaskargazi Caddesi No: 209 34381 Şişli İstanbul	2898691	4106020	12	9
+Şişli Meslek Yüksekokulu Maslak Binası	55 sk No:8, Sarıyer	2901943	4111402	11	4
+Sisli IMKB Halk Egitimi Merkezi	Salih Tozan Sokak 18, Şişli	2900490	4106994	10	9
+Şişci Halil Şiş Köfte Piyaz	861. Sk. no:22, Korkuteli	3019703	3706631	1	4
+Reel Kart Plastik Kart Sistemleri	10453. Sk No. 14, Karatay	3252782	3790503		4
+Eskişehir Raf Sistemleri - Ümit Çelik	M. K. Atatürk Caddesi 152C, Odunpazarı	3051089	3977576	33	9
+ERD Alüminyum Duşakabin ve Sineklik Sistemleri	Şıngır Sk. no:18, Odunpazarı	3053160	3977277	33	9
+Sağlık Bilgi Sistemleri Genel Müdürlüğü	T.C. Sağlık Bakanlığı Bilkent Yerleşkesi Üniversiteler Mahallesi, Çankaya	3275415	3990318		9
+ICON Algı Yönetimi ve Bilişim Sistemleri	Tiflis Cd. No:4 D:5, Çankaya	3286541	3987591		9
+Şişecam Sosyal Tesisleri Pixnix Cafe	Cumhuriyet mahallesi Şişecam yolu Sokak No: 21 Gebze/KOCAELİ, Darıca	2934789	4079903		9
+Cvsair Havalandırma Sistemleri - Ventilation Technic	Orta Mahalle Erk Sokak A Blok No: 5/A İç Kapı No : 2, Tuzla	2937466	4089873		9
+Demirkaya Terazi Endüstriyel Tartım Sistemleri	Anadolu Cd. No:11/b, Çayırova	2938974	4086316	33	9
+Sudesound Ses Işık ve Görüntü Sistemleri	Bektaş Sk. No:15, Ataşehir	2908578	4099017	33	9
+Gala Sahne Sistemleri Müh Mim Tic San Ltd Şti	1265. Cadde 15, Yenimahalle	3275586	3997578		9
+Emapos Barkod Yazılım Otomasyon Sistemleri	Abdurrahman Yüksel Cd. Belsa plaza Kat:1 No157 emapos, İzmit	2992940	4076470		9
+Karabulut Bilişim Teknolojileri ve Güvenlik Sistemleri	Nabi Sk. No : 4D, Düzce	3116445	4083655		9
+Esatsah Bilgisayar Elektronik Guvenlik Sistemleri	4303. Sokak No: 6/B, Arsuz	3592147	3643476		9
+Ciğerci Baba - En Baba Şiş	Güzelyalı Mahallesi Adnan Menderes 2.Kısım Bulvarı, 3017. Sk. No:49, Atakum	3625189	4134678	1	9
+Altın Şiş Kebab Paca Beyran	Akkent mah. 400 nolu cad.no: 63A, D:E, Şahinbey	3737075	3701549	1	9
+Ozkok Elektrik Elektronik Bilisim Sistemleri	Devrekani	3383897	4160267	33	4
+Eriş bilgisayar & Telefon & Güvenlik Kamerası Sistemleri	238. Sokak 18A, Karabağlar	2710673	3840029		9
+Deniz Sound Oto Aksesuar ve Ses Sistemleri	Ünal Toksöz Cd. No:28A, Yatağan	2813666	3733981		9
+Consulate General of Greece in Ιstanbul-Sismanoglio Megaro	İstiklal Caddesi 60, Beyoğlu	2897929	4103450		9
+Sisli 16 No'lu Aile Saglıgı Merkezi	Darülaceze Yolu Cd. Pk:34379, Şişli	2897156	4105271	6	9
+Sisli Amerikan Kultur Yabanci Dil Kursu	Merkez Mahallesi, Abide-i Hürriyet Cd BlackOut Şişli Avm, A Blok	2898724	4106485	10	9
+Estram Eskişehir Hafif Raylı Sistem İşletmesi	Muhsin Yazıcıoğlu Caddesi 14, Tepebaşı	3054960	3977953		9
+Demirhan Tel Çit Sistemleri / Spor Sahaları	Balkaya Sokak 3, Çayırova	2940484	4085799	24	9
+Çınar Mühendislik Isıtma Soğutma Klima Sistemleri	Şehit Erdem Kayaklı sokak, Kartal	2921080	4093581	33	9
+Fsm Mühendislik Doğalgaz Mak.İnş.Isı Sis.San. ve Tic.Ltd.Şti	Merkez Sk. No:20/A, Sancaktepe	2922621	4098502		9
+İnnovia Bilişim Bilgisayar ve Sistem Güvenliği Hizmetleri	Atatürk Blv. No: 97 Kat:4 D:8, İzmit	2994808	4076525		9
+EEG Bilgisayar Alarm & Kamera Güvenlik Sistemleri	İstiklal Caddesi 72, Atakum	3624225	4134871		9
+Inci Elektronik Oto Ses - Kamera ve uydu sistemleri	MENDERES MAH.35435 SOK, Mezitli	3452755	3674515	33	9
+Reta Mühendislik Depo Raf Sistemleri Sanayi ve Ticaret AŞ	Muradiye Organize Sanayi Bölgesi 10 sokak No:30 Muradiye, Yunusemre	2733977	3864157		9
+AYDR OTO jant&lastik ve OTO MÜZİK Sistemleri	Çambalı Sokak 49, Selçuklu	3250395	3790072	33	9
+Knorr Bremse Rayli Sistemler Turkey Sanayi ve Ticaret Ltd.	28 Anadolu Bulvarı, Yenimahalle	3277222	3995995		9
+Ertaş Raf Sistemleri Sanayi Ticaret Limited Şirketi	Turgut Özal Caddesi 47, Çayırova	2937988	4085821		9
+Istanbul - Sisli Hamidiye Etfal Mesleki ve Teknik Anadolu Lisesi	Halaskargazi Caddesi/Etfal Hastanesi Sk D:12, Şişli	2898849	4105777	10	9
+Kayasu Doğalgaz Baca Sistemleri ve Modüler Su Deposu İmalatı	10670. Sokak, Karatay	3254472	3789959		9
+Daxler Energy - Konya Güneş Paneli Üretimi ve Enerji Sistemleri	3/1 102. Cd, Selcuklu	3259048	3797403		4
+Sakarya Alfa Muhendislik Su Arıtma Hyundai Su Arıtma Sistemleri	Kavaklar Cd. No:25/B, Adapazarı	3040548	4077766		9
+HK Garaj Muzik Sistemleri Satis Montaj Amfi ve Hoparlor Tamiri	ALTI MEVKİİ, HK GARAJ- DEVLET SAHİL YOLU AYASOFYA MÜZE, USTABAŞ APT, Ortahisar	3969339	4100257		9
+Sistem Elektronik	171. Sk. No:2 D:1a, Buca	2717601	3838824	33	4
+Sistem Elektronik	Uzunoluk Cd. 30/D, Dulkadiroğlu	3692715	3758877		9
+Şiş'ko Selçuk	1013. Sk. No:3, Selçuk	2737056	3794898	1	4
+Sistem cafe	Tralles Blv. no:95, Efeler	2787134	3783941	2	9
+Şişhane Restoran	Mahmutpaşa Cd. 5 a, Esenler	2886831	4107121	1	9
+Sista Güzellik	Hırka-i Şerif Cd. no:16/2, Fatih	2894433	4102140	33	9
+Sisi Estetik	Fahrettin Kerim Gökay Cd 274-B D:22, Kadıköy	2907484	4098025	33	9
+Şişli Balıkçısı	Koca Mansur Sk. No:52A, Şişli	2898688	4106179	1	9
+Watsons Sisli	Abide-i Hürriyet Cd No:167, Şişli	2898755	4106231	7	9
+Sistem tıp	sistem tıp, Seyhan	3532772	3700100		9
+Şişko Ahşap	ORHANGAZİ MAH. KONURALP 495.SK. NO 4 AHSEN ECZANESİ YANI DÜZCE	3117259	4090671	33	9
+Siskon Software and Automation	DEÜ Merkez Yerleşkesi Depark Beta Binası, Doğuş Cd. No:207/AG Kat: 2, Buca	2720729	3836597		9
+Parsan Parke Sistemleri	Cumhuriyet Bulvarı 123C, Konak	2713514	3842991	33	9
+Koren Yönetim Sistemleri	Folkart Towers No:39 B Kule, NO: 3803, Bayraklı	2717672	3845359		9
+Red Güvenlik Sistemleri	1203/5. Sokak, Konak	2716691	3843037	33	9
+Bilgisayars Teknoloji Sistemleri	Mustafa Kemal Sahil Blv. 109 / A, Konak	2711891	3840992	33	9
+Uno Kopyalama Sistemleri	855. Sk. no:23, Konak	2713167	3841954		4
+Kalyon Çöp Şiş	Ortaklar mahallesi Mevkii Opet yanı Ortaklar No:72, Germencik	2750774	3788336	1	9
+Şişman Ekmek Fırını	Kıbrıs Cd, İncirliova	2772913	3785439	33	9
+PARS Güvenlik Sistemleri	Anafartalar Cd. 600/D, Konak	2713887	3842031	33	9
+Yıldız Bilişim Sistemleri	180. Sk no:16 D:1A, Akhisar	2783919	3892747	2	4
+Aksu Klima Sistemleri	Salkım Sokak 14A, Ödemiş	2798348	3823600		9
+Onled Aydınlatma Sistemleri	Cengiz Topel Cd. No: 121/A, Altıeylül	2789938	3964085	33	9
+Tramec Soğutma Sistemleri	Kayapa OSB, 10. Sk. No:6, Nilüfer	2881366	4017513		9
+Eurocam Yapi Sistemleri	40.235012, 28.926461, Erguvan Cd. No:4, Nilüfer	2892653	4023490		9
+Ottomer İşitme Sistemleri	Muradiye Mahallesi Çekirge Caddesi, Sönmez 1 Apt. No:5 K:1 D:4, Osmangazi	2904851	4019121	6	9
+Mega Bilgisayar Sistemleri	4. Aral Sokak 22-24, Osmangazi	2906977	4019180	33	9
+BRS RAF Sistemleri	Ersan Sk. No:26-A, Nilüfer	2893768	4021054	33	9
+Venmetal Havalandırma Sistemleri	1. Alaşar Cd. 21/2, Osmangazi	2906202	4028038		9
+Sunroll Golgelendirme Sistemleri	7060. Sk. No:5/1, Merkezefendi	2906682	3784911		4
+Pergola Tente Sistemleri	Fidan Sokağı No: 80 / A, Avcılar	2870378	4099980		9
+Sinax Sineklik Sistemleri	Dersankoop Sanayi Sitesi S-1 D Blok No:201, Başakşehir	2879081	4108398	20	9
+Termosa Mobil Sistemleri	Alperay Sk. No:7, Arnavutköy	2864173	4114858	33	9
+Bazlight Treyler Sistem	Belde Sokak 17, Arnavutköy	2860245	4118831		9
+İmamoglu Tartı Sistemleri	Demirkapı Caddesi 1B, Eyüpsultan	2892306	4103563	33	9
+Kolektif House Şişhane	Nejat Eczacıbaşı Binası Sadi Konuralp Caddesi, Şişhane Sk. No:5 Kat:2, Beyoğlu	2897192	4102835		9
+Pelinsan Elektronik Sistemleri Ltd. Şti.	Nemlizade Sokak 2, Kadıköy	2902476	4099561		9
+Kervan Tente Sistemleri	Seyitnizam Caddesi 94B, Zeytinburnu	2890106	4100336	33	9
+Özel Şişli Anaokulu	Gökkuşağı Sk No:8 A, Şişli	2898103	4105593	10	9
+Kw Fores ŞİŞLİ	Gökkuşağı Sokak 17A, Şişli	2898092	4105591		9
+Sisli Veteriner Klinigi	Koca Mansur Sk. No:25/1, Şişli	2898619	4106033	33	9
+Harbiye / Şişli / İstanbul	Harbiye askeri müzesi, Beyoğlu	2898421	4104384		9
+Şişli Altuğ Eczanesi	Abide-i Hürriyet Cd NO:160A, Şişli	2898455	4106819	7	9
+İşmont Şişli Mağaza	Ayazma Yolu Sk. No:3, Şişli	2898821	4106771	33	9
+Muzipo Kids Şişli	Salih Tozan Sk. 13/A, Şişli	2900400	4106900		9
+Proper Perde Sis	Çelik Cd. No:68, Kağıthane	2900275	4109912	33	9
+Çöp Şişçi Erol	Süleyman Demirel Cd. No:75, Pamukkale	2911022	3774385	3	9
+BER Güvenlik Sistemleri	Barış Caddesi 33, Pamukkale	2909278	3777348	33	9
+KMK Guvenlik Sistemleri	Çuhadar Sk. No 1 / A, Selçuklu	3248353	3787413	33	9
+Eşmeliler Otogaz Sistemleri	5. Sk. No:18, Uşak	2943867	3867292	27	4
+Bağlıft Asansör Sistemleri	Konsan Sanayi Sitesi, 10728. Sk. No:30, Karatay	3255486	3793948		9
+Barış Enerji Sistemleri A.Ş.	Adana Organize Sanayi Bölgesi Magarsus Cad No 8, Sarıçam	3558138	3697566	33	9
+Fibra Güvenlik Sistemleri	Kabil Cd. NO:97/A, Çankaya	3282791	3987927	33	9
+Köseoğlu Çöp Şiş	1424. Sk, Yenimahalle	3274316	3998573	1	4
+Antep Şiş Kebap	Azerbaycan Cd. No:29 D:B, Çankaya	3282616	3992923	1	9
+Şişecam Spor Kulübü	Korhan Sokak No.18, Darıca	2934756	4080047	24	9
+ZMF Raf Sistemleri	Çiğdem Sokak 6, Çayırova	2938586	4084874	33	9
+ASM Arıtma Sistemleri	1164. Sk. No:9, Gebze	2945739	4080848		4
+Akas Yapı Sistemleri	Alemdağ Caddesi 76, Üsküdar	2907663	4102255		9
+Bilgi Birikim Sistemleri	Fatih Cd. No: 8, Ataşehir	2909130	4098655		9
+S.İ.S. Stüdyo Organizasyon	Mebus Sk. No:4 D:2A, Sancaktepe	2925576	4100570		9
+C&E Güvenlik Sistemleri	C&E GÜVENLİK SİSTEMLERİ, Doktor Sk. 6/B, Sincan	3257905	3997029	33	9
+Faraza Sisha & Lounge	Serdivan, Adapazarı	3035482	4074835	2	9
+Beyaz Lpg Sistemleri	1354. Cadde No:53, Yenimahalle	3274948	3998715	33	9
+Vizyontech Güvenlik Sistemleri	Şener Sk. No:78/A, Sancaktepe	2919461	4100818	33	9
+Teknoworld Bilgisayar Sistemleri	No:, Yuvam Sk. No:23, Adapazarı	3039671	4077667	33	9
+ÇALIK Güvenlik Sistemleri	Fevzi Paşa Caddesi 27, Zonguldak	3178893	4145280	1	9
+Dörtyol Güvenlik Sistemleri	Ferhunde Aydın Sk. No:1A, Bartın	3234512	4163087	33	9
+Çalışkan Elektronik ve Tartı Sistemleri	Miralay Şefik Bey Cd. No:30/2, Çanakkale	2641282	4014710	33	9
+Meda Bilgisayar ve Güvenlik Sistemleri	82. Sk. No:16, Muratpaşa	3070076	3689092	33	4
+Bilisim Kamera Guvenlik Sistemleri	Şevki Bey Sokak 2G, Alanya	3200085	3654449	33	9
+Mavi Bilgisayar ve Güvenlik Sistemleri	Sabahattin Çakmakoğlu Cd. 5, Erdemli	3431088	3660526	33	9
+Tecnocenter Bilgisayar ve Güvenlik Sistemleri	Onaltılılar apt, Hercai Sk. D:1c, Erdemli	3440939	3667553		9
+Tenda Banyo Duşakabin Sistemleri	Sanayi Sitesi, Serik	3112044	3691156		9
+KALE CAM Balkon Sistemleri	1165. Sk, Didim	2729305	3737946		4
+Didim Su Arıtma Sistemleri	Bülent Ecevit Caddesi 8E, Didim	2726766	3737550		9
+FM ERSOY Cephe Sistemleri	Sanayi Cd. No:23, Gaziemir	2717038	3830361	33	9
+Netgör Uydu Ve Güvenlik Sistemleri	1362. Sokak 24B, Konak	2713951	3842444	33	9
+Timpaş Isıtma Soğutma Sistemleri	Yunus Emre 7513/2 Sokak No:2E D:Pınarbaşı, Bornova	2722977	3844044	33	9
+AQUABLUE Deniz Akvaryum Sistemleri	Fethiye Caddesi 6, Nilüfer	2897484	4023048	33	9
+Simge Cam Balkon Sistemleri	Karlık Cd. No:33/A, Süleymanpaşa	2752515	4098082		9
+Serhat Bilgisayar ve Guvenlik Sistemleri	Tabaklar Mah. 38 Sokak, Sadık Yılmaz Sk. No :52, Karacabey	2835640	4021499		9
+Enezcam Cam Ve Alüminyum Sistemleri	Firuzköy Bulvarı 160/a, Avcılar	2870543	4100669		9
+Silter Ileri Utuleme Sistemleri	Eski Silivri Yolu Cd. 42-44, Büyükçekmece	2854966	4101715		9
+Sn Bilgisayar Ve Güvenlik Sistemleri	Sevinç Sokak 5, Bahçelievler	2885800	4101310	33	9
+Promet Oto Muzik Sistemleri	Eski Halkalı Cd. FLOR PLAZA NO:10/C A BLOK ZEMİN KAT, Küçükçekmece	2879834	4098852	33	9
+Cennet Çöp Şiş Sanatı	Cennet Mah. Yeşilova Yan Yol No:102F, Küçükçekmece	2878250	4098558	1	9
+Yatay sistem otomatik Kapılar	Göktuğ Sokak 4, Bahçelievler	2886405	4101303	33	9
+Arvesu Su Arıtma Sistemleri	Vakkas Sk. NO:7B, Silivri	2824630	4107552		9
+Vatbuz Akıllı İklimlendirme Sistemleri	Orhan Gazi Mah. ISISO Sanayi Sitesi, 13. Yol Sk. No: 16-18, Esenyurt	2864398	4108679		9
+Sistem Yapı Cam Balkon	Akan Sokak 14, Kapaklı	2798475	4132749	33	9
+BERK SU Aritma Sistemleri	Conax Benk Su Arıtma Sistemleri, Atatürk Bulvarı 38, Beylikdüzü	2864510	4099991	33	9
+Şişli özel Altınbaşak Anaokulu	Dereboyu 1 Sk. No:33, Şişli	2897116	4105795	10	9
+Kuzey Cam ve Tente Sistemleri	Merkez Mahallesi, Kağıthane Caddesi, Buzdağ Sokağı No:1 - 1/A	2897351	4107722		9
+Şişli Oğuz Fen Bilimleri	Halaskargazi Cd. NO: 126, Şişli	2898716	4105584	10	9
+Şişli Final Vip Kurs	Abide-i Hürriyet Cd No:191, Şişli	2898751	4106358	10	9
+Sisli Ermeni Katolik Mezarligi	Büyükdere Cd. No:22, Şişli	2899320	4106511		9
+Özel Şişli Sanat Kursu	Ortaklar Cd. No:1 D:7 Kat 5, Şişli	2899559	4106566	10	9
+Sisli Rehberlik ve Arastirma Merkezi	Ali Sami Yen Sk. No:11, Şişli	2900094	4106467	6	9
+Petshine Sisli Veteriner Klinigi	Selehattin pınar caddesi mevlütçavuş sokak Özdemir iş hanı no:4/4D, Şişli	2899914	4106873	33	9
+Birtat Şiş Köfte Piyaz	Termesos Bulvarı No:110, Döşemealtı	3057825	3697631	1	9
+Çağbil Bilgisayar ve Bilişim Sistemleri	KARAMAN MAHALLESİ DUMLUPINAR CADDESİ TUNA APARTMANI ZEMİN KAT NO:11, Merkezefendi	2907932	3776772	33	9
+Seydişehir Özgüven Sistem Koleji	153402. Sokak, Seydişehir	3185367	3742833	10	9
+Anadolu Pide ve Şiş Salonu	4215. Sk, Isparta	3055326	3778432	1	4
+Neva Solar Enerjİ SİStemlerİ	Fevziçakmak mah, Karatay	3252665	3791694		9
+Koç Güvenlik Sistemleri Kütahya	Saat Kulesi Sk. 2 Sokak no18, Kütahya	2997898	3941906		9
+Nutti Endüstriyel Soğutma Sistemleri	10753. Sokak 30/1, Karatay	3255697	3794407		9
+Başak Çatı ve Cephe Sistemleri	Bursa Yol 3, Tepebaşı	3043946	3980233	33	9
+Kamatek Elektrik ve Güvenlik Sistemleri	Ziya Paşa Cd. 72/A, Odunpazarı	3053369	3977080	33	9
+Çağdaş Yangın Söndürme Sistemleri	Yetsan İş Merkezi, 46257 Sok 3/AZ, Seyhan	3524126	3698768		9
+Çözüm Bilgisayar Güvenlik Sistemleri	Irmak Cd no:72/a, Kozan	3581445	3744947		9
+BRS Cam Aluminyum Sistemleri	Kazım Karabekir Cd, Yıldırım	2909684	4020628		9
+REMKA Otomatik Kapı Sistemleri	11 Eylül Blv. No:104 D:1A, Yıldırım	2910656	4021552	33	9
+STS Güvenlik ve İletişim Sistemleri	Cebesoy Sk. No:61 /A, Kadıköy	2909050	4098247		9
+Türksan Bilgisayar Ve Güvenlik Sistemleri	Bağdat Caddesi 72, Maltepe	2910260	4095099	33	9
+Sistem Teknik Sanayi Fırınları	Tosb Otomotiv Yan Sanayi İhtisas OSB 1. Cad, 15. Sk. No:1, Çayırova	2941766	4085453		9
+Gençer Alüminyum Profil ve Sistemleri	Sanayi Cd. No:21, Darıca	2938320	4078989		9
+Sisline Fabrika Satış Mağazası	Mehmet Akif Mahallesi Tavukçuyolu Caddesi 168 A, Dudullu Osb/Ümraniye	2914483	4100651	33	9
+Eleks Elektrik Elektronik Sistemleri San ve Tic Ltd Şti	Bayraktar Cad, Ümraniye	2914843	4100101		9
+CSR Cam Aluminyum Sistemleri	Özgem Sk. No:6, Derince	2981278	4075422		9
+Başkent Iskele Kalıp Sistemleri	İnönü Caddesi 16, Yenimahalle	3276888	4001756	33	9
+Elmas Cam Alüminyum Sistemleri	Hafız Hasan Yılmaz Cd. No:75/A, Derince	2983055	4075856		9
+OsmSound Oto Ses Sistemleri	Aysanlar Petrol Civarı Deveci oto yikama bitişiğinde, Osmaniye	3623663	3706944	33	9
+Beypan Isı Yalıtım Sistemleri	istiklal caddesi - türkoğlu/kahramanmaarş	3686049	3739351	33	9
+Sistematik Özel Öğretim Kursu	Baki Sokak 8/a, Afşin	3691946	3824218	10	9
+Kuzkun Tuning &Ses Sistemleri.	54 Nolu Sok, Şahinbey	3742105	3704395	33	9
+Hisar Dürüm Ciğer Şiş	İzzet Paşa Şehit İlhanlar Cad, Hacı Tevfik Efendi Sk. 14/A, Elazığ	3922142	3867611	1	9
+Mesa Bilişim Güvenlik Sistemleri A.Ş.	Talaytepe Caddesi 15, Kayapınar	4015469	3792480	33	9
+Step Yapı & Zemin Sistemleri	Devlet Sahil Yolu Caddesi 198A, Ortahisar	3966775	4099472	33	9
+Net Bilisim Guvenlik Sistemleri	BAKIRCILAR SOK NO:9/A, Perşembe	3777194	4106859		9
+Fidan Yapı Cam Sistemleri	Soya Cd. No:37/A, Altınordu	3792903	4097797	33	9
+Kağan Bilişim ve Güvenlik Sistemleri	Deniz Cd. No:8, Ardeşen	4097289	4118997	33	9
+Bilişim Bilgisayar & Kamera Güvenlik Sistemleri	Kıbrıs Cd. No:16, Bayramiç	2660907	3981068		9
+Beta Bilgisayar, Uydu ve Güvenlik Sistemleri	Nail Fındık İş Merkezi, Kurt Dereli Mehmet Sk. No:3 / 30, Edirne	2655645	4167535	33	9
+Akiş Makina Otomatik Kapı Sistemleri	5004. Sk. No:124, Kepez	3064413	3692391		4
+Finder Yangın Güvenlik Elektronik Sistemleri	5071. Sokak 10, Kepez	3064401	3693151		9
+Gülten Atar Ortaklar Çöp Şiş	Cumhuriyet Cd. No:124, Konyaaltı	3057382	3686814	1	9
+Uzman Elektronik Güvenlik ve Alarm Sistemleri	İnönü Cd. No:99 B-1, 48400, Bodrum	2732173	3711111	33	9
+Ege Şömine Isı Sistemleri Dekorasyon	İzmir Blv. No:125, Efeler	2782738	3784326		9
+St Yapı Cam Balkon Sistemleri	Yeni Mahalle İnönü Bulvarı NO :44/B, Yatağan	2814075	3734007		9
+IZM Guc Sistemleri Otom Aku San Tic Ve Ltd Sti	5733. Sokak 118D, Karabağlar	2713669	3838317	33	9
+Mira Isı Sistemleri Mühendislik Makina San. Ltd. Şti	Bursa Yolu Caddesi 177/1, Mudanya	2893080	4028133		9
+Budunoğlu Kontrol Sistemleri ve Endüstri Ürünleri Ltd. Şti.	İzmir Yolu Caddesi 82, Nilüfer	2899480	4021244	33	9
+MT Makina Geri Dönüşüm Sistemleri	1983. Sokak 2, Esenyurt	2864954	4101833	33	9
+Water Shop Su Arıtma Sistemleri	Hürriyet Cd. No:131/B, Bahçelievler	2884017	4100301		9
+Yakisir Yapi Cam Balkon Sistemleri	Necati Kalfa Cd. No:223, Silivri	2814318	4107581		9
+Frigoblock Soğutma Sistemleri Sanayi Ticaret AŞ	Orhan Gazi Mah ISISO Sanayi Sitesi &, 15. Yol Sk. No:37, Esenyurt	2864436	4108728		9
+S2000 Endüstriyel Mutfak Soğutma Sistemleri	Erciyes Sk. No:12, Arnavutköy	2877243	4119468		9
+Polokom Görüntü Ses ve Işık Sistemleri	Perpa Ticaret İş Merkezi B Blok Kat:2 No: 81, Okmeydanı Cd, Şişli	2897070	4106037	33	9
+Şişli Belediyesi Cumhuriyet Mahalle Evi	Sıracevizler Cd. No:27, Şişli	2898417	4105954		9
+Şişli No. 12 Aile Sağlığı Merkezi	Bozkurt Cd. 1/3, Şişli	2898354	4105259	6	9
+Şişli Şube - Uzman İşitme Cihazları	Halaskargazi Caddesi 216, Şişli	2898774	4106039		9
+Sisli Gulsen Mustafa Muzuri Ilkokulu	Hüseyin Cahit Yalçın Sokak, Şişli	2899760	4106047	10	9
+Şişli Müftülüğü Hacı Seferdursun Camii	Cemal Sururi Sk. 57 A, Şişli	2900187	4107292	8	9
+Meşhur Şişçi Musa - Burdur Şiş	6. Sokak 37, Burdur	3029478	3772389	1	9
+Burdur Şişçi Kadir Okan Özen	Cümbüşlü Cd. No:35, Burdur	3028768	3772166	1	9
+Paşaoğlu Branda Tente Gölge Sistemleri	Şht. Er Ahmet Apak Cd. No:18, Merkezefendi	2909325	3778904	33	9
+CH4 Mühendislik Alternatif Yakıt Sistemleri	3236. Sk. No:90, Isparta	3055729	3777746	27	4
+Şişçi Ramazan 3 ET & MANGAL	Korkuteli Çevre Yolu	3019117	3705101	1	9
+Bozüyük Bilgisayar Bulut Bilisim Sistemleri	İsmet İnönü Cd. no:60, Bozüyük	3004183	3990556		9
+Yeni Sistem Kişisel Gelişim Merkezi	Gül Sk. No.:38, Odunpazarı	3050781	3976895	10	9
+Uğur Güvenlik Sistemleri / Tiandy Ankara	Kabil Caddesi 100B, Çankaya	3282774	3987991	33	9
+ALYUM Alüminyum ve Cam Balkon Sistemleri	Çamlıtepe Caddesi 99, Altındağ	3289857	3996239	33	9
+Arslankurt Oto Görüntü ve Ses Sistemleri	İstiklal Cd. 137/A, Gemlik	2915499	4042345	33	9
+20 hertz oto müzik sistemleri	Üsküdar Caddesi 113, Kartal	2916703	4090116		9
+Vanucci Mutfak ve Banyo Sistem ART	Nato Yolu Cd No:169, Ümraniye	2915930	4100827	33	9
+YSA Yilmaz Su Arıtma Sistemleri	Atike Hanım Sk. No:1, Reyhanlı	3656688	3626279	33	9
+Kalitel Samsun Çit ve Çit Sistemleri	Uzunlar Caddesi 54, Tekkeköy	3641746	4124241		9
+Aziz Şişman Gayrimenkul ve Yatırım Danışmanlığı	Beypınar Mah. Alaçam Cad. (Uzunlar Plaza, No:1/A, Atakum	3627077	4131048		9
+Alpaylar Cam Balkon ve PVC Sistemleri	9025. Sokak No 10 C, Elbistan	3721421	3821274		9
+Itimat otomatik kapı ve kepenk sistemleri	gazimuhtarpaşa bulvarı sakallı apartmanı altı no:53/E, Şahinbey	3743311	3708480	33	9
+Retro Güvenlik Sistemleri Antalya Bölge Müdürlüğü	86. Sokak 36B, Muratpaşa	3069815	3689040	33	9

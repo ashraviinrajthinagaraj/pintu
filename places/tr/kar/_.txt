@@ -1,0 +1,401 @@
+#3_52_80 3_53_80 3_54_81 3_52_76 3_58_81 3_64_75 3_54_76 3_58_82 3_58_80 3_54_82 3_63_82 3_53_82 3_57_81 3_57_82 3_69_73 3_53_79 3_59_81 3_61_73 3_55_75 3_56_75 3_63_75 3_65_75 3_61_75 3_70_73 3_70_74 3_65_79 3_60_81 3_71_81 3_53_76 3_52_77 3_53_77 3_69_77 3_53_78 3_54_75 3_54_79 3_72_82 3_55_73 3_72_80 3_58_75 3_54_74 3_56_76 3_61_79 3_69_75 3_55_79 3_74_74 3_56_74 3_78_80 3_80_75 3_54_77 3_63_81 3_73_80 3_70_84 3_67_81 3_63_73 3_56_73 3_73_75 3_61_77 3_65_72 3_57_73 3_57_80 3_58_77 3_60_79 3_59_78 3_71_77 3_70_77 3_59_80 3_62_81 3_72_74 3_64_82 3_78_77 3_60_72 3_55_82 3_52_79 3_68_75 3_63_74 3_55_76 3_74_79 3_58_73 3_62_73 3_64_80 3_65_80 3_61_76 3_75_80 3_76_74 3_57_74 3_51_80 3_64_83 3_75_74 3_72_73 3_71_78 3_56_79 3_54_80 3_71_76 3_53_81 3_66_79 3_75_75 3_78_82 3_61_74 3_66_76 3_85_78 3_55_81 3_71_80 3_68_78 3_61_82 3_52_78 3_52_81 3_60_78 3_57_79 3_74_77 3_76_76 3_53_83 3_64_72 3_60_77 3_73_79 3_68_73 3_81_74 3_67_82 3_82_79 3_83_82 3_71_83 3_74_82 3_76_81 3_79_82 3_75_81 3_60_82 3_62_82 3_61_81 3_54_83 3_65_82 3_67_79 3_82_77 3_78_75 3_60_74 3_60_76 3_73_72 3_81_82 3_52_82 3_85_80 3_70_81 3_67_74 3_52_83 3_83_81 3_74_73 3_59_75 3_77_82 3_76_78 3_77_74 3_69_81 3_81_80 3_59_77 3_69_82 3_55_80 3_54_73 3_73_81 3_68_83 3_58_74 3_54_78 3_68_76 3_59_76 3_59_72 3_70_82 3_59_73 3_58_72 3_73_82 3_58_78 3_72_72 3_72_77 3_82_74 3_55_78 3_77_75 3_77_81 3_79_76 3_64_73 3_85_82 3_60_80 3_57_75 3_55_77 3_71_74 3_80_79 3_58_79 3_78_79 3_55_83 3_63_76 3_79_78 3_70_76 3_80_81 3_60_73 3_79_74 3_63_80 3_65_76 3_76_75 3_72_78 3_79_81 3_64_79 3_67_72 3_69_83 3_57_77 3_66_74 3_69_74 3_81_79 3_75_76 3_79_73 3_65_73 3_66_73 3_73_74 3_84_76 3_84_77 3_62_77 3_66_72 3_69_76 3_67_76 3_68_72 3_72_75 3_67_75 3_74_81 3_58_76 3_86_79 3_82_75 3_80_74 3_56_82 3_86_78 3_56_80 3_85_79 3_73_76 3_57_76 3_81_81 3_82_81 3_78_76 3_70_80 3_61_78 3_55_74 3_71_73 3_86_76 3_74_78 3_67_83 3_71_82 3_57_78 3_59_82 3_75_82 3_78_81 3_67_78 3_86_81 3_88_79 3_68_77 3_66_83 3_60_75 3_56_77 3_84_74 3_62_76 3_66_80 3_65_83 3_56_78 3_80_77 3_70_79 3_88_76 3_81_75 3_86_77 3_82_82 3_69_79 3_56_83 3_80_80 3_65_81 3_63_78 3_59_74 3_62_75 3_62_74 3_75_73 3_65_77 3_64_74 3_65_74 3_64_77 3_77_76 3_77_73 3_83_75 3_63_77 3_59_79 3_62_78 3_63_79 3_68_79 3_85_77 3_64_76 3_64_78 3_65_78 3_84_79 3_66_82 3_68_74 3_67_73 3_66_75 3_71_72 3_67_77 3_70_75 3_72_76 3_68_82 3_71_75 3_66_78 3_61_80 3_69_78 3_70_78 3_71_79 3_74_76 3_62_80 3_64_81 3_68_80 3_67_80 3_66_81 3_68_81 3_69_80 3_71_71 3_72_71 3_73_73 3_72_81 3_72_79 3_72_83 3_74_75 3_84_82 3_73_77 3_89_79 3_74_80 3_63_83 3_76_73 3_75_77 3_75_78 3_76_79 3_76_77 3_77_77 3_77_78 3_79_75 3_78_73 3_80_73 3_78_74 3_77_79 3_78_78 3_79_77 3_79_79 3_80_76 3_75_79 3_70_83 3_81_76 3_81_78 3_81_77 3_82_78 3_82_76 3_77_80 3_79_80 3_80_82 3_76_80 3_83_74 3_83_77 3_83_76 3_83_78 3_84_75 3_85_75 3_86_80 3_83_80 3_82_80 3_83_79 3_84_80 3_84_78 3_87_77 3_87_78 3_87_79 3_89_74 3_86_74 3_85_76 3_85_81 3_84_81 3_88_75 3_87_75 3_88_74 3_85_83 3_86_82 3_87_81 3_87_80
+Karma	Turgut Reis Cd. A62A, Manavgat	3138560	3676641	1	9
+Kareksan	Girne Blv No:229 D:A, Karşıyaka	2711493	3847464	33	9
+Karina	Kayıkhane Sk. No:15, Şile	2960906	4117907	1	9
+karacaparkanaokulu	Hazar Sokak 6, Odunpazarı	3053423	3975417	10	9
+Aras Kargo	239. Sokak, Karabağlar	2710902	3840005		9
+Aras Kargo	Yavuz Sultan Selim Cd. Aras Plaza No:2, Beykoz	2909389	4109482		9
+Karina Alaçatı	13002. Sok No:6, Çeşme	2637720	3828482	1	9
+Karadeniz Pastanesi	Nevşehir, Yeni Mh	3471500	3862531	33	9
+Hotel Karacam	Reha Midilli Cd. No:70, Foça	2675521	3867044	4	9
+Kural Karadutum	Cumhuriyet Cd. No:52/1, Ayvalık	2669363	3931966	17	9
+Karen Brasserie	No:56, Marmaris	2825884	3684617	1	4
+Karadeniz Sofrası	Namık Kemal Cd. No:129, Bağcılar	2884942	4105345	1	9
+Kardeşler Restaurant	Atatürk Blv. No:130, Bergama	2715827	3910034	1	9
+Hotel Karyatit	Kadir Paşa Sk. No:7, Muratpaşa	3070654	3688135	4	9
+Seval Karabulut	Fener Mahallesi Tekelioğlu Caddesi Astur Ceylan Sitesi No:84 D:E Blok, Muratpaşa	3075732	3685177	6	9
+Karden Otel	2002. Sk. No:21, Muratpaşa	3076658	3684831	4	4
+Kare Otomotiv	Serik Cd. No:139, Kepez	3079707	3692650	27	9
+Maren Karaoke	Güllerpınarı Mah Ahmet Asım, Ahmet Tokuş Blv. no:32, Alanya	3200901	3654376		9
+Kargi Cam	Fığla Mah. Bağcı Cad, Alanya	3202194	3654648		9
+Kar Hotel	Galomat Mevkii, Çaykara, Trabzon	4027777	4062049	4	9
+Karinas Restaurant	Fatih Mahallesi, Adnan Menderes Bulvarı Ersoy Okutan Apt. Altı No:, Mezitli	3454989	3675908	1	9
+Restaurant Karçiçegi	Yalı Caddesi 178, Didim	2727476	3735001	1	9
+Karnaval Luxury	Atatürk Cd. No:148, Buca	2724835	3835343		9
+Crossfit Karsiyaka	İstasyonaltı Mahallesi 8229/1. Sokak No:14, Odin İş Merkez, Çiğli	2705102	3849260	24	9
+Karayolları Lokali	1733. Sk. No:34/A, Karşıyaka	2711278	3845723	1	4
+Karia Pansiyon	No:4, Milas	2752645	3750040	4	4
+Köfteci Kardeşler	Anafartalar caddesi 228 abacıoğlu, Abacıoğlu hanı girişi, Konak	2713429	3841880	1	9
+Yasar Karoser	Yalıntaş Mahallesi 505. Sokak No:1, Mustafakemalpaşa	2838863	4003003	33	9
+Karya Müzik	Hacı Memiş Ağa Sk. 13/B, Menteşe	2836595	3721610	33	9
+Karaca Pastanesi	Atatürk Cd. No:53, Pamukkale	2909199	3777514	33	9
+Moise Karaköy	Felek Sokak 2, Beyoğlu	2897448	4102412	1	9
+Tershane Karaköy	Tersane Cd. No:24, Beyoğlu	2897372	4102280	1	9
+Bonn Karakoy	Yemeniciler Caddesi 40, Beyoğlu	2897028	4102344	1	9
+Oz Karadeniz	Sultan Hamamı Cd. No:4, Fatih	2897152	4101501	1	9
+Karşı Sahne	Güneşlibahçe Sok. No:53, Kadıköy	2902372	4098848		9
+Karaköy Gümrük	Gümrük Sk. no: 4, Beyoğlu	2897577	4102287	1	9
+10 Karaköy	Kemeraltı Cd. No:10, Beyoğlu	2897578	4102380	4	9
+The Haze Karaköy	Necatibey Caddesi 38, Beyoğlu	2897694	4102371	4	9
+Kapı Karaköy	Kemankeş Karamustafa Paşa Mahallesi Necatibey Cad, Baş Cerrah Sk. No:4, Beyoğlu	2897822	4102471		9
+Cheers Karaköy	Mumhane Cd. No:31A, Beyoğlu	2897832	4102414	1	9
+Levanten Karaköy	Necatibey Cd. No:70/A, Beyoğlu	2897835	4102507	1	9
+Tükkan Karaköy	Mumhane Cd. No: 34, Beyoğlu	2897977	4102529	2	9
+Karaköy Lokantası	Kemankeş Cd. No:57, Beyoğlu	2898023	4102468	1	9
+Karakoy Gulluoglu	Kemankeş Cd. No:67, Beyoğlu	2898100	4102485	33	9
+Hadi Karakoy	Kemankeş Mahallesi, Rıhtım Caddesi, Yuva Sk. no:6, Beyoğlu	2898099	4102515	1	9
+Baltazar Karaköy	Kılıç Ali Paşa Mescidi Sk. No 12/A, Beyoğlu	2898107	4102579	3	9
+İnsta Karaköy	Karaköy Bando, Denizciler Sokak 2, Beyoğlu	2898101	4102574	1	9
+Pim Karaköy	Kemankeş Mahallesi Kılıçali Paşa Mescidi Sokak, Karaköy, No:20, Beyoğlu	2898091	4102571	1	9
+Karlık Cafe	Selvi Kökü Sk. 1/A, Üsküdar	2901285	4101068	2	9
+Kartal Palace	Tarlabaşı Blv No: 22, Beyoğlu	2898371	4103761	4	9
+Karadeniz Balıkçısı	Ayanoğlu Sk, Devrek	3195680	4121808	1	9
+Alcan Kardesler	İstinye Cd. No:26, Sarıyer	2905902	4111445	33	9
+Karaca Gayrimenkul	Fahri Kulu Cad. 9C, Selçuklu	3247477	3787859		9
+Karatay Belediyesi	Mengüc Cd. No:8, Karatay	3250312	3786773		9
+Kafe Karatay	Kafes Sk. No:13, Karatay	3252034	3789556	2	9
+Karatay Otomotiv	Zafer Sanayi Sitesi, Selçuklu Cd. No:9	3251385	3794160	33	9
+Urfali Kardesler	Atatürk Blv. No:130/A, Odunpazarı	3049757	3976362	1	9
+Karaman Valiliği	Zeytindalı Bulvarı 144/B, Karaman	3322281	3717018		9
+Karcı Anaokulu	84028. Sk. No:1, Çukurova	3526278	3703345	10	4
+Kare Pizza	Turgut Özal Blv. No:1, Çukurova	3531006	3704466	1	9
+AyMe Karadeniz	Kızılırmak Mahallesi 1450.sokak 3/D Ankara Ticaret Merkezi, Çankaya	3281224	3989940	1	9
+Muazzez Karaçay	Kahire Cd. No:11, Çankaya	3286642	3987782	10	9
+Karaüzüm Restaurant	Nenehatun Cd no:75, Çankaya	3286845	3989779	1	9
+Karacan Akademi	Sakarya Cd. No:11, Çankaya	3285554	3992206	11	9
+PizzaLazza - Kartal	Üsküdar Cd. No:105A, Kartal	2916697	4090132	3	9
+MACFit Kartal	Üsküdar Cd. No:29, Kartal	2917980	4088968	24	9
+Kartal Kule	147, İnönü Cd, Kartal	2919118	4090956		9
+Kartal Çiçekçilik	Egemenlik Blv. No:45 D:B, Kartal	2919077	4088935	33	9
+Espressolab Kartal	Ankara Cd. No: 64, Kartal	2918833	4088846	2	9
+Zeplin Kartal	Hamam Sk, Kartal	2918867	4088879		9
+İstikbal Kartal	Cevizli D-100 Güney Yanyol 15/6, Kartal	2919719	4091068	33	9
+Monumento Kartal	Milangaz Cd. No:75, Kartal	2919903	4090797		9
+Karafırın Brandium	Brandium Ataşehir İç Yolu	2913317	4098333	1	9
+Karagoz Sofrası	Modoko 10, Ümraniye	2915689	4100580	1	9
+Kartaltepe Otel	Kartalkaya Yolu Uzeri 2. km Saraycik Koyu Merkez 14100, Kartalkaya, Bolu	3174307	4073616	4	9
+Karacasu Turizm	Seyit Efendi Sk. No:17/4 Mücavir, Bolu	3160998	4073074		9
+Kare Restaurant	Adnan Menderes Blv. No:8/1, İzmit	2995952	4076414	1	9
+Espressolab Karabük	100. Yıl Mahallesi Prof. Dr. Burhanettin Uysal Cad. No: 27/A Koç Apt, Karabük	3266586	4121835	2	9
+Karabiber Cafe	Yalçın Cd. no:68/A, Kastamonu	3378125	4138964	2	9
+Cafe Karisik	Bartın	3233334	4162837	2	4
+Karainci Pasta	Gazi Cd. No:61, Sinop	3515707	4202155	2	9
+Karainci Fırın	Kademci Sk. No:5/1, Sinop	3514958	4202735	1	9
+Karaoğlu Stationery	Anadolu Blv. No:36, Ortahisar	3975438	4099421	33	9
+Karester Yaylası	Karester, Çaykara	4026670	4060472		9
+Kars Otel	Halitpaşa Cd. no: 33, Kars	4309210	4060777	4	9
+01 Kartal Kokorec	No:26/A, Çeşme	2637671	3828831	1	4
+Karacasu Pide Garden	Mithatpaşa Cd. No:33/A, Güzelbahçe	2692072	3838365	1	9
+Tarihi Karaköy Pilavcısı	Ortabahçe Cd. No:3, Beşiktaş	2900473	4104209	1	9
+Kardeşler Et - Mangal	Fethiye-Antalya Çevreyolu üzeri (D-400), Seydikemer	2935903	3663381	1	9
+Club Karakas Marmaris	112. Sokak 25, Marmaris	2826287	3685657	4	9
+Marmaris Go Karting	Fatih Sultan Mehmet Caddesi 8A, Marmaris	2824697	3684145		9
+Karaca Apart Hotel	320. Sokak 16, Ortaca	2864583	3683798	4	9
+Karacan Park Hotel	Dalaman	2880012	3676268	4	4
+Kindil Kamp ve Karavan	Kındıl Sk, Antalya	3055537	3662519		9
+Karaf Bistro Kaleiçi	Selvi Hanim Konagi, Kılınçarslan Mahallesi 2, Sakarya Sk. No:14, Muratpaşa	3070617	3688213		9
+Karalar Düğün Sarayı	1115. Sk. No:10/H, Muratpaşa	3072459	3689876		4
+Karga Pub Alanya	Kalgidim Sk. no:5/A, Alanya	3199821	3654217		9
+Yedi Kardeşler Restoran	Vatan Cd. No:1, Mezitli	3451497	3675084	1	9
+Karina Balık Restaurant	Erol Kaya Cd No:193/A, Pendik	2923830	4087731	1	9
+Kartal Kokoreç Sofrası	364/2. Sk. no:13/A, Bornova	2720345	3844536	1	4
+Karşıyaka Sınav Koleji	Anadolu Cd. Balatçık Mevkii No:1325, Çiğli	2704281	3851498	10	9
+Hilltown Karşıyaka AVM	6522. Sokak 1, Karşıyaka	2707467	3847944	19	9
+Karşıyaka One Team	Karşıyaka One Team Antrenman Alanı	2708426	3846292	24	9
+Kahve Deryası Karşıyaka	1671. Sk. 105/3, Karşıyaka	2711619	3845808	2	4
+T.C. Karşıyaka Belediyesi	Doç. Dr. Bahriye Üçok Blv. No: 5, Karşıyaka	2711434	3845967		9
+Karşıyaka Satranç Merkezi	1813. Sk. No:28, Karşıyaka	2709934	3846266		4
+Kartal Yuvası İzmir	Gazi Osman Paşa Bulvarı 1E, Konak	2713555	3842754	33	9
+Özel Karataş Hastanesi	336. Sk. No:26, Konak	2712307	3841151	5	4
+Karataş Döner alsancak	Kıbrıs Şehitleri Cd. No:66/B, Konak	2714347	3843763	1	9
+Karyel Gayrimenkul Merkez	İzmir TR, Ali Çolakoğlu Sitesi, Bayraklı	2718353	3845325		9
+Karayel Apart Hotel	Atatürk Caddesi, Dr. Ekrem Uslu Çk. NO:9 Z 03, Bodrum	2743315	3703436	4	9
+Karabulutlar Giyim Merkezi	Doğu Gazi Blv. no:6, Efeler	2784455	3784984	33	9
+Modeka Selgecen Karabaglar	Yeşillik Caddesi 230, Karabağlar	2713395	3838931	1	9
+Anadolubank Karabağlar Şubesi	Yeşillik Cd. No:379, Karabağlar	2713518	3837609	12	9
+QNB Finansbank Karabağlar	Yeşillik Cd. No:421, Karabağlar	2713517	3837380	12	9
+Karadeniz Pide Salonu	Halkalı Cd No:105, Küçükçekmece	2879716	4100068	1	9
+Karsan Otomotiv Sanayii ve Tic. Aş	Hasanağa Organize Sanayi Bölgesi, Sanayi Cd. Nilüfer	2877341	4017466		9
+Kar Beyaz Hotel	İnönü Cad. No:35 D:1, Osmangazi	2906876	4018453	4	9
+Rumeli Kardeşler Sofrası	Vardar Cd. No:36, Osmangazi	2907263	4019722	1	9
+Kosem Karadeniz Pide	Tanzimat Sk. no:12, Kadıköy	2906357	4097135	1	9
+Karacilar Balık Ekmek	Ertuğrul Mahallesi, Unnamed Road, Süleymanpaşa	2751637	4097528	1	9
+Nevzat Karalp Lisesi	Bereket Cd. No:4, Merkezefendi	2901047	3778037	10	9
+Ramada by Wyndham Karacabey	Hastane Sok No.2/2, Karacabey	2835452	4018685	4	9
+Taksi Karacabey Otogar	176 sok no:22 Kat:2 D:5, Karacabey	2835518	4021584		9
+Kazım Karabekir İöo	Camili Sk. No:14, Tepebaşı	3050607	3979364	10	9
+Kazım Karabekir İöo	Kazım Karabekir Cd. No:26, Kızılcahamam	3264428	4046997	10	9
+Metroport Kartal Yuvasi	Kültür Sk. No:1, Bahçelievler	2886247	4099543	33	9
+Nalia Karadeniz Mutfağı	Halkalı Cd B Blok, No:130A, Bağcılar	2881489	4104551	1	9
+Nalia Karadeniz Mutfağı	Caddesi, Prof. Dr. Ali Nihat Tarlan Cd No:103, Ataşehir	2910690	4096745	1	9
+Nalia Karadeniz Mutfağı	Flora Park, Eşref Bitlis Blv. No:15, Pendik	2929396	4093767	1	9
+Nalia Karadeniz Mutfağı	Menderes Blv. No:57/1D İç Kapı No:1, Rize	4051886	4102891	1	9
+Ofis Karat Bakırköy	Yenimahalle Mah. İstanbul Cad. General Kani Elitez Sok.No: 1 34142, Bakırköy	2888136	4097966		9
+Speed Go-Kart	Eski Londra Asfaltı Cd. Kale Outlet Center No:89 D:49, Güngören	2887862	4101614		9
+Aydin Kardesler Koftecisi	İmrahor İlyasbey Cd. No:109 D:A, Fatih	2892613	4099529	1	9
+Toyota Plaza Kar	Fethi Çelebi Cd. No: 45, Eyüpsultan	2893420	4103571	33	9
+Kariye Pembe Köşk	Kariye Müzesi, Kariye Camii Sokak 8, Fatih	2893864	4103128	1	9
+Karakoy kahvesi balat	Mürselpaşa Cd, Fatih	2894772	4103307	2	9
+Ali Ocakbaşı Karaköy	Grifin Han, Tersane Caddesi, Kardeşim Sk. No:45, Beyoğlu	2897280	4102248	1	9
+Balıkçı Kemal Karaköy	Makaracılar Cd. No:3, Beyoğlu	2897036	4102251	1	9
+Bi Balık Karaköy	Yemeniciler Cd. No:57/1, Beyoğlu	2897004	4102368	1	9
+Karisma Sen balık	Kennedy Cad. No:10, Fatih	2898199	4100370	1	9
+Karakoy Afrodit Restaurant	Rıhtım Cd. No:25, Beyoğlu	2897654	4102200	1	9
+Ak'la Kara Tiyatro	Caferağa Mahallesi Bahariye Cad, Akyıldız Pasajı No:92, Kadıköy	2902758	4098536		9
+MADO Karaköy Sahil	Rıhtım Cd. No:3 34425, Beyoğlu	2897573	4102181	2	9
+Kara Lounge Restaurant	Cezayir Sk. no.1, Beyoğlu	2897918	4103105	1	9
+Duble Meze Karaköy	Kemankeş Cd. No:31, Beyoğlu	2897806	4102337	1	9
+Karaköy Çorba Evi	Mumhane Cd. No:35, Beyoğlu	2897847	4102430	1	9
+Berlin Line Karaköy	Mumhane Cd. No.32 B, Beyoğlu	2897968	4102520	1	9
+Ünsal Kardeşler İşkembecisi	Eski Edirne Asf. No:248, Gaziosmanpaşa	2889077	4107122	1	9
+Kafe Park Karadeniz	Eyüp Sultan Bulvarı, Şeyh Raşit Cd. No: 76, Eyüpsultan	2892748	4104131	2	9
+Karakaya Köfte ve Izgara	Çifte Cevizler Cd. No:22/A, Şişli	2898063	4106178	1	9
+Öz Kanatcı Kardeşler	Çayırbaşı Cd. No:168, Sarıyer	2904664	4116173	1	9
+Kartal Yuvası Denizli	1603. Sokak 20A, Merkezefendi	2908551	3777385	33	9
+Karaca Ford Servisi	Fevzi Çakmak Mah, 10636. Sk. Büsan Sanayi Sitesi No: 6, Karatay	3253164	3792552	27	9
+QNB Finansbank Karatay	Köprü Sk. No: 45/1, Selçuklu	3250266	3790729	12	9
+Ercan Kardesler Kuyumculuk	İnci Sk. Kuyumcular Çarşısı No:1, Odunpazarı	3051904	3977358	33	9
+Karum Tost Evi	Kadife Çiçeği Sk. 2/C, Tepebaşı	3051420	3977851	2	9
+Afyok Kardelen Çiçekçilik	Civil karşısı, Kadınana Cd. Karşısı NO: 106/B, Afyonkarahisar	3054763	3875534	33	9
+Helvacı Ali Karaman	İsmet Paşa Cd. No:29/D, Karaman	3321489	3718307	33	9
+Ahmet Karabucak İlkokulu	Seyhan	3531885	3701342	10	4
+Karlık Teras Cafe	Karlık Sk. no:12, Nevşehir	3480313	3862979	1	9
+Kervanhan Karmina Cafe	Edip Akbayram Sk. No:29, Avanos	3484743	3871980		9
+Karaca Av Market	Abdi İpekçi Cd. 10/A, Seyhan	3531709	3701739	33	9
+Karadenizli Dursun Usta	Karacakaya cad, Yağız Sk. No:9, Altındağ	3289671	3995816	1	9
+Gokce Karatas Ilkokulu	Sinan Cd, Çankaya	3284675	3987611	10	9
+Karnaval Sanat Okulu	Büklüm Cd No:10/8, Çankaya	3285851	3991181	10	9
+Kardelen İlkokulu Ortaokulu	Bronz Sk, Yalova	2926713	4059000	10	9
+Meze Balık Kartal	Turgut Özal Blv. No:33, Kartal	2916347	4089787	1	9
+Mustafa Karuşağı İlkokulu	Hezarfen Ahmet, Süleyman Çelebi Cd. No:7, Pendik	2929862	4091153	10	9
+Kumluk Restaurant Kartal	Tekel Cd. No:5, Kartal	2917149	4089326	1	9
+Beyrut Nostalji Kartal	Yücel Kültür Merkezi Arkası, Hasan Ali, Özçin Sk. No:26, Kartal	2918945	4088901		9
+Kebapcı Uzunlar Kartal	Saka Sokak 1, Kartal	2918858	4089007	1	9
+Kartal Merkez Cami	Ankara Cd. No:1, Kartal	2918624	4088894	8	9
+American LIFE Kartal	Karataş Plaza Kat:1 Karlıktepe Spor Caddesi, Edebi Sokağı No:12, Kartal	2919601	4089367	10	9
+Asfor Kartal Evleri	Çayırbaşı Sokak 13, Kartal	2919836	4090000		9
+Titanic Business Kartal	Kaptanıderya Cd. No: 37, Kartal	2920121	4091105	4	9
+Tuzla Karting Park	Şelale Eğitim Parkı, Aydınlı Yolu Cd. No:43/D, Tuzla	2931820	4085857		9
+Karamehmet Araç Bakım	No:, Ankara Cd. No:1, İnegöl	2951760	4007921	14	9
+Bilnet Okulları Kartal	Turgut Paşa Cd. No:67, Kartal	2922337	4089535	10	9
+Kartal 15. Noterligi	Kartal 15. Noterliği, Akan Sokak 8, Pendik	2923596	4089052		9
+Karamürsel Belediye Sinemasi	Cumhuriyet Cad, Kent Meydanı, Karamürsel	2961461	4069331	25	9
+Akbank Karamürsel Şubesi	Cumhuriyet Cd. No:31, Karamürsel	2961578	4069302	12	9
+Mer-Kar Otomotiv	1184. Sokak, Gebze	2946382	4080863	27	9
+Karasahin Barber Shop	İdealtepe Mah.Panorama Sok.Söz Apt.No:10/12 D, Maltepe	2911933	4094207	33	9
+Kök Kardeşler Lokantası	Hacı Alibey Sk. No:6, Beykoz	2909270	4113416	1	9
+Renault ASF Kartal	Pamukkale Sokak, E-5 Yanyol No:2, Kartal	2917831	4091734	33	9
+Kartal Soganlik Ilkokulu	Cantürk Sk. No:3, Kartal	2920448	4092125	10	9
+Karaçam Et Lokantası	Orta Sk No 1, Geyve	3033650	4064100	1	9
+Kartepe Spor Merkezi	İsmet Paşa Cd. no 45, Kartepe	3004573	4074129	24	9
+Kartepe Atv Safari	Kartepe Caddesi 1	3012772	4069498		9
+Kartepe Dostlar Sofrası	Kartepe Cd	3013143	4068550	1	9
+Karacaoğlan Primary School	Çaldıran Mh. 500. Sk. No:1 Pk:06300 Keçiören/ankara, 502. Sk. No:2	3289121	3998673	10	9
+Karabulut Ayıntap Künefe	Kızlarpınarı Cd. No:153, Keçiören	3287258	3999892	33	9
+Kilcioglu Pide Karabük	Kıbrıs Şehitleri Cd. No:19 Merkez, Karabük	3261683	4119672	1	9
+Köfteci Ahmet Karabük	hüriyet caddesi, Karabük	3261706	4119653	1	9
+Kardelen Konakları Safranbolu	Kaya Erdem Cd. No:21, Safranbolu	3268499	4124989	4	9
+Kardemir A.Ş. Genel Müdürlük	Karabük	3263275	4118441		4
+Karadeniz Balık Restoran	Cumhuriyet Cd. No:106, İlkadım	3634087	4128526	1	9
+Kare Baklava (Gaziantep)	Gazi Muhtar Paşa Bulvarı 35B, Şehitkamil	3736613	3707101	33	9
+Arslan Kardeşler Kastamonu	Şht. Cemal Tepeli Sk. No:10/D, Kastamonu	3377830	4137901	1	9
+Karaoğlu Zikir Turizm	Doktor Mecit Barlas Cd. No:5, Şahinbey	3738043	3706308		9
+Karakocan Devlet Hastanesi	Hastane Caddesi 14, Karakoçan	4004941	3894732	6	9
+Opet Karsiyaka Mahallesi	D-130 Karayolu Karsiyaka Mh. Izmit, Altınordu	3790797	4097519		9
+Karadeniz Kus Cenneti	Bayburt Caddesi 6, Araklı	4002107	4088764	1	9
+Inan Kardesler Hotel	Fatih Cad. No:25/A Uzungöl, Çaykara	4030379	4061863	4	9
+Kars Kaz Evi	Atatürk Cd. No:6, Kars	4309092	4061006	1	9
+Cheltikov Hotel - Kars	Şht. Hulusi Aytekin Cd. No:37, Kars	4308949	4060699	4	9
+Kazdağları Karye Müze Otel	185, Ayvacık	2656728	3955664	4	4
+Kartal Yuvası Butik Otel	Sazlı Alti Mevkii Sazlıkoy, Ayvacık	2644857	3952724	4	9
+Çilek Pastanesi Karşıyaka Çarşı	1721. Sk. no:4/B, Karşıyaka	2711806	3845594	33	4
+Migros - Çarşı Karşıyaka Şubesi	Ulvi Başman Sk. No:51/A, Karşıyaka	2711620	3845613	17	9
+İdis İşitme Cihazları - Karşıyaka	11C Doçent Doktor Bahriye Üçok Bulvarı, Karşıyaka	2711428	3846089	33	9
+Karadeniz Pide Ve Lahmacun Salonu	Cumhuriyet Mah. Kazımpaşa Cad. No:88/A (Askerlik Şubesi Yanı), Şarköy	2711805	4061111	1	9
+Tarihi Karataş Hoşgör Hamamı	Mithatpaşa Cd. No:360, Konak	2712082	3840979	33	9
+Karakaşlar Nissan Yetkili Servis	Ankara Asfaltı No:86, Bornova	2719364	3845248	33	9
+Emre Kara Unlu Mamülleri	Cengiz Han Cd no:16, Bornova	2724445	3846533	33	9
+TEB Karya Bodrum Şubesi	Yokuşbaşı Mah. Kıbrıs Şehitleri Cad. Ataman İş Merkezi C Blok, Bodrum	2743661	3704148	12	9
+İsmet Akbulut Karadeniz Gurme	12. Sokak No:191/A, Savaştepe	2762671	3934859	1	9
+Prof. Dr. Aylin Karalezli	Zübeyde Hanım Caddesi 18A, Menteşe	2836050	3721085		9
+Aras kargo Denizli TM	Denizli, Merkezefendi	2904770	3783250		9
+Michelin - Çetinkaya Kardeşler Euromaster	Koza Mah. Hoşdere Yolu Evren Sanayi Sitesi, İstanbul	2866424	4106390	28	9
+Apikal Kardiyoloji Tıp Merkezi	Kartaltepe mah. incirli cad, İhsan Kalmaz Sk. No: 02, Bakırköy	2887264	4098677		9
+Karayel Rent a Car	Sakız Sk. No:2/B, Güngören	2886933	4101940		9
+VakıfBank Karagümrük İstanbul Şubesi	Hırka-i Şerif Mahallesi Fevzi Paşa Caddesi No:223/E, Fatih	2894121	4102464	12	9
+Aloft by Marriott Istanbul Karakoy	Bankalar Cd. No 33, Beyoğlu	2897191	4102473	4	9
+Tarihi Karaköy Balıkcısı Grifin	Kardeşim Sokak 45, Beyoğlu	2897302	4102223	1	9
+Cadde Karadeniz Ev Yemekleri	Mürver Çiçeği Sk. No:14/B, Kadıköy	2902904	4099100	1	9
+Route Burger House Karaköy	Vekilharç Sk. no: 6A, Beyoğlu	2897779	4102525	3	9
+Kuaför Sedat Karahan Hairdresser	Mebusan Ykş. 13C, Beyoğlu	2898840	4103222	33	9
+Karachi Darbar Pakistani Restaurant	Sıraselviler Cd. No:31, Beyoğlu	2898472	4103516	1	9
+Çınar Karadeniz Pide Salonu	Ana Çeşmesi Sk. No:9, Beyoğlu	2898361	4103697	1	9
+CevizAltı Köfte Salonu KARTALTEPE	Fatih Cd. No:26, Bayrampaşa	2890401	4105458	1	9
+Elise Karadeniz Pide & Lahmacun	Eski Bahçe Sk. No:4, Beşiktaş	2902523	4104914	1	9
+Karikatür Bi Kafe Burdur	Kahya Sk. No:4, Burdur	3028273	3771748	2	9
+Akpınar Kartal Seyir Tepesi	Unnamed Road, Eğirdir	3084867	3784501	1	9
+Ehil Fırın Kebap Karatay	10568. Sk. No:47, Karatay	3252966	3791405	1	4
+Halkbank Karatay Sanayi Şubesi	Erkan Cd. No: 26, Selçuklu	3250412	3790921	12	9
+Konyali Kardesler Etli Ekmek	Atatürk Blv, Odunpazarı	3050355	3976451	1	9
+Kartaltepe Alışveriş Ve Yaşam Merkezi	Polatlı-Ankara Karayolu 2. km Elifkent Yanı	3215770	3958137	19	9
+Nazif Kara Kofte ve Kokorec	Mahallesi, Mesaj Cad. No:36/A, Selçuklu	3252326	3800891	1	9
+Özel Karaman Selçuklu Hastanesi	860. Sokak 4, Karaman	3322264	3717330	6	9
+Ziraat Bankası Karaman Şubesi	tahsin ünal Mahallesi ismet paşa Caddesi no: 13 b 70100 karaman	3321644	3718288	12	9
+Karaman Il Saglik Mudurlugu	703. Sk. No:12, Karaman	3323318	3718670		4
+Mektebim Koleji Karaman Kampüsü	Esentepe Mah. No:202/B Çakırbağ Köyü, Karaman	3314334	3717036	10	9
+Karapınar Tapu Sicil Müdürlüğü	İnönü Cd. No:3, Karapınar	3354905	3771588		9
+Kayseri Karayolları Sosyal Tesisleri	"Kofte Vızyon, Türbe Sokak 4", Kocasinan	3550714	3873906		9
+Özel Karem Sürücü Kursu	Turan Güneş Bulvarı 9, Çankaya	3286421	3987664	10	9
+Kartal Imam Hatip Lisesi	Pamuk Sk. No:3, Kartal	2918220	4090322	10	9
+MediaMarkt Kartal İstMarina AVM	52-53 Ankara Caddesi, Kartal	2918780	4088866	33	9
+Anpa Gross Kartal Avm	Yalnız Selvi Cd. No:6, Kartal	2921097	4091242	17	9
+Ramada Encore Istanbul Kartal	Cumhuriyet Mh, Kartal Cd. No:53	2921745	4091231	4	9
+Karamursel Masal Dunyam Kres	Mehmet Tören Sk. No:7, Karamürsel	2958965	4068273	10	9
+Karamürsel İmam Hatip Lisesi	Amiral Cd. NO:261, Karamürsel	2959858	4069057	10	9
+Karacabey Kebap Künefe / Maltepe	Bağdat Caddesi 571, Maltepe	2914778	4091576	1	9
+Nur Abla Karadeniz Sofrası	Nefer Sk. No:15, Çekmeköy	2916052	4103619	1	9
+Kartal Anatolian High School	Karabük Cd. No:10, Kartal	2916872	4091459	10	9
+Kartal Belediyesi Masal Müzesi	Enis Akaygen Sokak 9, Kartal	2922037	4091658	21	9
+Karadeniz Tadal Pide Salonu	Yeşil Cd. No:8, Sultanbeyli	2926120	4096805	1	9
+Tasdelen Karadeniz Et Lokantasi	Habitat Meydan, Sırrı Çelik Blv. 4E, Çekmeköy	2923154	4103054	1	9
+Kartepe Can Çekti Restorant	Kartepe	3013650	4066513	1	4
+Abant Kartal Yuvası Otel	Dereceören Köyü Mevkii Abant Yolu Üzeri 10. km, Bolu	3138449	4065515	4	9
+Karikatür Bi Kafe Batıkent	Meydan AVM No:255/20-21, Yenimahalle	3271622	3996835	2	9
+Rizeli Kardeşler Balık Lokantası	19 mayıs cadde, balıkçılar pasajı Adnan Menderes İş Merkezi 54/7, Gölcük	2982301	4071840	1	9
+Kartepe Ferah Cafe Restaurant	Ceren Sk. No: 3/1, Kartepe	3001872	4073336	1	9
+Karma Sports Center Ovacık	695. Sk. D:13C Blok E-6, Keçiören	3282070	4001555		9
+Karşıyaka Police Station Chief	Şht. Harun Parlak Cd. No:9, Yenimahalle	3278745	3997173	22	9
+Karasu Aqua Park Otel	Ankara Cd. No:211, Karasu	3072666	4109167	4	9
+Garanti BBVA Karasu Şubesi	Mevlana Cd. No: 44, Karasu	3069126	4109311	12	9
+Izmit Kazim Karabekir Ortaokulu	Ergün Sk. No:13/1 No:13/1, İzmit	2994986	4076951	10	9
+Özel Kariyer Kız Yurdu	Turan Güneş Caddesi 21, İzmit	2993602	4076743	4	9
+Ziraat Bankası Karabük Şubesi	Bayır Mahallesi Fevzi Fırat Caddesi No: 82 A 78030 Karabük	3261455	4119634	12	9
+Kuveyt Türk - Karabük Şubesi	Kıbrıs Şehitleri Cd. No:7, Karabük	3261597	4119654	12	9
+Rest by Dedeman Karabük Safranbolu	Atatürk Blv. No:132, Karabük	3263951	4120866	4	9
+Kargi Orman Isletme Mudurlugu	Karaoğlanoğlu Cd. No:110, Kargı	3448348	4113940		9
+Karlısu Karaca Kahvaltı Salonu	Hatay karaca kahvalti & et, Antakya	3611175	3626544	1	9
+Orta Karadeniz Kalkınma Ajansı	Yaşar Doğu Cd. No: 62, Tekkeköy	3643340	4124103		9
+Karsu Et ve Balık Lokantası	K.Maraş - Kayseri Yolu, Onikişubat	3679596	3761014	1	9
+Karadeniz hırdavat ve av bayii	Fatih Sultan Mehmet 3. Sk. No:26/A, Ünye	3728729	4112453	33	9
+Karadeniz Balık Evi Diyarbakır	Bağlar	4021478	3791507	1	4
+Onbir Kardeşler Dinlenme Tesisi	Mescitli Köyü Yolu, Gümüşhane	3942287	4050623	1	9
+Opet Devlet Karayolu Caddesi	Sanayi Mahallesi Devlet Karayolu Caddesi, Ortahisar	3974844	4099741	14	9
+Kardelen Meşhur Kuru Fasulye	D010 No:60, İyidere	4033933	4099733	1	4
+DoubleTree by Hilton Kars Sarikamis	Sarikamis Kars	4261641	4032420	4	9
+Kars Sarikamis Habitat Hotel	bayrak tepe kayak merkezi no:30, Sarıkamış	4261705	4032238	4	9
+Garanti BBVA Kars Şubesi	Kazımpaşa Cad No: 65, Kars	4309470	4060880	12	9
+Kosor Cağ Kebap KARS	POLİSEVİ (eski emn.mud, No:, Faikbey Cd, Kars	4309329	4060207	1	9
+Özel Karşıyaka Piri Reis Okulları	6311. Sk. No: 8, Karşıyaka	2708732	3848183	10	4
+Ziraat Bankası Karşıyaka İzmir Şubesi	Kemal Paşa Cd. No:97, Karşıyaka	2711750	3845664	12	9
+Izmir Karsiyaka Imam Hatip Ortaokulu	Yaşar Aksoy Sk. 30-3, Karşıyaka	2711904	3846295	10	9
+Uğur Okulları Karşıyaka Örnekköy Kampüsü	Örnekköy Köprüsü No:231, Karşıyaka	2711171	3849509	10	9
+Karakaş Otel Ören Cafe Restoran	2068. Sk. No: 17/1, Burhaniye	2693370	3949902	4	4
+Karabağlar İlçe Milli Eğitim Müdürlüğü	10, 2904. Sk, Karabağlar	2712719	3839917	10	4
+Ziraat Bankası Karpuzlu/Aydın Şubesi	Yeni Mahallesi Fatih Sokak No: 26 C / C 09540 Karpuzlu Aydın	2783560	3755685	12	9
+Aras Kargo Trakya Bölge Müdürlüğü	Cumhuriyet Mh. Gürpınar Yolu Cd. No:2 Kat:12 Kaya Millenium Alışveriş, Büyükçekmece	2862750	4101920		9
+Öğretmen Yusuf Kardeş İlköğretim Okulu	Evliya Çelebi Cd. No:3, Küçükçekmece	2879405	4103258	10	9
+HUB962 Coffee Karakoy Art Gallery	Kemeraltı Cd. No:11 D:J, Beyoğlu	2897726	4102532	2	9
+Karpi Trabzon Pidesi Ve Akçaabat Köftesi	Beylerbeyi İskele Cd, Üsküdar	2904478	4104451	1	9
+Kardeşler Restoran, Kahvaltı & Kebap Salonu	Tiyatro Yanı, Taşpazar Adese Yolu, Ebulfeyz Elçibey Cd, Aksaray	3401770	3836785	1	9
+Oto Rapor Kazım Karabekir Şubesi	Kazım Karabekir Caddesi 39, Altındağ	3284923	3994741	16	9
+Kartal Ağız ve Diş Sağlığı Merkezi	Barbaros Hayrettin Paşa Caddesi 50, Kartal	2920143	4091208	6	9
+Kartal Şehit Şükrü Bayrakçı İlkokulu	Yüzyıl Cd. No:58, Kartal	2921930	4090619	10	9
+Ziraat Bankası Karamürsel/Kocaeli Şubesi	4 Temmuz Mahallesi Mehmet Akif Ersoy Bulvari No: 66 41500 Karamürsel, Kocaeli	2961666	4069234	12	9
+Şen Kardeşler Erkek Kuaför Salonu	Çayır Cd. No:182/D, Beykoz	2908733	4114649	33	9
+Kartal Milli Egitim Vakfi Ortaokulu	Akşemsettin Cd. NO:62, Kartal	2921668	4093243	10	9
+Karadeniz Pide Ve Kebap Salonu BOLU	İdil Sk. No:1, Bolu	3159944	4073825	1	9
+Ziraat Bankası Karatekin/Çankırı Şubesi	Buğday Pazarı Mahallesi Atatürk Bulvari No: 64 /A 18100 Çankırı	3362379	4059942	12	9
+Karasu Green park cafe ve restaurant	Yenimahalle, Karasu	3064561	4111620	2	9
+Sağlık Bakanlığı Karasu Devlet Hastanesi	350. Sokak 27, Karasu	3073812	4108993	5	9
+Karabük Gençlik ve Spor İl Müdürlüğü	Nilüfer Sokak 3A, Karabük	3261902	4120462		9
+Sezai Karakoç Canik Kültür Merkezi	Canik	3635197	4126287		4
+Kuveyt Türk Gaziantep-Karagöz Şubesi	Karagöz Cd. No: 4/A, Şahinbey	3738283	3706335	12	9
+Karaköprü Ağız ve Diş Sağlığı Hastanesi	Atatürk Blv. No:59, Karaköprü	3880602	3722046	5	9
+Ceylan Karavil Park Urfa Bulvari	470. Sk. 13 A, Kayapınar	4017099	3792863	19	4
+Mustafa Kemal Atatürk Karşıyaka Spor Salonu	Caher Dudayev Bulvarı 42, Karşıyaka	2707594	3847371	24	9
+Azize Helena Katolik Kilisesi Karşıyaka İzmir	1729. Sokak 53, Karşıyaka	2711468	3845472	9	9
+Türkiye İş Bankası Kültür Yayınları Karşıyaka Kitabevi	Tuna Mahallesi Cemal Gürsel Caddesi No:218, İzmir	2711980	3845539	33	9
+Ziraat Bankası Karabağlar İzmir Ticari Şubesi	Yeşillik Cd. No:416, Karabağlar	2713449	3837571	12	9
+Nizam Karasu Anadolu İmam Hatip Lisesi	Osmangazi	2906443	4022395	9	4
+Resul ÜLkÜMen VeterİNer KlİNİĞİ - Karaman VeterİNer	144. Sk. no12A, Karaman	3321000	3718111	33	4
+Bfit Kartal Çarşı Pilates ve Fitness Salonu	Kadıyoran Sk. No:2, Kartal	2918919	4089169		9
+Türkiye İş Bankası Kartal Sanayi Bölgesi Şubesi	Başkent Cd. No:37, Pendik	2922775	4089441	12	9
+Türkiye İş Bankası Soğanlık Kartal Istanbul Şubesi	Atatürk Cd. No:83B, Kartal	2920096	4091584	12	9
+Les Temps Istanbul Karakoy, Curio Collection by Hilton	Arap Cami Mah. Bankalar Cad. No.9 B, Istanbul	2897372	4102370	4	9
+Gümüşlü kardeşler oto lastik sıfır ve 2el lastik	Zübeyde Hanım Blv, Tepebaşı	3052149	3978197	28	9
+Kebapçı Hüseyin Usta KHU Karaman'ın Gece Kebapçısı	27. Sk. No:11/A, Karaman	3321476	3718283	1	4
+Tek-Kar Otomotiv Kia Yetkili Satis Ve Servisi	Esentepe Mahallesi, D-100 Güney Yanyolu No: 15, Kartal	2919847	4091002	33	9
+Kars Göksu Mandira Burak Göksu Göksubey Süt Ürünleri ve Bal Şarküteri	Bakırcılar Cd. NO:51, Kars	4309632	4060848	33	9
+Karaca	Zergerdan Sokak 33, Sarıyer	2904558	4110395	33	9
+KARAKÖY	Müeyyetzade Mahallesi Kemeraltı Caddesi No:16 A Beyoğlu/İstanbul	2897610	4102414	13	9
+Karma	Mustafa Kocakaya Cd. No:16, Kaş	2941457	3626417		9
+Karakaya	Giresun Cd. No:3/F No:3/F, Keçiören	3284169	3997249	33	9
+Karadenizliler	0000, Karesi	2788307	3964575	1	4
+Karabatak	Karaali Kaptan Sk. No:7, Beyoğlu	2897924	4102527	2	9
+KAROTO A.Ş	Panayır Mahallesi İstanbul Caddesi No:397, Osmangazi	2906250	4023856		9
+Kardem	Ekin Cd. No:25, Esenyurt	2868409	4100780		9
+Karafırın	Süzer Blv. 47/9, Başakşehir	2868397	4106864	33	9
+Karafırın	Ahmet Adnan Saygun Cd. 39/A, Beşiktaş	2903010	4106892	33	9
+Karafırın	Sabiha Gökçen Havaalanı, Pendik	2931639	4090862	33	9
+Karussell	Çamlık Caddesi 71a, Pamukkale	2908808	3774290	33	9
+Karafaki	Çankaya	3276435	3990897	1	4
+Kardens	İzmir-2 Cd. No:43, Çankaya	3285132	3992115	1	9
+Karunsan	Okul Sk, Kartal	2916934	4090869	33	9
+kardelenkirbahcesi	Kemalpaşa mahallesi hikmet şahin kültür parkı, İnegöl	2950479	4006709		9
+Karadut	Fatih Sultan Mehmet Cd. No : 43, Kartal	2921333	4092844	33	9
+Karacalar	Çark Cd. No:183, Serdivan	3038300	4077456	33	9
+Aras Kargo	Gazcılar Mah, Osmangazi	2906771	4019053	33	9
+Aras Kargo	İnönü Caddesi 13A, Lüleburgaz	2734941	4140749	23	9
+Aras Kargo	Şeker Furuş Mah, Konya	3249138	3786977		9
+Aras Kargo	İsmet Paşa Mah, Zonguldak	3179858	4145327		9
+Çeşme Kariyer	Atatürk Blv. No:2, Çeşme	2630313	3832407		9
+Karaburun Belediyesi	Merkez Mah. Başkomutan, Atatürk Cd. No:4, Karaburun	2650973	3863600		9
+Karadeniz Pastanesi	Çarşı Cd. No:8, Ayvalık	2665868	3933181	33	9
+Karadeniz Pastanesi	Aydın Cd, Söke	2741312	3776087	33	9
+Yurtiçi Kargo	1953. Sk. 15/A, Efeler	2784233	3784690		4
+KarŞIyaka Market	Eldirek mahallesi Karşıyaka sokak No:126, Fethiye	2919948	3667533	17	9
+Karina Ayvalık	Ayvalık Yat Limanı Atatürk Bulvarı No:65	2668790	3931339	1	9
+Karayel Restaurant	Ayvacık	2606503	3947895	1	4
+Kardem Tekstil	İstanbul Yolu No:31 No:31, Keşan	2670907	4087170		9
+MNG Kargo	İvedik Cd. No:258A, Yenimahalle	3280151	3996415		9
+Kardelen pastanesi	Yeniyol mahallesi Lütfi sönmez caddesi 31, İÇ KAPI No:301, Dazkırı	2986143	3791801	33	9
+Karataş Apart	Kemal Seyfettin Elgin Blv. No:60, Marmaris	2825468	3684539	4	9
+Karen Pastanesi	61. Sk, Marmaris	2827315	3685435	33	4
+Sürat Kargo	Cumhuriyet Caddesi 31, Üsküdar	2902573	4102779	23	9
+Karen Hotel	209. Sk. No:5, Marmaris	2825221	3684184	4	4
+Karaçalı İlkokulu	Okul Sk. No:15, Dalaman	2880858	3675017	10	9
+Kardelen Kuaför	Atatürk Bulvarı 21, Karaköprü	3879286	3716587	33	9
+Kardeşler Sailing	Fethiye Belediyesi Çocuk Parkı Önü, Kordon Caddesi No.11	2911003	3662316		9
+Karizma Restaurant	Ovacık Cd. No:49/1, Fethiye	2915595	3657763	1	9
+Kardeşler Lokantası	İstanbul Cd. No:84, Eyüpsultan	2891306	4115952	1	9
+Kardeşler Lokantası	Tansa Sk. No:17, Dinar	3016770	3806745	1	9
+Kardesler Restaurant	Gazcilar Çıkışı, Osmangazi	2906051	4019509		9
+Karakuş Gözleme	Çakırlar Sosyete Pazarı, Konyaaltı	3053054	3686359	1	9
+Karatepe koyu	Karatepe Köyü, Kartepe	3000965	4068925		9
+Karadeniz Pide	Atatürk Cd. No:154, Kartal	2920528	4091568	1	9
+Karmen Pastanesi	459. Sk. No:9 D:1, Konyaaltı	3062933	3687087	33	4
+Karakuş Restaurant	Çıralı Sk No:546, Kemer	3047792	3640501	1	9
+Şen Kardeşler	19. Sk. No:48, Akhisar	2783997	3892070	1	4
+Karel Elektronik	Gazneliler Caddesi 10, Sincan	3254290	3997564		9
+Karatay Shoes	Cuma Pazarı, Fakılar Sk. 6/A, Alanya	3199952	3654527	33	9
+Kare Veteriner	Türbe Cd. No:19/B, Erdemli	3430894	3660751	33	9
+Pidecim Karadeniz	AKCA ALAN MAHALLESI SANAYI SITESI GIRISI, 4124. Sk. NO:2, Serik	3112284	3691415	1	9
+Kardeşler Kıraathanesi	159. Cd. No:31, Isparta	3055111	3777939	2	4
+Kar Hotel	5425. Sk. No: 4, Akdeniz	3463865	3681084	4	4
+Karataş Belediyesi	Atatürk Caddesi 62, Karataş	3538359	3657210		9
+Çelik Kardeşler	Menderes-İzmir-Aydın Yolu No:16, Gaziemir	2714298	3828827	33	9
+Kardeşler Kuruyemiş	Yahya Kemal Beyatlı Cd. No:45, Buca	2719046	3838324	33	9
+Karafaki Restaurant	1120. Sk. NO:62, Bodrum	2723535	3705497	1	4
+Karamel Pastanesi	Arkaltı Cd. No:4, Orhangazi	2930997	4049750	33	9
+Kartal Mobilya	İnönü Caddesi 47A, Şahinbey	3737203	3705731	33	9
+Kardeşler Döner	Turgut Reis Caddesi 255A, Bodrum	2741141	3703929	3	9
+Kardeşim Mantı	Doğru Muvakkithane Cd. No:14, Sarıyer	2905581	4110489	1	9
+Karya Hotel	50. Yıl Cd, Kuşadası	2726160	3786043	4	9
+Karabaglar Kaymakamligi	Halide Edip Adıvar Cd. Yanyolu No:110, Karabağlar	2712753	3839948		9
+Endura Karşıyaka	Anadolu Cd. No:612, Karşıyaka	2708932	3848193		9
+VE Hotels Karşıyaka	Şht. Cengiz Topel Cd. No:27, 35590, Karşıyaka	2709146	3845955	4	9
+Karadenız Pıdebank	HASAN EFENDİ MAH. KAZIM KARABEKİR CAD, SEVGİ YOLU NO:4, Efeler	2784292	3785024	1	9
+Dent35 Karşıyaka	Doç. Dr. Bahriye Üçok Bulvarı 1/3, Karşıyaka	2711440	3845932	6	9
+Karsiyaka Dental	Doç. Dr. Bahriye Üçok Blv. 19/A, Karşıyaka	2711447	3846207	6	9
+Karşıyaka Anıt	Cemal Gürsel Cad, Karşıyaka	2712409	3845552	32	9
+Etstur Karşıyaka	Yalı Blv. No:166/A, Karşıyaka	2712199	3845607		9

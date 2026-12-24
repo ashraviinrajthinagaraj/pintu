@@ -1,0 +1,401 @@
+#3_56_73 3_54_76 3_61_81 3_67_81 3_65_79 3_57_81 3_52_76 3_73_75 3_52_80 3_51_80 3_52_79 3_52_81 3_53_81 3_53_82 3_53_83 3_57_73 3_59_72 3_60_72 3_59_73 3_60_73 3_61_73 3_58_73 3_65_75 3_55_76 3_56_76 3_64_81 3_62_73 3_56_79 3_58_72 3_62_77 3_58_80 3_63_73 3_64_72 3_65_72 3_76_81 3_69_73 3_64_73 3_73_80 3_63_81 3_71_81 3_76_80 3_65_73 3_66_73 3_63_74 3_56_74 3_64_82 3_68_73 3_69_74 3_66_72 3_75_81 3_60_80 3_59_74 3_67_72 3_67_73 3_68_72 3_78_81 3_58_82 3_57_75 3_74_81 3_65_80 3_53_76 3_81_82 3_54_75 3_54_74 3_71_74 3_76_75 3_54_78 3_53_78 3_70_74 3_54_77 3_53_77 3_58_81 3_54_81 3_54_79 3_54_80 3_60_79 3_55_75 3_55_74 3_55_78 3_56_75 3_62_81 3_55_77 3_82_77 3_57_76 3_80_75 3_55_79 3_55_80 3_56_78 3_57_78 3_57_82 3_58_75 3_71_83 3_77_82 3_61_79 3_57_80 3_55_81 3_57_79 3_82_82 3_57_74 3_77_81 3_73_74 3_69_75 3_82_81 3_55_82 3_54_82 3_55_83 3_54_83 3_72_77 3_72_74 3_56_82 3_59_81 3_78_82 3_58_74 3_60_75 3_60_74 3_61_74 3_61_75 3_62_75 3_72_75 3_63_75 3_62_74 3_64_74 3_64_75 3_59_75 3_65_74 3_63_82 3_58_77 3_60_76 3_60_77 3_59_77 3_58_78 3_59_78 3_59_76 3_59_79 3_58_79 3_62_76 3_61_77 3_61_78 3_62_78 3_63_79 3_60_78 3_63_76 3_64_76 3_63_78 3_64_77 3_64_79 3_65_76 3_66_74 3_67_74 3_68_74 3_70_73 3_66_75 3_67_75 3_66_76 3_65_77 3_67_76 3_68_76 3_67_77 3_68_75 3_69_76 3_69_77 3_70_77 3_70_76 3_70_75 3_71_77 3_71_75 3_70_81 3_68_78 3_61_80 3_66_78 3_69_78 3_68_79 3_69_79 3_71_79 3_66_79 3_67_79 3_76_76 3_64_83 3_75_75 3_59_80 3_81_74 3_59_82 3_60_81 3_79_81 3_81_81 3_62_80 3_65_81 3_64_80 3_63_80 3_66_81 3_66_80 3_69_81 3_68_81 3_70_80 3_73_81 3_61_82 3_62_82 3_65_82 3_76_78 3_68_82 3_80_81 3_66_82 3_67_82 3_69_82 3_70_82 3_71_71 3_72_72 3_72_71 3_72_73 3_73_72 3_73_73 3_71_78 3_71_80 3_72_81 3_72_76 3_74_74 3_72_79 3_72_82 3_73_76 3_77_79 3_71_82 3_87_79 3_73_82 3_74_75 3_74_80 3_74_82 3_74_79 3_74_73 3_75_73 3_75_77 3_76_74 3_77_75 3_77_74 3_78_76 3_77_76 3_80_74 3_79_74 3_78_77 3_79_78 3_80_78 3_80_77 3_82_75 3_75_80 3_82_74 3_65_83 3_67_83 3_68_83 3_69_83 3_70_83 3_81_77 3_82_76 3_78_80 3_77_80 3_79_82 3_78_79 3_79_80 3_83_82 3_79_79 3_80_79 3_80_80 3_81_80 3_81_79 3_83_75 3_82_79 3_84_76 3_84_77 3_85_75 3_84_74 3_85_80 3_85_79 3_86_79 3_86_80 3_88_79 3_85_76 3_82_80 3_83_81 3_86_81 3_84_82 3_84_81 3_87_75 3_88_74 3_85_82
+Yayla Restaurant	Fethiye Mahallesi, Denizli Aydın Yolu, Kuyucak	2853714	3790197	1	9
+Hotel Yayoba	malkara yolu 4.km, Süleymanpaşa	2744381	4094686	4	9
+Huzur Yayınevi	Yavuz Selim Cd. No:25/A, Küçükçekmece	2878327	4098845	33	9
+Yay Konağı	1. Cadde No:194/B, Artuklu	4074107	3731380	1	9
+Karester Yaylası	Karester, Çaykara	4026670	4060472		9
+Yaylacı Otel	Sahlan Otelcılık Turız, Kaplıca Caddesi 2, Çamlıhemşin	4109873	4095394	4	9
+Yayla Palas Hotel	Koşu Yolu Ara Sokak 26, Kırklareli	2722113	4174128	4	9
+Yayla Kasap Restaurant	Çatalca	2845370	4122531	1	4
+Subaşı Yayla Kasabı	Subaşı mahallesi, İstanbul Cd. 314 /B, Çatalca	2845554	4122330	33	9
+İnkılâb Basım Yayım	Fevzi Paşa Caddesi Şehitkubilay sok. no: 6/A-B, Fatih	2894912	4101728	33	9
+Mordem Fotokopi & Yayıncılık	Mollahüsrev Mahallesi, Kirazlı Mescit Sk. No: 19/1, Fatih	2896118	4101477		9
+Yapı Kredi Yayınları	İstiklal Caddesi 161, Beyoğlu	2897693	4103314	26	9
+Dost Kitabevi Yayınları	Karanfil Sokak 11, Çankaya	3285527	3991966	33	9
+Uzun Yayla Döner	GENÇOSMAN CAD NO:57, Tuzla	2929571	4083828	1	9
+İlkay Yayan Sürücü Kursu	Şükrüpaşa Mahallesi 101.Sokak Emregür Apt. No:7, Edirne	2658309	4166855	10	9
+Yayla Bakliyat Mersin Fabrika	B-1 Cd, Toroslar	3464877	3683812		4
+Küçük Yayla Kızların Yeri	Avşar Kıyıkışlacık yolu üzeri, Milas	2771857	3726118	1	9
+Ozel Yaylali Goz Hastanesi	No 21, 495. Sk, Merkezefendi	2908167	3778140	5	4
+Zigana Gumushayak Yaylakent Hotel Bungalow	Erzurum Trabzon Eski Tarihi Yolu Zigana Geçidi Eski Zigana Tüneli, Torul	3940376	4064076	4	9
+Türkiye İş Bankası Kültür Yayınları Karşıyaka Kitabevi	Tuna Mahallesi Cemal Gürsel Caddesi No:218, İzmir	2711980	3845539	33	9
+Yaykoop Kadıköy Kitabevi/Antika Kitap Kafe	Caferağa, Tellalzade Sk.,Kadıköy	2902627	4098924	2	9
+Reyhanlı Belediyesi Basın Yayın ve Halkla İlişkiler Müdürlüğü	Reyhanlı/Hatay	3656712	3626384		9
+Yaylaköymahallesi	kuşadası yaylaköy	2732534	3777803	4	9
+YayaRaw	1383. Sk. 7/A, Konak	2713894	3843244	33	4
+Yayla Kasabı	134. Sk, Marmaris	2824710	3683822	33	4
+Efsus Yayınları	Ahmet Kabaklı Cd. NO:94/B, Bağcılar	2884418	4103639		9
+Can Yayınları	Hayriye Caddesi 2, Beyoğlu	2897871	4103168	33	9
+Aktaş Yayıncılık	Hallaç Mehmet Çk. No:2, Fatih	2894684	4102645		9
+Akfen Yayık	Fuatpaşa Cad. 36-6, Fatih	2896601	4101436	33	9
+Şule Yayınları	Alayköşkü Cd. D:4, Fatih	2897667	4100990	33	9
+Yayla Tost	Çukurçeşme Cd. No:58, Gaziosmanpaşa	2890738	4105961	3	9
+Seçkin Yayıncılık	2158. Sk. No:13, Çankaya	3276656	3990933	33	4
+Yayla Camii	Yaylapınar Sokak 47, Tepebaşı	3048703	3979580	8	9
+Yayla Cafe	Üstündağ Sk. No:7 D:B, Yalova	2927977	4065770	2	9
+Hız Yayınları	Yeşilvadi Sokak 4, Ataşehir	2910469	4096707		9
+Şolma Yaylası	Şolma Yaylası, Maçka	3001341	4057595		9
+Yargı Yayınevi	Turan Çiğdem Cd. 36/3, Yenimahalle	3274006	3997663		9
+Berkay Yayıncılık	Eymak Plaza, 1532. Sk. No:9/4, Yenimahalle	3275855	3999545		9
+Gold Yayla	Vatan Cd. No:12, Atakum	3623889	4135200	2	9
+Başalağan Yaylası	Köyü Cami, Yağcılar Küme Evler 26, Koyulhisar	3807175	4047724		9
+Yayın Ağacı	629/1. Sok Ön-Ya Park Plaza 28/E, Kayapınar	4017028	3795583	33	9
+Karakaban Yaylası	Karakaban Yaylası, Maçka	3961365	4081861		9
+Yaylıoğlu Nakliyat	Deniz Sokak 3, Ortahisar	3973256	4100628		9
+Balahor Yaylası	Balahor Yaylası Mh. , Arslanca Köyü, Gümüşhane	3994532	4049548		9
+Grand Yayla Otel	3100. Sk. No:1, Çeşme	2631201	3832776	4	4
+Yayla Gözleme Çaglarcaköyü	Antalya	3045315	3687018	1	4
+Çetin Yayın Dağıtım	100. Yıl Teknik Lisesi Cd. 146 A, Altıeylül	2790016	3962331	33	9
+Halis Yay Kuafor	Tanzimat Sk. No:9, Kadıköy	2906315	4097116	33	9
+Birey Egitim Yayinlari	3142. Sk No:4, Esenyurt	2863127	4105495		4
+Bora Yayıncılık Dağıtım	Merkez Mahallesi, Prof. Mustafa Nevzat Pisak Caddesi, No: 11/1, Bahçelievler	2882055	4101568	10	9
+Abbas Waffle Yayla	Adnan Kahveci Blv. 103/B, Bahçelievler	2886242	4100114	1	9
+Yayla Rumeli Dondurma	Ferit Selimpaşa Cd No:4 D:B, Bahçelievler	2886109	4100111	33	9
+Yayla Restaurant çameli	Atatürk Bulvarı 49, Çameli	2934915	3707652	1	9
+Gökçe Kitabevi Yayınevi	Bursa Cd. No:117, Pamukkale	2910406	3774443	33	9
+Doğuş Yayın Grubu	Ahi Evran Caddesi 4, Sarıyer	2902147	4111475		9
+Derekoy Dikilitas Yaylası	Dereköy Mahallesi, Bozkır	3206909	3713725	4	9
+Yaylalar Kasap Haşim	Org. Asım Gündüz Cad, Kütahya	2998199	3941777	33	9
+Bozok Yayla Evi	Çapan oğlu mahallesi, Cemil Çiçek Bv No:169, Yozgat	3479087	3978740	1	9
+Yayla OptİK & Lens	Fevzi Çakmak Cd. 92/A, Tuzla	2931054	4082817	33	9
+Yayık Ağası - Suadiye	Ayşeçavuş Caddesi 20, Kadıköy	2908516	4096237		9
+Mor Elma Yayıncılık	Kartal Sk. No:4/a, Sultanbeyli	2927254	4093661		9
+Kitap Otağı Yayınevi	Kurtuluş Mahallesi Şehit Polis Murat Kaya Caddesi No: 6 No: 6 3C, İskenderun	3617076	3658541		9
+Belen Yayla Otel	Esenlioba Küme Evleri No: 34 Perşembe Yaylası, Aybastı	3731427	4062854	4	9
+Kovlakoz Yaylası / Trabzon	Kovlakoz Yaylası Yüzüncüyıl Mahallesi, 61750 Maçka/Trabzon	3969132	4074492	4	9
+Yayla Gevrek and Borek Firini	1080. Sk. No:14A, Buca	2718065	3839346	33	4
+Turkiye Diyanet Vakfi Haciveyiszade Yayinevi	camii altı, Sultanşah Cd. No:39/B, Selçuklu	3248855	3787655	33	9
+TRT Yayıncılık Tarihi Müzesi	Turan Güneş Bul, Çankaya	3284193	3984575	21	9
+Kayseri Ilim Yayma Cemiyeti	Aşık Veysel Blv. No:36, Melikgazi	3552732	3872044		9
+Atılgan Et Yayla Şube	Şinasi Dural Cd. No:41, Tuzla	2930613	4083274	17	9
+Beykoz İlim Yayma Cemiyeti	Gürkan Sokak 15/1, Beykoz	2909440	4115219		9
+Yayla Mocamp Doğa Evi	Ankara Caddesi 108, Kartal	3243362	4063364		9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3652050	3695322		9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3651975	3696237		9
+Yeşil Yayla Izgara Ocağı	Perşembe Yaylası, Aybastı	3729723	4062678	1	9
+Gürgendağ Yaylası Zirve Lokantası	Unnamed Road, Trabzon	3940635	4082465	1	9
+Zeytindalı Yayla Otel Restaurant	Haçkalı Baba Yaylası, Düzköy	3942479	4082550	4	9
+Yaylaci Ticaret Bosch ve Vestel	Atatürk Cd, Ardeşen	4099015	4119200	33	9
+Göl Restaurant-Buldan Yayla Gölü	BULDAN YAYLA GÖLÜ	2877231	3805652	1	9
+Çetin Yayın Dağıtım - Paşaalanı Şubesi	21055 Sokak no 38 - a, Karesi	2788791	3967063	33	9
+RE/MAX Sonuç Engin Yaylı	Bağdat Caddesi, Şerafettin Sk. No:2 D:1 D 8, Kadıköy	2907191	4096550		9
+Yaylalılar Lezzet Etli Ekmek & İzgara	Konak Mahallesi, Lefkoşe Cd. Bauhaus Karşısı No:28, Nilüfer	2899192	4020859	1	9
+Yayla Camii Egitim ve Kultur Vakfi	Gülter Hanım Sk. No:6, Bahçelievler	2886019	4100245	8	9
+İstanbul Bahçelievler Yayla İlköğretim Okulu	Şükufe Nihal Sokak 14, Bahçelievler	2886260	4099971	10	9
+FENERBAHCE SK Topuk Yaylasi Tesisleri	"Bolu Dagi, Duzce", Maltepe	2909779	4095147	24	9
+Yayladağı Anadolu İmam Hatip Lisesi	Kurtuluş Mah, Yayladağı	3605317	3590876	10	9
+Kulakkaya Yayla Kasabı - Bagi ÖNAL	Yavuzkemal / Kulakkaya Mahallesi, Dereli	3833999	4069926	1	9
+Yayladere KÖYÜ Sosyal YardimlaŞMa Ve Kalkindirma DerneĞİ	Gümüşhane Cd. No:45/A, Kağıthane	2899402	4108928		9
+Yayla Bakliyat Ankara Fabrika Genel Merkez	İstanbul Yolu 30. Km. Fatih Sultan Mehmet Bulvari No:327, Kahramankazan	3263450	4004819	17	9
+Başarırlar Yayın Dağıtım Bayramyeri Şubesi (KR STORE)	497. Sk. No:22, Merkezefendi	2908302	3778305	33	4
+Türkiye İş Bankası Kültür Yayınları Ulus Müze Kitabevi	Hacı Bayram Mahallesi Çam Sokak No:3, Ankara	3285497	3994261	33	9
+İlim Yayma Cemiyeti Mevlana Celalettin Yükseköğretim Erkek Yurdu	Yeni Yapı Sk. No:3, Selçuklu	3251291	3796980	4	9
+Almus Haremi Yaylası Garden Suites Bungalows Hotel and Restaurant	Almus	3689594	4040858	4	4
+Meric Av Balik Tekne Ekipman ve Tekne Turlari Yayla Subesi	Yayla sahili, Liman Caddesi, Keşan	2638704	4060691	33	9
+Fatih sultan Mehmet eğitim ve araştırma hastanesi poliklinik yaya Girişi	Üsküdar-İçerenköy Yolu Cd. No:45, Ataşehir	2910763	4097216	5	9
+Yayteks	60005. Cadde 80, Şehitkamil	3742968	3708176	33	9
+Yaylakaya Halısaha	Yaylakaya Mah, Demre	2999774	3625700		9
+Yaylakaya İlkokulu	Özenler Sk. No:27, Demre	3000317	3625669	10	9
+Altınyaka yaylası	Altınyaka, Kumluca	3034282	3655171		9
+Abanoz Yaylası	"Marka Marka, Atatürk Bulvarı 2", Anamur	3292974	3630883		9
+Karahıdırlı Yaylası	Karahıdırlı Köyü, Erdemli	3427572	3673807	4	9
+Yaylali Mahallesi	Alanya Yaylalı Mahalle,si	3209282	3651809	4	9
+Okullar Yayınevi	Eski İzmir Cd. 12b, Konak	2712931	3840234		9
+Yayla Sofrasi	Doktor Cevdet Nasuhi Savran Sok. Özen İş Merkezi 2/B, Menteşe	2835695	3721006	1	9
+Yaylada Apart	Recep Gülmüş Cd. No:7, Marmara	2755609	4058745	4	9
+Yayla Borek	Fatih Sokak 26, Avcılar	2872299	4098050	1	9
+Yayla Et	Siyavuşpaşa Mah.Feritselimpaşa Cad.Kızılcık sok. no:18 Bahçelievler	2885897	4100346	33	9
+Yayla Kuruyemiş	Belediye Cd. 5/E, Pursaklar	3290309	4003833	33	9
+Yaylacık, Çatalca	Yaylacık, Çatalca	2822014	4135725	24	9
+NotCopy Yayıncılık	Bozdoğan Kemeri Cd. No:22, Fatih	2896120	4101315	33	9
+Hatırla Yayıncılık	Moda Cd. Özgür İş Hanı No:28 K:4 D:403, Kadıköy	2902491	4098833		9
+Toprak Yayıncılık	Neşet Ömer Sk. No:15/4, Kadıköy	2902253	4098933		9
+Damla Yayınevi	Eminönü; Alemdar Mah Prof. Dr. Kazım İsmail Gürkan Cad. No:6, Prof., Fatih	2897616	4101003		9
+Adeda Yayıncılık	Eski Çırpıcı Yolu Sk. Merter İş Merkezi No: 2/8, Zeytinburnu	2889910	4100954		9
+erkankitap_yayındağıtım	Hz. Halid Bulvarı 60/1, Eyüpsultan	2892862	4104887		9
+Yayla Pansiyon	Cevizli Yolu, Akseki	3176465	3719477	4	9
+Yaylabaği kasabası	yaylabağı kasabas, İhsaniye	3053843	3897442	17	9
+YaylabaĞI BeledİYesİ	Yaylabağı Köyü İç Yolu No:7, İhsaniye	3053775	3897493		9
+Burucek Yaylası	Ramazanoglu Cad, Seyhan	3482730	3735106		9
+Bilim Yayınları	Gazi Mustafa Kemal Blv. No: 5, Çankaya	3285255	3992100		9
+Barok Yayıncılık	Mithatpaşa Cd. No:66/11, Çankaya	3285963	3991853		9
+Palme Yayınevi	A.Adnan Saygun Cd. Sıhhiye No:10/1, Çankaya	3285906	3992769		9
+Yayla Lokantası	medrese mahallesi eski üzüm pazarı aralığı, Yozgat	3480750	3982159	1	9
+Yaypel Elektronik	Gayret Sk. no:6/a, Ümraniye	2909117	4102342	33	9
+Derebalık Yaylası	Aydınpınar Köyü Düzce	3105130	4085506		9
+Eradil Yayincilik	2178. Sk No:13 D:B, Yenimahalle	3270267	3999335		4
+Orhun Yayınevi	Sakarya, Türkiye Başpınar Mahallesi 1134 Sokak Nu.: 13/10 Şeref, Hendek	3074636	4079634		9
+Üçgürgen Yaylasi	ahmetoğluköyü Tosya Kastamonu	3422585	4088932	4	9
+Yaylasaray KÖYÜ	Taşova	3613808	4067985	4	4
+Haydağa Yaylası	Haydağa Yaylası No:6, Yoğunoluk	3620335	3759286	4	9
+Başkonuş Yaylası	Avgasır mah. Araplı sokak. Kahramanmaraş Andırın yolu üzeri 55. km 12, Onikişubat	3658274	3756598	4	9
+Camici Yaylası	Niksar Çamiçi Yaylası	3714938	4064374	4	9
+Pusula Yayınpark	Şht. Er Hasım Er Sk. No:3, Elazığ	3917476	3866859	33	9
+ŞAtih YaylabaŞI	şatıh, Artuklu	4071734	3732598	4	9
+Ketençukuru Yaylası	Kuzbağı Köyü Ketençukuru Yaylası, Reşadiye	3741852	4044077		9
+Ketençukuru Yaylası	Kuzbağı Köyü Ketençukuru Yaylası, Reşadiye	3745008	4043394		9
+Ayeser Yaylası	Uğurtaşı(İstavri)Köyü, Torul	3929190	4055719		9
+Karadağ Yaylası	Karadağ Camii, Açıkalan, 61400 Vakfıkebir/Trabzon, Düzköy	3936779	4095060		9
+Yerlice Yaylası	Yerlice köyü....Haçka, Düzköy	3942484	4081494	4	9
+Camibogazı Yaylası	Yağlıdere, Gümüşhane	3948126	4046030		9
+Dizgine yaylası	Eynesil	3913583	4098452	20	4
+Yaylacık Ortaokulu	Akçaabat	3958899	4101394	10	4
+Deveboyu yaylası	Gumushane	3977049	4095730		4
+Gito Yaylasi	Gito yaylasi cici baba dağevi, Çamlıhemşin Rize TR	4091402	4090284	4	9
+Amlakit Yaylası		4107097	4090137		4
+Hazindak Yaylası		4106981	4093262		4
+Huser Yaylası	Huser Yaylası, Çamlıhemşin	4107018	4104324		9
+Beyazsu Yaylası	Beyazsu Yaylası,Borçka(Deviskel Suyu yolu üzerinden devam edilir)	4194115	4138522		9
+Gökçeada Yayla Pansiyon	Şahinkaya Köyü, Gökçeada	2578430	4015031	4	9
+Elma Kuzu Yaylası	bozyazı elma kuzu yaylası	3303333	3639999	4	9
+Mut Kozlar Yaylası	Kozlar Yaylası, Mut	3351012	3673545		9
+Arslanköy Yayla Kasabı	Atatürk Caddesi, Toroslar	3462612	3685404	1	9
+Erdem Yaylı Yatakları	Balakan Sk. 16/A, Karesi	2788384	3964932	33	9
+Yüksel Pastanesi Yayla	Yayla, Ferit Selimpaşa Cd No:42 D:A, Bahçelievler	2885921	4100533	33	9
+Meşhur Yayla Kokoreçcisi	Mahmut Ardıç Sk. No:18, Bahçelievler	2885950	4100108	1	9
+Yayla Ayçiçeği Anaokul	Kırklareli	2722562	4173965	10	4
+Yayla Mahallesi Muhtarlığı	Cengiz Topel Caddesi 38, Tuzla	2930812	4083162		9
+Yayla Mahallesi Muhtarlığı	Kadizade Rumİ Cd. No:1, Keçiören	3282910	3999146		9
+Yaygınlar Spor Kulübü	Molla Gürani Mahallesi Oğuzhan Caddesi, Saray Hamamı Sokak No:32/A, Fatih	2894045	4101386	24	9
+Bilge Devlet Yayınları	Şair Mehmet Emin Sk. No:10/A, Fatih	2893778	4101206		9
+Ozden Gazetesi ve Yayinlari	Dizdariye Medresesi Sk. No:15 D:6, Fatih	2897219	4100629		9
+Akıl Fikir Yayınları	Alayköşkü Cd, Fatih	2897744	4101048	33	9
+Erikli Yaylası Yalova	"Erikli Şelalesi, Çınarcık", Gaziosmanpaşa	2891605	4106673		9
+Yayla Fitness Club	siyah demir kapı, Hamidiye mahallesi Girne cad.Hızır sk Filiz iş, Kağıthane	2897208	4109319	24	9
+Derekoy Sarıot Yaylası	Dereköy Mahallesi, Bozkır	3212288	3710962		9
+Sarnıç Yayla Evleri	Darısekisi Mah, Toroslar	3457298	3695545		9
+Yayaroğlu Gıda Market	Fatih mah. Kaputaş yay.Eskil Aksaray	3323758	3833927	17	9
+Ertem Basim Yayin	Başkent OSB, Sincan	3240447	3981485		9
+Oktay Yaylacık Coıffeur	Turgut Özal Blv. & 81118. Sok. No:108 D:1, Çukurova	3530429	3704664	33	9
+Liberte Yayın Grubu	Gazi Mustafa Kemal Blv. No:108 D:16, Çankaya	3284380	3993166		9
+ICT Yayın Grubu	Bişkek Cd. 83/4, Çankaya	3281834	3992518		9
+Yeşil Yayla Camii	Yıldırım	2910199	4018108	8	4
+Yayalar Mahallesi Muhtarlığı	Yayalar Mh. Yayalar Cd. Pk:34909 Pendik/istanbul	2926488	4090501		9
+Yayla Et Lokantası	Gebze	2949175	4088421	1	4
+Cigdem Yayla Abide	Barbaros Mahallesi Akzambak Sokak Uphill Towers 3A B Blok D: 100, Ataşehir	2911130	4099551		9
+Yayla Alabalık Sapanca	Dereiçi Mevkii ceylan 1 sk No:75, Sapanca	3020864	4065192	1	9
+Yayla - KeÇİÖRen / Ankara	1448. Sokak 20, Keçiören	3282400	3999458	33	9
+Birlikte Kitaplar Yayinevi	Öğretmenler Cd. No:131/A, Derince	2982272	4077018	2	9
+Kabaca Çığşar yaylası	çokak üstü çığşar, Andırın	3635325	3757827	4	9
+Yayla Pide Salonu	Atatürk Blv, Bafra	3590598	4155880	1	9
+Cimitekke Cimban Yaylası	Alpler Mahallesi / Cumhuriyet caddesi /Ali Gür Sokak 60700 Resadiye	3742383	4048977		9
+Guneyce Varda Yaylası	"Güneyce Varta Yaylası, İkizdere, Rize", Hayrat	4044710	4079601		9
+Guneyce Varda Yaylası	"Güneyce Varta Yaylası, İkizdere, Rize", Hayrat	4044631	4079006		9
+Güneysu Handüzü Yaylası		4064932	4088350		4
+Idas Yaylaci Ticaret	İdaş Bayii Yaylacı Ticaret, Atatürk Cd. No: 272, Ardeşen	4098014	4119083	33	9
+Ayder Yaylaci Otel	Ayder Yaylasi, Ardeşen	4105355	4110975	4	9
+Yayla Kılınçlı Mahallesi / KAŞ	Kaş	2970152	3657485	4	4
+Yaylacık Çorba Pide Kebap	80. Sk. No:6/A, Bornova	2722029	3846568	1	4
+Ovacık Yaylası Vadi Restaurant	Ovacık Yaylası, Kemalpaşa	2768012	3835099	4	9
+Camalan Yaylası - Cami Alanı	Kayacık Köyü /Seydikemer, Menteşe	2836390	3721640	4	9
+GözdeLux Optik-Bahçelievler Yayla	Şükufe Nihal Sk. No:1/A, Bahçelievler	2886171	4100054	33	9
+Çatalca Yayla Et Mangal	Onur Sk. NO:1, Çatalca	2845727	4115144	1	9
+Yayla Pide & Kebap Salonu	Emiroğlu Cd. No:165, Tuzla	2935908	4083948	1	9
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003305	3990234		4
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003466	3990596		4
+Yaylabagı Ataturk Mahalle Muhtarlıgı	Atatürk Caddesi 29, İhsaniye	3054096	3897512		9
+Kütüphaneler ve Yayımlar Genel Müdürlüğü	Çankaya	3282661	3991626		4
+Göktuğ Ofset Yayıncılık Matbaacılık	Sedef Sk. No 1, Altındağ	3283708	3995058		9
+Yayla Mahallesi Merkez Camii	Hatboyu Cd. Mimoza Evleri, Tuzla	2931076	4083228	8	9
+Abant Yayla Butik Otel	Bolu	3138012	4065372	4	4
+Meşhur Kanatçı Yayla Piknik	1234. Sk. No:24, 06374, Yenimahalle	3274126	3997823	1	4
+Kastamonu Ilim Yayma Cemiyeti	Kastamonu Kazim Karabekir Cad	3379528	4140872		9
+Ahmet Yayla Subaşı İöo	Beştaş Köyü Şht. Refik Cesur Cd. Pk:61030 Trabzon Merkez/trabzon, Ortahisar	3971590	4098369	10	9
+Serender Otel Ayder Yaylası	Ayder Yaylası, Çamlıhemşin	4110661	4095240	4	9
+Şemdinli Yaylapınar-Salaran Köyü	Şemdinli Yaylapınar Köyü	4444928	3723855	4	9
+Basın Yayın Ve Halkla Iliskiler Mudurlugu	Belediye Arkası, Edirne	2655582	4167749		9
+Garanti BBVA Yayla / Bahçelievler Şubesi	Adnan Kahveci Blv. No: 68/A, Bahçelievler	2886088	4100058	12	9
+Bahçelievler Belediyesi Nikah Dairesi- Yayla	Adnan Kahveci Bulvarı 111, Bahçelievler	2886154	4100023	6	9
+İlim Yayma Cemiyeti Arnavutköy Şubesi	Dağgülü Sk. No2, Arnavutköy	2873911	4118231	10	9
+İlim Yayma Cemiyeti Kadıköy Şubesi	Kartal Baba Caddesi 45, Üsküdar	2902344	4101904		9
+İlim Yayma Cemiyeti Genel Merkezi	Feshane Cd. No:44, Eyüpsultan	2893672	4104369		9
+Tatar İlyas Yayla Köyü - TİYAV	Tatar İlyas Yayla Köyü, Kırşehir	3411066	3943248	4	9
+Arçevit Yaylası - Meles İkizdere Rize	Çifteköprü Köyü, Ikizdere	4059387	4062738	4	9
+Orenda Cafe & Bungalow Huser Yaylası	Huser Yaylası, Ardeşen	4111373	4097587	3	9
+Bil Okullari - Bil Holding - Bil Yayincilik	122. Sokak 18, Esenyurt	2868943	4100637	10	9
+Perşembe Yaylası Şehitler Parkı ve Çay Bahçesi	perşembe yaylası, Aybastı	3729649	4062748	20	9
+Ege İdea Yayıncılık Tasarım ve Reklam Ajansı Hizmetleri	819 Sok, Selanik Cd. 49-A, Didim	2726639	3737944		9
+Özel Bahçelievler Zafer Sürücü Kursu Yayla Şubesi	Çamlık Cd. NO:4/A, Bahçelievler	2885779	4099923	10	9
+Uygun gıda süt ve süt ürünleri. Yayladağ tereyağı	Sanayi 1. Cadde 2. Sokak 14, Yeşilyurt	3830171	3835415		9
+İlim Yayma Cemiyeti Hicret Yükseköğretim Erkek Öğrenci Yurdu	Mahallesi, Ankara Cd. No:63, Karatay	3249944	3788783	4	9
+Aksal Mimarlık Mühendislik İnşaat Basım Yayın Turızm Sanayi Ticaret A.Ş.	Şht. Emn. Md. Ertan Nezihi Turan Caddesi 21, Edirne	2656751	4166686		9
+İlim Yayma Cemiyeti Kaptan Ahmet Erdoğan Erkek Öğrenci Yurdu	Şht. Kamil Balkan Cd. No:125, Bayrampaşa	2888552	4106711	4	9
+Trabzon Ili Salpazari Ilcesi Aktas Yaylasi Kultur ve Dayanisma Dernegi	27, Hacı Kayhan Sokağı, Üsküdar	2906216	4103762		9
+İlim Yayma Cemiyeti Bilecik Hayme Ana Kız Öğrenci Yurdu	Abdülhamit Han Bulvarı 13, Bilecik	2997773	4015670	4	9
+Yüce Erek Türk Dünyası Fikir Kültür Araştırma Dergisi Yayınevi Sahaf	Bayındır-1 Sk. 27/3, Çankaya	3285738	3992159	33	9
+Yaylagone Barajı	Yaylagöne Köyü, Malkara	2675647	4090039		9
+Yaylagone Barajı	Yaylagöne Köyü, Malkara	2675825	4090173		9
+Subası Yaylası	Gömbe, Kaş	2966953	3655102		9
+Yaylalı Iletisim	Turgut Özal Blv. No:135, Fethiye	2914550	3666195	33	9
+Bayır yaylası	Fethiye	2943073	3671741		3
+Altınyaka yaylası	Altınyaka, Kumluca	3034752	3656358		9
+Sülüklü Yaylası	Karapınar Köyü, Alanya	3238078	3665379		9
+Eğrigöl Yaylası		3219717	3692930		3
+Yayla mah.	Korku Evi, 4011. Sokak, Manavgat	3145365	3679128		9
+Yaylacik Pharmacy	Başarı Cd. Pk:35390, Buca	2717532	3839032	7	9
+Analiz Yayincilik	Bostanlı, 2013/1 Sokak No:2 Ege, Apt. Daire:10, Karşıyaka	2709606	3845717		9
+Yayla Restaurant	Turgutlu	2773577	3846077	1	3
+Urmalan Yaylası		2828960	3765695		3
+Nacıpınar yaylası	Karacasu	2858742	3771752		3
+Yaylalıkent Sitesi	Yeni İstanbul Sk. No:1, Süleymanpaşa	2757139	4098812	32	9
+Yayla Et	Aşağı Kayabaşı Mh. Gazeteci İsmet Sayın Cd. Pınar Öğrenci Yurdu, Niğde	3465436	3796549	33	9
+Kevser Yayıncılık	Suzan Sk. No:9, Bağcılar	2884529	4103578	33	9
+Yayla Kasap	karacaköy cad.Sk no:275/A, Çatalca	2849377	4124703	1	9
+Çıra Yayınları	Nalbant Demir Sokak 10, Fatih	2895146	4101571		9
+Ekin Yayınları	Kınalızade Sk. No:15, Fatih	2894574	4102032		9
+Yasin Yayınevi	Fatih Caddesi 25b	2894716	4102661	33	9
+Karekök Yayınları	Karakolhane Cd. No:16/2, Kadıköy	2903012	4099392		9
+Beyaz Yayınları	Yücer Han, Çatalçeşme Sk. No 38 Kat 2, Fatih	2897569	4100914		9
+Isaret Yayinlari	Ankara Cd. Ünal Han No:21/1, Fatih	2897540	4101254	33	9
+Ozan Yayıncılık	Güzelsanatlar Sk. No: 9, Fatih	2897805	4101035		9
+Sebil Yayınevi	Tunusbağı Cd. No:16, Üsküdar	2901341	4101803	33	9
+Limit Yayınları	Altunizade Mahallesi Kısıklı Caddesi Aksel İş Merkezi D:No: 35/2, Üsküdar	2904410	4102332		9
+Karakarga Yayınları	Abdi İpekçi Cd. No:31, Şişli	2899251	4104922		9
+Kodlab Yayın	Şehit Er Cihan Namlı Caddesi 11, Şişli	2899865	4106859	33	9
+Korucak Yaylası	BAYATBADEMLERİ KÖYÜ, Antalya	3042286	3704915		9
+Kirkpinar Yaylasi	Kırkpınar Köyü Korkuteli	2990760	3714484		9
+Mihrican Yaylası	Demirışık Mihrican Yaylası, Mezitli	3439112	3696196	24	9
+Armutoluğu Yaylası		3491900	3743527		3
+Armutoluğu Yaylası		3487170	3742780		3
+Gölbez Yaylası	Eskil, Aksaray	3403069	3836779	4	9
+Gölbez Yaylası	Erdem Eskıl Ilt.Ins., Ankara Caddesi 1, Aksaray	3399385	3838603	4	9
+Başpınar Yaylası	Akpınar Cami, Atatürk Caddesi 72C, Aladağ	3539806	3752482		9
+Ata Yayıncılık	Örnek Cd. No:75, Altındağ	3288757	3995692		9
+Karapınar Yaylası	Karapınar Yaylası Bayındır Köyü Bulancak Giresun Türkiye	3817735	4067881	4	9
+Sapiens Yayınları	Kırım Cd. No:34 D:5, Çankaya	3281822	3992813		9
+Yayfed Ankara	"YAYFED Yayıncı Meslek Birliği Federasyonu, Ankara", Çankaya	3284612	3992533		9
+Detay Yayıncılık	Adakale Sk. No:14/4, Çankaya	3285785	3992372	33	9
+Yayla Lokantasi	Cumhuriyet Cd. No:22, Bartın	3233668	4163446	1	9
+Yayla Ismek	Ayışığı Sokak 8, Tuzla	2930897	4082973		9
+Kayatel Yaylılar	İstanbul Anadolu Yakası, Gazi Blv. No:10 O.S.B, Tuzla	2938528	4088252		9
+Mirket Yayınları	İbrahim Çallı Sokak 4, Bahçelievler	2909206	4095468	10	9
+Kırca Yaylası	Sakarya/Geyve	3022780	4057420		9
+Yayla Evi ☀️🌲🌻🍉	Seferler Sokak No:2, Geyve	3022803	4057590		9
+Balıklı Yaylası.DÜZCE	Balıklı Yaylası Mah.Gölormanı Köyü, Düzce	3099850	4064692		9
+Inonu Yaylası	Hüseyinli Köyü İnönü Yaylası, İzmit	2991127	4076030		9
+Torkul Yaylası	Uğurköyü, Düzce	3116475	4083819		9
+Kargı Yaylası	Kargı Yaylası	3467701	4128116		9
+Topaktaş Yaylası	Ç. Topaktaş Sokak 5, Dörtyol	3633323	3682512		9
+Çolakçalar Yaylası	Çolakçalar Yaylası, Gedik	3626440	3763995		9
+Korgan Yaylası	Korgan, Ordu, Türkiye	3720983	4071153		9
+Yaylı köy	Yaylı köy Artuklu, Mardin	4075349	3720034	32	9
+Yelve Yaylası	Aybastı	3738356	4058485		3
+Paşakonağı Yaylası	40.737286,38.074005, Bulancak	3807352	4073698		3
+Koru Yaylası	Koru Yaylası, Çatalzeytin	3421605	4195131	4	9
+Güvende Yaylası	Serhat Tepe mevkii, Yeşilköy Köyü Yolu, Kürtün	3899522	4064265		9
+Aktas Yaylası	Aktaş Yaylası, Şalpazarı	3919456	4094107	4	9
+Karadağ Yaylası	Karadağ Camii, Açıkalan, 61400 Vakfıkebir/Trabzon, Düzköy	3935440	4094567		9
+Beypınarı Yaylası		3936492	4078966		3
+Karakisrak Yaylasi	Şalpazarı - Karakısrak Yaylası, Tonya	3924590	4082113		9
+Seloba yaylası	Kalınçam, Tonya	3927237	4073190	4	9
+Lişer Yaylasi		3949195	4082415		3
+Camiboğazı Yaylası	Çavuşoğlu Dağ Tesisleri, Maçka	3964474	4060097	1	9
+Yaylacık İlkokulu	Elmalı Sk, Akçaabat	3958051	4101648	10	9
+Uzun Yayınevi	Uzun Sk. 72/A, Ortahisar	3972435	4100544	33	9
+Kurtdağı Yaylası		4031445	4069094		3
+Kurtdağı Yaylası		4031320	4068839		3
+Kuşmer Yaylası	kuşmer yaylası, Çaykara	4020584	4045792		9
+Zargistal yaylasi	Rize, İyidere	4079642	4099526		9
+Marbudam Yaylası	Marbudam Yaylası, Çamlıhemşin	4077184	4091380	4	9
+Çat Yaylası	Çamlıhemşin	4099360	4101281		3
+Kemer Üçoluk Yaylası		3043427	3669156	4	3
+Kemer Üçoluk Yaylası		3043251	3670727	4	3
+Yayla Alışveriş Merkezi	Teras Yol Üzeri, Alanya	3200072	3655769	33	9
+Imamli Yaylasi Godure	Imamli Koyu, Alanya	3245781	3660841	3	9
+Yayla ardıç restorant	Merkez 10 sokak no:396 /A, Erdemli	3412081	3676992	1	9
+Mersin Karaçoban Yaylası	Yuksekoluk mahallesi karacoban mevki, Akdeniz	3472145	3684843	4	9
+Yayla Park Sitesi	Karabağlar	2709390	3838871	4	3
+Zeus Kitabevi Yayınevi	83. Sk. no 44/A, Buca	2717330	3838516	33	3
+Yayla Köyü Turgutlu	Turgutlu	2773880	3845743		3
+Yayla Köyü Turgutlu	Turgutlu	2773353	3846219		3
+Bozdağ Gündalan Yaylası	Ödemiş	2810115	3835356		3
+Bozdağ Gündalan Yaylası	Ödemiş	2807571	3833932		3
+Barca Kitabevi & Yayıncılık	Sönmez İş sarayı No:110, Osmangazi	2895121	4026124	33	9
+Espressolab Bahçelievler Yayla	Ferit Selimpaşa Cd No: 1, Bahçelievler	2886108	4100084	2	9
+Ilmi Yayma Cemiyeti	Süleyman Çelebi Cd No:24/15, Başakşehir	2878743	4110075		9
+Toroslu Kitaplığı Yayınevi	Ankara Caddesi 11, Fatih	2897416	4101118	33	9
+Cagaloglu Cinius Yayinlari	Babıali Cad. No. 14, Fatih	2897366	4100876		9
+İlim Yayma Vakfı	Akifpaşa Sk No: 6 D:12, Fatih	2895778	4101557		9
+Belge Uluslararası Yayıncılık	Cemal Nadir Sokak Büyük Milas Han No: 26-28 D. 121-130 34112, Fatih	2897397	4101317		9
+Mavi Gök Yayınları	Meriçli Apartmanı, Çatalçeşme Sk. No: 44, Fatih	2897592	4100929		9
+Yetkin Hukuk Yayınları	Strazburg Cd. No:31, Çankaya	3285159	3992778	33	9
+Vedat Hukuk Yayinlari	Abide-i Hürriyet Cd No:207, Şişli	2898728	4106448	33	9
+Cankurtaran Yayla Restaurant	Pamukkale	2922335	3768315	1	3
+Arslan Memeda Yaylası	Konya Lisesi, Atatürk Caddesi 16, Meram	3231411	3785588		9
+Yaylapınar Bahce Evi	Yaylapınar Bahçe Evi, Meram	3249613	3778827	2	9
+Öztaylan Yayla Şekerleme	Umurbey Mahallesi, Dervişpaşa Caddesi, Uzun Çarşı No:03, Afyonkarahisar	3053596	3875817	33	9
+Yukarı Gozne Yaylası	Yukarı Gözne Mahallesi	3455194	3702127	4	9
+Horzum Yaylası Kozan	Adana-tufanbeyli Yolu	3584755	3763064		9
+Horzum Yaylası Kozan	Adana-tufanbeyli Yolu	3584838	3762865		9
+Mert Hoca Yayınları	Fahreddin Paşa Sokağı No : 4, Çankaya	3285418	3985431		9
+Yaylabaşı Sırık Kebabı	19 Mayıs Bulvarı 224/e, Mamak	3301255	3993100	1	9
+Akad Basın Yayın	Şafaktepe Mah, 125. Cad. No: 18/A, Mamak	3288832	3993827		9
+Megateknik Yayın Sistemleri San. Tic. Ltd. Şti	Ferah Merkez Cami, Ferah Caddesi 84, Üsküdar	2907588	4102923		9
+Bilnet Matbaacılık ve Yayıncılık	1. Cd. NO:16, Ümraniye	2917292	4099696		3
+Yaylakent Evleri Sitesi	3542. Sk. 1 A, Etimesgut	3260914	4000975	4	3
+Taşkesti Balıklı Yaylası	Mudurnu	3109965	4052296		3
+Saray Köyü Yaylası	Dereli Mahallesi, 06730 Beypazarı/Ankara	3207755	4031294		9
+Şelale Yayla Evleri	Samandere Köyü İç Yolu No:14, Düzce	3126035	4068990	1	9
+Yayla Ulu Camii	Şht. Mustafa Ercigez Cd No:29, Keçiören	3282942	3999012	8	9
+Amasya Yayla Park	Cemil Cahit Bey Caddesi, Amasya	3583459	4065195		9
+Amasya Yayla Park	Cemil Cahit Bey Caddesi, Amasya	3582809	4066212		9
+Yayladağı Anadolu Lisesi	Veli Temel Koçaklar Cd. No:94, Yayladağı	3605720	3590384	10	9
+Yayladağı Devlet Hastanesi	Muradiye Cd. No:15, Yayladağı	3605212	3590614	5	9
+Yayladağı Gizli Bahçe	Atatürk Cad, Yayladağı	3607809	3589551	24	9
+Yayla Ucuzluk Pazarı	Askerlik Şubesi Karşısı, Akdağmadeni	3588013	3966105	33	9
+Perşembe Yaylası s evn	Perşembe Yaylası, Aybastı	3729343	4062688		9
+Perşembe Yaylası s evn	Perşembe Yaylası, Aybastı	3728159	4063182		9
+Ordu Tosunalan Yaylası	Ordu, Kabadüz	3789000	4085970	4	9
+Yayla Kasabı & Ocakbaşı	Giresun	3834628	4089027	1	3
+Yaylacık Pide Salonu	Düzköy Cd. No:16 D:G, Akçaabat	3959350	4101450	1	9
+cansızoğlu limonsuyu yaylası	cansızoğlu limonsuyu yaylası, Trabzon	4009648	4056265	1	9
+Yaylacilar KÖYÜ (KİLTOZ)	RİZE İYİDERE YAYLACILAR KÖYÜ	4035561	4097983		9
+Bayraklı Yaylası / Çaykara	Çaykara	4030916	4070306	4	3
+Sinem Yayla Estetik ve Güzellik	Limonluk Mahallesi, Semt Yeniköy Sitesi, Hüseyin Okan Merzeci Bulvarı, Yenişehir	3460006	3679948	33	9
+Mugla Yatagan Yukarı Yayla	Yukarı Yayla Mahallesi, Yatağan	2828303	3747193	24	9
+Türkiye İş Bankası Yayla Şubesi	Ferit Selimpaşa Cd No:5, Bahçelievler	2886064	4100131	12	9
+Coşkun Teknoloji ve Yayıncılık Hizmetleri	Hürriyet Bulvari, Başakşehir	2878497	4106812		9
+Yeni Umut Basın Yayın	Halıcılar Köşkü Sk. No:2 D:7, Fatih	2894099	4101518	33	9
+Bio Ofset Matbaacılık Yayıncılık	Maltepe Mah Davutpaşa Cad. Kazım Dinçol Sn. Sit. 81/89, Zeytinburnu	2891757	4102211		9
+CBN Kitap Cafe Yayıncılık	Ayarcıbaşı Sk. No:27, Üsküdar	2903769	4102587	2	9
+Can Yayla Et Mamülleri	Atatürk Bulvarı 129, Serinhisar	2927284	3757851	1	9
+Akorenkısla koyu Egrikuyu Yaylası	Eğri kuyu yaylası, Ereğli	3325399	3799666	4	9
+Gumushacıkoy Saraycık Koyu Yaylası	Gümüşhacıköy	3521577	4087172	4	3
+Gumushacıkoy Saraycık Koyu Yaylası	Gümüşhacıköy	3521523	4087384	4	3
+Karamustafa Paşa Köyü Yaylası	Merzifon	3549863	4087895		3
+Ilim Yayma Yurdu Ünye	Şht. Fatih Çoşkan Sokak 4, Ünye	3727647	4114219	4	9
+Ordu Mesudiye Cukuralan Yaylası	Ordu Mesudiye	3768875	4060363	4	9
+Kadırga Yaylası Kızılagac Obası	Kadırga, Vakfıkebir	3927842	4104754	4	9
+Iğdır Yaycı Spor Kulübü	Topçular Mah. Vali Yolu Cad. No:12 Defterdarlık Karşısı, Iğdır	4403247	3992835		9
+Yayla First Kır Düğün Salonu	2202. Sk. No:1, Buca	2725669	3835292		3
+Ertas Yaylasi Nevsehir Dogala Koyu	Doğala, Derinkuyu	3458954	3843124	4	9
+Mehmet Orhun Yaylacı Anadolu Lisesi	Adnan Kahveci Blv. No:17, Ceyhan	3580527	3701916	10	9
+Ziraat Bankası Yayladağı/Hatay Şubesi	Atatürk Cd. No:83, Yayladağı	3606436	3590116	12	9
+Doruk Motel Restaurant - Çamiçi Yaylasi		3699714	4065186	4	3
+Power Gym Yayla Bahçelievler Spor Salonu	Kaktüs Sk. No:17-19 J, Bahçelievler	2885909	4100286	24	9
+Ziraat Bankası Yayla-Bahçelievler/İstanbul Şubesi	Bahçelievler Mahallesi Ferit Selimpaşa Caddesi No: 6 B 34180, İstanbul	2886044	4100139	12	9
+Ceylan Ofset Basın Yayın Ambalaj Sanayi	Necati Efendi Sk. No:47, İlkadım	3633017	4129531		9
+Niğde Valiliği Halıcılık, El Sanatlarını Geliştirme ve Yayma Birliği	Lütfi Soylu Sokak 4, Niğde	3467514	3797308		9
+Ilım Yayma Cemiyeti Osmaniye Yuksekogretim Kiz Ogrenci Yurdu	45009 Sk No:14, Osmaniye	3622845	3704105	4	3
+Hamsiköy Zitaş Bungalov & Restoran Zigana Yayla Tatil Köyü	Hamsiköy-Bekçiler Mevkii, Maçka	3945153	4067626	4	9
+Mersin Büyükşehir Belediyesi Basın Yayın Ve Halkla Iliskiler Dairesi Başkanlığı	Taş Bina, Akdeniz	3462714	3679581		9
+Ozdil Yazilim Film Yapim Yayin Danismanlik Organizasyon ve Reklam Hizmetleri	No:69, Sait Faik Sk, İzmit	2991615	4076659	33	9
+Ördübek Yaylası		2996322	3651654		3
+Ördübek Yaylası		2998678	3654552		3
+Gödene Yaylası	Kumluca	3034984	3656181		3
+Banlıca Yaylası	Alanya	3211904	3660291		3
+Banlıca Yaylası	Alanya	3218328	3667522		3
+Sülüklü Yaylası	Karapınar Köyü, Alanya	3237288	3665916		9
+Etki Yayincilik	1266. Sk. 4/A, Konak	2714652	3842372	33	3
+Yayakent Ilkokulu	Yayakent Köyü, Kınık	2730681	3908484	10	9
+Yayla Otel	Gaziler Cd No:24, Konak	2714420	3842205	4	9
+Karaçamur Yaylası	Tire	2788482	3801555		3
+Kestencik Yaylasi	Kestencik Yaylasi	2893798	3905318	4	9
+Yayla Market	476. Sk. No:35 D:C, Bağcılar	2885370	4103167	17	3
+Sinekciler Yaylasi	Nazilli	2825462	3798451		3
+Emin Yayınları	Kırlangıç Sokak 11B, Nilüfer	2897710	4023002	33	9
+Buhara Yayınları	Karaoğlanoğlu Cd. no:1 kat:2 D:20, Bahçelievler	2885091	4099461	33	9
+Yayla Pastanesi	Dedeman Cd. No:16, Pınarbaşı	3639378	3872153	33	9
+As Kitapçılık Yayıncılık	Mimar Kemalettin Mahallesi Ordu Caddesi Özbek Çarşısı, No:13/45, Fatih	2896317	4100931	33	9
+Kayıhan Yayınları	Tevfik Kuşoğlu İş Hanı, Ticarethane Sk. No:11/33, Fatih	2897612	4100865	33	9
+Dörtkapı Yayınevi	Osmanağa Mah. Halitağa Cad. Şemsitap Sok Yılmazpalas Apt. No:1Daire:2, Kadıköy	2902829	4099127		9

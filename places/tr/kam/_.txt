@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_53_80 3_53_77 3_53_76 3_53_79 3_52_79 3_52_80 3_51_80 3_54_76 3_58_80 3_58_81 3_57_82 3_65_79 3_58_82 3_61_73 3_58_75 3_58_77 3_63_81 3_72_82 3_74_79 3_61_75 3_69_81 3_64_83 3_81_82 3_54_80 3_55_79 3_68_82 3_61_79 3_60_78 3_69_77 3_64_81 3_79_81 3_74_82 3_53_78 3_63_80 3_52_78 3_52_81 3_53_83 3_53_82 3_52_82 3_56_73 3_57_73 3_55_73 3_59_73 3_58_72 3_58_73 3_60_72 3_61_72 3_62_73 3_63_73 3_65_72 3_64_73 3_66_72 3_67_72 3_68_72 3_66_73 3_68_73 3_69_73 3_64_72 3_74_74 3_70_73 3_54_75 3_54_74 3_67_79 3_70_82 3_71_72 3_78_79 3_65_82 3_54_77 3_78_77 3_69_76 3_54_79 3_54_81 3_80_75 3_54_78 3_58_74 3_55_74 3_55_75 3_55_76 3_55_77 3_83_75 3_55_78 3_56_75 3_55_81 3_55_82 3_77_75 3_67_76 3_76_80 3_57_80 3_57_81 3_59_82 3_59_81 3_62_82 3_72_74 3_78_80 3_75_81 3_82_79 3_56_74 3_57_76 3_56_76 3_57_78 3_67_78 3_58_76 3_57_75 3_56_78 3_56_79 3_55_80 3_60_79 3_56_80 3_61_77 3_56_82 3_65_80 3_54_82 3_54_83 3_55_83 3_56_83 3_66_74 3_77_74 3_59_75 3_60_75 3_61_74 3_60_74 3_62_75 3_63_75 3_62_74 3_63_74 3_64_75 3_65_75 3_59_78 3_59_76 3_59_79 3_58_79 3_62_76 3_62_77 3_75_73 3_61_78 3_62_78 3_63_78 3_63_82 3_63_76 3_64_79 3_60_77 3_65_76 3_60_81 3_68_75 3_69_75 3_69_74 3_70_74 3_67_75 3_65_77 3_68_76 3_71_73 3_70_75 3_70_77 3_70_76 3_71_77 3_69_79 3_71_74 3_68_78 3_69_78 3_68_79 3_70_79 3_66_79 3_59_80 3_60_80 3_61_81 3_62_81 3_64_80 3_62_80 3_66_80 3_68_80 3_67_81 3_68_81 3_71_81 3_71_80 3_60_82 3_61_82 3_64_82 3_65_81 3_69_82 3_67_82 3_72_72 3_72_73 3_73_72 3_73_73 3_74_73 3_71_75 3_72_80 3_72_79 3_72_78 3_73_80 3_71_83 3_72_83 3_73_74 3_73_75 3_73_81 3_73_82 3_74_76 3_73_79 3_75_74 3_76_73 3_76_77 3_76_76 3_76_75 3_77_78 3_78_76 3_78_74 3_77_73 3_79_74 3_78_75 3_81_74 3_79_78 3_79_79 3_81_75 3_79_76 3_82_75 3_75_79 3_76_81 3_67_83 3_68_83 3_70_84 3_70_83 3_71_82 3_80_77 3_81_77 3_82_77 3_81_76 3_77_81 3_78_81 3_79_80 3_78_82 3_79_82 3_75_82 3_80_79 3_80_80 3_80_81 3_80_82 3_81_81 3_82_81 3_82_82 3_84_76 3_84_77 3_84_75 3_84_74 3_83_80 3_87_77 3_86_78 3_86_79 3_85_79 3_88_79 3_87_80 3_86_76 3_86_77 3_83_81 3_83_82 3_86_81 3_88_74 3_88_75 3_87_75 3_85_82
+Kama	Gülbahar Cd. NO:92, Bağcılar	2881371	4103879		9
+Kamil Koç	99 A İnönü Caddesi, Karabağlar	2712197	3840557		9
+Kamil Koç	İstanbul Caddesi, Bursa	2905302	4026543		9
+Kamil Koç	Rıhtım Cd. No:46, Kadıköy	2902492	4099431		9
+Kamil Koç	93 Istanbul 15 Temmuz Demokrasi Otogari	2889372	4104279		9
+Kamil Koç	82 Mevlana Bulvarı, Yenimahalle	3281270	3991745		9
+Kamil Koç	No:9 Hüsrev Sokağı, Ümraniye	2914062	4099731		9
+Kamil Koç	44 Ziynet Sokak, Istanbul	2914660	4100071		9
+Sincap Kamp	Sokakağzı mevkii no:77, Ayvacık	2620955	3946857		9
+FKM Kampüs	Mudanya	2893528	4031249	10	4
+Kamelya Restaurant	No:, Atatürk Cd. No:1, Akçakoca	3112691	4108986	1	9
+Hyundai Kamer	İstiklal Mah, Atatürk Bl. No:185, Tekkeköy	3641048	4123804	33	9
+Kamiloğlu Köfte	Mumhane Önü Piyasa Meydanı No:5 Moloz, Ortahisar	3972185	4100795	1	9
+Dada Kamp Bar	Sokakağzı Mevki, Ayvacık	2620771	3946517		9
+Kindil Kamp ve Karavan	Kındıl Sk, Antalya	3055537	3662519		9
+Yenişehir Kampüsü A	Yenişehir	3455516	3676544		4
+Işıkkent Eğitim Kampüsü	6240/5. Sokak 3, Bornova	2721393	3843990	10	9
+Kamıloğlu Mahallesi Muhtarlığı	Bim Market Yanı, Selanik Cd, Büyükçekmece	2843529	4104306		9
+Mektebim Silivri Kampüsü	Necati Kartal Sk, Silivri	2820529	4108686	10	9
+Kör Kamil Restoran	İki Eylül Cd. No:23, Odunpazarı	3051797	3977456	1	9
+Adana Kampüs Kafe	Beyazevler mahallesi 80003 sokak, Adnan Kahveci Blv. No: 6/B, Çukurova	3531467	3702994	1	9
+Honda Plaza Kamer	Samsun Bulvarı 8, Tekkeköy	3641174	4123735	33	9
+Keepfit Kids Güzeloba Kampüs	Güzeloba Mah. Lara Cad. B Blok No:399 D.2, Muratpaşa	3080053	3685413	10	9
+Kampüs Fen Bilimleri Kursu	Mehmet Akif Ersoy Cd. No: 15 / 1, Manavgat	3144970	3678842	10	9
+Mektebim Koleji Bornova Kampüsü	1237/4 sokak no:2 Naldöken mah, Bornova	2725657	3845944	10	9
+Beto Kamçı Tattoo - Bandırma	Saatçiler Caddesi 32, Bandırma	2797087	4035420		9
+Kamil Sariaydin Ilkogretim Okulu	Terzi Sk. No:4, Osmangazi	2906910	4020096	10	9
+Doğa Okulları Tekirdağ Kampüsü	Bilal Sk, Süleymanpaşa	2766255	4100470	10	9
+Vega Okulları Bahçeşehir Kampüsü	41-47A, Ardıç Cd, Başakşehir	2869358	4106301	10	9
+Final Okulları Beylikdüzü Kampüsü	Çalışlar Cd. No:14, Beylikdüzü	2862880	4099126	10	9
+Birikim Okulları Fatih Kampüsü	Şeyhülislam Sk. No:24, Fatih	2892956	4102214	10	9
+İlter's Coffee - Kamondo Merdivenleri	Bankalar Caddesi, Bereketzade Medresesi Sk. No:10, Beyoğlu	2897381	4102394	2	9
+Kameriye Kafe Çay Bahçesi	Mazhar Osman Sk. No:15A D:1, Kadıköy	2905017	4098227	2	9
+Doğa Koleji Çamlıca Kampüsü	Kısıklı Mah. Alemdağ caddesi, Çamlıca Tepesi yl No:39, Üsküdar	2906863	4102238	10	9
+MBA Okulları Çamlıca Kampüsü	Libadiye Cd. No:30, Üsküdar	2907493	4101209	10	9
+Era Koleji Gaziosmanpaşa Kampüsü	Eski Edirne Asf. No:44, Gaziosmanpaşa	2890535	4105898	10	9
+Biltes Koleji Gokturk Kampusu	Belediye Cd. No:15, Eyüpsultan	2888609	4117947	10	9
+Vip Resto & Cafe - Kampüs	6058. Sokak 13, Pamukkale	2909535	3774334	2	9
+Bahçeşehir Koleji Kütahya Kampüsü	Dumlupınar Mahallesi Afyonkarahisar Yolu Bulvarı, 69. Sokak No:51, Kütahya	3002328	3940981	10	9
+Mektebim Koleji Karaman Kampüsü	Esentepe Mah. No:202/B Çakırbağ Köyü, Karaman	3314334	3717036	10	9
+Kampçı Kahvaltı Yemek Cafe	Koz Beytepe Sitesi, Beytepe Mah. Kanuni Sultan Süleyman Blv 5365., Çankaya	3271313	3985945	1	9
+Aksaray Kampus Dinlenme Tesisleri	Aksaray - Adana Yolu	3397531	3833018	1	9
+Sınav Koleji Doğu Kampüsü	Çavuşoğlu Sk. No:1, Kestel	2919788	4019888	10	9
+ERA Koleji Pendik Kampüsü	Şht. Fethi Cd. No:20, Pendik	2923386	4088332	10	9
+Mektebim Koleji Gebze Kampüsü	Yeni Bağdat Cd. No:273, Gebze	2939993	4079615	10	9
+Mektebim Koleji Çekmeköy Kampüsü	Cumhuriyet Cd. No:2, Çekmeköy	2922155	4102278	10	9
+İrfan Okulları Madenler Kampüsü	Meclis, Teraziler Cd. No:36, Ümraniye	2919163	4101061	10	9
+Final Okulları Duruşehir Kampüsü	Polatlı Bulvarı No:3, İlkadım	3633468	4126779	10	9
+MBA Okulları Gaziantep Kampüsü	81057 Sk No.9/1, Şehitkamil	3732614	3704673	10	4
+Bahçeşehir Koleji Sivas Kampüsü	Esenyurt Mah, Sivas	3699882	3969763	11	9
+Bahçeşehir Koleji Şanlıurfa Kampüsü	606. Sokak No:11, Karaköprü	3881464	3723767	10	9
+Bahçeşehir Koleji Doğubayazıt Kampüsü	Karataş Sokak 21/10, Doğubayazıt	4408706	3955865	10	9
+Uğur Okulları Karşıyaka Örnekköy Kampüsü	Örnekköy Köprüsü No:231, Karşıyaka	2711171	3849509	10	9
+Bursa Çocuk Üniversitesi Demirci Kampüsü	Koşuyolu Cd. No:18, Nilüfer	2894066	4018828	10	9
+Bursa Çocuk Üniversitesi Balat Kampüsü	Faruk Baykal Cd. No:15, Nilüfer	2894022	4025906	10	9
+Bursa Buyuk Kolej Camlica Kampusu	Mert Sk. No:4, Nilüfer	2898055	4019528	10	9
+Espressolab İstanbul Üniversitesi Çapa Kampüsü	Tıp Fakültesi Çapa Temel Tıp Bilimleri, Turgut Özal Cad, Fatih	2893253	4101775	2	9
+Zeynep Kamil Kokoreç Recep Usta	Zeynep Kamil, Dr. Fahri Atabey Cd. 69/1, Üsküdar	2902233	4101736	1	9
+Boğaziçi Üniversitesi Kilyos Sarıtepe Kampüsü	Boğaziçi Üniversitesi Sarıtepe Kampüsü, Sarıyer	2901287	4124469	11	9
+Doga Koleji Ankara Baglica Kampusu	Bağlıca Blv. No: 69, Etimesgut	3263749	3989690	10	9
+Doga Koleji Ankara Batikent Kampusu	Kent Koop. Mah. 1868 Sok. No: 11 (Andora İş Merkezi karşısı), Yenimahalle	3270918	3996547	10	9
+Gölet Cafe, Restaurant and Kamp Alanı	Omurlar Mevkii, Küme Evler No:16, Derince	2989729	4090962	1	9
+Bahcesehir Koleji Mus 1071 Kampusu	Bahçeşehir Koleji, Muş	4149497	3874729	10	9
+Istanbul Kultur Universitesi Basın Ekspres Kampüsü	Bağcılar	2881024	4103608	11	4
+Ziraat Bankası Zeynep Kamil/İstanbul Şubesi	Barbaros Mahallesi Nuhkuyusu Caddesi No: 18 / 0 34572 Üsküdar İstanbul	2902949	4101581	12	9
+Lavanta Tepesi Hotel, Spa ve Kamp Merkezi	İstiklal Yerleşkesi, Burdur	3033323	3768726	4	9
+Saraçlar Tır Kamyon Çekici Oto Koltuk Döşeme İmalatı	Uzman Sanayi Sitesi, Selçuklu Cd. No: 204/A	3252361	3793721	33	9
+Koc Av - Pet Shop, Aricilik, Kamp ve Avcilik Marketi	Cami Cd. No:47/B, Bozüyük	3004256	3990659	33	9
+Kamperest	Alemdağ Caddesi 522, Ümraniye	2912724	4102113	33	9
+Kameleon	Müellif Sk. No:5, Beyoğlu	2897353	4102770	33	9
+Anafartalar Kampüsü	Cevatpaşa Mah, Çanakkale	2641299	4015496	11	9
+Şen Kamping	Aydıncık Plajı, Gökçeada	2594081	4012829		9
+Kamil Koç	37 4864. Sokak, Antalya	3066627	3693038		9
+Kamil Koç	7/10 Fatih Sultan Mehmet Bulvarı, Eyüpsultan	2894371	4108793		9
+Kamil Koç	41 A İzmir Bulvarı, Denizli	2909088	3778539		9
+Kāmil Koç	Şehirler Ar. Otobüs Terminali, Uşak	2939065	3867454		9
+Kamil Koç	9-10 Paşaköy Mah. Bolu Otogari	3160821	4073254		9
+Kamil Koç	118/5 VATAN CAD, Samsun	3628970	4128728		9
+Kamil Koç	Kayseri Caddesi, Sivas	3701654	3973355		9
+Kuafor Kamuran	n, Asaf Paşa Cd. No:76 no 76/A, Çanakkale	2640787	4014764	33	9
+Çamlik Kamping	çamlık camping / Ayvalik	2666471	3929574		9
+Kafe Kamelya	Marmaris	2823912	3685685	2	4
+Kök Kamp	kabak sok no: 41-a, Fethiye	2912164	3646542		9
+Turdomes Kamping	Alınca (KRA) sok no :55, Fethiye	2914252	3643699	4	9
+Kamer Restaurant	Manavgat	3138943	3676482	1	4
+Kamacı Petrol	Atatürk Bulvarı 310A, Didim	2725632	3738590	14	9
+Zetas Kamping	Ethem Kaptan Sk. No:9/A, Bodrum	2739881	3703174		9
+KazdaĞI Kamp	Mesire Alanı Küme Evler No:14, Edremit	2695483	3962004		9
+Polonya Kampüs	Kıbrıs Şehitleri Cd. No:98 Kat:2 D:3, Konak	2714360	3843813	10	9
+Eski Kampana	Süvari Cd. No:55 D:b, Bornova	2721253	3846079		9
+Kamer Gold	Kaşif Acar Cd. NO:55, Bandırma	2797286	4035371	33	9
+TT KAMPÜS	Zübeyde Hanım Cd. No:15, Osmangazi	2901899	4020591	10	9
+Kamil Pastaneleri	Siyavuşpaşa Cd. No:19, Bahçelievler	2885379	4099905	33	9
+Candaş Kamp	Üçdereler Küme evleri NO:57, Demirköy	2780153	4181428		9
+İğneada Kamp	Demirköy-Beğendik Köyü İçi, Kırklareli	2802254	4197531		9
+Kamo Kitabevi	Osmanağa Mah. General Asım Gündüz Cad Yeğiner İş Merkezi (Kafkas, Kadıköy	2902841	4098714	33	9
+Kamer Soğutma	Dolapdere Cd. No:119/B, Şişli	2898398	4104616		9
+Kampüs Beşiktaş	Şht. Asım Cd. Kapı No:34A, Beşiktaş	2900453	4104428		9
+Melik Kam	Teşvikiye Cd. No:31, Şişli	2899302	4105017	33	9
+Galeri Kambur	Bebek Arnavutköy Caddesi 37A, Beşiktaş	2904189	4106656	21	9
+Kamil Tezel	Kayıhan Sk. No:20/A, Odunpazarı	3050851	3976560	33	9
+Kaman Belediyesi	Prens Mikasa Cd, Kaman	3372337	3935867		9
+Kaman Kaymakamlığı	Atatürk Caddesi 2, Kaman	3371793	3935935		9
+Kamanlı Sarrafiye	medrese mahallesi meydan yeri caddesi no 39, Yozgat	3480740	3982179	33	9
+Kamer Marine	İstasyon Caddesi 5, Pendik	2927937	4085581		9
+Bella Kamp	Sahilboyu Sk No:25, Şile	2944214	4119541		9
+Kamp Bahçe	1401. Sk. No:17, Yenimahalle	3274950	3998952	33	4
+Kamyon Dürüm	Musa Cevher Dudayev Blv. No:60, Bafra	3592037	4155938	1	9
+Arıklı Birlik Kamp	Ayvacık	2653216	3953313		4
+Kadirga Athena Kamp	Duha Assos Restaurant, Kadırga Köyü Yolu 55/36, Ayvacık	2637184	3949344	1	9
+Kabak Manzara Kamp	Kabak Sok No:68, Fethiye	2912176	3646471		9
+Bahçeşehir Koleji Kampüsleri	Kasapçayırı Mahallesi 1017 Sokak No:4, Kumluca	3030286	3637493	10	9
+Antalya Kamera Sistemleri	Demircikara Mahallesi 1429. Sokak 39, Muratpaşa	3071865	3688052		9
+İncekum Orman Kampı	Alanya	3175945	3662853		4
+Kamburoğlu Yapı Malzemeleri	Çevreyolu Cad Metro Kavşağı No: 11, Alanya	3203744	3654061	33	9
+Gaziantepli Kamil Usta	Mithatpaşa Cd. 695/A, Konak	2709723	3840366	33	9
+İdagonya Kamping & Bungalov	idagonya kamping & bungalov atatürk mevkii dallık sokak no:122, Akçakoyun	2712964	3977023		9
+Kampüs Sürücü KURSU	458. Sk. No:80, Bornova	2721885	3846843	10	4
+Bodrum Askeri Kampı	Neyzen Tevfik Cad, Bodrum	2742119	3703191		9
+Kamil Semizler İlkokulu	Göçmen Sk. No:71, Turgutlu	2769699	3849533	10	9
+Kasap Kamil'in Yeri	İsabeyli Kasabası Devlet Karayolu Üzeri İstiklal Caddesi 11. Caddesi, Nazilli	2826762	3789442	33	9
+Misi Kamp Karavan	çaylar caddesi no:6/b, Nilüfer	2897501	4018034		9
+Kameroğlu Metrohome Residence	Derviş Eroğlu Cd. 10/1, Beylikdüzü	2863710	4101224		9
+Gökkuşağı Karavan Kamp	Ayvaçeşme Sk No:1, Çatalca	2837865	4121642		9
+Nakkaş Karavan Kampı	Maslak Caddesi No:71/1, Çatalca	2855993	4118188		9
+Adanalı Kamuran Usta	Mevlana Cd. 21/B, Zeytinburnu	2890472	4100499	1	9
+Roico Coffee Kampüs	Mevlana Cd. No:13/A, Pamukkale	2909492	3774605	2	9
+Kampüs Eğitim Kurumları	Atatürk Cd. No : 42, Seydişehir	3184499	3742195	10	9
+Kamu İhale Kurumu	Mevlana Blv. No:186, Çankaya	3281220	3989009		9
+TBMM KAMP.TABUR BİN.	TBMM KAMPÜS TABUR BİNASI, ANKARA	3285242	3991027	13	9
+Kamu Denetçiliği Kurumu	Zeytin Dalı Cd No:4, Çankaya	3285483	3990874		9
+Kaman Devlet Hastanesi	Çiftlikli Mah, Kaman	3372001	3936951	5	9
+Meşhur KAMBER Usta	Belediye Cd. 20-22, Yerköy	3446677	3963848	1	9
+Kamana Pasta Kafe	Atay Cd. No:42, Ümraniye	2911665	4100957	2	9
+vadi beach kamp	başkaya caddesi no 155, İstanbul	2952339	4118136	4	9
+Karaaslan Kamping Tesisleri	Aşağı Alartı Mevkii Küme Evler 7, Başiskele	2996442	4068393	4	9
+Gelesun Kampland Ağva	Şile Kurfallı Mahallesi Sinem Sokak No.13 Ağva Şile İstanbul Sahile	2983002	4112644	4	9
+Kamaşa Butcher and Greengrocer	Eski Kazım Paşa Cd, Serdivan	3035843	4077908	17	9
+TEK Kampüs Okulları	182. Sokak 16, Arsuz	3613345	3656915	10	9
+Kampüs Oto Aksesuar	Kilis Küçük Sanayi Sitesi No:7 D:6.blok	3715300	3670712	33	9
+Omü Kampüs Camii	Körfez Mah. Omü Caddesi. Kurupelit Atakum	3619869	4136694	8	9
+Samsun Karavan Kamping	Bandırma Gemi, Belediye Evleri Mahallesi Doğupark sahil yolu, müze, Canik	3637175	4127124		9
+Kamiloğlu Köfte Akçaabat	1735 No’lu Sok No:4, Akçaabat	3956115	4103281	1	9
+Kamelya Botanik Bahçe	Çayeli	4071864	4108611		4
+Kamilet otel ve restoran	Kamilet Köyü İç Yolu\n08290 Arhavi Artvin\nTürkiye	4135483	4125204	4	9
+Ozser Av ve Kamp Malzemeleri	Gazi Süleyman Paşa Cd. 71A, Gelibolu	2667150	4041251	33	9
+Bahçeşehir Koleji Dalaman Kampüsü	Namık Kemal Caddesi 10, Dalaman	2880641	3677499	10	9
+Girne Koleji Fethiye Kampüsü	Celal Bayar Caddesi 122, Fethiye	2912872	3664121	10	9
+Cafe Linda Kamp Alanı	Kiliseyakası Sokak 48/3, Kumluca	3044523	3637763		9
+Sky Kamer Hotel Antalya	53. Sk. 4/A, Muratpaşa	3070095	3688748	4	4
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2726615	3783945	10	9
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2727052	3783812	10	9
+Sosyal Yaşam Kampüsü Huzurevi	Cumhuriyet Mah, Buca	2720167	3839909	28	9
+Bahçeşehir Koleji Karşıyaka Kampüsü	2040. Sokak 3, Karşıyaka	2708055	3846845	10	9
+Deniz Çadır Karavan Kamp	Bademli 38. Sokak No:16, Dikili	2682445	3903785		9
+Uğur Okulları Burhaniye Kampüsü	Geris Mah. E-87 Karayolu Üzeri No:1 BURHANIYE	2696762	3950780	10	9
+Bilnet Okulları Bornova Kampüsü	6240/5. Sk No: 2, Bornova	2721080	3843972	10	4
+Ali Kama Helva Tahin	334. Sk. No:13 B, Nazilli	2832753	3791544	33	4
+Uludağ Üniversitesi Kampüs Camii	Uludağ Üniversitesi Kampüs Camisi, Nilüfer	2887038	4022071	8	9
+Cevizlibag Restoran Kamp ve Piknik	Çinarcik TR, armutdere caddesi no 43 D:1	2906352	4060233	1	9
+Kamil Koç Genel Müdürlük	Yeni Yalova Yolu Caddesi 421, Osmangazi	2906289	4024308		9
+Bahçeşehir Koleji Nilüfer Kampüsü	Lefkoşe Cd. NO:115, Nilüfer	2899080	4019659	10	9
+MBA Okulları Beylikdüzü Kampüsü	Adile Naşit Bulvarı 185 Sokak D:No: 4 D Blok, Esenyurt	2867904	4100776	10	9
+Ispartakule Final Okulları Kampüsü	Bizim Evler Bizimevler 1 Kampüsü, Başakşehir	2870376	4106054	10	9
+Uğur Okulları Sefaköy Kampüsü	Halkalı Cd No:140, Küçükçekmece	2879560	4100776	10	9
+Bilnet Okulları Büyükçekmece Kampüsü	Ekinoba Mah, Pirireis Cd. No:10, Büyükçekmece	2854224	4100776	10	9
+Doğa Koleji Başakşehir Kampüsü	Süleyman Demirel Bulvarı Organize Sanayi Bölgesi Demirciler Sanayi, Başakşehir	2880807	4106554	10	9
+Doğa Okulları Lüleburgaz Kampüsü	Hükümet Caddesi 10, Lüleburgaz	2737475	4139114	10	9
+Birikim Okulları Başakşehir Kampüsü	Ulubatlı Hasan Cd No:9 D:1 D blok, Başakşehir	2876797	4110411	10	9
+ERA Koleji Bahçeşehir Kampüsü	Sedef Sok. Blok no: 31, Başakşehir	2868113	4106751	10	9
+Tarhan Koleji Başakşehir Kampüsü	Muhsin Ertuğrul Caddesi 4, Başakşehir	2877789	4106751	10	9
+MBA Okulları Çerkezköy Kampüsü	Pınarca Sokak 145, Kapaklı	2800878	4131263	10	9
+ElmalıDere Kamp&Piknik Alanı	İstanbul Caddesi 143, Çatalca	2839562	4125707		9
+Yenidoğu Okulları Başakşehir Kampüsü	Mevlana Celaleddini Rumi Cd No:26, Başakşehir	2880959	4110466	10	9
+CERN Koleji Beylikdüzü Kampüs	Davutpaşa Cd. No:25, Beylikdüzü	2863912	4099517	10	9
+Mektebim Okulları Beykent Kampüsü	Çalışlar Cd. No:13, Beylikdüzü	2862797	4099189	10	9
+Bilnet Okullari Beylikduzu Kampusu	Gölboyu Cd. No: 8, Beylikdüzü	2862984	4099192	10	9
+Yönder Okulları Beylikdüzü Kampüsü	Deniz Aktaş Caddesi 30, Beylikdüzü	2863241	4098925	10	9
+Marmara Üniversitesi Haydarpaşa Kampüsü	Marmara Ünv. Haydarpaşa Kampüsü, Üsküdar	2901971	4100414	11	9
+Kampüs Dil Eğitim Merkezi	Dershaneler Caddesi, Halitağa Cd. No:46 Kat 1, Kadıköy	2903020	4099305	10	9
+Birikim Okulları Çamlıca Kampüsü	Ferah Mah. Ferah CAD, Darıcılar Sk. No:6, Üsküdar	2907279	4102886	10	9
+Validebag Koleji Acibadem Kampusu	Altunizade Mah. Acıbadem Cad, Raufpaşa Hanı Sokağı NO:19, Üsküdar	2905009	4101360	10	9
+Istinye Universitesi Vadi Kampusu	Azerbaycan Cd. No:4 D:A, Sarıyer	2898586	4110530	11	9
+Era koleji kağıthane kampüsü	Sanayi Caddesi 1, Kağıthane	2898438	4108480		9
+Bahçeşehir Üniversitesi Kuzey Kampüsü	Ihlamur Yıldız Cd. No:8, Beşiktaş	2900551	4105040	11	9
+Denizli Final Kurs Kampüs	Yunus Emre Caddesi 111, Pamukkale	2910938	3774294	11	9
+Adalya Koleji Kepez Kampüsü	5019. Sk, Kepez	3071986	3698753	10	4
+KTO Teknoloji ve Egitim Kampüsü	10753. Sk. No:7, Karatay	3255741	3794482	10	4
+Kokpit Okulları Yesevi Kampüsü	Şeker Mahallesi Gazi Yakup Satar Caddesi Berkan Sokak, Odunpazarı	2967158	3922694	10	9
+Uğur Okulları Karaman Kampüs	MH, 720. Sk. NO:6, Karaman	3323058	3717725	10	4
+Dusunur Koleji Ankara Kampüsü	Alacaatlı Mah, Alacaatlı Cd. No:62/1-2, Çankaya	3267860	3985796	10	9
+Mektebim Koleji Karaman Kampüsü	Esentepe Mah. No:202/B Çakırbağ Köyü, Karaman	3314972	3717336	10	9
+Bahçeşehir Koleji Aksaray Kampüsü	7087. Sk No:12 68100, Aksaray	3399885	3841505	10	4
+Bahçeşehir Koleji Nevşehir Kampüsü	8. Sokak 6, Nevşehir	3475610	3867536	10	9
+Erkan Koleji Çukurova Kampüsü	Çukurova Belediyesi Karşısı, Huzurevleri Mh. Türkmenbaşı Bulvarı	3527395	3703736	10	9
+Camperland Kamp Karavan Outdoor	Hürriyet Cd. 112/A, Çankaya	3283848	3988444	33	9
+Final Okulları Batıkent Kampüsü	1752. Sk. No:4, Yenimahalle	3271803	3994990	10	4
+Kaman İmam Hatip Ortaokulu	Lozan Cd. No:30, Kaman	3371862	3936390	10	9
+Uğur Okulları Kayseri Kampüsü	Karpuzatan Caddesi 5, Kocasinan	3546127	3876886	10	9
+Kaplan Okulları Yıldırım Kampüsü	Derya Cd. No:109, Yıldırım	2909635	4021779	10	9
+Ekol Koleji Tabiat Kampüsü	Yeşil Çevre Cd. no:4/a, Gürsu	2917189	4022620	10	9
+Yönder Okulları Kartal Kampüsü	Milangaz Cd. No:48, Kartal	2919742	4090636	10	9
+Eğitmen Koleji Merkez Kampüs	Fevzi Çakmak Cd. No:123, Tuzla	2930961	4082219	10	9
+Uğur Okulları Kartal Kampüsü	Yan Yol No:31 E5 (D100, Kartal	2922211	4089978	10	9
+Mektebim Koleji Pendik Kampüsü	KAYNARCA MH. HASTANE CAD TAMER SK. NO: 6 (KAYNARCA SGK YANI, Pendik	2925414	4087434	10	9
+ERA Koleji Gebze Kampüsü	1312/8. Sk. No:14, Gebze	2943370	4079059	10	4
+Ugur Okullari Gebze Kampusu	Güney Yanyol Cd. No:244, Gebze	2943207	4079370	10	9
+İde Okulları Çamlıca Kampüsü	Alemdağ Caddesi 70-72, Üsküdar	2907582	4102263	10	9
+Kamelya Carsi Parti Malzemeleri	Meriç Cd. Kamelya Çarşı No:16.,Giriş Kat, Ataşehir	2913013	4099016	33	9
+Cebir Okulları Kurtköy Kampüsü	Avukatlar Sokak 3, Pendik	2927342	4092625	10	9
+Cebir Okulları Kurtköy Kampüsü	Avukatlar Sokak 3, Pendik	2928563	4092641	10	9
+Era Koleji Çekmeköy Kampüsü	Durmuşoğlu Cd. No:7, Çekmeköy	2917974	4104766	10	9
+Bahcesehir Koleji Maltepe Kampusu	Çağlayanlar Sk No:32, Maltepe	2915691	4094338	10	9
+Yönder Okulları Sancaktepe Kampüsü	Atatürk Cd. NO:399, Sancaktepe	2925220	4100618	10	9
+Birikim Okulları Başiskele Kampüsü	Murat Sokak 57, Başiskele	2991800	4068185	10	9
+Kartepe Pazarçayırı Kamp Alanı		3005095	4063631		4
+Bahçeşehir Koleji Batıkent Kampüsü	Veysel Karani Blv. No:7, Etimesgut	3266024	3999132	10	9
+Mektebim Koleji Batıkent Kampüsü	5414.Sk No:2, Etimesgut	3266161	3998618	10	4
+Keçiören Final Okulları Kampüsü	Aşıkpaşa Cd, Keçiören	3286342	4001022	10	9
+Evliyaoğlu Tır &kamyon parkı	Sungurlu,delice yolu 5 km no15	3432478	4015405		9
+Bahçeşehir Koleji Çankırı Kampüsü	Salihler Caddesi 149, Çankırı	3364317	4061860	10	9
+Kutlubey Okullari Lise Kampusu	Göllü Cad, Amasya Merkez	3581452	4069892	10	9
+Yonder Okullari Kocaeli Kampüsü	4. Sk. No:70, Körfez	2979711	4075750	10	4
+Uğur Okulları Sakarya Kampüsü	Tan Sk No:26, Adapazarı	3039644	4076818	10	9
+Karabük Üniversitesi Kampus Camisi	Karabük	3265487	4121175	8	4
+Doga Okullari Osmaniye Kampusu	45039. No:, 3015. Sk, Osmaniye	3622980	3704633	10	4
+Final Okulları Atakum Kampüsü	Mevlana Mahallesi, Atakum	3627803	4131457	10	9
+Uğur Okulları İlkadım Kampüsü	Şht. Hüsamettin Şahin Cd No:48, İlkadım	3629182	4127976	10	9
+Bahçeşehir Koleji Kahramanmaraş Kampüsü	Prof. Dr. Necmettin Erbakan Blv 158/A, Onikişubat	3683057	3760023	10	9
+Dulkadiroğlu Belediyesi Kamu Külliyesi	7084 Sok, Dulkadiroğlu	3696402	3758652		9
+Bahçeşehir Koleji Ünye Kampüsü	Eğiloğlu Sokak No:21, Ünye	3726402	4111978	10	9
+Girne Koleji Şanlıurfa Kampüsü	6027. Sokak 17, Karaköprü	3880733	3723933	10	9
+Girne Koleji Batman Kampüsü	ÖZEL BATMAN GİRNE KOLEJİ	4116000	3790883	10	9
+Espiye Kamyoncular Dinlenme Tesisi	Espiye devlet karayolu	3873301	4095985	2	9
+Kampus Kafe and Restoran Bayburt	Baberti Külliyesi, Bayburt	4018645	4024979	2	9
+Kamelya Park Cafe & Restaurant	Erzincan-Erzurum Yolu No:53, Yakutiye	4124005	3990908	1	9
+Girne Koleji Van Kampüsü	Edremit Sokak 125/2	4334688	3848656	10	9
+Yıldız Koy Arkadia Kamp Alanı	Gökçeada	2590356	4023418		4
+Balsara Seyir Bahçesi Restoran ve Kamp	Kadırga Plajı yolu üzeri, Ayvacık	2636184	3949460	1	9
+Kaftan Karavan Çadır Kamp Alanı	KINDIL SOKAK YENIMAHALLE NO:4, Kemer	3055558	3662036		9
+Birikim Okulları Antalya Muratpaşa Kampüsü	Köroğlu Blv. No:17, Muratpaşa	3071963	3690454	10	9
+Veritech - Kamera, Bilgisayar ve Uydu Servisi	823. Sk. No:3/B, Didim	2726630	3737495	33	4
+Bursa Uğur Özlüce Kampüs Okulları	Sevgi Sk. 43/A, Nilüfer	2888924	4022217	10	9
+NKÜ Kampüs Kız Öğrenci Yurdu	Süleymanpaşa	2758460	4099513	24	4
+Istanbul Universitesi Avcılar Kampusu Tbmyo	Evve, Reşitpaşa Caddesi 74, Avcılar	2883747	4099682	10	9
+Balkaya Köyü Mesire ve Kamp Alanı	Aksicim yolu üzeri, Vize	2798233	4161206		9
+Özel TAK Okulları Beylikdüzü Kampüsü	Barış Mahallesi, Şehit Mehmet Düşgör Sokak, No:5, Beylikdüzü	2864621	4099335	10	9
+Istanbul Arel Üniversitesi Cevizlibağ Kampusu	Zeytinburnu	2891401	4101746		4
+Doğa Koleji Şişli Bomonti Kampüsü	Kazım Orbay Cd. No: 21, Şişli	2898285	4105799	10	9
+Nakış Bıçakçılık ve Outdoor Kamp Malzemeleri	Keçekülah Sk. NO:18-A, Beyoğlu	2894622	4104499	33	9
+Yönder Okulları İstanbul Vadi Kampüsü	Anadolu Caddesi 50, Kağıthane	2897843	4109905	10	9
+Bahçeşehir Koleji Antalya Parkorman Kampüsü	Akdeniz Bulvarı 10, Döşemealtı	3062358	3695884	10	9
+Süleyman Havva Kamışlı İlköğretim Okulu	Baharlar Sk. No:55, Odunpazarı	3051135	3975169	10	9
+Kampüs Anadolu Kız Öğrenci Yurdu	Okan Sokak 62, Tepebaşı	3049876	3979539	11	9
+Galaksi Olimpik Yuzme Havuzu Kampüs	Selçuk Ünv. Alaaddin Keykubat Kampüsü No:253 D:1, Selçuklu	3251159	3801288	24	9
+Bilkent Universitesi Merkez Kampus Kutuphanesi	Beytepe Mah, Çankaya	3274967	3987021	26	9
+Ziraat Bankası Kaman/Kırşehir Şubesi	Gaffar Mahallesi Atatürk Caddesi No: 1 / 1 40300 Kaman Kırşehir	3372383	3935868	12	9
+Ormanika Kahvaltı Alabalık ve Kamp Tesisi	1. Cd No: 260, Yalova	2922884	4057108		4
+Bursa Büyük Kolej Yıldırım Kampüsü	Selçuk Bey Cd. No: 129, Yıldırım	2912445	4017882	10	9
+Bursa Sınav Koleji İnegöl Kampüsü	Mahallesi, Ertuğrul Gazi, Nurhan Sk. no 4, İnegöl	2949265	4009007	10	9
+Piri Reis Üniversitesi Hazırlık Kampüsü	No:3, Hakim Sk, Tuzla	2932239	4082656		9
+Istanbul Ticaret Universitesi Kucukyali Kampusu	İnönü Cd. No:4, 34854, Maltepe	2911945	4095290	11	9
+Ugur Okullari Istanbul Kurtkoy Kampüsü	Gökay Sk. NO:5, Pendik	2930112	4093512	10	9
+Ugur Okullari Istanbul Sancaktepe Kampusu	Zulal Sk. No:2 D:1 C BLOK, Sancaktepe	2921510	4097947	10	9
+Çözüm Akademi Okulları Merkez Kampüsü	Yeşilova Mahallesi 4020. Cadde No :8, Etimesgut	3261142	3996682	10	9
+Çankırı Karatekin Üniversitesi Ballıca Kampüsü		3360987	4052699		4
+Karabuk Universitesi Kamil Gulec Kutuphanesi	Karabük	3265747	4120816	26	4
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3613810	3656581	10	9
+Yükseliş Koleji Bilim Kampüsü İskenderun	1. Sokak, Arsuz	3616443	3659211	10	9
+Astroia Butik Otel ve Suluca Bilim Kampı	Suluca Küme Evler 189, Lapseki	2662545	4029697	4	9
+Astroia Butik Otel ve Suluca Bilim Kampı	Suluca Küme Evler 189, Lapseki	2662055	4029421	4	9
+Marmaris Cıldır Mahelesı Kamal Elgin Bulvar	Kemal Seyfettin Elgin Bulvarı 31, Marmaris	2825872	3684768	33	9
+Eriş bilgisayar & Telefon & Güvenlik Kamerası Sistemleri	238. Sokak 18A, Karabağlar	2710673	3840029		9
+Konak Nevvar Salih İşgören Eğitim Kampüsü	Şehitler Cd. No:126, Konak	2716167	3843669	10	9
+Pera Kampüs Rehabilitasyon ve Özel Eğitim Merkezi	Pınartepe Mah. Turgut Özal 1. Cad, Uçurtma Sk. N0:55, Büyükçekmece	2861682	4100136	10	9
+Üsküdar Zeynep Kamil Sağlık Meslek Lisesi	Nuh Kuyusu Caddesi No:41, Üsküdar	2902706	4101462	10	9
+Bayram Oto Aksesuar Kamyon & Tir Market	Bucak	3056047	3745877	33	4
+MY Kolej - MY Okulları Eskişehir Kampüsü	Bursa Eskişehir Yolu No:746, Tepebaşı	3040851	3980783	10	9
+Adana Kamu Hastaneleri Birliği Genel Sekreterliği	68008. Sk. 2-22, Seyhan	3532131	3701992		4
+Ankara Etlik Saglik Kampüsü Inşaat Alani	Akşemsettin Caddesi 14, Yenimahalle	3283035	3996052	5	9
+Kozanoğlu Kamyoncu Konağı / Mucur Dinlenme Tesisi	Ankara Kayseri Yolu, Hacıbektaş Yol Ayrımı No:48, Mucur	3443594	3905350	1	9
+BTSO Kamil Tolon Bilim ve Sanat Merkezi	BTSO, Eğitim Vadisi, Osmangazi	2908676	4020805	21	9
+Cirit Camping & Kamp-Karavan-Dağ Evi	İznik Candarlı Mahallesi	2971807	4042076		9
+Derya Öncü Eğitim Kurumları Çekmeköy Kampüsü	Okul Sk. N:7, Çekmeköy	2926168	4104244	10	9
+Bahcesehir Koleji Dr. Burhan Kara Kampusu	Sivas Kongresi Cd. No:9-1, Etimesgut	3264079	3998782	10	9
+Kamer Öncel Anadolu Sağlık Meslek Lisesi	Kamer Öncel Anadolu Sağlık Meslek Lisesi, Kaman Sokak 10, Kartepe	3002130	4071110	10	9
+Göl 54 Alkolsüz Aile Restoranı ve Kamp	Vatan (Göl) Caddesi No:45, Ferizli	3055906	4103115	1	9
+EEG Bilgisayar Alarm & Kamera Güvenlik Sistemleri	İstiklal Caddesi 72, Atakum	3624225	4134871		9
+Inci Elektronik Oto Ses - Kamera ve uydu sistemleri	MENDERES MAH.35435 SOK, Mezitli	3452755	3674515	33	9
+MY Kolej - MY Okulları Bursa Tasarım Kampüsü	Pazar Cd. No:23, Nilüfer	2892642	4020899	10	9
+Istanbul Aydin Universitesi Bil Koleji Sakarya Kampüsü	Muhsin Yazıcıoğlu Blv, Serdivan	3037436	4076666	10	9
+Mavi Işıklar Eğitim, Dinlenme ve Rehabilitasyon Merkezi Kampı	186. Sok No:5, Canik	3637348	4127129		9
+Kutlubey OkullarÄ± Merzifon KampÃ¼sÃ¼	Üç Küme Evleri No: 17, Merzifon	3550283	4087099	10	9
+Turk Hava Yollari Ucus Egitim Baskanligi Merkez Kampusu	Yeşilköy Cd, Bakırköy	2880258	4098366	10	9
+Kamyonsan	No:, Karakaş Sk. No:23, Selçuklu	3251913	3793027	33	9
+kampuscafe02	Hocaömer Mah. Galaxy Eğlence Merkezi karşısı, Adıyaman	3827514	3776083	2	9
+Kamp OLive	Yalı Mahallesi No:14 Arıklı Altı Küçükkuyu, Ayvacık	2653651	3953363		9
+Camlik kamping	Asım Ünal Sk, Nallıhan	3165526	4009069		9
+Yerdeniz Kamp	UZUNYURT MEVKII, KABAK MAH. NO: 40, FARALYA / FETHIYE	2912709	3646429		9
+Mini Kampus	2053. Sk. No:41, Muratpaşa	3077154	3684996	10	4
+Kamaci Restaurant	Özgürlük Cd. No:54, Didim	2725359	3738527	1	9
+Kamacı Market	Atatürk Blv. No:28, Didim	2725660	3738596	1	9
+Allianz Kampüs	Sanayi Cd. No:35, Gaziemir	2717327	3830399		9
+Altın Kamp	Altın Kamp, Altınyol, Kurtdereli Caddesi No:13, Burhaniye	2693480	3951046	4	9
+Studyo Kamil	Bandırma Cd. No:53, Karesi	2789501	3965279		9
+Göktur kamping	Arif kalipsiz caddesi no 52, Erdek	2783268	4039712		9
+Uludağ Kamping	Kadıbelen Mevkii, Bursa	2925531	4001127		9
+Motto Kampüs	Bahar Sitesi A8 Blok D:22, Kadıköy	2903269	4100771	10	9
+Kiralik Kamera	Emniyet Evler Mahallesi 4, Yeniçeri Sk. No:5/B, Kağıthane	2900425	4108773		9
+Zekeriyaköy Kampüs	Seher Sk. No:9, Sarıyer	2904145	4118435	10	9
+Kamer Koleji	Ayanbey Sokak 2, Meram	3243612	3785846	10	9
+Kamer Mağazaları	Cumhuriyet Cd. No:16, Isparta	3055227	3776408	33	9
+Kamay Mobilya	Musalla Bağları Mah. Belh Caddesi No: 21A 42110 Selçuklu Konya alya	3250029	3789484	33	9
+Türkiye Kamu-sen	Talatpaşa Bulv. No:160, Çankaya	3287470	3993425		9
+Kamil Iletişim	Belediye Cd. No:24, Bor	3456126	3789333	33	9
+Kamelya Döner	Ziyapaşa Blv. No:21 D:B, Seyhan	3532052	3699977	1	9
+Haldun Kamburoğlu	Koç İkiz Kuleleri, A Blok No:57 Söğütözü, Yenimahalle	3280483	3991216		9
+Kammak Makina	5. Sokak 17, Kestel	2925599	4020017	33	9
+Alacalı Kamp	Şile	2946334	4119183		4
+Kamil Köyü	Kamil Köy, Osmancık	3477416	4110928	32	9
+Kamyon Dürüm	96, Atatürk Blv. Yanyolu, İlkadım	3633131	4130111	1	9
+Kamilet Turizm	Musazade Mahallesi, Arhavi	4131308	4133955		9
+Kamelya Alabalık	Kameni mevkii 1. km, Borçka	4155894	4137467	1	9
+Karan KampÜS PansİYon	Fevzi Renda Sk. No:10, Çanakkale	2641273	4015442	4	9
+Atlas Av Kamp	Gümrük Caddesi 3, Ayvalık	2669220	3931928	32	9
+Likya Orman Kampı	11. Sokak 10, Fethiye	2896828	3673359	32	9
+Kamping Alanya Dimçay	Alanya Dim Çayı	3213948	3657122	1	9
+Kamping Alanya Dimçay	Alanya Dim Çayı	3209976	3654202	1	9
+Mersin Maliye Kampı	Bakanlıklar Cd, Silifke	3407603	3638880		9
+Kalemlik Orman Kampi	ÖZDERE Çukuraltı Mah. Efetur Cad, Kalemlik Mevki Jandarma Karakolu, Menderes	2707330	3802094		9
+Prestij Evleri Kamelyalar	9139/2. Sokak 12, Karabağlar	2711076	3838982	32	9
+Bodrum Kamping Türkbükü	78. Sk. No:2 A, Bodrum	2738068	3712738		4
+Kamer Avlu Cafe	Hasanpaşa Inn, Sur	4023721	3791295	2	9
+Kamelya Park Sitesi	Atatürk Blv, Efeler	2783085	3783684	32	9
+Kamil Esen Kuyumculuk	Karaova Mahallesi. Atatürk Caddesi, Cumhuriyet Meydanı NO:11/A, Bodrum	2766448	3710541	33	9
+Akyaka Çadır Kampı	Akyaka Belediyesi, Ula	2831618	3705101		9
+Milenyum Kamp Alanı	Tekirdag Kumbag, Süleymanpaşa	2745991	4087852		9
+Mektebim Avcılar Kampüsü	E5 Yanyol Caddesi 167, Avcılar	2871937	4098667	10	9
+Kamal Copy Center	1107. Sk. No:13 D:3, Esenyurt	2867787	4103595	33	4
+BLAK Coffee Co. Kameroğlu	Cumhuriyet Mh. Onur Sk. No:3T, Beylikdüzü	2863659	4101370	2	9
+Bayrampaşa Kamet Gıda	Emre Sokak 5, Bayrampaşa	2890071	4103400		9
+Kamarad Coffee Roastery	Uzun Hafız Sk. 107A, Kadıköy	2902960	4099530	2	9
+Kampusaray Girls Dormitory	Boğazkesen Cd. No:92, Beyoğlu	2897944	4103003	4	9
+Orion Kamera &Işık	Kumsu Sokak 11, Eyüpsultan	2890583	4115961		9
+Kameroglu Oto Lastik	Ahmet Hilmi Nalçacı Cd. No:104 D:C, Selçuklu	3249676	3789032	28	9
+KampusVİP Eğitim Kurumları	İlker Caddesi 16-18, Çankaya	3283671	3987469		9
+Mektebim Kırıkkale Kampüsü	Malazgirt Bulvarı 197, Kırıkkale	3354936	3985173	10	9
+Mektebim Kırıkkale Kampüsü	Malazgirt Bulvarı 197, Kırıkkale	3349350	3985315	10	9
+İznik Seyir Kamp	4 Sokak No 43/2, İznik	2969122	4039828		9
+Sahil Kamp İstanbul	Batu Sokak No:1, Şile	2939869	4121019		9
+Loca Rezidans Kampüs	Serdivan	3033975	4074062		4
+Dondurmacı Kamil Usta	Ankara Cad, Kalecik	3340856	4009959	1	9
+Anabilim Sancaktepe Kampüs	Manyas Sk. No:5, Sancaktepe	2918826	4100820	10	9
+Kampus VIP Akademi	Bahçıvan Sk. No:36, Adapazarı	3039785	4078047	10	9
+Kamalı Toki Konutları	Kamalı Köyü, Atakum	3623772	4132592		9
+Sinop Orman Kampı	Plaj Yolu 1-1, Sinop	3513652	4202188		9
+Bahçeşehir Koleji Lara Kampüsü	2028. Sk. No:6, Muratpaşa	3076906	3685330	10	4
+Kampüs Özel Ögretim Kursu	İstiklal Cd. No:25, İlkadım	3633096	4128978	10	9
+Delta Bisiklet spor ve Kamp	19 Mayıs Cd. No:1, Anamur	3283575	3607002	33	9
+Bilisim Kamera Guvenlik Sistemleri	Şevki Bey Sokak 2G, Alanya	3200085	3654449	33	9
+Kamelya World Holiday Village	Çolaklı Turizm Beldesi Side, Manavgat	3133381	3681173	4	9
+Kamelya Collection Fulya Hotel	Kamelya Cad. No:8-1, Manavgat	3133394	3681071	4	9
+Mezitli Final Okulları Kampüsü	38407. Sk. No:5/A, Mezitli	3450120	3675823	10	4
+Egebil Okulları Sahilevleri Kampüsü	Venüs Sk. No:14/A, Narlıdere	2701045	3840263	10	9
+Pakize Kamil Çağlayan Ortaokulu	Göcek Kavağı 2. Sokak 12, Kuşadası	2726410	3782436	10	9
+Bahçeşehir Koleji Söke Kampüsü	Kemalpaşa Caddesi 14, Söke	2737244	3776006	10	9
+Sınav Koleji Söke Kampüsü	İsmet İnönü Caddesi 68A, Söke	2740563	3775168	10	9
+Takev Okulları Karşıyaka Kampüsü	1798. Sk. 12/1, Karşıyaka	2710042	3845782	10	4
+Edi-Koop Akçay Kampı	Güre İskelesi Burunucu Mevkii, Edremit	2686514	3956587	2	9
+Uğur Okulları Menemen Kampüsü	6335/1. Sokak 12, Menemen	2711079	3861328	10	9
+Turgut Restoran Kamping-Motel	D-525, Yenihisar	2744902	3747530	1	4
+Görükle Kampüs Apart Otel	Koza Cad, Nilüfer	2883851	4023385	4	9
+ERA Koleji Bursa Kampüsü	Çızakça Lisesi Sk. No:2, Nilüfer	2897990	4021417	10	9
+Kamil Özen Billuriye Paşabahçe	Osmangazi	2906253	4023822		4
+Cebir Okullari Bursa Kampusu	Büyük Sk. No:15, Nilüfer	2896141	4020969	10	9
+Kamil Erbek Gayrimenkul ve Danışmanlık	10064 Sk. No:3/A, Merkezefendi	2903073	3778020		4
+Mektebim Koleji Denizli Kampüsü	Bahçeli Evler Caddesi 7, Merkezefendi	2901588	3776904	10	9
+Kampüs16 Özel Eğitim Kurumları	Bursa Caddesi 21, Karacabey	2835939	4021633	10	9
+Kamiloba Beyazlar İlköğretim Okulu	Atatürk Cad, Büyükçekmece	2842955	4104103	10	9
+Kamil Üci Spor KULÜBÜ	1103. Sk. Panaromia İş Merkezi No:15/9, Esenyurt	2867880	4103512	24	9
+Kamil Koç ve Pamukkale Turizm	No:43/B, Yıldırım Beyazıt Cd, Bahçelievler	2883423	4100033		9
+Uğur Okulları Halkalı Kampüsü	Cumhuriyet Caddesi 21, Küçükçekmece	2878825	4104710	10	9
+Doğa Okulları Lüleburgaz Kampüsü	Hükümet Caddesi 10, Lüleburgaz	2736678	4138677	10	9
+Ugur Okullari Corlu Kampusu	Yalı Sk No:13/A, Çorlu	2781847	4113598	10	9
+Hacı Kamil Demiröz Camii	2801. Sk. No:34494, Başakşehir	2866693	4110227	8	4
+MEF Okulları Bahçeşehir Kampüsü	Bahçeşehir 2. Kısım Mah Pazartürk Cad, Ebru Sokağı No: 4/1, Başakşehir	2867662	4106788	10	9
+Yenidoğu Okulları Bahçeşehir Kampüsü	Mh, Hilal Cd. No:3/1, Başakşehir	2869013	4108125	10	9
+Doğa Koleji Çerkezköy Kampüsü	Fatih Caddesi 4, Çerkezköy	2800908	4128484	10	9
+Doğa Koleji Çerkezköy Kampüsü	Fatih Caddesi 4, Çerkezköy	2800164	4129103	10	9
+Birikim Okulları Sultangazi Kampüsü	Eski Edirne Asf. No:455, Sultangazi	2886392	4109139	10	9
+Uğur Okulları Bolluca Kampüsü	Kıbrıs Caddesi 301, Arnavutköy	2875191	4119865		9
+Uğur Okulları Topkapı Kampüsü	Cebe Ali Bey Sk. no:12, 34010, Zeytinburnu	2890665	4102183	10	9
+Zeynep Kamil Ilkogretim Okulu	34672, Harmanlık Sk. No:28, Üsküdar	2902434	4101516	10	9
+Uğur Okullari Rami Kampüsü	Bahçıvan Sk. NO 1, Eyüpsultan	2892204	4103984	10	9
+Uğur Okulları Başakşehir Kampüs	Ulubatlı Hasan Caddesi 9, Başakşehir	2892963	4108628	10	9
+Lora Çikolata ve Kahve Kampüs	6045. Sk. No:2, Pamukkale	2909512	3774216		4
+Sultan Deresi Hizmet Kampusu	Atatürk Mah, Burdur	3025160	3770824		9
+Boğaziçi Üniversitesi Hisar Kampüsü	Boğaziçi Üniversitesi Hisar Kampüs, Sarıyer	2905063	4108921	11	9
+Bahçeşehir Koleji Konya Kampüsü	Atay Sk. NO:22, Selçuklu	3248207	3792503	10	9
+Girne Koleji Afyon Kampüsü	Mareşal Fevzi Çakmak Blv, Afyonkarahisar	3058660	3877270	10	9

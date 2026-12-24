@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_25_40 2_26_39 2_26_41 2_35_37 2_28_36 2_27_38 2_29_36 2_30_36 2_29_40 2_30_37 2_39_39 2_39_40 2_27_37 2_30_39 2_28_41 2_29_37 2_31_36 2_32_36 2_36_41 2_30_40 2_33_36 2_34_36 2_37_37 2_32_39 2_32_40 2_27_39 2_27_40 2_41_39 2_28_38 2_28_37 2_28_40 2_36_37 2_28_39 2_29_39 2_29_41 2_27_41 2_30_41 2_33_39 2_31_39 2_34_39 2_31_37 2_32_37 2_33_37 2_29_38 2_30_38 2_31_38 2_32_38 2_39_38 2_32_41 2_34_37 2_35_36 2_33_38 2_34_38 2_35_38 2_35_39 2_33_40 2_39_41 2_31_40 2_34_40 2_35_40 2_36_40 2_31_41 2_36_36 2_34_41 2_35_41 2_33_41 2_37_36 2_38_37 2_36_38 2_36_39 2_37_39 2_38_40 2_37_41 2_37_38 2_38_36 2_38_39 2_38_38 2_39_37 2_40_37 2_40_36 2_39_36 2_41_37 2_37_40 2_35_42 2_40_38 2_41_38 2_40_41 2_38_41 2_40_39 2_40_40 2_41_41 2_42_37 2_41_40 2_42_38 2_42_40 2_42_39 2_43_39 2_43_40 2_44_39 2_43_38 2_44_37 2_43_37 2_42_41
+Mersin Üniversitesi	Mersin Ünv, Yenişehir	3452481	3678746	11	9
+Alanya University	Saraybeleni Cd. No:7, Alanya	3203200	3654814	11	9
+Başkent Üniversitesi	Bağlıca Bulvarı 19A, Etimesgut	3265437	3988765		9
+Yaşar Üniversitesi	Üniversite Caddesi 37-39, Bornova	2720227	3845475	11	9
+Mudanya Üniversitesi	2029 Sokak No:2, Osmangazi	2894759	4030032	11	9
+Biruni Üniversitesi	10. Yıl Cd. No:45, Zeytinburnu	2892054	4100439	11	9
+İstinye Üniversitesi	Tayyareci Sami Sokak 3, Zeytinburnu	2890908	4101620	11	9
+Üsküdar Üniversitesi	Haluk Türksoy Sok. No:14, Üsküdar	2903883	4102489	11	9
+Bahçeşehir Üniversitesi	Jandarma Mektebi Sokak 4, Beşiktaş	2900924	4104215		9
+Gedik Üniversitesi	Yunus Emre Caddesi 1, Pendik	2927796	4090515	11	9
+MEF Üniversitesi	Maslak Ayazağa Cd. No:4, Sarıyer	2900862	4110902	11	9
+Atılım University	1184. Cad No:13, Gölbaşı	3272505	3981451	11	9
+TED Üniversitesi	Ziya Gökalp Caddesi 48, Çankaya	3286177	3992309	11	9
+Sanko University	Gazi Muhtar Paşa Blv. No:36, Şehitkamil	3736681	3707176	11	9
+Siirt Üniversitesi	Güres Cd, Siirt	4194033	3793597	11	9
+Akdeniz Universitesi Hastanesi	Akdeniz Ünv, Kepez	3066146	3689860	5	9
+İzmir Tınaztepe Üniversitesi	1267/1 Sk No:4, Buca	2719930	3840463	11	4
+Ege Üniversitesi Konukevi	Ege Ünv. Lojmanları No:2, Bornova	2722775	3846394	4	9
+Universite2 Unlu Mamulleri	Kazım Dirik Mahallesi 166 Sok. No:1 Küçükpark, Bornova	2721405	3846004	33	9
+İstanbul Kültür Üniversitesi	E5 Karayolu Üzeri Ataköy Yerleşkesi, Bahçelievler	2883213	4099130	11	9
+Kadir Has Üniversitesi	Kadir Has Cd, Fatih	2895886	4102499	11	9
+Espressolab Topkapi Universitesi	Prof. Muammer Aksoy Cad. No: 10, Zeytinburnu	2891781	4099616	2	9
+Koç University Hospital	Koç Üniversitesi Hastanesi, Davutpaşa Cd. No:4, Zeytinburnu	2891744	4102367	5	9
+Galatasaray Üniversitesi Kütüphanesi	Çırağan Cd, Beşiktaş	2902067	4104658	26	9
+Be Health Universe	metro City Avm içerisinde, Esentepe Mahallesi, Büyükdere Cd. No:171, İstanbul	2901372	4107616	24	9
+Bogazici University Library	Hisar Üstü Nispetiye Cd Boğaziçi Üni. Kuzey Kampüsü No:5, Sarıyer	2904399	4108561	26	9
+Kayseri Üniversitesi DİLMER	15 Temmuz Yerleşkesi Kümeevler, Talas	3555375	3871358	11	9
+Abdullah Gül University	Sümer Kampüsü, Erkilet Blv, Kocasinan	3547353	3873713	11	9
+Piri Reis University	Eflatun Sk. No:8, Tuzla	2929050	4081515	11	9
+Okan Üniversitesi Hastanesi	Aydınlı Yolu Cd. No:2, Tuzla	2930172	4084937	5	9
+İstanbul Gedik Üniversitesi	İlkbahar Sokak 1, Kartal	2921946	4090160	11	9
+Yeditepe Üniversitesi Hastanesi	Hastane Sokak No: 2/ C, Ataşehir	2910278	4096938	5	9
+University Driving School	216 Nolu Cad No:32/A, Şahinbey	3732325	3703162	10	9
+Akdeniz Üniversitesi Merkez Kütüphanesi	Dumlupınar bulvarı, Konyaaltı	3065899	3689603	26	9
+Akdeniz Üniversitesi Yakut Çarşısı	Kepez	3065311	3689801	19	4
+Akdeniz Üniversitesi Sosyal Tesisler	Dumlupınar Blv, Konyaaltı	3066172	3689225		9
+Ege Üniversitesi Hemşirelik Fakültesi	Ege Ünv. Hemşirelik Fakültesi, Bornova	2721613	3845460	11	9
+Ege Üniversitesi Öğrenci Köyü	Ege Üniversitesi 16, Bornova	2721674	3845237	4	9
+Muğla Sıtkı Koçman Üniversitesi	Kötekli Mevkii, Menteşe	2837370	3716448	11	9
+Uludağ Üniversitesi Devlet Konservatuvarı	Uludağ Ünv. No:244, Nilüfer	2886124	4022106		9
+T. C. Beykent Üniverisitesi	Şimşek Sk. No:5, Büyükçekmece	2862694	4101881	11	9
+Yeditepe Universitesi Kosuyolu Hastanesi	Koşuyolu Cd. No: 168, Kadıköy	2903172	4100402	5	9
+Marmara Üniversitesi İlahiyat Fakültesi	Mahir İz Cd, Üsküdar	2903642	4102015	11	9
+Konya Başkent Üniversitesi Hastanesi	Saray Caddesi 1, Selçuklu	3245656	3788468	6	9
+Çukurova Üniversitesi İlahiyat Fakültesi	Çukurova Ünv, Sarıçam	3536663	3706123	11	9
+Ankara Üniversitesi Veteriner Fakültesi	Şht. Ömer Halisdemir Blv, Altındağ	3286278	3995739	11	9
+Medipol Üniversitesi Pendik Hastanesi	Pendik Belediyesi, Adnan Menderes Blv. Pendik Belediyesi No: 31 D:33	2923544	4088451	5	9
+Maltepe Üniversitesi Tıp Fakultesi	Maltepe	2913505	4092545	6	4
+Medipol University Camlica Hospital	Alemdağ Cd No:102, Üsküdar	2908202	4102358	5	9
+Makrodil Universal Language Academy	Necatibey Sokak 2, Düzce	3116325	4084158	10	9
+Espressolab Sivas Cumhuriyet Üniversitesi	Yenişehir mahallesi Cumhuriyet Üniversitesi kampüs alani no:7, Sivas	3702732	3970694	2	9
+Recep Tayyip Erdoğan Üniversitesi	Recep Tayyip Erdoğan Üniversitesi Zihni Derin Yerleşkesi, Rize	4049320	4103805	11	9
+Akdeniz Universitesi Dis Hekimligi Fakultesi	P.K.10 Dumlupınar Bulvarı Kampüs, Kepez	3065939	3689949	6	9
+Bursa Çocuk Üniversitesi Demirci Kampüsü	Koşuyolu Cd. No:18, Nilüfer	2894066	4018828	10	9
+Bursa Çocuk Üniversitesi Balat Kampüsü	Faruk Baykal Cd. No:15, Nilüfer	2894022	4025906	10	9
+Tekirdağ Namık Kemal Üniversitesi Hastanesi	Namık Kemal Mahallesi Kampüs Caddesi 1/14, Süleymanpaşa	2758732	4099747	5	9
+Espressolab İstanbul Üniversitesi Çapa Kampüsü	Tıp Fakültesi Çapa Temel Tıp Bilimleri, Turgut Özal Cad, Fatih	2893253	4101775	2	9
+Gloria Jean's Coffees Marmara University	Gazi Muhtarpaşa Sok. No:1, 34724, Kadıköy	2905335	4098439	2	9
+Mimar Sinan Güzel Sanatlar Üniversitesi	M, Meclis-i Mebusan Cd. No:24, Beyoğlu	2898849	4102964	11	9
+İstanbul Kent Üniversitesi Diş Hastanesi	Sıraselviler Cd. No:71, Beyoğlu	2898406	4103343	6	9
+İstanbul Okan Üniversitesi Diş Hastanesi	Oya Sk. 23/A, Şişli	2900242	4106937	5	9
+Boğaziçi Üniversitesi Kilyos Sarıtepe Kampüsü	Boğaziçi Üniversitesi Sarıtepe Kampüsü, Sarıyer	2901287	4124469	11	9
+Boğaziçi Üniversitesi Sürekli Eğitim Merkezi	Cengiz Topel Cd, Beşiktaş	2903949	4108530		9
+Bogazici Universitesi Albert Long Hall	Boğaziçi Üniversitesi Güney Kampüsü 20, Beşiktaş	2905258	4108318		9
+Kahve Dünyası Algötür - Osmangazi Üniversitesi	Büyükdere mah. Prof. Nabi Avcı Bulvarı, Osmangazi Ünv. Merkez Çarşı, Odunpazarı	3048112	3975179	2	9
+Dumlupınar Üniversitesi Olimpik Yüzme Havuzu	Evliya Çelebi Caddesi 9, Kütahya	2989355	3948358	24	9
+Aksaray Üniversitesi Güzelyurt Meslek Yüksekokulu	Necdet Sağlam Cd, Güzelyurt	3437055	3827773	11	9
+Ondokuzmayıs Üniversitesi Olimpik Yüzme Havuzu	Atatürk Bl. 19 Mayıs Üniversitesi Olimpik Yüzme Havuzu No:184, Atakum	3622089	4137796	24	9
+Gaziantep Üniversitesi Turizm Uygulama Oteli	Mahmut Tevfik Atay Bulvarı No 8, Şahinbey	3729276	3702542	4	9
+Sinop Üniversitesi Gerze Meslek Yüksekokulu	Sinop Üniversitesi Gerze Meslek Yüksekokulu	3518382	4180783	11	9
+VakıfBank Atatürk Üniversitesi Erzurum Şubesi	Üniversite Mahallesi Atatürk Üniversitesi Lojmanları Küme Evleri, Yakutiye	4125309	3990340	12	9
+Ataturk Universitesi Konuk Evi 1	Atatürk Ünv. No:38, Yakutiye	4125396	3990383	4	9
+Muğla Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu	Ulusal Egemenlik Cd. No:23, Marmaris	2827014	3685619	11	9
+Ziraat Bankası 9 Eylül Üniversitesi Şubesi	Mithatpaşa Cd. No: 253A, Balçova	2703984	3839409	12	9
+Dokuz Eylül Üniversitesi Sabancı Kültür Merkezi	Mithat Paşa Caddesi 112, Konak	2712328	3841436		9
+Dokuz Eylül Üniversitesi Bergama Meslek Yüksekokulu	eski sümerbank dokuma fabrikası, Dokuz Eylül Üniversitesi Bergama	2719030	3910927	11	9
+Hafsa Sultan Celal Bayar Üniversitesi Hastanesi	Celal Bayar Ünv, Yunusemre	2737777	3861064	5	9
+Istanbul Kultur Universitesi Basın Ekspres Kampüsü	Bağcılar	2881024	4103608	11	4
+Yeditepe Universitesi Goz Hastalıkları Arastırma ve Uygulama	Gazi Umur Paşa Sokak 28, Beşiktaş	2901222	4106025	6	9
+Ahi Evran Üniversitesi Fen Edebiyat Fakültesi	Kırşehir	3412481	3914297		4
+Sakarya Uygulamalı Bilimler Üniversitesi Turizm Fakültesi	Kemer Cd. No:15, Sapanca	3026783	4069085		9
+Tokat Gaziosmanpasa Universitesi Arastirma Ve Uygulama Hastanesi	Muhittin Fisunoğlu Cd. Poliklinikler Binası, Tokat	3654612	4032446	5	9
+Dokuz Eylül University Marine Science Technology Institute	Haydar Aliyev Blv. No:22, Balçova	2704347	3840866	11	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+Giresun Üniversitesi Tirebolu Mehmet Bayrak Meslek Yüksekokulu	Mehmet Bayrak Meslek Yüksekokulu, Giresun Üniversitesi, Mevki, Tirebolu	3884411	4100675	11	9
+Konya Sağlık Bilimleri Üniversitesi Beyhekim Eğitim ve Araştırma Hastanesi	Devlethane Sokak No:2/C, Selçuklu	3248357	3798866	5	9
+Bursa Teknik Üniversitesi Mimar Sinan Yerleşkesi G Blok	Mimar Sinan Mah. Mimar Sinan Bulvarı, Eflak Cd. No:177, Yıldırım	2912976	4018940	11	9
+Kocaeli Üniversitesi Hereke Asım Kocabıyık Meslek Yüksek Okulu	Hereke Asım Kocabıyık MYO, Cumhuriyet cad No:47, Körfez	2961993	4078443	10	9
+Universalgoz	Malatya Caddesi 3, Elazığ	3918927	3867096	6	9
+Universal Elt	1969. Sk. Halide Özler Apartmanı No:25/3, Muratpaşa	3076155	3685371		9
+Toros Üniversitesi	1857. Sk. No:12, Yenişehir	3459159	3679475	11	4
+Başkent Üni̇versi̇tesi̇	Karşıyaka	2708629	3847171	11	4
+Özyeğin Üniversitesi	Çekmeköy	2925784	4103083	11	4
+KIRKLARELİ ÜNİVERSİTESİ	CUMHURIYET MAH. ÜNIVERSITE BULVARI KAYALI YERLEŞKESI ÇARŞI BÖLGESI, KIRKLARELİ	2716175	4179253	13	9
+İstanbul Üniversitesi	Fatih	2897834	4101078	11	4
+Kocaeli Üniversitesi	Kabaoğlu, Baki Komsuoğlu bulvarı No:515, Umuttepe, İzmit	2992168	4082225	11	9
+Sports Universe	Moda Cd. 26/A, Kadıköy	2902485	4098851	24	9
+Maltepe Üniversitesi	Maltepe Ünv. Marmara Eğitim Köyü	2918768	4095959	11	9
+Nişantaşı Üniversitesi	Abdi İpekçi Cd. No:89, Bayrampaşa	2891220	4103941	11	9
+Bahçeşehir Üniversitesi	Batman Sk. No:66, Kadıköy	2907928	4098949	11	9
+Çankaya University	Yukarıyurtçu Mahallesi Eskişehir Yolu 29. Km, Mimar Sinan Caddesi No:4, Etimesgut	3256427	3981939	11	9
+Kapadokya Üniversitesi	Mustafapaşa, Ürgüp / Nevşehir - Türkiye	3489857	3858415	11	9
+Bilkent University	Çankaya	3276428	3987110	11	4
+Ankara University	Dögol Cd, Çankaya	3283385	3993484	11	9
+Gazi Üniversitesi	Çankaya	3282277	3993378	6	4
+Sabanci University	Üniversite Cd. No: 27, Tuzla	2937823	4089102	11	9
+Fenerbahçe Üniversitesi	Atatürk Mah. Ataşehir Bulvarı, Metropol İstanbul	2912091	4099469	11	9
+Yeditepe Üniversitesi	Kayışdağı Caddesi 326a, Ataşehir	2915186	4097242	11	9
+Sakarya Üniversitesi	Esentepe Kampüsü, Üniversite Cd, Serdivan	3033072	4074267	11	9
+Amasya Üniversitesi	Muhsin Yazıcıoğlu Caddesi 7, Amasya	3580566	4065359	11	9
+Adıyaman Üniversitesi	Atatürk Bv No:1, Adıyaman	3823123	3774398	11	9
+Ordu Üniversitesi	Cumhuriyet Yerleşkesi Cumhuriyet Mahallesi, Altınordu	3796866	4097623	11	9
+Avrasya Üniversitesi	Ortahisar	3980531	4098768	11	4
+Şırnak Üniversitesi	Yeni Sk, Şırnak	4242809	3750595	11	9
+Trakya Üniversitesi Rektörlüğü	Edirne	2652236	4165218	11	4
+Antalya Belek Üniversitesi	Celal Bayar Cad No:5-6, Serik	3099938	3688577	11	9
+Yasemin Garden Üniversite	Çiftlikköy, Yenişehir	3453909	3678776	2	9
+Mersin Çocuk Üniversitesi	İstemihan Talay Cd. 2690 Sokak, Yenişehir	3456182	3678491	10	9
+İzmir Ekonomi Üniversitesi	Sakarya Caddesi 156, Balçova	2704470	3838791	11	9
+Unıversal Spor Merkezi	Piri Reis Mahallesi, 269/4 No:11/A Ipekçi Parkı İçi, Konak	2711452	3840411	24	9
+Üniversite Metro İstasyonu	Uludağ Ünv. No:190, Nilüfer	2886991	4021845		9
+Ankara University TOMER	TÖMER Hizmet Binası, Fomara Kervansaray Otel Aralığı, 1. Değirmen Sk., Osmangazi	2905934	4018893	10	9
+İstanbul Arel Üniversitesi	Halkalı Cd No:101, Küçükçekmece	2879620	4099953	11	9
+Istanbul Esenyurt Üniversitesi	Adile Naşit Blv. No:1, Esenyurt	2868711	4102039	11	9
+İstinye Üniversite Hastanesi	Süleyman Demirel Cd. No:1, Esenyurt	2867174	4105622	5	9
+Beykent Universitesi Hastanesi	Cumhuriyet Mah Gürpınar Yolu Cad, Şafak Sokak, E Blok No:1, Büyükçekmece	2862641	4101762	5	9
+Biruni University Hospital	Halkalı Cd No: 99, Küçükçekmece	2879612	4099900	5	9
+Espressolab Aydın Üniversitesi	Beşyol Mahallesi.1.İnönü Caddesi. Aydın Üniversitesi İçi No:38/C Blok, Küçükçekmece	2879778	4099193	2	9
+Atlas University Hospital	Hoca Ahmet Yesevi Cd. No: 149, Bağcılar	2883849	4103046	5	9
+İbn Haldun Üniversitesi	Ulubatlı Hasan Cd No:2, Başakşehir	2876782	4110154	11	9
+Istanbul Topkapi Universitesi	Prof. Muammer Aksoy Cad. No: 10, Fatih	2891744	4099485	11	9
+Yıldız Teknik Üniversitesi	Barbaros Blv, Beşiktaş	2901065	4105208	11	9
+Bezmialem Vakıf Üniversitesi	Adnan Menderes Vatan Blv, Fatih	2893508	4101884	11	9
+Yozgat Bozok Üniversitesi	Cemil Çiçek Bv Street, No: 217/1, Yozgat	3480069	3977645	11	9
+İstanbul Galata Üniversitesi	Meşrutiyet Caddesi 62, Beyoğlu	2897292	4102940	11	9
+İstanbul Bilgi Üniversitesi	Kazım Karabekir Cd. No: 2/13, Eyüpsultan	2894677	4106773	11	9
+İstanbul Beykent Üniversitesi	Hadım Koruyolu Caddesi 19, Sarıyer	2900391	4111731	11	9
+Pamukkale Universitesi Hastanesi	Pamukkale Ünv. Hst. No:3	2910754	3774146	11	9
+Pamuk Kafe Üniversite	No:, 6085. Sk, Pamukkale	2909671	3774574	2	4
+Süleyman Demirel Üniversitesi	Süleyman Demirel Üniversitesi, Isparta	3053772	3783415	11	9
+Kütahya Dumlupınar Üniversitesi	DPÜ Evliya Çelebi Yerleşkesi, Kütahya Tavşanlı Yolu 10. km	2989930	3948007	11	9
+Dumlupınar Üniversitesi Konukevi	DPÜ Evliya Çelebi Yerleşkesi, Kütahya Tavşanlı Yolu 10. km	2988880	3948143	4	9
+üniversite fast food	1422. Mektep sokak no 36, Şarkikaraağaç	3136954	3807877	3	9
+Dünya Çocuk Üniversitesi	Topçu, Ahi Mesut Blv No:96, 06794, Etimesgut	3262035	3994206	10	9
+Aksaray University Library	Aksaray Ünv. Kampüs Yolu	3399219	3832864	26	9
+Kayseri University Residences	İnönü Blv, Melikgazi	3548909	3871727	4	9
+Lokman Hekim Üniversitesi	2179. Sokak 6, Çankaya	3278774	3991127	11	9
+Yüksek İhtisas Üniversitesi	1505. Cd. NO:18/A, Çankaya	3280064	3988987	6	4
+Yuksek Ihtisas Universitesi	Bağlum Blv No:1, Keçiören	3284215	4004948	10	9
+Başkent Üniversitesi Hastaneleri	Şht. H.Temel Kuğuoğlu Sk No:45, Çankaya	3283154	3992521	5	9
+Düzce Üniversitesi Hastanesi	Konuralp Yerleşkesi, Düzce	3117499	4090332	5	9
+Kahramanmaras Istiklal Universitesi	MENDERES MAHALLESİ CUMHURİYET BULVARI, 46036. Sk. No:7, Dulkadiroğlu	3693369	3757351	11	9
+Lokmacho Üniversite Blv	85203 Nolu Sk No:30, Şahinbey	3731926	3703507	33	9
+Jacky jones Üniversite	Şahinbey	3731858	3703286	2	4
+Diva Uğur Üniversite	Yeditepe Mah. 43 sk. Yeditepe Apt. altı No:78, D:B, Şahinbey	3732254	3703275	33	9
+Fırat Üniversitesi Rektörlüğü	Elazığ	3920163	3867817		4
+Dicle Üniversitesi Lojmanları		4027711	3792524		4
+Trakya Üniversitesi Merkez Kütüphanesi	Hasan Ali Yücel Blv, Edirne	2661275	4163994	26	9
+Trakya Üniversitesi Eğitim Fakültesi	Arda Cd. No:8, Edirne	2657405	4167186	11	9
+Akdeniz Üniversitesi Olbia Çarşısı	Akdeniz üniversitesi, Konyaaltı	3065881	3689338	2	9
+Akdeniz Universitesi Egitim Fakultesi	Akdeniz Ünv, Konyaaltı	3064507	3689273		9
+Akdeniz Üniversitesi İlahiyat Fakültesi	Akdeniz Üniversitesi Dumlupınar Bulvarı, Konyaaltı	3064230	3689019		9
+Mersi̇N Üni̇Versitesi Eğitim Fakültesi	Yenişehir	3452207	3679173		4
+Gaziantep Üniversitesi Tıp Fakültesi	6066. Sk. No:19, 27580, Şahinbey	3731977	3704057	5	4
+Gönül Kahvesi Üniversite Caddesi	Çiftlikköy Mahallesi, Yenişehir	3453570	3677776	2	9
+Izmir Katip Celebi University	Havaalanı Şosesi Cd. No:33/2, Çiğli	2703123	3851541	11	9
+Ege Universitesi Iletisim Fakultesi	Ege Üniversitesi İletişim Fakültesi Kampüsü, Bornova	2722589	3845697	11	9
+Ege Üniversitesi Ziraat Fakültesi	Ege Ünv. 172/113, Bornova	2722768	3845510		9
+Balıkesir Üniversitesi Veteriner Fakültesi	Balıkesir Üniversitesi Veteriner Fakültesi, Bigadiç	2801618	3952993	11	9
+Uludağ Üniversitesi Kampüs Camii	Uludağ Üniversitesi Kampüs Camisi, Nilüfer	2887038	4022071	8	9
+Uludağ Üniversitesi Mustafakemalpaşa M.Y.O"	Mustafakemalpaşa	2839714	4004185		4
+Bursa Çocuk Üniversitesi Mustafakemalpaşa	Mustafakemalpaşa	2837558	4003584	10	4
+İstanbul Üniversitesi İşletme Fakültesi	Üniversite Yolu, Avcılar	2872842	4098785	11	9
+The Coffee Factory Aydın Üniversitesi	Aydın Üniversitesi, Sosyal Bilimler Fakültesi, Akasya Sk. No: 5 D:7, Küçükçekmece	2879705	4098981	2	9
+Acıbadem Üniversitesi Atakent Hastanesi	Halkalı Merkez Mahallesi Turgut Özal Bulvari No:16, Küçükçekmece	2877916	4103436	5	9
+Medipol Mega Üniversite Hastanesi	Kazım Karabekir Caddesi 4, Bağcılar	2884305	4105875	5	9
+İstanbul Üniversitesi Sosyal Tesisleri	Baltalimanı Hisar Cd. No:58, Sarıyer	2905349	4109724	1	9
+İbn Haldun Üniversitesi Kütüphane	Başakşehir, Fenertepe Peronlar, Arnavutköy	2879642	4113833	26	9
+Kocaeli Sağlık Ve Teknoloji Üniversitesi	Yahya Kaptan, İzmit	2988420	4069873	11	9
+Istanbul Yeni Yuzyıl Üniversitesi	Caddesi, Yılanlı Ayazma Yolu No:26, Zeytinburnu	2890666	4101645	11	9
+İstanbul Üniversitesi Fen Fakültesi	Şehzadebaşı Cd, Fatih	2896059	4101128	11	9
+Marmara Üniversitesi Haydarpaşa Kampüsü	Marmara Ünv. Haydarpaşa Kampüsü, Üsküdar	2901971	4100414	11	9
+İstanbul Okan Üniversitesi Hastanesi	Acıbadem Caddesi 2/a, Kadıköy	2903331	4099472	6	9
+İstanbul Üniversitesi Devlet Konservatuvarı	Rıhtım Caddesi 1, Kadıköy	2902362	4099216	11	9
+Başkent Üniversitesi İstanbul Hastanesi	7, Kısıklı Caddesi, Oymacı Sk, Üsküdar	2904119	4102471	5	9
+Medipol Üniversitesi Esenler Hastanesi	Birlik Mahallesi Bahçelievler Cadddesi, Esenler	2887422	4105359	6	9
+Istinye Universitesi Vadi Kampusu	Azerbaycan Cd. No:4 D:A, Sarıyer	2898586	4110530	11	9
+Bahçeşehir Üniversitesi Kuzey Kampüsü	Ihlamur Yıldız Cd. No:8, Beşiktaş	2900551	4105040	11	9
+Pamukkale Üniversitesi Sosyal Tesisler	Çamlaraltı, Hüseyin Yılmaz Cd. 65 A, Pamukkale	2909426	3773981	11	9
+Koç University Istinye Campus	Çayır Cd. No:65, Sarıyer	2904866	4111625	11	9
+Konya Gıda ve Tarım Üniversitesi	Beyşehir Caddesi 9, Meram	3247425	3787628	11	9
+Uşak Üniversitesi Merkez Kütüphane	İzmir Yolu 8.Km Bir Eylül Kampusü, Uşak	2933045	3867262	26	9
+Eskişehir Teknik Üniversitesi Rektörlüğü	İki Eylül Kampüsü	3053342	3981726		9
+Dumlupınar Üniversitesi Eğitim Fakültesi	Kütahya	2989479	3948243	11	4
+Afyon Kocatepe Üniversitesi Camii	Afyonkarahisar	3053942	3881366	8	4
+VakıfBank Selçuk Üniversitesi Şubesi	Ardıçlı Mahallesi Selçuk Üniversitesi Alaaddin Keykubat Kampüsü, Selçuklu	3251203	3802299	12	9
+Selçuk Üniversitesi Fen Fakültesi	Selçuk Ünv. Alaaddin Keykubat Kampüsü No:341, Selçuklu	3250608	3802550	11	9
+Türk Hava Kurumu Üniversitesi	Okul Caddesi 11, Etimesgut	3268900	3994487	10	9
+Aksaray Üniversitesi Veteriner Fakültesi	Adana Yolu Üzeri E-90 Karayolu 7. Km Merkez Kampüs, Aksaray	3399597	3832884	11	9
+Baskent Universitesi Seyhan Hastanesi	Baraj Cad. No:5, Seyhan	3532385	3700795	5	9
+Niğde Ömer Halisdemir Üniversitesi	Niğde Ömer Halisdemir Üniversitesi Rektörlüğü, Merkez Yerleşke, Bor	3462436	3794150	11	9
+Ufuk Üniversitesi Hukuk Fakültesi	Kızılcaşar - İncek Yolu, Gölbaşı	3273022	3982630	11	9
+Hacettepe Üniversitesi Beyaz ev	Hacettepe Üniversitesi Beytepe Kampüsü Beyaz Ev, Çankaya	3273454	3988488	1	9
+Hacettepe Üniversitesi Biyoloji Bölümü	Hacettepe Beytepe Kampüsü, Çankaya	3273540	3987143	11	9
+Hacettepe University Beytepe Library	Hacettepe Beytepe Kampüsü 25 A, Çankaya	3273488	3987080	26	9
+Hacettepe Üniversitesi Edebiyat Fakültesi	Hacettepe Beytepe Kampüsü No:11, Çankaya	3273761	3987282	11	9
+Çukurova Üniversitesi Sosyal Tesisleri	Sarıçam	3534344	3704722	11	4
+Cukurova Universitesi Jeoloji Muhendisligi	Sarıçam	3535257	3706136	11	4
+Çukurova Üniversitesi Devlet Konservatuvarı	Çukurova Üniversitesi Devlet Konservatuvarı 01330 Yüreğir / Adana, Sarıçam	3536209	3705851	11	9
+Çukurova Üniversitesi Kongre Merkezi	Çukurova Üniversitesi, Sarıçam	3536259	3704848	11	9
+Ankara Üniversitesi Kreiken Rasathanesi	İncek BLV	3277787	3984373		9
+Gazi Üniversitesi Mimarlık Fakültesi	Çankaya	3284646	3993159		4
+Gazi Üniversitesi Hukuk Fakültesi	Çankaya	3282719	3993422		4
+Ankara Gazi Üniversitesi Hastanesi	Mevlana Blv. No:29, Yenimahalle	3282241	3993280	5	9
+Gazi Üniversitesi Merkez Kütüphanesi	Gazi Ünv, Yenimahalle	3282221	3994156	26	9
+Ankara Üniversitesi Tıp Fakültesi	A.Adnan Saygun Cd, Çankaya	3285910	3993021	6	9
+Kırıkkale Üniversitesi Tıp Fak.	Yenişehir Mh. Farabi Cd. No : 2 Kırıkkale Üni. Merkez Kampüsü Tıp	3345142	3987188	13	9
+Uludag University Faculty of Law	Ata Mahallesi Uludağ Üniversitesi Gemlik Sunipek-Asım Kocabıyık	2914685	4042266	11	9
+Okan Üniversitesi Diş Hastanesi	Prof. Dr. Necmettin Erbakan Cd No: 2, Tuzla	2930155	4085914	6	9
+Sakarya Üniversitesi Hukuk Fakültesi	Esentepe Kampüsü, Serdivan	3033656	4074075		9
+Kocaeli Üniversitesi Turizm Fakültesi	41000, Kocaeli Ünv. Derbent Yerleşkesi, Kartepe	3010139	4070868		9
+Karabük Üniversitesi Kampus Camisi	Karabük	3265487	4121175	8	4
+Samsun Üniversitesi Uçuş Akademisi	Tekel Cd. No:2, 19 Mayıs	3610939	4151365		9
+Kahramanmaraş Sütçü İmam Üniversitesi	Batı Çevreyolu Bulv. 251/A, Onikişubat	3681927	3758580	11	9
+Sivas Bilim Ve Teknoloji Universitesi	Mecnun Otyakmaz Cd No:1, Sivas	3698822	3972573	11	9
+Fırat Üniversitesi Teknoloji Fakültesi	Fırat Üniversitesi Teknoloji Fakültesi, Elazığ	3919609	3868102	11	9
+Ordu Üniversitesi Uygulama Restoranı	Org. İbrahim Fırtına Blv. No:82, Altınordu	3791643	4098407	1	9
+Eren Üniversitesi Hüsrevpaşa Yerleşkesi	Hüsrevpaşa Mahallesi, Bitlis	4213524	3843338	6	9
+Atatürk Üniversitesi Hukuk Fakültesi	Yakutiye	4123431	3989559		4
+Akdeniz Üniversitesi Yabancı Diller Yüksekokulu	Konyaaltı	3064273	3689314	11	4
+Akdeniz Üniversitesi Organ Nakli Merkezi	Akdeniz Üniversitesi Kampüsü Dumlupınar Bulvarı, Konyaaltı	3066118	3689662		9
+Toros Universitesi Lisansustu Egitim Enstitusu	1839. Sk. No:15, Yenişehir	3459388	3679161	10	4
+Mersin Üniversitesi Yabancı Diller Yüksekokulu	Mersin Ünv. No:30, Yenişehir	3452808	3678339	11	9
+Dokuz Eylul Universitesi Devlet Konservatuvari	DEÜ Kaynaklar Yerleşkesi 207L, Buca	2720434	3836749	10	9
+Ege Üniversitesi Sürekli Eğitim Merkezi	Atatürk Kültür Merkezi, Abdülhamit Yavuz Caddesi 95, Gaziemir	2712583	3841518	11	9
+Ege Üniversitesi Biyomühendislik Yeni Bina	Bornova	2723284	3845531		4
+Ege Universitesi Gunes Enerjisi Enstitusu	119/1. Sk. No:1, Bornova	2723959	3846389	11	4
+Adnan Menderes Üniversitesi Hemşirelik Fakültesi	Efeler	2785018	3785708	6	4
+Muğla Sıtkı Koçman Üniversitesi Kütüphanesi	Muğla Ünv, Menteşe	2837227	3716325	26	9
+Uludag Universitesi Mustafakemalpasa Meslek Yuksekokulu	Cumhuriyet Caddesi No : 4 / 1, Mustafakemalpaşa	2839714	4004185	10	9
+Istanbul Kultur Universitesi Hukuk Fakultesi	Dumlupınar Cd. Yanyolu No:22, Bahçelievler	2884071	4099231	11	9
+Istanbul Universitesi Avcılar Kampusu Tbmyo	Evve, Reşitpaşa Caddesi 74, Avcılar	2883747	4099682	10	9
+Biruni Üniversitesi Tıp Fakültesi Hastanesi	Eski Londra Asfaltı 8, Küçükçekmece	2879614	4098884	10	9
+Istanbul Arel Üniversitesi Cevizlibağ Kampusu	Zeytinburnu	2891401	4101746		4
+Marmara Universitesi Merkez Kutuphanesi, Goztepe	Dans Kampusu, Murat Paşa Caddesi 1/1, Kadıköy	2905136	4098564	11	9
+Beykent Üniversitesi Sosyal Bilimler Enstitüsü	63-, Sıraselviler Cd. No:65, Beyoğlu	2898444	4103383	11	9
+İstinye Üniversitesi Medical Park Gaziosmanpaşa	Çukurçeşme Cd. No:57 D:59, Gaziosmanpaşa	2890738	4105907	5	9
+Pamukkale Universitesi Kongre ve Kultur Merkezi	Pamukkale Ünv	2910612	3773943		9
+Necmettin Erbakan University Campus Koycegiz	Demeç Sk. No:42 D:C, Meram	3241967	3786566	11	9
+Süleyman Demirel Üniversitesi Mimarlık Fakültesi	Mimarlık Fakültesi. Batı Yerleşkesi. Süleyman Demirel Üniversitesi., Isparta	3052712	3783196	10	9
+Anadolu Üniversitesi Engelliler Araştırma Enstitüsü	Tepebaşı	3049537	3979328		4
+Anadolu University Porsuk Meslek Yuksekokulu	Basın Şehitleri Cd. No:152, Odunpazarı	3049008	3977304	11	9
+Osmangazi Üniversitesi Kapalı Yüzme Havuzu	ESOGÜ Meşelik Kampüsü, Odunpazarı	3047716	3975071	24	9
+Selçuk Üniversitesi Diş Hekimliği Fakültesi	Selçuk Üniversitesi Diş Hekimliği Fakültesi. Alaeddin Keykubat, Selçuklu	3250970	3802189	6	9
+Selçuk Üniversitesi Sürekli Eğitim Merkezi	Akademi Mah. Yeni İstanbul Cad. No:239 (Bosna Hersek Tramvay Durağı, Selçuklu	3251825	3800919	10	9
+Ankara Universitesi Geliştirme Vakfı Okulları		3277907	3984497	10	4
+Aksaray Üniversitesi Eğitim ve Araştırma Hastanesi	araştırma hastanesi ilerisi, Aksaray	3398314	3837302	5	9
+Uluslararası Çocuk Üniversitesi Turgut Özal	Huzurevleri Mah. Turgut Özal Bul. No:211, Çukurova	3527370	3704879	10	9
+Erciyes Üniversitesi Diş Hekimliği Fakültesi	Prof. Dr. N. Taker Cd, Melikgazi	3552600	3870792		9
+Bilkent Universitesi Merkez Kampus Kutuphanesi	Beytepe Mah, Çankaya	3274967	3987021	26	9
+Çukurova Üniversitesi Su Ürünleri Fakültesi	01330, Adana Çevre Yolu, Sarıçam	3535352	3706028	11	9
+Yuksek Ihtisas Universitesi - Tip Fakultesi	Oğuzlar Mahallesi, 1375. Sk. No:8, Çankaya	3281572	3989992	11	9
+Ahmet Yesevi University Board of Trustees	1314. Cd. No: 19, Çankaya	3282708	3989252	11	4
+Ankara Universitesi Dis Hekimligi Fakultesi	Mevlana Blv. No:19/1, Yenimahalle	3282482	3993771	6	9
+Ankara Üniversitesi Olimpik Yüzme Havuzu	Yenimahalle	3282706	3993776	24	4
+Ankara University Vehbi Koç Dormitory	75, Gazi Mustafa Kemal Blv, Çankaya	3284576	3992914	4	9
+Başkent Üniversitesi Tıp Fakültesi Dekanlığı	No:, 77. Sk. No:11, Çankaya	3283089	3992288	6	4
+Baskent Universitesi Dis Hekimligi Fakultesi	Taşkent Caddesi 107, Çankaya	3283201	3992239	6	9
+Atatürk Üniversitesi Başkent Konuk Evi	İçel Sk. No:27, Çankaya	3286170	3992116	4	9
+Yalova Universitesi Yalova Meslek Yuksekokulu	Mehmet Durmam Cad. Safran Yolu, Yalova	2926471	4064437	11	9
+Bozok Üniversitesi Araştırma Ve Uygulama Hastanesi	Yozgat	3479632	3981810		4
+Piri Reis Üniversitesi Hazırlık Kampüsü	No:3, Hakim Sk, Tuzla	2932239	4082656		9
+Kocaeli Üniversitesi Yabancı Diller Yüksekokulu	İzmit	2992041	4081269	11	4
+Istanbul Ticaret Universitesi Kucukyali Kampusu	İnönü Cd. No:4, 34854, Maltepe	2911945	4095290	11	9
+Çankırı Karatekin Üniversitesi Ballıca Kampüsü		3360987	4052699		4
+Kocaeli Üniversitesi Araştırma ve Uygulama Hastanesi	Umuttepe Yerleşkesi, Eski İstanbul Yolu 10. Km, İzmit	2991862	4082509	5	9
+Kocaeli Universitesi Kapali Yuzme Havuzu	Kocaeli Üniversitesi Kapalı Yüzme Havuzu, İzmit	2992092	4081409	24	9
+Kocaeli Üniversitesi Güzel Sanatlar Fakültesi	Cedit Atatürk Bulvarı Anıtpark Yerleşkesi, İzmit	2993984	4076585	11	9
+Duzce Universitesi Colyaka Meslek Yuksekokulu	Gölyaka	3098536	4079497	10	4
+Düzce Üniversitesi Akçakoca Meslek Yüksekokulu	Akçakoca	3115640	4107249	11	4
+Düzce Üniversitesi Fen Edebiyat Fakültesi	Düzce Üniversitesi Konuralp Yerleşkesi	3118648	4090624	11	9
+Karabük Üniversitesi Yabancı Diller Yüksekokulu	Yabancı Diller Yüksekokulu Demir-Çelik Yerleşkesi, Karabük	3265310	4121302	11	9
+Karabuk Universitesi Kamil Gulec Kutuphanesi	Karabük	3265747	4120816	26	4
+Kastamonu Üniversitesi Tosya Meslek Yüksekokulu	H. Şht. Tğm. Y. Eracar Cd. No:9 D:9, Tosya	3406218	4100743	11	9
+Gaziosmanpasa Universitesi Erbaa Meslek Yuksekokulu	Alişan Diktaş Cd. No:24, Erbaa	3657444	4067515	11	9
+Dicle Universitesi Kongre Merkezi-Diyarbakir	Sur	4027869	3791728		4
+Erzincan University Dean of the Faculty of Medicine	1429. Sk, Erzincan	3950668	3976006	6	4
+Ordu Üniversitesi Eğitim ve Araştırma Hastanesi	Nefsi Bucak Cd. No:94/1, Altınordu	3787592	4097634	5	9
+Ordu Unıversıtesı Egıtım Arastırma Hastanesı	Bucak Mahallesi Nefsibucak Cad. Altınordu/ORDU 52000 Ordu	3788391	4097716	5	9
+Kafkas Üniversitesi Sağlık Bilimleri Fakültesi	Kafkas Üniversitesi, 36100, Şehitler, Kars, Türkiye	4306834	4058493		9
+Onsekiz Mart Universitesi Gokceada Meslek Yuksekokulu	Gökçeada	2590730	4020260	11	4
+Dokuz Eylül Üniversitesi İzmir Meslek Yüksekokulu	Uğur Mumcu Cd. 135. Sokak, Buca	2716685	3838808	11	9
+Ege Üniversitesi Havacılık Meslek Yüksek Okulu	1099. Sk. No:114, Gaziemir	2716698	3830144	11	4
+Dokuz Eylül Üniversitesi Çevre Mühendisliği Bölümü	Doğuş Cd. No:207 D:H, Buca	2720993	3836781	11	9
+Ege Üniversitesi Kağıt ve Kitap Sanatları Müzesi	Gençlik Cd. No:4, Bornova	2721858	3846208	21	9
+Ege Üniversitesi Devlet Türk Musikisi Konservatuvarı	Devlet Türk Konservatuvarı, Ege Üniversitesi Kampüsü, Bornova	2721785	3845751	11	9
+Ege Üniversitesi Koruma ve Güvenlik Şube Müdürlüğü	Ege Üniversitesi Kampüsü, Bornova	2722742	3846019	11	9
+Ege Üniversitesi Tıp Fakültesi Çocuk Hastanesi	Bornova	2721371	3845433	6	4
+Bursa Uludag Universitesi Sosyal Bilimler Enstitusu	veya cadde??????? no??????, Otopark İç yolu, Nilüfer	2887856	4022441	11	9
+Uludağ Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Uludağ Üniversitesi Teknik Bilimler MYO, Nilüfer	2887718	4022540	11	9
+Bursa Uludag Universitesi Tekstil Muhendisligi Bolumu	Özlüce, Nilüfer	2887604	4022570	11	9
+Istanbul Aydin University Dentaydin Dental Hospital	Beşyol Mahallesi Beşyol Mah.İnönü Cad, Akasya Sk. No:6, Küçükçekmece	2879690	4098991	6	9
+Namık Kemal Universitesi Corlu Muhendislik Fakultesi	Üniversite 1. Sokak 13, Çorlu	2781764	4118138	11	9
+Kırklareli Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Kırklareli Teknik Bilimler MYO İç Yolu	2719269	4172040	11	9
+Yıldız Teknik Üniversitesi Kongre ve Kültür Merkezi	YTÜ Davutpaşa Kampüsü, Esenler	2889584	4102319	11	9
+Uskudar Children Korkut Ozal University Campus	Yaylalı Sokağı No:5, Üsküdar	2905113	4101714	10	9
+Mehmet Akif Ersoy Universitesi Veteriner Fakultesi	Antalya Burdur Yolu	3034790	3769304	11	9
+Altınbaş Üniversitesi Gayrettepe Sosyal Bilimler Yerleşkesi	Büyükdere Cd. No:147, İstanbul	2901283	4106982	11	9
+Eskişehir Teknik Üniversitesi Spor Bilimleri Fakültesi	Eskişehir Teknik Üniversitesi, İki Eylül Kampüsü Gazipaşa Mh, Tepebaşı	3053166	3981752	11	9
+Eskisehir Teknik Universitesi Kapali Spor Salonu	Eskişehir Teknik Ünv. İki Eylül Kampüsü	3052892	3981759		9
+Selcuk Universitesi Sosyal Bilimler Meslek Yuksekokulu	Selçuk University, Sosyal Bilimler Meslek Yüksekokulu, Selçuklu	3250806	3802279	10	9
+Selçuk Üniversitesi İktisadi ve İdari Bilimler Fakültesi	Selçuklu	3250660	3802715	11	4
+Konya Teknik Üniversitesi Endüstri Mühendisliği Bölümü	Selçuklu	3250676	3802624		4
+Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi	Çatalan Caddesi 198, Sarıçam	3525076	3700587	11	9
+Erciyes Üniversitesi İktisadi ve İdari Bilimler Fakültesi	Köşk Mahallesi Talas Bulvarı, Prof. Dr. N. Taker Cd, Melikgazi	3552224	3870620	11	9
+Erciyes Üniversitesi Süleyman Çetinsaya İletişim Fakültesi	İletişim Fakültesi, Erciyes Üniversitesi, Süleyman Çetinsaya, Ahmet, Talas	3553749	3870860	11	9
+Hacettepe University Mehmet Akif Ersoy Salonu	Çankaya	3273708	3986796	11	4
+Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi	Hacettepe Beytepe Kampüsü 35 C, Çankaya	3273640	3986553	11	9
+Cukurova Universitesi Biyoteknoloji Arastirma ve Uygulama Merkezi	01330, Dr. Mithat Özsan Blv, Sarıçam	3536769	3705110	6	9
+Adana Bilim Ve Teknoloji Üniversitesi Mühendislik Fakültesi	No:201/5 Sarıçam	3538536	3703925	11	9
+Ankara Üniversitesi Fen Fakültesi Matematik Bölümü	Çankaya	3283170	3993443		4
+Ankara Üniversitesi İlahiyat Fakültesi Ek Bina	Bahriye Üçok Caddesi Ankara Üniversitesi İlâhiyat Fakültesi, Yenimahalle	3282450	3993321	11	9
+Ankara Üniversitesi Tıp Fakültesi Kalp Merkezi	Düğün Sk. No:8, Mamak	3288240	3993498	5	9
+Marmara Üniversitesi Pendik Eğitim Ve Araştırma Hastanesi	Muhsin Yazıcıoğlu Caddesi 8, Pendik	2926197	4088572	6	9
+Harran Universitesi Urfa Evi Uygulama Oteli	Yeni mah.Göl, Balıklı Göl Cd. No:40, 63210 Eyyübiye	3878442	3714825	4	9
+Dicle Üniversitesi Ziya Gökalp Eğitim Fakültesi	Ziya Gökalp Eğitim Fakültesi,, Dicle Ünv, Sur	4027417	3790591	11	9
+Firat Universitesi Idari ve Iktisadi Bilimler Fakultesi	Fırat Ünv, Elazığ	3919419	3868479	11	9
+Ordu Universitesi Dis Hekimligi Fakulte Hastanesi	252. Sk, Altınordu	3797362	4097412	5	4
+Recep Tayyip Erdoğan Üniversitesi Geliştirme Vakfı	Palmiye Sk, Rize	4051579	4102468		9
+Recep Tayyip Erdogan Universitesi Egitim Fakultesi	Ali Okumuş Cd. No:14, Çayeli	4073211	4109184	11	9
+9 Eylul Universitesi Tıp Fakultesi Hastanesi Balcova	9 Eylül Üniversitesi Hastanesi, Balçova	2703365	3839392	5	9
+Namık Kemal Üniversitesi Şarköy Meslek Yüksek Okulu	Şarköy	2710247	4061164	11	4
+Adnan Menderes Universitesi Kosk Meslek Yuksek Okulu	Köşk	2805277	3786219	11	4
+Yeditepe Üniversitesi Diş Hekimliği Fakültesi ve Diş Hastanesi	Bağdat Cad. No:238, Kadıköy	2905787	4097225	5	9
+Namık Kemal Üniversitesi Beden Eğitimi ve Spor Yüksekokulu	Değirmenaltı Yerleşkesi Namık Kemal Mahallesi Kampüs Caddesi No.1, Süleymanpaşa	2757951	4099312		9
+Mimar Sinan Guzel Sanatlar Universitesi Bomonti Yerleskesi	Silahşör Cd. No: 71, Şişli	2898011	4105777	10	9
+Yeni Yuzyil Universitesi Gaziosmanpasa Hastanesi Yonetim Binasi	Eski Edirne Asfaltı Caddesi 34, Gaziosmanpaşa	2890805	4105913	5	9
+KARSEM (KTO Karatay Üniversitesi Sürekli Eğitim Merkezi)	Alaaddin Kap Caddesi No:130 Akabe 42020 Karatay/Konya	3253754	3786558	10	9
+Afyonkarahisar Sağlık Bilimleri Üniversitesi Diş Hekimliği Fakültesi	İsmet İnönü Cd. No:4, Afyonkarahisar	3055214	3874923	6	9
+Ankara Üniversitesi Gayrimenkul Geliştirme ve Yönetimi Anabilim Dalı	Ord.Prof.Dr. Şevket Aziz Kansu Binası, Emniyet, 10. Yıl (Tandoğan), Yenimahalle	3282635	3993911		9
+Uludağ Üniversitesi Yenişehir İbrahim Orhan Meslek Yüksekokulu	İznik - Yenişehir Yolu No:57	2965680	4028378	10	9
+Istanbul Aydin Universitesi Bil Koleji Sakarya Kampüsü	Muhsin Yazıcıoğlu Blv, Serdivan	3037436	4076666	10	9
+Gaziosmanpaşa Üniversitesi Diş Hekimliği Fakültesi Ortodonti A.D.	Tokat	3654705	4032446	6	4
+Erzincan Binali Yildirim Universitesi Guzel Sanatlar Fakultesi	Erzincan	3938053	3980712	11	4
+Giresun Üniversitesi, Görele Uygulamalı Bilimler Yüksek Okulu	Melahat Gürel Sokak 1, Görele	3898868	4103475	11	9
+Giresun Üniversitesi Sosyal Bilimler Meslek Yuksek Okulu	Gazi Paşa Sk, Giresun	3838924	4091491	11	9
+Sağlık Bilimleri Üniversitesi Van Eğitim ve Araştırma Hastanesi	Eski Edremit Yolu Sokak 1	4334192	3846071	6	9
+Muğla Sıtkı Koçman Üniversitesi Ortaca Meslek Yüksek Okulu	Ortaca	2874360	3684793	11	4
+Adnan Menderes Üniversitesi Nazilli İktisadi ve İdari Bilimler Fakültesi	İktisadi ve İdari Bilimler Fakültesi Mescidi, Kahraman Caddesi 55A/3, Nazilli	2826623	3791067	11	9
+İstanbul Aydın Üniversitesi Kız Öğrenci Yurdu ve Yaşam Merkezi	1012. Sk. 4-6, Küçükçekmece	2879060	4098895	4	4
+Erciyes Üniversitesi Veteriner Fakültesi Eğitim, Araştırma ve Uygulama Hastanesi	Fakülte İçi Küme Evleri No:99, Talas	3554052	3870577	33	9
+Yildiz Teknik Universitesi Vakfi Ankara Subesi Mezunlari Lokali	Necatibey Cd. 38/31 D:32, Çankaya	3285151	3992479	1	9
+Gaziantep Üniversitesi Mavera Kongre ve Sanat Merkezi Acik Ampfi	Şahinbey	3731635	3703410		4
+İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi B.Plt	Adres : Atatürk Eğitim ve Araştırma Hastanesi Basın Sitesi - İZMİR, Konak	2688724	3835728	6	9
+Necmettin Erbakan Universitesi Konya Eregli Kemal Akman Meslek Yuksekokulu	Toros, Üniversite Cd. No:6, Ereğli	3405775	3746710	11	9
+Rize Recep Tayyip Erdogan Universitesi Teknik Bilimler Meslek Yuksekokulu	Rize	4051119	4101644	10	4
+Ege Üniversitesi Prof. Dr. Sermed Akgün Olimpik Kapalı Yüzme Havuzu	Ege Üniversitesi Kampüsü, Bornova	2722978	3845689	24	9
+Üniversite Cami	1700. Sk. No:43, Bornova	2723919	3845051	8	4
+Kırklareli Üniversitesi	Kültür Merkezi A Blok, Silivri	2837061	4108384	11	9
+Marmara University	Sultan Ahmet Parkı No:2, Fatih	2897456	4100502	11	9
+Özgür Üniversite	Sıraselviler Cd. Sim Apt D:18/4, Beyoğlu	2898453	4103446		9
+Keops Universal	Espark Shopping Mall, otopark çıkışı karşısı, Ulugün Sk. no: 22, Tepebaşı	3051151	3978239		9
+Ufuk Üniversitesi	Mevlana Bulvarı 86, Çankaya	3281395	3990985		9
+Beykoz University	Vatan Cd. No:69, Beykoz	2909205	4109580	11	9
+Gaziantep Üniversitesi	Şahinbey	3731509	3703853	11	4
+Munzur Üniversitesi	Rektörlük Aktuluk Mh, Tunceli	3951189	3904432		9
+Üniversite Erkek Kuaförü	I.Murat Mahallesi Güngör Mazlum Caddesi Bilim Sitesi A Blok No 2, Merkez	2657803	4166772	33	9
+Akdeniz üniversitesi konservatuar	Dumlupınar Blv No:562, Konyaaltı	3065631	3689706	11	9
+İEÜ Çocuk Üniversitesi	Sakarya Caddesi 156/1, Balçova	2704404	3838907	10	9
+Dokuz Eylül Üniversitesi	Dokuz Eylül Üniversitesi, Buca	2720661	3836946	11	9
+İzmir Demokrasi Üniversitesi	Cumhuriyet Bulvarı 14, Konak	2712954	3841956	11	9
+Milli Savunma Üniversitesi	Lala Paşa Sokağı No:2 D:1, Kağıthane	2900645	4108669	10	9
+Bursa Uludağ Üniversitesi	Yenişehir Yerleşkesi	2965642	4028402	11	9
+İstanbul Aydın Üniversitesi	Beşyol Mah. İnönü Cad. No:38, Bakırköy	2879677	4099164	11	9
+Istanbul Aydin University	İnönü Caddesi 30, Küçükçekmece	2879716	4099051	11	9
+İstanbul Rumeli Üniversitesi	Silivri	2826983	4107895	11	4
+Anadolu Tazelenme Üniversitesi	Anadolu Üniversitesi Birimler/Merkezler Binası. Dahili:5897, Tepebaşı	3050355	3978904	11	9
+Dünya Çocuk Üniversitesi	Ahi Mesud Bulvarı 91, Etimesgut	3304687	3716028	10	9
+Erciyes Üniversitesi Rektörlüğü	Talas	3553354	3871032		4
+Ankara Bilim Üniversitesi	Şehit Gönenç Caddesi 5, Çankaya	3284548	3992397	11	9
+Yalova Universitesi Kutuphanesi	Yalova	2922071	4065207	26	4
+Yalova Üniversitesi Kütüphanesi	Yalova Üniverisitesi Çınarcık Yolu 3.Km Merkez Yerleşke	2927130	4065201		9
+Basiskele Cocuk Universitesi	Bahçecik, Başiskele	2991657	4066903	32	9
+Ostim Teknik Üniversitesi	100. Yıl Blv 55/F, Yenimahalle	3274379	3996895	11	9
+Hatay Çocuk Üniversitesi	Çinçin Sk. no:19, Defne	3615407	3618707	10	9
+Bingöl Üniversitesi Yüksekokulları	Bingöl	4048240	3890449		4
+Karadeniz Teknik Üniversitesi	Ortahisar	3976989	4099257	11	4
+Erzurum Teknik Üniversitesi	Erzurum Teknik Üniversitesi, Yakutiye	4127808	3990290	10	9
+Erzurum Teknik Üniversitesi	Erzurum Teknik Üniversitesi, Yakutiye	4125902	3991768	10	9
+Güvendik Market Üniversite	Ünversite Lojmanları No:96, Yakutiye	4125289	3990319	17	9
+Trakya Üniversitesi Devlet Konservatuvarı	Edirne	2660994	4163984	10	4
+Akdeniz Universitesi Ziraat Fakultesi	Kepez	3065105	3689972	11	4
+Akdeniz Universitesi Iletisim Fakultesi	Dumlupınar Blv, Konyaaltı	3064483	3689523		9
+Alanya Alaaddin Keykubat Üniversitesi	Alanya Alaaddin Keykubat Üniversitesi/Kestel Mahallesi /Üniversite	3186610	3659854	11	9
+Izmir Katip Celebi Universitesi	Çiğli	2707844	3848939	11	4
+Ege Universitesi Etnografya Muzesi	Fevzi Çakmak Cd. No:33, Bornova	2721708	3846087	21	9
+Uludağ Üniversitesi Eğitim Fakültesi	Üniversite-1 Caddesi, Nilüfer	2887639	4022490	11	9
+Kırklareli Üniversitesi Tarih Bölümü	Kırklareli	2716093	4179045	11	4
+Altınbaş Üniversitesi Diş Hastanesi	İncirli Cd. No:11-A, Bakırköy	2887244	4098312	5	9
+İstanbul Aydın Üniversitesi - Dentaydın	İnönü Caddesi 6, Küçükçekmece	2887092	4100171	6	9

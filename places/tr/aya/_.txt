@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_80_75 3_70_74 3_58_75 3_53_77 3_53_76 3_52_80 3_57_80 3_58_81 3_55_82 3_54_76 3_65_79 3_64_73 3_86_81 3_53_83 3_61_73 3_69_73 3_57_82 3_58_82 3_64_75 3_65_75 3_70_73 3_63_81 3_63_82 3_78_80 3_82_79 3_69_81 3_54_82 3_51_80 3_53_79 3_56_82 3_60_81 3_74_74 3_81_82 3_53_78 3_52_79 3_59_82 3_52_78 3_52_81 3_53_81 3_58_73 3_56_73 3_55_73 3_59_72 3_59_73 3_57_73 3_72_74 3_70_77 3_55_74 3_54_77 3_55_75 3_60_75 3_58_77 3_61_79 3_61_77 3_59_80 3_59_81 3_73_81 3_56_75 3_71_74 3_62_82 3_62_81 3_65_80 3_76_75 3_82_75 3_77_74 3_74_82 3_57_81 3_72_82 3_75_81 3_72_72 3_67_82 3_83_75 3_71_77 3_55_76 3_75_74 3_55_77 3_65_82 3_73_82 3_54_75 3_79_82 3_58_80 3_58_72 3_60_72 3_78_77 3_56_76 3_82_74 3_69_75 3_68_76 3_72_73 3_63_73 3_65_72 3_66_72 3_79_74 3_67_72 3_68_72 3_66_73 3_68_73 3_64_72 3_67_73 3_54_80 3_62_73 3_55_80 3_60_79 3_56_74 3_54_74 3_71_73 3_73_80 3_73_75 3_64_83 3_54_79 3_56_80 3_54_81 3_64_78 3_54_78 3_69_77 3_68_78 3_74_81 3_55_78 3_59_76 3_57_76 3_57_77 3_55_79 3_57_78 3_57_75 3_56_78 3_56_79 3_57_79 3_55_81 3_59_77 3_72_83 3_55_83 3_54_83 3_80_73 3_86_76 3_56_83 3_59_74 3_60_80 3_79_78 3_66_80 3_59_75 3_61_74 3_61_75 3_63_75 3_63_74 3_72_80 3_58_76 3_62_76 3_59_78 3_58_78 3_58_79 3_62_77 3_61_78 3_63_78 3_63_76 3_64_76 3_64_79 3_65_76 3_60_76 3_66_74 3_68_75 3_69_74 3_67_75 3_67_76 3_70_76 3_67_77 3_68_79 3_70_79 3_67_79 3_76_81 3_83_77 3_66_79 3_69_79 3_75_75 3_61_81 3_64_80 3_63_80 3_62_80 3_68_80 3_67_81 3_68_81 3_71_81 3_60_82 3_61_82 3_65_81 3_66_81 3_71_72 3_71_83 3_73_72 3_74_73 3_71_79 3_71_80 3_70_84 3_78_79 3_76_76 3_73_76 3_74_79 3_74_76 3_64_82 3_77_75 3_78_75 3_80_74 3_81_74 3_79_79 3_79_77 3_79_76 3_68_83 3_69_83 3_69_82 3_80_77 3_77_80 3_77_81 3_78_81 3_79_81 3_77_82 3_78_82 3_80_81 3_81_81 3_82_81 3_81_80 3_81_79 3_76_80 3_82_76 3_82_77 3_84_76 3_83_74 3_84_74 3_86_79 3_88_79 3_89_74 3_86_77 3_85_83 3_85_82
+Ayar Meyhanesi	Hesapçı Sk. No:59, Muratpaşa	3070502	3688188	1	9
+Ayasoluk Hotel	1051. Sk. NUMARA:12, Selçuk	2736758	3795027	4	9
+Ayaküstü Kahve	Ziyabey Cd. No:16, Çankaya	3282032	3991096	2	9
+Ayanoğulları Minihal	Talatpaşa Cd, Kağıthane	2899266	4108096	17	9
+Ayapam Hotel	Bahçe Sk. No:2/1, Pamukkale	2911813	3791811	4	9
+Oz Ayakkabi	Ihlamur Cd. 10/A, Çankaya	3285339	3992407	33	9
+Parlak Ayakkabı	Şehitler Cd. No:51, Şahinbey	3738837	3705981	33	9
+Deichmann Ayakkabi	Serhat Mahallesi, Cumhuriyet Bulvari No:147 Mgz No:2bk01, İpekyolu	4339334	3849265	33	9
+Ayasaranda İmren Restaurant	3014. Sk. No:81, Çeşme	2629598	3833244	1	4
+Cove Aya Yorgi	Sakarya Mah. 3143 Sok, Ayayorgi Yolu No:22/2, Çeşme	2631087	3833800		9
+Ayan Yapi Market	Atatürk Cd. No:16 D:1, Bodrum	2730530	3710011	33	9
+Ayanoğlu Mandıra Özlüce	Ahmet Taner Kışlalı Blv. No:42, Nilüfer	2891510	4022461	1	9
+Aya Fish Lounge	Sultanahmet, Kutlugün Sk. No: 31 Kat:4, Fatih	2898047	4100627	1	9
+Aya Sultanahmet Hotel	Kutlugün Sk. No:31, Fatih	2898039	4100616	4	9
+Ayaspaşa Rus Lokantası	İnönü Caddesi 59A, Beyoğlu	2899003	4103660	1	9
+Emre Ayaksız Etiler	Ebulula Mardin Cd. No:1/1, Beşiktaş	2902223	4107726	33	9
+Sunrise Aya Hotel	Oğuz Kağan Cd. No:13, Pamukkale	2912161	3791670	4	9
+Podomania Ayak Sagligi	Atatürk Cad. Gar Apt. No:74 D:2, Seyhan	3532296	3700269		9
+Aya Nikola Hotel	Ayanıkola Restaurant, Yılmaz Türk Caddesi 181, Adalar	2912497	4085435	4	9
+Pedigold ayak sağlığı	Pedigold Ayak Sağlığı, Bayar Caddesi 23, Kadıköy	2908735	4097712	6	9
+Ayazma Restaurant & Cocktail Bar	Ayazma Mevkii No: 10, Bozcaada	2601047	3981212	1	9
+Ayaz haır studio Avsallar	Zafer Cd, Alanya	3176738	3662279	33	9
+AY-SA AYAK Sağlığı	Gazipaşa Bulvarı 43, Seyhan	3532533	3700283	33	9
+Cennet Ayağı Mahallesi Muhtarlığı	Dramalı Ali Cd. No:3, Edremit	2702486	3958709		9
+Ayabakan Balik Pisirme Evi	2432. Cd. No:136 D:C, Çankaya	3269728	3988679	1	4
+ÖZ-AR Ayakkabıcılık - DACFY SHOES	10544. Sokak 9, Karatay	3253257	3792770	33	9
+Bostancı El ve Ayak Bakım Merkezi	Altıntepe Mahallesi Hüsniye Caddesi Vakıf Han, Maltepe	2910157	4095169		9
+Nevzat Ayaz Sosyal Bilimler Lisesi	Ankara Cd. 2. Km, Çankırı	3362013	4058516	10	9
+Çamlıca Şehit Onur Ensar Ayanoğlu İlkokulu	Hamal Sk. No:1, Üsküdar	2906721	4102085	10	9
+Podocity İstanbul Anadolu Ayak Sağlığı ve Ayak Bakımı Merkezi	Narlı Sk. No:3A, Çekmeköy	2917286	4103228		9
+Podocity Ankara Ayak Sagligi Ayak Bakimi ve Yurume Analizi Merkezi	Gold'N State Business Center, 2673. Cd. No:38/43 Kat:9 No:43, Çankaya	3269486	3988521		9
+Hiperox Özel Ayak Sağlığı Ve Zor Yara Hiperbarik Oksijen Tedavi Merkezi	Avni Tolunay Cd. No:38 C/D, Muratpaşa	3072721	3687600	5	9
+Matilla Ayakkabı	Erasta Edirne AVM, Talat Paşa Cd	2657148	4166704	33	9
+Flo Ayakkabı	Müştak Bey Cd. No: 1/A, Milas	2778049	3731129	33	9
+Kalkan Ayapa	Kışla Mevkii, Payam Sk. No:18, Kaş	2941510	3624863	4	9
+Ayaş Ortaokulu	Kızılören Cd. No:84, Erdemli	3417983	3650536	10	9
+Ayaş Yemişkumu	Mersin / Erdemli / Ayaş / Yemişkumu	3418298	3649648	4	9
+Belgin Ayakkabi	Salah Birsel, 1715 Sokak No:32/a, Karşıyaka	2711761	3845747	33	9
+Ayazma Restaurant	Atatürk Cd. No:17, Dikili	2688752	3907144	1	9
+Ayazma Restaurant	Plajyolu Sk. No:1, Şile	2960391	4117542	1	9
+Moda Ayakkabı	Naipler Sk. NO 12 / A, Menteşe	2836650	3721541	33	9
+Akay ayakkabi	Yunus Emre Cd, Kula	2864430	3854299	33	9
+AYAR Otogaz	Kocasinan Merkez Mh. Kocasinan sanayi sitesi b/2 blok no : 2, Bahçelievler	2884574	4101334	27	9
+Ziylan Ayakkabı	İmsan Sanayi Sitesi İkitelli Cad A Blok D:1 / Sefaköy, Küçükçekmece	2878699	4106195	33	9
+Kircioglu Ayakkabi	İstasyon Cd. No:12, Lüleburgaz	2735558	4140589	33	9
+Ayaksan Ayakkabı	Aymakop Sanayi Sitesi Yolu Sokak 32, Başakşehir	2878874	4108000	33	9
+Ayas Gayrimenkul	Çamlıtepe Cd. No:4, Beylikdüzü	2863283	4099765		9
+Ayaküstü Masaj	Sarraf Ali Sk. No: 9-13, Kadıköy	2902491	4098771	33	9
+Aya Göktürk	10 Cumhuriyet Cad Göktürk Mah, Eyüpsultan	2889135	4117874		9
+Semih Ayakkabi	Karatay	3249908	3787043	33	4
+Dadakoglu Ayakkabi	10715. Sk. No:1, Karatay	3253713	3792720	33	4
+Ayaz Et	Bakımyurdu Cd. 69/B, Seyhan	3531901	3698768	33	9
+Ayazlar Et	Bakımyurdu Cd. 9/a, Seyhan	3532109	3698885		9
+Oz Ayakkabi	61. Cadde No:31 D:B, Çankaya	3282447	3992326	33	9
+Güzeller ayakkabı	Ali Babacan Cd. No:44, Şereflikoçhisar	3354053	3893779	33	9
+Ayazma Meyhanesi	Mahmut Şevket Paşa Cd. No:91, Beykoz	2919732	4116492	1	9
+Ayaş Belediyesi	Camiatik Mh. Cumhuriyet Myd. Pk:06710 Ayaş/Ankara, Türkiye	3233289	4001488		9
+Ayaş Kaymakamlığı	Süzen 2. Cadde 4, Ayaş	3233172	4001770		9
+Ayaş Sofrası	ÖMEROĞLU MAHALLESİ ŞHT.YZB. YUSUF ZİYA ERTEM CD., TÜRKİYE PETROLLERİ, Ayaş	3232925	4001883	1	9
+Hitit Ayakkabı	Uğur Mumcu Cd. No:12, Çorum	3495477	4054874	33	9
+Fikret Ayakkabı	Çark Cd. No:34 D:c, Adapazarı	3039681	4077770	33	9
+Ayan Meyan	Hacılar Sk. No:26, Antakya	3617297	3621159	3	9
+Ayane Firini	Düzgün Apartmanı, Bornova Cd. 73/A, Atakum	3628304	4132272	33	9
+Güleryüz Ayakkabı	Turan Özdemir Cd. 34.sokak, Gölbaşı	3763705	3778709	33	9
+Marka Ayakkabi	Emniyet Cd. No:50, Haliliye	3880626	3717132	33	9
+Seker Ayakkabicilik	Şutim Caddesi No: 3/A, Haliliye	3881223	3715875	33	9
+Ayancık Kaymakamlığı	Hakan Ünsal Cd. No:25, Ayancık	3458536	4194832		9
+Aya Klinik	İskele Cd. No:9/A, Ortahisar	3973212	4100560		9
+Kadagan Suites Ayasaranda	3014. Sk. No:115, Çeşme	2629047	3834197	4	4
+Aya Yorgi Evleri	Alaybey Mah. Kovanlik, Bozcaada	2604488	3981953	4	9
+Ayana Balık Restaurant	Müskebi Cd. No:191, Bodrum	2735389	3702168	1	9
+Parkim Ayaz Hotel	Ayaz Cd. No:20 No:12, Bodrum	2740507	3703173	4	9
+Ayan Ev Yemekleri	1341. Sk. no 2, Konak	2713379	3842505	1	4
+Muslu Ayakkabı Malzemeleri	6125 sok, Ayakkabıcılar Sitesi No:9, Bornova	2723882	3842995	33	9
+Şehr-i Ayaz Restoran	Pınar Sk. 10/A, Bornova	2729121	3849733	1	9
+Ayse Outlet Ayakkabı	İzmir Cd. No:190/A, Yunusemre	2741692	3860928	33	9
+Uğur Ayakkabı Buldan	Buldan	2883156	3804551	33	4
+AYAZ Sürücü Kursu	Okul Caddesi 218A, Karesi	2789133	3967030	10	9
+Ayanoğlu Mandıra Balat	Ahmet Yesevi Mh, Bey Sk. No: 4, Nilüfer	2893803	4026657		9
+Emre Ayaksız Cadde	Ogün Sk. No:24 D:26A, Kadıköy	2906651	4096580	33	9
+Abugiller Ayakkabı & Çanta	Mustafa Kemal Caddesi 2, Çorlu	2779760	4115535	33	9
+Başakşehir Ayazma İlkokulu	Avrupa Yakası, Başakşehir	2877889	4106933	10	9
+Ayan Av Bayi	Güveniş Cd. No:8/A, Çerkezköy	2799788	4128596	33	9
+Aya Yorgi Kilisesi	Büyükada Avm, Özdemir Sokak 5/1B, Adalar	2911923	4084881	9	9
+Ayasofya Kebap House	Küçükayasofya Caddesi 23, Fatih	2897606	4100397	1	9
+Ayasofya Kebap House	Prof. Kazım İsmail Gürkan Caddesi & Çatalçeşme Sokak Üretmen İş Hanı, Fatih	2897620	4100970	1	9
+Avrasya Ayak Sağlığı	Mahir İz Cd. No:18 Kat:2 D:2, Üsküdar	2904329	4102197		9
+Domino's Pizza Ayazaga	Mustafa Kemal Atatürk Cd No:7/A, Sarıyer	2899742	4111234	1	9
+Ayazaga Veterinary Clinic	Şehit, Naci Canan Tuncer Sk. No:9 D:B, Sarıyer	2899937	4111578	33	9
+Ayazaga Anadolu Lisesi	192. Sk. No:2, Sarıyer	2900091	4112374	10	4
+İnci Ayakkabı ve Çanta	Antalya Cd no:58, 42700, Beyşehir	3172274	3767678	33	9
+Yaz Kış Ayakkabı	1 Eylül Cd. 62/A, Uşak	2940429	3867678	33	9
+Güzeller Ayakkabı Toptan	10694. Sk. No:6, Karatay	3253369	3792831	33	4
+Emrah Baran Ayakkabıcılık	Fevziçakmak mahallesi aykent ayakkabıcılar sanayi sitesi, 10697 Sk., Karatay	3253257	3792938	33	9
+LAMCI Ayakkabi Malzemeleri	10748. Sk. No:11, Karatay	3253883	3793116	33	4
+Ayazma Çay Bahçesi	Ayışığı Cd. No:46, Kartal	2923191	4091499	2	9
+Ayaz Tesbih ve Gümüş	Sanatoryum Cd. No : 179/A, Keçiören	3285919	3998972	33	9
+Ayanikola Tatil Evleri	Devlet Sahil Yolu No:88, Ünye	3727729	4114452	4	9
+Ayancık Devlet Hastanesi	Yalı Mah. Cumhuriyet Cad, Ayancık	3458453	4192715	5	9
+Baris Ayan Veteriner Klinigi	Teomanpaşa Cad., 172 Sok. Kavasoğlu Apt. 4/1, Muratpaşa	3068614	3688816	33	9
+Ayas Marin Otel - Yumurtalık	Karataş Sokak 10, Yumurtalık	3581409	3678315	4	9
+Ayaküstü büfe vitamin bar	Atatürk Caddesi 14, Bodrum	2743293	3703486	2	9
+Ayaz Oto Fren Servisi	Köymen Caddesi 11, Osmangazi	2905225	4020203	27	9
+Bursa Ayak Saglıgı Merkezi	FSM Bul Selim Sitesi Cad Blok, Nilüfer	2897877	4022457	6	9
+Yeşil Kundura Ayakkabı Fabrikası	Ergene	2774505	4120679	33	4
+Ayasofya-i Kebîr Câmi-i Şerîfi	Ayasofya Meydanı 2, Fatih	2897925	4100880	8	9
+Elim Ayağım Bakım Salonu	Acıbadem Cd. No:149, Üsküdar	2905159	4101041	33	9
+Ayazaga Magazin Gazetecileri Sitesi	125. Sokak 67, Sarıyer	2900528	4112247	4	9
+Op. Dr. Ayaz Aslan	Nisbetiye Caddesi 12, Beşiktaş	2901667	4107375		9
+Alman Ayak Sağlığı Bostancı	Şemsettin Günaltay Caddesi 33, Kadıköy	2909281	4096127	6	9
+Neshve Restaurant Yakacık Ayazma	Şekersuyu Sk. Nu:2, Kartal	2923218	4091482	1	9
+Eskici Ayakkabı Toptan Satış	Malatya Cd. No:204, Adıyaman	3828811	3777671	33	9
+ÖZ Diyarbakır Sofrası Ayancık	Cahit Öved Caddesi 4/a, Ayancık	3458870	4194698	1	9
+Yıldırım Arcelik Türkeli&Ayancık	Cumhuriyet Caddesi 12, Türkeli	3433696	4194627	33	9
+Podologum Ayak Bakim Ve Podoloji Merkezi	6. Cd. No:20 Kat:1 D:1, Konyaaltı	3064746	3687338		9
+Nazlı Ekici Ayak Sağlığı Merkezi	Atatürk Blv. No:114, Bodrum	2738774	3705011	6	9
+Şehit Onur Ensar Ayanoğlu Ortaokulu	144. Sk. No: 5, Torbalı	2726926	3823958	10	4
+Burgazadası Aya Nikola Çay Bahçesi	Gönüllü Cd, Adalar	2905905	4088402	1	9
+Temmuz Şehitleri Onur Ayanoğlu Cami	Meltem Sok, Üsküdar	2906229	4102719		9
+Isparta Ayazmana Tip Lokali Restauranti	Ayazmana Mesireligi, Isparta	3058312	3774742	3	9
+Hilal Kaya Ayak Bakım Podoloji	Büklüm Caddesi 47, Çankaya	3286017	3990870	33	9
+GK Ayak Sağlığı ve Podoloji Merkezi	709. Sk. No:2, Çankaya	3286178	3987352	6	4
+Estemod Güzellik ve Ayak Sağlığı Merkezi	İstanbul Caddesi 12, Yalova	2927169	4065570	33	9
+Ümraniye Nevzat Ayaz Anadolu Lisesi	Yelkenciler Sk no:1, Ümraniye	2910289	4103012	10	9
+İzmir Vali Nevzat Ayaz Anadolu Lisesi	9002. Sokak, Karabağlar	2711592	3839074	10	9
+Uludağ Medikal El ve Ayak Bakım Merkezi	Altınşehir mahallesi Abdi İpekçi caddesi, 312. Sk. No:9, Nilüfer	2892077	4022741		9
+Lp Yagmur Plastik Mobilya Ayak ve Aksesuar	Tikveşli Sk, Eyüpsultan	2891803	4103853	33	9
+MAVEB Medikal Ayak Vucut El Bakimi	Vali Konağı Cd. Asri Apt No:137/3, Şişli	2899380	4105365	6	9
+Çalışır Ayakkabi Sanayi ve Ticaret Limited Şirketi	Fevzi Çakmak Mahallesi Aykent Aykent, 10719. Sk. Ayakkabıcılar Sanayi, Karatay	3253831	3792611	33	9
+Merve Otogaz LPG Dönüşüm ve AFR Ayar Servisi	12. Sk. no:15, Kütahya	2997311	3943105	27	4
+Dikmen Nevzat Ayaz Mesleki ve Teknik Anadolu Lisesi	Dikmen Cd No:112, Çankaya	3284142	3989585	10	9
+Pendik Şehit Ömer Öner İlkokulu -Ayazma İ.O	Hakim Sokak 6, Pendik	2928837	4086620	10	9
+istanbul gaziosmanpaşa ayakkabı çanta bavul tamir bakım servisi serezli lostra	İnce Sokak no 3 /a, Gaziosmanpaşa	2891567	4105938		9
+Dr. Halit Ayaz Lazer Akupunktur Bel Boyun Fıtığı Tedavi Merkezi	Atatürk Caddesi, Filiz Apt 47/1, Seyhan	3532471	3699542	6	9
+Ayakkabi Dunyasi	Sanayi Cd. D:No 2, Osmangazi	2895872	4025106	33	9
+Ayakkabı Dünyası	Cengiz Koçal Cad. D:No 54, Yalova	2927685	4065779	33	9
+Ayakkabı Dünyası	Siteler Yolu No:1, Maltepe	2912216	4095233	33	9
+AyakÜStÜ Balik	Nalbantlar Sokak 10, Çanakkale	2640511	4014423	1	9
+Ayvalik Ayazmasi	Kemal paşa mahallesi 4.sokak 4. Ara no 19, Ayvalık	2667495	3930364	21	9
+çayan ayakkabı	doktor necdet gür sok Aydın ap no 26-a, Elmalı	2991714	3673861	33	9
+AYAZ Ticaret	Muhtar Akbekir Caddesi 92, Dalaman	2880137	3675919	33	9
+Flo Ayakkabı	Yeni Mh. Derviş Eroğlu cd. Kemer İş Merkezi	3055737	3660142	33	9
+Flo Ayakkabı	Flo, 8923/1. Sokak 2/A, Çiğli	2703762	3851970	33	9
+Flo Ayakkabı	Doğu Gazi Blv. No:39, Efeler	2784560	3784988	33	9
+Flo Ayakkabı	Atatürk Cd. No:105/A, Çerkezköy	2799842	4129031	33	9
+Flo Ayakkabı	Venezia Mega Outlet, Karadeni̇z Mah. Eski̇ Edi̇rne Asfalti Cad., Gaziosmanpaşa	2887761	4107980	33	9
+Flo Ayakkabı	Atatürk Cd. No: 14A, Burdur	3027911	3771814	33	9
+Flo Ayakkabı	Flo, Çal Caddesi 1, Merkezefendi	2908962	3779039	33	9
+Flo Ayakkabı	İsmet Paşa Cd. 74/A, Uşak	2940531	3867647	33	9
+Flo Ayakkabı	Üniversite Caddesi 21, Tepebaşı	3051042	3978246	33	9
+Flo Ayakkabı	2096. Sokak, Afyonkarahisar	3055532	3875459	33	9
+Flo Ayakkabı	İnegöl Avm 2	2951128	4008575	33	9
+Flo Ayakkabı	33. Sk. No: 6/A D:B, Gölcük	2981987	4071860	33	4
+Flo Ayakkabı	Çark Cd. No:89, Adapazarı	3039501	4077734	33	9
+Flo Ayakkabı	Erbaa Cadde, Hükümet Cd. 122/A	3656960	4067243	33	9
+Ayamak Petrol	Sakarya Blv. No:268, Kepez	3070458	3691862	14	9
+Aya Yachting	İÇ KAPI, 2047. Sk. NO: 17 NO: 2, Muratpaşa	3076578	3684960		9
+Ayaz Elektronik	Kalebodur Cd. 68/A, Çan	2704230	4003336	33	9
+Kibar Ayakkabı	Yukarı HİSAR YUKARI HİSAR MAHALLESİ Tugayoğlu Caddesi, 82 salı pazarı, Manavgat	3144445	3678735	33	9
+Anka ayakkabi	8001. Sk. no 66/A, Çiğli	2706201	3849357	33	4
+Ayaz Reklam	Mecidiye Mahallesi Karacaahmet Caddesi (AKSA Gazın Arka Arası), Karacabey	2835375	4021006		9
+Ayakkabı Deposu	Gedikpaşa Camii Sokak 22A, Fatih	2896855	4100736	33	9
+Serrace Ayakkabı	6140. Sk. No:51/A, Bornova	2723653	3843275	33	4
+Ayaz Spot	555. Sk. No:51/A, Bornova	2721482	3846648	33	4
+Ayazım Otomotiv	Seyfi Demirsoy Sokak 24, Turgutlu	2770450	3849237	33	9
+Bulldozer Ayakkabı	Kurudere Cd. No:21, Salihli	2813915	3848451	33	9
+Ayaklı Göl	Atatürk Bulvarı 5, Köyceğiz	2868686	3695629	1	9
+Urgan Ayakkabı	Akçaburgaz 137. Sokak, Kıraç, 137. Sokak, Kıraç No:9 No:9, Esenyurt	2864548	4105835	33	9
+Istanbul ayasofya	cumhuriyet mahallesi, Beylikdüzü	2864206	4101561		9
+Gedikpasali Ayakkabi	Fetih Cd. No:43, Bahçelievler	2884708	4099510	33	9
+Janestt Ayakkabı	Cennet mah. Hürriyet Cad. 2, Orhan Gazi Sk. No : 16/B, Küçükçekmece	2877941	4099321	33	9
+Lider Ayakkabı	Hürriyet Cd. No:84/A, Küçükçekmece	2877901	4099290	33	9
+Ayapa Cafe	Bağcılar Asfaltı Caddesi 36A	2883529	4104430	2	9
+Ayazma konakları	Yaman Sk. No:1 D:c, Beylikdüzü	2864336	4098022		9
+Jasmin Ayakkabı	Atatürk Cd. No:62, Çerkezköy	2799909	4128883	33	9
+Veni Ayakkabı	Fahri Korutürk Cd. Tınaztepe pasajı alt kat no 18, Bakırköy	2887393	4097946	33	9
+Ulus Ayakkabı	Gedikpaşa Camii Sok. No:14/B, Fatih	2896826	4100754	33	9
+Emre Ayakkabı	Başkomutan Cd. 62 E, Tuzla	2932780	4086914	33	9
+Ayazağa Muhtarlığı	AYAZAĞA MUHTARLIĞI\nMustafa Karaman, Sarıyer	2900146	4111696		9
+aya_gurkavakalabalık	Değirmen Alanı Caddesi 9, Döşemealtı	3051308	3695752	1	9
+Adres Ayakkabi	Enverpaşa Cd. NO 36/A, Merkezefendi	2908438	3778181	33	9
+Baloglu Ayakkabi	Kemerli Cd. No:15, Selçuklu	3248578	3787791	33	9
+Guven Ayakkabi	Hükümet Cd. No:4 D:G, Hüyük	3159687	3795113	33	9
+bilginoğlu ayakkabı	AYKENT AYAKKABICLAR SİTESİ, 10179 SOKAK NO:6, Karatay	3253587	3792533	33	9
+Icanadolu Ayakkabi	10681. Sk. Aykent Ayakkabıcılar San. Sit No:25, Karatay	3253344	3792572	33	9
+Cihan Ayakkabı	Fevzi Çakmak Mah. Aykent Ayakkabıcılar San. Sit, 10721. Sk. No:9, Karatay	3253905	3792986	33	9
+Vesa Ayakkabi	Korkmaz Sk. 12/a, Odunpazarı	3051814	3977357	33	9
+Solmazlar Ayakkabi	Hükümet Cd. No:7, Kütahya	2998189	3941791	33	9
+Emir Ayakkabı	Melek Sk. 26-B, Sincan	3258344	3996224	33	9
+AYAZ EMLAK	Oğuz Yılmaz Cd. 108/C, Sincan	3257921	3995227		9
+Aya Kapadokya	Sucuoğlu-1. Sk. No:6, Ürgüp	3490503	3862745	4	9
+Oz Ayakkabı	Çankaya	3286054	3990472	33	4
+Eflatun Ayakkabı	Kadir Has Bulvarı 83D, Melikgazi	3559674	3876654	33	9
+Ayanlar Kuyumculuk	156, Teyyareci Mehmet Ali Cd, Yıldırım	2909850	4018179	33	9
+Dedeoğlu Ayakkabı	Ulucanlar Cd. No:46, Altındağ	3286862	3993660	33	9
+Vesta Ayazma	Çarşı mah. Ayazma cad, Akpınar Sk. No:2, Kartal	2923210	4091490	1	9
+Aya OSGB	Adem Yavuz Mah. Galata Sok. No :1, D:10, Ümraniye	2915965	4101696		9
+Ayanoğlu Turizm	Ankara Caddesi 45, Çankırı	3362022	4058484	14	9
+3A Ayakkabi	Terminal Cd. 7B, Çankırı	3362041	4059775	33	9
+Ayaztepe Cami	Piotr Wilcynskl Blv. No:30, İzmit	2994603	4078971	8	9
+Gusse Ayakkabi	Çark Cd. No:111, Adapazarı	3039349	4077702	33	9
+Sarıoğlu Ayakkabıcılık	Ruşen Sk. No:6, İlkadım	3632902	4129232	33	9
+Icon Ayakkabi	Gazi Cd. No:102, İlkadım	3633490	4128680	33	9
+Ayancık Belediyesi	Cahit Övet Cd. No:2, Ayancık	3458783	4194563		9
+Ayana Otel	Mehmet Bayrak Cd. No:28, Tirebolu	3884281	4100616	4	9
+White Beach Ayayorgi	Sakarya mh 3165 sok, Ayayorgi Yolu 14/1, Çeşme	2631475	3834040	31	9
+Cunda Ayamare Otel	15 Eylül Cd. No:101, Ayvalık	2666527	3933877	4	9
+Ayazma Butik Otel	Atatürk Blv. No:84, Ayvalık	2668930	3931297	4	9
+Moda Shoes Ayakkabı	38. Sk. No:27, Marmaris	2827382	3685287	33	4
+Alman Ayak Sağlığı	Konak Sokak 19, İzmit	2996655	4076567	6	9
+Ayaz İzmir Lokma	52/35. Sk. No:18, Karabağlar	2708681	3838855	33	4
+Binax Ayaz Gayrimenkul	Adnan Kahveci Cd. No:151/B, Buca	2716304	3839370		9
+Hasfem Ayakkabı Çanta	KAHVE DURAGI KARŞISI, İstiklal Cd, Tarsus	3489174	3692107	33	9
+Naz Ayakkabı&Çanta	Hüseyin Seven Caddesi 22, Havran	2709676	3955796	33	9
+Marko Ayakkabi Canta	Cengiz Topel Cd. No:/2b, Menemen	2707145	3861002	33	9
+Ayaskent Ekmek Fırını	Bergama	2733479	3918901	33	4
+Avşa Ayata Otel	Okullar caddesi, Altıeylül	2792154	3965564	4	9
+Bay yıldız ayakkabı	Heykel Cafe, Atatürk Caddesi 39, Osmangazi	2906414	4018299	33	9
+Ayanoglu Mandira ve Kahvalti	Barbaros Cd, Nilüfer	2897853	4021320	1	9
+Podiclinic Ayak Sağlığı	Ataköy 7-8-9-10. Kısım Mah Karanfil No :2 Atrium Avm No, D:156, Bakırköy	2884604	4098836		9
+Ayaz Moto Garaj	Tıp Fakültesi Cd. 210/a, Mamak	3291003	3992542	33	9
+Aya Nikola Restaurant	Kırklareli,Kıyıköy, Vize	2808528	4163617		9
+Ayaydin Hukuk Ve Malimusavirlik	Yeniçeriler Caddesi 5, Fatih	2897082	4100842		9
+Hüseyin Ayaz Ortaokulu	Mektep Sk. No:7, Kadıköy	2905819	4098904	10	9
+Aya Paraskieva Haskoy	Hasköy Cd, Beyoğlu	2895112	4104073	9	9
+Ayazaga Vadi Istanbul	Abacı Yokuşu Sokak, Sarıyer	2898709	4110745	32	9
+Ayazaga Merkez Cami	117. Sk. No:4, Sarıyer	2899845	4111606	8	4
+Ayazaga İlkogretim Okulu	"Atatürk. Cad, No: 6", Sarıyer	2899863	4111456	10	9
+Ayazmana Mahallesi Muhtarlığı	Ayazmana Cd. No:107, Isparta	3057969	3775124		9
+Ayazini Köyü Cami	Ayazini Köyü İç Yolu, İhsaniye	3057869	3901068	8	9
+Podiöz Ayak Sağlığı	Kökçü Sitesi Su, Ümit Mah Meksika Caddesi, Ümitköy - Alacaatlı Köyü, Çankaya	3270421	3990318	6	9
+Ayaz Stone House	Mızrak Sk. Argos No:2 Iç Kapı No:1, Nevşehir	3482703	3864359	4	9
+HS Ayakkabı ve Tesettür	Şıh Efendi Blv. no:62, Kozan	3581646	3745240	33	9
+Bağcık Ayakkabı ve Çanta	Su Deposu Cd. no 32, Yıldırım	2911359	4019511	33	9
+Ayaz Bungalow Sapanca	Harmanlık 1. Sokak 12, Sapanca	3029669	4067788	4	9
+Giest Ayakkabi ve Canta	Osmangazi Cd No:131, Keçiören	3285976	4002304	33	9
+Ayazoğlu cafe restoran	Fevzi Çakmak Caddesi 128, Ferizli	3049192	4094011	2	9
+Leydi Ayakkabıcılık Gaziantep	60130. Sk, Şehitkamil	3744299	3707850	33	4
+Azizoglu Ayakkabi ve Giyim	Mehtap Cd. No:19, Artuklu	4071709	3732685	33	9
+Ayancık Belpınar Köyü	Ayancık	3473468	4190445		4
+Ayaz rent a car	307. Sk. 21/B, Kayapınar	4015966	3794265		4
+Ayaz Aqua Beach Hotel	Mevkii, Asarlık, Metin Akman Sokak No: 4, Bodrum	2739499	3702999	4	9
+Obamer Podolojik Ayak Merkezi	Baysak 1 İş Merkezi, Mimar Sinan Mah, 1400. Sk. No:9/1, Konak	2714759	3843218		9
+Egepen Deceuninck Ayasoglu Yapı	19 Mayıs Blv. No:23 D:A, Milas	2778165	3732328		9
+Letoon Fabrika Aslanlar Ayakkabı	Halkalı Caddesi 17, Bağcılar	2882804	4104793	33	9
+Ayakkabı Yan Sanayi Derneği	Osb Aymakoop Ayakkabıcılar Sanayi Sitesi Aymakoop Ticaret Merkezi K:6, Başakşehir	2878767	4108036		9
+Aymakoop Ayakkabıcılar Sanayi Sitesi	Aymakop Sanayi Sitesi Yolu 1, Başakşehir	2878838	4107970		9
+Ferrit Ayakkabı ve Taban Malzemeleri	Saadet Sk. no:24, Güngören	2888584	4102040	33	9
+Aya Garden Cafe & Restaurant	Küçük Ayasofya Camii Sokagi No:14/A, Fatih	2897205	4100312	1	9
+Universal Ayak Bakımı Merkezi	Fenerbahçe Mah Bağdat Caddesi 84/1 A Blok, Apt. D:2, Kadıköy	2904119	4098104	6	9
+Eymen yilmaz ayak merkezi	Şişli	2899972	4105349		4
+Podimer Ayak Bakım ve Güzellik	Ulaş Baba Caddesi 14, Selçuklu	3249304	3787933	33	9
+Sevgi Corapci Ayak Sagligi	Konrad Adenauer Caddesi 25, Çankaya	3286323	3986682	6	9
+Podoak Ayak Bakim Merkezi	Abdülhalik Renda Cd. No:42/A, Pendik	2922756	4088081		9
+Dünya Ayak Sağlığı Merkezi	DELUXIA PALACE (Teknik Yapı, Barboros Mah. Morsümbül Sk. No:5 Kat:10, Ataşehir	2910052	4099530		9
+Tarihi Firin Ayaş Yolu	Ayaş Ankara Yolu Blv. No:233, Sincan	3258744	3997592	1	9
+saklı bahçe restoran ayaş	İlhan Köprüsü, Ankara	3225153	4009771	1	9
+Derince Minik Ayaklar Kreş	Şenlik Sk. No:18, Körfez	2979124	4074852	10	9
+PODES Ayak Sağlığı Merkezi	Alemdar Caddesi 46, İzmit	2992868	4076239	6	9
+KoÇ Ayakkabi Shop KarakÖPrÜ	2009. Sk, Karaköprü	3879929	3720752	33	4
+Ayancık Halk Eğitim Mer.	Dr. Haşim Örnek Cd, Ayancık	3459010	4194535	10	9
+Tarihi Trabzon Ayasofya Camii	Ayasofya Trabzon, Ortahisar	3969573	4100267	8	9
+Aya Kustu Kofteci Ali Usta	Atatürk Cd, Kemer	3056373	3671649	1	9
+SG Podoloji ve Ayak Bakım Merkezi	Acar Sk. No:1 Kat:3 Daire:3, Nilüfer	2897664	4021022		9
+Live Foot Ayak Bakim Merkezi	Brand Istanbul Park, Beylikdüzü Cd. A Blok No: 5J - 217	2864668	4101246		9
+Aya Nikola Greek Orthodox Church	Abdülezelpaşa Cd. No:63, 34083, Fatih	2895679	4102759	9	9
+Aya Triada Rum Ortodoks Kilisesi	No:, Hacı Şükrü Sk. No:17, Kadıköy	2902761	4098614	9	9
+16 Nolu Ayak Sağlığı Merkezi	Sebil Sk. 27 A, Karatay	3252601	3788834	5	9
+Norveç Ayak Sağliği & Güzellik Salonu	62015. Sokak, Seyhan	3532721	3699744	33	9
+Podiest El ve Ayak Bakım Merkezi	19 Mayıs Mah.Semsettin Günaltay Cad 122.Daire 2 Kazasker, Kadıköy	2908699	4096745		9
+Podoes El Ayak Bakım Merkezi	ıhlamurkuyu mahallesi alemdağ caddesi, Huzur Sk. no:5 kat:1, Ümraniye	2913509	4101788		9
+Nrc El Ayak Bakim Salonu	Küçük Osman Sk No:19 D:B, Adapazarı	3040372	4077572	33	9
+Ayaz Rent A Car Gaziantep	Ordu Cd. No:76 D:B, Şahinbey	3735534	3705912		9
+Ayancık Mesleki ve Teknik Anadolu Lisesi	Nilüfer Sk, Ayancık	3458940	4194138	10	9
+Natural Foot El ve Ayak Bakim Merkezi	Menderes Caddesi No 193 Kat2 D3 Efeler Mah Şirinyer, Buca	2715489	3839153		9
+Karşıyaka Ayak Paça Çorbacısı Orhan Usta	1671. Sk. No:161 A, Karşıyaka	2710770	3845789	1	4
+Podolog Zahide Sagin Ayak Sagligi Merkezi	inaler iş merkezi, Kurtdereli Mehmet pehlivan otoparkının araç çıkış, Altıeylül	2788284	3964439		9
+Yarım Elma Ayakkabı Fabrika Satış Mağazası	Yeni Yalova Yolu Caddesi 579, Osmangazi	2905716	4029443	33	9
+Şehit Mahir Ayabak İmam Hatip Ortaokulu	Mahallesi, Tavukçu Sk. No:1, Bahçelievler	2884175	4100780	10	9
+TLG Footart Sağlık ayak sağlığı merkezi	1441. Cadde 5, Çankaya	3281026	3990723	6	9
+MERVE UTLU Podoloji Ayak Sağlığı Merkezi	EPSIS, 1443. Cadde 41, Çankaya	3281171	3990410	6	9
+Ayaş Şehit Mehmet Çifci Devlet Hastanesi	Ankara Yolu No: 1, Ayaş	3231821	4002097	5	9
+Proevaunye Footbalance Ayak Analiz ve Bakim Merkezi	Tepe Yolu Sk. 56B, Ünye	3728091	4113855		9
+ISE Erzincan Nevzat Ayaz Fen Lisesi	1321. Sk. No: 2A, Erzincan	3952541	3974345	10	4
+Küçük Ayazma: Saklı Cennet Kazdağı Camping&NatureLife	Kaz Dağı Ayazma üzeri 3.Km Evciler Köyü Bayramiç /ÇANAKKALE	2680910	3977157		9
+Aydınlıkevler Ayan Yüksek Öğrenim Erkek Öğrenci Yurdu	Firuze Sk. No:34/A, Altındağ	3287886	3996170	4	9
+Medipodo Ayak Bakım Merkezi Bağlıca - Podolog Serdar Ceylan	Mert Cd. Mermer Plaza No 4/2 Kat 1, Etimesgut	3264827	3989697		9
+Markahit Ayakkabı ve Giyim Mağazası - Puma Lescon Lumberjack LTB	MARKAHİT MAĞAZASI, Cumhuriyet Cd. NO:20, Samandağ	3598024	3608342	33	9
+Selahattin Usta Ön Düzen Rot Balans Ayarı Ve Lastik Servisi	419. Sk. No:16, Bornova	2718418	3844738	27	4
+Ayaküstü	İnkılap Sk. No:5/11, Çankaya	3285595	3992270		9
+Ayakkabi Dunyasi	İstanbul Yolu, Salih Omurtak Cd. Üzeri, Çorlu	2783379	4115067	33	9
+AYAZ Teknik	Tek Ceviz 6. Sokak 15, Çorum	3495522	4056530	2	9
+Bambi Ayakkabi	Ataseven Cd. Konya Kentplaza Alışveriş Ve Yaşam Merkezi No:2 D:122, Selçuklu	3249504	3790567	33	9
+Eşle Ayakkabı	Demircioğlu Cd. No:39, Çanakkale	2640724	4014720	33	9
+Ayaz Beach	Ferit Çakıroğlu Cd. No:20, Burhaniye	2693487	3950734		9
+Ayana Inn	Cumhuriyet Mah. 20 Eylül Cad. No:103, Bozcaada	2606964	3983733	4	9
+Ayazma Manastırı	Bozcaada	2601454	3981378	32	3
+Flo Ayakkabı	İstiklal Bamboo Avm İsabeyli Mh. 11. Cd. No: 34, D:3, Nazilli	2827809	3789882	33	9
+Flo Ayakkabı	Onur Cd No:27, Sincan	3258475	3996128	33	9
+Flo Ayakkabı	Saimbeyli Cd. No: 12, Kozan	3581702	3744821	33	9
+Flo Ayakkabı	FLO Zonguldak Ereğli, Müftü Mah. Devrek Yolu Cad. No: 1	3143545	4127008	33	9
+Flo Ayakkabı	Kültür Mah. İstanbul Cad. Krempark No:1 K:2 D:41-43-46 Merkez, Düzce	3115288	4084051	33	9
+Ayatekla Hotel	Silifke	3393427	3637574	4	3
+Ayan LED	Hal Caddesi 39, Mezitli	3454073	3676307	33	9
+Ayaz Petshop	Selamet Cd. No:17/D, Pendik	2927102	4087521	33	9
+Neşeli Ayaklar	52/1. Sokak 7E, Seferihisar	2683953	3819553	33	9
+Pappa Ayakkabı	7/B, Çamlık Cd, Gaziemir	2716375	3830409	33	9
+İrfan Ayakkabı	Ali Çetinkaya Blv No:13/B, Konak	2714153	3843474	33	9
+Daloğlu Ayakkabı	5229 Sokak No: 44/A Çamdibi Pazar Yeri, Çamdibi, Bornova	2719178	3843533	33	9
+Oncerler Ayakkabi	Adnan Menderes Blv. No: 32/D, Efeler	2784403	3784467	33	9
+Akasya Ayakkabı	Atatürk Blv. No:253 D:A, Turgutlu	2770420	3849388	33	9
+Baran ayakkabı	Çolak İbrahim Bey Cd, Buharkent	2874288	3796596	33	9
+Ayaz Mobilya	1926. Sk No: 16/A, Esenyurt	2866305	4101478	33	3
+Gezer Ayakkabı	Lozan Caddesi 9, Esenyurt	2862577	4103669	33	9
+Lodos Ayakkabı	Dereboyu Cd. NO:58, Bağcılar	2880644	4103904	33	9
+Selsan Ayakkabi	4/E Çarşı Cad Sancaktepe Mah, Yürüyüş Yolu, Bağcılar	2885714	4103525	33	9
+Ayaspaşa Köftecisi	Cumhuriyet Cd. No:5, Saray	2791948	4144125	1	9
+ALVES Ayakkabıcılık	2117. Sk. No:3, Sultangazi	2886564	4109634	33	3
+Beyoglu Ayakkabi	Mehmet Nesih Özmen Mh Fatih Cd. & Uzun Sokak Aydın Han Merter No:18, Güngören	2888371	4101695	33	9
+Kanatçı Ayaz	Maslak Mah. Atatürk Oto Sanayi Sitesi, 2. Kısım, 1. Sk. No:6, Sarıyer	2901890	4111294	1	9
+Cudo Ayakkabı	Mimar Hayrettin Mah, Gedikpaşa Camii Sok. No:22/B, Fatih	2896869	4100746	33	9
+Coskunlar Ayakkabı	No:23, Vişne Sk, Kadıköy	2903144	4099059	33	9
+Ayazağa Spor	Mustafa Kemal Atatürk Cd, Sarıyer	2899816	4111411		9
+Pabuch Ayakkabı	VALİLİK BİNASI KARŞISI PABUCH AYAKKABI, Merkezefendi	2908389	3778479	33	9
+Ayzen Ayakkabı	10748. Sk. No:8/A, Karatay	3253832	3792982	33	3
+Seher Ayakkabı	Kazım Ayvaz Sk. no:26, Selçuklu	3249987	3789534	33	9
+Deery Ayakkabı	2306. Sk. No 23, Yenimahalle	3269940	3995669	33	3
+Ayaz Optik	Şehitler Cd. No:9 D:B, Bolu	3160946	4073998	33	9
+Ayakizi Turizm	Atatürk Bulvarı 85, Çankaya	3285446	3992216		9
+Ayar Takograf	1162. Sokak 55, Gebze	2945929	4081001		9
+Ayaz Patisserie	Şht. Turgut Çiçek Cad. no:2/A, Kartepe	3002368	4075553	33	9
+Aya Coffee	Ayacoffe Şükrü Güçlü Bulvarı No:28 Defne	3614909	3619409	2	9
+Abanoz Ayakkabı	İstiklal Cd. 20/C, İlkadım	3633074	4129011	33	9
+Ayancık Ahşap	Gazi Caddesi 64, Sinop	3515556	4202456	33	9
+Ayaz Kafe	Okullar Cd. No:6/D, Sinop	3515204	4202798	1	9
+Marka Ayakkabıcılık	Trabzon Caddesi 113A, Araklı	4005874	4093707	33	9
+Ayanlar Petrol	ipek yolu caddesi, Silopi	4241025	3724903		9
+Binbaşıoğlu Toptan Ayakkabı	61. Sk. No:8, Muratpaşa	3070172	3689229	33	3
+Antalya Ayak Sağlığı	İsmet Gökşen Caddesi 72, Muratpaşa	3073822	3685858	33	9
+Ayana Restaurant & Organizasyon	Rasim Dokur Bulvarı 53A, Tarsus	3488681	3690902	2	9
+Ayan Mustafa Camii	7124. Sk. No:6, Bayraklı	2714105	3847554	8	3
+Can-es ayakkabı	Hükümet Caddesi 9, Saruhanlı	2756846	3873476	33	9
+BK Ayakkabı Nazilli	BK Ayakkabı, Pastacım Batısı / Safari kırtasiye doğusunda, 143. Sk., Nazilli	2832623	3791578	33	9
+Buğra erol ayakkabı	332. Sokak 1, Nazilli	2832730	3791476	33	9
+Ayaz Grup Otomotiv	Karesi Cd. no:12/A, Altıeylül	2788804	3962416		9
+AyaSofya Real Estate	Lefkoşe Cd. No: 9A D:H, Nilüfer	2899322	4020692		9
+And Ayakkabı Mağazası - Muratlı	100. Yıl Caddesi 59, Muratlı	2749785	4117089	33	9
+AYAZ Restaurant Gazino	Esenler Caddesi 43, Bayrampaşa	2890509	4103204	1	9
+Zafer Türkoğlu Ayakkabıcılık	Emin Sinan Hamamı Sokak 59A, Fatih	2896734	4100734	33	9
+Ducavelli Shoes / Ayakkabi	Emin Sinan Hamamı Sk. No:49, Fatih	2896777	4100724	33	9
+Ayasultan Hotel Istanbul	Çatalçeşme Sk. No:26, Fatih	2897493	4100879	4	9
+Çıplak Ayaklar Kumpanyası	Çukur Cuma Caddesi 6, Beyoğlu	2897956	4103038		9
+Old Ayasofya Bazaar	Şht. Muhtar Bey Cd. 37/A, Beyoğlu	2898394	4103953	33	9
+Fulya Ayak Merkezi	Terrace Fulya, Hakkı Yeten Caddesi 11, Şişli	2899887	4105484	5	9
+Ayazaga Osmankuyu Cami	Şht. Ersin Kurt Sk. No:14, Sarıyer	2899680	4111478	8	9
+Zinde Ayak Merkezi	Başlık Sk. ZAFER AP D:10/11, Beşiktaş	2901980	4107419	6	9
+Ayazmana Yörük Çadırı	Isparta	3058174	3774711	1	3
+Ayanikala Rum Kilisesi	Kürkçü Faik Sk. No:57, Sarıyer	2906820	4112047	9	9
+Pınar Ayakkabı ve Çanta	Selahatin Zerkubi Sk, Karatay	3249931	3787044	33	9
+İnn Hotel Ayazini	Ayazini Köyü Fatih mah. Çiçek Sokak, İhsaniye	3058170	3901818	4	9
+Elit Ayakkabı Dünyası	Konya Cd. No:80, Kadınhanı	3221327	3823939	33	9
+Ankara Ayak Uzmanı	512. Sk. No:1, Çankaya	3286256	3987337		3
+Çağla Ayakkabu & Terlik	Kumla Cd, Gemlik	2909846	4046890	33	9
+Ayakkabi ve Terlik Sarayi	Şeyhzade Cd. Erbazlar Apt. D:40-41, Yozgat	3480914	3981997	33	9
+Ayazma Sekersuyu Konakları	Yakacık, Kartal	2923526	4091069	4	9
+Ayazma Sekersuyu Konakları	Yakacık, Kartal	2922113	4092381	4	9
+Talus Ayak Sağlığı	Sütçü Yolu Cd. No.73 /3 Kat 2, Ataşehir	2909706	4098582		9
+Ayaküstü Kahve İskenderun	34. Sokak 27, İskenderun	3617097	3658844	2	9
+Ayakkabı Boyacı Sandığı	79042. Sk. No:30/c, Şahinbey	3733825	3705119		3
+Akasya Ayakkabicilik Bartin	Tuzcular köyü düzler mevkii Merkez BARTIN	3230912	4155889	33	9
+Adım ayakkabı dünyası	Karapınar Cd. No:147, Adıyaman	3824468	3776272	33	9
+Ayaküstü Kahve Diyarbakır	Kayapınar Caddesi 90	4017041	3795256	2	9
+Ayancık Belpınar Köyü	Ayancık	3473973	4190978		3
+AYA Tourism International	Gülbaharhatun Mahallesi, A,, İnönü Cd. No:69, 61040 Trabzon Merkez, Ortahisar	3971178	4100468		9
+Marka Ayakkabı ORDU	İsmet Paşa Cd. No:116/h, Altınordu	3789100	4097924	33	9
+Fotin Ayakkabı & Spor	Atatürk Bulvarı 46A, Of	4026864	4094728	33	9
+Aya Yorgi Hotel By T	AYA YORGİ HOTEL BY T, 3118. Sk. 41/a, Çeşme	2630708	3833405	4	9
+Ayayorgi Beach Club Cunda	Patriça Mevki 4/1, Ayvalık	2663442	3935718	4	9
+Damla Ayazgün Beauty Point	Güzeloba Mah. 2310 sokak, Lara Cd. Ülker Apt A Blok No:437, Muratpaşa	3080497	3685192	33	9
+Ahmet Doğan Ayakkabı and Çanta	Çelebi Sk. No:7/A, Narlıdere	2700897	3839294	33	9
+Aya Nails Bagdat Caddesi	Şaşkinbakkal, Noter Sokak, 21 Bina, Lütfiye Hanım Apt, Kadıköy	2907473	4096325	33	9
+Muvakkithane & Saatleri Ayarlama Enstitüsü	Mall Of İstanbul avm Ziya Gökalp Mah. Süleyman Demirel Cad. Çınar, Başakşehir	2880792	4106170	33	9
+Ayan Kardeşler Köfte Salonu	Cumhuriyet Meydanı No:11, Kırklareli	2722417	4173584	1	9
+Stormy Ayakkabı Aykosan Showroom	Aykosan Sanayi Sitesi D:4'lü B Blok No: 148 İkitelli, Başakşehir	2879768	4107121	33	9
+Ayan Tekstil TÜrcan Apple	Taya Hatun mah, Direkli Sk. No:22 D:11, Fatih	2897122	4101204	33	9
+Podoworld Ayak Bakım Merkezi	Sahra Apt, Cumhuriyet Cd. No:8, Üsküdar	2902550	4102737		9
+Ayaz Tekel Drink shop	Rüzgarlı Caddesi 10A, Talas	3554817	3868987	33	9
+Ankara Ayak Bakım Merkezi	ARMA KULE PLAZA, Ufuk Ünv. Cd No:11 B Blok Kat:15 No:53, Çankaya	3280965	3990806		9
+Neşeli Ayaklar Eğitim Kurumları	Sokullu Mehmetpaşa Caddesi 149A, Çankaya	3283250	3987806	10	9
+Garenta Spor Arslanlar Ayakkabı	Çınar Sokak 12, Melikgazi	3545137	3872557	33	9
+Minik Ayaklar Anaokulu ve Kreş	Çelebi Mehmet Sk. No:7 D:3, İnegöl	2949553	4008572	10	9
+Yildirim Spor Giyim ve Ayakkabi	Ada Cd. No:312/1, Akyazı	3062504	4068262	33	9
+Ayaş Açık Yüzme Havuzu	Ayaş, Ankara, Türkiye	3233270	4001516	24	9
+ŞEhİT MahİR Ayabak Anaokulu	ŞEHİT MAHİR AYABAK ANAOKULU, 1235.2 SK BLOK NO: 1D, Bitlis	4212431	3842213	10	9
+SoleMare beach club/Ayayorgi/Çeşme	Çeşme	2631229	3833917	31	3
+Işıkkent Ayakkabıcılar Sitesi Merkez Çarşı	6121. Sokak, Bornova	2723965	3842751	19	9
+Manisa Fıstık 27 Ayar Baklava	5349. Sk. No: 15/B, Yunusemre	2738370	3861472	33	3
+İzzet Ayaydın Ali Sarıyörük İlkokulu	İncirliova	2772430	3785213	11	3
+Selma Yıldız El Ayak Bakımı	Leventler Sk. No:8 işyeri no:1, Bakırköy	2886806	4098799		9
+Küçük Ayasofya ART Cafe & Restaurant	Küçük Ayasofya Mahallesi Küçük Ayasofya Caddesi, Yabacı Sk. no:3, Fatih	2897296	4100277	2	9

@@ -1,0 +1,401 @@
+#3_200_10 3_203_6 3_202_5 3_203_5 3_207_2 3_207_3 3_202_6 3_206_7 3_232_11 3_201_11 3_202_9 3_202_8 3_204_4 3_205_5 3_201_9 3_232_12 3_220_3 3_201_8 3_228_9 3_200_12 3_206_2 3_201_7 3_220_2 3_231_11 3_202_7 3_204_12 3_206_10 3_204_6 3_223_4 3_206_4 3_227_8 3_199_12 3_226_6 3_205_4 3_232_10 3_203_7 3_200_11 3_201_10 3_206_8 3_236_11 3_233_11 3_233_12 3_205_3 3_203_4 3_204_5 3_235_8 3_228_8 3_204_8 3_202_11 3_203_12 3_203_10 3_203_9 3_206_3 3_236_10 3_208_2 3_204_7 3_205_6 3_204_11 3_206_6 3_207_4 3_205_10 3_206_9 3_205_11 3_221_2 3_222_2 3_223_2 3_221_3 3_230_9 3_222_4 3_222_3 3_225_5 3_224_5 3_219_3 3_227_7 3_227_5 3_231_10 3_233_13 3_236_9 3_229_9 3_230_10 3_231_9 3_232_9 3_234_10 3_235_10 3_235_11 3_237_8 3_237_9 3_236_8
+Burger King	Lot G-96A-3 & G-96A-4 (GF), Kompleks PKNS Shah Alam, Persiaran Tasik	10151675	307122	3	9
+Burger King	No. 107386 Jalan Batu Nilam, 34, KS 6, Klang	10143156	299874	3	9
+Burger King	Block 3545, Prima 11, Prima Avenue X Jalan Teknokrat 6 No.1, Cyberjaya	10165538	291421	3	9
+Burger King	F62, First Floor, Mitsui Outlet Park KLIA, Persiaran Komersial, Kuala Lumpur International Airport	10167799	278005	3	9
+Burger King	KIP SENTRAL, 56(GF, Jalan Warisan Sentral 2, Dengkil	10169457	282075	3	9
+Burger King	G18A, G18B, G19B (GF), Plaza Serdang Raya, Jln Serdang Raya, Seri Kembangan	10170450	304280	3	9
+Burger King	GF, No. 75 & 77, Bandar Sri Permaisuri, Jalan Dwitasik 1, Kuala Lumpur	10171254	310135	3	9
+Burger King	Lot No. 16 & 17 (G, Jln Suarasa 8/5, Cheras	10175861	304654	3	9
+Burger King	Lot G-03 & G03A, Ground Floor, Aeon Bukit Mertajam, Jalan Rozhan	10047784	532020	3	9
+Burger King	Lorong Prangin, George Town	10033134	541403	3	9
+Burger King	Lot R 2 Overhead Bridge Restaurant, KM 458 Nort South Highway, Petaling Jaya	10158654	318865	3	9
+Burger King	Lot. No. 22 Ground Floor, Jalan 24/70A, Desa Sri Hartamas, 50480, Kuala Lumpur	10165124	316319	3	9
+Burger King	R-12-G, M، City Ampang، 326, Jln Ampang	10174679	315908	3	9
+Burger King	Lot G60 (GF), Aeon AU2 Shopping Centre No. 6, Jln Tmn Setiawangsa, AU, Hulu Kelang	10175068	317717	3	9
+Burger King	Suites No. 1104 & 1106 Genting Highlands Premium Outlets KM 13, Bentong	10178170	340298	3	9
+Burger King	2 Clementi West Street 2,  01-01 West Coast Community Centre, Singapore	10376488	130282	3	9
+Burger King	1 Harbourfront Walk, Singapore	10382235	126452	3	9
+Burger King	1 Jelebu Road,  01-28, Bukit Panjang Plaza, Singapore	10376440	137987	3	9
+Burger King	896 Dunearn Rd,  01-03, Singapore	10378336	133652	3	9
+Burger King	Plot 10 Kawasan R&R Plus, Skudai Arah Utara	10365005	157933	3	9
+Burger King	2 Yishun Walk,  01-06 HomeTeamNS Khatib, Singapore	10383076	141461	3	9
+Burger King	6 Eu Tong Sen St,  01-23 to 26, Singapore	10384704	128904	3	9
+Burger King	175 Bencoolen St,  01-01 Burlington Square, Singapore	10385280	130222	3	9
+Burger King	Restaurant 1, HS(D) 360166, PTD 174172, Mukim Plentong, Jalan Suria, Masai	10387125	149584	3	9
+Burger King	455 Sengkang W Ave,  01-03/04 Fernvale Woods, Singapore	10387111	139165	3	9
+Burger King	23 Serangoon Central,  B1-30/31 NEX, Singapore	10387275	135058	3	9
+Burger King	11 Bedok North Street 1,  01-33 Heartbeat@Bedok, Singapore	10393182	132730	3	9
+Burger King	750A Chai Chee Rd, Singapore	10392239	132277	3	9
+Burger King	3 Simei Street 6,  01-33 Eastpoint Mall, Singapore	10395320	134265	3	9
+Burger King	1 Sengkang Sq, B1 - 14, Singapore	10389518	139230	3	9
+Sushi King	Queensbay Mall, 100, Persiaran Bayan Indah, Bayan Lepas	10030682	533345	1	9
+Sushi King	Lot UG 21A, DPulze Shopping Centre, Persiaran Multimedia, Cyberjaya	10165069	292172	1	9
+Sushi King	L1-13, 1st Floor, City, IOI City Mall, Lbh IRC, Dengkil	10171394	297068	1	9
+Sushi King	Pusat Perniagaan, Lot G51, Ground Floor, Aeon Shopping Centre, Jalan, Lumut	10067136	421951	1	9
+Sushi King	Lot G01,G02,G03 & G03A, Ground Floor, Sri Intan, Lotus Mall, Jln, Teluk Intan	10102702	401719	1	9
+Sushi King	G-13A, Alor Star Mall, Kawasan Perusahaan Tandop Baru, Alor Setar	10036119	608101	1	9
+Sushi King	Lot G-33, Ground Floor, Setapak Central, 67, Jalan Taman Ibukota	10172079	320447	1	9
+Sushi King	Lot LG01, Lower Ground Floor, 4, Jalan Pendidikan, Skudai	10362932	154236	1	9
+Sushi King	Lot F&B 3, Mentakab Mall, 1, Jln Star City 1	10233181	347061	1	9
+Sushi King	Parcel L1-20(A), Star Mega Mall, Jalan Tunku Abdul Rahman, Sibu	11186295	230413	1	9
+Dzi Kingdom	The Boulevard Office Mid Valley City, Lot S-017, Lingkaran Syed Putra, Bandar Kuala Lumpur	10167804	311928	33	9
+King Grill	No. 12-G Suria Jelutong, Jalan Bazar U8/99, Shah Alam	10153913	309803	1	9
+Kingsbee Academy	9-1, Jalan Puteri 4/7a, Puchong	10161394	301833	10	9
+Pho King	153, Jalan SS 2/6, Petaling Jaya	10161713	311677	1	9
+Burger King Malaysia	L1-11 Level 1 Tropicana City Mall 3, Jalan Ss20/27, Petaling Jaya	10162695	313070	3	9
+Burger King Malaysia	2 Jalan Persiaran Jalil 8, Petaling	10167328	305217	3	9
+Ribs King	29, Jalan 20/7, Petaling Jaya	10162598	310964	1	9
+Espira Kinrara	Jalan Kinrara 6, Puchong	10165361	303790	4	9
+Kin Thai	No 66, Jalan Hujan Rahmat 3, Petaling	10167230	307173	1	9
+Vista Kinderworld	Nursery Lot Club House A, Vista Komanwel A, Jalan Jalil Perkasa 19, Petaling	10168496	306030	10	9
+Apple King	19-23,Jalan Berjaya Baru 3, Taman Berjaya Baru, Kajang	10178194	298399	10	9
+The Kingdom Fitness	1st Floor, 62, Lorong Seri Alma, Bukit Mertajam	10048612	533154	24	9
+Delima Kinta Sdn Bhd	10853 Jalan Simpang-Taiping, Asam Kumbang	10072364	483302	33	9
+Kingsmen Barbershop	Lot 2-07A, Intermark Mall, 348, Jln Tun Razak, Bandar Kuala Lumpur	10172010	316156	33	9
+Books Kinokuniya	391 Orchard Rd,  04-20 / 20A / 20B / 20C, Singapore	10383432	130298	33	9
+Fook Kin	111 Killiney Rd, Singapore	10383871	129806	1	9
+The Kind Bowl	71 Killiney Rd, Singapore	10383936	129878	1	9
+Kingdomcity Ipoh	B1-01, 16, Jalan Chung Thye Phin, Ipoh	10108700	458853	9	9
+Bethesda Kindergarten	601 Ang Mo Kio Ave 4, Singapore	10383746	137458	9	9
+Kin Hoi	6 Holland Cl,  01-36 Block 6, Singapore	10379559	130712	1	9
+Ginkyō by Kinki	Willyn Ville, 1 Holland Ave, Singapore	10379671	131220	1	9
+Kingdomcity Singapore	17 Stamford Rd, Singapore	10385127	129350	9	9
+King and the Pawn	17 Purvis St,  01-01, Singapore	10385548	129633	2	9
+Tomahawk King	322G Changi Rd, Singapore	10390771	131793	1	9
+Kingwood Hotel	No.12, Lorong Lanang 4, Sibu	11183252	228359	4	9
+Sushi King E-Gate	Lot G12 & G13, Ground Floor, E-gate, 1, Lebuh Tunku Kudin 2, Gelugor	10031548	537615	1	9
+Kin Ryu Tei	No.3, Jalan SS 15/5a, Subang Jaya	10159270	307886	1	9
+Bayou Diner • Kinrara	51, Jalan BK 5a/2, Puchong	10164558	304649	1	9
+Kuen Cheng Kindergarten	Jln Syed Putra, Bandar Kuala Lumpur	10169150	313022	10	9
+Lok Lok king	291, Lorong Peremba, Alor Setar	10035219	610332	1	9
+Mie Ayam King	47B, Jln Raja Alang, Bandar Kuala Lumpur	10170174	316371	1	9
+D’ Pets Kingdom	8, Lebuh Satu, Pusat Perdagangan Greentown, 30450 Ipoh, Perak	10109712	460045	33	9
+Kinabalu Pine Resort	Locked Bag 15, Ranau	11657959	598204	4	9
+Tapa King Singapore	304 Orchard Road, B1,  038 Lucky Plaza, Singapore	10383388	130448	1	9
+KIND Hearing Singapore	302 Orchard Rd, Singapore	10383483	130410		9
+Kintamani Indonesian Restaurant	405 Havelock Rd, Level 3 Furama Riverfront, Singapore	10383596	128770	1	9
+Burger King IMM	2 Jurong East Street 21,  01 - 51, Singapore	10374710	133496	3	9
+Burger King Corporation	302 Tiong Bahru Rd,  01-106, Singapore	10382762	128618	3	9
+Burger King Clementi	3155 Commonwealth Avenue West,  B1-30/31, The Clementi Mall, Singapore	10376434	131494	3	9
+Kind Kones - Forum	583 Orchard Rd,  B1-27, Singapore	10382857	130613	33	9
+Kings Cart Coffee	5 Bishan Pl, Level 1, Singapore	10384871	134984	2	9
+Kinki Restaurant and Bar	70,  02-02 Collyer Quay, Customs House, Singapore	10385326	128248	1	9
+Kinnari Thai Cuisine	201 Joo Chiat Rd,  01-01, Singapore	10390078	131171	1	9
+Bethesda Katong Kindergarten	2 La Salle St, Singapore	10391819	131677	10	9
+Kingsoon Tyre & Battery	11, 13, 15, Jalan Tanah Putih, Kuantan	10331705	379594	28	9
+Rice King Saradise	93350, Saradise kuching Saradise, Ground Floor, Lot 42, Block D1	11036246	150497	1	9
+TYREPLUS - Kintrac Tyres	No. 18A&18B, Ground Floor, Jalan Kampung Datu, Sibu	11182110	229434	28	9
+Kingsley Hotel Miri	Jalan Sylvia, Miri	11399124	439721	4	9
+Burger King Putatan	BT 6, Jln Putatan	11604865	589788	3	9
+Sheraton Kota Kinabalu	Jalan Albert Kwok, Kota Kinabalu	11607291	597769	4	9
+Hilton Kota Kinabalu	Jln Tunku Abdul Rahman, Kota Kinabalu	11607373	597474	4	9
+Hyatt Regency Kinabalu	Jalan Datuk Salleh Sulong, Kota Kinabalu	11607495	598507	4	9
+Kinabalu Daya Hotel	Jalan Pantai, MY Sabah Kota Kinabalu MY Sabah Kota Kinabalu	11607676	598498	4	9
+HSBC Kota Kinabalu	56, Jalan Gaya, Kota Kinabalu	11607840	598643	12	9
+Dreamtel Kota Kinabalu	5, Jalan Padang, Kota Kinabalu	11607642	598035	4	9
+Kingston Executive Hotel	Tb.4703, Jalan Haji Karim, Tawau	11788995	424644	4	9
+Sushi King Sandakan	211, Lor Prima 4, Sandakan	11807279	585628	1	9
+Burger King Sri Andalas	No. 42 (GF), Jalan Sri Sarawak 18, Klang	10144402	301611	3	9
+Burger King Subang Skypark	Lot G32B (Ground Floor, Sultan Abdul Aziz Shah Airport, SkyPark, Shah Alam	10155386	313312	3	9
+Burger King Sunway Mentari	GF, No.1, Jalan PJS 8/5, Petaling Jaya	10161185	307483	3	9
+Burger King Evo Mall	Unit No. G.08 & External, Seating (Alfresco) Evo Mall, 9, Jln Medan, Bandar Baru Bangi	10175543	296254	3	9
+Burger King Aeon Nilai	Lot S26 (Second Floor), Aeon Mall Nilai 2, Persiaran Pusat Bandar	10179105	281806	3	9
+Burger King Caltex Cheras	Lot 27681 & 27682, Batu, 6, Jln Cheras, Kuala Lumpur	10174224	308591	3	9
+Kinta Riverfront Hotel & Suites	Jalan Lim Bo Seng, Ipoh	10107886	460226	4	9
+Burger King Bukit Minyak	No. 2 (Ground Floor), Tingkat, Jalan Bukit Minyak 9, Bukit Mertajam	10044689	532809	3	9
+Burger King Design Village	733, Jalan Cassia Barat 2, Simpang Ampat	10043789	524374	3	9
+Kinme Sashimi & Grill Bar	26, Jalan Medan Setia 2, Kuala Lumpur	10165323	314904	1	9
+Kingkong Ramen Raja Uda	12, Jalan Raja Uda, Butterworth	10037943	541514	1	9
+SMK King Edward VII	Jalan Stesen, Taiping	10073534	485627	10	9
+Kin San Kichi Japanese Restaurant	16, Jalan 27/70a, Kuala Lumpur	10164919	316218	1	9
+Burger King Puncak Alam	Jalan Persiaran Puncak Alam 6	10144985	323340	3	9
+Burger King Sri Gombak	No. 6 (GF, Jalan SG 1/5, Batu Caves	10169751	323725	3	9
+Burger King Setapak Central	No. 67, Lot No. G-37, Ground Floor, Setapak Central, Jln Taman Ibu	10172023	320572	3	9
+King Edward VII Hall	1A Kent Ridge Rd, Singapore	10378100	129247	4	9
+Copthorne King's Hotel Singapore	403 Havelock Rd, Singapore	10383673	128840	4	9
+Burger King Ipoh Parade	Ground Floor, Ipoh Parade, 105, Jalan Sultan Abdul Jalil	10108977	459519	3	9
+Ramen Keisuke Tori King	100 Tras St,  03 - 15, Singapore	10384365	127458	1	9
+Burger King Wisteria Mall	598 Yishun Ring Rd,  01-31/32 Wisteria Mall, Singapore	10384090	141830	3	9
+Ramen Keisuke Tonkotsu King	Paya Lebar Sq, 60 Paya Lebar Rd, Singapore	10389272	131890	1	9
+Kin Tub Thai Mookata	51 Boat Quay, Singapore	10384928	128716	1	9
+Burger King Plaza Singapura	68 Orchard Rd,  B1-11 Plaza Singapura, Singapore	10384528	130048	3	9
+King George's Music Academy	342A King George's Ave, King George's Building, Singapore	10386229	131020	10	9
+Burger King Marsiling Mall	4 Woodlands Street 12,  02-01 Marsiling Mall, Singapore	10377972	143340	3	9
+Burger King Loyang Point	258 Pasir Ris Street 21,  01-23 Loyang Point, Singapore	10396415	136669	3	9
+Burger King (Waterway Point)	83 Punggol Central,  01-26 Waterway Point East Wing, Singapore	10390218	140668	3	9
+Burger King Batu Pahat	PT 2308, HS(D) 2991, Jalan Bukit Pasir, Bandar Penggaram, Batu Pahat	10293919	186692	3	9
+Sushi King Vivacity Megamall	Lot L3-023, Vivacity Megamall, Jalan Wan Alwi, Kuching	11036867	152646	1	9
+TYREPLUS - Kintrac Tyres (Am)	Lot 3585, Sublot 40, Lot 44, Ground Floor, Jalan Wong King Huo, Sibu	11184338	229154	28	9
+Burger King Plaza Merdeka	G-43-45, Ground Floor, Plaza Merdeka Shopping Centre, 88 Pearl, Kuching	11034372	155845	3	9
+Gleneagles Hospital Kota Kinabalu	Block A 1, Riverson@Sembulan, Kota Kinabalu	11606451	596809	5	9
+Raia Hotel Kota Kinabalu	88832, Jalan Sembulan Lama, Kota Kinabalu	11606873	596468	4	9
+Drip @ Hilton Kota Kinabalu	Jln Tunku Abdul Rahman, Kota Kinabalu	11607363	597474	2	9
+Hyatt Centric Kota Kinabalu	18, Jln Haji Saman, Kota Kinabalu	11607835	598763	4	9
+The Palace Hotel Kota Kinabalu	No 1, Jalan Tangki, Kota Kinabalu	11607579	597291	4	9
+King Park Hotel Tawau	Jalan Haji Karim, Tawau	11788948	424648	4	9
+Harley-Davidson Kota Kinabalu	Maestro Square, No. 5, Lrg, Jln Tongkuzu, Kota Kinabalu	11611785	598689	33	9
+Burger King Langkawi International Airport	Langkawi International Airport, Padang Mat Sirat Pulau Langkawi	9973191	634265	3	9
+Burger King Sunway Pyramid Oasis	Unit No. F1.87A & F1.90, First Floor, Shopping Center, 3, Jalan PJS, Subang Jaya	10160559	307242	3	9
+T&L Bakery • Cafe • Bandar Kinrara	Block D, Ground Floor, 13, Jalan BK 5A/2B, Puchong	10164572	304718	2	9
+Kings Hall Cafe @ Sec 13	5, Jalan 13/2, Petaling Jaya	10164011	311450	2	9
+Burger King Trillium Sg Besi	Medan Niaga Tasik Damai, 1-G, Jalan Tasik Utama 8, Petaling	10170940	306151	3	9
+Burger King Petronas MRR2 Ampang	Lot PT 8882 HS (D) 108175, Jalan Lingkaran Tengah 2 (MRR2), Mukim, Ampang	10174268	314154	3	9
+Burger King Quill City Mall	Lot No. LG-08, Quill City Mall, 1018, Jln Sultan Ismail, Bandar Kuala Lumpur	10170028	315945	3	9
+Burger King Sembawang Shopping Centre	604 Sembawang Rd,  01-24/25/26 Sembawang Shopping Centre, Singapore	10382512	144202	3	9
+Burger King JB City Square	M1-06, Level 1, Johor Bahru City Square, 106 1	10376379	146141	3	9
+Kin Kao Mai Thai Restaurant	50 Punggol E, Singapore	10391771	139360	1	9
+Burger King Terminal 4 Departure	10 Airport Boulevard, Changi Airport Terminal 4 Departure/Check-In, Singapore	10398367	133844	3	9
+TYREPLUS - Kintrac Auto Service (SJ) Sdn Bhd	Lot 1228, Block 1, Menyan Land District, Sibu Jaya	11197935	223901	28	9
+Pan Borneo Hotel Kota Kinabalu	One Place Mall, Lorong Putat 3, Putatan	11604762	589182	4	9
+Klinik Kesihatan Ibu & Anak Kinarut	Jalan Kinarut Spur, Papar	11603745	582969	5	9
+ibis Styles Kota Kinabalu Inanam	1 Lorong Inanam Baru 4, Kota Kinabalu	11613956	599381	4	9
+Regus - Kota Kinabalu, Suria Sabah	1 Jalan Tun Fuad Stephens, Kota Kinabalu	11607690	598718		9
+Mercure Kota Kinabalu City Centre	41, Jalan Gaya, Kota Kinabalu	11607958	598832	4	9
+King Park Hotel Kota Kinabalu	Jalan Masjid Lama, Kota Kinabalu	11607610	597803	4	9
+Church Of Christ The King Sungai Petani (1925)	115, Jalan Kolam Air, Sungai Petani	10048943	564984	9	9
+TGV Cinemas AEON Mall Kinta City	2, Jalan Teh Lean Swee, Ipoh	10111806	461392	25	9
+Burger King Kebun Baru Community Club	216 Ang Mo Kio Ave 4,  01-01 Kebun Baru Community Club, Singapore	10383730	137326	3	9
+Ramen Keisuke Tonkotsu King Four Seasons	158 Rochor Rd, Singapore	10385535	130101	1	9
+Kings Green Hotel City Centre Melaka	Jalan Tun Perak, Melaka	10224418	220902	4	9
+TYREPLUS - Kintrac One Stop Services Centre Sdn Bhd	Lot 5365 Jalan Laksamana Cheng Ho, Kuching	11034608	152326	28	9
+Rooftop Bar & Grill @ Hilton Kota Kinabalu	Level 11, Jln Tunku Abdul Rahman, Kota Kinabalu	11607346	597532	1	9
+Level Up Fitness - City Mall, Kota Kinabalu	1 Lorong Lintas Square, Kota Kinabalu	11609711	596127	24	9
+Holiday Inn Express Kota Kinabalu City Centre	No.1, Jalan Tunku Abdul Rahman, Sabah, Kota Kinabalu	11607356	596812	4	9
+Holiday Inn Express Kota Kinabalu City Centre	No.1, Jalan Tunku Abdul Rahman, Sabah, Kota Kinabalu	11607417	597423	4	9
+Lau King Howe Hospital Memorial Museum Public Toilet	Jalan Lau King Howe, Sibu	11182181	229117	21	9
+Kinderland	8, Jalan Temenggong, Batu Pahat	10292858	185527	10	9
+Kinmizu	17, Lorong 20, Sungai Pasir	10048906	563033	1	9
+Kinsahi	T-054, Johor Bahru	10377745	150183	1	4
+Kinara	57 Boat Quay, Singapore	10384927	128733	1	9
+Kindercampus	12 Sommerville Walk, Singapore	10387032	134483		9
+Kinex	11 Tanjong Katong Rd, Singapore	10389461	131487	19	9
+Burger King	22, Jalan SPU 1, Jenjarom	10158214	295174	3	9
+Burger King	BURGER KING-Hap Seng Business Park, 12 Persiaran Perusahaan, Shah Alam	10154131	305096	3	9
+Burger King	Restoran No. 1 Lot. No. 2, Persiaran Setia Impian, Bandar Setia Alam, Shah Alam	10144433	310172	3	9
+Burger King	1 Utama Shopping Centre, Lot LG312, Lower Ground Floor, 1, Lebuh, Petaling Jaya	10161497	315110	3	9
+Burger King	Lot G-5, G-6 & G-7, Block A, Bangi Gateway Shopping Complex, Section, Bandar Baru Bangi	10176521	293366	3	9
+Burger King	90 Jalan Cochrane, Bandar Kuala Lumpur	10172346	313410	3	9
+Burger King	Shell, 1, Persiaran Sungai Buloh, Petaling Jaya	10156932	316601	3	9
+Burger King	LG-11 & LG-12 (LG, 100, Jalan Putra, Bandar Kuala Lumpur	10169281	316613	3	9
+Burger King	63 Jurong West Central 3,  B1-54/55 Jurong Point Shopping Centre	10370523	133881	3	9
+Burger King	1 Lower Kent Ridge Rd,  03-11, Singapore	10378452	129384	3	9
+Burger King	3 Northpoint Drive Yishun Town Square,  01-03	10383596	142674	3	9
+Burger King	Lot A, One Suria, Jalan Sultan Ahmad Shah, Bandar Indera Mahkota, Kuantan	10330304	383665	3	9
+Burger King	Lot 58/59 Ground Floor, Block G, Plaza 333, Lorong Plaza, 333-7	11607699	592351	3	9
+Burger King	E-35-G, Block E, Pavilion Bundusan, Jalan Bundusan, Penampang	11609425	592889	3	9
+Sushi King	Lot G21, Ground Floor, Bukit Raja SC, AEON Mall, Persiaran Bukit Raja, Kapar	10147236	306070	1	9
+Sushi King	LG-22, Setia City Mall.7 Persiaran Setia Dagang, Bandar Setia Alam, Shah Alam	10146075	310853	1	9
+Sushi King	Lot F06, First Floor, Aeon Shah Alam, No. 1, Jalan Aquatik 13/64	10154857	307664	1	9
+Sushi King	Lotus's Hypermarket Puchong, Lot 16 & 16A, Ground Floor, Jalan Bandar	10161583	303485	1	9
+Sushi King	Lot. 10, Grd Floor, Lotus's Hypermarket Klang No. 1, Jalan Batu 2½	10144063	300589	1	9
+Sushi King	Lot 63, First Floor, Mitsui Outlet Park KLIA, Persiaran Komersial, Kuala Lumpur International Airport	10167750	277897	1	9
+Sushi King	SC, Lot LG-06, LG Floor, AEON Mall Taman Equine, Seri Kembangan	10167442	299465	1	9
+Sushi King	Shopping Centre, Aeon Cheras Selatan, Lot G38, Ground Floor, Lebuh	10176477	303313	1	9
+Sushi King	S21, Second Floor, Aeon Mall Jalan Rozhan, Bukit Mertajam	10047807	532046	1	9
+Sushi King	Lot F68 & F69, 1st Floor, SC, AEON Mall, No. 2, Susuran Stesen 18, Ipoh	10107119	454525	1	9
+Sushi King	Lot G27 & G28, Amanjaya Mall, Sungai Petani	10050895	567410	1	9
+Sushi King	Signature Food Court Suria KLCC, Kuala Lumpur City Centre, Bandar Kuala Lumpur	10171257	315732	1	9
+Sushi King	Jalan Mamanda 5, Ampang	10174990	315854	1	9
+Sushi King	4F-32, Paradigm Mall, Skudai Hwy, Johor Bahru	10368601	151555	1	9
+Sushi King	Lot S35, 2nd Floor, Aeon Mall, Tebrau	10373396	156433	1	9
+Sushi King	Kluang Town G-17, Ground Floor, Kluang Mall, Jalan Rambutan, Johor	10332056	203982	1	9
+Sushi King	Jambatan, Lot S46, Second Floor, AEON Mall Kota Bahru Kampung Sireh, Kota Bharu	10223064	610940	1	9
+Sushi King	Lot No. 53, 53a, 55 & 56, Level 2, East Coast Mall, Jalan Putra, Kuantan	10332628	381763	1	9
+Sushi King	The Spring Lot No. G40A, Food Bazaar, Ground Floor, Q5A, Kuching	11035828	153554	1	9
+Sushi King	16 Jalan Tun Ahmad Zaidi Adruce, Kuching	11033743	152658	1	9
+Sushi King	Lot G65, Ground Floor, Bintang Plaza Shopping Complex Lot 1264, Block, Miri	11399339	439690	1	9
+Sushi King	KK Times Square, Phase 2, Off, 1, Kota Kinabalu	11606654	596981	1	9
+Kind Kones	Lorna Jane Bangsar Village 2 Store, 1 Jalan Telawi, Kuala Lumpur	10165356	315031	33	9
+Krisaliz Kindergarten	No 2 & 4, Lorong Rahim Kajai 12, Kuala Lumpur	10162178	315583	10	9
+Madeleine Kindergarten	6, Jln Othman, Petaling Jaya	10165266	308679	10	9
+Kota kinabalu	Jalan Kampung Air 2, Kota Kinabalu	11607474	597886	4	9
+Kindori Moments	Lot. 1748, 10 & 10A, Medan Ramah, Petaling	10168394	307805	33	9
+Kingsbee Preschool	200, Jalan Midah Besar, Kuala Lumpur	10172887	309428	10	9
+Brainyland Kindergarten	15, Lorong Sepakat 1, Bukit Mertajam	10047869	535015	10	9
+Fruit King	1420, A9, Kampung Permatang Tok Mamat, Parit Buntar	10049073	512993	1	9
+Kin Gyu	1st Floor, No.8, Jalan 24/70a, Kuala Lumpur	10165089	316340	1	9
+King Patin	Persiaran 2, Bandar Baru Selayang, Selayang, Kuala Lumpur, Batu Caves	10165334	325687	1	9
+King Aroi	No 9, Jalan Bintang, Tanjung Malim	10151937	367926	1	9
+Kinta Village	Hojb Kinta City Shopping Centre, 2 Jalan Teh Lean Swee, Ipoh	10111792	461367	1	9
+Books Kinokuniya	200 Victoria St,  03-10 Bugis Junction, Singapore	10385568	129942	33	9
+Kinder Clinic	290 Orchard Rd,  07-02/03 Paragon, Unit, Singapore	10383567	130355	5	9
+Kinderland Ipoh	40, Jalan Kelab Golf, Ipoh	10111246	459355	10	9
+Kinder Labz	4, Jalan Woodward, Ipoh	10110162	459465	10	9
+Biscuit King	130 Casuarina Rd, Singapore	10382800	137696	33	9
+Heartfield Kindergarten	31 Balmoral Rd, Singapore	10383388	131706	10	9
+Kingdom Spa	893 Bukit Timah Rd, Singapore	10379054	133306	33	9
+King's Pool	51 Ang Mo Kio Ave 3,  03-01, Singapore	10384717	136941		9
+Kinnokura Izakaya	85, Jalan Harimau Tarum, Johor Bahru	10376523	148435	1	9
+UNikids Kindergarten	2817-A, Jalan Che Su, Kota Bharu	10223683	612689	10	9
+The King's Curry	Ground Floor, Lot 353, 354 & 355, Jln Rumbia, Kuching	11035738	155769	1	9
+King's Trioplex	L2 , Bangunan Sarawak House, Jln Kampung Nyabor, Sibu	11183016	228938	25	9
+The Animal Kingdom	Ground Floor Lot 457, 458, 459, Section.10 Jalan Nanas, Lorong Nanas, Kuching	11033669	154989	33	9
+SMK Kinarut	Jln Pengalat Lok Kawi, Papar	11603594	582977	10	9
+Tarap Kinabalu	LOT 2 , BAYUMAS, JALAN INANAM, 118. PH3, Jln Nountun, Kota Kinabalu	11612920	598194		9
+The Hill Kinabalu	The Hill Kinabalu, KM 0.8, Jalan Kampung Semuruh, PINAUSUK	11659778	597107	4	9
+3Q MRC Kindergarten	52, Persiaran Mahsuri 2/4, Bayan Lepas	10027943	532489	10	9
+QQ Kindergarten and Nursery	1, Gerbang Kurau, Perai	10039057	538855	10	9
+Master Bee Kinderland	5, Batu Maung Hwy	10028249	528520	10	9
+Little Caliphs Kindergarten	69, Jln Trengganu, George Town	10030856	540455	10	9
+Sushi King Kangar	Ground Floor, No 26, Kompleks Niaga PKENPs, Jalan, Utan Aji	10019573	643324	1	9
+Kingsley International School	Kingsley Hills Putra Height, 19 Jalan Kingsley 1, Subang Jaya	10157870	300519	10	9
+Kinderland Preschool USJ	No. 2, Jalan USJ 11/4P, Subang Jaya	10157671	304740	10	9
+Brain Champs Kindergarten	60, Jalan BU 1/9, Petaling Jaya	10161112	313989	10	9
+Kindlehouse Dental Clinic	RA-G-3 & RA-1-3 Eve Suite, Jalan PJU 1A/41, Petaling Jaya	10159122	311285	6	9
+Icon Dental Kinrara	16, Jalan BK 5a/3b, Puchong	10164493	304911	6	9
+Klinik Sri Kinrara	5 Jalan BK 5A/2, Puchong	10164441	304757	5	9
+Caltex Taman Kinrara	Jln TK 4/5, Puchong	10164139	306401	14	9
+Kedai Makanan Kinrara	2 Jalan TK 1/11D, Puchong	10164764	306436	1	9
+Perodua Service Kinrara	No. 25, Jalan BK 1/18, Puchong	10165907	305751	27	9
+Kinjo Yakitori Bar	34, Jalan Lazat 2, Petaling	10167992	307763	1	9
+King's International School	B1-G, Block B, Jalan Haruan 5/8 Oakland Commercial Centre 2, Rasah	10191949	270173	10	9
+Durian King TTDI	179, Jalan Wan Kadir, Kuala Lumpur	10162932	313879	1	9
+First Kids Kindergarten	16 Jalan Pudu, Bandar Kuala Lumpur	10170058	314620	10	9
+May King 美景淋面	38, Jln Yew, Bandar Kuala Lumpur	10171638	313360	1	9
+Yuen Kids Kindergarten	31, Lintang Sungai Pinang, Jelutong	10031995	540263	10	9
+Kinta Futsal Club	339-345, Lrg Kinta, George Town	10032705	541605		9
+King Living Bangsar	No. 61 Jalan Maarof Taman, Bangsar	10167310	312964	33	9
+TICP Kindergarten & Nursery	225 & 226, Lorong Rambai 6, Taman Rambai 3, 225/226, Lorong Rambai 6, Keladi	10055477	539190	10	9
+Kinta Social Club	88, Jalan Silibin, Ipoh	10106527	460558		9
+Edney Kindergarten Bertam	36, Persiaran Seksyen 2/6, Kepala Batas	10047468	551916	10	9
+Udang King Cafe	Restaurant Udang King, 1 Jalan Kiara, Batu	10165421	317229	1	9
+Kin Kin Restaurant	40, Jln Dewan Sultan Sulaiman 1, Bandar Kuala Lumpur	10169822	316078	1	9
+Sushi King Gombak	G-101, Jalan Prima SG 3/2, Batu Caves	10170027	323842	1	9
+Broasted Chicken King	G-03, DATARAN JELATEK, Jln Jelatek, Ampang	10173491	317524	3	9
+Vape Kingdom Genting	Jalan jati 2, BANDAR GOHTONG JAYA, Bentong	10177447	338699	33	9
+Chirashi King Kong	9 Raffles Boulevard,  02-17, Millenia Walk, Singapore	10385960	129270	1	9
+Soul Kind Cafe	242 Jurong East St 24, Singapore	10374279	134179	1	9
+Kin Ba Ba	737 Havelock Rd, Singapore	10382757	128951	1	9
+My Little Kingdom	1 W Coast Dr,  01-05 NEWest, Singapore	10375739	131601	10	9
+KIN Veterinary Clinic	780 Upper Bukit Timah Rd, Singapore	10376330	137267	33	9
+Burger King HillV2	4 Hillview Rise,  01-06/07 Hillv2, Singapore	10376458	136321	3	9
+Kinsahi Japanese Restaurant	Lot 3F-18, 3rd Floor, Paradigm Mall Johor Bahru, Skudai Hwy	10368530	151545	1	9
+The Treehouse Playschool and Kindergarten	82 & 86, Jln Wijaya, Johor Bahru	10375661	148231	10	9
+Kindred Family Clinic	63 Kallang Bahru  01-435 Kallang Bahru Ville, Singapore	10386867	132113		9
+Kindred Family Clinic	494 Tampines Street 45,  01-02, Singapore	10395575	136281		9
+Church of Christ the King	2221 Ang Mo Kio Ave 8, Singapore	10385249	136194	9	9
+Zion Bishan Kindercare	4 Bishan St. 13, Singapore	10385466	134726	10	9
+Fisher Kings Grill	10 Paya Lebar Rd,  03-25 PLQ Mall, Singapore	10389245	131762	1	9
+Kindergarten Sri Pelangi	2, Jalan Mutiara Emas 3/11, Tebrau	10378306	156168	10	9
+King Spa & Massage	150, 152, Jalan Sri Pelangi, Johor Bahru	10377482	147909		9
+King Spa & Massage	42, Jalan Pingai, Johor Bahru	10377387	148249	33	9
+Burger King KINEX	11 Tanjong Katong Road,  01-42/43/44, KINEX, Singapore	10389455	131495	3	9
+Kin by The Daily Fix	Jaya, 1, Jln KLJ 9, Melaka	10223088	219941	2	9
+King of Grill Muar	510 kampung temiang J24, 84000, Muar	10258403	208791	1	9
+Sushi King Boulevard	Ground Floor, Boulevard Shopping Mall, G-B-7B & G-B-8, 12, Jalan, Kuching	11033597	150930	1	9
+BBQ King Seafood	Ground Floor, Lot 10587, Block, 16, Jalan Song, Kuching	11035986	151953	1	9
+Kingwood Hotel Mukah	Lot 1004, Setia Raja Boulevard, Mukah	11209099	289370	4	9
+King Hu Restaurant	Lot 3, Jalan Pinang, Kota Kinabalu	11605603	595386	1	9
+Restoran Juara Kinarut	BLOK B2 LOT 20 & 21 GROUND FLOOR KINARUT, Papar	11604362	583073	1	9
+Sushi King ITCC	Lot G12 & G28, Ground Floor, ITCC Shopping Mall, ITCC Penampang Jalan	11609129	591015	1	9
+IPD Kota Kinabalu	Jalan Tunku Abdul Rahman, Kota Kinabalu	11607138	597163	22	9
+Storytel Kota Kinabalu	Unit 3.15, 3rd Floor, Star City North Complex, Asia City, Kota Kinabalu	11607256	597501	4	9
+Kinabalu Animal Clinic	Lot 6, Lorong Durian 3, Kian Yap Industrial Estate, Kota Kinabalu	11612847	598892	33	9
+Sushi King Tawau	No.15 & 16, Ground Floor, Lot B3 & B4, 1 Arena (Pusat Komersil BDC), Tawau	11791839	425870	1	9
+Kingfisher Veterinary Clinic	GROUND FLOOR, BLOCK D, NO 22-0, 6, Lorong Plaza Kingfisher, Kota Kinabalu	11612348	601629	33	9
+Premier Polyclinic Kingfisher	21 Lorong Riverside Plaza 1, Kota Kinabalu	11612070	601792		9
+Ocean King Seafood	Blok V, Lot 34, 35, 36 & 37, 2, Lorong Avenue 3, Sandakan	11805167	586480	1	9
+Kinabatangan Wetlands Resort	Kinabatangan	11843686	571281	4	4
+Kinabalu National Park	Ranau	11654214	600565	20	4
+Celyn Resort Kinabalu	Jalan Semuruh Kinoundusan, Ranau	11659199	596289	4	9
+D'Kingdom Kinderland Relau 1	27, Hilir Paya Terubong 1, Bayan Lepas	10027758	533162	10	9
+Burger King Rantau Panjang	No. 5557, Ground Floor, Jln Rantau Panjang/KU4, Kampung Rantau, Kapar	10141249	307058	3	9
+Burger King USJ Taipan	No. 23 (Ground Floor, Jalan USJ 10/1f, Subang Jaya	10158311	304873	3	9
+King Henry VIII College	Persiaran Bestari, Cyberjaya	10163847	291541	10	9
+Sushi King Tropicana Garden	Lot CC-36, Concourse Floor, Tropicana Gardens Mall No:, 2A, Persiaran, Petaling Jaya	10159491	314900	1	9
+SK King George V.....5	Km 4, Jalan Kuala Pilah, Seremban	10197176	272858	10	9
+King's Char Kuey Teow	402 4, Jalan Pantai, Si Rusa	10184022	249506	1	9
+Burger King R&R Seremban	Lot D, Faber Building, Kawasan Rehat Dan Rawat Seremban (Arah Utara), Labu	10184602	275668	3	9
+Bandar Kinrara Welcome Centre	Jalan BK 5a/1, Puchong	10164528	305034		9
+Star Grocer Taman Kinrara	48-52, Jalan TK 1/11c, Puchong	10164681	306255	17	9
+Kingz Auto Grooming Centre	33 , Jalan Kencana 15 , Taman Kencana, Pandan Indah	10174944	311971		9
+Sushi King Lalaport BBCC	LG1-10, LaLaport Kuala Lumpur, Mitsui Shopping Park, 2, Jln Hang Tuah, Bandar Kuala Lumpur	10170764	314115	1	9
+Sushi King Auto City	Highway Auto-City 1833-G1 Jalan Perusahaan, Lebuhraya Utara - Selatan, Perai	10042917	533721	1	9
+Little Bell Montessori Kindergarten	20&22, Lorong Impian 3, Bukit Mertajam	10047894	531620	10	9
+Little Bell Montessori Kindergarten	Little Bell Montessori Kindergarten, 17, Jalan Bagan 33, Butterworth	10038406	540876	10	9
+Embassy of the Hashemite Kingdom of Jordan	No. 2, Jalan Kedondong Off Jalan Ampang Hilir	10174270	315662		9
+Sushi King Sunway Carnival	LG-02A, LG Floor, Sunway Carnival Mall, 3068, Jalan Todak, Seberang Jaya	10039811	539970	1	9
+King Kong Western Delight	16&18, Lorong Teras Jaya 2, Butterworth	10038979	543438	1	9
+Kind Kones Bangsar Village	F.29 Level 1, Bangsar Village, 1, Jalan Telawi 1, Kuala Lumpur	10167083	312928	33	9
+金华楼海鲜大酒家 Restoran Kin Wah	1 Jalan Mas 3, Ipoh	10105364	457940	1	9
+华仔芒果园 Sekinchan Mango King	248, Lorong Empat, Sekinchan	10113934	352791	33	9
+Sushi King AEON Rawang	Lot G45, Ground Floor, AEON Rawang Shopping Centre.1 Persiaran	10153563	331542	1	9
+Vape Kingdom Kepong (HQ)	Lot SB 39&40, Level LG1, Lotus Kepong, Jalan 7A/62A, Batu	10163309	319298	33	9
+Sushi King Selayang Mall	G.26A & G.26B, Ground Floor, Selayang Mall, 18-19, Jalan SU 9, Batu Caves	10164389	323718	1	9
+AEON Mall Kinta City	2, Jalan Teh Lean Swee, Off, Jalan Sultan Azlan Shah Utara, Ipoh	10111877	461368	19	9
+Sushi King Ipoh Parade	Lot G22, Ground Floor, Ipoh Parade, 105, Jalan Sultan Abdul Jalil	10108991	459580	1	9
+Ar-Raudhah Mosque Kindergarten	Masjid Ar-Raudhah, 30 Bukit Batok East Ave 2, Singapore	10375585	135175	8	9
+Ramen Keisuke Tonkotsu King	Orchid Hotel, 1 Tras Link, Singapore	10384407	127670	1	9
+Embassy of the Kingdom of Belgium in Singapore	79 Robinson Rd,  25-01, Singapore	10384772	127685		9
+Burger King Marina Square	6 Raffles Boulevard, Marina Square 02-105 &  02-184/185, 6 Raffles, Singapore	10385646	129194	3	9
+Burger King Suntec City	3 Temasek Blvd,  03 - 371, Singapore	10385976	129509	3	9
+Burger King Kitchener Complex	809 French Rd,  01-31 Kitchener Complex, Singapore	10386242	130828	3	9
+Sushi King Jusco Tebrau	Tebrau	10379594	154919	1	4
+泥鳅王 Catfish King（好运肉骨茶）	2 Jalan Dedap 4, Johor Bahru	10380579	154073	1	9
+Kings Cart Coffee Factory	328 Joo Chiat Rd,  01-05, Singapore	10390246	130913	2	9
+Ramakrishna Mission Sarada Kindergarten	179 Bartley Rd, Singapore	10387952	134366	10	9
+Sushi King The Summer Mall	Parcel No. G43, Sublot 1396-1402 & Lot 108, The Summer Shopping Mall, Kota Samarahan	11045847	145506	1	9
+King Ing Hotel Mukah	1, Jalan Boyan, Mukah	11209512	289829	4	9
+Cititel Express Kota Kinabalu	13 Jalan Singgah Mata 1, Kota Kinabalu	11607296	597608	4	9
+Mahkamah Tinggi Kota Kinabalu	The Jesselton Hotel, 69 Jalan Gaya, Kota Kinabalu	11607491	598092		9
+Permai Polyclinics Kota Kinabalu	40 Jalan Pantai, Kota Kinabalu	11607737	598573	5	9
+Burger King Suria Sabah	Lot B-76 (Lower Ground Floor, Suria Sabah Shopping Mall, 1, Jln Tun, Kota Kinabalu	11607798	598782	3	9
+Dewan Bandaraya Kota Kinabalu	1, Jalan Bandaran, Kota Kinabalu	11607555	598174		9
+Padang Merdeka Kota Kinabalu	Jalan Padang, Kota Kinabalu	11607630	598051	20	9
+Kompleks Mahkamah Kota Kinabalu	1 Jalan Kebajikan, Kota Kinabalu	11608152	596579		9
+Masjid Bandaraya Kota Kinabalu	Jalan Pasir, Jalan Teluk Likas, Kota Kinabalu	11610804	599556	8	9
+Perkasa Hotel Mt. Kinabalu	Perkasa Hotel Mt. Kinabalu, Ranau	11657902	597731	4	9
+Burger King Caltex Puchong Permai	Persiaran Puchong Perdana	10159880	300832	3	9
+Klinik Seri Kinrara at Seri Kembangan	No. 28-G, Jln. LP 7/5 , Taman Lestari Perdana, Pusat Bandar Putra, Seri Kembangan	10166708	300795		9
+Sushi King Metro Point Kajang	Lot G20 & G29, Ground Floor, Metro Point, Complex Seksyen 7, Kajang	10179401	299133	1	9
+SMK Seksyen 1 Bandar Kinrara	Jalan Kinrara 3, Puchong	10164323	305136	10	9
+SMK Seksyen 4 Bandar Kinrara	Smk Seksyen 4 Bandar Kinrara, Jalan Kinrara 5a, Puchong	10164659	304574	10	9
+Burger King Residensi UTM KL	Lot 1-24 & 1-25, Residensi @ UTMKL, Jalan Maktab, Setapak	10172187	317157	3	9
+Kids and Kins Child Care Centre	2 Shangri-la Walk, Singapore	10383244	136975		9
+Ramen Kingu House Japanese Restaurant	32 G, Jalan Bestari 7/2, Iskandar Puteri	10366589	148288	1	9
+Burger King @ Tampines North CC	Gongshang Primary School, 1 Tampines St 42, Singapore	10394637	135694	3	9
+Sushi King Batu Pahat Mall	Batu Pahat Mall, Jalan Kluang	10296179	186377	1	9
+Cocoa Kingdom KK Chocolate House	No 1, Lorong Bunga Telur, Kota Kinabalu	11606112	595393		9
+Sushi King City Mall KK	DBKK No. S-1-1 & S-1-2, City Mall, 1st Floor Block A Lorong City, Kota Kinabalu	11609732	596176	1	9
+Bank Negara Malaysia Cawangan Kota Kinabalu	Thain Vun, Jalan Datuk Chong Thian Vun, Kota Kinabalu	11607384	598151	12	9
+TYREPLUS - Kintrac Auto Services (Sabah)	Mile 6.5, Jalan Tuaran, Inanam, Kota Kinabalu	11613251	599295	28	9
+Grand InHotel Kota Kinabalu 应时大酒店	Jalan Nounton, Kota Kinabalu	11613486	599278	4	9
+Kooi Lim Pet Kingdom @ Mega Mendung	5, Jalan Mega Mendung, Petaling	10167247	308395	33	9
+Kin Kin Pan Mee Pandan Indah	4 Jalan Perumahan Gurney, Bandar Kuala Lumpur	10171748	316980	1	9
+Kinta Tin Mining Gravel Pump Museum	Lot 126026, Jalan Batu Karang, Kampar	10114636	432590	21	9
+Kinsahi Japanese Restaurant Aeon Bukit Indah	Lot F09, Aeon Bukit Indah Shopping Centre, 8, Jalan Indah 15/2, Iskandar Puteri	10365606	148229	1	9
+Burger King Marina Bay Link Mall	8A Marina Blvd, B2-03 Marina Bay Link Mall, Singapore	10385360	128091	3	9
+Pek Kio WahKee King Prawn Noodle	D' Cambridge, 60 Cambridge Rd, Singapore	10385036	131603	17	9
+Tropical Villa Kuantan - Deluxe King Room	Kuantan	10334584	382054		4
+Cathay Hotel Kota Kinabalu City Centre	Lot 27 & 28, Block E, Sedco Complex, Jalan Albert Kwok, Kota Kinabalu	11607337	597778	4	9
+SJK (C) Chung Hwa Kota Kinabalu	Jalan Lee Tet Phui, Kota Kinabalu	11607273	597392	10	9
+King Seng Bak Kut Teh Restaurant • 肉骨茶	39g, Jalan Bandar 12, Puchong	10161445	303435	1	9
+Lotus Five Star Seri Kinta Ipoh, Ipoh	Lot 4180N Bangunan Seri Kinta Jalan Sultan Idris Shah, Ipoh	10108015	459735	25	9
+Sushi King Permaisuri Imperial City Mall, Miri	City Mall, GF1A & 1B, Ground Floor, Permaisuri Imperial, Jalan Merpati, Miri	11399064	440114	1	9
+Come N Print- Printing Shop Kota Kinabalu	Jalan Pintas Penampang, Kota Kinabalu	11607668	592788		9
+Coffee Terrace at Shangri-La Rasa Ria, Kota Kinabalu	Pantai Dalit, Tuaran, Kota Kinabalu	11614806	615517	1	9
+Win Seng Furnishing Sdn Bhd – Flooring, Carpets, Vinyl & LVT in Kota Kinabalu	Lot 8, Mile 5 1, 2, Jalan Tuaran, Kota Kinabalu	11611771	598912	33	9
+Hairport Lounge by Cuts Gallery Exchange Hair Salon Kota Kinabalu Sabah	31-1 Lorong Lintas Plaza, Kota Kinabalu	11608957	594708	33	9
+KingYo	Eko Cheras Mall, 693 Jalan Cheras, Kuala Lumpur	10173848	309374	1	9
+Kinderworld	5867-5870C, Jalan Klebang Kecil, Bandar Kuala Lumpur	10171017	314348	10	9
+Kintex	42, Jalan Tago 2, Kepong	10160877	320302	33	9
+KingHub	681 Punggol Dr.,  01-19 Oasis Terraces, Singapore	10391303	140279		9
+Burger King	Ground Floor & M Floor, Wisma 99, Lot P.T. 2811, Jalan Angsa, Taman	10146354	305498	3	9
+Burger King	No. 15, Ground Floor, Jalan Pelapik BU 8/B, Seksyen U8, Bukit	10152675	311464	3	9
+Burger King	Unit No.  LG-129 & 130, Lower Ground Floor, Setia City Mall, No.7	10145897	311079	3	9
+Burger King	E-01-11, Sunway Geo Avenue, Block E, Jalan Lagoon Selatan, Bandar	10160958	306524	3	9
+Burger King	No: 49, Pusat Perniagaan Olive Hill, Jalan BS 1/3, Taman Bukit	10169717	301357	3	9
+Burger King	Lot LG 28/29, Lower Ground Floor, Alamanda Shopping Complex Persint	10171206	293973	3	9
+Burger King	No.4, LG Floor, Palm Mall, Kemayan Square, Jalan Sungai Ujong, 70200	10192284	271960	3	9
+Burger King	Lot No. L2-63A & 65 (Second Floor), Cheras Leisure Mall, Jalan Manis	10174178	309083	3	9
+Burger King	Menara Hap Seng, Jalan Tengah, Bandar Kuala Lumpur	10170720	315297	3	9
+Burger King	Lot 1.103.00 & E1.103.0, Level 1, Elite Pavilion, 168 Jalan Bukit	10171324	314885	3	9
+Burger King	Lot G.22 & G.23 (Ground Floor), KL GATEWAY MALL, No 2, Jalan	10166311	311427	3	9
+Burger King	No. 1 (Ground Floor), Jalan PJU 8/5H, Damansara Perdana, Bukit	10160731	316616	3	9
+Burger King	Bhpetrol, Gombak	10172760	325332	3	9
+Burger King	460 Alexandra Road,  01-17 and  01-20, PSA Building (Alexandra Retail	10380126	127397	3	9
+Burger King	Stall Nos. 15, 16, 17 & Store No. 4, Johor Premium Outlets, Jalan	10362249	160349	3	9
+Burger King	101 Thomson Rd,  01-02/03 United Square, Singapore	10384373	131771	3	9
+Burger King	Lot No. AT02, Pasaraya Komuniti @Mart Kempas, No. Lot 10, Jalan	10370319	151417	3	9
+Burger King	Lot S20 & S21, Second Floor, AEON Mall Tebrau City, No. 1, Jalan Desa	10379640	154910	3	9

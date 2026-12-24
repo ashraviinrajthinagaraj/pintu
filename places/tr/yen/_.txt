@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_65_79 3_52_77 3_53_77 3_53_76 3_58_82 3_58_73 3_53_79 3_54_76 3_52_79 3_52_80 3_57_82 3_51_80 3_53_78 3_70_73 3_78_77 3_64_81 3_54_77 3_61_81 3_71_83 3_60_81 3_55_75 3_57_80 3_72_72 3_61_82 3_60_76 3_54_81 3_70_81 3_74_79 3_63_80 3_55_77 3_57_78 3_54_80 3_63_82 3_81_81 3_68_73 3_52_81 3_79_81 3_53_81 3_56_82 3_64_75 3_55_79 3_56_80 3_70_77 3_76_76 3_85_82 3_53_83 3_53_82 3_70_82 3_58_77 3_55_80 3_78_82 3_65_76 3_52_82 3_56_73 3_64_82 3_80_81 3_55_83 3_77_81 3_69_77 3_65_81 3_55_73 3_57_73 3_57_81 3_67_72 3_59_72 3_81_75 3_60_72 3_59_73 3_61_73 3_69_73 3_60_78 3_72_82 3_61_79 3_55_82 3_61_75 3_58_72 3_77_75 3_73_72 3_59_80 3_62_81 3_54_79 3_59_81 3_60_75 3_67_79 3_65_80 3_62_73 3_83_82 3_58_81 3_75_75 3_63_73 3_64_72 3_61_74 3_80_75 3_77_82 3_65_72 3_64_73 3_65_73 3_75_81 3_77_74 3_57_76 3_56_75 3_67_82 3_66_72 3_58_80 3_68_72 3_66_73 3_54_74 3_65_82 3_66_79 3_64_83 3_54_75 3_54_73 3_68_76 3_62_76 3_60_77 3_68_82 3_83_74 3_84_81 3_57_75 3_56_74 3_65_75 3_82_75 3_72_78 3_74_74 3_54_78 3_69_81 3_81_74 3_54_83 3_55_76 3_55_74 3_69_79 3_71_81 3_55_78 3_54_82 3_73_80 3_58_74 3_56_79 3_61_80 3_77_73 3_73_75 3_83_75 3_62_78 3_71_80 3_56_76 3_57_77 3_56_77 3_58_78 3_58_76 3_56_78 3_57_79 3_55_81 3_57_74 3_70_74 3_58_75 3_62_75 3_66_74 3_86_81 3_80_79 3_82_79 3_71_77 3_65_83 3_79_80 3_63_75 3_78_79 3_60_79 3_72_73 3_59_74 3_64_79 3_60_74 3_63_74 3_81_82 3_59_75 3_64_74 3_65_74 3_72_80 3_67_75 3_61_77 3_59_78 3_59_77 3_59_76 3_59_79 3_58_79 3_61_76 3_62_77 3_75_82 3_75_78 3_62_82 3_80_80 3_84_80 3_74_80 3_62_79 3_63_79 3_63_78 3_63_77 3_64_76 3_64_78 3_65_78 3_68_75 3_69_74 3_68_74 3_71_74 3_65_77 3_66_77 3_66_76 3_67_76 3_69_75 3_69_76 3_86_76 3_71_73 3_70_75 3_70_76 3_68_77 3_68_78 3_66_78 3_67_78 3_74_73 3_73_76 3_68_79 3_70_79 3_70_78 3_69_78 3_80_77 3_60_80 3_62_80 3_59_82 3_63_81 3_64_80 3_66_80 3_67_80 3_68_80 3_66_81 3_67_81 3_69_80 3_68_81 3_60_82 3_71_82 3_71_72 3_71_79 3_72_81 3_72_74 3_72_75 3_72_77 3_73_82 3_73_73 3_73_74 3_81_77 3_74_75 3_73_81 3_74_82 3_74_81 3_73_79 3_74_76 3_68_83 3_75_74 3_76_73 3_74_78 3_76_74 3_76_75 3_75_76 3_79_74 3_84_74 3_78_76 3_78_73 3_80_73 3_78_75 3_78_78 3_79_78 3_79_79 3_79_77 3_79_76 3_80_76 3_75_79 3_75_80 3_76_80 3_76_81 3_66_83 3_67_83 3_66_84 3_69_83 3_70_84 3_70_83 3_69_82 3_82_78 3_82_77 3_82_76 3_77_79 3_77_80 3_78_81 3_78_80 3_79_82 3_80_82 3_81_79 3_82_82 3_82_74 3_83_77 3_83_78 3_84_76 3_84_77 3_84_75 3_84_79 3_85_80 3_85_78 3_84_78 3_86_78 3_86_79 3_86_80 3_87_80 3_88_79 3_87_79 3_86_77 3_85_81 3_84_82 3_88_75 3_87_75
+By Yengeç	Ula	2835519	3702610	1	4
+Yengec Restaurant	Yes Marina, 2.karagozler street no 42, Fethiye	2909289	3662075	1	9
+Mavi Yengeç	Basınköy İstanbul Cd. No:31, Bakırköy	2877512	4097799	1	9
+Yenipazar Pidecisi	Candan Tarhan Blv. 15/A, Kuşadası	2726324	3785614	1	9
+Gold Yengeç	Caher Dudayev Blv, Karşıyaka	2707528	3847342	1	9
+Yenipazar Belediyesi	Cumhuriyet Meydanı No:25/A, Yenipazar	3051940	4017673		9
+Yenice vadi	Yenice Vadi, Menteşe	2830033	3712346	4	9
+Yeni Lokanta	Kumbaracı Yokuşu Sok. No:66/B, Beyoğlu	2897560	4102949	1	9
+Yenikoy Ilkokulu	Sait Halim Paşa Cd. No:40, Sarıyer	2906612	4111915	10	9
+Azur Yeniköy	Köybaşı Cd. No:71, Sarıyer	2907018	4112160	1	9
+Yeniköy Balıkçısı	İskele Sk. No:3 34464, Sarıyer	2907054	4112180	1	9
+Mer's Yeniköy	Köybaşı Arkası Sk. No:9 D:1, Sarıyer	2907002	4112484	1	9
+Manca Yeniköy	Köybaşı Cd. No:128A, Sarıyer	2906644	4111834	1	9
+Apartıman Yeniköy	Köybaşı Cd. No:153, Sarıyer	2906390	4111709		9
+Yenisen Koleji	Küçük Bölcek Cd, Aksaray	3399858	3837962	10	9
+Deli Yengeç	DELİ YENGEÇ, Filistin Cd. NO:2/B, Çankaya	3286692	3989708	1	9
+Bauhaus Yenimahalle	Mehmet Akif Ersoy Bağdat Caddesi Podium AVM, D:60/A, Yenimahalle	3276916	3996218	33	9
+Yenikent İşitme	Mehmet Cahit Kıraç Caddesi No:16/105, Adapazarı	3034187	4085093	6	9
+Yeni Bademli Konukevi	Köyü No 93, Gökçeada	2590122	4022893	4	9
+Yeniceri City Hotel	Gaffar Okkan Cd. No:10, Fethiye	2911552	3662455	4	9
+Yeniacun Apart Otel	Anahtar Çk. No:3, Alanya	3197236	3655560	4	9
+Yengeç Cafe&Restaurant	112_1 sokak No:14/A, Silifke	3393116	3637695	1	9
+Yenişehir Merkez Koleji	19. Cadde No:56, Yenişehir	3455391	3680617	10	9
+Yenişehir Kampüsü A	Yenişehir	3455516	3676544		4
+İmroz Restoran Yenifoça	Ali Stair Cd. No:13, Foça	2684042	3874170	1	9
+MK Yeni Medya	Şht. Fethi Bey Cd. Heris Tower D:91 Kat:9, Konak	2713318	3842484	33	9
+Yenisehir Turk Telekom	Bağlar Caddesi 212, Çankaya	3287331	3990114		9
+Yeni Park Restaurant	Ayyıldız Cd. No: 20/A, Adalar	2910036	4087723	1	9
+Yeniçağ Veteriner Ecza	1411/4.Sokak No:17B, Bornova	2726576	3844661	33	9
+Yenice Devlet Hastanesi	Kıbrıs Sk, Yenice	3230561	4120981	5	9
+Yeni Bodrum Otogarı	Bodrum	2746348	3706396	30	4
+Yenipazarlı Kazım Usta	39. Sk. No:11/A, Efeler	2784528	3784530	1	4
+Yeni Sukran Otel	Anafartalar Caddesi 61, Konak	2713134	3841846		9
+Yeni Ada Optik	Dörtçelik Çocuk Hastanesi Yanı, 155. Sk. No:9 -A D:B, Nilüfer	2891867	4021834	33	9
+Yeni Mese Iskembe	Cumhuriyet Mahallesi,34520 Beylikdüzü/İstanbul	2864347	4101247	1	9
+Yenibosna İETT Durakları	Ataköy 7-8-9-10 Mh. Yenibosna Bakırköy, Bahçelievler	2883771	4099077	30	9
+Yenibosna Veterinary Clinic	Şht. Selim Ayaydın Cd. Yasemin Konakları 2 Sitesi A Blok, Bahçelievler	2882674	4101501	33	9
+Kuveyt Türk Yenibosna	Yıldırım Beyazıt Cd. No: 106, Bahçelievler	2883390	4100315	12	9
+Yengeç SANAT EVİ	Kuzu Kestane Sokak 1/1A, Kadıköy	2902821	4098620	21	9
+TEB Yeniköy Şubesi	Atatürk Cd. No:476, Döşemealtı	3060092	3702597	12	9
+Yeni Başkent Simit	İstiklal Cd No:30, Korkuteli	3019530	3706280	33	9
+Ormana Yeniçeri Müzesi	Özgüven Cad No:1, İbradı	3158334	3707388	21	9
+Yeni Damla Pastanesi	Köybaşı Cd. No:74/A, Sarıyer	2907033	4112208	33	9
+Yeniköy Kaşıbeyaz Bosphorus	Köybaşı Cd. No:10, Sarıyer	2906707	4112837	1	9
+Yenikoy Kumpir and Waffle	Köybaşı Cd. No:134/1, Sarıyer	2906612	4111827	2	9
+Yeni Merhaba Kırtasiye	356. Sokak 2/a, Merkezefendi	2908204	3778411		9
+Yeni Tavukçu Lokantası	Gimart awm, 171. Sk. no:2/70, Yenimahalle	3276962	3994640	1	9
+DenizBank Yenişehir Şubesi	İzmir-1 Cd. 24B, Çankaya	3285270	3992253	12	9
+Yeni Aydın Optik	elizin pastanesi karşısında, Tunalı Hilmi Cd. No:78/B, Çankaya	3286109	3990680	33	9
+Kestel Yenimahalle İlkokulu	Muhtar Bey Sk. No:3, Kestel	2921087	4019132	10	9
+Ziraat Bankası Yenişehir	Cumhuriyet Cd. No:90/1, Yenişehir	2964963	4026149	12	9
+Yenişehir Merkez Emlak	Palabıyık Sk No:4, Yenişehir	2965129	4026467		9
+Yenisahra Metro İstasyonu	Kadıköy	2908992	4098488		4
+Yeni Uzman Optik	Saray Cd. No:101 D:2A, Çekmeköy	2923555	4103533	33	9
+Yenimahalle Düğün Sarayları	Oğuzlar Sokak 204, Yenimahalle	3280569	3996636		9
+Cantina Yeni Nesil Meyhane	900. Sk. 4 A, Alanya	3198099	3654849	1	4
+Özel Mersin Yenişehir Hastanesi	Güvenevler Mah. 20.Cad No:4 Forum Karşısı, Yenişehir	3459193	3678302	5	9
+Yenifoça Meşhur Dondurmacım Maraş	Ali Stair Cd. No:81, Foça	2683514	3874252	33	9
+Yeni Foça Butik Otel	Yıldırım Beyazıt Caddesi 14/3, Foça	2682959	3875401	4	9
+Yeni Malkara Devlet Hastanesi	Pınar Cd. No : 3, Malkara	2692992	4088526	5	9
+Yeni Gelin Evi BİRGİ	Şht. Gürol Madan Cd. N:86, Ödemiş	2806447	3825411	4	9
+Cafer Yener İlköğretim Okulu	İlköğretim Sk. No:28 No:28, Mudanya	2892696	4035201	10	9
+Yenİ Beyzade Kebap Salonu	ERTUĞRUL MAH HÜKÜMET CAD, Şükran Sk. NO: 9/A, Süleymanpaşa	2751265	4097755	1	9
+İllaki Yeni Nesil Meyhane	İç Kapı:11, Enver Adakan Cd. Westside 1 Sit No:5/10, Beylikdüzü	2865056	4100836	1	9
+Yeni Hayat Tıp Merkezi	Cumhuriyet Cd No: 86, Esenyurt	2865699	4103568	5	9
+Otorapor Yenibosna Oto Ekspertiz	Petrol Ofisi, 29 Ekim Cd. No:27, Bahçelievler	2881754	4101157	27	9
+Yeni Ümit Eğitim Kurumları	Yeni Ümit Kompleks, Bağcılar Cd. No:114 Giriş Kat, Güngören	2886241	4101497	11	9
+Yeniler Kasap Izgara Restaurant	Bağlar Mah. Yalçın Koreş Cad. 62, Sokak NO:1/C, Bağcılar	2882383	4102007	1	9
+Zirve Otomotiv Yeni Sanayi	Bakım Onarım 2. Sokak 38, Çorlu	2783972	4114824	33	9
+Yeniceri Ahmet Aga Konagi	Allahkerim Caddesi No:3, İbradı	3158430	3707607	4	9
+Garanti Bank Yeniköy Şubesi	Köybaşı Cd. No: 116/A, Sarıyer	2906749	4111887	12	9
+Kahve Dünyası Algötür Yeniköy	Köybaşı Cd. No:170A, Sarıyer	2906333	4111701	2	9
+Yeni Ezgi Dugun Sarayi	Vatan Sokak No:8, Sandıklı	3025207	3846918		9
+Yeni Seyhan Paça Salonu	Bakımyurdu Cd. No:16, Seyhan	3532040	3698841	1	9
+Tarihi Yeni Uğur Helvacısı	23012. Sk. Bakırcılar Çarşısı İçi No:13/A, Seyhan	3533018	3698315	33	9
+Yeni Med Tıp Merkezi	Dikmen Cd no 395, Çankaya	3282670	3986950	5	9
+Arabica Coffee House Yenimahalle	İvedik Cd. No:11B, Yenimahalle	3281705	3995811	2	9
+Yeni Baskent Veteriner Klinigi	Etlik Cd Yeni Ziraat Mah 10/A, Altındağ	3285276	3995610	33	9
+Bilfen Yenişehir İlköğretim Okulu	Aziz Blv Şerif Ali Çiftliği, No:13, Ümraniye	2913809	4100709	10	9
+Roko Dondurma & Kahve - Yenimahalle	Ragıp Tüzün Cd. 107/A, Yenimahalle	3281314	3996508	33	9
+Ziraat Bankasi Yenimahalle Subesi	Ragıp Tüzün Cd. No:132, Yenimahalle	3281296	3996577	12	9
+Garanti BBVA Yenimahalle Subesi	Ragıp Tüzün Cd. No: 129, Yenimahalle	3281029	3996608	12	9
+Akbank Yenimahalle/Ankara Şubesi	Çarşı Mahallesi Ragıp Tüzün Caddesi No:158, Ankara	3280847	3996627	12	9
+Özel Yeni Hayat Hastanesi	Atatürk Cd. No:395, Osmaniye	3623900	3706175	5	9
+Haki Yener İlköğretim Okulu	Şht.Alaaddin Ekmekçi Sokak No38, Altınordu	3788630	4097454	10	9
+Yenişehir Belediyesi Atatürk Kültür Merkezi	Ali Kaya Mutlu Cad No:11, Yenişehir	3458734	3680421		9
+Ziraat Bankası Yenişehir Mersin Şubesi	İsmet İnönü Blv. No:314A, Yenişehir	3459577	3679759	12	9
+Turkiye Is Bankasi Yeniliman/Izmir Branch	Atatürk Cd. No:380/1, Konak	2714408	3844223	12	9
+Ahmetli Yeni Ilçe Devlet Hastanesi	Atatürk Caddesi 60, Ahmetli	2793415	3852244		9
+Bakırköy Meyhanesi Yeni Nesil Meyhane	İncirli Cd. No:34/D, Bakırköy	2887234	4098532	1	9
+Göktaş Sürücü Kursu Gop Yenidoğan	Ordu Cd, Gaziosmanpaşa	2892393	4105815	10	9
+Ozel Yeni Nesil 2000 Anaokulu	Hunca Cd. No:16, Sarıyer	2899730	4118004	10	9
+Yenimahalle Belediyesi Halk Egitim Merkezi	411.sokak, Yenimahalle	3279404	3995826		9
+Türkiye İş Bankası Yenişehir Bursa Şubesi	Cumhuriyet Cd. No:7A, Yenişehir	2965067	4026373	12	9
+Yeni Düzce Şehirlerarası Otobüs Terminali	Burhaniye Mh, Düzce	3116828	4082735	30	9
+Otorapor Tokat Yeniyurt Oto Ekspertiz	Çeçenistan Cd. No:148, Tokat	3653761	4033231	27	9
+Yeni Bayburt Pide ve Lahmacun Salonu	Semerciler Cd. No:3, Bayburt	4022654	4026142	1	9
+Yeni Gün Özel Eğitim ve Rehabilitasyon Merkezi	4. Aycan Sk. No:2, Osmangazi	2897771	4023987	10	9
+Ozel Mavi Umut Ilkokulu - Yenibosna Subesi	Gamze Sk. No: 1, Bahçelievler	2882901	4101254	10	9
+Otorapor Ankara Yenimahalle Merkez Oto Ekspertiz	İvedik Cd. No:190/A, Yenimahalle	3280664	3996347	27	9
+Inegöl Yeni Devlet Hastanesi KBB Polikliniği	İnegöl	2949769	4008139		4
+20 AKD Kids Soyak Yenişehir Anaokulu	Karay Sk. No:9-11, Ümraniye	2911833	4100760	10	9
+Yeni Diş Ağız ve Diş Sağlığı Merkezi	Atatürk Cd. No:118 D:1B, Sancaktepe	2921544	4100808	6	9
+Özel Yenidoğan İlgi Özel Eğitim ve Rehabilitasyon Merkezi	Veysel Karani Cd. No:303, Sancaktepe	2925945	4100758	10	9
+Yeniyer	7152. Sk. No: 138/4, Çeşme	2636128	3827742	1	4
+Yenipazarlimuratusta	Cemal Gürsel Cd. 9 A, Efeler	2784805	3782860	1	9
+Yenerhan	Musa şahin bulvarı 80080, Osmaniye	3620564	3705669	1	9
+Yengec Restaurant	2121. Sk. No:6 D:1, Urla	2677030	3836464	1	4
+Yengeç Restaurant	Sahil Mahallesi Cemal, Burnaz Cd. No:36, Ayvacık	2660510	3954585	1	9
+Yeni Cami	33019. Sk. 4 A, Seyhan	3532379	3698835	8	4
+Yeni cami	Kazım Hoca Sk. No:4, Elazığ	3922594	3867620	8	9
+Yeniköy Kahvesi	Kürkçü Faik Sk. No:4, Sarıyer	2906903	4112022	2	9
+Yenimahalle İlkokulu	Yeni Mh. Yeni Sk. Pk:81010 Merkez/düzce	3114788	4085005	10	9
+Yenikapı Meyhanesi	Yeni Kapı Sk. No:9-11, Muratpaşa	3070708	3688186	1	9
+Yengeç Durağı	Cavit Erdem Cd. no:67, Silifke	3393070	3637817	1	9
+Yenişehir Belediyesi	36. Cadde No:3, Yenişehir	3459344	3680034		9
+Yenişehir Belediyesi	Yenişehir	4023169	3791834		4
+Yenişehir İlkokulu	1650. Sk. No:12, Yenişehir	3460186	3678845	10	4
+Yenişehir İlkokulu	Lise Cd, Yenişehir	4022726	3791624	10	9
+Yenişehir Kaymakamlığı	Gazi Mustafa Kemal Blv, Yenişehir	3457685	3677740		9
+Yenigün Pide	kozagaç mah, 254. Sk. 5 A, Buca	2716731	3838239	1	9
+Yenigün Gazetesi	Dereboyu Sk. No:10, Selçuklu	3249951	3789457		9
+Yenice Belediyesi	Biga Caddesi 1, Yenice	2725994	3992933		9
+Yenice Kaymakamlığı	Rauf Koymatcık Cd. No:4, Yenice	3232826	4120047		9
+Türkay Yeniyaka	301. Sk. No:2, Biga	2724828	4022306	2	4
+Yeni Creative	233. Sk. No:5/A, Kemalpaşa	2742617	3842775		4
+Yenice vadi	Yenice Vadi, Menteşe	2830838	3712275	4	9
+Yenişehirli Otomotiv	504. Sk. No:51, Osmangazi	2905780	4023338	33	4
+Yeniyol Ofset	2606. Sk. No:10, Merkezefendi	2906031	3780764		4
+Avis Yenibosna	Fevzi Çakmak Mahallesi Dumlupınar Caddesi, İstanbul	2883395	4099377		9
+Hotel Yenibosna	Fevziçakmak Mahallesi, Yıldırım Beyazıt Cd. No:27, Bahçelievler	2883437	4099911	4	9
+Yenice Restaurant	Demirköy Yolu No:15, Yenice	2764214	4173894	1	9
+Yeniler Otomotiv	Güngören Sanayi Sitesi 2, Başakşehir	2880666	4107819	27	9
+Yeni Lokanta	Şht. Pamir Cd. 48 Sok, İskenderun	3617118	3658952	1	9
+Yenice Aydınlatma	Cumhuriyet, Cumhuriyet Mah. Yunus Emre Bulvarı, 2375. Sk. No:8/a, Sultangazi	2888526	4109193	33	9
+Yeniköy Mezarlığı	Yeniköy Mah, Sarıyer	2905626	4111822		9
+però Yenikoy	Köybaşı Caddesi Daire Sokak no:5/A Mualla Hanım Yalısı Yeniköy, Sarıyer	2907122	4112259	1	9
+Yeniköy Motors	Köybaşı Cd. No:90, Sarıyer	2906956	4112082	33	9
+Yeni Bi'koy	Yasemen Sk. no:8, Sarıyer	2906981	4112303	2	9
+Yeniköy Kitapçısı	Keresteci Zühtü Sk. No:15, Sarıyer	2906691	4111850	33	9
+NO15 yeniköy	Köybaşı Cd. No:162, Sarıyer	2906399	4111747	1	9
+Flamor Yeniköy	Atadan Sk. 22/A, Sarıyer	2905651	4113032	1	9
+Yenikent Belediyesi	Kütahya Gediz Yenikent	2928721	3886948		9
+Yeni Yukseller	Nevşehir Ürgüp Yolu	3485281	3862592	4	9
+deli Yengeç	1597. Cd. No:2, Çankaya	3275884	3988463	1	4
+Yenişehir Hamamı	Sümer-1 Sk. No:16, Çankaya	3285151	3992318	33	9
+Yenişehir Hamamı	no:7, 254. Sk, Yahşihan	3346410	3986581		4
+Yenidoğu Okulları	Elmalı Sk No:1/A, Sancaktepe	2924407	4097465	10	9
+Yeni İncirli	Barış Yolu Cd. 57/A, Keçiören	3284562	3998452	10	9
+Yener Kebap	Mürdüm Sk. No:3, Ümraniye	2919038	4101233	1	9
+Yenikent Park	Adapazarı	3031813	4085694	20	4
+Yenigun Emlak	Semerciler Doktor Nuri Bayar Caddesi Kent Meydanı Özel İdare İş Hanı, Adapazarı	3040061	4077663		9
+YeniCaGa Belediyesi	Hükümet Meydanı No:504, Yeniçağa	3203259	4077145		9
+Yenikaracalı Koyu	Yeni Karacalı Köyü, Çarşamba	3663244	4125071	4	9
+Yener Usta	Derekenarı Cd, Şehitkamil	3738145	3706709	1	9
+Yenicuma Camii	Cami Sk. No:48, 61030, Ortahisar	3972231	4100106	8	9
+Yenibahar Restoran	1 Nolu Çamlı Sokak 78/A, Rize	4053457	4100787	1	9
+Cesme Otel Yeni	İnönü Mah. Çevre Yolu, 2053. Sk. No:15, Çeşme	2631040	3832155	4	9
+Yeni çağ evleri	Eğitim sokak no:3, Ezine	2634105	3978328	32	9
+Ahmet Yenice Ortaokulu	Keşan	2663246	4085070	10	4
+Yeniköy Et Lokantası	Uzunköprü	2676885	4134769	1	4
+Edirne Yenigün Gazetesi	Mumcular Sokak 16, Edirne	2655435	4167645		9
+Merkez Yeni Cami	Kanuni Sk. No:19, Vakfıkebir	3927840	4104712	8	9
+Fethiye Yeni Cami	Atatürk Caddesi 74, Fethiye	2911465	3662205	9	9
+Kezban Yenge Gözleme	Hacısekililer Köyü Yolu No:17, Konyaaltı	3053438	3686092	1	9
+Yenigün Kapalı Pazarı	1075. Sk. No:17, Muratpaşa	3072105	3690136	17	4
+Yeni Anamur Sahili	Anamur	3285239	3605784	31	4
+Dentgroup Mersin Yenisehir	34. Cadde No: 45/A, Yenişehir	3454648	3677890	6	9
+Yeni Denizkızı Sitesi	Adnan Kahveci Caddesi 107, Kuşadası	2726429	3775573	4	9
+Yeni Aşama Optik	Mah Özmen Caddesi No:118/A, Buca	2716665	3838500	33	9
+Yeni Sahil Restaurant	Ahmet Piriştina Caddesi 6/43, Menderes	2718687	3799091	1	9
+Yeni Buca Mezarlığı	İzmir Büyükşehir Belediyesi, Buca	2722279	3835955		9
+Yeni Sanat Merkezi	Şirin Tepe Mahallesi, Anadolu Cd. D:776/1, D:3, Çiğli	2706738	3849084	10	9
+Kordon Yengeç Restaurant	Atatürk Caddesi No:314 Kordon, Konak	2714166	3843830	1	9
+Yeni Nazar Pide	İbrahim Etem Cd. 84/a, Bayraklı	2719197	3847164	1	9
+Yeni Bodrum Ocakbaşı	Kumbahçe Mah No:71, Bodrum	2743825	3703274	1	9
+Yenilmez Bodrum Kokoreç	Atatürk Cd. No:32/B, Bodrum	2743401	3703431	1	9
+Yenı Mılas Köftecisi	Kıbrıs Şehitleri Cd, Bodrum	2743789	3704117	1	9
+Yenipazarlı Kazım Usta	Zeybek 5. Cd. No.: 3, Efeler	2781236	3783918	1	9
+Yenipazarlı Elit Pide	33. Sk. No:41/A, Nazilli	2831997	3792690	1	4
+Yeni Menderes Pide	Tevfik Fikret Cd. No:30, Efeler	2783688	3784248	1	9
+Hacıköseler Mahallesi - Yenipazar	Hacıköseler mah. Yenipazar/AYDIN	2813648	3770546		9
+Yenipazar Elit İletişim	Atacan Sk. No:2, Yenipazar	2819500	3782363	33	9
+Yenipazar Meslek Yüksekokulu	Yenipazar	2820477	3782545	11	4
+Yener Ocakbaşı Restaurant	Hoca Alizade Cd. No:3 D:1, Osmangazi	2906915	4018094	1	9
+Yeni Marmara Gazetesi	Osmangazi, 5. Demir Sk. Kavuncuoğlu İş Merkezi No: 1 D:2	2907175	4018915		9
+Yeniceabat Anadolu Lisesi	Yeniceabat Caddesi 110, Osmangazi	2904465	4025678	10	9
+Yenİ Duvar Sahne	Marmara Sahil Sokağı No:7, Avcılar	2871301	4097269		9
+Onur Yener Kuaför	Florya Caddesi, Yeşilada Sk. No:5/1, Bakırköy	2880300	4097241	33	9
+Elvan Gida Yenibosna	Arif Ağa Sokak 3, Bahçelievler	2882131	4101413	1	9
+Yenibosna Wedding Hall	Bahçelievler, Zafer mah. Yıldırım Beyazıt Cad. ipek Sok. No:5/7a	2883524	4099728		9
+onur market yenibosna	Dereboyu Sk. No:19, Bahçelievler	2883835	4100327	17	9
+Türkiye İş Bankası Yenibosna	Yıldırım Beyazıt Cd. No:79A, Bahçelievler	2883413	4100245	12	9
+Marmaray Yenimahalle İstasyonu	Bakırköy	2888070	4098151	30	4
+Yenikapı Sehir Parkı	Kennedy Caddesi 13, Fatih	2895013	4100094	20	9
+Yüksel İstanbul Yenikapı	Küçük Langa Cd. No:70, Fatih	2894720	4100692	4	9
+Yeni Asya Vakfı	Tahtakale Vefa, Cemal Yener Tosyalı Cd. No:61, Fatih	2896076	4101359		9
+Yenitepe Veteriner Polikliniği	Fahrettin Kerim Gökay Cd No:93/A, Kadıköy	2904272	4098891	33	9
+Yeniocak Sözleşme Akademisi	İstiklal Cd. No:22 D:7, Beyoğlu	2898258	4103575	10	9
+Kartaltepe Yeni Camii	Ürgüplü Cd. No:67, Bayrampaşa	2889916	4105799	8	9
+Yeni Dünya Vakfı	Tülbentçi Muhittin Sokak 7, Eyüpsultan	2893203	4104768		9
+Caglayan Yeni Mosque	Vatan Cd. 10/1, Kağıthane	2898011	4107215	8	9
+Yeniköy Mahallesi Muhtarlığı	Gazipaşa Cd. No:79, Tirebolu	3881256	4100599		9
+Karsıyaka Yeni Park	Korkuteli Tarım, Belediye Caddesi 19/A	3018713	3705847	4	9
+Yeni Ulus Şarküteri	Ahmet Adnan Saygun Cd. No:26/B, Beşiktaş	2902872	4107191		9
+Eskiyer Restaurant Yeniköy	Köybaşı Cd. No: 58, Sarıyer	2907075	4112436	1	9
+Halkbank Yeniköy Şubesi	Köybaşı Cd. No: 62, Sarıyer	2907075	4112410	12	9
+Yeniköy Deniz Restaurant	Köybaşı Caddesi 7/a, Sarıyer	2907078	4112188	1	9
+Arnavutköy Balıkçısı Yeniköy	Köybaşı Cd. No:125 D:B, Sarıyer	2906708	4111824	1	9
+Kavak balıkçısı yeniköy	Köybaşı Caddesi 161, Sarıyer	2906356	4111685	1	9
+Ece Yengari Restaurant	Atatürk Cd. 34/D D:34/D, Pamukkale	2910447	3796084	1	9
+Yeni Rota Koleji	Nilüfer Cd. No:75/A, Odunpazarı	3053970	3974361	10	9
+Yenice Tren Istasyonu	Cemal Gürsel Blv. Yenice, Tarsus	3505532	3697468	30	9
+Adana Yeni Kolej	ziyapaşa mah. Baraj cad 67005 sok, KOLEJ no:5, Seyhan	3532406	3701064	11	9
+Yeni Anadolu Sofrası	Cevizlidere Cd. No:88/C, Çankaya	3281788	3987716	1	9
+Yeni Simidiye Cafe	Dikmen Caddesi 221, Çankaya	3283967	3988338	2	9
+Yenimahalle Kavram Kurs	İvedik Cd. No:170, Yenimahalle	3280896	3996296	10	9
+Yenimahalle Atatürk Ortaokulu	Yahya Kemal Cd. No:24, Yenimahalle	3281837	3996387	10	9
+Ankara Yeni Sahne	Menekşe-1 Sk. 8-A, Çankaya	3285181	3992314		9
+Yeni Ümit Eczanesi	Korkutreis Mh. Muhtarlığı, Çankaya	3285244	3992685	7	9
+Yeni Bahar Otel	Çankırı Cd. No:25, Altındağ	3285446	3994424	4	9
+Yeni Bilim Koleji	Tıp Fakültesi Caddesi 321, Mamak	3291034	3992615	10	9
+Yeni Bilim Koleji	609/1. Sk No:17, Mamak	3291362	3992706	10	4
+Yeni Canlı Balık	Vali Akı Cd. No:22, Çınarcık	2911742	4064600	1	9
+Yeni Şeyhli Mezarlığı	Çiftlik Yolu Cad, Pendik	2927417	4090903		9
+Yeni Onder Sakatat	Çevreli Cd. No:36 D:B, Altındağ	3287494	3996265	33	9
+Yeni Mimoza Huzurevi	Yeni Foça Sk. No:12, 06700 No:12, 06700, Çankaya	3287389	3989970		9
+Yenisehir Devlet Hastanesi	Kurtuluş Mah. Atatürk Cad. İznik Yolu, Yenişehir	2965272	4026832	5	9
+THY Yenişehir Meydan	Yenişehir Havalimanı, İnegöl	2957154	4027182		9
+Yenişehir Otobüs Terminali	Yenişehir	2965699	4026379	30	4
+Yenidünya SPOR Kulübü	Ender Sokak 1A, Üsküdar	2908167	4102118	24	9
+Yenişehir Fırın&Cafe	Bakü Caddesi 19, Pendik	2929776	4092599	2	9
+Yenişehir Petekkent Camii	Meşe Sk. No:3, Pendik	2930074	4092392	8	9
+Yenişehir İtfaiye İstasyonu	Begonya Sk. No:6, Sultanbeyli	2930542	4094060		9
+Ahmet Yener Ortaokulu	Hat Cd. Pk:34920, Sultanbeyli	2925002	4096543	10	9
+Yenilik Makina Putzmeister	İmam Rabbani Caddesi 34, Sancaktepe	2921399	4098233	33	9
+Hedef AVM Yenidoğan	Bahçelievler Cd. No:46, Sancaktepe	2924170	4100928	33	9
+Ankor Yenimahalle Ankara	Ata Mh. 3498. Cadde No:4N:4, Ankara	3262237	4000724	17	9
+Gedik Bilgisayar Yenikent	Cumhuriyet Blv. 59AA, Sincan	3252236	4000753	33	9
+Yenikent Özer Anaokulu	İnönü Blv. No:12-A D:C, Sincan	3252702	4000033	10	9
+Yenimahalle 1. Noter	Damladol Sokak 33, Yenimahalle	3280991	3996644		9
+Yenivizyon Tıp Merkezi	Suadiye Caddesi 148, Yenimahalle	3279897	3997014	5	9
+Yenimahalle Ülkü Ocakları	İvedik Caddesi 63, Yenimahalle	3279507	3996574		9
+Yenimahalle Deniz Restoran	İpsi̇z Recep Caddesi̇, Karasu	3065000	4112661	1	9
+VakıfBank Yenikent Sakarya	Camili Mah. Şehit Kaymakam Muhammet Fatih Safitürk Cad. No: 2, Adapazarı	3031441	4085199	12	9
+Yenikent Devlet Hastanesi	Karaman M. Cahit Kıraç Bulvarı, Adapazarı	3034621	4084935	5	9
+Yenbu Kitap Kırtasiye	Kürşat Tüzmen Blv. No: 21, Şehitkamil	3733340	3707555	33	9
+Tahsin Yentür İlkokulu	133399. Sk Pk:27470, Şahinbey	3733103	3701608	10	4
+Yeni Malatya Stadyumu	Elazığ Kara Yolu 12. km İnönü Üniversitesi karşısı, Battalgazi	3844577	3833749	24	9
+Yeni İzler Okulları	Çamlıyayla Mah. 6312 Sok, D:32, Karaköprü	3880127	3723938	10	9
+Mavi Yengeç Ordu	Yavuz Sultan Selim Caddesi 65, Altınordu	3791413	4098405	1	9
+Of-Merkez Yeni Camii	Cumhuriyet Cd. No:52, Of	4027064	4094866	9	9
+Yenifoca Reha Midilli Ilkokulu	Yeni foça Reha Midilli İlkokulu	2683502	3873003	10	9
+Vivense Mersin Yenisehir Showroom	36. Cadde Bulut Rhin Tower B:Blok No:32, Yenişehir	3458965	3680762	33	9
+Özel Yeniden Uyanış Anaokulu	Mithatpaşa Mh., 194 Sk., Küçükyalı, No:4/1, Konak	2710959	3840587	10	9
+Yeni Hedef Eğitim Kurumları	Menderes Cd. No:13, Kuşadası	2729475	3773362	10	9
+Gürmar Yeni Girne Mağazası	Girne Blv No: 226/B D:C, Bayraklı	2711552	3847479	17	9
+Yeni Mahalle Düğün Salonu	Anadolu Cd. No:40, Aliağa	2697935	3878997		9
+Edremit Yeni Sanayi Sitesi	Zeytinli Mahallesi, Beşçınarlar Mevki Edremit, Balikesir	2695757	3959861		9
+Balıkcı HuseyiN Yengec Restorant	Güvercinlik Cumhuriyet Meydani, Bodrum	2758095	3713560	1	9
+Yenipazarlı Mimar Sinan Usta	Efekent Blv. NO:55/A, Efeler	2781612	3784966	1	9
+Yeni Eski Cafe & Bar	Mahallesi, 1913. Sk. No:30, Efeler	2784119	3785006	2	9
+YENİKAZANCI Mühendislik HVAC Endüstriyel	Mimar Sinan Bulvarı 122/a, Yunusemre	2741285	3861731		9
+Salihli Yeni Tapu Mudurlugu	Acısu Cad, Salihli	2814451	3848148		9
+Bergen Yeni Nesil Meyhane	Kennedy Cad. No:31, Bakırköy	2887994	4097606	1	9
+Yeni Özbek Yapı Market	Güzelyalı Yalı mahallesi Atatürk Caddesi küçük apartmanı no:54/B/1, Mudanya	2892040	4035652	33	9
+El Alem Yeni Nesil	Çağrışan Eski Mudanya Yolu, Caddesi No:9 D:1	2893096	4028412	1	9
+Yeni Dünya Vakfı Bursa	12. Fırın Sk. No:10, Osmangazi	2906800	4018708		9
+Yenibağlar Aile Sağlığı Merkezi	Yakut Sk. NO:36, Osmangazi	2897273	4025595	6	9
+Yenipazar Pide Kebap Salonu	Hüdai Oral Caddesi 298BA, Merkezefendi	2904990	3777862	1	9
+Barış Yeniay Veteriner Kliniği	mahalle Adalet caddesi no:16/A, Tavas	2906441	3757103	33	9
+BEDRİ USTA Istwest Yenibosna	İstwest, Değirmenbahçe Caddesi 17, Bahçelievler	2881484	4100877	1	9
+Calli Petrol Yenibosna Subesi	Köyceğiz Sk. No:21A, Bahçelievler	2882448	4101544	14	9
+VakıfBank Yenibosna İstanbul Şubesi	Çobançeşme Mahallesi Sanayi Caddesi No:44AD Bahçelievler/İstanbul	2882361	4099606	12	9
+Garanti Yenibosna Çarşı Şubesi	Köyceğiz Sokak No:71, Bahçelievler	2883419	4100194	12	9
+Yeni Nesil Sanat Merkezi	Ülkü Sk. No:21, Lüleburgaz	2735093	4140388	10	9
+Yenidoğu Okulları Başakşehir Kampüsü	Mevlana Celaleddini Rumi Cd No:26, Başakşehir	2880959	4110466	10	9
+Yeni Vizyon Anadolu Lisesi	Şehit Celal Madendere Caddesi 63, Büyükçekmece	2860954	4099912	10	9
+Yeni Palmiye Cafe ve Restaurant	Yoğurthane Cd. No: 6, Büyükçekmece	2851279	4099912	1	9
+Toki Kayasehir Yeni Bolge	Kayaşehir Fenertepe Bölgesi, Başakşehir	2878074	4113114		9
+Seda Otel - Yenikapı Aksaray	Langa Karakolu Sk. No:2, Fatih	2895522	4100608	4	9
+Istanbul Yeni Yuzyıl Üniversitesi	Caddesi, Yılanlı Ayazma Yolu No:26, Zeytinburnu	2890666	4101645	11	9
+Begonvil yeni nesil meyhane	Asmalı mescit mah. No:20, Beyoğlu	2897451	4103026	1	9
+Sefahat Yeni Nesil Meyhane	Ekrem Tur Sk. No:5 Kat:4, Beyoğlu	2897766	4103548	1	9
+Ferah Mahallesi Yeni Cami	Ferah Emlak, Abdülbaki Gölpınarlı Caddesi 8/A, Üsküdar	2907488	4103151	8	9
+Yeni Demir Sürücü Kursu	2386/2 34265 İstanbul, Sultangazi Sitesi	2887784	4109879	10	9
+Sadakatsiz Yeni Nesil Meyhane	Halaskargazi Cad. No:139 Kat:12, Şişli	2898664	4105578	1	9
+Yeni Huzur Tıp Merkezi	Çağlayan Mah. Ayazma Cad, Ferdağ Sk. No:11, Kağıthane	2898200	4108195		9
+Yeni Levent Spor Kulübü	Levent Anadolu Lisesi, Konaklar Mahallesi , Faruk Nafiz Çamlıbel, Beşiktaş	2901209	4108961		9
+Yeni Burdur Tapu Müdürlüğü	Şht. Özpolat Cd. No:9, Burdur	3027987	3771782		9
+QNB Finansbank Yeniköy Şubesi	Köybaşı Cd. No: 124, Sarıyer	2906705	4111848	12	9
+Tiryaki Yeniköy Kebab Restaurant	Köybaşı Cd. No:138, Sarıyer	2906602	4111816	1	9
+Yenikoy Spor Kulubu Tesisleri	Yeniköy mah Köybaşı Cad, Yalı Sk. No:3, Sarıyer	2906529	4111725	3	9
+Pazarbaşı Motor Honda Yeniköy	Köybaşı Caddesi 186A, Sarıyer	2906259	4111595	33	9
+Yeni Yaşam Özel Eğitim	Uludağ Caddesi 131, Seydişehir	3186054	3740724	32	9
+Kuveyt Türk Meram Yeniyol	Armağan Mah. Yeni Meram Cad. Karagül Apt, No: 52/A	3246938	3786874	12	9
+Yenİ HalİL İBrahİM Sofrasi	Demiryolu Cd. No:5, Eğirdir	3082434	3787757	1	9
+Yeni Köşk Esra Otel	Kadılar 2. Sk. No:7, Karatay	3250211	3787294	4	9
+Yenimahalle Eğitim Ve Araştırma Hastanesi	Batıkent Bulvarı 4, Yenimahalle	3268876	3996413	5	9
+Yeni Lale Surucu Kursu	Yeni, Atatürk Blv. No:88 Kat:5, Nevşehir	3470936	3862318	10	9
+Kebapçı Mesut hakim yenigün	Kocavezır mahallesi karacaoğlan caddesi, 32023. Sk. No:41, Seyhan	3532210	3698455	1	9
+SAĞLIK BAKANLIĞI YENİ BİNA	ÜNIVERSITELER MAH. 1604 CAD. NO: 9 BILKENT, ANKARA	3275236	3990335	13	9
+Yeni Ceyhan Devlet Hastanesi	Adatepe Mahallesi, Ceyhan	3583528	3701624	6	9
+Yenimahalle Belediyesi Düğün Salonu	Yenimahalle	3280983	3996189		4
+Yeni Binyil Surucu Kursu	Meşrutiyet Cd. No 7 kat 8, Çankaya	3285559	3991779	10	9
+Yeni Yüz Grup Eğitim	İzmir 2. Cadde 43, Çankaya	3285138	3992114	10	9
+Özel Yeni Nesil Anaokulu	Fevzi Çakmak Cd. YSE-2 Evleri A-B Blok 3/1, Kırşehir	3416769	3914658	10	9
+Yeni Turan Primary School	Samanyolu Cd. No:70, Altındağ	3284680	3995251	10	9
+Yeni Mahalle Toki Konutlari	Bostan Sk. No 18, Ardahan	4271233	4110868		9
+Yeni Yigit Surucu Kursu	Vatan Cd. no:25a, Pendik	2928428	4086637	10	9
+Yeni Pelin Optik - Gözlükçü	Papatya Sk. No:16/B, Pendik	2923647	4087896	33	9
+Yenice 19 MAYIS Ortaokulu	yenice kasabası inegöl/Bursa	2950849	4006526	10	9
+Yeni Gebze Adalet Sarayı	Gebze	2941903	4080942		4
+Yeni Bayramoğlu Unlu Mamülleri	Fatih Sultan Mehmet Cd, Darıca	2936800	4079873	33	9
+Yenisehir Vet Veteriner Klinigi	Mustafa Akyol Sokağı No:11 D:133, Pendik	2930774	4092754	33	9
+Yenisehir Aile Saglik Merkezi	Kardelen Sk. No:4, Pendik	2929281	4092362		9
+Bulvarkent Sitesi Kurtkoy Yenisehir	Meşe Sokak 8/1, Pendik	2930116	4092177	4	9
+Switch Zone Pilates Yenimahalle	Mahallesi, Akın Cd. No:28, Yenimahalle	3280882	3996523		9
+Yenigül Lokantası (PAÇACI CEMAL)	Akpınar Cd. 1/A, Çorum	3495095	4055568	1	9
+Muradiye Yenimahalle Sevgi Koleji	913. Cadde 55, Yenimahalle	3278792	3997465	10	9
+Muradiye Yenimahalle Sevgi Koleji	913. Cadde 55, Yenimahalle	3278904	3997470	10	9
+Yeni Demet Sürücü Kursu	405. Cd. 10 A, Yenimahalle	3279051	3996753	10	4
+Yenimahalle Türk Telekom Müdürlüğü	401. Cadde, Yenimahalle	3278705	3996910		9
+Yenimahalle Tapu ve Kadastro Müdürlüğü	Barış Cd. No:10, Yenimahalle	3279675	3996884		9
+Saki Yeni Nesil Meyhane	Şahabettin Bilgisu Cd, İzmit	2992756	4076215	1	9
+Yeni Cuma Çay Bahçesi	Yeni Cuma Parkı, Pertev Paşa Caddesi 21, İzmit	2993127	4076331	2	9
+Cilve Yeni Nesil Meyhane	Demokrasi Cd. No:25, İzmit	2996370	4076297	1	9
+Yeni Siteler Alaplı Zonguldak	Yenı Sıteler Mah. İstıklal Cad. No: 8, Zonguldak	3138631	4118685	17	9
+Yeni Konak Hotel Garden	Tarihi Çarşı, Hanarası Sk. No : 44/2, Safranbolu	3269697	4124473	4	9
+Samsun Ayvacık Yeniköy Köyü	Samsun/Ayvacık yeniköy mahallesi	3649519	4100387	4	9
+Samsun Ayvacık Yeniköy Köyü	Samsun/Ayvacık yeniköy mahallesi	3650228	4100436	4	9
+Yeni Mahalle Tramvay Durağı	Vatan Cad, Atakum	3623777	4135172		9
+Beerdush Yeni Nesil Meyhane	Denizevleri Mahallesi, Adnan Menderes Bulvarı, 205. Sk. No:1, Atakum	3629494	4132994	1	9
+Yeni gij gij restaurant	Gaziosmanpaşa Blv. No:217, Tokat	3655242	4031115	1	9
+Sivas Akademi YeniÇizgi Okulları	Paşa Çayırı 2. Sokak 17, Sivas	3701818	3972469	10	9
+Bayazhan Yeni Nesil Meyhane	Atatürk Blv. No:119 D:1, Şahinbey	3737070	3706168	1	9
+Özel Yeni Ufuklar Koleji	4024. Sokak 10, Karaköprü	3880206	3719046	10	9
+Yeni Dunya Kres ve Anaokulu	Söğütlü Mah. Barbaros Hayrettin Paşa Sok. No: 49 Doktor Evleri Sit, Akçaabat	3961559	4101132	10	9
+Yenal Madeni Yağ ve Filtre	5 Nolu Sk. Sanayi Sitesi No:10, Giresun	3842633	4090959		9
+Mavi Yengeç Butik Otel Çeşme	5005. Sk. No:37, Çeşme	2635005	3830795	4	4
+Yenişehir İlçe Milli Eğitim Müdürlüğü	1. Cadde 118A, Yenişehir	3458986	3678531		9
+Yapı Kredi - Mersin Yenimahalle Şubesi	Yeni Mahallesi Çakmak Caddesi No:48B, Mersin	3462914	3680616	12	9
+Efendiler Kulubu Yeni Nesil Meyhane	286/1. Sk. No:1/c, Bayraklı	2718545	3845047	1	4
+Ege Üniversitesi Biyomühendislik Yeni Bina	Bornova	2723284	3845531		4
+Ziraat Bankası Yenipazar/Aydın Şubesi	Yeni Mahallesi Yörük Ali Efe Caddesi No: 11 09350 Yenipazar Aydın	2819429	3782283	12	9
+Yeni Genç Simitçilik Unlu Mamülleri	Turhan Alakent Caddesi 23, Alaşehir	2851734	3835221	33	9
+Yeni Parti Mudanya İlçe Başkanlığı	İpar Cd. Bina No 42, Kat:1 D:1, Mudanya	2888468	4037557		9
+Fulya Yener Guzellik ve Bayan Kuaforu	1882. Sk. No:72, Esenyurt	2866073	4102152	33	4
+Ozel Corlu Yeni Nesil Anaokulu	Ziya Gökalp 4. Sokak 5, Çorlu	2787613	4114482	10	9
+Yeni Avrupa Çorlu Sürücü Kursu	Yıldız İş Merkezi, Kumyol Cd. D:11, Çorlu	2780368	4115884	10	9
+Aras İnşaat Yeni Yaşam Konakları	Kıbrıs Caddesi 260, Arnavutköy	2874752	4119866		9
+Yeni Bahar Fırın Kafe Restaurant	M TERMESOS BULV, Döşemealtı	3057215	3698162	1	9
+Ziraat Bankası Yeniköy/İstanbul Şubesi	Yeniköy Mahallesi Köybaşı Caddesi No: 68 A 34464 Sarıyer İstanbul	2907072	4112248	12	9
+Bozüyük Şehirlerarası Yeni Otobüs Terminali	Bursa - Eskişehir Karayolu [D-200] [E-90], Bozüyük	3004315	3989844	30	9
+Yenikent Kapalı Spor Salonu Eskisehir	Şehit Anıl Gül Spor Salonu, Necdet Yıldırım Sokak 11, Odunpazarı	3051686	3974903	24	9
+İki Tek Yeni Nesil Meyhane	İsmetinönü-1. Cadde 123, Tepebaşı	3050534	3978281		9
+Eie Yenilenebilir Enerji Genel Mudurlugu	Eskişehir Yolu 3, Çankaya	3277386	3990905		9
+Yenigür Traktör Yedek Parçaları Ankara	Büyük Sanayi 1. Cadde Sedef Sokak Sonborsan İşhanı No :13/17, Ankara	3283778	3995164	33	9
+Garanti BBVA Yeni Sanayi Şubesi	Anafartalar Mah. Kazım Karabekir Cad. No: 91 D: 20-21, Başkent İş, Altındağ	3285177	3994952	12	9
+Olmaz Olsun - Yeni Nesil Meyhane	Tunus Caddesi 90, Çankaya	3285955	3990754	1	9
+Yeni Öz Gür Sürücü Kursu	Imami Azam Cd No:24, Pendik	2929916	4086485	10	9
+Yeni Metropol İlkyardım Eğitimi Merkezi	Eryılmazlar Sk. No 6, Ataşehir	2910766	4096681	10	9
+Ziraat Bankası Yenipazar/Bilecik Şubesi	Osmangazi Mahallesi Seven Sokak No: 11 A / A 11780 Yenipazar Bilecik	3051852	4017780	12	9
+Yeni Batı Kişisel Gelişim Kursu	2386. Sk. No:13, Yenimahalle	3268859	3997395	10	4
+Turkiye Is Bankasi Yenicami Sakarya Subesi	15 Temmuz Blv. No:9A, Adapazarı	3040524	4077298	12	9
+Muzipo Kids Kocaeli İzmit Yenişehir	Paşa Caddesi 51B, İzmit	2996586	4076711	20	9
+Yenimahalle Mesleki ve Teknik Anadolu Lisesi	Hendek	3073356	4078483	10	4
+Yeni Mahalle Samsun Simit Fırını	Yeni Mahallr, Atakum	3623771	4135194	1	9
+RE/MAX Yeni Gayrimenkul Danışmanlık	eymen sitesi, yirmiikigün mahallesi şehit polis, 32096. Sk. no:10D, Onikişubat	3685877	3759146		9
+Yeniay Özel Eğitim ve Rehabilitasyon Merkezi	125. Yıl Atatürk Cd. 49 A, Kastamonu	3377472	4137110	10	9
+Uzm. Dr. Mezihat Beyoğlu Yenilenme Kliniği	KUŞKAVAĞI MAH. ATATÜRK (BULVAR). CADDE, SOKAK 83 - 7, Konyaaltı	3064193	3687315		9
+Tereci Yoresel Bakkal - Yeni Girne Magazasi	Akın Kıvanç Sk. No: 44/A 44/C, Bayraklı	2712070	3847630	17	9
+Ziraat Bankası Yenişakran-Aliağa/İzmir Şubesi	Yenişakran Mahallesi Şair Namık Kemal Caddesi No: 53 / 7 35810 Aliağa, İzmir	2706677	3888604	12	9
+Yeni Önder Sürücü Kursu/Konak-İZMİR	Yeşillik Cd. No:8, 35270, Konak	2713026	3840139	10	9
+Kiptas Yenikent 2 Etap A4 Blok	662. Sokak 71/k, Esenyurt	2867935	4104136		9
+Ziraat Bankası Radar-Yenibosna/İstanbul Şubesi	Yenibosna Merkez Mahallesi Köyceğiz Sokak No: 19 A 34197 Bahçelievler, İstanbul	2882459	4101479	12	9
+Otorapor Çorlu Yeni Sanayi Oto Ekspertiz	Zafer Bakım Onarım 7. Sokak Yeni Sanayi Sitesi No:25 59860 D:No:25, Çorlu	2783836	4114575		9
+Yenikapı Surp Tateos Partoğomeos Ermeni Kilisesi	Alboyacılar Sokak 57, Fatih	2895141	4100336	9	9
+Yeni Huzur Ağız ve Diş Sağlığı Polikliniği	Açık Türbe Sk. 6-8, Üsküdar	2901557	4102191	6	9
+Yeni Gonul Bagi Dugun Kina Salonu	Askerlik şube karşısı, 128. Sk. No:14, Seydişehir	3184247	3742195		9
+Kuveyt Turk Konya Yeni Toptancilar Şubesi	Karakayış Cd. No:287, Karatay	3252563	3790778	12	9
+II. Abdülhamid Han Ortaokulu Yeni Bina	Keskin Cd. No:5, Etimesgut	3265513	3993478	10	9
+Yükselen Yeni Nesil Sınav ve Destek Merkezi	Kenan Evren Bulvarı, 78032. Sk. No:12, Çukurova	3530714	3703384	10	9
+Vestel Merkez Yenice Yetkili Satis Magazasi	Atatürk Cd. No:12, Kırşehir	3416140	3914310	33	9
+Cankaya Garage Arac Yenileme ve Koruma Merkezi	702. Sk. No : 5 / A, Çankaya	3285830	3986998		4
+Yenimahalle Ilk Orta ve Imam Hatip Okulu	5137. Sk. No:26, Çayırova	2936596	4082088	10	4
+Yeni Rotam Ozel Egitim ve Rehabilitasyon Merkezi	Yeni Batı Mahallesi, 2402. Sk. No:6, Yenimahalle	3268810	3997784	10	9
+Yenimahalle Amerikanca Kültür Yabancı Dil Kursu	Akın Caddesi 20, Yenimahalle	3280877	3996474	10	9
+Yeni Nesil Açı Özel Öğretim Kursu	Mako İşhanı, Kemal Güneş Cd. Kat:5, Karabük	3261639	4119621	10	9
+YENi GÖNÜL BAĞI Düğün Salonu ve Restaurant	Kislik Mah. şehit bekir karakaş cad no:59, Zile	3587759	4031493		9
+Yeni Nesil Adiyaman Cigkofte Kenan Usta	Atatürk Cd, Adıyaman	3827725	3776162	1	9
+Ocean Man Yeni Nesil Berber ve Bakım Salonu	Şükrüpaşa Mahallesi 14.cadde ulusoy gölbasi evleri no:1/23, Tevfik, Edirne	2658834	4166941	33	9
+Ziraat Bankası Ahmet Yesevi-Yenibosna/İstanbul Şubesi	Hürriyet Mahallesi Ahmet Yesevi Caddesi No: 146 -148A 34188, İstanbul	2883869	4100560	12	9
+Yeni Yuzyil Universitesi Gaziosmanpasa Hastanesi Yonetim Binasi	Eski Edirne Asfaltı Caddesi 34, Gaziosmanpaşa	2890805	4105913	5	9
+Migros Yeni Mahalle Aşım Bey Caddesi Mağazası	İvedik Cd. A Blok Apt No:27 Ac, Yenimahalle	3280630	3996334	17	9
+Uludağ Üniversitesi Yenişehir İbrahim Orhan Meslek Yüksekokulu	İznik - Yenişehir Yolu No:57	2965680	4028378	10	9
+Yenişehir Yusuf Ateş Anadolu İmam Hatip Lisesi	Hatuniye Sk. 3/5A, Yenişehir	2965294	4027481	10	9
+Yenimahalle İlçe Milli Eğitim Müdürlüğü ArGe Birimi	Miralay Nazım Bey Sokak 133/b, Yenimahalle	3281072	3996644		9
+Bafra Yeniden Dogus Ozel Egitim Ve Rehabilitasyon Merkezi	Cevher Çk. No:3, Bafra	3591933	4156240		9
+Özel Beşirli Yeni Dünya Gündüz Bakımevi ve Anaokulu	Mah, Eşref Bitlis Cd. No:10/A, Ortahisar	3967377	4099472	10	9

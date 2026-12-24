@@ -1,0 +1,401 @@
+#3_200_10 3_202_8 3_199_12 3_200_12 3_200_13 3_205_11 3_203_5 3_202_5 3_202_6 3_203_6 3_203_12 3_203_7 3_203_4 3_204_5 3_204_4 3_205_5 3_200_11 3_221_2 3_201_7 3_204_6 3_205_3 3_201_9 3_201_10 3_201_8 3_202_7 3_207_3 3_202_9 3_201_11 3_201_12 3_206_10 3_202_10 3_204_8 3_206_6 3_202_11 3_237_9 3_205_4 3_231_11 3_203_11 3_206_2 3_203_8 3_204_12 3_204_11 3_203_9 3_207_2 3_204_9 3_203_10 3_206_4 3_204_10 3_236_11 3_206_3 3_208_3 3_208_2 3_204_7 3_205_7 3_205_6 3_206_5 3_207_5 3_206_7 3_207_4 3_205_10 3_206_9 3_205_9 3_206_8 3_221_1 3_232_12 3_220_2 3_220_3 3_221_3 3_222_2 3_223_2 3_222_4 3_222_5 3_223_5 3_223_4 3_223_3 3_222_3 3_224_4 3_225_3 3_225_4 3_225_5 3_224_5 3_226_6 3_219_3 3_227_7 3_227_8 3_227_6 3_227_5 3_226_3 3_231_10 3_232_11 3_231_9 3_228_7 3_228_8 3_232_10 3_232_9 3_233_11 3_233_12 3_233_10 3_229_6 3_230_10 3_230_9 3_229_9 3_229_8 3_229_7 3_230_7 3_234_11 3_235_8 3_234_13 3_234_12 3_235_11 3_235_12 3_238_10 3_237_10 3_237_8 3_236_10 3_236_8 3_236_9 3_234_14 3_233_13
+SMK Assunta	Sekolah Menengah Kebangsaan Assunta, Jalan Changgai, Seksyen 9, Petaling Jaya	10165057	310045	10	9
+SMK La Salle	Jalan Chantek 5/13, Petaling Jaya	10165430	310064	10	9
+SMK Westlands	3, Jalan Khaw Sim Bee, George Town	10031834	542257	10	9
+SMK Santubong	Jalan Pantai Puteri, Kuching	11031785	172441	10	9
+SMK Tambunan	Jalan Tambunan Kota Kinabalu, 500	11640333	572263	10	9
+SMK Hamid Khan	Lorong Delima 8, Gelugor	10030265	538147	10	9
+SMK St. George	Jln Macalister, George Town	10030773	542196	10	9
+SMK Bukit Changgang	Smk Bukit Changgang, Banting	10162254	282299	10	9
+Smk Damansara Jaya	Jalan SS 23/23, Damansara Jaya, Petaling Jaya	10161594	313112	10	9
+SMK Sri Utama	Lorong 51a/227b, Petaling Jaya	10163071	309878	10	9
+SMK Taman Yarl	Jalan Awan Larat, Petaling	10166693	306748	10	9
+SMK Pulau Nyior	Sekolah Menengah Kebangsaan Pulau Nyior, Gelong	10039385	628207	10	9
+SMK Kepong Baru	SMK Kepong Baru, Jalan Helang, Batu	10164684	319807	10	9
+SMK Sri Rahmat	Jkr 4868, Skudai Hwy, Johor Bahru	10369215	150547	10	9
+SMK Seri Perling	Jalan Undan 8, Taman Perling, Johor Bahru	10368392	148374	10	9
+SMK Impian Emas	Jalan Impian Emas, Johor Bahru	10368183	153741	10	9
+SMK Taman Universiti	Jalan Pendidikan, Skudai	10361754	152744	10	9
+SMK Datuk Bendahara	Jalan Paya Batu, Jasin	10242496	230767	10	9
+SMK Matang Jaya	SMK Matang Jaya, Taman Matang Jaya, Jalan Matang, Kuching	11030735	158149	10	9
+SMK Bahang Penampang	SMK Bahang Penampang, Peti Surat 352, 89507 Penampang, Sabah	11608859	592443	10	9
+SMK King Edward VII	Jalan Stesen, Taiping	10073534	485627	10	9
+SMK Seri Alam 2	Jln Persiaran Seri Alam, Masai	10389146	151149	10	9
+SMK Bandar Baru Salak Tinggi	Jln Dahlia 4/2, Bandar Baru Salak Tinggi	10171994	282756	10	9
+SMK Dato Abdul Rahman Yakub	Bota	10088374	435060	10	4
+SMK Datuk Haji Ahmad Badawi	1336, Jalan Datuk Haji Ahmad Badawi, Kepala Batas	10042963	550774	10	9
+SMK Bandar Baru Sungai Buloh	Jalan BRP 1/10, Sungai Buloh	10156263	320816	10	9
+SMKA Al	10460, Jalan Air Itam, George Town	10030329	540918	10	9
+SMK Shahbandaraya	No. 1, Jalan Raja Nong, Klang	10146481	302441	10	9
+SMK Seafield	Jalan USJ 2/5, Subang Jaya	10158486	306114	10	9
+SMK Rahmat	SMK Rahmat, Melaka	10205219	236637	10	9
+SMK Lunas	Jln Padang Serai, Sungai Seluang	10053767	544001	10	9
+Smk Kulim	Jalan Sultan Badlishah, Padang China	10055848	540026	10	9
+Smk Selama	SMK Selama, Kuala Selama	10068581	523992	10	9
+SMK Ibrahim	436B, Jalan Kolam Air, Sungai Petani	10048946	565370	10	9
+SMK Clifford	Jalan Taiping, Kuala Kangsar	10093781	477166	10	9
+SMK Sik	Sik	10074712	582830	10	4
+Smk Menjalara	Jalan 2/62b, Taman Manjalara, 52100 Kuala Lumpur, Wilayah Persekutuan, Batu	10163630	319330	10	9
+SMK Jinjang	Sekolah Menengah Kebangsaan Jinjang, Jalan Jinjang Setia, Batu	10165453	322326	10	9
+Smk Selandar	Jalan Selandar	10237485	238812	10	9
+SMK Laksamana	Jalan Tajul, Kota Tinggi	10389560	172331	10	9
+SMK Salor	Jalan Salor	10219247	603866	10	9
+SMK Gambang	Jln Sekolah, Gambang	10313647	372341	10	9
+SMK Panji	354, Jln Raja Perempuan Zainab II, Panji	10229484	612329	10	9
+SMK Zainab	Jalan Telipot, Lundang	10225488	610576	10	9
+SMK Padungan	Sekolah Menengah Kebangsaan Lumba Kuda, Jalan Tan Sri Datuk William, Kuching	11036214	154799	10	9
+SMK Asyakirin	Bintulu	11311336	326765	10	4
+SMK Kinarut	Jln Pengalat Lok Kawi, Papar	11603594	582977	10	9
+SMK Lutong	Jalan Pantai, Kampong Tulang	11400302	446182	10	9
+SMK Tebobon	Smk Tebobon, Pati Surat A-12, Kota Kinabalu	11616618	605715	10	9
+SMK Titingan	Peti Surat 61814, Tawau	11790871	424764	10	9
+Smk Tamparuli	Kampung Nabalu, Tamparuli	11626060	614462		9
+SMK Timbua	SMK Timbua, Ranau	11686052	611492	10	9
+Smk Bukit Jambul	Georgetown, Gelugor	10029090	534869	10	9
+SMK Sungai Ara	Jalan Dato Ismail Hashim, Bayan Lepas	10027116	531918	10	9
+SMK Alam Megah	Jalan Sungai Gapis 27/72, Shah Alam	10156889	301217	10	9
+SMK Putra Perdana	No. 1, Jalan PP 3A, Taman Putra Perdana, 47130, Puchong	10162093	294403	10	9
+SMK Bukit Kuda	Jalan Perak, Kapar	10145742	304422	10	9
+SMK USJ 4	Jalan USJ 4/3, Subang Jaya	10157566	305468	10	9
+SMK Lembah Subang	SK and SMK Lembah Subang, Petaling Jaya	10158072	311460	10	9
+SMK USJ 8	Persiaran Kewajipan, Subang Jaya	10159213	304500	10	9
+SMK Sri Permata	3, Jalan SS 3/98, Petaling Jaya	10161330	310246	10	9
+SMK Damansara Utama	Jalan SS 20/21, Petaling Jaya	10162536	313716	10	9
+SMK Seri Sepang	Jln BBST, Bandar Baru Salak Tinggi	10174086	281018	10	9
+SMK Raja Jumaat	5460, Jalan Seremban, Port Dickson	10181050	255854	10	9
+SMK Undang Rembau	No. 1, Jalan Mampong, 71309, Rembau, Negeri Sembilan	10209676	258672	10	9
+SMK Seri Saujana	Jalan Mesra Ria, Petaling	10168417	306852	10	9
+SMK Puteri Seremban	Jalan Labu Lama, Seremban	10192355	272603	10	9
+SMK Seri Permaisuri	Jalan Seri Permaisuri, Kuala Lumpur	10171739	310719	10	9
+SMK Cheras Perdana	5/39, Jalan Cheras Perdana	10176549	304501	10	9
+S.M.K Pandan Indah	No. 1, Jalan Pandan Ilmu, Pandan Indah	10175147	312270	10	9
+SMK (P) Pudu	Sekolah Menengah Kebangsaan (P) Pudu, 55k, Jalan Foss, Bandar Kuala Lumpur	10171487	313175	10	9
+SMK Taman Tasik	Jalan Tasik Tambahan 2, Pandan Indah	10177279	312587	10	9
+SMK Datok Lokman	Jalan Kampung Pandan, Bandar Kuala Lumpur	10172860	313946	10	9
+Smk Simpang empat	Simpang Ampat	10047623	527941	10	4
+SMK Bukit Indah	Ampang	10177674	315595	10	4
+SMK Iskandar Shah	Jalan Kampung Kelubi, Jasin	10243102	231597	10	9
+SMK Bukit Bandaraya	Lrg Maarof, Kuala Lumpur	10167175	314307	10	9
+SMK Lubok Buntar	Jalan Raya, Bagan Samak	10058915	513753	10	9
+SMK Aman Jaya	Jalan Sungai Lalang, Sungai Petani	10052002	569988	10	9
+SMK Dato Kailan	Jln Paya Keladi, Kepala Batas	10046727	553921	10	9
+SMK Seri Mahawangsa	Jalan Changlun, Jitra	10042033	627250	10	9
+SMK Seri Ampang	Jalan Damai, Bandar Kuala Lumpur	10173000	316261	10	9
+SMK Bertam Perdana	SMK Bertam Perdana, Kepala Batas	10046681	553154	10	9
+SMKA Kuala Lumpur	Jalan 2/62, Batu	10162614	319755	10	9
+SMK Seri Hartamas	Jalan 48/70a, Kuala Lumpur	10164706	315790	10	9
+SMK Bukit Sentosa	Serendah	10156840	340187	10	4
+SMK Taman Ehsan	Jalan E 3/4, Kepong	10162296	322253	10	9
+SMK Sungai Kertas	11, Jalan Ksk 7, Batu Caves	10168684	325687	10	9
+SMK Puteri Ampang	Jln Ampang, Bandar Kuala Lumpur	10172885	316275	10	9
+SMK Hulu Kelang	Sekolah Menengah Ulu Kelang, KM 7, Jalan Hulu Kelang, 68000 Ampang	10174744	316349	10	9
+Smk Sungai Pusu	Kuala Lumpur, Malaysia, Gombak	10171732	323780		9
+SMK Hillcrest (SMKHC)	No. 1, Taman Seri, Batu Caves	10170821	324426	10	9
+SMK Danau Kota	Lot 21570, off, Jalan Genting Kelang, Setapak	10171425	320137	10	9
+SMK Lembah Keramat	Jalan AU4, Melawati	10175977	319840	10	9
+SMK Kampung Raja	Hulu Telom	10140769	456406	10	4
+SMK Sri Kiambang	Gual Periok	10209277	602230	10	4
+SMK Baroh Pial	Kampung Bukit Tandak, Gual Periok	10200567	594808	10	9
+SMK Raja Perempuan	Jalan Batu Bungkal, Ipoh	10109164	457843	10	9
+SMK Kangkar Pulai	Persiaran Pulai Indah, Taman Pulai Indah, Skudai	10357872	155299	10	9
+SMK Sri Tebrau	Jln Rentaka,\nTaman Sri Tebrau, Johor Bahru	10377480	148631	10	9
+SMK Permas Jaya	Jalan Permas 3/10, Masai	10382307	151019	10	9
+SMKA Sharifah Rodziah	Jalan Telok Emas / Alai, Telok Mas	10231595	216886	10	9
+SMKA Sultan Muhammad	Jalan Tunku Abdul Rahman, Bukit Baru	10226337	223456	10	9
+SMK Dang Anum	Jalan Jasin, Merlimau	10242757	215746	10	9
+Smk Sungai Rambai	Jalan Parit Putat, Sungai Rambai	10249263	212950	10	9
+SMK Bandar Mas	Peti Surat 11, Bandar Penawar, Tanjung Surat	10414534	161116	10	9
+SMK Seri Pengkalan	No.1, Seri Pengkalan, Melaka Pindah	10222303	237186	10	9
+SMK Raja Muda	Smk Raja Muda, Jln Mahmood, Parit Jawa	10264750	196233	10	9
+SMKA Maahad Muar	5, Jln Junid, Muar	10255674	202991	10	9
+Smk Bukit Damar	Bukit Damar, Lanchangi	10212984	353303	10	9
+Smk Seri Tangkak	Tangkak	10256221	228724		4
+SMK Sri Gunung	Bukit Chenda, Gunong, Bachok	10235189	599249	10	9
+SMK Cherang Ruku	Semerak	10249080	586184	10	4
+Smk Padang Enggang	Jalan Pasir Hor, Kota	10224691	607890	10	9
+SMK Tengku Bariah	sekolah menengah tengku bariah, Kuala Terengganu	10313666	529969	10	9
+Smk Pelabuhan Kuantan	Balok	10338087	395830	10	4
+SMK Chengal Lempong	24, Lrg Balok Permai 15	10336263	393182	10	9
+SMK Balai Besar	Sura	10340586	473453	10	4
+SMK Seri Dungun	Jalan Merbuk, Kuala Dungun	10341432	476504	10	9
+SMK Balai Ringin	Km93, Serian	11074933	104940	10	4
+SMK Batu Lintang	Jalan Kolej, Jalan Batu Lintang, Kuching	11034731	153254	10	9
+SMK Demak Baru	Jln Diplomatik, Kuching	11036951	158608	10	9
+SMK Bandar Bintulu	Peti Surat 607, Bintulu Bintulu	11307990	319526	10	9
+SMK Sungai Maong	Lor Pisang Barat 11C, Kuching	11031661	154738	10	9
+Smk Selirik Kapit	smk selirik, Kapit	11297847	200032	10	9
+SMK Kapit No. 2	Sarawak, Jalan Bleteh, Kapit	11292706	200711	11	9
+Smk Benoni, Papar	Peti Surat 189, Papar	11593282	568759		9
+PPKI SMK Sanzac	Jalan Sanzac, Kota Kinabalu	11606554	595975	10	9
+SMK Merbau, Miri	SMK MERBAU,Lot 6410, Blok 10,Kuala Baram Land District, Bandar Baru, Miri	11404863	445674	10	9
+SMK Pekan Telipok	Jalan Norowot, Kota Kinabalu	11618220	609486	10	9
+SMK Alam Megah 2	1, Persiaran Kuala Langat, Shah Alam	10156455	300493	10	9
+SMK Sungai Kapar Indah	SMK Sungai Kapar Indah, Jalan Harapan 3, 42200, Klang	10137635	309825	10	9
+SMK Bandar Baru Bangi	Bandar Baru Bangi	10176993	294642	10	4
+SMK Tunku Ampuan Durah	km 6, Jalan Sikamat, Seremban	10196026	273556	10	9
+SMK Dato Mohd Said	Smk Dato Mohd Said, Nilai	10179666	280261	10	9
+SMK Taman Dato Harun	Km, 12, Jalan Klang Lama, Petaling Jaya	10163509	307831	10	9
+SMK Bandar Tun Razak	Jalan Jaya, Kuala Lumpur	10172379	309131	10	9
+SMK Seri Bintang Selatan	Jalan 3/91A, Kuala Lumpur	10173537	311943	10	9
+SMK Convent Bukit Nanas	Bukit Nanas St, Kuala Lumpur	10170116	315294	10	9
+SMK Tun Hussein Onn	Jln Siakap, Seberang Jaya	10040588	538967	10	9
+SMK Methodist (ACS) Sitiawan	SMK Methodist ACS Lin Chen Mei,, Jalan Sitiawan	10070078	419666	10	9
+SMK Sultan Abdul Aziz	Jalan Padang Tembak, Teluk Intan	10101300	400091	10	9
+SMK Bandar Sungai Petani	SMK Bandar, Jalan Pahlawan, Sungai Petani	10049767	565897	10	9
+SMK Sungai Pasir Kechil	Jalan Kuala Ketil, Sungai Petani	10052148	562572	10	9
+SMK Taman Ria Jaya	Lorong Inang 5/2, Sungai Petani	10052327	565048	10	9
+SMK Bandar Puteri Jaya	Persiaran Bandar Puteri Jaya 1, Sungai Petani	10053250	560861	10	9
+SMK Raja Permaisuri Bainun	226, Jalan Intan, Ipoh	10107686	462795	10	9
+SMK Syed Mohamed Al	Compleks Pendidikan Jalan Stadium, Alor Setar	10037706	613694	10	9
+Smk Tunku Abd Aziz	Jalan Kampung Kangkong, Pengkalan Kundor	10037328	602281	10	9
+SMK Datuk Syed Ahmad	Kuala Nerang Alor Setar, Belimbing Kanan	10060664	625077	10	9
+SMK Bukit Rahman Putra	No. 1, Jalan BRP 7/1, Bukit Rahman Putra, Sungai Buloh	10155539	323035	10	9
+SMK (L) Methodist Sentul	Jalan Sentul, Bandar Kuala Lumpur	10169397	317948	10	9
+SMK Raja Chulan Ipoh	Jalan Raja Musa Mahadi, Ipoh	10112428	458946	10	9
+SMK (P) Air Panas	Jalan Ayer Panas, Setapak	10171516	318960	10	9
+SMK Dato Usman Awang	139, Jalan Layang, Johor Bahru	10367014	147700	10	9
+SMK Bandar Putra Kulai	Jalan Nuri 9, Kulai	10363175	166168	10	9
+SMK Taman Selesa Jaya	Jalan Silat Harimau 33, Skudai	10363349	149539	10	9
+SMK Bandar Baru UDA	1 Jalan Padi Ria, Johor Bahru	10371929	149765	10	9
+SMK Pasir Gudang 2	Smk Pasir Gudang 2, Jalan Mawar Putih	10389430	147018	10	9
+SMK Pasir Gudang 3	44, Jalan Jati, Pasir Gudang	10391316	146279	10	9
+SMK Dato' Mohd Taha	Gemencheh Pet Shop, 5953 Jalan Okid 1	10239790	252676	10	9
+SMK Tunku Syed Idrus	KM 1, Jln Seremban - Tampin	10222561	247543	10	9
+Smk Tunku Putra Bp	39 Jalan Besar, Batu Pahat	10295841	194411	10	9
+SMK Convent Batu Pahat	250, Jalan Tan Swee Hoe, Batu Pahat	10295082	186244	10	9
+SMK Datin Onn Jaafar	JKR 1683, Jln Flora 9, Batu Pahat	10294310	185767	10	9
+SMK Megat Panji Alam	1399g, Jalan Panji Alam, Bukit Besar	10314519	530516	10	9
+SMK Indera Mahkota 2	Indera Mahkota, Kuantan	10327000	383360	10	9
+SMK Alor Akar, Kuantan	SMK Alor Akar, Kuantan	10335104	382659	10	9
+SMK Bandar Kuching No.1	Jalan Chong Kiun Kong, Kuching	11035960	154074	10	9
+SMK Chung Hua Miri	Level 2, Lot 1090, Jalan Brighton, Miri	11397816	437821	10	9
+SMK St. Joseph Miri	Jalan Brighton, Miri	11397334	437449	10	9
+SMK Bandar Utama Damansara 4	SMK Bandar Utama Damansara 4, Dataran Bandar Utama, Petaling Jaya	10161156	315444	10	9
+SMK Putrajaya Presint 9(2)	Jalan P9a, Putrajaya	10167578	293714	10	9
+SMK Seksyen 1 Bandar Kinrara	Jalan Kinrara 3, Puchong	10164323	305136	10	9
+SMK Seksyen 4 Bandar Kinrara	Smk Seksyen 4 Bandar Kinrara, Jalan Kinrara 5a, Puchong	10164659	304574	10	9
+SMK Saujana Indah, Nibong Tebal	Transkerian, Nibong Tebal	10048673	515172	10	9
+SMK Seri Setia, Teluk Intan	Jalan Padang Tembak, Teluk Intan	10103063	399176	10	9
+Asrama SMK Raja Perempuan Kelsom	Jalan Bukit Kerajaan, Kuala Kangsar	10094398	476895	10	9
+SMK Tan Sri Mohamed Yaacob	KM25, Timur-Barat Hwy, Jedok	10198005	581506	10	9
+SMK Methodist Girls School Ipoh	2, Jalan Raja Permaisuri Bainun, Ipoh	10108530	458670	10	9
+Smk Dato' Mohd Yunos Sulaiman	Pekan Nanas	10351205	151960	10	4
+SMK Tan Sri Mohamed Rahmat	Jalan Dataran 4, Johor Bahru	10371109	153857	10	9
+SMK Tun Syed Nasir Ismail	Jalan Bunga Raya Kecil, Johor Bahru	10376484	150967	10	9
+SMK Dato Sri Amar Di Raja	Jalan Tunku Bendahara, Muar	10257838	203958	10	9
+SMK Tengku Panglima Perang Tengku Muhammad	Bandar Indera Mahkota, Kuantan	10329338	382272	10	9
+SMKA Dato' Haji Abu Hassan Haji Sail Tahfiz Model Ulul Albab	Pedas	10205890	262877	9	4
+SMK Georgetown	Lorong Batu Lancang, George Town	10029913	539920	10	9
+SMK Putra	Pasir Akar	10250237	567010	10	4
+Smk Tropicana	1, Jln Tropicana Selatan, Petaling Jaya	10159818	312895	10	9
+SMK Perimbun	Malaysia, Cheras	10177016	306136	10	9
+SMK Jawi	Jln Serindit, Sungai Jawi	10048978	519655	10	9
+SMK Keladi	225, Jalan Keladi, Kulim	10055138	538589	10	9
+SMK Jelai	No. 1, Jelai, 73100, Kuala Pilah Johol, Negeri Sembilan	10236324	270460	10	9
+SMK Penanti	No. 1, Kampung Mengkuang, Kubang Semang	10046934	540568	10	9
+Smk Kiaramas	Persiaran Dutamas, Batu	10166353	317852	10	9
+SMK Paloh	Jkr 1153, Jln Kg. Merdeka, Paloh	10319195	219534	10	9
+SMK Dabong	Jalan Melor, Dabong	10200993	537745	10	9
+Smk Adela	SMK Adela, Pengerang	10418098	147478		9
+Smk Temangan	Temangan	10215104	568832	10	4
+SMK Keroh	KG Keroh, Kuala Krai	10220644	562927	10	9
+SMK CHAAH	SMK Chaah	10303745	224973	10	9
+SMK Hamzah	Jln Bahagia, Machang	10222120	576451	10	9
+SMK Puteri	Kota Bharu	10225021	613344	10	4
+SMK Geliga	Kampung Geliga, Kemaman, Cukai	10343642	421251	10	9
+SMK Paka	Jalan Santong, Kuala Paka	10343141	462475	10	9
+SMK Kabong	Jalan Badron, Kabong 94650 Kabong, Saratok	11110668	182038	10	9
+SMK Durin	Peti Surat 190, Sibu	11197685	212161	10	9
+SMK Oya	KM1, Jalan Oya-Mukah, Oya	11188555	286265	10	9
+SMK MUKAH	JALAN BESTARI, Mukah	11208020	288891	10	9
+SMK Suai	Miri	11371420	386155	10	4
+SMK Kapit	Peti Surat No.39 Kapit	11294646	201385	10	9
+SMK Kemabong	SMK Kemabong, Peti Surat 281, Tenom	11591591	491451	10	9
+SMK Banggi	Pulau Banggi, Kudat	11707267	713205	10	9
+SMK Pondok Upeh	Jalan Balik Pulau	10022051	533508	10	9
+SMK Air Itam	Jln Thean Tek, Air Hitam	10028735	539590	10	9
+S.M.K. Bukit Gambir	svk, Gelugor	10029744	537018	10	9
+SMK Abdullah Munshi	56, Jalan P. Ramlee, George Town	10031245	540869	10	9
+SMK Tunku Putra	Padang Matsirat	9973264	635156	10	4
+SMK Syed Alwi	Kayang, 01000, Kangar, Perlis, Seriab	10018313	639540	10	9
+SMK Seri Pantai	SMK Seri Pantai, Kuala Kedah	10028794	609635	31	9
+SMK Syed Sirajuddin	Jejawi, Jalan Besar Kangar, Sungai Adam	10023952	644549	10	9
+SMK Pendamaran Jaya	Jalan Young, Pelabuhan Klang	10142093	300627	10	9
+Smk Puchong Perdana	Jalan Perdana 4/1, Puchong	10160071	300501	10	9
+SMK Convent Klang	Jalan Kota, Klang	10144508	303785	10	9
+SMK Seksyen 19	Jalan Gelora 19/46, Shah Alam	10153300	305119	10	9
+SMK Subang Utama	Jalan SS18/1a, Subang Jaya	10158172	306849	11	9
+Smk Usj 23	C-04-GF, USJ 25/1c, Usj 23, Subang Jaya	10158118	301877	10	9
+SMK Seksyen 7	No. 1, Jalan Platinum 7/37, Shah Alam	10149463	308226	10	9
+SMK Seksyen 9	Sekolah Menengah Kebangsaan Seksyen 9, Jalan Tengku Ampunan Rahimah, Shah Alam	10152208	308879	10	9
+SMK TTDI Jaya	Jalan Sastera U2/1, Shah Alam	10155515	310420	10	9
+SMK Kelana Jaya	Jalan Bahagia, Petaling Jaya	10159715	310779	10	9
+SMK Bandar Enstek	Labu	10176790	275131	10	4
+SMK Bukit Bintang	No. 1, Jalan Utara, Petaling Jaya	10164104	310852	10	9
+SMK Jalan Empat	Jalan 4/10, Bandar Baru Bangi	10178175	296112	10	9
+SMK Chan Wa	219, Jln Temiang, Seremban	10193913	274020	10	9
+SMK Khir Johari	Jalan Berop, Tanjung Malim	10151711	369560	10	9
+SMK Taman Semarak	5647-5674, SMK Taman Semarak, Jalan TS 2/2A, Nilai	10181518	282178	10	9
+SMK Batu 8	Sekolah Menengah Kebangsaan Batu 8 Puchong	10162964	306045	10	9
+SMK Taman Desa	Jalan Desa Bakti, Kuala Lumpur	10168709	310276	10	9
+SMK Desa Perdana	30, Jalan Desa Mesra, Kuala Lumpur	10169031	310597	10	9
+SMK Seri Mutiara	Sekolah Menengah Kebangsaan Seri Mutiara, 8, Jalan 31/119, Kuala Lumpur	10173091	308897	10	9
+SMK Alam Damai	Persiaran Bestari, Cheras (Kuala Lumpur)	10174038	305846	10	9
+SMK Alang Iskandar	Jalan Kurau, Bagan Serai	10052793	501458	10	9
+Smk Bagan Serai	Bagan Serai	10054377	501055	10	4
+SMK Taman Mutiara	SMK Taman Mutiara, Jalan Mutiara 6, Padang China	10064104	543482	10	9
+SMK Kubu Gajah	A7, Kubu Gajah, Selama	10068293	515773	10	9
+SMK Dato Mustaffa	Smk Dato Mustaffa, Jalan Sekolah, Sekinchan	10107229	356639	10	9
+SMK Klian Pauh	No. 1, Jalan Lumba Kuda, Kamunting	10075100	486228	10	9
+SMK Tunku Temenggung	Jalan Banggol Pauh Pendang, 23, Jalan Kampung Banggol Pauh, Ayer Puteh	10048051	597389	10	9
+Smk Seri Ampang	539, Jalan Kuala Kedah, Alor Setar	10033713	610194	10	9
+SMK Tarcisian Convent	Jln Abdul Manap, Ipoh	10106989	460993	10	9
+SMK Sungai Pasir	jln sek sg pasir, Sungai Pasir	10046230	561471	10	9
+SMK Dulang, Yan	Sekolah Menengah Kebangsaan Dulang, Yan	10038641	583712	10	9
+SMK Tanjong Puteri	Jalan Baling, Tawar	10065406	560442	10	9
+SMK Teloi Kanan	Felda Teloi Kanan, Telui Kanan	10066309	571728	10	9
+SMK Seri Kundang	No. 1, Kampung Melayu Sri Kundang, Rawang	10152071	325514	10	9
+SMK Bukit Gading	SMK Bukit Gading, Sungai Buloh	10149232	320317	10	9
+SMK Raja Abdullah	Jalan Jambu, Batu	10166711	320247	10	9
+SMK Sentul Utama	Jalan Ipoh, Bandar Kuala Lumpur	10169093	317539	10	9
+SMK Tiara Permai	Batu	10167399	320909	10	4
+SMK Ideal Heights	No. 1, Jalan Bukit Idaman, Selangor, Jalan Bukit Idaman, Batu Caves	10164160	324891	10	9
+Smk Gombak Setia	Jalan Seri Setia, Gombak	10171507	322020	10	9
+SMK Puteri Titiwangsa	Jalan Temerloh, Bandar Kuala Lumpur	10170713	317376	10	9
+SMK Sri Perhentian	53, Jalan Parit Ibrahim, Pontian	10338322	150545	10	9
+SMK Ulu Tiram	Jalan Sungai Tiram, Ulu Tiram	10381792	160330	10	9
+SMK Tinggi Melaka	55, Jalan Chan Koon Cheng, Melaka	10225452	219165	10	9
+SMK Air Tawar Official	Air Tawar 2, Johor Lama	10402595	167450	10	9
+SMK Sri Medan	Seri Medan	10296125	198853	10	4
+SMK Jalan Mengkibol	Smk Kluang	10332301	199659	10	9
+SMK Bukit Naning	Air Hitam Batu 15, Bakri, Muar	10276109	202955	10	9
+SMK Seri Bera	SMK Seri Bera , Bandar Bera, Triang	10245998	329037	10	9
+SMK Kubang Telaga	Gunong	10235586	593182	10	4
+SMK Sri Nipah	Jalan, Bachok	10240143	605453	10	9
+SMK Padang Garuda	Jln Lapangan Terbang, Kuantan	10321296	379256	10	9
+SMK Paya Besar	SMK Paya Besar KM 7, Jalan Gambang 25150 Kuantan Pahang Darul Makmur	10327328	377743	10	9
+SMK Sultan Mansor	21070 Kuala Terengganu, Terengganu, Pengadang Buluh	10313154	525307	10	9
+SMK Zainab 2	Jalan Merbau, Kota Bharu	10223967	613409	10	9
+SMK Ismail Petra	Jalan Kompleks, Kota Bharu	10224847	613418	10	9
+SMK Bukit Payong	Tenang	10249129	558943	10	4
+SMK Tengku Afzan	Unnamed Road, Kuantan	10335602	382390	10	9
+SMK Bukit Kuang	Teluk Kalong	10342609	425994	10	4
+SMK Simunjan No 1	D/A Pejabat Pelajaran Daerah Kecil Simunjan Simunjan	11079819	135849	10	9
+SMK St. Luke	SMK St Luke (M), Jalan Munggu Sabun, Sri Aman	11146883	122734	10	9
+Smk Muara Tuang	Jalan Datuk Mohammad Musa, Kota Samarahan	11039903	144983	10	9
+SMK Saint Elizabeth	Jln Oya, Sibu	11184521	229763	10	9
+SMK St Columba	Miri	11398440	438451	10	4
+SMK St Joseph	km 2 Jalan Takis, Papar	11592993	573092	10	9
+SMK Merotai Besar	Kilometer 40, Jalan Merotai Besar, Tawau	11777546	441978	10	9
+SMK Bum-Bum	KG. Terusan Tengah, Pulau Bum Bum, Semporna	11867056	445856	10	9
+SMK Tandek 2	Jalan Sapi - Nangoh, Kampung Tanjung Batu Laut	11685804	657645	10	9
+Aspura SMK Agama Arau	Arau	10027195	643554	10	4
+SMK SS17 Subang Jaya	Sekolah Menengah Kebangsaan SS 17 Jalan SS 17/1 Subang Jaya Selangor	10158279	307688	10	9
+SMK Putrajaya Presint 11	No.1a, Jalan P14, Putrajaya	10167215	296871	10	9
+SMK Tunku Ampuan Durah	Jalan Sikamat , Seremban Negeri Sembilan	10195688	273171	10	9
+SMK Bandar Damai Perdana	Jalan Damai Perdana 2, Cheras	10173672	304362	10	9
+SMK Tinggi Port Dickson	KM 3, Jalan Pantai, Port Dickson	10181989	252208	10	9
+SMK Yam Tuan Radin	Jalan Seremban, Port Dickson	10185577	258476	10	9
+SMK Tunku Ampuan Najihah	No. 1, Jalan Han Hui Foong, Seremban	10193574	274050	10	9
+SMK Perempuan Methodist KL	Jalan Cenderasari, Bandar Kuala Lumpur	10169135	314336	10	9
+SMK Tunku Abdul Rahman	Jalan Bukit Panchor, Nibong Tebal	10048643	516857	10	9
+SMK Sultan Tajul Ariffin	Senggang	10088165	459138	10	4
+SMK Datuk Onn Butterworth	1253, Jalan Gangsa, Butterworth	10038161	544819	10	9
+SMK Bandar Baru Putra	6 Jalan Putera, Ipoh	10114504	466310	10	9
+SMK Tunku Panglima Besar	Jalan Lunas	10055616	540132	10	9
+SMK Ayer Putih Dalam	Jalan Jenun, Kampong Bukit Jambul	10047456	595707	10	9
+SMK Dr. Megat Khas	Jalan Labrooy, Ipoh	10107465	461454	10	9
+SMK Sultan Sulaiman Shah	SEKOLAH MENENGAH KEBANGSAAN SULTAN SULAIMAN SHAH Jalan Sekolah, 45600, Bestari Jaya	10140638	337560	10	9
+SMK Bandar Behrang 2020	Jalan Wawasan Mesra\nBandar Behrang 2020\n35900 Tanjong Malim\nPerak, Tanjung Malim	10147958	372949	10	9
+SMK Bandar Putra 2	Kulai	10364512	167259	10	4
+SMK Taman Nusa Jaya	Jalan Nusaria 9, Iskandar Puteri	10358202	146865	10	9
+SMK Taman Rinting (2)	Jalan Rinting, Taman Rinting, Masai	10386404	148859	10	9
+SMK BAHAU 2, Mahsan	SMK BAHAU 2, MAHSAN	10241261	280885	10	9
+SMK BAHAU 2, Mahsan	SMK BAHAU 2, MAHSAN	10240873	283520	10	9
+SMK Seri Tualang : TS25	SMK Seri Tualang, Perak	10236054	344457	10	9
+Smk Banang Jaya - RASMI	4 Jalan Tanjung Laboh, Batu Pahat	10294156	184498	10	9
+SMK Dato' Syed Esa	8, Jalan Indah, Batu Pahat	10293801	184012	10	9
+SMK Tun Sri Lanang	Felda Sri Jaya, Bukit Serampang	10278835	233920	10	9
+SMKA Dato Haji Abbas	21060, Kuala Terengganu, Terengganu, Kuala Nerus	10308742	535732	10	9
+SMK Seri Nering, Besut	Pulau Rimau, Kerteh	10344320	450948	10	9
+SMK St. Joseph Kuching	1, Jalan Tun Abang Haji Openg, Kuching	11034100	155121	10	9
+Kuarters Guru SMK Pujut	Unnamed Road, Miri	11401310	448438	10	9
+SMK Bandaraya Kota Kinabalu	Jalan Tuaran Bypass, Kota Kinabalu	11615184	604491	10	9
+Smk Elopura Bestari Sandakan	Sandakan Town, Malaysia	11799274	588508	10	9
+SMK Abdul Rahim Kudat	Jln Pearson, Kudat	11684829	689830	10	9
+SMK Bandar Baru Sultan Suleiman	Lebuh Sultan Abdul Samad, Pelabuhan Klang	10138086	302936	10	9
+SMK Pusat Bandar Puchong 1	SMK, 1, Jalan Wawasan 2/23, Puchong	10162239	302827	10	9
+SMK Seksyen 3 Bandar Kinrara	Jalan Bk5b, Puchong	10164173	303798	10	9
+SMKA Sheikh Haji Mohd Said	Jalan Tungku Kursiah, Seremban	10195059	273581	9	9
+SMK Bandar Baru Seri Petaling	Jln Radin, Petaling	10168811	306615	10	9
+SMK Pandan Mewah ( Halaman Rasmi )	SMK Pandan Mewah, Jalan Pandan Mewah, 680000 Ampang, Selangor, Pandan Indah	10176231	312569	10	9
+SMK Tun Perak, Padang Rengas	Smk Tun Perak, Kampung Buaya	10084717	477471	10	9
+Smk St Michael Alor Setar	Lorong Merpati, Alor Setar	10037453	611859	10	9
+SMK Tunku Sulong 08700 Jeniang	SMK Tunku Sulong 08700 Jeniang, \nKedah Darul Aman	10062744	581743	10	9
+SMK Tunku Sulong 08700 Jeniang	SMK Tunku Sulong 08700 Jeniang, \nKedah Darul Aman	10061461	580217	10	9
+SMK Tunku Putera,Baling Kedah	Smk Tunku Putera, Baling	10091975	567388	10	9
+SMK Seksyen 10 Kota Damansara	Jalan Merbah 10/1, Petaling Jaya	10158009	316920	10	9
+SMK Seksyen 5 Wangsa Maju	Jalan 8/27a, Setapak	10174625	319763	10	9
+SMK Panglima Garang Abdul Samad	Kampung Tanjung Lalang Budu, Benta	10199734	399725	10	9
+SMK Sultan Ismail, Johor Bahru	Jalan Abdul Samad, Johor Bahru	10374483	147917	10	9
+SMK Taman Johor Jaya 1	Jalan Bakawali 75, Johor Bahru	10379662	153731	10	9
+5 UM @ SMK Taman Pelangi	Jalan Ungu, Johor Bahru	10377311	147629	10	9
+SMK Dato' Haji Talib Karim	No. 1, Jalan Kolam Air, Kelemak	10221258	238738	10	9
+Smk Desa Jaya, Maran, Pahang	Maran, Chenor	10255516	377597	11	9
+Kelab SPBT & BOSS SMK Bako	Sekolah Menengah Kebangsaan Bako, Jalan Bako, Kuching	11044749	164467	10	9
+SMK Bandar Tenggara 2, Kulai, Johor	Jalan Tun Ahmad, Ulu Sungai Johor	10363310	185637	10	9
+SMK Dato Mahmud Paduka Raja 2	Jln Machang, Kusial	10214732	578418	10	9
+SMK(A) Falahiah, Pasir Pekan, Kelantan.	SMK(A) Falahiah, Pasir Pekan, Wakaf Baharu	10221762	611747	10	9
+SMKM2	P/S 205, Membakut	11579813	547292	10	3
+SMK Kelibang	Smk Kelibang, Jalan Batu Asah, Kuah	9981824	633258	10	9
+SMKA Putrajaya	1 Jalan P11 C/1, Putrajaya	10166554	296523	10	9
+SMK Dengkil	No. 1, Jalan Air Hitam, Dengkil	10167307	286576	10	9
+Smk Bangsar	25 Lorong Maarof, Kuala Lumpur	10167670	313219	10	9
+Smk Bangsar	25 Lorong Maarof, Kuala Lumpur	10167642	312758	10	9
+SMK Mantin	SMK Besar, Jalan Bukit Mantin	10189501	282836	10	9
+SMK Miharja	Jln 3/93, Kuala Lumpur	10172194	312162	10	9
+Smk Serian	Serian	11057004	117206	4	3
+SMKA Almashoor	MENARA BHL, 17a, Jln Sultan Ahmad Shah, George Town	10033018	542318	10	9
+SMK Menglembu	30200 Menglembu, Ipoh	10105027	456122	10	9
+SMK Convent	Jalan Sekolah, Teluk Intan	10102299	402611	10	9
+SMK Bakti	Tasek Gelugor	10049202	548523	10	3
+SMK Tobiar	Penyarom	10050539	606096	10	3
+SMK Pendang	Smk Pendang, Jalan Pendang, 06700 Pendang, Ayer Puteh	10047319	598918	10	9
+SMK Gurun	Kedah Darul Aman, Gurun	10047937	580195	10	9
+SMK Jeram	Jalan Simpang Tiga Jeram	10137048	322674	10	9
+SMK Tenghilan.	89260 Tenghilan, Tuaran, Sabah, Kuang	10153542	323172	10	9
+SMK Kampar	1, Jalan Kuala Dipang, Kampar	10115459	432835	10	9
+SMK Katholik	SMK Katholik, Jalan Ketari, Bentong	10191411	351939	11	9
+SMK Muhibbah	Jalan Cecily Utara, Sandakan	11807243	585031	10	9
+SMK Pengkalan	Taman Pinji Mewah, Lahat, Ipoh	10108512	453253	10	9
+SMK Kangkong	Jalan Pasir Mas - Tanah Merah, Kubang Sepat	10218391	599473	10	9
+SMK Kangkong	Jalan Pasir Mas - Tanah Merah, Kubang Sepat	10220668	606960	10	9
+SMK Mulong	Pendek	10223566	603695	10	3
+SMK Nenasi	Kampung Nenasi, Bebar	10343840	314063	11	9
+Smk Merchang	3, Mercang	10329512	502946	10	9
+SMK Lake	Sekolah Menengah Kebangsaan Lake Bau	11013852	140840	10	9
+SMK Singai	Jalan Kpg Apar - Singai, Bau	11014000	152694	10	9
+SMK Pending	801-3B Jalan Tun Razak, Kuching	11038322	154703	10	9
+SMK Julau	2Km Dari Pekan, Julau	11190708	202991	10	9
+SMK Sebauh	Km 1, Pekan Sebauh, Sarawak	11327342	312479	10	9
+SMK Subis	Jalan Batu Niah, Miri	11375011	380303	10	9
+SMK Belaga	Jalan Taman Tipung Tului Belaga	11377756	270107	10	9
+SMK Limbanak	Penampang	11610522	587911	10	3
+SMK Bario	Dataran Tinggi Kelabit, bario. Marudi	11545485	375059	10	9
+SMK Pamol	Simpang Sapi-Nangoh, Jalan Pamol, Sandakan, Beluran	11739267	601306	10	9
+SMK Beluran	Pekan Beluran, Peti Surat 30	11755603	588902	10	9
+SMK Kinabutan	Jalan Apas, Tawau	11805431	427450	11	9
+SMK Batu Maung	Jalan Teluk Tempoyak, Bayan Lepas, Batu Maung	10028557	528187	10	9
+SMK Permatang Bonglai	Jalan Ayer Hitam Tunjang	10030742	627591	10	9
+SMK Alor Janggus	Gunong	10030922	617439	10	3
+SMK Syed Ahmad	Kurong Anai	10024517	638341	10	3
+SMK Pulau Ketam	Pulau Ketam	10125365	302265	10	3
+SMK Rantau Panjang	Jalan Lubok Stol, Rantau Panjang	10197327	601498	10	9
+SMK La Salle Klang	148 Persiaran Raja Muda Musa, Klang	10142490	302693	10	9
+SMK Shah Alam	Persiaran Anjung Seri, Shah Alam	10153998	311147	10	9
+Smk Sijangkang Jaya	No. 1, Kampung Medan, Telok Panglima Garang	10147533	293129	10	9
+SMK Taman Desaminium	Persiaran Desaminium 1, Taman Desaminium, Seri Kembangan	10166167	300694	10	9
+SMK Seri Kembangan	Jalan SK 13/5, Seri Kembangan	10169788	302776	10	9
+SMK Jalan Tiga	Jalan 3/4, Bandar Baru Bangi	10177870	294550	10	9
+SMK Seri Serdang	Jalan Sri Serdang Utara, Seri Kembangan	10171419	300676	10	9
+SMK Jalan Reko	Jalan 5, Bandar Baru Bangi	10178943	296483	10	9

@@ -1,0 +1,401 @@
+#3_200_10 3_199_12 3_200_12 3_203_6 3_203_5 3_202_6 3_200_13 3_202_5 3_206_8 3_220_2 3_200_11 3_202_8 3_207_3 3_203_4 3_230_9 3_204_5 3_201_10 3_205_4 3_204_12 3_204_4 3_204_6 3_202_9 3_206_7 3_201_9 3_205_10 3_201_12 3_201_8 3_201_7 3_202_7 3_208_3 3_201_11 3_207_2 3_230_7 3_202_10 3_205_5 3_203_7 3_206_9 3_206_2 3_203_11 3_204_11 3_203_12 3_203_9 3_204_8 3_204_9 3_206_3 3_206_4 3_205_3 3_204_7 3_205_7 3_205_6 3_235_8 3_206_5 3_206_6 3_220_3 3_206_10 3_205_11 3_221_2 3_223_2 3_221_3 3_223_4 3_222_3 3_223_5 3_224_5 3_226_6 3_219_3 3_227_9 3_227_8 3_227_7 3_231_10 3_231_11 3_232_11 3_230_10 3_229_5 3_228_8 3_232_10 3_229_9 3_233_11 3_232_12 3_234_11 3_235_11 3_237_8 3_236_10 3_236_11 3_233_13 3_233_12
+Kolej Vokasional Ipoh	Persiaran Brash, Ipoh	10111503	459537		9
+Kolej Komuniti Kuching	Lot 3563, Jalan Sultan Tengah, Kuching	11034203	160765	11	9
+Bataras Hypermarket Kolombong	5, Jln Kolombong, Kota Kinabalu	11612467	599026	17	9
+Kolej Dar Al-Hikmah	1650, Sungai Ramal Dalam, Kajang	10176015	297186	11	9
+Kolej Komuniti Kuala Pilah	33-41, Jln Wira 2/6, Ampang Tinggi	10223138	273731	11	9
+Kolej Komuniti Kota Tinggi	Jalan Abdullah, Kota Tinggi	10390112	173147	10	9
+Kolej Islam Sultan Alam Shah	Peti Surat 64, Jalan Kota Raja, 41906, Klang	10145193	303399	11	9
+Sarawak Delicacy Laksa & Kolo Mee	204 Bedok North Street 1,  01-435, Singapore	10393021	132680	1	9
+Kolej Vokasional ERT Azizah Johor Bahru	Jalan Datin Halimah, Johor Bahru	10373503	150124	11	9
+Kolej Perindu	Jalan Sarjana 1/2, Universiti Teknologi MARA, Shah Alam	10150074	306674	4	9
+Kolej Perdana	8, Jalan Sungai Jernih 8/1, Petaling Jaya	10163990	310037	10	9
+Kolej FELCRA	Bandar Baru Seberang Perak, Pasir Salak	10090267	414497	11	9
+Kolej Vokasional Langkawi	Jalan Batu Asah, Kuah	9982151	633247	11	9
+Kolej Matrikulasi Perlis	6, Jalan Rani Estate, Arau	10027655	644171	11	9
+Kolam Sri Tanjung	KOLAM MEMANCING SRI TANJUNG, PT 520, TANJUNG HARAPAN, Pelabuhan Klang	10137691	300292		9
+Kolej MARA Banting	Jalan Labohan Dagang, Banting	10162369	281990	11	9
+Kolej Ibrahim Yaakub	43600 Bangi, Selangor	10177843	292441	11	9
+Kolej Ibu Zain	马来西亚雪兰莪万宜, Bangi	10178375	293045	4	9
+Kolej Komuniti Jelebu	JALAN SEPERI, Titi	10205753	297963	11	9
+Kolej Vokasional Kerian	JALAN SIAKAP, Bagan Serai	10049260	502005		9
+Kolej Teknologi Midas	39A Persiaran Batu Gajah Perdana 1, Taman Batu Gajah Perdana,, Pusing, Sungai Terap	10102154	450119	10	9
+Kolej Komuniti Taiping	9 Laluan Kamunting 5	10073489	489195		9
+Sarawak Kolo Mee	Tampines Round Market & Food Centre, 137 Tampines St 11, Singapore	10394460	134582	1	9
+Kolej Komuniti Gerik	Kolej komuniti gerik	10105782	538555	11	9
+Kolam Renang MBAS	Jalan Stadium, Alor Setar	10037263	613438	24	9
+Kolej Yayasan UEM	Lot 1503, Mukim, Kuala Kubu Baru	10153862	355957	11	9
+Kolej Vokasional Gombak	Jln Sungai Pusu, Gombak	10172775	324599	11	9
+Kolej Komuniti Bentong	Kementerian Pengajian Tinggi Malaysia, KM5, Sabai	10206801	344329	11	9
+Kolej Komuniti Selandar	Kementerian Pengajian Tinggi Malaysia, Jalan. Batang Melaka, Selandar	10238345	240001	11	9
+Kolej Komuniti Kluang	Jalan 7, Kluang	10331013	200971	11	9
+Kolej Yayasan Saad	Jalan Kolej Yayasan Saad, Ayer Keroh	10232014	229839	10	9
+Kolej Komuniti Ledang	Kementerian Pengajian Tinggi Malaysia, Km 5, Jalan Payamas, Tangkak	10255929	228599	11	9
+Kolej Matrikulasi Pahang	Kementerian Pelajaran Malaysia, Gambang	10307419	372044	11	9
+Kolej Komuniti Besut	Tingkat 2-3, Bangunan Baitul Ehsan, Jerteh	10249478	573806	11	9
+Kolej Komuniti Segamat	24-34 Jalan Putra 1/1, Segamat	10286652	249404		9
+Kolej Kesihatan Awam	Batu Rakit	10305854	542726		4
+Kolej Komuniti Betong	2 Jalan Betong	11152901	141042	11	9
+Kolej Vokasional Kuching	Jalan Kolej, Batu Lintang, Kuching	11034709	153370	10	9
+Kolej Vokesional Bintulu	Km 12, Jalan Tanjung Kidurong, Bintulu	11309528	324229		9
+Kolo Mee Red	MY Sarawak Kuching Jalan Power Tower Market Hawker Center Stall No 29	11034248	155895	1	9
+Kolej Vokasional Miri	Miri	11400851	442171		4
+Kolej Vokasional Balik Pulau	formerly Sek Men Vokasional, Balik Pulau	10021797	533743	11	9
+Kolej Komuniti Bayan Baru	2, Persiaran Paya Terubong 1, Bayan Lepas	10027928	533222	11	9
+Asputra Ikan Bakar Kola	Batu 6 3/4, jalan kuala perlis	10013730	639561	1	9
+Kompleks Kolam Renang UITM	Jalan Cemerlang 1/19b, Universiti Teknologi Mara, Shah Alam	10150030	306948	24	9
+Kolej Burhanuddin Helmi (KBH)	Universiti Kebangsaan Malaysia, Kolej Burhanuddin Helmi, Bangi	10177766	292704	11	9
+Kolej Ungku Omar UKM	Kolej Ungku Omar,UKM, Bangi	10177998	292415		9
+Masjid Kolej Islam Malaya	Pj238, Petaling Jaya	10164083	311884	8	4
+Kolej Poly-Tech MARA	Jalan 7/91, Kuala Lumpur	10173842	312779	11	9
+Kolej Komuniti Kepala Batas	87 Lorong Bertam Indah 1, Kepala Batas	10043430	552006	11	9
+Kolej Komuniti Bandar Darulaman	17 Persiaran Darulaman Jaya, Naga	10042048	624418		9
+Kolej Komuniti Sungai Siput	Kementerian Pengajian Tinggi Malaysia, Peti Surat 390, Sungai Siput	10105278	485146	11	9
+Kolej Komuniti Tanjung Karang	JALAN PB1, Tanjung Karang	10117725	342589	11	9
+Kolej Kediaman Siswa Jaya	4 Persiaran Rejang, Setapak	10172964	318673	11	9
+Kolej Vokasional ERT Setapak	Seksyen 1, Jalan Genting Kelang, Setapak	10172632	320350	10	9
+Kolej Komuniti Bandar Penawar	Jalan Ungku Abdul Aziz, Tanjung Surat	10421902	156291	11	9
+Restoran Original Sarawak Kolomee	29, Jalan Bayan 37, Masai	10385674	149810	1	9
+Kolam Ayer Community Club	Kolam Ayer Community Club, 1 Geylang Bahru Ln, Singapore	10386976	132407		9
+Sarawak Laksa & Kolo Mee	14 Haig Rd,  01-33, Singapore	10389525	131529	1	9
+Kolej Komuniti Batu Pahat	No. 1, Jalan Eh 1, Batu Pahat	10296482	180403	11	9
+Kolej Vokasional Batu Pahat	Jln Kluang, Batu Pahat	10298433	186997	10	9
+Kolej Kediaman Pagoh 2	Pagoh	10272693	214493	11	4
+Kolej Al-Quran Terengganu	Kampus Padang Midin, Gelugur Kedai	10309634	525628	11	9
+Kolej Vokasional Pengkalan Chepa	Pengkalan Chepa,Kelantan,Malaysia, Kemumin	10229049	615947	10	9
+Kolej Vokasional Lahad Datu	Peti Surat 60173, Lahad Datu Town	11824684	509715	11	9
+Kolej Tingkatan Enam Petaling Jaya	Jalan PJS 5/26, Petaling Jaya	10162371	307589		9
+Kolam Memancing Udang Simpang 3	Lrg Jln Besar 1/3, Dengkil	10173015	295906		9
+Sarawak Kolo Mee @ Tiger Mama	52100, 13-24, Jalan Desa 2/2, Kepong	10161538	320927	1	9
+Kolej Matrikulasi Kejuruteraan Johor - KMKJ	5 Jalan Kukup, Rimba Terjun	10341222	144184		9
+Kolej Komuniti Jempol, Negeri Sembilan	Taman Industri Mahsan, Serting Ilir	10240684	284609	11	9
+Kolej Tahfiz Sains Nurul Aman	Ketereh	10223942	591073	10	4
+Kolej Profesional Mara Indera Mahkota	KOLEJ PROFESSIONAL MARA, Kuantan	10326505	383858	11	9
+Kolej Kemahiran Tinggi Mara Kemaman	Jalan Mak Lagam, Banggul	10340678	419125	11	9
+Klinik Surgeri Dr. Toh, Kolombong	Kelombong Kota Kinabalu Malaysia	11612343	598675	5	9
+Kolej Kemahiran Tinggi Mara Pulau Pinang	Genting Balik Pulau, Pulau Pinang	10021743	533090	26	9
+Kolej Tingkatan Enam Haji Zainul Abidin	Jalan Hamilton, George Town	10030585	539798	11	9
+Kolej Poly-Tech MARA Alor Setar	Jalan Seberang Putra, Alor Setar	10035406	612687	11	9
+Kolej Profesional Sultan Hj Ahmad Shah	Km 13,Jalan Lipis - Benta, Penjum	10200578	409473	10	9
+Jia Xiang Sarawak Kuching Kolo Mee	6 Raffles Boulevard, Singapore	10385776	129129	1	9
+Kolej Poly-Tech MARA Batu Pahat	Jalan Gading Emas 4, Sri Gading	10301617	185618	11	9
+Kolej Kediaman Raja Dr. Nazrin Shah (KK12) UM	12 Lorong Universiti, Kuala Lumpur	10166083	312552		9
+Kolampur Malaysia	Kuala Lumpur International Airport	10168633	274273	2	4
+Mat Kolok	Jln Taman Blvd 1, Miri	11401141	441632	2	9
+Kolej IGS	Blok Tengah, Kompleks Setia Kenangan, Lot 22088 Kiulap, Mukim Gadong, Bandar Seri Begawan	11492590	490185	11	9
+Kolam Memancing A.B.E	1157, R117, Kangar	10016710	649141		4
+Kolej Komuniti Arau	Jalan Bn, Kurong Anai	10023980	637832	11	9
+Kolej Mawar 2B	UiTM, Shah Alam	10149564	306919	4	9
+Kolej Vokasional Ampangan	Ampangan, Seremban	10197003	272398	11	9
+Kolej Vokasional Kajang	Kajang	10181400	298662		4
+Kolej Tuanku Ja'afar	332, Jalan S2 H10, Park Avenue, Setul	10186414	284518	10	9
+Kolej Antarabangsa Unifield	Jalan Kaunselor, Setul	10185177	284328	11	9
+Kolej Vokasional Kulim	Jalan Junjong, Kulim	10053820	534170	10	9
+Kolej Komuniti Baling	42 Jalan Mawar Batu, Pulai	10087302	565563		9
+Kolej Komuniti Sik	NO. 28-A, PUSAT PERNIAGAAN ALAMANDA, 08200, Sik	10074068	581530	11	9
+LG Kolam Pancing	1228, Kolam Pancing, Jalan Lama Genting, Batang Kali	10162762	343067		9
+Restoran Kolam Ikan	Batu 17 1/2, Kampung Bukit Tinggi, Bentong	10182777	335514	1	9
+Restoran Bawah Kolong	Restoran Bawah Kolong, Kluang	10332029	203057	1	9
+Restoran Bawah Kolong	Restoran Bawah Kolong, Kluang	10332555	203457	1	9
+Kolej Komuniti Temerloh	No. 1, Bypas Batu 2, Jalan Temerloh Kampung Chatin Ulu, Mentakab	10234796	346416	11	9
+Kolej Vokasional Bachok	Jalan Tangok, Melawi	10239948	600443		9
+Mee Kolok Sarawak	40, Jln Merdeka, Kuching	11033595	156822	1	9
+Kolej AITC Kuching	9 Lorong Muara Tabuan 4, Kuching	11039365	152882		9
+Kolej Komuniti Sarikei	Kementerian Pendidikan Tinggi, No.7 & 8, Lot 249, Blok 36, Jalan, Sarikei	11152206	213257	11	9
+Pet Paradise Kolombong	Lot No.1, Lorong Kompleks BSA Kompleks BSA, Kota Kinabalu	11611770	598452	7	9
+Mee Udang Kola Kuaq	Kg tepi laut Kuala kuar, Mukim, Padang Lalang	10026364	617495	1	9
+Kolej Melati Blok 4B	Shah Alam	10149806	307156	4	4
+Zao Ann Kolo Mee	11, Jalan Puteri 7/10, Puchong	10162279	302513	33	9
+Kolej 13, Universiti Putra Malaysia	Universiti Putra, Seri Kembangan	10171117	299088	11	9
+Kolej Kemahiran Tinggi MARA	No 12, Jalan Templer, 46000, Petaling Jaya, Selangor	10165469	308380	11	9
+Kolej Komuniti Masjid Tanah	Sungai Baru Tengah	10209325	236604	11	4
+Kolej Komuniti Hulu Langat	2 Jalan Prima Saujana 2/G, Kajang	10180313	300981	10	9
+L&R Sarawak KOLO MEE	Uncle Soon Fried Rice Hiing Kee, 1g Jalan J Avenue, Cheras	10171777	307888	2	9
+Kolej Komuniti Sabak Bernam	Jalan Raja Chulan, Sabak Bernam	10098428	377024	11	9
+Kolej Komuniti Bagan Datuk	Lorong Lagenda 2, Hutan Melintang	10093389	388575	11	9
+Kolej Islam Darul Ulum	KM 23 JALAN KUALA NERANG Kampung Bukit Larek, Gajah Mati	10054256	618918	11	9
+Kolej Sains Kesihatan Bersekutu	Kementerian Kesihatan Malaysia, Jalan Hospital, Sungai Buloh	10158561	322110	11	9
+Kolej Vokasional Lebuh Cator	Lebuh Cator, Ipoh	10108759	460516	10	9
+Bumbu Asli Kolam Ayer	80100, Jalan Kolam Ayer, Johor Bahru	10373657	147191	1	9
+Masjid Kampung Beladau Kolam	530, Lorong Tuan Guru Hj. Nih, Manir	10308514	528427	8	9
+Mee Sup Kolam 2	1131, Simpang Tok Ku, Cabang Tiga	10312283	530690	1	9
+Kolej Komuniti Kuala Terengganu	Jalan Tengku Ampuan Mariam, Kuala Terengganu	10314272	533095	11	9
+Kolej Pendeta Za'aba, Universiti Kebangsaan Malaysia	UKM, Bangi	10177480	291963	4	9
+Kolej Tingkatan Enam Tuanku Muhriz	Persiaran Forest Heights 2, Seremban	10197354	271377	11	9
+Kolej Vokasional Dato Lela Maharaja	292, Jln Seremban - Tampin, Chembong	10207441	259496	11	9
+Kolej Tingkatan Enam Sultan Sallehuddin	Jalan Hutan Kampong, Alor Setar	10040203	615428	11	9
+Kolam Pancing Udang Galah Mileseven	Jalan Kolam Pancing, Ijok	10138453	331359		9
+Kolej Tingkatan Enam Desa Mahkota	Utama, Jalan Seri Bintang, Batu	10163940	318894	11	9
+สถานีรถไฟสุไหงโก-ลก (Sungai Kolok) SRT4432	National Hwy No 4056, Tanah Merah	10196129	591678	30	9
+Kolej Al-Quran Sayyidina Ali	Kolej Al-Quran Sayyidina Ali 75450 Bukit Katil, Ayer Keroh	10229404	223218	11	9
+Kolej Kediaman UNIMAS Sibu Campus	9, Jln Kemuyang, Sibu	11184234	232127	11	9
+Mat Kolok Restoran & Katering Lutong	113, Jalan Pasar Lutong, Miri	11400779	446840	1	9
+Auntie Jun's Marudi Mee Kolo	Block C, Ground Floor, Lot 18, Shop DBKK No. 19-0, Damai Plaza Phase, Kota Kinabalu	11609098	596241	1	9
+Kolam Pancing Udang Galah Batu 8	2005, 136, Lunas	10054425	547008		4
+Kolej Universiti Islam Johor Sultan Ibrahim	Jalan Heman, Johor Bahru	10373640	150432	11	9
+Kolej Sains Kesihatan Bersekutu Sultan Azlan Shah		10115150	468560	11	4
+Kolam Renang Universiti Pendidikan Sultan Idris (UPSI)	Proton City Hwy, Tanjung Malim	10153242	372928	24	9
+Kolej Omega	106, Jalan Wong Ah Fook, Johor Bahru	10376418	146100	11	9
+Kolam D'Piging	KAMPUNG MINAWO LAUT JALAN D' PIGING Kampung Minawo Laut, Keningau	11618264	531282		9
+Kolej Teratai 4	Nursery/Kindergarten, Jalan Cemerlang 1/19b, Shah Alam	10149971	306966	4	9
+Kolej Breyer KL	16, Jalan Tasik Selatan 3 Bandar Tasik Selatan, Petaling	10171029	307199	10	9
+Kolej Antarabangsa Travex	Lot 1.01, No. 161, Jalan Tun H.S. Lee, Bandar Kuala Lumpur	10169652	314388	11	9
+Kolumpo Kopitiam (TTDI)	56, Jalan Datuk Sulaiman, Kuala Lumpur	10162933	314243	1	9
+Kolej Profesional MARA	Bandar Penawar, Tanjung Surat	10421855	156506	11	9
+Kolej MARA Kulim	Jalan Junjong, Kulim	10053812	535144	11	9
+Taman Kolam Air	Taman Kolam Air, Johor Bahru	10373573	147220	4	9
+Kolej Casuarina 4	Kolej Casuarina 4, Jalan Casuarina 4, UiTM Selangor Cawangan Puncak, Puncak Alam	10145271	319728	11	9
+LG Kolam Pancing	1228, Kolam Pancing, Jalan Lama Genting, Batang Kali	10168256	345211		9
+Kolej Vokasional Setapak	Jalan Genting Kelang, Setapak	10172777	320715	11	9
+Kolam Ayer Mosque	Jalan Kolam Ayer, Johor Bahru	10373645	146868	8	9
+Kolej Kemahiran Mentari	KOLEJ KEMAHIRAN MENTARI, 22 & 24, Mersing Rd, Kluang	10331892	202991	10	9
+Kolej Vokasional Kluang	KM 3, Mengkibol Rd, Kluang	10332349	200182	10	9
+Kolej Komuniti Bera	1 Jalan Bera Jaya 2, Triang	10243083	325727	11	9
+Kolej Komuniti Jeli	Kolej Komuniti Jeli Kementerian Pendidikan Tinggi Lot 2396 Kg., Tanah Merah	10214999	580000	11	9
+Kolej Komuniti Jerantut	kolej komuniti, Jerantut	10238170	393091	11	9
+Kolej Teknologi Darulnaim	Kolej Teknologi Darulnaim, Lot Pt 341-351, Bangunan MARA, Seksyen 12, Kota	10223856	608533	11	9
+Kolej Tok Gajah	Universiti Teknologi Mara, Lintasan Semarak, Chenor	10256784	375181	4	9
+SK Beladau Kolam	Manir	10308046	528211	10	3
+Koloyan River Cottage	No.602, Koloyan River Cottage, Jalan Kg Pisa- Blimbin, Krokong, Bau	11011358	136363		9
+Koloyan River Cottage	No.602, Koloyan River Cottage, Jalan Kg Pisa- Blimbin, Krokong, Bau	11011189	135735		9
+Kolej Komuniti Betong	2 Jalan Betong	11153633	140371	11	9
+Kolej Laila Taib	323, Persiaran Brooke, Sibu	11184029	234096	11	9
+Kolej Komuniti Miri	5600, Jalan Permyjaya Utama, Miri	11403561	445169	11	9
+Kolej Komuniti Penampang	5 Jalan Malakun, Penampang	11608504	588546	11	9
+Kolam Pancing Bukit Lanchong	Lorong Ikan Kelisa, Subang Jaya	10156264	297951	20	9
+Flora & Koleksi Mek Su	Lot G74, Kompleks PKNS, Shah Alam	10151720	307052	33	9
+Kolej Aminuddin Baki (KAB)	Universiti Kebangsaan Malaysia, Kolej Aminuddin Baki, Bangi	10178342	292545	11	9
+Kolej Tun Dr Ismail	Lorong Angsana 2, Seri Kembangan	10170787	299429	4	9
+Kolej Poly-Tech MARA	PT669-PT679, Sesyen 17, Kota Bharu	10223154	611215	11	9
+Kolej Komuniti Nibong Tebal	2, Jalan Tasek Ss1, Simpang Ampat	10048033	528421	11	9
+Kolej Komuniti Pasir Salak	Jalan Lebuh Paduka, Changkat Lada, Pasir Salak	10090934	413791	11	9
+Kolej Komuniti Bagan Serai	Jalan Syed Thaupy 2, Bagan Serai	10054190	500989	11	9
+Kolej Matrikulasi Pulau Pinang	Kolej Matrikulasi Penang, Jln Pongsu Seribu, Kepala Batas	10043634	549230	11	9
+Kolej Universiti Islam Insaniah	Lebuhraya Sultanah Bahiyah, Alor Setar	10035807	614380	11	9
+Kolej Tun Syed Nasir	Jalan Temerloh, Bandar Kuala Lumpur	10171130	317275	11	9
+Kolej Datin Seri Endon	81310 Skudai	10362395	156689	4	9
+Kolej Komuniti Kota Melaka	No 5, Jalan Tun Perak, Balai Panjang	10223583	222134		9
+Kolej Universiti Agrosains Malaysia - UCAM	Kolej Universiti Agrosains Malaysia (UCAM) Lot 2020, Ayer Pa'abas, Alor Gajah	10215285	240275	11	9
+Kolam Renang Pura Kencana	Pura Kencana Seri Gading, Sri Gading	10302468	185279	24	9
+Kolej Yayasan Negeri Sembilan	Kolej Yayasan, Ulu Muar	10224016	275701	11	9
+Kolej Komuniti Kok Lanas	Jalan Pangkal Kalong, Kok Lanas, Ketereh	10224171	591392	11	9
+Kolej Komuniti Segamat 2	4 Jalan Lentang 4, Batu Anam	10279318	250726	11	9
+Masjid Kolam Kuala Ibai	Lot 1422, Jalan Masjid Kolam, Kg. Kolam Kuala Ibai	10316326	528981	8	9
+Dewan Murni, Kolej Vokasional Kangar	kolej vokasional, Sena	10020319	644736		9
+Sealion Fishing Park Kolam 3A	29718, 17, Solok Sultan Hishamuddin 4, Pelabuhan Klang	10138519	300819		9
+Kolej Tingkatan Enam Shah Alam	26, Jalan Timun 24/1, Shah Alam	10151582	303790	11	9
+Kolej Seroja UiTM Shah Alam [Official]	Universiti Teknologi Mara, Shah Alam	10150622	306818	11	9
+Kolam Pancing Udang Ri...nf... H... Langat	Lot 711, Jalan Kuari Sg Long, BT 12, Jalan 3/4, Hulu Langat	10180127	309568		9
+Kolam Pancing MV Air Masin	869-7, Jalan Sg. Sop, Majlis Perbandaran Kajang	10181326	310186		9
+Kolej Vokasional Sungai Petani 1	Lot 82, Kampung Sungai Tukang, Sungai Petani	10051452	567996		9
+Kolam Pancing Abang King II	lot 2753, Kolam Pancing Abang King 2 Sg Mampir, Jalan mampir tiang, Majlis Perbandaran Kajang	10186636	317517		9
+Kolej Universiti Darul Quran Islamiyyah	Belara	10304661	527931	11	3
+Kolej Profesional MARA Seri Iskandar, Perak	Kolej Profesional MARA, Bota	10094553	437271	11	9
+Kolej Tingkatan Enam Datuk Pangiran Galpam	Jalan Bukit, OFF, Jalan Utara, Sandakan	11810630	585526	11	9
+Masjid Kolej Islam Pahang Sultan Ahmad Shah	Km 8, Kuantan	10326149	377214	8	3
+Asrama Pelatih Kolej Sains Kesihatan Bersekutu Sungai Buloh	Asrama pelatih kskb sg.buloh, Sungai Buloh	10159191	321934	11	9
+Kollect Systems Sdn Bhd	38-2, Jalan Teknologi 3/6C, Petaling Jaya	10156989	315617		9
+Kolej Epitome	Level 2 & 2A, The 19 USJ City Mall, Persiaran Kewajipan, Subang Jaya	10158848	303241	11	9
+Kolej 14	Jalan Maklumat, Seri Kembangan	10171702	299264	11	9
+Kolej Mutiara	1 Jalan TKS 1, Kajang	10179171	297709		9
+KOLA Cafe	55G, Jalan 30a/119, Kuala Lumpur	10173483	309084	2	9
+Kolej Delima	Uitm Pulau Pinang, Jln Permatang Pauh, Seberang Jaya	10041441	538559	4	9
+Kolej Ketengah	Jalan Sultan Sulaiman, Hulu Paka	10319785	462495	11	9
+Kampung Kolek	kampung kolek jalan sg lembing	10310520	390885		9
+BCCM Kolombong	Lrg Pokok Seraya 3, Kota Kinabalu	11610925	596416	9	9
+FoodTown Kolombong	Mile 5.5, Light Industrial Estate, Lot 17, Lorong Mangga 2, BDC/Milek, Kota Kinabalu	11612046	598318	17	9
+Kolej Vokasional Langkawi	Jalan Batu Asah, Kuah	9982484	624831	11	9
+Kolej Dahlia 1	Dengkil	10166628	287184	4	3
+Kolej Komuniti Klang	2680 Persiaran Tengku Ampuan Rahimah, Klang	10144275	302693	11	9
+Kolam Pancing Evo	USJ 1, 10, Jalan USJ 1/6, Subang Jaya	10160088	305009		9
+Kolej Canselor UPM	Seri Kembangan	10170951	299523		3
+Kolej 12 UPM	Jalan Maklumat, Seri Kembangan	10171129	299195	11	9
+Mai Kolam Kitchen	Lot 749, Lorong Tok Ibrahim, Semenyih	10182793	293108	1	9
+Kolej Tafe Seremban	JALAN DESA PERSIARAN, 2, Jalan Sikamat, Ampangan	10196707	275228	10	9
+Kolej Komuniti Ampang	Lot Pt 3890, 25 & 27, Jalan Bukit Indah 4, Ampang	10177550	315281	11	9
+Kolej Angsana 5	Puncak Alam	10145235	320009	11	3
+Kolej Komuniti Gopeng	2, Pejabat Pengurusan Fama, Kompleks RTC Perak, Aras 1, KM16, Jalan, Sungai Raya	10115149	449389	11	9
+Kolej Komuniti Raub	No.11, 19, Jalan Lestari Utama, Gali	10186816	381071	11	9
+Kolej Komuniti Lipis	Aras Bawah, Bangunan UMNO Bahagian Lipis, Jalan Bukit Bius, Pahang, Kuala Lipis	10205336	418456	11	9
+Kolej Kemahiran Max	78, Jalan TU 40, Ayer Keroh	10228138	227060	10	9
+Kolam Memancing PokNik	Lot1064, Jalan Tanjung Lumpur, Kuantan	10332008	378357		9
+Kolej Komuniti Kuantan	36 Jalan Im 7/1, Kuantan	10330096	383419	11	9
+Universiti Kolej Bestari	Putera Jaya,Bandar Permaisuri, Tasik	10278953	549722	11	9
+Kolej Komuniti Beaufort	Beaufort	11571519	535815	11	3
+Kolej Vokasional Keningau	Jalan Bariawa, Keningau	11614589	535535	11	9
+Kolej Vokasional Likas	Jalan Vokasional, Kota Kinabalu	11609883	598525	11	9
+Kolej Universiti Islam Perlis	Kolej Universiti Islam Perlis (KUIPs, Kuala Perlis	10013458	641198	11	9
+Kolej Komuniti Kelana Jaya	2, Jln PJS 5/28 B, Petaling Jaya	10162382	307687	11	9
+Kolam Pancing Udang Harimau	Lot 2343, Batu 9, Jalan Cempedak, Telok Panglima Garang	10146635	293301	24	9
+Jabatan Pengajian Kolej Komuniti	Kementerian Pengajian Tinggi Malaysia, Aras 6 & 7, Galeria Pjh, Jalan, Putrajaya	10168419	291275		9
+Kolej Pendeta Za'ba, UPM	Kolej Pendeta Za'ba, Universiti Kebangsaan Malaysia, 43600 Bangi, Seri Kembangan	10170681	298964	11	9
+Kolej Kemahiran Tinggi MARA	N9, Kundur, Kundor	10203388	251978	11	9
+Kolej Matrikulasi Negeri Sembilan	Taman Bukit Intan, Kuala Pilah	10224217	271730	11	9
+Kolej Komuniti Seberang Jaya	1 Jalan Desa Pauh, Permatang Pauh	10041966	537870		9
+Kolej Komuniti Teluk Intan	Lot 31, Persiaran PM 2/2, Pusat Bandar, Sitiawan	10067422	420592	11	9
+Kolam Pancing Kulim Square	No.5 batu 3 1/2, Kg Sg limau, Lunas	10054353	540347		9
+Kolej Komuniti Sungai Petani	Sungai Petani	10051173	567097	11	3
+Kolej Heights Utara Cafe	1 Jalan 1, Jitra	10042228	622778	2	9
+Kolej Heights Utara Cafe	1 Jalan 1, Jitra	10041984	622166	2	9
+Kolej Komuniti Kuala Kangsar	Kolej Komuniti, Kuala Kangsar	10094296	477370		9
+Kolej Islam Antarabangsa - IIC	1 Jalan 31/10, Batu	10168833	322397	11	9
+Kolam Air Panas Selayang	Batu Caves	10164606	325855		3
+Kolej Yayasan Felda Pahang	Sabai	10196793	354187	11	3
+Kolam Pancing Udang Sungkai	No. 55(G), Jalan Sentral Sungkai, 3, Jln Sentral Sungkai Perdana 6	10130515	400822		9
+Kolej Komuniti Tanjung Piai	No 45-47 Jalan Delima,, Pusat Perdagangan Pantai Pontian, Rimba Terjun	10338789	147835	11	9
+Kolej Komuniti Bukit Beruang	Bukit Baru	10227866	225578	11	3
+Kolej Kediaman Mat Kilau	Universiti Teknologi MARA, Chenor	10256628	375336	4	9
+Kolej Komuniti Tawau Sabah	Perdana Square Commercial Center, Batu 4, Jalan Apas, Tawau	11792104	425372	11	9
+Kolej Komuniti Kota Marudu	Blok B 1-2 & Blok C 1-6, Jaya Industrial Centre, Kota Marudu	11677193	649452	11	9
+Kolej Kediaman Keempat Universiti Malaya	Kolej Kediaman Keempat Universiti Malaya, Kuala Lumpur	10165051	312628	4	9
+Kolej Tingkatan Enam Pudu Jaya	Jalan Pasar, Pudu, Bandar Kuala Lumpur	10171758	313568	11	9
+Kafeteria Kolej Kediaman Ungku Aziz	Kolej Kediaman Ungku Aziz, Kuala Lumpur	10166075	312950	2	9
+Kolej Komuniti Tasek Gelugor Induk	Lot 4812, Jalan Tasek Gelugor	10052009	549698	11	9
+Tealive Petronas Jalan Kolam Ayer	Jalan Kolam Air Lama, Ampang	10175441	316008	2	9
+Kolej Aminuddin Baki, Blok E, UPSI	Tanjung Malim	10151746	372153	4	3
+Kolej Tun Fatimah UTM Johor	Kolej Tun Fatimah, Universiti Teknologi Malaysia, Skudai	10363769	156042	11	9
+Kolej Tun Fatimah UTM Johor	Kolej Tun Fatimah, Universiti Teknologi Malaysia, Skudai	10363279	156012	11	9
+Kolej Vokasional Perdagangan Johor Bahru	7, Jalan Tun Abdul Razak, Johor Bahru	10372622	149588	10	9
+Kolej Universiti Yayasan Pelajaran Johor	KM16, Jalan Kulai-Kota Tinggi	10375127	166042	11	9
+Kolam Air Panas Tok Bok	Kolam Air Panas Tok Bok Labok	10224276	583798	20	9
+Kolej Islam Teknologi Antarabangsa Pulau Pinang	Masjid Negeri, Bangunan Tahfiz , Kompleks, Jalan Air Itam, George Town	10030085	540618	11	9
+Kolam Memancing Udang Dan Ikan Tepian Rimba	Kolam Rekreasi Memancing Tepian Rimba, Lot 3959, Lorong Serai 4, Batu, Hulu Langat	10178636	309452		9
+Kolam Renang Kompleks Sukan Seri Siantan	Jln Sungai Tua, Batu Caves	10167400	324614	24	9
+Kolam B - Kolam Air Tawar Cermai	1A, Jalan Cermai 21, Pasir Gudang	10394323	147748		9
+Kolej Tun Ali UiTM Alor Gajah	Unnamed Road, Kelemak	10218260	236797	11	9
+A16 B403 Kolej Kediaman Pagoh 2	Kolej Kediaman UTHM, Pagoh	10272787	214507	4	9
+Kolej Islam Antarabangsa Sultan Ismail Petra	Peti 68, Nilam Puri, Km 12, Jalan Kuala Krai, Pendek	10224155	602752	11	9
+UNIT PSH Kolej Komuniti Mas Gading	LOT 742-750, OFF PARENT LOT 726 BAU TOWN DISTRICT	11015622	141674		9
+Le Berries Kolombong (No Dine In Takeaway Only)	8, Lorong Sri Kolombong, 1, Jln Kolombong, Kota Kinabalu	11612257	598573	33	9
+Tun Teja @ Kolej Profesional MARA Ayer Molek	Kolej Profesional MARA Ayer Molek, Bukit Lintang	10237559	221244	4	9
+Perpustakaan Pendeta Za'ba - Kolej Matrikulasi Negeri Sembilan	Kolej Matrikulasi Negeri Sembilan, Kuala Pilah	10224317	271618	26	9
+Kolej Bayu	No 7 Lorang Dato Kaya Kecil 5, Taman Indah Batu 11, Selangor	10136855	313949	26	9
+Kolorwerx Autoshop	No. 48 Toh Guan Rd East, Singapore	10375452	133666	27	9
+GDex Kolombong	Lor Perindustrian Suria, Kota Kinabalu	11612343	598488		9
+Kolej Kedua, UPM	Upm, Seri Kembangan	10170654	299434	4	9
+Kolej Vokasional Butterworth	Kolej Vokasional, Butterworth	10038357	547344		9
+Kolej Komuniti Jerai	Lot 08800 Guar Chempedak Darul Aman Kedah, Malaysia, Lorong Delima 7/1, Yan	10044544	585385	11	9
+Kolej Heights Utara	Kolej Heights Utara, Jenan Estate. Kubang Pasu, O6000 Jitra Kedah, Naga	10041982	622176		9
+Kolam Pancing KMK	LOT5273 KOLAM PANCING KMK KAMPUNG MERBAU KUDONG 08200, Sik	10068596	578212		9
+Kolej Kemahiran Johor	Jalan Jumaat, Johor Bahru	10373630	151116	11	9
+Kolorist Hair Salon	YMCA, 1 Orchard Rd, Singapore	10385570	129966	33	9
+Kolej RISDA Pahang	Jalan Maran, Kg. Awah, Bukit Segumpal	10254601	350660	11	9
+Kolej Komuniti Rompin	Jalan Rompin Pekan	10344392	281870	11	9
+Kolej Vokasional Kuantan	KOLEJ VOKASIONAL KUANTAN	10335461	382536	10	9
+Kolej Vokasional Kuantan	KOLEJ VOKASIONAL KUANTAN	10335983	381867	10	9
+Kolej Komuniti Kemaman	LOT K148-E BANGUNAN MPK, KIJAL	10347874	433628	11	9
+Kolej Vokasional Betong	Jln Betong	11157523	137357	10	9
+Kolej Komuniti Santubong	Sublot 37-40, Blk B, Kementerian Pendidikan Tinggi, Jalan Bako, Kuching	11041782	158721	11	9
+Billy Kolo Mee	Lot 350, Jln Urat Mata, Kuching	11037238	152472	1	9
+Sk Kolombong Inanam	Kolombong-Inanam, Kota Kinabalu	11613020	598131	10	9
+Kolej Kediaman UMS	Jalan Sulaman, Kota Kinabalu	11613113	603738	11	9
+KOLEJ Vokasional KUDAT	Peti Surat 141, Kudat	11670103	689444	10	9
+LTA Kolej Komuniti Langkawi	Hadapan Morac, Pantai Cenang Mukim Pantai Cenang, 07000, Langkawi	9972488	631633	11	9
+Kolej Tingkatan Enam Puchong	8 Jalan Puchong Utama 8/1C	10161713	298896	11	9
+Kolej Vokasional Shah Alam	Kolej Vokasional, Jalan, Subang Jaya	10155551	304790	11	9
+Kolam Pancing Salak Tinggi	9100, 32, Labu	10175021	280733		3
+Kolej Profesional Mara Beranang	Lot 2333 Mukim, Seremban Kajang, Beranag	10186760	290291	26	9
+Kolej Vokasional Seberang Perai	Jalan Bukit Minyak 2, Bukit Mertajam	10044212	532682	11	9
+Kolej Komuniti Teluk Intan	9 Jalan Intanova, Teluk Intan	10104044	401207	11	9
+Kolej Komuniti Batu Gajah	Jalan Lembah Permai Utama, Bandar Baru Batu Gajah	10104766	447340	11	9
+Kolam Pancing Udang Galah	Lot 2800, Shah Alam	10152784	315849		9
+Kolej Tun Teja 1	Universiti Teknologi Mara Caw. Pahang Kampus, Gali	10185786	376505	11	9
+Mi Kolok Kak Eton	Mui Theng Cafe, 93 Jalan Sekama, Kuching	11036462	154657	1	9
+Kolej Tingkatan Enam Saratok	Jalan Saratok	11133598	176808	11	9
+Kolej Vokasional Lahad Datu	Peti Surat 60173, Lahad Datu Town	11830259	502919	11	9
+Kolej Tingkatan Enam Sri Istana	Jalan Istana, Klang	10144680	303434	11	9
+Kolej Kediaman Politeknik Banting Selangor	Jalan Sultan Abdul Samad, Bandar	10146482	282679	11	9
+Kolej Poly-Tech MARA Bangi	6 Jalan Teras Jernang, Bandar Baru Bangi	10175722	293705	11	9
+Kolej Tun Dr Ismail 2	2, Jalan Yaacob Latif, Kuala Lumpur	10172552	310413	11	9
+Kolam Memancing Tok Wan Hassan	Kolam pancing tok wan hassan Kg batu jong, Jalan Batu Gajah, Jedok	10197057	577864		9
+Pandan kolam memancing Udang galah	1278 Jalan Tun Fatimah, Tebrau	10376421	153263		9
+Kolej Jururawat Masyarakat Batu Pahat	Taman Jasa Jamal, Lot 127, Batu 10, Mukim Sri Gading, Jalan Kluang, Parit Raja	10309847	185669	11	9
+Kolam Pancing Udang Galah 394	Jalan Kota Bharu - Kuala Terengganu, Pelagat	10246674	574204		9
+Kolej Poly-Tech Mara Kuantan	KM 8 Jalan Gambang, Kuantan	10326809	377202	11	9
+Sin Wan Pan Mee - Kolombong	86 Jalan Kilang, Kota Kinabalu	11611439	596911	1	9
+Dewan Mawar Kolej Kejururawatan Sandakan	Wdt 381, Sandakan	11810220	585752	11	9
+Faculty of Medicine Uitm, Kolej Kediaman, Sg.Buloh	Sungai Buloh	10159283	322296	6	3
+Kolej Kediaman Si Rusa, Politeknik Port Dickson	Politeknik, Pasir Panjang	10186791	244624	4	9
+Kolej Serumpun	Universiti Putra, Seri Kembangan	10171603	299273	4	8
+Kolej Kelima	Universiti Putra, Seri Kembangan	10170782	299266	4	8
+Kolej Proton	Universiti Utara, Temin	10050122	645669	4	8
+Kolej ASA	8 & 6-1, Jalan Bandar Rawang 11	10157578	331850	11	8
+Kolej SPACE	Residensi UTM Kuala Lumpur, Level 2 (Podium, 8, Jln Maktab, Bandar Kuala Lumpur	10172215	317175	11	8
+KOLAM MITA	LOT 2597-A, KOLAM MITA, KG BATU JONG, Tanah Merah	10196966	577819		8
+Kolej Kenanga	Universiti Malaysia, Kota Samarahan	11045462	145797	4	8
+Taman Desa Kolej	Bandar Baru Nilai	10177579	281438	20	8
+Kolej PERMATA Insan	Nilai	10178010	283859		3
+Kolej 17 Upm	Seri Kembangan	10171488	297778		3
+Kolej Tunku Kurshiah	Tunku Kursiah College, Bandar Enstek, Labu	10179308	272831	10	8
+Kantin Kolam Renang	Kem Perdana, Petaling	10172506	304916	2	8
+Kolej Teknologi Bestari	Kolej Teknologi Bestari, Putera Jaya, Jalan 3, Tasik	10278831	549760	11	8
+Kolej Komuniti Kulim	232, Jalan Kota Kenari 1/2, Kulim	10056700	537075	11	8
+Kolej Komuniti Lenggong	Jalan Alang Iskandar, Lenggong	10096759	510768	11	8
+Kolej Matrikulasi,Changloon	bkh, Changlun	10041864	642435	1	8
+Kolej Latihan Telekom	Jalan Gurney Kiri, Bandar Kuala Lumpur	10171583	317182	11	8
+Kolej Aminuddin Baki	Tanjung Malim	10151868	372286	4	3
+Kolej Rahman Putra	G17 (RF), Skudai	10363081	155832	11	3
+Kolej Komuniti Tampin	99;;100, Jalan Impian Nuri, Gemencheh	10238991	252628	11	8
+Kolej Jururawat Masyarakat	Kolej Jururawat Masyarakat Tawau Peti Surat No. 1157, Peti Surat No.	11787899	424867	11	8
+Kolej Matrikulasi Kelantan	Selising, Bukit Jawa	10233345	589493	11	8
+Sekolah Kebangsaan Kolam	Mahligai	10232463	593934	10	3
+Kolej Bunga Raya	Universiti Malaysia, Kota Samarahan	11043513	146726	4	8
+SMK Kolombong Inanam	16430, Peti Surat, Jln Nountun, Kota Kinabalu	11613112	598147	10	8
+Kolej Kediaman Wang Ulu	Kolej Kediaman Tan Sri Aisyah Ghani, Jalan Wang Ulu, Wang Bintong	10016372	646255	11	8
+Kolej Komuniti Shah Alam	D/A, Persiaran Usahawan Seksyen U1 Kolej Komuniti, Shah Alam	10155687	308454	10	8
+Kolej Risda Padang Rengas	KOLEJ RISDA PERAK D/A IKPK RISDA 37000, Padang Rengas, Kampung Buaya	10087083	477628	11	8
+Kolej Komuniti Bukit Mertajam	2 Jalan Koperasi, Bukit Mertajam	10046418	538079	11	8
+Kolej Tingkatan 6 Kulim	Taman Mahsuri, Padang Serai	10054240	551059	11	8
+Kolej Vokasional Kulim - KVKu	Jalan Junjong	10096436	489394	11	8
+Kolej Vokasional Alor Setar	Kompleks Pendidikan, Alor Setar	10037598	613358	10	8
+Kolej Vokasional Kuala Selangor	Bestari Jaya	10145643	333378	10	3
+Kolej Vokasional Tanjung Piai	Pontian	10343284	136811	10	3
+Kolej Tingkatan Enam Pontian	Pontian	10339261	150790	11	3
+Kolej Dato' Onn Jaafar	Kolej Dato' Onn Jaafar, Universiti Teknologi Malaysia, Skudai	10361974	157579	4	8
+Kolej 9 & 10 Office	Kolej 9 & 10, Skudai	10364878	155887	11	8
+Kolam Memancing Udang Kluang	10 Jalan Satria 11, Kluang	10331751	200275	24	8
+Kolej Komuniti Semporna Sabah	MEDAN INDANI, LOT 1A - 6A & 9A - 10A, JALAN SUNGAI YAI-YAI, PETI, Semporna	11860868	447772	11	8
+Kolej Meranti UiTM Seksyen 2	Jalan Bunga Ros 2/17, Seksyen 2, Shah Alam	10150774	307054	9	8
+Kolej Kediaman Acacia Avenue Usim	Nilai	10178731	283689	4	3
+Kolej Universiti Islam Antarabangsa Selangor	Bandar Seri Putra, Bangi	10178816	289144	11	8
+Jogging Track Kolej 10 and 11	Persiaran Universiti 2, Seri Kembangan	10171933	300650	20	8
+Kolej Jururawat Masyarakat Port Dickson	Jalan Pantai KM 11, Si Rusa	10185815	247596	11	8
+Kolej Kediaman Tun Ahmad Zaidi	Kolej Kediaman Tun Ahmad Zaidi, Universiti Malaya, Kuala Lumpur	10165047	313065	11	8
+Kolej Tentera Udara Alor Setar	Unnamed Road, Bukit Tinggi	10040805	619534		8
+Dewan Kolej Ungku Omar UPSI	Lebuhraya Behrang Stesen - Tanjung Malim	10152058	371941		8
+Traditional Sarawak Kolo Mee 传统砂拉越格罗面	Singapore	10379020	129800	1	3
+Kolej Komuniti Bukit Beruang Melaka	23 Jalan Bukit Beruang Indah 1, Bukit Baru	10227640	225563		8
+Kolam Renang Kompleks Sukan Likas	Kota Kinabalu	11609303	598322	24	3
+Pejabat Pentadbiran Kolej Profesional MARA Beranang	Kolej Profesional Mara, LEKAS, Beranang	10186555	290174	10	8
+Kolej Tun Syed Nasir Universiti Kebangsaan Malaysia	Universiti Kebangsaan Malaysia, Bandar Kuala Lumpur	10171094	317782		8
+Kolam Air Panas Sg. Gersik, Muar	Sungai Balang	10274245	194107	24	3
+Taman BDC Kolombong, Kota Kinabalu, Sabah.	10 Lorong Pokok Resam 9, Kota Kinabalu	11611903	596692	4	8
+Kolam Pancing Udang Galah Noramzah Kg Kemensah	Kolam Pancing Udang Galah Noramzah, 19 Jalan Taman Zooview, Melawati	10177249	321499		8
+Kolej Tingkatan Enam Prauniversiti Sultan Abdul Aziz, Kuala Selangor	JALAN DATO' HAMZAH, Kuala Selangor	10124380	334257	10	8
+Kolam Biru	River of Life, Jalan Tun Perak, Bandar Kuala Lumpur	10169541	314817		8
+Kolej komuniti chenderoh	43 Jalan Industri Miel 2, Lubok Merbau	10089774	479072	33	8
+Kolam Renang MPKKK	33000, Kolam Renang, 90B, Jalan Istana, Kuala Kangsar	10094568	476818	24	8
+Kolej Baiduri 1	UiTM Kampus Puncak Alam	10145866	320029	11	8
+Kolej Vokasional Gombak	Jalan Sungai Pusu, Gombak	10172947	324533	11	8
+Taman Kolej, Bentong	2 Jalan Kolej Baru 1, Bentong	10191544	348724		8
+Kolej Kemahiran Johor	Jalan Suria 1, Kluang	10334274	205386	10	8
+Kolej Vokasional Juasseh	18, Jalan Permai, Juasseh	10230225	278944	10	8
+Kolej Vokasional Sibu	Sibu	11185670	231379	11	3
+Mee Kolok Dockyard	Kuching	11034163	156002	1	3
+Kolam Aki-aki	KG Bingkor Lama, Keningau	11619160	541281	24	8
+Kolam Aki-aki	KG Bingkor Lama, Keningau	11619633	540717	24	8
+Kg. Kolopis Penampang	Penampang	11612424	592215	4	3
+Kolej Komuniti Kuala Langat	Exit Jalan Sultan Suleiman Shah & Jalan Sultan Suleiman Shah, Kampung, Bandar	10144783	282453		8
+Kolam Memancing Ikan Mambau	SPDH, Rasah	10191652	266439		8
+Kolej Vokasional Nibong Tebal	Bukit Panchor, Nibong Tebal	10049528	516544	10	8
+Kolej MARA Kuala Nerang	Lot 566 KEDAH DARUL AMAN PADANG TERAP AREA, Belimbing Kanan	10059750	624046	11	8
+Perpustakaan Kolej Komuniti Selayang	PERSIARAN PEGAWAI, KM 16 JALAN IPOH, Batu Caves	10165294	326485	26	8
+Kedai Makan Talapia Kolam	Belakang Golf, Gua Musang	10195488	484916	1	8
+Kompleks Kolam Renang MBJB	Larkin, Johor Bahru	10374673	149468	24	8
+Kolej Vokasional Tanjung Puteri	774, Jalan Yahya Aldatar, Johor Bahru	10376714	147125	10	8
+Kolej Jururawat Masyarakat Kluang	Hospital Kluang	10331204	203792	11	8
+Kolam Pacing Batu Pahat	10 Jalan Melawati, Batu Pahat	10295439	183049	24	8
+Kolej Kediaman Blok A	Universiti Sultan Zainal Abidin - UniSZA, Kuala Nerus	10307710	540374	11	8
+Koperasi Kolej Vokasional Labuan	80276, PETI SURAT, KOLEJ VOKASIONAL LABUAN, KM7, 700	11523649	533619	10	8
+Perpustakaan Kolej Matrikulasi Labuan	Perpustakaan Kolej Matrikulasi Labuan,\nJln. OKK Daud	11522430	535955	26	8
+Kolej Tun Hussein Onn, UKM	Bangi	10177978	293028	4	3

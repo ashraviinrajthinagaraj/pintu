@@ -1,0 +1,401 @@
+#3_65_83 3_58_81 3_67_72 3_54_77 3_53_80 3_54_76 3_53_79 3_61_82 3_52_76 3_55_80 3_53_77 3_53_76 3_52_80 3_51_80 3_70_82 3_72_82 3_76_81 3_80_81 3_59_78 3_65_79 3_58_80 3_64_75 3_55_79 3_56_76 3_62_77 3_54_81 3_58_82 3_63_82 3_59_73 3_53_78 3_71_78 3_82_78 3_75_82 3_60_74 3_55_81 3_79_82 3_58_75 3_52_79 3_57_82 3_52_78 3_52_81 3_53_81 3_53_83 3_53_82 3_63_74 3_58_77 3_78_77 3_81_81 3_56_75 3_56_73 3_55_73 3_57_73 3_54_75 3_59_72 3_58_72 3_61_73 3_67_82 3_65_82 3_61_77 3_73_75 3_58_73 3_55_83 3_78_82 3_60_72 3_61_75 3_70_77 3_86_81 3_67_77 3_63_73 3_64_72 3_69_81 3_65_72 3_64_73 3_62_73 3_65_73 3_66_73 3_54_74 3_84_80 3_74_76 3_73_74 3_75_75 3_81_82 3_68_72 3_68_73 3_59_80 3_74_81 3_60_79 3_65_75 3_65_76 3_80_77 3_75_81 3_69_73 3_69_75 3_55_75 3_54_83 3_54_73 3_60_75 3_72_72 3_82_79 3_60_81 3_75_74 3_71_72 3_55_76 3_67_81 3_57_81 3_59_81 3_70_73 3_54_79 3_56_80 3_57_80 3_82_82 3_54_80 3_64_83 3_55_77 3_54_78 3_82_75 3_59_75 3_56_82 3_57_78 3_73_72 3_55_74 3_77_74 3_76_80 3_61_79 3_63_81 3_77_75 3_71_83 3_58_78 3_69_80 3_75_79 3_56_74 3_83_77 3_64_81 3_56_77 3_55_78 3_60_76 3_54_82 3_57_76 3_78_76 3_73_80 3_57_77 3_72_78 3_68_75 3_73_79 3_67_78 3_57_75 3_69_82 3_56_78 3_56_79 3_83_82 3_84_77 3_84_82 3_82_74 3_71_77 3_78_79 3_57_79 3_57_74 3_79_74 3_61_81 3_83_75 3_76_76 3_62_76 3_79_81 3_67_79 3_74_82 3_73_82 3_77_82 3_86_76 3_55_82 3_59_82 3_68_78 3_70_74 3_80_75 3_64_82 3_62_81 3_67_83 3_77_81 3_56_83 3_88_79 3_85_82 3_72_80 3_74_74 3_74_73 3_66_80 3_78_80 3_58_74 3_59_74 3_61_74 3_63_75 3_62_75 3_83_81 3_80_80 3_72_73 3_64_74 3_59_79 3_58_76 3_59_77 3_60_77 3_59_76 3_58_79 3_60_80 3_61_76 3_68_79 3_70_81 3_60_78 3_63_79 3_62_78 3_63_78 3_63_77 3_63_76 3_64_76 3_64_79 3_64_77 3_61_78 3_65_78 3_64_78 3_86_77 3_73_73 3_71_81 3_66_74 3_68_74 3_69_74 3_65_77 3_68_76 3_67_76 3_67_75 3_69_77 3_71_73 3_70_76 3_69_76 3_71_76 3_71_75 3_71_74 3_68_77 3_61_80 3_69_78 3_70_79 3_70_78 3_71_79 3_66_79 3_69_79 3_82_76 3_66_82 3_71_82 3_65_80 3_64_80 3_63_80 3_62_80 3_67_80 3_70_83 3_66_81 3_68_81 3_68_82 3_77_78 3_70_80 3_71_80 3_60_82 3_62_82 3_75_76 3_65_81 3_72_75 3_72_74 3_72_81 3_73_81 3_72_76 3_73_76 3_74_78 3_74_79 3_74_80 3_74_77 3_75_73 3_76_75 3_76_73 3_76_74 3_75_77 3_76_78 3_76_77 3_77_76 3_78_75 3_80_76 3_80_74 3_79_73 3_81_74 3_79_78 3_79_79 3_81_75 3_79_77 3_79_76 3_75_80 3_66_83 3_66_84 3_68_83 3_69_83 3_70_84 3_81_76 3_77_80 3_78_81 3_80_79 3_79_80 3_80_82 3_81_80 3_82_80 3_81_79 3_76_79 3_82_77 3_86_79 3_84_75 3_84_76 3_83_74 3_84_74 3_83_80 3_83_79 3_85_80 3_85_79 3_85_78 3_84_78 3_85_77 3_86_78 3_87_79 3_86_80 3_85_81 3_88_75 3_87_75 3_87_81
+Çaycı Teashop	Parıltı Sokak 50, Beylikdüzü	2868834	4100394	2	9
+Çay Vagonu	Mesut Hulki Önür Cd. 43/3, Çan	2704747	4002712	2	9
+Çaykovski Cafe	Abide-i Hürriyet Pasajı, Büyükdere Cd. No:3, Şişli	2898841	4106191	2	9
+Cayda Cira	Yücetepe Mh Gençlik Caddesi, and, İlk Sk. No:8/A, Çankaya	3284229	3992247	1	9
+Tantunizade Cayyolu	Golden State iş merkezi, 2673. Cd. No:38 E, Çankaya	3269522	3988516	1	9
+Çayırova Belediyesi	Mehmet Akif Ersoy Caddesi 108, Çayırova	2938025	4083041		9
+Caycuma Otogar	Çaycuma	3209177	4142491	30	4
+Çaykara Park	belediye sokak no 15, Çaykara	4024206	4074840	1	9
+Çay Çarşısı	Eminettin, 53020 Rize Merkez/Rize	4051878	4102906	33	9
+Yuvam Cay Bahcesi	Cumhuriyet Caddesi, 59. Sokak Recep Bilgin Parkı, Muratpaşa	3070016	3688579	2	9
+Çay Tarlası Cafe	Dr. Esat Işık Cd. No:34/D, Kadıköy	2902669	4098492	2	9
+Bizim Kafe Çayko	Vural Sk. No:45, Tepebaşı	3051450	3977956	2	9
+Quick China Çayyolu	2864. Cd. No:15 D:C, Çankaya	3268196	3987150	1	4
+Newcastle Pub Çayyolu	Dora Park Villaları, Ahmet Taner Kışlalı Mahallesi, Alacaatlı Yolu, Çankaya	3268773	3987080		9
+KindyROO Ankara-Çayyolu	2528. Sokak 1, Çankaya	3269693	3989375	10	9
+Başak Kuaför Çayyolu	Hekimköy Sit, 1929. Sk. No:1, Çankaya	3270441	3989193	33	9
+Çaydaİstanbul Çay & Cafe	İstiklal Caddesi 18/a, Maltepe	2912690	4093361	2	9
+Pideci Yılmaz Çayırova	Fatih Cd. No:134, Çayırova	2937188	4082175	1	9
+Saklı Bahçe Çaytepe	SAKLIBAHÇE, Perşembe	3769202	4112598	1	9
+Çayeli Kristal Pizza	Yenipazar mah.Ishakoglu cad. Devlet hastanesi arkası., Çayeli RIZE	4072593	4109067	3	9
+Çayeli Yemen Kahvesi	Sinan Kutlu Blv, Çayeli	4072552	4109008	2	9
+Bizim Konak Çayevi	Çıkmaz Sk. No:2, Yakutiye	4126821	3990353	2	9
+Kaya Aile Çay Bahçesi	Barbaros, Kaya Aile Çay Bahçesi, Barbaros mah. Troya Cd, Kayalar Sk., Çanakkale	2641945	4014271	2	9
+Asmaaltı Aile Çay Bahçesi	Hacı Ali Obası Cd. No:92, İncirliova	2771505	3783892	2	9
+Teleferik Aile Çay Bahçesi	Sakarya Cd. No:135/1, Balçova	2704357	3838739	2	9
+Kiraz Aile Çay Bahcesi	Birecik	3797532	3702441	2	4
+Çarşı çay ve gözleme evi	1710. Sk. no:3/a, Karşıyaka	2711931	3845580	1	4
+Hacıoğlu Aile Çay Bahçesi	Ebru Çay Ocağı, Değirmen Caddesi 13, Söke	2800878	3768530	2	9
+Kiraz Cayagzi Alabalık Restorant	Kiraz-alaşehir Yolu	2832168	3821441	1	9
+Kameriye Kafe Çay Bahçesi	Mazhar Osman Sk. No:15A D:1, Kadıköy	2905017	4098227	2	9
+Sarayburnu Aile Çay Bahçesi	Kennedy Cad. No:8, Fatih	2898568	4101746	2	9
+Adanali Ismail Usta Cayyolu	Beyler Cd. No:136 D:3, Çankaya	3270214	3986418	1	9
+Kuveyt Türk Çayırova Şubesi	Fatih Cd. No:57, Çayırova	2937116	4082050	12	9
+Mengen Konağı Çay Bahçesi	Yakacık Bulvarı No:30, Yenimahalle	3277205	4002200	1	9
+Yapı Kredi - Çaycuma Şubesi	Yeni Mahalle Atatürk Bulvari No:8 Zonguldak	3207333	4142698	12	9
+Dogus Cay Ilkogretim Okulu	Atatürk Caddesi 234, Rize	4051021	4103194	10	9
+Kültür Tost Çay Evi	Piriçelebi Çarşı, Anafartalar Cd. NO:5, Rize	4051701	4102480	2	9
+Ishakoglu Cayeli Devlet Hastanesi	S.Sabit İshakoğlu Cd, Çayeli	4072709	4109020	5	9
+Dim Çayı Anadolu Köyü Restaurant	Dimçayı Bölgesi, Alanya	3210303	3654239	1	9
+Sirin Baba Kahve ve Cay Evi	1484. Sk. No:4/A, Konak	2714424	3843735	2	4
+Tekirağaç Cafe ve Aile Çay Bahçesi	Tekirdağ Sahil Çocuk Parkı Yanı, Süleymanpaşa	2751731	4097562	2	9
+Uludag Et Lokantasi Cayyolu Subesi	Alacaatlı Cd. No:3, Çankaya	3268831	3987343	1	9
+Çayır Çimen Tatil Evleri - Sapanca	Durak Sokak 27/1, Sapanca	3022102	4069874	4	9
+Mavi Selvi Aile Çay Bahcesi	Bekir Bereket Sokak 15/1, Antakya	3621019	3636524	2	9
+Ardeşen Belediyesi Aile Çay Bahçesi	Deniz Mah. Karadeniz Sahil Yolu üzeri, Ardeşen	4097602	4119319	2	9
+Yıldız Tepe Hasbahçe Aile Çay Bahçesi	Benlioğlu Sk, Tokat	3656189	4029023	1	9
+Makü Eğitim Fakültesi B Blok Çay Ocağı	Burdur	3034071	3768984	11	4
+Çaykovskii	Doğu Gazi Blv. No:189, Efeler	2785292	3784799	2	9
+Caytaze	Yeni İzmir Cd No:206, Altıeylül	2789228	3961261	2	9
+Çaytaze	Cumhur Sk. No:23, Nilüfer	2897093	4022507	2	9
+ÇayLavYu	Birkan Sk. 16/A, Kocasinan	3549409	3872384	2	9
+Çayname	Mehmet Akif Ersoy Cd, Gebze	2942197	4079513	2	9
+Çaylook	No:, Kasımoğlu Çk. No:12, Ortahisar	3972737	4100484	2	9
+Cayra Clinic	666. Sk. No:81 apt No: 4, Konyaaltı	3064500	3687618		9
+Çay Ve Ötesi	Kastamonu	3377376	4142289	2	4
+Çay Molası	465. Sk, Muratpaşa	3070375	3689182	2	4
+Çaybaşı Cami	Muratpaşa	3071718	3688793	8	4
+Citroen Çayan	Hüseyin Okan Merzeci Blv No:427-A, Toroslar	3460337	3680935	33	9
+Galata Çaycısı	1762. Sk. :9/A, Karşıyaka	2711403	3845798	2	4
+Çalıkuşu Çaycısı	Vodafone Cep Merkezi, Eski İzmir Cd. No: 171, Karabağlar	2712653	3839320	2	9
+Beykoz Çaycısı	Cemal Gürsel Cd. No:486, Karşıyaka	2709882	3845688	2	9
+Ortaköy Çaycısı	Salah Birsel Sk. No:51 D:B, Karşıyaka	2711803	3845813	2	9
+Doğuş Çay	Cihadiye Caddesi 94, Maltepe	2911097	4095805	2	9
+Çaykovski Lilosa	Çobanoğlu Zeki Bey cd No:7/G-H, Konak	2712914	3841773	2	9
+Otopratik Caykara	Bakım Onarım, 3. Sk. No:14/16, Çorlu	2783835	4114813	27	9
+Çaykur Çaykolik	Gen. Asım Gündüz Caddesi No:43, Kadıköy	2902811	4098628	2	9
+Karali Çay	Altunizade Bağ Sk. No:3, Eyüpsultan	2891949	4104488	2	9
+Atapark Çayzade	Uşak	2939936	3866849	2	4
+Durak Çayevi	Yuva Sk. No:10, Turhal	3608402	4038625	2	9
+SO Çayyolu	2683. Sokak No:3, Çankaya	3269989	3987989	2	9
+Çaydanluk cafe	Namık Kemal Sokak 2A, Yalova	2926661	4065754	2	9
+Çayeli Konağı	Talatpaşa Blv no:91, Altındağ	3286497	3993380		9
+Cayagzı Koyu	Çayağzı Köyü, Hanak	4284592	4119868		9
+Tirebolu Çaysan	Gürcüler Mahallesi, Fatih Caddesi 139, Tekkeköy	3647019	4122619	2	9
+Çaybaşı Belediyesi	Çınar Mahallesi, Çaybaşı	3709829	4101723		9
+Çayır Mağarası	Zonguldak Çaycuma çayır mağarası	3198843	4145188		9
+Çaycuma Municipality	Uğur Mumcu Cd. No : 29, Çaycuma	3208209	4142302		9
+Akbal Caycuma	Nihat Kantarcı Cd. No:52, Çaycuma	3207567	4142264	17	9
+Yilka Cay	Sahil Mahallesi, Doğancı Köyü Yolu No: 4, Tirebolu	3875709	4096765	2	9
+Çayırbağı Ortaokulu	Düzköy	3935211	4084398	10	4
+Çayla Rize	Narenciye Sk, Rize	4051149	4102107	1	9
+Çayelispor Büfe	Sinan Kutlu Blv. No:11, Çayeli	4072538	4109002	1	9
+Çayeli Sigorta	Yenipazar Mah., Yaşar Yılmaz Cad. Eski Belediye Sit Altı, Çayeli	4072517	4108851		9
+Çayeli Belediyesi	15 Temmuz Şehitler Meydanı, Çayeli	4072451	4108940		9
+Guytu çay evi	Atatürk Cd, Datça	2768639	3672317	2	9
+Cemal'in Çay Evi	Kısa Sk, Vakfıkebir	3927687	4104729	2	9
+Çaycı Kahveci Emre	1647. Sk. NO:3/b, Yenişehir	3460125	3678665	2	4
+Kacak Çay Agora	1901. Sk. no:24/B, Yenişehir	3459406	3678364	2	4
+Üsküdar Çaycısı Kuşadası	Atatürk Blv. No:60/B, Kuşadası	2726278	3786467	2	9
+Renault Çayan Tarsus	Sait Bolat Bulvarı 74, Sait Polat Blv. No:74, Tarsus	3487374	3690367	33	9
+Üsküdar Çaycısı Torbalı	Sadık İleri Blv. 8/A, Torbalı	2735731	3815852	2	9
+Üsküdar Çaycı 1953	Atatürk Cd. No:308, Konak	2714146	3843791	2	9
+Hatuniye çay bahçesi	Atatürk Blv. HATUNİYE CAMİİ, Şehzadeler	2743418	3861285	2	9
+Konak Cay Bahcesi	Milli Kütüphane Cd. D:17, Konak	2712901	3841627	2	9
+Meydan Çay Evi	Osmanlı Cd. No:122, Kütahya	2998064	3942370	2	9
+Meydan Çay Evi	Ceviz Sk, Bafra	3590794	4156051	2	9
+Sakarya Cay Bahcesi	Kamilsu Cad, Şehzadeler	2743747	3861717	2	9
+Gazi Çay Evi	Gazi mahallesi şenol caddesi, altı çay bahçesi 25/H, Yenimahalle	3281236	3994214	2	9
+Durak Çay Evi	164.Sokak No:3, Gediz	2939478	3898891	2	9
+ŞElale ÇAy BahÇEsİ	8f3f602c8caea93, Karacasu	2859247	3771135	2	9
+Osmanlı Çay Bahçesi	Fışkırık Cd. No:57, Osmangazi	2905995	4018269	2	9
+Karadeniz Çay Ocağı	Mantıcı Sk. No:3, Osmangazi	2906119	4018716	2	9
+Setbaşı Çay Ocağı	Uğurbaş Apt D:3/D, Osmangazi	2906909	4018098	2	9
+Mutlukent çay bahçesi	Atatürk Blv. No:23, Süleymanpaşa	2751806	4097580	2	9
+Aşiyan Çay Bahçesi	Dr. Sadık Ahmet Cd. No:1, Bağcılar	2886786	4103402	2	9
+İstasyon Çay Bahçesi	Çolak İbrahim Bey Cd. No:46, Bozüyük	3003946	3990431	2	9
+Çayırlı Balık Evi	Dantelacı Sk, Bakırköy	2887488	4097909	1	9
+Ordu Çaybaşılılar Derneği	2133. Sk. 76a, Sultangazi	2886870	4109496		4
+Karanfil Çay Evi	Kazım Bayer Cd, Elazığ	3922321	3867543	2	9
+Çayona Cafe & Restoran	Mimar Sinan, 7, &, Selman-ı Pak Caddesi, Atlas Sk, Üsküdar	2901696	4102524	1	9
+Demhane Mangalda Çay	Aziziye Caddesi 24, Karatay	3250182	3787109	2	9
+Turan Çay Evi	Deresuyu Sk. No:5, Selçuklu	3245507	3788587	2	9
+Hisaraltı Çay Bahçesi	Ertuğrul Gazi Cd. No:33, Kütahya	2997302	3942064	2	9
+Çetin Çay Evi	Güzey Sk. No:1, 14100, Bolu	3160243	4073028	2	9
+Daşmaz Çay Evi	Adnan Menderes Blv. 4 H, Kütahya	2998496	3942048	2	9
+Çayyolu Sanat Merkezi	2983. Cadde 20, Çankaya	3266148	3987699	10	9
+Özlemce Döner Çayyolu	Şht. Eren Bülbül Cad. No:4921 Sok.:1-B/8, Çankaya	3267662	3986040	1	9
+Çayyolu Balkon Cafe	Prof. Dr. Ahmet Taner Kışlalı Mah, 2853. Cd. No:3/B, Çankaya	3267900	3987729	2	9
+Tara Kuaför Çayyolu	3343. Cadde 19, Çankaya	3268713	3986382		9
+Pool Pub Çayyolu	Ahmet Taner Kışlalı Cd. 4/33, Çankaya	3268437	3988310		9
+Vakıfbank Çayyolu Şubesi	Ümit Mahallesi 2432. Caddesi No:76 Çankaya/ Ankara	3270200	3989246	12	9
+Tek Dem Çay	Şehit Mehmet Özer Caddesi 113/A, Seyhan	3529522	3700351	2	9
+Sohbet Çay Evi	Bankalar Cd. No:19, Kırıkkale	3350623	3984071	2	9
+Koza çay bahçesi	Teşvikiye Cd. No:41, Çınarcık	2908300	4064046	1	9
+Papatya Çay Bahçesi	Sandalcı Sokak 16, Kartal	2916491	4089726	2	9
+T.C. Çayırova Müftülüğü	Şekerpınar Mah. Süleyman Demirel Cad. No:7 Kat:2, Çayırova Hükümet	2939079	4085969		9
+Çayırova Halı Saha	Karacaoğlan Caddesi 32, Gebze	2937664	4081886		9
+Dereağzı Çay Bahçesi	Faruk Demirer Cd. No:1, Gölcük	2978179	4072198	2	9
+Kahve Deryası - Çayırova	Yeni Mahalle Cami, Menderes Caddesi 15, Çayırova	2937248	4082277	1	9
+Ayazma Çay Bahçesi	Ayışığı Cd. No:46, Kartal	2923191	4091499	2	9
+Ütopya Çay Bahçesi	Falih Rıfkı Atay Sk. No:18, 34980, Şile	2960376	4117153	2	9
+Karaaslan Çay Evi	7004. Sk. No:3, Akyazı	3062274	4068112	2	4
+Çayyolu Cafe and Restaurant	Adnan Menderes Cd. 12 D, Çankırı	3361212	4060189	2	9
+Asiyan Cay Evi	Farabi Caddesi 15, Çorum	3494762	4055074	2	9
+Aykan Çay Bahçesi	Gazi Mustafa Paşa Cd. No:21, Derince	2981047	4077297	2	9
+Başkanın Çay Evi	İstiklal Caddesi 3, Düzce	3116512	4083848	1	9
+Tashan Cay Evi	Hacı İbrahim Ipek Sok, Gerede	3219857	4080169	2	9
+Çay Börek Tatlı	İsmet Karaokur Blv, Onikişubat	3689599	3758470	2	9
+HİLal ÇAy BahÇEsİ	Cebnibey Mahallesi Tıraşlıoğlu Çıkmazı Np:5 A, Niksar	3695881	4058932	2	9
+Çaycuma Kantarcı Konağı	Yeni Mah. Uğur Mumcu Cad. Belediye Yeni Hizmet Binası Karşısı, Çaycuma	3208121	4142241	21	9
+Paradise Caycuma Hotel	Çamlık Sk. NO:18 NO:18, Çaycuma	3209364	4142343	4	9
+Çaycuma Köy Sofrası	Fevzi Çakmak Cd, Çaycuma	3207766	4142187	1	9
+Bengü Petshop Çaycuma	Nihat Kantarcı Cd. No:27 B, 67900, Çaycuma	3207574	4142472	33	9
+Çaycuma Açı Lisesi	Tuna Caddesi 19, Çaycuma	3206947	4142763		9
+Çaycuma Devlet Hastanesi	Çay Mahallesi, Topbaşı Mevki Çay Mah., 67900 Çaycuma/Zonguldak	3205445	4137499	6	9
+Toyota Plaza Çayırcıoğlu	Recep Tayyip Erdoğan Bulvarı No:338, Haliliye	3885769	3716125	33	9
+Beylerbeyi çay bahçesi	1. Cadde No:411, Artuklu	4074286	3731408	2	9
+Kiraz Çay Bahcesi	Ömerli	4103737	3745454	1	4
+NİSa ÇAy BahÇEsİ	Hakan Ünsal Cd. No:109, Ayancık	3458460	4194801	2	9
+Liman Çay Evi	Gümrük Sokak No:1, Tirebolu	3881494	4100760	2	9
+Ugur Cay Ocagı	İnönü Caddesi 25B, Akçaabat	3957518	4102100	2	9
+Vatan Çay Dükkanı	Trabzon Rize Yolu Yalıboyu Mahallesi Sahil Caddesi No:33 Yalıboyu, Araklı	4001195	4095631	2	9
+Grand Çaykaram Hotel	Şahinkaya Mahallesi, Hurmalık 1 Küme Evleri, No 2/2, Çaykara	4024144	4074253	4	9
+Çaykara Binicilik Kulübü	Çaykara binicilik at çiftliği	4023549	4072599		9
+Hakkı Yılmaz Çayevi	Deniz Caddesi 10, Rize	4051810	4102586	2	9
+Çaykur Didi Stadyumu	Menderes Blv. Rizespor Stadyumu	4057329	4104197	24	9
+Akbank Çayeli Şubesi	Yenipazar Mahallesi İzzet Akçal Caddesi No:18, Rize	4072355	4108837	12	9
+Çayeli Kültür Merkezi	Karadeniz Sahil Yol Yanı, Çayeli	4071763	4108570		9
+Çınaraltı Aile Çay Bahçesi	Abdipaşa Beldesi, Ulus	3255893	4151756	2	9
+Doyuranlar Gozleme Ayran Cay	Kabatepe küme evler, Eceabat	2629445	4020213	1	9
+ÇANAKKALE GOLF ÇAYBAHÇESİ YANI	Cevatpaşa mah. Kayserili ahmetpaşa cad. merkez/Çanakkale	2640967	4015600	13	9
+Fokurdat Çay Ve Tost Evi	fokurdat çay evi Eski balik hali karsisi, Kemeralti mahallesi, Marmaris	2826825	3685437	2	9
+Filiz Piknik - Oba Çayı	Obaçayı, Merkez sokak no:14, Antalya	3209943	3659768		9
+İpekyolu piknik Alara Çayı	Çakallar, Alanya	3172463	3669357	1	9
+Nar Aile Cay Bahcesi	Kalfaköy, Efeler	2784807	3787228	2	9
+Kafkas Aile Çay Bahçesi	Ören Sk. No:8, İnegöl	2950841	4006938	2	9
+Çamlik Aile Çay Bahçesi	Onur Sk. No:17, Tekkeköy	3645509	4121956	2	9
+Sedir Aile Çay Bahcesi	Hisarönü 904. Sokak No: Z 21, Konak	2713399	3842190	2	9
+Şen Baykal Çay Evi	Mekik Sk. 10 B, Karesi	2788258	3964642	2	9
+Etibank aile çay bahçesi	Mustafakemalpaşa	2839981	4004160	2	4
+Tatlısu Aile Çay Bahçesi	Erdek	2792132	4040854	2	4
+Santur Aile Cay Bahcesi	Uludağ Yol, Osmangazi	2902256	4018081	2	9
+Zirve Aile Çay Bahçesi	Eşrefiler Cd. No:7, Yıldırım	2906358	4017665	2	9
+Yeşil Beyaz Çay Bahçesi	7. Yonca Sk. No:1/1, Osmangazi	2901686	4025094	2	9
+Kadir Caymaz Hair&Studio	ataköy 7-8-9-10 kısım mahallesi açıkdeniz sokak, Bakırköy	2884690	4098500	33	9
+Millet Parkı Çay Bahçesi	Kartaltepe Millet Parkı, Bakırköy	2887806	4098222	2	9
+Burak Çaylak Kuaför Salonu	Abdibey Sok. No:12, Kadıköy	2904432	4099000	33	9
+Moda Aile Çay Bahçesi	Park İçi Yolu, Kadıköy	2902098	4098064	2	9
+Korcan Aile Cay Bahcesi	Harem Sahil Yolu Cd. No:4, Üsküdar	2900855	4101977	2	9
+Germiyanogullari Hamam Caybasi Subesi	1603. Sk. NO:3, Merkezefendi	2908509	3777423	33	4
+Shura Cafe Çay Bahçesi	Liman otopark yanında, Eğirdir	3085238	3787463	2	9
+Bermuda Büfe & Çay Bahçesi	Atatürk Blv, Kütahya	2998959	3942407	2	9
+Çayırbaşı Köyü- Yunak/Konya	ÇAYIRBAŞI KÖYÜ YUNAK KONYA	3223923	3887162	4	9
+YogaKioo Institute Ankara - Çayyolu	Park Cd. No:15-5, Çankaya	3267496	3986267		9
+Anka Çayyolu Veteriner Kliniği	3316. Sk. No: 2, Çankaya	3267929	3985827	33	4
+Yapı Kredi - Çayyolu Şubesi	Prof. Dr. Ahmet Taner Kışlalı Mahallesi S.Saltoğlu Caddesi No:35/3, Ankara	3268870	3987377	12	9
+Big Chefs - Çayyolu Şubesi	Ahmet Taner Kışlalı Mahallesi Dora Park A Blok No: 1-2, Çankaya	3268830	3987245	3	9
+Garanti BBVA Çayyolu Şubesi	Bangabandhu Blv. No: 107, Çankaya	3268808	3987424	12	9
+Arabica Coffee House Çayyolu	Prof. Dr. Ahmet Taner Kışlalı Mah.Doğan Taşdelen Bulvarı No :179, Çankaya	3268620	3988221	2	9
+Nunchi Coffee Co. Çayyolu Nokta	2479. Cd. 2/33, Çankaya	3269222	3990008	2	4
+Fatih Aile Çay Bahçesi	Mehmet Özhaseki Bulvarı, Tennuri Sk. No:9, Melikgazi	3551571	3863083	1	9
+Ehl-i Dil Çay Evi	Boylar Sk, Kocasinan	3548673	3872527	2	9
+Kestel Aile Çay Bahçesi	Aile Parkı, Kestel	2921317	4019986	2	9
+Aycan Aile Çay Bahçesi	Cümlekapı Cd. 2-1, Yıldırım	2908178	4018967	2	9
+Cayırova Fatih Devlet Hastanesi	232. Sokak, Çayırova	2938382	4082539	6	9
+Çayırova Belediyesi Sosyal Tesisleri	364/2. Sokak 1, Çayırova	2938568	4084110	2	9
+Yapı Kredi - Çayırova Şubesi	Çayırova Mahallesi Fatih Caddesi No:120, Kocaeli	2937137	4082067	12	9
+Çayirova Yildiz PARK Konutlari	Cumhuriyet Mah. Yeni Bağdat Cad. 2239Sk. Gebze - Kocaeli	2937874	4081174		9
+Cayiroenu Imam Hatip Ortaokulu	Cemil Meriç Halk Cad, Üvenç Sok No:3, Ümraniye	2914778	4101915	10	9
+Dostlar Cafe ve Çay Bahçesi	Kayışdağı Caddesi 255, Ataşehir	2915376	4097521	2	9
+Ulutaş aile cay Bahcesi	Kuzuluk Belediyesi, Akyazı	3065705	4062710	2	9
+Tekin Çiçek Evi Çayırhan	İrgen Apartmanı, Çocuklara Sevgi Sk No:5 D:1B, Nallıhan	3167290	4009787	33	9
+Atapark Aile Çay Bahçesi	Arda Büfe, Esentepe Caddesi 6, Çankırı	3362080	4059599	2	9
+Taşmescit Aile Çay Bahçesi	Taşmescit Caddesi 57, Çankırı	3360056	4060167	2	9
+Yeni Cuma Çay Bahçesi	Yeni Cuma Parkı, Pertev Paşa Caddesi 21, İzmit	2993127	4076331	2	9
+Antik Park Çay Bahçesi	Sümerler, Defne Sk., 31070 Defne/Hatay	3614825	3618618		9
+Ardıcli Sefa Cay Bahcesi	İnönü Caddesi 4, Hassa	3652206	3672947	2	9
+Zirve Camii Çayevi Ve Kütüphanesi	Atakum	3628346	4132903	8	4
+Seyrantepe Aile Cay Bahcesi	Dik Sk. No:47, Erbaa	3655228	4066412	2	9
+Kale Aile Çay Bahçesi	Sivas Kalesi	3701358	3974415	2	9
+Çaycuma Ticaret ve Sanayi Odası	Atatürk Bulvarı 38, Çaycuma	3207709	4142689		9
+Köroğlu Aile Çay Bahçesi	Kelaynak Yolu Üzeri, Birecik	3798253	3704114	2	9
+Final Çaydacıra Kurs Merkezi	Elazığ	3917229	3868943	10	4
+Çixindaş Aile Çay Bahçesi	BAĞIVAR YENİ KÖPRÜ YANI { Kadoil Petrol Karşısı }, Yenişehir	4022115	3792126	2	9
+Kadıralak Aile Çay Bahçesi	Büyük Liman Cd, Tonya	3929325	4088919	1	9
+Salaj aile çay bahcesi	Yıldızlı Mahallesi, TOKİ Mevkii, Akçaabat	3960791	4098991	2	9
+Bakir Demlik Cay Salonu	301. Sk. no:17/B, Altınordu	3788478	4098244	2	4
+Caykur Hayrat Cay Fabrikasi	Dere Cd. No:11, Hayrat	4037018	4088808	2	9
+Pazarkoy CAYKUR Cay Fabr	Pazarköy, Güneysu	4058443	4100330	33	9
+Kaptan Közde Çay Keyfi̇	138. Sk, Muş	4148967	3873454	2	4
+Kacak Cay Cafe Agri	Nevzat Güngör Caddesi 31, Ağrı	4305204	3972085	2	9
+Menessa Aile Çay Bahçesi	İshak Paşa Sk, Doğubayazıt	4409928	3953634	2	9
+Merdinik Köz Çay Evi	Göle	4260741	4079285	2	4
+Cayci Cafe Nargile ve Okey Salonu	The Çaycı Coffee House, 1033. Sk. No:5/B, Serik	3109955	3691515	2	9
+Ugrak Sera Aile Cay Bahcesi	Ord. Prof. Sebastiana Logana Cd, Aliağa	2697287	3880512	2	9
+Poyraz Ege Aile Cay Bahcesi	Kavak Sokak No:116, Efeler	2779170	3783565	1	9
+Efe Köy Kahvaltisi Ve Cay Bahcesi	köprü başı, Efeler	2784295	3788400	1	9
+Deniz Cafe Aile ve Çay Bahçesi	Şehzadeler	2742873	3861515	2	4
+Manisa Rem Cafe / Çay Bahçesi	4816. Sokak, Yunusemre	2740870	3861808	2	9
+Pınar Çay Bahçesi Kultak Mola	Unnamed Road, Milas	2805992	3704601	2	9
+Kucuk Azmak Aplangec Kahvalti ve Caybahcesi	Aplangec Sk. No 15, Yatağan	2812778	3729713	1	9
+Derya Kafe Aile Çay Bahçesi	12 Eylül Cd. No:4, Mudanya	2888267	4037909	2	9
+Muhtarın Yeri Aile Çay Bahçesi	Denizli-Muğla Karayolu Üzeri Ortatepe Köyü, Kale	2877304	3737941	1	9
+Burgazadası Aya Nikola Çay Bahçesi	Gönüllü Cd, Adalar	2905905	4088402	1	9
+ATA Market & Aile Çay Bahçesi	Selçukbey Mh. 535 Sk, Merkezefendi	2901837	3778708	2	9
+Yesil Vadi Aile Cay Bahcesi	YAKA MAHALLESİ ATATÜRK BULVARI, 5018 SOKAK NO:33, Tavas	2905867	3758282	2	9
+Vefa Furkan Aile Çay Bahçesi	Fatih	2895905	4101625	2	4
+İskele Çınaraltı Aile Çay Bahçesi	Çengelköy Cd. No:4, Üsküdar	2905250	4105093	2	9
+Çayırova Römork ve Tarım Makine Ekipmanları	Büyükkayacık mahallesi 3. OSB 3. Sk No:3 Selçuklu/KONYA	3262012	3796449		9
+Ziraat Bankası Çay/Afyonkarahisar Şubesi	Aşağı Mahallesi Karakoyun Sokak No: 18 03700 Çay Afyonkarahisar	3102424	3859188	12	9
+Dessoni Mutfak ve Banyo Cayyolu Magazasi	Şht. Eren Bülbül Cad. 4912 sok No: 1/3, Çankaya	3267513	3985962	33	9
+Güven Hastanesi Çayyolu Acil Servis	Güven Hastanesi Acil servis, Alacaatlı Cd. No:15, Çankaya	3268591	3986550	5	9
+Amerikan Kültür Anaokulu Çayyolu-Ümitköy	1927. Cadde 30, Çankaya	3270463	3989029	10	9
+Wind Dent Çayyolu Diş Kliniği	No:2M Daire No:135 YaşamKule Yaşamkent, 3408. Sk, Çankaya	3263616	3984825	6	9
+Topalak Asmalı Aile Çay Bahçesi	Dörtler Mah. Topalak Sokak, Çukurova	3528052	3709554	1	9
+Sevgi Anne Gözleme Ve Çay Bahçesi	Şht. Jnd. Astğmn. Mustafa Tayyarcan Cd. No:129, Çankaya	3274091	3986032	2	9
+Ziraat Bankası Çayıralan/Yozgat Şubesi	fatih Mahallesi cumhuriyet Caddesi no: 96 a 66600 çayiralan yozgat	3564344	3930484	12	9
+İz Cafe Aile Çay Bahçesi	Fener Yolu Cd, Karamürsel	2956950	4068834	2	9
+Çayırova Menderes Aile Sağlığı Merkezi	Menderes Cd. No:110, Çayırova	2937014	4082586		9
+Ülkü Ocakları Çayırova İlçe Başkanlığı	5206. Sokak 160, Çayırova	2937290	4082479		9
+Baglar Et Mangal Cay Bahcesi	Sancaktepe	2928344	4100946	1	4
+Tarihi Çınaraltı Aile Çay Bahçesi	Belediye Meydanı, Göynük	3078527	4039809	2	9
+İpek Kafe Aile Çay Bahçesi	Atayurt Cd. No:14, Başiskele	2988493	4070679	2	9
+Emekliler Parkı Aile Çay Bahçesi	Civan Sokak 7, Serdivan	3036833	4077419	20	9
+Yıldız Tepe Aile Çay Bahcesi	Karlısu Caddesi 2, Antakya	3612845	3624041	2	9
+Çarşı Cafe Aile Çay Bahcesi	İsmail Say Sk. No:5, Şahinbey	3738113	3706274	2	9
+Beton İş Yapı Market Çaycuma	Ömer Kalaycı Caddesi 21A, Çaycuma	3207626	4142885	33	9
+ecevit_cay_ocagi_ve_tost_evi	Çay Sokak 6, Çaycuma	3207265	4142786	17	9
+Sinek Cayı Aile Cay Bahcesi	Çüngüş Caddesi 6, Çermik	3945486	3817267	2	9
+Akçaabat Liman Aile Çay Bahçesi	Akçaabat Limanı	3956549	4102585	2	9
+Rize Ziraat Botanik Çay Bahçesi	Karali Çay, Palandöken Caddesi 4, Rize	4051071	4102128	2	9
+Başdurak Yıldırım Çay ve Kahve Sunum Evi	Konak	2713342	3841868	2	4
+Cayirli Balik Lokantasi Zeytinburnu Istasyon Subesi	Eski Tren Istasyon, 14. Sk. No:3, Zeytinburnu	2890409	4098545	1	9
+Cleopatra INK Tattoo and Piercing Cayyolu Studio	2432. Cd. No:97, Çankaya	3270462	3989548		4
+Otorapor Ankara Çankaya Çayyolu Oto Ekspertiz	Çayyolu Mah 2683. Sokak 11/A, Çankaya	3269935	3988192		9
+Çayırova Erişler Şelale Park Sosyal Tesisleri	Uğur Mumcu Caddesi 72, Çayırova	2938196	4082403	2	9
+Seyh yunus restorant ve aile cay bahcesi	Yunus Emre Cd. No: 134, Ünye	3724533	4112033	1	9
+Taş Konak Düğün Sarayı & Aile Çay Bahçesi	"Çamkıran, Akçay Caddesi 72", Bayraklı	2719165	3846167		9
+Susurluk Atatürk Parkı 2 Nolu Çay Ocağı	Susurluk	2815588	3991809	20	4
+Küçük Kılıçlı S&S Piknik Alanı Ve Çay Bahçesi	Küçük Sokak 4, Silivri	2820268	4113317		9
+Mavi Kosk Cay Bahcesi ve Kir Dugun Salonu	nazır mevkii, Samsun yolu, Merzifon	3548192	4086975		9
+Nebioglu Et Balik Restoran Cay Bahcesi Petrol Ofisi Cay Afyon	Afyon-Konya Karayolu 3. km, Çay	3098440	3859474	1	9
+Çaycı	Paşa Cd, Bayrampaşa	2889839	4104745	2	9
+ÇayAlanya	Spor Cd, Alanya	3198833	3655267	1	9
+Çaytaze	Cemal Nadir Caddesi 28, Osmangazi	2905958	4018716	2	9
+Çaykovsky	Necmi Hoşver Cd. No:2 Apartmanı No:37/B, Düzce	3117083	4089970	2	9
+çayan ayakkabı	doktor necdet gür sok Aydın ap no 26-a, Elmalı	2991714	3673861	33	9
+Çay Molası	1741. Sk. No:3-5 D:18, Isparta	3055384	3776495	2	4
+Caybası Cami	Çaybaşı Caddesi 31/1, Merkezefendi	2908460	3777353	8	9
+Üsküdar Çaycısı	Yalı Blv. No:294, Karşıyaka	2711641	3845301	2	9
+Dogus Cay	Karakan Apt, Cumhuriyet Cd. No:5 No:5, Rize	4052276	4102473	2	9
+Çayır Turbo	2835. Sk. No:4 kat.1 daire 101, Konak	2717923	3843158	27	9
+Çay Saati	Tayakadın Mah. Terminal Cad. No:1, Arnavutköy	2874606	4126109	2	9
+Güzel Çay	keresteciler sitesi no 6, Eyüpsultan	2892363	4103703	2	9
+Çay Lavyu	Küçük Hendek Cd. No:3, Beyoğlu	2897385	4102611	2	9
+Cayeli Vakfi	Hamam Sk. No:2, Beyoğlu	2898088	4102610		9
+Çay Baki	İmam Nasır Sk. No:14, Üsküdar	2901444	4102474	2	9
+Çaynik Cafe	Gözlükçü Sk. No: 19A, Beşiktaş	2902443	4104988	2	9
+Çaycım Cafe	Mecidiyeköy Mahallesi, Selahattin pınar caddesi, Mecidiye Aralığı Sk., Şişli	2899780	4106742	2	9
+Durak Çayevi	Örsan Sk. No:37, Tepebaşı	3048479	3978912	2	9
+Çayyolu Anaokulu	Prof. Dr. Ahmet Taner Kışlalı Mah. 2760. Cad, 2799. Sk. No:22, Çankaya	3269233	3987114	10	9
+Otomol Cayyolu	Erler, Dumlupinar Blv. No: 408, Ankara	3268349	3989857	27	9
+N'Joy Çayyolu	Ahmet Taner Kışlalı Mah. Doğan Taşdelen Blv, 2934. Sk. No:183/B, Çankaya	3268336	3988086	1	9
+Köy Çayyolu	2432. Cd. No:55/D, Çankaya	3269685	3988481	1	4
+Ortoperio Çaybağları	1465. Sokak 1/7, Melikgazi	3552130	3869756	2	9
+Yozgat Çayıralan	Cumhuriyet cad, Çayıralan	3564547	3930470	32	9
+Çayırova Tabela	5147. Sk. 2 A, Çayırova	2937111	4082318		4
+Çayırova Süt	Fevzi Çakmak Caddesi 11, İzmit	2996015	4075671		9
+Cayirpinar Mosque	İlhan Sk, Bolu	3161541	4073677	9	9
+Çay Dünyası	Cebesoy Sk, İzmit	2993252	4076299	2	9
+Dörtyol Çayocağı	Kemal Akkaya Cd, Asarcık	3623510	4103549	2	9
+Çay House	Fırınistan Arkası, Tokat	3655173	4032311	2	9
+Çay City	Şeyhi Şirvani Cad, Tokat	3655724	4030973		9
+Caycuma Muftulugu	Siteler Cad. Müftülük Sitesi No:6 D:4, Çaycuma	3207796	4142534		9
+Çayıroğlu Turizm	Dabakhane Mahallesi Turgut Temelli 2, Gelişim Sok. No:12, Battalgazi	3831488	3834859		9
+Ömür Çayevi	Ömür Çayevi, Ahmet Cevat Guvenkaya Cd No:5/c, Fatsa	3750165	4103014	2	9
+Caykara Belediyesi	Işıklı Belediye Sok. No:12, D:2, Çaykara	4024168	4074847		9
+Çaykur Ortaokulu	Sarmaşık Sk, Rize	4053920	4102440	10	9
+Çinaralti Çay Bahçesi	Ferah Cd. No:5, Salihli	2813252	3848206	2	9
+Çınaraltı Çay Bahçesi	Sazi Cilkoğlu Sk. No:17, Bolvadin	3104625	3871058	1	9
+Çamlık Çay Bahçesi	Çamlaraltı Mahallesi Çamlık Park, 20085 Denizli, Pamukkale	2908919	3774046	2	9
+Okşaş Çay Ocağı	taşyaka mahallesi İnönü bulvarı, Fethiye	2912952	3662440	33	9
+Boğa Çayı Köprüsü	Boğa Çayı, Konyaaltı	3062580	3685303		9
+Karayolları Cesme Caycısı	İnce Özü Kiremitçiler Küme Evler 20, Kemer	3056747	3669375	2	9
+Bey Çay Antalya	Kızılarık Mah. Gazi Bulvarı, 2814. Sk. No 42/292/B, Muratpaşa	3071822	3691317	2	9
+E. Eginler CAY OCAGI	BACOGLU CAMİ ERTUGRUL GAZİ CADDESİ, Alanya	3186548	3659127	2	9
+Ozdemir Cay Ocagı	Atatürk Bulvarı 2/a, Anamur	3283510	3607283	2	9
+Merkez Çay Evi	2830 Sok, Konak	2717952	3843130	2	9
+Tarsus Şelale Çaybahçesi	Şelale Caddesi 53, Tarsus	3489856	3693306	2	9
+Diyar Çay Bahçesi	Uysal Spor Tesisi, 8843. Sk. Uysal Spor Tesisi No: 156, Çiğli	2706474	3850854	2	9
+Çayeli Karadeniz Mutfağı	İstasyonaltı Mahallesi 8229/1 Sokak A BLOK 17-B, Çiğli	2705358	3848765	1	9
+izmirim Çay Evi	Kıbrıs Şehitleri Cd. no: 173 /A, Konak	2714390	3844029	2	9
+Tüzün Çay Salonu	457. Sk No: 8, Bornova	2721863	3846815	2	4
+Yaman Çay Salonu	3301. Sk. No:21, Yunusemre	2741860	3861238	2	4
+Ege Çay Bahçesi	Limon Çiçeği Sokak 27, Kütahya	2999474	3942243	2	9
+Çukurbahçe AİLE Çaybahçesi	Cumartesi Pazarı Üstü, Yunusemre	2771626	3849653		9
+Pınarlı Çayır İöo	Pınarlı Köyü İzmir Ödemiş Yolu Pk:35847 Bayındır/izmir	2774627	3816017	10	9
+Aile Çay Bahçesi	263. Sk, Altıeylül	2787491	3961984	2	4
+Yafes Çay Evi	Yerleşim Sitesi J Blok Altı, Nilüfer	2884793	4022626	2	9
+10.5 Çay Evi	Atatürk Cd. No:63, 10200, Bandırma	2797237	4035288	2	9
+Konuk çay bahçesi	manolya sokak, Susurluk	2816788	3994698	2	9
+Biçer Çay Ocağı	Garaj Sk. No:11, Mustafakemalpaşa	2840825	4003813	1	9
+Osmanlı çay bahçesi	merkez cami yanı, Nilüfer	2893700	4024533	2	9
+Nezih Çay Bahçesi	12. Fırın Sk. No:5, Osmangazi	2906771	4018709	2	9
+Babadağ Yardan Çayı	Babadağ	2884482	3779809	1	4
+Feza Çay Bahçesi	Şenlikköy Mahallesi İstanbul Cad &, Florya Sahil Yolu 201. Ada, Bakırköy	2879072	4097049	2	9
+Bahçe Çay Evi	Nil Sokak 10A, Bahçelievler	2884445	4099376	2	9
+Havuzlar Çay Bahçesi	Karakaş Caddesi 29, Çorlu	2780181	4114136	2	9
+Merve Çay Evi	S. Meydanı Sk, Ortahisar	3972174	4100783	2	9
+Günay Çay Bahçesi	Atatürk Cd, Silivri	2824349	4107357	1	9
+Kacak Cay Kucukpazar	Küçükpazar Caddesi 14, Fatih	2896282	4102004	2	9
+Çaykur Çay Vakti	Moda Caddesi 78, Kadıköy	2902544	4098630	2	9
+Arslan Çay Salonu	Havzan mah merasim sok 22/B, Merasim Sk. 22/ B, Meram	3246992	3786497	2	9
+Cevizaltı Çay Evi	Akcanlar Sk. No:47, Selçuklu	3249401	3788787	2	9
+Cay Dortyol Lokantasi	Çay	3102996	3860005		4
+Afyonkarahisar Çayırbağ Belediyesi	Fatih Caddesi 76, Afyonkarahisar	3057042	3874703		9
+Emirdağ Çay Bahçesi	Emirdağ	3115266	3902133	2	4
+Orange Çayyolu Spor	"35, Ümitköy - Alacaatlı Köyü Yol"	3267380	3985075	1	9
+Borusan Next Çayyolu	3028 Cd. No:6, Çankaya	3265629	3987829	33	4
+Salaş Meyhane Çayyolu	Mahallesi, Alacaatlı Cd. No: 48/8, Çankaya	3267979	3986103	1	9
+Vassago Hairdesigners Çayyolu	Ahmet Taner kışlalı mahallesi Alacaatlı caddesi, 2873. Sk. no:16/7, Çankaya	3268552	3986907	33	9
+EndoKan Çayyolu Aikido	Prof. Dr. Ahmet Taner Kışlalı Mah, 2857. Sk. No:7/1, Çankaya	3268499	3987018		9
+Turyap Çayyolu Temsilciliği	Kavaklı Sk. Mesa Koru Ticaret Merkezi D:15/26, Çankaya	3268140	3989060		9
+Pugs Gym Cayyolu	1972. Cadde, Çankaya	3270945	3990091	24	9
+Çaylı Dental Klinik	53047. Sokak 2, Seyhan	3528790	3699971	6	9
+Güzelyalı Çay Evi	Uğur Mumcu Blv, Çukurova	3530162	3704801	2	9
+Dr. Aslıhan Çaycı	Kızılırmak Mah, 1456. Cad No: 1/8 Kat:4, Çankaya	3280990	3990504	6	9
+Çayıralan Devlet Hastanesi	Tekke Caddesi 4, Çayıralan	3564487	3930555	5	9
+Çayırova Mevlana İlkokulu	224. Sk. No:38, Çayırova	2938790	4082791	10	4
+Cayırova Safran Cafe	Uğur Mumcu Caddesi 15, Çayırova	2937983	4082886	2	9
+Çayeli Çay Evi	Tek Selvi Sokak 11, Ümraniye	2908752	4102325	2	9
+Çayırova Oto Ekspertiz	Yavuz Sultan Selim Cd. No: 14/A, Gebze	2937187	4081370	27	9
+Engelsiz Cay Bahcesi	Şht. Selen Paşa Cd, Bolu	3160588	4072714	2	9
+Bi Çay Molası	1724. Sk. no:8/A, Keçiören	3280143	3999123	2	4
+Çaydanlık Cafe İzmit	Şahabettin Bilgisu Cd. No:41/A, İzmit	2993026	4076213	2	9
+Erol'un Çay Salonu	Merkez Mah, Kaynaşlı	3131613	4077280	24	9
+Tiryaki Çay Ocağı	Fethi Okyar Sk. No:9, Düzce	3116035	4083923	2	9
+Sarmaşık Çay Bahçesi	21. Sk. No:16, Antakya	3615523	3619773	2	4
+Medrese Çay Bahçesi	Çelebi Mehmet Camii Önü, Eren Sk, Merzifon	3546229	4087363	2	9
+Tüten çay evi	Şahinbey	3737595	3706023	2	4
+Beyoğlu Çay Evi	Döner Sok, Çaycuma	3207265	4142816	2	9
+Garanti Çaycuma Şubesi	Yeni Sokak 10/b, Çaycuma	3207676	4142672	12	9
+Ali Köyü Çaycuma	Ali Köyü Çaycuma	3205011	4138913	4	9
+Bilge Çay ve Kahve	arka otopark yanı, İnönü mahallesi İnönü caddesi, Tanrıverdi sanat, Yeşilyurt	3829240	3834954	2	9
+atilla çay bahçesi	Şehidiye, No:171, Artuklu/, Cumhuriyet Cd	4074318	3731417	2	9
+Akçay Çay Evi	Zübeyde Hanım Cd, Altınordu	3789072	4097592	2	9
+Dato Cay Evi	Dicle Blv. No:6, Bağlar	4021233	3792715	2	9
+Özdemir ÇAY EVİ	Recai Kuruoğlu Bulvarı 13A, Gerze	3519506	4180459	2	9
+Usta Çay Evi	Boztepe Cd. No:46, Ortahisar	3972700	4100187	2	9
+Pekşen Çay Evi	Trabzonspor Blv. No:143, Ortahisar	3970667	4100315	2	9
+ÜStÜN ÇAy Sanayİ	Vali Recep Yazıcıoğlu Cd. No:133-1, Trabzon	4010892	4089401	2	9
+Şölen Çay Fabrikası	Köprübaşı Sürmene Yolu, Trabzon	4010815	4089509	17	9
+Bulvar Cay Ocagı	Atatürk Bul, Of	4026778	4094726	2	9
+Çaykur Ziraat Cami	Ziraat Sk. No:4, Rize	4051288	4102104	8	9
+Pazaryolu çay ocağı	Değirmendere Sk, Pazaryolu	4077379	4041409	2	9
+Cay Ilkogretim Okulu	Atatürk Cd. No:71, Rize	4050253	4103884	10	9
+Çayeli hassadıklar mahallesi	RİZE-ÇAYELİ-HASSADIKLAR	4071533	4106437		9
+Çayeli hassadıklar mahallesi	RİZE-ÇAYELİ-HASSADIKLAR	4071018	4106435		9
+Çayeli İlçe Stadyumu	Aşıklar Deresi Yanı, Çayeli	4073324	4109224	24	9
+Çayeli Bakır İşletmeleri	Madenli Beldesi / Çayeli	4076645	4104074		9
+Çayeli Devlet Hastanesi	ishakoğlu caddesi, Çayeli	4075428	4109108		9
+Ocak Çay Evi	Yakutiye	4127227	3991356	2	4
+Çaycı Hüseyin'in Yeri!	Meydancık Yol Ayrımı, Şavşat	4223206	4128376	2	9
+Çınaraltı Aile Çay Bahçesi	Vali Akı Cd. No:16, Çınarcık	2911794	4064639	2	9
+ÇaY-Tea’s Boutique Café	Hotel Adalya Port altı, Selçuk Mah No: 71, Muratpaşa	3070222	3688559	2	9
+Şevik Çay ve Börek Evi	Bankalar Cad. Şefika Hanım İşhanı, Anamur	3283133	3607966	2	9
+Tuğçe Aile Çay Bahçesi	Berdan BARAJI, Tarsus	3489429	3695197	1	9
+Doğa Aile Çay Bahçesi	Çamlıbel Köyü Yolu, Edremit	2686252	3959749	2	9
+Alya Cafe Çay Bahçesi	517-1. Sokak No:1, Edremit	2701619	3958940	2	9
+Bostancı Aile Çay Bahçesi	Şarköy	2711846	4061071	2	4

@@ -1,0 +1,401 @@
+#2_27_38 2_29_39 2_29_40 2_27_37 2_27_39 2_28_38 2_28_40 2_27_41 2_29_41 2_28_41 2_30_37 2_30_39 2_32_39 2_34_38 2_33_39 2_36_37 2_37_37 2_38_37 2_39_37 2_37_41 2_26_40 2_30_36 2_27_40 2_35_38 2_30_40 2_39_38 2_41_39 2_26_39 2_31_36 2_28_37 2_30_38 2_35_36 2_34_39 2_34_40 2_37_39 2_38_38 2_41_41 2_34_36 2_28_39 2_30_41 2_36_40 2_36_41 2_33_41 2_32_37 2_36_36 2_42_41 2_29_37 2_31_38 2_35_37 2_31_40 2_32_40 2_41_37 2_39_40 2_29_36 2_35_39 2_26_38 2_32_36 2_29_38 2_31_41 2_37_40 2_34_41 2_39_39 2_26_41 2_34_37 2_35_40 2_40_40 2_41_38 2_38_40 2_43_40 2_32_41 2_28_36 2_27_36 2_33_36 2_32_38 2_33_37 2_33_38 2_33_40 2_37_36 2_35_41 2_37_38 2_38_39 2_40_37 2_40_38 2_39_41 2_40_41 2_43_39 2_43_38 2_38_41 2_31_37 2_31_39 2_35_42 2_42_37 2_44_39
+Akbank	Tekçam Cd. No:4, Edremit	2674333	3956871	12	9
+Akbank	TALATPAŞA ASFALTI NO:8/AMERKEZ, Edirne	2655180	4167706	12	9
+Akbank	Aspendos Blv. No:65, Muratpaşa	3074019	3688905	12	9
+Akbank	Yeşilırmak Cd. No:20, Kepez	3071542	3691822	12	9
+Akbank	SİDE YOLU NEVZAT ATİK KAVŞAĞI ŞEN İŞ MRK NO:1, Manavgat	3139702	3677764	12	9
+Akbank	Adnan Menderes Blv. No:1, Kuşadası	2726178	3785800	12	9
+Akbank	İstasyon Caddesi 6, Söke	2740486	3775108	12	9
+Akbank	Mithatpaşa Cd. No:23, Menemen	2706765	3861006	12	9
+Akbank	Mithat Paşa Caddesi 3, Konak	2712906	3841800	12	9
+Akbank	UZUN ÇARŞI CAD.NO:10NAZİLLİ	2832703	3791518	12	9
+Akbank	1. Hürriyet Caddesi 83, Osmangazi	2900385	4022195	12	9
+Akbank	Gen. Asım Gündüz Caddesi No:42, Kadıköy	2902855	4098857	12	9
+Akbank	Ahi Sinan Cd. No:11/B, Merkezefendi	2908467	3778754	12	9
+Akbank	Atatürk Cd. No:8, Pamukkale	2908791	3777380	12	9
+Akbank	Ankara Blv. No:1, Merkezefendi	2909661	3778412	12	9
+Akbank	821. Sk. No:18, Korkuteli	3019740	3706573	12	4
+Akbank	Ankuva AVM No:6-7, Çankaya	3275553	3988383	12	9
+Akbank	Atatürk Bulvarı 147, Çankaya	3285466	3991475	12	9
+Akbank	Ocakbaşı Sk. No:1-2 D:4, Melikgazi	3538079	3875497	12	9
+Akbank	Gazi Mustafa Kemal Blv. No:95, Çankaya	3284441	3993087	12	9
+Akbank	Teyyareci Mehmet Ali Cd. No:129, Yıldırım	2909596	4018256	12	9
+Akbank	Atatürk Cd. No:41A, Gebze	2943136	4079569	12	9
+Akbank	Bahabey Caddesi 34A, Çorum	3496469	4054967	12	9
+Akbank	ORHANLAR MAH.KANERİ CD.ORTA SK.NO:7EREĞL İ, Ereğli	3142148	4127977	12	9
+Akbank	Hürriyet Cd. NO:145/A, Karabük	3261642	4119545	12	9
+Akbank	Trabzon Bulvarı 17k, Dulkadiroğlu	3692848	3758050	12	9
+Akbank	Üniversite Bulvarı 166, Şahinbey	3733541	3705200	12	9
+Akbank	Dr. Ziya Durmuş Caddesi 49, Erbaa	3656851	4067143	12	9
+Akbank	PTT-Gazimuhtarpaşa Merkezi, 36017 Nolu Sokak 4, Şehitkamil	3736695	3707007	12	9
+Akbank	İnönü Cd. No:49, Şahinbey	3737216	3705725	12	9
+Akbank	Belediye Caddesi 16, Şahinbey	3738565	3706012	12	9
+Akbank	ATATÜRK BLV.TATLI SOK.NO:9MERKEZ, Eyyübiye	3879143	3715880	12	9
+Akbank	YENİŞEHİR MAHALLESİ EMNİYET CADDESİ ATLA S, APT. NO:9, Haliliye	3880346	3717195	12	9
+Akbank	Kahramanmaraş Cd. No:23, Ortahisar	3972771	4100583	12	9
+Akbank	Arifbey Cd. No:7, Giresun	3838533	4091784		9
+Akbank ATM	Tuna Mahallesi Salah Birsel Sokak, İzmir	2711697	3845713	12	9
+Akbank ATM	Cumhuriyet Caddesi 42, Kütahya	2998202	3941854	12	9
+Akbank ATM	Sanayi Mh. İzmit Sanayi Sitesi, 2. Cd	2994665	4074634	12	9
+Akbank Aydınlıkevler	Çevreli Cd. No:2, Altındağ	3287458	3996291	12	9
+Akbank Dalaman Şubesi	Cumhuriyet Cad. No:5, Dalaman	2880058	3676728	12	9
+Akbank Uncalı Şubesi	Gazi Mustafa Kemal Blv. 91/B, Konyaaltı	3062625	3687361	12	9
+Akbank Mersin Şubesi	Atatürk Cd. No:103, Akdeniz	3462910	3679692	12	9
+Akbank Yalıkavak Şubesi	Dirmil Mahallesi İnönü Caddesi No:101, Muğla	2732377	3711294	12	9
+Akbank Halikarnas Şubesi	Kıbrıs Şehitleri Cd. No:224, Bodrum	2740882	3704142	12	9
+Akbank Aydın Şubesi	Hükümet Bulvarı 2A, Efeler	2784391	3784851	12	9
+Akbank Saruhanlı Şubesi	Cumhuriyet Sk No:27, Saruhanlı	2757139	3873504	12	9
+Akbank Akhisar Subesi	Şht. Teğmen Tahir Ün Cd. No:85, Akhisar	2783843	3892136	13	9
+Akbank Ertuğrulkent Şubesi	Altınşehir Mahallesi Uğur Mumcu Bulvari No:29, Bursa	2891529	4022087	12	9
+Akbank Kapaklı Şubesi	Atatürk Caddesi 23, Kapaklı	2797525	4133065	12	9
+Akbank Sirkeci Şubesi	Muradiye Cd. No:21, Fatih	2897587	4101452	12	9
+Akbank Cemalpaşa Adana	Baraj Caddesi 41, Seyhan	3532357	3700975	12	9
+Akbank Mahfesığmaz Şubesi	Mahfesığmaz Mahallesi Şehitler Bulvari No:32, Adana	3530674	3703668	12	9
+Akbank Kestel Şubesi	Bursa Cd. No:5, Kestel	2921188	4020052	12	9
+Akbank Abm Şubesi	Dereli Sk. No:1, Çayırova	2939011	4087157	12	9
+Akbank Karamürsel Şubesi	Cumhuriyet Cd. No:31, Karamürsel	2961578	4069302	12	9
+Akbank Meydan Şube	Kentkoop Mahallesi, Batıkent Blv. Meydan AVM No:225, Yenimahalle	3271767	3996841	12	9
+Akbank-çiftlik Şubesi	İstiklal Cd. No:133, İlkadım	3633779	4128273	12	9
+Akbank Diyarbakır Şubesi	Dabanoğlu Mahallesi Gazi Caddesi No:39, Diyarbakır	4023706	3791328	12	9
+Akbank Ordu Şubesi	Süleyman Felek Caddesi 78, Altınordu	3788021	4098468	12	9
+Akbank Gaziemir Carsi Subesi	Kemal Reis Cd. No:11/A, Gaziemir	2713266	3832413	12	9
+Akbank Gaziemir Izmir Subesi	Akçay Caddesi 175, Gaziemir	2713667	3832680		9
+Akbank Özkanlar Bornova Şubesi	Mustafa Kemal Cd. No:112/A, Bornova	2720531	3846173	12	9
+Akbank Kemalpaşa/İzmir Şubesi	Sekiz Eylül Mahallesi İzmir Caddesi No:38	2741153	3842943	12	9
+Akbank Organize Sanayi Subesi	Atatürk Bl. No:225, Tekkeköy	3641655	4123410	13	9
+Akbank Argıncık/Kayseri Şubesi	Alsancak Mahallesi 6210. Sokak No:4, Kayseri	3551126	3874372	12	9
+Akbank Vişne Caddesi Şubesi	Vişne Caddesi 168, Yıldırım	2910469	4019571	12	9
+Akbank Yıldırım Bursa Şubesi	Ankara Yolu Cd No:129 D:135A, Yıldırım	2909413	4019178	12	9
+Akbank 2. Siteler Subesi	Ereğli Cd. No:22, Altındağ	3290689	3995761	12	9
+Akbank Körfez/Kocaeli Şubesi	Cahit Zarifoğlu Cd. No:23, Körfez	2978808	4076097	12	9
+Akbank Derince İzmit Şubesi	İstasyon Caddesi 42, Derince	2983129	4075507	12	9
+Akbank Yenimahalle/Ankara Şubesi	Çarşı Mahallesi Ragıp Tüzün Caddesi No:158, Ankara	3280847	3996627	12	9
+Akbank Buğdaypazarı Samsun Şubesi	Ziya Paşa Sk No:1, İlkadım	3633300	4129416	12	9
+Akbank Ofis/Diyarbakır Şubesi	Kooperatifler Mahallesi Yaşar Kemal Caddesi No:40, Diyarbakır	4022184	3791726	12	9
+Akbank Cennet Mahallesi Istanbul Subesi	Hürriyet Cd. No:1, Küçükçekmece	2878161	4098564	12	9
+Akbank Atatürk Bulvarı Adapazarı Şubesi	Atatürk Bulvarı 25, Adapazarı	3040204	4077616	12	9
+Akbank	2032. Sokak, Çeşme	2630656	3832565	12	9
+Akbank	TOROS MAH.ATATÜRK BULVARI 803 SK.SALİHFİ DANGÜL APT.N:34/1, Konyaaltı	3064607	3687785	12	9
+Akbank	Ölüdeniz Cd. No:1, Fethiye	2913243	3662370	12	9
+Akbank	Şehitler Cd. No:26/A, Kaş	2941236	3626774	12	9
+Akbank	Konyaaltı Caddesi 52A, Muratpaşa	3068861	3688523	12	9
+Akbank	Çağlayan Mh. Bülent Ecevit Blv, 2084. Sk. No:101, Muratpaşa	3076476	3685789	12	9
+Akbank	MERKEZ MAH.SİLİFKE CD.NO:60ERDEMLİ	3431071	3660616	12	9
+Akbank	Mithat Paşa Caddesi 863, Konak	2709114	3839867	12	9
+Akbank	İstiklal Caddesi 31, Aliağa	2697205	3880060	12	9
+Akbank	Plevne Blv. NO.20, Konak	2714086	3843294	12	9
+Akbank	112. Sokak 35, Bornova	2723863	3842739	12	9
+Akbank	Hüseyin Tümer Caddesi 36, Gönen	2765157	4010857	12	9
+Akbank	Atatürk Caddesi 41, Osmangazi	2906492	4018314	12	9
+Akbank	KARAKAŞ MAH.CUMHURİYET CD.NO:10MERKEZ, Kırklareli	2722371	4173508	12	9
+Akbank	Dumlupınar 2. Cd. NO:8 D:1B, Afyonkarahisar	3054019	3875609	12	9
+Akbank	Atatürk Blv. No:39, Nevşehir	3471221	3862391	12	9
+Akbank	Sanayi Mh. Sabiha Gökçen Havalimanı Pisti PK:34906, Pendik	2931529	4090777	12	9
+Akbank	9. Cd. No:4, Beykoz	2913056	4111121	12	4
+Akbank	Gazi Mustafa Kemal Blv. No:7/A, Kahramankazan	3268010	4020418	12	9
+Akbank	Atatürk Caddesi 39, Amasya	3582956	4065010	12	9
+Akbank	D-100 Yanyol 125, Körfez	2994079	4076544	12	9
+Akbank	Çakmakçılar Caddesi 38, Çarşamba	3672792	4119808	12	9
+Akbank	Cumhuriyet Caddesi 79, Merzifon	3546472	4087044	12	9
+Akbank	Atatürk Caddesi 54, Gümüşhane	3948131	4045891	12	9
+Akbank	Zübeyde Hanım Cd. No:125, Altınordu	3788829	4097747	12	9
+Akbank ATM	İsa Bey Mahallesi Namık Kemal Caddesi No:9, İzmir	2737065	3795090	13	9
+Akbank ATM	Hacıtuğrul Mahallesi Çayiçi Caddesi No:18, Balıkesir	2702132	3959441	12	9
+Akbank ATM	Alsancak Mahallesi Kıbrıs Şehitleri Caddesi No:380B, İzmir	2714407	3844223	12	9
+Akbank ATM	Atatürk Blv. No : 203 45401, Turgutlu	2770666	3849750	13	9
+Akbank ATM	Mithatpaşa Mahallesi 20. Sokak No:141A, Manisa	2813830	3848586	12	9
+Akbank ATM	İhsaniye Mahallesi İzmir Yolu Caddesi No:108, Bursa	2898389	4021193	12	9
+Akbank ATM	Marmara Mahallesi Hürriyet Bulvari No:36, İstanbul	2867089	4098461	12	9
+Akbank ATM	Turgutbey Caddesi 33, Lüleburgaz	2735299	4140863	12	9
+Akbank ATM	Şeyh Sinan Mahallesi Salih Omurtak Caddesi No:151, Tekirdağ	2779900	4116139	12	9
+Akbank ATM	Gazi Mustafa Kemalpaşa Mahallesi Atatürk Caddesi No:27, Tekirdağ	2799936	4128634	12	9
+Akbank ATM	Koşuyolu Mahallesi Koşuyolu Caddesi No:67, İstanbul	2903673	4100891	12	9
+Akbank ATM	Merkez Mahallesi Cumhuriyet Meydanı, İstanbul	2891324	4105888	13	9
+Akbank ATM	Oğuzhan Mahallesi Fevzipaşa Caddesi No:23, Burdur	3059567	3745735	13	9
+Akbank ATM	İstiklal Mahallesi İki Eylül Caddesi No:24, Ankara	3051789	3977353	12	9
+Akbank ATM	İstasyon Mahallesi 2312. Sokak No:21, Ankara	3266158	3994604	12	9
+Akbank ATM	Orta Mahallesi 806. Sokak No:10, Nevşehir	3484697	3871891	12	9
+Akbank ATM	84. Sokak 2, Gölbaşı	3280744	3979276	12	9
+Akbank ATM	Ehlibeyt Mahallesi Ceyhun Atuf Kansu Caddesi No:100, Ankara	3281682	3989683	12	9
+Akbank ATM	Gaziosmanpaşa Mahallesi Filistin Caddesi No:4, Ankara	3286728	3989731	12	9
+Akbank ATM	Yenidoğan Mahallesi Cumhuriyet Caddesi No:4, Kırıkkale	3350624	3984108	12	9
+Akbank ATM	Postane Mahallesi İstasyon Caddesi No:33B, İstanbul	2930384	4081697	19	9
+Akbank ATM	Rüzgarlıbahçe Mahallesi Cumhuriyet Caddesi No:16, İstanbul	2909912	4109491	12	9
+Akbank ATM	Ferhatpaşa Mahallesi Üsküdar Caddesi No:44, İstanbul	2916606	4098338	12	9
+Akbank ATM	İstiklal Mahallesi Alemdağ Caddesi No:196A, İstanbul	2909994	4102498	12	9
+Akbank ATM	Alikahya Fatih Mahallesi Sanayici Caddesi, Kocaeli	2999748	4076303	13	9
+Akbank ATM	Savrun Mahallesi Atatürk Caddesi, Osmaniye	3609780	3737098	12	9
+Akbank ATM	Şahintepe Mahallesi 400 Nolu Caddesi No:56, Gaziantep	3734124	3701894	12	9
+Akbank ATM	Cumhuriyet Mh. Mareşal, İzzet Efendi Cd, Nizip	3779087	3701128	12	9
+Akbank ATM	Yenipınar Mahallesi 308. Sokak No:25, Adıyaman	3827737	3776100	12	9
+Akbank ATM	Kale Mahallesi 102. Sokak No:62/V, Şanlıurfa	3976393	3723209	12	9
+Akbank ATM	Mustafakemalpaşa Mahallesi Sakarya Caddesi No:11, Ordu	3749931	4103076	13	9
+Akbank Sanat	İstiklal Caddesi 8, Beyoğlu	2898312	4103595	21	9
+Akbank Rize	Atatürk Cd. No:301, Rize	4051984	4102453	12	9
+Akbank Gelibolu Şubesi	Belediye Caddesi 4, Gelibolu	2667196	4040578	12	9
+Akbank Ortaca Şubesi	Cengiz Topel Caddesi 61A, Ortaca	2876611	3683625	12	9
+Akbank Konaklı Şubesi	Konaklı Mahallesi Vatan Caddesi No:2, Antalya	3186031	3659146	12	9
+Akbank Manavgat Şubesi	Yukarı Hisar Mahallesi Antalya Caddesi No:24	3144529	3678696	12	9
+Akbank Dikili Şubesi	İsmetpaşa Mahallesi Adnan Menderes Caddesi No:19, İzmir	2689015	3907270	12	9
+Akbank Burhaniye Şubesi	Yunak Cd. No:14, Burhaniye	2697997	3950319	12	9
+Akbank Milas Şubesi	Müştak Bey Cd. No:1 C D:6, Milas	2778004	3731134	12	9
+Akbank Efeler Şubesi	İzmir Blv. No:6A, Efeler	2783905	3783861	12	9
+Akbank Yatagan Şubesi	Atatürk Caddesi 9, Yatağan	2813670	3734229	12	9
+Akbank Bigadiç Şubesi	Abacı Mahallesi Muammer Aksoy Caddesi No:1, Balıkesir	2813084	3939372	12	9
+Akbank Bahçeşehir Şubesi	Bahçeşehir 1. Kısım Mahallesi Kemal Sunal Caddesi No:2, İstanbul	2868784	4106366	12	9
+Akbank Çatalca Şubesi	Ferhatpaşa Mahallesi Sakarya Caddesi No:2, İstanbul	2845954	4114240	12	9
+Akbank 4.levent Şubesi	Konaklar Mahallesi Akçam Sokak No:2, İstanbul	2900767	4108625	30	9
+Akbank Dinar Şubesi	Cumhuriyet Cd. No:60, Dinar	3016703	3806763	12	9
+Akbank Adana Şubesi	Atatürk Caddesi 13, Seyhan	3532528	3699158	12	9
+Akbank Ceyhan Şubesi	Atatürk Mahallesi Atatürk Caddesi No:262, Adana	3581179	3702648	12	9
+Akbank Erciyes Şubesi	Sahabiye Mahallesi Birkan Sokak No:11, Kayseri	3549312	3872393	12	9
+Akbank Yıldız Şubesi	Turan Güneş Bulvarı 52B, Çankaya	3286071	3987148	12	9
+Akbank Mamak Şubesi	Mamak Çarşı İçi Cd. No:12	3290963	3993327	12	9
+Akbank Darıca Şubesi	Fevzi Çakmak Mahallesi İstasyon Caddesi No:442, Kocaeli	2940437	4077668	12	9
+Akbank İnegöl Şubesi	Sinanbey Mahallesi Nuri Doğrul Caddesi No:17, Bursa	2951141	4007941	12	9
+Akbank Şenesenevler Şubesi	Kozyatağı Mahallesi Şemsettin Günaltay Caddesi No:82, İstanbul	2908864	4096476	12	9
+Akbank Adatepe Şubesi	Bağdat Caddesi 276, Maltepe	2912648	4093315	12	9
+Akbank Buyaka Şubesi	Fatih Sultan Mehmet Mahallesi Buyaka AVM No:8, İstanbul	2912651	4102661	12	9
+Akbank Demetevler Şubesi	Karşıyaka Mahallesi İvedik Caddesi No:434, Ankara	3279049	3996809	12	9
+Akbank Karasu Şubesi	Plaj Cd. No:40, Karasu	3069267	4109871	12	9
+Akbank İzmit Şubesi	Ömerağa Mahallesi Hürriyet Caddesi No:89, Kocaeli	2992660	4076333	12	9
+Akbank Kırıkhan Şubesi	Barbaros Mahallesi Mareşal Çakmak Caddesi No:194, Hatay	3635556	3649916	33	9
+Akbank Dörtyol Şubesi	İnönü Cd. No:55, Dörtyol	3622703	3683883	12	9
+Akbank Atakum Şubesi	Atatürk Bl. No:241, Atakum	3628281	4133280		9
+Akbank Fırat Şubesi	Sürsürü Mahallesi Malatya Caddesi No:3, Elazığ	3918800	3867052	12	9
+Akbank Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:11, Mardin	4059260	3719312	12	9
+Akbank Erzincan Şubesi	Atatürk Mahallesi Fevzi Paşa Caddesi No:15, Erzincan	3949284	3974678	12	9
+Akbank Kayapınar Şubesi	Fırat Mahallesi Urfa Bulvari No:162, Diyarbakır	4015668	3792421	12	9
+Akbank Bulancak Şubesi	İhsaniye Mahallesi Hükümet Caddesi No:77, Giresun	3823048	4093795	12	9
+Akbank Dicle Şubesi	Mevlana Halit Mahallesi Urfa Bulvari No:2, Diyarbakır	4019542	3793332	12	9
+Akbank Akçaabat Şubesi	Dürbinar Mahallesi İnönü Caddesi No:9, Trabzon	3957030	4102201	12	9
+Akbank Çayeli Şubesi	Yenipazar Mahallesi İzzet Akçal Caddesi No:18, Rize	4072355	4108837	12	9
+Akbank Silopi Şubesi	Yeşiltepe Mahallesi İpekyol Caddesi No:30, Şırnak	4247047	3724680	12	9
+Akbank Van Şubesi	Şerefiye Mahallesi Cumhuriyet Caddesi No:7, Van	4339551	3850285	12	9
+Akbank Hopa Şubesi	Merkez Kuledibi Mahallesi Sahil Caddesi No:23, Artvin	4141913	4139373	12	9
+Akbank Urla Izmir Subesi	75. Yıl Cumhuriyet Caddesi 89, Urla	2676663	3832754	12	9
+Akbank Toroslar/Mersin Şubesi	Mithat Toroğlu Mahallesi Kuvayi Milliye Caddesi No:280, Mersin	3461081	3682065	12	9
+Akbank Narlıdere/İzmir Şubesi	Çamtepe Mahallesi Mithatpaşa Caddesi No:263, İzmir	2700842	3839416	12	9
+Akbank Şirinyer/İzmir Şubesi	İnkılap Mahallesi Mehmet Akif Caddesi No:47, İzmir	2714566	3839315	12	9
+Akbank Tire/İzmir Şubesi	Yeni Mahallesi Atatürk Caddesi No:14, İzmir	2773307	3808764	12	9
+Akbank Yesilyurt Istanbul Subesi	Sipahioğlu Cd No:14, Bakırköy	2883826	4096402	12	9
+Akbank M.kemalpaşa/Bursa Şubesi	Şeyhmüftü Mahallesi Balıkesir Caddesi No:14, Bursa	2841081	4003580	12	9
+Akbank Gençosman Bursa Şubesi	Dr. Sadık Ahmet Cd. No:200 PK:16140, Osmangazi	2906010	4019983	12	9
+Akbank Garajlar/Bursa Şubesi	Ulu Mahallesi Kıbrıs Şehitleri Caddesi No:91, Bursa	2906420	4019516	12	9
+Akbank Tuzpazarı/Bursa Şubesi	Tuzpazarı Mahallesi Cumhuriyet Caddesi No:302, Bursa	2906542	4018572	12	9
+Akbank Denizli Sanayi Şubesi	Akçeşme Mahallesi Menderes Bulvari No:93, Denizli	2907063	3780748	12	9
+Akbank Esenyurt Çarşı Şubesi	Sultaniye Mahallesi Doğan Araslı Bulvari No:123, İstanbul	2868089	4103339	12	9
+Akbank Beşyol/Sefaköy Şubesi	Belli Sk. No:9, Küçükçekmece	2879426	4099406	12	9
+Akbank Emlakkonut/Çorlu Şubesi	Kazımiye Mahallesi Salih Omurtak Caddesi No:243, Tekirdağ	2783370	4115219	12	9
+Akbank Bahçelievler/İstanbul Şubesi	Bahçelievler Mahallesi Naci Kasım Sokak No:3, İstanbul	2887082	4100610	12	9
+Akbank Kağıthane/İstanbul Şubesi	Merkez Mahallesi Sadabad Caddesi No:12, İstanbul	2897311	4108165	12	9
+Akbank Ortaköy/Istanbul Şubesi	Mecidiye Mahallesi Muallim Naci Caddesi No:31, İstanbul	2902641	4104862	12	9
+Akbank İstinye/İst. Şubesi	İstinye Mahallesi İstinye Caddesi No:52, İstanbul	2905578	4111506	12	9
+Akbank Mevlana/Konya Şubesi	Aziziye Mahallesi Selimiye Caddesi No:6, Konya	3250082	3786901	12	9
+Akbank Yavuzlar Adana Şubesi	Kozan Cad. No:415, Yüreğir	3536005	3699829	12	9
+Akbank Küçükesat/Ank. Şubesi	Barbaros Mahallesi Esat Caddesi No:72, Ankara	3286385	3990910	12	9
+Akbank Sanayi İnegöl Şubesi	Mahmudiye Mahallesi Ertuğrul Gazi Caddesi No:36, Bursa	2952514	4007466	12	9
+Akbank Pendik E5 Şubesi	Hürriyet Mahallesi Gönenli Mehmet Efendi Caddesi No:63, İstanbul	2923235	4089286	12	9
+Akbank İçerenköy/İstanbul Şubesi	İçerenköy Mahallesi Çayır Caddesi No:7, İstanbul	2910257	4097636	12	9
+Akbank Etlik/Ankara Şubesi	Emrah Mahallesi Yavrukurt Sokak No:1, Ankara	3284293	3997297	12	9
+Akbank Mumhaneönü Trabzon Şubesi	Mahmut Goloğlu Cd. No:18-20, Ortahisar	3972271	4100734	12	9
+Akbank Değirmendere/Trabzon Şubesi	Sanayi Mahallesi Devlet Karayolu Caddesi No:149, Trabzon	3974947	4099759	12	9
+Akbank Atatürk Parkı /Uzunköprü ATM	Cumhuriyet Caddesi 18, Uzunköprü	2668851	4126655		9
+Akbank Manisa 5M Migros ATM	Lalelı Mh. Mımar Sınan Blv. 5210 Sk, Yunusemre	2739029	3861514		9
+Akbank Beşevler Sanayi/Bursa Şubesi	Üçevler Mahallesi Nilüfer Caddesi No:4, Bursa	2893907	4020969	12	9
+Akbank Sefaköy Sultanmurat 2 ATM	İnönü Caddesi 154, Küçükçekmece	2878215	4100058	21	9
+Akbank Zafer Meydanı/Konya Şubesi	İhsaniye Mahallesi Müneccimbaşı Sokak No:3, Konya	3248764	3787346	12	9
+Akbank Aşağı Ayrancı/Ank. Şubesi	Remzi Oğuz Arık Mahallesi Güvenlik Caddesi No:77, Ankara	3285320	3990168	12	9
+Akbank Fevzi Çakmak/Kayseri Şubesi	Kılıçaslan Mahallesi Sivas Bulvari No:48, Kayseri	3550138	3872523	12	9
+Akbank Özdilek Kaplıkaya Avm ATM	Kanuni Caddesi 52-60, Yıldırım	2912208	4017720	19	9
+Akbank Ostim Sanayi Sitesi Şubesi	100. Yıl Blv No:47, Yenimahalle	3274596	3996779	12	9
+Akbank Düzce Atatürk Dev.Has ATM	Muncurlu Koyu Duzce Devlet Hastanesi Muncurlu Hızm	3113694	4084310		9
+Akbank Organize Sanayi/G.antep Şubesi	Başpınar OSB Mahallesi OSB 2. Bölge Celal Doğan Bulvari No:8, Gaziantep	3732667	3716692	13	9
+Western Union - Akbank Tuzla Organize Sanayi	Istanbul Tuzla Kimya San. Org., San. Bolgesi Melek Aras Bulv. No:2	2938635	4087879		9
+Akbank	Atatürk Caddesi 8, Fethiye	2910740	3662163	12	9
+Akbank	YENI MAH. DR DERVIŞ EROĞLU BUL. NO:27/A B, Kemer	3055364	3660065	12	9
+Akbank	Bankalar Cd No:5, Anamur	3283025	3607928	12	9
+Akbank	Atatürk Blv. No:2, Alanya	3200178	3654394	12	9
+Akbank	Mehmet Hilmi Cd. No:6, Bodrum	2726218	3700834	12	9
+Akbank	Cengiz Topel Caddesi 14, Karşıyaka	2709383	3845896		9
+Akbank	Fevzipaşa Bulvarı 172/1, Konak	2714119	3842238	12	9
+Akbank	ELMALI CAD.SOSYAL TESİSLER NO:26 YUNUSEM RE, Yunusemre	2737903	3861819	12	9
+Akbank	Özsaruhan Bulvarı 2, Yunusemre	2740353	3861627	12	9
+Akbank	Doğu Caddesi 28, Şehzadeler	2742671	3861420	12	9
+Akbank	Ahmet Kocabıyık Sk. No:8, Küçükçekmece	2879604	4100568	12	9
+Akbank	Hayrettin İskelesi Sk. No:1, Beşiktaş	2900485	4104110	12	9
+Akbank	Mimar Sinan Caddesi 41, Isparta	3055417	3776536	12	9
+Akbank	Ada Cd. No:6, Akyazı	3062502	4068213		9
+Akbank	Batıkent Blv. No:255, Yenimahalle	3271745	3996858	12	9
+Akbank	İskele Caddesi 12, Tirebolu	3881535	4100712	12	9
+Akbank	ATATÜRK CAD.NO:2ARDEŞEN	4098987	4119168	12	9
+Akbank ATM	İnönü Cd, Çanakkale	2641228	4015549	13	9
+Akbank ATM	Şirinyalı Mahallesi 1491. Sokak No:45 A, Antalya	3073357	3685946	12	9
+Akbank ATM	Erzene Mahallesi Cumhuriyet Meydanı No:5A, İzmir	2722006	3846614	12	9
+Akbank ATM	Hisariçi Mahallesi Milli Kuvvetler Caddesi No:11A, Balıkesir	2788270	3964790	12	9
+Akbank ATM	Aydoğdu Mahallesi Muratlı Caddesi No:13, Tekirdağ	2751110	4097867	12	9
+Akbank ATM	Büyükçekmece Fati̇h Kalyon Sk, Karayolu Üzeri̇ e-5	2858490	4102249	12	9
+Akbank ATM	Hisar Mahallesi Tekirdağ Caddesi	2710856	4121158	12	9
+Akbank ATM	Atatürk Blv, Başakşehir	2881017	4107526	13	9
+Akbank ATM	Yaşamkent Mahallesi 3222. Caddesi No:7, Ankara	3264661	3985664	12	9
+Akbank ATM	Beştepe Mahallesi Mevlana Bulvari, Ankara	3281078	3991857	12	9
+Akbank ATM	Sanayi Mahallesi 6004. Caddesi No:22, Kayseri	3547549	3872381	12	9
+Akbank ATM	Kale Mahallesi Ulucanlar Caddesi, Ankara	3286555	3993573	12	9
+Akbank ATM	Merkez Mahallesi Fevzi Paşa Caddesi No:74A, İstanbul	2908958	4113517	12	9
+Akbank ATM	Şirinevler Mahallesi Sağlık Caddesi, Sakarya	3039033	4075775	12	9
+Akbank ATM	İcadiye Mahallesi Sarısaltik Sokak No:33, Elazığ	3922605	3867457	5	9
+Akbank ATM	Kazım Karabekir Paşa Mahallesi Akbank Arkası Sokak, Erzurum	4127500	3991133	12	9
+Akbank Çallı Şubesi	Sedir Mahallesi Gazi Bulvari No:102, Antalya	3068926	3690794	12	9
+Akbank Manavkuyu Şubesi	Şht. Polis Fethi Sekin Cd No:1B, Konak	2717883	3845045	12	9
+Akbank Çamdibi Şubesi	Fatih Cd. No:106, Konak	2718044	3843691	12	9
+Akbank Karabağlar ATM	Yeşillik Caddesi 393, Karabağlar	2713484	3837870		9
+Akbank Soma Şubesi	Atatürk Caddesi 36, Soma	2760580	3918253	12	9
+Akbank Ödemiş Şubesi	Gazi Cd. No:1, Ödemiş	2796993	3822910	13	9
+Akbank Mudanya Şubesi	Halitpaşa Cd. No:2, Mudanya	2888436	4037731	12	9
+Akbank Çekirge Şubesi	Kükürtlü Mahallesi Zübeyde Hanım Caddesi No:11, Bursa	2901947	4020577	12	9
+Akbank Silivri Şubesi	Piri Mehmet Paşa Mahallesi Başkomutan Caddesi No:64, İstanbul	2824722	4107376	12	9
+Akbank Bozüyük Şubesi	Yeni Mahallesi İsmet İnönü Caddesi No:4, Bilecik	3003799	3990632	12	9
+Akbank Emirdağ Şubesi	Yenidoğan Mahallesi Konya Caddesi No:1, Afyonkarahisar	3115035	3901912	12	9
+Akbank Yozgat Şubesi	Medrese Mahallesi Şeyhzade Caddesi No:11, Yozgat	3480818	3982166	12	9
+Akbank Çubuk Şubesi	Hükümet Cd. No:6, Çubuk	3302968	4023928	12	9
+Akbank Sivas Şubesi	Atatürk Blv. No:17, Sivas	3701825	3975014	12	9
+Akbank Ünye Şubesi	Belediye Cd. No:17, Ünye	3728748	4112931	12	9
+Akbank Gaziantep Şubesi	Suburcu Caddesi 28, Şahinbey	3737978	3706315	12	9
+Akbank Dosab Bursa Şubesi	Mustafa Karaer Cd. No:18, Osmangazi	2906788	4026770	12	9
+Akbank Gimat/Ankara Şubesi	Macun Mahallesi Bağdat Caddesi No:95, Ankara	3276947	3996124	12	9
+Akbank Bahçelievler/Ankara Şubesi	Yukarı Bahçelievler Mahallesi Aşkabat Caddesi No:23, Ankara	3282636	3992186	12	9
+Akbank Kalaba Ankara Şubesi	Sanatoryum Cd. No:85B, Keçiören	3285967	3997917	12	9
+Akbank Karaköprü/Şanlıurfa Şubesi	Akbayır Mahallesi Yeşiloğlu Bulvari No:3, Şanlıurfa	3880060	3719997	12	9
+Akbank Akdeniz Sanayi Sitesi Şubesi	5006. Sk. 95-97, Kepez	3064211	3692277	12	4
+Akbank Sanayi Sitesi Balikesir Subesi	Cumhuriyet Cd. No:154A, Karesi	2792587	3966957	12	9
+Akbank Ceyhan Devlet Hastanesi ATM	Ceyhan Devlet Hastanesi /	3581916	3702617		9
+Akbank	İnönü Caddesi 304/b, Konak	2710611	3840155	12	9
+Akbank	Kemal Paşa Cd. No:138, Karşıyaka	2711691	3845712	12	9
+Akbank ATM	Fevzipaşa - Vehbibey Mahallesi Atatürk Bulvari No:9, Balıkesir	2669236	3931893	12	9
+Akbank ATM	Gazi Kemal Paşa Mahallesi Atatürk Bulvari, Balıkesir	2668783	3931262	12	9
+Akbank ATM	Türkler Mahallesi Türek Caddesi, Antalya	3181279	3660030	13	9
+Akbank ATM	Aşağı Pazarcı Mahallesi Barbaros Caddesi No:1, Antalya	3145918	3678189	13	9
+Akbank ATM	Gazikent Mahallesi 80/1. Sokak, İzmir	2713755	3831096	13	9
+Akbank ATM	Doğanay Mahallesi Ordu Caddesi No:3A, İzmir	2711852	3839373	12	9
+Akbank ATM	Çarşı Mahallesi Ulus Sokak, Aydın	2805348	3785295	13	9
+Akbank ATM	Bey Mahallesi Şehit Ahmet Akdeniz Caddesi No:2, Manisa	2864441	3854588	12	9
+Akbank ATM	Geçit Mahallesi Özdilek Otoparkı No:752, Bursa	2895093	4026844	13	9
+Akbank ATM	Eskicami - Ortacami Mahallesi Hastane Bayırı, Tekirdağ	2751477	4098335	13	9
+Akbank ATM	Yenibosna Merkez Mahallesi Değirmenbahçe Caddesi, İstanbul	2881585	4101091	13	9
+Akbank ATM	Hürriyet Mahallesi Cumhuriyet Caddesi No:37, İstanbul	2882707	4103156	13	9
+Akbank ATM	Mesih Paşa Mahallesi Gazi Mustafa Kemal Paşa Caddesi No:38, İstanbul	2895354	4100886	13	9
+Akbank ATM	Merkezefendi Mahallesi Mevlevihane Caddesi, İstanbul	2891114	4101564	12	9
+Akbank ATM	Kartaltepe Mahallesi Ordu Caddesi No:148A, İstanbul	2890044	4105403	12	9
+Akbank ATM	Kültür Mahallesi Ahmet Adnan Saygun Caddesi No:15, İstanbul	2902840	4107317	12	9
+Akbank ATM	Tarabya Mahallesi Haydar Aliyev Caddesi No:202, İstanbul	2905381	4113899		9
+Akbank ATM	Yeni Mahallesi Hüsnü Yeğiner Caddesi No:9, Kütahya	2949127	3954413	12	9
+Akbank ATM	Afyonkarahisar OSB 1. Caddesi No:2	3056464	3878668	13	9
+Akbank ATM	Reşatbey Mahallesi Atatürk Caddesi No:52, Adana	3532465	3699788	13	9
+Akbank ATM	Acıdere OSB İnönü Bulvari, Adana	3559195	3697284	12	9
+Akbank ATM	Yenice Mahallesi 178. Sokak No:17, Kırşehir	3416000	3914314	12	9
+Akbank ATM	Zübeyde Hanım Mahallesi Kazım Karabekir Caddesi No:20, Ankara	3285209	3994895	12	9
+Akbank ATM	Hisar Mahallesi Özdilek Avm, Bursa	2916627	4042296	13	9
+Akbank ATM	Cengizhan Mahallesi Natoyolu Caddesi, Ankara	3292023	3989793	13	9
+Akbank ATM	Altayçeşme Mahallesi Öz Sokak No:25C, İstanbul	2913431	4093872	12	9
+Akbank ATM	Çepni Mahallesi Hıdırlık Sokak No:6, Çorum	3495256	4054823	12	9
+Akbank ATM	Gültepe Mahallesi Metanet Sokak No:257, Sivas	3700748	3972977	12	9
+Akbank ATM	Şifa Mahallesi İnönü Caddesi No:143, Malatya	3830647	3834879	13	9
+Akbank ATM	Saray Mahallesi Atatürk Caddesi No:39, Malatya	3832133	3834939	12	9
+Akbank ATM	Kültür Mahallesi Vali Fahri Bey Caddesi No:77, Elazığ	3921411	3867471	12	9
+Akbank ATM	Musazade Mahallesi 1 Nolu Sokak No:5, Artvin	4130760	4135228	12	9
+Akbank Marmaris Şubesi	Tepe Mahallesi Kordon Caddesi No:42, Muğla	2827113	3685320	12	9
+Akbank Uzunyalı Şubesi	Armutalan Mahallesi Cumhuriyet Bulvari No:6, Muğla	2825010	3684201	12	9
+Akbank Davutlar Şubesi	Davutlar Mahallesi Cengiz Topel Caddesi No:8, Aydın	2729436	3773444	12	9
+Akbank İzmir Şubesi	Akdeniz Mahallesi Cumhuriyet Bulvari No:1, İzmir	2713124	3842253	12	9
+Akbank Bodrum Şubesi	Çarşı Caddesi 8, Bodrum	2743111	3703393	12	9
+Akbank Erdek Şubesi	Yalı Mahallesi Pazar Caddesi No:12, Balıkesir	2779076	4039745	12	9
+Akbank Tavas Şubesi	Samanlık Mahallesi Hükümet Caddesi No:33, Denizli	2906966	3757185	12	9
+Akbank Esenyurt Şubesi	Zafer Mahallesi Doğan Araslı Bulvari No:19, İstanbul	2868681	4102189	12	9
+Akbank Akşehir Şubesi	Meydan Mahallesi 32809. Sokak No:37, Konya	3141539	3835814	12	9
+Akbank Düzce Şubesi	Camikebir Mahallesi İstanbul Caddesi No:31, Düzce	3115842	4083961	12	9
+Akbank Binevler Şubesi	Necip Fazıl Mahallesi Alparslan Türkeş Bulvari No:34A, Kahramanmaraş	3688959	3758833	12	9
+Akbank Gatem Şubesi	Sanayi Mahallesi Erdoğan Ergönül Caddesi No:13, Gaziantep	3743694	3708538	12	9
+Akbank Çaycuma Şubesi	Yeni Mahallesi Atatürk Bulvari No:7, Zonguldak	3207630	4142684	12	9
+Akbank Boyabat Şubesi	Camikebir Mahallesi Adnan Menderes Bulvari No:13, Sinop	3476814	4146840	12	9
+Akbank Bingöl Şubesi	Yenişehir Mahallesi Genç Caddesi No:38, Bingöl	4049593	3888565	12	9
+Akbank Iğdır Şubesi	Cumhuriyet Mahallesi Zübeyde Hanım Bulvari No:24, Iğdır	4404556	3992243	12	9
+Akbank Mezitli/Mersin Şubesi	Menderes Mahallesi Gazi Mustafa Kemal Bulvari No:741, Mersin	3452549	3674553	12	9
+Akbank Gmk Bulvarı Şubesi	Gazi Mustafa Kemal Blv. No:638 A, Mezitli	3455174	3676386	12	9
+Akbank Yenihal/Mersin Şubesi	Hal Mahallesi 163. Caddesi No:2, Mersin	3465726	3683130	12	9
+Akbank Üçyol/İzmir Şubesi	Bahçelievler Mahallesi İnönü Caddesi No:185, İzmir	2711872	3840424	12	9
+Akbank Çiğli/İzmir Şubesi	Ataşehir Mahallesi Anadolu Caddesi No:977, İzmir	2706317	3849297	12	9
+Akbank 4.sanayi Sitesi Şubesi	Evka 3 Mahallesi 129. Sokak No:6, İzmir	2725172	3845904	12	9
+Akbank Fsm Bulvarı Şubesi	Fethiye Mahallesi Fazıl Sokak No:185, Bursa	2898196	4023038	12	9
+Akbank Caddebostan/İst. Şubesi	Caddebostan Mahallesi Bağdat Caddesi No:282, İstanbul	2906443	4096874	12	9
+Akbank Avcılar E5 Şubesi	Cihangir Mahallesi E-5 Yanyol Londra Asfaltı Caddesi No:235, İstanbul	2871300	4099070	12	9
+Akbank Mimar Sinan Şubesi	Mustafa Kemal Blv. No:3, Büyükçekmece	2853853	4100739	12	9
+Akbank Bakırköy/İst. Şubesi	Zeytinlik Mahallesi Fahri Korutürk Caddesi No:9, İstanbul	2887421	4097867	12	9
+Akbank Kocamustafapaşa/İst. Şubesi	Silivrikapı Mahallesi Kuvayi Milliye Caddesi No:12, İstanbul	2893156	4100432	12	9
+Akbank Acıbadem/İstanbul Şubesi	Acıbadem Mahallesi Acıbadem Caddesi No:145, İstanbul	2905125	4101033	12	9
+Akbank Topçular/İstanbul Şubesi	Topçular Mahallesi Rami Kışla Caddesi No:33, İstanbul	2892238	4103806	12	9
+Akbank Hasköy/İst. Şubesi	Piri Paşa Mahallesi Hasköy Caddesi No:38, İstanbul	2895091	4104050	12	9
+Akbank Valideçeşme/İst. Şubesi	Vişnezade Mahallesi Süleyman Seba Caddesi No:78, İstanbul	2899775	4104340	12	9
+Akbank Şişli/İst. Şubesi	19 Mayıs Mahallesi Halaskargazi Caddesi No:200, İstanbul	2898765	4105995	12	9
+Akbank Gültepe/İst. Şubesi	Telsizler Mahallesi Talat Paşa Caddesi No:167, İstanbul	2899638	4107890	12	9
+Akbank Akatlar/İstanbul Şubesi	Akat Mahallesi Zeytinoğlu Caddesi No:27, İstanbul	2902713	4108040	12	9
+Akbank Maslak/İstanbul Şubesi	Maslak Mahallesi Büyükdere Caddesi No:255, İstanbul	2902383	4111492	12	9
+Akbank Etiler/İst. Şubesi	Etiler Mahallesi Nisbetiye Caddesi No:98, İstanbul	2903370	4108038	12	9
+Akbank Bebek/İstanbul Şubesi	Bebek Mahallesi Cevdet Paşa Caddesi No:53, İstanbul	2904358	4107761	12	9
+Akbank Çevreyolu/Uşak Şubesi	Ünalan Mahallesi 15 Temmuz Şehit Mehmet Çetin Köprülü Kavşağı No:54, Uşak	2939663	3867298	12	9
+Akbank Barajyolu/Adana Şubesi	Sümer Mahallesi Şehit Yüzbaşı Bülent Angın Bulvari No:22, Adana	3531394	3702634	12	9
+Akbank Organize Sanayi Şubesi	23. Sk. No:9, Melikgazi	3536683	3873512	12	3
+Akbank Siteler/Ankara Şubesi	Önder Mahallesi Demirhendek Caddesi No:77, Ankara	3289848	3995675	12	9
+Akbank Kartal/İstanbul Şubesi	Kordonboyu Mahallesi Şehzade Caddesi No:7, İstanbul	2918979	4088879	12	9
+Akbank Gaziosmanpaşa/Ankara Şubesi	Büyükesat Mahallesi Uğur Mumcu Caddesi No:27, Ankara	3287296	3989135	12	9
+Akbank Gebze E5 Şubesi	Osman Yılmaz Mahallesi 644/1. Sokak No:21, Kocaeli	2942618	4079199	12	9
+Akbank Carrefoursa Kozyatağı Şubesi	İçerenköy Mahallesi İçerenköy Carrefour No:1, İstanbul	2910037	4097901	12	9
+Akbank İmes Sanayi Şubesi	Dudullu OSB Mahallesi Cumhuriyet Bulvari No:2, İstanbul	2916337	4100200	12	9
+Akbank Karsiyaka Gaziantep Subesi	Sani Konukoğlu Blv. No:69B, Şehitkamil	3738234	3707527	12	9
+Akbank Diclekent Bulvarı Şubesi	Diclekent Mahallesi Diclekent Bulvari No:132, Diyarbakır	4017318	3795072	12	9
+Akbank İpekyolu / Van Şubesi	Halilağa Mahallesi Kazım Karabekir Bulvari No:137, Van	4337681	3850072	12	9
+Akbank Yeni Toptancılar Sitesi Şubesi	Fevziçakmak Mahallesi Karakayış Caddesi No:262, Konya	3252656	3790860	12	9
+Akbank Yeni Gıda Çarşısı/İzmir Şubesi	Yenişehir Mahallesi 1202/1. Sokak No:2, İzmir	2716990	3842561	12	9
+Akbank Yeni Toptancı Hali/Adana Şubesi	Yeşiloba Mahallesi Turhan Cemal Beriker Bulvari No:686, Adana	3524723	3699664	12	9
+Akbank	Fatih Cd. 22B, Güngören	2888355	4101333	12	9
+Akbank ATM	Yeni Doğan Mahallesi Otogar, Antalya	3066490	3692142	13	9
+Akbank ATM	Kızılmurat Mahallesi Atatürk Bulvari No:16, Mersin	3489418	3691677	12	9
+Akbank ATM	Ataşehir Mahallesi Yeni Havaalanı Caddesi No:40, İzmir	2705626	3848187	13	9
+Akbank ATM	Atilla Mahallesi İnönü Caddesi, İzmir	2712453	3840763	13	9
+Akbank ATM	Meriç Mahallesi Kemalpaşa Caddesi No:10, İzmir	2718188	3842551	12	9
+Akbank ATM	Sakarya Mahallesi Çan Caddesi No:5, Çanakkale	2724233	4022602	12	9
+Akbank ATM	Fatih Mahallesi Kışla Caddesi No:28, Kütahya	2897840	3909050	13	9
+Akbank ATM	Tabaklar Mahallesi Bandırma Caddesi, Bursa	2835824	4021560	12	9
+Akbank ATM	Yenidoğan Mahallesi Şehit Komiser Günaydın Sokak, İstanbul	2890454	4098973	13	9
+Akbank ATM	Hacı Kadın Mahallesi Atatürk Bulvari, İstanbul	2895764	4101783	13	9
+Akbank ATM	Menderes Mahallesi Çinçindere Caddesi No:143A, İstanbul	2887201	4104068	13	9
+Akbank ATM	Çeşmedamı Mahallesi Gazi Caddesi No:14, Burdur	3028432	3771848	12	9
+Akbank ATM	Yeniköy Mahallesi Tekke Sokak, İstanbul	2906365	4111687	12	9
+Akbank ATM	Erenköy Mahallesi Erciyes Bulvari, Kayseri	3549603	3869596	13	9
+Akbank ATM	Hacı Bayram Mahallesi Atatürk Bulvari No:5/B, Ankara	3285469	3994017	12	9
+Akbank ATM	Orhangazi Mahallesi Vatan Caddesi No:48A, İstanbul	2929502	4086666	12	9
+Akbank ATM	Kordonboyu Mahallesi Ankara Caddesi No:147D, İstanbul	2920700	4088410	13	9
+Akbank ATM	Mustafapaşa Mahallesi 718. Sokak No:77, Kocaeli	2943116	4080599	12	9
+Akbank ATM	Kazım Karabekir Mahallesi Adem Yavuz Caddesi No:1 /1, İstanbul	2910287	4103298	12	9
+Akbank ATM	Saray Mahallesi Doktor Adnan Büyükdeniz Caddesi, İstanbul	2911210	4103118	13	9
+Akbank ATM	Mehmet Akif Mahallesi Fatih Bulvari No:170, İstanbul	2926524	4096738	12	9
+Akbank ATM	Sultançiftliği Mahallesi Turgut Özal Caddesi No:29A, İstanbul	2922504	4103033	12	9
+Akbank ATM	Kentkoop Mahallesi 1777. Caddesi, Ankara	3272734	3996711	12	9
+Akbank ATM	Çarşı Mahallesi İsmail Şenoğlu Caddesi, Kocaeli	3015224	4106962	13	9
+Akbank ATM	Celal Mahallesi Cumhuriyet Caddesi No:40, Tokat	3608612	4038727	12	9
+Akbank ATM	Körfez Mahallesi Omü Caddesi, Samsun	3621119	4137037	12	9
+Akbank ATM	Batıkent Mahallesi Kürşat Tüzmen Bulvari No:24, Gaziantep	3733764	3707451	12	9
+Akbank ATM	Değirmiçem Mahallesi Ali Fuat Cebesoy Bulvari, Gaziantep	3735740	3707429	12	9
+Akbank ATM	Topçuoğlu Mahallesi Saraçlar Sokak No:4, Kastamonu	3377662	4137738	12	9
+Akbank Keşan Şubesi	Büyük Cami Mahallesi İsmet İnönü Caddesi No:17, Edirne	2663099	4085401	12	9
+Akbank Kumluca Şubesi	Bağlık Mahallesi Hasan Tuna Caddesi No:2, Antalya	3028560	3636713	12	9
+Akbank Şarköy Şubesi	İstiklal Mahallesi Atatürk Caddesi No:18, Tekirdağ	2711559	4061489	12	9
+Akbank Çine Şubesi	Hamitabat Mahallesi Mehmet Yavaş Caddesi No:135, Aydın	2806149	3761250	12	9
+Akbank Alaşehir Şubesi	Sakarya Mahallesi Sekine Evren Caddesi No:56, Manisa	2851431	3835136	12	9
+Akbank Lüleburgaz Şubesi	Turgutbey Caddesi 33, Lüleburgaz	2735296	4140857	12	9
+Akbank Sandıklı Şubesi	Ece Mahallesi Zincirli Han Sokak No:15, Afyonkarahisar	3027366	3846538	12	9
+Akbank Aksaray Şubesi	Minarecik Mahallesi 559. Sokak No:25, Aksaray	3402647	3837182	12	9
+Akbank Serdivan Şubesi	İstiklal Mahallesi Kader Sokak No:261, Sakarya	3037486	4077280	12	9
+Akbank Reyhanlı Şubesi	Cumhuriyet Mahallesi Cumhuriyet Caddesi No:3, Hatay	3656803	3626852	12	9
+Akbank Raman Şubesi	Kültür Mahallesi Turgut Özal Bulvari No:307, Batman	4113127	3790281	12	9
+Akbank Espiye Şubesi	Merkez Mahallesi Gazi Mustafa Kemal Caddesi No:136, Giresun	3870647	4094842	12	9
+Akbank Vakfıkebir Şubesi	Çarşı Mahallesi 14 Şubat Kurtuluş Caddesi No:66, Trabzon	3927732	4104733	12	9

@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_54_76 3_57_73 3_86_76 3_56_83 3_52_80 3_53_76 3_52_77 3_53_77 3_54_81 3_59_72 3_60_72 3_80_75 3_70_84 3_56_73 3_58_81 3_64_73 3_53_79 3_52_79 3_57_80 3_51_80 3_54_75 3_69_73 3_55_73 3_82_79 3_60_81 3_64_83 3_79_82 3_54_82 3_53_78 3_59_80 3_69_77 3_83_82 3_78_82 3_57_82 3_67_81 3_72_73 3_81_75 3_58_73 3_59_81 3_58_74 3_61_73 3_65_80 3_84_78 3_55_80 3_71_72 3_76_81 3_65_79 3_78_79 3_74_79 3_68_73 3_55_75 3_54_74 3_64_75 3_70_74 3_75_82 3_55_74 3_52_78 3_52_81 3_53_81 3_53_83 3_53_82 3_52_82 3_52_83 3_55_82 3_72_82 3_57_81 3_58_72 3_59_73 3_62_73 3_55_83 3_81_74 3_61_79 3_63_73 3_65_72 3_66_72 3_67_72 3_68_72 3_56_74 3_64_72 3_59_78 3_58_80 3_71_73 3_70_73 3_61_77 3_58_79 3_54_77 3_55_81 3_61_75 3_54_79 3_54_80 3_54_78 3_56_76 3_54_73 3_55_76 3_56_82 3_55_77 3_56_75 3_57_76 3_86_81 3_57_77 3_56_77 3_55_79 3_60_77 3_57_78 3_57_75 3_55_78 3_58_76 3_56_78 3_56_79 3_56_80 3_57_79 3_82_82 3_58_75 3_57_74 3_74_74 3_54_83 3_58_82 3_74_76 3_59_74 3_60_75 3_60_74 3_61_74 3_63_75 3_65_75 3_58_77 3_59_77 3_60_76 3_58_78 3_59_79 3_62_76 3_62_77 3_60_79 3_62_78 3_63_77 3_63_78 3_60_78 3_63_76 3_64_79 3_65_77 3_65_76 3_66_74 3_68_75 3_66_76 3_67_76 3_68_76 3_69_75 3_68_77 3_62_79 3_70_77 3_70_76 3_71_77 3_71_74 3_68_78 3_67_78 3_66_78 3_69_78 3_68_79 3_69_79 3_70_78 3_71_79 3_67_79 3_68_82 3_66_79 3_67_82 3_83_75 3_59_82 3_60_80 3_73_80 3_61_81 3_64_80 3_62_80 3_63_80 3_63_81 3_64_81 3_66_80 3_67_80 3_69_80 3_69_81 3_70_81 3_71_81 3_60_82 3_61_82 3_62_81 3_62_82 3_63_82 3_65_82 3_65_81 3_66_81 3_72_72 3_73_72 3_81_82 3_74_73 3_71_80 3_71_82 3_71_78 3_72_80 3_72_74 3_72_78 3_71_83 3_73_75 3_73_74 3_73_81 3_73_82 3_73_79 3_73_76 3_74_82 3_74_81 3_63_83 3_67_83 3_64_82 3_75_73 3_75_74 3_76_74 3_77_74 3_76_76 3_76_75 3_76_77 3_75_76 3_75_75 3_77_77 3_77_75 3_77_73 3_78_77 3_79_74 3_79_75 3_80_73 3_78_73 3_80_74 3_79_77 3_79_78 3_79_79 3_79_76 3_80_76 3_82_75 3_65_83 3_68_83 3_69_83 3_70_83 3_81_76 3_81_77 3_77_81 3_78_81 3_79_81 3_78_80 3_79_80 3_77_82 3_75_81 3_80_81 3_76_80 3_82_74 3_83_74 3_83_77 3_84_76 3_84_77 3_84_74 3_85_80 3_85_78 3_87_77 3_86_78 3_87_79 3_86_79 3_88_79 3_87_78 3_86_77 3_88_75 3_87_74 3_85_82
+Liminal	Kazım Özalp Sokak, Kadikoy	2907302	4095951		9
+Limoncello	Süleyman Seba Cd. No:34, Beşiktaş	2900173	4104238		9
+Lime Alaçatı	13069 sokak no:1/A, Çeşme	2637604	3828503	1	9
+Limoni Alacati	Cumhuriyet Cd. no:39, Çeşme	2637629	3828187	4	9
+Limon Hamzakoy	Kemal Reis Cd. No:41, Gelibolu	2667897	4041441	2	9
+Limon Pansiyon	Likya Cd. No:54, Kaş	2964038	3620322	4	9
+liman restaurant	Atatürk Meydanı No:5, Seferihisar	2678391	3819419	1	9
+Liman Restaurant	Camikebir Liman Cad. Belediye İş Merkezi No:1, D:2, Kuşadası	2725301	3786082	1	9
+Çanakkale Limon	8. Cd. No:10, Çanakkale	2640078	4010740	2	4
+Limon Inn	Limon Inn Hotel, Palmiye Sk. No:41, Silifke	3388738	3631834	4	9
+Liman Kitap	Ufuk Üniversitesi Caddesi 8, Çankaya	3281044	3990890	33	9
+Liman Hotel	Liman Sk. No:3, Ula	2832479	3705145	4	9
+Liman Pide	Turgay Ciner Cd. 116 B, Hopa	4142928	4140476	1	9
+Limonlu Bahçe	34440, Yeni Çarşı Cd. No:74, Beyoğlu	2897861	4103145	1	9
+limos cafe	Çelebi Oğlu Sk. No:11, Beşiktaş	2900309	4104346	1	9
+Limnades Hotel	Öztürk Okkalı Sk. No:2, İznik	2971712	4043518	4	9
+Limapark OTEL	2. Cadde 69, Serdivan	3036336	4076154	4	9
+Café de Limon	Bartın	3233037	4162550	1	4
+Liman Lokantası	Osman Karavin Caddesi No:4 D:e, Rize	4051812	4102580	1	9
+Mavi liman Otel	1089. Sk. No : 5/ A, Çeşme	2630242	3831762	4	4
+Liman Apart Hotel	Yalı Cad, 465. Sk. No:1, Karaburun	2663089	3851164	2	9
+Liman Apart Hotel	Eski Datça Yolu 74 Sok No 3, Marmaris	2826915	3685638	4	9
+Sosedi Gurme Liman	33. Sk. 22 AA, Konyaaltı	3060917	3684833		4
+Lima Veteriner Kliniği	Dr. Sadık Ahmet Cd. No:120, Avcılar	2873399	4097334	33	9
+Limon Ağacı Kuşadası	Mutlu Sk. No:6, Kuşadası	2725691	3785969	1	9
+Izmir Liman Baskanlıgı	Atatürk Caddesi 178A, Konak	2713494	3843027		9
+İstanbul Liman Başkanlığı	Rıhtım Cd. No:33, Beyoğlu	2897701	4102217		9
+Limapark Suit Otel	Üçler Cd. No:31, Karatay	3250861	3786464	4	9
+Limak Ambassadore Hotel	Boğaz Sk. No:19, Çankaya	3286578	3989940	4	9
+Limos Food & Drink	Cumhuriyet Cd. No:5, Tuzla	2929954	4081685		9
+Ağva Liman Restaurant	Rıhtım Cd No:1, Şile	2985592	4113916	1	9
+Lime Cafe İzmit	Lime cafe, Belsa Sk. Belsa Plaza Teras kat, İzmit	2992913	4076520	2	9
+Lima Balık Restoran	Murat Yenigün Cd. No:121, Cide	3297246	4189078	1	9
+RE/MAX Liman Ayvalık	3054 Sokak No: 9/13, Ayvalık	2671335	3933356		9
+Limonata Otel Assos & Bozcaada	Sazak Küme Evler 14, Ayvacık	2639597	3949957	4	9
+LimonH2O Cafe Bistro	Atatürk Cd (next2 MİGROS), Cumhuriyet Mh, Fethiye	2911083	3662232	2	9
+Urfa Sultan Sofrası Liman1	erhan rezidans, Boğaçay Cd. no:63, Konyaaltı	3061183	3685476	1	9
+Liman Restaurant Lounge Club	Liman Cd. No:70, Manavgat	3138608	3676473	1	9
+Antalya Bölge Liman Başkanlığı	Liman Cd. No:20, Konyaaltı	3061313	3684267		9
+Aliağa Bölge Liman Başkanlığı	Aliağa	2697589	3880682		4
+Güre Liman Cafe and Bistro	Rıhtım Cad no 2, Edremit	2688116	3958558	2	9
+Limon İçli Köfte ve Meze	Fecri Ebcioğlu Sk. No21/A, Beşiktaş	2901969	4107338	1	9
+Limak Thermal Boutique Hotel	Sıcaksu Cad. No:1 D:3, Termal	2917567	4060523	4	9
+Limak Eurasia Luxury Hotel	Şht. Sinan Eroğlu Cd No:5, Beykoz	2909757	4109196	4	9
+Lims Bona Dea Beach Hotel	Atatürk Blv, Kemer	3055669	3661466	4	9
+Limak Lara De Luxe Hotel & Resort	Yaşar Sabutay Bulv No:46, Aksu	3088114	3685642	4	9
+Liman Hotel Gümüslük (Adult only)	5120. Sk No 52, Bodrum	2723596	3705459	4	4
+Garanti BBVA Alsancak Liman Subesi	Atatürk Caddesi 432, Konak	2714726	3843908	12	9
+Limon Buryan Kebap ve Pide Evi	Pelitli Yolu uzeri No: 165, Gebze	2943231	4085279	1	9
+Acar Muhendislik Sanayi ve Ticaret Limited Sirketi	Nazif Balkan Cd. 57/1 A, Lüleburgaz	2736329	4139268		9
+Tekirdag Limani Veteriner Sinir Kontrol Noktasi Mudurlugu	Gazi Hasan Paşa Cd. No:114 Kat:1-4, Süleymanpaşa	2748728	4094336		9
+Cakirlar Matbaacilik Ambalaj Sanayi ve Ticaret Limited Sirketi	İkitelli Organize Sanayi Bölgesi Suleyman Demirel Bulvarı kısım, Başakşehir	2879643	4107410		9
+Limonkale	Hisariçi Mah. Ehmedek Sk. Nr:20, Alanya	3199279	3653634	2	9
+Liman	Kılıçali Paşa Mahallesi, Meclis-i Mebusan Sok. O2 Blok No:8 D:102, Beyoğlu	2898749	4102819	1	9
+Lima	Attila İlhan Cd. No:8, Ataşehir	2911376	4098355	6	9
+Lime Alaçatı	Bahçelerarası Mah. Şehit Binbaşı Ali Resmi Tufan Sok, Pazaryeri Katı, Balçova	2706763	3839984	1	9
+Limonaia Hotel	12500. Sk. No:1, Çeşme	2637360	3827724	4	4
+Liman Restoran	Edremit Çarşısı Yeni Camii Yanı , 65170 Edremit/Van	4326248	3842560	1	9
+Limon Pansiyon	Ataturk Mah. 21 Sk. No:10 Eskifoça İzmir	2675001	3866271	4	9
+Liman Restaurant	Yalçınkurt Apt. No:142/A, Adnan Menderes Blv, Yenişehir	3458259	3677705	1	9
+Liman Restaurant	İskele Cad./yalı Sok No:17, Mudanya	2879713	4039347	1	9
+Limon Cafe	İstanbul Cd. No:38 z10, Lüleburgaz	2735509	4140476	2	9
+Liman Cafe	Fatih Cd. no 3, Edremit	2674372	3956656	2	9
+Liman Cafe	Zübeyde Hanım Cad Erdek Limanı	2779138	4039501	2	9
+Edirne Limon	Lozan Caddesi 32/1, Edirne	2653250	4165757	2	9
+Limon Datça	702. Sk. No: 3, Datça	2767026	3675315	4	4
+Liman Petshop	Sunset, 15. Sk. No:3 D:242, Konyaaltı	3061439	3685397	33	9
+Limon Çiçeği	1407. Sk. No:2, Muratpaşa	3071700	3688115	2	4
+Cafe Limon	Barbaros Sk. No:12, Bakırköy	2887575	4098901	2	9
+Liman Köftecisi	Neyzen Tevfik Cd. 180/2, Bodrum	2742172	3703396	1	9
+Lima Klinik	LİMA KLİNİK CUMHURİYET MAH. ŞEFTALİ İRİMİ SOK: LİMA KLİNİK CUMHURİYET, Milas	2778887	3730740		9
+Liman AVM	bandırma	2798116	4034376	19	4
+Cafe Limola	Dereboyu Cd. No:56, Küçükçekmece	2880655	4103800	2	9
+Cafe Limosa	Turgut Özal Millet Cd. No162, Fatih	2893019	4101730	2	9
+Liman Uykuluk	Karaağaç Cd No:96, Beyoğlu	2894256	4105301	1	9
+Limma Restaurant	Büyükdere Cd. No:96/A, Şişli	2900666	4106785	1	9
+Limandere Kavurmacısı	Mareşal Fevzi Çakmak Cd. No:32 D:B, Sarıyer	2899046	4116762	1	9
+Limoni Kafe	Kumru Sk No:16, Gemlik	2915731	4043093	2	9
+Limonita Club	Sarıkanarya Sokak 14/2, Kadıköy	2909654	4097564	2	9
+Limon Süpermarket	Abdullah Gül Blv No:188, Atakum	3625544	4133525	17	9
+Liman Lokantası	Eski Yağcılar Sk. No:18, Giresun	3838501	4091782	1	9
+Liman Restorant	Pazar Liman Restorant	4090543	4118172	1	9
+Liman Balık Restaurant	Ataturk Mah, Aşıklar Cd. No:11, Foça	2675355	3867002	1	9
+Ayvalık Liman Baskanlıgı	Belediye Sokak 5, Ayvalık	2669138	3931830		9
+Liman Büfe Enez	Liman Cd. No:1, Enez	2605503	4069537	33	9
+Marmaris Liman Başkanlığı	Kordon Cd. No:2, Marmaris	2827337	3685152		9
+Fethiye Liman Başkanlığı	Karagözler Cami, Fevzi Çakmak Caddesi 83, Fethiye	2910504	3662193		9
+Finike Liman Başkanlığı	Şerbetçi Blv. No:59, Finike	3014756	3629436		9
+Ayvalık Tost liman	Bayrakçı Apt, Konyaaltı	3061700	3685281	3	9
+Lime Butik Otel	229. Sk. No:106, Kumluca	3046759	3629874	4	4
+Kemer Liman Başkanlığı	Yalı Cd. No:7/B, Kemer	3057117	3659910		9
+Liman Boutique Otel	Münir Özkul Liman Cd, Kemer	3056709	3659991	4	9
+Limon Montessori Anaokulu	2054. Sk. No:38, Muratpaşa	3077139	3685032	10	4
+Barış Liman Sitesi	408. Sk, Güzelbahçe	2686564	3837311		4
+Otel Vesta Liman	1475 Sokak, Liman Cd. No:3, Konak	2714626	3844082	4	9
+Bodrum Liman Başkanlığı	Müftü Yakup Önes Cd, Bodrum	2742931	3703328		9
+Limoon Cafe&Restaurant	Cafer Paşa Cd. No:10, Bodrum	2741796	3703399	1	9
+Limbo Coffee & Breakfast	356. Sk. 76/A, Akhisar	2781767	3891542	2	4
+Mudanya Liman Baskanligi	Halitpaşa Cd. No:81, Mudanya	2888715	4037521		9
+Limon Gayrimenkul Denizli	Limon Gayrimenkul, 51. Sk. No:23 kat 1 daire 2, Merkezefendi	2904461	3777832		9
+Lima Davet & Balo	Merkez Cami Sk. NO:6/C, Avcılar	2872013	4097874		9
+Limon Kahvaltı - Galata	Tatar Beyi Sk. no:19, Beyoğlu	2897544	4102609	1	9
+Galata's Liman Meyhane	Mumhane Cd. No:23, Beyoğlu	2897785	4102391	1	9
+EkŞİ LİMon BeŞİKtaŞ	Akmaz Çeşme Sk. No:9, Beşiktaş	2900618	4104364		9
+Liman Cafe and Lounge	İstinye Cd. No:6, Sarıyer	2906017	4111393	1	9
+limon cave house	Tahir Bey Sk. No:75, Ürgüp	3486332	3862144	4	9
+Kocaeli Liman Baskanlıgı	Sahil Caddesi 26, Körfez	2973433	4077227		9
+Şile Liman Başkanlığı	Kayıkhane Sk. No:7, Şile	2960951	4117926		9
+Limos Cafe Mutfak	Şht. Hakan Turan Cd. No:5 A, Keçiören	3286161	3999783	2	9
+Liman Cafe Bistro	Misafir Sk, Akçakoca	3112277	4108939	2	9
+Ereğli Liman Başkanlığı	İstasyon Cd. No:14, Ereğli	3140965	4129013		9
+Botaş Liman Başkanlığı	28/1, Ceyhan	3594955	3689165		4
+Limon da Cafe	Vatan Cd. No:24B, Atakum	3623701	4135098	1	9
+Buyuk Liman Hotel	Turgut Işık Caddesi 72, Amasra	3238740	4174581	4	9
+Badaypet Petrol Limited Şti.	Mardin Bulvarı 1, Artuklu	4074069	3732237	14	9
+Ayvasıl Liman Restaurant	Ataturk Bulv, Giresun	3837659	4091371	1	9
+Limni Gölü-Zigana	Zigana Köyü, Köse	3941283	4061051		9
+Liman Çay Evi	Gümrük Sokak No:1, Tirebolu	3881494	4100760	2	9
+İmroz Liman Cafe &Pansiyon	Kuzulimanı Caddesi 119, Gökçeada	2594676	4022034	2	9
+Limaniçi Cafe & Butik Pansiyon	Süleyman Sakallı Cd No:27/58, Ayvacık	2660347	3954626	4	9
+Cunda Limon Butik Otel	Mithat Paşa Cd, Ayvalık	2666100	3933501	4	9
+Enez liman ada balık	"Enez Sahili, Keşan"	2605510	4069558	1	9
+Liman Restaurant Omerin Yeri	Yat Limanı, Barbaros Cd. No:25, Marmaris	2827388	3685024	1	9
+Belfast Irish Pub Liman	Atatürk Blv. NO: 265 A, Konyaaltı	3061563	3685043		9
+Antalya Konyaaltı Liman Mahallesi	Konyaaltı liman Mah	3061282	3684905		9
+Adrasan Limon Apart Evleri	Deniz Cd. No:244, Kumluca	3045460	3630644	4	9
+Limak Limra Hotel & Resort	Sahil Cd. no:11, Kemer	3057716	3656782	4	9
+Erdemli Bi Limon Cafe	Erdemli	3432027	3660538	2	4
+Lime Restaurant Lounge & Beach	Sarmaşık Sk. 80/1, Manavgat	3139129	3677491	1	9
+MADO Bandırma Liman Avm	Atatürk Cd, Bandırma	2798133	4034369	2	9
+MediaMarkt Bandırma Liman AVM	2/1 Gönen Yolu Caddesi, Bandırma	2798113	4034384	33	9
+Limon cafe fast food	Peştemalcı Caddesi 39, Süleymanpaşa	2751041	4097683	2	9
+Ayfa Tarım Urunleri Limited Sti.	Turan Özek Caddesi 16A, Karacabey	2835620	4021387		9
+LAST TEKSTİL San. ve Dış Tic. Limited Şti.	Mahmutbey Mahallesi 2650. Sokak No:22 Mia Plaza, Bağcılar	2882257	4105356		9
+Limon Pide Kebap Evi	Selmani Pak Cd. No:22, Üsküdar	2901689	4102538	1	9
+Yalova Bölge Liman Başkanlığı	Yalı Caddesi No:64, Yalova	2928061	4065848		9
+Zonguldak Bölge Liman Baskanligi	Ömer Karahasan Sk No:3, Zonguldak	3178840	4145789		9
+İskenderun Bölge Liman Başkanlığı	Beş Temmuz Cd. No:43, İskenderun	3618177	3659043		9
+Mardin Liman Emlak Danismanlik	KÜLTÜR APARTMANI, Işık Cd. NO:24/18, Artuklu	4071635	3732667		9
+Ayisigi Liman Kafe ve Restoran	liman mevkii, Abana	3402051	4197943	1	9
+Limak Arcadia Sport Resort Hotel	İskele caddesi No:12, Serik	3105403	3685314	4	9
+Limak Atlantis Deluxe Hotel and Resort	20. Sok No:10, Serik	3108828	3684332	4	9
+Limak Lara De Luxe Hotel Resort	Lara Turizm Yol, Muratpaşa	3079950	3685993	4	9
+KolunSag Muflon Sanayi Limited Sirketi	3113.Sokak No: 2, Esenyurt	2862821	4105905		9
+Limousine Plus-Luxury Chauffeur Service	Kaptanpaşa Mh, Reis Sk. No:33, Beyoğlu	2896529	4104172		9
+Denizli Limit Özel Öğretim Kursu	Çalışkan İş Merkezi, Gazi Mustafa Kemal Blv. No:135, Merkezefendi	2908656	3777522	10	9
+GenÇLer Teknolojİ İNovasyon LİMİTed ŞİRketİ	Karatay	3254296	3786540	33	4
+Limhona Garden Kır Düğün Salonu	Balaban sokak no10, Yıldırım	2915247	4017527		9
+MMK Metalurji Sanayi Ve Liman Işletmeciliği A.Ş.	Özerli Mah. Alparslan Türkeş Bulvarı No.346 -91, Payas	3620782	3678233		9
+Samsun Limit Özel Öğretim Kursu	145. Sk. No:10/c, İlkadım	3633393	4128783	10	4
+Akçaabat Liman Aile Çay Bahçesi	Akçaabat Limanı	3956549	4102585	2	9
+Fethiye Limit Sosyal Etkinlik ve Gelişim Merkezi	No:, Baha Şıkman Cd. No:27, Fethiye	2912705	3662191	10	9
+Limontepe Saniye Hasan Saray Ortaokul Santiyesi	9600. Sokak 4, Karabağlar	2710523	3837899	10	9
+Parma Reklam Sanayi Ticaret Limited Sirketi	Belediye Cd. No:54, Salihli	2813464	3848463		9
+Oerlikon Balzers Kaplama Sanayi Ve Ticaret Limited Sti	NOSAB No16/A Ihlamur Caddesi, Nilüfer	2892751	4024376		9
+Maktem Makina Sanayi ve Ticaret Limited Sirketi	Kıbrıs Şehitleri Cd. 63/A, Osmangazi	2906599	4019442	33	9
+Telsa İletişim Ticaret ve Sanayi Limited Şirketi	D100 karayolu Cumhuriyet mh İstanbul Qutlet Park İş merkezi Kat 4, Büyükçekmece	2863169	4101812	33	9
+Zeria Tekstil Sanayi ve Dİs Ticaret Limited Sti	M.nesih Özmen Mahallesi Fatih Caddesi Yildirim Sokak No 21/A, Gungoren - Merter	2888443	4101022		9
+Çalışır Ayakkabi Sanayi ve Ticaret Limited Şirketi	Fevzi Çakmak Mahallesi Aykent Aykent, 10719. Sk. Ayakkabıcılar Sanayi, Karatay	3253831	3792611	33	9
+Liebherr Makine Ticaret Servis Limited Şirketi	17 Katip Çelebi Caddesi, Tuzla	2926989	4087185		9
+Çankaya Plastik Sanayi Ticaret Limited Şirketi	Ağrı Cd. No:114, Sultanbeyli	2930954	4095961		9
+ETS SÜZGÜNLER ELEKTRONİK EŞYA TİCARET LİMİTED ŞİRKETİ	YUKARI ZAFERİYE MAH. ÖNDER CAD. SARAÇOĞLU APT. SİT. NO:7A KEŞAN/EDİRNE	2663210	4085180	33	9
+Limon Ağacı Restoran Kadınlar Denizi Cafe & Bar	Muharrem Candaş Sokak 8, Kuşadası	2724359	3784454	2	9
+Biga Mavi Cam Sanayi Ticaret Limited Şirketi	27 sokak no 18, Biga	2725202	4023763		9
+Üçsan Plastik ve Kalıp Sanayi ve Ticaret Limited Şirketi	Millet Cd. No: 16, Silivri	2810418	4107294		9
+Sena Bant Ve Ambalaj Ticaret Sanayi Limited Sirketi	Revani Çelebi Sokak 2, Fatih	2895683	4101606	33	9
+Atakon Mimarlik-Muhendislik-Gayrimenkul Degerleme Limited Sirketi	Mehmetcik Sk. No:37/2, Selçuklu	3247976	3787477		9
+Ertaş Raf Sistemleri Sanayi Ticaret Limited Şirketi	Turgut Özal Caddesi 47, Çayırova	2937988	4085821		9
+VEGA Seviye ve Basınç Ölçüm Cihazları Ticaret Limited Şti.	Y. Dudullu Mahallesi Barbaros Caddesi Şerifali Çiftliği No:12, Ümraniye	2915133	4100216		9
+Tecer Metal Sac Sanayi Ticaret Limited Sirketi	SOK NO : 19 A BLOK 101, Ümraniye	2916190	4100620		9
+BMS Mobilya Dekorasyon Sanayi ve Ticaret Limited Sirketi	Atatürk Cd. No:41/B, Sancaktepe	2919709	4100814	33	9
+HHS Otomatik Kapı Sanayi ve Ticaret Limited Şirketi	Erenler Merkez Mahallesi 1210 Sokak No:12	3040699	4074448		9
+Aydinogullari otomotiv & emlak aracilik hizmetleri limited sirketi	29.ekim caddesi 1515.sok aydin apt alti AYDİNOGULLARİ OTOMOTİV, Ağrı	4305309	3971680		9
+Annaclar Gıda Tem Mad Mak Hizm Teks Limited Sti	Papatya Sokak 14, Osmangazi	2907273	4027191	1	9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+ByOguzFurniture Orkun Dekorasyon Mobilya Sanayi ve Ticaret Limited Şirketi	Şen Sk. No:3 / A, Ümraniye	2914852	4101319	33	9
+Ali Alevcan İnşaat Gıda Sanayi Ticaret Limited Şirketi	Mabet Sokak 15A, Sultanbeyli	2929806	4094051		9
+Liman Balıkçılık ,Manisa balık pişirici,Manisa günlük balık satıs	8 Eylül Cd. 172/ A, Yunusemre	2741523	3861305	1	9
+GENÇLER PET. ÜRÜ. VE OTO. SANAYİ TURZ. TAAH. TİCARET LİMİTED ŞİRKETİ	Dağbeli Beldesi Mahallesi ( Ada:-, Pafta:-, Parsel:2176 ), DÖŞEMEALTI	3050666	3721984	14	9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+H&lime	İmrahor Cd. No:16, Beyoğlu	2894658	4105399	2	9
+Liman Restoran	Demirköy	2802940	4188971	1	4
+LİMnİ BalikÇIsi	Aşıklar Cd. no:3, Foça	2675429	3866920	1	9
+Liman Market	Şerbetçi Blv, Finike	3014716	3629515	18	9
+Limis Otel	No: 129, Gökçeada	2570505	4012214	4	4
+Limon Cafe	Mühürdar Cd. 53/3, Kadıköy	2902339	4098875	2	9
+Liman Cafe	Liman Girişi, Samandağ	3591638	3612699	1	9
+Liman Cafe	Hürriyet Cd, Bulancak	3821938	4093878	2	9
+Limon Eczanesi	Atatürk Cd. No:116 D:C, Çerkezköy	2799780	4129443	7	9
+Limon Eczanesi	D:No:71, Körfez, Kurupelit Cami, Atakum	3623190	4136224	7	9
+Limon Hotel	Köçek Mustafa Cd. No:38, Fethiye	2910493	3667044	4	9
+Limopol Gayrimenkul	Cumhuriyet Mah. Atatürk Cad. 89. Sk. No:1/A, Fethiye	2911116	3662209		9
+Liman Concept	Akdeniz Bulvarı 310, Konyaaltı	3059743	3684251	33	9
+Limon Apart	Şevket Akıncı sok No:15, Ula	2832285	3705762	4	9
+Limon Müzik	İsmet İnönü Bulvarı 226A, Yenişehir	3461047	3678521	33	9
+Limon Bar	Bozkurt Sk. No:10/A, Kuşadası	2725885	3785984		9
+Tarsus Limit	Caminur Mahallesi İsmetpaşa Bulvarı No:23 İç Kapı No:301, Tarsus	3489448	3691574	10	9
+LİMON Anaokulu	6783. Sokak 41, Çiğli	2707901	3848976	10	9
+Kırkpınar Limited Sti	Anadolu Caddesi 886, Çiğli	2705933	3849699		9
+Liman Psikoloji	1404. Sk. No:5 Daire:2, Konak	2714986	3842970		9
+Lime Club	1649. Sokak 13/b, Bayraklı	2715408	3846763		9
+Pide LIMANI	"Zeytinpark İş Merkezi, 23 Nisan Blv. No:79/8", Milas	2779180	3731140	1	9
+Limon Bisiklet	Kolordu Cd. 42/A, Süleymanpaşa	2751292	4098073	33	9
+ZETLEX Limited ŞTİ	MEHMET AKİF ERSOY MAHALLESİ.1823.SOKAK. NO:1 Kat:1 DAİRE:4 (KILIÇ, Esenyurt	2866541	4101828		9
+TABSAN LimitedŞTİ	Hadımköy Mahallesi Alparslan Sokak no:16/3 Arnavutköy/İSTANBUL	2864377	4114555	33	9
+Kahve Limanı	Trump Towers, Mecidiyeköy Yolu Caddesi 12, Şişli	2899235	4106845	2	9
+Limon waffle	Onurel Sokak 5A, Odunpazarı	3051161	3976408	2	9
+Limon Bazaar	Yüksel Cd. No:8, Çankaya	3285590	3991920	33	9
+Limak Holding	Hafta Sk. No:9, Çankaya	3287109	3989663		9
+Lim Kuyumculuk	Aydın Yuva Apartmanı, Aydın Sk. No:16 -A, Kadıköy	2908430	4096244	33	9
+Tayyare Limanı	Rasim Betir Paşa Blv. No:3 Kat:3 Daire:8, Düzce	3116358	4084388	4	9
+Lima Shore	Cengiz Topel Cd. No:2, İskenderun	3615557	3659197	2	9
+Limit Pub	Öğretmen Taliha Genç Sk. No:36, Artvin	4181808	4117964		9
+Gelibolu İç Liman	Belediye Cd. No:17, Gelibolu	2667140	4040597	21	9
+Gökçeada Limnos Otel	Gizli Liman Mevkii, Gökçeada	2568936	4012547	4	9
+Çanakkale Liman Başkanlığı	Çanakkale	2640381	4015092		4
+Paşa Müdavim Liman	Eski Balıkhane Sk. No: 7/1, Çanakkale	2640167	4014992	1	9
+Bergos LİMAN Konukevi	BALABANLI (SOKAKAĞZI), Ayvacık	2640476	3960117	1	9
+LimonH2O Locanta	Atatürk Caddesi 64B, Fethiye	2911206	3662199	1	9
+Alanya Liman Başkanlığı	İskele Cd. No:96, Alanya	3199820	3653689		9
+Lima Veteriner Kliniği	Milli Egemenlik Cd. 30 D, Mezitli	3453254	3674523	5	9
+Limontepe Cem Evi	Limontepe/İZMİR, Karabağlar	2709876	3837785		9
+Limon Gümüşlük Restaurant	Kardak Sk. No: 7, Bodrum	2723612	3705943	1	9
+Tmo Liman Silosu	Tmo Sube Silo, Konak	2716109	3844186		9
+Lime Cafe & More	Milas	2755178	3719012	2	4
+LİMa Spor Kafe	Şen Irmak Sk. No:28 D:30, Söke	2741400	3775340	2	9
+Bandırma Liman Petshop	Bandırma liman avm	2798122	4034400	33	9
+Limit Kurs Bandırma	Şht. Hakan Palabıyık Cad. 15a, Bandırma	2794722	4034217	10	9
+Limit Kurs Bandırma	PAŞAKENT MAHALLESİ ŞEHİT HAKAN PALABIYIK CADDESİ NO:15A, Bandırma	2795423	4034400	10	9
+Otega Tarım Limited Sti	8. Cadde 1, Odunpazarı	2831566	4001296	33	9
+Tekirdağ Liman Başkanlığı	Süleymanpaşa	2751871	4097741		4
+Kıyıköy Limon Otel	Yasemen Sokak No/5, Vize	2808614	4163339	4	9
+Kahve Limanı Galata	Şahkulu Sokak 6A, Beyoğlu	2897362	4102615	2	9
+Liman Cafe & Nargile	1409. Sk. No:27, Sultangazi	2889138	4109710	2	4
+Aden Çorba Limanı	Abdi İpekçi Cd. No:81, Bayrampaşa	2891224	4103831	1	9
+Limon Nail Bar	Aykaç Plaza, Abide-i Hürriyet Cd No:203, Şişli	2898742	4106427	33	9
+Limanda Balık Restaurant	No 118/A Yenimahalle, Yeni Mahalle Cd, Sarıyer	2906070	4117099	1	9
+Limit Kurs Uşak	Acun Sk. No:20 Kat:1, Uşak	2940335	3867511	10	9
+ERAT OTOMOTİV SAN TİC Limited ŞTİ	fatih mahallesi derince Sokak no:11/1, Selçuklu	3249724	3790379	33	9
+Agrofen Tarımsal Limited Sti	İlbey Güneş Caddesi 28, Yüreğir	3533891	3698659	33	9
+Gemlik Liman Baskanlıgı	İstiklal Caddesi 98, Gemlik	2915512	4042404		9
+Tuzla Liman Baskanlıgı	Tersaneler Caddesi 24, Tuzla	2927894	4083242		9
+Liman Pub & Bistro	Ankara Cd. 183 A, Pendik	2923720	4087738		9
+Liman Balık Izgara	Şehit Sedat Pelit Parkı, İznik	2970884	4042357	1	9
+Ucas Limited Sirketi	İmes Bulvari, İMES OSB No:6, Dilovası	2957333	4082977		9
+Limit Eğitim Kurumları	Siirt	4194133	3793423		4
+Liman Pasta and Cafe	Köprübaşı 33. Sk. No:2, Çorum	3494243	4056864	33	9
+Samsun Liman Başkanlığı	Sahil Caddesi 9, İlkadım	3633454	4129160		9
+Limitless Fight Academy	Konaklar Mah. Hürriyet Cad, Taflan Sk. No:10 D:A, Ortahisar	3978218	4099127	24	9
+Limak Enerji Uludağ Elektrik	Nilüfer Agora Çarşı	2898309	4021486		9
+Lime Beach Club Gocek	Club Marina Büngüş Koyu, Fethiye	2893035	3675072		9
+Liman Emlak ve Gayrimenkul Danışmanlığı	Abdi Kilit Residence, 20. Sk. No : 16/3 D:3, Konyaaltı	3061552	3685467		9
+Lime Tree Houses Bungalov	4032 sok no 5, Kemer	3056342	3671638	4	9
+MKM Yatırım Gayrimenkul Limited	43. Sk. N:10/C, Akhisar	2783524	3892308		4
+Irtem Tarım Makineleri Limited Sti	Kahya Mah, Hayrabolu	2711146	4120906		9
+Sultangazi Limit Kurs Merkezi	P Cd. No:1/1 Kat:2 - İç Kapı No:3, Sultangazi	2886176	4110526	10	9
+Pasa Limani Uskudar Sahil	Paşalimanı Caddesi 56, Üsküdar	2902476	4103377	2	9
+Limon Ağacı Çocuk Akademisi	Karadolap mah, Yeniyol Sk. no1/1, Eyüpsultan	2893890	4107558	10	9
+Kutru Insaat Limited Sirketi	Kıbrıs Şehitleri Caddesi Adliyeciler Sokak Adliye İşhanı Kat : 3 No :, Odunpazarı	3051888	3977075		9
+Şeneller Sigorta Limited Şirketi	Marulcu Mahallesi, Kadınana Cd.(Ambaryolu Cd.) Açıkgözoğlu Sk., Afyonkarahisar	3054171	3875476		9
+Trabzon Limit Eğitim Kurumlari	Zorlu Grand otel yanı, Hüseyin Kazazoğlu Sk, Ortahisar	3972845	4100563	10	9
+TD Metal and Ahsap Limited Sirketi	Hürriyet Cd. No:688, Kepez	3061123	3689729	33	9
+Apollon Alcohol Center - Limanyolu Şube	Adnan Menderes Blv. No:139 AA, Didim	2725574	3737310	33	9
+NKD Gayrimenkul Ticaret Limited Şirketi	Nkd Gayrimenkul Dan.İnş.Tic.Ltd.Şti, Atatürk Cd. No:61 D:3, Bodrum	2724297	3705310		9
+Golteks Petrol Kimya San Ve Ticaret Limited Sti	Biga Organize Sanayi Bölgesi	2707745	4032209	33	9
+3S Medikal Ticaret Limited Şirketi	Bornova	2718114	3843146	6	4
+Bakirkoy Limit Ozek Oegretim Kurumu	Beyaz Zambak Sk. No:14, Bakırköy	2887659	4097796	10	9
+Limel Elektrik İnş Mühendislik San Ve Dış Tic Ltd Şti	618. Sokak 3H, Nilüfer	2892675	4020989	33	9
+Nitelik muhendislik insaat ve gida san tic Limited sti	Akalar mah balkan Caddesi no 11/1 merkez, Kirklareli	2722524	4173644		9
+Masal Liman Haliç Düğün Salonu	Bactar Sk. No:5-7 Kat:4, Beyoğlu	2895083	4104050		9
+BURSA INOVASYON BİLİŞİM HİZMETLERİ LimitedŞTİ	Fulya Büyükdere Caddesi No 74 Torun Center Kat 12 Şişli / İSTANBUL	2899825	4106557		9
+Liman Restaurant Aile Kır Bahçesi	Alparslan Türkeş Caddesi 5/1, Nallıhan	3166282	4008725	2	9
+Yeni Liman Restaurant Balıkhane Bolu	Ankara Bolu Yolu D.100 16 Km. Rüzgarlar Köyü Mevkii	3180393	4073334	1	9
+Akkelle Elektronik Sanayi ve Ticaret Limited Sirketi	Yeni Mahalle 516 Sokak Dağıstan Apt.No:16/5, Finike	3014636	3630415		9
+Limon Agaci Ozel Egitim ve Rehabilitasyon Merkezi	1055/1. Sk. Fatma Günsev Sitesi No:2A, Muratpaşa	3071501	3689739	10	9
+Mersin Taşımacılık Sanayii Ve Ticaret Limited Şirketi	Mersinli Ahmet Caddesi 113, Akdeniz	3463171	3682079		9
+Panorama Sigorta Aracılık hizmetleri limited şirketi	4571. Sk. No:16 A D:1, Torbalı	2736293	3815022		4
+Comertler Otomotiv Sanayi ve Ticaret Limited Sirketi	7414 Sokak No:11 5.Sanayi Sitesi, Pınarbaşı Sk, Bornova	2727684	3843900	27	9
+Ozkar Motosiklet Sanayi ve Ticaret Limited Sirketi	1504. Sk. No:71, Efeler	2782107	3784259		4
+Iskar Tarim Petrol Hayvancilik Limited Sirketi	Cumhuriyet Cd. No:86/A, Karpuzlu	2783520	3755808	33	9
+Bluelife Akvaryum Sanayi ve Ticaret Limited Şirketi	Aydınlar Sokak 27A, Küçükçekmece	2880019	4100349	33	9
+Yıldırım Gıda Insaat Turizm San Ticaret Limited Sti	Malazgirt Sokak 26, Başakşehir	2874878	4107725	33	9
+Agrovet İlaç Sanayi Ticaret Limited Şirketi	Ziyapaşa Mahallesi Kıyıboyu Cadddesi, 67132. Sk. No:4/A, Seyhan	3532451	3700896	33	9
+Schwarz Endüstriyel Ürünler Ticaret Limited Şirketi	Macun mahallesi Batı Bulvarı ATB iş merkezi G/blok no:157, Yenimahalle	3276147	3994939		9
+Schwarz Endüstriyel Ürünler Ticaret Limited Şirketi	Macun mahallesi Batı Bulvarı ATB iş merkezi G/blok no:157, Yenimahalle	3269239	3998927		9
+Bimsan Endüstri Sanayi ve Ticaret Limited Şirketi	Milli Egemenlik Cd. No:9, Körfez	2977251	4076865		9
+Akgul Celik End. Hiz. San. Ticaret Limited Sti.	Sultan, Gebze	2945778	4080883	4	9
+Kafemar Gıda Sanayi Ticaret Limited Şirketi	Soğukpınar, Bilim Sk, Sogukpınar mah, Adnan Kahveci Cd. No:4, Çekmeköy	2923403	4102147		9
+İlkgirişim Sigorta Aracılık Hizmetleri Limited Şirketi	1865. Sk. No:1, Yenimahalle	3271748	3996770		4
+Ürmaksan Mak. İnş. Taah. San. Ticaret Limited Şti.	Uluyol Caddesi 19, Erenler	3040162	4073982		9
+Multitech Teknoloji Sanayi ve Ticaret Limited Şirketi	Turgut Özal Astor Plaza 1467/1. Caddesi No:42 J, Yenimahalle	3272887	3999440		9
+Belmes Elektronik Medikal Sanayi Limited Şirket	Bayrak Sk. No:48, Keçiören	3286227	3999325	33	9
+Bayram Otomotiv Ticaret Limited Şti. - Peugeot Bayii	Anadolu Bul, Ortahisar	3974902	4097446	33	9
+Scorpion Limited Pvc & Cam Balkon Aksesuarları	Mehmet Akif Ersoy Cd. No:89, Ortahisar	3979855	4098872		9
+Oztek Otel Ekipmanlari Sanayi Ticaret Limited Sirketi	1248. Sk. No:16, Konak	2716374	3842631	1	4
+SEMAH Kagit Rulo Sanayi ve Ticaret Limited Sirketi	Kumbaracı Yokuşu Sok. No:4/A, Beyoğlu	2897844	4102716	33	9
+Agt Bilgi Sistemleri Ve Teknolojileri Ticaret Limited Şirketi	Vadi Caddesi 166, Esenler	2887211	4107086	33	9
+Odul Reklam Hizmetleri Ith.Ihr.Sanayi ve Ticaret Limited Sirketi	Gürsel Mahallesi Nurtaç caddesi, Yeşiltepe Sokağı No:38, Kağıthane	2897163	4107427		9
+SaĞLam ZÜCcacİYe (D.T.M. Trade Limited Company -AfyonkarahİSar)	Kurtuluş Caddesi 107A, Afyonkarahisar	3054682	3875071	33	9
+Orta Asya Makine Sanayi Ticaret Limited Şirketi	Karahisar Sk. No:10, Selçuklu	3260037	3797771		9
+Hasado Spor Malzemeleri Sanayi ve Ticaret Limited Sirketi	Çamlıca Mah. Anadolu Blv Timko Sokak 20 V/6, Yenimahalle	3277284	3994955	33	9
+Solpro Danismanlik Kimya Sanayi ve Ticaret Limited Sirketi	Kaynarca Cd. No:48, Pendik	2928625	4089714		9
+Duzkent Yapi Gayrimenkul Pazarlama Ticaret Limited Sirketi	Düzce Akçakoca Yolu 74D	3116661	4085503		9
+Ege Çelik Halat Hırdavat Sanayi ve Ticaret Limited Şirketi	Yenişehir Mah. 1145/7 Sok. No:3U, Konak	2716677	3842603	33	9
+Orbey TaahhÜT İNŞAat GayrİMenkul Sanayİ TİCaret LİMİTed ŞİRketİ	Atatürk Bulvarı 48D, Çorlu	2780064	4115641		9
+Akarpınar Teknik Tesisat İnşaat Malzeme Ticaret Limited Şirketi	Tersane Cd. No:115 D:E, Beyoğlu	2896995	4102412	33	9
+Başak Bilgisayar Büro makineleri sanayi ticaret limited şirketi	Ticaret Caddesi 121A, Esenler	2887328	4106990		9
+GDM Genel Değirmen Makine Sanayi ve Ticaret Limited Şirketi	Lalehan Cd. No:65, Selçuklu	3261150	3796269		9
+Esc Muhendislik Teknik Proje Insaat Taahhut San Ticaret Limited Sti	60075. Sokak 4, Seyhan	3531237	3700158		9
+Kulutaş Beton Ürünleri İnşaat Sanayi ve Ticaret Limited Şirketi	Kulu	3304828	3905837		4
+Tam Mutfak Mobilya Aksesuar Sanayi ve Ticaret Limited Sirketi	Demokrasi Blv. No: 16/1, Şahinbey	3739796	3705668	33	9
+SRC Reklam Hizmetleri Elektrik Elektronik Sanayi Ticaret Limited Sirketi	Okçu Musa Cd. Menevşe İş Merkezi No:22/58, Beyoğlu	2897184	4102625	33	9
+Mehmet Yatir Petrol Urunleri Day Tuk Mall Ticaret Ve San Limited Sti	Çifteler Han Yolu 34	3103962	3937972	33	9
+Abba Mobilya Proje Tasarım Dekorasyon Sanayi ve Ticaret Limited Şirketi	3. Cd. Mobilyacılar Sitesi No:216, Ümraniye	2915603	4100914	33	9
+Murat Ozer Metal Ev Gerecleri Sanayi ve Ticaret Limited Sirketi	Çelebi Sk. no:3, Serdivan	3037831	4077018	33	9
+Net Power Jeneratör Enerji ve Güç Sistemleri Sanayi Ticaret Limited Şirketi	Hadımköy-İstanbul Caddesi 45A, Büyükçekmece	2863192	4108942		9
+3 Ler Elektrik Muhendislik Mim Insaat Sanayi ve Ticaret Limited Sirketi	Kervan Geçmez Sk. Dilan Sitesi No:9/A, Şişli	2899559	4106746		9
+Komur Limanı	Değirmendüzü Köyü, Gelibolu	2651083	4045535	31	9
+Limon Emlak	Savaş Sk. No:8/A, Maltepe	2915419	4091889		9
+Limon Cafe	Ayvalık Cd	2665746	3933271	2	9
+Yeniköy Liman		2616381	3994048		3
+Yeşil Liman	Unnamed Road, Ayvacık	2628633	3948571	31	9
+Villa Limon	Bezirgan Road, Kaş	2942130	3626773	4	9
+LİMAN Eczanesi	Deniz Caddesi, Konyaaltı	3061938	3685404	7	9
+Liman Sitesi	47. Sk, Konyaaltı	3060518	3684773		3
+Limonlu İlkokulu	İstiklal Cd, Erdemli	3423666	3655384	10	9
+Limon Tantuni	Cumhuriyet Cd. No:23, 06830, Gölbaşı	3280958	3978924	1	9
+Limon Tantuni	Bağlar Cd. NO:71/D, Serdivan	3036126	4076275	3	9
+Limon Kafe	Adnan Menderes Blv. No:81, Mezitli	3454999	3675842	2	9
+Limon Optik	Uslu Cd. 27c, Ataşehir	2914249	4098182	33	9
+Steamlab Limited	Aytaş Tarım Ürünleri Sanayi ve Ticaret A.Ş. - Aytas Ethanol, Mümtaz, Gaziemir	2711792	3833149	33	9
+Limonatta Bitez	Pınarlı Caddesi 26, Bodrum	2738341	3703917	2	9
+LİMan İNŞAat	Mithatpaşa Mahallesi Orhan Bağcı Sokak No 2, Gömeç	2683996	3938874		9
+Alsancak Limitsiz	1375. Sk. No:10/A, Konak	2713754	3842917	10	3
+Tural Limited	Atatürk Cd, Buldan	2882799	3804597	33	9
+Asyaport Liman A.Ş.	Süleymanpaşa	2746732	4090142		3
+Limak Enerji	Darülfünun Caddesi 11, Fatih	2896210	4101074		9
+Limit Yayınları	Altunizade Mahallesi Kısıklı Caddesi Aksel İş Merkezi D:No: 35/2, Üsküdar	2904410	4102332		9
+Limit Otomotiv	Çömlekçi Çukuru Sok. No:45 34732, Kadıköy	2906703	4098792	33	9
+Limburg Cafe	Şht. Kamil Balkan Cd. No:8A, Bayrampaşa	2890057	4106092	2	9
+Sonmar Limited	Dikilitaş Mahallesi Emirhan Caddesi 29-A Akyüz Apt. Zemin Kat, Beşiktaş	2900198	4105490		9
+Gönül Limanı	1314. Cd. 38/A D:11, Çankaya	3282634	3988814	1	3
+Limon Sepeti	4. Aydınlık Sk. No:10, Yıldırım	2908939	4018890	2	9
+Lima Vadi	499. Sk. No:13, Çankaya	3288791	3987976	4	3
+Liman Kafe	Tokat	3655665	4033012	2	3
+Limon Fırın	Çekmeköy	2918150	4102578	33	3
+Liman Evleri	Karadeniz Sahil Yolu Yanı, Ardeşen	4098820	4119398		9
+Limbo Kreş	Siteler Blv, İlkadım	3632621	4126358	10	9
+Liman Lounge	61002. Cd, Şahinbey	3736245	3706337	2	3
+Yakakent Liman	Cumhuriyet Caddesi 29A, Yakakent	3550256	4163792	1	9
+Of Liman Restoran	Of Limanı içerisinde	4027714	4095266	1	9
+Cafe limni	Çaykara	4029888	4061976	2	3
+Enez Liman Başkanlığı	Plaj Cd. No:10, Enez	2608288	4072300		9
+Faralya Limon Hotel	Kızılcakaya (Frl) Sokak 11, Fethiye	2912440	3648635	4	9
+Göcek Liman Başkanlığı	İskele Sk No:4, Fethiye	2894277	3675283		9
+Limon Cafe Resturant	İnönü Cad, Konyaaltı	3061973	3688147	1	9
+Liman Mahallesi Muhtarlığı	Boğaçay Cd. No:29, Konyaaltı	3061563	3685198		9
+LİMan Park Otel	Boğaçayı Caddesi 20, Konyaaltı	3061728	3685144	4	9
+Belek Limak Ilkokulu	Belek Limak İÖO, Serik	3105655	3686638	10	9
+Ümmü Limon Anaokulu	2972 Sok No:3, Kepez	3069305	3692764	10	9
+Renama Enerji̇ LimitedŞti.	Yeşilbahçe Mahallesi 1460.Sokak No:9 D:1, Muratpaşa	3072646	3687386		9
+Limonic Mass Media	Atmaca Konakları, Çağlayan Mahallesi 2015. Sokak No:2 Blok : A, Muratpaşa	3076383	3685475		9
+Limonaltı Kır Bahçesi	Yalı Cd. 416/ A, Muratpaşa	3077658	3686430	1	9
+Anamur ISkele Liman	Turgut Reis Caddesi, Anamur	3286754	3607413	4	9
+Anamur Liman Başkanlığı	Anamur	3286650	3606987		3
+Limon Çiçeği Anaokulu	Limon Çiçeği Sokağı No:16, Küçükçekmece	2876910	4099523		9
+Mersin Liman Başkanlığı	Liman Cd, Akdeniz	3463730	3680032		9
+Limit Çiğli YKS	8001. Sk. No:4/a, Çiğli	2706109	3849384	10	3
+Liman Bandırma Balkon	17 Eylül Mah Gönen Yol Cad No:2/1, Bandırma	2798128	4034361	2	9
+Limon Bahçesi Anaokulu	3096 Sokak No:20, Merkezefendi	2902170	3777094	10	9
+Champion Limousine Service	Esen Sokak 6, Şişli	2898269	4106258		9
+Liman Tekel Tobacco	Millet Cd. No:10 D:c, Selçuklu	3248069	3786859	17	9
+Limon Çiçek Evi	Fetih Caddesi 35B, Karatay	3248052	3786261	33	9
+Limon Kuruyemiş Ve kahve	Mermeroğlu Cd. 60 /D, Etimesgut	3263811	3988981	33	9
+Akbasak Limited Sirketi	Karlıdağ Cd. No:55, Yıldırım	2909317	4019405		9
+Limit Yok Ankara	Bağlar Cd. No:173, Çankaya	3287176	3990466	33	9
+Baksan Makina San. ve Tic. Limited Şti.	Velibaba Mahallesi Mimar Sinan Caddesi Velibaba Sanayi Sitesi A3 Blok, Pendik	2926250	4089510		9
+Dpworld Yarimca Limanında	Yarimca, Körfez	2975314	4076449	4	9
+Lima Orman Ürünleri	İstasyon Cd. No:172, Gebze	2941406	4078443		9
+Limani Balık Restaurant	Sancak Sk, Sarıyer	2911213	4123270	1	9
+Limon Evi Anaokulu	Orka Life Sitesi, Yeşilyurt Mh. Galip Erenoğlu Cd. No:59/1A/1, Başiskele	2996939	4071453	10	9
+Limon Ağacı Kreşi	Yunus Emre Sk. No:32, İlkadım	3634586	4127912	10	9
+Mine Fotoğrafçılık San. Tic. Limited Şti.	Sofular Atatürk Caddesi No:2, Merzifon	3546144	4087487		9
+Diamond Liman Hotel	Turgut Işık Cd. No:48, Amasra	3238741	4174578	4	9
+Liman Cafe Restoran	15 Temmuz Şehitler Parkı Arkası, Tunceli	3954082	3907859	2	9
+cansızoğlu limonsuyu yaylası	cansızoğlu limonsuyu yaylası, Trabzon	4009648	4056265	1	9
+Argestar Danismanlik Limited Sirketi	124. Sk. No:18, Urla	2674175	3839207		3
+Limantaşı Plaj Cafe Restaurant	Küçükkuyu Assos Yolu, Ayvacık	2657373	3953923	31	9
+Kaş Lime Soda Apart	Gökseki sokak No:6/2, Kaş	2959648	3620804	4	9
+Tavuk Dünyası Konyaaltı Liman	Liman Mahallesi 32. Sokak No:2B, Antalya	3061507	3685223	1	9
+Limak International Hotels & Resorts	Kemerağzı Mevkii P.K. 34 Lara – ANTALYA, Aksu	3086466	3688095	4	9
+Liman Rent a Car	Dokuz Eylül Mahallesi, Adnan Menderes Havalimanı, Vip Otoparkı, Gaziemir	2714598	3829362		9
+Avni Naili Limboz Camii	Koşu Yolu Cd No:41, Buca	2715125	3838962	8	9
+Mavişehir Limitsiz Eğitim Kurumları	6436. Sk. No:106/A, Karşıyaka	2708575	3847310	10	3
+Yat Limanı Çay Bahçeleri	İskele Mah, Burhaniye	2692786	3948365	2	9
+Pizza Pizza Alsancak LİMAN	Atatürk Caddesi 416, Konak	2714722	3843955	1	9
+Özışık Ticaret Limited Şirketi	1082. Sokak 7B, Konak	2717231	3842896	33	9
+Oypaş Oyuncak Limited Şirketi	Abdal Cd. No:14, Osmangazi	2906730	4018626	33	9
+Hijyentek Medikal Limited Sirketi	Konak mahallesi lefkoşe caddesi Ofis+ plaza Kat 1 d.no 10, Nilüfer	2899256	4021060	6	9
+Digiweb Teknoloji Hiz. Limited Şti.	Konak Mahallesi Barış(120) Sokak No:3/10, Nilüfer	2899219	4021041		9

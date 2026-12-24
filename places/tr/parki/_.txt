@@ -1,0 +1,401 @@
+#2_26_38 2_26_40 2_28_41 2_28_38 2_29_41 2_27_38 2_28_40 2_42_38 2_37_40 2_27_41 2_30_38 2_30_36 2_28_37 2_34_38 2_31_40 2_30_37 2_37_37 2_32_39 2_29_40 2_34_37 2_37_39 2_38_37 2_29_36 2_32_36 2_34_36 2_34_40 2_30_39 2_36_41 2_27_37 2_28_36 2_26_41 2_28_39 2_26_39 2_41_37 2_36_37 2_25_40 2_32_40 2_35_38 2_27_39 2_40_37 2_33_38 2_31_36 2_29_37 2_31_38 2_32_41 2_37_41 2_36_40 2_35_42 2_30_40 2_35_37 2_27_40 2_33_40 2_40_36 2_29_38 2_35_41 2_43_38 2_39_38 2_37_38 2_33_37 2_36_36 2_30_41 2_35_36 2_39_39 2_39_41 2_33_39 2_43_39 2_40_39 2_32_37 2_40_40 2_38_40 2_42_37 2_32_38 2_34_39 2_31_39 2_31_37 2_29_39 2_35_40 2_27_36 2_36_39 2_41_39 2_31_41 2_41_41 2_38_38 2_33_36 2_42_41 2_34_41 2_39_40 2_37_36 2_40_38 2_42_39 2_41_38 2_36_38 2_33_41 2_38_39 2_43_37 2_35_39 2_36_35 2_38_36 2_39_37 2_39_36 2_34_42 2_38_41 2_40_41 2_41_40 2_42_40 2_43_40 2_44_39 2_44_37
+Fatih Parkı	Park İçi Yolu 14/B, Eyüpsultan	2891813	4103445	2	9
+Parking Empark	Molla Gürani Mahallesi Özel Vatan Caddesi Önü, Fatih	2894414	4101411	16	9
+Parking Empark	Kazım Orbay Caddesi 1/1, Şişli	2898180	4105464	16	9
+Parking Empark	Seyir Caddesi 1, Kağıthane	2900555	4108554	16	9
+Uğur Mumcu Parkı	Fethiye	2911547	3662498	20	4
+Şevket Sabancı Parkı	4082. Sk. No:17, Bodrum	2725851	3699663	20	4
+Olimbera Yaşam Parkı	Orta Harmanlar Sokak 24, Edremit	2696083	3957753	1	9
+Osman Öksüz Parkı	526/3. Sk. 1 A, Konak	2712448	3840328	20	4
+Nazilli Atatürk Parkı	Nazilli	2832187	3791610	20	4
+Alparslan Türkeş Parkı	37. Sk. No:3 70100, Karaman	3321766	3718568	20	4
+Yeşilpınar Bölge Parkı	Yeşilpınar Mah, Eyüpsultan	2892111	4108125	20	9
+Alibeyköy Osmanlı Parkı	Sevinç Caddesi 2, Eyüpsultan	2894698	4107398	20	9
+Gölcük Tabiat Parkı	Mesciler Köyü, Bolu	3162969	4065627	20	9
+Millî Hakimiyet Parkı	İnönü Cd. No:19, Kadıköy	2907998	4097919	20	9
+Mustafa Durgun Parkı	Park Sk, Kozlu	3173196	4143179	20	9
+Erzin Atatürk Parkı	Ataturk caddesi, Erzin	3620226	3695494	20	9
+Robert's Coffee Atatürk Parkı	Konyaaltı Caddesi 25, Muratpaşa	3068985	3688414	2	9
+Sihir Oyun Parkı ve Cafe	Adatepe Mah .28/4 Sokak No:2A Evka-1 Yokuşu, Buca	2718549	3839013		9
+Şehit Erol Güney Parkı	İstasyon Cd. No:108, 39200, Babaeski	2708920	4144038	20	9
+Afyon Masal Dunyası Parkı	Masal Parki, Afyonkarahisar	3052972	3878299	32	9
+Bağlaraltı Sarıkamış Şehitleri Parkı	Eflak Cd, Yıldırım	2913208	4018575	20	9
+Joker Cafe & Oyun Parkı	1051/1. Sk. No:15, Gebze	2944309	4080509	2	4
+Haci Arif Simsek Parki	Ümraniye	2909911	4101276	20	4
+Atatürk Kültür Parkı Restaurant	Zübeyde Hanım Blv. No:87, Gümüşhacıköy	3521915	4088125	1	9
+Prof. Dr. Veysel Eroğlu Parkı	1469 Sokak, Afyonkarahisar	3051218	3877456	20	9
+Çetinler Sürücü Ve Operatörlük Kursu Trafik Eğitim Parkı	Beykoz Cad Cumhuriyet Koy Beykoz, İstanbul	2926775	4113342	20	9
+Parkinoks	Turhan Cemal Beriker Blv, 48057. Sk. NO: 5, Seyhan	3527121	3699671	1	9
+Şehitler Parkı	61/A, 2447. Sk, Kepez	3070763	3691920	20	4
+Şehitler Parkı	Ali Zühtübey Sk, Sultanhisar	2815912	3788995	20	9
+Şehitler Parkı	Atatürk Blv. No:114, Nazilli	2833620	3791866	20	9
+Adalet Parkı	Barış 1. Sk, Ayvacık	2660258	3954975	20	9
+Belediye Parkı	Gördes	2828810	3893511	20	4
+Belediye Parkı	Alpullu Cd. No:7, Hayrabolu	2710654	4121392	20	9
+Atatürk parkı	Keşan	2663076	4085509	20	4
+Atatürk Parkı	Menekşe Sk. No:6, Avcılar	2872163	4097868	20	9
+Cumhuriyet Parkı	78196. Sk. No:8, Çukurova	3528519	3705023		4
+Saruhan Parkı	2202. Sk. No:2, Şehzadeler	2742791	3860977	20	4
+Doğa Parkı	Doğa Parkı, Gölbaşı	3765151	3778650	20	9
+Falez Parki	Lara Cd. No:21, Muratpaşa	3071831	3687020	20	9
+Şairler Parkı	212. Sk. No:3, Alanya	3210464	3648110	20	4
+Şairler Parkı	Vişnezade Mah. Süleyman Seba Cad, Beşiktaş	2900027	4104217	20	9
+Dostluk Parkı	Söğütlü Çayır Cad, Söğütlü Çeşme Sok, Üsküdar	2908076	4101639	20	9
+Mevlana Parkı	Mevlana Cd. No:59, Bağcılar	2884251	4103593	20	9
+Mevlana Parkı	Yonca Sk. No:1, Ümraniye	2909048	4102736	20	9
+Şehir Parkı	Biga	2724481	4023005	20	4
+Alay Parkı	İbni Melek Cd. No:22, Tire	2773062	3808570	20	9
+Teknoloji Parkı	2312. Sokak 11C, Şehzadeler	2742692	3861584	33	9
+Osmanlı Parkı	İzmir Cd. No:32, Kemalpaşa	2741333	3842863	20	9
+Karaferya Parkı	Akhisar	2783163	3891088	20	4
+Öğretmenler Parkı	Niğde	3467376	3796749	20	4
+Şahinkaya Parkı	Nilüfer	2891961	4022716	20	4
+Pınarbaşı Parkı	Bayramyeri Caddesi 1, Osmangazi	2905367	4018184	20	9
+Plevne Parkı	Malazgirt Caddesi 19, Bağcılar	2883093	4102248	20	9
+Mıstık Parkı	Akkavak Sok. No:28, Şişli	2899294	4105182	20	9
+Sanatçılar Parkı	Tepecik Yolu Cd No:11, Beşiktaş	2903007	4108232	2	9
+Anneler Parki	Bafra Cd, Alaçam	3560431	4161187	20	9
+Kanlıkavak Parkı	Güvercin Sk. No:38, Odunpazarı	3049579	3976926	20	9
+Yediler Parkı	Hamam Yolu Cd No:90, Odunpazarı	3052127	3977034	20	9
+Bulvar Parkı	Atatürk Blv. No:65, Kırıkkale	3349970	3984463	20	9
+Sağlık Parkı	Yıldırım	2913141	4018427	20	4
+Çaldıran Parkı	Libya Cad./çaldıran Sok, Çankaya	3286283	3992139	20	9
+Bosna Parkı	Sapanbağları Mah, Pendik	2922176	4088784	20	9
+Kent Parkı	Eski Yyü Araştırma Hastahanesi, İpekyolu	4337846	3850053	20	9
+Rabia Parkı	Afşin	3692313	3825852	20	4
+Turunçgiller Parkı	Dörtyol	3621077	3683134	20	4
+Adnan Kahveci Parkı	375. Sk. No:14, Karabağlar	2711208	3839916	20	4
+Altınoluk Antandros Parkı	Altınoluk köyü, Edremit	2673830	3957804	20	9
+Altınoluk Antandros Parkı	Altınoluk köyü, Edremit	2674439	3956866	20	9
+Yunus Emre Parkı	Dr. Rauf Denktaş Cd. No:3, Ereğli	3405073	3750994		9
+Gökçetepe Tabiat Parkı	Gökçetepe, Keşan	2659216	4063152		9
+Esetce Belediye Parki	Esetçe Beldesi	2644256	4087094	20	9
+Zübeyde Hanım Parkı	Eski Kırklareli Cd. No:1, Lüleburgaz	2735229	4140837	20	9
+Zübeyde Hanım Parkı	Mahmut Erbil Cd. No:27, Vize	2776198	4156998	20	9
+Yoruk Parki Restaurant	"Ulupinar Koyu, Zerdalibuku Mevki Cirali", Kemer	3045339	3642298	1	9
+Traffic parking Tunahan	1613. Sk NO:68, Muratpaşa	3074071	3688601	16	4
+Mut Çınaraltı Parkı	Cumhuriyet Cd. No:19, Mut	3343649	3664518	20	9
+Aquajoy Su Parkı	Manavgat	3145027	3675855		4
+Fuat Göztepe Parkı	Mithatpaşa Cd, Konak	2708328	3839807	20	9
+Yüzbaşı Şerafettin Parkı	Ortanca Sk, Balçova	2704358	3839303	20	9
+Parkim Ayaz Hotel	Ayaz Cd. No:20 No:12, Bodrum	2740507	3703173	4	9
+50. Yıl Parkı	50. Yıl Parkı, Çankaya	3287668	3992344	20	9
+Gode Cengiz Parkı	Karşıyaka	2710102	3846035	20	4
+100. Yil Parki	Hüseyin Fehmi Fırat Blv, Kahta	3862537	3778495	20	9
+Zeki Müren Parki	340. Sk, Karacabey	2836555	4021426	20	4
+Mesir Tabiat Parkı	Yunusemre	2738572	3860332	20	4
+Güllük Cumhuriyet Parkı	Milas	2759866	3723770	20	4
+Bayır Cumhuriyet Parkı	Turgut Reis Cd, Menteşe	2821983	3726471	20	9
+Abidin Dino Parkı	Atatürk Cad. No:22 D:22, Seyhan	3532562	3699377	20	9
+Ödemiş Teyyare Parkı	Akıncılar Mh. Hürriyet Cd. Teyyare Parkı ÖDEMİŞ/İZMİR	2797204	3822913	13	9
+Mkpasa Camlık Parkı	Atatürk Mahallesi, Mustafakemalpaşa	2839427	4003587		9
+Alparslan Türkeş Parkı	Yeni Cami Sk. 11a, Osmancık	3479930	4097816	20	9
+Başakşehir Spor Parkı	Mimar Kemalettin Cd. No:32, Başakşehir	2878094	4110534	24	9
+Veli Çeken Parkı	Namık Kemal Cd, Kapaklı	2796953	4133518	20	9
+Büyük Atatürk Parkı	Büyükçekmece	2853835	4100103		4
+Yenikapı Sehir Parkı	Kennedy Caddesi 13, Fatih	2895013	4100094	20	9
+Fatih Koyunbaba Parkı	Mütercim Asım Sok. No:1, Fatih	2894388	4102136	20	9
+Sabri Akpınar Parkı	Sabri Akpınar Parkı, Tuna Caddesi 16, Bayrampaşa	2890886	4104386	20	9
+İBB Sururi Parkı	Bahriye Cd. No:90, Beyoğlu	2897146	4103746	20	9
+Esenler Bölge Parkı	Havaalanı Mah, Esenler	2887259	4105827	20	9
+Maçka Sanat Parkı	Vali Konağı Cd, Şişli	2898950	4104986	20	9
+Kuruçeşme Parkı İBB	Kuruçeşme Mh. Kuruçeşme Parkı Beşiktaş/İSTANBUL	2903629	4105957	13	9
+Denizli Çamlık Parkı	Pamukkale	2908908	3774051	20	4
+Gar Aile Parkı	Bent Sk. No:50, Dinar	3015759	3806569	20	9
+Cemalettin Köklü Parkı	Zübeyde Hanm Cd. No:2, Bozüyük	3003751	3990605	20	9
+Hicri Sezen Parkı	Erler Sk. No:5, Odunpazarı	3052450	3976475	20	9
+Bademlik Macera Parkı	Haktanır Sk. no:4/1, Odunpazarı	3052256	3975809	24	9
+Şehit Şüheda Parkı		3037022	3858902	20	4
+Ereğli Gülbahçe Parkı	Ereğli	3404309	3750431	20	4
+Aksaray Fatih Parki	Fatih Mh, Aksaray	3403635	3835602	20	9
+Adana Atatürk Parkı	\t Atatürk Cd, Seyhan	3532430	3699767	20	9
+Ahlatlıbel Atatürk Parkı	Çankaya Bld. Dinlenme ve Spor Tesisleri	3279178	3984298	20	9
+Can Yücel Parkı	Çankaya	3280067	3988116	20	4
+Lozan Parki Gusta	Ankara Osgb, Ali Haydar Feroğlu Sokak 16A, Çankaya	3286744	3987521	20	9
+Karapürçek Köy Parkı	Mamak	3294885	3996268	20	4
+Çınarcık Atatürk Parkı	Çınarcık	2911653	4064567	20	4
+Avcıkoru Tabiat Parkı	Avcıkoru, Alemdağ Şile Yolu, Istanbul	2940170	4113215		9
+Adile Teyze Parkı	Ragıp Tüzün Cd. No:146, Yenimahalle	3281013	3996619	20	9
+İstiklâl Yolu Parkı	İstanbul Cd. No:14, Kastamonu	3376444	4136293	20	9
+KARATEKİN PARKI/ÇANKIRI	CUMHURİYET MAH. HÜKÜMET CİVARI 000000 ÇANKIRI MERKEZ / ÇANKIRI	3361599	4059928	13	9
+Zeki Cömert Parkı	Hendek	3074574	4079585	20	4
+Merzifon Çanakkale Parkı	Merzifon	3544336	4087428	20	4
+Abdullah Gül Parkı	Cumhuriyet Cd, Turhal	3606967	4038517	20	9
+Celal Doğan Parkı	Gazi Ali Düşün Cd. No:14, Şehitkamil	3735056	3707710	20	9
+Atatürk Çocuk Parkı	Şht. Akif Ağaoğlu Cd. No:50, Muş	4149929	3874566	20	9
+Pir Sultan Abdal Parkı	232. Sk. No:44, Bornova	2720323	3846027	20	4
+Izmir Dogal Yasam Parkı	Ahmet Piriştina Cad, İzmir	2695865	3848977		9
+Şehit Fırat Çakıroğlu Parkı	Aliağa Belediyesi, İstiklal Caddesi 66	2697205	3880137	20	9
+Şadiye & Halil Gedik Parkı	Eşme	2896808	3839894	20	4
+Balıkesir Engelsiz Yaşam Parkı	No:, Çiğdem Batubey Cd. No:29, Karesi	2790360	3966433	20	9
+BOSB Gümrüklü Tır Parkı	Hipodrom Caddesi 2, Nilüfer	2893637	4022540		9
+Sultan 2. Murad Parkı	Muradiye Mah, Osmangazi	2904618	4018940		9
+Göztepe 60. Yıl Parkı	İstanbul Kavitasyon, Bağdat Caddesi 249, Kadıköy	2905865	4097049		9
+Dr. Sadık Ahmet Parkı	939. Sk. No:54 D:1, Gebze	2943605	4081073	20	4
+Millet Parkı Çay Bahçesi	Kartaltepe Millet Parkı, Bakırköy	2887806	4098222	2	9
+Zeytinburnu çırpıcı şehir parkı	çırpıcı caddesi, Zeytinburnu	2889120	4100065	20	9
+Yedikule Kuş Cenneti Parki	Hacı Piri Sk. No:70, Fatih	2892316	4099896	20	9
+Cezayirli Hasan Paşa Parkı	Turabi Baba Cd. No:2, Beyoğlu	2896712	4103030	20	9
+Şehit Timur Aktemur Parkı	Ünalan Mah, Üsküdar	2906483	4099800	20	9
+Pıtırcık Cafe Oyun Parkı	283. Sk. No:5, Gaziosmanpaşa	2889887	4106829	2	4
+Rumeli Kavağı Sahil Parkı	Liman Cd, Sarıyer	2907414	4118130	20	9
+Şehit Erol Olçok Parkı	Sivaslı Ali Kemal Cad, Meram	3245798	3787405	20	9
+Şehit Azam Güdendede Parkı	Sedirler Cd, Karatay	3251323	3787738	20	9
+Rota Parking Dinlenme Tesisleri	ROTA PARKING, Sivrihisar	3165326	3953558	1	9
+Türk Tarih Müzesi ve Parkı	Kızılelma Caddesi No:1, Etimesgut	3264045	3990304	21	9
+Mutluköy Sitesi Yürüyüş Parkı	Çankaya	3270608	3989578	20	4
+Şehitler Parkı Koşu Parkuru	Mavi Bul Parkı, Çukurova	3529691	3703014	24	9
+Kırım-Sudak Kardeşlik Parkı	713. Sk, Mamak	3290751	3990910	20	4
+Ankara Hisar Parkı ve Kasrı	KAPIDAĞ YOKUŞU SOKAK NO 17, Altındağ	3286234	3993905	20	9
+Evliyaoğlu Tır &kamyon parkı	Sungurlu,delice yolu 5 km no15	3432478	4015405		9
+Şehit Yılmaz Ergişi Parkı	Erdil Sk. No:33, Sungurlu	3438320	4016329	20	9
+Cumhuriyet Parkı Sosyal Tesisleri	Mardin Yol Üzeri Haliliye	3884497	3716487	20	9
+Akbank Atatürk Parkı /Uzunköprü ATM	Cumhuriyet Caddesi 18, Uzunköprü	2668851	4126655		9
+Aydın Kanza Parkı Kültür Salonu	100 Yıl Blv No:27, Muratpaşa	3069407	3689120	20	9
+Şehit Asker Ramazan Yeşil Parkı	Menderes Cd, Serik	3109233	3691331	20	9
+Ozel Basari Parki Etud Merkezi	216. Sk. No:24, Nilüfer	2892690	4022005	10	4
+Küçükçekmece Çocuk Trafik Eğitim Parkı	Cumhuriyet Caddesi 5/a, Küçükçekmece	2878731	4104843		9
+Pınarhisar Belediyesi Ali Özer Parkı	Pınarhisar	2751543	4162654	20	4
+Çocuk Trafik Eğitim Parkı Kafeterya	Alay Cad, Meram	3247780	3787006	2	9
+Prof. Dr. Kriton Curi Parkı	Prof. Dr. Kriton Curi Parkı No:24, Kadıköy	2909368	4097653	20	9
+Emekliler Parkı Aile Çay Bahçesi	Civan Sokak 7, Serdivan	3036833	4077419	20	9
+Dörtyol Atatürk Parkı Düğün Salonu	Numune Evler, Çaylı Cd., Hatsu, Altı, Dörtyol	3622248	3683646		9
+Alanya Belediyesi 100. Yil Ataturk Parki	Güzelyalı Cd. No:6, Alanya	3198766	3654329	20	9
+Monkey Jungle Çocuk Oyun Parkı Edremit	Çanakkale Yolu Caddesi 23, Edremit	2697359	3959845	32	9
+I.B. B Bagcılar Trafik Egitim Parkı	Peyami Safa Caddesi 104, Bağcılar	2882230	4104984	10	9
+Organize Buyuk Park M.Bulent Ecevit Parki	Kapaklı	2797407	4132060	20	4
+Karayolları Parkı ve Kapalı Çocuk Oyun Alanı	Afyonkarahisar	3055288	3874792	20	4
+Doğal Park-2 / Sakıp Sabancı Parkı	100. Yıl Mahallesi Çukurova	3524995	3705238	20	9
+Marmaris Belediyesi Icmeler Ataturk Bilim ve Egitim Parki	Atatürk Cd. No:28, Marmaris	2822768	3680544	32	9
+Susurluk Atatürk Parkı 2 Nolu Çay Ocağı	Susurluk	2815588	3991809	20	4
+Karınca Çocuk Oyun Parkı Cafe & Parti Evi	260. Sokak 13, Gaziosmanpaşa	2889824	4106729	2	9
+Şehitler Parkı	İstiklal Bulvarı 8, Kale	2884539	3744301	20	9
+Rotary Parkı	Çanakkale	2641635	4015572	20	4
+Ozgurluk Parkı	Esenler Mah, Çanakkale	2640820	4016368	20	9
+Bağbaşı Parkı	3015. Sk. No:7, Pamukkale	2913301	3773003	20	4
+Şehitlik Parkı	Şht. Nusret Cd. No:28, Haliliye	3878689	3716175	20	9
+Gençlik Parkı	Bahçelievler Mah, Burdur	3027066	3771697	20	9
+Gençlik Parkı	Osmaniye	3624655	3707385	20	4
+Atatürk Parkı	Karşıyaka	2710700	3845335	20	4
+Atatürk Parkı	Akhisar	2782900	3892305	20	4
+Atatürk Parkı	Stadyum Cd, Altıeylül	2788606	3964350	20	9
+Atatürk Parkı	Vize	2776004	4157375	20	4
+Atatürk Parkı	709. Sk. No:10, Gediz	2939558	3899104	20	4
+Cumhuriyet Parkı	Gökmeydan Mahallesi Cumhuriyet Bulvarı, Odunpazarı	3054608	3976721	20	9
+Cumhuriyet Parkı	Cevizli Mahallesi, Tugayyolu Caddesi, Maltepe Park AVM Karşısı	2916315	4091887	20	9
+Cumhuriyet Parkı	Korniş Cd No:7, İzmit	2992859	4076637	20	9
+Saruhan Parkı	Fethiye	2912970	3662170	20	4
+Giritli Parkı	Muratpaşa	3069535	3689699	20	4
+Tavşandamı parkı	Bektaş Cd, Alanya	3200995	3656203	20	9
+Oba Parkı	Oba Beldesi, Alanya	3206587	3655427	20	9
+Inonu Parkı	Vişnezade Mah, Beşiktaş	2899715	4104193	20	9
+Aydınevler Parkı	5593. Sk, Manavgat	3142454	3678382	32	4
+Selçuklu Parkı	Küçükçekmece	2879303	4104557	20	4
+Mevlana Parkı	Sarıyer	2903796	4112625	20	4
+Ant Parkı	Ant Cd. No:26, Karabağlar	2711297	3839647	20	9
+Egemenlik Parkı	4051. Sk. No:113, Bornova	2720742	3843487	20	4
+Fatih Parkı	Taksim Cd, Ortahisar	3973145	4100315	20	9
+Masal Parkı	158.Sokak, Bolu	3156999	4073765	2	9
+Gönen Parkı	Banyolar Cd. No:10, Gönen	2765051	4011156	20	9
+Çinarli Parki	Salihli	2815885	3848009	20	4
+Kurtuluş Parkı	Kurtulus Mah, Fatsa	3751267	4102576	20	9
+Fetih Parkı	Mithatpaşa 6. Sok, Bahçelievler	2884626	4099450	20	9
+Dursunköy Parkı	Dursunköy Meydan, Arnavutköy	2863653	4120384	20	9
+Tasarim Parki	Dr. Esat Işık Cd. No:100, Kadıköy	2903297	4098302	21	9
+Ortanca parkı	Ortanca, Çocuk Park İçi Yolu, Şişli	2897826	4105419	20	9
+Seçkinler Parkı	Sadabad Cd. 46A, Kağıthane	2897823	4107898	20	9
+Cemre Parkı	Bağdat Cd, Yenimahalle	3278437	3996020	20	9
+Meydan Parkı	Atatürk Alanı, Ortahisar	3973087	4100507		9
+Doğatepe Parkı	Hisarüstü Nispetiye Cad, Rumelihisarı, Sarıyer, İstanbul	2904930	4108647	20	9
+Melikşah Parkı	Yeni Meram Cd. No:128	3245866	3787014	20	9
+İkbal Parkı	Zemheri Sk. No:5, Selçuklu	3248399	3787968	20	9
+Adliye Parkı	Akşehir	3141520	3835980		4
+Kumlubel Parkı	39.792349,30.523441, Dizginler Sk. No: 39, Tepebaşı	3052346	3979237	20	9
+Sarıcam Parkı	2405Sok, Yüreğir	3535710	3699529	32	9
+Zeynepcik parkı	Halil Sezai Erkut Cad, Yenimahalle	3282350	3996829	20	9
+Elif Parkı	Hastane Metrosu, Yenimahalle	3278122	3997162		9
+Demetevler Parkı	Yenimahalle	3279725	3996696	20	4
+Karaoğlanoğlu Parkı	Osmaniye Beldesi Karaoğlanoğlu Parkı	3624765	3707214	20	9
+Gazi Parkı	İstiklal Cd. 147-1, İlkadım	3634030	4128117		9
+Kasaptaşı Parkı	289. Sk. 8 A, Karaköprü	3880559	3717785	20	4
+Kosar Parkı	Kızıltepe	4057696	3719303	20	4
+Koşuyolu Parkı	Sunay Cd. No:67, Yenişehir	4021401	3792395	20	9
+Piri Reis Parkı	Toptaşı Sk. No:1, Bahçelievler	2882570	4100476	20	9
+Ugur Mumcu Parkı	Bahçelievler Mh, Konak	2711763	3840275	20	9
+Barış Manço Parkı	Çimen Sk. No:2, Pendik	2929546	4092843	20	9
+Gökçetepe Tabiat Parkı	Gökçetepe, Keşan	2663181	4066523		9
+Özgür Çocuklar Parkı	Edirne	2659898	4166588	20	4
+Marmaris Macera Parki	Mustafa Münir Elgin Bulvarı 36/1, Marmaris	2828162	3685107	20	9
+Akdeniz Kent Parkı	Dumlupınar BLV, Konyaaltı	3065612	3687819	20	9
+Muhsin Yazıcıoğlu Parkı	Soylular 1. Sk. No:28, Talas	3554191	3869073	20	9
+İsmet İnönü Parkı	Ömer Seyfettin Sk. 1/3, Düzce	3115753	4084158	20	9
+Trafik Eğitim Parkı	Raf Fethiye, Ölüdeniz Caddesi 47/A	2913404	3661731	20	9
+Finike Göksu Parki	Finike	3014705	3630505	20	4
+Yaşar Kemal Parkı	3150. Sk, Çankaya	3265501	3986250	20	4
+Uğurlu Çocuk Parkı	Saray 936. Sokak, Alanya	3198956	3655111		9
+Adile Naşit Parkı	Çankaya	3285030	3989948	20	4
+Akın Özdemir Parkı	Alparslan Türkeş BLV, Çukurova	3528257	3703891	20	9
+Tanju Okan Parkı	257. Sk, Karabağlar	2710674	3839991	20	4
+Seferihisar Atatürk Parkı	51. Sk. 9-34, Seferihisar	2683825	3819550	20	4
+Bülent Ecevit Parkı	337/2. Sk, Çayırova	2937594	4083515	20	4
+Ötüken Vadisi Parki	Tarsus	3485095	3692710		4
+Özgür Hayvan Parkı	Doğuş Cad, Buca	2719554	3837152		9
+Evka 5 Parkı	8930/2 Sok Evka 5 Cigli	2705285	3851505	20	9
+Olimbera Yaşam Parkı	Orta Harmanlar Sokak 24, Edremit	2696327	3958342	1	9
+Milli Egemenlik Parkı		3204525	4133202	20	4
+Metin Oktay Parkı	285. Sk. No:40, Konak	2711777	3840407	20	4
+Zeki Müren Parkı	357. Sk. No:4, Konak	2712360	3841008	20	4
+Canım Öğretmenim Parkı	Bornova	2722416	3846405	20	4
+Çiçekli Tabiat Parkı	Bornova	2727569	3850314		4
+Turgutlu Koza Parkı	Turgutlu	2770928	3850026	20	4
+Yatağan Cumhuriyet Parki	Yeni Mah, Yatağan	2814239	3733910	20	9
+Baki Marmara Parkı	Ödemiş	2798615	3823766	20	4
+Süleyman Demirel Parkı	Sarıgöl	2869813	3824133	20	4
+Talat Tarakçı Parkı	Gönül Cd. No:6, Buldan	2883093	3804502	20	9
+Yeşilköy Olimpiyat Parkı	Bakırköy Cad, Yeşilköy	2883632	4095997	20	9
+Muğla Belediye Parkı	Belediye Sokak 4, Menteşe	2836742	3721666	20	9
+Şehitler Parkı Karacasu	Yaylalı mah. Sevenler cad. Karacasu	2860716	3773144	20	9
+Heykel Orhangazi Parkı	Osmangazi	2906304	4018388		4
+Selamet Çocuk Parkı	Gazi Cd. No:94, Osmangazi	2907379	4020476	20	9
+Japon Parkı Restoran	Erdek Sk, Nilüfer	2897855	4020063	20	9
+Kazim Arslan Parki	Şehit Piyade Komando, Şht. P. Komd. Er Mehmet Avcı Cd, Merkezefendi	2902409	3778909	20	9
+Deli Orman Parkı	Malkoç Sk. No:6, Avcılar	2870497	4101139	20	9
+Nurettin ŞEN Parkı	Posta Sk. 5 A, Küçükçekmece	2878324	4103551	20	9
+Gölbaşı Gençlik Parkı	Çorlu - Silivri Yol	2788229	4113586	20	9
+Muratbey Tır Parkı	Pınarbaşı Caddesi 7, Çatalca	2850104	4108833	20	9
+Muratbey Tır Parkı	Pınarbaşı Caddesi 7, Çatalca	2850121	4108715	20	9
+Saraçhane Parkı Fatih	NERDEYİZ ADRES Adres: Zeyrek mh Ömer Efendi sk. No:9/C Fatih İstanbul	2895447	4101468		9
+Küçük Moda Parkı	Moda Mah, Kadıköy	2902123	4098096	20	9
+Nakkaştepe Millet Parkı	Kuzguncuk Mh, Üsküdar	2903512	4103343	20	9
+Kuğulu Tabiat Parkı	Kuğulu Park Cd, Seydişehir	3184044	3739089		9
+Meram Yenice Parkı	Pazarcık Sk No:5, Meram	3247386	3785189	20	9
+Dazkırı Adalet Parkı	Dazkırı	2986509	3792499	20	4
+Altıntaş Belediye Parkı	Altıntaş	3010851	3905679	20	4
+Kütahya Şehzadeler parkı	Toki Yolu Akkent Mahallesi Şehzadeler Parki, Kütahya	2998115	3944439	20	9
+Aksaray Kılıçarslan Parkı	Aksaray	3404073	3837960	20	4
+Golbasi Sehir Parki	Beyşehir Gölü Cd, Gölbaşı	3281931	3979438	20	9
+Murat Şahiner Parkı	945. Sk. No:9, Çankaya	3282964	3985830	20	4
+Pablo Neruda Parkı	284. Sk. No:2, Çankaya	3284591	3989901	20	4
+Feyzullah Çınar Parkı	Abidin Aktaş Sk. No:11, Mamak	3290488	3992447	20	9
+Sani Malaz Parkı	Sani Malaz Parkı No:13, Maltepe	2911776	4093876	20	9
+Konak Tir Parki	Gebze	2946082	4081464		4
+Küçükelmali Tabiat PARKI	Küçükelmalı Köyü	2979688	4001337	20	9
+Çamkoru Tabiat Parkı	Çamkoru, Çamlıdere	3249890	4058291	20	9
+Çamkoru Tabiat Parkı	Çamkoru, Çamlıdere	3249695	4057769	20	9
+Dede Korkut Parkı	Dörtyol	3621221	3683421		4
+VEFA PARKI - YENİMAHALLE/	VEFA PARKI DEĞİRMENDERE CAD. BURÇ MAH. YENİMAHALLE/ANKARA 000000	3279916	3999069	13	9
+Yeni Cuma Parkı	Mimar Sinan Sokak 1, İzmit	2993122	4076319	20	9
+Abdullah Gül Parkı	Karaköprü	3880070	3720924	20	4
+Şairler Parkı Kat	Onikişubat	3686945	3759202	20	4
+Çınarsuyu Tabiat Parkı	Çınarsu Natural Park, Devlet Sahil Yolu No:67, Ünye	3719193	4114378		9
+Nizip Şehitler Parkı	İstasyon Cd, Nizip	3778973	3700144	20	9
+Çınar Nujiyan Parkı	Çınar	4041503	3772626	20	4
+Yenişehir Karayolları Parkı	Artuklu	4072294	3732315	20	4
+Sema Doğan Parkı	Gümüşhane	3952009	4042793	20	4
+Kasım Atatürk Kültür Parkı	Gazi, Gelibolu	2666613	4041693	20	9
+Sahil Antalya Yaşam Parkı	Konyaaltı Plajı, Muratpaşa	3066891	3688078		9
+Bücüristan Cafe Oyun Parkı	Bosna Sk. No:4, Kumluca	3028709	3636601	2	9
+Derin Mavi Doğa Parkı	Güzeloba Mahallesı Havaalani Caddesı 2115 sok, Ülker Dınç Apt 17 / A, Muratpaşa	3079464	3685676	33	9
+Musa Eroğlu Sevgi Parkı	Mut	3344080	3665377		4
+Elif Kanhoglu, Baris Parki	878. Sk No:7, Didim	2727435	3736740	20	4
+Kırklar Parkı Noyan Cafe	Kırklarsırtı Mahallesi Celal Bayar Caddesi Kırklar Parkı İçi, Tarsus	3487986	3694398	2	9
+Tegv Cigli Egitim Parkı	Anadolu Cad, Çiğli	2706874	3849033		9
+Senatör Saadettin Demirayak Parkı	155 Sok, Sultanhisar	2820903	3788529	20	9
+Reşat Oyal kültür parkı	Osmangazi	2904423	4019931	20	4
+Şehit Yılmaz Özdemir Parkı	1201. Sk. No:61, Küçükçekmece	2878549	4104396	24	4
+Forestanbul Macera Ve Etkinlik Parkı	"Davutpaşa Cad, Çiftalan Kemerburgaz Yol, Kurt Kemeri Mesire Alanı, Eyüpsultan	2891303	4119838	24	9
+Forest Kemerburgaz - Macera Parkı	Mithatpaşa Mahallesi Davutpaşa Caddesi Çiftalan Kemerburgaz Yolu Kurt, Eyüpsultan	2891300	4119858	32	9
+Ataturk Parkı Cay Bahcesi	Sahil Cad No: 14, Fatsa	3749969	4103304	2	9
+Gıgga Kafe ve Oyun Parkı	Tansa Sk. No:10 D:1, Dinar	3016695	3806712	2	9
+Adnan MENDERES Yaşam Parkı	İbrahim Efe Cd, Gediz	2939351	3898382	20	9
+Başkomutan Tarihi Milli Parkı	kocatepe mahallesi 560 sokak no1/c, Afyonkarahisar	3056217	3873896		9
+Karaman Necmettin Erbakan Parkı	Konya karaman Girişi	3319226	3718330	20	9
+Sehit Mustafa Altiparmak Parki	Sincan	3258843	3995103	20	4
+2 Temmuz Anit Parki	Çankaya	3282925	3986780	20	4
+Koru Kanatlı Hayvan Parkı	Koruköy Petrol Ofisi, Hürriyet Mahallesi Yalava armutlu yolu, Karşısı, Çınarcık	2917679	4065160	2	9
+Akyazı Trafik Eğitim Parkı	7031. Sokak 23, Akyazı	3062131	4067785	20	9
+Gölcük Milli Parkı - Bolu	Gölcük milli parkı-bolu	3018907	4081447	20	9
+Leyla Atakan Çocuk Parkı	Okul Sk. No:7, İzmit	2995225	4077398	20	9
+Dulkadiroğlu Doğal Yaşam Parkı	Kahramanmaraş	3697087	3760196	20	4
+Caycuma Belediyesi Yaşam Parkı	Çaycuma Yaşam Park	3208774	4143270	20	9
+Caycuma Belediyesi Yaşam Parkı	Çaycuma Yaşam Park	3209482	4141610	20	9
+Kiraz Cafe Egemenlik Parkı	Adıyaman Cad, Yeşilyurt	3824822	3829499	2	9
+Batman Yılmaz Güney Parkı	Bahçelievler Mh, Batman	4112910	3788954	20	9
+Tayyareci Nuri Bey Parkı	Yıldız Mah, Boyabat	3477847	4146300	20	9
+Altındere Vadisi Millî Parkı	Maçka	3965276	4070103	20	4
+Karşıyaka Çocuk Oyun ve Macera Parkı	Yalı mah. 6496. sok. Karşıyaka	2709062	3847418	32	9
+Şarköy Spor Özbey Oyunları Parkı	Şarköy	2711743	4061088		4
+Cumhuriyet Parkı Ve Aile Çay Bahçesi	Gürsel Cad, İncirliova	2772387	3785122	2	9
+Bakirkoy Belediyesi Millet Gezi Parki	Parkönü Cd, Bakırköy	2887778	4098231	20	9
+Tegv Ferit Aysan Egitim Parkı	Osmaniye Mah, Bakırköy	2888131	4099851	32	9
+Modern Evler Mahallesi Saglik Parki	3112. Sk. No:8, Isparta	3054952	3778716	20	4
+Evrenli Doğal Parkı Yürüyüş Parkuru		2970001	3849105		4
+Türkçe Parkı Aile Çay Bahçesi	İsmet Paşa Caddesi 2/z, Karaman	3321820	3718270	2	9
+SB-Fatih Sultan Mehmet Parkı	73160. Sk. No:2, Seyhan	3529406	3702048	20	4
+Tanoba Kamyon Tır Parkı Şubesi	Ankara Yolu 10 Nolu Nakliyeciler Sitesi Mescid Altı Sosyal Tesisleri, Yıldırım	2917162	4019650		9
+BERA Kent Parkı ve Spor Tesisleri	Şirinevler Mah. Vakıf Köyü Yolu Cad. Yıldırım, Bursa	2916277	4020530	24	9
+Göksu Parkı Açık Hava Tiyatrosu	Göksu Parkı No:6, Etimesgut	3264551	3998930		9
+Cankiri Recep Tayyip Erdogan Parki	No:, Esentepe Cd. No:54, Çankırı	3363333	4059515	20	9
+Şehit Ömeroğlu Mustafa Bey Parkı	Sinop Boyabat	3477049	4146449	20	9
+DostlarPetrol Gas Station&Restaurant&Tır Parking	İpsala, Edirne, Türkiye	2638400	4092106	1	9
+DostlarPetrol Gas Station&Restaurant&Tır Parking	İpsala, Edirne, Türkiye	2645266	4087766	1	9
+Vecihi Hürkuş Havacılık Müzesi ve Teknoloji Parkı	Yenibağlar Uludağ Sokak No:10, Tepebaşı	3050054	3978674		9
+Biggbro CAFE Restaurant Acısu Parkı İzmit	Acısu Sokak 1/4, İzmit	2992359	4076450	2	9
+Perşembe Yaylası Şehitler Parkı ve Çay Bahçesi	perşembe yaylası, Aybastı	3729649	4062748	20	9
+Byb Otomotiv-Zeymir - CATALCA ­ ( ERDEM TIR PARKI )	Güney yan Girişi Caddesi Erdem Tır PArkı İçi No:8/1, Çatalca	2850732	4108788	28	9
+Tostos Park Cafe Joy-Çocuk Oyun Parkı	29/b, Halef Hoca Cd. no, Talas	3555921	3869913	20	9
+Erenleraltı Parkı	Ezine	2633561	3978148	20	3
+Gençlik Parki	2068. Sk. No:45, Efeler	2783190	3785167	20	3
+Gençlik Parkı	Tacin Mah, Aksaray	3400181	3836786	20	9
+Gençlik Parkı	Gençlik Parkı, Altındağ	3285009	3993691	24	9
+Atatürk Parkı	İnönü Cd. No:16, Gazipaşa	3231746	3626582	20	9
+Atatürk Parkı	Sevenler Caddesi 9, Karacasu	2860805	3773399	20	9
+Atatürk Parkı	İgi Sk. 12a, Beylikdüzü	2861380	4099185	20	9
+Ataturk Parki	Kutlubey Mahallesi, Atatürk parkı, Isparta Merkez	3055751	3776438	32	9
+Atatürk Parkı	Bostan Cd. No:17, Kartal	2921259	4089438	20	9
+Atatürk Parkı	Pursaklar	3292266	4007062	20	3
+Atatürk Parkı	Ünye	3729023	4112656	20	3
+Cumhuriyet Parkı	Sandıklı	3026637	3846005	20	3
+Cumhuriyet Parkı	Giresun	3837522	4091310	20	3
+Tophane Parkı	Meclis-i Mebusan Cd, Beyoğlu	2898181	4102692	20	9
+Esentepe Parkı	Sakarya Cd. No:28, Karaköprü	3880370	3718601	20	9
+Bahçelievler Parki	Akyol İlköğretim Okulu, Atatürk Bulvarı 123, Şahinbey	3736842	3706054	20	9
+Hürriyet Parkı	Çorum	3495391	4055023	20	3
+Bebek Parkı	Cevdetpaşa Cad. Bebek, Beşiktaş	2904368	4107590	20	9
+Değirmen Parkı	Kuşadası	2722575	3771843	20	3
+Esatpasa Parki	Esatpasa Mah, Menemen	2707616	3859976		9
+Oruçoğlu Parkı	Baraj Cd. No:25, Edremit	2702326	3958955	20	9
+Şehir Parkı	Biga	2724256	4022631	20	3
+Botanik Parkı	"Çankaya Mahallesi, Cinnah Caddesi"	3285695	3989364	20	9
+Çağlak Parkı	263. Sk. No:67, Akhisar	2785592	3892164	20	3
+Kurtuluş Parkı	Özel Lüleburgaz Tıp Merkezi, Çermen Caddesi 3	2735613	4139764	20	9
+Çekirge Parkı	Keçiören	3287374	3998819	20	3
+Irgandı Parkı	Yıldırım	2907199	4018254	20	3
+Aile Parkı	Manolya Sokak 30A, Kestel	2921058	4019755	20	9
+Zafer Parkı	No:, Feyzullah Çarıkcı 1. Sk. No:4, Lüleburgaz	2736277	4139010	20	9
+Oymasaray Parkı	Üsküdar	2901093	4102077	20	3
+Katibim Parking	Abdülfeyyaz Sokak 4 Mimar Sinan Mahallesi Selman-ı Pak Caddesi, Üsküdar	2902113	4102513		9
+Fıstıklıbayır Parkı	Pazarbaşı Sk. No:24, Üsküdar	2903283	4101973	20	9
+Dikilitaş Parkı	Piyale Paşa Mah, Şişli	2896329	4104916	20	9
+Güzeltepe Parkı	Eyüp-Güzeltepe Mah, Eyüpsultan	2895846	4107881	20	9
+Sadabad Parkı	Sadabat parkı / Kağıthane	2896154	4106665	20	9
+Maçka Parkı	Cemil Topuzlu Açık Hava Tiyatrosu, Beyoğlu	2899174	4104602	20	9
+Ulus Parkı	Muhtarlığı, Seyhan, Ulucami, Yüreğir	3533314	3698366	20	9
+Liseliler Parkı	"Merkez, Kağıthane, İstanbul", Sarıyer	2904933	4116322	2	9
+Müzik Parkı	6220. Sk. No:15, Pamukkale	2909448	3775357		3
+Tiritoğlu Parkı	Doğan Özkaraman Cd. No:1, Uşak	2940547	3867464	20	9
+İstiklal Parkı	Şehidi Ahmet Cd. No:12, Selçuklu	3247793	3789788	20	9
+Kardelen Parkı	Çay	3102129	3858668	20	3
+Luletas Parkı	Yalaman Sokak 36, Odunpazarı	3052387	3976547	2	9
+Kale Parkı	Sivas Kalesi	3701243	3974560	32	9
+Kayabaşı Parkı	Kayabaşı Sk. No:26, Bor	3455691	3789763	20	9
+Şelale Parkı	Gümüşhane	3948426	4045912	20	3
+Seğmenler Parkı	Çankaya	3286298	3989484		3
+Anıt Parkı	69. Sk. No:96, Çankaya	3283355	3992224	20	3
+Bayrak Parkı	2. Dutluca Sk. No:31, Yıldırım	2910295	4017767	20	9
+Yeşilkuşak Parkı	311. Cadde No:22, Altındağ	3297798	3995960	20	9
+Tuzcuoğlu Parkı	Ataşehir	2909729	4098311	20	3
+Gülyolu Parkı	Gülyolu Sk. No:23, Maltepe	2913835	4092437	20	9
+Dedeoğlu parkı	Dedeoğlu Cd, Beykoz	2908759	4110726	20	9
+Beylikbağı Parkı	Yeni Bağdat Cd. No:161, Gebze	2938307	4080528	20	9
+Kışla Parkı	Kışla Cd. 83-1, Kastamonu	3377945	4138892	20	9

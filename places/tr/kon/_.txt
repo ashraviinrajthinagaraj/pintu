@@ -1,0 +1,401 @@
+#3_53_80 3_53_81 3_52_76 3_71_81 3_64_83 3_55_78 3_54_76 3_65_79 3_55_73 3_55_77 3_80_75 3_56_80 3_81_75 3_76_80 3_75_74 3_86_80 3_56_82 3_72_72 3_72_82 3_77_73 3_68_75 3_62_78 3_61_73 3_52_81 3_55_76 3_58_74 3_64_74 3_76_75 3_85_74 3_52_77 3_53_77 3_58_80 3_61_75 3_69_77 3_54_77 3_53_76 3_54_75 3_53_79 3_52_80 3_69_81 3_55_82 3_51_80 3_57_82 3_63_82 3_86_81 3_55_79 3_54_81 3_58_81 3_53_78 3_79_82 3_59_82 3_65_82 3_60_79 3_60_78 3_58_82 3_58_75 3_57_81 3_70_74 3_57_80 3_86_76 3_61_77 3_52_79 3_54_79 3_60_81 3_65_75 3_63_81 3_62_81 3_62_76 3_52_78 3_64_75 3_81_77 3_59_78 3_68_74 3_83_77 3_71_77 3_64_79 3_56_77 3_69_73 3_58_76 3_53_82 3_55_83 3_74_74 3_77_75 3_81_74 3_53_83 3_65_72 3_54_82 3_69_82 3_55_80 3_61_79 3_76_81 3_73_75 3_67_81 3_72_73 3_71_73 3_57_76 3_56_75 3_66_79 3_65_80 3_56_73 3_76_76 3_77_74 3_82_79 3_57_73 3_59_72 3_59_73 3_60_72 3_58_72 3_58_73 3_63_73 3_70_79 3_60_73 3_55_75 3_64_72 3_75_81 3_59_81 3_55_81 3_54_83 3_72_74 3_73_81 3_68_72 3_62_73 3_61_81 3_61_74 3_72_78 3_78_77 3_67_82 3_88_79 3_57_79 3_84_74 3_63_75 3_60_75 3_68_76 3_68_78 3_66_74 3_54_74 3_64_73 3_70_77 3_65_73 3_66_73 3_69_83 3_67_72 3_60_80 3_84_75 3_66_72 3_68_82 3_77_81 3_68_79 3_70_73 3_68_73 3_58_77 3_73_80 3_81_82 3_79_81 3_74_73 3_56_76 3_67_76 3_78_80 3_74_82 3_69_75 3_75_82 3_80_82 3_59_80 3_54_73 3_81_81 3_74_80 3_71_72 3_82_74 3_57_75 3_54_80 3_73_72 3_54_78 3_59_75 3_57_77 3_82_75 3_62_82 3_66_83 3_55_74 3_78_75 3_71_80 3_75_75 3_63_80 3_76_78 3_56_74 3_66_81 3_80_81 3_57_78 3_56_78 3_64_81 3_56_79 3_60_76 3_69_79 3_70_84 3_78_79 3_85_82 3_56_83 3_82_82 3_60_82 3_78_81 3_83_79 3_59_74 3_84_77 3_70_78 3_60_74 3_62_75 3_63_74 3_62_74 3_67_75 3_65_74 3_65_76 3_66_78 3_64_76 3_59_77 3_60_77 3_58_78 3_59_76 3_58_79 3_59_79 3_62_77 3_61_78 3_63_78 3_63_77 3_63_76 3_64_77 3_65_78 3_64_78 3_65_77 3_69_74 3_66_75 3_66_77 3_66_76 3_69_76 3_67_77 3_83_80 3_64_80 3_71_74 3_70_76 3_71_76 3_70_75 3_79_80 3_68_77 3_67_79 3_67_78 3_79_79 3_69_78 3_71_78 3_71_79 3_61_82 3_67_83 3_86_78 3_61_80 3_62_80 3_66_80 3_67_80 3_64_82 3_65_81 3_66_82 3_70_82 3_70_80 3_70_81 3_72_79 3_72_80 3_72_76 3_72_75 3_72_81 3_73_76 3_71_83 3_73_74 3_74_75 3_76_79 3_73_79 3_73_82 3_74_79 3_74_81 3_74_76 3_74_77 3_63_83 3_75_73 3_76_74 3_76_73 3_75_76 3_77_78 3_77_76 3_78_76 3_78_74 3_80_73 3_80_74 3_79_74 3_77_77 3_78_78 3_79_78 3_79_77 3_79_76 3_79_75 3_80_76 3_75_79 3_75_80 3_68_83 3_65_83 3_66_84 3_70_83 3_80_78 3_80_77 3_81_79 3_82_77 3_82_76 3_77_79 3_77_80 3_77_82 3_78_82 3_80_79 3_80_80 3_82_81 3_82_80 3_81_80 3_83_76 3_83_75 3_83_78 3_84_76 3_83_74 3_84_79 3_85_80 3_85_79 3_85_78 3_84_78 3_85_77 3_87_79 3_86_79 3_87_77 3_85_76 3_86_77 3_84_81 3_83_82 3_86_75 3_88_75 3_88_74 3_84_82 3_86_82
+Konistan	Ahsap Carsi, Yeşilvadi Cd. No:2, Başakşehir	2880449	4110477		9
+Konakbay	Süleyman Hacıabdullahoğlu Cd. No:43/6, Çankaya	3282151	3990575	1	9
+Koçlu Konağı	İnönü Caddesi 10, Çeşme	2638242	3828750	4	9
+Anıt Konak	3021. Sk. No:6, Çeşme	2637811	3828054	4	4
+Köşe Konak	Alaçatı, 13013. Sk. no:10, Çeşme	2637745	3828233	4	9
+Tas konak	Beyazevler Sk. No:155, Gelibolu	2667870	4041617	4	9
+Taş Konak	M. Topçu Sk, Soma	2760666	3918423	2	9
+Morisi Konak	11088. Sk No:27, Çeşme	2637220	3829063	4	4
+Naz Konak	12099. Sokak No:10, Çeşme	2636940	3828286	4	9
+Saklı Konak	Çiğdem Sk. no:19, Karaburun	2650833	3863590	4	9
+Midilli Konak	145. Sk. No:1, Foça	2675368	3867408	4	4
+Estia Konukevi	BİLİNMEYEN83 (Sokak No:4, Gökçeada	2591019	4019149	4	9
+Çorba Konağı	Fazıl Paşa Cd 10/3, Zeytinburnu	2891320	4102323	1	9
+İskenderpaşa Konağı	Fetvane Sk. No: 4, Çanakkale	2640248	4014979	1	9
+Gizemli Konak	Barbaros Caddesi 19, Ayvalık	2669295	3931700	4	9
+Macaron Konağı	13 Nisan Cad.18. Sokak 53, Ayvalık	2669282	3931521	4	9
+Konya Mutfağı	Fatih mahallesi 201 cadde, 4555. Sk. No:2 kat 1, Isparta	3054200	3778655	1	9
+Konyaaltı Balıkçısı	Belediye Cd. manolya apt D:20/B, Konyaaltı	3065378	3687530	1	9
+Konyaaltı HOTEL	552. Sk. No:11, Konyaaltı	3064800	3687226	4	4
+Konyalılar Restaurant	Namık Kemal Bl. 19/1, Kepez	3068016	3690868	1	9
+Konak Lokantasi	Şht. Recep Koç Cd. No:43, Adalar	2913074	4087444	1	9
+Konya Sefası	Müze Bulv. Forum Aydın No:1, Efeler	2786161	3784636	1	9
+Konakoğlu 1924	İbrahim Şahin cad No:100, Bursa	2821952	4004167	1	9
+Gül Konakları	Sümer Cd, Ürgüp	3489785	3858537	4	9
+Konak 16	6. Kültür Sk. No:3, Osmangazi	2906699	4018163	2	9
+Konak Kültürevi	Yakut Sk. No:2, Nilüfer	2897868	4020890		9
+Beyzade Konakları	No:, Eflani Sk. No:9, Safranbolu	3269782	4124554	4	9
+Beylikdüzü Konfor	Barbaros Hayrettin Paşa Mh., 1992 sok., No:14 (E5 yanyol) Esenyurt	2864085	4101604	33	9
+Hanimeli Konagi	HANIMELİ KONAĞI, Yusuf Bey Cad No:3, Taraklı	3049444	4039654	4	9
+Konfor Huzurevi	Şehit Teğmen Akın Caddesi No:49, Çerkezköy	2801368	4128400	28	9
+Güvenç Konyalı	Ankara Cad, Hocapaşa Hamamı Sk. No: 4, Fatih	2897545	4101434	1	9
+Hasanpaşa Konağı	Ordu Cd. 25A D:1, Fatih	2896127	4100938	1	9
+Gunay Konyali	Koşuyolu Cd. No:86, Kadıköy	2903685	4100935	1	9
+Konuşma Kulübü	Miralay Şefikbey Sk. No:11, Beyoğlu	2898956	4103735	10	9
+Yıldız Konyalı	5/5 Galipbey Sokak &, Ortaklar Cd, Şişli	2899857	4106270	1	9
+Denizli Konağı	Meserret Yolu No:34, Merkezefendi	2908546	3777098	1	9
+Espressolab Konya	Şehir Cd. No:13/A, Meram	3246206	3786497	2	9
+Eskiciler Konağı	Kaynak Sokak 19, Eğirdir	3084851	3787497	4	9
+M1 Konya	Doç. Dr. Halil Ürün Caddesi 22, Selçuklu	3249630	3795079	19	9
+Skoda - Konmar	Albayrak Cd. NO:3, Selçuklu	3252367	3792455	33	9
+Konmetsan Alüminyum	4. Organize Sanayi Bölgesi, 405. Sk No:6, Konya	3258453	3795925		9
+Peşrevzade Konya	Refakat Sk. No:3C, Selçuklu	3246835	3788572	33	9
+Novotel Konya	Çevre Yolu Cd. No:38, Selçuklu	3246087	3788607	4	9
+Konakcı Gayrimenkul	Cengiz Topel Cd. 60/D, Tepebaşı	3051583	3977955		9
+ALPLA Konya	Büyük Kayacık Mah. 505 Sk. OSB No:3-3/A-1, Selçuklu	3264213	3797444		9
+MACFit Konutkent	Safranbolu Cd. No:12, Çankaya	3267529	3987532	24	9
+Elmalı Konak	Kızılay, Karanfil Sokak, Zafir İşhanı, D: No 4/74, Çankaya	3285493	3991985	1	9
+Sehrazat Konagi	Vali Fuat Cd. No:58, Eyyübiye	3878689	3715351	1	9
+Harput Konağı	Ulus Mahallesi Hükümet Caddesi & Hacı Bayram Veli Çarşışı B, Blok 42, Altındağ	3285749	3994304	3	9
+Maviboncuk Konukevi	Saldede Sokak No:24/2, Yıldırım	2917391	4017360	1	9
+Konyalı Kebap	Karacakaya Cd. No:149/c, Altındağ	3290766	3995556	1	9
+Neyzenler Konağı	Talatpaşa Blv No:85, Altındağ	3286383	3993389	2	9
+Kınacızade Konağı	Kale Kapısı Sk. No:28, Altındağ	3286473	3993882	1	9
+Süslü Konak	Lale Sk. No:8, Ataşehir	2911169	4099250	1	9
+Köroğlu Konağı	Sarıalan Mevkii, 14100 Merkez, Kartalkaya Yolu, Bolu	3179453	4063264	4	9
+Efendi Konagi	Ostim mahallesi 100. Yıl Bulvarı Kosova İş Merkezi, No:137/A, Yenimahalle	3274047	3998250	1	9
+Hanoğlu Konağı	Kulaksız 1. Sk. 5 A, Çorum	3495946	4055031		9
+Ziyagil Konağı	Hazeranlar Sk. 22/A, Amasya	3582903	4065221	4	9
+Ebrulu Konak	Hıdırlık Ykş. Sk. No:13, Safranbolu	3269461	4124390	4	9
+Kolağası Konak	Hükümet Sk. No:2, Safranbolu	3269193	4124556	4	9
+Hotel Konuk	Turgut Özal Cd. No:91, Gerede	3220578	4079512	4	9
+Latifoğlu Konağı	Gazi Osman Paşa Bulvarı 207, Tokat	3655227	4031206	21	9
+Eflanili Konağı	İnönü Cd. No:3, Kastamonu	3377528	4137587	1	9
+Dara Konagi	1. Cadde, Eski, Üç yol ayrımı, Artuklu	4074358	3731355	4	9
+Yay Konağı	1. Cadde No:194/B, Artuklu	4074107	3731380	1	9
+Timurciler Konağı	Sert Sk. No:10, Akçaabat	3956393	4102034	1	9
+Konakoğlu lokantası	Niyazi sürmen bulvarı No:60a, Ortahisar	3974935	4099738	1	9
+Yeni Bademli Konukevi	Köyü No 93, Gökçeada	2590122	4022893	4	9
+Vama Konuk Evi	Kaleköy Köyü Yolu küme evleri no 56C, Gökçeada	2589863	4023380	4	9
+Ömer Ağa Konağı	Güneş Sk. No:4, Ayvalık	2666094	3933403	4	9
+Fikret Bey Konağı	Cumhuriyet Cd. 2.Ara Sk. No:36 Cunda, Ayvalık	2666020	3933351	4	9
+Çanakkale Kent Konseyi	Tıflı Sokak 9, Çanakkale	2640235	4014774	24	9
+YundAntik Cunda Konaklari	Alibey (Cunda, Hayat Cd. No:23, Ayvalık	2665883	3933338	4	9
+Beyaz Konak Otel	Santral Sokak 1, Şile	2985665	4113754	4	9
+Hüseyin Bey Konağı	Sarıkaya Caddesi No:57, Ayvalık	2668655	3929033	4	9
+Önal Taş Konak	Cumhuriyet mahallesi mezarlik üstü mevki no, D:3, Bozcaada	2606645	3983308	4	9
+Bademli Konak Otel	94. Sk. No:5, Datça	2768301	3672606	4	4
+Beyaz Konak Evleri	63. Sk. No:39, Datça	2768550	3672258	4	4
+Konak Tuncel Efe	Atatürk Cd. No:55, Datça	2768651	3672353	4	9
+Konak Su HOtel	Atatürk Blv. No:59, Ortaca	2864756	3683701	4	9
+Konyaaltı Town Hall	Belediye Cd. No:77, Konyaaltı	3064167	3686556		9
+T.C. Konyaaltı Kaymakamlığı	901. Sokak 7, Konyaaltı	3064188	3687570		9
+Paçacı Şaban Konyaaltı	Öğretmenler Cd. No:27/A, Konyaaltı	3064100	3687495	1	9
+Konyaaltı Çiçek & Peyzaj	Atatürk Bulvarı, 924. Sk. No:107, Konyaaltı	3064100	3687212	33	9
+Türkiye İş Bankası Konyaaltı	Atatürk Blv. No:85A, Konyaaltı	3064230	3687287	12	9
+Dentgroup Antalya Konyaalti	563. Sk. No:2/A, Konyaaltı	3064346	3687416	6	4
+Sedir Restaurant Konyaaltı	Atatürk Blv. 66/A, Konyaaltı	3064422	3687626	1	9
+Ülkü Fırın Konyaaltı	Atatürk Bul, Başak Apt No:52/C-D, Konyaaltı	3064650	3687797	33	9
+Mercure Antalya Konyaaltı	Belediye Cd. No: 35, Konyaaltı	3065096	3687294	4	9
+Amerikan Kültür Konyaaltı	Banio Market, Uncalı Mh. Gazi Mustafa Kemal Bulvarı 121/11 Hasan, Konyaaltı	3062569	3688175	10	9
+Konyaaltı Hayvan Hastanesi	Gazi Mustafa Kemal Blv. No:110/A, Konyaaltı	3062680	3687264	33	9
+Tavuk Dünyası Konyaaltı	Belediye Cd. No:134, Konyaaltı	3063593	3686302	1	9
+VakıfBank Konaklı Şubesi	14100. Sok No:9/F, Alanya	3186627	3658913	12	9
+Konak Cafe ve Restaurant	Alanya	3199731	3653488	3	4
+Villa Konak Hotel	Yıldırım Cd. No:55, Kuşadası	2725713	3785741	4	9
+Tüvtürk Konak Izmir	1523. Sk. No:4, Konak	2715915	3843781	27	4
+Ege Üniversitesi Konukevi	Ege Ünv. Lojmanları No:2, Bornova	2722775	3846394	4	9
+Seçkin Konaklar Hotel	Neyzen Tevfik Cd. No:186, Bodrum	2742191	3703344	4	9
+Şirince Taş Konak	1. Sokak No:3, Selçuk	2743230	3794390	4	9
+Kerme Ottoman Konak	Çatal Çam Sk. Kadın Azmak Yanı No:50, Ula	2833274	3705574	4	9
+Konyalı Fikret Usta	SELVİLİ MAH. ŞEHİT PİLOT VOLKAN KOÇYİĞİY BULVARI NO:55 GÖZEL, Şht., Karabağlar	2712897	3837810	1	9
+Helvacılar Konağı - Pansiyon	36. Sk. No:6, Karacasu	2860589	3772781	4	4
+Sümbüllü Bahçe Konağı	Orhangazi Çk. No:16, Osmangazi	2905822	4018665	1	9
+Süleymanpaşa Kent Konseyi	Tavanlı Sk. No:12, Süleymanpaşa	2752284	4097995		9
+Hotel Selimpaşa Konağı	3062. Sk. No:15/1, Silivri	2835797	4105435	4	4
+HAS Konya Mutfağı	Süvari Cd. No:21, Küçükçekmece	2880015	4100025	1	9
+Konak Lounge Patisserie	Muhittin Şinasi Kurşun Cd, Bağiçi Sk. No:1, 59850, Çorlu	2780523	4115450	33	9
+Gusto Celepoğlu Konağı	Yayla Cd. No:50, Kırklareli	2722275	4173828	1	9
+Tarihi Paşahan Konağı	kadınlar pazarı, İtfaiye Cd. No:7, Fatih	2895442	4101678	1	9
+Hotel Sari Konak	Mimar Mehmetağa Cd. No: 26, Fatih	2897972	4100448	4	9
+Konak Dondurma Moda	Mühürdar Cd. No:73, Kadıköy	2902236	4098787	33	9
+İbrahim Ağa Konağı	Serme Sk. No: 8 D:4, Kartepe	3012836	4069347	4	9
+Konyali Meshur Pilavci	İğdelibahçe Sk. No 1/a, Kağıthane	2897416	4106864	1	9
+Ayşenaz Hanım Konağı	Köyü, Antalya	3177235	3701793	4	9
+Konya Sofrası Meram	Beyşehir Cd. No:271, Meram	3243082	3787885	1	9
+Müsiad Konya Şubesi	Sapanca Sokak 1A, Meram	3247474	3786325		9
+Fenomen Barbers Konya	Şefik Can Cd. 27/A, Selçuklu	3247400	3788097	33	9
+Bera Konya Hotel	Dr. Mehmet Hulusi Baybal Cd. No:9, Selçuklu	3248267	3787764	4	9
+Konya Final Lisesi	Künüri Sk. no:9, Selçuklu	3248418	3787158	10	9
+American Konya LIFE	Oya Sk. No:8, Selçuklu	3248520	3787112	10	9
+Konya Ülkü Ocakları	Ertuğrul Sokak 15, Selçuklu	3248833	3787272		9
+Halk Etliekmek Konya	Şerafettin Cd. 38/A, Karatay	3249679	3787304	1	9
+VakıfBank Konya Şubesi	Şems-İ Tebrizi Mahallesi Mevlana Caddesi T.C Vakıflar Bölge Müd. 33/C, Karatay	3249936	3787191		9
+Konya bit pazarı	Akçeşme Karatay Otogarı	3250309	3786564	33	9
+hich hotel konya	Celal Sk. No:6, Karatay	3250550	3787183	4	9
+Konya Şehir Hastanesi	Adana Çevre Yolu Cd. No:135/1, Karatay	3255043	3785797	5	9
+MediaMarkt Konya M1	Doçent Doktor Halil Ürün Caddesi, Konya	3249623	3795089	33	9
+Seyri Konya Otel	Malazgirt mahallesi Eyüp Sultan Caddesi, Burcu Sk. No:6, Selçuklu	3250161	3793658	4	9
+Konya Mobilyacılar Sitesi	Adres:, Çamkoru Sk. No:, Selçuklu	3251107	3791588	33	9
+Konya Kebap Evi	İstikamet Cd. No:3, Selçuklu	3251209	3791826	1	9
+Kütahya Lalezar Konağı	Germiyan Cd. No:78 D:80, Kütahya	2997898	3942177	2	9
+Konya Göz Hastanesi	Ünlüer Sokak 13, Selçuklu	3251712	3796550	6	9
+Anemon Konya Hotel	Belen Sk No:3, Selçuklu	3248175	3789467	4	9
+Konya Boğaziçi Koleji	Denizli Sk. No:76, Selçuklu	3247087	3788795	10	9
+Moloko Coffee Konya	Kerkük Cd. No:5/A, Selçuklu	3248692	3788443	2	9
+Arslanlı Konak Otel	Kemal Zeytinoğlu Cd. No:35, Odunpazarı	3052449	3976366	4	9
+Sini Konya Gıda San. ve Tic. A.Ş.	15. Sk. No: 7/A, Selçuklu	3261475	3799064	1	4
+Mihrioğlu Konağı AfyonEvi	Türbe Caddesi 6A, Afyonkarahisar	3053447	3875420	21	9
+Nevadium Batikent Konutlari	Batıkent, Batı Blv no: 109, Yenimahalle	3270760	3995577	4	9
+Kale Konak Cappadocia	Kale Sk. No:9, Nevşehir	3480566	3862980	4	9
+Saklı Konak Cappadocia	Karlık Sokak 2, Nevşehir	3480151	3862978	1	9
+Urgup Konak Hotel	Dereler Sk, Ürgüp	3490737	3863209	4	9
+Hotel Cave Konak	Dutlu Camii Mahallesi, İstiklal Caddesi Dar, 2. Sk. No. 5, Ürgüp	3490989	3862976	4	9
+Ahır Pub Konur	Konur Sok. No:24/B, Çankaya	3285636	3991742		9
+Adanos Konuk Evi	311. Sk. No:32, Avanos	3483855	3872141	4	4
+Tarihi Yeşilçam Konağı	Eti Zafer Sokak 14, Altındağ	3285605	3994231	3	9
+Atike Hanımın Konağı	Hamam Sok No:2, Yıldırım	2917189	4017580	1	9
+Yalova Kent Konseyi	Gazi Paşa Caddesi 27, Yalova	2926742	4065775		9
+Tatlı Konyalılar Etliekmek	Aydınlı Yolu Cd. No:10, Tuzla	2929990	4084988	1	9
+Tepeli Konya Mutfagi	D-100 Güney Yanyolu No:12, Kartal	2921639	4090237	1	9
+Nazende Kına Konağı	Talatpaşa Blv No:93/B, Altındağ	3286499	3993380		9
+Bride Kına Konağı	Divan Sk. No:13 D:B, Altındağ	3286456	3993479		9
+Hatipoglu Konagi Restaurant	Sevinç Sk. No:5, Altındağ	3286444	3993766	1	9
+Ciğer Konağı Tuzla	Cumhuriyet Cd. No:135/1, Tuzla	2930685	4081469	3	9
+Mehmet Efendi Konağı	Taşdelen Mesire Alanı, Taşdelen Cd. 20-22, Çekmeköy	2922438	4103777	1	9
+Köy Konağı Restoran	Leyla Atakan Cd. No:25, Kartepe	3013012	4069475	1	9
+Konca Av Market	Gazi Erdoğan Gürkan Cd. No:11/A, İzmit	2995020	4077142	33	9
+Kocaeli Kongre Merkezi	Kocaeli Kongre Merkezi Sekapark, İzmit	2989576	4076111		9
+Kardelen Konakları Safranbolu	Kaya Erdem Cd. No:21, Safranbolu	3268499	4124989	4	9
+Yeşilçam Konak ve Restaurant	Pirce Mevki, Köy Sk, Safranbolu	3273058	4124070	4	9
+Akyeri Konak Safranbolu	Fesleğen Sokak 1, Safranbolu	3268896	4125179	2	9
+Jasmin Konak Otel	Zenginler Mah KURTULUŞ CADDESİ. Prof. Dr. Ataman Demir SOK. No 18, Antakya	3616289	3620004	4	9
+Sivas Sanat Konagi	No:20 Dispanser Sokak, Sivas	3701862	3975797	21	9
+Nihavend Konağı ve Bahçesi	Kuleli Sk. No:1, Kastamonu	3377898	4137541	4	9
+Kastamonu Kadıoğlu Konak	Kırkçeşme Cd. No:1, Kastamonu	3378078	4137757	4	9
+Urfam Konuk Evi	Karameydanı Camii Karşısı Beykapısı Mh, 933. Sk. No:6, Eyyübiye	3879121	3715232	4	9
+Mardin Osmanlı Konağı	1. Cadde No:157, Artuklu	4074232	3731409	4	9
+Cercis Murat Konağı	1. Cadde No:517, Artuklu	4073385	3731281	1	9
+Pokut Doğa Konukevi	Pokut Yaylasi Camlihemsin	4102264	4096296	4	9
+Deniz Konak Otel	Eski Rize Hopa Yolu No:94, Pazar	4088104	4118008	4	9
+Konfor Dugun Sarayi	Ayder Yolu, Ardeşen	4097594	4117135		9
+Bizim Konak Çayevi	Çıkmaz Sk. No:2, Yakutiye	4126821	3990353	2	9
+Alacati Zeytin Konak Hotel	Fahrettin Altay Caddesi 4, Çeşme	2637981	3828253	4	9
+Cumbali Konak Hotel Alacati	13013 Sok No:6, Çeşme	2637704	3828215	4	9
+Zeytinli Konak Butik Otel	Şirince Köyü 209, Sokak No:10, Selçuk	2743173	3794313	4	9
+Urla Taş Konak Otel	Yıldız Park Sk. No:22, Urla	2676922	3832279	4	9
+Cunda Taş Konak Otel	Mithatpaşa Mh Şafak Sokak Aralığı, No:18, Ayvalık	2666151	3933385	4	9
+Assos Seyir Konakları Otel	Namazgah Mevki No:26, Ayvacık	2637799	3949881	4	9
+Petunya Konak Boutique Hotel	Orta Pınar Cd. No:3, Marmaris	2821860	3679330	4	9
+Konyalı Etli Ekmek Marmaris	48. Sk. No:6, Marmaris	2827192	3685578	1	4
+3oda Kaş Konuk Evi	Çamurköy Sokak 70, Kaş	2965888	3622563	4	9
+Şişçi İbo Konyaaltı Şubesi	600. Sk. No:47, Antalya	3065421	3688009	1	4
+voco Antalya - Konyaalti by IHG	642. Sk. No: 28, Konyaaltı	3064950	3687559	4	4
+Ozel Asmali Konak Huzurevi	836. Sk. No:12, Konyaaltı	3064283	3688368	28	4
+Konyaaltı Ayten Çağıran Ortaokulu	Anadolu Caddesi 162, Konyaaltı	3063693	3689428	10	9
+Istek Antalya Konyaalti Okullari	1257. Sokak No:4, Konyaaltı	3062201	3688558	10	9
+Kral Künefe - Konyaaltı Antalya	Atatürk Blv. No:165A, Konyaaltı	3063403	3686505	33	9
+Garanti BBVA Konyaaltı Şubesi	Konyaaltı Cd. No: 74/A, Muratpaşa	3068435	3688498	12	9
+Taş Konak Restaurant Manavgat	Küme Evleri, Manavgat	3145464	3679700	1	9
+Lavantalı Konak Otel and Restoran	2124/1. Sk. No:3/1, Seferihisar	2681464	3816367	1	4
+Bergama Taş Konak Hotel	Taksim Cd. No:25, Bergama	2718584	3912313	4	9
+Konak Halk Eğitim Merkezi	Mithatpaşa Cad, Konak	2712133	3841005	10	9
+Pablo Artisan Coffee Konak	859. Sokak 3C, Konak	2713049	3842081	2	9
+Yapı Kredi - Konak Şubesi	Anafartalar Caddesi No:8 İzmir	2712997	3841840	12	9
+Uludağ Üniversitesi Devlet Konservatuvarı	Uludağ Ünv. No:244, Nilüfer	2886124	4022106		9
+Konya Pide Lahmacun Salonu	F. Rüştü Zorlu Cd. No:5, Dursunbey	2862789	3958600	1	9
+Kadı Konağı Butık Termal	Sok, Cami Aralığı No:2 D:2, Osmangazi	2902094	4020210	4	9
+Bey Konagi Organizasyon Merkezi	Soğanlı Botanik Parkı D:4/D, Osmangazi	2904023	4021826		9
+Samakof Kir Restoran Ve Konaklama	Demirköy girişi jandarma karakolu yanı, Kırklareli caddesi no:71	2775699	4182128	1	9
+İkiz Konak Boutique Hotel	Marmara Region, Recaizade Sk. No:32 D:1, Kadıköy	2902793	4099401	4	9
+Konyalı Ferdi Usta Ortaköy	Muallim Naci Cd. No:25/A, Beşiktaş	2902611	4104849	1	9
+Yeniceri Ahmet Aga Konagi	Allahkerim Caddesi No:3, İbradı	3158430	3707607	4	9
+Espressolab Konya Melikşah Caddesi	Yenice Sk. No: 2, Meram	3246915	3786975	2	9
+Konsolosluk Yeminli Tercume Burosu	Şükran Mahallesi, Mimar Muzaffer Cad Rampalı Çarşı Kat: 2 No: 171A, Meram	3249398	3787111		9
+Ziraat Bankası Konya Şubesi	Sahibiata Mahallesi Vali Muammerbey Caddesi, Konya	3249704	3787169	12	9
+Konya Sürücü Kursu Aladdin	Sarı Hafız Sk. No: 14/A, Karatay	3250197	3787561	10	9
+Hilton Garden Inn Konya	Kışlaönü Sk. No:4, Karatay	3251357	3786863	4	9
+Konya Tropical Kelebek Bahçesi	İsmail Kaya Cd. NO:244, Selçuklu	3246145	3794836	20	9
+Gherdan Park Hotel-Konya	Konya Aktar, Doç. Dr. Halil Ürün Caddesi 23/AE, Selçuklu	3249740	3794767	4	9
+Türkiye İş Bankası Konya Ticari	Ankara Cd. No:226, Karatay	3252782	3792414	12	9
+Özel Konya Formkampüs Koleji	Selçuklu, İsmail Kaya caddesi, Sille parsana Mahallesi, Şehit Celal	3246955	3794104	10	9
+Ramada Plaza by Wyndham Konya	Yeni İstanbul Cd. No:58, Selçuklu	3251157	3793520	4	9
+MAN Truck & Bus Konya	Ankara Caddesi 242, Karatay	3253480	3793106		9
+Konya Korku Evi Musallat	Studio Style, Cevherhan Sk. 4/D, Selçuklu	3251068	3794646		9
+MediaMarkt Konya Kulesite AVM	Simit Sarayı Konya Kule Site AVM, Kule Cd. Konya Kule Site AVM No:8, Selçuklu	3249301	3788972	33	9
+Konya Başkent Üniversitesi Hastanesi	Saray Caddesi 1, Selçuklu	3245656	3788468	6	9
+Konyali Kardesler Etli Ekmek	Atatürk Blv, Odunpazarı	3050355	3976451	1	9
+Arasta Konak Boutique Hotel	Paşaoğlu Sokak 8, Odunpazarı	3052636	3976358	4	9
+MM Migros - Bosna Konya	Osmanlı Cd. No:38A, Selçuklu	3252291	3801060	17	9
+Club Inferno Mania Konya	Konya Caddesi 231, Kadınhanı	3251707	3800550		9
+Konak Bezirhane Cave Otel	Mevkii, Zafer Cd. No:15, Ürgüp	3489647	3858199	4	9
+Mavera Mürüvvet Hanım Konağı	Çamyurdu Cd, Melikgazi	3553793	3868004	2	9
+Mahall Balo ve Kongre Merkezi	Sivas Blv. No:230, Melikgazi	3554113	3874036		9
+Bilecik KONAK Cafe&Restaurant	Cumhuriyet Cd. No:17, Bilecik	2998026	4014454	1	9
+Mudurnu Haci Sakirler Konagi	Sakalar Sk. No:1, Mudurnu	3121362	4045881	4	9
+Kadifeli Konak Boutique Hotel	Biberya Sk. No:8, Kartepe	3012742	4069642	4	9
+Mengen Konağı Çay Bahçesi	Yakacık Bulvarı No:30, Yenimahalle	3277205	4002200	1	9
+Villa Sapanca Butik Konukevi	Seymen Sokak 3/1, Sapanca	3026675	4069562	4	9
+Konak Garden Cafe Restaurant	Yenikent Mh, Derince	2981470	4076810	1	9
+İmren Lokum Konak Otel	Safranbolu	3269252	4124589	4	4
+Turgut Reis Konak Otel	Akpınar sok No: 27, Safranbolu	3269285	4124201	4	9
+Dilek Hanım Konağı SÜRER	Atatürk Bulvarı, Karabeşe Çk. No: 8, Şahinbey	3737291	3706169	4	9
+Efebey konagı butik otel	Şakir Sk. No:3, Şahinbey	3738170	3706694	4	9
+Yemen Kahvesi, Konaklar, Trabzon	Şh. Astğm. Orhan Sancar Caddesi 30/1, Ortahisar	3977874	4099005	2	9
+Armada Düğün ve Kongre Salonu	5. Sk. No:17, Palandöken	4124479	3988775		4
+Babalık Doğal Yaşam Konağı	Yalı Mahallesi No:48, Fındıklı	4121556	4129671	4	9
+Alaçatı Sultan Konak Butik Otel	Alaçatı Otelleri, 12076 Sokak No:4, Çeşme	2637114	3827736	4	9
+Murat Paşa Konağı ''Butik Otel''	Gülpınar Cd. No:90, Ortaca	2864240	3684185	4	9
+Fehu Konak Nitelikli Kahve Evi	126. Sk. No:36, Seferihisar	2678572	3819495	2	4
+İzmir Devlet Tiyatrosu Konak Sahnesi	Mithatpaşa Cd. No:110, Konak	2712363	3841462		9
+Dr. Öğr. Üyesi Ayşe Konaç	Ak Apartman, Fişekhane Cd. No:34 Kat:5, Bakırköy	2887193	4097824		9
+Garanti BBVA Beşevler Konak Şubesi	Beşevler Cd. 69/B, Nilüfer	2897925	4020622	12	9
+852 Hong Kong Cafe Restaurant	Şevkibey Sok. No: 42 - 44, Kadıköy	2902883	4098370	1	9
+Sair Abay Konanbay Anadolu Lisesi	Sultangazi	2889897	4109879	10	4
+Denizli Oto Ekspertiz Oto Kontrol	25. Sk. No:21/A, Merkezefendi	2908903	3779548	27	4
+Ikonia Garden Dugun ve Kongre Merkezi	Harmancık Sk. No:22, Meram	3244545	3783196		9
+Konya Gıda Kontrol Laboratuvarı Müdürlüğü	Karacihan Cami Sk. 1 A, Meram	3247375	3786010		9
+Tavuk Dünyası Konya Kentplaza Avm	Bedir Mahallesi Ziya Ülhak Caddesi No:2, Konya	3249480	3790580	1	9
+Konya Kentplaza Alisveris ve Yasam Merkezi	Ataseven Cd. No:2, Selçuklu	3249465	3790569	19	9
+Decathlon Konya Kent Plaza AVM	Ataseven Cd. No:2 Kat:1, Selçuklu	3249457	3790489	33	9
+Gümüşler Bosch Oto Servisi Konya	Elmalı Caddesi 14, Selçuklu	3249720	3789521	27	9
+Yapı Kredi - Konya Mesnevi Şubesi	Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi No:128/1 Konya	3249799	3789288	12	9
+Dedeman Konya Hotel and Convention Center	Eski Sille Caddesi 1, Selçuklu	3247579	3789376	4	9
+Ziraat Bankası Yunak Konya Şubesi	Hükümet Cd. No:68A, Yunak	3173579	3881337	12	9
+Ziraat Bankası Sarayönü/Konya Şubesi	Doğu İstasyon Mahallesi Tahir Çelik Caddesi No: 56 / 42430 Sarayönü, Konya	3240540	3825933	12	9
+Turkmenoglu Plaza Dugun Ve Kongre Merkezi	Ortaköy Sk. No:6, Selçuklu	3252608	3799006		9
+Armonia Deluxe Balo & Kongre Salonu	Çakır Sk. No:11, Talas	3554758	3869782		9
+Beypazarı Tarihi Taşkıran Konağı Otel	Lale Sk. No:8, Beypazarı	3191703	4016949	4	9
+Konyalı Etli Ekmek Fırın Kebabı	Çetek Sk. No: 2, Bolu	3161107	4073658	1	9
+Muhsin Bey Konak Butik Otel	Cumhuriyet Cd. No:44, Safranbolu	3268547	4124863	4	9
+Aynur Hanım Konağı Butik Otel	Fabrika Cd. No:18, Şahinbey	3737626	3705965	4	9
+Turkmen Konak Boutique Hotel Restaurant	1272. Sk. No:26, Eyyübiye	3878595	3714852	4	4
+Kral Palace Dugun ve Konferans Salonu	153, Malatya Cd, Elazığ	3914880	3865269		9
+Ataturk Universitesi Konuk Evi 1	Atatürk Ünv. No:38, Yakutiye	4125396	3990383	4	9
+Özel Akdeniz Şifa Konyaaltı Tıp Merkezi	Atatürk Bulvarı 81, Konyaaltı	3064248	3687335	5	9
+Alanya Cemal Bey Apart Otel Konaklama	Navalıoğlu Sk. No:3, Alanya	3200652	3654436	4	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Burtom Konur Estetik ve Saç Ekim Merkezi	Zübeyde Hanım Cd. No:12/3, Osmangazi	2902059	4020478		9
+Garanti Emlak Konut Şube-2 Paramatiği	Salih Omurtak Cd. No: 164/A, Çorlu	2780563	4115864	12	9
+Hadımköy 2.Etap Kiptaş Konutları Site Yönetimi	Terme Sokak 4/u, Arnavutköy	2863813	4111111		9
+Ziraat Bankası Buğday Pazarı/Konya Şubesi	Fevziçakmak Mahallesi Adana Çevre Yolu Caddesi No: 24 B / 1 42050, Konya	3252677	3790800	12	9
+Kuveyt Turk Zafer Sanayi Konya Subesi	Selçuklu Cd. No: 35 D:37	3251478	3794157	12	9
+Konya Ağır Vasıta - Scania Yetkili Servisi	Dr. Sadık Ahmet Caddesi 27, Selçuklu	3253137	3794855	33	9
+Otokoç Konya Ford Yetkili Satıcı ve Servis	Sancak Mahallesi Büyük Irmak Sokak No:1, Konya	3251583	3796433		9
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+Tekirdag Limani Veteriner Sinir Kontrol Noktasi Mudurlugu	Gazi Hasan Paşa Cd. No:114 Kat:1-4, Süleymanpaşa	2748728	4094336		9
+Ziraat Bankası 24 Ağustos-Akşehir/Konya Şubesi	Yeni Mahallesi 24 Ağustos Caddesi No: 4 B 42550 Akşehir Konya	3142027	3835958	12	9
+Beykoz Konakları Vakfı Ortaokulu ve Imam-Hatip Ortaokulu	Soğuksu Caddesi 24, Beykoz	2910436	4110855	10	9
+Konya Sağlık Bilimleri Üniversitesi Beyhekim Eğitim ve Araştırma Hastanesi	Devlethane Sokak No:2/C, Selçuklu	3248357	3798866	5	9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Ionia Guest House / İonia Konuk Evi ( Saman Ev / Saman Otel )	Hıdırbeyli Mahallesi, Ilıca Caddesi 18, Germencik	2759095	3789121	4	9
+KONFAD	Alay Caddesi 35, Meram	3247705	3786933		9
+Konakkids	Hekimler Sokak 8, Gürsu	2919544	4021212	2	9
+Konyar	Velibaba mahallesi Yakacık Caddesi numara 118/b, Pendik	2925072	4090712	1	9
+Konyalizade	Gökçe Sk. No:27 D:1A, Ataşehir	2913445	4098616	1	9
+Konyadan	Mustafa Kemal Cd. no:52/a, Kahta	3861297	3778839	1	9
+Taş Konak	Mahallesi, 129. Sk. No:31 D:27, Kemalpaşa	2741382	3843192	2	9
+Taş Konak	Selanik Cd No:19, Çankaya	3285621	3992025	2	9
+Hükümet Konağı	Mustafakemalpaşa	2841361	4003553		4
+Osmanbey KonağI	Hamamönü, Tanış Sk. No:25, Altındağ	3286594	3993203	1	9
+AlaNarin Konak	11071 Sokak No: 6, Çeşme	2637388	3828865	4	9
+Kisik Konagi	Yeşilyurt Köyü Yolu, Ayvacık	2656758	3955877	4	9
+Değirmen Konukevi	Yukarıkaleköy No:78, Gökçeada	2589849	4023246	4	9
+Konak Hotel	Cumhuriyet Cd. No:75, Şişli	2898627	4104256	4	9
+Boğaziçi Konakları	Yeni Kordon 1. Sk, Çanakkale	2640895	4013095		9
+Konfor Mobilya	367. Sokak 14/a, Bornova	2720264	3845025	33	9
+Konfor Mobilya	Yeşillik Caddesi 384, Karabağlar	2713448	3837747	33	9
+Konfor Mobilya	Süleyman Demirel Bulvarı 8, Pamukkale	2910541	3775121	33	9
+Konya Mutfağı	23 Nisan Mahallesi 75. Yıl Bulvarı Rızvanoğlu Paçacı İş Merkezi No:, Nilüfer	2895108	4022099	1	9
+Adali Konukevi	İnönü Cd. No:50, Bozcaada	2606829	3983609	4	9
+Başak Konukevi	Bozcaada,Çanakkale	2606783	3983445	4	9
+Rengigul Konukevi	Atatürk Caddesi 31, Bozcaada	2606930	3983555	4	9
+Toki Konutları	Paşa Sk, Keşan	2664637	4084288		9
+Konak Pastanesi	Muammer Aksoy Caddesi 25, Edirne	2659512	4165278	2	9
+Asmalı Konak	Saraçlar Caddesi 135, Edirne	2655367	4167130	1	9
+Asmalı Konak	Gazi Mustafa Kemal Cad. No:6, Ümraniye	2915592	4101757	2	9
+Asmali Konak	Asmazlar Cd. No:13, Safranbolu	3269333	4124673	4	9
+Yunanistan Konsolosluğu	123. Sokak, Edirne	2658315	4166682		9
+Yunanistan Konsoloslugu	Atatürk Caddesi 366/1A, Konak	2714271	3844095		9
+Camlıca Konakları	Rauf Paşa Hanı Sok, Üsküdar	2905164	4101545	4	9
+Konak Dondurma	Metin Kasapoğlu Cd. No:44, Muratpaşa	3072254	3686815	33	9
+Akustikname Konyaaltı	Akustik Name, Belediye Caddesi 132, Konyaaltı	3063608	3686310		9
+Public Konyaaltı	Altınkum mahallesi Akdeniz Bulvarı, Kent Meydanı, D:176/C, Konyaaltı	3063756	3686212	1	9
+Konak Kebap	Batıkent Mah, Bülent Ecevit Blv No:62/1-2-3, Tepebaşı	3045760	3979190	1	9
+KONAK CAFE	Eskihisar Sahili/Gebze	2943025	4076963	2	9
+Konyaaltı İlkokulu	1420. Sk. No:10, Konyaaltı	3062469	3689271	10	4
+Konyaaltı Konakları	Konyaaltı	3063118	3689018	4	4
+Konyaaltı Evleri	Konyaaltı	3060270	3684478	4	4
+Adapark Konutları	Necdet Adalı Cad, Kepez	3068811	3691523	4	9
+Kontes Kuafor	ataşen apartmanı, Konyaaltı Cd. no 8, Muratpaşa	3069673	3688570	33	9
+Konyaaltı Travel	121. Sk. No:2, Muratpaşa	3069695	3688571		4
+Konaklı Mahallesi	Konaklı, Alanya	3188774	3657919		9
+KONAK LOKANTASi	Topkapı Cd. No:26, Fatih	2892824	4102029	1	9
+Konak Restaurant	Erhan Cd. No: 85, Talas	3556002	3868228	1	9
+Konak Restaurant	Şehit Abdullah Çavuş, 12 Şubat Kurtuluş Parkı, Caddesi, Onikişubat	3688147	3758838	1	9
+Konak restaurant	Divanyolu Cd. No:34, Eyyübiye	3879042	3715125	1	9
+Dara Konutlari	Akdeniz Mah, Mezitli	3450466	3673608		9
+Konaktepe Restaurant	Yaylalı Köyü, Alanya	3209536	3653416	1	9
+Ekmek Konağı	1754. Sk. No:3, Yenişehir	3460074	3679183	33	4
+Konfor Oto	Murat Apt, Gazi Mustafa Kemal Blv. No:53, Akdeniz	3463627	3681171		9
+Konyalı Akevler	52/1. Sk. No:245, Karabağlar	2709764	3839248	1	4
+Konut Diyarı	Kitaş, Adalıoğlu Sitesi No:10/B, Kuşadası	2726087	3784703		9
+Has Konyali	İÇ KAPI, İnönü Cd. No:46 NO: 2, Bodrum	2731296	3710151	1	9
+Konak Kafe	Karanfil Sk. No:44, Çankaya	3285573	3991559	2	9
+Simit Konağı	Aşık Veysel Cd. No:1, Küçükçekmece	2880377	4105942	33	9
+Konak Pier	Pier AVM, Atatürk Cd. No:19, Konak	2712962	3842235	19	9
+Konyalı Alsancak	Hürriyet Blv. No:1 D:B, Konak	2713845	3842654	1	9
+Konyalı Mirzaoğlu	Fevzi Paşa Cd. No:89 D:B, Aliağa	2697457	3879987	1	9
+Meglen Konak	220.sokak no:43, Selçuk	2743465	3794268	4	9
+Gullu Konaklari	No: 44, Selçuk	2743447	3794240	4	4
+Mystic Konak	211 Sokak No 7, Selçuk	2743290	3794133	4	9
+Paşa Konağı	Dolayoba Cd. No:36, Kartal	2923807	4091055	1	9
+Pasa konagi	Elazığ Havalimanı yolu	3925526	3861563		9
+Kontrbus Bulvar	Adnan Menderes Blv. 101/B, Efeler	2784582	3783897	2	9
+Zirve Konutları	36. Sk, Çine	2805492	3762127	32	4
+Konak Peruk	904. Sk. No: 43, Konak	2713388	3842155	33	4
+Kestaneciler Konağı	4307. Sk. No:86, Kula	2864980	3854901	21	4
+Konya Sofrası	Gönen	2765156	4010798	1	4
+Beykoz Konakları	Acarkent Mah, Beykoz	2912295	4111823	4	9
+Kongre Kafe	Merinos Parkı, Osmangazi	2905271	4019938	2	9
+Mercan Konaklari	Marmara Mah. Ulusum Cad, Sahil / ISTANBUL No: 4/1, Beylikdüzü	2865574	4097317	32	9
+Sanabel Konakları	Bilginler Cad, Nilüfer	2896717	4020553		9
+Seyir Konutları	Şemikler Mah. 3137 Sk. No: 2 B, Gümüşler Blv, Merkezefendi	2904946	3779545		9
+Yurt Konserve	Eski Silivri Yolu Cd. No:8, Büyükçekmece	2856177	4101975	3	9
+Hanedan Konağı	Germiyan Cd. No:79, Kütahya	2997902	3942196	1	9
+Dürüm Konaği	Posta Cd. No:58 D:C, Güngören	2886880	4101409	1	9
+Taşdelen Konakları	Çukuryurt Yolu, Saray	2791209	4144095		9
+Şehrigül Konakları	Varnalı Caddesi 29, Silivri	2824716	4108475		9
+Soyak Konforia	Deliklikaya Yolu, Başakşehir	2867490	4111023		9
+Kiptaş Konutları	Velibaba Mah, Pendik	2925578	4091286		9
+Akça Konakları	3020. Sk No:31 D:37, Esenyurt	2863384	4107294	4	4
+Catalca Konaklari	Kaya Metal, Fetih Caddesi 16, Çatalca	2845559	4114647		9
+Dareyn Konak	İskenderpaşa, İskenderpaşa Mah.kıztaşı Cad, Eski Saraçhane Sk. no:32, Fatih	2895106	4101605	4	9
+Norveç Konsolosluğu	Kadıkoy Rıhtım Otel, Rıhtım Caddesi 62	2897668	4102188		9
+Fahri Konsolos	Dr. Esat Işık Cd. No. 30 D:C, Kadıköy	2902630	4098541		9
+Kontra Plak	Galatasaray Lisesi Yanı, Yeni Çarşı Cd. 60/A, Beyoğlu	2897847	4103166	33	9
+Sarı Konaklar	ŞOK, Selçuklar Sokak 13, Beşiktaş	2902896	4108011		9
+Camlibahce Konaklari	Çamlı Bahçe Evleri, Kısıklı Caddesi 94, Üsküdar	2905883	4102235		9
+Lezginoğlu Konyalı	Yahya Kemal Cd. No:41, Bayrampaşa	2889443	4104019	1	9
+Konak Eczanesi	Menekşe Cd. No:114, Polatlı	3213022	3957810	7	9
+Konyalı Köşk	Asil Sokak 3, Gaziosmanpaşa	2891276	4105817	1	9
+Dersaadet Konakları	Yaren Sokak 4, Kağıthane	2896431	4108307		9
+Konoha Maslak	Maslak Mahallesi, Nazmi Akbacı iş merkezi no:104 ic kapi no 5, Ahi, Sarıyer	2902220	4111362	1	9
+Tepeşehir konutları	D:3, Döşemealtı	3061632	3704749	32	4
+Ottoman Konya	Meram Yeni Yol Caddesi	3244823	3786298	2	9
+Konya Doviz	Nişantaşı Mahallesi Metehan Caddesi Yapıcı İş Merkezi A Blok No:69, Selçuklu	3248462	3787653		9
+Konya At Çiftliği	Sulubahçe Sk. no.9, Meram	3245254	3781572		9
+Konya Hospital	Şerafettin Cd. No:95, Karatay	3249434	3787703	5	9
+Konya Valiliği	SAHİPATA MAHALLESİ, TEVFİKİYE CADDESİ, NO:3 YÜZÜKTAŞI, İŞ HANI NO:15, Karatay	3249987	3787115		9
+Çelebi Konağı	Mengüç Caddesi 48, Karatay	3250357	3786763	2	9
+Konya Otel	Naci Fikret Sk. NO:8, Karatay	3250317	3787175	4	9
+Dent-i Konya	Sayılan Sk. No:15/A, Selçuklu	3250695	3795480	6	9
+Konel Elektronik	Fevziçakmak Mah Hüdai Caddesi Kottim Osb, No:51, Karatay	3253027	3791705	33	9
+Uşak Konağı	1. Çavdar Sk. No:9, Uşak	2940477	3868060	1	9
+Kuyulu Konak	Yücelti Sk. No:28, Uşak	2940429	3868130	4	9
+Çiftlikzade Konağı	Özgüven Sk. No:10, Selçuklu	3241299	3792470	2	9
+Konya Otogar	Yazır Mah, Selçuklu	3250956	3795060		9
+Konya Restoran	Ankara Cd. No: 123, Selçuklu	3250617	3789722	1	9
+Türkmenler Konya	Belh Cd. No:51, Selçuklu	3250338	3789591	33	9
+ibis Konya	Seker Mah Cevreyolu Caddesi No 36 Selcuklu, Konya	3246045	3788573	4	9
+Birevim Konyada	Ahmethilmi nalçacı cad, Selçuklu	3249352	3788614		9
+Vadişehir Konutları	Vadişehir Mah, Odunpazarı	3054986	3973589		9
+Afyon Konağı	59 Sok No:1, Afyonkarahisar	3050937	3877190	1	9
+Konfor Medikal	Veysel Karani Cd. 7/C, Selçuklu	3252232	3797960	6	9
+Anka Konutları	3246. Sk, Çankaya	3263914	3986457		4
+Konuşan Petshop	Ordu Caddesi 32, Seyhan	3533085	3699560	33	9
+Kapadokya Konak	Musa Tükel Cd. No: 4, Nevşehir	3479564	3862893	4	9
+Konur Hotel	Meşrutiyet Mahallesi, Konur Sok. No:7, Çankaya	3285639	3991893	4	9
+Park Konak	Yozgat Yolu 4. Km, No: 406, Yerköy	3455677	3966020	20	9
+Sevdalı Konaklar	112. Sk, Avanos	3484758	3872034	4	4

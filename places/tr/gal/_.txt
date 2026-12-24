@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_51_80 3_86_76 3_53_78 3_52_81 3_53_81 3_53_82 3_53_83 3_56_73 3_72_82 3_55_73 3_57_73 3_59_78 3_59_72 3_59_73 3_61_73 3_58_73 3_58_72 3_60_72 3_62_73 3_57_82 3_58_82 3_78_79 3_57_81 3_54_74 3_75_81 3_54_77 3_63_73 3_64_72 3_65_72 3_64_73 3_65_73 3_67_72 3_68_72 3_66_73 3_68_73 3_69_73 3_61_79 3_81_74 3_69_79 3_54_76 3_54_75 3_54_73 3_56_76 3_53_79 3_54_79 3_54_80 3_55_74 3_71_83 3_54_78 3_59_76 3_58_77 3_64_75 3_86_79 3_54_82 3_72_72 3_55_75 3_58_81 3_55_76 3_58_80 3_59_80 3_65_75 3_54_81 3_74_76 3_71_81 3_62_81 3_67_76 3_55_77 3_56_75 3_55_78 3_56_74 3_58_75 3_57_76 3_55_80 3_63_82 3_57_77 3_57_80 3_55_79 3_56_77 3_57_78 3_75_73 3_66_79 3_59_81 3_78_75 3_57_75 3_56_78 3_69_81 3_56_80 3_55_81 3_72_73 3_71_77 3_57_79 3_55_82 3_55_83 3_74_74 3_54_83 3_56_82 3_76_81 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_61_75 3_63_74 3_63_75 3_62_76 3_59_75 3_64_74 3_65_80 3_70_73 3_58_76 3_60_76 3_58_78 3_58_79 3_60_79 3_61_77 3_61_78 3_63_77 3_63_76 3_64_76 3_64_79 3_60_77 3_65_76 3_65_79 3_66_74 3_68_75 3_70_74 3_77_74 3_67_75 3_74_79 3_65_77 3_66_76 3_68_76 3_69_75 3_69_77 3_71_73 3_79_82 3_76_76 3_70_77 3_70_76 3_71_74 3_68_78 3_69_78 3_70_79 3_67_79 3_59_82 3_61_81 3_62_80 3_60_81 3_63_81 3_75_75 3_66_80 3_67_81 3_68_81 3_62_82 3_65_82 3_65_81 3_68_82 3_70_82 3_71_80 3_67_82 3_71_72 3_72_71 3_73_72 3_74_73 3_72_74 3_72_81 3_73_80 3_72_75 3_73_75 3_73_74 3_73_81 3_73_82 3_74_82 3_70_81 3_73_79 3_78_77 3_64_83 3_64_82 3_75_74 3_74_78 3_76_75 3_77_75 3_79_74 3_80_75 3_80_74 3_79_79 3_81_75 3_79_77 3_80_76 3_82_75 3_74_81 3_65_83 3_70_84 3_69_82 3_80_77 3_81_77 3_77_81 3_79_81 3_77_82 3_78_82 3_88_79 3_75_82 3_80_80 3_80_81 3_81_82 3_82_81 3_82_77 3_83_77 3_84_76 3_84_77 3_83_74 3_82_79 3_84_74 3_85_78 3_86_77 3_82_82 3_86_81 3_85_82
+The Galliard	Ayazağa Cendere Cd. 109/C, Sarıyer	2898660	4110771	1	9
+Galon Pub	İskele Cd. No: 76, Karaburun	2651663	3864788		9
+Gala Selimiye	Gemecit küme evler No: 18, Marmaris	2808637	3670958	4	9
+Galeri Kristal	Serik Cd. No:113, Kepez	3079147	3692358		9
+Gallion Hotel	Atatürk Blv. No:109, Alanya	3198766	3654638	4	9
+Galata Alacarte	4433 CADDE NO:4/A, Nazilli	2827333	3790273	1	9
+Gala Kokoreç	Reşit Paşa Cd. No:78, Avcılar	2871973	4098041	1	9
+Galata Dondurma	Yeniçeriler Cd. No:1, Fatih	2897140	4100831	33	9
+Payidar Galata	Büyük Hendek Cd. No:35, Beyoğlu	2897280	4102673	1	9
+Firuzende Galata	Anemon Galata Hotel, Büyük Hendek Cd. No:5 D:5. KAT, Beyoğlu	2897394	4102574	1	9
+Pepo's Galata	Camekan Sk. no:1/d, Beyoğlu	2897446	4102535	1	9
+Salon Galata	Bankalar Cd. No:3 D:A, Beyoğlu	2897465	4102367	1	9
+Salt Galata	Bankalar Cd. No:11, Beyoğlu	2897348	4102391	21	9
+Galatahan Hotel	Bankalar Cd. NO:22, Beyoğlu	2897247	4102442	4	9
+Galata Kitchen	Tatar Beyi Sk. 9 B, Beyoğlu	2897531	4102578	1	9
+Dükkan Galata	Tatar Beyi Sk. No:15/B, Beyoğlu	2897538	4102597	2	9
+Galata Simitçisi	Mumhane Caddesi 47A, Beyoğlu	2897926	4102486	33	9
+Fasuli Galataport	Kılıç Ali Paşa Cd. No:6, Beyoğlu	2898153	4102609	1	9
+COOKSHOP. Galataport	Kılıçali Paşa Mahallesi, Meclis-i Mebusan Caddesi, Kapı No:8 / 102, Beyoğlu	2898429	4102635	1	9
+The Populist Galataport	Galataport, Kılıçali Paşa Mah. Meclis-i Mebusan Cad L5 Blok No: 8/2D, Beyoğlu	2898614	4102729	1	9
+Vandal Galataport	Galataport İstanbul, Meclis-i Mebusan Cd. No: 8, Beyoğlu	2898548	4102700	1	9
+Kiva Galataport	Kat: Zemin +, Kılıç Ali Paşa Mah. Meclis-i Mebusan Cad No:8/4G, Beyoğlu	2898502	4102676	1	9
+Galette Kuzguncuk	İcadiye Cd. No:45, Üsküdar	2903046	4103510	2	9
+Ekavart Gallery	Gümüşsuyu, Asker Ocağı Cad. Süzer Plaza No:15, Beyoğlu	2899224	4104039	21	9
+Galerie Faruk	2. Kale Sk, Nevşehir	3480441	3862912	33	9
+Galeri Soyut	Şht. Mustafa Doğan Cd No:26/A, Çankaya	3285585	3987431	21	9
+Galva Metal	Bingazi Sokak No:17 / A, Kartepe	3005065	4072323		9
+Galya Restaurant	202. Sokak 6, Atakum	3629365	4133048	1	9
+Coffee Shop Galerie	İbrahim Serin caddesl Andifli mahallesi 14 Kaş	2964155	3620037	2	9
+Gallery Mall Outlet	Crystal Prestige Elite, Atatürk Caddesi 35, Kemer	3055748	3666460	19	9
+Mersin GALA Concept	Palmiye mh. 1205 sk. Koluman Plaza, Yenişehir	3460838	3678247		9
+The Galliard Cove House	Frank Azmağı Cd. No:23, Bodrum	2731778	3711824	1	9
+Galeri İstanbul Bebe	Müftü Şevket Cd. No:9/a, Gönen	2764964	4010610	33	9
+Migros Galleria Avm	Sahil Yolu Ataköy 1. Kısım Mah.Ataköy, Bakırköy	2887078	4097371	17	9
+Gala Event & Wedding’s	Avlu Caddesi 11, Altıeylül	2790410	3965494		9
+Pin Tattoo Gallery	Bağdat Cad. Nizam Palas Apt No:296/3, Kadıköy	2906614	4096792		9
+Galaksi Diş Kliniği	Çobançeşme E5 Yan Yol Caddesi 20, Bakırköy	2883389	4099072	6	9
+Galata Times Hotel	Meşrutiyet Cd. No:106, Beyoğlu	2897206	4102785	4	9
+Helvacı Ali Galata	Büyük Hendek Cd. no:55/B, Beyoğlu	2897221	4102723	33	9
+Viyana Kahvesi Galata	Büyük Hendek Cd. No:19/A, Beyoğlu	2897345	4102617	2	9
+The Galata Istanbul Hotel	Bankalar Cd. No:21, Beyoğlu	2897266	4102415	4	9
+Galata Üstad Restaurant	Rüstem Paşa Yeni Galata Köprüsü, Haliç Tarafı No:5, Beyoğlu	2897410	4102149	1	9
+Imperial Galata Restorant	GALATA KÖPRÜSÜ BOĞAZ TARAFI, Fatih	2897417	4102087	1	9
+Galata Spice Shop	Mısır Carsisi No: 77 Yeni Cami Arkasi, Rustempasa Mh. Eminonu, Fatih	2897182	4101572	17	9
+Ottomania Rug Gallery	Tavukhane Sk. No:17, Fatih	2897552	4100484	33	9
+Seven Sanat Galerisi	Moda Cd. 42/A, Kadıköy	2902508	4098783	21	9
+Galata No5 Beauty	Galip Dede Caddesi 99A, Beyoğlu	2897496	4102597	33	9
+Galata Lily Cafe	Lüleci Hendek Cd. no:69/A, Beyoğlu	2897512	4102540	1	9
+Molto bene galata	Serdar-ı Ekrem Cd. 27 A, Beyoğlu	2897571	4102727	1	9
+Georges Hotel Galata	Serdar-ı Ekrem Cd. No:24, Beyoğlu	2897553	4102688	4	9
+Nizam Pide Galatasaray	Kamer Hatun Cd. No:3, Beyoğlu	2897654	4103465	1	9
+Galeri Nev İstanbul	Mısır Apt. İstiklal Cad. No: 163 Kat:4, Beyoğlu	2897662	4103268	21	9
+Falls in Galata Tophane	Kumbaracı Yokuşu Sok. No:1, Beyoğlu	2897839	4102706	1	9
+Divan Bistro Galataport	Kemankeş Cd. No:40, Beyoğlu	2897956	4102402	1	9
+Saltbae Burger Galataport	Kılıçali Paşa Mahallesi Meclis-i Mebusan Caddesi Dış Kapı No:8 İç, Beyoğlu	2898623	4102741	3	9
+Nidya Hotel Galataport	Meclis-i Mebusan Cd. No: 21, Beyoğlu	2898532	4102859	4	9
+Tarihi Galatasaray Hamamı	Turnacı Başı Caddesi 24, Beyoğlu	2897987	4103295	33	9
+VENUS Art Gallery	Pınar Sk. No:10, Kadıköy	2905948	4098034	21	9
+Pinelo Art Gallery	Halaskargazi Cad. Alyanak Apt, D:16/4, Şişli	2898768	4105046	21	9
+Galatasaray Üniversitesi Kütüphanesi	Çırağan Cd, Beşiktaş	2902067	4104658	26	9
+Maji Art Gallery	Sinoplu Şht. Cemal Sk. 4/B, Şişli	2899631	4105504	21	9
+Galeri Işık Teşvikiye	Teşvikiye Caddesi 63B, Şişli	2899349	4104991	21	9
+Chez Galip Pottery	Kızılırmak Caddesi 89, Avanos	3482716	3871379	33	9
+Gözde Sanat Galerisi	Kuzgun Cd 74/A, Çankaya	3284962	3989396	21	9
+Galip Amasya Çörekçisi	Habibi Sk. 10/A, Amasya	3583612	4065434	33	9
+Bodrum 1905 Galatasaraylılar Derneği	Şah Cd. No:5, Bodrum	2737370	3702820		9
+Galleria Ülkü Gelinlikçiler Çarşısı	Fevzipaşa Cd. No:179, Fatih	2894375	4102290	33	9
+Galata M84 Apart Hotel	Meşrutiyet Cd. No:84, Beyoğlu	2897309	4102873	4	9
+Daru Sultan Hotels Galata	Meşrutiyet Cd. No:108, Beyoğlu	2897187	4102785	4	9
+Galata Frida House Cafe	İlk Belediye Cd. Çinili Han NO:6/B No: 6/2, Beyoğlu	2897348	4102725	1	9
+Türkiye İş Bankası Galata Şubesi	Bankalar Cd. No:7, Beyoğlu	2897407	4102373	12	9
+P. Galata Boutique Hotel	Aynalı Lokanta Sk. No:6, Beyoğlu	2897586	4102336	4	9
+Garanti BBVA Galatasaray Şubesi	İstiklal Cd. No:115/A, Beyoğlu	2898027	4103466	12	9
+Galerium Rent a Car	Kayalık Caddesi 109, Pamukkale	2909279	3777551		9
+Adana Oto Galericiler Sitesi	46120. Sk, Seyhan	3524478	3700054	33	4
+Galatasaray Kocaeli Futbol Okulu	RAMADA Plaza Izmıt, Şehit Ergün Köncü Sokak 10	2996975	4076963	10	9
+Trabzon Galanima Restaurant and Garden	Söğütlü Adnan Kahveci Bulv. 2 Nolu Sok, No:2, Akçaabat	3960350	4101476	1	9
+Edirne Çiçekçi Doğa Çiçek Galerisi	Orhaniye Cd. No:13, Edirne	2655225	4167530	33	9
+HUB962 Coffee Karakoy Art Gallery	Kemeraltı Cd. No:11 D:J, Beyoğlu	2897726	4102532	2	9
+Günaydın Kebap & Steakhouse Galataport İstanbul	Meclis-i Mebusan Cd. No: 12 D:2A, Beyoğlu	2898705	4102768	1	9
+İş Sanat Kibele Sanat Galerisi	Büyükdere Cad, Meltem Sk. No: 4, Kağıthane	2901154	4108259	21	9
+Pumpkin Goreme Restaurant and Art Gallery	İçeridere Sk. No:21/A, Nevşehir	3482907	3864071	1	9
+Dr. Reşit Galip İlköğretim Okulu	Hafta Sk. No:8, Çankaya	3287083	3989649	10	9
+Gala Garden Kir Dugun Salonu	Orduzu Mahallesi Fuarcılık ve Tabiat Parkı Yolu, Battalgazi	3837358	3835043		9
+DeCamondo Galata, a Tribute Portfolio Hotel	Bankalar Cd. No: 8, Beyoğlu	2897419	4102383	4	9
+Private Galileo Galilei Italian High School	Turnacıbaşı Cd. No:20, Beyoğlu	2898030	4103298	10	9
+The GALLIARD	Fuat Kuşçuoğlu Cd. No:13 İç Kapı 1.Kat No: O5-115-116-127, Osmangazi	2901203	4022068	1	9
+The Galliard	Ataşehir Blv	2912087	4099364	1	9
+GaleriBu	Serdar-ı Ekrem Cd. No:11, Beyoğlu	2897519	4102664	21	9
+Galeri77	Hacımimi Mah. Necatibey Cad, Sakızcılar Sk. No: 1 D:E, Beyoğlu	2897829	4102539	21	9
+Gallipoli Hotel	Gelibolu Eceabat Yol 13 Km	2659539	4033169	4	9
+Gallipoli Pizza	Bahadır Pasajı, Gelibolu	2667290	4040569	1	9
+The Gallipoli Houses	kocadere 10, Eceabat	2632716	4023099		9
+Gala Edirne	Harbiye Mektep Sk. No:21, Edirne	2656171	4168100	4	9
+Akdeniz Galeri	Dr. Devlet Bahçeli Bulvarı 13, Fethiye	2917801	3664606		9
+Galata Çaycısı	1762. Sk. :9/A, Karşıyaka	2711403	3845798	2	4
+Efece Galvaniz	Menderes Caddesi 7	2713957	3828614		9
+Galiptos Mutfak	Şendoğan Cd, Bodrum	2731963	3712148	1	9
+Gali Cafe	79. Sk. No:45 D:A, Buca	2717519	3838659	2	4
+Galatasaray Store	Atatürk Cd. No:244 D:A, Konak	2714035	3843550	33	9
+Galeri A	1481. Sokak No:7, Konak	2714262	3843862	21	9
+Galenos Hotel	Atatürk Blv. No:132, Bergama	2715724	3909993	4	9
+Galata Quality	"Kıbrıs Şehitleri Cad, Yüksel Çağlar İş Merkezi Daire: 21", Bodrum	2743088	3704279	33	9
+Kırkağaç Galeri	74. Sk. No:68, Kırkağaç	2768251	3910431		4
+Gala Kokoreç	Akdeniz Cd. 44/A, Fatih	2894535	4101859	1	9
+Galata Kulesi	Beyoğlu Bereketzade	2897394	4102504	21	9
+Otoport Galericileri	Saadetdere Mah. E-5 Karayolu Üzeri, Haramidere, Esenyurt	2868935	4100195	33	9
+Galapera Apartments	Tutsak Sk. No:4, Beyoğlu	2897091	4102613	4	9
+Galata Kahvesi	Yörük Çk. No:1, Beyoğlu	2897468	4102729	1	9
+Federal Galata	Küçük Hendek Cd. No:7, Beyoğlu	2897367	4102628	2	9
+Gallant Galata	Büyük Hendek Cd. 15 /A, Beyoğlu	2897363	4102602	2	9
+Galatower Hotel	Laleli Çeşme Sk. No:10, Beyoğlu	2897293	4102538	4	9
+Peyre Galata	Billur Sk. No:4, Beyoğlu	2897378	4102338	1	9
+Galaktos Gurme	Tersane Cd. No:62, Beyoğlu	2897156	4102325	1	9
+Galley Hotel	Şehsuvar Bey Mahallesi Cömertler Sokak No:25 Kadırga, Fatih	2896793	4100324	4	9
+Galeyan Restaurant	Ticarethane Sk. No:13/B, Fatih	2897594	4100874	1	9
+Hush Gallery	Karakolhane Cd. No:70, Kadıköy	2902928	4099652	21	9
+Skala Galeri	Tellalzade Sk. No:9B, Kadıköy	2902559	4098948	21	9
+Galata Meyhanesi	Orhan Adli Apaydın Sokak 5A, Beyoğlu	2897544	4103047	1	9
+Zilberman Gallery	İstiklal Cad. Mısır Apartmanı No.163 K.3 D.10, Beyoğlu	2897664	4103257	21	9
+Galatasaray Meydanı	Kartal Sk. No:41, Beyoğlu	2897739	4103337		9
+Popstel Galatasaray	Hayriye Cd. NO:2, Beyoğlu	2897878	4103164	4	9
+Galata's Hotel	Mumhane Cd. No:23, Beyoğlu	2897787	4102390	4	9
+Fiolas Galataport	Galataport İstanbul, Meclis-i Mebusan Cd. No: 8 İç Kapı No: 102, Beyoğlu	2898481	4102803	33	9
+Galata Poliklinik	Meclis-i Mebusan Caddesi 55, Beyoğlu	2898878	4103106	5	9
+Galia Pilates	Mimar Sinan mah. Karagazi sokak Tan Han No: 4 Kat: 2, Üsküdar	2901817	4102449	24	9
+C.A.M. Galeri	Çukur Cuma Cd. 38/A, Beyoğlu	2898034	4103147	21	9
+PILOT Gallery	Sıraselviler Cd. No:83/1, Beyoğlu	2898358	4103252	21	9
+Merkur Galeri	Piyalepaşa İstanbul, İstiklal mahallesi, Piyalepaşa Bulvarı, No:32/D, Beyoğlu	2896775	4104162	21	9
+Galeri Baraz	Kurtuluş Cd. No:141, Şişli	2898062	4104800	21	9
+Galatasaray Ilkokulu	Kevser Sk. No:42, Şişli	2899082	4105643	10	9
+Gallery Mize	Teşvikiye Mah., Hüsrev Gerede Cad. Deniz Apt. No:64, Şişli	2899640	4104768	21	9
+Galeri Selvin	Arnavutköy Dere Sok. No:3, Beşiktaş	2904400	4106773	21	9
+Galium Kuruçeşme	Kuruçeşme Cd. 5/B, Beşiktaş	2903613	4105971	1	9
+Galeri Kambur	Bebek Arnavutköy Caddesi 37A, Beşiktaş	2904189	4106656	21	9
+Adana Galleria	cemalpaşa mah fuzuli cad no 140, Seyhan	3533444	3700325	19	9
+Gala Palas	1334. Sk, Kırşehir	3414972	3913528		4
+Galeri Yükseller	Kayışdağı Cd. NO:81, Ataşehir	2911420	4097899	33	9
+Galeron Ataşehir	Kayışdağı Cd. No:80 D:3A, Ataşehir	2912106	4097800		9
+Galerİ Sezer	Dedeoğlu Cd. No:5, Beykoz	2909629	4110756	33	9
+Galaxy Gym	Şahin Caddesi 30C, Ümraniye	2913544	4100588	24	9
+Yakamoz Gala	Bağdat Caddesi 605, Maltepe	2915202	4091351		9
+Galen Servis	6. Sokak 4, Yenimahalle	3274736	3997268		9
+Maison Gali	Akıncılar Sokak 6, Antakya	3616352	3619806	4	9
+Galaxy Market	Cumhuriyet Cd. No:21/C, Zile	3588504	4030140	17	9
+Galaaltı Kebapçısı	72. Cadde 51B, Şahinbey	3733537	3703627	1	9
+Galo Omad	Çaykara	4027713	4061964	1	4
+Galano Suites Alaçatı	Rıza Ertan Cd. No:83, Çeşme	2636712	3829390	4	9
+Kahyaoğulları Et Galerisi	Bülent Baratalı Blv. No:48D, Urla	2676701	3832502	33	9
+Anka Galen Sağlık	Atatürk Blv. 15. Sk, Ayvalık	2669387	3932321	6	9
+Galatasaray Futbol Okulu	Naci Canan Tuncer Sk. No:4, Sarıyer	2900038	4111609	10	9
+Simitçi Mıstık Gallery	Tabakhane Sk, Muratpaşa	3070507	3688195	21	9
+Galeri Resort Hotel	Alanya Turizm Center	3165595	3666132	4	9
+Galeria Gurme Restaurant	Fatih Cd, Alanya	3204240	3653228	1	9
+Galaxy Beach Hotel	mahmutlar mah. D 400 Karayolu, üzeri no 187, Alanya	3211298	3647165	4	9
+Manavoglu Oto Galeri	Serik Cd. No:158	3109745	3691163	33	9
+İbramaki Sanat Galerisi	Kışla Sk, Kuşadası	2725820	3786168	21	9
+Tahtakuslar Etnografya Galerisi	69.sok No:41, Edremit	2685868	3959090	21	9
+Gallery Hair Story	Alsancak, 1383. Sk. no 5 :B, Konak	2713902	3843254	33	9
+Şekerci Ali Galip	Anafartalar Cd. No:10, Konak	2713001	3841829	33	9
+Zeynep Sanat Galerisi	Ali Baba Sokak 31A, Bodrum	2743243	3703625	21	9
+Neba Sanat Galerisi	Kumludere Cd. NO:89/A, Şehzadeler	2742200	3861295		9
+Yeşim Et Galerisi	Eski Manisa Yolu no:29/a, Turgutlu	2770645	3849990	33	9
+Yildiz Oto Galeri	Kavaklıdere	2834436	3748151	33	4
+Galata Cafe Kötekli	263. Sk. 24-2, Menteşe	2838074	3716825	2	4
+Galleria Sports Club	Akademi Sk. no:16, Süleymanpaşa	2758365	4098781	24	9
+Galtek Galvano Kimyasalları	İkitelli Organize San. Böl. Ziya Gökalp Mah Dersan Koop. S1 E, Blok, Başakşehir	2879113	4108345		9
+Grand Gala Deluxe	Cengiz Topel Cd. No:14, Beylikdüzü	2860370	4099360		9
+Gala Kokoreç Bayrampaşa	Abdi İpekçi Cd. No:32A, Bayrampaşa	2891247	4103725	1	9
+İstanbul Galata Üniversitesi	Meşrutiyet Caddesi 62, Beyoğlu	2897292	4102940	11	9
+Galata Antique Hotel	Meşrutiyet Cd. No:119, Beyoğlu	2897324	4102866	4	9
+Walton Hotels Galata	Bereketzade Mahallesi Bankalar Caddesi, Şair Eşref Paşa Sk. No:4, Beyoğlu	2897235	4102585	4	9
+Galata Sokak Kulübü	Balkon Çk. 2A, Beyoğlu	2897458	4102695	2	9
+Duo Galata Hotel	Galip Dede Cd. No:83, Beyoğlu	2897461	4102656	4	9
+Saltbae Burger Galata	4 Şahkapısı Sokak, Beyoğlu	2897436	4102602	3	9
+Galata Konak Cafe	Hacı Ali Sk. No:2, Beyoğlu	2897444	4102481	2	9
+Azzap Hotel Galata	Billur Sk. No:4, Beyoğlu	2897383	4102336	4	9
+Galata Zeno Restorant	Galata Köprüsü, Fatih	2897383	4102046		9
+Resto Galata Terrace	Yavuz Sinan Mah.Ragıp Gümüşpala Cad, Resto Galata Terrace, Unkapanı, Fatih	2896255	4102117	1	9
+GALLADA by Fatih Tutak	Kemankeş Cd. NO:34, Beyoğlu	2897794	4102298	1	9
+Galata Palace Hotel	Gümrük Sk. No:7, Beyoğlu	2897637	4102296	4	9
+Page Cafe Gallery	Moda Cd. No:121 D:1A, Kadıköy	2902389	4098330	2	9
+Royal Galata Hotel	Yüksek Kaldırım Cd. No:37, Beyoğlu	2897505	4102429	4	9
+Art Nouveau Galata	Yüksek Kaldırım Cd. No:4, Beyoğlu	2897483	4102535	4	9
+Galista Restaurant Bar	Şahkapısı Sk. No:2, Beyoğlu	2897474	4102610	1	9
+Limon Kahvaltı - Galata	Tatar Beyi Sk. no:19, Beyoğlu	2897544	4102609	1	9
+Meroddi Galata Mansion	Serdarı Ekrem Caddesi 29, Beyoğlu	2897573	4102732	4	9
+The Wilson Galata Hotel	Serdarı Ekrem Caddesi 19, Beyoğlu	2897548	4102699	4	9
+Istanbul Concept Gallery	Tomtom Mah. Nur-u Ziya Sokak. No: 27 Dai:2, Beyoğlu	2897777	4103168	21	9
+Galata's Liman Meyhane	Mumhane Cd. No:23, Beyoğlu	2897785	4102391	1	9
+Pg Art Gallery	Boğazkesen Caddesi 76B, Beyoğlu	2897949	4102935	21	9
+Dolmabahce Sanat Galerisi	Dolmabahçe Cd, Beşiktaş	2900413	4104114	21	9
+Doku Art Gallery	Av. Süreyya Ağaoğlu Sok. No:12, Şişli	2899569	4104992	21	9
+Ayşe Takı Galerisi	Şakayık Sok. No:53, Şişli	2899405	4105128	21	9
+Macka Art Gallery	Mim Kemal Öke Cd. 31/A, Şişli	2899204	4104836	21	9
+Galeri Aydın Otomotiv	458. Sk. NO:28, Merkezefendi	2908788	3778682	33	4
+Gala Event Garden	Pamukkale Bulvarı 182	2914192	3784575		9
+Seljuk Art Gallery	Cevizaltı Cd. No:15/A, Karatay	3250410	3787232	21	9
+Itimat Et Galerisi	Vefa Küçük Cd. 230. Sokak No : 1, Nevşehir	3473310	3864238	33	9
+Galatasaray Yüzme İncek	1835. Cadde, Çankaya	3274857	3983580	10	9
+KAYSERİ GALERİCİLER SİTESİ	Yıldızevler Mah.Kocasinan Bulvarı Oto Galericiler Sitesi 38020	3553999	3874744	13	9
+Nurol Sanat Galerisi	Gelincik Sk. No:2 D:2, Çankaya	3285739	3989872	21	9
+Koleksiyonist Sanat Galerisi	Atpazarı Sk. No:7, Altındağ	3286470	3993745	33	9
+Maarif Galeri / Gallery	Uğur Mumcu Caddesi 50, Çankaya	3287571	3989251	33	9
+Bakraç Sanat Galerisi	Öztor Sitesi No:38, Kadıköy	2909052	4097254	21	9
+Sakarya Sanat Galerisi	Maliye Cd. No:2, Adapazarı	3038819	4076979	21	9
+Topçu Oto Galeri	Atatürk Blv, Karabük	3264012	4120962	33	9
+Nail Oto Galeri	Şirin, Osmaniye	3621878	3706129		9
+Güzel Sanat Galerisi	BOYACI MAHALLESİ NO:20, Şahinbey	3738628	3706246	21	9
+Dürümcü GALİP USTA BELEK	22. Sokak 7, Serik	3105533	3686316	3	9
+Mersin Galatasaray Futbol OKULU	Özgecan Spor Tesisleri, 2146. Sokak 1C, Yenişehir	3457137	3678223	24	9
+Mersin Oto Galericiler Sitesi	243. Cadde 28, Toroslar	3461811	3686314	33	9
+La'dude Art Cafe&Galeri	134. Sk. No:3, Seferihisar	2678460	3819389	1	4
+Ada Modern Sanat Galerisi	Atatürk Blv. No:31/113, Kuşadası	2725703	3786105	21	9
+Inephesus Hotel&Art Galery	1054. Sk. No:4, Selçuk	2736619	3795141	4	4
+Çetin Galeri Traktör Mağazası	istasyon mahallesi alaşehir manisa	2851166	3836477	33	9
+Onur Lokantası Galip Usta	Salih Tozan Cd. No:5/1C, Karesi	2788437	3964743	1	9
+Serap Çiçek Greenhouse Gallery	Kantarcı Rıza Sk. No:8, Kadıköy	2907349	4096637	33	9
+Gala Kokorec Kofte Sucuk	Tekirdağ Mesleki ve Teknik Anadolu Lisesi, Hükümet Caddesi 261, Süleymanpaşa	2749873	4097596	3	9
+Yakuplu Galip Balkar Ortaokulu	Sokullu Cad., Havadar Sok. No:11, Beylikdüzü	2865541	4097868	10	9
+Garanti BBVA Galata Şubesi	Yanık Kapı Sok. No: 1/A, Beyoğlu	2897176	4102496	12	9
+Hotel Des Arts Galata	Küçük Hendek Cd. no:11, Beyoğlu	2897357	4102637	4	9
+Göçmen Artisan Bakery Galata	Galata Kulesi Sk. :2/a, Beyoğlu	2897396	4102554	33	9
+Galata Rasso Boutique Hotel	Şimşir Sokak 18, Beyoğlu	2897326	4102574	4	9
+Le Fumoir Rooftop Galata	Serdarı Ekrem Caddesi 24, Beyoğlu	2897549	4102689	1	9
+Freddo Galata Cafe & Patisserie	Serdar-ı Ekrem Cd. NO:19/A, Beyoğlu	2897549	4102698	2	9
+Hair Mood Gallery Acıbadem	Acıbadem Cd. No:224, Üsküdar	2905483	4101348	33	9
+DG Art Gallery and Projects	Polat, Piyalepaşa, Baruthane Deresi Sk. No:2 A Blok, Beyoğlu	2896749	4103999	21	9
+44A Art Gallery and Cafe	Ahmet Fetgeri Sok. No:44/A, Şişli	2899469	4104947	21	9
+Galeri310 Sanat Ürünleri ve Danışmanlık	Dereboyu Caddesi 114A, Beşiktaş	2902339	4105327	21	9
+Beşiktaş Çağdaş Sanat Galerisi	Uğur Mumcu Cd. No:8, Beşiktaş	2902769	4109244	21	9
+Sarıyer Galatasaray Futbol Okulu	Görkem Çıkmazı Sokak 3, Sarıyer	2903018	4114184		9
+Galata Cafe & Okey Salonu	Yazır Mah. Umutlu Sokak, Elmalı Hamdi Hoca Cd. 14/B, Selçuklu	3251090	3796312	2	9
+EskİŞEhİR Galatasaray Futbol Okulu	İbni Sina Sokak No:8, Odunpazarı	3055401	3976936		9
+Galatasaray Çankaya Futbol Okulu	Yıldızevler Mahallesi,Rabhindranath Tagore Caddesi (Eski 4. Cadde), Çankaya	3286008	3987462		9
+Galatasaray Tuzla Spor Okulu	Yayla, Vatan Cad, Demet Sk. No:10 D:34944, Tuzla	2930036	4083029	10	9
+Galatasaray Ataşehir Spor Okulları	Prof. Faik Somer Spor Lisesi Salonu Küçükbakkalköy Mahallesi Şerifali, Ataşehir	2912130	4098372	24	9
+Galeri Gusto Resim Çerçeve	İskender Sk. 5A, Üsküdar	2907801	4101693	33	9
+Sakarya Galatasaray Futbol Okulu	Şehit Mehmet Karabaşoğlu Caddesi 136, Serdivan	3040742	4080556	10	9
+Arka Plan Sanat Galerisi	Cumhuriyet mah. Çark cad, Menekşe Sk. No:3, Adapazarı	3039329	4077760	2	9
+Galip Usta Hünkar Pide	Fevzi Çakmak Sk, Bafra	3589817	4156592	1	9
+Macha Motors Marmaris Oto Galeri	Ayhanlar Cd. No:24, Marmaris	2824895	3684608	33	9
+Zehra Galip Sumra Atatürk İlkokulu	Değirmenlik Mh. Atatürk Cd. Pk:70400 Ermenek/karaman	3289282	3663878	10	9
+Rosse Estetik Guzellik and Hair Gallery	Cumhuriyet Cd. No:89 D:C, Didim	2726580	3737669	33	9
+Bizim Et Galerisi Kasap Fuat	1437. Sk. No:17/a, Konak	2714455	3843451	1	4
+Doctors Reşit Galip Secondary School	Yavuz Sultan Selim Cd. No:86, İncirliova	2772047	3784859	10	9
+Galeri Yazıcı Toptan Yapay Çiçek	İstoç 7. ada 23 numara, Bağcılar	2882803	4106818	33	9
+Galata Sanat Restaurant Galata Köprüsü	Haliç Tarafı, Galata Köprüsü Altı No: 6, Fatih	2897228	4101889	1	9
+Ziraat Bankası Galatasaray/İstanbul Şubesi	Tomtom Mahallesi İstiklal Caddesi, İstanbul	2897621	4103187	12	9
+Galaksi Olimpik Yuzme Havuzu Kampüs	Selçuk Ünv. Alaaddin Keykubat Kampüsü No:253 D:1, Selçuklu	3251159	3801288	24	9
+Sancaktepe Otomer Oto Galericiler Sitesi	OTOMER GALERİCİLER SİT. EYUPSULTAN MH. SANCAKTEPE	2921138	4098116	33	9
+Gala Sahne Sistemleri Müh Mim Tic San Ltd Şti	1265. Cadde 15, Yenimahalle	3275586	3997578		9
+Mina Galvaniz Sanayi ve Ticaret AS Fabrika	Elazığ Yolu 22. KM, Organize Sanayi 2. Etap 15.Cadde 106 Ada No:11, Yenişehir	4006151	3807521		9
+Galeri Erdoğan - Beko Yetkili Satıcısı Bağlarbaşı	Cumhuriyet Caddesi 171A, Üsküdar	2903606	4102477	33	9
+Galilee Refik Danış Aile Sağlık Merkezi	35153 nolu cadde no 15 35153, Şehitkamil	3732404	3709398		9
+The Galleria	Ankara Cd. No: 106, Bornova	2720033	3845512	33	9
+Galerife	Çiftehavuzlar, Galeri FE, Operatör Cemil Topuzlu Cd. Deniz Apt., Kadıköy	2905552	4096756	21	9
+GalataDoksanlar	Sancaktepe Mah.897. Sk. C Blok No:7, D:15, Bağcılar	2885588	4103535	2	9
+Galaktion	Şehbender Sk, Beyoğlu	2897389	4102986	1	9
+Galaktion	Billurcu Sokak 18, Beyoğlu	2898378	4103432	1	9
+Galapera	Fatih	2897430	4102095	1	4
+Galerist	Passage Petits-Champs, Meşrutiyet Cd. 67/1, Beyoğlu	2897493	4103166	21	9
+GALATAPORT	Kılıçali Paşa Mahallesi, Meclis-i Mebusan Caddesi, No: 8, İç Kapı	2898519	4102761	13	9
+Galeri Kristal	Atatürk (Bitez) Bulvarı 24, Bodrum	2740074	3704590	33	9
+Galeri Park	Develiler Sk. No:16, Alanya	3199574	3655714	33	9
+Folkart Galeri	Atlas Pavyonu Kültürpark, Şair Eşref Blv. No:50, Konak	2714559	3842752	21	9
+Coffee Gallery	1437. Sk. No: 3A, Konak	2714416	3843507	2	4
+Gala Kokoreç	Mareşal Fevzi Çakmak Cd. No:22 34188, Bahçelievler	2884522	4099425	1	9
+Gala Kokoreç	İstanbul Cd. 41/A, Esenler	2888806	4103622	1	9
+Gala Kokoreç	Eyüp Sultan Blv no 131, Eyüpsultan	2893183	4104607	1	9
+Gala Saloon	Ahmet Mithat Efendi Caddesi 18, Kadıköy	2904551	4097457	33	9
+Galeri Beylikdüzü	Avrasya Cd. No:17/2, Beylikdüzü	2866681	4097739	21	9
+Galeri HAMDİ	Küçükçekmece	2877076	4098602		4
+Galaksi Kuyumculuk	Mimar Sinan Cd. No:103, Bahçelievler	2885697	4101445	33	9
+Galata Moon	Beyoğlu	2897345	4102617	2	4
+Galata otel	Büyük Hendek Cd, Beyoğlu	2897413	4102555	4	9
+Galeri Set	Mısır Çarşısı D:78, Fatih	2897083	4101609	33	9
+Rooms Galata	Kumbaracı Yokuşu Sok. No:37, Beyoğlu	2897703	4102829	4	9
+Galateia Residence	Şah Kulu Bostan Sk. No:9-11, Beyoğlu	2897587	4102815	4	9
+Gizia Galataport	Meclis-i Mebusan Cd. No:8 D:102, Beyoğlu	2898482	4102803	33	9
+Galba Restaurant	Fıstıklıbayır Sokak 7, Üsküdar	2905449	4104363	1	9
+Galeri Osman	Kalekapı Cd. NO:3, Burdur	3028555	3771885	33	9
+Galeri Idil	Ülgen Sk. No:132, Beşiktaş	2902003	4108543	21	9
+Galatasaraylılar Dernegi	Çalıkuşu Sokak 7, Beşiktaş	2901820	4107637		9
+Galeri Nuri	2. Ticari Yol/514. Sok. No:7, Merkezefendi	2908800	3778639	33	9
+Galaksi Kafe	Sazova Sanat Ve Bilim Parkı, Tepebaşı	3047318	3976529	2	9
+Gala Batıkent	Ergazi Mahallesi Cengiz Aytmatov Caddesi No:19 Ankara, Yenimahalle	3271325	3995979	32	9
+Galeri Yoruk	Edip Akbayram Sk, Avanos	3484753	3872078	33	9
+Galeri Nev	Kırlangıç Sk No:24, Çankaya	3286684	3989503	21	9
+Galerin Mobilya	Mah. Mobilya Cad No:32, İnegöl	2944643	4011683	33	9
+Galerist Auto	Kayışdağı Cd. No:182, Ataşehir	2913421	4097852	33	9
+The Gallıard Brasserie	Metropol Avm	2913087	4099050	2	9
+Galeri Yilmaz	Demokrasi Caddesi 79, Sultanbeyli	2926883	4096990		9
+Galaxy AVM	Gazi Cd, Etimesgut	3260904	3998826		9
+Sakarya Galvaniz	Sakarya 2. OSB Yolu D:6. Yol No:6, Hendek	3065139	4076450		9
+Tuğba Galeri	Kaptanağa Sk. Mecit Turan iş merkezi D:18-25, İlkadım	3633286	4129061		9
+Galeri Uyar	Çay, Terme	3698141	4121140	33	9
+Galleon CLUB Orijinal	35. Sk. No:17, Marmaris	2827611	3685316		4
+Tuğra Art Gallery	Kaş	2964163	3620037	21	4
+Alanya Galeria Homes	Oba, Alanya	3204136	3653239		9
+Galia Restaurant and Bar	Bodrum	2738560	3712373	1	4
+RE/MAX Galaksi	Şht. Cengiz Topel Cd. No:5, Karşıyaka	2709375	3845865		9
+Gala Hair Makeup	Ramsa Etap, 4030. Sk. No:20 C D:2, Bornova	2720221	3844212	33	9
+Biga Galatasaraylılar Derneği	Kıbrıs Şehitleri Cad, Biga	2726766	4024020	24	9
+Oto Galericiler Sitesi	Çiftlik Sok, İnegöl	2952802	4007822	33	9
+Galaksi Sürücü Kursu	Galaksi Sürücü Kursu, Mimar Sinan Blv. 84/A, Yunusemre	2741607	3861752	10	9
+Metin Et Galerisi	Paşaköy Mahallesi, Saruhanlı	2752682	3877345	33	9
+Sağlam Et Galeri̇si̇	İzmir	2802612	3821053	33	4
+Demiray Oto Galeri	554/1. Sk. No:14, Salihli	2815068	3849049	33	4
+Galo Güzellik Salonu	1. Badem Sk. NO:26 B BLOK KAT: 3 D:31, Nilüfer	2898693	4021134	33	9
+Mine Sanat Galerisi	Bahariyeli Sk No:37, Kadıköy	2906903	4097333	21	9
+Galip Paşa Mosque	Bağdat Cad. No:324, Kadıköy	2906961	4096601	8	9
+ÜNal ÇİÇEk GalerİSİ	Halkalı Caddesi 113B, Küçükçekmece	2879736	4100132	33	9
+Marmara Siegener Galvaniz	Çarşı Yapı Sitesi No: C D:24, İzmit	2995219	4075256		9
+Kıraçtı Sanat Galerisi	Velet Çelebi Sk. No:10, Fatih	2893805	4101169	21	9
+Galata Sarnıç Cafe	Galata Köprüsü, Fatih	2897373	4102095	2	9
+Galata Mevlevihanesi Müzesi	Galip Dede Cd. No:15, Beyoğlu	2897466	4102812	21	9
+Hotel MOLA Galata	Çam Sk. No:6, Beyoğlu	2896952	4102659	4	9
+The Aramis Galata Hotel	Okçu Musa Cd. No:37, Beyoğlu	2897200	4102505	4	9
+Louis Appartements Galata	İlk Belediye Cd. No:10, Beyoğlu	2897318	4102675	4	9
+Kahve Limanı Galata	Şahkulu Sokak 6A, Beyoğlu	2897362	4102615	2	9
+Galata Olympos Restaurant	GALATA KÖPRÜSÜ, Fatih	2897382	4102057	1	9
+Nowe Tattoo Gallery	Caferağa Mah. Damacı Sk No: 2/A Moda Kadıköy	2902597	4098722		9
+Galata Vita Hotel	Yüksek Kaldırım Cd. No:47, Beyoğlu	2897524	4102399	4	9
+El Dorado Galata	Serdar-ı Ekrem Cd. No: 9, Beyoğlu	2897514	4102660	33	9
+Stanpolis Vintage Galata	Serdar-ı Ekrem Cd. No: 61/C, Beyoğlu	2897688	4102790	33	9
+Ünver Galata Apart	Galata Mandırası Sk. No:18, Beyoğlu	2897771	4102618	4	9
+Gala Kokoreç-Midye	Üsküdar	2901823	4102497	2	4
+Mona Art Gallery	İcadiye Cd. No:57A, Üsküdar	2903053	4103500	21	9
+Gala Sanat Galerisi	Çukur Cuma Cd. No:36/A, Beyoğlu	2898025	4103136	21	9
+Galeri Artist Çukurcuma	Ağa Külhanı Sokak 10A, Beyoğlu	2898113	4103236	21	9
+Sanat 4 Galeri	Rıdvanpaşa Sokak, Sevgili Sitesi 16-18/D, Kadıköy	2906866	4097927	21	9
+Gala Kokoreç Ortaköy	Atatürk Oto Sanayi Sitesi, Sarıyer	2902619	4104849	1	9
+Bonart Sanat Galerisi	Ahmet Fetgeri Sok. No:20 D:2, Şişli	2899572	4104872	21	9
+Neva Sanat Galerisi	Maslak Atatürk Oto Sanayi 2. Kısım 15. Sokak, No:481, Sarıyer	2901660	4111640	21	9
+Galata Taşımacılık ve Ticaret AŞ.	Kore Şehitleri Caddesi 9, Şişli	2901274	4107117		9
+Evin Sanat Galerisi	Büyük Bebekderesi Sok No:13, Beşiktaş	2904017	4107757	21	9
+Akın Art Gallery	Mevlana Cd. 50/AA, Karatay	3250188	3787105	33	9
+Burak Oto Galeri	Osman Bey Cd. No:16, Karatay	3251395	3790342	33	9
+Gala Balo Salonu	Eskişehir Yolu Erler Mahallesi, Etimesgut	3269958	3990551		9
+GALLERIA AVM/ANKARA	2432. Cadde Mutlukent Mh. 000000 ÇANKAYA / ANKARA	3270378	3989549	13	9
+Kebapçi Galip Usta	Paşakapı Cd. 42A, Niğde	3467987	3797199	1	9
+Nevşehir Oto Galeri	Fevzi Çakmak Caddesi 130, Nevşehir	3468084	3859829	33	9
+Kayseri Sanat Galerisi	Şht. Ali Örnek Sokak 14, Talas	3555115	3871119	21	9
+Rc Art Gallery	Bilkent center AVM.SANAT SOKAĞI, Çankaya	3275726	3988253	21	9
+Eskiz Sanat Galeri	Kuzgun Cd No: 57/C, Çankaya	3285075	3989883	21	9
+Fırça Sanat Galerisi	Hilal Mahallesi Tayland Caddesi, 683. Sk. No: 7/A, Çankaya	3285233	3987142	21	9
+Grup Sanat Galerisi	Sukarno Cd. no44, Çankaya	3285534	3987302	21	9
+Sevgi Sanat Galerisi	673. Sk. No:21/A, Çankaya	3285574	3987145	21	4
+Kent Sanat Galeri	701. Sk. No:20 / B, Çankaya	3285923	3987017	21	4
+Yalova Galericiler Sitesi	G.O.P MAHALLESİ TÜV TÜRK YANI, Yalova	2927606	4063345		9
+Suadiye Sanat Galerisi	Şht. Evliya Sk. No:2, Kadıköy	2908893	4096159	21	9
+Galaksi Veteriner Muayenehanesi	Akabe Apt, Armağan Sk. 9(A, Kadıköy	2910742	4096019	33	9
+Galip Öztürk Çpl	Bağlar Cd. No:19, Beykoz	2925406	4113050	10	9
+Galip Kuafor Batıkent	Ilkyerlesim mahallesi 1901 cad bina no b-14 DAIRE NO 12, Yenimahalle	3272708	3997083	33	9
+Kule Otomotiv Galeri	Dolmuş Durağı Son, Tibil Cd, Kilis	3710568	3670624	33	9
+Galip Mühendislik Elektrik	23 Nisan Sokak 66, Tekkeköy	3642251	4122786		9
+Sanko Sanat Galerisi	Mareşal Fevzi Çakmak Bulvarı 23, Şehitkamil	3736162	3706318	21	9
+Kirenler OTO galeri	Özlem Cam Balkon Yanı, Çaycuma	3209197	4142506		9
+Kirenler OTO galeri	Özlem Cam Balkon Yanı, Çaycuma	3210642	4142629		9
+Enez Gala Beach Club	Gaziömerbey Mah. Trapez mevkii Pırlanta Plajı Enez sahil/Edirne	2605812	4068956		9
+Miret Kasap Et Galerisi	Mithatpaşa Cd. No:353 D:A, Narlıdere	2700382	3839456	33	9
+Galip Cetin Ilkogretim Okulu	Sanat Okulu Caddesi 38/2, Eşme	2897290	3839589		9
+Gala Kültür Sanat Merkezi	Yaz Sk. No:2/A, Nilüfer	2897750	4020779	10	9
+Galata HC Güzellik Salonu	Talatpaşa Cd No:37/B, Bahçelievler	2886570	4100261	33	9
+Koza Halı Gallery Mahmutbey	Mahmutbey Caddesi 22, Bağcılar	2883831	4102360	4	9
+Arnavutköy Galatasaray Taraftarlar Derneği	Genç Osman Cd, Arnavutköy	2873944	4118226		9
+Anemon Koleksiyon Galata Otel	Mahallesi, Büyük Hendek Cd. No:5, Beyoğlu	2897393	4102575	4	9
+Yeni Galata Erkek Kuaförü	Yemişçi Hasan Sk. No:7, Beyoğlu	2897555	4102263	33	9
+Bahçeşehir University Campus Galata	Kemeraltı Cd. Karaoğlan Sokağı 24/A, Beyoğlu	2897686	4102462	11	9
+GalataDent Istanbul Diş Kliniği	Meclis-i Mebusan Caddesi 77A, Beyoğlu	2899008	4103231	6	9
+Ece Sanat Art Gallery	Antwell Suites, Çağla Sok. No:1, Üsküdar	2906576	4100544	21	9
+Uskudar Galatasaray Jimnastik Okulu	DENİZ İŞ İLKOKULU, Barbaros, Alaattin Yavaşça Sk. 7/2, 34662, Üsküdar	2903231	4101376	10	9
+Muse Contemporary Sanat Galerisi	Aydın Sokağı No:12 K:1, Beşiktaş	2901809	4107265	21	9
+Sarıyer Galatasaray Futbol Okulu	Görkem Çıkmazı Sokak 3, Sarıyer	2903736	4114435		9
+Gala Grand Düğün Salonu	Esnaf Sarayı, İki Eylül Cd. No:24/A D:4.Kat, Odunpazarı	3051759	3977411		9
+Bengisu El Sanatlari Galerisi	Tunalı Hilmi Caddesi 104, Çankaya	3285961	3990387	21	9
+Tuzla Galatasaray Futbol Okulu	Ulubay Sokak 10, Tuzla	2931216	4081797	10	9
+Varnali Galip Bey Mosque	Elmas Sk. No:19, Maltepe	2910755	4095599	8	9
+Kuzeykent Oto Galericiler Sitesi	Kapalı Pazar Yeri, Kuzeykent İş Mrk. İç Yolu, Kastamonu	3378024	4142749	33	9
+Hacı Galip Kasap ve Fırın	Narlıca Mahallesi, Antakya	3620832	3623667	1	9
+Galip Usta Pide Salonu	Yeni Samsun Cd. No:241/B, Çarşamba	3670131	4120533	1	9
+Galip usta pide salonu	153. Sokak 2, Çarşamba	3672713	4119794	33	9
+Erzincan Oto Galeri Sitesi	yogurtlu beldesi, Erzincan	3953132	3973078	33	9
+Sebnem Bahar Art and Design Gallery	8, 1457. Sk, Muratpaşa	3072649	3686734	21	4
+Olukbaş Oto Kiralama, Galeri ve Yıkama	19 Mayıs Blv. No:57, Milas	2777880	3732509		9
+Elit Akvaryum ve Evcil Hayvan Galerisi	Cumhuriyet Cd. No:41/A, Efeler	2784181	3784483	33	9
+Gala Kır Dugun Salonu Soma	Gala Kır Düğün Salonu, Soma	2763863	3918150		9
+Tutkunlar Oto Galeri Salihli Şubesi	Salihli	2815075	3848998	33	4
+GALİP PAŞA CAMİİ -1899 - Erenköy	Bağdat Caddesi 324, Kadıköy	2906912	4096627	8	9
+Gallignani Yetkili Servisi Kahraman Kaynakçılık	Acente 4. Sokak 34, Çorlu	2779111	4116180		9
+Spor Hekimi Galip Bilen Kürklü	Fahrettin Kerim Gökay Cd No:60/5 Kat:2, Kadıköy	2904527	4098708	6	9
+Yusuf Sakarya oto traktör galerisi	kıralan mahallesi çivril denizli	2963992	3812192		9
+Yusuf Sakarya oto traktör galerisi	kıralan mahallesi çivril denizli	2963345	3811060		9
+Galatasaray Kartal Merkez Futbol Okulu	Akgün Sokak 14, Kartal	2917772	4090058	24	9
+Galavia Esen Evler A Blok	Yunus Emre Cd. No:51-53, Ümraniye	2909077	4101096	32	9
+Himmet Öcal Orkun Ozan Sanat Galerisi	Milli Egemenlik Cd. 40. sok no: 36, Muratpaşa	3069959	3688969	21	9
+Yenişehir Belediyesi Ahmet Yeşil Sanat Galerisi	Yenişehir Belediyesi Atatürk Kültür merkezi	3458709	3680412	21	9
+Sehit Piyade Onbası Arman Galata Ilkokulu	Zafer Mah.Toki Konutları Yanı/Velimeşe, Ergene	2787860	4124858	10	9
+Galip Ozturk Sevgi Evleri Cocuk Yuvası	Reşadiye Caddesi 7, Beykoz	2927125	4112456		9

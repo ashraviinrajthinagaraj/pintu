@@ -1,0 +1,401 @@
+#3_54_83 3_58_82 3_54_76 3_58_80 3_60_75 3_63_82 3_77_82 3_52_83 3_83_78 3_72_72 3_54_79 3_72_82 3_76_75 3_55_82 3_69_75 3_58_81 3_54_81 3_71_77 3_53_81 3_52_80 3_54_82 3_61_79 3_86_79 3_62_81 3_81_82 3_83_77 3_77_74 3_57_81 3_66_80 3_74_82 3_76_81 3_56_73 3_78_79 3_68_73 3_58_75 3_57_76 3_64_75 3_77_81 3_65_72 3_65_79 3_70_82 3_72_73 3_66_83 3_52_76 3_53_80 3_57_82 3_54_80 3_53_77 3_61_75 3_69_77 3_55_73 3_53_76 3_61_73 3_53_79 3_55_78 3_58_73 3_54_75 3_53_78 3_80_75 3_62_73 3_56_83 3_56_74 3_71_72 3_75_82 3_73_75 3_74_74 3_70_77 3_60_81 3_62_80 3_52_79 3_57_73 3_64_82 3_54_74 3_70_74 3_52_81 3_53_82 3_82_79 3_56_80 3_69_73 3_81_74 3_84_74 3_53_83 3_59_73 3_58_72 3_57_80 3_60_73 3_59_74 3_60_72 3_55_79 3_74_81 3_63_73 3_64_73 3_67_72 3_66_73 3_73_80 3_55_80 3_56_75 3_74_73 3_82_74 3_87_75 3_73_72 3_54_73 3_81_81 3_54_77 3_68_81 3_63_81 3_55_74 3_79_74 3_57_75 3_71_74 3_83_75 3_69_81 3_56_77 3_54_78 3_75_77 3_69_80 3_55_75 3_55_76 3_55_77 3_78_76 3_56_76 3_57_78 3_56_78 3_65_80 3_56_79 3_57_79 3_55_81 3_57_74 3_78_82 3_56_82 3_60_79 3_55_83 3_59_81 3_58_74 3_59_75 3_60_74 3_61_74 3_63_74 3_63_75 3_65_75 3_58_76 3_58_77 3_60_76 3_58_78 3_59_76 3_59_79 3_62_77 3_61_77 3_62_78 3_63_78 3_62_76 3_63_76 3_59_78 3_59_80 3_60_78 3_64_76 3_63_79 3_61_82 3_61_80 3_64_79 3_71_83 3_68_79 3_73_79 3_71_80 3_60_77 3_64_78 3_65_76 3_66_74 3_69_74 3_70_73 3_67_75 3_68_76 3_70_76 3_66_78 3_69_78 3_69_79 3_70_79 3_66_79 3_67_79 3_79_82 3_60_80 3_59_82 3_61_81 3_63_80 3_64_80 3_66_81 3_67_81 3_71_81 3_60_82 3_70_84 3_80_81 3_62_82 3_65_82 3_64_81 3_67_82 3_79_81 3_71_79 3_72_81 3_72_76 3_72_74 3_72_80 3_72_77 3_73_74 3_73_76 3_73_81 3_73_82 3_74_78 3_74_79 3_64_83 3_75_73 3_75_74 3_70_83 3_75_75 3_77_76 3_76_76 3_77_73 3_80_74 3_78_77 3_79_78 3_79_79 3_79_77 3_80_76 3_82_75 3_75_80 3_75_81 3_68_83 3_69_83 3_81_77 3_82_78 3_78_81 3_86_76 3_82_82 3_84_77 3_85_75 3_84_75 3_83_74 3_82_80 3_83_79 3_84_79 3_87_78 3_86_77 3_84_82 3_83_82 3_83_81
+Saklibahce	Sivas Yolu Üzeri Geyras Mevkii Beybağı Mahellesi, Tokat	3654982	4028826	1	9
+Saklı Bahçe	İstasyon Cd. No :15, Kırklareli	2721616	4173160	2	9
+Saklı Bahçe	Su İş Cd. no:31, Ümraniye	2908609	4102672	1	4
+Sakin Ev	Hacımemiş Mah. 12028 Sok. No:7, Çeşme	2637322	3828062	4	9
+Saklı Konak	Çiğdem Sk. no:19, Karaburun	2650833	3863590	4	9
+Saklı Cennet	Sur	4025822	3794391	1	4
+Saki Balık	Caddebostan İskele Sk. 17/A, Kadıköy	2906616	4096480	1	9
+Sakhalin Bodrum	Çökertme Caddesi 6, Bodrum	2728184	3710520	1	9
+Saklı Köşk	Savarona Cd. NO : 11 A, Kartal	2918233	4088728	2	9
+Şakran Sofrası	Aliağa	2706656	3888829	1	4
+Saklı Göl	Karapınar Cd. No:148, Adapazarı	3030016	4085498	1	9
+Sakarya Tatlıcısı	Dudu Odaları Sk. No:3, Beyoğlu	2897690	4103418	33	9
+Sakar Zeybek	Kalfa Çeşmesi Sk. No:20, Kadıköy	2904038	4101096	1	9
+Sakhalin Istanbul	Koru Sk, Beşiktaş	2901770	4106739	1	9
+DentGroup Sakarya	Mehmet Akif Ersoy Cd. 3-A No:6, Serdivan	3036392	4077270	6	9
+Espressolab Sakarya	Arabacıalanı Mah. Mehmet Akif Ersoy Cad. Cadde54 AVM No: 8 Daire: 2, Serdivan	3036438	4077479	2	9
+AmericanLIFE Sakarya	Tansel İşhanı, Yuvam Sk. No: 4, Adapazarı	3039912	4077721	10	9
+Saklıbahçe Restoran	Ekşisu Mesire Alanı Park İç Yolu, Erzincan	3961548	3973531	1	9
+Saklıgöl Restaurant ve Cafe	Küçükköy Mahallesi Yonca 1 Mevki, No:11, Ayvalık	2667601	3927285	1	9
+Sakura Hostel & Pub	37. Sk. No:27, Fethiye	2910907	3662185	4	4
+Sakızağacı Balık Restaurant	Sakizagaci Mevkii, 5536. Sk. No:20/A, Seferihisar	2689362	3805931	1	9
+Sakız Alsancak Restaurant	Atatürk Cd. No:158/A, Konak	2713310	3842832	1	9
+Sakarya İlköğretim Okulu	Mihraplı Köprü Caddesi 1, Osmangazi	2900613	4021874	10	9
+Baba Sakir Restaurant	Denizli Blv. 68/A, Efeler	2786063	3784373	1	9
+Saki Rum Meyhanesi	Eski Mudanya Cd. No:25	2892873	4028579	1	9
+Saklı Deniz Restaurant	Marmara Cd. No:160 D:A, Beylikdüzü	2864462	4096331		9
+Saklıbahçe Cafe Bistro	Öğretmenler Cd. No:49/A, Avcılar	2872035	4097586	2	9
+Asmalı Saki Meyhanesi	Asmalı Mescit Cd. No:23, Beyoğlu	2897444	4103024	1	9
+Sakarya Primary School	605/1. Sk. No:1, Gaziosmanpaşa	2890267	4107614	10	4
+AYSE SAK Ortaokulu	Fatih Caddesi 36, Bucak	3057738	3745444	10	9
+Sakli Gol Evleri	Karacaören Köyü Bucak	3083183	3737935	4	9
+Sakıp Sabancı Müzesi	Sakıp Sabancı Cd. No:42, Sarıyer	2905693	4110556	21	9
+Sakarya Education Institutions	Mah. 1527 Cad No:68, Tepebaşı	3044796	3981079	10	9
+Saklı Konak Cappadocia	Karlık Sokak 2, Nevşehir	3480151	3862978	1	9
+Flamingo Park Sakarya	Ahiler Sokak 14, Pamukova	3001230	4046079	32	9
+Espressolab Sakarya Akyazı	8063 Sokak, Akyazı	3061836	4068589	2	9
+Altmışsekizoğlu Michelin Sakarya	d100 karayolu cad. 56. sok. no:370 Arifiye/SAKARYA, Erenler	3039190	4073526	28	9
+Ramada by Wyndham Sakarya	Adnan Menderes Cd. No:145, Adapazarı	3039229	4076137	4	9
+Sakarya Grand Hotel	Adnan Menderes Cd, Adapazarı	3039360	4076352	4	9
+T.C. Sakarya Valiliği	15 Temmuz Camili Mahallesi, Resmi Daireler Kampüsü, A Blok Valilik, Adapazarı	3031683	4085272		9
+Berrak Optik Sakarya	Muhsin Yazıcıoğlu Blv. No:51/B, Serdivan	3037249	4076566	33	9
+Hampton by Hilton Sakarya	Ünlü Sk, Serdivan	3036477	4077323	4	9
+Dünyagöz Sakarya Hastanesi	Mehmet Akif Ersoy Caddesi 7A, Serdivan	3036383	4077318	5	9
+Sakarya Ottoman Hotel	Palmiye Cad, Yeni Cami Blv. no:120, Adapazarı	3041660	4077506	4	9
+Sakarya Teksen Koleji	Eyüp Sultan Caddesi No:50/A, Serdivan	3035412	4078812	10	9
+MediaMarkt Sakarya Serdivan	Mert Sk. 25/A, Serdivan	3036609	4077860	33	9
+Arya Hotel Sakarya	Çeşme Meydanı Cd. No:16 No:16, Adapazarı	3040569	4077832	4	9
+SAKIP USTA Gaziantep	Kemal Köker Cd. No:55 D:53, Şahinbey	3736656	3706294	1	9
+Ahmet Saka İlkokulu	Duyarlı Sk, Ortahisar	3969038	4098952	10	9
+Saklı Bahçe Çaytepe	SAKLIBAHÇE, Perşembe	3769202	4112598	1	9
+Saklı Tatlar Cafe & Pastane	Adnan Kahveci Caddesi 40, Çanakkale	2641336	4016485	33	9
+SakİN Apart Otel- DatÇA	Spero Datca, Atatürk Caddesi 73	2768777	3672276	4	9
+Saklıkent Natural Paradıse Restaurant	Saklıkent Mevkii, Seydikemer	2940166	3647146	3	9
+Sakarya Caddesi Bayraklı İzmir	Bayraklı	2719074	3845916		4
+Gorele Sakir Usta Pide	No:53/A, Kulaksız Cd, Beyoğlu	2896372	4103717	1	9
+Sakıp Sabancı Anadolu Lisesi	Yıldız Cd. No:73, Beşiktaş	2900810	4105038	10	9
+Mudurnu Haci Sakirler Konagi	Sakalar Sk. No:1, Mudurnu	3121362	4045881	4	9
+Ramada Sakarya Hendek Hotel	2078. Sokak 5, Hendek	3073818	4079244	4	9
+Grand Cru Saklı bahçe Restaurant	Tosmur / ALANYA	3204997	3652608	1	9
+İstek Private Semiha Şakir Okulları	Bağdat Cad. No:238/1, Kadıköy	2905725	4097251	10	9
+İstanbul Kadıköy Semih Şakir İlkokulu	Şair Arşi Cd. No:59, Kadıköy	2907404	4098977	10	9
+Sakire Sadi Obdan İlköğretim Okulu	Bayrampaşa	2888782	4106997	10	4
+Şakalak Tarım Mak. A.Ş (Genel Merkez)	Kos Bölgesi Büyük Kayacık Mah. Evrenköy Cad No :1 Sokak no 4Selçuklu	3260917	3798185		9
+TEİAŞ 5. Bölge Müdürlüğü Sakarya	Orhangazi Caddesi, Adapazarı	3038500	4074578		9
+Ziraat Bankasi Erenler Sakarya Subesi	Sakarya Cd No: 308, Erenler	3041475	4075018	12	9
+Ziraat Bankası Kaynarca Sakarya Şubesi	Sakarya Cd. No:14/1, Kaynarca	3030503	4103436	12	9
+Sakıp Sabancı Mardin Kent Müzesi	Hükümet Cd. No:10, Artuklu	4074620	3731469	21	9
+Sakarya Uygulamalı Bilimler Üniversitesi Turizm Fakültesi	Kemer Cd. No:15, Sapanca	3026783	4069085		9
+Ziraat Bankası Bosna Caddesi/Sakarya Şubesi	Semerciler Mahallesi Saray Bosna Caddesi No: 28 A 54100 Adapazarı, Sakarya	3039383	4077475	12	9
+Sakalar	40, Kurbağalıdere Cd, Kadıköy	2903931	4099467	2	9
+sakman	Ali Suavi Sk. No:5, Kadıköy	2902949	4098949	1	9
+Saklı Bahçe	İnciraltı Caddesi 40, Balçova	2703373	3839718		9
+Saklı Bahçe	1. Murat Cad, Çardak Sk, Osmangazi	2901985	4020283	2	9
+Saklı Bahçe	Kışla Cd. No:32, 15200, Burdur	3027830	3771573	1	9
+Saklı Bahçe	Ereğli Akçakoca Yol, Kozlu	3172098	4142390	2	9
+Saklı Bahce	Körliman Mah, Tirebolu	3883478	4100549	2	9
+Sakiz Hotel	3010. Sk. No:8, Çeşme	2630738	3832683	4	4
+Şakirin Yeri	Gümrük Sk. 1/3, Çanakkale	2639985	4014901	2	9
+Saklıkent Kanyonu	saklıkent, Fethiye	2940241	3647358	20	9
+Saki Balık	Çağlayangil caddesi No:35/A, Muratpaşa	3078684	3686189	1	9
+Sakıpağa Dönerevi	1721. Sk. No:1/A, Karşıyaka	2711824	3845597	1	4
+Şakran Böreği	Namık Kemal Cad. Yenişakran No:65/2, Aliağa	2706622	3888760	33	9
+Sakarya İlkokulu	Kadirefendi Sk. Pk:19400, İskilip	3446501	4073634	10	9
+TANIR Sakatat	Bankalar Cd. No:62, Bergama	2718027	3912196	33	9
+Sakarya Anaokulu	5336. Sk. No:16, Yunusemre	2738815	3861917	10	4
+Saklıkent Bahçe	SAKLIKENT BAHÇE, Şehitlik Önü Sk. No:10, Karesi	2789345	3965844	2	9
+Mey Saki	Bahçeşehir 1. Kısım Mahallesi Kemal SUNAL cad. GALERİA AVM, Başakşehir	2868888	4106299	1	9
+Saklıbahçe Tesisleri	İstiklal Cd. No: 255/A, Başakşehir	2874782	4112304	1	9
+Sakarya Dönercisi	Fevzipaşa Cd, Çerkezköy	2799426	4128443	3	9
+Sakız Ağacı	Acıbadem Caddesi 84B, Kadıköy	2903780	4099831	33	9
+Şakka Cafe	500 Evler Cd. No:75A, Gaziosmanpaşa	2889479	4107065	2	9
+Sakura Akvaryum	Zafer Cd. No:55, Bayrampaşa	2889677	4106682	33	9
+Sakaryabaşı Tesisleri	Eskişehir - Konya Yol, Emirdağ	3105790	3935276	1	9
+Şakir Kırtasiye	Erol Apt, mahallesi Gündüz sokak No:10/b, Yalvaç	3118094	3829738	33	9
+Çalgan Saklıköy	Alacaatlı Caddesi 4, Çankaya	3268420	3986019	1	9
+Ankara Saklıbahçe	Söğütözü Caddesi 8/2, Yenimahalle	3280354	3991743	1	9
+Dürümcü Şakar	Teyyareci Mehmet Ali Caddesi 343C, Yıldırım	2911066	4017967	3	9
+Saka Pastanesi	Babür Cd. No:12, Altındağ	3286748	3995250	33	9
+Saklıcafe Bistro	Gazanfer Bilge Cd. No:29, Karamürsel	2961633	4069435	2	9
+Saklıbahçe Kavacık	Adaklı Sokak 7, Beykoz	2910746	4109360	2	9
+Ziebart Sakarya	1234. Sokak 12A, Erenler	3041013	4074592		9
+Sakarya Üniversitesi	Esentepe Kampüsü, Üniversite Cd, Serdivan	3033072	4074267	11	9
+Sakarya Teknokent A.Ş.	Teknoloji Geliştirme Bölgesi Sakarya Üniversitesi Esentepe Kampüsü, Serdivan	3033869	4074141		9
+Speedy Sakarya	Yeni Mahallesi Sakarya Caddesi No. 230/B, Erenler	3041502	4075746	33	9
+Sakarya Tasfirin	uzunoglu is hani, Kavaklar Cd. Uzunoğlu İş Hanı, Adapazarı	3040397	4077760	1	9
+Sakarya Hotel	Prof. Dr. Sabahattin Zaim Blv No: 74, Adapazarı	3036791	4080081	4	9
+KuzuCo. Sakarya	Bağlar Cd. no:71/c, Serdivan	3036129	4076300	3	9
+Çorbam Sakarya	Adnan Menderes Cd. no:8/A, Adapazarı	3040302	4077245	1	9
+Sakız Dondurma	Gazi Cd. No:18, Sinop	3515581	4202211	33	9
+Sakarya Src	Tığcılar Mahallesi Pamuklar Sokak Fatih Buruşoğlu İş Merkezi No:10/4, Adapazarı	3040413	4077485	10	9
+GreenMed Sakarya	H. Rahmi Sk. No:7, Adapazarı	3039422	4077780	33	9
+San Kuaför Sakarya	Şeker, Cemre Sk. No:41, 54100, Adapazarı	3038216	4077633	33	9
+Saklı Kaşık	Kemerkaya, Kunduracılar Cd. No:56e, Ortahisar	3972865	4100649	1	9
+Sakarya Matbaacilik	5. Cd. No:4, Arsin	3997077	4095747		4
+Saka Otel	136. Sk. no:4, Altınordu	3787421	4099400	4	4
+Saklı Bahçe Cafe	Cumhuriyet mah İnönü Caddesi, Gülçiçek Sitesi, Uzunköprü	2668296	4125298	3	9
+Saklı Bahçe Cafe	Muratpaşa Cd. No:22, Yakutiye	4127004	3990482	2	9
+sakiz hanim edirne	mahalesi, Gazeteci Mehmet Karagöz Sk, Edirne	2655190	4167517		9
+Selimiye Saklı Bahçe	Selimiye, Marmaris	2808759	3672306	4	9
+Sakizkoy Sut Urunleri	Mithatpaşa Cd. No:365, Güzelbahçe	2689246	3837812		9
+Saklıkoy Restaurant Cafe	Kızılburun mevkii 1159 parsel, Bodrum	2723582	3703672	1	9
+Seçkin Saklı Bahçe	Seçkin Saklı Bahçe Restoran, Seçkin Sitesi No:5/3, Kuşadası	2724378	3785086	1	9
+Saka Cafe Beach	Turgut Reis Cd. No:95, 10300, Edremit	2690957	3958310	2	9
+Sakirin Dibek Kahvesi	Köy Meydanı No:136, Foça	2689317	3871552	1	9
+Sakarya Cay Bahcesi	Kamilsu Cad, Şehzadeler	2743747	3861717	2	9
+Sakizkoy Ilkogretim Okulu	Merkez Okul Sok., Sakızköy Köyü, Lüleburgaz, Kırklareli	2747179	4143812	10	9
+Saklıköy 2 Restaurant	Oto Pal, İstanbul Caddesi 30, Beylikdüzü	2864406	4098526	1	9
+Kumkapı Saki Resturant	Çakmaktaşı Sk, Fatih	2896469	4100410	1	9
+Saklıbahçe Hookah Cafe	Topkapı Cd. No:1, Zeytinburnu	2892680	4102145	2	9
+Sakarya Primary School	Yavuz Selim Caddesi No:26, Yeşilli	4082247	3733933	10	9
+Saklıbahçe Nargile & Cafe	Güzeltepe Mahalle Muhtarlığı, Namazgah Caddesi 14, Üsküdar	2907251	4104646	2	9
+Şakir Ünver İlkokulu	Mehmet Akif Ersoy Sk. No:2, Dinar	3016340	3805685	10	9
+Oylat Saklı Cennet	İnegöl	2958603	3992765	4	4
+Altınyazı Saklı Bahçe	Kapadokya Cd. NO:23, Avanos	3484241	3870957	2	9
+Cave Hotel Saksagan	Kağnı Yolu Sk. No.1, Nevşehir	3482793	3864527	4	9
+Sakal Kafe Pub	John F. Kennedy Cd. No:13, Çankaya	3285856	3990914	2	9
+Sakallı Dugun Salonları	Orhangazi	2931347	4049691		4
+Yeni Onder Sakatat	Çevreli Cd. No:36 D:B, Altındağ	3287494	3996265	33	9
+Sakarya Büyükşehir Terminali	Hürriyet Cad No:3, Arifiye	3037979	4072986	30	9
+Espressolab Sakarya Karasu	Doğu Karadeniz Cd. No: 168, Karasu	3072353	4109851	2	9
+VakıfBank Yenikent Sakarya	Camili Mah. Şehit Kaymakam Muhammet Fatih Safitürk Cad. No: 2, Adapazarı	3031441	4085199	12	9
+RasİMpaŞA - Hendek / Sakarya	6521. Sokak, Hendek	3073396	4079730	33	9
+Sakarya Sanat Merkezi	Muhsin Yazıcıoğlu Blv. 407. Sok D:1, Serdivan	3037331	4076680	21	9
+Sakarya tıp merkezi	Milli Egemenlik Cd. NO : 89, Adapazarı	3039103	4077049		9
+Sakarya Sanat Galerisi	Maliye Cd. No:2, Adapazarı	3038819	4076979	21	9
+Sakarya Ilçe Durakları	Donatim, Adapazarı	3039244	4077143	30	9
+Sakarya Anadolu Lisesi	Alan İçi Sk, Serdivan	3036262	4077315	10	9
+Sakarya 79 Lokantası	Cross it, Çark Cd. No:1, Adapazarı	3040029	4077811	1	9
+Balkaymak Sakız Dondurma	Güven Sk. No:2, Zile	3587992	4029912	33	9
+Karakedi Sakli Bahce	Çınarlı Parkı, Kemal Köker Cd, Gaziantep	3737601	3706358	2	9
+Saklı Konak 1317	Gazi Caddesi 148, Sur	4023717	3791020	1	9
+Hacıveli Saklı Bahçe	Bahattin Yorgancı Cd. No:4, Abana	3404798	4198000	2	9
+Saklikent Alabalik Tesisleri	Bahar mah, Hemşin	4090012	4103287	1	9
+Saki Alacati Meyhane Otel	Kemalpaşa Caddesi 114, Çeşme	2637858	3828510	4	9
+Saka Gurme Kumpir&Burger	Reha Midilli Cd. no24/b, Foça	2675486	3866759	1	9
+Saklı Taş Konak Otel	Ülke Sk. No:5, Urla	2676634	3832253	4	9
+Şen Şakrak Şenol'un Yeri	Cumhuriyet Cd. No:36/1, Ayvalık	2669366	3931948	1	9
+Saklıkent Restaurant Paradise Park	Saklıkent Gökçesu/Seydikemer	2940128	3647115	1	9
+Alican Sakli Bahce Camping	Kemer	3047464	3640339		4
+Saklı Bahçe Cafe unze	Üniversite Cd. No:13, Yenişehir	3453950	3677394	2	9
+Sehit Dogan Sakarya Ortaokulu	752. Sk, Menderes	2714550	3826759	10	4
+Saklı Bahçe Fast Food	Atatürk Cd. No:28, Şarköy	2711580	4061367	3	9
+Saklıbahçe Kır Düğün Salonu	Karşıyaka, Gönen	2763674	4011350		9
+Saklambaç Kasabası Kreş Anaokulu	Limon Sk. No:27, Merkezefendi	2905391	3776974	10	9
+Saklibahce Cafe & Nargile Salonu	Kaşgarlı Mahmut Sokak 6, Fatih	2893402	4101211	2	9
+Küp Saklı Bahçe Kadıköy	Güneşlibahçe Sok. no 47, Kadıköy	2902383	4098856	1	9
+Sakir Gungor Gayrimenkul Danismanligi	Şefik Can Cd. No: 19 a ,42000, Selçuklu	3247521	3788115		9
+Saklı Bahçe Düğün Salonu	Üçpınar Mahallesi Yukarı Üçpınar Küme Evleri No:62, D:2, Ankara	3208906	3958250		9
+Emit Sakura Cave Hotel	Aydınlı Sk. No:58, Nevşehir	3482728	3864060	4	9
+Semiha Sakir High School	Eskibahçe Sk. No:35, Kartal	2917908	4091101	10	9
+Sakin Bahçe Cafe & Restaurant	Reşadiye Caddesi 103, Çekmeköy	2924777	4107073	2	9
+Vodafone-sakarya Lider İletişim	Şair Yahya Kemal Sk. No:10, Geyve	3028891	4050956	33	9
+Sakarya Akyazı Devlet Hastanesi	Akyazı Devlet Hastanesi	3057624	4063968	6	9
+VakıfBank Erenler-Sakarya Şubesi	Erenler Mahallesi Sakarya Caddesi No:308/Z3	3041475	4075015	12	9
+Figen Sakallıoğlu Anadolu Lisesi	Erenler	3039982	4075134	10	4
+Sakarya Orman Bölge Müdürlüğü	Adnan Menderes Caddesi 289, Adapazarı	3038739	4075653		9
+Sakarya Genclik Merkezi serdivan	Kemalpaşa Mahallesi 123. Sokak, Serdivan	3035412	4075301		9
+Continent Luxury Suites Sakarya	Arteria Avm, Üniversite Cd, Serdivan	3035303	4074860	4	9
+Sakarya Üniversitesi Hukuk Fakültesi	Esentepe Kampüsü, Serdivan	3033656	4074075		9
+Espressolab Sakarya Şehir Hastanesi	Adnan Menderes Cd Sağlık Sk No: 1, Adapazarı	3038942	4075876	2	9
+Sakarya Galatasaray Futbol Okulu	Şehit Mehmet Karabaşoğlu Caddesi 136, Serdivan	3040742	4080556	10	9
+Sakarya Özel Ser Anaokulu	Muhsin Yazıcıoğlu Blv. Aystown Yaşam Merkezi, Serdivan	3037209	4076414	10	9
+Ozel Sakarya Acilim Okullari	402.Sokak No:13/A, Serdivan	3037753	4076745	10	9
+Adagarden Flowers - Sakarya Çiçekçi	Güllük Sk. No:5/A, Adapazarı	3039419	4076788	33	9
+Uğur Okulları Sakarya Kampüsü	Tan Sk No:26, Adapazarı	3039644	4076818	10	9
+Sakarya Veteriner Kliniği / VetRoyal	Saray Bosna Cd No:94, Adapazarı	3039595	4076981	33	9
+ELT Yurtdışı Eğitim Sakarya	Çark Cd. No:310 D:107, Serdivan	3036572	4077323	10	9
+Sakarya American Culture Kindergarten	No:29 Sakarya, Yeni Cami Sk, Adapazarı	3040611	4077352	10	9
+Saki Yeni Nesil Meyhane	Şahabettin Bilgisu Cd, İzmit	2992756	4076215	1	9
+Sakarya Exam Study Center	Gökçe Sk. No:24, Adapazarı	3039122	4077445	10	9
+Maya Cocuk Sakarya Anaokulu	Aralık Cd. No:27/10, Serdivan	3036932	4078789	10	9
+Sakarya Kafkas Kültür Dernegi	Ozanlar Mahallesi, Prof.Dr.Sebahattin Zaim Bulvarı No:3 - Esmer, Serdivan	3037144	4079270		9
+JYSK Adapazari Outlet, Sakarya	296 Çevre Yolu Caddesi, Sakarya	3038462	4079169	33	9
+Sakarya Güzel Sanatlar Lisesi	Yazlık Caddesi 36, Adapazarı	3038677	4078058	10	9
+Özel Sakarya Sürücü Kursu	Çark Caddesi 71, Adapazarı	3039593	4077752	10	9
+Saklı Vadi Sitesi A Blok	İstemihan Talay Cad, Yenişehir	3454153	3677515	4	9
+Onur Şakar Kuaför ve Kaynak Merkezi	Cennet Ayağı Cd, Edremit	2702016	3958882	33	9
+Eyup Sakarya Mahallesi Turbe Caddesi	Sakarya Mah. Türbe Cad. Yeşil Giresun Lokantası, Eyüpsultan	2893810	4106364	4	9
+Maslak Saklı Bahçe & 21 Sahne	Büyükdere Cd. No:229, Sarıyer	2902235	4110909	1	9
+Gödet Saklı Cennet Güldere Köyü	Karaman Güldere Köyü	3347041	3702393	4	9
+Sakallının Yeri Sokak Lezzetleri – Gölbaşı	şehr-i göl konutları Seğmenler Cemal Gürsel Caddesi No:141CA, Gölbaşı	3282418	3978662	1	9
+Saklı Cave House Butik Otel	112. Sk No:23, Avanos	3484867	3872155	4	4
+TEGV Semiha Şakir Öğrenim Birimi	KÖPRÜBAŞI CAD, Ergenekon Sk. NO: 5/A, Kartal	2916673	4090289		9
+Beyaz Sakal Bay Bakım Salonu	İnönü Caddesi 44/1, Kadıköy	2908813	4097942	33	9
+Ziraat Bankası Pamukova/Sakarya Şubesi	Elperek Mahallesi Mehmet Akif Caddesi No: 8 / 1 54900 Pamukova Sakarya	3016840	4050806	12	9
+Ziraat Bankası Geyve/Sakarya Şubesi	Camikebir Mahallesi Cumhuriyet Meydanı No: 9 54700 Geyve Sakarya	3029028	4050884	12	9
+Ziraat Bankası Karapürçek/Sakarya Şubesi	Cumhuriyet Mahallesi Sakarya Caddesi No: 8 / A 54430 Karapürçek	3053729	4064283	12	9
+Sakarya Ticaret ve Sanayi Odası - SATSO	Şehit Onbaşı Zekeriya Gözyuman Caddesi 27A, Arifiye	3041318	4073364		9
+Sakarya Tarim ve Orman Il Mudurlugu	Sakarya Cd No:373, Erenler	3041580	4074438		9
+Sakarya Ağız ve Diş Sağlığı Hastanesi	Medeniyet Blv. No:4, Serdivan	3036011	4075904	5	9
+Sakarya Cemil Meriç Fen Lisesi	Adapazarı	3032236	4085642	10	4
+Ozel Sakarya Seri Anadolu Lisesi	Muhsin Yazıcıoğlu Blv. Numara:49 D:A, Serdivan	3037219	4076556	10	9
+Sakarya Teknik ve Endüstri Meslek Lisesi	Sakarya Cd. No:90, Adapazarı	3040904	4076868	10	9
+Turkiye Is Bankasi Yenicami Sakarya Subesi	15 Temmuz Blv. No:9A, Adapazarı	3040524	4077298	12	9
+Sakarya Il Kultur ve Turizm Mudurlugu	İstiklal Mah. Sanayi Cad. Necdet Bel İş Merkezi, No:10 Kat:2, Serdivan	3037971	4077272		9
+Sakarya Öztürk Evden Eve Nakliyat	Cumhuriyet Cad. No:6 D:B, Serdivan	3038356	4077116		9
+Kayıp Cennet Restaurant Saklıkent / Muhtarın Yeri	Saklıkent Sok No:24, Kaş	2940225	3647177	1	9
+Doğal Park-2 / Sakıp Sabancı Parkı	100. Yıl Mahallesi Çukurova	3524995	3705238	20	9
+Boyner Depo Ekol Lojistik Sakura Tesisi	Çayırova	2940593	4085583		4
+Pasha LounGe Saklıbahçe Çocuk Oyun Alanı	Zafer Sk. No:8, Çubuk	3302876	4022855	20	9
+Sakarya American Culture Foreign Language Course	Yeni Cami Blv. No:17, Adapazarı	3040629	4077317	10	9
+Kuveyt Türk Sakarya Bosna Caddesi Şubesi	Saraybosna Cad No:23/A, Adapazarı	3039397	4077507	12	9
+Sakarya Altigen Vip Ozel Ogretim Kursu	Tül Sk. No:29 D:101, Adapazarı	3039445	4077927	10	9
+Hacı Sakir-Meliha-Nilufer Oz Ilkogretim Okulu	Nergis Sokak 3, Merkezefendi	2905340	3775937	10	9
+Bekir Sıtkı Durgun İlköğretim Okulu (Arifiye/Sakarya)	Belediye Caddesi 106, Serdivan	3036199	4071406	10	9
+Bekir Sıtkı Durgun İlköğretim Okulu (Arifiye/Sakarya)	Belediye Caddesi 106, Serdivan	3035373	4076251	10	9
+Istanbul Aydin Universitesi Bil Koleji Sakarya Kampüsü	Muhsin Yazıcıoğlu Blv, Serdivan	3037436	4076666	10	9
+Saklıkent Cihanın Yeri Alkolsüz Aile Restoranı ve Vitamin Bar	Yayla Aklar Mahallesi Kaş İlçesi, Seydikemer	2940151	3647131	1	9
+Sakarya Alfa Muhendislik Su Arıtma Hyundai Su Arıtma Sistemleri	Kavaklar Cd. No:25/B, Adapazarı	3040548	4077766		9
+Sakidem	Burgaz Caddesi 7sk, Mudanya	2892758	4035544	1	9
+Sakura	Gürbüztürk Sok. 17-1, Kadıköy	2902362	4098573	2	9
+Sakulta	Ordu Cd. No:24, 27070, Şahinbey	3736256	3706046	2	9
+Saklı Bahçe	Kapıkule Yolu Üzeri, Edirne	2649680	4168306	1	9
+Saklı Bahçe	Cumhuriyet Cd, Hınıs	4169835	3936223	2	9
+SAKLI VADİ	ARIKLI KÖYÜ, Ayvacık	2653091	3955608	1	9
+Sakarya Ortaokulu	Merkez Hastane Caddesi 8. Sokak 44/1, Ayvalık	2668960	3931189	10	9
+Saklikent Otomotiv	İnönü Cd. no:104, Seydikemer	2936727	3663974	33	9
+Saklımavi Kent	Palamut Köyü Yolu, Antalya	2939931	3647181	1	9
+Saka Medya	Fener Mh. 1967/1 Sk, Şebnem Apt No:16/5, Muratpaşa	3076139	3685291		9
+Sakarya Park	2442. Sk. No:4, Kepez	3071391	3691819	20	4
+SaKeBoşnak börekleri	Golbasi sok, 2716 sok No.26/1A, Bodrum	2734923	3705493	2	9
+Sakarya İlkokulu	Tabaklar Mh. Hastane Cd. Pk:14100 Merkez/bolu	3160123	4073252	10	9
+Saklı Çınar	Mustafa Kemal Atatürk bulvarı 11/1, Nilüfer	2868217	4016750	1	9
+Sakirtaş Motors	Parkönü Cd, Bakırköy	2887809	4098380	33	9
+Şakirin Mosque	Nuhkuyusu Cd No:2, Üsküdar	2902432	4101319	8	9
+Cafe Saklıkoy	Gülfem Sk. 20-2, Üsküdar	2901490	4102355	2	9
+Saklambaç Anaokulu	Yeni doğan Mahallesi, Sinema cad, Doğan Sk. no:61/A, Gaziosmanpaşa	2892380	4105846	10	9
+Sakarya Anıtı	Yeşilırmak Cd. No:33, Polatlı	3213423	3958779	32	9
+Sakızlı Turizm	Gazi Osman Paşa Caddesi 24A, Karaman	3322001	3718828		9
+Şakirpaşa Konağı	Şakirpaşa Cd, Seyhan	3528768	3699404	21	9
+Saklıbahce Adana	Adnan Menderes Bulvarı 111, Çukurova	3530615	3705666	2	9
+Sakalar İlkokulu	Kargalı Sk. No:25 Pk:06050, Altındağ	3286056	3993451	10	9
+Çınar Saklıbahçe	Sarıkadı Sk. 26 B, Altındağ	3286635	3993182	2	9
+Sakligöl Ulaşli	Yavuz Sultan Selim Mahallesi, Sakligöl Ulaşli, Ulaşlı, Gölcük	2978138	4070935		9
+Sakarıılıca Kaplıcaları	75. Yıl Cd, Eskişehir	3058620	3998730	4	9
+SaklıBahçe Çubuk	Horasan Sokak 2, Çubuk	3302869	4022858	20	9
+Sakmar Supermarket	Serdivan Cd. NO:101/A	3036551	4075923	17	9
+Leventbörek_sakarya	Muhsin Yazıcıoğlu Bulvarı 8B, Serdivan	3036569	4076019	1	9
+Sakarya Galvaniz	Sakarya 2. OSB Yolu D:6. Yol No:6, Hendek	3065139	4076450		9
+Sakarya Tercüme	Milli Egemenlik Cd. No:1, Adapazarı	3040201	4077483		9
+Sakarya Barosu	Sakarya Caddesi 10, Adapazarı	3040599	4077511		9
+Sakarya Hendek	Sakarya hendek	3074592	4079686		9
+Sakca Ortaokulu	Sakça Köyü	3889701	3675768	10	9
+Sakız Reçeli Alaçatı	13010. Sokak 1A, Çeşme	2637899	3828533	1	9
+Sakarya Avcilar Dernegi	Atatürk Bulvarı 118/b, Ayvalık	2669544	3932459		9
+Sakarya Tarım Ürünleri	Hacıköy, İpsala	2654961	4097951	33	9
+Enez Sakli Bahce	Şaban Çavuş Sokak 7, Enez	2608464	4072492	1	9
+Edirne SAKLI BAHÇE	Kapıkule Yolu Üzeri - Saklı Bahçe Merkez / Edirne	2655544	4167708	1	9
+Sako Petshop Ortaca	251. Sk. no:1/C, Ortaca	2876222	3684005	33	4
+Saklı Köy Evleri	Hisarçandır Köyü 4039.Sokak Konyaalti, AL	3051092	3680787	4	9
+Saklıkent Ski Resort	Doyran Köyü Saklıkent Mevkii Akseki, Muratpaşa	3076274	3686596	4	9
+Bodrum Sakallı Emlak	Karabağlı Cd No:18/A, Bodrum	2725974	3700603		9
+Şirince'm Saklı Vadi	Şirince mahallesi Değirmen boğazı mevkii Sirincem Saklı Vadi pansiyon, Selçuk	2741812	3795571	4	9
+Saklibahce Dugun Salonlari	Fatih Cd. NO 52, Ahmetli	2793861	3850927		9
+Saklı Bahçe Döner	ziraat bankası yanı, Atatürk Cd. No:64, Bigadiç	2813040	3939511	1	9
+Lüleburgaz Sakızköy Meydanı	Cansu Pastanesi, Sakızköy Caddesi 34B, Lüleburgaz	2735923	4141237		9
+Cadde Izgara Saklıbahçe	Lüleburgaz Kırklareli TR, İnönü Cd	2754463	4129987	1	9
+Sakura Veteriner Kliniği	İnönü Cd. no:12/A, Saray	2791936	4144077	33	9
+Saka Su İkitelli	Egemen Cd No:40 D:1A, Başakşehir	2879223	4107101		9
+Sakarya Primary School	Fatih Cd. No:23, Kadıköy	2909050	4098801	10	9
+Saklıgöl Gönen Isparta	Gönen, Burdur	3052302	3796587		9
+Mirza Et ve Sakadat	1. Cd. 8. Sk, Afyonkarahisar	3056229	3879479	33	4
+Sakarya Zaferi Müzesi	Sakarya Anıtı Yolu, Polatlı	3213139	3958797	21	9
+Kesecik Saklı Cennet	Kesecik saklı cennet, Çamlıyayla	3463440	3710283		9
+Sakallı Emmi Restaurant	674. Sk. No:3, Yüreğir	3534461	3698245	1	4
+Watsons Kizilay Sakarya	Sakarya Cd. No:8/A, Çankaya	3285493	3992164	7	9
+Sakarya Meydan Sofrası	1108. Sk, Gebze	2943635	4079824	1	4
+Saklı Dünyam Anaokulu	Sırmakeş Sokak 15, Maltepe	2910136	4095140	10	9
+Sakarya Çilekli Köyü	Sakarya Çilekli Köyü, Adapazarı	3040221	4078936	4	9
+Ümit Egzoz Sakarya	272. Sk. No:5/A, Erenler	3040885	4073888	27	4
+Nisan Gıda Sakarya	1242. Sokak, Erenler	3041232	4074728	33	9
+Ak-Pres Sakarya	AK-PRES METAL YEDEK PARCA MAKİNA SAN VE TİC.AŞ, Hendek	3064427	4075308	33	9
+Luxon Hotel Sakarya	Kartepe Sk. no:4, Serdivan	3035294	4074918	4	9
+Premier Inn Sakarya	Sakarya Cd No:228, Erenler	3041463	4075799	4	9
+American Town Sakarya	Sakarya Sokak 1/a, Serdivan	3035954	4076170	10	9
+Birlik Vakfı Sakarya	Muhsin Yazıcıoğlu Bulvarı Serdivan Sakarya	3036645	4076064		9
+Sakarya Doğa Koleji	Karaman Mah. 2293. Sk. No:1-2, Adapazarı	3035230	4085758	10	9
+Sezer Auto Sakarya	Zirai Aletler, Tuzla mahallesi Hal Caddesi 1258. Sokak, Sanayi Cd, Adapazarı	3042495	4079527	33	9
+Emirgan Sütiş Sakarya	Muhsin Yazıcıoğlu Blv. No: 15, Serdivan	3036750	4076201	1	9
+Avrasya Hamami Sakarya	Dilmen mahallesi Sakar Baba Caddesi No:103, Adapazarı	3040224	4078936		9
+Sakarya Mondi Home	Cumhuriyet Cad. No:3, Serdivan	3038304	4077386	33	9
+Sakarya İlke Okulları	4034. Sk No:8, Serdivan	3036700	4078766	10	4
+Sakarya 5. Noterlik	Orta Mahallesi Kökçü Sokak No:102 Seyitoğlu işhanı No: 5/102, Adapazarı	3040168	4078107		9
+Helen Doron Sakarya	Arabacıalanı Mah, Serdivan	3036364	4077792	10	9
+Helvacı Ali Sakarya	Çark Cd. No57 Z07, Adapazarı	3039653	4077757	33	9
+Sakarya Odak Eğitim	Gökçe Sk. No:1 D:101, Adapazarı	3039052	4077627	10	9
+Akademi Royal Sakarya	Atatürk Blv. No:29/1, Adapazarı	3040227	4077588	10	9
+Bolu Sakarya Otoyolu	Bolu Sakarya Arası, Kaynaşlı	3126257	4078666		9
+Sakura Çiçekçilik Düzce	Konuralp Sk. NO:2/B, Düzce	3115321	4084007	33	9
+Zigana Saklı Bahçe	İstiklal Caddesi 23, Tekkeköy	3641179	4123375	1	9
+Saklı Cennet Bahçesi	Atatürk Bulvarı, Ayvacık	3663235	4098904	1	9
+SAKLI CAFE & Restorant	elmalı sok no 25-1, Niksar	3695123	4057866	2	9
+Saklı bahçe pansiyon	Borçka Aralık köyü No 3/1	4171889	4140289	4	9
+Sakız Kızı Butik Otel	6110. Sk. No:2, Çeşme	2637720	3829344	4	4
+Cesme Alacatı Sakızlar Restorant	Tokoğlu Mah. 5000 Sok. No:43, Çeşme	2637463	3829257	1	9
+Saklı Cennet Kahvaltı Mangal	Sera Sk. no:6, Balçova	2703514	3839121	1	9
+Nahit Sak Remax Kuşadası	Süleyman Demirel Blv. No:194, Kuşadası	2726625	3782076		9
+SAKLI BAHÇE Kahvaltı EVİ	Ağaçlı köyü, Söke	2734455	3774064	1	9
+Saklı Dere Butik Otel	çayiçi sokak no:28, Edremit	2692420	3961574	4	9
+Yeni Şakran Sağlık Ocağı	Çanakkale Yol, Aliağa	2706552	3888972	6	9
+Aliaga Şakran Yelken Kulubu	Yalı Cd. NO:100, Aliağa	2706238	3888607	24	9
+Hacı Şakir Eczacıbaşı Ortaokulu	Mithatpaşa Cd. No:123/2, Konak	2712134	3841019	10	9
+Saçı Sakalı Erkek Kuaförü	Dumlupınar Caddesi 3C, Bayraklı	2719328	3845362	33	9
+Efeler Saklı Bahçe Cafe	1910. Sk. No:32, Efeler	2784064	3785076	2	4
+Balikesir Karesi Sakarya Ilkokulu	Bademli Sokak, Karesi	2788019	3966617	10	9
+Saklıbahçe Kültür Evi Mustafakemalpaşa	Cumhuriyet Mah, Mustafakemalpaşa	2840235	4003969	2	9
+Saklı Bahçe Cafe & Apart	Deniz Mah, Marmara	2749776	4051427	2	9
+Saklı Bahçe Cafe&Restaurant	Soganlık, Kartal	2919518	4091671	2	9
+Saklı Bahçe Cafe Restaurant	Kırıkhan	3630244	3648690	1	4
+Saklı Bahçe Cafe & Restaurant	Milli Egemenlik Blv, Şahinbey	3734588	3706214	2	9
+Zeytinburnu Semiha Sakir Huzurevi	6 İMAM HATİP YOLU SK KAZLIÇEŞME MH, Zeytinburnu	2891696	4100309	28	9
+Türkiye Sakatlar Derneği - Genel Merkez	Gureba Hastanesi Caddesi 31, Fatih	2893891	4101610		9
+Saka Gida ve Temizlik Urunleri	Hoca Paşa Mahallesi, Ankara cad.Halil Lütfü Dördüncü İş Merkezi, Fatih	2897512	4101391	33	9
+Istanbul Takas ve Saklama Bankasi AS	Borsa İstanbul Caddesi No:4, Sarıyer	2903926	4111020	12	9
+Tuğba sak bayan kuaför	İstiklal Cd. No:21, Bucak	3059388	3745811	33	9
+Eskisehir Sakarya Diyaliz Merkezi	Fevzi, Tepebaşı	3053563	3979566	6	9
+Meşhur Polatlı Çorba ve Sakatat	Nasrettin Hoca Blv. NO:88, Polatlı	3212879	3957375	1	9
+Aziz Sak Bayan Kuaför	bakım yurdu cad, Seyhan	3531409	3698742	33	9
+Sakarya Egitim Arastırma Hastanesi	Adnan Menderes Caddesi 169, Söğütlü	2935410	4082528	6	9
+saklı dere piknik alanı	Aydos Caddesi, Bergüzar Sk. No: 7, Kartal	2924169	4093696		9
+Saklı Nehir Piknik Alanı	İmrendere Cd. No:32, Şile	2959382	4115314	1	9
+saklı bahçe restoran ayaş	İlhan Köprüsü, Ankara	3225153	4009771	1	9
+Sakarya Mesleki Eğitim Merkezi	Erenler Caddesi 5	3041236	4075602	10	9
+Sakarya Yerel Kültür Derneği	Sakarya Caddesi 323A, Erenler	3040859	4074294	1	9
+Sakarya Yerel Kültür Derneği	Sakarya Caddesi 323A, Erenler	3041421	4074697	1	9
+Sakarya Serdivan Kampüs Taksi	Üniversite Caddesi, Sakarya	3034525	4074591		9
+Sakarya Universitesi Campus Camii	Serdivan	3033401	4074417	8	4
+Sakarya Provincial Directorate of AFAD	Sakarya / Adapazarı Camili 2 Mah. 1662 Ada, 366 No’lu Blok	3030585	4085593		9
+Sakarya Aqua Park Resort	Sebahattin Zaim Bulvarı No:167, Serdivan	3036082	4081256		9
+Beşsekiz Ortaokulları Sakarya Kampüsü	Adnan Menderes Cd. No:263, Serdivan	3036085	4081078	10	9
+Sakarya Venus Veteriner Klinigi	Bulut Sk. 4/A, Serdivan	3036406	4076275	33	9
+MBA Okulları Sakarya Kampüsü	Yağcılar, Kumköy Sk, 54100 Adapazarı	3042978	4077329	10	9
+Özel Sakarya Bahçeşehir Koleji	Kumköy Sk, Adapazarı	3042999	4077323	10	9
+The Hunger Sakarya Hilloria AVM	Çark Cd. No: 310 D:G, Serdivan	3036436	4077378	1	9
+Sakarya Spor Adamları Derneği	Kökçü Çıkmazı Sokak 3, Adapazarı	3038523	4077528		9
+Kdz Eregli Sakallar Koyu	Zonguldak K.D.Z Ereğli Sakallar Köyü	3182521	4122604	4	9
+Fatsa Sakarya Orta Okulu	Gökalp Sokak 4, Fatsa	3749999	4102784	10	9
+Saklı Cennet Alabalık Tesisleri	Ilıca Yolu üzeri.Çatak Küme Evleri.Akçakese Sapağı 7.Km, Ordu	3758244	4097900	1	9
+Op. Dr. Şakir Aydoğdu	Stad Karşısı Sokak 18, İpekyolu	4337149	3849609	6	9
+Lokma Imparatoru Saki & Mustafa'Nın Yeri	PTT ATM, Mevlana Caddesi 5, Ayvalık	2665810	3933164	33	9
+Lc Waikiki Outlet Izmir Sakıpaga	Sakıpağa Outlet, Çanakkale Asfaltı 34, Menemen	2701711	3867608	33	9
+Aliaga-Sakran T Tipi Cezaevi	Aşağışakran Bahçedere Küme Evler 20/2, Aliağa	2709098	3887929		9
+Arena Saklı Bahçe Düğün Salonu	İstikbal Sk. No:29, 45540, Soma	2758546	3919487		9
+Sakli Bahce Kokorec ve Kebab Salonu	Tekel Sk. :2, 10050, Altıeylül	2789048	3963609	3	9
+Saklı Bahçe Botanik ve Kahvaltı Evi	Kemer Botanik, Koru Cd. No:1, Eyüpsultan	2891079	4116223	1	9
+Şakiroğulları Pide & Börek Salonu/Ortaköy	Muvakkit Sokak 12A, Beşiktaş	2902558	4104886	2	9
+Yusuf Sakarya oto traktör galerisi	kıralan mahallesi çivril denizli	2963992	3812192		9
+Yusuf Sakarya oto traktör galerisi	kıralan mahallesi çivril denizli	2963345	3811060		9
+Sakip Sabanci Spor Ve Sergi Sarayi	Çukurova Üniversitesi, Sarıçam	3535634	3705375	24	9
+Şile Saklıkoy Beach Otel ve Restaurant	Plaj Mevkii, Kabaköz Yolu, Şile	2968199	4114154	1	9
+Sakarya Sadika Sabanci Devlet Hastanesi	Sağlık Cd. No:11, Arifiye	3037959	4070816	5	9
+Mısır Araştırma Enstitüsü Müdürlüğü Sakarya	Arifiye	3037745	4073042		4
+Computest Sakarya Oto Ekspertiz - Erenler	Köfteci Yusuf Yanı, Erenler Mahallesi 1193. Sokak No:47 Meydan 54	3041059	4074078	27	9
+Sakarya Sosyal Guvenlik Il Mudurlugu	Kışla Cd. No:21, Adapazarı	3038603	4075324		9
+Sakarya Üniversitesi Servis Bekleme Alanı	Serdivan	3034256	4074498	11	4
+Alaçatı Muhallebicisi Sakarya Karasu Cadde	Doğu Karadeniz Cd. SİTE GİRİŞİ NO: 168 AB, Karasu	3072402	4109836	2	9
+Sakarya İl Milli Eğitim Müdürlüğü	Unnamed Road, Adapazarı	3031812	4085416		9
+Sakarya Cevat Ayhan Fen Lisesi	İbrahim Kaya Cd. No:1, Adapazarı	3028738	4084036	10	9
+Sakarya Üniversitesi Eğitim Bilimleri Enstitüsü	Muammer Sencer Caddesi, Hendek	3074092	4079581		9
+Koop İş Sendikası Sakarya Şubesi	Papuççular Mahallesi Değirmenhan Sokak Pilavlar Apt, D:4, Adapazarı	3040226	4077252		9
+Sakarya Büyükşehir Öğretmenevi ve ASO Müdürlüğü	Kudüs Cad. Kentpark Girişi, Adapazarı	3039560	4077402		9
+Ender Tarım Çökekler Adapazarı Sakarya	Çökekler Mah, Adapazarı	3045803	4079051	33	9
+Redstone Zena Gayrimenkul Sakarya Serdivan	Aydın İş Merkezi, Mehmet Akif Ersoy Cd. No:44, Serdivan	3036681	4078365		9
+Sakarya Ülkü Ocakları İl Başkanlığı	Bakırcılar Çarşı, Adapazarı	3040075	4078125		9
+Saklıbahçe Kır Düğün Salonu ahmetli manisa	Barboros mah . Fatih cad.no 58.Saklı Bahçe Kır Düğün Salonu, Ahmetli	2793788	3851696	33	9
+Sakarya Universitesi Korucuk Egitim Arastırma Hastanesinde	Korucuk Caddesi, Adapazarı	3029134	4085051		9
+Emel&Burcu toptan gida hendek/sakarya	Yeni mahalle. 2074 sokak, Hendek	3073441	4079432	33	9
+Sakarya itfaiyesi Sualtı Arama Kurtarma Ekibi	Maliye Caddesi 1, Adapazarı	3038867	4076933		9
+Prana YOGA Nejla Ceylan Özveren Sakarya	Şehit Mehmet Karabaşoğlu Caddesi 18, Serdivan	3036218	4077176	24	9
+Ozcelik Is Sendikasi Sakarya Sube Baskanligi	15 Temmuz Blv. No:48 D:203, Adapazarı	3040841	4077333		9
+Ziraat Bankası Ankara Caddesi Sakarya Şubesi	Ankara Cd. No:26, Adapazarı	3040459	4077913	12	9
+Afşin Saklı Bahçe Kır Düğün Salonu	Gazi Osman paşa mahallesi siteler sokak Gazi Osman paşa mahallesi, Kahramanmaraş	3692741	3826411		9
+Küçük Ayazma: Saklı Cennet Kazdağı Camping&NatureLife	Kaz Dağı Ayazma üzeri 3.Km Evciler Köyü Bayramiç /ÇANAKKALE	2680910	3977157		9
+Saka Kardeşler Bisiklet ve Elektronik Scooter Teknik Servisi	Küçükbakkalköy Yolu Cd. No:62, Ataşehir	2911300	4097626	33	9
+Sakarya East to West Yabancı Dil Kursu	Milli Egemenlik Cd. No:51, Adapazarı	3039534	4077287	10	9
+Sem Sürücü Kursu - Sakarya Serdivan Sürücü Kursu	2. Cd. No:5-A, Serdivan	3036178	4077143	10	4
+Saklıkent	Karpuzkaldıran Ozel Eg. Mer. Kom, Muratpaşa	3079713	3685311	1	9
+Saklıbahce	Ali Haydar Sarı Cad no/58, Erdek	2778224	4041121		9
+Saklıbahçe	Gül Caddesi 227C, Gemlik	2913534	4044373	2	9
+Sakintepe	Musluklar Köyü Findicak, Bolu	3165438	4079871	4	9

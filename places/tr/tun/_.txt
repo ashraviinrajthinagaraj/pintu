@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_76 3_52_79 3_52_80 3_51_80 3_58_81 3_64_81 3_82_79 3_53_79 3_53_78 3_52_81 3_67_82 3_70_73 3_53_81 3_67_72 3_55_79 3_53_83 3_53_82 3_56_74 3_72_74 3_56_76 3_57_82 3_54_76 3_58_80 3_74_82 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_54_74 3_73_75 3_55_82 3_61_74 3_69_81 3_54_75 3_60_72 3_58_77 3_65_79 3_62_73 3_55_81 3_60_75 3_81_74 3_63_73 3_64_72 3_65_72 3_64_73 3_65_73 3_65_80 3_59_81 3_72_73 3_54_82 3_66_72 3_68_72 3_66_73 3_68_73 3_69_73 3_66_83 3_70_84 3_58_75 3_75_81 3_64_75 3_54_77 3_75_76 3_53_77 3_71_74 3_54_79 3_54_80 3_70_74 3_54_81 3_64_83 3_54_78 3_56_80 3_55_74 3_55_75 3_60_80 3_67_76 3_69_74 3_55_76 3_55_77 3_56_75 3_57_76 3_59_76 3_55_78 3_55_80 3_57_78 3_56_78 3_63_76 3_57_81 3_57_80 3_86_79 3_62_76 3_57_79 3_56_79 3_60_79 3_57_75 3_57_74 3_65_75 3_60_76 3_56_82 3_74_74 3_71_77 3_82_82 3_54_83 3_64_79 3_58_82 3_66_79 3_59_74 3_59_75 3_59_80 3_60_74 3_62_75 3_62_74 3_66_81 3_63_74 3_63_75 3_60_81 3_61_75 3_79_81 3_58_76 3_71_72 3_59_77 3_58_79 3_80_81 3_62_77 3_61_79 3_61_77 3_63_78 3_59_78 3_70_77 3_66_74 3_68_75 3_69_75 3_65_77 3_68_76 3_69_77 3_70_76 3_75_82 3_68_77 3_67_79 3_70_78 3_68_78 3_72_72 3_61_81 3_64_80 3_63_81 3_66_80 3_68_80 3_67_81 3_60_82 3_83_82 3_61_82 3_63_82 3_62_82 3_62_81 3_65_82 3_70_82 3_71_81 3_70_81 3_73_72 3_71_79 3_72_82 3_72_76 3_72_78 3_73_80 3_71_83 3_79_82 3_73_73 3_73_74 3_73_81 3_73_82 3_74_79 3_73_79 3_74_76 3_74_73 3_75_74 3_76_74 3_76_73 3_74_78 3_76_76 3_76_75 3_77_74 3_78_76 3_77_75 3_78_77 3_78_75 3_78_78 3_77_78 3_79_77 3_79_78 3_78_79 3_79_79 3_80_75 3_75_80 3_82_75 3_67_83 3_70_83 3_69_83 3_81_77 3_82_77 3_77_79 3_78_81 3_78_80 3_77_82 3_78_82 3_80_80 3_80_82 3_81_81 3_81_82 3_76_81 3_76_80 3_82_74 3_83_77 3_84_77 3_84_74 3_85_78 3_85_77 3_87_78 3_85_80 3_83_83 3_86_81 3_86_76 3_85_82
+Tunel	Tersane Cd. No:9, Beyoğlu	2897409	4102280		9
+Tuna Hotel	65.sokak No : 24, Menteşe	2837223	3717648	4	9
+Tunacan Hotel	TUNACAN HOTEL, 170. Sk No:6, Fethiye	2915147	3657491	4	9
+Tuna Pastanesi	Girne Blv No:1/A, Karşıyaka	2710414	3845194	33	9
+Tunnel Bodrum	Cumhuriyet Cd. No:84 D, Bodrum	2743468	3703312		9
+Tünel Restaurant	Bozüyük-Bilecik Karayolu 15.km Ahmetpınar Köyü Mevkii	3002670	4002744	1	9
+Tuna İlkokulu	Akşemsettin Sokak 37, Bayrampaşa	2889379	4106109	10	9
+Tunalı İlkokulu	İmren Sk. Pk:26220, Tepebaşı	3052070	3978679	10	9
+Otel Tunali	Tunalı Hilmi Caddesi 119, Çankaya	3286042	3990337	4	9
+Tunix Gym	Doğan Cd. No:31/A, Gebze	2943377	4080535	24	9
+Tunatan Tesisleri	Bağlar Cd. No:122/A, Serdivan	3036512	4075906	1	9
+Tunceli Belediyesi	Ata Sk. No:29, Tunceli	3954823	3910670		9
+Konak Tuncel Efe	Atatürk Cd. No:55, Datça	2768651	3672353	4	9
+HK Tuning Automotive	Dr. Sadık Ahmet Cd. no 314, Osmangazi	2905254	4020083	33	9
+Özel Tunçsiper Okulları	Babacan Cd. No:72, Nilüfer	2898078	4019107	10	9
+Espressolab Taksim Tünel	İstiklal Cd. No:233, Beyoğlu	2897530	4102936	2	9
+Kazım Tunç İlkokulu	Atatürk Cd. No:45, Maltepe	2913401	4092915	10	9
+Tuna 2 Koftecisi	Savtekin Cd. No:54, Odunpazarı	3052311	3977432	1	9
+Tuna Life Center	Bağışlı Sk. No:5, Kocasinan	3551529	3873245	19	9
+Tunalife Sports Center	Tunalı Hilmi Cd. No:48, Çankaya	3286194	3991036	24	9
+Özel Tunara Polikliniği	Şehit Pamir Caddesi 22, İskenderun	3617050	3658987		9
+Tuning 07 Auto Accessories	Gazi Blv. Yanyolu No:92, Kepez	3068847	3690775	33	9
+Kaya Sebati Tuncay İlkokulu	Namık Kemal Cd. No:53/2 D:2, Küçükçekmece	2880222	4100135	10	9
+Bayrampasa Tuna Anadolu Lisesi	Tuna Cd. No:1, Bayrampaşa	2891093	4104372	10	9
+ROR Cafe & Roastery Tunalı	Güniz Sk. 1/C, Çankaya	3286226	3990599	2	9
+Dünyagöz Ankara Tunus Hastanesi	Tunus Caddesi 28, Çankaya	3285707	3991045	5	9
+Arabica Coffee House Tunalı	Mahallesi, Bülten Sk. 8/D, Çankaya	3286023	3990706	2	9
+TEB Tunalı Hilmi Şubesi	Tunalı Hilmi Cd. 68/A, Çankaya	3286142	3990773	12	9
+Onur Tuning Car Sound	Bostancık Cd. No:32/1-A, Mamak	3292608	3995970	33	9
+Aydın Tuning Oto Aksesuar	Safranbolu Sanayi Sitesi, Ortaklar Caddesi No:16	3267860	4124183	33	9
+Tunçel Jant Lastik Rot Balans	2559. Sk. No:1, Etimesgut	3271459	3993204	28	4
+Ziraat Bankası Tunalıhilmi Ankara Şubesi	Tunalı Hilmi Cd. No:104A, Çankaya	3286031	3990380	12	9
+Yapı Kredi Tunalı Hilmi Şubesi	Tunalı Hilmi Cd. No:93A, Çankaya	3286092	3990592	12	9
+Massage Medical Hall of Tuna Aşır	Yağcılar Cd. No:64, Akyazı	3063007	4068233		9
+Ecumasters Trabzon Lisanslı Chip Tuning	olimpiyat bulvarı no:22/BA, Ortahisar	3980468	4098582	27	9
+tunacafe	128. Sk. No:30, Seferihisar	2678615	3819450	2	4
+tuncaytascoiffeur	İlyas Uzuner Caddesi 2, Gebze	2942320	4079406	33	9
+Tuncay Erdem	Bülent Baratalı Blv. No:40, Urla	2676751	3832425	33	9
+Cadde Tuning	Ankara Cd. no:41/a, Gebze	2938803	4080752	33	9
+Tunan Motel	Mustafa Kemal Atatürk Bulvarı No 190A, Ayvalık	2664864	3926891	4	9
+Tuna Restoran	Kumluk Yolu No:16, Datça	2768600	3672516	1	9
+Tunç Avm	Akdoğan Cd, Kızıltepe	4057854	3718031	19	9
+Tuna Otomotiv	Nazmi İlker Sk. No:8, Maltepe	2914163	4093684	33	9
+Tuncay Hostel	Şht. Polis Metin Tavaslıoğlu Cd. No:7, Selçuk	2736982	3795217	4	9
+Tunahan Bisiklet	Ordu Cd. 3/A, Ödemiş	2796737	3822739	33	9
+Tuna Akvaryum	Yavuz Mahallesi Hükümet Caddesi Koca Kardeşler Pasajı D Bok No:15, Süleymanpaşa	2750403	4097682	33	9
+Tuna Aluminum	Sanayi Blv. No:98/A, Ergene	2792723	4123251		9
+Tunali Balikçilik	Gölcük Meydan Ar. Sk. No:2, Çorlu	2780133	4115894	1	9
+Tünel Kahvesi	Tramvay Sk. No:7, Beyoğlu	2897413	4102805	2	9
+Tunc Balik	Dudu Odaları Sk. No:13, Beyoğlu	2897710	4103429		9
+Özlem Tuna	Boğazkesen Cd. No:63 A, Beyoğlu	2897947	4102938	33	9
+Tuna Spor	Sabri Akpınar Parkı, Tuna Caddesi 16, Bayrampaşa	2890880	4104382	24	9
+Çağdaş Tunalı	Prof. Dr. Orhan Oğuz Cd. No:2, Tepebaşı	3051749	3978858	17	9
+Tutku Tuning	Yıldırım Cd. NO : 102/A, Odunpazarı	3055362	3975602	24	9
+Tuna Ofset	Dumlupınar Mahallesi Pr. Dr. Kamil Miras Caddesi Papatya apt. 46/B, Afyonkarahisar	3055070	3875574		9
+Tunafen Koleji	855. Cadde 6, Gölbaşı	3280888	3979930	10	9
+Hmbrgr Tunalı	Çankaya Barbaros İran Caddesi No:6 D:No:8A	3286274	3989906	3	9
+MACFit Tunalı	Yapı Kredi Koray İş Merkezi, İran Cd. 8/A, Çankaya	3286268	3989913	24	9
+Walker's Tunalı	Güniz Sk. No:48 D:1, Çankaya	3286229	3990218	2	9
+Optik Tunalı	Tunalı Hilmi Cd. No:121-A, Çankaya	3286048	3990320	33	9
+Tuncay Usta	Dereköy muşta, 19 Mayıs	3610493	4147013	1	9
+Tuncay Usta	Ali Gaffar Okkan Caddesi 106, Atakum	3623204	4133644	33	9
+Tuncay Mobilya	Kemerköprü Mahallesi Muhtarı, Tarla Sokak 4, Bartın	3233080	4162464	33	9
+Tunceli Müzesi	Av. Ali Demir Cd. No:5/1, Tunceli	3954736	3910443	21	9
+Tunceli Valiliği	Atatürk 15 Temmuz Şehitler Bulvarı, Tunceli Elazığ Yolu PTT - Hükümet	3953413	3907554		9
+Ayvalık Tunç Otel	Zambak Sokak 4, Ayvalık	2667171	3930848	4	9
+Tunali Apart Otel	5. Sk. no: 2, Konyaaltı	3061913	3685126	4	4
+Traffic parking Tunahan	1613. Sk NO:68, Muratpaşa	3074071	3688601	16	4
+Em Tuning Garage	109. Sk. No:7 D:B, Alanya	3202355	3654600	33	4
+Tuncer Kokoreç ve Dürüm	Mithatpaşa Cd. No:84/A, Güzelbahçe	2689276	3837838	1	9
+Tuntas Apart Hotel	20. Sk. No:6, Kuşadası	2724633	3784425	4	4
+Tuna Veteriner Kliniği	4. Cd. No:36/A, Menemen	2704254	3854720	33	4
+Tuna Mahallesi Muhtarligi	1693 Sok No:24, Karşıyaka	2712099	3845840		9
+Aydın TUNA Matbaacılık	Toptan Gıda Çarşısı, 690. Sk. No:2 D:C, Efeler	2786454	3784541		9
+Tunaboylular Deliormanlılar Derneği	Çelebi Sk, Nilüfer	2899753	4021913		9
+Ahmet Tunbul Kuaför	Ebabil Sokağı Defne 3 no:4/a, Başakşehir	2868686	4106448	33	9
+Ahmet Tuncay Kaya	Şair Ahmet Kutsi Tecer Cd. merter 13/3, Güngören	2888899	4100546	33	9
+Rıfat Tunç Fotoğrafçılık	Arpacılar Cd. No:5, Fatih	2897310	4101655		9
+Tuncer Gift Shop	Taya Hatun Sokak 3, Fatih	2897867	4101285	33	9
+MM Tuning Sound	1019. Sk. No:16, Gaziosmanpaşa	2888970	4107258		4
+Tunç Fıtness Club	Nüzhetiye Caddesi 9A, Beşiktaş	2900022	4104624	24	9
+Tuncer Diş Kliniği	Bahçe Ofis, Fulya mah. Büyükdere cad 74/A Torun Center, A Blok Ofis, Şişli	2899866	4106576	6	9
+Tuncay Elektronik Anahtar	Kayalık Cd. No:30, Pamukkale	2908854	3777983		9
+Lassa - Tuna Otomotiv	3070. Sk No:60, Tepebaşı	3046906	3978084	28	4
+Tuncay Gitgör HairArtıst	İşbulma Sokak 10B, Tepebaşı	3051656	3977937	33	9
+Eses Tuning & Detailing	Sanayi Sokak 4, Odunpazarı	3055732	3976310	27	9
+Vip Tuning Adana	Yurt Mahallesi, Alparslan Türkeş Bulvarı No:280/A Tevfikbey Apt. A, Çukurova	3528739	3703674	33	9
+Tuna Simit Cafe	Barış Manço Cd. No:19 D:B, Çankaya	3281794	3990325	2	9
+Simit Tuna Cafe	Hoşdere Caddesi 47B, Çankaya	3284893	3989895	33	9
+Tuna Çelik Kapı	Organize Sanayi Bölgesi, 24. Sk, Melikgazi	3534624	3872763		9
+Afitap Meyhane Tunus	Remzi Oğuz Arık Mahallesi, Tunus Cd No:63 A D:B, Çankaya	3285898	3990734	1	9
+Küçük İtalya Tunalı	Tunalı Hilmi Cd. No:100, Çankaya	3286030	3990409	1	9
+Mama's Burger Tunalı	Tunalı Hilmi Cd. 92/A, Çankaya	3286038	3990490	3	9
+Terasta Meyhane Tunalı	Ertuğ Psj, Tunalı Hilmi Cd. No:88 Kat:2, Çankaya	3286048	3990538	1	9
+Molto Bene Tunalı	John F. Kennedy Cd. no:22, Çankaya	3286106	3990905	1	9
+Tolga Tunç Kuruyemiş	Hürriyet Cd, Kırıkkale	3350601	3983966	2	9
+Kuaför Ebru Tunç	Karanfil Sk. No:6/1, Pendik	2923084	4087933	33	9
+Tuna Emir Pastanesi	No 52 gümrah Apt B, Hattat Emin Barın Cd, Bolu	3159011	4072776	1	9
+Çağla Tuncay Beauty	Çukur Mahalle Fatihsultan Mehmet Caddesi, Kazancı Tepe Sk. No:5A, Çermik	3945005	3813305	33	9
+Tunceli Ataturk Anaokulu	Atatürk Anaokulu, Tunceli	3952908	3907960		9
+Tunç Petrol Lukoil	Şenpazar	3323381	4180811	14	4
+Kleopatra Tuna Apart Hotel	Kızlar Pınarı Mah Atatürk Cad, Fatihler Sk. No:4, Alanya	3197272	3655471	4	9
+İhsane Tuna Dıravacıoğlu İlkokulu	997. Sk. No:9 D:2, Bornova	2721257	3848479	10	4
+Concept Oto Aksesuar Tuning	Yeni Sanayi 3. Sk. No:47, Lüleburgaz	2738067	4139971	33	9
+Tunç Steak Restaurant Bistro	Çerkezköy Organize Sanayii Bölgesi, Atatürk Cd. No:6, Kapaklı	2797674	4131542	1	9
+Tünel Geçidi İş Merkezi	Tünel Meydanı, İstiklal Caddesi 188, Beyoğlu	2897430	4102864		9
+Camper Beyoglu Tunel Istanbul	5 Galip Dede Caddesi, Beyoğlu	2897454	4102834	33	9
+Tuncay Artun İlköğretim Okulu	Cengiz Topel Cd. 57 A, Sarıyer	2903869	4110302	10	9
+Pasaoglu Chip Tuning Ankara	Kazakistan Cd. 25/a, Çankaya	3282323	3993013	27	9
+Aura Vip Sinema Tunalı	mahhallesi, Bestekar Cd 74/5, Çankaya	3285957	3990766	25	9
+Kocatepe Coffee 1919 Tunalı	Buğday Sk. No:2/A, Çankaya	3286098	3990245	2	9
+Tarcanlar Tuning Oto Ekspertiz	KDS-2 SOK NO:27 B BLOK, Ümraniye	2918619	4099653	27	9
+Zaman Tüneli Fotoğrafçılık ve Video	Şenyurt 2. Sk. 25/A, Çorum	3496717	4054812		9
+Mehmet Tuncay Aykaç İlkokulu	9086 Nolu Sokak No:10, Şehitkamil	3732752	3707631	10	9
+Elpelo Kuaför Lara ilhami Tunç	1450 metin kasapoglu caddesi, Muratpaşa	3072022	3686994	33	9
+Tuna Corba Kofte Ciger Salonu	İstanbul Cd. No:13, Lüleburgaz	2735162	4140811	1	9
+Tarık Zafer Tunaya Kültür Merkezi	Beyoğlu	2897510	4102853		4
+Şehit Yusuf Tuna Güzey İlkokulu	Canay Sk. No:17, Odunpazarı	3055174	3976830	10	9
+Prof. Dr. Murat Tunç Göz	Tunus Cd No:9 Kat 3 Daire 13, Çankaya	3285614	3991212	6	9
+Tunalı Ağız ve Diş Sağlığı Polikliniği	Tunalı Hilmi Cd. No: 105/4, Çankaya	3286082	3990475	6	9
+Ziraat Bankası Nazimiye/Tunceli Şubesi	Tunceli Caddesi No: 14 A 62950 Nazımiye Tunceli	3982793	3917997	12	9
+Ecumasters Trabzon Lisanslı Chip Tuning	Kalfa Sk. No:72, Ortahisar	3975290	4099194	27	9
+Esenler Tuna Mesleki Ve Teknik Anadolu Lisesi	738. Sk. No:4, Esenler	2886598	4104625	10	4
+Tuncay Azaphan Mesleki ve Teknik Anadolu Lisesi	A. Kutsi Tecer Caddesi, Sırpsındığı Sok. No:38, Güngören	2888606	4100823	10	9
+Btperformance – Chip Tuning & Adblue DPF EGR İptali	Şehir Oto Ticaret Merkezi, Bursa Yolu A-8, Yalova	2927826	4064012	27	9
+Of Tuning	70093. Sokak 2, Seyhan	3531045	3702634	33	9
+Tunç Tattoo	reşat tabak işmerkezi, Cumhuriyet Blv. 37/26, Çanakkale	2640354	4014912		9
+Tunç Otel	Zambak Sk. No:4, Ayvalık	2667189	3930854	4	9
+Tunca kafe	Talat Paşa Cd. No:174, 22020, Edirne	2655531	4167717	2	9
+Tuncay Kuyumculuk	Atatürk Cd. No:3/B, Seferihisar	2683904	3819546	33	9
+Tunalı Apart	Adrasan Mahallesi, 233. Sokak, Kumluca	3043457	3633114	4	9
+Tuna Pastanesi	Girne Bulvarı 1A, Karşıyaka	2712338	3845918	33	9
+Tunaboylu Mefruşat	Mimar Kemalettin Cd. No:32, Konak	2713392	3842311	33	9
+Otel Tuna	Beste Tevfik Sk, Edremit	2693158	3957969	4	9
+Tunalılar Kırtasiye	Cumhuriyet Meydanı No:37, Demirci	2865433	3904493	33	9
+Tuna Petshop	zaire içi sok no 31, Karesi	2788619	3965499	33	9
+Tunç Lezzet	Üçevler Mah. Küçük San. Sit. No:38, D:1, Nilüfer	2894900	4020907	1	9
+Tuncay Kuaför	Okul Caddesi 40/a, Nilüfer	2898745	4022010	33	9
+Tunay Konaklama	Özdemir Sk hera sitesi b blok danışma, Esenyurt	2862712	4102520	4	9
+TUNÇER GSM	Mevlana Cd. No:13 / A, Küçükçekmece	2878101	4098823		9
+Yeniçağ Tuning	bağlar mahallesi, Atatürk Cd. 20 b, Bağcılar	2882855	4102915	33	9
+Enis Tuning	Cumhuriyet Cd, Bağcılar	2883369	4103097	33	9
+Tunali Fidanligi	Sırtköy Bulvarı 6, Büyükçekmece	2860144	4108877	33	9
+Tunali Fidanligi	Sırtköy Bulvarı 6, Büyükçekmece	2861600	4109232	33	9
+Tunca Tartı	Barbaros Caddesi 53C, Çerkezköy	2798893	4128787		9
+Tuncez Motors	Çerkezköy	2798921	4128182	33	4
+Tunaboylu Diamond	Alay Köşkü Cd. Alemdar Mah. Küçük Sok. Gürdere İş Hanı No:4, D:1, Fatih	2897749	4101031	33	9
+ASM Tuning	1845 Sk No: 7/A, Etimesgut	3263085	3994132	33	4
+Republique Tunalı	Bestekar Cd 65/B, Çankaya	3286032	3990576		9
+Zişan Tuning	Alparslan Türkeş Blv no:173/a, Kırıkkale	3350534	3984988		9
+Akon Tuning	İvedik Org. Altınörnek San. Sit. 1518 Cad. No:29 İvedik, Yenimahalle	3276105	3999924	33	9
+Chief Tuning	Adnan Menderes Cd No:34, Keçiören	3282884	3997883	27	9
+Turboo Tuning	Cumhuriyet Caddesi 91, İlkadım	3634449	4128317	33	9
+Tunus Akman	Fatih Sultan Mehmet Mahallesi kervansaray CD no 14, Erbaa	3656155	4067521	33	9
+Tunus Akman	Fatih Sultan Mehmet Mahallesi kervansaray CD no 14, Erbaa	3655413	4067952	33	9
+Tuna Çeyiz	Şehitler Cd. 47 / A, Şahinbey	3738819	3706016	33	9
+Tunçerler Iletışim	Kahramanmaraş Caddesi 5, Ortahisar	3972974	4100549	33	9
+Tunckaya Ortaokulu	Kars Kağızman Tunçkaya Ortaokulu	4286303	4027628	10	9
+Marine Home Tunç	Çarşı Yolu Cd. No:43/3, Fethiye	2894095	3675470	33	9
+Ecutuned Chip Tuning	264. Sk. Sanayi Sitesi no:46, Fethiye	2913676	3662436	27	9
+Tunç Erkek Kuaförü	Peştemalcı Cd. No:69, Süleymanpaşa	2750963	4097591	33	9
+Tunç Oto Cam	677/50. Sk. no:1, Buca	2714278	3834920		4
+Tuna Tenis Akademisi	Tenis Eğitim Merkezi, Karşıyaka	2711521	3849400		9
+Tunay Veteriner Klinigi	Atatürk Mh. Ziya Gökalp Cd 38/APk:35030, Ziya Gökalp Cd. No:38/A, Bornova	2720725	3847299	33	9
+TUNA Otel Bodrum	Üçkuyular Cd. No:23, Bodrum	2743589	3703426	4	9
+Hairlove by Emre Tunc	Yeşilyurt İstasyon Cd. No:6, 34149, Bakırköy	2883514	4096338	33	9
+Tritat Trileçe Tuna	Tuna Cd. no:43, Nilüfer	2899395	4021941	33	9
+Tuna Garden Koycegiz	Aziziye6 sok No:1, Köyceğiz	2872940	3696080	4	9
+B Car Tuning	Hürriyet Mh, Malazgirt Cd. No:33 D:B, Bağcılar	2883375	4102286		9
+Tuna Otomotiv San. ve Diş. Tic. Ltd. Şti.	Dolapdere Sanayi Sitesi & 19 Ada No:41, Başakşehir	2880831	4107545	33	9
+Tunali Dental Akademi	Fener Kalamış Cd, Kadıköy	2904146	4097865	6	9
+1001 Çeşit Tuning	Esentepe Mahallesi Yunus Emre Bulvarı Sanko Sanayi Sitesi Blok:B2, Sultangazi	2888235	4109350	33	9
+Tuna Turkmen Clinic	Halaskargazi Cd. Maya Apt. Bina No:94 İç Kapı No:3, Şişli	2898743	4105401		9
+Tuna Digital Baskı	MECİDİYEKÖY MH. KUŞCULAR SK, Gülbahar Cd. NO:14, Şişli	2899736	4107255		9
+Tunc Yedek Parca	Bahçeli Sk. NO:7, Selçuklu	3250091	3790808	33	9
+Tunalı Persembe Pazarı	Barişmak Sokak, Tepebaşı	3052260	3978551	33	9
+Uzm.Dr.Özlem Tuncayengin Muayenehanesi	Muhsin Yazıcıoğlu Caddesi. Sarı Konak Apartmanı 8/16 Kat:4 Çukurambar, Çankaya	3280635	3990712		9
+Tuna Simit Cafe	Şenol Cd. 34/A, Yenimahalle	3281441	3994267	2	9
+Fly Pilates Tunali	Tunalı Hilmi Caddesi 51, Çankaya	3286237	3991076	24	9
+Dubh Linn Tunalı	Tunalı Hilmi Cad, Bülten Sk. No 9 D:25, Çankaya	3286056	3990714		9
+Tunalı Simit Center	&, Abay Kunanbay Caddesi, Tunalı Hilmi Cd, Çankaya	3286080	3990408	33	9
+Filamingo Pastanesi Tunalı	Deniz Pet Şhop, Selanik Caddesi 29, Çankaya	3285590	3992018	2	9
+Tunalı Akademi Koleji	Kaptanpaşa Caddesi 17, Çankaya	3287415	3989451	10	9
+Tuna Köy Evi	Çayır Köyü Yolu Sk. No:18/1, Bolu	3158313	4071911	4	9
+tunç müzik organizasyon	Başöğretmen Cd. No:5, Çekmeköy	2919411	4102389		9
+Bağırganlı Tuncay Gayrimenkul	bağırganlı köyü, Kandıra	3001861	4113330		9
+Paşaoğlu Chip Tuning	Saadet Cd. No:139, İlkadım	3634419	4128110	27	9
+27 Hotel Tuna	Doktor Mecit Barlas Cd. No:13, Şahinbey	3738041	3706273	4	9
+Reis Turbo and Tuning	60033. Cd. Küsget Sanayi Sitesi No:45, Şehitkamil	3743836	3707894		9
+TuncaygÜL GayrİMenkul OfİSİ	Fevzi Paşa Cd. İsmail Şahin Plaza Kat 3 No 302, Erzincan	3949791	3974646		9
+Tunç Petrol Otomotiv	Kongre Caddesi 174C, Ardahan	4268578	4110537		9
+TunaVit Aktif Yaşam Merkezi	Pirireis Cd. No:1/1, Çanakkale	2640931	4015488	33	9
+Umman Tunç - Rhinoplasty Clinic	Atatürk Bulvarı 130, Konyaaltı	3063354	3686864		9
+Elçin Tün Eğitim Kurumları	Akçay Cd. NO.153, Gaziemir	2713622	3832871	10	9
+Oto Tunçay Rot Balans	Karşıyaka Sanayi Sitesi 8. Blok Bo:51, Çan	2706527	4002992	27	9
+Op. Dr. Ergin Tuna	Hüseyin Tümer Cd. No:51 kat.1 Daire. 1, Gönen	2765215	4010936	6	9
+Op. Dr. Ali Tuncer	Haşim İşcan Cd. 3/Z/1, Osmangazi	2906183	4018879		9
+Özel Tuna Çakır Anaokulu	Biladi Yunus Cd. No:120, Osmangazi	2902445	4025254	10	9
+Tuncay Meric Bayan Kuaförü	Doğan Araslı Blv. han plus iş merkezi No:51 no 150 kat1, Esenyurt	2868113	4103316	33	9
+Bozcaada Madamın Kahvesi Tünel	İlk Belediye Caddesi 3A, Beyoğlu	2897388	4102803	2	9
+Cigdem Tunc Tiyatrosu Ofisi	Sarılale Sokak 3, Kadıköy	2903924	4098149		9
+Op. Dr. Serhat Tuncer	Teşvikiye Cd. no:18 k:4, Şişli	2899214	4105125	6	9
+Tuna Gold Düğün Salonu	Selim Sultan Cd. No:157, Karatay	3252159	3783493		9
+Tuncay Özkan Erkek Kuaförü	2494/4. Sk. Nu:5, Çankaya	3270129	3989302	33	4
+Mehmet Kemal Tuncel Lisesi	70112. Sk. No:32, Seyhan	3530861	3701947	10	4
+MOST fy Kuaför tunalı	Binnaz Sokak 1, Çankaya	3286234	3990180	33	9
+Prof. Dr. Gökhan TUNÇBİLEK	Büyükelçi Cd. No: 12 D:11, Çankaya	3286333	3990744	6	9
+Otto Tunalı Exclusive Suit	Büklüm Cd no:53, Çankaya	3286050	3990841	4	9
+Coffee LAB Tunalı Hilmi	Tunalı Hilmi Cd. No:82 B D:9, Çankaya	3286076	3990614	2	9
+Always Rock BaR Tunalı	John F. Kennedy Cd. No:22/2, Çankaya	3286104	3990904		9
+Simitci Dunyası Tunalı Hilmi	Büklüm Caddesi 54A, Çankaya	3286152	3990770	33	9
+Minçi Tuning Oto Aksesuar	Karadeniz Caddesi 15/b, Kırıkkale	3352081	3984161		9
+Gold Garage Tuning Shop	İstiklal Cd, Gemlik	2915490	4042345	33	9
+Tuncay Kobal Bay Kuaför	Şahinbey Cd. No:109, Çekmeköy	2919452	4102374	33	9
+Tuna Simit Cafe Etlik	Bağcı Cd. 19/B, Keçiören	3283231	3998375	2	9
+Vedat Ender TUNA YMM	Yalım Sk. No:4, Adapazarı	3039178	4077259		9
+Tuncay Yılmaz Avukatlık Bürosu	Candaroğulları Miralay Halit bey Caddesi No:61 D:I, Kastamonu	3377753	4141741		9
+Zeugma Motors Tuning Parts	Yavuz Sultan Selim Caddesi 97, Şahinbey	3734049	3704889	33	9
+Kuzkun Tuning &Ses Sistemleri.	54 Nolu Sok, Şahinbey	3742105	3704395	33	9
+Tunceli Ovacık Yeşilyazı İlkokulu	Yeşilyazı Köyü Ovacık, Tunceli	3908799	3933376	10	9
+Ysn tunıng Oto yıkama	599. Sokak 10/a, Altınordu	3789624	4096904		9
+Damla Tunçer Health, Beauty & Wellness	Mehmet Akif Ersoy caddesi No:40-C, Dalaman	2880316	3676091	33	9
+Aliağa Restaurant Tuna Gemi Restaurant	202 Sokak Karayolları Bakım Atölyesi Karşısı, (Sahil Bandında), Aliağa	2698418	3882069	1	9
+Ecumasters Konya LisanslÄ± Chip Tuning	Ahmet Petekçi Cd No: 10, Karatay	3256087	3793117		9
+ANSE - Car Sound&Chip Tuning	Rasim Betir Paşa Blv. No:34, Düzce	3115970	4084490	33	9
+Ak Parti Tunceli İl Teşkilatı	Atatürk Mah, Tunceli	3953637	3907979		9
+Bursa Auto Accessories Shop FK Tuning	Ersan Sk. No:14 D:e, Nilüfer	2893667	4021149	33	9
+Şehit Polis Nazım Tuncer Kızılhisar İlkokulu / Ortaokulu	Kızılhisar Köyü, Banaz	2962927	3870039	10	9
+Hüsnü Özyeğin Vakfı Alemdağ Tunç Çapa Anadolu Lisesi	140. Sokak 9, Çekmeköy	2923707	4105172	10	9
+TUNAFEN	Atatürk Bulvarı 2a, Çankaya	3285474	3991877	10	9
+Tuncmatik	Müminler Cd. No:82, Sancaktepe	2920040	4098571		9
+Tuna Et	Hükümet Cd, Elmalı	2991859	3673816	33	9
+Tuna Market	Cumhuriyet Cd. No:79, Saray	2791440	4144444	17	9
+Paşa Tuning	Eski Sanayi Sitesi, 666. Sk. No:32, Muratpaşa	3069483	3690540	33	9
+Tuncerler Petrol	Çevreyolu, Alanya	3197985	3655665	14	9
+Tuna Optik	Fatih Cd. No:21/A, Altınordu	3787859	4098485	33	9
+Erol Tuning	Erdal Yaklav Cd. No:79 D:E, Karabağlar	2710686	3837874		9
+Suzuki Tuncay	1523. Sk, Konak	2715869	3843682	33	3
+Bayraklı Tünelleri	İzmir Çevre Yol, Bayraklı	2714659	3848273	2	9
+Bayraklı Tünelleri	İzmir Çevre Yol, Bayraklı	2715777	3848111	2	9
+TUNA YAPI	İsmet İnönü Bulvarı 22, Süleymanpaşa	2748091	4095397	33	9
+Tunç Detailing	Cumhuriyet mahallesi Şirinevler caddesi, 452. Sk. no 2, İncirliova	2773079	3785170		9
+Tuncay Baharat	Kaşif Acar Cad. Yankı Pasajı No:51 D:2 Kaşif açar caddesinde pasajın, Bandırma	2797258	4035390	17	9
+Tuna Mahallesi	Gürdal Caddesi 27, Osmangazi	2905791	4020776		9
+Life Tuning	İskele Cd. 32/1, Büyükçekmece	2856446	4101989	33	9
+Cakiroglu Tuning	Istanbul Cd No:18, Avcılar	2873166	4105911		9
+Tuna Restaurant	İnönü Cd. No:121, Güngören	2886777	4101740	1	9
+tunalar mobilya	İstanbul Cd. 66a, Saray	2792740	4144570	33	9
+Tuna Gayrimenkul	Palmiye Cd. No:197, 07060, Kepez	3067023	3702526		9
+Tunaylar AHSAP	Gümüşsuyu Caddesi 9, Zeytinburnu	2891014	4102145	33	9
+Tuncay İnşaat	Fidan Sk. No:2, Şişli	2899364	4107253		9
+Dinamocu TUNA	52. Sokak 3, Merkezefendi	2909378	3779897	27	9
+Tunalı Camii	Karsiyaka Mah, Pamukkale	2911091	3780436	9	9
+Tunapark Konutları	Metin Sok, Karatay	3252721	3785923	32	9
+Ciler Tuna	Hoşnudiye Mahallesi İsmet İnönü 1 Cd Ungan, İsmet İnönü 1 Cd. No:9, Tepebaşı	3051575	3977816	33	9
+Tunahan Dondurma	Vatan Cd, Sincan	3257599	3994696	33	9
+Tunç Kuaför	A.Ayrancı Güvenlik Cad, Esenlik Sk. 10/A, Çankaya	3285367	3989968	33	9
+Tunahanlı Mühendislik	Cengiz Sokak 79, Yenimahalle	3280972	3996387	1	9
+Tuning 16	Dereboyu Sokak No:9, Osmangazi	2908034	4018962	33	9
+Tunasy Flower	Millet Cd. Mvk work Square İş Merkezi, Pendik	2930923	4092733	33	9
+Tunatan Pamukova	Sakarya-bi̇leci̇k Yolu, Pamukova	3023620	4051405	1	9
+Tuna Akademi	İstiklal Cd. No:7, İzmit	2992331	4076298	10	9
+Fırat Tuning	Sönmez Sk. No:12, Payas	3621770	3675814	33	9
+Tunuslar Kasap	Yibo Cd. no1, Ağlı	3355425	4168681	33	9
+Tunalar Volvo	Devlet Karayolu Cd No:64, Ortahisar	3974820	4099743	33	9
+Tuncel Hipermarket	Muş Bulvarı 127/3, Güroymak	4202243	3857596	33	9
+Tuncer Garden Otel	127. Sk. no 4, Kemer	3056424	3659745	4	3
+Tunç Eğitim Kurumları	Sinan Mahallesi 1254 Sokak Ay İşhanı, No:16/21, Muratpaşa	3070985	3688605	10	9
+Tünel performans Mersin	Çiftlikköy mah. Üniversite cad. Venüs ünivercity A blok No:50AC, Yenişehir	3454034	3677237		9
+Tunay Balık Restoranı	Mithatpaşa Cd. No:6/2, Güzelbahçe	2691307	3838145	1	9
+Tuntas Beach Hotel	76 sokak no 2, 76. Sk. No:2, Didim	2728904	3735648	4	9
+Tuncay Zeybek Haırdresser	M.Toygar Apt, Sarıkız Mah, Sakarya Cd. No:28/a, Edremit	2692782	3958281	33	9
+Imaj oto tuning	629. Sokak 58, Buca	2714091	3837854		9
+Tunalılar Kırtasiye-Kitap	Çevre Yolu Bulvarı 20, Demirci	2866139	3904094	33	9
+Tuna Bayan Kuaförü	Ahi Mesut Blv 220/b, Sincan	3258516	3995020	33	9
+Otopratik Tuncerhan Otomotiv	Gümüşçay Mahallesi Menderes Bulvari No:33C, Denizli	2907392	3780242		9
+Tunçel Spor Kulübü	Ahmet Taner Kışlalı Cd. 21/A D:A, Avcılar	2872108	4097880	24	9
+Tunç Gayrimenkul & Otomotiv	Yalçıner Sokak 5, Çerkezköy	2800181	4128744		9
+Tunali Otel ve Kafe	Gazi Osman Paşa Mahallesia Köse SK, Atatürk Cd. No:2, Çerkezköy	2799972	4128482	4	9
+Tuncay Efe Atölyesi	Sivastopol Sk. No:32, Kadıköy	2902370	4098650	21	9
+Eyüp Sabri Tuncer	Anafartalar Cd No: 50/A, Altındağ	3285912	3993870	33	9
+Dr. Alper Tuncel	Vali Konağı Caddesi 93, Şişli	2899116	4105165	6	9
+Yıldız Carbon Tuning	25. Sk. Atatürk Oto Sanayi Sitesi 2. Kısım D:915, Sarıyer	2901968	4111758		9
+Auto Sport Tuning	kesme taş sok:46, Selçuklu	3249232	3790085	33	9
+Kokoreç Doktoru tuncay	Osman Atilla Cd, Afyonkarahisar	3054259	3875549	1	9
+Tunus Islak Hamburger	Meşrutiyet Cd. 21/B, Çankaya	3285777	3991827	3	9
+Tunalife Spors Center	Bağlar Cd. No:111, Çankaya	3287075	3991122	24	9
+Tuning Garage 34	Gümrükçüler Sanayi Sitesi B Blok No 21, Ümraniye	2911841	4102258		9
+Tuna Koltuk Tasarım	Mansur Sk. 38a, Ataşehir	2914359	4098141	33	9
+AP Tuning Garage	İstiklal Cd. No 227, Derince	2982656	4075640	33	9
+Tunceli Bulbul Deresi	Kanoğlu Köyü Yolu, Haliliye	3950519	3899787	1	9
+Tunceli Cömert Emlak	Atatürk Mah.Hanımeli yanı. Cem market in çaprazı, Tunceli	3953675	3908340		9
+Tunç İşitme Cihazları	tezgelkom market bitişiği, Urfa Bulvarı tesisler, Bağlar	4019692	3793364	6	9
+Tunç Kitap Kırtasiye	Erbakan Caddesi 22, Solhan	4105612	3896826	33	9
+Tunç Oto Jant Lastik	664. Sk. No:13, Muratpaşa	3069411	3690409	28	3
+Mustafa Tuncer Dental Clinic	Milli Egemenlik Cd. 41 Sokak No:3-3A, Muratpaşa	3070058	3689013	6	9
+Şehit Danış Tunalıgil İlkokulu	Halit Bardakçı Sk, Ermenek	3290567	3662987	10	9
+Gercebahşiş Sadet Tuna Ortaokulu	Gercebahşiş Mah, Anamur	3287930	3614885	10	9
+Tunç Gayrimenkul, İnşaat ve Otomotiv	39603. Sk. no:14 D:A, Mezitli	3450511	3672856		3
+Ahmet Tuncer Ilkogretim Okulu	Uğur Mumcu Cd, Gazipaşa	3229711	3626637	10	9
+Tuncer poaça ve börek salonu	Mersin Akdeniz Ataşyolu Işıkları KARADUVAR Girişi No:145	3468218	3682822	1	9
+Şehit Rıfat Tunçbilek Ortaokulu	Ömer Bey Cd. No:18, Efeler	2795438	3784593	10	9
+Mehmet Tuncer High School	Cumhuriyet Mh. Şehit J. Kom. Çvş. Ali İhsan Uzun Cd. Pk:09500, Çine	2806328	3762658	10	9
+Mert & Tunç Oto Lastik	Servet Çırpan Cd. 99/8, Bandırma	2798247	4034937	28	9
+Mavi Tuna Erkek Kuaförü	Atatürk Cd. No:48, Bandırma	2797202	4035300	33	9
+Tuna Restoran Kebap ve Pide	Karahisar,Tavas/Denizli, Tuna pide kebap salonu	2894398	3761236		9
+Güven Tuning Oto Aksesuar	Firuzköy Blv. No:129, Avcılar	2870900	4100333	33	9
+Op. Dr. Burçin Tunç	Surp Pırgiç Ermeni Hastanesi, Zakirbaşı Sokak No:32 Yedikule, Zeytinburnu	2891463	4099415	6	9
+Tuna Akademi İncek Anaokulu	Kızılcaşar Mahallesi, 30 Ağustos Cd. no: 73, Gölbaşı	3271169	3981894	10	9
+Mehmet Ali Tunga Cami	Zümrüt Cd. No:36, Pendik	2923936	4088616	8	9
+Fatih Tunçel Bayan Kuaförü	İkbal Cd No:126, Ümraniye	2912444	4100441	33	9
+FS Tuning Auto Market	Başkent Sk. No:25, Sancaktepe	2921909	4098495	33	9
+Ziraat Bankası Tunceli Şubesi	Moğultay Mahallesi Nupelda -Ayaz Güloğlu Caddesi No: 2 / 62000 Tunceli	3954829	3910633	12	9
+Tunceli Devlet Hastanesi Kardiyoloji	Tunceli	3953450	3909246		3
+Tunç Haberleşme Ve Güvenlik Teknolojileri Tic Ltd. Şti.	Vatan Caddesi 24, Kızıltepe	4069802	3720475	33	9
+Mustafa Rüştü Tuncer İlköğretim Okulu	Hacı H. Saygın Sk. No:50, Kemer	3052857	3659408	10	9
+Gözce-Aydıncık T7 T8 Tünelleri	Mersin Antalya Yol, Aydıncık	3321192	3613087		9
+Tunatel Turkcell Tım Plus Edremit	Menderes Blv. No:14, Edremit	2702026	3959261	33	9
+Buldan Ali Tunaboylu Anadolu Lisesi	Buldan	2883945	3804565	10	3
+S.M. Mali Müşavir Volkan Tuna	Oytun Sk. No:12/1, Tepebaşı	3050956	3977892		9
+Necmiye Coskun Tuncel Ilkogretim Okulu	546. Sk. No:17, Yüreğir	3534848	3697622	10	3
+E.K Garage Cadde Tuning Tasdelen	Adnan Kahveci Cd. No:66, Çekmeköy	2923420	4102211	27	9
+Tunçmaksan Makina Dişli Sanayi Ltd.Şti.	1419. Cadde 87, Yenimahalle	3274564	3998887		9
+Ziraat Bankası Çemişgezek/Tunceli Şubesi	Hamamatik Mahallesi Gedikler Caddesi No: 12 / 62600 Çemişgezek Tunceli	3891040	3906337	12	9
+Tunc & Anadolu & Urartu Düğün Salonlari	Kırklar Caddesi 64, Erzincan	3950007	3975270		9
+Tunc Dent Agiz ve Dis Sagligi Poliklinigi	Yeşilırmak Cd. No:105/A, Kepez	3071471	3692004	6	9
+Furkan Tuning oto aksesuar ve ses Sistemleri	Mumcular, Atatürk Cd., 48440 Bodrum/Muğla\n	2765872	3711510	27	9
+Tuna Elektronik Oto Ses ve Goruntu Sistemleri	Alp Sk. no:15, Küçükçekmece	2879517	4102478	33	9
+Tuna Garden Dugun Salonu ve Kir Bahcesi	Aydınpınar Köyü Yolu üzeri, Düzce	3114338	4081696		9
+Sehit Ogretmen Adnan Tunca Ozel Egitim Uygulama Okulu	Gazeteci Kemal Özer Sok No:5, Edirne	2659027	4165583	10	9
+Tunalar	Tunalar Ford Plaza, Akçaabat	3962899	4100560	33	9
+Tuna Prefabrik	Karaçulha Mah. Cumhuriyet Blv, Çevre Yolu No:303/1, Fethiye	2921668	3663530		9
+Tunalar metal	688. Sk. No:1, Muratpaşa	3069217	3690703		3
+Tunç Group	Akkavak Cd No:5B/4, Aksu	3082184	3689223		9
+Tunç AVM	Kirazlı Köyü, Kuşadası	2736931	3782956	18	9
+Tuna Otomotiv	Özal Bulvarı OTONOMİ no:1/2 c1 blok, Akyurt	3296414	4007956	33	9
+Tunc Tower	39780. Sk. 10 A D:4, Mezitli	3450048	3673387	32	3
+Tuna Optik	Sarılar Cd. No:3, 07600, Manavgat	3144040	3679403	33	9
+BYR TUNİNG	İstanbul Cd No:193/B, Osmangazi	2906073	4020869	33	9
+Mef Tuning	Yıldırım Beyazıt Cd. No:272, Bahçelievler	2882624	4101288	33	9
+Tuna Cafe	Anız Sk. No:2, Keçiören	3286381	3999919	2	9
+Tuna Firin	Tuna Mah, Esenler	2886345	4105062	33	9
+Bys Tuning	Karakolhane Caddesi 104, Kadıköy	2902895	4099805	33	9
+Seher Tunalı	Gen. Asım Gündüz Caddesi No:40 D:2A, Kadıköy	2902862	4098872	33	9
+Tunçlar Lokantası	Nispet Sokak No: 11 Elmadağ, Nispet Sok. No:11, Şişli	2898560	4104258	1	9
+Masterchip Tuning	Atatürk Oto Sanayi Sitesi, 32. Sk No:1304 D:1305, Sarıyer	2902085	4111936	27	9
+Tuncay optik	Asbaşkan Sk. No:12/A, Meram	3249933	3786766	33	9
+Tuna Mobilya	Trabzon Cd. No:136, Yomra	3985326	4095785	33	9
+Prochip Tuning	1142. Sk, Afyonkarahisar	3059859	3877621		3
+Can Tuning	6103 Cad, Kocasinan	3544395	3873304		9
+Tuna Matbaacılık	2460 Sok No:7 Şaşmaz, Yenimahalle	3270975	3994432		9
+Bayar Tuning	2. Cd. yeni sanayi sitesi no:58, Ürgüp	3491602	3862678	33	9
+Sim Tuning	Esnaf Sk, Altındağ	3285094	3994901	33	9
+Tunçbilek Reklam	Selanik Cd No:10 D:12, Çankaya	3285511	3992212		9
+Tunalı Eczanesi	Tunalı Hilmi Cd. No:52 D:f, Çankaya	3286184	3990966	7	9
+Tunases GROUP	Bağlar caddesi, Çankaya	3286274	3992110		9
+Tunases GROUP	Bağlar caddesi, Çankaya	3287054	3991129		9
+Class Tuning	Mamak Cd. No:54	3289344	3993589		9
+Tunahan Coiffeur	Müftü Sk, Geyve	3029408	4052127	33	9
+Tuncay Seyahat	TUNCAY SEYAHAT FİLO KİRALAMA PETROL, Vezirçiftligi Mahallesi D-130, Başiskele	2995626	4074454		9
+Tunçay Kontrplak	Susuzkınık Köy Sokak Küme Evler 24, Bolu	3172673	4073975		9
+Tunçay Sandalye	10.Cadde No: 24, Bolu	3172703	4073965	33	9
+Tuncay Kundura	Fevzi Çakmak Cd. No:79, Ferizli	3048710	4093824	33	9
+Tünel Reklam	409. Sk. No 29/A, Serdivan	3037558	4077083		3
+Tunalar Otomotiv	Civril Mahallesi, Köy Sokak, No:264, İlkadım / SAMSUN	3622495	4128396		9
+Tuncsan Gayrimenkul	Gültepe mahallesi eflatun caddesi Kaya kent altı no 23/A YEŞİL AVM, Batman	4113372	3791553		9
+Tuna Erkek Kuaförü	Zaman Sok, Kadıköy	2906214	4098881	33	9
+Tunç Abay Sitesi	999. Sk, Konyaaltı	3064059	3687447		3
+Kuaför Ramazan Tunç	Perge Bulvarı 53A, Muratpaşa	3073876	3688032	33	9
+Bozyazı Tuna Kırtasiye	Merkez, Bozyazı	3297566	3610149	33	9
+Tuna Yapı Market	ZEKİ AYAN MAH H. OKAN MERZECİ BLV YILDIRIMLAR APT 361 A, Toroslar	3460772	3681760	33	9
+Hasan Tunbul KuafÖR	Bahçeşehir 2.kısım mah. Şelale Cd, Bariş Sok. No : 1 / G, Başakşehir	2868433	4107231	33	9
+Tunart Tattoo and Piercing	Fener Kireçhane Sk. no:14, Fatih	2895049	4102987		9
+Tuna Dede Beauty	Abide-i Hürriyet Cd 45/4 D:1.Kat, Şişli	2898556	4105692	33	9
+Tuna Tabela ve Reklam	20. Sokak 1A, Bayrampaşa	2889400	4105365		9
+Kazım Tunc Ilkokulu	Bağlarbaşı Mah.Maltepe, Gaziosmanpaşa	2891411	4106234	10	9
+Oktay Tuney Clinic	Ayazmaderesi Cd No:6/1 D:2, Beşiktaş	2900266	4105810		9
+Yusuf Tunaoğlu Stadyumu	208. Sk. No:2, Sarıyer	2899355	4111942		3
+Eskişehir Tuna Akvaryum	İki Eylül Cd, Odunpazarı	3051727	3977423	33	9
+Tuna Baskı Merkezi	Temel Sk. No:8, Tepebaşı	3051571	3978016		9
+Hadiye Tuncer Parkı	Turgut Reis Cd. No:16, Çankaya	3283683	3993320	20	9
+Zeynep Tuncay Anaokulu	Milli Egemenlik Caddesi 54, Mucur	3437783	3906188	10	9
+Tunapen Serkan Patat	Kasımpatı Sk. ümit apt no 3c, Melikgazi	3547170	3872170		9
+Prestij oto tuning	ayyıldız caddesi, Adalar	2909977	4087802	4	9
+Kuaför Tuncay Kazak	Bahabey Cd. no: 31/3, Çorum	3496566	4054887	33	9
+Özel Tunara Polikliniği	Şehit Pamir Caddesi 22, İskenderun	3617026	3658818		9
+Vodafone Tuncer İletişim	Güneydoğu Anadolu Bölgesi, Şehitkamil	3737413	3708711	33	9
+Tunay GÜL SİGorta	Orta Sokak 60, Bartın	3234323	4163175		9
+Belize Coffee Tunceli	15 Temmuz Şehitler Blv No:80, Tunceli	3953453	3907797	2	9
+Tuna Beach Sinop	mobil sitesi, Korucuk Mahallesi önü TUNA BEACH, Sinop	3512073	4201264	31	9
+Spoticar Tunalar Trabzon	Adnan Kahveci Blv. No:67, Akçaabat	3960807	4101308	33	9
+Vahit Tuna Anadolu Lisesi	Sadi Fenercigil Caddesi 1, Çanakkale	2620274	4000510	10	9
+AES Tuning Oto Aksesuar	751. Sk. no 5, Muratpaşa	3070051	3690741	33	3
+Tuncay & Barcin Law Office	Gülen Sk. No:10/1, Alanya	3199188	3654640		9
+Akar Tuna Mobilya ve Tasarım	211. Cadde, Toroslar	3462731	3681886	33	9
+Tuntas Family Suites Kuşadası	Kuşadası Aydın TR, Yüksel Yalova Cd. No:36	2724640	3784427	4	9
+Melih Tuncay İlköğretim Okulu	55. Sk. No:2, Bornova	2722553	3846672	10	3
+Motrio Tuncay Oto Servis	2. Keman Sk. No: 16, Osmangazi	2906444	4022028	27	9
+Psikolog Danisman Kemal Tuncer	Çamlaraltı Mah. 6104 Sok. Çamlıkpark B-Blok No:, D:6, Pamukkale	2908713	3775054		9
+Banaz Tuncel Apart Otel	Karacaoğlan Sk. No: 2, Banaz	2973726	3872889	4	9

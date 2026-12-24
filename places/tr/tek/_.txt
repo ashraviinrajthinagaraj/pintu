@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_57_80 3_58_75 3_65_79 3_59_81 3_79_82 3_54_76 3_73_79 3_76_81 3_55_82 3_66_79 3_87_75 3_79_79 3_72_82 3_61_73 3_80_75 3_75_81 3_82_79 3_76_76 3_69_79 3_58_81 3_56_73 3_56_82 4_115_164 4_114_164 4_114_165 4_115_165 3_60_79 3_74_74 3_52_80 3_54_75 3_56_75 3_58_77 3_69_75 3_62_81 3_63_81 3_72_72 3_73_82 3_53_78 3_60_72 3_65_72 3_62_73 3_69_73 3_54_74 3_54_77 3_54_81 3_56_74 3_55_77 3_58_80 3_66_74 3_70_77 3_67_79 3_59_80 3_58_82 3_63_82 3_67_82 3_73_75 3_77_74 3_86_76 3_84_76 3_81_74 3_54_82 3_52_76 3_58_73 3_64_73 3_53_79 3_54_80 3_55_74 3_55_75 3_55_76 3_56_76 3_55_79 3_55_80 3_55_81 3_54_83 3_61_74 3_65_75 3_58_79 3_64_79 3_60_78 3_70_73 3_69_77 3_60_81 3_69_81 3_65_82 3_62_82 3_72_73 3_71_83 3_73_80 3_74_79 3_78_77 3_74_82 3_79_81 3_83_75 3_86_81 3_71_77 3_66_73 3_53_77 3_61_75 3_61_77 3_68_76 3_72_74 3_57_81 3_64_75 3_59_78 3_65_80 3_55_78 3_61_79 3_68_78 3_64_83 3_82_77 3_54_78 3_68_75 3_70_74 3_71_74 3_78_79 3_82_75 3_53_76 3_53_83 3_67_72 3_54_79 3_60_75 3_62_76 3_60_77 3_71_81 3_74_73 3_75_74 3_76_75 3_70_84 3_88_79 3_73_78 3_63_74 3_51_80 3_75_79 3_56_80 3_52_79 3_52_78 3_52_81 3_53_82 3_55_73 3_57_73 3_63_73 3_59_72 3_59_73 3_65_76 3_67_76 3_65_83 3_73_73 3_58_72 3_88_75 3_80_74 3_60_73 3_61_72 3_64_72 3_66_72 3_65_73 3_68_72 3_59_75 3_68_73 3_60_74 3_54_73 3_57_78 3_61_81 3_77_75 3_66_80 3_72_71 3_81_79 3_70_76 3_84_77 3_69_82 3_63_80 3_73_74 3_83_76 3_82_76 3_70_78 3_78_75 3_71_73 3_75_82 3_57_77 3_64_82 3_58_74 3_79_74 3_57_79 3_63_76 3_84_80 3_74_81 3_62_79 3_82_74 3_60_80 3_57_75 3_57_76 3_56_77 3_70_79 3_58_78 3_56_78 3_56_79 3_77_73 3_74_76 3_61_82 3_57_74 3_78_82 3_86_77 3_67_77 3_69_80 3_55_83 3_56_83 3_81_82 3_80_76 3_75_76 3_80_73 3_79_78 3_59_74 3_68_83 3_63_75 3_64_74 3_65_74 3_64_81 3_65_77 3_58_76 3_59_76 3_60_76 3_59_77 3_59_79 3_62_77 3_62_78 3_63_78 3_63_77 3_80_81 3_59_82 3_64_76 3_65_78 3_61_76 3_68_74 3_67_74 3_68_82 3_69_74 3_67_75 3_80_77 3_66_76 3_68_77 3_71_79 3_78_80 3_67_81 3_69_76 3_70_75 3_71_76 3_66_77 3_66_78 3_67_78 3_68_79 3_69_78 3_71_78 3_82_78 3_73_72 3_81_75 3_80_78 3_62_80 3_61_80 3_64_80 3_67_80 3_68_80 3_68_81 3_70_81 3_60_82 3_66_81 3_66_82 3_70_82 3_71_82 3_71_80 3_70_80 3_71_72 3_72_80 3_72_79 3_85_76 3_72_81 3_72_76 3_72_78 3_73_81 3_72_83 3_83_77 3_74_75 3_73_76 3_81_77 3_74_80 3_74_77 3_67_83 3_75_73 3_76_73 3_75_75 3_74_78 3_76_78 3_76_74 3_77_76 3_78_76 3_78_73 3_79_75 3_78_74 3_77_78 3_79_77 3_79_76 3_75_80 3_66_83 3_69_83 3_70_83 3_81_76 3_77_81 3_78_81 3_79_80 3_77_82 3_80_79 3_80_80 3_80_82 3_81_81 3_81_80 3_82_80 3_76_80 3_82_82 3_83_78 3_83_79 3_84_75 3_83_74 3_84_74 3_85_79 3_85_78 3_84_78 3_86_78 3_87_79 3_86_79 3_86_80 3_87_80 3_89_74 3_87_77 3_84_81 3_83_81 3_83_82 3_85_81 3_88_76 3_84_82 3_85_82 3_83_80
+Tekzen	Blue Port Alışveriş, Blue Port, Kemal Seyfettin Elgin Blv. D:47, Marmaris	2825607	3684571	33	9
+TEKZEN	Ahmet Hamoğlu Caddesi 16, Silivri	2820372	4108200	33	9
+Tekzen	Karadeniz Mah.Eski Edirne Asfaltı Viaport Venezia Alışveriş Merkezi, Gaziosmanpaşa	2887858	4108123	33	9
+Tekzen	Çarşı Mah Bursa Eskişehir Yolu Sarar Outlet Alışveriş Merkezi No:1, Bozüyük	3001348	3991778	33	9
+Tekzen	Göksu Alışveriş, Selçuklular Cd. Göksu Mah. Muhtarlığı D:57 17, Etimesgut	3264649	3998650	33	9
+Tekzen	Ayvalı Mah Halil Sezai Erkut Cad, Afra Cd No:34, Ankara	3282057	3996989	33	9
+Tekzen	Osmangazi Mah. Prof.Dr.Necmettin Erbakan Cad. Prime Mall Shopping, Şehitkamil	3732049	3705161	33	9
+Teknosa	Keykubat Blv. No:219, Alanya	3203191	3654348	33	9
+Teknosa	Hükümet Cd. No:41, Aliağa	2697383	3880157	33	9
+Teknosa	Kadıköy Mah. Çanakkale Asfaltı Novada AVM No:40 GF Blok Mağaza No:14, Edremit	2698439	3959914	33	9
+Teknosa	Müze Blv. No:1, Efeler	2786093	3784542	33	9
+Teknosa	Atatürk Blv. No:234, Turgutlu	2770425	3849419	33	9
+Teknosa	Uzun Çarşı Sk. No:71, Nazilli	2832654	3791703	33	9
+Teknosa	Kıbrıs Şehitleri Cd. No:64C, Osmangazi	2906041	4019690	33	9
+Teknosa	Derviş Kavşağı Mağaza, Salih Omurtak Cd. No:1-2-3, Çorlu	2783391	4115021	33	9
+Teknosa	Atatürk Cd. No:51, Çerkezköy	2799905	4128738	33	9
+Teknosa	Tepe Nautilus Avm No:1 D:163, Kadıköy	2903231	4099934	33	9
+Teknosa	Çeçen Sok. No:25, Üsküdar	2905483	4100098	33	9
+Teknosa	Büyükdere Cd. No:22, Şişli	2899246	4106307	33	9
+Teknosa	Doğan Demircioğlu Cd. No:2, Pamukkale	2908948	3775381	33	9
+Teknosa	Bahçelievler Mh. 156. Cd 1.Kat Magaza No:134-135-136-174, D:175, Isparta	3054516	3778191	33	9
+Teknosa	Park Afyon AVM, Mareşal Fevzi Çakmak Blv. No:2 Bodrum Kat, Afyonkarahisar	3055495	3875419	33	9
+Teknosa	Kılıçaslan Mh. 7/Atatürk Blv. No:43 Magaza No:08 1, BK Kat, Aksaray	3403096	3836881	33	9
+Teknosa	Tatlıkuyu Mh. Anibal Cd. No:1B-15 Gebze Center Alışveriş ve Yaşam	2944290	4079531	33	9
+Teknosa	Can Park AVM magaza No:B134, Alemdağ Cd No:169, Ümraniye	2910591	4102482	33	9
+Teknosa	Cevizli Mh. Tugay Yolu Cd. No:73 Maltepe Carrefoursa	2916385	4091941	33	9
+Teknosa	Bayır Mah. Kemal Güneş Cad. Onel Alışveriş Merkezi No: 92 D: Z06-07, Karabük	3261605	4119614	33	9
+Teknosa	Park 328 Avm Magaza, Şair Abay Kunanbay Cd. No:3 No:101/A, Osmaniye	3623347	3706386	33	9
+Teknosa	Gültepe Mh. Farabi Cd. No:22 Sivas Primemall AVM Zemin Kat Mgz.	3699280	3973037	33	9
+Teknosa	Devlet Karayolu Cd No:101, Ortahisar	3976063	4099987	33	9
+Teknikeller	6849. Sokak, Kepez	3074179	3691043	20	9
+Tekemspor	Kayalar Mah. Menderes Bul. No: 185/18 İç Kapı No:32, Merkezefendi	2905711	3781943	33	9
+Tekdil	Prof. Dr. Ahmet Taner Kışlalı Mahallesi, 2753 Cad. 2756 Sok No:2, Çankaya	3269588	3987149	10	9
+Tekin Gurme	Özcan Seyhan Cad, 34. Sk. No:10, Silifke	3393052	3638164	1	9
+Çiçek Teknesi	87015. Sk. Ersoy Apt. Altı no:2/A, Toroslar	3461673	3681550	33	9
+VDF Teknoloji	Adnan Menderes Blv. No:90A, Efeler	2784521	3783905		9
+Teknik Oto	İzmir Yolu Cd No:337 D:A, Nilüfer	2890954	4021368	27	9
+Işıksoy Tekstil	Yasemin Sk. No:7, Osmangazi	2907295	4027449		9
+Date Tekirdağ	Akgün Sk. no:3, Süleymanpaşa	2757036	4098407	3	9
+Ems Teknoloji	Yıldırım Cd. No:141 D:143a, Nilüfer	2897690	4020998		9
+Sürü Tekstil	3123. Sk. No:8, Merkezefendi	2903992	3783454		4
+Varol Tekstil	Pamukkale Yolu Üzeri 10.km	2914246	3785667	33	9
+Tekfur Sarayı	Şişhane Caddesi, Fatih	2894232	4103489	21	9
+Jmk Tekstil	Cem Plaza, Büyükdere Cd. no:23 kat:8, Şişli	2898974	4106281	33	9
+Pozitif Teknoloji	171A Büyükdere Caddesi, Şişli	2901376	4107639		9
+Denge tekstil	431. Sokak, Merkezefendi	2908110	3778825		9
+Uğurlular Tekstil San. Tic. A.Ş.	M. Feridun Alpat Cd. No:19, Honaz	2925036	3780075		9
+Tekno Doğa	Zafer Cd. No:61 D:13, Sultandağı	3123560	3852849	33	9
+Tekofis Mobilya	Kurtuluş Yunus Emre Caddesi No:30 Baksan san. Sit. 107. Blok No:18, Odunpazarı	3052564	3976903	33	9
+Balgunes Tekstil	Yunus Emre Cd. No:5, Melikgazi	3548379	3871733	33	9
+KUTBAY Teknoloji	Yavuz Selim, 12. Cd. Pasaj Eryaman No:9 D:126, Etimesgut	3261761	4000356	33	9
+GOSB Teknopark	Hightech Binası, Kemal Nehrozoğlu Cd. 400. Sokak, Çayırova	2942635	4084794		9
+Örsaş Tekstil	Bosna Blv Fetih Plaza No:54/1, Üsküdar	2907969	4103309		9
+Tekem Restaurant	Şht. Yzb. Yusuf Ziya Ertem Cd. No:13, Ayaş	3233227	4001906	1	9
+Tekin Lunapark	100. Yıl Bulvarı 46, Yenimahalle	3274506	3996974	32	9
+Iskur Tekstil	Gaziantep Yol 4 Km, Dulkadiroğlu	3696099	3755384		9
+Tekirhan Otel	cumhuriyet caddesi no31, Onikişubat	3662476	3788284	4	9
+BarSam Teknoloji	Hasanlı Cd. No:17/B, Çarşamba	3671843	4119714	33	9
+Cumhuriyet Teknokent	Kardeşler Cd. No: 7/2 B Blok, Sivas	3704145	3970736		9
+Özdilek Ev Tekstili	Kıbrıs Şehitleri Cd. No:208, Bodrum	2741035	3704121	33	9
+Rixos Premium Tekirova	Şehit Er Hasan Yılmaz Cad. No:20, Kemer	3053635	3650934	4	9
+Teker Luxury Hotel	45119. Sk. no:2 A, Mezitli	3446162	3670163	4	4
+Teker Suit Hotel	35418. Sk. No:33, Mezitli	3452576	3673878	4	4
+Üniteks Tekstil San.Tic.AŞ	AOSB 10039 Sk, Çiğli	2703034	3850432		9
+Turkcell Keskindağ Teknoloji	Saracoğlu Caddesi 44/1A, Ödemiş	2797585	3823098		9
+Nurettin Teksan Ortaokulu	Gazi Mehmetçik Sk. No:2, Kadıköy	2904280	4097343	10	9
+Tekirdağ Anadolu Lisesi	Şht. Rüştü Ökeler Cd. No:12, Süleymanpaşa	2754765	4098041	10	9
+Mektebim Okullari Tekirdag	Anadolu Sk. No:5, Süleymanpaşa	2754821	4098375	10	9
+Tekirdağ Yat Hotel	Yalı Sk. No:21, Süleymanpaşa	2751501	4097630	4	9
+Waffle House Tekirdağ	Prof. Dr. Yılmaz Büyükerşen Cd. No:27/A-B, Süleymanpaşa	2757914	4098676	33	9
+American LIFE Tekirdağ	Prof. Dr. Yılmaz Büyükerşen Cd. Bilge Çarşı Kat: 2, Süleymanpaşa	2757778	4098885	10	9
+Tekirdağ Börek Hürriyet	Çandarlızade İbrahim Paşa Cd. No:105 D D:2, Süleymanpaşa	2755930	4099026	33	9
+E Dinamik Bilişim Teknolojileri	2118. Sk No:28/A, Esenyurt	2866458	4101071	33	4
+Ekomini Market VE TEKEL	1. Cadde 13, Kapaklı	2797258	4133437	18	9
+Indigo White Tekstil	3095. Sokak 4, Esenyurt	2862482	4106988		9
+Ramada Plaza Tekstilkent	Cad No:3, Esenler	2886783	4106966	4	9
+YTU Yildiz Teknopark	Yıldız Teknopark, Yıldız Teknik Üniversitesi, Davutpaşa Kampüsü, Güngören	2888966	4101958	11	9
+Tek Dürümcü Memo	Nuhkuyusu Cd No:261, Üsküdar	2903555	4102216	1	9
+Parlak Lazer Teknolojileri	Giyimkent 20. Sokak 14, Esenler	2887401	4107256		9
+Cetin Tekin Kuafor	Arena Bilgisayar, Göktürk Cd. Apt. No 4 / B, Eyüpsultan	2888973	4117708	33	9
+Macka Teknik Lisesi	Msg - Maçka Sanat Galerisi, Mim Kemal Öke Caddesi 31A, Şişli	2899499	4104717	10	9
+Teknokta Eğitim Danışmanlık	Dereboyu 2. Cadde 14, Sarıyer	2902219	4111230	10	9
+Teknik Oto Eskisehir	Satilmisoglu Mah. Bursa Yolu, Tepebaşı	3035125	3982412	33	9
+Fatih Moda Tekstil	Uzun Çarşı Caddesi 74, Emirdağ	3114845	3901858	33	9
+Tekkaya Cave Hotel	İsalı Cd. No: 36, Nevşehir	3482822	3864028	4	9
+Tekir sucuk evi	Kayseri	3550782	3853847	1	4
+Anitec Teknoloji ve Mühendislik A.Ş.	2142. Cadde 7, Çankaya	3277171	3991265	33	9
+Era Teknik Koleji	Esentepe Mah Milangaz Caddesi, Aydos Sk. No:15, Kartal	2919799	4090491	10	9
+Garanti Teknik Servis	Tariki Has Sokak 12/b, Kadıköy	2909797	4095578	33	9
+Istanbul Tekden College	Küçükyalı Tekden Koleji, Gökçe Sokak 1, Maltepe	2911902	4095356	10	9
+Teknik Yapı Holding	Ihlamur Bulvarı 10A, Ataşehir	2910828	4099518	4	9
+Sakarya Teksen Koleji	Eyüp Sultan Caddesi No:50/A, Serdivan	3035412	4078812	10	9
+Teke Et Lokantası	Somuncubaba Blv. No:8, Darende	3749096	3855624	1	9
+Çeşme Balıkçısı Tektekçii Meyhanesi	Hürriyet Caddesi, 3053 Sokak no:10/A, Çeşme	2630207	3832481	1	9
+Amore Boutique Hotel Tekirova	Tekirova Mah. 7014 Sok. No:4, Kemer	3052317	3650180	4	9
+Tekne Balık Restaurant & Otel	Barbaros Caddesi 468, Foça	2684570	3874607	1	9
+Toyota Plaza Köşkdere Tekirdağ	İsmet İnönü Bulvarı 30, Süleymanpaşa	2747954	4095410	33	9
+Muğla Teknoloji ve Kültür Koleji	37 Nolu Sok No:4, Menteşe	2836811	3719851	10	9
+Bursa Bilim Ve Teknoloji Merkezi	Fuar Cd. No:23, Osmangazi	2906971	4022833	21	9
+Ziraat Bankası Tekirdağ Şubesi	Eskicami-Ortacami Mahallesi Orta Cami Sokak No: 1 59000 Süleymanpaşa, Tekirdağ	2751423	4097854	12	9
+Halkbank Hurriyet Tekirdag Subesi	Hürriyet Mah. Necip Fazıl Kısakürek Cad. No:1 D:1/A, Süleymanpaşa	2755580	4098352	12	9
+Tavuk Dunyası Tekira Tekirdag	Aydoğdu Mahallesi Ulubey Sokak No:186, Süleymanpaşa	2750363	4097779	1	9
+Media Markt Tekira Branch	Tekira AVM, Hükümet Cd. No:186, Süleymanpaşa	2750433	4097783	33	9
+Hachiko Tekirdağ Pet Kuaför	Güneş Sk. No:15, Süleymanpaşa	2751128	4097663	33	9
+Tekirdağ Yelken Spor Kulübü	Eski, Barbaros Cd. No:3, Süleymanpaşa	2750708	4097113		9
+Tekirdag Namık Kemal Lisesi	Öğretmenler Cd. No:24, Süleymanpaşa	2756187	4098446	10	9
+Tekirdağ Dini İhtisas Merkezi	Dil Sokak 31, Süleymanpaşa	2749126	4098696		9
+Doğa Okulları Tekirdağ Kampüsü	Bilal Sk, Süleymanpaşa	2766255	4100470	10	9
+Tekirdag Chamber of Commerce and Industry	Çiftlikönü Mahallesi, Atatürk Bulvarı Nu.: 16, Süleymanpaşa	2752067	4097816		9
+Özel Denizli Tekden Hastanesi	Karcı Yolu Caddesi 57, Merkezefendi	2906975	3778071	6	9
+Melih Öge Tekirdağ Köftesi	Aytemiz benzin istasyonu, Çorlu	2771783	4101069	1	9
+Garanti BBVA Tekstilkent Şubesi	Oruçreis Mah. Tekstilkent Cad. Tekstilkent Çarşı No: 10/T, Esenler	2886593	4106676	12	9
+Evidea Tekirdag Corlu Cadde	Şehitlik Yanı, Salih Omurtak Cd. No:6, Çorlu	2782467	4115422	33	9
+Yaren Bilgisayar Bilişim Teknolojileri	605. Sk 10A, Bağcılar	2885981	4101980		4
+Ünallar İletişim Teknik Servis	Tutkunlar Pasajı, Kara Umur Bey Cd, Kırklareli	2722318	4173596		9
+Netron Bilgisayar Teknik Servis	Zincirlikuyu Cad No:60/B, Kırklareli	2722143	4173582	33	9
+Pendik Rasyonel Teknoloji Koleji	E-5 Yanyolu No:12, Pendik	2924176	4088557	10	9
+Artı Tek Oto Servis	Refah Sk. No:34/C, Maltepe	2914785	4092700	27	9
+Eryaman Rasyonel Teknoloji Koleji	Prof. Dr. Necmettin Erbakan Cd No:13, Etimesgut	3260770	3996593	10	9
+Tek Taş Düğün Salonları	Serhat mahallesi 1307 sokak No :7 ( Huzur Cami yanı ) Yenimahalle /	3275967	3998494		9
+Michelin - Lastikburada Tekkeköy Euromaster	Istiklal Mah.İlkadım San.Sit.Uzunlar Cad, Samsun	3641605	4124094	28	9
+Edremit Teknik ve Endustri Meslek Lisesi	Akçay Cd. No:170, Edremit	2700632	3959858	10	9
+Nazilli Teknik Ve Endüstri Meslek Lisesi	Hürriyet Caddesi 399/2, Nazilli	2832187	3790001	11	9
+Tekirdag Suleymanpasa Ilce Nufus Mudurlugu	Mumcu Çeşme Cd. No:11 D:4, Süleymanpaşa	2749849	4096696		9
+Öztimurlar Mesleki ve Teknik Anadolu Lisesi	Hasan Öztimur Cd. No:1, Osmangazi	2896508	4025265	10	9
+Özel Tekirdağ Star Medica Hastanesi	Cengiz Topel Meydanı No:10, Süleymanpaşa	2751177	4097851	5	9
+Tekirdağ Namık Kemal Üniversitesi Hastanesi	Namık Kemal Mahallesi Kampüs Caddesi 1/14, Süleymanpaşa	2758732	4099747	5	9
+Tekirağaç Cafe ve Aile Çay Bahçesi	Tekirdağ Sahil Çocuk Parkı Yanı, Süleymanpaşa	2751731	4097562	2	9
+Ziraat Bankası Hayrabolu Tekirdağ Şubesi	Uzun Köprü Cd. No:15, Hayrabolu	2710597	4121382	12	9
+İslam Bilim Ve Teknoloji Tarihi Müzesi	Gülhane Park Restaurant, Nöbethane Caddesi 1, Fatih	2897937	4101315	21	9
+Uskudar Anadolu Mesleki ve Teknik Lisesi	Selmani Pak Cd. No:65, Üsküdar	2902079	4102588	10	9
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Etiler Mesleki ve Teknik Anadolu Lisesi	Akat Mh. Nispetiye Cd. No:33, Nispetiye Metro Durağı Yanı, Beşiktaş	2902310	4107742	10	9
+Pilot Binbaşı Ali Tekin İlkokulu	Mahallesi, 6. Dere Sk. No:5, Tepebaşı	3052865	3977669	10	9
+Pendik Teknik Ve Endüstri Meslek Lisesi	Taş Ocağı Sokak 7, Pendik	2927544	4089939	10	9
+Ümraniye Teknik Ve Endüstri Meslek Lisesi	Alemdağ Caddesi 167, Ümraniye	2910428	4102477	10	9
+Samandıra Mesleki ve Teknik Anadolu Lisesi	Müslüm Caddesi 2, Sancaktepe	2923262	4098855	10	9
+Ereğli Teknik Ve Endüstri Meslek Lisesi	Atatürk Bulvarı 48, Ereğli	3141315	4128539	10	9
+Tekno Market Vodafone Cep Merkezi	Palalı Süleyman Cd. No:20, Osmaniye	3624949	3707381	33	9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Suzan Divrik Kız Teknik ve Meslek Lisesi	1737. Sk. No:68/A, Karşıyaka	2711276	3845592	10	4
+teknodus.com Duşakabin,Tekne,Küvet ve Sauna Sistemleri	Anadolu Caddesi 487A, Karşıyaka	2710517	3847365		9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Hüseyin Özdilek Mesleki ve Teknik Anadolu Lisesi	Beşevler Mahallesi Beşevler Cad, Cenk Sk. No:22, Nilüfer	2896828	4020845	10	9
+Tekirdag Ismail Fehmi Cumalioglu Sehir Hastanesi	Yemen Sokak No: 13, Süleymanpaşa	2752600	4100844	5	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Ditas Dogan Yedek Parca Imalat ve Teknik A.S.	Kayseri Yolu No:3, Niğde	3470512	3797662		9
+Cezeri Tuzla Mesleki ve Teknik Anadolu Lisesi	Şinasi Dural Cd. No:51, Tuzla	2930599	4083422	10	9
+Özel Adem Ceylan Final Teknik Koleji	Yıldırım Cd. No:2, Gebze	2943285	4083522	10	9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+Besikduzu Farabi Mesleki ve Teknik Anadolu Lisesi	Şehit Uzman Çavuş Harun Cihan Caddesi 2, Beşikdüzü	3923441	4105132	10	9
+Emre Ünsal Teknoloji Ürünleri Vodafone Ana Bayii	Demircioğlu Cd. 23/B, Çanakkale	2640668	4014743	33	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+Tekirdag Limani Veteriner Sinir Kontrol Noktasi Mudurlugu	Gazi Hasan Paşa Cd. No:114 Kat:1-4, Süleymanpaşa	2748728	4094336		9
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Yapı Kredi Bankası - Merter Tekstil Merkezi Şubesi	Fatih Cd. D:19 Keresteciler Sitesi, Güngören	2888412	4101211	12	9
+Türkiye İş Bankası Merter Tekstil Merkezi Istanbul Şubesi	Fatih Cd. No:20, Güngören	2888384	4101286	12	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Emir Murat Ozdilek Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv. No:6, Afyonkarahisar	3055339	3875809	10	9
+Necmiye Mehmet Yazıcı Mesleki ve Teknik Anadolu Lisesi	Mahallesi, 5719. Sk. 18-1, Aksaray	3399084	3835973	10	9
+Tek-Kar Otomotiv Kia Yetkili Satis Ve Servisi	Esentepe Mahallesi, D-100 Güney Yanyolu No: 15, Kartal	2919847	4091002	33	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Rosvita Timur İmrağ Anadolu-Teknik Ve Endüstri Meslek Lisesi	Nazenin Sokak 8/1, Büyükçekmece	2854077	4101464	10	9
+Bursa Teknik Üniversitesi Mimar Sinan Yerleşkesi G Blok	Mimar Sinan Mah. Mimar Sinan Bulvarı, Eflak Cd. No:177, Yıldırım	2912976	4018940	11	9
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Teknik Oto Bursa 2 Nilüfer BMW MINI Yetkili Satıcısı	İzmir Yolu Cd No:281C, Nilüfer	2892740	4021210	33	9
+Teknik Oto Bursa 1 BMW Yetkili Satıcısı Ve Yetkili Servisi	Ovaakça Çeşmebaşı Mahallesi İstanbul Caddesi, Bursa	2906185	4030680		9
+Tekzen	İsmetpaşa Mahallesi Atikhisar Caddesi No:No. 126, Çanakkale	2644750	4014930	18	9
+Tekzen	Milas Söke Yolu 5. Km	2738349	3770741	33	9
+Tekzen	Bamboo Avm İsabeyli Mahallesi 11.Cad No. 34-3, D:C, Nazilli	2827806	3789885	33	9
+Tekzen	Akşemsettin Mah. Mustafa Kemal Bulv. Eyüp Park Alışveriş Merkezi No:, Eyüpsultan	2892724	4108042	33	9
+Tekzen	Sarayaltı Mah Gazi Bulv Festiva Outlet AVM, Uşak	2944132	3867717	33	9
+Tekzen	Organize Sanayi Bölgesi/Merkez, Niğde	3460868	3793639	33	9
+Tekzen	Elmalık Mah Ankara İstanbul Otoyolu 227. Km. Highway Outlet Alışveriş, Bolu	3146500	4072305	33	9
+Tekzen	Paşaköy Mahallesi D 100 Karayolu Caddesi No:No. 8/1, Bolu	3156330	4073180	33	9
+Tekzen	Şükrü Balcı Cd. No:149, Antakya	3613670	3622842	33	9
+Tekzen	Orta Mahallesi Kızılay Caddesi No:No. 48, Samsun	3673110	4120190	33	9
+Teknosa	Tepe Mahallesi Ulusal Egemenlik Caddesi No:16, Muğla	2827089	3685570	33	9
+Teknosa	Taşyaka Mahallesi Ölüdeniz Caddesi No:12, Muğla	2913244	3662375	33	9
+Teknosa	Markantalya AVM Mağaza, Yener Ulusoy Blv. No:1 No:003-2K28, Muratpaşa	3070387	3689271	33	9
+Teknosa	Güvenevler Mahallesi 20. Caddesi No:1, Mersin	3458862	3678550	33	9
+Teknosa	Beyazevler Mahallesi Akçay Caddesi No:101, İzmir	2713380	3833815	33	9
+Teknosa	Bahçelerarası Mahallesi Mithatpaşa Caddesi No:1444, İzmir	2705559	3839499	33	9
+Teknosa	Yiğitler Mahallesi Menderes Caddesi No:198, İzmir	2715556	3839152	33	9
+Teknosa	Avm Magaza, Adana Blv. No:57 No:Z-36, Tarsus	3490435	3692024	33	9
+Teknosa	Floor, Door, Ali Rıza Efendi Cd. No:4, 2nd, No:211, Yunusemre	2740046	3861660	33	9
+Teknosa	Atatürk Mahallesi Aydın Caddesi No:216	2742651	3776742	33	9
+Teknosa	Seyit Ahmet Mahallesi 787. Sokak No:2, Manisa	2783462	3894350	33	9
+Teknosa	AVM, Şehitler Mh. Park Cd, Kipa No:963 Zemin kat Mağaza No:9, Salihli	2812523	3848269	33	9
+Teknosa	Şehreküstü Mahallesi Cemal Nadir Caddesi No:108, Bursa	2905939	4018780	33	9
+Teknosa	Aydoğdu Mahallesi Hükümet Caddesi No:308, Tekirdağ	2749885	4097591	33	9
+Teknosa	Koza Mahallesi 1655. Sokak No:6, İstanbul	2866749	4105691	33	9
+Teknosa	Mgz. No: BB12, Halkalı Cd No:132, Küçükçekmece	2879692	4100706	33	9
+Teknosa	8 Kasım Mahallesi İstasyon Caddesi No:153, Kırklareli	2734666	4138455	33	9
+Teknosa	Çobançeşme Koşuyolu Cd. No:73/3, Bakırköy	2888632	4099751	33	9
+Teknosa	Kocatepe Mahallesi Paşa Caddesi No:3, İstanbul	2889757	4104512	33	9
+Teknosa	Yeşilpınar Mahallesi Şht. Metin Kaya Sokak No:11, İstanbul	2892254	4107475	33	9
+Teknosa	Mgz. No:L206, Katar Cd No:73, Sarıyer	2903131	4111012	33	9
+Teknosa	Musalla Bağları Mahallesi Kule Caddesi No:8, Konya	3249270	3788896	33	9
+Teknosa	Akkent Mahallesi Eskişehir Karayolu Bulvari No:1, Kütahya	2999539	3943546	33	9
+Teknosa	Bahçelievler Mahallesi Mustafa Parmaksız Caddesi No:56, Nevşehir	3470921	3863560	33	9
+Teknosa	Mustafa Kemal Mahallesi 2123. Caddesi No:2/2, Ankara	3277843	3991050	33	9
+Teknosa	Oran Mahallesi Kudüs Caddesi No:1, Ankara	3283280	3984808	33	9
+Teknosa	Hunat Mahallesi Sivas Bulvari No:24/A, Kayseri	3549682	3872418	33	9
+Teknosa	Kaynarca Mahallesi Elka Sokak No:33, İstanbul	2927398	4086453	33	9
+Teknosa	Sahil Mahallesi Yalova İzmit Karayolu Caddesi No:85	2932129	4066542	33	9
+Teknosa	Etiler Mahallesi Ankara Ayaş Yolu Bulvari No:89	3263130	3996556	33	9
+Teknosa	Ovacık Mahallesi Yozgat Bulvari No:99, Ankara	3282283	4001646	33	9
+Teknosa	Ovacık Mahallesi D - 100 Karayolu Caddesi No:34, Kocaeli	2997920	4075885	33	9
+Teknosa	Camikebir Mahallesi İstanbul Caddesi No:47, Düzce	3115404	4084035	33	9
+Teknosa	Yaprak Mahallesi İstasyon Caddesi No:76, Gaziantep	3738055	3706991	33	9
+Teknosa	Cumhuriyet Mahallesi Malatya Caddesi No:70, Elazığ	3917506	3866563	33	9
+Teknosa	Serhat Mahallesi Cumhuriyet Caddesi No:147, Van	4339331	3849279	33	9
+Teknovira	Yıldız Cd. no:130/B, Karabağlar	2711178	3839478	33	9
+Teksium	1. Nilüfer Sk. No:10, Osmangazi	2906317	4027299	33	9
+Tekstilkent	Tekstilkent Cd İş Hanı No:613 Bl. No:10-T D:601, Esenler	2886175	4106783		9
+Teknogolddepo	Cumhuriyet Caddesi 12, Sultangazi	2890413	4109734	33	9
+Tekelist	Şair Nedim Cd. No:67, Beşiktaş	2900021	4104494	33	9
+Teknolife	Sivas Caddesi Yücel Alp Altı No:99/b, Melikgazi	3550432	3872652	33	9
+Teknofix	Aslanbey Caddesi 1, Maltepe	2912377	4095027		9
+Ekmek Teknesi	Çan	2705301	4003091	2	4
+Ekmek Teknesi	İcadiye Cd. No:17, Üsküdar	2902992	4103585	1	9
+Ekmek Teknesi	Müftülük Cd, Kırşehir	3416156	3914734	1	9
+Kardem Tekstil	İstanbul Yolu No:31 No:31, Keşan	2670907	4087170		9
+Trakya Teknopark	3, Zübeyde Hanım Cd, Edirne	2657507	4166804		9
+Tekin Usta	Palamutbükü Sk No:349, Datça	2750765	3667388	33	9
+Antalya Teknokent	Kepez	3064592	3690008		4
+Teknokta Bilgisayar	3006. Sk. no 3, Kepez	3067828	3690593	33	4
+Atılgan Tekstil	Atılgan İş Merkezi, İsmet Paşa Cd. No:49, Muratpaşa	3070539	3689095	33	9
+Bilsam Teknoloji	Yeni Dünya, Yenigün Mahallesi Köroğlu Bulvarı, 1 Sitesi No:48 A/B, Muratpaşa	3072540	3690372	33	9
+Tekin Friseur	Kuaför Tekin TUTKUN, Çamlık caddesi ünal iş merkezi 3/2, Alanya	3177007	3662022	33	9
+Tekeli İlkokulu	Tınaztepe Cd. Pk:07500, Serik	3109986	3691688	10	9
+Dikmen Tekstil	Antalya	3145093	3682658	33	4
+Baris Teknomarket	İbrahim Sözen Cd. no:33 z-02, Manavgat	3145119	3678786	33	9
+Tekfen Koleji	342. Sk. No:20, Gaziemir	2713585	3833383	10	4
+Sarilar Tekstil	Kahramanlar Cd. No:62 D:1A, Kuşadası	2725990	3785588	20	9
+Mosi Tekstil	694 Sk No:9, Gaziemir	2714496	3831686		4
+Teknoser Stone	54. Sk. No:4, Çiğli	2694231	3850024	33	4
+Sına Tekstil	10007 Sokak No:7 Ulukent Sanayi Bölgesi, Menemen	2703122	3853991		9
+Emtaş Tekstil	10001. Sk. No: 20/B, Çiğli	2704260	3848402		4
+Atlantis Tekel	Alaybey Cemal Gürsel Caddesi 28 A, Karşıyaka	2712653	3846005	33	9
+Tekmar Bilgisayar	İsmet Kaptan mah, Gazi Blv. 83/A, Konak	2713901	3842420	33	9
+LGS Teknoloji	İstiklal Cd. No:108 D:B, Aliağa	2696747	3879884	33	9
+Tekco Cafe	Kordon Boyu Cd. No:199, Burhaniye	2691453	3947966	2	9
+Teknoca Bilişim	Abdi İpekçi Cd. 177/B, Bornova	2720193	3843835	33	9
+Söktaş Tekstil	Akeller Caddesi 44, Söke	2741172	3773962		9
+Bilgem Tekstil	Balcı Sk. no:20/A, Söke	2740669	3775301	33	9
+Teknoloji Parkı	2312. Sokak 11C, Şehzadeler	2742692	3861584	33	9
+Sadiklar Tekstil	Cumhuriyet Cd. No:121, Turgutlu	2770537	3850131	33	9
+Gökçe Teknoloji	Yeşilyurt mah. İbrahim uslu CAD, Alaşehir	2866273	3833981	33	9
+Dagli Teknik	Ortak Sk. No:31/A, Karesi	2788327	3965288		9
+Nil Tekstil	NİL ÇEYİZ PERDE, Vali Şair Ziya Paşa Sk. No:21, Meram	3250035	3787063	33	9
+Yurdakul Tekstil	Pınar Sokak 9, Karesi	2788163	3964987	33	9
+Kurtoğulları Teknoloji	Şehit J. Astsb. Üçvş. Özgür Artunç Bulvarı 142, Gördes	2829026	3893404		9
+Teknak Oto	16045. Sokak, Altıeylül	2790767	3958593	33	9
+Ulutek Teknopark	Ulutek Teknopark, Özlüce, Görükle Kampüsü, Özlüce Mahallesi, Uludağ, Nilüfer	2885874	4022237		9
+Ebateks Tekstil	Tütüncü Sk. no:8, Osmangazi	2907026	4019655		9
+Teknik Şömine	Hoşgör Sokak 423, Nilüfer	2895152	4025877		9
+Akteks Tekstil	Ali Osman Sönmez Bulvarı 11, Nilüfer	2896136	4024296		9
+Narin Teknoloji	Kemerçeşme Cd. No:218, Osmangazi	2906543	4021093		9
+Fita Tekstil	Panayır Yolu Caddesi 55, Osmangazi	2907490	4025310	33	9
+Tekirdag Barosu	Büşra Sk. No:16, Süleymanpaşa	2756907	4098257		9
+Idas Tekirdag	Hükümet Cd. NO:241/12, Süleymanpaşa	2749722	4097528	33	9
+Tekirdağ Köftecisi	Çukurçeşme Caddesi 19, Gaziosmanpaşa	2891477	4105830	1	9
+Watsons Tekira	Erdoğdu Mah. Hükümet Cad. No:304 Tekira AVM, Süleymanpaşa	2750432	4097779	7	9
+Balaban Tekirdağ	Hükümet Cd, Süleymanpaşa	2750644	4097705	33	9
+Karate Tekirdağ	Yavuz Bey Sokak 3, Süleymanpaşa	2751363	4097778	24	9
+Bez Tekstil	7068 Sokak No:7, Merkezefendi	2905628	3783730		9
+Panayır Tekstil	3136. Sk. No:8, Merkezefendi	2903522	3783679		4
+Emin Tekstil	2624. Sk. No:24, 20020, Merkezefendi	2906614	3780815	33	4
+Veritas Tekstil	VERITAS TEKSTIL KONFEKSIYON PAZ. SAN VE TİC, Fahri Karaca Cd. NO: 14, Honaz	2924517	3781560		9
+Cezeri Teknik	43. Sk. 1 A, Karacabey	2836109	4021754		4
+Minteks Tekstil	Hasanağa Caddesi 27, Nilüfer	2877655	4022342	2	9
+Simit Teknesi	akkuş apartmanı, Bağbaşı mahallesi şehit nevzat aslan bulvarı, 1079., Kırşehir	3415457	3914184	1	9
+Diva Tekstil	Atatürk Cd. No:43, Bağcılar	2882947	4102765		9
+Tekeli Auto	İSTOÇ 5. CADDE P BLOK NO:50, İstanbul	2883657	4106558	33	9
+Zeynar Tekstil	220. Sokak 6, Ergene	2786973	4121821		9
+Özak Tekstil	10. Cadde 3, Başakşehir	2880096	4109550		9
+Tekinoğlu Baklavaları®	İkbal Sk. No:11, Güngören	2887147	4102554	1	9
+Sok Tekstil	85/15. Sk. No:22 D:B, Zeytinburnu	2890991	4099968	33	4
+Uçar Tekstil	Servet Sok, Gürsu	2918429	4020314		9
+Aycan Tekstil	Seyitnizam Caddesi 53, Zeytinburnu	2890948	4100465	33	9
+Avcı Tekstil	Yeni Balıklı Çırpıcı Yolu Sok. 35-37 A, Zeytinburnu	2890651	4100790	33	9
+Tek Dekorasyon	MALTEPE MAHALLLESİ GÜMÜŞSUYU CADDESİ, Fatih Şehitleri Sk. NO:11, Zeytinburnu	2891317	4102794	33	9
+Arafat Tekstil	Yeşiltulumba Sok. No:30, Fatih	2895428	4101124	33	9
+Tekvin Pırlanta	Şerefefendi Sk. Nuruosmaniye Caddesi No:40, Şerefefendi Sok. No:50, Fatih	2897141	4101051	33	9
+Protek Teknik	Okçumusa Cad. Kısmet Han. No: 36 Kat: 2, Karaköy, Beyoğlu	2897178	4102536	33	9
+Tektaş Makina	Katip Çelebi Cd. 12/A, Fatih	2895870	4101726		9
+Ant Teknik	Burhaniye Mah. Beybostanı Sk. No. 45 Burhaniye Mah, Beybostanı Sk., Üsküdar	2904956	4103388		9
+Atk Tekstil	Feriköy Fırın Sok. No: 45, Şişli	2898271	4105931		9
+OguSoft Teknoloji	İstanbul Tower, Uluyol Cd. No:19 A32, Bayrampaşa	2891062	4104688		9
+Feza Teknik	Gürsel Sokağı no:4/a, Gaziosmanpaşa	2889413	4106919		9
+Neutron Teknoloji	Işıl Sokak 2, Kağıthane	2897026	4106580	33	9
+Provideo Teknoloji	Halit Ziya Türkkan Sk. Famas Plaza No:17 A Blok Kat:9 Daire:32, Şişli	2897372	4106275	33	9
+Teknobil Koleji	1201. Sk. No:1, Pamukkale	2921100	3769426	10	4
+Han Teknoloji	Bebek Yokuşu Sokak 2C, Beşiktaş	2903435	4108046	33	9
+Tekfen Holding	Kültür Mahallesi, Budak Sokak, Adnan Saygun Cd. Tekfen Sitesi A Blok, Beşiktaş	2903124	4107047		9
+Tekbey Restaurant	Dr hulusi baybal cad hazım uluşahin iş merkezi c blok, teras kat, Selçuklu	3248119	3787680	1	9
+Aysu Tekstil San ve Tic A.Ş.	352. Sokak 18, Pamukkale	2917604	3780341		9
+Urhan Tekstil	Ankara Asfaltı 13. Km, Pamukkale	2919280	3780444		9
+Chirpy Tekstil	Ankara Bulvarı 323, Merkezefendi	2911993	3781853		9
+Tekin kitapevi	Şerafettin Cd. Şerafettin İş Hanı No:26/A, Karatay	3249875	3787313	33	9
+Tekeli Pharmacy	2922. Sk. No:30, Isparta	3054030	3777677	7	4
+Teknik Değirmen	Konya Organize Sanayi Bölgesi Büyükkayacık Mahallesi No.:, Nolu Sk, Selçuklu	3262197	3796790		9
+Teknik Otogaz	Malatya Sk. Teksan sanayi sitesi No:5 B No:9, Odunpazarı	3062506	3973698	27	9
+Ayteks Tekstil	Necip Fazıl Kısakürek Cd. No:27, Aksaray	3402459	3837769	33	9
+Gundem Tekstil	Gazhane Cd. No:29 D:29, Nevşehir	3471453	3862367	33	9
+İnan Tekstil	Özler Cad., 33018. Sokak No. 6, Seyhan	3532294	3698793	33	9
+Zaimoğlu Tekstil	Çakmak Cd. No:1, Seyhan	3532507	3698751	33	9
+Hanne Tekstil	Marif Cd. NO:19, Melikgazi	3548615	3871870	33	9
+Erciyes Teknopark	Yıldırım Beyazıt Mahallesi E.Ü. TGB İdare ve Kuluçka, Aşık Veysel, Melikgazi	3553206	3871364		9
+Cukurova Teknokent	Balcalı Balcalı Mah. Güney Kampüs Bulv. Teknokent Sitesi Yönetim ve, Adana	3536129	3704156		9
+TEK İlkokulu	Eymir Mah. Teiaş Lojmanları, Gölbaşı	3281935	3979673	10	9
+Rivo Teknoloji A.Ş.	Tekstilciler Cd. No:1 D:H, Çankaya	3281616	3989639		9
+Tekpar OtomotİV	Oto Sanayi Sitesi 2551. Cad. 2526. Sok, Şaşmaz Blv. 1/C D:1/D, Etimesgut	3271506	3993592	33	9
+Eray Teknoloji A.Ş.	1324. Cadde 27, Çankaya	3282529	3989035	33	9
+Teknokent Elektronik	Konya Sk, Altındağ	3285958	3994048	33	9
+Tekir Balık	708. Sk. No:10, Çankaya	3286148	3987422	1	4
+Batmaz Tekstil	Uludağ Caddesi 3, Kestel	2919926	4019691		9
+Hardem Tekstil	Balıkçı Ali Cd. No:3, Kestel	2922089	4021062		9
+Teknoloji Outlet	Ankara Yolu Cd No:191, Yıldırım	2909916	4019174	33	9
+CEMRA Tekstil	Atıcılar Caddesi 84, Yıldırım	2908754	4019622	33	9
+Burkay TekstİL A.Ş	Barakfakih Sanayi Bölgesi, Kestel	2927180	4021032		9
+Ventsa Tekstil	Leylak Sk. No:3 D:1, Osmangazi	2907682	4027362		9
+Tekir Petshop	Küçükbakkalköy Yolu Cd. 64/A, Ataşehir	2911313	4097634	33	9
+Teknopark Emlak	Osmanlı Blv. Çağdaş Center İş merkezi no 10 Dükkan 99, Pendik	2930936	4092898		9
+Teknopark İstanbul A.Ş.	Teknopark Blv No:1, Pendik	2931333	4092375		9
+Teknocitym çekmeköy	Çavuşbaşı Cd. No:40, Çekmeköy	2917399	4103310	33	9
+Tekstil İmalatçısı	Okul Sokak 10A, Maltepe	2914948	4095914		9
+Mert Teknik	1. Cd. Organize Sanayi Bolgesi, Ümraniye	2917087	4099812		9
+Teknotel Elektronik	Mimar Sinan Cd. No:6, Ataşehir	2909172	4099212	33	9
+Robolink Teknoloji	1193. Sk. No:24, Yenimahalle	3273534	3997092	33	4
+İkmal Teknik	Alınteri Bulvarı 120, Yenimahalle	3274176	3997010	33	9
+Basari Teknik	1450. Sk. no:77, Yenimahalle	3273472	3999068		4
+Sakarya Teknokent A.Ş.	Teknoloji Geliştirme Bölgesi Sakarya Üniversitesi Esentepe Kampüsü, Serdivan	3033869	4074141		9
+BÜDOTEK Teknopark	Dudullu OSB Mah DES 2. Caddesi No:D:8, Ümraniye	2918229	4100114		9
+Sarıkaya Teknik	Kütükçü Alibey Caddesi 23A, Keçiören	3286066	3996881		9
+Ser Teknoloji	Şht. Ömer Halisdemir Blv No:203 / A, Keçiören	3288558	3998012	33	9
+Toroslar Tekstil	3. Organize Sanayi Bölgesi 8. Yol No:29 Söğütlü / Sakarya	3052896	4090116		9
+Teknopark Cafe	Şehit Rafet Karacan Bulvarı 24, İzmit	2993988	4076517	2	9
+Bakkaloglu Tekstil	Yuvam Sk. No:19/D, Adapazarı	3039725	4077678		9
+Düzce Teknopark	Teknopark Caddesi No.1, Düzce	3117226	4090122		9
+Hotel Teknal	Cumhuriyet Cd. D:No:34, Turhal	3608651	4038706	4	9
+Öndaş Tekstil	Atatürk Cd. no:114, Kadirli	3609769	3737258	33	9
+Teknopark İletişim	Lozan Cd. NO 38/A, Atakum	3626303	4133559		9
+Sis Teknoloji	747. Sokak No: 2/3, İlkadım	3627456	4129139		9
+Tekmar Metal	2.Km Mevkii, Samsun Merzifon Yolu	3547611	4085873		9
+Dicle Tekstil	Sanliurfa Organize Sanayi Bolgesi, 4. Cd. No:50, Eyyübiye	3863882	3711037		9
+Tekbaş Market	Dere Sk, Keşap	3851625	4091438	17	9
+Onur Teknoloji	Uzun Sk. No:40A, Ortahisar	3972728	4100540		9
+Oto Tekford	21. Sk. SANAYİ SİTESİ NO:2, Giresun	3842464	4090751	27	9
+Özgün Teknik	Atatürk Cd. No:232, Ardeşen	4098612	4119157	33	9
+Mahzen TEKEL SHOP	Asmalı Sokak 4, Mut	3344272	3664326	20	9
+Ekomini Market Tekzen	Çanakkale	2644608	4014775	17	4
+Özdilek Ev Tekstili	Alanyum Alışveriş Merkezi, Keykubat Blv. No.219, Alanya	3203182	3654334	33	9
+Özdilek Ev Tekstili	Şehreküstü Mahallesi Köfteciler Sokak Kapan Han No.4 16050 Osmangazi, Bursa	2905960	4018460	33	9
+Özdilek Ev Tekstili	Kastamonu Yolu 7. Km 78100 Safranbolu / Karabük	3276049	4121650	33	9
+Doğan Güneş Teknesi	Marmaris	2827146	3685281		4
+Yüksel Teknoloji & İletişim	Yıldız Cd. No:45/A, Muratpaşa	3068266	3689245	33	9
+Prolite Bilişim Teknolojileri	Dörtyol Bulvarı 47E, Kemer	3054965	3659994	33	9
+Orion Apart Tekirova	7004 Sokak No:5, Kemer	3052050	3650507	4	9
+Gural Premier Tekirova	Tekirova Mahallesi, Şehit Er Hasan Yılmaz Cd. No:4, Şht. Er Hasan, Kemer	3053074	3650059	4	9
+Rai Premium Tekirova	Tekirova Caddesi 2, Kemer	3052804	3649544	4	9
+Tekelioglu Oto Aksesuar	Eski Sanayi Sitesi, 666. Sk. No 7/9, Muratpaşa	3069510	3690443	33	9
+Karaarslan Tekne sanayi	Aspendos Bulvarı 106, Muratpaşa	3075773	3688908	33	9
+Tekin Ali Usta	65. Sk. No:4 D:A, Silifke	3393015	3638039	1	4
+Gul-Tekin Muhendislik	İnönü Cd. NO:61/D, Bodrum	2731770	3710746	33	9
+Bal Tekel Shop	8788. Sk No:6, Çiğli	2704239	3851103	17	4
+Tekno Game Center	Zübeyde Hanım Caddesi 8A, Karşıyaka	2711548	3845850	2	9
+Özgüneş Bilişim Teknolojileri	İsmet Kaptan Mah. 1369 Sok. No:35/A Çankaya, Konak	2713980	3842325	33	9
+Mobilteam Bilisim Teknolojileri	Kıbrıs Şehitleri Cd. No: 135 / A, Konak	2714350	3843823	33	9
+Nano Teknoloji Bilgisayar	1915. Sk. no:6/b, Bayraklı	2716590	3846340	33	4
+SNS Bilişim Teknoloji	574. Sk. No:59 Kat:4 Dai:4, Konak	2713105	3840734		9
+Tekilac Veteriner Klinik	Bornova Pazar Yeri, Ergene Mah. 550 Sokak Peterson Park Karşısı, Yan	2721336	3846566	33	9
+MTL Bilişim Teknolojileri	Şehit Pilot Üsteğmen, Şht. Plt. Ütğm. Türker Aydın Sk. No:51/A, Bayraklı	2718239	3845943	33	9
+HMD Ev Tekstil	Cengiz Topel Cd. No:20, Biga	2724121	4022704	33	9
+Gazikoy Tekirdag Yolu	Şarköy Gaziköy	2733417	4074755		9
+Saygıogulları Petrol Tekirdag	İpsala Yol	2737602	4096681		9
+ÇINAR Tekel Market	İnönü Bulvarı 42, Tire	2773178	3810288	17	9
+Tekirdağ Hacıilbey Ortaokulu	Şok Market Çiftlikönü, Özyurt Sokak 20, Süleymanpaşa	2745936	4089561	10	9
+Tepsan Tekirdağ Plastik San ve Tic. AŞ	100. Yıl Caddesi 5, Malkara	2748160	4097297		9
+Ulalilar Ornek Tekstil	Camikebir Mahallesi Saatli Kule Caddesi, Pabuçcular Sk. No:6, Menteşe	2836505	3721803	33	9
+Akermak Teknik Market	Ertuğrul Caddesi 23/4, Nilüfer	2894667	4020728	33	9
+Bursa Yeşilköy Tekel	241. Sk. No:6 D:E, Nilüfer	2895048	4021571	17	4
+HostLAB Bilişim Teknolojileri	İzmir Yolu Cd No: 202/8, Nilüfer	2896148	4021377		9
+Pilates Timur Tekçe	Caddebostan Mah.Bağdat Caddesi Çubukçu Apt. No:333 D:3 K:2, Kadıköy	2907268	4096503		9
+Tekirdağ Bilgi Koleji	Fatih Sultan Mehmet Blv. No:32, Süleymanpaşa	2753664	4097895	10	9
+Tekirdağ Yapı Tesisat	Şevket Cicioğlu Cd. No:1/D, Süleymanpaşa	2751991	4098249		9
+Ambrosia Cafe Tekirdag	1b Tic.San. Odası İlkokulu, Ambrosia Cafe Hürriyet mah. bağlaryurdu, Süleymanpaşa	2754782	4098396	2	9
+Trac Tekirdağ Şubesi	İtfaiye Sk. No:24, Süleymanpaşa	2749437	4097252		9

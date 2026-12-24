@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_58_75 3_54_76 3_57_82 3_52_80 3_58_80 3_69_73 3_58_82 3_51_80 3_53_79 3_69_77 3_58_81 3_75_80 3_79_74 3_65_79 3_59_73 3_54_77 3_56_76 3_64_79 3_62_73 3_81_74 3_63_82 3_58_73 3_69_82 3_61_79 3_75_81 3_55_76 3_70_81 3_64_83 3_80_81 3_72_72 3_70_73 3_59_80 3_65_75 3_82_79 3_61_81 3_57_81 3_80_74 3_57_80 3_72_73 3_76_81 3_61_73 3_58_74 3_74_74 3_55_80 3_70_74 3_60_81 3_53_78 3_60_79 3_80_75 3_53_81 3_60_78 3_55_79 3_52_79 3_54_80 3_61_82 3_52_81 3_74_73 3_63_74 3_54_82 3_62_81 3_55_81 3_71_77 3_73_75 3_83_75 3_69_81 3_81_77 3_55_77 3_76_76 3_77_74 3_58_77 3_79_81 3_78_82 3_63_81 3_84_74 3_54_81 3_73_80 3_61_75 3_74_79 3_55_82 3_59_81 3_81_82 3_54_75 3_72_74 3_54_79 3_78_77 3_65_82 3_69_75 3_66_74 3_79_82 3_53_83 3_70_77 3_53_82 3_52_83 3_82_75 3_70_84 3_57_79 3_56_73 3_61_77 3_60_75 3_56_74 3_57_73 3_55_73 3_86_76 3_55_78 3_59_72 3_60_72 3_86_78 3_64_72 3_54_78 3_55_75 3_72_82 3_71_74 3_59_78 3_67_78 3_59_74 3_64_82 3_78_76 3_57_76 3_56_80 3_61_74 3_58_72 3_72_81 3_65_80 3_77_81 3_79_77 3_66_72 3_68_83 3_86_81 3_62_82 3_72_78 3_71_76 3_68_75 3_55_74 3_54_74 3_67_79 3_68_76 3_67_82 3_73_82 3_81_79 3_56_75 3_77_73 3_55_83 3_68_78 3_78_79 3_63_73 3_65_72 3_66_73 3_57_78 3_64_73 3_70_82 3_65_73 3_67_72 3_71_83 3_68_73 3_88_75 3_83_74 3_70_79 3_69_78 3_86_77 3_64_75 3_67_77 3_60_82 3_71_82 3_73_81 3_62_77 3_68_77 3_63_76 3_54_83 3_88_79 3_71_81 3_61_76 3_65_77 3_74_81 3_82_82 3_69_79 3_87_78 3_66_80 3_60_76 3_86_79 3_66_79 3_73_79 3_58_79 3_66_83 3_78_80 3_73_74 3_60_80 3_57_77 3_82_77 3_56_77 3_74_82 3_57_75 3_56_78 3_56_79 3_71_80 3_57_74 3_59_75 3_67_76 3_68_82 3_71_72 3_62_76 3_76_75 3_82_74 3_78_75 3_56_82 3_59_77 3_77_82 3_70_83 3_82_76 3_81_81 3_77_75 3_59_76 3_72_80 3_68_79 3_69_80 3_60_74 3_63_75 3_64_74 3_59_79 3_58_76 3_58_78 3_62_78 3_63_77 3_64_76 3_60_77 3_84_80 3_65_76 3_69_74 3_67_75 3_66_76 3_69_76 3_71_73 3_89_74 3_70_76 3_85_79 3_75_74 3_66_78 3_70_78 3_71_78 3_71_79 3_67_81 3_63_80 3_79_79 3_59_82 3_61_80 3_62_80 3_64_81 3_68_80 3_68_81 3_85_78 3_65_81 3_66_82 3_73_72 3_72_77 3_72_76 3_84_76 3_73_73 3_74_75 3_73_78 3_73_76 3_74_76 3_67_83 3_75_73 3_76_74 3_76_73 3_75_75 3_76_78 3_79_75 3_80_73 3_81_75 3_79_76 3_80_76 3_75_79 3_65_83 3_69_83 3_80_77 3_77_80 3_78_81 3_75_82 3_80_79 3_80_80 3_80_82 3_81_80 3_76_80 3_83_77 3_83_78 3_84_77 3_84_75 3_83_80 3_83_79 3_85_80 3_84_78 3_85_77 3_86_80 3_87_77 3_83_81 3_83_82 3_84_81 3_84_82 3_85_82
+Özdemir Mobilya	Belediye Cd. No: 232/B, Salihli	2814316	3848764	33	9
+Derya Mobilya	Yavuztürk Mah. Bosna Bulvarı 42 Üsküdar İstanbul ra	2908089	4102893	33	9
+Koleksiyon Mobilya	Hacı Osman Bayırı Cd. No:25, Sarıyer	2903150	4115088	33	9
+Bankoğlu Mobilya	Prof. Dr. Yaşar Uçar Cd. No:36, Serik	3110535	3691421	33	9
+Vienal Mobilya	Hasan Fehmi Boztepe Cd. No:150, Manavgat	3142800	3679062	33	9
+Bereket Mobilya	Gözdağı Cd No: 20, Pendik	2925425	4089565	33	9
+Sempati Mobilya	Adliye Cd. No:261/2, Bodrum	2737313	3705468	33	9
+Akçalar Mobilya	Nilüfer Cd. NO:32-34 Beşevler Küçük Sanayi Sitesi	2894335	4020532	33	9
+Şehzade Mobilya	Sanayi Caddesi 70, Bahçelievler	2882242	4100705	33	9
+Bugte mobilya	Dereüstü Sokağı No:3 D:1A, Kağıthane	2897716	4107467	33	9
+Rabi Mobilya	414 nolu sokak no 2, Selçuklu	3259393	3796533	33	9
+Tekofis Mobilya	Kurtuluş Yunus Emre Caddesi No:30 Baksan san. Sit. 107. Blok No:18, Odunpazarı	3052564	3976903	33	9
+Iplikcioglu Mobilya	Atatürk Cad. No:77/A, Afyonkarahisar	3054320	3876299	33	9
+Güleryüz Mobilya	Güleryüz Mobilya Beko Bayii, Vefa Cad. No:173, Seyhan	3527118	3700056	33	9
+Güresen Mobilya	Koçak Sk. No:79, 06360, Altındağ	3290139	3996236	33	9
+Bient Mobilya	Cadde, Modoko Mobilyacılar Sitesi, 3, 4. Sk. No:129, Ümraniye	2915962	4100689	33	9
+3A Mobilya	Yukarı Dudullu Mahallesi 18 Mart Caddesi No:32 Modokoaltı, Ümraniye	2915510	4100926	33	9
+Evce Mobilya	Atatürk Blv. No:64, Düzce	3116441	4084349	33	9
+Üçyıldız Mobilya	Adnan Kahveci Blv. No:130/31, Akçaabat	3961429	4101125	33	9
+Evtalya İnegöl Mobilya	Atatürk Cd. No: 332 / 1, Serik	3108809	3691615	33	9
+Elite Deluxe Mobilya	Hasan Fehmi Boztepe Cd, Manavgat	3142105	3679136	33	9
+İtals Bahçe Mobilyaları	Sanayi Caddesi 754, Osmangazi	2894821	4026847	33	9
+Bodrum Mutfak Mobilya	Atatürk Bulvarı Yahya Çavuş Cad. No.4 Konacık, Bodrum	2738618	3704933	33	9
+Moda Mobilya Aksesuarları	663/1. Sk. No:11, Buca	2713910	3837450	33	4
+Mobydick Balik Restaurant	Cumhuriyet Cd. No:2/C, Bandırma	2796905	4035275	1	9
+Bursa Yıldız Mobilya	karaman mahallesi mudanya, Sanayi Cd. No:37, Osmangazi	2900012	4021664	33	9
+Ahmet Kasapoglu Mobilya	Organize Sanayi Bolgesi 32.Cadde 3.Kisim No:12, Kepez	3062332	3706241	33	9
+AKM Mobilya Denizli	Irlıganlı Cd. no:28, Pamukkale	2914670	3784896	33	9
+Konya Mobilyacılar Sitesi	Adres:, Çamkoru Sk. No:, Selçuklu	3251107	3791588	33	9
+Arçelik Pullu Mobilya	Konya Cd. No:296/A, Kadınhanı	3220555	3824131	33	9
+Mondi Esinti Mobilya	Karacakaya Cd. No:80, Altındağ	3289784	3995855	33	9
+Palmiye Kocak Mobilya	E-5 Yanyolu No:52, Pendik	2925619	4087980	33	9
+Poli Mobilya Avm	Gülbahçe Sk. No:2, Sultanbeyli	2930760	4094821	33	9
+Visal Mobilya Concept	Şht. Serdar Koçak Cd. No:21/A, Altındağ	3297940	3996879	33	9
+Dürümistan Mobil Cafe	Akarca Cd. No:56, İzmit	2997674	4077657	2	9
+Bellona Çağlayan Mobilya	Adnan Menderes Blv, Elbistan	3720220	3820693	33	9
+Türkeli Şen Mobilya Ltd. Şti.	Belediye Arkası No: 6, Türkeli	3433748	4194598	33	9
+Villa Home Mobilya	Adnan Kahveci Blv, Akçaabat	3960027	4101435	33	9
+İstikbal Dönmezler Mobilya Buca	Menderes Caddesi Barış Mahallesi No:172/A Buca İzmir amonu	2715776	3839129	33	9
+Ege Mobilya, Halı & Perde	21. Sokak 27, Efeler	2784590	3784868	33	9
+Park Antik Bahce Mobilyalari	D100 Üzeri No:84, Büyükçekmece	2854765	4101501	33	9
+En Concept - İnegöl Mobilya	Mustafa Kemal Paşa Bulvarı 136, Yüreğir	3536358	3700569	33	9
+Mondi Samsung Soylu Mobilya	Atatürk Caddesi 69, Dörtyol	3623046	3683701	33	9
+Didim Home Depo Mobilya Elbistan Emlak	TaşEvler Durağı, Fener Cd. No:7/A, Didim	2724872	3738033	33	9
+İnegöl Mobilya ve Ağaç İşleri İhtisas Organize Sanayi Bölge Müdürlüğü	İnegöl	2953240	4014952		4
+SAN Mobilya	Fevzi Çakmak Blv. No: 294, Pamukkale	2910657	3775722	33	9
+Mobiltel	Kımız Sokaği 16 1/A, Bahçelievler	2882854	4099320		9
+Mobipa	Atatürk Blv. No:40, İnegöl	2942590	4009554	33	9
+Nar Mobilya	İnönü Blv. No:85, Fethiye	2912841	3662422	33	9
+Saloni Mobilya	Palmo Mobilya, Karacakaya Caddesi 107, Altındağ	3290186	3995746	33	9
+Bulut Mobilya	Yeşillik Cd. No:322B, Karabağlar	2713458	3838014	33	9
+Konfor Mobilya	367. Sokak 14/a, Bornova	2720264	3845025	33	9
+Konfor Mobilya	Yeşillik Caddesi 384, Karabağlar	2713448	3837747	33	9
+Konfor Mobilya	Süleyman Demirel Bulvarı 8, Pamukkale	2910541	3775121	33	9
+Kelebek Mobilya	Diclekent Blv. No:31, Kayapınar	4018850	3794006	33	9
+RMS Mobilya	Havsa - Keşan Yolu 3. Km, Uzunköprü	2669973	4130097	33	9
+Murat Mobilya	İncedayı Mahallesi 9 Nolu Sokak NO:17, Merkez	3515221	4203033		9
+Turkuaz Mobilya	Yıldız Mah. Batı Sok. No: 2 Emniyet Müdürlüğü Karşısı, Boyabat	3477811	4146301	33	9
+Elit Mobilya	İnkılap Cd. 27 A, Menemen	2707257	3861315	33	9
+Boran mobilya	Ambarlar mahallesi no:29 Ağullu Kaş	2965065	3619881	33	9
+Emek Mobilya	Şakir Akça Sk, Elmalı	2991454	3674144	33	9
+Erdoğanlar Mobilya	Atatürk Blv. No:82, Fethiye	2916481	3663761	33	9
+Özgür Mobilya	Hilmi Kürklü Blv. No:73, Çukurova	3525965	3703500	33	9
+Guclu Mobilya	Horozluhan, Mobilyacılar sitesi, Çamkoru Sk. No:18, 42100, Selçuklu	3251076	3791606	33	9
+Kutlu Mobilya	Adnan Menderes Blv. no:46, Kumluca	3029069	3636571	33	9
+Antalya Mobilya	677. Sk. Sanayi Sit. Ahşap İşleri Böl No:26, Muratpaşa	3069591	3690781	33	9
+Gencer Mobilya	9. Sokak 7, Muratpaşa	3070316	3688991	33	9
+Koleksiyon Mobilya	2719. Cad. No: 14, Etimesgut	3267595	3989362	33	9
+Koleksiyon Mobilya	Atatürk Caddesi 97A, Seyhan	3532104	3700302	33	9
+Ordinal Mobilya	Aspendos Blv. no67/c, Muratpaşa	3074057	3688920	33	9
+Livanel Mobilya	Aspendos Bulvarı 83F, Muratpaşa	3074753	3689090	33	9
+Aslan Mobilya	Ulusal EGemenlik Blv 176 A D:1, Gazipaşa	3230919	3627457	33	9
+Özmenler mobilya	Fevzi Çakmak Cd. No:59/A, Silifke	3392885	3637745	33	9
+Ecem Mobilya	MECİDİYE MAHALLESİ 1, Sağlık Sk. 6/A, Kütahya	2998033	3941702	33	9
+Almoda Mobilya	FIĞLA MAHALLESI KEYKUBAT BULVARI UCKAYA APT, D:NO 161/A, Alanya	3201677	3654891	33	9
+Kaya Mobilya	Drama Sokak 2, Nilüfer	2894997	4019572	33	9
+Bella mobilya	Bellamobilya27@Gmail. Com, Şehitkamil	3742389	3709081	33	9
+Doğanlar Mobilya	Çiftçiler Cd. No:225, Toroslar	3463469	3683061	33	9
+Kartal Mobilya	İnönü Caddesi 47A, Şahinbey	3737203	3705731	33	9
+Montel Mobilya	No:52, Yunus Emre Cd, Odunpazarı	3052537	3977028	33	9
+Özkul Mobilya Ltd. şti.	Saim Çıkrıkçı Cd. No:13, Menderes	2719449	3827694	33	9
+Modes Mobilya	Modes Mobilya Kısıkköy Mobilya Şehri, Mehmet Akif Cd. No: 7, Menderes	2719342	3827687	33	9
+İStİKbal MobİLya	İstanbul Cd No:369, Osmangazi	2906230	4023280	33	9
+Yılmaz Mobilya	londra asfaltı no:54, Malkara	2690856	4088582	33	9
+Tonno Mobilya	Anadolu Cd. No:948, Çiğli	2705602	3849968	33	9
+Izmir Mobis	400. Sk. D:7, Bayraklı	2718306	3844653	33	4
+Sogancilar Mobilya	Şehitlik Cd. No:39, Malkara	2690298	4089161	33	9
+Dünyam Mobilya	Fevzi Paşa Cd. No:76 D:1C, Aliağa	2697412	3879929	33	9
+İsmo Mobilya	Sanayi Cd. No:45, Osmangazi	2899989	4021681	33	9
+Ay Mobilya	Menderes Cd. No:32, Havran	2709791	3955872	33	9
+Demir Mobilya	Garaj Karşısı, Mermerli mah. Çanakkale asfaltı, 7510/1. Sk. No:420, Menemen	2707323	3861281	33	9
+Loda Mobilya	2. Cd. No:267, Ümraniye	2915814	4100553	33	4
+Gureler Mobilya	5617. Sk. NO:2, Bornova	2718541	3842840	33	4
+Güler mobilya	Vatan Cd 130a, Pamukkale	2913074	3773717	33	9
+Küçükler Mobilya	İstiklal mah. Gazipaşa cad. No:16, İncirliova	2772282	3785142	33	9
+Kilim Mobilya	Musa Ulutaş Cd No:50, Arhavi	4130790	4134774	33	9
+Karabağlar Mobilya	Karabağlar	2713074	3837543	33	4
+Manisa Mobilya	Avni Gemicioğlu Cd. No:60/A, Şehzadeler	2742544	3861829	33	9
+Türkcan Mobilya	Yeşillik Cd. No:294/A, Karabağlar	2713457	3838253	33	9
+İzmir Mobilya	Yeşillik Caddesi 373, Karabağlar	2713514	3837637	33	9
+Zambak Mobilya	4041 Sk. No:6, Karabağlar	2713546	3837597	33	4
+Bueno Mobilya	Yeşillik Cd. no 462, Karabağlar	2713474	3837367	33	9
+Mc Mobilya	657. Sk. No:2/2, Buca	2714321	3837383	33	4
+Baymob Mobilya	Yıldırım Sk. No:8, Karesi	2788315	3964896	33	9
+Bybilenler Mobilya	Atatürk Caddesi 99, Bigadiç	2812286	3940163	33	9
+Malatya Mobilya	Atatürk Cd. No: 243, Bandırma	2797860	4034684	33	9
+Ersa Mobilya	Ord. Prof. Dr. Fahrettin Kerim Gökay Cd. No:60, Üsküdar	2905549	4101788	33	9
+Ersa Mobilya	Officium, Beytepe Mah., Kanuni Sultan Süleyman Blv, 5314 Cd. No:1/B B, Çankaya	3271087	3986654	33	9
+Safa Mobilya	İzmir Yolu Cd No: 176/A, Nilüfer	2896771	4021310	33	9
+Meda Mobilya	1. Hürriyet Cd. No:305, Osmangazi	2898587	4023158	33	9
+Gumus Mobilya	34. Sk. no 41, Kütahya	2997515	3943623	33	4
+MESA Mobilya	81196. Sk. 5A, Çukurova	3528657	3705080	33	4
+Mobi Mobilya	Yalova Yolu, 14.km, Sanayi Cd. No:4, Osmangazi	2906489	4031075	33	9
+Egebahçe Mobilya	Ali Marım Blv. No:16, Merkezefendi	2901519	3778783	33	9
+Lazzoni Mobilya	Masko Mobilya Kenti 16B Sokak No: 13, Başakşehir	2879967	4106487	33	9
+Lazzoni Mobilya	2. Cd. Mobilyacılar Sitesi No:263, Ümraniye	2915907	4100489	33	9
+Guruplar Mobilya	Masko Sanayi Sitesi Yolu Masko Mobilyacılar Sitesi D:11/A Blok No:15, Başakşehir	2879525	4106560	33	9
+Ozkis Mobilya	Masko Mobilya Kenti, Başakşehir	2880106	4106518	33	9
+Alkan Mobilya	I.O.S.B, Başakşehir, İkitelli, MASKO 19 B Blok No: 27-29-31	2880260	4106481	33	9
+Macitler Mobilya	Derviş Cad No:67, Tuzla	2932937	4090702	33	9
+Sultan Mobilya	Nizam Sk. No:14, Bozüyük	3004714	3990361	33	9
+Liya Mobilya	Eski Edirne Cd. NO:1430-1, Arnavutköy	2873672	4118420	33	9
+Atabey Mobilya	Gazi Osman Paşa Cd. No:29, Güngören	2887302	4102111	33	9
+Ater Mobilya	Mobilyacılar Sk. No : 6, Eyüpsultan	2893119	4103625	33	9
+Yıldırım Mobile	Yavuztürk Sk. No:27-1, Kadıköy	2903156	4099213	33	9
+Kadıkoy Mobile	Söğütlüçeşme Cad. No:174, Kadıköy	2903275	4099174	33	9
+Bayraktar Mobilya	Prof. Dr. Turan Güneş Cd. No:110, Zeytinburnu	2889401	4098967	33	9
+Dereler Mobilya	Fıçıcılar Sokağı No:1 D:1, Eyüpsultan	2892827	4103793	33	9
+Tufan Mobilya	Tufan Mobilya, Han Sokak 10, Eyüpsultan	2892590	4108266	33	9
+Büromer Mobilya	Kağıthane Caddesi 117	2897781	4107213	33	9
+Eser Mobilya	Eser Mobilya Recep Bektaş, Uğur Sk. No:24, Kağıthane	2897675	4107523	33	9
+Kargılı Mobilya	Süleyman Demirel Cd. No:49, Pamukkale	2910879	3774624	33	9
+Ck Mobilya	Tokat Cd. 86/A, Pamukkale	2910486	3775212	33	9
+Yasarogullari Mobilya	Bahçelievler mahallesi Prof. Dr. Yılmaz muslu cad, karşısı NO:8, Beyşehir	3172177	3768308	33	9
+Nurel Mobilya	Yunus Emre Caddesi 194/1, Çarşamba	3669927	4120384	33	9
+Kale Mobilya	Halk Cd. 19/A, Pamukkale	2908953	3778392	33	9
+İlhanoğulları Mobilya	Hocafakıh Cd. No:33, Meram	3246870	3787213	33	9
+Özemek Mobilya	Çamkoru Sk. No:12, Selçuklu	3251046	3791603	33	9
+EZEL Mobilya	Gazi Blv. No: 156, Sivaslı	2967993	3849767	33	9
+Akıncılar mobilya20	Atatürk Caddesi 80A, Çivril	2973925	3830106	33	9
+Ufuklar Mobilya	Kırım Cd. No:26, Tepebaşı	3051930	3977993	33	9
+Sezerler Mobilya	PTT Cd. No:14, Emirdağ	3115224	3902074	33	9
+Tezişçiler Mobilya	Asarcıklı Cd. No:92, Odunpazarı	3052602	3977369	33	9
+OTTO Mobilya	Edep Sokak 34, Ümraniye	2915149	4099940	33	9
+Yöntem Mobilya	Kurtuluş Caddesi 82A, Afyonkarahisar	3054917	3874879	33	9
+Mahirbey Mobilya	90553. Sk. No:4, Ereğli	3404699	3751331	33	4
+Motifsa Mobilya	2. Sk, Aksaray	3400546	3826001	33	4
+Pırıl Mobilya	Kozan Cad. NO:180, Yüreğir	3535073	3699305	33	9
+Avşar Mobilya	Zübeyde Hanım Cd. No:234, Nevşehir	3473359	3865751	33	9
+Rega Mobilya	Deliklitaş Cd. 27/A, Melikgazi	3549275	3871236	33	9
+İdol Mobilya	23. Cd. No:1, İnegöl	2952687	4014713	33	4
+Viva Mobilya	24. Sk. No:84, Melikgazi	3535328	3869258	33	4
+Fano Mobilya	19. Cadde No:17, Melikgazi	3534479	3872422	33	9
+Titanic Mobilya	Eski Sanayi, Kocasinan	3547431	3872289	33	9
+Metebronz Mobilya	Karacakaya Cd. No:156, Altındağ	3290302	3995683	33	9
+Rozet Mobilya	Karacakaya Caddesi 137, Altındağ	3290543	3995634	33	9
+Lütfü Mobilya	Akçakale Cad. No:23 D:15, Altındağ	3290850	3995845	33	9
+Koskar Mobilya	Karacakaya Cd. No:113, Altındağ	3290231	3995738	33	9
+Sherwood Mobilya	Karacakaya Cd. No:64, Altındağ	3289666	3995895	33	9
+Duayen Mobilya	Altınay Cd. No:58 D:1, Altındağ	3290459	3995942	33	9
+Saraylı Mobilya	Marmara Cd. 61/A, Pendik	2927132	4087876	33	9
+Tezcanlar Mobilya	İstiklal Cd. NO:133/2, Pendik	2929487	4086430	33	9
+Ercanlar Mobilya	Çınar Caddesi 34, Kartal	2916240	4090998	33	9
+Sofares Mobilya	Tandoğan Cd. 11 . Sokak no 54, İnegöl	2952795	4007020	33	9
+Cassalini Mobilya	30. Mobilya Sk no:2, İnegöl	2954114	4007194	33	9
+Demirhendek Mobilya	Demirhendek Cd. No:12/1, Altındağ	3289152	3995830	33	9
+Gonca Mobilya	Atatürk Cd. No:104, Kartal	2920101	4091566	33	9
+Violet Mobilya	Kayışdağı Cd. 95/A, Ataşehir	2911616	4097873	33	9
+Cidelli Mobilya	Yukarı Dudullu Mahallesi, Acem Sk. No:44, Ümraniye	2915239	4100769	33	9
+Sihir Mobilya	Sihir Mobilya San. ve. Tic. A.Ş, Necip Fazıl Blv. No:100, Ümraniye	2915479	4099850	33	9
+Liness Mobilya	Modoko Mobilyacılar Sitesi 4. Cad. No:146, Ümraniye	2915886	4100648	33	9
+Bosart Mobilya	3. Cd. Mobilyacılar Sitesi No:243, Ümraniye	2916053	4100710	33	9
+Botoso Mobilya	Modoko sanayi sitesi 3.cad, D:230, Ümraniye	2915825	4100809	33	9
+Masifart Mobilya	Çiğdem Sk. no 21, Maltepe	2915001	4093511	33	9
+Atasoy Mobilya	3001. Cd. no:120, Ataşehir	2909266	4100285	33	4
+Uvi Mobilya A.Ş.	Büyükbakkalköy Yolu, Maltepe	2918423	4096452	33	9
+Demircioglu Mobilya	Donanma Cd, Gölcük	2981665	4071992	33	9
+Ridos Mobilya	Köseköy Mahallesi Ankara Caddesi, Mobesko mobilyacılar sitesi No:267, Kartepe	3000194	4075388	33	9
+Erkanlar Mobilya	Seval Cd. No:26, Keçiören	3281366	3998430	33	9
+KAAN Mobilya	Yeni Mahalle, Han Caddesi No 98/A, Hendek	3073588	4078666	33	9
+Tutkun Mobilya	tutkun mobilya, Hendek Yanı Cd. no94a, Bartın	3234556	4163084	33	9
+Deveci Mobilya	Eyüp Sultan Caddesi 89, İskenderun	3614656	3656616	33	9
+FMB Mobilya	Mah. İnönü Bulvarı No:18A, Kilis	3713064	3671234	33	9
+Karakurtlar Mobilya	Değirmenler Cd. No:55, Erzin	3621797	3695246	33	9
+Aymoda Mobilya	1013. Sokak Örnek Sanayi Sitesi No:13, Tekkeköy	3641202	4124439	33	9
+Ninnola Mobilya	1037. Sk. Örnek Sanayi Sitesi No:1, Tekkeköy	3641245	4124617	33	9
+MobiMall Mobilya	Atatürk Bl. No:217, Tekkeköy	3641541	4123551	33	9
+Modeco Mobilya	Değirmenbaşı Cd. No:46 / A, Çarşamba	3671899	4119596	33	9
+Cam Mobilya	Ant Cad No:5/b, Fatsa	3749832	4102908	33	9
+Unye Mobilya	Çoldur Sk. No:18, Ünye	3727459	4112203	33	9
+GüvenEvim Mobilya	99. Cd, Şehitkamil	3738712	3708928	33	4
+Tuncay Mobilya	Kemerköprü Mahallesi Muhtarı, Tarla Sokak 4, Bartın	3233080	4162464	33	9
+Yurtbay Mobilya	Atatürk Blv. No:120/A, Çaycuma	3208419	4142666	33	9
+Yılmazer Mobilya	Korucuk Mahallesi Tırkışlar Sokak No:76, Sinop	3508967	4199637	33	9
+Başkan Mobilya	Mevlana Cd. 30/A, Beşikdüzü	3922720	4105044	33	9
+Ligarba Mobilya	Yıldızlı Mahallesi Sahil Yolu Orta Cadde No: 4/A, Akçaabat	3961743	4101003	33	9
+Taysun Mobilya	61. Cd, Silopi	4246737	3725088	33	4
+AVM Mobilya Idas	Atatürk Blv. No:1, Çeşme	2637019	3828693	33	9
+İdaş Anadolu Mobilya	Eski İstanbul Cd, Edirne	2655458	4167335	33	9
+Fethiye Mobilya Dünyasi	Atatürk Blv. No:62, Fethiye	2916293	3663669	33	9
+Lusdino Bahçe Mobilyaları	Mustafa Kemal Blv. No:132, Fethiye	2912436	3664051	33	9
+Koyuncular Mobilya Fethiye	Şht. Fethi Bey Cd. NO:42, Fethiye	2913778	3662396	33	9
+Zirve Mobilya Magazasi	Zirve Mobilya, Atatürk Blv. No:17, Fethiye	2915927	3663532	33	9
+Perla Home Mobilya	702. Sk. No:35, Muratpaşa	3069379	3690821	33	4
+Woodesk - Ahsap mobilya	701. Sk. No:3, Muratpaşa	3069775	3690895	33	4
+Ekmel Mobilya Antalya	692. Sk. no:25, Kepez	3069480	3690820	33	4
+Form Mobilya & Outdoor	Perge Bulvarı 72A, Muratpaşa	3073599	3687832	33	9
+Polatlar Mobilya Arçelik	Alparslan Türkeş Bulvarı 689A, Erdemli	3431981	3661243	33	9
+Kelebek Mobilya Mahmutlar	Barbaros Cd. NO:227, Alanya	3211406	3647269	33	9
+Onur Rahat Mobilya	97002. Sk, Toroslar	3459518	3682196	33	4
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454618	3678193	33	9
+Singer Kürk Mobilya	34. Cadde 27AA, Yenişehir	3454824	3677350	33	9
+Türkeri bellona mobilya	çifçiler cad, Akdeniz	3463126	3682430	33	9
+GÜNey MobİLya Dekorasyon	4294. Sk. No:48, Karabağlar	2713256	3836383	33	4
+Didim Kelebek Mobilya	Şehit Rıdvan Çakır Caddesi 9A, Didim	2726773	3737367	33	9
+İstanbul Mutfak Mobilya	Muğla Bodrum Yolu	2730035	3703093	33	9
+A Mutfak Mobilya	Cumhuriyet Bulvarı No:341, Bodrum	2730770	3703647	33	9
+Tezcan mobilya söke	Tezcan Sokak 15, Söke	2740496	3773855	33	9
+Izmır Konfor Mobılya	Çamlık Caddesi 46, Gaziemir	2717199	3830657	33	9
+Bykepi Mobilya Dekorasyon	8 1193. Sokak Fatih Mah Sarnıç, Gaziemir	2717437	3831277	33	9
+İstikbal Sergör mobilya	Anadolu Cd. No: 778, Çiğli	2706726	3849090	33	9
+Aliağa Mobilya ve Aksesuar	Hükümet Cd. No:57/a, Aliağa	2697577	3880091	33	9
+Mobilteam Bilisim Teknolojileri	Kıbrıs Şehitleri Cd. No: 135 / A, Konak	2714350	3843823	33	9
+İstikbal Mobilya Aydın	İstikbal Mobilya, Işıklı Mücavir Sk No:739/1, Efeler	2780943	3784708	33	9
+Rapsodi Mobilya Aydın	Muğla Blv. :5 /a, Efeler	2784605	3783681	33	9
+Alser Mobilya Mağazaları	Cumhuriyet Cd. No:157/A, Turgutlu	2770563	3849907	33	9
+Yunus Emre Mobilya	Derya Cd. NO:52, Yıldırım	2909272	4021240	33	9
+Cemil Yılmaz Mobilya	Yeşillik Cd. No: 294, Karabağlar	2713446	3838225	33	9
+Zeta Jones Mobilia	Yeşillik Cd. No:352, Karabağlar	2713459	3837898	33	9
+Basko büro mobilyalar	Cumhuriyet Cd. No:11, Karesi	2788389	3964845	33	9
+Fmd Mutfak Mobilya	Yeni Sanayi Sitesi 1. Blok No:12, D:B, Susurluk	2816785	3990978	33	9
+Yılmaz kardeşler mobilya	Nilüfer Cd. no:60	2894616	4020343	33	9
+Sesa Mobilya Aksesuar	Kanlıceviz Sokak 16, Osmangazi	2906875	4019651	33	9
+Aydın Oba Mobilya	İzmir Yolu Cd No:182/A, Nilüfer	2896807	4021325	33	9
+Ofisdizayn Büro Mobilyaları	İstanbul Cd, Osmangazi	2906132	4021701	33	9
+Hk Yuvam Mobilya	Kemalpaşa Cd No:49 D:27, Esenyurt	2869167	4102364	33	9
+Büronzi Ofis Mobilyaları	Altay Sk. No:9, Bahçelievler	2882459	4100488	33	9
+Elit Design Mobilya	İnci Sokak 10, Edirne	2877699	4103001	33	9
+EMRE Mobilya Dekorasyon	Manişair Sk. no 6, Selçuklu	3250620	3790673	33	9
+Evmoda Mobilya Masko	Masko mobilya kenti, D:11B Blok No: 2-4, Başakşehir	2879473	4106508	33	9
+Ev Dekor Mobilya	masko mobilyacılar sitesi No:18 A Blok no:24-26, Başakşehir	2880103	4106488	33	9
+Gözde Mobilya Aksesuarlari	Cumhuriyet Sakıp Sabancı Caddesi No:85 D:ükkan:1, Bahçelievler	2885109	4101604	33	9
+Gunesler mobilya bellona	Topçular Sokak 7, Çerkezköy	2799858	4128718	33	9
+Çerkezköy - Tuzluca Mobilya	Beyazsu Sokak 13, Çerkezköy	2799794	4129419	33	9
+Bellona Sevinç Mobilya	58. Bulvar Cd. No:57/A D:l, Zeytinburnu	2890383	4099088	33	9
+Uzay Ofis Mobilya	Esenler Caddesi 39/1A, Bayrampaşa	2890526	4103167	33	9
+Akbüro Ofis Mobilyaları	2364. Sokak 25, Sultangazi	2887757	4110420	33	9
+Turan Spot Mobilya	2858. Sk. no:36, Sultangazi	2888730	4109906	33	4
+Nehir Ofis Mobilyaları	Kağıthane Cd. No:68	2897613	4107488	33	9
+Muğlalı Dağlar Mobilya	Acıpayam Blv. No:95, Pamukkale	2912898	3773286	33	9
+GÜL MobİLya Burdur	Akdeniz Bulvarı 15, Burdur	3028746	3771253	33	9
+Mondi Saray Mobilya	Atatürk Caddesi No: 32, Tefenni	2977783	3730944	33	9
+Akaylar Halı ve Mobilya	Büyük Kumköprü Cd. 15/A, Karatay	3250446	3786208	33	9
+Avonni Mobilya Konya	Barış Cd. No:85, Selçuklu	3249287	3794062	33	9
+Bayam Mobilya Sedir	Osmanlı Sk. No:1, Selçuklu	3251428	3791464	33	9
+Genç Arzum Mobilya	Buhara Mahallesi Barış Caddesi, Kıbrıs Sk. No: 2/A, Selçuklu	3249285	3793821	33	9
+Seyisoğlu Mobilya İstikbal	Aytemiz Petrol Yanı, Musalla Bağları Mh. Belh Cd, Dr. Ali Eğribaş Sk, Selçuklu	3250174	3789539	33	9
+Alfemo Mobilya Eskişehir	Bademliyol Sk. No:6, Tepebaşı	3045815	3979244	33	9
+Bellona Altaş Mobilya	Belediye Evleri Mh. Dr. Sadık Ahmet Blv. Pk:01360 Çukurova/adana	3525412	3704746	33	9
+Almila Mobilya Adana	100. Yıl Mah Doktor Sadık Ahmet Bulvarı, 85144 Sk, Çukurova	3525612	3704110	33	9
+Tufan Mobilya Monoline	E-90. Sokak 68, Aksaray	3400415	3837701	33	9
+Bor Şen Mobilya	D330 No:113, Bor	3457557	3791421	33	4
+Bellona Erikciler Mobilya	Kozan Cad, Yüreğir	3537956	3701307	33	9
+Nur Yapı & Mobilya	Çiçek Caddesi 114A, Yıldırım	2909284	4017327	33	9
+Macit Mobilya Bellona	Altınay Caddesi 20, Altındağ	3290317	3995639	33	9
+Ardıç Mobilya Aksesuar	Dolantı Sk. No:34 D:3, Altındağ	3290362	3995964	33	9
+İmotim Mobilya AVM	Bursa Karayolu 4.km, İnegöl	2945215	4011295	33	9
+Adem Şanlı Mobilya	Bursa Eskişehir Yolu No:11, İnegöl	2940903	4013172	33	9
+Selimoglu Koltuk ve Mobilya	Süleymaniye Mah., Babacan Cad. No:17, İnegöl	2948675	4009324	33	9
+Cadde Stil Mobilya	22, Adnan Kahveci Cd, Çayırova	2937756	4082893	33	9
+Öz Erkan Mobilya	Dalboyu Sk, Altındağ	3289454	3995911	33	9
+Akahşap Mobilya Atölyesi	Çamlıtepe Cd. No:71 D:1, Altındağ	3289563	3996332	33	9
+Nur Hali Mobilya	Bağdat Cad. No:324, Maltepe	2912926	4092791	33	9
+Ben mobilya Aksesuarları	"Nato Yol Cad No: 130/B, Yukarıdudullu, Ümraniye, İstanbul"	2914967	4101211	33	9
+Buğra Mobilya Aksesuar	No: Yukarı Dudullu Mahallesi, Zümrüt Sk. No:15, Ümraniye	2915084	4100812	33	9
+sprambar bahçe mobilyaları	Necip Fazıl Bulvarı Keyap Caddesi J-1 Blok No:140, Ümraniye	2915344	4100438	33	9
+Metaliks Metal Mobilya	Mahallesi, Cam Sk. No: 8 D:12, Ümraniye	2915528	4101060	33	9
+Dekotem Mobilya Aksesuarlari	Nebioğlu Sokak 2, Ümraniye	2915561	4100991	33	9
+Gunyol Ahşap Mobilya	Mecidiye Cd. No:5A, Sultanbeyli	2930239	4095286	33	9
+İstikbal - Mevsim Mobilya	Ankara Samsun Caddesi 239B, Sungurlu	3438463	4016402	33	9
+İstikbal - Mevsim Mobilya	Ankara Samsun Caddesi 239B, Sungurlu	3438155	4016584	33	9
+çam mobilya mondihome	Uğur Mumcu Cd. no:80, Çorum	3495914	4054753	33	9
+Parıldı mobilya sube	164. Sk. No:100, Karasu	3069283	4110360	33	4
+Yüksel Mobilya Devrek	Karaseller Sokak 9, Devrek	3195316	4121976	33	9
+Kelebek Mobilya Mutfak	Atatürk Blv. No:69, Düzce	3116393	4084405	33	9
+Durmazlar Mobilya Sarayı	Düzce	3115802	4084021	33	4
+AHM Mobilya Samsun	Karadeniz Bulvarı 15, Tekkeköy	3641746	4123722	33	9
+Kelebek Mobilya Atakum	Atatürk Bl. No: 88, Atakum	3629784	4132799	33	9
+Monaliza Mobilya Gaziantep	Batıkent Mahallesi Muhsin Yazıcıoğlu Bulvarı Saray Aptartmanı altı, Şehitkamil	3733704	3706923	33	9
+Elbistan Can Mobilya	Akbayır Sokak 15A, Elbistan	3719487	3820133	33	9
+Buel İnegöl mobilya	Altın Kayısı Blv 10/a, Yeşilyurt	3825534	3833760	33	9
+Türkeli Şen Mobilya Ltd. Şti.	Belediye Arkası No: 6, Türkeli	3434273	4194727	33	9
+Bellona - Simge Mobilya	Demokrasi Blv. No:50/B, Batman	4113498	3791792	33	9
+Mürtezaoğlu Mobilya Trabzon	Devlet Karayolu Cd No:90, Yomra	3984266	4096127	33	9
+Hayat Mobilya - İstikbal	Cumhuriyet Cad, Rize	4052822	4102365	33	9
+Bellona Mobilya Mil Mobilya	Atatürk Cd, Çanakkale	2640777	4014034	33	9
+Elit Home Mobilya Kumluca	50. Yıl Cd. No:40, Kumluca	3028531	3636066	33	9
+eNBi Home Mobilya Alanya	Keykubat Blv. 276/A, Alanya	3203342	3654195	33	9
+Ustunogullari Mobilya Satis Magazasi	18. Cd. 82b, Yenişehir	3458406	3680001	33	4
+Özcanlar Mobilya & Beyaz Eşya	142. Cd. 83A D:33300, Akdeniz	3464185	3682292	33	4
+Aliağa Arçelik Atılım Mobilya	İstiklal Cd. No:24/A, Aliağa	2697432	3880311	33	9
+Savran Mobilya & Yapı Dekorasyon	şair, Namık Kemal Cd. No:142 D:A, Aliağa	2706553	3889146	33	9
+Gumus Mobilya Tasarim Ugulama	154. Sk. no 3/ 1 /a, Akhisar	2783774	3891936	33	4
+EFE. Mobilya Süleyman usta	Efe. Mobilya mutfak, Yeşilkent Mah birlik CD, 558. Sk. No:1, Avcılar	2869780	4104105	33	9
+EVDO Spot Mobilya Çerkezköy	Fevzi Paşa Caddesi 21B, Çerkezköy	2799542	4128470	33	9
+Eyup Modesa Mobilyacilar Sitesi	Tunalıgil Sk. 7/ A, Eyüpsultan	2893007	4103603	33	9
+Usta 74 Mimarlık ve Mobilya	Muhittin Üstündağ Cd. NO:63/D, Kadıköy	2904015	4100935		9
+Bellona Bereket Mobilya Gaziosmanpasa	Salih Paşa Cd No: 3/B, Gaziosmanpaşa	2891055	4105471	33	9
+Balcı mobilya cengiz Topel	Cengiz Topel Cd. No: 13 34070, Eyüpsultan	2892841	4108232	33	9
+Kızıloğlu CNC Mobilya Dekorasyon	1005. Sk. No:14, Merkezefendi	2907741	3780139	33	4
+MobilCenter İletişim Teknik Servis	Emir Sadrettin Sk, Selçuklu	3248352	3787058	33	9
+Sinanlı Halı Mobilya Ve Perde	Aziziye Cd. No:49 D:B, Karatay	3250168	3786792	33	9
+Kuyucular MobİLya & Dekorasyon (FabrİKa)	Erbağ Sokak 24, Karatay	3254229	3789732	33	9
+Asude Ahsap Mobilya ve Dizayn	Cihadiye Sokak 35, Selçuklu	3250691	3791372	33	9
+GOLD Ev & Ofis Mobilyaları	Atatürk Blv. No : 63 / 3, Afyonkarahisar	3048455	3878069	33	9
+Durmuşoğulları Düğün Sarayları and Mobilya	İstasyon Cad. No:120, Etimesgut	3265078	3995094		9
+Değişim Mobilya & Hali & Perde	Yunus Emre Camisi Arkası, Karaman	3322102	3718200	33	9
+NRL Home Mobilya Perde	Zübeyde Hanım Cd. No:42, Nevşehir	3473071	3863900	33	9
+İstikbal Siemens BMG Mobilya	Dadaloğlu Kozan Caddesi Üzeri D:No: 372/A, Yüreğir	3536452	3700095	33	9
+Klasik HAKAN LAKE Mobilya	Tezcan Sk. No:38/9, Altındağ	3290985	3995565	33	9
+Özen Mobilya Koltuk Döşeme	Tandoğan Cd. No: 126 A, Pendik	2927853	4089024		9
+BeA Mobilya Döşeme Malzemeleri	18 Mart Cd. No:37 A-B, Ümraniye	2915339	4100819	33	9
+Sanze Mobilya and Interior Design	2. Cd. 251 / A, Ümraniye	2916031	4100633	33	4
+Elif Mobilya Beko AVM	Gün Cd. 10/B, Sultanbeyli	2926954	4096543	33	9
+Divan Mobilya Genel Müdürlük	Yağcılar Köyü, Akyazı	3064145	4068391		9
+Seyir Mobil Genel Müdürlük	Hürriyet Cd. No:42 Kat:2, Derince	2981741	4075604		9
+Yildiz Hamak ve Bahce Mobilyalari	Cumhuriyet mah Atatürk cad, Dilek Sk No:421, Arifiye	3034336	4069870	33	9
+YILDIRIMLAR MOBİLYA ( Alaplı & Kdz.Ereğli )	İlhami Soysal Sokak 5F, Ereğli	3143670	4127063	33	9
+Yildiz MobİLya KarabÜK Merkez	Bayır, Fevzi Çakmak Cd. No:31B, 78030, Karabük	3260981	4119761	33	9
+Akaju Ofis ve Eğitim Mobilyaları	Organize Sanayi Bölgesi No:60, Karadeniz Blv, Tekkeköy	3642239	4124382	33	9
+Sitemo Mobilya Üngüt Şube	Prof. Dr, Prof. Dr. Necmettin Erbakan Blv Vadi Sitesi altı No:230, Onikişubat	3682783	3760019	33	9
+Gezegen X Kent Mobilyaları	1. Organize Sanayi Bölgesi 83105 Nolu Cadde No:7, Gaziantep	3729097	3714277	33	9
+Sivas Çelik Ofis Mobilyaları	Yahya Bey Cd. No:29/A, Sivas	3701939	3974392	33	9
+Bozkurt Mobilya-Merkez Şube	Akpınar Mh. General Abdullah Akdoğan Cad. No:37/B, Elazığ	3922043	3867074	33	9
+Mondi Elazığ Karabulut Mobilya	Doğu garajı üstü eski yimpaş yanı Hazar düğün salonu altındayız, Elazığ	3923596	3866755	33	9
+Reina Home Mobilya ve Dekorasyon	Dede Korkut Cd. Yeni Sanayii Sitesi B blok 2/6, Araklı	4005213	4092515	33	9
+İDAŞ Giresun - Dekor Mobilya	Orhan Yılmaz Cd. No: 69, Giresun	3838574	4091393	33	9
+Isin Pres Yapi Ve MobİLya Malzemelerİ San.	Akbelen Bulvarı 124, Toroslar	3459259	3682887	33	9
+Bambi Yatak - Yarımada Dekor Mobilya	Adliye Cd. No:136, Bodrum	2738420	3705133	33	9
+Öz Yıldız Halı ve Mobilya Mağazaları	Güveçdede Caddesi 125, Milas	2777803	3731686	33	9
+Alaşehir Öncü Möble, Öncü Mobilya	İstasyon, Gümüşpala Cd., 45615, Alaşehir	2851693	3835475	33	9
+Sarıtaşlar Beyaz Eşya Halı ve Mobilya	Mehmet Akif Ersoy Sk. No:13, Kale	2884384	3744084	33	9
+Moba Kokorec Murat Usta Mimaroba	Büyükçekmece	2853604	4100898	3	4
+Mobile Imam and Preacher Middle School	Dr. Nesibe Batıyol Sk. No:2 No:2, Bayrampaşa	2889730	4103763	10	9
+Mobil Oto Quartz Auto Services	Cumhuriyet Blv. No:251, Odunpazarı	3056551	3976132	27	9
+Bellona Afyon Bayii Fatih Mobilya	Gazlıgöl Cd. No: 121 /C, Afyonkarahisar	3054181	3876419	33	9
+Torun İnşaat Mobilya Emlak Şirketi	Sanayi 13. Sk. 17-5, Kaman	3373279	3935917	33	9
+Tuygun Mobilya İmalatı Ve İç Dekorasyon.	Bilecik Sk. No:3, Altındağ	3290512	3995484	33	9
+Kelebek Mobilya - Keçiören Adnan Menderes	Kızlarpınarı Cd. No:160/C, Keçiören	3287376	3999776	33	9
+Oliva Garden Bahce ve Balkon Mobilyalari	Atatürk Bl. No:125 D:2, Tekkeköy	3640828	4123934	33	9
+Semosan Mobilya Insaat Mimarlik Tasimacilik	Ramazan Yıldırım Caddesi 28/A, Dulkadiroğlu	3698887	3754187	33	9
+Ferdore MobİLya FabrİKa SatiŞ MaĞAzasi	SANAYİ BULVARI NO:7, Oğuzeli	3745782	3697886	33	9
+Bellona - Meral Mobilya Ardesen Magaza	Sütçü İmam Sk No:10A, Ardeşen	4099541	4119336	33	9
+Lp Yagmur Plastik Mobilya Ayak ve Aksesuar	Tikveşli Sk, Eyüpsultan	2891803	4103853	33	9
+Kafkas Garden and Bahçe ve Dış Mekan Mobilyaları	Kırkpınar Hasanpaşa Mah. Şehit Cevdet Koç Cad. C Blok C1 No:16, D:4, Sapanca	3023425	4068933	33	9
+Yapı Kredi - Emniyet Caddesi Mobil Şube	413. Sk. No:8, Haliliye	3881231	3717211	12	4
+BMS Mobilya Dekorasyon Sanayi ve Ticaret Limited Sirketi	Atatürk Cd. No:41/B, Sancaktepe	2919709	4100814	33	9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+Deniz Mobilya Profilo ve Ugur Derin Dondurucu Yetkili Bayi	633. Sk. No:6/A, Pamukkale	2909031	3778379	33	4
+ByOguzFurniture Orkun Dekorasyon Mobilya Sanayi ve Ticaret Limited Şirketi	Şen Sk. No:3 / A, Ümraniye	2914852	4101319	33	9
+Mobisera	Aspendos İş Merkezi, Aspendos Blv. 63/B, Muratpaşa	3073921	3688881	33	9
+Mobilya	Atatürk Caddesi 307, Serik	3109040	3691584	33	9
+Mobiled	Sanayi Caddesi 20, Yunusemre	2719440	3827257	33	9
+Mobsu	Cicoz Yolu Cd. No:94, Bayrampaşa	2890462	4105303	33	9
+Mobiliyum	Bursa Eskişehir Yolu, İnegöl	2944366	4011759	19	9
+Klas Mobilya	Mustafa Paşa Cd. No:3, Merzifon	3545794	4086838	33	9
+Sahi Mobilya	Bülent Ecevit Cd. No:35A, Çan	2705015	4002818	33	9
+Kelebek Mobilya	Menderes Cd. No: 170, Buca	2715788	3839121	33	9
+Kelebek Mobilya	Mevlana Blv. No:139 D:86, Çankaya	3281480	3990415	33	9
+Kelebek Mobilya	Sivas Bulvarı 291/1, Kocasinan	3554192	3874070	33	9
+Kelebek Mobilya	400 No'Lu Cad Yükseliş Kuleleri Altı No: 122/123 D:124, Şahinbey	3734594	3701618	33	9
+Esse Mobilya	Osman Kavuncu Blv, Kocasinan	3547176	3872356	33	9
+Yalçın Mobilya	Marmara Cd. No:23, Karapürçek	3053934	4064270	33	9
+A.D.S Mobilya	Ahmet Vefik Paşa Caddesi 24A, Kepez	3066356	3693139	33	9
+Tasarım Mobilya	Toprak Sokak 11, Çermik	3946558	3813811	33	9
+ST Mobilya	taşyaka mahallesi sanayi sitesi, 264. Sk. no 15, Fethiye	2913691	3662506	33	9
+Süren Mobilya	Kördöre Sokak 708/2, Kaş	2942741	3626229	33	9
+Guven Mobilya	Ahşap İşleri No:1, 695. Sk, Kepez	3069427	3690784	33	9
+Doğrusöyler Mobilya	Atatürk Cd. no:313/1, Döşemealtı	3059714	3699858	33	9
+Vizyon Mobilya	Şht. Ömer Halisdemir Blv No:9 D:2A, Ereğli	3142939	4127523	33	9
+Koleksiyon Mobilya	Bahçelievler Mahallesi İstanbul Bulvarı No:2/A, Tekirdag	2746329	4093428	33	9
+Ünal Mobilya	Alparslan Türkeş Cd. No:181/A, Osmaniye	3625353	3706365	33	9
+Ergül Mobilya	Mithatpaşa Cd. no:64, Salihli	2813468	3848415	33	9
+Ergül Mobilya	Doğukent Cd. No: 1/20-21, Mamak	3293173	3988939	33	9
+Õzen Mobilya	Celal Bayar Blv. uzel apt No.8.B, Buldan	2883317	3804732	33	9
+Özen Mobilya	Akçakale	3895224	3671311	33	4
+Yörükoglu Mobilya	Okurcalar Alara Yolu, Alanya	3170585	3664467	4	9
+Gorgulu Mobilya	Alaaddin Keykubat Blv No:25 / A, Alanya	3186527	3659355	33	9
+Polatlar Mobilya	Alparslan Türkeş Blv. NO:356/A, Erdemli	3432077	3661265	33	9
+Classey MobİLya	Vatan Cd. No: 6 DB, Mezitli	3451929	3674401	33	9
+Doğan Mobilya	Yeldeğirmeni Sk. No: 41, Çorlu	2780628	4116060	33	9
+GÖK MobİLya	Manavgat - Antalya Yolu, 102. Sokak No:42 Z01	3139691	3680294	33	9
+Mavi Mobilya	Pınar Cd. No:17/B, Başiskele	2992726	4071036	33	9
+Dizayn Mobilya	Sanayi sitesiTamirciler sok no 16, Babaeski	2710263	4142666	33	9
+Baqlar's Mobilya	H. Okan Merzeci Buvl. Mezitli Sanayi Sitesi Karşısı Saffron 3 Apt.	3453765	3676234	33	9
+Yücel Mobilya	M. Fisunoğlu Caddesi 3. Sokak 15/a, Tokat	3654467	4032365	33	9
+Mondi Mobilya	Lale Cami Yanı 92 Sok, Kırşehir	3416327	3914394	33	9
+Kartal Mobilya	Atatürk Blv. No:120, Didim	2726946	3736850	33	9
+Koclar Mobilya	Özsamey Cad. No:1, Çaycuma	3215573	4141814	33	9
+Safir Mobilya	Dumlupınar Cd No:39, Tarsus	3487878	3691072	33	9

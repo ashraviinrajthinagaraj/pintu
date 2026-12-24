@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_54_76 3_58_82 3_69_73 3_61_73 3_60_79 3_60_75 3_70_73 3_83_75 3_88_79 3_55_75 3_67_79 3_56_73 3_65_79 3_57_81 3_62_82 3_53_79 3_58_81 3_53_78 3_52_77 3_53_77 3_55_82 3_88_75 3_87_75 3_58_72 3_53_83 3_64_73 3_54_75 3_56_74 3_60_81 3_53_76 3_80_75 3_70_84 3_67_72 3_58_80 3_57_82 3_57_80 3_54_74 3_55_77 3_52_79 3_52_80 3_51_80 3_58_75 3_57_73 3_59_81 3_58_77 3_52_78 3_76_81 3_74_74 3_56_82 3_55_79 3_61_77 3_56_80 3_61_79 3_59_80 3_69_81 3_82_77 3_72_72 3_84_74 3_72_73 3_68_72 3_57_76 3_62_73 3_70_74 3_70_77 3_54_81 3_67_81 3_54_77 3_73_73 3_52_81 3_52_82 3_54_82 3_65_80 3_54_80 3_59_78 3_77_75 3_53_82 3_52_83 3_86_76 3_87_77 3_71_72 3_62_81 3_58_73 3_63_73 3_55_74 3_54_73 3_54_83 3_79_81 3_73_82 3_74_81 3_55_73 3_67_82 3_61_75 3_72_82 3_59_72 3_59_73 3_79_78 3_79_79 3_64_72 3_78_77 3_61_72 3_55_78 3_56_75 3_60_72 3_60_76 3_75_82 3_59_74 3_71_80 3_64_83 3_86_77 3_65_73 3_66_72 3_65_72 3_66_73 3_68_73 3_81_74 3_76_73 3_55_80 3_82_79 3_81_77 3_60_82 3_59_76 3_71_73 3_79_82 3_54_78 3_56_76 3_54_79 3_58_74 3_55_81 3_64_75 3_57_78 3_82_82 3_73_75 3_85_80 3_75_81 3_55_83 3_70_81 3_55_76 3_72_74 3_57_77 3_66_74 3_56_77 3_71_82 3_57_75 3_58_76 3_56_78 3_56_79 3_74_82 3_83_77 3_71_83 3_57_79 3_57_74 3_86_81 3_66_79 3_71_77 3_68_83 3_81_75 3_56_83 3_73_80 3_60_80 3_82_74 3_71_74 3_61_74 3_59_75 3_86_79 3_77_74 3_60_74 3_63_74 3_64_74 3_63_75 3_65_75 3_65_74 3_62_75 3_60_77 3_59_77 3_58_78 3_58_79 3_59_79 3_61_76 3_62_76 3_62_77 3_63_78 3_60_78 3_63_76 3_64_76 3_64_79 3_64_78 3_65_76 3_68_75 3_68_74 3_67_74 3_69_74 3_65_83 3_67_75 3_65_77 3_68_76 3_69_75 3_68_77 3_69_77 3_84_76 3_69_76 3_70_76 3_76_74 3_71_76 3_71_75 3_67_78 3_68_78 3_66_78 3_68_79 3_70_79 3_70_78 3_71_79 3_74_73 3_66_83 3_69_79 3_76_76 3_62_80 3_61_80 3_59_82 3_61_81 3_64_80 3_63_80 3_63_79 3_63_81 3_64_81 3_65_81 3_66_80 3_67_80 3_68_80 3_68_81 3_69_80 3_71_81 3_61_82 3_63_82 3_65_82 3_68_82 3_70_82 3_72_76 3_66_82 3_71_71 3_72_71 3_73_72 3_72_75 3_72_78 3_72_80 3_72_81 3_72_77 3_73_74 3_74_75 3_73_78 3_73_81 3_74_79 3_74_80 3_73_79 3_74_78 3_74_76 3_63_83 3_70_83 3_64_82 3_75_73 3_75_74 3_75_76 3_75_77 3_76_78 3_76_77 3_76_75 3_77_77 3_77_76 3_82_75 3_78_76 3_78_75 3_77_73 3_79_74 3_80_74 3_78_79 3_79_77 3_80_78 3_80_77 3_79_76 3_80_76 3_75_79 3_67_83 3_69_83 3_69_82 3_81_76 3_82_76 3_77_81 3_78_81 3_78_80 3_79_80 3_77_82 3_78_82 3_80_79 3_80_80 3_80_81 3_82_80 3_81_82 3_76_80 3_83_74 3_83_76 3_83_78 3_84_75 3_84_77 3_83_80 3_85_78 3_85_77 3_86_78 3_85_74 3_82_81 3_83_82 3_87_76 3_88_76 3_84_82 3_83_81 3_86_82
+Baristocrat	Necati Cumalı Cd. no:37, Urla	2676413	3832257	2	9
+Baracca	Ihlamurdere Cd. No:88/B, Şişli	2900232	4104705	2	9
+Tius Bar	5253. Sk. 11/A, Çeşme	2635809	3831084		4
+Gramofon Bar	194. Sk. No:7, Foça	2675458	3866814		4
+Fok Bar	Aşıklar Cd. 9 B, Foça	2675389	3866969		9
+Sevgi Bar	Marmaris	2823099	3680225		4
+Yesim Bar	Kargı Koyu Datça	2767549	3670046	1	9
+Otuz Bar	Balıkçı Sokak No:14/4, Datça	2768583	3672745		9
+Jazz Bar	Gülpınar Cd. No: 28, Ortaca	2864200	3683573		9
+Barba Saranda	Cumhuriyet Mh No:86/1, Marmaris	2809590	3664486	1	9
+Echo Bar	Liman Sk. No:20, Kaş	2963987	3619873		9
+Buddy's Bar	Cumhuriyet Cd. 41/1, Fethiye	2913338	3657200		9
+Swiss Bar	Barlar Sokağı, Muratpaşa	3069986	3688545		9
+Baces Barber	Şirinyalı Mh. 1544 sk. Celal Bey Apt, no:2/A, Muratpaşa	3073619	3685778	33	9
+Bartelo Cafe	1253. Sk. 13 A, Muratpaşa	3070904	3688694	1	4
+Baron Restaurant	Söğüt Caddesi 13/A, Alanya	3176961	3662120	1	9
+LosAngeles Bar	İzzet Azakoğlu Cd, Alanya	3199927	3654132		9
+Gitarcı Bar	23. Sk, Alanya	3203850	3653761		4
+Avokado Bar	Ahmet Fetgeri Sok. No:29 B, Şişli	2899596	4104849	3	9
+Barut Hemera	Süleyman Demirel Blv. No:1, Manavgat	3138107	3678785	4	9
+Temmuz Bar	Yunus Cd. No:75, Didim	2727938	3735627		9
+Teras Bar	İskele Cd. No:23/A D:2, Bodrum	2729302	3710670		9
+Barlas Sogutma	İzmir-Aydın Cad. No:28 Kısıkköy, Menderes	2720373	3828078		9
+Baris Pastanesi	Yel Değirmeni Cd. No:48, Küçükçekmece	2879851	4101108	33	9
+Barış Klinik	Abdi İpekçi Cd. No:27, Aliağa	2697507	3879343		9
+Promil Bar	Cumhuriyet Blv No:192 D:b, Konak	2714083	3843513		9
+Veli Bar	Banka Sokak 41, Bodrum	2743000	3703297		9
+Barber Huriye	Neyzen Tevfik Caddesi, Gerence Sk. NO:3, Bodrum	2742896	3703601	33	9
+Cycle Bar	Cumhuriyet Caddesi No:39/1, Ula	2832614	3705153		9
+Inter Bar	Ebuziya Cd. No:70, Bakırköy	2887538	4097481		9
+Pubuc Bar	Emirbeyazıt mah No:9 Menteşe, Hekimbaşı Sk	2836386	3721737		9
+BarinaQ Kükürtlü	Oulu Cd. No:19, Osmangazi	2902173	4020975		9
+Baris Bufe	Bağdat Cad. 379/A, Kadıköy	2907470	4096376	3	9
+Amiral Bar	Kazım Koyuncu Çıkmazı Sokak 14, Silivri	2824119	4107428		9
+BARAN ocakbaşi	Turgut Özal Millet Caddesi 83, Fatih	2893785	4101295	1	9
+Barin Hotel	Fevziye Cd. No:7, Fatih	2895680	4101170	4	9
+Salpa Bar	Piri Çavuş Sk. No:3, Kadıköy	2902746	4098905	20	9
+Fil Bar	Moda Cd. No:52, 34710, Kadıköy	2902551	4098722		9
+Barbeku House	Hotel Han, Yerebatan Cd. No:19 No:19, Fatih	2897687	4100929	1	9
+Ritim Bar	Sahne Sokak 20, Beyoğlu	2897709	4103477		9
+Oldies Bar	Süslü Saksı Sokak 14A, Beyoğlu	2898104	4103622		9
+Mektup Bar	İmam Adnan Sk. No:20, Beyoğlu	2898121	4103591		9
+Barker Kırtasiye	N:, Tütüncü Mehmetefendi Cd. No:73, Kadıköy	2906675	4097919	33	9
+Citylights Bar	Asker Ocağı Cd. No:1, Beyoğlu	2898800	4103998		9
+Long Bar	Zorlu Center - Shopping Mall, Vadi Caddesi, Beşiktaş	2901819	4106635		9
+Barock Bar	Maslak Mah. Ahi Evran Cad. 42 Maslak 6, D:94, Sarıyer	2902085	4111332		9
+Barceló Cappadocia	17 Nevşehir Cad, Ortahisar	3485581	3862901	4	9
+Barbun Balık	Azerbaycan Cd. No:108 D:C, Çankaya	3282912	3992123	1	9
+Barbayani Restaurant	Ayyıldız Cd. No:35, Adalar	2910034	4087807	1	9
+Barınak Balıkcısı	Rumeli Feneri, Sarıyer	2911275	4123407	1	9
+Baran Center	1604. Sokak 3, Yenimahalle	3273682	3996694	1	9
+Barutcuoglu Avm	Yalçın Cd. Barutçuoğlu Alışveriş Merkezi D:5, Kastamonu	3377943	4138264	19	9
+BarSam Teknoloji	Hasanlı Cd. No:17/B, Çarşamba	3671843	4119714	33	9
+Bartın Belediyesi	Elmalık Sokak 1, Bartın	3232987	4162698		9
+Retro Cafe Bar	GESTAŞ KARŞISI, İSKELE MEYDANI NO:1, Lapseki	2668458	4034755		9
+Miço Cafe and Bar	Reha Midilli Cd. No:50, Foça	2675504	3866941		9
+Avlu124 Coffee Bar	No:124, Ayvacık	2645701	3953852	2	4
+Helles Cafe and Bar	Kayserili Ahmet Paşa Cd. No:23, Çanakkale	2640428	4015120	2	9
+Dada Kamp Bar	Sokakağzı Mevki, Ayvacık	2620771	3946517		9
+Whynot Cafe and Bar	Barbaros Cd. No:183, Marmaris	2827555	3685211		9
+Bamboo Bar & Lounge	Çarşı Yolu Cd. 47/9, Fethiye	2894058	3675470		9
+Deep Blue Bar	27 Hamam Sokak, Paspatur, Fethiye	2910794	3662114		9
+Barracuda Restaurant Hisaronu	Fethiye Cad, 127. Sk. No:2	2914077	3656949	1	9
+K Bar & Gastrolounge	Atatürk Cd. No:49, Fethiye	2915397	3658009		9
+Tonic Bar ve Mutfak	Ata Cd. No:7, Fethiye	2913437	3657155		9
+La Fallez Kitchen and Bar	Tarık Akıltopu Cd. No:1/3, Muratpaşa	3067152	3688432	1	9
+Kalamaki Restaurant ve Bar	Hasan Altan Cd No47/A, Kaş	2941580	3626307	1	9
+Mini Bar Kalkan	Mustafa Kocakaya Cd, Kaş	2941515	3626475		9
+Medusa Bar & Camping	Kaş	2931834	3627500		4
+Hollywood Bar Kemer	Deniz Caddesi 1, Kemer	3056411	3660531		9
+Baraka House Çıralı	Çıralı Yolu, Kemer	3047821	3640675	4	9
+Barınaklar AKD KIDS	2010. Sk. No:1/1, Muratpaşa	3076363	3685081	10	4
+Hatay Baris Döner	Serik Cd. 22/1, Aksu	3081753	3693699	1	9
+Harbour Kitchen and Bar	Meydan, Kızılkule Yanı, Alanya	3199877	3653656	1	9
+Berlin Cafe & Bar	Selanik Cd No:67/A, Çankaya	3285828	3991632		9
+The King's Kitchen & Bar	Mahallesi, Hasan Akçalıoğlu Cd. 21/D, Alanya	3200988	3654741	1	9
+Barbaros Ilkogretim Okulu	1. Çınar Cd. No:5, Osmangazi	2906642	4019711	10	9
+Barut B Suites	Evrenseki Mah, Turizm yolu/ 24sk No:4, Manavgat	3134369	3680861	4	9
+Sur Grill & Bar	Liman Cd. No:154 D:3 C blok, Manavgat	3138613	3676610	1	9
+Surf Bar restaurant	Sarmaşık Sk. No:18, Manavgat	3139337	3677359		9
+Baron Dental Clinic	M.Erkek Apt2, İnönü (yalı) blv No:6, Manavgat	3139105	3678253	6	9
+Buffalo Steakhouse & Bar	prenses hotel yani, Inönü bulvari, Side Bulvari no: 29, Manavgat	3138922	3678390	1	9
+Kusadası Club Bar	Yıldırım Cd. No:21, Kuşadası	2725803	3785859		9
+Yakamoz Bar Didim	Yalı Caddesi 156, Didim	2727452	3735200		9
+Mavi Kitchen ve Bar	Fener Cd. No:30, Didim	2724734	3737890	1	9
+Barber Kusadasi Ugur	Umut Sk. No:10, Kuşadası	2726114	3786091	33	9
+Nazdrave Cocktail Bar	Prof. Anton Kallinger Caddesi 12, Selçuk	2736588	3794900		9
+Face Lounge Bar	Cemal Bülbül Sokak 24B, Karşıyaka	2709724	3845732		9
+Dante Cafe Bar	Cemal Gürsel Caddesi 35, Karşıyaka	2711165	3844917	2	9
+Mantis Cafe Bar	1464. Sk. No:7A, Konak	2714429	3843846		4
+Baracuda Dart Pub	Oasis Alışveriş Merkezi, Bodrum	2741049	3704102		9
+Barbaros Reserve Bodrum	Otel Residences, Bodrum	2750754	3699039	4	9
+Küba Bistro Bar	Mahallesi, Burgaz Cd 7 Sk No.20, Mudanya	2892728	4035529		9
+Sıla Bar FSM	TARHAN) /1, Fatih Sultan Mehmet Blv. 46 A, Nilüfer	2897864	4022218		9
+Jigger Roof Bar	Fener Kalamış Cd. No:38 D:2, Kadıköy	2904146	4097750	20	9
+Ororo Sushi Bar	Fırıldak Sokak 14, Kadıköy	2902327	4098421	1	9
+Brooklyn Cafe and Bar	Avcılar	2872132	4097110		4
+Belma Barut Ilkokulu	1204. Sk. No:47/1, Esenyurt	2867179	4103579	10	4
+Cro's Rock Bar	Ray Sk. No:2/B, Bakırköy	2887343	4097998		9
+Baran Et Mangal	İmam Niyazi Sk. 4/A, Fatih	2895477	4101745	1	9
+Balkon Restaurant & Bar	Şehbender Sk. No:5 D:M, Beyoğlu	2897394	4102980		9
+Snog Roof & Bar	Galip Dede Cd. No:56 Kat:4, Beyoğlu	2897452	4102655		9
+Amiralto Rooftop Bar	Mustafapaşa Sok. No: 43, Fatih	2897387	4100312	1	9
+Zeytin Kafe Bar	Moda Cd. 30/A, Kadıköy	2902498	4098828		9
+Mathildas Cocktail Bar	Sakız Sk. no:10/A, Kadıköy	2902669	4098833		9
+İlkvapur Cafe Bar	Güneşlibahçe Sokak 52A, Kadıköy	2902372	4098857		9
+Barbera Hotel, Istanbul	Hocapaşa Sokak 17, Fatih	2897822	4101443	4	9
+Barber Fadil in Sirkeci	Hoca Paşa Mahallesi Hüdavendigar Cad, Dervişler Sokağı 6/A, Fatih	2897783	4101387	33	9
+WAYANA Wine Bar	Ferit Tek Sok. 60/B, Kadıköy	2902272	4098132		9
+Vosvos Cafe Bar	Gazeteci Erol Dernek Sok. 11/A, Beyoğlu	2898011	4103395		9
+Monte Roof Bar	Piyalepaşa Bulvarı 5, Beyoğlu	2896671	4103970	1	9
+Barcelo Hotel Istanbul	Abdülhak Hamit Cd. No:25, Beyoğlu	2898354	4104112	4	9
+Naomi Sushi Bar	Mim Kemal Öke Cd. 1 C, Şişli	2899014	4105038	1	9
+Maderia Sushi Bar	Lotus Walk Avm, Halasgargazi Mah. Süleyman Nazif sok, B Blok Sk. 29-35, Şişli	2898893	4105177	1	9
+Summit Bar & Terrace	Saray Caddesi 5, Beşiktaş	2900948	4104704		9
+Barla Hair Design	Ihlamur Yıldız Cd. No:4, Beşiktaş	2900433	4104973	33	9
+Sunday Coffee Bar	Ahmet Fetgeri Sok. 44/B, Şişli	2899475	4104950	2	9
+212 Bar&Restaurant	Renaissance İstanbul Bosphorus Hotel, Barbaros Blv. No:145, Beşiktaş	2901040	4105926		9
+Ukiyo Restaurant and Bar	Büyükdere Cd. No:76, Şişli	2900052	4106524	1	9
+Point Hotel Barbaros	Yıldız Posta Cd. No:29, Şişli	2901056	4106415	4	9
+Sunset Grill & Bar	Kuruçeşme Mahallesi Ulus Park, Yol Sokağı No:2, Beşiktaş	2903314	4106406	1	9
+Olea Bosphorus and The Bar	Muallim Naci Cd. No: 62, Beşiktaş	2903536	4105727		9
+Barbers Club Meram	Fatih Cd. No:120/B BarbersClubMeram	3244984	3787610	33	9
+Fenomen Barbers Konya	Şefik Can Cd. 27/A, Selçuklu	3247400	3788097	33	9
+Kaleiçi Balık Barida	Süleyman Demirel Cd. No:81, Isparta	3054683	3778011	1	9
+Baraka Sanat Cafe	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:38, Gölbaşı	3275825	3983085	2	9
+Barber Hair & Life	Hoşdere Cd. 184/A, Çankaya	3284937	3988541	33	9
+Luigi's Ristorante Bar	Artsy Atakule, Çankaya Caddesi 1	3285612	3988644	1	9
+Bahar Cafe Bar	Meşrutiyet Caddesi, Konur Sok. No:26, Çankaya	3285645	3991728		9
+The Clubhouse Jazz Bar	Sheraton, Çankaya	3286475	3989967		9
+Mr.B Cocktail Bar	Abay Kunanbay Cd. No:8, Çankaya	3286143	3990370		9
+Always Rock Bar	İnkılap Sk. No:5/11, Çankaya	3285588	3992270		9
+Tarzz Bar Büyükada	Çiçekli Yalı Sk. 2C, Adalar	2912996	4087470		9
+Karasahin Barber Shop	İdealtepe Mah.Panorama Sok.Söz Apt.No:10/12 D, Maltepe	2911933	4094207	33	9
+Doubt Kitchen&Bar	Yavuz Sk. No:14, İzmit	2992346	4076251		9
+Barış Dil Akademisi	4 Eski Hamam Sk, Kocaeli	2992335	4076320	10	9
+Baraka Cafe & Bistro	Şht. Erkan Yiğit Cd, Reşadiye	3733941	4039301	2	9
+Helvaci Ali Bartın	Şadırvan Cd. No:34, Bartın	3233779	4163220	33	9
+Baraka Cafe plaj	Diyarbakır karayolu 35. Km Dsi kampı bitişiği, Elazığ	3937792	3849838	2	9
+Sugar Cocktail Bar	Pikola Butik Otel, Yalı Sk No:137 Kat:4, Gülyalı	3798890	4098003		9
+Boş Bardak Restoran	2. Sahil Yolu Cd No:101, Ortahisar	3977865	4099413	1	9
+Niçe Cafe ve Bar	No:3/d, Kazım Karabekir Blv. No:67, İpekyolu	4339325	3849845		9
+Barbaros Hayrettin Paşa İlkokulu	Atatürk Cd. No:212, Çanakkale	2640829	4013788	10	9
+Ayazma Restaurant & Cocktail Bar	Ayazma Mevkii No: 10, Bozcaada	2601047	3981212	1	9
+Villa Dream Restaurant&Bar	Hasan Işık Cd. No:39/B, Marmaris	2826188	3685417	1	9
+Why Not Bar - Marmaris	Siteler mah, kemal seyfettin elgin blv\n, Marmaris	2827568	3685212		9
+Joy Restaurant and Lounge Bar	Göcek mahallesi Camtaş caddesi No:12 D-Marin, Fethiye	2894501	3674892	1	9
+Moments Restaurant and Cocktail Bar	194. Sk. No:4, Fethiye	2913526	3657431	1	4
+Green house garden bar	Stad Cd. No:28, Fethiye	2913637	3657399	1	9
+The Reef Bar Bistro Club	Ata Caddesi No:5 Hisarönü/Fethiye Muğla TR	2913660	3657411		9
+Club Barbarossa Hotel and Villas	Çukurbağ Yarımadası Andifli Mah. Bülent Kalkavan Sok. No:2, Kaş	2959516	3619415	4	9
+Captain Pirate Restaurant Bar	Münir Özkul Liman Cd. No:36, Kemer	3056657	3659977	1	9
+LEON Restaurant & Coctail Bar	Atatürk Cd. NO:46 D:E, Kemer	3056303	3659709	1	9
+Pio Gastro Bar & Bistro	Karanlık Sk. No:9, Muratpaşa	3070613	3688558	1	9
+One love reggae bar	Yeni Acun Sokak 2, Alanya	3197124	3655514		9
+Picasso Cleopatra Restaurant & Bar	Şirinevler Sk. No:12 D:1, Alanya	3198453	3654904	1	9
+D La Plaza Restaurant ve Bar	Hacıhamdioğlu Cd. No:17, Alanya	3198802	3654594	1	9
+Ali Baba Turku Bar	İzzet Azakoğlu Cd, Alanya	3199830	3654075		9
+Vista Restaurant Cafe Bar	Rıhtım Cd. No:30, Alanya	3199892	3654050	1	9
+Pearl Oba Restaurant Bar	Obaçay Cad altı No:6, Alanya	3203558	3653878	1	9
+BıLL Cosby Restaurant Bar	Sahil Caddesi 93/1, Manavgat	3135209	3680946	1	9
+İstanbul Cafe Bar Pizza	Rafet ünal parkı karşısı, Manavgat	3135617	3680612	2	9
+Side Orfoz Restaurant and Bar	Nar, Side mah. Liman Cad, sok No:5, Manavgat	3138525	3676656	1	9
+Dut Restaurant Cafe Bar	Gürler Cad, Altıevler Mahallesi no.54, Narlıdere	2699824	3840623	1	9
+Didim Harabe Cafe Bar	özgürlük caddesi Hisar Mahallesi Küme Evleri no:28, Didim	2725771	3738510		9
+Sandıma Bar Yalıkavak Bodrum	Çarşı Caddesi 76, Bodrum	2729296	3710643		9
+Tinto Wine and Coffee Bar	Uslu Sokak 8, Bodrum	2743364	3703398	2	9
+Back House Rock Bar	İstasyon Blv, Nazilli	2832554	3791438		9
+gönen sanat cafe&bar	Banyolar Caddesi 7, Gönen	2765189	4010964	20	9
+Cadde Restaurant Cafe&Bar	Mithatpaşa Cd. no:40/1, Salihli	2813369	3848367	1	9
+Beydağ Baraj Kır restoran	Baraj yolu, İzmir	2822086	3810391	1	9
+Kuaför Iva Bariş & Fatma	Savaştepe Cd. No:35, Altıeylül	2789408	3962080	33	9
+Cut Labs - Caddebostan Barbershop	Dış Kapı, Bağdat Cad. No:322 No:02, Kadıköy	2906904	4096623	33	9
+Sezer Oğuz Barber’s Club	19. Sokak, Merkezefendi	2903893	3776175	33	9
+Life-Beykent Beylikdüzü Barber	Mimar Sinan Caddesi, Orkide Sk. no7, Beylikdüzü	2862434	4099567	33	9
+Çağrı Restaurant ve Cafe Bar	Aksaray Cd. No:49, Fatih	2895390	4100686	1	9
+Yabanoğlu barkotlu terazi ve sistemleri	Davutpaşa Cd. tim 2 iş merkezi no 187, Zeytinburnu	2891002	4102046		9
+I guru cafe lounge bar	Galata Kulesi Sk. No: 10, Beyoğlu	2897364	4102533	2	9
+Basta Street Food Bar	Sakız Sk. No:1, Kadıköy	2902623	4098779	3	9
+Muutto Anatolian Tapas Bar	Meclis-i Mebusan Cd. No:8, Beyoğlu	2898561	4102698	1	9
+Aşkın Barber Hair Design	Mimarsinan Mahallesi Selam-i Ali Efendi Caddesi, Eser çarşısı No:20/B, Üsküdar	2901741	4102453	33	9
+Champs Sports Bar & Restaurant	25 Abdülhak Hamit Caddesi, Beyoğlu	2898380	4104123	1	9
+Esperi Pub Bar Beşiktaş	Alaybeyi Sokak 14A, Beşiktaş	2900400	4104387		9
+Good Mood Eatery Bar	Konaklar Mah, Selvili Sokağı No 3 D:4, Beşiktaş	2900859	4108561	2	9
+Pecos Brasserie CAFE BAR	Eski Büyükdere Caddesi 13, Sarıyer	2901655	4110861		9
+Sinan Balcı Barber's Club	Kanuni Sultan Süleyman Bulvarı 1g, Çankaya	3271295	3986007	33	9
+Walk in WOK SUSHI BAR	Mithat Saraçoğlu Cd. Lokman Apt D:1/1, Seyhan	3532323	3700096	1	9
+Fat Boys Bar & Cafe	Turgut Ozal Meydani, Nevşehir	3482937	3864293		9
+Angel Cafe Bar Bistro	Cumhuriyet Meydanı Belediye Pasajı No:4-5, İstiklal Cd. No:10, Ürgüp	3491095	3863013		9
+Burger King - Baraj Yolu	Sümer Mah. Bülent Angın Blv, Baraj Yolu No: 87/A, Seyhan	3531478	3702325	3	9
+Fat Boy Bar and Grill	Dumlupınar Blv. No:6, Yenimahalle	3280954	3991383		9
+Amelie's Garden Street Bar	Güneş Sk. 1/A, Çankaya	3285758	3990042		9
+Barakfakih Kasap Et Mangal	GENÇOSMAN CADDESİ 65/E, Kestel	2927678	4023090	1	9
+Tuzla Barış Manço Ortaokulu	Mimar Sinan Mh. İğde Sokak, Tuzla	2936079	4083996	10	9
+Dubara Plus Lounge & Bar	Çekekler Mevkii No:11, Şile	2960947	4117867		9
+Barnievet Veteriner Sağlık Hizmetleri	Eryaman Mh. Dil Devrimi Cd Tusun Apt, D:27/8A, Etimesgut	3261964	3997348	33	9
+Filter Coffee and Espresso Bar	Karabaş Sk. No:6, Serdivan	3035954	4076334	2	9
+Recep Bahçeci Men Barber	Milli Egemenlik Cd. No:37/D, Adapazarı	3039762	4077369	33	9
+VakıfBank Amasra-Bartın Şubesi	Kum Mahallesi Amiral Celal Eyiceoğlu Caddesi No: 6/F-G Amasra /Bartın	3238616	4174752	12	9
+Yapı Kredi Bartın Şubesi	Yukarı Çarşı Cd. No:18, Bartın	3233666	4163447	12	9
+Otel BardakÇI TaŞ Saray	Mustafa Kemal Caddesi 74, Kahta	3861502	3778784	4	9
+Sarıgerme Paradise Restaurant Bar and Cafe	Cumhuriyet Cd No:55/A, Ortaca	2870332	3671326	1	9
+Tiki Roof Top Bar and Restaurant	Çarşı Cd. No:1A, Fethiye	2912348	3654621		9
+Ship Inn Marina Restaurant ve Bar	2 Cadde, Konyaaltı	3060753	3683371	1	9
+Varuna Pansiyon Restaurant & Bar & Cafe	Olympos, Kumluca	3046925	3639127	4	9
+BarbersTown Erkek Kuaförü Isiklar Antalya	barbaros mah. atatürk cad. alioğuz konuk işhanı, no:40 D:110, Muratpaşa	3070850	3688575	33	9
+Sheriff Western Bar&Food Alanya	Açıkalın Sokak, 07400, Güller Pınarı, Alanya, Türkiye	3200370	3654410	1	9
+Olivia Gourmet Restaurant Cafe Bar	Olivia Gourmet Restaurant, Ahmet Tokuş Blv. No:35/D, Alanya	3200628	3654394	1	9
+Kempinski Hotel Barbaros Bay Bodrum	Hacıgiden Cd No: 33/1, Bodrum	2751053	3699278	4	9
+Nilufer Belediyesi Baris Anadolu Lisesi	Gümüşdere Sk. No:1, Nilüfer	2897195	4021343	10	9
+Zurafa No203 Kitchen Cocktail Bar	Bağdat Cad. Marmara Apt No:203/A, Kadıköy	2905558	4097389		9
+Buyuk Londra Hotels Terrace Bar	Meşrutiyet Cd. No:53, Beyoğlu	2897519	4103253	1	9
+Le Fumoir Bar At Ciragan Palace	Çırağan Palace Kempinski Istanbul, Beşiktaş	2901631	4104403	4	9
+Miyabi Sushi ve Japanese Grill Bar	Zeytinoğlu Cad, Yaren Sk. No:6 D:14-15, Beşiktaş	2902638	4108210	1	9
+QNB Finansbank Adana Barkal Şubesi	Yeşiloba Mahallesi Atikop İş Merkezi, D:5. Blok No: 1, Seyhan	3525271	3699286	12	9
+Back House Grunge and Rock Bar	İnkılap Sk. No:5 D:16, Çankaya	3285594	3992292		9
+Loulou Pete and Pete Barber Shop	Kotil Sitesi, Yenişehir Mahallesi Barajyolu Caddesi, Çağlayan Sk., Ataşehir	2914260	4099506	33	9
+Ziraat Bankası Amasra Bartın Şubesi	Mustafa Cengiz Cd. No:8A, Amasra	3238708	4174826	12	9
+Ziraat Bankası Ulus/Bartın Şubesi	Kaldırım Mahallesi Atatürk Caddesi No: 36 A 74600 Ulus Bartın	3263923	4158585	12	9
+Michelin - Barış Otomotiv - Şırnak Euromaster	Küçük Sanayi Sitesi, Şırnak	4244645	3752202	28	9
+Michelin - Baris Ebinc Otomotiv Merkez Euromaster	Çevreyolu Blv No:113/A, Menderes	2713193	3826379	28	9
+Altınşehir Fırını Merkez Şube (Barla Cami)	Altyapı Sitesi, Muammer Aksoy Cd. No:20/15, Nilüfer	2891942	4022594	33	9
+Kadıköy Barış Manço Kültür Merkezi-BMKM	Caferağa, Nailbey Sokak 27, Kadıköy	2902575	4098867		9
+N'EVET İstanbul Rooftop Restaurant & Roof Bar	Tel Sk. 29/1, Beyoğlu	2898159	4103417	1	9
+İdis İşitme Cihazları - Beşiktaş Barbaros Caddesi	Barbaros Bulvarı, Beşiktaş	2900700	4104482	33	9
+Ziraat Bankası Baraj Yolu/Adana Şubesi	Sümer Mahallesi Ş.Yüzbaşı Bülent Angın Bulvari No: 103 A / 1 01000, Adana	3531436	3702512	12	9
+Bartın Halk Eğitimi Merkezi ve ASO Müdürlüğü	Gazhane Cd. No:30 D:A, Bartın	3232911	4163824	10	9
+Miro Mara Butik Hotel&lounge Bar	Eski ihtisas hastanesi yanı, İpek Yolu Cd, Edremit	4328421	3842241	4	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+The Barrels	Gazi Mustafa Kemal Bulvarı 13, Konyaaltı	3063530	3686305		9
+Barrel	Çırpanlı Sk. 4/A, Alanya	3200515	3654427		9
+Barones	Çavuşköy Yanık Köy Yolu Sk. No:6, Menemen	2704845	3864408		9
+Barbisos	Eyüp Sultan Cd. No:52, Kağıthane	2896714	4107818	1	9
+Barkod	Sinanpaşa Köprüsü Sok. No:5, Beşiktaş	2900386	4104306		9
+by Baristo	Medeniyet Blv. No:18, Serdivan	3035789	4076006	2	9
+Baraqah	Karasu Blv. No:13/C, Onikişubat	3686543	3758430		9
+Terrace Bar	131. Sk. No 11, Marmaris	2824010	3683831		4
+Barcode Bar	3047. Sk. No: 1, Çeşme	2630357	3832504	20	4
+Lodos Bar	Nara Yolu Sk No:1, Çanakkale	2640952	4015673		9
+Roof Bar	Tevfik İleri Caddesi 209, Pendik	2927094	4086952		9
+Barbaros muayenehaneler	Atatürk Caddesi 99, Çanakkale	2640820	4013990	6	9
+Barış Kafe	2. Dilek Sk, Nilüfer	2899016	4021399	2	9
+Stone Bar	1445. Sk. 1/A, Konak	2714132	3843562		4
+Ege Barbekü	148. Sk. No:7, Marmaris	2825791	3685458	1	4
+Rumours Bar	Belediyesi, Dalyan, Ortaca	2863898	3683099		9
+Dalyano Bar	Sulungur Cd, Ortaca	2863968	3683168		9
+Kalimera Bar	Terzi Sk, Kaş	2964189	3619980		9
+Queen Bar	Uzun Çarşı Caddesi Gürsoy Sokak No 8, Kaş	2964196	3619944		9
+Fırt Bar	Kaş	2964192	3619897		4
+Cafe Barcelona	Recep Peker Cd. No:3, Muratpaşa	3070966	3688547	2	9
+Mavi Bar	Cumhuriyet Meydanı no:2, Kaş	2964176	3619902		9
+Smile The Barber	Cukurbağlılar Cd No:3, Kaş	2964131	3620091	33	9
+Hideaway Bar	Cumhuriyet Meydanı No:16 D:B, Kaş	2964092	3619953		9
+Bar Rosso	Cumhuriyet Cd. 27a, Fethiye	2913372	3657211		9
+Alfresco Bar	Ata Cd. no : 3, Fethiye	2913605	3657364		9
+Hi5 Bar	Fethiye	2913624	3657350		4
+Flamingo BAR	D400, Alanya	3186515	3658974	1	4
+The Mezzanine Bar	Mustafa Kocakaya Cd, Kaş	2941509	3626487		9
+Baris Pansiyon	Ulupınar Köyü Yolu, Kemer	3047807	3640633	4	9
+Barbaros Ortaokulu	Şehit Mehmet Özel Cad. No:83, Seyhan	3529690	3700145	10	9
+Barış Market	Hilal Sk. No:12, Germencik	2760528	3786797	18	9
+The Rock Bar	Karadayı Sk. No:04, Muratpaşa	3070452	3688578		9
+POLEN Barber	2. İnönü Sk. No:36, Muratpaşa	3070740	3688641	33	9
+Casablanca Bar	3. Sk. No:16, Alanya	3199907	3654137		4
+Barbarossa Hotel	Çetin Özyaran Sk, Erdemli	3414289	3645990	4	9
+Barcın Optik	Alkü Eğitim Araştırma Hastanesi Yanı, Fidanlık Cd. No 88/D, Alanya	3204106	3653962	33	9
+Pepes Bar	Barbaros Cd, Alanya	3209986	3648494		9
+Hotel Bariscan	Mehmet Gürkan Sk, Alanya	3208991	3649496	4	9
+Capito Bar	34324. Sk, Mezitli	3454494	3674564	2	4
+Bedy's Bar	Palmiye mh. Koluman plaza Kat:2, Yenişehir	3460821	3678234		9
+Baranlar Hotel	5250. Sk. 13 A, Akdeniz	3462891	3680050	4	4
+Anatolia.shisha_bar	Evrenseki Mahallesi 21.Sokak B blok, Manavgat	3134103	3681124		9
+Bardo Gelato	no:5/A Yalı Mahallesi, Cemal Gürsel Blv. no:5/A, Manavgat	3139892	3677959	2	9
+Şişci barış	Şelale Caddesi 13, Manavgat	3144524	3678753	1	9
+Baris Teknomarket	İbrahim Sözen Cd. no:33 z-02, Manavgat	3145119	3678786	33	9
+Bar 10	Alpaslan Cd. 3 Merkez, Giresun	3838457	4091713		9
+Barınak Cafe	Bostanlı, Karşıyaka	2708187	3846684	2	9
+No8bardidim	403. Sokak, Didim	2727449	3735330		9
+Eflatun Bar	Yalı Cd. No:176, Didim	2727482	3735022		9
+Barış Midye	Yalı Cd, Didim	2727453	3735204	1	9
+Casper Bar	Didim	2725884	3737062	2	4
+Barbun Restoran	37. Sokak, Akdeniz Cd. No: 1, 48450, Akdeniz Cd. No: 1, Bodrum	2738846	3711961	1	9
+Hangover Bar	Ayaz Cd, Bodrum	2740501	3703197		9
+Harman Bar	Menderes Cd. No:78, Buca	2716545	3839013		9
+Baran Amabalaj San ve Tic A.Ş.	10002. Sokak 5, Çiğli	2704562	3848547	33	9
+Alesta Bar	Ağalar Caddesi 4A, Torbalı	2736308	3815004		9
+Baraka Meyhane	Cemal Gürsel Cd. No:75/1c, Karşıyaka	2709803	3845707	1	9
+Dinosaur Bar	1469. Sk. No:86, Konak	2714592	3843909		4
+Kaos Bar	Lik Plak, Kıbrıs Şehitleri Caddesi 107, Konak	2714306	3843760		9
+Baro Bahçe	Hacı Muhittin Sokak 40, Beykoz	2906830	4110116	1	9
+Fragman Bar	Küçükpark, Süvari Cd. 74 D, Bornova	2721161	3846020		9
+Guff Bar	161. Sk. No:10/C, Bornova	2721404	3846066		4
+Moonlight Bar	Dr. Alim Bey Cd, Bodrum	2743350	3703338		9
+Kavalye Bar	Cumhuriyet Cd. No:70 D:1, Bodrum	2743431	3703334		9
+Barbaros Yachting	Neyzen Tevfik Cad, Saray Sk. No:4, Bodrum	2742387	3703671		9
+Trend Barber	Cafer Paşa Cd. 43 a, Bodrum	2741496	3703524	33	9
+Barış İletişim	İhsaniye Mahallesi Kazımkarabekir Cad Şatoplaza 48/H, Selçuklu	3248374	3787070	33	9
+Tico's Bar	türkocağı sok, Milas	2778090	3731539	20	9
+Barış Optik	Efeler	2784316	3784645	33	4
+Çatı Bar	Bahabey Cd. 48 B, Çorum	3496607	4054795		9
+Boss Barber	BOSS BARBER, Dumlupınar mah, Atatürk Blv. kapı no :15 A iç kapı no:1, Nilüfer	2884366	4022718	33	9
+Pinar Barber	1510. Sokak 40, Bandırma	2798976	4034377	33	9
+My Barber	Osmaniye Cd. No:53, İlkadım	3633152	4128635	33	9
+Hasır Bar	Kaşif Acar Cd, Bandırma	2797094	4035518		9
+Baran Motel	Belediyesi, Koç Sk, Marmara	2749721	4050804	4	9
+Olympos Bar	Çekirge Cd. No:81, Osmangazi	2903803	4019688		9
+Ka Bar	Çekirge Cd. No:59, Osmangazi	2904281	4019331		9
+Barina Homewear	Bayathane Cd. No:3, Osmangazi	2906657	4018543	33	9
+Barış Büfe	Bağdat Cad. No: 211, Kadıköy	2905689	4097325	1	9
+Yerfistigi Bar	Caddebostan İskele Sk. No:23, Kadıköy	2906561	4096431		9
+Tekirdag Barosu	Büşra Sk. No:16, Süleymanpaşa	2756907	4098257		9
+Zateroglu barber	Talatpaşa Cd 28/A, Bahçelievler	2886631	4100208	33	9
+Komurluk Bar	Veliköy, Çerkezköy	2794123	4125985		9
+Essa Barber	Terrace Garden, Şelale Cd. D:15, Başakşehir	2868218	4107279	33	9
+Baran Ocakbaşı	Adnan Kahveci Blv. No:19, Güngören	2887244	4100688	1	9
+Marangoz Bar	Ünlüsoy Cd. No:20, Büyükçekmece	2854384	4099814		9
+Global Barter A.S.	Esenler	2886441	4106843		4
+Barbaros Yoğurtçusu	Akşemsettin Cd. No:9, Fatih	2894312	4102119	33	9
+Barba Vasilis	Abdülezelpaşa Cd. no:97, Fatih	2895300	4102867	1	9
+Bara La Afrika	Asmalı Mescit Caddesi 28A, Beyoğlu	2897398	4103044		9
+Lala Bar	Sofyalı Sk. No:12, Beyoğlu	2897437	4102950		9
+45 Bar	Miralay Nazım Sk. No:19/A, Kadıköy	2902793	4098779		9
+Çivi Bar	Arayıcıbaşı Sk. No:2, Kadıköy	2902694	4098772		9
+Karga Bar	Kadife Sokak 16, Kadıköy	2902657	4098660		9
+Zincir Bar	Kadife Sk. No:5, Kadıköy	2902688	4098707		9
+Bardan Adam	Barlar Sokağı, Reks Sinemasının bulunduğu, Kadife Sk. No:7, Kadıköy	2902688	4098705		9
+Topside Bar	Kemankeş Cd. No:34, Beyoğlu	2897792	4102301		9
+Barber Emrah	Kazancı Yokuşu, Ufak Sk. 3/a, Beyoğlu	2898684	4103412	33	9
+Baran MuhendİSlİK	Demirciler 3. Cadde 1, Zeytinburnu	2890167	4100652		9
+stüdyo barbar	Huzur Sk. 6A Apt. B Blk, Şişli	2898449	4106092		9
+Baruthane Pilavcısı	Salihefendi Sk. No:1, Beşiktaş	2900666	4104355	1	9
+Galeri Baraz	Kurtuluş Cd. No:141, Şişli	2898062	4104800	21	9
+Zihni Bar	Vali Konağı Cd. No:39, Şişli	2898943	4105038		9
+Kilit Bar	Bostancı Veli Sokak 4A, Beşiktaş	2900708	4104636		9
+barrio. Topağacı	Poyracık Sok. No:45 D:7, Şişli	2899521	4105268		9
+Istanbul Bariatrics	Fulya Mahallesi Yeşilçimen Sokak Polat Towerside Doktorlar Merkezi, Şişli	2899950	4105639	6	9
+Barbaros Plaza	Emirhan Cd. No:113, Beşiktaş	2900798	4105876		9
+Marble Bar	Büyükdere Cd. 76 B, Şişli	2900089	4106496		9
+Le Baron	Koru Sk. No:2, Beşiktaş	2901816	4106562	1	9
+Scatola Bar	Arnavutköy Kuruçeşme Caddesi 21, Beşiktaş	2903668	4106032		9
+Barni At Çiftliği	Bülent Ecevit Caddesi 34/2, Tire	3019885	3769441	1	9
+Piyatto Bar	Selvili Sokağı No: 3/A, Beşiktaş	2900861	4108554		9
+Bebek Bar	Cevdet Paşa Cd. No:32, Beşiktaş	2904403	4107776		9
+Barış PC-E	Altınbaşak Çk. no: 1/A, Sarıyer	2905083	4117335	33	9
+Barbaros İlkokulu	30 Ağustos Sk. Pk:42040, Selçuklu	3248172	3787182	10	9
+Barbaros İlkokulu	9. Sokak, Donanma Cd, Gölcük	2981359	4071759	10	9
+Barida Hotels	102. Cadde 125, Isparta	3054678	3778023	4	9
+Baranok Machine	KOSGEB Cd. No:52, Karatay	3253235	3792198	33	9
+Karnaval Barikat	Eker Sk, Tepebaşı	3050732	3978254	1	9
+Cuba Bar	Bayramyeri Sk. No:10, Tepebaşı	3051476	3977954		9
+Burak Barbers	Dere, 652. Sk. 2/C 68100 Aksaray Merkez/Aksaray Dere, 652. Sk. 2/C	3402702	3837437	33	9
+Salon Barbers	Toros Cd. No:21, Seyhan	3532986	3700201	33	9
+Nagihan Barber	Kızılırmak Ufuk Ünv. Cd., Çukurambar Ambrosıa Çarşışı, D:18/25, Çankaya	3280766	3990727	33	9
+Türkiye Barolar Birliği	Av. Özdemir Özok Sokak 8, Çankaya	3281994	3989886		9
+Bar Honda	2500. Cd. No:26, Etimesgut	3271830	3994163	27	4
+Dunna And Barba	KARŞIBAĞ KÜME EVLER NO: 85, Avanos İlçe Merkezi	3487158	3872155	1	9
+SachaS Barber	Şht. Yavuz Oğuz Sk. 2/A, Çankaya	3282276	3992876	33	9
+Houston Barber	Tunalı Hilmi Cd. No:90 D:6, Çankaya	3286042	3990512	33	9
+indigo Barber	Büklüm Cd No:57 D:No:B, Çankaya	3286086	3990815	33	9
+Telwe Bar	İnkılap Sk. No:6 D:C, Çankaya	3285582	3992246		9
+Valley Bar	İnkılap Sk. No:3 D:1, Çankaya	3285595	3992286		9
+Nefes Bar	Nefes Bar, Sakarya Cd. No:25, Çankaya	3285821	3992280		9
+Bartum Tost	Hükümet Cd. No:18, Orhangazi	2930809	4049112	1	9
+Albüm Bar	Filistin Cd. No:51, Çankaya	3287330	3989676		9
+Oben Barber	Prof. Dr. Ali Nihat Tarlan Cd 55/A, Kadıköy	2909825	4095862	33	9
+Bostancı Barbayani	Yazmacı Tahir Sk. 55A, Kadıköy	2909412	4095329	1	9
+Barba Pilates	Barbaros Mah.Menekşe Sok.Teknik Yapı Deluxia Suites No:3 Kat:-1, Ataşehir	2910216	4099378	24	9
+Cocktail Bar	Üsküdar Caddesi 68, Şile	2961012	4117652		9
+Imaj Barber	💈İmaj barber İzmit çınarlı camii yanı Karadeniz fırın karşısı, İnönü	2993384	4076682	33	9
+Vidimo Bar	Cumhuriyet Caddesi, Yavuz Sk. no:7/3, İzmit	2992345	4076234		9
+Birader Bar	Cumhuriyet Cd. No;134, Turhal	3608152	4038734		9
+Barak Elektrik	Recep Tayyip Erdoğan Blv. no:43/A, Dulkadiroğlu	3694769	3756834	33	9
+Şanzalize Bar	Suburcu Cd, Şahinbey	3738094	3706339		9
+BarberShop Feyyazcanpolat	Mehmetçik Sokak 5, Elazığ	3922045	3867632	33	9
+Ordu Barosu	Atatürk Blv. No: 515, Altınordu	3793120	4097535		9
+Barabut Pide	Tirebolu	3881384	4100764	1	4
+Erzurum Barosu	Yeni Yönetim Cad. Adliye Sarayı, Yakutiye	4126277	3990441		9
+Tramplen Cafe&Bar	📍Hocahamza Mahallesi Orduevi Altı Sahil Yolu Sokak No:35, Gelibolu	2667884	4041452	2	9
+Nook Cocktail Bar	2000. Sk. No:36, Çeşme	2637342	3828260		4
+Alaçatı Barbarossa Hotel	5011. Sk. no:34, Çeşme	2634894	3829942	4	4
+Yakamoz Cafe and Bar	İskele Sk, Kaş	2941496	3626229	2	9
+Keyif Bar Foça	Küçükdeniz Pansiyon, Aşıklar Caddesi 3, Foça	2675488	3866901		9
+Barbaros Köy Evi	Urla	2658029	3832378	1	4
+The LOCAL cafe&bar	Mustafa Kemal Cd. no. 29, Çeşme	2647816	3838179		9
+Barba Yorgo Tavernası	Tepeköy Yolu, Gökçeada	2583414	4019206	1	9
+Hangover Cafe Bar	Gazi Blv. No:32/A, Çanakkale	2640698	4015262		9
+Assos Barbarossa Hotel	Kadırga Koyu, Ayvacık	2637021	3949126	4	9
+Defne Cafe Bar	Can Yücel Sk. No:13/2 D:B, Konak	2714237	3843692	2	9
+Sant Bistro Bar	Barbaros Caddesi 28, Edremit	2674734	3956646	2	9
+Rio Beach Bar	Sarımsaklı Plajı, Fatih bulvarı, Ayvalık	2667177	3926768		9
+Papas Cafe Bar	Orhaniye Cd. No:19, Edirne	2655222	4167500		9
+Paris Berkan barbershop	Şair Fuzuli Sk. No:8 D:12, Edirne	2655387	4167535	33	9
+Vesper Cocktail Bar	8. Sk. No:29/Z2, Marmaris	2824826	3677486		4
+Kaktüs Bar - İçmeler	Cumhuriyet Caddesi 11a, Marmaris	2823008	3680115		9
+Roxy's Show Bar	B&B Hotel) Sehit Polis Memuru Mehmet Cetin Caddesi No:22, Barbaros, Marmaris	2824314	3682908		9
+Blackpool Bar, Marmaris	yunus Nadi caddesi no 32. Armutalan, Marmaris	2825362	3685423		9
+Tiger Baracuda Bar	Barbaros Caddesi 151, Marmaris	2827569	3685165		9
+Marmaris Lord Bar	39. Sk. No: 118, Marmaris	2827576	3685291		4
+Sky Bar Cafe	Marmaris	2827621	3685286		4
+You2 Restaurant Bar	Şht. merkez mah.no 24c, Şht. Ahmet Benler Cd, Marmaris	2824893	3684922	1	9

@@ -1,0 +1,401 @@
+#3_53_81 3_84_77 3_52_76 3_53_80 3_57_82 3_53_76 3_61_79 3_70_74 3_62_81 3_63_81 3_53_77 3_60_75 3_65_75 3_65_79 3_52_80 3_51_80 3_53_79 3_54_77 3_59_81 3_53_78 3_59_82 3_65_82 3_52_79 3_71_81 3_52_78 3_52_81 3_58_81 3_58_82 3_59_80 3_60_81 3_54_75 3_53_83 3_64_75 3_53_82 3_57_75 3_69_82 3_54_76 3_73_76 3_52_83 3_64_81 3_72_82 3_73_75 3_73_81 3_65_80 3_56_73 3_74_74 3_64_83 3_82_76 3_68_73 3_55_73 3_77_74 3_57_73 3_59_72 3_60_72 3_59_73 3_61_73 3_72_80 3_58_73 3_57_80 3_57_77 3_59_78 3_57_81 3_58_75 3_72_73 3_69_73 3_58_72 3_60_73 3_63_75 3_62_73 3_70_73 3_60_77 3_54_74 3_80_75 3_69_81 3_55_78 3_56_75 3_76_76 3_54_82 3_63_82 3_61_74 3_79_81 3_82_75 3_69_75 3_78_77 3_63_73 3_64_72 3_66_72 3_64_73 3_65_73 3_65_72 3_67_72 3_56_82 3_71_77 3_68_72 3_66_73 3_61_82 3_83_78 3_82_82 3_67_82 3_55_75 3_61_75 3_86_78 3_58_80 3_54_79 3_62_82 3_54_83 3_82_79 3_58_77 3_71_73 3_82_74 3_72_74 3_54_80 3_54_81 3_73_72 3_54_78 3_73_74 3_55_74 3_55_76 3_56_74 3_55_77 3_57_76 3_85_78 3_56_76 3_55_80 3_55_83 3_55_79 3_56_77 3_57_78 3_60_79 3_74_79 3_69_77 3_56_78 3_56_79 3_62_76 3_83_75 3_61_77 3_56_80 3_55_81 3_57_79 3_57_74 3_80_77 3_55_82 3_70_83 3_69_79 3_70_82 3_88_79 3_58_74 3_75_74 3_68_76 3_59_76 3_78_81 3_67_79 3_75_81 3_83_77 3_73_82 3_79_82 3_81_82 3_86_77 3_78_79 3_58_79 3_70_77 3_76_81 3_73_80 3_84_76 3_60_82 3_59_74 3_59_75 3_63_80 3_60_74 3_62_75 3_63_74 3_62_74 3_82_77 3_64_74 3_65_74 3_81_74 3_76_80 3_71_76 3_58_76 3_60_76 3_58_78 3_66_80 3_74_80 3_59_79 3_62_79 3_71_82 3_67_75 3_62_78 3_63_79 3_63_77 3_60_78 3_63_76 3_64_76 3_64_79 3_64_78 3_65_76 3_66_74 3_68_75 3_68_74 3_69_74 3_66_76 3_69_76 3_70_76 3_71_74 3_68_77 3_67_77 3_68_78 3_66_78 3_67_78 3_68_79 3_70_79 3_70_78 3_71_79 3_71_78 3_66_79 3_72_71 3_60_80 3_61_81 3_61_80 3_62_80 3_64_80 3_67_81 3_68_81 3_65_81 3_68_82 3_70_80 3_66_82 3_71_72 3_72_72 3_70_81 3_74_73 3_72_81 3_69_83 3_74_82 3_72_75 3_72_77 3_72_76 3_72_78 3_71_83 3_73_73 3_74_75 3_81_77 3_73_78 3_74_81 3_73_79 3_74_76 3_74_77 3_68_83 3_64_82 3_75_73 3_76_73 3_75_76 3_76_75 3_77_77 3_77_75 3_76_74 3_77_73 3_78_75 3_80_74 3_79_77 3_81_75 3_75_79 3_75_80 3_66_83 3_67_83 3_70_84 3_81_79 3_81_76 3_78_80 3_77_80 3_77_81 3_77_82 3_79_80 3_78_82 3_75_82 3_80_80 3_80_81 3_84_75 3_88_75 3_84_74 3_83_80 3_85_80 3_85_77 3_86_79 3_87_77 3_88_78 3_86_75 3_85_75 3_85_74 3_86_76 3_83_81 3_85_81 3_86_81 3_84_81 3_83_82 3_84_82 3_88_74
+Beyaz Fırın	Operatör Cemil Topuzlu Cd. No:21, Kadıköy	2905017	4097283	33	9
+Beyaz Fırın	Yener Sk. No:9, Kadıköy	2907053	4096412	33	9
+Beyaz Fırın	Büyükdere Cd. No:185, Şişli	2901133	4107844	33	9
+Beyaz Fırın	Plaj Yolu Sk. No:18 D:18, Kadıköy	2908036	4095679	33	9
+Beyond Hotel	Kızılay Cd. No:5, Konak	2713624	3842971	4	9
+Beyaz Saray	Hakimiyeti Milliye Cd. No:22, Üsküdar	2901552	4102415	1	9
+Beyaz Saray	yolu 3km, Çorum	3499170	4057197		9
+Beyoğlu Cafe	Hatay Sk. no:24/1, Çankaya	3285870	3991715	2	9
+Adalya Beyond	22. Sokak, Manavgat	3133837	3680913	4	9
+Beyturan Lokanta	1. Cd, Menderes	2719670	3827558	1	4
+Beyzade Sofrasi	Cumhuriyet mah İnönü Caddesi, sevgi yolu 9/b, Şarköy	2711848	4061098	1	9
+Beylerbeyi Meyhane	Can Yücel Sk. No:16, Konak	2714237	3843674	1	9
+Beyzade Ocakbasi	Esat Cd. No:28 D:F, Çankaya	3285912	3991313	1	9
+Beykapı Kebap	Kükürtlü Cd. No:30, Osmangazi	2902563	4020543	1	9
+Bey Moto	Mithatpaşa Cd. Maki Evleri Sitesi No:31, Nilüfer	2894255	4022133	33	9
+Beyzade Konakları	No:, Eflani Sk. No:9, Safranbolu	3269782	4124554	4	9
+Tor Beylikdüzü	Barış Cd. NO:14, Beylikdüzü	2867770	4099062	4	9
+Beylik İşkembe	Ali Çebi Cd. Keleşoğlu Plaza D:06/11, Beylikdüzü	2865941	4100494	1	9
+Beylikdüzü Migros	Sakarya Caddesi 1 Barış Mahallesi, Beylikdüzü	2865698	4100864	19	9
+Beylerbeyi Profiterol	Beylerbeyi Kavşağı No:4, Üsküdar	2904407	4104393	2	9
+Köşebaşı Beylikdüzü	Hürriyet Blv. Skyport Residence D:1/22, Beylikdüzü	2866043	4100792	1	9
+Bauhaus Beylikdüzü	Sultan Ahmet Cd No:2, Esenyurt	2865708	4101145	33	9
+Dünyagöz Beylikdüzü	Kaya Millenium, Şimşek Sokak 2, Büyükçekmece	2862773	4101898	6	9
+By Beyran Org	Barbaros Hayrettin Paşa, Nazım Hikmet Bulvarı, 1997. Sk. Story, Esenyurt	2864535	4101656	1	9
+Beylikdüzü Konfor	Barbaros Hayrettin Paşa Mh., 1992 sok., No:14 (E5 yanyol) Esenyurt	2864085	4101604	33	9
+PizzaLazza - Beykoop	Şehitler Cd. No:13, Esenyurt	2864793	4101595	1	9
+Beylicium Avm	E-5 Yanyolu No:22, Beylikdüzü	2864913	4101152	33	9
+Beylikdüzü Belediyesi	Enver Adakan Caddesi 2, Beylikdüzü	2865015	4101136		9
+BEY’den KEBAP	Er Sokak 3, Bahçelievler	2884890	4099627	1	9
+PizzaLazza - Beykent	Yavuz Sultan Selim Blv. Cd No:53, Beylikdüzü	2862605	4099516	1	9
+Beyoglu Ogretmenevi	Meşrutiyet Cd. No:58, Beyoğlu	2897314	4103001	4	9
+Beyoğlu Şaraphanesi	Sofyalı Sk. No:7, Beyoğlu	2897449	4102951	1	9
+Salt Beyoğlu	İstiklal Cd. No:136, Beyoğlu	2897615	4103213	21	9
+Sendeo Beyoğlu	Hüseyinağa Mahallesi Ekrem Tur Sokak No:1A, İstanbul	2897770	4103540	12	9
+Arada Beyrut	Lüleci Hendek Cd. 23a, Beyoğlu	2897815	4102658	1	9
+Beyoğlu İşkur	Gümüşsuyu Mah., Selime Hatun Cami Sokak Abisa İş Merkezi C Blok No:3, Beyoğlu	2898837	4103305		9
+Muaf Beyoğlu	Kurabiye Sk. No:4, Beyoğlu	2898276	4103661		9
+Beymen Brasserie	Harbiye Abdi İpekçi Cad, Bostan Sokak No:23 Daire: 1A, Şişli	2899210	4104958	1	9
+Beymen İstinyePark	İstinyepark AVM, İstinye Bayırı Cd AVM No:476-477-481, Sarıyer	2903067	4110979	33	9
+Beyşehir Belediyesi	40811. Sokak 9, Beyşehir	3172751	3767915		9
+Beyaz Sahne	Süleyman Demirel Cd. No:18 D:22, Pamukkale	2910616	3774970	25	9
+Beykoz Ocakbaşı	Beykoz Ocakbaşı, Bor Yolu No:12, Niğde	3465068	3796238	1	9
+Beysukent Emlak	Angora Blv. No:160, Çankaya	3271534	3988539		9
+Pilavcı Beyi	Barış Manço Cd. No:23, Çankaya	3281822	3990290	1	9
+Siyah Beyaz	Kavaklıdere Sokak 1, Çankaya	3285862	3990068		9
+Beyrut Nostalji	Beşçeşmeler Sk. No:20, Maltepe	2912892	4092145	20	9
+Beyrut Sanat	Rıhtım Cd. No: 21, Maltepe	2912835	4092129	21	9
+Beykoz Belediyesi	Kelle İbrahim Caddesi 43, Beykoz	2909730	4112672		9
+Espressolab Beykoz	Saip Molla Cd. No: 77, Beykoz	2909835	4112393	2	9
+Beyler Garden	Göçbeyli Atayurt Caddesi Hasyurt Sokak 1/B-Pendik/Pendik İstanbul TR	2946150	4096706	1	9
+Fikret Bey Konağı	Cumhuriyet Cd. 2.Ara Sk. No:36 Cunda, Ayvalık	2666020	3933351	4	9
+Beyaz Konak Otel	Santral Sokak 1, Şile	2985665	4113754	4	9
+Hüseyin Bey Konağı	Sarıkaya Caddesi No:57, Ayvalık	2668655	3929033	4	9
+1983 Beyoglu Kes	Karaca Apartmanı, Hastane Cd. No:14, Keşan	2663582	4085016	2	9
+Ciğerci Bahri Bey	Kıyık Cd. Havlucular Hanı, Edirne	2655729	4167677	1	9
+Beyaz Konak Evleri	63. Sk. No:39, Datça	2768550	3672258	4	4
+Çiğköfteci Selim Bey	Cemal Yener Tosyalı Cd. No: 39/A, Fatih	2895943	4101441	1	9
+Green Beyza Suites	2051. Sk. No:37, Muratpaşa	3077118	3684887	4	4
+Beyaz Balon Anaokulu	Yalı Blv. No:338, Karşıyaka	2711410	3845134	10	9
+Kar Beyaz Hotel	İnönü Cad. No:35 D:1, Osmangazi	2906876	4018453	4	9
+Espressolab Beylikduzu Makyol	Samsun Cd. No:14/2, Beylikdüzü	2865379	4100499	2	9
+VakıfBank Beylikdüzü Şubesi	Hürriyet Blv. No: 1/42-43, Beylikdüzü	2866048	4100752	12	9
+TEB Beylikdüzü Şubesi	Açelya Cd. No:1, Beylikdüzü	2865982	4100710	12	9
+Kahve Deryası Beylikdüzü	Delta PlazaA, Sultan Ahmet Cd D:3, Esenyurt	2865611	4101180	2	9
+Ramada by Wyndham Beylikduzu	529. Sk. No:2, Esenyurt	2863083	4102055	4	4
+Expoist Hotel Beylikdüzü	Beyzade Cd. No:374, Esenyurt	2863231	4101802	4	9
+American LIFE Beylikdüzü	Barbaros Hayrettin Paşa Mahallesi, 1993. Sk. No:22AD, Esenyurt	2863926	4101734	10	9
+Beylikdüzü British Culture	Çınarpark Rezidans, 1990. Cd. No:2 A Blok No: 8 Dk:1, Esenyurt	2864649	4101490	10	9
+The North Shield BEYKENT	Akyurt Caddesi 3, Büyükçekmece	2862078	4101250		9
+Beykent Veteriner Kliniği	Çankaya Cd, Esenyurt	2863259	4101334	33	9
+Beylikdüzü joker tattoo	Atatürk Bulvarı 43, Beylikdüzü	2864341	4101208	21	9
+Reform Pilates Beylikdüzü	Cumhuriyet Mah. Atatürk Bulv. No:3 BeyCity Çarşı Kat:1 D:98 Medicana, Beylikdüzü	2864287	4101174		9
+Enbey Döner Beykent	Mahallesi, Yavuz Sultan Selim Blv. No:23 D:2, Beylikdüzü	2862618	4100499	1	9
+Beykent Okyanus Koleji	"Okyanus Koleji Beykent Kampüsü, Deniz Aktaş Cad, Beykent", Beylikdüzü	2862883	4099154	10	9
+Hotel Beyaz Saray	Mithatpaşa Cd. No:3, Fatih	2896422	4100896	4	9
+Grand Beyazıt Hotel	Mithatpaşa Caddesi 5, Fatih	2896380	4100822	4	9
+Ziraat Katılım Beyazıt	Mimar Hayrettin Mahallesi Yeniçeriler Cd, Sinekli Medrese Sk. No:2, Fatih	2896667	4100878	12	9
+Hotel Fehmi Bey	Üçler Sk. No:15, Fatih	2897365	4100555	4	9
+Beyaz Fırın Kadıköy	Yasa Cd. No:23, Kadıköy	2902475	4099084	33	9
+Beyoğlu Anadolu Lisesi	Tomtom İstiklal Caddesi, Nur-u Ziya Sok. No:2, Beyoğlu	2897628	4103169	10	9
+Divan Brasserie Beyoğlu	İstiklal Cd. No:181, Beyoğlu	2897628	4103197	1	9
+Beyzas Hotels and Suites	İnönü Mahallesi, Babil Sk. No: 8, Şişli	2898558	4104412	4	9
+Beyzade Künefe & Breakfast	Vardar Blv. No:40, Eyüpsultan	2894220	4107551	2	9
+Mahide Ocakbaşı Beylerbeyi	Beylerbeyi İskele Cd. No:11, Üsküdar	2904506	4104451	1	9
+Murat Beyaz İlkokulu	Nispetiye Mahallesi Ahmet Adnan Saygun Caddesi, Okul Sk. No:4, Beşiktaş	2902777	4107180	10	9
+Beyaz Fırın Etiler	Etiler Nispetiye Caddesi No:82, Nisbetiye Cd No:82 D:82, Beşiktaş	2903170	4107920	33	9
+Çamlık Beyaz Kafe	Çamlık Blv. No:49, Pamukkale	2908546	3775227	2	9
+Beyaz Saray Avm	İstasyon Cd. No:1, Muş	4149644	3874040	33	9
+Beyşehir Eksen Bilgisayar	Hükümet Cd. No:13/B, Beyşehir	3172653	3767826	33	9
+Paris Kuafor Beysupark	S.Saltoğlu Blv, Beysupark Beysupark AVM D:209/36, Çankaya	3270588	3987719	33	9
+Mira Ofis Beytepe	Kanuni Sultan Süleyman Bulvarı, 5387. Cadde Beytepe, Çankaya	3271162	3986185	33	9
+Yusuf Bey House	Pansiyon Sk. NO:4, Nevşehir	3483134	3864449	4	9
+Mahmut Bey Döner	Ankara Cd. Yelken Plaza İş Merkezi No 289/1, Pendik	2929704	4091076	1	9
+Beyrut Nostalji Kartal	Yücel Kültür Merkezi Arkası, Hasan Ali, Özçin Sk. No:26, Kartal	2918945	4088901		9
+NPİSTANBUL Beyin Hastanesi	Ahmet Tevfik İleri Caddesi 18, Ümraniye	2911418	4102882	5	9
+By Kuzu Restaurant Beykoz	Çavuşbaşı Cumhuriyet Cd. No.: 80, Beykoz	2915843	4107327	1	9
+Beypazarı Fatma Teyze	Kuyumcular Sk. no:2, Beypazarı	3191902	4016943	1	9
+Beyaz Ev Ağva	Yakuplu Cd. No:256, Şile	2984884	4112640	4	9
+Urfa Beykonağı Ocakbaşı	Muhsin Yazıcıoğlu Blv. No:9, Serdivan	3036596	4076088	3	9
+Urfa Beykonagı ocakbası	Tersane Cd. No:32/1, Bartın	3233859	4163915	1	9
+Özel Beyhekim Hastanesi	Beyhekim Sk. No:10, Adapazarı	3041382	4076696	5	9
+Beyoğlu Paça Beyran	Şehitkamil	3734937	3707563	1	4
+Beytom Fitness & SPA	Kapuz Cd. No:15, Zonguldak	3179556	4146454	24	9
+Cunda Pur Beyaz Otel	Ayvalık	2666236	3933557	4	4
+Mavi Beyaz Boncuk Kafe	1. Sk. No:3, Edirne	2655184	4167518	2	4
+Beyaz Dünya İş Merkezi	Fener Caddesi 14, Muratpaşa	3076138	3685109	19	9
+Ozgur Bey Spa Hotel	14. Sk. No: 5, Alanya	3203706	3653483	4	4
+Beyaz İnci Diş Kliniği	Gazi Mustafa Kemal Blv. Salih Derkuş Apt No.4, Mezitli	3453605	3675279	6	9
+MOR BEYAZ Güzellik Salonu	Atatürk Blv. No:31/A, Uşak	2940140	3867072	33	9
+Beydağ Baraj Kır restoran	Baraj yolu, İzmir	2822086	3810391	1	9
+Yenİ Beyzade Kebap Salonu	ERTUĞRUL MAH HÜKÜMET CAD, Şükran Sk. NO: 9/A, Süleymanpaşa	2751265	4097755	1	9
+Baycan Beyin Meşhur Kahvesi	Uzunçarşı Cd. Fidan Han NO 40, Osmangazi	2906408	4018493	2	9
+Beyaz Kayalar Balık Restaurant	Altınkum Cd. 1.Km, Mudanya	2893980	4035629	1	9
+Bey Konagi Organizasyon Merkezi	Soğanlı Botanik Parkı D:4/D, Osmangazi	2904023	4021826		9
+Beylikdüzü Marmara Akademi Cimnastik	Akdeniz Cd. NO:8, Beylikdüzü	2865746	4100501	24	9
+TEFALSHOP İstanbul - Beylikdüzü Migros	Sakarya Caddesi, Beylikdüzü	2865743	4100740	33	9
+Kanatci Haydar Beylikduzu Skyport	Hürriyet Blv. no:1, Beylikdüzü	2866139	4100760	1	9
+Espressolab Beykent First Avenue	Cumhurıyet Mah. D-100 Karayolu Cad. No: 48/C Daire: 14, Büyükçekmece	2862706	4102040	2	9
+T. C. Beykent Üniverisitesi	Şimşek Sk. No:5, Büyükçekmece	2862694	4101881	11	9
+Pilavcı İslam Usta Beykent	Cumhuriyet Mahallesi Gürpınar Yolu Caddesi No: 18A-19A Dükkan No:, Büyükçekmece	2862859	4101911	2	9
+Akdkids Anaokulu Beylikdüzü Temsilciliği	Çankaya Caddesi 3, Beylikdüzü	2863237	4101344	10	9
+Düş Bilginleri Beylikdüzü Anaokulu	Cumhuriyet Mah. Onur Sok. 12/3 Demir Romance Sitesi Safir Blok, Beylikdüzü	2863595	4101291	10	9
+Beyaz Saray Düğün Salonu	Hasköy	4168322	3868422		4
+Beyaz Pati Veteriner Kliniği	Koşuyolu Cd. No:35, Bakırköy	2888100	4098668	33	9
+Beylikduzu Mehmet Gesoglu Ilkokulu	Leylak Sk. 16 A C Kısım, Beylikdüzü	2864550	4100217	10	9
+Beylikduzu Alfa Veteriner Klinigi	Çamlık Sitesi, Beylikdüzü	2863692	4099783	33	9
+Life-Beykent Beylikdüzü Barber	Mimar Sinan Caddesi, Orkide Sk. no7, Beylikdüzü	2862434	4099567	33	9
+Final Okulları Beylikdüzü Kampüsü	Çalışlar Cd. No:14, Beylikdüzü	2862880	4099126	10	9
+Beyoğlu Belediyesi Evlendirme Dairesi	Bedrettin Mahallesi Okçu musa caddesi no : 2-1 Şişhane, şişhane, Beyoğlu	2897145	4102801		9
+Fuat Bey Palace Hotel	Dönüş Sk. No: 12 D:14, Fatih	2896914	4100371	4	9
+Garanti Beyşehir Sube Paramatigi	Antalya Cd No:22, Beyşehir	3172559	3767859	12	9
+Beyhekim İmam Hatip Ortaokulu	Büyükşehir Caddesi 38, Selçuklu	3249032	3798355	10	9
+Beyhan Abla 'nın Yeri	Gazi Sk. No: 8 D:1, Gölbaşı	3269500	3980592	1	9
+Esref Bey Ilkogretim Okulu	Atatürk Cd. No:30, Gebze	2943117	4079603	10	9
+Özel Beyhan Gülücük Anaokulu	Gün Sokak 20, Beykoz	2908021	4109768	10	9
+Yapı Kredi Beykoz Şubesi	Fevzi Paşa Cd. No:64A, Beykoz	2908988	4113496	12	9
+Beykoz Pide ve Börek Salonu	Hacı Alibey Sk. No:1, Beykoz	2909264	4113419	1	9
+Binbaşı Necati Bey İlkokulu	Kıbrıs Sk. No:7, Maltepe	2915236	4091803	10	9
+Beyaz Yalı Cafe Restaurant	Oramiral Salim Dervişoğlu Cd. No:62, İzmit	2991959	4076086	1	9
+Ozel Alaiye Beyaz Dis Poliklinigi	Şekerhane Mah. Halimağa Cd. Lale Plaza İş Merkezi No:6, Alanya	3200020	3654538	6	9
+Dimcayi Beyaz Saray Piknik Restaurant	Dimçayı Mevkii, Dim Hes Köprüsü, Alanya	3210721	3654158	1	9
+Acıbadem Beylikdüzü Cerrahi Tıp Merkezi	Zafer Caddesi 2, Beylikdüzü	2865574	4100374	5	9
+İngiliz Akademi Dil Okulları Beylikdüzü	67. Sk. No:9, Beylikdüzü	2866317	4100624	10	4
+Holiday Inn Istanbul - Beylikduzu by IHG	Evliya Çelebi Cd. No:8, Esenyurt	2865289	4101237	4	9
+Garanti BBVA Beykent Ticari Şubesi	Gürpınar Yolu Cd No:6, Büyükçekmece	2862770	4101799	12	9
+Otorapor Beylikdüzü Beykent Oto Ekspertiz	Cumhuriyet Mahallesi D-100 Karayolu Güney Yanyol No:375C, D:1, Büyükçekmece	2863259	4101848	27	9
+Hilton Garden Inn Istanbul Beylikduzu	Barbaros Hayrettin Pasa Mah. 1999Sk. No 9 Esenyurt, Istanbul	2863713	4101784	4	9
+Garanti BBVA Beylikdüzü Meydan Şubesi	Atatürk Blv. 3/C, Beylikdüzü	2864278	4101172	12	9
+Özikizler Künefe Beylikdüzü Beykent Şube	Vista Dört Evleri, Avrupa Cd. D:89LC8, Beylikdüzü	2862410	4100827	33	9
+Beylikdüzü Atatürk Kültür ve Sanat Merkezi	Cumhuriyet Caddesi, Beylikdüzü	2864218	4100193		9
+Beylikdüzü Özel Eğitim ve Rehabilitasyon Merkezi	Doğuş Sk. No:8, Beylikdüzü	2860161	4099217	10	9
+Beylikdüzü Rüzgar Sörfü Spor Kulübü	Sahil, Dalyan Cd. 8/1/1, Beylikdüzü	2859743	4099070		9
+Tarihi Süleymaniye Kurufasülyecisi Beydağı Lokantası	Süleymaniye Camii Karşısı, Prof. Dr. Sıddık Sami Onar Cd. No:23-27, Fatih	2896299	4101562	1	9
+Beyzade Kebap 100. Yil Subesi	85112. Sk. No:87 A, Çukurova	3525217	3704162	1	4
+Beykoz Ağız Ve Diş Sağlığı Merkezi	Vatan Caddesi 32, Beykoz	2909163	4109714	6	9
+Beypazarı Tarihi Taşkıran Konağı Otel	Lale Sk. No:8, Beypazarı	3191703	4016949	4	9
+Beyazpınar Fizik Tedavi ve Rehabilitasyon Merkezi	Ragıp Tüzün Cd. No:118, Yenimahalle	3281364	3996503	24	9
+Düzce Grand Beyaz Saray Otel	Kültür Mahallesi, 781. Sokak, Düzce	3115819	4084693	4	9
+Muhsin Bey Konak Butik Otel	Cumhuriyet Cd. No:44, Safranbolu	3268547	4124863	4	9
+Garanti BBVA Malatya Beydağı Şubesi	Bulv No: 53/B, Yeşilyurt	3827113	3834369	12	9
+Alanya Cemal Bey Apart Otel Konaklama	Navalıoğlu Sk. No:3, Alanya	3200652	3654436	4	9
+Yapı Kredi Bankası Beylikdüzü E-5 Şubesi	Sakarya Cd. No:4, Beylikdüzü	2865667	4100920	12	9
+FRT Saglam Acil Oto Servis Beylikdüzü	Hürriyet Blv. No:90, Beylikdüzü	2866943	4099834	27	9
+ITU ETA Foundation Beykent Doga College	Beykent, Büyükdere Cd. No:12, Beylikdüzü	2863040	4099446	10	9
+Beyzade Ateşbaşı (Kebap Künefe Baklava Kahvaltı)	Salih Omurtak Sk. No: 103, Kadıköy	2903637	4100593	1	9
+Regus - Istanbul, Maslak Beybi Giz Plaza	99 Maslak Meydan Sk, Istanbul	2902053	4110999		9
+Beyaz İnci Ağız ve Diş Sağlığı Grubu	495. Sokak 11, Merkezefendi	2908181	3778202	6	9
+Beyaz Meram Ağız ve Diş Sağlığı Polikliniği	Yeni Meram Cd. No: 33/A	3247102	3786882	6	9
+Sarıyer Beyaz İnci Ağız ve Diş Sağlığı Polikliniği	Şht. Mithat Yılmaz Cd. Kayadibi Sok D:2-3, Sarıyer	2905574	4116794	6	9
+Ozel Beymer Tip Merkezi Fizik Tedavi ve Rehabilitasyon	Devlet Hastanesi Arkası Üst Geçit bitimi, 384/2 No:4/A, Merkezefendi	2907617	3778288	6	9
+Beykoz Konakları Vakfı Ortaokulu ve Imam-Hatip Ortaokulu	Soğuksu Caddesi 24, Beykoz	2910436	4110855	10	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Konya Sağlık Bilimleri Üniversitesi Beyhekim Eğitim ve Araştırma Hastanesi	Devlethane Sokak No:2/C, Selçuklu	3248357	3798866	5	9
+Beymen	Aqua Florya., Yeşilköy Halkalı Caddesi 93, Bakırköy	2879712	4096604	33	9
+Beymen	Erdal Acet Cd. No:1, 01130, Seyhan	3532090	3699945	33	9
+Beymen	Oran, Turan Güneş Blv. Panora AVM No:182, Çankaya	3283188	3984752	33	9
+Beymen	Tahran Cd. No:2, Çankaya	3286245	3990070	33	9
+Beyti	Florya, Orman Sk. No:6-8, Bakırköy	2879386	4097310	1	9
+Beykonagı	Atatürk Cd. No:84, Çiftlikköy	2932497	4066016	1	9
+Beyranistan	Isık Veterıner Klınıgı, 1997. Sokak 3/AA, Esenyurt	2864560	4101641	1	9
+Beyranistan	Çengelköy Mahallesi, Çengelköy Caddesi No:29 D: 2/A, Üsküdar	2905395	4105004	1	9
+Beypazarı	Beypazarı	3191957	4016820	32	4
+BeyazClinic	Menekşe Sk. No:25 Kat:2 D:201, Adapazarı	3039290	4077899	6	9
+Beyaz Fırın	Çeçen Sok. No:25, Üsküdar	2905414	4100159	33	9
+Beyaz Fırın	Vedat Günyol Cd. b blok no:40, Ataşehir	2910980	4098663	33	9
+Beyaz Villas	Gül Sokak, Ortaca	2864463	3682996	4	9
+Beyond Hotel	427. Sk. No1, Konyaaltı	3064018	3686590	4	4
+Beymen Club	Koza Mahallesi Akbatı AVM 1655. Sokak No:6 D:Mağaza, No:128-129, Esenyurt	2866761	4105672	33	9
+Beymen Club	Ataköy Plus Alışveriş Merkezi, Adnan Kahveci Bulvarı 3, Bakırköy	2885068	4097851	33	9
+Beymen Club	Mehmetçik Mahallesi Şehit Doktor Munise Özcan Caddesi Forum Çamlık, Pamukkale	2908974	3775377	33	9
+Beymen Club	Sankopark Avm Sarı Güllük Mah İ 61002. Caddesi No:27, Şehitkamil	3736256	3706333	33	9
+Beyaz Optik	Fevzi Çakmak Mh. Dr. Zeki Acar Cd, Sevda Sk. No: 2/A, Darıca	2940482	4077200	33	9
+Beycik Panaroma	Beycik Köyü, Kemer	3042364	3650389	1	9
+Beyaz Saray	Mete Sk. No:10 D:2, Güngören	2888554	4100360	1	9
+Beyzade Restorant	Eski Edirne Asfaltı Caddesi 254A, Gaziosmanpaşa	2889013	4107149		9
+Beyaz Beach	Bodrum	2737128	3702213	31	4
+Beyoğlu Cafe	Mis Sokak 7, Beyoğlu	2898184	4103577	2	9
+Beyaz Ev	5164. Sk, Seferihisar	2692269	3807077	1	4
+Beykoz Çaycısı	Cemal Gürsel Cd. No:486, Karşıyaka	2709882	3845688	2	9
+Beyaz İletişim	İbrahim Yılmaz Sk. No:14/C, Karşıyaka	2711757	3845740	33	9
+Beykonag Hotel	Altinoluk, Edremit	2683123	3956201	4	9
+Beyazgul Florist	Ziya Gökalp Blv. 9/A, Konak	2714696	3843417	33	9
+Beyzade Ocakbaşı	Adnan Menderes Bulvarı 4, Sokak No:23/A, Çine	2805127	3761987	1	9
+Kırmızı Beyaz	Gönen	2765713	4011056	17	4
+Beykoz Konakları	Acarkent Mah, Beykoz	2912295	4111823	4	9
+Beykapı Kebap	Çamlıca Mah. Lefkoşa Cad. No:76A/E, Nilüfer	2899100	4020297	1	9
+Beyce Turizm	Dr. Sadık Ahmet Cd. No: 390, Osmangazi	2904606	4020283		9
+Beyler Kebap	Beyler kebap, Gümüşçeken Cd. No:3, Osmangazi	2906559	4018343	1	9
+Beyçelik Holding A.Ş.	Kahverengi Cd. No:21, Nilüfer	2894609	4022866		9
+Beylikdüzü Kaymakamlığı	Yakuplu No:, Hürriyet Blv. No:18،, Beylikdüzü	2866781	4099085		9
+Beycezade Restaurant	3. Cd. no:6 Mermerciler Sanayi Sitesi, Beylikdüzü	2866319	4098974	1	9
+Beylerbeyi Profiterol	Tütüncü Mehmetefendi Cd. Yağal Apt. No:115, Kadıköy	2906797	4098129	33	9
+Beylerbeyi Profiterol	Tuncay Artun Cd. 29/A, Sarıyer	2904629	4110446	2	9
+Beylerbeyi Profiterol	Bulgurlu Cd. No:116 D:3, Üsküdar	2907660	4101652	33	9
+RoseBerry Beylikdüzü	Nazım Hikmet Bulvarı 54, Esenyurt	2865322	4101930	2	9
+Beymahall Residence	Şehitler Cd. No:3, Esenyurt	2864439	4101733	4	9
+Centro Beylikdüzü	Alemdağ Caddesi 2, Beylikdüzü	2862704	4101490		9
+RocknRolla Beylikdüzü	Büyükşehir Mah. Cumhutiyet Cad. Ekinoks Avm E1-E2 1 16 Beylikdüzü, Esenyurt	2864364	4101314		9
+RocknRolla Beylikdüzü	Ekinoks, Cumhuriyet Caddesi 1, Beylikdüzü	2864443	4101199		9
+Beylikdüzü Vetcorn	Beycity Çarşı, Atatürk Blv, Beylikdüzü	2864309	4101223	33	9
+Karafırın Beylikdüzü	Cumhuriyet Mahallesi, Atatürk Bulvarı Beycity Avm, 3 C Blok, No:24-25, Beylikdüzü	2864290	4101236	33	9
+Beyfen Koleji	Ergun Sk. No:4 34528, Beylikdüzü	2863372	4100998	10	9
+Beylikdüzü Park	E-5 Yanyolu, Beylikdüzü	2865084	4101066	20	9
+Künefedeyiz Beylikdüzü	Cumhuriyet Mahallesi, Atatürk Bulvarı, Bizim Çarşı No:1 / 7, Beylikdüzü	2864158	4100995	33	9
+Beyza Cafe	Atatürk bulvarı no15 PAü MYO Karşısı, Çivril	2973219	3828473	2	9
+Dr.Ertan Beyatlı	Fevzi Çakmak Bulvarı 34, Kırklareli	2722088	4173397	6	9
+Beylice Otel	Atatürk Cd. no:89, Çerkezköy	2799788	4129240	4	9
+Beyaz Çiftlik	ayvacık yolu kümeevler no 1, Saray	2793700	4147132	1	9
+CAĞ BEYİ	Kazım Karabekir Cd. No:127, Arnavutköy	2872087	4119031	1	9
+Beyda Gıda	Kavaklı, İstanbul Cd. No:15, Beylikdüzü	2863515	4098456	12	9
+BeyazDent Dental	Akkoyunlu Sokak 24B, Fatih	2893875	4101450	6	9
+Beykızı Restoran	Deva Çk. NO:3, Beyoğlu	2897540	4103150	1	9
+Beyzade Fasıl	İstiklal Cd. No:120, Beyoğlu	2897647	4103310	1	9
+The Beyoglu House	Topçekenler Sk. No: 13, Beyoğlu	2897803	4103533	4	9
+OXXO Beyoğlu	Hüseyin Ağa Mh. İstiklal Cad Luvr Apt, Beyoğlu	2897900	4103429	33	9
+Bey Karakoy	Mumhane Cd. 54/A, Beyoğlu	2898051	4102586	33	9
+Mavi Beyoğlu	İstiklal Caddesi 123A, Beyoğlu	2897975	4103447	2	9
+Cafe Beybûn	Nane Sk. No:5, Beyoğlu	2898082	4103590	2	9
+Vernon Beyoğlu	Büyük Parmakkapı Sk. No:22, Beyoğlu	2898245	4103475		9
+Beylerbeyi Muhallebicisi	Emlak Konut Toki No:8, Ataşehir	2912396	4099374	2	9
+Beytem Plaza	Büyükdere Cd. Cevahir AVM D:301, Şişli	2899073	4106302		9
+Beyaz Tv	Gayrettepe Mah, Beşiktaş	2900173	4105870		9
+Beymen Cafe	Zorlu Center Avm, Beşiktaş	2901715	4106627	1	9
+Bey Plaza	Şht. Furkan Doğan Cd, Karatay	3254233	3786201	19	9
+Beysoy Otomotiv	Fehim Sokak 3, Karatay	3254007	3789503	33	9
+Bey Kebap	Usak Organized Industrial Zone, 101. Cd. no:23, 64000	2921025	3867347	1	9
+Eskisehir Beylikova	103. Sokak, Beylikova	3120521	3969088	4	9
+Beyrancı Müslüm	Cumhuriyet Blv. No:78, Odunpazarı	3053155	3976664		9
+Beysukent Koleji	Mutlukent Mah Angora Bulv, 2687. Sk No:7, Çankaya	3270705	3988408	10	9
+Beyzade Restoran	Karapınar Sanayi Sitesi No:16	3351145	3771628	1	9
+Mustafa Beyaz	Süleyman Demirel Bulvarı 53A, Çukurova	3528380	3705672	33	9
+Beytepe Ortaokulu	beytepe lodumlu köy yolu, Çankaya	3273679	3986409	10	9
+Beyoğlu Halimbey	1425. Cd. 14/A-B, Çankaya	3280291	3989993	1	4
+Beymen Armada	Armada Avm Eskişehir Yolu No:6, Söğütözü Cd, Yenimahalle	3280859	3991307	33	9
+Beykoz Ankara	Hoşdere Caddesi 212A, Çankaya	3285334	3988483	1	9
+Beyazsaray Restaurant	Millet Cd. No:8, Melikgazi	3548978	3871999	1	9
+Beyazsaray restaurant		3612144	3657195	1	4
+Çiğköfteci Bey	Oğuzhan Asiltürk Caddesi No: 32/B, Çankaya	3282691	3992471	1	9
+Beyaz Klinik	Sarayaltı Caddesi 51A, Dulkadiroğlu	3693248	3757930	6	9
+Beyza Coffee	iskele meydanı, Gemlik	2915373	4043132	2	9
+Beyrut Performans	Meltem Sk. no:16, Kartal	2917150	4089384		9
+Beybaba Çiftliği	Şht. Gökhan Hüseyinoğlu Cd. No:1, Darıca	2941579	4078187	1	9
+Salon Beyzade	Cumhuriyet Mahallesi Kartal Caddesi, Kartepe Sk. no:1	2921367	4090815		9
+Beyler Sofrasi	Talatpaşa Blv No:116 D:A, Altındağ	3286585	3993345	1	9
+Beyoğlu Çorbacısı	Aydınlı Yolu Cd no: 137/A, Pendik	2925338	4087564	1	9
+Dürümcü Bey	Fahrettin Kerim Gökay Cd No:280 D:1b, Kadıköy	2907645	4097987	1	9
+Beykoz Kundura	Yalıköy Mah. Süreyya İlmen Cad. Beykoz	2907911	4114082		9
+Beykoz Kasrı	Gazi Yunus Sokak 41, Beykoz	2908482	4113826	32	9
+Beykoz Müftülüğü	Gazi Yunus Sokak 8, Beykoz	2908558	4113790		9
+Beykoz Vakfi	Ahmet Mithat Cd. 18/1, Beykoz	2908650	4113688	10	9
+Beylerbeyi Ankara	Mehmet Bulvarı No: 444, Kahramankazan	3261641	4008250		9
+Beyazköy Restaurant	Seniye İsmail, Zübeyde Hanım Cd. No:52 Daire:2, Beykoz	2926785	4116762	1	9
+Beyçeri Bal	sk No: 121, Kahramankazan	3270192	4021564	33	4
+Beypalas Hotel	İrfan Gümüşel Cd No:47, Beypazarı	3192186	4016716	4	9
+Beybaba Restaurant	Rıhtım Caddesi 7A, Şile	2985684	4113917	1	9
+Beylik Kebap	Yeni Bosna Cd. No:71, Adapazarı	3039600	4077071	1	9
+Beyçayırı Sitesi	Beyçayırı Sitesi, Ereğli	3142512	4128538		9
+Beyoğlu Katmercim	Kozluca Caddesi 6, Şahinbey	3738824	3706089	33	9
+Beyrut Cafe	Atatürk Blv. No:50, Muş	4149651	3874077	2	9
+Beykonaği Otel	Ali Aydın Cd, Şavşat	4235730	4125224	4	9
+Haylaz Bey Döner	Saat Kulesi Meydanı, Kemalpaşa Mah. Fetvane Sk, Barlar Sokağı No:8, Çanakkale	2640152	4014945	1	9
+Huseyin Bey Konagi	Hıdırlık Yokuşu Sokak 2, Safranbolu	3269627	4124261	4	9
+Otel Beyaz İnci	Palamutbükü küme evleri No. 109/1, Datça	2751016	3667565	4	9
+Beyaz Melek Hotel	417. Sk. No:14, Konyaaltı	3063699	3686469	4	4
+1983 Beyoğlu Beachpark	Akdeniz Bulvarı 19, Muratpaşa	3066449	3687828	2	9
+Paşa Bey Kebap	1319. Sk. No:4 D:1, Muratpaşa	3071100	3687813	1	4
+Konyalı Hacı Bey	Gönüllü Sk. Çalışer Apt No. 1/D, Alanya	3200385	3654759	1	9
+Tarihi Beyoğlu Kokoreççisi	İstiklal Cd. 118/A, Akdeniz	3462389	3679647	3	9
+Beylerbeyi Künefe Gaziemir	Kemal Reis Cd. no:25/A, Gaziemir	2713192	3832552	33	9
+Beyaz Çiçek Çikolata	Ata Cd. 114-B, Balçova	2705855	3838868	33	9
+Beyaz Diş Polikliniği	Cemali Dağyaran Sk. No:8/A, Kuşadası	2726638	3785941	6	9
+Hedef Beyt Hotel	Pamucak Sahili, Selçuk	2727780	3794542	4	9
+Kazım Bey Restaurant	6718. Sk. soyak meydan AVM no:66 z.6, Karşıyaka	2708884	3848654	1	9
+Beyoğlu Pasta Fırını	1690. Sk. 61 B, Karşıyaka	2711960	3845774	33	4
+Yıldırım Beyazıt Ortaokulu	1313. Sk. No:7, Gebze	2943517	4079380	10	4
+Asım Bey Konağı	555. Sk. No:5, Bornova	2721743	3846806		4
+Beymen Erkek Kuaförü	1419. Cd. No:5/C, Etimesgut	3266065	3996824	33	4
+Yamaha Motor Beydag	Mahallesi, Ordu Cd. 23/A, Ödemiş	2796643	3822730	33	9
+Beyce Spor Kulübü	Hürriyet Mah. İzmir Cad. No:103, Simav	2893666	3909902		9
+İsmet Bey Kahve	Milli Kuvvetler Cd. 4/a, Karesi	2788157	3964783	2	9
+Beyaz İnci Anaokulu	Kazımpaşa Sk, Ataşehir	2911522	4098066	10	9
+Beyçelik Holding Merkez	Kahverengi Cd. No:13, Nilüfer	2894770	4022760		9
+Beyzade Kebap Salonu	Alıcı Sitesi, Beşevler Cd. 75/A, Nilüfer	2897862	4020625	1	9
+Beyağaç Hanay Evleri	1001 sk, Denizli	2887245	3722958	4	4
+Mermerciler Sitesi BEYLIKDUZU	11. Sokak 4, Tuzla	2866316	4099543	33	9
+BEYLIKDUZU MARMARA EVLERI	Kavaklı Mh, Yeşilyurt Cd., Marmara Evleri, 34520 Beylikdüzü/İSTANBUL	2865736	4098636	13	9
+Mugga Mug Beylikdüzü	Mehmetçik Cd. No 5 3-4 Wesside1 D:9 E blok Dükkan, Beylikdüzü	2865119	4100816	2	9
+Helvacı Ali Beylikdüzü	Reşat Nuri Güntekin Sok. No:58, Beylikdüzü	2865059	4100974	33	9
+Medilife Beylikdüzü Hospital	Hürriyet Blv. No:5, Beylikdüzü	2866220	4100625	5	9
+Beylife Suit Otel	Hürriyet Blv. no:9, Beylikdüzü	2866244	4100591	4	9
+PetBurada PetShop Beylikdüzü	3. Cd. Birlik sanayi sitesi No:21, Beylikdüzü	2865948	4100364	33	9
+Beylikduzu Veteriner Klinigi	Yıldırım Beyazıt Cd. Mor Menekşe Sitesi A1 Blok Dükkan 5, Beylikdüzü	2865541	4101282	33	9
+I1Yerde Beylikduzu	2148. Sokak 5, Esenyurt	2867582	4101041	2	9
+Serhat Beyaz Eşya	Serhat Beyaz Eşya, Cumhuriyet mah. Hilal cad, Spotçular Çarşısı, Büyükçekmece	2861888	4102636	33	9
+Dahi Beyinler Anaokulu	Cihangir Mah. Talatpaşa Cad, Yelken Sk. No:23, Avcılar	2871386	4098895	10	9
+Beylikdüzü Arena Residence	Esenyurt	2864140	4102290		4
+Beykent Sürücü Kursu	Kaya Millenium, Şimşek Sokak 2, Büyükçekmece	2862694	4101910	10	9
+Beyaz Kent Sitesi	İznik - Yenişehir Yolu No:60	2970363	4040755		9
+Beykent Universitesi Hastanesi	Cumhuriyet Mah Gürpınar Yolu Cad, Şafak Sokak, E Blok No:1, Büyükçekmece	2862641	4101762	5	9
+Soulmate Coffee Beylikdüzü	BARBAROS HAYRETTİN PAŞA MAH . NAZIM HİKMET BULVARI NEWISTA SITESI, Esenyurt	2864467	4101729	2	9
+Vatan Bilgisayar Beylikduzu	Metrobüs Durağı Yanı, E-5 Yanyolu/Esenyurt, 1995. Sk. No:2	2864234	4101558	33	9
+Why Coffee Beylikdüzü	Derviş Eroğlu Cd. No:4F, Beylikdüzü	2863882	4101469	2	9
+Nevada Coffee Beykent	Yavuz Sultan Selim Blv. No:5, Beylikdüzü	2862646	4101411	2	9
+Beyaz Köşk Sitesi	Fahrettin Kerim Gökay Cd, Kadıköy	2904281	4098849	4	9
+Agora Meyhanesi beylikdüzü	Büyükşehir Cd, Esenyurt	2864456	4101331	1	9
+Mikel Coffee Beykent	Pınartepe Mahallesi, Yavuz Sultan Selim Bulvarı, No:34ND, Büyükçekmece	2862554	4101011	2	9
+Beylikdüzü Büyükşehir İlkokulu	Hüseyin Yıldız Sokaği No:4, Beylikdüzü	2864629	4101051	10	9
+Tella Kebap, Beylikdüzü	Cumhuriyet Mah. Aytekin Kotil Sok, Bizim Çarşı No: 2, Beylikdüzü	2864190	4101016	1	9
+Antepli beyranci avcılar	Gümüşpala mahallesi E5 yanyol 184 numara, Avcılar	2872991	4098180	1	9
+Beylikdüzü Atatürk Öğretmenevi	Derviş Eroğlu Cd. No : 5, Beylikdüzü	2863679	4100917	4	9
+Beylikduzu Basketbol Akademi	Hüseyin Yıldız Anadolu Lisesi Spor Salonu Büyükşehir Mah., 19 Mayıs, Beylikdüzü	2864660	4100719	24	9
+Beylikdüzü Kolan Hastanesi	Osmanlı Caddesi, Beylikdüzü	2862967	4100670	5	9
+Sedu Elektronik Beylikdüzü	No:12 Atrium Çarşı, Büyükşehir Mah, Beylikdüzü	2864449	4100662	33	9
+Beylıkduzu Sosyete Pazarı	Anadolu Caddesi 14, Beylikdüzü	2863070	4100416	33	9
+Beyaz Bulut Anaokulu	Unnamed Road, Başakşehir	2877225	4111731	10	9
+Beylie of Bridal Shop	Atatürk Cd. no:89, Çerkezköy	2799799	4129237		9
+Beylice Düğün Salonu	Atatürk Caddesi 89, Çerkezköy	2799815	4129211		9
+Beyaz Adam Kitabevi	Cevizlik İstanbul Caddesi, Hafız Çk. No:4, Bakırköy	2887507	4097836	33	9
+Beyin Sporlari Kulubu	Ihlamur Sk. NO:1, Bahçelievler	2887129	4100357		9
+Nisantasi No1 Beylikduzu	ANADOLU CADDESİ, Buse Sk. No:3, Beylikdüzü	2863474	4100354	33	9
+Dilim Börek Beylikdüzü	Anadolu Cd. No:18, Beylikdüzü	2863136	4100310	1	9
+Beylikdüzü Spor Kompleksi	Büyükşehir mahallesi Gonca sokağı, Alp Sk, Beylikdüzü	2864431	4100277	24	9
+Zoom Kuaför Beykent	Adnan kahveci mahallesi çalışlar caddesi midpoint, D:2, Beylikdüzü	2862612	4099412	33	9
+Beykent Ata Veteriner	Adnan Kahveci Mh. Çalışlar Caddesi No:2 Midpoint Binası Dükkan No:6, Beylikdüzü	2862571	4099409	33	9
+Beylikdüzü Key Koleji	Harbiye Caddesi 12, Beylikdüzü	2863134	4099271	10	9
+Beylikdüzü Yüzme Kulübü	Vatan Cd. No:22, Beylikdüzü	2860942	4098508	24	9
+Malabadi Beyazıt Hotel	Tiyatro Cd. No.78, Fatih	2896453	4100567	4	9
+Akgun Hotel Beyazit	Haznedar Sk. No:6, Fatih	2896082	4100883	4	9
+Tarihi Beyazıt Kahvecisi	Vezneciler Caddesi 25, Fatih	2896004	4101170	2	9
+Beyoğlu Huzur Otel	Beyoğlu	2896727	4103234	4	4
+T.C. Beyoğlu Kaymakamlığı	Kasımpaşa, Evliya Çelebi Cd. No:10/1, Beyoğlu	2896805	4103124		9
+Beyoğlu Göz Hastanesi	Bereketzade Camii Sok. No:2, Beyoğlu	2897383	4102502	5	9
+Beyazit Esnaf Hastanesi	Süleymaniye Caddesi 2, Fatih	2896226	4101402	6	9
+Narmanlı Han Beyoğlu	İstiklal Caddesi, Beyoğlu	2897492	4102914		9
+Tarihi Beyoğlu Pilavcısı	Tarlabaşı Blv No:61, Beyoğlu	2897924	4103612	1	9
+İBB Beyoğlu Sineması	İBB Beyoğlu Sineması, İstiklal Cd. Halep iş hanı No:62	2897920	4103436	25	9
+Beylerbeyi profiterol kısıklı	Kısıklı Caddesi 138, Üsküdar	2906284	4102186	33	9
+Leman Culture Beyoglu	İstiklal Caddesi. İmam Adnan Sokak. No:14, Beyoğlu	2898122	4103579		9
+Beyoglu Halk Doner	İstiklal Cd. No:10, Beyoğlu	2898302	4103590	1	9
+Beyoğlu SRC Kursu	Kumsal Sokak 4, Beyoğlu	2895694	4105328	10	9
+Beyoğlu 8. Noterliği	Tayyareci Fehmi Sokak 50, Şişli	2898705	4105354		9
+Beyazkosk Dugun Salonu	İmam Hatip Lisesi Cd. 1/A, Gaziosmanpaşa	2891564	4108234		9
+Beyaz Kuğu Anaokulu	Ceylan Sokak 7, Kağıthane	2896495	4108460	10	9
+Beyoğlu 43. Noterliği	Sadabad Cd. No:15-21 D:17, Kağıthane	2897282	4108126		9
+Kurukahveci Fuat bey	Meydan, Kervan Geçmez Sk. No:4/A, Şişli	2899681	4106706	2	9
+Kandilli Beyaz Merdiven	Miralay Sk. No:32/a, Üsküdar	2906892	4106541	10	9
+İstanbul Beykent Üniversitesi	Hadım Koruyolu Caddesi 19, Sarıyer	2900391	4111731	11	9
+Denizli Beyaz Kalem	Hüseyin Yılmaz Cd. No:84, Pamukkale	2909449	3774136	10	9
+Beyoglu 18 Noter	Keskin Kalem Sokak 31, Şişli	2900892	4106915		9
+Beyoğlu Fast Food	ihsaniye mahallesi kazımkarabekir caddesi, Uysallar Sk. no:4/A, Meram	3248581	3787073	3	9
+EBİL Hair & Beyond	Küçükbebek Caddesi 10, Beşiktaş	2904475	4107843	33	9
+Costarica Coffee Beyşehir	Prof. Dr. Yılmaz Muslu Cd. No:4/A, Beyşehir	3172260	3768254	2	9
+Bey Edem Pastanesi	Atatürk Cd. 6a, Beyşehir	3172346	3767997	33	9
+Beyşehir Teacher's House	Antalya Cd no:125, Beyşehir	3171391	3766812	4	9
+Beymer Tıp Merkezi	Merkez Efendi Caddesi 4A, Merkezefendi	2908061	3778691	6	9
+Beyşehir Sanayi Camii	Beyşehir	3174270	3767946	8	4
+Beysehir Devlet Hastanesi	40525 Sk No:1, Beyşehir	3173712	3766761	5	4
+Beyşehir Meşhur Köfteci	40609 Sok No:9/A, Beyşehir	3172677	3767816	1	9
+Beyaz kale hotel	Pamukkale	2912012	3791607	4	4
+Beyrani Denizli Kebabı	Pamukkale	2911906	3791951	1	4
+Beyzade Otel Konya	Şeref Şirin Sk, Karatay	3249981	3787255	4	9
+Uşak Beyaz Çiçekçilik	Saffet Efendi Sk. No:33/B, Uşak	2940367	3866781	33	9
+Eskişehir BEYAZ EŞYA	Yaylapınar Sokak 90A, Tepebaşı	3049167	3979649	33	9
+Beyaz Yelken Meyhanesi	Nayman Sk. No:4, Tepebaşı	3051514	3977908	1	9
+Beyköy İlk Okulu	Beyköy Köyü Yolu, İhsaniye	3046706	3904700	10	9
+Beyaz Saray Center	Kadınana Cd. No:13, Afyonkarahisar	3054191	3875514	1	9
+Pet Hospital Beysukent	Angora Caddesi No:172 Beysukent, Çankaya	3271414	3988436	33	9
+Beyaz Pastane&Cafe	Konya Cd. No:56, Karapınar	3354390	3771482	33	9
+Taksim Beyoglu Cafe	Seyhan	3531423	3702853		4
+Beysukent Veteriner Kliniği	Angora Blv. No:166, Çankaya	3271518	3988518	33	9
+Beyoğlu Halimbey İncek	4551 cadde no 6, Gölbaşı	3272213	3982140	1	9
+Beyaz Kuaför Mahall	Çankaya	3275404	3990915	33	4
+Beylerbeyi Kafe ve Restaurant	Ceyhun Atuf Kansu Cd. No:3 D:2, Çankaya	3281690	3990520	2	9
+Beyefendy Erkek Kuaför	Ragıp Tüzün Cd. No:41/A, Yenimahalle	3281551	3996246	33	9
+Beylerinbeyi Kebap Salonu	Çankaya Cd. no: 17/d, Kocasinan	3549452	3872690	1	9
+Konuk Pide Beyazıt	Kasım Önadım Blv. No:7, Yıldırım	2910081	4018600	1	9
+Muhtar Bey Restaurant	Samanlı Cd. 80-92, Yıldırım	2911085	4019717	1	9
+Wedding Halls Beyzade	Natoyolu Caddesı No:8, Mamak	3290386	3992305		9
+Beydağı Elektrik Yalova	İstanbul Cd. No:111/B, Yalova	2927880	4065643	33	9
+Tarihi Beykoz Corbacisi	AŞAĞI NOHUTLU, Lise Cd. NO 17B, Yozgat	3481030	3982265	1	9

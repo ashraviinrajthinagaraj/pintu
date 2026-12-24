@@ -1,0 +1,401 @@
+#3_200_10 5_812_24 5_812_25 5_813_24 5_813_25 4_407_12 4_406_13 4_407_13 3_207_3 3_201_10 3_204_4 3_204_12 3_220_3 3_232_11 3_203_5 3_223_4 3_205_3 3_232_12 3_200_12 3_199_12 3_202_5 3_202_6 3_201_7 3_201_8 3_201_9 3_200_11 3_201_11 3_202_9 3_202_8 3_204_5 3_206_3 3_204_11 3_205_7 3_205_11 3_206_9 3_206_8 3_220_2 3_227_8 3_228_8 3_235_8 3_237_8 3_236_9 3_236_11 4_414_5 4_415_5 4_415_4 3_206_7 3_206_10 3_230_10 3_229_9 3_203_7 3_226_6 3_206_2 3_206_4 3_205_4 3_205_5 3_207_4 3_236_10 3_200_13 3_228_9 3_203_4 3_204_6 3_206_6 3_222_5 3_202_7 3_201_12 3_202_11 3_231_11 3_204_7 3_202_10 3_203_8 3_203_12 3_203_9 3_203_11 3_204_9 3_203_10 3_204_10 3_204_8 3_208_3 3_208_2 3_206_5 3_205_6 3_207_5 3_205_8 3_205_10 3_206_11 3_221_2 3_208_5 3_223_2 3_219_2 3_222_2 3_221_3 3_223_5 3_223_3 3_222_4 3_222_3 3_224_4 3_225_4 3_224_5 3_219_4 3_219_3 3_227_7 3_227_5 3_226_3 3_231_10 3_232_10 3_233_11 3_230_9 3_229_6 3_235_11 3_236_8 3_233_12 3_233_13
+Starbucks	Plaza Gurney, Persiaran Gurney Unit 170-G-39, George Town	10031018	543785	2	9
+Starbucks	Lebuh Tengku Kudin 2, Gelugor Lot 1-01-17	10031566	537662	2	9
+Starbucks	Jetty Kuah Lot 15 & 16, Zone 2	9985204	630611	2	9
+Starbucks	No. 41, Jalan Usj 10/1 D, Uep Ground Floor, Subang Jaya	10158426	304944	2	9
+Starbucks	KL-Bound, PETRONAS Temasya, KM18.5, Federal Hwy, Shah Alam	10158375	308440	2	9
+Starbucks	No.79, Jalan Ss15/8 A Ground Floor, Subang Jaya	10159046	307411	2	9
+Starbucks	G36, Ground Floor, IOI Puchong, MallJalan PuchongBandar	10161835	304633	2	9
+Starbucks	Block 3505, Jalan Teknokrat 5 Prima 5C, Cyberjaya	10165591	292085	2	9
+Starbucks	2 Jalan PJU 7/2, Mutiara Damansara, Petaling Jaya	10159261	315271	2	9
+Starbucks	No 21, Jalan Barat Petaling Jaya, Selangor	10164053	310158	2	9
+Starbucks	No.201, Jalan Tun Sambathan Lot 14&15 Concourse Floor, Bandar Kuala Lumpur	10168668	313345	2	9
+Starbucks	Jalan P. Ramlee Suite G-09, Ground Floor, Kuala Lumpur	10170723	315273	2	9
+Starbucks	182, Jalan Magazine Lot G-09 & G-10, Ground Floor, George Town	10033112	541316	2	9
+Starbucks	No. 1, Green Hall, George Town	10033939	542129	2	9
+Starbucks	No. 2, Jalan Telawi Satu, Bangsar Baru Lot No. 2F-11 & K1, 2nd Floor, Kuala Lumpur	10167137	313032	2	9
+Starbucks	Gf 08, Kulim Central 1, Jalan Klc 1	10054653	538589	2	9
+Starbucks	No. 36, Jalan Istana Larut Lot G-09 & G-10, Taiping	10073130	486567	2	9
+Starbucks	22 Jalan 25/70A, Kuala Lumpur	10165038	316233	2	9
+Starbucks	156 Jalan Ampang G-7, Ground Floor, Bandar Kuala Lumpur	10171346	315958	2	9
+Starbucks	A-0-1 (Front Portion), Ground Floor, Block A, Wisma HB, Megan Avenue, Bandar Kuala Lumpur	10171190	316175	2	9
+Starbucks	Lot No. 5 & 6, Ground Floor, Tin Village Mall, 31900, Kampar	10114677	432871	2	9
+Starbucks	Lot 22 & 23, Jalan Besar, Tanah Rata	10137786	447059	2	9
+Starbucks	76 Nanyang Drive N2.1 Ntu Northspine, Singapore	10367972	134710	2	9
+Starbucks	10 Hospital Boulevard  01-02, Singapore	10383529	127804	2	9
+Starbucks	290 Orchard Rd  B1-34, Singapore	10383556	130345	2	9
+Starbucks	277 Orchard Road Orchard Gateway, Singapore	10383988	130162	2	9
+Starbucks	154 West Coast Road  01 01  01-01, Singapore	10376553	130331	2	9
+Starbucks	63 Jurong West Central 3 Jurong Point Shopping Center, Singapore	10370555	133897	2	9
+Starbucks	45 Science Park Science Park Ii, Singapore	10378279	128737	2	9
+Starbucks	Science Park Drive Research & Technology Hub, Singapore	10379012	128960	2	9
+Starbucks	70 Biopolis Street, P&G At Biopolis, Singapore	10379213	130319	2	9
+Starbucks	50 Jurong Gateway Road  01-02, Singapore	10374297	133327	2	9
+Starbucks	Mapletree Business City, 20 Pasir Panjang Rd, Singapore	10379919	127495	2	9
+Starbucks	370 Alexandra Road Anchor Point, Singapore	10380523	128879	2	9
+Starbucks	8 Sentosa Gateway  01-202, Singapore	10381995	125631	2	9
+Starbucks	163 Tanglin Road, Singapore	10382336	130480	2	9
+Starbucks	491 River Valley Rd, Singapore	10382681	129310	2	9
+Starbucks	501, Orchard Road Wheelock Place B1, Singapore	10383099	130472	2	9
+Starbucks	1 Kim Seng Promenade 02-21A/C & 02-20B/E, Singapore	10383199	129364	2	9
+Starbucks	3155, Commonwealth Avenue West  03-K1/K3, Singapore	10376456	131537	2	9
+Starbucks	8 College Ave W, B1-01, Singapore	10377318	130550	2	9
+Starbucks	535 A Clementi Road,Blk C Sim Clementi, Singapore	10377535	132929	2	9
+Starbucks	301 Upper Thomson Road, Singapore	10383102	135482	2	9
+Starbucks	6 Hillview Rise  01-05, Singapore	10376455	136305	2	9
+Starbucks	402 Orchard Road  01-01, Singapore	10382864	130701	2	9
+Starbucks	17 Petir Road Hillion, Singapore	10376294	137808	2	9
+Starbucks	37 Rochester Drive, Singapore	10378771	130548	2	9
+Starbucks	9 North Buona Vista Drive  01-13/14, Singapore	10379129	130580	2	9
+Starbucks	No.2, Jalan Pendekar 16 Lot 2-34 & 2-35, Level 2, Plaza Tasek, Skudai	10365504	151434	2	9
+Starbucks	Skudai	10364991	157941	2	4
+Starbucks	30 Sembawang Sun Plaza Lv 1, Singapore	10381964	144823	2	9
+Starbucks	133 Canberra View  01-06, Singapore	10383068	144345	2	9
+Starbucks	2 Choa Chu Kang Loop Keat Hong Cc, Singapore	10374487	138418	2	9
+Starbucks	930 Yishun Ave 2 Northpoint City, Singapore	10383551	142942	2	9
+Starbucks	78 Shenton Way 78 Shenton, Singapore	10384475	127325	2	9
+Starbucks	7 Wallich Street Tanjong Pagar Centre, Singapore	10384501	127670	2	9
+Starbucks	37 Smith St,  01-01 &  02-01, Singapore	10384393	128234	2	9
+Starbucks	133 New Bridge Road Chinatown Point, Singapore	10384466	128487	2	9
+Starbucks	6 Eu Tong Sen Street  01-29/30/31, Singapore	10384694	128882	2	9
+Starbucks	The Cathay, 2 Handy Road The Cathay, Singapore	10384745	129917	2	9
+Starbucks	95 South Bridge Road  01 K2, Singapore	10384798	128595	2	9
+Starbucks	36 Robinson Road  01-02, Singapore	10384978	128139	2	9
+Starbucks	9 Raffles Place Republic Plaza Tower 2, Singapore	10385078	128341	2	9
+Starbucks	16 Raffles Quay Hong Leong Building, Singapore	10385093	128112	2	9
+Starbucks	63 Chulia Street  01-01A/01B OCBC Centre East, Singapore	10384980	128513	2	9
+Starbucks	25 North Bridge Road Egf Bank Building, Singapore	10384979	129011	2	9
+Starbucks	51 Bras Basah Road  01-06, Singapore	10385004	129769	2	9
+Starbucks	252 North Bridge Road  02-34, Singapore	10385323	129369	2	9
+Starbucks	1 Fullerton Road One Fullerton Building, Singapore	10385387	128567	2	9
+Starbucks	8 A Marina Boulevard  B2-38-39, Singapore	10385397	128064	2	9
+Starbucks	230 Victoria Street  01-15, Singapore	10385603	129940	2	9
+Starbucks	150 Beach Road  01-01A, Singapore	10385862	129863	2	9
+Starbucks	6 Raffles Boulevard  03-217/218, Singapore	10385798	129099	2	9
+Starbucks	3 Temasek Boulevard Suntec City Mall Level 1, Singapore	10385931	129517	2	9
+Starbucks	18 Marina Gardens Dr Garden By The Bay Bay South, Singapore	10386538	128260	2	9
+Starbucks	238 Thompson Road  02-04, 05 &  02-K1, Singapore	10384402	131973	2	9
+Starbucks	101 Thomson Road United Square, Singapore	10384402	131759	2	9
+Starbucks	38, Irrawaddy Road  01 14 Parkway Novena Hospital, Singapore	10384422	132211	2	9
+Starbucks	68 Orchard Road 01-34B, Singapore	10384507	130015	2	9
+Starbucks	20 Ah Hood Road  01-18, Singapore	10384673	132691	2	9
+Starbucks	53 Ang Mo Kio Avenue 3 Ang Mo Kio Hub, Singapore	10384819	136941	2	9
+Starbucks	51 Bishan Street 13  01-02, Bishan Community Club, Singapore	10385056	134972	2	9
+Starbucks	201 Victoria Street Bugis Plus, Singapore	10385404	129988	2	9
+Starbucks	180 Kitchener Road City Square Mall, Singapore	10385619	131133	2	9
+Starbucks	300 Beach Road The Concourse Office Tower, Singapore	10386268	130132	2	9
+Starbucks	51 Upper Serangoon Road The Poiz, Singapore	10386851	133113	2	9
+Starbucks	23 Serangoon Central  02-K01/02, Singapore	10387242	135070	2	9
+Starbucks	1 Stadium Place Kallang Wave, Singapore	10387333	130253	2	9
+Starbucks	No.1, Persiaran Desa Tebrau Lot No.G7 & G8, Ground Floor	10379398	154746	2	9
+Starbucks	10 Paya Lebar Road Paya Lebar Quarter(mall), Singapore	10389288	131738	2	9
+Starbucks	676 A Woodlands Dr 71 Kampung Admiralty, Singapore	10380045	143987	2	9
+Starbucks	900 South Woodlands Drive  02-09, Singapore	10378666	143488	2	9
+Starbucks	80 Mandai Lake Road River Wonders, Singapore	10379031	140388	2	9
+Starbucks	86 East Coast Road  01-02, Singapore	10390434	130517	2	9
+Starbucks	311 Upper Changi Road Bedok Mall, Singapore	10392986	132507	2	9
+Starbucks	33 Seng Kang West Ave Seletar Mall, Singapore	10387592	139132	2	9
+Starbucks	3 Simei Street 6 Eastpoint Mall L1, Singapore	10395322	134250	2	9
+Starbucks	51 Tampines Ave 4 Tampines Hub, Singapore	10394111	135393	2	9
+Starbucks	1 Pasir Ris Central Street 3 White Sands, Singapore	10394953	137224	2	9
+Starbucks	Blk 681, Punggol Drive Oasis Terraces, Singapore	10391299	140251	2	9
+Starbucks	1 Pasir Ris Close Down Town East, Singapore	10395501	137737	2	9
+Starbucks	90 Hougang Avenue 10  02-11,19, Singapore	10389392	137256	2	9
+Starbucks	65 Airport Boulevard Changi Airport Terminal 3 Departure, Singapore	10398753	135745	2	9
+Starbucks	Changi South Ave 1,  01 68, Singapore	10396266	133414	2	9
+Starbucks	1 Changi Business Park Cres Plaza 8 (Cbp), Singapore	10396523	133351	2	9
+Starbucks	10 Airport Boulevard Changi Airport T4 Departure/Checkin, Singapore	10398341	133857	2	9
+Starbucks	Taman Flora Utama Jalan Tan Swee Hoe, Batu Pahat	10295141	186239	2	9
+Starbucks	Jalan Tengku Abu Bakar No 1&2, Pusat Rekreasi, Teluk Cempedak, Kuantan	10337203	381231	2	9
+Starbucks	Lot 7196, Section 64, Kuching Town Land Lot G10 First Floor	11035807	153544	2	9
+Starbucks	Lot 3047 Block 3, Sibu Town District Jalan Pedada	11184521	230843	2	9
+Starbucks	Kota Kinabalu International Airport L3A01, Level 3, Airside, Terminal	11605077	592265	2	9
+Victoria Station	11-17, Jalan Setiapuspa, Kuala Lumpur	10165799	313970	1	9
+Starbucks Reserve	Lot. 4, Persiaran Setia Impian, Bandar Setia Alam, Seksyen, Shah Alam	10144469	310170	2	9
+Starbucks Reserve	2 Bayfront Avenue B2-56 The Shoppes at Marina Bay Sands, Singapore	10386011	128577	2	9
+Starbucks Reserve	78 Airport Blvd.,  02-204, Singapore	10399037	136006	2	9
+Standard Chartered	1, Jalan USJ 10/1f, Subang Jaya	10158309	304950	12	9
+Standard Chartered	140 Jalan Cerdas, Cheras (Kuala Lumpur)	10173450	308150	12	9
+Standard Chartered	21-27, Jalan Dato Maharajalela, Ipoh	10107677	459719	12	9
+Standard Chartered	01 3 Tampines Central 1,  01 Abacus Plaza, Singapore	10394308	135265	12	9
+Active Star Sdn Bhd	4 & 6, Jalan Puteri 5/18, Puchong	10161725	301427		9
+Meals Station	Kuala Lumpur Sentral Station, Bandar Kuala Lumpur	10168595	313462	1	9
+Meals Station	G11, Ground Floor, Wisma UOA 11, No 19 Jalan Pinang, Bandar Kuala Lumpur	10171227	315288	2	9
+Stars Archery	F1.26, 3, Jalan PJS 11/15, Subang Jaya	10160809	307294	24	9
+Place2Stay	42, Jalan Dagang SB 4/2, Seri Kembangan	10171596	302492	4	9
+K Star	181 Orchard Rd,  05-01, Singapore	10383984	130069		9
+Starpoints Hotel	149, Jalan Masjid India, Bandar Kuala Lumpur	10169743	315411	4	9
+The Dance Stage	No. J-1-9, Connaught Avenue, Jalan 9, Cheras (Kuala Lumpur)	10174236	307966		9
+MABA Stadium	6 Jalan Hang Jebat, Bandar Kuala Lumpur	10170010	314302	24	9
+Standard Chartered Malaysia	Equatorial Plaza, Jln Sultan Ismail, Bandar Kuala Lumpur	10170948	315295	12	9
+Det Station	19 Jalan Avenue 3, Kampung Ampang Campuran	10177025	313435	1	9
+VCR Stacks	10 Jalan Kiara, Batu	10165302	316705	33	9
+Coffee Stain	D4-G3-01, Jln Dutamas 1, Kuala Lumpur	10166644	317151	2	9
+Starcity Hotel	88, Jalan Pintu Sepuluh, Alor Setar	10036417	612457	4	9
+Starbucks Singapore	435 Orchard Rd,  01-34 to  01-36 Wisma Atria, Singapore	10383356	130380	2	9
+Starbucks Singapore	one-north MRT Station (CC23), 9 Ayer Rajah Ave, Singapore	10378753	129898	2	9
+Stalford Academy	11 Slim Barracks Rise,  08-02, Singapore	10378970	130383	10	9
+Star Living	18 Tampines Industrial Cres,  01-07/08 Space @ Tampines, Singapore	10392973	137564	33	9
+Stan Isaacs	Camden Medical, 1 Orchard Blvd, Singapore	10382401	130322		9
+The Ramen Stall	787 N Bridge Rd, Singapore	10386003	130384	1	9
+The Standard, Singapore	Darby Park, 12 Orange Grove Rd, Singapore	10382618	131019	4	9
+Nozomi at The Star	1 Vista Exchange Grn,  02-20 The Star Vista, Singapore	10378847	130680	1	9
+The Stamford Brasserie	2 Stamford Rd, Level 1 Swissôtel The Stamford, Singapore	10385338	129317	1	9
+Swissôtel The Stamford	Swissotel The Stamford, 2 Stamford Rd, Singapore	10385351	129350	4	9
+Soto Station	30, Jalan Seharum 5, Pasir Gudang	10389227	148299	1	9
+Tayo Station	1 Pasir Ris Cl,  03-112 E!Hub @ Downtown East, Singapore	10395581	137597	33	9
+Starz Hotel	No.31, 32, 33, Jalan Tasik 1, Kluang	10331243	202254	4	9
+Stanton Hotel	No.13, Lorong Karamunsing C, Jalan, Kota Kinabalu	11607251	596662	4	9
+Best Star Resort	Lot Pt 892, Jalan Pantai Cenang, Langkawi	9972666	629144	4	9
+Make Food Station	55, Jalan Bawal 2, Jerlun	10025782	622546	2	9
+Sky Star Hotel	Medan 120, 58, Jalan 2, Bandar Baru Salak Tinggi	10172503	280635	4	9
+Standard Chartered Bank	30, Jalan 52/4, Petaling Jaya	10164601	310008	12	9
+Standard Chartered Bank	50 Jurong Gateway Rd,  B1 - 12, Singapore	10374390	133340	12	9
+Standard Chartered Bank	3155 Commonwealth Ave W,  04-16/17, Singapore	10376418	131472	12	9
+Standard Chartered Bank	67 Serangoon Garden Wy, Singapore	10386537	136360	12	9
+Standard Chartered Bank	Jalan Kubu, Miri	11398424	438791	12	9
+De'Salai Bangi Station	Gerbang Wawasan, Bangi Gateway, Bandar Baru Bangi	10176445	293150	1	9
+Golden Star Hotel	1 Jalan Besar Serdang Lama, Seri Kembangan	10172387	300910	4	9
+D' Arab Station	36 Jalan Damai Raya 2, Cheras (Kuala Lumpur)	10174410	306294	1	9
+Arenaa Star Hotel	57, Jalan Hang Lekiu, Bandar Kuala Lumpur	10169873	314878	4	9
+Oriental Star Restaurant	2nd Flr, M-S-01, EkoCheras Mall, No.693, Batu, 5, Jln Cheras, Kuala Lumpur	10173895	309275	1	9
+MRT Cochrane Station	Jalan Cochrane, Bandar Kuala Lumpur	10172295	313261	30	9
+G Star Hotel	No 1, Jalan Medan Makmur Jaya 1, Pengkalan Baharu	10062830	445382	4	9
+Ipoh Station Cafe	23, Medan Stesen 18/16, Ipoh	10106716	454712	1	9
+M Boutique Station 18	15 - 23 Jalan Pengkalan Barat 35, Taman Pengkalan Jaya, Ipoh	10107166	454721	4	9
+Alor Star Mall	Mall, Alor Setar	10036150	608121		9
+Breakthru Enrichment Station	70-2, Jln Langkawi, Setapak	10171884	320680	10	9
+Star Suites KLCC	Star Residences One, No.1, Jalan Yap Kwan Seng, Bandar Kuala Lumpur	10171205	316130	4	9
+Asow Eatery Station	New Village, PT 188913, Jln Tambun Baru, Ipoh	10113770	458830	2	9
+Star-Well Hotel	Pahang, Kuala Lipis	10205885	418867	4	9
+Red Star Restaurant	Block 54 Chin Swee Rd,  07-23, Singapore	10384106	128748	1	9
+Nando's Star Vista	The Star Vista, 1 Vista Exchange Green, Singapore	10378832	130690	1	9
+One Station Kopitiam	52 Jalan Setia 3/1, Tebrau	10375582	157363	1	9
+Standing Sushi Bar	331 N Bridge Rd,  01-04 Odeon Towers, Singapore	10385309	129653	1	9
+The Bar at 15 Stamford	15 Stamford Rd, Singapore	10385092	129399		9
+Narrative Coffee Stand	Blk 231 Bain St,  01-05, Singapore	10385401	129693	2	9
+Starbucks @ Aperia Mall	12 Kallang Ave Mall, 12 Kallang Ave,  01-26 Aperia, Singapore	10386390	130989	2	9
+Jane's Cake Station	265 Jln Kayu, Singapore	10387304	139702	33	9
+Bright Star Hotel	20 Lorong 17 Geylang, Singapore	10387877	131348	4	9
+Starbucks - Parkland Green	920 ECP,  01-17 Parkland Green, Singapore	10390672	129902	2	9
+The Bar Station at TK	362 Tanjong Katong Rd, Singapore	10389671	130328		9
+StarHub Tampines Mall	4 Tampines Central 5,  02-16D Tampines Mall, Singapore	10394479	135265	33	9
+Starbucks (Waterway Point)	83 Punggol Central,  01-67 Waterway Point West Wing, Singapore	10390173	140647	2	9
+Zoox Hair Station	12, Jalan Flora Utama 7, Batu Pahat	10295094	186408	33	9
+Station Inn Hotel	Segamat	10284581	249035	4	4
+Ming Star Hotel	217, Jalan Sultan Zainal Abidin, Kuala Terengganu	10314845	533204	4	9
+Starbucks Tanjung Tokong DT	4-G, Jalan Pantai Molek, Tanjong Tokong	10030560	544652	2	9
+Lepak Kampong Food Station	Jalan Ayer Hangat	9983548	641327	1	9
+Muar Station Putra Heights	1, Jalan Putra Mahkota 7/6c, Subang Jaya	10157433	299639	1	9
+Shell Recharge Charging Station	448A BRIGHT HILL DR, SINGAPORE	10383160	135784	15	9
+Shell Recharge Charging Station	Ang Mo Kio Street 21, Singapore	10383455	137035	15	9
+Shell Recharge Charging Station	227 Ang Mo Kio Street 23, Singapore	10384021	136827	15	9
+Shell Recharge Charging Station	Ang Mo Kio Ave 1, Singapore	10384051	136599	15	9
+Shell Recharge Charging Station	781 Woodlands Avenue 9, Singapore	10380309	144890	15	9
+Shell Recharge Charging Station	687 Woodlands Drive 75, Singapore	10380658	144154	15	9
+Shell Recharge Charging Station	689 WOODLANDS DR 75, SINGAPORE	10380883	144467	15	9
+Shell Recharge Charging Station	492A Admiralty Link, Singapore	10381711	145745	15	9
+Shell Recharge Charging Station	476A Sembawang Drive, Singapore	10381665	145177	15	9
+Shell Recharge Charging Station	335A Sembawang Close, Singapore	10381548	144766	15	9
+Shell Recharge Charging Station	506 Yishun Ave 4, Singapore	10384034	141485	15	9
+Shell Recharge Charging Station	673 Yishun Avenue 4, Singapore	10384052	142004	15	9
+Shell Recharge Charging Station	296A Yishun Street 20, Singapore	10383488	143536	15	9
+Shell Recharge Charging Station	150/161 Yishun St 11, Singapore	10383426	143194	15	9
+Shell Recharge Charging Station	156A LORONG 1 TOA PAYOH, SINGAPORE	10384437	133314	15	9
+Shell Recharge Charging Station	ANG MO KIO AVE 8, SINGAPORE	10384696	137201	15	9
+Shell Recharge Charging Station	334 Yishun Street 31, Singapore	10384549	143262	15	9
+Shell Recharge Charging Station	342 Yishun Ring Road, Singapore	10384435	143073	15	9
+Shell Recharge Charging Station	470 Yishun Street 42, Singapore	10385215	142580	15	9
+Shell Recharge Charging Station	Ang Mo Kio Avenue 10, Singapore	10385410	136342	15	9
+Shell Recharge Charging Station	Ang Mo Kio St 43, Singapore	10385427	136807	15	9
+Shell Recharge Charging Station	Ang Mo Kio Avenue 10, Singapore	10385636	137081	15	9
+Shell Recharge Charging Station	Bishan St 13, Singapore	10385543	134705	15	9
+Shell Recharge Charging Station	455 Ang Mo Kio Street 44, Singapore	10385729	136860	15	9
+Shell Recharge Charging Station	Ang Mo Kio St 44, Singapore	10385698	136235	15	9
+Shell Recharge Charging Station	ANG MO KIO ST 54, SINGAPORE	10385814	137297	15	9
+Shell Recharge Charging Station	265 Kim Keat Avenue Deck 3, Singapore	10386013	133283	15	9
+Shell Recharge Charging Station	113-120 Potong Pasir Avenue 1, Singapore	10386322	133631	15	9
+Shell Recharge Charging Station	448 Sengkang West Way, Singapore	10387311	139314	15	9
+Shell Recharge Charging Station	321/329 Serangoon Avenue 3, Singapore	10386877	135125	15	9
+Shell Recharge Charging Station	238/246 Serangoon Ave 3, Singapore	10386968	135261	15	9
+Shell Recharge Charging Station	211-222 Serangoon Avenue 4, Singapore	10387258	135774	15	9
+Shell Recharge Charging Station	514/520 Serangoon North Ave 4, Singapore	10387367	137200	15	9
+Shell Recharge Charging Station	443 FERNVALE RD, SINGAPORE	10387409	139178	15	9
+Shell Recharge Charging Station	406 Fernvale Road, Singapore	10387466	138872	15	9
+Shell Recharge Charging Station	837-850 Woodlands St 82, Singapore	10379193	144218	15	9
+Shell Recharge Charging Station	851-856 Woodlands St 83, Singapore	10379310	143938	15	9
+Shell Recharge Charging Station	759A Woodlands Avenue 6, Singapore	10379601	144659	15	9
+Shell Recharge Charging Station	799 Woodlands Drive 60, Singapore	10379953	144590	15	9
+Shell Recharge Charging Station	667A Woodlands Ring Road, Singapore	10379797	143893	15	9
+Shell Recharge Charging Station	714A Woodlands Drive 70, Singapore	10379906	144149	15	9
+Shell Recharge Charging Station	536A Woodlands Drive 14, Singapore	10379361	143393	15	9
+Shell Recharge Charging Station	549A Woodlands Drive 44, Singapore	10379492	143229	15	9
+Shell Recharge Charging Station	574 Woodlands Drive 16, Singapore	10379722	142968	15	9
+Shell Recharge Charging Station	546A Woodlands Drive 16, Singapore	10379352	143012	15	9
+Shell Recharge Charging Station	187 Marsiling Road, Singapore	10377487	143730	15	9
+Shell Recharge Charging Station	413A Woodlands Street 41, Singapore	10377367	142665	15	9
+Shell Recharge Charging Station	298 Yio Chu Kang Road, Singapore	10387700	138357	14	9
+Shell Recharge Charging Station	410 Fernvale Road, Singapore	10387660	139059	15	9
+Shell Recharge Charging Station	437 FERNVALE RD, SINGAPORE	10387612	139265	15	9
+Shell Recharge Charging Station	432 Sengkang West Way, Singapore	10387716	139437	15	9
+Shell Recharge Charging Station	909A Hougang Street 91, Singapore	10388048	137604	15	9
+Shell Recharge Charging Station	208-210 Hougang Street 21, Singapore	10388683	135838	15	9
+Shell Recharge Charging Station	Hougang Avenue 4, Singapore	10388620	137023	15	9
+Shell Recharge Charging Station	HOUGANG ST 61, SINGAPORE	10388608	137356	15	9
+Shell Recharge Charging Station	Hougang Ave 1, Singapore	10388996	135266	15	9
+Shell Recharge Charging Station	239-246 Hougang St 22, Singapore	10389153	135751	15	9
+Shell Recharge Charging Station	567A Hougang Street 51, Singapore	10388849	137893	15	9
+Shell Recharge Charging Station	316A-316C-318 Anchorvale Link, Singapore	10388998	139269	15	9
+Shell Recharge Charging Station	Hougang Street 51, Singapore	10388976	138028	15	9
+Shell Recharge Charging Station	332 Anchorvale Link, Singapore	10389236	139485	15	9
+Shell Recharge Charging Station	321 Anchorvale Drive, Singapore	10389149	139020	15	9
+Shell Recharge Charging Station	303 Anchorvale Link, Singapore	10389059	138744	15	9
+Shell Recharge Charging Station	228 Punggol Field, Singapore	10389187	140395	15	9
+Shell Recharge Charging Station	306 ANCHORVALE LINK, SINGAPORE	10388817	139137	15	9
+Shell Recharge Charging Station	313-315A-315C Anchorvale Rd, Singapore	10388736	139255	15	9
+Shell Recharge Charging Station	313 Anchorvale Road, Singapore	10388676	139399	15	9
+Shell Recharge Charging Station	312 Anchorvale Lane, Singapore	10388508	139250	15	9
+Shell Recharge Charging Station	BLK 919A Hougang Avenue 4, Singapore	10388423	137545	15	9
+Shell Recharge Charging Station	655 Punggol East, Singapore	10392018	140032	15	9
+Shell Recharge Charging Station	206A Punggol Place, Singapore	10390154	139923	15	9
+Shell Recharge Charging Station	233A Compassvale Walk, Singapore	10390092	138946	15	9
+Shell Recharge Charging Station	212 Compassvale Drive, Singapore	10390103	138620	15	9
+Shell Recharge Charging Station	111A Rivervale Walk, Singapore	10390092	138409	15	9
+Shell Recharge Charging Station	208 Compassvale Lane, Singapore	10389794	138444	15	9
+Shell Recharge Charging Station	267 Punggol Field, Singapore	10389795	140399	15	9
+Shell Recharge Charging Station	290 Compassvale Crescent, Singapore	10389718	139646	15	9
+Shell Recharge Charging Station	215 Compassvale Drive, Singapore	10389284	139046	15	9
+Shell Recharge Charging Station	Hougang Ave 4, Singapore	10389407	137596	15	9
+Shell Recharge Charging Station	277 Compassvale Link, Singapore	10389457	138232	15	9
+Shell Recharge Charging Station	Hougang Avenue 6, Singapore	10389549	137884	15	9
+Shell Recharge Charging Station	260 Sengkang East Way, Singapore	10389582	139369	15	9
+Shell Recharge Charging Station	830A Hougang Central, Singapore	10389297	136997	15	9
+Shell Recharge Charging Station	119 Rivervale Drive, Singapore	10390336	138425	15	9
+Shell Recharge Charging Station	299 Compassvale Street, Singapore	10390197	139667	15	9
+Shell Recharge Charging Station	302 Punggol Place, Singapore	10390405	140575	15	9
+Shell Recharge Charging Station	105 Edgefield Plains, Singapore	10390561	139722	15	9
+Shell Recharge Charging Station	133A Rivervale Street, Singapore	10390417	138841	15	9
+Shell Recharge Charging Station	113-120 Potong Pasir Ave 1, Singapore	10390759	138927	15	9
+Shell Recharge Charging Station	182 Rivervale Crescent, Singapore	10390858	139066	15	9
+Shell Recharge Charging Station	196 Punggol Field, Singapore	10390665	139899	15	9
+Shell Recharge Charging Station	174 Punggol Field, Singapore	10390764	139687	15	9
+Shell Recharge Charging Station	180 EDGEFIELD PLAINS, SINGAPORE	10390935	139861	15	9
+Shell Recharge Charging Station	621A-621B Edgefield Walk, Singapore	10390989	140125	15	9
+Starbucks AEON Bukit Tinggi	Lot G22, AEON Bukit Tinggi Shopping Centre, 1, Persiaran Batu Nilam 1, Klang	10144501	299423	2	9
+Starbucks Centrepoint Bandar Utama	G109 & G110, Ground Floor, Lot, Lebuh Bandar Utama, Petaling Jaya	10160960	313760	2	9
+New Happy Star Restaurant	No 196,Jalan Bunga Pekan ,Selangor, Banting	10150084	281224	1	9
+J Jay Pet Station	6-1, 6-2 JALAN PJU 5/15 DATARAN SUNWAY, Petaling Jaya	10159185	315255	33	9
+Restaurant 88 Lucky Star	S-49, Jalan Pasir Emas, Kajang	10178104	298566	1	9
+Bangkok Station 1 (Perda)	18, Lorong Perda Utama 11, Bukit Mertajam	10043170	536795	1	9
+Heong Giap Paper and Stationery	16, Lebuh Melayu, George Town	10033558	541308	33	9
+Starbucks Raja Uda DT	No. 7, Butterworth Business City Centre, Jalan Raja Uda	10038139	541530	2	9
+Caltex CAA Service Station	KM226, Lebuhraya Utara-Selatan(Arah Utara, Kawasan Rehat, Bukit Gantang	10076123	477274	14	9
+Caltex Kwang Service Station	Jalan Kampung Baru, Sungai Petani	10048106	563057	14	9
+Alor Setar Breakfast Station	24, 3, K8, Alor Setar	10039355	614240	1	4
+Standard Chartered Bank Publika	Publika Shopping Gallery, Lot No. 4, G2 St, 1, Jln Dutamas 1, Batu	10166451	317136	12	9
+Starbucks DT Jalan Ampang	4258 & 4259, Jln Ampang, Bandar Kuala Lumpur	10174350	315948	2	9
+Petronas Eshah Filling Station	Lot 2305, Mukim Nibong, Lebuhraya, Jedok	10190190	583542	14	9
+New Station Snack Bar	Far East Plaza 14 Scotts Road  05-95 Singapore	10383366	130752	1	9
+YAYOI Japanese Restaurant - The Star	The Star, 1 Vista Exchange Grn, Singapore	10378790	130699	1	9
+The Star Performing Arts Centre	The Star, 1 Vista Exchange Grn, Singapore	10378828	130686		9
+Starbucks AEON Bukit Indah	Lot G08, Ground Floor, AEON Bukit Indah Shopping Centre, 81200, Iskandar Puteri	10365554	148187	2	9
+Starhill Golf & Country Club	Jalan Kampung Maju Jaya, Tebrau	10372158	156485		9
+Stamford American International School	Stamford American International Sch, 1 Woodleigh Ln, Singapore	10386878	133764	10	9
+Standard Chartered Johor Bahru	24-26, Jalan Harimau Tarum, Johor Bahru	10376395	147992	12	9
+Hap Seng Star Melaka	No 1, 3 & 5, Jalan KSB 16, Melaka	10223460	219568	33	9
+Shell Station Sungai Rengit	Unnamed Road, Pengerang	10422329	135143	14	9
+Kesuma Villa Exclusive Stay	3, Lorong Haji Kaprawi, Parit Raja	10310545	186312	4	9
+Cube Bed Station Hostel	LOT B10, 91308, Semporna	11861349	447995	4	9
+Hap Seng Star Setia Alam	Lot No, 6, Jalan Setia Murni AH U13/AH, Seksyen U13, Shah Alam	10144885	310972	33	9
+Star Cafe KL Taman Desa	First Floor, 65, Jalan 1/109e, Kuala Lumpur	10167858	309813	1	9
+Hap Seng Star Kuala Lumpur	1 Lot G-12, Ground Floor, Menara Hap Seng, Jalan P. Ramlee, Bandar Kuala Lumpur	10170732	315324	33	9
+Standard Chartered Seberang Prai Branch	1816, Lengkok Perusahaan Maju, Bukit Tengah, 13600, Seberang Prai, Perai	10042836	533836	12	9
+Bright Star Baby and Child Clinic	Lot G-3A, Condo, Jln Tandok, Kuala Lumpur	10167522	312588	6	9
+Malaysia National Ice Skating Stadium - MYNISS	URBAN REPUBLIC, 8 Jalan Damansara, Petaling Jaya	10161525	316593		9
+Standard Chartered Priority Banking Centre	795 Bukit Timah Rd, Singapore	10379601	133121	12	9
+UOB ATM - Novena MRT Station	No. 250 Thomson Road, Novena MRT Station, Singapore	10384446	132047	12	9
+UOB ATM - Braddell MRT Station	No. 379 Toa Payoh Lor 1, Braddell MRT Station, Singapore	10384722	134083	13	9
+Soon Lee Lor Mee Stall	79 Circuit Rd,  01-07, Singapore	10388518	132702	1	9
+OYO 89950 365 Nice Stay	26, Lot 303 Ground Floor, Beautiful Jade Centre, Jalan Bendahara, Miri	11398634	439455	4	9
+Station Petronas Taman Tun Dr. Ismail	6 Lorong Zaaba, Kuala Lumpur	10162378	314561	14	9
+Sarang Paloh Heritage Stay & Event Hall	12, 14, 16, Jalan Sultan Iskandar, Ipoh	10107736	459512	4	9
+TYREPLUS - Siang Sing Tyre ( Alor Star ) Sdn Bhd	No. 34 & 35, Jalan Perak 18, Taman Industri Ringan Seri Mergong, Alor Setar	10035982	613783	28	9
+Shell Station - Plaza Tol Duta Northbound	KM 28.7 (Berhampiran Plaza Tol Jalan Duta) Lebuhraya Utara - Selatan, Batu	10165400	317488	14	9
+Hotel Station 18 & Homestay Ipoh 怡保上环18酒店和民宿	10 Medan Stesen 19/8, Ipoh	10106776	454660	4	9
+Aloq Staq Bamboo Garden Halal Chinese and Thai Restaurant	Jalan Kampung Perak, Alor Setar	10036573	612096	1	9
+Original Ah Hoe Mee Pok - 阿和麺薄 - Food Stall	501 West Coast Dr, Singapore	10375933	131228	1	9
+Star Kitchen by First Stop - 星廚魚头炉 Fish Head Steamboat	Blk 3014 Ubi Rd 1,  01-308, Singapore	10389427	133053	1	9
+Awfully Chocolate Star Vista (CAFE) – Cake Shop, Bakery & Chocolate Cakes	1 Vista Exchange Grn,  02-18 The Star Vista, Singapore	10378841	130696	33	9
+Starbucks	Ideal The One, Jalan Mahsuri Lot 73-1-3, Ground Floor, Bayan Lepas	10028425	532744	2	9
+Starbucks	Queensbay Mall, 100 Psrn Bayan Indah Unit No.1F-K1/P2 Postal, Bayan Lepas	10030668	533436	2	9
+Starbucks	Mukim Seriab Lot PT2268	10017961	640703	2	9
+Starbucks	69, Jalan Batu Ferringhi, Batu Feringgi	10024715	547336	2	9
+Starbucks	Lot G1, Ground Floor, Lotus's, Puchong	10161706	298288	2	9
+Starbucks	Persiaran Bukit Raja 2, Bandar Baru G35, Ground Floor, Kapar	10147234	306110	2	9
+Starbucks	G135, 8, Jalan Batu Tiga Lama, Kapar	10146285	305284	2	9
+Starbucks	Jalan Usj 21/10, Persiaran Kewajipan Lot No. GF-01, Subang Jaya	10158161	302677	2	9
+Starbucks	Jalan Usj 25/1 No A-GF-03, A-GF-03A & A-GF-03B, Subang Jaya	10158038	302149	2	9
+Starbucks	No.7, Persiaran Setia Dagang, Seksyen U1 Lot LG-33, Shah Alam	10146112	310871	2	9
+Starbucks	1, Jln Setia Dagang Al U13/Al Lot C01, Ground Floor, Shah Alam	10146839	310600	2	9
+Starbucks	R11, Oasis Square No. 2, Jalan PJU 1A/7A, Petaling Jaya	10157462	311340	2	9
+Starbucks	No. 3 Jalan Pjs 11/15, Bandar Sunway Lot G1.12 & 1.13, Ground Floor, Subang Jaya	10160626	307314	2	9
+Starbucks	Persiaran Lagoon, Bandar Sunway Bandar Sunway, Subang Jaya	10161004	307025	2	9
+Starbucks	Lebuh Bandar Utama, Petaling Jaya	10161610	314856	2	9
+Starbucks	3 Jalan SS 20/27, Petaling Jaya	10162720	313079	2	9
+Starbucks	No. 3, Ss2/67, Taman Sea Ground Floor, Petaling Jaya	10162312	311852	2	9
+Starbucks	Conezion Commercial Persiaran Irc, Dengkil	10172120	296436	2	9
+Starbucks	Lot G65, Mitsui Outlet Park KLIA, Sepang, Kuala Lumpur International Airport	10167755	278067	2	9
+Starbucks	G 02, Mesa Mall Bandar Nilai Utama	10177750	282494	2	9
+Starbucks	Contact Pier, Kl International Airport Sepang, Kuala Lumpur International Airport	10170581	275263	2	9
+Starbucks	Klia Satellite Building, Klia, Kuala Lumpur International Airport	10171384	274770	2	9
+Starbucks	Km305 Plus Arah Selatan, Mukim Kajang Stesen Minyak Petronas, Seri Kembangan	10172548	300606	2	9
+Starbucks	Lebuh Tun Hussein Onn, Cheras	10176485	303301	2	9
+Starbucks	Seksyen 7, Bandar Kajang Lot G19 & G30	10179375	299150	2	9
+Starbucks	1, Jalan Tps 1/1 Taman Semenyih Pelangi	10185750	293093	2	9
+Starbucks	Lebuhraya Bukit Jalil Bandar Puchong Jaya	10162886	305042	2	9
+Starbucks	Batu 5, Jalan Kelang Lama Lot No. 1.0.26, Ground Floor, Petaling	10167312	308476	2	9
+Starbucks	Jalan Radin Bagus 7, Sri Petaling	10169238	307085	2	9
+Starbucks	G 01, Grd Flr, Amcorp Tower 18, Persiaran Barat, Petaling Jaya	10164739	310450	2	9
+Starbucks	Persiaran Utama S2, Jln S2, D22 Seremban 2, Rasah	10190703	269194	2	9
+Starbucks	"Palm Square, Jaya One Section 13", Petaling Jaya	10163546	311792	2	9
+Starbucks	Persiaran Puncak Utama PT71420, Jade Hills, Kajang	10176051	299164	2	9
+Starbucks	Lg 11, Lower Ground Floor Eko Cheras Mall, Taman Mutiara Barat, Kuala Lumpur	10173926	309360	2	9
+Starbucks	No. 1A, Starbucks Kafeteria, Lot 27680A, Jln Cheras, Kuala Lumpur	10174220	308618	2	9
+Starbucks	Alam Damai 21, Jalan Damai Niaga 1, Cheras (Kuala Lumpur)	10173721	307454	2	9
+Starbucks	Lot 1 1 1, Menara Bangkok Bank Laman Sentral Berjaya, No. 1, Jln, Kuala Lumpur	10170520	315614	2	9
+Starbucks	Berjaya Times Square, 10-04, 10th Floor, Jalan Pudu, Kuala Lumpur	10170998	314324	2	9
+Starbucks	Highway Auto City Prai Industrial Estate 1821-G1, Bukit Mertajam	10042844	533764	2	9
+Starbucks	Bukit Tengah, Bukit Mertajam	10043460	534539	2	9
+Starbucks	Jalan Jejaka, Bandar Kuala Lumpur	10172840	312620	2	9
+Starbucks	Jalan Cheras Cheras, Kuala Lumpur	10172483	312785	2	9
+Starbucks	168, Jalan Bukit Bintang Lot No. 6.02.00, Level 6, Bandar Kuala Lumpur	10171281	314948	2	9
+Starbucks	Jalan Damanlela, Pusat Bandar Damansara, Kuala Lumpur	10166302	314549	2	9
+Starbucks	57-G-1, Part of Lot 57-G-01, Mansion One, Jln Sultan Ahmad Shah, George Town	10032032	542739	2	9
+Starbucks	Lot G08 & G08 A, Bukit Mertajam	10047783	532014	2	9
+Starbucks	Pusat Perniagaan Manjung Point 3 Lot G65, Lumut	10067136	421940	2	9
+Starbucks	Lingkaran Syed Putra Mid Valley Megamall, Kuala Lumpur	10167687	311784	2	9
+Starbucks	Jalan Lagenda 1, Lagenda Heights Lot G-9, G-15, G-16, Ground Floor, Sungai Petani	10050153	565982	2	9
+Starbucks	Jalan Alor Mengkudu PT13875,13876,13877,78 & part of PT6189, Alor Setar	10037649	609598	2	9
+Starbucks	1 Jalan Medan Niaga 7, Kuala Selangor	10127059	331953	2	9
+Starbucks	Jalan Pju 8/8 A=LG-03, Petaling Jaya	10161186	316573	2	9
+Starbucks	The Curve, Petaling Jaya	10161118	315747	2	9
+Starbucks	No. 1, Persiaran Anggun, Taman Anggun Lot G62, Ground Floor, Rawang	10153728	331690	2	9
+Starbucks	No.3, Jln 7 A/62 A, Bdr Menjalara Lot G1 & G2, Ground Floor, Batu	10163374	319317	2	9
+Starbucks	Lot 42, G2, Publika Shopping Gallery No. 1, Jln Dutamas 1, Solaris, Batu	10166646	317086	2	9
+Starbucks	Solaris Mont Kiara No.2, Jalan Solaris, Mont Kiara, Batu	10166006	317528	2	9
+Starbucks	Persiaran Mokhtar Dahari Bandar Puncak Alam, Ijok	10145820	322739	2	9
+Starbucks	Jalan Mamanda 3, Ampang	10175151	315811	2	9
+Starbucks	Jalan Bandar 4, Taman Melawati Lot 14855	10175222	321111	2	9
+Starbucks	Lot PT6075 H.S (M, Karak Expy, Gombak	10171690	324115	2	9
+Starbucks	Jalan Permai 2, Genting Permai Avenue Lot 21078, Bentong	10177390	338703	2	9
+Starbucks	Part of Lot HS (D) KA 72917, PT146136 (Plot 10) of, Ipoh	10114812	462084	2	9
+Starbucks	105, Jalan Sultan Abdul Jalil Lot G25, Ground Floor, Ipoh	10108986	459521	2	9
+Starbucks	1 Bukit Batok Central Link  01-32, Singapore	10374929	135000	2	9
+Starbucks	2 Bukit Batok West Avenue 7  01-01/02/03, Singapore	10374991	136582	2	9
+Starbucks	1 Harbourfront Walk  01-43, Singapore	10382276	126413	2	9
+Starbucks	587 Bukit Timah Rd, Singapore	10381011	132377	2	9
+Starbucks	384 Upp Bukit Timah Rd, Singapore	10376804	135770	2	9
+Starbucks	Persiaran Indahpura Utama, Bdr Indahpura G68, Ground Floor, Kulai	10361763	164022	2	9
+Starbucks	Sales Gallery, Lot PTB22056, Skudai Hwy, Johor Bahru	10372677	146492	2	9
+Starbucks	Parasol Pavilion, Mall Of Medini Ground Floor, Iskandar Puteri	10363358	142882	2	9
+Starbucks	Lot S11, Aero Mall Senai International Airport	10366595	163599	2	9

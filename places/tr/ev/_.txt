@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_62_73 3_57_80 3_65_79 3_52_80 3_72_72 3_53_80 3_62_81 3_70_74 3_61_82 3_57_81 3_61_74 3_79_81 3_54_76 3_76_80 3_61_72 3_61_73 3_57_82 3_69_77 3_58_81 3_83_74 3_86_81 3_58_82 3_55_75 3_52_77 3_53_77 3_53_76 3_81_82 3_53_79 3_72_73 3_54_74 3_51_80 3_78_77 3_55_73 3_54_82 3_61_75 3_54_81 3_62_76 3_74_79 3_61_81 3_53_78 3_64_73 3_58_80 3_65_82 3_62_82 3_69_73 3_54_75 3_55_79 3_64_75 3_60_79 3_59_81 3_73_79 3_78_79 3_58_75 3_53_83 3_56_73 3_58_73 3_54_77 3_54_79 3_56_75 3_55_77 3_55_81 3_55_82 3_65_75 3_70_73 3_70_77 3_71_77 3_65_80 3_69_81 3_60_81 3_63_82 3_72_74 3_72_82 3_73_75 3_74_74 3_76_76 3_77_74 3_81_74 3_80_75 3_79_82 3_75_81 3_86_76 3_52_79 3_52_78 3_53_82 3_54_73 3_71_81 3_57_73 3_59_72 3_60_72 3_59_73 3_58_72 3_63_73 3_64_82 3_60_73 3_76_81 3_71_72 3_64_72 3_65_72 3_67_72 3_68_72 3_68_73 3_59_80 3_56_76 3_66_79 3_74_82 3_55_74 3_84_76 3_54_80 3_61_79 3_71_74 3_54_78 3_55_76 3_56_74 3_57_76 3_55_80 3_57_78 3_56_78 3_56_80 3_56_82 3_54_83 3_55_83 3_56_83 3_58_74 3_60_75 3_60_74 3_58_77 3_58_78 3_59_78 3_59_77 3_59_76 3_62_77 3_63_78 3_63_76 3_64_79 3_60_77 3_61_77 3_66_74 3_68_75 3_68_74 3_69_74 3_67_75 3_68_76 3_69_75 3_67_76 3_67_82 3_70_76 3_67_77 3_68_78 3_69_79 3_67_79 3_59_82 3_61_80 3_63_81 3_63_80 3_66_80 3_66_82 3_68_82 3_86_77 3_70_82 3_71_82 3_73_72 3_71_80 3_72_80 3_71_83 3_73_74 3_73_80 3_73_81 3_73_82 3_70_81 3_64_83 3_75_73 3_75_74 3_76_73 3_77_75 3_79_78 3_79_77 3_82_75 3_66_84 3_68_83 3_70_84 3_80_77 3_77_81 3_78_81 3_78_80 3_79_80 3_77_82 3_78_82 3_75_82 3_80_81 3_82_81 3_82_82 3_82_74 3_82_79 3_84_74 3_85_80 3_85_77 3_86_79 3_86_80 3_88_79 3_88_75 3_83_82 3_86_82
+Sakin Ev	Hacımemiş Mah. 12028 Sok. No:7, Çeşme	2637322	3828062	4	9
+Ev Restaurant	Atatürk Blv. No:8, Alanya	3200074	3654382	1	9
+Ağaçlı Ev	Küme Evler, Foça	2689348	3871667	1	9
+Özdilek Ev Tekstili	Kıbrıs Şehitleri Cd. No:208, Bodrum	2741035	3704121	33	9
+Küçük Ev Işıklar	Babademirtaş, 9, Mimar Sinan Cd. No:7, Edirne	2655751	4167826	1	9
+Sarmabahce Ev Yemekleri	Cumhuriyet Cd. No:9, Marmaris	2823764	3685575	1	9
+Taş Ev Brunch	5252 Sokak, Kuşadası	2732537	3777517	1	9
+Antik Ev Kozbeyli	Küme evleri no:191, Foça	2689494	3871456	1	9
+Yeşil Ev Restoran	Kabasakal Cd. No.: 5, Fatih	2897914	4100665	1	9
+Ağaç Ev Kadıköy	No: 34104, Osmancık Sk. No:13 B, Kadıköy	2902781	4099022		9
+Cedene Ev Yemekleri	Ziyabey Cd. 40/D, Çankaya	3281783	3990955	1	9
+Küçük Ev Restoran	3024. Sk, Gebze	2942776	4076964	1	4
+Asgana Taş Ev	Hacıbey Sk. No:42, Başiskele	2990139	4071144	1	9
+Beyaz Ev Ağva	Yakuplu Cd. No:256, Şile	2984884	4112640	4	9
+Hasan Usta Ev Yemekleri	3005. Sk, Çeşme	2630581	3832707	1	4
+Kaşık Mantı Ev Yemekleri	Cumhuriyet Meydanı No:12, Kaş	2964123	3619944	1	9
+Finike Çorbacısı ve Ev Yemekleri	Finike	3014421	3629805	1	4
+Kütük Ev Cafe & Restaurant	Şehit Yaşar Erol Akansel Sokak 8, Bahçelievler	2888318	4100204	2	9
+Küçük Ev Çi Börek	Ziya Gökalp Sok. No:40 D:B, Fatih	2893436	4101115	33	9
+Cadde Karadeniz Ev Yemekleri	Mürver Çiçeği Sk. No:14/B, Kadıköy	2902904	4099100	1	9
+Asf Cafe & Ev Yemekleri	Kurtuluş Cd. No:229, Şişli	2897814	4104485	1	9
+Ağva Küçük Ev - Restaurant	Yakuplu Caddesi 160, Şile	2984052	4113203	1	9
+Arçelik Bayi - Ak-Ev	Atatürk 3 Caddesi No:48, Defne	3613031	3618693	33	9
+Nejla Hanım Ev Tatlıları	Akçaabat	3961521	4101093	1	4
+Reynata Ev Yemekleri ve Dogal Icecekler	Şht. Adem Yavuz Sk. No:13/B, Çankaya	3285157	3991998	1	9
+Meliha Hanim Su Boregi ve Ev Lezzetleri	Burgaz Yolu No:24, Datça	2768483	3673372	1	9
+Meşhur Uykuluk ve Kokoreç İzzet Baba Ev Yemekleri	Anadolu Cd. No:324 D:a, Karşıyaka	2710840	3847200	1	9
+Ionia Guest House / İonia Konuk Evi ( Saman Ev / Saman Otel )	Hıdırbeyli Mahallesi, Ilıca Caddesi 18, Germencik	2759095	3789121	4	9
+Ev Bharat	İnönü Caddesi 55, Çeşme	2638104	3828274	4	9
+Kucuk Ev	Samatya, Büyük Kuleli Sk. No:40, Fatih	2893225	4099963	1	9
+Küçük Ev	Tatlıpınar Cd. No:5, Fatih	2893225	4101992	1	9
+Küçük Ev	İnşaat Fakültesi, İTÜ Ayazağa Kampüsü, Sarıyer	2901921	4110476	3	9
+Uzun Ev	Behram Yolu No:30, Ayvacık	2634015	3948631	1	9
+Bizim Ev	Moda Cd. 95/A, Kadıköy	2902499	4098524	2	9
+Eski Ev	86. Sk. no 22, Nazilli	2832294	3791574	2	4
+EV Restaurant	Begos Sanayi Sitesi, Yahya Kemal Beyatlı Cd. No:20, Buca	2719065	3838293	1	9
+Beyaz Ev	5164. Sk, Seferihisar	2692269	3807077	1	4
+Sedirli Ev Alaçatı	Alaçatı Mahallesi 12067 sokak no 5, Çeşme	2637721	3827816	4	9
+Hanımeli Ev Yemekleri	Demokrasi Blv. No:79, Manavgat	3143715	3677938	1	9
+Bizim Ev Restaurant	Alaçatı Mahallesi, 3000.sokak, no :1/B, Çeşme	2637597	3828482	1	9
+Özdilek Ev Tekstili	Alanyum Alışveriş Merkezi, Keykubat Blv. No.219, Alanya	3203182	3654334	33	9
+Özdilek Ev Tekstili	Şehreküstü Mahallesi Köfteciler Sokak Kapan Han No.4 16050 Osmangazi, Bursa	2905960	4018460	33	9
+Özdilek Ev Tekstili	Kastamonu Yolu 7. Km 78100 Safranbolu / Karabük	3276049	4121650	33	9
+Zeytin Ev Yemekleri	133. Sokak 23A, Buca	2716635	3838557	1	9
+Küçük Ev Datça	Liman mevkii No: 48, Datça	2768863	3672290	1	9
+Papatya Ev Yemekleri	Barbaros Cd. No:20 B blok B/C, Nilüfer	2898153	4021288	1	9
+Nadire'n Ev Yemekleri	1500. Sk. No:15, Muratpaşa	3074238	3686168	1	4
+Bizim Ev Yemekleri	Mutlukent Mahallesi Mutluköy Sitesi, 1949. Sk. No:8, Çankaya	3270499	3989528	1	9
+Tencere Ev Yemekleri	38/E, &, Reşit Galip Caddesi, Ünye Sk, Çankaya	3286880	3990099	1	9
+Fuzul Ev Buca	298. Sokak 1A, Buca	2716146	3839048		9
+Sini Ev Böreği	Arap Hasan Mh, İnönü Cd. No:199/E, Karabağlar	2711633	3840298	33	9
+Ayan Ev Yemekleri	1341. Sk. no 2, Konak	2713379	3842505	1	4
+Küçük Ev Restaurant	Çolak Cd. No.173, Burhaniye	2691721	3948004	1	9
+Küçük Ev Restaurant	Aksu	3081811	3700907	1	4
+Küçük Ev Restaurant	Kartepe	3005240	4069702	1	4
+Kapari Ev Yemekleri	1394. Sokak 11, Konak	2714797	3843249	1	9
+HMD Ev Tekstil	Cengiz Topel Cd. No:20, Biga	2724121	4022704	33	9
+Arıcıoğlu Ev Böreği	Adnan Menderes Bulvarı 152, Çine	2805918	3760778	3	9
+Ahşap Ev Cafe	Servet Çırpan Cd. No:44, 10200, Bandırma	2798226	4035517	2	9
+Evtat Ev Ürünleri	Dr. Faruk Ayanoğlu Cd. No:31, Kadıköy	2904488	4097253	1	9
+Kalabalık Şeker Ev	Yalı Sk No 9, Mudanya	2879765	4039305	1	9
+Kanatçı Küçük Ev	1. İkitelli Cad. No:149, Küçükçekmece	2879613	4105181	1	9
+Ev Dekor Mobilya	masko mobilyacılar sitesi No:18 A Blok no:24-26, Başakşehir	2880103	4106488	33	9
+Ece Ev Yemekleri	Bağdat Cad, Maltepe	2911255	4094407	1	9
+Ada Ev Yemekleri	Fuat Sarp Sk. No:4, Beşiktaş	2900977	4106038	1	9
+Nalan Ev Yemekleri	Fatih Cd. No:106 D:A, Meram	3244869	3787426	33	9
+Kardelen Ev Yemekleri	Sahip Ata MAH.Mimar Muzaffer CAD. ABİDE İŞ HANI Zemin Kat NO, No:2, Meram	3249000	3787049	3	9
+Bizim Ev Bahçe	Beren Sitesi, Çavdar Sk. No: 38E D:A, Tepebaşı	3044645	3979336	2	9
+Yadigar Ev Yemekleri	814. Sk. no:1, Aksaray	3402594	3836845	1	4
+Keroş Ev Yemekleri	Tiflis Caddesi 20, Çankaya	3286428	3987418	33	9
+Küçük Ev Piknik	Yıldırım Beyazıt Cd. No:1, Kırıkkale	3351434	3984095	1	9
+Cumalikizik Tas Ev	Yunus Aralığı Sokak 18, Yıldırım	2917165	4017545	2	9
+Bi Değişik Ev	no: 2, Karamürsel	2962282	4068225	2	4
+Sizin Ev Yemekleri	Atabey Cd. No:2, Çekmeköy	2923320	4103307	1	9
+Ters ev Safranbolu	Safranbolu, camteras mevkii	3268164	4128155	32	9
+Harman Ev Yemekleri	Orhan Yılmaz Cd. No:90, Giresun	3838361	4091365	1	9
+Arpaçay Kütük ev	Arpaçay	4330397	4101589	1	4
+Bizim Ev Datça Kargı	Kargı Koyu, Datça	2767536	3669926	4	9
+Fısıltı Cafe Ev Yemekleri	Fısıltı Cafe Ev Yemekleri, 1306. Sk. No:21, Muratpaşa	3070889	3688110	1	9
+Ayder Karadeniz Ev Yemekleri	Örnekköy Yeni Girne Bulvarı No:239 D:A, Karşıyaka	2711519	3847578	1	9
+Lezzet-i Şinas Ev Yemekleri	Alaiye Cd, Alanya	3200909	3655104	1	9
+Mersin Fixmenu Ev Yemekleri	İnönü Mahallesi 1407. Sokak Kürek Ap. 17/C 33130, Yenişehir	3459455	3678215	1	9
+Bizim Ev Hanımeli Restoran	Değirmen Boğazı Sk No: 121/A, Selçuk	2740029	3796004	1	9
+Eski Ev Kafe & Restaurant	1671. Sk. No:113, Karşıyaka	2711303	3845760	2	4
+Sini Ev Böreği Baklava	Arda Sk. NO : 60, İzmit	2995994	4076368	2	9
+Yeşil Ev Et & Mangal	Kurşun Sokak 68, Küçükçekmece	2874686	4104675	1	9
+Akçaylar Ev Tekstili ve Çeyiz	Halıcılar Cd. 75/A, Fatih	2894535	4101649	19	9
+Addresistanbul Ev Dekorasyon Merkezi	Darülaceze Cd. No:3A, Şişli	2898282	4106329	19	9
+Kiyanus Premium Ev Aletleri	Millet Cd. No:31/A, Selçuklu	3248074	3787107	33	9
+GOLD Ev & Ofis Mobilyaları	Atatürk Blv. No : 63 / 3, Afyonkarahisar	3048455	3878069	33	9
+Bizim Ev Türk Mutfağı	CEMALPAŞA MAHALLESİ TOROS CADDESİ GALLERİA ALT GEÇİT YANI YONCESET, Seyhan	3533265	3700250	1	9
+Miss Maya Ev Yemekleri	79006. Sk. No:2/B, Çukurova	3531106	3703203	1	4
+Hacettepe Üniversitesi Beyaz ev	Hacettepe Üniversitesi Beytepe Kampüsü Beyaz Ev, Çankaya	3273454	3988488	1	9
+Zafer Halı Ev Tekstili	Mehmet Akif Ersoy Cd. 88AA, Körfez	2974448	4077074	33	9
+Cumba Meze Ev Yemeği	Emin Ali Paşa Cd. No:54 D:B, Kadıköy	2909015	4096045	1	9
+Dayının Yeri Ev Yemekleri	952. Sk. No:4, Gebze	2943874	4080609	1	4
+Patlican Cafe Ev Yemekleri	A, 19 Mayıs Mahallesi, Sinan Ercan Caddesi No:9, Sinan Ercan Cd. No:9, Kadıköy	2908588	4096985	1	9
+Cafe 4 Ev Yemekleri	Kürkçü Sk. NO23/B, Kadıköy	2909605	4097658	2	9
+Kokoz Ev Yemekleri - Kahvalti	Üsküdar Cd, Şile	2961002	4117611	1	9
+Küçük Ev Yöresel Lezzet	9002 Sk, Karapürçek	3056345	4066239	1	4
+Küçük ev cafe restaurant	Şefik Seyfettin Blv no:7/8, Antakya	3620139	3633492	2	9
+Şekerdil Ev Tekstil Mağazası	111. Sk, Vezirköprü	3545996	4114198	33	4
+Küçük Ev Et Lokantası	Borsa Cd. No:11, Dulkadiroğlu	3692811	3757924	1	9
+Şükrü Usta Zeytinyağlı Ev Yemekleri	ÇINAR ÇARŞI CADDESİ NO:54, Bozcaada	2607003	3983472	1	9
+MARTI (Mantı, Börek & Ev Yemekleri)	Işıklar Caddesi 17C, Muratpaşa	3071016	3687850	1	9
+Bosch Alanya Yaman Ev Aletleri	SARAY MH.YENI HAL KAVSAGI M.AKI 2, D:E, Alanya	3198796	3655121	33	9
+Sardunya Ev Yemekleri & Izgara &mantı	Alanya	3199216	3654703	1	9
+Dennas Mutfak Restaurant Ev Yemekleri	Cumhuriyet mah. Demiroğlu sok. Küçükler iş merkezi D:No : 6/A, Kuşadası	2726337	3785777	1	9
+Siemens Ev Aletlerİ - İSmaİLoĞLu Dtm	Atatürk Blv. 22 A, Karacabey	2835942	4021782	33	9
+Atakoy DuDo Cafe ve Ev Yemekleri	Cevat Dursunoğlu Caddesi 38C, Bakırköy	2885993	4098286	1	9
+Küçük Ev Cafe Bar Restaurant	831. Sk. No : 3, Merkezefendi	2908657	3777553	20	4
+Selçuklu Hanımeli Börek ve Ev Yemekleri	Natura İş Merkezi, Dr. Sıddık Özmerzifonlu Cd. 43/B, Selçuklu	3250906	3797072	33	9
+Kafkas Kulturu Yoresel Ev Yemekleri	Hunat mahallesi uçak sokak dünya iş merkezi altı katlı otopark, Uçak, Kocasinan	3549455	3872200	1	9
+Beyaz Ev Butik Otel Restaurant	Leyla Atakan Cd. NO 110, Kartepe	3012910	4069808	4	9
+Kervan Pide Kebap ve Ev Yemekleri	Kuvayi Milliye Cd. No:48 D:B, Sapanca	3026943	4069369	1	9
+Agahoglu Ev Baklavacisi ve Manti Evi	İskele Cd. No:107, İpekyolu	4337889	3850726	1	9
+Meroli Ev Pansiyonu ve Yöresel Tatlar	Aralık köyü merkez mahalle, Borçka	4174115	4139971	1	9
+Taş Ev Balık Et ve Kahvaltı Salonu	Gülbahçe Mahallesi Karapınar CaddesiNo:17/A, Urla	2663996	3837663	1	9
+Sahildeki Ev Demre Bungalow & Camping Area	Kömürlük 41. Sokak 2/1, Demre	3000732	3623150	4	9
+البيت المقلوب في طرابزون Trabzon ters ev	البيت المقلوب Ters ev trabzon\nKaşüstü, 61700 Yomra/Trabzon	3983788	4096600	21	9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+Çırpan Ev	Namazgah Sokak 13, Keşan	2663233	4085347	33	9
+Bizim Ev	201. Sk. No:1, Avanos	3484360	3871790	1	4
+EV Bodrum	Atatürk Bulv. Balkanoğlu İş Merkezi D:F3, Bodrum	2736524	3705634		9
+Ev Shop	Çakmak Cd. No:116, Seyhan	3532574	3698965	33	9
+Bizim Ev Hotel	16001. Sk. No:5, Çeşme	2637837	3828938	4	4
+Germiyan Otantik Ev	20007 sokak no:2, Çeşme	2646481	3831584	1	9
+Cevahir Ev Yemekleri	Fetvane Sk. No: 16, Çanakkale	2640137	4014924	1	9
+Özdilek Ev Tekstili	Ereylin Alışveriş Merkezi, Erdemir Cd. No.160, Ereğli	3143687	4127198	33	9
+Papatya Ev Yemekleri	Dumlupınar Cd. No:8 D:A, Bayraklı	2719369	3845405	1	9
+Feyza Ev Yemekleri	Mithatpaşa Cd. no 216/B, Narlıdere	2700714	3839448	1	9
+Zengarden Ev ve Bahçe	Bahçe Sokak 6, Narlıdere	2700098	3839991	20	9
+Naturel Ev Yemekleri	1724. Sk. No: 11/A, Karşıyaka	2711855	3845532	1	4
+Küçük Ev Restaurant	Devlet Sahil Yolu No:12, Ünye	3726064	4114585	1	9
+Karadeniz Kucuk Ev	Merkez Garajı, Bornova	2724526	3842563	1	9
+Annem Ev Yemekleri	Acar Sk, Nilüfer	2897656	4021027	1	9
+Ece Ev Yemekleri	Karacaibrahim Mahallesi, Mustafa Kemal Bulvarı, 9. Sokak, Eski Sanayi, Kırklareli	2722234	4172909	1	9
+Çarşı Ev Yemekleri	4. Cd. No:4, Sarıyer	2902213	4120853	1	4
+Küçükler Ev Gereçleri	Nuri Şeker Cd, Uşak	2940932	3867975	33	9
+Eylül Ev Yemekleri	Ceyhun Atuf Kansu Cd. No:64/ C, Çankaya	3281671	3990146	1	9
+Mantar Ev Yemekleri	727. Sokak 1A, Çankaya	3286097	3987903	1	9
+Erdem Ev Arçelik	Camii kebir mah. Mehmet balkan sk. No:7, Geyve	3028932	4050802	33	9
+Bayraktar Ev Yaşam	Yıldırım Bayezit Mahalle Musa Şahin Bulvarı Gülbahçem Sitesi 197-1 A/B, Osmaniye	3623831	3707058	33	9
+Can Ev Dekor	Mustafa Zeren Sk. No:6, Çaycuma	3207455	4142718	33	9
+Birecik Ev Yemekleri	Birecik İlçe Stadı Karşısı, Bellona Mağazası Yanı	3797394	3701868	1	9
+Serenti Ev Yemekleri	Hükümet Cd. :71/1, Bulancak	3823089	4093810	1	9
+Ters Ev Ordu	Şarkiye Mah. Teleferik istasyonu, Atatürk Blv, Altınordu	3788276	4098464		9
+Sarıkamış Kütük Ev	Sarıkamış Kayak Merkezi	4261735	4031800		9
+Zelis Ev Yemekleri ve Manti	Buruncuk Mevkii No :51 D:2, Marmaris	2809372	3670614	1	9
+Ada Cafe Ev Yemekleri	1289. Sk. 3a, Muratpaşa	3071305	3687837	1	4
+Hilal restaurant ev yemekleri	Alaaddin Keykubat Blv No:1, Alanya	3186438	3659105	1	9
+Yöresel Alanya Ev Mutfağı	Uysal Apt, Galatasaray Cd. no:56, Alanya	3198669	3655097	1	9
+Beyaz Sofra Ev Yemekleri	346. Sk. No: 5/A, Buca	2715410	3839116	1	4
+Villa Küçük Ev Otel	iskele mhp. kordonboyucd no:171 colak cd. 588.sk iskele /burhaniye	2691750	3947893	4	9
+Mayko Zeytinyağlı Ev Yemekleri	Turgut Reis Cd, Edremit	2692427	3958379	1	9
+Bizim Fatoş Ev Börekleri	Kışla Cd. No:50, Milas	2778244	3731754	33	9
+Bakırcılar Ev Gereçleri Mağaza	M. Umut ve Sevgi Yolu 25 sok No:18, Efeler	2784513	3784888	33	9
+Ocaklar Perde ve Ev Tekstili	MALKOÇ MAH. MÜFTÜ ŞEVKET CAD. NO:26/B, Gönen	2765040	4010529	33	9
+Zeytin Dalı Ev Yemekleri	11, Sağlık Sk, Menteşe	2836733	3721301	2	9
+Çeşme Restoran Bizim Ev	Fatih Mahallesi Çeşme Küme Evleri No:2/A, Muratlı	2747933	4118467	1	9
+Aum Cafe & Ev Urunleri	Pasinler Sokak 1, Üsküdar	2904967	4101719	33	9
+Ceviz Ev Yapımı Etiler	Akat Mah. Zeytinoğlu Cad, Hazal Sk. No:1 D:H, Beşiktaş	2902662	4108105	33	9
+Doğru Metal Ev Gereçleri A.Ş	Ateşbaz-ı Veli Mahallesi Somaki Sokak No:48, Meram	3245795	3785717	33	9
+Sivrihisar Yöresel Ev Lezzetleri	Nasrettin Hoca Cd. No:14 A B/C, Sivrihisar	3153778	3945001	1	9
+Herdem Kahvaltı ve Ev Yemekleri	Ümraniye	2911585	4102539	1	4
+Hayal Kahvaltı ve Ev Yemekleri	Muhittin Özkefeli Blv. No:22, İlkadım	3634724	4127921	1	9
+Fuzul Ev - Sivas Şube	Eskikale Mahallesi Osman Paşa Caddesi No:17A, Sivas	3701564	3974865		9
+Mahzenim Yöresel Ev Yemekleri	Dr. Kemal Ahi Cd. 4/A, Şehitkamil	3736674	3706908	1	9
+Hamsiye Yöresel Ev Yemekleri	1 Nolu Büklüm Sk. No:7, Araklı	4005560	4093861	1	9
+Anne Sofrası Ev Yemekleri	Halk Eğitim Merkezi, Gazi Ahmet Muhtar Paşa Cd. No:41/D, Kars	4309433	4060587	1	9
+Taş Ev Restaurant Butik Otel	Karapınar Cd. No:17, Urla	2663578	3837685	1	9
+Şirinevler Apart ve Günlük Kiralık Ev	Bucak Denizi Küme evleri No:28, Kaş	2961942	3620954	4	9
+Sultanzade Hatay Sofrası Ev Yemekleri	Atatürk Cad, Alanya	3210719	3648278	1	9
+Kirinti Latife Hanim Ev Yemekleri	Çökertme caddesi, Özkan Sk. no:23, Bodrum	2728923	3710414	1	9
+Kabak Cicegi Ev Yemekleri Konacık	Atatürk Bul No:50, Bodrum	2739711	3704734	1	9
+Özel Bizim Ev Bakım Merkezi	Atatürk mah. 452. cadde No:1 Canik	3632142	4125386		9
+HALAM Ev Yemekleri Ve Mantı Salonu	334. Sk. No:7, Nazilli	2832758	3791506	3	4
+Merkez Döner Köfte Ev Yemekleri	Başkomutan Cd, Silivri	2824604	4107410	1	9
+EV-DO Saray Furniture Spot	Güveniş Cd. No:20B, Çerkezköy	2799542	4128470	33	9
+Çağdaş Ev Yemekleri ve Izgara Salonu	Fenerbahçe mh.Bağdat cd, Rüştiye Sk. no:3/B, Kadıköy	2903980	4098314	1	9
+Fuzul Ev - Konya Meram Şube	Konevi Mahallesi Amberreis Caddesi No:29A, Konya	3248462	3787051		9
+Zeytin Cafe Ev Yemekleri Restaurant	Atatürk Blv. No:31, Ürgüp	3491189	3863109	1	9
+Beyaz Ev Balo Ve Dugun Salonu	2. Cadde 1, Yıldırım	2913284	4018115		9
+Mavi Ev Eğitim ve Rehabilitasyon Merkezi	Düzce Sokak 8, Sultanbeyli	2928077	4093527	10	9
+Merkez Cafe & Rest Ev Yemekleri	Köroğlu Cd. No:31, Çekmeköy	2918255	4104073	3	9
+Küçük Ev Paça Çorba Salonu	No:, Atatürk Blv. No:22 D:22, Dulkadiroğlu	3692744	3758165	1	9
+Cesu Ciger Kebap ve Ev yemekleri	Hoca Ahmet Yesevi Cd. 9 A, Sivas	3701402	3974736	1	9
+Küçük Ev Cafe, Restaurant, Çay Bahçesi	Dalyan koyici mevki ataturk caddesi no 35/Ezine Çanakkale TR	2615917	3977564	2	9
+N.Deniz Butik Ev Kuşadası Caferli Köyü	Kusadasi Caferli Koyu	2731709	3775793	4	9
+Ceviz Ağacı Ev Yemekleri & Meze & Kahvaltı	428. Cd. Numara: 17/A, Çankaya	3287291	3988129	1	9
+BİZİM Ev ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	50. Yıl Cd. NO:7, Ataşehir	2908452	4098978	10	9
+Çınar Gözleme Evi-Ev Yemekleri-Çorba	Şentepe 2/B, 1731. Sk, Keçiören	3280127	3999211	1	9
+Sivas Pasa Bahce Kutuk Ev Restorant	Sivas	3699645	3979250	1	4
+Huseyin Sahin Tas Ev Rest Turgut Selalesi	Bozburun Bucağı Turgut Koyu Selale	2814728	3673228	1	9
+Beyaz Homes - Beyaz Ev Mimarlık inşaat ve Emlak	Cahit Gündüz Cd. No : 34 B, Fethiye	2911854	3663091		9
+Aşkar İzmir Prefabrik Ev - Çelik Villa Ev	İzmir Ankara Asfaltı 32 KM Çambel Mevki No: 376, Ankara Asfaltı Cd., Kemalpaşa	2750376	3844882		9
+Özel Ev Diş Ağız ve Diş Sağlığı Merkezi	2. Cd. No:13, Serdivan	3036437	4076891		4
+Güven Plast Home Concept Züccaciye ve Ev Gereçleri	133435. Cd No:4/H, Şahinbey	3733965	3701754	33	4
+Murat Ozer Metal Ev Gerecleri Sanayi ve Ticaret Limited Sirketi	Çelebi Sk. no:3, Serdivan	3037831	4077018	33	9
+Toklu Ticaret Taç Pierre Cardin Korkmaz Bayii Ev Dekorasyon	Rize Cd. 51/B, Yomra	3986391	4095465	33	9
+Kucuk Ev	Nisbetiye Cd No:435, Beşiktaş	2902692	4107711	1	9
+Leylekli Ev	Germencik	2752955	3790242	4	3
+Hanımeli Ev Yemekleri	Yıldırım Cd. No:323, Nilüfer	2895801	4021199	1	9
+Hanımeli Ev Yemekleri	Kültür Sokak 6A, Çankaya	3283875	3993362	1	9
+Maviş Ev Yemekleri	12112. Sk. No: 2, Urla	2664423	3832878	1	3
+Özdilek Ev Tekstili	Güvenevler Mahallesi 1. Caddesi No.120-133 33140 Yenişehir / Mersin	3458850	3678520	33	9
+Özdilek Ev Tekstili	Sorgun Mahallesi 8096. Sokak No.5 07600 Manavgat / Antalya	3142570	3678130	33	9
+Özdilek Ev Tekstili	Atatürk Mahallesi Aydın Yolu No.216 09207 Söke / Aydın	2742640	3776730	33	9
+Özdilek Ev Tekstili	Orta Mahallesi Müze Bulvari No.1 09010 Efeler / Aydın	2786090	3784570	33	9
+Özdilek Ev Tekstili	Gaziosmanpaşa Mahallesi 381 Sokak No.3 10050 Altıeylül / Balıkesir	2789360	3961390	33	9
+Özdilek Ev Tekstili	Osmaniye Mahallesi Çobançeşme Koşuyolu Bulvari No.3 34568 Bakırköy /, İstanbul	2888650	4099690	33	9
+Özdilek Ev Tekstili	Güven Mahallesi Eski Londra Asfaltı No.89 34610 Güngören / İstanbul	2887820	4101550	33	9
+Özdilek Ev Tekstili	Bedir Mahallesi Ataseven Caddesi No.2 42100 Selçuklu / Konya	3249480	3790540	33	9
+Özdilek Ev Tekstili	Çarşı Mahallesi Mal Hatun Caddesi No.251 11300 Bozüyük / Bilecik	3001380	3991670	33	9
+Özdilek Ev Tekstili	Eskişehir Yolu Mustafa Kemal Mahallesi 2123 Sokak No.2 06520 Çankaya, Ankara	3277830	3990990	33	9
+Özdilek Ev Tekstili	Dil İskelesi Mahallesi 735. Sokak No.50 41455 Dilovası / Kocaeli	2952000	4077440	33	9
+Özdilek Ev Tekstili	Yamanevler Mahallesi Alemdağ Caddesi No.169 34768 Ümraniye / İstanbul	2910690	4102510	33	9
+Özdilek Ev Tekstili	Yenişehir Mahallesi Dedepaşa Caddesi No.19 34912 Pendik / İstanbul	2932550	4093740	33	9
+Özdilek Ev Tekstili	Tunahan Mahallesi Dumlupınar 30 Ağustos Caddesi No:2 06824 Etimesgut, Ankara	3261100	3998310	33	9
+Özdilek Ev Tekstili	Ayvalı Mahallesi Afra Caddesi No.1/A 06010 Etlik / Ankara	3282180	3996999	33	9
+Özdilek Ev Tekstili	Gültepe Mahallesi Farabi Caddesi No.22 58080 Merkez / Sivas	3699310	3973019	33	9
+Özdilek Ev Tekstili	Mimar Sinan Mahallesi Halitpaşa Caddesi No.151 24050 Merkez / Erzincan	3946690	3974790	33	9
+Eski Ev Cafe	Dere Sokak 24, Datça	2766454	3673969	2	9
+Küçük Ev Park	Mehmet Akif Ersoy Caddesi No:58, Dalaman	2880311	3675922	2	9
+Evin Ev Yemekleri	416. Sk, Konyaaltı	3063519	3686488	1	3
+Barok Ev Mobilyaları	Gazi Mustafa Kemal Blv. No:434, Yenişehir	3458088	3677888	33	9
+Bizim Ev Kafe	Didim	2725740	3738484	2	3
+Kimyon Ev Yemekleri	Kubilay Caddesi No:16/A, Salihli	2813655	3848373	1	9
+Börülce Ev Yemekleri	1420. Sk. No: 38/A, Konak	2715163	3842846	1	3
+Servet Ev Yemekleri	269. Sk. no:18/a, Bayraklı	2719448	3845620	1	3
+Bezmez Ev Tekstil	Şeftali Cd. no:20 16140, Nilüfer	2892840	4023952		9
+Sevgi Ev Yemekleri	Yıldırım Cd. No:226, Nilüfer	2897289	4021079	1	9
+Sıla Ev Mobilyaları	Balık Yolu Cd. No:3, Esenyurt	2868197	4103401	33	9
+Gül Ev Yemekleri	Avrupa Cd. Topçuoğlu İş Merkezi No:51 B-4 Blok, Büyükçekmece	2861814	4100049	1	9
+Kırktabak Ev Yemekleri	Turgut Özal Millet Cd. No:119, Fatih	2893404	4101470	1	9
+Umut Ev Yemekleri	Cibali Mahallesi Üsküplü Caddesi, Nalıncı Kasım Sk. No:1, Fatih	2895861	4102455	1	9
+Doğal Ev Mamülleri	Ferah Cd, Üsküdar	2907238	4102348	1	9
+Doyum Ev Yemekleri	Beylerbeyi Mahallesi, Arabacılar Sokak & Yalıboyu Caddesi 8/17, Üsküdar	2904516	4104417	1	9
+Bahar Ev Yemekleri	2584. Sk. No:29, Pamukkale	2908880	3775268	1	3
+Yandımlar Ev Concept	Nuri Şeker Cd, Uşak	2940900	3867990	33	9
+Dizayno Ev Mobilyalari	Şereflikoçhisar	3353966	3893648	33	3
+Cetinler Ev Shop	Zafer Cd. No:70 D:B, Kırıkkale	3350553	3984502	33	9
+Ağaç Ev Cafe	Mustafa Kemal Paşa Cd. No:48, Orhangazi	2930728	4049045	2	9
+Erguvan Ev Yemekleri	Ayyıldız Caddesi 5, Adalar	2910065	4087713	3	9
+Abant Yesil Ev	Abant Sokak 5, Bolu	3161181	4073616	4	9
+Bahadır Ev Yemekleri	Çark Cd, Serdivan	3038296	4077591	1	9
+Ters Ev Sakarya	Millet bahçesi, Adapazarı	3038735	4077641	32	9
+Yilmazcan Ev Tekstili	Cumhuriyet Meydanı No:66 D:B, Hendek	3074619	4079712	33	9
+Emirbas Ev Tekstili	İnönü Cd. No:16, Samandağ	3597918	3608647	33	9
+Ev Center Emlak	Yeşilvadi Bulvarı 398A, Şahinbey	3733203	3702487		9
+Evimdeyim ev yemekkeri	379. Sk. 12/B, Haliliye	3880669	3717295	1	3
+İstankol Ev Yemekleri	Sinop	3507853	4200321	1	3
+Eylul sofrasi Ev yemekleri	19 Mayıs Cd No51/A, Uzunköprü	2668868	4126470	1	9
+Palmiye butik ev otel	30030. Sokak 6, Mezitli	3454655	3675682	4	9
+Ev-ka 3 Pazaryeri	126/13. Sokak 4, Bornova	2725087	3846968	33	9
+Küçük Ev Çöp Şiş	Lozan Cd. No:21/B, Germencik	2760203	3787112	3	9
+Ev Gibi Ev Yemekleri	2014. Sk. No:10, Efeler	2784292	3784531	1	3
+Yakup Usta Değirmen Ev	Aplangec Sk. no:6, Yatağan	2812874	3729729	1	9
+Küçük Ev Et Mangal	Bursa Uludağ Yolu, Osmangazi	2905324	4011673	1	9
+Beyaz Ev Çay Bahçesi	Ray Sk, Bakırköy	2886952	4097971	2	9
+Bolu Bella Ev Yemekleri	Acıbadem Cd. Pembe Köşk Apartmanı No:216/1B, Üsküdar	2905414	4101286	1	9
+Hoşgörü Ziyafet ve Ev Yemekleri	131355 sk No: 6, Karapınar	3354953	3771550	1	3
+Taş Ev Atölye Cafe	Cici Baba Sokak 18, Niğde	3467462	3796870	2	9
+Aymina Perde ve Ev Tekstili	arifyaltır caddesi no:17, Ceyhan	3581258	3702686	33	9
+Ev deyiz Ev Yemekleri	Ceyhun Atuf Kansu Cd. no:114-B D:20, Çankaya	3281569	3989281	1	9
+Yuksek Ev Tekstil ve Zuccaciye	Üsküdar-İçerenköy Yolu Cd. No:88, Ataşehir	2911540	4096973	33	9
+Kiraz Bahçe Ev Yemekleri	Kaptanoğlu Okul Sk. No:42, Ümraniye	2911712	4101029	1	9
+Murat Ticaret Ev Konsept	Yunus Emre Sokak 86, Bolu	3160350	4073803	33	9
+Fuzul Ev - Zonguldak Şube	Bağlık Mahallesi Erdemir Caddesi No:233B, Zonguldak	3143473	4127439		9
+Yesil Ev Cafe & Konaklama	Kahraman Sk. No:27, Antakya	3616165	3620027	4	9
+Yasmin Cafe Ev Yemekleri	Ülkem Sk. No:8, İlkadım	3634949	4127794	1	9
+Küçük Ev Çay Salonu	Sürmene	4011441	4091365	2	3
+Modella Perde Ev Tekstili	Yakutiye	4127509	3990978	20	3
+Olimera Teras Kahvaltı Ev Yemekleri	Kumyer/Yaka Küme Evler 93, Datça	2749672	3668206	1	9
+Kocca Ev Butik Hotel & Cafe	Çeşme Sokak 11, Datça	2766553	3673947	2	9
+Zeytin ev kır düğün salonu	2202. Sokak 32, Buca	2725225	3834494		9
+Bereket çorba ve ev yemekleri lokantası	Kışla Caddesi 21, Simav	2897823	3908881	1	9
+Bulut ızgara Ev Yemekleri Lokantası	Osmanpaşa Cd. No : 1, Kağıthane	2896664	4108567	1	9
+Aytaskinlar Manifatura Ev Tekstil Urunleri	106. Sk. No:12, Çivril	2973870	3829926	33	3
+Ay Isigi Restorant Ev Yemekleri	Abay Kunanbay Cad No:14/A, Gölbaşı	3280684	3978433	1	9
+Akal züccaciye ve elektrikli ev aletleri	Yavuz Sultan Selim Cd, Kocasinan	3550988	3874150	33	9
+Ev işi baklava börek pasta	Kocasinan	3554375	3874916	33	3
+Toptan Post Halı ve Ev Tekstili	Mevlana Cami, Yorulmaz Sokak 17, Pendik	2930392	4086731		9
+Aysel Abla Mantı ve Ev Yemekleri	Duygulu Sk. 39/A, Altındağ	3287606	3996216	1	9
+Sevda Borek Cafe ve Ev Yemekleri	Cami Cd. No:34, Ümraniye	2916282	4101958	2	9
+Hanımağa Beyaz Ev Kurban Çiftliği	Cumhuriyet caddesi 3362. sok Cumaköy, Gebze	2948707	4091587		9
+Nazli Ev Kahvalti Bahcesi Restaurant	Kubilay Sk. No:8, Kahramankazan	3268662	4019189	1	9
+Cavuntlar Dekor Perde Ev TekstİLİ	KÖRPE GIDA, ÇAY MH, Ünye Cd. NO:36/A, Terme	3697638	4120653	33	9
+Yeşil Ev Butik Otel ve Kafe Gökçeada	Zeytinliköy Yolu No:47, Gökçeada	2587661	4018997	4	9
+Aylin Restaurant Oyun Cafe Ev Yemekleri	100. yıl Mahallesi 1002 nolu cadde Eslem Apt No:23 K: Z-A, Karabük	3266012	4121922	1	9
+Bartin YÖResel Anne Elİ Ev Yemeklerİ	897. Sk. 14 A, Bartın	3232772	4162728	1	3
+Demre Ziyade Self Servis Ev Yemekleri Lokantasi	Gökyazı Şht. Komiser Yardımcısı Mehmet Öncül Sk, Demre	2998621	3624022	1	9
+Ümran Spot - İkinci El ve Sıfır Ev Eşyaları	Cengiz Topel Cd. No:17/B, Ümraniye	2909185	4102166	33	9
+İstikbal Kerman Mobilya Ev Concept Siemens Beyaz Eşya	Akkent Mah. No:202 Yeni Terminal Karşısı Merkez, Çorum	3492583	4054651	33	9
+Salihli Emin Ev Konsept İpek Mobilya İdaş Profilo Bayiiliği	Belediye Caddesi 14A, Salihli	2813251	3848398	33	9
+Gül Ticaret - Eyyüp Çarşı - Beyaz Eşya Küçük Ev Aletleri	Akçakale Cd, Eyyübiye	3879833	3714762	33	9
+My Prefabrik Ev Villa Çelik Evler Ahşap Ev Konteyner Evler Keşan	çanakkale yolu üzeri efes bulvarı, Keşan	2662217	4084984		9
+Saklı Ev	Saklıkent Caddesi 295, Konyaaltı	3033766	3684317	4	9
+Kalem Ev	gacık inönü caddesi no:54, Yalova	2934601	4060638		9
+Horozlu ev	Bıçkıdere Köyü - Ömerli, Çekmeköy	2933752	4108734	1	9
+Umit Ev Otel	Alacatino 48 Hotel, 5193. Sokak 62, Çeşme	2637892	3828602	4	9
+Özbek Keşkek Ev	6002. Sk. no :2, Urla	2670796	3836645	1	3
+Küçük ev Cafe	Zafer Cd. No:158, Urla	2675617	3832046	2	9
+Zeytindalı Ev Yemekleri	Primemall otopark girişi karşısında, Dr. Sadık Ahmet Cd, İskenderun	3616342	3657484	1	9
+Özdilek Ev Tekstili	Kayalar Mahallesi Menderes Bulvari No:185, Denizli	2905750	3781970	33	9
+Geyikli EV OTEL	Hürriyet mahallesi sahil yolu caddesi No 45 geyikli, Ezine	2615872	3980238	4	9
+Peşgun Ev Yemekleri	Mehmet Pirinç Sk No:1 D:A, Ortaca	2876444	3683905	1	9
+Ev-Kur Spot	Toplum Sokak 9C, Kuşadası	2726617	3785699	33	9
+Küçük Ev Emlak	50. Yıl Cd, Kuşadası	2726229	3785990		9
+Niyazibey Ev Yemekleri	Fevzi Paşa Blv 154 A, Konak	2713936	3842242	1	9
+KÜÇÜK Ev Restaurant	Hermiyas Caddesi 71, Milas	2759741	3723928	1	9
+Yön-Ev Gayrimenkul	Gazeteci Hasan Tahsin Cd. 35-B, Karabağlar	2711494	3840133		9
+Ckm Ev Mobilyalari	İstiklal Cd. No 221, Biga	2723860	4023206	33	9
+Şovalye Taş Ev	Doğu Gazi Blv. NO:133, Efeler	2784956	3784842	2	9
+Ev-Kur Gayrimenkul	Şair Eşref Sk. 14b, Ödemiş	2797427	3822992		9
+Taş Ev Köfte	Akhisar	2790628	3876122	1	3
+Başarmış Ev Konsept	Hükümet Caddesi 8B, Tavas	2907065	3757267	33	9
+Kurtaran Ev Sahiplendirme	Yeşilbayır, Yeşil Bayır Cd No:20, Küçükçekmece	2875373	4104402		9
+Kırıktabak Ev Yemekleri	Milliyetçi Sk. No:6, Bakırköy	2887173	4097875	1	9
+Polat Ev Göztepe	Tepegöz Sok, Kadıköy	2906155	4097879	4	9
+Yağmur Ev Yemekleri	Atatürk Blv. No:40, Isparta	3056093	3777504	1	9
+Doğrular Ev Ürünleri	3. OSB Büyükkayacık Mah. 7. Sok. No:6, Selçuklu	3263069	3796732	33	9
+Foresta Ev Kafe	1955. Sk. No:2, Çankaya	3270781	3989528	2	3
+Safir Ev Consept	Ahmet Sapmaz Blv, Çukurova	3529932	3703445	33	9
+Asya Ev Yemekleri	İstiklal Cd. 87 A, Çayırova	2938100	4082758	1	9
+ProfCatering and Ev Yemekleri	Şemsettin Günaltay Cd. No:310, Çankaya	3288515	3989072	1	9
+Semah Ev Tekstil	Ekin Cd. No:7, Çorum	3495831	4054070	33	9
+Şahan Ev Pastaları	Kirazlı Dere Cd, Amasya	3584525	4066188	33	9
+Ters Ev Malatya	İmamoğlu Sk. No 22, Battalgazi	3832077	3834399	2	9
+Erhan Ev Aletleri Ltd. Şti.	Mustafa Kemal Caddesi 72B, Kahta	3861546	3778876	33	9
+Yusuf Usta Ev Yemekleri	Atatürk Blv. NO:4, Çeşme	2637164	3828687	1	9
+Eski Ev Otel Alaçatı	Alacati Eski Ev Hotel, 11008. Sokak 5, Çeşme	2637227	3828557	4	9
+Kajunn cafe ve ev yemekleri	2. Cd. 14/A, Muratpaşa	3066752	3689025	1	3
+Ev-Cem Kahvaltı Sofrası	Küme evleri, 2028. sokak, 07600 Manavgat/Antalya	3152261	3688034	1	9
+Güzelbahçe Merkez Ev Yemekleri	Mithatpaşa Cd. 102A, Güzelbahçe	2689165	3837812	1	9
+Devecioğlu Restaurant Ev Yemekleri	Koray İş Merkezi, Şeyhül İslam Ömer Lütfi Cd. Da:10, Bodrum	2729266	3710439	1	9
+Bizim Ev ev Yemekleri	6373. Sk. No. 5 D:B, Karşıyaka	2709095	3846527	1	3
+Ekol Ev Kısıkköy Mağazası	Yol Üstü Mevkii Sokak 81, Buca	2722733	3827912		9
+Yaren Ocakbaşı ve Ev Yemekleri	Berin Taşan Sk 16/B, Karşıyaka	2711508	3845974	1	9
+Gonca Lokantası Ev Yemekleri	Best Western PREMIER Karşıyaka, Anadolu Caddesi 695	2710909	3846638	1	9
+Tuana kafe ve ev yemekleri	1643/35 Sk no:5 D:f, Bayraklı	2718013	3846382	1	3
+Zeytinyağlım Ev Yemekleri & Pide	Fatih Sultan Mehmet Caddesi 2B, Bornova	2720786	3846447	1	9
+HOCA PERDE EV Tekstil	Kadıağa Caddesi 32, Milas	2777995	3731623	33	9
+Bigasik Kahvalti ve Ev Yemekleri	Aralık Sk. No:10, Milas	2777686	3731244	1	9
+Beyzade Ev Yemekleri & Catering	761. Sk. Astis San. Sit No:35-37, Efeler	2786793	3784382	1	9
+Melek Abla ev yemekleri	Atatürk Cd. No:18/A, Ula	2832722	3705824	1	9
+Şefo Mantı TAŞ EV	344. Sokak 15, Karesi	2784493	3966199	1	9
+Şefo Mantı TAŞ EV	344. Sokak 15, Karesi	2788625	3964547	1	9
+Efem Ev Yemekleri 2	Cumhuriyet Myd. no:2/A, Bandırma	2796997	4035477	1	9
+Yiğitler Lokantası Ev Yemekleri	Yiğitler Caddesi, Marmara	2752577	4049699	1	9
+Lezsetbasi Ev Yemekleri ve Izgara	Hoca Alizade Cd. No:4 D:1, Osmangazi	2906894	4018093	1	9
+Tete'nin Mutfağı Ev Yemekleri	Bayrak Sk. No:31/C, Nilüfer	2897956	4023196	1	9
+Selimpaşa Hanımeli Ev Yemekleri	Kadir Has Cd, Silivri	2836656	4105369	1	9
+İstanbul Çorba ve Ev Yemekleri	Mevlana Cd. No:4 D:f, Küçükçekmece	2877932	4098774	1	9
+Doyuran Köfte ve Ev Yemekleri	223 sok A 3 tekmüskop sanayi sitesi, Ergene	2786527	4121570	1	9
+Sıemens - Aker Ev Aletleri	Koca Mustafapaşa Caddesi 109, Fatih	2893204	4100388	33	9
+Hanımeli Ev Yemekleri Kadıköy	Çuhadarağa Sokak 26, Kadıköy	2902649	4099150	1	9
+Sinop Mantı ve Ev Yemekleri	Gültepe Talatpaşa Caddesi, Mecnun Sk 10/A, Kağıthane	2900165	4107835	1	9
+Atila Özer Karikatürlü Ev	Fabrikalar Sokak 5, Tepebaşı	3050931	3978193	21	9
+Annem Geleneksel Ev Lezzetleri	menderes apt, Adnan Menderes Blv. no7, Kütahya	2998377	3942077	1	9
+Neşeli köy tepetaklak ev	Etimesgut	3257153	3982187	32	3
+YA-BA Ev Aletleri	Bağdat Caddesi 334B, Maltepe	2912979	4092673	33	9
+Fuzul Ev - Sultanbeyli Şube	Mehmet Akif Mahallesi Fatih Bulvari No:254A, İstanbul	2927217	4096561		9
+Eski Ev Tarihi Konak	Istanbul Yol Uzeri, Kahramankazan	3268979	4023328	1	9
+Kervansaray Beypazarı Ev Baklavacısı	Demirciler Sk. No:39, Beypazarı	3191942	4016864	33	9
+Burak Perde ve Ev Tekstili	Veli Paşa 1. Sk. No:17, Çorum	3495475	4054768	20	9
+Adacenter Dayanıklı Ev Aletleri	Eski Kazımpaşa Caddesi 54/1, Adapazarı	3037791	4077807	33	9
+Ev yemekleri ay cafe	Bayır Mahallesi, Cafe Ay, bedesten işhanı, Kemal Güneş Cd. Bedesten, Karabük	3261829	4119597	1	9
+Çınaraltı Lokanta ve Ev Yemekleri	Zonguldak	3179306	4146280	3	3
+Seral Ev Ve Otel Tekstil	Yaşar Doğu Cd. No:56, Tekkeköy	3643149	4124150		9
+Yurdakul Kumas Ve Ev Tekstili	Eski Sanayi Sitesi 28.Cadde, Canik	3635419	4127406	33	9
+Yakakent Bizim Ev Kafe	Cumhuriyet Caddesi 116, Yakakent	3552183	4163424	2	9
+Tuna Ev Tekstil Urunleri	DEVLET KARAYOLU CADDESİ NO:258/B, Arsin	3989713	4095365	33	9
+Gökkuşağı Pastane&Ev Yemekleri	Cumhuriyet Blv, Midyat	4135176	3742006	1	9
+Ilpa Ev ve Ofis Mobilyaları	Hafiziye mahallesi Kazım Karabekir Caddesi Baran Apt, No:97/a, İpekyolu	4338254	3849998	33	9
+Altinvadi Ev Yemekleri Tabldot and Catering	Beste Sk. No:32/B, Esenyurt	2864392	4104162	1	9
+Profilo Ev Aletleri Demir Yalçın Tic	Cengiz Topel Caddesi 53, Eyüpsultan	2892830	4108404	33	9
+Reçelci Dede Ev Reçelleri 1910	Şelale Caddesi 109, Kestel	2922165	4016595	33	9
+Hanımağa Beyaz Ev Kurban Çiftliği	Cumhuriyet caddesi 3362. sok Cumaköy, Gebze	2949015	4091541		9
+Fera Özlüce Ev Dekorasyon, Züccaciye, Çeyiz	Ahmet Taner Kışlalı Blv. No:35 D:C, Nilüfer	2891484	4022627	33	9
+Denizli Anahtariniz BİZDE Emlak,Ev,Gayrimenkul	10148. Sokak 5, Merkezefendi	2902275	3777874		9
+Şafak ticaret ev dekorasyon duvar kağıdı	Faik Şahenk Bulvarı 23, Niğde	3468494	3797034	33	9
+Kaltur Ev Pansiyon Restaurant - Mini Suite	Yalova	2921566	4058214		3
+Kucuk Ev	aktur tatil sitesi datça	2787949	3675821	1	9
+Eski Ev	Damlataş Caddesi 44, Alanya	3199336	3654329	1	9
+Eski Ev	1005. Sokak 1/a, Selçuk	2737095	3795039	1	9
+Sezerler Ev Concept	General Dursun Bak Cd. no 22, Gelibolu	2667453	4040781	33	9
+Özdilek Ev Tekstili	Abdurrahman Mahallesi Talat Paşa Caddesi No.59 22100 Merkez / Edirne	2657130	4166679	33	9
+Özdilek Ev Tekstili	Atakent Mahallesi Çiçekli Vadi Caddesi No.1 34200 Küçükçekmece /, İstanbul	2879110	4105439	33	9
+Papatya Ev Yemekleri	Marmaris	2804465	3669237	1	3
+Sote Ev Yemekleri	893. Sk. No:13/A, Fethiye	2911930	3665399	1	3
+Güveç Ev Yemekleri	Süleyman Demirel Blv. No:226, Fethiye	2915004	3663163	1	9
+Bizim Ev Yemekleri	Bülent Ecevit Blv. Rüyamkent 1 b blok no:5/D, Muratpaşa	3074712	3685842	1	9
+Osmanlı Ev Concept	Fevzi Çakmak Caddesi 88A, Silifke	3392836	3637753	33	9
+Yuvam Ev Yemekleri	Çankaya Mah. 4718. Sk. Bahri Ok İş hanı 5-7-8, D:9, Akdeniz	3462667	3679629	1	9
+Didim Ev Turu	1463. Sokak 10A, Didim	2726720	3736748		9
+Kenan Ev Mobilya	Ordu Caddesi 76/c, Karabağlar	2711472	3839639	33	9
+Dündar Ev Cihazları San Tic Ltd Şti	6909/1. Sokak 8, Torbalı	2725656	3821160		9
+Özcan ev tekstil	78. Sk. no26/A, Nazilli	2832111	3791487	33	3
+Yıldız Ev Yemekleri	Güllü Sk. No:16 C D:E, Nilüfer	2895422	4020588	1	9

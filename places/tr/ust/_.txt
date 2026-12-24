@@ -1,0 +1,401 @@
+#3_57_82 3_52_76 3_53_80 3_79_82 3_56_80 3_65_75 3_72_73 3_73_82 3_53_82 3_61_73 3_54_74 3_71_74 3_68_80 3_71_83 3_67_72 3_58_81 3_53_79 3_54_82 3_60_76 3_77_82 3_56_74 3_55_83 3_72_74 3_54_75 3_71_81 3_68_73 3_74_82 3_64_82 3_81_82 3_86_76 3_55_80 3_70_83 3_67_82 3_80_77 3_86_78 3_54_80 3_55_75 3_56_75 3_55_78 3_62_82 3_69_75 3_69_81 3_62_73 3_71_77 3_59_81 3_74_73 3_82_79 3_58_82 3_70_81 3_75_74 3_55_74 3_65_79 3_72_72 3_72_82 3_78_79 3_54_76 3_70_77 3_54_79 3_64_75 3_70_74 3_53_78 3_73_80 3_53_77 3_53_76 3_55_79 3_56_73 3_55_73 3_65_82 3_54_77 3_56_82 3_57_81 3_58_73 3_63_81 3_62_81 3_70_73 3_73_81 3_63_80 3_52_79 3_52_80 3_57_80 3_60_81 3_55_82 3_60_79 3_69_77 3_58_80 3_55_81 3_61_79 3_60_77 3_74_74 3_77_74 3_78_77 3_61_75 3_53_81 3_64_72 3_69_73 3_58_75 3_65_76 3_66_74 3_68_75 3_68_76 3_66_79 3_65_80 3_63_82 3_73_75 3_76_75 3_81_74 3_82_75 3_80_75 3_51_80 3_60_78 3_57_76 3_75_81 3_52_78 3_52_81 3_53_83 3_52_82 3_64_83 3_57_73 3_55_76 3_59_72 3_59_73 3_58_77 3_61_74 3_75_82 3_71_73 3_86_77 3_64_73 3_80_80 3_63_73 3_58_72 3_60_72 3_79_81 3_83_75 3_83_74 3_65_72 3_66_72 3_82_74 3_67_73 3_68_72 3_80_79 3_66_73 3_78_75 3_69_74 3_70_76 3_78_80 3_62_77 3_63_79 3_78_76 3_61_77 3_71_72 3_70_82 3_64_79 3_59_82 3_73_74 3_54_73 3_76_76 3_64_80 3_77_81 3_72_80 3_83_77 3_54_78 3_84_76 3_74_79 3_59_80 3_54_81 3_60_75 3_56_79 3_71_82 3_66_78 3_66_81 3_86_79 3_73_72 3_62_76 3_71_78 3_57_75 3_55_77 3_67_79 3_66_80 3_57_77 3_56_76 3_80_74 3_56_78 3_62_78 3_74_76 3_68_82 3_59_75 3_81_78 3_81_75 3_75_76 3_54_83 3_56_83 3_82_82 3_65_83 3_79_74 3_59_74 3_58_74 3_60_74 3_63_75 3_63_74 3_64_74 3_58_79 3_58_76 3_59_78 3_69_79 3_58_78 3_59_77 3_59_76 3_59_79 3_63_78 3_63_76 3_64_76 3_64_78 3_67_75 3_65_77 3_66_76 3_67_76 3_69_76 3_68_83 3_71_76 3_88_75 3_68_77 3_68_78 3_67_78 3_68_79 3_70_78 3_76_81 3_84_74 3_86_81 3_70_84 3_60_80 3_61_80 3_61_81 3_64_81 3_62_80 3_67_81 3_60_82 3_61_82 3_65_81 3_66_82 3_69_80 3_70_80 3_71_75 3_71_79 3_71_80 3_72_81 3_72_78 3_72_76 3_72_75 3_72_83 3_78_82 3_73_73 3_73_78 3_73_79 3_74_81 3_74_77 3_75_73 3_76_74 3_76_73 3_75_75 3_74_75 3_74_78 3_76_77 3_77_78 3_77_75 3_77_73 3_79_75 3_80_73 3_81_76 3_79_78 3_79_76 3_83_82 3_67_83 3_69_83 3_80_76 3_81_77 3_82_76 3_77_79 3_78_81 3_79_80 3_79_79 3_80_81 3_81_81 3_76_80 3_82_77 3_83_78 3_83_76 3_84_77 3_84_75 3_83_80 3_83_79 3_85_80 3_85_77 3_85_78 3_87_80 3_88_79 3_82_81 3_84_82 3_85_82 3_88_76 3_87_75 3_87_74
+Rasim Usta	Kemalpaşa Cd. No:54, Çeşme	2637461	3828472	1	9
+Usta Donerci	Forum Magnesia, Yunusemre	2740053	3861635	1	9
+Usta Dönerci	Güler Sok No: 7, Osmangazi	2899590	4028164	3	9
+Remzi Usta	4608. Sk, Akdeniz	3462303	3679860	1	4
+Bedri Usta	Libadiye Cd. No:81, İstanbul	2907163	4100357	1	9
+Kemal Usta	Caher Dudayev Blv No:139 D:B, Karşıyaka	2708974	3846607	1	9
+Mustafa Usta	Ali Alp Böke Cd. No:81/B, Karşıyaka	2710570	3846458	1	9
+Nihat Usta	Adnan Menderes Cd. No:114, Akçaabat	3957584	4102170	1	9
+Ustam Kokoreç	Mustafa Kemal Cd. No:114A, Bornova	2720504	3846166	1	9
+Ustad Restaurant	Kız Kulesi Sk. No :22, Çankaya	3287039	3989016	1	9
+Abidin Usta	Alacamescit Mahallesi, Bayathane Cd. No:8, Osmangazi	2906629	4018518	1	9
+Abidin Usta	Bursa Cd, Kestel	2920166	4019772	1	9
+Selami Usta	Hollanda Cd. 13/A, Çankaya	3285680	3986825	1	9
+Numan Usta	22. Sk. No:10, Afyonkarahisar	3053880	3875621	1	4
+Ustun Palmie	Baruthane Cd. 63/A, Şişli	2898208	4105168	33	9
+Gazi Usta	Cumhuriyet Cd. No:4, Kütahya	2998428	3941899	1	9
+Ekrem Usta	Erler Mah Dumlupınar Blv., No:22, ( Eskişehiryolu, Mesa koru no:22, Etimesgut	3267953	3989584	1	9
+Ekrem Usta	Bankacılar Cd No:24, Yenimahalle	3280267	3996067	1	9
+Üstadlar Ocakbaşı	Sütçü Yolu Cd. No:85A, Ataşehir	2909806	4098512	1	9
+Ustuncizgim Anaokulu	Devlet sahıl yolu altı, Akçaabat	3962500	4100751	10	9
+Kebapta Ramazan Usta	11048. Sokak No:3, 35930, Çeşme	2637540	3828651	1	9
+Bolulu Hasan Usta	Alsancak, Cumhuriyet Blv No: 99, Konak	2713264	3842725	1	9
+Bolulu Hasan Usta	4174. Sokak, Bornova	2720996	3843107	33	9
+Bolulu Hasan Usta	Tunalı Hilmi Cd. 80A D:80A, Çankaya	3286102	3990681	2	9
+Dondurmacı Hüsnü Usta	Büyük Deniz Sahil Cd. No:2, Foça	2675384	3866653	33	9
+Ali Usta Restaurant	228. Sk. no:6A, Marmaris	2825956	3684716	1	4
+Dürümcü Bedir Usta	Yüksekalan mah. F. Altay Cad. 1, benlioğlu işh No:8, Muratpaşa	3071110	3688944	1	9
+Ustalar Pide Salonu	Üzümlü köy girişi Kalkan Antalya, Kaş	2940027	3631790	1	9
+Cigerci Eyup Usta	Barınaklar Blv. No:41, Muratpaşa	3076767	3685174	1	9
+Ciğerci Eyüp Usta	Aspendos Blv. 59/1, Muratpaşa	3073808	3688855	1	9
+Kanatcı Nedim Usta	OFO OTEL ÇAPRAZI, Kanatçı Nedim Usta, Havaalanı Cd. 4/a, Muratpaşa	3079792	3685536	1	9
+Cigerci TURAN USTA	Güllerpınarı Mahallesi Emiroğlu Sokak Güven Apartmanı 16 / B, Alanya	3201735	3654545	1	9
+Dönerci Ali Usta	Zuhal Cd. No:59, Maltepe	2915687	4092130	1	9
+Midyeci Şehmus Usta	Gündoğan Sahil Şeridi Küme Evleri No:24 Limanı Karşısı, Bodrum	2734639	3713031	1	9
+Kazım Usta Restaurant	Mahmut Esat Bozkurt Caddesi No:14/A, Kuşadası	2725560	3786125	1	9
+Akşehirli Umit Usta	Tavaslı Sk. No:8, Kuşadası	2726143	3786148	1	9
+Kokorecci Asim Usta	Burak Reis Cd. No:226A, Bornova	2719897	3844083	1	9
+Nejat Usta Bornova	Evka 3 Mah.129/11, Sanayi Sitesi No: 35 4, Bornova	2725049	3846302	1	9
+Yenipazarlı Kazım Usta	39. Sk. No:11/A, Efeler	2784528	3784530	1	4
+Dürümcü Hüseyin Usta	Barbaros Cad, Çerkezköy	2799662	4128724	1	9
+Köfteci Mehmet Usta	Şht. Kamil Balkan Cd. 48 A, Bayrampaşa	2889650	4106294	1	9
+Konyalı Fikret Usta	SELVİLİ MAH. ŞEHİT PİLOT VOLKAN KOÇYİĞİY BULVARI NO:55 GÖZEL, Şht., Karabağlar	2712897	3837810	1	9
+Usta Eller Anaokulu	Sıla Cd. no:7/D, Nilüfer	2890178	4022988	10	9
+Vedat Usta'nın Yeri	Prestij sk no 10, Pendik	2930248	4091410	1	9
+Dönerci Abdulah Usta	Ersan Sk. No:28, Nilüfer	2893777	4021032	3	9
+Tatlıcı Ferhat Usta	No:, Abdi İpekçi Cd. 29 A, Esenyurt	2869451	4100969	33	9
+Dönerci̇ Ahmet Usta	Teraziler Cd. No:3/A, Sancaktepe	2919694	4101318	1	9
+Geldoy Selami Usta	Alpay İzer Sok. No:7, Bakırköy	2887251	4099663	1	9
+Çiğköfteci Ali Usta	Muhzirbaşı Sk. No:6, Fatih	2897500	4101449	1	9
+Donerci Celal Usta	Ankara Cd. No: 30/A, Fatih	2897489	4101360	1	9
+Dönerci Celal Usta	Reşit Paşa Cd. 75/B, Ümraniye	2910359	4101462	1	9
+Urfalı Hacı Usta	Simitçi Şakir Sk. No:18/A, Fatih	2894928	4101179	1	9
+Paçacı Mahmut Usta	Kızanlık Cd. No:16A, Fatih	2894944	4101593	1	9
+Dönerci Şahin Usta	Kılıççılar Sok. No:9, Fatih	2897022	4101078	1	9
+Galata Üstad Restaurant	Rüstem Paşa Yeni Galata Köprüsü, Haliç Tarafı No:5, Beyoğlu	2897410	4102149	1	9
+Hasan Usta Kebap	Hasan Usta Kebap, Dr. Eyüp Aksoy Cd. No: 29, Kadıköy	2902812	4100449	1	9
+Kemal Usta Waffles	Caferağa Mah. Moda Caddesi Erdem Apt No: 180 / B, Kadıköy	2902292	4098131	33	9
+Kokoreççi Durmuş Usta	Öznur Sk. No:9, Üsküdar	2907058	4100623	3	9
+Kenan Usta Ocakbaşı	Kurabiye Sk. No:18, Beyoğlu	2898227	4103646	1	9
+Dönerci Necip Usta	Fahrettin Kerim Gökay Caddesi 257C, Kadıköy	2907230	4098100	1	9
+Dürümcü Sedat Usta	Namık Kemal Cd. 2/1, Eyüpsultan	2894921	4107699	1	9
+Bedri Usta Kandilli	Boğaziçi Kandilli Evleri, Üsküdar	2906597	4106759	1	9
+Selahattin Usta Kokorec	Çengelköy Cd. 17/A, Üsküdar	2905324	4105038	1	9
+Yusuf Ustanin Yeri	Köprübaşı Caddesi No:39, Beyşehir	3172111	3767682	1	9
+Bolulu Mehmet Usta	Hoca Cihan Tekke Cd. No:46, Selçuklu	3247068	3787857	1	9
+Kofteci Koca Usta	İstasyon Cd. No: 25, Tepebaşı	3051016	3977956	1	9
+Ikram Ali Usta	İsmet İnönü Cd. 41 / a, Afyonkarahisar	3055326	3875349	1	9
+Zeki Usta Kebap	Huzurevleri Mahallesi, Türkmenbaşı Bulvarı Hadi Hansoylu Apart., Çukurova	3527389	3703889	1	9
+Katmerci Zekeriya Usta	Bay Hilmi Gç. No:16/C-D, Şahinbey	3738275	3706223	33	9
+Reşit Usta Kebap	Reşit Usta Kebap Yeni baraj mahallesi Reşit Usta Kebap, Bülent Angın, Seyhan	3531761	3701791	1	9
+Karadenizli Dursun Usta	Karacakaya cad, Yağız Sk. No:9, Altındağ	3289671	3995816	1	9
+Pirzolacı Yusuf Usta	Muhsin Yazıcıoğlu Caddesi 30/c, Çankaya	3280989	3990057	1	9
+Kebapçı Halil Usta	Ocukoğlu Sk. No:6, Şehitkamil	3738559	3707746	1	9
+Adanalı İsmail Usta	Şht. Meryem Yılmaztürk Cd. 75/A, Çankaya	3281952	3991706	1	9
+Dönerci Kenan Usta	Hatboyu Cd. No: 38/A, Tuzla	2930348	4084175	1	9
+Ümit Usta Pastanesi	Merkez Mahallesi Prof. M. Aksoy Caddesi No:2 Değirmendere/Gölcük	2978319	4072192	33	9
+Ustam Ocakbaşı Kazasker	Şemsettin Günaltay Cd. 125/D, Kadıköy	2908547	4096816	1	9
+Dönerci Mevlüt Usta	10, Kaptanıderya Cd. Soğanlık, Kartal	2920436	4091491	1	9
+Dönerci Kadir Usta	Elalmış Cd. No:50/1, Ümraniye	2913056	4100357	1	9
+Donerci Zeki Usta	Ankara Cd No:49, Sancaktepe	2921139	4100999	1	9
+Künefeci Şahin Usta	100. Yıl Blv No:66, Yenimahalle	3274633	3996829	2	9
+Sem usta restaurant	Madenli, Prof. Dr. İskender Sayek caddesi No:2/3 Madenli mah Hado, Arsuz	3598549	3647614	1	9
+Tufan Usta Tesisleri	Adana-şanlıurfa Otoyolu, Osmaniye	3620628	3709225	10	9
+Canikli Yusuf Usta	109. Sk, Canik	3634687	4126647	33	4
+As Kasap Şahin Usta	emek mah. ibrahimli yo'lu cad. no:16, D:a, Şehitkamil	3734579	3707254	33	9
+SAKIP USTA Gaziantep	Kemal Köker Cd. No:55 D:53, Şahinbey	3736656	3706294	1	9
+Küşlemeci Mehmet Usta	Kemal Köker Cd. No:25 A, Şahinbey	3737118	3706359	1	9
+Katmerci Abdo Usta	Dayı Ahmet Ağa Sk. no42/A, Şehitkamil	3737962	3706464	33	9
+Mem Et Usta	Fatih sultan Mehmet cd, Kazancı Tepe Sk. 61/A, Çermik	3944954	3813359	1	9
+Adanalı Kadir usta	YENİKENT MAH 22.CADDE NO:1/A:1, Kızıltepe	4063446	3723552	1	9
+Ciğerci Muharrem Usta	Akkoyunlu 4.sk, Kayapınar	4015147	3792876	1	9
+Kadayıfçı Saim Usta	Sur Mah Gazi Cad. Kılıçlı Pasajı 13/B	4023701	3791542	33	9
+Paçacı Fazıl Usta	Peyas 257 Sokak Diclekent Villaları, Kayapınar	4017942	3794764	1	9
+Balıkcı Zeki Usta	Şok, İstiklal Caddesi 80a, Akçaabat	3956695	4102368	1	9
+Usta Park Hotel	Şht. İbrahim Karaoğlanoğlu Caddesi 6, Ortahisar	3973282	4100569	4	9
+Yahya Usta Nusaybin	İpekyolu Cd. No: 38, Nusaybin	4120120	3709140	1	9
+Hasan Usta Ev Yemekleri	3005. Sk, Çeşme	2630581	3832707	1	4
+Nazmi Usta Girit Dondurmaları	Reha Midilli Caddesi 82, Foça	2675509	3867076	33	9
+Çanakkale Helvacısı Kadir Usta	Arap İbrahim Paşa Cd. No:24, Çanakkale	2640427	4014530	33	9
+Usta Dönerci - ErUsta Avm	Abdurrahman Mah. Talat Paşa Cad. No:59 D:155 Erasta AVM, Edirne	2657096	4166663	3	9
+Çınar Dondurma Atilla Usta	Atatürk Cd. No:87/B, Datça	2768885	3672315	33	9
+Hacı Ustanın Yeri Ocakbaşı	Murat Apt, Belediye Cd. No:18 D:B, Konyaaltı	3065412	3687548	1	9
+Meshur Donerci Aydin Usta	ADO Park Antalya Stadyumu, İsmail Baha Sürelsan Cd. 2/12 Altı, Muratpaşa	3066740	3688801	1	9
+Ramazan Ustanın Yeri Alanya	Gazi Abdurrahman Doğuş Sk. No:12, Alanya	3199834	3654878	1	9
+Mersinli Hasan Usta Tantuni	İsmet İnönü Blv. Çekmez Apt No:292/A, Yenişehir	3459936	3679280	1	9
+Zeki Usta Kebap Mersin	Hürriyet Mahallesi İsmet İnönü Bulvarı Kerem Cebi Apt. Zemin Kat No, Yenişehir	3459902	3679334	1	9
+Kerebiççi Hayri Usta Pozcu	Güvenevler mah. GMK Bulvarı, Gültekin Apartmanı altı. No: 376/C, Yenişehir	3459025	3678177	33	9
+Ali Usta Oltu Kebap	Vali Hüseyin Öğütçen Cd No: 29/A, Balçova	2703823	3839243	1	9
+BALIKÇI USTAM (Balık, Meze)	LİMAN KARŞISINDA, Lunapark tarafından geliniz, sol yandaki Migrosun, Didim	2727470	3735028	1	9
+Nuri Usta Samsun Pidecisi	Atatürk Cd. No:233, Bodrum	2728564	3696740	1	9
+Bedii Usta Kebap Salonu	3415. Sk. No:1, Tarsus	3489699	3691697	1	4
+Usta Dönerci - Tarsu Avm	Adana Blv. Tarsu Alışveriş Merkezi No:57 D:132, Tarsus	3490460	3692033	3	9
+Şeref Usta Kebap Salonu	Ali Rıza Avni Blv No: 15 A, Karabağlar	2711903	3840168	1	9
+Kokoreççi Baki Usta - Bostanlı	Cemal Gürsel Cd. 500 / B, Karşıyaka	2709764	3845773	1	9
+Veli Usta Balık Restaurant	Alsancak Mahallesi, Cumhuriyet Blv no:131/a, Konak	2713550	3843029	1	9
+Meşhur Tavacı Recep Usta	Güzeltepe 747 cadde, Dikmen Vadisi 3. Etap No: 2, Çankaya	3284613	3988482	1	9
+Cem Usta Kumrucum Bozkoy	Cemal Ergün Cd. No:52, Yunusemre	2738783	3860982	3	9
+Bolulu Hasan Usta Aydın	Adnan Menderes Bulvarı 105A, Efeler	2784565	3783860	2	9
+Kokoreççi Yaşar Usta'nın Yeri	Tepecik Blv. No:107, Efeler	2786018	3783252	1	9
+İbrahim Usta Pide Kebap	Bahcelievler mah. Yıldız sok No:2/A, Beyoğlu Cd, Altıeylül	2788958	3963020	1	9
+Kebap hane Gani Usta	Alim Sk. No:2, Nilüfer	2895433	4020399	1	9
+Usta Dönerci - As Merkez Avm	Sönmez Plaza Tesisleri, Yeni Yalova Yolu, As Merkez AVM 9. Km, Osmangazi	2906238	4025564	3	9
+Pilavcı İslam Usta Beykent	Cumhuriyet Mahallesi Gürpınar Yolu Caddesi No: 18A-19A Dükkan No:, Büyükçekmece	2862859	4101911	2	9
+Ali Haydar Usta Bahçelievler	Karaoğlanoğlu Cd. No:41, Bahçelievler	2885037	4099580	1	9
+Meşhur Tantunici Mesut Usta	Sezer İş Merkezi, Gülbahar Cd. No:55, Bağcılar	2881303	4104289	1	9
+Canan Usta Bafra Pide	Vatan Cd. No: 89/b, Kapaklı	2798412	4133358	1	9
+Gorele Sakir Usta Pide	No:53/A, Kulaksız Cd, Beyoğlu	2896372	4103717	1	9
+Super Mario Emin Usta	Makaracılar Cd. No:17, Beyoğlu	2897068	4102241	1	9
+İrfan Usta Görele Pidecisi	Doğuşkent Cd. 18-30, Maltepe	2913992	4094014	1	9
+Ahmet Usta Islama Köftecisi	Yasa Cd. no:11, Kadıköy	2902440	4099088	1	9
+Meşhur Dondurmacı Ali Usta	Moda Cd, Kadıköy	2902292	4098166	33	9
+Dönerci Celal Usta Çağlayan	Dr. Cemil Bengü Cd, Şişli	2898279	4106960	1	9
+Konyalı Ferdi Usta Ortaköy	Muallim Naci Cd. No:25/A, Beşiktaş	2902611	4104849	1	9
+Edirne Ciğercisi Naci Usta	Ihlamurdere Cd. No:111/a, Beşiktaş	2900208	4104811	1	9
+Balkaya Pastanesi Erol Usta	Şht. Er Cihan Namlı Cd No:129, Şişli	2899251	4107637	33	9
+Usta Dönerci - İyaş Avm	IyaşPark Alışveriş ve Yaşam Merkezi, Ertokuş Cd. No: 156 D:13, Isparta	3054496	3778194	3	9
+Usta Dönerci - Novada Avm	Veysel Karani Cd, Selçuklu	3252438	3794936	3	9
+Usta Dönerci - Kent Plaza	Ziya Ülhak Cd, Selçuklu	3249453	3790550	3	9
+Ayten Usta Gurme Restoran	Parklar Sokak, Tepebaşı	3048649	3978256	1	9
+Usta Dönerci - Sera Avm	Akkent Mah.Eskişehir Yolu Üzeri 1. Km No:1 K:1 D:37 Sera Kütahya AVM	2999539	3943549	3	9
+Salih Usta Full Service	İstanbul Yolu 12. Km Ergazi Mah.Başkent Oto Sanayi Sit 1808. Cadde, Yenimahalle	3271132	3994819	27	9
+Adanali Ismail Usta Cayyolu	Beyler Cd. No:136 D:3, Çankaya	3270214	3986418	1	9
+Usta ve Şef Et Lokantası	Billur Bağları Cd. No:1/B, Melikgazi	3551382	3869370	1	9
+Meşhur Kebapçı Cahit Usta	5/B, &, 1376. Sokak, Ceyhun Atuf Kansu Cd, Çankaya	3281607	3990046	1	9
+Usta Dönerci - Almer Avm	Almer Alışveriş Merkezi, İstasyon Cd. No:3, Kocasinan	3548619	3872318	3	9
+Nizam Usta Oltu Kebap	Demirhendek Cd. No:166, Altındağ	3290600	3995399	1	9
+Şerif Usta'nın Yeri Aydınlıkevler	Şht. Mustafa Baş Cd. 8/D, Altındağ	3287139	3996263	1	9
+Naz Ustuner Beauty Center	Bağlar Cd. No:223/D, Çankaya	3287593	3989940	33	9
+Trabzonlu Yuksel Ustanin Yeri	(Marmara Kağıt Fab. Karşısı), Bilecik	3002075	4025812	1	9
+Yahya Usta Yakında Hizmetinizde	A, Bolu	3158076	4073952	1	4
+Kebapcı Zade Nurettin Usta	Taşhan Cd. No:19, Çorum	3495189	4055029	1	9
+Lezzetli Döner Aydın Usta	İlkadım	3633292	4129415	1	4
+Şükrü Usta Bayram Lokantası	Haliliye	3881077	3715851	1	4
+Burhan Usta Köfte Balık	Adnan Kahveci Blv. No:35/A, Akçaabat	3960238	4101431	1	9
+Hakki Usta Nin Yeri	Söğütlü Mahallesi adnan kahveci bulvarı aydın apartmanı altı ulu, Akçaabat	3960698	4101284	1	9
+Yol Üstü Coffee & Tea Garden	İzmir/ Denizli yol üzeri Atça mevki, Sultanhisar	2822125	3788603	1	9
+Can Ocakbaşı (Adana'lı Mazlum Usta)	Demirkapı Köyü, Susurluk	2808525	3981060	1	9
+Yaşar Usta Burma Kadayıf ve Baklava	Mahallesi, Alemdağ Cd No:470, Ümraniye	2911992	4102101	33	9
+Yaşar Usta Burma Baklava Kadayıf	Mevlana Cd. No:52, Zeytinburnu	2890492	4100669	33	9
+Zeynep Kamil Kokoreç Recep Usta	Zeynep Kamil, Dr. Fahri Atabey Cd. 69/1, Üsküdar	2902233	4101736	1	9
+Ayten Usta Aynalı Kahve Yemek	Kemal Zeytinoğlu Cd. No:13A, Odunpazarı	3052412	3976451	1	9
+Muhittin Usta Adana Kebap Salonu	Bahçelievler, Üstad Necip Fazıl Kısakürek Blv. no 23, Nevşehir	3471079	3863575	3	9
+Büyük Usta Erzurum Cağ Kebabı	187. Cadde 55, Yenimahalle	3276373	3994988	1	9
+Çorbacı Hasan Usta Ali'nin Yeri	Esat Cd. 75/A, Çankaya	3286243	3991016	1	9
+Erzurum Cag Kebabı Celal Usta	Varan Cd. No:51, Ümraniye	2912290	4101593	1	9
+Usta Dönerci - Ahl Park Avm	Kerebi Gazi 1. Sk. No:7, Çorum	3494840	4054469	3	9
+Hilmi Usta Kokorec Kofte Sucuk	Adnan Menderes Blv. No:121 G/11, Safranbolu	3267564	4123856	1	9
+Tavacı İzzet Usta Kilis Tava	Abidin Ağa Cd. 8/a, Kilis	3711994	3671671	1	9
+Zeyno'nun Yeri Meşhur Burhan Usta	merkez cami karşısı, Kavak	3611762	4114310	1	9
+Burak Usta Pide Lahmacun Salonu	Atatürk Blv. 55, Bafra	3590540	4156423	1	9
+Usta Dönerci - Ünye Üniport Avm	UNIPORT SHOPPING AND LIFE CENTER, Kaledere Mah. Belediye Cad. 68/B, Ünye	3728846	4112804	3	9
+Meşhur Adana Kebapçısı Ahmet Usta	Yeni Sanayi Mahallesi Yeni Mah. Şehit Yüzbaşı Fırat Caddesi No: , Adıyaman	3824747	3775428	1	9
+ALTI USTU Burger Şehrin Burger Evi	1. Bahçe Sokak 2, Çanakkale	2641017	4015614	3	9
+Paşahan Çorba ( Eski Mersinli Usta Ciğerci)	Mithatpaşa Cd. No:167, Balçova	2704904	3839396	1	9
+Dürümcü Sedat Usta Göktürk Şubesi (D.S.U)	Göktürk Merkez Mah Göktürk Caddesi No:47j, Eyüpsultan	2888898	4118218	1	9
+Gokpinar Canli Alabalik Saim Ustanin Yeri	Değirmenbaşı Mevkii Küme Evleri No:1, Pamukkale	2916404	3773841	1	9
+Suat Usta Mersin Tantuni (İzmit Şube)	Cumhuriyet Cd. No:178/A, İzmit	2993311	4076403	3	9
+Kasap Halil Usta Fırınlı Et Lokantası	22024. Sk. No:9, Şehitkamil	3734911	3708101	1	4
+Büyük Ustalar Satranç Kulübü Antalya Satranç Merkezi	Hızır Reis Caddesi 34, Muratpaşa	3068717	3688933		9
+Kebapçı Hüseyin Usta KHU Karaman'ın Gece Kebapçısı	27. Sk. No:11/A, Karaman	3321476	3718283	1	4
+Yaşar USTA ET DÖNER , KAVURMA , BEĞENMEDİĞİNİZ YEMEK OLURSA MUTLAKA DEĞİŞTİRELİM	Binali Yıldırım Cd. No : 4/B, Refahiye	3876811	3989996	1	9
+Veli Usta	5216. Sk. No:10, Çeşme	2637373	3830623	33	4
+Recep Usta	45041. Sk. 380 A, Seyhan	3526947	3699571	1	4
+Recep Usta	Tuna Cd. No:11, Kocasinan	3551784	3873200	1	9
+Usta Dönerci	Fabrikalar Mahallesi Dumlupınar Bulvarı No: 49 Kat: 1/10, Antalya	3066406	3690826	3	9
+Usta Dönerci	Hacı Sabancı Blv. Optimum AVM No: 28 Kat: 2 D: 32, Yüreğir	3534019	3699081	3	9
+Usta Dönerci	Podıum, Bağdat Caddesi 60/B, Yenimahalle	3276978	3996197	3	9
+Usta Dönerci	Tsk Mehmetcik Vakfi İkbal Lokantasi, Katip Çelebi Caddesi 4, Tuzla	2935073	4091947	3	9
+Usta Dönerci	Sakarya Cd Ada Alışveriş Merkezi No: 324 Kat: 1 D: 74, Erenler	3041365	4074553	3	9
+Usta Dönerci	Adnan Menderes Mahallesi Adnan Menderes Caddesi Osmaniye Park 328 AVM	3623433	3706455	3	9
+Usta Dönerci	Piazza AVM, Çarşamba Cd. No:52 D:25, Canik	3635348	4127655	3	9
+Sadık Usta	Bahçelievler Mah. Ali Rıza Avni Bul. &, 374. Sk. No:1/A, Karabağlar	2711895	3840137	33	9
+Tekin Usta	Palamutbükü Sk No:349, Datça	2750765	3667388	33	9
+Ali Usta	Atatürk Cad, Yumurtalık	3579118	3676942	1	9
+ALİ USTA	2519. Sokak 10, Batman	4113333	3790334	1	9
+Üstündağ börek	662. Sokak 26, Muratpaşa	3069450	3690294	1	9
+Üstat lokantası	Recep Peker Caddesi 12A, Muratpaşa	3071061	3688544	1	9
+Üstün 2	Serik Cad 129/1, Aksu	3085039	3694778	1	9
+Üstay Ortaokulu	92062. Sk. No:2, Toroslar	3461232	3683168	10	4
+Saim Usta	502. Sk. No:4, Vezirköprü	3546270	4114008	1	4
+Ustam pide	Taştan Sönmez Bulvarı 25/1, Merzifon	3544874	4087371	1	9
+İbrahim Usta	Necip Fazıl Kısakürek Caddesi 4, Tarsus	3488165	3691931	33	9
+Usta Etçi	Atatürk Bulvarı 32, Çiğli	2706141	3848747	1	9
+Halim Usta	Hüseyin Çağlayan Sk. No: 14/A, Karşıyaka	2711771	3845617	1	9
+Mustafa Usta	Yiğitler Sk. No:5, Nilüfer	2898164	4022809	1	9
+Ismet Usta	Cumhuriyet Blv No:123/A-B, Konak	2713504	3842970	1	9
+Göksel usta	Kumbaba Cd. No:117, Şile	2957752	4116676	1	9
+Üstat Kebap	Şehit pilot Türker Aydın sk No:50A, Bayraklı	2718257	3846275	1	9
+Zaim Usta	Tuna mah, Fatih Cd. No:91, Bornova	2718078	3843232	1	9
+Üstat Baklava	Kirazlı Cd. 98/A, Kemalpaşa	2741446	3843119	33	9
+Üstek Koleji	Denizli Yolu No:420, Alaşehir	2851979	3836353	10	9
+Ceylan Usta	Halitpaşa Cd. No:79, Mudanya	2888695	4037525	1	9
+Usta Et	Ergin Concept, Bey Sk. A blok no 33, Nilüfer	2893390	4026999	1	9
+Necati Usta	Atatürk Bl. No:39, Atakum	3617124	4141625	1	9
+Kerim Usta	5. Vatan Sk. No:5, Osmangazi	2900452	4022096	1	9
+Ramazan Usta	Alim Sk. No:2c D:e, Nilüfer	2895488	4020347	1	9
+Ustalar Ovaleks	Bağlariçi Caddesi 81, Avcılar	2871537	4100010	33	9
+Yaşar Usta	Bey City Çarşı, Atatürk Blv. No:3A /33, Beylikdüzü	2864294	4101240	33	9
+Yasar Usta	19 Mayıs Cd. No:19, Çorlu	2783237	4114671	1	9
+Lokman Usta	Kömürcü Yolu Cd. 9 A, Küçükçekmece	2877541	4102820	1	9
+Salih Usta	Ali Gaffar Okkan Cd. No:2, Atakum	3624829	4134552	33	9
+OSMAN USTA	Çal Caddesi 75, Merkezefendi	2910065	3779558	1	9
+Osman Usta	Kale mahallesi keklik sokak, Ulucanlar Cd. No:2/14, Altındağ	3286268	3993534	1	9
+Muharrem Usta	Maraş Cad, Hüsnü Aybay Sk. No: 4 D:C, Ortahisar	3972793	4100623	1	9
+Şavak usta	Gureba Hastanesi Cd. no9/A, Fatih	2893975	4101579	1	9
+Numan Usta	Minare Sk. No:18, Üsküdar	2906392	4102255	1	9
+Hayri Usta	Çukurlu Çeşme Sk. No:15, Beyoğlu	2898281	4103454	1	9
+Ustam Ocakbaşı	Ömerpaşa Sok. No:63, Kadıköy	2907307	4097861	1	9
+İsa Usta	Megacenter No:94, Bayrampaşa	2889111	4105310	1	9
+Hacı Usta	Belediye Garajı No: 101, Uşak	2941391	3867041	1	9
+Süleyman Usta	vatan caddesi no 35 A, Banaz	2974515	3873364	1	9
+Eren Usta	ŞAŞMAZ OTO SANAYİ SİTESİ 2551 CADDE, 2532. Sk. NO:2 NO:2, Etimesgut	3271381	3993529	33	9
+Zeynep Usta	69049. Sk. No:3, Seyhan	3531478	3702156	33	4
+Usta Kanatçı	Anadolu Bulvarı, Timko Sk, Yenimahalle	3277184	3995021	1	9
+Veyis Usta	Ümit Sokak 16B, Melikgazi	3551267	3872359	33	9
+Yiğitali Usta	Viaport Marina, Tuzla	2931668	4081699	1	9
+Usteknik Muhendislik	D-130 karayolu No:99, Gölcük	2986893	4070555		9
+Ustam Döner	İstiklal Cd. No:124, İlkadım	3633795	4128234	1	9
+Usta Eli	25 Mayıs Sokak 7, Havza	3566753	4096870	33	9
+Üstüngel Kreş	Bülent Ecevit Cd. No:37, Zonguldak	3179236	4145117	10	9
+Nurullah Usta	499. Sokak 1, Kadirli	3610409	3736895	1	9
+Tuncay Usta	Dereköy muşta, 19 Mayıs	3610493	4147013	1	9
+Tuncay Usta	Ali Gaffar Okkan Caddesi 106, Atakum	3623204	4133644	33	9
+Yener Usta	Derekenarı Cd, Şehitkamil	3738145	3706709	1	9
+Usta Eller	My town sitesi, Mahabad Blv a blok, Kayapınar	4015054	3792593	33	9
+Kaya UstaVan	Erciş Yolu Üzeri D:5km, Tuşba	4335017	3852981	1	9
+Çiğköfteci Ömer Usta	Kahramanmaraş Cd. No:12/B, Ortahisar	3972843	4100582	1	9
+Konyalı Mehmet Usta	1016. Sokak 33A, Çeşme	2630362	3832038	1	9
+Bolulu Hasan Usta	Önder Cd. No:75, Gaziemir	2713307	3832431	33	9
+Bolulu Hasan Usta	372. Sk. No:10 K:06, Bornova	2721131	3845070	33	4
+Bolulu Hasan Usta	899. Sokak 18-20, Konak	2713332	3842198	33	9
+Bolulu Hasan Usta	Bandırma Cd. No : 19, Karesi	2789446	3965257	1	9
+Bolulu Hasan Usta	Yayla, Adnan Kahveci Blv. No:60, Bahçelievler	2886212	4100126	33	9
+Bolulu Hasan Usta	Bağdat Cad. No:392 no 392/c, Maltepe	2913517	4092210	33	9
+Altıntabak İsmet Usta	İskele Cd, Karaburun	2651509	3864691	1	9
+Konyalı Ahmet Usta	Sakarya Caddesi 34, Bayraklı	2718691	3845809	1	9
+Pastacı Ferman Usta	Troya Cd. No:56, Çanakkale	2641262	4013490	33	9
+Usta Adanalılar 01	Kemalyeri Sk. 32/A, Çanakkale	2640213	4014914	1	9
+Adanalı Yusuf Usta	Sofu Sokak 14, Avcılar	2869860	4099278	1	9
+Ustam Yemek Salonu	21. Sk. No:33, Edirne	2658330	4166114	1	4
+Dürümcü Mahmut Usta	Fatih Cd. 276 A, Arnavutköy	2872791	4119729	1	9
+Kemal Usta Cigerci	Orhaniye Caddesi 2, Edirne	2655224	4167554	1	9
+Yilmaz Usta Kokoreç	Marmaris	2814216	3683276	1	4
+Dönerci Hamdi Usta	Tekelioğlu Caddesi Beyaz Dünya İş Merkezi No:1, Muratpaşa	3076137	3685135	1	9
+Dürümcü Bedir Usta	Belediye Cd. 36B, Konyaaltı	3065213	3687412	1	9
+Dürümcü Bedir Usta	75. Yıl Cd. No:115 D:5, Kepez	3064640	3691474	1	9
+Dürümcü Bedir Usta	Bozyel Apt, Tekelioğlu Cd. no: 30/A, Muratpaşa	3074705	3685578	1	9
+Balıkçı Murat Usta	Şenoğlu Apt, Belediye Cd. D:29B, Konyaaltı	3065083	3687311	1	9
+DÖNercİ Adem Usta	Vişne Cd. 76/A, Yıldırım	2909531	4019562	1	9
+Cezayir Usta Döner	893. Sk. 35/2, Fethiye	2912191	3665407	1	4
+Çorbacı Nail Usta	Ahmet Ali Ağa Blv. No:37/A, Kumluca	3028528	3636425	1	9
+Dürümcü Bekir Usta	Çekirge Cd. No:193, Osmangazi	2902275	4020175	1	9
+Dürümcü Bekir Usta	Fatih Sultan Mehmet Blv. No:155, Nilüfer	2898019	4022824	1	9
+Üstün Apart Otel	Meteoroloji Sk. No:6, Alanya	3198039	3655021	4	9
+Adil Usta'nın Yeri	Fevziler Sk, Alanya	3199358	3654593	1	9
+Tekin Ali Usta	65. Sk. No:4 D:A, Silifke	3393015	3638039	1	4
+Künefeci Cemal Usta	Fevzi Çakmak Cd. 89/A, Silifke	3393116	3637706	33	9
+Mersin USTAM Tantuni	Feyyaz Bilgen Köprüsü, Silifke	3393192	3637815	1	9
+Usto Et Balik	eski, Mersin - Antalya Yolu üzeri, Silifke	3362432	3618775	1	9
+Kerebiççi Hayri Usta	İstiklal Cd. No:91/B, Akdeniz	3462243	3679548	33	9
+Kerebiççi Hayri Usta	5117. Sk, Akdeniz	3462614	3680391	33	4
+Künefeci Emin Usta	İstiklal Cd. No:101, Akdeniz	3462175	3679523	33	9
+Tarsuslu Murat Usta	Kiremithane mah Eraslan apt, 4406. Sk. 16/B, Akdeniz	3462333	3679543	1	9
+Künefeci İsmail Usta	Silifke Cd. No:45, Akdeniz	3462702	3679685	33	9
+Yasin Usta Tantuni	18. Cd. 3/C, Yenişehir	3459600	3678415	1	4
+Birecikli Edip Usta	Güvenevler mah. 1903 sokak sandıklı Apt. Altı, Yenişehir	3459327	3678384	1	9
+Dönerci Mehmet Usta	5226. Sk, Akdeniz	3462934	3679958	1	4
+Dönerci Mehmet Usta	Ekrem Akurgal Yaşam Parkı, Cengizhan Mahallesi 1620/27. Sokak, Bayraklı	2716204	3847664	1	9
+Dönerci Mehmet Usta	Bağdat Cad. 179/A, Kadıköy	2905299	4097520	3	9
+Dönerci Mehmet Usta	İkizli Çeşme Sk. No:9, İzmit	2993241	4076526	1	9
+Köfteci Ahmet Usta	Aydınlar Cd, Büyükçekmece	2843315	4104512	1	9
+Adanalı Bekir Usta	34351. Sk, Mezitli	3453121	3674885	1	4
+Adanalı Bekir Usta	Vural Sk. No:31, 26130, Tepebaşı	3051542	3977904	3	9
+Donerci Ali Usta	Balkan Cd. No:62, Ümraniye	2912614	4102449	1	9
+1990 Saban Usta	Abdülhamit Yavuz Cd. No:36 C, Gaziemir	2713035	3831733	1	9
+Ciğerci Aydın Usta	351. Sk. no:153, Gaziemir	2713492	3835089	1	4
+Gaziantepli Kamil Usta	Mithatpaşa Cd. 695/A, Konak	2709723	3840366	33	9
+Sıdkı Usta Tatĺıları	Mithatpaşa Cd. 944 D, Konak	2709126	3839908	33	9
+Sıdkı Usta Tatlıları	112, Fevzi Paşa Blv, Konak	2713631	3842240	33	9
+Köfteci Zeki Usta	Mithatpaşa Cd. No:263/C, Balçova	2703826	3839388	1	9
+Köfteci Haydar Usta	356. Sk. 30/A, Buca	2715224	3839109	1	4
+Volkan usta kebap	Şehitler Blv, Ceyhan	3582401	3701020	1	9
+Söğüşçü Mustafa Usta	79. Sk. No:40, Buca	2717442	3838772	1	4
+Künefeci Sadık Usta	3402. Sk. No:25, Tarsus	3489575	3691590	33	4
+Çorbacı Engin Usta	205. Sk. No:6/A, Buca	2719270	3837152	1	4
+ÜSTÜN ÖZEL Eğitim	6783. Sokak 39, Çiğli	2707914	3848954	10	9
+Ciğerci Suat Usta	Cemal Bülbül Sk. No:15A, Karşıyaka	2709764	3845834	1	9
+Kokorecci Baki Usta	Erdoğan Akkaya Sk. No:8/2, Karşıyaka	2710097	3847534	1	9
+Midyeci Ahmet Usta	Yalı Blv. No:192, Karşıyaka	2712073	3845598	1	9
+Ciğerci Malik Usta	Sarıkız Caddesi 125 Sk No:11, Edremit	2692776	3958971	1	9
+Kebapci Yusuf Usta	189. Sk. 10/a, Kayapınar	4017523	3795914	1	4
+Konyali Bahattin Usta	Atatürk Cd. :6/B, Menemen	2707102	3860930	1	9
+Dönerci Yusuf Usta	Mektep Sokak 14, Küçükçekmece	2879855	4100757	1	9
+Kokoreççi Erkan Usta	326. Sk. 3-1 A, Karabağlar	2711953	3840427	1	4
+Dönerci Ömer Usta	Yeşilova Mh Abdi İpekçi Cd No:No:112/A, Abdi İpekçi Cd. No:174 B, Bornova	2720310	3843451	1	9
+Akhisar'li HAKAN USTA	5524. Sk. No:2, Bornova	2718961	3843240	3	4
+Kokoreçci Niyazi Usta	4023. Sk. No:11, Bornova	2720227	3844108	1	4
+Kilometreci Metin Usta	406. Sk. No:6, Bornova	2718216	3844633	27	4
+Balıkçı Hüseyin Usta	372. Sk, Bornova	2720828	3844810	1	4
+Antepli Ramazan Usta	286/6. Sk, Bayraklı	2718408	3845306	1	4
+Dondurmacı Recai Usta	5855cadde 42/B, Didim	2743293	3738528	33	9
+Suat Usta'nın Yeri	7013. Sk. No:1, Merkezefendi	2905780	3782124	1	4
+Yenipazarlı Kazım Usta	Zeybek 5. Cd. No.: 3, Efeler	2781236	3783918	1	9
+Çorbaci Osman Usta	Şht. Asteğmen Süleyman Çamlıca Blv, İncirliova	2771604	3785503	1	9
+Ahmet Usta Lokantası	Denizli Bulvarı 56, Efeler	2785182	3784035	1	9
+Usta Dönerci - Meydan	Güzelhisar Mah. Adnan Menderes Blv, Kent Meydanı No:3/A, Efeler	2784430	3784651	3	9
+Ciğerci Ali Usta	3102. Sokak 1-3D, Isparta	3054622	3778577	1	9
+Çorbacı Nedim Usta	8 Eylül Cd. No:200/A, Yunusemre	2741221	3861261	1	9
+Kahveci Ömer Usta	905. Sk. No:15, Konak	2713368	3842131	2	4
+Acıktım Cem Usta	Fatih Cd, Menteşe	2820916	3726917	3	9
+Odemisli Adem Usta	Ödemişli Adem Usta, 4012 sk n.22, Karabağlar	2713310	3837811	1	9
+Kapamaci ŞAban Usta	Fevzi Paşa Cd. No.40, Alaşehir	2851606	3835162	1	9
+Kebapçı Mehmet Usta	Denizciler Caddesi 21/c, Derince	2983603	4075759	1	9
+Emrullah Usta'Nın Yeri	Zeytinli Mahallesi Arif Kalıpsızoğlu Caddesi 7052. Sokak, Düzler, Erdek	2784941	4038965	1	9
+Harun ustanın donurmaları	Koca Mustafa Efendi Caddesi 23B, Menteşe	2836689	3721627	33	9
+Ciğerci Rıdvan Usta	18(220)cad 21 27.blok, Nilüfer	2894682	4020437	1	9
+Kokoreçci Fahri Usta	Dikkaldırım Cd. No:67, Osmangazi	2901301	4020400	1	9
+Kokoreççi Fahri Usta	Ihsaniye Mh Tuna Cd. &, Ulubat Sk. Ersa Sit. No:2/C, Nilüfer	2898031	4022450	1	9
+Durumcu Metin Usta	Oulu Cd. No:17, Osmangazi	2902222	4020961	1	9
+Dürümcü Hazım Usta	Kayalı Sk. 18/C, Osmangazi	2906090	4019266	1	9
+Kebapçı Hüseyin Usta	Tuz Pazarı Cd. 16/B, Osmangazi	2906670	4018402	1	9
+Mahmut Usta Döner	Mustafa Necip Sk. No:11/c, Yıldırım	2906993	4018038	1	9
+Dürümcü Ramazan Usta	Bayraktepe Sk. No:16, Nilüfer	2895222	4021087	1	9
+Dürümcü Ramazan Usta	Mevlevihane Caddesi & Çırpıcı Yolu Fırat Oto San. Sit. Girişi No:11, Zeytinburnu	2891058	4101841	1	9
+Börekçi Sezgin Usta	Yunuseli Blv 15/A, Osmangazi	2901506	4024555	1	9
+Ustam Cağ Kebap	2. Nilüfer Cd. No:33A, Osmangazi	2898562	4023314	1	9
+Dönerci Yakup Usta	Yenikaraman Mahallesi 4. Orta Sokak D:NO : 14/A, Nilüfer	2900228	4022012	1	9
+Dönerci Mesut Usta	Dönerci Mesut, Opel otomat yanı, Menderes Blv. No:118, Merkezefendi	2907313	3780516	1	9
+Sarı Usta Pide	Ziya Tıkıroğlu Caddesi 65A, Merkezefendi	2903970	3776174	1	9
+Adanalı Serhan Usta	Hadımköy Yolu Cd No:143, Büyükçekmece	2862173	4106443	1	9
+Börekçi Sabri Usta	Süleyman Demirel Blv No:14, Başakşehir	2879450	4108008	33	9
+Kebapçı Ziya Usta	Esenyurt	2862791	4102454	1	4
+Taner Usta Pastaneleri	Uran Cd. No30/A, Avcılar	2871020	4099618	33	9
+Bedri Usta Akbatı	1655. Sokak 2F, Esenyurt	2866831	4105862	1	9
+Pilavcı İslam Usta	Mimarsinan Mah. E5 Londra Asfaltı Cad. No:66/D, Büyükçekmece	2855410	4101616	1	9
+Dürümcü Yaşar Usta	Şirinevler Mh Kazım Karabekir Cd, Çamlıdere Sk. No:7/A, Bahçelievler	2884649	4099596	1	9
+Omer Usta Otogaz	Tevfikbey Mahallesi, Emrullah Efendi Cd. No:12/B D:1 K, Küçükçekmece	2879700	4100998	27	9
+Kokoreççi tekin usta	Reyhan Caddesi 84A, Küçükçekmece	2878620	4099282	1	9
+Kebapçı Çetin Usta	Merkez Güngören Caddesi, İkbal Sk. No:14/A	2887116	4102563	1	9
+Dürümcü Mahsun Usta	Üsküp Cd No:5, Bağcılar	2882725	4103229	1	9
+Köfteci Hüseyin Usta	Bayrampaşa	2890739	4103851	1	4
+Üstün Plastik ~ Plastmore	25. Cadde No:14, Başakşehir	2879122	4109461		9
+Dönerci Celal Usta	Muhittin Üstündağ Cd. No:1 No:77, Kadıköy	2904074	4100970	1	9
+Dönerci Celal Usta	ÖZDİLEK AVM KARŞISI, Büyükdere Cd. No: 164/1, İstanbul	2901371	4107785	1	9
+Dönerci Celal Usta	Yenişehir Mh. Mustafa Akyol Sk. No:13/228 Kurtköy-Pendik (MVK	2930862	4092659	3	9
+Dönerci Celal Usta	Bayraktar Blv. No: 52/A, Ümraniye	2914566	4099770	1	9
+Donerci Celal Usta	Osmangazi Cd No: 20-24, Sancaktepe	2921545	4100683	3	9
+Dürümcü Recep Usta	9025. Sk. No:7, Şehitkamil	3733754	3707608	1	4
+Dürümcü Recep Usta	216. Cd. No:26, Şahinbey	3732182	3703236	1	4
+Dürümcü Recep Usta	Şht. Mehmet Sait Elçi Sk. No:4, Şehitkamil	3736911	3706990	1	9
+Dürümcü Recep Usta	Gaziler Cd. No:29 D:B, Şahinbey	3738378	3706104	1	9
+Pacacı necip usta	İskenderpaşa mahallesi Sarıgüzel caddesi no2, Sarıgüzel Cd. 2A D:B, Fatih	2894859	4101642	1	9
+Adanalı Kamuran Usta	Mevlana Cd. 21/B, Zeytinburnu	2890472	4100499	1	9
+Gaziantepli Mehmet Usta	Koca Mustafapaşa Cd. No:122, Fatih	2893733	4100563	1	9
+Ustam Kebap Dünyası	Cerrahpaşa Cd. No:65c, Fatih	2894407	4100769	1	9
+Köfteci Namlı Usta	Vodina Cd. No:192, Fatih	2894628	4103286	1	9
+Kebapcı Durmuş Usta	Lütfullah Sk. No:4, Fatih	2896653	4101106	1	9
+Dürümcü Raif Usta	Vezirhan Cd. 65/a, Fatih	2897090	4101094	3	9
+Cemil usta börekçi	Büyük Postane Cd. No:40, Fatih	2897381	4101488	1	9
+Hasan Usta Kebap	Kurttepe Cd. No:2, Çukurova	3528054	3704915	1	9
+Hasan Usta Kebap	Kasım Gülek Blv. No:48, Seyhan	3531606	3702013	1	9
+Kebapçı Özcan Usta	Ankara Caddesi, Hocapaşa Camii Sok. No:6, Fatih	2897545	4101394	1	9
+Yasar Ustanin Dondurmasi	Bakraç Sk. No:9/A, Beyoğlu	2898479	4103136	33	9
+Altı Üstü Köfte	Uncular Cd. no:10, Üsküdar	2901482	4102416	1	9
+Urfalı Kasım Usta	Hakimiyeti Milliye Cd. No:3 D:B, Üsküdar	2901603	4102438	1	9
+Cigkofteci Sait Usta	Rıfat Ilgaz Evi yanında, Atatürk Cd. No:91/2, Cide	3299041	4189549	1	9
+Kanatçı Bedri Usta	Cebeci Cd. 110-112, Gaziosmanpaşa	2889313	4108214	1	9
+Necdet Usta Sofrası	Cumhuriyet Meydanı No:28 D:C, Gaziosmanpaşa	2891266	4105769	1	9
+Kebapçı Ersin Usta	837. Sk. No:1-A, Gaziosmanpaşa	2891419	4108280	1	4
+Ali Usta Baklavalari	Şht. Ertuğrul Kabataş Cd. 43/C, Şişli	2899853	4107188	33	9
+Ahmet Ustam Ocakbaşı	Dereboyu 2 Cd No:8, Sarıyer	2902065	4111105	1	9
+Kebapçı Asker Usta	İç Kapi, Aos 41. Sk No: 250 -2 No: 1, Sarıyer	2902233	4111637	1	9
+Köfteci Numan Usta	İstanbul Cd, Karatay	3250130	3787389	1	9
+Kaburgacı ahmet usta	45001. Sk. No:6, Seyhan	3526866	3699472	1	4
+Ciğerci Aziz Usta	Sivrihisar-2. Cadde 1, Tepebaşı	3049407	3978818	1	9
+Ciğerci Metin Usta	Süleyman Vahit Cd. No:154, Yüreğir	3534689	3698161	1	9
+Kokoreç Yavuz Usta	Gündeş Sk. No:2, Tepebaşı	3047951	3977168	1	9
+Kokores Hızır Usta	Birlik Cd. No:55/b, Tepebaşı	3046735	3977546	1	9
+Konyalı Hacı Usta	Alınteri Blv. 47/2-C D:47/2-C, Yenimahalle	3275611	3997310	1	9
+Kosovalı Şahin Usta	Gazi Yakup Satar Cd, Tepebaşı	3052611	3978349	1	9

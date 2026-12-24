@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_53_79 3_58_80 3_61_73 3_65_79 3_58_75 3_53_78 3_52_79 3_52_81 3_53_81 3_78_82 3_81_82 3_55_74 3_55_80 3_72_74 3_54_76 3_64_81 3_74_74 3_56_73 3_58_81 3_53_83 3_61_77 3_73_75 3_53_82 3_54_73 3_57_73 3_59_72 3_59_73 3_58_72 3_58_73 3_60_72 3_62_73 3_63_73 3_64_73 3_66_72 3_67_73 3_67_72 3_68_73 3_64_72 3_69_73 3_54_75 3_54_74 3_78_79 3_57_82 3_54_77 3_74_76 3_54_81 3_62_81 3_54_78 3_54_79 3_54_80 3_55_75 3_55_77 3_55_76 3_56_75 3_75_81 3_56_74 3_56_76 3_55_78 3_55_79 3_57_76 3_55_82 3_64_75 3_62_77 3_56_77 3_57_77 3_57_75 3_56_78 3_56_79 3_57_81 3_59_81 3_58_77 3_73_82 3_57_80 3_68_82 3_56_80 3_58_82 3_77_74 3_55_81 3_60_81 3_74_73 3_56_82 3_61_75 3_65_82 3_54_82 3_55_83 3_73_72 3_80_75 3_54_83 3_62_82 3_65_75 3_58_74 3_82_81 3_82_80 3_59_75 3_60_75 3_60_74 3_61_74 3_64_74 3_63_74 3_62_75 3_68_79 3_58_76 3_60_76 3_59_77 3_59_79 3_60_79 3_62_76 3_70_78 3_61_79 3_61_78 3_62_78 3_63_78 3_59_78 3_63_76 3_64_79 3_65_76 3_68_75 3_70_74 3_68_76 3_69_75 3_67_77 3_69_76 3_70_73 3_69_77 3_73_74 3_70_77 3_71_77 3_71_75 3_71_74 3_77_75 3_68_78 3_69_79 3_70_79 3_69_78 3_67_79 3_66_79 3_59_80 3_74_79 3_60_80 3_65_80 3_64_80 3_63_80 3_63_81 3_66_80 3_67_81 3_69_80 3_69_81 3_71_81 3_60_82 3_61_81 3_61_82 3_64_82 3_68_81 3_69_82 3_68_83 3_66_82 3_72_73 3_72_72 3_71_80 3_72_81 3_72_75 3_72_80 3_73_80 3_72_76 3_73_76 3_71_83 3_72_82 3_73_73 3_74_75 3_73_81 3_74_82 3_70_81 3_74_80 3_63_82 3_64_83 3_76_74 3_75_75 3_75_74 3_74_77 3_75_77 3_76_78 3_76_76 3_76_75 3_77_78 3_78_75 3_78_77 3_79_75 3_80_74 3_78_74 3_81_74 3_78_78 3_79_77 3_81_75 3_82_75 3_65_83 3_66_83 3_67_83 3_70_83 3_80_79 3_80_77 3_81_77 3_79_80 3_79_82 3_79_81 3_76_81 3_76_80 3_83_75 3_82_74 3_83_76 3_82_77 3_83_77 3_82_79 3_84_77 3_84_76 3_83_80 3_85_77 3_88_79 3_89_74 3_86_77 3_82_82 3_83_82 3_84_82 3_87_76 3_85_82
+İsabey Bağevi	İstasyon Mevkii, 901. Sk. No:38, Menderes	2716496	3826273		9
+Baga Hotel	Gümrük Sokak No 3, Ula	2831207	3705167	4	9
+Nilüfer Bağevi	1002 Sk No: 69, Bursa	2894535	4016986	1	4
+Bağlı Kokoreç	Denizli Muğla Yolu No:201, Tavas	2906050	3756116	1	9
+Bag Evi	Gazi sok No:8, Mudanya	2879096	4039336	1	9
+Opet Bağcılar	Osmangazi Cd. No:171, Bağcılar	2885983	4104770	14	9
+Bağcılar Belediyesi	Mahmutbey Cd. No: 97, Bağcılar	2883317	4103294		9
+Bağcılar Meydan	Bağcılar	2885636	4103469		4
+Bağlar Kokoreç	Saray Çerkezköy Yolu Bağlar Mevkii 3. Km	2792295	4141311	1	9
+Bağdat Börek	Cemre Sok. No:12, Kadıköy	2904028	4098390	33	9
+Nevmekan Baglarbasi	Gazi Cd. No:12, Üsküdar	2903403	4102376	2	9
+Baget Burger	834. Sk. No:2/C, Merkezefendi	2908636	3777484	3	4
+Chanel Bagdat	Bağdat Cad. No:479, Kadıköy	2908734	4095729	33	9
+Bağlar Kaymakamlığı	Karacadağ Blv No:117, Bağlar	4019711	3792042		9
+Bageni Pansiyon	Sulak Köyü Yolu, Fındıklı	4120131	4121236	4	9
+Bağ Bostan Alaçatı	5011. Sk. No:24, Çeşme	2634704	3830106	1	4
+Apple Bağdat Caddesi	Bağdat Caddesi, No: 342 Caddebostan, Kadıköy	2907204	4096474	33	9
+Ceviz Bağ Evi	Sevgin Sokak No:27, Süleymanpaşa	2755636	4100019	1	9
+Bağcılar Hz.Ebubekir Camii	Ebubekir Kuran Kursu, Esenler Caddesi 50, Bağcılar	2886748	4103507	8	9
+Halis Dürüm Bağcılar	Osmangazi Cd. NO:32.A, Bağcılar	2885890	4103718	1	9
+Dunyagoz Hospital - Bagcilar	Hoca Ahmet Yesevi Cd. No: 13, Bağcılar	2885358	4103337	5	9
+Kahve Durağı Bağcılar	Hoca Ahmet Yesevi Caddesi 3A, Bağcılar	2885590	4103366	2	9
+Big City Bağcılar	674. Sk No:9, 34200, Bağcılar	2885846	4103370	2	4
+Kalenderoğlu Kebap Bağlıca	Bağlıca Blv. No:40/A, Etimesgut	3265122	3989764	1	9
+Eymir Gölü Bağevi	Eymir Gölü Kenarı, Çankaya Merkez, Çankaya, Ankara	3282680	3983032	1	9
+Oktay Bağcı hairdesigner	BORAZANLAR MH. AKŞEMSETTİN CD. GAYRETLİ, APT. NO:6, Bolu	3158939	4073265	33	9
+Özel Bağlar Hastanesi	Nükhet Coşkun Cd. 89/A, Bağlar	4020783	3791845	5	9
+Urla Bağevi Vineyard Hotel	9005. Sk. No:20, Urla	2668108	3825908	4	4
+Ayda Baglari Winery and Vineyards	Kuruçeşme Küme Evler Sk No. 39, Seferihisar	2691104	3826217	1	9
+TABS The American Bagel Shop	286/1. Sokak 1G, Bayraklı	2718493	3845055	33	9
+Bağlarbaşı - Esentepe Metro İstasyonu	Bağlarbaşı, Osmangazi	2898650	4022934	30	9
+Mikel Coffee Bağdat Caddesi	Bağdat Cad. No:250, Kadıköy	2906095	4097075	2	9
+MY GYM Bağdat Caddesi	Network, Bağdat Caddesi 328, Kadıköy	2907190	4096574	24	9
+Viyana Kahvesi Bağdat Caddesi	Bağdat Cad. no:341/A, Kadıköy	2907361	4096447	2	9
+Bağcılar Sosyal Güvenlik Merkezi	1215. Sokak, Bağcılar	2883454	4103335		9
+Özel Şafak Hastanesi Bağcılar	Velioğlu Caddesi 77, Bağcılar	2884614	4104647	6	9
+Medikare Bagcilar Diyaliz Merkezi	Osmangazi Cd. No:189, Bağcılar	2885867	4105054	6	9
+Garanti BBVA Baglarbasi Subesi	Kısıklı Cd. No:5A, Üsküdar	2903844	4102372	12	9
+Bağlıca Pethekim Veteriner Kliniği	1231. Sk. no: 3/C, Etimesgut	3264808	3989675	33	4
+Bağlaraltı Sarıkamış Şehitleri Parkı	Eflak Cd, Yıldırım	2913208	4018575	20	9
+Bagdat Ocakbasi Ibrahim'in Yeri	İstiklal Mh Mithatpaşa Cad, Gamsız Sk. No:6 D:B, Ümraniye	2910480	4102414	1	9
+Bağlar Halk Eğitim Merkezi	Gökkuşağı Düğün Salonu, Bağcılar Karanfil 7. Cadde 1129. Sokak, Bağlar	4018141	3792109	10	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606257	3982609	4	9
+Türk Kızılayı Kan Bağışı Merkezi	Kemal Köker Cd, Şahinbey	3737120	3706379		9
+Ethem Efendi Kahvaltı Bağdat Caddesi	Tütüncü Mehmetefendi Cd. No:1/1, Kadıköy	2906063	4097163	1	9
+İdis İşitme Cihazları - Bağdat Caddesi	366/368 Bağdat Caddesi, Kadıköy	2907486	4096310	33	9
+Bağcılar Ağız ve Diş Sağlığı Hastanesi	Velioğlu Cd. No:93, Bağcılar	2884192	4105034	5	9
+Doga Koleji Ankara Baglica Kampusu	Bağlıca Blv. No: 69, Etimesgut	3263749	3989690	10	9
+Başkent Bağdat Kebap ve Baklava Sarayı	Sümer-1 Sk. No: 6/A, Çankaya	3285230	3992382	1	9
+Ayşe Teyze Bağ Bahçe Cumhuriyetköy	Beykoz Caddesi 18A	2924354	4112485	1	9
+Istanbul Bagcilar Yavuz Selim Ilkogretim Okulu	1001 Sk, Bağcılar	2885103	4103733	10	4
+Otorapor Bağcılar Yüzyıl Automall Oto Ekspertiz	Veysel Karani Cd. automall a blok no 15 a iç kapı no : 68, Bağcılar	2885315	4106909		9
+Bağcılar Eğitim ve Araştırma Hastanesi Radyasyon Onkolojisi	Dr. Sadık Ahmet Cd, Bağcılar	2887124	4102983		9
+ISMEK Bağlarbaşı Türk İslam Sanatları Ihtisas Okulu	Gazi Cd. No:12, Üsküdar	2903318	4102391	10	9
+Bağbekleyen	28. Sk. No:17, Edirne	2658292	4166121	1	4
+Baguette	Şht. Nevres Blv. No: 1 D:C, Konak	2713570	3842884	33	9
+Bağlarlı	No:, İrfan Gümüşel Cd No:6, Beypazarı	3192079	4016774	33	9
+Bağdat Cafe	Noter Sk. No:4, Şahinbey	3737788	3706295	2	9
+Bagatelle Bodrum	Merkez Mah, Çökertme Cd, Bodrum	2728181	3710620	1	9
+Bağarası Restaurant	Pınarlı Cd. No:59, Bodrum	2738331	3703416	1	9
+Bağbanlar Organik	Pınarbaşı, 7087. Sk. No:15/13, Bornova	2726497	3843317		9
+Bağkur Blokları	Etlik Caddesi 69, Keçiören	3283346	3996986	4	9
+Salon Bağdat	Bağdat Cad. Nihat Kızıltan Sk. Çimen Apt, No:3 A, Kadıköy	2907282	4096385	33	9
+Bağdat Ocakbaşı	Tayfun Sk. No:10, 34164, Güngören	2887157	4102533	1	9
+Muhabbet Bağı	İstanbul Cd. No:29/2, Çorlu	2785891	4114466	1	9
+Bağlar Pastanesi	Cumhuriyet Cd. No:37/C, Karamürsel	2961560	4069339	33	9
+Baglarbasi Mosque	Selami Değirmeni Sk. No:24, Üsküdar	2903410	4102298	8	9
+Bagel Bake	Yeniköy mahallesi köybaşı caddesi, Çelebi Deresi Sk. No:9 D:A, Sarıyer	2906392	4111814	2	9
+Bağlıca Bellona	Yeni, Etimesgut Blv. No:45	3264865	3990760	33	9
+Bağlar Karakolu	Kıyıboyu Cd. No:3, Seyhan	3532370	3700902	22	9
+Bağdat Kebap	Tunaboyu Sok. 3/A, Ümraniye	2909615	4102608	1	9
+Bağevi Restaurant	Egemen Sokak 41, İzmit	2991493	4077919	1	9
+Baglar Mesrubat	Sadri Artunç Cd. No:3, Safranbolu	3267699	4123814	33	9
+Bagua Coffee Co.	Taştan Sönmez Cd. No:110/A, Merzifon	3544642	4087387	2	9
+Bağdat Pasaji	Eyyübiye	3879154	3715539	19	4
+Bağdadi Restaurant	Vali Adil 228 Sk, Artuklu	4073633	3731362	1	9
+Doğa Bağ Evi	Kuşçular Caddesi 146, Urla	2671431	3825734	1	9
+Arda Bağ Evi	Küçükdöllük köyü, Kayrak mevkii, Edirne	2665506	4175040	1	9
+Bağ Evi Alanya	Sigorta Cd. No:171, Alanya	3208302	3653067	1	9
+Baggio Rossini Leather	Isabey Neighborhood, Ataturk street, Selçuk, Izmir, Nr: 98/ 1	2737376	3796379	33	9
+Bağarası Emlak Danışmanlık	Foça İzmir Karayolu No:127	2685275	3865930		9
+Manisa gerdangurme BAĞ	Bağyolu, Yunusemre	2732712	3871258	1	9
+Bagarasi Kemalpasa Mahallesi	Bagarasi Kemalpasa Mahallesi, Söke	2754493	3770513		9
+Mor Salkim Baglari	Çömlekçi Sok No 408, Bodrum	2764886	3715560		9
+Nif Bağları ve Şaraphanesi	Sarı Ceviz Mevkii Yolu No:25 D:2, Kemalpaşa	2761080	3847215		9
+Nezih Bağcı Dekorasyon	Bademli Mh. 20. Sokak Sirkeci Evleri, No = 4/40, Mudanya	2892449	4028794	33	9
+Bağdat Hurma Tatlıcısı	6. Ulu Sk. No:43, Osmangazi	2906418	4019431	33	9
+Siemens Bağdat Caddesi	Bağdat Caddesi 177, Kadıköy	2905276	4097500		9
+Barel Bag Evi	Bilal Sk, Süleymanpaşa	2766123	4102208		9
+Sevgi Bağı Anaokulu	No:, Dilber Sk. No:6, Avcılar	2871345	4099284	10	9
+TÜRK TELEKOM BAĞCILAR	Güneşli Merkez Mah. Kirazlı Cad. No:15	2883097	4103216	13	9
+Bağcılar Medilife Hastanesi	Osman Gazi Caddesi 158A, Esenler	2885947	4104876	5	9
+Saloon Burger - Bağcılar	Çarşı Cd. No:39, Bağcılar	2885748	4103824	3	9
+Tavuk Dünyasi Bagcilar	897. Sk No:17, Bağcılar	2885529	4103541	1	4
+MACFit Bağcılar Meydan	İstanbul Cd. No:4, Bağcılar	2885776	4103424	24	9
+Dessera Bağ Evi	Çifteçeşmeler no 75, Kırklareli	2723409	4178790	4	9
+Bağış Aile Kasabı	MAH 1 Cad No: 4 D:C, Çerkezköy	2800054	4128328	33	9
+Oğuzlar Bağ Evi	Hallaçlı Mahallesi Çatalca İstanbul	2809974	4132973	2	9
+Bağlarbaşı Cimnastik Kulübü	Bağlarbaşı / Setbaşı / Üsküdar, Cumhuriyet Cd. No:39 Kat:3	2902712	4102813	24	9
+Nasip Dondurma Bağbaşı	Vatan Cd No1, Pamukkale	2911749	3774363	33	9
+'78 Coffee Baglar	No:84-D, Cengiz Topel Cd, Tepebaşı	3051443	3978072	2	9
+Sağlık Pide Bağlar	Üniversite Caddesi 132, Tepebaşı	3050845	3978701	1	9
+Kajun Bağlıca Pub	Yeni, 1180 Cad No:1c D:2, Etimesgut	3263913	3989817		9
+Zahire Pastanesi Bağlıca	Bağlıca Blv. 24/A D:I, Etimesgut	3265883	3989632	33	9
+Bağlıca Anadolu Lisesi	Etimesgut	3261912	3988823	10	4
+Lutfiye Bagcivan Anaokulu	79087. Sk. No:4, Çukurova	3531249	3703981	10	4
+Enver Bagels Café	Hoşdere Cd, Çankaya	3285464	3988493	33	9
+Bagel-i Manyak Farabi	Güvenevler Mahallesi Farabi Sokak No:23A, Ankara	3285756	3989661	2	9
+Espressolab Bağdat Caddesi	Bağdat Cad. No: 314/A, Kadıköy	2907685	4096205	2	9
+Kızılkayalar Bağdat Caddesi	Bağdat Caddesi 367B, Kadıköy	2907519	4096310	3	9
+Turk Bagnio Museum	Yenice Sk. No:23, Beypazarı	3191697	4016979	21	9
+Öz Bağlum Sofrası	Bağlar Cd. No:5, Keçiören	3283823	4006131	1	9
+Bağlarbaşı Anadolu Lisesi	Şht. Bünyamin Dinç Sk. No:6, Şahinbey	3737288	3701641	10	9
+Diyarbakır Bağlar Belediyesi	Amid Cd. No:12, Bağlar	4018258	3792704		9
+IDA Baglarbasi Et Mangal	Orman Yolu 1. Km. No:43, Edremit	2667503	3958241	1	9
+Tuanna Bağ ve Bahçe Sistemleri	Zahireciler Cd No: 101, Keşan	2664697	4080954	20	9
+Kızılay Kan Bağışı Noktası	1. Cadde 120, Yenişehir	3459146	3678302		9
+Nazilli bagatur Alplik Okulu	14/6. Sokak 77, Nazilli	2833754	3791704	10	9
+Baglarbası Aile Sagligi Merkezi	Köyiçi, Osmangazi	2899052	4023264		9
+Bagdat Evcil Hayvan Magazasi	Bağdat Cad. No:241, Kadıköy	2906100	4097103	33	9
+Dilek Pastanesi Bağdat Caddesi	Bağdat Cad. No:262, Kadıköy	2906221	4096989	33	9
+Bogazici Bagimsiz Denetim ve YMM	Mahmutbey Mah. 2416 Sokak İSTOÇ Aktem Plaza N:4 K:8 D:58, Bağcılar	2883013	4106511		9
+Bagcilar Belediyesi Engelliler Sarayi	Hoca Ahmet Yesevi Cd. No:37, Bağcılar	2883778	4103057	10	9
+Bağcılar Olimpik Spor Salonu	Fatih Caddesi 50/a, Bağcılar	2885392	4104229	24	9
+BaĞDatli OcakbaŞI Murat Usta	Güngören Cd. No:33/C, Bağcılar	2886339	4103053	1	9
+Bağdatlı ocakbaşı Orhan usta	İstanbul Cd. 20b, Bağcılar	2885920	4103413	1	9
+Bağcılar İlçe Emniyet Müdürlüğü	842. Sk. No:7, Bağcılar	2885966	4103503	22	4
+Yıldıztepe İlköğretim Okulu (Bağcılar)	Bağcılar Caddesi 134	2885764	4102165	10	9
+İbb Bağcılar Kültür Merkezi	Ebubekir Kuran Kursu, Esenler Caddesi 50, Bağcılar	2886980	4103352		9
+Bağlar Aile Sağlığı Merkezi	2742. Sk. Belediye Sosyal Tesisleri, Isparta	3054692	3776529	5	9
+Yamanlar Oto Ekspertiz Bağlıca	Bağlıca Bulvarı 31F, Etimesgut	3265229	3989649		9
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4456640	3730000	4	9
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4457405	3730400	4	9
+Türk Kızılayı Kan Bağışı Merkezi	Eski Datça Yolu No:52, Marmaris	2826674	3685712		9
+Türk Kızılayı Kan Bağışı Merkezi	Sanayi Sk. No:34 D:B, Osmangazi	2908381	4026797		9
+Acibadem Bagdat Avenue Medical Center	Bağdat Cad. No:314 D:2, Kadıköy	2906841	4096666	5	9
+Aslı Moda Evi Bağcılar Gelinlik	202. Sokak 16, Bağcılar	2883946	4102226	33	9
+Bağcılar Şeyh Edebali Anadolu Lisesi	Yenimahalle, Bağcılar	2883501	4104098	10	9
+Sofa Erzurum Cağ Kebabı Bağcılar	8. Sk. NO:19 D:21A, Bağcılar	2881953	4102843	1	4
+Ugur Surucu Kursu Bagcilar Merkez	25, 674. Sk, Bağcılar	2886058	4103357	10	4
+Bağcılar Özel Eğitim ve Rehabilitasyon Merkezi	423. Sk, Bağcılar	2885248	4103754		4
+Bağcılar Öğretmenevi ve Akşam Sanat Okulu	Yavuz Selim Mahallesi 1024 Sokak Numara, D:2, Bağcılar	2885170	4103524	4	9
+Ozel Bagcılar Birikim Ilkogretim Okulu	Hoca Ahmet Yesevi Caddesi 3, Bağcılar	2885523	4103262	10	9
+Özel Bağcılar Vatan Anadolu Lisesi	27. Sk. No:4, Bağcılar	2885587	4103294	10	4
+Bağcılar Amerikan Kültür İngilizce Kursu	428. Sk. No:5 Kat:1-2, Bağcılar	2885548	4103279	10	9
+Dr. Murat Bagisgil Uroloji Merkezi	Alibeyköy Karadolap Mah, Saya Yolu Cd. Sevinç Sitesi Evleri No:3/4, Eyüpsultan	2893756	4107647	6	9
+Bağbaşı Anadolu İmam Hatip Lisesi	3015. Sk. No:23, Pamukkale	2913347	3772798	10	4
+Yapı Kredi - Eskişehir Bağlar Şubesi	Yenibağlar Mahallesi Üniversite Caddesi No:112/A-B Eskişehir	3050932	3978616	12	9
+Dentgroup Bağdat Caddesi Diş Kliniği	Plaj Yolu Sk. No:18 B Blok, Kadıköy	2908030	4095726	6	9
+Garanti Gebze Bagdat Caddesi Sube	Yeni Bağdat Cd. No:412/A, Gebze	2943304	4080109	12	9
+Baglar Et Mangal Cay Bahcesi	Sancaktepe	2928344	4100946	1	4
+Garanti Batikent Bagli Sube Paramatigi	Batıkent Kültür Merkezi, Batıkent Blv. No:255, Yenimahalle	3271771	3996861	12	9
+XFiT Spor Merkezi Bağlum şubesi	Bağlum Bulvarı 250, Keçiören	3285535	4003382	24	9
+Kulakkaya Yayla Kasabı - Bagi ÖNAL	Yavuzkemal / Kulakkaya Mahallesi, Dereli	3833999	4069926	1	9
+SCS Bag Bozumu Kahvalti Cafe Restaurant	No: 155, Keşan	2645590	4063219	2	4
+I.B. B Bagcılar Trafik Egitim Parkı	Peyami Safa Caddesi 104, Bağcılar	2882230	4104984	10	9
+NEX LİFE Spor Salonu Güneşli Bağcılar	Mahmutbey Caddesi 145, Bağcılar	2883438	4103749	24	9
+Özel Bağcılar Ağız ve Diş Sağlığı Merkezi	429.Sokak No:1, Bağcılar	2885596	4103217	6	9
+Galeri Erdoğan - Beko Yetkili Satıcısı Bağlarbaşı	Cumhuriyet Caddesi 171A, Üsküdar	2903606	4102477	33	9
+Yeni Gonul Bagi Dugun Kina Salonu	Askerlik şube karşısı, 128. Sk. No:14, Seydişehir	3184247	3742195		9
+VakıfBank Bağdat Caddesi Ostim Ankara Şubesi	Ostim OSB Bağdat Caddesi No:386, Yenimahalle	3275063	3996468	12	9
+YENi GÖNÜL BAĞI Düğün Salonu ve Restaurant	Kislik Mah. şehit bekir karakaş cad no:59, Zile	3587759	4031493		9
+Vakıfbank - Mersin Adliyesi İcra Daireleri Bağlı Şubesi	İhsaniye Mahallesi Zeytinlibahçe Caddesi No:107A, Akdeniz	3462115	3680445		9
+Bağcılar Derin Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	Mahmutbey, 2. Sk. 21a, 34218 Bağcılar/İstanbul	2882080	4106073	10	9
+Istanbul Bagcilar ITO Ozel Egitim Uygulama Okulu	Hacı Bektaşi Veli Cd No:1, Bağcılar	2884944	4104584	10	9
+Ayhan Baynal SM Mali Musavir - Bagimsiz Denetci	Şht. Miralay Nazım Bey Blv. Harb İş Merkezi No:26 D:3, Melikgazi	3548034	3871593		9
+Bağcılar Mesleki ve Teknik Anadolu Lisesi Uçak Bakım Bölümü	201. Sk. No:11, Bağcılar	2883940	4102495	10	4
+Bağder	Aydın Sk. No:46, Esenyurt	2870309	4100504	2	9
+Baguna	2 no’lu Beşirli mah., Sahil Cad. No:5, Ortahisar	3967026	4099539	33	9
+Villa Bağcı	OTEL - İsmetpaşa mah. 57.Alay sokak sonu VİLLA - Bağlar caddesi Aka, Eceabat	2635861	4017517	4	9
+Bağbaşı Parkı	3015. Sk. No:7, Pamukkale	2913301	3773003	20	4
+Bağcıoğlu Pide	Merkezefendi	2903316	3778385	1	4
+Bağcılar Itfaiyesi	Bağcılar	2885866	4105033		4
+Bagcılar Ilkokulu	Tofima Bağcılar, Pazar Caddesi 140	2886242	4103166	10	9
+Bagcilar Cemevi	3/1C Sk. No:3, Bağcılar	2885335	4103801		4
+Bağdagül Güzellik	Fuad Paşa Apartmanı, Kartaltepe Mahallesi General Şükrü Kanatlı, Bakırköy	2887572	4098171	33	9
+Üsküdar Bağlarbaşı	Üsküdar	2903531	4102150	4	4
+Bağdat Döner	Tütüncü Mehmetefendi Cd. 115/1, Kadıköy	2906801	4098140	1	9
+Bağzibağli Nişantaşi	Matbaacı Osmanbey Sok, Şişli	2898808	4105337	33	9
+Bağlar Ortaokulu	2720. Sk. No:42, Isparta	3054453	3776794	10	4
+Bağlıca Ortaokulu	Etimesgut	3264898	3989282	10	4
+Pilavita Bağlıca	Lion İş Merkezi, Etimesgut Blv. No:75 D:17	3264688	3989865	1	9
+Baglarbası Darıca	Bağlarbaşı Mahallesi, Darıca	2938689	4076944	10	9
+Baglarbası Darıca	Bağlarbaşı Mahallesi, Darıca	2938778	4075897	10	9
+Bağdat Resort	İnebeyli Köyü, Taşağıl Mahallesi, Karamürsel	2950009	4064087	1	9
+Bağdat Columbia	Bağdat Caddesi 401/1, Kadıköy	2907926	4096112	33	9
+Bağ Pastaneleri	Ebubekir Cd. No:17, Sancaktepe	2922822	4099094	33	9
+Bağlum Lisesi	Mevlüt Gürbüz Caddesi 3, Keçiören	3284089	4004183	10	9
+Alissa Bağdat	Bağdat Caddesi, Sivas	3703296	3973734	2	9
+Eski Bağlik	Bağlık Sokak 5, Zonguldak	3182066	4146452	1	9
+Bağlarbaşı Köyü	Bağlarbaşı Köyü, Golbası	3754866	3776034	20	9
+BAĞMANCI Kuyumculuk	Eyyüp Peygamber Cd. NO:98/C, Eyyübiye	3879491	3713734		9
+Bağ Camp Kabak	Faralya mahallesi kabak caddesi no:34, Fethiye	2911856	3646571		9
+Çetin Bag Shoes	Barbaros Cd. No:156, Alanya	3210586	3647923	33	9
+Kocarli Bagcilar Koyu	Koçarlı	2770477	3775983		4
+Bagatur dünya Federasyonu	75. Yıl Blv, Nazilli	2833788	3791699	24	9
+Bolt Baglanti Elemanlari	Çalı Sanayi Bölgesi Karaali Mah, Geyveli Cd. No:16, Nilüfer	2892696	4017635		9
+Bagel Tea&Coffee	E-5 Yanyolu NO 168/A, Avcılar	2873148	4098035	2	9
+Bağcılar İnönü Ortaokulu	Bağcılar	2885009	4102656	10	4
+Bağcılar Halk Sarayı	Dökümcüler Caddesi 8, Bağcılar	2883530	4104243	24	9
+Bagcilar Karacaoglan Ilkokulu	Şehit Hakan Taşan Sokak, Bağcılar	2883420	4105256	10	9
+Bağcılar Yargı Akademi	İnönü Mahallesi Bağcılar Caddesi, 426. Sk No:2	2885559	4103268	10	9
+Bağcılar Dil Time	Bağcılar Cd. No:4	2885644	4103349	10	9
+Bağcilar CFR OPTİK	Bağcılar Cd. 5/A	2885666	4103358	33	9
+Bağdat İskender Kebapçısı	674. Sk No:4 D:A, Bağcılar	2885695	4103370	1	4
+Bağcılar Merkez Camii	Bağcılar Cd. No:1	2885731	4103392	8	9
+Bağlık Sağlık Ocağı	Çerkezköy	2800498	4129411		4
+Meroddi Bağdatlıyan Hotel	İlk Belediye Cd. No: 35, Beyoğlu	2897343	4102702	4	9
+RFS Bağlantı Elemanları San Tic Ltd Şti	FEVZİ ÇAKMAK MAHALLESİ SILA CADDESİ KARATAY	3256585	3787255	33	9
+Bağlıft Asansör Sistemleri	Konsan Sanayi Sitesi, 10728. Sk. No:30, Karatay	3255486	3793948		9
+Dynamic English Bağlıca	Mermeroğlu Caddesi 23, Etimesgut	3264841	3989394	10	9
+Bağdat Pöç & Tandır	Vatan Caddesi 34B, Melikgazi	3548748	3871792	1	9
+Baglamacı Muzik Merkezi	Fevzi Çakmak-2 Sk. No:36, Çankaya	3284887	3992216	33	9
+Bağcık Ayakkabı ve Çanta	Su Deposu Cd. no 32, Yıldırım	2911359	4019511	33	9
+Darıca Bağlarbaşı Ortaokulu	Bağlarbaşı Mahallesi Sokullu Caddesi Erkin Sokak, Darıca	2938961	4076831	10	9
+Bağdat Ekmek Ve Pasta	No:213, Bağdat Cad, Maltepe	2911579	4094129	33	9
+Ozel Baglum Anaokulu	Kafkas Mahallesi, Keçiören	3285278	4003465	10	9
+Baged Ekmek Fabrikası	Bağlum Blv No:63, Keçiören	3284270	4004219	33	9
+Bağırganlı Tuncay Gayrimenkul	bağırganlı köyü, Kandıra	3001861	4113330		9
+Modalife Bağdat Caddesi	Kale Bağdat Cad./kilise Sok. No:17, İlkadım	3632997	4129070	33	9
+Ceylan Bag & Gift Shop	329. Sokak, Marmaris	2823258	3680040	33	9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762924	3848934		9
+Bağyurdu Organize Sanayi Bölgesi	Ankara Caddesi 1/1J, Kemalpaşa	2762456	3849278		9
+Villa Estet Bağ Hotel	Merkez Cad. Atatürk Mah. No:317 Sandal Belediyesi Mevkii, 45170 Kula, Manisa	2859939	3856606	4	9
+Bayar Gold Bağdat Caddesi	Bağdat Cad. 272/A, Kadıköy	2906354	4096931	33	9
+Bağcılar araştırma devlet hastanesi	bağcılar devlet hastanesi	2881830	4104360	6	9
+Bağcılar araştırma devlet hastanesi	bağcılar devlet hastanesi, Bayrampaşa	2885501	4103437	6	9
+Bagcilar Borsa Istanbul Ortaokulu	1371. Sk No:56, Bağcılar	2882628	4104009	10	4
+Bagcilar Ataturk Primary School	Kirazlı Mahallesi, Zübeyde Hanım Caddesi, 1144.Sokak No:8, 34210, Bağcılar	2884639	4103318	10	9
+İSKİ Bağcılar Şube Müdürlüğü	Mevlana Cd. No:98, Bağcılar	2884136	4103841		9
+Iski Bagcılar Sube Mudurlugu	Cumhuriyet Caddesi 2, Bağcılar	2883369	4103193		9
+Düzgün Ticaret AutoMall Bağcılar	5. Sokak 8, Bağcılar	2881890	4102747	33	9
+Özel Şafak Hastanesi Bağcılar	Velioğlu Caddesi 77, Bağcılar	2884957	4104572	6	9
+Kuveyt Turk Bagcilar Subesi	İstanbul Cd. No: 31, Bağcılar	2886038	4103425	12	9
+Bağcılar Polis Merkezi Amirligi	842. Sk. No:9, Bağcılar	2886004	4103527	22	4
+QNB Finansbank Bağcılar Şubesi	Osmangazi Cd. No: 20/A, Bağcılar	2885860	4103585	12	9
+Bağcılar Deniz Yıldızı Anaokulu	30/1-A Sk. No:3, Bağcılar	2885637	4102841	10	4
+Garanti Yıldıztepe Bağcılar Şubesi	Bağcılar Caddesi 183-185	2885851	4102054	12	9
+Monte Lui Bags & Coffee	vadişehir sitesi, taşoluk yolu sokak no-83, Başakşehir	2878620	4109222	33	9
+Bağımsız Denetim Uzmanları Derneği	Maltepe Mahallesi Topkapı Ticaret Merkezi No:152, Zeytinburnu	2891058	4101768		9
+Baglarbası Ilkokulu ogrencileri - uskudar	Yeni Dershane Sokak 12, Üsküdar	2903100	4102230	10	9
+Bağyap Mimarlık İnşaat Emlak	Sayılan Sk. No:2/D, Selçuklu	3250731	3795160		9
+Denizbank Eskişehir Bağlar Şubesi	Eskibağlar Mah. Üniversite Caddesi No:15/A:, Tepebaşı	3051243	3978215	12	9
+Meşhur Tarihi Aspava Bağlıca	Etimesgut Blv. 84/1	3264681	3990491	1	9
+Veteriner Sağlık Merkezi Bağlıca	Bağlıca Bulvarı 100A, Etimesgut	3264604	3989831	33	9
+Özel Baglar Dis Poliklinigi	Bağlar Caddesi 113D, Çankaya	3287075	3991112	6	9
+Bageni Kafe Restoran ve At Çiftliği	309. Sk. No:63 D:41255, Kartepe	3015883	4073265	1	4
+Küçük Bağlar - Endiz Köyü	SEVGİ YOLU, Tokat	3635656	4028225	4	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606710	3983208	4	9
+Bagarasi Cemil Midilli Ilkogretim Okulu	Foça İzmir Karayolu No:150	2685587	3865832	10	9
+Manisa Bağcılık Araştırma Enstitüsü Müdürlüğü	Horozköy Caddesi, Yunusemre	2739992	3863226		9
+Bagcılar Kaymakamlıgı Ilce Nufus Mudurlugu	BİM, Pınar Sokak 8, Bağcılar	2883377	4103885		9
+Bagcilar Hasan Aktoka Spor Kulubu	Fatih Caddesi 14A, Bağcılar	2885900	4104056	24	9
+Bagcılar Gold Dugun Ve Davet Sarayı.	Birlik Caddesi 27, Bağcılar	2885291	4103648		9
+Özel Bağımsız Yaşam Rehabilitasyon Merkezi	653. Sokak 2C, Gaziosmanpaşa	2889426	4108327	10	9
+Tebeşir Ağacı Bağlıca Anaokulu Kreş	Bağlıca Mah. Mermeroğlu Cad. No:42, Etimesgut	3264361	3989279	10	9
+Oley Kreş ve Gündüz Bakımevi - Bağlıca	Mermeroğlu Caddesi 32D, Etimesgut	3264365	3989238	10	9
+Oley Kreş ve Gündüz Bakımevi - Bağlıca	Baglıca Cıcek, Mermeroğlu Caddesi 32D, Etimesgut	3261680	3989137	10	9
+Özel Bağ Koleji ve Bağ Anaokulu	1776. Cd. No:7/ a, Etimesgut	3264128	3993467	10	4
+Ahi Evran Üniversitesi Bağbaşı Kampüsü	Kırşehir	3413106	3914001		4
+Turyap Bağdat Caddesi Bostancı Temsilciliği	Bağdat Cad. No:472 Kat:1 D:4, Kadıköy	2908800	4095658		9
+Mor Salkım Bağları / Mor Salkım Vineyards	Çömlekçi Mahallesi Çömlekçi sokak no:408 Mumcular Bodrum, Milas	2765468	3715764		9
+Bagcilar Kaymakamligi Sosyal Yardimlasma ve Dayanisma Vakfi	354. Sokak 1, Bağcılar	2884805	4103188		9
+Kirazlı Alan Sürücü Kursu (Bağcılar Kazımkarabekir)	193.Sk No:1 Kat.1, Bağcılar	2884666	4103198	10	9
+Başak Saygın Eyebrow Studio - Bağdat Caddesi	Şaşkınbakkal, Bağdat Cad. No:386 Daire:1, Kadıköy	2907683	4096208	33	9
+Garanti BBVA Abd Başkonsolosluğu İstanbul Bağlı Şubesi	Kaplıcalar Cd No:2, Sarıyer	2904659	4111726	12	9
+DH Klinik Bağlıca Ağız ve Diş Sağlığı Polikliniği	Bağlıca Blv. no:55/5, Etimesgut	3264098	3989761	6	9
+Turkiye Is Bankasi Bagdat Caddesi Ostim Ankara Subesi	Bağdat Cd. No:348, Yenimahalle	3275254	3996456	12	9
+Medipodo Ayak Bakım Merkezi Bağlıca - Podolog Serdar Ceylan	Mert Cd. Mermer Plaza No 4/2 Kat 1, Etimesgut	3264827	3989697		9
+Vakıfbank Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı Ankara Bağlı Şubesi	Necatibey Cd. No: 110A, Çankaya	3284515	3991798	12	9
+Baykuş Boğazı Bağaziçi Kır Lokantası Meşhur Beyazıt Usta	Baykus Bogazi, Kalecik	3334616	4014693	1	9
+Bagozza	Rauf Orbay Caddesi 6/20, Bakırköy	2887062	4097434	33	9
+Güleda Bağevi	Poyraz Limanı Mevkii, Bozcaada	2606985	3982175	4	9
+Bağdat Cafe	İnönü mahallesi 1405. Sokak, Yenişehir	3459557	3678195	2	9
+Bagyurdu Lisesi	Turgutlu Cd. No:55, Kemalpaşa	2764065	3841524	10	9
+Baglarbasi Cami	Ihlamur Sk. No:28, Maltepe	2913932	4093013	8	9
+Barbare Bağları	Merkez Karaağaçlık Mevkii, Süleymanpaşa	2743631	4092756		9
+Dürümgah Bağlarbaşı	1. Okul Cd. No:43/47, Osmangazi	2899064	4023694	3	9
+Bağlar Berber	Atatürk Cd. No:28 D:C, Bağcılar	2882904	4102815	33	9
+CoffeeLaf Bağcılar	781. Sokak 1C, Bağcılar	2886705	4103499	2	9
+Arcadia Bağları	Hamitabat Köyü, Lüleburgaz	2736082	4140740		9
+Bağdat Pastanesi	Çamlıbel Cd. No:29 D:1B, Çorlu	2784684	4115754	33	9
+Bağdat Pastanesi	Salih Omurtak Cd. No:170/A, Çorlu	2780506	4115887	33	9
+Bağlar Pastanesi	Şht. Arman Galata Sk. No:22, Çorlu	2781158	4115339	33	9
+İkizler Bağevi	Hürriyet Cad No : 1, Çorlu	2780848	4109960		9
+Bagbali Cafe	Hobyar, Cağaloğlu Yokuşu Sok, Evren Han No: 17, Fatih	2897496	4101286	2	9
+Bağcı Baharat	Cami 2 Sk. No:1 D:C, Kağıthane	2898111	4107604		9
+Bagetta mix	Yıldız Cd. No:53, Beşiktaş	2900710	4105045	33	9
+Bağcı Ticaret	Bünyamin Gayretli Cd. No: 16/C, Yerköy	3446745	3964024	33	9
+Chic Bag	İbrahim Karaoğlanoğlu Cd No:4/C, Odunpazarı	3052073	3977026	33	9
+Coffeekangoo_bağlıca	Bağlıca Bulvarı 42, Etimesgut	3264919	3989815	33	9
+Bağcı Motor	Mehmet Akif Ersoy Cd. No:81, Seyhan	3528811	3700240	33	9
+Ekomini Bağbaşı	Bağbaşı Mah, Kırşehir	3414748	3914359	17	9
+Bay Baget	John F. Kennedy Cd. No:33/A, Çankaya	3286123	3990918	3	9
+Bağlarbaşı Pastanesi	Bağlarbaşı Cd, Mamak	3288829	3992509	33	9
+Bağdat Gelinlik	Kaynarca Mah. Akdeniz Cad. Uyumlu, Altınkaya Sok. No:6, Pendik	2925731	4087956	33	9
+Bağlariçi Mosque	Kuzu Sok. No:8, Ataşehir	2911010	4097932	8	9
+Selcuk Bagdat	Dumankaya Konsept, Sena Sk. F blok Dış Kapı No: 10/22-1, Pendik	2929627	4092060	33	9
+Bagette Sandwiches	Malazgirt 1071. Cadde 50A, Etimesgut	3265437	3998869	33	9
+Bağdat Cami	Halide Edip Adıvar Cd. No:65, Gölcük	2983430	4070634	8	9
+Bağdat Konakları	Koca Orman Cd. No: 130, Başiskele	2991519	4068658		9
+Komagene Bağçeşme	Devran Cd. No:54, İzmit	2993135	4077995	1	9
+Bagsaray Koyu	Miliç mevkii, Terme	3700700	4114575	4	9
+Bagbadem Holiday Farm	Alaybey Mah. Arabaci Mevkii No: 32, Bozcaada	2603789	3981908	4	9
+Aycan Bağır Pilcilik	VARLIK MAH PİRİ REİS CAD H.KAYRAN APT, NO 48/B, Muratpaşa	3068281	3689035	33	9
+Seferihisar Bagimsiz Anaokulu	Şht. General Temel Cingöz Cd. 60-62, Seferihisar	2683531	3819948	10	9
+Yukseltan Bagevi Konaklamali	no: 6, Gelibolu	2682539	4054077		3
+Bagyurdu Cumhuriyet Ortaokulu	29 Ekim Mah, Kemalpaşa	2763312	3846349		9
+Bağlarbaşı Park Restoran	Uğur Mumcu Blv. 31/1, Menteşe	2838099	3717465	1	9
+YogaŞala Bağdat Caddesi	Bağdat Caddesi 132, Kadıköy	2904651	4097801		9
+Bağdat Börek salonları	Bağdat Cad. Kantarcıoğlu Apt. 264/2, Kadıköy	2906241	4096962	33	9
+DentGroup Bağdat Caddesi	Bağdat Caddesi 310, Kadıköy	2906776	4096689	6	9
+Clinique - Bağdat Caddesi	Bağdat Caddesi 326A, Kadıköy	2906992	4096571	33	9
+Bağlar Beyazıt Cami	Sardunya Sk. No:6, Küçükçekmece	2880302	4104251	8	9
+Rentek Diyaliz Bağcılar	Malazgirt Cd. 140. Sokak No:1-3, Bağcılar	2883643	4102374		9
+Demirkapi Mahallesi Bagcilar	Bağcılar	2883554	4104868	4	3
+Bağcılar Bölge Parkı	Bağcılar	2886864	4103350	20	3
+Bağcılar Kızılcık Parkı	Merkez Mah, Bağcılar	2886659	4103062	20	9
+ING - Bağcılar Şubesi	Çınar Mahallesi İstanbul Caddesi No:27-29A	2886004	4103437	12	9
+Bağcılar Aslı Börek	Çarşı Caddesi 39, Bağcılar	2885745	4103830	33	9
+Kardelen Cicekcilik Bagcilar	Birlik Cd. 41A, Bağcılar	2885244	4103847	33	9
+Bağcılar Gençlik Merkezi	Yıldıztepe Mahallesi, 464 Sk. No 4, Bağcılar	2885617	4102645	10	9
+Niğde Bağlamalılar Derneği	1135. Sk. 7/A, Esenler	2888104	4104771		3
+Bağlarbaşı Mis Köfte	Gülizar Kalfa Sk. NO:4 D:2, Gaziosmanpaşa	2891360	4106140	1	9
+Hidayetin Bağı Parkı	Ortaçeşme Cd. 81b, Sarıyer	2905562	4117203	20	9
+Bulut Bağ Evi	Uşak	2932326	3864091		3
+Bağlar Sürücü Kursu	Üniversite Cad No:15/A, Tepebaşı	3051252	3978215	10	9
+Domino's Pizza Bağlar	Eskibağlar Mh Üniversite caddesi Katrancı apt D:72/B, Tepebaşı	3051062	3978443	1	9
+Enver Bagel Palace	Ziya Gökalp Cd. 26/A, Çankaya	3285946	3992166	33	9
+Bolu Bağışçılar Vakfı	Gamze Sk. No:8 D:10, Bolu	3159833	4073588		9
+Ankara Bag Evi	Şehit Hakan Turan Caddesi 18, Keçiören	3285977	3999992	32	9
+Bağlum Merkez Camii	Hatipoğlu Cd. No:10, Keçiören	3284282	4005135	8	9
+Baglum Karakaya Mah	Fatih sokak, Keçiören	3285369	4003589	4	9
+Baglar Saray Hotel	No:102, Sadri Artunç Cd, Safranbolu	3267516	4125620	4	9
+Bagmancı Elver Emlak	Hayatiharrani Mahalesi Eyüpkent Cuma Pazarı Karşısı, Eyyübiye	3881929	3711279		9
+Bozcaada Nar Adaevi & Bağevi	Bozcaada	2606994	3983546	4	3
+Erhan Toprak Baglama Kursu	2004. Sk. İpek Apt No:9 No:8 Kat:3, Yenişehir	3458687	3678143	10	9
+Bağarası Çok Amaçlı Salon	Foça	2685293	3865769	24	3
+Uğur bağcı hair palaces	Atatürk mh. Lozan cd, 403. Sk. 3A, Aliağa	2696243	3879856	33	9
+Türk Mücadele Sanatı Bagatur	Şehitler Bulvarı 77, Nazilli	2833762	3791714		9
+Meliha-Cemal Bağcı Ortaokulu	Doğan Sk. No:12, Osmangazi	2896593	4026265	10	9
+EBRAR OPTİK Bağdat Caddesi	Bağdat Cad. No:146, Kadıköy	2904772	4097713	33	9
+HSM Radyoloji Bağdat Caddesi	Fenerbahçe Bağdat Caddesi no 182-186a, Kadıköy	2905140	4097536		9
+Aya Nails Bagdat Caddesi	Şaşkinbakkal, Noter Sokak, 21 Bina, Lütfiye Hanım Apt, Kadıköy	2907473	4096325	33	9
+Tekirdağ Malkara Bağpınar Mahallesi	Bagpınarı	2687076	4105957	4	3
+Baglarcesme Mah Baglarcesme Cad	Bağlarçeşme Mah Bağlarçeşme Cad, Esenyurt	2867673	4103477	33	9
+Bagcilar Sosyal Hizmet Merkezi	Mahallesi, Şht. Hidayet Yılmaz Sk. No:9, Bağcılar	2882183	4103876		9
+Şafak Okulları Bağcılar Kampüsü	2/1. Sk. No:5, Esenler	2885034	4105733	10	3
+Taşer SRC Kursu Bağcılar	çınar mh. istanbul cd, 842. Sk. no:1 kat:4, Bağcılar	2885975	4103442	10	9
+Bağcılar-Güngören Sanayi Sitesi	Başakşehir	2880787	4107712		3
+Anka Trio Bağımsız Denetim	Piri Çavuş Sk. No:46, Kadıköy	2902767	4098877		9
+Bağlarbaşı Kültür Ve Sanat Merkezi	Üsküdar	2903376	4102433		3
+Bağbaşı Açık Pazar Yeri	bagbasi, Pamukkale	2912844	3773747	33	9
+Bağiran Petrol Ve Dinlenme Tesisleri	Yeni Antalya Cevre Yolu 45. Km, Meram	3210151	3775088	2	9
+Bagdat Tatlisi Bagdat Lokantasi	G.M.K Bulvarı, Şht. Danış Tunalıgil Sk. No:6/B, Çankaya	3284671	3992619	3	9
+Atelier Rebul Bağdat Cadde	Suadiye İnci Apartmanı Bağdat Caddesi No:428/1C, Kadıköy	2908256	4095942	33	9
+Bağdat Pasta Cafe Restaurant	Küçükbakkalköy, Ataşehir	2911913	4098223	2	9
+Öz Bağdatlı Iskender Kebap	TRT Cd. No:14, Ümraniye	2910171	4103402	1	9
+Kirpi Cafe Bagdat Caddesi	Bağdat Caddesi, Üsküdar	2907823	4106048	2	9
+Bağıcı İnşaat Yapı Market	Ayhan Taner Ekici Bulvarı 3C, Göksun	3649833	3802145		9
+Erzincan İliç Bağlıca Köyü	Bağlıca Köyü İliç	3838925	3947193		9
+Tortum Bağbaşi Cağ Kebabi	Kongre Caddesi 7, Yakutiye	4127721	3991405	1	9
+Garanti Göltürkbükü Bağlı Şube Paramatiği	Hürriyet Cd. No:66, Bodrum	2738390	3711624	12	9
+Türk Kızılayı Kan Bağış Aracı	Meydan Apart, İstasyon Bulvarı 61, Nazilli	2832706	3791460		9
+Tekirdağ Bağcılık Araştırma Enstitüsü Müdürlüğü	Eski Malkara Caddesi 4, Süleymanpaşa	2747599	4097224	11	9
+Bağlarçeşme Esenyurt Gülbahçem Anaokulu MEB	1121. Sk. no: 33, Esenyurt	2867511	4103711	10	3
+Medeniyet Vakfı Bağcılar Kültür Merkezi	Narin Sk, Bağcılar	2883846	4104493		9
+Bağcılar İbn Sina Anadolu Lisesi	Yüzyıl Mahallesi Kışla Caddesi 2157 Sokak 4, Kışla Cd. No:2, Esenler	2885241	4106090	10	9
+Mogaf Hatay Döner Bağcılar Şubesi	Çınar Mah Osmangazi Caddesi No:44, Bağcılar	2885908	4103818	1	9
+Alan Sürücü Kursları Bağcılar Şubesi	İnönü Caddesi 1, Bağcılar	2885570	4103189	10	9
+Abdulfettah Bağdadi El Akri Hz.	Nuhkuyusu Cd, Üsküdar	2902880	4101584		9
+Ziraat Bankası Bağlıca/Ankara Şubesi	Bağlıca Mahallesi Bağlıca Bulvari No: 60 H 06790 Etimesgut Ankara	3264343	3989824	12	9
+Uğur Okulları Ankara Bağlıca Kampüsü	Bağlıca Bulvarı 4A, Etimesgut	3267840	3989612	10	9
+Ahi Evran Üniversitesi Bağbaşı Kampüsü	Kırşehir	3412655	3914451		3
+Ziraat Bankası Bağlum/Ankara Şubesi	Hisar Mahallesi Bağlum Bulvari No: 16 A 06291 Keçiören Ankara	3284230	4004726	12	9
+Kaptan Köşkü Balik Restaurant Bagirganli	Kandıra	3000064	4113447	1	3
+Bağcı İnşaat Malzemeleri Yapı Market	Mehmetçik Cd No:3, Göksun	3650208	3802271		9
+Karabağlar Bağlama Gitar Kursu Y.K.S.M Müzik	Eski İzmir Cd. No:406/A, Karabağlar	2711330	3838317	33	9
+Ziraat Bankası Ateştuğla-Bağcılar/İstanbul Şubesi	Mahmutbey Mahallesi Halkalı Caddesi No: 3 A 34218 Bağcılar İstanbul	2882967	4104598	12	9
+Ziraat Bankası Yüzyıl-Bağcılar/İstanbul Şubesi	100. Yıl Mahallesi Barbaros Caddesi No: 95 A 34204 Bağcılar İstanbul	2885489	4106218	12	9
+Ziraat Bankası Bağcılar Caddesi/İstanbul Şubesi	Bağcılar Caddesi No: 43 34340 Bağcılar İstanbul	2885667	4103014	12	9
+Bağcılar Belediyesi Yıldıztepe Mahallesi Semt Havuzu	472. Sk. No:64, Bağcılar	2885557	4102629	24	3
+Dumlu Yapi Insaat Bagci Evleri Projesi	Mimar Sinan Camii Karşısı, Çerkezköy	2800434	4127503		9
+Bagcilar Prof. Dr. Fuat Sezgin Ortaokulu	99/3. Sk. No:8-1, Bağcılar	2885878	4107129		3
+Zeynep Kamil Kızılay Kan Bagıs Merkezi	Nuhkuyusu Caddesi 56, Üsküdar	2903239	4101813	6	9
+Bulvar Baglica Agiz ve Dis Sagligi Poliklinigi	Yeni, Bağlıca Blv. No: 30/E, Etimesgut	3265499	3989715	6	9
+BaĞImsiz Yerel Hak-Sen Genel Merkezİ	Selanik Cd No:39/17, Çankaya	3285759	3991857		9
+MM Migros - İstanbul Bağcılar Nurolpark Oasis Şubesi	15 Temmuz Mh. Bahar Cd. No:45 E1B-27, Bağcılar	2881077	4103933	17	9
+Ziraat Bankası Osmangazi Caddesi-Bağcılar/İstanbul Şubesi	Fevzi Çakmak Mahallesi Osman Gazi Caddesi No: 81 -83C 34200 Bağcılar, İstanbul	2885932	4104105	12	9
+Bağlarbaşı Pazarlama ve Perakende Mesleki ve Teknik Anadolu Lisesi	Cumhuriyet Cd. Bağlarbaşı Spor Salonu No:60, Üsküdar	2903408	4102615	10	9
+Vakıfbank - Maden Ve Petrol İşleri Ankara Bağlı Şubesi	Beştepe Mahallesi Mevlana Bulvari No:76, Yenimahalle	3281239	3992189	12	9
+VakıfBank İskenderun Adliyesi İcra Daireleri Bağlı Şubesi	Gürsel Mahallesi Eyüp Sultan Caddesi No:2 İskenderun/Hatay	3615965	3657462		9
+VakıfBank Karadeniz Teknik Üniversitesi/Trabzon Bağlı Şubesi	Üniversite Mahallesi Milli Egemenlik Caddesi No:41/1 Ortahisar/Trabzon	3977373	4099583	10	9
+Enterprise Rent-A-Car - İstanbul Kadıköy Bağdat Caddesi Araç Kiralama	Tuglacibasi Mah Bagdat Caddesi No 87 Konak Apt Feneryolu, Istanbul	2904342	4098021		9
+Bagislar Sigorta	Hasan Akçalıoğlu Cd. No:31/A, Alanya	3201126	3654758		9
+Urla Bagevi	Yağcılar Köyü Urla, Konak	2707494	3839519		9
+Bağyolu Göleti	Bağyolu Köyü	2732971	3871559		9
+Bağlarbaşı Cami	Yeşil Sk. 11-2, Karesi	2787894	3966660	8	9
+Bagcılar Muftulugu	Yani Mahalle, Bahçelievler	2885702	4101202		9
+Opet Bağcılar	Taşocağı Yolu, Mahmutbey Mah, Tanyeli Sk. No: 11, Bağcılar	2881215	4105026	14	9

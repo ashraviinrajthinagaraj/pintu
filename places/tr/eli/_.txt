@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_58_82 3_55_77 3_70_84 3_70_81 3_68_75 3_67_82 3_57_82 3_61_77 3_58_81 3_54_76 3_62_82 3_61_73 3_81_82 3_63_80 3_74_81 3_52_80 3_56_80 3_59_78 3_65_79 3_60_81 3_63_82 3_54_80 3_71_81 3_80_75 3_78_81 3_53_76 3_64_75 3_64_83 3_56_75 3_82_79 3_61_75 3_54_78 3_55_82 3_73_76 3_70_74 3_72_82 3_55_75 3_65_82 3_76_76 3_74_79 3_76_81 3_72_73 3_59_81 3_53_78 3_73_80 3_54_83 3_58_75 3_69_81 3_77_74 3_68_80 3_51_80 3_53_79 3_79_81 3_57_81 3_54_77 3_60_80 3_65_75 3_57_76 3_72_74 3_58_80 3_66_79 3_58_73 3_87_75 3_74_74 3_57_80 3_62_76 3_63_73 3_81_74 3_78_82 3_83_75 3_54_82 3_78_77 3_56_82 3_78_80 3_52_79 3_55_80 3_65_80 3_84_76 3_82_74 3_61_79 3_52_78 3_52_81 3_53_81 3_53_83 3_53_82 3_69_73 3_87_78 3_52_82 3_56_73 3_55_73 3_57_73 3_86_76 3_56_74 3_55_78 3_80_81 3_65_76 3_86_81 3_59_72 3_86_78 3_80_80 3_60_79 3_58_72 3_54_75 3_60_72 3_60_73 3_66_74 3_64_73 3_71_77 3_70_76 3_77_75 3_77_82 3_59_80 3_69_77 3_70_77 3_60_75 3_62_73 3_61_81 3_68_73 3_64_72 3_58_77 3_65_72 3_70_79 3_67_72 3_68_72 3_66_73 3_55_76 3_59_74 3_82_77 3_75_79 3_55_74 3_64_79 3_71_83 3_60_82 3_82_75 3_64_81 3_63_81 3_72_72 3_79_82 3_83_77 3_60_74 3_74_73 3_70_73 3_74_82 3_54_74 3_78_79 3_54_79 3_69_75 3_86_77 3_73_82 3_62_80 3_69_83 3_62_81 3_73_75 3_73_81 3_55_79 3_70_82 3_71_74 3_76_75 3_82_76 3_73_79 3_68_83 3_85_80 3_54_81 3_67_81 3_88_75 3_56_79 3_81_81 3_68_76 3_84_77 3_64_82 3_72_80 3_57_77 3_57_78 3_56_76 3_57_75 3_84_74 3_75_81 3_57_74 3_81_77 3_55_81 3_68_82 3_67_79 3_78_75 3_73_74 3_69_79 3_88_79 3_62_77 3_61_82 3_58_74 3_59_75 3_61_74 3_63_75 3_63_74 3_58_76 3_69_78 3_60_76 3_60_77 3_58_78 3_59_76 3_58_79 3_79_78 3_62_78 3_63_76 3_66_76 3_64_76 3_77_81 3_60_78 3_65_77 3_67_76 3_68_78 3_70_78 3_61_80 3_66_80 3_68_81 3_66_82 3_70_80 3_71_72 3_73_72 3_71_79 3_72_81 3_74_76 3_75_73 3_75_74 3_75_75 3_77_73 3_79_74 3_84_75 3_80_74 3_79_73 3_78_78 3_79_79 3_79_76 3_67_83 3_80_77 3_75_82 3_80_82 3_82_81 3_82_82 3_86_79 3_83_82 3_88_74 3_83_81
+Elit Kuaför	Yenigelin Sk 9A D:18, Beşiktaş	2900635	4105803	33	9
+Elit Optik	Hastane Cd. No:35 D:B, Selçuklu	3248917	3787746	33	9
+Elit Optik	Yukarı Çarşı Cd. No:8 D:B, Bartın	3233661	4163458	33	9
+Elia Pansiyon	Kaleiçi 129 sokak no:20, Seferihisar	2678655	3819382	1	9
+Salon Elit	Abdurman Gazi Mah. Bosna Bulvarı, Sezgin Sk. No 5 Kat 4, Sultanbeyli	2926258	4096907		9
+Elibol Hotel	Tavşantaşı Sk. No:10, Fatih	2896209	4100787	4	9
+Elif Otel	Pendik	2923466	4087724	4	4
+Elişi Cafe	Aksiyon macera parkı, 3006. Sk, Gebze	2943582	4077230	2	9
+Eli Bolca	Alemdağ Cd No:159, Ümraniye	2910238	4102485	3	9
+Elite World Marmaris	İstiklal Cd. No:6, Marmaris	2823365	3680091	4	9
+Elit Deniz Palamutbükü	Palamutbükü sok No:92, Datça	2750734	3667371	4	9
+Elixir Boutique Hotel	Kalamar Yolu No:81 Antalya, İncebel, 07960, Kaş	2940383	3626582	4	9
+Elit Hotel Kas	Gökseki Sokak 110, Kaş	2958328	3620879	4	9
+Elit Eğitim Kurumları	2004. Sokak 15, Yenişehir	3458633	3678205	10	9
+Elia Restaurant Lounge	Side Mahallesi Nar Sokak 15/4, Manavgat	3138602	3676541	1	9
+Elite Deluxe Mobilya	Hasan Fehmi Boztepe Cd, Manavgat	3142105	3679136	33	9
+Elite Hotel Yalıkavak	Plaj Caddesi 68, Bodrum	2729095	3711670	4	9
+Jasmin Elite Residence	Dayılar Sk. No:1, Bodrum	2741110	3702965	4	9
+Elitium Thermal Hotel	Bozköy sokak No:461 Germencik	2762622	3793361	4	9
+Elite Garden Davet	İskele Cd No:89, Avcılar	2873132	4097363		9
+Elit Spor Merkezi	İstanbul Cd, Lüleburgaz	2735510	4140509	24	9
+Comfort Elite Hotels	Divan-1 Ali Sok. No:6, Fatih	2896797	4100799	4	9
+Elisa Hotel Istanbul	Gelinlik Sokağı No:10, Fatih	2897515	4100335	4	9
+Elika Cave Suites	Cami Sk. No:10, Ürgüp	3486419	3862064	4	9
+Elite Cave Suites	Ünlü Sk. No:20, Nevşehir	3483185	3864198	4	9
+Elif Stone House	Şair Mahfi Baba 3. Sk. No:1, Ürgüp	3490603	3863300	4	9
+Fitbull GYM Elite	Mülk Cd. No : 7/CA, Yenimahalle	3265813	3998912	24	9
+Private Hospital Elitpark	Dumlupınar 7. Sk. No:1, Çorum	3497490	4055499	5	9
+Elifim Resort Hotel	Karabük Cd. No: 14/1, Gerede	3220866	4079206	4	9
+Crystal Prestige Elite Hotel	Atatürk Cd. No:35, Kemer	3055857	3666484	4	9
+Elit Sürücü Kursu Manisa	İzmir Cd. No:117,Tunca Mahallesi, 45010 Manisa Merkez/Manisa, Şehzadeler	2742287	3860957	10	9
+Elif Hanım Hotel&Spa	Koyuncu Sk, Ula	2833055	3705466	4	9
+Bahcesehir Regnum Elitkent Sitesi	Enverpaşa Caddesi 8J, Esenyurt	2867862	4105809	4	9
+Elitium Cerrahi Tıp Merkezi	Süleyman Demirel Cd. No:17, Esenyurt	2867603	4106034	5	9
+Elite World İstanbul Florya	Şehit Zafer Kızıltaş Sokak 1, Küçükçekmece	2879142	4098899	4	9
+Elit Istanbul Tıp Merkezi	Yan Sk. No:1, Bakırköy	2879308	4098079		9
+Elit Class Iskender Kebapcisi	ELİT LİFE, Cumhuriyet Blv. No:10 D:12 A, Çorlu	2783378	4114787	1	9
+Elite World İstanbul Taksim	Şht. Muhtar Bey Cd. No:42, Beyoğlu	2898347	4104071	4	9
+Elise Karadeniz Pide & Lahmacun	Eski Bahçe Sk. No:4, Beşiktaş	2902523	4104914	1	9
+Elit Balo Salonu Kozan	Alptuğ Sokak 4, Kozan	3581877	3746215		9
+Elite World GO İnegöl	Denizci, Turgut Reis Cd. No:1, İnegöl	2947773	4009843	4	9
+Elite World Grand Sapanca	Koşuyolu Cd. No:47, Sapanca	3029531	4068842	4	9
+Adıyaman ELİT DÜĞÜN Salonu	Atatürk BLV, Adıyaman	3831551	3776821		9
+Elit Kiz Ogrenci Yurdu Kütahya	Öğretmenler Caddesi 24, Kütahya	2999066	3942275	10	9
+Elite World Grand İstanbul Küçükyalı	İnönü Cd. No:22, Ataşehir	2911600	4095593	4	9
+Elite World Grand İstanbul Basın Ekspres	Basın Ekspres Cd. No:4, Küçükçekmece	2880958	4102901	4	9
+Özel Eliz Ağız Ve Diş Sağlığı Polikliniği	Koyuncu Sk. No:20/A Kat:1, Fatih	2893058	4101621	6	9
+Özel Elifana Çocuk Sagligi ve Hastaliklari Merkezi	Atatürk Blv. No:161, Odunpazarı	3050962	3976448	5	9
+Elifa	Kumyaka Cd. No:11, Mudanya	2887239	4038223		9
+Eliya	Eskişehir Yolu 6, Yenimahalle	3280973	3991331	2	9
+Elitecafemillet16	Millet Caddesi 12B, Yıldırım	2909717	4021239	2	9
+elit kuaför	43. Sk. 11/A, Akhisar	2783509	3892275	33	4
+Elit Kuafor	Dolma Sk. No:5 D:A, Sinop	3514743	4202571	33	9
+Elit Optik	Uzun Çarşı Sk. No:72, Nazilli	2832658	3791725	33	9
+Elisa Otel	Muammer Aksoy Cd. 19. Sk. No:19, Ayvalık	2671302	3933671	4	9
+Elit Cafe	Arpacı Sk. No:36, Avcılar	2871580	4098385	2	9
+Elibol Camping	Kadirga Koyu, Ayvacık	2636806	3948825		9
+Elit Mobilya	İnkılap Cd. 27 A, Menemen	2707257	3861315	33	9
+Elit Otel	3818. Sk. No: 1, Kepez	3065813	3690181	4	4
+Elitte Kuafor	Fikri Erten Cd. No:5, Kepez	3067756	3691074	33	9
+Elif Home	No:, İstiklal Cd. No:11, Kırklareli	2721860	4173195	33	9
+Elisa Organizasyon	Ahmet Ali Ağa Blv, Kumluca	3028453	3636100		9
+Elit Pileki	Balbey Mahallesi Tahıl Pazarı Mahallesi 404 sokak Emel Sevgi İş Hanı, Muratpaşa	3070564	3688908	1	9
+Elit Restaurant	ergenekon mahallesi fatih caddesi no:2 Turgutlu, Manisa	2772173	3849409	1	9
+Elif Otomotiv	Yavuz Selim Cd. No: 26A, Bornova	2718641	3843249	27	9
+Hotel Eliada	Aslanlar Cd. no:1, Kuşadası	2725767	3785856	4	9
+Elif Optik	Kuyumcuzade Blv. No:96/D, Düzce	3115084	4084087	33	9
+Elif Optik	Alpaslan Türkeş Blv. 26/D, Onikişubat	3689188	3758792	33	9
+ELİT Pastanesi	Ramiz Yiğit Caddesi 10, Gürsu	2918228	4019978	33	9
+Elit Pastanesi	İzmit Cd, Sapanca	3026163	4068958	33	9
+Elif Pension	Hisar Sk. no:1, Şarköy	2712241	4061206	4	9
+Elin Güzellik	Dumlupınar Cd. no:53 D:1A, Bayraklı	2719365	3845998	33	9
+Elit Pide	Paşa Alanı mahallesi, Çengel Cd. No:66A, Karesi	2790377	3966618	1	9
+Elit Garden	Ali Saip Paşa Cd. No:60, Talas	3555797	3869035	2	9
+Elif Büfe	Gökçeyazı Lisesi Karşısı, İvrindi	2762193	3962877	2	9
+Elif Cafe	294/A, 2. Vatan Cd, Yıldırım	2910424	4021181	2	9
+Elif Cafe	Umut Sk. No:8, Kadıköy	2910256	4097291	2	9
+Elit Bahçe	Altınordu	3793759	4097903		4
+Elif Ticaret	Sakarya mahallesi Kıbrıs şehitler caddesi no:51A, Uluyol, Uluyol, Osmangazi	2906690	4019406	33	9
+Elit Ekler	Yunusemre Cd. No:5/D, Nilüfer	2893951	4021652	33	9
+Elibol Börek	Mimar kemalettin mah, Büyük Haydarefendi Sok. No14/A, Fatih	2896388	4100867	2	9
+Elite Gumus	Bahariye Cad & Sakızgülü Sok. 20/C, Kadıköy	2902721	4098739	33	9
+Elit Kokoreç	Kağıthane Cd	2897847	4107165	3	9
+Elit Bisiklet	Kurşunlu Sok. 9a, Sarıyer	2905318	4111344	33	9
+Elis Kuaför	İncilipınar Caddesi 114A, Pamukkale	2908856	3775391	33	9
+Elit Fitness	19020. Sk. No:12 D:12, Şehitkamil	3734666	3707475	24	4
+Elis Tour	Cengiz Topel Cd. No:30 D:C, Tepebaşı	3051732	3977809		9
+Elit Takı	Kadınana Cd. No:62, Kadınana Cd. no31/a, Afyonkarahisar	3054316	3875499	33	9
+ELİCA CAFE	Mavi Bulvarı 3-1A, Seyhan	3531252	3702876	2	9
+Elif Otel	Atatürk Blv. No:7, Ereğli	3142096	4127643	4	9
+Elit Plaza	Protokol Yol Lokoil Karşısı, Şahinbey	3741095	3705552		9
+Elit Mola	Incesu Sokak Güngör Avm No:3, Gemlik	2916501	4042282	2	9
+EliteHotels Darica	Öğretmen Zatiye Çelemen Sokak 16, Darıca	2938122	4075663	4	9
+ElitsFitness Gym	no:4, Salkım Söğüt Sk, İnegöl	2951281	4008193	24	9
+Elit Pastaneleri	Molla Mehmetdere Sk. 8 A, Beykoz	2908875	4117385	33	9
+Elit Dondurma	General Tahsin Yazıcı Cad. & Düzova Sk. 26/A, Ataşehir	2908180	4100580	33	9
+Elix Garden	Kazım Karabekir Cd. NO:11/2, Beykoz	2915707	4112524		9
+Elida Cafe	Göksu Mahallesi 2. İnönü Cad. Göksu Parkı İçi, D:3, Etimesgut	3264569	3999163	2	9
+Usta Eli	25 Mayıs Sokak 7, Havza	3566753	4096870	33	9
+Elif Fındık	Cumhuriyet Mah. Samsun-Ordu Karayolu Üzeri No.255 Terme	3695161	4121257	17	9
+Elif Anaokulu	elif mahallesi, Araban	3787598	3737591	10	9
+Elitsen Koleji	Aziziye	4116529	3992016	10	4
+İmroz Elia Otel	Atatürk Cd. no:9, Gökçeada	2590334	4019331	4	9
+Royal Elite Garden	aktur plaza, İzmir Çanakkale Yolu 10 km	2638156	4007804		9
+Elit Balo Salonu	Demir Is Merkezi, Talat Paşa Caddesi 97, Edirne	2656591	4166988		9
+Elit Sürücü Kursu	İsmet Paşa Cd. NO:43 K:2, Uşak	2940559	3867609	10	9
+Elit Sürücü Kursu	Yıldırım Cd. 21a, Kocasinan	3548853	3872539	10	9
+Elite Restaurant Alanya	Hacıhamdioğlu Cd. No:2, Alanya	3198727	3654431	1	9
+Elite Deluxe Optik	Hüseyin Avni Akın Caddesi No:115, Manavgat	3143352	3677481	33	9
+Elit Koleji Manavgat	5044. Sk. No: 4, Manavgat	3143748	3678020	10	4
+Elif Bayan Kuaförü	Arda Sk. No:2, İzmit	2995867	4076721	33	9
+Elit Erkek Kuaförü	Sağlam Sk. 4 a, Payas	3621870	3675895	33	9
+Magarsus Elit Hotel	81214. Sk. No:13 iç kapı No 2, Karataş	3535404	3655103	4	9
+Elista Hotel & Spa	Liman Cd. No:65 D:1, Bodrum	2737675	3712916	4	9
+Elite World Kuşadası	Atatürk Blv. 3. Sk, Kuşadası	2726565	3787315	4	9
+Elit Dental Clinic	Enver Reis Sk. No:2, Kuşadası	2726794	3787051	6	9
+Elit Düğün Salonu	şahinali mah. terminal 2 sk. murat zeren hizmet binası kat:4, Niğde	3468441	3797158		9
+Elif Dinçarslan Polikliniği	1389. Sk. no 4, Konak	2714228	3843250	33	4
+Ege Elit Elektronik	Işıkkent, Kemalpaşa Cd. No:285 D:3 D.123, Bornova	2721573	3843116	33	9
+Elite Bayan Kuaförü	Fatih Sultan Mehmet Cd. No:70/D, Bayraklı	2719633	3846223	33	9
+Elite Bayan Kuaförü	A.Fazıl Ağanoğlu İ.O Karşısı Elite Bayan Kuaförü, İnönü Cd, Akçaabat	3957549	4102089	33	9
+Elite Bayan Kuaförü	Cumhuriyet, Yurtkur Karşısı, Zübeyde Hanım Caddesi, İki Nisan Blv., İpekyolu	4338768	3849320	33	9
+Salon elit beauty	5216. Sk. 52 A, Bornova	2719196	3843710	33	4
+Biga Elit Spor	Bülbül Sk, Biga	2724009	4022789	24	9
+Loft Elia Restaurant	Gölköy Mah, 325. Sok No:7, Bodrum	2743981	3711522	1	9
+Yenipazarlı Elit Pide	33. Sk. No:41/A, Nazilli	2831997	3792690	1	4
+Aydın Elit Pansiyon	No:, 1904. Sk. No:28, Efeler	2784161	3785045	4	4
+Elite Residence Aydin	222. Sk. No:8, Efeler	2785329	3784749	4	4
+Yenipazar Elit İletişim	Atacan Sk. No:2, Yenipazar	2819500	3782363	33	9
+Uzman Dost Eli	Atatürk mah. No:29A, 35930, Bülent Ecevit Cd, Tire	2772841	3810218	10	9
+Ozel Fizyo Elit	535. Sokak 72, Salihli	2814301	3848928	10	9
+Elit Kokoreç and Izgara	Cihat Bilgihan Cd. No:22, Karesi	2785341	3965594	3	9
+Elit Asya Hotel	İtfaiye Aralığı, Şht. Pamir Cd. No:22, Karesi	2788573	3965012	4	9
+Elit Grup Koleji	Erengül Sokak 6, Merkezefendi	2905701	3776945	10	9
+Elite Car Spa	Yeşilköy Cd. 25/2, Bakırköy	2880486	4097450		9
+Avcilar Elit Hotel	Meşrutiyet Cd. NO 7, Avcılar	2870833	4099302	4	9
+Elit Design Mobilya	İnci Sokak 10, Edirne	2877699	4103001	33	9
+Elit Cadde Çarşı	Yavuz Sultan Selim Blv. NO: 4/A, Beylikdüzü	2862449	4100693	33	9
+Elit İşitme Cihazları	Hoca Ahmet Yesevi Cd. 108/A, Bağcılar	2884372	4103155	6	9
+Elit Life Residence	Cumhuriyet Blv, Çorlu	2783380	4114803	4	9
+Elit Hotel Saray	Mezarlık Cd No:4, Saray	2791653	4143905	4	9
+Elite Marmara Residence	Atatürk Cd. No: 47, Güngören	2887872	4102169	4	9
+Elit Palace Hotel	Manastırlı Rıfat Sk. No:29, Fatih	2894848	4100751	4	9
+Dr.Sevinç Elinç Aslan	Bağdat cad. No:91 Plaza 111 K:2, D:5, Kadıköy	2904358	4098016	6	9
+Elite World Comfy	Şht. Muhtar Bey Cd. No:40, Beyoğlu	2898380	4104017	4	9
+Elit Balık Restaurant	79021 no65, Şehitkamil	3736369	3708167	1	4
+Elif Pide Salonu	Soya Cd. No:58, Altınordu	3792913	4097887	1	9
+Elite Wedding Palace	Alptekin Sk. No:1, Selçuklu	3247848	3790931		9
+Elif Hac Malzemeleri	Konya manifaturacılar çarşısı, Kazım Ayvaz Sk. No:185, Selçuklu	3250451	3789933	33	9
+Elitses İşitme Cihazları	Hoşnudiye Mahallesi İsmet İnönü 1 Caddesi No:42/6 Başkurt İş Merkezi, Tepebaşı	3051581	3977829	6	9
+Elite Car Service	Başkent Oto Sanayi Sitesi Ottoman Center, Yenimahalle	3270895	3994883	27	9
+Elit Dondurma Aksaray	1678. Sk. No: 40/A, Aksaray	3401336	3835712	33	4
+Antep Eli Kebap	Timuçin Cd. no:23/B, Talas	3554329	3869817	1	9
+Elit Kebap Pide	1424. Cd. 26/B, Çankaya	3280692	3990062	1	4
+Elit Palas Hotel	Bestekar Cd No:26, Çankaya	3285802	3991077	4	9
+Termal Elit Hotel	Gökçedere Mh. Cami sk, merkez cami karşısi 23/1, Termal	2917332	4060591	4	9
+Elifce Şirin Mutfak	23 Nisan Cd. No:170, Ümraniye	2910800	4100858	1	9
+Elite Hotel Dragos	Piri Reis Cd. No:3, Maltepe	2914362	4091555	4	9
+Elip's İşitme Cihazları	Alemdağ Cd No:16/2 D:2, Ümraniye	2908522	4102443	6	9
+Elissa Düğün Salonu	309. Cadde 41, Altındağ	3298190	3996550		9
+Elit Fitness Spor	Mah, Aşkın Sk. No:3 No:33 D:, Çekmeköy	2919228	4101365	24	9
+Elif Nur Barber	Demetevler Mahallesi, Elif Sitesi, karşısı, 365. Sk. 9/2, Yenimahalle	3278294	3996991	33	9
+Elif Takı Mücevherat	Tepecik mh.İstiklal cd, Kuyumcular Sk. No:17, İzmit	2992486	4076344	33	9
+Elisa Beauty Clinic's	Cumhuriyet Cd. No:180, İzmit	2993337	4076434	33	9
+Renault Elif Otomotiv	Kastamonu Yolu, Köyü No:4, Safranbolu	3267611	4121674	33	9
+Elibol Düğün Salonu	Şehit Adnan Uluışık Caddesi No:145, Vezirköprü	3545569	4113268		9
+Elina by Dedeman Samsun	2. Sk. No:10/2, Atakum	3625988	4134243	4	4
+Elit Dis Klinigi	Barbaros Cd. No:52A, Onikişubat	3687014	3758421	6	9
+Elif Un Fabrikasi	Adnan Menderes Cd. No:10, Akçaabat	3959270	4101632		9
+Elif İnan Otel	Uzungöl Mahallesi Dursun Ali İnan Caddesi No:95, Çaykara	4031052	4061725	4	9
+VAN ELİF Pastaneleri	Kazım Karabekir Caddesi 4, İpekyolu	4339370	3849879	33	9
+Elite World Van	Kazım Karabekir Bulvari No:67, Merkez	4338625	3849948	33	9
+Elit Life Restoran Alaçatı	Uğur Mumcu Cd, Çeşme	2637486	3828623	1	9
+Elit Life Restoran Çeşme	3011. Sk. no:4, Çeşme	2630782	3832701	1	4
+Elia Hotel Cunda Island	15 Eylül Cd, Ayvalık	2665566	3933390	4	9
+Amossia Elit Butik Otel	Kaygıseki Cd. No:52, Marmaris	2824651	3677627	4	9
+Doğal Anne Eli Kaş	Pınarbaşı Mah. Kartın Küme Evleri No:20Kaş, Antalya	2969456	3623639	1	9
+Gocek Dim Elit Hotel	Sarı Sk. no 66, Fethiye	2893829	3675570	4	9
+Elif Bade çadır bungolow	Kuyubaşı Mevkii Gemiler Caddesi, Fethiye	2908319	3657920		9
+Elit Home Mobilya Kumluca	50. Yıl Cd. No:40, Kumluca	3028531	3636066	33	9
+Adrasan Eliz Apart Bungalow	240 Sokak Sarıkavak Caddesi, Kumluca	3045860	3631775	4	9
+Giliğ Dondurma Lara Elite	Metin Kasapoğlu Cd. No:30 A A Blok, Muratpaşa	3071963	3687027	33	9
+Elit Chef's Patisserie & Lounge	Elit Chef's Cafe, Çarşamba Caddesi 15A, Alanya	3204653	3655091	33	9
+Diamond Elite Hotel & SPA	Çolaklı Mah, Baybaros Hayrettin Paşa Cad No:8, Manavgat	3132512	3681516	4	9
+Terrace Hotels Elite Resort	Gündoğdu / Manavgat	3128571	3682437	4	9
+Side Elis Beach Hotel	Begonya Sk. No:7, Manavgat	3139280	3677446	4	9
+Amara Sealight Elite Pool	Amara Sealight Elite Hotel, Kuşadası	2725375	3782668	4	9
+Elit Kız Öğrenci Yurdu	Garaj Caddesi 15, Efeler	2784209	3783874	4	9
+Elit Surucu kursu AYDIN	"Zafer Mahallesi Camii, Zübeyde Hanım Caddesi 84", Efeler	2784918	3784833	10	9
+Elit Fit Sport Center	Kültür Sk. No:3, Bahçelievler	2886260	4099642	24	9
+Elif Kuafor ve Guzellik Salonu	Çayır Cd. No:162, Beykoz	2908739	4114512	33	9
+Elit Yıldız Düğün Salonu	50. Sk. No:42, Zeytinburnu	2890483	4098697		4
+Elibol Tarihi Yeşildirek Hamamı	Tersane Caddesi 124, Beyoğlu	2896905	4102567	33	9
+Elim Ayağım Bakım Salonu	Acıbadem Cd. No:149, Üsküdar	2905159	4101041	33	9
+Cappadocia Elite Stone House	Gaferli, İsali, Eski Bağyolu Sk. no:9/1, Nevşehir	3483289	3864809	4	9
+Elit and Safir Balo Salonu	68019. Sk. 8/A, Seyhan	3531915	3701865		4
+Antep Eli Lahmacun Sahabiye	Çiçek İş Merkezi, Ahmet Paşa Cd. 14/B Altı, Kocasinan	3549081	3872412	1	9
+Antep Eli Künefe&Katmer	sosyete pazarı, Kışla Cd. No:52 D:B, Melikgazi	3551787	3872160	33	9
+Elif Sare Guzellik Salonu	Kurtuluş Cd. No:111, Osmangazi	2908014	4018892	33	9
+Buyukada Elisa Butik Otel	Ücra Sk. No:19, Adalar	2913237	4086862	4	9
+Elite Service BMW Bostancı	Bostancı Oto Sanayi Sit.leylak Sk.b Blok No:10 Ataşehir İstanbul	2910833	4096469	27	9
+Migros - Serifalı Elitlife Şubesi	Elite Life Sitesi Önü, Çetin Cd. No:72, Ümraniye	2914000	4099961	17	9
+Elif Mobilya Beko AVM	Gün Cd. 10/B, Sultanbeyli	2926954	4096543	33	9
+Elite World Village Polonezköy	Bozhane Yolu 1, Beykoz	2928049	4113275	4	9
+Elika Life Cafe Patisserie	Celal Esat Arseven Cd. No:175, Altındağ	3289278	3997276	33	9
+Elisa Davet ve Balo Salonlari	Serencebey Cd. No:52, Ümraniye	2918906	4101368		9
+Karasu Elit Yaşam Sitesi	137. Sk. no, Karasu	3067445	4111509	4	4
+Elif Otomobil Satis Ve Bakim San. Tic. Ltd. Sti.	Bahcelievler Mah Kastamonu Yolu Cad. Bostanbuku Mevkii No. 4-2 Merkez, Safranbolu	3267617	4121667	33	9
+Adıyaman ELİT DÜĞÜN Salonu	Atatürk BLV, Adıyaman	3830191	3776218		9
+Elazığ Elit Özel Eğitim	Ataşehir Mah. 2094. Sok. No:54, Elazığ	3917504	3865540	10	9
+Erzincan ELİF Döşeme Upholstery	Nermi Tombul Caddesi 6B, Erzincan	3948898	3974964		9
+AYDER Elizan DAĞ Evleri	Ayder Elizan Dağ Evleri, Çamlıhemşin	4111959	4095481	4	9
+Elite World Nest Van	Eski Cezaevi Cd. No:10, İpekyolu	4338372	3850119	4	9
+Manavgat Elit Ozel Ogretime Kursu	21-17, Fevzi Paşa Cd, Manavgat	3145070	3678643	10	9
+Elif Ece Emlak Gayrimenkul Danismanligi	1677. Sk. No:1/B, Karşıyaka	2712611	3845978		4
+Elit Karen Düğün Davet Organizasyon	Aydın Muğla Yolu 3.km no:57, Efeler	2783972	3781932		9
+Özel Elitium Cerrahi Tıp Merkezi	Kemalpaşa Cd 36 A, Esenyurt	2869040	4102339	5	9
+Eliş Şile Bezi Merkez Mağaza	Burç Cd. No:8 / C, Ümraniye	2910854	4102076	33	9
+Elifmar Logistic Investment Trade Incorporated	Atatürk Mahallesi Ertuğrul Gazi Caddesi Metropol İstanbul Sitesi C1, Ataşehir	2912032	4099345		9
+Elite World Comfy Samsun Atakum	Güzelyalı 3051. Sokak No:5, Atakum	3624305	4135170	4	9
+Elit Class Residence Apart Hotel	79021 No'lu Sokak No:65, Şehitkamil	3736378	3708174	4	9
+Bartın Elif Kız Öğrenci Yurdu	Atatürk Sokak 44, Bartın	3231961	4162215	4	9
+Seven Seas Sea Light Elite Hotel	Hüseyin Can Cd. No:40, Kuşadası	2725389	3782671	4	9
+Buca Günlük Kiralık - Elit Residence Plus	28/1. Sokak 14, Buca	2718381	3838874	4	9
+Özel Elit Ağız ve Diş Sağlığı Polikliniği	Güzelyalı Mah. Turgut Özal Blv. 71485 Sk. Tuna Sitesi K.:1 D.:2 Adana, Çukurova	3528171	3704904	6	9
+Özel Elit Ağız ve Diş Sağlığı Polikliniği	meral apartmanı, Yokuşbaşı Sk, Sinop	3514949	4202557	6	9
+Yalova Ozel Elif Kiz Ogrenci Yurdu	DERE MAHALLESİ VATAN CADDESİ, Nar Sk. No:5, 77200, Yalova	2926414	4064379	4	9
+Gebze Eliz Kreş ve Gündüz Bakım Evi	1205. Sk. no:4/A, Gebze	2943112	4079549	10	4
+İZmİT ElİF Akinci PozİTİF YaŞAm Merkezİ	üzülmez iş merkezi, D100 no 127 k 2, İzmit	2994411	4076273	24	9
+Elif ve Serkan Karayaka Ağız ve Diş Sağlığı Kliniği	Kazım Karabekir Cd. No:55/D, Erdemli	3430327	3660956	6	9
+Eliba Hotel	3011. Sk. No:20, Çeşme	2630655	3833018	4	4
+Elit Optik	Yenişehir Cd. 13 A, Yakutiye	4126614	3990191	33	9
+Elif Eczanesi	Balatçık, 8788. Sk Aosb, Çiğli	2704162	3851094	7	9
+Elif Kuyumculuk	Sancak Cd. 14/A, Kahramankazan	3268213	4020574	33	9
+Elif Pastanesi	Caferağa Mh. Moda Cad. 124/A, Kadıköy	2902423	4098426	33	9
+Elif Gold	Cumhuriyet Cd, Fethiye	2913502	3657256	33	9
+Elif Market	Eleler Mah. Aydınevler Cad, Malkara	2694729	4101846	17	9
+Elit Pastanesi	İstiklal Cd. No:74/B, Pamukkale	2909336	3776926	33	9
+Elit Pastanesi	Hastane Cd. 14a, Selçuklu	3249275	3794989	33	9
+Elit Pastanesi	Trabzon Cad, Araklı	4005838	4093750	33	9
+Bornova Elit	Mustafa Kemal Caddesi 5B, Bornova	2721650	3846396	33	9
+Elit Izgara	Biga Cd. No:1, Yenice	2725908	3992957	1	9
+Elit süpermarket	Çan Cd. No:224, Biga	2723958	4021432	17	9
+Salon Elit	salon elit, Orta mahalle, Gazi Osman Paşa Sk. No:11, Kartal	2920314	4091438	33	9
+Salon Elit	Eflatun Caddesi 26, Batman	4113644	3791497		9
+ELİT Gayrimenkul	Gönül Sokak 7, Sincan	3257925	3996313		9
+Elit Gayrimenkul	Sezgin Sk. No:32/A, İzmit	2995975	4077201		9
+Leather Elibol	YENİDOĞAN MAH ZÜBEYDE HANIM CAD 41/1 SOK NO:2A ZEYTİNBURNU/İST	2890854	4098886	33	9
+Elit coiffuer	Prof. Dr. Muammer Aksoy Caddesi 71A, Zeytinburnu	2890634	4099413	33	9
+Elit Çiçekcilik	Levent Caddesi, Güvercin Sk. 32-B, Beşiktaş	2902043	4107930	33	9
+Elit Bilişim	Dr. Ahmet Özcan Cd. 104/A, Meram	3249083	3785281	33	9
+Elisa Telekom	Gazze Cd No:15 D:F, Meram	3247210	3785323	33	9
+Elif Polikliniği	Hoca Hasan Sokak 3, Meram	3248753	3787128	6	9
+Elit fitness	260. Sk. no:5/8, Gediz	2939123	3898903	24	4
+Elit Sanat	Baksan Sanayi Sitesi No:82 Blok No:1, Tepebaşı	3046982	3978384	33	9
+Elitmen's Salon	Kadınana Caddesi 45A, Afyonkarahisar	3054563	3875534	33	9
+Elit Yapı A.Ş.	Kanuni Sultan Süleyman Bulvarı 76/1, Çankaya	3287473	3989067		9
+Elif Bridal	Alemdağ Cd No:121, Ümraniye	2909811	4102568	33	9
+Eliz Hotel	Gülşenler Caddesi 7/1, Kızılcahamam	3266162	4046792	4	9
+Elis Reklam	Fatih Cd. No:117/B, Adapazarı	3039368	4075159		9
+ElİT Enerjİ	1354 Cadde No:69, Yenimahalle	3275127	3998873		9
+Elit Garage	Dudullu OSB Mah. Kadosan Sanayi Sitesi KDS, 7. Sk. No:36 G blok, Ümraniye	2918259	4099589	27	9
+Elif Parkı	Hastane Metrosu, Yenimahalle	3278122	3997162		9
+Elif Cami	Hoca Ahmet Yesevi Cd. No:15 D:17, Amasya	3581321	4064943	8	9
+ElitCafe ve Restaurant	Yeni Kandıra Yolu No:146, İzmit	2999010	4079585	1	9
+Elit tasarım	Nato Cd. No:28/B, Derince	2984638	4076191	33	9
+Elit Kebap	Mehmet Akif Ersoy Cd. no:80, Serdivan	3036899	4078605	1	9
+Elif iletsim	Fatih Caddesi 17, Gölyaka	3099531	4077650		9
+Cafe Elit	Düzce	3116925	4089712	1	4
+Elit Turbo	Sanayi mahallesi B blok 60198 nolu sokak no: 1/C Şehitkamil	3743994	3707989	27	9
+Elit Aprident	Sivas Cd. 20-1, Battalgazi	3832621	3835106	5	9
+Elia Hotel Alaçatı	6025. Sk. No: 25, Çeşme	2641695	3831198	4	4
+Eliba Otel Çeşme	Sakarya, Çeşme, İzmir, Türkiye	2631024	3832681	4	9
+Elif Unlu Mamuller	3005 Sokak No:5, Sungurlu	3437986	4016406	33	9
+Elit Hayat Evleri	Hatice Hayriye Tarhan Cd. No:16, Edremit	2671319	3956431		9
+Elit Otel Bozcaada	Boruzan Sk No:22, Bozcaada	2607079	3983218	4	9
+Elite Reflex Fitness	Yeniyol Cd, Marmaris	2827269	3686107	24	9
+Casa Elia Datca	Emecik Mahallesi Emecik Sok 379A, Datça	2778958	3676321	4	9
+Elif Optik Fethiye	Tuzla Mahallesi Sadi Pekin Caddesi, Esnaf Hastanesi Kavşağı No:17, Fethiye	2912319	3663050	33	9
+Elit Saç Tasarım	4197. Sk. 19-1, Bornova	2720073	3842653	33	4
+Elit Saç Tasarım	Salih Omurtak Cd, Çorlu	2781177	4115661	33	9
+Huma Elite Hotel	Yaşar sabutay bulvarı no:117, Muratpaşa	3084365	3686201	4	9
+Elit Tantuni Mersin	Kuvayi Milliye Cd. no:213/A, Toroslar	3461826	3681360	1	9
+Elit 33 Tantuni	İstemihan Talay Cd. No:143, Yenişehir	3455838	3678326	1	9
+Elit Kasap Manavgat	Bahçelievler mahallesi, Çetin Emeç caddesi, Yunus Emre Apartmanı, Manavgat	3143793	3678175	33	9
+Elif Restaurant ve Cafe	İsa Öner Blv. No: 94/B, Akdeniz	3469490	3680788	1	9
+Elit Ada Gayrimenkul	Cengiz Topel Cd. No:67 D:B, Kuşadası	2728894	3773995		9
+Elit Düğün Salonu	Cevdet Köksal Caddesi 22, Akşehir	3141646	3835787		9
+Elips Reklam Tabela	Anadolu Cd. NO:558/B, Karşıyaka	2709343	3847950		9
+Elit Bayan Kuaförü	Varnalı Caddesi, Cesur Sk. No:5, Silivri	2824553	4108221	33	9
+Elite Residence Alsancak	Şht. Fethi Bey Cd. No: 78, Konak	2713365	3842573	4	9
+Bayraklı Elit Garden	Manas Bulvarı, Bayraklı	2717692	3845629		9
+Elit Sahra Kuaför	5801 Sk. No:2, 45010, Yunusemre	2738392	3863282	33	4
+ELİT Cafe Rastaurant	Tarzan Blv. No:101 D:101, Yunusemre	2739028	3862921	33	9
+Elif'in Yeri İasos	Unnamed Road, Milas	2758405	3728107	1	9
+Elit Mobilya&Aksesuar	A, Avni Gemicioğlu Cd. No:40, Şehzadeler	2742665	3861833	33	9
+Elit Giyim Manisa	2108. Sokak 19, Şehzadeler	2742903	3861445	33	9
+Elit Güzellik Salonu	Cevizlipark İş Merkezi, Kanarya Sk. No: 2, Kastamonu	3377896	4138383	33	9
+Golden Elit Hotel	Cumhuriyet Caddesi 17, Bandırma	2797058	4035507	4	9
+Elit Smile Yunuseli	Yunuseli mah Yunuseli Bulvarı no:181/a, Osmangazi	2901551	4024724	6	9
+Elit Kurs Merkezi	Samsun Caddesi 20, Beylikdüzü	2865464	4100638	10	9
+Elit Konak İnşaat	354. Sk. No:22 D:24 B, Esenyurt	2868893	4102433		4
+Elit Gencler Koleji	Talatpaşa Cd No:17, Bahçelievler	2886663	4099987	10	9
+Elit Park Sitesi	Bedirhan Batur Caddesi, Siirt	4194026	3793917	4	9
+Elipek Hotel Pansiyon	Lüleburgaz	2754249	4129602	4	4
+Elit Cocuk Akademisi	Çiftlik Cd. No:6, 34520, Beylikdüzü	2864439	4099821	10	9
+Eligran Nargile Cafe	Çalışlar Cd, Beylikdüzü	2862595	4099652	2	9
+Elin işitme Merkezi	Dr. Adnan Adıvar Caddesi 16A, Fatih	2894565	4100878	6	9
+Motoçet Elite Service	Hızırbey Caddesi 235, Kadıköy	2906232	4098488	33	9
+Elitnaz Düğün Salonu	Kuruçay Cd. No:10 Kat 1, Şişli	2896305	4105374		9
+Elita Wedding Hall	Paşabahçe Sk No:1, Kağıthane	2897481	4109215		9
+Elit Yemek Nişantaşı	Ayla Algan Sok. No:41, Şişli	2898998	4105137	3	9
+Elit Park City	Bahce, Döşemealtı	3059688	3700986		9
+Elibol Yapı Inşaat	Azerbeycan Caddesi 70, Meram	3246916	3785558	33	9
+Elit Oto Kuaför	İstasyon Mahallesi Atatürk Caddesi No:12BTürkoğlu	3684819	3738305		9
+Elit Oto Kuaför	Cumhuriyet Caddesi 1/1, Türkoğlu	3684502	3738676		9
+Akşehir Elitt Otel	Adliye Parkı, 24 Ağustos Bulvarı, Karşısı, Akşehir	3141579	3835977	4	9
+Elit Royal Residence	Kanuni Sultan Süleyman Blv No:23, Çankaya	3271229	3985814	4	9
+Elit Manzara Beytepe	Orhangazi Bulvari No:264, Çankaya	3271299	3984711	32	9
+Elif Sürücü Kursu	501. Sk. No:8 / 5, Aksaray	3402757	3837367	10	4
+Cross Gym Elite	Aşağı Kayabaşı Mahallesi, Atatürk Bulvarı, Modern City, Dış Kapı No:57, Niğde	3466129	3796256	24	9
+Elitkuaförgüzelliksalonu sincan/ankara	Lale Caddesi 14, Sincan	3258284	3996328	33	9
+ürgüp elif emlak	Refik Başaran Meydanı no:41, Ürgüp	3491277	3863007		9
+EL'izi Bayan Kuaförü	1559. Sokak, Mamak	3295070	3996206	33	9
+Elif Mobilya Beyazşehir	Gesi Cd, Melikgazi	3558527	3877882	33	9
+Yenİ Otel ElİF	Altındağ Caddesi 3	3285363	3994493	4	9
+Elizya Guzellik-Estetik	İzmir Caddesi 16/1, Kırıkkale	3350454	3984118	33	9
+MMS Elit Kuaför	Mehtap, Asım Gündüz Cd. No:36 D:12, Mamak	3289669	3992953	33	9
+Elisa Beauty House	Söğütlü Çayır Cd. 39C B- 1, Üsküdar	2908541	4101481	33	9
+Elit Yaşam Konakları	9 12, Bahar Sk, Pendik	2928955	4093190	32	9
+Elifin Gizli Bahçesi	Polat 1 caddesi no 28, Sapanca	3028500	4065872	4	9
+Elit Emlak Insaat	Plaj Cd. No:121 D:A, Karasu	3069253	4110845		9
+Eliz Pasta & Cafe	Karabük	3261980	4120977	33	4
+Elit Halı Saha	1577. Sk, Siirt	4194134	3794007		4
+Elis Cafe ve Nargile	Mareşal Fevzi Çakmak Cd. 41. SOK, İskenderun	3617074	3659069	2	9
+Elit Cam Balkon	Ortahisar	3973787	4097267		4
+Elit Vip Akademi	Dr. Yılmaz Sevinç Caddesi 45/1, Düziçi	3646214	3726315	10	9
+Elisa Bistro Cafe	Tekel Cd. No:7, Bafra	3590268	4156684	33	9
+Elif Yapi Market	177. Sokak 15, Haliliye	3880066	3716251	33	9
+Kuaför Elif -Muhammed-	Laçin Sokak 68B, Giresun	3838830	4091493	33	9
+Beyazsu elit restaurant	Beyazsu Elit Restaurant\n0535 984 04, Midyat	4133274	3722470	1	9
+ElİS Lokum DÜNyasi	İnkılap 2. Sk, İpekyolu	4340016	3849704	33	9
+Elite My Garden	İPEK YOLU CAD NO:146, Yüksekova	4428007	3757275	4	9
+Eliya Otel Restoran	Yusufeli	4150909	4093488	4	4
+Elit Rent a Car	Saray Bosna Cd. No:30, Sivas	3701051	3974907		9
+Elite Luxury Suite and Spa	301. Sk No 15, Alanya	3188970	3658143	4	4
+Özel Elif Çevik Anaokulu	Cikcilli Sk, Alanya	3201877	3655166	10	9
+Elitia Dental Studio Turkey	Onur İş merkezi, Keykubat Blv. No:69C, Alanya	3200081	3655671	6	9
+Elit Ekmek ve Unlu Mamüller	Atatürk Blv. No:21, Menderes	2710185	3801696	33	9
+Elif Kanhoglu, Baris Parki	878. Sk No:7, Didim	2727435	3736740	20	4
+Elit Emlak Ofisi Didim	Atatürk Blv. NO:32/1, Didim	2727474	3735929		9
+Elia Yaşam Konutları - Hacıbabapalas	Abdi İpekçi Caddesi 25, Edremit	2694286	3958521		9
+Diamond Elite Hotel Bornova	Ord. Prof. Dr. Muhiddin Erel Cd. NO:38, Bornova	2721958	3844645	4	9
+Elithya Kadın Doğum Merkezi	23 Nisan Blv. No:167/A, Milas	2778153	3730030		9
+Elit Lara Butik Otel	26. Sk. no:34, Salihli	2813974	3848380	4	4
+Elit Spor Fitness & Gym	M. Fevzi Çakmak Caddesi 20, Bandırma	2797370	4035469	24	9
+Elif Bahçe Düğün Salonu	Ertan Sertan Soylu Cd, Susurluk	2816202	3991670		9
+Elite Marmara Bosphorus & Otel	Şht. Serhat Emre Sk. No:27, Üsküdar	2906115	4101709	4	9
+Elif Duyar Hair Center	Bey Sok. İsmail, 2. Ulus Mah. Müderris Salih Rüştü, Zengin apt No:17/A, Beşiktaş	2902484	4107163	33	9
+Grand Elite Cave Suites	İsali Gaferli Avcılar Mah, İçeridere Sk. No:25, Nevşehir	3482930	3863984	4	9
+Elit Ziyafet&Balo Salonu	Millet Cd. Belediye İş Merkezi D:8.Kat, Melikgazi	3548926	3871937		9
+Elit yaprak & kına evi	80003. Sk. No:4, 01170, Çukurova	3531429	3702966		4
+Dr. Dt. Elifcan Kıvrak	Özel Dentasuit Diş Polikliniği Kızılırmak mah, 1441. Cd. no:8/E, Çankaya	3281000	3990565	6	9
+Elit Bayan Kuaför Salonu	Kızılırmak Caddesi 53C, Melikgazi	3550962	3872421	33	9
+Elif Sökmen Beauty Studio	Nenehatun Cd No:77 Daire:3, Çankaya	3286852	3989763	33	9
+Elit Grup Eğitim Kurumları	Yaren Sokak 3, İnegöl	2949854	4007087	10	9
+Elif Unlu Mamülleri otom.tur.gıda.san.tic.ltd.şti	İbrahim Ağa Caddesi 191, Gebze	2943213	4081597	17	9
+Elite Perla Palace Suites	Osmanlı Blv. NO: 13, Pendik	2930679	4093045	4	9
+Elisa Garden Kır Düğünü	Esenler Çıkmazı Sokak No:8/1, Beykoz	2926811	4112952		9
+Elit Park Prestige Havuz	Elit Park Prestige Konutları, Keçiören	3281830	3999033	24	9
+Elit Bayan Kuaförü Serdar	Gelen Dost Sk. 22/C, Keçiören	3287814	3999450	33	9
+Ozel Kale Elit Ilkokulu	Seymen Cd. No:25, İzmit	2997706	4077529	10	9
+Leydi Eliza Cafe & Restaurant	Uluçınar Mah, Arsuz	3588911	3641229	1	9
+Elit Prestij Organizasyon ve Prodüksiyon	Süheyla Tahaoğlu Sk. no:40, Şehitkamil	3734701	3707360		9
+Elit Oto Motor Tamirhanesi	49-32. Sk. No:32, Sivas	3703260	3974670	27	4
+Malatya Elit Eğitim Koleji	Tecde Mah. Yüz Akı Bulvarı No:34/2, Yeşilyurt	3827420	3831571	10	9
+Elif Taş Firin & Cafe	HAMAM ÇİMENİ İŞ MERKEZİ AKÇAABAT	3956450	4102487	33	9
+Özel Mersin Elitpark Diş Polikliniği	Adnan Menderes Bulvarı 18F, Yenişehir	3460915	3678212	5	9
+Elia Garden Kır Düğün Salonları	Philsa Cd. No:107, Torbalı	2736995	3821907		9
+Elit Akvaryum ve Evcil Hayvan Galerisi	Cumhuriyet Cd. No:41/A, Efeler	2784181	3784483	33	9
+Elit rent a car ödemiş	Atatürk Mahallesi, Anadolu Caddesi No:D/2, Tıp Merkezi Yanı, Ödemiş	2797719	3823367		9
+Elif Cansu Sahin Guzellik Salonu	Karan Sk. No:4/1, Beylikdüzü	2862271	4099657	33	9
+Elişi Yün Evi Erol Tekstil	Mürver Çiçeği Sk. 11-A, Kadıköy	2902915	4099108	33	9
+Nişantaşı Baykuş Akademi - Elif AKAN	Sezai selek sok. Çağlayan apt No17 Daire8, Şişli	2899502	4105416	10	9
+Elit Özel Eğitim Ve Rehabilitasyon Merkezi	Ertuğrul Gazi Cd. No:22/1, Melikgazi	3553560	3868672	10	9
+Özel Elit Grup İlkokul ve Ortaokul	Ahmet Türkel Çevreyolu No:23/25-1, İnegöl	2949107	4008524	10	9
+Elibol Çadır Restoran ve Kır Bahçesi	best benzinlik yanı, Samsun	3549689	4111399	1	9
+Elit 17 Ozel Egitim ve Rehabilitasyon Merkezi	4, Cumhuriyet Cd. No:12, Çanakkale	2641662	4016113	10	9
+Mitsubishi Electric Manisa Elit Çarşı Klima	Kitapsaray karşısı-Denizbank bitişiği, Cumhuriyet Cd. No:35/A, Şehzadeler	2743168	3861630		9
+Elita-2 Ağız ve Diş Sağlığı Polikliniği	Mithatpaşa Cd. D:D, Nilüfer	2894188	4021973	6	9
+Motrio Servis Elif Otomotiv Özel Servis	Esenler Cd. No:39 D:C, Bayrampaşa	2890556	4103168	27	9
+Elite Meeting & Wedding Halls - Balo Salonu	Haymana Yolu Bulvarı 260, Gölbaşı	3279166	3978902		9
+Elit Samyelim Özel Eğitim ve Rehabilitasyon Merkezi	Merkez Çavuşbaşı Caddesi, Vezir Sokağı No:6, Çekmeköy	2917233	4103146	10	9
+Dost Eli Ozel Egitim ve Rehabilitasyon Merkezi	343. Sk. No:16, Altınordu	3788335	4098065		4
+Elif Sağlık Kabini (Gökçen Çalışkan Sağlık Hizmet Birimi)	Bahçe Sk. No:20/24, İnegöl	2950327	4007738		9
+Elit	Milas	2777905	3728868	1	3
+Elit	KDZ, Ereğli	3144546	4127647		9
+elifsoydansacveguzellik	Abdülhak Hamit Cd. No:36, İlkadım	3634273	4127945	33	9
+Elin Otel	13014 Sokak No:8, Çeşme	2637688	3828192	4	9
+Elit Optik	Meydan AVM, Bülent Baratalı Blv. No:40 Z22, Urla	2676710	3832477	33	9

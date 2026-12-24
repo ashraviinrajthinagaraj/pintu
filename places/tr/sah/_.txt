@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_60_75 3_53_82 3_68_76 3_59_81 3_57_82 3_73_82 3_81_82 3_58_82 3_55_80 3_62_81 3_71_83 3_67_82 3_59_72 3_61_73 3_65_79 3_52_77 3_53_77 3_72_73 3_65_72 3_53_76 3_54_74 3_53_78 3_54_76 3_58_81 3_69_83 3_53_79 3_52_79 3_52_80 3_55_75 3_59_80 3_74_76 3_71_81 3_73_79 3_65_74 3_64_75 3_72_78 3_68_73 3_55_78 3_56_76 3_57_77 3_57_81 3_76_81 3_61_79 3_57_73 3_51_80 3_75_82 3_71_77 3_72_82 3_56_80 3_57_80 3_55_82 3_74_74 3_58_73 3_70_84 3_59_76 3_74_79 3_54_81 3_69_77 3_62_73 3_69_79 3_68_77 3_70_83 3_58_74 3_59_74 3_70_77 3_79_81 3_59_73 3_78_75 3_75_81 3_66_74 3_58_80 3_80_75 3_73_80 3_77_74 3_86_76 3_54_80 3_52_78 3_52_81 3_62_82 3_72_74 3_53_83 3_77_81 3_54_82 3_61_77 3_52_83 3_61_81 3_64_76 3_56_73 3_56_74 3_55_73 3_58_75 3_55_74 3_81_74 3_59_78 3_60_72 3_82_77 3_58_72 3_64_79 3_66_79 3_70_79 3_60_81 3_69_74 3_55_79 3_70_73 3_70_74 3_77_82 3_69_81 3_73_75 3_60_80 3_76_76 3_71_74 3_54_77 3_65_76 3_65_75 3_67_76 3_63_73 3_69_73 3_57_74 3_76_73 3_64_72 3_54_75 3_68_83 3_66_72 3_64_73 3_65_73 3_68_72 3_67_72 3_66_73 3_78_82 3_64_83 3_56_75 3_63_82 3_55_81 3_82_82 3_65_80 3_72_72 3_56_82 3_61_74 3_79_82 3_61_75 3_78_79 3_71_73 3_67_77 3_79_77 3_60_79 3_71_72 3_54_73 3_71_80 3_57_76 3_70_82 3_74_82 3_54_79 3_68_75 3_54_78 3_69_75 3_83_77 3_56_79 3_55_76 3_69_82 3_55_77 3_68_78 3_75_74 3_63_81 3_56_78 3_57_78 3_82_78 3_58_77 3_56_77 3_57_75 3_57_79 3_84_80 3_63_75 3_71_78 3_76_75 3_59_82 3_82_75 3_65_83 3_80_81 3_54_83 3_55_83 3_56_83 3_84_76 3_73_76 3_62_76 3_79_74 3_59_75 3_74_78 3_60_74 3_62_74 3_63_74 3_64_74 3_86_79 3_74_80 3_58_76 3_73_72 3_60_76 3_65_77 3_59_77 3_59_79 3_58_79 3_62_77 3_61_78 3_62_78 3_63_79 3_63_77 3_77_73 3_63_76 3_60_78 3_70_81 3_60_77 3_88_79 3_66_76 3_69_76 3_70_76 3_71_76 3_83_75 3_67_78 3_66_78 3_65_78 3_68_79 3_70_78 3_69_78 3_67_79 3_85_78 3_61_80 3_62_80 3_64_81 3_63_80 3_66_80 3_68_80 3_67_81 3_67_80 3_68_81 3_60_82 3_61_82 3_65_82 3_66_81 3_68_82 3_74_73 3_71_79 3_72_80 3_72_77 3_72_81 3_72_83 3_79_80 3_73_73 3_73_74 3_73_81 3_74_81 3_63_83 3_80_82 3_64_82 3_75_75 3_76_77 3_76_74 3_77_75 3_78_77 3_78_73 3_80_73 3_79_78 3_79_79 3_80_77 3_81_75 3_67_83 3_66_84 3_71_82 3_81_77 3_82_76 3_78_81 3_78_80 3_86_77 3_80_80 3_81_81 3_82_81 3_82_79 3_76_80 3_82_74 3_84_77 3_85_76 3_84_75 3_84_74 3_84_78 3_85_77 3_86_78 3_87_79 3_86_80 3_87_74 3_83_81 3_84_81 3_86_81 3_85_82 3_84_82 3_83_82 3_85_81 3_87_77 3_87_75
+Sahil Restaurant	Büyük Bakraç Tatlısu Köyü, Erdek	2793340	4041247	1	9
+İpekten Sahne	Pınarbaşı Caddesi 30A, Konyaaltı	3064818	3688467	2	9
+Şahika Kuaför	One Tower, Kudüs Caddesi 6/1, Çankaya	3283554	3985003	33	9
+Sahil Beach	Tuzla Cd. 87-5, Seferihisar	2680604	3816966		9
+Sahara Pastanesi	Çine Cd. No:58/A, Efeler	2783697	3783378	33	9
+Şahin Pide	13/a, Yeni Mahalle Petek Sokak No, Yenipazar	2819730	3782318	1	9
+Torium Sahne	70. Sokak Torium Alışveriş Merkezi No:50, Esenyurt	2868957	4100407		9
+Hotel Sahinler	Koska Cd. No:8, Fatih	2895746	4100887	4	9
+Şah Sultan	Çarşıkapı Cd No:16, Fatih	2896764	4100918	33	9
+Asmalı Sahne	Hoş Apt, İstiklal cad, Yemenici Abdüllatif Sk. No:9, Beyoğlu	2897343	4102934		9
+Eylül Sahnesi	Misak-ı Milli Sok. 93/a, Kadıköy	2902955	4099332		9
+Motto Sahne	Miralay Nazım Sk. No:26/A, Kadıköy	2902773	4098775		9
+Baba Sahne	Bahariye Cad Sakız Gülü Sokak 31/37, Kadıköy	2902785	4098739		9
+Buddha Sahne	Kadife Sk. No:14, Kadıköy	2902659	4098672		9
+Karşı Sahne	Güneşlibahçe Sok. No:53, Kadıköy	2902372	4098848		9
+Tatavla Sahne	Firuzağa Cad., Taktaki yokuşu 2/B Cihangir, Ağa Bilardo Yanı, Beyoğlu	2898190	4103166		9
+Toprak Sahne	Mahallesi, Büyük Parmakkapı Sk. No:21, Beyoğlu	2898264	4103459		9
+Sahmaran Restaurant	1331. Sk. No:8, Sultangazi	2890033	4109801	1	4
+Sahne Besiktas	Leşker Sk. No:4, Beşiktaş	2900462	4104381		9
+KATS Sahne	Müselles Sokak 3, Şişli	2901223	4106836		9
+Beyaz Sahne	Süleyman Demirel Cd. No:18 D:22, Pamukkale	2910616	3774970	25	9
+Hotel Sahin	Traverten Sk. No: 13, Pamukkale	2912104	3791871	4	9
+Piraye sahne	Uludağ Sk. No:3, Tepebaşı	3050654	3978761		9
+Sahne Royal	Cevat Yurdakul Cad. no:42/B, Seyhan	3532342	3700359		9
+Sahanlar Yapi	Mesnevi Caddesi No:37/C, Çankaya	3285158	3989529		9
+Tatbikat Sahnesi	Güneş Caddesi 21, Çankaya	3285780	3989857		9
+Aralık Sahne	Esat Cd. No: 28/A, Çankaya	3285895	3991335	2	9
+Farabi Sahnesi	Farabi Sokak 17A, Çankaya	3285926	3989636	2	9
+Bostancı Sahne	Bağdat Cad. No:5, Maltepe	2909691	4095220	1	9
+Kopça Sahne	Rüzgarlı bahçe mahallesi, Cumhuriyet Cd. no:127 / 1, Beykoz	2910596	4109272		9
+Sahrakent Suit	Çim Sk. No:13, Ataşehir	2914606	4097351	4	9
+Şahangiller Döner	Yunus Emre Cd. 123 / C, Keçiören	3285379	3998306	1	9
+Taşocak sahil	Adnan Menderes Bulvarı 263, Atakum	3627354	4133696	1	9
+Şahin Tepesi Restaurant	Acıpayam Asfaltı Üzeri 10. Km, Pamukkale	2916813	3772994	1	9
+Salkım Sahil Evi	Hanım Pınarı mevkii no 11, Marmaris	2808956	3670796	4	9
+Sahil Martı Hotel	Mersin - Silifke Otoyolu 825/A, Mezitli	3450761	3672777	4	9
+Sahne Tozu Tiyatrosu	Mithatpaşa Caddesi 9, Konak	2713260	3842387		9
+Çapa Kitabevi Sahaf	61. Sk. No:6, Bornova	2722615	3846391	33	4
+Akbuk Sahil Migros	Akbük Sahil Migros, Didim	2741374	3741727	33	9
+Şahinler Anadolu Lisesi	Rüzgar Sk. No:15, Nilüfer	2882158	4021471	10	9
+Kurtuluş Halı Saha	Kurtuluş Parkı, Çankaya	3286436	3992735		9
+Sahra Airport Hotel	Hisar Sk. NO: 1, Küçükçekmece	2880573	4100167	4	9
+Balat Sahil Restaurant	Mürselpaşa Cd. No:245, Fatih	2894613	4103536	1	9
+Dönerci Şahin Usta	Kılıççılar Sok. No:9, Fatih	2897022	4101078	1	9
+Kadıköy Boa Sahne	Gen. Asım Gündüz Caddesi No:35, Kadıköy	2902851	4098728		9
+MADO Karaköy Sahil	Rıhtım Cd. No:3 34425, Beyoğlu	2897573	4102181	2	9
+Çarşı Pub Sahne	Abbasağa Sokak 4A, Beşiktaş	2900708	4104482		9
+Şahin Veteriner Kliniği	27 Mayıs Cd. No:4, Burdur	3027617	3771869	33	9
+Sahrakent Otel Pendik	Rifat Ilgaz Cd No:120, Pendik	2927172	4089041	4	9
+Sahil Restaurant Eskihisar	Köyiçi Mevkii, Eskihisar Köyü, 3024. Sk. No:16, Gebze	2942814	4076968	1	9
+Sahrakent Otel Kadıköy	50. Yıl Cd. No : 9, Ataşehir	2908470	4098980	4	9
+Künefeci Şahin Usta	100. Yıl Blv No:66, Yenimahalle	3274633	3996829	2	9
+As Kasap Şahin Usta	emek mah. ibrahimli yo'lu cad. no:16, D:a, Şehitkamil	3734579	3707254	33	9
+Sahil Pide Salonu	Sahil Caddesi, Dr. Erdem Dülger Blv. 30/A, Görele	3900486	4103231	1	9
+Halkbank Marmaris Sahil Subesi	Atatürk Cd. No:50 D:1, Marmaris	2826328	3684997	12	9
+Dr. Özge Kolkesen Şahin	Mustafa Muğlalı Cad. Çavuşoğlu Apt, No:50/2, Marmaris	2826521	3685408	6	9
+Bench Cafe Hali Saha	Forbes Sk. No:197, Buca	2716559	3838598	2	9
+Dede Türkü Evi sahne	Dede turku evi, Marmara Sahil Sokağı No:15/A, Avcılar	2871370	4097253		9
+Battı Balık Silivri Sahil	Balıkçılar Çarşısı, Marina Cd. No:18, Silivri	2824212	4107095	1	9
+CAS (Cihangir Atölye Sahnesi)	Kuloğlu Mahallesi, Ağa Hamamı Sk. No:18, Beyoğlu	2898228	4103225		9
+Lala Sah Kahve Nargile	Nehir Sk. No:7, Meram	3246429	3786568	2	9
+Sah Saray Cave Suites	Aydınlı Orta Mahalle Uzundere-1 Sokak No:1 Göreme, Nevşehir	3482462	3864127	4	9
+Garanti BBVA Sahrayıcedit Şubesi	Atatürk Cd. No:31, Kadıköy	2908372	4098144	12	9
+Gloria Jean's Coffees Sahrayicedit	Atatürk Cd. No:68-1/A, Kadıköy	2908884	4098097	2	9
+Şah inn Paradise Tatil Köyü	Kazım Yeşil Cd, Kumluca	3032311	3630081	4	9
+İzmir Devlet Tiyatrosu Konak Sahnesi	Mithatpaşa Cd. No:110, Konak	2712363	3841462		9
+Sahra Düğün Davet ve Balo Salonları	Başak Mahallesi Hürriyet Bulvarı, Yiğitler Sk No:1, Başakşehir	2879409	4110236		9
+Michelin - Güçlü Şahin Otomotiv - Euromaster	No:35 Alacaatlı Mah. 4750 Sok, Çankaya	3268308	3986309	28	9
+Devlet Tiyatroları 75. Yıl Sahnesi	Çankaya	3285662	3992414		4
+Selim Nevzat Şahin Anadolu Lisesi	Şükrü Güçlü Blv. No3, Defne	3615340	3619053	10	9
+Rize Şahin Tepesi Restaurant ve Cafe	Paşa Cd. no:15, Rize	4053950	4101220	1	9
+Göksel Tantuni Pozcu Sahil (Genel Merkez)	Adnan Menderes Blv. 122/A, Yenişehir	3458226	3677699	1	9
+Türk Balıkadamlar Spor Kulübü Sahil Tesisleri	Caddebostan Mah. Çetin Emeç Bulvarı, Mendirek İçi, Kadıköy	2906733	4096284		9
+Emine Emir Sahbaz Bilim ve Sanat Merkezi	Süleyman Çakır Cd, Odunpazarı	3051851	3976932	10	9
+Farkı Şahane Organik Gurme Şarküteri ve Kahvaltı Salonu	Muratpaşa Mahallesi, Haşıl Efendi Caddesi No;14, Yakutiye	4127158	3990369	1	9
+Istanbul Buyuksehir Belediyesi Sehir Tiyatrolari Uskudar Kerem Yilmazer Sahnesi	Dr. Fahri Atabey Cd. No:79, Üsküdar	2902365	4101698		9
+Şahsuvaroğlu	Tevfik İleri Cd No:209, Pendik	2926999	4086972	33	9
+Sahne	Nemlioğlu Cemal Sk. No:5, Ortahisar	3972478	4100525		9
+Sahan	Kardelen Sk. No:4, Ataşehir	2910382	4098649	1	9
+Şahika	Nevizade Sk. No:5, Beyoğlu	2897757	4103480		9
+Şahkulubey	yeni mah. ŞAHKULUBEY caddesi, Kızıltepe	4057982	3719099	17	9
+Sahil Restaurant	Demet Sk. No:107/A, Arsuz	3611542	3656869	1	9
+Urla Sahne	Rüstem Mah Çiçek sokak, İzmir Çeşme Cd. no:3, Urla	2675687	3833037		9
+Şahin Market	Atatürk Blv. No:126 Z01, Suluova	3565560	4082249	17	9
+Sahilde Bistro	Barbaros Cd. No:24, Edremit	2674658	3956652	1	9
+Sahil Cafe	Cumhuriyet Blv. No:38, Çanakkale	2640302	4015008	2	9
+Sahin Tepesi	Gerze	3519463	4178895		4
+KAF Sahne	Gümrük Cd. 2. Sk. No: 22, Ayvalık	2669240	3931996		9
+Sahinler Et	Kayabaşı Mh. Kayasehir Bulvarı Avrupa Konutları 2.Etap No:6/61, Başakşehir	2877194	4112619	33	9
+Sahinler Apart	87. Sk. No:14, Datça	2768858	3673026	4	4
+ZIRH SAHNE	Akdeniz Bulvarı 158, Konyaaltı	3064324	3686528		9
+As Halı Saha	3802. Sk. No:2, Muratpaşa	3066411	3688739		4
+Şahin Pansiyon	Kemer	3048063	3641916	4	4
+ŞAHİN Petrol	Bülent Ecevit Bulvarı 100, Menemen	2706279	3861599	14	9
+Adabeyi Sahilevleri	Altıevler Mahallesi, Gürler Cd. No:114, Narlıdere	2700232	3840817	1	9
+Sahne Ayna	Manolya Sk, Balçova	2705163	3839248		9
+Şahmeran Café	Görsem Sk. No:4, Tepebaşı	3047002	3977210	2	9
+Sahika Otel	Liman Cd. No:49, Kuşadası	2722431	3771910	4	9
+İkitek Sahne	Yalı Cd. No:31/A, Didim	2727464	3735090	1	9
+Sahin Kirtasiye	İstasyon Cd. No:26/B, Zile	3588689	4030057	33	9
+Lezzet-i Şahane	Adalet Ağaoğlu Sk. No:20, Tepebaşı	3052402	3978187	1	9
+OTEL SAHRA	Sahra Butik Otel, Edremit	2692871	3958070		9
+Şahin Balıkçılık	Adnan Menderes Cd. No:27, Dikili	2688951	3907081	1	9
+Bornova Sahne	83. Sk. no:18, Bornova	2721908	3846349		4
+Sahara Restaurant	3001 cad NO:30/A, Didim	2743248	3738745	1	9
+Şahin Otel	Fevzi Paşa Cd. No:1, Alaşehir	2851763	3835357	4	9
+Şah Giyim	Hastane Sk. no2/A, Kiraz	2820626	3823218	33	9
+Şahinkaya Parkı	Nilüfer	2891961	4022716	20	4
+Şâhidi Ortaokulu	Poyraz Sk. No:2, Menteşe	2836365	3720916	10	9
+Şahintepe Cafe	Uludağ Yolu Cd, Osmangazi	2903129	4019208	2	9
+Fener Sahne	Suadiye Şaşkınbakkal Kazım Ozalp Sok. No 60/ C k:2, Kadıköy	2907299	4095944	1	9
+Cafe Sahra	Adil Bey Çk. No:4, Süleymanpaşa	2751287	4098665	2	9
+Vitrin Sahne	Bahçeşehir Gölet, Doğa Parkı Cd No:13, Avcılar	2869672	4106419		9
+Sahne 74	Zeytinlik Mah. Yakut Sok. No:7 Balkır İşhanı (Eski 74 Sineması, Bakırköy	2887345	4097894		9
+Sahil Otomotiv	Samsun Cad. 93a, Terme	3696819	4121193	33	9
+Apartman Sahne	Arda, Arda Sk 11A No:2/2, Kadıköy	2903075	4100234		9
+Zebercet Sahaf	Dr. İhsan Ünlüer Sk. 9-D, Kadıköy	2902695	4098618	33	9
+Kırkambar Sahaf	Hayrettin Çvş. Sok. No:8, Üsküdar	2901934	4102005	33	9
+Bilgin Sahaf	Evliya Hoca Sk. no 46, Üsküdar	2901836	4102142	33	9
+Nevmekan Sahil	Şemsipaşa Cd. No:2, Üsküdar	2901039	4102533	2	9
+Sahne Pulcherie	Çukurluçeşme sok.￼￼, Taksim No:7, Beyoğlu	2898299	4103424		9
+Şahin Makine	271. Sokak 4A, Gaziosmanpaşa	2889382	4107024	33	9
+Efdal Sahne	İsmet Paşa Cd. No:105, Sultangazi	2889510	4110772	1	9
+Afili Sahaf	Sinanpaşa Mah. Ortabahçe Cad. Büyük Beşiktaş Çarşısı, D:10/1 No:23	2900517	4104275	33	9
+Cep Sahne	Çırağan Cd. 44/B, Beşiktaş	2902391	4104763		9
+Artı Sahne	Şişli	2899809	4106614		4
+Sahne Istanbul	Aytar Caddesi 27, Beşiktaş	2901919	4107537		9
+S'agapo Sahne	Zekeriyaköy Mah. 5.Cad, Çarşı Meydanı No:18, Sarıyer	2902203	4120914	1	9
+Sahinler Zuccaciye	Gürcan Sk. No:2, Dinar	3016465	3806794	1	9
+ŞAHİN Ticaret	Şok Market Alaplı Alialp, Ali Alp Caddesi 9A	3138376	4117789	33	9
+Kaset Sahne	1946. Sokak 11, Çankaya	3270467	3989608	1	9
+Fitnat sahne	64020. Sokak 12B, Seyhan	3532201	3700156	1	9
+ŞAhbaz KokoreÇ	Ardıçtepe Cd. No:148, Melikgazi	3552171	3866955	1	9
+Şahin Concept	Mevlana Cd. No:25, Talas	3554468	3869054	3	9
+Bambu Sahne	Kumrular Cd. 20-A D:2, Çankaya	3284952	3992055		9
+Sahin Aspava	İzmir-2 Cd. No:43/A, Çankaya	3285138	3992115	1	9
+Alt Sahne	39. Sk. 15A, Çankaya	3282502	3992960	21	4
+Berdelacuz Sahaf	Maltepe metrosuna 4-5 dk. yürüme, Şht. Barış Kırıcı Sk. no: 14/A, Çankaya	3284295	3992978	33	9
+Akün Sahnesi	Çankaya	3285889	3990395		4
+Sahin Pharmacy	Sorgun	3517550	3981520	7	4
+Heybeli Sahaf	Lozan Zaferi Cd. No:57, Adalar	2909766	4087751	33	9
+Sahil Gurme	Kartal Dragos Sahil, Turgut Özal Blv. No:53	2917055	4089370	1	9
+Sahil Sofrası	3024. Sk. No:18, Gebze	2942830	4076969	1	4
+Sahne Marin	Ankara Cd. No:147, Kartal	2920525	4088474		9
+Şaheste Künefe	İlhami Soysal Blv. No:5/A, Pendik	2923722	4087788	33	9
+Sahin Rektifiye	Detay Sok No:4, Pendik	2923496	4088999	27	9
+Nostra Sahne	Fırın Sk. No:3, Maltepe	2912919	4092132		9
+Mektup Sahne	Rıhtım Caddesi 38, Maltepe	2912956	4091982		9
+Sahanda Kahvaltı	Baykal Sk. No:10, Ataşehir	2915399	4097589	1	9
+Kırkpınar Sahili	Sapanca Kırkpınar Sahil	3021763	4070276		9
+Sarmaşık Sahne	Oramiral Salim Dervişoğlu Cd. 76/A, İzmit	2992987	4076059	2	9
+Şahane Restaurant	Gazi Mustafa Kemal Blv. NO:157, İzmit	2996626	4076780	1	9
+Karaburun Sahil	Akçakoca	3101517	4107146	31	4
+Sahi Ticaret	çayırbaşı mahallesi 110, yıl caddesi, Vezirköprü	3544990	4114351	17	9
+Şahinoğlu Mutfak	Çarşamba Cd. No:34, Terme	3696943	4121048	33	9
+Şahanlar Ahşap	Şahanlar Ahşap, 52044. Sk. 21/A, Onikişubat	3689069	3756413	33	9
+Şahinbey Plaza	102232. Sk. No:10, 27470, Şahinbey	3731723	3702626		4
+ŞAhİNtÜRk ZÜCcacİYe	HÜRRİYET CAD:1 A, Bartın	3233669	4163092	33	9
+DOD Şahintaş	Sani Konukoğlu Blv. No:229, Şehitkamil	3742106	3708315	33	9
+Sahne Diyarbakır	Seyrantepe Toplu Konut 6 / Sokak No:3, Yenişehir	4020575	3795331	1	9
+Sahil Elektronik	Hanımeli Sk. No:8/A, Rize	4052842	4102522	33	9
+ŞAhİNoĞLu Kuyumculuk	ŞAHİNOĞLU KUYUMCULUK, Hükümet cadesi no 15/F, Midyat	4133770	3742496	33	9
+Şah Garden	Fatih Sultan Mehmet Blv. 5/5, Yakutiye	4126614	3990075	33	9
+Arena Halı Saha	Sağlık Cd. No :38, Burdur	3025493	3771723		9
+Esentepe Halı Saha	Arasta Sk. No:6, Edirne	2660000	4165667		9
+Sahin palace apartments	19. Sk, Marmaris	2822262	3679940	4	4
+Sahilde MeyHane&Bistro	Palamutbükü sokak No:39/1, Datça	2750392	3667103	3	9
+Losta Sahil Evi	Siğliman Kümeevleriri No 25/11, Marmaris	2808875	3670868	4	9
+İltem Antik Sahaf	55. Sk. No:1, Muratpaşa	3070016	3688777	33	4
+Sahin Erkek Kuaforu	No:33 35100 B, 229/2. Sk, Bornova	2720132	3846031	33	4
+Kleopatra Sahara Hotel	Kızlar Pınarı mah. Atatürk cad, Uğurlu Sk. No:4, Alanya	3197839	3655139	4	9
+Yeni Anamur Sahili	Anamur	3285239	3605784	31	4
+Özcan halı saha	İstikamet Cd, Selçuklu	3251844	3792472	24	9
+Üçtaş Sahil Sitesi	Mersin Silifke Yol, Mezitli	3451062	3672982	4	9
+Karabulutlar Sahil Sitesi	Barbaros Hayrettin Paşa Cd. 21 A D:E, Mezitli	3452330	3673723	32	9
+Sahil Balık Restaurant	34301. Sk, Mezitli	3454327	3674327	1	4
+Soulmate Coffee Sahil	Adnan Menderes Blv. No:142/A-B, Yenişehir	3457508	3677514	2	9
+Şahin Kebap Evi	Mithatpaşa Cd. No:176/A, Narlıdere	2700916	3839440	1	9
+Sir Winston Sahilevleri	Gürler Caddesi 56, Narlıdere	2699834	3840644	2	9
+Sahil Aşık Restaurant	588 sokak no:7/A, Didim	2726213	3734361	1	9
+Peksimet Sahil Evleri	Peksimet Mahallesi Gümüşlük Cad. 15/1 Sok, Bodrum	2724596	3703370	4	9
+Yeni Sahil Restaurant	Ahmet Piriştina Caddesi 6/43, Menderes	2718687	3799091	1	9
+Antik Sahaf Kitabevi	3512. Sk. 8/B, Tarsus	3488851	3691670	33	4
+Şahinler Simit Patisserie	Sadık İleri Blv. No:22, Torbalı	2735688	3815987	1	9
+Leo Sahne Pub	Yalı Blv. No:198, Karşıyaka	2712060	3845591		9
+Kutlugün Sahil Otel	1011. Sk. No:58, Edremit	2693854	3957344	4	4
+Belki Kitabevi Sahaf	Mahmut Esat Bozkurt Cd. 36 D, Konak	2714536	3843666	33	9
+Mavitaş Halı Sahaları	Küçük Sanayi Sitesi, 5331. Sk. No:3, Yunusemre	2738043	3861897		9
+Şahin Motel restaurant	Mumcular-Bodrum Yolu No:33	2753102	3699256	1	9
+ÖMÜR İLetİŞİMİN SahİBİ	cumhuriyet mh. 412 sk, İncirliova	2772284	3785079	33	9
+Sahil Pansiyon ve Restaurant	Mazı Köyü Hurma Sahili, Bodrum	2774800	3699780	1	9
+Florya Halı Saha	Florya Sosyal Tesisleri, Nazilli	2835920	3792215		9
+Sahra Apart Otel	638. Sk no:3/1, Salihli	2813800	3848903	4	4
+10Numara Halı Saha	2.gundogan, Altıeylül	2791893	3964764	24	9
+Class Halı Saha	Şht. Hamza Çavuş Sk. No:3, Süleymanpaşa	2749197	4096413		9
+Şahin Sucuk Evi	Uludağ Cd, Bursa	2901489	4017553	3	9
+Sahin Ciger Tava	Kozaklı Sk. No:5 D:33, Osmangazi	2906140	4018627	1	9
+Sahin Yilmaz Ilkokulu	Yunuseli Mahallesi, 261. Sk No:18 No:18, D:18, Osmangazi	2901099	4025232	10	9
+Fatih Halı Sahası	Güçlü Caddesi 11, Osmangazi	2905839	4021704	24	9
+Aytekin Balıkçılık Sahil	sahil balık hali, Süleymanpaşa	2751631	4097541	1	9
+Tekirdağ Sahil Köftecisi	Ördekli Dere Cd. No:8, Süleymanpaşa	2751859	4097823	1	9
+Yenİ Duvar Sahne	Marmara Sahil Sokağı No:7, Avcılar	2871301	4097269		9
+Allstar Hali Saha	Migros, AVM Arkası, Akdeniz Cd. No:10/1, Beylikdüzü	2865688	4100513	24	9
+Sahil Cafe 1A	Kufalı Sk, Büyükçekmece	2845193	4103050	2	9
+Diva Sahne Restaurant	Mahmutbey Cd. No:299, Bahçelievler	2884151	4101499	1	9
+Şahin Fight Club	Ikitelli Cd. No:92 D:C, Küçükçekmece	2879860	4104994		9
+Şahı Mevlana Pide	Bağlar Mahallesi, Atatürk Cd. No 10A, Bağcılar	2882745	4103045	1	9
+İFA Basketbol Sahası	Küçükçekmece	2880402	4103032	24	4
+Zinde Halı Saha	Ulubatli Hasan Cad, Çorlu	2787541	4113928	24	9
+Sahin Orme Ve Tekstil San. Tic. Ltd. Sti.	Akçaburgaz Caddesi 5, Esenyurt	2862744	4107319	20	9
+Azize Şahap BOZKURT	Fatih Cd. No:17, 59500, Çerkezköy	2799679	4128986	10	9
+Şahin Eğitim Kurumları	Naci Kasım Sk. No:7, Şişli	2899871	4106755	10	9
+şah hotel fatih	Öksüzce Hatip Sokak 29, Fatih	2894249	4101625	4	9
+Reşat Nuri Sahnesi	Gençtürk Cd. No:72, Fatih	2895608	4101610		9
+Sahil Boutique Hotel	Türkeli Cd. No:96/A, Fatih	2895840	4100686	4	9
+40 Ambar Sahaf	Turnacıbaşı Cd. No:13, Beyoğlu	2897949	4103336	33	9
+Kiptaş Sahilpark Evleri	Prof. Dr. Turan Güneş Caddesi 140, Zeytinburnu	2889498	4099152	4	9
+Sahaf Muslihiddin Cami	İplikçi Fırını Cd. No:59, Beyoğlu	2897015	4104292	8	9
+Şahruh Sigorta Acenteliği	Yüzer Havuz Sk. Perpa Ticaret Merkezi 1/1 B Blok Kat:13 Dükkan No:, Şişli	2896680	4105837		9
+Şafakspor halı saha	Defterdar mahallesi ayvansaray kavşağı uzeri 1.1 ayvansaray metrobus, Eyüpsultan	2893681	4103733		9
+BKM Mutfak Sahne	Sinanpaşa Mah Has Fırın Cad, Kazan Sk. No:3, Beşiktaş	2900574	4104317		9
+Sahil Rest Cafe	Yalı Sk. 62/65, Beşiktaş	2901047	4104176	2	9
+Şahin Spor Tesisleri	Beybostanı Sokak 4, Üsküdar	2904356	4104065		9
+Eylül Kitabevi ve Sahaf	Cemal Sahir Sokak 25A, Şişli	2900084	4106871	33	9
+Sahil Güvenlik Komutanlığı	Merasim Sk. No:11/1, Çankaya	3284638	3991157		9
+Köfteci Eyüp Şahin	Ahmet Haşim Sk. 13/B, Selçuklu	3247898	3787178	1	9
+Saraçoğlu Spor Sahası	Şeyh Bedrettin Cd. No:6, Pamukkale	2910691	3780033	24	9
+Yazır Halı Saha	selahaddini eyyübi mah.ince mehmet sokak no:2/1, Selçuklu	3247783	3796968	24	9
+Ekol Halı Saha	Ayşen Sk. No:20, Tepebaşı	3049369	3978268		9
+Insancil Sahaf Kitabevi	Yeşiltepe Sk. 24/A, Odunpazarı	3051455	3977380	33	9
+Eskişehir Akademi Sahaf	Yeşiltepe Sk. No:22/B, Odunpazarı	3051455	3977379	33	9
+Şahin Termal Otel	Yonca Sk. No:8, Kütahya	2983205	3949760	4	9
+Süleyman Şah İlkokulu	serinyol / HATAY, Antakya	3621947	3636881	10	9
+Kosovalı Şahin Usta	Gazi Yakup Satar Cd, Tepebaşı	3052611	3978349	1	9
+Grand Şah Otel	Mahallesi, Sivrihisar-1 Cd. No:102, Tepebaşı	3052718	3977655	4	9
+Çinikent Halı Saha	Cumhuriyet Mah. Haymeana cad, Kütahya	2999969	3941029	24	9
+Yeşilay Halı Saha	Haymeana Cd. no:53, Kütahya	3001870	3940878	24	9
+Zafertepe Halı Sahası	Dr. Sadık Ahmet Cd. No:15, Kütahya	3004331	3938562		9
+Hayat Bir Sahne	1946. Sk. No: 16, Çankaya	3270479	3989621	1	4
+Şahinoğlu Gaziantep Baklavaları	Meydan, No: 8 cumhuriyet bulvarı 30 mt yol üzeri, Cumhuriyet Blv, Aksaray	3402151	3837799	33	9
+Hotel Sahiner Nigde	Giray Sk. No:4, Niğde	3467796	3797132	4	9
+Kartal Hali Saha	1. Türbe Sk. No:6, Yıldırım	2908577	4017631		9
+Wembley halı saha	Keskin Sk, Talas	3553065	3869592		9
+Bayraktar Halı Saha	BAYRAKTAR HALI SAHA, Yıldırım Beyazıt Mahallesi , Aşık Veysel, 6, Melikgazi	3553232	3871348	24	9
+Gezegen Halı Saha	Yenidoğan mah. Orkide sk. No:5, Çakır Sk. no:11, Talas	3554701	3869793		9
+Erdoğan Şahinoğlu İlkokulu	526.Sokak No:25, Sarıçam	3539707	3702693	10	9
+Şen Halı Saha	606. Cd. no:5, Gölbaşı	3278122	3978268		4
+Edans Sahne Sanatları	Ceyhun Atuf Kansu Cd, Çankaya	3281750	3990012		9
+Öveçler Halı Saha	Pakize Erdoğu Ortaokulu Yanı, Kabil Cd. 6/A, Çankaya	3282916	3989295	24	9
+Erdogan Şahinoğlu Ortaokulu	Hollanda Cd, Çankaya	3285544	3987013	10	9
+Ankara Yeni Sahne	Menekşe-1 Sk. 8-A, Çankaya	3285181	3992314		9
+Sahin Yuvasi Kosk	Gesi Sk. No:1, Melikgazi	3553645	3873058	1	9
+Yilmaz Guney Sahnesi	Müjde Sokak 14, Çankaya	3284368	3992489		9
+Devri Alem Sahaf	Kavaklıdere Mahallesi Tunalı Hilmi Cd Kuğulu İş Merkezi, No: 123B/38, Çankaya	3286051	3990282	33	9
+Şahinbey Döner Yıldırım	Hüma Hatun Evleri, Ulus Mahallesi, 11 Eylül Bulvarı, Türk Sokak, Yıldırım	2912164	4020585	1	9
+Şahin Güvenlik Sistemleri	Seyyar Sokak 29, Pendik	2926693	4089975	33	9
+Güllüoglu - Tuzla Sahil	Tahaffuzhane Caddesi 68, Tuzla	2929777	4081695	1	9
+Aydinkent Sahil Sitesi	Abdullah Erbaş Cd, Çiftlikköy	2935896	4068425	4	9
+Çayırova Halı Saha	Karacaoğlan Caddesi 32, Gebze	2937664	4081886		9
+Portre Sahil Projesi	Aydınlı Yol Cad, Pendik	2925064	4087510		9
+Armağan Halı Saha	645. Sk. No:11, Gebze	2942652	4079063	24	4
+Sahrayıcedit Veteriner Kliniği	Osman Nuri Ergin Sk. no:9A, Kadıköy	2908389	4098288	33	9
+Fatih Şahin Luxury	Yeni Bağdat Cd. No:537, Gebze	2942869	4079876	33	9
+Şahin Motor Yatakları	2252. Sokak, Gebze	2937048	4080915		9
+Şahan Cafe & Restaurant	Göksu Cd. No.42, Ümraniye	2913423	4100312	2	9
+ByBoss Bistro & Sahne	Şeyh Şamil Cd. 15-10, Kartal	2921357	4093324		9
+Topçuoğlu Halı Saha	Eşref Bitlis Cd. No:21, Ümraniye	2909734	4103633		9
+Şahangiller Kokoreç İstanbul	Turgut Özal Cd. No:125 D:A, Çekmeköy	2922683	4103162	1	9
+Necmi Şahin İlkokulu	2382. Sk, Yenimahalle	3268999	3997704	10	4
+Huzur Halı Saha	Hacı Mecit Blv. No:31, Başiskele	2994780	4070918	24	9
+Şaheser Düğün Sarayı	Şht. İlhan Aras Cd. No:76-A, Erenler	3040088	4074688		9
+Şahin Islama Köfte	Şehit Cevdet Koç Caddesi Hasanpaşa Mahallesi Esen Sokak Numara, D:2, Sapanca	3022963	4069077	1	9
+Şahsenem Düğün Salonları	Karakaya Caddesi 60, Keçiören	3285260	4003436		9
+Agva Sahil Yildizi	Ağva Merkez, Ağva Merkez mah., Akın Sok, Yakuplu Cd. No:3, Şile	2984864	4113627	4	9
+Şahin İşitme Merkezi	GÜLLÜK MAH SAĞLIK CAD NO3J GÜLLÜK MAH SAĞLIK CAD NO3J, Adapazarı	3039023	4075809		9
+Şahinler Grup Gayrimenkul	Çark Cd. No:190/3, Serdivan	3037789	4077332		9
+Serdivan Halı Saha	Serdivan	3034955	4078463		4
+Zafer Halı Saha	Mergiç Mah. İstanbul Cad. 1046 Sk. NO:8, Düzce	3112541	4084209	24	9
+Şahinler Düğün Salonu	Ereğli	3150044	4127441		4
+Şahin Ünsal Ticaret	Yeni Mahalle Sadri Artunç Caddesi, Konak Çarşısı No:107, Safranbolu	3267735	4125406	33	9
+Selim Şahin İlkokulu	Dostlar Sk. No:6, Payas	3621236	3675505	10	9
+Niyazi Kesim Sahil	3051. Sk. No:5, Atakum	3624305	4135170	1	4
+Altınşehir Halı Saha	Meteoroloji Sk. No:15, Şahinbey	3734963	3706147		9
+Şahinteks Grup Tekstil	2015. Sokak, Çarşamba	3668383	4121051		9
+Şah Cafe Restaurant	Atatürk Blv. No:272, Suluova	3564589	4083436	2	9
+Samsun Atakum Sahil	Atalım Sahil, Suluova	3564576	4083623	2	9
+Sahil Restorant Bar	Devlet Sahil Yolu NO:257/A, Ünye	3729781	4112138		9
+Ünye Sahil Otel	Akademi Sokak 7, Ünye	3725679	4114579	4	9
+Garanti Şahinbey Şubesi	İnönü Cd. No: 217 B, Şahinbey	3738567	3705816	12	9
+Nizip Sahra Künefe	Kanuni Sultan Süleyman Bulvari no:20, Nizip	3781215	3701095	2	9
+Cevheri Halı Saha	Necmettin Cevheri Cad Haliliye	3879774	3717247	24	9
+Şahmeran Mahali Yemekler	Mehtap Cd. No:50, Artuklu	4072164	3732588	1	9
+Sahin Ekmek Firini	Kabacakuz Sk. No:6, Giresun	3837392	4090929	33	9
+Şahin Et Mangal	Ordu	3757647	4102991	1	4
+Şahin Cafe Pansiyon	Yukarı Kavrun Yaylası, Ayder	4113104	4088353	2	9
+Erzurum Evleri Şahane	YÜZBAŞI SOKAK İBRAHİM PAŞA MAHALLESİ CUMHURİYET CADDESİ, Yakutiye	4127562	3990555	1	9
+Ru Sahaf Cafe	Ahmedi Hani mahallesi Suat Sokak, Doğubayazıt	4408072	3954895	2	9
+S S Ormen Sahil Tatil Koyu	16. Sokak 3, Efeler	2628507	3835506	4	9
+Soylu 1 Sahil Sitesi	İskele mah. Çanakkale bulvarı No:623, Edremit	2671693	3956376	24	9
+Lala Şahin Paşa Camii	Edirne	2658210	4166687	8	4
+Karacasöğüt Sahil Restaurant iskele	Karacasöğüt Köyü Marmaris	2818770	3694138	1	9
+ODA Pub Sahne Sokak	96. Sk. No:4 D:16, Fethiye	2910966	3662142		4
+Sahil Cafe & Gözleme Evi	Başkomutan Atatürk Caddesi No:76, Kemer	3056314	3673438	2	9
+Sahil Belek Balık Evi	Belek Beach Park, Serik	3107833	3684250	1	9
+Şahin Çelik Kapı Antalya	Fatih Caddesi 34, Muratpaşa	3070031	3690500	33	9
+Şahin Rent A Car	Cumhuriyet Caddesi 69, İlkadım	3634161	4128496		9
+İsmail Fetane Şahin Camii	2025. Sk, Muratpaşa	3077466	3685551	8	4
+Michelin - Şahoğlu Otomotiv Euromaster	Hacet Mah. Keykubat Blv, Antalya	3200205	3655576	28	9
+Şahin Simit Cafe Bistro	Metropolis Blv. No:109, Torbalı	2735177	3817825	33	9
+Şahiner Özel Güvenlik ve Hizmetleri	Serdar Genç Cd. No:40, Torbalı	2736526	3815187	10	9
+İzmir Sahne Spor Kulübü	Ali Rıza Avni Blv no:80/A, Karabağlar	2712294	3839915		9
+Didim-Akbuk Camkoru Sahil	Çamkoru Sahili/Akbük, Didim	2741332	3737664	4	9
+Enis Şahin Hair Studio	43. Sokak 32a, Akhisar	2783501	3892207	33	9
+Nazilli Arena Halı Sahaları	bozyurt mastaura yolu üzeri merkz.küme evleri no:274 nazilli	2835244	3792881		9
+Bostanlı Balık Bakırköy sahil	Kennedy Caddesi 81A, Bakırköy	2888403	4097823	1	9
+Şahinkaya Alabalık ve Et Mangal	Bursa Orhaneli Yolu	2892564	4007469	1	9
+Şehit Serkan Şahin Ortaokulu	Fatih Sultan Mehmet Cd. No:2, Karacabey	2836610	4020964	10	9
+Esenpet ARENA Halı Saha	E-5 Yanyolu No:2, Esenyurt	2863209	4102000	24	9
+Sahra Metal Geri Dönüşüm	Çerkezköy- Çorlu Yolu No:96, Ergene	2786879	4122905		9
+Memduh Şevket Esendal Sahnesi	Şht. Teğmen Yavuzer Cd. No:3 D:1, Çorlu	2780051	4115993		9
+Sahra Sultan Dugun Salonu	Akpınar Cd. No:95, Bayrampaşa	2889826	4104039		9
+Cemal Şahin Beauty Salon	Abide-i Hürriyet Cd No:19, Şişli	2898503	4105524	33	9
+Doç. Dr. Hanifi Şahin	Halaskargazi Cd. Selamet Apt No:93 Kat:2, Şişli	2898726	4105282		9
+Rumeli Kavağı Sahil Parkı	Liman Cd, Sarıyer	2907414	4118130	20	9
+IVECO,Şahinler Auto Group	Eskihisar Mahallesi, Merkezefendi	2911388	3781658		9
+Şahin Oto Elektrik & Klima	Selçuklu Cd. No:59	3251651	3794132	27	9
+Avukat Şahap Demirer İlkokulu	şirintepe mahallesi yaylapınar caddesi, Erbaran Sk. no:1, Tepebaşı	3048864	3979694	10	9
+Abdurrahman Temel Futbol Sahası	Fakülte Cd No:7, Odunpazarı	3049656	3975165	24	9
+Es Spor Halı Saha	Odunpazarı	3054679	3973902		4
+Şahin Mola Cafe Market	Afyon Konya Yolu	3180436	3828996	2	9
+Sahib Ata Termal Otel	İnönü Cd. No:25, Ilgın	3188956	3827720	4	9
+Taranta Babu Sahaf ve Cafe	Mahallesi, Öğretmen Okulu 1. Sk. No:5/15, Niğde	3467289	3796698	2	9
+Şahin Tepesi Kır Bahçesi	Kulaklı Sokak 23, Melikgazi	3543223	3871056		9
+Mavi Bulvar Halı Saha	Yeşilyurt mh.Karaafat cd, 70047. Sk. No2/A, Seyhan	3530722	3702716		9
+Sahil Balık Restaurant Kırşehir	Polis evi karsisi, Prof. Dr. Mehmet Ali Altın Blv. No:25, Kırşehir	3415906	3914628	1	9
+Cesur Arena Hali Saha	Erkilet Blv. No:454, Kocasinan	3546220	3876972	24	9
+Antep Eli Lahmacun Sahabiye	Çiçek İş Merkezi, Ahmet Paşa Cd. 14/B Altı, Kocasinan	3549081	3872412	1	9
+Şahin Başol Spor Kompleksi	13. Yayla Sk. No:28, Yıldırım	2910744	4020641	24	9
+Şahbaz Döşeme Koltuk Imalati	Çamlıtepe Cd. No:119, 06165, Altındağ	3290068	3996178	33	9
+Deprem Aniti Yalova Sahili	Gazi Paşa Caddesi, Yalova	2925328	4065756	32	9
+Sinop Sofrası Halime Şahin	Prof. Dr. Necmettin Erbakan Cd No: 8 D:B, Ataşehir	2911696	4096987	1	9
+Maltepe Sahili ramiz kofte	Maltepe Sahil	2912313	4092725	1	9
+Şahzen Balo & Davet Salonu	Selimiye Cd. No:1, Çekmeköy	2915656	4103683		9
+Sapanca Sahra Kütük Evleri	Senaiye Sk. no:4, Sapanca	3023736	4067691	4	9
+Keciören Sahra-İ Cedid Camii	Ayvalı Mh, Ankara	3281873	3997287	8	9
+Ziya Bey Sahil Evleri	Cebeci Mahallesi Cebeci Köyü, Kandıra	3025770	4119212	4	9
+UĞUr ŞAhİN GayrİMenkul ÇÖZÜMlerİ	Sabri Ekmen Sk. Ekmen İş Hanı NO:14 KAT:2 İÇ KAPI NO:202, İzmit	2992629	4076469		9
+Aşiyan künefe Atakum Sahil	3010. Sk. no: 22/1, Atakum	3625429	4134559	33	4
+Vip Antep Halı Saha	102224. Sk. No:43, Şahinbey	3731481	3702999	24	4
+Sahil Et&Balık Lokantası	Kozluk Sapağı, Samsun	3712930	4114744	1	9
+Sarıt Ortaokulu Şahinbey Gaziantep	sarit mah, Şahinbey	3735330	3701017	10	9
+Yapı Kredi - Şahinbey Şubesi	Akyol Mahallesi Atatürk Bulvari No:65/A Gaziantep	3737477	3706222	12	9
+Şahinbey Milli Mücadele Müzesi	Ulucanlar Sk. No:10, Şahinbey	3739101	3705788	21	9
+Özel Şahinbey Sürücü Kursu	Diyarbakır Caddesi No:178/C, Hilvan	3895985	3758550	10	9
+Şahane Yöresel Kahvaltı Bahçesi	Çiftlik Mevki Sokak 1, Altınordu	3793797	4095036	1	9
+ŞAHİN Pasta Cafe & Bistro	Adnan Menderes Bulvar 2/1, Boyabat	3477211	4146568	33	9
+Şahan Oto Kiralama Fatsa	Hükümet Cd 23/a, Fatsa	3749892	4103281		9
+Colombia Coffee Ordu Sahil	822. Sk. No:5, Altınordu	3791171	4098337	2	4
+Derepazarı Sahil Pide Salonu	SOHTORİK CAMİİ YANI, Saadettin Kaynak Bulvarı No:57/C, Derepazarı	4042391	4102457	1	9
+Yakamoz Restaurant - Rize Sahil	Sahil mevkii, Rize	4052446	4102702	1	9
+Vural Sineması Nejat Uygur Sahnesi	Vural Pasajı, Cumhuriyet Alanı, Ayvalık	2669242	3931832	25	9
+Sahra Su Holiday Village & Spa	Gızelen Caddesi 9/1, Fethiye	2914415	3658436	4	9
+Dr. Sahin-Birsel Harvester Elementary	Tepe Cd, Alanya	3198898	3656893	10	9
+ŞAhİN Et Mangal Muhtarin Yerİ	Konya Manavgat Yolu, Antalya	3158821	3672849	1	9
+Alanya Dans Akademi ve Sahne Sanatları	Yayla Yolu Caddesi 1, Alanya	3200281	3654520		9
+Sahil Balıkcılık iskele Güverte Restaurant	iskele mahallesi, Burhaniye	2692090	3948207	1	9
+Lala Şahin Paşa Çocuk Kütüphanesi	Ortapazar Cd. No:5, Osmangazi	2905714	4018551	26	9
+Nilüfer Beyaz Ocağı Rakkas Sahne	Sanayi Cd. No:321A, Nilüfer	2897619	4023614	1	9
+Süleyman Şah İmam Hatip Ortaokulu	Albayrak Cd. No:97, Osmangazi	2898127	4025533	10	9
+Gloria Jean's Coffees - Buyukcekmece Sahil	Kordonboyu Cd. Denizkızı Apt No:11 A, Büyükçekmece	2858613	4101860	2	9
+Şahin Kardeşler Börek ve Pide Salonu	Osmangazi Cd. 4/A, Bağcılar	2885845	4103463	33	9
+Ispartakule Ergun Penbe Hali Saha	ERGÜN PENBE HALISAHALARI, ISPARTAKULE, KINAÇİÇEĞİ SOKAK NO:3, Avcılar	2871343	4107108	24	9
+Efsane Sahil Restaurant ve Butik Otel	Ada Sokak No:1, Vize	2809168	4164021	1	9
+Devlet Tiyatrosu Üsküdar Tekel Sahnesi	Paşalimanı Caddesi 66, Üsküdar	2902168	4103166		9
+Albayrak spor halı saha tesisleri	karayolları mah. hekimsuyu caddesi, Sultangazi	2890824	4108799	33	9
+Maslak Saklı Bahçe & 21 Sahne	Büyükdere Cd. No:229, Sarıyer	2902235	4110909	1	9
+Onur Şahin Uzman Diş Hekimi	Saltak Cad. Denizbank Yanı Babiroğlu İş Merkezi, No:49 Kat 2, Merkezefendi	2908243	3778008	6	9
+Sahap Gurler Aile Saglik Merkezi	1229. Sk. No:12, Mamak	3295161	3990661		4
+Otorapor Tuzla Sahil Oto Ekspertiz	Postane mahallesi Manastır Yolu Caddesi No:27-A, Tuzla	2928857	4081648	16	9
+Tavuk Dünyası 34 Kartal Sahil	Kordonboyu Mahallesi Derya Sokak No:28, İstanbul	2918680	4088870		9
+Garanti BBVA Tuzla Sahil Subesi	İstasyon Cd. No:72/A, Tuzla	2930596	4081875	12	9
+İBB Bostancı Sahil Spor Tesisi	Çetin Emeç Blv. no:4/1A, Kadıköy	2908885	4095419	24	9
+Buz Lazer Sahra Bulut Estetik	Buz Lazer | Sahra Bulut Estetik, Bağdat Cad. No:460/9, Kadıköy	2908673	4095729	33	9
+VakıfBank Sahrayı Cedit İstanbul Şubesi	19 Mayıs Mahallesi İnönü Caddesi No:56A, Kadıköy	2909007	4097895	12	9
+Gonul Ulku ve Gazanfer Ozcan Sahnesi	Bayar Cad, Kadıköy	2909164	4096891		9
+Arifiye Kuğulu Park Halı Saha	Sanayi Caddesi, Arifiye	3038548	4072166		9
+Gala Sahne Sistemleri Müh Mim Tic San Ltd Şti	1265. Cadde 15, Yenimahalle	3275586	3997578		9
+Nezahat Şahin Bafra Nokul ve Lokum	Atatürk Bl. No: 102, Atakum	3624765	4134684	1	9
+Ekomini Market Şahintepe/ Karataş 2	103424 Nolu Cadde 14, Şahinbey	3733628	3701762	19	9
+Pertek Termal Otel & Sahil Restoran	Elazığ Pertek Yolu	3929376	3884590	4	9
+Giresun Arena - 1 Halı Saha	Batlama Küçük Sanayi Sitesi, Giresun	3834823	4089368	24	9
+Arena Hali Saha ve Spor Kompleksi	TOKAT, Ortahisar	3971557	4099715	24	9
+Sahildeki Ev Demre Bungalow & Camping Area	Kömürlük 41. Sokak 2/1, Demre	3000732	3623150	4	9
+Gaziemir Gücü Halı Saha Spor Tesisleri	Cengizhan Caddesi 40, Gaziemir	2712356	3831841		9
+Büyük Erseven Levent Tatil Köyü Sahil	Semizkum, Silivri	2817238	4107485	31	9
+Özel Aba Şahika Eğitim ve Rehabilitasyon Merkezi	1403. Sokak 11, Karaman	3322783	3719378	10	9
+Hacı Osman Hayriye Okumuş Sahil Camii	İbrahim akıt caddesi no .1, Gemlik	2915422	4043069	8	9
+Eray Şahinsev Ağız ve Diş Sağlığı Polikliniği	Şakacı Sk. Selimoğlu Apt No:14/1, D:A, Kadıköy	2909444	4097124	6	9
+Demirhan Tel Çit Sistemleri / Spor Sahaları	Balkaya Sokak 3, Çayırova	2940484	4085799	24	9
+Sahinbey İlce Gıda Tarim ve Hayvancılık Müdürlüğü	Üniversite Bulvarı 136/a, Şahinbey	3734225	3705676		9

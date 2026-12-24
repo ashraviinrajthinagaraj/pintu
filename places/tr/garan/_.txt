@@ -1,0 +1,401 @@
+#2_26_40 2_26_39 2_27_38 2_27_37 2_28_41 2_32_37 2_32_39 2_29_40 2_32_41 2_39_40 2_26_38 2_34_36 2_28_38 2_28_37 2_29_41 2_35_36 2_35_38 2_34_39 2_37_37 2_38_40 2_40_37 2_43_38 2_36_36 2_38_37 2_27_36 2_30_36 2_34_38 2_30_40 2_41_37 2_31_41 2_36_37 2_30_39 2_28_40 2_33_36 2_26_41 2_28_36 2_29_36 2_31_36 2_32_36 2_27_39 2_27_40 2_28_39 2_27_41 2_29_37 2_30_37 2_29_38 2_29_39 2_31_38 2_33_37 2_34_37 2_35_37 2_32_40 2_31_40 2_34_40 2_33_40 2_35_40 2_33_41 2_36_41 2_36_40 2_36_39 2_37_40 2_38_38 2_39_38 2_39_41 2_40_41 2_42_38 2_41_39 2_43_39 2_30_38 2_33_39 2_37_41 2_31_39 2_32_38 2_37_36 2_35_41 2_37_39 2_37_38 2_39_37 2_39_39 2_40_38 2_40_40 2_42_37 2_30_41 2_44_39 2_33_38 2_38_41 2_31_37 2_34_41 2_35_42 2_41_38 2_41_41 2_43_40 2_43_37 2_42_41
+Garanti	Atatürk Cd. No:14/A, Bağcılar	2882807	4102977	12	9
+Garanti	Atatürk Cd. 5-6, Bahçelievler	2882462	4101587	12	9
+Garanti	Halaskargazi Cd. 162/A, Şişli	2898711	4105757	12	9
+Garanti	Ahmet Adnan Saygun Caddesi 21A, Beşiktaş	2902861	4107281	12	9
+Garanti	Atatürk Cd. No:11, Pamukkale	2908803	3777411	12	9
+Garanti	Kanal Cd. No:1, Yıldırım	2911135	4018022	12	9
+Garanti	İsmet Paşa Cd. No: 6/A, Pendik	2923266	4087853	12	9
+Garanti	Kayışdağı Cd. No:113, Ataşehir	2912058	4097839	12	9
+Garanti	Bağdat Cad. No: 494 - 496/A, Maltepe	2914503	4091678	12	9
+Garanti BBVA	Atatürk Bulvarı 105, Ayvalık	2669276	3931969	12	9
+Garanti BBVA	Atatürk Cd. No:12, Menderes	2713279	3825214	12	9
+Garanti Bbva	Pınar Caddesi 93, Bornova	2725609	3843938	12	9
+Garanti Bbva	Kıbrıs Şehitleri Cd. No: 227, Bodrum	2741504	3703865	12	9
+Garanti Bbva	Aşık Veysel Mah. Yeşillik Cad. No: 443, Karabağlar	2713540	3837270	12	9
+Garanti BBVA	Kasımpaşa Bostanı Sk. No:49, Beyoğlu	2896912	4103345	12	9
+Garanti Bbva	Tevfikiye Cd. No:5, Meram	3249963	3787100	12	9
+Garanti Bbva	Demirhendek Cd. No: 89, Altındağ	3289923	3995636	12	9
+Garanti BBVA	Şht. Mehmet Fatih Öngül Sk. No:8, Kadıköy	2910163	4096930	12	9
+Garanti Bbva	Bağdat Cad. No: 349, Maltepe	2912888	4093107	12	9
+Garanti Bbva	Halk Cd. No: 41, Ataşehir	2909888	4098604	12	9
+Garanti Bbva	Hürriyet Cd. No:89, İzmit	2992695	4076337	12	9
+Garanti BBVA	Atatürk Blv. No:36B, Çaycuma	3207698	4142666	12	9
+Garanti Bbva	Yaren Sk. No:2, Ortahisar	3975212	4099807	12	9
+Garanti Bankası	Atatürk Cd. No:17, Manavgat	3145045	3678636	12	9
+Garanti Bankası	Yalkır Cd. No:6, Karesi	2788813	3964904	12	9
+Garanti Bankası	Sipahioğlu Caddesi 11C, Bakırköy	2883793	4096437	12	9
+Garanti bankası	Nazım Hikmet Blv. No: 86/D, Esenyurt	2864524	4101642	12	9
+Garanti Bankası	İstanbul Caddesi 35A, Bağcılar	2886131	4103398	12	9
+Garanti Bankası	Sıracevizler Cd. No:19/A, Şişli	2898400	4105894	12	9
+Garanti Bankası	Mecidiye Mah, Dereboyu Cd. No: 41, Beşiktaş	2902570	4104970	12	9
+Garanti Bankası	Kelle İbrahim Cd. No: 2, Beykoz	2909180	4113376	12	9
+Garanti Bankası	İnönü Caddesi 87, Ortahisar	3971166	4100460	12	9
+Garanti Paramatiği	İstiklal Cd. No:13 D:1, Alanya	3186039	3659175	12	9
+Garanti Bank	Hakkı Ege Caddesi 2B, Dalaman	2880111	3676680	12	9
+Garanti Bank	Bülent Ecevit Blv. No:93/B, Muratpaşa	3076257	3685787	12	9
+Garanti Bank	Yeşilırmak Cd. No:26, Kepez	3071539	3691917	12	9
+Garanti Bank	129. Sokak 1C, Bornova	2725136	3845943	12	9
+Garanti Bank	Üçevler Mah. Nilüfer Cad, 6. Cd. No: 6	2893909	4020996	12	9
+Garanti Bank	Bağdat Caddesi 270C, Kadıköy	2906327	4096947	12	9
+Garanti Bank	Mahmutbey Cd. No: 66 D:C, Bağcılar	2883624	4102611	12	9
+Garanti Bank	Osmangazi Cd. No: 79/A, Bağcılar	2885910	4104079	12	9
+Garanti Bank	Sultan Selim Cd. No: 16/A, İstanbul	2900415	4109067	12	9
+Garanti Bank	Mermerciler Caddesi 1, Tuzla	2938301	4088044	12	9
+Garanti Bank	İbrahim Ağa Cd. No:54, Gebze	2943082	4080450	12	9
+Garanti Bank	İstiklal Cd. 124/A, Maltepe	2913050	4094200	12	9
+Garanti Bank	Yukarı Dudullu Mah. A Blok No: 1, Keresteciler Sitesi, Ümraniye	2915725	4100511	12	9
+Garanti Bank	Merkez Mah. Amiral Sağlam Cad. Dumlu İş Merkezi, No: 4/E, Gölcük	2982115	4072056	12	9
+Garanti Bank	Gen. Dr. Tevfik Sağlam Cd No: 74, Keçiören	3284233	3997337	12	9
+Garanti Bank	Nuri Pamir Cd. No:19C, Keçiören	3286656	3999920	12	9
+Garanti Bank	İnönü Cd. No:69, Çorum	3495135	4054597	12	9
+Garanti Bank	Yunus Emre Cd. No: 69 A, Haliliye	3881223	3717249	12	9
+Garanti Bank	Gülbaharhatun Cad No:172/A, Vakfıkebir	3927719	4104826	12	9
+Garanti Bank	Zübeyde Hanım Cd. No: 129/A, Altınordu	3788855	4097726	12	9
+Garanti Ayrancilar	İzmir Aydın Cd. No:99/B, Torbalı	2727687	3823906	12	9
+Garanti Torna	Maslak 40 Sk, Atatürk Oto Sanayi Sitesi B Alt Blok. No : 310, Sarıyer	2902266	4111668	33	9
+Garanti BBVA ATM	Mustafa Kemal Caddesi 150, Bayraklı	2719836	3846069	12	9
+Garanti BBVA ATM	İzmir Bulvarı 2, Efeler	2784511	3783818	12	9
+Garanti BBVA ATM	Atatürk Bulvarı 240, Turgutlu	2770403	3849364	12	9
+Garanti BBVA ATM	Yenibosna Merkez Mah. 29 Ekim Cad. Ladin Sok Kuyumcukent No: 4/A D: 17, Bahçelievler	2881819	4100251	12	9
+Garanti BBVA ATM	İkitelli Caddesi 140A, Küçükçekmece	2879597	4105270	12	9
+Garanti BBVA ATM	Saray Caddesi 30, Çorlu	2779962	4116248	12	9
+Garanti BBVA ATM	Fatih Caddesi 39A, Arnavutköy	2873892	4118631	12	9
+Garanti BBVA ATM	Atışalanı Cd. No:113, Esenler	2887649	4104897	12	9
+Garanti BBVA ATM	Kozan Caddesi 503A, Yüreğir	3537507	3700890	12	9
+Garanti BBVA ATM	Mazhar Sk No:25/A, Tuzla	2930048	4084783	12	9
+Garanti BBVA ATM	Battalgazi Mahallesi Şark Cad, Sultanbeyli	2927597	4098465	13	9
+Garanti BBVA ATM	Turgut Özal Cd. No:104, Çekmeköy	2922886	4103123	12	9
+Garanti BBVA ATM	Meltem Sk. No:7/6, Sincan	3258052	3996453	12	9
+Garanti BBVA ATM	Seval Cd. No:329, Yenimahalle	3279994	3999041	12	9
+Garanti BBVA ATM	Üniversite Blv. No:223D, Şahinbey	3733492	3705145	12	9
+Garanti Kemer Şubesi	Dörtyol Blv. No:26, Kemer	3055366	3660101	12	9
+Garanti Belek Şubesi	22. Sokak 12B, Serik	3105774	3686166	12	9
+Garanti Lara Subesi	Özgürlük Bulvarı No:114/2, Muratpaşa	3074350	3685823	13	9
+Garanti BBVA Fener	Barınaklar Blv. No: 32, Muratpaşa	3076583	3685143	12	9
+Garanti BBVA Altınova	Altınova Sinan Mah. Serik Cad. No: 1, Muratpaşa	3076948	3690849	12	9
+Garanti Bank Mersin	Gazi Mustafa Kemal Blv. No:292/A, Yenişehir	3460323	3678589	12	9
+Garanti Turgutreis Şubesi	Mehmet Hilmi Cd. No: 41, Bodrum	2726103	3700796	12	9
+Garanti Söke Şubesi	Aydın Caddesi 1, Söke	2740346	3775264	12	9
+Garanti BBVA Kuşadası	Atatürk Blv. No:80, Kuşadası	2726427	3786732	12	9
+Garanti Malkara Şubesi	İsmet İnönü Cd. No:16, Malkara	2690421	4089409	12	9
+Garanti BBVA Işıkkent	Egemenlik Mah. 6118. Sok. No: 30, Işıkkent Ayakkabıcılar Sitesi, Bornova	2723839	3842651	12	9
+Garanti Bankası Aydın	Açı Özel Eğitim Kurumları Sitesi, Gençlik Cd. No:4/A, Efeler	2784348	3784856	12	9
+Garanti Kemalpaşa Şubesi	İnönü Caddesi 13A, Kemalpaşa	2742181	3842564	12	9
+Garanti Nazilli Şubesi	Mimar Sinan Cd. No: 21, Nazilli	2832795	3791616	12	9
+Garanti Erenköy Şube	Caddebostan Mah, Bağdat Cad. No:323/A, Kadıköy	2907150	4096542	12	9
+Garanti Bankası Şubesi	Sefaköy, Halkalı Cd No: 207, Küçükçekmece	2879410	4100932	12	9
+Garanti Bankası Şubesi	1464. Cad. No: 36/A, Etimesgut	3261258	3995250	12	9
+Garanti Kırklareli Şubesi	Dere Üstü Sk. No:11, Kırklareli	2722380	4173356	12	9
+Garanti BBVA Silivri	Başkomutan Cd No:10/A, Silivri	2824418	4107486	12	9
+Garanti BBVA Üsküdar	Halk Cd. No:1, Üsküdar	2901607	4102135	12	9
+Garanti Bayrampaşa Şube	Abdi İpekçi Cd. No:119, Bayrampaşa	2891163	4104207	12	9
+Garanti BBVA Besyuzevler	Eski Edirne Asf. No: 333, Gaziosmanpaşa	2889028	4107119	12	9
+Garanti Elmadağ Şube	Cumhuriyet Cd. 42/C, Şişli	2898670	4104271	12	9
+Garanti Levent Şubesi	Gonca Sokak 26, Beşiktaş	2901713	4107645	12	9
+Garanti Ozel Servis	Horozluhan Mahallesi, Selçuklu	3251756	3793372	27	9
+Garanti Niğde Şubesi	Ayhan Şahenk Blv. No: 14, Niğde	3467780	3797113	12	9
+Garanti Kurttepe Şubesi	Turgut Özal Blv. No: 187/A, Çukurova	3528888	3704819	12	9
+Garanti Toros Şubesi	Turgut Özal Bulvarı 139A, Çukurova	3530118	3704704	12	9
+Garanti Mamak Şubesi	Mamak Çarşı İçi Cd. No: 6/A	3290898	3993343	12	9
+Garanti Rahmanlar Şubesi	Üsküdar Cd. No: 146/A, Kartal	2916790	4090071	12	9
+Garanti Teknik Servis	Tariki Has Sokak 12/b, Kadıköy	2909797	4095578	33	9
+Garanti Ümraniye Sanayi	Alemdağ Cd No:352, Ümraniye	2911146	4102338	12	9
+Garanti Yakacık Şubesi	Samandıra Cad. No:6/A, Kartal	2922501	4091944	12	9
+Garanti BBVA Acarkent	9. Cd. No:5 D:1C, Beykoz	2913114	4111088	12	4
+Garanti BBVA Çankırı	Buğday Pazarı Mah. Atatürk Bulv. No: 100, Ak Merkez, Çankırı	3361882	4059974	12	9
+Garanti Serdivan Şubesi	Çark Cd. 247/A, Serdivan	3037573	4077290	12	9
+Garanti Adıyaman Şubesi	Gölbaşı Cd. No:4, Adıyaman	3827687	3776049	12	9
+Garanti Van Şubesi	Cumhuriyet Cd. No:112, İpekyolu	4339370	3849784	12	9
+Garanti Bank Alaçatı Branch	Kemalpaşa Cd. 50/A-B, Çeşme	2637440	3828473	12	9
+Garanti BBVA Göcek Şubesi	Gençlik Sok No: 2/C, Fethiye	2894239	3675345	12	9
+Garanti BBVA Soğuksu Şubesi	Kazım Karabekir Cd. 27/A, Muratpaşa	3068009	3689540	12	9
+Garanti BBVA Fethiye Şubesi	Tuzla Mah. Mustafa Kemal Paşa Bulv. No: 28, Mustafa Kemal Blv, Fethiye	2912451	3662696	12	9
+Garanti BBVA Konyaaltı Şubesi	Konyaaltı Cd. No: 74/A, Muratpaşa	3068435	3688498	12	9
+Garanti BBVA Çallı Şubesi	Gazi Bulv, 2115. Sk. No: 2, Kepez	3069037	3690897	12	9
+Garanti BBVA Şarampol Şubesi	Şarampol Cd No: 107, Muratpaşa	3070228	3689277	12	9
+Garanti BBVA Güzeloba Şubesi	Barınaklar Blv. 176/A, Muratpaşa	3079123	3685824	12	9
+Garanti BBVA Aksu Şubesi	İsmaıl Ogan Cd No:4, Aksu	3084603	3694841	12	9
+Garanti BBVA Alanya Şubesi	Atatürk Blv. No: 78-A, Alanya	3199192	3654565	12	9
+Garanti BBVA Mezitli Şubesi	Menderes Mah. Gazi Mustafa Kemal Bulv. C Blok No: 2 D: 17, Mezitli	3452761	3674723	12	9
+Garanti BBVA Manavgat Şubesi	Antalya Cd. No: 51, Manavgat	3143874	3678601	12	9
+Garanti BBVA Gaziemir Çarşı	Prof. Dr. Türkan Saylan Cd. No: 51/A, Gaziemir	2713072	3832203	12	9
+Garanti BBVA Şirinyer Şubesi	Menderes Cd. No: 286/C, Buca	2714925	3839303	12	9
+Garanti Bank Buca Branch	Çevik Bir Meydanı, 255. Sk. No: 3/A, Buca	2716900	3838329	12	9
+Garanti BBVA Tarsus Çarşı	İsmet Paşa Bulvarı 11A, Tarsus	3489497	3691622	12	9
+Garanti BBVA Mavişehir Branch	Caher Dudayev Blv 70/A, Karşıyaka	2708395	3847224	12	9
+Garanti BBVA Çan Şubesi	Çanakkale Cd. No: 30	2704963	4002974	12	9
+Garanti BBVA Güllük Şubesi	Güllük Hermiyas Cad No: 15/A, Milas	2759732	3723743	12	9
+Garanti BBVA Yesilkoy Subesi	İstasyon Cd. No: 28, Bakırköy	2882317	4095962	12	9
+Garanti BBVA Mustafakemalpasa Subesi	Bursa Caddesi 94, Mustafakemalpaşa	2840718	4003812	12	9
+Garanti BBVA Heykel Bursa	Atatürk Cd. No:49/A, Osmangazi	2906438	4018318	12	9
+Garanti BBVA Selamicesme Subesi	Bağdat Cad. No:153/A, Kadıköy	2905010	4097634	12	9
+Garanti BBVA Buttim Şubesi	İstanbul Cd No:391 D:8, Osmangazi	2906257	4023679	12	9
+Garanti BBVA Buyukcekmece Subesi	4. Bahçe Sk. No:9, Büyükçekmece	2858280	4102193	12	9
+Garanti Bank Bahcesehir Subesi	Süzer Blv. No:7, Başakşehir	2868747	4106231	12	9
+Garanti BBVA Atrium Şubesi	Ataköy 7-8-9-10. Kısım Mh. Karanfil Sk, Ataköy Blv. Atrium Alışveriş, Bakırköy	2884595	4098861	12	9
+Garanti BBVA Florya Şubesi	Florya Cd. No: 88, Bakırköy	2879694	4098611	12	9
+Garanti BBVA Masko Şubesi	Masko Sokak No:1 İç Kapı No:1, Başakşehir	2879171	4106509	12	9
+Garanti BBVA Mimaroba Şubesi	Mustafa Kemal Blv. No: 22, Büyükçekmece	2853905	4100673	12	9
+Garanti BBVA Tekstilkent Şubesi	Oruçreis Mah. Tekstilkent Cad. Tekstilkent Çarşı No: 10/T, Esenler	2886593	4106676	12	9
+Garanti BBVA Lüleburgaz Şubesi	Turgutbey Caddesi 14, Lüleburgaz	2735229	4140799	12	9
+Garanti Tümsan İkitelli Şubesi	Hürriyet Bulvarı 21, Başakşehir	2879314	4109829	12	9
+Garanti Bank Hadimkoy Subesi	Avrupa Otoyolu Hadımköy Bağlantısı No:194, Esenyurt	2862529	4107823	12	9
+Garanti BBVA Bahçelievler Şubesi	Bahçelievler Mah. İzzettin Çalışlar Cad, Hanımeli Sk. No: 2	2887067	4100569	12	9
+Garanti BBVA Yusufpasa Subesi	Turgut Özal Millet Cd. 19/A, Fatih	2894607	4100993	12	9
+Garanti BBVA Fatih Şubesi	Fevzipaşa Caddesi 64, Fatih	2894567	4102161	12	9
+Garanti BBVA Laleli Şubesi	Ordu Cd. No:35/B, Fatih	2895957	4100937	12	9
+Garanti Bankası Çemberlitaş Şubesi	Yeniçeriler Cd. No:35, Fatih	2896876	4100854	12	9
+Garanti BBVA Bahcekapi Subesi	Büyük Postane Cd. No:19/A, Fatih	2897300	4101506	12	9
+Garanti BBVA Kuyubaşı Şubesi	Fahrettin Kerim Gökay Cd No:128A, Kadıköy	2905453	4098444	12	9
+Garanti BBVA Moda Şubesi	Moda Cd. No:174/A, Kadıköy	2902290	4098180	12	9
+Garanti BBVA Baglarbasi Subesi	Kısıklı Cd. No:5A, Üsküdar	2903844	4102372	12	9
+Garanti BBVA Galatasaray Şubesi	İstiklal Cd. No:115/A, Beyoğlu	2898027	4103466	12	9
+Garanti BBVA Koşuyolu Branch	Koşuyolu Cd. No:59, Kadıköy	2903683	4100906	12	9
+Garanti BBVA Yukarı Acıbadem	Acıbadem Cd. No:178/A, Üsküdar	2905090	4100928	12	9
+Garanti BBVA Bomonti Subesi	Gökkuşağı Sokak 15B, Şişli	2898114	4105659	12	9
+Garanti BBVA Esenler Subesi	Atışalanı Cd. No:24, Esenler	2888230	4103898	12	9
+Garanti BBVA Topçular Şubesi	Rami Kışla Cd. No: 19 D:F, Eyüpsultan	2892160	4103934	12	9
+Garanti BBVA Kağıthane Şubesi	Sadabad Cd. No:16, Kağıthane	2897242	4108038	12	9
+Garanti BBVA Valikonagi Subesi	Vali konaği St 78/A, Şişli	2899434	4105407	12	9
+Garanti BBVA Esentepe Subesi	Yıldız Posta Cd. No: 52, Beşiktaş	2901046	4106365	12	9
+Garanti BBVA Gültepe Şubesi	Talatpaşa Cd. 78/A, Kağıthane	2900238	4107877	12	9
+Garanti BBVA Burdur Şubesi	Halk Pazarı Cd. No: 12, Burdur	3028659	3771962	12	9
+Garanti BBVA Maslak Şubesi	Büyükdere Cd. No:245, Sarıyer	2902479	4111155	12	9
+Garanti BBVA Etiler Şubesi	Nisbetiye Cd No:93, Beşiktaş	2903431	4108073	12	9
+Garanti Beyşehir Sube Paramatigi	Antalya Cd No:22, Beyşehir	3172559	3767859	12	9
+Garanti Bank Yeniköy Şubesi	Köybaşı Cd. No: 116/A, Sarıyer	2906749	4111887	12	9
+Garanti BBVA Isparta Şubesi	6 Mart Atatürk Cd Halı Sarayı B Blok No: 2/B İç Kapı No: 2, Isparta	3055382	3776630	12	9
+Garanti BBVA Selçuklu Şubesi	Şeyh Şamil Mah. Doç. Dr. Halil Ürün Cad. Turkuaz İş Merkezi, No: 21/F, Selçuklu	3249977	3794795	12	9
+Garanti Bank Nalçacı Şubesi	Ahmet Hilmi Nalçacı Cd. No: 118, Selçuklu	3249764	3789185	12	9
+Garanti BBVA Afyonkarahisar Şubesi	Garanti Bank Sitesi, 2. Dumlupınar Cad Garanti Bankası Blok No: 3, Afyonkarahisar	3053956	3875607	12	9
+Garanti BBVA Etimesgut Şubesi	İstasyon Cad. No:17/A, Etimesgut	3266616	3994813	12	9
+Garanti BBVA Aksaray Şubesi	603. Sk. No: 1, Aksaray	3402454	3837124	12	4
+Garanti BBVA Yuregir Subesi	Karataş Blv. No: 1/D, Yüreğir	3533794	3698612	12	9
+Garanti BBVA Cemalpaşa Şubesi	Bülent Angın Blv. No: 2/B, Seyhan	3532171	3701645	12	9
+Garanti BBVA Emek Şubesi	Bişkek Cd. No:197 Zemin Kat D:1, Çankaya	3281758	3991890	12	9
+Garanti Bank Branch Ovecler	1042. Cad No:55, Çankaya	3282896	3988607	12	9
+Garanti Bankası Kayseri Şubesi	Sivas Blv. No:126/A, Melikgazi	3551876	3873003	12	9
+Garanti BBVA Küçükesat Şubesi	Barbaros Mah. Esat Cad. No: 70 D: 1-A, Çankaya	3286369	3990925	12	9
+Garanti BBVA Kestel Şubesi	Gazi Cd. No: 3 D:B, Kestel	2921213	4019783	12	9
+Garanti BBVA Yalova Çarşı	Cumhuriyet Cd. No: 50, Yalova	2927061	4065625	12	9
+Garanti Bank Kurtköy Şubesi	Ankara Cd. No: 330/A, Pendik	2928586	4090555	12	9
+Garanti Bank Branch Darica	İstasyon Cd. No:443, Darıca	2940305	4077573	12	9
+Garanti BBVA İnegöl Şubesi	İstiklal Cd. No:5, İnegöl	2950919	4008009	12	9
+Garanti BBVA İnegöl Çarşı	Nuri Doğrul Caddesi 66, İnegöl	2951448	4007973	12	9
+Garanti BBVA Cebeci Şubesi	Cemal Gürsel Cad. No:67, Çankaya	3287429	3993054	12	9
+Garanti BBVA Körfez Şubesi	Cahit Zarifoğlu Caddesi 41, Körfez	2978958	4076047	12	9
+Garanti Ethem Efendi Şube	Ethemefendi Cad. No: 109, Kadıköy	2907594	4097621	12	9
+Garanti BBVA Sahrayıcedit Şubesi	Atatürk Cd. No:31, Kadıköy	2908372	4098144	12	9
+Garanti BBVA Altintepe Subesi	Bağdat Cad. No:80B, Maltepe	2910359	4095037	12	9
+Garanti BBVA Natoyolu Şubesi	Goncalar Sk. No:1/A, Üsküdar	2907674	4105025	12	9
+Garanti BBVA Kavacık Şubesi	Cumhuriyet Cd. No: 20, Beykoz	2909929	4109494	12	9
+Garanti BBVA Şerifali Şubesi	Tavukçuyolu Cd No: 126/B, Ümraniye	2913897	4100977	12	9
+Garanti BBVA Sultanbeyli Çarşı	Bosna Blv. No: 7/A, Sultanbeyli	2926200	4096961	12	9
+Garanti BBVA Sultanbeyli Şubesi	Ersoy Mah, Atatürk Cd. No:76-82/B, Sultanbeyli	2927067	4096755	12	9
+Garanti BBVA Sarıgazi Şubesi	Ankara Cd No:23, Sancaktepe	2920854	4101197	12	9
+Garanti BBVA Sapanca Şubesi	Vehbi Bey Cd. No:5-1, Sapanca	3026688	4069204	12	9
+Garanti BBVA Des Şubesi	Des Industrial Site, 1. Cd A Blok No:1, Ümraniye	2918078	4100101	12	9
+Garanti BBVA Yenimahalle Subesi	Ragıp Tüzün Cd. No: 129, Yenimahalle	3281029	3996608	12	9
+Garanti BBVA Hüseyingazi Şubesi	Bostancık Cd. 334/C-D-E, Mamak	3294829	3996571	12	9
+Garanti BBVA Pursaklar Şubesi	Sun Sk. No: 33/A B-C-D, Pursaklar	3290215	4003550	12	9
+Garanti BBVA Cekmekoy Subesi	Muhsin Yazıcıoğlu Cd. No: 48/A, Çekmeköy	2919222	4101411	12	9
+Garanti BBVA Karasu Şubesi	Mevlana Cd. No: 44, Karasu	3069126	4109311	12	9
+Garanti BBVA Bekirpaşa Branch	Garanti Bankası Site, Turan Güneş Cd. No:212 İç Kapı No:2, İzmit	2994793	4077059	12	9
+Garanti BBVA Devrek Şubesi	Vedat Ali Özkan Cd. No: 41, Devrek	3195546	4121723	12	9
+Garanti BBVA Düzce Şubesi	İstanbul Cd. No:3/A, Düzce	3116160	4083881	12	9
+Garanti BBVA Atakum Şubesi	Atatürk Bl. No:257E, Atakum	3628065	4133344	12	9
+Garanti BBVA Merzifon Subesi	Cumhuriyet Cd. No: 38/A, Merzifon	3546474	4087067	12	9
+Garanti BBVA Suburcu Şubesi	Suburcu Cd. No: 9 İç Kapı No: 1, Şahinbey	3738082	3706327	12	9
+Garanti BBVA Gaziantep Şubesi	Korutürk Cd. No: 110/A, Şehitkamil	3738079	3707801	12	9
+Garanti BBVA Sinop Şubesi	Sakarya Cd. No: 48, Sinop	3514650	4202599	12	9
+Garanti BBVA Mumhane Şubesi	Kahramanmaraş Cd. No: 74 A, Ortahisar	3972218	4100654	12	9
+Garanti BBVA Akçaabat Şubesi	İnönü Cd. No: 44, Akçaabat	3956984	4102177	12	9
+Garanti BBVA Fatsa Şubesi	Hacı, Hulusi Baba Cd. No: 31/A, Fatsa	3749833	4103014	12	9
+Garanti BBVA Ardeşen Şubesi	Atatürk Cd. No:180/1, Ardeşen	4098857	4119197	12	9
+Garanti BBVA Siirt Şubesi	Hazreti, Fakirullah Cd. No:19D, Siirt	4194307	3792825	12	9
+Garanti Bank Erzurum Subesi	Gürcükapı Cd. No:65, Yakutiye	4127440	3991096	12	9
+Garanti BBVA Ağrı Şubesi	Hanibaba Blv. No:2, Ağrı	4305167	3971898	12	9
+Garanti BBVA Iğdır Şubesi	İbrahim Bozyel Caddesi 122, Iğdır	4404423	3992225	12	9
+Garanti BBVA Hopa Şubesi	Turgay Ciner Cd. No:110, Hopa	4142048	4139475	12	9
+Garanti BBVA Kars Şubesi	Kazımpaşa Cad No: 65, Kars	4309470	4060880	12	9
+Garanti BBVA Akdeniz Sanayi Subesi	Şafak Mah. 5009. Sok, 5037. Sk. No: 108, Kepez	3063953	3692266	12	9
+Garanti BBVA Antalya Ticari Şubesi	Tarım Mah. Aspendos Bulv. B Blok No: 84/A, Muratpaşa	3074320	3688939	12	9
+Garanti BBVA Alanya Sanayi Şubesi	Keykubat Blv. No:222, Alanya	3202556	3654474	12	9
+Garanti BBVA Manavgat Sanayi Şubesi	Zübeyde Hanım Cd. No: 78/A, Manavgat	3146101	3677937	12	9
+Garanti BBVA Izmir Ticari Subesi	Fevzi Paşa Blv No:1, Konak	2713155	3842264	12	9
+Garanti BBVA Alsancak Liman Subesi	Atatürk Caddesi 432, Konak	2714726	3843908	12	9
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+Garanti BBVA Manisa Sanayi Şubesi	Bahri Sarıtepe Cd. No: 69 / A, Yunusemre	2738198	3861497	12	9
+Garanti BBVA ATM - Simav Şubesi	Kışla Cd No: 30/2, Simav	2897839	3908994	13	9
+Garanti BBVA Eski Garaj Şubesi	Kıbrıs Şehitleri Cd. No:58/6, Osmangazi	2906271	4019537	12	9
+Garanti BBVA Beşevler Konak Şubesi	Beşevler Cd. 69/B, Nilüfer	2897925	4020622	12	9
+Garanti BBVA Parseller Avcilar Subesi	Firuzköy Blv. No: 95/A, Avcılar	2871101	4100164	12	9
+Garanti BBVA Beykent Ticari Şubesi	Gürpınar Yolu Cd No:6, Büyükçekmece	2862770	4101799	12	9
+Garanti BBVA Beylikdüzü Meydan Şubesi	Atatürk Blv. 3/C, Beylikdüzü	2864278	4101172	12	9
+Garanti Bank Central Cad. Branch	Halkalı Cd No: 157/A, Küçükçekmece	2879786	4100411	12	9
+Garanti BBVA Siteler İkitelli Şubesi	kitelli OSB Mah, Süleyman Demirel Cd. No: 1/C, Başakşehir	2879433	4108047	12	9
+Garanti BBVA Incirli Bakirkoy Subesi	İncirli Cd. 50/A, Bakırköy	2887240	4098746	12	9
+Garanti Bankasi Topkapi Maltepe Subesi	İbrahimağa Caddesi 1, Bayrampaşa	2891609	4103069	12	9
+Garanti Kurtulus Sube-2 Paramatik	Kurtuluş Cd. 17/A, Şişli	2898381	4105176	12	9
+Garanti Bank Gazi Mahallesi Şubesi	İsmet Paşa Cd. No:9, Sultangazi	2889904	4109996	12	9
+Western Union - Garanti Gokturk Kemerburgaz	Istanbul Cad No30 A Blok Gokturk, Eyup, Istanbul, Istanbul, Tr, Eyüpsultan	2888515	4117788		9
+Garanti BBVA Mecidiyekoy Meydan Subesi	Doğuşhan, Büyükdere Cd. No: 42, Şişli	2899474	4106534	12	9
+Garanti BBVA Denizli Sanayi Subesi	Garanti Bankası Sitesi Garanti Bankası Apartmanı, İzmir Blv. No: 181, Merkezefendi	2907961	3779615	12	9
+Garanti BBVA Isparta Sanayi Şubesi	3236. Sokak, Isparta	3055375	3777621	12	9
+Garanti BBVA Eskişehir Sanayi Şubesi	1. Cd. Teksan Sanayi Sitesi No: 64/D, Odunpazarı	3062712	3973946	12	9
+Garanti BBVA Cetin Emec Subesi	Ceyhun Atuf Kansu Cd. No:116/C, Çankaya	3281643	3989190	12	9
+Garanti BBVA Bahçelievler Ankara Şubesi	Aşkabat Caddesi 62, Çankaya	3282724	3991910	12	9
+Garanti BBVA Maltepe Ankara Subesi	Gazi Mustafa Kemal Blv. No:58/A, Çankaya	3284643	3992874	12	9
+Garanti Bank Anafartalar Cad. Subesi	Hacı Bayram Mah, Anafartalar Cd No: 17, Altındağ	3285768	3994187	12	9
+Garanti BBVA Vişne Cad. Şubesi	Vişne Cd. No: 144/1, Yıldırım	2910247	4019572	12	9
+Garanti BBVA Oto Sanayi Sitesi	E3 Sk. No:13 D:15, Yıldırım	2916243	4019382	12	4
+Garanti BBVA Gaziosmanpaşa Ankara Şubesi	Uğur Mumcu Cd. No: 42, Çankaya	3287453	3989191	12	9
+Garanti BBVA Aydinliyolu Pendik Subesi	Aydınlı Yolu Cd No:3, Pendik	2923505	4088258	12	9
+Garanti Bankasi Birlik Mahallesi Subesi	448. Cd. No:75/A, Çankaya	3287907	3987770	12	4
+Garanti E-5 Bostanci Sube Paramatik	Değirmen Yolu Cd. 21/A, Ataşehir	2910839	4096247	12	9
+Garanti BBVA Gebze Ticari Şubesi	Gebze OSB Mah. 1600 Sok. Kat:2 No:1601/11, Gebze Organize Sanayi	2942507	4084709	12	9
+Garanti BBVA Kavacik Carsi Subesi	Fatih Sultan Mehmet Cd. No: 26/A, Beykoz	2909033	4109356	12	9
+Garanti BBVA Dudullu Çarşı Şubesi	Alemdağ Cd No: 838/A, Ümraniye	2916401	4101604	12	9
+Garanti BBVA Ostim Bulvar Subesi	Yüzüncü Yıl Bulv No: 2, Yenimahalle	3274765	3996524	12	9
+Garanti Bank Branch Kecioren Sanitarium	Sanatoryum Cd. No: 93/A, Keçiören	3285988	3997997	12	9
+Garanti BBVA Malatya Beydağı Şubesi	Bulv No: 53/B, Yeşilyurt	3827113	3834369	12	9
+Manavgat Oto Ekspertiz Garantili Arabam ve Aksesuar	Çetin Emeç Cd. No:10, Manavgat	3143180	3678544	27	9
+Garanti BBVA Ege Serbest Bölge Şubesi	Yalçın Yolu Sk, Gaziemir	2712641	3833601	12	9
+Garanti BBVA 1. Sanayi Sitesi Şubesi	2822. Sk. 1.sanayi Sitesi D: 91, Konak	2717445	3843119	12	9
+Garanti Emlak Konut Şube-2 Paramatiği	Salih Omurtak Cd. No: 164/A, Çorlu	2780563	4115864	12	9
+Garanti BBVA Levent Ozel Bankacilik Subesi	Büyükdere Cd. No:199, Şişli	2900949	4108043	12	9
+Garanti BBVA Antalya Organize Sanayi Şubesi	Aosb1Kısım Mah. Atatürk Bulv. Antalya OSB Alışveriş Merkezi No: 18, Döşemealtı	3061362	3707965	12	9
+Garanti BBVA Saltak Cad. Denizli Şubesi	Saltak Cd. No: 77/A, Merkezefendi	2908232	3777839	12	9
+Garanti Pension South Aegean Regional Office	Enverpaşa Cd. No:28, Merkezefendi	2908430	3778254	12	9
+Garanti	Atatürk Cd. No:28, Muratpaşa	3070823	3688605	12	9
+Garanti Bbva	Avni Arbaş Sk. No: 2, Foça	2675402	3866671	12	9
+Garanti Bbva	Kuvayi Milliye Cd. No:30/A, Akdeniz	3462807	3679969	12	9
+Garanti BBVA	Mahallesi, Kuvayi Milliye Cd. No:220, Toroslar	3461530	3681631	12	9
+Garanti Bbva	İnönü Caddesi 582A, Konak	2708072	3839388	12	9
+Garanti Bbva	Mithatpaşa Cd. No:115, Salihli	2813674	3848534	12	9
+Garanti Bbva	Cumhuriyet Cd. No: 4/F, Menteşe	2836478	3721361	12	9
+Garanti Bbva	Tak-ı Zafer Cd. The Marmara Blok No: 3 C, Beyoğlu	2898595	4103663	12	9
+Garanti Bbva	Hakimiyeti Milliye Cd. No: 52, Üsküdar	2901531	4102327	12	9
+Garanti Bbva	Hürriyet Mah, Dr. Cemil Bengü Cd. No: 2, Kağıthane	2898283	4106951	12	9
+Garanti BBVA	Oxxo, Nisbetiye Caddesi 54, Beşiktaş	2902757	4107719	12	9
+Garanti Bbva	Ziyapaşa Blv. No: 103, Seyhan	3532351	3698877	12	9
+Garanti BBVA	Meltem Sk. No: 45A, Sincan	3258387	3996318	12	9
+Garanti Bbva	Atatürk Blv. No: 53/A, Talas	3555006	3869305	12	9
+Garanti Bbva	Atatürk Bulvarı 86, Çankaya	3285384	3992229	12	9
+Garanti BBVA	Atatürk Cd. No:9, Kırşehir	3416096	3914393	12	9
+Garanti BBVA	Osman Kavuncu Blv. NO:46, Kocasinan	3547577	3872246	12	9
+Garanti Bbva	Latife Hanım Sk. No:6A, Pendik	2924214	4088628	12	9
+Garanti BBVA	Fatih Cd. No:115, Çayırova	2937277	4082518	12	9
+Garanti Bbva	Osmangazi Cd No:165/A, Sancaktepe	2923052	4098455	12	9
+Garanti Bbva	Gazi Muhtar Paşa Blv. No:48, Şehitkamil	3736690	3707539	12	9
+Garanti Bbva	Kıbrıs Cd. Ender İş Merkezi No: 3 Y, Şehitkamil	3737244	3706993	12	9
+Garanti BBVA	Atatürk Caddesi 9/a, Bulancak	3823198	4093849	12	9
+Garanti BBVA	Urfa Bulv Mega Konutları, Bağlar	4017704	3792828	12	9
+Garanti BBVA	Kazım Karabekir Blv. No:86-C, İpekyolu	4338439	3849993	12	9
+Garanti Bankasi	Siteler Mah. 159. Cad, Sanayi Sitesi No: 5, Akdeniz	3464743	3681490	12	9
+Garanti Bankası	Cumhuriyet Mahallesi Cumhuriyet Bulvarı No: 38 / A-B-C-D Akçay, BALIKESİR	2692579	3958756	12	9
+Garanti Bankası	Yılmaz Akpınar Blv. No:10, Edremit	2701975	3959223	12	9
+Garanti Bankası	Yahya Kemal Beyatlı Cd. 35/B, Küçükçekmece	2878159	4099229	12	9
+Garanti Bankası	Mevlana Cd. No:12-14B, Zeytinburnu	2890433	4100444	12	9
+Garanti Bankası	Kuloğlu Mahallesi Sıraselviler Caddesi No:68/B, İSTANBUL	2898300	4103203	12	9
+Garanti Bankası	Fatih Sultan Caddesi 19A, Beyoğlu	2895857	4104504	12	9
+Garanti Bankası	İbrahim Ağa Mahallesi Cumhuriyet Caddesi No: 18, KAYSERİ	3549220	3838759	12	9
+Garanti Bankası	Atatürk Bulvarı 12, Altındağ	3285416	3993773	12	9
+Garanti Bankası	Suadiye Mahallesi Bağdat Caddesi No:457/A, İSTANBUL	2908445	4095874	12	9
+Garanti Bankasi	Buhara Bulvarı No:195/D, Battalgazi	3830791	3835069	12	9
+Garanti Bank	Gödene Cd. No: 20/A, Kumluca	3028625	3636816	12	9
+Garanti Bank	Metin Kasapoğlu Cd. B Blok No:26, Muratpaşa	3071951	3687057	12	9
+Garanti Bank	Güneş Mah. Altınova Cad. Toptancı Hal Sitesi, Toptancı Hal Sitesi, Kepez	3074511	3692246	12	9
+Garanti Bank	İstiklal Mah. Prof. Dr. Türkan Saylan Cad, 511. Sk. No:2, İncirliova	2772266	3785338	12	9
+Garanti Bank	Anafartalar Cd. No:5A, Karesi	2788087	3964709	12	9
+Garanti Bank	Altıparmak Cd. No:86, Osmangazi	2905043	4019064	12	9
+Garanti Bank	Fatih Sultan Mehmet Blv. No:54 D:C, Nilüfer	2897900	4022372	12	9
+Garanti Bank	Güven Sk. No:28/A, Çerkezköy	2799870	4128912	12	9
+Garanti Bank	Kemeraltı Cd. 24/A, Beyoğlu	2897680	4102463	12	9
+Garanti Bank	Atatürk Cd. No: 23/A, Eyüpsultan	2894683	4107696	12	9
+Garanti Bank	Nato Cd. No:40A, Kağıthane	2899915	4109996	12	9
+Garanti Bank	Fatih Cd. No: 65/A, İstanbul	2900472	4109396	12	9
+Garanti Bank	Atatürk Blv. No: 22/A, Karaman	3321524	3718173	12	9
+Garanti Bank	Bilkent Blv. Bilkent Plaza A3 Blok No: 1, Çankaya	3275605	3988251	12	9
+Garanti Bank	OSB Girişi, Osman Kavuncu Blv. No:605, Melikgazi	3537107	3875532	12	9
+Garanti Bank	669. Sk. No: 1, Mamak	3291275	3991571	12	4
+Garanti Bank	Alemdağ Cd No: 16/B, Ümraniye	2908727	4102406	12	9
+Garanti Bank	Adapazarı, Mustafa Ocak Sk. 8/A, Kahramankazan	3268001	4020451	12	9
+Garanti Bank	Atatürk Blv. No:12, Nizip	3779030	3700982	12	9
+Garanti Bank	Atatürk Mah. Ali Kemali Cad. D Plaza No: 2 D: 4, Erzincan	3949529	3974686	12	9
+Garanti Sitesi	"Üsküdar, O1-o2 Çamlıca Bağlantısı, Ünalan"	2907330	4100494	4	9
+Garanti Yatırım	Demirkent Sokak 1, Beşiktaş	2903333	4108613		9
+Garanti Akademi	Meşrutiyet Caddesi Kök İşhanı, No:2 Kat:9, Çankaya	3285460	3991742	10	9
+Garanti Motosiklet	Çınar Sk. No:6, Çorum	3495065	4055551	33	9
+Garanti BBVA ATM	Kulekapı Caddesi 11, Edirne	2655219	4167670	12	9
+Garanti BBVA ATM	Girne Bulvarı 170A, Karşıyaka	2710914	3846511	12	9
+Garanti BBVA ATM	Milli Kuvvetler Caddesi 23, Karesi	2788266	3964788	12	9
+Garanti BBVA ATM	Kuveyttürk-Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi 25, Küçükçekmece	2878159	4099229	12	9
+Garanti BBVA ATM	Koçman Cd. No:12, Bağcılar	2882425	4103193	12	9
+Garanti BBVA ATM	3. Cd. No:189-190 Zemin Kat D:1, Bağcılar	2884832	4106207	13	9
+Garanti BBVA ATM	Canbazlar Cd, Kapaklı	2797544	4133076	13	9
+Garanti BBVA ATM	Kazlıçeşme Mahallesi Kennedy Cad. Novotel İbis Otel, Zeytinburnu	2890238	4098018	13	9
+Garanti BBVA ATM	58. Bulvar Caddesi 131, Zeytinburnu	2890428	4098724	12	9
+Garanti BBVA ATM	Teceddüt Sokak 27, Fatih	2895194	4100900	12	9
+Garanti BBVA ATM	Abdi İpekçi Caddesi 4, Bayrampaşa	2891204	4103519	12	9
+Garanti BBVA ATM	Rıhtım Caddesi 2A, Kadıköy	2902451	4099175	12	9
+Garanti BBVA ATM	Halaskargazi Caddesi 26-36, Şişli	2898770	4105132	12	9
+Garanti BBVA ATM	Meserburnu Cd. No: 1, Sarıyer	2905720	4116758	12	9
+Garanti BBVA ATM	Yaşar Kemal Caddesi 70A, Sincan	3256653	3995246	12	9
+Garanti BBVA ATM	Zafer Cd. No:29A, Kırıkkale	3350576	3984145	12	9
+Garanti BBVA ATM	Şehit Cüneyt Yıldız Caddesi 31-33A, Gürsu	2918804	4021670	12	9
+Garanti BBVA ATM	İsmetpaşa Caddesi 20, Gebze	2943386	4079715	12	9
+Garanti BBVA ATM	Kıbrıs Caddesi 43A, Çubuk	3302841	4023638	13	9
+Garanti BBVA ATM	Atatürk Bulvarı 69A, Adapazarı	3040257	4077463	12	9
+Garanti BBVA ATM	Menderes Cd. No:2, Karabük	3261758	4119497	12	9
+Garanti BBVA ATM	Gazi Osman Paşa Bulvarı 99A, Tokat	3655187	4032203	12	9
+Garanti Anafartalar Sube	Atatürk Cd. No:160, Çanakkale	2640800	4014008	12	9
+Garanti Kalkan Şubesi	Şehitler Caddesi 6, Kaş	2941315	3626691	12	9
+Garanti Bankası ATM	Fevzi Çakmak Cd. No:60 D:1, Osmangazi	2906067	4019164	12	9
+Garanti Şekerhane Şubesi	Şevket Tokuş Cd. No:45, Alanya	3199826	3654716	12	9
+Garanti Silifke Şubesi	Menderes Cd. No: 60, Silifke	3392542	3637665	12	9
+Garanti Mersin Şubesi	Garanti Bankası, İstiklal Cd. Blok No:23A, Akdeniz	3463118	3680065	12	9
+Garanti BBVA Güzelyalı	Göztepe Mah, Mithatpaşa Cd. A-B Apt. No: 907, Konak	2708784	3839780	12	9
+Garanti Üçyol Şubesi	Şükrü Saraçoğlu Caddesi 6, Konak	2712088	3840628	12	9
+Garanti BBVA Bozyaka	Eskiizmir Caddesi 133, Karabağlar	2712713	3839500	12	9
+Garanti Ödemiş Şubesi	Gazi Cd. 36/A, Ödemiş	2797081	3823014	12	9
+Garanti BBVA Bandırma	Atatürk Cd. No:109A, Bandırma	2797435	4035001	12	9
+Garanti Özlüce Şubesi	Yüzüncüyıl Mah. Prof. Dr. Erdal İnönü Cad. Özlüce Park AVM, No: 25 D:, Nilüfer	2890632	4022599	12	9
+Garanti BBVA Nilüfer	İhsaniye Mah. İzmir Yolu Cad. No: 112 Atalay, D:7 Sitesi, Nilüfer	2898295	4021195	12	9
+Garanti Merter Şubesi	Fatih Cd. No:43A, Güngören	2888338	4101610	12	9
+Garanti Kadıköy Şube	Söğütlüçeşme Cad. No: 41, Kadıköy	2902777	4099084	12	9
+Garanti Çemenzar Şubesi	Fahrettin Kerim Gökay Caddesi 228, Kadıköy	2906783	4098153	12	9
+Garanti Perpa Şubesi	Yüzer Havuz Sk. Perpa Ticaret Merkezi No: 1 A Blok Kat: 8 No: 689, Şişli	2897002	4106117	12	9
+Garanti Gayrettepe Şube	Villa Cd. No:11/A, Şişli	2900969	4106796	12	9
+Garanti Akatlar Şubesi	Zeytinoğlu Caddesi 55A, Beşiktaş	2902651	4108438	12	9
+Garanti Kültür Merkezi	Cengiz Topel Caddesi 2, Beşiktaş	2903902	4108604	21	9
+Garanti Bucak Şube	Cumhuriyet Cd. No: 47, Bucak	3059349	3745662	12	9
+Garanti Zekeriyaköy Şubesi	2. Cd. No:4, Sarıyer	2902289	4120856	12	4
+Garanti Bozüyük Şube	İsmet İnönü Cd. No:43/A, Bozüyük	3004064	3990595	12	9
+Garanti BBVA Köprübaşı	Arifiye Mah, Yalbı Sk. No: 12, Odunpazarı	3051854	3977515	12	9
+Garanti Şaşmaz Şubesi	Sanayi Blv. No: 7/A, Etimesgut	3271294	3994210	12	9
+Garanti BBVA Gazipaşa	Gazipaşa Blv. No: 36/B, Seyhan	3532621	3700237	12	9
+Garanti Adana Şubesi	Abidinpaşa Cd. No: 14, Seyhan	3532662	3698637	12	9
+Garanti Erciyes Şube	Kiçikapı Cd. No: 20/A, Melikgazi	3548788	3871814	12	9
+Garanti BBVA Çankaya	Hoşdere Cd. No: 216, Çankaya	3285368	3988480	12	9
+Garanti Samanpazarı Şubesi	Anafartalar Cd No:62/C, Altındağ	3285944	3993779	12	9
+Garanti Almanca Kursu	Selanik Caddesi 7, Çankaya	3285530	3992216	10	9
+Garanti Bank Branch	Alemdağ Cd No:95/A, Ümraniye	2909458	4102568	12	9
+Garanti Derince Şube	İstiklal Cd. No: 200, Derince	2982979	4075631	12	9
+Garanti BBVA Safranbolu	Adnan Menderes Blv. No:4A, Safranbolu	3268310	4124934	12	9
+Garanti BBVA Osmaniye	Atatürk Cd. No:218/B, Osmaniye	3624757	3707249	12	9
+Garanti Samsun Şubesi	Kazımpaşa Cd. No:28, İlkadım	3633340	4129296	12	9
+Garanti Şahinbey Şubesi	İnönü Cd. No: 217 B, Şahinbey	3738567	3705816	12	9
+Garanti Viranşehir Şubesi	Ceylanpınar Cad. No:60A, Viranşehir	3976119	3722809	12	9
+Garanti Giresun Şube	Eski Yağcılar Sk. No:8, Giresun	3838516	4091781	12	9
+Garanti Tatvan Şubesi	Cumhuriyet Caddesi 254, Tatvan	4228842	3849261	12	9
+Garanti BBVA Uzunköprü Şubesi	Değirmenci, Cumhuriyet Cd. 16/A, Uzunköprü	2668486	4126921	12	9
+Garanti BBVA Kaş Şubesi	Atatürk Blv. No:24A, Kaş	2963915	3620091	12	9
+Garanti BBVA Uncalı Şubesi	Uncalı Cd. No: 69/D, Konyaaltı	3062611	3688389	12	9
+Garanti BBVA Kundu Şubesi	Tesisler Cd No:315/B, Aksu	3086539	3685873	12	9
+Garanti BBVA Anamur Şubesi	Atatürk Bulvarı 6A, Anamur	3283028	3607853	12	9
+Garanti BBVA Erdemli Şubesi	Mersin - Antalya Yolu No: 31, Erdemli	3431175	3660629	12	9
+Garanti BBVA Gaziemir Şubesi	Akçay Caddesi 175B, Gaziemir	2713661	3832708	12	9
+Garanti BBVA Narlidere Subesi	Mithatpaşa Cd. No: 152B, Narlıdere	2701078	3839427	12	9
+Garanti BBVA Çiğli Şubesi	Anadolu Cd. No: 796/A D:1-2, Çiğli	2706446	3849263	12	9

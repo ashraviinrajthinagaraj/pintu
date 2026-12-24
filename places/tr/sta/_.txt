@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_58_81 3_53_77 3_53_79 3_52_80 3_51_80 3_53_78 3_52_79 3_53_81 3_56_73 3_55_73 3_61_73 3_58_72 3_57_73 3_58_73 3_62_73 3_63_73 3_65_72 3_66_72 3_68_73 3_64_73 3_69_73 3_54_76 3_53_76 3_54_75 3_54_74 3_70_73 3_54_79 3_54_80 3_54_77 3_54_78 3_54_81 3_55_75 3_55_74 3_55_77 3_55_76 3_56_75 3_56_74 3_57_76 3_55_79 3_57_80 3_57_81 3_56_79 3_58_80 3_55_81 3_57_75 3_58_75 3_56_80 3_57_82 3_55_82 3_53_82 3_54_82 3_56_82 3_58_82 3_58_74 3_59_74 3_64_75 3_61_75 3_65_75 3_60_74 3_58_77 3_60_76 3_59_79 3_62_77 3_61_79 3_60_79 3_61_77 3_62_78 3_60_78 3_64_78 3_64_79 3_60_77 3_64_76 3_65_79 3_66_74 3_65_74 3_69_74 3_70_74 3_65_77 3_67_76 3_69_75 3_68_76 3_68_75 3_69_77 3_70_77 3_71_74 3_71_73 3_66_78 3_70_79 3_68_78 3_66_79 3_67_79 3_69_79 3_59_80 3_59_81 3_59_82 3_60_81 3_65_80 3_63_80 3_62_81 3_63_81 3_67_81 3_69_81 3_71_81 3_60_82 3_62_82 3_65_82 3_64_81 3_65_81 3_63_82 3_72_73 3_67_82 3_74_73 3_72_77 3_72_74 3_72_80 3_72_81 3_72_82 3_73_80 3_71_83 3_73_74 3_73_75 3_74_74 3_74_79 3_64_83 3_75_73 3_76_76 3_76_75 3_77_74 3_79_74 3_80_75 3_78_77 3_81_74 3_79_77 3_81_75 3_82_75 3_75_81 3_76_81 3_68_83 3_69_82 3_81_77 3_78_81 3_78_80 3_79_80 3_78_82 3_79_82 3_79_81 3_80_80 3_80_81 3_81_81 3_81_82 3_82_74 3_82_79 3_84_76 3_88_79 3_82_82 3_86_81 3_86_76 3_87_74 3_85_82 3_53_83 3_64_72 3_56_76 3_54_83 3_63_78 3_59_78 3_65_76 3_71_77 3_61_81 3_73_79 3_83_75 3_72_72 3_55_80 3_61_74 3_78_79 3_60_73 3_70_78 3_79_76 3_88_75 3_84_74 3_60_75 3_63_76 3_52_81 3_52_83 3_55_78 3_59_72 3_59_73 3_60_72 3_62_74 3_61_72 3_70_84 3_67_72 3_66_73 3_68_72 3_75_74 3_87_75 3_54_73 3_83_76 3_69_80 3_75_75 3_77_73 3_83_77 3_74_76 3_59_77 3_57_74 3_57_77 3_56_77 3_57_78 3_58_76 3_56_78 3_57_79 3_83_82 3_73_81 3_66_75 3_59_76 3_62_75 3_63_74 3_63_75 3_64_74 3_59_75 3_58_79 3_62_76 3_77_82 3_67_75 3_69_83 3_69_76 3_70_76 3_70_75 3_67_78 3_68_79 3_60_80 3_61_80 3_62_80 3_64_80 3_73_82 3_66_80 3_68_81 3_61_82 3_64_82 3_66_81 3_66_82 3_68_82 3_70_82 3_70_80 3_71_80 3_71_72 3_72_71 3_73_72 3_73_73 3_72_78 3_72_83 3_73_76 3_70_81 3_74_81 3_74_82 3_76_73 3_76_78 3_77_75 3_77_76 3_79_75 3_78_75 3_80_74 3_79_78 3_79_79 3_80_77 3_75_79 3_75_80 3_67_83 3_66_83 3_65_83 3_70_83 3_77_81 3_75_82 3_76_80 3_82_77 3_84_77 3_84_75 3_84_80 3_87_77 3_86_78 3_86_79 3_86_80 3_89_74 3_86_77 3_88_74
+Starbucks	Tokoglu Mah, 11048.sokak NO:4A, Çeşme	2637527	3828647	2	9
+Starbucks	5003. Sk No: 46, Çeşme	2635512	3830681	2	4
+Starbucks	Musalla Mah. Cesme	2630283	3832004	2	9
+Starbucks	Izmir Cesme Caddesi Yenikent Mahallesi, Urla	2677062	3833578	2	9
+Starbucks	Kayserili Ahmet Pasa Cad. Kordonboyu No:32 Akol Hotel, Çanakkale	2640685	4015244	2	9
+Starbucks	Barbaros Mah Troya Cad No:2, Çanakkale	2641057	4012790	2	9
+Starbucks	Ataturk Caddesi No207, Çanakkale	2641038	4012352	2	9
+Starbucks	150 Evler, Ataturk Blv., 10400 Ayvalik/Balikesir Balikesir	2669905	3933183	2	9
+Starbucks	Istasyon Talat Pasa Cd No 23 Merkez Edirne	2658651	4165530	2	9
+Starbucks	Talat Pasa Caddesi No 22/A Edirne Merkez	2658102	4166095	2	9
+Starbucks	Abdurrahman Mah. Talat Pasa Cad. Erasta Avm Edirne Merkez	2657085	4166655	2	9
+Starbucks	Barbaros Street No.249 Marmaris	2827655	3685322	2	9
+Starbucks	Arapsuyu Mahallesi Akdeniz Bulv Kent Meydanı No:176, Konyaaltı	3063759	3686200	2	9
+Starbucks	Meltem Mah 100 Yil Bulv Migros Alisveris Merkezi No: 155/C K: 2 D:, Antalya	3065974	3688299	2	9
+Starbucks	Hurriyet Cad. Kultur Mah, Kepez	3065482	3690075	2	9
+Starbucks	Akdeniz Universitesi Caddesi Arapsuyu Mahallesi Casamax Mahallesi, Konyaaltı	3063848	3688945	2	9
+Starbucks	Fabrikalar Mah. Dumlupinar Cad. ErastaPark No: 49 K: 1 D: 77-78, Kepez	3066426	3690689	2	9
+Starbucks	Fabrikalar Mah Namik Kemal Bulvari No:9 Kepez	3067803	3691003	2	9
+Starbucks	Dispanser Caddesi Fethiye	2911315	3662349	2	9
+Starbucks	Tuzla Mustafa Kemal Blv No 4 48300 Fethiye Mugla	2912564	3662455	2	9
+Starbucks	Erasta Fethiye AVM, Ölüdeniz Cd. No:14	2913197	3662293	2	9
+Starbucks	Gursu Mahalesi 355 Sokak, Konyaaltı	3062370	3686491	2	9
+Starbucks	Liman Mah Ataturk Boulevard NO.2 Konyaalti Antalya	3061698	3685167	2	9
+Starbucks	8. Sk. No:2, Konyaaltı	3062368	3685180	2	4
+Starbucks	Ataturk Cd No 515 1, Serik	3100488	3687698	2	9
+Starbucks	Tahil Pazari Mah Kazim Ozalp Cad Markantalya No:88 K:Zemin D:48, Muratpaşa	3070328	3689291	2	9
+Starbucks	İsmet Gökşen Cd. No:10/A, Muratpaşa	3072850	3686391	2	9
+Starbucks	Fener Mah. Tekelioglu Cad. S'hemall Alisveris Merk. No:3 K:Giris D:45, Muratpaşa	3074646	3685677	2	9
+Starbucks	Fener Mah. Tekelioglu Cad. Terra City No:55 K:1 D:39, Muratpaşa	3075622	3685271	2	9
+Starbucks	Fener Tekelioglu Cd No:55 Muratpasa Antalya	3076136	3684773	2	9
+Starbucks	Kilicarslan Mah Ataturk Cad No 52, Muratpaşa	3070890	3688279	2	9
+Starbucks	Tarim Mah. Aspendos Bulvari, Muratpaşa	3074159	3688896	2	9
+Starbucks	Yuksekalan Ali Cetinkaya Caddesi No 35 Muratpasa Antalya Muratpasa	3071221	3688834	2	9
+Starbucks	Cagdas Sok. No 5 Altınova Sinan Mah. Kepez	3077167	3691504	2	9
+Starbucks	Sinan Mah. Antalya Alanya Yolu Deepo Outlet Center No:309 K:Zemin, Kepez	3078585	3692025	2	9
+Starbucks	Saray Mah. Guzelyali Cad. No: 30, Alanya	3198559	3654568	2	9
+Starbucks	Saray Mahallesi Ataturk Bulvari No 136, Alanya	3198396	3654787	2	9
+Starbucks	Atatürk Blv. No:7/B, Alanya	3200103	3654347	2	9
+Starbucks	Gullerpinari Mah Keykubat Caddesi No125 Wien D Blok 1 07400 Alanya	3201608	3654338	2	9
+Starbucks	Oba Mahallesi Alku Hastane Caddesi No6 Alanya Alanya	3204068	3654036	2	9
+Starbucks	Mahmutlar Mahallesi Barbaros Caddesi No44 Alanya Antalya	3209170	3649241	2	9
+Starbucks	20 Cadde, Yenişehir	3458860	3678849	2	9
+Starbucks	Guvenevler Mah. 1. Cad. Forum Mersin GF Blok No:120-133 K:Zemin D:30A, Yenişehir	3458860	3678529	2	9
+Starbucks	1328. Sk. No:8, Yenişehir	3459841	3678062	2	4
+Starbucks	Bekirler Mahallesi 1. Kumeevler Numara 44 Tasagil Manavgat Antalya	3123632	3689230	2	9
+Starbucks	Ciftlikkoy Mahallesi Universite Caddesi 43 A 43A, Yenişehir	3454058	3677296	2	9
+Starbucks	Egriçam Mah. Adnan Menderes Bulv. Mersin Marina No:33/F D:25, Yenişehir	3457105	3677160	2	9
+Starbucks	H.Okan Merzeci Boulevard Yenisehir	3455302	3676828	2	9
+Starbucks	8096. Sk Novada Manavgat Alışveriş Merkezi No:5	3142522	3678110	2	9
+Starbucks	Yeni Mahallesi Gazi Mustafa Kemal Bulvari Civanlar Plaza No: 41, Mezitli	3454180	3675739	2	9
+Starbucks	Akcay Caddesi Beyazevler Mah No: 101 Gaziemir	2713463	3833827	2	9
+Starbucks	Mithatpasa Cd. Yenikale Mahallesi, Narlidere	2700965	3839439	2	9
+Starbucks	İzmir TR, İnönü Cd. No:38, Karabağlar	2710241	3840139	2	9
+Starbucks	Bahçelerarası Mahallesi Şehit Bnb. Ali Resmi Tufan Sokak No: 3/Z74, Balçova	2706762	3839845	2	9
+Starbucks	Mithat Pasa Cad Agora Alisveris, Balçova	2705363	3839448	2	9
+Starbucks	Mithat Pasa Cad. Kipa Alisveris Merkezi No:1462 K:Zemin D:Z-39, Balçova	2704216	3839507	2	9
+Starbucks	Izmir Ekonomi Universitesi Sakarya Cad. No:156, Balçova	2704460	3838778	2	9
+Starbucks	Cetin Emec Mah Izmir Cesme Cevre Yolu Kivanc Sok Balcova	2707465	3837660	2	9
+Starbucks	767. Sok No:13/A, Güzelbahçe	2687101	3835683	2	9
+Starbucks	KUSADASI AVM, Karaova Sok Kuşadası Alışveriş Merkezi B Blok	2727854	3780979	2	9
+Starbucks	883 Sokak, Didim	2727152	3736488	2	9
+Starbucks	Gazi Mustafa Kemal Bulvari, Bodrum	2725809	3700208	2	9
+Starbucks	Marina, Merkez Mah, Çökertme Cd. Yat Limanı No: B145, Bodrum	2728780	3710397	2	9
+Starbucks	Ataturk Mah G Blok 43 Nolu Soke	2738070	3769029	2	9
+Starbucks	Merkez Mah Atat Rk Bulv Avenue Bodrum	2739991	3704620	2	9
+Starbucks	Sarnic Mevki Adnan Menderes Havalimani DT DL 096B Kodlu Alan, Gaziemir	2714886	3829140	2	9
+Starbucks	Haci Feyzullah Mah.Guvercindada Cad Scala Nouva No:19 K:Zemin, Kuşadası	2725465	3786199	2	9
+Starbucks	T Rkmen Mah Atat Rk Bulv Atınç Hotel No: 42, Kuşadası	2726142	3786303	2	9
+Starbucks	Adana Bulvari, No57 82 Evler Mahallesi, Tarsus	3490423	3692008	2	9
+Starbucks	30 Agustos Mah, 7218 Sok, No1, Menemen/Izmir	2704924	3855136	2	9
+Starbucks	Yeni Havaalani Cad. Kipa Alisveris Merkezi No:40 K:Zemin D:42, Çiğli	2705571	3848161	2	9
+Starbucks	Caher Dudayev Blv, Karşıyaka	2707535	3847349	2	9
+Starbucks	Cahar Dudayev Bul. No. 7/101 Cigli Koctas	2706616	3847768	2	9
+Starbucks	Yal Mahallesi Karsiyaka, Çiğli	2707420	3847948	2	9
+Starbucks	6523 Sk 32 A, Karşıyaka	2708236	3847900	2	4
+Starbucks	6718 Sk No68, Karşıyaka	2708831	3848635	2	4
+Starbucks	Semikler Mah. Cengiz Topel Cad, Karşıyaka	2709426	3845877	2	9
+Starbucks	Girne Bulvari Bostanli Mahallesi, Karsiyaka	2710467	3845264	2	9
+Starbucks	1732. Sokak Donanmaci Mahallesi, Karşıyaka	2711476	3845733	2	9
+Starbucks	Kemal Pasa Caddesi, Karşıyaka	2712021	3845583	2	9
+Starbucks	Ataturk Caddesi Akdeniz Mahallesi, Konak	2713032	3842271	2	9
+Starbucks	Akdeniz Mah. Cumhuriyet Boulevard NO: 126 Konak İzmir	2713321	3842720	2	9
+Starbucks	Kultur Mah Dr Mustafa Enver Bey Cd Alsancak, Konak	2713928	3843298	2	9
+Starbucks	Lale Cad Yasa Outlet AVM No: 11, Edremit	2692793	3959099	2	9
+Starbucks	Turkelli Cad. No:46 Menemen	2701460	3867865	2	9
+Starbucks	Ali Cetinkaya Bulv Ulku Apt. No:22 K:Zemin, Konak	2714161	3843470	2	9
+Starbucks	Kbris Sehitleri Street Alsancak, konak	2714390	3844095	2	9
+Starbucks	Yeşilova Mah. 4174 Sok. No:84 K:Zemin Point, Bornova	2721047	3843036	2	9
+Starbucks	Manas Bulvari Adalet Mahallesi, Bayraklı	2717691	3845454	2	9
+Starbucks	Ozan Abay Cad. Cinarli Mah. NO:8, Bayraklı	2717393	3844729	2	9
+Starbucks	Suvari Caddesi No: 45/A ?Zmir, Bornova	2721321	3846143	2	9
+Starbucks	Mevlana Mah.1730/2. Sokak No.10 Bornova	2723055	3844572	2	9
+Starbucks	Kazim Dirik Mah 372 Sok Forum Bornova	2721068	3845019	2	9
+Starbucks	Carsi Mah Dr Alimbey Cad No 36, Bodrum	2743061	3703296	2	9
+Starbucks	Tepecik Mah Neyzen Tevfik Cad No 57, Bodrum	2742605	3703642	2	9
+Starbucks	Uncubozkoy Mahallesi, 5515.Sk. No39/41, Yunusemre/Manisa	2738236	3861102	2	9
+Starbucks	Ali Rza Efendi Cd No4 Laleli Mahallesi, Merkez/Yunusemre	2739983	3861643	2	9
+Starbucks	Emin Anter Bulv. Kibris Sehitleri Cad. Bodrum Oasis Avm	2741092	3704052	2	9
+Starbucks	Riza Anter Caddesi, Bodrum	2746436	3706504	2	9
+Starbucks	23 Nisan Bulvari No117 Cumhuriyet Mahallesi, Milas	2778766	3730709	2	9
+Starbucks	Ali Ihsan Pasa Bulvari Girne Mahallesi, Efeler	2782010	3785039	2	9
+Starbucks	Ataturk Mah. Aydin Yolu Novada Outlet Soke G Blok No:216 K:Giris D:43	2742573	3776698	2	9
+Starbucks	Muğla Bodrum Yolu Üzeri No: 93, Milas	2760029	3717194	2	9
+Starbucks	Orta Mah Muze Bulvari No 1 Sanayi / Efeler Forum Aydin AVM	2786080	3784544	2	9
+Starbucks	Denizli Aydin Yolu Istiklal Mahallesi, Nazilli	2827815	3789897	2	9
+Starbucks	Mugla Bulv No16 Ula Mugla	2835538	3705157	2	9
+Starbucks	613. Sk. Seyit Ahmet Mahallesi, Akhisar	2783429	3894288	2	9
+Starbucks	Sehitler, Park Cd. No63, 45300, Salihli/Manisa Manisa	2812479	3848283	2	9
+Starbucks	Gaziosmanpaşa Mahallesi 13-334 Sokak No:4 10 Burda AVM, Altıeylül	2788292	3964438	2	9
+Starbucks	Yeni Izmir Yolu Altieylul	2789371	3961429	2	9
+Starbucks	Sakarya Mah Atat Rk Cad Gorukle Trio Yasam Merkezi No:101 D:B08, Nilüfer	2885022	4022312	2	9
+Starbucks	Istasyon Cad. Yesilkoy Bakirkoy	2882172	4095859	2	9
+Starbucks	1. Kisim Rauf Orbay Cad. Bakirkoy Sahil Yolu Galleria Alisveris Merk.	2886865	4097498	2	9
+Starbucks	1. Kisim Mah. Fisekhane Cad. Capacity Alisveris Merkezi No:7 K:1 D:36, Bakırköy	2887140	4097697	2	9
+Starbucks	Dereboyu Sk. No 45 Karesi, Altıeylül	2790044	3965287	2	9
+Starbucks	Pasaalani Mah, Gaffar Okkan Caddesi, No24, Karesi, Balikesir	2790747	3966001	2	9
+Starbucks	Ibirler Do5 10010 Karesi Balikesir	2796165	3975620	2	9
+Starbucks	Balikesir Karayolu 10.Km.Festiva Outlet Center K:Zemin, Susurluk	2814372	3984259	2	9
+Starbucks	Zambak Sokak Nilufer	2890699	4022613	2	9
+Starbucks	Ertugrul Mah Yeni Yalova Yolu 4. Km nilufer	2891815	4021277	2	9
+Starbucks	Bademli Eski Mudanya Cd No 75 16940 Mudanya Bursa	2892173	4028793	2	9
+Starbucks	Kukurtlu Mah Kukurtlu Cad Hande, Osmangazi	2903192	4020280	2	9
+Starbucks	Sehrekustu Mah Cemal Nadir Cad Zafer Plz Alisveris ve Yasam Merk, Osmangazi	2905960	4018763	2	9
+Starbucks	Kibris Sehitleri NO: 64/Z11 OSMANGAZİ/BURSA	2905992	4019634	2	9
+Starbucks	Ahmet Yesevi Mah. Balat Cad. No:2 Nilufer Bursa	2893949	4026626	2	9
+Starbucks	Ata Caddesi, Nilüfer	2895302	4021993	2	9
+Starbucks	Mudanya Yolu 9. Km. Korupark Alisveris Merkezi No:2 K:Zemin D:42, Osmangazi	2895858	4025024	2	9
+Starbucks	Barış Mahallesi Fatih Sultan Mehmet Bulvari Sümer Sokak No:1 Bursa, Nilüfer	2897636	4021297	2	9
+Starbucks	Ihsaniye Mah Fatih Sultan Mehmet Bulv Fatih Sultan Mehmet Bulv, Nilüfer	2897887	4022385	2	9
+Starbucks	Akpinar Caddesi Nilufer	2899911	4021064	2	9
+Starbucks	Goztepe Mah. Bagdat Cad. Alemdar, Kadıköy	2905705	4097317	2	9
+Starbucks	Goztepe Mah. Bagdat Cad. Alemdar, Kadıköy	2906035	4097149	2	9
+Starbucks	Erenk Y Mahallesi Iskele Sokak Hüseyin Ayaz Apartmani, Kadıköy	2906620	4096511	2	9
+Starbucks	Alasarkoy Yeni Yalova Cad. No 487 Osmangazi	2905441	4026771	2	9
+Starbucks	Izmir Asfalti Uzeri 5. Km Kayalar Mah, Merkezefendi	2905769	3781857	2	9
+Starbucks	Degirmenalti Mahallesi Yesilcay Sokak 24, Süleymanpaşa	2757672	4098885	2	9
+Starbucks	Odunluk Mah Izmir Yolu Orhaneli Kavsagi CarrefourSA K:Giris D:B05/B, Nilüfer	2899532	4021030	2	9
+Starbucks	Mihrapli Caddesi No:6/a, Nilufer	2899562	4020798	2	9
+Starbucks	Avrasya Cd. No:17C D:64 17D/65, Beylikdüzü	2866680	4097707	2	9
+Starbucks	Şenlikköy Mah. Yeşilköy Halkalı Cad. No:93 K:Zemin, Aqua Florya, Bakırköy	2879794	4096520	2	9
+Starbucks	Senlik Mah. Yesilkoy Asfalti Harman Sok. Flyinn Alisveris Yasam, Bakırköy	2880446	4097309	2	9
+Starbucks	Seyran, Bursa	2845297	4025227	2	9
+Starbucks	Kavakli Mahallesi Yesilyurt Caddesi No 17 17, Beylikdüzü	2865757	4098271	2	9
+Starbucks	Kir Sokak Beylikduzu	2865355	4100475	2	9
+Starbucks	Saadetdere Mah. 68. Sok. Torium No:50 K:4 D:263, Esenyurt	2868822	4100363	2	9
+Starbucks	Zafer Mahallesi Doğan Araslı Bulv No: 79/1 Daire: 139 - 140 City, Esenyurt	2868743	4102009	2	9
+Starbucks	Firuzkoy Bulvari Universite Mahallesi, Avclar, Avcılar	2871871	4099170	2	9
+Starbucks	Avrupa Caddesi Buyukcekmece	2862772	4101953	2	9
+Starbucks	Sanayi Mah. 1655. Sok. Akbati Alisveris ve Yasam Merkezi No: 6 K: 1, Esenyurt	2866787	4105751	2	9
+Starbucks	Cumhuriyet Mah. Cumhuriyet Cad No:3 Beylikduzu, Esenyurt	2864419	4101727	2	9
+Starbucks	Derekoy Mevkii Suzer Bulv. 3. Cad. Sehr-i Bazaar Alisveris Merk G, Başakşehir	2868624	4106289	2	9
+Starbucks	Kordonboyu Cd. No:59/A, Büyükçekmece	2859291	4101608	2	9
+Starbucks	Yesilkoy Mah. Ataturk Cad Istanbul Dunya Ticaret Merkezi K: Zemin D:, Bakırköy	2883155	4098525	2	9
+Starbucks	9. Ve 10. Kisim Istanbul Kultur Universitesi D-100 Yanyol K:-1, Bakırköy	2883225	4099129	2	9
+Starbucks	Yenibosna Merkez Mahallesi Degirmenbahce Caddesi No 34, Bahçelievler	2881716	4101067	2	9
+Starbucks	221 Sokak, Küçükçekmece	2876246	4105140	2	9
+Starbucks	D100 Guney Yan Yolu Bakirkoy, Bahçelievler	2882825	4099216	2	9
+Starbucks	Atakent Mah. Cicekli Vadi Cad. Arena Park Alisveris ve Yasam Merk No1, Küçükçekmece	2879042	4105410	2	9
+Starbucks	Yavuz Sultan Selim Blv Hilal Konaklari Site C2 Apt No 32AA, Beylikdüzü	2862531	4100974	2	9
+Starbucks	Ziya Gokalp Mah. Suleyman Demirel B Lv. Mall of Istanbul Mahmutbey, Başakşehir	2880735	4106290	2	9
+Starbucks	6. Kisim Adnan Kahveci Bulv. Atakoy Plus Alisveris Merkezi No 3 K:, Bakırköy	2885086	4097839	2	9
+Starbucks	Peyami Sefa Caddesi Mahmutbey Mahallesi, Bağcılar	2881962	4105766	2	9
+Starbucks	Mahmutbey Mah.Tasocagi Yolu No19 Gunesli Bagcilar	2881231	4105230	2	9
+Starbucks	Tasocagi Caddesi, Bağcılar	2881182	4104786	2	9
+Starbucks	Gülbahar Caddesi 96, Bağcılar	2881330	4103880	2	9
+Starbucks	Merkez Mah Turgut Ozal Bulv No:16, Küçükçekmece	2877923	4103452	2	9
+Starbucks	Halkali Caddesi, Küçükçekmece	2879153	4102090	2	9
+Starbucks	Kocman Cad. Ziyal Plaza No:54 D:3, Bağcılar	2881227	4102814	2	9
+Starbucks	Yalcin Kores Caddesi Cavdar Sokak No:1 Bagcilar	2881575	4102531	2	9
+Starbucks	Batisehir Cad. G3 blok D1 Bagcilar	2884042	4106323	2	9
+Starbucks	Trend Arena AVM, Salih Omurtak Cd. No:27-28, Çorlu	2782198	4115440	2	9
+Starbucks	Camlibel Caddesi Corlu	2784855	4115718	2	9
+Starbucks	No 26 1 Babaeski Yolu, Kırklareli	2721686	4172306	2	9
+Starbucks	İstanbul Yönü, Alipaşa Mah. Tem, Avrupa Otoyolu No: 125	2822895	4112183	2	9
+Starbucks	Avrupa Otoyolu, İstanbul	2824469	4112237	2	9
+Starbucks	G 434 Caddesi No 2 L Basaksehir Istanbul	2877938	4110398	2	9
+Starbucks	Ulubatli Hasan Caddesi No 3 Kayabasi Basaksehir Istanbul Basaksehir	2876664	4109975	2	9
+Starbucks	Hadimkoy Yolu Caddesi Alkent 2000 Mahallesi, Esenyurt	2862275	4107428	2	9
+Starbucks	Başak Giyim Koop. Sanayi Sitesi Ziya Gökalp Osb Atatürk Blv Deposite, Başakşehir	2880907	4107144	2	9
+Starbucks	Gazi Mustafa Kemalpaşa Mahallesi Narin Caddesi No: 9 Daire: 2D-2E, Çerkezköy	2800282	4129854	2	9
+Starbucks	Incirli Cad. Town Center No:11 K:Giris D:208, Bakırköy	2887237	4098328	2	9
+Starbucks	Murat Cesme Londra Asfalti No 108 Buyukcekmece, Bahçelievler	2887348	4099884	2	9
+Starbucks	Terminal Caddesi, İstanbul	2873804	4126198	2	9
+Starbucks	Mimaroba Mahallesi Ünlüsoy Caddesi Marina 24 No: 8/B - 8C, Büyükçekmece	2854462	4099905	2	9
+Starbucks	Bahadir Sok. Buyukcekmece	2854048	4099612	2	9
+Starbucks	Osmaniye Mah Cobancesme Kosuyolu Bulv Marmara Forum Alisveris Merkezi, Bakırköy	2888620	4099727	2	9
+Starbucks	Adnan Kahveci Mah. Yavuz Sultan Selim Bulvari .NO:53A Beylikduzu	2862590	4099524	2	9
+Starbucks	Kennedy Caddesi, Zeytinburnu	2890567	4098278	2	9
+Starbucks	Aksemsettin Mah Adnan Menderes Vatan Bulvari No 46 Bulvari No 46, Fatih	2894108	4101709	2	9
+Starbucks	Aksemettin Mah Adnan Menderes Vatan Bulv Historia Alis ve Yasam M., Fatih	2894504	4101420	2	9
+Starbucks	Osman Gazi Cd No 3 Topcular Mahallesi Axis Shopping Center Eyup, Eyüpsultan	2892065	4103493	2	9
+Starbucks	Yedikule Cirpici Yolu Zeytinburnu	2891197	4101825	2	9
+Starbucks	Yeniceriler Caddesi Mimar Hayrettin Mahallesi, Fatih	2896948	4100849	2	9
+Starbucks	Kadir Has Caddesi Kadir Has Üniversitesi D:D, Fatih	2895911	4102462	2	9
+Starbucks	Alemdar Mah. Divanyolu Cad. No:76/A, Fatih	2897379	4100824	2	9
+Starbucks	Acibadem Mah Fatih Cad Tepe Nautilus, Kadıköy	2903167	4100013	2	9
+Starbucks	Gazi Muhtar Pasa Sok Fahrettin Kerim Gokay Cad Feneryolu, Kadıköy	2905315	4098447	2	9
+Starbucks	Acibadem Mah. Acibadem Cad. No 98 Uskudar, Kadıköy	2903891	4099957	2	9
+Starbucks	Muhittin Ustundag Cad. Istanbul, Kadıköy	2903710	4100592	2	9
+Starbucks	General Asim Gunduz Cad, Kadıköy	2902873	4098917	2	9
+Starbucks	Muvakkıthane Caddesi 9, Kadıköy	2902339	4099049	2	9
+Starbucks	Moda Cad. Aylin Apt. No: 188/C Kadikoy	2902357	4098069	2	9
+Starbucks	Acıbadem Mah. Çeçen Sok, Akasya Avm 25/264, Üsküdar	2905425	4100077	2	9
+Starbucks	Tünel Narmanlı, İstiklal Cd. No:180, Beyoğlu	2897499	4102924	2	9
+Starbucks	Kemankeş Karamustafa Paşa Mahallesi Kemankeş Caddesi No: 40/A-2, Beyoğlu	2897958	4102403	2	9
+Starbucks	Mumhane Cad. Beyoglu	2898045	4102581	2	9
+Starbucks	Cavusdere Caddesi Mimar Sinan Mahallesi, Üsküdar	2902043	4102005	2	9
+Starbucks	Meclisi Mebusan Cad. Cbs Is Hani No:47 Findikli Beyoglu	2898842	4103052	2	9
+Starbucks	Tak-ı Zafer Cd, Beyoğlu	2898613	4103661	2	9
+Starbucks	Mimar Sinan, Atlas Ck, No2, Uskudar/Istanbul	2901757	4102366	2	9
+Starbucks	Mahir Lz Cad. Capitol Alisveris Ve Eglence Merkezi No:3 K:1 D:42-60, Üsküdar	2903809	4102162	2	9
+Starbucks	Tophanelioglu Cad. No 13 Altunizade / Uskudar	2904555	4101947	2	9
+Starbucks	Kosuyolu Cad. Direkli Carsi Sok. No:1 Kosuyolu, Kadikoy	2903858	4101148	2	9
+Starbucks	Muhittin Üstündağ Sk. No:75, Kadıköy	2904056	4100961	2	9
+Starbucks	Acibadem Mah. Acibadem Cad. No 190 Uskudar	2905194	4101029	2	9
+Starbucks	Goztepe Mah. Tutuncu Mehmet Efendi Cad. 84, Kadıköy	2906733	4097938	2	9
+Starbucks	Okmeydani, Piyalepasa Bulvari, Şişli	2897292	4106147	2	9
+Starbucks	Gokkusagi Sokak, Şişli	2898116	4105662	2	9
+Starbucks	Karadeniz Mahallesi Eski Edirne Asfaltı Caddesi No:408 Venezia Mega, Gaziosmanpaşa	2887691	4107968	2	9
+Starbucks	Kurtulus Deresi Caddesi, Beyoğlu	2897611	4103992	2	9
+Starbucks	Eski Edirne Asfalti, Bayrampaşa	2891026	4105286	2	9
+Starbucks	Harbiye Mah. Cumhuriyet Cad. Dag Apt. No:34 K:Zemin, Beyoğlu	2898706	4104194	2	9
+Starbucks	Otakcilar Cd. No 78 Eyup, Eyüpsultan	2893233	4103799	2	9
+Starbucks	Kahvealti Mevki Istanbul Cad Telekom Sok Sinasos Is Merkezi No:12, Eyüpsultan	2888719	4117686	2	9
+Starbucks	Kayin Sokak, Eyüpsultan	2888435	4117912	2	9
+Starbucks	Yesilpinar Mah Girne Cad V Ialand Alışveriş Merkezi No: 22 K: Zemin, Eyüpsultan	2892347	4107474	2	9
+Starbucks	Kazim Karabekir Cad. Eyup, Eyüpsultan	2894485	4106932	2	9
+Starbucks	Imrahor Street Kagithane	2896704	4107245	2	9
+Starbucks	Gursel Mah. Atiye Sok. No:1, Kağıthane	2897911	4107052	2	9
+Starbucks	Cendere Cad. No 97 Kagithane	2898004	4110114	2	9
+Starbucks	Merkez Mah. Ayazma Yolu Cad. No: 37, Kağıthane	2898221	4108331	2	9
+Starbucks	Nisantasi Mah. Vali Konagi Cad. No. 30 D:1-2, Şişli	2899129	4105139	2	9
+Starbucks	Dr. Cemil Bengu Caddesi Hurriyet Mahallesi, Şişli	2898285	4106969	2	9
+Starbucks	Halaskargazi Cd No 38 66 34371 Sisli Istanbul Istanbul	2898762	4105187	2	9
+Starbucks	Sair Nedim Cad. No 5 Besiktas Istanbul	2900264	4104251	2	9
+Starbucks	Abide I Hurriyet Cad. No211, Sisli	2898711	4106536	2	9
+Starbucks	Bahcesehir Universitesi C Kampus Ciragan Cad: Osman Pasa Mketebi Sok., Beşiktaş	2900921	4104227	2	9
+Starbucks	Barbaros Bulv. Yildiz Ls Hani No:7 K:Giris, Beşiktaş	2900695	4104408	2	9
+Starbucks	Mecidiye Mah Degirmen Sok No 16, Beşiktaş	2902606	4104787	2	9
+Starbucks	Buyukdere Cad Istanbul Cevahir Alisveris ve. Eglence Merkezi No:22, Şişli	2899302	4106263	2	9
+Starbucks	Tesvikiye Mah. Tesvikiye Cad. No:162 K:1 D:108 Nisantasi Istanbul, Şişli	2899277	4105100	2	9
+Starbucks	Dikilitas Ayazmaderesi Cd No.10 Besiktas Istanbul	2900316	4105800	2	9
+Starbucks	Fulya Mah.Akinci Bayiri Sk, Şişli	2899843	4106506	2	9
+Starbucks	Cemal Sahir Sokak No33 Mecidiyekoy, Şişli	2900084	4106791	2	9
+Starbucks	Yildiz Posta Cad. Sisik Apt. No:44 D:3 Gayrettepe, Beşiktaş	2900922	4106486	2	9
+Starbucks	Levazim Mah Barbaros Bulv Zorlu Center No 1 K -2 DB2022, Beşiktaş	2901608	4106729	2	9
+Starbucks	K:Bağımsız Vadi İstanbul Mall, Cendere Cad. No:109/C, Sarıyer	2898716	4110804	2	9
+Starbucks	Cendere Cad. No:113 A Ayazaga Sisli, Sarıyer	2898833	4110617	2	9
+Starbucks	Sogut Sokak Sariyer	2901065	4111626	2	9
+Starbucks	Maslak Ayazaga Cad, Sarıyer	2900748	4110806	2	9
+Starbucks	Bursa Sokak No125, Pamukkale	2910471	3774371	2	9
+Starbucks	Etiler Mah. Nispetiye Cad, Ak Merkez AVM No:56, Beşiktaş	2902660	4107680	2	9
+Starbucks	Yildirim Goker Cad. No: 32/A K: Giris, Beşiktaş	2902168	4108650	2	9
+Starbucks	Levent Büyükdere Caddesi No: 99, Beşiktaş	2901040	4107832	2	9
+Starbucks	Ugur Mumcu Caddesi No8 Akatlar Mahallesi, Beşiktaş	2902764	4109234	2	9
+Starbucks	Pinar Mah Istinye Bayiri Cad Istinye Park Kampüsü Koru Yolu Arı 3, Sarıyer	2903206	4111024	2	9
+Starbucks	Tepecik Yolu Alkent Sitesi Hillside City Club K Giris D22, Beşiktaş	2903162	4108796	2	9
+Starbucks	Nisbetiye Cd No:90, Beşiktaş	2903271	4107980	2	9
+Starbucks	Cevdet Paşa Cd. No:30, Beşiktaş	2904398	4107769	2	9
+Starbucks	Reşitpaşa Mahallesi Eski Büyükdere Caddesi No: 8 Kat: Zemin, Sarıyer	2901620	4110811	2	9
+Starbucks	Ahi Evran Cad. No:6 D:3, Maslak / Sisli, Sarıyer	2901984	4111233	2	9
+Starbucks	Istinye Mh. Darussafaka Street Sar?yer, Sarıyer	2904050	4112249	2	9
+Starbucks	Uskumrukoy 1. Cadde No9 A Sariyer	2903155	4121624	2	9
+Starbucks	Yorganci Ciftligi Mevki Ormanada Sitesi Uskumrkoy Koyu, Sarıyer	2903896	4121270	2	9
+Starbucks	34 Yeni Mahalle Caddesi, Sarıyer	2905810	4116912	2	9
+Starbucks	Cayir Sok Istinye Carrefour Avm, Sarıyer	2904985	4111795	2	9
+Starbucks	Incilipinar Cad. NO:140a 140b 140c 140d, Pamukkale	2909043	3775410	2	9
+Starbucks	Armagan Mahallesi, Yeni Meram Caddesi, Meram/Konya Meram Konya	3246920	3786867	2	9
+Starbucks	Meliksah Mah. Akkonak Sok. NO:3 Meliksah, Meram	3246327	3786735	2	9
+Starbucks	Suleyman Demirel Caddesi, Isparta	3054489	3778292	2	9
+Starbucks	Sanayi Mahallesi Ataturk Bulvari Koy Hizmetleri Kavsagi / Next to, Isparta	3056516	3778139	2	9
+Starbucks	Doc Dr Halil Urun Cd No22, Selçuklu	3249791	3795053	2	9
+Starbucks	Kaletas Cad. Selcuklu	3249208	3794863	2	9
+Starbucks	Ataturk Meydani Caddesi Cumhuriyet Mahallesi, Uşak	2940082	3866758	2	9
+Starbucks	Veysel Karani Cad. Selcuklu	3252602	3794817	2	9
+Starbucks	Bedir Mah. Ataseven Cad. Konya Kentplaza Alisveris ve Yasam Merk No2, Selçuklu	3249499	3790464	2	9
+Starbucks	Feritpasa Mah. Kule Cad. No 8 Zemin Kat, Selçuklu	3249312	3788940	2	9
+Starbucks	Karacigan, Ankara Cd, No72, Karatay/Konya	3250025	3788667	2	9
+Starbucks	Visnelik Mah Ataturk Bulvari Odunpazari	3050570	3976468	2	9
+Starbucks	Eskibaglar Mah Universite Cad Espark Alisveris Merkezi No:21 K:Zemin, Tepebaşı	3051036	3978220	2	9
+Starbucks	Camlica, 1 Gulperi Sokak, 26180 Tepebasi/Eskisehir Eskisehir	3047850	3978077	2	9
+Starbucks	Sahin Bulvari Tepebasi	3050005	3978449	2	9
+Starbucks	Hoşnudiye Mah Cumhuriye Acıbadem Sokak No: 19, Tepebaşı	3049522	3978517	2	9
+Starbucks	Istiklal Mah Porsuk Bulv No11 11 B, Tepebaşı	3051612	3977703	2	9
+Starbucks	Ankara Eskisehir Karayolu, Sivrihisar	3155907	3943729	2	9
+Starbucks	Ismet Inonu 1 Cad. NO:57 Tepebasi Kanatli Avm	3051364	3977899	2	9
+Starbucks	Universite Caddesi Yorulmaz Sokak, Tepebaşı	3050646	3978883	2	9
+Starbucks	Eskisehir Yolu Uzeri 1 Km, Kütahya	2999652	3943659	2	9
+Starbucks	Bagdat, Izmir Afyon Karayolu 14. Km, Sinanpasa/Afyonkarahisar	3039029	3879523	2	9
+Starbucks	Lzmir Karayolu 9 Km Afium Outlet ve Eglence Merkezi D: 2/7, Afyonkarahisar	3045597	3879211	2	9
+Starbucks	Dortyol, Afyon Kutahya Yolu, 03030 Afyonkarahisar Merkez	3045142	3879868	2	9
+Starbucks	Cumhuriyet Mahallesi 13. Sokak Triovista Konakları 3E Blok No: 54, Merkez	3049870	3878226	2	9
+Starbucks	Cumhuriyet Mahallesi, Bahcesehir Cad. No2, Triovista, Afyonkarahisar	3055483	3875461	2	9
+Starbucks	Mesaj Caddesi Bosna Hersek Mahallesi, Selçuklu	3252200	3801020	2	9
+Starbucks	Yasamkent Mah 3222 Cad Cankaya	3264633	3985481	2	9
+Starbucks	Konutkent Mah. 3028. Sok. No.16 A B Eskisehir Yolu 15. Km. Cayyolu, Çankaya	3264925	3987415	2	9
+Starbucks	Fatih Mahallesi Cumhuriyet Caddesi Park Karaman AVM No: 3 Kat: Zemin, Merkez	3318818	3718335	2	9
+Starbucks	3035. Cad. No:179 Çayyolu, Çankaya	3268539	3988225	2	9
+Starbucks	Ihlamur Cad. Cayyolu, Etimesgut	3267969	3989391	2	9
+Starbucks	Mutlukent No. 97 Cankaya	3270412	3989562	2	9
+Starbucks	Dr Sadik Ahmet Bulvari No 91 Cukurova Adana Adana	3525261	3705204	2	9
+Starbucks	Aliya Zzet Begovic Bulvari Grselpaa Mahallesi, Seyhan	3526161	3702137	2	9
+Starbucks	Yeni Mah Ogretmenler Bulv M1 Merkez Alisveris Merkezi No: 15 K: Giris, Seyhan	3524347	3701773	2	9
+Starbucks	Kilicaslan, Ataturk Blv. No11, Merkez/Aksaray Aksaray	3403068	3836894	2	9
+Starbucks	Turhan Cemal Beriker Blv. Seyhan	3530738	3699342	2	9
+Starbucks	Kurtulus Mah Ziya Pasa Bulv Ali Sadi Apt. No:15 K:Zemin, Seyhan	3532020	3700086	2	9
+Starbucks	Cemalpasa Mh. 63001 Sokak Seyhan Adana	3532422	3700160	2	9
+Starbucks	Toros Cad. Seyhan	3532765	3700154	2	9
+Starbucks	Yeni Mahallesi Milli İrade Caddesi Nissara İş Merkezi No: 2 Daire:	3471544	3862469	2	9
+Starbucks	"Atatürk Mahallesi 10. Sencer Komutanlığı İncirlik Üssü", Yüreğir	3543775	3699585	2	9
+Starbucks	Sinan Pasa Mah Haci Sabanci Bulv, Yüreğir	3533944	3699126	2	9
+Starbucks	Urgup Caddesi Bahcelievler Mahallesi, Avanos	3484394	3871519	2	9
+Starbucks	Evliya Celebi Caddesi No 20 Atayurt Mahallesi 06815 Etimesgut Ankara	3254002	3984171	2	9
+Starbucks	Gurselapasa Mah.Turkmenbasi Bulvari 75048 Sok. Seyhan	3527927	3702337	2	9
+Starbucks	Turgut Ozal Bulvari Guzelyali Mahallesi, Çukurova	3528803	3704884	2	9
+Starbucks	Mahfesigmaz Mahallesi Sehitler Bulvari No 70 Cukurova Adana No 70	3530197	3704337	2	9
+Starbucks	Turgut Özal Bulvarı 98A, Çukurova	3530000	3704781	2	9
+Starbucks	Turgut Özal Blv. No:72, Çukurova	3530749	3704591	2	9
+Starbucks	Turgut Özal Blv. No:44, Çukurova	3531528	3703853	2	9
+Starbucks	Yavuz Sultan Seli Blv Cankaya, Gölbaşı	3273457	3983025	2	9
+Starbucks	Dumlupinar Bpulevard Cankaya	3274987	3990883	2	9
+Starbucks	1597 Cad Bilkent Center No 3 K Giris Bilkent, Çankaya	3275729	3988356	2	9
+Starbucks	"Üniversiteler Mahallesi 2846. Sokak B Blok No: 1 51 Ada 1 Numaralı, Çankaya	3275949	3989982	2	9
+Starbucks	2118. Cd. No. 4 Cankaya	3276423	3990923	2	9
+Starbucks	Üniversiteler Mah. Orta Dogu Teknik Univ Dumlupinar Galyum Blok, Çankaya	3277497	3989788	2	9
+Starbucks	Mustafa Kemal Mah Eskisehir Yolu 7 Km, Çankaya	3277640	3990936	2	9
+Starbucks	Mustafa Kemal Mahallesi Eskişehir Yolu 7. Km. 17. Sokak No:2 K:Zemin, Çankaya	3277828	3991057	2	9
+Starbucks	Söğütözü Mahallesi Söğütözü Caddesi No:43 2. Bina, Çankaya	3279866	3991981	2	9
+Starbucks	Beştepe Mah, Eskişehir Yolu Armada Alışveriş Merkezi No: 6 Kat: Zemin, Yenimahalle	3280937	3991260	2	9
+Starbucks	Konya Yolu Mevlana Bulv. Taurus Ankara Alisveris Merk. No:190/B K:2, Çankaya	3281151	3988825	2	9
+Starbucks	Dumlupinar Bulv Next Level No 3 K Zemin D:3B47, Çankaya	3281204	3991127	2	9
+Starbucks	Mevlana Blv. No. 221 Cankaya	3281270	3988189	2	9
+Starbucks	Balgat Mahallesi Mevlana Bulvari 1422. Sokak "Memorial Hastanesi No: 4, Çankaya	3281520	3990346	2	9
+Starbucks	Oran Mah Turan Gunes Bulv Panora Alisver ve Yasam Merk 13 Blok No:182, Çankaya	3283536	3984922	2	9
+Starbucks	İnönü Mahallesi Fatih Sultan Mehmet Bulvari 1729. Caddesi Velux AVM, Yenimahalle	3273640	3994601	2	9
+Starbucks	Zulfu Tigrel Cd. 1/A Oran Mahallesi, Cankaya	3282817	3984726	2	9
+Starbucks	Istanbul Yolu 5 Km Fatih Sultan Mehmet Bulv Alisveris Merk. No244, Yenimahalle	3276244	3994620	2	9
+Starbucks	Mesrutiyet Mah. Karanfil Sok. No:20, Çankaya	3285519	3991818	2	9
+Starbucks	Oran Mah. Turan Güneş Bulv, Sinpaş Altın Oran, Galip Erdem Cd. No:54, Çankaya	3285656	3984768	2	9
+Starbucks	Cinnah Caddesi Cankaya	3285621	3988599	2	9
+Starbucks	Akkopru Mevki Konya Devlet Yolu Ank Amall Alisveris Merkezi No:2K:1, Ankara	3283138	3994971	2	9
+Starbucks	Gazi Mustafa Kemal Bulvarı 96k, Çankaya	3285373	3992139	2	9
+Starbucks	Niğde-Ankara Yönü Tuzgölü Servis Alanı, Küme Evleri No: 200/A	3333930	3918312	2	9
+Starbucks	Gevhernesibe Mahallesi İstasyon Caddesi Almer AVM No: 3/A, Kocasinan	3548630	3872306	2	9
+Starbucks	Hunat Mah. Sivas Cad. Forum Kayseri Gf Blok No:24/1 K:Giris D:L01, Melikgazi	3549715	3872324	2	9
+Starbucks	Alparslan Mah. Bagimsiz Bolum Esref Bitlis Bulv KayseriPark No10, Melikgazi	3551857	3872707	2	9
+Starbucks	Asik Veysel Bulvari Melikgazi Mah. Melikgazi	3552682	3872364	2	9
+Starbucks	Oran Mah. Turan Gunes Bulv. No:19, Çankaya	3286343	3987518	2	9
+Starbucks	Bahcelievler Mah 54 Sok No 4 A Besevler, Çankaya	3282595	3993201	2	9
+Starbucks	Yukari Bahcelievler Mah. 7 Cad. No28 A Bahcelievler, Çankaya	3282600	3992204	2	9
+Starbucks	Askabat Cad. Cankaya	3282593	3992347	2	9
+Starbucks	Arjantin Cad. No: 17 D: 2, Çankaya	3286554	3989808	2	9
+Starbucks	Tunali Hilmi Cad No 119 A, Çankaya	3286045	3990334	2	9
+Starbucks	Tuna Caddesi Cumhuriyet Mahallesi, Çankaya	3285552	3992297	2	9
+Starbucks	No 2 E Yurtkur Caddesi, Yahşihan	3345528	3986956	2	9
+Starbucks	8 Kirikkale Kirsehir Yolu, Yahşihan	3348273	3985556	2	9
+Starbucks	Aksemsettin 2308 Cadde 1 A 06480 Mamak Ankara Ankara	3293475	3988639	2	9
+Starbucks	Kazim Karabekir Mahallesi Sehit Omer Faydali Caddesi No 233 Merkez, Yalova	2925439	4065326	2	9
+Starbucks	Demirtas Cumhuriyet, 16245 Osmangazi	2908829	4024413	2	9
+Starbucks	Fatih Mahallesi Adnan Menderes Bulvari No: 184A/12-184A/13, Merkez	3482201	3982375	2	9
+Starbucks	Cumhuriyet Mahallesi, Gul Caddesi, No198 Bulvarpark Gemlik Manastir	2913794	4044521	2	9
+Starbucks	E5 Yolu Uzeri Kaynarca Mah Tersane Kavsagi Elka Sok. No33 Pendik	2927386	4086394	2	9
+Starbucks	Cihankoy Sokak No 220 A 16800 Orhangazi Bursa Bursa	2934144	4052617	2	9
+Starbucks	Prof Dr Necmettin Erbakan Caddesi Aydintepe Mahallesi Evora Aydintepe, Tuzla	2929874	4085900	2	9
+Starbucks	Sahilyolu Caddesi, Tuzla	2929929	4081727	2	9
+Starbucks	Esentepe Mah. Bagimsiz Bolum Mustafa Kemal Cad. B Blok No:66 D:8, Kartal	2918057	4091172	2	9
+Starbucks	Ankara Cd. No. 145 Kartal	2920982	4088265	2	9
+Starbucks	Bursa Eskisehir Yolu No2, İnegöl	2951072	4008541	2	9
+Starbucks	Sehitler Cd. No:20, Tuzla	2931399	4081726	2	9
+Starbucks	Sabiha Gökçen International Airport, Havaalanı, Pendik	2931461	4090790	2	9
+Starbucks	Muhsin Yazıcıoğlu Cad No:115, Çayırova	2937829	4086583	2	9
+Starbucks	Ugur Mumcu Cd. No:84 D:6, Çankaya	3287856	3989527	2	9
+Starbucks	Diliskelesi Mah. Gebze İzmir Otoyolu Oksijen Alışveriş Merkezi, Dilovası	2951914	4077280	2	9
+Starbucks	Fevzi Cakmak, Muhsin Yazicioglu Cd.No1, 34899 Pendik/Istanbul	2926358	4088943	2	9
+Starbucks	Bağdat Cad. Ali Bor Apt No:433/A, Kadıköy	2908177	4095996	2	9
+Starbucks	Suadiye Park Plaj Yolu No 18 A Blok, Kadıköy	2908034	4095699	2	9
+Starbucks	Bagdat Cd Noter Sk 18 1 Kadikoy	2907512	4096391	2	9
+Starbucks	19 Mayis Mah. Ataturk Cad. Fulya Engin ls Merkezi No:68 K:Zemin D:1-2, Kadıköy	2908934	4098098	2	9
+Starbucks	Semsettin Gunaltay Cad Cadirlikosk Apt, Kadıköy	2908398	4097107	2	9
+Starbucks	Semsettin Gunaltay Cad. No.108 Kozyatagi Kadikoy	2908802	4096513	2	9
+Starbucks	Bagdat Caddesi 215 B, Maltepe	2911605	4094108	2	9
+Starbucks	Icerenkoy Mah Cayir Cad 1, Kadıköy	2910018	4097972	2	9
+Starbucks	Acibadem Universitesi Kayisdagi Cad. No:32, Ataşehir	2911032	4097855	2	9
+Starbucks	Akse Mahallesi Karasu Caddesi No: 28J, Çayırova	2941689	4082933	2	9
+Starbucks	Semsettin Gunaltay Caddesi No 20, Kadıköy	2909493	4095974	2	9
+Starbucks	Camlica Sitesi Yolu Sok. Kucukyali, Maltepe	2912199	4095395	2	9
+Starbucks	Gebze Osb2 Mahallesi 1600. Sokak No:1601, Çayırova	2942251	4084873	2	9
+Starbucks	Turgut Ozal Bulv Sahil Yolu Yaylada, Maltepe	2912353	4092687	2	9
+Starbucks	Bagdat Caddesi, Maltepe	2912782	4093167	2	9
+Starbucks	Alemdag Mah Alemdag Cad Canpark, Ümraniye	2910654	4102486	2	9
+Starbucks	Mehmet Akif Ersoy Mah Bosna Bulvari Cengelkoy Uskudar	2907749	4104155	2	9
+Starbucks	Ihlamur Sokak Atasehir	2910472	4099162	2	9
+Starbucks	Atasehir Bulvari NO. 1 Atasehir	2911055	4099460	2	9
+Starbucks	Saray Mah Site Yolu Sok Anel Plaza No:4 K:Zemin D:5, Ümraniye	2911513	4102543	2	9
+Starbucks	Istiklal Sok. Optimum Outlet No:10/4 K:Zemin D:61, Ataşehir	2908601	4098820	2	9
+Starbucks	Saray Mah Dr. Adnan Büyük Deniz Caddesi Akkom Ofis Kelif Plaza 3., Ümraniye	2911058	4103044	2	9
+Starbucks	Sayar Mah Kucuksu Caddesi No 60 1 A Umraniye	2910991	4103209	2	9
+Starbucks	Acarlar Mah. Polonez Baglanti Yolu Kamer Cikmazi acr Loft No: 2 D: 28, Beykoz	2911345	4110903	2	9
+Starbucks	Altaycesme Mah Zuhal Sokak No 23 Maltepe	2913520	4093833	2	9
+Starbucks	Dudullu Yolu Cad. Brandium Alisveris Brandium Alışveriş ve Yaşam, Ataşehir	2913262	4098189	2	9

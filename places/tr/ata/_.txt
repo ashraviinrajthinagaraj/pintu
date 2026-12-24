@@ -1,0 +1,401 @@
+#3_53_80 3_57_80 3_58_75 3_65_79 3_59_81 3_79_82 3_54_76 3_73_79 3_76_81 3_55_82 3_66_79 3_87_75 3_79_79 3_72_82 3_61_73 3_80_75 3_75_81 3_82_79 3_76_76 3_69_79 3_69_73 3_52_76 3_56_75 3_70_77 3_53_78 3_59_78 3_58_77 3_78_77 3_81_77 3_64_79 3_73_75 3_58_82 3_68_76 3_57_82 3_60_81 3_79_81 3_57_76 3_73_81 3_81_82 3_54_81 3_52_81 3_74_74 3_86_81 3_55_76 3_58_80 3_53_79 3_69_75 3_72_74 3_52_80 3_54_75 3_54_77 3_57_81 3_55_81 3_64_75 3_61_79 3_58_81 3_68_73 3_69_77 3_55_75 3_56_76 3_56_82 3_65_75 3_70_74 3_70_73 3_63_73 3_55_79 3_56_74 3_65_82 3_74_76 3_62_73 3_60_75 3_61_77 3_76_75 3_53_83 3_69_81 3_72_73 3_64_83 3_55_77 3_54_82 3_71_77 3_62_81 3_63_82 3_58_73 3_55_80 3_63_81 3_77_74 3_55_74 3_71_74 3_74_82 3_54_74 3_61_75 3_60_79 3_72_72 3_53_76 3_56_80 3_62_82 3_59_80 3_82_75 3_67_82 3_73_80 3_86_76 3_65_80 3_54_83 3_52_77 3_67_79 3_53_77 3_58_74 3_69_74 3_78_76 3_80_77 3_57_73 3_70_76 3_72_78 3_77_73 3_84_82 3_54_80 3_57_77 3_56_79 3_68_83 3_56_78 3_70_81 3_64_72 3_59_74 3_73_74 3_58_78 3_60_80 3_75_82 3_82_82 3_84_75 3_63_74 3_80_73 3_54_78 3_63_77 3_87_80 3_74_81 3_64_82 3_83_82 3_66_80 3_84_74 3_58_79 3_63_78 3_85_79 3_79_77 3_87_77 3_80_74 3_66_83 3_88_79 3_68_82 3_52_79 3_78_79 3_65_72 3_70_82 3_71_73 3_67_81 3_55_83 3_71_83 3_62_76 3_77_81 3_79_74 3_80_81 3_63_76 3_70_80 3_73_82 3_85_77 3_64_73 3_53_81 3_70_75 3_83_75 3_71_78 3_54_79 3_68_78 3_81_74 3_61_81 3_62_79 3_78_82 3_65_77 3_51_80 3_56_73 3_72_71 3_57_75 3_70_79 3_59_77 3_70_83 3_86_77 3_68_75 3_66_74 3_67_77 3_60_82 3_82_74 3_70_84 3_63_80 3_60_78 3_86_78 3_80_78 3_60_72 3_64_74 3_80_80 3_53_82 3_71_81 3_66_73 3_62_80 3_59_76 3_67_72 3_55_73 3_56_77 3_59_72 3_76_73 3_81_81 3_59_73 3_69_82 3_68_79 3_75_73 3_57_74 3_58_72 3_60_74 3_63_75 3_61_82 3_65_73 3_83_74 3_66_72 3_68_72 3_75_75 3_83_77 3_75_74 3_55_78 3_54_73 3_86_79 3_57_78 3_58_76 3_57_79 3_61_74 3_74_79 3_56_83 3_72_80 3_65_76 3_59_75 3_78_80 3_61_76 3_60_76 3_60_77 3_59_79 3_62_77 3_61_78 3_62_78 3_65_78 3_64_78 3_68_74 3_67_75 3_67_76 3_69_76 3_71_80 3_66_78 3_76_74 3_67_78 3_70_78 3_69_78 3_71_79 3_59_82 3_77_82 3_64_81 3_64_80 3_67_80 3_66_81 3_68_81 3_69_80 3_71_72 3_69_83 3_73_72 3_74_73 3_72_76 3_72_77 3_72_75 3_72_81 3_73_76 3_73_73 3_74_80 3_82_77 3_66_82 3_65_83 3_74_78 3_76_78 3_77_75 3_78_75 3_78_73 3_78_78 3_79_78 3_81_75 3_79_76 3_80_76 3_75_80 3_67_83 3_78_81 3_79_80 3_80_82 3_81_79 3_76_80 3_83_81 3_83_78 3_82_78 3_83_76 3_84_77 3_83_79 3_84_80 3_85_78 3_86_80 3_85_82 3_86_82
+Atakule	Çankaya Cd. No:1/B	3285564	3988594	19	9
+Atatürk Ortaokulu	Göktaş M. 601s, Anamur	3283329	3608110	10	9
+Atalar Optik	Demircioğlu Cd. No: 28, Çanakkale	2640685	4014708	33	9
+Ataol Beach	Tuzburnu mevkii, Bozcaada	2607711	3980355	31	9
+Ataturk Museum	Gündüğdu Caddesi No:242, Konak	2714051	3843565	21	9
+Atapark Menteşe	Recai Güreli Cd. No:2, Menteşe	2836331	3721553	2	9
+Hairport Atakent	5. Cadde 1/h, Küçükçekmece	2878414	4105061	33	9
+Ata Balık	Ataşehir Bulvarı 10	2911922	4099244	1	9
+Ataköy Restaurant	Bakırköy	2887011	4097864	1	4
+Otel Atabay	Bahçelievler Mahallesi Adnan Kahveci Bulvarı, Hanımeli Sk. no:1	2887040	4100565	4	9
+Atakoru Emirgan	Şht. Ali Kerem Mergen Sk. No: 17/1, Sarıyer	2904716	4110966		9
+Atabey Belediyesi	Köprülü Sk. NO:4, Atabey	3063873	3795071		9
+Atayurt Okulları	Tepebaşı	3041393	3981009	10	4
+Anadolubank Ataşehir	Ataşehir	2910140	4098803		4
+Ataşehir Belediyesi	Şebboy Sokak 4A, Ataşehir	2910080	4099712		9
+Köşebaşı Ataşehir	Uphill Ticaret Bloğu B7 / 1 / 1, Ataşehir	2910742	4099547	1	9
+Nótt Ataşehir	Atapark Cd No:2/6, Ataşehir	2914389	4099008		9
+Atakent Donercisi	Ali Gaffar Okkan Cd. No:5 /A, Atakum	3624799	4134477	1	9
+Ata Buklet	Kafkas Cd. No: 114, İlkadım	3633321	4126323	33	9
+Atar Kuyumculuk	Gazi Cd. No: 6/A, Giresun	3838501	4091732	33	9
+Atapark Depur	Sahil caddesi No:11, Hopa	4142037	4139634	2	9
+Atatürk Anadolu Lisesi	Nusratiye Mah., Çiftçiler Cd. Muhit Yolu Üzeri, Toroslar	3462866	3681047	10	9
+Edirne Atatürk Ortaokulu	Lise Bayırı Sokak 4, Edirne	2655871	4167325	10	9
+Atatürk Kültür Merkezi	Sakıp Sabancı Bulvarı, Atatürk Kültür Parkı İçi, Muratpaşa	3066914	3688490		9
+Ataturk Kultur Merkezi	"Atatürk Meydanı, No: 49, Merkez", Uşak	2940097	3866843	21	9
+Atatürk Kültür Merkezi	Erol Kaya Cd No:201, Pendik	2923931	4087711		9
+Ataturk Ilkogretim Okulu	Runguç Paşa Caddesi 120, Karacabey	2835800	4021068	10	9
+Ata Veteriner Kliniği	Tan Sk. No:4, Üsküdar	2907372	4105148	33	9
+Atatürk middle school	Tantavi Mh Estergon Cad, Şair Akif Sk. No: 2, Ümraniye	2908878	4103332	10	9
+Atatürk middle school	Atatürk Ortaokulu, Çamlık Cd. No:114, Sultanbeyli	2928340	4097091	10	9
+Lezzet-i Ala Ataşehir	Atatürk Cd. No:36/A, Çiğli	2706120	3848683	1	9
+Nazilli Atatürk Parkı	Nazilli	2832187	3791610	20	4
+Medicana Ataköy Hastanesi	Rauf Orbay Cd. 2/1Z, Bakırköy	2885626	4097608	5	9
+Dünyagöz Ataköy Hastanesi	Rauf Orbay Cd. No:8, Bakırköy	2887276	4097409	5	9
+Paradise Pizza Ataevler	Paradise Pizza, Gazi Cd. Ayyıldız Kent Sit. D:26/B, Nilüfer	2897234	4021928	1	9
+ATA Bread Factory	10031 Sk. No:16, Merkezefendi	2903503	3778540	33	4
+Ata Hotel Kumburgaz	Umut Cd. No:2, Büyükçekmece	2846182	4102884	4	9
+Ataköy Çınaraltı Mangalbaşı	Teras Ataköy 9-10 Mahallesi Karanfil Sokak Atrium Alışveriş Merkezi, Bakırköy	2884575	4098854	1	9
+Ataköy Metro Istasyonu	Ataköy, Şirinevler, Bahçelievler	2884566	4099152	30	9
+Kuruçeşme Kahvesi Ataköy	Kültür Üniversitesi, Bakırköy	2883011	4099228	2	9
+TED Atakent Koleji	221. Sk No:17, Küçükçekmece	2876251	4105063	10	4
+Atakent - KÜÇÜKÇEkmece / İStanbul	Saraybahçe Evleri, 221. Sokak	2876246	4104448	33	9
+Atakent Veterinary Clinic	Atatürk Mahallesi Hürriyet Caddesi, 312. Sk. No:6, Küçükçekmece	2879324	4105474	33	9
+Ataköy Şark Sofrası	Ataköy 2.5.6. Mah.Mutlu sokak 5, kısım çarşısı No:18 D:3A, Bakırköy	2885492	4097934	1	9
+Atakoy Spor Merkezi	Ray Sk. No:1 No:49, Bakırköy	2886782	4097930	24	9
+Atakale Butik Otel	Cumhuriyet Cd No:1, Vize	2809282	4163384	4	9
+Esenler Atatürk İlkokulu	Sarıgöl Cd. No:3, Esenler	2889826	4102750	10	9
+İBB Atatürk Kitaplığı	Miralay Şefikbey Sk. No:6, Beyoğlu	2898940	4103905	26	9
+Eskisehir Ataturk Ortaokulu	Gazi Yakup Satar Caddesi 25, Tepebaşı	3052150	3977773	10	9
+Muttalip Atatürk İlkokulu	Orta Mh. Cumhuriyet Cd. Pk:26555 Tepebaşı/eskişehir	3054765	3983568	10	9
+Atakule Spor Akademisi	Çankaya High School, Hoşdere Cd. no:187	3285202	3988531	10	9
+Vakko L'Atelier Atakule	Atakule AVM, Cinnah Cd, Çankaya	3285556	3988582	1	9
+Ata Spor Kulubu	Tesviyeciler Cd. No: 3 D:19, Altındağ	3284912	3994966		9
+Özel Atakent Hastanesi	Mahallesi, Ufuk Sk. No:7, Yalova	2925813	4064276	5	9
+Seven Dürüm Atalar	Tekel Cd. no:78/c, Kartal	2916885	4089864	1	9
+Halil Atamavcı İlkokulu	Yeşilbelde Sk. 4 Sok, Ataşehir	2910842	4096830	10	9
+My Gym Ataşehir	Halk Caddesi 1, Ataşehir	2910133	4098562	24	9
+Shape Club Atasehir	Halk Cd. no: 85/1, Ataşehir	2910373	4098781	24	9
+Mor Meyhane Ataşehir	Ahmet Yesevi Cd 6/A, Ataşehir	2911152	4098727		9
+Talya Spa Ataşehir	Radisson Blu Otel / Atatürk mahallesi Yakut caddesi No:8 Kat:B-3, Ataşehir	2911584	4099092	33	9
+Manolya pastanesi ataşehir	36 ada Ata 2/1 Blok no:20, 34758, Ataşehir	2911740	4099233	33	9
+Paçacım Ataşehir Çorbacı	Ataşehir Blv. 8 A A	2911983	4099253	1	9
+Vefali Kofteci Atasehir	Atatürk Mah. Ataşehir Bulvarı 38.Ada Ata 3-4 no: 42	2912306	4099279	1	9
+Acıbadem Ataşehir Hospital	Turgut Özal Blv. No:11, Ataşehir	2912750	4099429	5	9
+Ataşehir Veteriner Kliniği	Kamelya Çarşısı, Meriç Cd. No:12, Ataşehir	2912995	4099005	33	9
+Sembol Ocakbaşı Ataşehir	Dudullu Cd. No:49/1, Ataşehir	2913756	4098652	1	9
+Trend Tobacco Ataşehir	Ataşehir Atatürk Atapark cd. No:3rd	2914217	4099025	33	9
+Medar Hastanesi Ataşehir	Medar Atasehır, Raci Caddesi 1	2914438	4098782	5	9
+Kahve Dünyası Atapark	Fevzi Çakmak Cd. No:26, Ataşehir	2914335	4099031	2	9
+Şaşkın Balık Ataşehir	Batı, Millet Cd. No:1, Ataşehir	2909718	4098621	1	9
+Adana Ocakbaşı Ataşehir	Mor Sumbul Sokagi No:2c D:3, Ataşehir	2909729	4099899	1	9
+Ranchero Ataşehir Watergarden	Şebboy Sk. 2D, Ataşehir	2910004	4099840	1	9
+Adapazarı Atatürk Lisesi	Secıl Adapazarı, Çark Caddesi 81	3039153	4077680	10	9
+Erzin Atatürk Parkı	Ataturk caddesi, Erzin	3620226	3695494	20	9
+Espressolab Samsun Atakum	3032. Sk. No: 4/A, Atakum	3624834	4134851	2	4
+Grand Atakum Hotel	Grand Atakum Hotel, Atatürk Bl. No:183	3623754	4135502	4	9
+Peçko Fırın Atakum	Atatürk Bl. No:70, Atakum	3623242	4136251	2	9
+American LIFE Atakum	İsmet İnönü Blv. No:6 No 145, Atakum	3627894	4133018	10	9
+Atalay Otel Gümüşhane	Atatürk Caddesi 41A, Gümüşhane	3948136	4045902	4	9
+Atabeyoğlu Lezzet Çiftliği	No:, Atatürk Blv. No:71, Altınordu	3789698	4097881	1	9
+Robert's Coffee Atatürk Parkı	Konyaaltı Caddesi 25, Muratpaşa	3068985	3688414	2	9
+Op. Dr. Sibel Atalay	Çağlayangil cd 9/A, Muratpaşa	3078306	3686129		9
+Aydın Atatürk Devlet Hastanesi	Efeler	2783920	3784035	5	4
+Ata Ciftligi Dogal Yasam	Elmalı Sk. No:18, Bursa	2887625	4025372	1	9
+Hyatt Regency Istanbul Ataköy	Ataköy 2-5-6. Kısım, Rauf Orbay Caddesi, Kennedy Cad. No:2/1, Bakırköy	2885684	4097598	4	9
+Atapark Life Kır Düğünü	Tesisler Yolu Cd. No:7, Avcılar	2871046	4097403		9
+Büyükçekmece Atatürk Anadolu Lisesi	Şehremini Sk. No:4, Büyükçekmece	2858475	4102000	10	9
+Sephora Atakoy A Plus	Adnan Kahveci Bulvarı 3 Atakoy Plus Avm Mall, Bakırköy	2885016	4097849	33	9
+Hampton by Hilton Istanbul Atakoy	Cevat Dursunoğlu Cd No:6, Bakırköy	2886050	4098269	4	9
+İstanbul Atatürk Kültür Merkezi	Mete Caddesi 2, Beyoğlu	2898805	4103665		9
+Istanbul Atatürk Anadolu Lisesi	Taksim Kuyu Sk. No:9, Beyoğlu	2898341	4103502	10	9
+Rami Ataturk Anadolu Lisesi	Reşadiye Cd. No:17, Eyüpsultan	2891650	4105232	10	9
+Beşiktaş Atatürk Anadolu Lisesi	No:, Serencebey Ykş. No:57, Beşiktaş	2901043	4104761	10	9
+Merkez Atatürk İlköğretim Okulu	Aydın Doğan Cd. No:45, Gümüşhane	3949064	4045768	10	9
+Michelin - Atakanlar Oto Euromaster	İlhanlı Mah. Kayseri Yolu Cad. No: 182/1 Atakanlar Oto Koll. Sit, Niğde	3470796	3798009	28	9
+Regus - Adana, Ataturk Caddesi	18 Atatürk Caddesi, Adana	3532542	3699462		9
+Halkbank Ataturk Bulvari Subesi	Atatürk Cad. No: 23/A, Seyhan	3532515	3699311	12	9
+VakıfBank Atalar İstanbul Şubesi	Atalar Mahallesi Üsküdar Caddesi No:110A/B Kartal/İstanbul	2917093	4089815	12	9
+Pelit Pastanesi Ataşehir Küçükbakkalköy	Ataşehir İş Merkezi, Vedat Günyol Cd. 26/A	2910661	4098404	33	9
+Veni Vidi Göz Ataşehir	Merdivenköy Yolu Caddesi 7, Ataşehir	2910707	4098223	6	9
+Tryp by Wyndham Istanbul Atasehir	IC KAPI, Rüya Sk. NO:2-6 NO:1, Ataşehir	2910696	4098032	4	9
+Atasehir Florence Nightingale Hastanesi	Şenlik Sokağı No:11, Ataşehir	2910874	4098479	5	9
+Sheraton Grand Istanbul Atasehir	Mor Sumbul Sokagi No: 1, Ataşehir	2910198	4099364	4	9
+Bati Atasehir Veteriner Klinigi	Mimar Sinan Cd. No:165-177 A No:12 OTTO, Ataşehir	2910285	4099023	33	9
+Bahçeşehir Koleji Ataşehir 2	Kibele Evleri, Yanı Site Atay Caddesi, Soyak Yenişehir Palmiye Evleri, Ümraniye	2910880	4100806	10	9
+Istanbul Maltepe Ataköseoğlu İlkokulu	Çiçekdağı Sk. 9a, Maltepe	2913317	4092023	10	9
+İdis İşitme Cihazları-Ataşehir	Ataşehir Bulvarı	2912210	4099243	33	9
+Ataşehir Oxford Doğa Koleji	3. Cadde 6, Ataşehir	2913605	4099159	10	9
+Ataturk Muzesi ve Okuma Evi	Etimesgut	3265239	3997588	21	4
+Düzce Atatürk Devlet Hastanesi	Uzunmustafa Mah, Düzce	3113717	4084291	5	9
+Atatürk Kültür Parkı Restaurant	Zübeyde Hanım Blv. No:87, Gümüşhacıköy	3521915	4088125	1	9
+Garanti BBVA Atakum Şubesi	Atatürk Bl. No:257E, Atakum	3628065	4133344	12	9
+Yenişehir Belediyesi Atatürk Kültür Merkezi	Ali Kaya Mutlu Cad No:11, Yenişehir	3458734	3680421		9
+Avrupa Çocuk Akademi Atakent Anaokulu	6783. Sk. NO:43, Çiğli	2707897	3848993	10	4
+Michelin - Atarlar Otomotiv Aydın Euromaster	Ata Mah.Denizli Bulv. Forum Karşısı, Aydın	2785950	3784333	28	9
+Can-Atar Sigorta Aracılık Hizmetleri	Ziraat Bankası Haznedar Şubesi Üstü, Haznedar Mahallesi Bağcılar, Güngören	2886946	4100809		9
+Beylikdüzü Atatürk Kültür ve Sanat Merkezi	Cumhuriyet Caddesi, Beylikdüzü	2864218	4100193		9
+İstek Özel Atanur Oğuz Okullari	Gazi Umur Paşa Sk. No:26, Beşiktaş	2901220	4105952	10	9
+Ziraat Bankası Atalar İstanbul Şubesi	Üsküdar Cd. No:81, Kartal	2916870	4089965	12	9
+Memorial Ataşehir Hastanesi Göz Merkezi	Vedat Günyol Cd. No: 28-30 Kat No: -1, Ataşehir	2910707	4098426	6	9
+Atasehir Sehit Cengiz Hasbal Ortaokulu	Fatin Rüştü Zorlu Cd No:12, Ataşehir	2908639	4100694	10	9
+ERN Atasehir Van Kahvalti Salonu	Ataturk mahallesi meric caddesi, turkuaz plaza no:5/6, Ataşehir	2912225	4099082	1	9
+Bof Hotels Ceo Suites Atasehir	Haliç Sk, Tatlısu Mahallesi, 34774, Ümraniye	2913636	4100056	4	9
+Park Inn by Radisson Istanbul Atasehir	Kıble Sok. No:25, Ümraniye	2914388	4099710	4	9
+Residence Inn by Marriott Istanbul Ataşehir	Nenehatun Sokağı 8-10, Ataşehir	2915062	4097539	4	9
+Akbank Atatürk Bulvarı Adapazarı Şubesi	Atatürk Bulvarı 25, Adapazarı	3040204	4077616	12	9
+VakıfBank Atatürk Üniversitesi Erzurum Şubesi	Üniversite Mahallesi Atatürk Üniversitesi Lojmanları Küme Evleri, Yakutiye	4125309	3990340	12	9
+Ataturk Universitesi Konuk Evi 1	Atatürk Ünv. No:38, Yakutiye	4125396	3990383	4	9
+Dynomoss İzmir Çiğli Ataşehir Oto Ekspertiz	8229/1. Sokak 4, Çiğli	2705079	3849292	33	9
+Mustafa Kemal Atatürk Karşıyaka Spor Salonu	Caher Dudayev Bulvarı 42, Karşıyaka	2707594	3847371	24	9
+Ataturk Devlet Hastanesi Ek Hizmet Binası	Kaymakam Muammer Kutlu Sokak 1, Germencik	2759239	3787432	6	9
+Holiday Inn Express Istanbul - Atakoy Metro	Mareşal Fevzi Çakmak Cd. 1.Sokak No13, Bahçelievler	2884709	4099264	4	9
+TEFALSHOP İstanbul - Ataköy A Plus AVM	3 Adnan Kahveci Bulvarı, Bakırköy	2885030	4097848	33	9
+Park Inn by Radisson Istanbul Ataturk Airport	Fatih Cd. No:99, Küçükçekmece	2880584	4102947	4	9
+Hilton Garden Inn Istanbul Atatürk Havalimanı	Yalçın Koreş Cd. No:14, Bahçelievler	2881571	4102304	4	9
+Türkiye İş Bankası Atatürk Bulvarı Adana Şubesi	Atatürk Cad. No:73B, Seyhan	3532313	3700130	12	9
+Ziraat Bankası Atatürk Caddesi/Adana Şubesi	Reşatbey Mahallesi Atatürk Caddesi No: 40 A 01120 Seyhan Adana	3532420	3699843	12	9
+Carrara Spor Merkezi Atasehir Reformer Pilates	Şerifali, Tatlısu mahallesi Akdağ Caddesi Numara 31, Ümraniye	2913384	4100433		9
+Samsun 55 Kuaför Salonu Selçuk Atabey	Muradiye Sokak 84, İlkadım	3633472	4128189	33	9
+Yeşilçam Kahve Evi Atatürk mah. İbrahimli	Adnan İnanıcı Cd. no:46/a, Şehitkamil	3732910	3708009	2	9
+Atadent Balikesir Ozel Agiz ve Dis Sagligi Poliklinigi	100. Yıl Teknik Lisesi Cd. No:99/A, Altıeylül	2789899	3962881	6	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Atasay	Atatürk Cad, 17 Burda AVM No:207/92, Çanakkale	2641177	4012363	33	9
+Atasay	ABDURRAHMAN MAH. TALATPAŞA CAD. ERASTA AVM. NO: FOG-79, Edirne	2657190	4166707	33	9
+Atasay	Dr. Sadık Ahmet Cd. No:97 Center, Şehzadeler	2743092	3861293	33	9
+Atasay	No:7 AVM Store, Süleyman Demirel Blv Mall of Istanbul No:2, Başakşehir	2880828	4106311	33	9
+Atasay	Fevzipaşa Cd. No: 43, Fatih	2894831	4101860	33	9
+Atasay	Kardelen Mahallesi Başkent Bulvarı No:224 Atlantis AVM Mağaza No:41, Yenimahalle	3271500	3997097	33	9
+Atayurt	Van	4356177	3897736		4
+Atabeyanaokulu	6373. Sokak 2/1, Karşıyaka	2709092	3846496	10	9
+Atakoysaklibahce	Kocatepe Sk. No:15, Bakırköy	2886229	4097758	1	9
+Ata	İSTOÇ Oto Ticaret Mrk, Bağcılar	2883670	4106527	33	9
+Atasaat	Mevlana Cd. No:51 D:122, Karatay	3250054	3787180	33	9
+Atakumkavurmacisi	3022. Sk. No: 26, Atakum	3625063	4134718	1	4
+The AtaGarden	Burunucu Mh, 1. Sk No: 3, Ünye	3728827	4113961	2	9
+Atatepe	Dere Mahallesi 08000, Yusufeli Cd. 08000 Artvin Merkez	4182869	4117049		9
+Atasun Optik	Burda AVM, Atatürk Cd. No:207 17, Çanakkale	2641026	4012451	33	9
+Atasun Optik	Antalya AVM, Fabrikalar Mah. Fikri Erten Cad. No:2 ÖzdilekPark, Kepez	3067775	3691011	33	9
+Atasun Optik	Forum Mersin MALL, 1. Cd. No:120-133, Yenişehir	3458845	3678460	33	9
+Atasun Optik	İsmet İnönü Cad No:14/A, Kuşadası	2726091	3786187	33	9
+Atasun Optik	Kıbrıs Şehitleri Cd. No:54, Konak	2714316	3843692	33	9
+Atasun Optik	Laleli Mah. Ali Rıza Efendi Cad. No:48 Forum, AVM, Yunusemre	2740047	3861666	33	9
+Atasun Optik	Saraçoğlu Cd. No:25/1, Ödemiş	2797557	3823057	33	9
+Atasun Optik	Carousel AVM.Halit Ziya Uşaklıgil Caddesi. Zemin Kat No:242, Bakırköy	2887354	4097812	33	9
+Atasun Optik	Tekira AVM, Hükümet Cd. No:304, Süleymanpaşa	2750368	4097845	33	9
+Atasun Optik	İstanbul Cd. No:33/A, Beylikdüzü	2865907	4100951	33	9
+Atasun Optik	Akbatı AVM, 1655. Sk No:6, Esenyurt	2866849	4105656	33	9
+Atasun Optik	İstiklal Cd. No:134-B, Beyoğlu	2897623	4103225	33	9
+Atasun Optik	Pınar Mah. Katar Cad, İstinye Park AVM No:73, Sarıyer	2903252	4110962	33	9
+Atasun Optik	İsmet Paşa Cd. No:61/A, Uşak	2940575	3867493	33	9
+Atasun Optik	Bedir Mahallesi Ataseven Cd. No:2 Mağaza No: Z48 42300, Selçuklu	3249539	3790528	33	9
+Atasun Optik	İsmet İnönü 1 Cd. No:31/A, Tepebaşı	3051670	3977765	33	9
+Atasun Optik	Ankaralılar Cd. Gordion AVM No:2/A, Çankaya	3269143	3989997	33	9
+Atasun Optik	Acity AVM, F.S.M. Bulvarı İstanbul Yolu, Yenimahalle	3276252	3994625	33	9
+Atasun Optik	İzmir-1 Cd. No:10, Çankaya	3285263	3992409	33	9
+Atasun Optik	Kaynarca Mah. E-5 Karayolu Elka Sok, Neomarin AVM No:33, Pendik	2927353	4086469	33	9
+Atasun Optik	Palladium AVM, Halk Cd. No:8, Ataşehir	2909989	4098582	33	9
+Atasun Optik	Şarkiye Mah. Kazım Karabekir Cad. No:46 Novada, AVM, Altınordu	3788239	4098426	33	9
+Atatürk İlkokulu	Çelen Sk. Pk:35430, Urla	2676466	3832496	10	9
+Atatürk İlkokulu	Atatürk İÖO Pk:17020, Çanakkale	2641568	4013798	10	9
+Atatürk İlkokulu	Yeni Mh. Cumhuriyet Cd. Pk:09270 Didim/aydın, İnönü Blv. No:217	2726917	3737801	10	9
+Atatürk İlkokulu	0307. Sk. Pk:33430, Tarsus	3488358	3691776	10	4
+Atatürk İlkokulu	Orta Mh. Hüseyin Sözer Cd. Pk:09970 Koçarlı/aydın	2770588	3776215	10	9
+Atatürk İlkokulu	Atatürk İlkokulu Cd. Pk:20810, Acıpayam	2934848	3742335	10	9
+Atatürk İlkokulu	Hürriyet Sk. Pk:01470, Pozantı	3487289	3743255	10	9
+Atatürk İlkokulu	Barbaros Hayrettin Caddesi Öykü Sokak 5-1, Tuzla	2929861	4082111	10	9
+Atatürk İlkokulu	Baraj Cad, Çüngüş	3928969	3821264	10	9
+Atatürk İlkokulu	Site Mh. 2907. Sk. Pk:72040 Merkez/batman	4112963	3787308	10	9
+Atatürk İlkokulu	Yeni Cd. Pk:12000, Bingöl	4049154	3888725	10	9
+Atatürk İlkokulu	Haydar Aliyev Cd. Pk:36100, Kars	4309673	4060164	10	9
+Atatürk Ortaokulu	541. Sk. No:25, Vezirköprü	3546558	4114148	10	4
+Atatürk Ortaokulu	Beşkonaklar Cd, Battalgazi	3832315	3834642	10	9
+Atatürk Anaokulu	yunus emre caddesi, Mihalıççık	3149160	3987042	10	9
+Atatürk Anaokulu	yunus emre caddesi, Mihalıççık	3149402	3986325	10	9
+Ataol Ciftligi	Tekirbahçe mevkii no 34, Bozcaada	2606776	3981285	4	9
+Atatürk parkı	Keşan	2663076	4085509	20	4
+Atatürk Parkı	Menekşe Sk. No:6, Avcılar	2872163	4097868	20	9
+Ata Market	Efeler	2783372	3784538	18	4
+Atac Kirtasiye	48. Sk. Uysaler İş merkezi NO:1/E, Marmaris	2827138	3685541	33	9
+Ata Peynir	Sinanoğlu Cd. No:35, Muratpaşa	3073829	3686666		9
+Ata Optik	Saraçlar Çarşısı Sk no:18, Afyonkarahisar	3053845	3875503		9
+Ata Optik	Atatürk mahallesi Sağlık Sokak Başarım 32/3, Safranbolu	3268462	4125177	33	9
+Atalla Hotel	Cebesoy Caddesi 28, Muratpaşa	3071295	3688641	4	9
+Ata Iletisim	Ali Haydar Öner Cd 37/1, Erbaa	3656917	4067202	33	9
+By Buket Atalay	Buket Atalay Atölye, Mithatpaşa Caddesi 1024A, Konak	2708795	3839756	33	9
+Ata Huzurevi	6003. Sk. No:2, Menderes	2703247	3805577	28	4
+Atalar İlkokulu	Belediye Cd. No:30, Tarsus	3485508	3685351	10	9
+Atavadi Sitesi	5. Cd. No:28, Menemen	2705701	3855350		4
+Atakent Meyhanesi	Caher Dudayev Blv Kapı no: 105/A, Karşıyaka	2708712	3846934	1	9
+Enso Atakent	2035. Sk. No: 8, Karşıyaka	2708625	3846758		4
+Ataşen Eczane	1690. Sk. No:8, Karşıyaka	2711872	3845591	7	4
+Atatürk Museum	Halaskargazi Cd. No:140, Şişli	2898709	4105640	21	9
+Atasay Optik	Abdi İpekçi Cd. No:193/C, Bornova	2720161	3843964	33	9
+Atasay Optik	Ortanca Cd. No:60, Pendik	2923488	4087826	33	9
+Ata Servis	403. Sokak 34, Bornova	2718393	3844533	27	9
+Ata1935 Restaurant	271 Sok, Milas	2759796	3723891	3	9
+Atasoylar Ticaret	EYNAL YOLU ÜZERİ, Simav	2897679	3910262		9
+Kavaklıpark Ataköy	No:, Ataköy Blv, Bakırköy	2885940	4097807	2	9
+Atadan Peynirci	YüzbaşıSabribey mah Kemalpaşa cad. No:12, Mustafakemalpaşa	2841147	4003623	33	9
+Atatürk Müzesi	Çekirge Cd. No:77, Osmangazi	2903997	4019508	21	9
+Ataevler Koleji	Çalı Kavşağı Üçevler Mahallesi Aysel Sokak No:28, Nilüfer	2895207	4021192	10	9
+Ekomini Ataevler	Ali Rıza Bey Caddesi 20, Nilüfer	2896129	4022022	33	9
+Atakan Petshop	Çiğdem Cd. No: 46/A, Avcılar	2872039	4098234	33	9
+Atakoy Teras	ATAKÖY 9-10.KISIM MAHALLESİ KARANFİL SOKAK ATRİUM ALIŞVERİŞ MERKEZİ, Bakırköy	2884567	4098847	2	9
+Ata Ortaokulu	Nagihan Sk. No:1, Bahçelievler	2882495	4100906	10	9
+Ata Ortaokulu	Ceyhan Sk. Pk:26220, Tepebaşı	3052311	3978938	10	9
+Ataköy ET	Dr. Remzi Kazancıgil Cd. No:17, Bakırköy	2885983	4098181	33	9
+Ataköy Lisesi	Refet Bele Sokak 6, Bakırköy	2886191	4098341	10	9
+Adres Atakent	Atakent mh. Posta S. Adres Atakent Sitesi, Küçükçekmece	2878290	4103854		9
+Atatürk İöo	Fetih Sk. No:108, Amasya	3583085	4064835	10	9
+Atakan Elektronik	Mithatpaşa Cd. No:149, Ümraniye	2911244	4102282	33	9
+Atawich İncirli	İncirli Cd. No:75A, Bakırköy	2887039	4099097	3	9
+Ataturk Lisesi	Adres :, 2317. Sk. O cad no:19, Sultangazi	2886776	4110480	10	9
+Atabey Mobilya	Gazi Osman Paşa Cd. No:29, Güngören	2887302	4102111	33	9
+Atalarımız Restaurant	Molla Gürani Cd. No:32B, Fatih	2894182	4101316	1	9
+Ata Caddesi	Muratpaşa Mah, Bayrampaşa	2890497	4104905		9
+Ata Holding	Emirhan Caddesi, Atakule No: 109, Beşiktaş	2900740	4105847		9
+Ata College	34340, Gazi Umur Paşa Sk. No:23, Beşiktaş	2901121	4105867	10	9
+Ata Petshop	Süleyman Demirel Blv. no:18 D:E, Bucak	3058635	3745648	33	9
+Atasoy Grup	556. Sk. No:16/A, Pamukkale	2908608	3777919	6	4
+Ata etliekmek	Ankara Cd. No:76 D:b, Karatay	3250082	3788848	1	9
+Atapark Çayzade	Uşak	2939936	3866849	2	4
+Atak Tarım	Bayır Sanayi, Milenyum Cd. Sitesi No:36N, Karatay	3255774	3792633		9
+Ataçağ Koleji	Ilıman Sk. No:40, Odunpazarı	3053118	3977332	10	9
+Atakent Kebap	Kütahya Outlet, Afyon Yolu Kütahya Outlet Alışveriş Merkezi 3. Km	3003758	3938886	1	9
+Atakan Sigorta	Meltem Cd. No:3/A, Afyonkarahisar	3053935	3875940		9
+Ataturk Kindergarten	1524. Sk. No:48, Çankaya	3279849	3989924	10	4
+Ataköşk Hotel	Mevlana Blv. No:148, Çankaya	3281319	3989962	4	9
+Atayurt Fırın	Galip Erdem Cd. No:11, Çankaya	3285332	3985608	33	9
+Atakule Restoran	Atakule, Çankaya Caddesi 1	3284015	3992973	1	9
+Atalay Hotel	Çankırı Cd. No: 20, Altındağ	3285474	3994510	4	9
+Atagem Denizcilik	Mustafa Kemal Cd. NO: 10 KAT: 2, Tuzla	2929550	4084420		9
+Club Atabay	Eskihisar Mahallesi, Marshall Caddesi, Atabay Sk. No:1, Gebze	2944013	4077189	4	9
+Ata Konağı	Sarıkadın Sokak 69, Altındağ	3286798	3992994	1	9
+Atasayan Hotel	Hükümet Cd. No:88, Gebze	2943599	4079743	4	9
+DentGroup Ataşehir	Barbaros Mah. Halk Cad. No: 63/1, Ataşehir	2909746	4098337	6	9
+Dentopia Atasehir	Küçükbakkalköy E 80 Bağlantı Yolu D:5, Ataşehir	2910430	4098079	6	9
+Ataşehir Güllüoğlü	Kayışdağ cad. Keskin kılıç iş merkezi. No: 19/A ATAŞEHİR/İST	2910539	4097958	33	9
+Atacity Hotel	Şenlik Sokağı No:2, Ataşehir	2910800	4098369	4	9
+Ataşehir Kaymakamlığı	Merdivenköy Yolu Cd. No:3 No:9, Ataşehir	2910885	4098226		9
+Galeron Ataşehir	Kayışdağı Cd. No:80 D:3A, Ataşehir	2912106	4097800		9
+Westport Ataşehir	Halk Cd. No: 85, Ataşehir	2910355	4098798	1	9
+Atakent Pastanesi	Reşit Paşa Cd. No:40, Ümraniye	2910404	4101686	2	9
+Develi Ataşehir	Vedat Günyol Cd. No:9, Ataşehir	2910776	4098541	1	9
+Nestiva Ataşehir	Ziya Paşa Cd. No:1, Ataşehir	2908682	4099878		9
+Atacity Gourmet	2. Cadde 8, Ataşehir	2911799	4099245	1	9
+Ecufast Ataşehir	Kayışdağı Cd. No:184, Ataşehir	2913450	4097853		9
+Trendist Atasehir	Ataşehir	2914384	4098920		4
+HQ Ataşehir	10 Sait Cordan Sokak, Istanbul	2912983	4098722		9
+YogaKioo Ataşehir	Meriç Caddesi 15, Ataşehir	2913557	4099029	24	9
+Gym Of Ataşehir	3. Cd. NO:7, Ataşehir	2913602	4099105	24	4
+Ataşehir Premium	Şanlı Cd, Ümraniye	2913523	4100178	4	9
+Burgerillas Atasehir	Atatürk mah. Atapark cad. B8 Blok No:3 LE, Ataşehir	2914059	4098981	3	9
+Atar Pastanesi	Orhan Veli Kanık Cd. NO:82a, Beykoz	2908867	4109459	33	9
+Atasoy Mobilya	3001. Cd. no:120, Ataşehir	2909266	4100285	33	4
+PASCO Ataşehir	Nidakule Ataşehir, Begonya Sokak 3	2909798	4099952	1	9
+The Most Ataşehir	Nidakule Ataşehir, Begonya Sokak 3	2909765	4099910	33	9
+Fırın Atasehir	Gemiciler Sokak 2, Ataşehir	2909755	4098696	33	9
+Kaşıbeyaz Ataşehir	Watergarden İstanbul, Barbaros Mah İstanbul TR, Şebboy Sk. No:2, Ataşehir	2909929	4099865	1	9
+Avis Ataşehir	Barbaros Mahallesi Kızıl Begonya Sokak No:10/1, İstanbul	2909948	4099788		9
+Muamma Ataşehir	Ahlat Sk. Watergarden AVM No:2 A Blok 13, Ataşehir	2910037	4099823	1	9
+Atarta Restaurant	Mahallesi sokak No.164, Erenler	3046828	4068212	1	9
+Atalay Sanat	2412. Sk. No:12, Yenimahalle	3269020	3998087	21	4
+atalay cafe	Şht. Ömer Halisdemir Blv No:142 D:10, Altındağ	3287799	3996599	2	9
+Atalay Cafe	Çark Cd. No:1, Adapazarı	3039431	4077755	2	9
+Ataser Kuyumculuk	İstiklal Cd. 68/B, İzmit	2992588	4076390	33	9
+Atabek Arçelik	Mustafa Kemal Paşa Cd. No:14, Hendek	3074711	4079668	33	9
+Atabek İstikbal	Alparslan Türkeş Cd. No: 10, Hendek	3074597	4079770	33	9
+Atabey Koleji	Osmaniye	3623764	3704714	11	4
+Ata Kuaför	Atatürk Bl. No:415, Atakum	3625945	4134112	33	9
+Çardak Atakum	Siteler Cd. no:13/a, Atakum	3627070	4133628	3	9
+Sporland Atakum	133. Sk. No: 20, Atakum	3627876	4133151	24	4
+Atakale Restaurant	Pelitlik Sk, Ünye	3728825	4113893	1	9
+Atasbey Elektronik	Ataşbey elektronik depo, 1046. Sk. No:10A, Karaköprü	3880141	3720182	33	9
+Ataturk Kosku	Soğuksu Mh, Ortahisar	3969767	4097969	32	9
+Atatürk Anadolu Lisesi	6119. Sk. No:1, Çeşme	2640924	3831352	10	4
+Atatürk Anadolu Lisesi	Sakarya Blv. No:159, Kepez	3068925	3691920	10	9
+Atatürk Anadolu Lisesi	Yıldıztepe Mah, Nazilli	2831818	3792592	11	9
+Atatürk Anadolu Lisesi	Şirinevler Mh., Erkilet Bulvarı No:1, Kocasinan	3547511	3874437	10	9
+Atatürkçü Düşünce Derneği	Kayalık Cd. No:5, Pamukkale	2908630	3778249		9
+Atatürk Primary School	Yeniyol Cd. No:34, Marmaris	2827315	3685660	10	9
+Atatürk Primary School	Çalıkuşu Sk. No:1, Maltepe	2915034	4095527	10	9
+Atatürk Primary School	Muradiye Mh. 161. Sk. Pk:31300 İskenderun/hatay	3617382	3657863	10	9
+Kepez Atatürk İlkokulu	Menevis Sk. No:21, Çanakkale	2639918	4010016	10	9
+Ataol Şarap Evi	Çınarlı Çarşı Cd. No:17680 no 10, Bozcaada	2606993	3983526		9
+Keşan Atatürk Stadı	Keşan	2662897	4084320	24	4
+Atatürk İlköğretim Okulu	984. Sokak 33, Pamukkale	2908925	3776650	10	9
+Atatürk İlköğretim Okulu	Cumhuriyet Caddesi 33, Yalova	2927122	4065620	10	9
+Atatürk İlköğretim Okulu	Mehmet Akif Sk. No:8, Suruç	3842106	3697437	10	9
+Atatürk ilköğretim okulu	ikizdere	4055631	4078363	10	4
+Finike Atatürk Ortaokulu	Eski Gümrük Caddesi 77, Finike	3014277	3629388	10	9
+Atatürk Spor Merkezi	İlim Sk. No: 8, Çaycuma	3208356	4142157	24	9
+Atatürk House and Museum	Fevzi Çakmak Cd. No:11, Muratpaşa	3070818	3688074	21	9
+Atalay Performance Club	1421. Sk. No:7/2, Anamur	3285411	3606050	1	4
+Tasucu Ataturk Evi	200 Sok, Silifke	3388404	3631852	21	9
+Ataturk House Museum	Rektör Sipahioğlu Sk. Atatürk Evi ve Müzesi, Alanya	3199969	3654909	21	9
+Ata’dan Balık Restaurant	Mithatpaşa Cd. no: 158, Güzelbahçe	2688726	3837747	1	9
+Ata Kahvaltı Evi	Kuşadası	2725987	3785439	1	4
+Atalay Sürücü Kursu	Menderes Cd. No:222, Buca	2715352	3839182	10	9
+Park Yaşam Ataşehir	Yalı Caher Dudayev Bulvarı Yeni Mahalle Aosb 23, Çiğli	2704767	3849473	4	9
+Gürmar Atakent Mağazası	Yalı Mah, Caher Dudayev Blv No: 123/1, Karşıyaka	2708836	3846759	17	9
+Atakent Veteriner Kliniği	Şht. Celal İşen Sk. No:52, Etimesgut	3261123	3995612	33	9
+Ata Bisiklet and Coffee	1660. Sk. No: 7/B, Karşıyaka	2712697	3846115	33	4
+Atatürk Sports Hall	Ali Çetinkaya Blv No:75, Konak	2714750	3843362		9
+Atatürk Sports Hall	Celal Bayar Ünv. Beden Eğitimi Yüksekokulu No:19, Şehzadeler	2743875	3862245	24	9
+Atatürk Düşünce Derneği	Şht. Hakan Uysal Cd. No:6, Bayraklı	2716892	3846636		9
+10.Yıl Atatürk İlkokulu	Dalama Cd, Köşk	2805208	3784698	10	9
+Atamer Coffee&Patisserie	Ödemiş	2798141	3823438	33	4
+Ramada Hotel Ataköy	Zübeyde Hanım Caddesi 43, Bakırköy	2887082	4097638	4	9
+File Market Atabulvarı	File, Ata Blv No:17, Nilüfer	2895191	4021905	17	9
+Le Profitti Ataevler	Efeler Sitesi, Anıt Sk. No: 17 AD, Nilüfer	2896995	4022477	2	9
+Atakoy Veteriner Poliklinigi	Ata Sitesi B Blok 7/C D:11, Bakırköy	2884745	4098336	33	9
+Divan Pastanesi Ataköy	Nilüfer Sk. No:3, Bakırköy	2884570	4098848	33	9
+Atakoy Ataturk Ortaokulu	Ataköy Mh Yunus Emre Kültür Merkezi Yanı, 9.Kısım, Hanımeli Çiçeği, Bahçelievler	2884732	4098926	10	9
+Pizza V Ataköy	Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5, Yan Yol C No: 22/3 İç, Bakırköy	2883522	4099031	1	9
+Avrupa Konutları Ataköy	Avrupa Konutları Ataköy / Ataköy 7.8.9.10.Kısım Mahallesi Çobançeşme, Bahçelievler	2883646	4099213		9
+Bahçelievler Atatürk İlkokulu	Şirinevler Çavuş Paşa Cad, Seçkin Sk. No:10, Bahçelievler	2884836	4100433	10	9
+Anadolu Balık Atakent	happy center yanı, 5. Cd. No:1, Küçükçekmece	2878490	4105019	1	9
+Sehri Yar Atakent	Kuşlar Tepesi Caddesi 2, Küçükçekmece	2878997	4105671	1	9
+Atakent Aka Anaokulu	Manolya Çk Sk No:5, Küçükçekmece	2877975	4106111	10	9
+Ata Halı Exclusive	Başakşehir, Masko Sanayi Sitesi Yolu Masko AVM No:5	2879117	4106668	33	9
+Beylikdüzü Atatürk Öğretmenevi	Derviş Eroğlu Cd. No : 5, Beylikdüzü	2863679	4100917	4	9
+Atakent Veteriner Polikliniği	Mahmutbey Caddesi 7/1, Küçükçekmece	2879324	4105474	33	9
+Kuaför Hasan Ataköy	mahalle, Defne Sk. Ataköy 7. - 8. Kısım Martı Sitesi L12 f blok no 52, Bakırköy	2885038	4098156	33	9
+Ataköy Pilates Center	L13B Blok 1/I2, Martı Sitesi No:12, Bakırköy	2884981	4098135		9
+My Gym Atakoy	Adnan Kahveci Blv. No:3 No:115, Bakırköy	2885074	4097858	24	9
+Midpoint Ataköy Plus	Adnan Kahveci Blv. No: 3, Bakırköy	2885056	4097908	1	9
+Ataköy Bahçem Restaurant	Ataköy 5. Kısım Çarsısı, Nergis Yolu Sokak 20C, Bakırköy	2885480	4097965	1	9
+Atakan Diş Kliniği	yeni mah. istanbul cad. hacer üstüner apt no:91 k:1 d:4, Lüleburgaz	2735899	4140421	6	9
+Muratlı Ataturk Ilkokulu	Gazi Caddesi 22, Muratlı	2750327	4117490	10	9
+Büyük Atatürk Parkı	Büyükçekmece	2853835	4100103		4
+Beykent Ata Veteriner	Adnan Kahveci Mh. Çalışlar Caddesi No:2 Midpoint Binası Dükkan No:6, Beylikdüzü	2862571	4099409	33	9
+Atam Suites Apartments	Oğul Sokağı No:10, Fatih	2897632	4100352	4	9
+Kemal Atatürk Lisesi	İskele Sk. No:43, Kadıköy	2902812	4099643	10	9
+Ata Detail Center	Dökümcüler Cd NO28/A, Bayrampaşa	2890796	4104826		9
+Atakent Koleji Bayrampaşa	Özgür Sokak 5, Bayrampaşa	2891217	4103791	10	9
+John Paul Ataker	Abdi İpekçi Cd. No:7, Şişli	2899126	4105044	33	9
+Atabey Taş Fırın	1579. Sk. 155. Cad, Isparta	3053589	3776028	33	9
+Club Mustang Atapark	Ender Erturan Sk. No:17, Uşak	2939623	3866846	24	9
+Dr. Necdet Atalık	yenibağlar mah. çayır sk 40/B, Çayır Sk. No:40 B 26170, Tepebaşı	3050826	3978630	6	9
+Atatürk High School	Malhatun Sk. No:1, Odunpazarı	3052569	3976589	10	9
+Ataol Behramoğlu Kitaplığı	Paşa, Odunpazarı	3052325	3976395	26	9
+Besa Ataşehir Evleri	3243. Sk. No:1, Çankaya	3264220	3986371	4	4
+Ata Beauty & Wellness	Orun Villaları, 2716. Cd No:11, Çankaya	3269432	3987294	33	9
+Adana Atatürk Parkı	\t Atatürk Cd, Seyhan	3532430	3699767	20	9
+Atakent Sosyal Tesisleri	ŞOK, Fabrika Caddesi 11, Etimesgut	3261005	3994911	24	9
+Atax Cave Hotel	yukarı cami yanı no:154, Avanos	3484146	3866724	4	9
+Ahlatlıbel Atatürk Parkı	Çankaya Bld. Dinlenme ve Spor Tesisleri	3279178	3984298	20	9
+Ankara AtatURk Caddesi	Ankara Atatürk Caddesi, Yenimahalle	3281245	3991862	21	9
+Ata Hyundai plaza	Mevlana Bulvarı 148, Çankaya	3281352	3989947	33	9
+Yenimahalle Atatürk Ortaokulu	Yahya Kemal Cd. No:24, Yenimahalle	3281837	3996387	10	9
+Atakule Amerikanca Kültür	Simon Bolivar Blv 5/2, Çankaya	3285598	3988493	10	9
+Atakule Veteriner Polikliniği	Kahire Cd. No:6, Çankaya	3286535	3987692	33	9
+Elmadağ Atatürk Stadyumu	Fidanlık Sok Atatürk Bul, Elmadağ	3322908	3992441		9
+Atatürk'ün Termal Köşkü	Gökçedere Mahallesi, 77400 Termal/Yalova, Türkiye	2917364	4060356	21	9
+Yalova Atatürk Stadyumu	Evliya Çelebi Sk. No:1, Yalova	2926083	4065276	24	9
+Çınarcık Atatürk Parkı	Çınarcık	2911653	4064567	20	4
+Kuafor Osman Ataman	Park Meydanı, Rüstempaşa Mahallesi, Cumhuriyet Caddesi, Huzur Sk. 4/1, Yalova	2926966	4065789	33	9
+Atalar - Kartal / İStanbul	Atalar Caddesi 4, Kartal	2917212	4090366	33	9
+Dr. Fırat Atak	Doğu Mahallesi Aydınlıyolu Caddesi, Madalyon Sk. No: 8 İç Kapı No:10, Pendik	2924548	4087712	6	9
+Atan Kardeşler Restoran	Ankara asfaltı 18km no:26, Bursa	2965838	3997191	1	9
+Özel Atacan Koleji	Cemil Akdoğan Sokak 3, Kadıköy	2909747	4097092	10	9
+Yamaha Mototaş Ataşehir	Ayşe Hatun Çeşme Sk. No:8, Ataşehir	2910630	4097999	33	9
+Medicana Ataşehir Hastanesi	Vedat Günyol Cd. No:24, Ataşehir	2910657	4098366	5	9
+Ataşehir Ortopedi Medikal	Küçükbakkalköy Mahallesi Kayışdağı cd, Ali Ay Sk. No:5/B, Ataşehir	2910805	4097967	6	9
+Hera Suit Ataşehir	Setli Sokak 3, Ataşehir	2911084	4098360	4	9
+Pizza Bulls Ataşehir	Attila İlhan Caddesi 33B, Ataşehir	2911097	4098444	1	9
+Dünyagöz Ataşehir Hastanesi	Işıklar Caddesi 23, Ataşehir	2911159	4098436		9
+Bostancı Atatürk Ortaokulu	Prof. Dr. Ali Nihat Tarlan Cd No:40, Kadıköy	2909793	4095768	10	9
+Ben Kuaför Ataşehir	Şerifali Cd. 36/A, Ataşehir	2911975	4098330	33	9
+Ciğerci Bahattin Ataşehir	Kayışdağı Cd. No 130, Ataşehir	2912763	4097896	1	9
+Ataşehir Okyanus Koleji	Hasgül Sokak 26, Ataşehir	2910083	4098917	10	9
+Sia Club Ataşehir	Mor Sumbul Sokagi No:1, Ataşehir	2910207	4099375	24	9
+A+Live Ataşehir	Begonya Sk. No:7, Ataşehir	2910068	4100128		9
+Özel Atabay Anaokulu	Özgür Sokak 33A, Ümraniye	2910977	4101752	10	9
+VakıfBank Ataşehir Şubesi	Atatürk Mahallesi Ataşehir Bulvari No:4B	2911706	4099222	12	9
+Mos kuafor ataşehir	35. Ada Arkartlı Çarşı Atatürk Mah, Ataşehir	2912035	4099254	33	9
+Fit In Time Ataşehir	Atatürk Mahallesi 39. Ada Meriç Caddesi Turkuaz Plaza T:10 B Blok K:3, Ataşehir	2912209	4099086	24	9
+The Place Suites Ataşehir	Hüner Sokak 24, Ümraniye	2912803	4100216	4	9

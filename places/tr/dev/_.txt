@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_79 3_52_80 3_51_80 3_53_79 3_57_75 3_79_80 3_56_80 3_68_76 3_86_78 3_86_76 3_53_78 3_52_81 3_53_83 3_53_82 3_53_81 3_56_82 3_52_82 3_65_79 3_58_82 3_72_82 3_61_73 3_67_82 3_54_82 3_56_73 3_55_73 3_57_73 3_54_76 3_74_82 3_81_82 3_72_74 3_69_75 3_60_81 3_57_80 3_55_82 3_54_74 3_69_73 3_55_79 3_57_81 3_60_72 3_65_75 3_66_74 3_59_82 3_73_82 3_59_72 3_59_73 3_60_74 3_58_73 3_62_73 3_76_81 3_65_72 3_64_73 3_63_73 3_65_73 3_67_72 3_66_72 3_66_73 3_68_73 3_76_76 3_65_82 3_54_77 3_74_79 3_64_72 3_61_79 3_68_74 3_71_73 3_70_73 3_55_76 3_74_74 3_54_75 3_54_73 3_57_82 3_64_79 3_62_76 3_70_82 3_60_79 3_54_79 3_54_81 3_54_80 3_54_78 3_55_80 3_64_82 3_56_77 3_55_77 3_55_74 3_55_75 3_64_74 3_56_75 3_55_78 3_61_80 3_56_74 3_57_76 3_57_77 3_56_76 3_56_78 3_57_78 3_59_81 3_56_79 3_58_80 3_82_79 3_80_75 3_55_81 3_57_79 3_58_81 3_57_74 3_58_75 3_61_82 3_55_83 3_54_83 3_70_76 3_58_74 3_59_74 3_59_75 3_60_75 3_61_74 3_61_75 3_63_75 3_63_74 3_64_75 3_58_76 3_58_77 3_67_75 3_60_76 3_59_77 3_60_77 3_60_78 3_63_76 3_58_78 3_59_78 3_59_76 3_58_79 3_59_79 3_62_77 3_61_77 3_61_78 3_62_78 3_63_78 3_63_77 3_64_76 3_65_78 3_64_78 3_65_76 3_61_76 3_70_77 3_69_74 3_68_75 3_70_74 3_72_77 3_66_75 3_65_77 3_66_76 3_67_76 3_69_77 3_68_78 3_63_81 3_62_79 3_69_76 3_71_77 3_71_76 3_71_74 3_70_75 3_65_83 3_67_77 3_68_77 3_66_78 3_66_79 3_67_79 3_67_78 3_69_78 3_68_79 3_69_79 3_70_79 3_70_78 3_71_79 3_71_78 3_59_80 3_73_75 3_80_77 3_60_80 3_65_80 3_61_81 3_62_81 3_62_80 3_63_80 3_64_80 3_64_81 3_66_80 3_67_80 3_68_80 3_69_81 3_67_81 3_66_81 3_68_81 3_69_80 3_71_81 3_70_81 3_71_80 3_70_80 3_60_82 3_62_82 3_63_82 3_65_81 3_66_82 3_68_82 3_71_72 3_72_72 3_72_71 3_70_84 3_70_83 3_69_83 3_72_73 3_73_72 3_73_73 3_74_73 3_71_75 3_72_79 3_72_80 3_73_80 3_72_76 3_72_78 3_72_75 3_72_81 3_73_81 3_73_76 3_71_83 3_73_74 3_74_75 3_73_78 3_73_79 3_74_78 3_74_81 3_82_75 3_75_81 3_74_80 3_74_77 3_74_76 3_64_83 3_68_83 3_75_74 3_76_73 3_75_75 3_75_77 3_76_78 3_76_77 3_77_74 3_76_75 3_75_76 3_77_75 3_77_76 3_78_76 3_78_77 3_78_74 3_78_73 3_77_73 3_79_74 3_80_74 3_80_73 3_78_75 3_81_74 3_81_75 3_77_77 3_77_78 3_78_79 3_78_78 3_79_78 3_79_79 3_79_77 3_79_76 3_80_76 3_75_79 3_75_80 3_67_83 3_66_83 3_69_82 3_71_82 3_81_76 3_81_77 3_80_78 3_81_78 3_82_78 3_81_79 3_82_77 3_82_76 3_77_79 3_77_80 3_77_81 3_78_81 3_79_81 3_78_80 3_80_80 3_77_82 3_79_82 3_78_82 3_80_81 3_75_82 3_80_79 3_80_82 3_81_80 3_81_81 3_82_80 3_76_80 3_76_79 3_82_82 3_82_74 3_83_75 3_83_77 3_84_76 3_83_78 3_83_79 3_83_76 3_84_77 3_85_75 3_84_75 3_86_75 3_83_74 3_84_74 3_84_80 3_83_80 3_84_79 3_85_80 3_85_79 3_85_78 3_84_78 3_87_79 3_86_79 3_86_80 3_87_80 3_88_79 3_89_74 3_87_78 3_87_77 3_85_74 3_85_76 3_86_77 3_82_81 3_83_81 3_84_81 3_86_81 3_83_82 3_85_81 3_88_77 3_88_76 3_88_75 3_87_75 3_87_74 3_84_82 3_85_83 3_85_82
+Hotel Devamli	Cumhuriyet Cd. No:26, Marmaris	2822999	3680255	4	9
+Devran Restaurant	Şahin Cd. No:5B, Küçükçekmece	2877348	4101111	1	9
+Develi Pide	Ankara Sk. No:10, Odunpazarı	3055648	3976331	1	9
+Deva Okulları	18042 Sk No:19, Şehitkamil	3737913	3707055	10	4
+Urla Devlet Hastanesi	Özbek Yolu Cd. No:15, Urla	2674572	3833047	5	9
+Antalya Devlet Tiyatrosu	Muratpaşa, Evliya Çelebi Cd Muratpaşa/Antalya	3070276	3690037		9
+Kepez Devlet Hastanesi	15 Temmuz Şehitler Caddesi 132/1A, Kepez	3072613	3693238	6	9
+Erdemli Devlet Hastanesi	Yavuz Sultan Selim Bulvarı 70B, Erdemli	3430154	3661029	5	9
+Manavgat Devlet Hastanesi	Şelale Cd. Üzeri, Manavgat	3144055	3679602	5	9
+Kuşadası Devlet Hastanesi	Kuşadası	2726713	3787837	5	4
+Torbalı Devlet Hastanesi	İzmir Aydın Cd. No:81, Torbalı	2735793	3817558	5	9
+Yenice Devlet Hastanesi	Kıbrıs Sk, Yenice	3230561	4120981	5	9
+Kemalpasa Devlet Hastanesi	KIROVASI KÜME BULVARI /8/1 SK, Kemalpaşa	2740970	3843633	5	9
+Turgutlu Devlet Hastanesi	Son Sokak 19, Turgutlu	2769039	3849141		9
+Köyceğiz Devlet Hastanesi	Fevzi Çakmak 1.Sokak No:1, Köyceğiz	2867996	3698021		9
+Ödemiş Devlet Hastanesi	Ortaç Sk. No:10, Ödemiş	2798711	3823059	5	9
+Salihli Devlet Hastanesi	Şühada Cad. No:4, Salihli	2814059	3847837	5	9
+Sarayköy Devlet Hastanesi	Hastane Cd. No: 26, Sarayköy	2892836	3792787	5	9
+Mudanya Devlet Hastanesi	Sarı Cd. No: 2, Mudanya	2892928	4032275	5	9
+Dursunbey Devlet Hastanesi	Taşköprü Cd. No:2, Dursunbey	2863128	3959130	5	9
+Menteşe Devlet Hastanesi	Haluk Özsoy Cd, Menteşe	2836989	3721335		9
+Esenyurt Devlet Hastanesi	19 Mayıs Blv. No:59, Esenyurt	2866800	4102887	5	9
+Hayrabolu Devlet Hastanesi	Hayrabolu	2709988	4121261		4
+Pınarhisar Devlet Hastanesi	92. Sk. NO:28, Pınarhisar	2751664	4163006	5	4
+Silivri Devlet Hastanesi	Nedim Beyazgül Sk. No:4, Silivri	2824993	4107793	5	9
+Başakşehir Devlet Hastanesi	Yunus Emre Cd. No:35/A, Başakşehir	2880864	4111853	5	9
+Bayrampaşa Devlet Hastanesi	Kenar Sokağı No:22, Bayrampaşa	2890306	4104176	5	9
+Arnavutköy Devlet Hastanesi	Eski Edirne Asfaltı Caddesi 1165, Arnavutköy	2874626	4117757	5	9
+Üsküdar Devlet Hastanesi	Üsküdar Devlet Hst	2903840	4101569	5	9
+Eyüpsultan Devlet Hastanesi	Silahtarağa Cd. No:53-57-57/1, Eyüpsultan	2894081	4105724	5	9
+Bucak Devlet Hastanesi	2919. Sk. No: 2 D:70, Bucak	3056493	3747171	5	4
+Başmakçı Devlet Hastanesi	Başmakçı	3000781	3788783	5	4
+Polatlı Devlet Hastanesi	Tevfik Mah. Anıttepe Cad, Polatlı	3212617	3958618	5	9
+Adana Deva Veterinerlik	Toros MH şair hasibe hatun caddesi, Çukurova	3527795	3704959	33	9
+Develİ DÖNer &Emek	Şht. Meryem Yılmaztürk Cd. 75/A, Çankaya	3281960	3991691	1	9
+Everek Develi Pide	Ic Kapi No:, Dis Kapi, No: 4 A, Çankaya	3285193	3992438	1	9
+Yerkoy Devlet Hastanesi	Bekir Bozdağ Bulvarı no : 112, Yerköy	3446221	3964168	5	9
+Sorgun Devlet Hastanesi	Ş. Cemal Şimşek Caddesi 28AZ, Sorgun	3514825	3981646		9
+Sarikaya Devlet Hastanesi	680 Nolu Sk. No:10, Sarıkaya	3538275	3949138	5	9
+Kayseri Devlet Hastanesi	Atatürk Blv. No:87, Kocasinan	3547807	3872847	5	9
+Gemlik Devlet Hastanesi	Cihatlı Sk No:207, Gemlik	2918624	4043319	5	9
+Çınarcık Devlet Hastanesi	Gazi Tevfiköz Sk. No:1, Çınarcık	2911884	4064323	5	9
+Tuzla Devlet Hastanesi	Piri Reis Cd. No:74, Tuzla	2930346	4084445	5	9
+Pendik Devlet Hastanesi	Pendik	2922927	4087709		4
+Maltepe Devlet Hastanesi	Seri Sk. No:28, 34843, Maltepe	2913524	4093731	5	9
+Çekmeköy Devlet Hastanesi	Saray Cd. No:105, Çekmeköy	2923533	4103768	5	9
+Suluova Devlet Hastanesi	Yunus Emre Sk. No:1, Suluova	3565135	4082631	5	9
+Safranbolu Devlet Hastanesi	Safranbolu	3268486	4125288		4
+Nurdağı Devlet Hastanesi	Halide Edip Adıvar Cd, Nurdağı	3673198	3718747	5	9
+Çarşamba Devlet Hastanesi	Çarşamba	3674880	4121021	5	4
+Korgan Devlet Hastanesi	Tepe, Korgan	3734368	4083191	5	9
+Taşköprü Devlet Hastanesi	Saim Tokatlı Cd. No:29/1 29/2 29/3, Taşköprü	3421327	4150397	5	9
+Devebatmaz Kuru Kahve	Gaziler Caddesi, Camii Önü No:23 D:G, Şahinbey	3738520	3706107	2	9
+Özel Deva Hastanesi	Tüfekçi Yusuf Bulvarı 98, Şahinbey	3739466	3706420	5	9
+Nizip Devlet Hastanesi	Nizip	3780220	3700821		4
+Balıklıgöl Devlet Hastanesi	SSK Cd. No:1, Eyyübiye	3877588	3715530	5	9
+Akçakale Devlet Hastanesi	Abdullah Gül Bulvarı 288, Akçakale	3894717	3674761	5	9
+Karakocan Devlet Hastanesi	Hastane Caddesi 14, Karakoçan	4004941	3894732	6	9
+Yaglidere Devlet Hastanesi	Doktor Selçuk Kayaalp Cd. No : 34, Yağlıdere	3862587	4085936	5	9
+Torul Devlet Hastanesi	Atatürk Cd. No:95, Torul	3929596	4056121	5	9
+Vakfıkebir Devlet Hastanesi	vakfıkebir devlet hastanesi	3926899	4104735	5	9
+Rize Devlet Hastanesi	Atatürk Cd, Rize	4051437	4102830	5	9
+Eleşkirt Devlet Hastanesi	Hükümet Konağı Arkası, Eleşkirt	4267918	3979959	5	9
+Kagızman Devlet Hastanesi	Şahindere Mah. İmam Hasan Acara Cad, Kağızman	4311715	4015543	5	9
+Keşan Devlet Diş Hastanesi	Necati İşcan Cd. No:7, Keşan	2663832	4084922	5	9
+Mersin Devlet Opera ve Balesi	Atatürk Cad. Cumhuriyet Meydanı, Akdeniz	3462477	3679393		9
+Mersin Toros Devlet Hastanesi	Akdeniz	3463455	3680569	5	4
+Has Develiler Akkent Subesi	2357. Sk. No:1 D:A, Yenişehir	3455753	3677169	33	4
+Yeni Malkara Devlet Hastanesi	Pınar Cd. No : 3, Malkara	2692992	4088526	5	9
+Aydın Atatürk Devlet Hastanesi	Efeler	2783920	3784035	5	4
+Alaşehir Manisa Devlet Hastanesi	Sarısu Caddesi Ulupınar Bağ Yolu Küme Evleri No:9, Alaşehir	2853337	3834152	5	9
+Uludağ Üniversitesi Devlet Konservatuvarı	Uludağ Ünv. No:244, Nilüfer	2886124	4022106		9
+Kırklareli Lüleburgaz Devlet Hastanesi	İstanbul Caddesi 172, Lüleburgaz	2737583	4139739	5	9
+Aksaray Ozel Devlet Hastanesi	Hacılar Harmanı Mh. E-90 Karayolu Üzeri, Aksaray	3397776	3835739	6	9
+Kocaali Ilce Devlet Hastanesi	Yayla Düzce, Akçakoca Karasu Yolu üzeri, Kocaali	3086198	4107166	5	9
+Garanti BBVA Devrek Şubesi	Vedat Ali Özkan Cd. No: 41, Devrek	3195546	4121723	12	9
+Devrek Güneşi Yöresel Ürünler	Melekler Sokak 2, Devrek	3195669	4121856	1	9
+Cankiri Cerkes Devlet Hastanesi	Reis İsmail Yenigün Cd. No:17, Çerkeş	3289980	4081895	5	9
+Düzce Atatürk Devlet Hastanesi	Uzunmustafa Mah, Düzce	3113717	4084291	5	9
+25 Aralık Devlet Hastanesi	Maraşal Fevzi Çakmak Blv. No:38, Şehitkamil	3736183	3706551	5	9
+Devr-i Alem Para Muzesi	Hasırcı Sk, Şehitkamil	3738202	3706463	21	9
+Savur Ilce Devlet Hastanesi	Savur	4087983	3754508	5	4
+Bingöl Genç Devlet Hastanesi	Kültür Mah. Bingöl Genç Yolu Üzeri Genç	4055216	3874857	6	9
+Duzkoy Ilce Devlet Hastanesi	Düzköy	3942531	4087361	5	4
+Köse İlçe Devlet Hastanesi	Köse	3965842	4020798	5	4
+Opet Devlet Karayolu Caddesi	Sanayi Mahallesi Devlet Karayolu Caddesi, Ortahisar	3974844	4099741	14	9
+Ishakoglu Cayeli Devlet Hastanesi	S.Sabit İshakoğlu Cd, Çayeli	4072709	4109020	5	9
+Van Başkale Devlet Hastanesi	Van Başkale Devlet Hastanesi Ayniyat	4402082	3803711	6	9
+Edremit Devlet Hastanesi Acil Servis	Edremit	2704339	3957645		4
+İzmir Devlet Tiyatrosu Konak Sahnesi	Mithatpaşa Cd. No:110, Konak	2712363	3841462		9
+Akhisar Mustafa Kirazoğlu Devlet Hastanesi	Kirazoğlu Sağlık Kompleksi, 213 Sk. No:2, Akhisar	2783048	3891423	5	9
+Ahmetli Yeni Ilçe Devlet Hastanesi	Atatürk Caddesi 60, Ahmetli	2793415	3852244		9
+Bigadiç Devlet Hastanesi Acil Servis	Gazi Blv. No: 4, Bigadiç	2812730	3939975		9
+Yalova Armutlu İlçe Devlet Hastanesi	Karşıyaka Mahallesi. Hastane Caddesi. Armutlu/YALOVA	2882920	4052499	6	9
+Servergazi Devlet Hastanesi Acil Servis	Merkezefendi	2901902	3777731		4
+Avcılar Murat Kölük Devlet Hastanesi	Yeni Yuva Sk. No:4, Avcılar	2873147	4098461	5	9
+Bahçelievler Devlet Hastanesi Çocuk Acil	Ordu Cd. No:1-7, Bahçelievler	2884481	4100662	5	9
+Çatalca İlyas Çokay Devlet Hastanesi	İstanbul Cd, Çatalca	2846657	4113540	5	9
+Burdur devlet hastanesi acil servis	Burdur	3023062	3771302	5	4
+Ziraat Bankası Develi/Kayseri Şubesi	ibrahimağa Mahallesi cumhuriyet Caddesi no: 8 38400 develi kayseri	3549205	3838751	12	9
+Devlet Tiyatroları 75. Yıl Sahnesi	Çankaya	3285662	3992414		4
+Gürsu Cüneyt Yıldız Devlet Hastanesi	Zafer Mehmet Müezzinoğlu Cad No:52, Mehmet Müezzinoğlu Cad No:52, Gürsu	2917330	4022531	5	9
+Söğüt Devlet Hastanesi Acil Servis	Söğüt	3017605	4003059	5	4
+Sağlık Bakanlığı Karasu Devlet Hastanesi	350. Sokak 27, Karasu	3073812	4108993	5	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+Ataturk Devlet Hastanesi Ek Hizmet Binası	Kaymakam Muammer Kutlu Sokak 1, Germencik	2759239	3787432	6	9
+Yunus Emre Devlet Hastanesi Çocuk Acil	Salih Bozok Cd. No:25/4, Tepebaşı	3048806	3978554	5	9
+Kadınhanı Refik Saime Koyuncu Devlet Hastanesi	Konya Caddesi 15, Kadınhanı	3223326	3823808	6	9
+Inegöl Yeni Devlet Hastanesi KBB Polikliniği	İnegöl	2949769	4008139		4
+Pendik Devlet Hastanesi Kaynarca Semt Polikliniği	Kaynarca Mah., Aydınyolu Cad., Setur Sok., İbni Sina Cd. No:107, Pendik	2925331	4087337	5	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Yunus Emre Devlet Hastanesi Iki Eylul Hizmet Binasi	Mustafa Kemal Atatürk Cd No:56, Odunpazarı	3051199	3977258	5	9
+DevGross	Anadolu Bulvarı 18, Atakum	3635070	4126348	33	9
+Devsan Emlak	Şehri Bahçe, 80030. Sk 3 /2 D:2 B blk, Toroslar	3460124	3680758		9
+Deveciler Palet	5531. Sokak 6, Torbalı	2735983	3818711	2	9
+Deveci Mahallesi	Malkara	2684378	4081707		4
+Develi Marin	Münir Nurettin Selçuk Cd. No:15A, Kadıköy	2904069	4097627	1	9
+Devamet Coffee	Cihangir, E5 Yanyol Avcılar İstikameti No:317, Esenyurt	2869207	4099955	2	9
+Develi Sofrası	Doğanbey Cd. No:30, Güngören	2887271	4102969	1	9
+Develi Cıvıklısı	Saray Mahallesi Anel İş Merkezi Karşısında, Ümraniye	2911578	4102552	1	9
+Devran Koleji	Devran Sk. No:17, Esenler	2887760	4105488	10	9
+Develi Nişantaşı	Abdi İpekçi Cd. No:61A, Şişli	2899318	4104789	1	9
+Develi Etiler	Tepecik Yolu No:22 D:22, Beşiktaş	2903035	4108082	1	9
+Devin Otel	Gölcük Cd. No:13, Isparta	3055015	3777087	4	9
+Devecioglu Egzost	Derince Sk. No:29/1, Selçuklu	3249861	3790347	27	9
+Develi Kaymakamlığı	Elbiz Cd. No:9, Develi	3548978	3838921		9
+Develi Ogretmenevi	İbn-i Sina Caddesi 8, Develi	3548587	3838412	4	9
+Devrez Çukurambar	Ufuk Ünv. Cd 11-9, Çankaya	3280970	3990826	1	9
+Devlet Tiyatroları	Ulus, Istiklal Cd. No:8, Altındağ	3285310	3993839		9
+Develi Ankara	Nene Hatun Caddesi 73, Çankaya	3286856	3989806	1	9
+Deviant Vintage	Büklüm Cd No:45, Çankaya	3285995	3990904	33	9
+Develi Ataşehir	Vedat Günyol Cd. No:9, Ataşehir	2910776	4098541	1	9
+Devrek Optik	Ayanoğlu Sk. no:2, Devrek	3195557	4121772	33	9
+Deveci Mobilya	Eyüp Sultan Caddesi 89, İskenderun	3614656	3656616	33	9
+Deveci Optik	devecioptik@gmail.com, Atatürk Cd. No:142, Osmaniye	3625157	3707357	33	9
+Devrekani Kaymakamlığı	Şht. Teğmen Cemal Tepeli Cd, Devrekani	3384057	4160147		9
+Of Devlet Hastanesi	Sanayi Cd. No:39, 61830, Of	4027064	4094134	5	9
+Devran Lokantası	Yılmaz Cebi Cd. No:16/A, Araklı	4005518	4094056	1	9
+Otel Devran	Meydan Cd. 26/A, Rize	4052104	4102415	4	9
+Marmaris Devlet Hastanesi	Marmaris	2825841	3685934		4
+Datça Devlet Hastanesi	Eski Datça Mahallesi Yüksek Okul Caddesi No:8	2767008	3674357	5	9
+Korkuteli Devlet Hastanesi	Hastane Caddesi 71, Korkuteli	3019226	3706956	5	9
+Finike Devlet Hastanesi	Akdeniz Cd. NO:302, Finike	3015009	3630304	5	9
+Seydikemer Devlet Hastanesi	Korkuteli yolu üzeri, Seydikemer	2939054	3663920	5	9
+Kumluca Devlet Hastanesi	Kumluca	3030665	3636523	5	4
+Kemer Devlet Hastanesi	Dedeler Mevkii, Kemer	3055036	3661532	5	9
+Serik Devlet Hastanesi	2026. Sk, Serik	3108894	3691986	5	4
+Bozyazı Devlet Hastanesi	Bozyazı	3297250	3611541		4
+Gündoğmuş Devlet Hastanesi	15 Temmuz Demokrasi Caddesi No:15, Gündoğmuş	3199966	3680654	5	9
+Anamur Devlet Hastanesi	Sağlık Mahallesi Dr. Abdullah Çelik Cad No:22, Anamur	3284115	3607889	5	9
+Silifke Devlet Hastanesi	6014. Sokak Hastane Caddesi No: 1, Silifke	3391617	3634297		9
+Mut Deveci Otel	Doğancı Mahallesi Atatürk Bulvarı mut mersin	3343929	3664323	4	9
+Gazipaşa Devlet Hastanesi	Hastane Cd, Gazipaşa	3230399	3627405	5	9
+Toros Devlet Hastanesi	Yeni Mah. Cemal Paşa Cad, Mezitli	3453775	3675634	5	9
+Karataş Devlet Hastanesi	Karataş Sokak 2	3538205	3658829	6	9
+Develiler Baklava Merkez	Atatürk Cd No:2, Tarsus	3489487	3691677	33	9
+Menemen Devlet Hastanesi	1249. Sokak 11, Menemen	2708743	3860695	6	9
+Aliağa Devlet Hastanesi	Rumeli Cd. No:7, Aliağa	2697614	3878705	5	9
+Devecioglu Kofte Salonu	Adnan Menderes Cd. No:68/A, Dikili	2688849	3906999	1	9
+Burhaniye Devlet Hastanesi	Ali Kemal Deveciler Blv. No:276, Burhaniye	2696530	3949763	5	9
+Ümraniye Devlet Hastanesi	Adem Yavuz Caddesi 64, Ümraniye	2910213	4103231	5	9
+Bandırma Devlet Hastanesi	Bandırma	2793524	4033924	5	4
+Deveci Sürücü Kursu	175. Sk. No:6, Bornova	2721222	3846144	10	4
+Yok Deve Bar	Taşlık Sk, Bodrum	2743168	3703358		9
+Akhisar devlet hastanesi	8f3f6540ca9bc41, Köprübaşı	2838926	3874006	5	4
+Çine Devlet Hastanesi	Adnan Menderes Blv, Çine	2806010	3760759	5	9
+Kırkağaç Devlet Hastanesi	No:1 58. Sokak, Kırkağaç	2767493	3911245	5	9
+Yatağan Devlet Hastanesi	Yatağan	2813887	3733821	5	4
+Yatağan Devlet Hastanesi	Atatürk Mah. Mustafa Kemal Atatürk Bul.. No:82, Yatağan	2815842	3735282		9
+Demirci Devlet Hastanesi	Demirci, MANİSA	2864190	3902773		9
+Eşme Devlet Hastanesi	Gülmezoğlu Cd. No:106, Eşme	2898967	3839614	5	9
+Sındırgı Devlet Hastanesi	Sındırgı	2817690	3924613		4
+Devlet Malzeme Ofisi	İnönü Bulvarı 18, Çankaya	3283953	3991737		9
+Mustafakemalpaşa Devlet Hastanesi	Kır Yolu Sok No:6, Mustafakemalpaşa	2836356	4002936	5	9
+Orhaneli Devlet Hastanesi	Zafer Caddesi 15, Orhaneli	2898685	3991032	5	9
+Devkon Yapı Gayrimenkul	Pınartepe Turgut Özal 1, Caddesi 56/I, Büyükçekmece	2861694	4100108		9
+Maşuk Devr-i Meyhane	Karadut Sk. No:17/A, Kadıköy	2903075	4099063	1	9
+Taş Devri Kafe	keçecipiri mah. hasköy camii sok, Hasköy Cd. no: 11/1, Beyoğlu	2895127	4103863	2	9
+Denizli Devlet Tiyatrosu	Pamukkale Üniversitesi Kınıklı Yerleşkesi	2909905	3774009		9
+Yesilova Devlet Hastanesi	Merkez, Hastane Cd. No:1, Yeşilova	2975323	3750389	5	9
+Taş Devri Dönercisi	Yavuz Selim Cd. No:24, Merkezefendi	2907898	3780158	1	9
+Akseki Devlet Hastanesi	Atatürk Caddesi 22, Akseki	3178584	3704199	5	9
+Seydişehir Devlet Hastanesi	Prof. Dr. Necmettin Erbakan Caddesi 26, Seydişehir	3183106	3742969	5	9
+Beysehir Devlet Hastanesi	40525 Sk No:1, Beyşehir	3173712	3766761	5	4
+Honaz Devlet Hastanesi	Höyük Cd, Honaz	2926851	3776127	5	9
+Konya Devlet Tiyatrosu	T.C Kültür Turizm Bakanlıgı Devlet Tiyatrosu Abdulaziz Mh, Atatürk, Meram	3248682	3786802		9
+Bozkır Devlet Hastanesi	Fevzi Paşa Cd. No:159, Bozkır	3222787	3718943	5	9
+DEVA Pet Shop	Küçük Kumköprü Cd. No:17 D:c, Karatay	3251691	3786330	33	9
+Karapınar Devlet Hastanesi	133215 sok, Karapınar	3356635	3771375	5	9
+Dinar Devlet Hastanesi	Eski Denizli Caddesi 113, Dinar	3014714	3805721	5	9
+KARAMAN DEVLET HASTANESİ	ALİ ŞAHANE MAH. TURGUT ÖZAL CAD. NO:1 000000 KARAMAN MERKEZ / KARAMAN	3325621	3716547	13	9
+Gediz Devlet Hastanesi	Gediz Devlet Hastanesi, Mehmet Ersoy Cd. No:19/1	2938605	3898568	5	9
+Sivrihisar Devlet Hastanesi	Yunus Emre Mah. Hastane Cad. No:1, Odunpazarı	3052565	3976716	6	9
+Doğanhisar Devlet Hastanesi	Hastane Cd, Doğanhisar	3168498	3814186	5	9
+Niğde Devlet Hastanesi	Niğde	3464664	3796965		4
+Karşıyaka Devlet Hastanesi	Süleyman Vahit Cd, Yüreğir	3533782	3698319	5	9
+Adana Devlet Tiyatrosu	Hacı Ömer Sabancı Kültür Merkezi, Seyhan	3533137	3699044		9
+Deveci Otantik Cafe	Çukurova	3527781	3708466	1	4
+Çiçek Develi Cıvıklısı	Vatan Cd. No:39, Melikgazi	3548753	3871777	1	9
+Şentürk Vestel - Develi	Cumhuriyet Caddesi 6A, Develi	3549219	3838770	33	9
+Emmioglu Develi Civiklisi	Cumhuriyet Meydanı, Elbiz Cd, Develi	3549070	3838950	1	9
+Kaman Devlet Hastanesi	Çiftlikli Mah, Kaman	3372001	3936951	5	9
+Sorgun Devlet Hastanesi	Ş. Cemal Şimşek Caddesi 28AZ, Sorgun	3516180	3981345		9
+Boğazlıyan Devlet Hastanesi	Yenidoğan Mahallesi, Gülveren Caddesi, Bogazlıyan	3585938	3990973	6	9
+Lezzet Develi Cıvıklısı	Tuna Cd. no:12/B, Kocasinan	3551777	3873225	1	9
+Minik Devler Anaokulu	391. Cd. No: 25, Çankaya	3287309	3988474	10	4
+Beştepe Devlet Hastanesi	Alparslan Türkeş Cd. No:57, Yenimahalle	3281513	3992994	5	9
+Devri Alem Sahaf	Kavaklıdere Mahallesi Tunalı Hilmi Cd Kuğulu İş Merkezi, No: 123B/38, Çankaya	3286051	3990282	33	9
+Delice Devlet Hastanesi	Çorum Yol, Delice	3403199	3994002	6	9
+Altınova Devlet Hastanesi	Şht. Dursun Kıldız Cd. No:48, Altınova	2950426	4068905	5	9
+Develi TUZLA Viamarin	Cami Mah. Şehitler Cad. Balıkçılar Sok. No:20 C BlokZK062-63-64, Tuzla	2931838	4081401	1	9
+Develi Pide Salonu	Saimekadın Mh, Bucak Sk. No:4 /C, Mamak	3289056	3992918	1	9
+Yenisehir Devlet Hastanesi	Kurtuluş Mah. Atatürk Cad. İznik Yolu, Yenişehir	2965272	4026832	5	9
+Karamürsel Devlet Hastanesi	Hüseyin Karadeniz Sokak 4, Karamürsel	2958864	4068419	6	9
+Iznik Devlet Hastanesi	üvecik mevki,selçuk mh, İznik	2970989	4041131	5	9
+Paşabahçe Devlet Hastanesi	Saip Molla Caddesi 1, Beykoz	2909751	4111755	5	9
+Akyazi Devlet Hastanesi	İnönü Mahallesi, D-140 Karayolu, Üzeri No: 305A, Akyazı	3059406	4066632	5	9
+Gerede Devlet Hastanesi	Devlet Hst. No:30, Gerede	3219136	4079863		9
+Sungurlu Devlet Hastanesi	9. Cadde 52, Sungurlu	3439800	4017059	5	9
+Çankırı Devlet Hastanesi		3360760	4062421		4
+Corum Devlet Tiyatrosu	Hamit Kaplan Caddesi 3, Çorum	3496442	4055484		9
+Suşehri Devlet Hastanesi	Suşehri Devlet Hastanesi	3585938	4044695	6	9
+Derince Devlet Hastanesi	Çavdar Cd. No:15, Derince	2981445	4076073	5	9
+Kandıra devlet hastanesi	Kabaağaç Cd. No:54, Kandıra	3013159	4106456	5	9
+Yenikent Devlet Hastanesi	Karaman M. Cahit Kıraç Bulvarı, Adapazarı	3034621	4084935	5	9
+Hendek Devlet Hastanesi	4083 Sokak No:4, Hendek	3072133	4077016	5	9
+Devrek Total 2	Kırıklar Caddesi 97C, Devrek	3194499	4119798	14	9
+Ekol pastanesi devrek	Kamçı Sk, Devrek	3195566	4121904	33	9
+Yüksel Mobilya Devrek	Karaseller Sokak 9, Devrek	3195316	4121976	33	9
+Karabük Devlet Hastanesi	Fevzi Çakmak Caddesi 42, Karabük	3261017	4119764	5	9
+Arac Devlet Hastanesi	Hastane Cd. Yeni Mahallesi NO: 56, Araç	3332580	4124482	5	9
+Zonguldak Devlet Hastanesi	Hastane Sk, Zonguldak	3177819	4145044	5	9
+Feke Devlet Hastahanesi	İslam, Feke	3592046	3781631	5	9
+Ladik Devlet Hastanesi	Ladik	3589445	4091251	5	4
+Tufanbeyli Devlet Hastanesi	Tufanbeyli	3621343	3825797	5	4
+Dörtyol Devlet Hastanesi	Hastane Üstü Sokak 2, Dörtyol	3621330	3682851	5	9
+Bafra Devlet Hastanesinde	Bafra	3592980	4155161	5	4
+Yildizeli Devlet Hastanesi	Nazmi Yaraş Cad No:31/3, Yıldızeli	3661578	3987088	5	9
+Tokat Devlet Hastanesi	Tokat Devlet Hst	3656429	4032797		9
+Niksar Devlet Hastanesi	3 Hızır Sok, Hızır Sok No:3, Niksar	3695938	4057521	5	9
+SİVAS Devlet Tiyatrosu	ATATÜRK KÜLTÜR MERKEZİ, Sivas	3701074	3974352		9
+Gaziantep Devlet Tiyatrosu	: İncilipınar mah. 4 Nolu Cadde Büyükşehir Belediyesi Binas, Şehitkamil	3737298	3706590		9
+Bartın Devlet Hastanesi	Kanlı Irmak Cd, Bartın	3235494	4162805		9
+Çaycuma Devlet Hastanesi	Çay Mahallesi, Topbaşı Mevki Çay Mah., 67900 Çaycuma/Zonguldak	3205445	4137499	6	9
+Çınar Devlet Hastanesi	Cumhuriyet Mh., Cumhuriyet Bulvarı, Karşıyaka Sk. No:27, 21750 No:27, Çınar	4040547	3773038	5	9
+Hozat Devlet Hastanesi	Cumhuriyet Cad, Hozat	3922147	3910602	6	9
+Palu Devlet Hastanesi	Ali Rıza Sertipoğlu Cd, Palu	3992685	3869495	5	9
+Gürgentepe Devlet Hastanesi	Hastane Sok, Gürgentepe	3760272	4078757	5	9
+Gölköy Devlet Hastanesi	Mahallesi Cami, Armutluk Küme Evler 49, Gölköy	3762912	4068315	6	9
+Devrekani State Hospital	Çağdaş No:1, Devrekani	3383200	4160383	5	9
+Cide Devlet Hastanesi	Hastane Sokak 43, Cide	3299529	4189069		9
+Ayancık Devlet Hastanesi	Yalı Mah. Cumhuriyet Cad, Ayancık	3458453	4192715	5	9
+Bingöl Devlet Hastanesi	Hasan Basri Cd. No: 66, Bingöl	4050986	3889312	5	9
+Bayburt Devlet Hastanesi	Bayburt	4021118	4026559	5	4
+Şiran Devlet Hastanesi	Numanağa Cd No:195, Şiran	3912428	4017991	5	9
+Tirebolu Devlet Hastanesi	Hamam Sokak 1, Tirebolu	3882844	4100399		9
+Surmene Devlet Hastanesi	Soğuksu Caddesi No:5, Sürmene	4013160	4091149	5	9
+Sebinkarahisar Devlet Hastanesi	Ara Güler Caddesi 21, Şebinkarahisar	3842590	4029890	5	9
+Kaçkar Devlet Hastanesi	Kaçkar Sokak 27, Pazar	4094362	4117985	5	9
+Fındıklı Devlet Hastanesi	Muzaffer Birben Cad No:33, Fındıklı	4113626	4126663	5	9
+Kurtalan Devlet Hastanesi	Devlet Hastanesi, Kurtalan	4169431	3792832	5	9
+Muş Devlet Hastanesi	Muş	4151883	3874389	5	4
+Muş Devlet Hastanesi	Saray Mahallesi, Tekel Depoları Yanı , Bitlis Yolu Üzeri	4210360	3839341	6	9
+Bitlis Devlet Hastanesi	Bitlis	4214040	3844168	5	4
+Devran Emlak ve Otomotiv	Yunusemre Mahallesi Asayiş sokak Bilal Yapı kooperatifi altı No:6 , Palandöken	4127635	3988747		9
+Şırnak Devlet Hastanesi	Nucan Caddesi No:34, Şırnak	4244141	3751686	5	9
+Horasan Devlet Hastanesi	Adnan Menderes Mahalesi Profosör Recep Akdağ Cad. No:20, Horasan	4214830	4002873	5	9
+Sarıkamıs Devlet Hastanesi	Devlet Hastanesi, Kubilay 2. Sokak Kapı No:3/A, Sarıkamış	4260077	4033349	5	9
+Bulanik Devlet Hastanesi	Suat İshakoğlu Cad, Bulanık	4227483	3909502	5	9
+MalazgİRt Devlet Hastanesİ	MALAZGİRT DEVLET HASTANESİ	4255079	3915300	5	9
+Patnos Devlet Hastanesi	Adilcevaz yolu üzeri 5.km, Patnos	4301045	3907969	6	9
+DEVE Cafe & Bistro	Ömeroğlu Cd. No:35, 36700, Kağızman	4311905	4014293	2	9
+Iğdır Devlet Hastanesi	Iğdır	4407141	3993766	5	4
+Şemdinli Devlet Hastanesi	Semdinli	4457238	3730743		4
+Van Devlet Tiyatrosu	Fevzi Çakmak Cad, İpekyolu	4339826	3849778		9
+Gole Devlet Hastanesi	Oltu Cad. No:93, Göle	4262350	4078819	5	9
+Ozalp Devlet Hastanesi	Mahmudiye Mah. Sosyal Konutlar Küme Evleri No: 13/1, D:1, Özalp	4397166	3865742	5	9
+Hakkari Devlet Hastanesi	Dağgöl Mahallesi, 30000 Hakkâri Merkez/Hakkari	4373510	3757172	5	9
+Posof Devlet Hastanesi	Ardahan Cd, Posof	4272853	4150356	5	9
+Yusufeli Devlet Hastanesi	Yusufeli	4155075	4081289		4
+Devlet Su Isleri Misafirhanesi	Menekşe-2 Cd. No:22, Çankaya	3285019	3992131	4	9
+Öz Develi Cıvıklı Salonu	Göksu Caddesi 68, Kepez	3070725	3693426	1	9
+Has Develiler Cafe & Patisserie	33166. Sk 37-39, Mezitli	3453679	3676173	33	4
+İzmir Selçuk Devlet Hastanesi	İzmir Selçuk Devlet Hastanesi	2733056	3795231	6	9
+Aydın Atatürk Devlet Hastanesi	Cumhuriyet Caddesi 63, Şuhut	3234373	3716032	6	9
+Merkez Efendi Devlet Hastanesi	Mimar Sinan Blv. No:141/A, Yunusemre	2740660	3861453	5	9
+Sultanhisar İlçe Devlet Hastanesi	Sultanhisar	2815126	3788533	5	4
+Beydag Ilce Devlet Hastanesi	Sağlık Sk. No:3/5, Beydağ	2821672	3808443	5	9
+Marmaraereğlisi İlçe Devlet Hastanesi	Marmaraereğlisi	2793193	4097279	5	4
+Edirne Havsa Devlet Hastanesi	Havsa Devlet Hastanesi	2681036	4155056	6	9
+İstanbul Üniversitesi Devlet Konservatuvarı	Rıhtım Caddesi 1, Kadıköy	2902362	4099216	11	9
+Sütçüler İlçe Devlet Hastanesi	Sütçüler	3097244	3749324	5	4
+Konya Meram Devlet Hastanesi	Yeni Meram Cd. No:97	3244665	3786100	5	9
+Denizli Çal Devlet Hastanesi	Çal	2939246	3808170		4
+Hisarcık Ilçe Devlet Hastanesi	Mimar Sinan Caddesi 1, Hisarcık	2922228	3925073	5	9
+Evciler Ilce Devlet Hastanesi	Fati̇h Mahallesi̇, Evciler	2989297	3803296	6	9
+Haydarlı İlçe Devlet Hastanesi	Örnek Mahallesi Hastane Caddesi, Bolvadin	3104529	3871385	6	9
+Uluborlu Ilçe Devlet Hastanesi	Gazi Blv. No:145, 32650, Uluborlu	3045701	3807757	5	9
+Pozanti 80.yil Devlet Hastanesi	Pozanti	3487374	3746019		4
+Çukurova Devlet Senfoni Orkestrası	Çukurova Devlet Senfoni Orkestrası Adana Büyükşehir Belediyesi Konser, Seyhan	3532576	3699319		9
+Diş Hekimi Devrim AYNAL	Çınarlı Mahallesi 61022 Sk. Ova Apt. No:9 İç Kapı No:1 (Zemin Kat, Seyhan	3532378	3699530	6	9
+Yeşilhisar İlçe Devlet Hastanesi	NO :44, İstasyon Cd, Yeşilhisar	3508662	3835756	5	9
+Adana Çukurova Devlet Hastanesi	83027. Sokak 4, Çukurova	3528027	3706027	5	9
+Develi İmkb Fen Lisesi	Aşık Seyrani Cd, Develi	3546188	3838432	10	9
+Develi Sporfit Spor Merkezi	Sporfit spor merkezi, Aşık Seyrani Cd. no:60/A, Develi	3549283	3839314	24	9
+Aras Kargo Develi Şubesi	İbrahimağa Mahallesi Cumhuriyet Caddesi No: 60/A, Kayseri	3549050	3838520		9
+Develi Rehberlik Ve Araştırma Merkezi	Maviler Sk. No:15 Kat:3-4, Develi	3548965	3838574		9
+Çukurova Üniversitesi Devlet Konservatuvarı	Çukurova Üniversitesi Devlet Konservatuvarı 01330 Yüreğir / Adana, Sarıçam	3536209	3705851	11	9
+Yeni Ceyhan Devlet Hastanesi	Adatepe Mahallesi, Ceyhan	3583528	3701624	6	9
+Ankara Palas Devlet Konukevi	Cumhuriyet Caddesi 9, Altındağ	3285235	3994066	32	9
+Cayırova Fatih Devlet Hastanesi	232. Sokak, Çayırova	2938382	4082539	6	9
+Kocaeli Dilovası Devlet Hastanesi	Çerkeşli Caddesi 33, Dilovası	2956776	4081241	6	9
+Gölpazarı İlçe Devlet Hastanesi	Fevzi Çakmak Cd. No:23, Gölpazarı	3031392	4028198	5	9
+Sakarya Akyazı Devlet Hastanesi	Akyazı Devlet Hastanesi	3057624	4063968	6	9
+Karadeniz Ereğli Devlet Hastanesi	Kaynarca Cd. No:309, Ereğli	3149213	4128142	5	9
+Devrek Anatolian High School	Mesut Özil Cad. Sazlık Çayı Mevkii No:14, Devrek	3197030	4123265	10	9
+Devrek Elmacıksu Yeşilbaşlar Ticaret	Yeşil Başlar Sk, Devrek	3195839	4122044		9
+Sinop Atatürk Devlet Hastanesi	Otopark, Sinop Erfelek Yolu	3507773	4200475	5	9
+Devecioğlu Et Mangal Keyfi	Atatürk Bl. No:5, Atakum	3621654	4138013	1	9
+Ordu Fatsa Devlet Hastanesi	Ordu Fatsa Devlet Hastanesi, Korgan	3734477	4082909	6	9
+Abdulkadir Yuksel Devlet Hastanesi	Havaalanıyolu Cd. No:302, Şahinbey	3741700	3705656	5	9
+Diyarbakır Ergani Devlet Hastanesi	"Dicle Cad, Toki Toplu Konut", Ergani	3978167	3826304	6	9
+Kiğı İlçe Devlet Hastanesi	Kığı Yolu	4035009	3931100	5	9
+Giresun Alucra Devlet Hastanesi	Alucra Giresun	3876083	4033220	6	9
+Trabzon Fatih Devlet Hastanesi	Trabzonspor Bulvarı 119, Ortahisar	3970153	4100145		9
+Persembe Ilce Devlet Hastanesi	Kacalı Mh, Fevzi Çakmak Cd. Pk:52750, Perşembe	3777470	4106281	5	9
+Eruh İlçe Devlet Hastanesi	118. Sk. No:10, Eruh	4217890	3774831	5	4
+Murgul İlçe Devlet Hastanesi	Sağlık Sk, Murgul	4156249	4127717		9
+Kars Harakani Devlet Hastanesi	İsmail Aytemiz Bl No:55, Kars	4309059	4057318	5	9
+Çanakkale Devlet Hastanesi Ek Binası	İnönü Cd. No:123, Çanakkale	2640759	4014955		9
+Uzunköprü Devlet Hastanesi Acil Servis	19 Mayıs Cd No:45, Uzunköprü	2668953	4126462	5	9
+Dalaman Devlet Hastanesi Çocuk Servisi	Dalaman	2881061	3678487	5	4
+Deva Ağız ve Diş Sağlığı Polikliniği	İnönü Cd. 564/C, Konak	2708263	3839361	6	9
+Fehime Fahik Kocagöz Devlet Hastanesi	Söke	2740306	3776456		4
+Dokuz Eylul Universitesi Devlet Konservatuvari	DEÜ Kaynaklar Yerleşkesi 207L, Buca	2720434	3836749	10	9
+75. Yıl Milas Devlet Hastanesi	Suçum Mevki, Milas	2776259	3733294	5	9
+Nazilli Devlet Hastanesi Palyatif Servis	622. Sk. No:15, Nazilli	2833735	3792080	5	4
+Erdek Neyyire Sıtkı Devlet Hastanesi	Hükümet Cd. No:3, Erdek	2779217	4039562	5	9
+Kayseri Develi Genç Gazililer Derneği	Fatih Caddesi 24, Bağcılar	2885415	4104185		9
+Kayseri Develi Genç Gazililer Derneği	Fatih Caddesi 24, Bağcılar	2885790	4104073		9
+Luleburgaz Devlet Hastanesi 2 Bina	Donatım Sok, Lüleburgaz	2736513	4140134		9
+Muratlı Devlet Hastanesi Acil Servis	Muratlı	2749334	4115722		4
+Çerkezköy Devlet Hastanesi Psikiyatri Polikliniği	Çerkezköy	2801116	4128474	5	4
+Devlet Tiyatrosu Üsküdar Tekel Sahnesi	Paşalimanı Caddesi 66, Üsküdar	2902168	4103166		9
+Öz Develi Etli Pide Salonu	Billurcu Sokak 5, Beyoğlu	2898348	4103421	1	9
+ITU Turk Musikisi Devlet Konservatuari	Maçka Cd, Beşiktaş	2899639	4104498	10	9
+Beşiktaş Sait Çiftçi Devlet Hastanesi	Barbaros Bulvarı 107, Beşiktaş	2900851	4105182		9
+Afyonkarahisar İscehisar İlçe Devlet Hastanesi	Ankara Caddesi 36, İscehisar	3075064	3886198	6	9
+Etimesgut Devlet Hastanesi Acil Servisi	Ulubatlı Hasan Cd No:4, Etimesgut	3266753	3994553	5	9
+Eregli Devlet Hastanesi Anestezi Klinigi	Yurt Caddesi 1, Ereğli	3405706	3747142	6	9
+Ürgüp Devlet Hastanesi Acil Servi	Ürgüp	3491293	3863247		4
+Ceyhan Devlet Hastanesi Acil Bölümü	Ceyhan	3581939	3702604		4
+Devlet Su İşleri Genel Müdürlüğü	Anadolu Bulvarı 9, Çankaya	3278580	3991103		9
+Tarihi Develi Döner Ulus Samanpazarı	Anafartalar Caddesi 72C, Altındağ	3286080	3993643	1	9
+Gölcük NECATİ ÇELİK DEVLET HASTANESİ	Amiral Kemal Kayacan Cd. No:1, Gölcük	2979552	4071980	5	9
+Akbank Düzce Atatürk Dev.Has ATM	Muncurlu Koyu Duzce Devlet Hastanesi Muncurlu Hızm	3113694	4084310		9
+Kargı Devlet Hastanesi Diyaliz Merkezi	Kargı Küme Evler 105	3449274	4113565	5	9
+Deva ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	224. Sokak 29, Kırıkhan	3635836	3648289		9
+Darende Hulusi Efendi Devlet Hastanesi	Darende	3748892	3856722	5	4
+Adiyaman 400 Yatakli Devlet Hastanesi	ADIYAMAN	3832310	3776742	5	4
+Akçadağ şehit Gökhan Devlet Hastanesi	kültür malallesi, Akçadağ	3796497	3834095	5	9
+Bismil Devlet Hastanesi Acil Servis	Esnaf Cd. No:19, Bismil	4066482	3784951	6	9
+Diyarbakır Selahaddin Eyyubi Devlet Hastanesi	Şeref Özinal Caddesi Yenişehir Mahallesi, Diyarbakır	4001795	3810845	6	9
+Diyarbakır Selahaddin Eyyubi Devlet Hastanesi	Dr. Şeref İnal Öz Cad, Yenişehir	4023993	3791861	5	9
+Boyabat 75. Yıl Devlet Hastanesi	Erol Demirkol Caddesi 6, Boyabat	3478380	4146383	5	9
+Durağan Devlet Hastanesi Acil Servis	Sağlık Sk. no:5, Durağan	3504627	4142089		9
+Bayram Halil Araklı Devlet Hastanesi	Eski Yol Küme Evleri No:39/A, Araklı	4004372	4091680	5	9
+Yüksekova Devlet Hastanesi Acil Servis	Yüksekova	4422731	3756823	5	4
+Canakkale Mehmet Akif Ersoy Devlet Hastanesi	Rauf Denktaş Caddesi 19, Çanakkale	2641696	4009878		9
+Atatürk Devlet Hastanesi Palyatif Bakım Merkezi	Gazi mahallesi, Vali, Recep Yazıcıoğlu Caddesi No:7, itfaiye yanı, Kepez	3071295	3694244	5	9
+Gaziemir Nevvar Salih İşgören Devlet Hastanesi	Nevvar Salih İşgören Caddesi 16, Gaziemir	2713289	3831135	5	9
+Alsancak Nevvar Salih İşgören Devlet Hastanesi	Ali Çetinkaya Blv No:26, Konak	2714317	3843431	5	9
+Devlet Su İşleri 2. Bölge Müdürlüğü	Sanayi Cd. No:37, Bornova	2719728	3844895		9
+Ege Üniversitesi Devlet Türk Musikisi Konservatuvarı	Devlet Türk Konservatuvarı, Ege Üniversitesi Kampüsü, Bornova	2721785	3845751	11	9
+Manisa Devlet Hastanesi Muradiye Semt Poliklinigi	İstasyon Caddesi 153, Yunusemre	2733182	3865435	6	9
+Deva Ağız ve Diş Sağlığı Merkez Şb.	Çayır Sok. No:4, Altıeylül	2789456	3961613	6	9
+Isparta Sehit Yunus Emre Devlet Hastanesi	Atatürk Blv. 81/A, Isparta	3057292	3778853	5	9
+Akşehir Devlet Hastanesi İnsan Kaynakları Birimi	Akşehir	3144250	3834515		4
+Etimesgut Şehit Sait Ertürk Devlet Hastanesi	Leylak Caddesi 5, Etimesgut	3266814	3994531		9
+Develi Amerikan Kültür Yabancı Dil Kursu	Vatan Sokak 6 A-B, Develi	3548299	3839329	10	9
+Uzumcu Medical Devices and Medical Gas Systems	Kumludere Caddesi No: 5, Gölbaşı	3281645	3970841		9
+Pendik Devlet Hastanesi Kurtkoy Semt Poliklinigi	Millet Cd. No:28, Pendik	2930740	4092525	5	9
+İskenderun Devlet Hastanesi Dahiliye Yoğun Bakım	İskenderun	3617400	3658173	5	4
+Kilis Devlet Hastanesi Fizik Tedavi Ünitesi	Kilis	3710917	3670347		4
+Silk Road Museum Hotel (Deveciler Hanı)	Tokat	3654543	4031571	4	4
+Hilvan Şehit Halit Şiltak Devlet Hastanesi	Ahmet Arif Caddesi 2, Siverek	3895427	3758652	6	9
+Hınıs Şehit Yavuz Yürekseven Devlet Hastanesi	Cumhuriyet Caddesi, Hınıs	4169950	3936780	6	9
+Arhav Devlet Hastanesi Acil Servis Girisi	2. Sk, Arhavi	4129988	4135117		4
+Izmir Devlet Tiyatrosu Karsiyaka Ragip Haykir Sahnesi	Tiyatro Sk. No:43, Karşıyaka	2711851	3845731		9
+Simav Doç. Dr. İsmail Karakuyu Devlet Hastanesi	Yeni Mahalle, Doktor Naci Eren Caddesi No:1, Simav	2898981	3909237	5	9
+Esenyurt Devlet Hastanesi Hale Ishakoglu Ek Binasi	Sıdıka Cebecioğlu Sk. No:10, Esenyurt	2868302	4103239	5	9
+Denizli Çivril Şehit Hilmi Öz Devlet Hastanesi	Yukarı Mah. Cumhuriyet_6 Cad. No:383 Çivril/ DENİZLİ	2974067	3830875	5	9
+Tuzlukçu Şehit Halim Ünal İlçe Devlet Hastanesi	Celal Şen Cd. No:1, Tuzlukçu	3162636	3847604	5	9
+Yeşil Devlet Hatun Anadolu İmam Hatip Lisesi	2. Beyazıt Sokak 1/1, Yıldırım	2907641	4018191	10	9
+Kilis Prof Dr Alaeddin Yavasca Devlet Hastanesi	Avukat, Yaşar AKTÜRK Mahallesi, Şevket Bulut Cd, Kilis	3715374	3672212	5	9
+KAHRAMANMARAŞ DEVLET TİYATROSU / Necip Fazıl Kısakürek Sahnesi	İsmet Karaokur Bulvarı 3, Onikişubat	3689838	3758562		9
+Prof. Dr. A. İlhan Özdemir Devlet Hastanesi	Teyyaredüzü Mah, Atatürk Blv. No:323, Giresun	3834847	4090924	5	9
+Etimesgut Belediyesi Devlet Bahçeli Eğitim Spor ve Yaşam Merkezi	Bağlıca Blv, Etimesgut	3263507	3989579	24	9
+İkizdere Hakkı Emine Ekşi İlçe Entegre Devlet Hastanesi	İkizdere	4055853	4078057	5	4
+Devridaim	Başakçı Sokak 12A, Kadıköy	2902704	4099446		9

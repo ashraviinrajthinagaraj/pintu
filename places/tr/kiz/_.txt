@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_54_76 3_53_77 3_53_76 3_52_80 3_51_80 3_53_78 3_57_78 3_52_79 3_53_81 3_74_74 3_56_73 3_58_80 3_58_81 3_53_83 3_61_77 3_73_75 3_53_82 3_52_82 3_68_74 3_68_75 3_55_73 3_71_82 3_57_74 3_57_73 3_59_72 3_59_73 3_59_77 3_60_76 3_58_72 3_68_76 3_68_77 3_61_73 3_58_73 3_60_75 3_65_79 3_60_72 3_60_73 3_71_83 3_54_83 3_72_74 3_68_78 3_58_82 3_62_73 3_63_73 3_56_74 3_65_72 3_64_73 3_66_72 3_67_72 3_67_73 3_68_73 3_66_73 3_72_82 3_54_81 3_62_82 3_68_72 3_69_73 3_66_74 3_81_82 3_64_72 3_57_82 3_54_75 3_54_74 3_54_82 3_59_78 3_73_82 3_61_81 3_77_75 3_60_81 3_66_80 3_72_71 3_64_83 3_81_79 3_70_76 3_75_74 3_84_77 3_65_82 3_69_82 3_59_80 3_63_80 3_73_74 3_83_76 3_82_76 3_70_78 3_71_73 3_54_77 3_74_76 3_53_79 3_54_79 3_54_78 3_54_80 3_55_80 3_62_76 3_72_72 3_71_79 3_54_73 3_55_74 3_55_75 3_55_76 3_73_80 3_56_75 3_62_81 3_65_80 3_72_79 3_55_77 3_55_78 3_75_81 3_56_76 3_57_76 3_57_77 3_56_77 3_55_79 3_57_75 3_56_78 3_57_80 3_57_81 3_70_74 3_55_82 3_72_73 3_82_79 3_86_81 3_70_77 3_59_81 3_58_77 3_56_79 3_56_80 3_57_79 3_67_82 3_59_76 3_55_81 3_84_76 3_58_75 3_56_82 3_55_83 3_58_74 3_59_75 3_59_74 3_60_74 3_61_74 3_61_75 3_63_75 3_72_75 3_62_74 3_81_74 3_63_74 3_64_75 3_65_75 3_65_76 3_64_79 3_58_76 3_58_78 3_59_79 3_58_79 3_62_77 3_61_79 3_60_79 3_63_78 3_60_78 3_63_76 3_60_77 3_65_78 3_65_77 3_64_76 3_76_79 3_61_76 3_65_73 3_65_74 3_67_74 3_69_74 3_70_73 3_71_77 3_67_75 3_66_76 3_67_76 3_79_82 3_69_75 3_69_76 3_69_77 3_69_81 3_74_79 3_71_75 3_70_75 3_71_74 3_67_78 3_66_78 3_66_79 3_69_78 3_68_79 3_69_79 3_70_79 3_67_79 3_77_74 3_60_80 3_76_75 3_59_82 3_65_81 3_64_81 3_62_80 3_63_81 3_64_80 3_79_81 3_70_81 3_67_80 3_67_81 3_68_80 3_71_81 3_60_82 3_61_82 3_74_82 3_63_82 3_64_82 3_66_81 3_66_82 3_68_82 3_70_82 3_70_80 3_73_72 3_74_73 3_72_80 3_72_77 3_72_78 3_72_81 3_73_81 3_73_76 3_72_83 3_73_73 3_83_75 3_73_79 3_74_77 3_74_80 3_74_81 3_66_83 3_68_83 3_76_73 3_75_75 3_74_75 3_76_76 3_76_74 3_76_78 3_78_76 3_78_77 3_78_73 3_77_73 3_79_74 3_80_74 3_78_75 3_79_75 3_79_78 3_84_75 3_78_79 3_79_79 3_79_77 3_79_76 3_80_76 3_82_75 3_80_75 3_75_79 3_75_80 3_76_81 3_67_83 3_69_83 3_70_84 3_70_83 3_81_77 3_82_77 3_77_79 3_77_81 3_78_81 3_78_80 3_79_80 3_77_82 3_78_82 3_75_82 3_80_80 3_80_81 3_80_82 3_81_81 3_76_80 3_82_74 3_83_77 3_83_78 3_83_74 3_84_74 3_82_80 3_83_80 3_85_78 3_86_78 3_87_79 3_85_79 3_86_79 3_86_80 3_88_79 3_88_78 3_87_78 3_87_77 3_86_76 3_86_77 3_82_82 3_84_81 3_85_80 3_83_82
+Kıztaşı Muhallebicisi	Sofular Cd. No:51/A, Fatih	2894923	4101618	33	9
+Kızılkayalar Kadıköy	Mühürdar Cd. No:16/A, Kadıköy	2902476	4099031	3	9
+Kızılkayalar Taksim	Sıraselviler Cd. No:2/C, Beyoğlu	2898475	4103594	3	9
+Kızılkayalar Beşiktaş	Köyiçi Cd No: 21/A, Beşiktaş	2900460	4104350	3	9
+Kızılay AVM	Kızılay, Atatürk Blv, AVM, Çankaya	3285331	3992129	19	9
+MADO Kızılay	Kızılay, Ziya Gökalp Cd. No:13, Çankaya	3285689	3992129	1	9
+Kızılkayalar Şaşkınbakkal	Suadiye Mh. Bağdat Cd, Noter Sk. No: 21/A, Kadıköy	2907519	4096310	3	9
+Datca Kızılbuk Koyu	Datça kızılbük	2757799	3668422	1	9
+Talya Kız Yurdu	3157. Sk. No:2, Kepez	3064810	3691332	4	4
+Deniz Kızı Gümüldür	Meryem Ana Cd. No:35, Menderes	2703478	3805589	1	9
+Sinerji Kız Koleji	Bahçetepe Hobi Bahçeleri Üstü Kayaşehir, Mahallesi, Başakşehir	2877021	4110022	10	9
+Gorgulu Pastaneleri Kiziltoprak	Bağdat Cad. 46/A, Kadıköy	2904021	4098293	33	9
+Mercure Ankara Kizilay	Demirtepe, Yeşilırmak Cd. No:14, Çankaya	3284871	3992507	4	9
+MediaMarkt Kızılay AVM	Atatürk Blv, AVM No:96, Çankaya	3285354	3992158	33	9
+Ing Kizilay Subesi	Ziya Gökalp Cd. No:17/A, Çankaya	3285762	3992141	12	9
+Aydın Ihlamur Kız Yurdu	2012. Sokak 5, Efeler	2784473	3783958	4	9
+Küçük Yayla Kızların Yeri	Avşar Kıyıkışlacık yolu üzeri, Milas	2771857	3726118	1	9
+Akdeniz Ozel Kiz Yurdu	Molla Gürani Cd. No:39, Fatih	2894197	4101301	4	9
+Kızılhisar Kalesi Dinlenme Tesisleri	Denizli Muğla Yolu, Serinhisar	2927980	3756670	4	9
+Kandilli Kiz Anadolu Lisesi	Liseli Sk. 1/A, Üsküdar	2905734	4107126	10	9
+Park Dedeman Kızılay Ankara	Meşrutiyet Mahallesi, Ziya Gökalp Cd. No:8, Çankaya	3285571	3992070	4	9
+Özel Becanlar Kız Yurdu	Yalova Vergı Daıresı, Rahmi Üstel Caddesi 11	2926172	4064907	4	9
+Özel Kariyer Kız Yurdu	Turan Güneş Caddesi 21, İzmit	2993602	4076743	4	9
+Yapı Kredi - Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:1B, Mardin	4059153	3719422	12	9
+Çanakkale Ayperi Kız Öğrenci Yurdu	Deniz Binbaşı Nazmi Bey sokak No.1, Çanakkale	2641723	4014807	4	9
+Türk Kızılayı Kan Bağışı Merkezi	Kemal Köker Cd, Şahinbey	3737120	3706379		9
+Elit Kiz Ogrenci Yurdu Kütahya	Öğretmenler Caddesi 24, Kütahya	2999066	3942275	10	9
+Afyon Bilgiseli Kiz Ogrenci Yurdu	Cevat Ahmet Paşa Cd. No:49, Afyonkarahisar	3055077	3875542	4	9
+Zahide Hanım Kız Öğrenci Yurdu	Necatibey Cd. No:55, Çankaya	3284824	3992257	4	9
+By Moda Cafe ve Bistro Kizilay Subesi	İzmir-1 Cd. No:18A, Çankaya	3285340	3992308	2	9
+Özel Fırat Kız Öğrenci Yurdu	Karacabey Sk. No:12, Altındağ	3286921	3993205	4	9
+Kiziltepe Final Akademi Anadolu Lisesi	928. Sk. No: 12, Kızıltepe	4059315	3719352	10	4
+Özel Çanakkale İnci Kız Öğrenci Yurdu	Teoman Alpay Cd. NO:2/1, Çanakkale	2641501	4016120	4	9
+Alanya Kız Anadolu İmam Hatip Lisesi	Güller Pınarı Mh, Alanya	3201426	3655050	10	9
+Suzan Divrik Kız Teknik ve Meslek Lisesi	1737. Sk. No:68/A, Karşıyaka	2711276	3845592	10	4
+Özel Arya Deluxe Kız Öğrenci Yurdu	Doğu Gazi Bulvarı 202, Efeler	2785781	3784785	4	9
+Hasbahçe Kız Anadolu İmam Hatip Lisesi	Dünür Sk. No:35, Kağıthane	2896830	4106855	10	9
+Hacı Süleyman Çakır Kız Anadolu Lisesi	Süleyman Çakır Caddesi 1, Odunpazarı	3051962	3976957	10	9
+Sarar Kiz Anadolu Imam Hatip Lisesi	Sarper Blv No:20, Odunpazarı	3053571	3977042	10	9
+Özel Erdem Yükseköğretim Kız Öğrenci Yurdu	Efsa Nur Sokak 1, Karabük	3264762	4121997	4	9
+Giresun Kız Anadolu İmam Hatip Lisesi	Şht. Tuğgeneral Bahtiyar Aydın Cd. No: 54, Giresun	3833699	4091138	10	9
+Hızır Reis Kız Anadolu İmam Hatip Lisesi	207. Sk. No:4, Bağcılar	2884123	4102535	10	4
+Tenzile Erdogan Kiz Anadolu Imam Hatip Lisesi	Yalnız Selvi Caddesi/Asma Sokak No:8, Üsküdar	2906828	4106327	10	9
+Uluslararası Pendik Kız Anadolu İmam Hatip lisesi	Yunus Cd. No:4, 34893, Pendik	2921907	4088201	10	9
+Özel İnsan Vakfı Aksa Yükseköğretim Kız Öğrenci Yurdu	854. Sk. No:3, Konyaaltı	3064540	3688734	4	4
+Cevdet Aynur Mayruk Kiz Anadolu Imam Hatip Lisesi	Gemlik	2916528	4042418	10	4
+Kızılkeçili	Edremit	2692103	3961576		4
+Kızıltaş Kuyumculuk	Burhanettin Onat Cd. 90/D, Muratpaşa	3071736	3687855	33	9
+Kızılağaç Bodrum	Kızılağaç, Bodrum	2748217	3704118		9
+Kızlarağası Hanı	Kızlarağası Hanı Hanı 871 Sokak No:19/106 Hisarönü, Konak	2713278	3842117	32	9
+Marintek Kızıltoprak	Camii Sk 1-2, Kadıköy	2903975	4098457	33	9
+Kızılcadağ Ortaokulu	Antalya Denizli Yolu	2996464	3701494	10	9
+Kızılay Otel	Kızılay Myd. NO:3, Beyşehir	3172574	3767785	4	9
+Kızılcaören İlkokulu	Kızılcaören Köyü İç Yolu, Kütahya	3024309	3919521	10	9
+Kızılötesi Bilgisayar	Molla fenari cad, 42. Sk. no:2, Karaman	3321874	3718389	33	9
+Kiz Bakkal	Mücahitler Cd. 216/A, Seyhan	3529662	3701948	18	9
+Rossmann Kızılay	Atatürk Blv No:143 / A, Çankaya	3285456	3991553	33	9
+OrijinDent Kızılay	Necatibey Cd. No:16/14, Çankaya	3285394	3992599	6	9
+Kızıklar Ortaokul	2. Okul Cd. No:3, Yıldırım	2917620	4019363	10	9
+Kızılomerli Koyu	Kızıloğlak Köyü Canik	3600059	3739518	4	9
+Kızılomerli Koyu	Kızıloğlak Köyü Canik	3598886	3738604	4	9
+Kızıltepe kaymakamlığı	711. Sk, Kızıltepe	4059510	3718510		4
+Kizilay Anaokulu	Muvahhide Bayırman Cd No:12, Fatsa	3750499	4102789	10	9
+Kızıltaş Köyü	Kızıltaş Köyü, Dereli	3828138	4057437		9
+Kızlar Tepesi	Siirt	4193673	3793279	20	4
+Kızıltoprak Mahallesi Muhtarlığı	957. Sk. No:5, Muratpaşa	3072541	3688889		4
+Kızılkardeşler Kahvaltı Salonu	Çanakkale Asfaltı-Türkelli Cd. No:48, Menemen	2702471	3866828	1	9
+Kızıklı Zeytin Yağları	Çırçır Cd. No:9, Burhaniye	2696839	3949623		9
+Kizilates Surucu Kursu	Atatürk Blv. No:57, Kemalpaşa	2742060	3842639	10	9
+Nazlı Kız Anaokulu	Atatürk Blv. No:122, Nazilli	2833811	3791877	10	9
+Erenköy Kız Lisesi	Ömerpaşa Sokak 82, Kadıköy	2907350	4097718	10	9
+Lider Kokoreç Kızıltoprak	Bağdat Cad. Vedat İş Merk. 41/C, Kadıköy	2904031	4098348	3	9
+Kızıltoprak Sürücü Kursu	Bağdat Cad. No:47, Kadıköy	2904060	4098293	10	9
+Bafra Pide Kızıltoprak	Kurular Apt, Hasanamir Sok. No:21, Kadıköy	2904294	4098405	1	9
+Kağıthane Kızılay Hospital	Burcu Sk. No:9, Kağıthane	2897074	4108267	5	9
+Kızgın Döner Denizli	6059. Sk. No: 4B, Pamukkale	2909659	3774366	1	4
+Kızıklıoğlu Endüstriyel Soğutma	Beşikkaya Cd. No:1, Kütahya	2997949	3941269		9
+Kiziloren Dag Restaurant	Beyşehir Caddesi No: 518, Meram	3215199	3789906	1	9
+Adana Kiz Lisesi	Süleyman Demirel Bul, Çukurova	3529149	3705295	10	9
+Ankara Kız Yurdu	Şht. Meryem Yılmaztürk Cd. No:82, Çankaya	3281902	3991820	4	9
+Optimum Başarı Kızılay	Optimum Başarı Kursları Kızılay, İzmir 2. Cadde 43, Çankaya	3285136	3992141	11	9
+Cadı'nın Evi Kızılay	Selanik Caddesi 41, Çankaya	3285741	3991841	2	9
+Kızılay Bıçak Pazarı	Cumhuriyet mahallesi sakarya caddesi, İnkılap Sk. No:8 D:2, Çankaya	3285593	3992223	33	9
+Serince Çiğköfte Kızılay	kızılay, Ziya Gökalp Cd. No:24/a, Çankaya	3285902	3992144	1	9
+Kızılkaya Business Hotel	Tuğrul Cd. No:11, Körfez	2978626	4076004	4	9
+Kızılkayalar Bağdat Caddesi	Bağdat Caddesi 367B, Kadıköy	2907519	4096310	3	9
+Çiftlik Kasabı Kızılcahamam	Şehit Mehmet Erdem Caddesi 16, Kızılcahamam	3264735	4047120	33	9
+Tekkekoy Kızılay Baskanlıgı	Tekkeköy Kızılay Başkanlığı	3640744	4123835		9
+Kızılırmak Butik Otel	Samsun üniversitesi ballıca kampüsü yanı, Tekel Cd. No:2, 19 Mayıs	3611438	4151318	4	9
+Sanlıurfa Kız Lisesi	11 Nisan Fuar Cad	3879080	3715583	10	9
+Akbank Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:11, Mardin	4059260	3719312	12	9
+VakıfBank Kızıltepe Şubesi	Cumhuriyet Mahallesi Hastane Caddesi No:1/A Kızıltepe/Mardin	4059156	3719419	12	9
+Kızıltepe Toki İlkokulu	Mardin Caddesi 339, Kızıltepe	4062523	3723191	10	9
+Peugeot Kızıltepe Otomotıv	Mardin Cd. No:32 D:348, Kızıltepe	4062143	3722002	33	9
+Sarayduzu Kızılırmak Mahallesi	Merkez Mah, Saraydüzü	3483413	4132533		9
+18mart kız öğrenci yurdu	Bahriye Üçok Caddesi 7, Çanakkale	2641426	4015701	4	9
+Kızlan Tatil Köyü Datça	Kızlan köyü, Datça	2769273	3677405		9
+Ramada Resort by Wyndham Kızkalesi	Kirazlı Cd. 45 A, Erdemli	3415493	3647984	4	9
+Kızılay Kan Bağışı Noktası	1. Cadde 120, Yenişehir	3459146	3678302		9
+Kız Teknik Ve Meslek Lisesi	Alan Sokak 24, Lüleburgaz	2734894	4140057	10	9
+Pelin Kız Öğrenci Yurdu	8/5. Sk. No:11, Buca	2718344	3838406	4	4
+Kızıl Kardeşler Unlu Mamüller	Diyem Kahya Cd. No:23, Menemen	2707036	3860865	33	9
+Türk Kızılayı İzmir Şubesi	Kültür Mah., Şehit Nevres Bulv Kızılay İş Merkezi, No: 3, K: 1, Konak	2713596	3842889		9
+Agakoy Kyk Kız Yurdu	Agaköy, Biga	2715732	4028601	4	9
+Kizilhisarli Mustafa Pasa Camii	Kızılhisarlı Mustafa Paşa Cami, Bodrum	2742968	3703292	9	9
+Aydın Germencik Kızılcapınar Koyu	Germenci̇k	2754870	3788157	4	4
+Elit Kız Öğrenci Yurdu	Garaj Caddesi 15, Efeler	2784209	3783874	4	9
+Çomakdağ Köy Meydanı-Kızılağaç	Kızılağaç Köyü, Milas	2774433	3741270		9
+Bursa Anadolu Kız Lisesi	Kız Okulu Sk No:13, Osmangazi	2906419	4018065	10	9
+Tan Kiz Ogrenci Aparti	Hürriyet Mahallesi, Çay Sk No:4, 59020 Tekirdağ Merkez, Süleymanpaşa	2757477	4098783	4	9
+Diş Hekimi Sertaç Kızılkaya	Cennet Mah, E-5 Yanyol No:108, Küçükçekmece	2878112	4098560	6	9
+Kuveyt Türk Kıztaşı Şubesi	Macar Kardeşler Cd. No: 43, Fatih	2895119	4101627	12	9
+İstanbul Safir Kız Yurdu	Nalbant Demir Sokak 17, Fatih	2895068	4101735	4	9
+Deniz Kızı Balık Restaurant	Çakmaktaşı Sk. No:5 No:3, Fatih	2896500	4100409	1	9
+Çamlıca Kız Anadolu Lisesi	Acıbadem Caddesi 131, Üsküdar	2904845	4100826	10	9
+Türkiye Kızılay Derneği İstiklal Şubesi	Tarlabaşı Blv No:79, Beyoğlu	2897858	4103589		9
+Santral Kız Ögrenci Yurdu	Mehtap Cd. No:15-17, Eyüpsultan	2894754	4106754	4	9
+Yıldız Kızılcan Güzellik Salonu	orkide Sok, Levazım Adnan Saygun Cad, Orkide Apt No:1 D:5, Beşiktaş	2902916	4107218	33	9
+Kızıloğlu CNC Mobilya Dekorasyon	1005. Sk. No:14, Merkezefendi	2907741	3780139	33	4
+Kızılören Kekikli Et Mangal	Meram	3211152	3788243	1	4
+Hasanoglu Baklava Kızılcıklı Subesi	Kızılcıklı Mahmut Pehlivan Caddesi 3B, Tepebaşı	3051428	3977851	33	9
+Tuana Kız Öğrenci Yurdu	İvedik Caddesi 20, Yenimahalle	3281860	3995717	4	9
+Merada Fırın Coffee Kızılay	Meşrutiyet Cd. No:10/A, Çankaya	3285568	3991782	2	9
+Karikatür Bi Kafe Kızılay	Karanfil Sk. No:49, Çankaya	3285581	3991628	2	9
+Otel Selanik Ankara Kızılay	Selanik Cd No:47, Çankaya	3285765	3991767	4	9
+Ardıçlar Kız Öğrenci Yurdu	19. Sk. No:63, Çankaya	3282236	3992684	4	4
+Öz KIZILAY SÜRÜCÜ KURSU	Ziya Gökalp Cd. No: 9 D:13, Çankaya	3285556	3992101	10	9
+Kuveyt Türk Ankara Kızılay	Mithatpaşa Cd. No: 31/A, Çankaya	3285757	3992299	12	9
+Garanti BBVA Kizilay Subesi	Ziya Gökalp Cd. Belediye No:15, Çankaya	3285714	3992139	12	9
+Lion City Hotel Kızılay	Bayındır-2 Sk. No: 35, Çankaya	3285796	3992066	4	9
+Gülistan Kız Kur'an Kursu	Akpınar Cd, İnegöl	2953233	4009920	10	9
+Altintepe Kizilay Tip Merkezi	Cihadiye Cd. No:40, Maltepe	2910456	4095511		9
+Kızılcahamam Başkan Mangal Restoran	Kazım Karabekir Cd, Kızılcahamam	3264256	4046959	1	9
+Sila Kiz Ogrenci Yurdu	Koru Sk, Adapazarı	3039054	4075488	4	9
+Asyalı Kız Öğrenci Yurdu	708. Sokak 11, Serdivan	3036779	4075991	4	9
+Kızılcık Tepe Orman Park		3068695	4105227	1	4
+Ova Kız Öğrenci Yurdu	merkez park karşısı, Kızıltan Ulukavak Caddesi, Elif Sk. No:4, Safranbolu	3268112	4125330	4	9
+Doğankent Kız Öğrenci Yurdu	İsmet İnönü Cd. No : 50, Atakum	3624928	4134015	4	9
+Kuveyt Türk Kızılırmak Şubesi	Atatürk Blv. No:91A, Sivas	3702556	3974569	12	9
+Taşköprü Meydan Kızılay Otobüs	Taşköprü	3421498	4150987	20	4
+Garanti BBVA Kızıltepe Şubesi	Hastane Cd. No: 41/B, Kızıltepe	4059408	3719065	12	9
+Artukbey Coffee Shop Kızıltepe	berat apartmanı, Hastane Cd. no: 57, Kızıltepe	4059435	3719013	2	9
+Sütçü Kız Kahvaltı Cafe	Halkbankası Yanı, Cumhuriyet Cd. Baran İş Merkezi Teras Kat, Tatvan	4228804	3849336	1	9
+Özel Serdar Kız Öğrenci Yurdu	Malazgirt Sk. no:47, Çanakkale	2642080	4014592	4	9
+Türk Kızılayı Kan Bağışı Merkezi	Eski Datça Yolu No:52, Marmaris	2826674	3685712		9
+Türk Kızılayı Kan Bağışı Merkezi	Sanayi Sk. No:34 D:B, Osmangazi	2908381	4026797		9
+Antalya Alya Kiz Öğrenci Yurdu	707. Sk, Antalya	3065537	3688449	4	4
+Kızılboğa Danışmanlık Dil ve Konuşma Merkezi	1940. Sk. Ankara Apt Kat:3/3, Yenişehir	3458638	3678419		9
+Şevket Kizir Difference Hair Studio	Hamam Sokak 1, Bodrum	2742563	3703643	33	9
+Kız Kalesi - Tarihi Pelit Kafe	Toptepe, Tire	2774241	3808228	2	9
+Kizilcakoy Sehit Idris Atalan Ilkokulu	İç Yolu, Efeler	2776728	3786950	10	9
+Özel Uludağ Kiz Öğrenci Yurdu	Atatürk Bulvarı 40D, Nilüfer	2884072	4022773	4	9
+Necatibey Kız Teknik Ve Meslek Lisesi	Rakım Sokak 8, Osmangazi	2906648	4018001	10	9
+NKÜ Kampüs Kız Öğrenci Yurdu	Süleymanpaşa	2758460	4099513	24	4
+Türkiye Kızılay Derneği Sultangazi Şube Başkanlığı	62. Sk. No:15, Sultangazi	2885815	4110980		4
+Sabiha Hanım Kız Yurdu Aksaray	Horhor Cad, Fatih	2895065	4101284	4	9
+Ziraat Bankası Kızıltoprak/İstanbul Şubesi	Fenerbahçe Mahallesi Bağdat Caddesi No: 42 / 1 34725 Kadıköy İstanbul	2904016	4098302	12	9
+Kız Kulesi Özel Eğitim Merkezi	Halk Cd. No:40, Üsküdar	2901469	4102026	10	9
+Küçükköy Kız Teknik ve Meslek Lisesi	1181. Sokak 7, Gaziosmanpaşa	2889817	4107697	10	9
+Köyceğiz Meram Kızılören et Mangal	Köyceğiz Caddesi 39, Meram	3242542	3786580	1	9
+Kuzey Piliç Başoğlu Kızarmış Tavuk	İstiklal Cd. No:152 D:A, Pamukkale	2909897	3776482	1	9
+Isparta Hayırlar Kız Kur'an Kursu	Süleyman Demirel Cd. No:161, Isparta	3053908	3779630	10	9
+Selçuklu Merkez Kız Kuran Kursu	Eylül Sk, Selçuklu	3249659	3794731	9	9
+KYK Latife Hanım Kız Yurdu	Destan Sokak 1, Uşak	2931749	3867443	4	9
+Kampüs Anadolu Kız Öğrenci Yurdu	Okan Sokak 62, Tepebaşı	3049876	3979539	11	9
+Kızılay Eskişehir İlkyardım Eğitim Merkezi	Atılgan İş Merkezi, Başan Sokak 1, Odunpazarı	3051797	3977588		9
+Mukrime Hatun Kız Ogrenci Yurdu	Nimet Sokak 14, Tepebaşı	3051671	3979200		9
+Yapı Kredi - Adana Kızılay Caddesi	Karasoku Mahallesi Kızılay Caddesi No:49A, Adana	3532925	3698506	12	9
+Atalay Emek Kız Öğrenci Yurdu	4. Sk. No: 9, Çankaya	3281592	3991804	4	4
+Dikmen Ogretmen Necla Kizilbag Ortaokulu	Sinan Cd. No:10, Çankaya	3284018	3987911	10	9
+Profen Akademi Eğitim Kurumları Kızılay	Atatürk Blv No:111, 06420, Çankaya	3285468	3991838	10	9
+KYK Gazi Kız Öğrenci Yurdu	Emnıyet Mahallesı, Yenimahalle	3282438	3993909		9
+Anakent Bahcelievler Kiz Ogrenci Yurdu	Azerbaycan Cd. No:83, Çankaya	3282826	3992382	4	9
+Türk Kızılayı Kartal Anadolu Lisesi	Akmecit Sokak 2, Kartal	2919654	4089029	10	9
+Özel Piyano Kız Öğrenci Yurdu	Libya Cd. No:38, Çankaya	3286278	3991820	4	9
+Ogretmen Necla Kizilbag Anadolu Lisesi	Seyran Cd. No:80, Çankaya	3287173	3990889	10	9
+Üsküdar Çengelköy Yükseköğrenim Kız Yurdu	Goncalar Sokak 1, Üsküdar	2907686	4105022	4	9
+Yurdagül Kızarmış Piliç ve Közde Kanatçı	Sapanca Yolu Cd. no 426, Kartepe	3011194	4071802	1	9
+Yunus Emre Kız Kuran Kursu	Adapazarı	3031384	4086218	9	4
+Karabük Kız Yurdu Bahtiyar Kökemli	Karabük Yeşil Mah. Mevki.Eski Kamu Hastaneler Birliği Yanı	3263062	4120379	4	9
+Özel Akademi Kız Öğrenci Yurdu	Kastamonu	3377120	4142264	4	4
+MG Yaşam Kız Öğrenci Yurdu	5033. Sk. No:6, Atakum	3622819	4136896	4	4
+Bartın Elif Kız Öğrenci Yurdu	Atatürk Sokak 44, Bartın	3231961	4162215	4	9
+Özel Hazar Kız Öğrenci Yurdu	Özel Hazar Kız Öğrenci Yurdu, Orduzu, Ankara Gaziantep Karayolu, Battalgazi	3837825	3834968	4	9
+Ziraat Bankası Kızıltepe/Mardin Şubesi	Yeni Mahallesi Hükümet Caddesi No: 9 47400 Kızıltepe Mardin	4058350	3719190	12	9
+Kızıltepe Sosyal Hizmet Merkezi Müdürlüğü	Hastane Cd, Kızıltepe	4059407	3719029		9
+İzmir Kız Anadolu İmam Hatip Lisesi	65/13. Sk. No:30, Karabağlar	2706590	3839557	10	4
+İzmir Ulusoy Kız ve Erkek Öğrenci Yurdu	1746/1. Sokak 11, Bornova	2723132	3844898	4	9
+Milas Kız Anadolu İmam Hatip Lisesi	Sanayi Cd. No:8, Milas	2778019	3730516	10	9
+Söke Kız Anadolu İmam Hatip Lisesi	Hoca Ahmet Yesevi Sk. No:5, Söke	2742002	3776218	10	9
+Tostçu Talat maça kızı oyun cafe	2010. Sk. No:14, Efeler	2784467	3783831	33	4
+Ozel Derin Rezidans Kiz Ogrenci Yurdu	Selanik Cd. No:123, Efeler	2785843	3784776	10	9
+Muzaffer Emiroglu Pratik Kiz Sanat Okulu	İnönü Cd, Bigadiç	2813111	3939176	10	9
+Bursa Özel Akın Kız Öğrenci Apartı	Kamelya Caddesi 33, Nilüfer	2884970	4022994	4	9
+Kızılay Yüksek Öğrenim Kız Öğrenci Yurdu	3. Bağış Sk. No:1/1, Osmangazi	2904796	4019042	4	9
+Esenyurt Kız Anadolu Imam Hatip Lisesi	Sultaniye Mahallesi Aşık Şenlik Caddesi, 654. Sk. No:1, Esenyurt	2868650	4103867	10	9
+Türk Kızılayı Avrupa Bölge Kan Merkezi	İnönü Caddesi 86, Bağcılar	2882968	4105588	5	9
+Kızılpınar Belediyesi Çok Programlı Anadolu Lisesi	İrgin sokak no 48, Çerkezköy	2797256	4126112	10	9
+Özel Safir Denizli Kız Öğrenci Yurdu	Yunus Emre Cd. No. 111/A, Pamukkale	2910927	3774303	4	9
+Kiziloren Kuzuhan Et Mangal ve Koy KahvaltIsI	Konya - Beyşehir Yolu 28.km Kızılören Mevki, Beyşehir Cd. No:514, Meram	3215660	3789671	1	9
+Gediz Kiz Anadolu Imam Hatip Lisesi	283. Sk. No 17, Gediz	2939665	3899780	10	4
+Ihsan Sabancı Kız Teknik ve Meslek Lisesi	Turhan Cemal Beriker Blv. No:167, Seyhan	3531028	3699252	10	9
+Sincan Kız Anadolu İmam Hatip Lisesi	Yavuz Sk. No:108, Sincan	3259234	3995641	10	9
+Kestel Kız Anadolu İmam Hatip Lisesi	Kartal Sk. No 1, Kestel	2921296	4018726	10	9
+Yalova Ozel Elif Kiz Ogrenci Yurdu	DERE MAHALLESİ VATAN CADDESİ, Nar Sk. No:5, 77200, Yalova	2926414	4064379	4	9
+İntaş Kız Anadolu İmam Hatip Lisesi	Ferit Bey Sk. No:17, Kadıköy	2908087	4097893	10	9
+30 Agustos Kız Teknik ve Meslek Lisesi	3001. Cadde, Ümraniye	2909930	4100959	10	9
+Osmangazi Kiz Anadolu Imam Hatip Lisesi	Osmangazi mahallesi Mertler Caddesi Müze Sokak No 5 Sancaktepe	2924801	4098499	10	9
+Kahramankazan Kız Anadolu İmam Hatip Lisesi	Cihan Cd. No:38, Kahramankazan	3267973	4018575	10	9
+Ahmet Edis Faik Anadolu Lisesi Kızlar	Vezirköprü	3546056	4113570	10	4
+Özel İnci Yükseköğretim Kız Öğrenci Yurdu	Üstün Sk. No:12, Kastamonu	3377320	4142325	4	9
+ErbAA Kız Anadolu İmam Hatip Lisesi	Şehit Astsubay Salih Yıldırım Caddesi No 41, Erbaa	3655886	4067152	10	9
+Eyyübiye Kız Anadolu İmam Hatip Lisesi	5077. Sok. No:79, Eyyübiye	3881100	3710622	10	9
+Midyat Aziz Önen Kız Anadolu Lisesi	Bahçelievler Mah. Cumhuriyet Bulvarı No: 146 Midyat/Mardin	4135600	3741836	10	9
+İSMET TAN Yüksek öğrenim Kız öğrenci Yurdu	Hasanpaşa Sokak 25, Çanakkale	2641287	4015820	4	9
+Hayme Ana Kiz Anadolu Imam Hatip Lisesi	707. Sk. No:5, Konyaaltı	3065521	3688353	10	4
+Kalkan Mustafa Kocakaya Kiz Teknik Meslek Lisesi	Kaş	2941389	3626559		4
+Zeynep Gülin Öngör Kız Teknik Ve Meslek Lisesi	Akhisar	2780404	3890258	10	4
+Şeyh Edebali Kız Anadolu Imam Hatip Lisesi	Vardar Cd. No:19, Osmangazi	2907181	4019614	10	9
+Ümmü Mihcen Kız Anadolu Imam Hatip Lisesi	820. Sk, Bağcılar	2886449	4103442	10	4
+Ito Gungoren Kiz Anadolu Imam Hatip Lisesi	Emine Pars Sokağı No:4, 34165, Güngören	2887384	4102791	9	9
+Özel İBB Bayrampaşa Yükseköğrenim Kız Öğrenci Yurdu	Akpınar Cd. No:97-99, Bayrampaşa	2889840	4104102	4	9
+TC Sariyer Kiz Anadolu Imam Hatip Lisesi	Dr. Hilmi Alantar Sk. No:6, Sarıyer	2905690	4111555	10	9
+Şehit Nuri Pamir Anadolu Kız Pansiyonu Lisesi	Pansiyon Sk. No:1, Bor	3456025	3788750	10	9
+Türk Kızılayı İç Anadolu Bölge Kan Merkezi	Iç Anadolu Bölge Kan Merkezi Talas Yol	3553568	3869714	6	9
+Luggage Storage Kızılay Metro Station - Radical Storage	15 Konur Sokağı, Çankaya	3285638	3991848		9
+Fevzi Çakmak Mustafa Kızıklı Aile Sağlık Merkezi	Murat Cd. No:10, Kocasinan	3551053	3873307	5	9
+Istanbul Atasehir Kiz Anadolu Imam Hatip Lisesi	Kızıl, Barbaros Mahallesi Atatürk Cad, Begonya Sk. No:7, Ataşehir	2910069	4099629	10	9
+Ozel Amasya Akademik Kiz Ogrenci Apartlari ve Yurtlari	Akbilek Köprüsü No:24, Amasya	3580499	4065216	4	9
+Samsun Canik Kız Anadolu İmam Hatip Lisesi	Sandıklı Sk. No:13 Gazi 55080, Canik	3634835	4126723	9	9
+Ayşe Rıza Kasapoğlu Kız Anadolu İmam Hatip Lisesi	8523. Sk. No:21, Manavgat	3143105	3679288	10	4
+Özlüce Nurettin Topçu Kız Anadolu İmam Hatip Lisesi	Açelyalı Sokak No:2, Nilüfer	2888951	4022291	10	9
+İstanbul Aydın Üniversitesi Kız Öğrenci Yurdu ve Yaşam Merkezi	1012. Sk. 4-6, Küçükçekmece	2879060	4098895	4	4
+Şehit Türkan Tekin Kız Anadolu İmam Hatip Lisesi	3. Sok. No:4, Beyşehir	3172938	3766784	10	9
+Kız Teknik Ogretim Olgunlasma Enstitusu Anadolu Kız Meslek	Kıbrıs Şehitleri Caddesi 55, Odunpazarı	3051626	3976838	10	9
+Şehit Erol İnce Kız Anadolu İmam Hatip Lisesi	Reşit Paşa Cd. No:28, Ümraniye	2910579	4101930	10	9
+Şehit Adil Büyükcengiz Kız Anadolu İmam Hatip Lisesi	Fehim Sokağı No:3, Pendik	2931137	4093108	10	9
+Vali Mustafa Büyük Kız Anadolu İmam Hatip Lisesi	Çark Cd. No:159, Adapazarı	3038777	4077536	10	9
+Nurettin Canikli Anadolu İmam Hatip Lisesi Kız Pansiyonu	Giresun Nurettin Canikli Anadolu İmam Hatip Lisesi, Pazar Cd. No:35	3844086	4091053	10	9
+Darıca Şehit Hasan Kaya Kız Anadolu İmam Hatip Lisesi	Bağdat Cd. No:38/1, Darıca	2936975	4077838	10	9
+Karatay Prof. Dr. Omer Dincer Kiz Anadolu Imam Hatip Lisesi	Akabe Mah Antalya, Çevre Yolu Caddesi No:2, Karatay	3254471	3785625	10	9
+Kızkalesi Motel	Site Sk, Erdemli	3414537	3646271	4	9
+Kızılay Bodrum	Fevzi Çakmak Caddesi 1, Bodrum	2739526	3705476		9
+Kızılay Bodrum	Fevzi Çakmak Caddesi 1, Bodrum	2740027	3705532		9
+Kemalpasa Kızıluzumkoyu	Kızılüzümköyü Kemalpaşa İzmir	2736564	3844008	4	9
+Kızılca Vadi	Kemalpaşa	2749294	3839204	1	4
+Kızgın Döner	Adnan Menderes Blv. No:19, Pendik	2923497	4088359	3	9
+Kizilpinar Ilkokulu	İstiklal Cd. Pk:59530, Çerkezköy	2796497	4126752	10	9
+İStİKbal Kiziltoprak	Bağdat caddesi Yolaç plaza, İSTİKBAL KIZILTOPRAK, Kadıköy	2903982	4098365	33	9
+Kızılvadi Restaurant	Kızılçukur mevkii, Ürgüp	3486058	3865267	1	9
+Kızılay Hastanesi	Halit Narin Caddesi 5, Melikgazi	3549348	3871332	5	9
+Kızıltepe Dağevi	Çiftlik içi küme evler 3628 sokak No: 5, Kayseri	3549824	3865313	2	9
+Chocolabs Kizilay	Eyin İş Merkezi, Selanik Cd No:44/26, Çankaya	3285683	3991910		9
+Kızılay Darıca	Atatürk Caddesi 2, Darıca	2939846	4077960		9
+Kizilcahamam Belediyesi	Cengiz Topel Cd. No:8, Kızılcahamam	3264828	4047107		9
+Kızılırmak Belediyesi	Nevzat Ayaz Cd. No:1, Kızılırmak	3398685	4034740		9
+Kızılırmak İlkokulu	Mülazim Şükrü Sk, Bafra	3590538	4157229	10	9
+Kızılırmak İlkokulu	Rahmi Günay Cd. No:10, Sivas	3701376	3975253	10	9
+Cunda Kızılca Hotel	Mevlana Cd. No: 55, Ayvalık	2666448	3933203	4	9
+Tarsus Kızılmurat Mahallesi	Ali Menteşoğlu Caddesi 7, Tarsus	3489552	3692003		9
+Kızıldeli Şarap Evi	86. Sk, Buca	2717242	3838377		4
+Faruk Kizikli Ilkokulu	Naci Kamış Blv. No:3, Burhaniye	2697687	3950219	10	9
+Kızılay Subesi Aydın	Kızılay Caddesi 12, Efeler	2783815	3784893		9
+Kızlarağası Dibek Kahvesi	871. Sk. No: 135, Konak	2713360	3841874	2	4
+GÜLay Kiz Yurdu	Üçoluk Caddesi 39, Nilüfer	2884829	4022973	4	9
+Kizilirmak Doner and Iskender	Yarımburgaz Cd. No: 20, Küçükçekmece	2876816	4102976	1	9
+Paşa Kızı Restoran	Çamlıbel Cd. No:7 D:A, Çorlu	2783382	4115882	1	9
+Kizil Minare Cami	Fatih	2895071	4101242	8	4
+Kızılelma Veteriner Kliniği	Emrullah Efendi Sk. No: 84/A, Fatih	2893677	4100892	33	9
+Has Kebap Kızıltoprak	Kördere Sok. No:4, Kadıköy	2903853	4098579	1	9
+Şeref Kızılkaya Ticaret	Belediye Caddesi, 07800, Kiremitli, Korkuteli, Türkiye	3019754	3706792	33	9
+Kızılkaya Bucak Burdur	Pazar Mh. (Kızılkaya Bld.) Kızılkaya Yolu No:16/2N:1, Burdur	3044657	3730117	17	9
+Konya Kızılay Hastanesi	Taşkapu Medrese Sokak No:15, Karatay	3249928	3786694	5	9
+Deniz Kızı Petshop	Çavuş Çeşme Sk. no:23/B, Uşak	2940483	3867716	33	9
+Anatolia Kız Apartları	Silistre Sk. No:3, Tepebaşı	3050938	3978558	4	9
+Saha Kiz Apart	1579. Sk. No:4, Karaman	3324485	3717569	4	4
+Cumhuriyet Kız Rezidans	Dr. Sami Yağız Caddesi 81, Niğde	3465949	3796319		9
+Evkur Kızılay Şubesi	Atatürk Blv No:92, Çankaya	3285381	3992202	33	9
+Kızlarağası Kahvaltı Salonu	Fidan Apartmanı, Barış Manço Cd. No:34, Kocasinan	3548363	3873670	1	9
+Masal Kız Yurdu	numara, 52. Sk. No:14, Çankaya	3282748	3993046	4	9
+Watsons Kizilay Sakarya	Sakarya Cd. No:8/A, Çankaya	3285493	3992164	7	9
+GÖRBAK KIZILIRMAK PETROL	ЯХШИХАН ЫРМАК БЕЛЬДЕСИ АНКАРА-КЫРЫККАЛЕ 58. КМ (АДА:-, ПАФТА:-	3339940	3993200	14	9
+Kartal Kızılay Hastanesi	Kızılay Blv. No:30, Kartal	2918173	4089094	5	9
+Benekli Kız Köfte	Soğuksu Cd. no:35, Beykoz	2911856	4111845	1	9
+Kızılkaya Bungalov Evleri	Maksudiye Köyü, Geyve	3037917	4059210	4	9
+Kızılcahamam Devlet Hastanesi	Akyüzler Cad No:1, Kızılcahamam	3265372	4047653	5	9
+Kızılcahamam Millet Bahçesi	Kızılcahamam	3265689	4047688	20	4
+Meşhur Kızılcahamam Çorbacısı	Celal Esat Arseven Cd, Altındağ	3289668	3996541	1	9
+Üzüm Kızı Gölköy	Gölköy Küme Evler 65A, Kastamonu	3373712	4145465	3	9
+Kızılkoyun Roma Mezarları	Haleplibahçe Cd. No:115, Eyyübiye	3878391	3715121		9
+DenizBank Kızıltepe Şubesi	Hastane Cd. No: 53, Kızıltepe	4059418	3719055	12	9
+Kızıltepe Sınav Koleji	1034 Sk No:5, Kızıltepe	4061526	3720439	10	4
+Ciğerci Yusuf Kızıltepe	Eroğlu Yolu Sümer Park 11 Apartmanı No: 6/A, Kızıltepe	4063354	3723633	1	9
+Kızıltepe Büyük Park	Kızıltepe	4063500	3723866	20	4
+Kızıltepe Devlet Hastanesi	Aşiti Mahallesi. Mardin Yolu, 9127. Sk. Üzeri D:5.km, Kızıltepe	4062522	3722680	5	9
+Kızılağaç Bungalov Rize	Lojman Sk. NO: 97, Rize	4049288	4103213	4	9
+Sakız Kızı Butik Otel	6110. Sk. No:2, Çeşme	2637720	3829344	4	4
+Figen KIZ APART Pansiyon	Halil Kahya Sk. No:1, Çanakkale	2641752	4014765	4	9
+Eksioglu Kiz Ogrenci Yurdu	İsmetpaşa Mah Demircioğlu Cad, Belediye Karşısı No:105, Çanakkale	2641392	4014553	4	9
+Çanakkale Kızılay Kan Merkezı	Çanakkale	2640382	4015012		4
+Eylül Kız Öğrenci Yurdu	100. Yıl Caddesi 77, Çanakkale	2640710	4013382	4	9
+Eylül Kız Öğrenci Yurdu	Ahmet Çark Cd. No:25, Demirci	2866146	3905284	4	9
+Denizhan Kız Öğrenci Yurdu	Mahallesi No:, Dalya Sk. No:6, Narlıdere	2702540	3839211	4	9
+Kız Teknik Ve Meslek Lisesi	Simav	2896711	3909222	10	4
+Kız Teknik Ve Meslek Lisesi	Simav	2897691	3910376	10	4
+Kızıltepe Köyü Bergama/İzmir	Kızıltepe Köyü Bergama	2713380	3894124		9
+Düşüm Kız Öğrenci Yurdu	Muğla Blv. No:7 D:1 B Blok, Efeler	2784598	3783680	4	9
+İstanyurt Kız Öğrenci Yurdu	Şair Nedim Sk. No:7, Avcılar	2872886	4098272	4	9
+Bakirkoy Kiz Ogrenci Yurdu	Belediye Hekimi Sok. No:8, Bakırköy	2887475	4098111	4	9
+Pera Kız Öğrenci Yurdu	Cerrahpaşa Fırını, Koca Mustafapaşa Caddesi 16/A, Fatih	2894361	4100810	4	9
+TarİHİ Kizilay Meydan Hamami	Sarnıç Sokak 2C, Beyoğlu	2896714	4103412	33	9
+İDA Kız Öğrenci Yurdu	Çakırbeyler Sokak 24, Beyoğlu	2895163	4104826	4	9
+Isparta Kızılay Kan Merkezi	"Hastane Kavşağı,Ketem Yanı", Isparta	3054714	3776001		9
+Kızılören Kirazlı bahçe 1	Beyşehir, Meram	3216362	3789887	1	9
+Doruk Kız Öğrenci Yurdu	3. Ural Sk. no:9, Uşak	2938669	3867715	4	9
+Destina Khatun Kız Yurdu	Afyonkarahisar	3053670	3882512	4	4
+Kızılcık Koyu Gonen Isparta	Duraklar Köyü Cami, Duraklar Yolu 64, Düzce	3046187	3798450		9
+Kızılcık Koyu Gonen Isparta	Duraklar Köyü Cami, Duraklar Yolu 64, Düzce	3046318	3797892		9
+hatuniye kız öğrenci yurdu	Karaman	3325362	3718162	4	4
+Kızılay Seyhan sube Baskanlıgı	İnönü cad, Seyhan	3532749	3699022		9
+Kızılay seviye vip kurs	İzmir-1 Cd. No:26 Kat: 6, Çankaya	3285234	3992221	10	9
+Çelen Kız Öğrenci Yurdu	Prof. Muammer Aksoy Cd No:37, Çankaya	3282724	3992838	4	9
+Kızılay İş Makinesi Kursu	Meşrutiyet Cd. No:42 D:1, Çankaya	3286095	3991891	10	9
+Bilim Kız Öğrenci Yurdu	Tuna Cd. No 3, Çankaya	3285525	3992325	4	9
+Hacı İsmailoğlu Kızılay Şube	Ziya Gökalp Cd. No:24, Çankaya	3285902	3992143	33	9
+Kızılay Sınav Anadolu Lisesi	Ziya Gökalp Caddesi, İçel Sk. No:2, Çankaya	3285957	3992137	10	9
+Deniz Kızı Balık Evi	Aydın Sk. No:15, Ataşehir	2911557	4097309	1	9
+Mimoza Kız Öğrenci Yurdu	Ataşehir	2912086	4097997	4	4
+Kizilcahamam Kismet Unlu MamÜLlerİ	Ankara Cd. no:33/a, Kızılcahamam	3265075	4047020	33	9
+Kizik KÖYÜ (Seben/Bolu)	Kızık Köyü	3152516	4051397		9
+Kizilirmak DÜĞÜN BALO Salonu	İvedik Caddesi 135, Yenimahalle	3278910	3996802		9
+Özel Ayça Kız Yurdu	Kocaeli Ünv. Beden Eğitimi MYO Ömerağa Mahallesi, İzmit	2992643	4076276	4	9
+Gizem Kız Öğrenci Yurdu	Hilmi Sönmez Cd. No:53, Düzce	3116239	4090434		9
+Özel Osmaniye Kız Yurdu	Prof. Dr. Kazım Tülücü Bulvarı 19, Osmaniye	3622927	3704869	4	9
+Gap Kız Anadolu Lisesi	1033. Sokak 4, Karaköprü	3880894	3719471	10	9
+Kızıltepe Atatürk Anadolu Lisesi	66.cadde no:8, Kızıltepe	4059458	3720369	10	9
+Özel Kızıltepe İpekyolu Hastanesi	Nusaybin Caddesi 3, Kızıltepe	4059797	3718588	5	9
+Kuzey Kız Öğrenci Pansiyonu	fakülte sokak no 10, Piraziz	3812623	4095156	4	9
+Kız Kalesi Kafe Restorant	Van Edremit	4326672	3841939	2	9
+Nar Çiçeği Kız Öğrenci Yurdu	Doğan Sk. No:24, Çanakkale	2640542	4010968	4	9
+Maça Kızı Restaurant & Cafe Bar	Kala mah.215 sokak Finike / Antalya	3014690	3629488	2	9
+Kız Kalesi Otelleri Seymen Otel	Kızkalesi Yolu, Erdemli	3414578	3646191	4	9
+Biga Kız Teknik Ve Meslek Lisesi	Biga	2724561	4022783	10	4
+Kız Kalesi - Tarihi Pelit Kafe	Toptepe, Tire	2772854	3808637	2	9
+Özel İkizler Kiz Öğrenci Yurdu	Başçayır Caddesi 84, Köşk	2804968	3785937		9
+Milli Piyango Kız Ogrenci Yurdu	Sıtkı Koçman Caddesi 10/5, Menteşe	2837381	3717382	4	9
+Canan Dagdeviren Kiz Ogrenci Yurdu	Şehit Kadir Demir Sokak No: 7, Avcılar	2871240	4099663		9
+Kampüs Saray Kız Öğrenci Yurdu	Uran Cd. No:44, Avcılar	2871214	4099751	4	9
+Avcılar Merkez Kız Öğrenci Yurdu	Nadide Sk. No:5, Avcılar	2873070	4098141	4	9
+Bahçelievler Kız İmam Hatip Ortaokulu	Yeşilyurt Sk. No:4, Bahçelievler	2884670	4099725	9	9
+Kyk Hundi Hatun Kız Yurdu	Kayalı Kampüsü Karşısı, Kırklareli	2718186	4180106	4	9
+Nilüfer Gökay Kız Öğrenci Yurdu	Elmalıçeşme Sok. No:17, Kadıköy	2903177	4099311	4	9
+Türk Kızılayı İstanbul Şube Başkanlığı	Ankara Cd. No:63, Fatih	2897560	4101500		9
+Üsküdar Çiçekçi Kız Öğrenci Yurdu	Selimiye Hamamı Sokak 3, Üsküdar	2901459	4101168	4	9
+Konak Selimiye Kiz Ogrenci Yurdu	Kavak İskele Cd. No:10, Üsküdar	2901906	4101104	4	9
+Alaçatı Mecidiyeköy Kız Öğrenci Yurdu	Oğuz Sk. No:3, Şişli	2899991	4106817	4	9
+Sureyya Yildizi Kiz Kuran Kursu	Meram	3242441	3784544	10	4
+TDV Isparta Kız Öğrenci Yurdu	245. Cd. No:26, Isparta	3053879	3781232	4	4
+Özel Akay Kız Öğrenci Yurdu	Sultan Caddesi 9, Selçuklu	3250834	3795174	4	9
+İdeal Kız Yurdu /Bosna Konya	Osmanlı Caddesi 7, Selçuklu	3252362	3801103	4	9
+Deniz Kızı Saç Tasarım Merkezi	yenibaraj mh, ŞEHİT YÜZ BAŞI BÜLENT ANGIN BULVARI, Bülent Angın Blv., Seyhan	3531581	3702099	33	9
+Kahve Dünyası - ANKARA KIZILAY AVM	Atatürk Blv No:96/1, Çankaya	3285348	3992134	2	9
+Ahi Evran Kiz Ogrenci Yurdu	Bağbaşı Kampüsü/ Merkez/, Kırşehir	3411877	3914696	4	9
+Alkın Özel Kız Öğrenci Yurdu	Kırım Caddesi 43, Çankaya	3281520	3992197	4	9
+Nezahat Koçak Kız Öğrenci Yurdu	Kayık Sk, Çankaya	3286634	3991786	4	9
+Türk Eğitim Vakfı Kız Yurdu	Gazi Mustafa Kemal Bul, Çankaya	3284626	3992937		9
+Ozel Mina Kiz Ogrenci Yurdu	185. Sk. No:18/1, Serdivan	3035049	4074845	4	4
+Çankırı Kızılırmak Aile Sağlığı Merkezi	Kızılırmak	3398510	4034364		4
+Buharaevler Kız Teknik Ve Meslek Lisesi	Üç Tutlar Mh. Dr. İlhan Gürel Cd. No2 Bi̇nevler Kavşaği Mehmetçi̇k, Çorum	3495502	4056987	10	9
+Kızılhisar Mesleki ve Teknik Anadolu Lisesi	104001. Cd, Şahinbey	3730614	3700584	10	4
+Hadi Kutlu Kız Meslek Lisesi	1601. Sk. No:14, Viranşehir	3975182	3722544	10	4
+Kızıltepe Şoförler ve Otomobilciler Esnaf Odası	Atatürk Sokak 10, Kızıltepe	4058492	3719174		9
+ErzİNcan RÜYa Kiz ÖĞRencİ Yurdu	Ermat Ofset, Vali Recep Yazıcıoğlu Caddesi 57/B, Erzincan	3948917	3974836	4	9
+Özel Cansever Kız Öğrenci Yurdu	Muratpaşa, Cumhuriyet Caddesi, Bahçe Sk. No:9, Yakutiye	4127158	3990524	32	9
+Nuri Paşa Kız Öğrenci Yurdu	İsmail Aytemiz Bulv No:38, Kars	4308815	4057431	4	9
+Buca Tınaztepe Asil Kız Öğrenci Yurdu	Doğuş Cd. No:206, Buca	2719526	3837013	4	9
+Hilaliye Kız Anadolu İmam Hatip Lisesi	424. Sokak 22, Akhisar	2782747	3890957	10	9
+Özel Has Yükseköğrenim Kız Öğrenci Yurdu	Cumhuriyet Caddesi 22, Karesi	2788126	3964875	4	9
+Zubeyde Hanim Kiz Teknik ve Meslek Lisesi	6. Cd, Düzce	3123133	4086618	10	4
+Avcılar Kız Anadolu İmam Hatip Lisesi	Mahir Sokak 106, Avcılar	2870304	4100136	10	9
+Öznur Kahraman Kız İmam Hatip Ortaokulu	Kurtuluş Cd. No4, Bağcılar	2883904	4103810	10	9
+Alaattin Nilüfer Kadayıfçıoğlu Kız Meslek Lisesi	2083. Sk. No 26, Bağcılar	2885563	4104836	10	4
+İstanbul Kız Anadolu İmam Hatip Lisesi	Yedikule Çırpıcı Yolu No:1/3, Zeytinburnu	2890209	4101418	10	9
+Çamlıca Kız Anadolu İmam Hatip Lisesi	Derem Sk. No:1, Üsküdar	2905903	4099982	10	9
+Bayrampasa Kız Teknik Ve Kız Meslek Lisesi	Kaplan Sokak 4, Bayrampaşa	2890685	4104253	10	9
+Ozel Mayra Yuksekogrenim Kiz Ogrenci Yurdu	MAYRA KIZ ÖĞRENCİ YURDU, Atmaca Sk. NO:1, Beyoğlu	2894184	4105007	4	9
+Mevlana Kiz Anadolu Imam Hatip Lisesi	Müverrihhadidi Sk. No:42030, Karatay	3252591	3787469	10	9
+Eskişehir Kız Anadolu İmam Hatip Lisesi	Eskişehir Kız Anadolu İmam Hatip Lisesi, Karçuk Çoban Sk. 22/1, Tepebaşı	3044294	3978169	10	9
+Türk Kızılay Adana İl Merkezi Başkanlığı	64016. Sk. Kızılay Apt No:5 Asma kat, Seyhan	3531823	3700181		9
+Yaman Dede Kız İmamhatip Ortaokulu ve Lisesi	Yeni Bağlar Cd. No:26, Talas	3556538	3869778	10	9
+Kozan Kız Anadolu Imam Hatip Lisesi	Üstün Sokak 124, Kozan	3581697	3745772	10	9
+Çayırova Kız Anadolu İmam Hatip Lisesi	274. Sk. No:4, Çayırova	2938563	4083508	10	4
+Mevlana Kız Mesleki ve Teknik Spor Kulübü	Mevlana mahallesi mevlana cad. Türkiş blok içi, Ümraniye	2915437	4098988	10	9
+Samandıra Anadolu İmam Hatip Kız Lisesi	Mh. abdurrahmangazi güzelbahçe sok, Abdurrahman Gazi Cd. No:8, Sancaktepe	2922699	4098904	9	9
+Ozel Kizilcahamam Agiz ve Dis Sagligi Poliklinigi	Cengiz Topel Caddesi Melike Apartmanı Numara : 27/A, No: 27, Kızılcahamam	3264790	4047168	6	9
+Sapanca Özel Ayça Kız Öğrenci Yurdu	İnönü Caddesi 12, Sapanca	3028756	4069123		9
+Demetevler Kız Anadolu İmam Hatip Lisesi	Özevler Mah İvedik Cad, 954. Sk. No:1, Yenimahalle	3277858	3997841	10	9
+Derince Kız Anadolu İmam Hatip Lisesi	Akbalık Sk. No:3, Derince	2980627	4076710	10	9
+Devrek Kız Anadolu İmam Hatip Lisesi	138 Nolu Sokak 9, Devrek	3194054	4108224	10	9
+Fatma Aliye Hanım Kız Ogrenci Yurdu	Metehan Sok, Kastamonu	3378561	4143168		9

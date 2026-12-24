@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_52_80 3_53_79 3_53_78 3_52_79 3_53_83 3_53_82 3_52_81 3_53_81 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_58_72 3_60_72 3_55_81 3_63_73 3_64_72 3_65_72 3_64_73 3_65_73 3_54_74 3_62_81 3_67_72 3_66_73 3_68_73 3_69_73 3_62_73 3_70_73 3_54_76 3_54_75 3_54_77 3_54_79 3_54_80 3_54_81 3_54_78 3_55_74 3_55_75 3_55_76 3_55_77 3_56_75 3_56_74 3_57_76 3_55_80 3_57_77 3_56_76 3_55_79 3_56_77 3_57_78 3_55_78 3_57_75 3_57_80 3_57_81 3_56_80 3_56_79 3_57_79 3_58_80 3_58_81 3_58_75 3_55_82 3_57_82 3_56_82 3_54_82 3_55_83 3_54_83 3_65_79 3_58_82 3_66_79 3_59_74 3_58_74 3_60_75 3_61_74 3_60_74 3_61_75 3_63_75 3_62_74 3_63_74 3_64_75 3_59_75 3_64_74 3_65_75 3_58_76 3_58_77 3_60_76 3_60_77 3_59_78 3_59_77 3_59_76 3_58_79 3_60_79 3_61_76 3_62_76 3_62_77 3_61_79 3_61_77 3_62_78 3_63_77 3_60_78 3_63_76 3_64_76 3_64_79 3_65_76 3_66_74 3_67_74 3_68_75 3_69_74 3_70_74 3_67_75 3_65_77 3_68_76 3_69_75 3_71_74 3_69_77 3_70_75 3_70_77 3_71_77 3_70_76 3_71_73 3_68_77 3_67_77 3_68_78 3_66_78 3_67_78 3_68_79 3_69_79 3_70_79 3_70_78 3_67_79 3_59_80 3_59_81 3_60_80 3_60_81 3_65_80 3_61_81 3_62_80 3_84_76 3_63_80 3_64_80 3_63_81 3_66_80 3_67_80 3_67_81 3_69_81 3_71_81 3_69_80 3_60_82 3_61_82 3_62_82 3_63_82 3_65_82 3_65_81 3_64_81 3_66_82 3_70_82 3_71_72 3_72_72 3_67_82 3_72_73 3_73_72 3_73_73 3_74_73 3_72_80 3_72_74 3_72_82 3_72_81 3_72_78 3_73_80 3_72_76 3_72_75 3_71_83 3_73_74 3_73_75 3_74_74 3_73_81 3_73_82 3_73_76 3_74_79 3_74_81 3_70_81 3_74_82 3_74_76 3_74_77 3_68_83 3_64_83 3_64_82 3_75_74 3_76_73 3_75_75 3_76_78 3_76_76 3_76_75 3_77_78 3_77_75 3_77_74 3_78_75 3_79_74 3_79_75 3_80_73 3_78_77 3_80_75 3_80_74 3_81_74 3_79_78 3_78_79 3_79_79 3_80_77 3_81_75 3_79_76 3_82_75 3_75_79 3_75_81 3_76_81 3_66_83 3_65_83 3_67_83 3_69_83 3_70_83 3_69_82 3_81_77 3_82_76 3_78_81 3_79_81 3_78_80 3_77_82 3_78_82 3_79_82 3_75_82 3_80_80 3_79_80 3_80_81 3_80_82 3_81_81 3_81_82 3_76_80 3_82_82 3_82_74 3_83_75 3_82_77 3_83_78 3_84_77 3_82_79 3_84_75 3_84_74 3_84_80 3_85_80 3_85_78 3_84_78 3_85_77 3_86_78 3_86_79 3_86_80 3_89_74 3_88_79 3_86_76 3_86_77 3_83_81 3_86_81 3_83_82 3_88_75 3_87_75 3_84_82 3_85_82
+Basınkent 1	Prof. Dr. Muammer Aksoy Cd, Silivri	2821638	4107526	2	9
+1. Hava İkmal İstasyonu	Şölen Sk. No:17, Odunpazarı	3056271	3975318	10	9
+Mümin Gençoğlu 1 İlkokulu	Gülmez Sk. 4/1, Yıldırım	2908950	4017646	10	9
+Hayat 1 Düğün Salonu	Sakızağacı Cd. No:38, Kartal	2920627	4092210		9
+Şükrü Baba 1 Lokantası	Dr. Devlet Bahçeli Blv. NO: 14, Osmaniye	3624334	3707196	1	9
+Ataturk Universitesi Konuk Evi 1	Atatürk Ünv. No:38, Yakutiye	4125396	3990383	4	9
+Garanti BBVA 1. Sanayi Sitesi Şubesi	2822. Sk. 1.sanayi Sitesi D: 91, Konak	2717445	3843119	12	9
+Teknik Oto Bursa 1 BMW Yetkili Satıcısı Ve Yetkili Servisi	Ovaakça Çeşmebaşı Mahallesi İstanbul Caddesi, Bursa	2906185	4030680		9
+Hamson No 1	Sofyalı Sokak 20, Beyoğlu	2897429	4102930		9
+Alaylar 1	Alaylar 1 Mahallesi, Seydişehir	3184195	3742292	3	9
+RedFit 1	Nene Hatun Sk. 17/A, Etimesgut	3265781	3994753	24	9
+No 1 Sandwich	Cevizli Mahallesi Zuhal Caddesi Ritim Plaza No.4D, Maltepe	2915687	4092087	33	9
+Avlu 1 Apartments	Kayabal Cd. No : 22, Marmaris	2822766	3680087	4	9
+Sefa Hotel 1	Salih Omurtak Cd. No:43, Çorlu	2782044	4115469	4	9
+1 Kasım İlkokulu	Kömürcü Cd. No:28, Çorlu	2781412	4116338	10	9
+Gaziosmanpasa 1 Noter	Çukurçeşme Caddesi 19, Gaziosmanpaşa	2891067	4105838		9
+Mediko-1 Sitesi	Mustafa İzzet Efendi Sokak 3, Beşiktaş	2901896	4105467	4	9
+1. Levent Plaza	Büyükdere Cd. No:173, Şişli	2901385	4107662		9
+1e1 Fitness	Duruk Sk. no:13, Meram	3247361	3786836	24	9
+1. Belediye Carsisi	Tuz Pazarı Cd. No:43, Afyonkarahisar	3053735	3875414	33	9
+Adana 1. Noter	Turgut Özal Bul Çukurova	3529823	3704781		9
+Mina 1 Hotel	Fidanlık Mahallesi, Ataç-1 Sk. No:22, Çankaya	3285857	3992420	4	9
+Kestel 1. Noterlik	Hakim Aytekin Baysal Sk. N:15/A, Kestel	2921360	4019942		9
+1. Ahmet Cami	Eski Cami Sk. No:30, Tuzla	2930480	4081678	8	9
+1 Yudum Kahve	Karanfil Sk. No:3, Ümraniye	2909136	4102558	2	9
+NO 1 ÖZEL SERViS	Kahraman Sokak 1, Başiskele	2995959	4074706	27	9
+Yenimahalle 1. Noter	Damladol Sokak 33, Yenimahalle	3280991	3996644		9
+Mardin 1. Noterliği	Yenişehir Mh. Kültür Cd Kültür İş Merkezi, D:1. kat, Artuklu	4072124	3732193		9
+Soylu 1 Sahil Sitesi	İskele mah. Çanakkale bulvarı No:623, Edremit	2671693	3956376	24	9
+Akdeniz Sanayi Şubesi 1	Şafak Mh Akdeniz Sanayi Sitesi 5007 Sk No:52 Kepez/ANTALYA	3063891	3692291	13	9
+Zengate Medikal Masaj 1	Yeşilbahçe Mahallesi Lara Caddesi Eski Bambus Plaji Karşışı, D:51 B, Muratpaşa	3072278	3686761		9
+Şoray 1 Tatil Sitesi	Mezitli	3450205	3672401	4	4
+Altunakar Otel 1 Didim	Karakol Cd. 6.Sokak No:18, Didim	2727739	3735752	4	9
+Mevlana Fastfood Evka 1	Gaziosmanpaşa Caddesi 137A, Bergama	2717792	3839468	1	9
+Alaybey İzban İstasyonu 1	Bahariye Mh. 1671.Sk. Alaybey İzban İstasyonu KARŞIYAKA/İZMİR	2712165	3846074	13	9
+T.C Edremit 1. Noteri	Çayiçi Caddesi 2, Edremit	2702192	3959326		9
+Nazilli No. 1 Family Medicine	Sağlık Cd. No:66, Nazilli	2831998	3791749	6	9
+Kemeraltı Hacı Kuyumculuk 1	Sarraf Hacı, Anafartalar Caddesi 266, Konak	2713489	3841932	33	9
+Özcan Özlem Pastanesi 1	Atatürk Cd, Yatağan	2813879	3734319	33	9
+T.C Kapaklı 1. Noterliği	Tunca Sk. no:10, Kapaklı	2797573	4132598		9
+Cloud 1 Wedding Salon	Cengiz Topel Cd. No:75, Eyüpsultan	2892724	4108497		9
+Maslak Kuaför No 1 Plaza	Eski Büyükdere Cd. No:1, Sarıyer	2901430	4110785	33	9
+Adnan 1. Kuaför Salonu	Gazeteciler Sitesi B.4 Blok 2 GC, Sarıyer	2903366	4112325	33	9
+Yalıer 1 Balık Restaurant	Köybaşı Caddesi 145, Sarıyer	2906575	4111775	1	9
+Efe Çorba 1 ENDER	Piri Esat Cd. No:13 E 42030, Karatay	3250560	3786694	1	9
+Kalite 1 Karadeniz Pideleri	Şht. Barış Kırıcı Sk. No:3C, Çankaya	3284422	3993034	1	9
+DSI 1. Bolge Mudurlugu	Ankara Yolu Cd No:221, Yıldırım	2910505	4019227		9
+Region 1 Directorate Of Meteorology	Orhantepe Mh, 30 Ağustos Cd. No:2, Kartal	2915678	4091176		9
+Bilecik 1. Organize Sanayi	2. Caddesi 1. Organize Sanayi Bölgesi/Bilecik Merkez, Hürriyet Sk.	2997817	4016996		9
+SANAYİ/TOKAT ŞUBESİ-1	Yeniyurt Mahallesi Vali Zekai Gümüşdiş Bulvarı No:45/D 60030 TOKAT	3654018	4033413	13	9
+Kavar 1 Taziye Evi	Aliemiri 4. Sk. No:9, Yenişehir	4022920	3791584	3	9
+1 No'lu Aile Sağlığı Merkezi	Turgut Reis Caddesi 2, Bodrum	2742823	3703853	6	9
+1 Nolu Aile Saglıgı Merkezi	Kültür Mah, Düzce	3114688	4084087	5	9
+Avrupa Konutları Ispartakule 1 Sitesi	Avcılar	2871252	4106588	32	4
+Hadımköy Kiptaş 1. Etap Konutları	Cahit Sıtkı Tarancı Caddesi 1, Arnavutköy	2861406	4118228		9
+Azad Homes Soul Taksim No 1	Yahya Köprüsü Sk. No:1, Beyoğlu	2897572	4104027		9
+Çorum Valiliği Ek Bina-1	Gazi Cd. No:55, Çorum	3495939	4055240		9
+1. İnci Konak Butik Otel	İNCİ KONAK OTEL, Harmanlık Sk. 63 1, Adapazarı	3039483	4076902	4	9
+A-1 Enerji Akaryakıt İstasyonu	Rauf Denktaş Cd. No:157, Kastamonu	3380326	4141019	14	9
+Giresun Arena - 1 Halı Saha	Batlama Küçük Sanayi Sitesi, Giresun	3834823	4089368	24	9
+Eğitim İş İzmir 1 Nolu Şube	859. Sokak 6, Konak	2713065	3842090		9
+Klinik+1 Agiz ve Dis Sagligi Poliklinigi	Emin Ali Paşa Cd. no:27/A, Kadıköy	2908685	4096233	6	9
+Dostlar Düğün Salonlari 1,2,3,4	P Caddesi 45-47, Sultangazi	2886015	4110843		9
+Yapı Kredi Bankası ATM - Korkuteli Şubesi 1	Kiremitli Mah. Mehmet Akif Ersoy Bulv. No: 35, Korkuteli	3019954	3706902	13	9
+Eskişehir 1. Hava İkmal Bakım Merkezi İlkokulu	Şölen Sokak 19, Odunpazarı	3056126	3975367	10	9
+EAE Elektrik Kablo Kanalı Fabrikası DL 1	Gebze IV İstanbul Makine ve Sanayicileri Organize Bölgesi 6. Caddesi	2956939	4083304	27	9
+Kutlubey OkullarÄ± Merzifon KampÃ¼sÃ¼	Üç Küme Evleri No: 17, Merzifon	3550283	4087099	10	9
+Manavgat Tesbih ve GÃ¼mÃ¼ÅŸ DÃ¼nyasÄ±	Demokrasi Blv. No:19, Manavgat	3144086	3678468	33	9
+Kolektif House Esentepe Mahallesi Talatpaşa Caddesi No: 5 / 1 Levent, İstanbul	Kolektif House, Levent, Talatpaşa Cad No: 5 / 1, Kağıthane	2900737	4107967		9
+Mezitli Özel Eğitim Uygulama Okulu 1 Kademe, 2 Kademe, 3 Kademe	61410. Sokak 2, Mezitli	3449123	3674255	10	9
+No. 1 Göktürk	Country Life, Göktürk Merkez Mah. Nazlı Sk, Göktürk Cd. No: 1 B-Blok, Eyüpsultan	2888556	4117847	33	9
+Klinik No 1	Merkez Mah. Abide-i Hürriyet Cad Melis Apt. No181-B, 34360, Şişli	2898753	4106317	6	9
+As 1. Pide	Tersane Cd, Bartın	3234155	4163987	1	9
+Ayvalık Gücü 1	Eski PTT Sk. No:39, Ayvalık	2669165	3931879	2	9
+Özlem 1 Apart	Marmaris	2822148	3680015		4
+1 Noter Antalya	Aspendos Bulvarı, Muratpaşa	3074281	3688934		9
+Silifke 1. Noterliği	129. Sk. Pk:33900, Silifke	3392656	3637784		4
+Göksu Kafe +1	Uğur Mumcu Cd, Buca	2717045	3838542	2	9
+Bostanlı Şubesi 1	Bostanlı Mh. Cemal Gürsel Cd. No:103/B Karşıyaka/İZMİR	2709589	3845807	13	9
+Bornova 1. Noterliği	150. Sokak, Bornova	2721817	3846545		9
+Bandırma 1 noterligi	Atatürk Caddesi 4, Bandırma	2798957	4033818		9
+Innovia 1 Site	Hürriyet Cd. No:23, Esenyurt	2865652	4101637	4	9
+1 Numara Döner	1828. Sokak 9, Esenyurt	2866697	4101439	1	9
+Bana 1 Burger	Uzunçayır Cd. No:30 A Blok Dükkan No:7, Kadıköy	2904799	4099686	3	9
+Number 1 Pub	Akmaz Çeşme Sk. No:15/b, Beşiktaş	2900635	4104419		9
+Bolu 1 Restaurant	Uskumru Cd. No:294, Sarıyer	2903277	4122040	1	9
+Mutlu Optik 1	Hoşnudiye Kızılcıklı M. Pehlivan Caddesi, Tepebaşı	3051387	3977851	33	9
+Fatmazel Market 1	Tatlınar Sk, Selçuklu	3252695	3796915	17	9
+Ceyhunkent 1 Sitesi	Ceyhunkent 1 Sitesi, Ceyhan	3583611	3702803		9
+Bor 1. Noter	İstasyon Cd. Tarım Apt. No:2, Bor	3455962	3789178		9
+Kes 1 Döner	Kudüs Cd. Panora Alişveriş Merkezi No:226, Çankaya	3283298	3984831	1	9
+Aydoğdu 1 Lokantası	1. Dere Sk. No:13, 34752, Ataşehir	2910974	4096303	1	9
+Mediclinic's Maltepe 1	Feyzullah Mahallesi Bostan Sokak No:4/6 Daire:2 Zemin Kat, Maltepe	2912942	4092294	33	9
+Suhube 1 Evleri	130. Sokak 15, Serdivan	3035518	4075303		9
+Çiftlik Lokantası - 1	Bismil Girişi	4066349	3784975	1	9
+Dentamaris Dental Polyclinic 1	Eski Datça Yolu No:26 / 11, Marmaris	2827056	3685686	6	9
+Kemer Fitness Club 1	Akdeniz Caddesi 94, Kemer	3054319	3659333	24	9
+Koytur 1 Sahil Sitesi	Cumhuriyet Koytur2 cad No, D:3, Mezitli	3447134	3670973	32	9
+Evka-1 Dubleks Konutları	Murathan Mah, Buca	2719453	3840136		9
+Cebeci Aura 1 Sitesi	Menemen	2704906	3855100	32	4
+Hasekioğlu - 1 Sürücü Kursu	Irmak Plaza, 5500/3. Sk. No:14 D:E, Bornova	2718155	3843044	10	9
+Kervan 1 Düğün Sarayı	Cengiz Topel Cd. No:68, Esenler	2886425	4106009		9
+Topkapı Ticaret Merkezi 1	Yedikule Çırpıcı Yolu No:3/5, Zeytinburnu	2891068	4101758		9
+2d1 Kayseri Mutfagi	Palmiye Sokaği No:1 D:4, Üsküdar	2905423	4101348	1	9
+Atiker 1. Sanayi Sitesi	Aslım Cad, Karatay	3255753	3791750		9
+Uşak 1 Eylül Stadyumu	Mustang Stadyum, 1. Bostancı Sokak 7B, Uşak	2940145	3867237	24	9
+Kızılören Kirazlı bahçe 1	Beyşehir, Meram	3216362	3789887	1	9
+Şehitkamil Devlet Hastanesi 1	Pirsultan Mh. Çetin Emeç Cd. 59081 Sk. Şehitkamil/GAZİANTEP	3736378	3708887	13	9
+İstikbal - Aydın Ticaret 1	Mustafa Kemal Paşa Caddesi 10, İnebolu	3376110	4197660	33	9
+Pazar 1 Nolu Asm	Eski Rize Hopa Yolu No:34, Pazar	4088247	4118016	6	9
+Vodafone Ufuk Oltu 1	Oltu	4199579	4054488		4
+Nobel 1 Cafe Bar Restoran	Cumhuriyet Cd. No:57, Muratpaşa	3070411	3688677	1	9
+Esenyurt Derya 1 Dugun Salonu	Tabela, Esenyurt	2868844	4102210		9
+Bahcesehir 1 Kısım Mahallesi Muhtarlıgı	G Çarşısı, Süzer Bulvarı 17, Başakşehir	2868914	4106252		9
+Emka Homegarden 1 Cafe Bistro	Tabakoğlu Sokak 5, Bartın	3233741	4162811	2	9
+Manavgat Merkez 1 Nolu SaĞLik OcaĞI	Antalya Cd. NO:116, Manavgat	3143484	3678759	6	9
+Silivri Merkez 1 Aile Sağlığı Merkezi	Mumhane Sokak 18, Silivri	2824714	4107308	6	9
+Çağlayan 1 Nolu Aile Sağlık Merkezi	Neşe Sokak 10, Kağıthane	2898104	4107610	6	9
+Fatma Tuğrul Akademi Kreşi 1. Şube	Zümrütkent Villaları, Mehmet Uzun Cd. No:2, Bağlar	4017926	3791253	10	9
+Tirebolu 1 Nolu Aile Sağlığı Merkezi	Plaj Sk. No:4, Tirebolu	3881083	4100440	6	9
+Çakırsöğüt 1. Jandarma Komando Tugay Komutanlığı	Şırnak	4244260	3753259		4
+Yapı Kredi Bankası ATM - Küçükköy Şubesi 1	Validesuyu Cd, Gaziosmanpaşa	2890514	4107390	13	9
+Eskişehir 1 Nolu Açık Ceza İnfaz Kurumu	Güvenir Sokak 3, Tepebaşı	3054009	3979760		9
+100. Yıl 1 Nolu Aile Saglıgı Merkezi	100. Yıl Mah, Çukurova	3524436	3705384	5	9
+Özel Dent 1 Ağız Ve Diş Sağlığı Polikliniği	Başöğretmen Caddesi 38A, Maltepe	2914401	4094189	6	9
+Bilal Yapıcı Özel Eğitim Uygulama Okulu 1. ve 2. Kademe	Eski Cezaevi Yolu Sokak 2B, Kırklareli	2724116	4173563	10	9
+1 Noterkesan	Keşan	2663231	4085346		3
+1 Berber	Tuğrul Sk. no:5/C, Kadıköy	2905430	4097578	33	9
+Ezine 1. Noterliği	Adnan Menderes Cd. No:33/A, Ezine	2633930	3978870		9
+Cafe Mola 1	Üçağız Mahallesi Kale Sokak No:134 Kaleköy(Simena) Demre/Antalya	2986246	3619055	2	9
+1-A Kaleiçi	Muratpaşa	3070392	3688292		3
+Crystal park 1	Azakoğlu Caddesi, Alanya	3203256	3654528	20	9
+Sağlam Sitesi 1	Muradiye mh. 85 sokak, Yunusemre	2732835	3865268		9
+Flora City 1	Bamboo Avm, D-320 3C, Nazilli	2827730	3790025	32	9
+Mugla 1. Noterlik	Avcılar Sk. No:40/A, Menteşe	2835932	3721112		9
+Detay 1 İnşaat	Güneştepe Mahallesi Şahika Sokak No:5, Güngören	2886820	4102784		9
+Can-1 Restaurant	Atışalanı Cd. No:194 D:A, Esenler	2887571	4105052	1	9
+Ari 1 Teknokent	Sarıyer	2901633	4110585		3
+EBS Konya 1	Şems Caddesi 52, Karatay	3249635	3787316		9
+1 Dilim Pizza	Dalboyunoğlu Cd. No:6/2, Isparta	3055652	3776302	1	9
+Mersin 1 Tantuni	Köprübaşı Cd, Odunpazarı	3051820	3977337	1	9
+EBS Kütahya 1	Uygun Sokak 1, Kütahya	2998427	3941915		9
+Konutkent 1 Çarşısı	Çankaya	3266411	3987959	19	3
+Niğde 1. Noter	Kendirli Petrol Yeni Adliye Yanı, Emin Erişingil Blv. No:37/15, Niğde	3468573	3797013		9
+Altındağ 1. Noterlik	Şht. Ömer Halisdemir Blv No:5 D:B, Altındağ	3285890	3995166		9
+Yozgat 1. Noterliği	Gevrekzade Cd. No:36, Yozgat	3480648	3982283		9
+Hakis 1 Sitesi	Hak-İş Blokları 5, Pendik	2929718	4092818	4	9
+Sultanbeyli 1. Noterlik	Fatih Blv. No:185/1, Sultanbeyli	2927064	4096616		9
+EBS Sakarya 1	1525 Nolu Sokak 6, Adapazarı	3039506	4077158	10	9
+Dubai evleri 1	4. Sk. No:50, Adapazarı	3042870	4077938	32	3
+Erbaa 1. Noterliği	Erek Cd. No:40, Erbaa	3656976	4067345		9
+1. MURAT Anadolu Lisesi	Mithat Paşa mah. İzmir Cd. Kaleiçi, Edirne	2654841	4167569	10	9
+Patara Zeybek 1 Pension	Patara, Kaş	2931843	3626967	4	9
+Anltaya Kemer 1 Noter	Dörtyol Bulvarı, Kemer	3055829	3660205		9
+Vadi Mersin 1 Konutlari	Hüseyin Okan Merzeci Mahallesi, Toroslar	3458801	3682506	32	9
+Didim Aegean APART 1	Gaye 1 Sitesi 240/2, Didim	2732688	3735206	4	9
+Çantek 1 Sahil Sitesi	Dikili	2690960	3893505		3
+1. Murat Hudavendigar Turbesi	1. Mutlular Caddesi, Osmangazi	2902096	4020230		9
+Kahve Diyarı Esenyurt 1	Hürriyet Caddesi 7, Esenyurt	2865188	4101613	1	9
+Şehr-i Bahar 1 Konakları	1. Sk. No:4, Bağcılar	2884432	4104812	32	3
+Haydarpaşa 1. Bölge Müdürlüğü	Kadıköy	2901872	4099609		3
+Ayven park 1 sitesi	sezgileri SK, İnegöl	2952557	4010631	32	9
+Panorama 1 Sosyal Tesis	Galip Erenoğlu Caddesi 11, Başiskele	2996542	4071318	24	9
+İstikbal - Bsb Mağaza 1	Atatürk Bulvarı 187, Tekkeköy	3641246	4123665	33	9
+EBS Çanakkale 1 Nolu Şube	İsmetpaşa Mah. Demircioğlu Cad. Nusret Kutlu İşhanı Kat 4 No:79, Çanakkale	2640436	4014950		9
+Alp Süpermarket Umut 1-Toptan	Adalet Mahallesi Fatih Sultan Mehmet Caddesi No:17/D, Merkezefendi	2902642	3777724	19	9
+1 Nolu Saglık Ocagı Korkuteli	Uzunoluk Mahallesi, Korkuteli	3019853	3707301	6	9
+Batıkent 1 No'lu Aile Hekimligi	Inönü Mah, Yenimahalle	3272794	3995270	6	9
+Yargitay 1. Ceza Dairesi Baskanlıgı	Çankaya	3285255	3991642		3
+Garanti Yalova Sube-1 Paramatigi	Cengiz Koçal Cad. No: 26/A Kat:1 D:1, Yalova	2927157	4065824	12	9
+Salon Yıldız evka 1 toki konutları	Aydoğdu mahallesi, 1266. Sk. 6 C, Buca	2720600	3839933	33	9
+Saray 1 Kebap Pide Lahmacun Salonu	Cumhuriyet Cd No:40/B, Esenyurt	2866444	4102433	1	9
+Corlu 1 Organize Sanayi Bolge Mudurlugu	Şehitler Caddesi 6, Çorlu	2783652	4114921		9
+Turhan Emlak & Otomotiv -1 Merkez Pınarça	Faruk Ilgaz Caddesi 283, Kapaklı	2800473	4133627		9
+Sen 1 Ordusun İyilik Hareketi Vakfı	Eyüpsultan	2892500	4103631		3
+1. Bolge Istanbul Optisyen-Gozlukculer Odasi	Aziz Mahmut Hüdayi Mahallesi Halk Caddesi No: 16 K:5, D:6, Üsküdar	2901556	4102112		9
+1 Düz 2 Ters Yün & Tuhafiye	Flora İş Merkezi, Yazır Mahallesi Beyhekim mahallesi Gülaçar Sokak, Selçuklu	3249450	3798413	33	9
+Vestel Yetkili Servisi 444 1 398	Göktuğ Sokak 36, Sincan	3258886	3995536	27	9
+Teknopark Ar-ge Binaları 1. Blok	Teknopark İstanbul, Pendik	2931387	4092075		9
+Ihsaniye Anadolu Lisesi Ingilizce 1 Sınıfı	Hastane Caddesi 45, Gölcük	2983897	4070683		9
+Korupark Evleri 1. Kısım Site Yönetimi	Aydınlık Caddesi 117, Atakum	3625275	4132504		9
+Anka Eğitim Kurumları İstanbul Lounge 1 Anaokulu	Lounge Cotta Cafe & Restaurant, 219. Sokak 18, Küçükçekmece	2876403	4104082	10	9
+Sağlık Sen Ankara 1 Nolu Şube Başkanlığı	Gazi Mustafa Kemal Blv. No:112 D:29, Çankaya	3284337	3993200		9
+Türk Metal Sendikası Gebze 1 Nolu Sb	İbrahim Ağa Caddesi 54, Gebze	2943078	4080476		9
+Altinkum Özel Eğitim Merkez Komutanliği 82/1	SARIYER RUMELİ KAVAĞI	2908021	4118779		9
+Turk Egitim-Sen Samsun 1 Nolu Sube	İstiklal Cd. CAFEROĞLU İŞ MERKEZİ NO:6 KAT:4 DAİRE:9, İlkadım	3633073	4129076		9
+Gaziantep Merkez 1 No'lu Kafadar Ash Istasyonu	İstiklal Sokak 5, Şahinbey	3735158	3704871	6	9
+Poodium no:1	Fakülte Cd. No:29, Pamukkale	2909088	3774955	1	9
+Gulay 1	Kumla Cd 8a, Gemlik	2910163	4046753	1	9
+Kirazli Koyu No 1	Kuşadası	2737203	3782743	4	3
+İzmir 1. Noterliği	Uğur Mumcu Caddesi 87, Buca	2716619	3838257		9
+HEYKEL SUBE 1	KAYHAN MAH.ÜNLÜ CAD. NO:4/A OSMANGAZİ/BURSA	2906839	4018245	13	9
+Tekirdağ 1. Noterliği	Hükümet Cd. Belediye İş Merkezi Kat: 1, Süleymanpaşa	2751363	4097833		9
+1 Smile Pilates	Issıkgöl Cd. Gökdemir Plaza D:99/19 D:Kat:1 no:19, Gebze	2942103	4081176		9
+Gebze 1 noterligi	Hükümet Caddesi 74, Gebze	2943495	4079765		9
+Doy Doyyy 1	Yıldırım Beyazıt Caddesi 83, Hendek	3073797	4078285	3	9
+1 Eylul Parki	Atatürk Blv, Suluova	3565958	4081438	20	9
+Patara Zeybek 1 Pension	Patara, Kaş	2931623	3627475	4	9
+Evka 1 Toki Konutları	Evka 1, Buca	2720414	3839878		9
+Boztepe 1 Balık Ekmek	Akbuk Harbour, Didim	2743184	3738804	1	9
+Atakoy 1 Kısım Carsı	Ataköy 1 Kısım Çarşı, Bakırköy	2886840	4097747	2	9
+Boy 1 Dugun Sarayi	1792. Sokak No:6, Bağcılar	2884706	4105357		9
+Vira Istanbul 1. Etap	Eğitim Vadisi Blv, Beylikdüzü	2864814	4098764	32	9
+1. Alaaddin Keykubat Cami	Kütahya	2984035	3948838	8	3
+5+1 Safiye Ocakbaşı	171. Sk. Gimart Outlet No:2/65, Yenimahalle	3277034	3994703	1	9
+Boğazgören Sitesi 1. Kısım	Karadut Sk. Boğaz Gören Sitesi 1. Kısım, Beykoz	2911381	4111016	4	9
+Berkay 1 Spor Kulubu	Kardelen Mah, Yenimahalle	3269623	3998420	24	9
+Liparis sunflowers 1 tatil köyü	Milli Egemenlik-4. Cadde 5AA, Erdemli	3443630	3667935	4	9
+Gunestepe Mahallesi 1 fatih Caddesi	1. Fatih Caddesi 28, Osmangazi	2899691	4025624	1	9
+Abooow Kebap Eyup Usta 1	İSTANBUL CADDESİ, E-5 Yanyol 642-A, Büyükçekmece	2845683	4102987	1	9
+Antephan Künefe 1 Etap Başakşehir	Başakşehir mah. 1. Etap Süleyman Çelebi Cad. Arterıum -1, No. A22	2878694	4110221	33	9
+Hairport baruthane caddesi 84/1	Kurtuluş Caddesi 19, Şişli	2898311	4105347	33	9
+Karayolları 1. Bölge Eğitim Tesisi	Kağıthane	2896621	4109589		3
+Tuzla Kiptas 1. Etap Konutlari	İnönü Cad, Tuzla	2935778	4082924	4	9
+Ulalar Toki 1. Etap Evleri	Erzincan	3944471	3975660	32	3
+Sehıt fehmı bey orta okulu 1	Bayraklı	2717104	3847103	10	3
+Yirmi7 haşhaş kebap salonu nizip 1	Kahraman Sokak 35, Nizip	3779156	3700939	1	9
+Toki 1 Nolu Aile Sağlığı Merkezi	YAVUZ SELİM MAH MESCİT SOK NO 2 YEŞİLYURT	3830819	3832207		9
+Kusadasi Tekne Turu Evrim 1 Erdal Kaptan	Kuşadası tekne turu Evrim.1 Erdal kaptan	2724924	3786214		9
+Roudat Ajyal Al-Namouziqat - Branch 1 - Fatih Istanbul	Ninni Sk. No:32, Fatih	2894275	4102403	11	9
+DOĞAN 1	Çarşı Camii 1. Sk, Kırşehir	3415927	3914461	33	9
+Colakoglu 1	Çolakoğlu Metalurji Dilovası Mevk. Dil İskelesi. Dilovası 41400, Kocaeli	2953288	4076975	13	9
+1. Noterliği	Cahit Zarifoğlu Cd. Pk:41780, Körfez	2978784	4076112		9
+Berceste 1	D-100 Karayolu üzeri Darıyeri Hasanbey Köyü mevki Boludağı, Kaynaşlı	3135271	4077089	1	9
+Aytemiz Kusadasi 1	Sabri Mumcu Cd. No:1, Kuşadası	2725982	3785356	14	9
+Gaye 1 Plajı	Didim	2732880	3735292	31	3
+Gaye 1 Plajı	Didim	2732376	3735612	31	3
+BORNOVA OTOGAR 1	Kemalpaşa cad. No:1 Işıkkent Bornova 35, İzmir	2721431	3843087	13	9
+MANİSA SANAYİ 1	75.Yıl Mahallesi Bahri Sarıtepe Caddesi No:51/A Yunusemre/Manisa	2738189	3861740	13	9
+HALKALI SUBE 1	HALKALI MERKEZ MAH. 1.İKİTELLİ CAD. İNANÇLAR AP SİTESİ NO:5A İÇ KAPI, İstanbul	2878834	4103606	13	9
+Aytemiz Dosemealti 1	Atatürk Cd. NO:583, Döşemealtı	3059976	3703321	14	9
+Gezgin 1 Sitesi	3373/2. Sk, Çankaya	3265674	3985710	4	3
+balikci_1_essu	Çukurova Üniversitesi Kampüsü Kuzey Çarşı İçi Sarıçam	3535645	3705995		9
+ODTU 1. Yurt	Çankaya	3278823	3989035	4	3
+TOPTANCIHALİ/ANKARA-1	TOPTANCIHALİ SOSYAL TESİSLERİ NO: 201/D 06330 YENİMAHALLE / ANKARA	3282652	3994994	13	9
+1. Murat Sitesi	Girne Cd. No:196, Yıldırım	2912144	4018133		9
+Beta 1 Sitesi	Halk Sok, Kadıköy	2909061	4098348	4	9
+Ekşioğlu Önderkent 1	Cumhuriyet Blv, Pendik	2930094	4093142		9
+Oleyis 1 Sitesi	Mah. Oleyiş 1 Sit. 1869 Sok, Yenimahalle	3273094	3996713		9
+Kartepe Şubesi 1	İstasyon Mh Ankara Cd No:107 Kartepe/KOCAELİ	3002582	4075273	13	9
+Altinkum Konaklari 1. Etap	1152. Sk. No:9, Konyaaltı	3062545	3687308	4	3
+KORKUT PETROL-1/GÖRÜKLE	GÖRÜKLE GİRİŞİ KORKUT PETROL OFİSİ TESİSLERİ- USTU 16059 NİLÜFER /, BURSA	2884699	4022619	13	9
+Toki Evleri 1. Etap	Altıeylül	2794561	3969442		3
+1 Kadın 1 Erkek	Çandarlızade İbrahim Paşa Caddesi 62, Süleymanpaşa	2753424	4098192	33	9
+AVCILAR/İSTANBUL ŞUBESİ-1	CİHANGİR MAHALLESİ E-5 YANYOL CADDESİ (LONDRA ASFALTI) NO:199A 34310, İSTANBUL	2871616	4098894	13	9
+Kofcaz 1. Hudut Bölüğü	Kofçaz	2715440	4194265		3
+Arabayatağı Metro İstasyonu 1	Yavuzselım Mh Arabayatağı Metro İstasyonu İçi Yıldırım/BURSA	2911680	4019144	13	9
+Köfteci Orhan Inegol 1	Bursa Eskişehir Yolu, İnegöl	2947540	4009987	1	9
+Yapıdan Vadi 1 Sitesi	Temmuz Sk, Tuzla	2932431	4087204	4	9
+DenizBank ZONGULDAK 1 ATM	Gazipaşa Caddesi 14A, Zonguldak	3178869	4145444	12	9
+Taha Tekstil Malatya 1	Yakınca Mh 1. Organize Sanayi Bölgesi Taha Outlet Mağazası Yanı, MALATYA	3820263	3833703	13	9
+MediaMarkt Elazığ 1 Merkez	19 Malatya Caddesi, Elazığ	3918322	3866822	33	9
+1 Nolu Aile Sağlığı Merkezi	Cuma pazarı sokağı köylü pazarı civarı, Silifke	3392558	3637659	5	9
+1 Nolu F Tipi Cezaevi	Buca	2730429	3830853		3
+Hasanağa Toki 1. Etap Yönetimi	Mehmet Akif Ersoy Cd. 1C1, Nilüfer	2880431	4020293	32	9
+Teksim 1 Antrepo Gumruk & Lojistik	29 Ekim Caddesi 35, Bahçelievler	2881700	4101638		9
+Alya Konutları -1 Gölet Başı	Lüleburgaz	2736058	4138751		3
+Aydoğan Petrol Shell 1-2	İstanbul Yolu 3. Km, Kırklareli	2721475	4171869		9
+MHP Atasehir 1 Bolge Baskanlıgı	Ferhatpaşa Muhtarlığı, Yeditepe Caddesi 80, Ataşehir	2917697	4098578		9
+Giresun Arena - 1 Halı Saha	Batlama Küçük Sanayi Sitesi, Giresun	3832811	4087594	24	9
+Edirne Sultan 1. Murat Devlet Hastanesi	Edirne	2660485	4165437		3
+Mimar Kemalettin İlkokulu 1-D Sınıfı	Türkmenistan Caddesi 16, Buca	2719444	3839951	10	9
+Istanbul University Faculty of Economics Annex 1	Süleymaniye, İstanbul Ünv, Besim Ömerpaşa Cd. No:17, Fatih	2896241	4101358	11	9
+Besiktas 1 Nolu Aile Saglik Merkezi	2, Gönenoğlu Sk. No:10, İstanbul	2900752	4106472		9
+S.S. Karaman 1 Nolu Taşıyıcılar Kooperatifi	Hasan Özkaymak Buğday Pazarı, Karaman	3322193	3719411		9
+Cemalpasa 1 Nolu Cocuk ve Dinlenme Parki	Cemalpaşa Mh. -Toros Cd. Kesişimi, Gazipaşa Blv, Seyhan	3532607	3700159		9
+1 Emlak Gayrimenkul Inşaat Turizm Otomotiv	Mustafa Parmaksız Cd. No:41/A, Nevşehir	3471072	3863200		9
+Yerkoy 1 Nolu Aile Sagligi Merkezi	Hüyük Nadir cami cad, Bayraktar Sk, Yerköy	3447577	3964273	6	9
+Nevbahar Konutlari 1. Ada Site Yönetimi	1288 sok, Yenimahalle	3276089	3997974	4	9
+Ergünler oto servis / Mobil 1 center	Terminal Sokak 2, Safranbolu	3267544	4123871		9
+Eğitim-İş Hatay 1 Nolu Şube	Çekmece Caddesi 137, Defne	3614030	3620368		9
+Izmir Kultur 1 Nolu Aile Saglik Merkezi	1362. Sokak 57/1, Konak	2714100	3842637	6	9
+Türk Metal Sendikası İstanbul 1 Nolu Şube	Haramidere Cd. No:13 Kat:2 D:7, Esenyurt	2866508	4100684		9
+İBB Yol Bakım Onarım 1. Bölge Müdürlüğü	880. Sk. No:21, Eyüpsultan	2891787	4109067		3
+Burdur Gazİ İLkÖĞRetİM Okulu 1-A Sinifi	Gazi İlköğretim Okulu, Atatürk Caddesi 2, Burdur	3027785	3771813	10	9
+Salon Trend Saç Sanat -1 Beylikdüzü Merkez Şube	İnciler pasajı, Sultan Selim Cd. No:19 D:34515, Beylikdüzü	2865439	4101261	33	9
+TCK Karayolları 1. Bölge Müdürlüğü Ana Kontrol Merkezi	OGS-KGS Otoparkı 30 B, Beşiktaş	2903646	4109036		9
+Bulancak 1 Nolu Sehit Oguz Turudu Aile Saglıgı Merkezi	Ahmet Fatoğlu Caddesi 36, Bulancak	3823758	4093906	6	9
+Station 1	Zübeyde Hanım Blv. No:20, Şehitkamil	3735787	3706577	1	8
+E-1 Market	Adnan Kahveci Bulvarı 105A, Elazığ	3916798	3869271	19	8
+Baran 1 Sitesi	Subaşı Cd. 7. Sk, Edremit	2672619	3957084	32	8
+ANTALYA SUBE 1	TAHILPAZARI MAH. ADNAN MENDERES BULVARI CAD. HAS İŞ MERKEZİ NO:9/A, Antalya	3070370	3689370	13	8
+Erdemli 1. Noterliği	Karanfil Sk. No:21, Erdemli	3430904	3660607		8
+Doktoroğlu 1 Sitesi	GMK Bul, Yenişehir	3458023	3677670	4	8
+Doktoroğlu 1 Sitesi	GMK Bul, Yenişehir	3456443	3677069	4	8
+Aliaga 1. Noter	İstiklal Cd. No:13, Aliağa	2697380	3880209		8
+En 1 Restoran	Salhane Metro İst. Yaya Yolu, Bayraklı	2717211	3845010	3	8
+Nazar Pide 1	Yıldırım Beyazıt Caddesi 161A, Bornova	2719362	3843995	1	8
+Buyukcekmece 1 Noterlik	İnönü Caddesi 18, Büyükçekmece	2858150	4102092		8
+Erturk Ciftligi 1	Söğütlüdere Köyü, Havsa	2680775	4163249		8
+Office 1 Superstore	Kavaklıdere Cd. No:7 D:A, Çankaya	3286030	3990722		8
+KADIKOY KUYUBASI 1	Göztepe Mah.Fahrettin Kerim Gökay Cad. No:149 34722 Kadıköy/İSTANBUL	2904844	4098598	13	8
+1 Kreatif Dukkan	Çukur Cuma Cd. No:53/B, Beyoğlu	2898076	4103196	33	8
+No:1 Göktürk Kuaför	Göktürk Merkez, Eyüpsultan	2889172	4117838	33	8
+Akçaşehir Siteleri 1	Dalyan Sk, Karatay	3252154	3788409	32	8
+EBS Karaman 1	846. Sokak 30, Karaman	3322690	3716691		8
+Medaş Aksaray 1	Necip Fazıl Caddesi 22, Aksaray	3402442	3837797	2	8
+Kardeşler 1 Kıraathanesi	kardesler kıraathane, Garaj Sk. No:30, Nevşehir	3470797	3862418	2	8
+Koza-1 Homes	mah.istasyon, İstasyon Cd, Tuzla	2931404	4082306	32	8
+Golkent 1 Sitesi	1. İnönü Caddesi 1/1, Etimesgut	3264100	3999081		8
+İNAN 1 OTO	1274. Sokak 39, Erenler	3040706	4074196	27	8
+Miraç 1 Otomotiv	Saracalar mahallesi Özal Bulvarı J1 blok no:351-28, D:12, Akyurt	3296003	4008215	33	8
+Ivedik 1 cad	İvedik Caddesi 502B, Yenimahalle	3278493	3997042	1	8
+Foto Ada 1	Vatan Mah 59 Nolu Cd No 20, Şahinbey	3740364	3704205	33	8
+Evka-1 İtfaiye Grubu	İstiklal Caddesi 2, Buca	2716899	3839693		8
+Mevlana Fastfood Evka 1	Gazi Osman Paşa Caddesi 137, Buca	2718126	3839077	1	8
+İZMİR GIDA ÇARŞISI 1	Halkapınar Mahallesi Pakistan Bulvarı No:19/11A Konak/İzmir	2716824	3842706	13	8
+Simav Belediye Meydanı 1	Tabakhane Mh. Belediye Meydanı Belediye Binası Önü Simav/KÜTAHYA	2897795	3908655	13	8
+1. Murat Ilkogretim Okulu	Osmangazi	2902111	4020138	10	3
+Yeni Eyüp Evleri 1	Sakin Cd, Eyüpsultan	2893935	4108514		8
+Dinar 1 Nolu ASM	İncirli Mahallesi Hastane Caddesi, Bolvadin	3104589	3873043	6	8
+SR DÖNER Sakarya-1	İnkılap Sk. No:1A, Çankaya	3285575	3992320	3	8
+Bilecik Hatemoglu Apartmanı 1	Tevfikbey Cad, Bilecik	2998120	4014178	4	8
+Vera House 1 Sitesi	İzmit	2985859	4075918	32	3
+Suruç Tadım 1 Pastanesi	Uzun Sokak 65, Suruç	3842698	3696984	33	8
+Bucak 1 Nolu Sağlık Ocağı	Bucak	3059066	3745852		3
+1 demet Çiçek düğün davet	Saltak Caddesi 157C, Merkezefendi	2908425	3776929	33	8
+Turkuaz Konutları 1 Yenişehir Karaman	Karaman	3321738	3719475		3
+NATO YOLU / ANKARA ŞUBE 1	EGE MAH. NATOYOLU CAD. NO:148 G, ANKARA	3291876	3990129	13	8
+OSB-İNEGÖL/BURSA ŞUBESİ-1	Sinanabey Mah.Alanyurt Cad.No: 9/1-A 000000 İNEGÖL / BURSA	2951464	4009063	13	8
+Aklın Yolu 1 Etüt Merkezi	Emektar Sokak 14, İzmit	2996917	4077498	11	8
+Takoran VadİSİ 1 ZÜBeyİR Kaptan	Baki Köyü Yolu, Şanlıurfa	3905571	3792614		8
+Yeni Fırat 1 Sürücü Kursları	Dörtyol kavşağı, Yafes Cd. Dalmış iş hanı, Cizre	4218613	3733251	10	8
+Köpek 1 Kedi Pet Güzellik Merkezi	22 Sok, Liman Mah, Konyaaltı	3061638	3685518	33	8
+İhlas Koleji Marmara Evleri 1. Kisim	Beylikdüzü	2868209	4097952	4	3
+Başakşehir 1. Etap Lale Sürücü Kursu	Başakşehir Mah. Toros Caddesi Arterium Rezidance-4 No:1/M	2878747	4110166	10	8
+2 Anne 1 Dilek Gündüz Bakımevi	Ali Nazime Sk. no:20, Kadıköy	2903873	4100857	10	8
+Ergünler Oto Servis & Mobil 1 Center	Barış Safranbolu Sanayi	3267941	4124446		8
+Çiğli Bölge Eğitim Hastanesi Semt 1 Poliklinik	Doç. Dr. Bahriye Üçok Bulvarı 15/2, Karşıyaka	2711433	3846066		8
+Baltok Yeni Karesi Konutları 1. Bölge Şantiyesi	Karesi	2787201	3967346		3
+Kepez Ozel Egitim Uygulama Mekezi 1 kademe	3840. Sokak 22, Kepez	3064768	3697007	10	8
+Ankara Adliyesi 1 Nolu Ek Hizmet Binasi	Şht. Ömer Halisdemir Blv No:53, Altındağ	3285819	3995095		8
+Eğitim Bir Sen Bursa 1 Nolu Şube	Dilmaç Plaza, Mahmudiye Cd. No:13/19 Kat:6, Osmangazi	2907988	4019084		8
+Eğitim-Bir-Sen Sivas 1 Nolu Şube	ÇARŞIBAŞI MAHALLESİ NALBANTLARBAŞI CD CANİK&GÜLLE APT, NO:23 DAİRE:1, Sivas	3701926	3975208		8
+Sevgi Ozel Egitim Uygulama Merkezi 1 & 2 Kademe	2.Gündoğan Mah, Altıeylül	2791736	3964567	10	8
+Kucuk Mustafa Atlı Sk No 1 38050 Melikgazi kayseri	Atlı Sokak 1A, Melikgazi	3547392	3872184	2	8
+elifce bayan kuaförü elit gelinlik bayır mah gazi paşa cad yolbulan apt. kat 1	bayır mah. gazi paşa cad. yolbulan apt. kat1 merkez KARABÜK	3261547	4119650	33	8
+Semiramis 1	Kuruçeşme Cd, Beşiktaş	2904082	4106322		8
+Cigerciabe_1	Santral Sokak 1A, Sultanbeyli	2926586	4097972	33	8
+Villam 1	Dumlupınar Mahallesi Şehit Turgut Çiçek Caddesi, Kartepe	3002354	4076221		8
+E-1 Market	Adnan Kahveci Bulvarı 108, Elazığ	3918565	3867767	19	8
+Merdane Pastanesi 1	Atatürk Cd. No:30, Fethiye	2910864	3662205	33	8
+Mordoğan Çiçekçilik 1	172. Sokak 34A, Karabağlar	2710035	3839701	33	8
+Çaçanoğlu Sitesi 1	271. Sk. No:76, Buca	2715752	3837463	32	3
+Manisa 1. Noterligi	3205. Sk. No:35, Yunusemre	2741993	3861512		3
+Ege Hayat 1	Nazilli	2830566	3791719	32	3
+Gönen 1. Noterliği	Gönen	2765257	4010522	23	3
+1 Montessori Anaokulu	11. Kısım Mesa Villaları no:41 Ataköy/ Bakırköy	2886749	4097773	10	8
+Orkide 1 Evleri	Küçükçekmece	2878372	4105511	4	3
+2 de 1 Köfte	Tütüncü Mehmetefendi Cd. No:131, Kadıköy	2906784	4098117	1	8
+Arti 1 Kuaför	Bentler Sokağı, Eyüpsultan	2888604	4118270	33	8
+1. Levent Cafe	Dereboyu Cd. no:154, Şişli	2900153	4107498	2	8
+Altinkoy 1 Site	Bosna Blv, Üsküdar	2907834	4104253	4	8
+Amasya 1. Noter	Danışment Cd. No:18, Amasya	3583042	4065063		8
+ÇAti Cafe 1	Yenişehir Mahallesi Fevzi Çakmak Caddesi, İskenderun	3616732	3659216	2	8
+1 MOLAM Coffees	Yeni Sokak 6, Viranşehir	3976226	3721024	1	8
+Varan 1 Kuaför	Elazığ	3922659	3867403	33	3
+Bedo 1 Restaurant	Ayfer Atay Sok, Cide	3298497	4189819	1	8
+EBS Muş 1	İstasyon Cad. Atatürk Çocuk Parkı Karşısı Zümrüt Tower Kat:6, Muş	4130413	3873201		8
+Tömük Mavisu 1 Sitesi	Erdemli	3438477	3664936	4	3
+Turkmenoglu Safak 1 Sıtesı	Kavlaklaraltı Koyu Sapagı, Edremit	2684806	3957331		8
+Ali Dayı’nın 1 Çiftliği	İzmir Caddesi 124, Kemalpaşa	2740427	3848147		8
+Aski 1 Hukuk Musavirligi	Aydın Büyükşehir Belediyesi, Efeler	2784681	3784716		8
+Adana Bim 1 depo	27. Cd, Sarıçam	3562301	3697389		3
+1 Mola Cafe Restaurant	Ankara Cd. No:90-1, Kartal	2918988	4088807	1	8
+Metro-Tavşantepe/Tavşantepe 1	Cemal Gürsel Caddesi, Pendik	2924903	4088204		8
+Adamım 1 Erkek Kuaförü	Atatürk Mh. Kocalar İş Merkezi No:67 (Altunbilekler Altı, Kahramankazan	3268089	4020631	33	8
+Tek - 1 Branda & Çadır	Ostim 1174. Sokak No : 17, Ostim Osb/Yenimahalle	3274744	3996834		8
+DenizBank ADAPAZARI 1 ATM	Soğan Pazarı Caddesi 52, Adapazarı	3040222	4077926	12	8
+Iskenderun Sosyal Tesis 1	İskenderun Sahili	3616697	3659342		8
+Yalğın market şube 1	129. Sokak, Antakya	3613332	3622385	17	8
+NCITY AVM/DİYARBAKIR-1	TURGUT ÖZAL CAD. AYDINKENT ŞELALE EVLERİ NO:1 000000 BAĞLAR /, DİYARBAKIR	4020504	3792981	13	8
+Manisa 1. Komando Egitim Tugayı	Magnesia avm, Şehzadeler	2742737	3861298		8
+Emekli Subay Evleri 1. Kısım	Büyükdere Cad, Şişli	2900693	4106733	32	8
+CoffeeLAB Eryaman Metro 1-2	Selçuklular Cd. No: 17/B, Etimesgut	3264825	3997931	2	8
+Elbistan Gençlik ve Spor kulübü 1	Türbe Sokak 6, Elbistan	3719086	3819590		8
+Hepsi 1 Otomotiv Bosch Car Service	Akçay Cd. no:62, Gaziemir	2713334	3835353	27	8
+Egitim-iş Tekirdağ 1 Nolu Şube	Okul Sokak 27/z, Süleymanpaşa	2749560	4096805		8
+Atakent 1. Etap Aile Sağlığı Merkezi	Cumhuriyet Cd. No:3, Küçükçekmece	2879600	4104577	5	8
+İstanbul 1 Nolu Halk Sağlığı Laboratuvarı	Cinoğlu Çıkmazı, Fatih	2891723	4100459		8
+Petrol is Sendikası 1 No Lu Sube	Millet cd. Dr. Adnan adıvar sk, Fatih	2894515	4100975	24	8
+Odunpazari 1 Nolu Saglikli Hayat Merkezi	Ziya Gökalp Blv No:42, Odunpazarı	3055937	3975328	5	8
+Caycuma 1 Nolu Aile Saglik Merkezi	Metin Yurtbay Cd, Çaycuma	3207357	4142636	6	8
+Rent Elite Villas - Twin Villa 1 & 2	Kaş	2940730	3630630	4	3
+Antalya aiport terminal 1 yours car rental	Antalya airport 1, Muratpaşa	3081237	3692262		8
+Tac Ambalaj Sanayi ve Ticaret A.Ş. Akçaburgaz Fabrika 1	3088.Sk No 30, Esenyurt	2862904	4107330	33	3
+Koop-Is Sendikasi Ankara 1 Nolu Subesi	Fevzi Çakmak-1 Sk. 10 15, Çankaya	3285091	3992348		8
+Egitim Bir Sen Trabzon 1 nolu Sube	Sarayatik Cami Sk. NO:9, Ortahisar	3972101	4100508		8
+2 Gundogan Mahallesi Atay Caddesi 177 Sokak No 1 1 10040 Altıeylul Balıkesir	177. Sokak 1/1, Altıeylül	2790989	3964296	2	8
+Tayli 1 Boat	Kaş Merkez Yat Limanı	2964114	3619911		8
+Time 1 Plaza	Termessos Bulvarı 2, Muratpaşa	3073594	3689710		8
+Alanya 1. Noteri	Alanya	3201490	3655132		3
+Mersin Şubesi 1	Piri Reis Mh 1140 Sk No:3 Yenişehir/MERSİN	3461572	3678412	13	8
+Kaptan 1 Iskele	Marmaraereğlisi	2787628	4096754	31	3
+1. Matbaacilar Sitesi	Çiftehavuzlar Sk. No:1, Zeytinburnu	2890691	4102781		8
+1-e-1 Emlak	Nişantaşı, Harbiye Mah Mim Kemal Öke Cad Huzur Apt. No:29 K:5 D:6, Şişli	2899202	4104848		8
+Yasmin Davetiye 1	Şehit Zafer Ak Caddesi 15, Karaman	3321938	3718381	33	8
+AyCA SITesI 1	85054. Sokak 1, Çukurova	3524525	3703717		8
+1 Kova Pilav	Hacıhalil,1205/2. Sokak, Atatürk Cd. No:4 D:1 km, Gebze	2943064	4079504	1	8
+EBS Karabük 1	Bayır Mahalle \nKartaltepe Caddesi\nŞekera İş Merkezi \nB Blok, Karabük	3261630	4119696		8

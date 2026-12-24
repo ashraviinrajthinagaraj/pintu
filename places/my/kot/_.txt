@@ -1,0 +1,401 @@
+#3_200_10 3_199_12 3_200_12 3_202_5 3_202_6 3_203_5 3_203_6 3_232_10 3_207_3 3_206_4 3_203_4 3_206_7 3_204_12 3_232_11 3_235_8 3_201_8 3_202_9 3_201_7 3_202_7 3_204_4 3_201_10 3_202_8 3_201_9 3_201_11 3_200_11 3_201_12 3_207_2 3_203_7 3_202_10 3_204_11 3_203_12 3_203_11 3_203_9 3_203_8 3_204_9 3_208_3 3_206_3 3_206_2 3_205_4 3_208_2 3_204_5 3_205_3 3_207_4 3_205_7 3_206_6 3_204_7 3_205_5 3_205_11 3_205_6 3_206_10 3_206_8 3_206_9 3_220_2 3_220_3 3_221_2 3_221_3 3_223_2 3_223_4 3_226_6 3_227_5 3_231_10 3_231_11 3_232_12 3_236_10 3_228_8 3_229_9 3_234_10 3_230_9 3_236_11 3_230_10 3_232_9 3_234_12 3_235_11 3_235_10 3_237_8 3_233_12 3_233_11 3_233_13 3_232_13 3_234_13 3_233_14
+Kotuwa	46 Kim Yam Rd, New Bahru,  01-03 School Block, Singapore	10383882	129290	1	9
+Kotobuki	3 Yuan Ching Rd,  01-02A, Singapore	10372498	132564	1	9
+Giant Kota Damansara	16, Jalan PJU 5/1, Petaling Jaya	10159648	315648	17	9
+KFC Kota Damansara	Jalan Cecawi 6/18, Petaling Jaya	10157475	316010	3	9
+Petron Kota Masai	Lot 213415, Jalan Kota Masai 2, Pasir Gudang	10394996	148481	14	9
+Perdana Kota Bharu	Jln Mahmood, Kota Bharu	10224157	612106	4	9
+Ecowheels Kota Sentosa	No.502-504, Ground Floor 7 Miles Jalan Penrissen, off, Jalan Liu Shan, Kuching	11033157	147628	28	9
+Sheraton Kota Kinabalu	Jalan Albert Kwok, Kota Kinabalu	11607291	597769	4	9
+Hilton Kota Kinabalu	Jln Tunku Abdul Rahman, Kota Kinabalu	11607373	597474	4	9
+HSBC Kota Kinabalu	56, Jalan Gaya, Kota Kinabalu	11607840	598643	12	9
+Dreamtel Kota Kinabalu	5, Jalan Padang, Kota Kinabalu	11607642	598035	4	9
+Hospital Kota Belud	Kota Belud	11642680	634598	5	4
+Sri Kota Medical Centre	Jalan Mohet, Klang	10144564	304016	5	9
+Thomson Hospital Kota Damansara	11 Jalan Teknologi 3/9, Petaling Jaya	10157899	314891	5	9
+Genius Aulad Kota Kemuning	No: 31-1, Jalan AU 31/AU, Kota Kemuning, Seksyen 31, Shah Alam	10153030	299338	10	9
+CIMB Bank Kota Damansara	43-G, Jalan PJU 5/20, Petaling Jaya	10159348	315401	12	9
+Vertebros Chiropractic Kota Damansara	46-1, First Floor, Jalan PJU 5/20D, The Strand, Petaling Jaya	10159492	315585		9
+Jubin BMS Kota Damansara	13 , Jalan TSB 8 Taman Industri Sungai Buloh, Petaling Jaya	10157095	316212	33	9
+Smile Hotel Danau Kota	48, Jalan 8/23e, Setapak	10172083	320564	4	9
+Klinik Salam Kota Melaka	Seksyen 2, 202-A & 202-B, Jalan Kampung Lapan, Melaka	10223473	221184	6	9
+Pot Dulang Kota Masai	23A, Jln Ekoperniagaan 9, Pasir Gudang	10393751	148573	1	9
+Pizza Hut Kota Masai	13 & 13A, Jln Rambai 11, Pasir Gudang	10394705	148479	1	9
+Sekolah Kebangsaan Kota Masai	Jalan Jambu, Kota Masai, Pasir Gudang	10395036	148756	10	9
+Kolej Komuniti Kota Tinggi	Jalan Abdullah, Kota Tinggi	10390112	173147	10	9
+Kota Bharu Medical Centre	PT 179, 184, Jalan Sultan Yahya Petra, Kubang Kerian	10225964	610510	5	9
+CelcomDigi Store Kota Bharu	PT 232 Lot 1A, S/16, Jalan Hamzah, Kota Bharu	10223917	611680		9
+Renai Hotel Kota Bharu	Jalan Sultan Yahya Petra, Kota Bharu	10224957	611359	4	9
+Klinik Pergigian Kota Bharu	Tingkat 1, Klinik Pergigian, Jln Mahmood, Kota Bharu	10224239	612537	6	9
+Klinik Perdana Kota Putera	Taman Mas Sekupang, Kampung Raja	10256723	580120	6	9
+Pizza Hut Kota Sentosa	Shoplot 23 & 23A, Sentosa Sentral 7th, Jalan Penrissen, Kuching	11033114	147605	1	9
+Gleneagles Hospital Kota Kinabalu	Block A 1, Riverson@Sembulan, Kota Kinabalu	11606451	596809	5	9
+Raia Hotel Kota Kinabalu	88832, Jalan Sembulan Lama, Kota Kinabalu	11606873	596468	4	9
+Drip @ Hilton Kota Kinabalu	Jln Tunku Abdul Rahman, Kota Kinabalu	11607363	597474	2	9
+Hyatt Centric Kota Kinabalu	18, Jln Haji Saman, Kota Kinabalu	11607835	598763	4	9
+The Palace Hotel Kota Kinabalu	No 1, Jalan Tangki, Kota Kinabalu	11607579	597291	4	9
+Harley-Davidson Kota Kinabalu	Maestro Square, No. 5, Lrg, Jln Tongkuzu, Kota Kinabalu	11611785	598689	33	9
+Sri KDU Schools, Kota Damansara	3, 5, 7, Jalan Teknologi 2/1, Taman Sains Selangor, Petaling Jaya	10157591	314978	10	9
+Nihonkai Kota Kemuning Japanese Restaurant	31/BE, 14, Jalan Anggerik Vanilla, Shah Alam	10153667	300380	1	9
+Klinik Wong Singh Kota Damansara	2a Jalan PJU 5/9, Petaling Jaya	10159243	315055	5	9
+Hakka Rang Restaurant • Kota Damansara	47-1, Jalan PJU 5/11, Petaling Jaya	10159423	315265	1	9
+Kota Seriemas Golf & Country Club	1, Persiaran Seriemas Golf, Nilai	10176546	277787		9
+City View Hotel Kota Warisan	7G, Jln Warisan Sentral 1, Dengkil	10169414	281797	4	9
+Sekolah Kebangsaan Seri Kota Puteri	Jalan Bayan, Bandar Baru Kota Puteri, Masai	10385275	149874	10	9
+Palette - Kota Tinggi Mayres Hotel	No 8F, 8G, Jalan Tun Habab, Kota Tinggi	10389892	173103	4	9
+Hotel ibis Styles Kota Bharu	184 Lorong Minyak Gas, Jln Sultanah Zainab, Kota Bharu	10223433	612261	4	9
+Pan Borneo Hotel Kota Kinabalu	One Place Mall, Lorong Putat 3, Putatan	11604762	589182	4	9
+ibis Styles Kota Kinabalu Inanam	1 Lorong Inanam Baru 4, Kota Kinabalu	11613956	599381	4	9
+Regus - Kota Kinabalu, Suria Sabah	1 Jalan Tun Fuad Stephens, Kota Kinabalu	11607690	598718		9
+Mercure Kota Kinabalu City Centre	41, Jalan Gaya, Kota Kinabalu	11607958	598832	4	9
+King Park Hotel Kota Kinabalu	Jalan Masjid Lama, Kota Kinabalu	11607610	597803	4	9
+Hotel Rajawali Homes, Kota Marudu	Lot 7 to 10, Block B, Langkon Commercial Centre, Kota Marudu	11670888	653559	4	9
+TYREPLUS - Nova Autocare Eurika (Kota Kemuning)	31/P No. 9, Jalan Anggerik Vanilla P, Shah Alam	10153863	300473	28	9
+Masjid An-Nur Kotaraya Johor Bahru	Galleria@Kotaraya, Johor Bahru	10376281	146009	8	9
+Ooi Dental Kota Laksamana 黄氏齿科 (总行)	16, JALAN KOTA LAKSAMANA 2/15, SECTION 2, Melaka	10223873	219510	6	9
+Kota Tinggi Firefly Valley Leisure Park	Firefly Valley Leisure Park, Jalan by-pass / jalan jemaluang, Kota Tinggi	10391310	170304	24	9
+Rooftop Bar & Grill @ Hilton Kota Kinabalu	Level 11, Jln Tunku Abdul Rahman, Kota Kinabalu	11607346	597532	1	9
+TYREPLUS - Nova Autocare (Mega Autocare Kota Damansara)	2, Jalan TSB 10, Taman Industri Sungai Buloh	10157072	316748	28	9
+Restaurant Kota Zheng Zong Bah Kut Teh	177, Jalan Sutera, Johor Bahru	10377457	149370	1	9
+Level Up Fitness - City Mall, Kota Kinabalu	1 Lorong Lintas Square, Kota Kinabalu	11609711	596127	24	9
+Holiday Inn Express Kota Kinabalu City Centre	No.1, Jalan Tunku Abdul Rahman, Sabah, Kota Kinabalu	11607356	596812	4	9
+Holiday Inn Express Kota Kinabalu City Centre	No.1, Jalan Tunku Abdul Rahman, Sabah, Kota Kinabalu	11607417	597423	4	9
+Klinik IKRAM Kota Bharu 24 Jam & X-Ray	2860 Jalan Abdul Kadir Adabi, Panji	10225980	612485	5	9
+Kota Mahsuri	Makam Mahsuri, Ulu Melaka	9978375	633867	21	9
+Kota Damansara	Kota Damansara, 45 Jalan Sepah Puteri 5/13, Petaling Jaya	10158989	315256	4	9
+Kota kinabalu	Jalan Kampung Air 2, Kota Kinabalu	11607474	597886	4	9
+Kota Belanda	Teluk Gedung, Lumut	10057603	420047	32	9
+Selera kotaraya	Jalan Makmur,Taman Damai Jaya, Iskandar Puteri	10364381	150308	1	9
+Galleria at Kotaraya	Jalan Trus, Johor Bahru	10376315	145947	19	9
+Kota Bumi	No. 162, Papar	11604638	584256	33	4
+Muzium Kota Kayang	Al-Marhum, Kuala Perlis	10014883	641586	21	9
+Stadium Kota Raja	Jalan Padang, Kawasan 1, Klang	10144995	303850	24	9
+Perodua Kota Damansara	6f Jalan Teknologi 3/9, Petaling Jaya	10156706	315637	33	9
+Padang Kota Corner	G17 - G18, Petaling Jaya	10157408	314820	1	4
+MRT Kota Damansara	Kota Damansara, Petaling Jaya	10157909	315042	30	9
+Onking Kota Kemuning	No 1-G, Jalan Anggerik Vanilla P 31/P, Kota Kemuning, 40460, Shah, Shah Alam	10153815	300407	33	9
+Domino's Kota Kemuning	X31/X, 136, Jalan Anggerik Vanilla, Shah Alam	10153531	300503	1	9
+Curves Kota Damansara	12 Jalan PJU 5/1, Petaling Jaya	10159540	315690	24	9
+UOB Kota Damansara	48, Jalan PJU 5/8 Dataran Sunway, Petaling Jaya	10159409	315017	12	9
+KIPMall Kota Warisan	BreadOne, Dengkil	10169473	282270	19	9
+Mydin Sinar Kota	58, Jalan Tun Perak, Bandar Kuala Lumpur	10169851	314662	17	9
+Domino's Kota Damansara	Bistari De Kota, 28-G, Jalan Teknologi 3/9, Petaling Jaya	10157509	316477	1	9
+Uptown Kota Damansara	RA.RE FOODCOURT, Jalan Teknologi 3/2, Petaling Jaya	10157071	315835	1	9
+Taman Ibu Kota	Setapak	10171534	321113		4
+SMK Danau Kota	Lot 21570, off, Jalan Genting Kelang, Setapak	10171425	320137	10	9
+Pustaka Buku Kota	No. 4 6, 8, Jalan Jaya, Kota Tinggi	10389971	173117	33	9
+Klinik Kota Harmoni	Taman Kota Harmoni, Pt 4909, Jln Cempaka Merah, Kusial	10214713	577828		9
+kptm kota bharu	Kota Bharu	10223300	611204	11	4
+iTworld Kota Bharu	Kb Mall, G33, G Floor, Jalan Hamzah, Kota Bharu	10224076	611714	33	9
+JKR Kota Bharu	No. 14, Jalan Kuala Krai, Kota Bharu	10224261	611001		9
+TNB Kota Bharu	Aras 1, Wisma TNB, Kota Bharu	10223872	612924		9
+Telekom Malaysia Kota Bharu	Pejabat Kesihatan, Kedai Telekom Malaysia, Jalan Doktor, Kota Bharu	10224049	612750		9
+Puspakom Kota Bharu	F7, Jalan 1/44, Kemumin	10230854	614485		9
+UiTM Kota Samarahan	Jalan Meranek, Kota Samarahan, Kuching	11044876	144862	11	9
+IPD Kota Kinabalu	Jalan Tunku Abdul Rahman, Kota Kinabalu	11607138	597163	22	9
+Storytel Kota Kinabalu	Unit 3.15, 3rd Floor, Star City North Complex, Asia City, Kota Kinabalu	11607256	597501	4	9
+Mazda 4S Kota Damansara	12A-F, Jalan Teknologi, Pusat Teknologi Sunsuria, Petaling Jaya	10156710	315283	33	9
+Gugusan Teratai, Kota Damansara	6 Jalan Cecawi 6/30, Petaling Jaya	10157651	315340	4	9
+Brew & Bread Kota Kemuning	10, Jalan Anggerik Vanilla M 31/M, Shah Alam	10153984	300334	2	9
+Starbucks Kota Kemuning DT	Part of Lot PT128300, Jalan Anggerik Vanilla, Shah Alam	10154134	300291	2	9
+Gula Cakery Kota Kemuning	11, Jalan Anggerik Aranda BG 31/BG, Shah Alam	10154422	300395	1	9
+Two Pesos Kota Damansara	32-1, Jalan PJU 5/9, Kota Damansara, Petaling Jaya	10159354	315089	1	9
+Bulgogi House • Kota Damansara	No. 15 -1 Jalan PJU 5/4 Dataran Sunway, Petaling Jaya	10159480	315200	1	9
+TK Bakery @Kota Damansara	48-1, Jalan PJU 5/11, Petaling Jaya	10159413	315283	33	9
+Klinik Anda Kota Damansara	Cik Melur the Strand Kota Damansara, 27 Jalan PJU 5/20A, Petaling Jaya	10159531	315547	5	9
+Klinik Medicentral Kota Seriemas	Klinik Medicentral, 8G, JALAN CEMPAKA 1A, Nilai	10177632	278450		9
+Balai Polis Kota Bharu	Kota Bharu	10223958	612229	22	4
+Seksyen 5, Kota Puteri	Kota Puteri, Batu Arang	10144856	330568	4	9
+AEON BiG Danau Kota	Lot 9834, Jalan Langkawi, Danau Kota, Setapak	10171609	320468	19	9
+Nimroc Barbershop @Danau Kota	18, Jalan 7/23e, Setapak	10171964	320746	33	9
+SK Danau Kota 2	Lot 21569, Setapak	10171468	320200	10	9
+Klinik Pergigian Kota Masai	53-A, Jalan Betik 1, Pasir Gudang	10391738	148971		9
+Kota Tinggi Firefly Park	Jalan Kota Tinggi	10391143	172696	20	9
+Majlis Daerah Kota Tinggi	Pejabat Majlis Daerah Kota Tinggi, Jalan Padang	10390012	173569		9
+RHB Bank Kota Tinggi	No. 1, Kota Heritage Commercial Centre, Jalan Seri Warisan, Kota Tinggi	10390472	173360	12	9
+CompAsia KIPMall Kota Tinggi	K-013, NO.1, Jalan Maju, Kota Tinggi	10390607	173356	33	9
+Maybank (MIB Kota Bharu)	MIB Kota Bharu Branch, Lot 342, Jalan Sultan Yahya Petra, Kubang Kerian	10225626	610790	12	9
+Factory Mobile Kota Bharu	Lot 2552 bagunan factorymobile, Lundang	10226880	609756	33	9
+Klinik Mesra Kota Bharu	5231-E, Jalan Hamzah, Kota Bharu	10224076	611682	5	9
+German AutoCare Kota Bharu	Seksyen 20, Jalan Kuala Krai Lot PT467, Kota Bharu	10224245	611396	27	9
+Affin Bank Kota Bharu	Jln Sultan Ibrahim, Kota Bharu	10223862	612264	12	9
+Mydin Kota Bharu Emporium	Lot 69, 241-245, Jalan Pintu Pong, Kota Bharu	10224139	613038	17	9
+Maxis Centre Kota Bharu	No.51 & 52, Jln Kebun Sultan, Kota Bharu	10224255	612831		9
+Public Bank Kota Bharu	PT 272, 282, 283, 284 & 285, Jln Kebun Sultan, Kota Bharu	10224319	613076	12	9
+MyPlace Hotel Kota Bharu	Lot PT 341, Jalan Sri Cemerlang, Kg Dusun Raja, Kota Bharu	10224800	613117	4	9
+Akademi Memandu Berhemat Kotaraya	Pt 4337 Sek 44, Jalan Padang Tembak, Kemumin	10230276	613694	10	9
+Bank Rakyat Kota Samarahan	18 & 19, Uni Capital Commercial Centre, Kuching/Kota Samarahan	11041795	146435	12	9
+KFC AIMAN KOTA SAMARAHAN	GF, Sublot 7, Aiman Shoplot Centre, Jalan Datuk Mohmad Musa, 94300	11044740	145603	3	9
+Cititel Express Kota Kinabalu	13 Jalan Singgah Mata 1, Kota Kinabalu	11607296	597608	4	9
+Mahkamah Tinggi Kota Kinabalu	The Jesselton Hotel, 69 Jalan Gaya, Kota Kinabalu	11607491	598092		9
+Permai Polyclinics Kota Kinabalu	40 Jalan Pantai, Kota Kinabalu	11607737	598573	5	9
+Dewan Bandaraya Kota Kinabalu	1, Jalan Bandaran, Kota Kinabalu	11607555	598174		9
+Padang Merdeka Kota Kinabalu	Jalan Padang, Kota Kinabalu	11607630	598051	20	9
+Kompleks Mahkamah Kota Kinabalu	1 Jalan Kebajikan, Kota Kinabalu	11608152	596579		9
+Masjid Bandaraya Kota Kinabalu	Jalan Pasir, Jalan Teluk Likas, Kota Kinabalu	11610804	599556	8	9
+TD Lodge Kota Belud	"Block D, D20-24, Kompleks Alapbana, 89157 Kota Belud, Malaysia"	11642921	635892	4	9
+DMC Vape Hub Kota Damansara	12-G,JALAN TEKNOLOGI 3/6D,TAMAN SAINS SELANGOR 1, Petaling Jaya	10157063	315727	33	9
+KFC PETRONAS KOTA DAMANSARA DT	Lot 1, Jalan Camar 4/1, Off Persiaran Surian, Seksyen 4, Kota	10158549	315052	3	9
+Kota Permai Golf & Country Club	1, Jalan Anggerik Vanilla 31/100A, Shah Alam	10153558	299613		9
+Restoran Kota Damansara Hokkien Mee	21-3 Jalan Pju 5/9, Dataran Sunway, Petaling Jaya	10159354	315055	1	9
+Klinik Dr. Alyna Kota Damansara	The Strand, 55-G, Jalan PJU 5/20, Petaling Jaya	10159415	315396		9
+Bank Islam Malaysia Berhad - Kota Damansara	32-1, 32-1, Jalan PJU 5/5, Petaling Jaya	10159535	315272	12	9
+Klinik SP Care Kota Damansara	9, Jln PJU 5/20e, Petaling Jaya	10159557	315412	6	9
+Nasi Kambing Hangus Kota Warisan	No 30 Jalan Klia Avenue Pusat Perdagangan, KLIA, Bandar Baru Salak Tinggi	10169524	280584	1	9
+McDonald's Kota Emerald Drive Thru	Sebahagian Lot 1246, Mukim Rawang	10153835	331779	3	9
+Restoran Siti Zubaidah (Danau Kota)	2, Jalan 7/23e, Setapak	10171932	320790	1	9
+Klinik Mediviron Danau kota Setapak	Platinum Walk, Setapak	10171983	320612	5	9
+Sun Inns Hotel Kota Laksamana	83-85, Jln Kota Laksamana 3/8, Melaka	10223758	219524	4	9
+AKG Autoworks- EcoWorld Kota Masai	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang	10393991	148107	27	9
+Nasi Ayam Kampung Sri Kota	Jalan Kota Bharu - Pengkalan Kubor, Wakaf Baharu	10221087	611998	1	9
+QUEEN LAKSA Sarawak Kota Samarahan	6 Jalan UNI-Media, Kota Samarahan	11041743	146263	2	9
+Bank Negara Malaysia Cawangan Kota Kinabalu	Thain Vun, Jalan Datuk Chong Thian Vun, Kota Kinabalu	11607384	598151	12	9
+Grand InHotel Kota Kinabalu 应时大酒店	Jalan Nounton, Kota Kinabalu	11613486	599278	4	9
+R&r Kota Belud Bypass Restoran	Kg Wakaf Jln Bypass, Kota Belud	11641520	638477	1	9
+Medisinar Klinik and Surgeri Kota Marudu	Lot 21, Ground Floor, Block C, Cosmopoint, Kota Marudu	11675855	649621	5	9
+Sekolah Kebangsaan Seksyen 6 Kota Damansara	5 Jalan Cecawi 6/26, Petaling Jaya	10157604	315632	10	9
+Sae Ma Eul BBQ - Kota Damansara	23-1 Jalan PJU 5/10, Petaling Jaya	10159503	315263	1	9
+Fazlina Maju Nasi Kandar Kota Damansara	Jalan Pekaka 8/2, Petaling Jaya	10157562	317492	1	9
+Restaurant Lan Je (Kota Damansara) 蘭姐清蒸非洲鱼	F-51G & 52G, Bistari De Kota, Jalan Teknologi 3/9, Petaling Jaya	10157404	316449	1	9
+Sekolah Kebangsaan Seksyen 11 Kota Damansara	2, Jalan Kenyalang 11/13, Petaling Jaya	10159472	315988	10	9
+CIMB Bank Taman Danau Kota Setapak	108, Jalan 2/23a, Setapak	10171822	320007	12	9
+Uniqueen Nail Salon & Academy Kota Laksamana	14 Jalan KL 3/8, Melaka	10223788	219519	33	9
+Kota Tinggi Firefly Valley Leisure Park	Firefly Valley Leisure Park, Jalan by-pass / jalan jemaluang, Kota Tinggi	10390263	171362	24	9
+Cathay Hotel Kota Kinabalu City Centre	Lot 27 & 28, Block E, Sedco Complex, Jalan Albert Kwok, Kota Kinabalu	11607337	597778	4	9
+SJK (C) Chung Hwa Kota Kinabalu	Jalan Lee Tet Phui, Kota Kinabalu	11607273	597392	10	9
+Orang Orang Hainanese Kopitiam 人人茶室 - Kota Kemuning	53 Jalan Anggerik Vanilla N 31/N, Shah Alam	10154272	300444	2	9
+Klinik Gigi My Dental Care - Kota Damansara	My Dental Care Kota Damansara Sunway Giza Mall , Jalan PJU 5/14, Petaling Jaya	10159152	315094	6	9
+Lim Tayar Kota Damansara - Tyre & Service Centre	No.2-G (Ground Floor Jalan PJU 5/20D The Strand, Petaling Jaya	10159522	315391	27	9
+Restoran Satay Malaysia, Pengkalan Chepa, Kota Bharu, Kelantan.	PT 1645, Bt 3 ¾, Jalan Pengkalan Chepa, Panji	10227201	615520	1	9
+Come N Print- Printing Shop Kota Kinabalu	Jalan Pintas Penampang, Kota Kinabalu	11607668	592788		9
+Coffee Terrace at Shangri-La Rasa Ria, Kota Kinabalu	Pantai Dalit, Tuaran, Kota Kinabalu	11614806	615517	1	9
+Win Seng Furnishing Sdn Bhd – Flooring, Carpets, Vinyl & LVT in Kota Kinabalu	Lot 8, Mile 5 1, 2, Jalan Tuaran, Kota Kinabalu	11611771	598912	33	9
+Avant Dental Clinic / Klinik Pergigian Avant ( Kota Permai, Bukit Mertajam )	No 42, Ground Floor, Jalan Lembah Permai 4, Bukit Mertajam	10045679	534862	6	9
+TYREPLUS - Batu Pahat Tyre & Sport Rim Trading (M) Sdn Bhd Kota Cahaya Puteri	No. 71, 71-01, 71-02, 71-03, Jalan Kota 2, Taman Cahaya Kota Puteri, Masai	10384509	149671	28	9
+Klinik Pergigian Amalmedik - Gigi Palsu, Implant, Clear Aligner - Kota Bharu	Lot1683 (T2 &T3, Jalan Dusun Raja, Panji	10227302	613296	6	9
+Hairport Lounge by Cuts Gallery Exchange Hair Salon Kota Kinabalu Sabah	31-1 Lorong Lintas Plaza, Kota Kinabalu	11608957	594708	33	9
+KOTI Nursery	6, Jalan Eco Ardence, U13/58, SEKSYEN U13, Shah Alam	10147913	309408	20	9
+Kota Barat	Tupai	10072837	483812	4	4
+Kia Kota Damansara	Nouvelle Industrial Park, 1, Lorong Teknologi B, Petaling Jaya	10156686	315706	33	9
+SRITI Kota Raja	Bangunan MPK Jalan Tun Abdul Razak (Dewan Sukan Seri Andalas), Klang	10145101	301418	10	9
+MuayFit Kota Kemuning	Level 2-16, 2-17 & 2-18, Gamuda Walk Mall, 12, Persiaran Anggerik, Shah Alam	10153348	300062	24	9
+Kumon Kota Kemuning	No. 25A, Jalan Anggerik Aranda C 31/C, Shah Alam	10154690	299058	10	9
+PETRONAS Kota Kemuning	PETRONAS Kota Kemuning, Persiaran Anggerik Mokara, Shah Alam	10154252	298555	14	9
+Chery Kota Damansara	2-G Jalan PJU 5/20B The Strand, Petaling Jaya	10159172	315415	33	9
+KOTA Damansara天王巨星	2 Jalan PJU 5/10, Petaling Jaya	10159249	315169		9
+IMIKA Kota Damansara	46, Jalan PJU 5/21, Petaling Jaya	10159357	315434	33	9
+Mediviron Kota Warisan	No 75-G, KIP Warisan, Jln Warisan Sentral 1, Dengkil	10169405	282158	5	9
+Klinik Kota Damansara	40 Jalan Pekaka 8/3, Petaling Jaya	10157566	317664	5	9
+Poliklinik Kota Damansara	12 Jalan Kenyalang 11/17, Petaling Jaya	10158787	316621	5	9
+SJK Kota Emerald	Lingkaran Bukit Emerald, Rawang	10154922	332327	10	9
+Mydin Danau Kota	6, Lot G22, Platinum Lake Condominium PV12, Jalan Langkawi, 53300, Setapak	10171777	320680	17	9
+Masjid Kota Iskandar	Persisiran Pantai Jb - Nusajaya Hwy, Iskandar Puteri	10364860	142402	8	9
+The Bierhaus Kota Puteri	1, Jalan Kota 2, Masai	10384347	149432	1	9
+Melur Kota Tinggi	Lot 6137, Jalan Kota Tinggi-Johor, Taman seri Saujana	10386120	166614	20	9
+Klinik Kota Laksamana	17, Jalan KL 3/15, Melaka	10223688	219500	5	9
+Ninso Kota Masai	No. 6 & 8, Jalan Ekoperniagaan 1, Pasir Gudang	10393570	148371	17	9
+Plaza Kota Tinggi	18, 19, Jalan Niaga 2, Kota Tinggi	10390223	173039	33	9
+Muzium Kota Tinggi	Kampung Makam, 81900 Kota Tinggi Johor	10391185	173820	21	9
+JKM Kota Bharu	PT423-425, SEKSYEN 17, LEMBAH SIREH, Kota Bharu	10223323	611416		9
+JKM Kota Bharu	PT423-425, SEKSYEN 17, LEMBAH SIREH, Kota Bharu	10223856	608533		9
+Masjid Kota Jembal	Masjid Kota Jembal, Kampung Kedai Lalat, Sering	10230651	611403	8	9
+Nursery Kota Bharu	Lot 3741 Taman Peradang 15200 Kota Bharu Kelantan\n, Lundang	10224497	612160	33	9
+Klinik Awfa, Kotasas	Jalan KS1/12, KotaSAS, Kuantan	10330504	382423	5	9
+Kota Kibabalu, Sabah, Malaysia	Kota Kinabalu	11605099	592326	31	4
+Ford Kota Kinabalu	Lot 1-4, Mile 5 off Jalan Penampang, Penampang Baru Penampang, Kota	11608968	592897	33	9
+Volkswagen Kota Bumi	Lot 5, Taman Perindustrian Harmoni, OFF, Jalan Tuaran, Kota Kinabalu	11614648	601074	33	9
+Taman Maju Kota	Luyang, Kota Kinabalu	11609003	597652		9
+Perodua Kota Kinabalu	1, Visa Light Industrial Estate, Kelombong Km 8, Jalan Tuaran, Locked, Kota Kinabalu	11612272	599146	33	9
+Restoran Sri Kota • 新大家茶室	No. 1, Ground Floor, Jalan Sepadu C 25/C, Shah Alam	10154202	302534	1	9
+Kota Damansara Boutique Hotel	B2-3-9 , Kota Damansara Signature Park, J alan Teknologi 2/IC, Petaling Jaya	10157565	315095	4	9
+Klinik Salam Kota Damansara	23, Ground floor, Jalan Camar 4/2, Petaling Jaya	10157906	315329	5	9
+Klinik Siti Kota Damansara	12a Jalan Camar 4/7, Petaling Jaya	10157947	315359	5	9
+Dr. Fruit Kota Kemuning	67, Jalan Anggerik Vanilla N 31/N, Shah Alam	10153817	300403	33	9
+Optics Crafter Kota Kemuning	No. BE 31, BE, Selangor, 11, Jln Anggerik Vanilla BE 31/BE, Shah Alam	10153680	300432		9
+Orange Hotel Kota Kemuning	S31/S, 2-4, Jalan Anggerik Vanilla, Shah Alam	10153790	300467	4	9
+Kota Kemuning Church Of Christ	10, Jalan Anggerik Vanilla W 31/W, Shah Alam	10153679	300639	9	9
+Klinik Utama Kota Kemuning	35-G, Jln Anggerik Vanilla BF 31/BF, Shah Alam	10153523	300439		9
+Corrective Chiropractic Kota Kemuning	S-3-05 The Gamuda Biz Suites, 12, Jalan Anggerik Vanilla 31/99, Shah Alam	10153432	300033		9
+Soru Station Kota Damansara	40, Jalan PJU 5/20B, The Strand, Petaling Jaya	10159187	315577	1	9
+Padang Kota Nasi Kandar	22a Jalan PJU 5/10, Petaling Jaya	10159185	315157	1	9
+OAK Kopitiam - Kota Damansara	27G, Jalan PJU 5/20 Dataran Sunway, Petaling Jaya	10159295	315403	1	9
+Tyrell Jewelry @ Kota Damansara	8-1, Jalan PJU 5/7 Dataran Sunway, Petaling Jaya	10159440	315237	33	9
+Hilltop Cuisine Kota Warisan	Hilltop cuisine, Persiaran Warisan, Dengkil	10169714	282826	1	9
+Kota Raya Kuala Lumpur	Bandar Kuala Lumpur	10169809	314580	19	4
+Padang kota lama penang	Padang kota lama, George Town	10034206	542206		9
+Masjid Kota Lama Kanan	Kota Lama Kanan, Perak, Kuala Kangsar	10094937	479056	8	9
+Public Bank Jalan Kota	1557, Jalan Kota, Alor Setar	10036938	611903	12	9
+Kedai Ustaz Kota Damansara	PEUGEOT Kota Damansara, 3 Jalan Teknologi, Petaling Jaya	10157060	315765	33	9
+Perodua Servis Kota Damansara	8, Jalan TSB 4, Petaling Jaya	10157109	316476	27	9
+Restorant Subaidah, Kota Damansara	35 Jalan Cecawi 6/33, Petaling Jaya	10158142	316217	1	9
+U.n.i KLINIK Danau Kota	G-6, pangsapuri suite danau kota no 1, jln 6a/6, off, jln tmn ibu kota, Setapak	10171912	320870		9
+Danau Kota Suite Apartments	1, Jalan 6a/6, Setapak	10171893	320885	32	9
+MyEg Service, Danau Kota	17 Jalan 2A/6, Setapak	10171857	321020		9
+Petron Kota Tinggi SS	Jalan Johor, Kota Tinggi	10389875	172348	14	9
+Pejabat Kesihatan Kota Tinggi	Jalan Lombong, Kota Tinggi	10389769	174122	6	9
+Kota Heritage Hotel (KT)Sdn Bhd	11, Jalan Seri Warisan 1, Kota Tinggi	10390422	173420	4	9
+Clarks @ AEON Kota Bharu	G29, Ground Floor, Aeon Kota Bahru, Kota Bharu	10223077	611006	33	9
+Kompleks Mahkamah Kota Bharu	Jalan Hospital, Kota Bharu	10223960	612521		9
+Gadget Shop Kota Bharu	1399 Jalan Raja Perempuan Zainab II, Panji	10227650	609143	33	9
+Klinik Permata Kota Bharu	PT 65 & PT 66, Tingkat Bawah, Batu 2, Jalan Kuala Krai, Lundang	10224101	610583	5	9
+Proton EON Kota Bharu	Proton Edar Kota Bharu, 249-253 Jalan Sultan Yahya Petra, Kubang Kerian	10225228	611193	33	9
+Quddus Inn Kota Bharu	Quduss Inn Bandar Baru Pasir Pekan, Wakaf Baharu	10220770	612570	4	9
+Wisma Persekutuan Kota Bharu	15990, Jalan Bayam, Kota Bharu	10224654	612244		9
+Diyana Optometry Kota Putera	LOT 7218, Kampung Raja	10256719	580111		9
+Kota Putera Paragliding Park	Tembila	10261754	579013	24	4
+Q-dees Kota Samarahan	771, Lor Uni-Central 5B, Kota Samarahan	11041203	146873	10	9
+Klinik Pergigian Kota Sentosa	Kota Sentosa Dental Clinic, 6a Jalan Stakan, Kuching	11033348	146430	5	9
+Maybank (KOTA SENTOSA, KUCHING)	Kota Sentosa Branch, Lots 1949-1951, Ground Floor, Kota Sentosa Batu, Kuching	11032992	147020	12	9
+Restoran Teratak Kota Belud	Ground Floor E1, Block E, Jalan Lintas, Cyber Square 2, Penampang	11606324	591684	1	9
+Kota Kinabalu Baptist Church	Jalan Bunga Raja Kayu, Kota Kinabalu	11606989	594886	9	9
+Muqmeen Group Kota Kinabalu	Suite 2.05 Level 2 Wisma Prudential Off, Jalan Lintas, Kota Kinabalu	11609238	595056		9
+City Mall, Kota Kinabalu	S-3-16 & S-3-17, 3rd Floor, Block D, City Mall, Lorong City Mall, Kota Kinabalu	11609682	596174	19	9
+Kota Kinabalu Coconut Shake	LOT 7, GROUND FLOOR, Lorong Merdeka, Kota Kinabalu	11607430	598001	1	9
+Emmanuel Church Kota Kinabalu	3 Jalan Tuaran, Kota Kinabalu	11612597	603246	9	9
+SMK Bandaraya Kota Kinabalu	Jalan Tuaran Bypass, Kota Kinabalu	11615184	604491	10	9
+Masjid Bandaraya Kota Kinabalu	Jalan Pasir, Teluk Likas, Kota Kinabalu	11610908	599162	8	9
+Volvo Car Kota Kinabalu	923 Jalan Tuaran Likas, Kota Kinabalu	11610654	598840	33	9
+Klinik Haiwan Kota Belud	Wisma Tanjong, Kedai Lot No.2, Kg.Pirasan, Jalan Ranau Bypass, Kota Belud	11642969	635503	33	9
+Station PETRONAS Kota Belud	Lot CL 035316422, Jalan Kampung Lebak Moyoh, Kota Belud	11642053	636117	14	9
+SK Magandai, Kota Marudu		11704759	643309	10	4
+Klinik Dr Ko Kota Damansara	1st floor, D-01-09, Sunway Nexis Retail, 1, Jalan PJU 5/1, Petaling Jaya	10159476	315114	5	9
+Takumi Steamboat 匠人火锅 @ Kota Damansara	42a-1, Jalan PJU 5/10, Dataran Sunway, Petaling Jaya	10159400	315158	1	9
+Surau Al-Islah Kota Seriemas	Kota Seriemas, Nilai	10177856	278237	8	9
+Pejabat Pelajaran Daerah Kota Setar	Sultanah Bahiyah Hwy, Alor Setar	10035005	614131		9
+Klinik Pakar Pergigian Kota Setar	LOT 894, Darul Aman Hwy, Alor Setar	10037076	613862	6	9
+Balai Polis Kota Kuala Muda	Kota	10037432	558772	22	4
+Surau Al Mukmin Kota Damansara	Blok A Gugusan Kemuning Jalan Pekaka 8/1, Petaling Jaya	10157764	317802		9
+SMK Seksyen 10 Kota Damansara	Jalan Merbah 10/1, Petaling Jaya	10158009	316920	10	9
+Seri Kota Secondary School 斯理歌德中学	Jalan Ayer Leleh, Melaka	10226411	219885	10	9
+Sekolah Kebangsaan Kota Masai 3	Jalan Ciku Utama 1, Pasir Gudang	10392812	148954	10	9
+Poliklinik Rozikin Kota Masai Betik	55, Jalan Betik 1, Pasir Gudang	10391726	148955	6	9
+Klinik Family Veterinar Kota Tinggi	18, Jalan Maju, Kota Tinggi	10390707	173466	33	9
+Klinik Pergigian Safwa Kota Bharu	Lot 2719, 3, Jalan Bayam, Lundang	10226704	611674	5	9
+Perodua Servis Kota Bharu 1	Lot 2309, Batu, 4, Jalan Kuala Krai, Kota	10223949	607805		9
+Bazar Tengku Anis Kota Bharu	Jalan Hilir Balai, Kota Bharu	10223816	613246	19	9
+Pejabat Tanah Dan Jajahan Kota Bharu	Jalan Hospital, Kota Bharu	10223884	612508		9
+Kota Bharu Trade Centre (KBTC) - Official	Jalan Buluh Kubu, Kota Bharu	10223962	612842	19	9
+Pasaraya Pantai Timor Kota Bharu	384-394, JALAN PINTU PONG, Kota Bharu	10224037	613042	19	9
+Balai Bomba dan Penyelamat Kota Bharu	Jalan Long Yunus, Kota Bharu	10225703	612635		9
+Pejabat Perhutanan Daerah Kota Kinabalu	Penampang - Kinarut/Papar Old Highway, Putatan	11606896	585068		9
+Sacred Heart Cathedral Kota Kinabalu	Tunku Abdul Rahman, 14B, Jalan Menteri, Kota Kinabalu	11607236	596483	9	9
+Pejabat Pendidikan Daerah Kota Kinabalu	Blok C & D, Tingkat 5, Bangunan KWSP, Kota Kinabalu	11607251	596749	10	9
+Eon Auto Mart Kota Kinabalu	Batu 5 1/2, Jalan Tuaran, Inanam, Kota Kinabalu	11612792	599266	33	9
+Institut Latihan Perindustrian Kota Kinabalu	Jalan 3 Kkip Selatan, Kota Kinabalu	11615625	607908	10	9
+Pizza Hut Delivery Kota Marudu	Servay Hyper Market, Kota Marudu	11676126	649260	1	9
+Nail Cottage • Nail & Lash Kota Kemuning	24G, Jalan Anggerik Vanilla Ad 31/Ad, Shah Alam	10153441	300529	33	9
+Jisoo Korean Fried Chicken - Kota Kemuning	3a Jalan Anggerik Vanilla M 31/M, Shah Alam	10153948	300431	1	9
+Hankidz Leadership Academy (HQ) Kota Damansara	28-3, Jalan PJU 5/8, Petaling Jaya	10159348	315003	10	9
+Klinik Utama 24 Jam Kota Warisan	39-G & 40-G, Arena Warisan Puteri, Jalan Arena, Dengkil	10169276	282736	6	9
+Mee Goreng Ismail Taman Sri Kota	567, Jalan Kuala Kedah, Alor Setar	10034199	609117	1	9
+The Base Cafe@Kota Laksamana (Second Floor)	1-1 Jalan KLJ 1, C, Melaka	10223381	219921	2	9
+Bee Xiang Bak Kut Teh Kota	JAYA, 1,JALAN KLJ 1, C, Melaka	10223376	219930	1	9
+Klinik Veterinar Al Falah Kota Masai	38, Jln Jambu 4, Pasir Gudang	10395139	148968	33	9
+Perodua Kota Bharu 2 Service Centre	Lot 3096, KM. 4, Jalan Pasir Mas, Wakaf Baharu	10221192	610645	27	9
+Food Avenue Aeon Mall Kota Bharu	AEON Mall, Kota	10223097	611013		9
+Masjid Al-Imam Ash-Shafie Kotasas	Kota Sultan Ahmad Shah, Kuantan	10327798	387186	8	9
+Klinik Kotaraya Satok 24hrs (24 Jam)	Ground Floor, Lot 391-392, Medan Melor Commercial Centre, Jln Kulas, Kuching	11033575	155381	6	9
+SME Bank Kota Kinabalu Enterprise Centre	Lot 24 & 25, Block D, Kepayan Perdana, Jln Lintas, Penampang	11606240	591970	12	9
+Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	11610520	594669	11	9
+Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	Institut Latihan Kementerian Kesihatan Malaysia Kota Kinabalu	11610635	594303	11	9
+SOHO Living at Emporis Kota Damansara EMHUB Segi	Petaling Jaya	10157171	315749		4
+Yomie's Rice x Yogurt-Kota Syahbandar, Melaka	PT237 HSD 88899, Kawasan Bandar XLIV Tarcor Park, 75200 Melaka	10222892	219846	33	9
+Happy Kids Indoor Playground -Lotus’s Kota Bharu	F29,30,31 Tesco kota bahru,Lot 1828,Seksyen 17	10223181	611494	20	9
+Happy Kids Indoor Playground -Lotus’s Kota Bharu	F29,30,31 Tesco kota bahru,Lot 1828,Seksyen 17	10223697	613524	20	9
+Nasi Air Klasik Kak Chik (Kota Bharu)	Bangunan Kwsp, Lot 444, Jalan Padang Garong, Kota Bharu	10224100	612787	1	9
+Klinik Perubatan Dr Nik Faiz - Kota Jembal	Jalan Kedai Lalat-Kampung Tawang	10231790	613415		9
+Heng Kee Bak Kut Teh - Kota Damansara 興記古早味肉骨茶	33-1 Jalan PJU 5/10, Petaling Jaya	10159366	315146	1	9
+Infinity Cars Saloon Kota Damansara (Polish Wax Coating)	70-G, Jalan PJU 5/21 The Strand, Petaling Jaya	10159477	315442		9
+Klinik Gigi Al Fateh Kota Bharu(Bunut Payong)	PT 422, Tingkat Bawah, Jalan Kuala Krai, Lundang	10224009	609742	6	9
+Pondok Fii Dzilalil Quran, Kg. Tamau, Kota Belud, Sabah.	Pondok Fii Dzilalil Qur'an, Kg. Tamau, Peti Surat 210, Kota Belud	11643300	635000	10	9
+Pondok Fii Dzilalil Quran, Kg. Tamau, Kota Belud, Sabah.	Pondok Fii Dzilalil Qur'an, Kg. Tamau, Peti Surat 210, Kota Belud	11642585	642770	10	9
+HESSA CLINIC KOTA DAMANSARA (Klinik Kulit / Rambut / Jerawat / Jeragat / Laser )	R-01-05, EMPORIS, SEKSYEN 3, TAMAN SAINS SELANGOR 1, Persiaran Surian, Petaling Jaya	10157204	315653		9
+Kota Emas	90 Lorong Seremban, Jelutong	10031873	540357	32	9
+SK KOTA	Sekolah Kebangsaan Kota, Gadong	10214275	250936	10	9
+SK KOTA	Sekolah Kebangsaan Kota, Gadong	10216278	251332	10	9
+KotaSAS Lake	Kuantan	10327020	387417		3
+KotaSAS Lake	Kuantan	10327300	387135		3
+Taman Kota Pendamar	Jalan Selat Selatan 17, Pelabuhan Klang	10141294	298364	20	9
+Masjid Kota Kemuning.	69 Jalan Anggerik Vanilla N 31/N, Shah Alam	10153784	300304	9	9
+Signature Kota Kemuning	Block 5-42-1, Sinaran Satu, Persiaran Anggerik Vanilla, Kota Kemuning, Shah Alam	10153271	299917		9
+VSING Kota Damansara	3rd Floor. 2 Jalan PJU 5/11 Dataran Sunway, Petaling Jaya	10159255	315293		9
+Windscreen2U Kota Warisan	58, Jalan Saujana KLIA 1/A, Sepang	10169120	281925		9
+Restoran Kota Bharu	Pt 33456, Jalan Kampung Cina Seri Manjung, Sitiawan	10067799	420172	1	9
+Kota Dine & Coffee	Fort Cornwallis, 4, Jalan Tun Syed Sheh Barakbah, George Town	10034426	542084	1	9
+Nurkids Kota Damansara	2, Jalan Pekaka 8/1c, Petaling Jaya	10157916	318125	10	9
+Melur Kota Tinggi	Taman Sri Saujana, 18 Jalan SS 6, Kota Tinggi	10389518	171995	20	9
+CIDB Kota Bharu	No 47.2, Tingkat 7 Menara Perbadanan, Kota Bharu	10223498	612865		9
+Chery Kota Bharu	Lot 571&572, Jln Sultanah Zainab, Kota Bharu	10223515	612309	33	9
+Regus Kota Bharu	Jalan Mahmood, Kota Bharu	10224232	612725		9
+Ford Kota Kinabalu	By Pass, At Junction of Jalan Burung Selingkir, Tuaran, Kota Kinabalu	11612500	599924	33	9
+Bakso Kota Kita	API-API CENTER BLOK 1, Kota Kinabalu	11607088	597697	3	9
+MARDILab Kota Kinabalu	MARDI Kota Kinabalu, Lot 1, Jalan 3 KKIP Selatan, Jalan Teluk	11615385	607594		9
+Masjid Kota Raja Klang	1379-2, Lorong Hajjah Sujinah, Jalan Sungai Jati, Klang	10145995	302273	8	9
+Petronas Kota Bayuemas NGV	Lot 4520, Fasa 1, Kota, Mukim, Klang	10145163	297875	14	9
+BIG Pharmacy Kota Kemuning	33, Jalan Anggerik Vanilla N 31/N, Shah Alam	10153897	300307	7	9
+Alive Pharmacy Kota Kemuning	3, Jalan Anggerik Vanilla M 31/M, Shah Alam	10153905	300398	7	9
+Yamaha Music Kota Damansara	Lot F-36, First Floor, Encorp Strand Mall, Jalan PJU 5/21, Petaling Jaya	10159386	315552	33	9
+Wish Flowers Kota Damansara	46, Jalan PJU 5/9, Petaling Jaya	10159400	315086	33	9
+Top Fitness Kota Warisan	No. 47, Kip Sentral, Dengkil	10169410	282014	24	9
+Farmasi Midas Kota Warisan	S-01-16, Kip Core Sentral, Persiaran Warisan, Dengkil	10169545	282218	7	9
+Laman Bakawali, Kota Seriemas	Jalan Laman Bakawali, Kota Seriemas, Nilai	10177811	278148	4	9
+Restoran Stesen Kota Bharu	1, Jalan C180/2, Cheras	10176594	303614	1	9
+Kg Sejagop,kota setia	KAMPUNG PPRT SEJAGOP, Kota Setia	10084854	405018	4	9
+Pasar Karat Kota Damansara	Jalan Teknologi 3/9, Petaling Jaya	10157407	316503	33	9
+Noble Kids Kota Damansara	52A, Jalan Sepah Puteri 5/12 Seri Utama, PJU 5, Petaling Jaya	10158472	315803	10	9
+Pasar Tani Danau Kota	10, Jalan 1a/6, Setapak	10171981	320922	33	9
+SMK Kota Gelanggi 2	Felda Kota Gelanggi 2, Jerantut	10170624	321953	10	9
+SMK Taman Kota Kulai	SMK Taman Kota Kulai, Persiaran Sri Putri, Taman Putri	10357491	165492	10	9
+Kolej Komuniti Kota Melaka	No 5, Jalan Tun Perak, Balai Panjang	10223583	222134		9
+Ai-CHA Kota Syahbandar	15, Jalan KPKS 6, Melaka	10222820	219819	33	9
+Meridin East, Kota Masai	6 Jalan Kenari Utama, Pasir Gudang	10394994	151901		9
+Taman Kota Yong Peng	Supernet Computer, 49 Jalan Kuning, Batu Pahat	10307261	201435	4	9
+Bank Rakyat Kota Tinggi	No 24 & 26, Jalan Jaya 1, Kota Tinggi	10389983	173001	12	9
+HM Bowling Kota Tinggi	3 Jalan Seri Warisan, Kota Tinggi	10390449	173438		9
+KARTIAR Eyecare - Kota Tinggi	5 & 7, Jalan Niaga 7, Kota Tinggi	10390337	172961		9
+Little Caliphs Kota Tinggi	no 6, Jalan Niaga 14, Kota Tinggi	10390363	172752	10	9
+Masjid Jamek Kota Tinggi	Jalan Lombong, Kota Tinggi	10389840	174167	8	9
+Restoran Sup Tulang Kota	Jalan Tun Habab, Kota Tinggi	10389844	174032	1	9
+Klinik Veterinar Kota Takzim	29, Jalan Langsat 1, Kota Tinggi	10388905	173610	33	9
+Klinik APM Kota Tinggi	Jalan Baiduri, Kota Tinggi	10389083	171882		9
+SMK Seri Kota Paloh (Official)	SMK SERI KOTA PALOH, JALAN PALOH, PALOH	10319972	219901	10	9
+SMK Seri Kota Paloh (Official)	SMK SERI KOTA PALOH, JALAN PALOH, PALOH	10316534	214416	10	9
+AEON Mall Kota Bharu	AEON Mall, Kota Bharu	10223083	611011	19	9
+Pasaraya Salamku Kota Jembal	Cabang Tiga Jln Kota Teras, Tawang	10230868	611311	18	9
+Sogno Coffee Kota Bharu	PT 210 , Ground Floor, Depan KB Mall, Jalan Hamzah, Kota Bharu	10224066	611644	2	9
+Bank Muamalat Kota Bharu	Tingkat 1 & 2 Bgn Perbadanan Menteri Besar Kelantan, Kota	10224099	611092	12	9
+Vincci Kota Bharu Mall	PT 101, Kota Bharu Mall, Lot 1.07, 1.08, 1.09 & 1.10, First Floor	10224170	611765	33	9
+Kota Bharu City Point	Jalan Hilir Pasar, Kota Bharu	10223806	612781	4	9
+Ar-Rahn Kota Bharu	Lot 107, Jalan Parit Dalam, Seksyen 8, Kelantan, Kota Bharu	10223760	612955	33	9
+Klinik Kesihatan Kota Bharu	Jalan Hospital, Kota Bharu	10224236	612490	5	9
+Restoran Gegey Kota Bharu	PT 269, Jalan Sri Cemerlang, Kota Bharu	10224590	612964	2	9
+OYO Innap Kota Bharu	Lot 882, Jalan Sri Cemerlang 11/27, Kota Bharu	10224870	613170	4	9
+Isuzu Service Kota Bharu	Lot 1748, Jalan Hospital, Panji	10227808	612378	24	9
+Klinik Kotaraya Batu Kawa	ch 103, Kuching	11030729	151261	5	3
+Post Office Kota Sentosa	No. 4G, Ground Floor, Block No. 7 of Lot 640 Block 17 KCLD, Kuching	11032932	147075	23	9
+Sarang Hostel Kota Kinabalu	40 Jalan Coastal, Kota Kinabalu	11606509	596952	4	9
+JKR Bandaraya Kota Kinabalu	Jalan Kepayan, Kota Kinabalu	11605511	593230		9
+Jakel Kota Kinabalu Sabah	Plaza Utama Alamesra, Kota Kinabalu	11612728	603353	33	9
+Sekolah Indonesia Kota Kinabalu	Jalan 3b Kkip Selatan, Kota Kinabalu	11615254	607970	10	9
+Cyberjaya College Kota Kinabalu	KM 7.2, Plaza Juta, Lot 33-40, Blok C, Off, Jalan Tuaran, Kota Kinabalu	11611155	599189	11	9
+Tamu Pekan Kota Belud	Jalan Tamu, Kota Belud	11643313	635031	33	9
+Bank Rakyat Kota Marudu	No. 6 & 7, WTK Fasa 2, Sabah, Kota Marudu	11677382	649388	12	9
+SK Seksyen 6 Kota Damansara	Jalan Cecawi 6/26, Petaling Jaya	10157565	315650	10	9
+Taman Rimba Riang Kota Damansara	Petaling Jaya	10157993	315597	24	3
+EM Tint Kota Warisan Sepang	Jalan Saujana Klia 1/A, Dengkil	10169225	281922		9
+llaollao KIP Mall Kota Warisan	Lot No. P09, P10 & P11, KIPMall, Sepang	10169515	282305	33	9
+Pejabat Agama Daerah Kota Setar	Sultanah Bahiyah Hwy, Alor Setar	10035794	614360		9
+NSK Trade City Kota Damansara	No 1, Jalan Kenyalang 11/1, Seksyen 11, Kota Damansara, Petaling Jaya	10159213	315915	17	9
+Surau Al-Falah Danau Kota	Jalan Danau Saujana, Setapak	10171638	320362	8	9
+PETRONAS - Jalan Kulai-Kota Tinggi	Lot 94525, 94, Kulai	10360789	167142	14	9
+Sekolah Kebangsaan Taman Kota Kulai	Persiaran Sri Putri 2, Kulai	10358309	165972	10	9
+iCARE Dental Melaka Kota Laksamana	13-G, Jalan KL 3/15, Melaka	10223689	219503	6	9
+AKG Autoworks- EcoWorld Kota Masai	No 20 , Jalan Ekoperniagaan 3, Taman Kota Masai, Pasir Gudang	10395383	148468	27	9
+Sekolah Kebangsaan Pendek, Kota Bharu	Jalan Pasir Mas - Salor, Kota Bharu	10222125	605991	10	9
+Terminal Bas Tesco,Kota Bharu	near Tesco Kota Bharu	10222943	611268	30	9
+llaollao Aeon Mall Kota Bahru	Aeon Mall Kota Bahru Jalan Jambatan Sultan Yahya Petra, Kampung Sirih, Kota Bharu	10223109	611001	33	9
+Bateriku Kubang Kerian Kota Bharu	Jalan Pasir Puteh, Kg Chicha, Kota Bharu	10227821	607349	33	9
+Hotel Zamburger Airport Kota Bharu	Lot 159, Taman Seri Tambahan Pengkalan Chepa, Panji	10229301	617078	4	9
+Rumah Persekutuan Kota Kinabalu Sabah	1, Kota Kinabalu	11606659	595731		3
+Klinik Dr Ko Kota Kinabalu	1 Lorong Pusat Komersil 88/1, Kota Kinabalu	11607034	594154		9
+Bank Islam Malaysia Berhad - Kota Kinabalu	Jln Tunku Abdul Rahman, Kota Kinabalu	11606954	597146	12	9

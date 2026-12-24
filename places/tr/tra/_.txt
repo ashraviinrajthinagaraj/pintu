@@ -1,0 +1,401 @@
+#3_53_80 3_61_79 3_54_76 3_52_76 3_64_73 3_53_77 3_53_76 3_53_79 3_52_80 3_57_82 3_51_80 3_52_79 3_52_81 3_57_81 3_55_82 3_56_80 3_55_83 3_73_81 3_53_81 3_55_81 3_53_83 3_53_82 3_55_80 3_52_82 3_52_83 3_56_73 3_55_73 3_61_73 3_57_73 3_59_72 3_59_73 3_58_73 3_57_80 3_62_82 3_58_72 3_60_73 3_58_80 3_58_81 3_60_72 3_69_73 3_62_73 3_72_82 3_54_74 3_60_79 3_65_80 3_54_75 3_75_82 3_58_75 3_63_73 3_65_72 3_65_73 3_68_72 3_77_74 3_65_79 3_76_76 3_79_82 3_68_73 3_59_81 3_64_72 3_70_73 3_54_77 3_53_78 3_54_81 3_62_77 3_54_79 3_54_80 3_54_78 3_55_74 3_55_75 3_55_77 3_55_76 3_56_75 3_55_78 3_56_74 3_57_76 3_56_77 3_56_76 3_57_78 3_57_77 3_55_79 3_57_75 3_56_78 3_56_79 3_69_75 3_57_74 3_54_82 3_56_82 3_54_83 3_65_75 3_58_82 3_74_74 3_59_82 3_79_81 3_59_74 3_60_75 3_61_74 3_60_74 3_63_74 3_62_74 3_64_75 3_61_75 3_72_72 3_58_77 3_60_76 3_59_76 3_59_75 3_59_79 3_58_79 3_62_76 3_61_76 3_61_77 3_76_81 3_70_74 3_63_82 3_60_78 3_62_78 3_67_76 3_59_78 3_63_76 3_64_76 3_63_79 3_64_79 3_72_74 3_73_79 3_60_77 3_65_76 3_66_74 3_69_74 3_67_75 3_65_77 3_68_76 3_68_75 3_69_77 3_71_73 3_70_77 3_71_77 3_71_74 3_68_78 3_66_78 3_66_79 3_69_79 3_70_79 3_67_79 3_59_80 3_60_81 3_60_80 3_61_81 3_63_81 3_63_80 3_67_82 3_66_80 3_67_81 3_69_80 3_69_81 3_71_81 3_75_81 3_60_82 3_61_82 3_62_81 3_65_82 3_65_81 3_64_81 3_68_82 3_70_82 3_71_72 3_72_73 3_73_72 3_73_73 3_74_73 3_71_80 3_72_80 3_72_77 3_73_80 3_71_83 3_73_74 3_73_75 3_73_82 3_74_79 3_74_82 3_74_81 3_70_81 3_74_80 3_74_76 3_74_77 3_64_83 3_75_73 3_75_74 3_75_77 3_76_75 3_77_76 3_77_75 3_78_77 3_80_75 3_78_75 3_80_74 3_81_74 3_82_75 3_75_79 3_70_84 3_69_82 3_77_79 3_76_80 3_77_81 3_78_81 3_78_80 3_78_79 3_77_82 3_78_82 3_80_81 3_80_80 3_82_81 3_81_82 3_82_82 3_82_74 3_83_74 3_83_75 3_82_79 3_84_74 3_84_80 3_85_80 3_85_78 3_86_79 3_88_79 3_86_77 3_86_76 3_86_81 3_83_83 3_84_82 3_83_82
+Travelers Cafe	Porsuk Bulv. No:7, Odunpazarı	3051660	3977687	2	9
+Algurlar Traktör	İstanbul yolu üzeri 7.Km, Edirne	2662675	4162403	33	9
+Traliçem Cafe	Turan Dursun Cd. No:58, Edirne	2658324	4167815	2	9
+Trança Restaurant	Cumhuriyet Cd. no:32, Bodrum	2743293	3703345	1	9
+Trabzon Döner	Yahya Kemal Beyatlı Cd. No:25-27 D, Küçükçekmece	2878046	4099213	1	9
+Trabzon Sofrası	Atatürk cad no :129, Bahçelievler	2882493	4101558	1	9
+SGS TransitNet	Bağlar Mah. Osmanpaşa Caddesi No: 95 İş İstanbul Plaza Güneşli, Bağcılar	2881997	4102388		9
+Cafe Tramway	Pertev Paşa Cd.,Karabaş Mahallesi, 41040 İzmit/Kocaeli	2993109	4076220	2	9
+Seyir Travel	İstiklal Cd. No:114, İlkadım	3633688	4128320		9
+Trabzon Öğretmenevi	Gölcük Cd. No:1, Ortahisar	3972255	4100444	4	9
+Forum Trabzon	2. Sahil Yolu Cd No:101, Ortahisar	3975992	4099947	19	9
+Trabzon Valiliği	Trabzon Valiliği İl Planlama Ve Koordinasyon Müdürlüğü, Ortahisar	3971192	4100598		9
+Chocolabs Trabzon	Farabi Cd. 12/B, Ortahisar	3976150	4099674	2	9
+Novotel Trabzon	Dunya Ticaret Sokak No:9, Yomra	3983939	4096896	4	9
+Espressolab Trabzon	Kaşüstü mah. Devlet Karayolu Cad. No:75, Yomra	3984401	4096139	2	9
+Özel Trakya Hastanesi	Talat Paşa Cd. No:168, Edirne	2655765	4167563	5	9
+Olcartour Travel Management	Suwen A.S.Forum Mersın, 1. Cadde 6, Yenişehir	3459132	3678522		9
+trattoria il mandarino	Fatih Sultan Mehmet Cd. no:16, Bodrum	2739481	3704290	1	9
+Tranche Steak House	Türkmen Mahallesi Setur Marina Avm, Atatürk Blv. No:101, Kuşadası	2726402	3786768	1	9
+Trastevere Italian Restaurant	Cumhuriyet Cd. 177/B, Bodrum	2743880	3703074	1	9
+Trabzon Yöre Evi	Trabzon Yöre Evi, Hediye Sokak 11, Büyükçekmece	2857523	4102141	1	9
+Trakya Çiçekçilik Peyzaj	Salih Omurtak Cd. No:82, Çorlu	2781605	4115578	33	9
+Trakya Hayvan Hastanesi	Atatürk Blv. No:96, Çorlu	2779309	4115791	33	9
+Trakya Saray Restaurant	Kıyıköy Yol Üzeri, Saray	2794733	4146264	1	9
+High Hill Travel	Zeynep Sultan Cami Sk. no:12/2, Fatih	2897825	4100978		9
+Trabzon Kultur Dernegi	5, Fıstıklı Mescit Sk, Üsküdar	2904543	4103613		9
+XOOM Training Club	Piyalepaşa Blv. 1 30 D:2, Beyoğlu	2896742	4104192	24	9
+Dilmen Translation Services	Hüsrev Gerede Cd. No: 100 K:3 D:3, Şişli	2899499	4104841		9
+Andromeda Travel Cappadocia	Adnan Kahveci Cd. No: 12, Nevşehir	3482467	3864603		9
+Golden Cappadocia Travel	Ali Çavuş Sk. No:5/A, Nevşehir	3482927	3864128		9
+Lider Pide Trabzonpark	Çırçır Korusu Tesisler Mevki Trabzon Park Tepeüstü, Ümraniye	2913472	4102829	1	9
+Tranquilla River Lodge	Nehirboyu Cad. No:9, Şile	2983930	4113307	4	9
+DoubleTree by Hilton Trabzon	Barbaros Hayrettin Paşa Cd. No:43, Akçaabat	3961496	4101172	4	9
+Nazar Otel Trabzon	Güzelhisar Cd. No:5, Ortahisar	3973389	4100611	4	9
+Panagia Premier Trabzon	Devlet Sahil Yolu Cd. No:391, Ortahisar	3968618	4100005	4	9
+Sephora Forum Trabzon	Forum Trabzon Mall, Devlet Karayolu Cd No:111, Ortahisar	3976038	4099955	33	9
+Avis Trabzon Havalimanı	Üniversite Mahallesi Atatürk Bulvari Trabzon Havalimanı	3978062	4099452		9
+Mercure Trabzon Otel	Rize Cd. No:50, Ortahisar	3982879	4098234	4	9
+Trabzon Adalet Sarayı	Devlet Karayolu Caddesi, Yomra	3983895	4096600		9
+Park Dedeman Trabzon	Kaşüstü Mahallesi, Devlet Karayolu Cd No:49, Yomra	3984366	4096147	4	9
+Trakya Birlik Genel Müdürlüğü	Zübeyde Hanım Caddesi 1, Edirne	2657386	4166703		9
+WB Travel Miarosa Incekum	Dr. Ülkü Güney Bulvarı No.52, Alanya	3174854	3663871	4	9
+Zihni Başaran Otomotiv Traktör	1218. Sokak, Serik	3109282	3691232		9
+Gezishop Adventures Travel Agency	2 1912. Sokak, Yenişehir	3458986	3678183		9
+Vakıfbank Trakya Bölge Müdürlüğü	Cennet Sk, Süleymanpaşa	2754874	4097906	12	9
+Point Special Security Training	Bağcılar Caddesi No:13 Keleş İş Hanı Bağcılar/İstanbul Kat:5	2885667	4103315	10	9
+Trip Savvy Travel Turkey	Çavuşin Köyü Yolu evleri No: 21/1, Avanos	3483871	3867091		9
+Onat Translation and Consulting Services	Meşrutiyet Cd. No:5 D:12, Çankaya	3285516	3991765		9
+Xoom Training Club Maltepe	Atatürk Caddesi 74, Maltepe	2913372	4092736	24	9
+Trabzonlu Yuksel Ustanin Yeri	(Marmara Kağıt Fab. Karşısı), Bilecik	3002075	4025812	1	9
+Serpmeköy Trabzon Köy Kahvaltısı	Demokrasi Cd. 68/A, İzmit	2996327	4076328	1	9
+Kent Düğün Salonu Trabzon	Seragölü Cd.,Demirtaş Mahallesi, 61170, Akçaabat	3960198	4097099		9
+Trabzon Tarihi Avrasya Pazarı	Avrasya Pazarı No:10, Ortahisar	3971811	4101144	19	9
+Trabzon TİCaret Ve Sanayİ Odasi	Pazarkapı Mahallesi, Orhan Karakullukçu Bulvarı, No:85, Ortahisar	3971964	4100884		9
+Trabzon Şehir Kulübü Restaurant	Cumhuriyet, Nemlioğlu Cemal Sk. No:1, Ortahisar	3972483	4100523	1	9
+Espressolab Trabzon Bordo Mavi	Halkevi Cd. No: 12, Ortahisar	3972729	4100627	2	9
+Ziraat Bankası Trabzon Şubesi	Kahramanmaraş Cd. No:16, Ortahisar	3972748	4100598	12	9
+Burger King - Trabzon Meydan	Kahramanmaraş Cd. No:1, Ortahisar	3973004	4100542	3	9
+Trabzon Galanima Restaurant and Garden	Söğütlü Adnan Kahveci Bulv. 2 Nolu Sok, No:2, Akçaabat	3960350	4101476	1	9
+Noww Croissants & Coffee Trabzon	Devlet Sahil Yolu Cd. No: 469/A, Ortahisar	3967012	4099497	2	9
+Trabzon Orman Bölge Müdürlüğü	715. Sk. No:8, Ortahisar	3968312	4099863		4
+Yemen Kahvesi, Konaklar, Trabzon	Şh. Astğm. Orhan Sancar Caddesi 30/1, Ortahisar	3977874	4099005	2	9
+Trabzon Car Hire Sartes	Vatan Cd. No: 2E, Ortahisar	3978691	4099215		9
+Ramada Plaza by Wyndham Trabzon	Rize Cd. No:23, Ortahisar	3981719	4098548	4	9
+Residence Inn by Marriott Trabzon	Muratlı Cd, Yomra	3982943	4096426	4	9
+Skyline Travel Maviyesil Antalya Turizm	Fabrikalar Mah. Namık Kemal Bul.No:7 Kepez Otomotiv Sitesi Kat:2	3068105	3690749		9
+Aras Kargo Trakya Bölge Müdürlüğü	Cumhuriyet Mh. Gürpınar Yolu Cd. No:2 Kat:12 Kaya Millenium Alışveriş, Büyükçekmece	2862750	4101920		9
+Karpi Trabzon Pidesi Ve Akçaabat Köftesi	Beylerbeyi İskele Cd, Üsküdar	2904478	4104451	1	9
+Kök Wood Profile Industry and Trade	Nato Yolu Cd 119 B, Ümraniye	2915340	4101078	33	9
+Trabzon Mimarlar Odası Bahce Cafe	Halkevi Caddesi 41, Ortahisar	3972817	4100733	2	9
+Trabzon Akçaabat Güzel Sanatlar Lisesi	Yavuz Sultan Selim Caddesi no:29, Akçaabat	3961213	4100851	10	9
+Ecumasters Trabzon Lisanslı Chip Tuning	olimpiyat bulvarı no:22/BA, Ortahisar	3980468	4098582	27	9
+Ziraat Bankası Değirmendere/Trabzon Şubesi	Sanayi Mahallesi Devlet Karayolu Caddesi No: 89 D 61100 Ortahisar, Trabzon	3975197	4099796	12	9
+DoubleTree by Hilton Suites Trabzon Yomra	29 Fabrika Sokak Yomra, Trabzon	3983707	4096891	4	9
+Dr Serkan Aygın Hair Transplant Clinic	İstiklal Sokağı 11/A, Şişli	2898822	4106398		9
+Trabzon 15 Temmuz Sehitler Anadolu Lisesi	Köseoğlu Caddesi 1, Ortahisar	3971048	4099741	10	9
+Çetinler Sürücü Ve Operatörlük Kursu Trafik Eğitim Parkı	Beykoz Cad Cumhuriyet Koy Beykoz, İstanbul	2926775	4113342	20	9
+Ziraat Bankası Yavuz Selim Bulvarı Trabzon Şubesi	Yavuz Selim Blv. No:499A, Ortahisar	3968258	4099646	12	9
+SUMAE Su Ürünleri Merkez Araştırma Enstitüsü-Trabzon	Vali Adil Yazar Sokak 14, Yomra	3984080	4096706		9
+Holiday Inn Trabzon-East, an IHG Hotel	Trabzon Caddesi 63A, Yomra	3984770	4096006	4	9
+Trallesotel	Sanayi Caddesi No:15, Efeler	2794467	3785012	4	9
+Trattoria Leo	Ayvacık	2657031	3955589	1	4
+Drabos Travel	Zeki Doğan Sk. No: 16/1, Çanakkale	2641143	4013370		9
+Granikos Travel	Kayserili Ahmet Paşa Cd. No:15/3, Çanakkale	2640393	4015096		9
+Trakya Teknopark	3, Zübeyde Hanım Cd, Edirne	2657507	4166804		9
+Transform Gym	2612. Sk. No: 5, Kepez	3068881	3691402	24	4
+Konyaaltı Travel	121. Sk. No:2, Muratpaşa	3069695	3688571		4
+Impulse Travel	2134 fırat sokak flora park evleri D:9B-1, Muratpaşa	3078329	3685788		9
+Sezgin Travel	Lara Cd. No:194/B, Muratpaşa	3080574	3685069		9
+Trata Meyhane	Cumhuriyet MAH, Alanya	3202838	3654047		9
+Ozcelik Transport	Cemal Paşa Caddesi 5342 Sokak, Yunus Emre Sevgi Apt. Kat:5 D:5, Akdeniz	3463184	3680413		9
+Coyav Travel	Atatürk Blv. No: 102 A D:01, Manavgat	3139657	3677787		9
+CTS Travel	427. Sk. No: 28/A, Didim	2727349	3735629		4
+Trabzon Fırını	Cumhuriyet Mahallesi, Meriç Sokak, Beykent Sanayi Sitesi, Esenyurt	2863074	4101736	1	9
+Gencaystar Travel	Girne Blv No:92/A, Karşıyaka	2710781	3845985		9
+Lady Travel	Gazi Osman Paşa Blv. 8 A, Konak	2713489	3842787		9
+Trança Balıkçılık	Fatih Sultan Mehmet Cd. No:5/A, Bornova	2720616	3846405	33	9
+Trafik Hastanesi	Bornova	2725013	3845944	5	4
+Tafe Traktor	Ahmet Nazif Zorlu Bulvarı, Yunusemre	2731022	3862638	2	9
+Oksijen Travel	Kükürtlü Caddesi 34, Osmangazi	2902682	4020464		9
+Sager Travel	4. Kantar Sk. Asya İş Merkezi No:502 No:5 D:501, Osmangazi	2899351	4022452		9
+Balkan Travel	Yeşilova Cd. N.34, Osmangazi	2900624	4022427		9
+Trabzon Döner	Ahmet Taner Kışlalı Cd. No:21, Avcılar	2872088	4097892	3	9
+System Transport	Batışehir K1, Batışehir Caddesi Blok Ofis :37, Bağcılar	2884253	4106253		9
+Trabzon Ekmeği	Erdal İnönü Cd, Çorlu	2781435	4115838	33	9
+Trakya Reklam	Gazi Mustafa Kemal Paşa Mahallesi Atatürk Cad Güven Sokak Çiğdem Apt, Çerkezköy	2800073	4128440		9
+Trabzonlular Derneği	Arnavutköy	2874191	4118049		4
+Trabzonlular derneği	Salkım Söğüt Cd, İzmit	2998173	4076630	1	9
+Red Train	Mazhar Osman Sk. No:30, Kadıköy	2905050	4098268		9
+The Room Training	Hasırcı Başı Cd No:41/A, Kadıköy	2903123	4098662	24	9
+Imperial Travel	Alemdar Cd. 5A, Fatih	2897847	4100924		9
+Trattoria Carbonara	Vefabey Sokağı No:25/C, İstanbul	2900404	4106565	1	9
+Traffic Lounge	1311. Sk. No:13 31/32, Isparta	3055718	3776129	24	4
+Alparslan Traktör	Uyanık Sk. No:15, Karatay	3254173	3788491	33	9
+Trakya Lokantası	Değirmen Sk. No:10, Odunpazarı	3051966	3977451	1	9
+Fun Travel	Cengiz Topel Cd. No:21 D:C, Tepebaşı	3051673	3977859		9
+Özgül Trailer	Konya Organize Sanayi bölgesi 12.Sokak No:16, Selçuklu	3261451	3798642		9
+Trakya Motors	Güney Yanyol Caddesi 224A, Gebze	2942745	4079296	33	9
+Asya Trafik A.Ş.	Dempa Caddesi 25, Yenimahalle	3263542	4002464	33	9
+Tramvay Pansiyon	Şahabettin Bilgisu Cd. No : 90, İzmit	2992742	4076222	4	9
+Tramvay PİLav	739. Sk. No:1, Düzce	3115276	4084095	2	4
+Loresima Travel	İstiklal Cd. No:35/B, İlkadım	3633131	4128854		9
+Trabzon Balikhanesi	İnönü mahallesi merkez çarşısı sokak 7 no 4 merkez, Erzincan	3948907	3974700	1	9
+Trabzon Uzungöl	Çaykara	4029019	4061986		4
+Trabzon Gayrimenkul	Akar Sk. No:40 D:1A, Ortahisar	3980002	4098313		9
+Tramplen Cafe&Bar	📍Hocahamza Mahallesi Orduevi Altı Sahil Yolu Sokak No:35, Gelibolu	2667884	4041452	2	9
+Antika Traktör Müzesi	Kore Kahramanlar Cd. no: 29, Gelibolu	2666683	4040707	21	9
+Trakya Üniversitesi Rektörlüğü	Edirne	2652236	4165218	11	4
+Erics travel icmeler	Kayabal Cd, Marmaris	2822820	3680058		9
+Muka Travel Center	Adnan Menderes Caddesi 92, Marmaris	2824329	3685538		9
+Tatil Sihirbazi Travel	Bahçe Sk. no:6/d D:07580, Kaş	2964122	3620050		9
+Tramvay Şarampol Durağı	Abdi İpekçi Cd, Muratpaşa	3069873	3689607		9
+1071 Vudaa Travel	Çağlayan Mah. Lara Cad. Aytaç Apt. No: 283 iç kapı 1 Muratpaşa	3076833	3684787		9
+Seven Training Club	çağlayan mahallesi lara caddesi b blok 329/b, Muratpaşa	3077955	3685122	24	9
+Base Functional Training	no:4, 2058. Sk, Muratpaşa	3078050	3685184	24	4
+Traffic parking Tunahan	1613. Sk NO:68, Muratpaşa	3074071	3688601	16	4
+Cüreoğulları Trabzon Ekmeği	Erdemli	3438171	3665238	1	4
+Space Travel Agency	Gazipaşa Cd. No:18/A, Alanya	3211923	3646598		9
+W-Train Lab	Atatürk Cd. No:6/A, Güzelbahçe	2686679	3834250	24	9
+TUTKU Educational Travel	Gazi Osman Paşa Blv. No:3 D:303, Konak	2713650	3842605		9
+Ortopedi Ve Travmatoloji Klinigi	"Adnan Menderes Üniversitesi Uygulama ve Araştırma Hastanesi, Hastane, Efeler	2785991	3785432	6	9
+Mudu Training Studio	Ümit Kaftancıoğlu Cd. No:20A Ofis:2, Nilüfer	2890785	4021546	24	9
+Evke Trade Tower	Ankara Yolu Cd No:41, Osmangazi	2907219	4019450		9
+Renk United Travel	Mustafa Mazharbey Sok. No: 2, Kadıköy	2905101	4097620		9
+Trakya Kalkinma Ajansi	Süleymanpaşa	2754636	4097860		4
+Trac Tekirdağ Şubesi	İtfaiye Sk. No:24, Süleymanpaşa	2749437	4097252		9
+Transbatur Uluslararası Nakliyat	Hürriyet Blv. Asf Batı Plaza No:10 D:7, Beylikdüzü	2866476	4100406		9
+Batı Trakya Travel	G.O.P Mah, Barbaros Cad. No:15/A, Çerkezköy	2799642	4128733		9
+Cebeci Tramvay Durağı	Cebeci Mh. Eski Edirne Asfaltı, Sultangazi	2885756	4111271		9
+Banze Training Club	Adnan Kahveci Mahallesi Büyükdere Caddesi C Blok No:1, 3 İç Kapı, Beylikdüzü	2862870	4099439	24	9
+Gungoren Tramvay Istasyonu	Karadeniz Caddesi 712, Güngören	2887744	4101542		9
+Blue Cave Travel	Hasanpaşa Mahallesi İrfanbey Sokak No: 10 / 10, Kadikoy	2903377	4099184		9
+Leisure Business Travel	Rami Kışla Caddesi 58-60, Eyüpsultan	2892026	4104112		9
+Da Lupo Trattoria	Akat Mah. Tepecik Sk. Alkent İş Merkezi F4 Blok 13/2, Beşiktaş	2903252	4108612	1	9
+Time To Train	Anadoluhisarı Rasathane Cad, Boğaziçi Kandilli Evleri, Üsküdar	2906645	4106662	24	9
+Cemre Trafik Müşavirliği Ltd Şti	Emirşah Sokak 17, Kağıthane	2900336	4109319		9
+Ulusoy Travel Center	Çalıkuşu Sk. No:16, Beşiktaş	2902020	4107679		9
+Dolphin Blue Travel	Avrukon Plaza, Şefik Can Cd. No:31 D:G, Selçuklu	3247156	3788271		9
+Exportall Foreign Trade	171. Sk. No:4/C, Karaman	3321073	3718045	33	4
+Traveller's Cave Hotel	Görçeli Sk. No:7, Nevşehir	3482736	3863950	4	9
+Tranc'a Et Balik	50. Sk. No:9/A, Çankaya	3282542	3992511	1	4
+FMS Training Academy	Kazakistan Cd. No:82 D:B, Çankaya	3282255	3992543	24	9
+Poseidon Work and Travel	Kavaklıdere Mahallesi Büklüm Sokak 20/12, Çankaya	3285924	3991092		9
+Zafer Travel Ankara	Seyran caddesi, Mihalıcık Sk. 2/ B, Çankaya	3287208	3990785		9
+Mert Training Center	Tipi Çk, Maltepe	2910427	4095042	10	9
+Naipoğlu Trabzon Pide	Refah Cd. No:43, Sancaktepe	2922853	4098333	3	9
+Serdivan Trafik Park	İstiklal Caddesi 5, Serdivan	3036769	4076503	20	9
+Körfez Tramvay Durağı	Körfez Mah, Atakum	3622704	4136653		9
+Kovlakoz Yaylası / Trabzon	Kovlakoz Yaylası Yüzüncüyıl Mahallesi, 61750 Maçka/Trabzon	3969132	4074492	4	9
+Trabzon Büyükşehir Belediyesi	Kahramanmaraş Cd. No:159, Ortahisar	3971621	4100610		9
+Trabzonspor TS Clup	Halkevi Cd. No:14, Ortahisar	3972731	4100639		9
+Trabzon Art House	Özgür Cd. No:16, Ortahisar	3972704	4100394	21	9
+Trabzon Cukurcayir Anaokulu	Cukurcayi, Ortahisar	3973090	4098707	10	9
+Trabzon Akçaabat Yıldızlı	Akçaabat Yıldızlı	3961954	4100755		9
+Trabzon Eczacı Odası	Kalhane Sokak 14/1, Ortahisar	3973391	4100693		9
+Vatan Bilgisayar Trabzon	Anadolu 1 nolu sok, Ortahisar	3975505	4099770	33	9
+The House Cafe Trabzon	Forum Alışveriş Merkezi, Devlet Karayolu Cd No:111, Ortahisar	3975972	4099935	1	9
+Levent Börek Trabzon	Mahallesi, Devlet Sahil Yolu Cd. NO:511-B, Ortahisar	3967088	4099519		9
+Trabzon Eko-Park	Devlet Sahil Yol, Beşirli, Ortahisar	3967561	4099747	20	9
+1453 Osmanlı Trabzon	Ortahisar	3967857	4099757	2	4
+Trabzon Fen Lisesi	Faik Dranaz Cad., Kavak Meydanı No:10, Ortahisar	3970979	4100535	10	9
+Anemon Trabzon Otel	ipek Sokak Havaalanı, Mimar Sinan Cd. No:2, Ortahisar	3979132	4099050	4	9
+ebebek Trabzon Yomra	Rize Cd. No:154, Ortahisar	3983150	4097756	33	9
+Aselia Hotel Trabzon	Kaşüstü Mahallesi Devlet Karayolu caddesi no:33 Trabzon, Yomra	3983800	4096546	4	9
+Mürtezaoğlu Mobilya Trabzon	Devlet Karayolu Cd No:90, Yomra	3984266	4096127	33	9
+Hellespont Tourism Travel Agency	Cumhuriyet Blv. No:32, Çanakkale	2640340	4015009		9
+Hassle Free Travel Agency	Cumhuriyet Blv. No:59, Çanakkale	2640289	4014962		9
+Getfit GYM Training & Health	Hamidiye Sokak 64, Çanakkale	2640779	4013757	24	9
+Trakya Üniversitesi Merkez Kütüphanesi	Hasan Ali Yücel Blv, Edirne	2661275	4163994	26	9
+Trakya Üniversitesi Eğitim Fakültesi	Arda Cd. No:8, Edirne	2657405	4167186	11	9
+Mahi Mahi Travel Agency	Çıralı Sk, Kemer	3048074	3641539		9
+Kadir Demir İnternational Transport	10303. Sokak 16, Çiğli	2699376	3850133		9
+Darkale Köyü Trakhoula -Tarhala	Darkale Köyü, Soma	2759660	3915946		9
+Çetin Galeri Traktör Mağazası	istasyon mahallesi alaşehir manisa	2851166	3836477	33	9
+Pae's traditional fish & chips	Vadi Ap, Bağdat Caddesi, Beyaz Akasya Sk. No 1/c, Kadıköy	2906625	4096777	1	9
+CoreZone Personal Training Studio	Bağdat Cad. No:343, Kadıköy	2907369	4096435	24	9
+Dr. Trafo. Etm Mühendislik	3075. Sokak 20, Merkezefendi	2903076	3782937		9
+Trakya Satranç Spor Kulübü	Adnan Doğu Cd. Emlak Konutları İş Merkezi D:1. Kat, Çorlu	2783869	4115752		9
+Corlu Travel Travel Agency	kemalettin mah.salih omurtak cad.tülümenler iş merkezi çorlu travel	2780318	4115964		9
+Çorlu Trakyalılar Dernek Lokali	Mandıracı 1. Sokak 22, Çorlu	2779928	4115690		9
+Trabzon Erkek Öğrenci Yurdu	Şair Mehmet Emin Sk. No: 30, Fatih	2893773	4101080	4	9
+Paşakapısı Vocational Training Center	Paşa Kapısı Sk. No:4, Üsküdar	2901263	4101694	10	9
+WTS World Travel Service	Cumhuriyet Cd. No:19/3 D:4, Beyoğlu	2898596	4104006		9
+Cosmedica Hair Transplantation Clinic	Kore Şehitleri Caddesi 2/1, Şişli	2901439	4107042		9
+SportandMore Personal Training Studio	Zekeriyaköy, Kilyos Cd. arifane sokak, No:6, Sarıyer	2903686	4119183	24	9
+Gunes Trafo Transformator San Ve Ticaret As	Kaymaklı Sokak 1, Selçuklu	3251768	3793011	33	9
+TCDD Eskisehir Trafik Kontrolorlugu	Eskısehır Ada Ortaksag, Prof. Dr. Orhan Oğuz Caddesi 6, Tepebaşı	3050831	3977950		9
+Es Trabzon Ekmek Fırını	Serengül Sk. No:19, Odunpazarı	3058179	3975635	33	9
+How To Make Travel	Mahalle, Demirkapı Cd. 6b, Nevşehir	3471559	3864102	4	9
+MBT Personal Training Studio	Kazbaşı Restaurant arkasında, Güzelyalı mh 81180 sokak, Süleyman, Çukurova	3529219	3705161	24	9
+Atasehir Pilates and Personal Training	Ataşehir Demir Plaza, 3. Cd	2913289	4098678	24	9
+Jungle Pilates & Training Studio	Yenibatı Mahallesi, Palandöken Caddesi, Batıkent Yolu No:16/1, Yenimahalle	3269086	3998047		9
+FitPit Pilates & Training Studio	Şehit Kaymakam Muhammed, Fatih Safiturk Bulvarı, Yenimahalle	3269827	3999511		9
+Düzce Trafik Sürücü Kursu	Atatürk Blv, Düzce	3116369	4084232	10	9
+Yeni Mahalle Tramvay Durağı	Vatan Cad, Atakum	3623777	4135172		9
+Mehmetoğlu Otomotiv Tümosan Traktör	Mardin Yolu, Şefkat Petrol Yanı, No: 39:1, Haliliye	3888586	3716155	33	9
+Trabzon MAÇKA /Ormanüstü köyü	Ormanüstü Köyü, Maçka	3952868	4079312	4	9
+Trabzon Fatih Devlet Hastanesi	Trabzonspor Bulvarı 119, Ortahisar	3970153	4100145		9
+Akbank Mumhaneönü Trabzon Şubesi	Mahmut Goloğlu Cd. No:18-20, Ortahisar	3972271	4100734	12	9
+Yapı Kredi - Trabzon Şubesi	Kemerkaya Mahallesi Kahramanmaraş Caddesi No:27 Trabzon	3972726	4100600	12	9
+Trabzonspor M. Şamil Ekinci Müzesi	Hüsnü Aybay Sk. No:6, Ortahisar	3972791	4100617	21	9
+Trabzon Akcaabat Telekom Mudurlugu	Söğütlü Caddesi 6A, Akçaabat	3960025	4101144		9
+Hassoy Trabzon Mercedes Benz	Adnan Kahveci Blv. No: 77, Akçaabat	3960941	4101282	33	9
+Greenwich Coffee Trabzon Meydan	Büyükşehir belediyesi, Otopark No: 17A, Ortahisar	3973301	4100517	2	9
+Akbank Değirmendere/Trabzon Şubesi	Sanayi Mahallesi Devlet Karayolu Caddesi No:149, Trabzon	3974947	4099759	12	9
+MADO Trabzon Forum Avm	Ortahisar	3976106	4100021	2	4
+Hilton Garden Inn Trabzon	Barvaros Hayettin Paşa, Ortahisar	3966876	4099406	4	9
+Tarihi Ortaköy Kumpircisi Trabzon	2 no. lu Beşirli Mh. Tenis kompleksi karşısı 61040, Ortahisar	3967384	4099607	1	9
+Tan Sagturk Trabzon Academy	Turgut Özal Blv. Cemalevler Sitesi No:5/A B Blok, Ortahisar	3969247	4099762		9
+Trabzon İl Sağlık Müdürlüğü	Ahmet Can Bali Sokak 15, Ortahisar	3971355	4100505		9
+Hatemoğlu Forum Trabzon AVM	Yıl Parkı Yanı, Forum Trabzon Alışveriş Merkezi, Devlet Sahil Yolu, Ortahisar	3976017	4099972	33	9
+Trabzon GlorİA SuİTe Hotel	116 nolu sokak no:9, Ortahisar	3976153	4099624	4	9
+My Fitness Center Trabzon	114. Sk, Ortahisar	3976148	4099707	24	4
+Trabzon Mimar Sinan Ortaokulu	Hastane Caddesi 8, Ortahisar	3976981	4098891	10	9
+Trabzon Dogu Karadeniz Yurdu	Trabzon	3977255	4098858	4	9
+Trabzon Andalouse Group Hotels	Yiğit Sk. No:8, Ortahisar	3978056	4098624	4	9
+Best Western Plus Trabzon	1208 Nolu Sk 7A Yanbolu, Arsin	3999938	4095900	4	9
+Yiğitözü Köyü / Araklı - Trabzon	Yiğitözü Mahallesi, Araklı	4001838	4090417		9
+Gloria Jean's Coffees of Trabzon	ULUSOY CAD No:40A H.M.B, Of	4026685	4094238	2	9
+Ziraat Bankası Of/Trabzon Şubesi	Sulaklı Mahallesi Atatürk Bulvari No: 40 A 61830 Of Trabzon	4026730	4094671	12	9
+Trabzon-of Halk Eği̇ti̇mi̇ Merkezi̇	Yıldırım Sk. No:17, Of	4027318	4094934	10	9
+Trakya Özel Güvenlik Eğitim Okulları	Gazi Cd. 18a, Uzunköprü	2668467	4126888	10	9
+Alanya Belediyesi Trafik Eğitim Merkezi	401. Sk. no:8, Alanya	3200592	3655013		4
+P-Line Personal Training Studio	Yalı mah, 6502. Sk. No. 16/A, Karşıyaka	2708773	3847567		9
+Bolge Trafik Denetleme Subesi Mudurlugu	İstanbul Cd. 424-1, Osmangazi	2906388	4023782	22	9
+Trakya Anadolu İmam Hatip Lisesi	Erol Erdoğan Cd 6/1, Süleymanpaşa	2755037	4099047	9	9
+MSK Steel Forging Industry Trade	Bursa Cd. 5. Km	2837749	4018327		9
+Küçükçekmece Çocuk Trafik Eğitim Parkı	Cumhuriyet Caddesi 5/a, Küçükçekmece	2878731	4104843		9
+Çocuk Trafik Eğitim Parkı Kafeterya	Alay Cad, Meram	3247780	3787006	2	9
+Aras Kargo Eskişehir Transfer Merkezi	33. Cd, Odunpazarı	3069047	3975913		4
+Reactive Personal Training & Pilates Studio	Kışlalı Caddesi 33, Çankaya	3267940	3986977	24	9
+ASEM Ankara Chess Training Center	Mutlukent mahallesi 1961. Cad, Ümitköy 7/1, Çankaya	3270746	3989762		9
+Self Wellness Pilates & Training Studio	Groseri, Türkmenbaşı Bulvarı 28A, Çukurova	3527359	3703235	24	9
+Yenigür Traktör Yedek Parçaları Ankara	Büyük Sanayi 1. Cadde Sedef Sokak Sonborsan İşhanı No :13/17, Ankara	3283778	3995164	33	9
+Fujifilm Ankara Showroom and Training Center	Kavaklıdere Mahallesi Tunalı Hilmi Caddesi, Bardacık Sk. No:41, Çankaya	3286243	3991121	33	9
+Havva Hanım Trabzon Köy Kahvaltısı	Şemsettin Günaltay Cd, Kadıköy	2908805	4096473	1	9
+Elifmar Logistic Investment Trade Incorporated	Atatürk Mahallesi Ertuğrul Gazi Caddesi Metropol İstanbul Sitesi C1, Ataşehir	2912032	4099345		9
+Trabzonlu İş Adamları ve Bürokratları Dernegi	Ihlamurkuyu Mah. Çırçırtepe Koru Caddesi, Ümraniye	2913782	4102854		9
+Tisan Engineering Plastics Industry and Trade Ltd. Şti.	Yavuz Selim Caddesi 86.Sk, Çekmeköy	2923489	4103466		9
+Ergin KOse Personal Training Studio	344. Sk. No:8, Atakum	3628903	4132485	24	4
+Hasan Usta Et Mangal Trabzonlu	Sakarlı Sapağı, Samsun	3707262	4116428	1	9
+Ziraat Bankası Düzköy/Trabzon Şubesi	Orta Mahallesi Atatürk Caddesi No: 23 61390 Düzköy Trabzon	3942588	4087327	12	9
+Lc Waikiki Trabzon Uzun Sokak	Uzun Sokak 35, Ortahisar	3972927	4100501	33	9
+Ziraat Bankası Akçaabat/Trabzon Şubesi	Orta Mahallesi İnönü Caddesi No: 141 61300 Akçaabat Trabzon	3956723	4102306	12	9
+Medical Park Trabzon Yıldızlı Hastanesi	Sahil Yolu Cd. No:46, Akçaabat	3962490	4100716	5	9
+AK Parti Trabzon İl Başkanlığı	Merkez, Belediye Cd. 21/A, Ortahisar	3973149	4100484		9
+Garantili Arabam Trabzon Oto Ekspertiz	Kabir Sk. no 21/C, Ortahisar	3974925	4099221	27	9
+Ecumasters Trabzon Lisanslı Chip Tuning	Kalfa Sk. No:72, Ortahisar	3975290	4099194	27	9
+Eski Trabzon Ssk Bölge Hastanesi	TRABZONSPOR BULVARI, Ortahisar	3969913	4100136	6	9
+Ziraat Bankası Trabzon Ticari Şube	Fatih Mahallesi Devlet Sahil Yolu Caddesi No: 317 B 61040 Ortahisar, Trabzon	3969214	4100203	12	9
+Trabzon Mesleki ve Teknik Anadolu Lisesi	Mesleki ve Teknik Anadolu Lisesi, Trabzonspor Blv, Ortahisar	3970483	4100261	10	9
+Trabzon İl Tarım ve Orman Müdürlüğü	Mimoza Sokak 4, Ortahisar	3970291	4100294		9
+KYK Trabzon Yurdu Blok B	Trabzon Sk, Ortahisar	3976881	4099548	4	9
+Cizgi rent a car Trabzon	Soğanlı Sk. No:8, Ortahisar	3978023	4099109		9
+Trabzon Gençlik ve Spor İl Müdürlüğü	Fatih Konak Caddesi 6, Ortahisar	3978014	4100029		9
+Cafe Joy - Tostos Park Trabzon	Yalıncak Mahallesi, Rize Cad. A Blok, Apt. No: 160 AB, Ortahisar	3983144	4097675	1	9
+Ziraat Bankası Araklı/Trabzon Şubesi	Mevlana Caddesi No: 9 A 61700 Araklı Trabzon	4005468	4093935	12	9
+Trabzon of Ogretmen Evi Sanat Okulu	Petrol Sokak 5, Of	4027691	4095156	32	9
+Yasin Trading Auto Spare Parts	2.sanayi sokak no:25, Yakutiye	4128210	3992428	33	9
+Doç. Dr. Özgür Karakoyun — Ortopedi ve Travmatoloji	Oscar Ville Ofisleri, Necati Sezen Sokak No:26/1, Süleymanpaşa	2756962	4098388		9
+I.B. B Bagcılar Trafik Egitim Parkı	Peyami Safa Caddesi 104, Bağcılar	2882230	4104984	10	9
+Bati Trakya EĞİTİM AraŞTirma Ve Camİİ Vakfi	Leylak Sokak 24, Zeytinburnu	2890935	4100154	8	9
+Army34 Personal Trainer PT Gym Fitness	Sílahtaroğlu Sokağı No:7, Kağıthane	2900542	4108923	24	9
+Cosmedica Hair Transplant Clinic - Turkey Istanbul	3 Başlık Sokak, Beşiktaş	2902002	4107429		9
+Hỗ Trợ Vay Góp - Sóc Trăng	148. Sokak 3, Nevşehir	3472778	3865562	6	9
+Boreas Hotel & Spa, Trademark Collection By Wyndham	Kuleli Sokağı No:22, Çankaya	3287273	3989589	4	9
+Ziraat Bankası Söğütlü-Akçaabat/Trabzon Şubesi	Söğütlü Mahallesi Adnan Kahveci (Söğütlü) Bulvari No: 54 61300, Trabzon	3960272	4101383	12	9
+Trabzon Naci Orhan Bilgisayar Bilimleri Merkezi	Faik Dranaz Cd. no: 8, Ortahisar	3970897	4100466		9
+Usta Yapı Market - Filli Boya Trabzon Ortahisar	Fatih Cd. No:52, Ortahisar	3969394	4099963	33	9
+البيت المقلوب في طرابزون Trabzon ters ev	البيت المقلوب Ters ev trabzon\nKaşüstü, 61700 Yomra/Trabzon	3983788	4096600	21	9
+Best Rent a Car and Airport Transfers Travel Agency	Şehitler Cd. 63/1, Kaş	2941578	3626511		9
+Trabzon Sehit Meric Alemdar Polis Meslek Egitim Merkezi	Esiroğlu Mahallesi Öğütlü Küme Evleri No:70 Maçka TRABZON	3968108	4086712		9
+Travelshow	Cumhuriyet Mahallesi Muammer Ülgen Sok. Karayel İş merkezi, no:5 / 404, Kuşadası	2726346	3785745		9
+Trakav	Kumyol Caddesi 74A, Çorlu	2779538	4116088	24	9
+Traffic	Balıkçı Yunus Sokağı No:12, Kadıköy	2909282	4095306	1	9
+Trabzonspor	Ahmet Suat Özyazıcı Cd (Spor Cd.), Ortahisar	3978168	4099940		9
+Trakya Kontor	Tarla Kapı Cd. No:38, Edirne	2656350	4166788		9
+Arbek Travel	64. Sk. no:2b, Marmaris	2826739	3685332		4
+Byblis Travel	Kıydan Sokak 4, Ortaca	2863342	3682568	1	9
+Basket Travel	Cumhuriyet Cd. No:90, Ortaca	2876440	3683790		9
+Ocean Travel	Fevzi Çakmak Cd, Fethiye	2910480	3662199		9
+Trattoria di Kukina	Cahit Gündüz Cd. 8-10, Fethiye	2911720	3662774	1	9
+Mithra Travel	Hesapçı Sk. No:66, Muratpaşa	3070455	3688154		9
+Premium Travel	Portakal Çiçeği Cd. No:37, Muratpaşa	3072550	3687379		9
+Suntalya Travel	Fener Mahallesi Bülent Ecevit Bulvarı, 1990. Sk. No:46, Muratpaşa	3075680	3685750		9
+Norwegian Transfer	Erka Apt, Yaşar Doğu Cd. D:41, Alanya	3202917	3654221		9
+Kulvar Travel	Güvenevler Mahallesi GMK. Blv Aslan Apt. No:372,B Blok K:1/2, Yenişehir	3459032	3678190		9
+Osmanoğlu Traktör	Yüreği TR, Karataş Yolu Üzeri 8 km No:490-Z, Yüreğir	3535157	3694038		9
+Meander Travel	Camikebir Mah Mahmut Esat Bozkurt Cad, Turistik, Kuşadası	2725569	3786119		9
+Okt Trailer	3. Cadde 10a, Efeler	2788879	3784078		9
+The Trainer House	Bağdat Cad. No:179 Kat:2 Daire:5, Kadıköy	2905325	4097518		9
+U Training Club	Erenköy mahallesi, kantarcı rıza sokak, plevne apt, No:23/C, Kadıköy	2907443	4096825		9
+Pendaze Travel	Corner Office, 3. Cd. No:8 D:46 Numara, Beylikdüzü	2866434	4098979		9
+TrakPark Villaları	Yenice Mahallesi, İnönü 1. Sk, Çorlu	2771084	4101501		9
+Hattat Traktör	OSB) 4. Cad No:5, Çerkezköy	2797494	4129534		9
+Trakya Bilişim	NOT:Burası dsmart değil....1, Çiftlik Sk. NO:2/A, Çatalca	2846204	4114198	33	9
+Hitit Transfer	Karadal Sok. No:21, Güngören	2888570	4101552		9
+Dimple Travel	Piyer Loti Cd. No:33/A, Fatih	2897032	4100660		9
+Beyond Travel	Utangaç Sokak 22, Fatih	2897601	4100802		9
+BarefootPlus Travel	Ticarethane Sk. Hakki Bey Ishani No 5.103, Fatih	2897636	4100825		9
+Ertug Travel	İskele Sokak 84A, Kadıköy	2902952	4099638		9
+Cenk Translation	Söğütlüçeşme Cad. No:56, Kadıköy	2902722	4099073		9
+Trambolin kafe	41°04'54.1N 28°55'41.6E, Cengiz Topel Cd. NO:1, Eyüpsultan	2892832	4108165	2	9
+Brand Travel	Suda Apt, Ortaklar Caddesi, Sakız Ağacı Sk. No 16/A, Şişli	2899880	4105974		9
+FEST Travel	Barbaros Blv. Barbaros Apartmanı No:74 Kat: 7 D:18-19, Beşiktaş	2901200	4106187		9
+Koçaklar Traktör	10437. Sk, Karatay	3252073	3791114	33	4
+Coşkunlar Traktör	Yunus Emre Blv. No:161, Sandıklı	3026645	3845498	27	9
+Trabzon Balıkçısı	Şehit Erdal Hamamcı caddesi No:4/E, Afyonkarahisar	3052009	3877803	1	9
+Nursan Trailer	20. Sk. No:14, Selçuklu	3261787	3799111		4
+Trajektör Savunma	Alacaatlı Mahallesi Akyıldız Prestij Konutları 5110. Sokak No:94, Çankaya	3264252	3984197		9
+ARI Training	Alacaatlı Cd. ANCHOR İŞ MERKEZİ NO: 18 B BLOK DAİRE : 7, Çankaya	3268486	3986725	10	9
+Kadesh Travel	Sıralı Mah. Elhacı Mahmut Cad. 17/D NİĞDE, HOTEL ŞAHİNER Altı	3467815	3797124		9
+Bozok Traktor	Kadife Sk. No:3, Çayırova	2938333	4086555	3	9
+Trabzon Pide	Girgin Sk. No:3, Yenişehir	2964983	4026266	1	9
+Özçelik Transformatör	100.Yıl Mahallesi Bursa Caddesi, 9. Sk. No:29, Yenişehir	2962451	4026996		9
+Fark Travel	Hacı Halil Mh. İsmet Paşa Cd, Karşısı No:450-C, Gebze	2943682	4080177		9
+Koçak Traktör	Ankara Blv. No:69, Kahramankazan	3268335	4020167	33	9
+Başak Traktör	Başak Sk No:62/1, Arifiye	3041607	4073734		9
+TRABZON DÜZKÖY	Orta Mahalle Atatürk Caddesi No:27 Düzköy Trabzon	3942572	4087399	13	9
+Trabzon-Vakfıkebir	D-010, Vakfıkebir	3927652	4104765	4	4
+Çarşıbaşı Trabzon	Merkez Mah. Avni AKKAN Cad, Trabzon	3938072	4108195	17	9
+Tügva Trabzon	Yavuz Selim Bulvarı 147, Ortahisar	3973492	4100026		9
+Trabzon Polisevi	Yunus Emre Caddesi 19, Ortahisar	3978973	4098890	4	9
+Trafocafe Silopi	5. Sokak 3, Silopi	4246335	3724811	2	9
+Ege Çeşme Transfer	Musalla Mah. 1084 Sk. Muratağ Apt. A Blok No:10, Çeşme	2630338	3831707		9
+Markella Travel Services	Musalla, Atadağ Cd. No:53 D:B, Çeşme	2629665	3832204		9
+Porta Trakis Hotel	Kızılay Cd. No:67, Gökçeada	2591683	4020008	4	9
+Trabzon Ekmek Firini	D-100 Kuzey Yanyolu No:78, Avcılar	2871011	4099311	33	9
+Trabzon Ekmek Fırını	Edirne Cd, Ergene	2776659	4118879	33	9
+Trakya City Hotel	Mehmet Ağa Sk. No:21, Edirne	2655702	4167367	4	9
+Ago Travel Marmaris	Mareşal Fevzi Çakmak Cd, Marmaris	2825114	3685508		9
+Mountains And Seas Travel	121. Sk. No:1, Ortaca	2863769	3682794		4
+Trafik Eğitim Parkı	Raf Fethiye, Ölüdeniz Caddesi 47/A	2913404	3661731	20	9
+Transatlantik Hotel and Spa	Göynük Göynük Bld, Kemer	3055919	3666411	4	9
+EPOS Golf Travel	Avni Tolunay Cd. Alkış Sitesi B Blok No:113 Kat 1 Daire 2, Muratpaşa	3073190	3687287		9
+Point Holiday Travel	Gülcan Apt, Bülent Ecevit Blv. No:121A, Muratpaşa	3076925	3685766		9
+Training Lab 07	Rauf Denktaş Cd No:50, Muratpaşa	3080022	3686216	24	9
+Mersin Trans Logistics	Atatürk Cd. Müftü Apt No 114, Yenişehir	3461667	3678888		9
+Azim Han Trade	1005. Sokak 8, Manavgat	3145227	3678613	33	9
+Direnç Training Studio	Sütçüler Cd. 134/C, Narlıdere	2700647	3839638	24	9
+Dart Training House	Kazım Özalp Sk. Kazım Kulan B Blok Apt No:22/90, Kadıköy	2907629	4096266	24	9
+Fitiz Training Club	Muharrem Candaş Sk. 11/a, Karşıyaka	2710182	3845480	24	9
+Trademark Satiş Ofisi	240. Sk. No:13, Bayraklı	2719828	3846508		4
+Tralles Park Sitesi	Taşlıboğaz Bul, Efeler	2782231	3785372	4	9
+Tralles Gold Residence	Denizli Bulvarı 8, Efeler	2784805	3783838	4	9
+Maysa Trading Estate	No: /A, Atatürk Cd. No:144, Bandırma	2797770	4034725		9
+Trakya Yemek Tabildot	Kırcı Sk. No:5 D:3, Süleymanpaşa	2748524	4097215	1	9
+Tramec Soğutma Sistemleri	Kayapa OSB, 10. Sk. No:6, Nilüfer	2881366	4017513		9
+TRAC Bursa Şubesi	Feda Sk. No:27, Nilüfer	2897629	4022646		9
+Trakpet Şarköy Çiftlik	"Karevli Köyü, Deniz Boyu Mevki, İstanbul Yol No: 340", Süleymanpaşa	2765293	4099837	1	9
+Trakyam Motorlu Araclar	Cengiz Topel Cd. 3/A D:1, Büyükçekmece	2858567	4102265	33	9
+Trakya Hamam Spa	Cumhuriyet Blv. 9 T-1, Çorlu	2783285	4114494	33	9
+Pamukkale Turizm Trakya	Karacaibrahim Mh. Belediye Otogarı No: 1, Kırklareli	2722704	4173138		9
+Trakya Köfte Salonu	Zemberek Sk. No:27, Fatih	2892552	4099511	1	9
+VatanMed Hair Transplantation	Fethi Çelebi Caddesi 15, Eyüpsultan	2894596	4101270		9
+Trakya Tekstil Kumaşçılık	Lale Sok. NO39, Zeytinburnu	2891026	4100240	33	9
+Tour Good Travel	Isik Sokak No.2A, Fatih	2897430	4100795		9
+Eminonu Tramvay Duragı	Hobyar Mah, Fatih	2897337	4101740	30	9
+Famous Training House	Bağdat Cad. No:95, Kadıköy	2904413	4097977	24	9
+Solid Travel Group	Gümüşsuyu Caddesi 25, Beyoğlu	2898652	4103588		9
+Kırsan Travel Agency	Kısıklı Cd. No:103, Üsküdar	2906089	4102217		9
+Ertıp Hair Transplant	Akar Cd. No:38 Kat:3 Daire:8, Şişli	2897523	4105886		9
+Düzköy Trabzonlular Derneği	Muratpaşa Mah, Bayrampaşa	2890333	4104770		9
+Da-Lupo Trattoria	Tepecik Yolu Sokak 2, Beşiktaş	2900254	4104435	1	9
+Da-Lupo Trattoria	Tepecik Yolu Sokak 2, Beşiktaş	2903019	4107885	1	9
+Mega Yacht Transport	Ülgen Sk. No:50, Beşiktaş	2902028	4108287		9
+Trattoria Bel Mondo	Turgutoğlu Sokak 11A, Meram	3248206	3786878	1	9
+GÜVEN Traktör Otomotiv	Toklar Otomotiv, Eski Denizli Caddesi 1, Dinar	3016495	3806445		9
+Traşbank Erkek Kuaförü	Karaman	3321742	3718349	33	4
+Gomeda Valley Travel	Ragıp Üner Cd. no:1/F, Nevşehir	3483192	3864540		9
+Rock Valley Travel	İstiklal Caddesi 42, Ürgüp	3490744	3862995		9
+Transbigbag YLD Ambalaj	Mimarsinan Organize Sanayi Bölgesi 23.cd No:10, Melikgazi	3562791	3871288		9
+Ankara Transpalet Hastanesi	Ostim OSB Mahallesi Ahi Evran Caddesi No: 125 Yenimahalle / Ankara	3277703	3995472	33	9
+Ankara Transpalet Hastanesi	Ahi Evran Cd. No:125, Yenimahalle	3274700	3997763	27	9
+Boost Training Club	Anıtlar Sokağı No:9/A, Üsküdar	2907520	4104729	24	9
+Trabzon Ağasarlılar Derneği	Çınar Sk. 13 A, Tuzla	2935711	4083699		9
+Reborn Training Club	Ömer Sk. No:3, Beykoz	2915910	4107410	24	9
+Batı Trakya Börekcisi	Yavuz Sk. No:18, İzmit	2992349	4076258	33	9
+Travnik two cafe	Kayapınar	4015115	3792725	2	4
+Trabzon İl Müftülüğü	Amasya Cami Sk. No:11, Ortahisar	3971957	4100539		9

@@ -1,0 +1,401 @@
+#3_200_10 3_201_8 3_201_7 3_222_2 3_204_11 3_205_3 3_201_10 3_199_12 3_203_6 3_207_2 3_200_12 3_200_13 3_201_12 3_207_4 3_206_3 3_202_5 3_202_6 3_203_5 3_202_7 3_204_4 3_220_2 3_219_3 3_220_3 3_204_5 3_206_9 3_203_4 3_236_11 3_202_8 3_231_9 3_230_10 3_202_9 3_207_3 3_205_11 3_232_12 3_204_6 3_201_9 3_225_4 3_224_5 3_200_11 3_203_7 3_201_11 3_206_8 3_205_4 3_202_10 3_204_8 3_235_8 3_202_11 3_206_10 3_206_4 3_206_7 3_205_10 3_223_4 3_205_7 3_204_7 3_203_8 3_203_9 3_206_2 3_203_11 3_204_12 3_203_12 3_203_10 3_204_9 3_204_10 3_205_5 3_208_2 3_208_3 3_205_6 3_206_5 3_226_6 3_235_11 3_207_5 3_206_6 3_233_13 3_221_2 3_205_9 3_228_8 3_206_11 3_208_4 3_221_1 3_220_1 3_219_2 3_221_3 3_222_3 3_223_3 3_223_2 3_224_2 3_222_4 3_222_5 3_223_5 3_231_10 3_224_3 3_224_4 3_232_11 3_225_3 3_225_5 3_225_6 3_228_7 3_227_8 3_226_5 3_219_4 3_226_7 3_227_7 3_227_6 3_233_9 3_227_5 3_227_4 3_226_4 3_226_3 3_227_3 3_230_9 3_231_11 3_232_10 3_229_5 3_229_6 3_228_5 3_228_6 3_232_9 3_233_10 3_233_11 3_228_9 3_229_9 3_237_8 3_229_8 3_229_7 3_230_6 3_230_7 3_231_8 3_231_7 3_234_12 3_234_11 3_234_8 3_234_9 3_234_13 3_234_14 3_234_10 3_235_10 3_235_12 3_235_9 3_238_10 3_237_10 3_237_9 3_236_8 3_236_10 3_236_9 3_233_12 3_233_14 3_237_11
+SK Cafe	City Plaza  04-18/19, 810 Geylang Rd, Singapore	10389330	131510	2	9
+Sk Montfort	No. 2, Jalan Indah, Batu Pahat	10293436	184127	10	9
+SK Hardware	83 - 86, Bintulu	11306083	319913	33	4
+SK Tungou	Jalan Ranau Tambunan, Tungou	11654864	586728	10	9
+SK Puchong Indah	Jalan Indah 2/1, Puchong	10160654	301111	10	9
+SK Seksyen 20	Jalan Rama-Rama 20/2, Shah Alam	10154112	305524	10	9
+Restoran S.K Lim	32, Jalan SS 14/2, Subang Jaya	10159104	307272	1	9
+SK Taman Rakan	Jalan Bandar Sungai Long, Kajang	10178815	303459	10	9
+SK Taman Nirwana	Jalan Nirwana 13, Ampang	10175165	314301	10	9
+SK Bukit Lanjan	123, Jalan PJU 8/7, Petaling Jaya	10160363	316871	10	9
+SK Larkin 1	JKR 1950, Jalan Larkin, Johor Bahru	10375047	148842	10	9
+Sk Tanjung Puteri	Jalan Dato Jaafar, Taman Dato Onn Jaffar, Johor Bahru	10374917	149834	10	9
+SK Taman Rinting	Jalan Keruing 10, Masai	10386409	149266	10	9
+SK SRI Rengit	Jalan Jaya Diri, Rengit	10314698	168380	10	9
+SK Kampung Belukar	Lorong Belukar Maju 19, Kuantan	10328169	377900	10	9
+SK Convent Jalan Peel	Jalan Peel, Bandar Kuala Lumpur	10172042	313114	10	9
+SK Bandar Uda 2	Jalan Padi Mahsuri, Johor Bahru	10372016	149397	10	9
+SK Setiawangsa	SK Setiawangsa, Jalan Setiawangsa 13, Setapak	10174123	318024	10	9
+SK Penerok	Kampung penerok, Ayer Masin	10344205	137992	10	9
+SK Garage	7 Soon Lee St,  01-32, Singapore	10370009	133384		9
+SK Jabor	Sungai Karang	10330672	392164	10	4
+SK Sura	Jalan Kenanga, Sura	10342420	473357	10	9
+SK Hardware	5th Mile, Lot 1121, 246, Jalan Penrissen, Kuching	11033026	149118	33	9
+SK Sembulan	Kampung Sembulan, Kota Kinabalu	11606560	596415	10	9
+SK Penampang	Batu 5 1/2, Jalan Penampang Lama	11610259	592012	10	9
+SK Bebuloh	705, Bandar Labuan	11518746	527496	10	4
+SK Likas	SEKOLAH KEBANGSAAN LIKAS, Kota Kinabalu	11611229	599762	10	9
+Sk Tunku Laksamana	06150 Ayer Hitam, Tunjang	10028924	626931	10	9
+SK Corner Restaurant	17 Jalan Meranti Jaya 3/1, Puchong	10161121	297945	1	9
+SK Men Spa	44B (Second floor, B19/B, Jalan Nelayan 19/B, Shah Alam	10153381	304902	33	9
+SK Bukit Jalil	Jalan 3/155a, Petaling	10168686	305064	10	9
+SK Salak South	Jalan Gempita 1, Petaling	10169710	308123	10	9
+SK Methodist Seremban	No. 1, Jalan Lintang, Seremban	10193623	272337	10	9
+SK Tasek Permai	Simpang Ampat, 66 Jalan Tasek SS2	10050426	528053	10	9
+SK Sri Selama	Sekolah Jenis Kebangsaan (Tamil) Selama, Jalan Sir Chulan	10069025	522241	10	9
+Sk Pokok Asam	Kampung Pokok Asam, Pendang	10058373	605053	10	9
+Sk Gurun - Pusat	Kampung Pulau Chengai, Gurun	10047729	582191	10	9
+SK Penaga Jaya	Seberang Perai	10038229	553804	10	4
+SK Setapak Indah	12, Jalan 8c/6, Setapak	10172060	321527	10	9
+SK Rapat Jaya	No. 1, Kampung Rapat Jaya Tambahan, Ipoh	10109236	455231	10	9
+SK Tanah Rata	No. 1, Persiaran Dayang Endah, 39000, Tanah Rata, Pahang	10138378	446843	10	9
+Sk Sungai Boh	Sekolah kebangsaan sungai boh, Sungai Karang	10351060	135228	10	9
+SK Meru Raya	Lebuh Meru Raya, Ipoh	10108931	467038	10	9
+SK Restoran Sayed	1, Jalan Harmonium 23/14, Tebrau	10379513	155567	1	9
+SK Merlimau 2	SK MERLIMAU 2,KM26, JALAN MERLIMAU JASIN	10243057	216155	10	9
+SK Tengkera 1	2152, Jalan Pandan, Klebang Kechil	10222733	220523	10	9
+SK Parit Bunga	Parit Bunga, Muar	10255096	207857	10	9
+SK Pekan Pagoh	Km33 Pekan Pagoh, Pagoh, Jln Muar-Labis	10277691	215485	10	9
+SK Kamil 1	Jalan Sekolah Kamil, Pasir Puteh	10239629	584184	10	9
+SK Gong Nangka	SK Gong Nangka Kampung Gong Nangka, Rusila	10319023	519169	10	9
+SK Kuala Tahan	Sk Kuala Tahan, Tembeling	10240103	438190	10	9
+SK Bandar Baharu	9897, Jalan Perpindahan, Cukai	10340246	423743	10	9
+SK Goebilt Kuching	Jalan Kampung Goebilt, Kuching	11045811	163505	10	9
+Sk Semerah Padi	Jalan Depo, Petrajaya, Kuching	11031742	158239	10	9
+SK Merpati Jepang	Jalan Patinggi Ali, Kuching	11033169	156312	10	9
+SK Pekan Menumbok	Peti Surat 30 , 89767 MENUMBOK, Kuala Penyu	11536910	530295	11	9
+SK St Monica	Sandakan	11806315	585976	10	4
+SK Selat Bagan Nyior	Pulau Dayang Bunting Langkawi	9982145	626271	10	9
+Nasi Kandar SK Maju	33 Jalan SS 2/3, Petaling Jaya	10161202	311132	1	9
+SK King George V.....5	Km 4, Jalan Kuala Pilah, Seremban	10197176	272858	10	9
+SK Taman Tasik Jaya	SK Taman Tasik Jaya, Senawang, 70400, Senawang, Ampangan	10199344	271751	10	9
+SK Tun Dr Ismail	Jalan Taiping, Kampung Buaya	10084867	477681	10	9
+SK Bandar Baru Sintok	HADAPAN SEK BDR BARU SINTOK BT15 JLN UUM, Temin	10048329	644601	10	9
+SK Padang Tembak 2	Jalan Sultan Yahya Petra, Setapak	10172224	318097	10	9
+SK Danau Kota 2	Lot 21569, Setapak	10171468	320200	10	9
+SK Naina Selalu Kandar	2-1, 2-1, Jalan Tawas Baru 1, Ipoh	10110518	465303	1	9
+SK Taman Mutiara Rini	Jalan Utama 24, Skudai	10364024	152478	10	9
+SK Dato' Onn Jaafar	KM 72, Jalan Johor, Simpang Renggam	10332079	181448	10	9
+SK Sri Suria 2	Tanah Merah	10214410	580353	10	4
+SK Zainab 1 SBT	Jalan Telipot, Lundang	10225343	610523	10	9
+SK Munggu Lallang Gedong	Unnamed Road, 94800, Simunjan	11090853	123740	10	9
+SK Abang Haji Matahir	Jalan Masjid Baru, Sarikei	11151862	212794	10	9
+Sk Tanjung Aru 2	Lorong Putian, Kota Kinabalu	11605232	594766	10	9
+SK Agama Mis Miri	Jalan Pujut Padang Kerbau, Miri	11401730	441428	10	9
+SK Tudan Miri Rasmi	SK Tudan, Miri	11402784	447968	10	9
+Ppki Sk Kibabaig Penampang	SK Kibabaig, Penampang	11610941	591757	10	9
+Spot On Sk Budget Hotel	336-B-1-2, 3, Jln Perak, George Town	10031485	539820	4	9
+SK Bandar Baru Seri Petaling	Petaling	10169749	306746	10	4
+SK Bandar Sri Damansara 1	Persiaran Perdana, Petaling Jaya	10160485	318473	10	9
+Kba4064 SK Paya Kemunting Jitra Kedah	Jalan Changlun, Jitra, Kedah, Gelong	10041894	629395	10	9
+SK Subang	3479, Jln Merbau, Shah Alam	10153224	315184	10	9
+SK Cochrane	Sekolah Kebangsaan Cochrane, Bandar Kuala Lumpur	10172824	313053	10	9
+SK Aquarium	96, Lebuh Bercham Selatan, Ipoh	10112520	462375	32	9
+SK Kementah	Kem Kementah, Jalan Laksamana, Setapak	10172724	318150	10	9
+SK SENAI	SK Senai	10364603	161875	10	9
+SK Penderas	Kg. Penderas, Jenderak	10237411	370190	10	9
+SK Penderas	Kg. Penderas, Jenderak	10237019	370116	10	9
+SK Nuri	No. 1, Kampung Lending, Johol	10225086	255742	10	9
+SK Peserai	KM 4, Jln Peserai, Batu Pahat	10290665	184945	10	9
+SK Belukar	Timur-Barat Hwy, Machang	10227779	575743	10	9
+SK Kinchir	Pekan	10292562	348852		4
+SK Gelugor	1768, T101, Gelugur Kedai	10311472	527506	10	4
+SK Benoni	KG Benoni, Papar	11592268	569644	10	9
+SK Tansau	KM13, Jln KG Ketiau, Putatan, Penampang	11605568	588067	10	9
+SK Selupoh	Tuaran	11623002	619556	10	4
+SK Kaung	Kota Belud	11645807	607449	10	4
+SK Taritipan	Kampung Taritipan, Jln Teritipan, Kota Marudu	11685989	656126	10	9
+SK Tagaroh	SK Tagaroh Peti Surat 57, Kota Marudu	11677362	649323	10	9
+SK Tagaroh	SK Tagaroh Peti Surat 57, Kota Marudu	11676125	650219	10	9
+SK Seri Bayu	Peti Surat 26, Lumut	10065307	419977	10	9
+S.K. Seri Permai	Jalan Tengah, Bayan Lepas	10028389	532009	10	9
+SK Sungai Gelugor	Jalan Sultan Azlan Shah, Gelugor	10031151	536365	10	9
+SK Seri Negeri	Jalan Ayer Hangat, Langkawi	9973453	631782	10	9
+SK Manggol Bongor	Jalan Megat Dewa	10030690	631547	10	9
+SK Perempuan Methodist	45a, Jalan Raya Barat, Klang	10144119	304557	10	9
+Sk Sungai Udang	No. 1, Jalan Batu 11 1/2, Klang	10141875	303932	10	9
+Sk Kg Idaman	7 Jalan Idaman 1, Pelabuhan Klang	10142665	299352	10	9
+SK Damansara Jaya	Jalan SS 22/48, Petaling Jaya	10161687	312326	10	9
+SK Kampung Tunku	Jalan SS1/11, Petaling Jaya	10161949	309849	10	9
+SK Vision Eyewear	18-G, Jln BS 10/6, Seri Kembangan	10169759	303833	33	9
+SK Seremban Jaya	SK, Rantau	10196891	267492	10	4
+Sk Petaling Jaya	Lorong Masjid I, Seksyen 3, Petaling Jaya	10165200	308856	10	9
+SK Seri Saujana	Jalan Mesra Ria, Petaling	10168333	306911	10	9
+SK Sri Kelana	Jalan SS 5b/3, Petaling Jaya	10160606	309818	10	9
+Sk Pasir Panjang	sk pasir panjang	10192490	242844	10	9
+Sk Pasir Panjang	sk pasir panjang	10192934	242626	10	9
+SK Seri Cheras	Jln Cheras, Kuala Lumpur	10172808	311537	10	9
+Sk Pandan Indah	Jalan Pandan Ilmu, Pandan Indah	10175221	312563	10	9
+SK Yaacob Latif	Jalan Peel, Kuala Lumpur	10172695	312762	10	9
+SK Seri Pangkor	Jalan Pasir Bogak, Lumut	10057184	421184	10	9
+SK Sungai Dua	Melawi	10242999	599277	10	4
+SK. Bagan Pasir	Belakang Balai Polis Rungkup, Hutan Melintang	10092849	389303	10	9
+SK Taman Ria	Padang Serai	10054879	551022	10	4
+SK Hashim Awang	859, Jln Padang Kelab, Kepala Batas	10042822	551555	10	9
+Sk Gurun - Pusat	Kampung Pulau Chengai, Gurun	10047783	581767	10	9
+SK Taman Awana	Jalan Langgar, Langgar, Alor Setar	10041257	615186	10	9
+SK Sultanah Asma	Jalan Langgar, Kampung Tok Bidan, Alor Setar	10039202	613361	10	9
+SK Sultanah Bahiyah	SK Sultanah Bahiyah, Alor Setar	10038419	614173	11	9
+SK Padang Durian	SK Padang Durian, Padang Kerbau	10061217	603227	10	9
+SK Bukit Payong	Jalan Kubur Panjang, Gajah Mati	10056197	614488	10	9
+Sk Taman Kepong	Jalan Kelicap, Kepong Baru, Batu	10164796	319846	10	9
+SK Taman Samudera	Jalan Samudra Barat 4, Batu Caves	10169302	323388	10	9
+SK Datok Keramat	Lot 1, 1, Jalan Datuk Keramat, Bandar Kuala Lumpur	10173035	316581	10	9
+SK Kuala Ampang	Jalan Awan, Ampang	10174847	316573	10	9
+Sk Polis Depot	Jalan Sultan Yahya Petra, Setapak	10172287	318014	10	9
+SK Seri Besout	Felda Gunung Besout 1, Sungkai	10131699	400000	10	9
+SK RPS Banun	KM 48, Timur-Barat Hwy, RPS Air Banun	10141270	555991	10	9
+Sk Raub Jaya	SK Raub Jaya, 27600 Raub, Pahang	10186011	378441	10	9
+Sk Raub Jaya	SK Raub Jaya, 27600 Raub, Pahang	10187325	380987	10	9
+SK Kuala Telang	Kampong Telang	10195258	424738	10	4
+SK Bandar Pontian	Jln Alsagoff, Pontian	10338855	149200	10	9
+SK Seri Kenanga	Jalan Kenanga, Johor Bahru	10370287	150995	10	9
+SK Kompleks Uda	Jalan Sekoi, Bandar Baru Uda, Johor Bahru	10371381	149278	10	9
+SK Ayer Molek	SK Ayer Molek, 438, Jalan Dato Dalam, Johor Bahru	10375793	146215	10	9
+SK Ayer Molek	KM.10 Simpang Ayer Molek, Bukit Lintang	10231576	220482	10	9
+SK Pantai Kundor	Tangga Batu	10213854	225231	10	4
+Warong SK 2M	1 Geylang Serai, Singapore	10389806	131684	1	9
+SK Batu Berendam	Km 7.2, Batu Berendam	10225479	224891	10	4
+SK Seri Intan	Jalan Intan 1, Kluang	10330422	201223	10	9
+SK Kuala Tekal	Jalan Jerantut, Taman Sentosa	10240380	362761	10	9
+SK Bandar Temerloh	Jalan Merdeka, Perak	10242039	344541	10	9
+SK Kuala Krau	Kuala Krau Temerloh, Jenderak	10236638	370766	10	9
+SK Seri Tanjong	KAMPUNG Selulun Tongkang Pechah Batu Pahat	10290964	191075	10	9
+SK Parit Bilal	9 Jalan Bukit Pasir, Batu Pahat	10293950	186685	10	9
+SK Durian Tunggal	1, Durian Tunggal	10228461	231802	10	9
+SK Tengku Mariam	Jalan Lim Lew Leong, Batu Pahat	10295043	184902	10	9
+SK Seri Bekok	Jalan Bahru, Bekok	10313336	229715		9
+SK Kampong Kudung	Kampung Kudong, Bekok	10318707	232186	10	9
+SK Kampong Kudung	Kampung Kudong, Bekok	10318976	232992	10	9
+SK Pulai Chondong	Kedai, Pulai Chondong	10223193	586998	11	9
+SK Paya Redan	Batu 19, Kampung Paya Redan, Pagoh	10278519	215652	10	9
+SK Kamil 2	Sk Kamil, 2, Jalan Kamil, Pasir Puteh	10239389	584021	10	9
+SK Bukit Hampar	Jalan Hassan Segamat, J216	10281800	251276	10	9
+Sk Padang Mengkuang	Jalan Jabor - Al Muktafi Billah Shah, Bukit Payung	10309656	521382		9
+SK Sentol Patah	SK Sentol Patah Kampong Pengkalan Kuin, Rusila	10318691	516653	10	9
+SK Felda Cherul	W/P Bandar Cheneh Baru, Kemaman	10317844	412415	10	9
+SK Felda Cherul	W/P Bandar Cheneh Baru, Kemaman	10323605	412679	10	9
+SK Indera Mahkota	Kuantan	10329716	381825	10	4
+SK Beting Lintang	Kampung Beting Lintang, Tembila	10265816	573099	10	9
+SK Beting Lintang	Kampung Beting Lintang, Tembila	10265575	573610	10	9
+SK Balok Makmur	2600, Balok	10336183	394285	10	4
+SK Seri Paka	Sekolah Rendah Kebangsaan Seri Paka, SK Seri Paka, Jalan Rambai, Off, Kuala Paka	10343401	462329	10	9
+SK Paka II	18, Jalan Helang 10/1, Kuala Paka	10343669	460826	10	9
+SK Sungai Apin	Kampung Sungai Apin, Simunjan	11066627	140814	10	9
+SK Sungai Apin	Kampung Sungai Apin, Simunjan	11075422	139078	10	9
+SK Batu Kitang	D/A Ppdk Padawan, Lorong 17, Off Jalan Kapor Kuching	11028278	144692	10	9
+SK Tabuan Ulu	69, Jalan Foochow 1, Kuching	11037048	153899	10	9
+SK KG Tekajong	D/A Pejabat Pelajaran Daerah Daro Daro	11130463	273717	10	9
+Sk Dit Debak	Kampung Melayu Dit, Debak	11144780	159968	10	9
+SK Nanga Ngungun	SK Nanga Ngungun, Kanowit	11240308	198630	10	9
+SK Sayed Othman	D/A Pejabat Pelajaran Gabungan Miri	11399076	440226	10	9
+SK Nanga Antaroh	Kapit	11299965	193495	10	4
+SK Pekan Putatan	Putatan, Kota kinabalu, Jln Putatan	11604217	589554	10	9
+SK Anchi Miri	Jalan Piasau Jaya 1E, Miri	11400735	442742	10	9
+SK Bukit Lalang	Jalan Semporna - Tawau, KG. Bukit Lalang, Semporna	11856800	443612	10	9
+Sk Muhibbah Sandakan	4, Jalan Cecily, Sandakan	11807321	585179	10	9
+SK Lokoton, Kudat	SK Lokoton, Peti Surat 319, Kudat	11679543	678881	10	9
+SK Orthopedic Usj Taipan	15-1, Jalan USJ 10/1c, Subang Jaya	10158485	304839		9
+Sk Motorsport Sdn Bhd ( Panel Insurans )	No. 4-G, Jalan U3/6, Shah Alam	10154934	315325		9
+Sk Kg Johan Setia	Jalan Johan Setia, Klang	10149004	297837	10	9
+SK Rtb Bukit Changgang	SK Rtb Bukit Changgang, Banting	10165579	280430	10	9
+SK Bandar Seri Putra	3 Jalan Seri Emas 3, Kajang	10178470	298789	10	9
+SK Desa Pinggiran Putra	Persiaran Desa Pinggiran 4A, 43000, Kajang, Selangor, Dengkil	10170547	289963	10	9
+SK Putrajaya Presint 16	3, Jalan P16G, Putrajaya	10170942	293316	10	9
+SK Alam Damai (RASMI)	Persiaran Bestari, Alam Damai, Cheras (Kuala Lumpur)	10174178	305837	10	9
+SK King Edward VII	Jalan Stesen, Taiping	10073917	485449	10	9
+Sk. Bukit Indera Muda Official	Bukit Indera Muda, Kubang Semang	10045669	540846	10	9
+SK Sultan Idris II	646, Jalan Tun Razak, Kuala Kangsar	10093523	477552	10	9
+SK Taman Bukit Maluri	Jalan Burung Kasawari, Batu	10163245	320381	10	9
+SK La Salle 2 Jinjang	SK LA SALLE 2 JINJANG, Jalan Tebing Timur, Jinjang Utara, Batu	10166175	321426	10	9
+SK Toh Tandewa Sakti	sek toh tandewa sakti, Batang Padang	10125622	419689	10	9
+SK Taman Indahpura 1	Jalan Teratai 36/15, Kulai	10361898	163760	10	9
+SK Sri Pulai Perdana	Persiaran Pulai Perdana 1, Skudai	10361333	156092	10	9
+SK Taman Bukit Rambai	Jalan Tangga, Bukit Rambai	10217113	225785	10	9
+SK Tanjung Minyak 2	2 Jalan TMU 10, Tanjung Minyak	10219363	226743	10	9
+SK Convent of the Infant Jesus	144, Jln Parameswara, Melaka	10225608	218918	10	9
+SK Taman Cahaya Masai	Persiaran Cahaya Masai, Pasir Gudang	10392634	150599	10	9
+SK LKTP Bukit Besar	Jalan Pendita, Ulu Sungai Johor	10370651	176697	10	9
+SK LKTP Ulu Dengar	113, Jln Dahlia, Kluang	10350119	207561	10	9
+SK RKT Sri Ledang	Jalan Sekolah, Felda Sri Ledang, Bukit Serampang	10275805	239353	10	9
+SK Batu Tiga, Kuantan	Jalan Gambang, Kuantan	10328954	378481	10	9
+SK Tanah Putih Baru	Taman Tanah Putih Baharu, Kuantan	10330119	379022	10	9
+SK Pusat Bukit Besar	Sekolah Kebangsaan Pusat Bukit Besar, Jalan Pasir Panjang	10313935	531031	10	9
+SK Durian Mas II	SK Durian Mas II Bandar Almuktafi Billah Shah, Hulu Paka	10319978	461857	10	9
+Sk Song Kheng Hai	Jln Padungan, Kuching	11035400	155534	10	9
+SK Jemukan Sadong Jaya	D/A Ppd Samarahan, Jalan Dato Mohd Musa Kota Samarahan, Asajaya	11069175	154745	10	9
+SK Magandai, Kota Marudu		11704759	643309	10	4
+SK Dato' Sri Syed Ahmad	Jalan Megat Dewa Aver Hitam, Ayer Hitam	10025702	628396	10	9
+Sk Satu Sultan Alam Shah	Sekolah Kebangsaan Sultan Alam Shah, Petaling Jaya	10164729	311170	10	9
+SK Sultan Hisamuddin Alam Shah	Jalan Sultan Salahuddin, Bandar Kuala Lumpur	10169158	315144	10	9
+SK Parit 4 Sungai Besar	Jalan Parit 4, Kampung Parit Empat, 45300 Sungai Besar, Selangor	10098441	367314		9
+SK Parit 4 Sungai Besar	Jalan Parit 4, Kampung Parit Empat, 45300 Sungai Besar, Selangor	10104958	366177		9
+SK Bandar Bukit Kayu Hitam	Darul Aman, Bukit Kayu Hitam	10041786	649931	10	9
+Prasekolah SK Tasik Puteri 2	sk tasik puteri 2 , bandar tasik puteri, Rawang	10147384	328088	10	9
+SK Taman Permas Jaya 2	Jalan Permas 3/10, Masai	10382173	151071	10	9
+SK Dato' Syed Zain Alshahab	Sk Dato' Syed Zain Alshahab, KM 5, Mersing Rd, Kluang	10334396	205186	10	9
+Sk Agama M.I.S Lawas Unofficial	Sk Agama (MIS) Lawas	11541353	487209	9	9
+Sk Agama M.I.S Lawas Unofficial	Sk Agama (MIS) Lawas	11540340	485325	9	9
+Mobil Sk Automotives Services Centre	Lot 6, Batu 5, Likas Bahru, Tonguzu, Industrial Centre, Tuaran, Kota Kinabalu	11611766	598903		9
+SK Bakri Batu 5, Muar, Johor	KM 8, Jalan Bakri	10265723	204146	10	9
+Sk Tan Sri Datuk Haji Mohamed	Kuching	11024843	155339	10	4
+SK PEKAN LAHAD DATU Galeria SKPLD	Peti Surat 60125, Lahad Datu	11830258	502903	10	9
+SK Chuping	Jalan Chuping	10026532	649266	10	9
+SK Tropicana	jalan tropicana selatan, Petaling Jaya	10159856	313003	10	9
+SK Wawasan	Kompleks Sk Wawasan Jlns2 F22 Garden Homessbn2, Rasah	10190338	267921	10	9
+SK Clifford	Jalan Raja Perempuan Taayah, Kuala Kangsar	10093720	478018	10	9
+SK Clifford	Jalan Pekeliling, Kuala Lipis	10204030	417647	10	9
+SK Tebengau	Jalan Yan, Tebengau	10033138	604858	10	9
+SK Ijok	Ijok	10139345	331075	10	3
+SK Sentosa	Jalan Sentosa, Off Jalan Salim Sibu, 478, Lor Sentosa Timur 6A	11186506	227036	10	9
+SK Sahom	Kampar	10122614	436946	10	3
+S.K. Rosenbauer Pte. Ltd.	8 Tuas Drive 2, Singapore	10365655	132360		9
+SK Cheng	Jalan Krubong, Bertam	10222431	226038	10	9
+SK Masai	SK Masai, 10, Jalan Tengah	10388403	148914	10	9
+SK Pengerang	Jalan Tanjung Pengelih, Pengerang	10409140	136945	10	9
+SK Chinchin	Jalan Sekolah, Chin Chin	10248677	228710	10	9
+SK KOTA	Sekolah Kebangsaan Kota, Gadong	10214275	250936	10	9
+SK KOTA	Sekolah Kebangsaan Kota, Gadong	10216278	251332	10	9
+SK Kutan	SK Kutan, Wakaf Baharu	10220978	610012	10	9
+SK Melati	KG Burut, km 27, Jalan Merotai, Tawau	11781588	437295	10	9
+SK Kempadang	Kampung Kempadang, Darul Makmur, Kuantan	10332092	375129	10	9
+Sk Marang	T2, Bandar, Rusila	10320074	520574	10	9
+Sk Sedarat	Engkilili	11165845	120011	10	3
+SK Gersik	D/A Pej.pel.gab.kch, jln Diplomatik Off Jln Bako. Kuching	11035640	156384	10	9
+SK Nangar	D/A Pejabat Pelajaran Daerah Daro Daro	11142865	263010	10	9
+SK Kambizaan		11602698	568164	10	3
+SK Gantisan	Kg. Gantisan, Teluk Sepanggar, P/S 13983, Kota Kinabalu	11613016	609107	10	9
+Sk Batu Maung	Jalan Permatang Damar Laut, Batu Maung	10028262	528159	10	9
+SK Budget Hotel	336-B-1-2-3, Jalan Perak, George Town	10031530	540326	4	9
+SK-88 Furniture	18 & 19, Jalan Sultan Azlan Shah, Gelugor	10031063	536574	33	9
+SK Seksyen 18	Jalan Cucur 18/13, Shah Alam	10152087	304897	10	9
+SK Sungai Binjai	Jalan Meru Tambahan, Kapar	10143898	313728	10	9
+SK Puchong Jaya	JALAN MERAK, Puchong	10162617	305696	10	9
+SK Taman Seroja	Bandar Baru Salak Tinggi	10172824	282898	10	3
+SK Putrajaya Presint18	Jalan P18G, Putrajaya	10169042	291532	10	9
+SK Port Dickson	Jalan Pantai, Port Dickson	10179773	252499	10	9
+SK Sepri Tengah	SK Sepri Tengah, Kuala Klawang	10206248	297962	10	9
+SK Sepri Tengah	SK Sepri Tengah, Kuala Klawang	10206555	298198	10	9
+SK Ulu Bendul	59, Jalan Kuala Pilah-Seremban, Terachi	10209435	273545	10	9
+SK Seri Mega	Jln Hujan, Petaling	10167098	307701	10	9
+SK St Paul	Jalan sungai Ujong, Seremban	10191915	272159	10	9
+Sk Pandan Perdana	Kuala Lumpur	10174316	311442		3
+SK Sungai Rambai	SK SG Rambai, Sungai Rambai	10248669	212472	10	9
+SK Lembah Jaya	Sekolah Kebangsaan Lembah Jaya, Ampang	10178548	313779	10	9
+SK Pandan Jaya Official	No. 1, Jalan Pandan 5, Pandan Jaya, Pandan Indah	10173841	313799	11	9
+SK Dusun Tua	Hulu Langat	10183907	315086	10	3
+SK Convent Butterworth	Jalan Sungai Nyior, Butterworth	10037438	540109	10	9
+SK Bagan Jermal	Jalan Kampung Gajah, Butterworth	10037904	543195	10	9
+SK Sungai Perah	seri iskandar, Parit	10095052	454628	10	9
+SK Sungai Kob	Jln Kulim-Mahang, Karangan	10064639	542835	10	9
+SK Convent Aulong	No. 1, Jalan Gereja, Asam Kumbang	10071241	485418	10	9
+SK Pengkalan Aur	Jln Taman Kaya, Pengkalan Aor	10073049	481098	10	9
+SK Seri Aman	Felda Bukit Aping Barat, Ulu Sungai Sedili Besar	10399231	182890	10	9
+SK Taman Selasih	99, Lorong Selasih 10/3, Keladi	10052578	537692	10	9
+SK Petani Jaya	Sungai Petani	10049100	562992	10	3
+SK Darulaman Height	Naga	10045400	624630	10	3
+SK Kuala Selangor	Simpang 4, Kg Ujong Permatang, Kuala Selangor	10124953	336529	10	9
+SK Batu 4	823B, Jln Sultan Azlan Shah, Batu	10167410	320116	10	9
+SK Selayang Utama	Sekolah Kebangsaan Selayang Utama, Jalan SU 40, Batu Caves	10164072	323683	10	9
+SK Gombak Utara	Km 11, Jln Gombak	10171433	323899	10	9
+SK Tuanku Fatimah	201, Jalan Tengku Ampuan Fatimah, Bentong	10191250	351743	10	9
+SK Taman Bersatu	No. 1, Simpang Pulai, 31300, Kampung Kepayang, Perak, Persiaran	10112175	453521	10	9
+SK Pos Brooke	Kampung Pos Brooke, Bertam	10148922	467388	10	9
+SK Bukit Jering	Kuala Balah	10190524	547917	10	3
+SK Tanjung Besar	No. 1, Tanjung Besar, FELDA Chini Timur	10204823	401834	10	9
+SK Pontian Besar	Jalan Parit Ibrahim, Pontian	10338721	150895	10	9
+SK Kangkar Pulai	JALAN ILMU, KAMPUNG MELAYU KANGKAR PULAI, Skudai	10358789	155796	10	9
+SK Tangga Batu	Sungai Udang	10214864	226268	10	3
+SK Bukit Baru	Jalan Solok Bukit Baru	10227641	221159	10	9
+SK Telok Ramunia	Pantai Timur	10423952	136861	10	3
+SK Seri Tualang	125 Jalan Temerloh Jaya, Perak	10238319	343588	10	9
+SK Dr Sulaiman	SK Dr Sulaiman, Jalan Tampin-seremban	10222922	247341	10	9
+SK Simpang Renggam	SK Simpang Renggam, J26	10331158	182740	10	9
+SK Air Putih	9, Jalan 3, Batu Pahat	10290025	204937	10	9
+SK Bukit Cermin	No. 1, Jalan Temerloh –, Mentakab	10235686	346607	10	9
+SK Pangkal Meleret	KG, Machang	10219134	575686	10	3
+SK Pak Badol	Kampung Pak Badol, Melor, Kota Bharu	10230354	594304	10	9
+SK Seri Melati	Jalan Pekan-Kuantan	10326466	372474	10	9
+SK Pahang Tua	Kg. Pahang Tua	10335582	356322	10	9
+SK Seri Biram	No. 1, Jalan Engku Muda Mansor, Pekan	10339731	348911	10	9
+SK Sri Labis	Labis	10301752	238168	10	3
+SK Kubang Batang	Jalan Kota Bharu - Pengkalan Kubor, Wakaf Baharu	10217181	613684	10	9
+Sk Kuala Ping	Kg kuala Ping, Hulu Telemung	10290188	516407	10	9
+SK Beladau Kolam	Manir	10308046	528211	10	3
+SK Rhu Sepuluh	Jln Penarik, Caluk	10283511	558083	10	9
+SK Bandar Easter	Felda Bukit Easter, Sedili Kechil	10407795	175808	10	9
+SK Sungai Karang	Sekolah Kebangsaan Sungai Karang, Jln Kuantan - Kemaman, Balok	10336062	389819	10	9
+SK Telok Kalong	Sekolah Kebangsaan Telok Kalong, Teluk Kalong	10343295	426581	10	9
+SK Rantau Petronas	SK Rantau Petronas, Kerteh	10344812	444936	10	9
+SK Simpang Kuda	D/A Pejabat Pelajaran Daerah Kecil Bau Bau, Kampung Kopit	11019747	137999	10	9
+SK Sg Ilas	Dalat	11178724	278805	10	3
+SK Satria Jaya	Lorong A, Taman Satria Jaya, Kuching	11036560	150997	10	9
+SK Siburan Batu	D/A Ppdk Padawan, Lorong 17, Off Jalan Kapor Kuching, Siburan	11040285	135141	10	9
+SK Beladin Baru	Pusa	11120267	162880	10	3
+Sk Dit Debak	Kampung Melayu Dit, Debak	11137509	155551	10	9
+Sk Datuk Bandar	Sk Datuk Bandar Debak	11142580	156233	10	9
+SK Sibu Jaya	Taman Bandar Baru Sibu Jaya	11197140	224563	10	9
+SK Kidurong II	Jalan Datuk Abang Mustapha, Bintulu	11308008	323790	10	9
+SK Combined, Kuching.	SK Combined Jalan Eastern Park, Sin Lian Hin Garden, 93400 Kuching	11032339	154798	10	9
+SK Long Gang	D/A Pejabat Pelajaran Daerah Kecil Belaga Belaga, Sungai Asap	11392568	310401	10	9
+SK Anglo-Chinese	152-166 Lorong Palas, Taman Jindo, Kota Kinabalu	11609223	594247	10	9
+SK Long Kevok	Unnamed Road	11490643	380181	10	9
+SK Batu Bungan	Klinik Kesihatan Mulu, Batu Bungan	11481603	405355	10	9
+SK Seri Manis	SK SERI MANIS KG.SERI MANIS BT16 1/2, Sandakan	11790882	589766	10	9
+SK Jambatan Putih	Jalan Muhibbah, Air Panas, Tawau	11789227	427843	10	9
+Sk Laya Laya	SEKOLAH KEBANGSAAN LAYA LAYA, PETI SURAT 212, 89208, TUARAN, SABAH	11616701	616350	10	9
+Sk Manggis/Mongkubou	Kampung Mongkubou Laut, SERUPIL	11713642	700117	10	9
+SK Jewellery Plaza Gurney	170-01-15, Level 1, Gurney Plaza, Persiaran Gurney, George Town	10030956	543734	33	9
+Sk Taman Klang Utama	Jalan Haji Sirat, Kapar	10142156	308393	10	9
+Victoria Furniture Gallery (S.K)	255, Jalan Kolej, Seri Kembangan	10170316	301843	33	9
+Sk Bandar Bukit Mahkota	Bangi	10181181	287917	10	3
+SK Bandar Sri Sendayan	Labu	10188203	266300	10	3
+SK Group Food and Beverage	69, Jalan Temenggung 3/9, Cheras	10179036	305113	1	9
+Sk Kampung Cheras Baharu	Jalan 34B,Kampung Cheras Baru, Kuala Lumpur	10174998	311140	10	9
+SK Dato' Panglima Kinta	No. 1, Jalan Tun, Ipoh	10106948	459153	10	9
+SK Convent Father Barre	Jalan Kolam Air, Sungai Petani	10048803	565317	10	9
+SK Haji Abdul Rahman	Jalan tokai Jalan tokai Tokai Tokai, Bukit Raya	10042797	602896	10	9
+SK Haji Hussin Dol	K146, Sala Besar	10046365	585673	10	3
+Klinik Pergigian SK Dental	No 20 - A, Jalan Jernai 3, Setapak	10171217	321333	6	9
+SK Methodist Tanjung Rambutan	Jalan Besar, Hulu Kinta	10115816	467181	10	9
+SK Kuala Medang SKEMA	SK Kuala Medang SKEMA SEKOLAH PROJEK TS25, Hulu Jelai	10180698	429285	10	9
+SK Taman Perling 3 - Official	Jalan Rawa, Taman Perling, Johor Bahru	10367315	147251	10	9
+SK Taman Bukit Indah	Jalan Indah19/5, Iskandar Puteri	10366403	147344	10	9
+SK Taman Damansara Aliff	Jalan Persiaran Aliff Harmoni Utama, Taman Damansara Aliff, Johor Bahru	10372420	151445	10	9
+SK Taman Tun Aminah	2, Jalan Pahlawan 4, Skudai	10366787	152243	10	9
+Sk Jewellery KSL City	KSL City, Lot G32, No. 33, Jalan Seladang, Taman Abad, Johor, Johor Bahru	10376276	148537	33	9
+SK Taman Bukit Tiram	2, Jalan Banang 5, Ulu Tiram	10380737	160978	10	9
+SK Jalan Datuk Palembang	Jalan Datuk Palembang, Bukit Baru	10227861	222576	10	9
+SK Datuk Tambichik Karim	2930-1, Jalan, Masjid Tanah	10210641	234652	10	9
+SK Tengku Zainun , Tampin	SK TENGKU ZAINUN , TAMPIN\n	10253763	259225	10	9
+SK Bukit Jawa 2	D136, Bukit Jawa	10231643	589892	10	3
+SK. LKTP Tenggaroh 5	JALAN ILMU, TENGGAROH TIMUR 1, Mersing	10391119	215877	10	9
+Sk Kampung Padang Kuantan	Jln Sungai Lembing, Kuantan	10325729	385494	10	9
+Asrama Desa SK Gembut	Jalan Tanjung Sedili, Kota Tinggi	10410629	192722	10	9
+SK Dato' Hashim 2	Sekolah Kebangsaan Dato Hashim (2), Jalan Maktab, Kemumin	10229678	615592	10	9
+SK Methodist Anglo-Chinese	D/A Pejabat Pelajaran Gabungan Bahagian Sarikei Sarikei	11152119	212978	9	9
+SK Agama MIS Bintulu	SK (A) MIS Bintulu Jalan Tg. Kidurong	11305348	320214	10	9
+SK Ulu Pelagus, Kapit	Kapit	11300615	224293	10	3
+SK Kem Lok Kawi	SK Kem Lok Kawi, Kota Kinabalu, Kg. Tombovo	11605801	585877	10	9
+SK Pekan Keningau II	SK Pekan Keningau II	11616518	538298	10	9
+Sk Anglo-chinese Xbc4002	152 Lorong Palas, Kota Kinabalu	11609235	594281	10	9
+SK Pekan Pitas II	Jalan SK. Pekan Pitas II	11702657	670798	10	9
+SK Dato' Wan Ahmad Perlis	Jalan Tuanku Syed Putra, Kangar	10018716	643259	10	9
+SK Dato' Wan Ahmad Perlis	Jalan Tuanku Syed Putra, Kangar	10018468	642372	10	9
+SK Taman Sri Muda 2	Jalan Ikhlas 25/38, Shah Alam	10153706	303402	10	9
+SK Seksyen 6 Kota Damansara	Jalan Cecawi 6/26, Petaling Jaya	10157565	315650	10	9
+SK Putrajaya Presint 8(2)	Jalan P8e2, Putrajaya	10168150	293075	10	9
+SK Taman Sungai Besi Indah	SK Taman Sungai Besi Indah, Seri Kembangan	10171608	303027	10	9
+SK Jewellery Malaysia, Mid Valley Megamall	Lot G-043, 75, Lingkaran Syed Putra, Kuala Lumpur	10167601	311937		9
+S.K. Dato' Ahmad Said Tambahan	Lebuh Rajawali, Ipoh	10106776	462736	10	9
+Sk. Bukit Selambau Sg. Petani	BUKIT SELAMBAU SG. PETANI, Telui Kiri	10063243	569179	10	9
+SK Batu Lima, Sik, Kedah	Batu Lima, Sik	10068903	579796	10	9
+SK Batu Lima, Sik, Kedah	Batu Lima, Sik	10068845	579610	10	9
+SK Tunku Abdul Rahman Putra	Jalan Kuala Nerang, Belimbing Kanan	10060598	625014	10	9
+SK Jeram Jalan Simpang Tiga	Jln.Simpang 3, Jeram	10132011	322228	10	9
+SK Auto Air Cond and Accessories	24, Jalan Ara SD 7/3b, Petaling Jaya	10161489	318576	27	9
+SK Damansara Damai 2 (SKDD2)	JLN.PJU 10/4C, DAMANSARA DAMAI, Petaling Jaya	10158459	319264	10	9
+SK Kg Melayu Niyor, Kluang	Kg. Melayu, Kluang	10331920	205326	10	9
+SK Abang Moh Sessang, Saratok	Sekolah Kebangsaan Abang Moh, Kabong	11119018	188803	10	9
+SK Abang Moh Sessang, Saratok	Sekolah Kebangsaan Abang Moh, Kabong	11119076	193606	10	9
+Sk St Theresa, Inobong Penampang	Jalan Inobong Putaton Bansadon, PO Box 739, Penampang	11613110	590364	10	9
+SK Api-Api Kota Kinabalu	18 Jalan Bukit Padang, Kota Kinabalu	11608817	596749	10	9
+SK Bubul II,Semporna, Sabah	P/s 297, Jalan Bubul Lama, Semporna	11860973	447751	10	9
+SK Taman Tun Dr Ismail Jaya	Jalan TUDM Subang, Shah Alam	10155732	310658	10	9
+SK Taman Tun Dr Ismail 1	Jln Aminuddin Baki, Kuala Lumpur	10161937	315354	10	9
+SK Petra Jaya Teacher And Student Group	Lorong Matang Jaya 6, Kuching	11030682	157816	10	9
+Sekolah Pendidikan Khas SK Surati Papar	20, Lorong Vila Mutiara, Papar	11593875	573186	10	9
+Sk (P) Sultan Ibrahim - Sekolah Berprestasi Tinggi	Johor Bahru	10375112	147409	10	3
+SK Seri Sekawan Desa Batu Pahat Johor	Kampung Parit Besar, Mukim 2, Bagan, Batu Pahat	10296688	188560	10	9
+Laman SK LKTP Sungai Sayong, Kulai, Johor	Ulu Sungai Johor	10368182	178269	10	3

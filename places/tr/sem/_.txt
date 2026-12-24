@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_53_76 3_63_73 3_52_80 3_53_79 3_54_76 3_55_74 3_69_81 3_55_80 3_79_82 3_54_74 3_57_82 3_69_79 3_58_81 3_67_81 3_76_76 3_53_78 3_52_79 3_52_81 3_69_73 3_53_81 3_53_83 3_57_81 3_61_73 3_56_73 3_55_73 3_57_73 3_59_72 3_89_74 3_58_73 3_58_75 3_58_72 3_60_72 3_56_75 3_71_77 3_65_79 3_61_75 3_60_81 3_73_75 3_64_73 3_65_72 3_67_72 3_68_73 3_64_72 3_55_77 3_62_73 3_61_74 3_81_82 3_57_77 3_54_83 3_54_75 3_74_74 3_72_82 3_57_76 3_68_75 3_54_79 3_54_80 3_81_74 3_54_78 3_54_77 3_60_75 3_55_75 3_56_82 3_66_74 3_55_76 3_55_78 3_56_74 3_56_76 3_55_79 3_57_78 3_63_74 3_57_80 3_56_80 3_65_80 3_54_81 3_78_77 3_58_80 3_55_81 3_58_82 3_65_81 3_77_74 3_77_73 3_78_73 3_80_75 3_61_79 3_78_75 3_82_74 3_83_75 3_54_82 3_55_82 3_55_83 3_65_75 3_70_77 3_59_74 3_58_74 3_60_74 3_64_75 3_65_74 3_59_77 3_58_77 3_60_76 3_59_78 3_59_76 3_58_79 3_59_79 3_60_79 3_62_77 3_61_77 3_62_78 3_62_76 3_65_76 3_70_74 3_66_76 3_67_76 3_68_76 3_69_75 3_69_76 3_70_73 3_72_74 3_69_77 3_64_79 3_71_76 3_71_74 3_68_77 3_67_77 3_68_78 3_66_78 3_67_79 3_67_78 3_66_79 3_80_81 3_67_82 3_59_80 3_74_79 3_59_81 3_59_82 3_61_81 3_64_80 3_63_80 3_62_81 3_63_81 3_71_81 3_62_82 3_61_82 3_63_82 3_65_82 3_64_81 3_70_82 3_71_72 3_72_72 3_70_81 3_72_73 3_74_73 3_71_80 3_72_80 3_71_83 3_73_80 3_72_76 3_73_82 3_73_79 3_74_82 3_74_76 3_64_83 3_76_73 3_76_78 3_76_75 3_75_75 3_79_74 3_80_74 3_82_79 3_79_79 3_80_76 3_82_75 3_75_81 3_76_81 3_70_83 3_80_77 3_77_79 3_77_80 3_77_81 3_78_80 3_79_80 3_79_81 3_75_82 3_80_82 3_81_81 3_82_76 3_82_77 3_84_76 3_84_75 3_84_74 3_84_80 3_86_78 3_86_79 3_88_79 3_87_77 3_86_77 3_86_76 3_82_82 3_86_81 3_88_75 3_88_74 3_87_75 3_85_82
+Hotel Sema	Patara, Kaş	2931876	3627562	4	9
+Paçacı Şemsi	Şht. Binbaşı Cengiz Toytunç Cd, Muratpaşa	3070764	3688872	1	9
+Semiz Hotel	18. Sk. No:7, Alanya	3203796	3653426	4	4
+Sempati Mobilya	Adliye Cd. No:261/2, Bodrum	2737313	3705468	33	9
+Şemsiye Evi	Beylikdüzü, Birlik Cd. No:28 Beysan Sanayi Sitesi	2868356	4099716	2	9
+Baklavacı Şemsettin	Seyhan Sk. E-5 Yan Yol No:13 Şirinevler Meydan Metro Durağı Karşısı, Bahçelievler	2884417	4099219	33	9
+Semet Ambalaj	35 14. Caddesi, Karaman	3331984	3720190		9
+Otel Sema	Öz Sk. No:1, Altındağ	3286321	3993420	4	4
+Semt Lokantası	Adnan Menderes Cd. NO:179/B, Adapazarı	3039009	4076006	1	9
+Sembol Börek	Kutlukent Blv. No:143/1, Tekkeköy	3642821	4123252	33	9
+Semazen Kafe	Turgay Ciner Cd, Hopa	4142820	4140261	2	9
+Bornova Semt Kahvesi	33/1. Sk. No:6/A, Bornova	2722326	3846837		4
+Sem-Et Izgara	Namazgah Cd. No:16, Yıldırım	2907078	4018036	1	9
+Semaver Cafe Hookah	Kennedy Cad. No:26, Fatih	2897821	4100222	2	9
+Semolina Kafe ve Restoran	Ressam Şeref Akdik Sokağı No:7, Kadıköy	2902566	4098556	1	9
+Sembol Ocakbaşı Çamlıca	Çamlıca Tepesi Sk. no:40, Üsküdar	2906977	4102941	1	9
+Sempre Ristorante İtaliano	ETİ GIDA SAN. ve TİC. A.Ş., Kızılcıklı Mahmut Pehlivan Caddesi No:11, Tepebaşı	3051342	3977828	1	9
+Sembol Ocakbaşı Ataşehir	Dudullu Cd. No:49/1, Ataşehir	2913756	4098652	1	9
+Sem usta restaurant	Madenli, Prof. Dr. İskender Sayek caddesi No:2/3 Madenli mah Hado, Arsuz	3598549	3647614	1	9
+Molla Semsettin Gurani Cami	Tirendaz Sk. 1/2, Fatih	2896033	4101628	8	9
+Dr. Semih Süreyya YAZICI	Abay Kunanbay Cd. No: 6 D:7, Çankaya	3286114	3990369	6	9
+Michelin - Semiz Otomotiv Euromaster	Camiikebir Mah. Turist Yolu Cad, Bursa	2931015	4048604	28	9
+Sempa Emlak ve Apart Evleri	Azerbeycan Cd. No: 80, Atakum	3626031	4133512	4	9
+İstek Private Semiha Şakir Okulları	Bağdat Cad. No:238/1, Kadıköy	2905725	4097251	10	9
+İstanbul Kadıköy Semih Şakir İlkokulu	Şair Arşi Cd. No:59, Kadıköy	2907404	4098977	10	9
+Pendik Devlet Hastanesi Kaynarca Semt Polikliniği	Kaynarca Mah., Aydınyolu Cad., Setur Sok., İbni Sina Cd. No:107, Pendik	2925331	4087337	5	9
+SemihVintage	Teşvikiye mahallesi, Ahmet Fetgeri Sok. Apt. 52/1, Şişli	2899431	4105001	33	9
+Semeni	Uluçınar Caddesi 189, Iğdır	4404800	3993968	1	9
+Sempati Cafe	14. Sk. 2 B, Edirne	2659651	4165731	2	4
+Şems Kafe	Ortakapı Cd. No:14, Edirne	2655114	4167570	2	9
+Club Sema	Eski Datça Yolu ÜZERİ NO:27, Marmaris	2826931	3685682	4	9
+Kebapçı Şemsi	Atatürk Blv. No:94/B, Konyaaltı	3064167	3687302	1	9
+Gold Semaver	Cahit Gündüz Cd. No:29, Fethiye	2912128	3663801	2	9
+Şırdancı Şemsi	Şht. Binbaşı Cengiz Toytunç Cd, Muratpaşa	3070783	3688871	1	9
+Şemikler Meydanı	Meydan Şemikler, Karşıyaka	2709416	3847074	32	9
+Sembol Cafe	Cumhuriyet Blv 26/A, Konak	2713014	3842088	1	9
+Foto Semih	538. Sk. No 2/A, Bornova	2721916	3846659		4
+Semir Auto	1509. Sokak 11, Efeler	2781788	3784450	27	9
+Evren Semizel	1. Sedir Sk, Osmangazi	2898641	4023055	6	9
+Baklavaci Şemsettin	Açıksu Cd. 227/B, Haliliye	3877235	3717612	33	9
+Baklavacı Şemsettin	Urfa yolu üzeri elma inşaat altı, Akçakale	3894821	3671466	33	9
+Sembol Pastanesi	Seyitnizam Caddesi 134, Zeytinburnu	2890419	4100397	33	9
+Semaver Kumpanya	Çevre Tiyatrosu Sk. No:5, Fatih	2893064	4100682		9
+Semerşah Turizm	Fevzipaşa Cd. No:325/1, Fatih	2893714	4102847		9
+Semazen Restaurant	Ticarethane Sokak 11, Fatih	2897624	4100863	1	9
+Semsipasa Orduevi	Şemsipaşa Orduevi, Üsküdar	2900888	4102495		9
+Semerkant Kitabevi	Süslü Saksı Sk. No:5, Beyoğlu	2898131	4103616	33	9
+Seminal Hotel	Şht. Muhtar Bey Cd. No:25, Beyoğlu	2898426	4103903	4	9
+Semt Ocakbaşı	Alaybeyi Sk No:18, Beşiktaş	2900392	4104389	3	9
+Semsan Hotel	Teşvikiye Mahallesi, Fulya Yokuşu Ferah Sokak No:16, Şişli	2899715	4105484	4	9
+Semiz Kuyumculuk	Demirciler Cd. No:1/48, Merkezefendi	2908469	3778484	33	9
+Semih Ayakkabi	Karatay	3249908	3787043	33	4
+Sem Collection	Kule Cd. No:3/A, Selçuklu	3249397	3788818	33	9
+Semiramis Köy	Can Vadisi Sok, Çukurova	3524207	3706318	4	9
+Sema Anaokulları	818. Cad. NO:2/4, Mamak	3292852	3989202	10	9
+Özcan Şemsiye	Narin Sk. No:17, Pendik	2926494	4089703	33	9
+Semak Makina	Aşık Veysel Sokak 1, Gebze	2943549	4083526		9
+Akaydin Semsiye	Tasdelen Market, Yazar Sokak 13, Çekmeköy	2921831	4102300	33	9
+Semerkand külliyesi	706. Sk. No:1, Keçiören	3282018	4001727	9	4
+Sembol Börek	19 Mayıs Gençlik Cd. No:2, Canik	3636671	4127197	33	9
+Semsan Pompa	Vali M. Erdoğan Cebeci Bulvarı 42, Tekkeköy	3643096	4123820		9
+Pastacı semih	Behzat bulvarı, Sarıkçı Sk. no:347/A, Tokat	3655574	4030210	33	9
+Sembol Center	Akkent Mah.134007 Nolu Sk. Oska Yağmur Sitesi C Blok No:6C/I, Şahinbey	3736391	3701633	17	9
+Sempati Türk Mutfağı	Uzun carsı gürsoy sokak no 11, Kaş	2964193	3619950	1	9
+Paçacı Şemsi Konyaaltı	Atatürk Bulvarı Öğretmen Evleri Mah. No:3 Utku Apartmanı 92/B, Konyaaltı	3064172	3687313	1	9
+Semiramis Beauty Studio	yaman, Boğaçay Cd. no: 56 apartmanı kat2 daire4, Konyaaltı	3061135	3685540	33	9
+Paçacı Şemsi Lara	Fener Cd. No:10, Muratpaşa	3076201	3684980	1	9
+Semazen Konya Mutfağı	İstiklal Cd. no:2, Kırklareli	2721904	4173265	1	9
+Narlıdere Semt Polikliniği	Mithatpaşa Cd, Narlıdere	2700704	3839424	5	9
+Kuyu Kokoreç Şemikler	6287. Sokak 10, Karşıyaka	2709381	3847654	3	9
+Gürmar Şemikler Mağazası	Ordu Blv No:194, Karşıyaka	2709796	3847227	17	9
+Dr. Sema Özden	Kültür Mahallesi, Plevne Blv. No:3 D:1, Konak	2714073	3843429		9
+Kamil Semizler İlkokulu	Göçmen Sk. No:71, Turgutlu	2769699	3849533	10	9
+Sem Erkek Kuaförü	Şht. Rüştü Ökeler Cd. No:7 D:4, Süleymanpaşa	2755272	4098555	33	9
+Semi Desert Coffee	Turunç Sk. no:2, Merkezefendi	2904876	3776521	2	9
+Sembol Istanbul Residence	Sembol Residence, Haramidere Yolu D:No:28, Esenyurt	2868114	4101603	4	9
+Cumhuriyet Semt Havuzu	Mesut Sokağı, Bahçelievler	2885380	4101878	24	9
+Kuaför Semih Dikkaş	Arpalık Sokak 42B, Çorlu	2779688	4115545	33	9
+Sempatik Pet Shop	Başarı Sokak 23/a, Bakırköy	2887372	4099255	33	9
+Semt Bayan Kuaforu	Eski Edirne Asf. No:155, Sultangazi	2886279	4110106	33	9
+Semih Haşhaş Kuyumculuk	Fevzipaşa Cd. No: 149, Fatih	2894490	4102208	33	9
+Dokuzkavaklar Semt Hastanesi	Pamukkale	2910277	3779155	5	4
+Sempati Hayvan Hastanesi	İskender Sk. No:12, Tepebaşı	3051069	3977694	33	9
+Şemsettin Karahisari İlkokulu	Turabi Cd. No:1, Afyonkarahisar	3054539	3875685	10	9
+DOSAB Semt Polikliniği	Ayazma Cd No:22, Osmangazi	2908030	4027011	5	9
+Şems-i Sivâsî Camii	Büyük Çamlıca, Üsküdar	2907600	4102779	8	9
+Bulgurlu Semt Konağı	Dere Sokak, Üsküdar	2908119	4101593	24	9
+Semazen Düğün Salonu	Alemdağ Caddesi 551, Ümraniye	2917018	4101825		9
+Amasya Semaver & Cafe	Amasya	3580287	4071004	2	4
+Sembol Hukuk Bürosu	Berk Sokak 10, İzmit	2993922	4076468		9
+Gaziantep Sempati Koleji	22024. Sokak, Cemil Alevli Cd. No:60, Şehitkamil	3734800	3708103	10	9
+Semra Alhan Akademi	Damlacık Sk, Yeşilyurt	3826859	3832482		9
+Şemdinli Devlet Hastanesi	Semdinli	4457238	3730743		4
+Şemsettin Onay Lisesi	dağlıca kavşagi, Yüksekova	4427029	3756738	10	9
+Şemsettin Fatma Çamoğlu Ortaokulu	Tuğsavul Cad. Yesari Asım Ersoy Sok. No:3, Çanakkale	2642009	4014856	10	9
+Amir Ates Semt Konagi	4980. Sk, Kepez	3066681	3693671	10	4
+Sem Hotels Pine Park	MERSİN ANTALYA KARAYOLU ÜZERİ YEŞİLOVACIK SİLİKE, Silifke	3361575	3618920	4	9
+Semiha Aydar Beauty Master	4. Cadde 22, Yenişehir	3459634	3678374	33	9
+Remax Sembol Gayrimenkul Danışmanlık	Mithatpaşa Cd. No:804/6-A, Konak	2709749	3840385		9
+Mahperi Bitez - Semtin Meyhanesi	Şah Cd. No:116/3, Bodrum	2737399	3702719	1	9
+Semih Haydaroglu Barber's Club	331. Sk. No:2 D:B, Buca	2715559	3839301	33	4
+Semt Garajı Bergama İzmir	Maltepe Mh. Malazgirt Sk.N:84N:8, İzmir	2718059	3911381	17	9
+Süleyman Taştekin Semt Polikliniği	Eşrefpaşa Cd. No:270, Konak	2712832	3840797	5	9
+Sur Yapı Semt Bahcekent	Orhan	2864184	4109151		9
+Semiz Et Kagithane Subesi	Sakarya Sokağı No:74, Kağıthane	2900033	4109394	1	9
+şems etliekmek ORHAN USTA	No:, Uzunyol Sk. No:3, Selçuklu	3247709	3788007	1	9
+Tophane Semavi Kahve Evi	Bazu Sk. No:4, Selçuklu	3249852	3789168	2	9
+Sema teyze Taşfırın Ömür	Merkez, İncili Sk. 23 /A, Odunpazarı	3046255	3974865	33	9
+Özel Sembol Sürücü Kursu	Merkez mah. Şehit ömer halis demir bulvarı Eski denizbank yeri Eskil	3341584	3838866	10	9
+Özel Sembol Sürücü Kursu	Merkez mah. Şehit ömer halis demir bulvarı Eski denizbank yeri Eskil	3341292	3839859	10	9
+Semiha Sakir High School	Eskibahçe Sk. No:35, Kartal	2917908	4091101	10	9
+Numune Hastanesi Semt Poliklinigi	Koçak Sk. No:4, Altındağ	3289542	3995749	5	9
+Öğretmen Semiha Yıldırım İlkokulu	Köroğlu Cd. No.1, Çekmeköy	2917714	4104138	10	9
+Kurnaköy Semiha Kıraç Ilkokulu	Pendik	2933373	4095676	10	4
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4456640	3730000	4	9
+Şemdinli Bağlar - Nehri Köyü	Şemdinli Bağlar-Nehri Köyü	4457405	3730400	4	9
+Ozel Metropol Semikler Tip Merkezi	Anadolu Cd. No:593, Karşıyaka	2709682	3847758	5	9
+TEGV Semiha Şakir Öğrenim Birimi	KÖPRÜBAŞI CAD, Ergenekon Sk. NO: 5/A, Kartal	2916673	4090289		9
+Sem-Mak İnşaat & Yapı Malzemeleri	Bolu	3162933	4073643		4
+Semosan Mobilya Insaat Mimarlik Tasimacilik	Ramazan Yıldırım Caddesi 28/A, Dulkadiroğlu	3698887	3754187	33	9
+Eğitim Araştırma Hastanesi Uncalı Semt Polikliniği	Mahallesi, 1419. Sk. No:2, Konyaaltı	3062646	3689264	5	9
+Manisa Devlet Hastanesi Muradiye Semt Poliklinigi	İstasyon Caddesi 153, Yunusemre	2733182	3865435	6	9
+Konak Belediyesi Saadet Mirci Semt Merkezi	843. Sk. No:50, Konak	2713304	3841449		4
+Semih Makina Sanayi Takim Tezgahlari Ticareti	48/D, 637. Sk, Nilüfer	2893426	4020833		4
+Haydarpaşa Yeldeğirmeni Semt Polikliniği Ek Bina	Reşitefendi Sok. 57a, Kadıköy	2902885	4099294	5	9
+Pendik Devlet Hastanesi Kurtkoy Semt Poliklinigi	Millet Cd. No:28, Pendik	2930740	4092525	5	9
+Haseki Eğitim Ve Araştırma Hastanesi Fatih Semt Polikliniği	Fevzipaşa Cd. No:96, Fatih	2894444	4102269	5	9
+Yoncalı Fizik Tedavi ve Rehabilitasyon Merkezi Semt Polikliniği	Ziya Örnek Sk. No:2, Kütahya	2999007	3941965	5	9
+Alanya Ağız ve Diş Sağlığı Merkezi - Türkler Semt Polikliniği	Turek Caddesi 8, Alanya	3181369	3660039	6	9
+Gaziosmanpaşa Eğitim ve Araştırma Hastanesi Aliya İzzetbegoviç Semt Polikliniği	Salih Paşa Cd No:52, Gaziosmanpaşa	2891170	4105640	5	9
+Semerkand	Aşağı Cd. No:3, Bucak	3058847	3745573	33	9
+Semendel	Okul Sokak 4/1A, Güngören	2887336	4101038	33	9
+Sempeak	Sırma Perde Sk. No:25, Üsküdar	2904117	4101783		9
+Semapen	1260. Sokak 58-60, Sultangazi	2891140	4109646		9
+Sementa	Kocasinan	3549646	3872710	33	4
+Sempaşparkeyapi	Sarıçam Caddesi 4A, Altındağ	3289722	3996131	33	9
+Semihuyarkuafor	Özgül 1Apt, Şeyh Şamil Cd. D:48/8, Kartal	2921366	4092958	33	9
+Semsiyeli Sokak	Sarraflar Caddesi, Yozgat	3480757	3982202	2	9
+Hotel Sema	Patara, Kaş	2931843	3626967	4	9
+Salon Semra	Didem eczanesi yanı, Alata mahallesi Hacı Ömer var caddesi 14/A Güney, Erdemli	3431468	3660751	33	9
+Şemikler İlkokulu	6487. Sk. No:2, Karşıyaka	2709127	3847271	10	4
+Semerkant Cafe	Merkez, Pirinç Han No:21, Osmangazi	2906037	4018571	2	9
+Semerkant Cafe	PO, Yeni Mahalle Gazi Caddesi Zırhlıoğlu İş Merkezi, Kat 1, Elazığ	3921942	3867512	2	9
+Sembol Jewelry	İnönü Caddesi 37, Osmangazi	2906881	4018460	33	9
+Sema Kırtasiye	Prof. Dr. Necmettin Erbakan Cd 9/B, Başakşehir	2878876	4110070	33	9
+Sema Eczanesi	Sarıyer Deresi Sk. 11/A	2905688	4116875	7	9
+Sema Eczanesi	652. Sk. No:6A, Atakum	3628598	4131960	7	4
+Baklavacı Şemsettin	Harran	3901757	3686234	2	4
+Baklavacı Şemsettin	Gazi Cd. No:37 D:29, Elazığ	3921917	3867503	33	9
+Semavi Organizasyon	Mandıracı Cd. No:1/B, Çorlu	2779978	4115846		9
+Mocamp - Semizkum	semizkumlar mahallesi tunçlu sokak, Silivri	2816106	4107220		9
+Şems Yoga	Eren Sk. Delta Apt No.8 Daire 1, Beşiktaş	2900815	4105469		9
+Semus Restaurant	Şht. Mustafa Gürcan Cd. NO:127, Döşemealtı	3062726	3701681	1	9
+Sempatisac Tasarim	Zübeyde Hanım Cd. No:32, Pamukkale	2909676	3776364	33	9
+Sema Hotel	Melikşah, Korgeneral Cemal Engin Hava Lojmanları No:2, Meram	3247318	3786967	4	9
+Şems-i Tebrizi	Şems Caddesi 14, Karatay	3249789	3787364	8	9
+Semazen Etliekmek	İstiklal Caddesi 12, Çumra	3277954	3757272	1	9
+Sem Cafe	Konur Sok. No:15/A, Çankaya	3285648	3991841	2	9
+Semah MÜZİK	Talatpaşa Bulvarı 136F, Altındağ	3292202	3991058		9
+Coşkun Semaver	3. Ergin Sokak 9, Yıldırım	2914479	4019157	1	9
+Sempatika Veteriner	Yıldız Cd. No:19, Gebze	2943007	4079586	33	9
+Caffè Semplice	Tüccar Katibi Sk. No:6/A, Kadıköy	2908225	4096281	2	9
+Sem-Mak	Çelebi Sk. No:80, Bolu	3164898	4076188		9
+Semizoğlu Grup	Malatya Elazığ Yolu	3847104	3833200	1	9
+Semih Bilgisayar	Komando Cd. No:112, Batman	4111995	3788658		9
+Semaverci BABA	Semaverci Baba	3852439	3992622	2	9
+Semira OTEL	Nur Sokak 1, İpekyolu	4339238	3850098	4	9
+Semiramis Urla Guesthouse	2110. Sk. No:19, Urla	2676522	3836187	4	4
+Küçük yer semali	Zafer Sk. No:10, Ayvalık	2665806	3933222	1	9
+SEMİZ Balık Evi	konyaalti Bulvarı	3061307	3685433	1	9
+Özel Şemikler Anaokulu	6275. Sk. No:68/A, Karşıyaka	2709326	3847459	10	4
+Izban Semikler Istasyonu	1671. Sokak 458, Karşıyaka	2709016	3847491		9
+Şemikler Merkez CAMİİ	1671. Sokak 407, Karşıyaka	2709375	3847040	8	9
+Şemikler Anadolu Lisesi	Erdoğan Akkaya Sk. No:83, Karşıyaka	2709631	3847189	10	9
+Sema Surucu Kursu	Karşıyaka	2711439	3845885	10	4
+Semra Davet OrganİZasyon	1. Tahtakale Caddesi 51, Tire	2773655	3808678		9
+Sembol Ocakbaşı Florya	Ofis, Şenlikköy Mah. Eski Halkalı Cad, Florya Cd. No:3/14, 34153, Bakırköy	2879721	4098737	1	9
+Berber Semih ve Sabri	Ülkü Sk. no2-b, Lüleburgaz	2735188	4140517	33	9
+Semsettin Sami Ortaokulu	101. Sk No:97, Zeytinburnu	2890727	4100181	10	4
+Kadımehmet Semt Konagı	Bahriye Hastanesi Arka Sokak 4, Beyoğlu	2896376	4103386	4	9
+Tepebaşı Semt Polikliniği	Meşrutiyet Cd. No: 73, Beyoğlu	2897476	4103139	5	9
+Topçular Semt Polikliniği	Abdi İpekçi Cd. No:197, Bayrampaşa	2891363	4104774	5	9
+Semt kahvaltıcısı & Cafe	Sinanpaşa Mahallesi, Ihlamurdere Caddesi, Çelebi Oğlu Sk. No 22, Beşiktaş	2900283	4104373	2	9
+Sembol Ocakbaşı Bosphorus	Küçüksu Cd. No:8/2, Beykoz	2906645	4108090	1	9
+Karatay semt polikiliniği	Piri Esat Cd. No:16, Karatay	3250385	3786683	5	9
+Sokullu Semt Evi	İlke Sk. No: 10/A, Çankaya	3283810	3988230		9
+Sema Yazar Ortaokulu	Cevizli Siteleri Küme Evleri No:16, Melikgazi	3540000	3873624	10	9
+Ramazan Şemseddin Camii	Altındağ	3286380	3993808	8	4
+Semah Müzik Showroom	Çankaya	3287171	3993380	33	4
+Semih Group Gayrimenkul	Mescit Yolu Sk. 2/A, Yenişehir	2964898	4026349		9
+Pendik Semt Pazarı	Doğu Mah, Pendik	2924531	4087422	1	9
+Semerkand Konutlari 2	Ziya Sk. No:7, Sancaktepe	2923624	4098200	4	9
+Semt Kocaeli Sitesi	Çayırköy Mah. Korukent Cad. No:18, İzmit	3000331	4080497		9
+Semih Kebap ve Restorant	Şifa Mahallesi, Şifa Cd, Sivas	3703828	3974223	1	9
+Şemsi Sivasi Kütüphanesi	36-Tekel Sk No:1, Sivas	3701186	3974628	26	9
+Altinşehir Semt pazarı	Altınşehir Mahallesi, Adıyaman	3826762	3775960	17	9
+Küplüce - Şemka Köyü	küplüce köyü, Mardin	4028585	3706239	24	9
+Şems Inn Hotel	gökyurt sokak No:37, Artuklu	4074435	3731376	4	9
+Sema Doğan Parkı	Gümüşhane	3952009	4042793	20	4
+Sempati BAY VE BAYAN Kuaförü	6491. Sokak 21, Kepez	3072089	3692709	33	9
+Şemsa Pozcu Kültür Evi	Gazi Mustafa Kemal Blv. No:381, Yenişehir	3459417	3678266		9
+Bahar Semiha Acar İlkokulu	3. Tunç Sk. No:19, Osmangazi	2906488	4020287	10	9
+Zeytinburnu Semiha Sakir Huzurevi	6 İMAM HATİP YOLU SK KAZLIÇEŞME MH, Zeytinburnu	2891696	4100309	28	9
+Haci Semiha Kulakli Anaokulu	3106. Sk. No:9, Pamukkale	2914234	3772963	10	4
+Sema Çevik Kuaför Salonu	Şehit Levent Önbaş Sok No/9, Odunpazarı	3051205	3977477	33	9
+Oval Çarşı Terzi Semra	oval çarşı giriş kat, Selçuklu	3252634	3800959		9
+Esma & Sema Güzellik Salonu	3158. Cadde 41, Çankaya	3265309	3986625	33	9
+100. Yıl Semt Pazarı	85183. Sk. 20/A, Çukurova	3524887	3704772	33	4
+Şehit Semih Turgut Ortaokulu	Nevşehir	3473492	3863956	10	4
+Semiha Yücel Akdeğirmen Ortaokulu	80017. Sk. No:1, Çukurova	3531711	3702972	10	4
+Semiha Kibar Uygulama Oteli	Edebali Cd. No:3, Tuzla	2929671	4085817	4	9
+Semazen Dugun Salonu Sultanbeyli	Fatih Bulvarı 51, Sultanbeyli	2925411	4096873		9
+Oto Semih Yedek Parca	E5 Karayolu Üzeri, Kozluk Cd. No:28, Erenler	3043763	4074087	33	9
+Semra Ülker Güzellik Salonu	Feridun Özbay Cd. EKŞİLER İŞ HANI No:23 kat 2, İzmit	2992605	4076453	33	9
+Sembol Borek Atakent Subesi	Ali Gaffar Okkan Caddesi 7B, Atakum	3624775	4134461	1	9
+Sara Hatun Semt Poliklinigi	Kutu Sokak 4, Elazığ	3920499	3866917	6	9
+Şemdinli Kayalar-Katüne Köyü	Şemdinli Kayalar Köyü	4467094	3732298	4	9
+Mevlana Semaz Kebap Salonu	İpekyolu	4339058	3849899	1	4
+Şemdinli Yaylapınar-Salaran Köyü	Şemdinli Yaylapınar Köyü	4444928	3723855	4	9
+Zehra Semahat Erişen İlköğretim Okulu	1847/17. Sk. No:10, Bayraklı	2711939	3847780	10	4
+Dikili Semih Tinay Anadolu Lisesi	108. Sk. NO:10, Dikili	2689422	3906562	10	4
+Sempati Özel Eğitim ve Rehabilitasyon Merkezi	Emek Mah. Profesör Doktor Şadan Gökovalı Cad. No: 49 D: 1, KYK, Milas	2776673	3729045	10	9
+Doganbey Semiha Acar Ilkogretim Okulu	9, 3. Hamam Sk, Osmangazi	2905812	4017899	10	9
+Tarihi Semazen Fırın Kebabı Ve Etliekmek	Selimiye Caddesi 14, Karatay	3250153	3787083	1	9
+Tarihi Semazen Fırın Kebabı Ve Etliekmek	Selimiye Caddesi 14, Karatay	3250365	3786976	1	9
+Şems-i Tebrizi İmam Hatip Ortaokulu	Esenler Mahallesi Rıfat Ilgaz Caddesi, Sedir Sk. No:28, Pendik	2927548	4088166	10	9
+Op. Dr. Semih Gök Kliniği	9 4 Kılıçoğlu Ap 451, Bağdat Cad, Kadıköy	2908350	4095907		9
+ASO-SEM Sürekli Eğitim Merkezi	ASO 1. Organized Industrial Zone, 239/2. Sk. No:7, Sincan	3255716	3997249	10	9
+Sembol Çelik Para Kasaları Depo	Sanayi Mah. 60038, 60011. Cd. No:65, Şehitkamil	3743676	3707164	33	9
+Eskişehir Devlet Hastanesi Emek Semt Polikliniği	Ertaş Caddesi 60A, Odunpazarı	3055751	3975785	5	9
+Sincan Ali Semerkandi Imam Hatip Ortaokulu	No:, 120. Sk. No:6, Sincan	3256455	3994795	9	4
+SEMAH Kagit Rulo Sanayi ve Ticaret Limited Sirketi	Kumbaracı Yokuşu Sok. No:4/A, Beyoğlu	2897844	4102716	33	9
+Okmeydanı Egitim Ve Arastırma Hastanesi Gulbahar Semt Poliklinigi	Galata Deresi Caddesi 45, Şişli	2899605	4107631	5	9
+Sem Sürücü Kursu - Sakarya Serdivan Sürücü Kursu	2. Cd. No:5-A, Serdivan	3036178	4077143	10	4
+Özel Şemikler Kar Beyazı Ağız ve Diş Sağlığı Polikliniği	Ordu Blv No:159/C, Karşıyaka	2709828	3847165	6	9
+SBÜ Kocaeli Derince Eğitim ve Araştırma Hastanesi Hereke Semt Polikliniği	Hereke Cumhuriyet Cd. No:13, Körfez	2961425	4078410		9
+Şemsiyecim	Süleymanpaşa	2748440	4097423	3	3
+Sempaşparkeyapi	Sarıçam Caddesi 4A, Altındağ	3289248	3995979	33	9
+Sema Kuaför	Çanakkale	2640591	4014674	33	3
+Sema Kuafor	Cemal Gürsel Cd. No:518, Karşıyaka	2709963	3845641	33	9
+Kuaför Semiha	Enez Cd. No:60, İpsala	2638249	4092006	33	9
+Semih Otomotiv	3. Sanayi Sitesi 38 Sokak No.4, Merkezefendi	2909266	3779707	33	9
+Sema OPTİK	Konaklı mahallesi İstiklal caddesi No:2/B, Alanya	3188674	3658057	6	9
+Sema Beauty	Kemal Reis Caddesi 9/5E, Gaziemir	2713291	3832355	33	9
+Sembol Cafe	Kültür Sk, Yozgat	3480981	3982252	2	9
+Semali Saat	856. Sk. No:45, Konak	2713174	3841954	33	3
+Sems Burger	Nergiz Sk. 3/1, Ula	2832531	3705177	3	9
+Sembol Emlak	Turan Cd. no 51, Salihli	2813620	3848432		9
+Semerkand Line	Barış Mah Enver Adakan Cad, Peyami Safa Sokağı, Beylikdüzü	2865035	4100642	4	9
+Baklavaci Semsettin	Fırat Blv, Kayapınar	4016398	3793305	33	9
+Sem Plastik	Atatürk Blv. No:5, Silivri	2821333	4108694		9
+Atölye Semih	Topkapı Karakolu Sk. No:8-10, Fatih	2892657	4101677		9
+Semerşah Turizm	Eyüp Sultan Mahallesi Esma Sokak No:3 C Blok Kat: 1, Sancaktepe	2922629	4098609		9
+Semoti Cafe	Baki Dede Sk. 2 A, Fatih	2895069	4102959	2	9
+Semercioğlu Gıda	4248 Sokak No:30, Döşemealtı	3062983	3701201		9
+Sembol Elektronik	Aziziye Mahallesi Mimar Sinan Sokak, Karatay	3250269	3786820	33	9
+Sema Temizlik	Yeşil Yol Cd. No:46, Afyonkarahisar	3054556	3875396	33	9
+SEM Music	Bayındır-2 Sk. No:53, Çankaya	3285886	3991895	33	9
+Şemsi'n Yeri	673. Sokak 2D, Çankaya	3285994	3987101	1	9
+Medipol SEM	Ekinciler Caddesi 19, Beykoz	2909192	4109100	11	9
+Sema Cami	Osmancık	3484335	4097070	8	3
+Semt i Dortyol	Yenidoğan Mah, Terme	3697094	4119959		9
+Sema Elektronik	İskele Cd. no:32/A, Ortahisar	3973390	4100561	33	9
+Sembol Çay	Sahil Dolgu Alanı, Çar Bardağı Yanı, Rize	4051835	4102882	1	9
+Nacaroğlu Semaver	Suvaroğlu Cd No:1, İpekyolu	4337751	3850118	2	9
+Semih and Orhan Kuaför	11500. Sk No:59 D:1, 35930, Çeşme	2636746	3829121	33	3
+SEMİRA Erkek Kuaförü	Pınar Cd. No:31, Muratpaşa	3067335	3689926	33	9
+SMMM Sema Gurcan	Karşıyaka Mh, Yıldırım Beyazıt Cd. Şirin Sit A Blok No:62 Kat :2, Kepez	3069440	3691803		9
+Sempati Veteriner Kliniği	1476. Sokak 9, Muratpaşa	3073334	3686891	33	9
+Semu Coffee and More	188. Sk. No:1/2A, Yatağan	2813941	3733904	2	3
+Sema kuaför salonu	Paşakent Mah, Bandırma	2795254	4034077		9
+Sempilates Training Studio	Barış Mah. Sümer Sok. Işığıgür Sit. C Blok No.12/A, Nilüfer	2897388	4021433		9
+Semerkand Line Avm	Enver Adakan Cad Peyami Safa Sok, Beylikdüzü	2865123	4100593	19	9
+Sema teknik servis	Menekşe Sk. No: 8A, Avcılar	2871804	4097945	33	9
+Semiha Sultan Cafe	Uygar Sk. No:12/A, Avcılar	2873223	4098307	2	9
+Dr. Gökhan Semerci	Polat Tower Basın Ekspres, Taşocağı Yolu Cad. No:1, Bağcılar	2881132	4104642	6	9
+Sempati Et Lokantası	Hürriyet Mh Mahmutbey CD.Tamirhane Durağı No:3/A, Bağcılar	2883774	4102388	1	9
+KÜÇÜKÇEkmece Semt PolİKlİNİĞİ	Hakan Caddesi 44, Küçükçekmece	2879731	4102626		9
+Semerkand Esenler Temsilcilik	Karaosmanoğlu Caddesi 10, Esenler	2886744	4106171	10	9
+Şem'i Molla Camii	Cerrahpaşa Cd. No:45, Fatih	2894613	4100829	8	9
+Ahenk Semai Kahvesi	EMLK.KREDİ ÇAR, Mimarsinan Mahallesi HAKİMİYETİ MİLLİYE CAD, Otopark, Üsküdar	2901635	4102290	2	9
+Semaş Sürücü Kursu	Altunizade, Altunizade Mah. Okul Sok. Altunizade Sitesi, No:1 C Blok, Üsküdar	2904847	4101916	10	9
+Aynalıkavak Semt Konagı	Ahmet Turan Sokak 3, Beyoğlu	2895577	4103915		9
+Sembol Pasta Cafe	İnönü Caddesi 100A, Esenler	2887278	4103865	2	9
+GÖLhİSar Semerkand CÂMİİ	Leylak Sk. No:14, Gölhisar	2951547	3714888	9	9
+Semih Sigorta ve Emeklilik	Melikşah, Hocafakıh Cd. No: 51/A, Meram	3246737	3787221		9
+Ilhanli Semt Pazari	Aydınlık Cd. No:59, Niğde	3469480	3796673	33	9
+Semiha İsen Ortaokulu	Polatlı Kavşağı No:1, Sincan	3258690	3996283	10	9
+Yapracık Semt Pazarı	Evliya Çelebi Caddesi, Etimesgut	3255239	3984312	19	9
+Semiha kıraç ortaokulu	tepeören, Tuzla	2938964	4090965	10	9
+Şemay Bayan Kuaförü	Kavak Cd. No:17, Gebze	2944077	4080581	33	9
+Sembol Et Restoran	Kartal Cd. No:6	2922481	4091836	1	9
+Semazen Düğün Sarayı	Çayır Önü Durağı, Ümraniye	2914777	4101588		9
+Sema Bozkır Kindergarten	Ataman Sk, Çekmeköy	2917534	4103702	10	9
+Semerkand Şirketler Grubu	Sancaktepe	2922671	4098589		3
+Semiha Şakir İlkokulu	Yeşilköy Mh. Bolu Düzce Yolu Pk:14030 Merkez/bolu	3144199	4072321	10	9
+Semih Kuyumculuk Hatay	Eylül Dondurma Bitişiği Semih Kuyumculuk, Harbiye yolu, Atatürk Cd., Defne	3614238	3617168	33	9
+Sembol Ciger Urfa	Vezir Sokak 14, Eyyübiye	3879119	3715468	1	9
+Şemdinli Altınsu - Şapatan	Şemdinli Altınsu - Şapatan	4451893	3734569	32	9
+Şemdinli Öğretmenler Evi	Ali Fuat Güven Caddesi 17, Şemdinli	4457403	3730357	4	9
+Mai S’ema Boutique Alaçatı	Arpa Hacımemiş, 12012. Sokak 37A, Çeşme	2637328	3828203	4	9
+Semt Karadeniz Balık Evi	Lara Cd. No:1, Muratpaşa	3071689	3687319	1	9
+Semt Luna Beach Hotel	alanya	3186067	3659056	4	3
+Nazmiye Esen Semt Poliklinigi	Hasan Güven Cd No:21, Gaziemir	2712512	3832158	6	9
+Prof. Dr. Sema Aydoğdu	Plevne cad Zuhal Yorgancıoğlu sok no:8 Çiçek, Apt D:1, Konak	2714206	3843144	6	9
+Op. Dr. Semih Hiziroglu	Dr. Mustafa Enver Bey Cd. 37-1, Konak	2714691	3843099	6	9
+Sembol Pide Kebap çorba	Mithatpaşa Cd. No:61-A, Konak	2712193	3841169	1	9
+Semerkand AYDIN İl Temsilciliği	1401 SOKAK, Efeler	2782295	3784430	33	9
+Necdet Semker Ilkogretim Okulu	Sağlık Sk. No:5, Avcılar	2872805	4105788	10	9
+Zahide Ozay Semt Konagı	İnönü Mahallesi Hakan Caddesi Barış Sokak, Küçükçekmece	2877624	4105406		9
+Semerline Kennel Köpek Çiftliği	İdeal Çıkmazı Sok No:15/d, Çatalca	2850127	4122239	33	9
+SEM Etiket & Barkod & Matbaa	Taşlık Sk. NO:12, Güngören	2887607	4101448		9
+Mustafa, Semih, and Soner Hairdresser	Acıbadem Mah. Acıbadem Cad. No:45 D:1/2, Kadıköy	2903616	4099714	33	9
+Şemsipaşa Askeri Gazino İstikam	Üsküdar	2900909	4102493		3
+Baba Haydar Semerkandi Türbesi	Balcı Ykş No:66, Eyüpsultan	2893357	4104251		9
+Pamukkale Belediyesi Semt Polikliniği	2049/5. Sk. 16b, Pamukkale	2910291	3779153	5	3
+Şems Turizm Seyahat Acentası	Fatih Çarşisı, Mevlana Cd. No : 51 D:102, Karatay	3250054	3787177		9
+Semih Pullukçu Saç Atölyesi	Vali Ali Fuat Güven Blv No:62, Odunpazarı	3050051	3976510	33	9
+Semircan Erdinc Erkek Kuaforu	64016. Sk. No:21, Seyhan	3531613	3700152	33	3
+Mavi Bulvar Semt Pazarı	Mavi BLV. Karaafat Cad, Seyhan	3530648	3702839	33	9
+Mahfesığmaz Kapalı Semt Pazarı	Çukurova	3530333	3704082	33	3
+TKP Esat Semt Evi	Yaprak Sokaği 13/A, Çankaya	3286392	3991097		9
+Semih Ertürk Hair Designer	Gökçe Sokak 13, Adapazarı	3039099	4077551	33	9
+Esentepe Semaver Çay Evi	Gerede Esentepe	3221869	4078685	2	9
+Ibrahimli Osmangazi Semt Parkı	İbrahimli Yolu Caddesi 11, Şehitkamil	3732984	3706839	24	9
+Trabzon Semerkand İletişim Merkezi	tabakhane sokak, Ortahisar	3971875	4100644	11	9
+Konak Belediyesi Hatay Semt Merkezi	242. Sk. 31 A, Konak	2710982	3840393		3
+SEMİH Sakaroğlu Saç Tasarım & Güzellik	1478. Sk. 13C, Didim	2727114	3736344	33	3
+Ziraat Bankası Şemikler/İzmir Şubesi	Şemikler Mahallesi Anadolu Caddesi No: 545 A / 1 35560 Karşıyaka İzmir	2710142	3847602	12	9
+Sema Yapı - NG Kütahya Seramik	Güzelce Mahallesi Aydınlar Caddesi Bizimevler Sitesi Güzelce, Büyükçekmece	2851201	4100669	33	9
+Atlıhanpark Otel Toplantı & Seminer Hill	Turgut Özal Bulvarı 155, Batman	4112869	3788854	4	9
+Şemdinli Kemerli-Tarihi Taş Köprü	Şemdinli,Güzelkaya Mezrası	4457242	3730156		9
+Ziraat Bankası Şemdinli/Hakkari Şubesi	Moda Mahallesi Cumhuriyet Caddesi No: 113 / A 30800 Şemdinli Hakkari	4457372	3730426	12	9
+Karsıyaka Devlet Hastanesi Semt 2 Poliklinigi	Kilise Sk, Karşıyaka	2710499	3847451	5	9
+Bağcılar Belediyesi Yıldıztepe Mahallesi Semt Havuzu	472. Sk. No:64, Bağcılar	2885557	4102629	24	3
+Semra Kozan El ve Ayak Bakım Salonu	Bakırköy	2887695	4097955	33	3
+Sema Eren Serbest Muhasebeci Mali Müşavir	Fahrettin Kerim Gökay Cd Yonca Apt No:259 Kat:3 Daire:8, Kadıköy	2907254	4098095		9
+Avukat Sema Kadir - Seka Hukuk Bürosu	İzmir-1 Cd. No:11-8, Çankaya	3285282	3992421		9
+Şems-i Tebrizi Kız Anadolu İmam Hatip Lisesi	Aslan Sk. No:2, Selçuklu	3245019	3790174	10	9
+KYK Konya Şems-i Tebrizi Kız Öğrenci Yurdu	Selçuklu	3250883	3801375	4	3
+Tegv Semahat - Dr. Nusret Arsel Egitim Parkı	Şehit Hikmet Özer Caddesi 45, Etimesgut	3265961	3994132	10	9
+Toki Seyitnizam Sehit Semih Balaban Imam Hatip Ortaokulu	Seyitnizam Cd. No:63, Zeytinburnu	2891223	4100488	10	9
+Sementa	6 Sok No:23, Çankaya	3281496	3989160	33	9
+Sema	Sarıoğlan Mah Fen işleri karşısı -BOZKIR	3255045	3721510	3	9
+Sema Market	Antalya	3176522	3688427	18	3
+Sema OPTİK	Konaklı mahallesi İstiklal caddesi No:2/B, Alanya	3188340	3658918	6	9
+Şemikler Çetmen	6418. Sk. No:99, Karşıyaka	2709153	3846778	33	3
+Semt Birahanesi	Cemal Gürsel Cd. 522/A, Karşıyaka	2709647	3845793		9
+Semih Kuaför	No:, İzmir Cd. No:13, Sincan	3258150	3998971	33	9
+Semerci Otomotiv	Albayrak Cd. No:82, Söke	2740573	3774677	33	9
+Güllük Semiramis	Milas,Güllük/Semiramis	2759793	3723900	31	9
+Güllük Semiramis	Milas,Güllük/Semiramis	2759959	3724098	31	9
+Semedan Otel	Banyolar Cd. No:28, Gönen	2765082	4011128	4	9
+Sema Kırtasiye	2. Bey Sk. No:8, Osmangazi	2907167	4020861	33	9
+Sembol Gayrimenkul	Fener Kalamış Caddesi, Bilgili Sk. Can Apt No:6/4, Kadıköy	2904138	4097493		9
+Baklavaci Semsettin	Kırım Cd. 10E, Tepebaşı	3051819	3977956	33	9
+Semt büfe	Ankara Cd. 39/b, Adapazarı	3040371	4077898	1	9
+Semt Kuzguncuk	Semt Kuzguncuk, İcadiye Caddesi 20/A, Üsküdar	2902995	4103571	2	9
+SEM OSGB	Fetih Mahallesi Hicazkar Sokak No:31-35/b, Ataşehir	2907480	4099811		9
+Semt Mektebi	Darülaceze Yolu Cd. No:82-A, Şişli	2897475	4105282	10	9
+Şekil Şemal	Darülaceze Cd, Şişli	2898199	4106337	33	9
+Ayazağa Semerkand	Mustafa Kemal Atatürk Cd No:41, Sarıyer	2899781	4111424		9
+Semendar TurİZm	940. Sokak 3, Keçiören	3277942	3978742		9
+Sembolkent Başiskele	Millet Cd. No:126, Başiskele	2993403	4070231	4	9
+Semiz Kasap	353. Sk. No:1, Düzce	3116043	4083880	33	3
+Ardesen Semerkand	İnönü Caddesi 6, Ardeşen	4098875	4119114	33	9
+Sempati Apart Hotel	Altın Sk. No:21, Alanya	3201862	3654452	4	9
+Semen Ayakkabı Escom	Merkez Mahallesi Alparslan Türkeş Bulvari No:214, Mersin	3430843	3660492	33	9
+Sembol Kurs Merkezi	34318. Sokak 8A, Mezitli	3454490	3674653	10	9
+Semiz Yapı Market	1. Cadde 35, Efeler	2730944	3711626	33	9
+Semerkand Line Esenkent	Cemalpaşa Cad. No:5, Esenyurt	2867230	4105552	4	9
+Güvercintepe Semt Polikliniği	"Fatih Cad, Altınşehir T. Mah Lisesi Yanı", Başakşehir	2874810	4107357	5	9
+Semahat Akıncı Muayenehanesi	Fatih	2893769	4100901	6	3
+Karagümrük Semt Pazarı	Fatih	2893875	4102578	33	3
+Üsküdar Şemsipaşa Meydanı	"İstanbul Üsküdar Lisesi, Barışık Sokak 18"	2902502	4102456		9
+Zeytinköy Sema Eczanesi	Vatan Cd No:63/B, Pamukkale	2912234	3774131	7	9
+Karaağaç Semt Pazarı	Karaağaç Mah, Isparta	3056553	3776801	33	9
+Sempati Art Mobilya	Gürhanlar Sk. No:9 D:O, Karatay	3254470	3790518	33	9
+Karşıyaka Semt Pazarı	153, Afyonkarahisar	3054336	3877827	19	3
+Hotel Şems Nevşehir	Atatürk Blv. No:27, Nevşehir	3471310	3862427	4	9
+Sema Balo Salonu	Afet Evleri Cad, 2262. Sk, Yüreğir	3536672	3699546		9
+Güzelyalı Semt Pazarı	Kenan Evren BLV, Çukurova	3529566	3704948	33	9
+Kayseri Semt Konagı	Ziya Gökalp, Kocasinan	3543879	3874315		9
+Park Sema Evleri	Sultan Fatih Cd. No:37, Mamak	3293087	3989464	32	9
+Salon Semazen Samandıra	Abdurrahmangazi mahallesi osmangazi caddesi, Özyurt Sk. no:1, Sancaktepe	2922233	4099377		9
+Yüksektepe Semt Polikliniği	Özlem Cd, Keçiören	3280975	3999425		9
+Semah Ev Tekstil	Ekin Cd. No:7, Çorum	3495831	4054070	33	9
+Karaköprü Semt Pazarı	Kazancı Bedih Parkı Karşısı, Karaköprü	3879602	3719373	17	9
+EspİYe Semt Market	Bülent Ecevit Cd. NO:21, Espiye	3871046	4094548	17	9
+Bolaman Akise Semti	bolaman mahallesi, Fatsa	3759687	4103065		9
+SEMA pastane & cafe	ataturk cad.is bankasi alti.merkez /Ardahan	4270216	4111316	33	9
+Çanakkale Sempati Veteriner Kliniği	İnönü Cd. NO:59/A, Çanakkale	2640940	4015209	33	9
+Uzman Diyetisyen Semiye Tosunkaya	Terzialiler Mah. Sakarya Sok. A Blok 1B, No: 18 (Arçelik-Beko Servisi, Ortaca	2876464	3683443	6	9
+Sema Yazar Mahallesi Polikliniği	2205. Sk, Muratpaşa	3071992	3691381	5	3
+Osman Gazi Semt Konağı	Sütçüler Cad, Kepez	3071835	3693629	21	9
+Ahmet Şemsi Paşa Cami	Efeler	2784516	3784218	8	3
+AMBARLI SEMT PAZARI-AVCIL	Ambarlı Mah. Naim Süleymanoğlu Sok. No: 8 Avcılar Belediyesi Önü, İSTANBUL	2871197	4097893	13	9
+Uzm. DR Semra Şamilgil	İncirli Cad. No: 36 Flat: 22, Bakırköy	2887212	4098552		9
+Sempati Canaykin Is Merkezi	Ağa Çeşmesi Sk. No:23, Fatih	2895946	4100872		9
+Semih Erden Spor Salonu	50. Yıl Cd No:85, Bayrampaşa	2889542	4105700	24	9

@@ -1,0 +1,401 @@
+#2_100_5 2_99_6 2_100_6 2_101_3 2_101_2 2_102_2 2_100_4 2_100_3 2_101_4 2_101_5 2_102_6 2_103_1 2_102_4 2_104_1 2_102_1 2_103_2 2_102_3 2_102_5 2_103_3 2_103_5 2_103_4 2_110_1 2_111_1 2_111_2 2_112_2 2_113_3 2_109_1 2_113_4 2_115_5 2_116_5 2_114_4 2_115_4 2_116_6 2_117_4 2_118_4 2_118_5 2_117_5 2_117_6 2_101_6 2_114_1
+Shell	315 Genting, Balik Pulau	10023272	534867	14	9
+Shell	Jalan Shaik Madar Bandar Baru, Air Hitam	10029117	540131	14	9
+Shell	12 Angsana Farlim Road, Air Hitam	10028437	538823	14	9
+Shell	Jalan Shaik Madar Bandar Baru, Air Hitam	10028743	540473	14	9
+Shell	Lot 139 No 8 Jln Paya Terubong, Air Hitam	10027473	538485	14	9
+Shell	Lot 1626 Mk 12 Jln Sg Nibong, Bayan Lepas	10029652	533427	14	9
+Shell	Jalan Mayang Pasir, Bayan Lepas	10028818	532764	14	9
+Shell	1007 D Mk 13 Jalan Relau, Bayan Lepas	10027451	533742	14	9
+Shell	Jalan Sultan Azlan Shah, Bayan Lepas	10027460	530182	14	9
+Shell	1 Jalan Tanjong Tokong	10030576	544431	14	9
+Shell	378 Jalan Burma, George Town	10030569	543302	14	9
+Shell	4 A Jalan Masjid Negeri, Gelugor	10030504	538543	14	9
+Shell	209 Jalan Masjid Negeri, George Town	10030426	540072	14	9
+Shell	251 B Jalan Burma, George Town	10031510	542772	14	9
+Shell	251B, Jalan Burma, George Town	10031631	543112	14	9
+Shell	190 Jalan Perak, George Town	10031584	541167	14	9
+Shell	541 Jalan Datuk Keramat, George Town	10031482	541307	14	9
+Shell	210 Bukit Gelugor	10030786	537692	14	9
+Shell	Jalan Padang Matsirat, Kuah	9983308	632886	14	9
+Shell	Kampong Bunga Emas, Simpang Empat	10019285	633421	14	9
+Shell	Batu 1 1/4 Jalan Kaki Bukit, Sena	10020572	645133	14	9
+Shell	Lot Pt 1540 Mukim Seriab	10018314	641781	14	9
+Shell	Batu 7 Jalan Kuala Perlis	10013586	639615	14	9
+Shell	Lot 902 Mk Arau	10027293	642579	14	9
+Shell	7 Jalan Padang Besar	10025707	664376	14	9
+Shell	R9, Kangar	10025890	648302	14	4
+Shell	Km 10 Jalan Kaki Bukit, Beseri	10022926	651247	14	9
+Shell	Lot 2568 Jalan Tunku Abdul Rahman, Ayer Hitam	10022695	626005	14	9
+Shell	Persiaran Raja Muda Musa, Pelabuhan Klang	10140025	300346	14	9
+Shell	Lot 74816 A, Persiaran Permai 3/Ks 5, Pelabuhan Klang	10140692	298315	14	9
+Shell	Sobena Jaya Jln Pandamaran, Pelabuhan Klang	10141893	298829	14	9
+Shell	Persiaran Rimbayu, Kota Kemuning	10154829	295470	14	9
+Shell	Lot 63 Jalan Perepat 27/95, Shah Alam	10155990	301413	14	9
+Shell	Indah, Putra Bahagia 8, Subang Jaya	10157125	299727	14	9
+Shell	Taman Puchong Permai	10159927	300926	14	9
+Shell	Lebuhraya Damansara Puchong	10161168	299957	14	9
+Shell	Tmn. Ind. Pusat Bdr. Puchong	10161515	301236	14	9
+Shell	59237 Lebuh Bukit Puchong	10161813	298034	14	9
+Shell	Mukim Dengkil, Puchong	10161764	295944	14	9
+Shell	Lot 980 Jalan Kapar	10142781	306717	14	9
+Shell	230 L/Raya Selat Klang Utara, Kapar	10142555	306515	14	9
+Shell	Rantau Panjang, Kapar	10143821	307046	14	9
+Shell	Kg Batu Belah, Kapar	10144487	307142	14	9
+Shell	New Klang Valley Expressway	10147254	307085	14	9
+Shell	Persiaran Sultan Ibrahim, Kapar	10146047	305283	14	9
+Shell	Batu 1 Jalan Kapar	10144631	305434	14	9
+Shell	1 1/2 Mile Jln Telok Gadong, Klang	10143291	303102	14	9
+Shell	Km 3 Persiaran Raja Muda Musa, Klang	10142677	302695	14	9
+Shell	Pt 12367 Jalan Kim Chuan, Taman Chi, Pelabuhan Klang	10142428	301593	14	9
+Shell	Per Tengku Ampuan Rahimah, Klang	10144254	302435	14	9
+Shell	Jalan Kebun, Klang	10148131	302447	14	9
+Shell	Lot 128095, Alam Impian, Seksyen 35, Shah Alam	10151295	301600	14	9
+Shell	Lot Pt 935 Taman Sri Muda, Seksyen, Shah Alam	10153171	303183	14	9
+Shell	25-58 Jalan Abadi 25-58, Shah Alam	10153832	303323	14	9
+Shell	Lot 305, Persiaran Jubli Perak, Shah Alam	10151578	304421	14	9
+Shell	Persiaran Jubli Perak, Shah Alam	10150574	304727	14	9
+Shell	Jalan Relau 16/1, Shah Alam	10150917	305926	14	9
+Shell	Seksyen 1, Shah Alam	10150217	306308	14	9
+Shell	Lot 1756,Seksyen 7,Shah Alam	10149086	306629	14	9
+Shell	1 Jalan Nelayan 19/A, Shah Alam	10153501	305077	14	9
+Shell	Km 34.5, KESAS, Lebuhraya, Subang Jaya	10156240	304856	14	9
+Shell	Lebuhraya Persekutuan, Shah Alam	10155003	307419	14	9
+Shell	Jalan Tujuan, Subang Jaya	10157996	307158	14	9
+Shell	37A, Jalan SS 19/2, Subang Jaya	10157985	306611	14	9
+Shell	Jalan USJ 4/2, Subang Jaya	10157678	305637	14	9
+Shell	6-2j, Lot PT 7004, Jl. USJ 6/2j, Subang Jaya	10158341	305111	14	9
+Shell	Jalan USJ 9/3, Subang Jaya	10158321	304306	14	9
+Shell	Usj 18 Uep Subang Jaya	10158621	303161	14	9
+Shell	Lot 2866 Persiaran Klang, Shah Alam	10157230	303035	14	9
+Shell	5, Persiaran Tengku Ampuan, Shah Alam	10154568	304343	14	9
+Shell	Jalan Bukit Kemuning, Shah Alam	10153976	302199	14	9
+Shell	Section 27 Shah Alam	10156733	302742	14	9
+Shell	Kawasan Rehat Usj Obr, Km 8.4, Subang Jaya	10157548	302912	14	9
+Shell	Ldp Putra Heights Usj 25, Subang Jaya	10158160	302194	14	9
+Shell	Lot 3 Jalan Kapar,Kelang	10138519	309439	14	9
+Shell	Jalan Kapar, Klang	10134999	314553	14	9
+Shell	Lot 47 52 Jln Besar Kapar	10137486	313725	14	9
+Shell	H.S. (D) 135891, Kapar	10140343	313678	14	4
+Shell	Lot 32460/32404 Jalan Meru, Kapar	10144081	311894	14	9
+Shell	Desa Subang Permai, Shah Alam	10152527	314790	14	9
+Shell	Persiaran Mokhtar Dahari Jalan Ungu B U9/B, Jalan Ungu B U9/27, Mukim, Shah Alam	10151944	312726	14	9
+Shell	Lot Pt 12157 Bandar Setia Alam, Shah Alam	10146259	309835	14	9
+Shell	Lot 17534 Mkm Kapar	10143231	307742	14	9
+Shell	Section 7 Shah Alam	10149750	307731	14	9
+Shell	Persiaran Kayangan, Shah Alam	10152681	308251	14	9
+Shell	Lot, Jalan Subang, No 1, Jln 13/55A Sek, Shah Alam	10155384	308562	14	9
+Shell	U2-14 Jalan Ilham U2-14, Shah Alam	10155655	309888	14	9
+Shell	Pju 5, Kota Damansara, Petaling Jaya	10158163	315058	14	9
+Shell	Ind Park, Persiaran Kerjaya, Shah Alam	10156356	308207	14	9
+Shell	Federal Hwy, Subang Jaya	10157275	308116	14	9
+Shell	2, Lebuh Raya Persekutuan, Federal Hwy Lot Pt 16866, Lebuhraya, Shah Alam	10158477	308537	14	9
+Shell	2a Jalan SS 15/3B, Subang Jaya	10158622	307872	14	9
+Shell	UEP SUBANG JAYA	10159252	305578	14	9
+Shell	Jalan USJ 32 1/29, Subang Jaya	10160144	305753	14	9
+Shell	1, Jln PJS 8/9, Petaling Jaya	10161052	307685	14	9
+Shell	7, 22, Jalan PJS 7/22, Subang Jaya	10161564	307406	14	9
+Shell	Jalan Merak 2a, 2, Jalan Merak 1, Puchong	10162340	305277	14	9
+Shell	Lot Pt 110056, Klang	10144144	298317	14	9
+Shell	34c, Jalan Batu Nilam 34, Klang	10143188	299884	14	9
+Shell	Jalan Langat, Klang	10144774	299083	14	9
+Shell	Jalan SS 3-29 3-29 Sg Way Subang, Petaling Jaya	10161108	309479	14	9
+Shell	1, Jalan SS 23/8, Petaling Jaya	10161376	312378	14	9
+Shell	Jalan Kenanga, Petaling Jaya	10161163	313260	14	9
+Shell	Jalan Klang Banting	10146703	289579	14	9
+Shell	Mukim Of Kelanang, Banting	10148711	279353	14	9
+Shell	Lot 5052, Jln Klang Bating Jenjarom	10149247	288344	14	9
+Shell	Jalan Lapangan Terbang Subang, Petaling Jaya	10159000	309981	14	9
+Shell	LDP, Petaling Jaya	10159675	310300	14	9
+Shell	Lot Pt 36957 Jalan Sungai Jati, Klang	10146280	301254	14	9
+Shell	Pt 80564 Persiaran Puteri, Klang	10146815	299449	14	9
+Shell	No 225 Jln Sultan Abdul Samad, Banting	10150202	281303	14	9
+Shell	Lot Pt, 137, Jln Klang Banting, Jenjarom	10150243	287290	14	9
+Shell	130 Jalan Sultan Abdul Samak, Banting	10150558	281439	14	9
+Shell	Lot 2921 Kg Kundang Tg Sepat, Tanjong Sepat	10153773	266698	14	9
+Shell	Persiaran Sungai Selangor, Persiaran Sungai Congkak 32/41, Shah Alam	10152657	299729	14	9
+Shell	Persiaran Bandar Utama, Petaling Jaya	10161613	314372	14	9
+Shell	Jalan Klang Banting	10159763	283483	14	9
+Shell	ARAH SELATAN, Elite Highway, Lingkaran Tengah Expressway, Cyberjaya	10161581	290185	14	9
+Shell	Persiaran Anggerik Eria, Shah Alam	10153159	299069	14	9
+Shell	Jln Damansara, Kuala Lumpur	10162667	314117	14	9
+Shell	10 Jalan 21-1, Petaling Jaya	10162319	310991	14	9
+Shell	Jalan Ceria Cyberhaya, Cyberjaya	10163084	291835	14	9
+Shell	48595 Jalan Labohan Dagang ‒ Nilai, Mukim Tanjung Dua Belas	10163220	281221	14	9
+Shell	142 Jalan Besar Sg Pelek, Sepang	10171648	264210	14	9
+Shell	4-1 Jln Dahlia, Sepang	10172181	283141	14	9
+Shell	Bandar Baru Salak Tinggi	10172375	280530	14	4
+Shell	Mukim Dengkil, Cyberjaya	10165225	291741	14	9
+Shell	Jalan Kajang-Dengkil	10173546	288852	14	9
+Shell	Bkt Pelanduk, Jimah	10174715	264819	14	9
+Shell	B48, Sepang	10174813	279763	14	4
+Shell	Km30 Puchong Selatan Ldp	10163583	298250	14	9
+Shell	6 Jalan Suria Puchong	10164709	298041	14	9
+Shell	Lot 37167, Jalan Bk5, Bandar Kinrar, Puchong	10164302	303811	14	9
+Shell	P10-11 Jalan P10-11, Bandar Baru Bangi	10174921	296937	14	9
+Shell	North-South Expressway, Bandar Baru Bangi	10175172	294547	14	9
+Shell	15 Jalan Besar, Sepang	10175185	269139	14	9
+Shell	Persiaran Kemajuan, Bandar Baru Bangi	10175593	295759	14	9
+Shell	AH2 Km 15.8, L/Raya Utara Selatan, 8, New Klang Valley Expy, Petaling Jaya	10159351	312299	14	9
+Shell	102 Jalan Banting Dengkil	10167855	285825	14	9
+Shell	Lot Pt 1809 Presint 8, Putrajaya	10168031	293109	14	9
+Shell	Pintasan Dengkil By Pass	10168575	286890	14	9
+Shell	Pintasan Dengkil By Pass	10168728	286912	14	9
+Shell	Sunway Damansara, Petaling Jaya	10160059	314989	14	9
+Shell	9 Jalan SS 17/1A, Subang Jaya	10160654	310853	14	9
+Shell	Jalan 6c-8 6c-8 Jalan 6c/2, Lot 2, Jln 6 C/1, Bandar Baru Bangi	10176543	294331	14	9
+Shell	Jalan 7/1, Bandar Baru Bangi	10177422	296771	14	9
+Shell	Hsd 8221 Pt 12835, Presint 18, Putrajaya	10168864	291316	14	9
+Shell	1 Persiaran Warisan Maju, Dengkil	10169424	281667	14	9
+Shell	Lot No. 74, Putrajaya	10170066	292997	14	9
+Shell	Bandar Pinggiran Putra, Seri Kembangan	10167066	298865	14	9
+Shell	Maju Expressway, Seri Kembangan	10168266	298891	14	9
+Shell	Skve Kajang Bound, Putrajaya	10167827	297382	14	9
+Shell	Jln TB 1/1, Bandar Baru Bangi	10178700	294736	14	9
+Shell	Lot 3164 Jln Dato Muda Linggi, Seremban	10195770	272395	14	9
+Shell	Jalan Besar Rantau	10196394	259117	14	9
+Shell	Taman Seremban Jaya, Rantau	10196909	268604	14	9
+Shell	Jalan Raya 2, Seri Kembangan	10171299	301945	14	9
+Shell	Lebuhraya Utara-Selatan, Seri Kembangan	10170637	303525	14	9
+Shell	Lot Pt 2469 Tmn Serdang Raya, Seri Kembangan	10170424	303912	14	9
+Shell	Bt 1 Jln Seremban, Port Dickson	10179191	252987	14	9
+Shell	On Part Of Lot 4676, Lukut, Jimah	10181809	259588	14	9
+Shell	Lebuhraya SILK E18, Lot Pt 7906, Jalan Balakong, Seri Kembangan	10172385	302703	14	9
+Shell	Lot 19086, Jalan Taming Jaya, Balakong	10173606	302507	14	9
+Shell	Pt2443, Pekan Seremban Jaya, Rantau	10197517	267509	14	9
+Shell	Lot 17828 Hsm 4476 Jln Tampin, Rantau	10197853	267847	14	9
+Shell	Paroi Kem Jalan Kuala Pilah, Seremban	10198079	272477	14	9
+Shell	Lot 4543 Taman Senawang Jaya, Ampangan	10198424	269251	14	9
+Shell	Lot No 1607 Ct 5904 Lukut, Port Dickson	10182107	256617	14	9
+Shell	Lot No Pt 26134 Mukim Labu	10183090	270193	14	9
+Shell	Lot 9169, Jalan Pds 1, Si Rusa	10185794	247327	14	9
+Shell	Lot 1489 Jalan Pantai Sunggala, Si Rusa	10185635	247665	14	9
+Shell	Jln Persiaran Senawang 1, Ampangan	10199647	270876	14	9
+Shell	Bt 27 Pekan Kuala Sg Baru, Kuala Sungai Baru	10203609	236212	14	9
+Shell	Jalan Tampin, Rembau	10209161	259178	14	9
+Shell	E2, Kota	10209518	249816	14	4
+Shell	Lot 969 Hsd Pekan Nilai	10179314	280219	14	9
+Shell	6339 Hsd 78213 A Labu, Nilai	10179448	282291	14	9
+Shell	Jalan Bandar Baru Bangi	10179074	296442	14	9
+Shell	11 1/4, MILES CHERAS	10178941	304195	14	9
+Shell	Lot 21146 Jalan Sg Long, Kajang	10179537	304034	14	9
+Shell	2 Jalan Semenyih, Kajang	10179692	299112	14	9
+Shell	Lot No Pt 52586 Hsd 106128 Mukim Of, Kajang	10180270	300781	14	9
+Shell	Daerah Hulu Langat, Kajang	10180395	300779	14	9
+Shell	Jalan Kajang Semenyih	10181380	298518	14	9
+Shell	Lt Pt 12876 Jalan Pajam Nilai	10181353	281551	14	9
+Shell	Lot No Pt 6338 Bdr Baru Nilai	10180408	281078	14	9
+Shell	Plus Highway North Bound, Labu	10184577	275714	14	9
+Shell	Plus Highway South Bound, Labu	10183044	276415	14	9
+Shell	North-South Expy Toll road, Labu	10185245	275531	14	9
+Shell	Jalan Temiang, Seremban	10193816	273740	14	9
+Shell	Jalan Tun Dr Ismail, Seremban	10193363	273508	14	9
+Shell	Jalan Besar Mantin	10189565	282277	14	9
+Shell	Lot 9330, 5717, Bandar Baru Nilai, PT 5478, Jalan TS 2/1	10181826	282107	14	9
+Shell	Jalan Mutiara, Nilai	10181467	284623	14	9
+Shell	Jln Kajang Semenyih	10183688	296200	14	9
+Shell	Jalan Semenyih, Kajang	10185012	294209	14	9
+Shell	1 Jalan Bangi, Jalan Kampung Sungai Buluh	10183794	293407	14	9
+Shell	Lot 1939,18 1/4,Jalan Semenyih	10182685	297656	14	9
+Shell	Jalan Seremban Kuala Klawang	10206632	293442	14	9
+Shell	Lebuhraya Bukit Jalil, Jln Pintasan Puchong	10163338	304909	14	9
+Shell	Lebuhraya Bukit Jalil, Puchong	10164059	304975	14	9
+Shell	Jalan Puchong, Lot 2068, Jln Puchong Batu 7 1/2, Petaling Jaya	10164978	306536	14	9
+Shell	Jalan 222, 4, Persiaran P.P Narayanan, Petaling Jaya	10162973	309644	14	9
+Shell	Jalan Selangor, 62, Jalan Yong Shook Lin, Petaling Jaya	10164655	309789	14	9
+Shell	Taman Petaling Utama, NPE, Petaling Jaya	10164699	308133	14	9
+Shell	Jalan Awan Hijau, Petaling	10167070	308062	14	9
+Shell	10km, Jalan Puchong B11 Lot 3127, Petaling	10165939	307391	14	9
+Shell	R&r Kinrara L/raya, Lebuhraya Shah Alam Jalan Puchong, Kaw, KESAS, Petaling Jaya	10165355	306706	14	9
+Shell	KESAS, Petaling	10166130	306544	14	9
+Shell	217, Petaling	10168056	304881	14	4
+Shell	Jalan Kuchai Jaya, Kuala Lumpur	10168333	309175	14	9
+Shell	Lama, Jalan 2-109e, 2-109e, Old Klang Rd, Kuala Lumpur	10168616	310064	14	9
+Shell	PT 9064, Jln 1/116B, Kuala Lumpur	10168987	308739	14	9
+Shell	4 Jalan Hang Tuah 4, Kuala Lumpur	10169452	308305	14	9
+Shell	Sungai Besi Expy, Kuala Lumpur	10170010	308972	14	9
+Shell	2-125, Jln 2/125, Petaling	10170251	308347	14	9
+Shell	Kuala Lumpur-Seremban Expy, Km 6, Lebuhraya Kl Seremban, Petaling	10170217	307472	14	9
+Shell	Jalan Teknologi 8, Petaling	10170429	305561	14	9
+Shell	Kuala Lumpur-Seremban Expy E37, Lebuhraya Utara-Selatan, Seri Kembangan	10170574	304940	14	9
+Shell	Jalan Semenyih, Kajang	10177717	301608	14	9
+Shell	Jalan Labu, Seremban	10190449	272486	14	9
+Shell	Shell Seremban 2, Lot 50799, Persiaran Utama S2/3, Rasah	10190664	269190	14	9
+Shell	Lorong Universiti, Kuala Lumpur	10164787	311905	14	9
+Shell	17-22, Happy Garden, Jalan 17/22, Petaling Jaya	10163637	312462	14	9
+Shell	P10-11 Jalan P10-11, Bandar Baru Bangi	10175056	297488	14	9
+Shell	Lot 6654 Hsm 888 Jln Sg Ujong, Seremban	10192437	272278	14	9
+Shell	Lot 6834 Mukim Rasah Jalan Mambau, Seremban	10192673	267782	14	9
+Shell	Pt 1156 Bt 3 Jalan Rasah, Seremban	10192861	268217	14	9
+Shell	75 Jalan Dato Bandar Tunggal, Seremban	10193890	272379	14	9
+Shell	Rasah, Seremban	10194042	270308	14	9
+Shell	Lot 10065 Taman Rasah Jaya	10194320	268048	14	9
+Shell	Lot 3135 Jalan Zaaba, Seremban	10194598	271691	14	9
+Shell	164, Old Klang Road, 2-109e, BT 3 1/4, Kuala Lumpur	10167844	310570	14	9
+Shell	12, Jalan Bangsar, Bandar Kuala Lumpur	10168022	312941	14	9
+Shell	Jalan Tasik Selatan 10, 2, Jln 10/146, Petaling	10171046	307334	14	9
+Shell	SALAK, Kuala Lumpur	10171086	309263	14	9
+Shell	Jalan Sri Permaisuri, Kuala Lumpur	10171303	309625	14	9
+Shell	Lot 209 Taman Cheras Perdana	10176807	304699	14	9
+Shell	Bdr Mahkota Cheras	10178709	305037	14	9
+Shell	Jalan Midah Timur, Kuala Lumpur	10173339	310037	14	9
+Shell	Batu 4 Jalan Cheras, Kuala Lumpur	10172869	311573	14	9
+Shell	Lot PT 7430, Km 5.5, Jalan Cheras, Kuala Lumpur	10173274	310489	14	9
+Shell	Batu 7, CKE, Cheras (Kuala Lumpur)	10174951	307080	14	9
+Shell	Lebuhraya Cheras-Kajang	10175924	307584	14	9
+Shell	Lot 31154, Mukim Cheras	10176202	309011	14	9
+Shell	18 Taman Seraya Cheras, Pandan Indah	10176214	311543	14	9
+Shell	Jalan 17/50a, Petaling Jaya	10163367	313151	14	9
+Shell	Jalan Cerdas, Kuala Lumpur	10173543	308154	14	9
+Shell	43 Jalan Raja Chulan, Kuala Lumpur	10170436	315002	14	9
+Shell	111, Jln Maharajalela, Bandar Kuala Lumpur	10170187	313685	14	9
+Shell	201 Jalan Loke Yew, Kuala Lumpur	10170718	313394	14	9
+Shell	North-South Expy, Perai	10042148	535263	14	9
+Shell	Jln Tengah Perusahaan M6, Perai	10041886	535237	14	9
+Shell	Bukit Tengah, Bukit Mertajam	10042693	535926	14	9
+Shell	Highway, Mk 13, Bkt Mertajam, Bukit Mertajam	10043587	532572	14	9
+Shell	176, Jln Sungai Besi, Bandar Kuala Lumpur	10171072	312580	14	9
+Shell	2676 Jalan Song Ban Kheng, Bukit Mertajam	10045982	535061	14	9
+Shell	Taman Maju Jaya, Kuala Lumpur	10174161	313027	14	9
+Shell	Jln Pandan Indah 1/25	10175249	312948	14	9
+Shell	14 Jalan Song Ban Kheng, Bukit Mertajam	10046174	534987	14	9
+Shell	2031 Jalan Kulim, Bukit Mertajam	10046822	535538	14	9
+Shell	Mk 14 Jalan Bukit Minyak, Bukit Mertajam	10046473	533500	14	9
+Shell	Jalan Teratai 1-2 1-2, Mukim, Pandan Indah	10176255	312449	14	9
+Shell	Pt Lot 495 Jln Kg Pandan, Bandar Kuala Lumpur	10172413	313738	14	9
+Shell	Gm 299 Lot 484 Ayer Melintas Nibong, Nibong Tebal	10048560	518282	14	9
+Shell	Lot 1520 Mukim 11, Nibong Tebal	10048290	517950	14	9
+Shell	Lot 8687 Jln 1/2 Tmn Nirwana, Ampang	10175121	314552	14	9
+Shell	1132 Jalan Hooi Soo, Nibong Tebal	10047856	516854	14	9
+Shell	Lt 1708 Mk 12 Daerah Seberang Perai, Sungai Jawi	10048626	522787	14	9
+Shell	Part Of Lot 858 Mk 14, Simpang Ampat	10047659	527389	14	9
+Shell	Jalan Perusahaan Jelutong, Tun Dr. Lim Chong Eu Hwy	10032327	539452	14	9
+Shell	347 Jelutong Road	10031810	539585	14	9
+Shell	225 Jalan Bukit Bintang, Bandar Kuala Lumpur	10171781	314743	14	9
+Shell	Mukim Ampang	10174529	315177	14	9
+Shell	Jalan Gelenggang, Jalan Beringin, Kuala Lumpur	10166332	315206	14	9
+Shell	1333 Jalan Besar, Simpang Ampat	10047869	528940	14	9
+Shell	Bukit Belachan, Ampang	10176271	314964	14	9
+Shell	1223 Jalan Besar Sungai Bakap, Sungai Jawi	10049245	523165	14	9
+Shell	259 Jalan Taiping, Parit Buntar	10048967	512687	14	9
+Shell	Jalan Tasek, Simpang Ampat	10051130	528425	14	9
+Shell	Lot 177 Jalan Air Merah, Kulim	10053092	535205	14	9
+Shell	10 Penang Road, George Town	10033437	542240	14	9
+Shell	30 Weld Quay, George Town	10034036	541322	14	9
+Shell	Lot 493 Jalan Titi Panjang, Lumut	10064374	422413	14	9
+Shell	34 Jalan Damar Laut, Pengkalan Baharu	10062740	445043	14	9
+Shell	246 Jalan Baru, Perai	10039048	538252	14	9
+Shell	Jalan Baru, Perai	10041127	537241	14	9
+Shell	Jalan Haji Mohd. Ali Pt Lot, No 3805, Mukim, Sitiawan	10069118	423155	14	9
+Shell	Jalan Changkat Jering - Sri Manjung - Kampung Koh, Sitiawan	10067155	421660	14	9
+Shell	Mk 4 Daerah Tgh Seberang Prai, Permatang Pauh	10041816	539397	14	9
+Shell	Jalan Tenggiri, Seberang Jaya	10040217	539590	14	9
+Shell	E15, BKE, Butterworth	10039245	540530	14	9
+Shell	Manjung Selatan, Sitiawan	10066869	419987	14	9
+Shell	Jalan Iskandar Shah, Sitiawan	10065693	419946	14	9
+Shell	A125, Sitiawan	10071807	419729	14	4
+Shell	Kg Koh, Sitiawan	10070798	417710	14	9
+Shell	Gm 1193 Lot 2140 Mukim 02, Permatang Pauh	10041441	542457	14	9
+Shell	4818 Jalan Raja Uda, Butterworth	10038233	542502	14	9
+Shell	4819 Jalan Kampung Gajah, Butterworth	10037538	542032	14	9
+Shell	5131 Kampong Gajah Mk 14, Butterworth	10037364	541771	14	9
+Shell	Lot No 671 Jln Permatang Pauh, Butterworth	10038899	541460	14	9
+Shell	Jalan Chain Ferry, Butterworth	10037717	540086	14	9
+Shell	Part Of Lot 9242, Sungai Besar	10097651	368605	14	9
+Shell	Jalan Kuala Selangor-Teluk Intan, Sabak Bernam	10097506	375390	14	9
+Shell	Jalan Ferry Kalabakan, Sabak Bernam	10098473	376327	14	9
+Shell	Jalan Tanjong Karang Sg Besar, Sungai Besar	10098956	367543	14	9
+Shell	A178 Lot Pt 16897 Kg Sungai Wangi, Sitiawan	10072876	426000	14	9
+Shell	Batu 30 Titi Gantong, Bota	10084223	436186	14	9
+Shell	Lot 28873 Batu 18, Jalan Beruas, Ayer Tawar	10078511	433897	14	9
+Shell	160 Jalan Besar, Sitiawan	10076115	430489	14	9
+Shell	42 Jalan Besar, Beruas	10078180	450046	14	9
+Shell	24 Jalan Siputeh, Belanja	10091096	447709	14	9
+Shell	Pekan Baru, Kampung Gajah	10094294	418263	14	9
+Shell	81 Jalan Maarof, Kuala Lumpur	10167236	313479	14	9
+Shell	Lot 808 Mk 16 Sungai Dua, Butterworth	10041425	544816	14	9
+Shell	12406 Jalan Klang - Teluk Intan, Bagan Datuk	10095396	392517	14	9
+Shell	W Coast Expy, Teluk Intan	10092334	401611	14	9
+Shell	W Coast Expy, Teluk Intan	10092229	401861	14	9
+Shell	Rancangan Felcra Sbrg Perak, Pasir Salak	10089850	414374	14	9
+Shell	Jalan Bagan Datoh, Rungkup	10077719	390638	14	9
+Shell	No 9 H Jalan Mahkota, Teluk Intan	10102007	402471	14	9
+Shell	Jalan Teluk Intan - Bidor, Lot 1401, Jalan Maharajalela	10100946	400111	14	9
+Shell	Lot 13983 Jln Maharaja Lela, Teluk Intan	10096963	395127	14	9
+Shell	Pt 1830, Mukim Belanja	10098872	441807	14	9
+Shell	1 Persiaran Bg Perdana 1, Batu Gajah	10102017	450167	14	9
+Shell	Lot Pt 234516 Mukim Ulu Kinta, Ipoh	10102933	453580	14	9
+Shell	No 134 Jalan Besar, Batu Gajah	10104202	447196	14	9
+Shell	Lot 1, Jalan Gasing, Petaling Jaya	10165345	310833	14	9
+Shell	Hala Perusahaan Menglembu 13, Ipoh	10104853	457582	14	9
+Shell	Lot 15608, Jalan Besar, Ipoh	10104913	456726	14	9
+Shell	316713 Lln Falim 1 Tmn Falim Indah, Ipoh	10105688	457974	14	9
+Shell	5 Jln Tun Abdul Razak, Ipoh	10107396	459296	14	9
+Shell	156416 Jalan Pasir Putih, Ipoh	10107419	455159	14	9
+Shell	62 Jalan Pasir Puteh, Ipoh	10107777	456263	14	9
+Shell	542 Jalan Pasir Puteh, Ipoh	10108090	457398	14	9
+Shell	253 Jalan Tunku Putra, Kulim	10055560	537183	14	9
+Shell	106 Kg Sungai Limau, Lunas	10054017	541649	14	9
+Shell	55 Simpang Tiga Keladi, Kulim	10055453	538288	14	9
+Shell	Taman Cenderawasih, Kulim	10055956	538588	14	9
+Shell	20 E Jalan Changkat Jong, Teluk Intan	10102861	401647	14	9
+Shell	Jalan Serdang, Kulim	10057926	537627	14	9
+Shell	Alor Pongsu Nb Plus Highway, Beriah	10058200	507857	14	9
+Shell	Lot 144 Mukim Selama	10068802	521112	14	9
+Shell	10293 Jalan Kamunting Lama	10071165	489644	14	9
+Shell	33 Jalan Changkat Jong, Teluk Intan	10102567	401946	14	9
+Shell	Lot 23831,Mukim Asam Kumbang	10070766	486394	14	9
+Shell	84 Jalan Kuala Kangsar, Jebong	10070680	481951	14	9
+Shell	Jalan Kuala Kangsar, Pengkalan Aor	10070831	481647	14	9
+Shell	4 Lorong Taman Trong Indah 4, Terong	10071941	471165	14	9
+Shell	59 Jalan Besar, Batu Kurau	10080054	497577	14	9
+Shell	231 Jalan Kota, Taiping	10073695	484884	14	9
+Shell	Km 17 Bw Kulim Expressway, Seberang Perai	10051566	541569	14	9
+Shell	Westbound,Penanti Rest Area, Seberang Perai	10051785	541521	14	9
+Shell	Jalan Tanah Liat, Bukit Mertajam	10046464	539446	14	9
+Shell	Jalan Kuala Ketil, Sungai Petani	10049944	563579	14	9
+Shell	Jalan Badlishah, Sungai Petani	10049342	564618	14	9
+Shell	Lbhraya Utara Selatan Gurun	10048919	582981	14	9
+Shell	Jalan Makmur 1 19 Jalan Patani, Lot Pt 30405 Hs D 453/95, Hsd, Sungai Petani	10051086	569019	14	9
+Shell	Lot 2741 Sungai Lalang, Sungai Petani	10052096	570464	14	9
+Shell	Jalan Lencongan Timur, Sungai Petani	10051476	560943	14	9
+Shell	Lot 9288 Taman Ria, Sungai Petani	10050470	566459	14	9
+Shell	Lot 1516 & 1517 Taman Ria, Padang Serai	10054456	551491	14	9
+Shell	Jalan Simpang, Asam Kumbang	10072151	482968	14	9
+Shell	Jalan Simpang	10071766	482732	14	9
+Shell	1 Jalan Kamunting	10073018	488497	14	9
+Shell	4 Jalan Sungai Korok, Alor Setar	10036394	609662	14	9
+Shell	2012 Jalan Bertam, Kepala Batas	10043235	551736	14	9
+Shell	Tikam Batu, Pekula	10044072	558575	14	9
+Shell	Lot 2906 Mk Naga Lilit, Padang Serai	10054893	549671	14	9
+Shell	Jln Kuala Ketil, Sg Petani, Sungai Petani	10054015	562119	14	9
+Shell	175 Laluan Persekutuan 175, Pokok Sena	10051305	616719	14	9
+Shell	1280 C Jalan Pegawai, Alor Setar	10036049	610038	14	9
+Shell	Lot 321 Pengkalan Limau Mukim, Asam Kumbang	10072252	492537	14	9
+Shell	Jalan Gelenggang-Gerik, Lenggong	10105767	528535	14	9
+Shell	Lot Plot 1931 Bandar Darulaman, Naga	10042444	623718	14	9
+Shell	Lot 42 Mukim Temin	10043002	643992	14	9
+Shell	912 Seberang Jalan Putra, Alor Setar	10035345	612715	14	9
+Shell	Lot 5380 Lecongan Barat, Alor Setar	10035100	611066	14	9
+Shell	6 D Jalan Chulan / Kota Lama, Kuala Kangsar	10094174	477690	14	9
+Shell	1 Jalan Taiping, Kuala Kangsar	10093661	477250	14	9
+Shell	Bt 28 Simpang 3 Talang, Kuala Kangsar	10091914	477215	14	9
+Shell	159 Main Road, Sungai Siput	10107713	481707	14	9
+Shell	Mukim Padang Pusing	10048048	599977	14	9
+Shell	Rest And Service Area Northbound Nb, Gurun	10048676	583392	14	9
+Shell	5881 Bt 3 1/4 Jln Kuala Kedah, Alor Setar	10033889	609501	14	9
+Shell	Silibin, Ipoh	10106166	460784	14	9
+Shell	112 Jalan Tun Abdul Razak, Ipoh	10107198	460483	14	9
+Shell	649 Jalan Jelapang, Ipoh	10106240	463116	14	9
+Shell	7653 GM, Pendang	10045716	598126	14	4
+Shell	Guar Chempedak, Gurun	10045931	585369	14	9
+Shell	86 Jalan Kuala Kangsar, Ipoh	10108066	462170	14	9
+Shell	Lot 281 Alor Merah, Alor Setar	10036868	615949	14	9
+Shell	Jalan Hospital, Jitra	10040768	627296	14	9
+Shell	Sungai Pasir	10047093	559549	14	4
+Shell	307 Jalan Raya, Gurun	10047823	581472	14	9
+Shell	Plot 6740 & 83 Jalan Besar, Gurun	10048114	579040	14	9
+Shell	Jalan Kampung Baru, Sungai Petani	10048572	563601	14	9
+Shell	Mk Sg Pasir, Sungai Pasir	10048320	560689	14	9
+Shell	Lot 557 & 712 Jalan Kodiang, Jitra	10041582	626757	14	9
+Shell	Lot 199 Jalan Besar, Jitra	10041953	625537	14	9

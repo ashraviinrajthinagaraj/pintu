@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_54_76 3_53_76 3_70_77 3_81_80 3_62_73 3_54_74 3_58_81 3_81_74 3_58_82 3_72_82 3_86_79 3_58_75 3_61_81 3_75_75 3_69_81 3_62_76 3_65_79 3_66_74 3_76_76 3_78_81 3_88_79 3_54_81 3_60_79 3_55_82 3_59_81 3_75_81 3_61_73 3_63_73 3_81_82 3_57_76 3_57_82 3_55_74 3_58_79 3_66_75 3_70_74 3_72_74 3_86_76 3_51_80 3_53_79 3_52_80 3_54_75 3_69_77 3_65_82 3_57_81 3_77_74 3_65_77 3_54_80 3_71_83 3_68_79 3_55_77 3_53_78 3_60_81 3_82_75 3_69_75 3_58_80 3_75_74 3_53_81 3_53_83 3_53_82 3_71_81 3_56_73 3_55_75 3_55_73 3_57_73 3_59_72 3_59_73 3_69_83 3_60_75 3_72_76 3_58_73 3_71_73 3_66_72 3_69_73 3_82_79 3_57_74 3_73_82 3_58_77 3_57_80 3_70_81 3_53_77 3_61_75 3_55_76 3_64_73 3_85_82 3_58_72 3_70_73 3_60_72 3_56_74 3_61_74 3_70_76 3_65_80 3_59_78 3_60_78 3_80_81 3_64_80 3_54_77 3_80_77 3_85_80 3_56_82 3_54_82 3_59_80 3_72_73 3_60_82 3_63_81 3_61_79 3_79_81 3_74_74 3_68_72 3_70_84 3_65_72 3_67_72 3_63_82 3_66_73 3_68_73 3_64_83 3_70_79 3_56_76 3_65_75 3_66_79 3_73_75 3_79_82 3_73_80 3_64_82 3_67_83 3_71_77 3_64_72 3_68_76 3_62_77 3_83_74 3_74_82 3_71_72 3_83_82 3_54_79 3_56_75 3_85_81 3_66_78 3_71_74 3_54_78 3_88_75 3_86_77 3_70_82 3_62_75 3_55_78 3_57_77 3_55_80 3_55_79 3_57_78 3_57_75 3_56_78 3_76_75 3_56_80 3_76_80 3_56_79 3_67_81 3_74_77 3_55_81 3_60_80 3_66_81 3_67_77 3_80_80 3_55_83 3_54_83 3_80_75 3_67_82 3_67_75 3_74_79 3_62_81 3_59_74 3_59_75 3_60_74 3_79_75 3_78_77 3_63_74 3_64_75 3_60_76 3_59_77 3_59_76 3_59_79 3_61_77 3_85_78 3_63_76 3_64_76 3_64_79 3_65_76 3_68_75 3_69_74 3_78_75 3_67_76 3_71_75 3_68_78 3_65_78 3_67_79 3_67_78 3_69_79 3_76_78 3_84_82 3_76_81 3_61_80 3_62_80 3_64_81 3_66_80 3_68_80 3_59_82 3_61_82 3_72_72 3_62_82 3_68_81 3_66_82 3_68_82 3_71_80 3_73_81 3_84_75 3_72_80 3_72_81 3_71_82 3_74_80 3_74_81 3_74_76 3_75_73 3_75_76 3_78_73 3_80_73 3_78_79 3_78_78 3_81_75 3_79_77 3_79_76 3_75_79 3_68_83 3_70_83 3_69_82 3_77_81 3_78_80 3_77_82 3_78_82 3_82_81 3_82_74 3_83_76 3_82_77 3_83_75 3_84_76 3_84_77 3_84_74 3_83_80 3_85_79 3_83_81 3_86_81 3_87_75 3_87_74 3_85_83
+Sultan Sofrası	Park Blv. No:31, Kocasinan	3548357	3872117	1	9
+Sultan Sofrası	Fatih Cd. No:4, İspir	4099966	4048324	1	9
+Urfa Sofrasi	Adnan Menderes Blv. Kotan İş merkezi 28/A, Kuşadası	2726187	3785762	1	9
+Urfa Sofrası	Menderes Cd. No:154 D:Şirinyer, Buca	2715879	3839125	1	9
+Adana Sofrasi	713. Sk. No:6, Çankaya	3286211	3987592	1	4
+Sofra Restaurant	Atatürk Blv. No:25, Ürgüp	3491177	3863107	1	9
+Karadeniz Sofrası	Namık Kemal Cd. No:129, Bağcılar	2884942	4105345	1	9
+Anadolu Sofrası	Aşık Seyrani Cd. 18/1, Develi	3549232	3838979	1	9
+Antep Sofrası	İnönü Caddesi 18, Güngören	2887387	4101437	1	9
+Sofram Restaurant	Mahallesi, Özdemirler Sitesi İç Yolu No:30, Niğde	3465482	3796255	1	9
+Kozbeyli Sofrası	küme evler sokak no:184, Foça	2689404	3871438	1	9
+Balik Sofrasi	Yayabeyi Sk. No:19, Beykoz	2908840	4109356	1	9
+Beyzade Sofrasi	Cumhuriyet mah İnönü Caddesi, sevgi yolu 9/b, Şarköy	2711848	4061098	1	9
+Şakran Sofrası	Aliağa	2706656	3888829	1	4
+Kır Sofrası	Çamlık Köyü Bodrum, Muğla	2754183	3707853	1	9
+Birgi Sofrasi	Fatih Mehmet Bey Cd. No: 60, Ödemiş	2806549	3825269	1	9
+Özurfa Sofrasi	Şüheda Caddesi 28A, Salihli	2813500	3848087	1	9
+Hukumdar Sofrasi	Kennedy Cad. No:23, Bakırköy	2887755	4097498	1	9
+Hükümdar Sofrası	Sütçü Yolu Cd. no:61/A, Ataşehir	2909617	4098658	1	9
+Türk Sofrası	Ertuğrul Gazi Cd. No :82, Söğüt	3018031	4002426	1	9
+Padisah Sofrasi	Nihat Kantarcı Cd. no:79, Çaycuma	3207603	4142141	1	9
+Trabzon Sofrası	Atatürk cad no :129, Bahçelievler	2882493	4101558	1	9
+Anzer Sofrası	Kefeliköy Bağlar Yolu Sk. No:5, Sarıyer	2903729	4115332	1	9
+Osmanlı Sofrası	İstiklal Cd. No:19, Pursaklar	3289719	4003741	1	9
+Kuzu Sofrası	Arnavutköy Yolu, İstanbul	2878010	4116063	1	9
+Vezir Sofrası	Edirnekapı Rami Cd. No:8, Eyüpsultan	2892466	4103579	1	9
+Çiya Sofrası	Güneşlibahçe Sok. no 34710, Kadıköy	2902420	4098930	1	9
+3N Sofra	13-Elif Sk. No:4, Sivas	3701716	3974892	1	9
+Köfteci Sofu	Hizarcı Sk. no:131, Selçuklu	3250968	3791022	1	9
+Çukurağa Sofrası	Bosna Hersek Cd. No: 22 D:C, Çankaya	3281878	3991666	1	9
+Sivas Sofrası	Sümer-2 Cd. No:37, Çankaya	3284917	3992105	1	9
+Sofa Veranda	Kurtuluş Cd. No:2, Yalova	2925337	4062053	1	9
+Ayıntap Sofrası	Filistin Cd. No: 35, Çankaya	3287154	3989754	1	9
+Karagoz Sofrası	Modoko 10, Ümraniye	2915689	4100580	1	9
+Saraylar Sofrası	Şht. Ömer Halisdemir Blv 132/A-B, Altındağ	3287264	3996516	1	9
+Hürmet Sofrası	1002.nolu cadde Gökkuşağı Evleri No.38-40/C, Karabük	3266048	4122017	1	9
+Merzifon Sofrası	Şehit Astsubay Selçuk Erdoğan Caddesi No:1, Merzifon	3545175	4088598	1	9
+Elmalı Sultan Sofrası	Hükümet Caddesi 8, Elmalı	2991714	3673970	1	9
+Fethiye Halk Sofrası	Karadeniz ekmek fuari karşısı, Adnan Menderes Blv. 5 A, Fethiye	2913202	3662569	33	9
+Sofa Nargile Cafe	Saray mah.Ataturk Cad, Akmanlar Sk. No:12, Alanya	3199233	3654486		9
+Kartal Kokoreç Sofrası	364/2. Sk. no:13/A, Bornova	2720345	3844536	1	4
+Belen Çoban Sofrası	Merkez Sk No: 605, Kuşadası	2735925	3782985	1	9
+Sultan Sofrası Vadi	Belentepesi Mevkii No:598, Kuşadası	2733394	3782840	1	9
+Ziya Şark Sofrası	Fevzipaşa Cd. No:61, Fatih	2894755	4101939	1	9
+Rumeli Kardeşler Sofrası	Vardar Cd. No:36, Osmangazi	2907263	4019722	1	9
+Görkem Kilis Sofrası	Şenlikköy Mahallesi, Yeşilköy-Halkalı Caddesi, No:4 Florya Güneş, Bakırköy	2879077	4097112	1	9
+Sofram Balık Restaurant	Kadir Has Cd. No:10, Silivri	2836692	4105293	1	9
+Ataköy Şark Sofrası	Ataköy 2.5.6. Mah.Mutlu sokak 5, kısım çarşısı No:18 D:3A, Bakırköy	2885492	4097934	1	9
+Tarihi İstanbul Sofrası	İstanbul Cd. No:77/A, Bakırköy	2887878	4097872	1	9
+Osmanlı Şark Sofrası	Tekin Cd. No:2, Bayrampaşa	2889667	4103453	1	9
+Hatay Medeniyetler Sofrası	İstiklal Cd. No: 39, Beyoğlu	2898345	4103592	1	9
+Korgan Uygur Sofrası	Maltepe Mah. Avrupa Konutları Kale No: 6/4, Edirne Çırpıcı Yolu Sk, Zeytinburnu	2891232	4101820	3	9
+Sayram Uygur Sofrası	Başvekil Cd. No:22/A, Fatih	2893287	4101413	1	9
+Şirvan Sofrasi Restaurant	Küçük Ayasofya Cd. No:71, Fatih	2897350	4100302	1	9
+Güneşin Sofrası Meyhane	Nihal Sk. no:4, Kadıköy	2903010	4098960	1	9
+Gülhane Şark Sofrası	Alayköşkü Cd. No:22, Fatih	2897767	4101072	1	9
+Sofitel Istanbul Taksim	Sıraselviler Cd. No:13, Beyoğlu	2898505	4103606	4	9
+Konya Sofrası Meram	Beyşehir Cd. No:271, Meram	3243082	3787885	1	9
+Hattena Hatay Sofrası	Süleyman Hacıabdullahoğlu Cd. 41/A, Çankaya	3282137	3990596	1	9
+E.K Adana Sofrasi	Osman Kavuncu Blv. No:565, Melikgazi	3537804	3875508	1	9
+Bursa Anadolu Sofrası	Yunus Emre Blv No:2, Yıldırım	2908909	4020855	3	9
+Paşazade Göynük Sofrası	Yenice Mh. Çaykenarı Sok, İstanbul Cd. 2/B, Göynük	3078430	4039892	1	9
+Kartepe Dostlar Sofrası	Kartepe Cd	3013143	4068550	1	9
+Namık Baydar Sofrası	Kürşat Tüzmen Blv. No:21, Şehitkamil	3733428	3707515	1	9
+Malatya Kaburga Sofrası	Taha tekstil yanı, Organize sanayi kavşağı No:78/B, Yeşilyurt	3820279	3833644	1	9
+Zigana Kral Sofrası	Trabzon Gümüşhane Yolu No: 267, Maçka	3949593	4070852	1	9
+Kebapçım Hatay Sofrası	Rize Yolu Üzeri, Hükümet Cd. No:86, Yomra	3985984	4095721	1	9
+Antalya Şoförler ve Otomobilciler Odası	Adnan Selekler Caddesi 14, Kepez	3066172	3691598		9
+Urfa Sultan Sofrası Hurma	Boğaçay Cd. 86/A, Konyaaltı	3060520	3685976	1	9
+Urfa Sultan Sofrası Liman1	erhan rezidans, Boğaçay Cd. no:63, Konyaaltı	3061183	3685476	1	9
+Sofra Et Balık Lokantası	Onat Kutlar Sk. No:19 D:D, Aliağa	2697232	3880191	1	9
+Ziya Şark Sofrası Florya	Yeşilköy Halkalı Caddesi 8, Bakırköy	2879416	4096995	1	9
+Hak Evrensel Hatay Sofrası	Yeşilköy Halkalı Cd. 12/1, Bakırköy	2879679	4096671	1	9
+Hagia Sofia Mansions Istanbul	Kabasakal Cd. No:5, Fatih	2897903	4100669	4	9
+Urfa Halil İbrahim sofrası	Vali Ali Fuat Güven Blv No:24 D:C, Odunpazarı	3050108	3976863	1	9
+Hacı Arifin Osmanlı Sofrası	4. Pınar Sk. No:14, Yıldırım	2917147	4017801	1	9
+Erzurum Sofrası Cağ Kebap	Rıhtım Cd. No:41, Maltepe	2912971	4091977	1	9
+Nur Abla Karadeniz Sofrası	Nefer Sk. No:15, Çekmeköy	2916052	4103619	1	9
+Kayseri Cıvıklısı Halilibrahim Sofrası	Şht. Burak Kurtuluş Cd. No:4 D:A, Ümraniye	2913445	4101344	1	9
+Sofia Garden Cafe & Brasserie	Zübeyde Hanım Cd. No:12, Ortahisar	3969474	4100268	2	9
+Gölyazı Gönül Sofrası Et Balık Kahvaltı	Cumhuriyet Cd No:52, Nilüfer	2868003	4017003	1	9
+Sofra	Mahallesi, Ankara Cd. No:36/E, Aksaray	3402354	3837155	1	9
+Sultan Sofrası	Kordon Cd. No:7, Manavgat	3144703	3678917	1	9
+Sultan Sofrası	Belediye Cd, Bodrum	2725700	3700832	1	9
+Sultan Sofrasi	Bağdat Cad. no : 91, Maltepe	2910351	4095078	1	9
+Sultan sofrası	Yenişehir mahalesi ssk caddesi hançer apartmanı, No 3/A, Artuklu	4072470	3731966	1	9
+Urfa Sofrası	Çamlık Cd Centek Sitesi 103/A C Blok No: 2, Konyaaltı	3063014	3688451	1	9
+URFA Sofrası	Atatürk Blv. No: 45, Nevşehir	3471185	3862383	1	9
+Urfa Sofrası	Buyruk-Karabük, Kastamonu Yolu Caddesi 4, Safranbolu	3274468	4121761	1	9
+Adana Sofrası	Aydın Cd. No:5-B, Söke	2740381	3775265	1	9
+Adana Sofrası	Necatibey Cd. No:30, Çankaya	3285258	3992538	1	9
+Altın Sofra	Yüzellievler mahallesi Atatürk Bulvarı No :326/A, Şht. Fahri Cd. No:5, Ayvalık	2669942	3933090	1	9
+Altın Sofra	İnönü Cd. No:144, Küçükçekmece	2878084	4100005	1	9
+Sofia Ayvalık	Cumhuriyet Cd. 21. Sk. 1/A, Ayvalık	2669493	3932413	1	9
+Doğa sofrasi	Belediye Cd, Konyaaltı	3065271	3687428	1	9
+Sofra Restaurant	Belediye Halk Plajı, Burdur	3019811	3769545	1	9
+Huzur sofrası	Dolmuş Cad. Ne.39, Fethiye	2906072	3673334	1	9
+Yörük Sofrası	Ulusoy Cd, Safranbolu	3279843	4122263	1	9
+Pasa Sofrasi	Fevzi Paşa Cd. No:24, Beykoz	2909179	4113466	1	9
+Köy Sofrası	Ali Bozdoğanoğlu Blv Dinçerler Plaza D:125/A, Seyhan	3527715	3702523	1	9
+Anadolu Sofrası	Atatürk Blv. No:129, Didim	2726552	3737444	1	9
+Dostlar Sofrasi	Körfez Cd. No:7 D:5, Gebze	2943253	4079511	1	9
+Dostlar Sofrası	Hükümet Cd. No:135, Gebze	2944004	4079749	1	9
+Antep Sofrasi	Mithatpaşa cad. 79 A, Mithatpaşa Cd. No:79, Güzelbahçe	2691684	3838250	1	9
+Antep Sofrasi	Akşemsettin Cd. No:3 D:B, Fatih	2894331	4102128	1	9
+Antep Sofrası	İçerenköy İçerenköy Polis Karakolu yanı 76, Ataşehir	2911923	4097319	1	9
+Antep Sofrasi	Sarıkamış	4259368	4033314	1	4
+Alanya Sofrası	Şekerhane Mahallesi Alaiye Caddesi, Takavit Amat Sk. No : 83/A, Alanya	3199906	3655116	1	9
+Hunkar Sofrasi	Nakliyatçılar Sitesi Dilek Yolu D:1, Galericiler Sitesi Karşısı, Yeşilyurt	3827670	3837779	1	9
+Sofran Restaurant	18. Cd. Aksa Sitesi D:8/C, Yenişehir	3459621	3678445	1	9
+Birecik Sofrasi	1901. Sk. Umut Apt. Altı No:9/A, Yenişehir	3459502	3678382	1	9
+Kilis Sofrası	Sirinyer, Menderes Cd. No: 277- A, Buca	2714844	3839410	1	9
+Ödemiş Sofrası	256. Sk. No:4, Buca	2716934	3838289	1	4
+GÖMEÇ Sofrasi	Gömeç	2683968	3938814	3	4
+Gönül Sofrasi	İstanbul Cd. 12/B, Gebze	2941754	4078878	3	9
+Gönül Sofrası	Turan Güneş Cd, İzmit	2997457	4079121	1	9
+Burhaniye Sofrası	Hürriyet Cd. No:72, Burhaniye	2697735	3950188	1	9
+Şark Sofrasi	Harman Sok. No:48, Bakırköy	2880421	4097317	1	9
+Bahar Sofrası	6171/2. Sk. No:3/2, Bornova	2722396	3843290	1	4
+Bergama Sofrasi	Bankalar Cd. No:44, Bergama	2717978	3912105	1	9
+Turunç Sofrası	312. Sokak 10/b, Nazilli	2832553	3791599	1	9
+Konya Sofrası	Gönen	2765156	4010798	1	4
+Yudum Sofra	Mahallesi, Kızılay Cd. No:25/D, Karesi	2788264	3964536	1	9
+Hanımeli Sofrası	Gölbaşı Caddesi 41, Adıyaman	3827465	3776053	1	9
+Emirhan Sofrası	Turgut Özal Cd. No:7, Osmangazi	2895725	4025294	1	9
+Lezzet Sofrası	Ilgaz	3362442	4092399	1	4
+Lezzet Sofrasi	Atatürk Cad No:276/A, Gürün	3726706	3872188	1	9
+Lezzet Sofrası	Büyük Sanayi Sitesi 305. Sokak, Sanayi Sitesi No:17, Ortahisar	3975442	4099974	1	9
+Sofram İskender	54/A1 İş Merkezi, 64. Sk, Beylikdüzü	2868023	4098786	1	9
+Türkmen Sofrası	Fatih Cd. No:78, Esenyurt	2866404	4100862	1	9
+Havuzbaşı Sofrası	Cumhuriyet Cd, Babaeski	2709568	4142895	1	9
+Çıtır Sofrası	Başakşehir Yeşilvadi Caddesi No:13 Metrokent	2880324	4110838	1	9
+Nizip Sofrası	İkbal Sk. No:14, Güngören	2887100	4102569	1	9
+Sofular Hamamı	Sofular Caddesi 28, Fatih	2894870	4101362	33	9
+Diyarbakır Sofrası	Kıbrıs Cd. No:7, Sinop	3515015	4202610	1	9
+Develi Sofrası	Doğanbey Cd. No:30, Güngören	2887271	4102969	1	9
+Kul Sofrası	Bican Bağcıoğlu Ykş. Sok. No:7, 34093, Fatih	2893280	4102073	1	9
+Bereket sofrası	Şht. Piyade Er Yaşar Yeşilkır Sk. No: 3B, Zeytinburnu	2889568	4098649	3	9
+Dr. Sofram	Kocatepe Cd. No:8, Bayrampaşa	2889682	4104970	1	9
+Cuma Sofrası	Yedişehitler Mahallesi, Hilmi Çakmakçı caddesi, 219/A, ISPARTA/MERKEZ	3053969	3777788	1	9
+Mırra Soft	A. Hilmi Nalçacı Caddesi 10B, Selçuklu	3249342	3788662	2	9
+İncek Sofrası	Turgut Özal Bulvarı 3, Gölbaşı	3271048	3981255	1	9
+Fatıma'nın Sofrası	Açık pazar yeri, Mithat Dülge Cd. 2/A, Avanos	3484464	3871492	1	9
+Sofa Hotel	taş köprü karşısı, evranos restaurant üstü, 202 sokak no:9, Avanos	3484353	3871772	4	9
+Soffy's Kitchen	Camii Sokak 18, Nevşehir	3482825	3864236	1	9
+Ankara Sofrası	Kabil Cd. No:74/B, Çankaya	3282786	3988330	1	9
+Divan Sofrasi	Şanlıdere Cd. No:29, Şahinbey	3738880	3704750	1	9
+Madam Sofia	23 Nisan Cd. No:2, Adalar	2912840	4087411	2	9
+Sahil Sofrası	3024. Sk. No:18, Gebze	2942830	4076969	1	4
+Beyler Sofrasi	Talatpaşa Blv No:116 D:A, Altındağ	3286585	3993345	1	9
+Sofares Mobilya	Tandoğan Cd. 11 . Sokak no 54, İnegöl	2952795	4007020	33	9
+Erzurum Sofrası	No:539, Gebze	2941157	4078224	1	4
+Sofra Locale	Çardak sokak no: 6/A Osmanbey apt, Kadıköy	2909692	4097450	1	9
+Erenler Sofrasi	Prof. Dr. Ali Nihat Tarlan Cd No:10, Kadıköy	2909512	4095518	1	9
+Tevazu Sofrası	Tevazu Sokak 20, Ümraniye	2911772	4100899	1	9
+Kuzeyin Sofrası	Ankara Cd. No:353/C, Pendik	2930320	4091485	1	9
+Kahvaltı Sofrası	Pazar Cd, Giresun	3844240	4090777	2	9
+Sofular Köftecisi	Sofular Köyü Cad, Şile	2949146	4117629	1	9
+Ayaş Sofrası	ÖMEROĞLU MAHALLESİ ŞHT.YZB. YUSUF ZİYA ERTEM CD., TÜRKİYE PETROLLERİ, Ayaş	3232925	4001883	1	9
+Asrın Sofrası	Aşağısoku, Mobilyacılar Sk. Gençler Oto Lastik Yanı 14300 Bolu Merkez	3162870	4073769	1	9
+Şehzade Sofrası	Bornova Cd. No: 78, Atakum	3628358	4132295	2	9
+Sini Sofram	Kazimkarabekir Mah, İlkadım	3632673	4126338	1	9
+Selçuklu Sofrası	Çiğdem Sk. No:4, Elbistan	3719497	3819834	1	9
+Amasra Sofrası	Hamam Sk. No:2/A, Amasra	3238688	4174830	1	9
+Alim Sofrasi	Yeni Sanayi Mahallesi Haydar Efendi Caddesi No:346f, Adıyaman	3825340	3775989	1	9
+Kazıkbeli Sofrası	Söğüteli Köyü, Kazıkbeli yaylası, Gumushane	3892020	4054009	1	9
+Sevinç'in Lezzet Sofrası	İSKELE MAH. 86 SK, Atatürk Cd. No:26 Kapı No:2 AB, Datça	2768567	3672664	1	9
+Kayseri Sofrası Öğretmenevleri	899. Sk. H.İbrahim okur apt No:60/B, Konyaaltı	3064473	3687665	1	9
+Urfa Lezzet Sofrası	Üniversite Caddesi no:9a, Bingöl	4049221	3889971	3	9
+Halil İbrahim Sofrası	Söke	2734187	3773917	1	4
+Halil İbrahim Sofrası	Bağlar mah, Atatürk Cd. 4/B, Bağcılar	2882675	4103114	1	9
+Halil İbrahim Sofrası	Turhan Cemal Beriker Blv. No:562, Seyhan	3524078	3699704	1	9
+Halil Ibrahim Sofrasi	surkav is merkezi Balikligöl, Eyyübiye	3878769	3714813	1	9
+Gönül Sofrası Manavgat	Hastane Cd. No:30, 07600, Manavgat	3144140	3679095	1	9
+Kartal Kokoreç Sofrası	Güler Apartman, Ata Caddesi No:163_c/13, Balçova	2705863	3838582	1	9
+Öz Urfa Sofrası	6108/1 Egemenlik Sokak No:6, Bornova	2724352	3842566	1	9
+Aile Balık Sofrası	Gedikler Cd. No:32, Eşme	2895997	3839824	1	9
+Şef Adana Sofrası	194. Sk. No:2 D:4, Salihli	2814700	3847718	1	4
+Meşhur Adana Sofrası	Atatürk Cd, Nilüfer	2884661	4022600	1	9
+Âbad Türk Sofrası	Ulucami Cd. No: 33, Osmangazi	2906126	4018443	1	9
+Doğancı Köy Sofrası	Doğancı Köyü İç Yolu, Bursa	2896296	4013199	1	9
+Doğancı Köy Sofrası	Doğancı Köyü Orhaneli yolu üzeri 8. Km, Nilüfer	2897720	4018296	1	9
+SOFRAM 2007 (Yakuplu)	Yakuplu ÖZAL CAD. İŞMERKEZI NO:43 İÇ KAPI NO:5, Beylikdüzü	2868029	4098777	1	9
+Sultan Şark Sofrası	Eski Edirne Asf. No:618/B, Sultangazi	2886314	4110043	1	9
+Akdeniz Hatay Sofrası	Ahmediye Cd. No:44, Fatih	2894576	4101383	1	9
+Miço Antep Sofrası	Başvekil Cd. No:41 D:B, Fatih	2893206	4101302	1	9
+Sofyali 9 Restaurant	Sofyalı Sk. No:7, Beyoğlu	2897443	4102940	1	9
+Antik Sofya Hotel	Küçük Ayasofya Mahallesi, Camii, N0 70Fatih	2897261	4100306	4	9
+Mevsim Balık Sofrası	Kamil Caddesi 74, Bayrampaşa	2890666	4104899	1	9
+Necdet Usta Sofrası	Cumhuriyet Meydanı No:28 D:C, Gaziosmanpaşa	2891266	4105769	1	9
+Adana Şark Sofrası	621. Sk. No:58 D:2A, Gaziosmanpaşa	2889727	4108696	1	4
+Trios Software & Design	Ortaköy Bestekar Ahmet Çağan Sokak No:21 D:1, Beşiktaş	2902204	4105344		9
+Tokat Sofrası Çengelköy	Sultan Murat Cd. No: 8, Üsküdar	2907481	4105759	1	9
+Fadul Deniz Sofrası	Söylemez Sk. no:2, Meram	3248961	3786522	1	9
+Nezih Konya Sofrası	Esari Zade 1. Sk. No:1, 42030, Karatay	3250355	3787141	1	9
+Öz Gaziantep Sofrasi	108. Cd. No:16, Isparta	3054185	3777876	1	4
+Sofular İlk ve Ortaokulu	Sofular Köyü, Pazarlar	2916140	3894939	10	9
+Urfa Sofrası Akşehir	Eski Yoğurt Pazarı No:3, Akşehir	3141545	3835863	1	9
+Adana Sofrası Yaşamkent	3158. Cd. No:38 B:3-4, Çankaya	3265126	3985405	1	4
+Ocakbaşı Urfa Sofrası	Atatürk Caddesi Çarşı Meydanı No:13, Avanos	3484730	3871880	1	9
+Sultan Sofrası Ürgüp	Atatürk Blv. no:31, Ürgüp	3491195	3863099	1	9
+Ceasar Sofulu Ilkokulu	Sarıçam	3541030	3703070	10	4
+Kayseri Ziyafet Sofrası	Lise Cd. No: 10/D, Melikgazi	3548809	3871499	1	9
+Yeni Anadolu Sofrası	Cevizlidere Cd. No:88/C, Çankaya	3281788	3987716	1	9
+Buyuk Erzurum Sofrasi	26, Kumlar Cd, Kartal	2916736	4089745	1	9
+Afyon Kahvaltı Sofrası	18C-18D, Ataşehir Blv	2912597	4099271	1	9
+Göynük Lezzet Sofrası	Göynük	3078550	4039853	1	4
+Öz Osmanlı Sofrası	Şht. Ömer Halisdemir Blv No:170, Altındağ	3287954	3997206	1	9
+Öz Bağlum Sofrası	Bağlar Cd. No:5, Keçiören	3283823	4006131	1	9
+Kadıoğlu Şehzade Sofrası	8 Arasta Sok, Safranbolu	3269233	4124539	1	9
+Öz Diyarbakır Sofrası	İstasyon Cd. No: 32/A, Çarşamba	3672025	4120066	1	9
+Sofia guzellik salonu	Gazi Ali Düşün Cd, Şehitkamil	3734517	3707877	33	9
+Ciğer'Cee Mersin Sofrası	Tokat	3654924	4033218	1	4
+Münire Sultan Sofrası	Münire Medresesi Girişi, Hepkebirler Mah. Mehmet Feyzi Efendi, Cad, Kastamonu	3377568	4137670	1	9
+Çaycuma Köy Sofrası	Fevzi Çakmak Cd, Çaycuma	3207766	4142187	1	9
+Birecik Mavi Sofra	Birecik kelaynak yolu üzeri	3798265	3704043	1	9
+Şanlıurfa İrfan Sofrası	50. Sokak 28A, Haliliye	3880697	3715189	1	9
+Dostlar Urfa Sofrası	Yenişehir Mahallesi Ravza Cad, 1 Apt, Artuklu	4072059	3731904	1	9
+Çağ Urfa Sofrası	SSK Cd. No:4, Artuklu	4072413	3732033	1	9
+Aygören Lezzet Sofrası	Karabina küme evleri, Karabina sokak no:65, Ortahisar	3965153	4091423	1	9
+Divan Sofrasi 29	Hasan Bey Cd. No:18, Gümüşhane	3948040	4045924	3	9
+Sofia Beach Residence	YALINCAK, Deniz Sk. NO 32, Ortahisar	3982413	4098505	4	9
+Kulakkaya Aile Sofrası	Giresun Yavuzkemal Kulakkaya Yaylası, Dereli	3833929	4069954	1	9
+Sofu Baba Cami	İpek Yolu Cd. No:185, İpekyolu	4336977	3849061	8	9
+Ayşe Hatun Sofrasi ve otel	1107. Sokak, Çeşme	2628404	3831070	1	9
+Fethiye Şoförler Ve Otomobilciler Odası	Atatürk Cd. No:67/11, Fethiye	2911858	3662215		9
+Kayseri Sofrası Mantı Restaurant	Metin Kasapoğlu Cd. No:37, Muratpaşa	3072145	3686896	1	9
+Lezzet Sofrasi Kahvalti Salonu	Silifke Cd, Erdemli	3421785	3652757	1	9
+Mavi Sofra Aile Restaurant	Binali Yıldırım Caddesi 5, Erdemli	3431398	3660239	1	9
+Sofioğlu Fındık Lahmacun and Humus	Güvenevler mah Dumlupınar caddesi doğan yıldız iş merkezi, no:16/c, Yenişehir	3458755	3678181	1	9
+Adana Sofrası Mirza Usta	Antalya Blv. 25/A, Manavgat	3135807	3681787	1	9
+Antakya Sofrası Marca Restaurant	Yuvam Sitesi 124, Kuşadası	2726929	3779665	1	9
+Al Yazmalı Köy Sofrası	Kirazlı Mahallesi Merkez Sokak No:687 Aydın Kuşadası Yolu Üzeri	2735888	3783013	1	9
+Sofra Restoran ve Düğün Salonu	Mimar Sinan Blv. 286/A, Yunusemre	2735939	3860396	1	9
+DUTLU BAHÇE Köy Sofrası	Aydın - Muğla Karayolu Dorumlar, Çine	2796395	3769022	1	9
+Bursa Adana Sofrası Heykel	Ünlü Caddesi 1, Osmangazi	2906896	4018245	1	9
+Afiyet Kofte Kastamonu Sofrasi	Güvercin Cd. No:3, Küçükçekmece	2877492	4100883	1	9
+Ibrahim Halil Sark Sofrasi	Dağ Yolu Sokak No:117, Bağcılar	2885932	4104315	1	9
+ÇErkezkÖY HalİL İBrahİM Sofrasi	Çerkezköy	2800058	4128858	3	4
+Ozbek Sofrasi ve Pide Salonu	54/1. Sokak 28, Zeytinburnu	2890238	4099207	1	9
+Sofular Molla Hüsrev Camii	Fatih	2894861	4101346	8	4
+Halil İbrahim Şark sofrasi	Sofular Cd. No:10, Fatih	2894833	4101270	1	9
+Kol Köfte Tarihi Sofram	Malazgirt Sk. No:18 D:1a, Bayrampaşa	2890183	4103725	1	9
+Ala Sofya Art & Coffee	Prof. Dr, Prof. Kazım İsmail Gürkan Cd. No: 15A, Fatih	2897520	4101054	2	9
+Yigit Sofram Gozleme ve Kahvalti	Kılıçalipaşa Mahallesi Sıraselviler Caddesi, Yeni Yuva Sk. 31 A, Beyoğlu	2898329	4103147	1	9
+Yenİ HalİL İBrahİM Sofrasi	Demiryolu Cd. No:5, Eğirdir	3082434	3787757	1	9
+Toprak Ana Kır Sofrası	Afyon Uşak Yolu, Banaz	2975521	3874134	1	9
+Vasfi Usta Antep Sofrasi	a, Balgat Mahallesi, 1412. Sokak No:4, Çankaya	3281769	3990805	1	9
+Sinop Sofrası Halime Şahin	Prof. Dr. Necmettin Erbakan Cd No: 8 D:B, Ataşehir	2911696	4096987	1	9
+Nur Abla Karadeniz Sofrası	Alemdağ Caddesi 538B, Ümraniye	2912633	4102407	1	9
+Nur Abla Karadeniz Sofrası	Alemdağ Caddesi 538B, Ümraniye	2912881	4102046	1	9
+Daxom Doğalgazlı Hermetik Şofben	Marmara Caddesi 74, Ümraniye	2909693	4101711		9
+Halil ibrahim sofrası izmit	ömerağa mah.Şehabettin bilgisu Cad 44 müftülüğün karşısı, Tramvay, İzmit	2992939	4076225	1	9
+Bafra Öz Diyarbakır Sofrası	Atatürk Blv. no: 87/A, Bafra	3590732	4156254	1	9
+Padişah sofrası opet yanı	İstanbul Cd, Çaycuma	3208858	4140829	1	9
+Malatya Gunduzbey Yoruk Sofrasi	Malatya,yeşilyurt, 44910 Yesilyurt, Malatya, Turkey	3826419	3827527	1	9
+ÖZ Diyarbakır Sofrası Ayancık	Cahit Öved Caddesi 4/a, Ayancık	3458870	4194698	1	9
+Koy Sofrasi Balik Lokantasi	Balıkçıları köyü aşağı mevkii, Rize	4064251	4106530	1	9
+Hatay Sultan Sofrasi Kahvalti Evi	Karaçay 2 sk no:39, Arsuz	3582893	3635778	1	9
+Sofioğlu Fındık Lahmacun & HUMUS TARSUS	Abacı İş Hanı, 3403. Sk, Tarsus	3489548	3691518	1	9
+Yiğithan Sofrasi ve Yöresel Van Kahvaltı	Halkalı, Hürriyet Cd. No:33, Küçükçekmece	2880268	4104690	1	9
+Sofa Erzurum Cağ Kebabı Bağcılar	8. Sk. NO:19 D:21A, Bağcılar	2881953	4102843	1	4
+Etliekmek 1.42 Eskişehir Konya sofrası	Maide Bolel Huzur Evi Caddesi 1A, Odunpazarı	3053473	3976728	1	9
+Haydar Ustanin Yeri Gonul Sofrasi	3. Vatan Cd. D:217, Yıldırım	2909613	4020725	1	9
+Lezzet Sofrası Musa Ustanın Yeri	Aksoy Sokak 20, Terme	3697301	4120936	1	9
+Yunus Emre Gaziantep Sofrasi Cafe Restaurant	Devlet Sahil Yolu no:28, Ünye	3728716	4113132	1	9
+Altınoluk Köşk Sofrası & Lokanta & Cafe - Beach & Emlâk	Barbaros Caddesi 16, Edremit	2674484	3956706	1	9
+Ümraniye Motorlu Taşıt Sahipleri ve Şoförleri Esnaf Odası	Mert İş Merkezi, Mithatpaşa Caddesi 5, Ümraniye	2909895	4102459	22	9
+Sofram	Gazeteci Hasan Tahsin Cd. No:8, Karabağlar	2711599	3840229	33	9
+Sofrası	Doğanbey Cd, Osmangazi	2906186	4018940	1	9
+Soficake.tr	1597. Cadde 55, Çankaya	3274972	3988135	33	9
+Sultan Sofrası	Kubilay Cd. 3/A, Kağıthane	2900263	4108280	1	9
+Sultan Sofrası	Atatürk Bul.Cumhuriyet Mah. No.46, Atatürk Cd. No:46, 19 Mayıs	3607829	4149477	1	9
+Sultan Sofrasi	Kağızman Cd. No:7, Ağrı	4305055	3972012	1	9
+Urfa Sofrası	Atatürk büstü arkası, Bayır İskele meydanı, Kordonboyu Sk. No:24, Armutlu	2883662	4050920	1	9
+Adana Sofrası	Pabuççular Cd. No:21, Adapazarı	3039906	4077222	1	9
+Sofra Restorant	sofra restoran, Kayabal Cd. no 17, Marmaris	2822677	3680149	1	9
+SOFRA Lokantasi	Atatürk cad. Belediye karşısında, Ardeşen	4099294	4119232	1	9
+Sofra Bar	Maraş Cd, Ortaca	2864096	3683335		9
+Malatya Sofrası	Sinop İnebolu Yolu No:37, Ayancık	3458786	4193616	1	9
+Paşa Sofrası	Yakutiye	4127136	3991048	1	4
+Karadeniz Sofrası	Hürriyet Cd. 202/A, Aliağa	2697713	3880196	1	9
+Köy Sofrası	Kirazlı Camlık Yolu Üzeri, Kuşadası	2737428	3783067	1	9
+Köy Sofrası	35009. Sk. 31 B, Seyhan	3532007	3698761	1	4
+Antep Sofrası	Adnan Kahveci Cd. No:44, Sarıyer	2904158	4113018	1	9
+Antep Sofrası	Barboros Cd. No:4, Çınarcık	2911834	4064660	1	9
+Antep Sofrasi	Fatih Sultan Mehmet Cd, Ümraniye	2909696	4102739	1	9
+Sofi Brasserie	Parador Sky Oteli, Ananas Sk. No:2, Alanya	3202940	3653859		9
+Gönül Sofrası	372. Sk. No:36, Çine	2804885	3761932	1	4
+Gönül Sofrası	Fırın Sokak 2, Avanos	3484651	3871810	1	9
+Gönül Sofrası	Bahçelievler Cd. Zümrüt Sitesi B Blok No 6/D, Talas	3555209	3868920	1	9
+Balik Sofrasi	İstasyon Caddesi 44, Ceyhan	3581197	3702408	1	9
+Gulistan Sofrası	Gonca Sokak 29, Beşiktaş	2922306	4089816	1	9
+Sofular Koyu	Harmanın kaşı mah, Durağan	3520444	4136148	24	9
+Ege'nin Sofrasi	Selçuk	2743267	3794333	1	4
+Ege Sofrası	Atatürk Blv. No: 121/A, Nazilli	2834113	3791932	1	9
+Balkan Sofrası	316. Cadde 211, Akhisar	2781709	3892943	1	9
+Yayla Sofrasi	Doktor Cevdet Nasuhi Savran Sok. Özen İş Merkezi 2/B, Menteşe	2835695	3721006	1	9
+Konya Sofrası	Oruçreis Giyimkent 5. Sokak & Giyimkent Sitesi No:8 D:-5 B, D:41, Esenler	2887009	4106882	1	9
+Halilibrahim Sofrası	Ferah Cd. 12a, Demirci	2865564	3904402	1	9
+Sofa Cafe	1608. Cd, Çankaya	3274905	3986431	2	4
+Zahir Sofrasi	Seval Sk. No:5, Osmangazi	2895508	4025538	3	9
+Lezzet Sofrası	Mevlana Cd. No:109, Yıldırım	2912370	4018260	1	9
+Tirilye Sofrası	İskele Cd No:39, Mudanya	2879598	4039217	1	9
+Hükümran Sofrası	İmrahor İlyasbey Cd. No:133, Fatih	2892538	4099468	1	9
+Bizim Sofra	Hüseyin Ağa Cami Sokak 20, Fatih	2896817	4100962	1	9
+Padishah sofrasi	Abide-i Hürriyet Cd no:177a, Şişli	2898759	4106272	1	9
+Hemsin Sofrası	15. Sok. No:471, Sarıyer	2901588	4111637	1	9
+Serinhisar Sofrası	Cumhuriyet, D585, Serinhisar	2928264	3756308	1	9
+Sofular Kasabı	Sofular köyü Menderes mah azerbaycan cad no 4 kat 1, Pazarlar	2916022	3894946	33	9
+Sofor Evleri	Uluçam Sokak 19, Odunpazarı	3052601	3974469	4	9
+Atiker Software	Akademi Selçuk Üniversitesi Teknoloji Geliştirme Bölgesi Gürbulut, Selçuklu	3250740	3800199		9
+Akdeniz Sofrası	Nursultan Nazarbayev Bulvarı 2, Seyhan	3531483	3702216	1	9
+Türkühane Sofra	Çankaya	3282087	3989671		4
+Yıldız Sofrası	Tiflis Cd. No:34, Çankaya	3286336	3987273	1	9
+Harman Sofrası	Kovan Sk. 29/A, Altındağ	3287015	3996130	1	9
+Tomara Sofrası	Eski Ankara Asfaltı Cad. 198/1, Tuzla	2939131	4090698	1	9
+Haciaskerin Sofrasi.	Fevzi Çakmak Caddesi 67, Çayırova	2939825	4085303	1	9
+Erenler Sofrasi	Atatürk Cad. Tecer İş Merkezi No:5, Sivas	3702077	3974887	1	9
+Kandıra Sofrası	"İzmit, Kandıra"	3006657	4089573	1	9
+Bakircilar Sofrasi	Feridun Özbay Cd. No:2, İzmit	2992448	4076384	1	9
+Sofra Pide	Belsa Sk. No:27, İzmit	2992871	4076533	1	9
+Sofular Camii	Adapazarı	3039768	4079391	8	4
+Sofya Restaurant	Yenikent mahallesi toki cadesi yeni devlet hastane karşisi no, D:5, Kızıltepe	4062642	3722761	1	9
+Sofuoğlu Sigorta	Beş Ofis, Adres Maraş caddesi, Postane Sk. Kat 3, Ortahisar	3972470	4100658		9
+Hekim Sofrası	ayakkabıcılar sitesi sokak no 86, Ortahisar	3974891	4098858	1	9
+Soft Ambalaj	Organize Sanayi Bölgesi 3. Cadde No: 18, Beşiri	4124682	3789942		9
+Dönerci sofi	Ağrı eski Van caddesi, 1301. Sk. No:22	4305143	3971854	3	9
+Marmaris Şoforler Odasi	Sariana Mahallesi, Marmaris	2827703	3685634		9
+Mavi Lezzet Sofrasi	Merkez So, Finike	3014478	3629922	1	9
+Halil ibrahim Sofrasi	Osman Bölükbaşı Cd. No:2, Erdemli	3432257	3661370	1	9
+Halil Ibrahim Sofrası	79019. Sk, Çukurova	3531257	3703318	1	4
+Halil İbrahim Sofrası	Halil İbrahim Sofrası, Boğaz Cd. No:2013, Bartın	3227856	4164592	1	9
+Birecik Sofrası Kuşadası	Turizm Sokak 25A, Kuşadası	2726561	3785825	1	9
+Caferli Köy Sofrası	Kuşadası	2731823	3775819	1	4
+Siskon Software and Automation	DEÜ Merkez Yerleşkesi Depark Beta Binası, Doğuş Cd. No:207/AG Kat: 2, Buca	2720729	3836597		9
+FunTime & SoftPlay Mavibahçe	Aziz Nesin Bulvarı 22, Karşıyaka	2707714	3847241	33	9
+Değirmen Köy Sofrasi	Efeler	2784195	3788290	1	4
+Bodrum Şoförler Odası	Kıbrıs Şehitleri Caddesi 109, Bodrum	2742187	3827275		9
+Ziya Şark Sofrası	Beylerbeyi Çamlıca Cd. No:18, Üsküdar	2904575	4104461	1	9
+Mardin Kaburga Sofrası	Kennedy Cad. no:85/B, Bakırköy	2888410	4097834	1	9
+Ahsen Hatay Sofrasi	ترابزون،, Arsin	3993284	4095455	1	9
+Soffany Gsm Teknolojileri	Fındıkçılar Sokak 13, Fatih	2896953	4101643	33	9
+Omur Sark Sofrasi	Çiçeksuyu Cd. No:1 D:1, Eyüpsultan	2892051	4108158	1	9
+Özcan Lezzet Sofrasi	54. Sk. No:75, Merkezefendi	2909357	3780013	1	4
+Tabiat Sofrası Hilmiye	Gündüzlü Köyü Yolu, İnegöl	2960297	3995863	3	9
+Sofram Yemek Salonu	Aliya Izzetbegoviç Cad. No:24, Tepebaşı	3048802	3977960	1	9
+YalvaÇ Sultan Sofrasi	Hükümet Cd, Yalvaç	3118000	3829527	1	9
+Hacıbabanınyeri Antep Sofrası	Karlıdağ Cd. No:45, Yıldırım	2909164	4019436	1	9
+Sakarya Meydan Sofrası	1108. Sk, Gebze	2943635	4079824	1	4
+Sultan Baba Sofrası	Gebze Küçük Sanayi Sitesi	2946552	4080354	1	9
+Salim Baba Sofrasi	Çayırova Mahallesi 5201. Sokak &, Orta Cd. No:15	2937023	4081304	1	9
+SOFRA Köy evi	Selimiye Köyü İç Yolu, Gölcük	2979915	4067451		9
+Minik Yörem Sofrası	Şht. Mehmet Erdem Cd. No:1, Kızılcahamam	3264794	4047124	1	9
+Nallıhan Dostlar Sofrası	Namık Kemal Cd. 6/2, Nallıhan	3135171	4018572	1	9
+Çiftlik Antep Sofrası	Prof. Muammer Aksoy Cd. No:92, Gölcük	2979107	4072160	1	9
+Karasu Antep Sofrası	Doğu Karadeniz Caddesi 14A, Karasu	3069478	4110933	1	9
+Hünkâr Konya Sofrası	Muhsin Yazıcıoğlu Blv. No:45/D, Serdivan	3037160	4076506	1	9
+Sofa Pasta Cafe	1003. Cd. No:15, Karabük	3266353	4121813	33	4
+Öz Diyarbakır Sofrası	Bahariye Cd. No:56, İlkadım	3633566	4128412	1	9
+Öz Diyarbakır Sofrası	Öz Diyarbakır Sofrası, Atatürk Bl. no:44, Atakum	3630313	4132615	1	9
+Öz Diyarbakır Sofrası	Erek Cd. No:36, Erbaa	3656987	4067335	1	9
+Sofram Bafram Pidesi	22. Sk. No:20-A, Atakum	3626877	4133577	1	4
+Havuzbası Malatya Sofrası	Özsan San. Karşısı Huzur Evi Yanı, Yeşilyurt	3822860	3833397	1	9
+Sofuoğlu Yemek Salonu	Büyük Cami Sk. No:4, Of	4026785	4094484	1	9
+Midyat Çağ Sofrası	Cumhuriyet Blv, Midyat	4134103	3742417	1	9
+Annemin Vefa Sofrası	Suvaroğlu Caddesi 61E, İpekyolu	4337867	3850466	1	9
+Sofra tavuk döner	Cumhuriyet Blv. No:122, Oltu	4199378	4054564	1	9
+Lezize Van Kahvaltı Sofrası	Yenibademli Yol, Gökçeada	2590224	4022829	1	9
+Konya Mevlana Sofrası Fethiye	Ölüdeniz Caddesi 11, Fethiye	2913264	3662353	1	9
+Beyaz Sofra Ev Yemekleri	346. Sk. No: 5/A, Buca	2715410	3839116	1	4
+Şoförler Psikoteknik Değerlendirme Merkezi	1368. Sk. No:1, Konak	2714199	3842267		4
+Sofra Restoran Kebap Doner	Fatih mah. İstasyon caddesi No:51, Şehitler Parkı Karşısı, Tire	2772761	3809471	1	9
+Muğla Şoförler ve Otomobilciler Odası	İkizler Sk, Menteşe	2836655	3721653		9
+Abidin Usta Osmanlı Sofrası	Matlin PLAZA, İstanbul Cd. No:492/A, Osmangazi	2906429	4024731	1	9
+Basri Usta Urfa Sofrası	Eski Edirne Asfaltı Caddesi 238, Gaziosmanpaşa	2889135	4107101	1	9
+Tahtaköprü Sofrası Lezzet Doğası	Domaniç Cd. 21 km, İnegöl	2964923	3994346	1	9
+Sarkıt Gıda Doğadan Sofranıza	Yenimahlle, Yenimahalle	3282693	3995274	17	9
+Ekrem Usta ADANA Sofrası	Ankara Yolu, Melikgazi	3537980	3875465	1	9
+Tosya ŞOfÖRler Esnaf Odasi	100. Yıl Caddesi 46, Tosya	3404121	4101326		9
+Sofular imam hatip ortaokulu	Sofular mahallesi, Altınozu	3617320	3611108	10	9
+Seb Otelcilik ve Devran Sofrası	Atatürk Bul. No:168 D:1, Ortahisar	3977991	4099359	4	9
+Anne Sofrası Ev Yemekleri	Halk Eğitim Merkezi, Gazi Ahmet Muhtar Paşa Cd. No:41/D, Kars	4309433	4060587	1	9
+Sultanzade Hatay Sofrası Ev Yemekleri	Atatürk Cad, Alanya	3210719	3648278	1	9
+NazarkÖY Alİ Dayinin YÖRÜK Sofrasi	nazarköy, Bornova	2723192	3843372	3	9
+Yenice Soforler Ve Otomobilciler Esnaf Odası	Yenimahalle, Yenice	2725793	3992942		9
+Sofulu Anadolu İmam Hatip lisesi	Saimbeyli Caddesi 21, Sarıçam	3542670	3704280	10	9
+Urfa Halil İbrahim Şark Sofrası	Denizciler Cd. No:2/A, Altındağ	3285899	3993795	1	9
+Yeşil Vadi Bir Sofra Hikayesi	Düzce Akçakoca Yolu	3114970	4093468	1	9
+Nizip Şoförler ve Otomobilciler Esnaf Odası	Cumhuriyet Cd. No:57, Nizip	3778986	3700626	33	9
+Kızıltepe Şoförler ve Otomobilciler Esnaf Odası	Atatürk Sokak 10, Kızıltepe	4058492	3719174		9
+Öz Konya Etli Ekmek Kebap Sofrası	Ölüdeniz Mahallesi Atatürk Caddesi, Hisarönü Kavşağı No:1 D:5C, Fethiye	2914101	3657040	1	9
+Ankara Umum Otomobilciler ve Şoförler Esnaf Odası	Çankaya Ünv	3282986	3993221		9
+Umraniye Belediyesi Halil Ibrahim Sofrasi Ve Asevi	Necip, Ümraniye	2917141	4101701		9
+Tavacı Şükrü Kaburga Sofrası Fahri Kayahan Şube	Tavacı Şükrü Turgut Özal, Fahri Kayahan Blv, Yeşilyurt	3826522	3833987	1	9
+Sofra	Cennet Koyu Çomça Mevkii, Bodrum	2741063	3712786	1	9
+Sultan Sofrası	Sultan Sofrası, Atatürk Cd. No:54, Pamukkale	2910381	3796296	1	9
+Sultan Sofrası	Çevre Yolu Osmangazi Cd No:25 D:11, Hendek	3073759	4079306	1	9
+Sofa Kafe	Tarla Sk, Çanakkale	2640322	4014835	2	9
+Urfa Sofrası	Aydın Caddesi 174, Torbalı	2736235	3816024	1	9

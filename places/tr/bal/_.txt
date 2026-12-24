@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_57_82 3_59_81 3_70_74 3_54_83 3_58_80 3_53_80 3_55_82 3_54_82 3_52_80 3_72_73 3_55_83 3_58_82 3_57_81 3_53_78 3_54_76 3_58_81 3_53_77 3_54_77 3_54_81 3_53_76 3_65_79 3_54_74 3_53_79 3_61_73 3_52_79 3_74_82 3_51_80 3_55_79 3_55_80 3_79_82 3_63_82 3_69_73 3_75_82 3_55_75 3_52_81 3_76_76 3_70_73 3_68_78 3_60_79 3_55_76 3_71_80 3_54_75 3_70_84 3_62_73 3_52_78 3_55_81 3_78_82 3_65_82 3_53_83 3_53_82 3_56_73 3_78_75 3_70_77 3_77_74 3_61_75 3_81_74 3_63_73 3_69_81 3_81_80 3_56_74 3_55_73 3_58_75 3_83_75 3_57_73 3_57_80 3_56_82 3_64_75 3_76_81 3_69_83 3_56_76 3_60_72 3_59_72 3_59_73 3_58_73 3_82_79 3_58_77 3_54_78 3_60_80 3_64_83 3_78_81 3_80_81 3_87_79 3_61_79 3_72_82 3_73_81 3_58_72 3_60_73 3_74_74 3_61_72 3_74_73 3_72_74 3_59_82 3_82_82 3_73_80 3_66_79 3_64_72 3_65_72 3_62_82 3_64_73 3_65_73 3_66_73 3_67_72 3_84_74 3_66_72 3_68_72 3_68_73 3_73_75 3_75_81 3_56_80 3_66_74 3_67_73 3_70_81 3_63_75 3_55_74 3_60_81 3_80_75 3_84_75 3_80_77 3_76_80 3_57_76 3_78_79 3_72_72 3_58_79 3_59_78 3_54_80 3_54_73 3_71_73 3_71_72 3_59_80 3_62_77 3_74_76 3_60_82 3_65_76 3_69_77 3_54_79 3_71_74 3_68_83 3_55_78 3_79_81 3_78_77 3_55_77 3_56_75 3_81_82 3_61_82 3_65_75 3_56_77 3_57_77 3_57_78 3_69_75 3_86_76 3_57_75 3_67_82 3_56_78 3_56_79 3_61_81 3_61_74 3_61_77 3_71_77 3_57_79 3_70_83 3_57_74 3_68_76 3_64_74 3_68_75 3_56_83 3_62_81 3_70_79 3_58_74 3_59_74 3_59_75 3_60_75 3_60_74 3_62_74 3_63_74 3_62_75 3_59_76 3_58_76 3_88_79 3_60_76 3_59_77 3_80_76 3_69_82 3_59_79 3_61_76 3_62_76 3_62_78 3_63_78 3_63_79 3_63_77 3_63_76 3_64_76 3_64_79 3_64_78 3_60_78 3_60_77 3_65_80 3_68_74 3_67_74 3_67_75 3_66_76 3_67_76 3_69_76 3_70_75 3_71_75 3_65_78 3_70_76 3_87_75 3_67_77 3_68_77 3_67_78 3_66_78 3_68_79 3_70_78 3_69_78 3_67_79 3_69_79 3_71_83 3_79_78 3_77_81 3_63_80 3_63_81 3_64_80 3_62_80 3_64_81 3_75_76 3_82_75 3_66_80 3_68_80 3_67_81 3_66_81 3_71_81 3_72_80 3_64_82 3_68_82 3_70_82 3_71_82 3_71_71 3_72_71 3_67_83 3_73_72 3_73_73 3_71_79 3_72_81 3_72_75 3_72_79 3_72_77 3_72_83 3_73_74 3_84_76 3_73_82 3_73_76 3_74_79 3_73_79 3_74_80 3_74_81 3_65_83 3_66_82 3_78_74 3_75_74 3_75_75 3_74_75 3_74_77 3_75_77 3_74_78 3_76_78 3_76_77 3_76_75 3_76_74 3_77_78 3_77_79 3_77_77 3_77_75 3_78_76 3_77_73 3_80_74 3_78_73 3_79_74 3_78_78 3_79_77 3_88_75 3_79_79 3_81_75 3_79_76 3_75_79 3_75_80 3_66_83 3_80_79 3_81_77 3_82_76 3_78_80 3_77_82 3_80_80 3_79_80 3_81_81 3_82_81 3_82_80 3_82_74 3_82_77 3_83_78 3_84_77 3_85_75 3_85_74 3_83_80 3_84_80 3_85_80 3_85_79 3_84_78 3_86_78 3_86_79 3_87_80 3_89_74 3_87_77 3_86_77 3_83_82 3_83_81 3_84_81 3_86_81 3_85_81 3_84_82 3_85_82 3_86_82
+Balıklama	Terziler Sk. No:29, Edirne	2655346	4167419	1	9
+By Balıkçı	Ataköy Marina, Bakırköy	2887896	4097190	1	9
+BalkonDoburca	3. Nilüfer Cd. No:29, Osmangazi	2900167	4018909	2	9
+Balıkev	İstinye Park Residence İç Yolu 1K, Sarıyer	2903417	4111069	1	9
+Balun	Köybaşı Cd. No:78, Sarıyer	2906992	4112148	2	9
+Balkan Restaurant	Dr. Sadık Ahmet Cd. No:41, Osmangazi	2906736	4019596	1	9
+Cura Balık	6188. Sk. No:3/A, Çeşme	2642281	3833221	1	4
+Yücel Balık	3264/1. Sk. No:3-4, Çeşme	2629805	3832749	1	4
+Su Balık	Atatürk Blv. No:85/B, Çeşme	2630609	3832578	1	9
+Adres Balık	Yorgo Seferis Sokak 10/b, Urla	2677046	3836487	1	9
+Balıkesir/ Altınoluk	Altınoluk, Edremit, Balıkesir, Türkiye	2674435	3956934		9
+Cengiz Balikcilik	Doğancılar Cd. No:11 D:B, Üsküdar	2901360	4102492	33	9
+Altınoluk Balıkçısı	Altınoluk Sahil Caddesi, Edremit	2671974	3956444	1	9
+Yalı Balık	Mithatpaşa Cd. No 172, Güzelbahçe	2686687	3837408	1	9
+Balıkçı Yaşar	Atatürk Cd, Çanakkale	2640964	4011710	1	9
+Balikçim Yasem	Balık Pazarı Cd. No:7, Edirne	2655299	4167401	1	9
+Sandal Balık	Köybaşı Cd. No:178, Sarıyer	2906284	4111635	1	9
+Sandal Balık	Mihenk Sok, Gazi Paşa Cd. No:5, Yalova	2926881	4065828	1	9
+Cadde Balıkçısı	Belediye Cd. No: 10, Konyaaltı	3065525	3687598	1	9
+Konyaaltı Balıkçısı	Belediye Cd. manolya apt D:20/B, Konyaaltı	3065378	3687530	1	9
+Balkan Lokantası	Ankara Cd. 35/A, Fatih	2897476	4101360	1	9
+Çalış Balıkçısı	Çalış Sahili, 1054. Sk. No: 66, Fethiye	2910814	3666302	1	9
+Balkaya Hotel	Org. Mustafa Muğlalı Cd. No:31, Fethiye	2914991	3658003	4	9
+Balikcinin Yeri	Büyük Liman Cad 57/A, Amasra	3238836	4174887	1	9
+Nesceli Balik	108. Sk, Finike	3014432	3629728	1	4
+Balsüzen Makina	680. Sk. No:41, Muratpaşa	3069301	3690631		4
+SADE Balık	1540. Sk, Muratpaşa	3074213	3685595	1	4
+Balıkçı İrfan	1504. Sk. No:1, Muratpaşa	3074528	3685537	1	4
+Balıkçı İsa	Balıkçı İsa, Lara Caddesi 100A, Muratpaşa	3074690	3685376	1	9
+Serpme Balıkevi	2000. Sk. No:2, Muratpaşa	3076328	3684783	1	4
+Antalya Balıkevi	Çağlayan Mahallesi Eski Lara Yolu &, 2057. Sk. No:2, Muratpaşa	3077295	3684900	1	9
+Kalamar Balık	Lara Cd. No: 323/1, Muratpaşa	3077629	3684990	1	9
+Saki Balık	Caddebostan İskele Sk. 17/A, Kadıköy	2906616	4096480	1	9
+Balik Pisiricisi	Rauf Denktaş Cd, Muratpaşa	3079293	3686176	1	9
+Balcon Cafe	4032. Sk. No:51, Tokat	3655195	4033099	2	4
+Balik Hotel	1, Atatürk Blv. No:220, Alanya	3197238	3655449	4	9
+Roka Balık	Muhittin Üstündağ Cd. No:59, Kadıköy	2903908	4100844	1	9
+Roka Balık	823. Sk. No:2, Altınordu	3791213	4098363	1	4
+Ballıbaba Dondurma	Turgut Özal Bulvarı, Anıl Apartmanı 10H, Çukurova	3531415	3703548	33	9
+Balıkçı Şükrü	Atatürk atatürk mah.31047.sk vali egin şenol cad, Mezitli	3454645	3676501	1	9
+Balıkçı Hasan	Atatürk Cd. 186-1 A, Konak	2713564	3843101	1	9
+Balıkçı Hasan	1. Sahilyolu Cd. no:15/A, Bodrum	2757942	3713565	1	9
+Adnan Balık	1501. Sk. no : 8/2, Manavgat	3145078	3678005	1	4
+Balkon Cafe	Çelebi Oğlu Sk. No:18, Beşiktaş	2900287	4104364	2	9
+Balkon Cafe	Kumbaba Cd. No:119, Şile	2957725	4116676	3	9
+Milos Balık	Şadırvan meydanı 9/11, Seferihisar	2678489	3819338	1	9
+Balıkçı GoGo	405. Sk, Didim	2727427	3735154	1	4
+caretta balık	Turgut Reis Sk, Yumurtalık	3579200	3676906	1	9
+İstanköy Balıkçısı	Atatürk Blv. No:19, Kuşadası	2725624	3786123	1	9
+Balikci Mustafa	Cumhuriyet Cd. No:125, Tuzla	2930602	4081502	1	9
+Erol Balık	Kumyaka Cd, Mudanya	2887176	4038253	1	9
+Pişir Balıkçım	1787/1. Sk. No:29, Karşıyaka	2709990	3845774	1	4
+Balık & Balık	Kocaçeşme Köyü İç Yolu No:130, Gelibolu	2679608	4065912	1	9
+Balik Sofrasi	Yayabeyi Sk. No:19, Beykoz	2908840	4109356	1	9
+Alsancak Balik	1481. Sk. no:4/A, Konak	2714226	3843866	1	4
+Erdoğan Balıkçılık	Açık Pazar Yeri Sokak Yeni Belediye Dükkanları ABlokNo:12-14-16, Alaplı	3138626	4117957	1	9
+Bodrum Balıkçısı	Aşıkveysel parkı karşısı, Yüzbaşı İbrahim Hakkı Cd. 193 a, Bornova	2720632	3846540	1	9
+Yelken Balik	Neyzen Tevfik Cd. No:134, Bodrum	2742306	3703585	1	9
+Yelken Balık	Reşit Galip Cd. No:58, Çankaya	3286942	3989767	1	9
+Balıkçı Armağan	Büyük İskender Cd. 239/3, Bodrum	2741263	3703862	1	9
+Mavi Balik	Muallim Naci Cd. 64/A, Beşiktaş	2903550	4105792	1	9
+Balkaya Pastanesi	Zağnos Paşa Cd. 12/a, Karesi	2788069	3964835	33	9
+Mialatte Balıkesir	Atalar Caddesi 16, Karesi	2788184	3964667	33	9
+Balıkçı Yusuf	Akyazı	3062462	4060856	1	4
+Gültekin Balık	Çamözü Sk. No:9, Bakırköy	2882154	4095736	1	9
+Hasan Balikcilar	Y. Rıhtım Sk. No:4, Bakırköy	2882149	4095671	1	9
+Yüksel Balık	İskele Cd. No: 18, Bakırköy	2882204	4095716	1	9
+Balıkçı Cavit	Eski Mudanya Cd. no:10	2893081	4028460	1	9
+Balik Ekmek	Osmangazi	2905653	4018861	1	4
+Balkan Evi	Nilüfer	2895922	4022017	1	4
+Balıkçım Restaurant	Kilpa market yanı, Kaşüstü Mahallesi Okullar Caddesi, Hastane Yolu, Yomra	3983362	4096530	1	9
+Nilufer Balikcisi	Merkez Sk. No:1 D:1, Nilüfer	2899210	4021099	1	9
+Balgöç Lokali	Karşı Sk. 15 A, Nilüfer	2899695	4021339	1	9
+Eftalya Balık	Kazım Özalp Sk. No:60, Kadıköy	2907289	4095928	1	9
+Balıkçı Rıza	Gemlik Mudanya Yolu No:49	2905450	4036308	1	9
+Balik Dunyasi	Baruthane Cd. No:104, Şişli	2897998	4105277		9
+Siesta Balkanpark	Armağan Gerçeksi Cd No:4, Nilüfer	2899072	4019514	1	9
+Calisto Balık	WEST İSTANBUL MARİNA, MARMARA MAHALLESİ, Ulusum Cd. NO:22/1, Beylikdüzü	2865976	4096336	1	9
+Cici Balık	Basınköy Mahallesi, İstanbul Caddesi, No: 31/A, Küçükçekmece, Bakırköy	2877518	4097788	1	9
+Balkır Çiftliği	Süleymanpaşa	2766699	4101001	1	4
+Köşem balık	Çarşı Sokak 1A, Büyükçekmece	2856200	4101486	1	9
+BalıkOsman Restaurant	Cumhuriyet Cd. No:42, Büyükçekmece	2856229	4101491	1	9
+Star Balık	Büyükçekmece	2859784	4101200	1	4
+Ziyade Balık	Reşitpaşa Caddesi 34, Avcılar	2872528	4097931	1	9
+Bal Kitabevi	Yıldız Sk. No:7, Bahçelievler	2885810	4100614	33	9
+Selanik Balık	Yakut Sok. No:33, Çorlu	2783545	4115276	1	9
+Ata Balık	Ataşehir Bulvarı 10	2911922	4099244	1	9
+Cafe Balia	Naci Kasım Sok. No:31, Bahçelievler	2887408	4099908	2	9
+Balkon Nargile	2853. Cadde 3B, Çankaya	3267920	3987730	2	9
+Samatya Balikcisi	İçkalpakçı Sk. No:2, Fatih	2893251	4099966	1	9
+Baltepe Pastanesi	Atikali Mahallesi Yavuz Selim Cd, Müstakimzade Sk. No:33/A, Fatih	2894672	4102344	33	9
+Pop's Balat	Ayan Cd. No:62, Fatih	2894573	4103230	2	9
+Balatkapı Restaurant	Yıldırım Cd. No:61, Fatih	2895009	4103055	2	9
+Forno Balat	Vodina Caddesi, Fener Kireçhane Sk. No:13/A, Fatih	2895053	4102976	1	9
+Vanilla Balat	Vodina Cd. 6/A, Fatih	2895076	4102997	2	9
+Cibali Balıkçısı	Abdülezelpaşa Cd. No:61, Fatih	2895703	4102732	1	9
+Aura Balat	Abdülezelpaşa Cd. No: 39, Fatih	2895769	4102681	2	9
+Kuytu Balık	mahlesi, Arap cami, Makaracılar Cd. No:33, Beyoğlu	2897106	4102228	1	9
+Istanbul BALIK	Galata Köprüsü, Fatih	2897423	4102129	1	9
+Ahırkapı Balıkçısı	Keresteci Hakkı Sk. No:38, Fatih	2897976	4100335	1	9
+Balikci Sabahattin	Şht. Hasan Kuyu Sk. No:1, Fatih	2898054	4100451	1	9
+Kipos Balık	Cenap Şahabettin Sokağı No:128, Kadıköy	2903333	4100689	1	9
+Müzeyyen'in Balkonu	Osmancık Sk. No.12/B, Kadıköy	2902785	4099003	1	9
+Balıkçı Lokantası	Tayyareci Sami Sk. No:20 D:B, Kadıköy	2902568	4099376	1	9
+Baltazar Karaköy	Kılıç Ali Paşa Mescidi Sk. No 12/A, Beyoğlu	2898107	4102579	3	9
+Balcoon Bosphorus	Çamlıca Tepesi Sokak 2, Üsküdar	2906646	4102848		9
+Cihangir Balıkçısı	Sıraselviler Cd. No:84, Beyoğlu	2898261	4103144	1	9
+Karadeniz Balıkçısı	Ayanoğlu Sk, Devrek	3195680	4121808	1	9
+Balbadem Pastanesi	Oya Sk. no :4, Şişli	2900343	4106778	33	9
+Rago Balık	Abdulhakmolla Sok. No:26, Beşiktaş	2904341	4106856	1	9
+Atlas Balik	Bebek Arnavutköy Cd No:68/A, Beşiktaş	2904448	4106747	1	9
+Revma Balik	Bebek Arnavutköy Cd No:7, Beşiktaş	2904077	4106496	1	9
+Orkinos Balik	Talatpaşa Cd. 6/B, Kağıthane	2900723	4107985	1	9
+Bebek Balıkçı	Cevdet Paşa Cd. 26/A, Beşiktaş	2904386	4107755	1	9
+Balıkçı Anne	7, İskele Cd, Sarıyer	2907402	4118181	1	9
+Balıkçı Kahraman	İskele Cd. No:15, Sarıyer	2907454	4118292	1	9
+Yeniköy Balıkçısı	İskele Sk. No:3 34464, Sarıyer	2907054	4112180	1	9
+Hisar Balıkçısı	Mahallesi, Kızılserçe Sok. No:8, Beykoz	2906791	4108255	1	9
+Balikcilar Hotel	Mevlana Sokak 2, Karatay	3250381	3787019	4	9
+Bal Kahvaltı	Adalar Sk. No: 23/A, Odunpazarı	3051548	3977581	1	9
+Teras Balık	Türkaslan Sk. No: 20, Tepebaşı	3050631	3978823	1	9
+Balıkçı DOĞAN	Mehmet Akif Ersoy Caddesi 3, Yenimahalle	3277125	3996885	1	9
+Çiroz Balık	1960. Cadde 8, Çankaya	3270872	3989680	1	9
+Bal Bahçe	Gündoğdu Cd. No:71, Aksaray	3403677	3837772	2	9
+Ekonomik Balık	Zelve Cd, Avanos	3484436	3871347	1	9
+Denizaltı Balık	Sistem Emlak Karşısı, Gürselpaşa Mahallesi, Ali Bozdoğanoğlu Bulvarı, Seyhan	3528456	3701736	1	9
+Balgunes Tekstil	Yunus Emre Cd. No:5, Melikgazi	3548379	3871733	33	9
+Balikci Cevat	Ahmet Sapmaz Blv, Çukurova	3529994	3703236	1	9
+Asmalı Balkon	Şht. Öğretmen Şenay Aybüke Yalçın Cd. 14/B D:C, Çankaya	3276835	3991014	1	9
+Melisa Ballroom	Adana şehir hastanesi arkası yeşil bulvar üzeri DSİ TOKİ girişi, Yüreğir	3535672	3702913		9
+Bal Mantı	Kızılırmak Mahallesi, 1450. Sokak B Blok, Ankara Ticaret Merkezi D:111, Çankaya	3281197	3989834	1	9
+Kalbur Balık	Oran, Oran Çarşı Merkezi, Rafet Canıtez Cd. no:23/24 C3 blok, Çankaya	3282179	3984898	1	9
+Ergün Balık	Kocasinan	3549215	3872264	1	4
+Barbun Balık	Azerbaycan Cd. No:108 D:C, Çankaya	3282912	3992123	1	9
+Gabbiano Balık	Kırlangıç Sk No:3, Çankaya	3286680	3989680	1	9
+Balıkcı MİÇO	701. Sk. no:24, Çankaya	3285894	3986955	1	4
+Pelikan Balikcisi	Şht. Recep Koç Cd. No:20, Adalar	2912982	4087458	1	9
+Dragos Balık	Orhantepe Mahallesi, Orhangazi Cad, Mutlu Sk. No:61, Kartal	2914745	4090296	1	9
+Tuzla Balıkçısı	Manastır Yolu Caddesi 6, Tuzla	2929761	4081696	1	9
+Balyanoz Cafe	Kastel Tatil Köyü No:314, Darıca	2934465	4078962	2	9
+Balkanika Restoran	Yenimahalle Yenipazar Cad. No:34/A, Pendik	2922429	4088694	1	9
+Razaki Balık	Şemsettin Günaltay Cd. 125/A, Kadıköy	2908557	4096819	1	9
+Küçükyalı Balıkçısı	Atatürk Cd No:9 D:E, Maltepe	2911373	4094817	1	9
+Yıldız Balıkçılık	Rezzan Has Sokağı No:1, Maltepe	2911250	4094539	1	9
+Balk10 Cafe	2, Menteşoğlu Cd, Ümraniye	2908620	4102538	2	9
+Barınak Balıkcısı	Rumeli Feneri, Sarıyer	2911275	4123407	1	9
+Balıkçı Yılmaz	İskele Cd. No:27, Sarıyer	2907521	4118313	1	9
+Altınkum balık	İskele Cd. No:10, Sarıyer	2907591	4118447	1	9
+Kavacik Balikcisi	Misafir Sok. No:6, Beykoz	2909177	4109426	1	9
+Balkan Kafana	Ağlayan Kaya Cd No: 36 / 1, Şile	2963244	4117079	20	9
+Marin Balık	Liman Sk. No : 20, Şile	2960953	4117832	1	9
+Balikci Asiy	Ömerağa Mah. Şehabettin Bilgisu Cad, Latif Bey Sk. No:18, İzmit	2992688	4076255	1	9
+Günbatımı Balık	Küçük Liman Cd. No:5, 74300, Amasra	3238549	4174890	1	9
+Piraziz Balıkçısı	Yalı Sk. No:9, Piraziz	3814838	4095233	1	9
+İnişdibi Balık	Talipli Köyü, Opet Yanı, D010, Bulancak	3826798	4094376	1	9
+Hansar Balıkevi	Celevit Cd, Yakakent	3549975	4163992	1	9
+Bal Otel	Doğancı Köyü Yolu Sahil mevkii No: 94/1, Tirebolu	3875635	4097304	4	9
+Tabyabaşı Balık	Atatürk Blv. 70/A, Altınordu	3787536	4098997	1	9
+Derin Balık	Yükçülük Sk. No:3, Altınordu	3788091	4098510	1	9
+Horasan Balık Restoran	2022. Sk. no:16, Çeşme	2630664	3832376	1	4
+Kısmet Balık Evi	İnönü Cd. No:54/A, Çanakkale	2640924	4015238	1	9
+Sandal Balık Evi	Mithatpaşa Cd. No:182, Güzelbahçe	2686585	3837384	1	9
+Marmaris Bal Evi	Marmaris	2820443	3675863	21	4
+Göcek Ege Balık	Göcek Mah. Çarşı Yolu Cad. No:57/A, Fethiye	2894016	3675475	1	9
+Kumas Balikcilik Restaurant	Toroslar Cd. City Life-1 Sitesi, Konyaaltı	3063189	3688348	1	9
+Basoglu Balik Restaurant	Atatürk Blv. 126/A, Konyaaltı	3063583	3686678	1	9
+İşliyen Balık Evi	Atatürk Blv. No:163, Konyaaltı	3063418	3686517	1	9
+Arya Meyhane & Balıkevi	416. Sk. No:13, Konyaaltı	3063527	3686516	1	4
+Balamir Cafe & Restaurant	Molla Musa Cd. No:26/1, Kemer	3055995	3673563	1	9
+Likya Bay Balık	Koç apartmanı, 1462. Sk. 7/A, Muratpaşa	3071962	3687372	1	9
+Göz Balık Antalya	Lara Cd. no:113/A, Muratpaşa	3073499	3685799	1	9
+İskele Balık Pişiricisi	Lara Cd. No:199, Muratpaşa	3074070	3685680	1	9
+Kumm Balık Restoran	Lara Cd. No:321, Muratpaşa	3077582	3684977	1	9
+Ekdağ Balık Carşısı	Çağlayan Mahallesi Barınaklar Bulvarı Düden Park içi, Muratpaşa	3078212	3685204	1	9
+Olta balık evi	Adnan Menderes Cd, Anamur	3286608	3607029	1	9
+Kiyi Balik Restaurant	Milli Park Cd. No:228, Kuşadası	2721454	3771227	1	9
+Olta Balık Restaurant	Akdeniz mahallesi 39660 sokak No:9DA, Mezitli	3450551	3672485	1	9
+Olta Balık Restaurant	İnişdibi Cd. No:46, Ula	2833596	3705604	1	9
+Olta Balık Restaurant	Hüseyin Tufan Sk, Silivri	2824363	4107045	1	9
+Balıkçı Halil Polat	Gazi Mustafa Kemal Blv. No:454 D:B, Yenişehir	3457823	3677819	1	9
+Kordon Balık Pişiricisi	Gazi Mahallesi, 28/30 Sokak, No:13/A, 28/30. Sk. No 13/a, Gaziemir	2713538	3832799	1	9
+Karina Balık Restaurant	Erol Kaya Cd No:193/A, Pendik	2923830	4087731	1	9
+Meba Balık Restaurant	Siteler Mahallesi, Mithatpaşa Cd. No:2 No:188, Güzelbahçe	2686520	3837370	1	9
+Simge Balık restaurant	Mithatpaşa Cd. No:156, Güzelbahçe	2688740	3837743	1	9
+Beyaz Balon Anaokulu	Yalı Blv. No:338, Karşıyaka	2711410	3845134	10	9
+Mavisu Balık Evi	Gürler Cd. No: 70, Narlıdere	2699942	3840719	1	9
+ÖzAydın Pide (Balçova)	Mimar Sinan Sk. no:2/a, Balçova	2706388	3839444	1	9
+MACFit Balçova Kipa	Mithatpaşa Cd. No:46, Balçova	2704210	3839519	24	9
+Foçalı Balık Sığacık	Seferihisar	2678462	3819390	1	4
+Sakızağacı Balık Restaurant	Sakizagaci Mevkii, 5536. Sk. No:20/A, Seferihisar	2689362	3805931	1	9
+Sur Balık Restoran	Akarsu Ykş. Sok. No: 33, Beyoğlu	2898334	4103056	1	9
+Memedof Balık Restaurant	Çökertme Cd. No:42, Bodrum	2727599	3709916	1	9
+Memedof Balık Restaurant	Neyzen Tevfik Cd. No:176, Bodrum	2742168	3703431	1	9
+Yalikavak Balikci Hasan	Çökertme Cd. No:46, Bodrum	2727535	3709880	1	9
+Adabeyi Balik Restaurant	4007. Sk. 3c, Bodrum	2725794	3700612	1	4
+Camaltı Balık Restoran	İstiklal Caddesi 136/b, Söke	2739083	3772429	1	9
+Rokka Balık Kuşadası	Mahmut Esat Bozkurt Cad No:21/10, Kuşadası	2725319	3786082	1	9
+Balcon Bistro Cafe	Atatürk Blv. No:5, Kuşadası	2726096	3786268		9
+Sef Balik Restaurant	Atatürk Blv. No:186, Kuşadası	2726451	3786864	1	9
+Girne Balık Evi	6038. Sk, Karşıyaka	2710923	3846637	1	4
+Selçuk Balık Pişiricisi	Şahabettin Dede Blv 6/D, Selçuk	2737050	3794753	1	9
+Ayvalık Balıkçısı Bostanlı	Cengiz Topel Caddesi 34A, Karşıyaka	2709130	3846005	1	9
+Kılıç Balık Market	Kemikler Mh. Milas Bodrum Karayolu 18.km, Güvercinlik Yolu No:15/A	2764966	3720825	1	9
+Aliağa Balık Evi	262. Sk. No:5, Aliağa	2697096	3880092	1	4
+Otel Balca İzmir	1484. Sokak 11, Konak	2714417	3843761	4	9
+Zahmetsiz Balık Evi	Neyzen Tevfik Cd. No:146, Bodrum	2742253	3703548	1	9
+Madran balık restaurant	Çine	2806412	3754237	1	4
+Vahdet Et Balık	Aydın/Çine Karayolu	2806166	3755641	1	9
+Vira Balik Restoran	Sanayi Cd, Salihli	2813147	3848652	1	9
+Keyf ET Balıkesir	Hastane Cd, Altıeylül	2788114	3962879	1	9
+Minty Lounge Balıkesir	Savaştepe Cd. NO:5 D:7A, Altıeylül	2789113	3961890	2	9
+İhtiyar Balıkçı Restaurant	İskele Cd. No:24, Bakırköy	2882137	4095636	1	9
+Balıkesir Tren Garı	Vasıf Çınar Cd. No:26, Altıeylül	2788836	3964706	30	9
+Balkon Cafe and Restaurant	Sipahioğlu Cd no:19/2, Bakırköy	2883964	4096333	1	9
+Dalyan Balık Restaurant	Sivas Blv, Kocasinan	3549210	3872261	1	9
+Mobydick Balik Restaurant	Cumhuriyet Cd. No:2/C, Bandırma	2796905	4035275	1	9
+Balıkesir Sınav Koleji	225. Sk. No:58, Karesi	2788940	3967044	10	4
+İzmir Balık Restoran	Yenimahalle, Kennedy Cad. No: 67, Bakırköy	2888272	4097792	1	9
+Giritli Balık Restaurant	Şükrü Çavuş Mahallesi 12 Eylül Caddesi, Hükümet Sk. No:1, Mudanya	2888277	4037865	1	9
+Pavurya Balik Restaurant	Halitpaşa Cd. 19-21, Mudanya	2888497	4037696	1	9
+Eray Balik Lokantasi	İstasyon Cd. 41 A, Mudanya	2889510	4037037	1	9
+Balık Ali Restaurant	Kumbağ Mahallesi, Liman Yanı Sahil Yolu Caddesi no:1, Süleymanpaşa	2745952	4086706	1	9
+Lakerda Balık Restaurant	Süleymanpaşa	2747198	4092132	1	4
+Topaloğlu Balık Restaurant	Gümrük Sokak 110, Süleymanpaşa	2749705	4096582	1	9
+Fikret Balıkçılık Restoran	Beşevler Mah. Alim Sok. No: 2A/B, Alim Sk. 2A, Nilüfer	2895408	4020418	1	9
+Misina Balık Restaurant	No:, Prof. Dr. Hulusi Behçet Cd. No:10, Kadıköy	2905775	4096825	1	9
+BALKAN HAİR & BEAUTY	23/2A Soğancılar Caddesi, Süleymanpaşa	2752278	4098890	33	9
+Karacilar Balık Ekmek	Ertuğrul Mahallesi, Unnamed Road, Süleymanpaşa	2751637	4097528	1	9
+Zeytinlik Balık Restaurant	WEST İSTANBUL MARİNA, Ulusum Cd. No:22 İç Kapı No:6, Beylikdüzü	2865605	4096377	1	9
+Poyraz Balık Restaurant	Turgut Özal Blv. no:113, Maltepe	2911378	4093752	1	9
+Sofram Balık Restaurant	Kadir Has Cd. No:10, Silivri	2836692	4105293	1	9
+Kalikratya Balık Restaurant	İskele Cd. No:31, Büyükçekmece	2856234	4101669	1	9
+Special Balkans Hospital	Özel Balkan Hastanesi, 39000, Lüleburgaz	2728535	4140670	5	9
+Akman Balıkçılık and Restaurant	Haraççı-Hadımköy Yolu Cd. No:85, Arnavutköy	2870324	4117456	1	9
+Marmara Balık Lokantası	Çağla Sok. no:25, Üsküdar	2906541	4100550	1	9
+Forsa Balık Restaurant	Samatya, Akıncı Sk. No:2/A, Fatih	2893204	4099968	1	9
+Sedir Et and Balik	D:63, Fatih	2893244	4099994	1	4
+Sürmene Balık Evi	Mütercim Asım Sok. 7/A, Fatih	2894461	4102204	1	9
+Balat Sahil Restaurant	Mürselpaşa Cd. No:245, Fatih	2894613	4103536	1	9
+Karakoy kahvesi balat	Mürselpaşa Cd, Fatih	2894772	4103307	2	9
+Balat Toy Museum	Abdülezelpaşa Cd. No:67, Fatih	2895663	4102768	21	9
+Balkon Restaurant & Bar	Şehbender Sk. No:5 D:M, Beyoğlu	2897394	4102980		9
+Sinop balık evi	Fermeneciler Cd. No:23/a, Beyoğlu	2897243	4102222	1	9
+Yaka Balık Restaurant	Rüştempaşa mh. Ragip gümüşpala cd, Galata Köprüsü altı dükkanlar no, Fatih	2897227	4101852	1	9
+Balıkçı Kemal Karaköy	Makaracılar Cd. No:3, Beyoğlu	2897036	4102251	1	9
+Bi Balık Karaköy	Yemeniciler Cd. No:57/1, Beyoğlu	2897004	4102368	1	9
+Necipoglu Balikcilik Malzemeleri	Hacı Kadın Aralığı Sok. 8/b, Fatih	2896074	4101911	33	9
+Sur Balık Sarayburnu	Kennedy Cad. No: 38/1, Fatih	2897940	4100229	1	9
+Karisma Sen balık	Kennedy Cad. No:10, Fatih	2898199	4100370	1	9
+Cibalikapı Balıkçısı Moda	Moda Cd. No:163, Kadıköy	2902413	4098048	1	9
+Resat Balik Market	Sahne Sk. 8/B, Beyoğlu	2897739	4103452		9
+Reşat Balık Market	Bağdat Cad. no 476/c, Kadıköy	2908833	4095652		9
+Koparan Balık Evi	Halil Rüştü İöo yan tarafı)Hükümet Konağına çok yakın, İttihat Sk., Üsküdar	2901772	4102080	1	9
+Üsküdar Balıkçılar Çarşısı	Selamiali Efendi Cd, Üsküdar	2901602	4102447		9
+Balance Line Studio	Kısıklı Cd. No:17, Üsküdar	2904073	4102369	24	9
+Kavala Balık Lokantası	Fahrettin Kerim Gökay Cd, Kadıköy	2906510	4098290	1	9
+Şen Balık Lokantası	Derecik Sok No:2, Çengelköy Mahallesi Üsküdar Çengelköy	2905333	4105016	1	9
+Via Balık Restaurant	İskele Cd. 13/A, Üsküdar	2904479	4104463	1	9
+Mer Balık Kireçburnu	Haydar Aliyev Cd. No:32, Sarıyer	2904052	4115282	1	9
+Dolphin Balık Restaurant	Sarıyer ,yeni Mahalle Caddesi, Camii Arkası Sokak, Park İçi Yolu No:5	2905760	4116845	1	9
+Gelisli Balik Restaurant	Karakütük Cd. no88, Sarıyer	2907050	4117441	1	9
+Nesli Balık Restaurant	Liman Cd No:19, Sarıyer	2907336	4117747	1	9
+Mayna Balık Restoran	İskele Cd. No:5, Sarıyer	2907395	4118239	1	9
+Yüksel Balık Tarabya	Tarabya Mah. Sahil Yolu, Haydar Aliyev Cd. No:208 34457, Sarıyer	2905357	4113869	1	9
+Hisar İspendek Balık	Nisbetiye Cd No:151, Sarıyer	2904976	4108985	1	9
+Guven Balik Akyokushan	Pekşenler Sk. no:1, Meram	3243566	3788140	1	9
+Kaleiçi Balık Barida	Süleyman Demirel Cd. No:81, Isparta	3054683	3778011	1	9
+Balık Evi Batur	Taşbaşı Cd. No:4, Odunpazarı	3051805	3977278	1	9
+Cappadocia Balloon Cave	Cappadocia Balloon Cave, Nevşehir	3482899	3864616	4	9
+Bala Per Restaurant	Çavuşin Köyü Yolu, Avanos	3484217	3866699	1	9
+Ege Balık Adana	Yenibaraj Mahallesi, 68012. Sokak Damla Sitesi 2-1 D:A Blok, D: 1, Seyhan	3532038	3702203	1	9
+Saray Balo Salonu	Gazi Sk. No:12, Kozan	3581600	3744743		9
+Taka Balık Restaurant	Ak Plaza, Yaşam Cd. 7/4, Yenimahalle	3280570	3991391	1	9
+Hamsi Balık Lokantası	Ceyhun Atuf Kansu Cd. No:12, Çankaya	3281654	3990582	1	9
+Hamsi Balık Lokantası	İstanbul Cd. No:120, Akçakoca	3111074	4108844	1	9
+Peçenek Döner Balgat	Barış Manço Cd. No:1, Çankaya	3281726	3990506	1	9
+Vela Balık Restaurant	Oran Mahallesi Turan Güneş Caddesi, Kudüs Cd. 180/68, Çankaya	3283490	3984868	1	9
+Alico Balik Evi	Bosna Hersek Cd. No:20, Çankaya	3281915	3991668	1	9
+Yelken Balık Evi	Ahmet Mithat Efendi Sk. No:7 D:A, Çankaya	3285431	3988407	1	9
+Yelken Balik Evi	Şahinbey	3733850	3705577	1	4
+Gemlik Mert Balık	Kumsal Sk. no:3a, Gemlik	2915436	4043051	1	9
+Lenza Balik Restoran	Cafer Bey Sk. No: 41, Tuzla	2927241	4081988	1	9
+Meze Balık Kartal	Turgut Özal Blv. No:33, Kartal	2916347	4089787	1	9
+Mavi Sandal Balıkçısı	Turgut Özal Blv. No:37, Kartal	2916569	4089654	1	9
+Kıraça Balık Lokantası	Cumhuriyet Cd. No:74, Tuzla	2930484	4081503	1	9
+Lider Balo Salonu	Ankara Caddesi 3, İnegöl	2957057	4006447		9
+Macca Balık Restaurant	İnönü Cd. 53/1, Kadıköy	2908602	4097990	1	9
+Seven Balık Restaurant	İnönü Cd. No: 97/B, Kadıköy	2909610	4097787	1	9
+Foça Balık Küçükyalı	Sahil Yolu, Turgut Özal Blv. No:93, Maltepe	2911244	4093929	1	9
+Marin balık restaurant	Üsküdar-İçerenköy Yolu Cd. No:22, Ataşehir	2910426	4097353	1	9
+Cunda Balık Restaurant	Koy Yolu Sk. No:6, Maltepe	2909389	4095341	1	9
+Halit Balık Restoran	Tayyar Yıldırım Cd. No: 31 D, Körfez	2961846	4078378	1	9
+Kavak Kılçıklı Balık	İskele Cd. No:31, Sarıyer	2907545	4118329	1	9
+Lakerda Balık Evi	Eğri Boyun Cd. 2/A, Beykoz	2908871	4117386	1	9
+Kavacık Balıkçı İsmail	Ferit İnal Cd No:30, Beykoz	2909718	4109572	1	9
+Hook Balık Kurtköy	Yenişehir Mahallesi Millet Cad. No:2Y, Pendik	2931282	4092807	1	9
+Aheste Et & Balık	Meriç Cd. Mozaik Çarşı No:21A, Ataşehir	2913518	4098916	1	9
+Yıldız Hızır Balık	Ethem Sk. No:3, Çekmeköy	2917314	4103079	1	9
+Şaşkın Balık Ataşehir	Batı, Millet Cd. No:1, Ataşehir	2909718	4098621	1	9
+Alemdağ Halukarnas Balıkçısı	111. Sk. No:3, Çekmeköy	2924027	4104719	1	4
+Massha Şile Balıkçısı	Hacıkasım Mah. Limanyolu Mevkii, Ayazma Plajı No:34, Şile	2960381	4117580	1	9
+Park Balık Çekmeköy	Şehit Ünal Kalafat Caddesi 32, Ümraniye	2917984	4101173	1	9
+Balturk Hotel Izmit	Şht. Ergün Köncü Sk. No:38, İzmit	2997149	4077436	4	9
+Akçakoca Balık Evi	İskele Sk. No:18, Akçakoca	3112243	4108900	1	9
+Karadeniz Balık Restoran	Cumhuriyet Cd. No:106, İlkadım	3634087	4128526	1	9
+Şark Peynir ve Balıkçılık	Nalbantlarbaşı Cd, Sivas	3701976	3975069	33	9
+Çınar Balık Restaurant	Küçük Liman Cd. No:1/A, Amasra	3238551	4174869	1	9
+Balıklıgöl Devlet Hastanesi	SSK Cd. No:1, Eyyübiye	3877588	3715530	5	9
+Özlem Balık Evi	Diyarbakır Elazığ Yolu	3940268	3851015	1	9
+Lima Balık Restoran	Murat Yenigün Cd. No:121, Cide	3297246	4189078	1	9
+Balıkcı Zeki Usta	Şok, İstiklal Caddesi 80a, Akçaabat	3956695	4102368	1	9
+Tirvana Balık Restaurant	Barbaros Hayrettin Paşa Cd. No:21, Akçaabat	3961294	4101245	1	9
+Dayının Balık Evi	GO İstasyonu Arkası, Karadeniz cad no: 58, Pazar	4088421	4118061	1	9
+Balsoy Mountain Hotel	KAYAK TESİSLERİ SOKAK NO:5, Palandöken	4127468	3986118	4	9
+Günbal Arıcılık ve Balcılık	Kazım Dirik Caddesi 80, Bitlis	4210781	3840086	33	9
+Çeşme Balıkçısı Tektekçii Meyhanesi	Hürriyet Caddesi, 3053 Sokak no:10/A, Çeşme	2630207	3832481	1	9
+Çark Balık Restorant Çeşme	3047. Sk. no:7/A, Çeşme	2630339	3832512	1	4
+Hayati Chef Balık Restaurant	Atatürk Cd. No:318/10 D:11, Çanakkale	2640967	4012323	1	9
+Orchis Otel / Ayvalık/ Balıkesir	Barbaros Caddesi 10, Ayvalık	2669186	3931617	4	9
+Hilmi Restaurant Balık Pazarı	Balık Pazarı, Belediye Cd. No:53, Fethiye	2911098	3662096	1	9
+Alanya Mercan Balık Evi	Kızlarpınarı Mahallesi , Spor Caddesi , Ucuz Halk Pazarı Balık hali , Alanya	3198916	3655313	1	9
+Cadde Balık & Et Restaurant	Cadde balik restorant, İsmet Hilmi Balcı Cd. No:8/B, Alanya	3198940	3654521	1	9
+Mersin Devlet Opera ve Balesi	Atatürk Cad. Cumhuriyet Meydanı, Akdeniz	3462477	3679393		9
+Cemilbaba Balık Restauran Mersin	İsa Öner Blv, Akdeniz	3469135	3680832	1	9
+Yakamoz Aile Balık Restaurant	SERİNEVLER MEVKİİ NO:3/1, Karataş	3537870	3655838	1	9
+Cumhur Kaptan Balik Restaurant	M.Paşa Cad. Yalı Mah. 150 A, Güzelbahçe	2688774	3837766	1	9
+BALIKÇI USTAM (Balık, Meze)	LİMAN KARŞISINDA, Lunapark tarafından geliniz, sol yandaki Migrosun, Didim	2727470	3735028	1	9
+Yi Geç Balık Restaurant	4009. Sk. No:10, Bodrum	2725841	3700614	1	4
+Paragadi Bodrum Balık Restaurant	sahil seridi kume evleri no:15, Bodrum	2734749	3713021	1	9
+Zeynep Okçu Ballet School	Atatürk Bulvarı, Yahya Çavuş Cd. No:6, Bodrum	2738617	3704900		9
+Balıkçı Doğan'ın Yeri Bostanlı	1802. Sokak 1A, Karşıyaka	2709875	3845807	1	9
+Tekne Balık Restaurant & Otel	Barbaros Caddesi 468, Foça	2684570	3874607	1	9
+Birinci Kordon Balık Restoran	Atatürk Cd. No:196/A, Konak	2713828	3843380	1	9
+Veli Usta Balık Restaurant	Alsancak Mahallesi, Cumhuriyet Blv no:131/a, Konak	2713550	3843029	1	9
+Sofra Et Balık Lokantası	Onat Kutlar Sk. No:19 D:D, Aliağa	2697232	3880191	1	9
+Cızz Bızz Balık Evi	Kıbrıs Şehitleri Cd. No:171/B, Konak	2714386	3844012	1	9
+Cumhuriyet Balık & Av Market	Sanayi Caddesi 9, Efeler	2785095	3784277	33	9
+Balèze Boutique Hotel (+12)	Koyuncu Sk. No:34, Ula	2833150	3705515	4	9
+TEB Balıkesir Çarşı Şubesi	Anafartalar Cd. No: 25/B, Altıeylül	2788005	3964557	12	9
+Hilton Garden Inn Balikesir	Haciilbey Mah Anafartalar Cad 48/1, Balikesir	2787892	3964481	4	9
+MediaMarkt Balıkesir 10 Burda	334. Sok. 4/A, Burda AVM No:4/A, Altıeylül	2789323	3961330	33	9
+Köfteci Yusuf - Bursa Balibeyhan	Cemal Nadir Cd. No:1/1, Osmangazi	2905860	4018497	1	9
+Balet Kasap & Pide & Izgara	Ritim AVM, Piknik Cd. No:83 C D:1, Nilüfer	2893984	4026685	1	9
+Beyaz Kayalar Balık Restaurant	Altınkum Cd. 1.Km, Mudanya	2893980	4035629	1	9
+Serkan BALLI hair style	541. Sk. no:9/A, Osmangazi	2895541	4026965	33	4
+Jash Balık • Herman’ın Mutfağı	Alsancak Caddesi 27, Adalar	2905488	4091103	1	9
+Arda Cunda Meze Balık	Yapıncak Sk. 27/a, Süleymanpaşa	2753354	4097960	1	9
+Balkon Cafe Etiler Marina	Kocatepe Cd. No:287, Beylikdüzü	2865427	4097404	2	9
+Alaçatı Et Balık Restaurant	Pazar Cd. No:65, Büyükçekmece	2857354	4102106	1	9
+Can Baba Balik Lokantasi	Liman sok No:10, Büyükçekmece	2856241	4101444	1	9
+Sini Et Balık Restaurant	İstanbul Cd. 32 34290, Küçükçekmece	2877212	4098991	1	9
+Deep Fish Balık Restaurant	Yenibosna Merkez Mh., İstWest Değirmenbahçe Cd. No:17/A 25-26, Bahçelievler	2881496	4100847	1	9
+Battı Balık Silivri Sahil	Balıkçılar Çarşısı, Marina Cd. No:18, Silivri	2824212	4107095	1	9
+Çatkapı Et & Balık Restaurant	Liman 1. Cadde 21, Demirköy	2798998	4188106	1	9
+Matya Kömürde Balık Restaurant	Gümüş Yüksük Sk. No:8B, Fatih	2893204	4099977	1	9
+Troya Hotel Balat Istanbul	Abdülezelpaşa Cd. No:97, Fatih	2895298	4102864	4	9
+Tarihi Karaköy Balıkcısı Grifin	Kardeşim Sokak 45, Beyoğlu	2897302	4102223	1	9
+Derya Deniz Balık Lokantası	Atlas Sk. No:27, Üsküdar	2901608	4102451	1	9
+Mavidans Bale ve Dans Okulu	Deryadil Sokak 104B, Şişli	2899636	4104935	10	9
+By Cunda Mezze Balık Evi	Ayazmaderesi Caddesi 17, Beşiktaş	2900675	4106116	1	9
+Balkaya Pastanesi Erol Usta	Şht. Er Cihan Namlı Cd No:129, Şişli	2899251	4107637	33	9
+Tepe Balık Restaurant Sarıyer	Rumeli Feneri Cd No: 5, Sarıyer	2904695	4118531	1	9
+Güverte Balık Meze ve Mangal	Saltak Sırakapılar,1521.sk.no:34,20010 Denizli/Merkez Pamukkale, Merkezefendi	2908291	3777750	1	9
+Rota Et Balık Restaurant	2048. Sk. No:20, Pamukkale	2912605	3775095	1	4
+Gürlek Yorulmazlar BALIK Restoranti	uşak banaz Gürlek köyü yorulmazlar Balık Restorantı	2966550	3882185	1	9
+Abdüsselam Balaban Kebap Salonu	Özger Sk. No:12 D:B, Odunpazarı	3051931	3977147	1	9
+Meşhur Çiçek Balaban Kebap	Kıbrıs Şehitleri Cd. Sipahi iş merkezi, Odunpazarı	3051972	3977153	1	9
+Köftes Balaban Kebap ve Ciborek	Odunpazarı	3052433	3976582	1	4
+Alaska Av ve Balık Malzemeleri	Sivrihisar-1 Cd. No:76, Tepebaşı	3052445	3977599	33	9
+Dalyan Balık & Lokantası -Etimesgut	2071. Cadde 2A, Etimesgut	3265064	3994371	1	9
+Ayabakan Balik Pisirme Evi	2432. Cd. No:136 D:C, Çankaya	3269728	3988679	1	4
+Sinan Balcı Barber's Club	Kanuni Sultan Süleyman Bulvarı 1g, Çankaya	3271295	3986007	33	9
+Elit Balo Salonu Kozan	Alptuğ Sokak 4, Kozan	3581877	3746215		9
+Ciğerci Göksel Tantuni - Balgat	Ceyhun Atuf Kansu Cd. No:26, Çankaya	3281618	3990426	1	9
+Rıfkı Et Balık Mangal	Türkocağı Caddesi 76, Çankaya	3282122	3989602	1	9
+İskele Et Balık Restorant	1322. Cd (6. Cd.) No:77, Çankaya	3282433	3989423	1	4
+Riva Nikah, Balo ve Organizasyon	Tuğba & Venn, Fatih Sultan Mehmet Bulvarı 244, Yenimahalle	3276274	3994690		9
+Mahall Balo ve Kongre Merkezi	Sivas Blv. No:230, Melikgazi	3554113	3874036		9
+Kuytu Meze ve Balık Restaurant	Bestekar Cd 6/D, Çankaya	3285685	3991219	1	9
+Kestel Bal-Göç Lokali	Yavuz Sultan Selim Caddesi 15, Kestel	2921344	4018971	2	9
+Tuzla Lagos Balık Restorant	Manastır Yolu No:11 D:5, Tuzla	2929066	4081623	1	9
+Sur Balık Restoran Ankara	Uğur Mumcu Caddesi, Kuleli Sokağı No: 40, Çankaya	3287174	3989278	1	9
+Nihat'ın Yeri Balık Restaurantı	Şehit Sedat Pelit Parkı No:42/1, İznik	2970867	4042392	1	9
+Marina Balık Lokantası Kozyatağı	Can Sokak 2A, Kadıköy	2909272	4096718	1	9
+Bella Star Balo & Davet	İçerenköy Mahallesi Kayışdağı Caddesi, Selimbey Sk. No. 3, Ataşehir	2911931	4097719		9
+Asmina Davet ve Balo Salonları	Sütçü İmam Cd. no:88, Ümraniye	2909231	4102366		9
+Sunset Et ve Balık Restoran	Üsküdar Cd. No:90, Şile	2961027	4117648	1	9
+Rizeli Kardeşler Balık Lokantası	19 mayıs cadde, balıkçılar pasajı Adnan Menderes İş Merkezi 54/7, Gölcük	2982301	4071840	1	9
+Laz Oğlu Balık Restaurant	Ankara Cd. No:127, Kartepe	3002360	4075306	1	9
+Akçakoca Dalyan Balık Lokantası	Misafir Sk. No:8 B, Akçakoca	3112333	4108944	1	9
+Mesut'un Yeri Balık Restorant	Gölovası Mahallesi Sahili, 01680 Yumurtalık/Adana	3590726	3685636	1	9
+Rasimin Yeri Balik Restaurant	Evren Sk. 9/1, Atakum	3625923	4134313	1	9
+Emir Balik Market and Restaurant	Alparslan Blv. 36/A, Atakum	3627057	4133272	1	9
+Vira Balık Restoran Samsun	Belde Sk. No:1, İlkadım	3633371	4126945	1	9
+Samsun Aile Balik Restauranti	Fuar Caddesi 1, İlkadım	3633282	4130054	1	9
+Karsu Et ve Balık Lokantası	K.Maraş - Kayseri Yolu, Onikişubat	3679596	3761014	1	9
+Koyu Mavi Balık Restaurant	121071 Nolu Sokak Alleben Göleti içi, Şahinbey	3727112	3707639	1	9
+Hyranus Et&Balık Restoranı	Ceyhan Sokak 12/a, Elbistan	3719628	3819691	1	9
+Karadeniz Balık Evi Diyarbakır	Bağlar	4021478	3791507	1	4
+Altinbahce Balik Kofte Pide	sahil küme evleri, Eynesil	3915135	4107055	1	9

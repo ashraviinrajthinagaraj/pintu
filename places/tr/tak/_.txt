@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_77 3_52_80 3_60_75 3_61_75 3_63_82 3_64_83 3_56_73 3_53_79 3_53_78 3_65_79 3_58_73 3_52_79 3_63_81 3_62_81 3_62_76 3_52_81 3_53_81 3_54_80 3_78_82 3_74_74 3_53_83 3_56_78 3_54_82 3_53_82 3_81_82 3_54_77 3_52_83 3_72_82 3_54_75 3_57_81 3_59_78 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_64_75 3_55_82 3_54_76 3_84_77 3_83_82 3_58_72 3_60_72 3_62_73 3_84_76 3_81_74 3_55_75 3_66_79 3_58_77 3_63_73 3_57_82 3_64_72 3_71_83 3_65_72 3_64_73 3_65_73 3_67_72 3_78_79 3_66_73 3_68_73 3_53_76 3_69_73 3_62_82 3_55_81 3_82_82 3_71_81 3_78_77 3_75_81 3_59_76 3_70_73 3_67_82 3_54_74 3_54_73 3_66_83 3_58_82 3_67_79 3_54_81 3_54_83 3_76_76 3_61_79 3_55_76 3_54_78 3_58_81 3_55_74 3_60_81 3_55_77 3_56_75 3_56_74 3_70_77 3_72_74 3_55_78 3_58_80 3_55_80 3_55_79 3_56_77 3_56_76 3_57_78 3_57_76 3_57_75 3_57_80 3_56_80 3_56_79 3_57_79 3_58_75 3_56_82 3_71_77 3_82_79 3_77_74 3_55_83 3_79_78 3_76_81 3_59_81 3_65_82 3_59_74 3_61_74 3_60_74 3_63_75 3_65_75 3_78_80 3_58_76 3_60_76 3_66_75 3_58_78 3_59_77 3_58_79 3_59_79 3_60_79 3_65_80 3_62_77 3_70_74 3_62_78 3_60_78 3_64_76 3_64_79 3_60_77 3_61_77 3_65_76 3_66_74 3_68_75 3_69_74 3_67_75 3_73_75 3_67_76 3_68_76 3_69_75 3_69_77 3_71_74 3_67_77 3_68_78 3_66_78 3_68_79 3_71_78 3_69_79 3_59_80 3_62_80 3_63_80 3_72_73 3_66_80 3_67_81 3_69_80 3_69_81 3_68_81 3_61_81 3_61_82 3_66_81 3_68_82 3_71_72 3_72_72 3_70_81 3_73_72 3_74_73 3_71_80 3_72_80 3_72_78 3_73_80 3_73_73 3_73_74 3_73_81 3_74_79 3_73_82 3_74_81 3_74_80 3_74_82 3_74_76 3_66_82 3_64_82 3_75_74 3_75_76 3_76_75 3_78_75 3_77_73 3_80_75 3_79_77 3_75_80 3_82_75 3_68_83 3_70_84 3_70_83 3_69_82 3_81_76 3_77_79 3_77_81 3_78_81 3_77_82 3_79_81 3_79_82 3_75_82 3_80_80 3_80_81 3_82_74 3_83_77 3_83_78 3_83_75 3_83_74 3_84_74 3_85_78 3_86_78 3_88_79 3_86_76 3_82_81 3_83_81 3_86_81
+Esmerchef taksim	İstiklal Cd. 126A, Beyoğlu	2897640	4103266	2	9
+Kızılkayalar Taksim	Sıraselviler Cd. No:2/C, Beyoğlu	2898475	4103594	3	9
+The Elysium Taksim	Harbiye Çayırı Sk. No:1, Şişli	2898425	4104160	4	9
+Occidental Taksim	Mah, Topçu Cd. No:19, Beyoğlu	2898405	4103986	4	9
+Taksi Karacabey Otogar	176 sok no:22 Kat:2 D:5, Karacabey	2835518	4021584		9
+Espressolab Taksim Tünel	İstiklal Cd. No:233, Beyoğlu	2897530	4102936	2	9
+Espressolab Taksim Odakule	Meşrutiyet Cd. No: 59/1, Beyoğlu	2897512	4103224	2	9
+Club Olimpia Taksim	Acara Sok. 2/A, Beyoğlu	2897688	4103282		9
+Sofitel Istanbul Taksim	Sıraselviler Cd. No:13, Beyoğlu	2898505	4103606	4	9
+Espressolab AKM Taksim	Tak-ı Zafer Cd, Beyoğlu	2898757	4103677	2	9
+Moxy Istanbul Taksim	Büyük Parmakkapı Sk. 11A D:1, Beyoğlu	2898248	4103488	4	9
+The Trinity Hotel Taksim	The Trinity Hotel Taksim, Abdullah Sk. No:6, Beyoğlu	2898351	4103517	4	9
+Mukarnas Taksim Hotel	İpek Sk. No:6, Beyoğlu	2898328	4103534	4	9
+Faros Hotel Taksim	Dolapdere Taksim Cd No:55, Beyoğlu	2898296	4103952	4	9
+Acıbadem Taksim Hastanesi	Nizamiye Cd. No:1-9, Şişli	2898254	4104161	5	9
+Metropolitan Hotels Taksim	Dolapdere Taksim Cd 89-91, Beyoğlu	2898208	4104057	4	9
+Titanic City Taksim	Lamartin Cd. No:47, Beyoğlu	2898411	4104072	4	9
+The Central Palace Taksim	Lamartin Cd. No:18, Beyoğlu	2898493	4103954	4	9
+Takaev cave hotel	Atatürk Bulvarı 69, Nevşehir	3480699	3863060	4	9
+Taka Balık Restaurant	Ak Plaza, Yaşam Cd. 7/4, Yenimahalle	3280570	3991391	1	9
+Ayten Takışık Ortaokulu	Barış Manço Cd. No:40, Çankaya	3281945	3989988	10	9
+Burger King - Taksim Meydan	Mah, İstiklal Cd. No:1, Beyoğlu	2898454	4103617	3	9
+Canopy by Hilton Istanbul Taksim	Sehit Muhtar, Tarlabasi BlvBeyoglu, Istanbul	2897998	4103662	4	9
+Taksim Istiklal Suites and Hotel	İmam Adnan Sk. No:15, 34435, Beyoğlu	2898113	4103587	4	9
+Raven Pub and Suites Taksim	İstiklal caddesi, Süslü Saksı Sk. no:3, Beyoğlu	2898142	4103618	4	9
+Orka Taksim Suites and Hotel	Kuloğlu Mh, Ağa Hamamı Sk. No:18, Beyoğlu	2898219	4103225	4	9
+Naz City Hotel Taksim	Irmak Cd. 44-46, Beyoğlu	2898013	4104133	4	9
+Elite World İstanbul Taksim	Şht. Muhtar Bey Cd. No:42, Beyoğlu	2898347	4104071	4	9
+Taksim Green House Hostel	Green House Hostel and Hotel Cumhuriyet cd.İnönü mh, Papa Roncalli, Beyoğlu	2898533	4104269	4	9
+Golden Age Hotel Taksim	Golden Age Hotel, Topçu Cd. No:10, Beyoğlu	2898431	4104012	4	9
+Avantgarde Urban Hotel Taksim	Abdülhak Hamit Cd. No:42, Beyoğlu	2898320	4103996	4	9
+The Parma Hotel & Spa Taksim	Abdülhak Hamit Caddesi 22, Beyoğlu	2898380	4103883	4	9
+Taksim Santa Lucia Hotel	Yoğurtçu Faik Sk. No:12, Beyoğlu	2898323	4103773	4	9
+Taksim Otel - Santa Ottoman Hotel	Kurabiye Sk. No:1, Beyoğlu	2898274	4103652	4	9
+takasushiturkey	Kemalpaşa murat özdemir apartmanı İnönü Caddesi 84h Eski 50.ci yıl, İzmit	2992222	4076441	1	9
+Ayten's Takı	Damlataş Cd. No:45/C, Alanya	3199335	3654315	33	9
+Takıntı Ocakbaşı	Takıntı ocakbaşı, Akçay Cd. No:280/1, Gaziemir	2713929	3831805	1	9
+TAKEV Okulları	Burak Sokak 2, Narlıdere	2701658	3839515	10	9
+Taksim Doner	Cumhuriyet Cd. No:1, Yalova	2927036	4065804	3	9
+Taksim Hamburger	İncirli Cd. No:47, Bakırköy	2887206	4098739	3	9
+Taksav Kadıköy	Bademaltı Sokak 31, Kadıköy	2902415	4098559		9
+The Marmara Taksim	Tak-ı Zafer Cd. No:3, Beyoğlu	2898629	4103635	4	9
+Taksim Sütiş	İstiklal Cd. No:7, Beyoğlu	2898461	4103608	1	9
+Huqqabaz Taksim	İstiklal Cd. No:56/58, Beyoğlu	2897980	4103459	1	9
+The Wall Taksim	İmam Adnan Sk. No:22, Beyoğlu	2898116	4103604		9
+Taksim Mosque	Taksim Cd. 2 B, Beyoğlu	2898415	4103707	8	9
+Avis Taksim	Harbiye Mahallesi Cumhuriyet Caddesi No:50H, İstanbul	2898708	4104353		9
+Taksim Ciğercisi	Beyoğlu	2898342	4104189	1	4
+Takı sarraf	no1/b, Cengiz Topel Cd, Isparta	3055465	3776475	33	9
+Elit Takı	Kadınana Cd. No:62, Kadınana Cd. no31/a, Afyonkarahisar	3054316	3875499	33	9
+Erciyes Taksi	Esen Sk. No:1, Kocasinan	3549833	3872559		9
+Takubiya Tantuni	Melikgazi	3550619	3872652	1	4
+Zargun Takı	Ethem Efendi Cad, Hatboyu Sk. No:6/1, Kadıköy	2907559	4097340	33	9
+Taktikal Paintball	Boğaziçi Cad. Bozhane Köyü, Yolu, Beykoz	2925906	4114782		9
+Taksim Hookah	TOKİ Cd. No:20 D:B, Osmaniye	3622905	3704269	2	9
+Taksiyarhis Memorial Museum	Arası,, Mareşal Fevzi Çakmak Cd. 11. Sk, Ayvalık	2669491	3931981	21	9
+Taki Raki Ayvalik	Barbaros Cd. 11. Sk, Ayvalık	2669153	3931603	2	9
+Takil Cafe ve Bar	170. Sk. No:7/c, Bornova	2721360	3846017		4
+Bilir Tapu - Takip	Saruhanlı	2756679	3873469		4
+Tatlıcı Safa Taksim	istiklal caddesi no : 164, Beyoğlu	2897542	4103027	33	9
+Troya Hotel Taksim	Meşrutiyet Sreet No:45, Beyoğlu	2897509	4103297	4	9
+Venus Hotel Taksim	Tarlabaşı Blv No:75, Beyoğlu	2897864	4103593	4	9
+Juno Taksim Hotel	Beyoğlu Numara, Dünya Sağlık Sk. No:17	2898702	4103549	4	9
+Taksim Metropark Hotel	Osmanlı Sokak 4, Beyoğlu	2898577	4103625	4	9
+Taksim9 Lokanta & Bar	Sıraselviler Cd. No:7 Kat:9, Beyoğlu	2898520	4103640	1	9
+The Dance Club Taksim	Küçük Bayram Sokak 5, Beyoğlu	2897967	4103567		9
+Alyon Hotel Taksim	Alyon Geçidi Sok. no:2, Beyoğlu	2898065	4103438	4	9
+Taksim Police Station	Kocaağa Sok. No:2, Beyoğlu	2898081	4103417	22	9
+The Tango Hotel Taksim	Mahyacı Sk. No:9, Beyoğlu	2898067	4103549	4	9
+Arsen Lupen Taksim	Mis Sk. no:15/4, Beyoğlu	2898159	4103602		9
+Chef Eyad Taksim	Mis Sk. 16/A, Beyoğlu	2898173	4103596	1	9
+Laundrybar Taksim - 03	Tel Sokak, Beyoğlu	2898172	4103412		9
+Balkan Lokantası Taksim	Katip mustafa çelebi mh istiklal cd, Büyük Parmakkapı Sk. no : 9/1, Beyoğlu	2898225	4103509	1	9
+Nizam Pide Taksim	Katip Mustafa Çelebi Mahallesi Istiklal Caddesi, Büyük Parmakkapı Sk., Beyoğlu	2898234	4103486	1	9
+Papa Johns TAKSİM	Şht. Muhtar Bey Cd. no:12, Beyoğlu	2898254	4103642	1	9
+Taksim Line Hotel	Şehit Muhtar Caddesi Ana Çeşmesi Sokak No : 13 Taksim Meydan, Beyoğlu	2898351	4103713	4	9
+Comfort Hotel Taksim	Şehit Muhtar mahallesi Feridiye Caddesi Çamdalı sokak No 5, Taksim /, Beyoğlu	2898284	4103813	4	9
+THY Taksim Satıs	Cumhuriyet Caddesi 44, Şişli	2898667	4104284		9
+Arts Hotel Taksim	Topçu Cd. No:11, Beyoğlu	2898482	4104018	4	9
+Taksim Gonen Hotel	Aydede Cd. No:15, Beyoğlu	2898404	4103864	4	9
+Ayşe Takı Galerisi	Şakayık Sok. No:53, Şişli	2899405	4105128	21	9
+Takanik Balık Park	Köybaşı Cd. No:155, Sarıyer	2906377	4111703	1	9
+Taka Kozmetik Market	Adana İş Mrk. No:1 Z78, Seyhan	3525258	3699542	19	9
+Taksim Beyoglu Cafe	Seyhan	3531423	3702853		4
+Elif Takı Mücevherat	Tepecik mh.İstiklal cd, Kuyumcular Sk. No:17, İzmit	2992486	4076344	33	9
+Alo Takos Yahyakaptan	Şht. Ergün Köncü Sk. NO:23/A, İzmit	2996889	4076928	3	9
+Taka balık cafe	Ünye	3728892	4112872	1	4
+Söke Tak Eğitim Kurumları	İsmet İnönü Caddesi 7, Söke	2735793	3776066	10	9
+Çolo Coffee Take Away	166. Sokak 10A, Bornova	2721390	3845939	2	9
+Ali Miraç Saat ve Takı	ALİ MİRAÇ SAAT VE TAKI, HİSARİÇİ MAHALLESİ MİLLİ KUVVETLER CADDESİ, Karesi	2788257	3964783	33	9
+Tulip City Taksim Hotel	Meşrutiyet Caddesi 95, Beyoğlu	2897334	4103008	4	9
+Surp Takavor Ermeni Kilisesi	Muvakkıthane Caddesi 18, Kadıköy	2902431	4098991	9	9
+01 Adana Kebap Taksim	Balo Sk. no:23/A, Beyoğlu	2897826	4103523	1	9
+Ersin Hair Salon Taksim	Sıraselviler Cd. No:9-2, Beyoğlu	2898509	4103632	33	9
+Meat Moot Istanbul Taksim	İmam Adnan Sk. No: 5, Beyoğlu	2898126	4103540	1	9
+Eski Taksim İlkyardım Hastanesi	Sıraselviler Cd. No:52, Beyoğlu	2898348	4103305		9
+Modulbey Dişli Kesici Takımları	Muratpaşa Mah. Uluyol Cad. İstanbul Tower No:17, D:19N, Bayrampaşa	2891117	4104696		9
+Taksim International Abant Palace	Altus Abant Home, Gerede Caddesi 50, Bolu	3127475	4061095	4	9
+Taksim International Abant Kosk	Mudurnu	3127530	4060102	4	4
+Midyat Has Takı Tesbih	Dr. Alaaettin Aslan Cd. No:38, Midyat	4133782	3742504	33	9
+Özel TAK Okulları Beylikdüzü Kampüsü	Barış Mahallesi, Şehit Mehmet Düşgör Sokak, No:5, Beylikdüzü	2864621	4099335	10	9
+Azad Homes Soul Taksim No 1	Yahya Köprüsü Sk. No:1, Beyoğlu	2897572	4104027		9
+İzmir Kumrucusu & Taksim Islak Burger	Düzce	3117077	4089959	1	4
+Takva Hac ve Umre Malzemeleri ve Hediyelik	Atatürk Blv. 71A, Bafra	3590587	4156361	33	9
+Karoğlu Oto Elektrik Klima ve Takograf	308 nolu sokak No:7, 61100 Trabzon, Ortahisar	3975430	4099915	33	9
+Semih Makina Sanayi Takim Tezgahlari Ticareti	48/D, 637. Sk, Nilüfer	2893426	4020833		4
+Taksim Amerikan Kültür Yabancı Dil Kursu	İstiklal Cd. Aznavur Pasajı No:108 Kat:7, Beyoğlu	2897680	4103334	10	9
+Güçlü Gümüş Takı Tasarım ve Tamir Atölyesi	Anafartalar Caddesi, Köklü Kuyumcular Çarşısı No:14/33, Altındağ	3285847	3994100	33	9
+Four Points Flex by Sheraton Istanbul Taksim Square	Kocatepe Abdulhak Hamit Caddesi No 9 Beyoglu, Istanbul	2898394	4103829		9
+takitowncenter	Nilüfer Sk, Bahçelievler	2884524	4098870	33	9
+TAKO PUB	Konak Cd No:15, Alanya	3177387	3661651	1	9
+Taksim Döner	Sıraselviler Cd. No:2/B, Beyoğlu	2898478	4103616	3	9
+Pelek Takı	Halkçı Sk. Gür Çarşı No:24/22, Bakırköy	2887276	4097951	33	9
+Diriliş Takı	Kürkçüler Pazarı Sk. 25/B, Fatih	2896952	4100945	33	9
+BARIŞ TAKI	balçık iş hanı, Emin sinan mah. evkaf sokak, Gedikpaşa Çk. no:16 D:20, Fatih	2897048	4100718	33	9
+Watsons Taksim	Sıraselviler Cd. No:5 D:5A, Beyoğlu	2898537	4103660	7	9
+Taksim Bufe	Abide-i Hürriyet Cd No:151/B, Şişli	2898732	4106147	3	9
+TAKSİM FİTAŞ	Fitaş Pasajı, İstiklal, İstiklal Cd. No:12, 34435 Beyoğlu/İstanbul, İstanbul Avrupa	2898271	4103612	3	9
+Taksim Ortaokulu	Mh, Ağayı Sebil Sk. Pk:34433, Beyoğlu	2898249	4103390	10	9
+Taksim Kahve	Taksim Cd, Beyoğlu	2898411	4103676	2	9
+Takavcı Showroom	Ş. İbrahimbey Cd. No:29, Beyşehir	3173120	3768011	33	9
+Takvacılar Camii	Kavaflar Çarşısı Sokak 51, Kütahya	2997597	3941997	8	9
+Takıntı Fasıl	Ahmet Mithat Efendi Caddesi 6, Çankaya	3285514	3988428		9
+Taksimtünel Cafe	Küçükbakkal mah dudullu cad avm 23/25 1, Ataşehir	2913315	4098320	2	9
+Takograf Dünyası	Aysima Sokak 1, Sancaktepe	2919955	4099883		9
+Taka 61	Atakent Blv. No:93/a, Atakum	3624260	4134238	1	9
+Serhan Elektronik-Takograf	Egemenlik Mah, Bornova	2723494	3842424	33	9
+Biga Royal Taksi	Şehit Uzman Onbaşı Ulaş, Açıkgöz Cd No:3, Biga	2726019	4023318	5	9
+Tak Preschool Bursa	Masal Sokak 4/1, Nilüfer	2889921	4022745	10	9
+Tekirdağ Otogar Taksi	Şht. Yüzbaşı Mayadağlı Caddesi 45, Süleymanpaşa	2752631	4098011	30	9
+Tak Okullari Atakent	Atakent mah.Soyak Olimpiakent 229, sok no:9, Küçükçekmece	2877968	4104594	11	9
+Taksim Terrace Hotel	Aybastı Sk. No:8 no :8, Beyoğlu	2897257	4102928	4	9
+Taksim Diamond Hotel	Balyoz Sok. No:3, Beyoğlu	2897517	4103075	4	9
+Leon Club Taksim	İstiklal Caddesi 151, Beyoğlu	2897835	4103346		9
+Taksim Square Hotel	Sıraselviler Cd. No:7 Taksim, Beyoğlu	2898516	4103643	4	9
+Sunshine Taksim Suite	Altın Bakkal Sk. No:38 Taksim, Beyoğlu	2898141	4103701	4	9
+Taksim Wonder Suites	Ağayı Sebil Sk. NO:2/1, Beyoğlu	2898254	4103367	4	9
+Luxir Hotel Taksim	Büyük Parmakkapı Sk. No:13, 34433, Beyoğlu	2898254	4103479	4	9
+Astan Hotel Taksim	No:, Hocazade Sk. No:16, Beyoğlu	2898356	4103388	4	9
+Taksim Park Hotel	Taksim Akarcası Sk. No:3, Beyoğlu	2898313	4103683	4	9
+Taksim Brand Suite	Çaylak Sk. No:34, Beyoğlu	2898189	4103941	4	9
+Caratpark Hotel Taksim	Yedi Kuyular Cad, Şişli	2898287	4104227	4	9
+Keten Suites Taksim	Elmadağ Cd. No:24, Beyoğlu	2898485	4104234	4	9
+Point Hotel Taksim	Topçu Cd. No:2, Beyoğlu	2898586	4104078	4	9
+Aston Hotel Taksim	Feridiye Cd. No:26, Beyoğlu	2898319	4103854	4	9
+Taksim Net Hotel	Yoğurtçu Faik Sk. No:3, Beyoğlu	2898344	4103770	4	9
+Taksim Park Dental	Gümüşsuyu Mahallesi Mete Caddesi No: 12 Ayyıldız Apartmanı Kat 6, Beyoğlu	2898775	4103750	6	9
+Tak Tak Kokorec	Soner Sk. No:3, Selçuklu	3251842	3801487	3	9
+Can Hat Taksi	Natoyolu Caddesı Pk:06630, Mamak	3292162	3989621		9
+Lilith takı gölcük	Amiral Sağlam Cd. No:22 D:B, Gölcük	2982042	4071888	33	9
+Devrek Yeşilbaşlar TAKSİ	Yeni Mahalle Küme Evler 1A, Devrek	3195575	4121676		9
+Taksan Kitap Kırtasiye	Cumhuriyet Caddesi 72, Nusaybin	4121072	3707246	33	9
+Takev Okulları Karşıyaka Kampüsü	1798. Sk. 12/1, Karşıyaka	2710042	3845782	10	4
+Uzman Doktor Sezen Takmaz	Dizer Sk. b blok no1, Bahçelievler	2886352	4099665		9
+Orijinal Premier TAKI Ltd.şti	Sabuncu Hanı 17, Fatih	2897000	4101585	33	9
+İstiklal Sürücü Kursu Taksim	Taksim, Asmalı Mescit Mahallesi İstiklal Caddesi, Galatasaray, Beyoğlu	2897679	4103334	10	9
+InterTurkey Cafe & Bistro Taksim	Bekar Sk. 21/A, Beyoğlu	2898195	4103661		9
+Taksim Süleyman Seba Tesisleri	Çobanoğlu Sk. No:84, Şişli	2897948	4105085		9
+Define Hediyelik Eşya ve Takı	Saksı Sk. no:19/1, Şişli	2898721	4105214	33	9
+Istanbul Takas ve Saklama Bankasi AS	Borsa İstanbul Caddesi No:4, Sarıyer	2903926	4111020	12	9
+Take Away Milano Cafe	Selçuk University, Selçuk Ünv. Alaaddin Keykubat Kampüsü, Selçuklu	3251310	3802221	2	9
+Melek Gumus Taki Tasarim	Bağdat Caddesi, Biçener Çarşısı No 355/C D:1, Kadıköy	2907511	4096334	33	9
+Poyraz Tako Balık Restaurant	Mendirek Yolu No:14 D:1A, Beykoz	2913223	4120539	1	9
+Bilecik Çınar Taksi Durağı	Dedeoğlu Cd. No:2, Bilecik	2998016	4014278		9
+Sakarya Serdivan Kampüs Taksi	Üniversite Caddesi, Sakarya	3034525	4074591		9
+Takas Değirmen Önü Restaurant	Sürgü Takas Mevki, Doğanşehir	3797717	3800990	1	9
+Takas Değirmen Önü Restaurant	Sürgü Takas Mevki, Doğanşehir	3799060	3800880	1	9
+Ceylanlı Takuş Secondary School	Akçakale	3894538	3674039	10	4
+Zafer Taksi Durağı / Muş	İstasyon Caddesi, Muş	4150886	3875877		9
+İrce Takı Tasarım imalat toptan	Tonguç Caddesi 9D, Muratpaşa	3068939	3689397	33	9
+Aristo Sandwich Bar & Take Away	Süleymanpaşa Sk. 49/B, Kadıköy	2903121	4098854	3	9
+Four Sides Lion Hotel Taksim	Lamartin Cd. No: 41, Beyoğlu	2898427	4104042	4	9
+Taksim Akcanlar Ocakbaşı & Restaurant 1975	Nispet Sok. 7/A, Şişli	2898580	4104257	1	9
+Pro Taktikal Silah Ve Kamp Market	Sultan Aziz Cd. no:49/B, Beykoz	2909105	4115166	33	9
+İskilip Taksi - İskilip Emek Taksi Durağı	Dr.Devlet Bahçeli Caddesi, İskilip	3447356	4073233		9
+Royal Spa & Fitness at Rixos Elysium Suites Taksim	Harbiye Çayırı Sokak 4, Şişli	2898405	4104176	33	9
+Uzm. Dr. Gizem Güngör Takeş Çocuk Sağlığı Ve Hastalıkları	Kavaklı Sarnıç Cd. 27/A, Bodrum	2739714	3704086	6	9
+Foi doğal taş takı ve aksesuar by zef gemstone accessories	Scala Nuova Rugs, Liman Yolu 4E, Kuşadası	2725315	3786079	33	9
+Takılberry	Alanya	3199813	3654250		3
+Taksinet AŞ	Hürriyet Mahallesi Dumlupınar Caddesi Yanyolu No:38, Bahçelievler	2884091	4099226		9
+Takecoff	Ferko Line, Cendere Cad. No:13 Kule3 Daire:9005, Kağıthane	2898234	4108805	1	9
+Takıl Fastfood	Hacıoğlu Sk. No 67/A, Çanakkale	2640680	4014706	3	9
+Taksiyarhis Kilisesi	İsmetpaşa Mahallesi, Arası, Mareşal Fevzi Çakmak Cd. 11. Sk, Ayvalık	2669459	3931974	9	9
+Taksim Cafe	Kushimoto Sokak 17, Yenişehir	3459510	3678186	2	9
+gül taksi	İhsan Alyanak Bulvarı 71, Karabağlar	2709601	3838901		9
+Taksim Peruk	Limon Çiçeği Sokak 7, Bakırköy	2887193	4099622	33	9
+Taksim Bahcivan	Süslü Saksı Sk. No:27, Beyoğlu	2898006	4103608	1	9
+The Greenpark Taksim	Abdulhamit cad. No:50, Beyoglu	2898348	4103962	33	9
+Taka Balik	Ankara Cd. No:31, Selçuklu	3249444	3787994	1	9
+Ümit Takım	Tevfikiye Cd, Karatay	3249943	3786885	33	9
+Taktuki Tesbih	Karasoku, Ali Münif Yeğenağa Cd. No:6/48, 01020, Seyhan	3532917	3698394	33	9
+Ayar Takograf	1162. Sokak 55, Gebze	2945929	4081001		9
+Taksir Pharmacy	Keçiören	3287546	3998774	7	3
+Takyeciler Cami	Tokat	3654603	4031603	8	3
+Çaycuma Taksi	Burunsuz Sk, Çaycuma	3207489	4142576		9
+ADLİYE Taksi Keşan	Keşan	2665292	4084679		3
+Esentepe Taksi Durağı	Fatih Mah Ümran Akkan Caddes, 30. Sk. No:3/1, Edirne	2659484	4166091		9
+Çınaraltı Taksi Durağı	Meydan Mahallesi, Kıyık Caddesi, Yediyol Ağzı Sk. No:2, Edirne	2655685	4167694	1	9
+Taka Balık Evi	Gürler Caddesi 50, Narlıdere	2699755	3840654	1	9
+Taka 48 Bodrum	4008.sok No:6, Bodrum	2725807	3700601	1	9
+Nazilli Sağlık Taksi	yeşil mahalle 1855 sokak, Nazilli	2833861	3792223		9
+Binicioğlu Otomotiv Takograf	Yeni Sokak 26, Karesi	2793223	3967337		9
+Çınar Elektronik Takoğraf	3. Sk, Nilüfer	2894374	4021060	27	3
+Mine Gumus Taki	Bağdat Cad. 355/C D:2, Kadıköy	2907511	4096350	33	9
+kale taksi İstoç	İSTOÇ Oto Ticaret Mrk. B Blok No:1, Bağcılar	2883311	4106641		9
+Çorlu Santral Taksi	Atatürk Bulvarı 55, Çorlu	2780560	4115543		9
+Camp Istanbul Taksim	Tütüncü Çk. No:3, Beyoğlu	2897669	4103363		9
+Taksim Premium Residence	Yeni Çarşı Cd. 5/A, Beyoğlu	2897818	4103212	4	9
+Taksim Munahasir Restaurant	Halep Pasajı, İstiklal Caddesi 62, Beyoğlu	2897891	4103485	1	9
+CVK Hotels Taksim	Sıraselviler Cd. No:11, Beyoğlu	2898506	4103619	4	9
+VakıfBank Taksim Şubesi	Gümüşsuyu Mahallesi Tak-ı Zafer Caddesi No:1/1 Beyoğlu/İstanbul	2898681	4103643	12	9
+Liberi Hotel Taksim	Baş Ağa Çeşmesi Sk. NO:7, Beyoğlu	2897998	4103333	4	9
+Taksim Prelude Hotel	Sadri Alışık Sk. No:26, Beyoğlu	2898111	4103407	4	9
+Beirut Cafe Taksim	Anadolu Sk. 31/A, Beyoğlu	2898196	4103434	2	9
+Premist Hotels Taksim	The Premist Hotels, Büyük Parmakkapı Sk. No:8, Beyoğlu	2898204	4103519	4	9
+Gh Taksim Hotel	Hasnun Galip Sk. No: 10 Taksim, Beyoğlu	2898185	4103489	4	9
+Taksim Mood Hotel	Bekar Sk. No:24, Beyoğlu	2898210	4103625	4	9
+Kocatepe Metro Taksi	Kocatepe Caddesi 1, Bayrampaşa	2889669	4104939		9
+Taksim Cuento Hotel	Lamartin Cd. No:42, Beyoğlu	2898441	4104061	4	9
+Takavcı Yapı Center	Atatürk Caddesi 102A, Beyşehir	3172405	3767955	19	9
+Yenikoy Taka Balik	Köybaşı Caddesi 3, Sarıyer	2907096	4112576	1	9
+Kaan Kesici Takım Ltd. Şti.	Medcezir Cd. No: 39/E, Karatay	3254586	3793455	33	9
+Takıntı Plus Cafe	8. Ova Sokak 18A, Yıldırım	2909176	4021800	1	9
+Tak Saat Gümüş	Alemdağ Cd no 74, Ümraniye	2908937	4102485	33	9
+Raya Taki ve Aksesuar	Muhsin Yazıcıoğlu Blv. No:53, Serdivan	3037274	4076594	33	9
+İslahiye Taksi Otogar	Atatürk Mah. Necip Fazıl Kısakürek Sk, Otogar PK:27800, İslahiye	3664578	3702644		9
+Cici Takı Dünyası	Üniversite Blv. No:303/B, Şahinbey	3732594	3704409	33	9
+Takıles Cafe ve Restaurant	Osmanbey Caddesi No:7, Gümüşhane	3948050	4045771	3	9
+Takkeci Ibrahim Cavus Camii	Topkapı Maltepe Yolu No:13, Zeytinburnu	2892118	4102258	8	9
+Lina Hotel Taksim Pera	Hamalbaşı Cd. No:28, Beyoğlu	2897601	4103510	4	9
+Taksim poligon shooting club	Kaymakam Reşat Bey Sok. 11A, Beyoğlu	2897749	4103237		9
+Ramada by Wyndham Istanbul Taksim	Recep Paşa Cd. 15 34437, Beyoğlu	2898499	4104062	4	9
+Taksim Star Hotel Bosphorus	Sıraselviler Cd. No:37, Beyoğlu	2898480	4103488	4	9
+Taksim Verem Savaş Dispanseri	Dünya Sağlık Sokak 23, Beyoğlu	2898687	4103560	5	9
+Taksim Eğitim ve Araştırma Hastanesi	Sıraselviler Cd. No: 50, Beyoğlu	2898350	4103316	5	9
+Budget İstanbul Taksim Şehir	Harbiye Mahallesi Cumhuriyet CaddesiNo:50, İstanbul	2898696	4104358		9
+Taksim Cetinkaya Suite Hotel	Çaylak Sk. No:18-A, Beyoğlu	2898207	4103905	4	9
+Takıl Kahvaltı & Kahve Evi	108. Cd. No:1, Isparta	3054651	3778078	1	3
+KONYA Ereğli kaplan taksi	Halkbank çimen et maydanoz döner karşısı Akdeniz manav yanı, Atatürk, Ereğli	3404784	3751322		9
+Avanos Kapadokya Taksi Durağı	Kapadokya Cd, Avanos	3484330	3871368		9
+EspİYe Taksİ Burak Otogar	otogar taksi durağı, Topal Osman Ağa Cd, Espiye	3871256	4094935		9
+Fahrettin Takim Elbise Abiye Magazasi	Hasan Subaşı Cd. kasapoğlu işhanı no:23/B, Muratpaşa	3070277	3688953	33	9
+Takmatırnak Beauty Academy & Nailart Studio	99/1. Sk. no 3A, Konak	2709596	3840269	33	3
+Eski Topkapı Mezarlığı Takip Memurluğu	Maltepe, Topkapı Bayrampaşa, Zeytinburnu	2892485	4102316		9
+Delicious - Cafe Take Away Catering	Sinasos, İstanbul Caddesi 12, Eyüpsultan	2888955	4117841	2	9
+Özel Taksim Yabancı Dil Kursu	Mete Cd. No: 14A, Beyoğlu	2898781	4103773	10	9
+ODTÜ Spor Kulübü Yüzme Takımı	Dumlupınar Blv. No:1, Çankaya	3278710	3988965	24	9
+Özkanlar Takı Tasarım Kuyumcu Atölyesi	ATATÜRK BULVARI 107/3 (ENGÜRÜ ÇARŞISI, Çankaya	3285469	3991863	33	9
+Aslan Teknik Hırdavat Kesici Takımları	1476. Sk. No:17/2, Yenimahalle	3273962	3999044	33	3
+Asil Takı Tasarım Ve Tamir Merkezi	1401. Sk. No:15/B, Siirt	4194236	3792899	33	3
+Sia Eli Bodrum MSA Summer Takeover	1120. Sk. NO: 108/1-2-3, Bodrum	2723628	3705898	1	3
+Alfa Gümüş Takı Saat Hediyelik Eşya	Vezir Cd. 28/A, Fatih	2893135	4101041	33	9
+Milli Takım Tesisleri Fitness Sauna Pool	Türkiye Futbol Federasyonu, Beykoz	2921489	4121758	24	9
+Gop Taksim Egitim Ve Arastirma Hastanesi Üroloji Kliniği	SBÜ Gaziosmanpaşa Eğitim ve Araştırma Hastanesi. Karayolları Mah.	2898536	4103659	5	9
+Zana Oto Elektrik Akü Klima Arac Takip Sistemleri Yedek Parça ve Onarim Servisi	6. Sk. P/2 No:10C, Kayapınar	4013976	3792253	27	3
+Of taksi	Büyük Cami Sk. No:1, Of	4026846	4094479		9
+Taka Restaurant	Merkez Mahallesi Söğüt Caddesi Akay İş Merkezi, Alanya	3177071	3662084	1	9
+Gül Taksi	Akşemseddin Caddesi 28, Bolu	3160693	4073798		9
+Taksi Pub	38. Sk. No:6, Söke	2739348	3776571		3
+Besok Taksi	1580/1. Sokak 2, Konak	2718024	3843800		9
+Milas Taksi	Hisarbaşı-hoca Bedrettin Mahallesi Tabakhane Caddesi, Milas	2778391	3731437		9
+Fidan Taksi	Dereboyu Cd, Karesi	2788297	3965145		9
+OĞUZ TAKSİ	1215. Sokak, Küçükçekmece	2880504	4104160		9
+Atlı Taksi	Hüseyin Karaaslan Cd. Oto Center Galericiler Sitesi L Blok No.13, Bağcılar	2884896	4106562	33	9
+Fitway Taksim	Prof. Dr. Tarık Zafer Tunaya Sk. 8a, Beyoğlu	2899226	4103644	24	9
+Takkasızlar Konağı	Akşehir	3141060	3835436	32	3
+Çiftlik Taksi	Kulaköy Cd. Pk:51800, Çiftlik	3448454	3817509	4	9
+Takıntı Kafe	Kazım Karabekir Sk. No:6, Kestel	2920422	4019206	2	9
+Takaz Restaurant	Malatya Caddesi 47, Doğanşehir	3798449	3801555	1	9
+Taka Gazete	Alacahan Sokak 19, Ortahisar	3972538	4100842		9
+Taka Fm	Güzelhisar Caddesi 21, Ortahisar	3973386	4100580		9
+Antalya Taksi Center	Dumlupınar Blv. NO: 96 C, Kepez	3066272	3690797		9
+Taka Karadeniz Meyhanesi	İzmirli Ali Efendi Sk. No:13, Muratpaşa	3070510	3688607	1	9
+İnsert Kesici Takımlar	1348. Sokak, Konak	2716902	3843110		9
+Naz Saat ve Takı	Milta Bodrum Marina Neyzen Tevfik caddesi Eskiçeşme mahallesi No 5 C17	2742098	3703498	33	9
+Fethibaba Taksi Durağı	Karabağlar	2713436	3838459		3
+Bandirma Nazar Taksİ	Hal Caddesi 55, Bandırma	2797569	4035503		9
+Hürriyet Taksi Durağı	Öğretmenler Caddesi 6, Süleymanpaşa	2755837	4098400		9
+Pınarca Pınar Taksı	Kapaklı Pınarça Mah	2801622	4133802	24	9
+Taka Restaurant Samatya	İç Kalpakçı Sokak 5, Fatih	2893253	4099958	1	9
+Eminem Peruk Taksim	Tarlabaşı Bulvarı 230, Beyoğlu	2897703	4103593	33	9
+Sanat Hostel Taksim	Kameriye Sk. No:13 Kat: 1-2-3, Beyoğlu	2897736	4103492	4	9
+Royal Taksim Suites	Turnacıbaşı Cd. No:11, Beyoğlu	2897937	4103344	4	9
+Mix Club Taksim	Küçük Bayram Sk. No:5, Beyoğlu	2897966	4103567		9
+Taksim Aygüneş Suite	Süslü Saksı Sk. no:299/1, Beyoğlu	2898206	4103653	4	9
+SOHO CLUB Taksim	Bekar Sk. No:3, 34435, Beyoğlu	2898227	4103592		9
+Inkcity Tattoo Taksim	Meşelik Sokak 3C, Beyoğlu	2898343	4103575		9
+Taksim Elite Residence	Küçük Bayır Sokak 67, Şişli	2898282	4104431	4	9
+The Row Taksim Hotel	Aşıklar Sk. No:5, Beyoğlu	2898243	4103896	4	9
+Taksim Square Cafe	Abdülhak Hamit Cd. No:8, Beyoğlu	2898421	4103811	2	9
+Seven Suite Taksim	Çamdalı Sk. no:2, Beyoğlu	2898306	4103840	4	9
+Okyanus Takı Aksesuar	81056. Sokak 17A, Çukurova	3531590	3703844	33	9
+Yalova Altınova Taksi	İzmit Yalova Yolu No:25/B, Altınova	2951000	4069682		9
+Eryaman Akasya Taksi	Palandöken Büfe Yanı, Şapka Devrimi Cd. No:2 D:1, Etimesgut	3261057	3997884		9
+Kizilcahamam Terminal Taksi	Gençlik Cd. no:27, Kızılcahamam	3264966	4047211		9
+Kırkpınar Takva Mescidi	Soğuksu Mah, Sapanca	3020243	4069690	8	9
+Fişini Güneşe TAK	1956. Sokak 17, Altındağ	3294912	3996909		9
+Malatyalilar Gümüs Taki	Sel Sk. 32E, Çorum	3495562	4054953	33	9
+Yeni Camii Taksi	Osmanyılmaz Cad. Hendek/SAKARYA	3074811	4079848		9
+KÜLtÜR Taksİ Nfk	Alpaslan Türkeş Blv, Onikişubat	3689581	3758701		9
+Ertuğrul Güneştepe TAKSİ	ERTUĞRULGAZİ MAH.87434 SOKAK NO:11, Şahinbey	3735566	3702450		9
+Taksim Park By Men	99082. Cd. No:10, Şahinbey	3741611	3704785	33	3
+Taksan Kitap Kafe	Midyat	4134955	3741867	2	3
+Borçka Terminal Taksi	Emniyet Cd. No:7 D:1A, Borçka	4167518	4136074		9
+Getss Çelik ve Gümüş Takı	Sinan Mah. Atatürk Cad, 1252. Sk. Zehra Gönen İş Merkezi D:4/A, Muratpaşa	3070839	3688670	33	9
+Bes Kesici Teknik Takimlar AS	Mersinli 2823. Sokak No:1 D:sitesi, Konak	2717481	3843238	33	9
+Zeytinburnu Emniyet Takım Komutanliği	Zeytinburnu	2890574	4099407	22	3
+Elma Matbaa & Takvim Ajanda	Litros Yolu 2.Matbaacılar sit.No:ZC23, Zeytinburnu	2891923	4102473		9
+Blue Istanbul Hotel Taksim	Emekyemez Mah. Yolcuzade İskender Cad, Nazlı Hanım Sk. No:8/A, Beyoğlu	2897030	4102678	4	9
+Miss City Hotel Taksim	Mis Sk. No:9, Beyoğlu	2898166	4103592	4	9
+Coffee & Me Take Away	Zorlu Center	2901231	4106613	2	9
+Taksim Fastfood Restaurant Coffee	Millet Cd. No:8, Meram	3248070	3786826	3	9
+Fahri Gök Kozmetik Takı	Saimbeyli Cd. no:16/B, Kozan	3581704	3744823	33	9
+Tako Tütün ve Nargile Market	274. Cadde 3B, Gölbaşı	3280830	3979131	33	9
+Murat Yiğit Taksi Ünye	Çınarlık Caddesi 75, Ünye	3728149	4112741		9
+Big Yellow Taksi Benzin	Atatürk Bul No:140, Ortahisar	3976248	4100037	2	9
+Merkez Güneysu TAKSİ Durağı	Emlak katılım bankası karşısı, Rize	4050938	4103466		9
+Merkez Güneysu TAKSİ Durağı	Emlak katılım bankası karşısı, Rize	4052138	4102483		9
+Merkez Taksi Durağı Borçka	Cumhuriyet caddesi, Borçka	4167664	4136444		9
+Ayvalik Deniz Yildizi Otantik Taki	Barbaros Cd. No: 55-A, Ayvalık	2669343	3931680	33	9
+Huner Gumusculuk AmetistTasi Taki-Tesbih	Ferah Evler Cd. No:3, Dursunbey	2862805	3958487	33	9
+Kedai Taksim Indonesian Food & Restaurant	Ülker Sk. 7/a, Beyoğlu	2898676	4103522	1	9
+Taksim Camii Kultur ve Sanat Merkezi	Taksim Cd. 2 F, Beyoğlu	2898410	4103697		9
+Istanbul Kent University Taksim Campus	Sıraselviler Caddesi 71, Beyoğlu	2898406	4103343	11	9
+BakmİE İStanbul TaksİM AsİAn Food & Cafe	Billurcu Sk. 13/A, Beyoğlu	2898372	4103437	1	9
+Bilge Ticaret Damacana Takası, Alım ve Satımı	Ayanoğlu mahallesi 1895 sokak no-3, Kepez	3071560	3696046	33	9
+Geniş Pencere Gümüş Takı ve Doğal Taş	1071 Malazgirt cad Prestij Çarşı Dükkanları No:50/48 Teras Kat, Etimesgut	3265437	3998831	33	9
+Taksim Eğitim ve Araştırma Hastanesi Tepebaşı Ek Binası	Meşrutiyet Cd. No: 73, Beyoğlu	2897486	4103130	5	9
+SATKO Teknoloji UTTS Yetkili Araç Montaj Servisi & Araç Takip Sistemleri	Gayrettepe Mahallesi Büyükdere Caddesi Ercan Han B Blok No:121 2., Şişli	2900484	4106776		9
+Taksiyarhis Pansiyonu	Mareşal Fevzi Çakmak Cd. 9. Sk. No:71, Ayvalık	2669527	3931970	4	9
+Gürsu Taksi	Gürsu Mah, Konyaaltı	3063265	3686578		9
+Üçkapılar Taksi	Kaleiçi No:27, Muratpaşa	3070767	3688604		9
+Taksiciler Kahvesi	Antalya Havalimanı, Muratpaşa	3080231	3690915	2	9
+Taka Restaurant	Hançer Sk. No:1, Bayrampaşa	2891279	4104118	1	9
+Garaj Taksi	Garaj Taksi, Alaplı	3138469	4117963		9
+Takik Accesories	Yalı Blv. No:107 D:B, Karşıyaka	2709558	3845821	33	9
+Özlem taksi	Cevat Şakir Cd. No:46, Bodrum	2743369	3703706		9
+Takı Kuyumculuk	Paşa Mah Tahirün Cad. 14 Sok. 61/A, Akhisar	2783969	3892111	33	9
+Çamlıca Taksi	Nilüfer	2898346	4019482		3
+Festival Taksi	Karakaş İstasyon Caddesi Eski Gar Binası Karşısı, Kırklareli	2721490	4173079		9
+Taksim Kitabevi	Taksim Camii Külliyesi, Kocatepe Mah. Tarlabaşı Bulvarı, Taksim Cd., Beyoğlu	2898428	4103637	33	9
+Taksim börekçisi	Beyoğlu	2898481	4103834	33	3
+Smartoffice Taksim	Cumhuriyet Cd. No: 40, Şişli	2898712	4104255		9
+Taksim Garden	İstanbul Teknik Üniversitesi Mimarlık Fakültesi Taşkışla Cad., Şişli	2899065	4104182		9
+Gölhisar Taksi	Fatih Mh. Cumhuriyet Cd. Pk:15400 Gölhisar/burdur	2950771	3714400		9
+Diznur Taki	Gazze Cd T2 Blok No:29/D, Meram	3247194	3784650	33	9
+Taksim Oyuncak	Alaaddin BLV, Meram	3249198	3787064	33	9
+Takva Camii	Semerkant Caddesi 44, Ataşehir	2907816	4099803	8	9
+Deniz Taksi	Güldeste Caddesi No:12, Pendik	2923710	4087639		9
+Tak Takıştır	386/A, Bağdat Cad, Kadıköy	2907656	4096217	33	9
+Takısan Gümüş	Eski Belediye Sokak 5, Beypazarı	3192110	4016722	33	9
+Eğitim Taksi	Muhsin Yazıcıoğlu Cd. No:4, Amasya	3580514	4065546		9
+Doğan Taksi	Gazi Paşa Cd. No:90, Zonguldak	3179022	4145180		9
+KuyudİBİ Taksİ	Kırkçeşme Caddesi 8, Kastamonu	3377699	4137774		9
+Takak İnşaat	Fatih Sultan, Akçakale	3893622	3671651	33	9
+Hastaneler Taksi	Atatürk Cd. No:292, Rize	4051431	4102762		9
+GelİBolu DoĞAltaŞ Taki	Hükümet Cd. No:32, Gelibolu	2667271	4040686	33	9
+Minas Takı Alaçatı	Kemalpaşa Caddesi 100, Çeşme	2637754	3828503	33	9
+Taksiryanis Kilisesi Cunda	Üveyik Sokak 1. Ara 3A, Ayvalık	2665800	3933300	21	9
+Torbalı İZBAN Taksi	torbalı mahallesi, 50058 sokak, 5058. Sk. no:3	2734853	3816874		9
+İnci Taksi Durağı	İstasyon Sk. No:11, Salihli	2813263	3848233		9
+Takıl Beach Resort	Millet Caddesi 303, Marmaraereğlisi	2781907	4099890	4	9
+Sefaköy Köşem Taksi	Akıncı Sokak 13, Küçükçekmece	2879462	4100014		9
+Büyükçekmece Basketbol Takımı	Kordonboyu Caddesi 88, Büyükçekmece	2860041	4100839	24	9
+Nossa Suites Taksim	Taksım Tıcaret, Tarlabaşı Bulvarı 115, Beyoğlu	2897761	4103567	4	9
+VR House Taksim	İstiklal Cd. Örs İş Merkezi No: 151 D:Kat: 4, Beyoğlu	2897824	4103382		9
+Taksim Gezi Parkı	Tak-ı Zafer Cd, Beyoğlu	2898710	4103890	20	9
+Taksim Avenue Hotel	Mahallesi, Hocazade Sk. No:11, Beyoğlu	2898381	4103364	4	9
+Taksim Petek Residence	Elmadağ Cd. No:48, Beyoğlu	2898309	4104273	4	9
+Süslü Takı ve Aksesuar	İsmet İnönü Cd. No:63 D:B, Bozüyük	3004269	3990557	33	9
+Mesa Koru Taksi	Ihlamur Caddesi 1A, Çankaya	3268064	3989328		9
+Ürgüp Mustafapaşa Taksi	Üniversite Meydanı, Ürgüp	3489831	3858396		9
+Ceyhan Merkez Taksi	Otogar, Ceyhan	3583908	3702693		9
+Taktim Grup Medikal	Macun Mahallesi Atb İş Merkezi A Blok No: 13, Yenimahalle	3276899	3994938		9
+Gül Çini Takı	Kılıçaslan Cd. No:159/B, İznik	2972532	4042907	33	9
+Takıntı Mutfak Lokanta	Prof. Ali Nihat Tarlan Caddesi 46, Kadıköy	2909835	4095811	1	9
+Piazza Avm Taksi	Maltepe Piazza Mall, Tugay Yolu Cd. 69-C	2916667	4091945	19	9
+Güncel Takı ve Aksesuar	Tepeüstü Mah. Doğanevler Cad. No:42BB, Ümraniye	2913722	4101302	33	9
+Tosya otogar taksi	Sebze Pazarı, Tosya	3403985	4101117		9
+Çiçek Taksi Merzifonn	Şehit Özsaraç Caddesi 32/1, Merzifon	3545001	4088812		9
+Topboğazı Taksi Durağı	Taksi Durağı, Aydınlı Mevkii, Belen	3628368	3644451		9
+Osmaniye Park Taksi	Alibeyli Mh. Dr. Ahmet Alkan Cd. Park Sk. Merkez/OSMANİYE	3624710	3707392	13	9
+Taksim Halı Sahası	Taksim Cd. No:46, Ortahisar	3973037	4100216	24	9
+Taka Kir Lokantasi	Ayder yolu üzeri 8.km, Rizeh	4117967	4098672	1	9
+By Melly Atelier & Take Away	Şevket Özçelik Sk. No:37B D:1-B, Konak	2713917	3842903	33	9
+Aydin Emlak Ve Tapu Takip	Bankalar Cad. Kapalı Çarşı içi 7/10 BERGAMAM	2717946	3912057		9
+Professor Dr. Semih Takka	Münir Nurettin Selçuk Caddesi 70, Kadıköy	2903726	4098206	6	9
+Taksim Cocorico Night Club	Kuloğlu mahallesi İstiklal caddesi, Sadri Alışık Sk. No:34, 34433, Beyoğlu	2898122	4103396		9
+City Center Hotel Taksim	Billurcu Sokak 3A, Beyoğlu	2898306	4103407	4	9
+Siam Taksim Thai Restaurant	Test Thai Taksim Restaurant, Utarit Sk. 4 / A, Beyoğlu	2898335	4103695	1	9
+Denizli TAKAD Antikacılar Derneği	952. Sk. No:11, Pamukkale	2908809	3777163	33	3
+Bayır Diamond Hotel Taksi	Bayır Diamond Hotel, Ahmet Hilmi Nalçacı Cd, Selçuklu	3249671	3788961	4	9
+YalvaÇ Konak Taksİ DuraĞI	gündüz sokak no1, Yalvaç	3118001	3829671		9
+Take Sushi Ürgüp Restaurant	Şht. Cem Bul Cd, Ürgüp	3491076	3863547	1	9
+Akis Arac Takip Sistemleri	Timko2 İş Yerleri Sitesi, 177. Cd No:19 I Blok No:1, Yenimahalle	3276876	3995113	33	9
+Uçar Fishing Olta Takımları	Olta malzemeleri, Hamidiye mahallesi gazhane caddesi, Uçar Sokak no., Gemlik	2915524	4042924	33	9
+Fındıklı Merkez Telsiz Taksi	Ayşegül Sok. No: 45, Ataşehir	2912263	4096849		9
+Pendik Yenişehir Merkez Taksi	Mustafa Akyol Caddesi Grup Center İş Merkezi Karşısı, Pendik	2930769	4092720		9
+Mila Hediyelik Esya, Takı, Aksesuar	1.Murat Mah.Bülent Alamut Cad.Kardelen Apartmanı No.3A 1, Dükkan, Edirne	2657455	4166694	33	9
+Katie's Corner Food and Take Away	Yunus Nadi Cd, Marmaris	2825396	3685540	3	9

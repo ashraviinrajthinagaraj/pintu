@@ -1,0 +1,401 @@
+#3_52_76 3_53_81 3_53_83 3_61_73 3_67_72 3_69_73 3_54_76 3_54_75 3_53_79 3_54_82 3_55_83 3_60_75 3_58_81 3_72_82 3_82_79 3_60_72 3_63_73 3_58_80 3_57_80 3_57_82 3_64_75 3_61_75 3_59_80 3_71_81 3_54_77 3_58_82 3_65_79 3_62_81 3_62_73 3_54_80 3_81_74 3_78_79 3_82_75 3_57_73 3_64_73 3_70_73 3_53_76 3_54_74 3_55_75 3_55_74 3_55_76 3_56_75 3_56_76 3_57_81 3_55_82 3_58_75 3_61_79 3_59_78 3_61_77 3_65_76 3_70_74 3_70_77 3_71_77 3_60_81 3_65_80 3_69_81 3_59_81 3_62_82 3_72_72 3_73_72 3_71_80 3_72_76 3_74_74 3_73_80 3_73_82 3_74_79 3_64_82 3_75_74 3_76_73 3_76_76 3_77_74 3_78_77 3_80_75 3_81_77 3_78_80 3_81_82 3_82_77 3_84_76 3_84_75 3_86_79 3_89_74 3_86_77 3_55_81 3_70_79 3_72_74 3_70_83 3_79_82 3_80_81 3_52_79 3_64_74 3_64_79 3_65_75 3_70_76 3_68_78 3_62_80 3_74_73 3_55_78 3_55_80 3_72_80 3_73_75 3_64_83 3_81_75 3_82_82 3_57_77 3_54_83 3_54_78 3_56_74 3_69_77 3_77_75 3_79_74 3_68_75 3_63_82 3_79_77 3_65_82 3_68_73 3_83_75 3_53_80 3_53_77 3_51_80 3_52_80 3_53_78 3_52_81 3_53_82 3_52_82 3_52_83 3_56_73 3_55_73 3_59_72 3_59_73 3_58_73 3_58_72 3_64_72 3_65_72 3_65_73 3_66_72 3_68_72 3_66_73 3_71_73 3_54_79 3_54_81 3_55_77 3_57_76 3_55_79 3_56_77 3_56_78 3_57_78 3_57_75 3_58_76 3_56_80 3_56_79 3_57_79 3_57_74 3_56_82 3_58_74 3_59_74 3_59_75 3_61_74 3_60_74 3_62_75 3_63_75 3_63_74 3_65_74 3_58_77 3_58_78 3_59_77 3_59_76 3_58_79 3_59_79 3_60_79 3_61_76 3_62_76 3_62_77 3_61_78 3_62_78 3_62_79 3_63_78 3_63_77 3_63_76 3_64_76 3_60_77 3_60_78 3_64_78 3_60_76 3_66_74 3_67_74 3_67_75 3_68_74 3_69_74 3_67_76 3_66_76 3_68_76 3_69_75 3_69_76 3_65_77 3_71_76 3_71_74 3_66_77 3_68_77 3_67_77 3_66_78 3_66_79 3_67_79 3_67_78 3_69_78 3_68_79 3_70_78 3_71_78 3_71_79 3_69_79 3_60_80 3_61_80 3_59_82 3_61_81 3_64_80 3_63_80 3_63_81 3_66_80 3_68_80 3_67_80 3_66_81 3_67_81 3_68_81 3_70_81 3_60_82 3_61_82 3_64_81 3_65_81 3_66_82 3_67_82 3_68_82 3_70_82 3_69_80 3_70_80 3_71_72 3_72_71 3_72_73 3_73_73 3_71_75 3_72_78 3_72_79 3_72_75 3_72_77 3_72_81 3_73_76 3_73_74 3_71_83 3_73_78 3_73_79 3_73_81 3_74_78 3_74_76 3_74_82 3_74_81 3_74_80 3_74_75 3_74_77 3_63_83 3_68_83 3_65_83 3_75_73 3_75_75 3_75_76 3_75_77 3_76_78 3_76_77 3_76_74 3_76_75 3_77_78 3_77_76 3_77_73 3_78_76 3_78_74 3_78_73 3_80_73 3_79_73 3_80_74 3_78_75 3_78_78 3_79_78 3_80_77 3_80_76 3_79_76 3_75_79 3_75_80 3_75_81 3_76_81 3_67_83 3_66_83 3_66_84 3_69_83 3_69_84 3_70_84 3_69_82 3_81_76 3_80_78 3_82_78 3_81_79 3_82_76 3_77_79 3_77_81 3_78_81 3_79_81 3_79_80 3_77_82 3_78_82 3_75_82 3_80_79 3_80_80 3_80_82 3_81_81 3_81_80 3_76_80 3_82_74 3_83_74 3_83_76 3_83_77 3_83_78 3_83_79 3_84_77 3_85_75 3_84_74 3_85_74 3_83_80 3_84_79 3_84_80 3_85_80 3_85_79 3_85_78 3_84_78 3_85_77 3_86_78 3_87_79 3_86_80 3_87_80 3_88_79 3_89_79 3_87_78 3_87_77 3_86_75 3_85_76 3_86_76 3_83_82 3_86_81 3_85_81 3_84_81 3_84_82 3_88_77 3_88_76 3_88_75 3_87_75 3_87_74 3_85_82 3_85_83 3_83_81 3_86_82 3_87_81 3_54_73
+Vodina Alaçatı	Fahrettin Altay Cd No:37, Çeşme	2638055	3828421	4	9
+Vodafone Kaan	Yılmaz Akpınar Blv. no:5, Edremit	2701986	3959212	33	9
+Metrocity Vodafone	Manastır Cd. N012/A, Bayrampaşa	2889865	4103210	33	9
+Vodafone Cep Merkezi	276. Sk. No:13/A, Aliağa	2697397	3880083	33	4
+Vodafone Cep Merkezi	Bursa Cd. No: 27, Mustafakemalpaşa	2840994	4003655	33	9
+Vodafone Cep Merkezi	Yeniçeriler Cd. No: 38, Fatih	2896812	4100883	33	9
+Vodafone Cep Merkezi	Atatürk Cd. No: 206, Ceyhan	3581225	3702822	33	9
+Vodafone Cep Merkezi	Çark Cd. No: 67/B, Adapazarı	3039613	4077758	33	9
+Vodafone Eldemir Iletisim	Atatürk Blv. No: 36D, Kaş	2932514	3633879		9
+Vodafone Dijital Partner	Hazal Ishani, Hoca Ahmet Yesevi Cd. No:45046, Yenice	3232889	4120089		9
+Vodafone 10 Bilişim	Karesi	2788761	3964884	33	4
+Vodafone Group Plc	Hacı Emin Efendi Cad No:10, Gerede	3219847	4080140		9
+Yağız Vodafone Shop	Tavil Mehmet Paşa Caddesi 5A, Bolu	3161181	4073597	33	9
+İlke Gsm vodafone	Uzun Çarşı Cd. No:24, Çarşamba	3672741	4119697	33	9
+Vodafone RV Cep Merkezi	Yalıkavak mah. Şeyhul islam ömer lütfü cad No:22E2, Bodrum	2729262	3710450		9
+Tekno Market Vodafone Cep Merkezi	Palalı Süleyman Cd. No:20, Osmaniye	3624949	3707381	33	9
+Vodafone Cep Merkezi Airphone İletişim Danışmanlık	Turgut Özal Millet Cd. NO:171/A, Fatih	2893062	4101638	33	9
+Emre Ünsal Teknoloji Ürünleri Vodafone Ana Bayii	Demircioğlu Cd. 23/B, Çanakkale	2640668	4014743	33	9
+Vodafone	Büyük Cami Mah.İsmail Saraç Cad.İşçimen İş Hanı No:7 A Keşan/Edirne	2663092	4085381	33	9
+Vodafone	Sabuni Mah. Fuzuli Sok. Altun Han İş Merkezi No:2 Merkez/Edirne	2655519	4167532	33	9
+Vodafone	Kızılsaray Mah. Yener Ulusoy Bulv. Karabulut Apt. No:34/A-B, Muratpaşa	3070021	3689268	33	9
+Vodafone	Menderes Cd. No:1, Silifke	3392628	3637832		9
+Vodafone	Osmaniye Mh. Kuvayi Milliye Blv.No:197 E Toroslar/Mersin	3461436	3681715	33	9
+Vodafone	Atıfbey Mah. 5. Sok. No:30AB Gaziemir/İzmir	2713505	3832508	33	9
+Vodafone	Cumhuriyet Mah. Adnan Menderes Bulv. No:54A Kuşadası/Aydın	2726087	3786117	33	9
+Vodafone	Atatürk Mah. Siegburg Cad. No: 19 Selçuk/İzmir	2737088	3795013	33	9
+Vodafone	Cumhuriyet Blv. No:14 /A, Edremit	2692553	3958445	33	9
+Vodafone	Gazikemal Mah. Fevziye Cad. Balkan Hotel No:12 B Babaeski/Kırklareli	2709332	4142935	33	9
+Vodafone	Camiikebir Mah. Salih Bilinmez Cad. No: 21/B Pınarhisar/Kırklareli	2751778	4162445	33	9
+Vodafone	Atatürk Cad. No:68, Keçiborlu	3030335	3794539	33	9
+Vodafone	Doğu Mah. Gazipaşa Cad. No:49 Pendik/İstanbul	2923277	4087901	33	9
+Vodafone	Adalet Mah. İstiklal Cad. No: 222 İlkadım/Samsun, Canik	3635341	4127694	33	9
+Vodafone	Rabia Ana Mh.Tebrizkapı Cd.No:46 Yakutiye/Erzurum	4127442	3991168	33	9
+Vodafone Ayrancılar	Barış Manço Cd. No:50, Torbalı	2728205	3824158	33	9
+Vodafone Plaza	Büyükdere Caddesi 251, Sarıyer	2902439	4111299		9
+Kaytan Vodafone	Tavşanlı	2948868	3954431	33	4
+Efe Vodafone	Kardeşler Sk, Akşehir	3141309	3835899	33	9
+Vodafone Markatel	Mahfesığmaz, Şehitler Bulvarı Özşahin Sitesi No:71/C B blok Zemin Kat, Çukurova	3530324	3704115		9
+Vodafone Cep Merkezi	Uzun Çarşı Sk. No: 32/A, Nazilli	2832672	3791613	33	9
+Vodafone Cep Merkezi	Hükümet Cd. No:304, Süleymanpaşa	2750385	4097837	33	9
+Vodafone Cep Merkezi	Antalya Cd No: 26, Beyşehir	3172552	3767851		9
+Vodafone Cep Merkezi	Molla Fenari Cd. No: 16, Karaman	3321834	3718354		9
+Vodafone Cep Merkezi	Ahmetvefikpaşa Mah. Orta Okul Cad, PTT Sk. No:9, Kestel	2921172	4019937	33	9
+Vodafone Cep Merkezi	İbrahim Önal Cd. No: 2, Orhangazi	2930914	4049006		9
+Vodafone Cep Merkezi	Yeni Bağdat Cd. No: 396 D:h, Gebze	2943013	4079935	33	9
+Vodafone Cep Merkezi	İstanbul Cd. No: 24, Akçakoca	3112213	4108811	33	9
+Vodafone Cep Merkezi	Atatürk Cd. No: 3/b, Payas	3621620	3675595	33	9
+Vodafone Cep Merkezi	Çayli Cd No: 33, Dörtyol	3622721	3683702	33	9
+Vodafone Cep Merkezi	20 Temmuz Sk. No:20/B, Ünye	3728531	4112661		9
+Vodafone Cep Merkezi	Gaffar Okan Cd. No:8/A Harmanci, Karaköprü	3879927	3721232		9
+Vodafone FMD Iletisim	Noelbaba Caddesi No:10/A, Demre	2998568	3624253	33	9
+Vodafone Ela İletişim	15. Cadde 7D, Konyaaltı	3064604	3688402		9
+Tomuk Vodafone Bayii	Cumhuriyet Meydanı, Mehmet Ali Coşkun Caddesi 10b, Erdemli	3436463	3667419		9
+Vodafone Birol İletişim	Mahallesi, Cumhuriyet Cd. No:52 D:B, Milas	2778107	3731484		9
+Vodafone Zühra İletişim	Yay Geçidi Sk. No:11 D:B, Beyoğlu	2896092	4104231		9
+Bayır Vodafone Iletisim	Seher Sokak 5/b, Selçuklu	3252113	3797904	33	9
+Ufacıklar Vodafone gsm	Vodafone Ufaciklar merkez çarşı, Cihanbeyli	3292368	3865669	33	9
+Vodafone-Fatih Iletisim	Şht. Cüneyt Yıldız Cd, Gürsu	2918798	4021788		9
+Vodafone Yıldız İletişim	Dadaş Sk, Gürsu	2918078	4020648		9
+Gökay İletişim Vodafone	8002. Sk. No:38, Akyazı	3062474	4068267	33	4
+Emre İLetİŞİM Vodafone	Atatürk Cd. 46/A, Çubuk	3303057	4023883	33	9
+Vodafone Tolga İletişim	Sefa Gross içindeyiz Vodafone Tolga shop, cela garajı içinde, Elbistan	3718722	3820349	33	9
+Vodafone aydemir iletişim	İbrahim Gündoğan Cadde 22E, Akçakale	3894938	3671326		9
+Vodafone Ana Bayi Göksu	637/4. Sk. 40-42c, Buca	2714601	3837090		4
+Yıldız Vodafone Cep Merkezi	Emin Erişingil Blv. No:2/C, Niğde	3468031	3797238		9
+Vodafone-sakarya Lider İletişim	Şair Yahya Kemal Sk. No:10, Geyve	3028891	4050956	33	9
+Vodafone Düzce Gürsoy İletişim	Krempark AVM Karşısı, Camikebir Mahallesi İstanbul Caddesi no:67D, Düzce	3115152	4084026		9
+Vodafone Tirebolu Tahmaz İletişim	Zübeyde Hanım Sk. No:3, Tirebolu	3881457	4100700	33	9
+Vodafone İbrahimli İletişim Mehmet Aksoy	Kürşat Tüzmen Blv, Şehitkamil	3733822	3707363	33	9
+vodafone coruh iletisim-sinan ARSLAN	PTT Cd. no:10, Borçka	4167780	4136322	33	9
+Ekol İLetİŞİM TÜRkcell&Vodafone TeknİK ServİS	Gülbaharhatun mahhallesi inönü caddesi 46, İnönü Cd. No:46/1, Ortahisar	3971096	4100453	33	9
+Vodafone	Sedir Mh.Vatan Blv.Can Apt.No:34 C Muratpaşa/Antalya	3068060	3689882	33	9
+Vodafone	Meydan Mahallesi, Ali Ağa Bulv. Tuncel Apt. No:2, Kumluca	3028590	3636649	33	9
+Vodafone	Tuzcular Mah. Atatürk Cad. No:1 Muratpaşa/Antalya	3070936	3688499	33	9
+Vodafone	Şekerhane Mh.Hacet Cd.No:35 A Alanya/Antalya	3199890	3654746	33	9
+Vodafone	Tepeköy Mah. Hüseyin Yener Cad. No:5/A1 Torbalı/İzmir	2736169	3815076	33	9
+Vodafone	Kazımdirik Mah. 152. Sok. No:4/1E Bornova/İzmir	2721881	3846517	33	9
+Vodafone	Santral Garaj Mah. Kıbrıs Şehitleri Cad. Kent Meydanı No:70, Osmangazi	2906029	4019597	33	9
+Vodafone	Emek Adnan Menderes Mah. Turgut Özal Cad. No:30 Osmangazi/Bursa	2895849	4025085	33	9
+Vodafone	Örnek Mah. Fikri Sönmez Cad. No: 39/A Esenyurt/İstanbul	2866792	4105592	33	9
+Vodafone	Nişantaş Mah. Metehan Cad. Yapıcı İşmerkezi No: 31 Selçuklu/Konya	3248555	3787424	33	9
+Vodafone	Pirimehmet Mh.1755 Sk.No:1/E Merkez/Isparta	3055175	3776454	33	9
+Vodafone	Osmaniye Mah. Ahmet Akyollu Cad. No:15/A İnegöl/Bursa	2951120	4008488	33	9
+Vodafone	Dere Mh.Ziya Paşa Blv.No:11 B Merkez/Amasya	3582376	4064963	33	9
+Vodafone caddecell	Saraçoğlu Cd. No:3, Ödemiş	2797511	3822941	33	9
+Vodafone FethİYe	Ulu Cd. No:13, Nilüfer	2897372	4023204		9
+Vodafone Cennet	Çarşı Cd. No:6, Saray	2792003	4144104	33	9
+Vodafone KIRMIZI	Başkomutan Cd No: 39A, Silivri	2824564	4107428	33	9
+Vodafone-Ozseker	195. Cadde, Yenimahalle	3276630	3994760		9
+Vodafone M-M Mutlu	İsmet Paşa Cd. No: 61/A, Altınordu	3788789	4098033		9
+Vodafone Cep Merkezi	Antalya Cd. No: 7, Manavgat	3144564	3678654	33	9
+Vodafone Cep Merkezi	Şirinyer, Menderes Cd. No:140/B, Buca	2715996	3839093	33	9
+Vodafone Cep Merkezi	Mevlana Cd. No: 32, Karatay	3250038	3787150	33	9
+Vodafone Cep Merkezi	Ordu Cd. No: 14/A, Erzincan	3949133	3974799		9
+Vodafone Red Fiber	Hastane Cad No:A, Kepez	3070780	3692260	33	9
+GMK Teknoloji VODAFONE	Yusuf Gök Apartmanı, Aydınlıkevler, Dumlupınar Caddesi, Gazi Mustafa, Yenişehir	3458748	3678107	33	9
+Çelebi İletişim Vodafone	220. Sk. No:2/6A, Buca	2717620	3838146	33	4
+Vodafone Şimşek İletişim	Hükümet Cd. No:2, Ahmetli	2793794	3851651	33	9
+Vodafone Dijital Partner	Balya Cd. No: 28, Gönen	2765184	4010196		9
+Vodafone Dijital Partner	Cumhuriyet Cd. No: 61A, Kozaklı	3485284	3921477		9
+Vodafone Dijital Partner	Yolaş İş Merkezi, Hacıhalil Mah, Hükümet Cd. No:91, Gebze	2943538	4079769		9
+Vodafone Group Plc	Büyük Cami Cd. No: 4/A, Ünye	3728691	4112755	33	9
+Vodafone Ontel İletişim	3. Okul Cd. No:6, Osmangazi	2907282	4021644	33	9
+Vodafone Alagoz Iletisim	Malkara Cd. No:36, Hayrabolu	2710595	4121265	33	9
+Brn Vodafone Merkez	Özlem Sokak 6, Eyüpsultan	2891683	4108147	19	9
+Vodafone Dörtyol İletişim	Hürriyet Cd. No: 1, Altıntaş	3010833	3906032		9
+Vodafone Özbek İletişim	Hunat mahallesi Seyyid Burhanettin bulvarı, Yoğunburç Cd. 29 b, Melikgazi	3549208	3871899		9
+Vodafone Arbey Iletisim	Talatpaşa Blv 176/D, Çankaya	3287906	3993360	33	9
+Vodafone İletişim Merkezi	Kazım Karabekir Cd, Kocaali	3085238	4105367	33	9
+İNCE ILETIŞIM-Vodafone BAYİİ	Nişantaş Mahallesi, Selçuklu	3248549	3788134		9
+Zeynep Telekom Vodafone Bayi	Akçaköy Cd. 2a, Osmangazi	2909302	4027252	33	9
+Nur İletişim Faturamatik Vodafone	Kaynarca	3030571	4103370	33	4
+Akdağmadeni Vodafone CİHAN Iletişim	İstiklal Caddesi 54, Akdağmadeni	3587961	3966135	33	9
+Vodafone Ufuk Oltu 1	Oltu	4199579	4054488		4
+UZUN Iletişim Vodafone Ardahan	Kongre Caddesi 60, Ardahan	4270053	4111227	33	9
+Vodafone Group Plc Engin İletişim	7019. Sk. No:19, Bayraklı	2713495	3846933		4
+SY Telefon Hastanesi Vodafone Bayi	Atatürk Cd. no 497/4, Döşemealtı	3060119	3702271	33	9
+Vodafone Group Plc Cesur Iletisim	İsmet Paşa Cd. NO:25/C, Uşak	2940533	3867766		9
+Dinar Öztürk İletişim Vodafone Mağaza	Dinar	3016303	3806752	33	4
+Karel Vodafone Bço Bölge Müdürlüğü	İsmet İnönü Cad Duru Sitesi 3112 Sok No, Atakum	3624997	4134027		9
+Liva Iletisim VodafoneNet Vodafone Cep Sube	3747 Sokak 1/C, Kepez	3064309	3690665	33	9
+Vodafone cep Merkezi MİRA İLETİŞİM Nusaybin	Lozan Cd. no: 241, Nusaybin	4122455	3707354	33	9
+Osmanli Iletisim Vodafone Ria Yurtdisi Para Transferi	köşe, CAMİKEBİR MAH ATATÜRK CAD 38/G Atatürk cad. Girişi çağlayan iş, Kulu	3307359	3909198	33	9
+Vodafone	Mehmet Akif Ersoy Mah. Sütçüler Cad. No: 11 Kepez/Antalya	3071411	3692741	33	9
+Vodafone	Kasımpaşa Mah. Diyem Kahya Cad. No:25 Menemen/İzmir	2707085	3860939	33	9
+Vodafone	Ahmediye Mah. Tunusbağı Cad. Boral No: 57/B Üsküdar/İstanbul	2901551	4101264	33	9
+Vodafone	Trump Towers, Mecidiyeköy Yolu Caddesi 12, Şişli	2899263	4106628	33	9
+Vodafone	Pınarbaşı Mah.Sanataryum Cad.Aydınlar Apt. No:186-B Keçiören-Ankara	3286696	3997672	33	9
+Vodafone	İstanbul Cd. No: 30, Düzce	3116180	4083900	33	9
+Vodafone Park	Kadırgalar Caddesi 2, Şişli	2899444	4103932	24	9
+Teknocep Vodafone	Atatürk Blv No:21, Acıpayam	2935115	3742682	33	9
+Kibrislioglu Vodofone	2. Ticari Yol Caddesi 45/a, Merkezefendi	2908686	3778520	33	9
+Vodafone Alp iletişim	Cumhuriyet Cd. NO:12 A A A, Edremit	2674480	3956781	33	9
+Vodafone Cep Merkezi	Rodoslu Kemal İş Merkezi, Ulusal Egemenlik Cd. No:16 D:H, Marmaris	2827100	3685581	33	9
+Vodafone Cep Merkezi	Atatürk Cd. No:38, Çerkezköy	2800027	4128661	33	9
+Vodafone Cep Merkezi	Fahri Korutürk Cd. No: 30/1, Bakırköy	2887445	4097976	33	9
+Vodafone Cep Merkezi	Cem Apt, Ankara Cd. No:16, Aksaray	3402466	3837093		9
+Vodafone Cep Merkezi	Şahin Gümüşsoy Pasajı, Anafartalar Cd No:19/A, Altındağ	3285776	3994181	33	9
+Vodafone Cep Merkezi	Atatürk Cd. No:75, Kadirli	3609770	3737077	33	9
+VODO Dondurma EVİ	Akyarlar mah, Bodrum	2728948	3696677	33	9
+Vodafone Dijital Partner	Atışalanı Cd. No: 117/A, Esenler	2887626	4104915	33	9
+Vodafone-günay İletişim	Çolak İbrahim Bey Cd, Buharkent	2874248	3796475		9
+Vodafone Suat İletişim	ziraat bankası yanı, Ertaş Blv. No:147 D:B, Odunpazarı	3056785	3975199		9
+Vodafone Elif Iletişim	Küçük Demirciler Cd. No:15, Afyonkarahisar	3053751	3875608	33	9
+Kivilcim Vodafone Karapinar	Konya Caddesi 2, Karapınar	3354813	3771583	33	9
+Kahraman iletişim Vodafone	Gazi Paşa Cd. 71 B, Zonguldak	3179006	4145271	33	9
+Vodafone Dursunlar İletişim	Şanlıdere Cd. NO:99/A, Şahinbey	3739304	3704441	33	9
+Vodafone Oguz Iletisim	Şht. İ. Ahmet Sarıoğlu Sk No: 4 D:C, Battalgazi	3832048	3835193		9
+Çözüm İletişim VODAFONE	Cumhuriyet Cd. No:19/c, Ortahisar	3972579	4100719	33	9
+Vodafone Klas Iletişim	Ağrı Cd, Doğubayazıt	4407125	3954736	33	9
+Gelibolu İletişim Vodafone Bayi	Gelibolulu Mustafa Ali Bey Cd. No:43	2667196	4040788	33	9
+Vodafone Barış Iletişim Kepez	Atatürk Caddesi 149A, Çanakkale	2639681	4009964		9
+Bulut Santral VodaSES Telekom	Perpa Ticaret Merkezi B Blok Kat 13 Ofis 2553 Halil Rıfat Paşa, Şişli	2897047	4106060		9
+Vodafone Adana Bölge Ofisi	Girne BLV, Yüreğir	3536117	3698452		9
+BeŞİKdÜZÜ Vodafone ÇAlik İLetİŞİM	Sabri Dilek Cd. No:53, Beşikdüzü	3922890	4105256	33	9
+Vodafone O-Kolay İletişim	Atatürk Cd. no:166/B, Ardeşen	4098907	4119191	33	9
+Vodafone Ana Bayi Göktuğ İletişim	Çağpar Cd. No:29/A, Taşova	3632300	4075997		9
+Vodafone Gül Grup Adıyaman Merkez	Atatürk Cd. No:38 D:B, Adıyaman	3827715	3776075		9
+HAN İLETİŞİM - Vodafone Yetkili Bayi HAMİTLER	Hamidiye Cd. No:128 D:B, Osmangazi	2899454	4024280		9
+Vodafone-Göl İletişim Teknik Servis & Western Union bayisi	Atatürk Cd, Bodrum	2738537	3711763	33	9
+Vodafone	A. Pazarcı Mah. İbrahim Sözen Cad. No:6/B Manavgat/Antalya	3144840	3678722	33	9
+Vodafone	İstiklal Mah. Çan Cad. No:8/A Biga/Çanakkale	2724240	4022528	33	9
+Vodafone	Aktarhüssam Mah.1.Ilgarlar Sok.No:24-B Osmangazi-Bursa Osmangazi/Bursa	2905008	4019055	33	9
+Vodafone	Yeşilpınar Mah. Özlem Sok. No:6/1 Eyüpsultan/İstanbul, Gaziosmanpaşa	2891381	4108264	33	9
+Vodafone	Konak Mah. Uğur Sok. No: 33/B Merkez/Burdur	3028454	3771869	33	9
+Vodafone	13 Mart Mah. Vali Ozan Cad. Çelik No:60/A Artuklu/Mardin	4072147	3732588	33	9
+Vodafone	Karaağaç Mah. Fevzipaşa Cad. No:22/B Merkez/Erzincan	3949663	3974649	33	9
+Vodafone	Kültür Mah. 5. Sok. No: 53 Merkez/Batman	4113026	3789706	33	9
+Vodafone Özdere	Mustafa kemalpaşa bulvarı no:113/C, Menderes	2709466	3802136	33	9
+Voda Sapanca	Aktar Sk. No:46, Sapanca	3023423	4070066	1	9
+Vodafone Silver Shop	Reha Midilli Caddesi 5, Foça	2675495	3866701	33	9
+Vodafone Cep Merkezi	1203/1. Sokak 27D, Konak	2716842	3842781	33	9
+Vodafone Cep Merkezi	Cumhuriyet Cd. No: 40/A, Bucak	3059284	3745665	33	9
+Vodafone Cep Merkezi	Süleyman Felek Cd. No: 87/A, Altınordu	3788203	4098296	33	9
+Vodafone Eymen Bilişim	Atatürk Cd. No: 188/A, Çanakkale	2640802	4013891		9
+Vodafone Dijital Partner	Erzurum Kongre Cd. No: 85A, Esenyurt	2866450	4104420		9
+Vodafone Olcay Iletisim	Atatürk Cd, Sındırgı	2817698	3923902		9
+Gaz Voda Tr	Tekin Sk. No:13/a, Bahçelievler	2884207	4099308	2	9
+Vodafone-cebe Telekom	MİMAROBA MAHALLESİ Mimaroba mahallesi M.kemal Blv. Gül Blok No : 10, Büyükçekmece	2853672	4100821	33	9
+Vodafone Dagi̇stanli Iletisim	Emin Ağa Cd. No:1/A, Bozüyük	3003969	3990678	33	9
+Efe İletisim Vodafone	Adnan Kahveci Bulvarı 22A, Sarıçam	3542072	3703521	33	9
+Vodafone Fettahoglu Iletisim	1. Erman Sk, Yıldırım	2913994	4019059		9
+Vodafone Akkent Bayi	Akkent mah 400 no CAD oska yağmur sit altı no 47b/k VODAFONE Şahinbey	3736340	3701545		9
+Vodafone Tuncer İletişim	Güneydoğu Anadolu Bölgesi, Şehitkamil	3737413	3708711	33	9
+Akarsu Vodafone Cep Merkezi	5873. Sokak 182, Akdeniz	3463427	3682892	33	9
+El-Harrani Bilişim Vodafone	Süleyman Demirel Caddesi 8, Harran	3902551	3686875	19	9
+SILA İletişim Türk Telekom Vodafone	Tahir Çelik Cd. NO:62/c, Sarayönü	3240610	3826202	33	9
+Koçyiğit İletişim Vodafone Cep Merkezi	Bahşi Mahallesi Belediye işhanı altı kat 1, Ladik	3589461	4090933	33	9
+Samet İletişim Elektronik & Vodafone Yetkili Mağazası	Cumhuriyet Caddesi 101B, Sorgun	3518926	3980976		9
+Vodafone Satış Noktası İstanbul Atatürk Havalimanı Dışhatlar Geliş Terminali	Ataturk Airport International Terminal, Beylikdüzü	2863953	4100010	33	9
+Vodafone	Çavuşbey Mah. Atatürk Blv. No:378 İç Kapı No:11 Merkez/Edirne	2657041	4166574	33	9
+Vodafone	Merkez Mh.Atatürk Cd.No:43 E Dalaman/Muğla	2880112	3676656	33	9
+Vodafone	Yeni Doğan Mh.Ulusoy Cd.No:16 A Kepez/Antalya	3066440	3690733	33	9
+Vodafone	Ulus Mah. Mehmet Akif Ersoy Cad. Öztürk Apt. No:16A Kepez/Antalya	3067988	3690969	33	9
+Vodafone	Altınkum Mah. 439 Sokak D:7/B Konyaaltı / Antalya Konyaaltı/Antalya	3063400	3686556	33	9
+Vodafone	Tuzcular Mah. Atatürk Cad. No:1 Muratpaşa/Antalya	3070717	3688710	33	9
+Vodafone	Cikcilli Mah. Hacıbaba Cad. No: 19/B Alanya/Antalya	3203194	3654328	33	9
+Vodafone	Yeni Mah. Atatürk Cad. No: 44953 Karataş/Adana	3538418	3656488	33	9
+Vodafone	Camikebir Mah. Atatürk Cad. No: 34 Seferihisar/İzmir	2683698	3819493	33	9
+Vodafone	Müskebi mah cumhuriyet cad no 173/1 ortakent BODRUM/MUĞLA Bodrum/Muğla	2734534	3704885	33	9
+Vodafone	Efeler mahallesi Forbes Sokak No: 1/A Şirinyer Buca İzmir Buca/İzmir	2715222	3839204	33	9
+Vodafone	Şehitmustafa Mh. İsmet Paşa Blv. No:12/A Tarsus/Mersin	3489063	3691691	33	9
+Vodafone	Caminur Mah. İsmet Paşa Bulv. Avşarlar İş Hanı No:33 Tarsus/Mersin	3489413	3691568	33	9
+Vodafone	Donanmacı Mah. 1717 Sok. No:132 Karşıyaka/İzmir	2711884	3845581	33	9
+Vodafone	Akdeniz Mah. Gazi Osman Paşa Bulv. No:50/A Konak/İzmir	2713780	3842234	33	9
+Vodafone	Cumhuriyet Mah.Atatürk Cad.No:32-B Çan-Çanakkale Çan/Çanakkale	2705011	4002998	33	9
+Vodafone	Çukuraltı Mah. Mustafa Kemal Paşa Bulv. No:113/C Menderes/İzmir, Konak	2714300	3843623	33	9
+Vodafone	Mansuroğlu Mah. 221. Sok. No: 16 Bayraklı/İzmir, Bornova	2721001	3845084	33	9
+Vodafone	Mansuroğlu Mah. 221. Sok. No: 16 Bayraklı/İzmir, Bornova	2719890	3845876	33	9
+Vodafone	Cevat Şakir Mah. İsmet İnönü Cad. No: 42/A Bodrum/Muğla	2740875	3704050	33	9
+Vodafone	Camikebir Mh.Kurtuluş Cd.Burak Boylu No:162 B Germencik/Aydın	2760278	3787149	33	9
+Vodafone	Kumbahçe Mah. Atatürk Cad. No: 98/B Bodrum/Muğla, Menteşe	2765711	3711059	33	9
+Vodafone	Şehitler Mh.Yedi Eylül Yolu Cd.No:146 A Turgutlu/Manisa	2770681	3849765	33	9
+Vodafone	Hamitabat Mah. Mehmet Yavaş Cad. No:54/a Çine/Aydın	2806140	3761292	33	9
+Vodafone	Karabağlar Mh.4012 Sk.No:18 Karabağlar İzmir Karabağlar/İzmir	2713336	3837836	33	9
+Vodafone	Mitatpaşa Mah. Belediye Cad. No: 69/B Salihli/Manisa	2813379	3848479	33	9
+Vodafone	Ataköy 2-5-6. Mah. Adnan Kahveci Bulv. APlus No:3 Bakırköy/İstanbul	2882238	4095881	33	9
+Vodafone	Tahtakale Mah. Maksem Cad. No:95C Osmangazi/Bursa	2906479	4018314	33	9
+Vodafone	YAKUPLU MAH. HÜRRİYET BLV.HAYAT PLAZA NO: 48 İÇ KAPI NO: 4, Beylikdüzü	2867133	4098330	33	9
+Vodafone	Güzelyurt Mah. 1. Cad. Marmara Park No:33/A Kat:Zemin, Beylikdüzü	2865755	4100712	33	9
+Vodafone	Cumhuriyet Mah. Nazım Hikmet Blv. Kentpalas 2 No: 75 D, Esenyurt	2864902	4101880	33	9
+Vodafone	Merkez Mah. Reşit Paşa Cad. Okutan İş Hanı No:54 Avcılar/İstanbul	2872243	4098255	33	9
+Vodafone	Şirinevler Mah. Mareşal Fevzi Çakmak Cad. No:10/3, Bakırköy	2884583	4098854	33	9
+Vodafone	Muradiye Mah. Mustafa Kemal Cad. No: 16 Muratlı/Tekirdağ	2749659	4117275	33	9
+Vodafone	Cumhuriyet Mah. Zengin Cad. No: 30/A Çerkezköy/Tekirdağ, Kapaklı	2797540	4132821	33	9
+Vodafone	BAŞAKŞEHİR MAH.CİHANGİR SK.BAŞAKŞEHİR 1. ETAP KIPTAŞ ÇARŞI NO:13 C İÇ	2878808	4110228	33	9
+Vodafone	Fikirtepe Mah. Mandıra Cad. No: 50/B Kadıköy/İstanbul, Üsküdar	2905466	4100132	33	9
+Vodafone	Fevzi Çakmak Mah. Atışalanı Cad. No:117/A Esenler/İstanbul	2887547	4105053	33	9
+Vodafone	PAZARİÇİ MAH. ORDU CAD. M SIĞINDI AP NO: 233 C Gaziosmanpaşa/İstanbul	2892992	4106376	33	9
+Vodafone	Akşemsettin Mah. Cengiz Topel Cad. No: 16/B Eyüpsultan/İstanbul	2892819	4108431	33	9
+Vodafone	Fatih Sultan Mehmet Mah. Evren Paşa Cad. No: 27/A Sarıyer/İstanbul	2903722	4109268	33	9
+Vodafone	Saraylar Mah. 2. Ticari Cad. No: 12 Merkezefendi/Denizli	2908503	3778378	33	9
+Vodafone	Altıntop Mh.Gazi Mustafa Kemal Blv.No:110 B Merkezefendi/Denizli	2908644	3777508	33	9
+Vodafone	Siteler Mh.Ulus Cd.No:73 A Pamukkale/Denizli	2908972	3775395	33	9
+Vodafone	Pri Mehmet Mh.118.Cd.No:6/24 Çinili Çarşı Merkez/Isparta	3054498	3778138	33	9
+Vodafone	Yazır Mah. Doç. Dr. Halil Ürün Cad. M1 Konya No:22 Selçuklu/Konya	3249456	3794782	33	9
+Vodafone	Feritpaşa Mah. Telgrafçı Hamdi Bey Cad. AB Blok No:5I Selçuklu/Konya	3249382	3788892	33	9
+Vodafone	Cumhuriye Mah. Cengiz Topel Cad. No:18/B Tepebaşı/Eskişehir	3051611	3977779	33	9
+Vodafone	Balıklı Mah. Balıklı Cad. No:69/A Merkez/Kütahya	2998112	3941796	33	9
+Vodafone	Cumhuriyet Mah. Kadınana Cad. No:136 Merkez/Afyonkarahisar	3055520	3875497	33	9
+Vodafone	Sancak Mah. Seher Sok. No:5/B Selçuklu/Konya	3252318	3801054	33	9
+Vodafone	Gürselpaşa Mah.6.Cad.No:62/D Seyhan/Adana	3524286	3701770	33	9
+Vodafone	Sümer Mah. Baraj Cad. No:71/C Seyhan/Adana	3532422	3700854	33	9
+Vodafone	Turhan Cemal Beriker Bulvarı 30, Seyhan	3532527	3699226	33	9
+Vodafone	Meşrutiyet Mah.Karanfil Sok.No:7 İç Kapı No:2 Çankaya/Ankara	3285449	3991978	33	9
+Vodafone	Yeni Mah. 5. Cad. No: 32/B Kocasinan/Kayseri	3546755	3875580	33	9
+Vodafone	Hunat Mah. Yanıkoğlu Cad. Ceritoğlu No: 13/A Melikgazi/Kayseri	3549696	3872289	33	9
+Vodafone	Mimarsinan Mah. Bağışlı Sok. No:5/1B15 Kocasinan/Kayseri, Melikgazi	3551781	3872697	33	9
+Vodafone	Yıldızevler Mah. Turan Güneş Bulvarı. Yıldız Pasajı No:28/H, Çankaya	3286263	3987481	33	9
+Vodafone	Kavaklıdere Mah.Esat Cad.Sirkecioğulları İşhanı No:67 İç Kapı No:38, Çankaya	3286238	3990998	33	9
+Vodafone	Kurtuluş Mah.Mithat Paşa Cad.No:17-B Gürsu-Bursa Gürsu/Bursa	2919283	4021389	33	9
+Vodafone	Şehreküstü Mah.Küfeciler Sok.No:2 İç Kapı No:1 Osmangazi-Bursa, Yıldırım	2910920	4018006	33	9
+Vodafone	General Zeki Doğan Mah.Natoyolu Cad No:60/B Mamak/Ankara	3290228	3992525	33	9
+Vodafone	Hacıseyfettin Mah. Beyazıt Cad. No:28 Yıldırım/Bursa	2908302	4019015	33	9
+Vodafone	Hamidiye Mah. İstiklal Cad. No:25 Gemlik/Bursa	2915454	4043102	33	9
+Vodafone	Kordonboyu Mah. Ankara Cad. No:65 Kartal/İstanbul	2918999	4088836	33	9
+Vodafone	Kurtköy Mah. Ankara Cad. No:327/a Pendik/İstanbul	2931553	4090823	33	9
+Vodafone	Kaynarca Mah. Deniz Cad. No: 5 Pendik/İstanbul	2926293	4087739	33	9
+Vodafone	Kaynarca Mah. Deniz Cad. No: 20/F Pendik/İstanbul	2925919	4087640	33	9
+Vodafone	Fevziçakmak Mah. Yeşilırmak Cad. No:534/A Darıca/Kocaeli	2941061	4078174	33	9
+Vodafone	Güzeltepe Mah. Namazgah Cad. No: 44/A Üsküdar/İstanbul	2907583	4104634	33	9
+Vodafone	Gümüşpınar Mah. Atatürk Cad. No:104 Kartal/İstanbul	2920245	4091532	33	9
+Vodafone	Altınşehir Mah. Doğanevler Cad. No: 16 Ümraniye/İstanbul	2913820	4101565	33	9
+Vodafone	Yenişehir Mah.Osmanlı Bulvarı No:6-39 Pendik-İstanbul Pendik/İstanbul	2932582	4093737	33	9
+Vodafone	İçerenköy Mah. Çayır Cad. Carrefoursa Tic Merkezi No:6/B1, Ataşehir	2909963	4098597	33	9
+Vodafone	Mehmet Akif Mah. Fatih Bulvarı No:166/A Sultanbeyli/İstanbul	2926137	4096765	33	9
+Vodafone	Elvan Mah.Ahi Elvan Cad.No:14/B Etimesgut/Ankara	3263182	3996537	33	9
+Vodafone	Kardelen Mah.Başkent Bulvarı No:224:110 Batıkent-Yenimahalle-Ankara	3271712	3996859	33	9
+Vodafone	Tepekum Mah. Sakarya Cad. No:211B Adapazarı/Sakarya, Erenler	3041410	4074574	33	9
+Vodafone	Mehmet Akif Mh.Şahinbey Cd.No:27 B Çekmeköy/İstanbul, Ümraniye	2917869	4101579	33	9
+Vodafone	Yeniçağ Mah. Ragıp Tüzün Cad. No:121/B Yenimahalle/Ankara, Keçiören	3282111	3997017	33	9
+Vodafone	Merkez Mh.Belediye Cad.No:17/C Pursaklar-Ankara Pursaklar/Ankara	3290260	4003644	33	9
+Vodafone	Yeniyol Mah. Gazi Cad. No:21 Merkez/Çorum	3495845	4055136	33	9
+Vodafone	Dere Mah. Mustafa Kemal Paşa Cad. No:42 Merkez/Amasya	3583056	4065083	33	9
+Vodafone	Şehit Kubilay Mah.Değirmendere Cad.No:20-G Keçiören/Ankara, Yenimahalle	3279965	3999139	33	9
+Vodafone	Özevler Mah. İvedik Cad. No:123/3D Yenimahalle/Ankara	3278498	3996924	33	9
+Vodafone	28 haziran mh. Turan güneş cd. No:285B İzmit / Kocaeli İzmit/Kocaeli	2995087	4077274	33	9
+Vodafone	Merkez Mah. Hükümet Cad. No:13/11 Alaplı/Zonguldak	3138656	4118079	33	9
+Vodafone	Kuzeytepe Mahallesi, Atatürk 16 Cad. No:98 A Antakya/Hatay	3617936	3625827	33	9
+Vodafone	Cumhuriyet Mah. Atatürk Cad. No: 5 Reyhanlı/Hatay	3656759	3626855	33	9
+Vodafone	Cedit Mah. İstasyon Cad. No:38 Zile/Tokat	3588642	4030189	33	9
+Vodafone	Kayabaşı Mah. Ayhan Taner Ekici Bulv. No:5/B Göksun/Kahramanmaraş	3649592	3802076	33	9
+Vodafone	Kale Mah. Gaziler Meydanı No:17 İlkadım/Samsun	3633156	4129194	33	9
+Vodafone	AYDINBABA MAH. INÖNÜ CAD. CIHAN APT NO: 196 C Şahinbey/Gaziantep	3732327	3703392	33	9
+Vodafone	Yeşilırmak Mah. Çeçenistan Caddesi 3. Sok. No: 12/B Merkez/Tokat	3655237	4033047	33	9
+Vodafone	Sarıcalı Mah. 369. Sok. No: 1/C Çarşamba/Samsun	3672258	4119881	33	9
+Vodafone	Eskikale Mah. Bankalar Cad. No:2/A Merkez/Sivas	3701802	3975021	33	9
+Vodafone	Kayaönü Mah. Şehit İbrahim Karaoğlanoğlu Cad. No: 103/A, Şehitkamil	3736811	3708333	33	9
+Vodafone	Şekeroğlu Mah. Gümrük Cad. No: 26 Şahinbey/Gaziantep, Şehitkamil	3738013	3707019	33	9
+Vodafone	Çay Mah.Esengin Cad.No:12-B Çaycuma-Zonguldak Çaycuma/Zonguldak	3207763	4142692	33	9
+Vodafone	Kurtuluş Mah. Yusuf Kemal Yaşar Cad. No: 2 Birecik/Şanlıurfa	3797778	3702682	33	9
+Vodafone	Cumhuriyet Mah. Uzun Çarşı Cad. No: 30 Suruç/Şanlıurfa	3842385	3697446	33	9
+Vodafone	K.Mustafa Paşa Mah. Milli Egemenlik Cad. No:111/c Battalgazi/Malatya	3830592	3833798	33	9
+Vodafone	Yaylak Mah. Menderes Cad. No: 1 Bozova/Şanlıurfa	3852788	3736363	33	9
+Vodafone	Yavuz Selim mah.Açıksu cad.No:65/A HALİLİYE Merkez/Şanlıurfa	3877549	3717196	33	9
+Vodafone	ESENTEPE MAH. OSMANGAZİ SOK. URFA CİTY AVM NO:11 A KARAKÖPRÜ, Harran	3880395	3717679	33	9
+Vodafone	İzzet Paşa Mah. Mimar Faruk Cad. No:1/F Merkez/Elazığ	3921973	3867513	33	9
+Vodafone	Rızaiye Mah. Necdet Doğan Cad. No:16/C Merkez/Elazığ	3922661	3867506	33	9
+Vodafone	Yeni Mah. Hükümet Sok. Bahar Yılmaz No: 13/B Kızıltepe/Mardin	4058517	3719000	33	9
+Vodafone	Huzurevleri Mah. Diclekent Bulv. Ömer Faruk Sitesi Altı No:22/B, Kayapınar	4017488	3794930	33	9
+Vodafone	Şehitlik Mah. İstasyon Bulv. No: 45202 Yenişehir/Diyarbakır	4022890	3791476	33	9
+Vodafone	Kültür Mah. Cumhuriyet Cad. No: 130/C Genç/Bingöl	4055473	3874891	33	9
+Vodafone	Karaer Mah. Atatürk Cad. No:33/E Merkez/Gümüşhane	3948154	4045895	33	9
+Vodafone	Büyükcami Mah. Aydın Doğan Cad. No:92/A Kelkit/Gümüşhane	3943497	4012744	33	9
+Vodafone	Piriçelebi Mah. Cumhuriyet Cad. No: 132/C Merkez/Rize	4051558	4102567	33	9
+Vodafone	Kültür Mh.Cumhuriyet Cd.No:13/1 Merkez/Muş	4149044	3873405	33	9
+Vodafone	Sunay Mh.Cumhuriyet Cd.No:149 B Merkez/Muş	4149668	3874110	33	9
+Vodafone	Sahil Mah. Cumhuriyet Cad. No: 271 Tatvan/Bitlis	4228895	3849137	33	9
+Vodafone	Atatürk Mah. Zübeyde Hanım Cad. No:4 Merkez/Şırnak	4245706	3752031	33	9
+Vodafone	Leylek Pınar Mah. Cumhuriyet Cad. No:102 Merkez/Ağrı	4305308	3972177	33	9
+Vodafone	Yeni Mah. Cumhuriyet Cad. No:3 Kat:1 Şemdinli/Hakkari	4457218	3730731	33	9
+Vodafone	Şerefiye Mah. Köseoğlu 1. Sok. No:1 İpekyolu/Van	4339518	3850202	33	9
+Vodoko Makina	Egemenlik Cd No99/1, Bornova	2723660	3841262		9
+Vodafone Cep Merkezi	2518. Sk. No: 9, Yüreğir	3536221	3699862	33	3
+Vodafone Acar Iletişim	Çameli	2934859	3707594	33	3
+Vodafone Süleymaniye İletişim	1794. Sk. No:2, Haliliye	3877713	3716162	33	3
+Ferhat Bilişim - Vodafone	Atatürk Bulvarı 74, Haliliye	3879134	3715756		9
+Vodafone Istanbul Airport Store	Yurtdışı Gelen Yolcu, Terminal Caddesi No:1, Arnavutköy	2874095	4125725	33	9
+Kartal Yuvasi Vodafone Park	Beşiktaş	2899558	4103873	20	3
+Handy Shop Vodafone Bayi	Hamam Üstü Sokak 2, Ereğli	3142122	4128067	33	9
+My Teknoloji Ic Ve Dıs Ticaret Limited Sti Vodafone Shoop	Ragıp Gümüş Pala Caddesi 15, Fatih	2896682	4101852	33	9
+Vodafone	Yeni Mah. Park Cad. No: C/4 Didim/Aydın	2726712	3737691	33	8
+Vodafone	Çirişhane Mah. 1. Çirişhane Cad. No: 13 Osmangazi/Bursa	2905501	4020777	33	8
+Vodafone	Alacamescit Mah.Cumhuriyet Cad. 2.Vakıf İşhanı No:51-A Osmangazi/Bursa	2906140	4018313	33	8
+Vodafone	Dereağzı Mah. Rahmi Özcan Bulv. No:9 Marmaraereğlisi/Tekirdağ	2795212	4096921	33	8
+Vodafone	İsmet Paşa Mah. Bülent Ecevit Cad. No: 10 Kapaklı/Tekirdağ	2798187	4132186	33	8
+Vodafone	Sahibata Mh.Karadut Sk.Buğday Pazarı No:2 L Meram/Konya	3249334	3787112	33	8
+Vodafone	Tepebağ Mah.İnönü Cad. Özgül İşhanı No.47/B Seyhan/Adana	3532155	3699017	33	8
+Vodafone	Tahsilli Mah. 3. Sok. No:9 Yüreğir/Adana	3535404	3699475	33	8
+Vodafone	Çay Mah. Cumhuriyet Cad. No:80/1 Sorgun/Yozgat	3518705	3981023	33	8
+Vodafone	Kavakpınar Mah. Atatürk Cad. No:4/C Pendik/İstanbul	2927392	4086441	33	8
+Vodafone	İstiklal Mah. Ali Rıza Özkay Cad. No:2/B Merkez/Bilecik	2998119	4014175	33	8
+Vodafone	İSTASYON MAH YEL SK NO 2 İÇ KAPI NO 6 KARTEPE KOCAELİ İzmit/Kocaeli	3002309	4075206	33	8
+Vodafone	Cumhuriyet Mah. Şehit Komiser Mustafa Sarı Cad. No: 1 Düziçi/Osmaniye	3645365	3724055	33	8
+Vodafone	19 Mayıs Mah. Cumhuriyet Cad. No:32 İlkadım/Samsun	3633603	4128882	33	8
+Vodafone	13 Mart Mah. Vali Ozan Cad. Çelik No:60/A Artuklu/Mardin	4072425	3731986	33	8
+Vodafone	Köşk Mah. Medrese Sok. No:1/A Gerze/Sinop	3519717	4180275	33	8
+Vodafone	Gazipaşa Mah. Zağlimoğlu Sok. No: 2 Ortahisar/Trabzon	3972769	4100539	33	8
+Vodafone	Merkez Mah. Mevlana Cad. No:6/A Araklı/Trabzon	4005387	4093871	33	8
+Vodafone	Muratpaşa Mah. Cumhuriyet Cad. No:19 Yakutiye/Erzurum	4127184	3990587	33	8
+Vodafone Cep Merkezi	Atatürk Cd No: 51/A, Bahçe	3658036	3720303		8
+Vodafone Akıllı Köy	Kasaplar Köyü	2757319	3775035		8
+Vodafone Ickale Cine	188. Sk. No:42, Çine	2806142	3761418	33	3
+Vodafone Sinan İletişim	Bademlik Yolu Cd. No: 111/C, Keçiören	3286130	4001971		8
+Zaroğlu İletişim Vodafone	Atatürk 13. Cadde 24, Reyhanlı	3656747	3626640	33	8
+Vodafone aydemir iletişim	İbrahim Gündoğan Cadde 22E, Akçakale	3895808	3671277		8
+Genç İletişim Vodafone Bayisi	Kışla Cd. No:7, Milas	2778016	3731675	33	8
+Barbaros İletişim Vodafone Bayii	İsmet İnönü Cd. NO:82, Bandırma	2797137	4035400	33	8
+Umraniye Santral Vodafone Merkez	Alemdağ Caddesi 40, Ümraniye	2908584	4102462	33	8
+Vodafone Satis ve Teknik Bolge Mudurlugu	Liman Cd. Kumova Plaza No: 7, Kat: 2, Nilüfer	2899556	4021067		8
+ALDİNA İLETİŞİM Cep telefonu ve Turkcell Vodafone Telekom yetkili Bayii	cumhuriyet meydanı NO:3, Derinkuyu	3464016	3834507	33	8
+Vodafone	Seferşah Mah.Seferşah Cad.No:10 Ezine-Çanakkale Ezine/Çanakkale	2633854	3978642	33	8
+Vodafone	Kızılsaray Mah. Yener Ulusoy Bulv. Alakavuk Apt. No:41, Muratpaşa	3069694	3689564	33	8
+Vodafone	Mitatpaşa Mah. Belediye Cad. No: 69/B Salihli/Manisa	2813787	3848545	33	8
+Vodafone	Atatürk Mah. İkitelli Cad. No: 95/B Küçükçekmece/İstanbul	2880072	4104848	33	8
+Vodafone	MENDERES MAH. İNÖNÜ CAD. NO: 86 A Beylikdüzü/İstanbul, Esenler	2887164	4103860	33	8
+Vodafone	Yıldırım Mah. Eski Edirne Sok. No: 229 Bayrampaşa/İstanbul	2889632	4106778	33	8
+Vodafone	Demirasaf Mh.Demirasaf Cd.No:76 G Bozkır/Konya	3224582	3718952	33	8
+Vodafone	Işıklar Mh. Sille Cd.No:27 B Selçuklu/Konya	3247809	3789040	33	8
+Vodafone	Cumhuriyet Mah. Turan Cad. No:4 Polatlı/Ankara	3214349	3958533	33	8
+Vodafone	İzzetbey Mh.Hükümet Cd.No:10 Çumra/Konya	3278136	3757072	33	8
+Vodafone	İbrahimağa Mah. Elbiz Cad. No: 24 Develi/Kayseri	3549163	3838927	33	8
+Vodafone	YEŞİLYURT MAH.İBO OSMAN CAD.AKMEKAN SİTESİ A BLOK NO:139 A, Seyhan	3531460	3702522	33	8
+Vodafone	Kuşdilli Mah. Yeni 2. Çarşı Sok. Yeni 2 Çarşı No:2/1 Merkez/Kırşehir	3416011	3914756	33	8
+Vodafone	Çayırhan Mah. İşçiler Cad. İnal Pasajı No:23/1/1 Nallıhan/Ankara	3134947	4018523	33	8
+Vodafone	Kafkas Mah.Bağlum Bulvarı, No:78-C Keçiören-Ankara Keçiören/Ankara	3284280	4004881	33	8
+Vodafone	Büyükkütah Mah. Cumhuriyet Cad. No:201 Merkez/Kilis	3711483	3671652	33	8
+Vodafone	Atatürk Mah. 11 Nisan Fuar Cad. Hazar Pasajı No:2 Haliliye/Şanlıurfa, Eyyübiye	3879104	3715516	33	8
+Bostancı İletişim Vodafone	Bağdat Cad. TCDD Altgeçit Çarşısı 543/12, Kadıköy	2909581	4095343	33	8
+Vodafone Zorlu Bilişim	Spor Sk. No:10, Düzce	3115874	4084021		8
+Ada Iletisim Vodafone	Atatürk Bulvarı 44, 19 Mayıs	3607872	4149463	33	8
+Erkan Iletisim Turkcell Vodafone	Kazım Karabekir Cd. No:117, Manavgat	3140675	3678220		8
+Vodafone Adana Bolge Mudurlugu	Girne Blv. No: 148B, Yüreğir	3536147	3698588		8
+Ayyıldız İletişim Vodafone Ana Bayi	anıt civarı, Kuvayi Milliye Cd. No: 351, Toroslar	3460796	3682344	33	8
+Oğuz iletişim vodafone yetkili bayii	Eminağa Caddesi 48A, Seyhan	3532573	3697631	33	8
+Ozcan Iletisim Vodafone Silver Shop	Atatürk Caddesi 99, Adıyaman	3804473	3768563		8
+Sadunoğlu Gsm Vodafone Yetkili Bayi (Örnekköy)	7532. Sokak 99A, Karşıyaka	2710598	3848584		8
+Vodafone	Çağlayan Mh.Barınaklar Blv.Rıza Apt. No:31 A Muratpaşa/Antalya	3075708	3685248	33	8
+Vodafone	Çaybaşı Mah. Cebesoy Cad. No:9/c Muratpaşa/Antalya	3071836	3688865	33	8
+Vodafone	Mahmudiye Mah. 109. Cad. No: 1/B Akdeniz/Mersin	3462426	3680292	33	8
+Vodafone	Akçay Mah.Cumhuriyet Bulvarı No:21-E Edremit-Balıkesir	2692566	3958624	33	8
+Vodafone	Armutlu Hürriyet Mh.Armutlu Belediye Cd.No:22/A İç Kapı No:1, Kemalpaşa	2753075	3840804	33	8
+Vodafone	Kurtuluş Mah. Atatürk Cad. No:13/A Soma/Manisa	2760514	3918089	33	8
+Vodafone	Haydar Çavuş Mh.İsmet İnönü Cd.No:28/A Bandırma/Balıkesir	2797052	4035337	33	8
+Vodafone	Tepebağ Mah. Çakmak Cad. No:60/B Seyhan/Adana	3532429	3699028	33	8
+Vodafone	Gülük Mah. Yiğit Sok. No:1/2B Melikgazi/Kayseri	3548411	3871935	33	8
+Vodafone	Celal Mh.Cumhuriyet Cd.Belediye Sitesi Ek Hizmet Binası No:3 E, Turhal	3608374	4038701	33	8
+Vodafone	Rahime Hatun Mah. Şehit Mehmet Eroglu Cad. No:6 Merkez/Osmaniye	3625271	3707603	33	8
+Vodafone	Barbaros Mah. Av. Mehmet Ali Kısakürek Cad. Büşra No:107/B, Onikişubat	3689487	3757166	33	8
+Vodafone	Kırtepe Mah.Kasaplar Sok.No.12-1 Merkez/Bartın	3233549	4163337	33	8
+Vodafone	Atatürk mah.Atatürk Bulvarı Birlik Apt.No:72 A/1 HALİLİYE	3879258	3716157	33	8
+Vodafone	Altıok Mah. 3. Cad. No: 22 Bismil/Diyarbakır	4066553	3785082	33	8
+Vodafone	Sulaklı Mah. Menekşe Sok. Birlik No:16 Of/Trabzon	4026811	4094695	33	8
+Vodafone	Merkez Kuledibi Mah. Sahil Cad. No:7 Hopa/Artvin	4141763	4139190	33	8
+Vodipa	Mevlana Mah. Mehmet Timuçin Cad, Yakut Sitesi No:15/B, Talas	3555865	3870851		8
+Vodaland Kafe	Evsat Mahallesi No:14, Beyşehir	3172540	3767860	2	8
+Vodafone- Vf İletişim	Karabağlar	2710694	3837667	33	3
+Vodoo Cafe Bistro	Bandırma	2797118	4035492	1	3
+Vodafone Group Plc	İsmet İnönü Cd. No: 14/A, Menteşe	2836524	3721588	33	8
+Akdeniz Vodafone Shop	Ulvikale Mahallesi, Şarkikaraağaç	3135427	3808683		8

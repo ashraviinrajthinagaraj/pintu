@@ -1,0 +1,401 @@
+#3_53_80 3_72_82 3_65_79 3_53_83 3_55_75 3_66_79 3_58_82 3_54_76 3_55_77 3_67_83 3_52_76 3_58_73 3_69_73 3_55_82 3_54_82 3_69_77 3_59_80 3_63_81 3_53_77 3_59_81 3_54_74 3_56_75 3_74_74 3_57_73 3_56_78 3_58_80 3_54_75 3_56_82 3_53_76 3_57_82 3_52_80 3_51_80 3_58_81 3_53_79 3_66_74 3_80_80 3_77_74 3_53_78 3_52_79 3_55_76 3_75_81 3_52_81 3_53_81 3_66_72 3_54_77 3_57_78 3_53_82 3_62_76 3_76_81 3_71_83 3_56_73 3_58_75 3_55_73 3_84_78 3_59_72 3_61_73 3_73_82 3_61_74 3_57_81 3_64_81 3_55_80 3_57_80 3_72_73 3_71_77 3_72_72 3_80_75 3_74_81 3_74_79 3_61_79 3_78_77 3_68_75 3_58_72 3_60_72 3_62_81 3_60_80 3_65_82 3_64_75 3_79_82 3_60_74 3_55_83 3_76_78 3_63_73 3_68_73 3_64_72 3_64_73 3_62_73 3_65_72 3_67_72 3_70_74 3_61_75 3_70_77 3_86_77 3_60_79 3_72_74 3_70_73 3_55_74 3_56_74 3_63_78 3_54_79 3_60_81 3_54_83 3_73_81 3_61_77 3_64_83 3_59_78 3_85_78 3_56_80 3_54_80 3_54_81 3_54_78 3_55_81 3_73_72 3_82_82 3_81_75 3_68_82 3_58_77 3_76_76 3_55_78 3_56_79 3_57_76 3_56_77 3_55_79 3_65_75 3_65_80 3_67_79 3_68_76 3_56_76 3_73_75 3_60_76 3_69_81 3_57_79 3_66_83 3_57_75 3_59_74 3_79_79 3_56_83 3_67_82 3_86_76 3_65_76 3_71_74 3_73_80 3_81_82 3_69_79 3_58_74 3_60_75 3_63_75 3_75_74 3_58_76 3_59_77 3_60_77 3_59_75 3_61_78 3_63_77 3_63_76 3_64_76 3_64_79 3_60_78 3_68_83 3_64_77 3_69_75 3_62_79 3_69_76 3_70_76 3_68_77 3_66_78 3_70_79 3_70_78 3_61_80 3_61_81 3_83_75 3_66_80 3_68_80 3_67_81 3_69_80 3_68_81 3_71_81 3_59_82 3_60_82 3_61_82 3_62_82 3_63_82 3_66_82 3_71_72 3_74_73 3_71_75 3_72_80 3_72_78 3_72_83 3_73_74 3_74_82 3_73_79 3_74_76 3_74_77 3_75_77 3_76_75 3_77_75 3_77_73 3_79_74 3_81_74 3_78_79 3_79_76 3_82_75 3_65_83 3_70_83 3_70_84 3_70_82 3_80_76 3_77_79 3_77_81 3_78_81 3_79_81 3_78_80 3_80_81 3_76_80 3_82_74 3_82_77 3_83_77 3_83_78 3_84_77 3_83_74 3_82_79 3_84_74 3_86_78 3_86_80 3_85_74 3_83_82 3_86_81 3_85_81 3_84_82 3_88_75
+Uğur Pansiyon	Ulupınar Mahallesi, Çıralı Sokak, Sahil Yolu, Kemer	3048275	3642100	4	9
+Uğur Pide	Abdülhamit Yavuz Cd. No: 38 D:1-D, Gaziemir	2713118	3831643	1	9
+Uğur Okulları	Kartal Sk. No:18-20, Üsküdar	2907043	4103730	10	9
+Uğur Pastanesi	No:24/3, Kazım Orbay Cd, Şişli	2898233	4105605	33	9
+Uğurlular Tekstil San. Tic. A.Ş.	M. Feridun Alpat Cd. No:19, Honaz	2925036	3780075		9
+Köfteci Uğur	Adnan Menderes Cd. No:68, Akçaabat	3958700	4101755	1	9
+Uğur Mumcu Parkı	Fethiye	2911547	3662498	20	4
+Ugurlu Dugun Salonu	Eğitim Cd. No:5, Yıldırım	2910916	4018848		9
+Barber Kusadasi Ugur	Umut Sk. No:10, Kuşadası	2726114	3786091	33	9
+Nazilli Uğur Optik	Yeni Mahalle Devlet Karayolu Üzeri No: 24/A Referans Hastanesi Karşısı, Nazilli	2831806	3790908	33	9
+Darıca Uğur Okulları	Berke Sokak 40, Darıca	2936578	4077380	10	9
+Diş Hekimi Uğur Erçiftci	Menderes Cd. No: 164/A, Buca	2715840	3839127	6	9
+Bodrum Uğur Anadolu Lisesi	Külcü Sk. No:14 A D:B, Bodrum	2743197	3703843	10	9
+Uğur Yapı Market Ortaköy	Dereboyu Cd. No:91/B, Beşiktaş	2902456	4105117	33	9
+Tarihi Yeni Uğur Helvacısı	23012. Sk. Bakırcılar Çarşısı İçi No:13/A, Seyhan	3533018	3698315	33	9
+Tarihi Adil Müftüoğlu Uğur Lokantası	Mithatpaşa Cd. No: 159, Balçova	2705027	3839386	1	9
+Uğur Okulları Karşıyaka Örnekköy Kampüsü	Örnekköy Köprüsü No:231, Karşıyaka	2711171	3849509	10	9
+Dr. Fevzi-Mürüvet Uguroglu Secondary School	Turgut Özal Blv. No:25, Efeler	2781496	3785756	10	9
+Uğur Erkek Kuaförü saç tasarım merkezi	1939. Sk. 8/B, Etimesgut	3263210	3995298	33	4
+Uğur Kurs	858. Sk. 3-1, Merkezefendi	2908592	3777238	10	4
+Ugur otel	Cevat Şakir, Mah. İnönü Cad No:16, Bodrum	2740306	3703678	4	9
+Ugur Cicekcilik	Abdal Cd. 72/B D:B, Osmangazi	2906914	4018888	33	9
+Uğur Bisiklet	243/a Liman Konyaaltı Belediyesi	3061868	3685342	33	9
+Uğur Bilgisayar	51116. Sk. No:7 Kat 1, Seyhan	3529269	3700608	33	9
+Uğur Gayrimenkul	Atatürk Caddesi 2, Büyükçekmece	2859646	4101545		9
+Uğur Pide	Yıldırım Beyazıt Cd. No:11/A, Bornova	2718180	3843987	33	9
+Uğur Pide	İzzet Baysal Cd. No:186, Bolu	3161235	4073344	1	9
+Ugur Okullari	Anadolu Cd. No:681, 35570, Karşıyaka	2708980	3848115	10	9
+Ugur Okullari	Kavak Sk. no:13, Bahçelievler	2881448	4101455	10	9
+Uğur Kokoreç	Erdoğan Akkaya Sk. No:37, Karşıyaka	2709964	3847375	3	9
+Bufe Ugur	Tire Tostçular Sokağı	2773176	3809082	3	9
+Uğur Restoran .	Köşk	2802275	3785554	1	4
+Uğur İletişim	Fetih M.Karşehir C.Karşehir Sosyal Tesisleri No:12/B, Saydamlar Sk., Karatay	3254433	3787204	33	9
+uğurlu tesisleri	Gökçeali Cd. no85, Çatalca	2845071	4118379		9
+Ugur dondurma	Büyükbahçe Konutları, Kireçfırını Sokağı No:33, Üsküdar	2908353	4101841	33	9
+Uğur Balıkçılık	217. Sk. 14 E, Haliliye	3880009	3717037	1	4
+Hüsnü Uğural Stadyumu	Ayvalık-İzmir Asfaltı No:46	2669018	3931157	24	9
+Uğurlu Çilingir Anahtar	Rasıh Kaplan Cd. No:19/B, Kepez	3068344	3690893		9
+Uğur Optik Makina	1074. Sk. No:1, Muratpaşa	3071768	3690422	33	4
+Uğur Pide Salonu	İsmet İnönü Cd. 26A, Menderes	2713396	3828914	1	9
+Uğur Pide Salonu	Mevlana Blv, Çeltik	3179099	3902135	1	9
+Coiffeur Yalçın & Uğur	Şht. Kemal Cd. 121/B, Güzelbahçe	2688274	3836263	33	9
+Uğur Veteriner Kliniği	Sultan 1AA, 556. Sk No:1 No:1, Serdivan	3035350	4077848	33	9
+Söke Uğur Lİsesi	Konak Mah. Kavakdibi Cad. Kazım Pasajı Kat:2, Söke	2740547	3775297	10	9
+Uğur Ayakkabı Buldan	Buldan	2883156	3804551	33	4
+Kadri Uğur İöo	Mansur Özlüer Cd. No:10, Orhaneli	2897997	3990897	10	9
+Salon Diva Uğur	Perlevista AVM Zemin Kat B1, Alemdağ Caddesi, Yavuz Sultan Selim Blv, Beylikdüzü	2862774	4101556	33	9
+Ugur Unisex Coiffure	Fahrettin Kerim Gökay Cd No:165/B, Kadıköy	2905940	4098417	33	9
+Uğur Erkey İlkokulu	101. Sk. No:18, Sarıyer	2900166	4112052	10	4
+Denizli Ugur Kurs	6212. Sk. 25/B, Pamukkale	2909440	3775166	10	4
+Ugur Dagaslan Koleji	Anadolu Cd. No:122, Mamak	3291259	3992646	10	9
+Uğur Özgen Kuaför	Sahrayı Cedit ￼￼ Atatürk Caddesi &, Kireçhaneler Sk. No:17, Kadıköy	2908485	4098347	33	9
+Diva Ugur Villa	148093. Sk, Şehitkamil	3732153	3704917	33	4
+Diva Uğur Üniversite	Yeditepe Mah. 43 sk. Yeditepe Apt. altı No:78, D:B, Şahinbey	3732254	3703275	33	9
+Ugur Cay Ocagı	İnönü Caddesi 25B, Akçaabat	3957518	4102100	2	9
+Uğur Et Kasap Restoranı	Seyfettin İnce Cd. No:104/A, Dalaman	2880934	3677386	1	9
+Doç Dr Uğur Mercan	Kıratlı Apartmanı, Adnan Menderes Blv. No:170 kat: 2 No:3, Yenişehir	3457115	3677343	6	9
+Ugur Kaya Spor Kulubu	8229/1. Sk. No:14, Çiğli	2705107	3849260		4
+Karacasulu Ugur Usta Restaurant	7600. Sk. No:93/A, Bayraklı	2712076	3848219	1	4
+Uğur Okulları Burhaniye Kampüsü	Geris Mah. E-87 Karayolu Üzeri No:1 BURHANIYE	2696762	3950780	10	9
+Gumus Mobilya Tasarim Ugulama	154. Sk. no 3/ 1 /a, Akhisar	2783774	3891936	33	4
+Ahmet Muharrem Ugur Anaokulu	Park Sk. 3/1, Nilüfer	2890963	4023880	10	9
+Uğur Akyol Müzik Merkezi	Adnan Kahveci Blv. Hayat Apartmanı No:224, Bahçelievler	2884641	4099209	10	9
+Uğur Okulları Sefaköy Kampüsü	Halkalı Cd No:140, Küçükçekmece	2879560	4100776	10	9
+Ugur Buryan Kebap Salonu	İtfaiye Caddesi & Hüsambey Sk. No:3, Fatih	2895543	4101705	1	9
+Uğurlugil İnşaat Gayrimenkul Danışmanlık	Yoğurtçu Parkı Cd No:48, Kadıköy	2903308	4098517		9
+Kemerburgaz Ugur Anadolu Lisesi	Kayalar Sk. No: 28, Eyüpsultan	2891271	4115755	10	9
+Uğur İş Gümüş Kuyumculuk	Hamam Yolu Cd No:57, Odunpazarı	3052083	3977151	33	9
+Uğur Okulları Karaman Kampüs	MH, 720. Sk. NO:6, Karaman	3323058	3717725	10	4
+Maki Restoran Uğur Mumcu	Bayram Apt, Uğur Mumcu Blv. 30/A, Çukurova	3529847	3705209	1	9
+Uğur Okulları Kayseri Kampüsü	Karpuzatan Caddesi 5, Kocasinan	3546127	3876886	10	9
+Hasan Tahsin Ugur Cami	Pamuk Sk. No:9, Kartal	2918218	4090417	8	9
+Uğur Okulları Kartal Kampüsü	Yan Yol No:31 E5 (D100, Kartal	2922211	4089978	10	9
+Ugur Okullari Gebze Kampusu	Güney Yanyol Cd. No:244, Gebze	2943207	4079370	10	9
+İsmail Uğur Barber Shop	Akçiçek apartmanı, Yalı Yolu Sk. No:7A, Kadıköy	2910337	4095786	33	9
+Ugur Mumcu Mahalle Muhtarlıgı	Şeyh Şamil Caddesi, Kartal	2921297	4093151		9
+Uğur Okulları Sakarya Kampüsü	Tan Sk No:26, Adapazarı	3039644	4076818	10	9
+UĞUr ŞAhİN GayrİMenkul ÇÖZÜMlerİ	Sabri Ekmen Sk. Ekmen İş Hanı NO:14 KAT:2 İÇ KAPI NO:202, İzmit	2992629	4076469		9
+Şehit Uğur Ekiz İlkokulu	Milli Egemenlik Caddesi 5, Erzin	3619412	3695289	10	9
+Samsun Uğur Okul Campus	Canik	3636885	4125824	10	4
+Uğur Okulları İlkadım Kampüsü	Şht. Hüsamettin Şahin Cd No:48, İlkadım	3629182	4127976	10	9
+Uğur Usta Hamsiköy Sütlacı	Hacı Ziya Habiboğlu Caddesi no 37, Ortahisar	3969751	4100360	33	9
+Özel Gültepe Uğur Sürücü Kursu	Piri Reis Cd. NO:39, Konak	2717023	3841592	10	9
+Burhaniye Uğur Cihan Bayan Kuaförü	Burhaniye Myd. no:14/A	2698089	3950186	33	9
+Bornova Ugur Mumcu Kultur Merkezi	156. Sokak 4, Bornova	2721641	3846192		9
+Bursa Uğur Özlüce Kampüs Okulları	Sevgi Sk. 43/A, Nilüfer	2888924	4022217	10	9
+Ugur Surucu Kursu Bagcilar Merkez	25, 674. Sk, Bağcılar	2886058	4103357	10	4
+Özel Bebek Uğur Anadolu Lisesi	Yoğurtçu Zülfü Sokağı No:13, Beşiktaş	2904167	4107673	10	9
+Sehit Ugur Tasci Ilkokulu Ortaokulu	Sarıyer	2903922	4113150	10	4
+Ali Uğurlu Motorlu Araçlar Pazarlama A.Ş	Plevne Caddesi 170, Mamak	3289447	3994676	33	9
+Ugur Okullari Istanbul Kurtkoy Kampüsü	Gökay Sk. NO:5, Pendik	2930112	4093512	10	9
+Ugur Okullari Istanbul Sancaktepe Kampusu	Zulal Sk. No:2 D:1 C BLOK, Sancaktepe	2921510	4097947	10	9
+Ozel Ugurlu Fen Bilimleri Batikent	2222. Cd 26/C D:1, Yenimahalle	3269885	3999611	10	4
+İskenderun Uğur Anadolu ve Fen Lisesi	Eyüp Sultan Cd. No:19, İskenderun	3615686	3657196	10	9
+Yapı Kredi - Gaziosmanpaşa Uğur Mumcu Şubesi	Uğur Mumcu Caddesi No:73 Ankara	3287745	3989436	12	9
+Ahmet Uğur Turhan Fen Ve Teknoloji Lisesi	Kayalık Küme Evleri No:110/3, Ortahisar	3979394	4095866	10	9
+Deniz Mobilya Profilo ve Ugur Derin Dondurucu Yetkili Bayi	633. Sk. No:6/A, Pamukkale	2909031	3778379	33	4
+Aşikar Kebap Lahmacun Salonu / Uğur Mumcu Mahallesi / Kartal	Şeyh Şamil Caddesi 12, Kartal	2921605	4093556	1	9
+Mine Üstün Bay & Bayan Kuaför & Solarium / Uğur Mumcu / Kartal	Şeyh Şamil Caddesi 9/1, Kartal	2921373	4093352	33	9
+Ugurlu	Uğurlu Hasan GÜNAY İlköğrwtim OKULU, Seydikemer	2935435	3663724	10	9
+Uğur	İbrahim Yılmaz Sk. No:10, Karşıyaka	2711786	3845719	10	9
+Uğur	Ilgın Sk, Bodrum	2743758	3703253	4	9
+Uğur elektronik	İsmet İnönü Blv. no:151, Atakum	3627839	4133023	33	9
+Uğur kurs	Çetinkaya Sk, Ödemiş	2797602	3822762	10	9
+Uğur Otel	607. Sk, Bulanık	4227199	3909376	4	4
+Uğurkan Otel	07, Kaş	2932840	3630460	4	4
+Kuaför Uğur	toybelen mahallesi anadolu bulvarı, İlkadım	3625621	4129281	33	9
+Uğural Döviz A.Ş	Uray Cd. No:37 D:E, Akdeniz	3462989	3679782		9
+Uğur Plaza	Ahmet Paşa Cd. No:28, Kocasinan	3549285	3872453		9
+Uğur Market	*Andırın Caddesi *Adana Yolu Çukobirlik Civarı *Sumbas Yolu Stadyum, Kadirli	3607960	3736428	19	9
+Uğur Elektrik	Yeşilova Mahallesi Turan Güneş Caddesi No:534, Izmit	2997607	4079289	33	9
+Uğur Kokoreç	Mareşal Cd. 46/A, Avcılar	2871016	4099953	3	9
+Ugur Kuyumculuk	İstiklal Cd. No:57, Biga	2724288	4022718	33	9
+Salon Uğur	Müjde Sk. No:3, Uşak	2940148	3867525	33	9
+Salon Uğur	52009. Cd, Şehitkamil	3736709	3707648	33	4
+Uğurelli Kıraathanesi	Sahil Cd, Marmaraereğlisi	2796023	4096941	2	9
+Ugur Cimnastik	10023 Sk. No:7, Merkezefendi	2903432	3778260	24	4
+Ugur Teknik	Bülbül Sk. No:30, Avcılar	2872606	4097901		9
+Uğurlu Konakları	Şeyh Şaban-ı Veli Cd. No:47 D:51, Kastamonu	3376926	4137334	4	9
+Uğur Emlak	Çayırboğazı Sk. No:34, 28100 No:34, 28100, Giresun	3838912	4091725		9
+Salon Ugurcan	2 ci Dumlupınar caddesi Karaköse işhanı zemin kat 6/4, Afyonkarahisar	3053993	3875610	33	9
+Uğuray Süt A.Ş.	Organize Sanayi Bölgesi Mehmet Altınsoy Bulvarı No:9, Aksaray	3401601	3826913		9
+Ugur Kuruyemis	Pazarlar Cd. No:55, Seyhan	3532229	3698582	33	9
+Uğur Pano	25. Caddesi No:24, Mimarsinan Osb/Melikgazi	3563116	3871120		9
+Uğurlular Mobilya	Atatürk Cd. No: 59/B, Darıca	2939962	4077964	33	9
+UĞUR Dondurma	Mehmet Ali Altın Cd No:62/C, Mamak	3288744	3991974	33	9
+Uğurlu Bahçe	Sapanca	3023064	4067851	2	4
+Uğural Alüminyum	Ahi Evran Cd. No:122, Yenimahalle	3274701	3997729		9
+Uğur Pilavcı	Mera Sokak 2/a, Yenimahalle	3280664	3998471	33	9
+Ugur Kuyumcusu	Nuri Pamir Cd. 16/D, Keçiören	3286738	3999900	33	9
+Uğurludağ Belediyesi	Cumhuriyet Caddesi 36, Uğurludağ	3445186	4044550		9
+Uğurludağ Kaymakamlığı	Şht. Sıddık Küçükgöz Caddesi 46, Uğurludağ	3446051	4044247		9
+Hotel Ugur	Koprubasi Cad. No 3, Belediye Karsisi, Sanliurfa, Eyyübiye	3879203	3715732	4	9
+Köfteci Uğur	küçük sanayi sitesi, Giresun	3842745	4090915	1	9
+Ugur Mumcu Parkı	Bahçelievler Mh, Konak	2711763	3840275	20	9
+Uğur Erkek Kuaförü+	Hacı Kozak Caddesi 1, Döşemealtı	3059447	3700467	33	9
+Ugur Otel Beach	Yeni mahalle. Atatürk ve, Demokrasi Blv. No:56, Kemer	3055563	3661715	4	9
+Uğurlu Çocuk Parkı	Saray 936. Sokak, Alanya	3198956	3655111		9
+Uğur Sürücü Kursu	Serik Cadde 176	3109861	3691175		9
+Torbalı Uğur Kurs	Kazım Dirik Cd. no:15, Torbalı	2736158	3815151	11	9
+Uğur Motorlu Araçlar A.Ş.	Yeşil Mah. 829. Sk., 09800 Nazilli/Aydın	2835275	3791491	27	9
+Uğur Yapı Market	158. Sk. No:27/A, Altıeylül	2791761	3964985	33	4
+Uğur Pet Shop	Yeşilkent mahallesi 1953 Sokak 44C, 1 ( İNNOVİA No:2, Esenyurt	2865931	4102069	33	9
+smmm uğur gürel	Koca Ağa Sk. Bayol İş Merkezi K:5 No:124, Çorlu	2779948	4115992		9
+Ugur Plastik Makara	DAVUTPASA CİFTE HAVUZLAR YOLU SOK ERCİYES SANAYİ SİTESİ, Esenler	2890329	4102699		9
+Moto Uğur ve Sezer	alaca işmerkezi, Şht. Er Cihan Namlı Cd no 39/a, Şişli	2899649	4107094		9
+Ugur Ofis Kırtasiye	Levent Caddesi 25, Beşiktaş	2901711	4107612	33	9
+Uğur Mumcu Park	Divanlar Sk. No:21, Odunpazarı	3050000	3975936	20	9
+Ugurlu Emlak Otomotiv	Nimet Cd. No:10, Sandıklı	3027232	3846623		9
+Pote Uğur Mumcu	Uğur Mumcu Blv. Özbay Sitesi No:8/B, Çukurova	3530190	3704835	1	9
+Yalova Uğur Kurs	Şehit Ömer Faydalı Caddesi 147, Yalova	2926992	4065229	10	9
+Uğurel Diş Polikliniği	Aydınlı Yolu Cd Pendik Köşkleri Sitesi C Blok No:104	2924748	4087621	6	9
+Uğur Kurs Çankırı	Şehit J. Kom. Er Erkan Kiper Sokak 1, Çankırı	3362524	4059568	11	9
+Sapanca Uğurlu Bungalov	Sahil Cd. 34/3, Sapanca	3024992	4069899	4	9
+Ugur Oto Kiralama	İl Emniyet Müdürlüğü Yanı, İbnisina Mah. İstiklal Cad. No : 308, Derince	2980622	4075754		9
+Uğur Av Malz.	Atatürk Blv, Erenler	3041434	4075978	33	9
+Cigdem Ugurlu Akademi	Zübeyde Hanım Sk. No:18 Kat: 4-5, Zonguldak	3179012	4145284	10	9
+Uğur Cafe & Plaj	6050 Sok, Atakum	3620579	4139115	2	9
+Ugurtası Istavri Koyu	Torul	3971124	4100817		9
+Muş Uğur Kurs	156. Sokak 2, Muş	4149700	3874216	10	9
+Kuaför Uğur Yakışan	Cumhuriyet Cd. Çaykara Pasajı kat.2, Yakutiye	4126820	3990564	33	9
+Uğur Okulları Menemen Kampüsü	6335/1. Sokak 12, Menemen	2711079	3861328	10	9
+Nilüfer Uğur Ballet School	Konak cd. Çavdar sk. No: 5/1A-B, Nilüfer	2898419	4020287		9
+Uğur Okulları Halkalı Kampüsü	Cumhuriyet Caddesi 21, Küçükçekmece	2878825	4104710	10	9
+Uğur Asırlık Anadolu Lisesi	Küçükçekmece	2879202	4105310	10	4
+Ugur Okullari Corlu Kampusu	Yalı Sk No:13/A, Çorlu	2781847	4113598	10	9
+Ugur Emlak Arsa Ofisi	Büyükyoncalı Bozoba Mahallesi Tennur Yerlisu Caddesi No:2, Saray	2793105	4137453		9
+Uğur Okulları Bolluca Kampüsü	Kıbrıs Caddesi 301, Arnavutköy	2875191	4119865		9
+Uğur Okulları Topkapı Kampüsü	Cebe Ali Bey Sk. no:12, 34010, Zeytinburnu	2890665	4102183	10	9
+Uğur Okullari Rami Kampüsü	Bahçıvan Sk. NO 1, Eyüpsultan	2892204	4103984	10	9
+Uğur Okulları Başakşehir Kampüs	Ulubatlı Hasan Caddesi 9, Başakşehir	2892963	4108628	10	9
+Ugur Serdaroglu Ilkogretim Okulu	Şht. Ahmet Yılmaz Cd. No:107, Uşak	2939628	3868597	10	9
+Nevşehir Kapadokya Uğur Okulları	İnönü Caddesi 14, Avanos	3480418	3862819	10	9
+Erdem Yazdağ Uğur Mumcu	Zeliha Subaşı, 81148 Sokak, Uğur Mumcu Blv. Apt. No:2, Çukurova	3530005	3704996	33	9
+Uğur Okulları Yalova Kampüsü	Ahmet Yesevi Caddesi 56C, Yalova	2923977	4064283	10	9
+Tuzla Kampüsü Uğur Okulları	Sahil Bulvarı 6, Tuzla	2929922	4083832		9
+Maltepe Ugur Anadolu Lisesi	Atatürk Cd. No:103, Maltepe	2913572	4093203	10	9
+Uğurlu Etiket Sanayi Ve Ticaret	Demokrasi Caddesi 11, Tuzla	2935187	4082395		9
+Özel Uğur Böceğim Anaokulu	Serçe Sk. No:25a, Kartal	2921267	4092962	10	9
+Uğur Mumcu Sağlık Ocağı	Safahat Caddesi 1, Kartal	2921448	4092954	5	9
+Uğur Mumcu Sosyal Tesisleri	Yakacık Cad, Kartal	2921819	4093811	2	9
+Ugur Mumcu Mah.anadolu Sitesi'nde	Şeyh Şamil Caddesi 28, Kartal	2921169	4093236	4	9
+Taşdelen Uğur Anadolu Lisesi	Sırrı Çelik Bulvarı 6, Çekmeköy	2923196	4103030	10	9
+Kosgeb Ugur Kara Danısmanlık	Muhsin Yazicioğlu Caddesi 3/1, Osmaniye	3623409	3706341		9
+Özel Uğur Göz Hastanesi	Stad Cd. No:15, Onikişubat	3692445	3757242	5	9
+Ugur Grup Orman Ürünleri	Gültepe Mah. 2. Sanayii Sok. No:2, Sivas	3700627	3972769		9
+SALON Uğurkan ESİM Hairdesser	Ömer Asım Aksoy Caddesi 4, Şehitkamil	3735902	3706945	33	9
+Uğur Okulları Malatya Kampüsü	Tecde 1. Sokak 10, Yeşilyurt	3827411	3831609	10	9
+Uğur Okulları Ergani Kampüsü	Adnan Menderes Mah.Kıralan Dink Mevki Küme Evleri No:182, Ergani	3976147	3826983	10	9
+Uğur Okulları Ergani Kampüsü	Adnan Menderes Mah.Kıralan Dink Mevki Küme Evleri No:182, Ergani	3978751	3828177	10	9
+İlhan uğur sürücü kursu	Atatürk Blv. 79/12, Batman	4112780	3788506	10	9
+Uğur Okulları Diyarbakır Kampüsü	1104. Sokak 6, Bağlar	4018258	3793054	10	9
+Uğur Usta Hamsiköy Sütlacı	h, Maçka	3948183	4068412	2	4
+İzmir Karşıyaka Çarşı Uğur Kurs	Uğur Kurs, Tuna Mahallesi Kemalpaşa Caddesi 1717 sokak Numara:140, Karşıyaka	2711685	3845719	10	9
+Uğur Elektronik Otomotiv Cem Uğur	Merve Apt, Muratlı Cd. No:139, Süleymanpaşa	2751317	4098540	33	9
+Özel Gaziosmanpaşa Tem Uğur Okulları	569. Sk. 4-6, Gaziosmanpaşa	2888729	4108935	10	4
+Kuaför Uğur Bayan Kuaför Salonu	DenizBank Yanı, Ordu Blv. Genelioğlu Apt, Afyonkarahisar	3054285	3875898	33	9
+Çiğdem Uğurlu Güzellik Akademisi Ankara	Ufuk Üniversitesi Caddesi 8, Çankaya	3281026	3990931		9
+Uğur Güvenlik Sistemleri / Tiandy Ankara	Kabil Caddesi 100B, Çankaya	3282774	3987991	33	9
+UĞUR Teneke Ambalaj Ve Plastik Sanayi A.Ş.	D-2002. Sokak 4, Dilovası	2952113	4078958		9
+Uğurmumcu Mahallesi İett Son Durağı	Uğurmumcu Mahallesi Şeyh Şamil Caddesi, Kartal	2921451	4093085		9
+Uğur Okulları Çekmeköy Çavuşbaşı Kampüsü	İdealist Kent Caddesi 5, Ümraniye	2917378	4105107	10	9
+Ugur Okullari Ankara Batikent Kampüsü	Başkent Bulvarı Yenibatı Mah. 2372. Sok. No:2 Botanik Metro Arkası, Yenimahalle	3269304	3998100	10	9
+Uğurcan Özel Eğitim ve Rehabilitasyon Merkezi	Şht. Er Ahmet Yayman Cd. Pk:31200, İskenderun	3615404	3658697	10	9
+Ömer Uğur Saç Ekim Merkezi	Çamlıtepe Mah. TPAO Bulvarı No:265, 72070 Batman Merkez/Batman	4115998	3788984	33	9
+ŞEhİT UĞUr Yildiz İMam HatİP Ortaokulu	3044. Sk. No:18, Manavgat	3146840	3678964	10	4
+Ugur Sebze Meyve Halk Pazari Tosya Yolu	Rauf Denktaş Cd. No:106, Kastamonu	3379765	4140673	17	9
+Uğur Böceğim Erken Müdahale ve Özel Eğitim Merkezi	Fatmalıoğlu Derviş Ağa Caddesi 110, Onikişubat	3690689	3758670	10	9
+Vestel Ibrahimli Yetkili Satis Magazasi- Ugur Pazarlama	İbrahimli Yüksek, Abdulkadir Aksu Blv. No:58 Bina Altı, Şehitkamil	3734025	3707265	33	9
+uguronesvucutgelistirmeclub	357. Cadde 25/g, Yenimahalle	3278383	3996666	24	9
+Uğur Elektronik	951. Cd. No:50 D:50, Keçiören	3288885	3999922	33	3
+Uğur Cafe	12098. Sk. No:5, Urla	2664520	3833298	2	3
+UĞUR MOTOR	Ebe Nazire Kanal Sokak 5, Edirne	2655550	4167111	33	9
+Mezeciniz Uğur	Özar Market, abdi ipekçi caddesi, Üzeri, Edirne	2659370	4166982	1	9
+Uğur Kurs	Üçkuyular Meydan, Özmen Cd. No:23/A, Buca	2717492	3838243		9
+Uğur İşitme	Kazım Karabekir Caddesi 18B, Muratpaşa	3067990	3688889	6	9
+Ugurlu Camii	Huzur Mahallesi Serçe Sokak, Narlıdere	2699220	3839247	8	9
+Uğur Pide	Kökçüoğlu Mahallesi sırrıakalın sk, cami karşısı No:40, İlkadım	3632258	4129632	1	9
+Uğur Oto	Akçay Caddesi 80, Gaziemir	2713313	3835048	33	9
+Uğur Oto	Pınarbaşı Mahallesi 7412. Sokak, San. Sit No:101, 5, Bornova	2728212	3844147	27	9
+uğur optik	Karahöyük Cd. No:74/B, Yenimahalle	3279870	3999041	33	9
+Uğur Apart	Gündoğan Mh, Yakabağ Sk. No:15-1, Bodrum	2734331	3712532	4	9
+Uğur Ticaret	Afyon TR, Bolvadin Yolu Cd. No:38, Çobanlar	3078292	3870154	19	9
+Uğurcan Kuyumculuk	Hürriyet Cd. No:2/1, Burhaniye	2697985	3950305	33	9
+Uğur Makina	Konak	2717747	3843137		3
+Uğur Kuyumculuk	İnönü Cd. No:67 08600, Hopa	4142029	4139424	33	9
+Salon Uğur	12. Sk. No:2, Esenyurt	2869433	4101311		3
+Uğur Sarrafiye	Cumhuriyet Cd. No:118, Milas	2778012	3731599	33	9
+UĞUR KIRAATHANESi	Şehitler Bulvarı 22, Efeler	2782560	3784948		9
+Uğur Akademi	Demirci	2866094	3904899		3
+Ugur Mangalbasi	Aslı Sk. No:4, Küçükçekmece	2880550	4102997	1	9
+Uğural İnşaat A.Ş	Beştepe Aoç Arazisi	3278841	3992078		9
+Ugur Dialysis	Doğu Mh., E 5 Yan Yol Cad. No:20, Pendik	2924379	4088396	5	9
+Murat Ugur	Mehmet Akif Ersoy Cd. No:142, Körfez	2975364	4076976	33	9
+Kuafor Ugurkaya	Cengiz Topel Caddesi 37, Ataşehir	2911917	4098152	33	9
+Ugur Ofset	62. Sk. No:31, Tekkeköy	3642081	4123721		3
+EkomİNİ UĞUr	Hasanbeyli	3655621	3713134	33	3
+Uğur Mumcu Parkı	2246 Sok, Yenişehir	3456844	3677251	20	9
+Uğur Mumcu Parkı	Salih Omurtak Cd. No:183, Çorlu	2779685	4116267	20	9
+ugurlu apart otel	60. Sk. 11/A, Datça	2768404	3672425	4	3
+Uğurlu Düğün Salonu	iskele Mah. nilufer sokak no:11/A, Datça	2767356	3673757		9
+Uğur Yetkili Bayi	Fatih Bulvarı, Yıldız Apartmanı, 504. Sk. No:1, Finike	3014716	3630105	33	9
+Mersin Uğur Lisesi	Dumlupınar mh, Yenişehir	3458179	3677880	10	9
+Ugurlu Home Perde	47, Şelale Cd, Manavgat	3144321	3678923	33	9
+Gaziemir Uğur Kurs	26. Sokak 10, Gaziemir	2713016	3832486	10	9
+Ugur Bocegi Anaokulu	Mahallesi, 259. Sk. No.33, Karabağlar	2710939	3839988	10	9
+Uğur Mumcu Cafe	Ali Rıza Avni Bulvarı 1, Karabağlar	2711757	3840224	2	9
+Uğur Kuyumculuk Çan	Uğur Kuyumculuk, Çan	2705179	4002976	33	9
+Kokoreççi uğur usta	Burak Reis Caddesi 65, Bornova	2718907	3843756	3	9
+Kokoreççi Uğur Usta	Reyhanlı, Kurtuluş mh. Adliye kavşağı Sosyal Hizmetler karşısı	3657218	3624131	1	9
+Cuneyt Ugur Kuafor	Özkan Güven apt, 259. Sk. no:23 D:C, Bayraklı	2720124	3845901	33	9
+Op.Dr. Kadriye UĞURLU	Zeytin Dalı Blv No:1B/3, Efeler	2780934	3785155		9
+Söke Uğur Kurs	Konak mah. Kavakdibi cd. Kazım Pasajı, Kat 1/23, Söke	2740558	3775292	10	9
+Salihli Uğur Kurs	Turan Cd. No:65, Salihli	2813721	3848475	10	9
+Salon Uğur Doğruyol	Rüzgarlı Sokak 28, Avcılar	2872242	4097479	33	9
+Uğur Bilişim Hizmetleri	125. Sk. 10/a, Karacabey	2836058	4021552	33	3
+Bahçeşehir Uğur Lisesi	Bahçeşehir 2.Kısım Mah. Ahmet Taner Kışlalı Bulvarı No:5, Başakşehir	2868276	4106377	10	9
+Uğur Reklam Tabela	Silver Trade Center, basamak sok D:3. Etap B 2-3, Çorlu	2777698	4114671		9
+Uğur Ofis Mobilyaları	İstiklal Caddesi 29, Kırklareli	2721780	4173065	33	9
+Ugur Anil Bingol	Ada Apartmanı, Abdi İpekçi Cd. No: 22/10, Şişli	2899209	4104935		9
+Kokoreççi Uğur Abi	Saraycık Sk. No:46, 42100, Selçuklu	3250640	3790942	1	9
+Uğur Alışveriş Merkezi	Sağlık Sk, Altunhisar	3436307	3800169	18	9
+Federal Uğur Mumcu	Uğur Mumcu Blv. No:10, Çukurova	3530159	3704881	2	9
+Ugur Termal Residence	GÖKÇEDERE MAH. OKUL CAD. NO:54 TERMAL	2916916	4060962	4	9
+Ugur Dagaslan Kurs	Mehmet Ali Altın Cd No: 115, Mamak	3289850	3991841	10	9
+Pendik Uğur Okulları	Yeni Mithatpaşa Cd No:6, Pendik	2922625	4088066	10	9
+Ugurkent yenişehir bursa	Yenişehir	2965709	4027792	32	3
+Kuaför Ferhat Uğur	Ali Şir Nevai Cd. No:4/B, Şehitkamil	3734719	3706860	33	9
+Ugurtası Istavri Koyu	Torul	3972662	4098962		9
+Uğur Bayan Kuaförü	Öğretmen Taliha Genç Sokak 3, Artvin	4181799	4117965		9
+Ocakbaşı Uğur Et	PTT Cd. No:11/A, Borçka	4167743	4136298	1	9
+Ugur Motosiklet RKS Kuba	İSTASYON MAH, Sanayi Sitesi 21. Sk. No:19 BLOK NO:5, Edirne	2657918	4165983		9
+By Uğur Dadalı Saç Tasarım	Muammer Aksoy Blv. No: 4, Fethiye	2912126	3663367	33	9
+Kayacı Vadisi UĞUR Piknik	Kayacı Vadisi Kayacı Köyü, Erdemli	3419366	3664378	1	9
+Uğur Mumcu Mahallesi Muhtarlığı	1286. Sk, Menemen	2708109	3860147		3
+Uğur bağcı hair palaces	Atatürk mh. Lozan cd, 403. Sk. 3A, Aliağa	2696243	3879856	33	9
+Uğur Pide ve Kabap Salonu	116/5. Sk. No:14/B, Bornova	2723123	3847152	1	3
+UĞUr Usta KokoreÇ Aydin	609. Sk. no2, Efeler	2785404	3783951	1	3
+UĞURLU OTO KLİMA ( prof )	666. Sk. No:16, Salihli	2813624	3849169		3
+Uğur Okulları Özlüce Kampüsü	Sevgi Caddesi 43A, Nilüfer	2888944	4022220	11	9
+Şehit Zeki Uğur Ortaokulu	Dr. İbrahim Öktem Caddesi 24, Büyükorhan	2888387	3977404	10	9
+Şehit Zeki Uğur Ortaokulu	Dr. İbrahim Öktem Caddesi 24, Büyükorhan	2888039	3977557	10	9
+Uğur Metal Dekorasyon Mağazası	Sanayi Cd. No:81, Bahçelievler	2882274	4101052	33	9
+Uğur Döşeme ve Minder Dünyası	Nailbey Sok, Kadıköy	2902534	4098878		9
+Uğur Gayrimenkul İnşaat ve Danışmanlık	İsmet Paşa Caddesi, 1345. Sk. No:58/A, Sultangazi	2889830	4110270		9
+Uğur Böceği Süs Bitkileri	Yaka Cd. No:132 D:a, Meram	3243676	3786942	33	9
+Ugurlu Young and Kids Room	2. Cadde 30, Melikgazi	3535198	3872882	33	9
+Postoğlu Uğur Kaplıca Evleri	Şifa Sk.Kaplıca Cd. Kuzuluk/Akyazı/Sakarya	3065703	4062949	33	9
+Ugur Mumcu Secondary School	Preveze Cd. No:19, Gölcük	2979271	4071662	10	9
+Ugurcuklar Kres ve Gunduz Bakimevi	Stad 4. Sk. No:7, Çorum	3496303	4055546	10	9
+Samsun Atakum Uğur Kurs	İsmet İnönü Bulvarı 184, Atakum	3627376	4133169		9
+Ugur Petrol 3 Aytemiz	Prof. Dr. Necmettin Erbakan Blv No:158/A, Onikişubat	3683100	3760025	14	9
+Ugurlu Thermal Resorts & Spa	Er Caddesi No:23, Şahinbey	3723282	3702771	4	9
+Uğurlu Köyü - Kavraz - ÜNYE	Uğurlu Köyü -Kavraz - Ünye	3715609	4101371		9
+Sinop Uğur Mumcu Meydanı	Sinop	3515185	4202402	24	3
+Uğur Okulları Trabzon Kampüsü	Eski Mezarlık Sk. No: 26, Ortahisar	3975921	4098575	10	9
+Ugur Okullari Antalya Calli Kampusu	Vatan Blv. No:4, Muratpaşa	3068832	3690142	10	9
+Uğurcan Cüce Vip Eğitim Kursu	Hüsnü Karakaş Cd. No:12, Muratpaşa	3071072	3688682		9
+Ugur Okullari Izmir Guzelbahce Kampüsü	836. Sk. No:5, Güzelbahçe	2687240	3835680	10	3
+Cüneyt Uğur kuaför / Güler kuaför	225. Sokak 10, Bornova	2720103	3845858	33	9
+Ugur Tekin Yabancı Dil Merkezi	HİSARİÇİ MAH YAYMACILAR CAD KAYALOĞLU İŞH/Karesi Balıkesir TR, D:27/2	2788293	3964828	10	9
+Özel Uğur Tekin Çocuk Kulübü	Karesi	2785870	3965490	10	3
+Uğur Okulları Denizli Bahçelievler Kampüsü	Gülistan Cd. No:127, Merkezefendi	2902740	3777128	10	9
+Ugurlu Ozel Egitim ve Rehabilitasyon Merkezi	Turan Çevik Villaları, Turgut Reis Cd. No:11, Büyükçekmece	2853174	4099113	10	9
+ŞEF DÖNER (uğur fast food)	Kutlubey Mahallesi 1001 sokak 3 Isparta Merkez	3055486	3776638	3	9
+Uğur Okulları Ankara Bağlıca Kampüsü	Bağlıca Bulvarı 4A, Etimesgut	3267840	3989612	10	9
+Op. Dr. Tevfik Uğur Sipahi	Mustafa Kemal Mahallesi 2079 Sokak No:2/A-17 Via Green İş Merkezi, Çankaya	3274327	3990913	6	9
+Uğur Saat & Rolex Service Center	Mustafa Kemal Mahallesi Bilkent Kavşağı 2118. Caddesi Maidan İş ve, Çankaya	3276450	3990906	33	9
+Uğur Saat Panora - Rolex Butik	Oran Mahallesi Kudüs Caddesi Panora AVM No: 3/97, Gölbasi	3283313	3984801		9
+Ziraat Bankası Uğurludağ/Çorum Şubesi	Yenicamii Mahallesi Cumhuriyet Caddesi No: 63 19410 Uğurludağ Çorum	3444994	4044558	12	9
+Zonguldak Güzellik Merkezi - Ciğdem Uğurlu	Zübeyde Hanım Sk. No:18, Zonguldak	3179018	4145283	33	9
+Ugurbocegi Kres ve Gunduz Bakim Evi	Yunus Emre Sk. No:29 D:1, İlkadım	3634473	4128001	10	9
+Dörtkilise - Uğurtaşı Köyü/Göle/Ardahan	ardahan, Göle	4260542	4079795	4	9
+Ugur Auto Arac Alim Satim Kiralama	çınar altı otopark meydanı, Yalvaç	3118126	3829519		9
+Uğur Saat Armada - Resmi Rolex Bayisi	Armada AVM Dumlupınar Bulvari No:6/32, Yenimahalle / Ankara	3280849	3991245	33	9
+Ziraat Bankası Uğur Mumcu Mahallesi/İstanbul Şubesi	Uğurmumcu Mahallesi Şeyh Şamil Caddesi No: 9 G / 1 34882 Kartal, İstanbul	2921434	4093390	12	9
+Ozel Metin Ugur Sarıkaya Ozel Egitim Ve Rehabilitasyon Merkezi	Mithat Toroglu	3457610	3680687	10	9
+Ugurlu Cafe	Uğurlu Kafe, Beldibi Cd. No:6 D:4, Marmaris	2827189	3686380	2	9
+Uğur Eczanesi	sağlıkocağı sokak no: 32B, Korgan	3734301	4083170	7	9
+Uğurlu Camii	Fethiye	2914311	3662900	8	3
+Uğur Lokantası	Atatürk Cd. No:86, Vize	2776811	4157231	1	9
+Kuaför UĞUR	706. Sokak 52, İskenderun	3615849	3655787	33	9
+Uğur Bilgisayar	201. Sk. 3/A, Alanya	3202742	3654561		3
+Uğur Reklam	Zincirlikuyu Cd. No:23, İzmit	2995137	4077074		9
+UĞUR market	Atatürk Blv, Tarsus	3505219	3697352	17	9
+Uğur Okulları	Çekmeköy	2925773	4104124	10	3
+Uğur Sitesi	228. Cd. 252/3, Karamürsel	2957805	4068857	2	3
+Uğurlu Gayrimenkul	6470/2. Sokak 12, Karşıyaka	2708870	3847133		9
+Ugur Sigorta	Atatürk 56 caddesi No: 125A, Kırkağaç	2767301	3910754		9
+Uğur Mobilya	Palamut Cd, Çavdır	2969063	3715028	33	9
+UĞUrlu OptİK	UĞURLU OPTİK, Hükümet Cd. No:37, Süleymanpaşa	2751302	4097802	33	9
+Uğurlu Konakları	Vankulu Sk. No:6, Bakırköy	2887130	4098607	32	9
+Uğur Perde	Sümer Mah Prof.Turan Güneş Cad. İsper Perdeciler Çarşısı, D:24/B, Zeytinburnu	2889317	4098448	33	9
+Ugur Yapı	Sıtkı Ulaşoğlu Bulvarı 9A, Tokat	3654861	4032946	33	9
+UĞUR EMLAK	Ziya Paşa Cd. No:107, Ataşehir	2908540	4100388		9
+Uğuralp Koleji	Kızık Köyü, Orta Mevkii Bayraklı Sokak Organize Sanayii(OSB) Karşısı, Sandıklı	3023827	3849807	10	9
+Uğur Organizasyon	Gazlıgöl Cd. 127/b, Afyonkarahisar	3054217	3876481		9
+Uğur Egzoz	Anadolu Cd, Yıldırım	2908706	4019455	27	9
+Uğurlu Market	Güler Sk, Osmangazi	2907955	4020111	17	9
+UĞUrlu SİGorta	3974. Sk. No:33/C, Eyyübiye	3881883	3711165		3
+Uğurcan Automotive	Derepınar Sk. No:3, Sancaktepe	2922136	4100896	27	9
+Uğurludağ Kaymakamlığı	Nergis Sk. No:2, Uğurludağ	3445038	4044579		9
+Uğurlar Gübre	14. Sokak, Çarşamba	3673121	4120042		9
+Uğurlu Çeyiz	Ali Nadi Ünler Blv. No:12/B, Şehitkamil	3735397	3706668	33	9
+Uğurlu Hotel	Mehmet Tevfik Uygunlar Sokak 14, Şahinbey	3737875	3706199	4	9
+Uğur Mumcu Parkı	4016. Sk. No:17/A, Karabağlar	2713037	3838156	20	3
+Uğur Mumcu Parkı	Set Sk. 56-54, Lüleburgaz	2735078	4141249	20	9
+UĞUR Emlak&İnşaat	Doğu. Sk No:8/1, Fethiye	2895717	3675765		9
+Uğur Erkek Kuaförü	Mareşal Fevzi Çakmak 1. Sk. No:5, Bahçelievler	2884610	4099247	33	9
+Yeni Uğur Kırtasiye	Pamukkale İş Merkezi 2, Hasan Subaşı Cd, Muratpaşa	3070319	3688927	33	9
+Uğur Böceği Anaokulu	1301/1. Sokak 4A, Gebze	2943306	4079236	10	9
+Uğur Çay Evi	Şht. İbrahim Er Sk. No:87/A, Karşıyaka	2712155	3846317	2	9
+Kuaför Uğur TELLİ	emek apartmanı, 517. Sk. 6/a, Edremit	2701739	3959007	33	9
+Ugurcelik Tartı Aletleri	1202/1. Sk. No:11/F, Konak	2716904	3842698	33	3
+Gonca ve Uğur Kuaför	175. Sk. No:12/C, Bornova	2721191	3846170	33	3
+Uğur yapı dekorasyon	Ordu Caddesi 81/a, Nazilli	2831539	3791424	33	9
+Kemalpaşa Uğur Kurs	241/1. Sk. 12/A, Kemalpaşa	2742948	3842549	10	3
+uğur oto kaporta	29. Blok 10, Akhisar	2783927	3890628	16	9
+Marmarapark Uğur Kurs	Evliya Çelebi Caddesi 4/2, Esenyurt	2865952	4101189		9
+Ardıçlı Uğur Okulları	Ardıçlı Caddesi 5, Avcılar	2868866	4105074	10	9
+Ugur balık restoran	Reyhan Sokak 1A, Bakırköy	2887547	4097940	1	9
+Uğur İstasyon Cafe	10 Temmuz Cd No:15, Bakırköy	2888147	4098144	2	9
+Dürümcü UĞUR USTA	Yavuz Sultan Selim Bulvarı 53A, Beylikdüzü	2862590	4099504	1	9
+Ugur Inci Kuyumculuk	Arabacıoğlu Sk. No: 20-24, Fatih	2896925	4101056	33	9
+Uğur Okulları Gaziosmanpaşa	Akalar Sokak 45, Gaziosmanpaşa	2890899	4105621	10	9
+Uğurlu Dinlenme Tesisleri	Afyon Denizli Yolu, Sandıklı	3027006	3860029	24	9
+UĞUR iletişim ve Sarrafiye	Bolvadin Caddesi 3, Çobanlar	3078196	3870129	33	9
+UĞUR LİMON Dondurmasi	Şevki Paşa Sokak 7A, Kozan	3580703	3745087	33	9
+UĞUR LİMON Dondurmasi	Şevki Paşa Sokak 7A, Kozan	3580086	3744940	33	9
+Uğurlular İç Mimarlık	Atatürk Caddesi 39A, Darıca	2940061	4077472		9
+Darıca Uğur Kurs	Kazım Karabekir Mah. İstasyon Cad. No:489 Adnan Menderes Kültür, Darıca	2940486	4077832	10	9
+Kartal Uğurmumcu Mahallesi	Uğurmumcu Mahallesi, Kartal	2921389	4093267	33	9
+Uğur İşkembe Salonu	Fatih Blv. No:39, Sultanbeyli	2925277	4096859	1	9
+Uğur Emlak Bilecik	Değirmen Sk. no:1, Bilecik	2997780	4014617		9
+English with Ugur	Şen-Haskan Apt, Çavuşlar Sk. No:15-A D:51, Bolu	3160208	4073204	10	9
+Keçiören Uğur Kurs	Zileliler Sk. No:11, Keçiören	3286969	3997976	10	9
+Uğur Aile Restoran	İstanbul Cd, Alaplı	3138260	4117891	1	9
+Uğur Sosyal Tesisleri	Şemun Baba Cami Karşısı, Muhsin Yazıcıoğlu Cd. No237, Düziçi	3643766	3724981	1	9
+Uğurlu - Timle Köyü		3317685	4195030	4	3
+Ordu UĞUr GÜRİŞ	Cumhuriyet Caddesi 54A, Altınordu	3788031	4098138		9
+Uğur Bayan Kuaförü	Öğretmen Taliha Genç Sokak 3, Artvin	4181985	4118089		9
+Uğur Saç Tasarım Merkezi	Ali Rıza Ataktürk Caddesi 22, Edirne	2658780	4166261	33	9
+Ali Uğur Educational Institutions	1264. Sk. No:15, Muratpaşa	3071017	3688706	10	3
+Uğur Okulları Narlıdere Kampüsü	Ender Sk. No:16, Narlıdere	2699801	3839339	10	9
+Diş Hekimi Uğur Bilkay	Vasıf Çınar Blv No:9 Kat:2 Daire:5, Konak	2713903	3843089	6	9
+Uğurum Sağlıklı Yaşam Kulübü	4, 9, Bornova	2722086	3846766	33	3
+Op. Dr. Uğur Şahin	Caddebostan Mah. Bağdat Caddesi Mengüç Apt. No: 311 K: 3, D:5, Kadıköy	2906965	4096624		9
+Uğur Özel Eğitim Kursları	Doğan Araslı Bul, Esenyurt	2867578	4104254		9
+Arife Bekir Ugurlu Ilkokulu	Vize	2776347	4157201	10	3
+Uğurlu Boru Metal Market	Demirciler San.Sitesi E-2 Blok No: 410/A İkitelli, Başakşehir	2880937	4106785		9
+Ugur Kara Spor Merkezi	Balmumcu Mahallesi, Barbaros Bulvarı Caddesi Bulvar Apartmanı No:40, Beşiktaş	2901154	4106141	24	9
+Hasan Veli Üğür Anaokulu	Hüseyin Yılmaz Cd. No:47, Pamukkale	2909834	3774549	10	9
+Uğur İletişim ve Teknik Servis	İstanbul Caddesi 105, Karatay	3250127	3787215	33	9
+Şehit Yunus Uğur Ortaokulu	Mıdık Mh. Şehit Asteğmen Kemal Yüzgeç Bulvarı, Seyhan	3532482	3698479	10	9
+Saç Tasarım Merkezi Uğur	401, Obalar Cd, Seyhan	3530497	3697816	33	9
+Blend Lab Uğur Mumcu	Uğur Mumcu Blv. Zencirli Sitesi D:24/b, Çukurova	3529988	3705088	2	9
+Sunshine Kuaför Uğur Özgen	Atatürk Caddesi 17, Kadıköy	2908484	4098344	33	9
+Uğur Okulları Ataşehir Kampüsü	Işıklar Cd. No: 26, Ataşehir	2911098	4098490	10	9
+Uğur İNANLI Barber Shop	Küçükyalı Cd. 17 15, Maltepe	2912873	4092186	33	9
+Uğur Maltepe Kurs Merkezi	Orta Sokak 9, Maltepe	2913387	4092534	10	9

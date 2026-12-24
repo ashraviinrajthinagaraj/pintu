@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_78_79 3_53_76 3_52_80 3_53_79 3_75_81 3_67_79 3_57_82 3_68_78 3_57_80 3_58_81 3_58_77 3_76_76 3_58_73 3_73_75 3_61_75 3_61_79 3_71_83 3_53_78 3_52_79 3_69_73 3_53_81 3_53_83 3_53_82 3_58_75 3_72_82 3_54_76 3_71_77 3_72_74 3_81_74 3_74_74 3_58_82 3_65_79 3_61_73 3_55_79 3_58_80 3_57_81 3_64_75 3_60_77 3_61_77 3_70_74 3_70_73 3_70_77 3_77_74 3_80_75 3_79_81 3_68_72 3_56_73 3_55_73 3_57_73 3_59_72 3_62_73 3_59_80 3_68_73 3_55_81 3_63_81 3_62_81 3_65_82 3_69_77 3_74_82 3_55_80 3_63_78 3_84_74 3_60_79 3_74_79 3_55_82 3_88_79 3_54_75 3_77_81 3_76_81 3_86_81 3_86_76 3_77_75 3_55_76 3_58_72 3_60_72 3_72_72 3_72_73 3_56_82 3_63_73 3_64_72 3_65_72 3_64_73 3_67_72 3_67_73 3_65_74 3_66_72 3_66_73 3_82_75 3_65_75 3_61_74 3_83_77 3_69_75 3_71_74 3_79_78 3_68_76 3_62_82 3_60_81 3_59_78 3_56_75 3_78_80 3_54_74 3_54_73 3_54_77 3_53_77 3_54_79 3_54_80 3_54_81 3_56_74 3_54_78 3_55_74 3_55_75 3_59_81 3_55_77 3_57_76 3_69_81 3_55_78 3_67_81 3_57_77 3_57_78 3_56_76 3_56_78 3_56_80 3_57_79 3_84_76 3_57_74 3_71_76 3_54_82 3_54_83 3_59_74 3_58_74 3_59_75 3_60_75 3_60_76 3_63_76 3_59_76 3_59_79 3_62_76 3_62_77 3_62_78 3_64_79 3_64_78 3_65_76 3_66_74 3_68_75 3_67_75 3_65_77 3_78_77 3_70_76 3_68_77 3_67_77 3_68_79 3_70_79 3_63_82 3_66_79 3_69_79 3_82_79 3_65_80 3_59_82 3_61_81 3_66_80 3_68_80 3_71_81 3_60_82 3_61_82 3_64_81 3_67_82 3_68_82 3_73_72 3_74_73 3_72_81 3_72_80 3_73_80 3_72_76 3_73_73 3_73_74 3_73_81 3_73_82 3_70_81 3_73_79 3_64_83 3_68_83 3_64_82 3_75_73 3_75_75 3_76_78 3_76_75 3_75_76 3_75_74 3_77_73 3_80_74 3_79_74 3_78_78 3_79_79 3_81_75 3_79_77 3_82_74 3_66_83 3_65_83 3_67_83 3_70_84 3_80_77 3_82_76 3_78_82 3_79_82 3_75_82 3_80_81 3_81_82 3_82_81 3_82_82 3_83_76 3_82_77 3_83_75 3_84_75 3_85_80 3_84_77 3_85_78 3_86_79 3_89_79 3_87_79 3_86_77 3_85_81 3_83_82 3_88_76 3_88_75 3_87_75 3_83_81
+Tanertuni	Atatürk Blv. No:60, Mut	3343955	3664307	1	9
+TantuniTan	Bağdat Caddesi, Noter Sk. No 19/A, Kadıköy	2907508	4096371	1	9
+Tandırevi	Atatürk Caddesi 11A, Bahçelievler	2882660	4101394	1	9
+Borsa Tantuni	1202. Sk. No:4, Yenişehir	3461120	3678323	1	4
+Şişko Tantuni	Kushimoto Sk, Yenişehir	3459591	3678168	1	9
+Tanisdil Optik	Liman Cd, Manavgat	3138641	3676612	33	9
+Ayla Tantuni	Köyiçi Cd, Beşiktaş	2900372	4104356	1	9
+Tandiraz Bursa	3D, Necip Hablemitoğlu Cd. Atalay iş merkezi, Nilüfer	2889888	4021587	1	9
+Sare Tantuni	Avcılar Kavşağı, No:1	2870176	4099802	1	9
+Baazen Tantuni	Beylikdüzü Cd. 2 AG C Blok No: 5	2864760	4101229	1	9
+Baazen Tantuni	Levent Cd. No:1, İstanbul	2901400	4107771	1	9
+Tan Evi	Ankara Cd. Halil Lütfü Dördüncü İş Hanı No:32, Sirkeci, Fatih	2897525	4101393		9
+Tango NOA	Serdar-ı Ekrem Cd. No:5, Beyoğlu	2897500	4102647		9
+Tantavi İlkokulu	Numan Efendi Sk. No:11, Eyüpsultan	2891907	4105173	10	9
+Tanfer Klinik	Rumeli Caddesi 16, Şişli	2899037	4105262	6	9
+Amir Tantuni	Atatürk Blv. 34/b, Kütahya	2998623	3942031	1	9
+Tantunizade Cayyolu	Golden State iş merkezi, 2673. Cd. No:38 E, Çankaya	3269522	3988516	1	9
+Ulucay Tantuni	2565. Sk. No: 16, Etimesgut	3271773	3993184	3	4
+Yakamoz Tantuni	Hürriyet Cd. No:59, İzmit	2992457	4076314	1	9
+Nasreddin Et ve Tandır	Atatürk Blv. No:220, Konyaaltı	3063490	3686613	1	9
+Texas Tantuni Döner	1904. Sk, Yenişehir	3459329	3678344	1	4
+Öz Mersin Tantuni	Milli Egemenlik Cd. 11 F, Mezitli	3453151	3674800	1	9
+Öz Mersin Tantuni	Şair Fuzuli Cd. 28/A, Odunpazarı	3051589	3977552	1	9
+Tan Sagturk Akademi	Bağdat Cad. 325/2, Kadıköy	2907169	4096534	10	9
+Old Town Tanneries	Eski Şehir Tabakhaneler, Old Town Tanneries, Hüseyin Reis Sk, Kuşadası	2726560	3787128	1	9
+Atıl Tantuni Mersin	4. Sk. 4 A, Buca	2718210	3838294	1	4
+Tan Private Schools	16145, Piknik Cd. No:10, Nilüfer	2894538	4026790	10	9
+Ayla Tantuni Kadıköy	Mühürdar Caddesi 9, Kadıköy	2902473	4099050	3	9
+Tandoori Indian Restaurant	Çırağan Cd. 49/1, Beşiktaş	2901060	4104299	1	9
+Gonya Tandır Evi	Selçuklu Cd. No:189	3252462	3793198	1	9
+Renault Tanoto Ankara	145. Sk. No:11, Yenimahalle	3277693	3995980	33	4
+Kayseri Tanzim Satış	Sivas Blv. no:248/B, Kocasinan	3554754	3874667	17	9
+Yıldırım Aspava Tandoğan	Anıt Cd. No:10 D:B, Çankaya	3283719	3993414	1	9
+Tandir Unlu Mamüller	Süleyman Ayten Cd. No:34, Mamak	3290396	3992546	1	9
+Tan Sağtürk Academy	Barbaros Mahallesi, Halk Caddesi Kardelen Sk. İncity 2-2, Ataşehir	2910122	4098526	21	9
+Ortakoy Kumpir and Tantuni	Ertuğrul Gazi Caddesi 10, Maltepe	2916300	4094950	1	9
+Tanura Bungalows Hotel	fırtına vadisi, Ardeşen Çamlıhemşin Yolu üzeri D:15. km	4102943	4108020	4	9
+Meşhur Mersin Deli Tantuni	104. Sk, Kemer	3056035	3659957	3	4
+Mersinli Hasan Usta Tantuni	İsmet İnönü Blv. Çekmez Apt No:292/A, Yenişehir	3459936	3679280	1	9
+Haldun Taner Müze Evi	Dr. Faruk Ayanoğlu Cd, Kadıköy	2904726	4097612	21	9
+Meşhur Tantunici Mesut Usta	Sezer İş Merkezi, Gülbahar Cd. No:55, Bağcılar	2881303	4104289	1	9
+İyitem Görüntüleme ve Tanı Merkezi	Dr. Adnan Adıvar Cd. No:5, Fatih	2894522	4100870	6	9
+Tadim Tantuni Doktorlar Subesi	İsmet İnönü-1 Blv No:59/A, Tepebaşı	3051359	3977938	1	9
+Sultan Atesi Pide Tantuni	Seylap Cd. No:5, Tepebaşı	3050890	3978713	1	9
+Ahmet Hamdi Tanpınar Ortaokulu	İpekyolu Sitesi Sk, Yenimahalle	3270554	3995955	10	9
+Ciğerci Göksel Tantuni - Balgat	Ceyhun Atuf Kansu Cd. No:26, Çankaya	3281618	3990426	1	9
+Emarnet Goruntuleme Tani Merkezi	Zümrüt Cd. No:6/3, Pendik	2923623	4088406	6	9
+Meşhur Denizli Kuzu Tandir	Çavuşbaşı Cumhuriyet Cd. No:78, Beykoz	2915837	4107334	1	9
+Tan Yildiz Wedding Salon	Cumhuriyet Cd. Metropol iş merkezi, İzmit	2992056	4076231		9
+Dr. Ilhami Tankut Anadolu Lisesi	256. Sk, Konyaaltı	3060075	3685860	10	4
+Class Mersin Tantuni & Döner gazipaşa	Uğur Mumcu Cd. No:65 D:C, Gazipaşa	3230033	3626630	1	9
+Gaziantepli Tanınmış Baklava Sarıyer Zekeriyaköy	Kilyos Cd. no:171, Sarıyer	2903962	4118777	33	9
+Havzan Çiftlik Tantuni Kokoreç Salonu	Derbent Sk. No:11, Meram	3246872	3786301	1	9
+Special Tandoğan Magnet Medical Center	Ankara magnet hastanesi, Mebusevleri Mh, Anıt Cd. No:12, Çankaya	3283719	3993396	5	9
+Göksel Tantuni Pozcu Sahil (Genel Merkez)	Adnan Menderes Blv. 122/A, Yenişehir	3458226	3677699	1	9
+Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi	Alay Pavilion, Gülhane Parkı içi No:1, Fatih	2897830	4101105	21	9
+Suat Usta Mersin Tantuni (İzmit Şube)	Cumhuriyet Cd. No:178/A, İzmit	2993311	4076403	3	9
+Beey Kebap Cafe Restaurant & yöresel tandır yemekleri	Ortahisar, mahalle haliçi mevki e1, Ürgüp	3486515	3862140	1	9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Tantunicim	Güllük Cd. No:34, Muratpaşa	3069635	3688860	1	9
+Tantunizm	Akçay Cd. No:101, Gaziemir	2713405	3833870	3	9
+Mersin Tantuni	46. Sk. No:3, Serik	3105949	3686051	1	4
+Mersin Tantuni	Silifke Cd. 147A, Yenişehir	3461769	3679062	1	9
+Mersin Tantuni	Atatürk Bulvarı 21A, İnegöl	2950954	4007814	1	9
+Antalya Tango	Çakmaktepe Apartmanı, Çamlık Cd No: 18/B, Konyaaltı	3063544	3686913		9
+Acı Tantuni	Gazi Mustafa Kemal Blv, Yenişehir	3460103	3678477	1	9
+Rüzgar Tantuni	Ali Önder Cd. No:1/A, Silifke	3393057	3637977	1	9
+Rüzgar Tantuni	İsmet İnönü Cd. No:1, Silifke	3387651	3631744	3	9
+Tantuni Dünyası	216. Cd. No:17, Şahinbey	3732168	3703281	1	4
+EKO Tantuni	İsmet İnönü Cd. No:44 B D:C, Silifke	3387910	3631858	3	9
+Esenpınar Tantuni	Türbe Cd, Erdemli	3430975	3660664	1	9
+Göksel Tantuni	Gazi Mustafa Kemal Blv, Mezitli	3453061	3674996	3	9
+Göksel Tantuni	3122. Sk. No:2, Tarsus	3490492	3692011	3	4
+Lider Tantuni	Sultan Cd 32a, Selçuklu	3250864	3795673	1	9
+Furkan Tantuni	Bakanlık Cd. Erten Sitesi B Blok Altı No 8 B/C, Mezitli	3452617	3674443	3	9
+Denizhan Tantuni	Menderes mahallesi barboros hayrettin paşa cad Denizhan 2 Sitesi, Mezitli	3452828	3673827	1	9
+Melek Tantuni	Gazi Mustafa Kemal Blv. No:470, Mezitli	3452991	3674896	1	9
+Abidin Tantuni	İsmet İnönü Blv. No:240 D:B, Yenişehir	3460546	3678840	1	9
+Memoş Tantuni	1910. Sk. no:7/1, Yenişehir	3458966	3678285	1	4
+Memoş Tantuni	Ortabahar Cd. No:35 D:C, Ataşehir	2909798	4098476	1	9
+Enis Tantuni	Cengiz Topel Cd. 9/C, Akdeniz	3462266	3678941	1	9
+Selim Tantuni	İstiklal Cd. No:72, Akdeniz	3462669	3679861	1	9
+Özkan Tantuni	Atatürk Caddesi 1/m, Akdeniz	3462925	3679725	1	9
+Özkan Tantuni	Turgutreis İstiklal Caddesi No:2 Çelikler Apartman Altı, Akdeniz	3461782	3679419	1	9
+Beşyol Tantuni	Çakmak Cd. No:81/A, Akdeniz	3462799	3680731	1	9
+Mersi Tantuni	Zeytinlibahçe Cd. Metropol İş Merkezi C Blok No:56, Akdeniz	3462342	3680275	1	9
+Özgür Tantuni	Sayapark AVM Yanı, Hüseyin Okan Merzeci Blv No: 759AG, Yenişehir	3455384	3676739	1	9
+Çilek Tantuni	134. Cadde 33, Akdeniz	3468383	3683011	3	9
+Aydın Tantuni	Gazi Mustafa Kemal Blv, Mezitli	3454318	3675819	1	9
+Fasülye Tanesi	Toros Cd. No:121, Konak	2717348	3841063	1	9
+Eti Tandır	1203/1. Sokak 5, Konak	2716720	3842789	1	9
+Star tantuni	68046. Sk. No:14/C, Seyhan	3531585	3702406	1	4
+TANIR Sakatat	Bankalar Cd. No:62, Bergama	2718027	3912196	33	9
+Ersin Tantuni	367. Sk, Bornova	2720286	3845060	1	4
+Taniş Emlak	162. Sk. No: 5/B, Kemalpaşa	2741795	3842793		4
+Tanyeli Kuaför	4232. Sk. No:20, Karabağlar	2712806	3836972	33	4
+Tan Market	Gaziler Cd. No:21, Gölmarmara	2791518	3871138	17	9
+Bigadiç Tantuni	Atatürk Cd. No:53, Bigadiç	2813102	3939454	3	9
+Tanz Disco	Marmara	2750115	4050320		4
+Sunshine Tanning	Çekirge Mahallesi 171 A, blok Kat:2 Daire:5, Osmangazi	2902442	4020180	33	9
+Uzman Tanıtım	Dr. Sadık Ahmet Cd. No:25 D:B, Osmangazi	2907143	4019465		9
+Loqum Tantuni	Zafer Cd. 21/A, Beylikdüzü	2865577	4100398	1	9
+Tan Lastik	Gökevler Mah. Özdemir Sok Kardeşkent İş Mer. No:1H, Esenyurt	2862823	4102417	33	9
+Mmy Tantuni	Cemal Ulusoy Cd. No:21, Bahçelievler	2881156	4101668	1	9
+Mr. Tantuni	İkitelli Caddesi 209D, Küçükçekmece	2879406	4105514	3	9
+Hoora Tantuni	İncirli Cd. No:16, Bakırköy	2887280	4098331	3	9
+Tanrıverdi Kebap	58. Bulvar Cd. No:100, Zeytinburnu	2890378	4098883	1	9
+Tango Atölyesi	Kadıköy Neşet Ömer Sk. No:1, Kadıköy çarşısı Kadıköy Çarşısı No:10	2902330	4099019		9
+Şişmanoğlu Tantuni	Dr. Fahri Atabey Cd, Üsküdar	2901714	4102092	3	9
+Memo Tantuni	Ortaköy Mahallesi Dereboyu Ceddesi, Gözlükçü Sk. No:7/A, Beşiktaş	2902517	4104995	1	9
+Ons Tanıtım	1, Kağıthane Barbaros Cd	2900187	4109873		9
+Adam tantuni	Altıntepe Mahallesi Bağdat Caddesi, Tuğsavul Apt No:53/A, Maltepe	2909996	4095306	1	9
+Kıraç Tantuni	Atatürk Cd. No:11, Burdur	3027980	3771804	1	9
+Doydoy Tantuni	Mimar Sinan Cd. No:30, Isparta	3055432	3776508	3	9
+Turuncu Tantuni	Yılmaz Büyükerşen Blv No:58 D:B, Tepebaşı	3051150	3978347	1	9
+Damak Tantuni	Mustafa Kemal Atatürk Cd No:68, Odunpazarı	3051524	3977132	1	9
+Tanınmış Helvacı	Değirmen Sk. No:34/B, Odunpazarı	3052075	3977343	33	9
+Güler Tantuni	1. Sk. No:3, Karaman	3321848	3718175	1	4
+Asel Tantuni	GAZİLER CADDESİ NO 8 /A, Gebze	2942205	4081246	1	9
+Sultan Tantuni	75406. Sk. No:7, Seyhan	3527859	3702296	3	4
+Tantuni 33	KapucuCami karşısı No:4, Terme Cd, Kırşehir	3416011	3914434	1	9
+Takubiya Tantuni	Melikgazi	3550619	3872652	1	4
+Şehri Tantuni	Hürriyet Cd. No:37/A, Gebze	2943756	4079997	1	9
+Tandır Tantuni	Bostanlararası Sokak 8/1, Kadıköy	2910032	4095665	1	9
+Cadde Tantuni	A, 120. Sk. No:3, Haliliye	3879276	3716314	1	4
+Ebrar Tantuni	Kayalar Cd. 13B, Sancaktepe	2919454	4100521	1	9
+Tanrıkulu Bakırcılık	Kazancılar Sk. 1S, Sur	4023558	3791130	33	9
+33 Mersin Tantuni	Mehmet Ali Yapıcı Blv. No:66, Kırşehir	3415969	3915266	1	9
+Göksel Tantuni Lara	Fener Caddesi 10, Muratpaşa	3076162	3684945	3	9
+Alanya Tadım Tantuni	Stad Cd. No:13, Alanya	3199182	3655386	1	9
+Göksel Tantuni Silifke	Abdi İpekçi Cd. No:27 D:E, Silifke	3393006	3637928	1	9
+Mersin USTAM Tantuni	Feyyaz Bilgen Köprüsü, Silifke	3393192	3637815	1	9
+Ali Baba Tantuni	Öğretmenler Blv No:8, Odunpazarı	3051184	3976897	1	9
+Mersin Tantuni Salonu	4716. Sk. No:30 D:F, Akdeniz	3462595	3679734	3	4
+Yasin Usta Tantuni	18. Cd. 3/C, Yenişehir	3459600	3678415	1	4
+Damak Tantuni Doner	Hastane Cad. No:64, Akdeniz	3462617	3680155	1	9
+Göksel Tantuni Metropol	Zeytinlibahçe Caddesi, 4909. Sk. No:31, Akdeniz	3462045	3680542	1	9
+Merkez Biftek Tantuni	Akbank Karşısı, Gazi Mustafa Kemal Blv. No:575, Mezitli	3455217	3676371	1	9
+Tadım Tantuni Döner	33180. Sk, Mezitli	3454043	3675588	1	4
+Mega Tantuni Kokoreç	Antalya Caddesi A. Hisar Mahallesi 7012. Sokak Yukarı D:No: 5/Z1, Manavgat	3144459	3678716	1	9
+Tan Sağtürk Akademi	8200/4. Sokak 1Z, Çiğli	2704809	3849599	10	9
+Tangiers Hotel Yalıkavak	Çarşı Cd. No:42, Bodrum	2729345	3710750	4	9
+Tantuni park çiğli	Semra Aksu Cd 1/1, Çiğli	2706216	3849180	1	9
+İzmir Tango Kulübü	1392. Sk. tuna apt no:20 kat 3 D4, Konak	2714378	3843312		9
+Mersin 33 Tantuni	Cumhuriyet Blv No:231/B, Konak	2714108	3843571	1	9
+Berk Tantuni Alsancak	Kıbrıs Şehitleri Cd. No:95, Konak	2714324	3843741	3	9
+Derya Tandır Rastoran	İzmir Aydın Yolu No:138, Germencik	2761747	3787109	1	9
+Akdeniz Tantuni AYDIN	1951. Sk. 4/a, Efeler	2784331	3784698	1	4
+Çobanoğlu Kuyu Tandır	Kazakkahve Sk, Efeler	2775517	3784694	3	9
+Tanrıverdi Cafe & Restaurant	Cumhuriyet Cd. No:34/B, Yatağan	2813966	3734122	1	9
+Bandırma 10.5 Tantuni	General Halit Cd. No: 58 D:C, Bandırma	2796988	4034985	1	9
+Tanz Beach & Restaurant	Atatürk Caddesi Kapı No: 12, Marmara	2749590	4050869	1	9
+Tanju Yıldırım Akademi	Bağdat Cad. No:129, Kadıköy	2904729	4097773		9
+Tan Karacabey Okulları	378 Sokak No:6, Karacabey	2835359	4021930	10	9
+Taner Usta Pastaneleri	Uran Cd. No30/A, Avcılar	2871020	4099618	33	9
+Movimiento Tango Shoes	Hasanpaşa Mah. Kurbağalıdere Cad.23 Şafak Apt. Kat 1 D.2, Kadıköy	2903581	4099340	33	9
+Ayla Tantuni Asmalımescit	Tomtom, İstiklal Cd., 34433, İstiklal Cd, Beyoğlu	2897800	4103373	1	9
+Bence Tantuni Karaköy	Sever İşhanı, Serçe Sk. No:2/A, Beyoğlu	2897752	4102483	1	9
+The Tango Hotel Taksim	Mahyacı Sk. No:9, Beyoğlu	2898067	4103549	4	9
+Tangoist Dans Okulu	Mis Sokak Mis Han No: 7 Kat: 2, Beyoğlu	2898172	4103570	10	9
+Erzincan Tandır Ekmeği	Türkbeyi Sok Şişli	2897880	4105165	33	9
+Arada Bir Tantuni	Şht. Mithat Yılmaz Cd. No:58 D:B, Sarıyer	2905489	4116993	1	9
+Tanju Babacan Nisantasi	Nişantaşı Ihlamur Yolu Sokak 6, Şişli	2899430	4105062		9
+Tanova Sitesi Villaları	"Beşiktaş, Akaygen Sok, Bebek"	2904618	4108226		9
+173 Tantuni & Kokoreç	Ayazlar Sokak 4, Selçuklu	3251226	3794054	1	9
+Konya Kosk Tantuni	Metehan Sk. No:63, Selçuklu	3248463	3787654	3	9
+Kapadokya Tandırevi Restaurant	Güvercinlik Vadisi | Uçhisar, Nevşehir	3480451	3861936	1	9
+Özel Tanem Anaokulu	Çamçaşme mahallesi Kemalpaşa caddesi, Karadeniz Sk. No:6, Pendik	2926838	4087313	10	9
+Aydin Taner Kuafor	Çarşı İsmet Paşa Cad. &, Piramit Sokağı No:1, Pendik	2923261	4087839	33	9
+By Mersin 33 Tantuni	5-1, Cumhuriyet Cd, Gölcük	2978391	4072124	1	9
+Son Dem Tantuni	Bağdat Cad. No:228/B, Maltepe	2912187	4093681	2	9
+Salon Tanrıverdi Maltepe	Girne Mahallesi Başögretmen caddesi, Çiçek Sokağı 9/C, Maltepe	2914038	4093981		9
+Taşdelen Tantuni Dünyası	Sultançiftliği Mah, Özveri Sk. No:1 A1-1, Çekmeköy	2922842	4103018	1	9
+İnci Taneleri Anaokulları	Mukaddes Sokak 9, Çekmeköy	2924332	4107023	10	9
+Tanyeri Kuru Kahvecisi	Sait Faik Sk. No:4, Adapazarı	3040259	4077427	2	9
+Lokum Tantuni Döner	Karabük	3266600	4121826	1	4
+Aşıklar Tantuni Malatya	Kernek Mah. Ş.Hamit Fendoğlu Cad. No: 52/B Battalgazi	3832371	3834350	1	9
+TS Club Tanjant	Yavuz Selim Blv. No:169, Ortahisar	3972601	4100406	33	9
+Erdemli Umut Döner Tantuni	Merkez Mah.sebehattin Çakmakoğlu Cad Emine Yılmaz İşhanı Altı No:2a, Erdemli	3431044	3660557	1	9
+Tanlak GSM ve Teknik Servis	1901. Sk. no:15/b, Yenişehir	3459444	3678362	33	4
+Seden Tanış Güzellik Merkezi	İnönü mah. 1401 sokak Pamir apt kat 2 no 7, Yenişehir	3459743	3678105	33	9
+Kardeşler Tantuni ve Kebap Salonu	212. Cadde, Toroslar	3462251	3682355	1	9
+Buca Anaokulu Yağmur Taneleri	319. Sk. No:12, Buca	2715644	3839074	10	4
+Taner Usta Pide Kebap	Taner Usta Pide Kebap, Metropolis Blv. No:141 D:C, Torbalı	2735250	3818244	1	9
+33 Mersin Tantuni Aydın	Adnan Menderes Blv. 76 B, Efeler	2784502	3784050	1	9
+Hamdullah suphi Tanrıöver ilkokuku	İrfaniye Sk. No:28, Bakırköy	2883574	4096083	10	9
+Özel Tan Yeri Anaokulu	Üçevler Mahallesi Öğretmen Caddesi, Ünlüler Sk. No : 13, Nilüfer	2894637	4018812	10	9
+Diş Hekimi Taner ÇAVUŞ	FSM Bulvarı,Yağmur sok.Elmasevler sit.D/Blok No:26/3, Cumhuriyet, Nilüfer	2897756	4022134	6	9
+Tandır Kadayıf & Künefe Göztepe	İstasyon Avm, Fahrettin Kerim Gökay Caddesi 228A, Kadıköy	2906545	4097745	2	9
+Tan Kiz Ogrenci Aparti	Hürriyet Mahallesi, Çay Sk No:4, 59020 Tekirdağ Merkez, Süleymanpaşa	2757477	4098783	4	9
+Vagon Mersin Tantuni Plus	Atakent Cd. No:27/A C-5, Beylikdüzü	2862582	4099376	1	9
+Taner Alakus Minyatür Atölyesi	Kariye Türbesi Sk. No:20, Fatih	2893895	4103138	21	9
+Hekimoglu Goruntuleme ve Tani Merkezi	Turgut Özal Millet Cd. No 71 Kat 1, Fatih	2893870	4101221	6	9
+Beşaltı Kirvem Tantuni & Künefe	Mumhane Cd. No:37, Beyoğlu	2897862	4102435	1	9
+Suat Usta Mersin Tantuni	Tel Sk. No:1, Beyoğlu	2898281	4103460	1	9
+Suat usta Mersin Tantuni	Atatürk Cd. No:09, Eyüpsultan	2894655	4107590	3	9
+Erzincan Yilmaz Tandir Evi	Gediz Sk. No:24, Şişli	2897900	4105107	1	9
+Tan Sağtürk Academy Zekeriyakoy	1. Cd. No:73, Sarıyer	2902807	4120908	10	4
+Doruk Tandir Unlu Mamuller	Ayyıldız Cd. No:83, Karatay	3255105	3792546	2	9
+Ali Rıza Usta Tanker	101.CAD NO:18/1, Selçuklu	3258889	3796550		9
+Tandir Gozleme Manti Evi	Garnizon Cd. No:4, Polatlı	3214475	3958558	1	9
+Tantan Cappadocia House and Spa	Musluk Sk. No: 17, Nevşehir	3483202	3864888	4	9
+Tandır House Restaurant Cappadocia	Dereler Sokak 2, Ürgüp	3490886	3863152	1	9
+Canim Cigerim Mersin Tantuni	İstasyon Cd. Fazlıoğlu iş merkezi D:2/A, Kocasinan	3548621	3872433	1	9
+Hasan Usta Mersin Tantuni	Dögol Cd. No:49 D:A, Çankaya	3282981	3993281	1	9
+Op. Dr. Taner Bahar	Tunalı Hilmi Caddesi, Buğday Sk. No 5-1, Çankaya	3286074	3990268	6	9
+HOME Garden Tantuni&Corba	264. Sokak, Kırıkkale	3345675	3987132	1	9
+Suat Usta Tantuni Mutlukent	Serdem Evler, 2407. Sk. 17E D:24 B Blok, Çayırova	2941474	4082806	3	9
+Çıtır Simit Taner İlter	5101/2. Sk. No 2/A, Çayırova	2936763	4081726	1	4
+Beyce Konakları Tantavi Projesi	Tantavi Mah, Ümraniye	2908820	4103271	4	9
+Çakır Sami Tandır Kebap	Kubbeli Cd. No:87/a, Çorum	3495070	4054477	1	9
+Guloglu Tan Pide Salonu	İstiklal Cd. No:106, İzmit	2992675	4076404	1	9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3652050	3695322		9
+Hınzırlı Yaylası-Tandır Köyü	Tandır köyü Huzur Yaylası, Islahiye	3651975	3696237		9
+Gaziantep Tanriverdi HAZIR YEMEK	Küsget Sanayi Sitesi B Blok Sosyal Tesisleri No: 23 / E, Şehitkamil	3737432	3709449	1	9
+Tan Sagturk Trabzon Academy	Turgut Özal Blv. Cemalevler Sitesi No:5/A B Blok, Ortahisar	3969247	4099762		9
+Şırnak Texas Tantuni Döner	Aydınevler Mahallesi Cumhuriyet Caddesi MB1-2, Numara:17/D, Şırnak	4245919	3752000	1	9
+Mersin 33 Tantuni ve Cafe	İpekyolu Blv. No:38, Silopi	4246994	3724689	1	9
+Uysal Antalya Kuyu Tandır Çorbacı	Şht. Binbaşı Cengiz Toytunç Cd. 30/A, Muratpaşa	3070854	3688859	1	9
+Mr Salih Usta Tantuni ve Biftek	Kushimoto Sk. No:15, Yenişehir	3459549	3678223	1	9
+Taşev Kuyu, Tandır ve Kahvaltı Salonu	YENİ ÇAMKÖY MAH. SU ÇIKAN MEVKİİ, NO: 7, Şehzadeler	2738612	3871907	1	9
+Alfa Veteriner Tani ve Tedavi Merkezi	Servergazi Mahallesi, Yusuf Batur Caddesi, Cevizli Sk. No:11, Merkezefendi	2904753	3776454	33	9
+İnciajansreklam Matbaa, Tabela, Promosyon Ve Tanıtım	Topkapı, Zeytinburnu	2882760	4099997		9
+Citypet Veteriner Tanı ve Tedavi Merkezi	Hallaç Hüseyin Sk. No:1 D:1, Bakırköy	2887437	4097927	33	9
+Can Can Tantuni ve Künefe Salonu	Uluhan Sk. No 2 D:B, Bayrampaşa	2890840	4104134	1	9
+33 Suat Usta Mersin Tantuni	Eşref Efendi Sk. No:1 D:a, Şişli	2898669	4105142	3	9
+Osman Yaşar Tanaçan Fotoğraf Müzesi	Kemal Zeytinoğlu Cd. No:6, Odunpazarı	3052479	3976255	21	9
+Vetarya Veteriner Tanı ve Tedavi Merkezi	Batıbirlik Park Evleri Sitesi, Park Cd. No:19/A D:4, Çankaya	3267329	3986224	33	9
+Tann Hair Art Studio Kuaför	Turan Güneş Blv. No:75/A, Çankaya	3285703	3986425	33	9
+Sumak Mersin Tantuni Burger Kofte	Hamamönü Sk. No:3/B, Altındağ	3286527	3993337	1	9
+Pets Ataşehir Veteriner Tanı Merkezi	Elmalı Sk. No:10, Ataşehir	2911081	4098706	33	9
+Özel Sancaktepe İnci Taneleri Anaokulu	Tokat Sk. No:22 D:1, Sancaktepe	2922534	4099611	10	9
+Şehit İmam Tan Ortaokulu-ŞİTO	SUGÖZÜ KÖYÜ BESNİ, Eskiköy	3778910	3766790	10	9
+Özel Tandoğan Ağız ve Diş Sağlığı Polikliniği	No:, Mithatpaşa Cd. No:49, Kartepe	3002286	4075255	6	9
+Tango MED Dans Sanat ve Spor Merkezi	1205 Sk, Kayapınar	4015079	3792072	21	4
+İSMET TAN Yüksek öğrenim Kız öğrenci Yurdu	Hasanpaşa Sokak 25, Çanakkale	2641287	4015820	4	9
+Salih Usta Tantuni Biftek Salonu Babil Şubesi	33153. Sk. No:49, Mezitli	3454426	3675448	1	4
+Cavdırlı Deli Kasap'ın Yeri Tandır Kebap Salonu	Termessos Bulvarı 102, Döşemealtı	3059416	3696518	1	9
+Bolbi Kumru Ayvalik Tantuni Kumrucu Sami Karapurcek	381. Cadde 14A, Altındağ	3296429	3996352	3	9
+Konyalılar Etli Ekmek Fırın Kebap Tandır Salonları	Şemsettin Günaltay Caddesi 150G, Kadıköy	2908480	4096971	1	9
+Mediha Turhan Tansel Egitim Uygulama Okulu and Is Egitim Merkezi	Şemsettin Günaltay Caddesi & Kaptan Arif Sokak No:57, Kadıköy	2908335	4096965	10	9
+Tantuni	Ahmet Cemal Mağden Cd. No:21, Altınordu	3790301	4097937	1	9
+Tanova	Balıkesir erdek ocaklar mah. zübeyde hanım cad, maymun dere mevki	2773082	4045472	1	9
+As Tantuni	Şehit Murat Üçöz Cad 68/B, Etimesgut	3261121	3994936	1	9
+Tanyeri Emlak	Setbaşı Sk. No:39/A, Çanakkale	2640644	4014484		9
+Polen Tantuni	2, Mevlana Blv, Yenimahalle	3283038	3995012	1	9
+Taner Otel	232. Sk. No:4, Fethiye	2912360	3655008	4	4
+Turnip Tantuni	Dispanser Cd. no:11/B, Fethiye	2911372	3662390	3	9
+As Tantuni Alanya	Bostancıpınarı Cd. No:3/A, Alanya	3199737	3654200	1	9
+MBR Tantuni	Atatürk Blv No:64, Silifke	3393402	3638028	1	9
+Göksel Tantuni	Hoca Ahmet Yesevi Cd. No:1A, Erdemli	3437087	3664821	1	9
+Göksel Tantuni	Yeni Bağlar Mahallesi, Yılmaz Büyükerşen Blv Maliyeciler Sitesi D:158, Tepebaşı	3050702	3978878	1	9
+Lider Tantuni	Bülent Angın Blv. 130 A, Çukurova	3531343	3703100	3	9
+Osman Tantuni	Mersin - Silifke Yolu, Mezitli	3451506	3673433	1	9
+Dilek Tantuni	Şahin Lokantası, Hacı Yahya Sokak 8, Çanakkale	3459296	3679218	1	9
+Melek Tantuni	1. Cadde 46C, Yenişehir	3460199	3679081	1	9
+Ismail Tantuni	Kiremithane mahallesi Doktor Cemalettin Tanri Sokak Eraslan apartmani, Akdeniz	3462209	3679446	1	9
+Yaprak Tantuni	YAPRAK TANTUNİ, Şehit Cem Ersever Cd. Lalegül Çarşısı NO: 2/31, Yenimahalle	3279263	3995720	1	9
+Mert Tantuni	Halk Pazarı Karşısı, Muhlis Akarsu Cd, Tunceli	3953260	3907139	3	9
+Shogun Tantuni	1902. Sk. 8/A, Yenişehir	3459439	3678402	1	4
+Ozkan Tantuni	1. Cd. No:139/A, Yenişehir	3458773	3678363	1	4
+Mehmetsef Tantuni	Aydınlıkevler Mahallesi GMK Bulvarı MelitaPark 4 Sitesi 416/A, Yenişehir	3458339	3677970	1	9
+Asrın Tantunisi	Behiye, Nevit Kodallı Cd. Gür Apt No:27/D, Yenişehir	3457083	3677841	1	9
+BaCanaklar TantuNi	160. Cd. No:66, Akdeniz	3463997	3681662	1	4
+Tandir Firin	Tunay Sk, Darıca	2937305	4078731	33	9
+Berk Tantunı	170. Sk. 2 B, Bornova	2721296	3846099	1	4
+Tantuni Time	Şükran Kurdakul Sk. No: 14 / A, Karşıyaka	2711722	3845648	1	9
+Tansay Restoran	Foça	2684034	3874170	1	4
+Ayla Tantuni	Kıbrıs Şehitleri Cd. No: 91/A, Konak	2714322	3843733	1	9
+Ayla Tantuni	161. Sk. No:16 D:h, Bornova	2721395	3846034	1	4
+Tanrıverdi Lokantası	Atatürk-1. Bulvar 29, Menteşe	2835798	3721006	1	9
+Cici Tantuni	Sıtkı Koçman Cd No:53, Menteşe	2837894	3717062	3	9
+Tango Pansiyon	Köyceğiz	2868363	3695885	4	4
+Tan Davet	Albayrak Cd. No:62, Osmangazi	2897883	4025389		9
+Pozcu Tantuni	Kurtuluş Cd. No:205, Şişli	2897886	4104585	3	9
+Tanman Restaurant	Denizli-Antalya Karayolu, Acıpayam	2941248	3738750	1	9
+Asır Tantuni	Org. İzzettin Aksalur Cd. no:98, Beşiktaş	2901666	4109420	1	9
+Tandırcı Kardesler	Çıtır Ekmek Bayramyeri, Sarayköy Caddesi 11, Merkezefendi	2908343	3778518	3	9
+Zafer Tantuni	Zindankale Sk. No:2/B, Selçuklu	3248653	3787074	1	9
+Kule Tantuni	Gürağaç Sk. No:24, Selçuklu	3249339	3788737	1	9
+Tango Eskisehir	Bayrak Sk. Demir İş Merkezi No:6/2, Tepebaşı	3051536	3977866		9
+Besler tantuni	Güllük mh 65, D:f, Tepebaşı	3051898	3978557	1	9
+Tanrıseven DTM	Obalar Caddesi 38A, Seyhan	3532305	3698359	33	9
+Korykos Tantuni	Mebusevleri, Dögol Cd. 25-A, Çankaya	3283317	3993381	1	9
+Sarp Tantuni	İsmetpaşa Caddesi 46B, Pendik	2923367	4087642	3	9
+Remax Tan	Yalı Mahallesi, Yalı Mah.Turgut Paşa Cad. Alkan Plaza No:81 Kat :1, Kartal	2922426	4089700		9
+Tansan Kazan	Yzb. Mustafa Ertuğrul Cd. No:83, Etimesgut	3266159	3997035		9
+Tanta Emlak	Demet Sokak 7, Başiskele	2992712	4071182	33	9
+Bolu Tansel	Organize Sanayi Bölgesi, Bolu	3171224	4073555		9
+Mersini Tantuni	Hürriyet Cd. No:61, İzmit	2992463	4076301	3	9
+İkilim Tantuni	Şht. Ergün Köncü Sk. No:11, İzmit	2996875	4076854	1	9
+Tango Stüdyo	İsmet İnönü Caddesi 65, 19 Mayıs	3624817	4134401		9
+İkizler tandır	Kazımpaşa Cd. No:5, İlkadım	3633402	4129131	1	9
+Çağla Tantuni	Hoca Ahmet Yesevi Cd. No:18, Sivas	3701574	3974707	3	9
+Tan Tan Cafe	No:, Mehmet Akif Ersoy Cd. No:18, Çanakkale	2641046	4015195	2	9
+33 Mersin Tantuni	Bariş Sk, Nilüfer	2884411	4022779	1	9
+Harbiye Tantuni Kunefe	75. Yıl Cd. No:36, Kepez	3065079	3690481	3	9
+Tanrise City House	Baha Şıkman Cd. No:101, Fethiye	2913205	3661942	4	9
+Tangerine Beach Club	Sahil Caddesi 86, Kemer	3058595	3658214		9
+Olympos Tanrılar Kulübü	Hamballar mevkii olympos kumluca	3043542	3637123	4	9
+Tanidik Sigorta Acenteliği	Portakal Çiçeği Bulvarı 36, Muratpaşa	3072629	3687337		9
+Alanya Tadım Tantuni	19, Şevket Tokuş Cd, Alanya	3200274	3654703	1	9
+Rüzgar Tantuni Susanoğlu	Silifke Cd	3407958	3641215	1	9
+Öztat Kebap Tantuni	Kadıpaşa Mahallesi, ptt sk, Postane Arkası 2 a, Alanya	3199596	3654390	1	9
+Memoş Tantuni Erdemli	Akdeniz mah, Alparslan Türkeş Blv. No:2 Blok Apt. 190f, Erdemli	3430648	3660326	1	9
+Alanya Tandlæge Klinik	Fabrika Caddesi 11/1B, Alanya	3204719	3654130	6	9
+Flash Tantuni Mersin	16. Cadde No:47, Yenişehir	3459766	3678924	1	9
+Mersin Yaprak Tantuni	Cemalpaşa Caddesi 1, Esenyurt	2867204	4105536	1	9
+Elit Tantuni Mersin	Kuvayi Milliye Cd. no:213/A, Toroslar	3461826	3681360	1	9
+Elit 33 Tantuni	İstemihan Talay Cd. No:143, Yenişehir	3455838	3678326	1	9
+Vip Mersin Tantuni	Kumköy Cd, Manavgat	3135636	3680651	1	9
+Tanju Okan Parkı	257. Sk, Karabağlar	2710674	3839991	20	4
+Tanı Koleji İlkokulu	8759. Sk. No:67, Çiğli	2705050	3849655	10	4
+Özel Tanı Koleji	Anadolu Cd. No:1176, Çiğli	2704317	3851557	10	9
+Mersin 33 Tantuni	Atatürk Bl. No:88 D:B, Atakum	3624856	4134558	3	9
+Mersin 33 Tantuni	Lise Cd. No:14/C, İlkadım	3633996	4128386	1	9
+Feyzi Usta Tantuni	Yunusemre	2730684	3867685	1	4
+Göksel Tantuni Bodrum	Cumhuriyet Mh. Kıbrıs Şehitleri Cd. M No:216, Bodrum	2740958	3704111	1	9
+Mehmet Taniş damatlık	Çarşı Blv. No:17/A, Şehzadeler	2743278	3861226	33	9
+N-FeSs Tantuni	Gökçen Efe Caddesi 1, Tire	2769881	3821728	1	9
+Degerlioglu Kuyu Tandir	Kıbrıs Cd. No:32, 09800, Nazilli	2832667	3791562	1	9
+Tane Antika Evi	Hisarönü, 871. Sk. kızlarağası hanı No:19 Üst Kat 111, Konak	2713283	3842120	33	9
+Tan Özlüce Okulları	Yüzüncüyıl Mahallesi Batıkent Metro İstasyonu Karşısı, Nilüfer	2889374	4022138	10	9
+Dört Mevsim Tantuni	3. Dumlupınar Cd. No: 14/B, Osmangazi	2898723	4024845	3	9
+Tan Beauty Academy	General Şükrü Kanatlı Caddesi 26, Bakırköy	2887572	4098245	10	9
+Enes Mersin Tantuni	759. Sk. 3/A, Gaziosmanpaşa	2890331	4107311	3	4
+Çıksalın Tandır Evi	12/1A, Şan Sk, Beyoğlu	2895019	4104853	17	9
+Tanrı Över Cami	Kağıthane	2898336	4108617	8	4
+Tanzer Cam Film	Maslak Mahallesi, 2.Kisim, 1. Sk, Atatürk Oto Sanayi Sitesi No:2-3, Sarıyer	2901860	4111289		9
+Oktay Tandır Evi	Yaka Cd. No:104/A, Meram	3244189	3787080	33	9
+Tandır But Yaşamkent	3120. Sk. No:6, Çankaya	3265396	3987061	1	4
+RP Taner Gümüş	Perşembe Pazarı Girişi Eski Belediye Yanı, Saat Kulesi Karşısı, Niğde	3467873	3796825	10	9
+Erkut Usta Tantuni	mustafapaşa kasabası Ürgüp	3489685	3858321	1	9
+Flat Dijital Tanıtım	Işık Sk. Arma Plaza No:22/1, Melikgazi	3548087	3871966		9
+Bağdat Pöç & Tandır	Vatan Caddesi 34B, Melikgazi	3548748	3871792	1	9
+Tandoğan Sürücü Kursu	Dögol Cd. No:27, Çankaya	3283313	3993383	10	9
+Suat Usta Tantuni	Gebze	2944271	4079600	1	4
+Veli Usta Tantuni	Şemsettin Günaltay Cd. No:57/A, Kadıköy	2909075	4096243	1	9
+Kardelen Mersin Tantuni	Şht. Burak Kurtuluş Cd. NO142/A, Ümraniye	2912627	4099960	1	9
+Mediha Tansel İlkokulu	Ihlamurkuyu İstiklal Cad, Karakol Sk. No:2, Ümraniye	2913833	4101812	10	9
+İlhan tan tesisleri	Eskişehir yolu üzeri, Geyve	3027531	4052103	1	9
+Bahar Reklam Tanitim	70. Sk. No: 76, Tekkeköy	3642726	4123623		4
+Ata Pöç Tandır	4050. Sk. 13/A, Tokat	3654784	4033455	1	4
+Tandır Köyü - Tenûr	Tandır,Turkey	3651743	3695288		9
+Tandırcı Celal Usta	Medrese Aralığı Sokak 9, Bafra	3590320	4156733	1	9
+Kuafor Taner Canata	Yaşar Kemal Cd Laleli Apt. No:4, Yenişehir	4021924	3791956	33	9
+Tancan Madeni Yağ	3 Nolu Sokak Oto Sanayi Sitesi No: 28, Giresun	3842754	4090994	27	9
+Antalyaform Basim ve Tanitim Hizmetleri	42. Sk. Yusuf Çıragöz İş Mrk No: 6/1, Muratpaşa	3070010	3688978		9
+Silifke Tantuni Sef Tantuni	65. Sk. No:61 8/C, Silifke	3393004	3637965	1	4
+Yasin Usta Tantuni MEZİTLİ	Vatan Cd. No:16 D:B, Mezitli	3451835	3674616	1	9
+Göksel Tantuni Pozcu Mersin	Göksel Tantuni, 1. Cd. No:23/A, Yenişehir	3458804	3678374	1	9
+Ahmet Taner Kışlalı Gym	Gazi Atatürk Blv. Ahmet Taner Kışlalı Spor Salonu No:16, Gaziemir	2713930	3831475	24	9
+Özel Gül Tanem Anaokulu	199/9. Sk. No:1, Buca	2718069	3837312	10	4
+Melisa Reklamcılık ve Tanıtım Hizmetleri	Fidan Sk. No:8, Tire	2773537	3808942		9
+Vakur Reklam ve Tanıtım Atölyesi	4271. Sk. No: 14/ A, Karabağlar	2713556	3836757		4
+33 Mersin Yaprak Tantuni	Hükümet Cd. No:77, Süleymanpaşa	2751205	4097804	1	9
+Mersin Tantuni Can Usta	Marmara Cd. no:18/b, Avcılar	2872206	4098073	1	9
+Sinan Tanrıverdi Eğitim Kurumları	Sinan Tanrıverdi Eğitim Kurumları, Yeşilvadi Cd. Terasium yanı, Başakşehir	2880304	4110820	10	9
+Prof. Dr. Serhan Tanju	Davutpaşa Cd, Zeytinburnu	2891689	4102405	6	9
+PETS Veteriner Tanı Merkezi	Rüştiye Sk. No:4, Kadıköy	2903967	4098308	33	9
+Genklinik Genetik Tanı Merkezi	Halaskargazi Cd. Menekşe Apartmanı D:115/2, Şişli	2898693	4105438	6	9
+HB Reklamcılık Tanıtım ve Organizasyon San. Tic. Ltd.	251. Sk. No: 8/A, Gaziosmanpaşa	2890114	4106416		4
+Academia Del Tango İstanbul	Naci Kasım Sokak 1, Şişli	2900073	4106697		9
+Erol Tank Lotus Coiffeur	Lotus World, Ambarlıdere Sk. no:6 iç kapı no:6, Beşiktaş	2902437	4105885	33	9
+Has Tandir Kuzu Kokorec	Aziz Mahmut Hudai Cd. No:75/B, Meram	3245190	3787374	3	9
+Tancanstore Kitap Kırtasiye Oyuncak	Yayla Mahallesi 118. Cadde meydan avm 1. Kat Gift Shop, Isparta	3055541	3776110	33	9
+İbrahim TANOĞLU Erkek Kuaförü	Gülvatan Sk, Selçuklu	3249372	3795712	33	9
+Mersin Seç Tantuni Kebap	Saruhan Selçuklu Cad. No:40/3A Türkoğlu Apt. Altı, Niğde	3467348	3796606	1	9
+MersİN Tantunİ Mustafa Usta	Cevat Yurdakul Cad. 39/A, Seyhan	3532461	3700358	1	9
+Dogan Reklam Tanitim Matbaa	Elif Sk. No:7/20 D:22, Altındağ	3284203	3994807		9
+Turhan Mediha Tansel İlkokulu	Suadiye Camii Sk. No:33, Kadıköy	2908162	4096382	10	9
+Yöre Tandır ve Desti Kebabı	Güzeller Organize Sanayi Bölgesi Bıg center Bp petrol içi, Atatürk, Gebze	2943424	4084121	1	9
+Chery Plaza Tanoto İstanbul	Ahmet Tevfik İleri Cd No:12, Ümraniye	2911565	4102880	33	9
+Aktaslar Et Tanzim Ve Kasap	Fatih Cd. No: 61, Çayırova	2937125	4082074	33	9
+İkiyaka Mimarlık Reklam Tanıtım	Kızılçam Sk. no:6/b, Kartal	2920113	4091618		9
+ABOOOV Kebap Taner Usta	Eşref Bitlis Blv. No:20, Sultanbeyli	2930057	4094130	1	9
+Tanju Çolak Spor Tesisleri	1819. Cd. No:2, Keçiören	3281502	4000078	24	4
+YD Mersin Tantuni 06	355. Sk. No:42, Yenimahalle	3277222	3997016	3	4
+Kilis Nar Taneleri Anaokulu	Çukur Sk. No:16, Kilis	3714036	3671422	10	9
+33 Mersin Tantuni Trabzon	Belediye Cd. No:21, Ortahisar	3973146	4100488	1	9
+Salih Usta Tantuni Biftek Salonu	Dumlupınar Cd, Yenişehir	3458765	3678184	1	9
+Nar Taneleri Engelsiz Yaşam Evi	Mithatpaşa Cd. Atatürk Kültür Merkezi 447/D zemin kat, Narlıdere	2699553	3839613	10	9
+Manisayi Mesiri Tanitma ve Turizm Dernegi	İbrahim Gökçen Blv. No:15, Şehzadeler	2742748	3861300		9
+Ozel Tanı Osgb Danışmanlığı ve Ticaret	No:, Merkez Cami Sk, Avcılar	2872090	4098136		9
+Nevbahar Kemer Konakları Tanıtım Ofisi	Abdulhamit Han Caddesi 144, Eyüpsultan	2891231	4115982		9
+Frig Çevre ve Medeniyet Tanıtım Merkezi	Eskişehir Karayolu Bulvarı 31, Kütahya	3014775	3960616		9
+Vetankapol Veteriner Tanı ve Tedavi Merkezi	Eski Bağlar Cd. No:13B D:1, Etimesgut	3263837	3989610	33	9
+Pratikev Tanriver Grup Yapi Market	Çavuşoğlu Oto Sanayi Sitesi No:2 D:4, Nevşehir	3469832	3861432	33	9
+Tanoba Kamyon Tır Parkı Şubesi	Ankara Yolu 10 Nolu Nakliyeciler Sitesi Mescid Altı Sosyal Tesisleri, Yıldırım	2917162	4019650		9
+Yerim Tantuni ve Kebap Dürüm Evi	Malazgirt Cd. No:29/B, Pendik	2926768	4088676	1	9
+Ufuk Matbaa Reklam Tanıtım Hizmetleri	Dinçer İş Merkezi, Zübeyde Hanım Cd. No:26, Gebze	2943361	4079917		9
+Metin Usta 33 Mersin Tantuni	Şerifali Cd. No:24, Ataşehir	2911780	4098319	3	9
+Mutlak Reklam Tanıtım ve Web Hizmetleri	Şht. Selim Çelikel Sk. No:8/A, Çankırı	3362600	4059999		9
+Matoğlu Reklam ve Organizasyon - TANER MAT	İstanbul Cd. No: 61, Akçakoca	3111970	4108790		9
+Studio Q Tanitim Tasarim Hizmetleri	45. Sk. No:9/A, Atakum	3626418	4133831		4
+Zekeriya Tanrıverdi İmam Hatip Ortaokulu	Kadir Paşa Blv. No:1A, Onikişubat	3690319	3758780	10	9
+Hatice Tanriverdi Sosyal Hizmet Merkezi	Fevzi, Dulkadiroğlu	3692697	3758765		9
+Yucem Tanitim Dijital Matbaa Promosyon	Atatürk Blv. 240/B, Altınordu	3788911	4098142		9
+Gaziantepli hakim usta tantuni & kebap salonu	Şht. Fatih Soydan Cd. No:32, Mezitli	3452199	3673986	1	9
+Tanriverdi Kup3 Corba Dünyasi Doner and Kebab	Sıla İş Merkezi, Muslihittin, Atatürk Blv. 31/B, 48000 Muğla Merkez, Menteşe	2835711	3721062	1	9

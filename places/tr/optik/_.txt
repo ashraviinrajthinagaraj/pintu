@@ -1,0 +1,401 @@
+#2_27_38 2_31_40 2_26_40 2_26_38 2_37_37 2_30_39 2_29_40 2_30_36 2_32_41 2_27_37 2_33_36 2_34_36 2_28_40 2_27_40 2_28_41 2_29_41 2_29_38 2_32_37 2_32_39 2_37_40 2_34_38 2_36_37 2_28_38 2_27_41 2_35_37 2_35_36 2_31_36 2_27_39 2_28_37 2_29_39 2_30_40 2_37_38 2_29_37 2_30_37 2_30_38 2_36_41 2_38_37 2_41_39 2_26_39 2_26_41 2_35_38 2_34_40 2_36_36 2_31_41 2_39_38 2_29_36 2_38_40 2_37_41 2_33_39 2_40_37 2_39_40 2_36_39 2_38_38 2_41_37 2_33_41 2_36_40 2_43_38 2_32_40 2_28_36 2_33_40 2_32_36 2_40_41 2_36_38 2_31_38 2_34_41 2_35_41 2_33_37 2_43_40 2_35_42 2_39_39 2_31_39 2_27_36 2_34_37 2_37_36 2_43_39 2_34_39 2_37_39 2_41_38 2_35_40 2_40_36 2_40_40 2_39_41 2_31_37 2_44_39 2_30_41 2_40_38 2_35_39 2_28_39 2_32_38 2_41_41 2_39_37 2_33_38 2_38_36 2_38_41 2_42_37 2_44_37
+Berk Optik	Talatpaşa Blv 35/A, Konak	2714294	3843489	33	9
+Elit Optik	Hastane Cd. No:35 D:B, Selçuklu	3248917	3787746	33	9
+Elit Optik	Yukarı Çarşı Cd. No:8 D:B, Bartın	3233661	4163458	33	9
+Zer Optik	Demircioğlu Cd. No:9/1, Çanakkale	2640616	4014759	33	9
+Atalar Optik	Demircioğlu Cd. No: 28, Çanakkale	2640685	4014708	33	9
+Güneş Optik	Uyanık Sk. 9/A, Çanakkale	2640624	4014713	33	9
+Zirve Optik	Aynalı Çeşme Sk. 33 A, Çanakkale	2640658	4014650	33	9
+Faruk OptİK	Hacıoğlu Sk. 56 B, Çanakkale	2640632	4014622	33	9
+Erdem Optik	Bankalar Cd. 15/A, Aksaray	3402769	3837156	33	9
+Merve Optik	Akasya Sk. No:4, Bakırköy	2879556	4098736	33	9
+Yılmaz Optik Official	Tekelioğlu Cd. No:55, Muratpaşa	3075705	3685254	33	9
+Optizen Optik	Yıldırım Beyazıt Cd. No:89, Kepez	3069429	3691729	33	9
+Gozhan Optik	Güllük Cd. 73/B, Muratpaşa	3069479	3689057	33	9
+Çarşı Optik	İnönü Cd, Büyükçekmece	2858080	4102145	33	9
+Optix Optik	Nisbetiye Cd No:116/D, Beşiktaş	2903658	4108166	33	9
+Göz optik	Ali Çetinkaya Cd. Kaya Apartmanı No:160/D, Muratpaşa	3072582	3688702	33	9
+Yes Optik	Oral Cd No: 23/C, Alanya	3198737	3654976	33	9
+Zebra Optik	Oral Cd No:10/A, Alanya	3198685	3654871	33	9
+Mavi Optik	Hacıhamdioğlu Cd. No:3/B, Alanya	3198722	3654459	33	9
+Tanisdil Optik	Liman Cd, Manavgat	3138641	3676612	33	9
+Optimall Optik	Y. Hisar mahallesi hastane caddesi kopmaz iş merkezi no:17 z:3, Manavgat	3144156	3678853	33	9
+Nil Optik	Önder Cd. No:9, Gaziemir	2712724	3832149	33	9
+Gaziemir Optik	Önder Cd. No:111/1-A, Gaziemir	2713774	3832573	33	9
+Duygu Optik	Menderes Blv. No:13/C, Edremit	2702029	3959192	33	9
+Tayfun Optik	İsmet İnönü Cd. No:8/D, Kağıthane	2900421	4108390	33	9
+Azram Optik	846. Sk. NO:24/D, Konak	2712995	3841735	33	4
+Ersun Optik	Milli Kuvvetler Cd. No:44/A, Karesi	2788331	3964769	33	9
+Model Optik	Dr. Gündüz Çelebioğlu Cd. 85-a, Altınordu	3788969	4097073	33	9
+Serhat Optik	Hastane Caddesi No:76/A, Kocasinan	3548041	3872585	33	9
+Gülsu Optik	Mektep Sk. No:30 D:B, Küçükçekmece	2879887	4100846	33	9
+Mare Optik	Vezir Cd. 47/A, Fatih	2893147	4101017	33	9
+Tam Optik	Fevzipaşa Cd. No:247 D:B, Fatih	2894024	4102543	33	9
+Poyraz Optik	506. Sk. No:5, Merkezefendi	2908151	3778262	33	4
+Asude Optik	Ahmet Hilmi Nalçacı Cd. No:45 D:B, Selçuklu	3249104	3788420	33	9
+İsmail Optik	Atatürk Bulvarı, Sanayi Cd. Ulus İşhanı C Blok No:1, Altındağ	3285452	3994109	33	9
+Yalvaç Optik	Taşpazar Mahallesi, Ebulfeyz Elçibey Cd. B No:38, Aksaray	3401937	3836898	33	9
+Mamak Optik	Çimen Sokak 44B, Kocasinan	3547917	3872627	33	9
+Optisyen Optik	Atatürk Cd. No:54, Kadıköy	2908565	4098123	33	9
+KOZ OPTİK	Kozyatağı Sokak 19, Kadıköy	2909285	4097604		9
+Ruyet Optik	Korkut Sk. NO:13, Kadıköy	2910021	4096632	33	9
+Cadde Optik Çanakkale	Demircioğlu Cd. No:26/A, Çanakkale	2640671	4014719	33	9
+Bella Vista Optik	1913. Sk. No:3/1, Yenişehir	3459051	3678241	33	4
+Cengiz Optik & Saat	İstiklal Cd. 80/A, Aliağa	2697111	3880002	33	9
+Nazilli Uğur Optik	Yeni Mahalle Devlet Karayolu Üzeri No: 24/A Referans Hastanesi Karşısı, Nazilli	2831806	3790908	33	9
+Yeni Ada Optik	Dörtçelik Çocuk Hastanesi Yanı, 155. Sk. No:9 -A D:B, Nilüfer	2891867	4021834	33	9
+Dünyagöz Optik Çorlu	Umurbey Sk. Gümüş Apt No:2/1, Çorlu	2781647	4115632	6	9
+Yeni Aydın Optik	elizin pastanesi karşısında, Tunalı Hilmi Cd. No:78/B, Çankaya	3286109	3990680	33	9
+Göz Lüks Optik	Turgut Özal Cd. No:143/A, Çekmeköy	2922910	4103144	33	9
+Yeni Uzman Optik	Saray Cd. No:101 D:2A, Çekmeköy	2923555	4103533	33	9
+Berrak Optik Sakarya	Muhsin Yazıcıoğlu Blv. No:51/B, Serdivan	3037249	4076566	33	9
+Kocaman Optik Ve Lens	büyük Hüseyinbey mah. atatürk -kışla cad, Malatya, Uçar Sk. hayat, Battalgazi	3832230	3834924	33	9
+Meltem Mert Eczane- Optik	Meltem Blv. Pk:07030, Muratpaşa	3066856	3689274	7	9
+Giz Optik - 500 Evler	Eski Edirne Asf. No:134-136/A, Gaziosmanpaşa	2889932	4106593	33	9
+Optikalp	Şirinyalı Mah. Koçyiğit Apt. 116/A, İsmet Gökşen Cd, Muratpaşa	3074372	3685827	33	9
+Atasun Optik	Burda AVM, Atatürk Cd. No:207 17, Çanakkale	2641026	4012451	33	9
+Atasun Optik	Antalya AVM, Fabrikalar Mah. Fikri Erten Cad. No:2 ÖzdilekPark, Kepez	3067775	3691011	33	9
+Atasun Optik	Forum Mersin MALL, 1. Cd. No:120-133, Yenişehir	3458845	3678460	33	9
+Atasun Optik	İsmet İnönü Cad No:14/A, Kuşadası	2726091	3786187	33	9
+Atasun Optik	Kıbrıs Şehitleri Cd. No:54, Konak	2714316	3843692	33	9
+Atasun Optik	Laleli Mah. Ali Rıza Efendi Cad. No:48 Forum, AVM, Yunusemre	2740047	3861666	33	9
+Atasun Optik	Saraçoğlu Cd. No:25/1, Ödemiş	2797557	3823057	33	9
+Atasun Optik	Carousel AVM.Halit Ziya Uşaklıgil Caddesi. Zemin Kat No:242, Bakırköy	2887354	4097812	33	9
+Atasun Optik	Tekira AVM, Hükümet Cd. No:304, Süleymanpaşa	2750368	4097845	33	9
+Atasun Optik	İstanbul Cd. No:33/A, Beylikdüzü	2865907	4100951	33	9
+Atasun Optik	Akbatı AVM, 1655. Sk No:6, Esenyurt	2866849	4105656	33	9
+Atasun Optik	İstiklal Cd. No:134-B, Beyoğlu	2897623	4103225	33	9
+Atasun Optik	Pınar Mah. Katar Cad, İstinye Park AVM No:73, Sarıyer	2903252	4110962	33	9
+Atasun Optik	İsmet Paşa Cd. No:61/A, Uşak	2940575	3867493	33	9
+Atasun Optik	Bedir Mahallesi Ataseven Cd. No:2 Mağaza No: Z48 42300, Selçuklu	3249539	3790528	33	9
+Atasun Optik	İsmet İnönü 1 Cd. No:31/A, Tepebaşı	3051670	3977765	33	9
+Atasun Optik	Ankaralılar Cd. Gordion AVM No:2/A, Çankaya	3269143	3989997	33	9
+Atasun Optik	Acity AVM, F.S.M. Bulvarı İstanbul Yolu, Yenimahalle	3276252	3994625	33	9
+Atasun Optik	İzmir-1 Cd. No:10, Çankaya	3285263	3992409	33	9
+Atasun Optik	Kaynarca Mah. E-5 Karayolu Elka Sok, Neomarin AVM No:33, Pendik	2927353	4086469	33	9
+Atasun Optik	Palladium AVM, Halk Cd. No:8, Ataşehir	2909989	4098582	33	9
+Atasun Optik	Şarkiye Mah. Kazım Karabekir Cad. No:46 Novada, AVM, Altınordu	3788239	4098426	33	9
+Emre Optik	Ulusal Egemenlik Cd. No:10, Marmaris	2827094	3685453	33	9
+Elit Optik	Uzun Çarşı Sk. No:72, Nazilli	2832658	3791725	33	9
+Gören Optik	Tunus Cd Atayurt Pasaji D:10/3, Çankaya	3285544	3991224	33	9
+Marmara Optik	Gülsor İş Merkezi, Aziz Sk. D:19, Silivri	2824873	4107391	33	9
+Sezer Optik	Havuzlar Sokağı No:2/D, Maltepe	2913008	4092480	33	9
+Güneş Optik	Güneş Optik, Hükümet Cd. No:56/A, Süleymanpaşa	2751188	4097814	33	9
+Turkuaz Optik	Hacımimi Mah Kemeraltı Cad, Kanaryalı Sok. 3/A, Beyoğlu	2897879	4102581		9
+Optik 17	Ismetpaşa Paşa mahallesi Asafpaşa cd 45 Çanakkale Ismetpaşa mh	2640725	4014595	33	9
+Gözlüx Optik	Barbaros Caddesi 3/1, Edremit	2674478	3956677	33	9
+Erdem Optik	Atatürk Cd. 3/B, Muratpaşa	3070795	3688693	33	9
+Mutlu Optik	Sivas Blv. 24/1, Melikgazi	3549646	3872311	33	9
+Saatcioglu Optik	Uğur Mumcu Cd No:14, Keşan	2663033	4085387	33	9
+Çınar Optik	Hastane Caddesi (112. Cd No:23, Isparta	3055320	3776196	33	9
+Efe Optik	Candan Tarhan Blv, Kuşadası	2725636	3784813	33	9
+Efe Optik	Milli Kuvvetler Cd. 22 A, Karesi	2788192	3964774	33	9
+Genç Optik	Cemal Gürsel Cd. No: 75/1-A, Karşıyaka	2709806	3845716	33	9
+Gözde Optik	Atatürk Cad. No:74/A, Dalaman	2880498	3676596	33	9
+ADA OPTİK	48300, Gaffar Okkan Cd. 10/c, Fethiye	2911536	3662448	33	9
+Opal Optik	Meclis-i Mebusan Caddesi 8/7, Beyoğlu	2898373	4102639		9
+Fethiye Optik	500. Sk. 7/A, Fethiye	2911453	3662336	33	4
+Yılmaz Optik Official	Hasan Subaşı Cd. 24/B, Muratpaşa	3070252	3689046	33	9
+Seydikemer Optik	Atatürk Cd. 11/1, Seydikemer	2936293	3664800	33	9
+Gül Optik	Altınordu	3789355	4098037	33	4
+Beyaz Optik	Fevzi Çakmak Mh. Dr. Zeki Acar Cd, Sevda Sk. No: 2/A, Darıca	2940482	4077200	33	9
+Guven Optik	Mustafa Kemal Cd. 75/A, Bornova	2721025	3846286	33	9
+Saygın Optik	Kültür Mahallesi, Plevne Blv. 26 D, Konak	2714108	3843196	33	9
+Yıldız Optik	Zafer Mahallesi Ortaç sokak, Ödemiş	2798869	3823175		9
+Yıldız Optik	Zafer Mahallesi Ortaç sokak, Ödemiş	2797355	3822800		9
+Yildiz Optik	Fatih Sokağı No:15, Avcılar	2872283	4098007	33	9
+Özge Optik	Devlet Hst. Sk. No:24, İzmit	2993762	4076691	33	9
+İmaj optik	Sokullu Cd. No:16, Muratpaşa	3069379	3689895		9
+Dokuma Optik	Zafer Mah. Mithatpaşa Caddesi. Zümrüt Apt. No:68/C Kepez Antalya	3068769	3691390	33	9
+Likya Optik	Yıldırım Beyazıt Cd, Kepez	3069437	3691718	33	9
+Ata Optik	Saraçlar Çarşısı Sk no:18, Afyonkarahisar	3053845	3875503		9
+Ata Optik	Atatürk mahallesi Sağlık Sokak Başarım 32/3, Safranbolu	3268462	4125177	33	9
+Yilmaz Optik	Rize	4051532	4102605	33	4
+Eren Optik	15. Temmuz Şehitler Cd A/125D, Kepez	3072539	3693335	33	9
+MC Optik	Stad Cd. no:21/b, Alanya	3199049	3655518	33	9
+Moda Optik	Erataman Pasajı, Boyacılar Sk. no:3/A, Çorlu	2780482	4115932	33	9
+Çelik Optik	Damlataş Cd. 67-A, Alanya	3199041	3654359	33	9
+Kalay Optik	Atatürk Blv. Kemal Gülen Apt No:92/B, Alanya	3199007	3654609	33	9
+Gold Optik	Şevket Tokuş Cd, Alanya	3199770	3654716	33	9
+Çetin Optik	Kurbağalıdere Cd. No:39/A, Kadıköy	2903650	4099388	33	9
+Barcın Optik	Alkü Eğitim Araştırma Hastanesi Yanı, Fidanlık Cd. No 88/D, Alanya	3204106	3653962	33	9
+Güler Optik	Güler Eczanesi yanı, Fidanlık Cd. No:15, Alanya	3204202	3654093	33	9
+Doruk Optik	Hoca Ahmet Yesevi Caddesi 150A, Bağcılar	2883858	4103074	33	9
+Yasmin Optik	Menderes Blv. No:23, Alanya	3209767	3648961	33	9
+T&F Optik	Barbaros Cd. No:90 B, Alanya	3209696	3648735	33	9
+Esa Optik	Vizyon Göz Hst. Yanı, İstiklal Cd. No:165, Akdeniz	3461475	3679359	33	9
+serik optik	Prof. Dr. Yaşar Uçar Cd. no:39, Serik	3110527	3691512	33	9
+Kumköy Optik	Sahil Caddesi 75-1, Manavgat	3134813	3681060	33	9
+Nazar Optik	Ereğli	3143100	4127571	33	4
+Rhein Optik	Kumköy Cd. No:11, Manavgat	3135607	3680358	33	9
++ Plus Optik	3035. Sk. 36 A, Torbalı	2736162	3815290	33	4
+Eda Optik	Hastane Cd. no 63, Manavgat	3144022	3679229	33	9
+Eda Optik	Kemalettin Sami Paşa Cd. No: 97A, İnegöl	2950238	4008017	33	9
+Mazı Optik	Antalya Cd. Bina No: 63/Z01, Manavgat	3143735	3678652	33	9
+UluÇAy OptİK	İbrahim Sözen Cd. No:40 D:G, Manavgat	3145243	3678781	33	9
+Nil Optik	Yıldıztabya Alibeyköy Cd No:33, Gaziosmanpaşa	2892794	4106007	33	9
+Net Optik	Menderes Cd. 182/A, Buca	2715679	3839137	33	9
+Okyanus Optik	İnönü Cd. 306 C, Konak	2710563	3840160	33	9
+Bornova Optik	159. Sk. No: 38/A, Bornova	2721305	3846354	33	4
+diplomat optik	Milli Kütüphane Cd. No:12/A, Konak	2712933	3841741	33	9
+Adadünya Optik	Adnan Menderes Blv. no:29, Kuşadası	2726420	3785693	33	9
+Renk Optik	Dikkaldırım Cd. no:55/A, Osmangazi	2901258	4020388	33	9
+Renk Optik	Saltak Cd. No:39B, Merkezefendi	2908260	3778107	33	9
+Çağdas Optik	Sakarya Caddesi 56B, Sinop	3514607	4202596	33	9
+Arzu Optik	Şht. Barış Akay Cd. No:16/2, Bodrum	2740297	3704384	33	9
+Gözüm Optik	Selmani Pak Cd. No:59, Üsküdar	2901954	4102541	33	9
+Buca Optik	Gazeteci Yazar İsmail Sivri Blv No:5/b, Buca	2717591	3838140	33	9
+Vizyon Optik	Oval Çarşı, Osmanlı Cd. 14/15, Selçuklu	3252613	3800985		9
+Vizyon Optik	Balakgazi Cd 8/A, Elazığ	3922515	3867497	33	9
+Köseoğlu Optik	Barış Manço Cd. No:44 C, Torbalı	2728195	3824124	33	9
+Ozen Optik	Kunduracılar Cd. No:42/C, Ortahisar	3972940	4100613	33	9
+Mercan Optik	14. Cadde 10, Başakşehir	2879824	4109611	33	9
+Kaan Optik	Salah Birsel Sk. no:50/a, Karşıyaka	2711769	3845818	33	9
+Karadağ Optik	Şehitlik Cd. No:35B, Malkara	2690313	4089174	33	9
+Derin Optik	Dikmen Cd 290/A, Çankaya	3283640	3987726	33	9
+Elif Optik	Kuyumcuzade Blv. No:96/D, Düzce	3115084	4084087	33	9
+Elif Optik	Alpaslan Türkeş Blv. 26/D, Onikişubat	3689188	3758792	33	9
+Pelin Optik	Hacı Bekir Cd. No:6, Edremit	2702347	3958705	33	9
+Pelin Optik	Eski İtfaiye Cd. No:16/B, Bandırma	2797334	4035428	33	9
+Tugra Optik	Şht. Mustafa Kaya Cd No:8/B, Çan	2705157	4003053	33	9
+Dünyagöz Optik	Tebliğ Sk. No:4B/1, Selçuklu	3248461	3789895	33	9
+Atasay Optik	Abdi İpekçi Cd. No:193/C, Bornova	2720161	3843964	33	9
+Atasay Optik	Ortanca Cd. No:60, Pendik	2923488	4087826	33	9
+İDeal OptİK	mehmet özhaseki bulvarı 62/D, Melikgazi	3549458	3871526	33	9
+Baha Optik	Ferit İnal Caddesi 1, Beykoz	2909878	4109558		9
+Balaban Optik	İstiklal Cd. No:34, Biga	2724286	4022696	33	9
+Yuksel Optik	Üniversite Cd No:38 D:4, Isparta	3055272	3776182	33	9
+Barış Optik	Efeler	2784316	3784645	33	4
+Serdar Optik	Karanfil Sk. No:5 D:44, Çankaya	3285571	3992030	33	9
+Volkan Optik	2023. Sk. no:1/b, Efeler	2784445	3784275	33	4
+Oner Optik	Cumhuriyet Cd. No:8 D:A, Şehzadeler	2742994	3861449	33	9
+öner optik	Milli Egemenlik Cd. No:33/A, Beypazarı	3192011	4016661	33	9
+Erdogan Optik	Dr. Sadık Ahmet Caddesi 99, Şehzadeler	2743077	3861291	33	9
+Dost Optik	Kızılelma Caddesi 75C, Fatih	2893671	4100703	33	9
+Erol Optik	Sırakapılar Sırakapılar Mh.Saltak cad.Kuyumcu işhanı 27, D:c, Merkezefendi	2908254	3778182	33	9
+Su Optik	Nazilli	2832525	3791653	33	4
+Ogan Optik	Menteşe	2836918	3719255	33	4
+Okan Optik	4012. Sk. no:46/2, Karabağlar	2713141	3837650	33	4
+Hayat Optik	Denız Caddesı No:84, Pendik	2925535	4087550	33	9
+Damla Optik	No:B, Atatürk Cd. No:23, Soma	2760714	3918379	33	9
+Özkan Optik	Bangabandhu Blv. No:94/D, Çankaya	3268716	3987527	33	9
+Dinç Optik	Avar Cd, Salihli	2816171	3847936	33	9
+Cadde Optik	Bağdat Cad. No:264/8, Kadıköy	2906250	4096979	33	9
+Ihsan Optik	İshaklı Mahallesi Derman Sokak No:12-1, Bafra	3592783	4155109	33	9
+Lagom Optik	DALGIÇ İŞ MERKEZİ, Sanayi Cd. No:370/C, Nilüfer	2897747	4023589	33	9
+FSM Optik	Fatih Sultan Mehmet Blv. No:82, Nilüfer	2898016	4022702	33	9
+Anadolu Optik	Kıbrıs Şehitleri Cd. No:35/B, Odunpazarı	3051796	3977008	33	9
+Anadolu Optik	Mevlana Blv. No:36/B, Körfez	2978233	4077494	33	9
+Nilüfer Optik	Beşevler Cd, Nilüfer	2898112	4020642	33	9
+Modern Optik	Merkezefendi	2908151	3778218	33	4
+İRfan OptİK	İRFAN OPTİK, Dr. Rüştü Özüt Cd. no:5B, Karacabey	2835790	4021589	33	9
+İrfan Optik	Gazikent Mah. 27087, Amaç Sitesi No:12 D:F, Şehitkamil	3742644	3708793	33	9
+Nova Optik	Nova Optik, Londra Asfalti No:101, Büyükçekmece	2854497	4101338	33	9
+Sarpa OptİK	Üniversite Mah. Firüzköy Bulvarı İlayda Park Plaza No: 17/1 Kat, Avcılar	2873315	4097978		9
+Optimar Optik	Tevfik Bey, Merkez Cd, Mektep Sk. No:1/A, Küçükçekmece	2879842	4100687	33	9
+Ağa Optik	Fatih Cd. No:93/B, Bahçelievler	2883102	4100664	33	9
+Istanbul Optik	Bahçelievler	2887117	4100088	33	4
+Simsek Optik	Hacı Yakup Han, Hobyar Mh. Büyük Postane Cad, Sirkeci - Harem No:5/B, Fatih	2897486	4101419	33	9
+Göztepe Optik	Velioğlu Cd. No:127, Bağcılar	2883843	4105304	33	9
+Atlas Optik	Özel Medikent Hastanesi Yanı edirne bayırı mevki no:24, D:2, Lüleburgaz	2733302	4140807	33	9
+Feye Optik	Gönül Sk. No:2 D:1A, Lüleburgaz	2735316	4139814	33	9
+Lazer Optik	Etiler Nispetiye Cad, Ahular Sk. No:22, Beşiktaş	2903624	4108210	33	9
+Bilgic Optik	Hacı Pervane Cd. No : 37, Silivri	2824708	4107466	33	9
+Dag Optik	Kayabaşı Mh. Kayaşehir Bulv. Seyranşehir Sit. D.3 Blok No:15/C Dükkan, Başakşehir	2876235	4110230	33	9
+Altin Optik	Eyüp Sultan Cd. 14/A, Selçuklu	3250846	3793725	33	9
+Akbulut Optik	Atatürk Cd. 16/B, Çatalca	2846298	4114154		9
+Cebeci Optik	Pınartepe Mahallesi Gerede Caddesi Renk Evler A Blok No:1A, Beylikdüzü	2860758	4099474	33	9
+Gokcen Optik	Hobyar Hamidiye Cad. Doğubank İş Hanı, D:202, Fatih	2897511	4101542	33	9
+Truva Optik	Ebussuud Cd. No:4 D:201, Fatih	2897801	4101202		9
+Keskingöz Optik	Muvakkıthane Cd. No:10, Kadıköy	2902385	4099023	33	9
+Rainbow Optik	Altunizade Mah, Acıbadem Hastane Altunizade Kavşağı, karşısı No:30, Üsküdar	2904527	4102004	33	9
+Acıbadem Optik	Acıbadem Cd. No:157 D:H, Üsküdar	2905265	4101157	33	9
+GÜLŞEn OptİK	Ankara Cd. No:103/C, Pamukova	3016996	4050760	33	9
+Optichouse Optik	Göktürk Cd. No:44C, Eyüpsultan	2888939	4118180	33	9
+Çağlayan Optik	Vatan Cd. No:9 D:H, Kağıthane	2898022	4107276	33	9
+Çağlayan optik	Annaç Sk. 4/A, Uşak	2940600	3867639	33	9
+Osman Optik	Halaskargazi Cd. No:12-B, Şişli	2898770	4105025	33	9
+Optik Medikal	Valikonağı Cad Valikonağı Plaza B Blok 177/8, Şişli	2899625	4105561		9
+Niş Optik	Vali Konağı Cd. 107C, Şişli	2899201	4105230	33	9
+Corners Optik	Akçam Cd No:5c, Beşiktaş	2900822	4108670	33	9
+Gulem Optik	3918. Sk. No:6/8, Bucak	3059287	3745752	33	4
+İkon Optik	Şehir Cd. No:15/C, Meram	3246239	3786468	33	9
+Altınoluk Optik	Yeni Şehir, Bereketoğlu Sk. No:5, Selçuklu	3248894	3787875	33	9
+Vav optik	Hastane Cd, Selçuklu	3249119	3787832	33	9
+Rüzgar Optik	Bahçeli Sk. 17A, Uşak	2940722	3866949	33	9
+Varol Optik	Meydan Sk. no 2, Tavşanlı	2948871	3954398	33	9
+Ismail Optik	Mutaflar Çarşısı Sk, Kastamonu	3377467	4137754	33	9
+Arda Optik	Mithatpaşa Caddesi 57D, Çankaya	3285930	3991969	33	9
+Fakülte Optik	esogu acil kapısı karsisi, Prof. Dr. Nabi Avcı Blv No:31 D:b, Odunpazarı	3049352	3975349	33	9
+Tarkan Optik	TARKAN OPTİK, Emek Mah. Ertaş Cad. No: 211 A/B ODUNPAZARI ESKİŞEHİR	3057349	3974883	33	9
+Selay Optik	Meşrutiyet Atatürk Bulv. Meşrutiyet Cad./kök Çarşısı No:19, D:122, Çankaya	3285476	3991748	33	9
+Alkan Optik	Mahalle, 32. Sk, Karaman	3321442	3718237	33	9
+Eskil Optik	Aksaray Blv, Eskil	3341316	3839836	33	9
+Prime Optik	Mithat Saraçoğlu Cd. Gökkuşağı Apt D:4/A, Seyhan	3532262	3700105	33	9
+Yeşil Optik	Tacettin Veli Blv. No:26 D:e, Melikgazi	3549063	3871281	33	9
+Zeyno Optik	Portakal Çiçeği Sk. Ansera AVM D:17/4, Çankaya	3284945	3988958	33	9
+Optik Zen	Çankaya	3285149	3992417	33	4
+Ismet Optik	Anafartalar Cd No:68/C, Altındağ	3285980	3993729	33	9
+Turgay Optik	Tunalı Hilmi Cd. No:108/A, Çankaya	3286027	3990337	33	9
+Optik Tunalı	Tunalı Hilmi Cd. No:121-A, Çankaya	3286048	3990320	33	9
+Kuğulu Optik	Tunalı Hilmi Cd. No:123 B-E, Çankaya	3286069	3990281	33	9
+Koçak Optik	Teyyareci Mehmet Ali Cd. No:317/B, Yıldırım	2910863	4017956	33	9
+Harmoni Optik	Kurtuluş Cd. No: 147/C, Yıldırım	2908146	4018989	33	9
+Alaz Optik	Tevfik Fikret Cd. No:42/b, Ataşehir	2910893	4098279	33	9
+Ebrar Optik	Alanaldı Cd. No:5 D:1A, Ataşehir	2911583	4096899	33	9
+Opak Optik	Kavaklıdere Cd. No:79, Ümraniye	2910069	4101728	33	9
+Başer Optik	4. Sk. No:5, Sincan	3258126	3996465	33	4
+Erka Optik	101.Sokak No: 3/B, Arifiye	3037845	4070741	33	9
+Güller Optik	Etlik Cd 77/C, Keçiören	3283304	3997149		9
+Oznur Optik	Dr. Neslihan Özenli Caddesi 22, Akyurt	3308780	4012833	33	9
+Epsilon Optik	Helvacı Cd. No:3/0, Kandıra	3015048	4106954	33	9
+Müjdat optik	Hürriyet Cd. No:133, İzmit	2992921	4076378	33	9
+Tiryaki Optik	Mustafa Kemal Paşa Cd. No:15/A, Hendek	3074737	4079681	33	9
+Devrek Optik	Ayanoğlu Sk. no:2, Devrek	3195557	4121772	33	9
+Şule Optik	İstanbul Caddesi. Göz Merkezi Yanı No:130, Düzce	3114987	4084044	33	9
+Şule Optik	993. Sk, Düzce	3113568	4083877	33	4
+Özdikmenli Optik	Kastamonu Eğitim ve Araştırma Hastanesi Karşısı, Cankat Sokak 7/M	3379081	4141887	33	9
+Deveci Optik	devecioptik@gmail.com, Atatürk Cd. No:142, Osmaniye	3625157	3707357	33	9
+Samsun Optik	Şht. Mesut Birinci Cd. No:74, Canik	3635103	4126865	33	9
+Korgan Optik	TEPE MAHALLE MERKEZ CADDE, Korgan	3734463	4082865	33	9
+Kargılı Optik	Belediye Cd. No:8 D:F, Kastamonu	3377617	4137895	33	9
+Dumlu Optik	Karşıyaka Mahallesi Kıbrıs Caddesi No:45G, Altınordu	3790567	4097448	33	9
+By Optik Dünyası	DİCLEKENT MH KAYAPINAR CADDESİ RAMAN SİTESİ D BLOK	4017628	3794643	33	9
+Flash Optik	Gazi Cd. No:3/B, Sur	4023694	3791577	33	9
+Yürür Optik	Zübeyde Hanım Cd. No:1, Altınordu	3788327	4098212	33	9
+Key optik ayvalik	Atatürk Blv. No:150 D:B, Ayvalık	2669193	3931806	33	9
+Gözhan Optik Casamax	Akkuyu mah Anadolu cad no:154/DC, Konyaaltı	3063867	3688791	33	9
+Mavi Optik Lens	Sadi Pekin Cd, Fethiye	2912150	3663063	33	9
+100. Yıl Optik	Yüzüncü Yıl Bulvarı 19, Muratpaşa	3069256	3689035	33	9
+Optizen Optik SSK	14 Üçgen Sokullu Caddesi 14A, Muratpaşa	3069350	3689864	33	9
+Rüyam Optik ve Lens	640. Sk. No:12 D:B, Muratpaşa	3069884	3690117	33	4
+Option Optik&lens	Gençlik mah ışıklar cad, 1315. Sk. 16 A, Muratpaşa	3070927	3687853	33	9
+SunCity Optik Lens	Laura Avm, Bülent Ecevit Blv. No:2, Muratpaşa	3074636	3685819	33	9
+Uğur Optik Makina	1074. Sk. No:1, Muratpaşa	3071768	3690422	33	4
+Sun Optik Alanya	Hayate Hanım Cd. No:21/C, Alanya	3199821	3654301	33	9
+Elite Deluxe Optik	Hüseyin Avni Akın Caddesi No:115, Manavgat	3143352	3677481	33	9
+Çark Optik Gaziemir	Abdülhamit Yavuz Cd. no:14/2-c, Gaziemir	2712858	3831907	33	9
+Arzu Can OptİK	Mithatpaşa Cd. 238A, Narlıdere	2700562	3839454	33	9
+Fad Optik Lens	Ardıç Sk. No:4/A, Balçova	2705776	3839309	33	9
+Yeni Aşama Optik	Mah Özmen Caddesi No:118/A, Buca	2716665	3838500	33	9
+Yavuz Optik Kuşadası	İnönü Blv. No:8/C, Kuşadası	2726100	3786226	33	9
+Baş Optik Kemeralti	Anafartalar Cd. No:150 D:2, Konak	2713282	3841801	33	9
+Bigadiç Okan Optik	Belediye Cd, Bigadiç	2813250	3939417	33	9
+Erdek Göz Optik	Hükümet Cd, Erdek	2779243	4039588	33	9
+Özlüce Ay Optik	zambak sitesi, 306. Sk. No:9A, Nilüfer	2892260	4022151	33	9
+Merve Nur Optik	Ertuğrul, Ertugrul Mahallesi Ertugrul Sokak 21 B/A Nilüfer /BURSA	2892119	4021720	33	9
+BV Optik Mudanya	Sarı Cd. no:11/D, Mudanya	2892841	4032171	33	9
+Era Optik ve Gözlük	Bağdat Cad. No:260, 34728, Kadıköy	2906209	4097010	33	9
+Çorlu Gözlüx Optik	Salih Omurtak Cd. No:128, Çorlu	2781022	4115705	33	9
+Kule Optik&Lens	NO:5/A İST, Bereketzade Medresesi Sk, Beyoğlu	2897420	4102462	33	9
+Atlas Grup Optik	Sarayardı Cd. NO:5/B, Kadıköy	2903293	4099781	33	9
+Enes Optik ve Saat	Mürşitpınar Sk. 5/A, Selçuklu	3249570	3788649	33	9
+Yalvaç Gündüz Optik	Gazi Paşa Cd. No:24/A, Yalvaç	3117969	3829600	33	9
+Çobanoğlu eczane optik	çobanoğlu ecz optik, Nedim Helvacıoğlu Cd. no:43/ b, Afyonkarahisar	3051481	3878469	7	9
+Afyon İStanbul OptİK	BURMALI MH. 24. SK. NO4/D ESKİ YKM YENİ DEFACTO ARALIĞI, Afyonkarahisar	3053826	3875552	33	9
+Cnc Sezgin Optik	Şinasi Efendi Cd. Gün Apt D:2B/1, Seyhan	3532169	3699876	33	9
+Huseyin Optik Lens	Millet Cd. Karadeniz Çarşısı No : 33 / C, Melikgazi	3548896	3871843	33	9
+Gözde Optik kartal	Lalezade Cd. No:43/D, Melikgazi	3549463	3871363	33	9
+Erkan Optik Kozan	Türkeli mah. Feke cad. No:10, Devlet Hastanesi Karşısı, Kozan	3582601	3746484	33	9
+Kumrular Optik Lens	Kızılay Mahallesi Kumrular Caddesi, İzmir-2 Cd. No: 48/C, Çankaya	3285029	3992012	33	9
+Acar Optik Lens	Millet Cd. no:7, Kocasinan	3549004	3872021	33	9
+Eren Optik ve Lens	Kızılırmak Cd. No:33/B, Melikgazi	3550557	3872291	33	9
+Optik Zoom Optik	Tunalı Hilmi Cd. No:65/F, Çankaya	3286188	3990879	33	9
+Yayla OptİK & Lens	Fevzi Çakmak Cd. 92/A, Tuzla	2931054	4082817	33	9
+Santral Eczane Optik	Alemdağ Caddesi 7, Ümraniye	2908444	4102443	7	9
+Nazar Optik Amasya	Yüzevler Mh. M.K.P Cd. Lise Altı Dük. 37/A, Amasya	3583074	4065042	33	9
+Erkan Optik Lens	Çeçenistan Cd. no:33-B, Tokat	3654895	4032375	33	9
+Yunus Emre Optik	Ağabali Cd. No:56, İlkadım	3633359	4128609	33	9
+Kerem Optik Merkez	Erzincan	3949170	3974678	33	4
+Koç Optik Görele	Görele	3897961	4103669	33	4
+Elmali Optik Gozluk ve Lens	Yeni mahalle Demirel bulvarı No:122, eski devlet hastanesi karşısı, Elmalı	2991993	3673650	33	9
+Simge Optik Malzemeleri Ticaret	Güllük Cd. No:57 A, Muratpaşa	3069548	3688956	33	9
+Gaziemir Optik Menderes Şubesi	Atatürk Cd. No:92/B, Menderes	2713089	3825685	33	9
+Optik 35 Lens ve Optik	4012. Sk. No:38, Karabağlar	2713172	3837698	33	4
+Kuru Ustun Optik Saat	İki Eylül Cd. No:1/D, Odunpazarı	3051810	3977567	33	9
+Yeni Pelin Optik - Gözlükçü	Papatya Sk. No:16/B, Pendik	2923647	4087896	33	9
+Optizen Optik Barutçuoğlu Avm	Barutcuoğlu Alışveris Merkezi, Yalçın Cd, Kastamonu	3377993	4138620	33	9
+Şenol Optik ve Lens 2	Kırıkhan Devlet Hastanesi, İsmail Turan Bulvarı 1	3633748	3648733	33	9
+Ak Optik Gözlük Lens	Necip Fazıl Kısakürek Blv. No:54 D:C, Onikişubat	3690604	3758734		9
+Emre Gün Optik ve Lens Merkezi	Oğuzhanlı Cd. 4 A, Maltepe	2912544	4093409	33	9
+By As Optik	Park Yolu Cd. No:68/B, İnegöl	2949812	4008241	33	9
+Eray Optik	Faik Tokluoğlu Blv. No: 12, Tire	2773051	3809649	33	9
+Atasun Optik	Tahılpazarı mh. Şarampol Cad. No:88 Mğz No: ZK 21, Muratpaşa	3070357	3689304	33	9
+Atasun Optik	Agora Shopping Center, Çağdaş Sk. No:5, Kepez	3077211	3691456	33	9
+Atasun Optik	Novacity Avm, Alparslan Türkeş Blv. No:78, Erdemli	3430883	3660509	33	9
+Atasun Optik	Akçay Cd. No:101 Mağaza B1K - 053, Gaziemir	2713427	3833877	33	9
+Atasun Optik	Cemal Nadir Cd. Zafer Plaza AVM No:22, Osmangazi	2905962	4018758	33	9
+Atasun Optik	Santral Garaj Mah. Kıbrıs Şehitleri Cad, Bursa Kent Meydanı AVM No:64, Osmangazi	2906059	4019693	33	9
+Atasun Optik	Emek Mah. Adnan Menderes Cad. 9 Km. No:2, Korupark AVM, Osmangazi	2895878	4025034	33	9
+Atasun Optik	Starcity Outlet, Değirmenbahçe Cd. No:34, Bahçelievler	2881561	4101055	33	9
+Atasun Optik	Hürriyet Cd. No:52/B, Küçükçekmece	2878006	4099009	33	9
+Atasun Optik	Istiklal Mall, İstiklal Cd. No:52, Beyoğlu	2898034	4103500	33	9
+Atasun Optik	Cold Stone Creamery (Venezia Mega Outlet), Eski Edirne Asf. No:408, İstanbul	2887687	4107978	33	9
+Atasun Optik	Büyükdere Cd. No:34, Şişli	2899399	4106519	33	9
+Atasun Optik	Kültür Mah. Nispetiye Cad, Ak Merkez AVM No:56, Beşiktaş	2902747	4107714	33	9
+Atasun Optik	Espark AVM, Yılmaz Büyükerşen Blv No:21, Tepebaşı	3051043	3978258	33	9
+Atasun Optik	Yeni Mahalle Milli İrade Cad. No: 2 Mağaza No: 26, Nevşehir	3471603	3862468	33	9
+Atasun Optik	Mevlana Blv. 1/18, Yenimahalle	3283172	3995203	33	9
+Atasun Optik	Necip Fazıl Mah. Alemdağ Cad. No:940 Metrogarden AVM, Ümraniye	2917862	4101528	33	9
+Atasun Optik	Haydar Aliyev Blv. No:3, Onikişubat	3692320	3756994	33	9
+Mustafa's Optik	Atatürk Blv, Çeşme	2630543	3832563	33	9
+Emre Optik	210. Sk. No:13, Foça	2675523	3866913		4
+Emre Optik	Yeşilköy Cd. No:6/A, Merkezefendi	2907988	3778252	33	9
+Emre Optik	atakoç apartmanı, Necip Fazıl Kısakürek Sk. No:28/A, Çankırı	3361851	4059863	33	9
+Hakan Optik	Konyaaltı Cd. Ataşten Apt No:8/C, Muratpaşa	3069672	3688570	33	9
+Hakan Optik	İslampaşa mah. 2 nolu şehitler cad. Hacıoğlu İş Merkezi No41/A, Rize	4057289	4103926	33	9
+Elit Optik	Yenişehir Cd. 13 A, Yakutiye	4126614	3990191	33	9
+Gören Optik	Raşit Akan Sk No:24/A, Turgutlu	2770518	3849043	33	9
+Gören Optik	Ulucami Cd. No:23, Osmangazi	2906129	4018417	33	9
+Zafer Optik	Demircioğlu Cd. No:7/A, Çanakkale	2640606	4014772	33	9
+Zafer Optik	Ragıp Tüzün Cd. No:130/A, Yenimahalle	3281310	3996545	33	9
+Marmara Optik	Demircioğlu Cd. no:21, Çanakkale	2640664	4014742	33	9
+Marmara Optik	Mimar Sinan Cd, Süleymanpaşa	2751261	4097803	33	9
+ZİRve OptİK	Yeşilvadi Bulvarı 171AD, Şahinbey	3733564	3702713	6	9
+Turkuaz Optik	Barış Cd. No:5, Yıldırım	2911102	4019211	33	9
+Sağlam Optik	Hastane Cd. No:31/A, Selçuklu	3248957	3787767	33	9
+Işıl Optik	Aşık Veysel Mahallesi, Talat Paşa Cd No:28/C, Esenyurt	2867260	4105774	33	9
+Elegance Optik	Erasta Edirne AVM, Atatürk Blv NO:235	2657114	4166637	33	9
+Azra Optik	İzzettin Çalışlar Caddesi 4, Bahçelievler	2887134	4100481	33	9
+Çınar Optik	Koşu Yolu Cd No: 53, Buca	2715138	3838894	33	9
+Umut Optik	Cemal Gürsel Cd. 30/D, Giresun	3838541	4091648	33	9
+Ege Optik	622. Sk. No:5 D:1D, Nazilli	2833737	3792118	33	4
+Ege Optik	Mehmet Ersoy Cd. No:6/45, Gediz	2939307	3898839	33	9
+Ege Optik	Balakgazi Cd no:6/B, Elazığ	3922503	3867492	33	9
+Genç Optik	Cumhuriyet Mh. Dispanser Cad. No:3, Fethiye	2911327	3662230	33	9
+Genç optik	Cumhuriyet Cd, Kilis	3711950	3671658	33	9
+Gözde Optik	Doğan Özkaraman Cd. No:18/C, Uşak	2940237	3867389	33	9
+Gözde Optik	İlkbahar Sk. No:12, Tepebaşı	3053563	3979607	33	9
+Gözde Optik	Yukarı Çarşı Cd. No:25, Bartın	3233709	4163389	33	9
+Gözde Optik	VANYOLU CADDESİ KAYMAKAMLIK KARŞISI NO:26, D:2, Erciş	4336266	3902735	33	9
+Can Optik	Namık Kemal Blv. no:27/A, Çerkezköy	2799448	4129313	33	9
+Can Optik	Atılım Sitesi, Dumlupınar Blv. No:175/C, Kütahya	3002785	3939584	33	9
+Ada Optik	Şht. Mehmet Karabaşoğlu Cd. No:68 D:b, Serdivan	3035475	4077602	33	9
+onur optik	ARICAN APT, Kazım Karabekir Cd. NO:80/A, Muratpaşa	3068014	3689387	33	9
+Cem Optik	Atatürk Cd. No:37, Fethiye	2911340	3662218	33	9
+Yılmaz Optik Official	Atatürk Blv. No:3, Konyaaltı	3066031	3688300	33	9
+Kaptan Optik	Mustafa Kocakaya Cd. No:35 No: 1/A, Kaş	2941495	3626321		9
+Kumluca Optik	Adnan Menderes Blv. n:22/B, Kumluca	3028925	3636613		9
+Optik Evi	Uncalı Mahallesi Uncalı Caddesi, 242.Park Evleri 67/B1, Konyaaltı	3062610	3688509	33	9
+Şifa Optik	8. Gazi Sk. No:2 D:c, Yıldırım	2908499	4018672	33	9
+Bilgin Optik	Dr. Sadık Ahmet Cd, İskenderun	3615855	3656461	33	9
+Saygin Optik	220. Sk, Muratpaşa	3068473	3689298	33	4
+Yıldız Optik	Akçaali Mah. Cumhuriyet Cad. Kuşaksız İş Merkezi D:10, Gönen Merkez	2765092	4010606	33	9
+Beyoğlu Optik	Üçgen Mah.Sokullu Cad. Çemrek Apt. 14/B SGK Bölge Müd. Karşısı, Muratpaşa	3069351	3689868	33	9
+ÖZcan OptİK	Atatürk Caddesi 19/b, Beyşehir	3172764	3767999	33	9
+Fatih Optik	Cumhuriyet Cd. 16/B, Şehzadeler	2743019	3861481	33	9
+Optik Ege	Işık Apartmanı, Işıklar Cd. No:35/E, Muratpaşa	3071113	3687714	33	9
+Levent Optik	Sinanoğlu Cd. A. Yeşilkaya apt D:7/A, Muratpaşa	3073523	3686961	33	9
+Levent Optik	Cumhuriyet Cd. no:12/a, Milas	2778082	3731262	33	9
+Park Optik	Atatürk Cd. no:26/A, Gebze	2943186	4079623	33	9
+HLS Optik	Fener Mahallesi Sinanoğlu Caddesi Rüyamkent 2 Sitesi A Blok No:77/A, Muratpaşa	3074612	3685992	33	9
+Ulu Optik	1968. Sk. No: 7/2, Muratpaşa	3075778	3685323	33	4
+Pınar Optik	Muratpaşa	3071922	3688700	33	4
+Pinar Optik	Selçuklu, Kaleönü Sk. 4/B	3248714	3787099	33	9
+Yılmaz Optik	35. Sk. No:3/C, Silifke	3393082	3638063	33	4
+Bak Optik	Mithatpaşa Cd. no:259/a, Narlıdere	2700898	3839421	33	9
+Gizem Optik	Atatürk Cd, Gazipaşa	3231644	3626844	33	9
+Alsun Optik	Şevket Tokuş Cd. No:14, Alanya	3200410	3654751	33	9
+Emir Optik	Gazeteci Hasan Tahsin Cd. No:144 D:148, Karabağlar	2710565	3839840	33	9
+Emir Optik	Acıbadem Hastanesi Karşısı, Tophanelioğlu Cd. No:30/A, Üsküdar	2904530	4102001	33	9
+Çetin Optik	Dede Kiya Sk. No:2C, Erdemli	3430332	3661048	33	9

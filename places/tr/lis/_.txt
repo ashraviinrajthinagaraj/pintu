@@ -1,0 +1,401 @@
+#3_53_80 3_57_80 3_58_75 3_65_79 3_59_81 3_79_82 3_54_76 3_73_79 3_76_81 3_55_82 3_66_79 3_87_75 3_79_79 3_72_82 3_61_73 3_80_75 3_75_81 3_82_79 3_76_76 3_69_79 3_86_76 3_52_76 3_69_73 3_56_75 3_70_77 3_53_78 3_59_78 3_58_77 3_78_77 3_81_77 3_64_79 3_73_75 3_58_82 3_68_76 3_53_77 3_53_76 3_52_80 3_74_74 3_51_80 3_53_79 3_53_83 3_88_75 3_54_80 3_52_79 3_73_82 3_57_82 3_65_73 3_53_81 3_52_81 3_87_77 3_80_73 3_55_75 3_75_75 3_69_82 3_53_82 3_56_80 3_60_80 3_71_74 3_72_72 3_77_80 3_87_79 3_84_82 3_75_80 3_66_72 3_61_80 3_55_79 3_72_76 3_76_75 3_65_82 3_69_75 3_83_82 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_58_72 3_58_73 3_59_74 3_60_72 3_73_73 3_58_80 3_80_74 3_79_81 3_67_72 3_70_74 3_67_81 3_62_73 3_63_73 3_64_73 3_64_72 3_56_74 3_82_75 3_65_72 3_61_79 3_58_81 3_85_79 3_72_74 3_67_78 3_66_73 3_68_72 3_68_73 3_71_83 3_55_76 3_86_81 3_69_77 3_61_77 3_54_82 3_55_78 3_54_77 3_70_73 3_56_76 3_69_81 3_54_75 3_54_74 3_54_73 3_57_78 3_61_81 3_77_75 3_60_81 3_66_80 3_72_71 3_64_83 3_81_79 3_70_76 3_75_74 3_84_77 3_59_80 3_63_80 3_73_74 3_83_76 3_82_76 3_70_78 3_55_81 3_78_75 3_63_81 3_71_73 3_56_78 3_83_77 3_65_80 3_67_79 3_80_81 3_73_80 3_77_74 3_54_79 3_54_81 3_54_78 3_81_74 3_62_81 3_74_79 3_84_75 3_77_82 3_78_73 3_55_74 3_68_78 3_66_74 3_60_76 3_55_77 3_74_81 3_79_74 3_57_75 3_57_76 3_55_80 3_57_77 3_56_77 3_70_79 3_60_78 3_58_78 3_58_76 3_78_80 3_57_81 3_77_73 3_54_83 3_56_79 3_74_76 3_57_79 3_57_74 3_88_79 3_84_76 3_63_75 3_56_82 3_60_79 3_86_77 3_68_82 3_65_76 3_76_80 3_55_83 3_77_81 3_56_83 3_72_80 3_58_74 3_73_78 3_59_75 3_60_75 3_61_74 3_60_74 3_61_75 3_62_75 3_63_74 3_64_75 3_65_75 3_64_74 3_65_74 3_65_77 3_59_76 3_59_77 3_83_75 3_60_77 3_58_79 3_59_79 3_62_76 3_62_77 3_72_73 3_61_78 3_62_78 3_62_79 3_63_78 3_63_77 3_63_76 3_64_76 3_65_78 3_64_78 3_64_77 3_61_76 3_67_74 3_68_75 3_62_82 3_68_74 3_69_74 3_66_75 3_67_75 3_66_76 3_67_76 3_67_77 3_68_77 3_71_79 3_69_76 3_71_77 3_72_77 3_71_76 3_70_75 3_66_77 3_66_78 3_69_78 3_68_79 3_81_82 3_71_78 3_65_83 3_59_82 3_62_80 3_64_80 3_64_81 3_70_81 3_75_78 3_67_80 3_68_80 3_66_81 3_68_81 3_71_81 3_71_80 3_69_80 3_60_82 3_61_82 3_78_81 3_63_82 3_64_82 3_65_81 3_66_82 3_70_82 3_70_80 3_67_82 3_71_72 3_73_72 3_81_81 3_74_73 3_71_75 3_72_78 3_72_75 3_72_81 3_73_81 3_72_83 3_74_75 3_73_76 3_74_78 3_74_82 3_74_80 3_74_77 3_68_83 3_75_73 3_76_74 3_76_73 3_75_76 3_75_77 3_76_78 3_76_77 3_77_76 3_77_78 3_77_77 3_78_76 3_79_75 3_78_78 3_79_77 3_79_78 3_78_79 3_80_78 3_80_77 3_81_75 3_79_76 3_80_76 3_82_74 3_75_79 3_67_83 3_66_83 3_69_83 3_70_83 3_70_84 3_81_76 3_81_78 3_82_77 3_77_79 3_79_80 3_80_79 3_78_82 3_75_82 3_80_80 3_80_82 3_81_80 3_82_80 3_82_82 3_76_79 3_85_82 3_83_78 3_82_78 3_85_75 3_85_74 3_83_74 3_84_74 3_83_80 3_83_79 3_84_79 3_84_80 3_85_80 3_85_78 3_84_78 3_85_77 3_86_78 3_87_78 3_86_79 3_86_80 3_87_80 3_89_74 3_86_75 3_85_76 3_82_81 3_84_81 3_85_81 3_88_77 3_88_76 3_88_74 3_87_74 3_85_83 3_83_81 3_86_82 3_87_81
+Keşan Lisesi	Hastane Caddesi 10, Keşan	2663357	4085051	10	9
+Lissiya Hotel	No:16, Fethiye	2912798	3647046	4	4
+Antalya Lisesi	Antalya Lisesi, Atatürk Caddesi 45, Muratpaşa	3070948	3688379	10	9
+Manisa lisesi	Şehzadeler	2742789	3861909	10	4
+Pertevniyal Lisesi	Atatürk Blv. No:1, Fatih	2895304	4101067	10	9
+Afyon Lisesi	Ordu Bulvarı 12, Afyonkarahisar	3054112	3875698	10	9
+Sivas Lisesi	Hayri Sigirci Cad, Sivas	3700957	3974843	10	9
+Atatürk Anadolu Lisesi	Nusratiye Mah., Çiftçiler Cd. Muhit Yolu Üzeri, Toroslar	3462866	3681047	10	9
+Ayvalık Anadolu Lisesi	Vatan Caddesi 5, Ayvalık	2671474	3933504	10	9
+Akdeniz Anadolu Lisesi	Toros Mh., 819.sok. No1, Konyaaltı	3064524	3688123	10	9
+Çağlayan Anadolu Lisesi	Tevfik Fikret Caddesi 22, Kepez	3068122	3691423	10	9
+Kemer Anadolu Lisesi	Şht. Er Mehmet Urhan Cd, Kemer	3053056	3658260	10	9
+TOBB Fen Lisesi	3608. Sk. No19, Kepez	3073506	3694157	10	4
+Lisan Fen Koleji	İstemihan Talay Cd. No:2/A, Yenişehir	3455568	3678226	10	9
+Hayrettin Duran Lisesi	Hürriyet Cd. No:2, Bornova	2720988	3847232	10	9
+Özel Ege Lisesi	119/1. Sokak 3, Bornova	2724051	3846416	10	9
+Özel MOSTEM Lisesi	Sakarya Caddesi 12, Yunusemre	2733048	3862640	10	9
+Saruhanlı Anadolu Lisesi	Namık Kemal Cd. No:2, Saruhanlı	2756217	3873294	10	9
+Atca Anadolu Lisesi	92. Sokak, Sultanhisar	2821171	3789397	10	9
+Şahinler Anadolu Lisesi	Rüzgar Sk. No:15, Nilüfer	2882158	4021471	10	9
+Bursa Anadolu Lisesi	Zübeyde Hanım Caddesi 34, Osmangazi	2901837	4021002	10	9
+Tekirdağ Anadolu Lisesi	Şht. Rüştü Ökeler Cd. No:12, Süleymanpaşa	2754765	4098041	10	9
+Çamlıca Anadolu Lisesi	Ata Cd, Nilüfer	2897432	4019776	10	9
+Nevzat Karalp Lisesi	Bereket Cd. No:4, Merkezefendi	2901047	3778037	10	9
+Akşam Lisesi Başer	Muştu Sokak 11, Bahçelievler	2882934	4100890	10	9
+Bahçelievler Anadolu Lisesi	12. Sk. No.3 K, Çankaya	3282214	3991992	10	4
+Gürlek-Nakipoğlu Lisesi	Çolak İbrahim Sokağı No:15, Bakırköy	2888471	4099677	10	9
+Yedikule Anadolu Lisesi	Eğridut Sk. No:18, Fatih	2892511	4099752	10	9
+Ahmet Rasim Lisesi	Nişanca Cd. No:41, Fatih	2894370	4102486	10	9
+Cağaloğlu Anadolu Lisesi	Cağaloğlu Yokuşu 13, Fatih	2897322	4100920	10	9
+Istek Acıbadem Lisesi	Bağ Sk. No:6, Kadıköy	2903644	4100211	10	9
+Beyoğlu Anadolu Lisesi	Tomtom İstiklal Caddesi, Nur-u Ziya Sok. No:2, Beyoğlu	2897628	4103169	10	9
+Sisli Anadolu Lisesi	Paşa Mahallesi, Avukat Cd. No:108, Şişli	2897562	4105533	10	9
+Kurtuluş Anadolu Lisesi	Bozkurt Cd. No:128, Şişli	2898094	4104972	10	9
+Plevne Anadolu Lisesi	Havuzbaşı Eczanesi, Halitpaşa Caddesi 30, Gaziosmanpaşa	2891576	4105409	10	9
+Beşiktaş Anadolu Lisesi	Çırağan Cd. No:30, Beşiktaş	2901280	4104299	10	9
+Macka Teknik Lisesi	Msg - Maçka Sanat Galerisi, Mim Kemal Öke Caddesi 31A, Şişli	2899499	4104717	10	9
+Sadabad Anadolu Lisesi	Telsizler, Balkon Sk. No:4, Kağıthane	2899863	4107837	10	9
+Etiler Anadolu Lisesi	Nisbetiye Cd No:56, Beşiktaş	2902847	4107690	10	9
+Istinye Anadolu Lisesi	No:, Çağdaş Sk. No:3, Sarıyer	2903238	4112488	10	9
+Konya Final Lisesi	Künüri Sk. no:9, Selçuklu	3248418	3787158	10	9
+Fatih Anadolu Lisesi	Işıyan Sk. No:27, Odunpazarı	3050942	3974871	10	9
+Kilicoglu Anadolu Lisesi	Yenikent Küme evleri No:38, Odunpazarı	3052294	3975204	10	9
+Adana Fen Lisesi	67019. Sk, Seyhan	3532649	3701054	10	4
+Anıttepe Anadolu Lisesi	Gençlik Caddesi 7, Çankaya	3284245	3991936	10	9
+Ankara Anadolu Lisesi	657. Sk. No:1, Altındağ	3285361	3995713	10	4
+Tuzla Anadolu Lisesi	İstasyon Cd. No:67, Tuzla	2930721	4082037	10	9
+Hasan Sadoglu Lisesi	Rıfkı Tongsir Cd. No:83, Maltepe	2912478	4094479	10	9
+Bolu Fen Lisesi	Güvercin Sokak 11, Bolu	3157922	4073306	10	9
+Aktepe Anadolu Lisesi	969. Cd. NO.65, Keçiören	3288504	4000092	10	4
+Akşemseddin Anadolu Lisesi	85065. Sk. No:1, Şahinbey	3732700	3703593	10	4
+Adapazarı Atatürk Lisesi	Secıl Adapazarı, Çark Caddesi 81	3039153	4077680	10	9
+Hatay Fen Lisesi	D.S.İ Arkası,Saraycık Köyü Civarı (ANTAKYA OTOGARINA 1.5 KM UZAKLIKTA)	3612422	3623932	10	9
+Osmaniye Anadolu Lisesi	Osmaniye Anadolu Lisesi	3622538	3705386	10	9
+Gaziantep Anadolu Lisesi	Adnan İnanıcı Caddesi 13F, Şehitkamil	3734793	3708863	10	9
+Çarşamba Fen Lisesi	Muhsin Yazıcıoğlu Blv No:22, Çarşamba	3672374	4119403	10	9
+Akkent Anadolu Lisesi	134027 nolu Sokak No3, Şahinbey	3737026	3701222	10	9
+Nizip Spor Lisesi	Gaziantep	3778274	3703487	10	4
+Silvan Anadolu Lisesi	1126. Sk. No:8, Silvan	4103726	3813363	10	4
+Vakfıkebir Fen Lisesi	523 Sk No:1D, Vakfıkebir	3928319	4104868	10	4
+Ordu Fen Lisesi	Ahmet Cemal Mağden Bulvarı, Altınordu	3790728	4097912	10	9
+Giresun Fen Lisesi	49 Nolu Sokak 5, Giresun	3843560	4089459	10	9
+Mustafa Kemal Anadolu Lisesi	623. Sk, Konyaaltı	3065325	3687658	10	4
+Fethiye Belediye Fen Lisesi	Eldirek Mahallesi Çobanlar Sokak No:43/10, Yeşilüzümlü Yolu Üzeri, Fethiye	2916678	3667307	10	9
+Mona Lisa Sanat Atölyesi	Mona lisa çerçeve, 1979. Sk. sefa apt no 45/A-A, Muratpaşa	3075829	3685614	21	9
+Salim Yılmaz Anadolu Lisesi	4203 Sok, Akdeniz	3462018	3679079	10	9
+Hacı Sabancı Anadolu Lisesi	Gazi Mustafa Kemal Blv, Yenişehir	3457799	3677768	10	9
+Hacı Sabancı Anadolu Lisesi	No:, Abdullahağa Cd. No:14, Üsküdar	2904182	4104169	10	9
+Övgü Terzibaşıoğlu Anadolu Lisesi	173/4. Sk. No:39, 35150, Karabağlar	2709583	3839584	10	4
+Adnan Menderes Anadolu Lisesi	Hürriyet Blv. No:17, 09020, Efeler	2782925	3784512	10	9
+Adnan Menderes Anadolu Lisesi	Ferit Selimpaşa Caddesi 68, Bahçelievler	2886159	4100316	10	9
+Bodrum Uğur Anadolu Lisesi	Külcü Sk. No:14 A D:B, Bodrum	2743197	3703843	10	9
+Aydın Sosyal Bilimler Lisesi	Dereyolu Caddesi 3/1, Efeler	2782266	3785970	10	9
+Akhisar Çağlak Anadolu Lisesi	21. Orhan İlker Caddesi, Akhisar	2783477	3892657	10	9
+Soma Linyit Anadolu Lisesi	Ahmet Akşin Cd. No:28, Soma	2762790	3920317	10	9
+İstanbulluoğlu Sosyal Bilimler Lisesi	Cihat Bilgehan Cad, Karesi	2785812	3965782	10	9
+Rahmi Kula Anadolu Lisesi	Balıkesir Edremit Yolu üzeri, Karesi	2784484	3965810	10	9
+Suleyman Celebi Anadolu Lisesi	2. Ahmet Sk. No:12, Osmangazi	2905853	4018110	10	9
+Kırcılar Ticaret Meslek Lisesi	Kestane Sk. No:50, Osmangazi	2907500	4021230	10	9
+Nalan Kaynak Anadolu Lisesi	2018. Sk. No:1, Merkezefendi	2902155	3780468	10	4
+Tekirdag Namık Kemal Lisesi	Öğretmenler Cd. No:24, Süleymanpaşa	2756187	4098446	10	9
+Kazım Kaynak Anadolu Lisesi	Fatih Cd. No:17, Merkezefendi	2907448	3778016	10	9
+Lutfi Ege Anadolu Lisesi	509. Sk. No:2, Merkezefendi	2901498	3778596	10	4
+Mehmet Baydar Anadolu Lisesi	Naim Süleymanoğlu Sok. No:37, Avcılar	2871032	4098045	10	9
+Büyükçekmece Atatürk Anadolu Lisesi	Şehremini Sk. No:4, Büyükçekmece	2858475	4102000	10	9
+Küçükçekmece Sınav Anadolu Lisesi	Karanfil Sk. No:1, Küçükçekmece	2877480	4099600	10	9
+Cemile Yeşil Anadolu Lisesi	Bulutlu Sk, Çorlu	2782151	4114193	10	9
+Ertugrul Gazi Anadolu Lisesi	Kanuni Cd. No:9, Yıldırım	2911476	4017414	10	9
+Pakize Narin Anadolu Lisesi	Mimar Sinan Cd, Çerkezköy	2800589	4129706	10	9
+Nurettin Topçu Anadolu Lisesi	2196. Sk. No:3, Bağcılar	2885628	4106862	10	4
+Fatih Gelenbevi Anadolu Lisesi	33, Yesarizade Cd, Fatih	2895324	4102189	10	9
+St. George Avusturya Lisesi	Kart Çınar Sk. No:2, Beyoğlu	2897348	4102422	10	9
+Özel Acıbadem Anadolu Lisesi	Itırlı Sk. No:1, Kadıköy	2904303	4100199	10	9
+Saint-Joseph Fransız Lisesi	Dr. Esat Işık Cd. No:62, Kadıköy	2902867	4098303	10	9
+Saint Benoît Fransız Lisesi	Kemeraltı Cd. No: 11, Beyoğlu	2897632	4102515	10	9
+Istanbul Atatürk Anadolu Lisesi	Taksim Kuyu Sk. No:9, Beyoğlu	2898341	4103502	10	9
+Özel Esayan Ermeni Lisesi	Beyoğlu	2898406	4103507	10	4
+Adile Mermerci Anadolu Lisesi	56. Sk. No:2, Zeytinburnu	2889819	4099089	10	4
+Dilnihat Ozyegin Anadolu Lisesi	Hasbahçe Sk. No:1, Beyoğlu	2895795	4103798	10	9
+Mehmet Pisak Anadolu Lisesi	Poyraz 1 Sokağı No:29, Şişli	2897243	4105477	10	9
+Bayrampasa Tuna Anadolu Lisesi	Tuna Cd. No:1, Bayrampaşa	2891093	4104372	10	9
+Rami Ataturk Anadolu Lisesi	Reşadiye Cd. No:17, Eyüpsultan	2891650	4105232	10	9
+Nuri Pakdil Anadolu Lisesi	1411. Sk. No:47, Sultangazi	2889304	4110312	10	4
+Ahmet Buhan Anadolu Lisesi	Işıklı Sk. No:15, Kağıthane	2897479	4107100	10	9
+Sakıp Sabancı Anadolu Lisesi	Yıldız Cd. No:73, Beşiktaş	2900810	4105038	10	9
+Beşiktaş Atatürk Anadolu Lisesi	No:, Serencebey Ykş. No:57, Beşiktaş	2901043	4104761	10	9
+Aydın Lisan Kınıklı Şb	6081. Sk. no5 kat1, Pamukkale	2909524	3774627	10	9
+Yaşar Kımıl Fen Lisesi	Pamukkale	2910193	3774609	10	4
+Lisan-ı Ezhar Flowers and Events	Yeniköy, Nuripaşa Cad, Karadeniz Sk. No:2 D:A, Sarıyer	2905279	4112167	33	9
+Kandilli Kiz Anadolu Lisesi	Liseli Sk. 1/A, Üsküdar	2905734	4107126	10	9
+Selçuklu Cumhuriyet Anadolu Lisesi	Seyhsamil Mah, Selçuklu	3250180	3794093	10	9
+Salih Zeki Anadolu Lisesi	Okçular Sk. No:3, Odunpazarı	3051269	3974815	10	9
+H. Ahmet Kanatlı Anadolu Lisesi	Basın Şehitleri Cd, Odunpazarı	3048377	3976930	10	9
+Eskişehir Fatih Fen Lisesi	Yenikent Küme evleri, Odunpazarı	3052304	3974469	10	9
+Hasan Adalı Anadolu Lisesi	85143. Sokak, Çukurova	3525005	3704863	10	9
+Hazım Kulak Anadolu Lisesi	2411. Sk, Aksaray	3401392	3837032	10	4
+Enver Kurttepeli Anadolu Lisesi	Mustafa Kemal Paşa Blv, Yüreğir	3535902	3700866	10	9
+Ahmet Kurttepeli Anadolu Lisesi	Belediye Evleri Mh Hilmi Kürklü Cad, 84062. Sk. Kürklü Blv No:1, Çukurova	3526675	3703447	10	9
+Abbas Sıdıka Çalık Lisesi	77234. Sk, Çukurova	3527539	3705220	10	4
+Ankara Güzel Sanatlar Lisesi	Saltoğlu Angora Cd. No:26, Çankaya	3271989	3987391	10	9
+Musa Erdem Anadolu Lisesi	Cevizlidere Cd, Çankaya	3281842	3987489	10	9
+Özel Varlık Anadolu Lisesi	Ayrancı Mahallesi Reşat Nuri Caddesi Nu.:108, Reşat Nuri Cd No:106, Çankaya	3284583	3988967	10	9
+Bahçelievler Deneme Anadolu Lisesi	Taşkent Cd. 76. Sokak No:3, Çankaya	3282998	3992400	10	9
+Keçiören Sosyal Bilimler Lisesi	Yavuz Sultan Selim Blv 7/6, Keçiören	3285675	3996364	10	9
+Kaşgarlı Mahmud Anadolu Lisesi	Yunusemre 2. Yağcı Sokak, İnciler Caddesi 4/1, Yıldırım	2910222	4020766	10	9
+Ulubatli Hasan Anadolu Lisesi	Söğütdibi Sokak 62, Yıldırım	2911717	4018198	10	9
+Gülizar Zeki Obdan Lisesi	Vatan Caddesi 22, Pendik	2928475	4086623	10	9
+Kartal Imam Hatip Lisesi	Pamuk Sk. No:3, Kartal	2918220	4090322	10	9
+Pendik Fatih Anadolu Lisesi	Barış Sokağı No:19, Pendik	2924174	4088477	10	9
+Karamürsel İmam Hatip Lisesi	Amiral Cd. NO:261, Karamürsel	2959858	4069057	10	9
+Oruç Reis Anadolu Lisesi	Engin Sk. No:10, Körfez	2978150	4075293	10	9
+Gebze Anibal Anadolu Lisesi	1837. Sokak 6, Gebze	2943450	4078050	10	9
+Özel Bilgin Anadolu Lisesi	Işıklar Cd. No:9, Ataşehir	2911373	4098395	10	9
+Atilla Uras Anadolu Lisesi	Eser Sk. No:3 D:1, Maltepe	2913496	4094131	10	9
+Habire Yahşi Anadolu Lisesi	Sütçü Yolu Cd. No 68, Ataşehir	2909570	4098624	10	9
+Eryaman Sınav Anadolu Lisesi	1414. Cd. NO:10/D, Etimesgut	3265638	3996761	10	4
+Bekir Gokdağ Anadolu Lisesi	Selçuklu Cd. No:6, Keçiören	3285833	3996962	10	9
+Cahit Elginkan Anadolu Lisesi	Cem Aydın İlkin Sok. D100 Karayolu Üzeri No:1, İzmit	2989287	4076352	10	9
+Özel Ölçün Anadolu Lisesi	Sait Faik Sk. No: 21, Adapazarı	3040111	4077383	10	9
+Kocaali İmam Hatip Lisesi	Cumhuriyet Cd, Kocaali	3084818	4106054	10	9
+Bülent Çavuşoğlu Anadolu Lisesi	Şht. Rıfat Sezgin Sk. No:7, Terme	3696479	4120568	10	9
+Bulancak Bahçelievler Anadolu Lisesi	Latife Hanım Caddesi 108, Bulancak	3821081	4093679	10	9
+Macka Ticaret Meslek Lisesi	Maçka Cad	3961794	4080493	10	9
+Affan Kitapçıoğlu Anadolu Lisesi	Affan Kitapçıoğlu Cd, Ortahisar	3971673	4099781	10	9
+Tevfik Serdar Anadolu Lisesi	Kayalık Türbe Sk. No:1, Ortahisar	3971010	4100191	10	9
+Melsa Anadolu Saglık Meslek Lisesi	Çatalarık, Fethiye	2916491	3667049	10	9
+Dr. Ilhami Tankut Anadolu Lisesi	256. Sk, Konyaaltı	3060075	3685860	10	4
+Selma Yiğitalp Anadolu Lisesi Güzelyalı	Selma Yiğitalp Anadolu Lisesi, 55. Sokak 36, Konak	2708527	3839521	11	9
+Urla Hakan Ceken Anadolu Lisesi	3016. Sk. No:35 No:35, Urla	2682029	3835177	10	4
+Çiğli Yıldız Tınas İzmiroğlu Lisesi	8927. Sk. No29, Çiğli	2704911	3851603	10	4
+Emlakbank Süleyman Demirel Anadolu Lisesi	2040/4. Sk. No:11, Karşıyaka	2707254	3847458	10	4
+Edremit Teknik ve Endustri Meslek Lisesi	Akçay Cd. No:170, Edremit	2700632	3959858	10	9
+Halide Edip Adıvar Anadolu Lisesi	Selvilik Cd. No:87, Üsküdar	2902301	4102791	10	9
+Bornova Cem Bakioglu Anadolu Lisesi	126. Sokak 3, Bornova	2724790	3846600	10	9
+Emel Mustafa Uşaklı Anadolu Lisesi	Naim Süleymanoğlu Cd. No:35, Efeler	2782020	3785561	10	9
+Nazilli Teknik Ve Endüstri Meslek Lisesi	Hürriyet Caddesi 399/2, Nazilli	2832187	3790001	11	9
+Yatağan Anadolu Sağlık Meslek Lisesi	128. Sk. No.57, Yatağan	2815474	3734603	10	4
+Ismet Inonu Endustri Meslek Lisesi	Ferit Celal Güven Cd. No:1, Seyhan	3530777	3698944	10	9
+Sami Evkuran Anadolu Lisesi Kantini	Sami evkuran anadolu lisesi, Mudanya	2888070	4037516	10	9
+Öztimurlar Mesleki ve Teknik Anadolu Lisesi	Hasan Öztimur Cd. No:1, Osmangazi	2896508	4025265	10	9
+Nilufer Belediyesi Baris Anadolu Lisesi	Gümüşdere Sk. No:1, Nilüfer	2897195	4021343	10	9
+İbrahim Cinkaya Sosyal Bilimler Lisesi	Cinkaya Bulvarı 59, Merkezefendi	2905384	3780472	10	9
+Nilüfer Borsa İstanbul Fen Lisesi	Erdoğan Binyücel Cd. No:33, Nilüfer	2899179	4019659	10	9
+Florya Tevfik Ercan Anadolu Lisesi	Altay Sokak No:2, Bakırköy	2879425	4097908	10	9
+Büyükşehir Hüseyin Yıldız Anadolu Lisesi	19 Mayıs Caddesi, Başak Sokağı, Beylikdüzü	2864641	4100651	10	9
+Hasan Sabriye Gumus Anadolu Lisesi	Sait Girgin Cd. No:23, Silivri	2825963	4108484	10	9
+Kapakli Anadolu Imam Hatip Lisesi	Akkale Caddesi No:8, Kapaklı	2796715	4131889		9
+Seval Ahmet Cetin Fen Lisesi	Çınarlı Sokak No:2 Ambardere, Çerkezköy	2804269	4128552	10	9
+Uskudar Anadolu Mesleki ve Teknik Lisesi	Selmani Pak Cd. No:65, Üsküdar	2902079	4102588	10	9
+Marmara Anadolu Imam Hatip Lisesi	Mahallesi, Şekerkaya Sk. No:13, Üsküdar	2907334	4101470	10	9
+Sair Abay Konanbay Anadolu Lisesi	Sultangazi	2889897	4109879	10	4
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Nişantaşı Nuri Akın Anadolu Lisesi	Maçka Cd. No:8, Şişli	2899450	4104604	10	9
+Arnavutkoy Korkmaz Yigit Anadolu Lisesi	Bebek Arnavutköy Cd No:1, Beşiktaş	2904052	4106434	10	9
+Turk Egitim Vakfi Anadolu Lisesi	Mimar Sinan Cd, Pamukkale	2912451	3772987	10	9
+Etiler Mesleki ve Teknik Anadolu Lisesi	Akat Mh. Nispetiye Cd. No:33, Nispetiye Metro Durağı Yanı, Beşiktaş	2902310	4107742	10	9
+Yusuf Ziya Öner Fen Lisesi	Döşemealtı	3061390	3699068	10	4
+Burdur Ercan Akın Fen Lisesi	Samanyolu Sokak 7, Burdur	3030517	3773653	10	9
+Ismail Safa Ozler Anadolu Lisesi	81193. Sk. No:2, Çukurova	3528740	3705132	10	4
+Fatma Kemal Timuçin Anadolu Lisesi	Kiçiköy Mah., Atatürk Bulv. No:75/B, Dirmit 1. Sk. No:3, Talas	3556131	3868907	10	9
+Odtü Geliştirme Vakfı Özel Lisesi	İhsan Doğramacı Bulvarı 5A, Çankaya	3276842	3990381	10	9
+Hacı Ömer Tarman Anadolu Lisesi	Hoşdere Caddesi 111y, Çankaya	3284743	3989188	10	9
+Nuri Nihat Aslanoba Anadolu Lisesi	9. Yıldırım Sk	2914182	4018508	10	9
+Kaynarca Şevket Sabancı Anadolu Lisesi	Fevzi Çakmak Caddesi 36, Pendik	2926689	4087902	10	9
+Pendik Teknik Ve Endüstri Meslek Lisesi	Taş Ocağı Sokak 7, Pendik	2927544	4089939	10	9
+Fatin Rüştü Zorlu Anadolu Lisesi	Lise Sk. No:14, Kartal	2921118	4090158	10	9
+Kocatepe Mimar Kemal Anadolu Lisesi	Tunalı Hilmi Cd. No:2, Çankaya	3286200	3991502	10	9
+Kirimli Fazilet Olcay Anadolu Lisesi	Olimpiyat Cd. No:42, Pendik	2924485	4089872	10	9
+TEV İnanç Türkeş Özel Lisesi	4126. Sokak 25, Gebze	2948304	4078078	10	9
+Ümraniye Teknik Ve Endüstri Meslek Lisesi	Alemdağ Caddesi 167, Ümraniye	2910428	4102477	10	9
+Ömer Çam Anadolu Din Lisesi	Yenişehir Mah. Cumhuriyet Bulvarı, Gökay Sk. No13, Pendik	2929604	4093206	10	9
+Haci Hatice Bayraktar Anadolu Lisesi	Uğurmumcu Mh Uğurmumcu Akşemsettin cad Akçay sok No: 2, Akşemsettin, Kartal	2921686	4093175	10	9
+Samandıra Mesleki ve Teknik Anadolu Lisesi	Müslüm Caddesi 2, Sancaktepe	2923262	4098855	10	9
+Nevzat Ayaz Sosyal Bilimler Lisesi	Ankara Cd. 2. Km, Çankırı	3362013	4058516	10	9
+Mustafa Azmi Doğan Anadolu Lisesi	Yeşilay Cd. 24/A, Yenimahalle	3277314	3996619	10	9
+Muammer Dereli Anadolu Ogretmen Lisesi	İstanbul Karayolu No:61, İzmit	2989508	4076347	10	9
+Ereğli Teknik Ve Endüstri Meslek Lisesi	Atatürk Bulvarı 48, Ereğli	3141315	4128539	10	9
+Selim Nevzat Şahin Anadolu Lisesi	Şükrü Güçlü Blv. No3, Defne	3615340	3619053	10	9
+Kiziltepe Final Akademi Anadolu Lisesi	928. Sk. No: 12, Kızıltepe	4059315	3719352	10	4
+Giresun Mimar Sinan Anadolu Lisesi	158. Sk. No:23, Giresun	3832092	4091739	10	4
+Beşikdüzü IMKB Anadolu Öğretmen Lisesi	Metin Arpacık Caddesi, Beşikdüzü	3923914	4104958	10	9
+Trabzon Akçaabat Güzel Sanatlar Lisesi	Yavuz Sultan Selim Caddesi no:29, Akçaabat	3961213	4100851	10	9
+Ecumasters Trabzon Lisanslı Chip Tuning	olimpiyat bulvarı no:22/BA, Ortahisar	3980468	4098582	27	9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Rize Anadolu Imam Hatip Lisesi	Atatürk Cd. No:586, Rize	4053606	4102439	10	9
+Pazar Anadolu Imam Hatip Lisesi	Hemşin Yolu, Pazar	4089682	4117480	10	9
+Ελληνικό σχολείο Ίμβρου - Gökçeada Rum Lisesi	Tepeköy Küme Evler 469, Gökçeada	2583388	4019226	10	9
+Alanya Kız Anadolu İmam Hatip Lisesi	Güller Pınarı Mh, Alanya	3201426	3655050	10	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Tegmen Ali Rıza Akıncı Anadolu Lisesi	8114/1. Sokak 2, Çiğli	2707708	3849363	10	9
+Suzan Divrik Kız Teknik ve Meslek Lisesi	1737. Sk. No:68/A, Karşıyaka	2711276	3845592	10	4
+29 Mayıs Okulları Bornova Fen Lisesi	116/7. Sk, Bornova	2723086	3846941	10	4
+Bodrum Kanuni Sultan Suleyman Anadolu Lisesi	Sarı Sk. No:3, Bodrum	2743338	3704040	10	9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Selim Koçdemir Anadolu İmam Hatip Lisesi	Hürriyet Caddesi, Balkan sokak No:2, Osmangazi	2899094	4023165	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Nizam Karasu Anadolu İmam Hatip Lisesi	Osmangazi	2906443	4022395	9	4
+Hüseyin Özdilek Mesleki ve Teknik Anadolu Lisesi	Beşevler Mahallesi Beşevler Cad, Cenk Sk. No:22, Nilüfer	2896828	4020845	10	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Mimar Sinan Güzel Sanatlar Anadolu Lisesi	Turistik Çamlıca Cd. No:25, Üsküdar	2906746	4102371	10	9
+Hasbahçe Kız Anadolu İmam Hatip Lisesi	Dünür Sk. No:35, Kağıthane	2896830	4106855	10	9
+Hacı Süleyman Çakır Kız Anadolu Lisesi	Süleyman Çakır Caddesi 1, Odunpazarı	3051962	3976957	10	9
+Toki Şehit Savaş Kubaş Anadolu Lisesi	Palandöken Sk. No:1, Odunpazarı	3052690	3974126	10	9
+Sarar Kiz Anadolu Imam Hatip Lisesi	Sarper Blv No:20, Odunpazarı	3053571	3977042	10	9
+Kütahya Necip Fazıl Kısakürek Anadolu Lisesi	Mevlana Cd. No:15, Kütahya	3000755	3941279	10	9
+Borsa İstanbul 24 Kasım Anadolu Lisesi	49028 Sokak No:2, Seyhan	3526870	3700392	10	9
+Celal Sonmez Guzel Sanatlar Ve Spor Lisesi	Veysel Karani Mah. Btso Egitim Ve Spor Vadisi, Osmangazi	2908528	4020824	10	9
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Cezeri Tuzla Mesleki ve Teknik Anadolu Lisesi	Şinasi Dural Cd. No:51, Tuzla	2930599	4083422	10	9
+Suadiye Haci Mustafa Tarman Anadolu Lisesi	Emin Ali Paşa Cd. No:35, Kadıköy	2908862	4096202	10	9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+Ali Fuat Basgil Sosyal Bilimler Lisesi	Ali Fuat Başgil Sosyal Bilimler Lisesi Pk:41320, Kartepe	3012133	4072128	10	9
+Çorum Şehit Abdullah Tayyip Olçok Lisesi	Fatih Cd. No:35, Çorum	3496053	4055729	10	9
+Samsun Ilkadım Anadolu Guzel Sanatlar Lisesi	Hacı Murat Caddesi 3, İlkadım	3633794	4126981	10	9
+Giresun Kız Anadolu İmam Hatip Lisesi	Şht. Tuğgeneral Bahtiyar Aydın Cd. No: 54, Giresun	3833699	4091138	10	9
+Besikduzu Farabi Mesleki ve Teknik Anadolu Lisesi	Şehit Uzman Çavuş Harun Cihan Caddesi 2, Beşikdüzü	3923441	4105132	10	9
+Trabzon 15 Temmuz Sehitler Anadolu Lisesi	Köseoğlu Caddesi 1, Ortahisar	3971048	4099741	10	9
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+TBMM 85. Yil Cok Programli Anadolu Lisesi	204. Sk. No: 8, Şehzadeler	2745793	3861924	10	4
+Esenyurt İhsan Nakipoğlu Anadolu İmam Hatip Lisesi	1880. Sokak 73, Esenyurt	2866020	4102285	10	9
+Prof. Dr. Mumtaz Turhan Sosyal Bilimler Lisesi	Fatih Cd. No:2, Bahçelievler	2883204	4099528	10	9
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Hızır Reis Kız Anadolu İmam Hatip Lisesi	207. Sk. No:4, Bağcılar	2884123	4102535	10	4
+Şehit Demet Sezen Çok Programlı Anadolu Lisesi	Farabi Caddesi, Ziraat Sk. No:2, Arnavutköy	2871173	4119333	10	9
+Istanbul Notre Dame de Sion Fransız Özel Lisesi	Cumhuriyet Cd. No:127, Şişli	2898623	4104472	10	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Tenzile Erdogan Kiz Anadolu Imam Hatip Lisesi	Yalnız Selvi Caddesi/Asma Sokak No:8, Üsküdar	2906828	4106327	10	9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Emir Murat Ozdilek Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv. No:6, Afyonkarahisar	3055339	3875809	10	9
+Necmiye Mehmet Yazıcı Mesleki ve Teknik Anadolu Lisesi	Mahallesi, 5719. Sk. 18-1, Aksaray	3399084	3835973	10	9
+Uluslararası Pendik Kız Anadolu İmam Hatip lisesi	Yunus Cd. No:4, 34893, Pendik	2921907	4088201	10	9
+Faruk Nafiz Çamlıbel Anadolu İmam Hatip Lisesi	Orta Mahallesi, Sait Halim Paşa Cad No:5, Pendik	2924131	4089042	10	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Rosvita Timur İmrağ Anadolu-Teknik Ve Endüstri Meslek Lisesi	Nazenin Sokak 8/1, Büyükçekmece	2854077	4101464	10	9
+Mecidiyekoy Nazmi Arikan Fen Bilimleri Ortaokul ve Anadolu Lisesi	Çiçekli Bahar Sk. No:2, Şişli	2900328	4106908	10	9
+Prof. Dr. Mehmet Kaplan Ankara Sosyal Bilimler Lisesi	1919. Sokak, Çankaya	3270557	3988939	10	9
+Cevdet Aynur Mayruk Kiz Anadolu Imam Hatip Lisesi	Gemlik	2916528	4042418	10	4
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Lisetteguiltypleasures	Zülfü Tigrel Caddesi 1A, Çankaya	3282787	3984532		9
+Torbali Lisesi	3579. Sk. No:4, Torbalı	2735634	3815203	10	4
+Balıkesir Lisesi	Örnek Sk. No:15, Karesi	2787679	3964569	10	9
+Ataköy Lisesi	Refet Bele Sokak 6, Bakırköy	2886191	4098341	10	9
+Luleburgaz Lisesi	İstasyon Cd. No:28, Lüleburgaz	2735594	4140319	10	9
+Ataturk Lisesi	Adres :, 2317. Sk. O cad no:19, Sultangazi	2886776	4110480	10	9
+Vatan Lisesi	Fatih Sultan Mehmet Blv No:24/6, Eyüpsultan	2894005	4109000	10	9
+Çengelköy Lisesi	Kaldırım Caddesi 11, Üsküdar	2906869	4105512	10	9
+Acipayam Lisesi	Lise Cd, Acıpayam	2934846	3742781	10	9
+Karaman Lisesi	1. İstasyon Cd. No:92 D:1, Karaman	3321506	3719185	10	9
+Ereğli Lisesi	90312. Sokak, Ereğli	3405482	3750825	10	9
+Ereğli Lisesi	Lise Sk. No:9, Ereğli	3142670	4127669	10	9
+İncesu Lisesi	karamustafa paşa mh, İncesu	3518159	3862440	10	9
+Şereflikoçhisar Lisesi	Sağlık Sokak 6, Şereflikoçhisar	3354198	3893741	10	9
+Kalaba Lisesi	Fatih Caddesi 24, Keçiören	3286618	3997443	10	9
+Cankiri Lisesi	Geçit Sk. No:1, Çankırı	3361207	4060005	10	9
+İskenderun Lisesı	Şehit Pamir Caddesi 53, İskenderun	3617063	3658858	10	9
+Malatya Lisesi	Küçük Mustafa Paşa Mah., Hasanbey Cd.No:2, Battalgazi	3831022	3834233	10	9
+Atatürk Anadolu Lisesi	6119. Sk. No:1, Çeşme	2640924	3831352	10	4
+Atatürk Anadolu Lisesi	Sakarya Blv. No:159, Kepez	3068925	3691920	10	9
+Atatürk Anadolu Lisesi	Yıldıztepe Mah, Nazilli	2831818	3792592	11	9
+Atatürk Anadolu Lisesi	Şirinevler Mh., Erkilet Bulvarı No:1, Kocasinan	3547511	3874437	10	9
+Urla Anadolu Lisesi	75. Yıl Cumhuriyet Cd. No:92, Urla	2676720	3832962	10	9
+İpsala Anadolu Lisesi	Bayır Sokak 2, İpsala	2638313	4091798	10	9
+Kesan Anadolu Lisesi	Keşan	2664720	4084817	10	4
+Göynük Fen Lisesi	3012.Sk. No:1, Kemer	3055865	3667538	10	4
+Gazi Anadolu Lisesi	174. Sk. No:100, Muratpaşa	3068414	3688817	10	4
+NİMet AlaettİNoĞLu LİSesİ	Alanya	3198037	3655547	10	4
+Gazipasa Fen Lisesi	Ekmel Mahallesi, Gazipaşa	3231752	3626466	10	9
+Bozyazı Anadolu Lisesi	Hacı Ahmet Mert Cad, Bozyazı	3295336	3610857	10	9
+Pakize Kokulu Lisesi	Turunç Cd. No: 10, Mezitli	3452087	3673842	10	9
+İçel Anadolu Lisesi	Barbaros Hayrettin Paşa Cd, Mezitli	3453278	3673912	10	9
+Gazipasa Anadolu Lisesi	Mevlütlü Cd, Gazipaşa	3229816	3628105	10	9
+Manavgat Anadolu Lisesi	6046. Sokak 1/1, Manavgat	3141965	3678384	10	9
+Mayıs Anadolu Lisesi	Mithat Toroğlu	3461072	3682407	10	9
+Bornova Anadolu Lisesi	Ord. Prof. Dr. Muhiddin Erel Caddesi 15, Bornova	2722087	3844707	10	9
+Bilgince Anadolu Lisesi	Yarendede Cd. No:120, Güzelbahçe	2691137	3837301	10	9
+İnönü Anadolu Lisesi	65/17. Sk. No:28, Karabağlar	2706870	3839432	10	4
+Balçova Anadolu Lisesi	Eren Sk. No:9, Balçova	2705520	3839046	10	9
+Bodrum Anadolu Lisesi	İsmet Paşa Caddesi 36, Bodrum	2740394	3704914	10	9
+Tulpar Havacılık Lisesi	Tulpar Havacılık Lisesi, 8108. Sk. No: 46, Çiğli	2707224	3849006	10	9
+Erol Çakır Lisesi	Ordu Blv No:100, Karşıyaka	2710713	3846873	10	9
+İzmir Karşıyaka Lisesi	Şht. İbrahim Er Sk. no:50, Karşıyaka	2712057	3846301	10	9
+Çimentaş Anadolu Lisesi	Yeşilova Mh., Abdi İpekçi Caddesi, 4160/1 sok. No:46, Bornova	2720490	3843177	10	9
+Cumhuriyet Anadolu Lisesi	Mete Sokak 7, Bergama	2718732	3910569	10	9
+Cumhuriyet Anadolu Lisesi	Zübeyde Hanım Cd. No:31/A, Osmangazi	2901841	4020913	10	9
+Manisa Spor Lisesi	Birlik Cd. No:49, Yunusemre	2738018	3862770	10	9
+Söke Uğur Lİsesi	Konak Mah. Kavakdibi Cad. Kazım Pasajı Kat:2, Söke	2740547	3775297	10	9
+Germencik Anadolu Lisesi	Germencik Caddesi 5	2761727	3786896	10	9
+Efeler Anadolu Lisesi	Albayrak Cd, Efeler	2784985	3784241	10	9
+Nazilli Anadolu Lisesi	173. Sk. No:33, Nazilli	2833646	3791536	10	4
+Odemis Anadolu Lisesi	Altın Ordu Sk. No:2, Ödemiş	2798051	3822713	10	9
+Özlüce Anadolu Lisesi	Zerrin Sokak 33, Nilüfer	2889077	4022353	10	9
+Malcılar Anadolu Lisesi	Çirişhane Mah. Kanalboyu Cd. 3, 3. Eren Sk. No:14, Osmangazi	2904842	4020404	10	9
+Çelebi Mehmet Lisesi	İpekçilik Caddesi 66, Yıldırım	2906761	4017712	10	9
+Çınar Anadolu Lisesi	Koğukçınar, 2, 3. Spor Sk. No:22, Osmangazi	2906785	4020211	10	9
+Yeniceabat Anadolu Lisesi	Yeniceabat Caddesi 110, Osmangazi	2904465	4025678	10	9
+Hürriyet Anadolu Lisesi	2. Söğütlü Sokak 8B, Osmangazi	2900426	4022071	10	9
+Hürriyet Anadolu Lisesi	Hürriyet Cd. No144, Çankaya	3283750	3988071	10	9
+Erenköy Kız Lisesi	Ömerpaşa Sokak 82, Kadıköy	2907350	4097718	10	9
+Tepekent Anadolu Lisesi	Kooperatifler Caddesi 26, Büyükçekmece	2850849	4102700	10	9
+Sefaköy Anadolu Lisesi	Reyhan Cd. no:25/1, Küçükçekmece	2878981	4099268	10	9
+Bahçelievler Anadolu Lisesi	Sarmaşık Sokak 7, Bahçelievler	2885695	4100378	10	9
+Çorlu Anadolu Lisesi	Kısmetağacı No:1, Çorlu	2782472	4115926	10	9
+Luleburgaz Anadolu Lisesi	Rüştü Akın Cd No:2, Lüleburgaz	2734839	4139859	10	9
+Düvenci Anadolu Lisesi	Nazif Balkan Cd. No :1, Lüleburgaz	2735474	4139344	10	9
+Ergene Anadolu Lisesi	3. Cd. No:1, Ergene	2774718	4120885	10	4
+Çerkezköy Anadolu Lisesi	FATİH MAHALLESİ AMBARDERE MEVKİİ ÇINARLI SOKAK NO:2, Çerkezköy	2804485	4128637	10	9
+Istanbul Lisan Merkezi	Yakut Sk. No:10, Bakırköy	2887359	4097924	10	9
+İstanbul Lisan Merkezi	Barbaros Blv. No:9, Beşiktaş	2900696	4104409	10	9
+Arnavutköy Anadolu Lisesi	"Mareşal Fevzi Çakmak Cad, Muhtarlık Karşısı", Arnavutköy	2872492	4120326	10	9
+Davutpaşa Anadolu Lisesi	Koca Mustafapaşa Cd. No:120, Fatih	2893770	4100577	10	9
+Çemberlitaş Anadolu Lisesi	Emin Sinan, Yeniçeriler Cad. & Evkaf Sok., Çemberlitaş, Fatih	2897032	4100797	10	9
+Kemal Atatürk Lisesi	İskele Sk. No:43, Kadıköy	2902812	4099643	10	9
+Avrupa Lisanları Merkezi	Çukurçeşme Cd, Gaziosmanpaşa	2891116	4105823	10	9
+Gaziosmanpaşa Anadolu Lisesi	1062. Sk. No:8, Gaziosmanpaşa	2889730	4107615	10	4
+Eyüpsultan Anadolu Lisesi	Silahtarağa Cad Silahtarağa Cad, Mh No:4, Eyüpsultan	2893453	4105097	10	9
+Kağıthane Anadolu Lisesi	Ayazma Cad. No:22 No:22, Kağıthane	2898352	4108294	10	9
+Kabataş Erkek Lisesi	Çırağan Cd. No:40, Beşiktaş	2902235	4104666	10	9
+Ayazaga Anadolu Lisesi	192. Sk. No:2, Sarıyer	2900091	4112374	10	4
+Cengizhan Anadolu Lisesi	Halim Sk no 16, Kağıthane	2900468	4108147	10	9
+Heybeliada Anadolu Lisesi	Heybeli Mektep Sk. No.24, Adalar	2909431	4088018	10	9
+Gülkent Anadolu Lisesi	6 Mart Atatürk Cd No:66, Isparta	3056236	3776151	10	9
+Çal Anadolu Lisesi	Denizli Cd, Çal	2940804	3807151	10	9
+Selçuklu Anadolu Lisesi	Erdemler Sk. No:2, Selçuklu	3250255	3793540	10	9
+Erbil Koru Lisesi	Naima Sokak 36, Selçuklu	3249411	3791234	10	9
+Fatih Anadolu Lisesi	Fatih Sultan Mehmet Mahallesi (Eski Orhan Tepe) 605. Sok, İskenderun	3620932	3661605	10	9
+Selçuklu Fen Lisesi	Tezcanlar Sokak 22, Selçuklu	3252782	3798868	10	9
+Ümitköy Anadolu Lisesi	2483. Cadde 29, Çankaya	3269810	3989611	10	9
+Abdulkadir Paksoy Lisesi	Seyhan	3531751	3700256	10	4
+Borsa Anadolu Lisesi	Borsa Cad, Seyhan	3531790	3700678	10	9
+Farabi Anadolu Lisesi	Ayvalı Mah Seval Cad, Soylu Sk. No17, Keçiören	3281591	3998123	10	9
+Karacan Anadolu Lisesi	24. Sokak 3A, Sincan	3258555	3995990	10	9
+Bağlıca Anadolu Lisesi	Etimesgut	3261912	3988823	10	4
+Adana Anadolu Lisesi	Turgut Özal BLV. Kurttepe Kavşağı, Çukurova	3528246	3704770	10	9
+Adana Kiz Lisesi	Süleyman Demirel Bul, Çukurova	3529149	3705295	10	9
+Melikgazi Kayseri Lisesi	Mh. Kızılırmak Cad, Melikgazi	3548841	3871666	10	9
+Yahyagazi Anadolu Lisesi	Kayseri Cd. No:46, Yahyalı	3536187	3810812	10	9
+Gölbaşı Anadolu Lisesi	"Sakarya Cad, Sakarya Cad", Gölbaşı	3278736	3978696	10	9
+Ankara Fen Lisesi	Çankaya	3280783	3987589	10	4
+Cumhuriyet Fen Lisesi	Kazakistan Cd. 12. Sokak D:3, Çankaya	3282225	3991931	10	9
+Şeker Anadolu Lisesi	Şehitler Cd. No:14, Melikgazi	3541821	3873967	10	9
+ahmet erdem lisesi	Susurluk Sk, Kocasinan	3551072	3873723	10	9
+Denge Anadolu Lisesi	Cinnah Cd. No:15 06680, Çankaya	3285838	3989764	10	9
+Yalova Anadolu Lisesi	Fatih Cad., Spor Sok. No:7, Yalova	2926326	4065403	10	9
+Uluğbey Anadolu Lisesi	Altınay Caddesi 70, Altındağ	3290493	3996024	10	9
+Pendik Anadolu Lisesi	Hatboyu Cd. No:16, Pendik	2922431	4088009	10	9
+Gebze Anadolu Lisesi	Yeni Bağdat Caddesi 651, Gebze	2944402	4080370	10	9
+Harezmi Anadolu Lisesi	Ataşehir Atatürk Mh Girne Caddesi, İlbey Sk. No:8	2913039	4098666	10	9
+Üçgen Anadolu Lisesi	Eryaman / ANKARA Yol Tarifi Al, 1408. Cadde No:19/H, Etimesgut	3265889	3996681	10	9
+Bolu Spor Lisesi	Zerdali Sk. No:260, Bolu	3162132	4072462	10	9
+Etlik Anadolu Lisesi	Gen. Dr. Tevfik Sağlam Cd No:182, Keçiören	3283485	3998381	10	9
+Çorum Fen Lisesi	Çorum	3492660	4053800	10	4
+Ağva Anadolu Lisesi	Karaağaç Cd. No5, Şile	2985361	4113285	10	9
+Sakarya Anadolu Lisesi	Alan İçi Sk, Serdivan	3036262	4077315	10	9
+Köprülüler Anadolu Lisesi	Esentepe 20, Vezirköprü	3547478	4113617	10	9
+Kozlu Anadolu Lisesi	Bilgi Sk. No:2, Kozlu	3173330	4143197	10	9
+Payas Anadolu Lisesi	Ahmet Yesevi Caddesi 45, Payas	3622239	3675363	10	9
+Osmaniye Fen Lisesi	Liseler Kampüsü Fakıuşağı, Osmaniye	3622651	3705349	10	9
+Osmaniye Atatürk Lisesi	Lise Sk. No:17, Osmaniye	3624833	3707729	10	9
+Şarkışla Anadolu Lisesi	Şarkışla	3642018	3935740	10	4
+Bafra Anadolu Lisesi	Bafra	3592014	4156178	10	4
+Ondokuzmayıs Anadolu Lisesi	19 Mayıs	3609146	4147795	10	4
+Samsun ATAL Lisesi	Atatürk Bulvarı 163, Atakum	3623917	4135357	10	9
+Göktürk Havacılık Lisesi	Yıldız Cd. NO: 49, İlkadım	3628806	4129311	10	9
+Teknonet Fen Lisesi	Dr. Nizamettin Özgül Sokak 16, Şehitkamil	3734785	3707444	10	9
+Bağlarbaşı Anadolu Lisesi	Şht. Bünyamin Dinç Sk. No:6, Şahinbey	3737288	3701641	10	9
+Salıpazarı Anadolu Lisesi	Samsun	3682420	4107766	10	4
+Sivas Fen Lisesi	Sivas Belediyesi	3705758	3972580	10	4
+Terme Fen Lisesi	Kozluk, Terme	3711080	4112974	10	9
+Elbistan Dulkadiroğlu Lisesi	Yunus Emre Mh. Aslı Sk. Pk:46300 Elbistan/kahramanmaraş	3721753	3819191	10	9
+Gaziantep Lisesi Lokali	Akyol Mah. Eblehan cad, Üstünsoy Gç. No: 5, Şahinbey	3737503	3706099		9
+Kastamonu Abdurrahmanpasa Lisesi	125. Yıl Atatürk Cd. No:3 No:3, Kastamonu	3377678	4137569	10	9
+Çaycuma Açı Lisesi	Tuna Caddesi 19, Çaycuma	3206947	4142763		9
+Adıyaman Fen Lisesi	Esentepe Cd, Adıyaman	3824775	3777983	10	9

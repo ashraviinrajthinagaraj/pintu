@@ -1,0 +1,401 @@
+#3_56_80 3_81_75 3_76_80 3_75_74 3_86_80 3_53_80 3_56_82 3_72_72 3_72_82 3_77_73 3_68_75 3_62_78 3_61_73 3_52_81 3_55_76 3_58_74 3_64_74 3_76_75 3_85_74 3_52_76 3_53_77 3_53_76 3_52_80 3_61_77 3_54_76 3_57_82 3_53_79 3_65_79 3_53_78 3_58_81 3_53_81 3_53_82 3_53_83 3_58_75 3_56_73 3_59_72 3_59_73 3_58_73 3_70_77 3_74_74 3_55_75 3_58_79 3_59_78 3_55_78 3_58_80 3_80_75 3_57_81 3_60_72 3_55_79 3_54_79 3_62_73 3_64_72 3_65_72 3_63_73 3_64_73 3_65_73 3_67_72 3_66_73 3_55_80 3_75_81 3_60_75 3_57_75 3_68_73 3_69_73 3_70_73 3_54_75 3_54_74 3_57_78 3_54_77 3_58_82 3_73_81 3_54_81 3_57_76 3_54_78 3_60_81 3_70_74 3_54_80 3_55_74 3_55_77 3_56_75 3_56_74 3_57_73 3_56_76 3_56_77 3_56_78 3_57_80 3_56_79 3_57_79 3_72_74 3_55_81 3_65_75 3_64_75 3_54_82 3_55_82 3_55_83 3_54_83 3_76_81 3_61_75 3_59_81 3_73_75 3_72_73 3_69_79 3_59_74 3_61_74 3_60_74 3_62_81 3_63_75 3_63_74 3_76_76 3_79_82 3_59_80 3_66_74 3_58_76 3_58_77 3_58_78 3_81_82 3_73_80 3_60_79 3_62_76 3_62_77 3_61_79 3_63_77 3_63_76 3_64_76 3_63_78 3_64_79 3_60_78 3_65_76 3_71_74 3_68_82 3_60_76 3_65_74 3_82_74 3_68_76 3_69_75 3_69_77 3_82_75 3_71_77 3_70_76 3_71_76 3_70_75 3_67_77 3_66_78 3_66_79 3_68_78 3_70_79 3_70_78 3_71_78 3_67_79 3_78_77 3_60_80 3_61_80 3_59_82 3_62_80 3_61_81 3_63_81 3_66_80 3_65_80 3_66_81 3_67_81 3_69_81 3_71_81 3_60_82 3_61_82 3_64_81 3_62_82 3_65_82 3_70_80 3_63_82 3_71_72 3_67_82 3_73_72 3_74_73 3_71_80 3_72_80 3_72_76 3_72_75 3_72_78 3_73_76 3_71_83 3_73_74 3_73_79 3_73_82 3_74_81 3_74_79 3_70_81 3_74_82 3_74_76 3_74_77 3_86_77 3_68_83 3_64_83 3_75_73 3_75_75 3_75_76 3_77_76 3_77_75 3_77_74 3_78_76 3_79_74 3_80_73 3_78_75 3_80_74 3_81_74 3_78_79 3_79_78 3_79_79 3_80_77 3_79_77 3_75_79 3_75_80 3_67_83 3_66_83 3_65_83 3_66_84 3_70_84 3_69_82 3_81_79 3_77_79 3_77_81 3_78_81 3_79_81 3_78_80 3_77_82 3_78_82 3_75_82 3_80_81 3_82_82 3_83_76 3_82_77 3_83_78 3_84_76 3_82_79 3_83_74 3_84_74 3_84_79 3_85_79 3_84_77 3_86_78 3_87_79 3_86_79 3_88_79 3_87_77 3_86_76 3_86_81 3_88_75 3_87_81
+Hukul Pide	Avşar Sk, Yenipazar	2819413	3782314	1	9
+Hukumdar Sofrasi	Kennedy Cad. No:23, Bakırköy	2887755	4097498	1	9
+Hükümdar Sofrası	Sütçü Yolu Cd. no:61/A, Ataşehir	2909617	4098658	1	9
+Alkan Hukuk Danışmanlık	Yeşilırmak Caddesi 5, Kepez	3071499	3691446		9
+Saydam Hukuk Danışmanlık ve Arabuluculuk	Recai Güreli Cd. No:32 D:103, Menteşe	2836154	3721640		9
+Kula Hukuki Danışmanlık ve Avukatlık Bürosu	Adalet Mahallesi , 1593/1. Sk. No: 65 D:K:4, D:7, Bayraklı	2718089	3845533		9
+VakıfBank Bursa Hukuk İşleri Müdürlüğü	Atatürk Cd. No: 48 Kat: 2, Osmangazi	2906582	4018321	12	9
+Kayseri Avukat Duran Hukuk Bürosu	Sümer Hukuk Plaza, Oymak Cd. B blok Kat:10 D:60, Kocasinan	3547278	3873447		9
+Hükümet Konağı	Mustafakemalpaşa	2841361	4003553		4
+Hukuk Plaza	Tekin Sokak 6, Kocasinan	3548513	3872416		9
+Antalya Hukuk	Fener, Fener Mah. Lara Cad, 1964. Sk. No:27 Antalya Evleri Sit No:27, Muratpaşa	3075475	3684993		9
+Hükümdar Kebap	İstiklal Cd. No:105, Avcılar	2870353	4100205	1	9
+Hukuk Fakültesi	Isparta	3053511	3782786	11	4
+Hukuk Fakültesi		2992598	4082191	11	4
+Hukukcular Towers	Mustafa Kemal Paşa Caddesi, Seyitgazi Sokağı No:66, Kartal	2918076	4091110		9
+Esenboğa Hukuk	Şht. Ömer Halisdemir Blv No:63, Keçiören	3287439	3996768		9
+Demre Hükümet Konağı	Çevre Yolu Cd, Demre	2997473	3624194		9
+Akdeniz Hukuk Fakültesi	Akdeniz Ünv, Konyaaltı	3065364	3689314	10	9
+Aygüneş Hukuk Bürosu	Avcı Sk. No:4/12, Kuşadası	2726180	3785591		9
+DEÜ Hukuk Fakültesi	Buca	2719702	3837209	11	4
+Torbalı Hükümet Konağı	Mithatpaşa Cd, Torbalı	2735749	3815469		9
+Kalkan Hukuk Bürosu	Şair Eşref Bulv. No: 80, Güneş Apt K: 7, D: 20, Konak	2714512	3843419		9
+Karasu Hukuk Bürosu	Hatuniye Cd. No:7, Bergama	2717719	3911642		9
+Bornova Hükümet Konağı	Mustafa Kemal Cad, Bornova	2721951	3846643		9
+Kandemir Hukuk Bürosu	Hastane Cd. No:44 Kat:2, Merkezefendi	2908197	3778303		9
+Hukumran Gayrimenkul ve Otomotiv	556/1 sok No:5/B, Merkezefendi	2902214	3778569		9
+Guzelkent Hukukcular Sitesi	Rafetbey Cad, Büyükçekmece	2852028	4100547	4	9
+Kulaçoğlu Hukuk Bürosu	Eser İş Merkezi, Esentepe Mahallesi Kasap Sokak No:18 Kat: 8 Daire:, İstanbul	2901194	4106756		9
+Özkurt Hukuk Bürosu	Erenler Mahallesi, Sakarbaba Caddesi,kuriş iş merkezi,No:98 ofis:4	3039842	4076743		9
+Gaziosmanpaşa Hükümet Konağı	Gaziosmanpaşa	2891148	4105859		4
+Gürhan Hukuk Bürosu	Çayyolu Mahallesi Saltoğlu Bulvarı 2709 Sokak, Ihlamur Villaları No:18, Çankaya	3269803	3987699		9
+Güner Hukuk & Danışmanlık	Vatan Cd. No:48 D:202, Kağıthane	2898096	4107449		9
+Ota Hukuk Bürosu	Akat Mahallesi, Yıldırım Oğuz Göker Sk. Numara:10, Beşiktaş	2902256	4108810		9
+Aksan Hukuk Bürosu	Konaklar Mahallesi Zeki Müren Sokak No:7 Aksan, Binası 4, Kağıthane	2901237	4108607		9
+Akman Hukuk ve Danışmanlık	Mazhar Babalık Sk. No:6, Karatay	3249531	3787306		9
+Mutlu Hukuk Bürosu	Yapı Kredi Bankası Üstü, İsmet Paşa Cd. No:30, Karaman	3321503	3718314		9
+Ayde Hukuk ve Danışmanlık	Vatan Cd. No:19/9, Sincan	3258097	3996309		9
+Sembol Hukuk Bürosu	Berk Sokak 10, İzmit	2993922	4076468		9
+Kozlu Hükümet Konağı	Kozlu	3174222	4143555		4
+Asil Hukuk ve Danışmanlık	Adnan Menderes Mah. Adnan Menderes Cad No:13 Akçim İş Merkezi Kat:4, Osmaniye	3623605	3706451		9
+Bursa Maya Hukuk Bürosu	Yılmar Plaza, Söğüt Sk. No:24 Kat. 4 Daire. 33, Nilüfer	2899868	4021770		9
+Öztürk & Kökbudak Hukuk Bürosu	Melikşah, Yeni Meram Cd. No: 24/6	3247271	3786949		9
+Aysun Yağcı Hukuk Bürosu	3en2 Çay Konakları, Erenköy Cd. No:32/1, Melikgazi	3551918	3869206		9
+Ufuk Üniversitesi Hukuk Fakültesi	Kızılcaşar - İncek Yolu, Gölbaşı	3273022	3982630	11	9
+Gazi Üniversitesi Hukuk Fakültesi	Çankaya	3282719	3993422		4
+Burger King - Gebze Hükümet	Hükümet Cd. No: 109, Gebze	2943696	4079747	3	9
+Sakarya Üniversitesi Hukuk Fakültesi	Esentepe Kampüsü, Serdivan	3033656	4074075		9
+Haşim Özdal Hukuk Bürosu	Çarşıbaşı Mah.Sarraflar Sok.Yuvam Apt.Kat:2 Daire:5 Mavi Çarşı Üstü, Sivas	3701867	3975021		9
+Atatürk Üniversitesi Hukuk Fakültesi	Yakutiye	4123431	3989559		4
+Istanbul Kultur Universitesi Hukuk Fakultesi	Dumlupınar Cd. Yanyolu No:22, Bahçelievler	2884071	4099231	11	9
+Guden Law Firm / Hukuk Bürosu	Varyap Meridian C Blok Kat 23 D 172, Ataşehir	2910113	4099949		9
+Arabulucu Avukat Gizem KÖKTEN Hukuk Bürosu	Hamdi Paşa Sk. No:1/16, İlkadım	3634526	4127748		9
+Hükümet Konağı	Barış Cd. No:4, Bismil	4066394	3785164		9
+Hükümet Konağı	Şebinkarahisar	3842153	4028866		4
+Hukukçular Sitesi	Velibaba Mah, Pendik	2925977	4089149	4	9
+Akca Hukuk	Konyaaltı Caddesi 4, Muratpaşa	3069723	3688571		9
+GG HUKUK	Mersin Adalet Sarayı Karşısı: Mahmudiye Mah. 4820 Sk. Soylu Business, Akdeniz	3461995	3680198		9
+Hükümran Sofrası	İmrahor İlyasbey Cd. No:133, Fatih	2892538	4099468	1	9
+Hükümet Cami	Yahya Kemal Cd, Bucak	3058689	3745759	8	9
+Of Hükümet Konağı	Cumhuriyet Cad, Of	4027007	4094810		9
+Ufler Hukuk Burosu	MELTEM MAH. 3839 SOK. GÜNEŞ SİT B BLOK K.1 D.4, Muratpaşa	3066554	3689338		9
+Menemen Hükümet Konağı	1430. Sk. No:3, Menemen	2707236	3861202		4
+Manisa Hükümet Meydanı	1 Anafartalar Mah, Atatürk Bul, Manisa Valilği Önü, Merkez, Şehzadeler	2743417	3861459		9
+Simav Hükümet Konağı	Simav	2897887	3909229		4
+Tarlacı Hukuk Bürosu	518. Sokak, Osmangazi	2906648	4023828		9
+Kayamen Hukuk ve Danışmanlık	Beylikdüzü	2862539	4100474		4
+Park Hukuk Bürosu	Lavanta Sk. No:1, Bakırköy	2887389	4099693		9
+Ayaydin Hukuk Ve Malimusavirlik	Yeniçeriler Caddesi 5, Fatih	2897082	4100842		9
+HYG Hukuk Burosu	HYG Hukuk Bürosu, Sinanpaşa Mah. Ihlamurdere Cad, Alaybeyi Sk 22/2, Beşiktaş	2900377	4104385		9
+Sahbudak Hukuk ve Danismanlik	Yıldız Posta Cd. No:30 Kat:7 Daire:20, Beşiktaş	2900747	4106614		9
+Zafer Hukuk Bürosu	Topoglu Apt, 858/1. Sk, Merkezefendi	2908566	3777211		9
+Ürgüp Hükümet Konağı	Güllüce Cd. No:2, Ürgüp	3491407	3863197		9
+Dizdaroglu Hukuk & Arabuluculuk	1476. Sk. No:14/12, Çankaya	3280244	3990580		4
+Tahancı Hukuk Bürosu	1480. Sk. Besa Kule İş Merkezi No:2 A Blok Kat:14 Daire No:52, Çankaya	3280367	3990928		9
+Kati Hukuk ve Danışmanlık	Cevizlidere Cd. No:104 D:12, Çankaya	3281846	3987340		9
+Güven Hukuk ve Arabuluculuk	Sahabiye Mh. Kalenderhane Cd. Yücel Apt. A Blok K:1 N:2, Kocasinan	3548985	3872493		9
+Prav Hukuk Bürosu	Ada Caddesi 8, Altındağ	3285724	3992462		9
+Gemlik Hükümet Konağı	Kumsal Sok, Gemlik	2915464	4043136		9
+Dolunay Hukuk Bürosu	Sahrayıcedit Mah.Güzide Sok. Şişikler Plaza D Blok no:14 / 10, Kadıköy	2908977	4098449		9
+Mg Hukuk Burosu	İçerenköy Mah. Kozyatağı Kavşağı, Topçu İbrahim Sk. No:7 K:4 D:10, Ataşehir	2910039	4097415		9
+Duransoy Hukuk Bürosu	Bumerang Kartal(Özkartallar, Aliağa Sk. No:9	2918001	4091758		9
+Helvacı Hukuk Bürosu	Zuhal Caddesi 46E, Maltepe	2915733	4092165		9
+Nallihan Hukumet Konagi	No:, Sıhhıye Cd. No:30, Nallıhan	3135174	4018859		9
+Bekiroğlu Hukuk Bürosu	Hafız Binbaşı Caddesi 32, İzmit	2993874	4076327		9
+Alaplı Hükümet Konağı	Kabristan Cd, Alaplı	3138933	4117816		9
+Safranbolu Hukumet Konağı	Kalemeydanı Sk, Safranbolu	3269061	4124557	21	9
+Defne Hükümet Konağı	Defne, Antakya	3614487	3619565		9
+Düziçi Hükümet Konağı	Düziçi	3646132	3724817		4
+Atay Hukuk Bürosu	İpek Apartmanı, Fevzi Çakmak Blv. No: 159/2, Şehitkamil	3735116	3708796		9
+Akkuş Hükümet Konağı	İstiklal Cd. No:117, Akkuş	3701783	4078954		9
+Sinop Hükümet Konağı	Hükümet Meydanı 4, Sinop	3515190	4202688		9
+Şiran Hükümet Konağı	Şiran	3912442	4019110		4
+Besikduzu Hukumet Konagı	Sahil Cad, Beşikdüzü	3923135	4105248		9
+Arsin Hükümet Konağı	Atatürk Cd. No:17, Arsin	3993765	4095365		9
+Sahin Demir Hukuk Burosu	Küçükhasbahçe Mah. Küçükhasbahçe Cad. Küçüker Hukuk Plaza No:3/10, Alanya	3200960	3655362		9
+Yıldız & Düzen Hukuk Bürosu	Bahçeler Caddesi 5, Akdeniz	3462228	3680328		9
+Eroglu Hukuk ve Danismanlik Burosu	Karahan Iş Mek, Fatih Cad. No:1 Kat:3/310, Bornova	2718048	3843973		9
+Ödemış Beydağ Hükümet Konaği	Beydağ	2820993	3808689		4
+CFK Hukuk ve Danışmanlık Bürosu	Mahmutbey Cd. No:130 Kat:4 D:8, Bağcılar	2883370	4103351		9
+Yamanay Hukuk Ve DaniŞManlik BÜRosu	Betül Apartmanı, Alpay İzer Sok. No:14/6, Bakırköy	2887352	4099645		9
+Kocatepe Üniversitesi Hukuk Fakültesi	ANS Kampüsü, Afyonkarahisar, Gazlıgöl Cd	3053114	3882736		9
+Turk & Turk Hukuk Burosu	Cevat Yurdakul Caddesi 6B, Seyhan	3533110	3700539		9
+Ar-Ge Hukuk Bürosu	Prof. Dr. Necmettin Erbakan Caddesi 58, Sincan	3260405	3995114		9
+Bulut and Sayin Hukuk Burosu	Yeşilırmak Cd. No:4/2, Çankaya	3284945	3992464		9
+Avcıoğlu Hukuk ve Arabuluculuk Bürosu	Güvenevler Mahallesi, Güneş Sokak, No:1/5, Çankaya	3285756	3990054		9
+Yalova Üniversitesi Hukuk Fakültesi	Yalova Armutlu Yolu	2921611	4065083	11	9
+ENEREM Hukuk ve Danışmanlık Bürosu	Dadaş Sk. No: 8 D:6, Kartal	2917769	4091191		9
+Demirel Hukuk ve Danismanlik Burosu	Cahit Zarifoğlu Cd. Sarnıçhan İş Merkezi No 13 Kat 2 Ofis 22, Körfez	2978715	4076138		9
+ATA HUKUK Bürosu - Samsun	Talimhane Caddesi 55, İlkadım	3633408	4128556		9
+PTT Hükümet Konağı Şubesi	Atatürk Blv. No:115, Giresun	3836755	4090794	23	9
+Çaykara Yeni Hükümet Konağı	Çataklı Çayı, Çaykara	4024110	4074615		9
+İzmir Bakırçay Üniversitesi Hukuk Fakültesi	Kaynaklar Cd. No:115 A Blok, Menemen	2696383	3858163	11	9
+Afyon Kocatepe Üniversitesi Hukuk Fakültesi	ANS Kampüsü, Afyonkarahisar, Gazlıgöl Cd	3053106	3882745		9
+Avukat Özgün Poyraz (Poyraz Hukuk Bürosu)	Mansurdede Mah Atatürk Bulvarı (30 metrelik yol) Garanti Bankası, Karaman	3321498	3718164		9
+MCT HUKUK VE DANIŞMANLIK - Av. Mesut Can TARIM	Balgat Ceyhun Atuf Kansu Caddesi No:50, Çankaya	3281647	3990231		9
+HUKÖY	Akarca Sk, Mersin	3436820	3692313	4	9
+HUKÖY	Akarca Sk, Mersin	3441121	3687870	4	9
+Hukumet Konagı	Aydın Güven Gürkan Caddesi, Halfeti	3794544	3722921		9
+Hükümet Konağı	Şahindere Mah, Kağızman	4311991	4014108		9
+Beylerbeyi Hukuk	Belek Cd. No: 19/B, Serik	3108171	3691063		9
+Akbaba Hukuk	Akdeniz Mahallesi, Atatürk Caddesi, Mehmet Şanlı Iş Merkezi, No: 150, Konak	2713300	3842814		9
+Çetin Hukuk	Yunus Emre Mah. 10072. Sok no:14 Üstat Yapı Yıldız Ofis d:9 Elbistan	3718847	3820221		9
+Lapseki Hükümet Konağı	Menderes Cd. No:1, Lapseki	2668374	4034658		9
+Yakar Hukuk Bürosu	Çetin Emeç Caddesi 34, Manavgat	3143460	3678440		9
+KK Hukuk Bürosu	Futbol Sk. No:40, Söke	2740173	3774911		9
+Canik Hukuk Burosu	Tuna Mah. 1671 Sk. No: 105/4 K: 3, Karşıyaka	2711591	3845773		9
+Ozbek Hukuk Burosu	Sezenler Caddesi 9, Çankaya	3285184	3992627	4	9
+Edremit Hükümet Konağı	İnönü Caddesi 48A, Edremit	2702299	3959306		9
+Havran Hükümet Konağı	50. Sk. No:2, Havran	2710098	3955909		3
+Bergama Hükümet Konağı	24. Sk, Bergama	2717619	3911767		3
+Menderes Hukuk Bürosu	İzmir Blv. No:10, Efeler	2784084	3783858		9
+Balyeli HUKUK Bürosu	İzmir Caddesi 7, Kemalpaşa	2741546	3842796		9
+Avci Hukuk BÜRosu	Cumhuriyet Caddesi 20, Bağcılar	2883064	4103111		9
+Hukumet Konagı Sarıgol	Sarigöl	2869695	3823805		3
+Toğan Hukuk Bürosu	Sanayi Sk. No:14 D:1, Bandırma	2797794	4034727		9
+Derdıyok Hukuk Danismanlik	4. Tan Sk. Güzeler İş Merkezi No:14 No :303 - 304, Osmangazi	2906969	4019455		9
+Bucak hukuk bürosu	Karaağaç Sk, Küçükçekmece	2877696	4098483		9
+İstanbul Hukuk Bürosu	Turgut Özal Millet Caddesi No:84 D:406, Fındıkzade Sokağı, Fatih	2894018	4101228		9
+Sultangazi Hukumet Konagı	Uğur Mumcu Mahallesi, Sultangazi	2887767	4110839		9
+Yetkin Hukuk Yayınları	Strazburg Cd. No:31, Çankaya	3285159	3992778	33	9
+Vedat Hukuk Yayinlari	Abide-i Hürriyet Cd No:207, Şişli	2898728	4106448	33	9
+Atamer Hukuk Bürosu	Mecidiyeköy Yolu Cd. No:12, Şişli	2899218	4106812		9
+Eğirdir Hükümet Konağı	8. Sk, Eğirdir	3085205	3787551		3
+Tuana Hukuk Bürosu	2. Yay Sk. No:2 D:1, Uşak	2941282	3867002		9
+Umay Hukuk Bürosu	İnönü Cd. No:96, Çay	3102325	3859325		9
+Sak Hukuk Ve Danışmanlık	Cumhuriyet Cd. No:38 D:F, Çay	3102282	3859157		9
+Özel Hukuk Bürosu	Büyük PTT Yanı, Ceyhan	3580891	3702366		9
+Litai Hukuk Bürosu	Hanımeli Sk. Karacabey Apartmanı No:35/8, Çankaya	3285150	3992541		9
+Özsoy Hukuk ve Danışmanlık	Barbaros Mh 3304 Sk.Garanti Plaza Kat 8 Daire 42 / 43 Bina No 13, Kocasinan	3547269	3873558		9
+Serdar Hukuk Burosu	Tugay Yolu Cd. Ofisim İstanbul Plazaları B Blok No 20 K 5 D 26, Maltepe	2916597	4091817		9
+Olcay Hukuk Izmit	Şahabettin Bilgisu Caddesi 1d, İzmit	2993767	4076403		9
+Pazar Hukumet Konagı	Şehit Hüseyin Kocabaş Ortaokulu, Pazar	3628432	4027665		9
+Hukukçular İş Merkezi	6 Sok, Şehitkamil	3735407	3708891		9
+Kurucaşile Hükümet Konağı	Atatürk Cd, Kurucaşile	3271752	4184560		9
+Guce Hukumet Konagı	Güce mahallesi merkez	3880602	4089328		9
+Torul Hükümet Konağı	Atatürk Cd. No:120, Torul	3929622	4056048		9
+Düzköy Hükümet Konağı	Düzköy	3942631	4087527		3
+Nusaybin Hükümet Konağı	İsmail Irmak Blv, Nusaybin	4121611	3707826		9
+Bulur Hukuk Bürosu & Arabuluculuk	Akdeniz Mahallesi Atatürk Caddesi Çırpıcı İş Merkezi No: 77 D:, D:502, Konak	2713265	3842633		9
+Abatay Hukuk ve Danışmanlık Bürosu	4. Aral Sk. Avukatlar İş Mrk No:28-30/1-2, Osmangazi	2906867	4019186		9
+Ks Hukuk Ve DaniŞManlik BÜRosu	Pınar Ap, Çam Fıstığı Sk. No:8 D:8, Kadıköy	2906920	4096849		9
+Tüzel&Gülşen Hukuk Bürosu	Küçükçekmece Adliyesi Yanı, Babacan Port Royal	2872129	4098074		9
+Girgin Hukuk ve Danışmanlık Bürosu	Ulus Cd Fatih İş Merkezi Kat:2 No:302, Çatalca	2845887	4114241		9
+Ceyhan Kaymakamlığı Hükümet Konağı	Kızılay Cd. No:70, Ceyhan	3581678	3702599		9
+Yılmaz ve Çolak Hukuk Bürosu	Akbank Binası, Kemal Güneş Cd. No:145 Kat:4, Karabük	3261765	4119565		9
+Mersin 4. Asliye Hukuk Mahkemesi	Mersin Adalet Sarayı, Akdeniz	3462141	3680328		9
+Avukat Ege Erbaş Hukuk Bürosu	19 Mayıs Cd. no: 12, Didim	2726990	3737000		9
+Everest Hukuk Avukatlik ve Arabuluculuk Burosu	288/1 Sk. No:6 K:7 D:19, Bayraklı	2718343	3845097		3
+Kazim Demir Danışmanlık and Hukuk Bürosu	Emirbeyazıt Mahallesi Zübeyde Hanım Cad Üntaş Rezidans C Blok Kat:4, Menteşe	2836090	3721118		9
+Yavuz&Uyanık&Akalın Hukuk Bürosu	Tepecik Yolu Dalmaz Konut Apt. No:82/5 Etiler, Beşiktaş	2903333	4108651		9
+Eskişehir Osmangazi Üniversitesi Hukuk Fakültesi	Osmangazi Ünv. No:38, 26040, Odunpazarı	3048324	3975201	11	9
+Avukat Özge Kaymakcıoğlu Hukuk Bürosu ve Danışmanlık	1561. Sokak 7, Muratpaşa	3072560	3688242		9
+Bozyazı hükümet oto elektirik& klima& anahtar	Bozyazı	3297652	3610760	27	3
+İzmir Kâtip Çelebi Üniversitesi Hukuk Fakültesi	Balatçık Mahallesi Havaalanı Şosesi Caddesi No:33/2 Merkezi Ofisler-1, Çiğli	2703201	3851448	11	9
+Kırklareli Sulh Hukuk Mahkemesi Satış Memurluğu	Bademlik Mah, Kırklareli	2720557	4173794		9
+Avukat Yaşar Öksüz - Öksüz Hukuk Bürosu	Nispetiye Caddesi No:56 K:4, Beşiktaş	2902746	4107752		9
+Op.Dr.Kemal Hükmen - Kadın Hastalıkları ve Doğum Uzmanı	İsmetinönü-1. Cadde 36, Tepebaşı	3051727	3977681	6	9
+Avukat Sema Kadir - Seka Hukuk Bürosu	İzmir-1 Cd. No:11-8, Çankaya	3285282	3992421		9
+Dokuz Eylül Üniversitesi Hukuk Fakültesi 2011 Girişliler	Dokuzçeşmeler Kampüsü, Buca	2718252	3838554	11	9
+AVUKAT KENAN UYSAL HUKUK OFİSİ İSTANBUL 1991	Yıldırım Sokak no 2 C E Blok D: 61 Büyükdere Caddesi No:52, Kadıköy	2904955	4099396		9
+Avukat Nazan Akca Subasi Akca Hukuk ve Danismanlik	Özen Plaza, 60081. Sk. No:4 Kat: 9 D: 27, Seyhan	3531183	3700177		9
+HUKÖY	Akarca Sk, Mersin	3441467	3687880	4	9
+Hukuk Bürosu	Necatibey Cad. Balıkçıoğlu İşhanı. No: 4-6/175 Kat:9, Sıhhiye, Çankaya	3285456	3992702		9
+Bayır Hukuk	Cinnah Cd. 67/10, Çankaya	3285597	3989120		9
+Hekim Hukuk	Hatboyu Caddesi 16, Tuzla	2930031	4084316		9
+Ema Hukuk	Kılıçdede mahallesi Alkan sokak Kemal Öney Apt no:3 kat 3 daire 10, İlkadım	3635017	4127882		9
+Kaynar Hukuk	Uzun Sokak 3, Ortahisar	3972992	4100497		9
+Şah Hukuk Bürosu	Bican Bağcıoğlu Ykş. Sok. No:9, Fatih	2893275	4102071		9
+Arslan Hukuk Bürosu	Soğuksu, Toroslar Cd.,Pınarlar Sitesi B Blok No:47 Kat:5 D:13, Muratpaşa	3067486	3689645		9
+Selçuk Hükümet Konağı	Atatürk Cd. No:151, Selçuk	2736713	3794449		9
+Kabalcı Hukuk Bürosu	Megapol Tower, Anadolu Cd. No:41 K:8, Bayraklı	2716791	3845733		9
+Tayaz Hukuk Bürosu	Anadolu Cd. No:40 K:5 D:507, Bayraklı	2717037	3845306		9
+YILDIRIM Hukuk Bürosu	1128. Sk. No:1, Altınordu	3792225	4097406		3
+HK Hukuk Bürosu	Konak Mah. Cumhuriyet Bulvarı Gümrük İş Hanı NO:38 K:6/608	2713124	3842221		9
+Hükümet Çay Bahçesi	Bigadiç	2813176	3939178	2	3
+Uludağ Hukuk Bürosu	HAS PLAZA, Panayır Mah. İstanbul Cad. No:395 / No:14, Osmangazi	2906228	4023758		9
+Filis Hukuk Burosu	Muratlı Caddesi, Poyrazlar İş Hanı Kat: 1 No: 11, Süleymanpaşa	2751113	4097858		9
+Lüleburgaz Hükümet Konağı	Lüleburgaz	2737142	4139014		3
+Gurcun Hukuk Burosu	Öztrak Cd. NO:61 D:202, Çerkezköy	2800105	4128788		9
+Yılmaz Hukuk ve Danışmanlık	Kartaltepe Mahallesi Limonçiçeği Sok. No:21(Karagöz, Apt.) D:9, Bakırköy	2887385	4099607		9
+Nâfi Hukuk & Arabuluculuk	Hasanpaşa Mah. Uzunçayır Cd. Konak İş Merkezi A Blok No: 30 D: 36, Kadıköy	2904795	4099693		9
+Üsküdar Hükümet Konağı	Setbaşı, Üsküdar	2901812	4102041		9
+Aksen Hukuk Bürosu	Vatan Cd. Ortadoğu İş Merkezi No:2, Kağıthane	2898044	4107133		9
+Egemenoğlu Hukuk Bürosu	Vadistanbul Bulvarı, Azerbaycan Cd. No:1 B Blok No:109, Sarıyer	2898785	4110897		9
+Süllü Hukuk Bürosu	Hoşnudiye, Hoşnudiye Mah. Kızılcıklı Mahmut Pehlivan Cad. No:10 /, Tepebaşı	3051319	3977833		9
+Tepekaya Hukuk Bürosu	Dumlupınar 2. Cd. Karaköse İşhanı No:6 K:1 D:16, Afyonkarahisar	3053998	3875605		9
+AR Hukuk Bürosu	Dumlupınar Mahallesi 2. Dumlupınar Caddesi Lale Apartmanı No:35 Kat:, Afyonkarahisar	3054206	3875676		9
+Güneysınır Hükümet Konağı	Güneysınır	3271931	3728270		3
+Yüksekkaya Hukuk Bürosu	Bülent Angın Blv, Seyhan	3531459	3702510		9
+İlkay Hukuk Bürosu	Strazburg Cd. N:10/9, Çankaya	3285248	3992828		9
+Asil Hukuk Bürosu	Soyakevraka Rezidans, Pegagaz Sokak 3, Kartal	2919636	4091232		9
+Ocal Hukuk Burosu	No:5, Çamlı Sk DAP Royal Center Plaza, Maltepe	2913436	4093568		9
+Mete Hukuk BÜRosu	Meydanbaşı Cd. Keleşler İş Merkezi No:54 Kat:3 D:18, Ereğli	3142519	4127684		9
+Bahçe Hükümet Konağı	Bahçe	3657746	3720073		3
+Acıoğlu Hukuk Bürosu	Ali Şir Nevai Caddesi 36, Şehitkamil	3734467	3706876		9
+Yildizeli Hukumet Konagı	Yildizeli Hükümet Konağı	3659492	3987102		9
+Arda Hukuk BÜRosu	Bankalar Caddesi 9, Sivas	3701658	3974976		9
+Merzifon Hükümet Konağı	Merzifon	3545983	4087485		3
+Espiye Hükümet Konağı	Cumhuriyet Cd, Espiye	3870716	4094941		9
+Akdeniz Üniversitesi Hukuk Fakültesi	Muratpaşa	3070492	3689965	11	3
+MUT HÜKÜMET KONAĞI KARŞIS	HÜKÜMET KONAĞI KARŞISI YAYA ÜST GEÇİCİ ALTI 000000 MUT / MERSİN	3343992	3664231	13	9
+Ümit Rona Hukuk Bürosu	Kurtoğlu Ap, 2301. Sk. No:2/3, Şehzadeler	2742741	3861542		9
+Soma Çakır Hukuk Bürosu	Nihat Danışman Mahallesi Atatürk Caddesi No:53 K:2 D:7 Albayrak Plaza, Soma	2760845	3918497		9
+Ün ve Ay Hukuk Arabuluculuk	Konak Mah. İzmir Yolu Cad, Kudret Sk. Şenyurt İş Merkezi No:6 K:4 D:5, Nilüfer	2898398	4021098		9
+Özkan&Özenç Hukuk Bürosu	Şişli	2900158	4106694		3
+Baykan Hukuk Danışmanlık Arabuluculuk	Sisa Kule, Dumlupınar Blv. Bina No:381, 2. Kat, Daire No:10, Çankaya	3266405	3988525		9
+Keles ve Keles Hukuk Ofisi	Aven Plaza, 2139. Sk. No: 22/14, Çankaya	3277127	3991457		9
+ŞNG Hukuk ve Danışmanlık Bürosu	Yeni Mahalle, Koçaş, İsmet Paşa Caddesi D:İşhanı Kat:1, Şereflikoçhisar	3354440	3893794		9
+Kocagöz Avukatlık & Hukuk Bürosu	Meşrutiyet Caddesi 29, Çankaya	3285909	3991859		9
+Işcan Hukuk ve Arabuluculuk Bürosu	Cumhuriyet Cd. Hatipoğlu İş Merkezi No:9/7, Yalova	2927048	4065756		9
+Ecem Aydoğan Hukuk Bürosu	Altıntepe Mah. Cihadiye Cad. Özdemir İş Merkezi, D:96/2, Kadıköy	2911069	4095749		9
+Analiz Hukuk ve Arabuluculuk Burosu	YAZLIK) FARABİ CD NO:72, Adapazarı	3038621	4078244		9
+Aziz Canatar Hukuk Bürosu	İsmail Say Sk. No:8, Şahinbey	3738107	3706223		9
+Taşdemir Hukuk Arabuluculuk ve Danışmanlık	896. Sk. no:2 daire:6, Bartın	3232915	4162727		9
+Trabzon Üniversitesi Hukuk Fakültesi	Trabzon Üniversitesi,Hukuk Fakültesi,Söğütlü/Akçaabat	3976949	4099215	11	9
+Av.Nazmiye Şen Hukuk&Danışmanlık Ofisi	Berat Business, 3040. Sk. No:2 Kat:1 Daire:1, Torbalı	2736101	3815564		9
+Avukat Mustafa Dede Hukuk Bürosu	Plevne Mah. Savaştepe Cad, Çağlar Sk. No:16 K:1 D:5, Altıeylül	2789118	3961893		9
+Bakırköy 3. Asliye Hukuk Mahkemesi	Bakırköy	2887967	4099552		3
+Ali Yüksel-Hilmi Özalp Hukuk Bürosu	Tekirler Sok No: 2, Şişli	2899672	4106642		9
+⚖️ Karasu Avukat — Yürükçü Avukatlık & Hukuk Bürosu	Stad Cd. No:8/2, Karasu	3069343	4109527		9
+Eskişehir Avukat Başak Topçu Hukuk ve Danışmanlık Bürosu	Petek Sk. Köker Plaza No:1/6 Kat: 2, Odunpazarı	3053088	3976523		9
+Ankara Sosyal Güvenlik İl Müdürlüğü Hukuk Servisi	Ziya Gökalp Cd. No:10, 06420, Çankaya	3285629	3992089		9
+BEYAZ HUKUK BÜROSU(Av.Vehbi BEYAZ & Av.Abdulmuhsin BEYAZ)	Veysel Karani, Mahallesi, Recep Tayyip Erdoğan Blv.,477. Sk., Alper, Haliliye	3881783	3716362		9
+Rize Avukat İsmail Karaca - KARACA Hukuk & Danışmanlık	Kat 3 No 407 Kazım Karabekir Caddesi, Merkez	4051849	4102449		9
+Eroğlu Hukuk & Danışmanlık - Av. Oğuz EROĞLU - Konya Avukat	No: 7 Nehir Sokak, Meram	3246415	3786561		9
+Hukukcular Sitesi	Nil Caddesi 39, Maltepe	2915234	4094321		9
+Hukukcular Sitesi	1777 Cd. No:7, Yenimahalle	3272615	3996751	32	3
+Mansuroglu Hukuk	Gazi Bul, Bornova	2720194	3843889		9
+Mf Hukuk	3, 283/13. Sk. No:3 K.1 D.2, Bayraklı	2718272	3845548		3
+Yazıcı Hukuk	Reşit Paşa Cd. No:55, Avcılar	2872233	4097966		9
+Hukuk Fakültesi	Bahçeşehir Üniversitesi, Osman Paşa Mektebi Çıkmazı Sokak 4, Beşiktaş	2900875	4104232	11	9
+Yilmaz Hukuk	Terzioğlu İş Merkezi, Saltak Cd. No:46 Kat:3 Daire:7, Merkezefendi	2908226	3778047		9
+KARTAL HUKUKCULAR	Cevizli Mah.Mustafa Kemal Cad. Hukukçular Towers No:66 Kartal/İstanbul	2918114	4091139	13	9
+Demir Hukuk Bürosu	Mansuroğlu Mahallesi 288/3 Sokak No:1, Selvili 2 Apartmanı A Blok, Bayraklı	2718138	3845167		9
+Keskin Hukuk ve Danismanlik	Teomanpaşa Mh. 2202 Sk Nur Apt. No:18 Kat:1 Daire:4, Kepez	3071709	3691587		9
+Şimşek Hukuk Bürosu	Saraylar Mah., Hastane Cad., Nu:20, Arzu Apt. K:5, Merkezefendi	2908380	3778108		9
+Çiğli Hükümet Konağı	8055. Sokak 1, Çiğli	2706187	3849492		9
+Göçük Hukuk Bürosu	Akdeniz Mahallesi Cumhuriyet Bulvarı No:82 Erboy-2 İş Merkezi Kat:4, Konak	2713244	3842491		9
+Buharkent Hükümet Konağı	Çolak İbrahim Bey Cd, Buharkent	2874390	3796950		9
+Alpagu Hukuk Bürosu	Destan İş Merkezi, 209. Sk. No:26/7, Altıeylül	2788913	3961290		9
+MAK Hukuk Bürosu	1. Mesken Sok Okumuşlar Plaza B Blok No:1 Kat:14 D:69, Osmangazi	2906090	4022923		9
+Sevimli Hukuk Burosu	Mahallesi, Avrupa Residence & Office Ataköy, D-100 Güney Yanyolu No: 8, Bahçelievler	2882739	4099239		9
+Kapaklı Hukumet Konagı	Kapaklı Kaymakamlığı Tapu Müdürlüğü	2798944	4133324	2	9
+Başer Hukuk Bürosu	Limon Çiçeği Sk. No:10/4, Bakırköy	2887174	4099594		9
+Başer Hukuk Bürosu	İsmet Paşa Cd. Emine Çadırcı İş Merkezi No:16, Pendik	2923272	4087830		9
+GÜVen Hukuk BÜRosu	Dumlupınar Mah. Ambaryolu Cad. Davulcuoğlu İş Merk. K:5 D:507, Afyonkarahisar	3054043	3875635		9
+Hukuk Fakültesi Kütüphanesi	Üsküdar	2902035	4100352	26	3
+Akhan Hukuk&Danışmanlık	Voltrun, Yumurtacı Abdibey Caddesi 4, Kadıköy	2905622	4099559		9
+Çamlica Hukuk Bürosu	Bulgurlu Mah. Hanımseti Sk. Aktaş Villaları No:49/b, Büyük Çamlıca, Üsküdar	2907032	4102198		9
+Çakıroğlu Hukuk Bürosu	Darülaceze Cd. Akın Plaza No:3 Kat:9/111-112, Şişli	2898265	4106327		9
+Okyanus Hukuk Bürosu	Yıldız Mahallesi Müvezzi Caddesi, Eğriçınar Sk. No: 24, Beşiktaş	2901108	4104654		9
+Tekin Hukuk Bürosu	Zambaklı Sk. No:5, Beşiktaş	2901495	4108397		9
+Asan Hukuk Bürosu	Hastane Caddesi 36, Merkezefendi	2908263	3778275		9
+Baloğlu Hukuk & Danışmanlık	Esenbey Mah. Paşakapı Cad, Olgay, 2 Sk Bal Apt D:2/3, Niğde	3467977	3797184		9
+Öztürk Hukuk ve Danışmanlık	Çınarlı Mahallesi 61023 Sokak Atanur İş Merkezi, Kat:7 Daire:73, Seyhan	3532256	3699372		9
+Fatih Hukuk Bürosu	Turhan Cemel Beriker Bulvarı 45, Seyhan	3532367	3699267		9
+Uzüçar Hukuk Bürosu	İnönü Cd. Semih iş hanı No:3 kat 2 Daire 301, Seyhan	3533001	3698980		9
+Caymaz Hukuk ve Danışmanlık	İvedik Cd. No:244 D:4, Yenimahalle	3280545	3996397		9
+MFA Hukuk Bürosu	Silahtar Cd. No:156, Yenimahalle	3280507	3993991		9
+Tuna Hukuk Bürosu	Mareşal Fevzi Çakmak Cd. No:52, Çankaya	3283083	3992883		9
+Hayat Hukuk & Danışmanlık	Tuncer Sk. NO:18/13, Çankaya	3283914	3993050		9
+Şahinler Hukuk Bürosu	Gazi Mustafa Kemal Bulvarı Onur İşhanı Kat 6 Daire: 139, Çankaya	3284484	3993041		9
+Guldamla Hukuk Burosu	İş No:123 D:141 Çankaya/Ankara, Kuğulu Kavşağı	3286068	3990261		9
+Dalkır Hukuk Bürosu	Ataç-1 Sk. No:5, Çankaya	3285789	3992541		9
+Türk Hukuk Kurumu	Adakale Sk, Çankaya	3285869	3992241		9
+Küçüker Hukuk & Danışmanlık	4A Ulubey Sokak, Kartal	2917638	4091180		9
+Tatar Hukuk ve Danışmanlık	Kestane Cd. No:49, Altındağ	3287179	3993582		9
+Bagdatli Hukuk Burosu	Hacıhalil mh. Hükümet cd.1212.sk No:4 Gümüşhan, Gebze	2943617	4079723		9
+Mert Hukuk Bürosu	19 Mayıs Sümer Sokak 3er, Zitaş İş Merkezi D:2 Blok, K:5 D:13, Kadıköy	2909529	4097948		9
+Eker Hukuk Bürosu	Karaman Çiftliği Yol, Ataşehir	2910600	4097842		9
+Dönmez Hukuk & Danışmanlık	Zuhal Cd. Ritim İstanbul Konutları No:46 A1 Blok K:19 D:177, Maltepe	2915806	4092269		9
+Kale Hukuk Bürosu	Cumhuriyet Mah. Necip Fazıl Kısakürek Sok. İkizler İş Merkezi Kat:3, Çankırı	3361904	4059863		9
+Köse Hukuk Bürosu	Berk Sokak 8, İzmit	2993946	4076450		9
+Pınarbaşı Hükümet Konağı	Yenikent Cd, Pınarbaşı	3310941	4160468		9
+Alaçam Hükümet Konağı	Bafra Cd, Alaçam	3559991	4160881		9
+Trabzon Hükümet Konağı	İnönü Cd. No:52, Ortahisar	3971154	4100539		9
+Yavaslar Hukuk ve Danismanlik Ofisi	Etiler, Mirador İş Merkezi K:5 D:501Muratpaşa/ANTALYA, Evliya Çelebi	3070740	3689921		9
+Tutuklu ve Hükümlü Hakları Federasyonu	Vali Rahmi Bey Mah, Menderes Cd. No:117 D:2, Buca	2716187	3839052		9
+Ercan Yucel Hukuk Burosu	Atatürk Caddesi 21, Şarköy	2711589	4061389		9
+Mutlu Hukuk ve Arabuluculuk Burosu	Kıbrıs Şehitleri Cd. No:46 D:4, Biga	2724991	4022779		9
+Çelik & Altınok Hukuk Bürosu	Çobançeşme E-5 Yan Yol Caddesi 2, Bakırköy	2882832	4099219		9
+Kucukcekmece 2.Sulh Hukuk Mahkemesi	Küçükçekmece	2879634	4098869		3
+T.C. Çorlu Hükümet Konağı	Çorlu	2783103	4114526		3
+Kurt Hukuk ve Danışmanlık Ofisi	Merkez Mah. Kağıthane Cad. Uzunlar Apt. No:61, Kat:4. Daire:25	2897550	4107622		9
+Demircin-Emre Hukuk Burosu	Beybi Giz Plaza Kat: 15 No 58, Sarıyer	2902057	4110995		9
+Bogazici Hukuk ve Arabuluculuk Burosu	Osman Gazi, Cahar Dudayev Cd 1606. Sokak No:1/1 Uydukent, Afyonkarahisar	3052131	3878002		9
+Sensu Hukuk ve Danismanlik Ofisi	2158. Sk. DURU PLAZA NO:3/6, Çankaya	3276765	3990986		9
+Ayvaz Hukuk & Arabuluculuk Bürosu	Eşref Bitlis Caddesi 365, Körfez	2978835	4075934		9
+Göçer Hukuk ve Arabuluculuk Bürosu	100. Yıl Blv Bosna İş Merkezi No:35/P, Yenimahalle	3274720	3996714		9
+Koü Rektörlük Hukuk Müşavirliği	İzmit	2992184	4082256		3
+Elazığ Hazar Hukuk Bürosu	Hürriyet Caddesi 35, Elazığ	3921859	3867524		9
+ÖMERLİ HÜKÜMET KONAĞI/MAR	Cumhuriyet, Hürriyet Caddesi No:14, 47570 Ömerli/Mardin 47570 ÖMERLİ	4095641	3740397	13	9
+Köseoğlu&Yılmaz Hukuk Bürosu	Gazipaşa Cad, Ortahisar	3973040	4100701		9
+Köseoğlu&Yılmaz Hukuk Bürosu	Gazipaşa Cad, Ortahisar	3978268	4096906		9
+Uzun Hukuk ve Arabuluculuk Bürosu	Toprak Sk. no:7, Fatsa	3749795	4103200		9
+ED Legal Arabuluculuk Hukuk ve Danışmanlık	Fenerbahçe, Fener Kalamış Cd. No:68 Sıtkı Paşa Apt. K.3 D.10, Kadıköy	2904239	4097545		9
+Avukat Baran Doğan Hukuk Bürosu	M.Fevzi Çakmak cd. 1.Sok No:9 Daire:6 Şirinevler Meydanı Şirinevler, Bahçelievler	2884648	4099254		9
+Istanbul Aydin Universitesi Hukuk Fakultesi	Florya Cd. No:34, Küçükçekmece	2879756	4099163	11	9
+Aytimur Hukuk Bürosu/Law Firm	Hüriyet Cad No:3 Karabey Sitesi A-Blok Daire 2, Bakırköy	2879100	4098201		9
+Aydın Hukuk Bürosu & Danışmanlık -Av.Aydın	Tağmaç Sokak 12, Güngören	2887372	4101032		9
+Özgün, Çetin, Örenli Hukuk Bürosu	Kurtuluş Cd. Köşe Apt No:1 K:3 D:6, Şişli	2898443	4105245		9
+Av.Sibel Yılmaz Hukuk ve Danışmanlık Bürosu	Merkez Mah. Serhat Çıkmazı Sk.Serhat İş Merkezi No:4 K:3, D:7, Gaziosmanpaşa	2891265	4105742		9
+Öncü ve Arıkan Hukuk ve Danışmanlık Bürosu	Gürsel Mahallesi Atiye Sokak No: 7, İç Kapı No: 4-5, Kağıthane	2897817	4107035		9
+Bursa Avukat Burak Güneş Hukuk Bürosu	Ön Keskin Apartmanı, 4. Aral Sk. No:25/3, Osmangazi	2907000	4019185		9
+Avukat Dilek Tutak Tutak Hukuk Bürosu	Cennet Mah. Alparslan Cad, Güneş Sk. No:2/3, Küçükçekmece	2878142	4098905		9
+Hacettepe Üniversitesi Hukuk Fakültesi Çalışma Salonu	Çankaya	3273215	3986398	11	3
+Inönü Üniversitesi Hukuk Fakültesi Duruşma Salonu	Battalgazi	3844333	3833293	11	3
+İstanbul Üniversitesi Hukuk Fakültesi Adalet Meslek Yüksekokulu	16 Mart Şehitleri Cd. No:20, 34134, Fatih	2896030	4101254	11	9
+Ali Fuad Başgil Hukuk Fakültesi Evrak Kayıt Birimi	Çarşamba	3671124	4120563		3
+Hükümet Konağı	Gelibolu	2667224	4041662		3
+Hukumet Konagi	Çerkezköy	2800147	4128170		3
+Hükümet Konağı	Altınözü	3624818	3611484	28	3
+Hükümet Konağı	H. Ali Ekinci Sk. No:1, Tekkeköy	3645882	4121241		8
+Hükümet Konağı	İstasyon Caddesi, Akçakale	3894856	3670958		8
+Meriç Hukuk	Marmara Sokak 1/2, Çanakkale	2642063	4012653		8
+Gerlevik HUKUK	Pınar Caddesi 30A, Muratpaşa	3067385	3689937		8
+Yeşilkaya Hukuk	1586/9 Sok No:2 K.3 D. 14, Bayraklı	2718077	3845591		8
+Temyiz Hukuk	Tayyareci Sami Sokak 12, Kadıköy	2902558	4099340	33	8
+Sevinc Hukuk	Çamlık Blv. No:30 Kat:3, Pamukkale	2908569	3774985		8
+Bayazıt Hukuk	İstasyon Caddesi 55, Kocasinan	3548415	3872770		8
+Fırat Hukuk	19 Mayıs Mah, Sarıkanarya Sokağı No:25/8, Kadıköy	2909637	4097599		8
+Hukuk Amfi	Şahinbey	3731311	3703230	11	3
+Turanoğlu HUKUK	Beyzade Efendi Bulvarı 4, Elazığ	3917871	3866894		8
+Demir Hukuk Bürosu	Zübeyde Hanım Cd. Davam İş Merkezi No:6 Kat:1 Daire: 3-4, Afyonkarahisar	3055783	3873658		8
+Yiğit Hukuk Bürosu	Şube Sk No:7/8, Keşan	2663453	4085271		8
+Naz Hukuk Bürosu	Pınarbaşı Atatürk Blv. Gül Sitesi No:44 B Blok D:2, Antalya	3065460	3688153		8
+Simsek Hukuk Burosu	Karanfil Sokak 11, Erdemli	3430787	3660538		8
+Tayfur Hukuk & Danışmanlık	82050. Sk. Anıt Apt No:1 İç Kapı No:2, Toroslar	3461109	3681941		8
+Karataş Hükümet Konağı	Karataş	3538450	3656580		3
+Ergüven Hukuk Bürosu	Gaziosmanpaşa Bulvarı No:7 Z:55 HİLTON CENTER, Konak	2713681	3842556		8
+Dikili Hükümet Konağı	Şht. Sami Akbulut Cd, Dikili	2688881	3907320		8
+Sümer Hukuk Bürosu	Talatpaşa Bulvarı 62, Konak	2714459	3843548		8
+AKÇAY HUKUK Bürosu	Çiğdem SOKAK, Karesi	2788283	3964409		8
+Noyan Hukuk Bürosu	Eski Mudanya Cd. No:32	2892868	4028613		8
+K&B Hukuk Bürosu	Kıbrıs Şehitleri Cd. EVKUR AKİF İŞHANI NO:26 D:15, Osmangazi	2906706	4019421		8
+Sarayköy Hükümet Konağı	Sarayköy Noterliği, Cumhuriyet Caddesi 1	2892352	3792242		8
+Karal Hukuk Bürosu	Ihlamur Çiçeği Sk. No:2 Kat:5 D:10, Büyükçekmece	2858042	4102054		8
+Bahçeşehir Hukuk Bürosu	Fırat Cd. İşmekan Residence no :2, Avcılar	2869974	4106477		8
+Bey Hukuk Bürosu	Muratçeşme Mah. E-5 Karayolu Üzeri Mimapalas İş Merkezi No: 2 K: 1, Büyükçekmece	2853123	4101167		8
+Elmadağ Hukuk Bürosu	Yeşilköy Atatürk Havalim. Karş. İ. D. T. Mah Blokları A1 Blok Zkat N:, Bakırköy	2883102	4098701		8
+Erçetin Hukuk Bürosu	Çobançeşme E-5 Yan Yol Caddesi 4, Bakırköy	2883523	4099176		8
+Karataş Hukuk Bürosu	Santral Sk. No:4 D:5, Silivri	2825676	4107298		8
+MİR Hukuk ve Danışmanlık	Şirin Sk, Bakırköy	2887653	4099508		8
+Topkapi Hukuk & Patent	Zeytinburnu	2890657	4100953		3
+Sayan Hukuk Bürosu	Mevlana Cd. No: 108, Zeytinburnu	2890771	4101257		8
+Sinanoğlu Hukuk Bürosu	Paşa Limanı Cad. No:122 Aksu, Apt. D:2, Üsküdar	2902908	4103618		8
+Doğuş Hukuk Bürosu	Yıldıran Sokak 1, Üsküdar	2906924	4102246		8
+Ayhan Hukuk Burosu	Fehmi Tokay Caddesi 12, Ataşehir	2907454	4099451		8
+Gelişim Hukuk Bürosu	Çağlayan, Park Sok. Begüm İş Hanı No:8 D:4, Kağıthane	2898129	4107279		8
+Yetkin Hukuk Yayınları	Abide-i Hürriyet Cd No:158, Şişli	2898531	4106751	33	8
+Deniz Hukuk Bürosu	İstiklal Cd. No: 189 Kat: 6, İlkadım	3634610	4127721		8
+Onur Hukuk Bürosu	Salih Tozan Sokak 14, Şişli	2900430	4106908		8
+Döşemealtı Hükümet Konağı	Şht. Mustafa Gürcan Cd. No:7, Döşemealtı	3060261	3702311		8
+Caliskan Hukuk Burosu	Şamdan Plaza, Bahar Cd. No:6 , Kat:3 , Daire:12, Gebze	2944037	4080635		8
+Çatalbaş Hukuk Bürosu	Çifteler Cad Petkon Iş Merkezi B Blok Kat : 4/7 No:30, Odunpazarı	3053219	3976683		8
+Sarayönü Hükümet Konağı	Demirciler Cd. 42/A, Sarayönü	3240510	3826007		8
+Özdemir Hukuk Bürosu	Balıkesir Cd. Uprise Elite Residence D:8B, 211, Kartal	2917854	4091962		8
+Mars Hukuk Bürosu	Ankara Cd. No: 17/10, Sincan	3258108	3996205		8
+Çukurova Hukuk Fakültesi	Adana	3536483	3704229	11	3
+NTK Hukuk Bürosu	İşçi Blokları Mah. Mevlana Bulvarı No:182/B Ege Plaza No:30, Çankaya	3281228	3989051		8
+Kırıcı Hukuk ve Danışmanlık	1071 Usta Plaza Kızılırmak mah. 1443. cad. Bina No:25 B Blok Kat:11, Çankaya	3281161	3990678		8
+Bilişim Hukuku Derneği	Eski, Lizbon Cd. 25/8, Çankaya	3282339	3989122		8
+BDM Hukuk Burosu	Aziziye Mahallesi Cinnah Caddesi, Kırkpınar Sk. No:10/12, Çankaya	3285398	3989149		8
+Kıvanç Hukuk&Arabuluculuk	Adalet Hukuk Bürosu, Gazi Mustafa Kemal Bulvarı 12, Çankaya	3285119	3992221		8
+CANER Hukuk & Danışmanlık	Şht. Adem Yavuz Sk. No:6/10, Çankaya	3285188	3992082		8
+Özgül Hukuk Ofisi	Via Tower Nergis Sokak No :7/49 Söğütözü, Çankaya	3285421	3992861		8
+Tümoğlu Hukuk ve Danışmanlık	Cinnah Cd. No:37/28, Çankaya	3285678	3989375		8
+Azaflı Hukuk & Danışmanlık	Beştepe, Mertler Sokak No:56, 06560 Yenimahalle/Ankara	3281301	3992552		8
+Atabay Hukuk ve Danismanlik	Çankaya, Filistin Caddesi, Beyaz Zambaklar Sok. No:6/7	3286740	3989724		8
+Karamürsel Hükümet Konağı	Fix Charge, Gazanfer Bilge Caddesi 29/1, Karamürsel	2961715	4069461		8
+Reşit Hukuk ve Danışmanlık	Altayçeşme Mah. Cam Sok. DAP Royal Center A-Blok D:85 Maltepe/İST	2913431	4093285		8
+Caglar Hukuk Burosu	Çolpan Sk. No:3, Çekmeköy	2917351	4102992		8
+Piramit Hukuk ve Danışmanlık	Mehmet Akif Ortaklar İş Merkezi Şahinbey Caddesi No:43 D:K:3, D:13, Çekmeköy	2919201	4101873		8
+Erzin Hukumet Konagi	Isalı Mah, Erzin	3619946	3695885		8
+Beyazkılıç Hukuk Bürosu	Yunus Emre Sk. No:33, İlkadım	3634501	4127994		8
+Medeniyet Hukuk Bürosu	Üngüt Mahallesi Prof. Dr. Necmettin Erbakan Bulvari Soylu Sitesi A, Onikişubat	3683682	3759916		8
+Izol Hukuk Ofisi	Fevzi çakmak bulvarı, Şehitkamil	3735445	3707763		8
+Tugra Hukuk Burosu	kat:1, Cebrail Mahallesi Kuyudibi girişi, Plevne Cd. 22/A, Kastamonu	3377690	4137810		8
+Hükümdar baklava künefe	Kanuni Sultan Süleyman Bulvarı 46, Nizip	3781180	3701493	33	8
+Hükümdar baklava künefe	Kanuni Sultan Süleyman Bulvarı 46, Nizip	3780698	3702012	33	8

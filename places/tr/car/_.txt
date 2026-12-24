@@ -1,0 +1,401 @@
+#3_52_76 3_53_77 3_53_76 3_52_80 3_51_80 3_53_79 3_53_78 3_52_79 3_56_73 3_59_72 3_58_73 3_61_73 3_58_72 3_60_72 3_62_73 3_63_73 3_64_72 3_65_72 3_67_72 3_68_72 3_64_73 3_68_73 3_69_73 3_54_76 3_54_75 3_54_74 3_54_78 3_54_77 3_55_74 3_55_75 3_55_76 3_56_74 3_57_73 3_57_80 3_58_80 3_58_81 3_54_81 3_57_81 3_58_75 3_57_82 3_55_82 3_56_82 3_58_82 3_64_75 3_60_79 3_61_79 3_59_78 3_65_75 3_61_77 3_65_79 3_70_74 3_69_75 3_71_74 3_71_77 3_63_80 3_63_81 3_60_81 3_69_81 3_61_82 3_59_81 3_62_82 3_65_82 3_62_81 3_63_82 3_72_75 3_71_83 3_72_82 3_74_82 3_76_81 3_70_84 3_75_81 3_81_82 3_53_80 3_54_73 3_55_77 3_55_79 3_56_78 3_55_81 3_63_78 3_66_76 3_67_78 3_69_80 3_72_73 3_72_74 3_73_75 3_74_74 3_79_79 3_79_81 3_82_77 3_82_79 3_82_82 3_70_73 3_54_79 3_56_75 3_58_74 3_61_74 3_58_77 3_59_76 3_59_80 3_62_80 3_60_82 3_72_72 3_71_81 3_73_82 3_74_76 3_64_82 3_75_77 3_76_76 3_80_75 3_78_79 3_80_80 3_84_74 3_86_78 3_86_76 3_88_75 3_55_73 3_54_80 3_55_80 3_68_77 3_70_78 3_67_79 3_64_83 3_84_80 3_84_78 3_57_76 3_70_81 3_84_75 3_69_74 3_73_80 3_73_81 3_81_74 3_79_82 3_79_74 3_70_82 3_72_77 3_77_82 3_61_81 3_74_73 3_77_81 3_78_80 3_81_79 3_83_78 3_59_77 3_78_76 3_57_78 3_66_74 3_71_79 3_77_74 3_78_77 3_77_73 3_80_74 3_80_77 3_86_80 3_68_76 3_73_72 3_83_82 3_60_75 3_60_74 3_66_79 3_64_81 3_82_74 3_85_78 3_84_77 3_86_81 3_68_74 3_59_82 3_76_75 3_84_81 3_73_74 3_75_74 3_85_77 3_53_83 3_66_73 3_85_82 3_65_73 3_84_79 3_82_75 3_65_80 3_86_77 3_56_79 3_53_81 3_74_79 3_56_76 3_56_80 3_64_79 3_63_76 3_88_79 3_70_76 3_78_82 3_52_83 3_55_78 3_79_75 3_79_76 3_52_81 3_52_82 3_70_77 3_60_77 3_53_82 3_84_76 3_71_72 3_69_77 3_59_73 3_83_75 3_80_81 3_61_75 3_60_73 3_69_78 3_80_73 3_79_78 3_82_78 3_86_79 3_83_81 3_61_72 3_67_81 3_54_82 3_58_79 3_68_78 3_74_81 3_68_82 3_73_79 3_62_78 3_66_72 3_72_78 3_57_75 3_66_80 3_71_73 3_60_78 3_63_75 3_63_77 3_58_76 3_65_77 3_59_75 3_76_73 3_58_78 3_68_79 3_85_80 3_68_81 3_57_74 3_57_77 3_56_77 3_54_83 3_76_80 3_56_83 3_57_79 3_59_74 3_63_74 3_64_74 3_69_82 3_60_76 3_59_79 3_62_76 3_62_77 3_61_78 3_63_79 3_64_76 3_62_79 3_70_79 3_65_76 3_67_74 3_68_75 3_67_76 3_67_75 3_67_82 3_69_76 3_66_77 3_67_77 3_66_78 3_71_78 3_69_79 3_60_80 3_61_80 3_64_80 3_68_80 3_66_81 3_65_81 3_66_82 3_73_73 3_71_80 3_72_80 3_72_76 3_72_81 3_72_83 3_73_76 3_68_83 3_75_73 3_74_77 3_74_78 3_76_74 3_75_76 3_75_75 3_77_75 3_78_73 3_78_75 3_81_75 3_78_78 3_79_77 3_80_76 3_75_79 3_75_80 3_67_83 3_66_83 3_69_83 3_70_83 3_81_77 3_82_76 3_77_80 3_78_81 3_79_80 3_75_82 3_80_79 3_80_82 3_82_81 3_82_80 3_76_79 3_87_79 3_89_74 3_85_81 3_84_82 3_87_75 3_87_74
+CarrefourSA	13013 Sok No:9/1-A, Çeşme	2637809	3828234	17	9
+CarrefourSA	6000. Sk. No:94A, Çeşme	2641885	3832813	17	4
+CarrefourSA	5065. Sk. No:37/B, Çeşme	2636512	3830485	17	4
+CarrefourSA	2122/1. Sk. No:1/A, Çeşme	2630976	3831947	17	4
+CarrefourSA	Musalla Mah. 1016. Sok. No:19 Çeşme Marina	2630192	3831939	17	9
+CarrefourSA	Atatürk Blv. No:115, Çeşme	2631174	3832714	17	9
+CarrefourSA	4238. Sok No:2/A, Çeşme	2631041	3835597	17	9
+CarrefourSA	173. Sk. No:1, Foça	2675525	3867049	17	4
+CarrefourSA	Büyük Deniz Sahil Cd. No:43, Foça	2674883	3866340	17	9
+CarrefourSA	Ahmet Besim Uyal Cd. No:75-77, Urla	2675417	3832036	17	9
+CarrefourSA	İzzet Çetin Sk. No:12, Çanakkale	2641181	4016391	17	9
+CarrefourSA	Atatürk Cd. No:43/A, Gökçeada	2590550	4019436	17	9
+CarrefourSA	Sarmaşık, Mıhlı Mah. Akgün Albayrak Cad, İpek Sk No:1, Ayvacık	2660877	3954786	17	9
+CarrefourSA	Mareşal Fevzi Çakmak Blv, Ayvalık	2667763	3927073	17	9
+CarrefourSA	Sakarya Cd No:8/1, Ayvalık	2666349	3927147	17	9
+CarrefourSA	Santral Cd. 1. Sk. No:7/C, Ayvalık	2670232	3933411	17	9
+CarrefourSA	İskele Sk. No:16-B, Ayvalık	2677174	3922326	17	9
+CarrefourSA	Geyikli Cumhuriyet Mah. Sahil Cad. No:150, Ezine	2616524	3981955	17	9
+CarrefourSA	507. Sk. No:2, Marmaris	2825292	3685864	17	4
+CarrefourSA	General, Org. Mustafa Muğlalı Cd. No:88, Marmaris	2826157	3685162	17	9
+CarrefourSA	Atatürk Blv. No:32, Kaş	2963877	3620152	17	9
+CarrefourSA	983. Sk. No:6, Fethiye	2911427	3666146	17	4
+CarrefourSA	Karagözler Mah. Yat Limanı No:1, Fethiye	2910275	3662254	17	9
+CarrefourSA	Kazım Karabekir Cd. 260. Sok No:8, Muratpaşa	3068139	3689994	17	9
+CarrefourSA	Ata Cd. No:13, Fethiye	2913689	3657422	17	9
+CarrefourSA	504/1. Sk. No:1/A, Fethiye	2911364	3662430	17	4
+CarrefourSA	Tarık Akıltopu Cd. No:24/C-D, Muratpaşa	3067399	3689579	17	9
+CarrefourSA	Atatürk Cd, Fethiye	2913235	3662445	17	9
+CarrefourSA	Şehitler Cd. No:59, Kaş	2941606	3626501	17	9
+CarrefourSA	Molla Yusuf Mah.Uncalı Cad, 1406. Sk. No:1-2-3-4, Konyaaltı	3063014	3689877	17	9
+CarrefourSA	24. Cd. No:21/A, Konyaaltı	3062581	3688179	17	4
+CarrefourSA	Atatürk Blv. 23. Sok No:21, Konyaaltı	3061335	3684837	17	9
+CarrefourSA	Antalya Cad No:39/2, Kumluca	3043510	3633393	17	9
+CarrefourSA	195. Sk. No:11A, Konyaaltı	3060175	3685163	17	4
+CarrefourSA	Deniz Cd. No:52, Kemer	3056740	3659894	17	9
+CarrefourSA	Dörtyol Blv. No:8, Kemer	3055716	3660175	17	9
+CarrefourSA	25. Sk. No:6, Serik	3105714	3686493	17	4
+CarrefourSA	Konyaaltı Cd. No:40/A, Muratpaşa	3069086	3688533	17	9
+CarrefourSA	625. Sk. No:37, Muratpaşa	3069655	3690091	17	4
+CarrefourSA	Demircikara Mah. Narenciye Cad, 1429. Sk. No:45, Muratpaşa	3071904	3688163	17	9
+CarrefourSA	Özgürlük Blv No:5, Muratpaşa	3072938	3686396	17	9
+CarrefourSA	Lara Cd. No:127, Muratpaşa	3073727	3685752	17	9
+CarrefourSA	Bülent Ecevit Blv. No:122/A, Muratpaşa	3077139	3685751	17	9
+CarrefourSA	Barınaklar Blv. No:184A, Muratpaşa	3079219	3685845	17	9
+CarrefourSA	Atatürk Cd, Serik	3100542	3688514	17	9
+CarrefourSA	Şeyh Şamil Cd. No:5/A, Alanya	3197855	3655230	17	9
+CarrefourSA	Mehmet Akif Ersoy Cd. No:9/A, Alanya	3198615	3655105	17	9
+CarrefourSA	Süleyman Gür Blv No:1, Gazipaşa	3231789	3627006	17	9
+CarrefourSA	Silifke Cad No:77/A, Bozyazı	3297390	3610587	17	9
+CarrefourSA	Malazgirt Blv. No:42, Silifke	3394360	3637231	17	9
+CarrefourSA	Atakent Mah. Bilgen 1 Sitesi C Blok No:13, Silifke	3408346	3641690	17	9
+CarrefourSA	Oba Mah. Hacı Kadir Cad, 24. Sk. No:11, Alanya	3204299	3653406	17	9
+CarrefourSA	Yunus Emre Cd. 236. Sok No:2, Erdemli	3438300	3664944	17	9
+CarrefourSA	Menderes Mah. Barbaros Hayrettin Paşa Blv. Liparis 1 Plaza, Mezitli	3452828	3673885	17	9
+CarrefourSA	Barbaros Cd. No:174, Alanya	3210811	3647735	17	9
+CarrefourSA	İsmet İnönü Blv. No:344/A, Yenişehir	3457888	3680553	17	9
+CarrefourSA	Silifke Cd. No:116, Akdeniz	3461925	3679177	17	9
+CarrefourSA	Akdeniz Cd. No:30/A, Serik	3114775	3684085	17	9
+CarrefourSA	Mehmet Tuncer Çarşısı, Zeytinlibahçe Cd. No:147, Akdeniz	3461966	3680527	17	9
+CarrefourSA	Cumhuriyet Blv. No:8/1, Manavgat	3135588	3680677	17	9
+CarrefourSA	Sahil Cd. No:113, Manavgat	3137201	3679660	17	9
+CarrefourSA	540 Sok No:2, Manavgat	3140090	3677969	17	9
+CarrefourSA	Şahin Rezidans, Cengiz Topel Cd. No:68, Mezitli	3454146	3674998	17	9
+CarrefourSA	Mustafa Kemal Paşa Blv No:234A, Menderes	2708364	3802618	17	9
+CarrefourSA	Akçay Cd. No:330/A, Gaziemir	2714191	3831197	17	9
+CarrefourSA	Şht. Onur Akarsu Cd No:6/A, Narlıdere	2701332	3839478	17	9
+CarrefourSA	İnönü Cd. No:453-455, Karabağlar	2709763	3839967	17	9
+CarrefourSA	Bahçelerarası Mah. Mithat Paşa Cad. No:36 Asmaçatı, AVM, Balçova	2704847	3839460	17	9
+CarrefourSA	Ürkmez Cd. No:139/A-B D:C, Seferihisar	2696059	3807870	17	9
+CarrefourSA	Milli Park Cd. No:81 D:3B, Kuşadası	2722461	3771531	17	9
+CarrefourSA	Celal Atik Sk. No:10, Kuşadası	2724492	3784431	17	9
+CarrefourSA	Hüseyin Can Bulvarı 31, Kuşadası	2725335	3782864	17	9
+CarrefourSA	Şht. Üst Tğmn. Cemalettin Yılmaz Cd. No:25, Kuşadası	2725900	3785001	17	9
+CarrefourSA	Cengiz Topel Cd. No:16/A, Kuşadası	2729380	3773502	17	9
+CarrefourSA	128. Sok No:12 D, Didim	2728004	3736350	17	9
+CarrefourSA	İmbat Cad No:2, Didim	2725631	3737138	17	9
+CarrefourSA	Mehmet Hilmi Cd. No:112, Bodrum	2726783	3700987	17	9
+CarrefourSA	Mehmet Hilmi Cd. No:60, Bodrum	2726301	3700836	17	9
+CarrefourSA	Atatürk Cd. No:80, Bodrum	2729883	3710512	17	9
+CarrefourSA	Turgutreis Mah. Gökçebel Kalabak Mevki, Bodrum	2732227	3711148	17	9
+CarrefourSA	Şht. Uğur Öztop Cd. No:55, Bodrum	2734096	3712979	17	9
+CarrefourSA	Cumhuriyet Cd. No:6, Bodrum	2735951	3705691	17	9
+CarrefourSA	Atatürk Blv. No:80/B, Bodrum	2739390	3704834	17	9
+CarrefourSA	Şht. Barış Akay Cd. No:16/A, Bodrum	2740300	3704383	17	9
+CarrefourSA	Orhun Cd. No:34, Tarsus	3485301	3692035	17	9
+CarrefourSA	Atatürk Cd No:5, Tarsus	3486896	3692967	17	9
+CarrefourSA	Fatih Sultan Mehmet Blv. No:93/A, Tarsus	3487251	3693511	17	9
+CarrefourSA	Hasan Reis Blv. No:82, Kuşadası	2726834	3786860	17	9
+CarrefourSA	Ege, Turgut Özal Blv. No:66-B, Kuşadası	2727511	3786876	17	9
+CarrefourSA	206/5. Sk. No:113A, Buca	2717935	3836835	17	4
+CarrefourSA	5101. Sk. No:7/11, Menemen	2691747	3860451	17	4
+CarrefourSA	Seyrek Maltepe Yolu Sk. No:8A D:8B, Menemen	2697796	3857733	17	9
+CarrefourSA	8211/6. Sk. No:21A, Çiğli	2705746	3848542	17	4
+Carrefoursa	6522. Sk. No:1, Karşıyaka	2707280	3847861	17	4
+CarrefourSA	6523. Sk. No:32/C, Karşıyaka	2708211	3847882	17	4
+CarrefourSA	Girne Blv No:38/A-B, Karşıyaka	2710687	3845545	17	9
+CarrefourSA	Girne Blv No:212/A, Bayraklı	2711474	3847271	17	9
+CarrefourSA	7532. Sk. No:122/B D:C, Karşıyaka	2710884	3849045	17	4
+CarrefourSA	6111. Sk. No:10/A, Karşıyaka	2710804	3847137	17	4
+CarrefourSA	1033. Sok No: 1/A, Foça	2681830	3865705	17	9
+CarrefourSA	Nazım Hikmet Cd. No:8B, Foça	2683749	3873363	17	9
+CarrefourSA	Dönmez Sk. No:11, Foça	2683383	3873705	17	9
+CarrefourSA	Çetir Cad. 26. Sok No:1/A-B, Gömeç	2682671	3942815	17	9
+CarrefourSA	1383. Sk. No:6/A, Konak	2713887	3843248	17	4
+CarrefourSA	Fabrika Cd. No:16, Burhaniye	2692966	3948388	17	9
+CarrefourSA	Hürriyet Cd. No:50/1, Aliağa	2697205	3879097	17	9
+CarrefourSA	Atatürk Cd. No:41, Dikili	2689170	3907676	17	9
+CarrefourSA	Kara Halil Paşa Cd. No:50, Dikili	2693402	3893717	17	9
+CarrefourSA	Ali Çetinkaya Cd. No:16/D, Burhaniye	2697960	3950198	17	9
+CarrefourSA	Fatih Mah. Begonya Sok. E Blok No:2/1A, 2/1B, 2/1C, 2/1D, 2, 1E, Bergama	2717843	3910688	17	9
+CarrefourSA	129. Sk. No:6/B, Bornova	2725160	3845907	17	4
+CarrefourSA	Kocadere Sok No:34, Bodrum	2743698	3704190	17	9
+CarrefourSA	Umurça Mah. Mümtaz Ataman Cad, Hacı Ahmet Sk. No:2, Bodrum	2744199	3703671	17	9
+CarrefourSA	Milta Marina, Eskiçeşme Mah, Neyzen Tevfik Cd. No:5, Bodrum	2742233	3703498	17	9
+CarrefourSA	5789. Sk. No:2, Yunusemre	2738119	3862746	17	4
+CarrefourSA	Kıbrıs Şehitleri Cd. No:178, Bodrum	2741545	3703930	17	9
+CarrefourSA	Halilbey Blv. No:101, Milas	2778155	3729446	17	9
+CarrefourSA	1001. Cd. No:158, Didim	2741894	3741581	17	4
+CarrefourSA	1001. Cd. No:60/B, Didim	2743318	3739639	17	4
+CarrefourSA	2341. Sk. No:8-A, Efeler	2781172	3785079	17	4
+CarrefourSA	Adnan Kahveci Cd. No:26, Söke	2741511	3775767	17	9
+CarrefourSA	Gazhane Cd. No:8, Milas	2760095	3723944	17	9
+CarrefourSA	Meşelik Mah. Milas Bodrum Karayolu 25. Km. Karia Port AVM	2759023	3716494	17	9
+CarrefourSA	Atatürk Blv. No:250, Turgutlu	2770360	3849326	17	9
+CarrefourSA	263. Sk. No:20/B D:C, Menteşe	2838032	3716810	17	4
+CarrefourSA	Aydın Alay Sk. No:20, Köyceğiz	2868912	3695685	17	9
+CarrefourSA	Muammer Aksoy Cd. No:22, Nilüfer	2891694	4022536	17	9
+CarrefourSA	AVM, Santral Garaj Mah. Kıbrıs Şehitleri Cad, Kent Meydanı No:64, Osmangazi	2906007	4019631	17	9
+CarrefourSA	Alpay Bekir Sami Cad No:13, Osmangazi	2906478	4018267	17	9
+CarrefourSA	Barış Mah. Nilüfer Hatun Cad. G Blok No:59	2896643	4021876	17	9
+CarrefourSA	Bağdat Cad. No:194/A, Kadıköy	2905199	4097525	17	9
+CarrefourSA	Caddebostan Plajyolu Sok. No:4, Kadıköy	2906406	4096865	17	9
+CarrefourSA	Alaşarköy Mah. Yeni Yalova Yolu Cad, Anatolium AVM No:487, Osmangazi	2905300	4026873	17	9
+CarrefourSA	Hükümet Caddesi 304, Süleymanpaşa	2749935	4097613	17	9
+CarrefourSA	Hürriyet Blv. No:132 D:1A, Beylikdüzü	2865914	4097473	17	9
+CarrefourSA	648/1 Sok No:9-A, Merkezefendi	2902342	3779346	17	9
+CarrefourSA	Sokullu Cd No:35, Beylikdüzü	2865939	4097842	17	9
+CarrefourSA	Barış Mah. Enver Adakan Cad, Peyami Safa Sokağı No:1, Beylikdüzü	2865014	4100605	17	9
+CarrefourSA	MarmaraPark AVM, Yıldırım Beyazıt Cd. No:20, Esenyurt	2865892	4101078	17	9
+CarrefourSA	Selvi Sk. Pelican Mall AVM No:25, Avcılar	2871519	4099118	17	9
+CarrefourSA	2293.Sk No:10-14, Esenyurt	2863839	4101949	17	4
+CarrefourSA	Şimşek Sk. No:167, Büyükçekmece	2862715	4101892	17	9
+CarrefourSA	1638. Sk. No:1/B, Esenyurt	2866830	4106106	17	4
+CarrefourSA	1995. Sk. No:1/3, Esenyurt	2864229	4101600	17	4
+CarrefourSA	221. Sk No:9, Küçükçekmece	2876252	4105152	17	4
+CarrefourSA	Geçit Cd. No:12/A, Büyükçekmece	2851626	4100608	17	9
+CarrefourSA	Dilmenler Cd. No:30/F, Bağcılar	2881838	4105732	17	9
+CarrefourSA	Çetin Emeç Blv. No:20/A D:E, Çorlu	2781546	4115302	17	9
+CarrefourSA	Salih Omurtak Caddesi 56, Çorlu	2782431	4115429	17	9
+CarrefourSA	Alipaşa Mah. Cumhuriyet Blv, Yükselen Cd. No:30, Çorlu	2783353	4114774	17	9
+CarrefourSA	İstanbul Cd. No:50, Saray	2792318	4144204	17	9
+CarrefourSA	Sırtköy Blv No:30, Büyükçekmece	2860066	4108835	17	9
+CarrefourSA	Münif Sevi Cd No:3, Çatalca	2846056	4114407	17	9
+CarrefourSA	Mehtap Sk. No:20/A, Bahçelievler	2887720	4100057	17	9
+CarrefourSA	Zeki Sk. No:2/A, Güngören	2889124	4101508	17	9
+CarrefourSA	Topkapı Cd. No:4, Fatih	2892812	4101891	17	9
+CarrefourSA	Acıbadem Mah. Fatih Sok, Tepe Nautilus Avm No:1, Kadıköy	2903182	4099985	17	9
+CarrefourSA	Necatibey Cd. No:46/A, Beyoğlu	2897747	4102416	17	9
+CarrefourSA	Sıraselviler Cd. No:74/A, Beyoğlu	2898295	4103191	17	9
+CarrefourSA	Gökkuşağı Sk No:1C, Şişli	2898139	4105750	17	9
+CarrefourSA	Paşa Cd Forum İstanbul AVM No:3-5, Bayrampaşa	2889839	4104669	17	9
+CarrefourSA	Feriköy Mah. Kurtuluş Cad. Açıkyol Sok, No:3-5, Şişli	2897846	4104588	17	9
+CarrefourSA	Cumhuriyet Cd. No:59A, Şişli	2898641	4104207	17	9
+CarrefourSA	Göktürk Merkez Mah. İstanbul Cad. No:42 Mesa Studio Plaza AVM, Eyüpsultan	2888257	4118125	17	9
+CarrefourSA	Merkez Mah. Sadabat Cad, Yeniçarşı Sk. No:12, Kağıthane	2897309	4108038	17	9
+CarrefourSA	Abide-i Hürriyet Cd No:136, Şişli	2898775	4106311	17	9
+CarrefourSA	Mehmetçik Cd. No:84, Şişli	2899672	4105780	17	9
+CarrefourSA	Fuar Merkezi, Ortaklar Cd. No:17, Şişli	2899676	4106425	17	9
+CarrefourSA	Leylek Yuvası Sokak 6, Beşiktaş	2902479	4105873	17	9
+CarrefourSA	Kaldırım Cd. No:22/B, Üsküdar	2906358	4105759	17	9
+CarrefourSA	Eski Büyükdere Cd. No:61/A, Kağıthane	2900438	4109245	17	9
+CarrefourSA	Acıpayam Blv. No:34/A, Pamukkale	2911907	3773528	17	9
+CarrefourSA	Akat Mah. Uğur Mumcu Cad. Mehtap Sok, MKM Kültür Merkezi No:1, Beşiktaş	2902758	4109236	17	9
+CarrefourSA	Deniz Tower, Büyükdere Cd. No:141, Şişli	2901122	4106939	17	9
+CarrefourSA	Akat Mah. Yıldırım Oğuz Göker Cad, Çiçek Sk. 5. Gazeteciler Sitesi, Beşiktaş	2902139	4108946	17	9
+CarrefourSA	Tarabya Bayırı Caddesi 21, Sarıyer	2904498	4113577	17	9
+CarrefourSA	Meserburnu Cd. No:2, Sarıyer	2905751	4116800	17	9
+CarrefourSA	Çayır Cd. No:1, Sarıyer	2904938	4111770	17	9
+CarrefourSA	Kent Plaza AVM, Ataseven Cd. No:2, Selçuklu	3249499	3790480	17	9
+CarrefourSA	VEGA Outlet AVM, Dilruba Sk. No:1, Tepebaşı	3047828	3978074	17	9
+CarrefourSA	Taşköprü Cd. No:30/A, Odunpazarı	3050447	3976917	17	9
+CarrefourSA	Birlik Cd. No:67, Tepebaşı	3046646	3977534	17	9
+CarrefourSA	İki Eylül Cd. No:111/A, Odunpazarı	3052397	3976744	17	9
+CarrefourSA	Gazi Yakup Satar Cd. No:67, Tepebaşı	3052436	3978074	17	9
+CarrefourSA	Mithatpaşa Cd No:64/B, Kütahya	2998186	3942297	17	9
+CarrefourSA	Borsa Blv No:26/A D:C, Odunpazarı	3055608	3976801	17	9
+CarrefourSA	Mehmet Akif Ersoy Cd. Ege Sitesi B Blok No:8, Kütahya	2999693	3941522	17	9
+CarrefourSA	Yazır Mah. Sıddık Özmerzifonlu Cad. No:47F, Selçuklu	3250911	3797144	17	9
+CarrefourSA	Park Afyon AVM, Mareşal Fevzi Çakmak Blv. No:2096 Sok. No:2, Afyonkarahisar	3055495	3875507	17	9
+CarrefourSA	3297. Sk. No:1/A, Çankaya	3264472	3985797	17	4
+CarrefourSA	Ankaralılar Cd. Gordion AVM No:2/A, Çankaya	3269117	3989957	17	9
+CarrefourSA	Ahmet Taner Kışlalı Cd. No:4, Çankaya	3268252	3988160	17	9
+CarrefourSA	3804 Sok No:6/A-B, Karaisalı	3506805	3725051	17	9
+CarrefourSA	2494. Sk. No:68, Çankaya	3270064	3989109	17	4
+CarrefourSA	Adana AVM, 87071. Sk. No:5 D:5 M1, Seyhan	3524144	3701735	17	9
+CarrefourSA	Seçkin Sk. No:1/4, Niğde	3464564	3795968	17	9
+CarrefourSA	Tellidere Sk. No:33/A, Seyhan	3529045	3701803	17	9
+CarrefourSA	Şehitler Bulvarı Esencan Sitesi No:12/B, Çukurova	3530892	3703298	17	9
+CarrefourSA	Saimbeyli Cd. No:78, Kozan	3581783	3744948	17	9
+CarrefourSA	1549. Cd. No:5/A, Çankaya	3280749	3988310	17	4
+CarrefourSA	Bişkek Cd. No:215, Çankaya	3281748	3991686	17	9
+CarrefourSA	Hoşdere Cd. No:34A-B, Çankaya	3284929	3990146	17	9
+CarrefourSA	Macun Mah. Fatih Sultan Mehmet Blv. No: 244 Acity Premium Outlet AVM, Yenimahalle	3276255	3994675	17	9
+CarrefourSA	Şht. Ütğm. Mustafa Şimşek Blv No:6, Melikgazi	3550200	3872069	17	9
+CarrefourSA	Tunalı Hilmi Cd. No:67/A-B, Çankaya	3286183	3990843	17	9
+CarrefourSA	Esat Cd. No:123A, Çankaya	3286696	3990645	17	9
+CarrefourSA	Z. Sarı Şen Sk. No:22, Gemlik	2916151	4042607	17	9
+CarrefourSA	Fatih Cd. No:130/A, Yalova	2925282	4065672	17	9
+CarrefourSA	Star AVM, Cengiz Koçal Cad. No:54, Yalova	2927704	4065864	17	9
+CarrefourSA	Halikarnas Sk No:3/1, Adalar	2912860	4087342	17	9
+CarrefourSA	İstasyon Cd. No:166/A, Tuzla	2932138	4082445	17	9
+CarrefourSA	Şinasi Dural Cd. No:94A, Tuzla	2930653	4083948	17	9
+CarrefourSA	Mimar Sinan Cd. No:11, Pendik	2926315	4089149	17	9
+CarrefourSA	641. Sk. No:3, Gebze	2942444	4079111	17	4
+CarrefourSA	Kazım Özalp Sk. No:7, Kadıköy	2907768	4096368	17	9
+CarrefourSA	19 Mayıs Mah. Turapoğlu Sok. No:4 Hamdiye Yazgan İş Merkezi, Kadıköy	2909226	4097972	17	9
+CarrefourSA	Sarıkanarya Sokağı No:10, Kadıköy	2909612	4097524	17	9
+CarrefourSA	Mustafa Kemâl Atatürk Cd No:11, Maltepe	2911392	4094826	17	9
+CarrefourSA	Şakirbey Sk. No:3, Ataşehir	2910708	4096627	17	9
+CarrefourSA	Emin Ali Paşa Cd. No:7/C, Maltepe	2910069	4095510	17	9
+CarrefourSA	Prof. Dr. Kemal Akgüder Cd. No:2/A-B, Kadıköy	2909609	4095932	17	9
+CarrefourSA	Vukela Cd. No:11/D, Kadıköy	2909426	4095583	17	9
+CarrefourSA	Alanaldı Cd. No:19/A, Ataşehir	2911508	4096810	17	9
+CarrefourSA	Ardıç Sk. No:8, Ataşehir	2910401	4099690	17	9
+CarrefourSA	Örnek Mah. Yunus Emre Cad, Ebrar Sk. No:51/A, Ataşehir	2908113	4099774	17	9
+CarrefourSA	Çamlı Sk No:11A, Maltepe	2913375	4093508	17	9
+CarrefourSA	Sanayi Çk. No:11/A, Maltepe	2913123	4093196	17	9
+CarrefourSA	Göksu Cd. No:1, Beykoz	2907917	4107989	17	9
+CarrefourSA	Edip Sk. No:29/A, Ümraniye	2911848	4100601	17	9
+CarrefourSA	Cevahir Caddesi 29, Ümraniye	2911777	4100850	17	9
+CarrefourSA	Dilek Sabancı Cd. No:36, Ataşehir	2912067	4098603	17	9
+CarrefourSA	Eski, Kurtköy Mah, Ankara Cd. No:400, Pendik	2929802	4091312	17	9
+CarrefourSA	Parseller Mah. Abdullah Azam Cad, Sinpaş Aqua City No:33/K T1 Blok, Ümraniye	2915675	4103119	17	9
+CarrefourSA	Orhan Veli Kanık Cd. No:57/A, Beykoz	2908948	4109476	17	9
+CarrefourSA	Tepeören Mah. Fırat Cad. No:7 Millenium Bazaar AVM, Tuzla	2936774	4093618	17	9
+Carrefoursa	Park AVM, Tugay Yolu Cd. No:67, Maltepe	2916395	4091917	17	9
+CarrefourSA	Şebboy Sk. No:1, Ataşehir	2910040	4099861	17	9
+CarrefourSA	Palladium AVM, Halk Cd. No:8, Ataşehir	2909999	4098590	17	9
+CarrefourSA	Albay Sk. No:1, Sancaktepe	2923329	4099545	17	9
+CarrefourSA	Sultangazi Cd. No:25, Çekmeköy	2921603	4101608	17	9
+CarrefourSA	Kadirova Cd. No:1/1, Çekmeköy	2932985	4108409	17	9
+CarrefourSA	5350. Cd. No:4, Etimesgut	3265345	3999707	17	4
+CarrefourSA	Malazgirt 1071. Cd. No:53C, Etimesgut	3265512	3998674	17	9
+CarrefourSA	Kurtuluş Mah. Alparslan Türkeş Blv, Malazgirt Sk. Fatih Çarşısı, Beypazarı	3190923	4015515	17	9
+CarrefourSA	Mehmet Akif Ersoy Blv. No:47, Bolu	3158951	4072785	17	9
+CarrefourSA	Mehmet Akif Ersoy Blv. No:4/C, Bolu	3158736	4073449	17	9
+CarrefourSA	İzzet Baysal Devlet Hst. Blv. No:18, Bolu	3157685	4074106	17	9
+CarrefourSA	Şht. Cevdet Koç Cd. No:10, Sapanca	3023487	4068928	17	9
+CarrefourSA	Çayiçi Mah. Atatürk Cad, Mercan Sk. No:4, Sapanca	3026198	4069334	17	9
+CarrefourSA	Kızlarpınarı Cd. No:99, Keçiören	3287514	3999038	17	9
+CarrefourSA	Eşref Hoca Cd. No:48, Çorum	3496237	4056411	17	9
+CarrefourSA	Ankara Cd. No:124, Karasu	3071481	4109573	17	9
+CarrefourSA	D100 No:20, Başiskele	2997517	4076003	17	4
+CarrefourSA	Salkım Söğüt Cd. No:30/A, İzmit	2997572	4077063	17	9
+CarrefourSA	Fatih Sultan Mehmet Blv. No:27, İzmit	3000628	4077305	17	9
+CarrefourSA	Atatürk Cd. No:88A, Akçakoca	3113738	4108986	17	9
+CarrefourSA	City AVM, Müftü Mah. Meydanbaşı Cad. No:30 Ay, Ereğli	3142429	4127808	17	9
+CarrefourSA	Atatürk Blv. No:78, Karabük	3262664	4119783	17	9
+CarrefourSA	2. Düzce Blv No:17/A	3122670	4086752	17	9
+CarrefourSA	Tayfun Sk. No:3, Düzce	3116730	4083592	17	9
+CarrefourSA	Koçyazı Mah. Zahit Kevser Blv. No:52/A-B-C-D, Düzce	3118546	4084422	17	9
+CarrefourSA	Kavaklık Mah. Devrek Yolu, Değirmen Yüzü Mevki, Ereğli	3145679	4126802	17	9
+CarrefourSA	Milli Egemenlik Cd. No:128/A, Zonguldak	3176415	4145471	17	9
+CarrefourSA	Çakmak Cd. No:26/A, Andırın	3634886	3757763	17	9
+CarrefourSA	Emirefendi Mah. Samsun Cad. No:103, Bafra	3591016	4155700	17	9
+CarrefourSA	Mustafa Kemal Blv. No:184, Atakum	3628196	4133307	17	9
+CarrefourSA	Devlet Sahil Yolu No:695/A, Ünye	3727920	4114360	17	9
+CarrefourSA	Boztekke Cd. No:96, Giresun	3832973	4091211	17	9
+CarrefourSA	İnönü Cd. No:112, Giresun	3837068	4090831	17	9
+CarrefourSA	Enver Bahadır Cd. No:13/B, Sinop	3515837	4202096	17	9
+CarrefourSA	Nihat Kutsal Cad No:1, Fatsa	3749923	4102882	17	9
+CarrefourSA	Atatürk Blv. No:232, Altınordu	3788867	4098204	17	9
+CarrefourSA	İpsiz Recep Sk. No:1/11, Rize	4054283	4102609	17	9
+Cartier	Emaar Square Avm Ünalan Mah. Libadiye Caddesi No:88, Üsküdar	2907091	4100284	33	9
+Cartier	Istinyepark Avm Pinar Mah. Katar Cad. No:11 R, Ickapi No: 516 517, Sarıyer	2903292	4111045	33	9
+Carrefour	71417. Sk. No:8, Çukurova	3528926	3704585	17	4
+Çarık	Ahmet Mithat Cd. No:30, Beykoz	2908622	4113739	33	9
+Mısır Çarşısı	Mısır Çarşısı 81, Fatih	2897119	4101653	32	9
+Çarşı Pastanesi	İsmet İnönü Cd. No:45, Keşan	2663172	4085294	33	9
+Çarıkçı Hotel	Osmanağa Cd. No: 12, Giresun	3838462	4091815	4	9
+Çarşı Optik	İnönü Cd, Büyükçekmece	2858080	4102145	33	9
+Uzun Çarşı	3. Kaya Sk. No:1, Afyonkarahisar	3053869	3875668	33	9
+Caribou Coffee	Viaport Marina Outlet, Şehitler Cd, Tuzla	2931801	4081381	2	9
+Caribou Coffee	Cumhuriyet, Hüseyin Rahmi Sk. No: 9 A, Adapazarı	3039409	4077799	2	9
+Careme Restaurant	Wyndham Grand İzmir Özdilek Thermal & Spa, İnciraltı Cd. No:67, Balçova	2703159	3841078	1	9
+Careme Restaurant	Wyndham Grand İstanbul Levent, Büyükdere Cd. No:181, Şişli	2901249	4107729	1	9
+Carina Hotel	Yılancı Burnu Sk No:1, Kuşadası	2724792	3785688	4	9
+Çardaklı Restaurant	İskele Cd. 13/A, Bodrum	2729305	3710690	1	9
+caretta balık	Turgut Reis Sk, Yumurtalık	3579200	3676906	1	9
+Çarkçıoğlu Künefe	Bâlipaşa Cad. No:102, Fatih	2894389	4101876	1	9
+Carré d'Artistes	Yeni Çarşı Cd. 7C, Beyoğlu	2897847	4103195	21	9
+Cafe Carmenta	Çelebi Oğlu Sk. No:12, Beşiktaş	2900308	4104345	2	9
+The Ritz-Carlton	Suzer Plaza, Askerocagi Caddesi, No:6, 34367 Elmadag/Sisli, Beyoğlu	2899211	4104051	4	9
+Levent Çarşı	Çarşı Caddesi 11A, Beşiktaş	2901578	4107613	33	9
+Babadağlılar Çarşısı	Enverpaşa Cd. No:9, Merkezefendi	2908525	3778321	19	9
+Lokmahane Çarşı	Meram	3245129	3787139	1	4
+Osmanbey Carsisi	2346. Sk, Yenimahalle	3270176	3996207	33	4
+Çarşı Hamamı	Ali Münif Yeğenağa Cd. No:143, Seyhan	3532998	3698394	33	9
+Carmen Pastanesi	Bahabey Cd. No:23, Çorum	3496479	4054998	33	9
+Çardak Pide	Uzun Sk. No:4, Ortahisar	3972986	4100503	1	9
+Çay Çarşısı	Eminettin, 53020 Rize Merkez/Rize	4051878	4102906	33	9
+Edirne Alipaşa Çarşısı	Mithatpaşa Mah. Saraçlar Cad, Edirne	2655253	4167548	33	9
+METRO Cash & Carry	Mustafa Kemal Bulvarı 229A, Altınordu	3796445	4097762	17	9
+Bazlama İstasyonu Çarşı	No:7, Fethiye	2911107	3662128	3	4
+3M Car Care	Üniversite Cd. No:75, 35100, Bornova	2718593	3844522		9
+Ekdağ Balık Carşısı	Çağlayan Mahallesi Barınaklar Bulvarı Düden Park içi, Muratpaşa	3078212	3685204	1	9
+Caretta Beach Hotel	No:5, Nergiz Sk, Alanya	3187550	3658307	4	9
+Casa Caria Hotel	Şapel Sk. No:25, Bodrum	2741634	3703074	4	9
+Alphard Çarşı AVM	Turgutlu	2770700	3849074	19	4
+Kemeraltı Antikacılar Çarşısı	874. Sk. 17 H, Konak	2713382	3841931	33	4
+Çardak Restaurant Bakırköy	Kartaltepe Mahallesi İncirli Cd, Teyyareci Hayrettin Sk. No:16/A, Bakırköy	2887324	4098251	1	9
+Carlton Hotel İstanbul	Fevziye Cd. No:6, Fatih	2895716	4101235	4	9
+Üsküdar Balıkçılar Çarşısı	Selamiali Efendi Cd, Üsküdar	2901602	4102447		9
+Polat Piyalepaşa Çarşı	Piyalepaşa Bulvarı 32, Beyoğlu	2896799	4104247	19	9
+Cargo Coffee Co. Bomonti	Düzoğlu Sk. No:2D, Şişli	2897954	4105720	2	9
+Büyük Beşiktaş Çarşısı	Ortabahçe Cd. 10-1, Beşiktaş	2900571	4104298	19	9
+Çarşı Pub Sahne	Abbasağa Sokak 4A, Beşiktaş	2900708	4104482		9
+Kayserİ Hunat ÇArŞIsi	Uçak Sokak 21, Melikgazi	3549308	3872176	19	9
+Büyük Çarşı İşhanı	Çankaya	3285474	3992389	33	4
+Kırıkkale Carmine Hotel	7. Sokak 3, Kırıkkale	3350205	3983916	4	9
+Dörtler Kebap Çarşı	Kültür Sanat ve Gençlik Merkezi, Atatürk Blv, İnegöl	2950969	4007809	1	9
+Çarşı Metro Istasyonu	Ümraniye	2909711	4102589		4
+Çarşamba Fen Lisesi	Muhsin Yazıcıoğlu Blv No:22, Çarşamba	3672374	4119403	10	9
+Çarşamba Devlet Hastanesi	Çarşamba	3674880	4121021	5	4
+Berweuli Ala Carte	Sarayatik Cami Sk. no:22, Ortahisar	3972095	4100534	3	9
+Çark Balık Restorant Çeşme	3047. Sk. no:7/A, Çeşme	2630339	3832512	1	4
+Dollar Rent A Car	Terminal Caddesi No:1, Arnavutköy	2874242	4126073		9
+Akdeniz Üniversitesi Yakut Çarşısı	Kepez	3065311	3689801	19	4
+Oscar Rent A Car	Adnan Menderes Blv. No:57, Fethiye	2913135	3663118		9
+Pars Rent A Car	Şehitler Cd. No:47 D:K, Kaş	2941436	3626578		9
+Denizhan Rent A Car	incik Pinari Cad, Pınar Cd. No:19 no 19 No.19, Antalya	3082181	3692293		9
+Alanya Carmen Suite Otel	Kızlarpınarı mah.güzeloğlu sok.1, Güzeloğlu Sk. No:2, Alanya	3198751	3655159	4	9
+Picasso Port À La Carte	Alanya	3199970	3654123	1	4
+MUBAY Rent A Car	55 Barbaros Caddesi, Alanya	3209296	3649179		9
+Carpe Diem Boutique Hotel	Mediterranean Region Turkey, Turgut Reis Cd. No 48, Manavgat	3138608	3676689	4	9
+Akbank Gaziemir Carsi Subesi	Kemal Reis Cd. No:11/A, Gaziemir	2713266	3832413	12	9
+Garanti BBVA Gaziemir Çarşı	Prof. Dr. Türkan Saylan Cd. No: 51/A, Gaziemir	2713072	3832203	12	9
+Asmalı Çardak Kahvaltı Evi	No:52 48400, Kayacık Cd, Bodrum	2729468	3709701	2	9
+Garanti BBVA Tarsus Çarşı	İsmet Paşa Bulvarı 11A, Tarsus	3489497	3691622	12	9
+Çilek Pastanesi Karşıyaka Çarşı	1721. Sk. no:4/B, Karşıyaka	2711806	3845594	33	4
+Çarşı çay ve gözleme evi	1710. Sk. no:3/a, Karşıyaka	2711931	3845580	1	4
+Migros - Çarşı Karşıyaka Şubesi	Ulvi Başman Sk. No:51/A, Karşıyaka	2711620	3845613	17	9
+Körfez Rent A Car	Girne Blv No:189/ C, Karşıyaka	2710916	3846609		9
+Carrera Mistral Fitness & SPA	Ankara Cd. Yanyolu 28-4, Bornova	2717850	3844802	24	9
+Sevinc Pastanesi Gida Carsisi	1082. Sk. 12/A, Konak	2717284	3842844	33	4
+Halkbank Bodrum Çarşı Şubesi	1000. Sk. No: 1, Bodrum	2743072	3703425	12	4
+TEB Balıkesir Çarşı Şubesi	Anafartalar Cd. No: 25/B, Altıeylül	2788005	3964557	12	9
+Meshur Cardak Aile Koftecisi	Mahallesi, Başkomutan Cd No:50, Silivri	2824631	4107373	1	9
+Karayel Rent a Car	Sakız Sk. No:2/B, Güngören	2886933	4101940		9
+Galleria Ülkü Gelinlikçiler Çarşısı	Fevzipaşa Cd. No:179, Fatih	2894375	4102290	33	9
+Özel Çarşamba Tıp Merkezi	Manyasizade Cd. No:18, Fatih	2894811	4102633	5	9
+Kovan Fırın Kadıköy Çarşı	Yasa Cd. No:17, Kadıköy	2902460	4099081	1	9
+Galerium Rent a Car	Kayalık Caddesi 109, Pamukkale	2909279	3777551		9
+Tarihi Taşhan Alem-i Çarşı	Taşhan Sk No:6, Afyonkarahisar	3053658	3875517	19	9
+Garanti BBVA Yalova Çarşı	Cumhuriyet Cd. No: 50, Yalova	2927061	4065625	12	9
+Onur Tuning Car Sound	Bostancık Cd. No:32/1-A, Mamak	3292608	3995970	33	9
+Garanti BBVA İnegöl Çarşı	Nuri Doğrul Caddesi 66, İnegöl	2951448	4007973	12	9
+Michelin - Carmes Otomotiv Euromaster	Yenişehir Mah. Eşref Bitlis Blv. K Blok, İstanbul	2929401	4093750	28	9
+AutoTeam Bosch Car Servis	Necip Fazıl Blv. No:47, Ümraniye	2916458	4101057	27	9
+Garanti BBVA Sultanbeyli Çarşı	Bosna Blv. No: 7/A, Sultanbeyli	2926200	4096961	12	9
+Dmr Rent A Car	Vaysal Sokak 5, Bolu	3160178	4073107		9
+Trend Rent A Car	Yunus Emre Cd. 60 : A D:B, Keçiören	3284542	3997817		9
+Ağva Carpe Diem Motel	Rıhtım Cd No:1e, Şile	2985615	4113908	4	9
+Trabzon Car Hire Sartes	Vatan Cd. No: 2E, Ortahisar	3978691	4099215		9
+QNB Finansbank Mersin Carsi Subesi	İstiklal Cd. No:35/1, Akdeniz	3462936	3679975	12	9
+Garanti Bankası Toptancılar Çarşısı Şubesi	1202/6. Sk. No: 60 D:62, Konak	2716844	3842663	12	4
+QNB Finansbank Bodrum Çarşı Branch	Kale Cd. No: 26, Bodrum	2742992	3703380	12	9
+Yapı Kredi - Avcılar-Çarşı Şubesi	Merkez Mahallesi Çiğdem Caddesi No:30 İstanbul	2872286	4098178	12	9
+Yuvam Istanbul Disabled Care Center	Ahmet Hamoğlu Cd, Silivri	2820813	4108021		9
+Yapi Kredi Çerkezköy Çarsi Subesi	Öztrak Cd. No:61A, Çerkezköy	2800103	4128789	12	9
+Kuveyt Türk Merter Çarşı Şubesi	Nar Sk. No: 14/A, Güngören	2889030	4101093	12	9
+Vakıfbank Gaziosmanpaşa Çarşı Istanbul Şubesi	Bağlarbaşı Cd. No: 47A, Gaziosmanpaşa	2891365	4106084	12	9
+Ayder Filo & Rent a Car	Osmanağa Konakları 2494-2 Sokak, Ümitköy No:8, Çankaya	3270169	3989371		9
+Nokta Grup Rent A Car	İstasyon Cad. No:223 D:B, Etimesgut	3263535	3995388		9
+Caribou Coffee Turgut Özal Blv.	81047. Sk, Çukurova	3531546	3703861	2	4
+MOP American Car Auto Parts	2536. Sk. No:14, Etimesgut	3271583	3993453	33	4
+Son Çare Deluxe Aile Restaurant	Yozgat Sorgun Bahadın	3529825	3967366	1	9
+Garanti BBVA Kavacik Carsi Subesi	Fatih Sultan Mehmet Cd. No: 26/A, Beykoz	2909033	4109356	12	9
+Garanti BBVA Dudullu Çarşı Şubesi	Alemdağ Cd No: 838/A, Ümraniye	2916401	4101604	12	9
+Thor Gym Fitness - Çarşı Şube	Sarayaltı Cd. No:49 D:E, Dulkadiroğlu	3693282	3757894	24	9
+Ziraat Bankasi Carsamba Samsun Subesi	Hükümet Cd. No:3A, Çarşamba	3672797	4119585	12	9
+STM Cagdas Otomotiv Bosch Car Service	2. Dilan Sk. No: 4, Nilüfer	2894858	4020149	27	9
+Türkiye İş Bankası - Çarşı-Üsküdar / İstanbul Şubesi	Mimar Sinan Sokak 3/a, Üsküdar	2901888	4102387	12	9
+Bfit Kartal Çarşı Pilates ve Fitness Salonu	Kadıyoran Sk. No:2, Kartal	2918919	4089169		9
+Carrara Spor Merkezi Atasehir Reformer Pilates	Şerifali, Tatlısu mahallesi Akdağ Caddesi Numara 31, Ümraniye	2913384	4100433		9
+Meşhur Çarşamba Köftecisi Şevki Dayinin Yeri	Sungurlu Mah. Yeni Samsun Yolu Dörtyol Mevki, Çarşamba	3672255	4120390	1	9
+Cleopatra Ink Tattoo and Piercing Belek Carsi Studio	Belek Belek Atatürk Cd. no:2 07506, Serik	3105748	3686084		9
+Caresse, a Luxury Collection Resort & Spa, Bodrum	Adnan Menderes Caddesi 87, Bodrum	2739090	3702190	4	9
+Enterprise Rent-A-Car - Eskişehir Merkez Araç Kiralama	Cumhuriye Mah Kirim Caddesi No 16C Tepebasi, Eskisehir	3051863	3977975		9
+CarrefourSA	75. Yıl Cumhuriyet Cd. No:133, Urla	2676699	3833195	17	9
+CarrefourSA	Kuzu Limanı Mahallesi Kızılay Caddesi No:69B/1, Gökçeada	2591784	4020075	17	9
+CarrefourSA	Cumhuriyet Mahallesi Hacı İsmail Efendi Caddesi No:29, Lapseki	2667823	4034399	17	9
+CarrefourSA	Şahindere Mahallesi Tekçam Caddesi No:195, Edremit	2676146	3957065	17	9
+CarrefourSA	Altınoluk Mahallesi Atatürk Caddesi No:51, Edremit	2674940	3956662	18	9
+CarrefourSA	Sahilkent Mahallesi Zübeyde Hanım Caddesi Sarpkent Sit Karşısı, Ayvalik	2672894	3934865	18	9
+CarrefourSA	Armutalan Mahallesi Ayhanlar Caddesi No:10, Marmaris	2824830	3684809	18	9
+CarrefourSA	Andifli Mahallesi Eski Antalya Caddesi No:179, Kaş	2965859	3620023	17	9
+CarrefourSA	Ağullu Mahallesi Antalya Yolu Üzeri No:32, Kaş	2968160	3621635	18	9
+CarrefourSA	Kültür Mahallesi Hürriyet Caddesi 3823. Sokak No:15, Kepez	3065531	3690076	17	9
+CarrefourSA	Cumhuriyet Mahallesi Çarşı Meydanı B Blok No:5, Fethiye	2894263	3675303	17	9

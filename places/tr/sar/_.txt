@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_57_82 3_58_81 3_76_81 3_58_73 3_58_80 3_64_75 3_61_77 3_65_79 3_60_81 3_72_82 3_74_74 3_58_77 3_57_80 3_54_76 3_55_75 3_58_82 3_59_81 3_76_75 3_69_73 3_63_81 3_86_77 3_61_75 3_61_73 3_64_73 3_55_82 3_57_81 3_58_75 3_66_80 3_74_79 3_77_81 3_65_82 3_72_72 3_62_73 3_64_72 3_70_77 3_86_81 3_67_79 3_61_81 3_54_74 3_69_81 3_53_83 3_55_80 3_60_79 3_70_74 3_69_77 3_62_82 3_71_83 3_76_76 3_78_77 3_81_74 3_78_80 3_78_79 3_79_82 3_83_74 3_86_76 3_80_77 3_59_82 3_53_76 3_55_78 3_56_82 3_86_79 3_56_75 3_56_73 3_62_76 3_71_79 3_52_77 3_53_77 3_79_74 3_53_78 3_65_75 3_77_74 3_56_74 3_59_78 3_72_73 3_56_76 3_70_73 3_63_82 3_67_82 3_61_79 3_60_75 3_74_82 3_53_79 3_69_75 3_73_82 3_83_75 3_54_75 3_57_76 3_54_82 3_52_79 3_52_80 3_69_82 3_73_76 3_51_80 3_54_79 3_55_79 3_68_76 3_82_79 3_62_78 3_71_77 3_65_80 3_73_80 3_73_75 3_74_76 3_60_72 3_75_81 3_80_75 3_60_77 3_74_75 3_57_73 3_64_79 3_68_75 3_59_80 3_54_80 3_64_76 3_54_77 3_80_81 3_70_83 3_72_76 3_81_82 3_52_78 3_52_81 3_67_77 3_55_81 3_53_82 3_52_83 3_88_79 3_70_84 3_72_80 3_64_81 3_63_74 3_70_82 3_59_72 3_54_78 3_55_73 3_63_80 3_59_73 3_68_77 3_67_72 3_79_81 3_58_72 3_60_73 3_55_77 3_60_76 3_70_79 3_69_83 3_66_78 3_71_74 3_66_79 3_64_82 3_62_80 3_72_74 3_84_77 3_69_78 3_76_80 3_70_76 3_54_81 3_62_81 3_86_78 3_57_74 3_83_82 3_63_73 3_88_75 3_65_72 3_65_73 3_66_72 3_83_77 3_59_76 3_67_73 3_68_72 3_57_75 3_66_73 3_68_73 3_80_74 3_61_74 3_82_82 3_59_75 3_77_75 3_64_83 3_54_73 3_71_73 3_72_81 3_84_79 3_75_73 3_84_82 3_71_81 3_72_77 3_69_74 3_79_77 3_68_78 3_84_76 3_66_74 3_82_75 3_55_74 3_61_78 3_55_76 3_78_82 3_65_76 3_61_82 3_83_76 3_84_74 3_70_78 3_85_78 3_62_75 3_56_78 3_56_77 3_57_77 3_57_78 3_55_83 3_56_79 3_56_80 3_57_79 3_78_75 3_80_80 3_80_82 3_54_83 3_88_77 3_85_82 3_56_83 3_59_79 3_75_74 3_68_83 3_58_74 3_59_74 3_60_74 3_63_75 3_62_74 3_79_75 3_82_77 3_64_74 3_65_74 3_87_81 3_71_76 3_58_76 3_60_78 3_58_78 3_59_77 3_58_79 3_62_77 3_62_79 3_63_78 3_63_79 3_63_77 3_63_76 3_64_77 3_61_80 3_64_78 3_65_78 3_65_77 3_67_74 3_67_75 3_67_76 3_79_78 3_69_76 3_70_75 3_67_78 3_68_79 3_69_79 3_71_78 3_67_81 3_60_80 3_64_80 3_68_80 3_66_81 3_69_80 3_70_81 3_71_80 3_70_80 3_60_82 3_76_78 3_67_83 3_65_81 3_66_82 3_68_82 3_71_72 3_73_72 3_74_73 3_71_75 3_72_78 3_71_82 3_72_79 3_73_81 3_73_74 3_72_83 3_73_73 3_73_77 3_73_78 3_73_79 3_74_81 3_74_80 3_74_77 3_76_73 3_75_75 3_76_77 3_76_74 3_77_76 3_75_76 3_77_78 3_78_76 3_78_73 3_77_73 3_80_73 3_78_74 3_81_75 3_78_78 3_79_79 3_79_76 3_82_74 3_75_79 3_75_80 3_66_83 3_69_84 3_81_77 3_81_78 3_81_76 3_82_76 3_77_79 3_77_80 3_78_81 3_77_82 3_79_80 3_75_82 3_81_81 3_81_80 3_82_80 3_81_79 3_82_78 3_84_75 3_84_80 3_85_80 3_85_79 3_84_78 3_85_77 3_86_80 3_89_74 3_87_77 3_83_81 3_83_83 3_85_81 3_88_76 3_87_75 3_82_81
+Sardalye	Küçük Hamam Sk. No:24/b, Çanakkale	2640308	4014729	1	9
+Sarandabeachpansiyon	Söğüt mahallesi, cumhuriyet küme evler No:401, Marmaris	2809620	3664116	4	9
+Sardelaki	Liman Sk. no:26, Kaş	2963923	3619866	1	9
+SardElle	Akdeniz Cd. No:8 D:F, Konak	2713374	3842719	1	9
+Simit Sarayi	2102. Sk. No: 1 -3 / A, Sultangazi	2886423	4109301	33	4
+Simit Sarayı	Dedepaşa Cd No:19, Pendik	2932374	4093810	33	9
+Simit Sarayı	Alpaslan Cd. No: 33/C, Giresun	3838263	4091634	33	9
+Adalet Sarayi	Atatürk Blv, Çeşme	2630929	3832627		9
+Sarezya Hotel	4125. Sokak 3, Çeşme	2631848	3835702	4	9
+Sarıyer Börekçisi	Atatürk Cd. 32/A, Ula	2832622	3705742	33	9
+Çakır Şarapçılık	8036. Sokak 54, Urla	2675226	3827089		9
+Saray Lokantası	Cumhuriyet Cd. No:82, Ortaca	2876445	3683797	1	9
+Şarap Evi	Uludağ Yolu Caddesi 11, Osmangazi	2901635	4015564	1	9
+Şar Pastanesi	1 83, Hükümet Cd, Süleymanpaşa	2751160	4097805	33	9
+Saray Restaurant	Meydankapı Mahallesi İskele Caddesi, Rıhtım Sokak No : 18, Sinop	3514963	4202402	1	9
+Sarigerme Meyhanesi	Cumhuriyet Cd, Ortaca	2870477	3671479	1	9
+Barba Saranda	Cumhuriyet Mh No:86/1, Marmaris	2809590	3664486	1	9
+Saray Pastanesi	Lise Caddesi 9B, Kemer	3055867	3659911	33	9
+Beyaz Saray	Hakimiyeti Milliye Cd. No:22, Üsküdar	2901552	4102415	1	9
+Beyaz Saray	yolu 3km, Çorum	3499170	4057197		9
+Saray Ocakbaşı	Mimar Sinan Blv. No:227/A, Yunusemre	2736831	3861092	1	9
+Saray Ocakbaşı	Dr. Sadık Ahmet Blv 26/A, Odunpazarı	3050294	3975945	1	9
+Halı Sarayı	Boğazköy Cd. Özyurtlar N Tepe Konutları, Esenyurt	2867093	4106504	33	9
+Ciğer Sarayı	İskenderpaşa Mah. Horhor Cad, Simitçi Şakir Sk. No:12, Fatih	2894942	4101172	1	9
+Et Sarrafı	7401. Sk. no:78/A, Karşıyaka	2711353	3848049	33	4
+Saraybosna Köftecisi	Çarşı Cd. No:148, Bodrum	2729300	3710589	1	9
+Yaprak Şarküteri	Cumhuriyet Cd. No:58, Bodrum	2729457	3711198	17	9
+Sardunya Alsancak	Muzaffer İzgü Sk. No:11, Konak	2714262	3843774		9
+Sarıkız Hastanesi	Kurtuluş Caddesi 13, Alaşehir	2852418	3835502	6	9
+Saray Muhallebicisi	Galleria Avm Şubesi Ataköy 1.Kısım Mah, Rauf Orbay Cd. No:6-11/1, Bakırköy	2886950	4097480	33	9
+Saray Muhallebicisi	2660 Sk No:19, 34218, Bağcılar	2880908	4104912	33	4
+Saray Muhallebicisi	Harbiye Teşvikiye Caddesi SADUN APT. Apt Harbiye No: 19 B Harbiye No:, Şişli	2899351	4104955	33	9
+Saray Muhallebicisi	Koru Sk. 2 2, Beşiktaş	2901626	4106604	33	9
+Saray Muhallebicisi	Suadiye Mah Bağdat Caddesi No: 397 /1 / 21 SELCUK D:B Apt, Kadıköy	2907831	4096159	1	9
+Kahve Sarayi	Doğan Araslı Blv. No:66 D:76, Esenyurt	2868797	4102026	2	9
+Sare Tantuni	Avcılar Kavşağı, No:1	2870176	4099802	1	9
+Sultan Saray	Numunebağı Caddesi 58, Bayrampaşa	2891338	4103421	1	9
+Saraykapı Restoran	Hürriyet Cd. No:1, Esenyurt	2864941	4101606	1	9
+Saray Belediyesi	Atatürk Alanı No: 32, Saray	2791959	4144224		9
+Sarayli Restoran	Atatürk Bulvarı, İkitelli OSB No:223, Başakşehir	2880048	4108846	1	9
+Sarıhan Time	Kızılelma Cd. No:45, Fatih	2893805	4100988	1	9
+Tekfur Sarayı	Şişhane Caddesi, Fatih	2894232	4103489	21	9
+Beyoğlu Şaraphanesi	Sofyalı Sk. No:7, Beyoğlu	2897449	4102951	1	9
+Sarnıç Hotel	Küçük Ayasofya Cd. No:26, Fatih	2897551	4100381	4	9
+Yerebatan Sarnıcı	Yerebatan Caddesi 1, Fatih	2897795	4100839	21	9
+Sargin Kokorec	Yasa Cd. No:34710 D:32, Kadıköy	2902462	4099075	3	9
+Sarıgül Restaurant	No:, Küçükköy Yolu Cd. no 139, Gaziosmanpaşa	2890827	4106666	1	9
+Sarıyer Garden	Sarı, Maden Mh. Boğazkent Cd, Toprak Sk No:27, Sarıyer	2904534	4117881		9
+Sarıyer Ortaokulu	Şht. Mithat Yılmaz Cd. No: 95, Sarıyer	2905366	4117094	10	9
+Filika Sarıyer	Cami Arkası Sk. no:7, Sarıyer	2905765	4116866	1	9
+Altınbilge Saray	Kütahya-tavsanli̇ Yolu	2949400	3953793	1	9
+Esnaf Sarayı	İki Eylül Cd. No:24, Odunpazarı	3051718	3977408	19	9
+Salon Sarmasik	Merkez/Kütahya, Karayolu Blv No:62, 43100	3005106	3937751		9
+Uranos Sarıkaya	akbel mevkii ikinci taş köprü karşısı, Gülşehir Cd, Avanos İlçe Merkezi	3482203	3872749	1	9
+Sarac Bilisim	Bayındır-1 Sk. No: 22/8, Çankaya	3285696	3992196		9
+Dürüm Sarayı	Bağdat Cad. No:301, Maltepe	2912522	4093465	1	9
+Saraylar Sofrası	Şht. Ömer Halisdemir Blv 132/A-B, Altındağ	3287264	3996516	1	9
+Sardunya Petrol	M. Alipaşa Mahallesi, Bağdat Cd, İzmit	2994941	4076736	14	9
+Sarızeybek Kule	Gökdelen kule. Büyük kolpınar mah, Alaçam Cd. No 163 b, Atakum	3627784	4131170	1	9
+Kahvaltım Sarkuteri	Naci Topçuoğlu Bulvarı 23D, Şehitkamil	3733012	3707691		9
+Sardinia Otel	Küçük Liman Cd. No:20, Amasra	3238559	4174957	4	9
+Sardur Seat	İpekyolu Havaalanı Kavşağı 5. Km, Edremit	4335340	3847401	33	9
+Renault Saruhan Çanakkale	İzmir Yolu, Çanakkale - İzmir Asfaltı, Kavşağı 9. Km	2637817	4007242	33	9
+Sarmabahce Ev Yemekleri	Cumhuriyet Cd. No:9, Marmaris	2823764	3685575	1	9
+Sarı Demlik Kahvaltı	Tekin Apartmanı, 1501. Sk, Muratpaşa	3073986	3685802	1	9
+Karalar Düğün Sarayı	1115. Sk. No:10/H, Muratpaşa	3072459	3689876		4
+Sural Saray Hotel	Deniz Cd. No:43, Manavgat	3130414	3681779	4	9
+Tuğçe Simit Sarayı	Ankara Cd. No:237/B, Bornova	2720970	3845866	33	9
+Çelik Perde Sarayı	Sarıkız Mah, Cumhuriyet Blv. No:36/B, Edremit	2692587	3958725	33	9
+Nazife Restaurant Şarköy	İnönü Cd. No:61, Şarköy	2712367	4061179	1	9
+Hayyam Sarap ve Kitabevi	1469. Sk. No:5, Konak	2714290	3843927	33	4
+Hera Şarap Evi	202.Sokak No:10/c, Selçuk	2743241	3794212		9
+Sarıoğlu Maraş Dondurma	Adnan Menderes Blv. No:50, Efeler	2784447	3784297	33	9
+Saruhanlı Anadolu Lisesi	Namık Kemal Cd. No:2, Saruhanlı	2756217	3873294	10	9
+DenizBank Saruhanlı Şubesi	7 Eylül Cd. No:17/A, Saruhanlı	2757357	3873513	12	9
+Akbank Saruhanlı Şubesi	Cumhuriyet Sk No:27, Saruhanlı	2757139	3873504	12	9
+Kula Lezzet Sarayı	Lezzet Sarayı, Şehitler Cd. No:29/A, Kula	2864689	3854116	1	9
+Sarayköy Devlet Hastanesi	Hastane Cd. No: 26, Sarayköy	2892836	3792787	5	9
+Ziya Şark Sofrası	Fevzipaşa Cd. No:61, Fatih	2894755	4101939	1	9
+Kokoreççi Sarı Ahmet	Bursa Cd. No:17, Karacabey	2835867	4021496	1	9
+Anadolu Şark Restaurant	Enverpaşa Cd No:1/A, Esenyurt	2867340	4105548	1	9
+Starbucks Düğün Sarayı	Faruk Nafiz Çamlıbel Cd No:44, Avcılar	2871277	4106404	2	9
+Küçükçekmece Adalet Sarayı	Malazgirt Cd. No:2-4, Küçükçekmece	2881010	4100052		9
+Gözde Düğün Sarayı	Kiliçarslan Caddesi, Cevizkent İş Merkezi Kat:3 GÖZDE DÜĞÜN SARAYI, Karabük	3261531	4119964		9
+Ataköy Şark Sofrası	Ataköy 2.5.6. Mah.Mutlu sokak 5, kısım çarşısı No:18 D:3A, Bakırköy	2885492	4097934	1	9
+Sünnet Sarayı - Güneşli	1476. Sokak 21, Bağcılar	2881495	4103646	33	9
+Ömür Düğün Sarayı	İnönü Caddesi 62, Silivri	2823678	4107898		9
+Trakya Saray Restaurant	Kıyıköy Yol Üzeri, Saray	2794733	4146264	1	9
+Osmanlı Şark Sofrası	Tekin Cd. No:2, Bayrampaşa	2889667	4103453	1	9
+Hotel Beyaz Saray	Mithatpaşa Cd. No:3, Fatih	2896422	4100896	4	9
+Sur Balık Sarayburnu	Kennedy Cad. No: 38/1, Fatih	2897940	4100229	1	9
+Hotel Sari Konak	Mimar Mehmetağa Cd. No: 26, Fatih	2897972	4100448	4	9
+Kadıköy Saray Muhallebicisi	Rıhtım Cd. No:20 D:20, Kadıköy	2902503	4099306	1	9
+Gülhane Şark Sofrası	Alayköşkü Cd. No:22, Fatih	2897767	4101072	1	9
+Cafe Del Sarto	Meşrutiyet Cd. 7a, Beyoğlu	2897692	4103379	2	9
+Aktürk Düğün Sarayı	Halk Cd. 17/A, Üsküdar	2901562	4102087		9
+Adile Sultan Sarayı	Sıraevler Sokak 12, Üsküdar	2905786	4107227	32	9
+Neşe Düğün Sarayı	İcadiye Bağlarbaşı Cd. No:2 D:C, Üsküdar	2903737	4102412		9
+Hayata Sarıl Lokantası	İpek Sk. no:21, Beyoğlu	2898295	4103501	1	9
+Yüksel Düğün Sarayı	Atışalanı Cd. No:143 / 1, Esenler	2887534	4105076		9
+Saray Koleksiyonlari Muzesi	Dolmabahçe Cd, Beşiktaş	2900414	4104126	21	9
+Mustafa Sarigul Ilkokulu	Vefa Poyraz Cd. No:13, Şişli	2898723	4106866	10	9
+Sarıyer Market Bahçeköy	Adnan Menderes Cd. No :45, Sarıyer	2899278	4117978	17	9
+Yılmazlar Düğün Sarayı	Doğanevler Cd. No:58, Sarıyer	2904129	4110990		9
+Sarıyer Market Maden	Kilyos Cd. No:189, Sarıyer	2903816	4118863	17	9
+Sarıyer Düğün Salonu	Boğazkent Konakları, Tuğrul Sokak 12, Sarıyer	2904508	4117882		9
+Göze Sarıyer Teras	Merkez Mah Mesarburnu Cd, Kumsal Arkası Sk. No:8 D:1, Sarıyer	2905757	4116774	33	9
+Sarıyer Spor Kulübü	Orta Çeşme Caddesi 3, Sarıyer	2905834	4116896	24	9
+Beyaz Saray Avm	İstasyon Cd. No:1, Muş	4149644	3874040	33	9
+Bogazici Gida ve Sarkuteri	Akçeşme Mahallesi Aziziye Caddesi 48, Melike Hatun Çarşısı Yeni, Karatay	3250152	3786835		9
+Sare Güzellik Merkezi	Enntepe AVM, A Blok 3. Kat No:302, Karatay	3249878	3788646	33	9
+Renault Sarar Eskişehir	Bademliyol Sk. 101-101/A, Tepebaşı	3043530	3979940	33	9
+Sarnıç Park Avm	Ahmet Taner Kışlalı Mah. 2902. sokak çayyolu sarnıç park avm çayyolu, Çankaya	3268755	3988000	19	9
+İpekyolu Düğün Sarayları	Migros Avm Üstü, Atatürk Blv, Aksaray	3402846	3836764		9
+Halkbank Sarıçam Şubesi	Dadaloğlu Blv. No:1/B D, Yüreğir	3536731	3700344	12	9
+Başak Öz sarraf	Kazancılar Cd. No:39/B, Melikgazi	3548795	3871957	33	9
+Saray Balo Salonu	Gazi Sk. No:12, Kozan	3581600	3744743		9
+Sarikaya Devlet Hastanesi	680 Nolu Sk. No:10, Sarıkaya	3538275	3949138	5	9
+Sarp Veteriner Kliniği	Kazakistan Cd. 95/A, Çankaya	3282265	3992370	33	9
+Sargus Seafood & More	Nenehatun Cd No:111, Çankaya	3286880	3989443	1	9
+Hayyami Şarap Evi	Bestekar Cd No:82/B, Çankaya	3285984	3990690		9
+Emrah Düğün Sarayı	İstasyon Cd. 15 A, Pendik	2928032	4085810		9
+Sarıca Et Lokantası	Cumhuriyet Yavuz Sultan Selim Cad, 120/2. Sk. No:3, Dilovası	2953926	4078194	1	9
+Sarajevo Suit Hotel	Veysel Karani Caddesi 105, Çayırova	2941512	4082525	4	9
+Sarayköy Cennet Bahçesi	Eski İstanbul Yolu 28. Km, Kahramankazan	3262628	4005576	1	9
+Yenimahalle Düğün Sarayları	Oğuzlar Sokak 204, Yenimahalle	3280569	3996636		9
+By Fatih Düğün Sarayı	Çebioğlu Gold Residence, Ali İrfan Büyükbaş Cd, Karabük	3264839	4122033		9
+Sultan Saray Hotel	No:, Arap Hacı Cd. No:2, Safranbolu	3268296	4124850	4	9
+Kadirli Adliye Sarayı	Adalet Cd. No:2, Kadirli	3607581	3737303		9
+T.C. Şarkışla Kaymakamlığı	Hükümet Konağı, Cumhuriyet Caddesi 3, Saimbeyli	3641026	3935049		9
+Şark Peynir ve Balıkçılık	Nalbantlarbaşı Cd, Sivas	3701976	3975069	33	9
+Şarlayık Mesire Yeri	Doluca Köyü, Gumushacıkoy	3532153	4082350	1	9
+Çırağan Düğün Sarayı	Yenişehir Mahallesi.25.cadde.1726.sokak, Şanlıurfa	3975911	3721002		9
+Kervan Şarap Evi	Cemal Yılmaz mahallesi Gazi cadeesi Kervansaray Otel Altı no, 177. Sk, Sur	4023570	3790694		9
+Grand Hotel Şaroğlu	Behice Boran Sk. No:20, Tunceli	3954714	3910426	4	9
+Gönül Sarayı Beşikdüzü	Mimar Sinan Blv. no : 7, Beşikdüzü	3923348	4105204	2	9
+Trabzon Adalet Sarayı	Devlet Karayolu Caddesi, Yomra	3983895	4096600		9
+Gönül Sarayı Bayburt	Ayyıldız Caddesi No:24/c, Bayburt	4022570	4025341	2	9
+Ada Simit Sarayi	İsmet Paşa Cd. No:2, Altınordu	3788436	4098111	33	9
+Konfor Dugun Sarayi	Ayder Yolu, Ardeşen	4097594	4117135		9
+Mahzen Ayvalık Şarap Evi	Cumhuriyet Cd. No:64, Ayvalık	2669382	3931994		9
+Meshur Sariyer Borek Simitevi	40/a, Yener Ulusoy Blv, Muratpaşa	3070042	3689233	33	9
+Garanti BBVA Şarampol Şubesi	Şarampol Cd No: 107, Muratpaşa	3070228	3689277	12	9
+VakıfBank Sarnıç İzmir Şubesi	Fatih Mahallesi Ege Caddesi No:4D, Gaziemir	2715875	3830813	12	9
+Güven Oto Servisi Sarnıç	Büyük Menderes Caddesi 118A, Gaziemir	2717123	3829824	33	9
+Sarpedor Boutique Hotel and SPA	Heredot Bulvarı No:9, Bodrum	2748316	3709143	4	9
+Asoss Garden Düğün Sarayı	Dostluk Cd, Efeler	2779944	3783758		9
+Ziraat Bankası Saruhanlı Şubesi	Cumhuriyet Meydanı No:18, Saruhanlı	2757028	3873517	12	9
+Bandırma Kurtulus Dugun Sarayı	Kapalı Pazar Yeri Kat 2, Bandırma	2798243	4035082		9
+Kamil Sariaydin Ilkogretim Okulu	Terzi Sk. No:4, Osmangazi	2906910	4020096	10	9
+Professor Dr. Murat Sarı	Bağdat Cad. No:146 Kat:2 Daire:6, Kadıköy	2904764	4097717	6	9
+Ziya Şark Sofrası Florya	Yeşilköy Halkalı Caddesi 8, Bakırköy	2879416	4096995	1	9
+Aydın Sarı Sürücü Kursu	Meriç Sokak 11, Bahçelievler	2884523	4099216	10	9
+Sarihan iskembe salonu(cennet)	E5 yolu Üzeri 58/A, Bakırköy	2878778	4098679	1	9
+Cakmak Gonenli Sarkuteri Kahvalti	İzzettin Çalışlar Cd. No:26, Bahçelievler	2887066	4100209		9
+Tarihi Saray Pide Evren	15 Temmuz Mah. İstiklal Cad, 1490. Sk. No:3A, Bağcılar	2881980	4103393	1	9
+Beyaz Saray Düğün Salonu	Hasköy	4168322	3868422		4
+Büyük Saray Mozaikleri Müzesi	Arasta Çarşısı Sultanahmet Mahallesi, Fatih	2897747	4100466	21	9
+Sarnic Spa and Turkish Bath	Küçük Ayasofya Cd. No:26/A, Fatih	2897551	4100381	33	9
+Ziya sark turski restoran	Hocapaşa Camii Sok. 15/A, Fatih	2897577	4101386	1	9
+The Sarnic Fine Dining Restaurant	Soğuk Çeşme Sk. No:26, Fatih	2897943	4100998	1	9
+Sarayburnu Aile Çay Bahçesi	Kennedy Cad. No:8, Fatih	2898568	4101746	2	9
+500 Evler Düğün Sarayı	100. Yıl Cd No:15, Bayrampaşa	2888939	4107071		9
+Kemal Özkan Sünnet Sarayı	Meşeli Sok. No:25, Beşiktaş	2901178	4108780	6	9
+Tepe Balık Restaurant Sarıyer	Rumeli Feneri Cd No: 5, Sarıyer	2904695	4118531	1	9
+Yuvam Avm Spotcu Sarıyer	Şht. Mithat Yılmaz Cd. No:21, Sarıyer	2905606	4116842	33	9
+Halkbank Istanbul Sariyer Branch	Sarıyer Deresi Sk. No:6	2905700	4116891	12	9
+Yeni Ezgi Dugun Sarayi	Vatan Sokak No:8, Sandıklı	3025207	3846918		9
+VakifBank Saraycik Ankara Subesi	Ahi Mesut Blv No: 268AB, Sincan	3257670	3995335	12	9
+Sah Saray Cave Suites	Aydınlı Orta Mahalle Uzundere-1 Sokak No:1 Göreme, Nevşehir	3482462	3864127	4	9
+Bağlaraltı Sarıkamış Şehitleri Parkı	Eflak Cd, Yıldırım	2913208	4018575	20	9
+HAN SARAY Düğün salonu	Millet Caddesi 16E, Kartal	2920241	4091436		9
+Çekmeköy Saray İşkembe Salonu	Çekmeköy	2917257	4103114	1	4
+Nevi Mekan Düğün Sarayı	Polenez Cd No:14-18, Sultanbeyli	2925783	4098165		9
+Garanti BBVA Sarıgazi Şubesi	Ankara Cd No:23, Sancaktepe	2920854	4101197	12	9
+Sarikonak Boutique & SPA Hotel	Mehmet Paşa Cd. No:31/33, Amasya	3583567	4065745	4	9
+Doğa Et ve Tavuk Şarküteri	Karabük	3261523	4119649	33	4
+Otel BardakÇI TaŞ Saray	Mustafa Kemal Caddesi 74, Kahta	3861502	3778784	4	9
+Saray Köfte Balık Restaurant	Adnan Menderes Cd. No:146, Akçaabat	3956785	4102410	1	9
+Trabzon Car Hire Sartes	Vatan Cd. No: 2E, Ortahisar	3978691	4099215		9
+Fatsa Belediyesi Kültür Sarayı	Sahil Cad, Fatsa	3749331	4103548	21	9
+DoubleTree by Hilton Kars Sarikamis	Sarikamis Kars	4261641	4032420	4	9
+Kars Sarikamis Habitat Hotel	bayrak tepe kayak merkezi no:30, Sarıkamış	4261705	4032238	4	9
+Grand Milano Hotel Ayvalık Sarımsaklı	Mercan Sk. No:10, Ayvalık	2667217	3926831	4	9
+Sarıgerme Paradise Restaurant Bar and Cafe	Cumhuriyet Cd No:55/A, Ortaca	2870332	3671326	1	9
+Hilton Dalaman Sarigerme Resort & Spa	Tourism Center, Ortaca	2872317	3671021	4	9
+Dimcayi Beyaz Saray Piknik Restaurant	Dimçayı Mevkii, Dim Hes Köprüsü, Alanya	3210721	3654158	1	9
+Sarampol Kokorec ve Izmir Midye Dolma	133. Sk. 25/A, Nazilli	2832635	3791673	3	4
+Hazzo Pulo Restaurant ve Şarap Evi	Galatasaray, Meşrutiyet Cd. No:31/B, Beyoğlu	2897575	4103350		9
+Boğaziçi Üniversitesi Kilyos Sarıtepe Kampüsü	Boğaziçi Üniversitesi Sarıtepe Kampüsü, Sarıyer	2901287	4124469	11	9
+Gaziantepli Tanınmış Baklava Sarıyer Zekeriyaköy	Kilyos Cd. no:171, Sarıyer	2903962	4118777	33	9
+Ziraat Bankası Sarayönü/Konya Şubesi	Doğu İstasyon Mahallesi Tahir Çelik Caddesi No: 56 / 42430 Sarayönü, Konya	3240540	3825933	12	9
+Başkent Bağdat Kebap ve Baklava Sarayı	Sümer-1 Sk. No: 6/A, Çankaya	3285230	3992382	1	9
+Düzce Grand Beyaz Saray Otel	Kültür Mahallesi, 781. Sokak, Düzce	3115819	4084693	4	9
+Selahattin Ayyubid Hamza Saruhan Middle School	2. Taşocağı Cad., Cemal Sururi Sok. No:42, Şişli	2900280	4107228	10	9
+Sarar Kiz Anadolu Imam Hatip Lisesi	Sarper Blv No:20, Odunpazarı	3053571	3977042	10	9
+Eskişehir Düğün Salonu - Umutoğlu Düğün Sarayı	Ertaş Blv. No:69, Odunpazarı	3056247	3975512		9
+Sarıyer Beyaz İnci Ağız ve Diş Sağlığı Polikliniği	Şht. Mithat Yılmaz Cd. Kayadibi Sok D:2-3, Sarıyer	2905574	4116794	6	9
+Farkı Şahane Organik Gurme Şarküteri ve Kahvaltı Salonu	Muratpaşa Mahallesi, Haşıl Efendi Caddesi No;14, Yakutiye	4127158	3990369	1	9
+Saraçlar Tır Kamyon Çekici Oto Koltuk Döşeme İmalatı	Uzman Sanayi Sitesi, Selçuklu Cd. No: 204/A	3252361	3793721	33	9
+Bak Hele Bak Yusuf Konak Kahvaltı ve Kültür Sarayı	kumbara sanat merkezi, Alipaşa, Semaver kavşağı Günay sit karşısı, İpekyolu	4337690	3850196	1	9
+Kars Göksu Mandira Burak Göksu Göksubey Süt Ürünleri ve Bal Şarküteri	Bakırcılar Cd. NO:51, Kars	4309632	4060848	33	9
+SARAR	Özdilekpark Antalya Avm Fabrikalar Mah., Kepez Dokumacilar Mevkii	3067767	3691082	33	9
+SARAR	Serik Cad Altınova Sinan Mahallesi, No:309 Deepo Outlet Avm, Kepez	3078568	3692002	33	9
+SARAR	Forum Bornova Avm No:110	2721141	3845026	33	9
+Sarar	Adnan Menderes Blv. No: 83, Efeler	2784542	3784040	33	9
+SARAR	Eski Halkalı Cd. No: 3, Bakırköy	2879719	4098752	33	9
+SARAR	Tansu Sk. No:9, Bağcılar	2880952	4105129	33	9
+Sarar	Rumeli Cd. No:54, Şişli	2898877	4105334	33	9
+SARAR	Üniversite Cad Espark AVM No: 21/1-31, Tepebaşı	3051033	3978249	33	9
+SARAR	Atatürk Blv No:84, Çankaya	3285388	3992248	33	9
+Sarar	Forum Erzurum Avm Zemin Kat No:Gf-L070 / L071, Palandöken	4126608	3988955	33	9
+Saruman	Yüzbaşı İbrahim Hakkı Cd. No:199 D:1C, Bornova	2720423	3846530	2	9
+Sardunya	Kıbrıs Şehitleri Cd. No:35, Biga	2725950	4023475	1	9
+Saraccell	Kordonboyu Cd. no:33 1 D:1, Büyükçekmece	2859127	4101639	33	9
+Sarayoğlu	Salih Tamcı Sk. 29 B, Küçükçekmece	2877852	4099439	33	9
+sarifrezyacicekcilik	Akçam Caddesi 13, Beşiktaş	2900951	4108693	33	9
+Saral	Bağdat Cad. No:187, Maltepe	2911296	4094410	33	9
+Simit Sarayı	Cahit Gündüz Caddesi 9, Fethiye	2911699	3662747	1	9
+Simit Sarayı	İstanbul Caddesi 481, Osmangazi	2906281	4018336	33	9
+Simit Sarayı	Atatürk Cd. No:1, Osmangazi	2906922	4018102	33	9
+Simit Sarayı	BARIŞ Mah. SAKARYA Cad.E5, YAN YOL NO:13, Beylikdüzü	2865713	4100839	33	9
+Simit Sarayı	Sultanahmet Cafe & Restaurant, Divanyolu Caddesi 25/A, Fatih	2897376	4100828	33	9
+Simit Sarayı	Rıhtım Cd. No: 16 / 1, Kadıköy	2902495	4099283	33	9
+Simit Sarayı	Vali Konağı Caddesi 99C, Şişli	2899155	4105150	1	9
+Simit Sarayı	Kule Cd. Kulesite Avm ZEMİN KAT NO:8/104, Selçuklu	3249360	3788937	33	9
+Simit Sarayı	608. Sk. 3/A, Afyonkarahisar	3055542	3875540	33	4
+Simit Sarayı	Karanfil Sk. No:10D, Çankaya	3285522	3991943	33	9
+Simit Sarayı	Viaport Marina, Şehitler Caddesi 17, Tuzla	2931653	4081651	33	9
+Simit Sarayı	Hükümet Caddesi 100, Gebze	2943767	4079722	33	9
+Simit Sarayi	Kayışdağı Cd. NO:60/A, Ataşehir	2911494	4097860	33	9
+Simit Sarayı	Dr.Nuri Bayar Cd No:26, Adapazarı	3039948	4077746	3	9
+Simit Sarayı	Çarşamba Cd. No: 52, Canik	3635373	4127691	33	9
+Simit Sarayı	M, Fevzi Çakmak Blv. SANKO PARK AVM, Şahinbey	3736255	3706337	33	9
+Adalet Sarayı	Göltaş Cad, Isparta	3054295	3778790		9
+Sarıyer Börekçisi	Barbaros Cad, Çerkezköy	2799069	4128778	33	9
+Sarıyer Börekçisi	Bağdat Cad. No:126/A, Kadıköy	2904568	4097839	33	9
+Sarıyer Börekçisi	Ayazağa Cendere Cd. 109/C, Sarıyer	2898735	4110919	33	9
+Sarıyer Börekçisi	Servi mahallesi atatürk bulvarı asude apartmanı no 49/E, Kütahya	2998761	3942244	33	9
+Sarıyer Börekçisi	Hatboyu Caddesi 16, Tuzla	2929975	4084373	1	9
+Sarıyer Börekçisi	Prof. Dr. Ali Nihat Tarlan Cd No:246, Ataşehir	2910919	4096944	33	9
+Sarıyer Börekçisi	Bostan ci muhtarlığı karsisi, Bostancı Mahallesi Kitapçı Mehmet, Kadıköy	2909615	4095433	1	9
+Sarıyer börekçisi	Dumlupınar Sk, Dörtyol	3622346	3683659	33	9
+Perdix Şarapçılık	İzmir-Çeşme Yolu No 14, Urla	2657010	3829271		9
+Urla Sarapcilik	8028. Sk. No:12, Urla	2673723	3825281		4
+Sarmaşık Restaurant	Nurhak - Gölbaşı anayolu	3745219	3796634	1	9
+Sardunya Otel	İnönü Cd, Bozcaada	2606752	3983413	4	9
+Sivrice Sarnıç	No:42, Sarnıç Altı Mevkii No:42, Ayvacık	2622997	3947474	4	9
+Saros Beton	Londra Caddesi No: 17, Keşan	2660592	4087545		9
+Saros Hotel	Paşa Yiğit Cd. No:26, Keşan	2663345	4085306	4	9
+Sardunya Cafe	Adnan Menderes Blv. No:281, Atakum	3626883	4133888	1	9
+Sari Pansiyon	Gazeteci Mehmet Karagöz Sokak 17, Edirne	2655022	4167533	4	9
+Saray Restaurant	Tahmis Çarşısı Sk. No:25, Edirne	2655421	4167622	1	9
+Cildam Saraciye	Dilaverbey mah tüfekçiler çarşısı no:8, Edirne	2655318	4167386	33	9
+Saray Hotel	Atatürk Blv. No:21, Kaş	2963872	3620087	4	9
+Sarper Rooms	İlhami Ertem Cd, Edirne	2658161	4166712	4	9
+Sarol Emlak	Başoğlu Sk. No:36, Ortaca	2876591	3683758		9
+Sarmaşık Otel	1365. Sk. No:7, Eyyübiye	3878974	3715247	4	4
+Ay Saranda	Cumhuriyet Sk no:73/2, Marmaris	2809662	3664488		9
+Veranda Saranda	Cumhuriyet Sk No:206/1, Marmaris	2809701	3665028	4	9
+Sardunya Hotel	Necipbey Cd. No:20, Kaş	2963816	3619926	4	9
+Saray Hamami	Ziya Gökalp Cd. 50/b, Kepez	3068096	3691746	33	9
+Saruhan Parkı	2202. Sk. No:2, Şehzadeler	2742791	3860977	20	4
+Saray Mefrusat	Şehit Osman Tosun Caddesi, 274. Sk. D:5, Fethiye	2914028	3662722	33	9
+Cheffy Saray	Huzur Apartmanı, Yalı Cd, Kemer	3056792	3659915	1	9
+Saray Pastanesi	Ord. Prof. Ekrem Akurgal Cd. No: 19/A, Bayraklı	2716481	3846416	33	9
+Saray pastanesi	Hükümet Cd. no:4, Saruhanlı	2756889	3873494	33	9
+Saray Pastanesi	Camikebir Mah, Orhangazi	2930943	4048571	2	9
+Beyaz Saray	Mete Sk. No:10 D:2, Güngören	2888554	4100360	1	9
+Saray Ocakbaşı	Çarşamba	3673748	4120797	1	4
+Sarp Hotel	Denizciler Cd. No:22, Altındağ	3285875	3993661	4	9
+Saray Börekçisi	Kıbrıs Şehitleri Cd. No:8, Osmangazi	2907142	4019334	33	9
+Saraybeleni Cafe	201. Sk, Alanya	3202723	3654674	1	4
+Sarısoy Restaurant	no, Alanya	3209227	3649483	1	4
+Sarilar Tekstil	Kahramanlar Cd. No:62 D:1A, Kuşadası	2725990	3785588	20	9
+Egem Şarküteri	265/8. Sk, Buca	2716195	3837867		4
+Saray Cafe	58. Bulvar Cd. No:149 D:13, Zeytinburnu	2890440	4098612	2	9
+Şark Sofrasi	Harman Sok. No:48, Bakırköy	2880421	4097317	1	9
+Yağbasan Şarküteri	154. Sk. No:4/D, Bornova	2721537	3846369	17	4
+Sarum Diamond	Marina Açıkhava Çarşısı, Bodrum	2742208	3703453	33	9
+Ekmek Sarayı	Küpçüler Cd. No:1, Erenler	3041341	4076205	33	9
+Fatih Sarrafiye	Batı Gazi Blv. No:10, Efeler	2784356	3785027	33	9
+Saray Borek	Adnan Menderes Bulv./2015 Sok. No:1/B, Efeler	2784382	3784499	1	9
+Pide Sarayı	Acıpayam Blv. No:118, Pamukkale	2913489	3773278	1	9
+Sarikiz Restoran	Sarıkız Cd, Alaşehir	2852644	3834246	1	9
+Saraçoğlu Stadyumu	Ulus Meydanı No:43, Ödemiş	2797743	3823117	24	9
+Cafe Saray	Enstitü Cd, Ödemiş	2797627	3822870	2	9
+Doğa Şarküteri	Nispetiye Mahallesi, Nisbetiye Cd 34/3, Beşiktaş	2902046	4107598		9
+Sarıoğlu Büfe	Koca Mustafapaşa Cd. No:204, Fatih	2893124	4100377	1	9
+SaraykOy Belediyesi	Park Sk. No:1, Sarayköy	2892340	3792431		9
+Saraykoy Adliyesi	İki Bahçe Cd. No:29, Sarayköy	2892673	3792333		9
+Saray Muhallebicisi	KOSEM Apt, Feneryolu, Operatör Cemil Topuzlu Cd. No: 10 / 1, Kadıköy	2904838	4097340	33	9
+Saray Muhallebicisi	Çelebi Mehmet Caddesi 33, Esenyurt	2865781	4101026	33	9
+Saray Muhallebicisi	Giriş Kat Ziya Gökalp Mahallesi Süleyman Demirel Bulvarı Mall Of, Başakşehir	2880717	4106383	33	9
+Saray Muhallebicisi	Emaar Square Spx, Libadiye Caddesi 82, Üsküdar	2907212	4100291	1	9
+Saray Muhallebicisi	İstiklal Cd. NO:107, Beyoğlu	2898032	4103469	1	9
+Saray Muhallebicisi	Siteler Yolu No:28, Maltepe	2912120	4095196	33	9
+Saray Muhallebicisi	Demokrasi Cd. 2 B Z15, Ataşehir	2908628	4098829	33	9
+Sariay Makina	76. Sk. Akva Sanayi Sitesi No:1 D:A, Nilüfer	2893906	4020332	33	9
+Cafe Saranda	3. Yıldız Sk, Osmangazi	2905976	4019537	2	9
+Sariyer Borek	Çandarlızade İbrahim Paşa Cd, Süleymanpaşa	2755857	4099000	1	9
+Kahve Sarayı	Mevlana Cd. 33/A, Beylikdüzü	2865761	4100996	2	9
+Çırağın Sarayı	96080. Sk No: 66/A, Onikişubat	3688001	3756709		4
+Sarsılmaz tavukçum	ıspartakule Gaffar Okan caddesi no 1 D:3a, Avcılar	2871992	4105517	1	9
+Sarpa OptİK	Üniversite Mah. Firüzköy Bulvarı İlayda Park Plaza No: 17/1 Kat, Avcılar	2873315	4097978		9
+Şardan Dondurma	Hürriyet Caddesi 66A, Küçükçekmece	2877962	4099107	33	9
+Saraykapı TAVA	4. Barbaros Cd. No:25, Küçükçekmece	2879007	4098945	1	9
+Saral Gayrimenkul	Bahriye Üçok Blv. No.9/A, Çorlu	2782048	4115247		9
+Mega Saray	E-5 Karayolu Üzeri, Silivri	2823700	4107981		9
+Kuğu Şarküteri	Bahçeşehir 2.Kısım Mah.Süzer Bulvarı Temer İş Merkezi, No: 47/F, Başakşehir	2868390	4106885	18	9
+Saruja Restoran	Başakşehir 1. Etap Mah. Prof. Dr. Necmettin Erbakan Cad Newistalife	2878929	4109974	1	9
+Sarıhan Gusto	İncirli Cd. No:79, Bakırköy	2887020	4099128	1	9
+Sarıhan Gurme	58. Bulvar Cd. 11-1, Zeytinburnu	2890395	4099344	1	9
+Sarıhan İşkembe	Talatpaşa Cd. no:75b, Kağıthane	2900325	4107858	1	9
+Sarıhan İşkembe	Alemdağ Cd 538/A-B, Ümraniye	2912877	4102045	1	9
+Simit saray	Aksaray Cd. No:40, Fatih	2895392	4100732	1	9
+Sark Kahvesi	Yağlıkçılar Cd No:134, Fatih	2896747	4101056	2	9
+Binbirdirek Sarnıcı	İmran Öktem Caddesi 4, Fatih	2897424	4100718	21	9
+Şerefiye Sarnıcı	Piyer Loti Caddesi 23, Fatih	2897233	4100721	21	9
+Simyacı Şarlo	Miralay Nazım Sk. No:20, Kadıköy	2902780	4098783		9
+Gozde Sarkuteri	Güneşli Bahçe Sok. No:8 Kadıköy Balıkçılar Çarşısı	2902504	4099022		9
+Sarı Konaklar	ŞOK, Selçuklar Sokak 13, Beşiktaş	2902896	4108011		9
+Topkapı Sarayı	Topkapı Sarayı, Fatih	2898261	4101070	32	9
+Topkapı Sarayı	İmam Hüseyin İncioğlu Cd. No:2, Şehitkamil	3736303	3707323	1	9
+Künefe Sarayı	Merv Cd. No:37/a, Zeytinburnu	2890156	4098784	33	9
+ŞARLO CAFE	İsmetpaşa Caddesi 75, Sultangazi	2889643	4110534	2	9
+Çorba sarayı	Aşağısoku Mh. Yıldırım Beyazıt Cd Alaoğlu Apt. No: 7/17-B, Bolu	3162009	4073795	1	9
+Sarıyer Köşkü	Gümüşdere Cd. No:170, Sarıyer	2898014	4124672		9
+Sarina meyhanesi	Alaybeyi Sk No:22, Beşiktaş	2900375	4104385	1	9
+Sarı Lokanta	Hacı Emin Efendi Sok. No:63/B, Şişli	2899419	4105273	1	9
+Sarıyer Belediyesi	Günyüzü Caddesi 2, Sarıyer	2902696	4111193		9
+Sarıyer Market	Sarıyer Deresi Sk. No: 26/A	2905610	4116920	17	9
+Sarıyer Perde	Ferahevler Mahallesi Adnan Kahveci Caddesi No:46A, Sarıyer	2904169	4113024		9
+Sariyer Academy	Akgün Cd. No:1, Sarıyer	2902515	4112873	10	9
+PideBan Sarıyer	Sarıyer Deresi Sk. 19/A	2905655	4116901	1	9
+Istinye Sarihan	Sabır Sk. no:1, Sarıyer	2905416	4111425	1	9
+Saray Simit	Körfez	2974919	4077073	33	4
+Sarıceylan Süt	Ahmet Hilmi Nalçacı Cd. NO:21D, Selçuklu	3248900	3788161		9
+Sarraf Celiksurer	Tevfikiye Cd. No:13, Karatay	3249966	3787077	33	9
+Sarraf Göçülü	Tevfikiye Cd. No:4/A, Karatay	3249950	3787104	33	9
+Takı sarraf	no1/b, Cengiz Topel Cd, Isparta	3055465	3776475	33	9
+Saraç Sineması	Gazi Kemal mh, 1306. Sk. No: 33 D:23, Isparta	3055637	3776078	25	9
+Saray Premium	Acar sokak no:18/b, Dinar	3016231	3805228	2	9
+SariÇİÇEk Tarim	Dinar yolu üzeri Pazarağaç ksb, Çay	3093471	3857042	33	9
+Şara Tour	Cengiz Topel Cd. No:30/A, Tepebaşı	3051739	3977797		9
+Isisag Sarkuteri	Çevreyolu Bulvarı No:123/A, Afyonkarahisar	3056626	3877665	33	9
+Sarılar Boya	100. Yıl Bulvarı, Kavşağı 4/D, İlkadım	3632970	4130209	33	9
+Çini Sarayı	Eskişehir Kütahya Yolu No:162	3003029	3947416	33	9
+Sarar Giyim A.Ş.	Kafadar Sk. No:7, Odunpazarı	3052306	3977374	33	9
+Sucuk Sarayı	Milli Egemenlik Caddesi, Afyonkarahisar	3053920	3875571	33	9
+Sarmat Plastik	2401. Sk. No:6/A, Yüreğir	3535398	3698948		4
+Sarhoşun Yeri	Ortahisar Kalesi, Ürgüp	3486436	3862041	2	9
+İdeal Sarraf	Nazmi Toker Caddesi 44, Melikgazi	3548777	3871909	33	9
+Akın Şarküteri	Kömürcüler Sk. No:2, Yahyalı	3535938	3810199	33	9
+Sar Kebap	Kazakistan Cd. No:96, Çankaya	3282243	3992445	1	9
+Saraçoğlu Boya	Şenyüz Sokak, Altındağ	3291289	3995608	33	9
+Kamanlı Sarrafiye	medrese mahallesi meydan yeri caddesi no 39, Yozgat	3480740	3982179	33	9
+Sara Reklam	Anibal Sk. No:47, Pendik	2926866	4087435		9
+Saraylı Mobilya	Marmara Cd. 61/A, Pendik	2927132	4087876	33	9
+Sarkuysan İlkokulu	Alkın Sk. No:41, Darıca	2939415	4077872	10	9
+Öztürk Şarküteri	İstasyon Cd. No:60, Tuzla	2930511	4081816	17	9
+Gönül Şarküteri	Yayla Mahallesi, Yayla Yolu Cd, Vizyonpark Residence’s, Tuzla	2930645	4082686	2	9
+Sarılar Group	Güney Yanyol Caddesi 334, Gebze	2945582	4079931		9
+Saray Bufe	Bağdat Cad. No:541A, Kadıköy	2909504	4095333	3	9
+Sarphan Finanspark	3317 Ada 5 Parsel Finanskent Mahallesi,Finans Cad No 5 Finans Merkezi, Ümraniye	2910692	4100500		9
+Patuli Şarküteri	Gülhane Caddesi 36B, Sancaktepe	2923395	4096320		9
+Şehri Saraylım	Fatih Blv. No:81, Sultanbeyli	2925823	4096926	1	9
+Sarıgazi Cemevi	Ankara Caddesi 37, Sancaktepe	2921253	4101130		9
+Sarıkaya Teknik	Kütükçü Alibey Caddesi 23A, Keçiören	3286066	3996881		9
+Saraybosna Cafe	Şehit Oğuzhan, Kavacık Subayevleri Mahallesi Atatürk Caddesi, Duyar, Keçiören	3287010	3997643	2	9
+Saray Garden	Sakarbaba Cd. No:84, Erenler	3040177	4076366		9
+Sarmaşık Sahne	Oramiral Salim Dervişoğlu Cd. 76/A, İzmit	2992987	4076059	2	9
+Saracoglu Coffee	Eski Çarşı, İzzet Paşa Sk, Safranbolu	3269310	4124436	2	9
+Saralan Köyü	Saralan Köyü, Kavak	3598423	4102150		9
+Saray pastaneleri	Çaylı Caddesi 37, Dörtyol	3622718	3683695	33	9
+Şarkışla Municipality	Cumhuriyet Cd, Şarkışla	3640529	3934886		9
+Sarayli Kunefe	216. Cd. No:25 B D:C, Şahinbey	3732305	3703210	33	4
+Sarı Burma	86001. Cadde 7, Şahinbey	3735080	3703838	2	9
+Antep Sarayi	Nolu Cadde No:80/1, Şahinbey	3740844	3705800		9
+sarayaltı malatya	İnönü Cd. Malatyapark Meydan AVM, Yeşilyurt	3829778	3835017	2	9
+İştarButik Şarap	Şar Mahallesi 1. Cadde Numara:390/Z1, Artuklu	4073387	3731308	33	9
+Sarımeşe Hotel	Akasya Cad. Papatya Sok. No.:2, Pınarbaşı	3311457	4160823	4	9
+SaraydUzU Belediyesi	Mebus Hilmi Biçer Cad, Saraydüzü	3484894	4132924		9
+Sarıkoç Köyü	Sarıkoç Köyü, Refahiye	3885176	3976654	4	9
+Saray yapı	Ortahisar	3966403	4099427		4
+Saray Gumus	Ayasofya Cd. No:58, Ortahisar	3969586	4100216	33	9
+Sara Bisiklet	Kuyu Sk, Fatsa	3749021	4103241	33	9
+Sarıkamış Öğretmenevi	İnönü Sarıkamış Öğretmenevi	4259325	4032876	4	9
+Sarıkamış Kaymakamlığı	İnönü Cd. Pk:36520, Sarıkamış	4259007	4033095		9
+Sardur turizm	Zübeyde Hanım Cd. No:1, İpekyolu	4338806	3849934	4	9
+Baklava Sarayi	Cumhuriyet caddesi Asur oteli altı, İpekyolu	4339399	3849831	33	9
+Meshur Sariyer Borekcisi	Mustafa Kemal Blv. No:5, Fethiye	2912536	3662381	33	9
+Meşhur Sarıyer Börekçisi	İstanbul Cd. No:22, Bakırköy	2887597	4097847	33	9
+meşhur sarıyer börekçisi	İslice Sk. NO 4/B, Uşak	2940535	3867892	33	9
+Meşhur Sarıyer Börekçisi	Cumhuriyet mahallesi Adnan Kahveci Caddesi, Özge Sk. 118/A, Kartal	2922676	4090070	1	9
+Meşhur Sarıyer Börekçisi	Efes Sk. No:54 D:A, Çekmeköy	2919280	4102034	3	9
+Çanakkale Adalet Sarayı	Çanakkale	2642190	4012421		4
+Hektor Şarap Evi	18 Mart Sk. No:77, Çanakkale	2633375	4001407	1	9
+Sarissa Butik Otel	Süleyman Sakallı Cd NO:63/4, Ayvacık	2660173	3954642	4	9
+Nil Hotel Sarımsaklı	Küçükköy Mah.Sarımsaklı Bulvarı, 19172.Sk No.3, Ayvalık	2667918	3926822	4	9

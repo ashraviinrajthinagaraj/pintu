@@ -1,0 +1,401 @@
+#3_53_76 3_52_80 3_53_79 3_52_79 3_51_79 3_52_78 3_52_81 3_53_81 3_53_83 3_56_73 3_55_73 3_55_78 3_57_73 3_62_74 3_59_72 3_59_73 3_61_73 3_58_73 3_58_72 3_60_72 3_62_73 3_79_81 3_63_73 3_64_72 3_65_72 3_66_72 3_54_76 3_82_75 3_67_72 3_68_72 3_64_73 3_68_73 3_69_73 3_58_81 3_58_80 3_54_75 3_56_74 3_54_74 3_63_78 3_54_77 3_53_78 3_53_77 3_57_82 3_54_79 3_54_80 3_54_78 3_55_74 3_59_75 3_55_75 3_55_76 3_55_77 3_56_75 3_58_75 3_61_75 3_72_82 3_57_76 3_59_81 3_62_82 3_56_76 3_56_77 3_55_80 3_57_77 3_63_81 3_55_79 3_57_80 3_57_81 3_56_80 3_56_79 3_57_74 3_57_75 3_55_82 3_54_82 3_54_83 3_55_83 3_56_82 3_73_75 3_64_75 3_69_79 3_76_76 3_58_82 3_68_76 3_58_74 3_59_74 3_60_75 3_60_74 3_61_74 3_63_74 3_65_75 3_70_74 3_72_76 3_68_83 3_64_74 3_65_74 3_59_77 3_58_77 3_59_78 3_59_79 3_58_79 3_60_79 3_59_80 3_62_77 3_61_77 3_61_79 3_62_78 3_63_77 3_62_76 3_63_79 3_64_79 3_62_79 3_60_78 3_60_77 3_66_74 3_65_79 3_68_75 3_69_74 3_69_75 3_70_73 3_65_76 3_65_77 3_66_76 3_67_76 3_70_77 3_70_75 3_71_77 3_71_74 3_74_81 3_68_77 3_68_78 3_67_79 3_77_81 3_68_79 3_71_79 3_70_79 3_70_78 3_66_79 3_60_80 3_61_80 3_65_80 3_59_82 3_61_81 3_63_80 3_62_80 3_60_81 3_68_80 3_72_73 3_70_84 3_68_81 3_69_80 3_69_81 3_70_80 3_60_82 3_62_81 3_65_81 3_66_81 3_67_81 3_67_82 3_63_82 3_72_72 3_74_73 3_71_75 3_72_78 3_71_80 3_72_74 3_72_75 3_72_81 3_73_82 3_73_80 3_71_83 3_73_74 3_74_74 3_74_79 3_74_82 3_74_77 3_80_75 3_64_83 3_64_82 3_75_73 3_75_74 3_76_73 3_74_75 3_74_78 3_76_77 3_76_74 3_77_74 3_76_75 3_75_75 3_76_78 3_77_75 3_78_77 3_77_73 3_80_74 3_78_74 3_78_75 3_79_74 3_77_79 3_79_78 3_81_74 3_79_79 3_81_75 3_75_81 3_76_81 3_67_83 3_69_83 3_69_82 3_68_82 3_81_78 3_77_80 3_78_82 3_78_81 3_78_79 3_77_82 3_79_82 3_75_82 3_80_80 3_80_81 3_80_82 3_81_82 3_83_77 3_84_74 3_82_79 3_85_77 3_87_80 3_88_79 3_86_76 3_86_81 3_88_75
+Trofi Bozcaada	Çınarçarşı Caddesi No: 22, Bozcaada	2607055	3983566	1	9
+Nevreste Bozcaada	Alsancak Sk. No:22, Bozcaada	2607020	3983523	1	9
+Bozyazi Belediyesi	Atatürk Cd No :16, Bozyazı	3297548	3610463		9
+BOZLU ART	Dr. Şevket Bey Sk. Mongeri Binası No:5, Şişli	2898886	4105909	21	9
+Bozüyük Kokoreç	Paşasoylu Sk. No:56, Tepebaşı	3048367	3979407	1	9
+Boztepe Market	Ahmet Uncu Caddesi 112, Onikişubat	3690586	3757770	17	9
+İkizler Otel Bozcaada	İnönü Cd. No : 62, Bozcaada	2606826	3983689	4	9
+Bozcaada Koreli Restoran	Ayazma Plajı, Bozcaada	2600882	3981303	1	9
+Loryma Hotel Bozburun	Cumhuriyet Cd. Adatepe Mevkii, Marmaris	2805024	3667784	4	9
+BOZDAĞ Oto Detay	Çanakkale Yolu Cd. No:54/C, Edremit	2699400	3959987		9
+Bozdoğan Merkez İlkokulu	Okullar Caddesi 55, Bozdoğan	2831242	3767260	10	9
+Hacı Bozan Oğulları	İstasyon Cd. No:8, Bakırköy	2882443	4096147	33	9
+Velimeşe Bozacısı Önder	Velimeşe Mahallesi istasyon cad. no:57 bayrak altı mevki bozacı, Ergene	2788057	4124799	2	9
+Damla Dondurma-Boza	Kurtuluş Caddesi 110A, Şişli	2898169	4104941	33	9
+Bozüyük MM Migros	Yeni İsmet İnönü Caddesi No:136/6 No:136, D:6, Bozüyük	3004867	3990404	17	9
+T.C. Bozüyük Belediyesi	Ürgen Paşa Caddesi 1, Bozüyük	3003344	3990660		9
+Gaziantepli Bozkaya Baklavalari	Gaziantepli Bozkaya Baklavaları - Şerifali, Turgut Özal Blv No:, Ümraniye	2914186	4100190	33	9
+Bozkurt Hotel ve Restaurant	Cumhuriyet Cd. No:16, Kemaliye	3849707	3926234	4	9
+Renault Boztaşıt Adıyaman	Atatürk Bulvarı 340, 25137 Sokak No 5, Adıyaman	3829359	3776276	33	9
+Le Mansion Otel Bozcaada	Kumkuyu Küme Evleri No:49, Bozcaada	2605675	3983115	4	9
+Limonata Otel Assos & Bozcaada	Sazak Küme Evler 14, Ayvacık	2639597	3949957	4	9
+Metto Bozburun Bungalov Beach	Marmaris	2804993	3668567	4	4
+Cem Usta Kumrucum Bozkoy	Cemal Ergün Cd. No:52, Yunusemre	2738783	3860982	3	9
+Bozdoğan Pide Salonu Nazilli	NAZİLLİ EVRANLI MEZARLIĞI ÇAPRAZI, Ordu Cd. NO:164/1A D:1B	2830236	3790966	1	9
+Bozarmut Vakıflar Opet Petrol	Yatağan	2817923	3729894	14	4
+Boza Akvaryum ( Boza Petshop )	Mehmet Alibey Sk. No:3 D:5B, Küçükçekmece	2879896	4100973	33	9
+Işıl Bozca Spor Merkezi	Aydınlar Sokak 23, Derince	2980801	4075560	24	9
+Akamoy Boztepe Otel&Restorant	0452 505 0 555 - 0533 776 00 21 Devecik mevkii boztepe yolu çamlık, Altınordu	3785457	4099356	4	9
+Bozkirlilar	Karaman Cd. No:380, Karatay	3251397	3783572	33	9
+Salhane Bozcaada	Bozcaada	2606989	3983823		4
+Sapa Bozcaada	Yalı Cd No:16, Bozcaada	2607260	3983355		9
+Maya Bozcaada	Amerikan Cesme Mevkii, Bozcaada	2602604	3983031	1	9
+Ruya Bozcaada	Tuzburnu Mevkii Küme evler No:42, Bozcaada	2606557	3980724	4	9
+Bozköy Hanayevler	Koşuyolu cad no:3, Ezine	2620802	3983258	4	9
+Fita Bozburun	Kordon Cd. No:4, Marmaris	2804357	3669128	1	9
+Bozoğlu Baklava	Antalya TR, Atatürk Blv. No:65 D:67	3065195	3688003	33	9
+Bozyer Köyü	Bozyer Mahalleai, Fethiye	2923879	3662108		9
+Bozyazı İlkokulu	Mustafa Deniz Cd. Pk:33835, Bozyazı	3297390	3610072	10	9
+BozdoGan Belediyesi	Yazıkent Cd. No:86, Bozdoğan	2831682	3767264		9
+Öney Boza	Çarşı caddesi, Ergene	2787694	4125301	33	9
+Bozlu Holding	19 Mayıs Doktor Şevket Bey Sokak Mongeri, Binası No:5, Şişli	2898819	4105919		9
+Bozkır Kasabı	Vatan Cd. No:38, Selçuklu	3247946	3787422	33	9
+Bozkır Belediyesi	İsmet İnönü Cd. NO:10, Bozkır	3224168	3718700		9
+Bozüyük Kaymakamlığı	Hükümet Cd. No:25, Bozüyük	3003524	3990652		9
+Karakedi Bozacısı	Köprübaşı Cd. no:22, Odunpazarı	3051943	3977459	33	9
+Boztepe Kaymakamlığı	Belediye Cd. No:61, Boztepe	3426206	3926693		9
+Bozkurt Emlak	Yaşar Doğu Cd. 85/A, Gebze	2939216	4080192		9
+Bozkuş Akademi	Kavaklı Dere Cd. No:25, Çekmeköy	2919118	4103283	10	9
+Boztoprak Baklava	Atatürk Blv. No:63, Şahinbey	3737516	3706217	33	9
+Bozoogullari Hotel	Turgut Özal Blv, Batman	4113073	3789660	4	9
+Bozanogullari Gayrimenkul	Medya mh 638Sk şeker yapı sitesi A blok zemin kat no 17AE, Yenişehir	4016222	3796460		9
+Boztepe Balıkevi	Barbaros Caddesi 22B, Ortahisar	3972753	4098579	1	9
+Boztepe Köftecisi	Boztepe Camlik Mevkii, Altınordu	3785932	4099142	1	9
+Bozo Pide	Sahil Cd. No:25, Sürmene	4013518	4091201	3	9
+Bertiz Mignon Bozcaada	Dikenli Sk, Bozcaada	2606870	3983681	4	9
+Bozcaada Aksoy Otel	Menekşe Sokak No:103, Bozcaada	2606703	3983424	4	9
+Flora Otel Bozcaada	Bozcaada	2605655	3983143	4	4
+Bozcaada Tenedion Otel	Değirmenler Sk, Bozcaada	2607192	3983282	4	9
+Karga 7 Bozcaada	Kurtuluş Cd 2b, Bozcaada	2607197	3983392	1	9
+Pamukkale Wines Bozburun	Cumhuriyet Cd. 45 a, Marmaris	2804488	3669028		9
+Bozburun Yacht Club	Marmaris	2804843	3667494	4	4
+Bozan Oto Kaporta	Elmalı Sanayi Sitesi	2991265	3670761	27	9
+Bozyazı Anadolu Lisesi	Hacı Ahmet Mert Cad, Bozyazı	3295336	3610857	10	9
+Bozyazı Anatolia Suites	Merkez mahallesi No:224, Bozyazı	3297019	3610517	4	9
+Bozyazı Devlet Hastanesi	Bozyazı	3297250	3611541		4
+SMMM Ahmet Bozdoğan	2903. Sk. NO:2/3, Tarsus	3488390	3691495		4
+Bozok Sürücü Kursu	İbrahim Ethem Caddesi 96B, Bayraklı	2719253	3847196	10	9
+Garanti BBVA Bozyaka	Eskiizmir Caddesi 133, Karabağlar	2712713	3839500	12	9
+T.C. Bozdoğan Kaymakamlığı	ÇARŞI MAHALLESİ HÜKÜMET CAD. HÜKÜMET KONAĞI, Bozdoğan	2831124	3767260		9
+Haci Bozan Ogullari	Köroğlu Sk. 2/B, Bahçelievler	2886672	4099652	1	9
+Haci Bozan Ogullari	Hatboyu Sk. NO:4/5, Bakırköy	2887570	4098072	33	9
+Hacı Bozan Oğulları	Ordu Caddesi & Mesihpaşa Caddesi, Laleli No:81, Fatih	2895613	4100945	33	9
+Ömür Bozasi Pastanesi	Celal Bayar Cd. No 169, Osmangazi	2906249	4019386	2	9
+Azize Şahap BOZKURT	Fatih Cd. No:17, 59500, Çerkezköy	2799679	4128986	10	9
+Yozgat Bozok Üniversitesi	Cemil Çiçek Bv Street, No: 217/1, Yozgat	3480069	3977645	11	9
+Bozkurt Mahallesi Muhtarligi	Türkbeyi Sk. No:36, Şişli	2898408	4105130		9
+Bozkır Devlet Hastanesi	Fevzi Paşa Cd. No:159, Bozkır	3222787	3718943	5	9
+Bozdemir Yapı Market	3232. Sk, Isparta	3055551	3777854	33	4
+Irfan Dondurmacı Boztepe	111. Cd. No: 10/1, Isparta	3055311	3776256	33	4
+Gratıs Bozüyük Cadde	İsmet İnönü Cd. No:54/A, Bozüyük	3004123	3990567	33	9
+Garanti Bozüyük Şube	İsmet İnönü Cd. No:43/A, Bozüyük	3004064	3990595	12	9
+HALL Coffee Bozuyuk	İsmet İnönü Cd. no:21/10, Bozüyük	3003963	3990637	2	9
+Bozok Yayla Evi	Çapan oğlu mahallesi, Cemil Çiçek Bv No:169, Yozgat	3479087	3978740	1	9
+Bosch Bozkıroğlu Ltd.Şti.	Alemdağ Caddesi 604A, Ümraniye	2913704	4101696	33	9
+Soydan Boza Imhalatanesi	Zübeyde Hanım Caddesi 3, Pazaryeri	2990321	3999565	33	9
+Boztepe Vergi Dairesi	Atatürk Blv. No:124, Altınordu	3788139	4098536		9
+Bozcaada Halk Egitim Merkezi	Cumhuriyet Mah, Bozcaada	2606767	3983345		9
+Bi Salkım Bozcaada Otel	Boruzan Sk No:30, 17680, Bozcaada	2606967	3983239	4	9
+Bozcaada Vasil Coffee and Bakery	Cumhuriyet Çınarçarşı Caddesi, no :38, Bozcaada	2607024	3983516	2	9
+Bozköy Garden Cafe Restaurant	Uncubozköy Mahallesi, Cemal Ergün Cd, 5543. Sk. No:4/A, Yunusemre	2738708	3860719	2	9
+Petek Bozkaya İş Merkezi	1. Atan Sokak 11, Osmangazi	2907033	4018897		9
+Dr Ayten Bozkaya Anaokulu	Kıta Sk. No:48, Osmangazi	2906805	4021412	10	9
+Bozdoğan Kemeri Fatih Saraçhane	Fatih Saraçhane	2895543	4101615	32	9
+Sinav Koleji Bozuyuk Subesi	803. Sk, Bozüyük	3005741	3990265	10	4
+Bozuyuk Halk Egitim Merkezi	Atatürk Cd. No:3, Bozüyük	3003332	3990714	10	9
+Prof. Dr. Murat Bozkurt	Dumlupınar Bulvarı 130, Çankaya	3275287	3990829		9
+Bozkurt Mobilya-Merkez Şube	Akpınar Mh. General Abdullah Akdoğan Cad. No:37/B, Elazığ	3922043	3867074	33	9
+Boztepe Balkon Cafe & Restaurant	Boztepe Küme Evler 108/1, Altınordu	3785883	4099096	2	9
+Ziraat Bankası Bozcaada/Çanakkale Şubesi	Alaybey Mahallesi Cumhuriyet Meydanı No: 54 17680 Bozcaada Çanakkale	2607052	3983495	12	9
+Ziraat Bankası Bozyaka/İzmir Şubesi	Çalıkuşu Mahallesi Eskiizmir Caddesi No: 99 -125A 35110 Karabağlar	2712724	3839558	12	9
+Bozkir İLÇE MİLlİ EĞİTİM MÜDÜRlÜĞÜ	Demir Asaf Cd, Bozkır	3225067	3719145		9
+Bozüyük Şehirlerarası Yeni Otobüs Terminali	Bursa - Eskişehir Karayolu [D-200] [E-90], Bozüyük	3004315	3989844	30	9
+Bozok Üniversitesi Araştırma Ve Uygulama Hastanesi	Yozgat	3479632	3981810		4
+Ziraat Bankası Bozok/Yozgat Şubesi	Erdoğan Akdağ Mahallesi Şht Mustafa Doğan Caddesi No: 4 B / 1 66100, Yozgat	3481779	3982417	12	9
+Yozgat Ozel Bozok Dis Klinigi	Karatepe Mahallesi Hoca Ahmet Yesevi Caddesi Eser Akbay Sitesi A Blok, Yozgat	3481822	3982509	6	9
+Bozkurt İmam Hatip Lisesi ve Ortaokulu	Sakarya Caddesi 30B, Bozkurt	3400875	4196481	10	9
+Bozkurt İmam Hatip Lisesi ve Ortaokulu	Sakarya Caddesi 30B, Bozkurt	3400898	4196101	10	9
+SCS Bag Bozumu Kahvalti Cafe Restaurant	No: 155, Keşan	2645590	4063219	2	4
+Pınar Su Madran Tesisleri Bozdogan Aydın	Yazıkent Yolu üzeri Bozdoğan	2833324	3767000	1	9
+Özel Avrupadent Bozyaka Ağız ve Diş Sağlığı Polikliniği	Eski İzmir Cd. No:126-134 A, Karabağlar	2712694	3839511	6	9
+Meydan PİDe Davutlar ÇOrba PİZza Lahmacun BozdoĞAn PİDesİ	Atatürk Cd. no60/B, Kuşadası	2729422	3773881	1	9
+Dr Ayten Bozkaya Spastik Cocuklar Hastanesi Ve Rehabilitasyon Merkezi	Yolgör Sokak 20, Osmangazi	2906751	4021450	5	9
+Bozüyük Ceza İnfaz Kurumu Zeki Bayrak Sosyal Tesisleri	Atatürk Caddesi 224, Bozüyük	2999220	3992598	1	9
+Bozcaada Kaymakamlığı	Eskikule Mevkii Küme Evler 1, Bozcaada	2606272	3983058		9
+Bozcaada esinti	Kıymet Sk. N:18, Bozcaada	2606970	3983681	4	9
+İncir Bozcaada	Tekirbahçe Küme Evleri No:9, Bozcaada	2607474	3981601	4	9
+Malbec Bozcaada	Tekirbahçe Mevkii No:40, Bozcaada	2607400	3981644	4	9
+Bozcaada Camping	Cumhuriyet Mahallesi Eskikule Mevkii, Bozcaada	2600579	3982034		9
+K Bozcaada	Sulubahce Mevkii No:48, Bozcaada	2600742	3981752	4	9
+Luce Bozburun	Adatepe Cad No:107, Marmaris	2804827	3667502	4	9
+Bozyazı Merkez	Merkez Mahallesi, Bozyazı	3297545	3610361	8	9
+Bozyazı Kavutu	112. Sokak 15A, Bozyazı	3297510	3609906	33	9
+Bozyazı Sahil	112. Sk. 79/3, Bozyazı	3297518	3609866	4	4
+Bozbey Madencilik	Iğdır Köyü Akdeniz, Mersin	3464207	3690652	33	9
+Bozyaka Lokmacısı 🔥🇹🇷🔥	Nejat Hepkon Cd. No:51/53, Seferihisar	2684199	3819519	33	9
+Bozkaya Börekçisi	Coşkun Kale Sk. No: 2C, Karabağlar	2712521	3839128	33	9
+Bozbey Gıda	5179/1. Sk. 10 A, Bornova	2719978	3844138	17	4
+Bozdoğan Al	Okullar Cd, Bozdoğan	2831385	3767380	10	9
+Bozzetto Kimya	Mahallesi Yol1, Tosbi Sokak, Tire	2771202	3811472		9
+Bozkurt Avenue	Kümbet Sk. No:4, Osmangazi	2906716	4018527	33	9
+Op.Dr.Gülay Boztosun	Bağdat Caddesi 341, Kadıköy	2907355	4096436	6	9
+Bozabalar Et	1020. Sk. No:2, Merkezefendi	2902602	3779718	33	4
+Emre BozoĞLu	Arka Sk. No:51, Lüleburgaz	2735741	4139695	33	9
+Bozkuş Motors	Ulubatlı Hasan Caddesi 1, Başakşehir	2876936	4109842		9
+Bozkurt kasap	Barboros mahallesi Atatürk Bulvarı, Karaca Sk. No36/A, Bozkurt	2960768	3782365	33	9
+Bozkurt Kaymakamlığı	Dumlupınar Caddesi 2, Bozkurt	3401120	4195697		9
+Bozoğlu Emlak	Yeğenoğlu Cd. No:4/D, Selçuklu	3248256	3788864		9
+Bozuyuk Otogar	Seramik Caddesi 24, Bozüyük	3003379	3990173	30	9
+Bozüyük Otomotiv	802. Sokak, Bozüyük	3005665	3990274	27	9
+Bozanic Koyu	Bozaniç Köyü, Tepebaşı	3049599	3987202		9
+Bozdemir hayvancılık	sinanpaşa garipce köyü, Afyonkarahisar	3035070	3877257	33	9
+Bozok Traktor	Kadife Sk. No:3, Çayırova	2938333	4086555	3	9
+Boztepe İlkokulu	233. Sokak 26, Çankaya	3288676	3990500	10	9
+Bozdoğan Tarım	Tüfekçi Yusuf Blv. No:6, Şahinbey	3739491	3705762	33	9
+Bozkurt Meydanı	Kadınlar pazarı, Bozkurt	3401105	4195765	24	9
+Boztepe Halisaha	Çukurçayır Mahallesi, Vadi Sokak No:27, Ortahisar	3972950	4097472	24	9
+Kozza Boztepe	Deveci Sokak No:34, Altınordu	3785631	4099164	1	9
+Aloha Otel Bozcaada	Merdivenli Sokak 11, Bozcaada	2606927	3983750	4	9
+Bozcaada Bademlik Otel	Asmalı Fırın Sk. No : 19, Bozcaada	2606884	3983695	4	9
+Martı Pansiyon Bozcaada	Şeref Sok, Bozcaada	2606891	3983637	4	9
+Bozcaada Teras Otel	İnönü Cd. No 67, Bozcaada	2606778	3983653	4	9
+19 Oda Bozcaada	20 Eylül Cd. no:43, Bozcaada	2606870	3983511	4	9
+Fitoz Otel Bozcaada	Kumkuyu Küme Evleri No 84, Bozcaada	2605966	3983004	4	9
+Elit Otel Bozcaada	Boruzan Sk No:22, Bozcaada	2607079	3983218	4	9
+Öykü Butik Bozcaada	Camii Sokak 4, Bozcaada	2607195	3983366	4	9
+Armagrandi Bozcaada Otel	Dolaplı Sk. No:6, Bozcaada	2606961	3983369	4	9
+Ela Pizza Bozcaada	Çınarçarşı Caddesi 28, Bozcaada	2606965	3983502	1	9
+K Bozcaada Revma	Kemerbaşı Mevkii No:27, Bozcaada	2606486	3982577	4	9
+Casa Mini Bozcaada	Cayir Mevkii, Bozcaada	2602930	3983760	4	9
+Boztepe Koyu Muhtarligi	Merkez, Boztepe Köyü, Keşan, Edirne	2652024	4084179	4	9
+Amore Dondurma Bozburun	Kordon Caddesi 64, Marmaris	2804402	3669164	33	9
+Kaya Hotel Bozburun	Cumhuriyet Cd. No: 185, Marmaris	2805240	3668390	4	9
+Veranda Otel Bozburun	Cumhuriyet Cd. No:16, Marmaris	2805096	3667934	4	9
+Dr. Cahit Bozyel	Gökay Plaza, Arapsuyu Mahallesi, Atatürk Bulvarı, No:23, M, Kat:2, Konyaaltı	3065172	3687986	6	9
+Deniz Restaurant Bozyazı	Bozyazı	3294543	3610453	1	4
+Dr. Caner Bozali	1. Cadde 8, Yenişehir	3459571	3679340	6	9
+Meşhur Bozdoğan Pidecisi	Adnan Kahveci Cd, Kuşadası	2722583	3771952	1	9
+Meşhur Bozdoğan Pidecisi	İnönü Bulvarı, Yatağan	2813885	3734007	1	9
+Kuaför Yusuf Bozdağ	İsmet İnönü Bulvarı 116/d, Kuşadası	2726071	3785273	33	9
+Banco Bozyaka Mağaza	Eski İzmir Cd. 170/a, Karabağlar	2712624	3839299	19	9
+Bozyaka Şerefiye Camii	Karabağlar	2711926	3838928	8	4
+Hacı Bozan Ogulları	İzzettin Çalışlar Caddesi 13, Bahçelievler	2887089	4100340	1	9
+Op.Dr. Cengiz Bozkurt	Evke, 1. Afacan Sokak 5, Osmangazi	2898664	4023034	6	9
+Boz Fitness Gym	13, Mustafa Kemal Bulvari White Hill AVM, Eyüpsultan	2893096	4107982	24	9
+Bozkir Umit Optik	Akçeşme Terminal Sokak No:1 D:G, Karatay	3250124	3786720	33	9
+Bozlar KÖYÜ / EŞME	EŞME BOZLAR KÖYÜ, Uşak	2938415	3868059	4	9
+BozÜYÜK Kuveyt Camİİ	Demirdöküm Cd. No:49, Bozüyük	3003321	3990147	8	9
+Bozüyük Tren İstasyonu	Çolak İbrahim Bey Cad, Bozüyük	3003765	3990401	30	9
+Akbank Bozüyük Şubesi	Yeni Mahallesi İsmet İnönü Caddesi No:4, Bilecik	3003799	3990632	12	9
+Bozuyuk Addax Depo	İsmet İnönü Caddesi 254, Bozüyük	3007652	3990041		9
+Bozüyük Eczacibasi Vitra	Bozüyük	3008419	3989993		4
+Mektebim Koleji Bozüyük	Şht. Ünal Demir Cd. No:108, Bozüyük	3004694	3988493	10	9
+Bozüyüklü Orkun Usta	Sakarya-2 Cd. 10/A, Tepebaşı	3051847	3978236	1	9
+Bozanlı Çorbacı Vadişehir	Nilüfer Caddesi 75GA, Odunpazarı	3054031	3974260	1	9
+Sabit Bozahmetoğlu İlkokulu	Kanlıca Cd. No: 28, Kocasinan	3543755	3874134	10	9
+Bozet 77 Kasap	Yalova	2927517	4065728	33	4
+Boz Yapı Market	Cumhuriyet Cd. No:137/A, Beykoz	2910755	4109305	33	9
+Bozkurt Oto Yıkama	Ova Sk. No:9, İzmit	2996549	4076928		9
+Yemen Kahvesi Boztepe	Evren Dede Sk. No:14/B, Ortahisar	3972846	4099158	2	9
+Vadi Balık Boztepe	evrendede caddesi A/blok no 25/d, Ortahisar	3972857	4099221	1	9
+Mare Casia Bozcaada Otel	İnönü Cd. No:75/3, Bozcaada	2606815	3983685	4	9
+Bozcaada İlçe Emniyet Amirliği	Çınarlı Çarşı Cd. No:5, Bozcaada	2607192	3983505	22	9
+Bozcaada Destina Suit Otel	Tuzburnu Yolu No:2, Bozcaada	2607086	3981757	4	9
+Bozdoğan İmam Hatip Ortaokulu	Muğla Cd, Bozdoğan	2831769	3767802	10	9
+Bozdoğan Halk Eğitim Merkezi	Okullar Cd, Bozdoğan	2831015	3767287	10	9
+Dr. Sezen Bozkurt Koseoglu	Zübeyde Hanım Cd. Muğla Modern sitesi A blok Daire 6, Menteşe	2836033	3721072	6	9
+Bozcaada Madamın Kahvesi Tünel	İlk Belediye Caddesi 3A, Beyoğlu	2897388	4102803	2	9
+Nikfer Bozdağ Kayak Merkezi	Mahallesi, Denizli	2918919	3731541	4	9
+Bozkır İlçe Halk Kütüphanesi	İsmet İnönü Cd, Bozkır	3224215	3718818	26	9
+Deniz Kıraathanesi Dereköy,Bozkır	Önecek Merkezi, Bozkır	3216899	3717764	2	9
+Yeni Hadim Bozkır Kasabı	Karaman Cd. No:414, Meram	3251556	3783172	33	9
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003305	3990234		4
+Kömürsu Yaylası, Bozüyük Bilecik	Bozüyük	3003466	3990596		4
+Bozüyük Ticaret Meslek Lisesi	516. Sokak 31, Bozüyük	3003397	3989850	10	9
+Bozuyuk Ilce Emniyet Mudurlugu	Oral Sk. No:5, Bozüyük	3004904	3990457		9
+Bozüyük Halime Hatun Anaokulu	Yeni Sokak 2, Bozüyük	3004618	3990736	10	9
+Bozüyük Şehir Müzesi ve Arşivi	Bayraktar Sokak 5, Bozüyük	3002889	3991193	21	9
+Bozüyük Ticaret Ve Sanayi Odası	Orgeneral Hüseyin Kıvrıkoğlu Caddesi 12, Bozüyük	3003703	3990680		9
+Grand Bozkurt Butik OTEL	Çay yolu 4. km Turkuaz petrol	3106867	3859102	4	9
+Grand Bozoklu Düğün Sarayı	Tacin Cd. No:92, Aksaray	3399597	3836910		9
+MB Mücevherat Bozkurt Sarraf	İstiklal Cd. No:60, İncesu	3517958	3862370	33	9
+Cemal Bozkurt Anadolu Lisesi	Yıldırım Cd, Kocasinan	3545003	3880957	10	9
+Dr. Samet Bozcan Klinik	İç Kapı, Barbaros Mah.Ak Zambak Sk.UPHILL Towers No:3 A, No:137, Ataşehir	2911110	4099499	6	9
+Abana Bozkurt Berrunil Otel	D010, Bozkurt	3397172	4197939	4	4
+Bozkirlar Rent A Car	şok karşısı bozkırlar rent a car, Recep Tayyip Erdoğan Blv. No:27, Adilcevaz	4273765	3880263		9
+Odemis Belediyesi Bozdag Kırkoluk Tesisleri	İzmir/ Ödemiş/Bozdağ/ Kırkoluk	2807915	3837806	33	9
+Bozüyük Bilgisayar Bulut Bilisim Sistemleri	İsmet İnönü Cd. no:60, Bozüyük	3004183	3990556		9
+Bozüyük Ağız ve Diş Sağlığı Merkezi	892. Sk. No:1, Bozüyük	3006781	3990268	6	4
+Giresun Hamdi Bozbag Anadolu Lisesi	17, 159. Sk, Giresun	3832042	4091763	10	4
+Bozcaada Yerel Tarih Araştırma Merkez Müzesi	Lale Sk. No:7, Bozcaada	2606943	3983495	21	9
+Bozdoğan Eymir Orman Depo Ve Ekip Binasi	Bozdoğan Yaziken Yol . Orman Depo	2833864	3767134		9
+Bozdoğan Rasim Menteşe İlçe Devlet Hastanesi	21. Sk, Bozdoğan	2831767	3767504	5	4
+Susurluk Belediyesi Tahsin Bozoğlu Sosyal Tesisleri	Belediye yüzme havuzu, Demokrasi Cd. No:64, Susurluk	2816747	3991787	24	9
+Büğdüz Ömer Naci Bozkurt İlköğretim Okulu	BÜĞDÜZ KASABASI/BURDUR	3027957	3762062	10	9
+Derya Şahin Dil ve Konuşma Bozuklukları Merkezi	Engin Sk. no:48/1, İlkadım	3634434	4128149		9
+Bozova Mehmet - Enver Yıldırım Devlet Hastanesi	Selim Sokak 3, Bozova	3877800	3716671	6	9
+Ordu Boztepe Mesleki ve Teknik Anadolu Lisesi	Mehmetçik Blv. No:3, Altınordu	3788712	4098385	10	9
+Alpu Bozan Veli Topçu Ortaokulu & Bozan Bey İlkokulu	Atatürk Mah.Fatih Cad.Bozan Kasabası ALPU	3110156	3978746	10	9
+Special Cankaya Hikmet Bozyel Oral and Dental Health Clinic	Rabindranath Tagore Cd. Yunus Ensari İş Merkezi 10/2, Çankaya	3286087	3987804	6	9
+Bozcaada	Bozcaada	2607272	3983462		3
+Bozca Pansiyon	Çarşı/2. Sokak, Eceabat	2637758	4014629	4	9
+Bozcaada Boutique	zünbül sokak no:12, Bozcaada	2606806	3983460	4	9
+Bozcaada Eczanesi	Çınarçarşı Caddesi 38, Bozcaada	2607033	3983492	7	9
+Pavli Bozcaada	Sulubahçe Kümeevleri 57/1, Bozcaada	2601655	3982307	1	9
+Bozkurt Motor's	5035. Sokak 18, Manavgat	3143333	3677973		9
+Bozbeyler Exclusive	Gazi Mustafa Kemal Blv, Mezitli	3454305	3675804	33	9
+Bozukbağ Kahvaltıcısı	Göl Köy Mah, Bülent Ecevit Cd. No:136, Bodrum	2736577	3710639	1	9
+Safinaz Bozyaka	Eski İzmir Cd. no: 358/2, Karabağlar	2711557	3838608	3	9
+Bozdogan Adliyesi	Hükümet Konağı içi, Okullar Cd, Bozdoğan	2831109	3767294		9
+Bozdağ Mobilya	Necip Ali Cd. No: 61/A, Pamukkale	2911072	3775304	33	9
+Bozbey Restaurant	Mersindere Mahallesi, Salihli	2800395	3850466	1	9
+Bozeroğlu Et	Camicedid Mahallesi İşhanı No.:97-F, Yunus Emre Cd. No:100, Kula	2864486	3854410		9
+Bozkurt Borek	Atatürk Bulvarı 98, Bozkurt	2960652	3782129	33	9
+Bozyiğitler Hidrolik	Büyük Kayacık Mah. 4. OSB, 405. SK No:16, Selçuklu	3258401	3796419		9
+Bozkurtlar Petrol	Kütahya Sokak 10, Tavşanlı	2966860	3949209	14	9
+Bozkurtlar Petrol	Kütahya Karayolu 10.km, Tavsanlı	2961424	3953519	14	9
+Bozan Lokantası	Kıbrıs Şehitleri Caddesi, Odunpazarı	3051936	3977122	33	9
+Bozan Et	Ziya Paşa Cd. No:42, Odunpazarı	3053092	3977092	33	9
+Abdurrahman Bozkurttan	Aslı Apartmanı, Şinasi Efendi Cd. No:27 Kat: 4 Daire :4, Seyhan	3532066	3700164	6	9
+Bozkar Pet	Aydınlı mahallesi selam sokak, Tuzla	2929953	4085527	33	9
+Bozacılar Helva	Şebboy Cd. No:16/B, İnegöl	2950783	4008197	1	9
+Bozdağ Kebap	4 Temmuz Mah. Halil Kaygun Sok. No:11, Karamürsel	2961562	4069336	1	9
+Adem Bozkurt	1206. Sk, Gebze	2943188	4079519	24	3
+Paslanmaz Bozkurt	Ferhatpaşa mahallesi, Ataşehir	2919168	4098396	33	9
+Bozacı Cami	Gazi Cd. No:35, Arifiye	3035264	4070826	8	9
+Bozköy Köyü		3404001	4009935	4	3
+Bozhane Cami	Ereğli	3141505	4128346	8	3
+Bozkurt Sigorta Ltd. Şti	Cahit Zarifoğlu Cd. No:72, Dulkadiroğlu	3693748	3757175		9
+Bozmaz Mobilya	Eski Hamam Cd, Besni	3786384	3769080	20	9
+Bozoğlak Köyü	Bozoğlak Köyü	3881128	3962957		9
+Bozcaada İris Otel	Kumkuyu Küme Evler 18, Bozcaada	2605584	3983161	4	9
+Heros Hotels Bozcaada	Boruzan Sk No:9, Bozcaada	2607191	3983194	4	9
+Ataol Otel Bozcaada	Namazgah Meydanı, Bozcaada	2607085	3983262	4	9
+Bozcaada Arşipel Otel	Tekirbahçe Mevkii No 41, Bozcaada	2607448	3981618	4	9
+Yazıcı Otel Bozburun	YAZICI OTEL, Bozburun mahallesi Bozburun Cumhuriyet caddesi 83 Yazıcı, Marmaris	2804613	3668735	4	9
+Bozburun Cafe & Restaurant	3208. Sokak 72, Aliağa	2704452	3889167	2	9
+Çınar Garden Bozdoğan	Çınar Garden Kır Düğün Salonu, Bozdoğan	2834089	3766212		9
+Bozdağ Gündalan Yaylası	Ödemiş	2810115	3835356		3
+Bozdağ Gündalan Yaylası	Ödemiş	2807571	3833932		3
+Dr. Adil Boz	Yeni Hst. Cd. No: 11-A, Karesi	2789211	3965189	6	9
+Bozkır Kocas Koyu	Sarıoğlan Koçaş Köyü, Bozkır	3258451	3724582	4	9
+Bozkir SÖĞÜT KÖYÜ	BOZKİR SÖĞÜT KÖYÜ, Selçuklu	3252655	3796391	33	9
+Bozüyük Şehir Stadyumu	Tran Istasyonu Karşısı, Bozüyük	3003630	3990191	24	9
+Bozüyük Atatürk İlkokulu	Yeni Sokak 8/b, Bozüyük	3003977	3990464	10	9
+VakıfBank Bozüyük Şubesi	Yeni Mahallesi İsmet İnönü Caddesi No:32 Bozüyük/Bilecik	3003950	3990598	13	9
+Bozüyük Osmanlı Camii	Yeni Mahallesi Cami, İbrahim Hoca Sokak 1, Bozüyük	3006556	3990390	8	9
+Ciftehan Bozdağ Pansiyon	ÇİFTEHAN KAPLICALARI BOZDAĞ PANSİYON, Ulukışla	3477050	3751270	4	9
+Salon YalÇIn BozdoĞAn	es apartmanı, 78181. Sk. altı, Çukurova	3529627	3704743	33	9
+Bozkurt Oto Lastik	Kırkpınar Cd. 103A, Yıldırım	2910389	4020158		9
+Nurten Bozkurt Sigorta	İstiklal Caddesi 38, Yalova	2927212	4065829		9
+Sema Bozkır Kindergarten	Ataman Sk, Çekmeköy	2917534	4103702	10	9
+Zonguldak Bozca Koyu	Köyü Cami, Merkez. Küme Evler 14, Zonguldak	3178132	4132773		9
+Engin Bozkurt Garage	Yaka Cami Sk. No:17/A, Bafra	3590912	4156700		9
+BOZS Cafe&Bistro	Esenköy mah. Abaz cad. Efe aprt. no:205, Kozlu	3170443	4141219	2	9
+Olcay Bozoğlu Kuaför	İpçiler Sk. No:10, Bartın	3233596	4163403	33	9
+isminur bozaslan beauty	Leylak Sokak 16, Nizip	3781548	3700801	33	9
+Bozkurt Seç Market	Merkez Mahallesi MERKEZ MAHALLESİ FATSA CADDESİ KABATAŞ ORDU	3744957	4075197	17	9
+Botonoz (Bozdoğan) Köyü	Trabzon	3950175	4096341	4	3
+Boztepe Çay Bahçesi	Boztepe Kır Mevkii - Vericiler Mevkii, Ortahisar	3972987	4099818	2	9
+Bozcaada Nar Adaevi & Bağevi	Bozcaada	2606994	3983546	4	3
+Bozukkale Ali Baba Restaurant		2801288	3656730	1	3
+Aydın Bozdoğan Pide ve Kebap	Milli Park Cd. No:173 B, 09430, Kuşadası	2722507	3771505	1	9
+Ayhan Bozpınar Anadolu Lisesi	Girne Mh., 2053 Sok. No:7, Tarsus	3489434	3690848	10	9
+Izmir Bozyaka Cevik Kuvvet	Ali Rıza Avni Bulvarı 75, Karabağlar	2712359	3839983		9
+Şehit Ömer Bozkurt Parkı	Bornova	2719947	3844373	20	3
+GÜNEY KÖYÜ Bozdoğan/Aydın	AYDIN BOZDOĞAN GÜNEY KÖYÜ\n	2821848	3771684		9
+Bozüyük Siyami Bey Camii	Yatağan	2813165	3729362	8	3
+Bozdoğan Koyuncular KÖYÜ Muhtarlığı	Bozdoğan Koyuncular Köyü Muhtarlığı	2841450	3765355	4	9
+Bozocars Güneşli Oto Yıkama	15 temmuz mah koçman cad 52 metro gross market güneşli istanbul 30201, Bağcılar	2881326	4102995		9
+Bozkir Ziraat Odasi Baskanligi	Demirasaf Mah. Eski İl Özel İdaresi Binası Kat:2 Hükümet Konağı, Bozkır	3225016	3719088		9
+Bozkir Demet Cicekcilik Petshop	Cumhuriyet Cd. No:10/c, Bozkır	3224596	3718720	33	9
+Meryem Boz Spor Kulübü	Söğüt-Uludere Yolu, Tepebaşı	3042329	3982900		9
+Sabri Bozdağ Motorlu Araçlar	Sabri Bozdağ, Bor	3457365	3791289	33	9
+Şehit Yılmaz Bozkurt Ortaokulu	81120. Sk. No:1, Çukurova	3530454	3704826	10	3
+Bozanti Drink Shop and Tekel	Bozantı Cd. No:52 D:64, Kocasinan	3549516	3873357	33	9
+Bozok Yaşam Veteriner Kliniği	Sakarya Cd. 30/B, Yozgat	3480806	3982472	33	9
+Bozdoğanlar Petrol (Petrol Ofisi)	İkizkuyu, Oğuzeli	3749540	3687808	14	9
+Şanlıurfa Bozova Devlet Hastanesi	Bozova	3851471	3736122	5	3
+Şanlıurfa Bozova Devlet Hastanesi	Bozova	3851350	3734766	5	3
+Bismil Bozcalı Dugun Salonu	Boztepe düğün salonu, Bismil	4069425	3784508		9
+Bozat Alabalık Et Ve Pide	Piraziz	3807467	4086115	1	3
+Boztepe Balık Evi/Konakyanı	Boztepe Cukurçayır Mahallesi Barbaros Caddesi Gül Apartmanı (İpekyolu), Araklı	3994001	4071196	1	9
+Aras Kargo Boztepe Şubesi	Yeni Mahallesi 305. Sokak No:2/A Altınordu Ordu	3788560	4098309		9
+Bozcaada Ersin Konak Butik Otel	Kumkuyu Küme Evler 57, Bozcaada	2605966	3983114	4	9
+Lemon Garden Butik Otel Bozburun	Lemon Garden Butik Otel, Marmaris	2804668	3668768	4	9
+Ziraat Bankası Bozyazı/Mersin Şubesi	Alparslan Türkeş Bulvari No: 85 / A 33830 Bozyazı Mersin	3297449	3610536	12	9
+Manavgat Hasan Fehmi Boztepe Camisi	Manavgat	3142354	3679112	8	3
+Bozkır Pide Etliekmek Kebap Salonu	Barbaros Cd. No:60, Manavgat	3146369	3678588	1	9
+Bozyaka Egitim Arastirma Gastroenteroloji Cerrahisi	Bozyaka Hastanesi, Karabağlar	2712832	3839468	6	9
+Ziraat Bankası Bozkurt/Denizli Şubesi	Mahmudiye Mahallesi Atatürk Bulvari No: 91 / 1 20370 Bozkurt Denizli	2960723	3782175	12	9
+Ziraat Bankası Bozkır/Konya Şubesi	Yukarı Mahallesi Fevzi Paşa Caddesi No: 15 A 42630 Bozkır Konya	3224412	3718916	12	9
+Bozkır Sarıoglan Imam Hatip Okulu	F.Sultan Mehmet Cad. Sarıoğlan Mahallesi, Bozkır	3254137	3720572	10	9
+Memleket Partisi Bozüyük İlçe Başkanlığı	Orgeneral Hüseyin Kıvrıkoğlu Caddesi 20, Bozüyük	3003579	3990809		9
+Ziraat Bankası Bozüyük/Bilecik Şubesi	Kasımpaşa Mahallesi Hükümet Caddesi No: 23 A 11300 Bozüyük Bilecik	3003582	3990638	12	9
+Ziraat Bankası Boztepe/Kırşehir Şubesi	Orta Mahallesi Belediye Caddesi No: 1 / 1 40020 Boztepe Kırşehir	3426230	3927079	12	9
+Bozok Universitesi Fen Edebiyat Fakultesi	Divanlı Köyü Yolu 7. Km, Yozgat	3479955	3977959	11	9
+Yozgat Bozok Üniversitesi İlahiyat Fakültesi	Erdoğan Akdağ Kampüsü, Bozok Ünv, Yozgat	3480300	3977198	11	9
+Ziraat Bankası Bozova/Şanlıurfa Şubesi	Fevzi Çakmak Mahallesi İnönü Caddesi No: 16 63680 Bozova Şanlıurfa	3852982	3736454	12	9
+Ziraat Bankası Bozkurt/Kastamonu Şubesi	Sınarcık Caddesi No: 5 37680 Bozkurt Kastamonu	3401101	4195779	12	9
+Bozyazı hükümet oto elektirik& klima& anahtar	Bozyazı	3297652	3610760	27	3
+SBU Izmir Bozyaka EAH Health Tourism	Saim Çıkrıkçı Caddesi 87, Karabağlar	2712330	3839823	6	9
+Kuba Rks Regal Umut Ticaret Bozkurt	Atatürk Bulvarı 52, Bozkurt	2960768	3782336	33	9
+Adnan Boz Özel Eğitim ve Rehabilitasyon Merkezi	D238. Sokak, Yıldırım	2915130	4019313	10	9
+Bzy Bozüyük Group Gayrimenkul&Hafriyat SİNCE 2008	Hacı Osman Caddesi 1A, Çukurova	3511161	3711044		9
+Bozbeyler	Hastane Cad./5221. Sok. No:20, Akdeniz	3462725	3680013	33	9
+Bozcustomgarage	Balkan Cd. no:6A, Ümraniye	2912226	4102153	27	9
+Bozankaya A.Ş.	Bayraktar cad, Kahramankazan	3264233	4003799		9
+Limonata Bozcaada	Kumkuyu Küme Evleri No:66, Bozcaada	2605989	3983039	4	9
+Oikos Bozcaada	Göller Mevkii Küme Evleri No:27-28, Bozcaada	2607146	3982965	4	9
+Aim Bozcaada	Alaybey Mahallesi Boruzan Sokak No:25-25/A, Bozcaada	2607121	3983196		9
+No: 8 Bozcaada	Lale Sokak 8, Bozcaada	2606960	3983411	3	9
+Göz Bozcaada	Emniyet Sk. no:16, Bozcaada	2606967	3983510	33	9
+Rengigül Bozcaada	İstiklal Sk. No :23, Bozcaada	2606939	3983559	1	9
+Bozblue Hotel	55. Sokak 43, Marmaris	2827316	3685503	4	9
+Bozyer Köyü	Bozyer Mahalleai, Fethiye	2924179	3661201		9
+Bozköylü Kasap	BLD Cad No:60A, Kaş	2931977	3631029		9
+Bozkurt Motor's	5035. Sokak 18, Manavgat	3143032	3678311		9
+Bozbük Koyu		2738997	3733136	31	3
+Bozyaka Bilgisayar	Bozyaka Bilgisayar, Bozyaka Bilgisayar Sarıyer mahallesi, 5714/42., Karabağlar	2712597	3838934		9
+Boztepe Aperatif	Umut Ve Sevgi Yolu 5/A, Efeler	2784574	3784930	1	9
+Bozdoğan Anaokulu	Yazıkent Caddesi, 09760, Yeni, Bozdoğan, Türkiye	2832309	3767144	10	9
+Bozdoğan Anaokulu	Yazıkent Caddesi, 09760, Yeni, Bozdoğan, Türkiye	2830886	3767122	10	9
+Bozkurt İlkokulu	100. Yıl Blv. No:256, İlkadım	3634253	4127539		9
+Bozdağ Fidan	Zincirli kuyu mevkii küme evleri no 7, Ödemiş	2795207	3822275	20	9
+Bozdağ Belediyesi	Merkez, Ödemiş	2797082	3823621		9
+Çanakkale Bozcaada	Bozcaada Iskele, Osmangazi	2904780	4021756	4	9
+Bozkurt Belediyesi	Sınarcık Cd. No:1, Bozkurt	3401101	4195831		9
+Bozüyük Sanayi	Sanayi Sitesi 344sokak, Bozüyük	3006037	3990200		9
+Bozüyük Kanalboyu	Kasımpaşa Mahallesi, Bozüyük	3003982	3990115	20	9
+AKUT Bozüyük	Bim, 872. Sokak 26AA, Bozüyük	3006288	3990660		9
+Bozanlılar Derneği	Yıldırımer Sk. No: 20/4, Tepebaşı	3051814	3977784		9
+Bozanlı Çorbacı	Çilem Cd. No:84, Tepebaşı	3047626	3977202	1	9
+Bozcalar Otomotiv Ltd. Şti	Atatürk Caddesi 99, Afyonkarahisar	3054028	3876598	33	9
+Bozkoy Belediyesi	Fatih Cad. No:2, Çiftlik	3448306	3823579		9
+Bozok Stadyumu	Yozgat	3481554	3982165	24	3
+Bozburun ortaokulu	8f2d358ea25b0a6	3021463	4102010	10	3
+Bozhane hamam	Atatürk Blv. No:44, Ereğli	3141384	4128398	24	9
+Bozhane Cafeterya	Ereğli	3141285	4128416	2	3
+Bozçalı Belediyesi	Reşadiye	3729632	4054069		3
+Apart Boztepe	Uçpalamar Sk. No:28/3, Amasra	3238259	4175028	4	9
+Bozova Kaymakamlığı	Fevzi Çakmak Mah. Emniyet Cad, Bozova	3852594	3736034		9
+Boztepe Nazende	Ortahisar	3972834	4099148	2	3
+Madamın Kahvesi Bozcaada	20 Eylül Cd. No:49, Bozcaada	2606875	3983531	2	9
+AdaLoca Otel Bozcaada	Alaybey Mh. Kumkuyu Küme Evleri No:90, Bozcaada	2605927	3983013	4	9
+Alaybey - Bozcaada / ÇAnakkale	Dolaplı Sokak 3, Bozcaada	2606952	3983377	33	9
+Bozcaada Balcı Otel	Dar Sokak Alaybey Mahallesi Bozcaada Çanakkale Türkiye	2606986	3983384	4	9
+Şirin Haus Bozburun	Cumhuriyet Cd, Marmaris	2804514	3668979	4	9
+Bozburun Rayana Hotel	Azmakbaşı Caddesi 7, Marmaris	2804391	3669315	4	9
+Bozyazı Halkeğitim Merkezi	Bozyazı	3296666	3610000	10	3
+Bozyazı Halkeğitim Merkezi	Bozyazı	3297347	3610073	10	3
+Bozyazı Tuna Kırtasiye	Merkez, Bozyazı	3297566	3610149	33	9
+Gözce Bozyazı Mersin	Gözce Mh. 1-2-3 Mersin Antalya YoluN:18N:1	3317234	3613625	17	9
+Bozyaka Hisarogullari Cafe	Karabağlar	2712005	3838970	2	3
+Bozkırlı Emlak Nazilli	Koca Cami Cd. NO:10/A, Nazilli	2832668	3791827		9
+İbrahim Bozok Cami	Bozok Sk. No:24, Karesi	2789041	3965419	8	9
+Dr. Kıymet Boz	Cumhuriyet Cd. Ekinoks Residence E1 Blok, Kat: 2, Daire: 9, Esenyurt	2864420	4101330	6	9
+Aysegul Boz Couture	Nişantaşı Ihlamur Yolu Sok. No:4b, Şişli	2899419	4105038	33	9
+Bozkurt Oto Aksesuar	2516. Sk. No:7, Merkezefendi	2908289	3779339	33	3
+bozkurt orta okulu	Atatürk Blv. No:6, Bozkurt	2960957	3782639	10	9
+Bozuyuk Veteriner Klinigi	Saraycık Cd. No:12/b, Bozüyük	3003402	3990583	33	9
+Bozüyük Fen Lisesi	212. Sk, Bozüyük	3002491	3990814	10	3
+Bozüyük Devlet Hastanesi	902. Sokak 7, Bozüyük	3007143	3990714	5	9
+Bozuyuk Birlik Otomotiv	812. Sk. D:1, Bozüyük	3006110	3990164	33	3
+Yenisanayii Sitesi Bozuyuk	Bozüyük Yeni Sanayii	3006177	3990141	33	9
+Bozkurt Tarım Makineleri	Polatlı Organize Sanayi Sitesi	3198746	3957696		9
+Boztepe Camalak Koyu	Bahçeli Sokak 2, Kırşehir	3432026	3919211	4	9
+Bozdemir Bakım Merkezi	sultan mehmet sok no 52, Yahşihan	3340044	3993866		9
+Bozyayla Koyu Muhtarligi	Merkez, Bozyayla Köyü, Sungurlu, Çorum	3411544	4023045	4	9
+Bozkırlar Et Urunlerı	Belgin Sk, Adapazarı	3041265	4076308	33	9
+Boztepe Osmanlı Cami	İran Cd. No:46, Ortahisar	3972871	4099660	8	9

@@ -1,0 +1,401 @@
+#3_52_76 3_57_77 3_53_80 3_53_77 3_53_76 3_53_79 3_52_79 3_52_80 3_70_73 3_53_81 3_54_82 3_58_81 3_59_81 3_57_82 3_63_80 3_72_74 3_55_74 3_65_79 3_58_82 3_67_82 3_71_83 3_55_75 3_77_74 3_53_78 3_65_82 3_54_76 3_56_75 3_62_82 3_53_82 3_53_83 3_56_73 3_58_73 3_83_77 3_81_82 3_69_73 3_65_75 3_82_74 3_57_73 3_61_73 3_61_74 3_59_73 3_60_72 3_59_74 3_62_73 3_62_77 3_66_81 3_58_72 3_77_75 3_61_79 3_59_72 3_61_75 3_60_74 3_64_83 3_73_82 3_72_82 3_62_76 3_58_80 3_80_75 3_72_73 3_58_75 3_55_77 3_74_82 3_54_77 3_64_75 3_63_73 3_82_75 3_68_73 3_67_72 3_68_72 3_64_73 3_66_73 3_66_74 3_65_80 3_54_75 3_74_81 3_64_72 3_54_74 3_58_77 3_63_76 3_68_76 3_60_75 3_63_82 3_54_73 3_74_74 3_82_82 3_73_75 3_54_79 3_55_79 3_57_80 3_84_77 3_56_82 3_54_81 3_76_81 3_54_78 3_59_80 3_70_77 3_62_80 3_54_80 3_57_81 3_55_83 3_55_76 3_62_81 3_55_78 3_88_79 3_61_77 3_57_76 3_55_80 3_60_81 3_56_76 3_56_77 3_57_78 3_55_82 3_81_74 3_57_75 3_56_80 3_56_79 3_56_74 3_59_78 3_57_74 3_55_81 3_67_79 3_60_78 3_71_74 3_54_83 3_69_79 3_70_74 3_79_82 3_73_74 3_58_74 3_78_77 3_63_75 3_80_81 3_69_75 3_60_76 3_58_78 3_59_77 3_59_76 3_59_79 3_58_79 3_61_76 3_60_79 3_62_78 3_63_78 3_64_76 3_64_79 3_60_77 3_65_78 3_64_78 3_68_75 3_68_74 3_69_74 3_67_75 3_66_76 3_67_77 3_69_77 3_71_73 3_70_76 3_71_77 3_68_77 3_68_78 3_71_78 3_66_79 3_86_76 3_61_81 3_64_80 3_63_81 3_66_80 3_67_81 3_69_81 3_78_82 3_80_77 3_68_81 3_71_81 3_60_82 3_64_81 3_68_82 3_70_82 3_71_72 3_72_72 3_74_73 3_71_80 3_73_80 3_75_75 3_73_73 3_73_81 3_74_79 3_70_81 3_74_76 3_64_82 3_75_74 3_76_73 3_75_76 3_74_75 3_76_78 3_76_76 3_76_75 3_77_73 3_79_74 3_75_82 3_78_75 3_79_79 3_81_75 3_79_76 3_68_83 3_69_83 3_70_84 3_70_83 3_69_82 3_82_77 3_77_80 3_77_81 3_78_80 3_78_79 3_75_81 3_79_81 3_80_80 3_80_82 3_81_81 3_81_79 3_82_79 3_84_76 3_83_74 3_84_74 3_84_80 3_85_78 3_84_78 3_86_78 3_86_79 3_85_79 3_85_74 3_85_76 3_86_77 3_86_81 3_85_81 3_83_82 3_83_81
+Nur Pastanesi	Uzhan Apt, Namık Kemal Bl. no:46/A, Kepez	3067944	3691035	33	9
+Nur Pastanesi	Cumhuriyet Cd. No:60, Bucak	3059098	3745658	33	9
+Nur Pastaneleri	Rüştü Reçber Cd. NO:6, Serik	3110123	3691306	33	9
+Nur Kebap	Bağdat Cad. No:51, Kadıköy	2904078	4098265	1	9
+Nuruosmaniye Dürümcüsü	Cağaloğlu Hamamı Sk, Fatih	2897586	4101051	1	9
+Nurettin Kuyumculuk	Vatan Cd. No:20A, Kağıthane	2898029	4107250	33	9
+Huri&Nuri HOTEL	eski, Aşıklar Cd. No:11, Foça	2675377	3866999	4	9
+Nur Beach Hotel	Hükümet Cd. No:49, Kaş	2964517	3619693	4	9
+Lara Nur pastanesi	Barınaklar Blv. 182a, Muratpaşa	3079193	3685846	33	9
+Nur Oto Aksesuar	8780/22. Sk. no:27, Çiğli	2704621	3850214	33	4
+Nuray kuaför salonu	Tahtakale mahallesi sabuncuoğlu apartmanı Çelebiler Caddesi no16/11, Osmangazi	2905997	4018343	33	9
+Nurettin Teksan Ortaokulu	Gazi Mehmetçik Sk. No:2, Kadıköy	2904280	4097343	10	9
+Nurullah Narin Ortaokulu	Gazi Mustafa Kemal Paşa Mah Narin Caddesi, Kartal Sk, Çerkezköy	2800136	4129366	10	9
+Nuri Paşa İlkokulu	65. Sk. No:10, Zeytinburnu	2890244	4098901	10	4
+Suadiye Nursing Home	Akgüvercin Sk. No:3, Maltepe	2912518	4094580	28	9
+Nurdağı Devlet Hastanesi	Halide Edip Adıvar Cd, Nurdağı	3673198	3718747	5	9
+Nuri Usta Samsun Pidecisi	Atatürk Cd. No:233, Bodrum	2728564	3696740	1	9
+Nurettin Topçu Anadolu Lisesi	2196. Sk. No:3, Bağcılar	2885628	4106862	10	4
+Nuri Pakdil Anadolu Lisesi	1411. Sk. No:47, Sultangazi	2889304	4110312	10	4
+Prof. Dr. Nurettin Lüleci	Hakkı Yeten Caddesi 18, Şişli	2900069	4105318	6	9
+NurZade Köfteci Mehmet Efendi	23. Sk. No:12, Afyonkarahisar	3053865	3875580	1	4
+Tarihi Nuri Has Kebapçısı	28007. Sk. No:10, Seyhan	3532501	3698532	1	4
+Nur Abla Karadeniz Sofrası	Nefer Sk. No:15, Çekmeköy	2916052	4103619	1	9
+Kebapcı Zade Nurettin Usta	Taşhan Cd. No:19, Çorum	3495189	4055029	1	9
+Op. Dr. Nurgul Altuntas	KÖRFEZ MH. ANKARA KARAYOLU CD. NO:123/2 KAT:2, İzmit	2994353	4076275	6	9
+Michelin - Nur Otomotiv Euromaster	Mardin Çevre Yolu Bulvar Cad	4132935	3743428	28	9
+Michelin - Nuri Avcı Otomotiv Euromaster	Şafak Mah. Akdeniz San. Sitesi 5036 Sok, Antalya	3064151	3692509	28	9
+Nişantaşı Nuri Akın Anadolu Lisesi	Maçka Cd. No:8, Şişli	2899450	4104604	10	9
+Nuri Nihat Aslanoba Anadolu Lisesi	9. Yıldırım Sk	2914182	4018508	10	9
+Ulasli Nuri Bermek Secondary School	Ayhan Bermek Cd. No:4, Gölcük	2969470	4070464	10	9
+Şehit Öğretmen Nuriye Ak Anaokulu	Şerifali Cd. No:45, Ataşehir	2912329	4098369	10	9
+Prof. Dr. Ziya Kapran, Tugrul Altan ve Nur Acar Goz Hastaliklari Klinigi	Valikonağı Caddesi No:85 Kat:1 D:1Nişantaşı, Şişli	2899106	4105151	6	9
+Nurus	Karakol Sokak 2, Beşiktaş	2901553	4107515	33	9
+Nur Hotel	Küçük Çakıl Mevkii, Hükümet Cd. No:31, Kaş	2964436	3619775	4	9
+Nur Pastaneleri	eski, Pınarbaşı Mahallesi Pınarbaşı Caddesi, Pınarbaşı Cd No:6, Konyaaltı	3065011	3688039	33	9
+Nur Pastaneleri	Nur Pastanesi, Toroslar Cd. No:78, Muratpaşa	3067189	3689692	33	9
+Nur Pastaneleri	Gazi Mustafa Kemal Bulv. Villa Büyükküpçü D:77/A, Konyaaltı	3062885	3686989	33	9
+Nur Pastaneleri	Yıldız Cd. No:16, Muratpaşa	3068657	3689306	33	9
+Nur Pastaneleri	14 C, Muratpaşa Mahallesi Tahılpazarı Mahallesi, Fikri Melli İş	3070370	3689139	33	9
+Nur Pastaneleri	nur pastanesi etiler şubesi, Karacaoğlan Cd. no:52/A, Muratpaşa	3070610	3690379	33	9
+Nur Pastaneleri	Necip Fazıl Kısakürek Caddesi 44, Kepez	3072063	3691760	33	9
+Nur Pastaneleri	15 Sok 2/A, Serik	3100656	3688591	33	9
+By Nuri Kuaför	Cumhuriyet Cd, Fethiye	2913476	3657233	33	9
+Nuray Kuafor	Albay İbrahim Karaoğlanoğlu Cd No:46/A, Nazilli	2832212	3791897	33	9
+Nuray Kuafor	Davut Fırıncıoğlu Cd. No:64, Bartın	3233750	4162994	33	9
+Kuaför Nurhan	İzmir Cd. No:31, Şehzadeler	2742812	3861168	33	9
+Nur Lokantası	24. Sk. 11/A, Afyonkarahisar	3053824	3875550	1	4
+Nur Kuyumculuk	Ulucami Cd. No:68, Osmangazi	2906127	4018548	33	9
+Nurullah Kebap	Güney Sk. No:2, Osmangazi	2898325	4023093	1	9
+NURA Süpermarket	Turgut Özal Caddesi 4B, Kapaklı	2798795	4133327	17	9
+Nuruosmaniye Mosque	Vezirhan Cd. No:4, Fatih	2897099	4101017	8	9
+Kasap nur	Aslangazi Cd. no24/A, Kağıthane	2896613	4106437	33	9
+NURAN Teşvikiye	Abdi İpekçi Caddesi 57B, Şişli	2899690	4105398	1	9
+Nurel Mobilya	Yunus Emre Caddesi 194/1, Çarşamba	3669927	4120384	33	9
+Nuray Yıldız	Kuveyt Caddesi 3A, Çankaya	3285655	3990023	33	9
+Park nursery	Belde Sk, Melikgazi	3551421	3872706	10	9
+Nurol Holding A.Ş.	Arjantin Cd. No:7, Çankaya	3286487	3989886		9
+Nuripek 4	2. Vatan Cd, Yıldırım	2909625	4020976		9
+Köfteci Nurettin	Amiral Cd. No:373, Karamürsel	2958047	4068784	1	9
+Campus Nursery	5. Cd. No:6, Ümraniye	2917708	4100362	10	4
+Nurol Makina	Organize Sanayi Bölgesi Avrupa Hun Cad. No:6, Sincan	3254981	3997514		9
+Nurten Bijuteri	Giresun Cd. 21/A, Keçiören	3283932	3997181	33	9
+Nurullah Usta	499. Sokak 1, Kadirli	3610409	3736895	1	9
+Nurtekbir Pastanesi	Ş. İbrahim Karaoğlanoğlu Cd. No:34, Şehitkamil	3736839	3708005	33	9
+NurYolu Turizm	Adalet Cd. No:8, Kastamonu	3377555	4137671		9
+Nur Pide & Pizza	Bülent Baratalı Blv. No:61, Urla	2676640	3832702	1	9
+kas_nur_pastanesi	Menteşe Sokak 9, Kaş	2963916	3620000	2	9
+Happy Nur Hotel	happy nur hotel, İnönü Cd. No:18, Fethiye	2914065	3657379	4	9
+Nur & Hakan Spa	At Elixir hotel, Kalamar yolu, Kaş	2940379	3626579	33	9
+Nur Pastanesi B.onat	Burhanettin Onat Caddesi 60A, Muratpaşa	3071594	3688114	2	9
+Aksu Nur Pastanesi	Aksu	3084602	3694856	33	4
+Dr. Nurettin Ulusal	Celal Bayar Cd. No:13 D:1, Silifke	3393714	3638168	6	9
+Nuri Öz İlkokulu	Konak	2717531	3841146	10	4
+Nursultan Ödemiş Kebap	Hürriyet Meydanı no:43, Ödemiş	2796822	3822751	1	9
+Nuran Ablanin Yeri	Yalova Armutlu Yolu, Çınarcık	2890745	4058944	1	9
+Merve Nur Optik	Ertuğrul, Ertugrul Mahallesi Ertugrul Sokak 21 B/A Nilüfer /BURSA	2892119	4021720	33	9
+Bayan kuaförü Nuri	100.yıl mahallesi sanayi caddesi yeşil evler sitesi a blok 18, D:1, Süleymanpaşa	2748802	4096450	33	9
+Nurettin Ekmekçioğlu İlkokulu	Gündoğdu-turgut Mh., Kazım Karabekir Caddesi, Bezirgan Sokak, No:1, Süleymanpaşa	2752547	4098470	10	9
+Özel Nurtopu Anaokulu	74. Sokak, Mohaç Cd, Beylikdüzü	2867915	4098975	10	9
+Nurkent Tatil Sitesi	Cumhurıyet Mahallesı, Silivri	2826476	4106453	4	9
+Nurettin Topçu İlkokulu	Mehmet Akif Ersoy Cad, 2. Etap No:17, Başakşehir	2878669	4110804	10	9
+Nur Gıda Baharat	Bahçelievler Mahallesi Ferit selimpaşa Caddesi Mahmut Ardıç Sokak	2885983	4100123	18	9
+Nurullah Baldöktü İlkokulu	Silivri, Yeni mahalle koru cad. gonca sokak no 1	2825226	4107906	10	9
+Mesa - Nurol Yeşilyaka	Sırtköy Bulvarı 16A, Büyükçekmece	2861228	4109147		9
+Nur Butik Hotel	Yeni Mah. Çeşme Sok. No:18 İğneada, Demirköy	2798185	4187495	4	9
+Reşat Nuri Sahnesi	Gençtürk Cd. No:72, Fatih	2895608	4101610		9
+Nûreddin Cerrâhi Tekkesi	Nureddin Tekke Sok Karagümrük, Fatih	2894169	4102636	9	9
+Nuru Ziya Suites	Nur-u Ziya Sok. No:33, Beyoğlu	2897808	4103177	4	9
+Nurtepe Sosyal Tesisleri	Kağıthane	2896289	4107444	1	4
+Nur Oto Servis	Atatürk Oto Sanayi Sitesi 3, Sarıyer	2901961	4111738	33	9
+Nur pastanesi acıpayam	İnönü Blv. no:26, Acıpayam	2935120	3742619	33	9
+Gündüzler Nur Pastaneleri	Ece Sk, Karamanlı	2981609	3736318	33	9
+Nur Pastaneleri Burdur	Atatürk Cd. No:17, Burdur	3027895	3771799	33	9
+Nurten Akın Beauty	Yanarsu Sk. Yıldız 1. Blok no :9, Beşiktaş	2903576	4108373	33	9
+Başbörekçi Hacı Nuri	Taşbaşı Cd. No:46, Odunpazarı	3051870	3977369	1	9
+Nur Kebap Kayseri	Mustafa Kemal Paşa Blv. No:125 D:E, Kocasinan	3549039	3874050	1	9
+Nurol Sanat Galerisi	Gelincik Sk. No:2 D:2, Çankaya	3285739	3989872	21	9
+Nur Yapı & Mobilya	Çiçek Caddesi 114A, Yıldırım	2909284	4017327	33	9
+Nur Hali Mobilya	Bağdat Cad. No:324, Maltepe	2912926	4092791	33	9
+Elif Nur Barber	Demetevler Mahallesi, Elif Sitesi, karşısı, 365. Sk. 9/2, Yenimahalle	3278294	3996991	33	9
+Nuri Kurukahve Serdivan	Mert Sk. No:42, Serdivan	3036697	4077681	2	9
+Nuri kuzeytepe restaurant	Kuzeytepe Mh. Karacaoğlan Sk. No:19/A, Antakya	3617235	3625455	1	9
+Payas Nursan Anaokulu	Gazi Sk. No:19, Payas	3621849	3676076	10	9
+Nurdagi Surucu Kursu	Atatürk İslahiye Yolu No:2, Nurdağı	3672915	3718433	10	9
+Nur Ocak Basi	Lefkoşe Caddesi 150, Şehitkamil	3736774	3708457	1	9
+Nurşen Hanımın Yeri	Gen. Mithat Ceylan Cd, Amasra	3238863	4174883	1	9
+Nur Ocakbaşı Kayapınar	506. Sk. No:2, Kayapınar	4016529	3792636	1	4
+Rıza Nur Kütüphanesi	Gazi Cd. No:40, Sinop	3515705	4202129	26	9
+Nur Pastanesi Uncali Subesi	Uncalı Cd, Konyaaltı	3062853	3689581	33	9
+Nur Pastaneleri Perge Subesi	Muratpaşa	3073941	3688151	33	4
+Montessori International English Nursery	2052. Sk. No:41, Muratpaşa	3077173	3684949	10	4
+Özel Nuray Özer Kursu	Ali Çetinkaya Cd. No:149/A, Muratpaşa	3072431	3688787		9
+Nur VIP Güzellik Merkezi	336. Sk. No:7, Buca	2715796	3839024	33	4
+Nur Pastanesi Tavas Şubesi	Hükümet Cd. No:82, 20500, Tavas	2906589	3756931	33	9
+Osman Nuri Bakırcı Ortaokulu	Atatürk, Esenyurt	2864840	4102687	10	9
+Nur Abla Karadeniz Supper	Mall Of Istanbul Avm, Süleyman Demirel Blv No:523 2, Küçükçekmece	2880585	4106263	1	9
+Suriye Nur Dostluk Derneği	No:, Nalbant Demir Sk. No:7/A, Fatih	2895104	4101703		9
+Nureste Estetik ve Guzellik Merkezi	Fevzipaşa Cd. No:27 K:4, Fatih	2894894	4101802	33	9
+Bizim Köfteci Nurettin Usta	İnönü Mh 1763.Sok. Başkent Sanayi Sitesi, Yenimahalle	3271339	3994967	1	9
+Adanalı Nuri Ustanın Yeri	551. Sk. No:13, Aksaray	3402754	3837268	1	4
+Nur Sultan Düğün Sarayı	Bir Şeker Fabrikası, Bor Kemerhisar Yolu, karşısı Üzeri	3456721	3784224		9
+Nuri Erbak High School	Teleferik Cd. No:62, Yıldırım	2908227	4017373	10	9
+Nur Private Medical Center	Bostancık Cd. NO:135, Altındağ	3294314	3996413	5	9
+A-Dora Nursing Home	No:32 Yalı Mahallesi Sahil Yolu Sokak, Dragos Parkı, Maltepe	2913933	4090935	28	9
+Nur Abla Karadeniz Sofrası	Alemdağ Caddesi 538B, Ümraniye	2912633	4102407	1	9
+Nur Abla Karadeniz Sofrası	Alemdağ Caddesi 538B, Ümraniye	2912881	4102046	1	9
+Samsunspor Nuri Asan Tesisleri	Samsunspor Nuri Asan Tesisleri, Atatürk Bl. No:7/7, Canik	3635481	4127737		9
+Nuri Usta Balsakız Dondurma	Cumhuriyet Cd. No: 158/A, Merzifon	3546093	4087681	33	9
+Nurbaba Lokanta&Cağ Kebap	Yukarı Mumcu Çad. Lalapaşa Mah, Yakutiye	4127105	3990656	1	9
+Nuri Nihat Aslanoba Uygulama Oteli	714. Sok No:8, Osmangazi	2899623	4019262	4	9
+Bakırköy Osmaniye Nuri Pakdil İlkokulu	Osmaniye Mahallesi Mine Sokak, Bakırköy	2887749	4099428		9
+Nur Deluxe Düğün ve Kongre Merkezi	Aslan Ali Cd. No:127, Meram	3244062	3784682		9
+Sunar Nuri Çomu Anadolu Lisesi	3992. Sk. No:10, Yüreğir	3535178	3699529	10	4
+Nevia Nursing and Elderly Care Center	635. Sk. No:7, Çankaya	3284349	3985075	28	4
+Nur Plastik Otomotiv Ürünleri Sanayi	Kaynarca Cd. No:15/1, Pendik	2928539	4090295		9
+Nuri Sac Tasarım ve Bakım Salonu	Postane mah Barbaros Hayrettinpaşa cad Nafiye hanım 1 apartmanı no:7D, Tuzla	2929910	4082001	33	9
+Nuri Özaltın 75. Yıl İlkokulu	Arhavi Ortacalar Yolu	4130593	4131552	10	9
+Dedeman Güre-Nurhayat Thermal Resort & Spa	Kaplıcalar Caddesi 1, Edremit	2688599	3959131	4	9
+Erdemoğlu Nuri Usta Baklava Künefe Dondurma Salonu	Sabahattin Çakmakoğlu Cd, Erdemli	3431135	3660472	33	9
+Bayraklı Nuri Atik Mesleki ve Teknik Anadolu Lisesi	7168. Sk. No:22, Bayraklı	2713705	3847861	10	4
+Albay Cafer Tayyar Nuran Oguz Anadolu Lisesi	261. Sk. No:3, Karesi	2790556	3967082	10	4
+Şehit Nuri Pamir Anadolu Kız Pansiyonu Lisesi	Pansiyon Sk. No:1, Bor	3456025	3788750	10	9
+Özel Feza Nur Özel Eğitim ve Rehabilitasyon Merkezi	2. Ufuk Sokak 10, Yıldırım	2910573	4019025	10	9
+Atasehir Nuri Cingillioglu Mesleki Ve Teknik Anadolu Lisesi	Karslı Ahmet Cd. 70/A, Ataşehir	2911496	4097643	10	9
+Özlüce Nurettin Topçu Kız Anadolu İmam Hatip Lisesi	Açelyalı Sokak No:2, Nilüfer	2888951	4022291	10	9
+Nilufer Nur Hayati Kurtcan Mesleki ve Teknik Anadolu Lisesi	İpekçiler Sk. No:2, Nilüfer	2898022	4021902	10	9
+Nurettin Canikli Anadolu İmam Hatip Lisesi Kız Pansiyonu	Giresun Nurettin Canikli Anadolu İmam Hatip Lisesi, Pazar Cd. No:35	3844086	4091053	10	9
+Nurgaz	Milli Egemenlik Caddesi 34, Arnavutköy	2877142	4118102	33	9
+Nurgaz	Milli Egemenlik Caddesi 34, Arnavutköy	2876688	4118090	33	9
+Nur Eczanesi	Acil Karşısı, Akarca Mah. 893 Sok, Akarca, Fethiye Devlet Hst. No:21	2912014	3665405	7	9
+Nurhal Süpermarket	Cumhuriyet Cd no:60/A, Ortaca	2870304	3671331	17	9
+Nur Pastanesi	1. Göçmen Sk. No:2, Elmalı	2991883	3673862	33	9
+Nur Pastanesi	Gürbüzler Sk, Kumluca	3028652	3636664	33	9
+Nur Pastanesi	Cumhuriyet Cd. 72 B, Gölhisar	2950883	3714553	33	9
+Nur Pastanesi	Sağduyu Cd. 30/A, Mamak	3295888	3990843	33	9
+Nur Pastaneleri	Bülent Ecevit Blv. No:84 D:B, Muratpaşa	3076065	3685757	33	9
+nurpastanesi_eskisanayi	Fatih Caddesi 53B, Muratpaşa	3069914	3690670	33	9
+Nurcan Eczanesi	1450. Sk. 33/A, Muratpaşa	3072578	3687098	7	4
+Nur patisserie	Nur pastanesi, Güneş Mah.Şehit Astsubay, Hastane Cd. 46/F, Kepez	3072634	3693079	33	9
+Nur restaurant	Cengiz Topel Cd. 9/D, Selçuk	2737205	3795033	1	9
+Nuri'nin Yeri	Barış Sk. No:3D, Narlıdere	2700938	3839375	1	9
+Nurseval Optik	Atatürk Cd. 36/B, Seferihisar	2683669	3819506	33	9
+Nur Cami	Pamukkale	2910223	3776971	8	4
+Saloon Nuri	Kızılay Cd. No:10/C, Konak	2713642	3842987	33	9
+Nurcan Sitesi	1643/30. Sk. 14a, Bayraklı	2718217	3846633		4
+Nur Lokantası	Akhisar	2783442	3892734	1	4
+Nur Optik	Millet Cd. no:5, Melikgazi	3549016	3872034	33	9
+Salon Nurella	Akbıyık Cd. No:17, Osmangazi	2906244	4018225	33	9
+Nurs tarim	Mehmet Akif Blv. No:64, Bağcılar	2884813	4102997	17	9
+Nur Bufe	Çakmakçılar Ykş. No:92, Fatih	2897003	4101389	1	9
+Nurev Mobilya	663. Sk No1/A, Bağcılar	2885743	4102870	33	4
+Nur Otomotiv	Nezihkent Sk, Fatsa	3746125	4106892	33	9
+Nur Cafe	Girne Cad. No:1 D:1, Kağıthane	2896910	4109371	2	9
+Nurol Tower	Yeni Yol Cd, Şişli	2898626	4106786		9
+Nuran Meyhane	Abdi İpekçi Cd. İç Kapı No:60, Şişli	2899338	4104813	1	9
+Galeri Nuri	2. Ticari Yol/514. Sok. No:7, Merkezefendi	2908800	3778639	33	9
+Nursa Medikal	Tosya Sk. No:1, Meram	3249839	3786736		9
+Nursan Trailer	20. Sk. No:14, Selçuklu	3261787	3799111		4
+Savaş Nur	Kurtulus Mahallesi Yüzevler plaza Sokağı (64012 sok)Canberk ap zemin, Seyhan	3531800	3700043	33	9
+Nursan Teknik	Kazım Karabekir Caddesi 87, Altındağ	3285098	3994857	33	9
+Nuran Kuaför	Binsa Evleri, Zümrüt Sk. No3/B, Kestel	2922458	4020142	33	9
+Nuryapı Yapıdeko	Handan Sk. No:1, Maltepe	2917232	4096116	33	9
+Nur panjur	Veysel Karani Caddesi 255, Sancaktepe	2925910	4101185		9
+Nurdil Soğutma	Türkistan Cd. No:9, Sincan	3255294	3996706		9
+Nurkaya Petrol	Çevre Yol Bul 6, Çorum	3499005	4057005	14	9
+Nurdağı Belediyesi	Nurdağı	3672764	3718418		4
+Nursev Künefe	Işık Sk. No:4/B, Çaycuma	3207643	4142549	33	9
+Nurdogdu Mosque	Mesafe Sk. No:1, Ortahisar	3969016	4099993	8	9
+Hayriye Nuri Ertan	6032. Sk, Çeşme	2641882	3831610	10	4
+Nuri's Beach Bungalow	Limanagzi Mevkii, Antalya	2964952	3617264	4	9
+Nur Suites and Hotels	Şehitler Cd, Kaş	2941247	3626790	4	9
+Nur Pastanesi Altınova	Antalya Cd. no:185/1, Kepez	3076516	3692418	33	9
+Nur Medikal Giyim	Zeki Öztaş Caddesi 33-1A, Torbalı	2727761	3823592	6	9
+Nurullah Kocabıyık İlkokulu	Didim	2743838	3738960	10	4
+Nurettin ŞEN Parkı	Posta Sk. 5 A, Küçükçekmece	2878324	4103551	20	9
+Nuri Usta Ocakbaşı	Bağcılar Cd. 155/A, Bahçelievler	2885939	4101893	1	9
+Nurettin Uzun İöo	Vefa Poyraz Cd. No:9, Sultangazi	2883410	4113118	10	9
+Nur Ahmet Cami	Merhale Sk. No:19, Güngören	2888252	4102846	8	9
+Nural İşitme Cihazları	Koca Mustafapaşa Cd. No:116A, Fatih	2893759	4100583	6	9
+BİLgİNler Anaokulu Nurtepe	Erciyes sokak No:9/A, Eyüpsultan	2895853	4107438	10	9
+Acıpayam Nur motor	Sanayi Bulvarı 48, Acıpayam	2935526	3741921	33	9
+Nur Yapı Kimyasalları	Çimento Bulvarı 23, Yüreğir	3544073	3697871		9
+Sevinç Abla Nursery	Rafet Canıtez Cd. No:82, Çankaya	3281913	3985049	10	9
+Nur İpek Sitesi	Fatih Cad Kayalar Sok, Gürsu	2919905	4021524		9
+Nur-ay Büfe	Kestel	2920795	4020260	2	4
+Nureste Güzellik Kavacık	Orhan Veli Kanık Cd. No:112 K:1, Beykoz	2909265	4109446	33	9
+Er-Nur Market	1898. Sk. No:11, Altındağ	3294215	3997054	17	4
+Nurdağı Meslek Yüksekokulu	Atatürk Mah. Eski Belediye Binası Nurdağı / Gaziantep	3673476	3718194		9
+Nuri Dayının Yeri	otopark girişi, belediye arkası, Rize	4051589	4102615	2	9
+NUR Gayrimenkul Madencilik	Aşağı Mumcu Caddesi Dilaver Otel Altı No:51/A, Yakutiye	4127096	3990949		9
+Kars Nurettinoglu Hayvancilik	Hakim Ali Rıza Aslan Cd. 9-1, Kars	4309455	4060159		9
+Nuri Baba Waffel House	Barbaros Cd. No:11, Edremit	2674633	3956662	2	9
+Harry’s Nurhal Apart-Sarigerme	Dönmez-1. Cadde 4, Ortaca	2870648	3671678	32	9
+Reşat Nuri Güntekin Ortaokulu	Ziya Paşa Cd. No:54, Bornova	2719131	3843141	10	9
+Samiye Nuri Sevil Ilkokulu	Yalçın Sk. No:27, Turgutlu	2771362	3849877	10	9
+Murat Nuray Hair Dresser	Fener Kalamış Cd. No:58/1, Kadıköy	2904240	4097608	33	9
+Nursu Pide Kebap Salonu	Zübeyde Hanım Cd. No:49, Bağcılar	2884154	4103474	3	9
+Nur Börek & Pide Cafe	Pilot Sk. 1/B, Beylikdüzü	2860627	4098969	33	9
+Nurtepe Aile Saglıgı Merkezi	Artı Sokak 4, Kağıthane	2896242	4107599	5	9
+Prof. Dr. Nuri Tenekeci	Birtek Apt, Sezai Selek Sk. No:12/3, Şişli	2899586	4105354		9
+Uzman Diyetisyen Nursel Eroğlu	Konaklar Mah Akçam Caddesi No:3 D:19 4.Levent Beşiktaş İstanbul	2900791	4108657		9
+Hair World Nurettin Ataş	Kumsal Apartmanı, Meserburnu Cd. No:103 Daire :1, Sarıyer	2905712	4116725	33	9
+Cukurova University Nursery School	Çukurova Üniversitesi, Adana	3535679	3704336	10	9
+Nurcan Muratlı Beauty Center	37. Sk. 12/A, Çankaya	3282540	3992832	33	4
+Haci Nuri Cerit Cami	Özen Sk. No:42, Ataşehir	2912119	4097176	8	9
+Nuri Ukan Hairsalon Metropol	Metropol Avm Sarar, Ertuğrul Gazi Sokak 2, Ataşehir	2912192	4099434	33	9
+Egitimci Nuray Yesil Muzesi	Soğuksu Caddesi Büyük Kaplıca Karşısı Şehit Anıt Ağacı Yanı, Kızılcahamam	3263946	4046960	21	9
+Nur İletişim Faturamatik Vodafone	Kaynarca	3030571	4103370	33	4
+Nursun Gunes Pasta Akademisi	576. Sokak 20, Serdivan	3035793	4078056	10	9
+Nurten İshakoğlu Güzellik Merkezi	Batıkent Mahallesi 9074 nolu cadde Osman Şahin sitesi A blok 38, D:E, Şehitkamil	3733788	3707138	33	9
+Nur Plaza Düğün Salonu	Yenişehir, Nur Plaza Düğün Salonu, 63800 Suruç/Şanlıurfa	3844079	3697681		9
+Nurettin Ardicoglu Kultur Merkezi	Elazığ	3919385	3866997		4
+Nuriye Çelebi Eser İlkokulu	820. Sk. No:32, 21080, Bağlar	4020247	3792035	10	4
+Tayyareci Nuri Bey Parkı	Yıldız Mah, Boyabat	3477847	4146300	20	9
+Nuriye Abdulkerim Toraman Ilkogretim Okulu	8926. Sk. no:14, Çiğli	2704911	3851542	10	4
+Şafak Nur Hair Beauty Saloon	Azerbaycan Blv No:4, Edremit	2701556	3959315	33	9
+Özel Nur-Şen Sürücü Kursu	Eşrefpaşa Cd. No:306, Konak	2712815	3840673	10	9
+Dr. H. Nur Öztürk Dermatoloji Uzmanı	Yeşilyurt İstasyon Cd. No:18, Bakırköy	2883659	4096424		9
+Nur Teknik Hırdavat San.ve Tic.Ltd.Şti.	153. Cd. No:16, Isparta	3055497	3777519	33	4
+Nurettin Topçu İmam Hatip Ortaokulu	Yüreğir	3536756	3699446	10	4
+Nurettin Öztürk İmam Hatip Ortaokulu	Mustafa Kemal Paşa Blv. No:290, Kocasinan	3548467	3875490	10	9
+Nuri Pakdil İmam Hatip Ortaokulu	Lider Sk. No:33, İnegöl	2951390	4006388	10	9
+Nuri Pakdil İmam Hatip Ortaokulu	Selen Sokak, İpek Yolu Cd. No:1B, İpekyolu	4336154	3848318	10	9
+Şehit Öğretmen Nurgül Kale Ortaokulu	Manyas Sk. No:2, Sancaktepe	2919068	4100832	10	9
+Nurdan ve Ahmet Orhan Oğuz İlkokulu	1 Nolu Çamlık Sk. 11-1, Ereğli	3143546	4128270	10	9
+Boğazören Şehit Nurettin Arslan Ortaokulu	Kahramanmaraş/Andırın Boğazören Taşoluk Işıkdibi Mahallesi	3642751	3747830	10	9
+Nuran Bayan Kuaför Güzellik Salonu	Nuran bayan kuaförü güzellik salonu, Cihangül Sok No:4/A, Elazığ	3916499	3867780	33	9
+Kars Dükkan Nurettinoğulları Kars Şarküteri	Atatürk Caddesi 52, Kars	4309314	4060825	33	9
+Nuri Paşa Kız Öğrenci Yurdu	İsmail Aytemiz Bulv No:38, Kars	4308815	4057431	4	9
+Fatma Nur Çelik İmam Hatip Ortaokulu	2228. Sokak 5, Kepez	3072365	3691600	10	9
+Kurtuluş Şehit Nuri Şener Secondary School	Kuyulubağ Sk. No:94, Şişli	2897996	4105031	10	9
+Osman Nuri T.C. Hekimoglu Anadolu Lisesi	Kumbağları Sk. No:2, Selçuklu	3244819	3788110	10	9
+Nuriye Balcik Özel Eğitim ve Rehabilitasyon Merkezi	58215. Sk No:4, Seyhan	3531106	3700367	6	4
+Halil Nuri Bey İlçe Halk Kütüphanesi	No:, 50. Sk. No:2, Bor	3455954	3789293	26	4
+Sehit Nuri Aydin Sagir Anadolu Lisesi	Papatya Sk, Talas	3555725	3871662	10	9
+Şehit Öğretmen Nurgül Kale İöo Durağı	Ümraniye	2919040	4100826		4
+Beypazari Nurettin Karaoguz Vakfi Anadolu Lisesi	Nurettin Karaoğuz Sokak 2, Beypazarı	3191206	4014520	10	9
+Eroğlu Nuri PROJE İmam Hatip Ortaokulu E R N	Yeşilyurt Mahallesi Şahin Tepesi Cad, Finike	3012604	3634799	10	9
+Nurgül Otomotiv Kamyon Tır Çekici Yedek Parça ve Aksesuar	Ulus Sokak 13, Selçuklu	3251315	3793506	33	9
+Nursel Kuaför	Soykan market karşısı, Hacıkara mah. cevatköprücü sok. 10/2 Güneykent, Beypazarı	3191260	4015340	33	9
+Nur Pastanesi	Finike	3014805	3630055	33	3
+Nur Pastanesi	Akdeniz Cd, Serik	3114845	3683916	33	9
+Nur Pastaneleri	Manavgat	3142836	3680586	33	3
+Nur Ticaret	Talatpaşa Blv D:C, Altındağ	3287104	3993336	33	9
+Nur Iletisim	Bağlar Cd. 8 C, Küçükçekmece	2879285	4100291	33	9
+Nur Restaurant	İstiklal Cad Park Sok, Akkuş	3701758	4079340	1	9
+Nur Perde	Ankara Cd, İnegöl	2951309	4007880		9
+Nur Pide	2674. Sk, Isparta	3053367	3775608	1	3
+Nur Halı	Anafartalar Cd. No:85, Altıeylül	2788103	3964216	33	9
+Nur Gida	bursa caddesi, Mustafakemalpaşa	2840849	4003761	18	9
+Nurdan Eczanesi	Atatürk Blv. No:200/A, Giresun	3842297	4091197	7	9
+Nurtepe Stadı	Kağıthane	2896184	4107500		3
+Nurzade Meyhane	Ortaklar Cad. Mecidiyeköy, Şişli	2899557	4106526	1	9
+Nurol Life	Huzur, Metin Oktay Caddesi No:3, Sarıyer	2899218	4110538	4	9
+Nurol Plaza	Büyükdere Cd. No:257, Sarıyer	2902384	4111513		9
+Nurullah Cami	250. Sk. No:3, Elazığ	3915493	3865831	8	3
+Nur Motor	Örnek Cd. No:26/1, Merkezefendi	2908159	3778864	33	9
+Nur Motor	Pamukkale	2909836	3778424		3
+NurPa Ticaret	İnönü Cd. 22/B, Karapınar	3354899	3771561	33	9
+Nurel Medikal	Hasan Kestelli OSB Caddesi Uludağ Organize Sanayi Bölgesi No:5	2919996	4019998		9
+Nur Mektebi	Kavaklıdere Caddesi Mevlana İş Merkezi No:2, Ümraniye	2909858	4102506	9	9
+Setr-i Nur	Seval Caddesi 95B, Yenimahalle	3280315	3998690	33	9
+Nurdağı Kaymakamlığı	Atatürk Mahallesi, Ata Caddesi, Hükümet Konağı. Kat:2, Nurdağı	3673390	3718258		9
+KALE NUR Branda	İsmetpaşa mh. Emek cd. (Derya cam yanı), Çanakkale	2642364	4014619		9
+Nur-sa mutfak	Nazmi Başar Caddesi 33A, Keşan	2664663	4084293	1	9
+Nur Pastaneleri Gülveren	Antalyalı Hakkı Çavuş caddesi numara 27, Kepez	3064439	3690575	33	9
+Çamlıbel Nur Pastanesi	4905. Sokak 30, Kepez	3066208	3693290	33	9
+Nur Kırmızı Gülüm	Mimar Sinan Caddesi 62, Gaziosmanpaşa	3073672	3686774	33	9
+Nur Kırmızı Gülüm	Mimar Sinan Caddesi 62, Gaziosmanpaşa	3074302	3686328	33	9
+Nural Plastik Ambalaj	10044 Sokak No: 10, Çiğli	2704052	3847422	33	9
+Nur NaİLs Beauty	1775/6. Sk, Karşıyaka	2710569	3846060	33	3
+Yenişehir Nur Medresesi	Konak	2715681	3842450	9	3
+Nur Emlak&Gayrimenkul	Erenler Caddesi 22/1, Beylikdüzü	2863206	4100230		9
+Nur Bebe Çocuk	2. Kanal Cd. No:169, Osmangazi	2904803	4021079	33	9
+Nurettin TopÇU Ilkokulu	Karadeniz Cd. No:88 D:88, Ümraniye	2915554	4103078	10	9
+Nuray Bayan Kuaforu	Cumhuriyet Mah, Kütahya	3000837	3940839	33	9
+Nuray Yıldız Mahmutbey	Nuray Yıldız Mahmutbey Luxera Sitesi, Maslak Cd. no: 7 iç kapı no:135, Bağcılar	2883153	4105345	33	9
+Nur Nil Plastik	Hazar Sokak 8, Silivri	2831969	4107299	2	9
+Nur Vitrin Malzemeleri	Tatlıkuyu Hamamı Sokağı, Fatih	2896422	4100780	33	9
+Elizabeth Nurvar Tekstil	Mesihpaşa Mah Şair Haşmet Sokak, Laleli Cd. No.41 /1, Fatih	2895681	4100868	33	9
+Nuray Ceylan Emlak	Çiftevav Sok. No:7, Beyoğlu	2899060	4103546		9
+Nurcan Tural Güzellik	Prof. Dr. Turan Güneş Caddesi 110, Zeytinburnu	2889384	4098969	33	9
+Nur Pastanesi Esenler	Atışalanı Cd. No:99, Esenler	2887811	4104647	33	9
+Nurel Arıcılık Malzemeleri	Cengiztopel cad, 43. Sk. no 6/A, Gaziosmanpaşa	2890424	4106813		9
+Güven-Nur Kuyumculuk	Atatürk Cd. No:11/A, Eyüpsultan	2894652	4107631	33	9
+Nurtepe Merkez Camii	Hüsnühal Sokak 9, Kağıthane	2896461	4108071	21	9
+Lavazza Nurol Tower	Kuştepe Mah, Şişli	2898612	4106786	2	9
+Nuri Doğan Turizm	Aziziye Cd. Konak İşhanı Kat:1 No:10142030, Karatay	3250203	3787277		9
+Nuribey Belediye Başkanlığı	Afyonkarahisar	3061944	3867557		3
+Nur Dekor ve Mobilya	Gurbet Sk. No:3/B, Tepebaşı	3045417	3977962	33	9
+Nuri Osmaniye Mosque	Kendir Sk. No:15, Kütahya	2995999	3943000	8	9
+Nurkan Ticaret - Kayseri	Eski sanayi bölgesi. 1. Cadde No:126, Kocasinan	3547071	3872414	33	9
+Nurten Bozkurt Sigorta	İstiklal Caddesi 38, Yalova	2927212	4065829		9
+Nur_et iskender	Çamlı Belde Yolu 59, Tuzla	2932135	4086938	1	9
+Nuray Yıldız Güzellik	Merlin Arwen, Mustafa Akyol Sokağı No:7 A Blok Daire No:10, Pendik	2930668	4092885	33	9
+NuranFem Bayan Kuaförü	Canan Cad. No:16, Derince	2980804	4075463	33	9
+Setr-i Nur Kilis	Orgeneral Safter Necioğlu Bulvarı 26B, Kilis	3714085	3670972	33	9
+Akkus Nur Lokantası	Meydan Sokak 2A, Akkuş	3701765	4079338	1	9
+Nural Car Rental	Ordu Caddesi 48B, Şahinbey	3735849	3705966		9
+Nuri Maviş Parkı	79117. Sk. No:47, Şehitkamil	3735899	3708721	20	3
+NY Nurgül Yalçın	282. Sk. No:5 D:A, Altınordu	3788973	4098309	33	3
+Midyat Nurtaş Gümüş	104. Sk. No:8/C, Midyat	4137539	3741608	33	3
+Nuriye Alacati Butik Otel	13022. Sokak No:6/1, Çeşme	2637939	3827985	4	9
+Nuray Yıldız Güzellik Çanakkale	Lala Paşa Sk. No:17/2, Çanakkale	2641368	4015291	33	9
+Nuray Kaya Farkındalık Merkezi	Şirinyalı Mh.1534 Sk.Begonvil Sit.B Blok D.1, Muratpaşa	3074145	3685934		9
+Nurer Kız Apartı Antalya	1055/1. Sk. Fatma Günses Sitesi C Blok No: 2/3, Muratpaşa	3071580	3689732	4	9
+Nurullah Kocabıyık Kültür Merkezi	19 Mayıs Caddesi 21, Didim	2727116	3737094		9
+Nur Ekmek Unlu Mamulleri	Atatürk Cd. 185 /A, Bodrum	2738482	3711639	1	9
+Fatoş Nurcan Abla İlkokulu	83. Sk. No:2, Bornova	2722092	3846495	10	3
+Nurullah Koyuncuoğlu Anadolu Lisesi	Dört Eylül Mah. Şehit Metin Akkoç Cad, Simav	2897750	3908690	10	9
+Abide H. Nuri Oncuer Huzurevi	14. Sk, Menteşe	2837267	3721460	28	3
+Nur teknik oto servis	Recep Tayyip Erdoğan Blv No:3/A, Osmangazi	2901285	4023926	27	9
+Ahmet Nuri Özsoy İlkokulu	232. Sk. No:36, Merkezefendi	2907367	3778728	10	3
+Nurcan Abla Gozleme & Kahvaltı	Samsun Caddesi 14/6, Beylikdüzü	2865469	4100412	1	9
+Munir Nurettin Selçuk Ortaokulu	Namık Kemal Cd. No:1, Bağcılar	2885136	4104548	10	9
+Özel Nur Bakım Merkezi	Dereağzı Mh. Korukent Cd, İnanç Sokak No:13, Beylikdüzü	2861359	4098029	10	9
+Reşat Nuri Theatre Hall	Cemal Yener Tosyalı Cd, Fatih	2895614	4101604		9
+Denizbank Nuruosmaniye Büyük İşletmeler	Nur-u Osmaniye Cd. No:64, Fatih	2897183	4101021	12	9
+Yapı Kredi - Nuruosmaniye Ticari	Molla Fenari Mahallesi Şeref Efendi Sokak No:30, İstanbul	2897213	4101052	12	9
+Nuri Örs Secondary School	Bayrak Sk. No:2 No:2, Bayrampaşa	2889201	4106850	10	9
+Nuri Pakdil Anadolu Lisesi	Keçiören	3289243	4001227	10	3
+Mekke Nur Kur'an Kursu	Fatih Cd. No:24, Sarıyer	2903264	4114614	10	9
+Nurullah Efendi Kuru Kahvecisi	Yeni Meram Cd. No:162 D:A	3244682	3786246	2	9
+AHMET NURI Erikoglu Ortaokulu	1980/1. Sk. No:1 D:1, Pamukkale	2910205	3777525	10	3
+Nuri Şeker Primary School	Mesut Sk. No:12, Uşak	2938288	3867442	10	9
+Nurcell İletişim Teknik Servis	Ulus Cd. No: 4 D:B, Odunpazarı	3053576	3976940	33	9
+Nurgul Dondurma ve Pasta Salonu	Adnan Menderes Cd. No:47, Polatlı	3214045	3958057	33	9
+Prof. Dr. Nurkan Törer	Uğur Mumcu Bulvarı 8, Çukurova	3530234	3704770	6	9
+Op. Dr. Nurten Koç	Muhsin Yazıcıoğlu Cd. No:8 D:28, Çankaya	3280634	3990738	6	9
+Nurçin Sayan İlköğretim Okulu	512. Sk. No:2, Çankaya	3286269	3987298	10	3
+Nuryıldız Aktar & Şifalı Bitkiler	Zafer Caddesi 30A, Gürsu	2919112	4021896	33	9
+Nuray & Yıldız Güzellik Salonu	Irmak Sokak 9, Gemlik	2915672	4043159	33	9
+Nur Halı Yıkama Kocaeli	Çömlekçi Sokak 9, Körfez	2979387	4075762	33	9
+Şehit Nurettin Seki İlkokulu	100. Yıl Mh Merkez 28 evler, Karabük	3265739	4121935	10	9
+Özel Nur Kreş ve Anaokulu	Cengiz Topel Caddesi 5, Nurdağı	3674036	3718031	10	9
+Nurgul Rıza Guney O E M	Yeni Terminal Karşısı, Devrek	3232250	4157111	10	9
+Nur Hayat Tıp Merkezi	253. Sokak 1, Haliliye	3879971	3717048		9
+Kaymakam Nuri Okutan Ortaokulu	Atatürk Mah / KELKİT	3943932	4012269	10	9
+Kaymakam Nuri Okutan Ortaokulu	Atatürk Mah / KELKİT	3943416	4012854	10	9
+Nurol Gülsan Adi Ortaklığı	Kazım Karabekir Küme Evler 112, Yusufeli	4153932	4080928		9
+Aslı Nuranoğlu Dr Estetica Clinic	İstiklal Caddesi 8, Tarsus	3488850	3691795	33	9
+Nurten Hüsnü Pullukçu İlkokulu Ortaokulu	Filiz Sk. No:12, Malkara	2689524	4088591	10	9
+Nurullah Şahin Kuaför Hair Designer	Lise Sk. No:5/35, Nilüfer	2899083	4021062	33	9
+Dis Hekimi Ahmet Nur Sarcan	2. Derman Cd. No:68 D:1A, Osmangazi	2906630	4024519	6	9
+Resat Nuri Guntekin Ilkogretim Okulu	Salih Omurtak Sk. No:51, Kadıköy	2903791	4100934	10	9
+Nursan Kablo Donanımları Sanayi ve Ticaret A.Ş.	Tavşanlı Organize Sanayi Bölgesi, 1. Cd. No: 5 Tavşanlı	2968691	3952468		9
+Kuşu Nurullah Bayram Ilkokulu-Ortaokulu	Kuşu Simav Kütahya	2998703	3942088	10	9
+For Life Metin-Nurten Kuaför	Mehmet Akif Ersoy Caddesi 116, Körfez	2975012	4077091	33	9
+Nurcan Ergin Güzellik Estetik Kuaför	Yunus Emre Cd. No:113, Keçiören	3285251	3998241	33	9
+Sancaktepe Nurettin Topçu Anadolu Lisesi	Şah Cihan Cd No:42, Sancaktepe	2919462	4099194	10	9
+Nurdan Ve Ahmet Orhan Oğuz Ortaokulu	Tezel Sokak 48, Ereğli	3142633	4128240	10	9
+Ziraat Bankası Nurdağı/Gaziantep Şubesi	Atatürk Mahallesi Türkeş Bulvar No: 58 / Z01 27845 Nurdağı Gaziantep	3673631	3717936	12	9
+Nurullah Eren Anadolu Öğretmen Lisesi	Bitlis Tatvan Yolu 13000 Merkez Bitlis	4215306	3846413	10	9
+Nur Gürkan Saç ve Güzellik Salonu	Ahmet Efendi Cd. sayaroglu apt no:10/b, Arhavi	4130322	4134852	33	9
+Metin-Nuran Çakalıklı Anatolian High School	Aspendos Blv. 923 Sok No:4, Muratpaşa	3073303	3688808	10	9
+Özel Nuriye Çakır Kreş ve Gündüz Bakımevi	Akıncılar Cd. No:47, Silifke	3394854	3638679	10	9
+Çağdaş Yaşam Öğretmen Nuriye Akman Anaokulu	43. Sokak 7/1, Gaziemir	2712373	3831890	10	9
+Diş Doktoru Nurhayat YENER - Cem DÜNDAR	Bağdat Cad. Konak İş Merkezi No:262, Kadıköy	2906216	4096983	6	9
+Borusan Oto Zehra nurhan Kocabıyık Ortaokulu	Yeni Yuva Sokak 1, Avcılar	2873114	4098383		9
+Mehmet Nuri Küçükköylü İmam Hatip Ortaokulu	Erenkaya Cd. No:33, Selçuklu	3250481	3794343	10	9
+Cayirova Muftulugu Osman Nuri Aksoy Camii	Çayırova	2937822	4083497	8	3
+Şehit Öğretmen Nurgül Kale İöo Durağı	Ümraniye	2920000	4098333		3
+Gerze Şehit Nurullah Saraç Anadolu Lisesi	Atatürk Mahallesi Atatürk Bulvarı Bayraktar Cad. No:4 Gerze/sinop	3518291	4180408	10	9
+Ahmet Hamdi-nurzan İshakoğlu Anadolu Lisesi	9 Mart Cd 1a, Çayeli	4073232	4109636	10	9
+Nur Pastanesi 75.Yıl Subesi(Antalya Buyuksehir Belediyesi)	Yüksekalan Mah. Adnan Menderes Bulvarı, 519. Sk. No:1, Muratpaşa	3071072	3689569	33	9
+Meşhur Kebapçı Hacının Torunu Osman Nuri'nin Yeri	1902. Sokak 7B, Efeler	2784238	3784995	1	9
+MM Migros - İstanbul Bağcılar Nurolpark Oasis Şubesi	15 Temmuz Mh. Bahar Cd. No:45 E1B-27, Bağcılar	2881077	4103933	17	9
+Nuri Demirag Ozel Havacılık Be Teknoloji Lisesi	15 Temmuz Bulvarı 150, Adapazarı	3042066	4077605	10	9
+Op. Dr. Nurettin KAVCI Kadın Doğum Kliniği	İmam Hüseyin İncioğlu Caddesi 7, Şehitkamil	3736322	3707238	6	9
+Spor Sahası Yapımı, Panel Çit - NURSAN YAPI SPOR	İmrahor Sevban Mehmet Caddesi No:122, Arnavutköy	2874435	4121286	33	9
+Mıstık Usta Dinlenme Tesisleri Nurdağı Antep Otoban Yolu	Nurdağı Otoban Yol	3638098	3718268	24	9
+Nuran Abla Yufka Su Böreği Tatli Ve Manti Evi	Mevlana Caddesi 11, Terme	3697321	4120943	33	9
+Istanbul Atasehir Dr Nureddin Erk Perihan Erk Mesleki ve Teknik Anadolu Lisesi	Halk Cd. No:14, Ataşehir	2910299	4098758	10	9
+Nurcakeshome	Saltak Cd. 106/D, Merkezefendi	2908186	3777520	33	9
+Nurten KuafÖR	Gazi Sk. No: 10, Çanakkale	2641524	4013604	33	9
+Nurcan Kuafor	Zübeyde Hanım Sk. no:38/B, Çanakkale	2641194	4015800	33	9
+Nurcan Kuaför	Hastane Cd. No:18, Keşan	2663411	4085079	33	9
+Nurcan Kuaför	Erol Okyay Cd. Belediye İş Hanı Zabıta Karşısı No:54/1/C, Muratlı	2749630	4117168	33	9
+Nurcan Kuaför	NURCAN KUAFÖR, Melih Cevdet Anday Sok. No:31, Kadıköy	2906278	4098867	33	9
+Nur Pastanesi	Manavgat	3132120	3683494	33	3

@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_65_79 3_53_77 3_53_76 3_53_79 3_52_80 3_51_80 3_53_78 3_57_82 3_70_84 3_52_79 3_53_81 3_53_83 3_53_82 3_56_74 3_68_78 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_58_82 3_79_81 3_60_72 3_62_73 3_58_81 3_54_74 3_63_73 3_64_72 3_65_72 3_64_73 3_66_72 3_67_72 3_54_80 3_68_72 3_68_73 3_66_74 3_74_74 3_69_73 3_72_72 3_88_75 3_70_73 3_56_82 3_54_76 3_72_73 3_54_75 3_60_81 3_60_79 3_86_76 3_71_74 3_54_77 3_77_74 3_55_75 3_54_79 3_84_76 3_54_81 3_54_78 3_80_75 3_78_77 3_69_77 3_87_81 3_55_74 3_55_76 3_59_81 3_55_77 3_56_75 3_55_78 3_57_76 3_68_80 3_57_77 3_55_79 3_56_76 3_56_77 3_76_81 3_76_75 3_56_78 3_57_80 3_57_81 3_55_80 3_56_80 3_73_75 3_58_80 3_55_81 3_56_79 3_57_79 3_57_75 3_57_74 3_64_75 3_58_75 3_67_76 3_65_82 3_55_82 3_54_83 3_62_81 3_72_82 3_58_74 3_59_75 3_60_75 3_61_74 3_61_75 3_63_74 3_68_76 3_61_79 3_65_75 3_58_77 3_59_77 3_59_78 3_58_79 3_62_77 3_61_77 3_62_78 3_63_78 3_62_76 3_60_78 3_63_76 3_64_79 3_60_77 3_65_76 3_60_76 3_68_75 3_69_74 3_70_74 3_67_75 3_69_75 3_68_77 3_67_82 3_76_76 3_70_77 3_82_79 3_71_77 3_71_73 3_66_77 3_65_77 3_66_78 3_67_78 3_67_79 3_66_79 3_69_79 3_59_80 3_59_82 3_60_80 3_65_80 3_61_81 3_61_80 3_64_80 3_63_80 3_63_81 3_66_80 3_67_81 3_69_80 3_69_81 3_68_81 3_71_81 3_83_82 3_70_81 3_61_82 3_62_82 3_63_82 3_68_83 3_64_83 3_70_80 3_71_72 3_73_72 3_74_73 3_71_79 3_71_80 3_72_78 3_72_74 3_82_75 3_73_80 3_72_76 3_71_83 3_73_73 3_73_74 3_81_82 3_73_81 3_73_82 3_73_79 3_73_76 3_74_79 3_74_82 3_74_76 3_64_82 3_75_74 3_76_73 3_74_77 3_76_74 3_76_78 3_77_78 3_77_75 3_78_76 3_78_74 3_78_75 3_81_74 3_78_79 3_79_78 3_82_74 3_80_77 3_79_76 3_81_75 3_74_81 3_75_81 3_65_83 3_69_82 3_68_82 3_81_77 3_78_81 3_78_80 3_77_82 3_79_82 3_75_82 3_80_80 3_79_80 3_80_82 3_80_81 3_81_80 3_82_82 3_84_75 3_84_77 3_85_78 3_86_78 3_88_79 3_86_77 3_86_81 3_85_81 3_85_82
+Antalya Müzesi	Konyaaltı Caddesi 84C, Muratpaşa	3067970	3688560	21	9
+ERT Müzik	Gazi bulvarı 2.onur işhanı no 96c p14 çankaya, Konak	2713844	3842379	33	9
+Müze'nin Kahvesi	8. Sokak No:3, Sur	4024253	3791577	2	9
+Seda Muzik	133. Sk. No:6/b, Nazilli	2832481	3791661	33	4
+Karya Müzik	Hacı Memiş Ağa Sk. 13/B, Menteşe	2836595	3721610	33	9
+Deniz Müzik	Mehterçeşme Mahallesi Hacı Bayram Veli Cad. &, 1871. Sk. 2/A, Esenyurt	2866474	4102070	10	9
+Basın Muzesi	Divanyolu Caddesi 84, Fatih	2897226	4100835	21	9
+Müzeyyen'in Balkonu	Osmancık Sk. No.12/B, Kadıköy	2902785	4099003	1	9
+Uçurtma Müzesi	Bakıcı Sokak 12, Üsküdar	2901321	4102389	21	9
+Müz Botanik	Hayriye Cd. 18/A, Beyoğlu	2897960	4103190	2	9
+Keylan Muzikevi	Nüzhetiye Cd. No:38B, Beşiktaş	2900014	4104713	33	9
+Soyak Müzayede	Teşvikiye, Vali Konağı Cd. Saadet Apt. No:64, K:1, D:3, Şişli	2899298	4105296		9
+Müzelik Cafe	Kerime Hatun Cami Sk. No:9a, Üsküdar	2905412	4105063	2	9
+Luletası Muzesi	İki Eylül Cad, Odunpazarı	3052582	3976294	21	9
+Müze Evliyagil	Şevket Evliyagil Sk. No:1, Gölbaşı	3269767	3979255	21	9
+Niğde Müzesi	Dışarı Cami Sk. No:9, Niğde	3467281	3796834	21	9
+Muzzy Ocakbaşı	62003. Sk, Seyhan	3533025	3699372	1	4
+Adatepe Zeytinyağı Müzesi	Sahil mah. Küçükkuyu, Ayvacık	2660098	3954745	21	9
+Rahmi M. Koç Müzesi	Rahmi M. Koç Caddesi No: 3, Beyoğlu	2894922	4104214	21	9
+Osman İnci Müzesi	3. Çayır Sk. No:18, Edirne	2652474	4165251	21	9
+Anadolu Şehitler Müzesi	Fabrikalar, Eski Dokuma Fabrikası, Namık Kemal Bl, Kepez	3067537	3691226	21	9
+Zuhal Müzik İzmir	Gazi Blv. Münir Birsel Plaza D:95/A D:14, Konak	2714157	3842390	33	9
+Muzaffer Taşdemir İlkokulu	574/3. Sk. No:2, Bayraklı	2719319	3846798	10	4
+Zeki Müren Müzesi	Zeki Müren Caddesi 11, Bodrum	2743969	3703024	21	9
+Muzipo Kids Bakırköy	Referans Bakırköy D Blok, Cami Sokak 77	2888263	4099076	33	9
+Osmanlı Mezat Müzayedecilik Tic. Ltd. Şti	Mühürdar Cd. Şişik İş Merkezi No:38 D:3, Kadıköy	2902393	4098990		9
+İstanbul Demiryolu Müzesi	Gar Pub Restaurant, Muradiye Caddesi 7, Fatih	2897676	4101506	21	9
+Saray Koleksiyonlari Muzesi	Dolmabahçe Cd, Beşiktaş	2900414	4104126	21	9
+Beşiktaş JK Müzesi	Dolmabahçe Caddesi 1, Beşiktaş	2899555	4103852	21	9
+Ormana Yeniçeri Müzesi	Özgüven Cad No:1, İbradı	3158334	3707388	21	9
+Sakıp Sabancı Müzesi	Sakıp Sabancı Cd. No:42, Sarıyer	2905693	4110556	21	9
+System Oto Müzik	Fatih Cd. No:68, Uşak	2941074	3867548	33	9
+Müze de Cafe Kitchen	Akarbaşı Mahallesi Atatürk Bulvarı, Müze Sk. No:64, Odunpazarı	3051350	3976600	2	9
+Eskişehir Kurtuluş Müzesi	Arifbey Sk. No:6, Odunpazarı	3052335	3976473	21	9
+Ziraat Bankası Müzesi	Atatürk Blv No: 8, Altındağ	3285397	3993924	21	9
+The House Cafe Müze	Barbaros, Kocasinan	3547263	3873842	2	9
+Zuhal Müzik Ankara	Hatay Sk. No:8, Çankaya	3285805	3991865	33	9
+Yalova Kent Müzesi	Taksım Doner, Cumhuriyet Caddesi 6, Yalova	2926958	4065831	21	9
+Safranbolu Çikolata Müzesi	Celal Bayar Cd, Safranbolu	3270117	4124072	21	9
+Samsun Kent Müzesi	Atatürk Bl. No:22, İlkadım	3634012	4128641	21	9
+Görele Kemençe Müzesi	M. Şevketbey Cd. No:49, Görele	3899973	4103682	21	9
+Kazdağları Karye Müze Otel	185, Ayvacık	2656728	3955664	4	4
+Haldun Taner Müze Evi	Dr. Faruk Ayanoğlu Cd, Kadıköy	2904726	4097612	21	9
+Sait Faik Abasiyanik Muzesi	Çayır Sokak No:15, Adalar	2906756	4088100	21	9
+Büyük Saray Mozaikleri Müzesi	Arasta Çarşısı Sultanahmet Mahallesi, Fatih	2897747	4100466	21	9
+Yıldız Dans ve Müzik Akademi	Koşuyolu mah. Dinlenç Cad, Arda Sk No 4/A, Kadıköy	2903128	4100179		9
+Hisart Canlı Tarih Müzesi	Dr. Cemil Bengü Cd. No:21, Kağıthane	2898353	4107131	21	9
+Eskişehir ETİ Arkeoloji Müzesi	Atatürk Blv. No:64, Odunpazarı	3051324	3976587	21	9
+Eskişehir Ticaret ve Sanayi Müzesi	Işıklar Sk. No:7, Odunpazarı	3052321	3976490	21	9
+Göreme Açık Hava Müzesi	Göreme Beldesi, Avanos	3484472	3864026	21	9
+Abdullah Gül Müze ve Kütüphanesi	Sümer Yerleşkesi, Abdullah Gül Müzesi, Abdullah Gül Ünv. Sk Küme, Kocasinan	3547230	3873806	21	9
+M.E.B. Ada Müzik Okulu	Dadaş Plaza, Girne Cd. No:129 D:5 Kat 4, Maltepe	2913280	4094365	10	9
+Kartal Belediyesi Masal Müzesi	Enis Akaygen Sokak 9, Kartal	2922037	4091658	21	9
+Bilecik Yaşayan Şehir Müzesi	Uzun Sk. No:2, Bilecik	2997756	4015609	21	9
+Ataturk Muzesi ve Okuma Evi	Etimesgut	3265239	3997588	21	4
+Kocaeli Arkeoloji Ve Etnografya Muzesi	"Demiryolu Cad, Eski Gar Binası", İzmit	2991725	4076238	21	9
+Müzik Reyonu Sanat Akademisi	Ömer Türkçakal Bulvarı 41, İzmit	2992417	4076270	10	9
+Muzipo Kids Gaziantep Şehitkamil	Adnan İnanıcı Caddesi 44D, Şehitkamil	3732973	3707988	10	9
+Devr-i Alem Para Muzesi	Hasırcı Sk, Şehitkamil	3738202	3706463	21	9
+Rahmi Koc Muzesi Cunda Adasi	"Namık Kemal Mahallesi, Şeref Sokak, No: 6A Alibey Adası (Cunda), Ayvalık	2665820	3933364	21	9
+Tofaş Bursa Anadolu Arabaları Müzesi	Kapıcı Cd, Yıldırım	2907102	4017657	21	9
+Özel Damla Bale ve Müzik Okulu	Şehit Yılmaz Özdemir Caddesi 5, Küçükçekmece	2878572	4104175	10	9
+Pioneer Fevzi Oto Müzik Sistemleri	Zafer Mahallesi Yeni Sanayi Sitesi 2A/7.Blok No:7, Çorlu	2783746	4114603	33	9
+İslam Bilim Ve Teknoloji Tarihi Müzesi	Gülhane Park Restaurant, Nöbethane Caddesi 1, Fatih	2897937	4101315	21	9
+Kurtuluş Savaşı Müzesi - I.TBMM Binası	Cumhuriyet Caddesi 14, Altındağ	3285372	3994191	21	9
+Seka Mehmed Ali Kağıtçı Müzesi	Mehmet Ali Kağıtçı Sk. No:77, İzmit	2990886	4076176	21	9
+Sakıp Sabancı Mardin Kent Müzesi	Hükümet Cd. No:10, Artuklu	4074620	3731469	21	9
+Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi	Alay Pavilion, Gülhane Parkı içi No:1, Fatih	2897830	4101105	21	9
+MEB Ozel Zeybek Sanat Bale Dans ve Muzik Okulu - Ucyol Subesi	324. Sk. No:27/B, Konak	2711562	3840548		4
+MüzeCafe	Yusuf Ziya Paşa (Perili) Köşkü, Baltalimanı Hisar Cd, Sarıyer	2905672	4108913	2	9
+Marmaris Müzesi	Marmaris	2827426	3685044	21	4
+Fethiye Müzesi	Fethiye Caddesi, Draman Cd, Fatih	2894620	4102892	21	9
+Zuhal Müzik	Siteler Yolu Sokak 1, Maltepe	2912298	4095222	33	9
+Amphora Müzesi	İsmet İnönü Cd, Silifke	3387803	3631768	21	9
+Yörük Müzesi	Evren Mahallesi Küme Evleri No:8, Manavgat	3134067	3685072	21	9
+Yörük Müzesi	Küme Evleri No:8, Manavgat	3135602	3684004	21	9
+Yörük Müzesi	Evren Mahallesi Küme Evleri No:8, Manavgat	3133852	3681765	21	9
+Müzeyyen Restaurant	Devlet Karayolu Caddesi 101, Ortahisar	3976021	4099921	1	9
+Muzip Cafe	1602. Sk. No:10, Efeler	2784344	3785377	2	4
+Köfteci muzo	635. Sk. No:32, 45300, Salihli	2813404	3848923	1	4
+Köfteci Muzo	Dumlupınar Cd. no:35 D:E, Altındağ	3287044	3993184	1	9
+Havacılık Muzesi	Istanbul Hava Muzesı, Eski Havaalanı Caddesi 10, Bakırköy	2882576	4096386	21	9
+Atatürk Müzesi	Çekirge Cd. No:77, Osmangazi	2903997	4019508	21	9
+Müze Cafe	MTA Genel Md, Çankaya	3279874	3990290	2	9
+Ciğerci Muzo	Şinasi Kurşun Cad, Çorlu	2780515	4115355	1	9
+Müzisyen Akademi	Piri Mehmet Paşa Mahallesi, Hızır Ilkın Sokak, No:13/B Silivri	2824636	4107600	10	9
+Yankı Müzik	Tokuşlar Sk. No: 21 / A, Çerkezköy	2799957	4129004	33	9
+Kedi Müzesi	Asariye Cd. No:2, Beşiktaş	2901259	4104374	21	9
+Mine Müzik	Hüsrev Gerede Cd. Ege Apartmanı No 3 Daire 2, Beşiktaş	2900013	4104574	33	9
+UX Müzayede	Muradiye Bayırı Sok. NO:58 D:1, Şişli	2899658	4104897		9
+Unıq Muze	Uniq Istanbul, Maslak Ayazağa Caddesi 4, Sarıyer	2900809	4110840	21	9
+Çınar Müzik	960. Sk. No:3, Pamukkale	2908661	3777165	33	4
+Cumhuriyet Müzesi	Cumhuriyet Caddesi 26, Altındağ	3285167	3994110	21	9
+Major Müzik	Etlik Cd No:77/A, Keçiören	3283300	3997145	33	9
+Afra Muzik	Atatürk Blv. No:73, Aksaray	3402914	3836843	33	9
+Yagmur Muzikhol	33038. sokak, Kuruköprü Sk. no:4, Seyhan	3532399	3698701		9
+Güray Müze	Dereyamanlı Cd, Avanos	3483489	3871018	21	9
+Rota muzik	Ceyhun Atuf Kansu Caddesi 24, Çankaya	3281738	3990900	33	9
+Yaşayan Müze	Çınar Sk. No:17, Beypazarı	3191775	4017102	21	9
+Müzeyyen Coffee	4019 sok no:25, Serdivan	3037032	4078431	2	9
+Müzeyyen İskenderun	Arsuz	3609808	3655763	2	4
+Dondurmaci Muzaffer	"Öğretmen Evleri, Ahmet Turan Ertuğ Cd.", Şahinbey	3734531	3705924	3	9
+muzaffer arslanağzı	Hal Sk. no 2 b, Merzifon	3546343	4087204	33	9
+Kurtuluş Müzesi	20. Sk. No:11, Haliliye	3878808	3715799	21	4
+Tunceli Müzesi	Av. Ali Demir Cd. No:5/1, Tunceli	3954736	3910443	21	9
+Muzo Kuaför	Muzo Kuaför, Akif Saruhan Caddesi 29, Ortahisar	3975978	4099656	33	9
+Taşkın Müzesi	DSİ 22. Bölge Müdürlüğü Ortahisar İlçesi Yalıncak Mahallesi	3982093	4097435	21	9
+Baksı Müzesi	Bayraktar Köyü Yolu, Bayburt	4056654	4038515	21	9
+Müzik Land	Müzik Land, Turgay Ciner Cd. No:59/A, Hopa	4142565	4140063	33	9
+Kars Müzesi	Cumhuriyet Cd. No:385, Kars	4311033	4061326	21	9
+Antika Traktör Müzesi	Kore Kahramanlar Cd. no: 29, Gelibolu	2666683	4040707	21	9
+Kostem Zeytinyagi Muzesi	no:8, Urla	2655593	3828980	21	4
+Askeri Deniz Müzesi	Fetvane Sokak 31, Çanakkale	2639915	4014848	21	9
+Müze Cafe marine	Deniz Müzesi Komutanlığı, Fevzipaşa mahallesi Yalı Caddesi, Çimenlik, Çanakkale	2639967	4014806	2	9
+Edirne Kent Müzesi	Hacı Hasan Sk. No:11, Edirne	2655791	4167903	21	9
+Dizayn oto müzik	Anadolu Blv. No:60, Ortahisar	3975441	4099413	33	9
+Antalya Etnografya Müzesi	Mermerli Banyo Sk. No:20, Muratpaşa	3070393	3688334	21	9
+Madendağ Müzik Evi	1207. Sk. 39/B, Yenişehir	3460660	3678259	33	4
+İzmir Müze Gemiler	İnciraltı Sahili, Balçova	2703326	3841182	21	9
+İzmir Müzik Akademisi	Kıbrıs Şehitleri Caddesi 152, Konak	2714421	3844169	10	9
+Power Oto Müzik	yeşildirek mah 445 sok no7 eski osm hast kavşağı tedaş karşısı, Haliliye	3881591	3716429	33	9
+Camlık Tren Muzesi	"Çamlık Köyü, Selçuk, İzmir, Türkiye"	2738098	3788515	21	9
+Izmir Etnografya Muzesi	Etnografya Müzesi, Halil Rıfatpaşa Caddesi 4, Konak	2712827	3841427	21	9
+Mausoleium Anıt Müzesi	Turgut Reis Caddesi 93, Bodrum	2742429	3703818	32	9
+TaŞ Mektep MÜZesİ	Şehit Yüksel Özülkü Cd Eski Okul Binası No : 7, Selçuk	2743284	3794460	21	9
+Merinos Enerji Müzesi	"Ataturk Kongre Kultur Merkezi, Merinos Parki, Kuzey Kapisi", Osmangazi	2904954	4020114	21	9
+Hunkar Kosku Muzesi	4. Vakıf Sokak 1, Yıldırım	2906528	4017414	21	9
+Boğaziçi Müzik Akademisi	Bağdat Cad. No:167A D:8, Kadıköy	2905221	4097559	10	9
+İstanbul Oyuncak Müzesi	Dr. Zeki Zeren Sokak 17, Kadıköy	2907058	4097595	21	9
+Doğulu Müzik Mimaroba	Zümrüt 2. Sokak 28, Büyükçekmece	2853345	4101209	10	9
+İstanbul Robot Müzesi	AKINSOFT Plaza, Gümüş Pala Mahallesi E-5, D-100 Kuzey Yanyolu No: 194, Avcılar	2872870	4098232	21	9
+Cangöz Müzik Bakırköy	Zuhurat Baba Mahallesi Gençler Caddesi No:56/1, Gençler Cad. No:56 D:1, Bakırköy	2886856	4098019	33	9
+Kuaför Muzaffer ve Sevim	Esentepe Mahallesi Çamlıbel Caddesi Emlak Konutları İş Merkezi, No-8, Çorlu	2783845	4115773	33	9
+Sol la Muzik Merkezi	Mete Sokak 39, Güngören	2888463	4100511		9
+Senkop Müzik Aletleri	Şahkulu Mahallesi ilk belediye cad, Şişhane Sk. No:23, Beyoğlu	2897363	4102735	33	9
+MÜZeyyen KoŞUyolu Restaurant	Kalfa Çeşmesi Sk. No:4, Üsküdar	2903948	4101143	1	9
+Acar Muzik Aletleri	Güngör Sk. No:2, Esenler	2886934	4105697	33	9
+Duygu Müzik Evi	Kardelen Sk. no: 15, Gaziosmanpaşa	2891518	4105867	33	9
+Rasyonel Oto Müzik	İstanbul Cd. No:109 D:a, Gaziosmanpaşa	2890821	4106973	33	9
+İstanbul Deniz Müzesi	Cezayir Caddesi 3, Beşiktaş	2900564	4104176	21	9
+Müzik Eğitimi Bölümü	Pamukkale Üniversitesi	2909967	3773984	10	9
+Bahçekat Müzik Stüdyo	12, Toprakkale Sk, Beşiktaş	2903755	4108481		9
+Denizli Kent Müzesi	Denizli Kent Müzesi, Merkezefendi	2908515	3778004	21	9
+Ince Minare Muzesi	Alaaddin Bulvarı 15, Selçuklu	3249010	3787271	21	9
+Adana Sinema Müzesi	Seyhan Cd	3533198	3698846	21	9
+Göreme Müze Otoparkı	Avanos	3484348	3864172		4
+Milli Mucadele Muzesi	İnönü Bulvarı 72, Melikgazi	3548898	3871700	21	9
+Katre Müzik Okulu	doğa koleji karşısı, Erenköy Mah. İğdelidere Cad. no:163b, Melikgazi	3551617	3869454	10	9
+Tabiat Tarihi Müzesi	"Eskişehir Yol, Balgat", Çankaya	3279859	3990229	21	9
+Senses Muzik Market	Prof. Dr. Mehmet Ali Altın Blv. No:49, Kırşehir	3415834	3914671	33	9
+Kalehöyük Arkeoloji Müzesi	Çağırkan Köyü İç Yolu, Kaman	3378992	3934558	21	9
+Düştepe Oyun Müzesi	Mimar Sinan Parkı İçi Yolu, Ataşehir	2911249	4099384	21	9
+Hicaz Müzik Eryaman	Eryaman Center No:83, 06930, Etimesgut	3262878	4000012	33	9
+Türk Hamam Müzesi	Yenice Sokak 23, Beypazarı	3191702	4016975	21	9
+İskilipli Alimler Müzesi	Eski Kadınlar Pazarı Sk, İskilip	3447258	4073430	21	9
+Tekin Müzik Akademi	Bağlar Cd. no:70/1, Serdivan	3036076	4076589	33	9
+SAfranBolu Kaymakamlar Müzesi	Hıdırlık Yokuşu Sokak 6, Safranbolu	3269386	4124434	21	9
+Sarıtunç Deri Müzesi	Debbağ Pazarı Sokak 26, Safranbolu	3269111	4124229	21	9
+Haceş Müze Evi	Yozgat Aydıncık	3529718	4010595	21	9
+Osmaniye Kent Müzesi	Dr. Ahmet Alkan Cd. No:6, Osmaniye	3624694	3707358	21	9
+Bafra Tütün Müzesi	Kaymakam Sk. No:2, Bafra	3589804	4156355	21	9
+Canik Oyuncak Müzesi	Girne Sk. No:52, 55080, Canik	3637051	4126932	21	9
+BK Müzik Akademisi	Ali Nadi Ünler Bulvarı 117D, Şehitkamil	3734960	3708143	10	9
+Gaziantep Hamam Müzesi	Sadık, Mehmet Dai Sk. No:20, Şahinbey	3738268	3706506	21	9
+Bartın Kent Müzesi	Hükümet Cd. No: 14, Bartın	3233734	4163322	21	9
+Somuncu Baba Müzesi	Zaviye Mah. Somuncu Baba Külliyesi, Darende	3749072	3855648	21	9
+Urfa Kent Muzesi	Kule Cad Eyyübiye	3879761	3715159	21	9
+Livane Müzik Evi	Bahar Sk. No:35, Ortahisar	3972773	4100560	33	9
+Milli Mucadele Ve Lozan Muzesi	Karaağaç Cd. No:49, Edirne	2652254	4165204	21	9
+Kukla Sanat Müzik Merkezi	54. Sk. 2/1A, Konak	2708582	3839647	10	4
+Sim Resim Müzik Kursu	yuvam apt, menderes caddesi, simsanat şirinyer no:145 kat:1 daire:1, Buca	2715932	3839074	10	9
+Muzaffer Kebapçgil Koruluğu Mescid-i	Yol, Devlet Hastanesinin Arkasi, Torbalı	2735465	3815446	8	9
+Berk Müzik Sanat Akademi	İnkilap Cd. No: 13/B, Edremit	2702502	3959209	10	9
+Izmir Sanat ve Tarih Muzesi	Kültürpark, Konak	2714312	3842748	21	9
+Soydan Sanat Müzik Kursu	5490. Sk. No:3, Bornova	2720052	3843483	10	4
+Bodrum Belediyesi Kent Muzesi	1017. Sk, Bodrum	2743423	3703362	21	4
+Adnan Menderes Demokrasi Müzesi	Koçarlı	2783423	3776213	21	4
+Manisa Tıp Tarihi Müzesi	2504. Sokak, Şehzadeler	2742643	3861111	21	9
+Nazilli Belediyesi Etnografya Muzesi	Fevzi Çakmak Cd. No:15, Nazilli	2832672	3791462	21	9
+Bursa Yasam Kulturu Muzesi	3. Başar Sokak 9, Osmangazi	2905817	4018101	21	9
+Dünya Müzik and Arts Center	Ali Rıza Bey Cd. No:35, Nilüfer	2895961	4022143	10	9
+Mavi Hifi Müzik Sistemleri	Fenerbahce Mah Cemil Topuzlu Cad, Hacı Mehmet Sk. Tibaş Blokları C, Kadıköy	2904730	4097302	33	9
+Nilufer Belediyesi Edebiyat Muzesi	Dere Sk. No:10 D:18, Nilüfer	2896958	4017674	21	9
+Uğur Akyol Müzik Merkezi	Adnan Kahveci Blv. Hayat Apartmanı No:224, Bahçelievler	2884641	4099209	10	9
+Chora Museum ( Kariye Müzesi)	Kariye Camii Sokak 8, Fatih	2893883	4103118	21	9
+Panorama 1453 Tarihi Müzesi	Topkapı Kültür Park İçi Yolu, Zeytinburnu	2892027	4101822	21	9
+Hilye-i Serif ve Tesbih Muzesi	Kepenekçi Sokak 6A, Fatih	2896629	4101718	21	9
+FasaFisa Dans ve Müzik Okulu	Caferağa Mahallesi, Mühürdar Caddesi. Mataracı Han. No:14. K:2. D:3, Kadıköy	2902465	4099062		9
+Türvak Sinema-Tiyatro Müzesi	Yeni Çarşı Caddesi 24, Beyoğlu	2897769	4103262	21	9
+Fatima 1932 Deniz Müzesi	Beşiktaş Cd	2900541	4104160	1	9
+Eskişehir Kent Belleği Müzesi	Çürükoğlu Sokak 28, Odunpazarı	3052184	3976500	21	9
+Türk Tarih Müzesi ve Parkı	Kızılelma Caddesi No:1, Etimesgut	3264045	3990304	21	9
+Somuncu Baba Minyatür Müzesi	1209. Sk. No:27, Aksaray	3403975	3837407	21	4
+Sidney Müzikhol ve Balo Salonu	Şht. Atğm. Kemal Yüzgeç Bulvarı 155C, Seyhan	3531510	3695916		9
+TRT Yayıncılık Tarihi Müzesi	Turan Güneş Bul, Çankaya	3284193	3984575	21	9
+Altınköy Açık Hava Müzesi	2044 Sok Altındağ	3295553	3997432	21	9
+Sevda-Cenap Müzik Vakfı	Tunalı Hilmi Cd. Park Apt No:43 No.114, Çankaya	3286032	3990277		9
+Gökyay Vakfı Satranç Müzesi	Sarıca Sk, Altındağ	3286902	3993478	21	9
+Kuğu Müzik Özel Konservatuvar	Ataşehir Blv	2911659	4099230	10	9
+Erdal Erzincan Muzik Kursu	Cengiz Sk. NO:6, Maltepe	2914082	4091956	10	9
+Beykoz Cam Ve Billur Müzesi	Mehmet Yavuz Caddesi 115, Beykoz	2910341	4113757	21	9
+Arçelik Bayisi / Muzaffer Ticaret	Mehmet Yavuz Caddesi 57A, Beykoz	2909545	4113472	19	9
+Şelale Müzik Eğitim Merkezi	Dil Devrimi Cd. NO:41/8, Etimesgut	3261756	3997536	10	9
+Beypazarı Kent Tarihi Müzesi	Cumhuriyet Cd. no:79, Beypazarı	3192085	4017038	21	9
+Necmi Asfuroğlu Antakya Müzesi	Süreyya Halefoğlu Cd. No:64, Antakya	3617440	3621091	21	9
+İslam Bilim Tarihi Müzesi	Yeşil Cami Cd. No:5, Şahinbey	3736336	3705697	21	9
+Hasan Suzer Etnografya Muzesi	Hanifi Oğlu Sk. No:32, Şahinbey	3737754	3706144	21	9
+Şahinbey Milli Mücadele Müzesi	Ulucanlar Sk. No:10, Şahinbey	3739101	3705788	21	9
+Kemal Samancıoğlu Etnografya Müzesi	Kemal Samancıoğlu Sk. No:20, Bartın	3234317	4163348	21	9
+Ibrahim Tatlises Muzik Muzesi	Harran Kapı Cd. No:136, Eyyübiye	3879270	3714422	21	9
+Trabzonspor M. Şamil Ekinci Müzesi	Hüsnü Aybay Sk. No:6, Ortahisar	3972791	4100617	21	9
+Kenan Yavuz Etnografya Müzesi	Kenan Yavuz Etnografya Müzesi, Bayburt	4022890	4023827	21	9
+Suna ve Inan Kirac Kaleici Muzesi	Barbaros Mah. Kocatepe Sok, Kaleiçi No: 25, Muratpaşa	3070750	3688420	21	9
+Ada Kitap Kırtasiye ve Müzik Aletleri	Karaova Sok No:6/2-1, Kuşadası	2727689	3780958	33	9
+Ahmet Piriştina Kent Arşivi ve Müzesi	İsmet Kaptan Mahallesi Şair Eşref Bulvarı No: 1/A Çankaya, Konak	2713811	3842488	26	9
+MEB Ozel Alsancak Muzik Kursu	1375. Sk. No: 11/1, Konak	2713765	3842902	10	4
+İzmir Flamenko Dans ve Müzik Atölyesi	1479. Sk. No:6 D:1A, Konak	2714305	3843992	10	4
+Meram Şehir Ve Yaşam Kültürü Müzesi	Dutlu Cd. No:111, Meram	3241658	3783848	21	9
+Osman Yaşar Tanaçan Fotoğraf Müzesi	Kemal Zeytinoğlu Cd. No:6, Odunpazarı	3052479	3976255	21	9
+Yılmaz Büyükerşen Balmumu Heykeller Müzesi	Atatürk Bulvarı 43, Odunpazarı	3052216	3976525	21	9
+T.C. MEB ERG Müzik Akademi	Arif Nihat Asya Sk. No:8, Çankaya	3281757	3984949	10	9
+75. Yil Cumhuriyet Egitim Muzesi	Lale Sk. No:3, Çankaya	3284900	3992649	21	9
+Kültür Varlıkları ve Müzeler Genel Müdürlüğü	Fevzi Paşa Mah. Cumhuriyet Bulv. II. Meclis Binası Yanı, Ulus, Altındağ	3285099	3994143		9
+Ayşe Müzeyyen Tozluoğlu İlköğretim Okulu	Yıldırım	2910438	4018156	10	4
+Efe Müzik Modern Sanat Evi	Yalova Cd. No:50 Kat 1 D 1, Orhangazi	2930942	4049282	10	9
+Türkpusat Geleneksel Savaş Pusatları Müzesi	Gözcü Sk. No:9, 06250, Altındağ	3286263	3993832	21	9
+Muzipo Kids Kocaeli İzmit Yenişehir	Paşa Caddesi 51B, İzmit	2996586	4076711	20	9
+Ege Üniversitesi Kağıt ve Kitap Sanatları Müzesi	Gençlik Cd. No:4, Bornova	2721858	3846208	21	9
+Muzaffer Emiroglu Pratik Kiz Sanat Okulu	İnönü Cd, Bigadiç	2813111	3939176	10	9
+Mitroviça Boris Lidya Kırkkavak Etnoğrafya Müzesi	mitroviça boris lidya-kırkkavak etnografya müzesi, Tavsanlı	2897702	3954200	21	9
+Doğulu Müzik Bale Eğitim Kurumları Beylikdüzü	Çiftlik Cd. Adakent Villaları No:58-59, Beylikdüzü	2864591	4099706		9
+Özel Mevhibe Kafalier Bale ve Müzik Kursu	Sivaslı Ali Kemal Cad.dedekorkut Mah. Dağdelen Apt.no:68 C/d Yakameram	3245926	3787615	10	9
+Prof. Dr. Turan Yazgan Etnografya Müzesi	Millet Caddesi 4, Eğirdir	3055088	3775501	21	9
+Kütahya Belediyesi Sıtkı Olçar Çini Müzesi	Germiyan Cd. No:74, Kütahya	2997886	3942159	21	9
+Adalar Müzesi Çınar Mevkii Müze Alanı	"Adalar Müzesi Hangar Müze Binası, Aya Nikola Mevkii"	2913379	4087060	21	9
+Muzafferda Güzide Pulur İmam Hatip Ortaokulu	Turgut Özal Cd. No:3, Çayırova	2936278	4085330	10	9
+Unye Belediyesi Yasayan Kulturel Miras Muzesi	Hamidiye Mh. Hacı Emin cd, Aliçer Sk. No:2, Ünye	3728339	4113068	21	9
+AYDR OTO jant&lastik ve OTO MÜZİK Sistemleri	Çambalı Sokak 49, Selçuklu	3250395	3790072	33	9
+Türkiye İş Bankası Kültür Yayınları Ulus Müze Kitabevi	Hacı Bayram Mahallesi Çam Sokak No:3, Ankara	3285497	3994261	33	9
+Mavi Masa Cafe Bar Restaurant Canlı Muzik Nightlife	Akif Tığ Caddesi 18C, Erdemli	3413999	3646084	2	9
+HK Garaj Muzik Sistemleri Satis Montaj Amfi ve Hoparlor Tamiri	ALTI MEVKİİ, HK GARAJ- DEVLET SAHİL YOLU AYASOFYA MÜZE, USTABAŞ APT, Ortahisar	3969339	4100257		9
+Müzeyyen	Liman Sk, Ula	2832461	3705068	1	9
+Müzeyyen Meyhane	2774. Sk. 10/A, Çankaya	3269972	3986463	1	4
+Zuhal Muzik	Nakkaş Çıkmazı Sokak 3, Beyoğlu	2897398	4102752	33	9
+Ezgican Müzik	2053. Sokak 33, Muratpaşa	3073748	3686536	33	9
+Limon Müzik	İsmet İnönü Bulvarı 226A, Yenişehir	3461047	3678521	33	9
+VİSkİ MÜZesİ	2140. Sk. No: 22, Urla	2677919	3836036	21	4
+Ada MÜZeyyen	Kalender Mustafa Sk. No:4 D:a, Kuşadası	2726170	3785645	1	9
+Muzipo Kids	211. Sk. no:11, Bornova	2720475	3846266	10	4
+Foto Müzekka	İstiklal Cd. 38/c, Aliağa	2697389	3880243		9
+Müze Lokantası	"Ova Sok, No:32", Koçarlı	2783316	3776253	1	9
+Atlas Müzik	42. Sk 11/A, Akhisar	2783603	3892346	33	4
+Berk Müzik	Murat Göçer Sk. no:6/a, Altıeylül	2788064	3964482	33	9
+Bulvar Müzik	No:, Yıldırım Cd. No:154, Nilüfer	2897755	4021000	33	9
+Müzik Akademi	Alpay İzer Sok. No: 4/B, Bakırköy	2887053	4099641	10	9
+Hammer Muzik	Muhurdar Cad., Akmar Pas. 70/12, Kadıköy	2902265	4098939	33	9
+BT Muzikevi	İstanbul Cd. No:32, Eyüpsultan	2888437	4117851	10	9
+Avrupa Müzik	Palanga Caddesi 30, Beşiktaş	2902127	4104855		9
+Şehir Müzesi	Yıldız Sarayı, Barbaros Bulvarı 62, Beşiktaş	2900969	4104894	21	9
+Deniz Müzikhol	Arkan Cd. No:5, Sarıyer	2900477	4109633		9
+Aslar Müzik	Halk Cd. No:5, Pamukkale	2908873	3778458	33	9
+Major Muzik	Kazaruni Sk. No:12, Selçuklu	3248729	3787132	33	9
+Eren Müzik	Abdül Ezel Paşa Cd. No:37, Konya	3248739	3787247		9
+Sille Müzesi	Hacı Aliağa Sk. No:37, Selçuklu	3241945	3792788		9
+Sucuk Müzesi	Sucuk Müzesi, 4. Cd. 2. Sk, Afyonkarahisar	3057071	3878251	21	9
+Muzaffer'in Yeri	KAHRAMANMARAŞ CAD NO: 67, Şehitkamil	3727285	3718520	1	9
+Beyazgüller Müzikevi	Cumhuriyet Caddesi 54, Kütahya	2998144	3941819	33	9
+Aksaray Müzesi	Konya Cd. No 16, Aksaray	3399434	3836054	21	9
+Müzeyyen Kapadokya	Adnan Menderes Caddesi 25, Nevşehir	3480461	3862156	1	9
+Müzeyyen Adana	82002. Sk. No:4, Çukurova	3529250	3706005	1	4
+Rüya Müzikhol	Seyhan	3531671	3701835		4
+Müze Kumbaram	Incek, Atılım Ünv. No:22/2, Gölbaşı	3272255	3981221	21	9
+Başkent Müzikevi	Dr. Mediha Eldem Sk. No:53/A, Çankaya	3286057	3991938	33	9
+Semah MÜZİK	Talatpaşa Bulvarı 136F, Altındağ	3292202	3991058		9
+Ayyıldız Müzik	Talatpaşa Blv, Altındağ	3286553	3993356	33	9
+Kelime Müzesi	Gözcü Sk. No:11, Altındağ	3286271	3993826	21	9
+Iznik Muzesi	Müze Sokak 11, İznik	2972609	4042980	21	9
+Çorum Müzesi	Cengiz Topel Cd. No:153, Çorum	3495100	4054225	21	9
+Şapka Müzesi	Tek Kültür ve Sanat Merkezi Mimar Vedat, Kastamonu	3376481	4136574	21	9
+Piyano Müzik	Ali İhsan Göğüş Cd. No:126, Şehitkamil	3732988	3707552	10	9
+Kent Muzesi	Mehmet Buyruk Caddesi Valikonağı, Battalgazi	3832795	3834742	2	9
+Kent Muzesi	Mehmet Buyruk Caddesi Valikonağı, Battalgazi	3832268	3834283	2	9
+Müzepotamia Otel	1026. Sk. NO:46/1, Eyyübiye	3879338	3714972	4	4
+Müze Evleri	gümüşhane	3946732	4046437		4
+Hasankeyf müzesi	MÜZE CADDESİ, Hasankeyf	4142824	3772676	21	9
+Urla Müzik Akademisi	Zafer Cd. No:59, Urla	2676519	3832211	10	9
+Egemen Müzik Mağazasi	Ceyhan Caddesi 51, Kepez	3070101	3692490	33	9
+Muz Hotel Alanya	Alanya	3196730	3655649	4	4
+Ergismo müzik akademi	2243. Sk, Yenişehir	3456319	3677162	10	4
+Muzipo Kids Gaziemir	6. Sk. No:63, Gaziemir	2713206	3831737	10	4
+Köprüvizyon Müzik Kursu	141. Sk. No:33 KÜÇÜKYALI, Konak	2710230	3840556	10	9
+Izmir Muzik Akademisi	14. Sk. 5/A, Konak	2707055	3839637	10	4
+Cenker Müzik Market	2016/1. Sk. No:9, Karşıyaka	2710240	3845794	33	4
+Havran Kent Müzesi	Havran	2709814	3955715	21	4
+Bodrum Çikolata Müzesi	Meşelik Mahallesi Milas-Bodrum Yolu Sokak 25. Km No:144/2/106	2758969	3716497	21	9
+Turgutlu Kent Müzesi	Sevinç Meydanı No:1, Turgutlu	2771020	3850197	21	9
+Bandırma Arkeoloji Muzesi	Ziraat Bahçesi Mevki Bandırma Merkez	2796169	4034652	21	9
+Goc Tarihi Muzesi	Merinos Parkı, Osmangazi	2904910	4019949	21	9
+Bursa Kent Müzesi	Atatürk Caddesi 8, Osmangazi	2906642	4018239	21	9
+Lika antik müzayede	Bağdat Caddesi 300, Kadıköy	2906636	4096759	33	9
+Umut Müzik Merkezi	Elit Life Rezidance, Yavuz Sultan Selim Blv. 4c No: 12, Beylikdüzü	2862550	4100710	33	9
+Çanakkale Zafer Müzesi	Cami Yolu Cad. No:75, Bağcılar	2881647	4104041	21	9
+Ekol Müzik Organizasyon	Karaumurbey Cad Tutukunlar Pasajı No:14/B D:12, Kırklareli	2722318	4173624		9
+Bakırköy Müzik Enstitüsü	Reyhan Sok. No:51, Bakırköy	2887875	4097954	10	9
+Diş Sağlığı Müzesi	Turgut Özal Millet Cd. No:41/A, Fatih	2894139	4101105	21	9
+Galata Mevlevihanesi Müzesi	Galip Dede Cd. No:15, Beyoğlu	2897466	4102812	21	9
+Enerji Muzesi Santralistanbul	Eski Silahtarağa Elektrik Santralı Kazım Karabekir Cad. No: 2/13, Şişli	2900263	4105663	21	9
+Çinili Köşk Müzesi	İstanbul Arkeoloji Müzeleri, Fatih	2898126	4101182	21	9
+Eyüp Oyuncakları Müzesi	İslambey Caddesi 55B, Eyüpsultan	2892591	4105186	21	9
+Besiktas Muzik Merkezi	Ihlamurdere Cd. 7/4, Beşiktaş	2900345	4104365	10	9
+İBB Atatürk Müzesi	Halaskargazi Caddesi 226, Şişli	2898798	4106087	21	9
+Muzipo Kids Şişli	Salih Tozan Sk. 13/A, Şişli	2900400	4106900		9
+Turku Muzik Merkezi	Adnan Kahveci Cd. No:54, Sarıyer	2904211	4112990	10	9
+Panorama Konya Müzesi	Karatay	3251180	3787000	21	4
+Eskisehir Havacilik Muzesi	Uludağ Sokak 1, Tepebaşı	3050732	3978777	21	9
+Sakarya Zaferi Müzesi	Sakarya Anıtı Yolu, Polatlı	3213139	3958797	21	9
+Hava Kuvvetleri Muzesi	"İstanbul Yolu, Şaşmaz Mevkii", Etimesgut	3271999	3994556	21	9
+Odabaşı Müzik Merkezi	Mutlukent Mahallesi Mutluköy Sitesi 1952.sokak No:16 (Ümitköy PTT, Çankaya	3270661	3989650	10	9
+Allegro Müzik Merkezi	Gürselpaşa mah. Aliya İzzet Begoviç Blv. No:1 A Blok/İŞYERİ 3, Seyhan	3525996	3702199	10	9
+Müze Kebap Hastat	46253 sok No.21, Seyhan	3525499	3698646	3	9
+Altın Köşk Müzesi	1 Cad, İhsan Doğramacı Bul, Şafak Sitesi Daire: 15, Bilkent, Çankaya	3276377	3986142	21	9
+Baglamacı Muzik Merkezi	Fevzi Çakmak-2 Sk. No:36, Çankaya	3284887	3992216	33	9
+Ankara Etnografya Müzesi	Etnoğrafya Müzesi, Altındağ	3285538	3993268	21	9
+Semah Müzik Showroom	Çankaya	3287171	3993380	33	4
+Ulucanlar Cezaevi Müzesi	Ulucanlar Caddesi 63, Altındağ	3287293	3993764	21	9
+Pinon Canlı Müzik	Maltepe	2914454	4096810	2	4
+Muzipo Kids Ataşehir	Fazılpaşa Sk, Ataşehir	2914058	4098742	24	9
+Ruzgar Muzik Merkezi	Elmas Sk. No:14, Ataşehir	2914948	4098803	10	9
+Özer Müzik Merkezi	Demokrasi Cd. No:13/1, Sancaktepe	2921440	4100903	10	9
+Selen Müzik Center	Selen Müzik Center, Albay Sk. 8/A, Bolu	3160398	4073115		9
+tunç müzik organizasyon	Başöğretmen Cd. No:5, Çekmeköy	2919411	4102389		9
+Nüans Müzik Kursu	Ragıp Tüzün Cd. 216/A, Yenimahalle	3280187	3996561	10	9
+Karadeniz Ereğli Müzesi	Yalı Cd. No:96, Ereğli	3141666	4128206	21	9
+Lokum ve Safran Müzesi	Safranbolu	3269254	4124914	21	4
+Ambarköy Açıkhava Müzesi	Ladik Samsun Yol Cimento Sapagi	3589934	4093304	32	9
+Samsun Bandırma Muzesi	Samsun	3630677	4124125	21	9
+Niksar Çağlayan Müzikhol	Kayapaşa Mah. Küme Sk. Gülbayır Köyü Sapağı, Niksar	3699057	4058468	1	9
+Gaziantep Savaş Müzesi	Şehitler Caddesi 192, Şahinbey	3739101	3705800	21	9
+Tahtalı Hamam Müzesi	Halep Caddesi 121, Battalgazi	3830601	3834575	21	9
+Müze cafe&restoran	Haleplibahce Müzesi Içi, Piazza Karşısı, Eyyübiye	3878203	3715382	1	9
+Urfa'da Mutfak Müzesi	1344. Sokak 5, Eyyübiye	3878954	3715080	21	9
+Diyarbakır Kent Müzesi	Binici Sk, Sur	4023372	3790837	21	9
+Mardin Yaşayan Müze	Medrese mahallesi 1. Cadde, Nar Sokak 245 14/1, Artuklu	4074168	3731411	21	9
+Muzo Kuafor VIP	Kalkınma Mahallesi Kalkınma mah. Farabi cd 17/18 ortahisar	3976243	4099651	33	9
+Muzipo Kids Balıkesir Ayvalık	Adalet Sarayı Arkası, Muammer Aksoy Cd. 1.Sokak No: 3, Ayvalık	2671399	3933323	10	9
+Hıdırlık Tabyaları Balkan Muzesi	Yıldırım Mah, Edirne	2651943	4168721	21	9
+Bir Zamanlar Antalya Muzesi	Eski Dokuma Fabrikası, Namık Kemal Bl. No:35, Kepez	3067600	3691257	21	9
+Özel Birim Müzik Kursu	Üçgen mah. Güllük cad. Günaydın Sitesi No 96/1 (Pasaj üst kat), Muratpaşa	3069148	3689699	10	9
+Uyaroğlu Muz Sarartma Tesisi	kestel, Alanya	3208917	3650647		9
+Manavgat Çağdaş MÜZİK Akademisi	Şelale Yolu Küme Evler 120/3, Manavgat	3145175	3680107		9
+Şehit Muzaffer Erdönmez İlkokulu	9052. Sk. 1 A, Karabağlar	2711096	3839462	10	4
+Pancar Muzaffer Hanım Ilkokulu	Pancar Muzaffer Hanım İlkokulu, Menderes Yolu Caddesi 5, Torbalı	2723451	3819583	10	9
+Özel Laterna Müzik Kursu	1775/6. Sk. No:4, Karşıyaka	2710561	3846048	10	4
+Turabi Degerli Muzik Akademisi	Fazil Bey Cd. 97 A, Karşıyaka	2710751	3845506	10	9
+Oktav Sanat ve Müzik Kursu	1832. Sk. No:21/B, Karşıyaka	2711349	3846615	10	4
+Bale Dans Mozaik Müzik	Fevzi Paşa Cd. No:33, Aliağa	2697534	3880454	10	9
+Ege Universitesi Etnografya Muzesi	Fevzi Çakmak Cd. No:33, Bornova	2721708	3846087	21	9
+Bodrum Sualtı Arkeoloji Müzesi	Bodrum Kalesi	2742944	3703167		9
+Ayhan Çağlar Müzik Merkezi	Evyapan Sokak 15, Bandırma	2797037	4035291	10	9
+Ferman Muzaffer Boxing Club	Altınşehir mahallesi ahmet taner kışlalı bulvarı no:62B/F, Nilüfer	2891625	4023011	24	9
+Merinos Tekstil Sanayi Müzesi	Merinos Atatürk Kongre Kültür Merkezi Doğu Kapısı Girişi 2. Kat, Osmangazi	2904954	4020114	21	9
+Bursa Vakıf Kültürü Müzesi	Merinos Parkı, Osmangazi	2904952	4019912	21	9
+BSM Beylikdüzü Müzik Kursu	Mevlana Mh, Çelebi Mehmet Cd, No:13D, Daire:2, Esenyurt/İstanbul	2865014	4101327	10	9
+Promet Oto Muzik Sistemleri	Eski Halkalı Cd. FLOR PLAZA NO:10/C A BLOK ZEMİN KAT, Küçükçekmece	2879834	4098852	33	9
+M R A Müzik Sanat	155. Sk. No:4 D:A, Bağcılar	2883452	4103038	10	4
+Akalın Müzik Elektronik Dış Tic. Ltd. Şti.	Galip Dede Cd. No:45, Beyoğlu	2897437	4102751	33	9
+Topkapı Müzesi Alay Köşkü	Alemdar Cd, Fatih	2897832	4101100	21	9
+SUREYYA canli muzik mekani	Meşrutiyet Cd. No:45, Beyoğlu	2897509	4103296		9
+Üsküdar Hanım Sultanlar Müzesi	Aziz Mahmut Hüdai Mahallesi Şemsipaşa Caddesi No:2 Nevmekan, Üsküdar	2901011	4102517	21	9
+Uzm. Dr. Muzaffer Öztosun	Kısıklı Caddesi, Haluk Türksoy Sok. BEYA Plaza A Blok No:2/1, D:2, Üsküdar	2903897	4102435		9
+Evrensel Sanatlar Müzik Merkezi	Harbiye Cumhuriyet Cad, Papa Roncalli Sk. No:114, Şişli	2898588	4104700	10	9
+Hakan Çakmak Müzik Merkezi	1342. Sokak 64, Sultangazi	2890060	4110163		9
+Op. Dr. Muzaffer Celik	Abdi İpekçi Cd. No:6-8, Şişli	2899097	4105042	5	9
+Balmumu Heykel Müzesi İstanbul	Eski Büyükdere Caddesi 9, Kağıthane	2900706	4108336	21	9
+Burdur Doğa Tarihi Müzesi	Ulus Cd No:36 D:38, Burdur	3028150	3771410	21	9
+Müge Eraydın Müzik Okulu	Cevher Sokağı No.6 D:C, Beşiktaş	2903390	4108398	10	9
+Uşak Belediyesi Kent Müzesi	Fabrikalar Caddesi 13, Uşak	2940872	3867730	21	9
+Inonu Savasları Karargah Muzesi	Gül Sokak 17, İnönü	3014387	3981485	21	9
+Bozüyük Şehir Müzesi ve Arşivi	Bayraktar Sokak 5, Bozüyük	3002889	3991193	21	9
+Muzaffer Çil Anadolu Lisesi	Birkurt Sk. No:140, Tepebaşı	3048460	3980115	10	9
+Aytaç Karausta Müzik Akademisi	Nayman Sk. 9/1, Tepebaşı	3051542	3977938	10	9
+Sivrihisar Acık Hava Muzesi	Si̇vri̇hi̇sar	3153637	3945376	21	4
+Tayfun Talipoglu Daktilo Muzesi	Kemal Zeytinoğlu Cd. No:6, Odunpazarı	3052479	3976220	21	9
+Sultan Divani Mevlevihanesi Muzesi	Zaviye Türbe Cd, Afyonkarahisar	3053354	3875372	21	9
+Armoni sonat müzik merkezi	Koru mahallesi Ankaralılar Caddesi Gordion Konut sitesi, D:6/31A, Çankaya	3269188	3989830	10	9
+Yeni Adana Arkeoloji Muzesi	Ahmet Cevdet Yağ BLV, Seyhan	3531374	3699506	21	9
+Alper Muzikhol - Balo Salonu	Adana Akaryakıt, Şht. Yüzbaşı Bülent Angın Bulvarı 14A, Seyhan	3531906	3701657		9
+Odtü Bilim Ve Teknoloji Müzesi	Üniversiteler Mah, Çankaya	3277126	3990168	21	9
+Mkek Sanayi Ve Teknoloji Muzesi	MKEK Genel Müdürlüğü yerleskesi Tandoğan Ankara. Türkiye, Yenimahalle	3283806	3993964	21	9
+Ankara Üniversitesi Oyuncak Müzesi	Yenimahalle	3282497	3993721	21	4
+Anadolu Müzik Kültürleri Derneği	İnkılap Sk. No:4 D:9, Çankaya	3285568	3992278		9
+Ayla Karacan Müzik Merkezi	Çırçır Caddesi 17, Kartal	2918524	4088943	33	9
+Müşerref-Muzaffer Samda Ortaokulu	Kasım Efendi Cd. No:266, İnegöl	2951877	4006603	10	9
+Nefes Müzik Eğitim Merkezi	Yıldız Cd. No: 39, Gebze	2942833	4079505	10	9
+Kazım Karabekir Paşa Müzesi	Kazım Karabekirpaşa Sok. No:4, Kadıköy	2907863	4096830	21	9
+Beykoz Cam Ve Billur Müzesi	Mehmet Yavuz Caddesi 115, Beykoz	2910235	4113888	21	9
+Şile Belediyesi Müzik Okulu	Çavuş Örme, Coşkun Sokak 2D, Güngören	2961064	4116773	10	9
+Egitimci Nuray Yesil Muzesi	Soğuksu Caddesi Büyük Kaplıca Karşısı Şehit Anıt Ağacı Yanı, Kızılcahamam	3263946	4046960	21	9
+Powerbass Oto MÜZİK Merkezİ	Kütükçü Alibey Caddesi 15C, Keçiören	3286068	3996825		9
+Ahenk Muzik ve Sanat Merkezi	Alparslan Türkeş Caddesi 21, Osmaniye	3624171	3706919	33	9

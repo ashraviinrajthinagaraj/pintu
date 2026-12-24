@@ -1,0 +1,401 @@
+#3_53_80 3_55_75 3_65_79 3_55_79 3_58_81 3_52_80 3_54_81 3_52_76 3_57_80 3_58_75 3_59_81 3_79_82 3_54_76 3_73_79 3_76_81 3_55_82 3_66_79 3_87_75 3_79_79 3_72_82 3_61_73 3_80_75 3_75_81 3_82_79 3_76_76 3_69_79 3_69_73 3_56_75 3_70_77 3_53_78 3_59_78 3_58_77 3_78_77 3_81_77 3_64_79 3_73_75 3_58_82 3_68_76 3_53_77 3_53_76 3_74_74 3_55_76 3_73_82 3_61_74 3_60_78 3_54_83 3_70_73 3_59_80 3_80_74 3_53_83 3_57_82 3_56_77 3_54_82 3_71_81 3_58_73 3_56_74 3_79_76 3_84_74 3_72_74 3_77_74 3_79_74 3_57_77 3_75_74 3_71_74 3_67_78 3_61_76 3_71_83 3_80_77 3_76_73 3_79_78 3_83_82 3_85_80 3_74_79 3_62_79 3_78_82 3_58_80 3_81_82 3_65_77 3_51_80 3_53_79 3_68_75 3_75_79 3_56_82 3_78_75 3_67_82 3_81_74 3_82_75 3_55_80 3_88_75 3_54_80 3_52_79 3_55_81 3_52_81 3_53_81 3_87_77 3_80_73 3_75_75 3_69_82 3_74_76 3_78_80 3_63_82 3_80_81 3_66_74 3_79_81 3_53_82 3_77_82 3_61_81 3_69_75 3_56_73 3_54_74 3_55_73 3_57_73 3_67_72 3_59_72 3_59_73 3_68_73 3_70_74 3_57_81 3_58_72 3_59_74 3_59_79 3_60_72 3_54_79 3_74_78 3_73_73 3_62_73 3_61_79 3_55_78 3_65_80 3_61_77 3_70_76 3_69_77 3_61_75 3_66_78 3_60_79 3_86_76 3_56_76 3_69_81 3_54_77 3_63_73 3_64_73 3_65_72 3_64_72 3_79_80 3_65_73 3_66_73 3_66_72 3_60_81 3_68_72 3_75_82 3_88_79 3_84_76 3_80_80 3_84_75 3_86_81 3_65_75 3_82_74 3_64_83 3_89_74 3_64_75 3_72_73 3_58_78 3_56_80 3_71_77 3_62_76 3_65_82 3_54_75 3_68_78 3_62_81 3_55_77 3_54_73 3_63_78 3_63_81 3_71_73 3_71_72 3_83_77 3_74_82 3_71_78 3_67_79 3_73_80 3_57_75 3_62_82 3_60_76 3_54_78 3_78_73 3_70_78 3_66_80 3_55_74 3_74_73 3_71_80 3_67_74 3_84_77 3_59_76 3_83_81 3_72_72 3_74_81 3_57_76 3_58_74 3_57_78 3_70_79 3_73_74 3_58_76 3_56_78 3_77_73 3_63_75 3_56_79 3_57_79 3_57_74 3_58_79 3_76_75 3_70_84 3_86_77 3_68_82 3_67_77 3_65_76 3_55_83 3_74_77 3_56_83 3_63_79 3_65_81 3_68_83 3_61_80 3_82_76 3_73_78 3_59_75 3_60_75 3_60_80 3_60_74 3_62_75 3_63_74 3_64_74 3_65_74 3_85_82 3_59_77 3_62_77 3_61_78 3_62_78 3_63_77 3_63_76 3_64_76 3_60_77 3_65_78 3_64_78 3_64_77 3_68_74 3_69_74 3_66_75 3_67_75 3_66_76 3_67_76 3_69_76 3_68_77 3_71_79 3_70_75 3_71_76 3_69_78 3_68_79 3_65_83 3_82_82 3_67_81 3_76_80 3_78_79 3_59_82 3_62_80 3_63_80 3_64_80 3_86_78 3_64_81 3_70_81 3_68_80 3_66_81 3_68_81 3_69_80 3_60_82 3_61_82 3_83_75 3_64_82 3_66_82 3_70_82 3_70_80 3_72_71 3_73_72 3_71_75 3_72_78 3_72_80 3_72_76 3_72_77 3_72_75 3_72_81 3_73_81 3_72_83 3_74_75 3_73_76 3_74_80 3_75_73 3_76_74 3_75_77 3_76_78 3_77_76 3_75_76 3_77_78 3_77_77 3_77_75 3_78_76 3_78_74 3_79_75 3_78_78 3_79_77 3_81_75 3_75_80 3_67_83 3_66_83 3_69_83 3_70_83 3_80_76 3_80_78 3_81_79 3_82_77 3_81_76 3_77_80 3_77_81 3_78_81 3_80_82 3_81_80 3_81_81 3_82_80 3_83_74 3_83_76 3_83_78 3_82_78 3_83_79 3_85_75 3_85_74 3_83_80 3_84_80 3_85_79 3_85_78 3_84_78 3_85_77 3_87_78 3_86_79 3_86_80 3_87_80 3_87_79 3_85_76 3_82_81 3_84_81 3_83_83 3_85_81 3_88_76 3_88_74 3_84_82 3_86_82 3_87_81
+Ayşe Ana	Yeni Eczane Yanı, Bakırcılar Sk, Keşan	2663132	4085374	33	9
+Anadolu Sofrası	Aşık Seyrani Cd. 18/1, Develi	3549232	3838979	1	9
+Anafartalar A101	Avni Gemicioğlu Caddesi 21, Şehzadeler	2743202	3861759	33	9
+Anadolu Evleri	Köroğlu Sk. NO:6, Şahinbey	3738549	3706353	4	9
+Hotel Anatolia	Zübeyde Hanım Cd. No 1, Osmangazi	2902267	4020253	4	9
+Bakış Anaokulu	247. Sk. No: 4, Nilüfer	2894646	4021970	10	4
+Doğafen Anaokulu	Talatpaşa Cd No:45, Bahçelievler	2886505	4100480	10	9
+Bika Anaokulu	Villa No:H, Mustafa Kemal Blv. No:53/O D:122, Büyükçekmece	2854008	4099325	10	9
+İpekböceği Anaokulu	Sarı Musa Sokak 33, Fatih	2894342	4101276	10	9
+Anatolia Tattoo	Kırtasiyeci Sk. no:42, Kadıköy	2902839	4099013		9
+Sirinevler Anaokulu	Şirinevler Mah, Burdur	3029805	3773330	10	9
+Anamas Otel	Bademli Mah. Bademli Cad. No:86 (S.Ü. Beyşehir Ali Akkanat Kampüsü	3170396	3765371	4	9
+Selçuklu Anaokulu	Ahmet Kabaklı Caddesi 25, Selçuklu	3250630	3792014	10	9
+Altin Anahtar	Mustafa Kemal Atatürk Cd No:81, Tepebaşı	3051098	3977543		9
+Karcı Anaokulu	84028. Sk. No:1, Çukurova	3526278	3703345	10	4
+Anatolian Houses	Cevizler Sk, Nevşehir	3483236	3864212	4	9
+Anadolu Koleji	Ülkü Sokak 9, Melikgazi	3549469	3870938	10	9
+Toros Anaokulu	78070. Sk. no:2, Çukurova	3530620	3703616	10	4
+Günebakan Anaokulu	316. Cadde 3/1, Çankaya	3288433	3988489	10	9
+Anadolubank Ataşehir	Ataşehir	2910140	4098803		4
+Anadolubank Headquarters	Toya Sokağı No:3, Ümraniye	2911412	4102599	12	9
+MACFit Anadoluhisarı	Atatürk Cd. Migros AVM, Beykoz	2907930	4108112	24	9
+Aybebe Anaokulu	Cahit Zarifoğlu Cd. 14 / 1 D:2, Sultanbeyli	2927935	4093029	10	9
+Türkkonut Anaokulu	131. Sokak 10, Etimesgut	3263234	3999658	10	9
+Safran Anahtar	Sadri Artunç Cd. Kaya İş Merkezi, Safranbolu	3268279	4125014		9
+Ustuncizgim Anaokulu	Devlet sahıl yolu altı, Akçaabat	3962500	4100751	10	9
+Erdogdu Anaokulu	Meydancık Sokak 2, Ortahisar	3971101	4099883	10	9
+Gedikkaya Anaokulu	Şht. İsa Yüksek Sk. No:28, Giresun	3842109	4091188	10	9
+Atatürk Anadolu Lisesi	Nusratiye Mah., Çiftçiler Cd. Muhit Yolu Üzeri, Toroslar	3462866	3681047	10	9
+Anadolu Emlak Çanakkale	Çimenlik Sk. No:21 D:1, Çanakkale	2640057	4014780		9
+Ayvalık Anadolu Lisesi	Vatan Caddesi 5, Ayvalık	2671474	3933504	10	9
+Hatice Erkurt Anaokulu	Şht. Hakan Girgin Sk. No:10, Edirne	2656154	4166878	10	9
+Akdeniz Anadolu Lisesi	Toros Mh., 819.sok. No1, Konyaaltı	3064524	3688123	10	9
+Özel Gülveren Anaokulu	3717. Sk. No:35, Kepez	3064420	3690362	10	4
+Anadolu Şehitler Müzesi	Fabrikalar, Eski Dokuma Fabrikası, Namık Kemal Bl, Kepez	3067537	3691226	21	9
+Çağlayan Anadolu Lisesi	Tevfik Fikret Caddesi 22, Kepez	3068122	3691423	10	9
+Kemer Anadolu Lisesi	Şht. Er Mehmet Urhan Cd, Kemer	3053056	3658260	10	9
+Anamur Dilek Apart	İnönü caddesi No:43, Anamur	3287045	3607298	4	9
+Beyaz Balon Anaokulu	Yalı Blv. No:338, Karşıyaka	2711410	3845134	10	9
+Şirin Köşk Anaokulu	117. Sokak 12, Buca	2717185	3838825	10	9
+Mavi Dünya Anaokulu	63. Sk. No:60, Buca	2718298	3837994	10	4
+Uranüs Montessori Anaokulu	2081. Sokak 7, Buca	2727223	3834151	10	9
+Bilgiç Çocuk Anaokulu	8200/1. Sk, Aosb No:9 D:1, Çiğli	2705197	3849374	10	9
+Kaplan Yuvası Anaokulu	101/3. Sk. Profesörler Sitesi Evka3 No:28, Bornova	2723906	3846768	10	9
+Mimar Sinan Anaokulu	Ünal Özgödek Blv. No 1, Efeler	2781421	3785794	10	9
+Anadolu Mantı Evi	Hazeranlar Sk. No:57/A, Amasya	3582748	4065175	3	9
+Saruhanlı Anadolu Lisesi	Namık Kemal Cd. No:2, Saruhanlı	2756217	3873294	10	9
+Atca Anadolu Lisesi	92. Sokak, Sultanhisar	2821171	3789397	10	9
+Anadolubank Karabağlar Şubesi	Yeşillik Cd. No:379, Karabağlar	2713518	3837609	12	9
+Şahinler Anadolu Lisesi	Rüzgar Sk. No:15, Nilüfer	2882158	4021471	10	9
+Özel Flora Anaokulu	Asmalı Sakız Sk. No:26, Bakırköy	2887938	4097619	10	9
+Usta Eller Anaokulu	Sıla Cd. no:7/D, Nilüfer	2890178	4022988	10	9
+Bursa Anadolu Lisesi	Zübeyde Hanım Caddesi 34, Osmangazi	2901837	4021002	10	9
+Hayme Ana Anaokulu	Denizciler Cd. No: 193, Derince	2982129	4075695	10	9
+Anatolium Alışveriş Merkezi	İstanbul Cd. No:487, Osmangazi	2905416	4026770	19	9
+Tekirdağ Anadolu Lisesi	Şht. Rüştü Ökeler Cd. No:12, Süleymanpaşa	2754765	4098041	10	9
+Çamlıca Anadolu Lisesi	Ata Cd, Nilüfer	2897432	4019776	10	9
+Anadolu Şark Restaurant	Enverpaşa Cd No:1/A, Esenyurt	2867340	4105548	1	9
+Bahçelievler Anadolu Lisesi	12. Sk. No.3 K, Çankaya	3282214	3991992	10	4
+Yedikule Anadolu Lisesi	Eğridut Sk. No:18, Fatih	2892511	4099752	10	9
+Cağaloğlu Anadolu Lisesi	Cağaloğlu Yokuşu 13, Fatih	2897322	4100920	10	9
+Istanbul Anatolian Cuisine	Cami Sk. No:7, Fatih	2897225	4100333	1	9
+Olive Anatolian Restaurant	Ebussuud Cd. No:12, Fatih	2897759	4101230	1	9
+Beyoğlu Anadolu Lisesi	Tomtom İstiklal Caddesi, Nur-u Ziya Sok. No:2, Beyoğlu	2897628	4103169	10	9
+Geleceğe Adım Anaokulu	Gencay Sk. No:4, Üsküdar	2904666	4101068	10	9
+Sisli Anadolu Lisesi	Paşa Mahallesi, Avukat Cd. No:108, Şişli	2897562	4105533	10	9
+Kurtuluş Anadolu Lisesi	Bozkurt Cd. No:128, Şişli	2898094	4104972	10	9
+Gop Okulları Anaokulu	Yeşil Zümrüt Sk. No:35, Gaziosmanpaşa	2891428	4105324	10	9
+Plevne Anadolu Lisesi	Havuzbaşı Eczanesi, Halitpaşa Caddesi 30, Gaziosmanpaşa	2891576	4105409	10	9
+Beşiktaş Anadolu Lisesi	Çırağan Cd. No:30, Beşiktaş	2901280	4104299	10	9
+Sadabad Anadolu Lisesi	Telsizler, Balkon Sk. No:4, Kağıthane	2899863	4107837	10	9
+Nese Erberk Anaokulu	Kabine Sk. No :33, Meram	3244338	3787594	10	9
+Etiler Anadolu Lisesi	Nisbetiye Cd No:56, Beşiktaş	2902847	4107690	10	9
+Istinye Anadolu Lisesi	No:, Çağdaş Sk. No:3, Sarıyer	2903238	4112488	10	9
+Anadolubank Denizli Şubesi	İzmir Blv. No:51/B, Merkezefendi	2908932	3778706	12	9
+Fatih Anadolu Lisesi	Işıyan Sk. No:27, Odunpazarı	3050942	3974871	10	9
+Cemal Ererdi Anaokulu	batıkent bağ sokak, Tepebaşı	3044389	3979167	10	9
+Kilicoglu Anadolu Lisesi	Yenikent Küme evleri No:38, Odunpazarı	3052294	3975204	10	9
+Seçil Akkurt Anaokulu	Tuğba Sk. No:32, Odunpazarı	3057834	3974680	10	9
+Özel Gürçağ Anaokulu	3072. Sokak 43, Çankaya	3265960	3986870	10	9
+Mutlu Çocuk Anaokulu	Ayşe Çavuş Caddesi, Kavisli Sk. No:31/A, Kadıköy	2908672	4096553	10	9
+Anadolu Göl Restaurant	29 Ekim Cd. No:2, Sincan	3239694	3979472	1	9
+Anıttepe Anadolu Lisesi	Gençlik Caddesi 7, Çankaya	3284245	3991936	10	9
+Ankara Anadolu Lisesi	657. Sk. No:1, Altındağ	3285361	3995713	10	4
+Yapıkredi Anafartalar Şubesi	Anafartalar Cad, Altındağ	3285905	3994048		9
+Özel Gülbahçe Anaokulu	Derya Cd. No:20, Yıldırım	2909120	4021070	10	9
+Bursa Anadolu Sofrası	Yunus Emre Blv No:2, Yıldırım	2908909	4020855	3	9
+Tuzla Anadolu Lisesi	İstasyon Cd. No:67, Tuzla	2930721	4082037	10	9
+Zeruj Mall Anatolia	Dünya Sk. No:11, Pendik	2923231	4088174	19	9
+Anatolia Hayvan Hastanesi	Nurettin Ali Berkol Sokağı No:43, Kadıköy	2907840	4096455	33	9
+Titanic Anadolu Gebze	2255. Sk. No:3, Darıca	2935332	4081699	4	4
+Anabilim Eğitim Kurumları	Çakmak Mahallesi Şenol Güneş Bulv. İkbal Cad, Kahraman Sk. No:1, Ümraniye	2912149	4100138	10	9
+Kurtköy Vefa Anaokulu	G Blok 8/3, Akasyali Sokaǧi, Pendik	2928266	4092294	10	9
+Alesta Anadolu Feneri	Cami Çıkmazı 13/1, Beykoz	2915284	4121689	1	9
+Çakırlar Bilgi Anaokulu	2178. Sk, Yenimahalle	3270257	3999306	10	4
+Kirmizi Çilek Anaokulu	Yedigün Sk. NO:6, Keçiören	3284417	3997221	10	9
+Aktepe Anadolu Lisesi	969. Cd. NO.65, Keçiören	3288504	4000092	10	4
+Akşemseddin Anadolu Lisesi	85065. Sk. No:1, Şahinbey	3732700	3703593	10	4
+Osmaniye Anadolu Lisesi	Osmaniye Anadolu Lisesi	3622538	3705386	10	9
+Gaziantep Anadolu Lisesi	Adnan İnanıcı Caddesi 13F, Şehitkamil	3734793	3708863	10	9
+Akkent Anadolu Lisesi	134027 nolu Sokak No3, Şahinbey	3737026	3701222	10	9
+Silvan Anadolu Lisesi	1126. Sk. No:8, Silvan	4103726	3813363	10	4
+Mustafa Kemal Anadolu Lisesi	623. Sk, Konyaaltı	3065325	3687658	10	4
+Özel Minik Nergizler Anaokulu	Mustafa Kemal Blv. No:188 48300, Fethiye	2912416	3664854	10	9
+Anatolian Grill Steak Restaurant	Curry Palace Indian Cuisine Çalış Beach, 1054. Sokak 38/a, Fethiye	2910868	3666204	1	9
+Anadolu Park Wedding & Event	"Serik Cad, Aksu Çıkışı"	3083531	3694755	1	9
+Salim Yılmaz Anadolu Lisesi	4203 Sok, Akdeniz	3462018	3679079	10	9
+Hacı Sabancı Anadolu Lisesi	Gazi Mustafa Kemal Blv, Yenişehir	3457799	3677768	10	9
+Hacı Sabancı Anadolu Lisesi	No:, Abdullahağa Cd. No:14, Üsküdar	2904182	4104169	10	9
+Övgü Terzibaşıoğlu Anadolu Lisesi	173/4. Sk. No:39, 35150, Karabağlar	2709583	3839584	10	4
+Adnan Menderes Anadolu Lisesi	Hürriyet Blv. No:17, 09020, Efeler	2782925	3784512	10	9
+Adnan Menderes Anadolu Lisesi	Ferit Selimpaşa Caddesi 68, Bahçelievler	2886159	4100316	10	9
+Özel Çocuk Durağı Anaokulu	174. Sk. No:26, Bornova	2721184	3846215	10	4
+İzmir Bahçeşehir Koleji Anaokulu	Kazımdirik Mahallesi 364 Sok. No:21 D:21/A, 364/1. Sk. No:1, Bornova	2720108	3844492	10	9
+Bodrum Uğur Anadolu Lisesi	Külcü Sk. No:14 A D:B, Bodrum	2743197	3703843	10	9
+Akhisar Çağlak Anadolu Lisesi	21. Orhan İlker Caddesi, Akhisar	2783477	3892657	10	9
+Soma Linyit Anadolu Lisesi	Ahmet Akşin Cd. No:28, Soma	2762790	3920317	10	9
+Rahmi Kula Anadolu Lisesi	Balıkesir Edremit Yolu üzeri, Karesi	2784484	3965810	10	9
+Ozel Kutup Isiklari Anaokulu	214. Sk. No: 09, Nilüfer	2892990	4021979	10	4
+Suleyman Celebi Anadolu Lisesi	2. Ahmet Sk. No:12, Osmangazi	2905853	4018110	10	9
+Nalan Kaynak Anadolu Lisesi	2018. Sk. No:1, Merkezefendi	2902155	3780468	10	4
+Kazım Kaynak Anadolu Lisesi	Fatih Cd. No:17, Merkezefendi	2907448	3778016	10	9
+Lutfi Ege Anadolu Lisesi	509. Sk. No:2, Merkezefendi	2901498	3778596	10	4
+Mehmet Baydar Anadolu Lisesi	Naim Süleymanoğlu Sok. No:37, Avcılar	2871032	4098045	10	9
+Büyükçekmece Atatürk Anadolu Lisesi	Şehremini Sk. No:4, Büyükçekmece	2858475	4102000	10	9
+Akdkids Anaokulu Beylikdüzü Temsilciliği	Çankaya Caddesi 3, Beylikdüzü	2863237	4101344	10	9
+Düş Bilginleri Beylikdüzü Anaokulu	Cumhuriyet Mah. Onur Sok. 12/3 Demir Romance Sitesi Safir Blok, Beylikdüzü	2863595	4101291	10	9
+Küçükçekmece Sınav Anadolu Lisesi	Karanfil Sk. No:1, Küçükçekmece	2877480	4099600	10	9
+Cemile Yeşil Anadolu Lisesi	Bulutlu Sk, Çorlu	2782151	4114193	10	9
+29 Ekim Cumhuriyet Anaokulu	Salih Omurtak Cd. No:74, Çorlu	2779297	4116204	10	9
+Ertugrul Gazi Anadolu Lisesi	Kanuni Cd. No:9, Yıldırım	2911476	4017414	10	9
+Pakize Narin Anadolu Lisesi	Mimar Sinan Cd, Çerkezköy	2800589	4129706	10	9
+Nurettin Topçu Anadolu Lisesi	2196. Sk. No:3, Bağcılar	2885628	4106862	10	4
+Fatih Gelenbevi Anadolu Lisesi	33, Yesarizade Cd, Fatih	2895324	4102189	10	9
+Özel Acıbadem Anadolu Lisesi	Itırlı Sk. No:1, Kadıköy	2904303	4100199	10	9
+Muutto Anatolian Tapas Bar	Meclis-i Mebusan Cd. No:8, Beyoğlu	2898561	4102698	1	9
+Camlıca Cocuk Akademisi Anaokulu	Evliya Çelebi Sk. No:1, Üsküdar	2905411	4103284	10	9
+Istanbul Atatürk Anadolu Lisesi	Taksim Kuyu Sk. No:9, Beyoğlu	2898341	4103502	10	9
+Adile Mermerci Anadolu Lisesi	56. Sk. No:2, Zeytinburnu	2889819	4099089	10	4
+Dilnihat Ozyegin Anadolu Lisesi	Hasbahçe Sk. No:1, Beyoğlu	2895795	4103798	10	9
+Mehmet Pisak Anadolu Lisesi	Poyraz 1 Sokağı No:29, Şişli	2897243	4105477	10	9
+Bayrampasa Tuna Anadolu Lisesi	Tuna Cd. No:1, Bayrampaşa	2891093	4104372	10	9
+Rami Ataturk Anadolu Lisesi	Reşadiye Cd. No:17, Eyüpsultan	2891650	4105232	10	9
+Nuri Pakdil Anadolu Lisesi	1411. Sk. No:47, Sultangazi	2889304	4110312	10	4
+Ahmet Buhan Anadolu Lisesi	Işıklı Sk. No:15, Kağıthane	2897479	4107100	10	9
+Sakıp Sabancı Anadolu Lisesi	Yıldız Cd. No:73, Beşiktaş	2900810	4105038	10	9
+Beşiktaş Atatürk Anadolu Lisesi	No:, Serencebey Ykş. No:57, Beşiktaş	2901043	4104761	10	9
+Kandilli Kiz Anadolu Lisesi	Liseli Sk. 1/A, Üsküdar	2905734	4107126	10	9
+Selçuklu Cumhuriyet Anadolu Lisesi	Seyhsamil Mah, Selçuklu	3250180	3794093	10	9
+Avukat Mail Buyukerman Anaokulu	Sağın Sk. No:32, Tepebaşı	3051080	3977907	10	9
+Salih Zeki Anadolu Lisesi	Okçular Sk. No:3, Odunpazarı	3051269	3974815	10	9
+H. Ahmet Kanatlı Anadolu Lisesi	Basın Şehitleri Cd, Odunpazarı	3048377	3976930	10	9
+Eskisehir Oz Anadolu Hastanesi	Kıbrıs Şehitleri Cd. No: 55, Odunpazarı	3051386	3976738	5	9
+Özel Kütahya Anadolu Hastanesi	Fatih Sultan Mehmet Bulvarı 9, Kütahya	2999310	3941644	5	9
+Özel Anasultan Özel Eğitim	Dumlupınar Bulvarı 5, Kütahya	3002607	3940892	10	9
+Hasan Adalı Anadolu Lisesi	85143. Sokak, Çukurova	3525005	3704863	10	9
+Hazım Kulak Anadolu Lisesi	2411. Sk, Aksaray	3401392	3837032	10	4
+Mavi Çocuk Utku Anaokulu	612. Sk. No:35, Yüreğir	3534201	3697563	10	4
+Enver Kurttepeli Anadolu Lisesi	Mustafa Kemal Paşa Blv, Yüreğir	3535902	3700866	10	9
+Ahmet Kurttepeli Anadolu Lisesi	Belediye Evleri Mh Hilmi Kürklü Cad, 84062. Sk. Kürklü Blv No:1, Çukurova	3526675	3703447	10	9
+İşsever Kids Anaokulu ve Kreş	İller bankası kavşağı, Adnan Kahveci Blv. no:13, Çukurova	3531240	3703241	10	9
+Çukurambar Ak Dil Anaokulu	1425. Cadde 21A, Çankaya	3280924	3990194	10	9
+Musa Erdem Anadolu Lisesi	Cevizlidere Cd, Çankaya	3281842	3987489	10	9
+Özel Varlık Anadolu Lisesi	Ayrancı Mahallesi Reşat Nuri Caddesi Nu.:108, Reşat Nuri Cd No:106, Çankaya	3284583	3988967	10	9
+Anatolia Tup Bebek Merkezi	Cinnah Cd. No:54, Çankaya	3285636	3989299		9
+Anadolu Ajansı Genel Mudurluk	Gazi Mustafa Kemal Bulvarı 128, Çankaya	3284101	3993355		9
+Bahçelievler Deneme Anadolu Lisesi	Taşkent Cd. 76. Sokak No:3, Çankaya	3282998	3992400	10	9
+Kaşgarlı Mahmud Anadolu Lisesi	Yunusemre 2. Yağcı Sokak, İnciler Caddesi 4/1, Yıldırım	2910222	4020766	10	9
+Ulubatli Hasan Anadolu Lisesi	Söğütdibi Sokak 62, Yıldırım	2911717	4018198	10	9
+Anastasia Meziki Butik Otel	Malul Gazi Cd. No:24, Adalar	2913415	4087077	4	9
+Anadolu Yakası Zabıta Müdürlüğü	Devrek Caddesi 6, Kartal	2918328	4091257		9
+Pendik Fatih Anadolu Lisesi	Barış Sokağı No:19, Pendik	2924174	4088477	10	9
+Oruç Reis Anadolu Lisesi	Engin Sk. No:10, Körfez	2978150	4075293	10	9
+Gebze Anibal Anadolu Lisesi	1837. Sokak 6, Gebze	2943450	4078050	10	9
+Özel Bilgin Anadolu Lisesi	Işıklar Cd. No:9, Ataşehir	2911373	4098395	10	9
+Atilla Uras Anadolu Lisesi	Eser Sk. No:3 D:1, Maltepe	2913496	4094131	10	9
+Özel Beyhan Gülücük Anaokulu	Gün Sokak 20, Beykoz	2908021	4109768	10	9
+Anadolu Sigorta Genel Mudurluk	Çam Pınarı Sok. No:6, Beykoz	2909581	4108974		9
+HKC Çocuk Koleji Anaokulu	Yurtyapan Sk. No:22, Darıca	2935260	4078647	10	9
+Kartal Anatolian High School	Karabük Cd. No:10, Kartal	2916872	4091459	10	9
+Anatolium Marmara Alisveris Merkezi	Soğanlik D-100 Kuzey Yanyol No:72, Kartal	2917581	4091824	19	9
+Habire Yahşi Anadolu Lisesi	Sütçü Yolu Cd. No 68, Ataşehir	2909570	4098624	10	9
+Eryaman Sınav Anadolu Lisesi	1414. Cd. NO:10/D, Etimesgut	3265638	3996761	10	4
+Bekir Gokdağ Anadolu Lisesi	Selçuklu Cd. No:6, Keçiören	3285833	3996962	10	9
+Anadolu Hotels Esenboga Thermal	Büğdüz Mahallesi Büğdüz Küme Evleri No: 273-1, Büğdüz Küme Evleri No:, Akyurt	3302224	4011357	4	9
+Cahit Elginkan Anadolu Lisesi	Cem Aydın İlkin Sok. D100 Karayolu Üzeri No:1, İzmit	2989287	4076352	10	9
+Özel Ölçün Anadolu Lisesi	Sait Faik Sk. No: 21, Adapazarı	3040111	4077383	10	9
+Kastamonu Anatolia Özel Hastanesi	Hakkı İnan Cd. 36-1, Kastamonu	3376963	4136635	5	9
+Bülent Çavuşoğlu Anadolu Lisesi	Şht. Rıfat Sezgin Sk. No:7, Terme	3696479	4120568	10	9
+Şanlıurfa Neş’e Erberk Anaokulu	karaköprü, Haliliye	3880293	3722448	10	9
+Bulancak Bahçelievler Anadolu Lisesi	Latife Hanım Caddesi 108, Bulancak	3821081	4093679	10	9
+Affan Kitapçıoğlu Anadolu Lisesi	Affan Kitapçıoğlu Cd, Ortahisar	3971673	4099781	10	9
+Tevfik Serdar Anadolu Lisesi	Kayalık Türbe Sk. No:1, Ortahisar	3971010	4100191	10	9
+Anafartalar Kapalı Olimpik Yüzme Havuzu	Özgürlük Caddesi, 24 Kasım Sk. No:24, Çanakkale	2641130	4016238	24	9
+Yapı Kredi - Çanakkale Anafartalar Şubesi	İsmetpaşa Mahallesi Atatürk Caddesi No:66/A Çanakkale	2640771	4014557	12	9
+Melsa Anadolu Saglık Meslek Lisesi	Çatalarık, Fethiye	2916491	3667049	10	9
+Dr. Ilhami Tankut Anadolu Lisesi	256. Sk, Konyaaltı	3060075	3685860	10	4
+Türkiye İş Bankası Anafartalar Caddesi Antalya	Güllük Cd. No:78A, Muratpaşa	3069388	3689288	12	9
+Dim Çayı Anadolu Köyü Restaurant	Dimçayı Bölgesi, Alanya	3210303	3654239	1	9
+Çocukça Bir Akıl Butik Anaokulu	narlı mahallesi cem sokan no 2 A, Narlıdere	2700395	3839672	10	9
+Selma Yiğitalp Anadolu Lisesi Güzelyalı	Selma Yiğitalp Anadolu Lisesi, 55. Sokak 36, Konak	2708527	3839521	11	9
+Urla Hakan Ceken Anadolu Lisesi	3016. Sk. No:35 No:35, Urla	2682029	3835177	10	4
+Büyük Anadolu Didim Resort Otel	Kıray Caddesi 22, Didim	2721927	3739276	4	9
+Ozel Bati Anadolu Central Hospital	Smyrna Meydanı, Zeki Yavaş Sk. No: 2 D:2, Bayraklı	2716685	3846084	5	9
+Avrupa Çocuk Akademi Atakent Anaokulu	6783. Sk. NO:43, Çiğli	2707897	3848993	10	4
+Emlakbank Süleyman Demirel Anadolu Lisesi	2040/4. Sk. No:11, Karşıyaka	2707254	3847458	10	4
+Halide Edip Adıvar Anadolu Lisesi	Selvilik Cd. No:87, Üsküdar	2902301	4102791	10	9
+Bornova Cem Bakioglu Anadolu Lisesi	126. Sokak 3, Bornova	2724790	3846600	10	9
+Suleyman Demirel Anatolian High School	Zeybek 4. Cd. No:4, Efeler	2781401	3784318	10	9
+Emel Mustafa Uşaklı Anadolu Lisesi	Naim Süleymanoğlu Cd. No:35, Efeler	2782020	3785561	10	9
+Yatağan Anadolu Sağlık Meslek Lisesi	128. Sk. No.57, Yatağan	2815474	3734603	10	4
+Sami Evkuran Anadolu Lisesi Kantini	Sami evkuran anadolu lisesi, Mudanya	2888070	4037516	10	9
+Tofaş Bursa Anadolu Arabaları Müzesi	Kapıcı Cd, Yıldırım	2907102	4017657	21	9
+Öztimurlar Mesleki ve Teknik Anadolu Lisesi	Hasan Öztimur Cd. No:1, Osmangazi	2896508	4025265	10	9
+Nilufer Belediyesi Baris Anadolu Lisesi	Gümüşdere Sk. No:1, Nilüfer	2897195	4021343	10	9
+Özel Gönül Meyveleri Kreş ve Anaokulu	1. Ak Sk. No:10, Osmangazi	2897592	4024253	10	4
+Hilmi Ozcan Anatolian High School	Fikret Kaya Cd. No:3, Merkezefendi	2896908	3778529	10	9
+Bahçeşehir Koleji Bosphorus City Anaokulu	İstanbul Caddesi 54, Küçükçekmece	2875981	4105101	10	9
+Florya Tevfik Ercan Anadolu Lisesi	Altay Sokak No:2, Bakırköy	2879425	4097908	10	9
+Büyükşehir Hüseyin Yıldız Anadolu Lisesi	19 Mayıs Caddesi, Başak Sokağı, Beylikdüzü	2864641	4100651	10	9
+Özel Eğitim Adası İlkokulu & Anaokulu	Turgut Reis Cd. No:1, Silivri	2826645	4107367	10	9
+Silivri Anadolu Hastanesi Hemodiyaliz Merkezi	Mimar Sinan Cd. No:72, Silivri	2822474	4108231	6	9
+Hasan Sabriye Gumus Anadolu Lisesi	Sait Girgin Cd. No:23, Silivri	2825963	4108484	10	9
+Kapakli Anadolu Imam Hatip Lisesi	Akkale Caddesi No:8, Kapaklı	2796715	4131889		9
+Uskudar Anadolu Mesleki ve Teknik Lisesi	Selmani Pak Cd. No:65, Üsküdar	2902079	4102588	10	9
+Marmara Anadolu Imam Hatip Lisesi	Mahallesi, Şekerkaya Sk. No:13, Üsküdar	2907334	4101470	10	9
+Sa Va Anatolian Breakfast House	Bakraç Sk. No: 34 A D:B, Beyoğlu	2898354	4103208	1	9
+Sair Abay Konanbay Anadolu Lisesi	Sultangazi	2889897	4109879	10	4
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Nişantaşı Nuri Akın Anadolu Lisesi	Maçka Cd. No:8, Şişli	2899450	4104604	10	9
+Arnavutkoy Korkmaz Yigit Anadolu Lisesi	Bebek Arnavutköy Cd No:1, Beşiktaş	2904052	4106434	10	9
+Ozel Yeni Nesil 2000 Anaokulu	Hunca Cd. No:16, Sarıyer	2899730	4118004	10	9
+Analog Plak & Kahve Evi Denizli	Kınıklı Cd. No:5, 20160, Pamukkale	2909321	3774591	2	9
+Turk Egitim Vakfi Anadolu Lisesi	Mimar Sinan Cd, Pamukkale	2912451	3772987	10	9
+Etiler Mesleki ve Teknik Anadolu Lisesi	Akat Mh. Nispetiye Cd. No:33, Nispetiye Metro Durağı Yanı, Beşiktaş	2902310	4107742	10	9
+Fark Cocuk Akademisi Kres ve Anaokulu	Dalyan Sk. No:13, Meram	3243351	3787260	10	9
+Analog Plak & Kahve Evi Isparta	Adarlar Sitesi, 3102. Sk. No: 1-3 C, Isparta	3054630	3778595	2	9
+Vakıfbank İç Anadolu Bölge Müdürlüğü	Ankara Cd. No:232/1, Karatay	3252856	3792558	12	9
+Ismail Safa Ozler Anadolu Lisesi	81193. Sk. No:2, Çukurova	3528740	3705132	10	4
+Fatma Kemal Timuçin Anadolu Lisesi	Kiçiköy Mah., Atatürk Bulv. No:75/B, Dirmit 1. Sk. No:3, Talas	3556131	3868907	10	9
+Hacı Ömer Tarman Anadolu Lisesi	Hoşdere Caddesi 111y, Çankaya	3284743	3989188	10	9
+Garanti Bank Anafartalar Cad. Subesi	Hacı Bayram Mah, Anafartalar Cd No: 17, Altındağ	3285768	3994187	12	9
+Nuri Nihat Aslanoba Anadolu Lisesi	9. Yıldırım Sk	2914182	4018508	10	9
+Kaynarca Şevket Sabancı Anadolu Lisesi	Fevzi Çakmak Caddesi 36, Pendik	2926689	4087902	10	9
+Fatin Rüştü Zorlu Anadolu Lisesi	Lise Sk. No:14, Kartal	2921118	4090158	10	9
+Turgut Alp Anatolian High School	Okullar Bölgesi No18, İnegöl	2950609	4007021	10	9
+Kocatepe Mimar Kemal Anadolu Lisesi	Tunalı Hilmi Cd. No:2, Çankaya	3286200	3991502	10	9
+Kirimli Fazilet Olcay Anadolu Lisesi	Olimpiyat Cd. No:42, Pendik	2924485	4089872	10	9
+Şehit Öğretmen Nuriye Ak Anaokulu	Şerifali Cd. No:45, Ataşehir	2912329	4098369	10	9
+Ömer Çam Anadolu Din Lisesi	Yenişehir Mah. Cumhuriyet Bulvarı, Gökay Sk. No13, Pendik	2929604	4093206	10	9
+Haci Hatice Bayraktar Anadolu Lisesi	Uğurmumcu Mh Uğurmumcu Akşemsettin cad Akçay sok No: 2, Akşemsettin, Kartal	2921686	4093175	10	9
+Samandıra Mesleki ve Teknik Anadolu Lisesi	Müslüm Caddesi 2, Sancaktepe	2923262	4098855	10	9
+Mustafa Azmi Doğan Anadolu Lisesi	Yeşilay Cd. 24/A, Yenimahalle	3277314	3996619	10	9
+Muammer Dereli Anadolu Ogretmen Lisesi	İstanbul Karayolu No:61, İzmit	2989508	4076347	10	9
+Özel Düzce Oyna ve Öğren Anaokulu	Prestij Konutları, Site İçi No:29, Düzce	3117422	4086541	10	9
+Selim Nevzat Şahin Anadolu Lisesi	Şükrü Güçlü Blv. No3, Defne	3615340	3619053	10	9
+Kiziltepe Final Akademi Anadolu Lisesi	928. Sk. No: 12, Kızıltepe	4059315	3719352	10	4
+Giresun Mimar Sinan Anadolu Lisesi	158. Sk. No:23, Giresun	3832092	4091739	10	4
+Beşikdüzü IMKB Anadolu Öğretmen Lisesi	Metin Arpacık Caddesi, Beşikdüzü	3923914	4104958	10	9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Rize Anadolu Imam Hatip Lisesi	Atatürk Cd. No:586, Rize	4053606	4102439	10	9
+Pazar Anadolu Imam Hatip Lisesi	Hemşin Yolu, Pazar	4089682	4117480	10	9
+Alanya Kız Anadolu İmam Hatip Lisesi	Güller Pınarı Mh, Alanya	3201426	3655050	10	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Meryem Ana Közde Balık Yüzer Restoran	Balıkçılar Barınağı, R-2 Rıhtım, Akdeniz	3462502	3679100	1	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Tegmen Ali Rıza Akıncı Anadolu Lisesi	8114/1. Sokak 2, Çiğli	2707708	3849363	10	9
+Bodrum Kanuni Sultan Suleyman Anadolu Lisesi	Sarı Sk. No:3, Bodrum	2743338	3704040	10	9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+Hasan Ali Yucel Anatolian High School	Zübeyde Hanım Cd. 31/B, Osmangazi	2901708	4020989	10	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Selim Koçdemir Anadolu İmam Hatip Lisesi	Hürriyet Caddesi, Balkan sokak No:2, Osmangazi	2899094	4023165	10	9
+Goztepe Ihsan Kursunoglu Anatolian High School	Tanzimat Sk. No:55, Kadıköy	2906650	4097546	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Nizam Karasu Anadolu İmam Hatip Lisesi	Osmangazi	2906443	4022395	9	4
+Hüseyin Özdilek Mesleki ve Teknik Anadolu Lisesi	Beşevler Mahallesi Beşevler Cad, Cenk Sk. No:22, Nilüfer	2896828	4020845	10	9
+Ozel Ozgun Yetenekler Anaokulu ve Oyun Grubu	Tevfikbey Mahallesi, Süreyya Sokak Tevfik Bey Profesör Doktor M., Küçükçekmece	2879657	4100827	10	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Mimar Sinan Güzel Sanatlar Anadolu Lisesi	Turistik Çamlıca Cd. No:25, Üsküdar	2906746	4102371	10	9
+Hasbahçe Kız Anadolu İmam Hatip Lisesi	Dünür Sk. No:35, Kağıthane	2896830	4106855	10	9
+Eskişehir Odunpazarı Öğretmen Esra Akkaya Anaokulu	Necdet Yıldırım Sk. No:18, Odunpazarı	3051706	3974927	10	9
+Hacı Süleyman Çakır Kız Anadolu Lisesi	Süleyman Çakır Caddesi 1, Odunpazarı	3051962	3976957	10	9
+Toki Şehit Savaş Kubaş Anadolu Lisesi	Palandöken Sk. No:1, Odunpazarı	3052690	3974126	10	9
+Sarar Kiz Anadolu Imam Hatip Lisesi	Sarper Blv No:20, Odunpazarı	3053571	3977042	10	9
+Kütahya Necip Fazıl Kısakürek Anadolu Lisesi	Mevlana Cd. No:15, Kütahya	3000755	3941279	10	9
+Borsa İstanbul 24 Kasım Anadolu Lisesi	49028 Sokak No:2, Seyhan	3526870	3700392	10	9
+Ozel Canparem Anaokulu ve Etimesgut Anaokul Kres	1633. Sk, Etimesgut	3261168	3993624	10	4
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Cezeri Tuzla Mesleki ve Teknik Anadolu Lisesi	Şinasi Dural Cd. No:51, Tuzla	2930599	4083422	10	9
+Suadiye Haci Mustafa Tarman Anadolu Lisesi	Emin Ali Paşa Cd. No:35, Kadıköy	2908862	4096202	10	9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+20 AKD Kids Soyak Yenişehir Anaokulu	Karay Sk. No:9-11, Ümraniye	2911833	4100760	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+Fiat Kastamonu Gozde Otomotiv Ana Bayi	Miralay Halitbey Cd. No:75, Kastamonu	3377605	4141899	33	9
+Samsun Ilkadım Anadolu Guzel Sanatlar Lisesi	Hacı Murat Caddesi 3, İlkadım	3633794	4126981	10	9
+Giresun Kız Anadolu İmam Hatip Lisesi	Şht. Tuğgeneral Bahtiyar Aydın Cd. No: 54, Giresun	3833699	4091138	10	9
+Besikduzu Farabi Mesleki ve Teknik Anadolu Lisesi	Şehit Uzman Çavuş Harun Cihan Caddesi 2, Beşikdüzü	3923441	4105132	10	9
+Trabzon 15 Temmuz Sehitler Anadolu Lisesi	Köseoğlu Caddesi 1, Ortahisar	3971048	4099741	10	9
+Emre Ünsal Teknoloji Ürünleri Vodafone Ana Bayii	Demircioğlu Cd. 23/B, Çanakkale	2640668	4014743	33	9
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+TBMM 85. Yil Cok Programli Anadolu Lisesi	204. Sk. No: 8, Şehzadeler	2745793	3861924	10	4
+Esenyurt İhsan Nakipoğlu Anadolu İmam Hatip Lisesi	1880. Sokak 73, Esenyurt	2866020	4102285	10	9
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Hızır Reis Kız Anadolu İmam Hatip Lisesi	207. Sk. No:4, Bağcılar	2884123	4102535	10	4
+Şehit Demet Sezen Çok Programlı Anadolu Lisesi	Farabi Caddesi, Ziraat Sk. No:2, Arnavutköy	2871173	4119333	10	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Tenzile Erdogan Kiz Anadolu Imam Hatip Lisesi	Yalnız Selvi Caddesi/Asma Sokak No:8, Üsküdar	2906828	4106327	10	9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Emir Murat Ozdilek Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv. No:6, Afyonkarahisar	3055339	3875809	10	9
+Necmiye Mehmet Yazıcı Mesleki ve Teknik Anadolu Lisesi	Mahallesi, 5719. Sk. 18-1, Aksaray	3399084	3835973	10	9
+Uluslararası Pendik Kız Anadolu İmam Hatip lisesi	Yunus Cd. No:4, 34893, Pendik	2921907	4088201	10	9
+Faruk Nafiz Çamlıbel Anadolu İmam Hatip Lisesi	Orta Mahallesi, Sait Halim Paşa Cad No:5, Pendik	2924131	4089042	10	9
+Şehit Akın Sertçelik Anadolu İmam Hatip Lisesi	Mor Sumbul Sokagi No:4, Ataşehir	2910106	4099519	10	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Rosvita Timur İmrağ Anadolu-Teknik Ve Endüstri Meslek Lisesi	Nazenin Sokak 8/1, Büyükçekmece	2854077	4101464	10	9
+Mecidiyekoy Nazmi Arikan Fen Bilimleri Ortaokul ve Anadolu Lisesi	Çiçekli Bahar Sk. No:2, Şişli	2900328	4106908	10	9
+Cevdet Aynur Mayruk Kiz Anadolu Imam Hatip Lisesi	Gemlik	2916528	4042418	10	4
+Podocity İstanbul Anadolu Ayak Sağlığı ve Ayak Bakımı Merkezi	Narlı Sk. No:3A, Çekmeköy	2917286	4103228		9
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Podocity Ankara Ayak Sagligi Ayak Bakimi ve Yurume Analizi Merkezi	Gold'N State Business Center, 2673. Cd. No:38/43 Kat:9 No:43, Çankaya	3269486	3988521		9
+Anadolubank	Hürriyet Cd. No:5, Ödemiş	2797128	3822929	12	9
+Anadolu A.Ş.	Taşpazar Mahallesi E-90 Karayolu Caddesi Otel Ahsaray yanı, Aksaray	3400674	3836705		9
+Anafartalar Kampüsü	Cevatpaşa Mah, Çanakkale	2641299	4015496	11	9
+Atatürk Anaokulu	yunus emre caddesi, Mihalıççık	3149160	3987042	10	9
+Atatürk Anaokulu	yunus emre caddesi, Mihalıççık	3149402	3986325	10	9
+Anadolu Sigorta	Atatürk Cd. No:92, Konak	2713214	3842567		9
+Cumhuriyet Anaokulu	No:6, Sağlık Sk, Vakfıkebir	3927407	4104477	10	9
+Anadolu Hotel	Salkım Söğüt Sk. No:3, Fatih	2897757	4100983	4	9
+Anadolu Otel	10. Sk, Edremit	2702158	3959245	4	4
+Anadolu Sofrası	Atatürk Blv. No:129, Didim	2726552	3737444	1	9
+İlkadım Anaokulu	Kaplan Gazi Caddesi 4/a, Yıldırım	2909318	4018949	10	9
+İlkadım Anaokulu	Kaplan Gazi Caddesi 4/a, Yıldırım	2913685	4017696	10	9
+Ananas Cafe	Silifke Caddesi 38, Akdeniz	3462656	3679622	2	9
+Anatolia.shisha_bar	Evrenseki Mahallesi 21.Sokak B blok, Manavgat	3134103	3681124		9
+Denizkızı Anaokulu	Şht. Feridun Pözüt Cd. 27 A, Gaziemir	2713353	3831992	10	9
+Sevecen Anaokulu	678. Sk, Gaziemir	2713987	3831580	10	4
+Çikolatam Anaokulu	2179. Sk. No:55, Urla	2679020	3835188	10	4
+Güzelbahçe Anaokulu	Belediye 1 Cd no:16/2/1, Büyükçekmece	2860921	4099652	10	9
+Tadında Anadolu	Capitol, Üsküdar	2903957	4102066	1	9
+Tarsus Anaokulu	3365. Sk. No:2, Tarsus	3488240	3692661	10	4
+Ruzgargulu Anaokulu	502/4. Sk. No:8, Konak	2712260	3840219	10	4
+İlkiz Anaokulu	6783. Sk. No:43, Çiğli	2707901	3848993	10	4
+Anadolu Makina	Organize Sanayi Sitesi 7. Sokak No : 21, Nilüfer	2892952	4017362	33	9
+Turuncu Anaokulu	Yeni Mahalle Sokak 11, Altınordu	3585938	3936828	10	9
+Gülücük Anaokulu	1821. Sk. No:15, Karşıyaka	2709708	3846013	10	4
+Aliaga Anaokulu	Lozan Cd. 391 Sokak No:3, Aliağa	2696321	3880035	10	9
+Yaşambilim Anaokulu	4049/3. Sk. No:22, Bornova	2720854	3843248	10	4
+Toprak Anaokulu	İzmir Aliağa Yalı Mah 202 sok, Bornova	2720886	3847272	10	9
+Sakarya Anaokulu	5336. Sk. No:16, Yunusemre	2738815	3861917	10	4
+Anahtarcı Bülent	Pınarbaşı, Efeler	2784524	3785145		9
+Spil Anaokulu	237. Sk. 2-17, Şehzadeler	2746175	3861581	10	4
+Anadolu Oto	515. Sk. 90/A, Nazilli	2831550	3790339	33	4
+Analiz Kimya	847/1. Sk. No:4/B, Konak	2713027	3841663	33	4
+Anahtarcı Talha	1 Temmuz Cd. no:36/c, Bigadiç	2812993	3939440		9
+Minikoleji Anaokulu	Şht. Birol Koç Cd. No:133A, Altıeylül	2788826	3962290	10	9
+Gülbahçe Anaokulu	Dilşah Sk. No:4/1, Güngören	2887295	4103014	10	9
+Anam Mantı	Ebuziya Cd. 70 B, Bakırköy	2887535	4097492	1	9
+Anakucağı Anaokulu	Şeref Sk. No:11, Uşak	2940651	3866777	10	9
+Bilsoy Anaokulları	Demirci Caddesi 78, Nilüfer	2893751	4017680	10	9
+Anaç Otomotiv	12. Sk. No:30, Nilüfer	2894477	4020915	33	4
+Kircilar Anaokulu	Kestane Sk, Osmangazi	2907490	4021246	10	9
+Anadolu Optik	Kıbrıs Şehitleri Cd. No:35/B, Odunpazarı	3051796	3977008	33	9
+Anadolu Optik	Mevlana Blv. No:36/B, Körfez	2978233	4077494	33	9
+Meleğim Anaokulu	Yağız Sk. No:6, Yıldırım	2910928	4017852	10	9
+Anadolu Balıkçısı	Fırat Cd, Avcılar	2870058	4106648	1	9
+Anatolia Home	Pelican Mall Avm zemin kat no 22, Avcılar	2871485	4099082	2	9
+Neşecan Anaokulu	Asma Sk. No:1, Büyükçekmece	2853852	4101602	10	9
+Kavakli Anaokulu	İmren Aykut Cd. 4/1, Beylikdüzü	2864722	4101008	10	9
+Nergiz Anaokulu	Cumhuriyet Cd. No:10, 34303, Küçükçekmece	2879139	4104693	10	9
+Uzman Anahtar	Kılıçarslan Cd. No:47/1, Canik	3635558	4127291		9
+Karbeyaz Anaokulu	H, Hoca Ahmet Yesevi Cd. 418.Sk, Bağcılar	2885053	4103296	10	9
+Pırıltı Anahtarlık	İKİTELLİ O.S.B. Aykosan San Sit 6'lı E Blok 3.Kat No:136, Başakşehir	2879915	4107171	19	9
+Vela Anaokulu	Tohmaçay Sokak 4, Başakşehir	2869688	4107000	10	9
+Bilge Anaokulu	Akdeniz Cd. No:72, Döşemealtı	3062748	3698561	10	9
+Anatolia Art	Hatboyu Çıkışı Sok. No:30/A, Bakırköy	2887619	4098077	10	9
+Oya Anaokulu	Tez Sk. 4. Gökler Sitesi No:39, Bakırköy	2887664	4099211	10	9
+Anadolu Mantı	Azerbaycan Cd. 37/A, Çankaya	3282644	3992815	1	9
+Atik Anaokulları	Çağ Sokak 28, Bakırköy	2886938	4099630	10	9
+Suatlar Anaokulu	Özbağ Sokak 16, Arnavutköy	2874761	4120310	10	9
+Asli Anaokulu	Çayır Sk. No:11, Bahçelievler	2887700	4100555	10	9
+Tuğçem Anaokulu	Çiftlik Cd. No:90, Beylikdüzü	2864626	4099458	10	9
+Altınçağ Anaokulu	Güllü Sk. No:1, Kadıköy	2904318	4100105	10	9
+Altınçağ Anaokulu	Göztepe mahallesi , Akgeyik caddesi Yakamoz plus evleri F Blok, Yeşilyurt	3834507	3836251	10	9
+Analog Kültür	Seraskerci Çk. No:4 D:A, Beyoğlu	2897643	4102817	33	9
+Bayrampasa Anaokulu	Gümrük İskelesi Cd NO:52/1, Bayrampaşa	2889167	4105586	10	9
+Sancak Anaokulu	Avasköy Yolu Cd. No:23 D:25A, Bayrampaşa	2889719	4106078	10	9
+Canku Anaokulu	Cumhuriyet Meydanı No:27/4, Gaziosmanpaşa	2891284	4105770	10	9
+Düğmeciler Anaokulu	Celepoğlu Sk. No:36, Eyüpsultan	2892092	4104590	10	9
+Hamidiye Anaokulu	Zülal Sokak no :1, Kağıthane	2897483	4109562	10	9
+Dara Anastasiopolis	Mecidiyeköy Yolu Cd. No:12, Şişli	2899267	4106786	1	9
+Anatomica Klinik	Fulya Mh. Buyukdere Cd, Akıncı Bayırı sokağı No: 74 A blok offic, Şişli	2899906	4106107		9
+Defnem Anaokulu	Itrı Sokağı No : 34, Beşiktaş	2901894	4105598	10	9
+Acıpayam Anaokulu	Hacıbey Cd, Acıpayam	2935159	3742268	10	9
+Yamaç Anaokulu	Barbaros Blv. No: 77, Pamukkale	2911982	3773067	10	9
+Anason Pera	Zeytinköy, Acıpayam Blv. No:14, 20160 Denizli Merkez, Pamukkale	2911561	3773678	1	9
+Uzun Anahtar	Vatan Cd no:83/a pamukkalae, Pamukkale	2912367	3774072		9
+Dinler Anahtar	Cümbüşlü Cd. 18/C, Burdur	3028735	3772064		9

@@ -1,0 +1,401 @@
+#3_200_10 3_200_11 3_203_5 3_207_3 4_407_12 5_813_25 5_812_24 5_813_24 5_812_25 4_406_13 4_407_13 3_206_10 3_201_8 3_204_4 3_202_9 3_200_12 3_201_10 3_201_11 3_204_11 3_207_4 3_235_8 3_199_12 3_203_9 3_207_2 3_205_11 3_220_3 3_204_12 3_202_6 3_202_8 3_201_12 3_232_11 3_236_11 3_207_5 3_204_6 3_200_13 3_206_4 3_205_3 3_204_5 3_205_4 3_232_12 3_204_7 3_233_12 3_236_10 3_203_7 3_201_9 3_206_6 3_202_5 3_203_11 3_223_4 3_229_9 3_206_7 3_205_5 3_224_5 3_220_2 3_201_7 3_206_3 3_226_6 3_206_8 3_206_2 3_202_7 3_230_10 3_206_9 3_203_4 3_208_3 3_227_8 3_204_8 3_234_8 3_234_13 3_230_9 3_232_10 3_231_10 3_221_2 3_233_13 3_231_11 3_205_7 3_233_11 3_200_9 3_206_5 3_234_11 3_202_10 3_223_2 3_205_6 3_202_11 3_203_8 3_203_12 3_203_10 3_204_10 3_204_9 3_208_2 3_205_9 3_205_10 3_206_11 3_208_5 3_221_1 3_219_2 3_221_3 3_222_2 3_222_3 3_223_3 3_222_4 3_222_5 3_223_5 3_224_4 3_224_3 3_225_3 3_225_4 3_225_5 3_226_5 3_225_6 3_219_3 3_226_7 3_227_7 3_228_8 3_227_6 3_227_5 3_226_4 3_226_3 3_227_3 3_231_9 3_229_5 3_228_6 3_228_7 3_228_9 3_232_9 3_233_10 3_229_8 3_229_7 3_229_6 3_230_6 3_230_7 3_234_12 3_235_12 3_235_11 3_235_10 3_235_9 3_238_10 3_237_10 3_237_8 3_237_9 3_236_9 3_236_8 3_234_14
+Klinik Famili	No.1-G, Jalan Besar Mantin	10188068	282755		9
+Klinik Faizah	Medan, Jalan Raja Syed Alwi, Kangar	10019604	643939	6	9
+Klinik Putra	11 Jalan Putra Mahkota 7/5C, Subang Jaya	10157099	299649	5	9
+Klinik Putra	Taman Bertam Indah, Kepala Batas	10043546	552325	8	9
+Klinik Mediviron	66, Jalan Puteri 5/1, Puchong	10161607	301360	5	9
+Klinik Mediviron	No. 17, Tingkat Bawah, Jalan Pinang B 18/B, Shah Alam	10151775	304529	5	9
+Klinik Mediviron	Gusto, 18 Jalan Jalil Jaya 6, Petaling	10167600	306052		9
+Klinik Noridah	VG 30, Jalan Plumbum V7/V, Pusat Komersial Seksyen 7, Shah Alam	10148964	306661	5	9
+Klinik Najat	YG-11, Blok F Jalan Plumbum Y7/Y, Pusat Komersial Seksyen 7, Shah Alam	10148898	306510	5	9
+Klinik Tang	Lot 287, P. O. Box 2462, Jalan Satok, Kuching, 93400, Kuching, Sarawak	11033554	155298	5	9
+Klinik Bayu	6, Jalan Batu Unjur 1, Klang	10143824	301430	6	9
+Klinik Welcare	5, Jalan Gelama 17/24, Shah Alam	10150598	304692		9
+Klinik Safamedic	NO 15(GF, JALAN JELUTONG 1/KU8, Kapar	10144188	313597		9
+Klinik Radia	NO.3, PERSIARAN ARKED KOMERSIAL RADIA, G-01 BUKIT JELUTONG, SEKSYEN, Shah Alam	10153423	309986	6	9
+Klinik Chew	11, Jalan Rodat 1/KU5, Kapar	10144241	308697		9
+Klinik Noura	12G, Jalan Kristal Ar7/Ar, Shah Alam	10148933	307650		9
+Klinik Eastern	7, Jalan USJ 2/2c, Subang Jaya	10159067	305709	6	9
+Klinik Central	11 Jalan SS 15/8A, Subang Jaya	10158833	307413	5	9
+Klinik Metromedic	78, Jalan SS 15/4d, Subang Jaya	10159019	307359	6	9
+Klinik Murni	43, Jalan Raja Muda Abdul Aziz, Bandar Kuala Lumpur	10170061	316768	5	9
+Klinik Genesis	9, Jalan Kenari 9, Puchong	10162208	304744	6	9
+Klinik Lingam	5, Jalan Besar, Dengkil	10168061	285675		9
+Klinik AnNeesa	No. 57, Jln Melati Square 1, Nilai	10176260	281276	5	9
+Klinik Hope	Seksyen 4, Jalan BS 4/2, Seri Kembangan	10169988	302073	6	9
+Klinik Hasif	No. 23, Jalan Seri Putra 3/13, Bandar Seri Putra, Bangi	10177942	288776	5	9
+Klinik Penawar Sdn. Bhd	N0. 45, Jalan Cempaka, Seremban	10196102	272188	5	9
+Klinik Chong	Lucky Garden, 10, Lrg Ara Kiri 2, Kuala Lumpur	10166971	312744	5	9
+Klinik Templer	46, Jalan Midah Besar, Kuala Lumpur	10173264	310139	6	9
+Klinik Ikhlas	No. 25, Jalan BM 7/19, Bangi	10181506	286994		9
+Klinik Ikhlas	13A, Jalan Langat Ceria 4, Hulu Langat	10178671	308098		9
+Klinik As-Salam	No. 3A, 5 & 6 Ground Floor Jalan Putra, 4, Jalan Taman Putra Kajang, Bandar Baru Bangi	10177250	297825	6	9
+Klinik Allevia	43, Jalan Suasa 5, Petaling	10171101	306398	6	9
+Klinik Putrijaya	19g Jalan Dwitasik 1, Kuala Lumpur	10171210	309941		9
+Klinik Sentral	No. 26 & 27, Ground Floor Asyakirin Commerce Center, Bintulu	11305802	319670	5	9
+Klinik Azurose	130-132(GF) Jalan Damai Raya 2, Alam Damai, Cheras (Kuala Lumpur)	10174358	306592		9
+Klinik KLMC	23, Jalan Wan Kadir 2, Kuala Lumpur	10162875	313922	6	9
+Klinik Iltizam	9 Jalan AWF 3, Ampang	10177475	314355	6	9
+Klinik Faizal	Komersal Tampoi, 54, Jalan Padi 1, Johor Bahru	10371190	148982		9
+Klinik Ali	1539, Jalan Sehala, Alor Setar	10036874	611903	5	9
+Klinik Alpha	72-2A, Hala Pengkalan Timur 1, Ipoh	10107424	454849	5	9
+Klinik Safiya	5, Jalan Klc 1, Keladi	10054595	538445	5	9
+Klinik Low	20, Jalan 1/27b, Setapak	10173409	320633		9
+Klinik Bahiah	66, Jalan Bidara 6/3, Ijok	10148742	320278	6	9
+Klinik Liew	18, Jalan 54, Kepong	10163192	321344	5	9
+Klinik 1Care	72G Jalan Rimbunan Raya Taman Laman Rimbunan, Batu	10164975	321176		9
+Klinik Mediverse	No 50 Ground Floor, Jalan 9/32, Batu	10165911	320698	5	9
+Klinik Golden	23, Jalan SG 8/7, Batu Caves	10170611	324829	5	9
+Klinik Hero	No.22-G, Jalan Wangsa Delima 11, Setapak	10174113	319747		9
+Klinik Antarabangsa	18, Jalan Wangsa 2, Melawati	10177072	319163		9
+Klinik Pesona	126-3-11 126, METRO GENTING KLANG, Jalan Genting Kelang, Setapak	10171575	319897		9
+Klinik Bhajan	18, Laluan Medan Rapat 1, Ipoh	10111298	457163	5	9
+Klinik Neo	756, Jalan Taib, Pontian	10338974	148669	6	9
+Klinik Firdaus	No 39, 8, Jalan Padi Emas 1, Johor Bahru	10371022	149301	6	9
+Klinik Laguna	15, Jalan Dataran Larkin 5, Johor Bahru	10374176	149876	6	9
+Klinik Azreen	Jln Perjiranan 15/1, Tebrau	10374473	157086		9
+Klinik Diyana	No.43(GF), Jln. PNBBU 4, Pusat Niaga Bukit Baru Utama	10226965	221505	6	9
+Klinik Humaira	7, Jalan Perdana 1, Serting Ilir	10240611	289640	6	9
+Klinik Sumayyah	Jalan Melang, Ampang Tinggi	10223492	273448	6	9
+Klinik Kurnia	42 & 43, Jalan Orchard Heights 1, Batu Pahat	10294899	183527	6	9
+Klinik Malaya	52, Jalan Arab, Muar	10257087	204767	5	9
+Klinik Haizam	442, Jalan Bendahara, Miri	11398665	439584	5	9
+Klinik Butiza	Klinik Butiza, Lot 10 Sejati Corporation Garden, Mile 7, Sandakan	11805538	589204		9
+Klinik Pergigian Dentistree	1-2-12, I-avenue, Medan Kampung Relau 1, Bayan Lepas	10029344	533241	6	9
+Klinik K. Nadeesan	23, Solok Kampung Jawa 1, Bayan Lepas	10029320	532630	6	9
+Klinik Abdul Rahim	2D, Jalan Garuda, Bayan Lepas	10026364	529559	5	9
+Klinik Pergigian Hidayah	24, Jalan Medan Niaga, Sena	10020715	643695	6	9
+Klinik Pergigian Khoo	20, Jalan Awan Hijau, Petaling	10167033	308170	6	9
+Klinik Remedic Kangar	277 & 279,Taman Pengkalan Asam, Jln Baru, Kangar	10018834	643611	6	9
+Klinik Kesihatan Beseri	Klinik Kesihatan Beseri, Paya	10023048	651452	5	9
+Klinik Pergigian Zara	18-2, Block B Prima Biz Hub, Jalan Tasik Prima 5/1,, Taman Tasik Prima, Puchong	10160257	298060	6	9
+Klinik Shah Alam	4A, Jalan Adil 25/10, Shah Alam	10153019	303075	5	9
+Klinik Pergigian Zubaidah	10A, 1st Floor, Jalan Pinang D 18/D, Shah Alam	10151660	304448	5	9
+Klinik Nur Medicare	2A, Jalan Pinggiran USJ 1/8, Subang Jaya	10155569	305074		9
+Klinik Mesra Jaya	2, Jalan Singa D 20/D, Shah Alam	10154232	305537		9
+Klinik Pergigian Julia	14-1, Jalan Singa D 20/D, Shah Alam	10154192	305526	6	9
+Klinik & Surgeri Elan	26, Jalan Utas A 15/A, Shah Alam	10153902	306392	5	9
+Klinik Pergigian Joon	32A, Jalan USJ 10/1, USJ Taipan, Subang Jaya	10158466	304797	6	9
+Klinik Setia Alam	No 14, Jalan Setia Indah Y U13/Y, Shah Alam	10146067	309849		9
+Klinik Keluarga Lee	41 Jalan SS 15/4E, Subang Jaya	10158755	307743	5	9
+Klinik Pergigian Zahida	24a, Jalan Liku B 8/B, Shah Alam	10150900	309080	6	9
+Klinik Patrick's Medical	No. 16-G, Block H, Jalan PJU 1A/3, Taipan 2 Damansara, Ara Damansara, Petaling Jaya	10157895	312042	5	9
+Klinik Dr Hasbi	C-GF-09 Le Pavilion, Jalan Puteri 7/13, Puchong	10162391	302222		9
+Klinik Hazra Medic	KIP Sentral, G-33, Jln Warisan Sentral 1, Dengkil	10169412	281933	5	9
+Klinik Pergigian Qistina	29, Jalan Bpp 5/1, Seri Kembangan	10166552	298290	6	9
+Klinik Pergigian Mesra	Jalan Tan Sen Kok, Kota Belud	11643033	635626	6	9
+Klinik Pergigian Medissa	2nd floor, Lot 05, 01-03, Jln Medan Pusat Bandar 8A, Bandar Baru Bangi	10175317	296247	6	9
+Klinik Pergigian Aifden	27-1, Jalan PJU 5/20E The Strand, Petaling Jaya	10159542	315507	6	9
+Klinik Pergigian Aisara	78-G, JALAN PUJ 3/2, TAMAN PUNCAK JALIL, Seri Kembangan	10167519	301891	6	9
+Nando's KLIA 2	Kuala Lumpur Int'l Airport, Jalan Klia2/1 Lot L3-51, Level 3, Kuala Lumpur International Airport	10168507	274370	1	9
+CapsuleTransit KLIA 2	Level 1 Lot 1-5, CP1 Gateway Terminal KLIA 2 Jalan KLIA 2/1 LandSide, Kuala Lumpur International Airport	10168586	274478	4	9
+Klinik Salam Nilai	No 8-G, Jalan Cempaka 4/1 Desa Cempaka 2,Putra Nilai	10176252	280105	6	9
+Masjid Kuarters KLIA	Masjid Kuarters KLIA, Kompleks Perumahan Kakitangan Awam, Nilai	10176462	276741	8	9
+klinik pergigian warisan	13-1, Jln Warisan Sentral 1, Dengkil	10169424	281825	6	9
+Klinik Veterinar Hajraa	Pusat Perniagaan Gemilang, 45, Jalan Gemilang 1, Bandar Baru Salak Tinggi	10169798	280796	33	9
+Klinik Pergigian Elaina	27-1, Jalan Reko Sentral 6, Kajang	10178884	296732	5	9
+Klinik Pergigian Sini	No. 17B, Jalan Taming Kanan 2, Taman Taming Jaya, Balakong	10174110	302465	6	9
+Klinik Pergigian Kayangan	No 21, Jln Puteri 2A/3, Bangi	10179396	288261	6	9
+Klinik Pergigian EcoSmile	No 8 (1st Floor Jalan Ecohill 1/5, Persiaran EcoHill Timur, Semenyih	10185398	292612	6	9
+Klinik Amani Semenyih	No 4, Jalan Semenyih Impiana 1	10183120	293199	6	9
+Klinik Gigi Dentist3	17-G, Jalan Warisan 1, Kuala Selangor	10125751	333071	6	9
+Klinik Gigi Dentist3	Level 2 , R-2-7, D’sara Sentral, Jalan Welfare, Sungai Buloh	10157800	319923	6	9
+Klinik Gigi Dentist3	Bandar Seri Coalfields, 58, Jalan BSC 2B/2, Ijok	10147363	324690	6	9
+Klinik Anda Balakong	S6-Taman Indah Pusat Rekreasi Batu 11 Jalan Cheras Balakong	10177197	304261	5	9
+Klinik Pergigian Setia	Jalan Jernai 3, 24, Jln Gombak, Setapak	10171194	321310	6	9
+Klinik Sri Permaisuri	PLAZA DWITASIK , B1-12 ,JALAN SRI PERMAISURI PLAZA DWITASIK , B1-12, Kuala Lumpur	10171385	310287	6	9
+Klinik Pergigian Syafeera	31-1, Jalan Temenggung 21/9, Cheras	10178761	305414	6	9
+Klinik Len Seng	9 Jalan, Taman Len Seng	10174265	307607	6	9
+Klinik Pergigian Abdul & Co	Batu 5, Lot 38G, Jalan Besar Ampang	10176079	315135	6	9
+Klinik Pergigian Kheng	132, Jalan Tun H S Lee, Bandar Kuala Lumpur	10169665	314543	6	9
+Klinik Impian Care	3g, Tingkat bawah, Jalan Bunga Cempaka 6a, Kuala Lumpur	10175284	311761	6	9
+Klinik Pergigian Sentosa	Avenue, 68, Lorong Persiaran Kulim, Perdana Hwy, Padang China	10057085	538842	6	9
+Klinik Pergigian Anda	16-1, Jalan 1/76d, Ampang	10173734	314692	6	9
+Eco Medic Klinik	2a Lorong Sintar Indah 1, Nibong Tebal	10048743	518631	5	9
+Klinik Careclinics The Pearl	99 Lebuh King, George Town	10033904	541663	5	9
+Klinik Pergigian Bedong.	Bedong Gurun Kedah, Semeling	10050624	572297	5	9
+Klinik Dr Ana	Lot. 15 & 17 (Tingkat Bawah, Jalan Saujana, Kamunting	10072806	487376		9
+Klinik Haiwan Bertam	11 Jalan Dagangan 9, Kepala Batas	10045141	551706	33	9
+Klinik Haiwan Changlun	199, Susuran Seraya 2, Temin	10044072	643569	33	9
+Klinik Pergigian Hijriyah	Klinik Pergigian Hijriy 1, Kompleks Jelatik, Jln Langgar, Alor Setar	10038953	613252	6	9
+Klinik Pergigian Dorai	No3B, Jalan 54 Desa Jaya kepong	10163279	321362	6	9
+Klinik & Surgery Jas	3/28A Jalan Udang Siar Taman Sri Segambut 52000 Kuala Lumpur Wilayah, Batu	10165714	319749	6	9
+Klinik Pergigian AuraSmile	First Floor, 39 1A, Jalan Hijau 5/1, Rawang	10146603	328135	6	9
+Klinik Kesihatan Kuang	Jalan Kampung Sungai Serai, Rawang	10155187	325915	6	9
+Klinik NG Dan Singh	NO 21G, JALAN 1/4, Rawang	10156199	330861		9
+Klinik Pergigian Caredent	22, Jalan SG 1/8, Batu Caves	10169868	323810	6	9
+Klinik Daddy - Greenwood	No. 5, Jalan 2, Taman Greenwood Indah, Batu Caves	10170033	322431	5	9
+Klinik Pergigian Azura	46, 1, Jalan Perjiranan 4, Tebrau	10373560	156161	6	9
+Klinik Pergigian Erfa	Dataran Wangsa Melawati, 23 - G & 25 - G, Jalan Dataran Wangsa 1, Setapak	10174206	320905	6	9
+Klinik Pergigian Melawati	36A First Floor JLN Bandar 3, TMN Melawati, (next TO Police Station)	10175206	321000	6	9
+Klinik Chong & Singh	45, Jalan 1/23f, Setapak	10170970	320062		9
+Klinik Pergigian Seri	10, Jalan Palma A/1, Ipoh	10110522	453652	5	9
+Klinik An-Najjah	82, Jalan Bersinar, Kulai	10361034	167357	6	9
+Klinik Kulai 古来药房	273 Jalan Kenanga 29/9, Kulai	10361599	164068		9
+Klinik Pergigian Nura	4, Jalan Padi Emas 5/2, Johor Bahru	10371020	149961	6	9
+Klinik Shakthi Surgeri	No. 5, Jalan Setia Tropika 1/28, Taman Setia Tropika, Tebrau	10371127	154438	5	9
+Klinik Pergigian Arina	35, Susur Larkin Perdana 1, Johor Bahru	10374941	150153	6	9
+Klinik Sofea Cheng	8 Jalan Cheng Perdana 1/1B	10221688	226899		9
+Klinik Pergigian Sharlindah	No 51, Jalan Komersial, Taman, Jln Kota Fesyen 1, Ayer Keroh	10229093	227207	6	9
+Klinik Pergigian Syarifah	K11960, Tingkat Bawah Rumah Kedai, Batu 2 1/2, Cukai	10339514	423852	6	9
+Klinik Sulaiman Temerloh	26 & 28, Jalan Pak Sako 4, Perak	10241692	345199		9
+Klinik Pergigian Nur'Ain	23, Jalan TU 41, Ayer Keroh	10228078	227254	5	9
+Klinik Mycare 【全家诊所】	3, Jalan Kelapa, Kluang	10331686	204394	6	9
+Klinik Gigi Zuraina	B-114, D18 Jalan Pasir Puteh, Machang	10221962	576389	6	9
+U.n.i KLINIK Bakri	1, Jalan Parit Batu Nampak Bukit Bakri, Jalan Bakri	10264848	205007	5	9
+Klinik Rawatan Keluarga	443, Jln Kamaruddin, Batu Buruk	10314878	531552	5	9
+Klinik Ziad Azhari Sdn. Bhd.	PT 1497, Jalan Mak Lipah - Sri Kulim, Peringat	10229433	596229		9
+Klinik Haydar and Kamal	5405-B (TINGKAT BAWAH, Jalan Kuala Krai, Kota Bharu	10224183	611577	5	9
+Klinik Wakaf Siku	4178-G, Jalan Sultan Yahya Petra, Kota Bharu	10224445	611667	6	9
+Klinik Rosli Cenderawasih	B - 28, Lorong Bukit Setongkol 10, Kuantan	10330047	379801		9
+Klinik Low & Surgeri	No. 27, Jalan Nagasari, Bandar Segamat Baru	10285233	249227	5	9
+Klinik Ar-Rijal	Lot 2989, 5894, Jalan Sultan Mohamad, Bukit Besar	10313939	531337	5	9
+Klinik Pergigian Aman	NO. 1 Tingkat Bawah Dataran Alamanda, Jalan Sultan Sulaiman, Kuala Terengganu	10314225	533268	6	9
+Klinik Pergigian Escade	Commercial Centre, Lot 72908 (PT 15834, Kuala Dungun	10341927	475448	6	9
+Klinik Dominic Songan	No. 37, Ground Floor, Jalan Palm, 93400, Kuching, Sarawak	11033799	155167	6	9
+Klinik Desa Indah	Lot 5257, Ground Floor Desa Indah 3 Shophouses, 98100, Miri	11404266	447623	6	9
+Klinik Kesihatan Luyang	Jalan Gunung Bintang, Kota Kinabalu	11609129	594625	5	9
+Klinik Dr Zulfikar	Warisan Square, B-G-16, Ground Floor, Block B, Jln Tun Fuad Stephens, Kota Kinabalu	11607148	597934		9
+Klinik Kesihatan Bayan Baru	Jalan Tengah, Bayan Lepas	10028030	532038	5	9
+Klinik Medilife Bayan Lepas	30A, Lintang Sungai Tiram 5, Bayan Lepas	10027758	530366	5	9
+Klinik Brunei Medical & Surgical	41, Jalan Aziz Ibrahim, Bayan Lepas	10030441	533971		9
+Klinik Pergigian Dr Jasmine	No 6, Tingkat 1, Bangunan The Smith House, Mukim, Padang Matsirat	9973114	635028	6	9
+Klinik Veterinar Tasik Prima	6-1, Prima Bizwalk Business Park, Jalan Tasik Prima 6/2, Puchong	10160350	298204	33	9
+Klinik Kesihatan Sungai Bertek	Jln Tepi Sungai, Klang	10142768	304908	5	9
+Klinik Pergigian Tan Klang	224, Jln Meru, Kapar	10145148	306667	6	9
+Klinik Pergigian Shah Alam	35A, Jalan Pinang 18/B, Shah Alam	10151820	304431	6	9
+Klinik Iman USJ Heights	No 5-G, Jalan 1/1B Usj Avenue, Subang Jaya	10156754	306228	5	9
+Klinik Pergigian Puteri Smile	Klinik Pergigian Puteri Smile N 0.39, Jalan USJ 9/5S, Subang Business, Subang Jaya	10158658	304699	6	9
+Klinik Pergigian Hani Saffyya	20-1, Jln Setia Utama AS U13/AS, Shah Alam	10146758	312429	6	9
+Klinik Anda 24 Jam	No 12G, Jalan Pandan Indah 4/6	10175460	313059	6	9
+Klinik Mediviron Bukit Jelutong	3-G-03, d'Vida, Jalan Bazar U8/101A, Shah Alam	10153636	309856	5	9
+Klinik Pergigian Kencana Dental	46, Jalan Tengku Ampuan Zabedah A 9/A, Shah Alam	10152709	308293	6	9
+Klinik Kanak-Kanak Cheng	Ground Floor, FAS Business Avenue, No. 7 Lot 113, Jalan Perbandaran, Petaling Jaya	10159542	310873	5	9
+Klinik Yong Tg Sepat	5, Jalan Bawal, Tanjong Sepat	10156514	265983	6	9
+Klinik Pergigian Dr Smile	Jalan Atmosphere 7, Seri Kembangan	10166196	298365	6	9
+Klinik Pergigian Dr. Smile	No 3, Jalan P8G1, Putrajaya	10167915	292557	6	9
+Klinik Pergigian Dr Smile	75A, Jalan Nova U5/N, Shah Alam	10154856	317605	6	9
+Klinik Pergigian IZRA Putrajaya	Blok A-T.01-U, 07, Jalan P8c/2, Putrajaya	10168298	293972	6	9
+Shell KLIA Highway Sepang	E6, 26, Sepang	10168148	276838	14	4
+McDonald's Petronas KLIA DT	Lot PT 3906, Jalan Terminal KLIA (Outbound), 64000, Sepang	10168320	276470	3	9
+Klinik Pergigian Alan Adlan	3, Jalan 6/7b, Bandar Baru Bangi	10176144	296255	6	9
+ibis Styles Sepang KLIA	Jalan KLIA 1/60, Kuala Lumpur International Airport	10169445	276649	4	9
+Sama Sama Hotel KLIA	90, Jln CTA 4B, Kuala Lumpur International Airport	10170371	275767	4	9
+Klinik Veterinar Putra Nilai	UTAMA, LOT 167, Jalan Nilai Square	10179247	282387	33	9
+Klinik Dr Ko Kajang	Kompleks Sentral Point G-10, G, 11, Jalan TKS 1, Kajang	10179436	297723		9
+Klinik Salam Kajang Utama	No1&3, Jalan Seksyen 2/9, Kajang	10179717	296967		9
+Klinik Lee Wee Teck	23 Jalan Bukit Mewah 13, Kajang	10180026	298981	5	9
+Klinik Pergigian TTDI Grove	52A-2, Jalan TTDI Grove 1/1, Kajang	10181341	299668	6	9
+Klinik Lovina 24JAM Kajang	28 Jalan TTDI Groove 1/1, Kajang	10181273	299735		9
+Klinik Eco Medic Semenyih	3 Jalan TPS 2/2, Semenyih	10186432	291565		9
+Klinik Pergigian Dr. Suraya	Ground Floor, 32, Jalan Tps 1/4, Semenyih	10185744	293012	6	9
+Klinik Mediviron Puchong Avenue	Prima Avenue 3, G-6, Jln Cenuk 1, Puchong	10162946	305674	5	9
+Klinik Siti Dato' Harun	NO 3A, 1, Jalan PJS 2, Petaling Jaya	10163680	307892	5	9
+Klinik Mediviron OUG Parklane	A2-0-17, Block A2, Jalan 1/152, Petaling	10165753	306885	5	9
+Klinik Pergigian The Park Dental	2-3A Residensi Park Bukit Jalil, Persiaran Jalil Utama, Petaling	10167200	305382	6	9
+Klinik Kesihatan Kelana Jaya	Petaling Jaya	10160076	309923	6	4
+Klinik Mediviron Taman Cahaya	6-G, Persiaran Cahaya 2, Pandan Indah	10175751	313994	5	9
+Klinik Pergigian Gomez Smiles	No. A10-G, Block A, Garden City Business Center, Jalan Dagang, Ampang	10175644	314645	6	9
+Penawar Klinik & DBM Hospital	No. 16, 18, 20, Jalan Cermai 1, Permatang Pauh	10041035	541326		9
+Klinik Prime Care Bangsar	11 Persiaran Ara Kiri, Kuala Lumpur	10167020	312796	6	9
+Klinik Dr Nor Azzah	No. 138 (Tkt Bawah, 140, Jalan Melati 1, Sungai Petani	10050331	567856	6	9
+Klinik Keluarga Kuala Muda	Kaw 1, 20, Lorong Desa Kuala Muda 5, Penaga	10034800	556973	5	9
+Klinik Remedic Alor Setar	91 Susuran Sultan Abdul Hamid 1, Alor Setar	10036129	610591	6	9
+Klinik Veterinar & Surgeri Meru	A9, 56-G, Jln Meru Bestari B5, Ipoh	10107787	467156	33	9
+Klinik Pergigian Dr White	12, Jalan Meru Bistari B2, Ipoh	10107476	467243	6	9
+Klinik Kesihatan Bakar Arang	Lebuh Intan, Sungai Pasir	10047808	563451	5	9
+Klinik Pergigian An-Nur	Pusat Komersial Batu 3, A-63, Jalan Sg Isap, Off Jalan, Kuantan	10328513	378424	6	9
+Klinik Al FATEH Jitra	No. 3, Tingkat Bawah, Jalan Hospital Daerah, Taman Jitra Indah	10041930	628102		9
+Klinik Keluarga Bertam Putera	55(B, Persiaran Seksyen 4/7, Kepala Batas	10048070	551978	5	9
+Klinik Ooi Lean Eng	1017, Lorong Merpati, Alor Setar	10037431	611872	5	9
+Klinik Perubatan Primakasih Yan	3 & 4, Jalan 1, Yan	10038634	583513		9
+Klinik Damai Kuala Selangor	43 Jalan Melati 3/17, Kuala Selangor	10125555	333096	6	9
+UNI Klinik Seri Pristana	E-1, 38, Jalan SP 11/3, Ijok	10147488	320731	6	9
+Klinik Dr Ko Kepong	49, Jalan Metro Perdana Barat 1, Batu	10163998	321469	33	9
+Klinik Perubatan dan Pembedahan Khadijah	17, Jalan Bersatu 10, Rawang	10158311	330972	5	9
+Klinik Medi Ehsan - Page	528 Jalan E 3/8, Kepong	10162337	322031	5	9
+Klinik Daddy Melati Utama	No. 21-G, Jalan Melati Utama 4, Setapak	10172977	322431	5	9
+Klinik Fazilah Batu Caves	4, Jalan Pinggiran 1/1, Batu Caves	10169330	325010	5	9
+Klinik Pergigian Dr Su	No SB-01-08 Ground Floor, Block B Spring villa, jalan 1 1D, Jln Ukay, Melawati	10177940	320666	6	9
+Klinik Pergigian Dr Karthi	First Floor, 234A, Jalan Bercham, Ipoh	10112624	462885	6	9
+Klinik Angkasa Seri Alam	54, Jalan Suria 2, Masai	10387403	149584	5	9
+Klinik Salam Kota Melaka	Seksyen 2, 202-A & 202-B, Jalan Kampung Lapan, Melaka	10223473	221184	6	9
+Klinik Mediviron Taman Scientex	23A, Jln Belatuk 2, Pasir Gudang	10391562	150227	5	9
+Klinik Pergigian Dr and Dr	pusat perniagaan, 5 Jalan Perniagaan 1/1, Kg Tengah, Muar	10259919	206176	6	9
+Klinik Pergigian Shakirin Kuantan	A165, Jalan Tun Ismail, Kuantan	10332849	381451	6	9
+Klinik Perdana Kubang Kerian	378, Jalan Sultan Yahya Petra, Kubang Kerian, 15000, Jalan Sultan, Kota	10227125	609528	6	9
+Klinik Perdana Ikhlas Jelawat	MDB PJ 0543 LOT 16, PEKAN JELAWAT, Gunong	10237414	601171	33	9
+Klinik Pergigian Dr Arifin	Lot 148, Jln Pantai Irama, Bachok	10240160	606023	6	9
+Klinik Pergigian Kota Bharu	Tingkat 1, Klinik Pergigian, Jln Mahmood, Kota Bharu	10224239	612537	6	9
+Klinik Perdana Kota Putera	Taman Mas Sekupang, Kampung Raja	10256723	580120	6	9
+Klinik Pergigian Dr. Afzan	Unit 1A & Unit 1B, Tingkat 1, Berhadapan Masjid UniSZA, Lot 16133, Kuala Nerus	10308382	539614	6	9
+Klinik Pergigian Syarifah Balok	A 15 Lorong Balok Darat 15 Bandar Baru Balok	10336838	393589	6	9
+Klinik Sejahtera DR. Khaira	Ground Floor, Sublot 3, Matang Ria Commercial Centre, Q309, Kuching	11032160	155669	5	9
+Klinik Pakar Pergigian Anmas	224, Jalan Satok, Kuching	11033446	155338	6	9
+Klinik Pergigian Dr. Kelvin	Grd Flr, Lot 2, Block 36, Phase 2B, Penampang	11608965	592791	6	9
+Klinik Pergigian Mesra Alamesra	Q-1-10, 1ST FLOOR BLOCK Q LRG. PLAZA UTAMA ALAMESRA, Lorong Plaza, Kota Kinabalu	11612849	603291	6	9
+Ng Dental Surgery and Klinik Ng	9 Lorong Kasawari 4A, Kapar	10145958	305695	6	9
+Careclinics Klinik Menara (Bukit Jelutong)	10, Jalan Pelapik C U8/C, Shah Alam	10152616	311474	6	9
+Klinik Alam Medic Bukit Jelutong	35 Jalan Pelapik B U8/B, Shah Alam	10152687	311471	5	9
+Bary Inn KLIA Transit Hotel	1 Jalan 4, Bandar Baru Salak Tinggi	10172288	280678	4	9
+Movenpick Hotel and Convention Centre KLIA	Kompleks TH Sepang, Jalan Masjid Klia, Kuala Lumpur International Airport	10167834	278925	4	9
+Klinik Wong Singh Kota Damansara	2a Jalan PJU 5/9, Petaling Jaya	10159243	315055	5	9
+Klinik Pergigian Halizah Bangi Gateway	No E-1-13, Jalan BG 3B/1, Bangi Gateway, 3B, Persiaran Wawasan, Bandar Baru Bangi	10176459	292939	6	9
+Poliklinik Medi Ihsan Saujana KLIA	8, Jalan Saujana KLIA 1/B, Dengkil	10168960	281915	5	9
+Klinik Pergigian Uni Dental BBST	9, Jalan Bunga Raya 2, Bandar Baru Salak Tinggi	10171490	280602	6	9
+Klinik Salam Saujana 24 Jam	31 Jalan Prima Saujana 1/1A, Kajang	10180556	300667	6	9
+Klinik Pergigian Avisienna X Salam	Seksyen 1, 6, Jalan 1/2, Semenyih	10182747	297138	6	9
+Klinik Pergigian E.L.Lim Dental Surgery	36A, Ground Floor, Jalan Radin Anum, Petaling	10169025	306958	6	9
+Klinik Mediviron Dr. Mumtaz Abd.	3, Jln Nirwana 1, Ampang	10175156	314638		9
+Klinik Usrah Medic 24 Jam	No. 28 & 28A, Jalan Niaga Bestari 8 Puncak Bestari Bandar Puncak Alam	10142759	323509		9
+Klinik Dharan Bandar Seri Coalfields	42a Jalan BSC 2B/2, Ijok	10147405	324680	6	9
+Klinik Pergigian Dental Legacy Ampang	No 83 (ground & mezzanine floor, Ampang Point, Lorong Memanda 1	10175076	315899	6	9
+Klinik Pergigian Medini Mutiara Mas	1 Jalan Mutiara Bestari 18, Skudai	10362208	151342	6	9
+Klinik Pergigian Medini Mutiara Mas	1 Jalan Mutiara Bestari 18, Skudai	10363069	151284	6	9
+Klinik Kesihatan Kg. Melayu Majidee	Jalan Tebrau Lama, Kampung Melayu Majidee, Johor Bahru	10375759	151444		9
+Klinik Prima Krubong Jaya Melaka	19 Jalan KJ 2, Krubong	10224614	229664	5	9
+Klinik Al-Farabi Masjid Negeri	Klinik Al Farabi Masjid Negeri, Masjid Sultan Ahmad, 1, Jalan Masjid, Kuantan	10332814	380702	5	9
+Klinik Rahim Hamzah Halim and Razali	364, Jalan Sultan Omar, Batu Buruk	10314381	531900	6	9
+Klinik Primer Cherang HQ Kelantan	1702,1703,1704, Jalan Hospital, Panji	10226466	612438		9
+Klinik Kesihatan Ibu & Anak Kinarut	Jalan Kinarut Spur, Papar	11603745	582969	5	9
+Klinik Medicris and Advanced Wound Care Centre	22, Jalan Tengah Taman Sri Tunas, Bayan Lepas	10028741	531917	6	9
+Klinik Pergigian Dr Aisyah Putra Heights	No 9, GF, Jalan Putra Permai 10/5, Subang Jaya	10156546	298466	6	9
+Klinik An Nisa Putra Perdana Puchong	Putra Perdana, Puchong	10161162	294200	5	9
+Klinik Pergigian Dr Shal Dental Surgery	1st Floor, 24A, Jalan USJ 10/1B, Subang Jaya	10158511	304907	6	9
+Klinik Pakar Kanak-kanak Dr Chan	16, Jalan Puteri 4/2, Puchong	10161438	302274	5	9
+Klinik Pergigian Bayu, Bandar Baru Bangi	7-47-02 (First Floor, Jln Medan Pusat Bandar 8A, Bandar Baru Bangi	10175491	296164	6	9
+Klinik Pakar Kesihatan USIM - USIM Healthcare	193 Jalan Nilai Square 6	10179348	282404	5	9
+Klinik Haiwan Dan Surgeri Kitty's Care Kajang	1 Jalan TTDI Groove 1/2, Kajang	10181180	299740	33	9
+Klinik Pakar Kulit Dr Mohd Noh	M.M. Mohammed Ebrahim Sdn. Bhd, 87 Jalan Tuanku Abdul Rahman, Bandar Kuala Lumpur	10169657	315300	6	9
+Klinik Pergigian Ideal Smile Dental Kulim	Lorong Semarak 1, Kulim	10054208	537838	6	9
+Klinik Syifa' 24 Jam Subang Bestari	Jalan Nova K U5/K, Shah Alam	10154622	317607	5	9
+Klinik Pakar Mata Mutiara, Kubang Kerian	Lot 1010-C, Jalan Sultan Yahya Petra, Lundang	10227516	609244	6	9
+Klinik Pergigian Syarifah Indera Mahkota 8	GROUND FLOOR, KPS DENTALCARE, B-114, Lorong IM 8/33, Kuantan	10330241	382719	6	9
+Klinik Kesihatan Jalan Masjid, Kuching Sarawak	Jalan Masjid, Kuching	11034282	155712	5	9
+Dr Izzi Dental Clinic (Klinik Pergigian Dr Izzi)	39- AAB (Menara C) Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah	10175298	312803	6	9
+Klinik IKRAM Kota Bharu 24 Jam & X-Ray	2860 Jalan Abdul Kadir Adabi, Panji	10225980	612485	5	9
+Klinik Pergigian Nusrah Batu Berendam (Nusrah Group (M) Sdn Bhd1343209-T)	18 Jalan Jati 2, Batu Berendam	10225481	225344	6	9
+Klinikdrbazilah	Klinik Dr Bazilah, 10 Jalan Medan Pusat Bandar 5, Bandar Baru Bangi	10175413	296086		9
+Klinik Famili	4, Jalan Setia Tropika 1/1, Tebrau	10371091	154497		9
+Klinik Bersatu	16, Jalan Ibrahim, Sungai Petani	10048907	564229	5	9
+Klinik Menara	3R, 3R-1-1, 3R-1-2, 1-3, Persiaran Kelicap, Bayan Lepas	10026094	530241		9
+Asia Klinik	19 Lebuhraya Batu Lanchang, Jelutong	10030595	538931	6	9
+Klinik Singapore	71-f, Jalan Terengganu, 10460 Georgetown, George Town	10030883	540347	5	9
+The K Klinik	167, Kelawai Rd, George Town	10030782	543903		9
+Klinik Aman	"No. 603, Jalan Dato Keramat", George Town	10031425	541316	6	9
+Klinik Harmony	330H, 1, Jalan Slim, George Town	10031441	539876	5	9
+Klinik Syifa	Ground Floor Lot 93 Block D3 Phase 6 7 Mile, One Utama Place, 6, Sandakan	11805611	586616	5	9
+Klinik Bakti	52, Lorong Batu Nilam 1b, Klang	10143939	300895	5	9
+Klinik Oftalmologi	Hospital Universiti Sains Malaysia, Lundang	10228281	609935	5	9
+Klinik Aminah	2b, Lorong Orkid, Pelabuhan Klang	10140603	301096	5	9
+Klinik Medipulse	No.25, Ground Floor, Jalan SS 4c/5, Petaling Jaya	10160342	311062	5	9
+Klinik Medipulse	NO 21, TINGKAT 1 , JALAN PUTERA , TAMAN SEGAMAT JAYA,BULOH KASAP	10278789	254761	6	9
+Klinik Mediviron	20a, Jalan Jubli Perak 22/1, Shah Alam	10155540	307141	5	9
+Klinik Mediviron	102, Jalan SS 15/4b, Subang Jaya	10158906	307767	6	9
+Klinik Mediviron	2, Jalan 21/12, Petaling Jaya	10162308	310882	5	9
+Klinik Mediviron	No. 55 Ground Floor, Jalan Tasik Utama 6, Petaling	10171039	306256	6	9
+Klinik Mediviron	Jalan Sri Permaisuri 8, Kuala Lumpur	10170828	310208	6	9
+Klinik Mediviron	B-13 Ground floor, Regat Komersial 2, Hutan Melintang	10093915	389698	6	9
+Klinik Mediviron	4-1, Jln Elektron U16/G, Shah Alam	10151344	316092	5	9
+Klinik Mediviron	17G, Jalan Setiawangsa 9, Ampang	10174143	317824		9
+Klinik Mediviron	No 12, Ground Floor, Blok A, Jalan Rampai Niaga 1, 53300, Rampai, Setapak	10172787	319699	5	9
+Klinik Anda	No 25 & 27, Jalan SBBC 1, Sungai Besar	10098862	367440	6	9
+Klinik Damai	30, Jalan Kristal J7/J, Shah Alam	10148578	307425	6	9
+Klinik Kesihatan	Simpang Renggam	10330547	182625	5	4
+Klinik Tan	3, Jalan Dato Sheikh Ahmad, Seremban	10193826	272390	6	9
+Klinik Tan	22, Jln Setia 7/18, Tebrau	10376619	157275		9
+Klinik Sentosa	19, Jalan PJS 10/24, Petaling Jaya	10160846	307794		9
+Klinik Pertama	330 Jalan Dato Keramat, George Town	10031997	541244	6	9
+Klinik Pertama	21, Jalan Teratai 2, Johor Bahru	10380971	153697	5	9
+Klinik Hana	67, Jln Adda 3/1, Tebrau	10374576	154792	6	9
+Klinik Amisi	LG3A/2 Shaftsbury Mall Putrajaya, Jalan Alamanda, Presint 1	10171323	293821		9
+Klinik Segara	82 Jalan Bangsar, Bandar Kuala Lumpur	10167590	312285	5	9
+Klinik Segara	1, Jalan 26/70a, Desa Sri Hartamas, 50480 Kuala Lumpur, Wilayah	10164977	316174	6	9
+Klinik Medijaya	101, Jalan SS 25/2, Petaling Jaya	10160363	311350	7	9
+Klinik Tujuan	1, Jalan USJ 11/1, Subang Jaya	10157895	303993	5	9
+U.N.I Klinik	313, Jalan Pusat Dagangan Sendayan 3/6 Sendayan Merchant Square, Labu	10186515	268130		9
+Klinik Araa	Setia Alam, 9 Jalan Setia Impian U13/6K, Shah Alam	10144428	310077	6	9
+Klinik Azalea	22A, Jln Astaka 4/KU2, Kapar	10144955	308903		9
+Klinik Azimah	9-1, Jalan Pegaga B U12/B, Shah Alam	10147943	307769		9
+Klinik Mutiara	no g, 21, Jalan Prima SG 1, Batu Caves	10169973	323878	5	9
+Klinik Temasya	B1-G-09, Perniagaan Temasya 8, Jln Doktor U1/67, Shah Alam	10158633	309336	6	9
+Klinik Medilove	38, Jln Kinrara, Petaling Jaya	10164920	306706	6	9
+Klinik Hasmah	Subang Indah, 105, Jalan PJS 11/2, Subang Jaya	10160288	307231	6	9
+Klinik Lee	B21, Lorong Sri Kuantan 25	10333839	381952	5	9
+Klinik Bungaraya	21, Jalan PJS 6/2B, Petaling Jaya	10161586	307760		9
+Klinik Rakyat	55, Jalan SS 3/29, Petaling Jaya	10161113	309723	6	9
+Klinik Rakyat	333 E, Jalan Teluk Wanjah, Alor Setar	10037456	612316	5	9
+Klinik Rakyat	lot 17, jalan besar, Batu	10163598	321368	5	9
+Klinik Rakyat	No. 12, Jalan Sri Kerayong 2, Triang	10245583	326990	5	9
+Klinik Rakyat	Kuala Dungun	10341895	476294		4
+Klinik Petaling	106, Jalan SS 24/2, Petaling Jaya	10161219	311347	5	9
+Klinik Alarra	Desa Sri Qaseh, no 24, Jln Sri Qaseh Permai, Labu	10172080	280531		9
+Klinik Medinna	NO 15-G, Block A, Pusat Perniagaan The Atmosphere, Jalan Atmosphere 2, Seri Kembangan	10166383	298097		9
+Klinik Wawasan	Lot 77, Blok G, Shop House, Taman Indah Jaya, Mile 4, Jalan Utara, Sandakan	11806662	584298		9
+Klinik Zalfah	8, Jalan 4/12a, Bandar Baru Bangi	10177933	296467		9
+Klinik Idzham	3G, Jalan Kosas 1/2, Ampang	10177106	314574	5	9
+Klinik Idzham	9135 Jalan Bandar 4, Melawati	10175166	321070	6	9
+Klinik Idzham	4, Jalan Setiawangsa 11a, Ampang	10174332	317959	6	9
+Klinik Idzham	24, Jalan 1/23a, Setapak	10172121	320250	5	9
+Klinik Taqwa	Blok A 3-3-Ab, Ostia Business Avenue, Bandar Baru Bangi	10175837	293243	6	9
+Klinik Medicura	36G, Jalan Indah 2/8, Seri Kembangan	10169210	300580	6	9
+Klinik Hanita	Klinik Hanita, 21, Jalan Pinggiran Putra 4A/14, Dengkil	10170495	289646	6	9
+Klinik Chin	52 Persiaran Mergastua, Batu	10164578	320191	6	9
+Klinik Suzana	38 Jalan Indah 1, Iskandar Puteri	10366351	148660	5	9
+Klinik Setia	Cheras	10176485	303414	5	4
+Klinik Safura	75-G, Jln Casurina 1, Ampangan	10198997	272302	6	9
+Klinik Rosli	Lot 6258, Ground Floor, Lorong Dalam 6, Chembong	10207348	259696		9
+Klinik Rao	178, Jln Langat 1, Kajang	10178958	297466	6	9
+Klinik Lawrence	27, Jalan Bukit Mewah 11, Kajang	10180038	298971	6	9
+Klinik Aishah	61A, Jalan Tok Lam, Kuala Terengganu	10313856	533303	6	9
+Klinik Medbay	Jalan Pjs 1/50, Taman, Petaling Utama Av, Petaling Jaya	10164999	307891		9
+Klinik Kucai	43, Jln Kuchai Maju 17, Petaling	10169266	308864	6	9
+Klinik As-Salam	69-71, Jalan 7/7c, Bandar Baru Bangi	10177434	297098	5	9
+Klinik As-Salam	Medan Meru Bestari, 23, Jalan Meru Bestari A2, Ipoh	10107499	467301	6	9
+Klinik Hon	1608, Ground floor, Jalan Rasah, Seremban	10193678	269770	5	9
+Klinik Medicare	15, Jalan Bangsar, Bandar Kuala Lumpur	10168019	312931	5	9
+Klinik Kita	40, Jalan Pandan 2/1, Ampang	10174040	313551	5	9
+Klinik Britain	18, Jalan 34/154, Cheras (Kuala Lumpur)	10174844	305791	6	9
+Klinik Goon	45, Jalan Manis 4, Kuala Lumpur	10174263	308951	6	9
+Klinik Leong	208, Jalan Mahkota, Kuala Lumpur	10173228	312923	5	9
+Klinik Malaysia & Surgeri	35 Jalan Bunga Tanjung 9C, Pandan Indah	10176279	312044	5	9
+Klinik Maluri	198, Jalan Mahkota, Ampang	10173208	312962	5	9
+Klinik Kaulsay	9a, Jalan Setiapuspa, Kuala Lumpur	10165797	313964	6	9
+Klinik Tropika	231 E, Jalan Burma, George Town	10031969	542469	5	9
+Klinik Hidayah	55G, Jalan Aliff, Johor Bahru	10372083	151007	6	9
+Klinik Amar	44, Jalan Tenggiri, Seberang Jaya	10040112	539169	6	9
+Klinik Lagenda	NO 5, Lorong Lagenda 8, Medaniaga Lagenda, Hutan Melintang	10093517	388470		9
+Klinik Redza	1 Persiaran Iskandar Perdana 5, Bota	10096883	435794	6	9
+Klinik Nagoke	No. 9, Laluan Sungai Durian, Tanjong Tualang	10105515	432684	6	9
+Klinik Rapha	471, Jalan Kota Kenari 3, Kulim	10056589	537037	5	9
+Klinik Kong	Lot 1061, Jalan Bintang Jaya 1, Bintang Jaya Commercial Centre, Miri	11399483	439811	5	9
+Klinik Ceria	32, Jalan Rotan Cucur, Batu Pahat	10295359	186365		9
+Klinik Purnaama	no 15, Jalan Perdana Heights 2/2, Sungai Petani	10050703	567152	5	9
+Klinik Avicenna	no 4a, bandar darulaman jaya,jitra kedah	10042016	624586	6	9
+Klinik Jannah	No. 106A, Jalan Baldwin 3,Jalan Pusat Perniagaan Baldwin, Batang Padang	10126353	419728	6	9
+Klinik Mico	70-A, Darul Aman Hwy, Alor Setar	10036830	613002		9
+Klinik Eirena	23-1, Jalan PJU 8/5a, Petaling Jaya	10160557	316510	5	9
+Klinik Baiduri	Damansara Perdana, Petaling Jaya	10160643	316516	5	9
+Klinik Akashah	Taman Segambut SPPK, Batu	10166037	318390	6	9
+Klinik Jay	22-A, Jalan BRP 7/2A, Bukit Rahman Putra, Sungai Buloh	10155721	322952	5	9
+Klinik Puspanathan	21 G, Jalan Dataran Selayang, Batu Caves	10167359	323800	5	9
+Klinik Rosh	117, Jalan Sibu, Off, Jalan Ipoh, Batu	10166974	321154		9
+Klinik Irma	Jalan Permai, Tanjung Malim	10151635	369401	5	9
+Klinik Daddy	13-G, 1, Jalan Dataran Selayang, Batu Caves	10167419	323725		9
+Klinik Daddy	etc, 1, 1-1 etc, 3, 3-1 etc, 5, 5-1, Jalan 57/10, Batu	10169205	322129		9
+Klinik Sejahtera	Jalan Sentosa, Kampung Melayu Batu 16, Rawang	10159737	330421	6	9
+Klinik Oasis	No G-10, Setapak	10168990	320904	5	4
+Klinik Oasis	Business Park, 37, Jln Lapangan Symphony, Ipoh	10111194	456145	5	9
+Klinik Sejati	No. 8-G, Jalan Paragon Utama 1, Paragon Utama, Batu Caves	10164102	323369	5	9
+Klinik Raja	No.28, Jalan Daya 7, Kepong	10163754	322263		9
+Klinik Khairat	Pangsamurni Titiwangsa, 2 Persiaran Gurney, Setapak	10172385	316880	6	9
+Klinik Suren	21, Jalan AU 2a/17 Taman Keramat, Ampang	10175085	317239	5	9
+Klinik Gopeng	6, Leboh Tasek (High Street), Teja	10116430	447396	5	9
+Klinik Phuah	98, Jalan Takong Datok, Gerik	10112977	542956	5	9
+Klinik MyFamily	B-G-14, Residensi Bistaria, Melawati	10176649	319702	5	9
+Klinik Cameron	No 2, Jalan Angsana 3, Tanah Rata	10138825	449282	6	9
+Klinik Primamedik	PUSAT PERNIAGAAN, 50 & 51, JALAN PPBR 3/4, Jalan Bukit Residen, Kuala Lipis	10205253	418057	5	9
+Klinik Simon	55, Lebuh Lapangan Siber 1, Ipoh	10111071	454555		9
+Klinik Manalan	725, Jln. Kuala Kangsar, Ipoh	10110564	465153	6	9
+Klinik Adham	23, Jalan Enau 2, Skudai	10361392	156536	6	9
+Klinik Muru	36 Jalan Kolam Ayer, Johor Bahru	10373657	147157	5	9

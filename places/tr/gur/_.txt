@@ -1,0 +1,401 @@
+#3_55_82 3_53_83 3_53_80 3_62_82 3_57_82 3_73_80 3_60_81 3_52_76 3_53_76 3_55_79 3_53_77 3_69_73 3_53_79 3_52_79 3_52_80 3_71_77 3_58_82 3_51_80 3_63_76 3_53_78 3_53_81 3_52_81 3_57_81 3_59_81 3_54_81 3_81_82 3_54_76 3_53_82 3_52_82 3_56_73 3_57_73 3_55_73 3_59_72 3_60_78 3_58_81 3_59_78 3_59_73 3_61_73 3_58_73 3_58_80 3_72_82 3_63_75 3_58_72 3_56_75 3_54_77 3_60_72 3_78_77 3_64_75 3_62_73 3_74_74 3_63_73 3_72_76 3_64_72 3_65_72 3_66_72 3_64_73 3_65_73 3_67_72 3_59_82 3_77_81 3_68_73 3_66_73 3_68_72 3_56_80 3_70_74 3_79_81 3_60_75 3_54_75 3_65_79 3_69_77 3_54_74 3_61_75 3_70_73 3_71_82 3_54_79 3_54_80 3_54_78 3_55_74 3_55_75 3_55_77 3_55_76 3_56_74 3_57_74 3_57_76 3_55_78 3_56_76 3_55_80 3_56_77 3_57_78 3_57_77 3_65_80 3_74_81 3_56_78 3_57_80 3_56_79 3_55_81 3_58_75 3_57_75 3_56_82 3_70_76 3_61_74 3_54_82 3_80_82 3_54_83 3_55_83 3_86_76 3_74_77 3_58_74 3_76_81 3_76_76 3_59_74 3_60_74 3_61_79 3_62_75 3_63_74 3_71_81 3_64_74 3_65_75 3_71_83 3_72_74 3_81_74 3_65_74 3_58_76 3_58_77 3_60_76 3_60_77 3_59_77 3_59_76 3_59_79 3_58_79 3_60_79 3_61_77 3_67_82 3_80_75 3_61_78 3_62_78 3_63_78 3_62_77 3_62_76 3_82_82 3_64_79 3_61_76 3_66_74 3_68_75 3_67_74 3_68_74 3_66_76 3_65_76 3_67_76 3_68_76 3_69_75 3_63_79 3_70_77 3_74_73 3_71_74 3_68_78 3_69_79 3_70_79 3_70_78 3_67_79 3_72_72 3_59_80 3_61_80 3_61_81 3_63_80 3_62_79 3_62_80 3_64_80 3_63_81 3_75_81 3_66_81 3_67_81 3_69_81 3_69_80 3_60_82 3_61_82 3_62_81 3_63_82 3_65_82 3_66_82 3_71_72 3_72_73 3_73_73 3_71_75 3_71_80 3_72_80 3_72_81 3_72_78 3_73_74 3_73_75 3_73_81 3_73_82 3_74_80 3_74_79 3_70_81 3_74_82 3_74_76 3_64_83 3_80_81 3_64_82 3_75_73 3_75_75 3_76_78 3_76_75 3_75_76 3_76_77 3_77_78 3_77_74 3_77_75 3_80_74 3_79_82 3_78_79 3_79_79 3_82_75 3_75_79 3_75_80 3_65_83 3_66_83 3_68_83 3_69_83 3_70_84 3_70_83 3_69_82 3_80_76 3_81_76 3_80_77 3_81_77 3_77_79 3_77_80 3_78_81 3_78_80 3_77_82 3_78_82 3_75_82 3_80_80 3_83_82 3_81_81 3_82_81 3_76_80 3_82_74 3_83_74 3_83_75 3_82_79 3_84_77 3_84_76 3_85_76 3_84_74 3_86_78 3_88_79 3_88_78 3_86_77 3_83_81 3_85_81 3_87_76 3_88_74 3_85_82
+Gürbüzler Kuruyemiş	35. Sk. no:7/E, Muratpaşa	3069684	3688897	33	4
+Mezza Gurme	Yunus Emre Cd. No:26 D:G, Alanya	3199133	3654832	1	9
+Tekin Gurme	Özcan Seyhan Cad, 34. Sk. No:10, Silifke	3393052	3638164	1	9
+Renault Gürsoy	Gazi Mustafa Kemal Bulvari 546, Mersin	3451764	3673955		9
+Demircanlar Gurme	İstemihan Talay Cd. NO:42, Yenişehir	3458120	3679353	1	9
+Hatay Gurme	Kayışdağı Cd. Metal İş merkezi, Ataşehir	2910741	4097926	1	9
+Gurdal Magazasi	Atatürk Cd. No:6, Osmangazi	2906878	4018135	33	9
+Nelipide Gurme	Bağdat Cad. 199/B, Kadıköy	2905514	4097415	1	9
+Labada Gurme	Umutkent Sitesi NO:15, Merkezefendi	2902432	3777796	3	9
+Gurme Bahçeşehir	Atatürk Bulvarı 20A, Kırıkkale	2869233	4106698	1	9
+Gursoy Computer	Kiptaş Evleri Karşısı, Murat Çeşme, Yunus Emre Cad, Çalıkuşu 1 Sk., Büyükçekmece	2853842	4101485		9
+Gürem İşkembe	Albay Yunus Dirik Cd. No: 42/A, Silivri	2824744	4107675	1	9
+BaŞAk Gurme	Kayaşehir Bulvarı 61, Başakşehir	2877201	4112625	17	9
+Gurmania Moda	Moda Cd. No:61, Kadıköy	2902574	4098684	33	9
+Namlı Gurme	Mumhane Cd. No:6, Beyoğlu	2897783	4102375	1	9
+Varol Gurme	Gazi Mustafa Kemal Blv, Merkezefendi	2908557	3778334	3	9
+Gürpınar Kuyumculuk	Mimar Sinan Cd. No:21/A, Uşak	2940459	3867926	33	9
+Antre Gurme	Eskişehir Karayolu No:38, Kütahya	3000672	3944520	1	9
+Güral Ocakbaşı	Porselen Sokak 8, Kütahya	3005058	3937886	1	9
+Guru Kahve	2755. Sokak 3, Afyonkarahisar	3053950	3881495	2	9
+Kasap Gurme	Cumhuriyet Bulvarı 85B, Aksaray	3401785	3837739	33	9
+Gureller Elektronik	Turan Güneş Blv. No:98, Çankaya	3285650	3986449	33	9
+Gursu Kaymakamligi	Seyran Sk. No:3, Gürsu	2919434	4021720		9
+Gursu Belediyesi	Beşevler Caddesi 5, Gürsu	2919150	4021766		9
+Güresen Mobilya	Koçak Sk. No:79, 06360, Altındağ	3290139	3996236	33	9
+Gurbet Ciğer	Göktürk Cd. No:92, Tuzla	2930673	4084434	1	9
+Marin Gurme	metropol avm cadde katı, Ertuğrul Gazi Sk, Ataşehir	2912238	4099396	3	9
+Gurme Waffle	Dinçerler Cd. 35-A, Zile	3587892	4029808	2	9
+Gurdal Hotel	Gülbahar Hatun Cd. No:176, Vakfıkebir	3927739	4104819	4	9
+Gürel Garden House	Sahil Mahallesi Yeşilyurt Sokak No:11 Küçükkuyu, Yeşilyurt Sokak, Ayvacık	2659094	3954498	4	9
+Sosedi Gurme Liman	33. Sk. 22 AA, Konyaaltı	3060917	3684833		4
+Gürses Apart Otel	Açıkalın Sk. No:7, Alanya	3200360	3654458	4	9
+Hancı Gurme Hacet	Hasan Akçalıoğlu Cd. No:10/B, Alanya	3200715	3654718	33	9
+Güre Termal Resort	Kaplıca Caddesi 32/2, Edremit	2688530	3958891	4	9
+Güre Marina Restaurant	İzmir Çanakkale Yolu No:23, Edremit	2687843	3958615	1	9
+Gürsel Akay Bisiklet	Bağdat Caddesi 204, Kadıköy	2905356	4097466	33	9
+Gurme Bahçeşehir Mall of	Ziya gökalp mahallesi Süleyman Demirel Bulvarı, Avm Mall of Istanbul, Başakşehir	2880664	4106428	3	9
+Toyota Plaza Gürses	İstoç, 1. Cd. No:8, Bağcılar	2883749	4106401	33	9
+Gürlek-Nakipoğlu Lisesi	Çolak İbrahim Sokağı No:15, Bakırköy	2888471	4099677	10	9
+Halkbank Gürpınar Şubesi	Gürpınar Cd. No: 24A D:1, Beylikdüzü	2860768	4099437	12	9
+Manyas Çiftliği Gurme	Akçam Cd No:5, Beşiktaş	2900811	4108665	33	9
+Gürpınar Sefa Restaurant	Gurpinar Mah, Çivril	2971686	3842125	1	9
+Suzan Gurcanli Ortaokulu	Tepebaşı	3052661	3978217	10	4
+Özel Gürlife Hastanesi	Akınsel Sk. No:1, Tepebaşı	3053510	3979525	5	9
+Özel Gürçağ Anaokulu	3072. Sokak 43, Çankaya	3265960	3986870	10	9
+Diva Gürselpaşa Şubesi	Aliya İzzet Begoviç Blv No:19 D:59135212, Seyhan	3525955	3702211	33	9
+Gurme Kebab Restaurant	Müze Cd. no:34, Nevşehir	3483255	3864431	1	9
+Pastırmacı Hayrullah Gurme	Kocasinan Blv. No:116	3548211	3873010		9
+Dominos Pizza Gursu	Zafer Mah M. Emin Akçayiğit Caddesi D:1/1 B Blok, Gürsu	2918625	4021955	1	9
+Köyce Gurme Restaurant	Yıldız Apt, Dersaadet Cd. No:38D, Tuzla	2933260	4087289	1	9
+Gurme Steak House	Sapanca Yolu Cd, Kartepe	3006924	4072927	1	9
+Güre Liman Cafe and Bistro	Rıhtım Cad no 2, Edremit	2688116	3958558	2	9
+İsmet Akbulut Karadeniz Gurme	12. Sokak No:191/A, Savaştepe	2762671	3934859	1	9
+Kadriye Kemal Gürel İlkokulu	Plevne, Altıeylül	2789236	3962160	11	9
+Gürdal Fidan Kuaför Özlüce	Muammer Aksoy Cd. gölpark 2 sitesi a blok altı no:52/30, Nilüfer	2891107	4022557	33	9
+Renault Gürses Basın Ekspres	BASIN EKSPRES YOLU, Cemal Ulusoy Caddesi 9, Cemal Ulusoy Cd. NO:45, Bahçelievler	2881150	4101317	33	9
+Gürpınar Azime Yılmaz İlkokulu	Avrupa Cd. No:8, Beylikdüzü	2861459	4099287	10	9
+I guru cafe lounge bar	Galata Kulesi Sk. No: 10, Beyoğlu	2897364	4102533	2	9
+Molla Semsettin Gurani Cami	Tirendaz Sk. 1/2, Fatih	2896033	4101628	8	9
+Mesut GÜRdal HaİR DesİGn	Poyracık Sok. 25/ A, Şişli	2899585	4105203	33	9
+Gürlek Yorulmazlar BALIK Restoranti	uşak banaz Gürlek köyü yorulmazlar Balık Restorantı	2966550	3882185	1	9
+Ayten Usta Gurme Restoran	Parklar Sokak, Tepebaşı	3048649	3978256	1	9
+Kuveyt Türk Gürsu Şubesi	Şht. Cüneyt Yıldız Cd. No: 26/A, Gürsu	2918779	4021725	12	9
+VakıfBank Gürsu/Bursa Şubesi	Zafer Mahallesi Celalbey Sokak No:24/A, Gürsu	2918777	4021750	12	9
+Ozdilek Bursa Gursu Hipermarket	Şehit Cüneyt Yıldız Caddesi 118A, Gürsu	2918676	4021190	33	9
+Feza Gürsey Bilim Merkezi	Şht. Ömer Halisdemir Blv No:154, Altındağ	3287982	3996839	21	9
+Op. Dr. Ayşen Gür Usluer	372/14. Sk. No:17, Bornova	2721165	3844852		4
+Engin Can Gure Primary School	4, Ferhat Paşa Cd, Esenler	2888237	4103983	10	9
+Gürses Dental Kayseri Diş Hastanesi	Atatürk Blv. No:49/A, Kocasinan	3548084	3872419	6	9
+Gürsu Cüneyt Yıldız Devlet Hastanesi	Zafer Mehmet Müezzinoğlu Cad No:52, Mehmet Müezzinoğlu Cad No:52, Gürsu	2917330	4022531	5	9
+Diş Hekimi Gürkan Metin - Dream Smiles	Ali Çetinkaya Blv No:9, Konak	2714122	3843491	6	9
+Özel Güre Huzur Evi ve Yaşlı Bakım Merkezi	ÇAMLIBEL MAHALLESİ ZÜBEYDE HANIM CADDESİ NO : 3 GÜRE, Edremit	2686991	3958684	28	9
+Farkı Şahane Organik Gurme Şarküteri ve Kahvaltı Salonu	Muratpaşa Mahallesi, Haşıl Efendi Caddesi No;14, Yakutiye	4127158	3990369	1	9
+Gurmar	Önder Cd. 79/A, Gaziemir	2713337	3832442	17	9
+Gurmar	Poligon, İnönü Cd. No:584, Konak	2707988	3839397	17	9
+Gürkanlar	Dr. Besim Ömer Cd. No:2, Keçiören	3287176	3997834	17	9
+Gürpınar	Kayseri Melikgazi GÜRPINAR	3570571	3871350		9
+Gürler	Gençosman Cd. 21/A, Selçuklu	3246033	3789240	33	9
+Gurbuzler	150. Sk. Çarşısı No:, Elazığ	3917580	3867015	33	9
+GÜRsoy Emlak	Dumlupınar Cd. No:45-47/C, Kapaklı	2798126	4132873		9
+Kuaför Gürkan	Öz Topuz Cd. No:21, Beşiktaş	2902732	4106388	33	9
+Gurkanin Yeri	Çarşı Cd. No:6, Ayvalık	2665880	3933173	1	9
+Gürsoy market	221. Sk, Çine	2806079	3761280	17	4
+Gürbüzler Kuruyemiş	Bingöl Yolu Üzeri, Elazığ	3926327	3863423	17	9
+Gürsu Balıkçısı	No:20, 436. Sk. No 20/c, Konyaaltı	3063336	3686832	1	4
+Gurme ocakbaşı	Çavuş Mah Üsküdar Cad :115/1, kent meydanı, Şile	2960875	4117373	1	9
+Ciftlik Gurme	köylü market yanı, Alanya	3202684	3654696		9
+Mezeci & GURME	Prof. Dr. Türkan Saylan Cd. 47/A, Gaziemir	2713091	3832166	1	9
+Gurme Garden	Haydar Aliyev Bulvarı 63, Balçova	2704283	3840804		9
+Gürleyen Hotel	Anadolu Cd. NO:933, Çiğli	2706645	3849111	4	9
+Gurme CarrefourSA	6718. Sokak 68A, Karşıyaka	2708825	3848619	17	9
+Gürtat Bostanlı	Şehitler Blv No: 16, Karşıyaka	2709910	3845794		9
+Gürmar Market	Cengiz Han Caddesi 35-2, Bornova	2724404	3846593	17	9
+Gürtat Nergiz	Ali Alp Böke Cd. No:129, Karşıyaka	2710674	3846669		9
+Ottoman Güre	Barış Sk 9/3, Edremit	2687772	3958533	1	9
+Gureler Mobilya	5617. Sk. NO:2, Bornova	2718541	3842840	33	4
+Gerdan Gurme	gediz caddesino:16, Gediz Cd. D:A, Bornova	2720987	3846165	1	9
+Gürtat Bornova	Mustafa Kemal Cd. 34/A, Bornova	2721597	3846523		9
+Kebap Guru	Cruise Port, Kumbahçe Mah Yolcu Limanı, İskele Cd. No: 15, Bodrum	2743942	3702439	1	9
+Gurup Otel	Müftü Yakup Önes Cd, Bodrum	2743001	3703416	4	9
+Küçükköy Gurme	2340. Sokak 1, Efeler	2781284	3785160		9
+Alibey gurme	Girne Blv. No:123, Efeler	2782628	3784759	1	9
+Felovia Gurme	Kışla Sk. no:1A, Mudanya	2887678	4038171	33	9
+Baykan and Gurkan	Ümran Sokağı no:18/A, Bakırköy	2882299	4096140	33	9
+Apple Gürgençler	Konya Yolu 2, Yenimahalle	3283127	3995009	33	9
+Gurup Aydınlatma	İzmir Yolu Cd No:140 D:C, Nilüfer	2897407	4021214	33	9
+Mahalle gurme	Tütüncü Mehmetefendi Cd. No:55/D, Kadıköy	2906579	4097785	17	9
+Guruplar Mobilya	Masko Sanayi Sitesi Yolu Masko Mobilyacılar Sitesi D:11/A Blok No:15, Başakşehir	2879525	4106560	33	9
+Gürsel Turizm	Gülbahar Cd. No:32, Bağcılar	2881474	4103267	4	9
+Dalya Gurme	Atakent Mahallesi 242 sok. No:6j, Küçükçekmece	2878383	4103751	1	9
+GurmeFikirler Cafe	Çerkezköy Organize Sanayi Bölge Müdürlüğü Ticaret Merkezi, Kapaklı	2797663	4131464	2	9
+Gurmania Bakırköy	Yakut Sk. No:28, Bakırköy	2887191	4097896	33	9
+Gürmen Group	Kızılcık Sk. No:23, Güngören	2888325	4100943	33	9
+Sarıhan Gurme	58. Bulvar Cd. 11-1, Zeytinburnu	2890395	4099344	1	9
+Gurme Kardeşler	Malkoçoğlu Caddesi No:2, Bayrampaşa	2891537	4103724		9
+Galaktos Gurme	Tersane Cd. No:62, Beyoğlu	2897156	4102325	1	9
+Gurmeköy Acıbadem	Acıbadem Cd. No:214/A, Üsküdar	2905385	4101255	33	9
+Keyif Gurme	İmam Feyzullah Sk. No: 1A, Şişli	2899779	4106869		9
+Gürbüz Grup	Ercan Han, Büyükdere Caddesi 121, Şişli	2900185	4107003	33	9
+Ünlüer Gurme	38880, Soğanlık Caddesi No:7, Kartal	2921220	4090787	1	9
+Gurme Büfebu	Nisbetiye Caddesi 9B, Sarıyer	2904590	4108538	3	9
+Batıköy Gurme	Bülent Ecevit Blv No:54/B, Tepebaşı	3044411	3979622	33	9
+Güray Müze	Dereyamanlı Cd, Avanos	3483489	3871018	21	9
+Mir gurme	Atatürk Bulvarı 99, Talas	3555539	3868795	33	9
+Çemen's Gurme	Aşık Veysel Bulvarı 20, Melikgazi	3552667	3872382	1	9
+Gürsu Noterliği	Beşevler Cd. No:1, Gürsu	2919156	4021856		9
+Sahil Gurme	Kartal Dragos Sahil, Turgut Özal Blv. No:53	2917055	4089370	1	9
+Organik Gurme	Altınışık Sk. No:18/1, Serdivan	3034682	4077565	17	9
+Gürkan Duman	Mali Müşavirler Sokak 8, Serdivan	3036481	4075757	33	9
+Memleket Gurmesi	Kenan Sofuoğlu Cd, Serdivan	3036412	4075859	17	9
+Ali Gür	Arabacıalanı Mh. Mert Sk. Serdivan, AVM No: 25/44	3036608	4077847	33	9
+Gürçayır Belediyesi	Sivas Kayseri Caddesi No:51, Şarkışla	3634901	3932358		9
+Gürsoylu Magazalari	Soysal Cami, Soysal Cami Sokak 5, Ünye	3728699	4112911	33	9
+GÜRpinar İLkokulu	Gürpınar Köyü Yolu, Of	4029667	4083335	10	9
+Gürgendibi Restoran	Gürgendibi restaurant, Çamlıhemşin	4107106	4097064	1	9
+Gürmar Çeşme Mağazası	No: 119, Atatürk Blv, Çeşme	2631271	3832795	17	9
+Gural Premier Tekirova	Tekirova Mahallesi, Şehit Er Hasan Yılmaz Cd. No:4, Şht. Er Hasan, Kemer	3053074	3650059	4	9
+Güral Premier Belek	iskele Mevki, Serik	3106038	3685173	4	9
+Gürses Auto Sound	Çevikler Sk. No:13, Alanya	3200901	3654891	33	9
+Hancı Gurme Oba	Oba Mahallesi, Eski Gazipaşa Caddesi No 12, Metro Grosmarket Karşısı, Alanya	3203935	3654015	33	9
+Galeria Gurme Restaurant	Fatih Cd, Alanya	3204240	3653228	1	9
+Yulia Gurme bakkal	Demokrasi Blv. No:54, 07600, Manavgat	3143974	3678238	17	9
+Gürmar Özdere Mağazası	Atatürk Blv. No:110/A, Menderes	2709567	3802119	17	9
+Gürmar Gaziemir AVM	Akçay Cd. No:176, Gaziemir	2713478	3833120	17	9
+Gürel Oto Plaza	Akçay Cd. No:28, Gaziemir	2713583	3835873	33	9
+Gürmar Hatay Mağazası	İnönü Cd. No: 311/A, Karabağlar	2710792	3840115	17	9
+Gürmar Balçova Mağazası	Onur, Ata Cd. No: 64/A, Balçova	2705802	3839181	17	9
+Gürbüz Erkek Kuaförü	48. Sk. No:5, Karabağlar	2708197	3839289	33	4
+Gümüşlük Kebap Gurme	Atatürk Cd. No: 8, Bodrum	2724681	3705305	1	9
+Çıngıloğlu Gurme Şarküteri	Gazi Mustafa Kemal Bulvarı 8, Bodrum	2725889	3700291		9
+Gürmar Buca Mağazası	Mahallesi, Menderes Cd. 83/1, Buca	2716508	3838996	17	9
+Gürmar Yeşilyurt Mağazası	Ordu Cd. No:99, Karabağlar	2711505	3839592	17	9
+Gürmar Şemikler Mağazası	Ordu Blv No:194, Karşıyaka	2709796	3847227	17	9
+Gürmar Atakent Mağazası	Yalı Mah, Caher Dudayev Blv No: 123/1, Karşıyaka	2708836	3846759	17	9
+Gürkaynak Diş Kliniği	Kültür Mahallesi, Cumhuriyet Bulvarı, No:135 Adil Bey Apt. D:1, D:2, Konak	2713583	3843053	6	9
+Gürel Tower Residence	Gazi Osman Paşa Blv. No:26, Konak	2713684	3842500	32	9
+Güre Termal Resort	Edremit Caddesi 34	2689466	3961304	4	9
+Güre Hayal Kahvesi	Cumhuriyet Mahallesi, Barış Sk No: 262, Edremit	2687838	3958556		9
+Alsancak 1924 Güre	Barbaros 2. Sokak 4/3, Edremit	2687988	3958590	1	9
+Gürmar Bornova Mağazası	3. Sk. No: 3 D:B, Bornova	2722014	3846690	17	4
+Gürmar Bornova 2	Kazım Karabekir Cd. No:38, Bornova	2722238	3846471	17	9
+Gürmar Manavkuyu Mağazası	Alija İzetbegovic Caddesi No:33/A, Bayraklı	2718772	3845953	17	9
+Gürmar Özkanlar Mağazası	Mustafa Kemal Cd. 127/2 A, Bayraklı	2720176	3846085	17	9
+Gürkan Çiçekçilik Çikolata	Bahtiyar Tosunbaş Cd. No:30/B, Yunusemre	2741347	3861855	33	9
+Maya Gurme salihli	899. Sokak 20, Salihli	2810379	3847608	1	9
+Onhann Gurme Avlu	Avlu Alışveriş ve Yaşam Merkezi, 8054. sokak No:40-1, Altıeylül	2790071	3965204	1	9
+Z Plus Gurme	Armağan Cd. No:1/N, Osmangazi	2896070	4024901	1	9
+Hıdır Gürbüz Kuaför	Hasan Ali Yücel Sok. Hoşgör Apt, No:21 D:2, Kadıköy	2905469	4097275	33	9
+Gurel Driving Course	Kirazlı Cd. Önka İş Merkezi No:8, Bağcılar	2883221	4103402	10	9
+Gurbuz Restaurant Winery	Yeni Sokak 27, Lüleburgaz	2756246	4128398		9
+Gürses Düğün Sarayı	101. Sk. No:1, Esenler	2888218	4103728		4
+Gures Ihtisas Kulubu	Çıngıraklı Bostan Sk. NO.39, Fatih	2895222	4101165	24	9
+Namlı Gurme Göktürk	Göktürk Caddesi 2, Eyüpsultan	2888704	4117721	1	9
+Gürhan Hukuk Bürosu	Çayyolu Mahallesi Saltoğlu Bulvarı 2709 Sokak, Ihlamur Villaları No:18, Çankaya	3269803	3987699		9
+Gurme Restaurant Cafe	Memet Akif Ersoy Blv, Pamukkale	2912240	3791766	3	9
+Kanuni Gürler Motorsiklet	Sultan Veled Cd. No:30, Karatay	3249878	3787707	33	9
+32 Gurm Et	Keçiborlu	3029968	3794290	33	4
+Antre Gurme Kitchen	Isparta	3056534	3778128	1	4
+Güray Sürücü Kursu	Akbur Sk. No:37/A, Uşak	2940831	3867179	10	9
+Gürbüz İnşaat Emlak	Haşim Benli Blv. No: 37/A, Tavşanlı	2949396	3954354		9
+Guru Anadolu Mutfağı	1341. Sk. No:14, Afyonkarahisar	3050338	3877946	1	4
+Spoticar Gurses Afyon	Atatürk Blv. No:9, Afyonkarahisar	3049149	3877862	33	9
+Salon Mustafa Gür	1. İstasyon Caddesi 18A, Karaman	3321416	3718615	33	9
+Erdem Yazdağ Gürselpaşa	Gürselpaşa Açelya apartmanı 75710 Sokak No:3, Seyhan	3525824	3702084	33	9
+K'apça Gurme Tatlar	46008 SOK NO:18/B E BLOK, Seyhan	3525269	3698936	1	9
+Ziya Hizar - Gurselpasa	Aliya İzzet Begoviç Bulvarı 39A, Seyhan	3526741	3702103	33	9
+Gürış Inşaat ve Mühendislik	Ankara Caddesi No:222, Gölbaşı	3280432	3974207		9
+Gurlek Milli Kiyafetler	Anafartalar Kale Mahallesi, Çıkrıkçılar Ykş. No:40, Altındağ	3286028	3993838	33	9
+Feleksiz Sonradan Gurme	Büklüm Caddesi 52A, Çankaya	3286117	3990801	1	9
+Güret Izgara Salonu	Cami Sk. No:27, Gürsu	2919390	4021747	1	9
+Gürsu Simitçi Dünyası	Şht. Cüneyt Yıldız Cd. no:102/A, Gürsu	2918728	4021354	2	9
+Gurup Cafe & Restaurant	Dr. Ziya Kaya Blv. No:23, Gemlik	2915342	4043200	2	9
+Bodrum Gurme Cafe	Sahil Sk. No:11, İzmit	2988071	4076037	2	9
+Akademi Gurme Restaurant	1 Nolu Cd. No:26, Tuzla	2940175	4088043	1	9
+Gurme Kokorec Seymen	Seymen İzmit Yalova Yolu No:133,Körfez, 41245, Başiskele	2991295	4071241	1	9
+Ali Usta Gurme	Gaziler caddesi, Yeniçeri Sk. 27/A, Şahinbey	3738424	3706124	1	9
+Ali Usta Gurme	Şerif Kendircioğlu Cd. NO:2/E, Şahinbey	3739189	3706040	1	9
+Adana Şalgamcısı Gürbüz	Atatürk Blv. No:1 D:b, Şahinbey	3737896	3706285		9
+Gürkan Tarim Makinalari	E-90 Karayolu Ş.Urfa Yönü Sokak 72, Nizip	3780488	3699944		9
+Gürgentepe Devlet Hastanesi	Hastane Sok, Gürgentepe	3760272	4078757	5	9
+Meşhur Gurme Pilavci	Ulus Caddesi 4A, Altınordu	3791219	4097566	1	9
+Maksima Güre Konutları	Giresun	3832306	4091866	32	4
+Gurme mantı cafe	Tahsin coşkan cad No:28/1 5/B, Abana	3400763	4197828	2	9
+Şekerci Mehmet Gürbüz	Kurtuluş Cd. No:49/b, Sinop	3515055	4202432	33	9
+Gürpınar Alabalık Tesisi.	gurpinar mahallesi of trabzon	4028167	4084396	1	9
+Huseyin Gurkan Lisesi	Prf. Dr. Adil Surat Cd, Arhavi	4130635	4134678	10	9
+Saka Gurme Kumpir&Burger	Reha Midilli Cd. no24/b, Foça	2675486	3866759	1	9
+GÜRBÜZLER Ahşap Hazır Mutfak	737. Sk. no:34, Fethiye	2913562	3663812	33	4
+Gürmar Ataşehir 2 Mağazası	8229/1. Sk. No:3, Çiğli	2705136	3849290	17	4
+Gürmar Yeni Girne Mağazası	Girne Blv No: 226/B D:C, Bayraklı	2711552	3847479	17	9
+Dr. Tülin Gürel Kocatepe	Ataköy 9. Kısım A3-A Daire:2 Bakırköy	2884900	4097591	6	9
+Gürel Özgür Spor Salonu	No:, Asya Sk. No:6, Avcılar	2872471	4098099	24	9
+Mahir Gurlek Elementary School	235. Sk. 2-1, Esenyurt	2868917	4102050	10	4
+Gurkan Kubilay Saglık Merkezi	Kasap İsmail Sokak 1, Kadıköy	2904093	4099301	6	9
+Etiler Gurme Kasabı & Izgara	Küçük Bebek Cd. No:25/B, Beşiktaş	2904472	4108007	1	9
+İznik Çini Mehmet Gürsoy	Germiyan Caddesi 52, Kütahya	2997912	3942185	21	9
+Nafi Gural Fen Lisesi	Metehan Sk. No:1, Kütahya	3004269	3938396	10	9
+Fatma Mithat Gürsoy Ilkokulu	3121/28 Nolu Sk. No2, Aksaray	3401789	3838763	10	9
+Yağcı Gıda Gurme Mağazası	Camikebir Mahallesi Camikebir caddesi Melikgazi No:13-9	3548574	3871918		9
+Prof. Dr. Timur GÜRGAN	2124. Cd No: 4, Çankaya	3276973	3991310		4
+Gürkan Şef Steakfood Ankara	Kuzu Effect Shopping Center, Zülfü Tiğrel Cd. No:1/5/138, Çankaya	3282865	3984534	1	9
+Tost Arasi Gurme Kerem	Mahallesi, Azerbaycan Cd. No:107, Çankaya	3282875	3992244	1	9
+Gursu Kapali Spor Salonu	Tınaztepe Cd, Gürsu	2918847	4021198	24	9
+Türkiye İş Bankası Gürsu Şubesi	Şht. Cüneyt Yıldız Cd. No:16A, Gürsu	2918797	4021805	12	9
+Ali Gür İst Marina	Seyir Katı, Ankara Cd. No:167/222, Kartal	2920551	4088440	33	9
+Afiyet Gurme Sarıyer Börekçisi	Saray Mahallesi AKSANAYİ SİT 1 KISIM, Site Yolu Sokak NO:61-64, Ümraniye	2911567	4102491	33	9
+Vodafone Düzce Gürsoy İletişim	Krempark AVM Karşısı, Camikebir Mahallesi İstanbul Caddesi no:67D, Düzce	3115152	4084026		9
+Samsun Toros Gurme Steakhouse	1246 Cd. no:1 /A, Atakum	3627747	4130796	3	4
+Güralplar Prefabrik ve Gür Modül	Elazığ Organize Sanayi 3. Kısım	3929105	3862485		9
+Yüceli Köyü - Gurs vadisi	Yüceli köyü, Kızıltepe	4063609	3729404		9
+Gürgendağ Yaylası Zirve Lokantası	Unnamed Road, Trabzon	3940635	4082465	1	9
+Nihat Gürel Fen Lisesi	Şht. Polis Necip Karameşe Sk. No:1, Görele	3898960	4103416	10	9
+Ziraat Bankası Gürsu/Antalya Şubesi	Gürsu Mahallesi Atatürk Bulvari No: 183 A / 1 07070 Konyaaltı Antalya	3063116	3686316	12	9
+Derici Mustafa Gürbüz Anadolu Lisesi	Turgut Özal Bulvarı 4. Sokak 1, Kuşadası	2727071	3787994	10	9
+Beyaz Konak Gure Butik Otel	Güre Köyü Yolu No:20, Edremit	2689945	3961278	4	9
+Seyir Teras Kafe-Kavurmacılar,Güre	Kavurmacılar mahallesi 3.sokak no:19 Güre,Edremit	2689776	3962602	2	9
+TarİHİ TaŞ Firin GÜRsel Kavan	Abdal Cd. No:39/A, Osmangazi	2906796	4018687	33	9
+Diş Hekimi Halil Gürsel Ayşit	Şair Fuzuli Sk. No:17, Fatih	2894431	4101506	6	9
+Profesor Kaya Gursel Ilkogretim Okulu	Badem Sokak 17, Eyüpsultan	2893626	4107499	10	9
+Aksaray Kaçmaz Emlak Duru Gurup	906. Sk. 4 A, Aksaray	3402087	3837146		4
+GURU SOVAN Kuru Fasulye & Pilav	Atatürk Blv. No:62/C, Kocasinan	3548081	3872514	1	9
+Ziraat Bankası Gürsu/Bursa Şubesi	Zafer Mahallesi Şehit Cüneyt Yıldız Caddesi No: 8 A 16580 Gürsu Bursa	2918791	4021838	12	9
+Sahap Gurler Aile Saglik Merkezi	1229. Sk. No:12, Mamak	3295161	3990661		4
+Yeni Öz Gür Sürücü Kursu	Imami Azam Cd No:24, Pendik	2929916	4086485	10	9
+Nese I miss Güray High School	İstiklal Cd. D:11, Ümraniye	2913999	4101815	10	9
+Gurme Ocakbaşı Ordu Et Mangal	Ürünbey mahallesi, karanfil sokak no :1çikolata, parkı yanı, Gülyalı	3805961	4096714	1	9
+Gurler Gumusculuk Oltutasi and Hediyelik Esya	Yakutiye	4127790	3990873	33	4
+Gürsan A.Ş. Genel Müdürlük & Gürmar Merkez Depo	Sanayi Caddesi 17, Gaziemir	2716899	3830349	33	9
+Dedeman Güre-Nurhayat Thermal Resort & Spa	Kaplıcalar Caddesi 1, Edremit	2688599	3959131	4	9
+Gürkay Oto Lastik,Jant,Akü Tekirdağ	Kaportacı Sokak 1/1, Süleymanpaşa	2748611	4097050	27	9
+Gural Porselen Ist Bl Md Lugu	Halkali, Küçükçekmece	2880262	4104311		9
+Ali Gur Kuafor Tepe Nautilus AVM	Tepe Nautilus Avm, Kadıköy	2903161	4100000	33	9
+Dentist Korkut Gürsoy ( Side Smile Dental Clinic)	No: 32 Kat: 1, Kazım Karabekir Caddesi,SİDE, Manavgat	3140210	3678040	6	9
+Prof. Dr. Dolunay Gürses, Çocuk Kardiyolojisi Uzmanı	Park Yaşam Ofisleri Yalı Mah. 6523 Sok. 32/B Kat. 3 Daire. 303, Karşıyaka	2708214	3847873	6	9
+Milas Gürel Lök Anadolu Sağlık Meslek Lisesi	Cennet Caddesi 4, Milas	2777975	3729155		9
+Gürpınar Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi	Sayaca Cd. No:18, Beylikdüzü	2863272	4100761	10	9
+Dr. Jade Gurel Kadın Hastalıkları ve Doğum Uzmanı	Muhsin Yazıcıoğlu Cd. No:8/27, Çankaya	3280634	3990738	6	9
+Gürgençler	1913. Sk. 120-133, Yenişehir	3458964	3678316	33	4
+Gurmar	Betonyol Girişi Üçyol, Şükrü Saraçoğlu Cd. No:12 1/A, Konak	2712033	3840624	17	9
+Gürtat	İnönü Cd. No:357, Karabağlar	2710460	3840142		9
+Gurmexpres.com	Hadımköy Yolu Caddesi 149, Büyükçekmece	2862248	4107347	17	9
+Gürpınar	Kayseri Melikgazi GÜRPINAR	3570322	3871503		9
+GurebaTesbih	Çuhadarağa Sk. No2/A, Kadıköy	2902718	4099228	33	9
+Gurmedenalkayseri	Mehmet Akif Sk. No:1 D:A, Kocasinan	3548235	3872728	17	9
+Gurmewich	Milli Egemenlik Blv. No:36 D:C, Şehitkamil	3735132	3707204	3	9
+Gürburger	Fatih Cd. No:13, Giresun	3838424	4091697	3	9
+Gurme Restaurant	Akçakoca	3110161	4108575	1	4
+The Guru Urla	Çiçek Sokak, Urla	2675817	3833057	1	9
+Güreller Otomotiv	Cumhuriyet mahallesi Menderes caddesi 24 Kepez, Çanakkale	2639207	4009878	33	9
+Gural Porselen	Kütahya	3005031	3937889	33	4
+Gurme Fırın	1327. Sk. No:21, Konyaaltı	3063453	3689648	33	4
+Gürkan Elektronik	Ataseven Cd. 30-D, Selçuklu	3248952	3790584	33	9
+Kuaför Gürhan	Güller Pınarı Hasanakcalioglu cad 33/A, Hasan Akçalıoğlu Cd. 33A, Alanya	3201179	3654747	33	9
+Gursoy Motor	Müftüler Sk, Erdemli	3430849	3660853	33	9
+Naula Gurme	Fatih Cd. no:54/17, Alanya	3212167	3647243	1	9
+Gürevler Sitesi	Serik	3110801	3692276		4
+Gürtat Güzelyalı	Mithatpaşa Cd. No:887 D:1, Konak	2708927	3839809		9
+CM Gurme	Fatih Sultan Mehmet Cd. No 4 B D:1, Bodrum	2739640	3704584	17	9
+Gürmar Market	1690. Sk. No:9 A D:B, Karşıyaka	2711896	3845640	17	4
+Kofteci Gürsel	13. Sk. No:23, Dikili	2688907	3907051	1	4
+Güreler Camii	5533. Sk. No:8, Bornova	2719042	3843046	8	4
+Gurme begendi	Üniversite Cd. No:103/D, Bornova	2718086	3844213	1	9
+Gurdal Kuafor	225. Sk. No:29 Kat:1, Bayraklı	2719876	3845943	33	9
+Gürsu Market	Atatürk Blv. No:222, Turgutlu	2770480	3849505	33	9
+Gür Otomotiv	11 Eylül Blv. NO:119, Yıldırım	2915446	4020001	33	9
+Gürses Elektronik	Yeşillik Cd. 277 A, Karabağlar	2713500	3838143	33	9
+Gürsaç Mangal	Küçük Sanayi Sitesi 104 Sok No:143, Turgutlu	2771766	3848935	1	9
+Şar Gurme	Gülpare Sk. No:32/A, Süleymanpaşa	2755346	4098150	1	9
+Gürel Harita	Yaren Sokak 26, Marmaraereğlisi	2795351	4097614		9
+Gurme Cafe	Yeni Mah. Sanayi Cad, Stadyum Karşısı No: 10, Develi	3548587	3839219	2	9
+Güreşler Cam	325. Sokak 47, Küçükçekmece	2879801	4105463		9
+Fiat Gürses	Mehmet Akif İnan Cd. No:4, Esenler	2886685	4105413	33	9
+Gurme Kokoreç	İlyas Bey Cad. & Mutaf Sokak No:4, Fatih	2892575	4099487	1	9
+OSES Gurme	Necatibey Cd. No:61, Beyoğlu	2897777	4102468	1	9
+Gurcukızı Konakları	Portakal Yokuşu, Beşiktaş	2902912	4105380	4	9
+aya_gurkavakalabalık	Değirmen Alanı Caddesi 9, Döşemealtı	3051308	3695752	1	9
+Gürlesin Kumaş	573. Sk, Merkezefendi	2908694	3778308	33	4
+Gürtoklu Otomotiv	3301. Sk. No:35, Isparta	3056497	3778495	27	4
+Gursoy Muhendislik	Yavuz Cd. No:6 D:3, Başiskele	2993517	4071397		9
+Gür Maden	E-90 Karayolu, Çarşı, Aksaray	3399093	3826641		9
+Güral optik	Millet Cd. No:17 D:F, Melikgazi	3548969	3871964	33	9
+Gürler Emlak	Yukarı, Aziziye Mahallesi, Fuar Sk. No:1-B, Çankaya	3284831	3988710		9
+Gym Guru	Willy Brand Sk. 7/A, Çankaya	3285340	3988998	24	9
+Kral Gurme	Köşk Caddesi 81A, Melikgazi	3551957	3872017		9
+Gürsu İstasyonu	No:, Ankara Yolu Cd No:2, Gürsu	2919055	4019931		9
+Kuafor Gural	Şehitlik, Uslu Sokağı 15/A, Mamak	3289122	3993508	33	9
+Adıyamanbeyi Gurme	Giresun Cd. 43/A, Keçiören	3283667	3997071	1	9
+Köylüm Gurme	Hazeranlar Sk. No:17, Amasya	3582993	4065236	17	9
+ŞAŞI GURME	Fazlıoğlu Sokak 14, Şahinbey	3738606	3706165	33	9
+Gursu Property	Oğuzeli Yolu No:145 /A	3748816	3698005		9
+Gürbüz İlkokulu	Gürbüz Mh, Hani	4036322	3837854	10	9
+Foto Gürses	15 temmuz zafer meydanı hükümet konağı karşısı, Gümüşhane	3948062	4045919		9
+Gürdal Petrol Ltd. Şti.	Gülbahar Hatun Cd, Vakfıkebir	3928487	4104944	14	9
+Gürsoy Gayrimenkul	303. Sk. no:14-A, Altınordu	3788611	4098228		4
+Gürsoy Hotel	Devlet Karayolu Caddesi No:258, Arsin	3993497	4095436	4	9
+Ata Gurme Urla	Mithat Paşa Caddesi 2, Urla	2676945	3833603	3	9
+Gurses Sarajevo Hotel.	Sarımsaklı Bulvarı 3, Ayvalık	2666647	3926968	4	9
+meriç gurme şarkuteri	Siren Park Apt, Lefkoşa Sk 168.sokak, Edirne	2660055	4166441		9
+Gürsoy Cafe Restauran	Üzümlü Merkez sokak CamiYanindanSağadoğru 200MetreSonrasağda, Merkez, Kaş	2940267	3631634	1	9
+Gürses Otomotiv Fiat	Cumhuriyet Mah. Çevre Yolu Cad. Gürses Plaza, Alanya	3203413	3654216	33	9
+Ciftlik Gurme Mahmutlar	Barbaros Cd. No: 90 D:c, Alanya	3209689	3648732		9
+CanCan Gurme Kahvaltı	4009. Sk. No:6, Bodrum	2725827	3700588	1	4
+Gürkan Şef Yalıkavak	Çökertme Cd. No:1 D:b, Bodrum	2729165	3710523	3	9
+Gürhan Oto Aksesuar	Anadolu Cd. No:489, Karşıyaka	2710514	3847371	33	9
+Gürmar Çankaya Mağazası	Şair Eşref Blv. No:17, Konak	2713946	3842628	17	9
+Times Palace Güre	Kaplıca Caddesi No:344, Edremit	2688505	3958857	1	9
+Güre A Börek	Barbaros Meydanı, Edremit	2687848	3958614	1	9
+Herdan Gurme Kahvaltı	Mustafa Kemal Blv, Edremit	2695066	3960284	1	9
+Gürmar Altındağ Mağazası	Kemalpaşa Cd. No: 92, Bornova	2719885	3842562	17	9
+GURME Izgara & Çorba	6170. Sokak 3/2, Bornova	2722357	3843187	1	9
+Gürmar Çamdibi Mağazası	Rodop Lisesi Yanı, Burak Reis Cd. No:77 (Sıdıka, Bornova	2718880	3843755	17	9
+Taşfırın Gurme Restoran	İzmir Uşak Yolu no:20, Turgutlu	2768788	3848995	1	9
+Ali Güral Lisesi	25, Mehmet Akif Ersoy Cd, Kütahya	3000054	3941710	10	9
+Balköse GURME GIDA	Teknik Lise Caddesi 108/1, Altıeylül	2789831	3962975	17	9
+Erdal Gürdal Kuaför	Muammer Aksoy Caddesi 2, Nilüfer	2892613	4022792	33	9
+Gurme Peynir Dünyası	Koca Mustafa Efendi Cd. no26/A, Menteşe	2836655	3721623		9
+Gursel Akay Bisiklet	Bağdat Cad. 180A Demirbağ Apt, Not: Binamıza giriş caddedendir. Yan/, Kadıköy	2905091	4097499	33	9
+Gürev Alışveriş Evi	Derya Sk. No:23, Avcılar	2873240	4097784	33	9
+Molla Gurani Cami	Şht. Teğmen Hasan Hüseyin Aksoy Cd No:86, Bağcılar	2884896	4102454	8	9
+Molla Gürani Cami	Safa Cd. No:69, Pendik	2928376	4091454	8	9
+Gurme Bafra Pidesi	Derya 1. Sokak 2A, Bahçelievler	2884187	4100440	1	9
+Şevket Gürkan Kuaför	Avrupa Konutları 1 Sitesi. Sosyal Tesis Binası D:2/H, Küçükçekmece	2878851	4105012	33	9
+Salon Songül GÜRLÜ	Atakent, 242. Sk 6 A D:no:19, Küçükçekmece	2878376	4103744	33	9
+Gurme Et Lokantası	Turgutbey Cd. No:24, Lüleburgaz	2735250	4140812	1	9
+smmm uğur gürel	Koca Ağa Sk. Bayol İş Merkezi K:5 No:124, Çorlu	2779948	4115992		9
+Gülhan Gürbüz Beauty	Fahri Korutürk Cd. No:38/1, Bakırköy	2887449	4098015	33	9
+Gürpınar Yeşilkent İlkokulu	Kafkas Cd. No:1, Beylikdüzü	2862181	4100335	10	9
+Kevser Gurme Mantı	Mete Sokak 7A, Güngören	2888572	4100306	1	9
+Gurme Lounge Bosphorus	Yavuz Sinan mahallesi Ragıp Gümüşpala Caddesi, Çakşırcı Sk. No:10, Fatih	2896229	4102122	1	9
+Ali Gür Selamiçeşme	Mustafa Mazharbey Sok. 55/B, Kadıköy	2905416	4098072	33	9
+Guru Cafe Moda	Dr. Esat Işık Cd. 9/B, Kadıköy	2902607	4098583	2	9
+Nish Gurme Meze	Ortabahar Sokak 10, Kadıköy	2906711	4098392	2	9
+Baykan Gurkan Kuafor	Sosyal Tesisler, Abdi İpekçi Cd. No:32, Gaziosmanpaşa	2890349	4108859	33	9
+Gursel Cake and Pastry	Eski Beşiktaş Cd. No:45, Kağıthane	2897104	4107348	33	9
+Gürcü Kültür Evi	Selahattin Pınar Caddesi, Mevlüt Çvş. Sokağı No:4/5, Şişli	2899922	4106865		9
+Guru Kahve Yeşilyol	Yeşil Yol Cd. no:5, Afyonkarahisar	3054371	3875878	2	9
+Guryapi Toptan Perakende	MERKEZ, 1842. Sk. No:19, Karaman	3323242	3718303		9
+Gürçağ Private Schools	2518. Sk. No:5, Çankaya	3269881	3989045	10	4
+Güray Izgara ve Kebap	Yavuz Sultan Selim Caddesi 16C, Talas	3555469	3870041	1	9
+Hayrullah Gurme Pastırmacı	Kocasinan Bulvarı 112/a	3548211	3873010	17	9
+Gürsu Mini Çarşı	Recep Yazıcıoğlu Cd. No:4, Gürsu	2919689	4021923	1	9
+Zafer - GÜRsu / Bursa	Başaran Sokak 31, Gürsu	2918736	4021933	33	9
+Vena Gürsu Veteriner	İsabey Cd. No:69 B Blok /1b, Gürsu	2918682	4021476	33	9
+Seymen şarküteri GURME	Kaya Sultan Sokağı 27 c, Kadıköy	2909116	4096590		9
+Gürbüz Bora İlkokulu	Mustafa Kemal Cd. No:2, Kartal	2916790	4091335	10	9
+Güriş İş Makinaları	Tugay Yolu Cd. No:8, Maltepe	2915603	4091609		9
+Gürselim İş Merkezi	Sanayi Cd. No:5, Serdivan	3037990	4077150		9
+Aydın Gürdamar Ortaokulu	Serdivan	3035621	4077183	10	4
+Gürçeşme İlköğretim Okulu	Eskidir Mahallesi No:5, Niksar	3680680	4057219	10	9
+Güreller Ziraat Aletleri	Merzifon Küçük Sanayi Sitesi No:8 blk. No:282	3546806	4086306	33	9
+Gürün Devlet Hastanesi	Malatya Kayseri karayolu, Gürün	3724784	3872710	5	9
+Gurun Tapu Mudurlugu	PTT Gürün, Naci Avunduk Caddesi 6	3727012	3872269		9
+Gurme Çargah Restaurant	Tohumcular petrol yanı, Gölbaşı Yolu Blv 10/A, Adıyaman	3822527	3774020	1	9
+Saraydüzü Gürlen Köyü	Saraydüzü	3475576	4134767		4
+Güroymak Devlet Hastanesi	Şirintepe Mah, Güroymak	4205104	3856895	6	9
+Gürsu Otel Ve Kebab Lokantası	Gürsu Sokak No:93, Çameli	2932915	3695063	1	9
+Gesta Gurme Karadeniz Restaurant	Atatürk Blv. No:203/C, Bodrum	2738152	3705232	1	9
+Diş Hekimi Kutay Gürel	8200/4. Sokak 1D, Çiğli	2704961	3849445	6	9
+Simit Sarayı Güre Mahalle	Çanakkale asfaltı 53 evler yanı, Edremit	2690613	3958545	33	9
+Gure Saruhan Thermal Hotel	Güre Kaplıcaları Mevkii, İzmir Çanakkale Yolu Üzeri, Edremit	2688281	3958672	4	9
+Gürkan Turan Hair Art	Kazımdirik mah. 364/1 sokak no:30 A blok zemin kat daire:30/D avcılar, Bornova	2720496	3844608	33	9
+Gürkan Güney Hair Artist	Adnan Kahveci Mahallesi Alemdağ Caddesi Centro İstanbul E Blok No: 92, Büyükçekmece	2862641	4101518	33	9
+Mine Gür Sanat Atölyesi	İzzet Molla Sk. No:17, Bakırköy	2887628	4097916		9
+Gurmee Osman Bey Izgaraevi	Selçuklu	3252459	3794896	1	4
+İhtiyarlar Hatay Gurme Lezzetleri	Ahmet Sapmaz Blv. 68 A, Çukurova	3529995	3703770		9
+Çimen Gurme Cafe & Bistro	Kuzgun Cd No:32/A, Çankaya	3285030	3989999	2	9
+Efe Güray Tennis Academy	Sağduyu Cd. No:120, Mamak	3297121	3990350		9
+Gürler Kreş ve Gündüz Bakımevi	270. Cadde 15, Mamak	3291681	3993045	10	9
+Gursoy Tir Pazari and Nakliyat	Tuzla	2935688	4090705	33	4
+Gurol Agu Hair Art	Uslu Caddesi 15, Mamak	3289108	3993494	33	9
+Ali Gür Kuaför Köşk	Gürsoylu Sokak 36/1, Kadıköy	2908513	4097452	33	9
+Gurdesan Ship Machinery Inc	Dilovası Organize Sanayi Bölgesi 4.Kısım D, 4016 sok No:1, Gebze	2950052	4080441		9
+Go Gursoy Optik Atlantis	Başkent Bulvarı, Batıkent Atlantis Alışveriş ve Eğlence Merkezi D:224, Yenimahalle	3271477	3997114	33	9
+Cadde Gurme Cafe Bistro	Demetlale Vatan Caddesi, 405. Cd. No:13 D:B, Yenimahalle	3279074	3996687	2	9
+Gürcüoğlu Unlu Gıda Mamülleri	Alparslan Blv. No:78, Atakum	3626818	4132767	33	9
+Şaşı Gurme Gaziantep Baklava	Kumruoğlu Sk. 28/A, Şahinbey	3738617	3706167	33	9
+Güryol Aile Çay Bahçesi	Tersane Cd. 70 B, Bartın	3234215	4164013	2	9
+Gürpınar Alabalık Üretim Tesisi	İver Mevki, Trabzon	4032141	4082252	1	9
+Peynirci Muharrem Sarkuteri and Gurme Market	Şirinyalı Mahallesi 1492 Sokak Altınevler Güney Sitesi, D:22/A, Muratpaşa	3073577	3686202	33	9
+Efsane Doner Salonu Gursel Usta	5366. Sk. No:58/A, Bornova	2719876	3843798	3	4

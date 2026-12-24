@@ -1,0 +1,401 @@
+#3_53_81 3_52_76 3_62_73 3_57_80 3_65_79 3_52_80 3_72_72 3_53_80 3_62_81 3_70_74 3_61_82 3_57_81 3_61_74 3_79_81 3_54_76 3_76_80 3_61_72 3_61_73 3_57_82 3_69_77 3_58_81 3_83_74 3_86_81 3_55_75 3_52_77 3_53_77 3_53_76 3_54_77 3_61_79 3_72_73 3_54_74 3_53_79 3_78_77 3_53_78 3_52_79 3_53_83 3_53_82 3_56_73 3_54_73 3_54_75 3_57_73 3_73_75 3_59_72 3_59_73 3_68_76 3_60_81 3_60_76 3_60_72 3_56_76 3_60_74 3_65_76 3_68_78 3_73_82 3_59_74 3_62_76 3_67_72 3_88_79 3_55_77 3_65_82 3_59_78 3_78_79 3_71_83 3_63_81 3_64_72 3_55_76 3_55_79 3_55_80 3_60_75 3_58_77 3_61_77 3_66_74 3_71_77 3_67_81 3_63_82 3_72_74 3_72_82 3_76_75 3_76_81 3_70_84 3_82_82 3_58_73 3_58_72 3_58_82 3_71_72 3_63_73 3_65_72 3_64_73 3_66_73 3_68_72 3_68_73 3_69_73 3_70_73 3_56_77 3_54_79 3_54_80 3_54_78 3_76_76 3_75_81 3_69_79 3_59_80 3_71_74 3_60_78 3_55_74 3_81_74 3_79_78 3_56_75 3_56_74 3_57_76 3_55_78 3_57_77 3_57_78 3_58_78 3_57_75 3_56_78 3_56_80 3_56_79 3_54_81 3_57_79 3_58_80 3_64_75 3_55_81 3_74_79 3_58_75 3_57_74 3_56_82 3_54_82 3_55_82 3_54_83 3_55_83 3_56_83 3_58_74 3_74_82 3_61_75 3_63_75 3_63_74 3_59_75 3_65_75 3_74_74 3_58_76 3_59_77 3_59_76 3_58_79 3_59_79 3_60_79 3_61_78 3_62_79 3_63_78 3_63_77 3_63_76 3_64_76 3_64_79 3_60_77 3_68_75 3_67_75 3_66_75 3_65_77 3_66_76 3_67_76 3_69_75 3_69_76 3_71_73 3_70_77 3_70_76 3_67_77 3_67_79 3_70_78 3_69_78 3_66_79 3_59_81 3_65_80 3_60_80 3_59_82 3_61_81 3_61_80 3_62_80 3_63_80 3_66_80 3_69_80 3_69_81 3_70_81 3_71_81 3_60_82 3_62_82 3_64_81 3_66_81 3_68_82 3_86_77 3_70_82 3_67_82 3_73_72 3_74_73 3_71_80 3_72_78 3_72_81 3_72_80 3_73_81 3_73_80 3_73_74 3_73_73 3_73_79 3_74_81 3_74_76 3_66_82 3_64_83 3_64_82 3_75_73 3_75_74 3_76_73 3_77_74 3_76_74 3_75_76 3_75_75 3_77_75 3_78_76 3_79_75 3_80_75 3_78_75 3_80_74 3_79_74 3_77_78 3_81_75 3_79_77 3_79_76 3_80_76 3_82_75 3_80_81 3_67_83 3_65_83 3_69_83 3_84_77 3_70_83 3_81_77 3_80_77 3_77_79 3_77_80 3_77_81 3_78_81 3_78_80 3_78_82 3_79_82 3_75_82 3_80_80 3_81_81 3_82_81 3_82_79 3_81_82 3_82_74 3_83_75 3_83_77 3_82_77 3_82_78 3_84_76 3_84_74 3_85_80 3_85_77 3_86_78 3_86_79 3_87_80 3_86_74 3_86_76 3_84_82 3_88_76 3_88_75 3_85_82 3_83_82
+Yemen Coffee	Muratpaşa	3069755	3688596	2	4
+Yemen Coffee	Ebulfeyz Elçibey Cd. No:29/-1-14 D:15, Aksaray	3401541	3836687	2	9
+Yemen Kahvesi	Ticari Üniteler, Akdeniz Blv. D:10/13, Muratpaşa	3066693	3688005	2	9
+Yemen Kahvesi	Çiğdem Apartmanı, Atatürk Cad, Seyhan	3532368	3700082	2	9
+Yemen Kahvesi	Yeni Sk. 2A, Antakya	3619953	3633155	2	9
+Yemen kahvesi	BORNOVA KONUTLARI, DOKTOR MUSTAFA BEY CAD C BLOK NO: 20 A, Onikişubat	3683739	3759200	2	9
+Yemenli Meyhanesi	Kaleiçi, Zeytin Sk. No:16, Muratpaşa	3070478	3688174	1	9
+Başarı Yem	Akevler Caddesi 85, Kemalpaşa	2745042	3846378		9
+Yemen Kurukahve	Mardin avm, Vali Ozan Blv, Artuklu	4071077	3733170	2	9
+Yemek Dünyası	24 Ağustos Blv No:49, Akşehir	3141453	3835899	1	9
+Sarmabahce Ev Yemekleri	Cumhuriyet Cd. No:9, Marmaris	2823764	3685575	1	9
+Yemen Kahvesi Alanyumavm	Alanyum AVM, Keykubat Blv. No:219, Alanya	3203180	3654327	2	9
+Yemen Kahvesi Kestel	Atatürk Cd, Alanya	3208049	3652551	2	9
+Cedene Ev Yemekleri	Ziyabey Cd. 40/D, Çankaya	3281783	3990955	1	9
+Dost Yemek Fabrikası	Müştak Sokak 3A, Pendik	2923722	4089047	1	9
+Yemen Kahvesi Bilecik	Ali Rıza Özkay Cd. no:32/34, Bilecik	2998194	4014317	2	9
+Yemen Kahvesi Hendek	119. Sk. No:7, Hendek	3073939	4079611	2	4
+Yemen Kahvesi Gümüşhane	İmamoğlu Sk. No:8/2, Gümüşhane	3948279	4045842	2	9
+Çayeli Yemen Kahvesi	Sinan Kutlu Blv, Çayeli	4072552	4109008	2	9
+Hasan Usta Ev Yemekleri	3005. Sk, Çeşme	2630581	3832707	1	4
+Kaşık Mantı Ev Yemekleri	Cumhuriyet Meydanı No:12, Kaş	2964123	3619944	1	9
+Akkayalar Yem Gübre Civciv	Adnan Menderes Blv. No:14/c, Fethiye	2913223	3662698	33	9
+Finike Çorbacısı ve Ev Yemekleri	Finike	3014421	3629805	1	4
+Cadde Karadeniz Ev Yemekleri	Mürver Çiçeği Sk. No:14/B, Kadıköy	2902904	4099100	1	9
+Asf Cafe & Ev Yemekleri	Kurtuluş Cd. No:229, Şişli	2897814	4104485	1	9
+Konsolosluk Yeminli Tercume Burosu	Şükran Mahallesi, Mimar Muzaffer Cad Rampalı Çarşı Kat: 2 No: 171A, Meram	3249398	3787111		9
+Kampçı Kahvaltı Yemek Cafe	Koz Beytepe Sitesi, Beytepe Mah. Kanuni Sultan Süleyman Blv 5365., Çankaya	3271313	3985945	1	9
+Yemen Kahvesi, Konaklar, Trabzon	Şh. Astğm. Orhan Sancar Caddesi 30/1, Ortahisar	3977874	4099005	2	9
+Evvel Zaman Yöresel Yemek	Harem Sk. No:2, Rize	4051620	4102459	1	9
+Zehra'nın Mutfağı Kahvaltı-Gözleme-Yemek	Moil Sel-Ra Petrol, Kafacakaplancık Mahallesi 272, Yatağan	2814764	3739537	1	9
+Ayten Usta Aynalı Kahve Yemek	Kemal Zeytinoğlu Cd. No:13A, Odunpazarı	3052412	3976451	1	9
+Reynata Ev Yemekleri ve Dogal Icecekler	Şht. Adem Yavuz Sk. No:13/B, Çankaya	3285157	3991998	1	9
+Antebin İçi - Yöresel Gaziantep Yemekleri	Adnan İnanıcı Cd. Sakıcı Plaza, Şehitkamil	3733775	3707611		9
+Meşhur Uykuluk ve Kokoreç İzzet Baba Ev Yemekleri	Anadolu Cd. No:324 D:a, Karşıyaka	2710840	3847200	1	9
+Beey Kebap Cafe Restaurant & yöresel tandır yemekleri	Ortahisar, mahalle haliçi mevki e1, Ürgüp	3486515	3862140	1	9
+Yaşar USTA ET DÖNER , KAVURMA , BEĞENMEDİĞİNİZ YEMEK OLURSA MUTLAKA DEĞİŞTİRELİM	Binali Yıldırım Cd. No : 4/B, Refahiye	3876811	3989996	1	9
+Doyum Yemek	organize sanayi bölgesi, 3. Cd. no:6, Çanakkale	2646800	4015790	1	9
+Yemen Kahvesi	Doğu Gazi Blv. No:209, Efeler	2785561	3784803	2	9
+Yemen Kahvesi	Zafer Mahallesi Üniversite Varyantı Adnan Menderes Üniversitesi, Efeler	2785731	3785617	2	9
+Yemen Kahvesi	Doğan Araslı Blv. NO:95 - U, Esenyurt	2868536	4102447	2	9
+Yemen Kahvesi	Atatürk Caddesi 480, Döşemealtı	3060096	3702631	2	9
+Yemen Kahvesi	Aşağıpazar Mahallesi Hastane Caddesi No:5/B, Korkuteli	3019479	3706696	2	9
+Yemen Kahvesi	Mesaj Cad. No:40, Selçuklu	3252216	3801099	2	9
+Yemen Kahvesi	55. Sk. No:8, Kırşehir	3416263	3914568	2	4
+Yemen kahvesi	Meserret Sk. 7-3, Çarşamba	3672192	4119884	2	9
+Yemen Kahvesi	Gazi Ahmet Muhtar Paşa Caddesi 146, Kars	4309401	4060546	2	9
+Ayaş Yemişkumu	Mersin / Erdemli / Ayaş / Yemişkumu	3418298	3649648	4	9
+Halikarnas Yemekcisi	34. Cadde no28, Yenişehir	3454951	3677267	1	9
+Eges Yemek	10007. Sk. No:2, Menemen	2703086	3854087	3	4
+Emek Yem	Hacılarkırı Cd. No:2/1, Bornova	2725770	3845465	33	9
+Altin Yemek	661 SOKAK NO 73 SEYHAN MAH. ŞİRİNYER, Buca	2714002	3837315	1	9
+Omega Yemek	Naim Süleymanoğlu Sk. No:7 D:9, Çerkezköy	2798734	4128333	1	9
+Yemek Market	Göktürk Merkez Mah Cumhuriyet Cad. Corner Apt. No:14, D:3, Eyüpsultan	2889097	4118034	3	9
+Yunusemre Yemek	İsmet İnönü 2. Cadde 50A, Tepebaşı	3048523	3979023	1	9
+ÜNLÜ YEMEK	Yeşiltepe Sokak 7E, Odunpazarı	3051545	3977391	1	9
+Kınalı Yemek	5. Sk. No:2, Arifiye	3038223	4073201	1	4
+MEG Yemek	Alemdar Cd. No:14, İzmit	2992877	4076273	1	9
+Hanımeli Ev Yemekleri	Demokrasi Blv. No:79, Manavgat	3143715	3677938	1	9
+Ustam Yemek Salonu	21. Sk. No:33, Edirne	2658330	4166114	1	4
+Zeytin Ev Yemekleri	133. Sokak 23A, Buca	2716635	3838557	1	9
+Papatya Ev Yemekleri	Barbaros Cd. No:20 B blok B/C, Nilüfer	2898153	4021288	1	9
+Kuşhane Tencere Yemekleri	Gül Sk. 52/1, Kaş	2941325	3626746	1	9
+Nadire'n Ev Yemekleri	1500. Sk. No:15, Muratpaşa	3074238	3686168	1	4
+Bizim Ev Yemekleri	Mutlukent Mahallesi Mutluköy Sitesi, 1949. Sk. No:8, Çankaya	3270499	3989528	1	9
+Yemeni coffee Anamur	Esentepe Mahallesi, 23 Nisan Caddesi Durok Apt. 16/7, Anamur	3283015	3607689	2	9
+Damlataş Yemen Kahvesi	Güzelyalı Cd. 37/d, Alanya	3198236	3654799	2	9
+Tencere Ev Yemekleri	38/E, &, Reşit Galip Caddesi, Ünye Sk, Çankaya	3286880	3990099	1	9
+Ayan Ev Yemekleri	1341. Sk. no 2, Konak	2713379	3842505	1	4
+Kapari Ev Yemekleri	1394. Sokak 11, Konak	2714797	3843249	1	9
+İzmir Petshop ve Yem	Şht. Hakan Uysal Cd. No 17-1, Bayraklı	2716884	3846650	33	9
+Mis Yem Fabrikası	Akköprü Köyü, Bayramiç	2721461	4027003	33	9
+Vestel Elektronik Yemekhane	Vestel Elektronik A.Ş, Yunusemre	2736208	3861913	1	9
+Yemen Kahvesi Kotelki	268. Sk, Menteşe	2838043	3716816	2	4
+Alaşehir Yemen Kahvesi	Süleyman Demirel Bulvarı 83A, Alaşehir	2851971	3835777	2	9
+SavaŞ Yem Gida	Zahire İçi Sokak 33, Karesi	2788587	3965504	33	9
+Yemen Kahvesi Büyükçekmece	Kordonboyu Cd. 32H, Büyükçekmece	2858809	4101743	2	9
+Ece Ev Yemekleri	Bağdat Cad, Maltepe	2911255	4094407	1	9
+Bab Al-Yemen	Adnan Menderes Vatan Blv. 61/A, Fatih	2894250	4101496	1	9
+Hadramot Yemen Restaurants	Molla Gürani Mahallesi Muratpaşa Sokak, Yusufpaşa Çk. 21/A, Fatih	2894752	4101091	1	9
+Ada Ev Yemekleri	Fuat Sarp Sk. No:4, Beşiktaş	2900977	4106038	1	9
+Yemen Kahvesi Bucak	Hoca Ahmet Yesevi Caddesi 55B, Bucak	3059385	3745847	2	9
+Nalan Ev Yemekleri	Fatih Cd. No:106 D:A, Meram	3244869	3787426	33	9
+Kardelen Ev Yemekleri	Sahip Ata MAH.Mimar Muzaffer CAD. ABİDE İŞ HANI Zemin Kat NO, No:2, Meram	3249000	3787049	3	9
+Yemen Kahvesi Tavşanlı	Durak Mh. Numune Sk, Tavşanlı	2948818	3954280	2	9
+Altunoklar Kaba Yem	ORHANİYE MAHALLESİ, FABİRKASI YOLU ÜZERİ, Ilgın	3198929	3829177		9
+Nehirim Yemek Evi	3204. Sk. 9/a, Çankaya	3264566	3987025	1	4
+Yadigar Ev Yemekleri	814. Sk. no:1, Aksaray	3402594	3836845	1	4
+Nisan Köfte Yemek	Lale Cd. Yaylaklı İş Hanı no16-a, Nevşehir	3471524	3862395	1	9
+Yemen Kahvesi Barajyolu	Şht. Yüzbaşı Bülent Angın Bulvarı 125D, Seyhan	3531329	3702852	2	9
+Keroş Ev Yemekleri	Tiflis Caddesi 20, Çankaya	3286428	3987418	33	9
+Ersan Gıda Ve Yem	Seyit Onbaşı Cd. No:6, Tuzla	2930255	4084692	33	9
+Aktaş Yem Ve Gıda	Gazneli Mahmut Cd. No:6, Ümraniye	2910482	4103791	33	9
+Sizin Ev Yemekleri	Atabey Cd. No:2, Çekmeköy	2923320	4103307	1	9
+Yemen Kahvesi Antakya	Çinçin Sk. No:1, Defne	3615481	3618811	2	9
+Yemen Kahvesi Tokat	Vali Zekai Gümüşdiş Blv. No:9, Tokat	3655112	4033247	2	9
+Yemen Kahvesi Elazığ	Malatya Caddesi 33/a, Elazığ	3917626	3866520	2	9
+Şahmeran Mahali Yemekler	Mehtap Cd. No:50, Artuklu	4072164	3732588	1	9
+Yemen Kurukahve Diyarbakır	FIRAT MAHALLESİ MAHABAD BULVARI 75.CADDE MEGA YAPI ARSLAN C BLOK, Kayapınar	4015152	3792638	2	9
+Harman Ev Yemekleri	Orhan Yılmaz Cd. No:90, Giresun	3838361	4091365	1	9
+Yemen Kahvesi Erzurum	Terminal Cd. No:67, Yakutiye	4125293	3991163	2	9
+Fısıltı Cafe Ev Yemekleri	Fısıltı Cafe Ev Yemekleri, 1306. Sk. No:21, Muratpaşa	3070889	3688110	1	9
+Ayder Karadeniz Ev Yemekleri	Örnekköy Yeni Girne Bulvarı No:239 D:A, Karşıyaka	2711519	3847578	1	9
+Lezzet-i Şinas Ev Yemekleri	Alaiye Cd, Alanya	3200909	3655104	1	9
+Mersin Fixmenu Ev Yemekleri	İnönü Mahallesi 1407. Sokak Kürek Ap. 17/C 33130, Yenişehir	3459455	3678215	1	9
+Erkoclar Corba and Sulu Yemek	Ergene Büyük Çarşısı Merk 538. Sokak, Bornova	2721858	3846751	1	9
+Gireniz Pide Yemek Salonu	1857. Sk. no:24, Nazilli	2834079	3792228	1	4
+Antalya Şehir Hastanesi Yemekhane	Kepez	3066706	3695319	5	4
+Erenler Düğün ve Yemek Organizasyonu	Gürbudak Sk. No:5, Selçuklu	3249417	3789280		9
+Çavuşoğlu Pide ve Yemek Salonu	Ertürk Sk. No:34, Tepebaşı	3046373	3979028	1	9
+Birsen Kebap Pide Yemek	Bursa Eskişehir Yolu No:535, Tepebaşı	3047499	3978735	1	9
+Miss Maya Ev Yemekleri	79006. Sk. No:2/B, Çukurova	3531106	3703203	1	4
+Altıyol Çorbacısı ve Yöresel Yemekler	80003. Sk. No:10A, Çukurova	3531568	3703069	1	4
+D&B Sistem Yeminli Tercume	Meşrutiyet Cad./konur Sok. Özsoy İş Hanı, No:25 D:27, Çankaya	3285654	3991770		9
+Cumba Meze Ev Yemeği	Emin Ali Paşa Cd. No:54 D:B, Kadıköy	2909015	4096045	1	9
+Dayının Yeri Ev Yemekleri	952. Sk. No:4, Gebze	2943874	4080609	1	4
+Patlican Cafe Ev Yemekleri	A, 19 Mayıs Mahallesi, Sinan Ercan Caddesi No:9, Sinan Ercan Cd. No:9, Kadıköy	2908588	4096985	1	9
+Cafe 4 Ev Yemekleri	Kürkçü Sk. NO23/B, Kadıköy	2909605	4097658	2	9
+Mert Yemek Izgara Çorba	Kayışdağı Cd. no 131 D:1, Ataşehir	2912253	4097818	1	9
+Kokoz Ev Yemekleri - Kahvalti	Üsküdar Cd, Şile	2961002	4117611	1	9
+Gaziantep Tanriverdi HAZIR YEMEK	Küsget Sanayi Sitesi B Blok Sosyal Tesisleri No: 23 / E, Şehitkamil	3737432	3709449	1	9
+Safak Kahvalti ve Yemek Salonu	Cami Nebi Mahallesi Kıbrıs Cad. Dağkapı, D:25, Sur	4023448	3791547	1	9
+İmren Yemek ve Kebap Salonu	Terminal Sk. 28C, Ortahisar	3975284	4099629	1	9
+Şükrü Usta Zeytinyağlı Ev Yemekleri	ÇINAR ÇARŞI CADDESİ NO:54, Bozcaada	2607003	3983472	1	9
+MARTI (Mantı, Börek & Ev Yemekleri)	Işıklar Caddesi 17C, Muratpaşa	3071016	3687850	1	9
+Yemen Kahvesi Konaklı Coffee and Restaurant	İstiklal Cad 23/A, Alanya	3185872	3659267	2	9
+Sardunya Ev Yemekleri & Izgara &mantı	Alanya	3199216	3654703	1	9
+Yemyesil Et Mangal Kendin Pisu	Yıldırım Kemal Cd. No:9, Narlıdere	2699601	3839957	1	9
+Dennas Mutfak Restaurant Ev Yemekleri	Cumhuriyet mah. Demiroğlu sok. Küçükler iş merkezi D:No : 6/A, Kuşadası	2726337	3785777	1	9
+Efeler ÇOrba Yemek Kebap Salonu	Günebakan Cd. No:8 / A, Efeler	2782633	3784415	1	9
+Gul Bahcesi Kahvalti ve Yemek Salonu	Atatürk Mah. Samanyolu Sokak. No: 8/B, Boğaziçi Temel Lisesi Karşısı, Tire	2772545	3810056	1	9
+ÖZGÜR USTA pide &yemek salonu	delemenler mahallesi, Alaşehir	2861537	3827893	1	9
+Fahrettin Usta Yöresel Et Yemekleri	Doğan Araslı Blv. No:149, Esenyurt	2867811	4103819	1	9
+Atakoy DuDo Cafe ve Ev Yemekleri	Cevat Dursunoğlu Caddesi 38C, Bakırköy	2885993	4098286	1	9
+Dcm Abalıoglu Yem Fabrikası Santiyesi	1 Kumeevler Sok No:1, Çeltikçi	3051915	3752240		9
+Konya Tatlıcak Abalıoglu yem Fabrikası	Konya, Karatay	3261286	3787384		9
+Özmeram Çorba & Izgara sulu yemek	Sultan Cd 1/A, Selçuklu	3250700	3794921	1	9
+Selçuklu Hanımeli Börek ve Ev Yemekleri	Natura İş Merkezi, Dr. Sıddık Özmerzifonlu Cd. 43/B, Selçuklu	3250906	3797072	33	9
+Meshur Kurukopru Paca Yemek Salonu	Durak Saray Ekmek Fırını, Baraj Cad. 6,5, Seyhan	3531318	3702707	1	9
+Kafkas Kulturu Yoresel Ev Yemekleri	Hunat mahallesi uçak sokak dünya iş merkezi altı katlı otopark, Uçak, Kocasinan	3549455	3872200	1	9
+Mo-Ri-Na Yemek Salonu	2 Cevizli Sokak, Karlidag Cd. No:2, Yıldırım	2909076	4019448	1	9
+Peker Köfte ve Sulu Yemek Çeşitleri	Aydınlı Yolu Cd 55/A, Pendik	2927304	4087072	1	9
+Kervan Pide Kebap ve Ev Yemekleri	Kuvayi Milliye Cd. No:48 D:B, Sapanca	3026943	4069369	1	9
+Peri Konağı Kahvaltı ve Yemek Evi	Gaziosmanpaşa Blv. No:214/a D:850, Tokat	3655196	4031180	1	9
+Yılmaz Usta Döner ve Yemek Salonu	Atatürk Blv. No:10B, Of	4026849	4094771	1	9
+Cadde Pide Lahmacun döner ve tepsi yemekleri	Mandıra Caddesi 84B, Kadıköy	2905392	4099218	1	9
+Yemen Coffee	Bağlar Cd. 69/A, Serdivan	3036101	4076334	2	9
+Yemen Kahvesi	Çeşme Mah, Gölhisar	2951019	3715006	2	9
+Yemen Kahvesi	Atatürk Blv. No:165/B, Odunpazarı	3050533	3976480	2	9
+Yemen Kahvesi	Nasreddin Mahallesi Nasreddin Caddesi Akplaza, Akşehir	3141675	3835699	2	9
+Yemen Kahvesi	Haydar Aliyev Blv. No:3, Onikişubat	3692212	3757088	2	9
+Yemek Molası	30 Ağustos Cd, Milas	2779010	3731925	1	9
+Lokma yemek	65. Sk. No:76, Nilüfer	2894915	4021108	1	4
+Eriş Yem	Kadıköy Bağları Cd. No:3, Silivri	2836975	4110923		9
+Güvercin yemcisi	Eyüpsultan merkezi mahallesi, Camii Kebir Sk	2893556	4104743	33	9
+Rezene Yemek	Şişli	2898743	4106189	1	4
+Eroglu Yemcilik	Karaman Cd. No:802, Meram	3252999	3777671	33	9
+Cogenler Yem	Adana Çevre Yolu Cd. No:84, Karatay	3254412	3788181		9
+Çelik Yemek	Hoca Ahmet Yesevi Caddesi 122A, Kapaklı	2913375	3898988	1	9
+Yemenli Kahveci	Fatih Sultan Mehmet Blv No:244, Yenimahalle	3276282	3994624	2	9
+Yemenli Ticaret	Hacı Bayram Caddesi & Eti Zafer Sokak 1/B, Altındağ	3285748	3994271	33	9
+Lina Yemek	Türker Cd. NO:6, Ümraniye	2915409	4100190		9
+Buluş Yemekçilik	11038. Sk. No:1, Osmaniye	3622016	3706206	1	4
+Aktaş Yemek Ltd Şti	Şehit Sokak 26, Suruç	3843221	3697807	1	9
+Damak Yemekçilik	6016. Sk. No:32, Kahta	3861935	3779056	1	4
+Cevahir Ev Yemekleri	Fetvane Sk. No: 16, Çanakkale	2640137	4014924	1	9
+Bolca Ana Yemekhanesi	Edirne	2661968	4164487	2	4
+Papatya Ev Yemekleri	Dumlupınar Cd. No:8 D:A, Bayraklı	2719369	3845405	1	9
+Yemen Kahvesi Kas	Cumhuriyet Meydanı No:34, Kaş	2964031	3619962	2	9
+Yemekçim Lezzetî Ala	Şehitler Cd. No:31, Kaş	2941305	3626691	1	9
+Konyaaltı Yemen Kahvesi	416. Sokak, Konyaaltı	3063420	3686469	2	9
+Feyza Ev Yemekleri	Mithatpaşa Cd. no 216/B, Narlıdere	2700714	3839448	1	9
+Vanar Yemek ve Kahvaltı	3015. Sk. No: 02, Buca	2728082	3831545	1	4
+Naturel Ev Yemekleri	1724. Sk. No: 11/A, Karşıyaka	2711855	3845532	1	4
+Karşıyaka Yemcisi Agah	Şht. Üsteğmen Ahmet Konuksever Sokağı No:23/A, Karşıyaka	2712102	3845769	33	9
+Yemen Kahvesi Nazilli	159. Sk. no:9, Nazilli	2832731	3791525	2	4
+Dincer Yem ve Pet	Dinçer Zahire, Hürriyet Cd. No:40, Erdek	2779222	4039807	33	9
+Çukur Yem Market	Çarşı Sk. no:24/A, Mustafakemalpaşa	2841434	4003440	33	9
+Trakya Yemek Tabildot	Kırcı Sk. No:5 D:3, Süleymanpaşa	2748524	4097215	1	9
+Burcum Yemek Salonu	Külhan Sk. No:7, Süleymanpaşa	2751374	4097852	1	9
+Annem Ev Yemekleri	Acar Sk, Nilüfer	2897656	4021027	1	9
+Ece Ev Yemekleri	Karacaibrahim Mahallesi, Mustafa Kemal Bulvarı, 9. Sokak, Eski Sanayi, Kırklareli	2722234	4172909	1	9
+Elit Yemek Nişantaşı	Ayla Algan Sok. No:41, Şişli	2898998	4105137	3	9
+Selçuklu Un-Yem	2. Cd. No:8, Döşemealtı	3061827	3708696		4
+Çarşı Ev Yemekleri	4. Cd. No:4, Sarıyer	2902213	4120853	1	4
+Sofram Yemek Salonu	Aliya Izzetbegoviç Cad. No:24, Tepebaşı	3048802	3977960	1	9
+Asır Yemek & Restaurant	Eosb, Odunpazarı	3064701	3973961	1	9
+Kariyer Yemek Döner	Ankara Cd. 92/A-B, Gölbaşı	3280624	3979353	1	9
+Eylül Ev Yemekleri	Ceyhun Atuf Kansu Cd. No:64/ C, Çankaya	3281671	3990146	1	9
+Mantar Ev Yemekleri	727. Sokak 1A, Çankaya	3286097	3987903	1	9
+Pelin Yemek Servisleri	Sanayi Cd. No:132 D:29C, Kartal	2920599	4089947	3	9
+Mert Yemek Catering	Değirmenyolu Sokak Şaşmaz Sitesi 2/3 B-1 Blok, Kadıköy	2909790	4097410	1	9
+Ankara Yem Evi	Atadostlar Sitesi 1/A Kat:10 No:44, 576. Sk, Etimesgut	3261723	4000089	2	9
+Yemen Kahvesi Düzce	Mansur Bayram Cd. No:26/A, Düzce	3115852	4084188	2	9
+Yemen Kahvesi KSÜ	Üniversite cad. 71063.sokak bornova konutları altı, Onikişubat	3692866	3758605	2	9
+Yemen Kahvesi Gaziantep	216. Cadde 11, Şahinbey	3732066	3703340	2	9
+Yoresel Yemek Evi	Tersane Caddesi 1, Bartın	3233414	4163781	1	9
+Birecik Ev Yemekleri	Birecik İlçe Stadı Karşısı, Bellona Mağazası Yanı	3797394	3701868	1	9
+Yemişalan İlköğretim Okulu	Unnamed Road, Diyarbakır	4012179	3788082	10	9
+Serenti Ev Yemekleri	Hükümet Cd. :71/1, Bulancak	3823089	4093810	1	9
+Yemen Kahvesi Boztepe	Evren Dede Sk. No:14/B, Ortahisar	3972846	4099158	2	9
+Sofuoğlu Yemek Salonu	Büyük Cami Sk. No:4, Of	4026785	4094484	1	9
+Yemişli Ilkokulu-Ortaokulu	Yemişli Köyü/Uludere/Şırnak	4307882	3736818	10	9
+Zelis Ev Yemekleri ve Manti	Buruncuk Mevkii No :51 D:2, Marmaris	2809372	3670614	1	9
+Ada Cafe Ev Yemekleri	1289. Sk. 3a, Muratpaşa	3071305	3687837	1	4
+Hilal restaurant ev yemekleri	Alaaddin Keykubat Blv No:1, Alanya	3186438	3659105	1	9
+Rastgeleabi Balikcilik Canli Yem	İstiklal Cd. 84/1, Söke	2739165	3772506	33	9
+Beyaz Sofra Ev Yemekleri	346. Sk. No: 5/A, Buca	2715410	3839116	1	4
+Mayko Zeytinyağlı Ev Yemekleri	Turgut Reis Cd, Edremit	2692427	3958379	1	9
+Yemen Kahve ve Kuruyemiş Cafe	Kıbrıs Şehitleri Cd. No:49, Biga	2726751	4024014	2	9
+Selimiye Pide Yemek Sarayı	Atatürk Blv. No:103, Milas	2765542	3739901	1	9
+Nostalji Catering Yemek Sanayi	5907. Sokak 16, Karabağlar	2713541	3838991	1	9
+PRO YEM Sarayköy BAYİİ	Mescitbendi Sokak 7, Sarayköy	2892464	3792700	33	9
+Yemmak Makina Sanayi ve Ticaret	No:96, 600 Evler Mh. Balıkesir Asf. Sol Taraf, Bandırma	2803786	4029944		9
+Zeytin Dalı Ev Yemekleri	11, Sağlık Sk, Menteşe	2836733	3721301	2	9
+Coi Pizzeria ve İtalyan Yemekleri	Kükürtlü Cd. No:32, Osmangazi	2902582	4020526	1	9
+Yeminli Mali Musavirler Odasi	BAOB Yerleşkesi, Akademi Cd No:8 A3 Blok Kat:3, Nilüfer	2899537	4020806		9
+Yeminli Mali Musavirler Odasi	İstiklal Cd. NO:146, Beyoğlu	2897590	4103131		9
+Bi pilav Bi yemek	Beylikdüzü	2865513	4101249	1	4
+İNCİ Tabldot - yemek Fabrikasi	Pazar Caddesi 67, Bağcılar	2885450	4106535	1	9
+Şenakar Yemek Üretim - İkram	Murat Paşa Caddesi 9, Güngören	2887955	4101715		9
+Info Yeminli Mali Musavirlik	Büyükdere Cd. Yonca Apt, İstanbul	2901271	4106973		9
+Primitif Sokak Yemekleri Eskişehir	Hatboyu-1 Caddesi 13A, Tepebaşı	3051578	3978145	3	9
+Tomurcuk " İŞ'te Sağlıklı Yemek "	1329. Cadde 3B, Çankaya	3282888	3989194	1	9
+Sevki Usta Yemek Salonu	Dikmeli Sk. No:28, Altındağ	3289313	3996216	1	9
+Herdem Kahvaltı ve Ev Yemekleri	Ümraniye	2911585	4102539	1	4
+Bolu Hanımeli Yemek Salonu	Aşağı Mahalle Sokak 2, Bolu	3162793	4074268	1	9
+Hayal Kahvaltı ve Ev Yemekleri	Muhittin Özkefeli Blv. No:22, İlkadım	3634724	4127921	1	9
+Cafe Standard - Dodo Yemek	36-Ağca Bölge Sk, Sivas	3701064	3974736	2	9
+Mahzenim Yöresel Ev Yemekleri	Dr. Kemal Ahi Cd. 4/A, Şehitkamil	3736674	3706908	1	9
+Pimar Un ve Pimar Yem	Barguzu Cd, Yeşilyurt	3825115	3830605		9
+Oskar Yemek, Paket Servisi	KBRIS ŞEHİTLERİ CAD. 2713 SOK, Batman	4112004	3790646	1	9
+Hamsiye Yöresel Ev Yemekleri	1 Nolu Büklüm Sk. No:7, Araklı	4005560	4093861	1	9
+Anne Sofrası Ev Yemekleri	Halk Eğitim Merkezi, Gazi Ahmet Muhtar Paşa Cd. No:41/D, Kars	4309433	4060587	1	9
+Sultanzade Hatay Sofrası Ev Yemekleri	Atatürk Cad, Alanya	3210719	3648278	1	9
+Kirinti Latife Hanim Ev Yemekleri	Çökertme caddesi, Özkan Sk. no:23, Bodrum	2728923	3710414	1	9
+Kabak Cicegi Ev Yemekleri Konacık	Atatürk Bul No:50, Bodrum	2739711	3704734	1	9
+HALAM Ev Yemekleri Ve Mantı Salonu	334. Sk. No:7, Nazilli	2832758	3791506	3	4
+Besimin Yeri Izgara Ve Sulu Yemek	Bursa Caddesi 39, Karacabey	2847009	4023228	1	9
+Merkez Döner Köfte Ev Yemekleri	Başkomutan Cd, Silivri	2824604	4107410	1	9
+Osmanlı Karadeniz Pide ve Sulu Yemek	Marmara Caddesi 34, Güngören	2887363	4101021	1	9
+Çağdaş Ev Yemekleri ve Izgara Salonu	Fenerbahçe mh.Bağdat cd, Rüştiye Sk. no:3/B, Kadıköy	2903980	4098314	1	9
+Tayyar Atiker Dugun ve Çarsi Yemekleri	Aziziye Mahallesi, Aziziye Cd. No:38/e, Karatay	3250155	3786954	1	9
+Karaman Yem Sanayi İlköğretim Okulu	192. Sokak, Karaman	3321199	3718828	11	9
+Zeytin Cafe Ev Yemekleri Restaurant	Atatürk Blv. No:31, Ürgüp	3491189	3863109	1	9
+Merkez Cafe & Rest Ev Yemekleri	Köroğlu Cd. No:31, Çekmeköy	2918255	4104073	3	9
+Cesu Ciger Kebap ve Ev yemekleri	Hoca Ahmet Yesevi Cd. 9 A, Sivas	3701402	3974736	1	9
+EGE YEM & Güvercin ve Tavuk Bakım Ürünleri	Şht. Pyd. Er Mehmet Ali Tosun Bulvarı 120, Efeler	2786605	3783104	33	9
+Ceviz Ağacı Ev Yemekleri & Meze & Kahvaltı	428. Cd. Numara: 17/A, Çankaya	3287291	3988129	1	9
+Hanedan Butik Otel ve Yoresel Yemek Evi	Cuma Mahallesi Göynük Bolu	3078697	4039966	4	9
+Çınar Gözleme Evi-Ev Yemekleri-Çorba	Şentepe 2/B, 1731. Sk, Keçiören	3280127	3999211	1	9
+Merkez Yemek Fabrikasi/-/Merkez Et Lokantası	Alatarla Köyü Taşköprü	3402556	4148821	1	9
+Balaşoğlu Yem ve Hayvancılık & C.P. Yem Bölge Bayii	Mustafa Sepetçi Caddesi 29, Ürgüp	3491772	3862827	33	9
+Şef's Organizasyon Yemek Davet Personel Çadır & Ekipman Kiralama	Tüfekçi Bayırı Sk. 10/1, İzmit	2992903	4076801		9
+DESTİNA FOÇA TEKNE TURU - GÜNLÜK YEMEKLİ TUR ve SAATLİK TUR	Reha Midilli Cd, Foça	2675502	3867054		9
+Demre Ipek Restaurant Izgara Pide Lahmacun Et Doner Sulu Yemek	ilkokul 3. Sokak no:4, Demre	2998646	3624321	1	9
+Yemekçim	Hamidiye Mahallesi, Çanakkale	2641444	4009890	1	9
+Yemen Coffee	3876. Sk. No:66 D:b, Kepez	3065294	3690250	2	3
+Yemen Coffee	İstasyon Cd. No:156, Sandıklı	3026282	3845905	2	9
+Yemen Kahvesi	123. Sk. No:1, Silifke	3393190	3637769	2	3
+Yemen Kahvesi	Doğubayazıt	4408236	3954698	2	3
+Yemci Petshop	Şehitler Cd. No:230, Muratpaşa	3075312	3687944	33	9
+Asilzade Yemekçilik	1. Cadde 3, Akdeniz	3479961	3689938		9
+Yemişli Mahallesi	Yemişli Köyü, Karataş	3536190	3665158		9
+Çamlı Yem	Kemalpaşa Caddesi 250A, Bornova	2723750	3843782		9
+Yöre Yem	2. Cad. Astim Organize Sanayi No:10, Efeler	2788984	3784170		9
+Atılım Yem	Ornagize Sanayi Bölgesi Güllüce Mah. 9. Cad.No:4, Bursa	2831587	4001394		9
+Yemek Saati	Ziyagökalp Mah. Atatürk Bul. İkitelli Organize Sanayi Bölgesi, Başakşehir	2880665	4107113	3	9
+Goktepe Yemek	ikitelli organize sanayi bölgesi tümsan 1. sanayi sitesi 8 blok no:8, Başakşehir	2879473	4109959		9
+YEM Kitabevi	Canan Sk. No: 9, Kadıköy	2903055	4098837	33	9
+Tiryaki Yem	Şemsi Efendi Sokak 16, Üsküdar	2904526	4104252		9
+Seda Yemek	10550. Sk. No:7 D:8, Karatay	3253248	3790812	1	3
+Kanaat Yemek	Sanayi Sitesi, Gediz	2938636	3897283	1	9
+Aykal Yemekçilik	42109. Sk. No:36, Seyhan	3527843	3699194	1	3
+Gel De Yeme	Ambrosia Çarşısı, Ufuk Ünv. Cd D:18/9, Çankaya	3280758	3990728	1	9
+Gürsu Yemekçilik	Kırıkhan	3633986	3649974	1	3
+Yemişli Cami	İsmail Efendi Cd. No:17, Sürmene	4011030	4091211	8	9
+Keyf yemen	Ayder Yaylası Turizm Merkezi, Çamlıhemşin	4110115	4095269	1	9
+Hanımeli Ev Yemekleri	Yıldırım Cd. No:323, Nilüfer	2895801	4021199	1	9
+Hanımeli Ev Yemekleri	Kültür Sokak 6A, Çankaya	3283875	3993362	1	9
+Maviş Ev Yemekleri	12112. Sk. No: 2, Urla	2664423	3832878	1	3
+Yemen Kahvesi Demre	Noel Baba Caddesi 24, Demre	2998574	3624105	2	9
+Evin Ev Yemekleri	416. Sk, Konyaaltı	3063519	3686488	1	3
+Çiftçiler Hububat ve Yem	223. Cadde 166A, Toroslar	3458989	3684816		9
+Yemekcim esnaf lokantası	Adnan Menderes Blv. No:33, Kuşadası	2726480	3785670	1	9
+Kimyon Ev Yemekleri	Kubilay Caddesi No:16/A, Salihli	2813655	3848373	1	9
+Börülce Ev Yemekleri	1420. Sk. No: 38/A, Konak	2715163	3842846	1	3
+Sultan Yemek Evi	1441. Sk. No:9/B, Konak	2714338	3843583	1	3
+Servet Ev Yemekleri	269. Sk. no:18/a, Bayraklı	2719448	3845620	1	3
+Yemen Kahve ve Kuruyemiş	Çan Cd. No:15, Biga	2724249	4022548	33	9
+Yemek Pinarı Kafeterya	Milas	2750509	3745329	1	3
+Sevgi Ev Yemekleri	Yıldırım Cd. No:226, Nilüfer	2897289	4021079	1	9
+Mesuthan Yemek Hizmetleri	İhsaniye Mh. Fsm Bulvarı 1453 Fsm İş Merkezi No:12, Osmangazi	2899541	4028213	1	9
+Gül Ev Yemekleri	Avrupa Cd. Topçuoğlu İş Merkezi No:51 B-4 Blok, Büyükçekmece	2861814	4100049	1	9
+Kırktabak Ev Yemekleri	Turgut Özal Millet Cd. No:119, Fatih	2893404	4101470	1	9
+Urumçi Uygur Yemekleri	Dervişpaşa Sok. No:4, Fatih	2893537	4101379	1	9
+Umut Ev Yemekleri	Cibali Mahallesi Üsküplü Caddesi, Nalıncı Kasım Sk. No:1, Fatih	2895861	4102455	1	9
+Şükrü Yemenicioğlu İlkokulu	315. Sokak 13, Gaziosmanpaşa	2890169	4107000	10	9
+Doyum Ev Yemekleri	Beylerbeyi Mahallesi, Arabacılar Sokak & Yalıboyu Caddesi 8/17, Üsküdar	2904516	4104417	1	9
+Karagümüş Yemek Salonu	Orhan Seyfi Orhon Cd. No:70 D:E, Üsküdar	2905991	4103933	1	9
+Akdeniz Yemekleri Maslak	Atatürk Sanayi Sitesi 1. Kısım 43. Sk. No:42, Sarıyer	2902085	4111467	1	9
+Bahar Ev Yemekleri	2584. Sk. No:29, Pamukkale	2908880	3775268	1	3
+Karcan gübre yem	Çevre Yolu Caddesi 188, Tavşanlı	2948843	3954016		9
+Karcan gübre yem	Çevre Yolu Caddesi 188, Tavşanlı	2947402	3954845		9
+Hes Kablo Yemekhane	Hes Caddesi 22, Hacılar	3546997	3866849		9
+AYS Aydın yemekçilik	Hükümet Caddesi 78, Ceyhan	3581504	3702624	1	9
+Eflatun Yemek Bakkalı	Çankaya	3287372	3987152	1	3
+Yemenli Hac Pazarı	Eti Sk. No:12, Altındağ	3285826	3994320	33	9
+Erguvan Ev Yemekleri	Ayyıldız Caddesi 5, Adalar	2910065	4087713	3	9
+Kardelen Yemek Salonu	Sanayi Cd. No:57, İnegöl	2952192	4007100	1	9
+Reva Yemek ve Catering	Çağrışım Sk. No:151, Sincan	3257701	3997616	3	9
+Bahadır Ev Yemekleri	Çark Cd, Serdivan	3038296	4077591	1	9
+24 Yemek Yönetimi	Seçkin Plaza Arka Giriş, 1521. Sk. No: 12 / A, Yenimahalle	3276450	4000083		9
+Alkan Yemek İzmit	Alemdar Cd. No:20, İzmit	2992873	4076312	1	9
+Oğuzlar Yem Market	Yeşil Mahalle, Esen Sokak, Karabük	3262767	4120448		9
+Evimdeyim ev yemekkeri	379. Sk. 12/B, Haliliye	3880669	3717295	1	3
+İstankol Ev Yemekleri	Sinop	3507853	4200321	1	3
+Rize Yemen Kahvesi	Menderes Bulvarı 356, Rize	4054613	4102755	3	9
+Eylul sofrasi Ev yemekleri	19 Mayıs Cd No51/A, Uzunköprü	2668868	4126470	1	9
+Pamukkale Pide ve Yemek salonu	113. Sk. No:1, Ortaca	2876385	3683958	1	3
+İpekyolu Yemekçilik ve personel öğünleri	2975. Sokak 34A, Kepez	3072439	3694343	33	9
+A. S. Y. Yemek Hizmetleri	Organize Sanayi Bölgesi Mah, 10006/1. Sk. No. 45, Çiğli	2702969	3847706		9
+Ev Gibi Ev Yemekleri	2014. Sk. No:10, Efeler	2784292	3784531	1	3
+Çamlı Turgutlu Yem Fabrikası	Selvilitepe OSB Mah 1453 cad. No:7 Turgutlu, Organize Sanayi Bölgesi	2764384	3848893		9
+Yıldız Yemek Kebap Salonu	Mekik Sk, Karesi	2788255	3964635	1	9
+Yücel Köfte ve Yemek Salonu	Odabaşı Sk. No:19, Bakırköy	2887317	4097606	1	9
+Kardeşler Çorba Ve Yemek Salonu	Malkara Cd. No:18, Hayrabolu	2710631	4121312	1	9
+Bolu Bella Ev Yemekleri	Acıbadem Cd. Pembe Köşk Apartmanı No:216/1B, Üsküdar	2905414	4101286	1	9
+Yedoy -yemek-ızgara salonu	25. Sk. No:52, Merkezefendi	2909227	3779640	1	3
+Bakirli Yemek Ve Izgara Salonu	Ekrem Ödemiş Blv. no:1, Tavşanlı	2950594	3954437	1	9
+Özbay Kardesler Kaba Yem	Konya	3199413	3829247		3
+YEMEN Kahvesi Selçuklu /Konya	Kıvılcım Bosna, Osmanlı Caddesi 1, Selçuklu	3252197	3801068	2	9
+Hoşgörü Ziyafet ve Ev Yemekleri	131355 sk No: 6, Karapınar	3354953	3771550	1	3
+Yıldız Toplu Yemek Fabrikası	Kapali pazar alani dükkanları, Sait Faik Cd. 15G, Cihanbeyli	3293164	3865114	1	9
+Ev deyiz Ev Yemekleri	Ceyhun Atuf Kansu Cd. no:114-B D:20, Çankaya	3281569	3989281	1	9
+Yemen restoranı/المطعم اليمني	Selçuk Caddesi 161B, Altındağ	3282968	3993126	1	9
+Kiraz Bahçe Ev Yemekleri	Kaptanoğlu Okul Sk. No:42, Ümraniye	2911712	4101029	1	9
+Öz Göle Yem Gıda	Menderes No:43, Ayaş Ankara Yolu Blv. üzeri, Sincan	3252891	4000233	33	9
+Bolu Hanımeli Yemek Salonu	Aşağı Mahalle Sokak 2, Bolu	3163333	4073608	1	9
+İkizler Yem Mama Market	Okul Cd, Keçiören	3284181	4005067	33	9
+Şenpiliç Hendek Yem Fabrikası	Yeni Mahallesi 2087. Sokak No:3, Sakarya	3071916	4078388		9
+DoĞAn Han Yemek Sarayi	Cumhuriyet Caddesi 61, Kilis	3711713	3671685		9
+Yasmin Cafe Ev Yemekleri	Ülkem Sk. No:8, İlkadım	3634949	4127794	1	9
+HAS TAT YEMEK Fabrikasi	2510. Sk, Batman	4113421	3790281	1	3
+Şahinler Un Ve Yem Ofisi	Merkez mahallesi, cengiz duman caddesi, Trabzon Gümüşhane Yolu no 62/c, Maçka	3961080	4081059		9
+Olimera Teras Kahvaltı Ev Yemekleri	Kumyer/Yaka Küme Evler 93, Datça	2749672	3668206	1	9
+ortaca ziyafet yemek ve pide salonu	Atatürk Blv. No:162, Ortaca	2876707	3683785	1	9
+Can Can Pide Yemek Salonu	Akkaşoğlu Apt, Arık Cd. 4/A, Muratpaşa	3071080	3688523	1	9
+Oktay Usta Pide Ve Yemek Salonu	Atatürk Bulvarı 44, Köyceğiz	2868863	3695929	1	9
+Bereket çorba ve ev yemekleri lokantası	Kışla Caddesi 21, Simav	2897823	3908881	1	9
+Ali Usta Döner & Yemek Salonu	Şht. Ali Karahan Cd. No:27, Esenler	2886109	4105624	1	9
+Çakırbeyli Sulu Yemek ve Döner Salonu	K Cd. No:19, Sultangazi	2886301	4110281	1	3
+Bulut ızgara Ev Yemekleri Lokantası	Osmanpaşa Cd. No : 1, Kağıthane	2896664	4108567	1	9
+Metropol Noter Yeminli Tercüme Bürosu	Büyükdere Cd. Çınar Apt No: 95/12, Şişli	2900140	4106689		9
+Oznazilli Pide Sis ve Yemek Salonu	Hal Cd. No:06, Gölhisar	2951145	3715039	1	9
+Ay Isigi Restorant Ev Yemekleri	Abay Kunanbay Cad No:14/A, Gölbaşı	3280684	3978433	1	9
+Aysel Abla Mantı ve Ev Yemekleri	Duygulu Sk. 39/A, Altındağ	3287606	3996216	1	9
+Sevda Borek Cafe ve Ev Yemekleri	Cami Cd. No:34, Ümraniye	2916282	4101958	2	9
+Yemen Chef Restaurant مطعم شيف اليمن	Adile Naşit Blv, Esenyurt	2868167	4100748	1	9
+Canan Kebap Pide Ve Sulu Yemek Salonu	Yıldızyeli Sk. No:2, Odunpazarı	3056168	3975379	1	9
+FUL Bistro Yeme-İçme, Home Catering	Acar Verde Rezidans, Acarkent, Beykoz	2912104	4110944	1	9
+Ümraniye Lingui Noter Yeminli Tercüme Bürosu	Atatürk Mahallesi Paşadayı Çıkmazı Sokak Akyol İş Merkezi No:10 K:2, Ümraniye	2909240	4102431		9
+Aylin Restaurant Oyun Cafe Ev Yemekleri	100. yıl Mahallesi 1002 nolu cadde Eslem Apt No:23 K: Z-A, Karabük	3266012	4121922	1	9
+Bartin YÖResel Anne Elİ Ev Yemeklerİ	897. Sk. 14 A, Bartın	3232772	4162728	1	3
+Demre Ziyade Self Servis Ev Yemekleri Lokantasi	Gökyazı Şht. Komiser Yardımcısı Mehmet Öncül Sk, Demre	2998621	3624022	1	9
+Pilavci Murat Bereket Bol Kepce Yemek Sanayi	Zorlu Sk. No:71A, Karesi	2788808	3966078		9
+Antalyalılar Köfte Piyaz Izgara Çorba Sulu Yemek	1740. Sk. No 21, Isparta	3055387	3776468	1	3
+Yemen Kahvesi	22. Sokak 50, Akhisar	2783537	3892453	2	9
+Yemen Kahvesi	Yıldız Caddesi 100, Karabük	3266761	4121855	2	9
+topuzoglu yemek	Ay Sk. No:7, Beylikdüzü	2864045	4098176	1	3
+Akdag Yemek	3. Okul Sk. No:30, Uşak	2943428	3866963	1	9
+Narlar Yemcilik	72409 SK No: 6, Çumra	3278223	3757250	33	3
+Cobanoglu Yem	83114 Nolu Cadde No:3, Şehitkamil	3729474	3715071	1	9
+Demircan yemek	Demokrasi Caddesi 22, Tuzla	2934575	4088297	1	9
+Özhen Yem	Kazakistan Cd. NO:14, Sincan	3256232	3997414		9
+Dalgıç Yemekçilik	53-14. Sk, Sivas	3700347	3973215	1	3
+Ipek Yem	60709 Nolu Cadde No: 15, Şehitkamil	3741619	3708621		9
+Zeytindalı Ev Yemekleri	Primemall otopark girişi karşısında, Dr. Sadık Ahmet Cd, İskenderun	3616342	3657484	1	9
+Yem & Mama Market	Büyük Hamam Sokak 21A, Çanakkale	2640494	4014508	33	9
+Peşgun Ev Yemekleri	Mehmet Pirinç Sk No:1 D:A, Ortaca	2876444	3683905	1	9
+Yemen Kahvesi Oba	Fabrika Caddesi 24, Alanya	3204500	3653859	2	9
+İzmir Yemek Dünyası	384. Sokak 29, Gaziemir	2713641	3835139	1	9
+Enginar Yemek Catering	10041. Sk. No: 12, Çiğli	2703166	3847493		3
+Niyazibey Ev Yemekleri	Fevzi Paşa Blv 154 A, Konak	2713936	3842242	1	9
+Turgutlu Yem & Flake	Özdemir Sokak 59/1, Turgutlu	2769778	3850702	2	9
+Türkmen Özbek Yemekleri	846. Sk. No:11, Konak	2713033	3841787	1	3
+Yemyeşil Aktar Baharat	Çamlık Cd. 3F, Beylikdüzü	2864300	4100926	33	9
+Kırıktabak Ev Yemekleri	Milliyetçi Sk. No:6, Bakırköy	2887173	4097875	1	9
+Hadarat Yemen Restaurant	Akşemsettin Cd. 30a, Fatih	2894180	4102053	1	9
+Yağmur Ev Yemekleri	Atatürk Blv. No:40, Isparta	3056093	3777504	1	9
+Karabiberim Yemek Evi	Şht. Üsteğmen Kemal Karabaş Cd. 2-8, Isparta	3055249	3776122	1	9
+Baranlar Yemek Organizasyonu	10456. Sk. No:17, Karatay	3252882	3790377	1	3
+Dilek Yemek Dünyasi	1 Eylül Cd. No:44, Uşak	2940388	3867771	1	9
+Şen Yemek ve Çorba	Rauf Denktaş Cd. No:35, Selçuklu	3248240	3788605	1	9
+Afka Yemek Dünyası	2096. Sokak, Afyonkarahisar	3055488	3875450	1	9
+Yemen Kahvesi Niğde	Dr. Sami Yağız Cd. No:41, 51100, Niğde	3467175	3796534	2	9
+Yemeni Restaurant Cappadocia	Tekelli, Adnan Menderes Cad. 50240 Uçhisar/Nevşehir	3480537	3861837	1	9
+Kadırga Yemek Salonu	İstanbul Cd. No:91, Yalova	2927873	4065632	1	9
+Asya Ev Yemekleri	İstiklal Cd. 87 A, Çayırova	2938100	4082758	1	9
+ProfCatering and Ev Yemekleri	Şemsettin Günaltay Cd. No:310, Çankaya	3288515	3989072	1	9
+Kaçkar Yem Petshop	Bosna Blv No:13, Üsküdar	2908249	4102606	33	9

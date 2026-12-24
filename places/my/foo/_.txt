@@ -1,0 +1,401 @@
+#3_200_10 3_202_6 3_230_10 4_406_12 4_407_13 4_407_12 4_406_13 3_200_11 4_415_5 4_414_5 4_415_4 3_203_5 3_204_4 3_232_10 3_232_11 3_224_5 3_206_10 3_207_3 3_201_9 3_199_12 3_202_5 3_204_11 3_206_7 3_200_12 3_200_13 3_222_4 3_223_4 3_226_6 3_220_3 3_222_2 3_232_12 3_201_8 3_204_12 3_220_2 3_227_8 3_201_11 3_202_8 3_203_4 3_204_5 3_206_4 3_205_4 3_206_8 3_202_9 3_201_10 3_223_2 3_201_7 3_202_7 3_201_12 3_202_11 3_203_7 3_204_6 3_202_10 3_203_12 3_203_9 3_203_11 3_203_8 3_204_8 3_225_4 3_228_8 3_206_3 3_206_2 3_208_3 3_208_2 3_205_3 3_204_7 3_206_5 3_206_6 3_205_5 3_205_6 3_205_7 3_207_4 3_205_11 3_206_9 3_221_1 3_221_2 3_235_8 3_221_3 3_222_5 3_222_3 3_224_4 3_225_5 3_219_3 3_227_7 3_227_6 3_227_5 3_226_4 3_231_10 3_231_11 3_229_9 3_236_10 3_233_11 3_228_9 3_230_9 3_234_11 3_235_11 3_237_8 3_236_8 3_236_9 3_236_11 3_234_13 3_233_13 3_233_12
+Foodcoholic	40 Circular Rd,  01-01, Singapore	10384918	128645	1	9
+Footkaki	Roxy Square, 50 East Coast Rd, Singapore	10390443	130381	33	9
+Foot Locker	Sunway Pyramid, Lower Ground Floor 2, LG2.146, Subang Jaya	10160905	307376	33	9
+Foot Locker	Level G, G120-G121, Old Wing, 1, G122, Lebuh Bandar Utama, Petaling Jaya	10161585	314803	33	9
+Foot Locker	Level G, LG 98/100, IOI City Mall, Dengkil	10171274	296991	33	9
+Foot Locker	Jewel, 78 Airport Blvd., Level 2, Unit 254/255 Singapore Changi	10398975	136037	33	9
+Food Junction	1 Kim Seng Promenade, level 3, Singapore	10383195	129281		9
+Food Junction	11 Rivervale Cres,  01-01/02/03 Rivervale Mall, Singapore	10390433	139238		9
+Food Village	660A Edgedale Plns,  02-01 Waterway Sundew, Singapore	10391632	140257	1	9
+Eatomo Food Co	3 Jalan 109F, Kuala Lumpur	10168755	310069	1	9
+Foot Locker Malaysia	Level G, G, 100, 12, Jalan Putra, Bandar Kuala Lumpur	10169242	316654	33	9
+Food Capital	392 Havelock Rd, Singapore	10383503	129038	1	9
+Fook Kin	111 Killiney Rd, Singapore	10383871	129806	1	9
+Mega Foodcourt	567 Balestier Rd, Singapore	10384437	132644	2	9
+The Food Market	Century Square, 2 Tampines Central 5, Singapore	10394389	135266	1	9
+Restoran Foong Yean	34, Jalan Tengah, Bayan Lepas	10028708	531930	1	9
+Dandy Modern Food	No. 72-1-17 Arena Curve, Jalan Mahsuri, Bayan Lepas	10028077	532683	1	9
+Real Food Grocer	3A-G-13D, Straits Quay, Jalan Seri Tg Pinang, Tanjong Tokong	10031342	545811	1	9
+Make Food Station	55, Jalan Bawal 2, Jerlun	10025782	622546	2	9
+The Humble Food Company	67 Jalan Badminton 13/29, Shah Alam	10154594	308942	1	9
+DG Food Court	PT 33438, Jalan Wawasan 2/23, Puchong	10162485	302813	1	9
+Delicieux Coffee & Food	No 27-2, Jalan Dataran Jade 1, Dataran Jade, Kajang	10175974	299384	1	9
+Vishal Food & Catering	22, Jalan Scott, Bandar Kuala Lumpur	10169202	313531	1	9
+Amaya Food Gallery	82C, Jalan Trus, Johor Bahru	10376189	146320	1	9
+Genki Japanese Food	9, Jalan Tun Sambanthan, Ipoh	10107652	459796	1	9
+Kepong Food Court	MEDAN SELERA KEPONG, Batu	10163754	321543	1	9
+Foo Fee 福啡	Fortune Perdana Block C, 1 Jalan Metro Perdana, Batu	10164409	321754	2	9
+Eat Food Village	Floor UG, 1, Jln Solaris Dutamas, Kuala Lumpur	10166700	317076		9
+Foo Heng Restaurant	26, Jalan Lapangan Siber 10, Ipoh	10110947	454278	1	9
+Food R Us	02-171 Queen's Rd, Singapore	10380762	131827	1	9
+Thai Gold Food	91 Bencoolen St,  01-14/22 Sunshine Plaza, Singapore	10385109	130009	1	9
+Foochow Methodist Church	90 Race Course Rd, Singapore	10385170	130895	9	9
+33 Vegetarian Food	409 Ang Mo Kio Ave 10,  01-33, 409 Market & Food Centre, Singapore	10385563	136268	1	9
+Charlie's Peranakan Food	505 Beach Rd,  B1-30, Singapore	10386357	130317	1	9
+The Apricus Coffee & Food Co.	248 Jln Kayu, Singapore	10387327	139786	2	9
+Odeon Western Food	Jalan Melaka Raya 10	10225677	218602	1	9
+Jiki Food Court	4637-C, Jalan Penghulu Abas, Bukit Baru	10227651	222598		9
+Foot Locker Singapore	2 Tampines Central 5, Unit 1-15 To 19 Century Square, Singapore	10394372	135221	33	9
+Xpress Foot Wellness	681 Punggol Dr.,  04-09 Oasis Terraces, Singapore	10391282	140240		9
+Foochow Estay Cafe	71, Jln Padungan, Kuching	11035484	155627	1	9
+Food House Eatery	No.6, Bangunan Majid Mohammad, Simpang 235-7, Darussalam, Jalan Pasar, Bandar Seri Begawan	11491791	490159	1	9
+James Foo Western Food	1-1-11, Elit Avenue, Lintang Mayang Pasir 5, Bayan Lepas	10028316	532317	1	9
+Lepak Kampong Food Station	Jalan Ayer Hangat	9983548	641327	1	9
+Foo Chuan Seafood Restaurant	2580, Persiaran Raja Muda Musa, Klang	10142850	302875	1	9
+Hoong Foong Dim Sum	77 & 79 Pusat Perniagaan USJ21, Jalan USJ 21/10, Subang Jaya	10158186	302716	1	9
+Lai Foong Lala Noodles	99, Jalan Sultan, Bandar Kuala Lumpur	10169868	314461	1	9
+Foo Foo Classic Desserts	64A, Jalan Burhanuddin Helmi, Kuala Lumpur	10162047	315219	2	9
+Ai Jiak Penang Food	11, Jalan 21/12, Petaling Jaya	10162341	310893	1	9
+Fat Olive Food Garage	Menara Prima, B-G-17 Tower B Entrance, Jalan PJU 1/39, Petaling Jaya	10159475	311729	1	9
+Jatujak Bangkok Street Food	B-G, 31, Jalan PJU 1a/3j, Petaling Jaya	10159019	311984	1	9
+Good Timing Food Village	Lot G1, Mahkota Sentral, Jalan Temenggung 21/9, Cheras	10178986	305419	1	9
+New Fook Kee Restaurant	No. 4, Jalan 17/42, Kuala Lumpur	10174725	310611	1	9
+SugarBun Borneo Asian Food	Menara Hap Seng, Jalan P. Ramlee, Bandar Kuala Lumpur	10170713	315211	1	9
+888 Family Food Court	Lot 50109, Jalan Juru Sentral, Bukit Mertajam	10043530	534374		9
+Macalister Signature Food Court	51, Lorong Madras, George Town	10032626	541615	1	9
+Red Garden Food Paradise	20, Lebuh Leith, George Town	10033431	542109	1	9
+Sri Weld Food Court	Beach St, George Town	10034285	541776	1	9
+Fat Tea Macanese Food	LG05, Emerald Plaza North, Jalan PJU 8/3a, Petaling Jaya	10160818	316452	1	9
+Mr Thai Street Food	29, Jalan BRP 1/3, Sungai Buloh	10156153	320969	1	9
+Segambut Yong Tau Foo	67, Jalan Segambut, Bandar Kuala Lumpur	10167877	318171	1	9
+Soi 47 Thai Food	47 Lor 6 Toa Payoh, Singapore	10385379	133698	1	9
+Nana Original Thai Food	18 Clementi Rd, Singapore	10376858	129295	1	9
+People's Park Food Centre	32 New Market Rd, Singapore	10384254	128499	1	9
+Seah Im Food Centre	2 Seah Im Rd, Singapore	10381908	126664	1	9
+Zion Riverside Food Centre	70 Zion Rd, Singapore	10383141	129249		9
+Hom Aroy Thai Food	587 Bukit Timah Rd,  03-01A Coronation Shopping Plaza, Singapore	10380994	132400	1	9
+Xiang Taiwanese Desserts and Food	224 Upper Thomson Rd, Singapore	10383521	135289	1	9
+Ofira Amazing Thai Food	14 Scotts Rd,  01-20 Far East Plaza, Singapore	10383372	130680	1	9
+Bakery Brera and Fine Foods	01-05, 8 Empress Rd, Singapore	10380568	131670	33	9
+Napoleon Food & Wine Bar	206 Telok Ayer St, Singapore	10384718	127999		9
+Choh Dee Food Place	Singapore	10385453	130127		4
+Thien Long Vietnamese Food	363 Jln Besar, Singapore	10385957	131259	1	9
+Mei Toy Thai Food	Milestone 198, 198 Geylang Rd, Singapore	10387621	131181	1	9
+Yuan Xiang Vegetarian Food	134 Changi Rd, Singapore	10390157	131684	1	9
+Haji Kadir Food Chains	Tampines Polyview, 820 Tampines St 81, Singapore	10393588	134746	1	9
+RileX AKI Food Court	Lorong Sungai Isap 93, Kuantan	10327915	378322	1	9
+M88 Food Court 88小食中心	96 Jalan Air Putih, Kuantan	10333583	382995		9
+Foo Chow Noodle House	Lot 118, Jalan Air Putih, Kuantan	10333583	382635	1	9
+Boran - Classic Thai Street Food	25, Jalan SS 14/1, Subang Jaya	10158768	307280	1	9
+Ah Foong Bak Kut Teh	446, Jalan PJS 10/11A, Petaling Jaya	10160433	307667	1	9
+Foo Hing Dim Sum Restaurant	1st Flr, No. 31, 33, 35-G, Jalan Puteri 2/6, Puchong	10161758	302221	1	9
+Blue Boy Vegetarian Food Court	6011-C, Jln Tong Shin, Kuala Lumpur	10170609	314494	1	9
+Bijan Cafe Yong Tau Foo	32, Jalan Hamzah, Bandar Kuala Lumpur	10170634	316645	1	9
+Brio European Street Food and Coffee	1 Jurong West Central 2, Singapore	10370663	133948	1	9
+S-11 Taman Jurong Food Court	101 Yung Sheng Rd, Singapore	10372226	133433	2	9
+Sum Kee Food (Telok Blangah)	2 Telok Blangah Street 31, Singapore	10380636	127251	1	9
+Fook Seng Goldenhill Chicken Rice	37 Jln Rumah Tinggi,  01-431, Singapore	10380954	128921	1	9
+S-11 Bukit Batok Food House	640 Bukit Batok Central  1,  40, Singapore	10375158	134934		9
+Old Airport Road Food Centre	51 Old Airport Rd, Singapore	10388587	130818	1	9
+Chai Chee 29 Food House	29B Chai Chee Av, Singapore	10392372	132404	1	9
+James Foo Western Food @Tanjung Tokong	10-A-07, Precinct 10, Tanjong Tokong Rd	10030642	544943	1	9
+Puchong Lai Foong Beef Noodle Shop	5-1, Jalan Kenari 18b, Puchong	10162255	304473	1	9
+K88 Food Court @ Alam Damai, Cheras	Persiaran Bestari, Cheras	10174406	305896		9
+Lai Foong Beef Noodle Restaurant KL	142 Jalan Tun H.S. Lee, Bandar Kuala Lumpur	10169671	314526	1	9
+Restoran Eight Treasure 八宝 • Hakka Food	20, Jalan Waras 1, Cheras (Kuala Lumpur)	10173742	308271	1	9
+Apollo BM Western Food (Bukit Mertajam)	11, Jalan Lembah Permai, Bukit Mertajam	10045753	534911	1	9
+Restoran Home Town Yong Tow Foo	47, Jln Memanda 9, Ampang	10175118	315931	1	9
+Fong Seng Fast Food Nasi Lemak	22 Clementi Rd, Singapore	10376871	129302	1	9
+Hup Chong Hakka Yong Dou Foo	124 Lor 1 Toa Payoh, Singapore	10384425	133859	1	9
+Food More - 118 Aljunied Food Court	HDB Geylang Branch, 118 Aljunied Ave 2, Singapore	10388728	132009	2	9
+八度空間 8degrees Taiwanese Bistro & Food Truck	29 Lowland Rd, Singapore	10388344	136113	1	9
+Federal Ah Cheng Yong Tau Foo	Jalan Bukit Melaka 1/2, Bukit Baru	10227156	224355	1	9
+Maryam Restaurant Arabic Food مطعم مريم للمأكولات العربية	14 Jalan Aman, Bandar Kuala Lumpur	10175002	315828	1	9
+Original Ah Hoe Mee Pok - 阿和麺薄 - Food Stall	501 West Coast Dr, Singapore	10375933	131228	1	9
+Footsie	89, Jln Aminuddin Baki, Kuala Lumpur	10161999	315250	33	9
+Fook	19, Jln Sultan Ismail, Bandar Kuala Lumpur	10170850	315302	1	9
+Foodfare	Sembawang MRT Station (NS11), 11 Canberra Rd, Singapore	10381966	144901		9
+FOOD COURT	E007 GROUND FLOOR FINANCIAL PARK, Labuan	11524927	527691	1	9
+Southbay Foodcourt	1-2-1, Puncak Southbay, 1, Changkat Batu Maung 1	10028814	528433		9
+The Food Store	The Intermark, 348, Jalan Tun Razak, Lobby Level, Kuala Lumpur	10172022	316160	2	9
+Foot Locker	Central i-City No 1, Persiaran Multimedi, Level G, G15-16, Shah Alam	10148289	306441	33	9
+Food Empire	Toppen Shopping Centre, Tebrau	10379745	155347	2	9
+Enjoyour Food	A-LG-8, Dataran Cascades, No.13A, Jalan PJU 5/1, Petaling Jaya	10159671	315483	2	9
+Food Junction	L2-32 & 37, Second Floor, IOI City Mall Lebuh IRC, IOI Resort City, Dengkil	10171368	296966		9
+Food Junction	23 Serangoon Central,  04-36/37, Singapore	10387321	135013	1	9
+Food Republic	313 Somerset Rd, Level 5, Singapore	10383845	130097	1	9
+Food Republic	1 HarbourFront Walk,  03 - 01 VivoCity, Singapore	10382245	126493	1	9
+Food Republic	Causeway Point, 1 Woodlands Sq, Singapore	10378638	143592	1	9
+Food Republic	30 Tai Seng Street, Mall,  01-06/07/08 BreadTalk IHQ, Singapore	10388986	133437	1	9
+TCH Foodworks	Symphony Square Menara Symphony PJ, 5 Jalan Professor Khoo Kay Kim, Petaling Jaya	10163628	311104	10	9
+Good Food & Co	3 Jalan Professor Khoo Kay Kim, Petaling Jaya	10163722	310917	1	9
+Chocha Foodstore	156, Jalan Petaling, Bandar Kuala Lumpur	10169814	314083	2	9
+Food Exchange	1, Jalan Tupai, Taiping	10074297	485023	1	9
+Food Galleria	No. 39, Jalan Kia Peng, Bandar Kuala Lumpur	10172215	314834	1	9
+Food Jam	35, Jalan BRP 1/4, Sungai Buloh	10156145	321105	1	9
+Foo Fee	41 Jalan 3/62A, Batu	10163005	319506	2	9
+The Food Factory	Level 4, First World Hotel, Genting Highlands	10179419	342410	1	9
+Real Food	Orchard Central, 181 Orchard Rd, Singapore	10384035	130066	33	9
+Ntuc Foodfare	Khoo Teck Puat Hospital, 90 Yishun Central, Singapore	10383859	142405	2	9
+Food-Joy	28 South Buona Vista Rd, Singapore	10378683	128054	33	9
+Food Opera	2 Orchard Turn Ion Orchard 002F04 ION Orchard, Singapore	10383150	130413	1	9
+Food Pavilion	blk 443 Clementi Ave 3, Singapore	10376359	131415	2	9
+Food Loft	Ang Mo Kio Ave 4,  01-164, Singapore	10383721	137149	1	9
+Food Fashion	16-01, Jalan Dataran Larkin 6, Johor Bahru	10374151	149940	1	9
+Bara Food	Altez / Icon Village Extension, 16 Enggor St,  01-10, Singapore	10384424	127441	1	9
+Food Playground	24A Sago St, Singapore	10384401	128193	10	9
+The Food Place	252 N Bridge Rd,  03-15/16/17, Singapore	10385305	129455	1	9
+Caveman Food	10 Sinaran Dr, B1-130 Novena Square 2, Singapore	10384435	132101	1	9
+Food Alley	190 Lor 6 Toa Payoh, Singapore	10384825	133302	3	9
+FootNote Reflexology	10 Paya Lebar Rd,  04-15 PLQ Mall, Singapore	10389246	131750		9
+Fook Yuen	Lot 15 & 16, Lorong Bahagia Phase 2, Penampang	11607716	592443	2	9
+Fook Yuen	Lorong Singgah Mata 2, Kota Kinabalu	11607265	597584	1	9
+Foodhub by You & Me	4, Lintang Kampung Melayu, 2, Mukim 13, Air Hitam	10028961	540035		9
+Foodie Noodles Restaurant	1-1-19, elit avenue, Lintang Mayang Pasir 3, Bayan Lepas	10028253	532344	1	9
+German Food Corner	L 02, Oriental Village Langkawi Cable Car, Padang Matsirat	9967260	637050	1	9
+Wonderland Food Store	179;181, 07000, 180, Persiaran Mutiara 2, Kuah	9984386	632474	1	9
+Loiter Food Court	Sena	10021600	645333	1	4
+SJ Western Food	Gerai no 15, Medan Selera MBSJ SS19, Jln SS19/6, Subang Jaya	10157858	306497		9
+Donass Food Corner	2, Jalan Sungai Keramat 6, Kapar	10141405	308552	1	9
+Gerai The Food Loft	First Floor, 28-1, Seksyen 13, Jalan Setia Utama U13/AV, Shah Alam	10146803	312614	1	9
+Penang Food Junction	2, Jalan Opera L U2/L, Shah Alam	10155724	309994		9
+The Humble Food Company	B-G-2, Blok B, Ostia Bangi Business Avenue, Jalan Ostia Utama, Bandar Baru Bangi	10175993	293227	1	9
+The Humble Food Company	15, Jalan SS5B/6, Petaling Jaya	10160579	310154	1	9
+The Humble Food Company	1 Jalan PJU 8/5F, Petaling Jaya	10160571	316556	1	9
+Food Hub at Sky	80 Jalan PJS 11/7, Subang Jaya	10160262	306579		9
+Giant Food Court	"Persiaran Batu Nilam 1, Fc4", Klang	10143287	300960	1	9
+Soong Foong Inn	No. 22, Jalan SS 23/11, Petaling Jaya	10161364	311813	1	9
+Loong Foong Seafood	9 Jalan 20/13, Petaling Jaya	10162567	310604	1	9
+Neighbourhood Food Court	East Wing, Central Park No. 1 Jalan PJU 5/7, Petaling Jaya	10159413	315209	1	9
+Ernie Western Food	Formely known as Restaurant Sum Sum, Gembira MJ Restaurant, Jalan SS, Petaling Jaya	10160424	311536	1	9
+Happy Food Court	Jalan PP 33, Seri Kembangan	10167387	298917	1	9
+Farich Food House	68, Jalan Warisan Megah 1/4, Dengkil	10170739	282459	1	9
+ABC Foods Corner	2, Jalan 10/125d, Petaling	10170396	308321	1	9
+K88 Food Court	Lot 14(459) & 6, Jalan Kangkong, Petaling	10167519	309040		9
+PopCorn Food Hall	3rd Floor, T-013, Mid Valley Megamall, Bandar Kuala Lumpur	10167816	311782	2	9
+Lucky Lucky Foodstore	LG Floor, Komune Living & Wellness, Unit LG-08, Lower Ground 21, 21, Kuala Lumpur	10171820	310077		9
+Kenanga Food Court	7th Floor, Kenanga wholesale city, Bandar Kuala Lumpur	10170801	313622	1	9
+Noy Thai Food	79, Jln Alor, Bandar Kuala Lumpur	10170922	314617	1	9
+Dino's Thai Food	dinos thai food restoran, 17, 亚罗街, Bandar Kuala Lumpur	10170816	314521	1	9
+食满堂 Food City	MR Diy-AEON Taman Maluri Shopping, 17 Jalan Jejaka 7, Ampang	10172755	312517	2	9
+Fresh Food Court	754, Jalan Song Ban Kheng, Bukit Mertajam	10044192	535132		9
+Cathay Food Court	6, Jalan Aston, Bukit Mertajam	10046393	536256	1	9
+L&S Food Corner	Jalan Avenue, Ampang	10177048	313450	1	9
+原石鍋- Flavor Food	217 Jalan Burma, George Town	10032229	542297	1	9
+Burma Food Paradise	223, Jalan Burma, George Town	10032132	542351	1	9
+La Vie Food & Wine	139, Jalan Pintal Tali, George Town	10033278	541552	1	9
+Butterworth Western Food	G-12A Tingkat Bawah, Pangsapuri Oren, 3, Jalan Pantai Bersih, Butterworth	10038178	544414	1	9
+SeaView QQ FoodCourt	20, Jalan Teluk Air Tawar, Butterworth	10037928	547910		9
+Foong Loong Trading	2-6, Jalan Tokong, Ipoh	10108278	458559	33	9
+Eupe Food Court	833, Sungai Petani	10051768	565310	1	4
+Rare The Food Company	1st Floor, The Club@ Empire Residence, Jalan PJU 8/1, Petaling Jaya	10160535	317031	1	9
+The Oriental Food Restaurant	45-G, Jalan 3/62a, Batu	10163020	319509	1	9
+Signatures Food Court	201A-C, Jln Ampang, Bandar Kuala Lumpur	10171242	315751	1	9
+Carini Foods Station	Medan selera selayang jaya, Medan Selera Selayang Jaya, Jalan SJ 5, Batu Caves	10165192	323965	1	9
+Bee's Food & Coffee	P9, Jalan Pesona, Bentong	10182742	335426	1	9
+V6 Food Court	678A Choa Chu Kang Cres,  01-01, Singapore	10374471	140160	2	9
+NTI Food Court	964 Jurong West St 91, Singapore	10369262	134207	1	9
+Lucky Food Centre	304 Orchard Rd, Lucky Plaza, Singapore	10383384	130467	1	9
+Asian Food Mall	Lucky Plaza, 304 Orchard Rd, Singapore	10383405	130458	1	9
+Zagu Food Drinks	304 Orchard Rd,  04-20 Lucky Plaza, Singapore	10383411	130462	1	9
+Foodie Market Place	225 Outram Rd, Singapore	10383543	128342	17	9
+S-11 Food House	51 Ang Mo Kio Ave 3,  01-03 Big Mac Center, Singapore	10384738	136923		9
+Everton Food Place	7 Everton Prk, Block 7, Singapore	10383889	127697	1	9
+The Populus Coffee and Food	146 Neil Rd, Singapore	10384071	127826	2	9
+Q.B. Food Trading	8 Chin Bee Cres, Singapore	10371261	133693	33	9
+Fantasy Food and Snack	11, Jalan Chung Thye Phin, Ipoh	10108690	459125	1	9
+188 Food Centre	270, Jalan Sultan Idris Shah, Ipoh	10108821	459660		9
+Aspirasi Food Stall	Seah im Food Centre, 2 Seah Im Rd, Singapore	10381937	126639	1	9
+Discovery Food Court	8 Sentosa Gateway, Singapore	10382355	125413	1	9
+Zzang Korean Food	1 Jalan Anak Bukit,  02-k46, Singapore	10377876	133860	1	9
+Kim's Family Food	17 Lor Kilat, Singapore	10377425	134094	1	9
+Fiji Foot Reflexology	Orchard Towers, 400 Orchard Rd, Singapore	10382912	130705	33	9
+Susan Chan Food	14 Scotts Rd,  05-51 Far East Plaza, Singapore	10383373	130710	1	9
+Hana K-Food	Novena Square, 238 Thomson Rd, Singapore	10384375	132066	1	9
+Newton Food Centre	Newton Food Centre, 500 Clemenceau Ave N, Singapore	10383959	131183	1	9
+Zara Foodstuff Industries	73, Jalan Langkasuka, Johor Bahru	10373981	150542	33	9
+EMZEE FOOTBALL CLUB	3 Persiaran Medini Utara, Johor Bahru	10363674	142152		9
+Foodzania Johor Bahru	3 & 5, Jln Setia Tropika 1/8, Johor Bahru	10371098	154616	2	9
+Ntuc Foodfare Co-Operative	678A Woodlands Ave 6, Singapore	10380149	144036	1	9
+Broadway Food Centre	Yishun Street 81, 848号 01-122, Singapore	10383531	141653	2	9
+Broadway Food Centre	147 Potong Pasir Ave 1, Singapore	10386795	133193	2	9
+Broadway Food Centre	21 Hougang St 51, Singapore	10388583	137462		9
+Vegetarian Cooked Food	Singapore	10384603	128511	1	4
+Food on Fire	Capital Square, 25 Church St, Singapore	10384901	128347	1	9
+Shenton Food Hall	Shenton House, 3 Shenton Way, Singapore	10384988	127853	1	9
+S-11 Food Court	504 Bishan St.11,  01-444, Singapore	10384828	134927	2	9
+Vincent Western Food	724 Ang Mo Kio Ave 6,  01-08, Singapore	10384659	137195	1	9
+Yakader Muslim Food	665 Buffalo Rd,  01-259 Tekka Centre, Singapore	10385068	130633	1	9
+Sakunthala's Food Palace	66 Race Course Rd, Singapore	10385120	130857	1	9
+Broadway Food Court	Sim Lim Sq, 1 Rochor Canal Rd  8, Singapore	10385309	130294	1	9
+Rahim Muslim Food	453A Ang Mo Kio Ave 10,  01-01, Singapore	10385661	136802	1	9
+Grandpa Western Food	Jln Besar, Singapore	10385677	130744	1	9
+Berseh Food Centre	166 Jln Besar, Singapore	10385686	130749	1	9
+Seletar Western Food	2 Jln Selaseh,  01-04, Singapore	10387350	138628	1	9
+Jim Foods Supplier	108 Yio Chu Kang Rd, Singapore	10387470	135850	33	9
+Omoomo Food Concepts	1 Stadium Pl, Singapore	10387300	130306	1	9
+福昇食阁 Food Paradise	Marsiling Greenview, 182 Woodlands St 13, Singapore	10377628	143486	2	9
+Cimei Food Ingredients	14, Jalan Istimewa 1, Ulu Tiram	10382228	156384	33	9
+Bedok Food Centre	1 Bedok Rd, Singapore	10395556	132054	1	9
+Riza Food Station	Lot 133, 1, Jalan Pulau Gadong, Bertam	10221983	224541	1	9
+Foo Brothers Auto	9002 Tampines Street 93,  01-42 Tampines Industrial Park A, Singapore	10394186	134107	27	9
+Hairina Western Food	Jalan Alai / Kandang, Telok Mas	10230611	217807	1	9
+Anchorvale 303 Foodcourt	303 Anchorvale Link,  01-01 Multi-storey Car Park, Multi Storey, Singapore	10389040	138729	2	9
+Eastlink Food Court	8 Tampines Central 1, Singapore	10394422	135434	1	9
+Lock Ten Food	No. 2, Jalan Kota Laksamana 1/1, Melaka	10224519	219315	1	9
+GM Food Centre	198 Punggol Fld,  01-01, Singapore	10390635	139937	2	9
+988 Food Court	13767 jalan ayer hitam, Yong Peng	10307082	200964	1	9
+Riverside Food Court	44 Jalan Shahbandar, Kampung Pegawai, Batu Pahat	10292470	185114		9
+Restoran Foong Yuen	7930, 7933, Jln Zapin Indah 4, Jerantut	10236886	393336	1	9
+LePapa Food Court	Serian	11056485	117345	2	4
+ABC Food Centre	Kuching	11036734	155152	2	4
+Sanga Japanese Food	164, Jalan Chan Chin Ann, Kuching	11035474	155778	1	9
+Empire Food Court	3633-3642, Jalan Rock, Kuching	11033958	152244	1	9
+Gala Food Court	Gala City, Kuching	11035418	151296	1	9
+Fook Siang Cafe	Ground Floor, 38, Lorong Keranji 4f, Kuching	11038561	152701	1	9
+Morsjaya Food Court	2545, Jalan Allamanda, Miri	11398946	435453		9
+Serapi Food Village	115 Jalan Tun Abang Haji Openg, Kuching	11034036	154453	1	9
+Happiness Food Restaurant	Miri	11403613	450225	1	4
+Nanyang Food Garden	A3-G One Riverside, 1 Jln Gadong, Bandar Seri Begawan	11492838	490554	1	9
+Tanjung Food Hub	Jalan Tanjung Aru, Kampung Tanjung Aru WP, Labuan	11524203	534275	1	9
+City Food Corner	Block J, Lot 10, Sinsuran (Lorong Sinsuran), Kota Kinabalu	11607196	597942	1	9
+JJ Garden Food Court	Jalan Sungai Kelian, Tanjong Bungah	10028558	546306		9
+SS Foot Massage Reflexology	58-1 Farlim Square Jalan Pisang Berangan Kg Melayu 11500 Air Itam, Air Hitam	10028655	539640		9
+SS Foot Massage Reflexology	38, Lrg Aboo Sittee, George Town	10032366	541811		9
+Yee Hong Food Court	60, Lebuhraya Nipah, Bayan Lepas	10029436	533820		9
+Green Island Western Food	2-1-8, Tingkat Mahsuri 4, Bayan Lepas	10028509	532754	1	9
+Sunshine Market Food Court	Kompleks Sri Selera, Jalan Mayang Pasir 3, Bayan Lepas	10028576	532520	1	9
+Sungai Ara Food Court	12, Tingkat Kenari, Bayan Lepas	10026637	531735		9
+Oriental Forest Food Hub	22 Jalan, Lorong Aziz Ibrahim, Bayan Lepas	10030214	534093		9
+Old City Food Court	96-G-1, Prima Tanjung, Jalan Fettes, Tanjong Tokong	10030431	545118		9
+Viva Local Food Haven	Lot 303, Jalan C M Hashim, Tanjong Tokong	10030499	546287		9
+Shihlin Taiwan Street Food	Lot LG, K05, Kuala Lumpur	10167635	311818	1	9
+HBL Food Corner & Catering	Ulu Melaka	9975974	633079	1	4
+Lucky Ten Western Food	12g, Jalan Tiara 3/KU1, Kapar	10146702	306356	1	9
+Sri Aman Food Centre	41, Jalan Pelapik B U8/B, Shah Alam	10152546	311433		9
+Chachi Mexican Street Food	74, Jalan SS 15/4d, Subang Jaya	10159020	307362	1	9
+Old Puchong Food Avenue	1, Lengkok Puteri Utama, Puchong	10161472	301815		9
+VeryThai Mookata & Street Food	B-01-3A, Sunway GEO Avenue, SOUTH QUAY, Jalan Lagoon Selatan, Subang Jaya	10160943	306450	1	9
+Nana Thai Food Restaurant	2 Jalan Puteri 7/8, Puchong	10162247	302625	1	9
+Gerai. The Food Loft @ Centrepoint	CentrePoint, G106, Petaling Jaya	10160966	313750	1	9
+Foo House Seafood Restaurant	17, Jalan Laksamana 5, Jalan Sungai Jati, Klang	10147235	300777	1	9
+Ara Indah Thai Food	Lorong 3A, Petaling Jaya	10161663	314217	1	9
+Shiang Kee Foods Trading	46, Jalan Anggerik Vanilla W 31/W, Shah Alam	10153794	300597	17	9
+Foodies' Nest Food Court	Foodies' Nest Food Hall, Level 3, The, Starling Mall, 6, Jalan SS, Petaling Jaya	10162295	313576		9
+Sri Mawar Sea Food	Batu 30,Jalan Jenderam,Ulu Kajang Dengkil, Bandar Baru Salak Tinggi	10174007	283327	1	9
+October's Food Craft and Coffee	9-1, Jln Equine 10, Seri Kembangan	10167550	299739	2	9
+Fook An Medical Hall	361 & 362, Jalan Selesa, Petaling	10168170	308448	7	9
+Loo & Foo Dental Surgery	Zusfee Jaya Shopping Centre, 1 Jalan 14/1, Petaling Jaya	10163715	310874	6	9
+Regene Foot Reflexology and Therapy	Amcorp Mall, No. L3-59, No. 18, Persiaran Barat Off Jalan Timur, Petaling Jaya	10164669	310518		9
+Kashif Pakistani Food Restaurant	19, Jalan Menara Gading 1, Cheras (Kuala Lumpur)	10173296	308079	1	9
+Hong Kong Food Culture	G-012, Ground Floor, Low Yat Plaza, 7, Jln Bukit Bintang, Bandar Kuala Lumpur	10171029	314390	1	9
+Good Taste Food Garden	2 Lorong Tembikai, Bukit Mertajam	10044806	535774	1	9
+Taste of Foochow Restaurant 福州滋味馆	14, Jalan Gajah, Off, Jln Pudu, Bandar Kuala Lumpur	10171704	313227	1	9
+Ah Bob Food Court	Jalan Mewah, Ampang Mewah	10176086	314092		9
+Sungai Pinang Food Court	Lebuh Sungai Pinang Jelutong	10032577	539934	1	9
+Ee Beng Vegetarian Food	20, Lebuh Dickens, George Town	10033075	541900	1	9
+Hon Kei Food Corner	43, Kampong Malabar, George Town	10033260	541910	1	9
+Foong Wei Heong Restaurant	23 & 25, Jalan Sri Bahari, George Town	10033208	542106	1	9
+海漧饮食中心 the JETTY food COURT	49-F Pengkalan Weld, Georgetown, George Town	10033967	541320	1	9
+Esplanade Park Food Court	Jalan Padang Kota Lama, George Town	10034278	542016	2	9
+Chow Yang Foot Reflexology	No. 3, Jalan Telawi 5, Bangsar, 59100, Kuala Lumpur, WP Kuala Lumpur	10167140	313279		9
+Steve Western Food Corner	2, Lorong Teras Jaya 3, Butterworth	10038790	543380	1	9
+Selera D'Kerinchi Food Court	Aras Bawah, Residensi Kerinchi, No 1, Lrg Kerinchi Kiri 1, Kuala Lumpur	10166330	311295		9
+Yik Foong Shoes Centre	NO TF 4, bangunan yik foong, GF1&2, Jalan Laxamana, Ipoh	10108152	459705	33	9
+Mangkok Sea Food Restaurant	mangkok, Sungai Petani	10048273	564089	1	9
+K Plus Food Market	Jln PJU 7/3, Kuala Lumpur	10161267	315845	17	9
+Rising Sun Health Food	58, Jalan Rimbunan Raya, Batu	10165018	321154	17	9
+Uncle Duck & Food Express	511, Jalan Tiong, Bandar Kuala Lumpur	10168214	318209	1	9
+Sri Ternak Food Mart	Jalan Selayang Baru, Batu Caves	10166683	324258	17	9
+Food Bowl Coffee Shop	31, Jalan SG 3/8, Batu Caves	10170329	324239	1	9
+Kukoh 21 Food Centre	1 Jln Kukoh, Singapore	10383983	128824	1	9
+Soi 47 Thai Food	181 Orchard Rd,  04-08 Orchard Central, Singapore	10383990	130084	1	9
+New Century Food House	151 Bishan St.11,  01- 195, Singapore	10385586	134528	2	9
+Nana Original Thai Food	12 Kallang Ave, Aperia Mall,  01 53A, Singapore	10386406	131040	1	9
+Pusat Makanan Yew Foo	14, Jalan Lapangan Siber 5, Ipoh	10111139	454565	1	9
+Kai Xiang Food Centre	349 Jurong East Ave 1,  01-1215, Singapore	10373143	134442	1	9
+Pasir Panjang Food Centre	121 Pasir Panjang Rd, Singapore	10379131	127606	1	9
+Ayer Rajah Food Centre	503 W Coast Dr, Singapore	10375991	131163	1	9
+Ming Jia Korean Food	1 Jln Anak Bukit, Singapore	10377862	133866	1	9
+Mayflower Market and Food Centre	162 Ang Mo Kio Ave 4, Singapore	10383889	137399	1	9
+Kebun Baru Food Centre	226H Ang Mo Kio Street 22, Singapore	10384001	136718		9
+Food Republic @ Shaw House	350 Orchard Rd,  B1 - 02, Singapore	10383166	130571	1	9
+Comfort Zone Foot Wellness	10 Sinaran Dr, B1-101/102/103/104 Square, 2 Shopping Centre, Singapore	10384425	132102		9
+Ikhwan Western Food Pontian	341, Jalan Saujana 7, Pontian	10340497	150234	1	9
+泰旺美食坊 Tw Food Court	TW FOOD COURT, LOT 744, JALAN SKUDAI BT 6 1, 2, Kampung Seri Jaya, Johor Bahru	10369006	150607		9
+CCK 302 Food House	302 Choa Chu Kang Ave 4,  01-719, Singapore	10374341	138492	2	9
+Amoy Street Food Centre	7 Maxwell Rd, Singapore	10384682	127934	1	9
+Bangkok D.K Thai Food	125 Lor 2 Toa Payoh, Singapore	10384573	133806	1	9
+Rowan and Parsley Food Atelier	17, Jalan Cenderai 20, Masai	10384724	149827	1	9
+Chye Kee Cooked Food	527 Ang Mo Kio Ave 10,  01-122, Singapore	10385428	137276	1	9
+Ann Hoo Cooked Food	Blk 527 Ang Mo Kio Avenue 10, Singapore	10385440	137274	1	9
+Xi Yuan Foot Spa	87 / 91 Jln Sultan, Singapore	10386126	130305	33	9
+Golden Mile Food Centre	Golden Mile Food Centre, 505 Beach Rd, Singapore	10386397	130313		9
+Bendemeer Market and Food Centre	29 Bendemeer Rd,  01-67, Singapore	10386320	131922	1	9
+Hock Heng Cooked Food	Blk 49 Sims Pl, Singapore	10387933	131703	1	9
+Sing Li Food Junction	177 MacPherson Rd, Singapore	10387519	133020	1	9
+MacPherson Market & Food Centre	89 Circuit Rd, Singapore	10388563	132353		9
+Xing Li Cooked Food	51 Old Airport Rd,  01-28 Food Centre, Singapore	10388589	130815	1	9
+Foo Hai Chan Monastery	87 Geylang East Ave 2, Singapore	10388837	131784	9	9
+Cedar Point Food Centre	Jalan Musang Bulan 2-16, Taman Century, Johor Bahru Town	10376337	148148	1	9
+Xin Yun Foot Reflexology	No. 24, Jalan Pingai, Taman Pelangi, Johor Bahru	10377308	148262	6	9
+Leng Foong Prajna Temple	28 Lengkong Dua, Singapore	10391221	132544	9	9
+Azme Corner Muslim Food	122 Bedok North St 2, Singapore	10393745	132941	2	9
+Geylang Corner Food Stall	1 Geylang Serai,  02-121 Geylang Serai Market and Food Centre, Singapore	10389819	131659	1	9
+Drago Arena Football Field	Jalan Tun Kudu, Ayer Keroh	10230141	223136		9
+Fu Fa Food Court	21 Hougang St 51,  01-48 Green Shopping Mall, Singapore	10388792	137939	1	9
+Sin Ming Han Foodcourt	No 12, Jalan Kpks5, Melaka	10222911	219869		9
+GG Food Park Segamat	Lot 9180, Jalan Bistari 4, Segamat	10279192	254698		9
+Mr Cook Western Food	Jalan Panji	10227699	613685	1	9
+Kimstone Food Court & Hall	Lot 2595, Jln Kuantan - Kemaman, Beserah	10336178	385098	1	9
+Mei Mei Food Court	17, Lorong Mendu 1, Kuching	11035486	154490	1	9
+See Good Food Centre Sdn Bhd	Lot 228-229, No, 53, Jalan Ban Hock, Kuching	11035124	155328	1	9
+大食代 Premier Food Republic	RH PLAZA BDC, Kuching	11034953	150341	3	9
+Tung Kuan Food Court	Jalan Rock, Kuching	11033792	152510	1	9
+Good Taste Food Court	Ground Floor Lot 2114 & 2115, Blk 16 Lorong Taman Hui Sing 3, Jalan, Kuching	11034494	151404		9
+Food Emporium @ CityOne Megamall	No MT-28, City One Megamall, Jalan Song, Kuching	11035522	152025		9
+Ranau Hakka Food Court	0.5km, Jalan Ranau Tambunan	11666859	595365	1	9
+Foo Phing Dim Sum	Block A, Lot 6 & 7, Phase 2, Kolam Centre, Jln Lintas, Kota Kinabalu	11609203	594928	1	9
+East Coast Food Court	Cotto Tiles & Sanitary, Kota Kinabalu	11611201	597136		9
+Lucky Eatery Food Court Centre	11900, Medan Bayan, Bayan Lepas	10027827	532923		9
+Foo House Pandan Nasi Lemak	1-1-6, Kenari Avenue, Tingkat Kenari 5, Bayan Lepas	10026862	531850	2	9
+Yee Huat Food Court 2	32A G-floor, Jalan Putra Impiana 1, Puchong	10160178	297872		9
+Family Hakka Yong Tau Foo	11A, Jalan USJ 14/1m, Subang Jaya	10158940	303852	1	9
+Ah Keong Yong Tau Foo	Damansara Uptown Hawker Centre Jalan Ss 21/39, Damansara Utama, Petaling Jaya	10162218	313439	1	9
+De Fook Hong Kong Seafood Restaurant	29, Jalan SS 2/55, Petaling Jaya	10162088	311734	1	9
+Mei Keng Yong Tau Foo	Block A, No. L1-3 & L1-4, Jalan TK 1/11d, Petaling Jaya	10164833	306447	1	9
+Fook Yee Memorial Centre • 福裕殡仪馆	32, Jalan PJS 3/34, Petaling Jaya	10164275	307502		9
+Bak Neong Mian Foon Ban	300G, 301G, Jln Haruan 5/7, Rasah	10191869	270221	1	9
+Nasi Kandar ABC Foods Corner	2-2A, Jalan Seri Taming 1e, Cheras (Kuala Lumpur)	10175085	305459	1	9
+新联成美食中心 Len Sen Food Court	12a Jalan Damai Puspa 7, Cheras (Kuala Lumpur)	10174590	305707	3	9
+Ah Hia Thai Streets Food	25-1, Jalan Tun Perak 1, Cheras	10175809	306224	1	9
+千佛寺chin foot sze temple	chin foot sze temple, Jalan Kerayong, Kuala Lumpur	10169682	311727	9	9
+May Tip Thai Food Restaurant	26 & 28, Lebuh Keranji, Bukit Mertajam	10044528	536373	1	9
+Foong Lian Claypot Foods Cafe	55, Jln Yew, Bandar Kuala Lumpur	10171647	313303	1	9
+Yong Tau Foo Kg Pandan	4, Jalan Thaver, Ampang	10173550	314345	1	9
+Happy Realm Vegetarian Food Centre	20, Jalan Mandalay, George Town	10032071	542301	1	9
+NK's Kitchen Food and Dessert House	5, Jalan Kek Chuan, George Town	10032475	541501	2	9
+Food Court Taman Kosas Ampang	Taman Kosas Fasa 2, Ampang	10176740	314905		9
+Foo Lum Zhong Hua Restaurant	131-136, Jalan Sejahtera 4, Sitiawan	10068130	421011	1	9
+Rung Reang Thai Food Restaurant	Off Jalan Aman Utama, Jitra	10042978	626353	1	9
+Foo Hou Dim Sum Restaurant	Ground FLoor, Wisma Menjalara, 16, Jalan 7A/62A, Batu	10163329	319522	1	9
+好好美食站 Ho Ho Food Station	47 Jalan Setia Rawang 1	10159791	330389	2	9
+Red Famous Corner Food Court	42-1, Jalan 3/27B, Setapak	10173435	320674	1	9
+海城食品贸易 Hoi Seng Food Trading	46, Lintasan Bercham Timur 1, Ipoh	10113401	463357	17	9
+Henly Huat Drinks Food Court	120 Neil Rd, Singapore	10384177	127897		9
+Poy Kee Yong Tau Foo	32 New Market Rd,  01-1066, Singapore	10384229	128479	1	9
+Chinatown Complex Market and Food Centre	335 Smith St, Singapore	10384322	128263	1	9
+Seo Eng Joo Frozen Food Pte Ltd	5 Buroh Ln,  09-01 SEJ Food Hub, Singapore	10372255	131612	33	9
+Taman Jurong Market & Food Centre	3 Yung Sheng Rd, Singapore	10372142	133482	1	9
+Yuhua Village Market and Food Centre	254 Jurong East St 24, Singapore	10373776	134377	1	9
+Toh Guan Food and Drinks Center	282A Toh Guan Rd,  01-01, Singapore	10374684	134022	1	9
+ABC Brickworks Market and Food Centre	6 Jalan Bukit Merah, Singapore	10380815	128710	1	9
+Meng Soon Huat Food Centre	359 Bukit Batok Street 31,  01-401, Singapore	10375116	136103	2	9
+Bukit Merah Central Food Centre	163 Bukit Merah Central, Singapore	10381732	128315	1	9
+Restaurant By Chef Foong - Aperia Mall	9 Kallang Pl, Singapore	10382342	128100	1	9
+Beo Crescent Market and Food Centre	38A Beo Cr, Singapore	10382746	128866	1	9
+Havelock Road Cooked Food Centre	22A Havelock Rd, Singapore	10382951	128782		9
+Clementi 448 Market and Food Centre	448 Clementi Ave 3, Singapore	10376436	131344		9
+Bukit Timah Market & Food Centre	Bukit Timah Market, 51 Upp Bukit Timah Rd, Singapore	10377599	133946	1	9
+Western - Bb 289 Food House	289H Bukit Batok St. 25, Singapore	10376032	134424	1	9
+Cahaya Murni Halal Muslim Food	14 Scotts Rd, Singapore	10383353	130734	1	9
+Kra Pow Thai Street Food	14D Scotts Rd, 27 Far East Plaza, Singapore	10383382	130705	1	9
+Holland Drive Market and Food Centre	44 Holland Dr, Singapore	10379285	130827	17	9
+Commonwealth Crescent Market and Food Centre	31 Commonwealth Cres, Singapore	10380042	130702	17	9
+Empress Road Market and Food Centre	7 Empress Rd, Singapore	10380575	131626	33	9
+Hu Zhen Long Foodstuff Trading	14 Sago St, Singapore	10384425	128164	33	9
+Hong Lim Complex Food Centre	531A Upper Cross St, Singapore	10384588	128518	1	9
+Pek Kio Market & Food Centre	41A Cambridge Rd, Singapore	10385040	131619	1	9
+Albert Centre Market & Food Centre	Albert Centre Market & Food Centre, 270 Queen St, Singapore	10385417	130083	1	9
+Shing Boon Hwa Food Centre	43 Jln Besar, Singapore	10385472	130473	2	9

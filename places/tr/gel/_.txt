@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_58_81 3_52_80 3_52_76 3_57_82 3_53_77 3_53_76 3_54_76 3_58_82 3_53_79 3_53_78 3_52_79 3_52_78 3_53_83 3_53_82 3_56_73 3_55_73 3_57_73 3_59_72 3_61_73 3_58_73 3_65_79 3_58_72 3_60_72 3_54_75 3_69_73 3_67_79 3_80_81 3_64_72 3_65_72 3_63_73 3_67_72 3_64_73 3_68_73 3_56_76 3_62_73 3_72_73 3_54_74 3_54_73 3_71_72 3_54_77 3_66_80 3_59_81 3_62_82 3_54_79 3_54_81 3_54_80 3_54_78 3_55_75 3_76_76 3_55_74 3_71_81 3_55_76 3_56_75 3_55_78 3_88_79 3_68_75 3_55_77 3_56_74 3_57_76 3_55_80 3_55_79 3_57_75 3_57_80 3_57_81 3_56_80 3_58_80 3_55_81 3_58_75 3_82_75 3_64_75 3_69_81 3_54_82 3_55_82 3_54_83 3_56_82 3_86_76 3_79_82 3_78_77 3_58_74 3_60_75 3_61_74 3_60_74 3_63_75 3_63_74 3_59_78 3_65_75 3_61_75 3_58_77 3_70_74 3_60_76 3_68_78 3_77_74 3_58_79 3_60_79 3_61_76 3_62_76 3_62_77 3_61_79 3_61_77 3_63_77 3_64_79 3_66_74 3_68_74 3_69_74 3_70_73 3_72_82 3_67_75 3_67_76 3_68_76 3_69_75 3_69_76 3_69_77 3_70_77 3_71_77 3_80_75 3_71_74 3_70_79 3_70_78 3_66_79 3_73_80 3_69_79 3_73_75 3_59_80 3_59_82 3_60_80 3_65_80 3_60_81 3_61_81 3_63_80 3_63_81 3_67_81 3_61_82 3_63_82 3_64_82 3_65_82 3_62_81 3_64_81 3_66_82 3_68_82 3_72_72 3_72_71 3_81_82 3_67_82 3_74_73 3_72_74 3_73_73 3_71_83 3_72_83 3_73_82 3_73_74 3_74_74 3_73_81 3_74_79 3_74_82 3_74_76 3_67_83 3_64_83 3_75_73 3_76_73 3_75_74 3_81_75 3_82_79 3_77_75 3_76_75 3_79_74 3_79_73 3_81_74 3_77_78 3_82_74 3_78_76 3_75_81 3_75_80 3_76_81 3_69_83 3_70_84 3_80_76 3_81_77 3_77_81 3_78_79 3_77_82 3_78_82 3_79_81 3_81_80 3_80_80 3_80_82 3_82_81 3_82_82 3_83_77 3_83_75 3_84_77 3_84_75 3_84_74 3_84_80 3_86_78 3_86_79 3_86_80 3_87_79 3_89_74 3_86_77 3_85_81 3_83_82 3_84_82
+Gelibolu Yapikredi	Gelibolu	2667014	4040607	12	4
+Dr Gelato	Org. Mustafa Muğlalı Cd. No:62, Marmaris	2826426	3685335	33	9
+Oyya Gelato	Caher Dudayev Blv No:118, Karşıyaka	2709005	3846528	33	9
+Gel Dostum	Menteşe	2837738	3718737	1	4
+Gelik Restaurant	Kennedy Cad. No:20, Bakırköy	2887409	4097393	1	9
+Sanremo Gelateria	Altuntaşpark sit, Özlüce Bulvarı, 323. Sk. 13B D:C, Nilüfer	2891585	4022331	33	9
+Lu Gelato	arcadium life, İstanbul Cd. D:2 /16, Eyüpsultan	2888659	4117698	33	9
+Dai Gelinlik	Tunalı Hilmi Caddesi 113, Çankaya	3286048	3990416	33	9
+Lulu Gelato	Ethemefendi Cad. No:108/A, Kadıköy	2907688	4097736	33	9
+Ogretmen Evi Gelibolu	Tuğsavul Caddesi 48, Gelibolu	2667618	4040501		9
+Da Franco Gelato	12012. Sk. No:25, Çeşme	2637382	3828138	33	4
+Güney Gelişim Koleji	Gökçebelen Mahallesi, Yenişehir	3454690	3679932	11	9
+Geldoy Selami Usta	Alpay İzer Sok. No:7, Bakırköy	2887251	4099663	1	9
+Gelişim Tıp Laboratuvarı	Bağdat Caddesi 28, Kadıköy	2903896	4098480	6	9
+Geleceğe Adım Anaokulu	Gencay Sk. No:4, Üsküdar	2904666	4101068	10	9
+Gelateria Bonacci Bomonti	Silahşör Cd. No:53/A, Şişli	2898233	4105737	33	9
+Gelisli Balik Restaurant	Karakütük Cd. no88, Sarıyer	2907050	4117441	1	9
+Hampton by Hilton Çanakkale Gelibolu	Kemal Reis Cd. No:25, Gelibolu	2667894	4041320	4	9
+Villa Gelato Ice Cafe	Cumhuriyet Cd. No:62, 07040, Muratpaşa	3070420	3688732	2	9
+Yeni Gelin Evi BİRGİ	Şht. Gürol Madan Cd. N:86, Ödemiş	2806447	3825411	4	9
+Fatih Gelenbevi Anadolu Lisesi	33, Yesarizade Cd, Fatih	2895324	4102189	10	9
+Galleria Ülkü Gelinlikçiler Çarşısı	Fevzipaşa Cd. No:179, Fatih	2894375	4102290	33	9
+Gelen Kırma ve Eleme Tesisleri	Oğuz Cd. No: 31, Sincan	3253413	3996034		9
+Özel İskenderun Gelişim Hastanesi	Dr. Sadık Ahmet Cd. No:89, İskenderun	3615944	3656494	5	9
+Ziraat Bankası Gelibolu/Çanakkale Şubesi	Camiikebir Mahallesi Zübeyde Hanım Caddesi No: 5 17500 Gelibolu, Çanakkale	2667200	4040622	12	9
+İz Güzellik ve Kişisel Gelişim Merkezi	Pınarbaşı Cd No:6 Kat:4 Daire:7, Konyaaltı	3065025	3688046	33	9
+Gelincik 75 Kahvaltı Mantı Evi	poligon sokak no 37/4 Yakaköy/, Bornova	2732274	3849419	1	9
+Odtü Geliştirme Vakfı Özel Lisesi	İhsan Doğramacı Bulvarı 5A, Çankaya	3276842	3990381	10	9
+Fi Akademi Kişisel Gelişim Kursu	Zeki Savcı Cd. No:41, Şehitkamil	3734127	3707056	10	9
+AL HAYAAL (Geleneksel Mardin Mutfağı)	kasım tugmaner camii, 1. cadde, karşısı No:242, Artuklu	4073829	3731329	1	9
+Gelibolu Şehit Koray Onay Devlet Hastanesi	Gelibolu	2667491	4041803	5	4
+ODTÜ Geliştirme Vakfı Özel Denizli Okulları	4001. Sk. No:36, Merkezefendi	2901978	3777397	10	4
+Özel Mutlu Gelişim Özel Eğitim Rehabilitasyon Merkezi	Kazım Karabekir Caddesi 11, Alaşehir	2850384	3835540	10	9
+Gelatte	Şarampol Cd No:1, Muratpaşa	3070548	3688737	33	9
+Dondurmino Gelato	2012. Sokak No:27, Çeşme	2637406	3828090	33	9
+Gelincik Apart	Hisarönü mahallesi, Altınkum mevki no:11/B, Marmaris	2812991	3678889	4	9
+Bardo Gelato	no:5/A Yalı Mahallesi, Cemal Gürsel Blv. no:5/A, Manavgat	3139892	3677959	2	9
+Pioppo Gelato	Çökertme Caddesi 6/26, Bodrum	2728841	3710382	33	9
+Maxvera Gelinlik	1332. Sk. No:28, Konak	2713428	3842382	33	4
+Hiss Gelinlik	Barbaros Cd. No:14, Efeler	2784493	3785048	33	9
+Lu Gelato	Ataşehir Blv. Ata Blokları D:3 Dükkan:20	2912101	4099271	33	9
+Gelişim Lojistik	Çatalca Yolu Caddesi 377, Büyükçekmece	2853296	4106332		9
+Gelateria Bonacci	Halkalı İstasyon Cd. No:14, Küçükçekmece	2877762	4103141	33	9
+Nihan Gelinlik	Fevzipaşa Cd. NO:102, Fatih	2894366	4102322	33	9
+Balatte Gelato	Akçin Sk. no 1, Fatih	2895055	4103026	2	9
+Keyfe Gel	Harem İskelesi Cd. No:1, Üsküdar	2901705	4101324	2	9
+Mugi Gelato	Ihlamurdere Cd. No:121/A, Şişli	2900208	4104901	33	9
+Girandola Gelato	Yeniköy Mahallesi Köybaşı caddesi, Arpacı Ali Sk. 2-1, Sarıyer	2906396	4111749	33	9
+Albatros Gelişim	1212. Sokak 5, Isparta	3056085	3776399	10	9
+Gelişine Ocakbasi	Atatürk Bulvarı 139B, Odunpazarı	3051225	3976478	1	9
+gelverisanatevi aksaray	750. Sokak 2, Aksaray	3403102	3837141	21	9
+Alpha Gelato	Rıhtım Cd. no 53, Kartal	2918791	4088837	33	9
+Cremio Gelato	Tevfik Fikret Caddesi 15A, Ataşehir	2911083	4098171	33	9
+Gelgor Hotel	Asagi Ambarli Mevkii, Ayder Yaylası Yolu, Çamlıhemşin	4110101	4095267	4	9
+Ozturk Otel Gelibolu	Gazi Süleyman, Gelibolu	2666967	4041496	4	9
+Akbank Gelibolu Şubesi	Belediye Caddesi 4, Gelibolu	2667196	4040578	12	9
+Gelibolu Balık Restaurant	piri reis meydanı no:2, Gelibolu Feribot İskelesi	2666997	4040549	1	9
+Gelibolu Balıkçı Timur	Balıkhane Sk. No: 20/A, Gelibolu	2667183	4040540	1	9
+Simyon Geleneksel Meyhane	Alsancak Sk. No:36, Bozcaada	2607017	3983549		9
+Ferhat Kara Gelinlerimiz	Bademli Cd. No:5, Datça	2768539	3672382	33	9
+Gel Gör Restaurant	sok No:464/2, Datça	2772805	3676612	1	9
+Tu Casa Gelidonya	Kemer Atatürk Bulvarı	3055731	3661055	4	9
+Yıldız Gelişim Akademisi	Doğu Garajı Tahtakale yanı, Sinan Mahallesi 1257 sokak, PTT Arkası, Muratpaşa	3071099	3688694	10	9
+Gelincik Kuafor Salonu	Yüksekalan Mah. Mevlana Cad 73 Belgen Sitesi Kat: 1 D: 1 Mevlana, Muratpaşa	3071376	3689612	33	9
+Gelebec Cafe Restaurant	aziz nicolas kilisesi karsısı, samsun caddesi, Söke	2731490	3766881	2	9
+Gelateria Lilith Natura	Çökertme Cd. No:29 D:E, Bodrum	2728831	3710362	33	9
+Tıfıl Gelişim Akademisi	Hürriyet mahallesi, Akhisar	2782946	3891090	10	9
+Gelişim Fitness Gönen	Şht. Fehmi Ercan Cd. 47/A, Gönen	2765021	4010852	24	9
+Yeşilyurt Geleceğim Koleji	Sahil Yolu Cadddesi Yeşilyurt Spor Kulübü, Bakırköy	2884096	4096209	10	9
+Atelier Mila Gelinlik	Osmanağa Söğütlü Çeşme Caddesi No:144 D:A, Kadıköy	2903174	4099149	33	9
+Leyya Gelato and Coffee	Bahçeşehir 2.Kısım Süzer Blv. Kelebek Sk 3.Cad G Çarşısı, No: 2/E, Başakşehir	2868556	4106283	33	9
+Gelişim Spor Kompleksi	Bağcılar Caddesi 118	2885752	4102216	24	9
+GelaterİA Bonaccİ BahÇElİEvler	Bahçelievler Merkez Çalışlar Caddesi, Celal Nuri Sk. No:6A	2887149	4100170	33	9
+Gelincik Güzellik Salonu	Kavaklı Mahallesi Bağlar Caddesi Arzum Apartmanı No 1 Dükkan 17, Beylikdüzü	2863875	4098036	33	9
+Il fico gelato	Feneryolu Mah. Mustafa Mazhar Bey Sok. Gökalp Apt, no:43/A, Kadıköy	2905299	4097974	33	9
+Gelişim Sürücü Kursu	Halitağa Cd. No:12, Kadıköy	2902846	4099142	10	9
+Geleneksel Eyüp Oyuncakçısı	İslambey Cad. No:55B / 2, Eyüpsultan	2892593	4105190	33	9
+Mua Gelatieri d'Italia	İstanbul Cd. No:32, Eyüpsultan	2888443	4117851	33	9
+Pozitera Perakende Geliştirme	No 11 Cedidiye Sokak, Beşiktaş	2900732	4105131	33	9
+Gelik 1972 Levent	Çarşı Cd. no 25 D:27, Beşiktaş	2901611	4107621	3	9
+Denizli Gelişim Koleji	Saruhan Mahallesi 12200 Sokak Numara 2, Pamukkale	2912403	3778775	10	9
+Anadolu Gelişim Okulları	Fuar Sk. No:18, Selçuklu	3246072	3795779	10	9
+Ozel Gelisim Akademi	Bülbül Sk. No:23, Selçuklu	3243732	3792577	10	9
+Madenli Koyu Gelendost	Madenli Köyü, Gelendost	3110256	3818196	10	9
+Gelisim Koleji Anaokulu	997. Sokak 36, Tepebaşı	3044559	3980286	10	9
+Gelyan Nargile Cafe	Yavruturna Mahallesi, Maliye 1. Kavukçu 1. Sokak Kat:3, Çorum	3495929	4055121	2	9
+Gelesun Kampland Ağva	Şile Kurfallı Mahallesi Sinem Sokak No.13 Ağva Şile İstanbul Sahile	2983002	4112644	4	9
+Gel de İçme Büfe	Karabük	3266254	4121608	1	4
+Gelibolu Guneyli Marti Motel	Guneyli koyu sahili, Gelibolu	2669364	4050424	4	9
+Gelibolu Piri Reis MYO	Öğretmen Refet Angın Cad. No:13, Gelibolu	2667607	4042488	11	9
+Altınordu Gelibolu Futbol Okulu	Sarmaşıklı Sokak 5, Gelibolu	2667759	4042169		9
+Filiz Kisisel Gelisim Kursu	şükrüpaşa mahallesi 20019. sokak No:1/A iç kapı no:43, Edirne	2660280	4166121	10	9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3458330	3680563	10	9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3454257	3680414	10	9
+İzmir Odak Gelişim Merkezi	111. Sk. No: 14, Buca	2717160	3838508	10	4
+Başak Geleneksel Türk Şarküterisi	İnönü Cd. No:230/B, Konak	2711702	3840355	17	9
+Gelişim Ortopedi Protez Ortez	1413. Sk. No:76/A, Konak	2714936	3842582		4
+Final Kisisel Gelisim Kursu	Taşlıboğaz Blv. No:14/1 D:7, Efeler	2782323	3785556	10	9
+Re/Max GelİŞİM 2	Almira Rezidans, Adnan Kahveci Blv. No:5 C Blok, Esenyurt	2863627	4102274		9
+Basari Kisisel Gelisim Kursu	Cenan Apt, Sanatkarlar Cd. No:24/A, Silivri	2824555	4107650	10	9
+Gelecek Nesil Minikler Akademisi	Gülka Villaları, Eğitim Vadisi Blv. No:25, Beylikdüzü	2864749	4098845	10	9
+Gelecek Nesil Ekoloji Anaokulu	Baharistan Sokak 12, Beylikdüzü	2864260	4098166	10	9
+Mercedes-Benz Gelecek Otomotiv	Hamidiye Mahallesi Selçuklu Caddesi No:10 D:h, Kağıthane	2897245	4110212	33	9
+Selçuklu Kişisel Gelişim Kursu	Ereğlikapı Mahallesi Şehit Ramazan 1404. Sokak, Akbulut Cadd No 17, Aksaray	3402950	3836557	10	9
+Iceberg Çocuk Gelişimi Merkezi	Kuloğlu Sokak 15, Çankaya	3285553	3989380	11	9
+Siz Drama Gelişim Akademisi	Sizdrama Gelişim Akademisi Küçükbakkalköy Prof. Hıfzı Özcan Caddesi, Ataşehir	2912586	4098685	10	9
+Kavanoss Gelato Pastry&More	Ayvalı Mahallesi, Antares, Afra Cd No:1, Ankara	3282252	3996960	2	9
+Mihr-i Aşk Gelinlik Kahta	Kahta	3861439	3778792		4
+Gelibolu İlçe Milli Eğitim Müdürlüğü	Tuğsavul Cd. No50, Gelibolu	2667569	4040543		9
+Izmir Teknoloji Gelistirme Bolgesi Iztekgeb	İzmir Teknoloji Geliştirme Bölgesi A.Ş. A4 Binası İYTE Kampusü, Urla	2663425	3831416		9
+Mersin Pusula Kisisel Gelisim Kursu	2023. Sk. No:9/A, Yenişehir	3458311	3678449	10	4
+Melisa Mental Kişisel Gelişim Kursu	53. Sk. No:8/A, Gaziemir	2712702	3832016	10	4
+İTÜ Geliştirme Vakfı İzmir Okulları	Menderes Cd, Gaziemir	2714062	3829219	10	9
+Şirin Yer Kişisel Gelişim Kursu	Şehit teğmen ihsan Sezgin sokak.no:15 buca sirinyer	2715513	3839077	10	9
+Yigit Yazilim Gelistirme Teknoloji ve Muhendislik	1367. Sk. No:18 Kat:2 D:205 35340, Konak	2714147	3842332		9
+Bursa Kağaner Kişisel Gelişim Kursu	Konak, NİLÜFER METRO İSTASYONU KARŞISI, İzmir Yolu Cd No:85	2898425	4021143	10	9
+Aslı Moda Evi Bağcılar Gelinlik	202. Sokak 16, Bağcılar	2883946	4102226	33	9
+Egitim Bilimleri Kisisel Gelisim Kursu	Fikir Aralığı Sk. NO:5 A, Çorlu	2781015	4115508	10	9
+InnoPark Konya Teknoloji Geliştirme Bölgesi	101.Cd No:2, Selçuklu	3259076	3795649		4
+Ankara Universitesi Geliştirme Vakfı Okulları		3277907	3984497	10	4
+Barba Piru Rakını Al Gel	Mutlukent mahallesi 1948.cadde 1946.sokak no:10 ümitköy(galeria arkası, Çankaya	3270500	3989613	1	9
+Adana Gelecek Özel Öğretim Kurumları	81119. Sk. No:3, Çukurova	3530402	3704810	10	4
+Geleneksel Sporlar Gençlik ve Spor Kulübü	1596. Cd. No:32/1, Çankaya	3274324	3989132	10	4
+Pendik Direksiyon Geliştirme Sürücü Kursu	Müslim Sk. no 40/a, Pendik	2927105	4087782	10	9
+Türkpusat Geleneksel Savaş Pusatları Müzesi	Gözcü Sk. No:9, 06250, Altındağ	3286263	3993832	21	9
+Ozel Sile Kisisel Gelisim Anaokulu	Hürriyet Cd. no 5, Şile	2962757	4115855	10	9
+Yeni Batı Kişisel Gelişim Kursu	2386. Sk. No:13, Yenimahalle	3268859	3997395	10	4
+Gelişim Özel Eğitim Rehabilitasyon Merkezi	Azim Sk. No: 2, Bolu	3158435	4073764		9
+Layla Geleneksel _Sıra Gecesi&Eğlence	Altıntaş İş Merkezi Terası, 1. Cadde N0:411/B, Artuklu	4073364	3731282	1	9
+Gelevera Park Hotel Spa Restaurant	Küme Evleri No: 16/1, Espiye	3874089	4093100	4	9
+Fethiye Limit Sosyal Etkinlik ve Gelişim Merkezi	No:, Baha Şıkman Cd. No:27, Fethiye	2912705	3662191	10	9
+Antalya Özel Gelecek Tüp Bebek Merkezi	Bülent Ecevit Bulvarı 167, Muratpaşa	3077955	3686026	6	9
+Batı Zirve Sosyal Etkinlik ve Gelişim Merkezi	Yunusbey Sk. Merkez Mah 49C, Erdemli	3430270	3660665	10	9
+Buket Sari Dil Konusma ve Gelisim Merkezi	Talatpaşa Blv No: 35, Konak	2714295	3843493		9
+Özel Çorlu Keşif Kişisel Gelişim Kursu	Hasan Ali Yücel Cd. 47/A, Çorlu	2782129	4114779	10	9
+YağlaMantı (Geleneksel Kayseri Mutfağı) Yağlama ve Mantı	Mehmet Akif Ersoy Cd. 26/D, Talas	3555298	3870154	1	9
+Ozel Aynur Tezis Kisisel Gelisim Kursu	Atatürk Blv, Çankaya	3285542	3992595		9
+Naşide Halil Gelendost İlkokulu-Nilgün Taş	1031. Cd. No:119, Mamak	3292381	3991409	10	4
+Goksu Yabanci Dil ve Kisisel Gelisim Kursu	İçerenköy Mah. Eryılmazlar Sok Kemal Bey İş Hanı, No:2 Kat:1, Ataşehir	2910696	4096692	10	9
+ODTÜ Geliştirme Vakfı Özel Kocaeli Okulları	Anadolu Cd. No:10, İzmit	2989323	4077289	10	9
+Recep Tayyip Erdoğan Üniversitesi Geliştirme Vakfı	Palmiye Sk, Rize	4051579	4102468		9
+Özel Edirne Bire Bir Kişisel Gelişim Kursu	Şükrüpaşa Mahallesi Mithat Vardar Caddesi Prof. Tayyip Gökbilgin Sok, Edirne	2658888	4167297	10	9
+Ozel Kusadasi Yabanci Dil ve Kisisel Gelisim Kursu	Cumhuriyet Mahallesi Zeki Aydınlı Sokak Neziye Beşeli İşhanı, No:2/8, Kuşadası	2726281	3785756	10	9
+Bakırköy Sevinç Kişisel Gelişim Kursu - Sevinç Dershanesi	General Şükrü Kanatlı Cd. No:22, Bakırköy	2887539	4098163	10	9
+Akabey Adana Sürücü Kursları Direksiyon Geliştirme SRC	Ahmet Sapmaz Blv. Kent Apt. No:1 D:28, 37, Çukurova	3529860	3703474	10	9
+Ankara Üniversitesi Gayrimenkul Geliştirme ve Yönetimi Anabilim Dalı	Ord.Prof.Dr. Şevket Aziz Kansu Binası, Emniyet, 10. Yıl (Tandoğan), Yenimahalle	3282635	3993911		9
+Tuzla Gelişim Akademi Özel Eğitim ve Rehabilitasyon Merkezi	Postane Sokak 21, Tuzla	2930289	4081702	10	9
+ITU Geliştirme Vakfi Okullari Dr. Sedat Urundul Anaokulu	İstanbul TR, İTÜ Ayazağa Kampüsü, Sarıyer	2902713	4110653	10	9
+Duzce Rota Egitim Kisisel Gelisim Ozel Ogretim Kursu	Mimar Sinan Cd. No:75, Düzce	3116612	4083465	10	9
+Nazmi Arıkan Fen Bilimleri Eryaman Özel Kişisel Gelişim Kursu	No:8BC Eryaman, Malazgirt 1071. Cd, Etimesgut	3265675	3997161	10	9
+Gelibolu Otel	Celal Nuri İleri Cd. No: 41, Gelibolu	2667792	4041847	4	9
+Gelibolu Kaymakamligi	Gazi Süleymanpaşa Mahallesi Şehit Murat Önol Caddesi No:6, Gelibolu	2667208	4041636		9
+Gelibolu Sardalya	Eski Ptt Cd. No:2, Gelibolu	2667047	4040636	1	9
+Gülden Gelinlik	Ismail Saraç Cd No:35, Keşan	2663102	4085324	33	9
+Gelidonya Feneri	Abdullah Cevdet Sokak 2/a, Çankaya	3285622	3988460	1	9
+Bella Gelateria	Haşim İşcan Mah. Fevzi Çakmak Cad. Aviral Apt. No:17/A, Muratpaşa	3070871	3688050	33	9
+Gelişim Koleji	2397. Sk. No:1, Yenimahalle	3268517	3997594	10	4
+Armağan Gelinlik	Hüseyin Pehlivan Cd. No:12, Süleymanpaşa	2751177	4097747	33	9
+Mia Gelato	Aqumall Avm, Merkezefendi	2905791	3781867	2	9
+Gelincik Anaokulu	Emin Ali Paşa Cd. 86/A, Kadıköy	2909237	4095959	10	9
+Çağteks Gelinlik	Balıklı Kazlıçeşme Yolu Sok. No:4, Zeytinburnu	2891564	4099824	33	9
+Yuva Gelişim	Kavaklı Sk. Mesa Koru Sitesi No: 3 D:F, Çankaya	3268212	3989088	10	9
+Geluske Hani	Akçakaya Eski Midyat Kuyumcular Çarşısı, Ulus Cd. No:24	4137509	3741522	1	9
+GelinKaya Gayrimenkul	Şht. Necati Aydın Sk. No:3, Altınordu	3788626	4097859		9
+Gelecek Erzurum	Ilıca arası 13 KM, Aziziye	4114673	3993314	33	9
+Baran Gelinlik	Lozan Cd, Nusaybin	4121413	3706957	33	9
+Gelibolu Et Mangal	Mahallesi, No: 13, Şht. Birkan Karagöz Sk, Gelibolu	2667870	4041499	1	9
+Gelibolu Evreşe Pilavcılık	Gazi Süleyman Paşa Cd. no:38, Gelibolu	2667221	4041117	1	9
+Gelibolu Osmanlı Mutfağı	Atatürk Cd. No:34, Gelibolu	2667279	4040657	1	9
+Gelibolu İç Liman	Belediye Cd. No:17, Gelibolu	2667140	4040597	21	9
+Gelibolu İstanbul Hoteli	Belediye Cd. No:14, Gelibolu	2667208	4040591	4	9
+Gelibolu Ülkü Ocakları	Celal Birsen Meydanı 11, Gelibolu	2667235	4040578		9
+Gelibolu İmren Restaurant	Balıkhane Sk. no:20/A, Gelibolu	2667184	4040541	1	9
+DenizBank Gelibolu Şubesi	Mahallesi, Tuğsavul Cd. No:16/1, Gelibolu	2667280	4040493	12	9
+Sirena bistro Gelibolu	Gelibolu	2667105	4040506		4
+Gel-Gör Balıkçı	Gülpınar Cd. No:25, Ortaca	2864186	3683540	1	9
+Karaöz Gelidonya Pansiyon	bağlıdere caddesi, Kumluca	3041219	3627412	4	9
+Ege Gelişim Kimya	Turgut Özal Cd. No:108, Buca	2722229	3834741		9
+Gelato Roma - Bornova	Mustafa Kemal Cd. No:154/A, Bayraklı	2719751	3846069	33	9
+Şafak Gelinlik Dünyası	Güveçdede Cd. No:107/A, Milas	2777778	3731623	33	9
+Gelişim Doğalgaz Mühendislik	Ara Sk. 3A D:B, Nilüfer	2895687	4020427		9
+Kup'la Gelato Cafe	Moda Caddesi 108, Kadıköy	2902475	4098487	2	9
+Gel Gör Avm	Vatan Cd. No:70, Kağıthane	2898143	4107598	33	9
+Gelincik Bayan Kuaförü	Şişli	2899995	4107886	33	4
+Hocalara Geldik Ümraniye	Muhtar Sokak 6, Ümraniye	2908941	4102440		9
+Sosyal Gelişim Merkezi	No:, Zübeyde Hanım Cd. Otogar No:56, Adapazarı	3039338	4075918		9
+Sevgiden Gelen Lezzetler	Saraylı Cd. No:53, Gölcük	2979693	4069876	1	9
+Gelin Çeyiz Irmak	Bulvar Cad No:10, Çarşamba	3672658	4119882	33	9
+Gelişim Bilgisayar ve Güvenlik	Değirmiçem mahallesi, Fevzi Çakmak Blv. Çakmak Apt D:74/c, Şehitkamil	3735841	3707207	33	9
+GelİK İLk Okulu	Gelik Beldesi Kilimli, Zonguldak	3188522	4146562	10	9
+By Gelgor Media & Production	Sacakli Mah, Şahinbey	3738485	3705069		9
+Cemre kuaför gelinlik	Mahatma Gandhi Bulvarı 9A, Batman	4113071	3789632	33	9
+Grup Gelişim Sigorta	Lise Caddesi 1B, Altınordu	3787703	4098367		9
+Gelibolu İmam Hatip Ortaokulu	26 Kasım Cd. No:4, Gelibolu	2667009	4041509	10	9
+Hayat Su Gelibolu Bayii	Tata Ahmet Sk. No:9, Gelibolu	2666736	4041344		9
+Gelibolu Namık Kemal Ortaokulu	Kale Bayırı Sk. No:4, Gelibolu	2667167	4040769	10	9
+Gelibolu Sosyal Dayanışma Merkezi	Gazi Hasan Paşa Caddesi 75A, Gelibolu	2666772	4041206		9
+Sarı Gelin Alaçatı Otel	2005. Sk. No:1, Çeşme	2637185	3828243	4	4
+Kariyer Gelişim Eğitim Danışmanlık	Mehrican Apt, 69. Sk. Kat:2 Daire:3, Muratpaşa	3069666	3689097	10	9
+Gelişim Ege Spect Radyoloji	1400. Sk. 6/A, Konak	2714713	3843214	6	4
+Obasya Turizm Geliştirme Kooperatifi	Ortaköy Mahallesi, Ortaköy Sokak No: 191/1 Yunusemre, Manisa	2719879	3875102		9
+Obasya Turizm Geliştirme Kooperatifi	Ortaköy Mahallesi, Ortaköy Sokak No: 191/1 Yunusemre, Manisa	2720420	3875019		9
+Dost Proje Gayrimenkul Geliştirme	Bağdat Caddesi 268, Kadıköy	2906291	4096949		9
+Bakirköy ÇOCUK Gelişim Merkezi	Hallaç Hüseyin Sokak 4, Bakırköy	2887456	4097919		9
+Gelincicegimcom Fatih Buse Çiçekçilik	Fevzipaşa Cd. No:126, Fatih	2894223	4102420	33	9
+Mint Nişantaşı Cafe & Gelato	Nişantaşı Pavia, Rumeli Caddesi 65/D, Şişli	2898771	4105349	2	9
+Asr-ı Nazende Gelinlik ve Damatlık	Demirciler Cad. no:18 Bayramyeri, Merkezefendi	2908515	3778517	33	9
+Ozel Altincag Gelisim Ortaokulu	450. Sk. No:10, Yüreğir	3534967	3697235	10	4
+Pelikan Kisisel Gelisim Merkezi	MAHELLESI, 1122. Sk. NO:5, Gebze	2944073	4080220	10	9
+Şengül Koçak Gelinlik ve Kuaför	Aşıroğlu Cd. No:98, Darıca	2937314	4078857	33	9
+Hekimpaşa Geleneksel Ve Doğal Ürünler	Sapanca Yolu Caddesi 479, Kartepe	3011018	4072001	33	9
+Karasu Sosyal Gelişim Merkezi	İncilli Mah, Karasu	3069061	4109869		9
+Analiz Mesleki Gelişim ve Yeterlilik Kursu	Milli Egemenlik Cd. No:10/b, Muratpaşa	3069746	3688953	10	9
+Moda Cappana AbİYe, GelİNlİK Ve DİKİMevİ	Hacı Karanfil Sk, Alanya	3199680	3654565	33	9
+ODTÜ Geliştirme Vakfı İzmir Okulları	2482. Sokak, Güzelbahçe	2686530	3835192	10	9
+Genc Tasavvufculari Destekleme ve Gelistirme Dernegi	Vatan Cd. No:29 D:3, Konak	2716574	3841739		9
+Berkan Çatak Kişisel Gelişim Kursu	3032. Sk. No:4, Torbalı	2735788	3816041	10	4
+Emine Yıldırım Gelinlik ve Moda Evi	Çankaya, 1338. Sk. No:10/14, Konak	2713498	3842529	33	9
+Özel Dönüşüm Kişisel Gelişim Kursu	B, 119/9. Sk. 3-2, Bornova	2724574	3846392	10	4
+Aydin Kafa Kisisel Gelisim Kursu	Girne Mah. Taşlıboğaz Bulv. No:15/A Efeler	2782324	3785570	10	9
+Sibel Ozer Gelinlik ve Moda Evi	Öztrak Cd. No:22 Kat:1, Çerkezköy	2800150	4128540	33	9
+Gelato Vita Mia - Balat Sube	Vodina Cd. No:108 D:A, Fatih	2894842	4103193	33	9
+Uşak Etkin Kişisel Gelişim Merkezi	Necati Özen Cd. 73-61, Uşak	2940204	3865662	10	9
+Yeni Sistem Kişisel Gelişim Merkezi	Gül Sk. No.:38, Odunpazarı	3050781	3976895	10	9
+Aysun Asma Çocuk Gelişim Merkezi	mutluköy sitesi, 1949. Sk. no:18, Çankaya	3270530	3989504		9
+Ankaray İşletmesi Teknik Geliştirme Müdürlüğü	Hakan Sac Metal, 1473. Cadde 75, Yenimahalle	3281084	3991499		9
+Uluçınar-Şehbal Gençlik Gelişim Merkezi	Uluçınarlar Sokak 9, Pendik	2922776	4088285	10	9
+Pendik Koza Gelişim Akademisi Anaokulu	Beyaz, Doğu Mahallesi Erol Kaya Caddesi, Gül Sk. No:3, Pendik	2924327	4087579	10	9
+Gebze Çözüm Kişisel Gelişim Merkezi	Zübeyde Hanım Cd. No:38, Gebze	2943486	4079858	10	9
+Kastamonu ISGEM Is Gelistirme Merkezi	Kuzeykent Mahallesi Karayılan Sokak No:1/1, Kastamonu	3378674	4142153		9
+Nova Analiz Kişisel Gelişim Kursu	Kayapınar	4016897	3794355	10	4
+Eksen Sosyal Etkinlik ve Gelişim Merkezi	Sümbül Sk. No:32, Beşikdüzü	3922491	4105352	10	9
+ODTÜ Geliştirme Vakfı Özel Mersin Okulları	93016. Sk, Toroslar	3461951	3683718	10	4
+Ozel Rota Narlidere Kisisel Gelisim Kursu	Malazgirt Sk. No:1, Narlıdere	2700244	3839344	10	9
+Uşak Başarı Sosyal Etkinlik ve Gelişim Merkezi	Değergeç Sk. No:4/A, Uşak	2940635	3867686	10	9
+GRS Ancyra Proje Geliştirme Tasarım Reklam	Erler, Eskişehir Yolu Kavşağı Üstün Decocity No:348, Dumlupınar Blv., Çankaya	3270143	3990620		9
+Paşavat yöresel ve geleneksel fırın (eski Mardin)	Hasan Ammar çarşısı Reyhani ye camii yanı, Artuklu	4074182	3731363	33	9
+Gelecek Otomotiv Sanayi ve Ticaret A.Ş. Mercedes Benz	Şanlıurfa Blv. No:175, Bağlar	4016750	3792566	33	9
+Gelin tülü şelale Cafe halamun yeri	Ayder Kalegon, Çamlıhemşin	4110952	4095088	2	9
+Özel Manavgat Bilim Akademisi Kişisel Gelişim Kursu	Sorgun, Terminal Cd. No:9, 07600 Manavgat/Antalya\n0553 123 45	3142623	3677913	10	9
+İstanbul Kültür Üniversitesi Sanayi İş Geliştirme Merkezi	Yolbaşı Sokak 1, Bakırköy	2886738	4099518	11	9
+Başakşehir Sosyal Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Zeytin Çıkmazı Sokak 5, Başakşehir	2880897	4110450	10	9
+Özel Rüya Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Bulut Sk. No:94, Ümraniye	2916914	4102990		9
+Özel Duyusal Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Kuloğlu Sk. No:6, Başiskele	2995869	4069315	10	9
+Isfen Egitim Kurumlari Golcuk Kisisel Gelisim Kursu	Turgut Özal Cd. No:35 D:1, Gölcük	2982818	4070271	10	9
+Gelişen Özgür Çocuk Özel Eğitim ve Rehabilitasyon Merkezi	50010. Sk. No:15, Onikişubat	3689807	3758962		4
+Özel Çanakkale Bilgi Pınarı Kisisel Gelişim Kurs Merkezi	Barbaros Mahallesi 19 Mayıs Sokak, 2 nolu İşyeri 12/2, Çanakkale	2641460	4014161	10	9
+Özel Edirne Onadım Eğitim Bilimleri Kişisel Gelişim Kursu	ŞÜKRÜPAŞA MAHALLESİ 20015. SK NO : 2 C İÇKAPI NO :13, Edirne	2658066	4167691	10	9
+ÖZel Aydin Fen Akademİ Sosyal EtkİNlİK Ve GelİŞİM Merkezİ	Körfez Cd. NO:4, Efeler	2783698	3784722	10	9
+Istanbul Il Milli Egitim Mudurlugu Strateji Gelistirme Bolumu	Tiyatro Caddesi 63, Fatih	2896492	4100594		9
+Özel Akçaabat Parlayan Zeka Sosyal Etkinlik ve Gelişim Merkezi	Yeşilyurt Sk. No:10, Akçaabat	3959814	4101061	10	9
+İzmit Yahya Kaptan Gün Gelişim Özel Eğitim ve Rehabilitasyon Merkezi	Paşa Caddesi 53, İzmit	2996593	4076744		9
+Enbeauty Gelibolu	Trakya İnş, Mevlevihane Cd, Gelibolu	2667379	4041857	33	9
+Gelibolu Belediyesi	Belediye Cd, Gelibolu	2667200	4040615		9
+Minyatur Gelibolu	Barbaros Mah, Çanakkale	2640245	4013758	21	9
+Sultan Gelinlik	Namazgah Gç, Keşan	2663211	4085342	33	9
+Gelidonya bunglov	deniz cad. sahil guvenlik binasi yani adrasan mah. kumluca antalya	3046438	3630754	2	9
+Kuzey Gelinlik	1030. Sk. No:4 D:103, Serik	3109816	3691514	33	3
+Roma la Gelateria	Girne Blv No:139/a, Karşıyaka	2710798	3846187	33	9
+Gelibolu Evrese	Gelibolu	2688179	4066548	4	3
+JANROZ Gelinlik	Akdeniz Mahallesi, Gazi Blv. No: 72, Çankaya, Konak	2713708	3842402	33	9
+Geley Peynircilik	No:-B, 20 Temmuz Cd. No:4, Küçükçekmece	2880088	4100889	33	9
+Gelibolu Balıkçısı	Toros Cad. & Basaksehir Cad., 1. Etap Arterıum Çarşı 3/T	2878587	4110226	1	9
+Nalan's Gelinlik	Kurtuluş Caddesi 88A, Afyonkarahisar	3054954	3874856	33	9
+Vera Gelinlik	Büyük Bölcek Cd. No:110, Aksaray	3401765	3837256	33	9
+Gelincik Pastanesi	İstasyon Cd, Bor	3456013	3789109	33	9
+Inova Gelinlik	Vatan Cd. No:20/A, Melikgazi	3548816	3871843	33	9
+Gel De Yeme	Ambrosia Çarşısı, Ufuk Ünv. Cd D:18/9, Çankaya	3280758	3990728	1	9
+GMZ Gelisim	İstasyon Cd. No:1, Tuzla	2930334	4081595		9
+Bağdat Gelinlik	Kaynarca Mah. Akdeniz Cad. Uyumlu, Altınkaya Sok. No:6, Pendik	2925731	4087956	33	9
+Şeyda Gelinlik	Behzat Blv. No:171, Tokat	3655502	4031459	33	9
+Gelibolu Yeniköy İlkokulu	Gelibolu Yeniköy Köyü, Çanakkale	2659555	4047193	10	9
+Gelibolu Veteriner Kliniği	Zambak Sk. no:22/a, Gelibolu	2666728	4041894	33	9
+İstanbul Yufkacısı Gelibolu	Emek Sk. No:5, Gelibolu	2666880	4041576	33	9
+Gelibolu Sanat Merkezi	Muhittin Reis Caddesi 16, Gelibolu	2667715	4041023		9
+Sürücü Motor's Gelibolu	Gölcük Caddesi 7B, Gelibolu	2667191	4040951	33	9
+Sürücü Motor's Gelibolu	Gölcük Caddesi 7B, Gelibolu	2667508	4041038	33	9
+Gelibolu Anadolu Lisesi	Anadolu Lisesi Cad No:38, Çukurova	2664056	4040728	10	9
+Gratis Gelibolu Caddesi	Atatürk Meydanı No:11/1, Gelibolu	2667029	4040598	33	9
+Gelibolu Değişim Derneği	Miralay Şefik Aker Cd. No:33, Gelibolu	2667530	4040552		9
+Opet Gelibolu Doğu	Cevizli, Gelibolu, Çanakkale, Türkiye	2661702	4040042	14	9
+Tayfur köyü Gelibolu	Çanakkale gelibolu tayfur köyü	2647567	4039713	20	9
+Gelibolu - Çardak Denizcilik	Çardak İskelesi, Çardak, Çanakkale, Lapseki	2671377	4037951	4	9
+Atesci Resort Gelinkaya	Gelinkaya iskele urla	2676021	3837268	4	9
+Hadi Gel Meyhane	Erdoğan Ker Cd. No:4, Urla	2676540	3832823	1	9
+Kaş Gelişim Kreş	Nergiz Sk. No:8, Kaş	2963897	3620262	10	9
+Gelato Bianco Fethiye	503. Sk. No:2/A, Fethiye	2911352	3662366	33	3
+Bella Gelateria - Antalya	Anadolu Caddesi 19A, Konyaaltı	3062828	3686943	33	9
+Gelateria Carte Dòr	Alanya Çay Bahçesi	3200194	3654192	2	9
+Gelisim Gayrimenkul Mersin	İsmet İnönü Blv. No:25, Yenişehir	3454439	3676608		9
+EGEM Kişisel Gelişim	93130. Sokak 22, Toroslar	3461083	3684776	10	9
+Gelato La Diva Narlıdere	Kantarcı Sk. No:14-A, Narlıdere	2700989	3839455	33	9
+Malkara Gelincik Anaokulu	14 Kasım Cd, Malkara	2689851	4089021	10	9
+İzmir Gelişim Akademisi	1441. Sokak 2, Konak	2714303	3843539	10	9
+Ce'e Gelişim Akademi	Çay Sk. No:2, Altıeylül	2789476	3962371	10	9
+Hocalara Geldik Tekirdağ	Hürriyet Mahallesi Şehit Serkan Tuban Caddesi Mercan Konakları A Blok, Süleymanpaşa	2756317	4098782	10	9
+Gelişim Otizm Akademisi	Yıldıray Çınar Sk. No:37, Büyükçekmece	2862381	4101958	10	9
+Hera Gelinlik Çorlu	Çetin Emeç Blv. No:17 C, Çorlu	2781540	4115336	33	9
+Gelenek Anadolu Sofrası	Ahi Evran Cd. No:6, Sarıyer	2902110	4111304	1	9
+Şok Market Gelendost	Fevzi Paşa Cd. No: 50/1, Gelendost	3101714	3811857	17	9
+Diernes Moda ve Gelinlik	Atatürk Blv. emlak konut altı A3 38, Niğde	3464566	3795950	33	9
+Deha Gelisim Enstitusu	Kurtuluş Mahallesi Atatürk Caddesi Saniye Etem Apartmanı Kat: 1, Seyhan	3532748	3699753	10	9
+Altay Geleneksel Okçuluk	Karadeniz Sokak 11C, Kartal	2916808	4091508	24	9
+Nisanur Ümraniye Gelinlik	Alemdağ Cd No:58, Ümraniye	2908829	4102484	33	9
+Geleneksel Yaşam Merkezi	Gürselim İşMerkezi, Sanayi Cd. No:20 Kat:2 D:41, Serdivan	3037963	4077180	6	9
+Özel Gelibolu Yıldız Anaokulu	GAZİ SÜLEYMAN PAŞA MAH. OFİS 3.ARALIK, Gelibolu	2666521	4041933	10	9
+Gelibolu İletişim Vodafone Bayi	Gelibolulu Mustafa Ali Bey Cd. No:43	2667196	4040788	33	9
+Gelibolu Yunus Emlak & İnşaat	Miralay Şefik Aker Caddesi 10, Gelibolu	2667340	4040545	33	9
+Hoca Hamza - GelİBolu / ÇAnakkale	Gazi Süleyman Paşa Okul Sokak 2-6B, Gelibolu	2667667	4040700	33	9
+Hedef Kisisel Gelisim Kursu	4111. Sk. :14/A, Tarsus	3488750	3691847	10	3
+Birim Kişisel Gelişim Kursu	1728. Sk. No:32, Karşıyaka	2711514	3845644	10	3
+Simurg Kişisel Gelişim Merkezi	Cemal Gürsel Caddesi 392, Karşıyaka	2710997	3845033		9
+Hulya Kuafor Ve Gelinlik Evi	Akasya Sok, Söke	2740676	3775188	33	9
+Keyfe Gel Shisha Lounge	Keyfe Gel, Ünlü Caddesi 5, Osmangazi	2906846	4018235	1	9
+Bilişsel Gelişim Özel Eğitim	Papatya Sokak 10A, Avcılar	2873268	4098040		9
+Agist Ağaç Geliştirme ve Ticaret	3. Sk. Keresteciler Sitesi, Başakşehir	2878470	4107375	33	9
+Gelin Damat Düğün Davet	Haznedar, Bahçelievler Merkez, Bağcılar Cd. No:2, Güngören	2887058	4100679		9
+Dört Mevsim Gelişim Anaokulu	DR, Necip Hablemitoğlu Sokağı No:8, Beylikdüzü	2864770	4098910	10	9
+Moso Gelato & Coffee Göktürk	Koray Bianco, Nazlı Sk. No 5, Eyüpsultan	2888669	4117839	33	9
+İTÜ Geliştirme Vakfı Okulları	Vakıf Tarla Altı Sk, Üsküdar	2905380	4104102	10	9
+Ata Kişisel Gelişim Kursu	54. Sk. 9-1/1, Kırşehir	3416050	3914751	10	3
+Onbir Kişisel Gelişim Kursu	Yeni Mahalle İsmet İnönü Caddesi No :136/A, Bozüyük	3004853	3990403		9
+Dikey Kişisel Gelişim Kursu	Çamlıtepe Sk. No:7, Odunpazarı	3049227	3977041	10	9
+Puzzle Çocuk ve Gelişim Merkezi	2755. Sk. No:4, Çankaya	3269522	3987202		3
+Niğde Direksiyon Geliştirme Merkezi	Elhacı Mahmut Caddesi 6/a, Niğde	3467719	3797074	10	9
+Yükseliş Kişisel Gelişim Merkezi	Sümer-1 Sk. No: 11/7, Çankaya	3285169	3992310		9
+Sorgun İş Geliştirme Merkezi	2610. Cad No:6/A, Sorgun	3516872	3981109		9
+Dersevim Kişisel Gelişim Kursu	Cemil Akdoğan Sok, Kadıköy	2909760	4097137	10	9
+Sapanca Sosyal Gelişim Merkezi	Ersin Cd, Sapanca	3026128	4068991		9
+Karatay Sürüş Geliştirme Merkezi	Kavaklar Cd. No:15, Adapazarı	3040498	4077769	10	9
+Kuafor Murat Gelinlik Salonu	kibris sehitleri cad derya is hani kat 2 no, D:3, Karabük	3261567	4119656	33	9
+Atmaca Teknoloji (Gelibolu Teknik Servis)	Alaeddin Mahallesi Kaptanlar SokakNo:9/A, gelİbolu	2667007	4040678		9
+Gunubirlik Canakkale Gelibolu Sehitlik Turu	Cumhuriyet Meydani No:59, Çanakkale	2640291	4014973		9
+Çanakkale Çözüm Kişisel Gelişim Kursu	Doruk Sk. No:15, Çanakkale	2640830	4014707	10	9
+Gelişen Çocuk Özel Eğitim Merkezi	Çağlayan mahallesi, Muratpaşa	3076972	3684880	10	9
+Ege Kisisel Gelisim ve Psikolojik Danismanlik	Gazi Mahallesi Önder Caddesi, Sinema Sokak No: 2 Atmaca İşhanı. Kat:, Gaziemir	2713594	3832545		9
+Bora Karasu Kisisel Gelisim Kursu	168. Sk. NO:60/2, Karabağlar	2710444	3839988	10	3
+Bilgi Dünyası Kişisel Gelişim Kursu	Öykü Sokak 9, Balçova	2704200	3839362	10	9
+Özel Ataşehir Kişisel Gelişim Merkezi	Ataşehir Mah, Nazım Hikmet Ran Blv No:7 D:7A, Çiğli	2706432	3848717	10	9
+Karşıyaka İstikrar Gelişim Spor Kulübü	1730. Sk. 51/A, Karşıyaka	2711384	3845557	24	3
+Bilge Çınar Kişisel Gelişim Kursu	1825. Sk. No:11A, Karşıyaka	2711085	3847232	10	3
+Arzu Tekeli Kişisel Gelişim Kursu	Görükle Dumlupınar Mah. Yakut 500 sk İdisa Kardelen Evleri B/Blok, Nilüfer	2883559	4022327		9
+Neper Özel Kişisel Gelişim Kursu	Adnan Menderes Cd. No: 64 A, Erdek	2779945	4039897	10	9
+Uzman Ogretmen Kisisel Gelisim Kursu	Yalıntaş Cd. No:37-39, Mustafakemalpaşa	2839826	4003162	10	9
+Pİ Eksen KİŞİSel GelİŞİM Kursu	Orhangazi Cd. No:14, Mudanya	2891611	4035234	10	9
+Kavurmaci Yonetim Gelisim Kalite Merkezi	139/3 Gözüoğlu Apt, Mudanya Cd, Osmangazi	2902679	4020784	10	9
+İstanbul Gelişim Üniversitesi Diş Hastanesi	Petrol Ofisi Cd. No:3, Avcılar	2869967	4099443	5	9
+Şükran Şen Gelinlik ve Moda Evi	Çetin Emeç Blv. No:17/B, Çorlu	2781544	4115335	33	9
+Temel Akademik Gelisim Egitim Kurumu	Çiftlik Cd. No:22, Beylikdüzü	2864509	4099760	10	9
+Harmoni Dil, Konuşma ve Gelişim Merkezi	Bağdat Caddesi 99, Kadıköy	2904467	4097951	10	9
+Ziraat Bankası Gelendost/Isparta Şubesi	Aşağı Mahallesi Cami Caddesi No: 1 / Z3 32900 Gelendost Isparta	3101417	3812167	12	9
+Espira Kuaför Gelinlik ve Güzellik Merkezi	1179. Sk. No:4/37, Etimesgut	3263518	3989648	33	3
+Ozgur Aksuna Gelisim ve Degisim Akademisi	John F. Kennedy Cd. No:22 Daire:7, Çankaya	3286106	3990905	10	9
+Dünya Özel Çocuk Gelişim Akademisi	Hızır Reis Sk. No: 14 - 16, Maltepe	2915430	4091301		9
+Özel Süvari Kişisel Gelişim Kursu	Lale Sk. 2/A-B, Sincan	3251762	4000939	10	9
+Ünlüler Akademi Kişisel Gelişim Kursu	Cevher Sk, Keçiören	3290342	4000805	10	9
+İlk Adım Çocuk Gelişim Akademisi	Mehmet rıfat kazancıoğlu mah. Mahir körbeyli sokak no 24, Kilis	3713449	3670724	10	9
+Ezo Gelin Plaza ve Dugun Salonlari	470031. Cad No:2, Şahinbey	3740694	3705334		9
+GÜZeloba ÖZel Karatahta KİŞİSel GelİŞİM Kursu	Güzeloba Mahallesi Havaalanı Caddesi, 2147. Sk. no:104 D:2A blok, Muratpaşa	3078632	3686306	11	9
+Özel Tarsus Kılavuz Kişisel Gelişim Kursu	0306. Sk. No:5, Tarsus	3488280	3691857		3
+iyilik kişisel gelişim, eğitim ve danışmanlık merkezi	6514. Sokak 15, Karşıyaka	2708683	3847617		9
+Yüzde Yüz VIP Kişisel Gelişim Kursu	Sezer Doğan Sokağı No:18 Kat:1 Daire:101, Konak	2713848	3842665	10	9
+İstanbul Gelişim Üniversitesi Uygulamalı Bilimler Yüksekokulu	Cihangir mahallesi Şehit jandarma komando er Hakan Öner Sokak no:1, Avcılar	2869926	4099816	11	9
+Özel Küçükçekmece Başarı Kişisel Gelişim Kursu	Gültepe Mahallesi Reyhan Caddesi Soyyiğit İş Hanı, No:13Kat:3 İç Kapı, Küçükçekmece	2879185	4099306	10	9
+Ozel Dogru Acilim Kisisel Gelisim Kursu	Meriç Sk. No:7, Kapaklı	2797534	4132405	10	9
+Özel Karaman Güven Kişisel Gelişim Kursu	1841. Sokak 11, Karaman	3325142	3716477	10	9
+Talas Egitim Kurumlari Kisisel Gelisim Kursu	Mevlana mahallesi. Halef Hoca cad. Hisar apt altı 25/A, Talas	3555946	3869879	10	9
+Mustafa Revan Gelin Makyajı Ve Gelin Saçı	Filistin Cd. NO:1A, Çankaya	3286665	3989704	33	9
+Kargali Gelincik Canli Alabalik ve Et Lokantasi	Yenimahalle Mah. Taşpınar Kümeevleri No:13, Elmadağ	3319701	3989889	1	9
+Özel Ataşehir İlkeli Kişisel Gelişim Kursu	Gökçe Sk. No:3, Ataşehir	2913667	4098558	10	9
+Özel Gelişimsel Yaklaşım Özel Eğitim Merkezi	Rasimpaşa Caddesi, Hendek	3073175	4080191	10	9
+Sakarya Özel Direksiyon Geliştirme Merkezi SADEM	Kavaklar Caddesi 40, Adapazarı	3040110	4077654	10	9
+Genza Yabanci Dil ve Kisisel Gelisim Kursu	100.Yıl Ortaokulu Yanı, Elazığ	3916165	3867835	10	9
+Özel Esenler Son Nokta Kişisel Gelişim Kursu	Çetin Emeç Cd. No: 18, Çanakkale	2641936	4016373	10	9
+Mersin Gökhan Sürücü Kursu & Direksiyon Geliştirme - Yenişehir	1405. Sk. Ümit Apt A Blok No: 43/A, Yenişehir	3459264	3678088	10	9
+AAT Kiddo Dil ve Konuşma Terapisti Gelişim Danışmanlık	İdil Biret Caddesi, 6470/1. Sk. No:3 Daire:3, Karşıyaka	2708817	3847239		9
+Serkan Özkan NLP ve Kişisel Gelişim ve Koçluk Merkezi	Kıbrıs Şehitleri Cd. No: 146, Konak	2714414	3844098	10	9
+TASEV-Türkiye Ayakkabı Sektörü Araştırma Geliştirme ve Eğitim Vakfı	Orhangazi Caddesi 31, Küçükçekmece	2880105	4103125		9
+Funda Değirmenci Gelişim Akademisi - Denizli Yaşam Koçu	Çamlık Bulvari Koç Apartmanı No:54, Pamukkale	2908640	3774767		9
+Sebiha Adiguzel Gelin Başı Turban Tasarim Adana	Pınar Mah. 74229 Sk. Gökyüzü Apt. D Blok Zemin Kat, Seyhan	3528909	3701207	33	9
+Maltepe Atak Fen Bilimleri Kisisel Gelisim Kursu	Bağdat Cad. No:444 D:446, Maltepe	2914016	4091908	10	9
+Niğde Valiliği Halıcılık, El Sanatlarını Geliştirme ve Yayma Birliği	Lütfi Soylu Sokak 4, Niğde	3467514	3797308		9
+Selim Dağlı Gelinlik Mağazası, Bayan Kuaförü Ve Dijital Fotoğrafçılık	narlıca semt pazarı yanı, Antakya	3620936	3623402	33	9
+Bodrum Açı Özel Öğretim Kursu ve Sosyal Etkinlik Ve Gelişim Merkezi	Çırkan Cd. B BLOK NO: 2, Bodrum	2740478	3704397	10	9
+Gelibolu	Gelibolu	2666844	4040649		3
+Gelin's	Halit Ziya Blv. No:20 Kat:3, Konak	2713354	3842364	33	9
+Gelibolu Sahil	Kemal Reis Caddesi, Gelibolu	2667404	4041714	24	9
+Gelibolu Adliyesi	Celal Nuri İleri Cd. 20c, Gelibolu	2667241	4041558		9
+Bruno Gelato	Tuzcular mahallesi Atatürk cad. Dönerciler Çarşısı sokak Atatürk, Muratpaşa	3070753	3688719	1	9
+Ovavi Gelato	109. Sk. No:10/B, Menderes	2713287	3825563	33	3
+Gelişim Koleji	Aosb, 10001. Sk. 6 C, Menemen	2703325	3854241	10	9
+Gelişim Koleji	60 evler, Hürriyet Cd. No:371, Derince	2980512	4075697	10	9
+Modaline Gelinlik	Şehit Fethi Bey Caddesi No:13 Daire:7 Eshot İş Merkezi Çankaya, Konak	2713206	3842276	33	9
+Zebra Gelato	Kıbrıs Şehitleri Caddesi 151B, Konak	2714366	3843948	33	9
+Yamanlar Gelinlik	Hükümet Blv. No:50, Efeler	2784404	3785093	33	9
+Hocalara Geldik	Çimentepe Cd. No: 4/4, Şehzadeler	2743031	3861348	10	9
+Köyceğiz'den Gelsin	Atapark Karşısı Sok No:12, Köyceğiz	2868877	3695794		9
+Gelişim Tekstil	Volkan Sokak 5A, Büyükçekmece	2862158	4103055	33	9
+Gelinlik Ayakkabıcım	Yeraltı Çarşısı NO:34, Bakırköy	2887447	4097931	33	9
+Sevcan Gelinlik	Fevzipaşa Cd. No:73/1, Fatih	2894723	4101978	33	9

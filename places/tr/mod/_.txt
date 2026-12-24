@@ -1,0 +1,401 @@
+#3_65_79 3_71_77 3_58_81 3_65_80 3_54_76 3_64_75 3_58_80 3_57_82 3_53_81 3_58_82 3_55_78 3_85_78 3_53_78 3_53_80 3_52_76 3_52_80 3_53_79 3_52_79 3_52_81 3_53_83 3_53_82 3_70_73 3_56_73 3_55_82 3_62_73 3_55_77 3_54_74 3_57_77 3_57_76 3_64_72 3_61_81 3_54_77 3_55_75 3_55_76 3_79_81 3_59_80 3_55_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_63_73 3_59_76 3_58_72 3_60_72 3_56_80 3_56_75 3_65_72 3_64_73 3_62_82 3_54_80 3_86_76 3_67_72 3_68_72 3_66_73 3_68_73 3_69_73 3_78_82 3_63_82 3_73_82 3_54_81 3_68_76 3_86_81 3_60_79 3_68_83 3_70_74 3_56_82 3_69_77 3_75_82 3_82_79 3_59_81 3_57_81 3_88_79 3_53_76 3_54_75 3_54_73 3_74_74 3_67_82 3_72_72 3_72_82 3_61_77 3_53_77 3_73_75 3_54_79 3_57_78 3_57_80 3_61_79 3_54_78 3_55_74 3_68_78 3_59_78 3_61_75 3_56_74 3_74_81 3_58_75 3_72_74 3_79_82 3_60_81 3_61_74 3_75_81 3_62_76 3_55_80 3_69_81 3_69_79 3_74_76 3_75_74 3_55_79 3_56_76 3_70_78 3_81_82 3_56_78 3_56_79 3_77_74 3_72_80 3_55_81 3_68_79 3_74_75 3_76_81 3_62_81 3_54_82 3_80_73 3_55_83 3_54_83 3_73_72 3_59_75 3_60_75 3_63_74 3_63_80 3_65_75 3_70_77 3_58_77 3_59_79 3_58_79 3_66_79 3_78_77 3_80_77 3_62_78 3_63_77 3_63_76 3_69_75 3_64_79 3_72_73 3_60_78 3_74_79 3_65_76 3_60_76 3_66_74 3_68_75 3_67_75 3_67_76 3_67_79 3_69_76 3_70_76 3_71_74 3_67_77 3_66_78 3_70_79 3_82_74 3_59_82 3_63_81 3_66_80 3_70_80 3_68_81 3_71_81 3_61_82 3_65_82 3_68_82 3_70_82 3_71_72 3_70_81 3_74_73 3_71_79 3_73_80 3_71_83 3_73_81 3_73_76 3_74_82 3_66_82 3_64_83 3_64_82 3_75_75 3_76_76 3_76_75 3_83_77 3_78_75 3_81_74 3_79_79 3_82_75 3_80_75 3_75_79 3_70_84 3_70_83 3_69_82 3_81_77 3_82_76 3_77_81 3_78_80 3_78_79 3_80_80 3_80_82 3_82_82 3_83_75 3_84_75 3_84_74 3_85_74 3_86_79 3_86_77 3_88_75 3_85_82
+Model Optik	Dr. Gündüz Çelebioğlu Cd. 85-a, Altınordu	3788969	4097073	33	9
+Gurmania Moda	Moda Cd. No:61, Kadıköy	2902574	4098684	33	9
+Kutup Moda	Moda Mektebi Sk. No:26, Kadıköy	2902439	4098087	2	9
+Kırıntı moda	Ferit Tek Sok. no21, Kadıköy	2902210	4098152	2	9
+Saucisse Moda	Moda Cd. No:148/A, Kadıköy	2902357	4098313	3	9
+Kronotrop Moda	Dr. Esat Işık Cd. No:14, Kadıköy	2902577	4098605	2	9
+Pechko Moda	Ressam Şeref Akdik Sokağı 30A, Kadıköy	2902624	4098523	2	9
+Dem Moda	Şair Nefi Sk. 9/1, Kadıköy	2902649	4098378	2	9
+Moda Camii	Şair Nefi Sk. No:28, Kadıköy	2902589	4098276	8	9
+Cassaba Modern	770. Sok No: 4, Tepebaşı	3050068	3978433	19	9
+Gnc Moda	Kozan Caddesi 638, Yüreğir	3537980	3701274	33	9
+MOD Koleji Bodrum	Sadi Irmak Cd. No:32, Bodrum	2740921	3703565	10	9
+Modeka Selgecen Karabaglar	Yeşillik Caddesi 230, Karabağlar	2713395	3838931	1	9
+Moda Mobilya Aksesuarları	663/1. Sk. No:11, Buca	2713910	3837450	33	4
+Modern Eğitim Koleji	Deniz Aktaş Caddesi 18, Beylikdüzü	2863477	4098695	10	9
+Konak Dondurma Moda	Mühürdar Cd. No:73, Kadıköy	2902236	4098787	33	9
+Modern Sultan Hotel	Zeynep Sultan Cami Sk. No:13, Fatih	2897787	4101032	4	9
+Black House Moda	Moda Caddesi, Ferit Tek Sok. No: 46/A, Kadıköy	2902147	4098011	1	9
+Cibalikapı Balıkçısı Moda	Moda Cd. No:163, Kadıköy	2902413	4098048	1	9
+Coffee Manifesto Moda	Dr. Esat Işık Cd. 22b, Kadıköy	2902619	4098558	2	9
+Melek Hotels Moda	Dr. Esat Işık Cd. No:96/A, Kadıköy	2903278	4098290	4	9
+Modus Hotel İstanbul	Ferah Sokak 10, Şişli	2899694	4105409	4	9
+İstanbul Moda Akademisi	Teşvikiye Caddesi 10/1, Şişli	2899292	4105058	10	9
+Moda Dil Akademisi	Karanfil Sk. No:32, Çankaya	3285543	3991703	10	9
+Fatih Moda Tekstil	Uzun Çarşı Caddesi 74, Emirdağ	3114845	3901858	33	9
+Mod Lobby Coffee	Hasan İkiz Cd. No:32C, Dörtyol	3622309	3683525	2	9
+Confidence Academy of Modern Art	Yavuz Sultan Selim Blv. No:23 K:3, Beylikdüzü	2862620	4100551	10	9
+DoubleTree by Hilton Istanbul Moda	Albay Faik Sözdener Cd. No:31, Kadıköy	2902122	4098844	4	9
+All Saints Moda Kilisesi	Yusuf Kamilpaşa Sok. no:8, Kadıköy	2902522	4098193	9	9
+Garanti BBVA Moda Şubesi	Moda Cd. No:174/A, Kadıköy	2902290	4098180	12	9
+Snob Street Food Moda	Güven Apartmanı Osmanağa Doktor Esat Işık Caddesi N 0:50, Kadıköy	2902767	4098383	3	9
+Michelin - Moda Jant Lastik Euromaster	Turgut Özal Bulvarı 36, Altındağ	3284062	3995406	28	9
+By Moda Cafe ve Bistro Kizilay Subesi	İzmir-1 Cd. No:18A, Çankaya	3285340	3992308	2	9
+DenİZlİ Modern İŞ MakİNelerİ OperatÖRlÜK Kursu	1546. Sk. No:5 D:1A, Merkezefendi	2907978	3777566	10	4
+Modalifeayakkabibursa	Albay Bekir Sami Caddesi 21, Osmangazi	2906455	4018279	19	9
+Modalucci	Ragıp Gümüşpala Cd. NO:77, Fatih	2896162	4102176	33	9
+moda127	Hünkar Sokak 7, Kadıköy	2902386	4098411	21	9
+MOD	Ünalan mah Soyak sitesi, Libadiye Cd. No:15 blok giriş kat daire 282, İstanbul	2907315	4099885	33	9
+ModeLİst	Orhan Kemal Bulvarı 57, Ceyhan	3581268	3704328	33	9
+Modayladans	Günaydın Sk. No:24/1, Üsküdar	2907716	4102117	33	9
+Moda Kuaför	Muhittin Mah. Çetin Emeç Bulvarı 2/A Evcim Apt, Çorlu	2781401	4115472	33	9
+Modalife Aspendos	Aspendos Blv. No:63 D:1, Muratpaşa	3073902	3688885	33	9
+Moda Optik	Erataman Pasajı, Boyacılar Sk. no:3/A, Çorlu	2780482	4115932	33	9
+Moda Kahve	Kushimoto Sokak 7, Yenişehir	3459655	3678140	2	9
+Mod House	4517. Sk. No:1, Manavgat	3145038	3678181	2	4
+Modes Mobilya	Modes Mobilya Kısıkköy Mobilya Şehri, Mehmet Akif Cd. No: 7, Menderes	2719342	3827687	33	9
+Moda Life	Mehmet Oğuz Gögüş Cd. No:79, Şahinbey	3734723	3704671	33	9
+Katre Moda	Konak, Fevzipaşa Bulvarı, 899 sokak, no:63 Hisarönü	2713293	3842234	33	9
+Moda Ayakkabı	Naipler Sk. NO 12 / A, Menteşe	2836650	3721541	33	9
+Modeko Koltuk	12. Sokak, Karabağlar	2713674	3837439	33	9
+Tutku Moda	Hükümet Cd. No:95, 59100, Süleymanpaşa	2751032	4097763	33	9
+Modern Optik	Merkezefendi	2908151	3778218	33	4
+Toya Moda	20 Temmuz Cd, Bahçelievler	2880659	4100867	4	9
+Mod Tasarım	Büyükdere Cad. Yan Yol, Seyrantepe mevki, Huzur Mah. Çamlıklar Cad., Başakşehir	2878886	4108350	33	9
+Nüans Moda	Iskender Pasa Mahallesi Macar Kardesler Caddesi No:47, Fatih	2894566	4101880	33	9
+Model Pırlanta	Ç. Nuruosmaniye Cd. No:60/1, Fatih	2897209	4101028	33	9
+Moda Sinemasi	Gen. Asım Gündüz Caddesi 34/27, Kadıköy	2902843	4098703		9
+Moda Kitap	Kazasker Sokak 12, Kadıköy	2902728	4099002	33	9
+Can Moda	Arayıcıbaşı Sk. 21/B, Kadıköy	2902727	4098882	33	9
+Moda Kokoreç	Arayıcıbaşı Sk. no. 21/a, Kadıköy	2902727	4098890	1	9
+Mars Moda	Zuhal Sk. No:3, Kadıköy	2902526	4098727	2	9
+Rafine Moda	Nene Hatun Sk. 3 A, Kadıköy	2902338	4098035	1	9
+Moda Kayıkhane	Caferağa, Moda Cd. No:192-3, 34710 Kadıköy	2902424	4097963		9
+Moda Teras	Moda Mektebi Sk. No: 1, Kadıköy	2902568	4098074	1	9
+Coni and Co Moda	Ferit Tek Sok. 23c, Kadıköy	2902245	4098146	1	9
+Gaf Moda	Fırıldak Sk. NO:14/D, Kadıköy	2902322	4098410	2	9
+Arezu Moda	Caferağa mahallesi, Gürbüztürk sokak, No:29/C, Kadıköy	2902261	4098427	2	9
+Chaya Moda	Bademaltı Sk. 17/B, Kadıköy	2902586	4098485	2	9
+81300 Moda	Fırıldak Sokak 1A, Kadıköy	2902449	4098581	33	9
+Moda Canel	Saya Yolu Cd. No:34, Eyüpsultan	2893764	4107668	33	9
+Modalife Denizli	3376. Sk. No:2, Pamukkale	2910492	3775276	33	4
+Modern Perde	Şemsettin Günaltay Caddesi, Kaptan Arif Sok. No:61/A, Kadıköy	2908375	4096998	33	9
+Model Otomotiv	EMKO SANAYİ SİTESİ A/4 BLOK NO:3, Odunpazarı	3062326	3974089	27	9
+Model Otomotiv	Kayseri Yolu No:298/1, Niğde	3472306	3798836	33	9
+Modalife Kütahya	Neighborhood, Birsen Street No:20, Kütahya	3003252	3939724	33	9
+Pızza Mod	Atatürk Bulvarı Efor İş Merkezi Kat:8 No:24-25 68100 / Aksaray	3403135	3836844	1	9
+Moda Çarşısı	İzmir-1 Cd. No:12, Çankaya	3285283	3992357	19	9
+Coffee Mode	Ankara Cd. No:98, Pendik	2923455	4087660	2	9
+Modakent Sitesi	Gülnar Sk. No:3, Çekmeköy	2922612	4102294	4	9
+Donanma Model	19 Mayıs Cd. No:3/A, Gölcük	2981787	4072060	33	9
+Modica Deri	Çamlık Mahallesi Uğur Sokak No: 2 Kat: 2, Çekmeköy	2919413	4101394	33	9
+Moda Kuyumculuk	Namık Kemal Cd. No:23, İlkadım	3633220	4129320	33	9
+Modeco Mobilya	Değirmenbaşı Cd. No:46 / A, Çarşamba	3671899	4119596	33	9
+Güngör Moda	İncilipınar mahallesi kepkepzade park iş merkezi, Şht. Mehmet Öter Cd, Şehitkamil	3737028	3706739	33	9
+Moda Erkek Kuaförü	Esat Caddesi 46C, Çankaya	3286024	3991121	33	9
+Moda Beach Hotel	209. Sk. No:17, Marmaris	2825320	3684280	4	4
+Astranin Moda Evi	Kalkan mahallesi gül sokak c 25kalkan, Kaş	2941377	3626717		9
+Moda Suit Kemer	Merkez Mh. Küme Evler No:16 D:570 Ada 3 Parsel, Kemer	3056322	3656611	4	9
+Modern Erişim Koleji	Akbelen bulvarı Gözne (otoban) yolu Toroslar/MERSİN	3458952	3683446	10	9
+Moda Cafe Bar	Kazım Karabekir Cd. no8, Efeler	2784307	3785018	2	9
+White House Moda	Gazi Blv. No:68, Konak	2713674	3842407	33	9
+Modadil Language Academy	Zeytinköy Villaları, 2379. Sk. No: 2, Efeler	2780834	3785511	10	9
+Modadil Language Academy	Topçuoğlu Mahallesi, Cumhuriyet Caddesi Arslanlar İş Merkezi, No: 6, Kastamonu	3377790	4137991	10	9
+Modern Bursa Koleji	Konak Mh. Yıldırım Cd, Kartopu Sk. No: 7, Nilüfer	2898574	4020886	10	9
+Beer Mode Avcılar	Çiğdem Caddesi 60A, Avcılar	2871846	4098267	1	9
+Modern Kent Sitesi	531 Sok, Babaeski	2707312	4144011	4	9
+Moda Hotel Kırklareli	Yeni Göçmen Evleri Sk. No:5, Kırklareli	2721819	4174041	4	9
+Janome Moda Cafe	Süleyman Çelebi Cd No:22, Başakşehir	2878715	4110134	2	9
+Mode On Coffee Co.	White Corner Avm, Atatürk Blv no:30, Beylikdüzü	2864572	4100018	2	9
+Moda İş Merkezi	Mehmet Nesih Özmen mahallesi. Fatih Çad, Alaybey Sk. No:4, Güngören	2888603	4100991	19	9
+Moda Hostel Istanbul	Tellalzade Sokak 15A, Kadıköy	2902583	4098947	4	9
+Il Sud Moda	Sarraf Ali Sk. No 15, Kadıköy	2902474	4098775	1	9
+Moda Van Kahvaltı	Moda Cd. No:163 D:A, Kadıköy	2902403	4098045	1	9
+Moda da Nata	Dr. İhsan Ünlüer Sk. no:14/A, Kadıköy	2902735	4098593	33	9
+Say Cheese Moda	Dr. İhsan Ünlüer Sk. No:12, Kadıköy	2902723	4098600	1	9
+Rock Pub Moda	Dr. Esat Işık Cd. No:28, Kadıköy	2902639	4098529		9
+Food Project Moda	Dr. Esat Işık Cd. No:33, Kadıköy	2902764	4098400	17	9
+Safak Moda Evi	Selmani Pak Cd. 29/1, Üsküdar	2901753	4102525	33	9
+Modek Yapi Dekorasyon	Fahrettin Kerim Gökay Caddesi 174B, Kadıköy	2906271	4098309	33	9
+Özel Model İlkokulu	Küçük Kumköprü Cd. No:184, Karatay	3253323	3785012	10	9
+Modernia Park Evleri	Gürbaşak Sokak 14, Selçuklu	3248600	3795306		9
+A La Mode Cappadocia	Müze Caddesi 26, Nevşehir	3483411	3864465	4	9
+Modern Ankara Akademi	1309. Sk. No:9, Çankaya	3282496	3988705	10	4
+Dama Moda Akademi	Yayla Sk. 4/20, Çankaya	3284763	3992387	10	9
+Bursa Modern Akademi	Mh 7. Cd No:43, Osmangazi	2908278	4024598	10	4
+Yonca Moda Evi	Kunduracılar Cd. no:88, Ortahisar	3972730	4100656	33	9
+Modafen City Club	Selimiye Cd. No:9 D:58, Çekmeköy	2915762	4104321	24	9
+La Mode Wedding Hall	Kent-Koop Mahallesi Batıkent Bulvarı Batıkent Meydan AVM Kat:2, Yenimahalle	3271710	3996893		9
+Mondihome Moda Showroom	36012. Sk. No:9, Dulkadiroğlu	3692968	3757797	33	4
+Moda Restaurant Kavaklik	KAVAKLIK PARKI İÇİ, Şahinbey	3735150	3706264	1	9
+Modatepe Restoran ve Cafe	Akyazı üzeri mağmat yolu13. Km, Trabzon	3963202	4093484	1	9
+Modern Saraylar Luxury Hotel	Kabacam Mevkii Katrancı Cad No:13, Alanya	3177557	3663610	4	9
+Ada Modern Sanat Galerisi	Atatürk Blv. No:31/113, Kuşadası	2725703	3786105	21	9
+Modern Life Bodrum Hotel	Büyük İskender Cd. No:30/A, Bodrum	2740881	3703477	4	9
+Eyup Modesa Mobilyacilar Sitesi	Tunalıgil Sk. 7/ A, Eyüpsultan	2893007	4103603	33	9
+Liva Bera Moda Evi	Söğütlüçeşme Cad, Kadıköy	2903052	4099125	33	9
+Hector Louis Coffee Moda	Moda Cd. no:155/A, Kadıköy	2902332	4098121	2	9
+Moda Aile Çay Bahçesi	Park İçi Yolu, Kadıköy	2902098	4098064	2	9
+Modulbey Dişli Kesici Takımları	Muratpaşa Mah. Uluyol Cad. İstanbul Tower No:17, D:19N, Bayrampaşa	2891117	4104696		9
+Altınkale Modern Eğitim Kurumları	1709 sokak no:1O/1, Döşemealtı	3062422	3703142	10	9
+ModaPark Kongre Ve Düğün Salonu	Halıkent Mahallesi, Isparta	3057983	3774931		9
+Kazaklar Emlak Gayrimenkul Modoko	1. Cd. Modoko Mobilyacılar Sitesi No:10, Ümraniye	2915726	4100582		9
+Modern Evler Copluk Mahallesi	Modern Evler, İskenderun	3620177	3658919		9
+Modisan Mutfak Orman Ürünleri Ltd Şti	Niksar Sanayi Sitesi, Bosna Cad No: 547	3691467	4058911	33	9
+Güralplar Prefabrik ve Gür Modül	Elazığ Organize Sanayi 3. Kısım	3929105	3862485		9
+Corendon Iassos Modern Resorts Hotel	Kıyı Kışlacık Köyü Cami, Merkez Sokak 25, Milas	2754237	3726241	4	9
+Moda Aqua Park Yüzme Havuzu	Hürriyet Blv, Soma	2761984	3918395	24	9
+Mod 5 Özel Öğretim Kursu	Ofis Artı Plaza, Lefkoşe Cd. No:10 D:G, Nilüfer	2899244	4021041	10	9
+Aslı Moda Evi Bağcılar Gelinlik	202. Sokak 16, Bağcılar	2883946	4102226	33	9
+Enkay Moda Konfeksiyon Sanayi ve Ticaret AS	Merkez Mah.29 Ekim Cad, Sedir Sk. No:8/1, Bahçelievler	2881835	4101823		9
+Modena Steak Kebap Fish House	Küçük Ayasofya Cd. No:46, Fatih	2897422	4100342	1	9
+Model Oto Servis ve Yedek Parça	3234. Sk. no 19, Isparta	3055541	3777557	27	4
+Moda Diamond Düğün ve Kongre Merkezi	Sukunet Sk. No:31, Selçuklu	3252711	3796297		9
+Efe Müzik Modern Sanat Evi	Yalova Cd. No:50 Kat 1 D 1, Orhangazi	2930942	4049282	10	9
+Özel Bulancak Modern Sürücü Kursu	Cemal Gürsel Cd. No:21, Bulancak	3822795	4093711	10	9
+LA Custom Shop Gitar Tamir Bakım Modifiye	İsmet Kaptan Gazi Bulvarı susuzlu işhanı 112 B no:112, B:103, Konak	2713988	3842384	33	9
+Moda Plus Ağız ve Diş Sağlığı Polikliniği	Gür Cd No:101/A, Osmangazi	2899033	4024756	6	9
+Yöntemim Schools Model United Nations Club	D300, Doğu Anadolu Bölgesi	3912477	3862336	10	4
+Kayasu Doğalgaz Baca Sistemleri ve Modüler Su Deposu İmalatı	10670. Sokak, Karatay	3254472	3789959		9
+Modans	Fuat Morel Mahallesi Ali Kaya Mutlu Caddesi, Yenişehir	3458713	3680611	33	9
+Modyforium	Ahi Sinan Cd. No:24, Merkezefendi	2908358	3778828		9
+Moda kuaför	164. Sokak 5, Marmaris	2825843	3684889	33	9
+Moda Kuaför	Atatürk Cd, Serik	3105893	3686533	33	9
+Modalife Yenişehir	Hürriyet Limonluk Mah. 22.Cad. Harman Yapı B Blok No:15, Yenişehir	3459510	3679802	33	9
+Modern Tıp	Hüseyin Okan Merzeci Bulvarı 355/a, Toroslar	3460827	3681832	6	9
+Ümran Moda	3. Sk. No:17, Efeler	2784498	3785140	33	4
+Moda Davet	Çınarlı sk No:7, Nilüfer	2891263	4023034		9
+Moda Davet	Çiçekli Vadi Cd. 1C, Küçükçekmece	2878434	4105057		9
+Modern Optik	Kumrular Cd. No:12, Çankaya	3285065	3991994	33	9
+Modom Kebap	Atakent Mah 222. Cad, 1. İkitelli Cad. No:9, Küçükçekmece	2878235	4104396	1	9
+Modella Raydolap	3. Sokak, Başakşehir	2879015	4106511	33	9
+Sigma Modules	Güzelce Mah. D-100 Karayolu Cad. No: 995, Büyükçekmece	2852564	4100980		9
+Modii Hair	Deposite Outlet İş Merkezi, Başakşehir	2881009	4107137	33	9
+Modi Otel	Barbaros Cd. No:28, Altınordu	3788047	4098347	4	9
+Artı Modern	Öğretmen Haşim Çeken Cd. No:15, Şişli	2899566	4105679	33	9
+Dün Moda	Lütfübey Sok. No: 42/6, Kadıköy	2902254	4098121	1	9
+Lyre Moda	Caferağa Mahallesi Hünkar Sokak N0:15 b, Kadıköy	2902299	4098404	2	9
+Camelot Moda	Moda Cd. 75/A, Kadıköy	2902555	4098613	2	9
+Recete Moda	Bademaltı Sk. No: 36/A, Kadıköy	2902647	4098449	1	9
+Moda Calling	Apartmanı No:A, Bademaltı Sk. No:38, Kadıköy	2902672	4098441	33	9
+Moda Coffy	Dr. Esat Işık Cd. Işın Apt No:42 F, Kadıköy	2902683	4098447	2	9
+Irregular Moda	Ağabey Sk. No:44/A, Kadıköy	2902642	4098404	1	9
+Mod hair	Hikaye Sk. no:1A, İstanbul	2900827	4106879	33	9
+Modern Oto	Maslak Mah. Atatürk Oto Sanayi Sitesi 1st Section B Upper Block No:325, Sarıyer	2902277	4111544	27	9
+Modern ızgara	Merkez, 31. Sk. No:13, Merkezefendi	2909190	3779515	1	9
+Model Çiçekçilik	Büyük Kumköprü Cd. No:107, Karatay	3251316	3785607	33	9
+Asko Moda	700. Sk. no:18, Aksaray	3402950	3837202	33	4
+Moda çiçekcilik	Emniyet müdürlüğü karşısı, Boğazlıyan	3524588	3919266	33	9
+Moda Dil	Bahar Cd. Çırağan Sitesi No: 27/B, Melikgazi	3551499	3872829	10	9
+Modern Lokanta	Denizciler Ticaret Merkezi, Sahil Blv No:25, Tuzla	2929133	4085378	1	9
+Tuzla Modern	Evliya Çelebi Mah, Tuzla	2930456	4083661		9
+Modelsa Dizayn	Nato Yolu Cd No:132 D:C, Ümraniye	2914990	4101209	33	9
+Moderno OptİK	Tevfik Bey Cd. 68 C, Bilecik	2998040	4014079	33	9
+Modalife Serdivan	Çark Cd. No:223 / A, Serdivan	3037815	4077325	33	9
+Modled Aydınlatma	Serdivan	3037580	4077253	33	4
+By Moda Huseyin	Bahçeli Evler, Haliliye	3879029	3716461	33	9
+Modlife Fitness	Modlife Fitness, Sahil Cd. 49/B, Ardeşen	4099075	4119253	24	9
+Moda Erkek Kuaforu	Eşref Bitlis Bulv. Ünal Sok. Köşem Apt. D:2/b, Melikgazi Merkez	3551873	3872923	33	9
+Moda Erkek Kuaforu	Mimar Sinan Cd. No:119, Yalova	2928034	4065734	33	9
+Moda Shoes Ayakkabı	38. Sk. No:27, Marmaris	2827382	3685287	33	4
+Cetin Model Village	Pamucak Kavşağı Arvalya Mevkii No:4, Selçuk	2730124	3794962	21	9
+Remax Model Gayrimenkul	Yalı Blv. No: 336, Karşıyaka	2711444	3845143		9
+Müni Moda Evi	Mansuroğlu mah. Haşim İşcan cad. 259 sok. no:39 Kat:1 D:1, Bayraklı	2719869	3845800	33	9
+Bursa Prestij Modern	Recep Tayyip Erdoğan Bulvarı 19A, Osmangazi	2901231	4023893	32	9
+Ess Moda Cafe	192. Sokak, Karacabey	2836772	4021738	2	9
+Modern Sanayi Merkezi	Ahmet Yesevi Cd No:35, Esenyurt	2864230	4105500		9
+Modern Ofset Matbaacılık AŞ	Oruçreis, Oruçreis, Tekstilkent, A8-12, Tekstilkent Cd, Esenler	2886496	4106553		9
+Valandova Moda Evi	Uğur Mumcu Cd. No:9, Kırklareli	2722257	4173503	33	9
+Moda Stage Theatre	Halil Ethem Sokak, Gen. Asım Gündüz Caddesi, Kadıköy	2902854	4098701		9
+Yurtiçi Kargo Moda	Mühürdar Cd. Birlik Apt Birlik Apt, Kadıköy	2902151	4098765		9
+Cafe Kemal Moda	Osman Zeki Üngör Sokak 15/b, Kadıköy	2902140	4098014	2	9
+Moda Halı Saha	Şair Nefi Sk. No:34, Kadıköy	2902539	4098225		9
+Küçük Moda Parkı	Moda Mah, Kadıköy	2902123	4098096	20	9
+Hümaliva Çikolata Moda	Leylek Sok. No:15/C, Kadıköy	2902296	4098576		9
+Guru Cafe Moda	Dr. Esat Işık Cd. 9/B, Kadıköy	2902607	4098583	2	9
+ModaVet Veteriner Kliniği	Ressam Şeref Akdik Sokağı No:12 D:B, Kadıköy	2902569	4098547	33	9
+Bomonti Modern Palas	İncirlidede Cad, Silahşör Caddesi, Nehir Sk. No:6, Şişli	2898011	4105598	32	9
+Palm City Modern	Palmiye Cd. No:7, Döşemealtı	3064478	3701985		9
+Moda Park Mobilya	Halk Caddesi 52, Pamukkale	2909165	3778136	33	9
+Modelist Barber's Shop	Ulaşbaba Cd. No:23, Selçuklu	3248988	3788130	33	9
+REMAX Mod Eskişehir	Eti Cd. No:41/A - B, Tepebaşı	3050203	3978516		9
+MOD Veteriner Kliniği	Dış Kapı No:76P, Barbaros Hayrettin Paşa Cd, Pendik	2925802	4090796	33	9
+Banu Moda Perisi	İstiklalim Sok. No:1, Maltepe	2910036	4095416	33	9
+Ataşehir Modern Sanat	Gökçe Sk. No:3 D:3, Ataşehir	2913668	4098558	10	9
+Özlenen Model Sitesi	Saray Bosna Cd, Ataşehir	2915947	4099132		9
+Modadil Akademisi Eryaman	1401. Sk. Uzuner Plaza No:9/2, Etimesgut	3265262	3997112	10	9
+Moda Konut Insaat	Nişantaşı Cd. No:115, Atakum	3627945	4131844		9
+Modalife Bağdat Caddesi	Kale Bağdat Cad./kilise Sok. No:17, İlkadım	3632997	4129070	33	9
+Modern Turkish Bath	Şht. Polis Yaşar Şen Sk, İlkadım	3633244	4128393	33	9
+MODA DİL - Trabzon	İntaş İş Merkezi, Uzun Sokak 47, Ortahisar	3972836	4100515	10	9
+Er-Modern Yapı Koop.	Şükrüpaşa Mah, Edirne	2658699	4167847		9
+Antalya Modern Sanat Akademi	Barınaklar Bulvarı 46, Muratpaşa	3076751	3685132		9
+Moda Rent A Car	Dokuz Eylül Mahallesi, Havacılar Caddesi. Baş Bey Sitesi No:7B :B blok, Gaziemir	2713906	3832530		9
+Sarnıç Modern Yaşam Kocsa	Sanayi Caddesi 16/4, Gaziemir	2716644	3830272		9
+Melek Özyenilmez Moda Evi	Cumhuriyet Blv No:183 D:2 D.1, Konak	2713918	3843410	33	9
+Kuaför MODA SELMA ESLEM	Mimar Sinan Caddesi 53, Nazilli	2832771	3791813	33	9
+Zehra Özkan Moda Evi	207. Sk. No:51, Nilüfer	2893219	4021891	33	4
+Üntaş Muğla Modern Rezidans	Avcılar Sokak 11, Menteşe	2836039	3721052	4	9
+Mod Ilkyardim Eğitim Merkezi	Duygu Sk. No:20 Kat:1, Nilüfer	2899007	4020976	10	9
+Tarihi Moda Çay Evi	Tellalzade Sk. No:1, Kadıköy	2902527	4098949	2	9
+Moda Sumsun Pidecisi Pidesun	Moda Caddesi 97, Kadıköy	2902561	4098658	1	9
+Moda İskelesi Vapur Kafe	Moda Cd. No:175, Kadıköy	2902506	4097896	2	9
+Istanbul Museum of Modern Art	Tophane İskele Cd. No:1/1, Beyoğlu	2898274	4102604	21	9
+Model of Fitness Center Club	Fevzi Çakmak Cd. No:91, Esenler	2888189	4104142	24	9
+Deniz Albayrak Moda Evi	apartmanı, Itır Sk. No:3 D:kat 1, Şişli	2898969	4105249	33	9
+Metropolitan Actor and Model Management	Lati Lokum Sk. Alp Han iş Merkezi no:3 Kat:3 Daire 3, Şişli	2899439	4106715		9
+MODA Yuzme Havuzu ve Cafe	Çamlıca Mahallesi, 1692 Sokak No: 1, Bucak	3055742	3744287	24	9
+Modul Bilgisayar ve Bilişim Teknolojileri	Ahmet Hilmi Nalçacı Cd. no:51/A, Selçuklu	3249162	3788496	33	9
+Modul Egitim Elvankent Subesi	1512. Cd. No: 110/A, Etimesgut	3261138	3995550	10	4
+Modizza Mutfak & Banyo Dekorasyon	İstiklal Cd. No:8, Yalova	2927210	4065731	33	9
+MODA Angel düğün salonu	İnegöl	2950885	4008865		4
+Solo Pazarlama & Modern Evye	Karadeniz Caddesi 81B, Ataşehir	2917017	4099023	1	9
+Ahmet Serbes Modern Kuyumculuk	Demircioğlu Pasajı, Çark Cd. D:16, Adapazarı	3040005	4077801	33	9
+Özel Modüler Öğretim Kursu	Park Sk. No:13, Dörtyol	3622447	3683592	10	9
+Moda Optik Veli Çelik	Alparslan Bulvarı 34, Atakum	3627085	4133347		9
+Moda stil bayan kuaförü	Maraş Cad Öğretmen Evi Karşısı, İpekyolu	4338854	3849865	33	9
+Moda Cappana AbİYe, GelİNlİK Ve DİKİMevİ	Hacı Karanfil Sk, Alanya	3199680	3654565	33	9
+Özel modern estetisyenlik güzellik kursu	Üniversite Caddesi 73/1, Yenişehir	3459858	3682320	10	9
+Modena Home Mobilya & Beyaz Eşya	Gaffar Okkan Caddesi 16, Menemen	2707603	3859511	33	9
+Emine Yıldırım Gelinlik ve Moda Evi	Çankaya, 1338. Sk. No:10/14, Konak	2713498	3842529	33	9
+Modern Fen Bilimleri Anadolu Lisesi	Tütün Sk. No:6, Çorlu	2781484	4115509	10	9
+Moda Bay-Bayan Güzellik Salonu	Merkez Mahallesi 2ci Sokak No:10 /B, Bağcılar	2885964	4103325	33	9
+Sibel Ozer Gelinlik ve Moda Evi	Öztrak Cd. No:22 Kat:1, Çerkezköy	2800150	4128540	33	9
+Küçük Moda Burnu Çay Bahçesi	Küçük Moda İskelesi Burnu, Kadıköy	2902639	4098045	2	9
+Modern Evler Mahallesi Saglik Parki	3112. Sk. No:8, Isparta	3054952	3778716	20	4
+Modalife Konya Yolu Yelken Plaza	Mevlana Bulvarı 86, Yenimahalle	3281624	3989639	33	9
+Modica Deri - Çanta ve Cüzdan Modelleri	Cumhuriyet Cd. No:275/1, Beykoz	2912494	4109017	33	9
+Modern Ortadoğu Eryaman Eğitim Kampüsü	Göksu Mahallesi 86. Sokak 4A, 1-2 Metro İstasyonu Yanı D:B, Etimesgut	3264632	3998023	10	9
+Moda Dijital Fotografcilik ve Baski Merkezi	Kulluk Sk. No:23, Altınordu	3788303	4098284		9
+Nisanur Moda Evi / Şükran Make Up	Yıldırım mahallesi cumhuriyet caddesi, 26006 sk no 2, Karesi	2788455	3964838	33	9
+ALCATRAZ ÇELİK KAPI VİLLA KAPI MODELLERİ	Kazım karabekir mahallesi Hekimsuyu Caddesi 815. Sk no:78, Gaziosmanpaşa	2891023	4108019		9
+Enstitü İstanbul ISMEK, Çolpan İlhan Moda Okulu	Mecidiye Cd. No:2 Kat:6, Şişli	2899739	4106723	10	9
+Gebze Makina Model Döküm Kalıp İmalat Sanayi	Gebze makina model, 3422 sokak no 20/a	2954905	4088956		9
+Modasultantr	Menderes Cd. No:5, Silifke	3392621	3637802	33	9
+Modaçelikler	Fatih Caddesi 38C, Küçükçekmece	2879601	4103353	33	9
+Modaslan	Anadolu Cd. No:44, Yıldırım	2908622	4019394	33	9
+Modaperuk	Çark Cd. kundakçıoğlu pasajı no 9, Adapazarı	3039836	4077784	33	9
+Modal giyim	Elmalı	2991595	3674011	33	3
+Doktor Moda	202. Sokak 6A, Muratpaşa	3068035	3689064	33	9
+Moda Cafe	Mimar Sinan Blv. No:5, Beşikdüzü	3923336	4105209	2	9
+Modern Kuaför	Hacı Bektaş Veli Cd No:17, Esenyurt	2867850	4104263	33	9
+Kaneviçe Moda	Gazi Blv. No:31, Konak	2713456	3842451	33	9
+Moda Lisa	Bornova	2723903	3842505	33	3
+Modena Cafe	Muammer Aksoy Cd. 7a, Biga	2724330	4022350	2	9
+Cafe mod	Kalkınma mahlesi 110 nolu sokak no24, Ortahisar	3976353	4099669	2	9
+Henna Modern	Akpınar Mah. Sanayi Cd. No:392 (hamitler metro istasyon yanı, Nilüfer	2897587	4023732	33	9
+Modi Dondurma	Fatih Cd. No:27, Bahçelievler	2883014	4100143	33	9
+Canlar Moda	Mahmutbey Halkalı Caddesi 37-A, Bağcılar	2882632	4104615		9
+Moda Snug	Dr. Esat Işık Cd. Meltem Apt No:22/A, Kadıköy	2902608	4098563	1	9
+Mod Coffee	Gen. Asım Gündüz Caddesi no:61/B, Kadıköy	2902777	4098539	2	9
+Moda İlkokulu	Dr. Esat Işık Cd. No:44, Kadıköy	2902705	4098410	10	9
+Modesco Aydınlatma	2968. Sokak 15, Sultangazi	2888332	4109743	33	9
+Moda Miragül	Hürriyet Mahallesi Paşaçayırı Caddesi, 280. Sk. 41/B, Gaziosmanpaşa	2889798	4106947	33	9
+Modulline Istanbul	Rami Kışla Cd. No:72/30, Eyüpsultan	2891917	4104362		9
+BİZ'M MODA	Fevzi Çakmak Blv. Yanyolu No:288, Pamukkale	2910650	3775800	33	9
+Mod Optik	Cengiz Topel Cd. No:22/B, Tepebaşı	3051768	3977779	33	9
+Moda Kundura	Karapınar	3354505	3771505	33	3
+Modek Furniture	Fertek Mahallesi, OSB 1.CADDE, Bor Yolu , MERKEZ/NİĞDE, 51700 Yolu 	3461722	3794249	33	9
+Moddimo Mobilya	52. Sk. No:38 D:C, İnegöl	2944856	4011691	33	3
+M. Modoğlu Holding	Çobanyıldızı Caddesi 34, Kartal	2919967	4088619		9
+Modaline Premium	Ertuğrul Gazi Cd. No:43, İnegöl	2952539	4007436	33	9
+Modernpark Evleri	Yenişehir	2965330	4028408		3
+Salon Model	Bostanci Mah, Kadıköy	2910030	4096324	33	9
+Moda Cağ	Başöğretmen Cd No:4, Ataşehir	2911306	4097960	1	9
+Bilgisayar Modifiyesi	Yeni Çk. Duru Apt No:3 Dükkan: A, Maltepe	2913767	4091999	33	9
+Modern AUTO	Erenler Mah. D/100 Yan Yol No:161	3040804	4073833	27	9
+Yetiş Modaevi	Foça Sokağı no 34, Keçiören	3286021	3998757		9
+Yapıcı Moda	Dr. Devlet Bahçeli Blv. No:46/B, Osmaniye	3624726	3706878	33	9
+Modern GSM	Gebi Cd No:12, İlkadım	3632888	4128713	33	9
+Salon Modernn	Reyhan Sk. No:1, Şahinbey	3738000	3705899	33	9
+Moda Erkek Kuaförü	Fatih Caddesi 25C, Sincan	3251976	4000348	33	9
+İzdüşüm modüler ortaca	Atatürk Bulvarı 126, Ortaca	2877342	3683526	33	9
+Modalılar Sitesi Beach	Bodrum	2737885	3714065	31	3
+Modern Perde Menemen	Altuğ Karaburun Cd. No:12A, Menemen	2707488	3860665	33	9
+Modda Mavişehir Residence	8291. Sk. 3-1, Çiğli	2707063	3848032	4	3
+Modadil Language Academy	182. Sk. 10-6, Kırşehir	3416031	3914063	10	3
+Model Kitap Kırtasiye	141. Sk. No:22, Nazilli	2832651	3791605	33	3
+Alasehir Modern Mezbahası	Akarca mah, Alaşehir	2854887	3835468		9
+Moda Düğün Salonu	744. Sk. No: 23, Esenyurt	2868316	4104457		3
+Jaluzi Perde Modelleri	Kocasinan Bağcılar Yolu Cd. No: 38	2884504	4102188	33	9
+Dumankaya Modern Bahcesehir	Esenyurt	2866483	4106850	32	3
+Modernista Diş Kliniği	Albay Cemil Sakarya Sk. No:9/4, Fatih	2894164	4101686	6	9
+Gümüş Alyans Modelleri	Molla Feneri Mahallesi, İskender Boğazı Sk. Karadeniz işhanı No:18/45, Fatih	2896803	4100945	33	9
+Naya Shoes Moda	Emin Sinan Hamamı Sokak 17, Fatih	2896937	4100703	33	9
+Alvons Moda ve Tekstil	Mahmutpaşa Ykş. No:125-127, Fatih	2897031	4101348	33	9
+Eylül Moda Tasarım	Fahrettin Kerim Gökay Caddesi 61A, Kadıköy	2903971	4099299	33	9
+Bira Fabrikası Moda	Sakızgülü Sok. 10/A, Kadıköy	2902624	4098758		9
+Moda NargİLe Cafe	Moda Spor Kulübü Restaurant, Tuğlacı Eminbey Sokak 2, Kadıköy	2902174	4098643		9
+Fil Bistro Moda	Moda Cd. No:149/A, Kadıköy	2902306	4098146	1	9
+GratİS Moda Cd	Moda Cd. No:140/A, Kadıköy	2902376	4098353	33	9
+Moda Plus Production	Moda, Fırıldak Sk. No:13/A, Kadıköy	2902429	4098547		9
+Masal Moda Butik	Dr. Esat Işık Cd. No:21C, Kadıköy	2902670	4098513	33	9
+VakıfBank Moda Şubesi	Caferağa Mahallesi Moda Caddesi No:111/A Kadıköy/İstanbul	2902456	4098431	12	9
+Yıldız Park Modern	Berceste Sokak 172, Gaziosmanpaşa	2892769	4106840	4	9
+MOD Sports and Pool	Hamidiye Mahallesi Dilaver Sok. No:2A İSTOVA, Kağıthane	2897020	4109361	24	9
+Serpilce Tarz ve Moda	Ebu Suud Efendi Cd. NO.32/B, Meram	3246965	3786344	33	9
+Modalife İstanbul Yolu	Eski Sosyete Pazarı, Elmadağı Sk. No:2, Selçuklu	3251119	3793040	33	9
+Ahwen Modaevi Konya	İfa Sokak 6A, Selçuklu	3248953	3788395		9
+Moda Dil Akademisi	Kızılcıklı Mahmut Pehlivan Cd No:40 Kat: 4-5-6, Tepebaşı	3050963	3977730	10	9
+Moda Dil Akademisi	Çarşı Gross Market Arkası, 513. Sk. No:10/B, Kırıkkale	3349569	3985153	10	9
+Moda Dil Akademisi	Ataşehir Mahallesi, Malatya Caddesi, Şelale Sk. No: 91/1, Elazığ	3916400	3865982	10	9
+Modern Oto Lastik	15. Sk, Kütahya	2997491	3943029	33	3
+Diernes Moda ve Gelinlik	Atatürk Blv. emlak konut altı A3 38, Niğde	3464566	3795950	33	9
+Modern İşitme Cihazları	Hisar Apartmanı, Karanfil Sk. 28/4, Çankaya	3285517	3991753	6	9
+Kayseri Model Fabrika	Barbaros Mahallesi Sümer Küme Evler No:16 AGÜ Sümer Kampüsü, Kocasinan	3547199	3873790	10	9
+cafeviyola ( Modern Lokanta )	Eskişehir Bursa karayolu üzeri OPET benzin istasyonu içi Çağlayan, İnegöl	2945708	4011177	1	9
+Lilyum Moda Pendik	Ihlamur Sk. No:17/A, Pendik	2923217	4087902	33	9
+Fuga Mobilya Modoko	Yargıcı Cd. No:41, Ümraniye	2915785	4100739	33	9
+Nuavera Moda Tasarım	Turan Cd. No:26, Adapazarı	3040729	4077670	33	9
+Modern Ekmek Fabrikası	Dere Sk, Aziziye	4111094	3994685	33	9
+Adıyörem Modernpazarı şube	Gebi Cd No:58/a, İlkadım	3632782	4128355	1	9
+MODA DİL - Şanlıurfa	Atatürk Bulvarı Salihoğlu ap. No:3(Novada avm karşisi, En Şık, Haliliye	3879177	3715844	10	9
+Aem Elektrikli Modifiye Antalya	Burhanettin Onat Caddesi 9/c, Muratpaşa	3072067	3688772	33	9
+Kusadasi Modern Veterinary Clinic	301. Sk. No. 3, Kuşadası	2726468	3786728	33	3
+Arzu Lal Sanat Modaevi	Doç. Dr. Bahriye Üçok Blv. No:57 A, Karşıyaka	2711530	3846486	33	9
+Asuman Durbin Moda Tasarım	Ebuziya Cd. Eren iş hanı No:10 Kat:1, Bakırköy	2887436	4097814	33	9
+Suna Ilhan Moda Evi	Güneş Sk. No:12, Süleymanpaşa	2751116	4097664	33	9
+Modern Yapı - Alya Konutları	Eski Bedir Caddesi 4, Lüleburgaz	2737433	4139109		9
+Modern Yapı - Alya Konutları	Eski Bedir Caddesi 4, Lüleburgaz	2736110	4138797		9
+Her Model Telefon parçası	Altın Çarşısı Pasajı, Söğütlüçeşme Caddesi 56, Kadıköy	2902722	4099085		9
+Aras Kargo Moda Şubesi	Caferağa Mahallesi Moda Caddesi No: 91/A, İstanbul	2902510	4098539		9
+Moda Aile Sağlığı Merkezi	Şair Nefi Sokak 26, Kadıköy	2902549	4098314		9
+Hey Joe Coffee Moda	Yoğurtçu Parkı Caddesi 46, Kadıköy	2903304	4098531	2	9
+MODA Dans ve Spor Şişli	Lati Lokum Sokak 2, Şişli	2899454	4106719	24	9
+Le modern hair design	Akkavak Sok. No:5/1 / Daire:3, Şişli	2899277	4105138	33	9
+Zeynep Ataer Moda Evi	Abdi İpekçi Caddesi 28, Şişli	2899229	4104904	33	9
+Sahin Olmez Modern Saloon	Kınıklı Mahallesi 6045 Sokak No:20/A Pamukkale	2909327	3774328	33	9
+MOSA Modern Sanat Akademisi	Tarsus Sk. No:88 / A, Kocasinan	3551664	3873092	10	9
+Oz Enti Moduler Mobilya	11. Mobilya Sokak 45, İnegöl	2952804	4006912		9
+Özel Modüler Çocuk Kulübü	Fevzi Çakmak Cd. No:20, Dörtyol	3621071	3683283		9
+Modella Perde Ev Tekstili	Yakutiye	4127509	3990978	20	3
+Özel modern estetisyenlik güzellik kursu	Üniversite Caddesi 73/1, Yenişehir	3454433	3676661	10	9
+Modern Agiz ve Dis Sagligi Poliklinigi	8085. Sk. No:8, Manavgat	3142318	3678056	6	3
+Modern Ağız ve Diş Sağlığı Polikliniği	Yavuz Sultan Selim Mahallesi Mevlana Caddesi No:246E, Körfez	2980499	4077438	6	9
+Ozel Ucel Moda Akademisi Kursu	Şair Eşref Blv. BOYAR İŞ HANI 16/A, Konak	2713889	3842525	10	9
+Şükran Şen Gelinlik ve Moda Evi	Çetin Emeç Blv. No:17/B, Çorlu	2781544	4115335	33	9
+Luleburgaz Modul Emlak ve Gayrimenkul Danismanligi	General Ferhat Akat Cd. No:35/A, Lüleburgaz	2735983	4139701		9
+Eroğlu Yeni Moda Evleri Projesi	Atatürk Caddesi 34, Büyükçekmece	2860125	4100079	4	9
+Demir Group Automotive / MD-MoDifiye	2166. Cadde 16A, Etimesgut	3265150	3993083		9
+Demir Group Automotive / MD-MoDifiye	2166. Cadde 16A, Etimesgut	3265011	3993174		9
+Cevher Modesto Grup Kuafor Mobilyalari	Bağdat Cad. No:619, Maltepe	2915337	4091268	33	9
+Sakarya Abiye Tuğra Moda Evi	Papatya Sokak 7, Adapazarı	3039802	4077783	33	9
+Modern Bilişim Apple&Samsung Telefon Servis	Fatih Mah, Ümran Akkan Cd. 30. Sok Sitesi A/12, Edirne	2659464	4166111	33	9
+Afşin Enza Home [yataş] Modelce Mobilya	Köy hizmetleri karşısı, Neşve cafe civarı, Afşinbey Cd. No163/b	3694252	3823460	33	9
+Ataks Menajerlik, Oyuncu ve Model Ajansı Merkez Ofis	Aksoy Mahallesi 1761 Sokak No 11/C, Karşıyaka	2711137	3845670		9
+Iva caspian Umraniye Modern Proje Satıs Ofisi	Şehit Burak Kurtuluş Caddesi 60, Ümraniye	2912949	4100871		9
+Gaye Optik - İzmir Buca Güneş Gözlüğü Modelleri ve Fiyatları	Seyfi Demirsoy Cd. No:20B D:B, Buca	2716628	3839159	33	9
+Ozel Halkali Modern Dis Agiz ve Dis Sagligi Poliklinigi	İncirli Cd. No:1 A Blok Kat:2 D:3, Küçükçekmece	2879282	4103532	6	9
+Modaka	Atatürk Cd. No:95/C, Çerkezköy	2799788	4129292	33	9
+ModaGsm	Cömerttürk Sok. No:7, Fatih	2896909	4101650	33	9
+Moda Bianco	Şht. Binbaşı Cengiz Toytunç Cd. No:71, Muratpaşa	3070188	3688787	33	9
+Moda Optik	ŞEHİT TURGUT KÜLÜNK CAD NO: 6/E, Akçakoca	3112187	4108849	33	9
+Moda Cafe	Güney MH Zonguldak yolu Kozlu sahili CD 25/A Güney MH Zonguldak yolu	3175371	4144546	2	9
+Moda cafe	Salıpazarı	3682504	4108342	2	3
+Modelce Hali	Babil Cd. 3/B, Mezitli	3454342	3675705	33	9
+Modaline Gelinlik	Şehit Fethi Bey Caddesi No:13 Daire:7 Eshot İş Merkezi Çankaya, Konak	2713206	3842276	33	9
+Moda Ozgem	892. Sk. NO:23 NO:23, Konak	2713445	3842084	33	3
+Modern Yapı	Uludağ Ticaret Merkezi, İzmir Yolu Cd No:277 D:I, Nilüfer	2892993	4021210	33	9
+Modern Optik	ma maraş mah. hastane cad. c blok park yaşam maraş sit. no:45, D:f, Dulkadiroğlu	3700344	3750611	33	9
+Modern Diller	Ahmet Kocabıyık Sok Arzu İş Merkezi No:17, D:3, Küçükçekmece	2879555	4100526	10	9
+Saloon Mode	Değirmenbahçe Cd. İstwest Çarşı No:17 D:A2-B37, Bahçelievler	2881483	4100838	33	9
+Moda Lazer	Aymakoop Sanayi Sitesi A 5 Blok No: 40, Başakşehir	2879104	4108036		9
+Trbuss Modern	İstanbul 20. Noterliği, Turgut Özal Millet Caddesi 1, Fatih	2894623	4100991	1	9
+Modena Motors	Minibüs Caddesi 135A, Kadıköy	2907639	4097987	33	9
+Moda Sayfiye	Caferağa Mahallesi Caferaga Mah. Lütfü Bey Sok. N:1/D, Kadıköy	2902264	4098107	2	9
+Yer moda	Ferit Tek Sok. 25/A, Kadıköy	2902268	4098148	2	9
+Thrift Moda	Ruşen Ağa Sk. No : 5B, Kadıköy	2902642	4098471	33	9
+Eviva Modüler	Osmanlı Sk. Mobilyacılar Sanayi Sitesi no:3, Selçuklu	3251422	3791467	33	9
+Cep Moda	Uşak	2940683	3867252	33	3
+Mod kuaför	Cumhuriyet mahallesi 5003 sokak 9 B, 5003 Sokak 9B, Emirdağ	3115166	3901908	33	9

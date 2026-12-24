@@ -1,0 +1,401 @@
+#3_200_10 3_200_11 3_201_8 3_201_11 3_200_12 3_202_9 3_204_5 3_203_7 3_203_5 3_202_6 5_812_24 5_812_25 5_813_24 5_813_25 4_407_12 4_406_13 4_407_13 3_202_5 3_202_8 4_414_5 4_415_5 4_414_4 4_415_4 3_207_3 3_206_2 3_204_4 3_206_4 3_205_4 3_203_4 3_201_7 3_205_3 3_205_5 3_206_3 3_204_7 3_202_7 3_201_9 3_204_6 3_204_8 3_201_10 3_236_11 3_204_11 3_223_4 3_226_6 3_205_7 3_206_7 3_206_9 3_227_8 3_235_8 3_208_2 3_206_6 3_204_12 3_205_11 3_207_4 3_230_10 3_220_2 3_235_11 3_208_3 3_232_11 3_236_10 3_199_12 3_202_10 3_206_10 3_206_8 3_207_5 3_237_8 3_203_11 3_220_3 3_229_9 3_230_9 3_200_13 3_231_11 3_224_5 3_232_10 3_233_11 3_201_12 3_231_10 3_202_11 3_203_8 3_203_12 3_203_9 3_204_9 3_206_5 3_232_12 3_223_2 3_205_6 3_205_10 3_206_11 3_208_5 3_219_2 3_225_4 3_222_2 3_221_2 3_221_3 3_222_3 3_222_5 3_222_4 3_224_4 3_225_5 3_223_5 3_225_6 3_228_8 3_219_3 3_227_9 3_227_6 3_227_7 3_231_9 3_228_7 3_234_13 3_233_10 3_228_9 3_233_12 3_229_8 3_230_7 3_234_11 3_234_14 3_236_8 3_238_10 3_236_9 3_232_13 3_233_13 3_234_12
+Marrybrown	Kompleks Bukit Jambul, Jalan Rumbia, Bayan Lepas	10029142	533594	1	9
+Marrybrown	13 Jalan Puchong Permai 2	10159914	300893	3	9
+Marrybrown	Citta Mall, Jalan PJU 1a/48, Petaling Jaya	10157886	311279	3	9
+Marrybrown	No 31, Jalan 8/1, Bandar Baru Bangi	10175258	296412	3	9
+Marrybrown	B2-G-1 Shop House 8C1, Jalan P8G, Putrajaya	10168048	292512	1	9
+Marrybrown	1 Jalan Warisan Megah 1/4, Dengkil	10169407	282208	1	9
+Marrybrown	IOI City Mall, Lebuh IRC, IOI Resort City, Putrajaya	10171459	297072	1	9
+Marrybrown	PT 1055, Jalan Metro Sendayan 1, Labu	10185089	269063	3	9
+Marrybrown	Ground floor, Lot 182 - 183, Jalan Nilai Square 5	10179353	282339	3	9
+Marrybrown	3, Jalan SS 6/5a, Petaling Jaya	10160009	310183	3	9
+Marrybrown	484, Jalan Pejabat Pos, Batu Gajah	10104165	447187	3	9
+Marrybrown	Ground Floor, Amanjaya Mall, Sungai Petani	10050912	567411	3	9
+Marrybrown	1, Jalan Batik 2/2, Sungai Petani	10053790	563226	3	9
+Marrybrown	Lot 20499, KG STESEN, Jln Sungai Buaya, Serendah	10157394	335699	3	9
+Marrybrown	Susur Wangsa Permai, Tanjung Malim	10151234	369928	3	9
+Marrybrown	56a, Jln Memanda 9, Ampang	10175185	315898	3	9
+Marrybrown	355, Pusat, Melawati Mall, L3-05, Level 3, Jln Bandar Melawati	10174889	321084	3	9
+Marrybrown	First World Plaza, Bentong	10179433	342465	3	9
+Marrybrown	2a, Jalan Danau Niaga 1, Setapak	10171671	320316	3	9
+Marrybrown	43 Siloso Beach Walk  01-03 iFly, 43 Siloso Bch Walk,  01-01, Singapore	10381751	125193	3	9
+Marrybrown	G-OSE1, Ground Floor, IOI Mall Kulai, 62, Lebuh Putra Utama	10362637	164753	3	9
+Marrybrown	Food Courts, Johor Premium Outlets, Jalan Premium Outlets, Indahpura, Senai	10362126	160322	3	9
+Marrybrown	GF-42, 43 & 43A, Johor Bahru	10368627	151505	3	4
+Marrybrown	30 Jalan Delima, Rimba Terjun	10338711	147960	3	9
+Marrybrown	Shopping Mall Ground Floor, Bay Point, Persiaran Danga Perdana, Johor Bahru	10373035	146229	1	9
+Marrybrown	Lot G-02, Pusat Komersial Sunway Marketplace, Persiaran Medini 6, Iskandar Puteri	10362631	139672	3	9
+Marrybrown	Senai	10366629	163605	3	4
+Marrybrown	G17, 18, Jalan Setia Tropika 1/21, Johor Bahru	10371436	154875	3	9
+Marrybrown	5&5A, Jalan Resam 13, Ulu Tiram	10381466	160225	3	9
+Marrybrown	MT 1356-1 PUSAT PERDAGANGAN FASA 11, Masjid Tanah	10211110	235210	3	9
+Marrybrown	1 Jalan Chengal 4/1, Perak	10240080	346013	1	9
+Marrybrown	2, Jalan Ibrahim, Muar	10256603	204302	3	9
+Marrybrown	Taman Yanie 1/2, Lebuhraya Kuala Krai - Gua Musang	10220579	553920	1	9
+Marrybrown	Lot L1-1 and L1-2, Star MegaMall,Jalan Tunku Abdul Rahman, Sibu	11186426	230539	3	9
+Marrybrown	ParkCity Mall, Bintulu	11303735	318011	1	9
+Marimekko	GF, Lot G.31.0, Plaza The Exchange TRX, Persiaran TRX, Tun Razak, Kuala Lumpur	10171802	314264	33	9
+Marimekko	391 Orchard Road units  B1-27/28, Takashimaya Shopping Center, Ngnee, Singapore	10383438	130299	33	9
+De Market	1st Floor Podium Block Faber Towers,Jalan Desa Bahagia,Taman Desa, Kuala Lumpur	10168469	310236	33	9
+Marmalade	Level 1, F18, Bangsar Village 2, 11, Jalan Telawi 2, Kuala Lumpur	10167132	313022	2	9
+Marcy's	20,  01-01 Craig Place, Singapore	10384232	127804	1	9
+Margarita's	11 Dempsey Rd, Singapore	10381014	130390	1	9
+Maruhachi	671 Edgefield Plains, Singapore	10391206	140560	1	9
+Marguerite	18 Marina Gardens Dr,  01-09 Flower Dome, Singapore	10386420	128485	1	9
+Marriott	Jalan Temenggong Datuk Oyong Lawai, Miri	11397130	437482	4	9
+Marriott	Lot G-23A, Jalan Tun Fuad Stephens, Kota Kinabalu	11606833	597614	4	9
+Family Mart	2-G-3A, Solaria Square, Jalan Tun Dr. Awang, Bayan Lepas	10026634	530001	18	9
+Family Mart	No.306-F, George Town	10031094	543237	18	4
+Family Mart	41-G, Jalan SP1/1, Bandar Saujana Putra, Jenjarom	10157841	295448	18	9
+Family Mart	Lot 58753, Batu 14, Jalan Puchong	10162529	298748	18	9
+Family Mart	Lot LG-39, Sentral i-City Shopping Centre, Plot 1, I-City, Persiaran, Shah Alam	10148113	306237	18	9
+Family Mart	No 2, Lorong Kasawari 4B, Taman Eng Ann, Kapar	10145981	305713	18	9
+Family Mart	Lot 75, Jalan Delima, Off Jalan Kapar	10144562	305593	18	9
+Family Mart	No.112, Leboh Turi, Klang	10142826	302748	18	9
+Family Mart	27G, Jalan Pinang B, 18/B, Seksyen 18, Shah Alam	10151806	304452	18	9
+Family Mart	No.33, Jalan USJ 10/1, Subang Jaya	10158479	304774	18	9
+Family Mart	No 3, jalan Peniaga U1 / 34, Glenmarie, Shah Alam	10155923	308194	18	9
+Family Mart	Lot 37011, No. PU 469, Jalan Subang Sungai Buloh, Seksyen U3, Shah Alam	10155314	315333	18	9
+Family Mart	R-13, Ara Damansara, Oasis Square, No. 2, Jalan PJU 1A/7A, Petaling Jaya	10157448	311327	18	9
+Family Mart	No. 63 (Ground Floor), Jalan SS15/8A, SS15, Subang Jaya	10158998	307408	18	9
+Family Mart	17, Jalan PJS 11/9, Bandar Sunway, Subang Jaya	10160313	306821	18	9
+Family Mart	No 18, Jalan Puteri 1/2, Bandar Puteri, Puchong	10161592	302630	18	9
+Family Mart	Lot C-G-R01, Sunway Medical Centre, Tower C, 5 Jalan Lagoon Selatan, Subang Jaya	10160859	306615	18	9
+Family Mart	G-6, Ground Floor, The Broadwalk. No 2, Jalan Taylor's, Subang Jaya	10161605	306392	18	9
+Family Mart	No. 1, Ground Floor, KSL Avenue, No. 1, Jln Bestari 9/KS09, Bandar, Klang	10146645	295988	18	9
+Family Mart	8-00-1, Lorong Batu Nilam 4A, Bandar Bukit Tinggi, Klang	10143917	300796	18	9
+Family Mart	Lot CF-08, Concourse Floor, N0 1, Jalan SS7/26A, Kelana Jaya, Petaling Jaya	10159541	310500	18	9
+Family Mart	No. 6, Jalan Dato Yusuf Shabuddin 30, Taman Sentosa, Klang	10146606	301052	18	9
+Family Mart	Np. 1(G), Jalan Cemerlang 4, Banting	10150785	281308	18	9
+Family Mart	Lot LG 1.11, Lower Ground floor, IPC Shopping Centre, No. 2, Jalan, Petaling Jaya	10161145	315594	18	9
+Family Mart	No.29-G, Jalan Anggerik Vanilla X 31/X, Kota Kemuning, Seksyen 31, Shah Alam	10153460	300475	18	9
+Family Mart	No. 51, Jalan SS22/19, Damansara Jaya, Petaling Jaya	10161548	312703	18	9
+Family Mart	No 10, Jalan SS 2/67, Petaling Jaya	10162294	311903	18	9
+Family Mart	No. 58, Jalan Diplomatik, Putrajaya	10172376	294531	18	9
+Family Mart	Lot-21B, Dpulze, Lingkaran Cyber Point Timur, Cyber12, Cyberjaya	10165127	292186	18	9
+Family Mart	Lot 45245, Persiaran Lestari Perdana, Seri Kembangan	10166334	299422	18	9
+Family Mart	No.23, Ground Floor, Jalan Medan Pusat 2D, Seksyen 9, Bandar Baru Bangi	10175276	296349	18	9
+Family Mart	50-LG, Jalan BS 1/1, Pusat Perdagangan Olive Hill, Taman Bukit, Seri Kembangan	10169727	301324	18	9
+Family Mart	G-03a, Ground Floor, Mesamall, Persiaran Ilmu, Bandar Baru Nilai	10177755	282515	18	9
+Family Mart	Lot LG218, IOI City Tower Two Lebuh IRC, IOI Resort, Dengkil	10171254	296927	18	9
+Family Mart	G-14, Ground Floor, Centerpoint Seremban, 33, Jalan Dato Siamang	10195532	272342	18	9
+Family Mart	31-G, Jalan C180/1, Dataran C180, Cheras	10176588	303561	18	9
+Family Mart	No.12, Ground Floor, Jalan Seri Putra 1/4, Bandar Seri Putra, Bangi	10179070	288543	18	9
+Family Mart	No.28, -1 (Ground Floor), Jalan Ecohill 1/5A, Seta Ecohill, Semenyih	10185494	292625	18	9
+Family Mart	No 20-G, Jalan Vista Valley 3, Semenyih Vista Valley	10183900	295813	18	9
+Family Mart	109, Jalan Mega Mendung, Petaling	10167148	308317	18	9
+Family Mart	22, 2, Jalan Jalil Jaya 2, Jalil Link, Petaling	10167378	305830	18	9
+Family Mart	5G, Jalan Kuchai Maju 8, Kuchai Lama, Petaling	10168666	308970	18	9
+Family Mart	No. 13 Jalan 14/20, Petaling Jaya	10163636	310953	18	9
+Family Mart	G-02, Ground Floor, PJ Tower, 18 Persiaran Barat, 46050 Petaling Jaya	10164668	310460	18	9
+Family Mart	PT9770, Persiaran Rasah Kemayan 1, Seremban 2	10189386	269135	18	9
+Family Mart	F-G-02, Jalan SS6/ 5B, Dataran Glomac, Kelana Jaya, Petaling Jaya	10160017	310356	18	9
+Family Mart	Lot No 10 (A), Ground Floor, Gateway Off, Seremban - Bukit Nenas	10191952	271701	18	9
+Family Mart	No.12-G, Jalan Rasah Prima 1, Pusat Komersial Rasah Prima, Seremban	10193451	268946	18	9
+Family Mart	T-030A, Third Floor, Mid Valley Megamall, Bandar Kuala Lumpur	10167797	311910	18	9
+Family Mart	No 61, Jalan Dwitasik 1, Dataran Dwitasik, Kuala Lumpur	10171243	310085	18	9
+Family Mart	G18-1 (Ground Floor), Bandar Kuala Lumpur	10168659	313304	18	9
+Family Mart	No.2A, Jalan Temenggung 7/9, Seksyen 9, Bandar Mahkota Cheras, 43200	10178684	305248	18	9
+Family Mart	No. 18, Jalan Damai Perdana 1/9a, Bandar Damai Perdana, Cheras	10173927	304593	18	9
+Family Mart	Juru Interchange, Auto-City, No. 1824-G1 & 1823-G3, Jalan Perusahaan, Perai	10042905	533757	18	9
+Family Mart	No.61, Ground Floor, Bandar Kuala Lumpur	10171099	314710	18	9
+Family Mart	48G, Jalan Metro Pudu 2, Bandar Kuala Lumpur	10171410	312944	18	9
+Family Mart	No.1A-00-06, Pangsapuri Melati Merdeka Villa, Jalan Merdeka Villa, Ampang	10176431	313859	18	9
+Family Mart	Lot R.G.02, Level G, MidPoint Shopping Complex, Jalan Pandan Indah	10175250	313257	18	9
+Family Mart	Lot No. B1 - 031, Basement 1, Mytown Shopping Centre, No 6, Bandar Kuala Lumpur	10172266	313387	18	9
+Family Mart	No. 4, Jalan 1/76D, Ampang	10173693	314697	18	9
+Family Mart	No. 28-G, Jalan Medan Setia 2, Plaza Damansara, Kuala Lumpur	10165329	314906	18	9
+Family Mart	No.29C-01-19 & No. 29C-01-20, Maritime, Persiaran Karpal Singh, George Town	10032932	539878	18	9
+Family Mart	Caltex Sg Dua North Bound, PMT 10359, KM 132.5, Lebuhraya Utara, Permatang Pauh	10041280	542320	18	9
+Family Mart	Part of Lot 2219, Section 1, Jalan Raja Uda, Taman Tanjung Aman, Butterworth	10038454	543003	18	9
+Family Mart	No.1B, Ground Floor, Laman Intan, Bandar Baru Teluk Intan	10102259	402069	18	9
+Family Mart	Lot 139 Batu 2, Jalan Kuala Selangor, Klang	10127665	331489	18	9
+Family Mart	PT 7490, Section 2, Kubang Badak, Bestari Jaya	10141304	338043	18	9
+Family Mart	No. 11G, Jalan Tanjung, SD13/1, Petaling Jaya	10160535	318856	18	9
+Family Mart	Lot R5, Restoran Jejantas Sg Buloh (Arah Selatan), KM 458.3, Petaling Jaya	10158655	318867	18	9
+Family Mart	1-36A, Jalan Desa 1/3, Kepong	10161566	321156	18	9
+Family Mart	No.15-1 Jalan Elektron J U16/J, Seksyen U16, Shah Alam	10151259	316066	18	9
+Family Mart	No. 55 (Ground Floor), Jalan 3/62A, Bandar Menjalara, Batu	10163074	319514	18	9
+Family Mart	28(Ground Floor), Jalan 24/70A, Desa Sri Hartamas, Kuala Lumpur	10165072	316291	18	9
+Family Mart	G-3A One Maxim, No.1 Jalan Pelangi 2, Setapak	10168949	320512	18	9
+Family Mart	No. A1-G, Jalan Rawang, Pusat Perniagaan R.E.E.F 2	10158630	330716	18	9
+Family Mart	No 3, Jalan SU 10, Taman Selayang Utama, Batu Caves	10164355	323717	18	9
+Family Mart	No 13G (Ground Floor), Jalan Prima SG 1, Prima Sri Gombak, Batu Caves	10169979	323822	18	9
+Family Mart	20, Jalan 14/27B, Setapak	10173302	320571	18	9
+Family Mart	87 (Ground Floor), Lorong Mamanda 1, Ampang Point	10175102	315886	18	9
+Family Mart	12914, Jalan 37/56, Taman Setiawangsa, Ampang	10173755	317764	18	9
+Family Mart	Lot No. T1-03 of Level G, SkyAvenue, Genting Highlands Resort, Bentong	10179582	342406	18	9
+Family Mart	14 (G), Jalan Bestari 2/2, Taman Nusa Bestari, Iskandar Puteri	10366527	148071	18	9
+Family Mart	189, Jalan Kenanga 29/4, Indahpura, Kulai	10361898	164179	18	9
+Family Mart	95, Sutera Tanjung 8/2, Taman Sutera Utama, Skudai	10366888	151429	18	9
+Family Mart	No. 2, Jalan Mutiara 1/1, Taman Mutiara Mas, Skudai	10363183	151460	18	9
+Family Mart	No. 50-G, Jalan Emas 2, Pusat Perniagaan Kota Emas, Rimba Terjun	10339960	147993	18	9
+Family Mart	No. 27-01, Jalan Nusaria 11/1, Taman Nusantara, Iskandar Puteri	10358414	146108	18	9
+Family Mart	No 74, Jalan EkoBotanic 3/2, Taman Eko Botani, Iskandar Puteri	10362017	143928	18	9
+Family Mart	GM 679, Lot 1283, Mukim Of Pulai, Tempat Batu 8, Jalan Skudai, Johor Bahru	10367816	152357	18	9
+Family Mart	Part of PTD 107072, Jalan Seri Impian 1, Taman Impian Emas, Skudai	10368370	154568	18	9
+Family Mart	No 32G, Jalan Terminal 5, Senai	10366316	163558	18	9
+Family Mart	3, Jalan Setia tropica 1/15, Tmn Setia tropika, Tebrau	10371165	154543	18	9
+Family Mart	Gravity Green, Bandar Seri Alam, Masai Gravity Green @ Bandar Seri	10387241	149611	18	9
+Family Mart	No. 1, Jalan Pendidikan 8, Taman Universiti, Skudai	10363016	154379	18	9
+Family Mart	No.21, Jalan Serampang, Johor Bahru	10376763	148431	18	9
+Family Mart	Unit 1A & Unit 25, Ground Floor, Block F, Johor Bahru	10376844	149256	18	9
+Family Mart	No 22, Jalan Dedap 4, Taman Johor Jaya, Johor Bahru	10380447	154045	18	9
+Family Mart	No.102, Jalan Gaya 1, Taman Gaya, Ulu Tiram	10380032	156263	18	9
+Family Mart	258, Jalan Melaka Raya 3	10225340	218806	18	9
+Family Mart	19, Jalan PNBBU 1, Pusat Perniagaan Bukit Baru Utama, Bukit Piatu	10227036	221640	18	9
+Family Mart	No. 8, Jalan KLJ 8, Melaka	10223042	219920	18	9
+Family Mart	No. 5, Jalan Sejambak 14, Taman Bukit Dahlia, Pasir Gudang	10389619	147805	18	9
+Family Mart	No. 127, Melaka	10224541	219770	18	4
+Family Mart	108, Jalan Haji Manan, Kampung Masjid Lama, Kluang	10331928	203525	18	9
+Family Mart	2 Jalan Pesta 1, Pusat Perdagangan Mega, Muar	10258335	205086	18	9
+Marvel Coffee	R-01-23A Setia Triangle, Persiaran Kelicap, Bayan Lepas	10025965	530256	2	9
+Marks & Spencer	501 Orchard Rd,  01 - 01 Wheelock Place, Singapore	10383047	130469	33	9
+Courtyard By Marriott	No 6 Jalan Setia Dagang AH U13/AH, Seksyen U13, Shah Alam	10146167	311081	4	9
+Courtyard By Marriott	218D Jalan Macalister, George Town	10032126	541783	4	9
+Courtyard By Marriott	99 Irrawaddy Road, Novena, Singapore	10384320	132068	4	9
+Utropolis Marketplace	Utropolis Marketplace, Shah Alam	10156010	309115	19	9
+Marutama Ramen	LG26, Lower Ground Floor, Jalan SS16/1, Subang Jaya	10158314	308168	1	9
+Marutama Ramen	6 Eu Tong Sen St,  03-90 The Central, Singapore	10384640	128880	1	9
+Marutama Ramen	5 Stadium Walk,  01-33/34/35 Leisure Park Kallang, Singapore	10387679	130219	1	9
+Maria's Steakcafe	5A, Jalan PJS 11/7, Subang Jaya	10160262	307038	1	9
+Maria's SteakCafe	58, Jalan Maarof, Kuala Lumpur	10167229	313228	1	9
+Marta's Kitchen	22, Jalan Sri Hartamas 1, Kuala Lumpur	10165205	316408	1	9
+Max Mara	Mandarin Gallery, 333A Orchard Rd, Singapore	10383640	130231	33	9
+Maria's Signature	157 Jalan Ampang, Bandar Kuala Lumpur	10171266	315679	1	9
+JW Marriott	183 Jalan Bukit Bintang, Bandar Kuala Lumpur	10171395	314776	4	9
+JW Marriott	30 Beach Road, Access via Nicoll Highway, Singapore	10385594	129453	4	9
+Narrow Marrow	312, Lebuh Pantai, George Town	10033761	541381	2	9
+Maruki Ramen	Lot 2-23, Level 2, The LINC KL, 360, Jln Tun Razak, Bandar Kuala Lumpur	10172092	315914	1	9
+Marrybrown Bentong	Bentong Makmur	10191354	351414	3	9
+Raffles Marina	10 Tuas West Dr, Singapore	10363537	134279		9
+Merci Marcel	56 Eng Hoon St, Singapore	10383374	128434	1	9
+Merci Marcel	7-9 Club St, Singapore	10384707	128264	1	9
+Marche Movenpick	313 Orchard Rd, Singapore	10383833	130085	1	9
+Marche Movenpick	1 HarbourFront Walk,  03 - 14 VivoCity, Singapore	10382137	126445	1	9
+The Marmalade Pantry	2 Orchard Turn,  04-11 ION Orchard, Singapore	10383178	130404	1	9
+The Marmalade Pantry	100 Peck Seah St,  01-01 Oasia Hotel Downtown, Singapore	10384414	127588	2	9
+The Marmalade Pantry	8 Sinaran Dr,  01-02/04 Oasia Hotel, Singapore	10384481	132042	2	9
+Martini Bar	10 Scotts Rd, Grand Hyatt, Singapore	10383311	130640		9
+MARQUEE Singapore	10 Bayfront Ave, B1-67 The Shoppes, Marina Bay Sands, Singapore	10385916	128368		9
+Balestier Market	411 Balestier Rd, Singapore	10384904	132575		9
+Marmaris Restaurant	111 Dunlop St, Singapore	10385289	130555	1	9
+The Marion Hotel	L.Table, Taman Pelangi, 64 Jalan Serampang, Johor Bahru	10377003	148412	4	9
+Maria Hospital	Wisma Maria, Jalan Ngee Heng, Johor Bahru	10375965	146596	5	9
+The Food Market	Century Square, 2 Tampines Central 5, Singapore	10394389	135266	1	9
+Marvelux Hotel	No. 6, Jalan KLJ 1, Taman Kota Laksamana Jaya, Bandar Melaka	10223341	219754	4	9
+Marrybrown Bahau	Jalan Kiara 2, Bahau	10239545	281066	3	9
+Marrybrown Beaufort	Beaufort	11573535	534417	3	4
+Bataras Marketplace	1, Jalan Pantai, Kota Kinabalu	11607591	598344	17	9
+The Marina Cafe	Near, Jalan Pantai UMS, Kota Kinabalu	11611307	603972	2	9
+TF Value-Mart	146, Jln Sungai Air Putih, Balik Pulau	10021748	537027	17	9
+KK Super Mart	Ground Floor, Lot PT21074, Jalan Permai 2, Bentong	10177464	338704	18	9
+The Manhattan Fish Market	LOT 10EFH, LOWER GROUND FLOORSUBANG PARADE MY Selangor Subang Jaya	10158519	308176	1	9
+The Manhattan Fish Market	LG-047, City Mall IOI, Dengkil	10171378	296936	1	9
+The Manhattan FISH MARKET	Lot G-33B, Ground Floor, Palm Mall, Jalan Sungai Ujong, Seremban	10192238	271912	1	9
+Mardhiyyah Hotel & Suites	No 5, Persiaran Perbandaran, Shah Alam	10152273	307368	4	9
+MARCO Creative Cuisine	Lot G146, Ground Floor (Old Wing), 1Utama Shopping Centre, 47800 PJ, Petaling Jaya	10161640	314903	1	9
+Putrajaya Marriott Hotel	Ioi Resort City, Seri Kembangan	10170679	296987	4	9
+88 Pets Mart	20, Jalan PJU 1/3d, Petaling Jaya	10159946	311940	33	9
+Marrybrown Q Avenue	Kompleks Permaisuri Q, Jalan Sri Permaisuri, Kuala Lumpur	10171170	310026	3	9
+St Mary's Cathedral	Jln Raja, Bandar Kuala Lumpur	10169337	315027	9	9
+Yamaguchi Fish Market	14 Jalan Kampung Pandan, Bandar Kuala Lumpur	10172404	313833	1	9
+Penang Marriott Hotel	53 Persiaran Gurney, George Town	10031750	543166	4	9
+Marina Oriental Hotel	4907, Jalan Kampung Benggali, Butterworth	10037193	540960	4	9
+Maria's Steak Cafe	60, Persiaran Greentown 1, Ipoh	10109576	459874	1	9
+蒸时代 Marina Seafood	1 Jalan Yap Kwan Seng, Bandar Kuala Lumpur	10171120	316065	1	9
+Aston Martin Singapore	45 Leng Kee Rd, Singapore	10380929	129100	33	9
+Paragon Market Place	135, Jalan Tampoi, Johor Bahru	10374306	151532	19	9
+Greenwood Fish Market	31 Ocean Way,  01 - 04 / 05, Singapore	10384193	124775	1	9
+Fish Mart Sakuraya	154 W Coast Rd, B1-50 West Coast Plaza, Singapore	10376545	130356	1	9
+Fish Mart Sakuraya	370 Alexandra Rd,  B1-14 / 15, Singapore	10380522	128896	1	9
+Fish Mart Sakuraya	Parkway Parade, 80 Marine Parade Rd, Singapore	10390571	130122	1	9
+Fish Mart Sakuraya	33 Sengkang W Ave,  02-01 The Seletar Mall, Singapore	10387625	139115	1	9
+Kuriya Japanese Market	83 Punggol Central,  B1-20 Waterway Point, Singapore	10390285	140677	33	9
+Ice Cube Marketing Pte Ltd	15 Jalan Kilang Barat, Singapore	10380899	128457		9
+Merci Marcel Orchard	390 Orchard Road, 01-03 Palais Renaissance, 390 Orchard Rd,  01 - 03, Singapore	10382957	130659	1	9
+Little Farms Market	2 Lor Mambong, Singapore	10379520	131085	33	9
+The Marco Polo Kitchen	35, Jalan Indah 15/2, Iskandar Puteri	10366045	148234	1	9
+Marina Bay Sands	Sands Expo and Convention Centre, 10 Bayfront Ave, Singapore	10385916	128373	4	9
+Ellenborough Market Café	20 Merchant Rd, Singapore	10384550	128875	1	9
+Asian Market Cafe	80 Bras Basah Rd, Level 2 Fairmont, Singapore	10385378	129427	1	9
+Bayside, Marina Bay	The Fullerton Waterboat House, The Fullerton Waterboat House, 3, Singapore	10385366	128507		9
+Saizeriya - Marina Square	6 Raffles Blvd,  02-207, Singapore	10385795	129127	1	9
+Marché Suntec City	3 Temasek Boulevard  01-612 to 614, Tower 3 Suntec City, Singapore	10385951	129547	1	9
+Singapore Maritime Gallery	31 Marina Coastal Dr, Level 2, Singapore	10386320	127108	21	9
+Bayu Marina Resort	1, Bayu Marina Residence Jalan Bayu Puteri 1/2, Taman Bayu Puteri, Johor Bahru	10378858	150155	4	9
+Marsiling Community Club	100 Admiralty Rd, Singapore	10377370	144094		9
+McDonald's Marine Cove	1000 ECP,  01-05 Marine Cove, Singapore	10391288	130173	3	9
+Marsiling Primary School	31 Woodlands Centre Rd, Singapore	10377364	143375	10	9
+Maverick Martial Arts	322 Joo Chiat Rd, Singapore	10390237	130934		9
+Marie's Lapis Cafe	537 Bedok North Street 3,  01-575 Kaki Bukit Mall, Singapore	10392442	133190	1	9
+Courtyard by Marriott Melaka	Lorong Haji Bachee, Melaka	10225441	220293	4	9
+The Old Mark Cafe	39, Jln KSB 11, Melaka	10223552	219524	2	9
+Marina Country Club	11 Northshore Dr, Singapore	10389925	141574		9
+Margaret. T Melaka	Taman Syahbandar, City Melaka MY, 16, Jln KSB 12	10223614	219325	1	9
+Marco Polo Guesthouse	236, Jln Padungan, Kuching	11035808	155369	4	9
+AM Family Mart Sdn Bhd	25-29, G/F, Bintulu	11303976	317255	18	4
+Gayana Marine Resort	Malohom Bay, Kota Kinabalu	11604829	601334	4	9
+Mariner Hotel Labuan	Labuan	11524639	527795	4	4
+Marco Polo Hotel	Jln Klinik, Tawau	11788752	424585	4	9
+Casa del Mar Langkawi	Jalan Pantai Chenang, Langkawi	9972266	629661	4	9
+Bali Hai Seafood Market	90A, 90 B, 90C & 90 D, 90, Persiaran Gurney, George Town	10031541	543389	1	9
+Lorong Kulit Flea Market	625 Jalan Dato Keramat Georgetown, 691, Lorong Kulit, George Town	10031334	541218	33	9
+Ramada by Wyndham Langkawi Marina	Jalan Dato' Syed Omar, 07000, Langkawi, Kedah Kuah	9985166	630301	4	9
+Family Mart Seksyen 7	Seksyen 7, Shah Alam	10148936	306781	1	9
+Citarasa Seafood Market Steamboat	NSK Trade City, Basement 1, Pusat perdagangan kuchai , No.2 , Jalan, Petaling	10169022	308395	1	9
+Sekolah Menengah Stella Maris	D/A Anthony's Church Jalan Robertson, Kuala Lumpur, Bandar Kuala Lumpur	10170332	314346	10	9
+Aston Martin Kuala Lumpur	11, Jalan Pinang, Bandar Kuala Lumpur	10171100	315431	33	9
+星空码头豚骨火锅 Marina Hotpot Menjalara	59 Jalan 3/62A, Batu	10163087	319543	1	9
+Spirit Media and Paper Marketing	Greentown Square, A-G-3A & A-G-5, Jln Dato Seri Ahmad Said, Ipoh	10109330	460079	33	9
+AC Hotel by Marriott Ipoh	88, Jalan Sultan Abdul Jalil, Ipoh	10108846	459755	4	9
+Greenwood Fish Market & Bistro	34 Greenwood Ave, Singapore	10380640	133176	1	9
+Church of The Immaculate Heart of Mary	24 Highland Rd, Singapore	10387759	135642	9	9
+Virgin Active Marina One	7 Straits View,  02-01 Marina One East Tower, Singapore	10385286	127811	24	9
+Cold Storage Marina One	5 Straits View,  B2-15/16 The Heart, West Tower, 5 Straits View, Singapore	10385247	127726	17	9
+Marina Bay Link Mall	8A Marina Blvd, Singapore	10385383	128078	19	9
+Marina Bay Financial Centre	10 Marina Boulevard, Singapore	10385420	128004		9
+Parkroyal Collection Marina Bay	6 Raffles Blvd, Singapore	10385716	129187	4	9
+Conrad Singapore Marina Bay	2 Temasek Blvd, Singapore	10385892	129353	4	9
+Swatch Marina Bay Sands	2 Bayfront Avenue, Singapore	10385948	128348	33	9
+St. Margaret's Primary School	99 Wilkie Rd, Singapore	10384607	130402	10	9
+Giant Supermarket Woodlands Mart	768 Woodlands Ave 6,  01-34 Woodlands Mart, Singapore	10379840	144565	17	9
+Burger King Marsiling Mall	4 Woodlands Street 12,  02-01 Marsiling Mall, Singapore	10377972	143340	3	9
+Anytime Fitness Marsiling MRT	Blk 303 Woodlands S31,  01-159/161, Singapore	10377411	143116	24	9
+Fairfield by Marriott Kuala Besut	Kampung Raja	10256338	583201	4	4
+The Marian Boutique Lodging House	25, Wayang St, Kuching	11034783	155714	4	9
+Mulu Marriott Resort & Spa	Sungai Melinau, Mulu	11479966	403010	4	9
+Mari Mari Cultural Village	Road, Jalan Kionsom	11620357	597382		9
+Kudat Golf & Marina Resort	Off Jalan Urus Setia, Kudat, Sabah, Malaysia	11685699	688912	4	9
+Rebak Island Resort & Marina, Langkawi	Pulau Rebak Besar Peti Surat 125, Kuah, Pantai Cenang	9970102	629407	4	9
+The Manhattan Fish Market @ Kompleks Evo	KOMPLEKS EVO, 2, Jalan Pusat Bandar, Bandar Baru Bangi	10175478	296278	1	9
+Hotel Avenue J Central Market	13, Leboh Pasar Besar, Bandar Kuala Lumpur	10169541	314692	4	9
+Courtyard by Marriott Penang Icon City	71 Jalan Icon City, Bukit Mertajam	10043299	534208	4	9
+Church of Holy Name of Mary (2024)	Jalan Permatang Tinggi, Bukit Mertajam	10047968	529499	9	9
+Marriott Executive Apartments Kuala Lumpur	Bandar Kuala Lumpur	10171677	315264	4	4
+High Line Roof Top Market	Bentong	10179439	342414		4
+Singapore Marriott Tang Plaza Hotel	Singapore Marriott Tang Plaza Hotel, 320 Orchard Rd, Singapore	10383288	130519	4	9
+Gucci Marina Bay Sands Flagship	2 The Shoppes at Marina Bay Sands, Bayfront Avenue B1-109, Singapore	10385902	128368	33	9
+Hotel Rajawali Homes, Kota Marudu	Lot 7 to 10, Block B, Langkon Commercial Centre, Kota Marudu	11670888	653559	4	9
+One Search Pro Digital Marketing Agency Malaysia	11 Jalan Manis 4, Kuala Lumpur	10174352	308876	33	9
+St. John's - St. Margaret's Church (Anglican)	St John's - St Margaret's Church, 30 Dover Ave, Singapore	10378241	130684	9	9
+Kampung Nelayan Floating Seafood Market Restaurant	Kampung Nelayan Floating Seafood Market Restaurant, Jalan Bukit, Kota Kinabalu	11610776	594976	1	9
+Din Tai Fung @ Marina Bay Link Mall	Marina Bay Link Mall, 8A Marina Blvd, Singapore	10385388	128074	1	9
+JustCo at Marina Square, Coworking Space & Hotdesking Singapore	6 Raffles Boulevard, Singapore	10385766	129110	33	9
+Maryam Restaurant Arabic Food مطعم مريم للمأكولات العربية	14 Jalan Aman, Bandar Kuala Lumpur	10175002	315828	1	9
+Marrybrown	No 531, Jalan Besar, Kapar	10137404	313709	3	9
+Marrybrown	20, Jln Setia Gemilang BM U13/BM, Shah Alam	10146722	312797	3	9
+Marrybrown	Sunway Lagoon Theme Park, Jalan PJS 11/11, Bandar Sunway, Subang Jaya	10160630	307070	3	9
+Marrybrown	Gm Klang, Jalan Kasuarina 1	10144898	299048	3	9
+Marrybrown	Jalan Anggerik Vanilla P 31/P, Shah Alam	10153838	300437	3	9
+Marrybrown	Lot 36770, 9, 5 KM, Jalan Seremban - Kuala Pilah, Ampangan	10201556	271585	3	9
+Marrybrown	2, Jalan Tps 1/4, Semenyih	10185665	292959	3	9
+Marrybrown	1-G & 1-1, Jalan Oasis 1 Pusat Perniagaan Oasis, 70200, Rasah	10192525	271801	3	9
+Marrybrown	Kompleks Kenanga Wholesale City, Jalan Gelugor, Bandar Kuala Lumpur	10170819	313625	3	9
+Marrybrown	Mydin Hypermarket Bukit Mertajam, Mukim 06, Jalan Baru, Daerah	10042094	536645	1	9
+Marrybrown	11, Jln PPMP 3/1, Lumut	10067030	421669	3	9
+Marrybrown	244, Jalan Intan 10, Teluk Intan	10102109	401694	3	9
+Marrybrown	Persiaran Komersial 1, Komersial Water Front, Sungai Siput	10107990	483021	3	9
+Marrybrown	Lot 1520-1A Pantai Halban, Naga	10041950	624506	3	9
+Marrybrown	15 Jalan Elektron D U16/D, Shah Alam	10151189	316210	1	9
+Marrybrown	3, Jalan 2/8, Bandar Baru Selayang, Batu Caves	10165625	325591	3	9
+Marrybrown	Brem Mall, Kepong 11, GF, Jln Kepong, Batu	10166709	320464	3	9
+Marrybrown	Ipoh Town G22, Greentown Shopping Mall, Jalan Hospital, Greentown	10109509	460246	3	9
+Marrybrown	Genting Highlands Premium Outlets KM13, Genting Highlands Resort, Bentong	10178323	340351	3	9
+Marrybrown	1, Jalan Sri Ampang, Ipoh	10112753	457791	3	9
+Marrybrown	90 Laluan Klebang Restu 2 Medan Klebang Restu Perak MV, Chemor	10112143	468174	3	9
+Marrybrown	20G, Jalan Sentral Sungkai 1	10130618	400846	3	9
+Marrybrown	NO K13 LORONG BBKL, 2/1, 2, Kecau	10205928	418804	3	9
+Marrybrown	No. 83, 83-01, & 83, 02, Jalan Bestari 1/5, Johor Bahru	10365667	149417	1	9
+Marrybrown	LG - G1, Susur GP Prima, Iskandar Puteri	10358257	147803	3	9
+Marrybrown	Level 2, Plaza Angsana, Pusat Bandar Tampoi, Johor Bahru	10370804	150061	3	9
+Marrybrown	139, 141, Jalan Dedap 4, Johor Bahru	10380157	154358	1	9
+Marrybrown	TD Point Taman Daya, Block A, Taman Daya, Johor Bahru	10380623	155449	1	9
+Marrybrown	3 Jalan Plentong Baru 4, Masai	10381705	152504	1	9
+Marrybrown	Jln Sia Hai Eng, Tangkak	10254047	226757	3	9
+Marrybrown	1, Jalan Tembikai 2, Pasir Gudang	10395303	148422	3	9
+Marrybrown	2A, Jalan Kemus / Sempang Ampat, Pegoh	10220671	244401	3	9
+Marrybrown	Jalan Melang, Mukim Ampang Tinggi	10223452	273443	1	9
+Marrybrown	Jln Putera 1, Ayer Hitam	10318039	191989	3	9
+Marrybrown	GL 49, Ground Floor, Plaza Kota Tinggi,Jalan Tun Sri Lanang,Johor	10390933	173674	1	9
+Marrybrown	75, Jalan Baiduri, Chenor	10254559	376902	3	9
+Marrybrown	18, Jalan Rotan Utama, Batu Pahat	10295397	186319	3	9
+Marrybrown	39, Jalan Gambir 2, Grisek	10265287	221083	3	9
+Marrybrown	HM 13553, Station Minyak BHP, Bandar Baru Balok	10337025	393851	1	9
+Marrybrown	Kuala Dungun	10341907	475674	3	4
+Marrybrown	Jalan Nenas, Sarikei	11152290	212921	3	9
+Marrybrown	Miri Airport Main Terminal	11398349	432500	3	9
+Marrybrown	Batu 5, Jalan Apas, Tawau	11794295	425506	3	9
+Marimekko	G-80, Ground Floor, Mitsui Outlet Park KLIA Sepang, Persiaran, Selangor	10167731	278103	33	9
+Marimekko	Lot 2.01.05 Jln Bukit Bintang, Bukit Bintang, Wilayah Persekutuan, Kuala Lumpur	10170760	314397	33	9
+Marqacafe	2 Jalan Warisan Sentral 2, Dengkil	10169449	281785	2	9
+MariGin	Lot 1.02 Ground Floor, One Kl, 6, Jalan Pinang, Bandar Kuala Lumpur	10171058	315584		9
+Marella	Orchard Road, Ladies' Fashion Level 3 391A, Singapore	10383218	130482	33	9
+Family Mart	G - 270, KU/13, Kapar	10136987	313899	18	4
+Family Mart	NO. 15, Tengku Ampuan Zabedah E9/E, Seksyen 9, Shah Alam	10152277	308555	18	9
+Family Mart	G-9, Menara U, Jalan Boling Padang 13/62, Section 13, Shah Alam	10155178	307585	18	9
+Family Mart	Lot G (0), The Summit USJ, 38, Perisaran Kewajipan, Subang Jaya	10159336	306045	18	9
+Family Mart	No. M, Lot 133826, Lebuh Sanggul 1/KS7, Bandar Puteri, Klang	10146585	298852	18	9
+Family Mart	63000 Cyberjaya	10165660	292084	18	9
+Family Mart	No.17 GF, Jalan 15/1A, Seksyen 15, Bandar Baru Bangi	10176846	293349	18	9
+Family Mart	No. 18-G, Block B, Jalan PDS 1, PD Sunggala Gateway, Teluk Kemang, Si Rusa	10185706	247452	18	9
+Family Mart	No.26 (Ground floor), Jalan Tun Abdul Aziz, Kajang	10179108	299160	18	9
+Family Mart	No 16, Jalan SL 1/2, Bandar Sg Long, 43000, Kajang	10179382	304017	18	9
+Family Mart	No. 1, Jalan 2/109F, Kuala Lumpur	10168641	309891	18	9
+Family Mart	No.267, Jalan Mahkota, Ampang	10173167	312965	18	9
+Family Mart	No.2, Jalan Bunga Loceng Kuning, Sungai Besar Sentral	10098472	367318	18	9
+Family Mart	11-G (GF), Plaza KL Traders Square, Block A, Setapak	10170295	320455	18	9
+Family Mart	No.2, Jalan Pendekar 13, Taman Ungku Tun Aminah, Skudai	10365379	151394	18	9
+Family Mart	No LG-039, Lower Ground Floor, KSL CITY, 33, Jalan Seladang, Taman, Johor Bahru	10376184	148597	18	9
+Family Mart	Lot B, No.2, Jalan Beladau 31, Taman Puteri Wangsa, Ulu Tiram	10380179	159065	18	9
+Family Mart	No.14, Jalan Permas10/7, Bandar Baru Permas Jaya, Masai	10381466	149615	18	9
+Family Mart	2A, Jalan PB 1A, Bertam	10222240	225277	18	9
+Family Mart	No. 36, Jalan Mutiara Melaka 2, Taman Mutiara, Batu Berendam	10226051	223804	18	9
+Family Mart	No. 13, Jalan Rahmat 2, Bachang	10223389	224011	18	9
+Family Mart	No.2 (Tingkat Bawah), Jalan Cahaya Baru, Taman Sembrong, Yong Peng	10306912	201002	18	9
+Family Mart	Old Street Commercial Centre, No. 22 (Ground Floor), Jalan Rotan, Batu Pahat	10295431	186340	18	9
+Family Mart	PT 4617 Bawah, Jalan Pekan Gemas, Pekan Gemas	10261169	258047	18	9
+Farmer's Market	5-G-9, Persiaran Mahsuri, Bayan Lepas	10028189	532448	1	9
+Mark's Barber	72-1-72, Arena Curve, Jalan Mahsuri, Bayan Lepas	10028066	532531	33	9
+Kim's Mart	No. 7, Jalan Solaris 2, Batu	10166026	317458	17	9
+Pop Mart	2nd Floor (S333, One Utama Shopping Centre, Bandar Utama, 47800	10161644	314807	33	9
+Dr. Martens	Lot G1.119B-1, Ground Floor, Shopping Centre, 3, Jalan PJS 11/15, Subang Jaya	10160789	307271	33	9
+Marks & Spencer	G-333, 1 Utama Shopping Centre, Lebuh Bandar Utama, Petaling Jaya	10161579	315097	33	9
+Marks & Spencer	Suria Klcc, No. C28B Level Concourse, 241, Jln Ampang, Bandar Kuala Lumpur	10171203	315730	33	9
+Marks & Spencer	252 N Bridge Rd, B1-44E Raffles City Shopping Centre, Singapore	10385300	129443	33	9
+Marrybrown Arau	No 2A, Jln Arau 2 Kompleks Tok Arau jln Arau-Kodiang	10027221	642779	3	9
+iFruits Market	54, Jln USJ 9/5P, Subang Jaya	10158748	304717	33	9
+iFruits Market	12, Jalan Batu Nilam 3, Klang	10143662	300960	33	9
+Marks and Spencer	1 HarbourFront Walk,  01-46 VivoCity, Singapore	10382315	126403	33	9
+Marrakesh Restaurant	6 Jalan Raja Uda, Bandar Kuala Lumpur	10170411	316567	1	9
+Marvelot Hotel	No. 7, Jalan Hentian 3, Pusat Hentian Kajang, Jalan Reko, Selangor, Bandar Baru Bangi	10179197	295776	4	9
+Restoran Mariah	37, Jalan Medan 10, Petaling Jaya	10163519	307429	1	9
+Kimgres Marketing	"Lot 5, Jalan Kilang/jln 217", Petaling Jaya	10163525	309266		9
+Mariamman Building	No 2, Jalan Hang Kasturi, Bandar Kuala Lumpur	10169582	314349		9
+J-mart	1 Vista Exchange Grn,  B1 - 28 The Star, Singapore	10378829	130670	17	9
+Pejabat MARA	Pejabat MARA Daerah Kubang Pasu Tingkat 2,Blok A Arked MARA, Jln, Jitra	10041964	626560		9
+Ibtisam Mart	7, Jalan 2/14, Batu Caves	10165823	325670		9
+Marissa Mediclinic	NO 5,JALAN PNBB 2,PUSAT NIAGA BUKIT BARU,MUKIM, SEKSYEN IV	10227380	221817	6	9
+Margaret Market	38 Margaret Dr, Singapore	10380426	129766		9
+COMO Marketplace	17C Dempsey Road, Singapore	10381020	130582	17	9
+SingTrade Marketing	Sin Ming Autocity, 160 Sin Ming Dr, Singapore	10383849	135952	27	9
+Maison Marcel	390 Orchard Road  01-04 Palais Renaissance, Singapore	10382949	130658	33	9
+Mart Kempas	@MART KEMPAS, Jln Persiaran Tanjung, Johor Bahru	10370280	151440	33	9
+Marrybrown Kempas	N0, 51, Jalan Cengkerik 1, Johor Bahru	10370360	151236	3	9
+MARC's SALON	20 Persiaran Southkey 1, Johor Bahru	10377813	149745	33	9
+Marina Square	6 Raffles Boulevard,  03-211	10385766	129142	1	9
+Marymount Preschool	9 Lor 8 Toa Payoh, Good Shepherd Place, Singapore	10385725	134062	10	9
+Today's Market	Today's Market, Jln Suria 1, Masai	10387194	149429	19	9
+Eater's Market	695D E Coast Rd, Singapore	10392204	131183	33	9
+Woodlands Mart	768 Woodlands Ave 6, Singapore	10379807	144563	19	9
+Marsiling Mall	4 Woodlands Street 12, Singapore	10377967	143338	19	9
+Marsiling MRT	Marsiling MRT Station (NS8), 71 Woodlands Ave 3, Singapore	10377378	143262	30	9
+Maritime Museum	11B, Jalan Melaka Raya Ii, Taman Melaka Raya	10224624	219155	21	9
+Tampines Mart	Tampines Street 32, Singapore	10395988	135391	19	9
+Cafe Markisa	Kem Lambaian Danau, Chin Chin	10248330	227634	2	9
+Marianee Tomyam	5, Jln Peserai, Batu Pahat	10289575	185177	1	9
+Marrybrown Segamat	Jalan Sia Her Yam, Segamat	10282322	250466	3	9
+Marley's Cafe	Kg Wakaf Jela, Jalan Sungai Rengas, Tok Jamal	10310913	528203	2	9
+O2Marry	Pusat Penjaja AnekaRasa, Jalan Satok, Kuching	11032569	155371	1	9
+H-Mart 24	6 Jalan Main Bazar, Kuching	11034612	155931	18	9
+G-Mart	Bloc C, Lot 21-25, Kota Belud Commercial Centre, 89157	11642926	635732	17	9

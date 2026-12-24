@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_60_75 3_53_82 3_68_76 3_59_81 3_57_82 3_73_82 3_81_82 3_64_73 3_54_74 3_57_81 3_58_81 3_61_75 3_58_77 3_58_82 3_80_81 3_56_73 3_60_72 3_61_73 3_65_72 3_54_76 3_54_75 3_55_77 3_57_80 3_55_82 3_63_75 3_58_75 3_62_76 3_70_77 3_59_80 3_65_79 3_72_74 3_76_75 3_82_75 3_58_80 3_65_75 3_61_77 3_61_81 3_76_81 3_79_82 3_82_79 3_55_79 3_58_79 3_51_80 3_53_78 3_52_80 3_52_79 3_55_73 3_57_73 3_59_72 3_59_73 3_58_73 3_63_73 3_68_73 3_69_73 3_62_73 3_53_77 3_53_79 3_54_79 3_54_80 3_54_77 3_54_78 3_55_74 3_55_75 3_56_75 3_56_74 3_55_78 3_55_76 3_57_77 3_56_76 3_57_76 3_57_75 3_56_78 3_55_80 3_55_81 3_54_82 3_55_83 3_56_82 3_58_74 3_59_74 3_59_75 3_64_75 3_58_76 3_58_78 3_61_79 3_63_78 3_59_78 3_64_76 3_66_74 3_68_75 3_67_75 3_69_75 3_69_77 3_70_73 3_64_79 3_70_74 3_71_77 3_70_76 3_71_74 3_67_77 3_68_78 3_67_78 3_69_78 3_68_79 3_70_78 3_66_79 3_69_79 3_65_80 3_63_80 3_63_81 3_66_80 3_68_80 3_69_81 3_60_81 3_62_82 3_64_81 3_65_81 3_68_82 3_65_82 3_71_72 3_72_73 3_72_72 3_71_79 3_71_80 3_72_78 3_72_82 3_71_83 3_74_74 3_74_82 3_74_79 3_71_81 3_74_81 3_74_76 3_74_77 3_64_83 3_75_74 3_76_76 3_77_74 3_77_75 3_77_73 3_78_75 3_78_77 3_81_74 3_78_79 3_81_75 3_75_79 3_75_81 3_80_75 3_70_83 3_70_82 3_80_77 3_82_76 3_78_81 3_78_80 3_78_82 3_79_81 3_76_80 3_82_82 3_82_74 3_83_75 3_84_77 3_89_74 3_86_76 3_83_81 3_88_75 3_85_82 3_64_82 3_72_81 3_52_81 3_53_81 3_58_72 3_64_72 3_65_73 3_67_72 3_66_72 3_66_73 3_53_76 3_56_77 3_57_78 3_56_79 3_57_79 3_56_80 3_61_74 3_60_74 3_63_74 3_64_74 3_60_76 3_59_77 3_59_76 3_60_79 3_62_77 3_62_78 3_63_77 3_63_76 3_60_78 3_60_77 3_65_78 3_61_76 3_69_74 3_65_77 3_67_76 3_71_73 3_71_76 3_68_77 3_66_78 3_67_79 3_70_79 3_71_78 3_59_82 3_60_80 3_61_80 3_64_80 3_66_81 3_67_81 3_68_81 3_60_82 3_66_82 3_62_81 3_70_80 3_63_82 3_72_71 3_70_81 3_67_82 3_73_72 3_73_73 3_74_73 3_72_80 3_72_75 3_72_77 3_73_80 3_72_76 3_73_74 3_73_75 3_73_79 3_73_81 3_73_76 3_74_80 3_76_73 3_75_75 3_74_78 3_75_77 3_76_78 3_76_77 3_75_76 3_78_76 3_80_73 3_79_78 3_79_77 3_79_76 3_80_76 3_67_83 3_66_83 3_68_83 3_69_83 3_69_82 3_81_77 3_77_79 3_77_80 3_77_82 3_75_82 3_80_79 3_80_80 3_81_80 3_83_76 3_82_77 3_83_78 3_82_78 3_84_76 3_84_75 3_84_74 3_83_80 3_84_80 3_85_80 3_84_78 3_85_78 3_85_77 3_86_78 3_86_80 3_88_79 3_86_77 3_86_81 3_85_81 3_87_75 3_84_82 3_83_82 3_61_82 3_78_73 3_79_74 3_76_79 3_70_84 3_52_78 3_53_83 3_77_81 3_61_72 3_68_74 3_68_72 3_62_80 3_54_81 3_83_77 3_57_74 3_69_76 3_54_83 3_62_74 3_86_79 3_59_79 3_61_78 3_65_76 3_66_75 3_70_75 3_69_80 3_71_75 3_75_73 3_76_74 3_77_77 3_77_76 3_78_74 3_80_74 3_78_78 3_79_79 3_75_80 3_65_83 3_66_84 3_81_76 3_80_78 3_79_80 3_80_82 3_81_81 3_82_81 3_81_79 3_85_76 3_83_79 3_85_79 3_87_80 3_87_79 3_87_77 3_84_81 3_88_74
+Halkbank	Keykubat Blv. No: 211/A, Alanya	3202904	3654416	12	9
+Halkbank	Mehmet Hilmi Cd. 75/A-B, Bodrum	2726412	3700892	12	9
+Halkbank	Barbaros Cd. No:69A, Küçükçekmece	2877850	4099067	12	9
+Halkbank	Hastane Yolu Sokak 10, Zeytinburnu	2890839	4102980	12	9
+Halkbank	Kuşdili Cd. No: 4/A, Kadıköy	2903038	4098985	12	9
+Halkbank	Cumhuriyet Caddesi 24D, Isparta	3055227	3776674	12	9
+Halkbank	Gazi Blv. No:95, Uşak	2941886	3867107	12	9
+Halkbank	Finans Caddesi 42, Ümraniye	2910907	4100013	12	9
+Halkbank	Kavaklıdere Cd. No: 4/A, Ümraniye	2909858	4102502	12	9
+Halkbank	Cami Sokak 11, Çaykara	4024163	4074770	12	9
+Halef	Osman F. Seden Sk. No:4/A, Şişli	2899469	4104887	33	9
+Halk Kutuphanesi	Postane Sk. No:5, Menteşe	2836778	3721731	26	9
+Halı Sarayı	Boğazköy Cd. Özyurtlar N Tepe Konutları, Esenyurt	2867093	4106504	33	9
+Dondurmacı Halil	Silifke Cd, Akdeniz	3462447	3679451	33	9
+Halkbank Seferihisar	Hükümet Cd. No: 6, Seferihisar	2683854	3819574	12	9
+Tarsus Hal	Gazipaşa Blv, Tarsus	3487311	3690512	33	9
+Hale Pastaneleri	Gazeteci Hasan Tahsin Cd. 72/A, Karabağlar	2711220	3839971	33	9
+İzmirperformance Hall	Sanayi Caddesi 31, Bornova	2720116	3845129		9
+Halı Mekanı	osb Mah. Masko Mobilyacılar Sitesi 8b Blok No:26,28, D:30, Başakşehir	2879221	4106664	33	9
+Halil Lahmacun	Güneşlibahçe Sok. No:26, Kadıköy	2902456	4098962	1	9
+Halikarnas Deniz	Eski Parmakkapı Sk. No:17 Karaköy, Beyoğlu	2897783	4102576	33	9
+Flatofis Haliç	Otakçılar Cd. No:78, Eyüpsultan	2893239	4103820		9
+Halat By Divan	Kumbarahane Cd. No:5, Beyoğlu	2894866	4104124	1	9
+Halifaks Hotel	Küçük Bahçe Sk. No:25, Şişli	2898874	4105696	4	9
+Halley Otel	Cumhuriyet Cd. No:1, Merkezefendi	2908803	3778525	4	9
+Delibaşlar Halı	Alacaatlı Cd. No:14/17, Çankaya	3268595	3986958	33	9
+Halkbank Urla Şubesi	Bülent Baratalı Blv. No: 31, Urla	2676679	3832477	12	9
+Halk Egitim Merkezi	Maviler Sk. No:15, Develi	3548986	3838581	10	9
+Halkbank Çanakkale Şubesi	Kemalpaşa Cumhuriyet No:36, Çanakkale	2640325	4014989	12	9
+Halkbank Selimiye Şubesi	1.Murat Mah. Prof. Dr. Süheyl Ünver Cad. No: 5B, D:1, Edirne	2658489	4165947	12	9
+Halkbank Demre Şubesi	12/A, Gökyazı Mah. Noel Baba Cad. No:, Demre	2998568	3624234	12	9
+Konyaaltı Town Hall	Belediye Cd. No:77, Konyaaltı	3064167	3686556		9
+Fethiye Halk Sofrası	Karadeniz ekmek fuari karşısı, Adnan Menderes Blv. 5 A, Fethiye	2913202	3662569	33	9
+Halkbank Mavikent Şubesi	Atatürk Cd. Belediye Dükkanları No: 239/12 A Blok, Kumluca	3033358	3632476	12	9
+Halkbank Kırcami Şubesi	Bal İş Merkezi No: 123/A, Avni Tolunay Cd, Muratpaşa	3073343	3687118	12	9
+Algora Halal Hotel	Kulak Caddesi No:10/A, Alanya	3188757	3658229	4	9
+Balıkçı Halil Polat	Gazi Mustafa Kemal Blv. No:454 D:B, Yenişehir	3457823	3677819	1	9
+Halkbank Didim Şubesi	Atatürk Blv. No: 202A D:21, Didim	2726479	3737689	12	9
+Halkbank Söke Şubesi	Cumhuriyet Cd. No: 2, Söke	2740411	3775275	12	9
+Halkbank Çiğli Şubesi	Anadolu Cd. No:794/E, Çiğli	2706463	3849250	12	9
+SoldOut Performance Hall	Mavişehir mah. Caher dudayev blv. A apt. No:40, D:304, Karşıyaka	2707523	3847445		9
+Halkbank Torbalı Şubesi	3035. Sk. No: 1/B, Torbalı	2736382	3815175	12	4
+HALL Cafe&Bistro	Camivasat Mahallesi İnönü Caddesi, 5030 sokak No:2/12, Edremit	2702149	3959298	2	9
+Halkapınar Metro İstasyonu	1561 Sokak, Halkapınar, Konak	2716894	3843513	30	9
+Yapı Kredi Halikarnas	Kale Cd. No:18, Bodrum	2743013	3703411	12	9
+Akbank Halikarnas Şubesi	Kıbrıs Şehitleri Cd. No:224, Bodrum	2740882	3704142	12	9
+Halide Hatun İlkokulu	Halide Hatun Cd. No:2, Efeler	2783021	3785478	10	9
+Halkbank Aydın Şubesi	1602. Sk. No:55, Efeler	2784385	3785126	12	4
+Halkbank Manisa Şubesi	Gazi Osman Paşa Cd. No: 23, Şehzadeler	2743244	3861418	12	9
+Halkbank Kula Şubesi	Yunus Emre Cd. 112/A, Kula	2864458	3854374	12	9
+Milyon Performance Hall	Azerbaycan Caddesi 41, Çankaya	3282671	3992764		9
+Halkbank Bandırma Şubesi	İsmet İnönü Cd. No: 32, Bandırma	2796978	4035283	12	9
+Halkbank Kale Şubesi	İstiklal 1 Bulv No: 16, Kale	2884455	3744152	12	9
+Elegans Wedding Hall	2. Kanal Cd, Osmangazi	2904704	4020326		9
+Halkbank Marmaraereğlisi Şubesi	Atatürk Bulvarı, Palmiye Sk. No: 1, Marmaraereğlisi	2794834	4097098	12	9
+Halaman Matbaacılık ve Ambalaj	137. Sk. No:10, Esenyurt	2864627	4105745		4
+Kurtuluş Halı Saha	Kurtuluş Parkı, Çankaya	3286436	3992735		9
+Halkbank Şirinevler Şubesi	Adnan Kahveci Blv. No:208/A, Bahçelievler	2884844	4099240	12	9
+Sevil Wedding Hall	Yıldırım Beyazıt Cd. No:187, Bahçelievler	2883005	4100998		9
+Halkalı Cumhuriyet İlkokulu	5. Sk. No:4, Küçükçekmece	2878528	4105133	10	4
+Halkbank Mimaroba Şubesi	Mustafa Kemal Blv. No: 4 D:2M, Büyükçekmece	2853566	4100866	12	9
+Halamoglu Et Mangal	Halkalı Cd 80/A, Bağcılar	2882141	4104457	1	9
+Büyük Halkalı İlkokulu	Okul Sokağı No:2, Küçükçekmece	2879096	4103507	10	9
+Acıbadem Cimnastik Halkalı	Tokel Sokak, Halkalı Cd No:2B D:9001, Küçükçekmece	2880481	4102881	24	9
+Halis Dürüm Bağcılar	Osmangazi Cd. NO:32.A, Bağcılar	2885890	4103718	1	9
+Halkbank Kırklareli Şubesi	Fevzi Çakmak Blv. No:4 D:1, Kırklareli	2722385	4173352	12	9
+Halkbank Kapaklı Şubesi	Pınar Blv No: 100/A, Kapaklı	2797512	4132925	12	9
+Halkbank Hadımköy Şubesi	3095.Sok No: 15A, Esenyurt	2862172	4107026	12	9
+Halil İbrahim Baklava	Dantelacı Sk, Bakırköy	2887503	4097878	33	9
+Halkbank Gürpınar Şubesi	Gürpınar Cd. No: 24A D:1, Beylikdüzü	2860768	4099437	12	9
+Grand Haliç Hotel	Refik Saydam Cd. No:37, Beyoğlu	2897206	4102911	4	9
+The Haliç Bosphorus Cafe	Ayrancı Sk. No:9, Fatih	2896322	4101886	1	9
+Halkbank Üsküdar Şubesi	Halk Cd. No:7 No: 7, Üsküdar	2901590	4102115	12	9
+Halkbank Branch Cihangir	Sok. No: 47/A, Defterdar Yokuşu Sok, Beyoğlu	2898231	4103067	12	9
+Halkbank Esenler Şubesi	Atışalanı Cd. No:82, Esenler	2888040	4104313	12	9
+Halk Etliekmek Konya	Şerafettin Cd. 38/A, Karatay	3249679	3787304	1	9
+Halkbank Uşak Şubesi	İsmet Paşa Cd. No:62/A, Uşak	2940520	3867729	12	9
+Desen Halı Mağazası	Kerkük Cd. No : 45/A, Selçuklu	3249046	3788958	33	9
+Haller Gençlik Merkezi	Yılmaz Büyükerşen Blv Haller Gençlik Merkezi no 2, Tepebaşı	3051331	3978129	19	9
+Halkbank Sarıçam Şubesi	Dadaloğlu Blv. No:1/B D, Yüreğir	3536731	3700344	12	9
+Halkbank Avanos Şubesi	Atatürk Camii-Kebir Cad No: 23, Avanos	3484695	3871871	12	9
+Kebapçı Halil Usta	Ocukoğlu Sk. No:6, Şehitkamil	3738559	3707746	1	9
+IF Performance Hall	Tunus Cd 14/A, Çankaya	3285610	3991170		9
+Halkbank Meşrutiyet Şubesi	Meşrutiyet Cd. 34/A, Çankaya	3285952	3991857	12	9
+Halkbank Orhangazi Şubesi	Bahçe Sk. No: 17-19/A, Orhangazi	2931027	4049149	12	9
+Halil Atamavcı İlkokulu	Yeşilbelde Sk. 4 Sok, Ataşehir	2910842	4096830	10	9
+Halit Balık Restoran	Tayyar Yıldırım Cd. No: 31 D, Körfez	2961846	4078378	1	9
+Alemdağ Halukarnas Balıkçısı	111. Sk. No:3, Çekmeköy	2924027	4104719	1	4
+Halime Hatun İlkokulu	Sultangazi Cd. No: 12, Sancaktepe	2923976	4101702	10	9
+Halim Et Kahvaltı	75. Yıl Cd. No:24, Beykoz	2921261	4111408	1	9
+Halil Gülçimen Aspava	mahhalesi, 2416. Cd. No:72, Yenimahalle	3268885	3998175	1	9
+Halise Teyzenin Yeri	Demirciler Sk. No:53, Beypazarı	3191907	4016887	33	9
+Halkbank Saathane Şubesi	4, Hançerli Mah. Çiftehamam Cad. No:, İlkadım	3633227	4129605	12	9
+Halkbank Bulvar Şubesi	100. Yıl Blv. No:134, İlkadım	3632953	4128717	12	9
+Halkbank Kastamonu Şubesi	Mehmet Feyzi Efendi Sk. No: 1, Kastamonu	3377455	4137818	12	9
+Halkbank Taşköprü Şubesi	Sulukise Sk. 2/A, Taşköprü	3421441	4150940	12	9
+Halkbank Altınordu Şubesi	Atatürk Blv. 423/A, Altınordu	3791994	4097585	12	9
+Halkbank Ardeşen Şubesi	Atatürk Cd. No:146/A, Ardeşen	4099101	4119224	12	9
+Halkbank Kurtalan Şubesi	Yaşar Kemal Cd No: 13/B, Kurtalan	4170097	3792571	12	9
+Halkbank Arhavi Şubesi	İnönü Blv. No: 40A, Arhavi	4130659	4135145	12	9
+Edirne Halk Eğitimi Merkezi	Kargı Baba Tekke Sokak, Kıyık Cd. No:1, Edirne	2656057	4167683	10	9
+Halkbank Marmaris Sahil Subesi	Atatürk Cd. No:50 D:1, Marmaris	2826328	3684997	12	9
+Halkbank Sanayi Sitesi Şubesi	662. Sk. No:28/A, Muratpaşa	3069650	3690465	12	4
+Star Palace Wedding Halls	5604 NO: Habibler Pazarı ve Kapalı Spor Alanı, Kepez	3072721	3694102		9
+Bench Cafe Hali Saha	Forbes Sk. No:197, Buca	2716559	3838598	2	9
+Havran Zeytindalı Wedding Hall	Cumhuriyet Cd. No:175, Havran	2708203	3955930		9
+Konak Halk Eğitim Merkezi	Mithatpaşa Cad, Konak	2712133	3841005	10	9
+Halkbank Bodrum Çarşı Şubesi	1000. Sk. No: 1, Bodrum	2743072	3703425	12	4
+Aydın İl Halk Kütüphanesi	Efeler	2784329	3784668	26	4
+Ege Mobilya, Halı & Perde	21. Sokak 27, Efeler	2784590	3784868	33	9
+Buldan Halk Eğitim Merkezi	Cumhuriyet Mah. Celal Bayar 3. Çıkmazı No:34, Buldan	2884148	3804519	10	9
+Haldun Taner Müze Evi	Dr. Faruk Ayanoğlu Cd, Kadıköy	2904726	4097612	21	9
+Halkbank Hurriyet Tekirdag Subesi	Hürriyet Mah. Necip Fazıl Kısakürek Cad. No:1 D:1/A, Süleymanpaşa	2755580	4098352	12	9
+Esenyurt Halk Egitim Merkezi	410. Sk. No:45, Esenyurt	2868902	4102994	10	4
+Halil Ural Sut Ciftligi	Sadik Onbasi Sokak No 9, Çatalca	2855738	4118694		9
+İBB Haliç Sosyal Tesisleri	Abdülezel Paşa Cad. Kadir Has Üniversitesi Karşısı Fatih	2895705	4102817	1	9
+Özel Halıcıoğlu Tıp Merkezi	Kumbarahane Cd. No:46, Beyoğlu	2894581	4104480	5	9
+Biz Cevahir Haliç Mall	Vardar Blv. No:11 D:5, Eyüpsultan	2894514	4107600	19	9
+Kağıthane Halk Eğitim Merkezi	Abdi İpekçi Cd. No:10, Kağıthane	2899167	4108094	10	9
+Halkbank Istanbul Sariyer Branch	Sarıyer Deresi Sk. No:6	2905700	4116891	12	9
+Sait Halim Pasha Mansion	Köybaşı Cd. No:83, Sarıyer	2906973	4112055	32	9
+Halk Etliekmek Selçuklu Şubesi	Hocacihan, Mantar Sk. No:19L, Selçuklu	3245307	3788317	1	9
+Selcuklu Halk Egitim Merkezi	Eyüp Sultan Cd. 62-64, Selçuklu	3250271	3793758	10	9
+Halkbank Karatay Sanayi Şubesi	Erkan Cd. No: 26, Selçuklu	3250412	3790921	12	9
+Halil Yasin Primary School	Öğretim Sk No:2, Odunpazarı	3051087	3976008	10	9
+IF Performance Hall Eskişehir	Cassaba Modern, Tepebaşı	3049869	3978344		9
+Urfa Halil İbrahim sofrası	Vali Ali Fuat Güven Blv No:24 D:C, Odunpazarı	3050108	3976863	1	9
+Çifteler Halk Eğitim Merkezi	SAKARYA MAHALLESİ ESKİŞEHİR CADDESİ, Çifteler	3103604	3938104		9
+Kutahya Alyans Wedding Hall	Evliya Çelebi Mah. Altınbilek Cad, Villalar yolu No:5, Kütahya	2993888	3943156		9
+Orgeneral Halil Sozer Ortaokulu	Posta Kodu No:12, Çamkoru Sk, Odunpazarı	3054024	3976476	10	9
+Halkbank Ataturk Bulvari Subesi	Atatürk Cad. No: 23/A, Seyhan	3532515	3699311	12	9
+Yıldız Park Wedding Halls	Yerel Sk. No:11, Sincan	3256399	3995920		9
+Halkbank Millet Caddesi Şubesi	Millet Cd. No:30, Melikgazi	3548874	3871831	12	9
+Halkbank Mimarsinan OSB Şubesi	9. Cadde No:18 D:2, Melikgazi	3562013	3869900	12	9
+Yildirim Halk Egitim Merkezi	Prof. Tezok Cd. No:89, Yıldırım	2911019	4018702	10	9
+Mamak Halk Eğitim Merkezi	265/10. Sk. No1, Mamak	3291602	3993124	10	4
+Gebze Halk Eğitimi Merkezi	Osman Yılmaz Mahallesi Barbaros Cad. 616, 1. Sokak No:4, Gebze	2941745	4079465	10	9
+Kayseri Cıvıklısı Halilibrahim Sofrası	Şht. Burak Kurtuluş Cd. No:4 D:A, Ümraniye	2913445	4101344	1	9
+Halkbank İmes Ticari Şubesi	Yukarı Dudullu Mah. Necip Fazıl Bulv. Keyap Çarşı Sit. No:44 Daire:20, Ümraniye	2915809	4100348	12	9
+Çelik Halat Ve Tel Sanayii A.Ş	Şehitler Caddesi 2, Kartepe	3004320	4075125		9
+Halide Omer Uncuoglu Ilkokulu	Kaplan Sk. No:37, Keçiören	3287691	4000395	10	9
+Halkbank Altınözü Hatay Şubesi	Mehmet Cavit Alkan Cad No: 39, Altınözü	3624764	3611637	12	9
+Viranşehir Halk Eğitim Müdürlüğü	Bahçelievler Mah Star Caddesi Gençlik Merkezi Yanı, Viranşehir	3976714	3722567		9
+Bağlar Halk Eğitim Merkezi	Gökkuşağı Düğün Salonu, Bağcılar Karanfil 7. Cadde 1129. Sokak, Bağlar	4018141	3792109	10	9
+Akçaabat Halk Eğitim Merkezi	Korkuteli Sk. No:1, Akçaabat	3960210	4101302	10	9
+Nusaybin Halk Eğitim Merkezi	Lozan Cd. No:73, Nusaybin	4121768	3706907	10	9
+Hoca Mithat İlçe Halk Kütüphanesi	Ulvi Başman Sk. 51 A, Karşıyaka	2711603	3845615	26	9
+Halkbank İzmir 2. Bölge Koordinatörlüğü	Fevzi Paşa Blv No:15/A, Konak	2713242	3842300	12	9
+Halide Edip Adıvar Anadolu Lisesi	Selvilik Cd. No:87, Üsküdar	2902301	4102791	10	9
+Ertugrul Dilek Halisaha Spor Tesisleri	5307. Sk, Yunusemre	2737306	3861594	24	4
+Istanbul Kadiköy Halk Eğitimi Merkezi	Caferağa Mahallesi Asım Gündüz Caddesi, Bahariye Cd. No: 39, Kadıköy	2902850	4098692		9
+Bogazici Universitesi Albert Long Hall	Boğaziçi Üniversitesi Güney Kampüsü 20, Beşiktaş	2905258	4108318		9
+Halimbey Restoran -Cumhuriyet Lezzet Dünyası	1202/1. Cadde 107/a, Yenimahalle	3270055	3995761	1	9
+Adnan Ötüken İl Halk Kütüphanesi	Kumrular Cd. No:3, Çankaya	3285080	3991972	26	9
+Yenimahalle Belediyesi Halk Egitim Merkezi	411.sokak, Yenimahalle	3279404	3995826		9
+Şile İmkb Halk Eğitimi Merkezi	Üsküdar Cd. No:121, Şile	2960787	4117343	10	9
+Massage Medical Hall of Tuna Aşır	Yağcılar Cd. No:64, Akyazı	3063007	4068233		9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+Kasap Halil Usta Fırınlı Et Lokantası	22024. Sk. No:9, Şehitkamil	3734911	3708101	1	4
+Bartın Halk Eğitimi Merkezi ve ASO Müdürlüğü	Gazhane Cd. No:30 D:A, Bartın	3232911	4163824	10	9
+Akhisar Halk Eğitim Merkezi ve Akşam Sanat Okulu	91. Sokak 13, Akhisar	2784292	3892162		9
+Lüleburgaz Sokullu Mehmet Paşa İlçe Halk Kütüphanesi	Umurca Sk. No:4, Lüleburgaz	2735868	4140661	26	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Odunpazarı Halk Eğitimi Merkezi ve Akşam Sanat Okulu	Remzikorkut Sk. No:1, Odunpazarı	3051218	3976583	10	9
+Izmit Halk Egitimi Merkezi Ve Aksam Sanat Okulu	Şahabettin Bilgisu Caddesi 111, İzmit	2992577	4076207		9
+Reyhanlı Belediyesi Basın Yayın ve Halkla İlişkiler Müdürlüğü	Reyhanlı/Hatay	3656712	3626384		9
+Talas Şehit Resul Erdal Aydemir Halk Eğitim Merkezi ve Akşam Sanat Okulu	Say 2. Sk. No:12, Talas	3556034	3869210	10	9
+Halkbank	KEMERALTI MAHALLESİ 85 SOKAK NO:8/A, MUĞLA	2826981	3685814	12	9
+Halkbank	ESKİ MAHALLE ATATÜRK CAD. NO:64, ANTALYA	3014449	3629870	12	9
+Halkbank	MEYDAN MAH. AHMET ALİ AĞA BUL.NO:51 A/14, ANTALYA	3028489	3636252	12	9
+Halkbank	Şarampol Cd No: 97A, Muratpaşa	3070329	3689116	12	9
+Halkbank	Tahsin Soylu Caddesi 12, Anamur	3283287	3608086	12	9
+Halkbank	ONUR MAH. ATA CAD. NO:76, İZMİR	2705793	3839119	12	9
+Halkbank	CUMHURİYET MAHALLESİ ADNAN MENDERES BULVARI NO:19A, AYDIN	2726291	3785748	12	9
+Halkbank	KAZIMDİRİK MAHALLESİ 351. SOKAK NO:9, İZMİR	2719267	3844540	12	9
+Halkbank	PAŞA MAH. 14. (ŞEHİT TEĞMEN TAHİR ÜN) CAD. NO:40, MANİSA	2784087	3892113	12	9
+Halkbank	23 NİSAN MAH. 75.YIL BULVARI A BLOK NO:5/A, BURSA	2895065	4022165	12	9
+Halkbank	BAHÇEŞEHİR 2.KISIM MAH. SÜZER BULVARI NO:9, İSTANBUL	2868720	4106232	12	9
+Halkbank	ORUÇ REİS MH.TEKSTİLKENT CAD.Ç ARŞI BLOK 10-U Z09, İSTANBUL	2886592	4106671	12	9
+Halkbank	KAZIMİYE MAHALLESİ ALİPAŞA CADDESİ NO:2D, TEKİRDAĞ	2780736	4115841	12	9
+Halkbank	Ertuğrul Gazi Caddesi 13, Başakşehir	2880606	4109381	12	9
+Halkbank	HOYBAR MAH. ŞEYHÜLİSLAM HAYRİEFENDİ CD. NO:8 KAT:3, İSTANBUL	2897305	4101584	12	9
+Halkbank	TEŞVİKİYE MAH.HAKKI YETEN CAD. NO:23/2, İSTANBUL	2899717	4105616	12	9
+Halkbank	HACIARMAĞAN MAHALLESİ 40775. SOKAK NO 4 A, KONYA	3172430	3767817	12	9
+Halkbank	HACIKAPLANLAR MAHALLESİ İSTİKLAL CADDESİ NO:9A, DENİZLİ	2908827	3777320	12	9
+Halkbank	SANAYİ MAH. 3255 SOK. NO:7, ISPARTA	3055328	3777729	12	9
+Halkbank	ÇARŞI MAH.YEŞİLÇINAR BULVARI NO:60B, ISPARTA	3118031	3829519	12	9
+Halkbank	OSMAN KAVUNCU MAHLLESİ OSMAN KAVUNCU BLV. NO:265A, KAYSERİ	3542943	3873732	12	9
+Halkbank	Şebboy Sk. No:4, Ataşehir	2910084	4099767	12	9
+Halkbank	İSTİKLAL MAH. TEVFİK BEY CAD. NO:69-75A, BİLECİK	2998080	4014276	12	9
+Halkbank	DEMETEVLER MAHALLESİ İVEDİK CAD. NO:121G, ANKARA	3278535	3996996	12	9
+Halkbank	Akyar Caddesi 86C, Osmaniye	3625394	3707385	12	9
+Halkbank	Erdem Caddesi 33, Adıyaman	3827742	3775755	12	9
+Halkbank	KÜLTÜR MAH. TURGUT ÖZAL BULV. NO:61D, BATMAN	4113042	3789834	12	9
+San Hali	Hasanefendi-ramazan Paşa Hükümet Bulvarı, 17. Sk. No:6, Efeler	2784404	3785016	33	9
+Halkegitimi39	Avni Kemani Nedim Nalbantoğlu Sokak 3, Kırklareli	2721781	4173178	25	9
+Halk Kutuphanesi	Atatürk Cad./kütüphane Sok. No:5, Menemen	2707342	3860824	26	9
+Halk Kutuphanesi	Ahmet Yesevi Cd. No: 26, Karaman	3322652	3717189	26	9
+Halk Kutuphanesi	Çarşamba Cd. No:20 Kat:3, Terme	3697052	4121002	26	9
+Balıkçı Halil	Efeler	2783660	3783258	1	4
+Halil'in YERİ	İNİŞDİBİ CADDESİ, Marmaris	2825606	3698092	1	9
+As Halı Saha	3802. Sk. No:2, Muratpaşa	3066411	3688739		4
+Sıla Halı	Atatürk Blv. No:31, Alanya	3199812	3654358	33	9
+Halikarnas Yemekcisi	34. Cadde no28, Yenişehir	3454951	3677267	1	9
+Elegant Halı	Abdülhamit Yavuz Caddesi 17C, Gaziemir	2712768	3831996	33	9
+Kilim halı	İnönü Blv. No:406, Didim	2724472	3739440	33	9
+HalİKarnas Restaurant	Eğirdir	3086767	3788160	1	4
+Özsert Halısaha	Bodrum	2739493	3703167		4
+Kuaför Halil	Feyzullah Cd. no 8, Maltepe	2913287	4092275	33	9
+Halkbank ATM	Bosna Hersek Mah. Adese Alışveriş Merkezi Karşısı Selçuklu	3249424	3788632	13	9
+Halkbank ATM	Küçüksu Cd. No:101 D:A, Ümraniye	2910921	4103218	12	9
+Halkbank Atm	Umut Sk. No:2, Devrek	3195538	4121819	13	9
+Halkbank ATM	Mansur Bayram Cd, Düzce	3115829	4084087	12	9
+Katipoğlu Halı	No:520, Anadolu Cd, Karşıyaka	2709694	3847799	33	9
+Halim Usta	Hüseyin Çağlayan Sk. No: 14/A, Karşıyaka	2711771	3845617	1	9
+Halikarnas Mozolesi	Tepecik, 48440 Bodrum - Muğla	2742418	3703826	32	9
+Halil's Place	İnişdibi Cd. No:48, Ula	2833697	3705593	1	9
+Sekerci Hali	144. Sk. No:47, Akhisar	2784169	3892067	33	4
+Haliller Ortaokulu	Merkez Sokak No:185, Kiraz	2828939	3818460	10	9
+Özkul Halı	Plevne Cd. No:10, Demirci	2865255	3903208	33	9
+Simid-i Halka	Atatürk Blv. No:29, Nilüfer	2884225	4022749	33	9
+Halis Dürüm	Yarımburgaz Cd. No:36, Küçükçekmece	2876830	4103056	1	9
+Halkakademi Sefaköy	Halkalı Cd No:191, Küçükçekmece	2879589	4100681	10	9
+Florya Halkbankası	Bakırköy	2879447	4098284	12	4
+Halil Ticaret	İstoç İSTOÇ, 1. Yol Sk. No:37 Z Blok, İstanbul	2883105	4106670	1	9
+Halkalı Kağıt	Dereboyu Caddesi 72-1, Küçükçekmece	2880587	4104347		9
+Miray Halı	Çömlekçi Sk. no:10/A, Çorlu	2780272	4116196	33	9
+Kahvehane Halktaş	Akşemsettin Mahallesi Adnan Menderes Vatan Bulvarı No: 54 Fatih	2894057	4101734	2	9
+Halı Hotel	Sultanahmet Park Hotel, Klod Farer Caddesi 19, Fatih	2897329	4100751	4	9
+Haliç İletişim	Çeşmeli Sk. No 6, Eyüpsultan	2894567	4107690	33	9
+Halay Salons	5, Ahmet Bayman Cd. No:2, Sarıyer	2900610	4109801		9
+Hale Patisserie	Antalya Cd, Korkuteli	3020086	3706483	2	9
+Hale Patisserie	Cumhuriyet Cd, Bucak	3059414	3745665	33	9
+Inpas Halı	Gündüzler Sk. No: 8, Selçuklu	3249037	3789030	33	9
+Kavurmacı Halis	Yusufağa Sk. no :13, Karatay	3250109	3787082	1	9
+Osmanlı halısaha	Hastane Sk. No:1, Tavşanlı	2949555	3954889		9
+Beyoğlu Halimbey	1425. Cd. 14/A-B, Çankaya	3280291	3989993	1	4
+Ser Halı	Alemdağ Cd No:297 D:C, Ümraniye	2913870	4101676	33	9
+Aydin Hali	Acısu Cd. No:43/B, Ümraniye	2914848	4101157	33	9
+Dönerci Halim	Fatih Blv. No:256 34920, Sultanbeyli	2927242	4096535	1	9
+Halimbey Eryaman	1. TBMM Caddesi 16, Etimesgut	3263439	3999125	1	9
+Haldız Makina	Pirahmetler Caddesi 44, Erenler	3044672	4074197		9
+Ostim Halısaha	100. Yıl Bulvarı, 1245. Sk. No:9, Yenimahalle	3274730	3997305		9
+Halmeran Aspava	Anavatan Cd. 12/A, Keçiören	3287328	4000151	1	9
+Hal Pide	Menderes Cd. No:56, Karabük	3261480	4119595	1	9
+Düzce Halkmar	D 100 Karayolu Caddesi 150/3, Düzce	3118370	4083057	17	9
+Coffee Hall	Fırat Mah. Mahabad Bulvarı Diamond City Sitesi B2 No:69/BA, Kayapınar	4015347	3793068	2	9
+İşbilir Halı	Atatürk Bl. no:175A, Tekkeköy	3641938	4123265	33	9
+The Halcyon Coffee	Atakum Bulvarı, 5021. Sk No:28	3622978	4137263	2	9
+Halis Pastanesi	Pazarcık	3729407	3748978	33	4
+Çorbacı Halit	Şoför Ali Cd, Şehitkamil	3738342	3707827	1	9
+Haliliye Belediyesi	Necmettin Cevheri Blv, Haliliye	3879937	3718117		9
+Sindoma halısaha	Hopa	4142822	4138631		4
+Arena Halı Saha	Sağlık Cd. No :38, Burdur	3025493	3771723		9
+Sebze Ve Meyve Hali	Atatürk Caddesi 239, Buca	2723581	3835376	33	9
+Halk Egitim Merkezi	İlçe Milli Eğitim Binası, Fabrika Sk No:7/2, Kalkandere	4044053	4092836	10	9
+Halk Egitim Merkezi	Soner Sk. No:3, Giresun	3839632	4091274	10	9
+Aqua Hall Çanakkale	Sahil Yolu Cd. No:131, Çanakkale	2636546	4009704		9
+Esentepe Halı Saha	Arasta Sk. No:6, Edirne	2660000	4165667		9
+Halk Eğitimi Merkezi	Rahmi Günay Cd. No:40, Sivas	3701049	3975812	10	9
+Marmaris Halk Kütüphanesi	Kapalı pazar yeri üstü, Kemeraltı Mh. Org. Mustafa Muğlalı Cd.112 Sok, Marmaris	2826383	3685477	26	9
+Halikarnas Balık Evi	Gaffar Okkan Cd. no.13, Siirt	4193981	3793092	1	9
+The Sponge Performance Hall	Akdeniz Blv. no:158, Konyaaltı	3064331	3686525		9
+The Halcyon Rooms Suites	Köprü Sk. No:3, Fethiye	2898940	3674274	4	9
+Sine Wedding Hall	2616. Sk. No:5, Kepez	3069033	3691518		4
+AVİON Wedding Hall	1618. Sokak 9, Muratpaşa	3073989	3688111	1	9
+Örnekköy Halısaha / Antalya	Örnekköy / Lara, Muratpaşa	3080353	3684940	24	9
+Özcan halı saha	İstikamet Cd, Selçuklu	3251844	3792472	24	9
+Haliç Cafe Bar	Cavit Erdem Cd. No:19, Silifke	3392945	3637825	20	9
+Halil İbrahim Sofrası	Söke	2734187	3773917	1	4
+Halil İbrahim Sofrası	Bağlar mah, Atatürk Cd. 4/B, Bağcılar	2882675	4103114	1	9
+Halil İbrahim Sofrası	Turhan Cemal Beriker Blv. No:562, Seyhan	3524078	3699704	1	9
+Halil Ibrahim Sofrasi	surkav is merkezi Balikligöl, Eyyübiye	3878769	3714813	1	9
+Coffee Hall Manavgat	7017. Sk. no:11/A, Manavgat	3144608	3678724	2	4
+Pamira Event and Hall	110. Sk. No:7, Güzelbahçe	2690495	3837648		4
+Halis Kuyumculuk Şirinyer	Menderes Cd. No:213/A, Buca	2715367	3839168	33	9
+Kırçiçeği Event Hall	Atatürk Cd. No:227, Buca	2724425	3835352		9
+Karga Performance HaLL	Ali Stair Cd. No: 107, Foça	2683381	3874326		9
+Halkbank Basmane Şubesi	Fevzi Paşa Blv No: 131/A, Konak	2714055	3842254	12	9
+Atatürk Sports Hall	Ali Çetinkaya Blv No:75, Konak	2714750	3843362		9
+Atatürk Sports Hall	Celal Bayar Ünv. Beden Eğitimi Yüksekokulu No:19, Şehzadeler	2743875	3862245	24	9
+Ayla Kuafor Halilrıfat	Mithatpaşa Caddesi 377/b, Konak	2711273	3840790	33	9
+Saloon Halim Kinkav	286/6. Sk. 27 a, Bayraklı	2718710	3845382	33	4
+Mavitaş Halı Sahaları	Küçük Sanayi Sitesi, 5331. Sk. No:3, Yunusemre	2738043	3861897		9
+Halis Yiğit Kuaför	Zeytindalı ön bahçe vilları, Severcan Cd. 18/1, Bodrum	2741195	3704220	33	9
+Halkbank Koçarlı Şubesi	Park Cd. No: 25, Koçarlı	2770447	3776138	12	9
+Halkbank Saruhanlı Şubesi	Park Sk. No:16 D:1/A, Saruhanlı	2756740	3873534	12	9
+Halkbank Nazilli Şubesi	Altıntaş Mah. İstasyon Meydanı No: 2, Nazilli	2832716	3791481	12	9
+Florya Halı Saha	Florya Sosyal Tesisleri, Nazilli	2835920	3792215		9
+Halis Dibek Kahve	902. Sk. No:8, Konak	2713340	3842184	2	4
+Halkbank Sarıgöl Şubesi	Şehit Esin Akay Cad No:17, Sarıgöl	2869790	3823923	12	9
+10Numara Halı Saha	2.gundogan, Altıeylül	2791893	3964764	24	9
+Milyon Performance Hall	İsmet İnönü-1 Blv No:113, Tepebaşı	3050632	3978254		9
+Class Halı Saha	Şht. Hamza Çavuş Sk. No:3, Süleymanpaşa	2749197	4096413		9
+Haldun Kural Gayrimenkul	626. Sokak 26B, Nilüfer	2893023	4020916		9
+Halkbank Göztepe Şubesi	Bağdat Cad. No: 262A, Kadıköy	2906210	4097026	12	9
+Halis Yay Kuafor	Tanzimat Sk. No:9, Kadıköy	2906315	4097116	33	9
+Fatih Halı Sahası	Güçlü Caddesi 11, Osmangazi	2905839	4021704	24	9
+Allstar Hali Saha	Migros, AVM Arkası, Akdeniz Cd. No:10/1, Beylikdüzü	2865688	4100513	24	9
+Muhtar Halis Restaurant	Cumhuriyet Mahallesi Hilal Cd, Spotçular Çarşısı No:111, Büyükçekmece	2861913	4102612	1	9
+Halkbank Esenyurt Şubesi	Hürriyet Cd. No: 5/A, Esenyurt	2865073	4101614	12	9
+Golbasi Invite Hall	İstanbul Cd. No:44, Küçükçekmece	2877241	4098902		9
+Ciragan Wedding Hall	Atatürk Cd. No:7, Bahçelievler	2882617	4101389		9
+Yenibosna Wedding Hall	Bahçelievler, Zafer mah. Yıldırım Beyazıt Cad. ipek Sok. No:5/7a	2883524	4099728		9
+Pınar Wedding Hall	No: 7 Kat :1, Mimar Sinan Cd, Bahçelievler	2884285	4101445		9
+Halkalı Marmaray Istasyonu	Küçükçekmece	2876700	4101871		4
+Halis Dürüm Cennet	Yahya Kemal Beyatlı Cd, Küçükçekmece	2878004	4099182	1	9
+Halkali Polis Lojmanlari	Halkali Merkez, Küçükçekmece	2880057	4104411		9
+Ciğeristan Halkalı / İkitelli	Hürriyet Cd. No: 23A, Küçükçekmece	2880346	4104659	1	9
+Ata Halı Exclusive	Başakşehir, Masko Sanayi Sitesi Yolu Masko AVM No:5	2879117	4106668	33	9
+Istanbul Halk Ekmek	Savaklar Caddesi 3, Eyüpsultan	2893770	4103378	33	9
+Yeşilçam Vadisi Halkalı	A219, 1. İkitelli Cad, Küçükçekmece	2878874	4103595	2	9
+Fit Station Halkalı	Halkalı Merkez Mahallesi 2, Okul Sokağı 9/a-b, Küçükçekmece	2879096	4103481	24	9
+Sun Wedding Hall	1684 Sokak No38/40C, Bağcılar	2884009	4104636		9
+Zinde Halı Saha	Ulubatli Hasan Cad, Çorlu	2787541	4113928	24	9
+Atikup Wedding Hall	Salih Omurtak Cd. No:175, Çorlu	2779533	4116256		9
+Cage Performance Hall	Babaeski Yolu No:39, Kırklareli	2721700	4172174		9
+İbn Haldun Üniversitesi	Ulubatlı Hasan Cd No:2, Başakşehir	2876782	4110154	11	9
+Eva Life Halı	Milas Caddesi, Milas İş Merkezi, No: 13/A, Kat 3, Başakşehir	2881260	4106750	33	9
+Al Hallab Turkey	Kennedy Caddesi 52C, Zeytinburnu	2890625	4098330	3	9
+Haluk Ündeğer İlkokulu	Gümüşsuyu Davutpaşa Cd. No: 28, Zeytinburnu	2890930	4100693	10	9
+Zümray Wedding Hall	İmam Murat Sk. No:17, Fatih	2895059	4101112		9
+RAMS City Haliç	1. Maltepe Çıkmazı Sokak, Eyüpsultan	2892118	4103316		9
+Tarihi Haliç Fırını	Yavuz Sultan Selim Mh.haliç cad:Şair nabi sokak:no:47/a fatih istanbul	2895213	4102425	33	9
+Haliç Metro Istasyonu	Beyoğlu	2896902	4102458		4
+Tarihi Haliç İşkembecisi	Abdülezelpaşa Cd. No:117, Fatih	2895194	4102963	1	9
+Cibalikapı Balıkçısı Haliç	Kadir Has Cd. No: 5, Fatih	2895886	4102584	1	9
+Halis Bekrizade Efendi	Kürekçiler Kapısı Sk. No:2, Beyoğlu	2897442	4102243	2	9
+City Hall Hotel	Pertevpaşa Sok. No : 39, Fatih	2896971	4100633	4	9
+HalisKurtça Kültür Merkezi	Ressam Salih Erimez Cad No:46, Kadıköy	2907177	4098618		9
+Beyoglu Halk Doner	İstiklal Cd. No:10, Beyoğlu	2898302	4103590	1	9
+Haliç Congress Center	Karaağaç Cd Haliç Kongre Merkezi No:19 İdari Bina, Beyoğlu	2894003	4105025		9
+Halkbank Topçular Şubesi	Rami Kışla Cd. 77/A, Bayrampaşa	2891694	4104393	12	9
+MACFit Flatofis Haliç	Otakçılar Caddesi, Mahallesi No:78, Eyüpsultan	2893266	4103826	24	9
+Şafakspor halı saha	Defterdar mahallesi ayvansaray kavşağı uzeri 1.1 ayvansaray metrobus, Eyüpsultan	2893681	4103733		9
+Grand Haliç Restaurant	Silahtarağa Cd. No:2 D:4, Eyüpsultan	2894275	4106168	1	9
+Haliç Veteriner Petshop	Gazi Osmanpaşa Cd NO:29, Eyüpsultan	2894271	4107497	33	9
+Halkbank Şişli Şubesi	Halaskargazi Cd. No: 214, Şişli	2898760	4106033	12	9
+Halil İbrahim Dondurma	Orhan Seyfi Orhon Caddesi 40, Üsküdar	2906061	4103761	2	9
+Halkbank Sanayi Levent	Sultan Selim Cd. 31/A, Kağıthane	2900220	4109055	12	9
+Halkbank Bucak Şubesi	Süleyman Demirel Blv. No: 23/A, Bucak	3058746	3745624	12	9
+Halil Efe Çorbacısı	53. Sk. No:1, 15300, Bucak	3060168	3746254	1	4
+Halkbank Yeniköy Şubesi	Köybaşı Cd. No: 62, Sarıyer	2907075	4112410	12	9
+Akaylar Halı ve Mobilya	Büyük Kumköprü Cd. 15/A, Karatay	3250446	3786208	33	9
+Tempo Wedding Hall	Gülevler 124 Cadde, 4005. Sk. No:5, Isparta	3056764	3775961		9
+Yazır Halı Saha	selahaddini eyyübi mah.ince mehmet sokak no:2/1, Selçuklu	3247783	3796968	24	9
+İlçe Halk Kütüphanesi	Dr. Hasan Akgün Blv. No:2000, Kaynarca	3030516	4103409	26	9
+Paşa Performance Hall	Gece kulübü Paşa performance DÜLGEROGLU OTEL (paşa bar) (paşa, Uşak	2940363	3867982		9
+HALL Coffee Bozuyuk	İsmet İnönü Cd. no:21/10, Bozüyük	3003963	3990637	2	9
+Halkbank Eskişehir Şubesi	Sakarya-1 Cd. No: 44A, Tepebaşı	3051958	3977828	12	9
+Ekol Halı Saha	Ayşen Sk. No:20, Tepebaşı	3049369	3978268		9
+Kerem Wedding Hall	Hekim Sinan Bulvarı No:6, Kütahya	2995848	3943434		9
+Halkbank Sultandağı Şubesi	İstasyon Cd. No: 22/10, Sultandağı	3123155	3853218	12	9
+Goksu Wedding Hall	Kütahya - Eskişehir Yolu	3000755	3944564		9
+Çinikent Halı Saha	Cumhuriyet Mah. Haymeana cad, Kütahya	2999969	3941029	24	9
+Yeşilay Halı Saha	Haymeana Cd. no:53, Kütahya	3001870	3940878	24	9
+Zafertepe Halı Sahası	Dr. Sadık Ahmet Cd. No:15, Kütahya	3004331	3938562		9
+Adana Sebze Hali	Hal 9 B, Seyhan	3524697	3699649	17	9
+Dürümcü Halil Usta	No:12, Vatan Cd, Avanos	3484708	3871839	3	9
+Kartal Hali Saha	1. Türbe Sk. No:6, Yıldırım	2908577	4017631		9
+Wembley halı saha	Keskin Sk, Talas	3553065	3869592		9
+Bayraktar Halı Saha	BAYRAKTAR HALI SAHA, Yıldırım Beyazıt Mahallesi , Aşık Veysel, 6, Melikgazi	3553232	3871348	24	9
+Gezegen Halı Saha	Yenidoğan mah. Orkide sk. No:5, Çakır Sk. no:11, Talas	3554701	3869793		9
+Beyoğlu Halimbey İncek	4551 cadde no 6, Gölbaşı	3272213	3982140	1	9
+Sivas Malatya Halı	Incek Şht. Savcı Mehmet Selim Kiraz Blv No:94, Çankaya	3274925	3983152	33	9
+Şen Halı Saha	606. Cd. no:5, Gölbaşı	3278122	3978268		4
+Kebaphan Halil Gülçimen	Ceyhun Atuf Kansu Cd. 42/C, Çankaya	3281647	3990307	1	9
+Mydonose Event Hall	TOYOTA Plaza Toyan, Çetin Emeç Bulvarı 75, Çankaya	3282368	3989447		9
+Öveçler Halı Saha	Pakize Erdoğu Ortaokulu Yanı, Kabil Cd. 6/A, Çankaya	3282916	3989295	24	9
+Halkbank Çankaya Şubesi	Cinnah Cd. No: 102A, Çankaya	3285497	3988651	12	9
+IF Performance Hall	Ataşehir Blv. No:216	2911026	4099413		9
+Hangar Event Hall	555. Cad No:179/A, Çankaya	3286131	3983503		9
+Kebapçı Halil Kırıkkale	Alparslan Türkeş Blv No:81/C, Kırıkkale	3349366	3985283	1	9
+Wedding Halls Beyzade	Natoyolu Caddesı No:8, Mamak	3290386	3992305		9
+Serüven Wedding Hall	Altınevler Mahallesi Plevne Caddesi, Aslanağzı Sok. No:3, Mamak	3289635	3994979		9
+Hall Royal Palace	& No:149, Tandoğan Cd, Pendik	2927974	4088929		9
+SEFA Wedding Hall	Battal Gazi Cd. No:18, Darıca	2938243	4077648		9
+Yuksel Hali Yikama	Karlıktepe mahellesi İnönü cd, Mareşal Fevzi Çakmak Sk. No:10, Kartal	2918567	4090033	33	9
+Maçk Hali ve Perde	Kasım Efendi Cd. D:no 33, İnegöl	2951304	4007587	33	9
+Çayırova Halı Saha	Karacaoğlan Caddesi 32, Gebze	2937664	4081886		9
+Armağan Halı Saha	645. Sk. No:11, Gebze	2942652	4079063	24	4
+Halkbank Kozyatağı Şubesi	Gülbahar Sk. No:13/1, Kadıköy	2909961	4097338	12	9
+Nur Hali Mobilya	Bağdat Cad. No:324, Maltepe	2912926	4092791	33	9
+Halkbank Beykoz Şubesi	Kelle İbrahim Cd. No: 4, Beykoz	2909198	4113388	12	9
+Halkbank Kavacık Şubesi	Orhan Veli Kanık Cd. No:114/A, Beykoz	2909307	4109444	12	9
+Halkbank Soğanlık Şubesi	Atatürk Cd. No: 141B, Kartal	2920557	4091701	12	9
+Topçuoğlu Halı Saha	Eşref Bitlis Cd. No:21, Ümraniye	2909734	4103633		9
+Amelda Wedding Hall	Bosna Cd. No:37, Sincan	3258667	3996514		9
+Rose Wedding Hall	4016. Cad. B Blok No:2/2/13, Etimesgut	3260824	3996507		9
+Şile Halk Pazarı	Eski Ağva Yol Sok, Şile	2960904	4117035		9
+Eflatun Event Hall	TURGUT ÖZAL MAH ŞEHİT KAYMAKAM MUHAMMED FATİH SAFİTÜRK BULVARI, 2209., Yenimahalle	3269703	3999304		9
+La Mode Wedding Hall	Kent-Koop Mahallesi Batıkent Bulvarı Batıkent Meydan AVM Kat:2, Yenimahalle	3271710	3996893		9
+Aydin Wedding Hall	Cumhuriyet Cd, Nallıhan	3135944	4019007		9
+Huzur Halı Saha	Hacı Mecit Blv. No:31, Başiskele	2994780	4070918	24	9
+Bolu Halloween Coffee	Tabaklar Mahallesi Börekçiler Sokak Numara:3, Bolu	3160286	4073093	2	9
+Bolu Olimpik HalıSaha	Bolu	3157262	4071500	24	4
+Osmanlı Halk Pazarı	Atlas Sk. NO: 3, Keçiören	3286220	3999940	33	9
+Halkbank Alaca Şubesi	Denizhan Günhan Mah. Yozgat Cad. No: 11, Yozgat Cd. No:48 D:19, Alaca	3484196	4016883	12	9
+Halkbank Kandıra Şubesi	Turan Güneş Cd. 9/A, Kandıra	3015249	4107054	12	9
+Serdivan Halı Saha	Serdivan	3034955	4078463		4

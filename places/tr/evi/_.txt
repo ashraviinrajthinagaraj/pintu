@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_55_80 3_58_80 3_53_77 3_60_81 3_67_77 3_54_78 3_64_73 3_61_79 3_55_78 3_71_77 3_60_82 3_57_82 3_62_76 3_59_81 3_54_74 3_86_76 3_53_76 3_62_81 3_60_79 3_53_79 3_52_79 3_52_80 3_58_81 3_53_83 3_57_81 3_54_82 3_58_75 3_58_82 3_73_80 3_77_74 3_55_77 3_73_75 3_55_79 3_82_79 3_62_73 3_54_76 3_65_79 3_76_75 3_56_80 3_74_74 3_61_73 3_72_73 3_80_75 3_57_80 3_55_81 3_65_75 3_70_73 3_70_77 3_69_81 3_71_83 3_86_81 3_51_80 3_53_78 3_66_83 3_56_82 3_63_81 3_72_72 3_54_77 3_59_78 3_64_75 3_56_75 3_75_82 3_69_77 3_61_77 3_72_82 3_65_76 3_68_78 3_78_79 3_54_75 3_54_83 3_76_76 3_55_76 3_69_73 3_52_78 3_52_81 3_53_81 3_56_73 3_53_82 3_78_75 3_55_73 3_54_73 3_83_75 3_57_73 3_71_81 3_61_75 3_60_72 3_59_72 3_59_73 3_58_72 3_58_73 3_55_83 3_78_82 3_81_74 3_60_73 3_68_73 3_64_72 3_70_74 3_61_74 3_72_74 3_73_76 3_88_79 3_63_73 3_80_81 3_65_72 3_56_79 3_65_73 3_67_72 3_66_72 3_67_73 3_68_72 3_81_82 3_66_73 3_83_77 3_65_82 3_64_83 3_84_75 3_70_79 3_88_75 3_63_74 3_70_76 3_55_75 3_67_75 3_63_82 3_71_72 3_54_79 3_54_80 3_54_81 3_64_82 3_80_80 3_82_75 3_55_74 3_87_75 3_73_81 3_78_77 3_76_80 3_77_75 3_58_78 3_69_80 3_75_79 3_74_79 3_56_74 3_83_80 3_69_75 3_79_74 3_64_78 3_71_79 3_77_77 3_65_80 3_78_76 3_57_76 3_56_76 3_82_82 3_55_82 3_57_77 3_72_78 3_56_77 3_57_78 3_86_78 3_57_75 3_67_79 3_70_82 3_56_78 3_58_77 3_57_79 3_76_81 3_79_82 3_74_82 3_73_82 3_75_81 3_77_82 3_84_80 3_74_73 3_79_81 3_66_79 3_69_83 3_56_83 3_84_76 3_82_74 3_85_82 3_61_82 3_72_80 3_66_80 3_59_82 3_70_84 3_58_74 3_59_75 3_60_75 3_59_74 3_60_74 3_63_75 3_64_74 3_59_79 3_59_77 3_60_76 3_66_74 3_60_78 3_80_76 3_59_76 3_58_79 3_60_80 3_61_76 3_62_77 3_62_78 3_63_78 3_63_79 3_63_77 3_63_76 3_64_76 3_64_79 3_60_77 3_61_78 3_68_75 3_68_74 3_69_74 3_65_77 3_66_76 3_67_76 3_68_76 3_70_75 3_61_81 3_71_74 3_68_77 3_66_78 3_68_79 3_69_79 3_69_78 3_73_74 3_59_80 3_61_80 3_63_80 3_62_80 3_64_81 3_64_80 3_67_81 3_68_81 3_70_81 3_62_82 3_75_76 3_66_81 3_66_82 3_67_82 3_68_82 3_69_82 3_71_82 3_70_80 3_73_72 3_73_73 3_71_78 3_71_80 3_72_77 3_72_76 3_72_83 3_74_75 3_73_77 3_84_74 3_73_79 3_73_78 3_74_78 3_74_81 3_74_80 3_74_76 3_75_74 3_75_73 3_76_74 3_76_73 3_75_75 3_74_77 3_76_78 3_76_77 3_77_76 3_77_73 3_80_73 3_78_73 3_80_74 3_78_78 3_79_78 3_79_79 3_80_77 3_81_75 3_79_77 3_79_76 3_75_80 3_68_83 3_67_83 3_65_83 3_70_83 3_81_77 3_82_77 3_82_76 3_77_79 3_77_80 3_77_81 3_78_81 3_79_80 3_78_80 3_81_81 3_82_81 3_81_80 3_81_79 3_84_77 3_83_79 3_85_80 3_85_79 3_85_78 3_84_78 3_85_77 3_86_79 3_86_80 3_87_79 3_89_74 3_85_74 3_86_77 3_83_81 3_85_81 3_83_82 3_84_82 3_88_77 3_86_82
+Evidea	Değirmen Yolu Caddesi 37a, Ataşehir	2910956	4096210	33	9
+Şarap Evi	Uludağ Yolu Caddesi 11, Osmangazi	2901635	4015564	1	9
+Yörük Evi	Kayadibi Cd. No:21, Bornova	2723860	3851723	1	9
+Evimpark Bellona	Işıklı mücavir Sk No:739/1, Efeler	2780870	3784713	33	9
+Evin Doner	Gün İşhanı, Sultan Melik Cd. No:1, Erzincan	3949031	3974472	1	9
+Balkan Evi	Nilüfer	2895922	4022017	1	4
+Bag Evi	Gazi sok No:8, Mudanya	2879096	4039336	1	9
+Şemsiye Evi	Beylikdüzü, Birlik Cd. No:28 Beysan Sanayi Sitesi	2868356	4099716	2	9
+Tan Evi	Ankara Cd. Halil Lütfü Dördüncü İş Hanı No:32, Sirkeci, Fatih	2897525	4101393		9
+Çavdarhisar Evi	Taksim Cd. No:40, Çavdarhisar	2961135	3919913	4	9
+Pilates Evi	Migros Yanı, Güzelyalı Mahallesi 81054 Sokak No:3 Özşahin Apt, Atabey, Çukurova	3531524	3704057		9
+Civikli Evi	Mihrap Sk. No:8/1, Develi	3549302	3836380	1	9
+Kabak Evi	Vişne Sk. No:2, Serdivan	3036120	4076658	2	9
+Salep Evi	Bayramarımı Cd. 25/2, 19 Mayıs	3609147	4151564	2	9
+Ogretmen Evi Gelibolu	Tuğsavul Caddesi 48, Gelibolu	2667618	4040501		9
+Bursa Kebap Evi	E-5 Karayolu Tersane Kavşağı/elka Sok. Neomarin Alışveriş Merkezi No:9, Pendik	2927391	4086425	1	9
+Vama Konuk Evi	Kaleköy Köyü Yolu küme evleri no 56C, Gökçeada	2589863	4023380	4	9
+Kısmet Balık Evi	İnönü Cd. No:54/A, Çanakkale	2640924	4015238	1	9
+Sandal Balık Evi	Mithatpaşa Cd. No:182, Güzelbahçe	2686585	3837384	1	9
+Marmaris Bal Evi	Marmaris	2820443	3675863	21	4
+Salkım Sahil Evi	Hanım Pınarı mevkii no 11, Marmaris	2808956	3670796	4	9
+İşliyen Balık Evi	Atatürk Blv. No:163, Konyaaltı	3063418	3686517	1	9
+Yeşilçam Kahve Evi	Yeşilçam cafe, Serencebey Cd. 52/D, Çekmeköy	2918921	4101390	2	9
+Yeşilçam Kahve Evi	Osmangazi, Abdulkadir Aksu Blv. No:90, Şahinbey	3733256	3705900	2	9
+Olta balık evi	Adnan Menderes Cd, Anamur	3286608	3607029	1	9
+Van Kahvaltı Evi	Defterdar Yokuşu Sok. 52/A, Beyoğlu	2898241	4103050	1	9
+Mavisu Balık Evi	Gürler Cd. No: 70, Narlıdere	2699942	3840719	1	9
+Girne Balık Evi	6038. Sk, Karşıyaka	2710923	3846637	1	4
+Aliağa Balık Evi	262. Sk. No:5, Aliağa	2697096	3880092	1	4
+MUTES Yazilim Evi	2084/8. Sk. no:39/A, Bayraklı	2717909	3846489		4
+Parkozak Kahvalti EVİ	Kozak Yaylası, Bergama	2715369	3917430	1	9
+Amigo Kahvaltı Evi	Çiçekli Mahallesi Çiçekli Caddesi no:36 Çiçekliköy, Çiçekli Cd. No:36, Bornova	2728598	3849893	1	9
+İnci Çiçek Evi	Cevat Şakir Cd. No:129/A, Bodrum	2743821	3704093	33	9
+Zahmetsiz Balık Evi	Neyzen Tevfik Cd. No:146, Bodrum	2742253	3703548	1	9
+Hera Şarap Evi	202.Sokak No:10/c, Selçuk	2743241	3794212		9
+Anadolu Mantı Evi	Hazeranlar Sk. No:57/A, Amasya	3582748	4065175	3	9
+Polis Evi Aydın	Güzelhisar Mah. Albayrak Cad, Efeler	2785002	3784085		9
+Birgi Köy Evi	İmam Birgivi Sk. No:6, Ödemiş	2806745	3825706	33	9
+Dilek Çiçek Evi	Atatürk Caddesi 64, Bandırma	2797244	4035280	33	9
+Botanik Çiçek Evi	Kanal Sk. no:27/A, Susurluk	2815746	3991770	33	9
+Ceviz Bağ Evi	Sevgin Sokak No:27, Süleymanpaşa	2755636	4100019	1	9
+Trabzon Yöre Evi	Trabzon Yöre Evi, Hediye Sokak 11, Büyükçekmece	2857523	4102141	1	9
+Ekin Simit Evi	58. Bulvar Cd. No:114, Zeytinburnu	2890393	4098812	33	9
+Sürmene Balık Evi	Mütercim Asım Sok. 7/A, Fatih	2894461	4102204	1	9
+Sinop balık evi	Fermeneciler Cd. No:23/a, Beyoğlu	2897243	4102222	1	9
+Dostan Mantı Evi	Süleymaniye Cd. No:21, Fatih	2896263	4101466	2	9
+Yengeç SANAT EVİ	Kuzu Kestane Sokak 1/1A, Kadıköy	2902821	4098620	21	9
+Karaköy Çorba Evi	Mumhane Cd. No:35, Beyoğlu	2897847	4102430	1	9
+Koparan Balık Evi	Halil Rüştü İöo yan tarafı)Hükümet Konağına çok yakın, İttihat Sk., Üsküdar	2901772	4102080	1	9
+Meşepalamudu Çocuk Evi	Mecidiye Mah. Palanga Cad, Mütevelli İbrahim Sokağı No:8, Beşiktaş	2902035	4105003	10	9
+Hadika Kahvaltı Evi	Ebe Kızı Sok. No: 16/40, Şişli	2898984	4105584	1	9
+Ceyhan Kebap Evi	Natoyolu, Çengelköy Zübeyde Hanım Caddesi &, Sahra Sk. No:1, Üsküdar	2907430	4105510	1	9
+Divane Kahve Evi	Havzan Caddesi 74, Meram	3246441	3786330	2	9
+Isparta Öğretmen Evi	6 Mart Ataturk Cad No: 21 Milli Egitim Mud. Yani, Isparta	3055657	3776591	4	9
+Konya Kebap Evi	İstikamet Cd. No:3, Selçuklu	3251209	3791826	1	9
+Gonya Tandır Evi	Selçuklu Cd. No:189	3252462	3793198	1	9
+Balık Evi Batur	Taşbaşı Cd. No:4, Odunpazarı	3051805	3977278	1	9
+Eskişehir Çibörek Evi	Atatürk Blv. No:97, Odunpazarı	3051582	3976500	1	9
+Karum Tost Evi	Kadife Çiçeği Sk. 2/C, Tepebaşı	3051420	3977851	2	9
+Ogretmen Evi Tesisleri	Yurt Mh. Süleyman Demirel Blv, Çukurova	3529068	3705361	4	9
+Tekir sucuk evi	Kayseri	3550782	3853847	1	4
+Adana Polis Evi	Mahfesığmaz, Çukurova	3531501	3704406		9
+Alico Balik Evi	Bosna Hersek Cd. No:20, Çankaya	3281915	3991668	1	9
+Evimin Yönü İstikbal	1729. Sk. No:1, Yenimahalle	3273374	3994575	33	4
+Yelken Balık Evi	Ahmet Mithat Efendi Sk. No:7 D:A, Çankaya	3285431	3988407	1	9
+Yelken Balik Evi	Şahinbey	3733850	3705577	1	4
+Lazpi Pide Evi	Elgün Sk. No:8/2, Çankaya	3285300	3992452	1	9
+Adanos Konuk Evi	311. Sk. No:32, Avanos	3483855	3872141	4	4
+Hayyami Şarap Evi	Bestekar Cd No:82/B, Çankaya	3285984	3990690		9
+Evliyaoğlu kahve Evi	Çevreli Cd. 32/A, Altındağ	3287426	3996280	2	9
+Papuli Köy Evi	Küme Evleri No:232, Karamürsel	2963166	4067799	4	9
+Lakerda Balık Evi	Eğri Boyun Cd. 2/A, Beykoz	2908871	4117386	1	9
+Koylum Manti Evi	Adatepe Cd. No:21, Maltepe	2915179	4093187	1	9
+Nehir Saz Evi	Gül Caddesi 20A, Sultanbeyli	2926772	4096497	33	9
+Istanbuldere Alabalik Evi	istanbuldere cad, Sapanca	3023331	4064268	1	9
+Palmiye Kebap Evi	Zeki Uğur Cd. No:11, Sincan	3257655	3996494	1	9
+Iskilip Dolma Evi	Söğütlüevler Cd. 1/A, Çorum	3494532	4056215	1	9
+Akçakoca Balık Evi	İskele Sk. No:18, Akçakoca	3112243	4108900	1	9
+Urfam Konuk Evi	Karameydanı Camii Karşısı Beykapısı Mh, 933. Sk. No:6, Eyyübiye	3879121	3715232	4	9
+Özlem Balık Evi	Diyarbakır Elazığ Yolu	3940268	3851015	1	9
+Kervan Şarap Evi	Cemal Yılmaz mahallesi Gazi cadeesi Kervansaray Otel Altı no, 177. Sk, Sur	4023570	3790694		9
+Kure Dag Evi	Yukarı Mah, D:21, Ulus	3262399	4162009	4	9
+Mangal Evi Tirzık	Tirzik Yolu Uzeri, Ortahisar	3969571	4097046	1	9
+Dayının Balık Evi	GO İstasyonu Arkası, Karadeniz cad no: 58, Pazar	4088421	4118061	1	9
+Giresun Öğretmen Evi	Kaymak Sk. No:10, Giresun	3839085	4091785		9
+Hopa Ogretmen Evi	Cumhuriyet Meydanı, Hopa	4142069	4139379	4	9
+Kars Kaz Evi	Atatürk Cd. No:6, Kars	4309092	4061006	1	9
+İmren Helva Ve Tatlı Evi	Kemalpaşa Cd. No:65, Çeşme	2637602	3828496	33	9
+Dimitri Ada Evi & Restaurant	Bademli Köyü Yolu, Gökçeada	2590557	4022153	4	9
+Mahzen Ayvalık Şarap Evi	Cumhuriyet Cd. No:64, Ayvalık	2669382	3931994		9
+Selimiye Yarımada Tatil Evi	BURUNCUK MEVKİ NO :98, Marmaris	2809424	3670744	4	9
+3oda Kaş Konuk Evi	Çamurköy Sokak 70, Kaş	2965888	3622563	4	9
+Fethiye Kayaköy Misafir Evi	Kaya Caddesi 41, Fethiye	2909854	3658276	4	9
+Böğürtlen Pasta evi ANTALYA	Tahılpazarı mah. Adnan menderes bulv. Halil altuniş işhanı no 21:1, Muratpaşa	3070498	3689421	33	9
+Alanya Mercan Balık Evi	Kızlarpınarı Mahallesi , Spor Caddesi , Ucuz Halk Pazarı Balık hali , Alanya	3198916	3655313	1	9
+Gün ışığı kahvaltı evi	Kahramanlar Cd, Söke	2730486	3766149	1	9
+Asmalı Çardak Kahvaltı Evi	No:52 48400, Kayacık Cd, Bodrum	2729468	3709701	2	9
+Çitlembik Gözleme ve Kahvaltı Evi	Atatürk Cd. No:39, Buca	2728019	3836460	1	9
+Çarşı çay ve gözleme evi	1710. Sk. no:3/a, Karşıyaka	2711931	3845580	1	4
+Badem Kahvaltı ve Gözleme Evi	küme evler yolu no:333, Foça	2689358	3871866	1	9
+Cızz Bızz Balık Evi	Kıbrıs Şehitleri Cd. No:171/B, Konak	2714386	3844012	1	9
+Kirazlı Bahçe Kahvaltı Evi	Çamlık Cd. No:12, Bornova	2728102	3850105	1	9
+Hasköy Kahvaltı Evi - Çiçekliköy	Yaka Caddesi 60, Bornova	2731419	3850945	1	9
+Çavuşoğlu Kahvalti Gözleme EVİ	MİLAS, Muğla	2771779	3726259	1	9
+Yeni Gelin Evi BİRGİ	Şht. Gürol Madan Cd. N:86, Ödemiş	2806447	3825411	4	9
+Buldan Pide & Simit Evi	22.sokak no:33/A, Buldan	2882779	3804570	1	9
+Bade Mantı Evi Kükürtlü	Kükürtlü Mahallesi Kükürtlü Caddesi, 6. Başaran Sokak, Haşemoğlu Sit., Osmangazi	2902360	4020686	1	9
+Haldun Taner Müze Evi	Dr. Faruk Ayanoğlu Cd, Kadıköy	2904726	4097612	21	9
+Dede Türkü Evi sahne	Dede turku evi, Marmara Sahil Sokağı No:15/A, Avcılar	2871370	4097253		9
+Bursa Kebap Evi "Avcılar"	Marmara Caddesi 26, Avcılar	2872236	4098190	1	9
+Evidea Tekirdag Corlu Cadde	Şehitlik Yanı, Salih Omurtak Cd. No:6, Çorlu	2782467	4115422	33	9
+Kebapci Cavus Durum Evi	Kocabaş Sk. No:4, Şişli	2897771	4104547	1	9
+Sonbey Dürüm Kebap Evi	Atmaca Sk, Beyoğlu	2894479	4105359	1	9
+By Cunda Mezze Balık Evi	Ayazmaderesi Caddesi 17, Beşiktaş	2900675	4106116	1	9
+Konya Korku Evi Musallat	Studio Style, Cevherhan Sk. 4/D, Selçuklu	3251068	3794646		9
+Frigya Organik Köy Evi	No:246, İhsaniye	3042746	3908955	1	4
+Ayabakan Balik Pisirme Evi	2432. Cd. No:136 D:C, Çankaya	3269728	3988679	1	4
+My Corner kahve evi	otogar yanı, Ankara Konya Yolu, Cihanbeyli	3291994	3865457	2	9
+Kapadokya Ebru Sanat Evi	Süleyman Efendi Sk. No:13, Ürgüp	3490485	3863358	21	9
+Gubate Restaurant ve Kahvaltı Evi	Mehmet Akif Ersoy Cd. Aydın Sit D:22/C, Talas	3555307	3870082	1	9
+Kayseri Acuka Kahvalti Evi	Elçibey Cd. No:38, Talas	3555563	3870223	1	9
+ebruli lezzetler meze evi	Dikmen Cd 266/D, Çankaya	3283802	3987909	3	9
+Ankara Merkez Vilayetler Evi	Gençlik Cd. No:18, Çankaya	3284234	3992362	4	9
+Zeyniler Köyü Çalıkuşu Evi	Zeyniler köyü, Yıldırım	2911040	4016367	2	9
+Paça Evi Maraş Paçacısı	Poyraz Cd. No:5/B, Ümraniye	2912824	4102034	1	9
+Özel Bando Çocuk Evi	Şehit Burak Kurtuluş Caddesi 130, Ümraniye	2912684	4100114	10	9
+Ataturk Muzesi ve Okuma Evi	Etimesgut	3265239	3997588	21	4
+Köz Evi Kebap Cağ	2386. Cadde, Yenimahalle	3268879	3997831	1	9
+Eylul Kahvalti Evi and Cafe	32. Sokak No:45, Arsuz	3591860	3644269	1	9
+Karadeniz Balık Evi Diyarbakır	Bağlar	4021478	3791507	1	4
+Bedr-Et Mangal Evi	Cumhuriyet Cd, Yakakent	3552810	4163348	1	9
+SmaİL Oberj DaĞ Evİ	Ayder Yukarı Ambarlik Küme Evler 208, Çamlıhemşin	4111738	4095447	4	9
+Kültür Tost Çay Evi	Piriçelebi Çarşı, Anafartalar Cd. NO:5, Rize	4051701	4102480	2	9
+Van Sisli Ogretmen Evi	Kazım Karabekir Blv. No:46, İpekyolu	4338857	3849994	4	9
+Loresima Soguk Sandvic ve Salata Evi	Tekke Sk. 56 A, Çanakkale	2640209	4014824	2	9
+Madam Eleni Bağ Evi & Kahvaltı	Kemerbaşı Mevkii Küme Evler 10, Bozcaada	2606257	3982609	4	9
+Dadya Dostane Kultur Sanat Evi	65. sk No:9, Datça	2768636	3672319	1	4
+Dört Mevsim Evi Butik Otel	Emecik Mah. Güllük Mevki No:177 Marmaris-Datça Karayolu	2778017	3676402	4	9
+Fehu Konak Nitelikli Kahve Evi	126. Sk. No:36, Seferihisar	2678572	3819495	2	4
+Sirin Baba Kahve ve Cay Evi	1484. Sk. No:4/A, Konak	2714424	3843735	2	4
+Gelincik 75 Kahvaltı Mantı Evi	poligon sokak no 37/4 Yakaköy/, Bornova	2732274	3849419	1	9
+Hazzo Pulo Restaurant ve Şarap Evi	Galatasaray, Meşrutiyet Cd. No:31/B, Beyoğlu	2897575	4103350		9
+Analog Plak & Kahve Evi Denizli	Kınıklı Cd. No:5, 20160, Pamukkale	2909321	3774591	2	9
+Analog Plak & Kahve Evi Isparta	Adarlar Sitesi, 3102. Sk. No: 1-3 C, Isparta	3054630	3778595	2	9
+Arasta Kırım Tatar Çibörek Evi	Çürükhoca Sk No:18, Odunpazarı	3052624	3976372	1	9
+Şirin Bahçem Kahvaltı ve Gözleme Evi	2.DİNÇ ÇIKMAZI NO:4, Yıldırım	2917123	4017508	1	9
+Nami Farket Kasap ve Biftek Evi	No:, Kasım Efendi Cd. No:117, İnegöl	2951470	4007292	1	9
+Limon Buryan Kebap ve Pide Evi	Pelitli Yolu uzeri No: 165, Gebze	2943231	4085279	1	9
+Ağva Nehir Evi Butik Hotel	Yakuplu Cd. No:228, Şile	2984589	4112870	4	9
+Kaymakamlar Gezi Evi Cafe ve Restoran	Kaymakamlar Muze Evi, Hıdırlık Yokuşu No: 6/2, Safranbolu	3269421	4124405	1	9
+Ataturk Universitesi Konuk Evi 1	Atatürk Ünv. No:38, Yakutiye	4125396	3990383	4	9
+Ardahan Dursun Akcam Kultur Evi	Koca Mustafa Paşa Caddesi 20, Ardahan	4270247	4111090	10	9
+ALTI USTU Burger Şehrin Burger Evi	1. Bahçe Sokak 2, Çanakkale	2641017	4015614	3	9
+Bizim Ora Kahvaltı Evi, Cafe ve Restaurant	Yeniköy Küme Evleri No:393, Bodrum	2767792	3708342	1	9
+Yıldız Kır Düğün Bahçesi ve Davet Evi	Yılmazköy Mahallesi Yılmaz Köy Yolu Üzere, No:370, Efeler	2788642	3784628		9
+Özel Dilek Ağacı Gündüz Bakım Evi	429/1. Sk. no:57, Merkezefendi	2905572	3777521	10	4
+Yeşilçam Kahve Evi Atatürk mah. İbrahimli	Adnan İnanıcı Cd. no:46/a, Şehitkamil	3732910	3708009	2	9
+Özel Güre Huzur Evi ve Yaşlı Bakım Merkezi	ÇAMLIBEL MAHALLESİ ZÜBEYDE HANIM CADDESİ NO : 3 GÜRE, Edremit	2686991	3958684	28	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Türkev - Dede Efendi Evi - Türkiye Tarihi Evleri Koruma Derneği	Ahırkapı Caddesi 17, Fatih	2897972	4100319	21	9
+Hoşgeldiniz Kebap evi kilo ile Kahvaltı & Meze Döner Kafe	Şevket Tokuş Cd. No:22, Alanya	3200286	3654732	1	9
+Eskişehir Büyükşehir Belediyesi Bilim Deney Merkezi ve Sabancı Uzay Evi	Ulusal Egemenlik Blv. No:209, Tepebaşı	3047357	3976541	21	9
+Ionia Guest House / İonia Konuk Evi ( Saman Ev / Saman Otel )	Hıdırbeyli Mahallesi, Ilıca Caddesi 18, Germencik	2759095	3789121	4	9
+Evidea	Çanakkale Yolu Cd. No: 105, Edremit	2698382	3959772	33	9
+Evidea	2148/9 Sok No:4, Bayraklı	2717957	3848075	33	9
+Evidea	Yan Yol No:42 E-5, Avcılar	2871449	4099081	33	9
+Evidea	Fatih Sk. No:1, Kadıköy	2903177	4099897	33	9
+Evidea	Şht. Ömer Faydalı Cd. No:233, Yalova	2925420	4065335	33	9
+Evidea	Atatürk Cd. No: 18, Sancaktepe	2920040	4100784	33	9
+Evidea	Ovacık Mah. Kaptan Krş, D100 üzeri no : 34, Başiskele	2997887	4075854	33	9
+Evinon	Değirmen Cd. No:6 D:1 B, Nilüfer	2892230	4017150		9
+Evinoks	Mimoza Sokak 5, Osmangazi	2905541	4027560		9
+Pasta Evi	İnönü Cd. No:23, Karamürsel	2961409	4069333	33	9
+Dondurma Evi	1421. Sk. No:25, Merkezefendi	2907887	3777304	33	4
+Evim16 Otel	Fevzi Çakmak Cd. No:25/A, Nilüfer	2884101	4023052	4	9
+Boncuk Evi	Mareşal Fevzi Çakmak Sk. No:12, Düzce	3115827	4083886	33	9
+Seslendirme Evi	Güven 1. Sokak 1A, Şişli	2899368	4106009		9
+Organizasyon Evi	Demokrasi Cd. No:59 D:1A, Beylikdüzü	2863925	4097574		9
+Evita Mangalbaşı	İskele Caddesi 55, Avcılar	2872701	4097194	1	9
+Dezenfekte Evi	230.sok no:3/A, Avcılar	2869939	4101648	6	9
+Kanat Evi	F / Blok No:3/24, Bakırköy	2888618	4099689	1	9
+Döner Evi	Ergenekon Cd. 26/A, Şişli	2898614	4105187	3	9
+Peynir Evi	Şht. Yüzbaşı Tuncer Güngör Cd. No:4, Odunpazarı	3051909	3976482		9
+Mantar Evi	Korkuteli	3025658	3703306	1	4
+Mangal Evi	Afyon Denizli Yolu, Sandıklı	3024989	3847750	3	9
+Mangal Evi	Kulaksız Sk. No 21 A, Çorum	3495904	4054953	1	9
+Karlik Evi	Karlık Sk. No :34, Nevşehir	3479957	3863124	4	9
+Ilgicicek Evi	Şht. Ünal Kalafat Cd. No:18/A, Ümraniye	2918906	4101247	33	9
+Vilayetler Evi	Haşimiye Meydani, Eyyübiye	3879155	3715144	4	9
+Kemikli Evi	Marangoz Sk, Sur	4023757	3791209	1	9
+Barbaros Köy Evi	Urla	2658029	3832378	1	4
+Doğa Bağ Evi	Kuşçular Caddesi 146, Urla	2671431	3825734	1	9
+Yoruk Aile Evi	Yağcılar, Yolu, İzmir	2670911	3824417	1	9
+Çakır Kahvaltı Evi	Yeşilyurt Köyü İç Yolu, Ayvacık	2657023	3955758	1	9
+Bursa Kebap Evi	Çanakkale	2641130	4012313	1	4
+Bursa Kebap Evi	Erasta, Edirne	2657090	4166633	1	9
+Bursa Kebap Evi	Kongre Sk, Bodrum	2735817	3705751	1	9
+Bursa Kebap Evi	Esenyurt	2868753	4100356	1	4
+Bursa Kebap Evi	Adnan Kahveci Blv. Ataköy Konakları 6. kısım no: 104, Bakırköy	2885078	4097840	1	9
+Bursa Kebap Evi	BURDA AVM, İstasyon Cd. No:39, Lüleburgaz	2734949	4138503	1	9
+Bursa Kebap Evi	Çobançeşme Koşuyolu Cd. No:3, Bakırköy	2888581	4099702	1	9
+Bursa Kebap Evi	Zeytinburnu	2891044	4099543	1	4
+Bursa Kebap Evi	Çamlık Blv. 45-A, Pamukkale	2908498	3775327	1	9
+Bursa Kebap Evi	CarrefourSA, Maltepe	2916369	4091937	1	9
+Bursa Kebap Evi	Ümraniye	2917905	4101551	1	4
+Bursa Kebap Evi	Tokat	3655300	4033029	1	4
+Bursa Kebap Evi	11 Nisan Fuar Cd. No:42, Eyyübiye	3878168	3715657	1	9
+Hektor Şarap Evi	18 Mart Sk. No:77, Çanakkale	2633375	4001407	1	9
+Esenler Bisiklet Evi	Koza Sk. No:3, Çanakkale	2641397	4016518		9
+Nisan Türkü Evi	Arıburnu Sk, Edremit	2674937	3956618		9
+Kıranlar Balık Evi	Mithatpaşa Cd. 1. Sk. No:6, Edremit	2674411	3956778	1	9
+Çanakkale Polis Evi	Kayserili Ahmet Paşa Caddesi 4, Çanakkale	2640331	4015084	22	9
+Cunda Despot Evi	Cunda Adası, Mithatpaşa mh. Mektep Sk. N:2/2, Ayvalık	2666169	3933065	4	9
+Keser Balık Evi	KESER BALIK EVİ, Eceabat	2637965	4014873	1	9
+Düzenli Börek Evi	Plaj Cd. No:17, Çanakkale	2640203	4014085	33	9
+Asil Balık Evi	Mah. Aziziye Cad. No:2 kç, Kapi No:6, Çanakkale	2640433	4014289	1	9
+Kocatepe Kahve Evi	Troypark, Troya Caddesi 2, Çanakkale	2641058	4012796	2	9
+Cunda Balık Evi	Belediye Sokak 5, Ayvalık	2665781	3933229	1	9
+Sekercigiller Konuk Evi	Alibey Cami Cd. No:9, Ayvalık	2669596	3931735	4	9
+Amaranda Ada Evi	Cumhuriyet mahallesi 20 Eylül Caddesi. Mektep Çıkmazı No:17, Bozcaada	2606844	3983430	4	9
+Ataol Şarap Evi	Çınarlı Çarşı Cd. No:17680 no 10, Bozcaada	2606993	3983526		9
+Arda Bağ Evi	Küçükdöllük köyü, Kayrak mevkii, Edirne	2665506	4175040	1	9
+Adana Dürüm Evi	Talat Paşa Cd. No:87, Edirne	2656693	4166977	1	9
+Karadeniz Balık Evi	İnönü Cad. Hüzmen Plaza Çarşısı No:36 D:2, Osmangazi	2906837	4018396	1	9
+Karadeniz Balik Evi	İnönü Cd. No:120 D:A, Küçükçekmece	2877973	4099917	1	9
+Karadeniz Balık Evi	Reyhan Cd. No:106, Küçükçekmece	2878446	4099263	1	9
+Karadeniz Balik Evi	Abdi İpekçi Cd. 50/A, Bayrampaşa	2891253	4103826	1	9
+Karadeniz Balik Evi	Meltem Sk. No:11, Sincan	3258178	3996444	1	9
+Guytu çay evi	Atatürk Cd, Datça	2768639	3672317	2	9
+Halikarnas Balık Evi	Gaffar Okkan Cd. no.13, Siirt	4193981	3793092	1	9
+Kayseri Mantı Evi	Nüzhetiye Caddesi 66C, Beşiktaş	2900091	4104940	1	9
+Masal Tatil Evi	Gemecit küme evler No:30, Marmaris	2808524	3671055	4	9
+Uzum Tatil Evi	Hanımpınarı Sk. No:14, Marmaris	2808913	3670831	4	9
+Losta Sahil Evi	Siğliman Kümeevleriri No 25/11, Marmaris	2808875	3670868	4	9
+Fethiye Meze Evi	Yerguzlar Cd. No:80/B, Fethiye	2911995	3666064	1	9
+Fethiye Polis Evi	Fethiye	2915685	3658541	4	4
+Fesleğen Gözleme Evi	Kayadibi Mahallesi Saklıkent Yolu Üzeri, Seydikemer	2940335	3649993	1	9
+Astranin Moda Evi	Kalkan mahallesi gül sokak c 25kalkan, Kaş	2941377	3626717		9
+Patara gözleme evi	Merkez sokak No 26, Kaş	2931933	3627525	1	9
+Cemal'in Çay Evi	Kısa Sk, Vakfıkebir	3927687	4104729	2	9
+Dostlar Evi Pansiyon	Kemer	3047402	3641196	4	4
+Redzone Korku Evi	21. Sk. 7/401, Muratpaşa	3070265	3688732		4
+Kidsniture Parti Evi	2011. Sk. No:2, Muratpaşa	3076366	3685110		4
+Yeşilçam Kahve Evi	Akdeniz, Kazım Karabekir Cd. NO:7, Erdemli	3430741	3660485	2	9
+Yeşilçam Kahve Evi	5490/2. Sk. no:38/A, Bornova	2719887	3843452	2	4
+Yeşilçam Kahve Evi	Yeşilçam Kahve Evi, Göztepe Mahallesi, Maslak Cd. No 8, Bağcılar	2883187	4105321	2	9
+Dostlar Kebap Evi	960. Sk. no:1, Alanya	3198345	3654941	1	4
+Kaptan Balık Evi	Büyük Has Bahçe Cd. Özkan Apt no:37, Alanya	3201176	3655145	1	9
+Tasucu Ataturk Evi	200 Sok, Silifke	3388404	3631852	21	9
+Volkan Balık Evi	Hal Cd. No:14, Erdemli	3431092	3660909	1	9
+Köylü Sıkma Evi	2. İstiklal Cd. Merkez Konutları No:1/A, Mezitli	3447679	3671584	1	9
+Bağ Evi Alanya	Sigorta Cd. No:171, Alanya	3208302	3653067	1	9
+Boğazdeğirmen Gözleme Evi	Demirtaş / Tırılar Köyü, Alanya	3227835	3648809	2	9
+Mersin Cem Evi	İsmet Taylan Cadde Yeni̇şehi̇r/mersi̇n	3458392	3679505	10	9
+Madendağ Müzik Evi	1207. Sk. 39/B, Yenişehir	3460660	3678259	33	4
+Hamaloğlu Kahve Evi	34301. Sk. 24 B, Mezitli	3454535	3674855	2	4
+Deniz Balık Evi	1501. Sk. No:1, Manavgat	3145103	3678024	1	4
+Deniz Balık Evi	D010 No:59, Ordu	3754280	4102161	1	4
+Zigana Balik Evi	Şht. Onur Akarsu Cd no:11/B, Narlıdere	2701312	3839449	1	9
+Eylulun Pasta Evi	Akadlar Cd. No:8/D, Gaziemir	2713496	3832386	33	9
+Palet Kahvaltı Evi	4153. Sk. No: 20, Urla	2683661	3837001	1	4
+Narlidere Polis Evi	Tuna Caddesi 80, Narlıdere	2699998	3839140	4	9
+Şahin Kebap Evi	Mithatpaşa Cd. No:176/A, Narlıdere	2700916	3839440	1	9
+Hazal Gumus Evi	Mithatpaşa Cd. no: 1092- C, Konak	2708422	3839800	33	9
+Gümüşlük Balık Evi	1135. Sk. No:1 D:1, Bodrum	2723717	3705423	1	4
+Ata Kahvaltı Evi	Kuşadası	2725987	3785439	1	4
+Masal Evi Gümüşlük	Karakaya Mevkii, Ağaçlı Sk. No:4, Bodrum	2725267	3706233	1	9
+Kozalak Kahvaltı Evi	Çiçekli Cd. No:15, Bornova	2728440	3849923	1	9
+Gündoğan Gözleme Evi	Aşık Veysel Cd, Bodrum	2734382	3712656	1	9
+Quzine Kahvaltı Evi	Aşık Veysel Cd. 17/A, Bodrum	2734094	3712659	1	9
+Solin Çiçek Evi	Akdoğan Cd. No:144B, Buca	2714705	3838415	33	9
+Sıla Türkü Evi	Adnan Kahveci Blv. No:45, Çukurova	3531982	3703457		9
+Karaburun Balık Evi	İzmir Aydın Cd. No:177/A, Torbalı	2726942	3824604	1	9
+Karacadağ Türkü Evi	4509. Sokak 35A, Torbalı	2736036	3815013		9
+Cadı'nın Evi Bostanlı	Şht. Cengiz Topel Cd. No:36 D:B, Karşıyaka	2709097	3846025	33	9
+Cızbız Balık Evi	Salah Birsel Sk, Karşıyaka	2711778	3845779	1	9
+Delice Doğa Evi	zeytinköy küme evleri no:34, İzmir	2682375	3868042	4	9
+İdaköy Çiftlik Evi	Çamlıbel Köyü Yolu, Edremit	2685933	3959582	4	9
+Kalabalık Balık Evi	Eskihisar, 1710. Sk. No:12/A, Karşıyaka	2711962	3845577	1	9
+45'lik Plak Evi	Mirkelam Hanı, Hisarönü, 914. Sk. No:12, Konak	2713374	3842236	33	9
+İdil Mantı Evi	Dr. Mustafa Enver Bey Cd. No:1/B, Konak	2713793	3843328	1	9
+Gonca Çiçek Evi	Taylı Cd. No:32, Burhaniye	2697736	3950330	33	9
+Masal Evi Anaokulu	Çan	2705668	4001785	10	4
+Masal Evi Anaokulu	Çetin Emeç Cd. 70-76, Nilüfer	2892196	4022946	10	9
+Tayfa Balık Evi	1462. Sk. No:7, Konak	2714377	3843790	1	4
+Bergama Balık Evi	Bülent Ecevit Cd. NO:76, Bergama	2717805	3911060	1	9
+Anka Çiçek Evi	Gediz Cd. No:44 B, Bornova	2720803	3846455	33	9
+Samsun Pide Evi	159. Sk. 33/A, Bornova	2721308	3846328	1	4
+Kalyan Nargile Evi	Süvari Cd. No: 50 / A, Bornova	2721334	3846185	2	9
+İnci Peynir Evi	ÇARŞI MAH. ÇARŞI SOK. NU:21/B, Bodrum	2743182	3703561		9
+Bodrum Börek Evi	Türkkuyusu Mahallesi Reşat Öncü Caddesi, 1810. Sk. No:1, Bodrum	2743279	3703937	33	9
+Kırkınca Şarap Evi	Çarşı Sokak 48, Selçuk	2743345	3794222		9
+KÖŞEM Lezzet EVİ	2014. Sokak 10, Efeler	2784326	3784452	3	9
+Meydan Çay Evi	Osmanlı Cd. No:122, Kütahya	2998064	3942370	2	9
+Meydan Çay Evi	Ceviz Sk, Bafra	3590794	4156051	2	9
+Baraka Balık Evi	156. Sk, Akhisar	2783448	3891880	1	4
+Gazi Çay Evi	Gazi mahallesi şenol caddesi, altı çay bahçesi 25/H, Yenimahalle	3281236	3994214	2	9
+Kadıoğlu Kebap Evi	871. Sk. No:89, Konak	2713309	3841985	1	4
+Güneş Evi Park	Dr. Hüseyin Avni Topaloğlu Sokak 1, Menteşe	2835396	3721716	20	9
+Ula Türk Evi	Rauf Gündüz Cd. No:4, Ula	2841847	3710300	1	9
+Kerimoğlu Türküsü Evi	Menteşe	2826379	3711814	21	4
+Torrhebia Dağ Evi	Kaymak Sokak N:61, Ödemiş	2801524	3831268	4	9
+Durak Çay Evi	164.Sokak No:3, Gediz	2939478	3898891	2	9
+Acıktım Dürüm Evi	Horhor Cd. 61/A, Fatih	2894992	4101152	3	9
+Anadolu Türkü Evi	D:3, Bakırköy	2887481	4097420		4
+Yağmur Türkü Evi	Kennedy Caddesi 11, Bakırköy	2887537	4097419		9
+Mustafakemalpasa Ogretmen Evi	Bursa Caddesi 65, Mustafakemalpaşa	2840727	4003768	2	9
+Yelkovan Ada Evi	Okullar Mahallesi Aba Sahil Mevkii No:7 Marmara Adası	2756520	4058253	4	9
+Kıpırtı Lezzet evi	Sanayi Cd no:11, Nilüfer	2879344	4017339	1	9
+Şahin Sucuk Evi	Uludağ Cd, Bursa	2901489	4017553	3	9
+Çekirge Polis Evi	Çekirge Caddesi 5, Osmangazi	2901662	4019923		9
+Bursa Hakim Evi	Çekirge Cd. No:10, Osmangazi	2904015	4019550	4	9
+Husnu Zeber Evi	Muradiye Mah, Osmangazi	2904516	4019008	21	9
+Kitap Evi Otel	5. Kavaklı Sokak 19, Osmangazi	2831050	4107826	4	9
+Gümüş ve Taş Evi	Osmangazi Cumhuriyet Caddesi Köken İşhanı 133 B, D:1	2906174	4018592	33	9
+Bursa Kına Evi	Bursa kına evi, Albay Bekir Sami Cd. Kent İş Hanı No:8, Osmangazi	2906451	4018272		9
+Riva Pasta Evi	Gazi Cd. No:11, Osmangazi	2906920	4020491	33	9
+Nazar Tost Evi	İncirli Cd. 99/D, Yıldırım	2908026	4018357	33	9
+Sinop Mantı Evi	İhsaniye Mahallesi Ömür Sokak N:4A D:1, Nilüfer	2898191	4022152	1	9
+BT Çiçek Evi	Soğanlı mah. soğanlı bulvarı no:200L, Osmangazi	2904589	4021160	33	9
+Puppy Pet Evi	1. Yemeni Sk. No:11, Osmangazi	2904424	4025626	33	9
+Barel Bag Evi	Bilal Sk, Süleymanpaşa	2766123	4102208		9
+Ümit Çiçek Evi	Dodurga Cd. başak sitesi c blok no 70, Bolu	3161220	4074825	33	9
+Minikşirinler Çocuk Evi	No:105, Bahçelievler Cd, Merkezefendi	2903026	3777468	10	9
+Handeco dekor evi	Mimar Sinan Caddesi 18, Esenyurt	2866603	4101041	33	9
+Hatay Dürüm Evi	Seyran Sokak 1, Belen	2871735	4098378	1	9
+Konak Dürüm Evi	Gazi Mustafa Caddesi 18A, Büyükçekmece	2858787	4101861	1	9
+Paşa Dürüm Evi	Gümüşpala Mah. Kuruçeşme Cad. Gayretli Sk. No: 4 Dük: 1, Avcılar	2873317	4098076	3	9
+Saray Kina Evi	Ikitelli Cd. No:16, Küçükçekmece	2880405	4104680		9
+Sumak Mantı Evi	Röntgen Sokağı No:6/B, Bahçelievler	2886297	4100257	1	9
+Vaye Kına Evi	Hürriyet Mahallesi Atatürk Caddesi NO: 11 İç Kapı NO:31, Bağcılar	2882758	4103056		9
+Isildak Dugun Evi	Ziraat Bankası Şubesi, Bağcılar Caddesi 43A	2886253	4103337		9
+Düşün Satranç Evi	Su Deposu Altı 3. Sokak 11, Çorlu	2781696	4115897	10	9
+Doğan Çocuk Evi	899. Sk. NO:9, Bağcılar	2885451	4103649	10	4
+Tospa Oyun Evi	Sancak 2 Sokak No: 4D, Çorlu	2784220	4115361	24	9
+Kumyol Simit Evi	Kumyol Cd. No:60 C, Çorlu	2779804	4116029	33	9
+Umut Türkü Evi	Şok, İsmetpaşa Caddesi 42, Sultangazi	2889709	4110478		9
+Dessera Bağ Evi	Çifteçeşmeler no 75, Kırklareli	2723409	4178790	4	9
+Oğuzlar Bağ Evi	Hallaçlı Mahallesi Çatalca İstanbul	2809974	4132973	2	9
+Demirler Balık Evi	Güven Mahallesi Fulya Sokak No:40, Vize	2809257	4163001	1	9
+Has Simit Evi	Hürriyet Cd. No:1 D:g, Şahinbey	3738126	3706127	33	9
+Has Simit Evi	2008. Sk. No:13, Artuklu	4072292	3732361	33	4
+Has Simit Evi	Atatürk Blv. No:37, Batman	4112770	3788258	33	9
+Çayırlı Balık Evi	Dantelacı Sk, Bakırköy	2887488	4097909	1	9
+Bakırköy Balık Evi	Cami Sk. No:60, Bakırköy	2888226	4099074	1	9
+Langa Simit Evi	58. Bulvar Cd. No:11 D:2, Zeytinburnu	2890392	4099329	1	9
+Zeytinburnu İzci Evi	Davutpaşa Cd, Zeytinburnu	2890424	4102062		9
+Karanfil Çay Evi	Kazım Bayer Cd, Elazığ	3922321	3867543	2	9
+İskele Balık Evi	Beyoğlu	2897343	4102204	1	4
+Evin Unlu Mamulleri	Kadırga Limanı Cd. No:82, Fatih	2897018	4100507	33	9
+Sirkeci Saat Evi	Hamidiye Caddesi 11, Fatih	2897465	4101530	33	9
+Fulart Sanat Evi	Rüştiye Sk. No:19, Kadıköy	2903896	4098213	21	9
+Hebun ÇOrba Evİ	HEBUN ÇORBA EVİ, Kemal Atatürk Cd no:3a, İstanbul	2900436	4109465	1	9
+Kadıköy Karikatür Evi	Kurbağalıdere Caddesi 69, Kadıköy	2903794	4099453	21	9
+Ebri Sanat Evi	Kadıköy	2904287	4100415	21	4
+Safak Moda Evi	Selmani Pak Cd. 29/1, Üsküdar	2901753	4102525	33	9
+Zahide Cicek Evi	Beyazgül Sk. No:1, Üsküdar	2905282	4101233	33	9
+Fırat Dürüm Evi	Hızırbey Cd. No:219, Kadıköy	2906071	4098586	1	9
+Filiz Çocuk Evi	Koca Mansur Sk. No:22, Şişli	2898633	4106025	10	9
+Duygu Müzik Evi	Kardelen Sk. no: 15, Gaziosmanpaşa	2891518	4105867	33	9
+Ağva Masal Evi	Mahallesi, Yakuplu Cd. No:260, Şile	2984982	4112562	4	9
+Guney Durum Evi	İmam Hatip Lisesi Cd. no23/b, Gaziosmanpaşa	2891202	4108418	1	9
+Guney Durum Evi	26, Atatürk Cd, Eyüpsultan	2894663	4107550	1	9
+Okyanus Balık Evi	Eyüp Sultan Cd. No:38, Kağıthane	2896785	4107891	1	9
+LOSK Guzellik Evi	Ayla Algan Sok. No:27-29 D:2, Şişli	2898960	4105115	33	9
+Hazal Turk Evi	Park Cd, Kağıthane	2898269	4107719		9
+Ortaköy Polis Evi	Muallim Naci Cd. No:59, Beşiktaş	2902929	4104958	1	9
+Salaş Bira Evi	Trump AVM, Trump Cadde Katı, Mecidiyeköy Yolu Cd. No:12, Şişli	2899252	4106839		9
+Atolye Cocuk Evi	Sümer Korusu, Gülveren Sk. No:21, Sarıyer	2905028	4113263	10	9
+İstanbul Hakim Evi	Adnan Kahveci Caddesi 131, Sarıyer	2904884	4112997	4	9
+Sabancı Öğretmen Evi	Küçüksu Caddesi 10, Beykoz	2906570	4108042	1	9
+Akyayla Kahvalti Evi	1523. Sk. No:14, Merkezefendi	2908127	3777893	1	4
+Gözde Balık Evi	6 Mart Atatürk Cd No:2, Isparta	3055477	3776689	1	9
+Yörük Türkmen Evi	Turan Mahallesi 122. Cadde Çayyolu, No:158, Isparta	3055239	3775610	2	9
+Janjan Parti Evi	Öztekinler Sk. 62 /g, Selçuklu	3249384	3795614	2	9
+Konya Polis Evi	Yeni İstanbul Cd. No:50, Selçuklu	3251057	3793148	22	9
+Turan Çay Evi	Deresuyu Sk. No:5, Selçuklu	3245507	3788587	2	9
+Bolvadin Ogretmen Evi	İstasyon Cad Bolvadin	3104816	3870666		9
+Nuh Balık Evi	Osmangazi Mh. Coşar Sk. No:1 (T.M.O, Karşısı, Odunpazarı	3048849	3977184	1	9
+Çardak Bira Evi	Başarılı Sk. No:39, Odunpazarı	3051480	3977736		9
+Aysegul Kahvaltı Evi	Demirciler Sk. No:4 D:A, Odunpazarı	3051542	3977155	1	9
+Emirdağ Kültür Evi	Çam Sk. No:1, Emirdağ	3115393	3901973		9
+Eskişehir Polis Evi	Neoplus Outlet ve Yaşam Merkezi, Dilruba Sokak 1	3051809	3979724	22	9
+Ekler Evi Bistro	Atatürk Blv. No:79, Kütahya	2998874	3942390	33	9
+Hasanpaşa kahve evi	Beyler Sk. No:23, Odunpazarı	3052509	3976364	2	9
+Çetin Çay Evi	Güzey Sk. No:1, 14100, Bolu	3160243	4073028	2	9
+Daşmaz Çay Evi	Adnan Menderes Blv. 4 H, Kütahya	2998496	3942048	2	9
+Selçukbey Mangal Evi	Bahçelievler Mh.Özgür Sk. 109 1 Taşoluk/Merkez Bucağı, Sinanpasa	3029794	3863108	1	9
+Nehirim Yemek Evi	3204. Sk. 9/a, Çankaya	3264566	3987025	1	4
+Filika Pasta Evi	Koru Mh, Ihlamur Cd. Mesa Koru Sitesi No:7/A, Çankaya	3268082	3989070	33	9
+Bizbize balık evi"	Aliya İzzet Begoviç Bulvarı 26, Seyhan	3526197	3702103	1	9
+Koçak Sanat Evi	Rota Dershanesi Yanı, İzzetbey Mahallesi, Zambak (72436, Asya Sk., Çumra	3278350	3756850	21	9
+Papyon Kahve Evi	Eskişehir Cd. No:47, Çumra	3277203	3757471	2	9
+Cadı'nın Evi Niğde	Merkez Sokak 17, Niğde	3465258	3796182	2	9
+Cadı'nın Evi Ziyapaşa	Mithat Saraçoğlu Cd. No:10, Seyhan	3532067	3700061		9
+Nevşehir Öğretmen Evi	Mahallesi Muhtarlığı, 5. Sokak 7, Nevşehir	3475653	3867365	4	9
+Tepebağ Kebap Evi	27046. Sk. No:6 D:12, Seyhan	3532591	3698709	1	4
+Osmanlı Börek Evi	Ahi Mesut Blv 258/B, Sincan	3257898	3995197	33	9
+Avanos Öğretmen Evi	Avanos	3485437	3871988	4	4
+Paşabağı Gözleme Evi	Paşabağı Ören Yeri, Avanos	3485366	3867955	1	9

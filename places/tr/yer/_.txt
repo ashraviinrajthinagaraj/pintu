@@ -1,0 +1,401 @@
+#3_57_82 3_52_76 3_59_79 3_74_82 3_79_81 3_56_80 3_79_82 3_59_81 3_71_72 3_53_80 3_69_75 3_54_76 3_65_82 3_53_77 3_55_77 3_53_76 3_64_83 3_75_81 3_55_76 3_52_77 3_69_82 3_61_73 3_55_74 3_78_77 3_63_80 3_53_79 3_52_79 3_52_80 3_58_82 3_57_76 3_51_80 3_62_82 3_69_77 3_55_75 3_66_83 3_63_73 3_54_75 3_54_77 3_55_79 3_53_81 3_54_74 3_77_74 3_57_75 3_80_77 3_61_79 3_60_73 3_56_75 3_64_82 3_59_74 3_62_73 3_73_75 3_68_73 3_60_75 3_60_79 3_69_78 3_60_81 3_62_81 3_75_77 3_75_82 3_78_81 3_53_78 3_55_78 3_69_79 3_58_80 3_55_82 3_65_80 3_55_73 3_70_73 3_54_81 3_67_78 3_57_73 3_54_79 3_59_82 3_65_77 3_54_73 3_58_72 3_52_78 3_71_82 3_63_82 3_52_81 3_53_82 3_58_75 3_57_81 3_53_83 3_52_82 3_72_80 3_80_75 3_58_81 3_56_82 3_52_83 3_56_73 3_57_77 3_59_80 3_56_74 3_60_76 3_58_73 3_58_77 3_59_78 3_68_83 3_66_76 3_59_72 3_59_73 3_57_80 3_86_76 3_82_75 3_65_79 3_55_80 3_61_82 3_56_77 3_82_76 3_67_72 3_61_75 3_72_73 3_84_82 3_60_72 3_71_77 3_64_73 3_74_74 3_60_74 3_56_83 3_70_81 3_83_74 3_69_73 3_75_74 3_62_76 3_56_79 3_61_74 3_72_82 3_67_76 3_65_72 3_64_72 3_66_72 3_66_73 3_65_74 3_82_74 3_67_73 3_68_72 3_70_74 3_80_79 3_70_77 3_78_75 3_76_81 3_68_79 3_70_76 3_78_80 3_62_77 3_83_75 3_64_78 3_72_72 3_76_75 3_54_80 3_65_75 3_64_79 3_66_79 3_68_76 3_76_76 3_64_80 3_77_81 3_71_73 3_73_82 3_63_81 3_63_76 3_54_83 3_54_82 3_69_76 3_72_74 3_55_81 3_54_78 3_68_75 3_71_83 3_75_76 3_73_80 3_70_78 3_59_77 3_68_80 3_67_82 3_67_79 3_85_77 3_60_80 3_67_83 3_66_80 3_81_82 3_57_74 3_59_76 3_56_76 3_56_78 3_57_78 3_64_75 3_64_81 3_58_76 3_61_81 3_71_81 3_58_74 3_69_74 3_68_82 3_59_75 3_81_78 3_81_75 3_55_83 3_71_74 3_62_74 3_63_75 3_74_73 3_63_74 3_58_78 3_58_79 3_61_77 3_61_78 3_62_78 3_63_78 3_64_76 3_60_78 3_60_77 3_65_76 3_66_74 3_75_75 3_68_74 3_66_75 3_67_75 3_67_77 3_70_75 3_74_76 3_71_75 3_68_77 3_68_78 3_65_78 3_70_79 3_71_79 3_73_74 3_84_76 3_61_80 3_65_81 3_62_80 3_67_80 3_67_81 3_69_81 3_68_81 3_70_80 3_60_82 3_66_82 3_70_82 3_72_71 3_72_76 3_72_81 3_72_75 3_72_77 3_72_78 3_72_83 3_77_82 3_70_83 3_73_79 3_73_81 3_73_76 3_74_79 3_74_81 3_74_77 3_75_73 3_76_74 3_74_75 3_76_77 3_77_78 3_77_75 3_78_76 3_79_74 3_78_74 3_81_74 3_79_78 3_78_79 3_79_79 3_79_76 3_80_76 3_65_83 3_66_84 3_69_84 3_70_84 3_81_77 3_79_80 3_78_82 3_80_80 3_80_81 3_80_82 3_81_81 3_82_81 3_81_80 3_81_79 3_76_80 3_82_82 3_82_77 3_83_77 3_83_78 3_82_79 3_84_77 3_84_75 3_84_74 3_83_79 3_86_78 3_86_79 3_87_80 3_88_79 3_86_77 3_83_81 3_86_81 3_83_82 3_88_76 3_88_75 3_87_75 3_86_82 3_87_81
+Fahri'nin Yeri	Port Alaçatı Balıkçı Limanı, Çeşme	2638330	3825564	1	9
+Ergünün Yeri	Ergünün Yeri Balık Evi, Elazığ Bingöl Yolu 23. km	3945295	3859354	1	9
+Vahit'in Yeri	cumhuriyet mahallesi, Bozcaada	2600653	3981359	1	9
+Başkanın yeri	Ahmet Piriştina Caddesi 62/1, Çiğli	2695184	3849157	1	9
+Ali'nin Yeri	Batı Gazi Blv. No: 66, Efeler	2784094	3785165		9
+Hüseyinin Yeri	Vodina Cd. No:121, Fatih	2894626	4103271	1	9
+Fuatın Yeri	Edirne Merkez Öğretmenevi	2656458	4167067	1	9
+Hüsnü'nün Yeri	Plaji, Kumluk Yolu, Datça	2768624	3672547	1	9
+Kaptan'ın Yeri	Konutkent Carsısı 2 carsısı No.21, Prof. Dr. Ahmet Taner Kışlı Mah, Çankaya	3267447	3987536	1	9
+Balikcinin Yeri	Büyük Liman Cad 57/A, Amasra	3238836	4174887	1	9
+Recep'in Yeri	Cafer Sadık Abalıoğlu Blv. 126 / A, Pamukkale	2914765	3781263	1	9
+Şefin Yeri	Süleyman Demirel Cd. No:25, Serik	3100830	3688514	1	9
+Ablanın Yeri	Halitpaşa Cd. No:59, Mudanya	2888575	4037629	1	9
+Sunarın Yeri	11. Sk. No:20, İzmir	2681588	3902095	1	4
+Adil'in Yeri	Sarıkız mahallesi 115. Sokak No:3, Edremit	2692478	3958366	1	9
+Çekerin yeri	Kemalpaşa Cd. 91 A, Bornova	2720042	3842576	1	9
+Erdoganin Yeri	Hıdırbeyli mah. Aydın-İzmir asvalt cad, Germencik	2757740	3787648	1	9
+Vedat'ın Yeri	İskele Cd No:2, Mudanya	2879441	4039163	1	9
+Boris'in Yeri	Ördeklibakkal Sok. No:9, Fatih	2896421	4100396	1	9
+Yerebatan Sarnıcı	Yerebatan Caddesi 1, Fatih	2897795	4100839	21	9
+Aleko'nun Yeri	Daire Sokak 9, Sarıyer	2907105	4112230	1	9
+Avcının Yeri	Doğan Cd. Bilen Apt No: 4/B, Gebze	2943191	4080685	1	9
+Yerinde Pide	Suadiye Mah. Şemsettin Günaltay sok. No:91/17 Ayşekadın, Kadıköy	2908793	4096498	1	9
+Alaçatı Pazar Yeri	3020. Sk, Çeşme	2637708	3827982	33	4
+Volkan'ın Yeri Aheste	197. Sk. no:1 BB:14, Foça	2675509	3866838	1	4
+Şadi'nin Yeri / Poyraz	Gülbahçe, Urla	2663992	3837680	1	9
+Asker Abinin Yeri	İzzettin Sk. No:1, Kadıköy	2902516	4099443	3	9
+Sisci Sebonun Yeri	İç Kapı No:Z1, Lara Cd. No:215, Aksu	3081635	3692081	1	9
+Şefin Yeri Restaurant	Ahmet Tokuş Blv. 107/A, Alanya	3201391	3654372	1	9
+Başkan'ın Yeri Mersin	Başkan'ın Yeri Mersin, Emirler, 33110, Yenişehir	3453085	3683016	1	9
+Ali Riza'nin Yeri	1120. Sk. 56/1, Bodrum	2723544	3705475	1	4
+Ayşe teyzenin yeri	Didim söke yolu üzeri Akköy mah. Akköy köy Çeşme'si karşısı no:16	2727881	3748758	1	9
+Şişçi Yaşar'ın Yeri	Atatürk Cd. no 107, Selçuk	2736989	3795046	1	9
+Cigerci Mustafa'nin Yeri	Vali Kazım Dirik Cd. No:28, Konak	2713441	3842567	1	9
+Zafer'in Yeri Restaurant	Atatürk Cd. No: 184 / B, Konak	2713543	3843082	1	9
+Can Yer Döşemeleri	Gaziler Cd No:482/C, Konak	2717048	3842483	33	9
+Ali Abinin Yeri	Ahmet Çavuş Hayıtlı Mahallesi, Dişbudak Sokak, No:6, (Milas	2778901	3731098	1	9
+Köfteci Alaaddinin Yeri	Ticaret Odası Yanı No:160, 23 Nisan Blv, Milas	2778312	3730377	1	9
+Mehmet Zengin'in Yeri	Adnan Menderes Blv. No:184, Çine	2806026	3760308	1	9
+Arif Abi'nin Yeri	Abide Yolu'ndan 3 km içeride Devlet Karayolu altı, Diğme Ovası, Sultanhisar	2824199	3788096	1	9
+Osman Aydın'ın Yeri	Kızılyaka Mahallesi, No:579, Ula	2846543	3701518	3	9
+Vedat Usta'nın Yeri	Prestij sk no 10, Pendik	2930248	4091410	1	9
+Ayfer Abla'nın Yeri	Atatürk 690 cadde no 114 kapı 1, Nilüfer	2867793	4016425	1	9
+Kanatçı Muhtar'ın Yeri	Ginza Lavinya Park Sitesi Barış Mahallesi Belediye Caddesi No : 302, Beylikdüzü	2865324	4101049	1	9
+Kasap ismail'in Yeri	Genç Osman Caddesi No:65 F, Kestel	2927656	4023048	1	9
+Surp Yerevman Hac	Kırbaḉ Sokağı No:37, Beşiktaş	2903535	4106057	9	9
+Yusuf Ustanin Yeri	Köprübaşı Caddesi No:39, Beyşehir	3172111	3767682	1	9
+Bizim Dedenin Yeri	Çayırbağı Cd. No:181, Meram	3236044	3776540	1	9
+Deniz - Hakimin Yeri	Güvenlik Cd. No:87, Çankaya	3285353	3990015	1	9
+Hanim Aganin Yeri	Hanım Ağanın Yeri Gözleme Evi, Şile	2942552	4111024	1	9
+Yerkoy Devlet Hastanesi	Bekir Bozdağ Bulvarı no : 112, Yerköy	3446221	3964168	5	9
+Azime Ablanın Yeri	2. Hamam Sokak No:1, Yıldırım	2917102	4017499	1	9
+Muhtarın Yeri Kazancı	Bursa	2934972	4015385	1	4
+Dönerci Rambo'nun Yeri	Şebboy Cd. No:2, İnegöl	2950722	4008120	3	9
+Halise Teyzenin Yeri	Demirciler Sk. No:53, Beypazarı	3191907	4016887	33	9
+BOLU Muhtarin YERİ	Izzet Baysal devlet hastanesi karsisi kalici konutlar üstü, Bolu	3156478	4074994	1	9
+Kuzeytepe Muhtarın Yeri	Arsuz	3603701	3653002	1	4
+Shell Senol'un Yeri	Anadolu Caddesi 184, İlkadım	3627182	4129175	1	9
+Şarlayık Mesire Yeri	Doluca Köyü, Gumushacıkoy	3532153	4082350	1	9
+Yusufun Yeri Tirebolu	Amiral Şükrü Okan Cd. No:84, Tirebolu	3882071	4100730	1	9
+Köfteci YERLİ Kasabi	Bolaman Mah, Fatsa	3755708	4102462	2	9
+İsmet’in Yeri İskele Restaurant	Liman Caddesi 10, Karaburun	2652119	3863961	1	9
+Hacı Ustanın Yeri Ocakbaşı	Murat Apt, Belediye Cd. No:18 D:B, Konyaaltı	3065412	3687548	1	9
+Ramazan Ustanın Yeri Alanya	Gazi Abdurrahman Doğuş Sk. No:12, Alanya	3199834	3654878	1	9
+Balıkçı Doğan'ın Yeri Bostanlı	1802. Sokak 1A, Karşıyaka	2709875	3845807	1	9
+Küçük Yayla Kızların Yeri	Avşar Kıyıkışlacık yolu üzeri, Milas	2771857	3726118	1	9
+Kokoreççi Yaşar Usta'nın Yeri	Tepecik Blv. No:107, Efeler	2786018	3783252	1	9
+Abla'nın Yeri - Öz Petrol	İzmir istanbul yolu gelenbe mevkii, Kırkağaç	2785106	3918371	1	9
+Vakkas'ın Et ve Uykuluk Yeri	Damar Sk. No:2/1, Beyoğlu	2894099	4104816	1	9
+Beyhan Abla 'nın Yeri	Gazi Sk. No: 8 D:1, Gölbaşı	3269500	3980592	1	9
+Yerköy Gold Flower Çiçekcilik	Gold Flower Çiçekcilik, Garaj Cd. No:18, Yerköy	3446463	3963922	33	9
+Sinanın Yeri Et Mangal	Aydınlı Mahallesi Aydınlı Yolu Caddesi &, Kovan Sk. No:7, Tuzla	2933577	4086996	1	9
+Şerif Usta'nın Yeri Aydınlıkevler	Şht. Mustafa Baş Cd. 8/D, Altındağ	3287139	3996263	1	9
+Nihat'ın Yeri Balık Restaurantı	Şehit Sedat Pelit Parkı No:42/1, İznik	2970867	4042392	1	9
+Maltepe Restaurant İdris'in YERİ	Dalgıç Sokak 1, Maltepe	2912913	4092131	1	9
+Bagdat Ocakbasi Ibrahim'in Yeri	İstiklal Mh Mithatpaşa Cad, Gamsız Sk. No:6 D:B, Ümraniye	2910480	4102414	1	9
+Kaymak Donduran Mesire Yeri	Akbaba Köyü Yolu Üzeri Beykoz	2909053	4108871	3	9
+Trabzonlu Yuksel Ustanin Yeri	(Marmara Kağıt Fab. Karşısı), Bilecik	3002075	4025812	1	9
+Mesut'un Yeri Balık Restorant	Gölovası Mahallesi Sahili, 01680 Yumurtalık/Adana	3590726	3685636	1	9
+Rasimin Yeri Balik Restaurant	Evren Sk. 9/1, Atakum	3625923	4134313	1	9
+Teyze'nin Yeri Mantı Salonu	Gazi Cd. 49 A, Sinop	3515627	4202205	1	9
+Hakki Usta Nin Yeri	Söğütlü Mahallesi adnan kahveci bulvarı aydın apartmanı altı ulu, Akçaabat	3960698	4101284	1	9
+Şehir Kebap Salonu Rüstünün Yeri	Ticaret Odası Altı, Efeler	2784340	3785096	1	9
+Çorbacı Hasan Usta Ali'nin Yeri	Esat Cd. 75/A, Çankaya	3286243	3991016	1	9
+Zeyno'nun Yeri Meşhur Burhan Usta	merkez cami karşısı, Kavak	3611762	4114310	1	9
+Giritlinin Yeri Rum Meyhanesi Butik Otel	İskele Cd. No:25, Karaburun	2651374	3864701	1	9
+Gokpinar Canli Alabalik Saim Ustanin Yeri	Değirmenbaşı Mevkii Küme Evleri No:1, Pamukkale	2916404	3773841	1	9
+Bizim Dedenin Yeri Restaurant Kozağaç Şubesi	Hatip Cd. No:402A, Meram	3242516	3779755	1	9
+Meşhur Çarşamba Köftecisi Şevki Dayinin Yeri	Sungurlu Mah. Yeni Samsun Yolu Dörtyol Mevki, Çarşamba	3672255	4120390	1	9
+Amasra Mustafa Amcanin Yeri Canlibalik Restaurant	Küçük Liman Caddesi 11, Amasra	3238535	4174904	1	9
+Kasap Murat'ın Yeri Et Restaurant Steak House	Finike	3018074	3631387	1	4
+Bursa Teknik Üniversitesi Mimar Sinan Yerleşkesi G Blok	Mimar Sinan Mah. Mimar Sinan Bulvarı, Eflak Cd. No:177, Yıldırım	2912976	4018940	11	9
+Yerumoni	Atatürk Cd. No: 146/A, Ardeşen	4099163	4119230	2	9
+İdrisin Yeri	iş adamları derneği, Kemal Reis Cd. 17-2, Gelibolu	2667848	4041138	1	9
+Levent'in Yeri	4226 Sokak No: 15/A, Çeşme	2631337	3835578	1	9
+Sülo’nun Yeri	Sülonun Yerı Restaurant, Liman Caddesi 130, Çeşme	2631333	3835565	1	9
+Köksalın Yeri	Büyük Deniz Sahil Cd. 9 A, Foça	2675121	3866515	2	9
+Aganın Yeri	Kösedere Köyü No:27/a, Karaburun	2655309	3854748	2	9
+Ozal'ın Yeri	Karaburun Yolu, Urla	2658409	3842838	1	9
+Paşam'ın Yeri	49. Sk 11/1, Çanakkale	2644701	4014706	2	4
+Muhtarın Yeri	Kale Cd. No:40, Alanya	3199165	3653180	1	9
+Muhtarın Yeri	Milas Söke Yolu, Didim	2733650	3750215	2	9
+muhtarın yeri	İnkılap Caddesi 71, Menemen	2707623	3860841	2	9
+Muhtarın Yeri	Çengel Cd. No:88, Karesi	2790477	3966693	2	9
+Vahit'in Yeri	Hıdırnebi Yaylası No:47, Akçaabat	3943381	4095630	1	9
+Şakirin Yeri	Gümrük Sk. 1/3, Çanakkale	2639985	4014901	2	9
+Gurkanin Yeri	Çarşı Cd. No:6, Ayvalık	2665880	3933173	1	9
+Enistenin Yeri	Fabrika Cd, Burhaniye	2692904	3948368	1	9
+Enistenin Yeri	9/A, Papa Roncalli Sk, Şişli	2898535	4104245	1	9
+Memduh'un Yeri	Karaağaç, 22100, Edirne	2654813	4166932	2	9
+Halil'in YERİ	İNİŞDİBİ CADDESİ, Marmaris	2825606	3698092	1	9
+Memedin Yeri	Büyükçakıl Plajı, Kaş	2965221	3619150	1	9
+Kaptan'ın Yeri	Sanayi Sitesi 4. Cd. No:23, Milas	2777836	3729626	1	9
+Balikçinin Yeri	Bodrum	2732812	3700343	1	4
+Hocanın Yeri	sonu köprüden sonra ikinci kır gazinosu, kamplar yolu, Erdek	2776794	4041753	1	9
+Mustafanın Yeri	Anıtpark Meydanı, Mehmet Akif Cd. No:5/A, Düzce	3115458	4084079	1	9
+Recep'in Yeri	Eşref Bitlis Caddesi 233, Körfez	2977164	4076648	1	9
+Fatihin Yeri	Mersin Antalya yolu, Silifke Cd. No:33, Erdemli	3421812	3652788	1	9
+Arabın Yeri	Cumhuriyet Mahallesi Süleyman Vahit Caddesi Eski devlet hastanesi, Yüreğir	3534616	3698232	1	9
+Ahmetin Yeri	Turk Koyu, Isparta	3055593	3776277	1	9
+Sevalin Yeri	Badrum Cad, Bodrum	2732618	3708812	1	9
+Özcanın Yeri	2201. Sk. No:34, Konak	2715743	3842183	1	4
+Dayının Yeri	Soğuksu Caddesi 45B, Kızılcahamam	3263087	4046882	1	9
+Dayının Yeri	102221. Cd. 17/A, Şahinbey	3731806	3703204	1	4
+Hanimaganin yeri	6425. Sk, Torbalı	2724174	3826663	1	4
+Yavuz'un Yeri	Selçuk	2735529	3794360	1	4
+Selo'nun Yeri	Siegburg Cd, Selçuk	2737117	3794998	3	9
+Yerde Fıstık	Cemal Gürsel Caddesi 182A, Karşıyaka	2712122	3845599		9
+Mahmut'un Yeri	No:23, /YALOVA, Armutlu	2882557	4051513	1	9
+Reis'in Yeri	Alev sezer sokak, Sapanca	3026900	4069743	1	9
+Fikonun Yeri	Tuğla Ocağı Sk, Kastamonu	3376575	4136299	1	9
+Salih'in Yeri	Kerme Havacılar Sitesi, Milas	2784501	3701975	1	9
+Cavusun Yeri	Adnan Menderes Blv. Amerikan Adası Girişi, Çukurova	3531770	3704991	2	9
+Çavuşun Yeri	Şamil Sk. No:17, Yerköy	3449784	3966419	1	9
+Fetinin Yeri	920/1. Sokak 41, Konak	2713530	3841871	1	9
+Selçuğun Yeri	Akhisar	2783709	3895562	1	4
+Sevketin Yeri	Bağdat Cad. no:138c, Kadıköy	2904712	4097746	1	9
+Yerfistigi Bar	Caddebostan İskele Sk. No:23, Kadıköy	2906561	4096431		9
+Kokoreç Yerim	Hasan Gönüllü Blv. No:14, Merkezefendi	2902930	3777868	1	9
+Pala'nın Yeri	Süleyman Demirel Cd. No:167, Isparta	3053881	3779823	1	9
+Zaza'nin Yeri	İstanbul Cd. no46/b, Bağcılar	2886257	4103357	1	9
+Aret'in Yeri	Huseyin Aga Mah Balikpazari Kameriye Sk, Nevizade Sk. No:9, Beyoğlu	2897724	4103495	1	9
+Emicenin Yeri	Şht. Asteğmen Halil Ögel Sk. no:7A, Üsküdar	2903027	4102687	1	9
+Sarhoşun Yeri	Ortahisar Kalesi, Ürgüp	3486436	3862041	2	9
+Yerköy Kaymakamlığı	Yozgat Cd. No:33, Yerköy	3446938	3964067		9
+Ananın Yeri	Kızılırmak Caddesi 84/b, Melikgazi	3551151	3872460	1	9
+Sacitin Yeri	Sacitin yeri Sacit Kaya, Riva Cd. no: 15, Beykoz	2917502	4116677	1	9
+Cabbarin Yeri	Hükümet Cd. No:48/A, Bafra	3590661	4156974	3	9
+yakışırın yeri	37. Sk. 31-29, Atakum	3626236	4133786	1	4
+Burger Yeriz	Adnan İnanıcı Cd. No:29/B, Şehitkamil	3733377	3707804	3	9
+Sevenin Yeri	Atatürk Cd. No:24, Gümüşhane	3947932	4045879	1	9
+Hantal'in Yeri	Düz Mah. Atatürk Bul, Bolaman Yolu No:264/A, Perşembe	3777304	4106890	20	9
+Diginin Yeri	274. Sk. No:3, Altınordu	3788739	4098304	1	4
+Dürümcü Mehmetin Yeri	Valide Camii Sok. No:53, Fatih	2895161	4100721	1	9
+Hüsnü Babanın Yeri	Cumhuriyet Cd. 1. Sk. No:10, 10400, Ayvalık	2669307	3931946	1	9
+Selim Babanın Yeri	Çanakkale	2624880	3995609	1	4
+Kasap Nesrul'un Yeri	İpsala	2640637	4080896	1	4
+Şişçi Ömerin Yeri	Hükümet Cd, Elmalı	2991538	3674148	1	9
+Şişçi Mustafa'nın Yeri	54. Sk. 6a, Muratpaşa	3069914	3688858	1	4
+Balikci Yusufun Yeri	Saray mahallesi Şirinevler Sokak Best Home 20A/Blok No:18, Alanya	3198967	3655313	1	9
+Adil Usta'nın Yeri	Fevziler Sk, Alanya	3199358	3654593	1	9
+KerİM'İN Yerİ TaŞUcu	İsmet İnönü Cd, Silifke	3387637	3631747	1	9
+Akyar Cemal'in Yeri	Nazım Hikmet Cd. No:23, Silifke	3411443	3643854	1	9
+Karadayının Yeri Kokoreç	86042. Sk, Toroslar	3462859	3681178	1	4
+Aziz’in Yeri Ocakbaşı	Manavgat Yapı Dekorasyon, Sorgun Bulvarı 11	3143030	3678491	1	9
+Giritli Cemilenin Yeri	Unnamed Road, Akdeniz	3476443	3691973	1	9
+Cakir Aga'nin Yeri	Unnamed Rd, Tuzburgazı/, Söke	2721286	3762149	1	9
+Şenol un Yeri	Didim	2727867	3748739	1	4
+Yilmazin Yeri Restaurant	Kuşadası Söke Yolu	2732564	3777496	1	9
+Muhtarın Yeri Restoran	Bahçelievler Cd. No:118, Bodrum	2725478	3701445	1	9
+Muhtarın yeri restoran	Şht. Necati Aydın Sk. no 19, Altınordu	3788704	4097808	1	9
+Bal Mahmutun Yeri	Karaincir Sahil Cad No:16, Bodrum	2729987	3697318	1	9
+Terzi Mustafanın Yeri	Atatürk Cd. No:10, Bodrum	2734809	3713034	1	9
+Mehmet'in Yeri Okaliptus	Bodrum	2735872	3714071	1	4
+Babanın Yeri Restaurant	Büyük Haydarefendi Sok. No:9, Fatih	2896353	4100879	1	9
+Havuzbaşı Erolun Yeri	2202. Sk. No:17, Buca	2725325	3834697		4
+Kebapçı Nezih'in Yeri	Vali Kazım Dirik Cd. No:26, Konak	2713431	3842560	1	9
+Kurufasulyeci sevketin yeri	1212. Sokak 77, Konak	2715813	3842595	1	9
+Son Urfalı'Nın Yeri	Saim Çıkrıkçı Cd. no:20/a, Karabağlar	2712358	3840271	1	9
+Gandi'nin Yeri Bornova	Kazım Dirik Mah Yüzbaşı İbrahim Hakkı Caddesi No:179/A-183/A, Bornova	2720716	3846527	1	9
+Suat Usta'nın Yeri	7013. Sk. No:1, Merkezefendi	2905780	3782124	1	4
+Kasap Ahmet'in Yeri	Alparslan Türkeş Bulvarı Dört Yol Mevkii Ortaklar, Germencik	2750735	3788317	1	9
+Kasap Kamil'in Yeri	İsabeyli Kasabası Devlet Karayolu Üzeri İstiklal Caddesi 11. Caddesi, Nazilli	2826762	3789442	33	9
+Ayşe Ablanın Yeri	Alemdağ Şile Yolu Pk:34980	2940750	4110381	2	9
+Hamza Babanın Yeri	Hükümet Cd. No:76, Ahmetli	2793842	3852026	3	9
+Nuran Ablanin Yeri	Yalova Armutlu Yolu, Çınarcık	2890745	4058944	1	9
+Emrullah Usta'Nın Yeri	Zeytinli Mahallesi Arif Kalıpsızoğlu Caddesi 7052. Sokak, Düzler, Erdek	2784941	4038965	1	9
+Balıkçı Erol'un Yeri	Avşa Mahallesi, Marmara	2749590	4050859	1	9
+Suatın Yeri Restaurant	Ulubatlı Hasan Blv. No:41 16240, Osmangazi	2906743	4019594	1	9
+I1Yerde Beylikduzu	2148. Sokak 5, Esenyurt	2867582	4101041	2	9
+Celalin Yeri 44	Firuzköy Mah Gölyolu Cad, Yediveren Sk. No:49/1, Avcılar	2871803	4101067	1	9
+Köprübaşı Ege’nin yeri	ovacık sk no4, Lüleburgaz	2758264	4144305	1	9
+Hacı Osman'ın Yeri	Fuatpaşa Cad. No:16/A, Fatih	2896605	4101266	1	9
+Sisçi Turanin Yeri	Manav Sk. no:16/a, Burdur	3028676	3772166	1	9
+Çırçır Hüseyin'in Yeri	Özdereiçi Cd. no:151, Sarıyer	2903928	4117460	1	9
+Yeşilova'lı Muhtarın Yeri	Isparta Burdur Yolu Gökçebağ Köyü Çıkışı	3038478	3779607	1	9
+Fatih Pazar Yeri	Fatit Mah, Uşak	2940890	3865960	3	9
+Balıkcı Salih in yeri	Çay	3099286	3859615	1	4
+Hidayet Abinin Yeri	Milli Birlik Caddesi No:2/A, Afyonkarahisar	3053767	3875842	33	9
+Kelleci Ismail in YERİ	Atatürk Caddesi 40, Ereğli	3404755	3751190	1	9
+Nuh Ustanın Yeri	ölmez Mahallesi, millet cad., no:16/a, Altınekin	3286523	3830891	1	9
+Kaymaklı Yeraltı Şehri	Eşref Ayhan Caddesi 46, Nevşehir	3475182	3845995	32	9
+Dürümcü Ustanın Yeri	Atatürk Cd. no:20/A, Avanos	3484671	3871869	1	9
+Efe Dayının Yeri	Meşedibi Sk. No:37, Melikgazi	3553167	3867958	2	9
+Yerköy Tren İstasyonu	Ankara BLV, Yerköy	3446984	3963819		9
+Yerkoy Cafe & Restaurant	Dr. Sadık Ahmet Parkı, Yerköy	3446198	3963829	2	9
+Yerköy Sanayi Sitesi	Yerköy	3445504	3963566		4
+Özkonak Yeraltı Şehri	Özkonak Kasabası, Avanos	3484029	3880677	32	9
+KAYSERİ YERALTI ÇARŞISI	Park Blv. 2A Camikebir Melikgazi/Kayseri 000000 MELİKGAZİ / KAYSERİ	3548525	3872148	13	9
+Ananın Yeri Restaurant	Hoca Ahmet Yesevi Mahallesi Mustafa Kemal Paşa Bulvarı.300/A, Kocasinan	3548343	3875709	1	9
+YERO Yurtdışı Eğitim	Mareşal Fevzi Çakmak Caddesi 4, Çankaya	3282917	3993246	10	9
+Keko Babanin Yeri	Turgut Özal 1. Bulvar 94, Altındağ	3284740	3995642	1	9
+Avukat Yerleşkesi Ulus	Atatürk Blv No:3, Altındağ	3285461	3994138		9
+Urfalı Hayrag'nin Yeri	Bayındır-1 Sk. 9/B, Çankaya	3285622	3992362	1	9
+Buryanci Azminin Yeri	Kazım Dirik Cd. 720. Sokak, Bitlis	4210741	3839941	1	9
+Karadenizli Bacımın Yeri	Şile	2942611	4111050	1	4
+Şefin Yeri Erenler	Uluyol Cd. NO:13, Erenler	3040369	4074073	1	9
+Leyla Abla'nın Yeri	Atatürk Blv, Arsuz	3590907	3637125	1	9
+Kuzeytepe İlhan'in Yeri	Kuzeytepe, Antakya	3617482	3625159	1	9
+Menemenci Nadir'in Yeri	Samsun Çorum Yolu, Kavak	3612504	4113767	1	9
+Cafe Bi Yer	Amiral Şükrü Okan Cd. No:1, Tirebolu	3880857	4100281	2	9
+Kebapçı İbo'nun Yeri	40045. Sk. No:2, Şehitkamil	3738449	3708593	1	4
+Nurşen Hanımın Yeri	Gen. Mithat Ceylan Cd, Amasra	3238863	4174883	1	9
+Lazın Yeri Adıyaman	3029. Sokak 5, Adıyaman	3822962	3773842	1	9
+Muhittin Amcanın Yeri	Reyhani Is Merkezi, Yenişehir Mahallesi, Gençlik Sk, Kuba Camii Yanı, Artuklu	4072243	3731959	1	9
+Nigar Ablanın Yeri	1. Sokak, Yakakent	3553095	4163374	2	9
+Abalu Osmanın Yeri	Trabzon	3920649	4088922	1	4
+Hacı Sekerin Yeri	Karaağaçlık Mevkii, Ortahisar	3932380	4080581	1	9
+Dodukcu Elonun Yeri	Aşkale Kandilli Yolu	4069490	3992187	1	9
+Yasin Ustanın Yeri	Mehmetcan Cd. 68/A, Tuzluca	4366265	4004139	3	9
+Pasalı Dayı'Nın Yeri	Yeni Artvin Yol Üzeri, Hopa	4144469	4138727	1	9
+Rıdvanın Yeri Balık Restaurant	Mordoğan-Karaburun Yolunda, Urla	2658405	3842606	1	9
+Eski Pazar Yeri Dönercisi	Malgaca Pazarı Sokak No: 5, Urla	2676737	3832247	1	9
+Babuş Kokoreç GÜLŞAH'IN YERİ	Ayvalık	2666651	3927066	1	4
+Balıkçı Bahtiyar Ahmetin Yeri	Mevlana Cd, Ayvalık	2665645	3933188	1	9
+Şen Şakrak Şenol'un Yeri	Cumhuriyet Cd. No:36/1, Ayvalık	2669366	3931948	1	9
+C O M U Dardanos Yerleskesi	Çanakkale Onsekiz Mart Üniversitesi Çınarlı Mevkii Eski İzmir Cad	2635894	4007417	4	9
+Liman Restaurant Omerin Yeri	Yat Limanı, Barbaros Cd. No:25, Marmaris	2827388	3685024	1	9
+Sezai'nin Yeri Balık Evi	Muammer Aksoy Blv. 6/A, Fethiye	2912131	3663343	1	9
+Volkan Şişçi Kadirin Yeri	Yeni Toptancı Hal, Altınova Cd. No:840, Kepez	3074541	3692191	1	9
+Eylül Restaurant Sametin Yeri	Mersin Karaman Yolu	3376106	3643611	1	9
+Balıkçı Eşref Usta'nın Yeri	208. Sk. No:21, Erdemli	3438773	3664992	1	4
+Balıkcı ALİ ŞAŞ ın yeri	Karataş	3533413	3655166	1	4
+Salim'in Yeri BALIK LOKANTASI	Arpak Caddesi no. 67, Karataş	3540804	3658768	1	9
+Menderes Kapalı Pazar Yeri	Cumaovası Cad 3033 Sok, Menderes	2714056	3825632	33	9
+YÖM Okulları Güzelbahçe Yerleşkesi	890. Sk. No:12, Güzelbahçe	2687258	3836683	10	4
+Acem Hali ve Yer Dosemeleri	Ata Cd. No:122/A, Balçova	2705865	3838816	33	9
+Kaptanın Yeri Balık Restaurant	Atatürk Mahallesi 5536 Sokak 22A, 5536. Sk. 22/A, Seferihisar	2689333	3805914	1	9
+Hulyanin Yeri Balik Restaurant	4010. Sk. No:18, Bodrum	2725845	3700623	1	4
+Azizin Yeri Balik Restaurant	Unnamed Rd, Konacık/, Arsuz	3582029	3635987	1	9
+Ulukent Kasabı Bahadırın Yeri	9 Eylül Mahallesi Çanakkale Asfaltı Numara 34/A, D:B, Menemen	2703411	3854017	33	9
+Küfelik Ocakbaşı Yamanin Yeri	Eski Havaalanı Cd. No:48, Çiğli	2706122	3849381	1	9
+Olay Yeri Reklam Ajansı	Gergül Apartmanı, 1830. Sk. No:10/B, Karşıyaka	2711432	3846444		9
+Bi' Yer Et Restoran	Çanakkale-Balıkesir yolu	2703592	4000355	1	9
+Uykulukcu Izzet Babanin Yeri	Salhane meşhur, Anadolu Cd. No:36/1, Bayraklı	2717048	3845263	1	9
+SarmaŞIk Lokantasi (KÖYlÜMÜN Yerİ)	İstiklal meydanı no 9, Bergama	2718068	3912229	1	9
+Balıkçı Hasan Ustanın Yeri	2821. Sokak 14D, Konak	2717837	3842968	1	9
+Efendi Restaurant Veli'nin Yeri	5553. Sk. No:1, Yunusemre	2737157	3861152	1	4
+Meshur Corbaci Nalbantin Yeri	514. Sk. No:1 D:A, İncirliova	2771940	3785421	1	4
+Çorbacım Metin Ustanın Yeri	No:, 601. Sk. No:20, Efeler	2785231	3784000	1	4
+Gozlemeci Emine Ananin Yeri	Atça, Sevgi Yolu, Sultanhisar	2821768	3788546	1	9
+Seyran cafe ayselin yeri	Kızlarağası Lokantası, 902. Sokak 40, Konak	2713342	3842106	2	9
+Dutlu Kahve Kemal'in Yeri	Coşkun Kale Sk, Karabağlar	2713233	3838594	2	9
+Yerce Kosk Fotograf Platosu	Iştınlı Sk. No:9, Karesi	2788089	3964621		9
+ÖZer’İN Yerİ Balik Ekmek	Burgaz Cd 7 Sk Akasya Apt A-B Blok No:1/C, Mudanya	2892798	4035491	1	9
+Özel Tan Yeri Anaokulu	Üçevler Mahallesi Öğretmen Caddesi, Ünlüler Sk. No : 13, Nilüfer	2894637	4018812	10	9
+Kuscu Adem Babanin Yeri	4. Has Sk. No:4, Osmangazi	2906942	4021209	33	9
+CLAS BAR-fedainin yeri	Gölcük meydanında, Çorlu	2780178	4115917	20	9
+Uzunköprü Köftecisi Seyfi'nin Yeri	Malkoçoğlu Cd, Çerkezköy	2800297	4128627	1	9
+Çiğdemin Yeri Fal Cafe	Gençler Cad. no:2C, Bakırköy	2887584	4098104	2	9
+Nohut Dürümcü Hamonun Yeri	İkbal Sk. No:9, Güngören	2887180	4102549	1	9
+Sokak Restaurant Cengizin Yeri	Köyiçi Mektep Sk. No:6, Beşiktaş	2900489	4104401	1	9
+Muhtarın yeri aile restorant	Burdur Fethiye Yolu	3017157	3767085	1	9
+Erdoğanın Yeri Et Mangal	Konya Manavgat Yolu	3188506	3735572	1	9
+Domaniç Ilıcaksu Alimin Yeri	Ilıcaksu Mh, Domaniç	2964378	3977109	1	9
+Adanalı Nuri Ustanın Yeri	551. Sk. No:13, Aksaray	3402754	3837268	1	4
+Köfteci Süleyman Ustanın Yeri	84. Cd No:26, Çankaya	3284087	3992109	1	4
+Sedatın Yeri Köfte Salonu	Hakim Aytekin Baysal Sk. No:6, Kestel	2921256	4019950	1	9
+Özen Kebap(Kıvırcığın yeri)	Eski Hükümet Caddesi 158, Darıca	2938464	4075859	1	9
+Koroglu Koftecisi Mustafa'nin Yeri	Spor Cd. No:58, Kartal	2919853	4089408	1	9
+Kofteci Arif Usta'nin Yeri	23 Nisan Cd. No:8 D:C, Pendik	2923211	4087631	1	9
+Hocanın Yeri Köfte Sarayı	Fatih Sultan Mehmet Cd. No:268, Darıca	2934919	4078633	1	9
+Kadirin Yeri Et Mangal	Karamürsel Cd	2968469	4070510	1	9
+Saskin Balik Efkanin Yeri	Noter Sk. No:8, Kadıköy	2907696	4096382	1	9
+Dayının Yeri Ev Yemekleri	952. Sk. No:4, Gebze	2943874	4080609	1	4
+Karosiman Desenli Yer Karoları	Çengeldere Mahallesi Çengeldere Cad, Çavuşbaşı No:46/C, Beykoz	2914298	4109344		9
+Söğütlü Bahçe Piknik Yeri	Paşa Mandıra Cd. No:23, Beykoz	2923001	4119270		9
+Ekrem'in Aile Piknik Yeri	Paşa Mandıra Cd. No:25, Beykoz	2923013	4119225	1	9
+Gazinin Yeri Yuvacik Baraji	yuvacık, Başiskele	2993613	4063918	4	9
+Durak Piknik Hicabi Yeri	fsmb, Fatih Mahallesi, Ankara İstanbul yolu no 1192, Kahramankazan	3268919	4023864	1	9
+Bolu Dağı Muhtarın Yeri	Bolu Düzce Yolu, Kaynaşlı	3138316	4074920	1	9
+Kasapin Yeri Et Mangal	Düzce Cd, Kaynaşlı	3128361	4077958	1	9
+Kadir'in Yeri Balık Restoranı	Gazi Paşa Cd. No:12/A, Zonguldak	3178797	4145632	1	9
+Meşhur Melemenci Kelin Yeri	Çakallı Mahmutlu sapağı, Kavak	3611374	4117903	1	9
+Sivas Hamza Yerlikaya Ortaokulu	Tuzlugöl Mah. 47. Sokak No:8 Merkez/SİVAS Hamza Yerlikaya Ortaokulu	3698309	3974497		9
+Recep'in Yeri Et Mangal	Boğaz Cd, Bartın	3227789	4164931	1	9
+Başkanın Yeri Duba Restourant	Atatürk Caddesi 17, Halfeti	3786691	3724652	1	9
+Hamsiköylü Ahmet Ustanın Yeri	Hamsiköy Mahallesi, No.17, Trabzon	3948236	4069032	1	9
+Kardak Bizim Et Yeri	Rize İkizdere Yolu Üzeri, İyidere	4033634	4098479	1	9
+Eren Üniversitesi Hüsrevpaşa Yerleşkesi	Hüsrevpaşa Mahallesi, Bitlis	4213524	3843338	6	9
+Tavukçu Erhanın Yeri Ağrı	eski otogar girişi, Ağrı	4305312	3971361	1	9
+Kepcenin Yeri Corba ve Kebap Dunyasi	Atatürk Blv. 226/A, Konyaaltı	3061454	3685022	3	9
+Azamatın Yeri & Steak House Kemer	Atatürk Ve Demokrasi Blv Selahattin Çarşısı No:7 İç Kapı No:38, Kemer	3055877	3660390	1	9
+ŞAhİN Et Mangal Muhtarin Yerİ	Konya Manavgat Yolu, Antalya	3158821	3672849	1	9
+Abdülün Yeri Karine Balık Restoran	Söke	2715314	3762091	1	4
+Şirin Yer Kişisel Gelişim Kursu	Şehit teğmen ihsan Sezgin sokak.no:15 buca sirinyer	2715513	3839077	10	9
+Durmuş Dayının Yeri Köfteci Özkan	351. Sk. No:132, Buca	2716211	3839419	1	4
+Sancar Maruflu Sivil Toplum Yerleskesi	1851/10. Sk. No:3, Karşıyaka	2712077	3846743		4
+Ogr Mah Kapalı Pazar Yeri	Öğretmenler Mah, Burhaniye	2694085	3948727	17	9
+Ömer'in Yeri Restaurant Efeler/Aydın	Işıklı, Efeler	2780247	3783392	1	9
+Selcuk Sirince Gulgun Ablanin Yeri	Selçuk	2743173	3794267	1	4
+Yıldızların Yeri Ortaklar Çöp Şiş	Tariş Küme Evleri	2752447	3783414	1	9
+Ankaralılar Ocakbaşı Erol Babanın Yeri	12. Sk. 4/B, Efeler	2784502	3784808	1	4
+Muhtarın Yeri Aile Çay Bahçesi	Denizli-Muğla Karayolu Üzeri Ortatepe Köyü, Kale	2877304	3737941	1	9
+Jinekolog Op. Dr. Yeşim Yerçok	Fener Kalamış Caddesi Billur Apt. No:5 Kat:2 Daire:9 Kızıltoprak, Kadıköy	2904157	4098037	6	9
+Erdal Abinin Yeri - Örnek Büfe	Uygarlık Sokak, Selçuklu	3250559	3792720	2	9
+Sakallının Yeri Sokak Lezzetleri – Gölbaşı	şehr-i göl konutları Seğmenler Cemal Gürsel Caddesi No:141CA, Gölbaşı	3282418	3978662	1	9
+Ziraat Bankası Yerköy/Yozgat Şubesi	yeni Mahallesi kirşehir Caddesi no: 41 66900 yerköy yozgat	3446660	3963770	12	9
+Ekomini Market Kozaklı Murat’ın yeri	Kaplıca Caddesi 77B, Kozaklı	3485418	3921293	33	9
+01 Adanali Ismail Usta'nin Yeri	Tiflis Cd. No:41, Çankaya	3286300	3987175	1	9
+Haydar Ustanin Yeri Gonul Sofrasi	3. Vatan Cd. D:217, Yıldırım	2909613	4020725	1	9
+Terakki Vakfı Okulları - Tepeören Yerleşkesi	Medeniyet Bulvarı 55L, Tuzla	2939155	4091863	10	9
+Alakoç Adak ve Kurban Satış Yeri	Öztepe Cd. No:4, Sancaktepe	2926931	4101046	33	9
+Cadde Kokoreç Fethi Ustanın Yeri	Düzce	3114878	4083772	3	4
+Toprakköprü Hacının Yeri Kuyu Kebabı	İnebolu Yolu, Kastamonu	3379246	4145047	1	9
+Hammuşun Yeri Yağmur Kahvaltı Salonu	Döver Mah. Döver Sokak Köy Meydanı Türbe Yanı, Defne	3612457	3611507	1	9
+Lezzet Sofrası Musa Ustanın Yeri	Aksoy Sokak 20, Terme	3697301	4120936	1	9
+Pazar Yeri Yanı Yasam Alanı	Irmak Kenarı, Çaycuma	3209103	4143241	2	9
+Kockale Sait'in Yeri Balık Evi	Elazıg Bingöl Yolu	3944710	3859383	1	9
+Pala'nın Yeri 01 Adana Kebapçısı	50’lik Yol Otogar Arkası Rıfkı, Kayapınar	4013459	3792443	1	9
+Kayıp Cennet Restaurant Saklıkent / Muhtarın Yeri	Saklıkent Sok No:24, Kaş	2940225	3647177	1	9
+Bolu Yore Evi Havva Hanimin Yeri	Kültürpark Bolu Yöre Evi, Büyükçekmece	2857513	4102173	1	9
+Pamukkale Lezzet Durağı Kasap Zeki'nin Yeri	Antalya Denizli karayolu söğütçük, Korkuteli	3036741	3701781	1	9
+Altınbaş Üniversitesi Gayrettepe Sosyal Bilimler Yerleşkesi	Büyükdere Cd. No:147, İstanbul	2901283	4106982	11	9
+İnce memedin yeri / saygın kebab salonu	400. Sokak 1, Ceyhan	3580827	3705255	1	9
+Hasanbaba Ender'in Yeri Et Mangal & Restaurant	Hasanbaba Yolu Üzeri 2.km, Çınarcık	2912947	4063428	1	9
+Bülent'in Yeri Ereğli Yolu Üzeri/Akçakoca	Keskin Sokak 4, Akçakoca	3115412	4108637	1	9
+Mavi Ocak - Sabahattin'in Yeri Bolu Otoban	Gümüşova Gerede Otoyolu Yeniköy Mevkii Bolu Otoban	3163916	4076571	1	9
+Gaziantep Doğa Koleji Muhammed Ağanın Yeri	Şehitkamil	3731946	3706442		4
+Şahin Mangal/Şahin Çiftlik Kahvaltı Yeri	Oylat Tahtaköprü Yolu 14. km. İnegöl Bursa	3757688	4103003	1	9
+Ati Balık Restoran-Atinin Yeri/Yalıköy	Yalıköy Mah, Fatsa	3761293	4105360	1	9
+Celep Memiş Kıl - Kurbanlık Adaklık Satış Yeri	Kurtlar Cd. No:37, Fethiye	2916839	3664849	33	9
+Başka Bir Yer Butik Otel Bungalov ve Restoran	Gökçealan mevkii Döltenaltı cad, Kuşadası	2739023	3785444	4	9
+Mesur Milas Koftecisi Mesur Nazmi Usta'nın Yeri	İsmetpaşa Mah. Halil Bey Bulvarı Anadolu Lisesi Karşısı, Milas	2778171	3730136	1	9
+Mimar Sinan Guzel Sanatlar Universitesi Bomonti Yerleskesi	Silahşör Cd. No: 71, Şişli	2898011	4105777	10	9
+Il Afet Ve Acil Durum Mudurlugu Hasdal Yerleskesi	Kemerburgaz Yolu 1, Eyüpsultan	2894859	4109450		9
+Cavdırlı Deli Kasap'ın Yeri Tandır Kebap Salonu	Termessos Bulvarı 102, Döşemealtı	3059416	3696518	1	9
+Karadenizli Asci Ustanin Yeri Derya Gözleme Evi	Şile Yol	2940474	4110332	1	9
+Saklıkent Cihanın Yeri Alkolsüz Aile Restoranı ve Vitamin Bar	Yayla Aklar Mahallesi Kaş İlçesi, Seydikemer	2940151	3647131	1	9
+Aganın Yeri	yıldırım apartmanı, Cebesoy Cd. no:85C, Muratpaşa	3071531	3687680	2	9
+Muhtarın Yeri	Avcılar	2871906	4101115	1	4
+Pasanin Yeri	Unnamed Rd, Akçaabat	3943468	4095650	1	9
+Alinin yeri	19 Mayıs	3596077	4135345	1	4
+Sonerin Yeri	Keşan	2663562	4088141	1	4
+Hüseyinin Yeri	9. Sk, Edirne	2658326	4166424	1	4
+Yakup'un Yeri	Marmaris	2820444	3675711	1	4
+Yerdeniz Kamp	UZUNYURT MEVKII, KABAK MAH. NO: 40, FARALYA / FETHIYE	2912709	3646429		9
+Kaptanın Yeri	Akhisar	2783353	3892621	1	4
+Hocanin Yeri	Liman Cd, Bodrum	2737625	3712959	1	9
+Hoca'nın Yeri	Mugada Sahil, Bartın	3215646	4161211	1	9
+Ozkan'in Yeri	Yalı Cad, Şarköy	2724678	4066755	1	9
+Ümit'in Yeri	Finike	3024425	3631739	2	4
+Adem'in Yeri	Yarbay, 28/19. Sk. No:1 D:1A, Gaziemir	2713454	3832539	2	9
+Cengiz'in Yeri	60. Sk, Silifke	3407793	3635810	1	4
+İzzetin Yeri	Atatürk Cd, Erdemli	3422706	3653166	1	9
+Ormancının Yeri	Keşap Durağı, Giresun	3838503	4091831	2	9
+Nuri'nin Yeri	Barış Sk. No:3D, Narlıdere	2700938	3839375	1	9
+dursunun yeri	Işıklı mah. çıkışı 400 mt. kale yolu üzeri, Arsuz	3581459	3632986	1	9
+Dayının Yeri	Ergene Sokak 1H, Sancaktepe	2924496	4101377	1	9
+Dayının Yeri	İmam Hüseyin İncioğlu Cd. No:5, Şehitkamil	3736312	3707262	33	9
+Metinin Yeri	11. Sk. No:1, Mustafakemalpaşa	2839766	4003100	2	4
+Velinin Yeri	Osman Ağa Cd, Burhaniye	2692835	3948343	1	9
+Hasanin Yeri	Şht. Sami Akbulut Cd. No:47, Dikili	2688834	3907061	1	9
+Babanın Yeri	Külcü Sk. No:20, Bodrum	2743432	3703850	1	9
+Reis'in Yeri	Maltepe Caddesi 95A, Adapazarı	3038017	4074795	1	9
+Arslan'ın Yeri	2.Sanayi Sitesi, 301. Sk. No 37 2, Bornova	2718857	3844408	1	9
+Tarık'ın Yeri	Kazımdirik Mahallesi 351. Sokak, 2, Sanayi Sitesi No:14, Bornova	2719260	3844477	1	9
+Sebo's Yeri	1604. Sk. No:10, Efeler	2784349	3785082	2	4
+Pampisin Yeri	Yazıkent Mahallesi, Bozdoğan	2838736	3769254	2	9
+Palanın Yeri	ADANA, Pozantı	3487481	3743998	1	9
+Erkan'ın Yeri	Vize	2809832	4162961	1	4
+Kemalin Yeri	Ferit Tek Sok. No:34, Kadıköy	2902130	4098011	2	9
+Musa'nın Yeri	Cumhuriyet Caddesi 145, Bayrampaşa	2890279	4105002	3	9
+Yerebatan Cistern	Teşvikiye Caddesi 41, Şişli	2899256	4105066	21	9
+Yeryüzü Koleji	5055. Sk, Döşemealtı	3062545	3698811	10	4
+Muzaffer'in Yeri	KAHRAMANMARAŞ CAD NO: 67, Şehitkamil	3727285	3718520	1	9
+Sapkalı'Nın Yeri	Akçabat Cad, Akçaabat	3963536	4100138		9
+Seçkinlerin Yeri	şelale yolu mevkii üvezpınar, Termal	2916543	4058971	1	9
+Aziz'in Yeri	Kasaplar Çarşısı, Turgut Özal Blv. No:11, 34840, Maltepe	2909682	4095277	1	9
+Ethem'in Yeri	Kültür Sk, Düzce	3115982	4083980	1	9
+Suatın Yeri	Millet Sk. No:78, Ereğli	3143657	4125772	1	9
+Seyidin Yeri	Eski Hasankeyf Yolu Sokak 10, Batman	4145488	3766974	1	9
+Yerlice Yaylası	Yerlice köyü....Haçka, Düzköy	3942484	4081494	4	9
+Atasoyun Yeri	zigana, Torul	3940535	4063901	1	9
+Tepekahve Çetin'in Yeri	Barbaros Urlu Köyü Mevki Eski, İzmir-Çeşme Yolu	2659096	3830822	1	9
+Küçük yer semali	Zafer Sk. No:10, Ayvalık	2665806	3933222	1	9
+Melek Ahmetin Yeri	410 Sok 2/1, Ayvalık	2676137	3918240	1	9
+Fatma Bacının Yeri	Çakırlar Sosyete Pazarı, Konyaaltı	3053419	3686057	1	9
+Fatma Bacının Yeri	mesire alanı, Çekmeköy	2937531	4108996	1	9
+Erolun Yeri Karabel	Seydikemer	2950516	3680651	1	4

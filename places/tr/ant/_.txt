@@ -1,0 +1,401 @@
+#3_52_76 3_53_80 3_53_77 3_53_76 3_53_79 3_52_80 3_54_76 3_53_78 3_74_74 3_52_79 3_52_78 3_53_81 3_53_83 3_76_76 3_54_75 3_77_74 5_245_295 5_245_294 5_244_294 5_244_295 4_123_147 4_122_146 3_64_73 3_59_75 3_57_81 3_82_74 3_85_80 3_86_81 3_57_82 3_56_73 3_75_82 3_70_74 3_69_73 3_68_75 3_55_79 3_68_73 3_54_73 3_55_73 3_57_73 3_58_81 3_59_72 3_60_72 3_59_73 3_58_72 3_65_79 3_60_74 3_75_74 3_61_74 3_62_76 3_80_75 3_64_72 3_58_73 3_58_75 3_82_76 3_61_75 3_62_73 3_60_73 3_61_72 3_58_82 3_63_73 3_66_74 3_56_82 3_70_73 3_54_82 3_59_80 3_72_73 3_60_82 3_60_81 3_63_81 3_58_79 3_61_79 3_79_81 3_55_74 3_68_72 3_70_84 3_65_72 3_65_73 3_67_73 3_66_73 3_55_75 3_55_77 3_81_82 3_54_74 3_71_73 3_54_77 3_65_75 3_78_80 3_64_75 3_54_81 3_54_79 3_54_80 3_58_80 3_54_78 3_69_77 3_59_78 3_62_81 3_56_74 3_56_75 3_67_78 3_56_76 3_57_76 3_55_76 3_55_80 3_56_78 3_57_80 3_56_80 3_57_79 3_57_75 3_55_81 3_57_74 3_76_81 3_55_82 3_74_73 3_74_79 3_78_77 3_88_79 3_53_82 3_71_77 3_70_77 3_54_83 3_72_72 3_64_79 3_59_74 3_58_74 3_60_75 3_62_75 3_63_75 3_62_74 3_63_74 3_65_76 3_58_76 3_58_77 3_60_76 3_66_80 3_59_76 3_62_77 3_59_81 3_60_79 3_61_77 3_61_78 3_60_78 3_63_76 3_60_77 3_66_75 3_67_75 3_65_77 3_68_76 3_69_75 3_69_76 3_65_78 3_66_79 3_69_79 3_59_82 3_65_80 3_61_81 3_62_80 3_63_82 3_68_80 3_69_81 3_68_81 3_71_81 3_61_82 3_73_80 3_62_82 3_65_82 3_64_81 3_68_82 3_71_72 3_73_72 3_71_79 3_72_79 3_72_80 3_72_74 3_72_75 3_72_82 3_73_74 3_73_75 3_73_82 3_73_78 3_70_81 3_74_82 3_74_76 3_64_83 3_64_82 3_75_73 3_76_73 3_76_75 3_77_73 3_79_74 3_81_74 3_82_75 3_75_81 3_68_83 3_70_83 3_69_83 3_81_75 3_81_77 3_79_82 3_80_81 3_82_77 3_84_76 3_84_74 3_82_79 3_86_79 3_86_77 3_86_76 3_87_75 3_85_82 3_87_81
+Antiochia	General Yazgan Sk. No:3, Beyoğlu	2897390	4102896	1	9
+Antmare Otel	18000 Sokak No:28/1, Çeşme	2638103	3825608	4	9
+MediaMarkt Antalya	Migros AVM, Atatürk Blv. No:3 No:18, Konyaaltı	3065955	3688272	33	9
+Antik Restaurant	Unnamed Road, Fethiye	2908713	3657537	1	9
+Antalya Müzesi	Konyaaltı Caddesi 84C, Muratpaşa	3067970	3688560	21	9
+Antalya Öğretmenevi	3801. Sk. No:2, Kepez	3066354	3690305	4	4
+Antalyaspor stadı	3804. Sokak 2FE, Muratpaşa	3066676	3688911	24	9
+The Suites Antalya	34. Sk. No:9, Konyaaltı	3061308	3685275	4	4
+Renault Antoto	121. Sokak 8/1, Konyaaltı	3059885	3684546	33	9
+Hotel Antroyal	Güllük Cd. No:66, Muratpaşa	3069473	3689130	4	9
+Tasarı Antalya	Muratpaşa Mahallesi, Şarampol Cd. Karadeniz İŞH Muratpaşa Mahallesi	3070050	3689465	10	9
+The Marmara Antalya	Lara Cd. No:56, Muratpaşa	3073864	3685676	4	9
+Platin Antalya	Bülent Ecevit Blv. 43B, Muratpaşa	3075445	3685802	33	9
+Antalya Balıkevi	Çağlayan Mahallesi Eski Lara Yolu &, 2057. Sk. No:2, Muratpaşa	3077295	3684900	1	9
+Dentgroup Antalya	Barınaklar Blv. No:130/B, Muratpaşa	3078340	3685632	6	9
+Antalya Lisesi	Antalya Lisesi, Atatürk Caddesi 45, Muratpaşa	3070948	3688379	10	9
+IKEA Antalya	Antalya Caddesi 14, Kepez	3076966	3691409	19	9
+Antep Sofrası	İnönü Caddesi 18, Güngören	2887387	4101437	1	9
+Antipasto Mersin	13. Cd, Yenişehir	3458335	3680134	1	4
+Antmen Bisiklet	Atatürk Cd. No:74, Akdeniz	3462163	3678991	33	9
+Antik Kemer	kirazlı yolu caddesi no 84/1, Kuşadası	2730697	3783651	1	9
+Cafe Antre	Melek Girmez, Tahsinağa Sk. No:30, Ürgüp	3491226	3863101	2	9
+Antakya Restaurant	Divan-1 Ali Sok. No:12 A, Fatih	2896821	4100840	1	9
+Antebi Restaurant	Operatör Cemil Topuzlu Cd. No:36, Kadıköy	2905188	4097162	1	9
+Antigoni Restaurant	Yalı Cd. no:4/A, Adalar	2906969	4088084	1	9
+Anthemis Hotel	Hacı Tahsin Bey Sk. No:11, Fatih	2897519	4100864	4	9
+Pera Antakya	Balyoz Sok. No:14, Beyoğlu	2897474	4103099	1	9
+Antique Pizzeria	Sahne Sk. No:22, Beyoğlu	2897711	4103482	1	9
+Antica Locanda	Satışmeydanı Sok. No. 12, Beşiktaş	2904357	4106786	1	9
+Antre Cadde	Ertokuş Cd. No:3, Isparta	3054459	3778233	3	9
+Antre Gurme	Eskişehir Karayolu No:38, Kütahya	3000672	3944520	1	9
+Antelope Cafe	Akif Sk. Kat3, Selçuklu	3252174	3800882	2	9
+Ovali Antakya	İskenderun Yolu Üzeri 5. Km, Antakya	3617910	3625450	33	9
+Mado Antepia	Mustafa Bencan Cad Çarşı A1 Blok No : 4, Şahinbey	3730151	3698158	1	9
+Antep Sepeti	Gümrük Cd, Şehitkamil	3738439	3706414	33	9
+Antik Depo Zarbali	Atatürk Blv. No:221, Ayvalık	2669438	3932378		9
+Antik Hotel Edirne	Maarif Cd. no:6, Edirne	2655187	4167649	4	9
+Opera Hotel Antalya	422. Sk. No. 8, Konyaaltı	3063930	3686591	4	4
+Chief Of Muscles Antalya	5. Sokak No:5, Konyaaltı	3064026	3687255	24	9
+Dentgroup Antalya Konyaalti	563. Sk. No:2/A, Konyaaltı	3064346	3687416	6	4
+Antalya Dent Smile	Atatürk Blv. No:47 D:41, Konyaaltı	3064564	3687665	6	9
+Sephora Antalya Migros	Atatürk Blv. MIGROS AVM No:3, Antalya	3065964	3688284	33	9
+Antalya Migros Avm	Atatürk Blv. NO:249, Antalya	3065885	3688312	19	9
+levent börekçilik antalya	07985, Konyaaltı Cd, Antalya	3065195	3688004	33	9
+Mercure Antalya Konyaaltı	Belediye Cd. No: 35, Konyaaltı	3065096	3687294	4	9
+Sur Yapı Antalya	"Kepez Mahallesi, Antalya, Türkiye"	3064974	3693809		9
+Rixos Downtown Antalya	Sakıp Sabancı Blv, Muratpaşa	3067450	3688611	4	9
+Antalya Arabuluculuk Merkezi	Antalyaspor Stadı Altı, İsmail Baha Sürelsan Cd. No:4, Muratpaşa	3066730	3688890		9
+Crowne Plaza Antalya	Akdeniz Blv. 304. Sokak, Konyaaltı	3063104	3685828	4	9
+Antalya 20 noter	Liman Mahallesi Barış Manço Caddesi Mimsa Sitesi C Blok D:101, Konyaaltı	3061806	3685276		9
+Antalya Atış Poligonu	Sarısu Mahallesi, 159. Sokak No:1, Konyaaltı	3058982	3684468		9
+Metro Market Antalya	Sarısu Mahallesi 154 Sokak No:4, Konyaaltı	3059495	3684207		9
+Antalya Golf Club	Belek Turizm Merkezi Üçkum tepesi mevkii Yeni mahalle No: 22, Serik	3099316	3686709		9
+Asil Restaurant Antalya	Atatürk Cd. 515-1, Serik	3100452	3687670	1	9
+Antalya Yıldız Medstar	220. Sokak 19, Muratpaşa	3068482	3689423	6	9
+Antalya Hayvan Hastanesi	Bahçelievler Mh. 138 sk .Nihat ege apt 9/A, Muratpaşa	3068829	3688693	33	9
+Antalya Birey Koleji	Termesos Blv. No:55, Muratpaşa	3073435	3690357	10	9
+Dünyagöz Hospital Antalya	Yıldırım Beyazıt Cd. No: 93, Kepez	3069356	3691813	5	9
+Künefe Şöleni Antalya	Karşıyaka Mahallesi, Sakarya Bulvarı Okutan İş Merkezi, No:266/B, Kepez	3070407	3691851	33	9
+Antalya Devlet Tiyatrosu	Muratpaşa, Evliya Çelebi Cd Muratpaşa/Antalya	3070276	3690037		9
+Antalya Telefon Tamiri	78. Sokak 20D, Muratpaşa	3069903	3689260	33	9
+Antalya Toy Museum	Yat Limanı Sok No:112, Muratpaşa	3070180	3688556	21	9
+ING Antalya Şubesi	Adnan Menderes Blv. No:11, Muratpaşa	3070377	3689376	12	9
+Hasan Antalya Restaurant	20. Sokak Zincirli Han İçi numara 10, Muratpaşa	3070534	3688745	1	9
+Antalya Kültür Sanat	Şht. Binbaşı Cengiz Toytunç Cd. No:60, 07100, Muratpaşa	3070487	3688827	21	9
+Sponge Pub Antalya	İzmirli Ali Efendi Sokak 27, Muratpaşa	3070467	3688530		9
+Göz Balık Antalya	Lara Cd. no:113/A, Muratpaşa	3073499	3685799	1	9
+Selfie Park Antalya	1964. Sokak 37, Muratpaşa	3076097	3684870		9
+Espressolab Antalya Lara	Beyaz Dünya İş Merkezi, Fener Cd. No:15, Muratpaşa	3076138	3685109	2	9
+On Hotel Antalya	2050. Sk. NO:2, Muratpaşa	3077073	3684857	4	4
+AteŞ VeterİNer Antalya	2043. Sk. kılıç apt No:9 kat:1, Muratpaşa	3078005	3685649	33	9
+Tourist Hotel Antalya	Bayındırlık Cd. no :5, Muratpaşa	3079979	3685032	4	9
+Antalium Premium Mall	Lara Kundu, Lara Turizm Yolu, Aksu	3088272	3685759	19	9
+Odin Pub Antalya	Paşa Cami Sk. No:29, Muratpaşa	3070594	3688446		9
+Kosa Otel Antalya	Garden Kaleiçi, Kandiller Sokak 4, Muratpaşa	3070803	3688532	4	9
+Casa Sur Antalya	Kaleiçi, Kocatepe Sokak 25, Muratpaşa	3070833	3688486	1	9
+Pro Dj Antalya	405 Sokak Mehmet Ali Gönen İş Merkezi Kat:1 No:19, Muratpaşa	3070607	3688857		9
+Antalya Büyükşehir Belediyesi	Adnan Menderes Bulvarı 20, Muratpaşa	3071054	3689554		9
+Ford Otokoç Antalya	Serik Cd. No: 301, Kepez	3077855	3691566	33	9
+Kosifler Oto Antalya	Serik Cd. Havaalanı Yolu No:57 D:57, Kepez	3077680	3691468	33	9
+MediaMarkt Mall of Antalya	Serik Cd. Yanyolu, AVM Mall Of Antalya, Kepez	3078664	3692085	33	9
+Meşhur Antep Kebapçısı	Barbaros Cd. No:20/A, Alanya	3208788	3649645	1	9
+Otorapor Antalya Serik	Serik Cd. 93-89	3110053	3691213	27	9
+Antik Ev Kozbeyli	Küme evleri no:191, Foça	2689494	3871456	1	9
+Kemeraltı Antikacılar Çarşısı	874. Sk. 17 H, Konak	2713382	3841931	33	4
+Grand Ant Hotel	Küçük Langa Cd. No:9, Fatih	2895279	4100702	4	9
+gen antik cafe	Hızır Çavuş Köprübaşı Sk. no:11b, Fatih	2894807	4103239	33	9
+Antik Hotel Istanbul	Mimar Kemalettin Mahallesi, Sekbanbaşı Sk. No:6, Fatih	2896300	4100867	4	9
+Kadirga Antik Hotel	Katip Sinan Sok. No:16, Fatih	2897054	4100587	4	9
+Ozer Jewelry & Antiques	Mısır Çarşısı No :82, Fatih	2897144	4101587	33	9
+Antik Cafe Gülhane	Antik Cafe, Güzelsanatlar Sk. NO:15, Fatih	2897825	4101032	1	9
+Marie Antoinette Chocolatier	Barbaros Blv. No:2, Beşiktaş	2901671	4106681		9
+Hatay Antakya Dönercisi	6058. Sk. No:4/A, Pamukkale	2909603	3774318	1	4
+Antalya Toplum Koleji	Palmiye Cd. No 10/A, Döşemealtı	3064556	3701868	10	9
+Palm City Antalya	ALTINKALE MAH. PALMİYE CAD. DÖŞEMEALTI	3063744	3701749	32	9
+Antique Terrace Hotel	Goreme Kasabasi, Nevşehir	3482750	3863999	4	9
+Ankara Antiques and Ankasanat	Cinnah Cd. No:47, Çankaya	3285703	3989332	21	9
+Ada Antik Otel	Malul Gazi Cd. No:7, Adalar	2913304	4087220	4	9
+Mecitin Antakya Mutfağı	Şemsettin Günaltay Cd. no 175, Kadıköy	2908062	4097477	1	9
+Antep Tatlı Dünyası	Fatih Sultan Mehmet Cd. No:9-A, Beykoz	2908798	4109335	33	9
+Antares Sanat Merkezi	Afra Cd, Ankara	3282246	3996967		9
+Antakya Doğa Okulları	Defne/Hatay, Antakya	3612276	3621769	10	9
+Sinop Antik Otel	Ordu Cd, Sinop	3512469	4201556	4	9
+Midyat Antik Otel	Batman Yolu Uzeri 7 Km, Midyat	4135815	3750701	4	9
+voco Antalya - Konyaalti by IHG	642. Sk. No: 28, Konyaaltı	3064950	3687559	4	4
+Antalya Il Saglık Mudurlugu	"Atatürk Bul No: 74, Arapsuyu", Konyaaltı	3064951	3687982		9
+Antalya Şoförler ve Otomobilciler Odası	Adnan Selekler Caddesi 14, Kepez	3066172	3691598		9
+Erasta Antalya Alışveriş Merkezi	Dumlupınar Bulvarı 49, Kepez	3066421	3690691	19	9
+Vakıfbank Soğuksu Antalya Şubesi	Kazım Karabekir Cd. No: 76, Muratpaşa	3068025	3689359	12	9
+Vakifbank Antalya Adliyesi ATM	Dumlupınar Blv. No:175, Muratpaşa	3066616	3689518	13	9
+Istek Antalya Konyaalti Okullari	1257. Sokak No:4, Konyaaltı	3062201	3688558	10	9
+Kral Künefe - Konyaaltı Antalya	Atatürk Blv. No:165A, Konyaaltı	3063403	3686505	33	9
+Antalya Bölge Liman Başkanlığı	Liman Cd. No:20, Konyaaltı	3061313	3684267		9
+Antalya Orman Bölge Müdürlüğü	714. Sk. No:11, Muratpaşa	3068982	3690054		4
+MediaMarkt Antalya MarkAntalya AVM	84 Abdi İpekçi Caddesi, Muratpasa	3070336	3689238	33	9
+Kuveyt Türk Antalya Şubesi	Tahılpazarı Mah. Adnan Menderes Bulv. No: 19/C-D, Muratpaşa	3070486	3689416	12	9
+Böğürtlen Pasta evi ANTALYA	Tahılpazarı mah. Adnan menderes bulv. Halil altuniş işhanı no 21:1, Muratpaşa	3070498	3689421	33	9
+Ziraat Katılım Antalya Şubesi	TC Ziraat Bankası Sit, Kazım Özalp Cd, Muratpaşa	3070394	3689029	12	9
+Burger King - Antalya Işıklar	Fevzi Çakmak Cd. No:11, Muratpaşa	3070850	3688079	3	9
+Residence Inn by Marriott Antalya	Burhanettin Onat Cd. NO:76, Muratpaşa	3071718	3688019	4	9
+İdis İşitme Cihazları-Antalya	48 Metin Kasapoğlu Cd, Muratpaşa	3072381	3686782	33	9
+Andepol Antalya Dental Polyclinic	Antalya Dental Clinics, İsmet Gökşen Cd. No: 54/A, Muratpaşa	3073557	3685883	6	9
+Veni Vidi Göz Antalya	Sinanoğlu Cd, Muratpaşa	3074566	3685993	6	9
+Antalya Lara Tenis Kulübü	Zeybek Sk. No 117, Muratpaşa	3079367	3687384		9
+Holiday Inn Antalya Lara	Lara, 2290. Sk, Muratpaşa	3080376	3685265	4	9
+Antalya Akdeniz Dental Clinic	1358. Sk. Premier Plaza D:1 B Blok, Muratpaşa	3072209	3688825	6	9
+Hampton by Hilton Antalya Airport	Serik Cd. No:25/B, Kepez	3076735	3690863	4	9
+Antalya Ticaret ve Sanayi Odası	Gazi Bulvarı 481, Kepez	3075917	3690208		9
+Ziraat Bankası Kepez Antalya	Yeşilırmak Cd. No:27A, Kepez	3071486	3691679	12	9
+Lc Waikiki Antalya Alanya	Atatürk Bulvarı 29A, Alanya	3199726	3654408	33	9
+Antalya Manavgat Tepsi. Restaurant	Sorgun Bulvarı 39a, Manavgat	3142903	3678204	1	9
+Park Antik Bahce Mobilyalari	D100 Üzeri No:84, Büyükçekmece	2854765	4101501	33	9
+Antea Palace Hotel & Spa	Kucuk Ayasofya, Cinci Meydanı Sok. no:16, Fatih	2897055	4100346	4	9
+Faust Coffee & Antique Shop	Yukarıbahçelievler mah. 13.sokak(eski 26. sok.) No:3/A, Çankaya	3282314	3992126	2	9
+Antares Alışveriş ve Yaşam Yıldızı	Afra Cd 1/A, Keçiören	3282092	3996965	19	9
+MediaMarkt Ankara Antares AVM	1/48 Halil Sezai Erkut Cad, Keçiören	3282064	3996989	33	9
+Luwi Antakya Boutique Hotel	Kurtuluş Cd. No:32/1, Antakya	3616264	3619837	4	9
+QNB Finansbank Antakya Subesi	Yavuz Sultan Selim Cd. Zülfiye Ökten İş Hanı No:4 A Blok No:4, Antakya	3616631	3620870	12	9
+Ziraat Bankasi Demre/Antalya Subesi	Ertuğrul Günay Cd. No:28A, Demre	2998806	3624159	12	9
+Ziraat Bankası Kaş/Antalya Şubesi	Andifli Mahallesi Atatürk Bulvari No: 19 / 1 07580 Kaş Antalya	2963896	3620078	12	9
+Antalya Ağız ve Diş Sağlığı Hastanesi	75. Yıl Cd. No:148, Kepez	3064690	3691576	5	9
+Skyline Travel Maviyesil Antalya Turizm	Fabrikalar Mah. Namık Kemal Bul.No:7 Kepez Otomotiv Sitesi Kat:2	3068105	3690749		9
+Ziraat Bankası Kınık/Antalya Şubesi	Kınık Mahallesi Belediye (Merkez) Caddesi No: 5 A 07960 Kaş Antalya	2932009	3635170	12	9
+Ziraat Bankası Kumluca Antalya Şubesi	Hasan Tuna Cd No:14, Kumluca	3028438	3636733	12	9
+Ziraat Bankasi Uncali Antalya Subesi	Uncalı Mh. Gazi Mustafa Kemal B No:121, Konyaaltı	3062586	3688145	12	9
+Ziraat Bankası Kemer/Antalya Şubesi	Yeni Mahallesi Dr.Derviş Eroğlu Dörtyol Bulvari No: 54 / 1 07980, Antalya	3054988	3660035	12	9
+Türkiye İş Bankası Anafartalar Caddesi Antalya	Güllük Cd. No:78A, Muratpaşa	3069388	3689288	12	9
+Yapi Kredi Antalya Sanayicarsi Subesi	678. Sk. No:9, Muratpaşa	3069351	3690644	12	4
+Antalya İl Tarım ve Orman Müdürlüğü	Tarım Kampüsü, Vatan Blv. 2 A, Muratpaşa	3068666	3690260		9
+Antalya Ozalit Dijital Baski Merkezi	Milli Egemenlik Cd. No:53, Muratpaşa	3070193	3689103		9
+Ziraat Bankası Kırcami/Antalya Şubesi	Yeşilbahçe Mahallesi Avni Tolunay Caddesi No: 80 A 07160 Muratpaşa, Antalya	3073348	3687043	12	9
+Antalya Çiçek Düğün ve Davet Organizasyon	Güzeloba Mh. Rauf Denktaş Caddesi, Muratpaşa	3079142	3686196	33	9
+BarbersTown Erkek Kuaförü Isiklar Antalya	barbaros mah. atatürk cad. alioğuz konuk işhanı, no:40 D:110, Muratpaşa	3070850	3688575	33	9
+Garanti BBVA Antalya Ticari Şubesi	Tarım Mah. Aspendos Bulv. B Blok No: 84/A, Muratpaşa	3074320	3688939	12	9
+Kuveyt Türk Antalya Ticari Şubesi	Aspendos Blv. No: 69/E, Muratpaşa	3074135	3688931		9
+Antalya Büyükşehir Belediyesi Şehir Tiyatroları	Cebesoy Cd. No:13, Muratpaşa	3071218	3688804		9
+DoubleTree by Hilton Antalya City Centre	Adnan Menderes Blv. No:61, Muratpaşa	3071045	3689677	4	9
+Ziraat Bankası Alanya/Antalya Şubesi	Çarşı, İzzet Azakoğlu Cd. No:50, Alanya	3200062	3654179	12	9
+Antique Roman Palace Museum Hotel	Atatürk Cd. No:31, Alanya	3204018	3653185	4	9
+Efes Urfa Antep Yörükoğlu Restaurant	Atatürk Cd. No:81/C, Selçuk	2737085	3795219	1	9
+Ziraat Bankası Döşemealtı/Antalya Şubesi	Bahçeyaka Mahallesi Atatürk Caddesi No: 475 07190 Döşemealtı Antalya	3060115	3702058	12	9
+Ziraat Bankasi Korkuteli Antalya Subesi	Mehmet Akif Ersoy Bl No:6, Korkuteli	3019861	3706686	12	9
+Ziraat Bankası Akseki/Antalya Şubesi	Demirciler Mahallesi Ömer Duruk Caddesi No: 8 B 07630 Akseki Antalya	3178908	3704693	12	9
+Media Markt Antakya Primemall AVM	Şükrü Balcı Cd. Primemall AVM No:203, Antakya	3613686	3622908	33	9
+Antebin İçi - Yöresel Gaziantep Yemekleri	Adnan İnanıcı Cd. Sakıcı Plaza, Şehitkamil	3733775	3707611		9
+Tayanç GYM │ Fitness │ Spor Salonu │ Antalya	Atatürk Blv. No:25 D:F, Konyaaltı	3065097	3687971	24	9
+Antalya Pilot Garage Kepez Otogar Şubesi	Kanal Mah. 4721 Sok. Çürek Apt, No: 13/4, Kepez	3067106	3692233	27	9
+Four Points Flex by Sheraton Antalya Lara	Caglayan Mh. Bulent Ecevit Blv No:144, Muratpasa	3077571	3685822	4	9
+Yaykoop Kadıköy Kitabevi/Antika Kitap Kafe	Caferağa, Tellalzade Sk.,Kadıköy	2902627	4098924	2	9
+Garanti BBVA Antalya Organize Sanayi Şubesi	Aosb1Kısım Mah. Atatürk Bulv. Antalya OSB Alışveriş Merkezi No: 18, Döşemealtı	3061362	3707965	12	9
+DoubleTree by Hilton Antalya Kemer - All-Inclusive Resort	Atatürk Blv. No:28/1, Kemer	3055879	3661110	4	9
+Büyük Ustalar Satranç Kulübü Antalya Satranç Merkezi	Hızır Reis Caddesi 34, Muratpaşa	3068717	3688933		9
+Antalya Buyuksehir Belediyesi Kent Tarihi ve Tanitimi Dairesi Baskanligi	Yeni Kapı Sk. No:6, Muratpaşa	3070751	3688173		9
+Antalya112	Kultur Mahallesi, Kepez	3066330	3690377		9
+antalyatesbih.com	2. İnönü Sokak 15, Muratpaşa	3070721	3688696	33	9
+Madam Antula	Doğan Öz Cad, Değirmenler Sk, Bozcaada	2607126	3983168	1	9
+Antik Mutfak	Şht. Emniyet Müdürü Ertan Nezihini Turan Cd. No:38, Edirne	2657054	4166521	3	9
+Antik Cafe	Tahmis Çarşısı Sk, Edirne	2655461	4167579	2	9
+Baklavaci Anteplioğlu	Atatürk Blv. No:123, Ortaca	2876898	3683711	2	9
+PUUFU Antalya	470. Sk. No: 7 D:E, Konyaaltı	3064035	3686620	33	4
+Antalya Teknokent	Kepez	3064592	3690008		4
+Antalya Koleji	331. Sokak 6/8, Muratpaşa	3066880	3689949	10	9
+Antalya Tango	Çakmaktepe Apartmanı, Çamlık Cd No: 18/B, Konyaaltı	3063544	3686913		9
+Babylon Antalya	Çandır Caddesi 55, Konyaaltı	3058582	3684977	1	9
+Antalya Muratpaşa	Muratpaşa	3069345	3689664		4
+Antalya Raf	Sokullu Cd, Muratpaşa	3069410	3689931	33	9
+Antalya Saat	Tonguç Caddesi 25, Muratpaşa	3069190	3689464	33	9
+Antalya SambaPOS	Saray Apt. No:28/B, Tonguç Cd, Muratpaşa	3069180	3689435	33	9
+Antalya Otokontrol	Gazi Bulvarı 88, Muratpaşa	3068788	3690751		9
+Antalya Mobilya	677. Sk. Sanayi Sit. Ahşap İşleri Böl No:26, Muratpaşa	3069591	3690781	33	9
+Antalya Ekmek	2059. Sokak 11, Muratpaşa	3077599	3685227	33	9
+Antmak Mühendislik	Fatih Caddesi 53E, Muratpaşa	3069897	3690778		9
+Antalya Escape	Kışla mah. 53. sok. Şimşek apt. No: 10/A, Muratpaşa	3070059	3688737		9
+Antalya Reklam	Kızılsaray Mh. 78. Sk. Dolaplıdere Cd. Marlalılar Apt, No:46/6, Muratpaşa	3070085	3689357		9
+ForFun Antalya	Şirinyalı Mahallesi, İsmet Gökşen Caddesi, No: 1/A (Akra Park Otel, Muratpaşa	3072807	3686549		9
+Turyap Antalya	Kırcami Mah. Perge Bulvarı Emine Melli İş Merk. C Blok No:71/201, Muratpaşa	3073574	3687736		9
+Antalya MÜSİAD	Meydankavağı Mah., Perge Bulv. No 50/1, Muratpaşa	3073687	3687910		9
+Antalya Hukuk	Fener, Fener Mah. Lara Cad, 1964. Sk. No:27 Antalya Evleri Sit No:27, Muratpaşa	3075475	3684993		9
+Platin Antalya	839. Sk. No:17, Muratpaşa	3071151	3689818		4
+Antalya Homes	Barınaklar Bulvarı 5, Muratpaşa	3076285	3685196		9
+Platform Antalya	2107. Sk. SOSYAL TESİS No:25 NO: 25, Muratpaşa	3078758	3685469	1	9
+Smile Antalya	Kemerağzı Mah. Yaşar Sobutay Bulvarı, Tekin Plaza No:304 D:23, Aksu	3086264	3685841	6	9
+Arena Antalya	Balık Pazarı Sokak 16, Muratpaşa	3070554	3688433		9
+Antalya Kuyumculuk	Ali Çetinkaya Cd. NO:38/A, Muratpaşa	3071131	3688878	33	9
+Mall Of Antalya	Serik Cad No: 309, Kepez	3078610	3692082	19	9
+Antalya Park	Palmiye Sk. No:14, Aksu	3080688	3694054		9
+Antep Sofrasi	Mithatpaşa cad. 79 A, Mithatpaşa Cd. No:79, Güzelbahçe	2691684	3838250	1	9
+Antep Sofrasi	Akşemsettin Cd. No:3 D:B, Fatih	2894331	4102128	1	9
+Antep Sofrası	İçerenköy İçerenköy Polis Karakolu yanı 76, Ataşehir	2911923	4097319	1	9
+Antep Sofrasi	Sarıkamış	4259368	4033314	1	4
+Hasbul Antalya	Atatürk Cad Türkyılmaz Sitesi No: 160, Alanya	3210509	3648423	17	9
+Antique Hills	Kılıçarslan Cd. No:156, Alanya	3215261	3649745	4	9
+Şehri Antep	Limonluk, İsmet İnönü Blv. No:294, Yenişehir	3459922	3679320	33	9
+Antika Döner	Atatürk Cd, Tarsus	3489058	3691674	3	9
+Ante Mimarlık	Mehmet Alagaş Apt, Caher Dudayev Blv No:93 D:1, Karşıyaka	2708623	3847018		9
+Antep Kebap	Fırın Sk. 18/B, Kadıköy	2907272	4097364	1	9
+Antepli Acıktım	Şahin Cd. No:15, Küçükçekmece	2877508	4101105	1	9
+Anteplioğlu Baklava	Sivas 1. Cadde 50, Sarıoğlan	3550132	3872525	33	9
+Berol Antik	Çukur Cuma Cd. 44/1, Beyoğlu	2898058	4103170	33	9
+Antebi Koşuyolu	Elysium Elit Koşuyolu, Şeyh Galip Sk. B No: 2/1A, Kadıköy	2903743	4100594	1	9
+Ant Teknik	Burhaniye Mah. Beybostanı Sk. No. 45 Burhaniye Mah, Beybostanı Sk., Üsküdar	2904956	4103388		9
+Anthill Residence	İncirli Dede Cd. No:6, Şişli	2897585	4105683	32	9
+Helen Antik	Şakayık Sok. No: 26/A, Şişli	2899512	4105020	33	9
+Antalya Marble	1. Cd. Organize Sanayi Bölgesi No:17, Döşemealtı	3060977	3708576		9
+Antakya Dürüm	Esat Cd. 81 A D:C, Çankaya	3286320	3990973	1	9
+Antisosyal Cafe	Azerbaycan Caddesi 25A, Çankaya	3282613	3993145	2	9
+Antrium Residence	Saray Mahallesi D.r Adnan büyükdeniz Caddesi, Harput Sk. No:2, Ümraniye	2911795	4103422	4	9
+Antik Meyhane	Küçükbakkalköy, Kayışdağı Cd. no:213, Ataşehir	2914388	4097828		9
+Antik Center	elmalıkent mahallesi eşref bitlis caddesi, Nardalı Sk. no:14, Ümraniye	2909859	4103796	33	9
+Antebin içi	Begonya Sk. 10/1 Watergarden, Ataşehir	2909981	4099759	1	9
+Baklavacı Anteplim	Özgürel Apartmanı No:12/B, Cumhuriyet Cd, Bolu	3160376	4073006	33	9
+Antebia Künefe	Ragıp Tüzün Cd. No:99, Yenimahalle	3281355	3996486	33	9
+Antik Künefe	Antik Künefe, Yozgat Blv. D:45G, Keçiören	3282412	4000696	33	9
+Mutlu Antika	Paşa Cd. 58 / B, İzmit	2996490	4076703	33	9
+Antikkapı Restoran	Güneş Cd. No:20, İzmit	2989135	4075972	1	9
+Antik Atölye	Şantiye Sok No: 20, Düzce	3115117	4089900	33	9
+Türkan Antakya	Muammer Aksoy Caddesi 70, Defne	3613156	3619803	1	9
+Gişe Antakya	Harbiye Yolu, 1 cad Üzeri, Defne	3614754	3617888	1	9
+Mualla Antakya	Çiçek 1. Sokak 2, Antakya	3616126	3619864	2	9
+Ouzmobile Antakya	Kemal Paşa Cd. 2 / C, Antakya	3616196	3620279	33	9
+Rosinante Antakya	Çankaya Konakları Çaprazı, Güllübahçe Mah. Atilla CAD, Kurtuluş Cd., Antakya	3616222	3619814		9
+Antakya Municipality	Yüzbaşı Asım Cd No:6, Antakya	3615920	3621560		9
+Vaha Antakya	2672 Sokak no3, Antakya	3616978	3625238	2	9
+Antep Sarayi	Nolu Cadde No:80/1, Şahinbey	3740844	3705800		9
+Antika Traktör Müzesi	Kore Kahramanlar Cd. no: 29, Gelibolu	2666683	4040707	21	9
+Antik Rıdvan Otel	1015. Sk. No:10, Çeşme	2630429	3832121	4	4
+Foça Antik Otel	Reha Midilli Cd. No:154, Foça	2675390	3867379	4	9
+Altınoluk Antandros Parkı	Altınoluk köyü, Edremit	2673830	3957804	20	9
+Altınoluk Antandros Parkı	Altınoluk köyü, Edremit	2674439	3956866	20	9
+Cafe Caramel Antika	Barbaros Cd. Merkez sok, Ayvalık	2669363	3931709	2	9
+Antik Apart Hotel	161. Sokak 11, Marmaris	2826184	3685071	4	9
+Dilan Polat Antalya	Belediye Cd. 55 A, Konyaaltı	3065002	3687004	33	9
+Antalya Dance Academy	Arapsuyu Mh. 621. Sk. B Blok No:2 Süyek Seçkinler Sitesi, Konyaaltı	3065401	3687698		9
+Antalya Bilim Koleji	3818. Sk. No:4, Kepez	3065845	3690207	10	4
+EVYAP GROUP Antalya	3805. Sk. No:42/A, Kepez	3065590	3690290		4
+Elegant Plaza Antalya	4261. Sk. No : 4, Kepez	3064492	3691205		4
+Yumak Otomotiv Antalya	Şafak Mahallesi, Akdeniz Sanayi Sitesi 5006.Sk No :130, Kepez	3064209	3692360	27	9
+Dokuma Antray Durağı	Namık Kemal Bl. No:7 D:6, Kepez	3068098	3690746		9
+Ant Apart Hotel	Ölüdeniz Mahallesi, Fethiye	2915051	3657519	4	9
+Antalya Akdeniz SRC	Orhan Veli Cd. No:2 Kat:2, Kepez	3068253	3690731	10	9
+Antalya 10 Noteri	Kazım Karabekir Caddesi 64, Muratpaşa	3068011	3689280		9
+Moon Garden Antalya	Tarık Akıltopu Caddesi 1, Muratpaşa	3067469	3688481	1	9
+Antalya Spor Salonu	2 Cad, Muratpaşa	3067329	3688855	24	9
+Wild Park Antalya	Dumlupınar Blv. No:203, Muratpaşa	3066080	3687893	32	9
+Yeşilköy, Kaş, Antalya	Yeşilköy Mahallesi, Kaş, Antalya	2937103	3628295		9
+Şişçi Mücahit Antalya	Gürsu mah. 355 sk. No:19M, Konyaaltı	3062404	3686381	1	9
+Megasaray Westbeach Antalya	Gürsu Mah. Akdeniz Bulvarı No:192 Konyaaltı 36.860049362733925	3063349	3685971	4	9
+Maya Apart Antalya	326. Sk. No:1, Konyaaltı	3062732	3685866	4	4
+Antalya Yelken Kulübü	Akdeniz Bulvarı 53, Konyaaltı	3061885	3684706		9
+Metro Market Antalya	Altınova Sinan Mahallesi Antalya Caddesi No:1 D:No:1, Kepez	3076911	3691056		9
+Mercure Antalya Belek	KADRIYE MAHALLESI KADRIYE SK41, NO 2 D 117650964, SERIK, 7525 ANTALYA	3100665	3687313	4	9
+Era Göz Antalya	172. Sokak 11, Muratpaşa	3068585	3688874	6	9
+Antalya Melekler Akademi	Emrah Caddesi 61, Muratpaşa	3068740	3689205	10	9
+Hayal Kahvesi Antalya	Konyaaltı Caddesi 25, Muratpaşa	3069095	3688416	1	9
+Ant Osgb Antalya	Gazi Bulvarı 88, Muratpaşa	3068846	3690770	6	9
+Memorial Antalya Hastanesi	Zafer Mah. Yıldırım Beyazıt Cad. No: 91, Dokuma, Kepez	3069358	3691764	5	9
+Antalya Business Hotel	703. Sk. No:1/101, Muratpaşa	3069810	3690944	4	4
+Ekmel Mobilya Antalya	692. Sk. no:25, Kepez	3069480	3690820	33	4
+Soho Club Antalya	1516. Sk. No:11, Muratpaşa	3072828	3686378		4
+KIYI Restaurant Antalya	Selçuk Mah NO:168, Muratpaşa	3070128	3688544	1	9
+Anadolubank Antalya Şubesi	Hasan Subaşı Caddesi 30A, Muratpaşa	3070247	3689079	12	9
+İltem Antik Sahaf	55. Sk. No:1, Muratpaşa	3070016	3688777	33	4
+Printer Ofset Antalya	81. Sokak 24A, Muratpaşa	3070021	3689071		9
+Antalya Muratpasa Su	Tahıl Pazarı Mah.Şarampol Cad. Ömer Melli İş Hanı No:86a Muratpaşa, Antalya	3070336	3689155	13	9
+MAD Antalya Kapalıyol	461. Sk No:3B, Muratpaşa	3070382	3689086	33	4
+Antalya kına davet	Adnan Menderes Blv. no:2, Muratpaşa	3070419	3689452		9
+Antalya Kuyumcular Çarşısı	Şht. Binbaşı Cengiz Toytunç Cd, Muratpaşa	3070455	3688839	33	9
+Antalya Etnografya Müzesi	Mermerli Banyo Sk. No:20, Muratpaşa	3070393	3688334	21	9
+Patron Hotel Antalya	Uzun Çarşı Sokak 9, Muratpaşa	3070517	3688503	4	9
+Holly Stone Antalya	Kaleiçi Marina, İskele Caddesi 38/B, Muratpaşa	3070507	3688519		9
+Antalya Olgunlaşma Enstitüsü	Balıkpazarı Sk. No:3, Muratpaşa	3070552	3688449	10	9
+Antalya İNN HOTEL	Balikci Meyhanesi Kaleici, Hıdırlık Sokak 17, Muratpaşa	3070383	3688155	4	9
+Antalya Kamera Sistemleri	Demircikara Mahallesi 1429. Sokak 39, Muratpaşa	3071865	3688052		9
+Antera Dental Clinic	Terra City Yanı, Fener Mahallesi Falez Caddesi Kemerler Ap. K:1, Muratpaşa	3075544	3685239	6	9
+Remax Legend Antalya	Lara Caddesi 269, Muratpaşa	3076656	3684801		9
+Antlara Hayvan Hastanesi	2056. Sokak 29, Muratpaşa	3077044	3685167	33	9
+Örnekköy Halısaha / Antalya	Örnekköy / Lara, Muratpaşa	3080353	3684940	24	9
+Antalya Mega Hamam	2312. Sk. No:6, Muratpaşa	3080639	3685349	33	4
+ANTBİRLİK Primary School	1606. Sk. Pk:07200, Muratpaşa	3073449	3688610	10	4
+Ada Avantgarde Antalya	No. 83, Aspendos Blv, Muratpaşa	3074504	3689016	33	9
+Katılımevim Antalya Şube	Balbey Mah. İsmetpaşa Cad. Dölen İşhanı No:4, Muratpaşa	3070733	3688780		9
+English Time Antalya	Şht. Binbaşı Cengiz Toytunç Cd. NO:10 07040, Muratpaşa	3070590	3688862	10	9
+Amerikan Kültür Antalya	422. Sokak, Muratpaşa	3070629	3688977	10	9
+Öz Antalya Tur	Adnan Menderes Blv. Beyaz Saray Apt No 27 K:1 D:7, Muratpaşa	3070553	3689443		9
+TRT Antalya Mudurlugu	Aspendos Bul, Muratpaşa	3075996	3689672		9
+Agora Antalya AVM	Çağdaş Sokak 5, Kepez	3077226	3691469	19	9
+Antalya Vizyoner Koleji	Kızılarık Mahallesi 2816 Sokak No: 1A/A, Muratpaşa	3071927	3691317	10	9
+Antalya Gazi Mahallesi	Gazi Mah, Kepez	3071213	3694069		9
+Antalya Expo Center	25001 SOKAK NO:1/4, Aksu	3081663	3693996		9
+Porsche Center Antalya	Altınova Sinan Havaalanı Köprüsü Karşısı, Serik Cd. No:163, Kepez	3080234	3692942	33	9
+Antalya Belek Üniversitesi	Celal Bayar Cad No:5-6, Serik	3099938	3688577	11	9
+Meşhur ANTEP KEBAPÇISI	Hükümet Bulvarı 27, Efeler	2784401	3785009	1	9
+Antique Restaurant Side	Side Cd. No:52/1, Manavgat	3139454	3677332	1	9
+MediaMarkt Antalya Manavgat	2 8140 Sokak, Manavgat	3143670	3677720	33	9
+Antik Sahaf Kitabevi	3512. Sk. 8/B, Tarsus	3488851	3691670	33	4
+Zaka Antakya Döner	186. Sk. 5/B, Bornova	2720958	3845931	3	4
+Nayle Antik Kahvehane	521. Sk No:1, Edremit	2690920	3958523	2	4
+Antepli Ramazan Usta	286/6. Sk, Bayraklı	2718408	3845306	1	4
+Ot-Antik Park	5017 sokak no:19/A, Efeler	2776398	3784817	1	9
+Antep Kebap&Lahmacun	Türkocağı Cd. No:13, Nazilli	2832610	3791521	1	9
+Antares Kitap & Kahve	Bursa Cd. No:172, Mustafakemalpaşa	2840108	4004136	33	9
+Karagoz Antika Shop	Eski Aynalı Çarşı D:12, Osmangazi	2906297	4018468	33	9
+Antepli beyranci avcılar	Gümüşpala mahallesi E5 yanyol 184 numara, Avcılar	2872991	4098180	1	9
+Antephan Künefe Mahmutbey	Mahmutbey, Bosna Cd. No:2 M, Bağcılar	2883068	4105362	33	9
+Antephan Künefe Çerkezköy	Atatürk Cd. No:91, Çerkezköy	2799789	4129244	33	9
+Antepia Künefe İstanbul	Çamlıtepe Caddesi 6, Beylikdüzü	2862887	4099724	2	9
+Fener antik mezat	Yıldırım Oto Elektrik, Yavuz Selim Caddesi 57, Fatih	2894756	4103242	33	9
+Miço Antep Sofrası	Başvekil Cd. No:41 D:B, Fatih	2893206	4101302	1	9
+Galata Antique Hotel	Meşrutiyet Cd. No:119, Beyoğlu	2897324	4102866	4	9
+Antik Sofya Hotel	Küçük Ayasofya Mahallesi, Camii, N0 70Fatih	2897261	4100306	4	9
+Antique Turquoise Restaurant	Akbıyık Camii Sokak 22, Fatih	2898013	4100547	1	9
+Üsküdar Antikacılar Çarşısı	Bulgurlu Mescit Sokak 21, Üsküdar	2901785	4102345	33	9
+Antikacılar Sokağı / Üsküdar	Görümce Sokak 7, Üsküdar	2903019	4102451	33	9
+Anteplioğlu Kebap İskender	Merkez Mahallesi Küçükköy Yolu, Şafak Hastanesi Yanı No:7, Gaziosmanpaşa	2891292	4105943	1	9
+Has Antepli Kebap	Canan Tuncer sokak no 27/A, Sarıyer	2900081	4111687	1	9
+Ankutsan Antalya Fabrika	Antalya Organize Sanayi Bölgesi, 2. Kısım 22. Cad. No:6, Döşemealtı	3062317	3707407		9
+Em Sound Antalya	Atatürk Cd. No:608, Döşemealtı	3059960	3703892	33	9
+Kremna Antik Kenti	Bucak Çamlık Kremna	3068244	3749498	32	9
+Antre Gurme Kitchen	Isparta	3056534	3778128	1	4
+Antik Hatay Künefe	Aşagı kayabaşı mi, Dr. Sami Yağız Cd. D:e, Niğde	3467015	3796453	33	9
+Antik Stone House	Hacı Alibey Cd. No:40/1, Nevşehir	3479884	3863031	4	9
+Antik Cave House	Dolay 2. Sokak 22, Ürgüp	3490257	3863579	4	9
+Antep Eli Kebap	Timuçin Cd. no:23/B, Talas	3554329	3869817	1	9
+Firik Antakya Künefe	İzmir-2 Cd. No:35, Çankaya	3285150	3992150	1	9
+Antebin İçi Kayseri	Oymaağaç Mh. 5062.Cd. Kumsmall Avm No:44, Z215, Kocasinan	3542987	3877948	1	9
+Anteplioglu Baklava Kayseri	Kızılırmak Cd. 80/A, Melikgazi	3551074	3872433	33	9
+İznik Antik Kafe	Candarlı Ibrahim Paşa Türbesi karşısı, İznik	2972844	4042888	2	9
+Antephan Künefe Cevizli	Zuhal Cd. No:44B, Maltepe	2915717	4092133	33	9
+Antephan Künefe Sancaktepe	Atatürk Cd. No:327, Sancaktepe	2923995	4100834	33	9
+Ozsut Antares AVM	Afra Cd Antares AVM D:1/Z, Keçiören	3282158	3996964	2	9
+Kartepe Antik Kofte	Şehit Turgut Çiçek Caddesi 15, Kartepe	3002295	4075744	1	9
+Yemen Kahvesi Antakya	Çinçin Sk. No:1, Defne	3615481	3618811	2	9
+Antik Beyazit Hotel	Hükümet Cd. No:4, Antakya	3616016	3619913	4	9
+VakıfBank Antakya Şubesi	Haraparası Mahallesi İstiklal Caddesi No:1 Antakya/Hatay	3616242	3620473	12	9
+The Museum Hotel Antakya	THE MUSEUM HOTEL ANTAKYA, Hacılar Sk. NO: 16 A	3617358	3621151	4	9
+Antakya Hatay Mutfağı	32057. Sk. no:12/B, Onikişubat	3686343	3758876	1	4
+Merzifon Antep Baklavacısı	Kaymakamlık konutu karşısı, Cumhuriyet Cd. No170/a, Merzifon	3546021	4087817	33	9
+Antika Hüseyin Sultan	Şekeroğlu Mahallesi Uzun Çarşı Tarihi Yeni Han, Şehitkamil	3738491	3706402	33	9
+öz antepli restaurant	İsmail Say Sk. No:9, Şahinbey	3738123	3706267	1	9
+Perre Antik Kenti	Pirin, Adıyaman	3827687	3776815	21	9
+Babil Antique Hotel	1352. Sk. no:38, Eyyübiye	3878763	3715110	4	4
+Antik Han Cafe	Paşa Demirbağ Sk No:6, Elazığ	3925164	3870567	2	9
+Antre Sanat Merkezi	Gençlik Sk. No:6, Sinop	3515419	4202783	21	9
+Fiyord Antalya Av Market	Atatürk Bulvarı 50A, Konyaaltı	3064700	3687814	33	9
+Babil Butik Hotel Antalya	Belediye Cd. 42/A, Konyaaltı	3065104	3687320	4	9
+AvShop Antalya MKE Bayi	Ahmet Hamdi Akseki Cd No:27A, Kepez	3064249	3691624	33	9
+Yıldırım Oto Boya Antalya	3189/10. Sk. No:30, Kepez	3064673	3693390	27	4
+Fiat Automotive Antalya Pinarbasi	Mahellesi No:27 Fiat Bayi, Dumlupınar Blv, Kepez	3066657	3691552	27	9
+Özdilek Usta Döner Antalya	Antalya / Merkez, Kepez	3067786	3691064	1	9
+Ant Yilmazlar Unlu Mamulleri	Yıldız Cd. 51/A, Muratpaşa	3068187	3689233	33	9
+Antalya Halk Sağlığı Müdürlüğü	Kazım Karabekir Cd. No:15, Muratpaşa	3067758	3689259		9
+GTOS Terapi Antalya Merkez	Tarık Akıltopu Cd. 24 A, Muratpaşa	3067403	3689582	6	9
+Antalya Science and Art Center	Kültür Galip Kaya Caddesi No:2, 3816. Sk. No:1, Kepez	3066029	3690510	10	9
+Antalya Diş Hekimleri Odası	3808. Sokak 18, Muratpaşa	3067001	3689173		9
+VakıfBank Kumluca Antalya Şubesi	Yeni Mahallesi Hasan Tuna Caddesi No:15 Kumluca/Antalya	3028356	3636721		9
+Antalya Yıldız Orman Ürünleri	Akdeniz Sanayi Sitesi, 5035. Sk. No: 52, Kepez	3063377	3692373	33	9
+Meşhur Antalya Serpme Börekçisi	Gazi Mustafa Kemal Blv. No:66, Konyaaltı	3063038	3686881	33	9
+Tarsim Antalya Bölge Müdürlüğü	Atatürk Bul, Konyaaltı	3062481	3685894		9
+Antalya Konyaaltı Liman Mahallesi	Konyaaltı liman Mah	3061282	3684905		9
+MD Yacht Brokerage Antalya	Yalı Caddesi 11/l, Kemer	3057276	3659942	33	9
+Antalya Bahçelievler Veteriner Kliniği	Bahçelievler Veteriner Kliniği, Deniz Mah. 145. Sokak Oran Apt, No:3/C, Muratpaşa	3069043	3688811	33	9
+Sürmelioğlu Kuaför Antalya Muratpaşa	100 Yıl Blv Aysev apartmanı, Muratpaşa	3069224	3689070	33	9
+CHP Antalya İl Başkanlığı	İbni Sina Caddesi 85, Muratpaşa	3069166	3689570		9
+Antepli Durumcu Cengiz Usta	Ulus Mah.Yahya Kemal Cd.Emin Apt., 56/A, Kepez	3068675	3691208	1	9
+Antalya Acil Bilgisayar Servisi	2596. Sk. No:5/5, Kepez	3069813	3692764		4
+Şahin Çelik Kapı Antalya	Fatih Caddesi 34, Muratpaşa	3070031	3690500	33	9
+Köşk Butik Otel Antalya	91. Sk. No:5, Muratpaşa	3069934	3689425	4	4
+Antalya Yivli Minare Cami	Selçuk Mahallesi İskele Caddesi, Muratpaşa	3070213	3688530	9	9
+Sky Kamer Hotel Antalya	53. Sk. 4/A, Muratpaşa	3070095	3688748	4	4
+Catamaran Resort Otel Antalya	(242) 824 97 77 ;, Muratpaşa	3070305	3689358	4	4
+FLO Antalya Şarampol Mağazası	Kazım Özalp Cd. No:128, 07040, Muratpaşa	3070357	3689065	33	9
+Nomades • Antalya • Cafe & Restaurant	İsmet Gökşen Cd. Yamaklar Apt No: 47, Muratpaşa	3073366	3685945	1	9
+Özel Antalya Açı Okulları	1497. Sk. No:25/101, Muratpaşa	3073469	3686238	10	4
+Medical Park Antalya Hastanesi	Tekelioğlu Cd. No:7, Muratpaşa	3074670	3685643	5	9
+Antalya Cimnastik Spor Kulübü	Doğuyaka mh.Termesos Blv. Günoğur Ap. 36/A Muratpaşa	3075164	3685099		9
+Medic Antalya Dental Clinic	Bülent Ecevit Blv. 60/A, Muratpaşa	3075793	3685760	6	9
+Sevil Smile Studio Antalya	Lara Cd. No:339, Muratpaşa	3076069	3684746	6	9
+Antalya Atış Poligonu Lara	Rauf Denktaş Caddesi 50, Muratpaşa	3080015	3686218	24	9
+Antalyaspor Lara Futbol Akademi	Muratpaşa	3080201	3685289		4
+Antalya Kundu Domino's Pizza	Yaşar Sonutay Bulv No:15 B Blok 6,7,17 ve 17 Nolu Dükkanlar, Aksu	3086705	3685851	1	9

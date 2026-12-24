@@ -1,0 +1,401 @@
+#3_200_10 3_203_6 3_201_11 3_202_9 3_202_8 3_207_2 3_205_4 3_204_12 3_206_10 3_232_11 3_235_8 3_199_12 3_200_12 3_203_5 3_202_6 3_202_5 3_207_3 3_201_8 3_204_6 3_205_3 3_220_3 3_228_8 3_204_4 3_205_5 3_206_7 3_201_10 3_203_7 3_200_11 3_204_5 3_206_9 3_223_4 3_227_8 3_232_12 3_201_9 3_206_4 3_220_2 3_202_7 3_203_4 3_201_7 3_201_12 3_202_11 3_203_9 3_204_8 3_206_2 3_207_4 3_208_3 3_206_3 3_205_6 3_205_7 3_204_11 3_204_9 3_204_7 3_206_6 3_206_5 3_206_8 3_222_2 3_226_6 3_226_7 3_227_7 3_232_10 3_228_9 3_229_9 3_230_10 3_230_9 3_234_11 3_235_11 3_233_12
+Subway	Medan Kampung Relau 1 1-1-45 i-Avenue, Mukim 12, Bayan Lepas	10029335	533330	33	9
+Subway	Lot  L1-93, 1. 93, Ground Flr Jalan Dulang, Mines Resort Cty, Seri Kembangan	10171809	302710	33	9
+Subway	10 Jalan Munshi Abdullah Unit 01-02, Ground Floor, Bandar Kuala Lumpur	10169882	315442	3	9
+Subway	Jln Cochrane, Seksyen 90 B1-07 & B1-08, Bandar Kuala Lumpur	10172292	313432	33	9
+Subway	Faculty of Dentistry Level 1, Block B, Kuala Lumpur	10165326	311103	33	9
+Subway	Kiosk 28, Tingkat 2 Jalan Jati 1,Kompleks Amanjaya, Sungai Petani	10050960	567414	33	9
+Subway	No. 303 Jalan Ampang Lot 4C, Lower Ground Floor, Bandar Kuala Lumpur	10173689	316021	33	9
+Subway	5 5A-5C, Persiaran Greentown 4, Ipoh	10109247	459870	33	9
+Subway	UP2-01, 355, Jalan Bander Melawati,Pusat Bandar Melawati	10174828	321024	33	9
+Subway	No. 2243 Jalan Batu Sinar Taman Bandar Baru Kampar	10114520	432613	33	9
+Subway	No.75 Medan Ipoh 1A Ground Flr, Medan Ipoh Bestari	10111668	461983	33	9
+Subway	60 Jurong West Street 91  01-03, Singapore	10369266	134260	3	9
+Subway	154 West Coast Road Unit  B1-13, Singapore	10376606	130349	33	9
+Subway	Blk 456 Jurong West Street  01-744, Level 1, Singapore	10372000	135084	3	9
+Subway	370 Alexandra Rd Unit  01-11 Anchorpoint Shopping Centre, Singapore	10380488	128839	3	9
+Subway	Block 57 Dawson Road  01-12, Singapore	10381047	129257	33	9
+Subway	12 Alexandra View  01-12, Singapore	10381719	129015	33	9
+Subway	162 Bukit Merah Central,  01-3547, Singapore	10381738	128402	33	9
+Subway	461 Clementi Road B.1.25, Singapore	10377623	132885	3	9
+Subway	1 Jalan Anak Bukit B2-FB1, Singapore	10377870	133866	33	9
+Subway	14 Scotts Road Unit 01-36, Singapore	10383357	130760	33	9
+Subway	25B Lorong Liput, Singapore	10379469	131042	3	9
+Subway	100 Tras Street,  01-15,  100AM, Singapore	10384354	127453	3	9
+Subway	21 Choa Chu Kang North 6 Unit  01-35, Singapore	10374690	139727	33	9
+Subway	90 Yishun Central  01-02/03,Bistro Outlet (F&B), Singapore	10383811	142455	33	9
+Subway	6 EU Tong Sen Street  01-66 The Central, Singapore	10384493	129168	33	9
+Subway	238 Thomson Road  02-28/29, Singapore	10384391	132046	33	9
+Subway	01-31, 9 Bishan Place 9 Bishan Place, Singapore	10384818	135011	33	9
+Subway	61 Ang Mo Kio Ave 8  01-15 Jubilee Entrment Cmplx, Singapore	10384779	137191	33	9
+Subway	BLK 809 French Road  01-34, Singapore	10386217	130812	33	9
+Subway	Blk 27 Bendemeer Road  01-673, Singapore	10386323	131852	33	9
+Subway	23 Serangoon Central  02-11, Singapore	10387225	135078	3	9
+Subway	5 Stadium Walk,  01-32 Leisure Park Kallang  01-32 Leisure Park, Singapore	10387688	130242	3	9
+Subway	30 Woodlands Ave 1   01-23, The Woodgrove, Singapore	10378101	142911	33	9
+Subway	302 Ubi Ave 1,  01-33 Green Ville, Singapore	10390060	133011	33	9
+Subway	Heartbeat @ Bedok, 11 Bedok North St 1, Singapore	10393225	132676	1	9
+Subway	5 Tampines Ave 3,  01-08 Tampines West Community Club, Singapore	10393581	134893	3	9
+Subway	BLK 462, Tampines, St-44  01-62, Singapore	10395499	135875	33	9
+Subway	1 Sengkang Square, Unit  01-20, Singapore	10389530	139213	33	9
+Subway	90 Hougang Ave 10  02-10, Singapore	10389386	137251	33	9
+Subway	78 Airport Boulevard  B2-230, Singapore	10398961	136041	33	9
+Subway	1 Expo Drive, Singapore	10396120	133570	33	9
+Subway	NO 29 Jalan Bakri Union Service Stn (Shell Stn), Muar	10257084	204879	33	9
+Subway	BGN PT 1617, Bandar Baru Kubang Kerian, Lundang	10227931	609884	33	9
+Subway	PT35310, Dataran Tembesu Wakaf Tembesu, Kuala Nerus	10309518	535614	33	9
+Subway	Off Coastal Highway Lot B-16 KK Times Sq Phase 2, Kota Kinabalu	11606548	597031	33	9
+Subway	7th Avenue, 91000, Tawau	11791882	425871	33	9
+Subak Restaurant	Lot 3213, Jalan Penchala Indah, Kuala Lumpur	10162114	317160	1	9
+Torno Subito	26 Dempsey Rd,  01 02, Singapore	10381135	130590	1	9
+Subang Lutheran Garden	Jalan Jingga U9/39, Shah Alam	10151887	314866		9
+Caltex Pekan Subang	Lot 4216, Jalan Lebuh Besar, Shah Alam	10153855	314520	14	9
+Subang U3 Hotel	29b Jalan Dinar G U3/G, Shah Alam	10154433	314911	4	9
+Subang Park Hotel	143, Jalan SS 15/5a, Subang Jaya	10159029	308165	4	9
+Subang Valley Hotel	1, Jalan SS 15/5a, Subang Jaya	10159271	307885	4	9
+Subang Methodist Church	Lot 1044, Jalan Cempaka, Petaling Jaya	10161064	312743	9	9
+Sri Subramanian Temple	Jalan Kolam Air, 80100 Johor Bahru	10373695	147433		9
+Hello Dental Clinic Subang	Level 2-02, Wisma Conlay, 1, Jalan USJ 10/1a, Subang Jaya	10158635	304843	6	9
+Burger King Subang Skypark	Lot G32B (Ground Floor, Sultan Abdul Aziz Shah Airport, SkyPark, Shah Alam	10155386	313312	3	9
+McDonald's Subang Jaya DT	1, Jalan SS 15/3a, Subang Jaya	10158614	307911	3	9
+AEON Big Subang Jaya	Jalan Kemajuan Subang, Subang Jaya	10158755	308276	17	9
+Kelab Golf Negara Subang	Jalan SS7/2, Kelana Jaya, Petaling Jaya	10159442	308682		9
+Regus - Subang Jaya, One City	25-1A Jalan USJ, Subang Jaya	10157970	302142		9
+Regus - Subang Jaya, Menara Summit	1 Persiaran Kewajipan, Subang Jaya	10159357	306107		9
+Sri Subramaniya Swami Temple Kajang	Lot 16, Batu 16, Jln TB 1/1, Kajang	10178960	298333	9	9
+McDonald's Pekan Baru Subang Drive-Thru	Exit, Jln Sungai Buloh, Shah Alam	10154831	315357	3	9
+Masjid Darul Ehsan SS15 Subang Jaya	Jalan SS15/2E, Subang Jaya	10158553	308039	8	9
+Klinik Syifa' 24 Jam Subang Bestari	Jalan Nova K U5/K, Shah Alam	10154622	317607	5	9
+Surau Al-Mahdi Taman Bukit Subang	Jalan Metafasa U16/4, Shah Alam	10151479	317220	8	9
+Lim Tayar Subang Jaya - Tyre & Service Centre	2092, Persiaran Tujuan, Subang Jaya	10157979	307201	27	9
+Subway	No.38-A Lintang Angsana Pinang Bandar Baru, Air Hitam	10028237	538870	33	9
+Subway	1-G-1 Suntech Penang Cybercity Lintang Mayang Pasir 3, Bayan Lepas	10028624	532566	33	9
+Subway	723-R-G Jalan Sg Dua Unit 9, Ground Floor, Gelugor	10029913	535189	33	9
+Subway	338B-1 Jalan Perak, George Town	10031469	539777	33	9
+Subway	No:1, Lebuh Tunku Kudin 2 Lot:1-01-04, E-Gate, Gelugor	10031548	537592	33	9
+Subway	Lot Zone 2N -Lot 7 Jeti Kuah	9985195	630662	33	9
+Subway	Ground Floor Lot G38-39, Jalan Arau	10027270	642852	33	9
+Subway	G04 Persiaran Selangor Lot 4029, Puchong	10161423	299157	33	9
+Subway	KM 34.5 Lebuhraya Kesas Taman Pinggiran USJ, Subang Jaya	10156341	305051	33	9
+Subway	7A, Jalan USJ 10/1j, Subang Jaya	10158596	304792	33	9
+Subway	Persiaran Setia Dagang,Sek U13 Shah Alam	10145914	311083	33	9
+Subway	No. 27 Jalan PJS 11/9 Bandar Sunway, Subang Jaya	10160319	306800	33	9
+Subway	1, Persiaran Batu Nilam 1/KS6 Lot S31 Bandar Bukit tinggi 2, Klang	10144528	299247	3	9
+Subway	Shell Bandar Puteri PT80564,Lorong Pending 4/KS 07, Klang	10146819	299441	33	9
+Subway	Atria Shopping Gallery, Petaling Jaya	10161646	312748	33	9
+Subway	MK Kuala Lumpur, Taman Tun Dr Lot 29395 & 29396, Wilayah Per	10162527	314208	33	9
+Subway	Lot PT 29771, Persiaran Apec Cyber 3, Mukim Dengkil, Cyberjaya	10166153	293609	33	9
+Subway	2350 Persiaran Multimedia Cyber 6, Cyberjaya	10166230	292346	3	9
+Subway	G3 Ground Flr Jalan Jelok 8 Selangor Darul Ehsan, Kajang	10179407	299174	33	9
+Subway	Jalan TPS 1/3, Taman Pelangi No. 19-G, Ground Floor, Semenyih	10185605	293134	33	9
+Subway	Lot G-013A, Ground Floor Jalan 1/149E, Petaling	10169530	306368	33	9
+Subway	Lot G61, Ground Floor 112 Persiaran S2 B1, Rasah	10191194	270139	33	9
+Subway	Menara UOA Bangsar No. 5, Jalan Bangsar Utama 1, Bandar Kuala Lumpur	10167848	312810	33	9
+Subway	Medan Niaga Tasik Damai (Trillium) Lake Field, Sg Besi, Petaling	10171057	305999	33	9
+Subway	Unit L4-29, Fourth Floor Jalan Terminal Selatan, Kuala Lumpur	10171152	307794	33	9
+Subway	32G, Jalan Temenggung 1/9, Cheras	10178899	305042	33	9
+Subway	1834-G2, Jalan Perusahaan Auto City North-South Highway, Perai	10042933	533728	33	9
+Subway	G9 Wisma Uoa II 19, Jalan Pinang, Bandar Kuala Lumpur	10171224	315273	33	9
+Subway	Lot G75 & G76, Jalan Besar Mukim 11, Nibong Tebal	10048170	517843	33	9
+Subway	Lot G-8A Ground Floor, Gurney Walk, 18, Persiaran Gurney, George Town	10031892	543011	33	9
+Subway	7227 Lot 2489 & 2490 Seksyen 2, Jalan Raja Uda, Butterworth	10038100	542214	33	9
+Subway	No. 15, No. 17 Light Street George Town, Penang	10034167	542017	33	9
+Subway	Lot PT 229142 Jalan Meru Bestari B2 Bandar Meru Raya, Ipoh	10107441	467156	3	9
+Subway	Lot 92 Jalan Istana Kuning S6 & S13, Alor Setar	10036891	612507	33	9
+Subway	Jalan PJU 8/1, Damansara Perdana, D-S-G-01, Petaling Jaya	10160887	316562	33	9
+Subway	Damansara Ave, B-G-2, Block B Bandar Sri Damansa, Petaling Jaya	10161639	319630	3	9
+Subway	First Fl., Tesco Kepong Mukim Batu	10163277	319333	33	9
+Subway	Perdana, 2, Jalan Intisari, Batu	10163776	318902	33	9
+Subway	60, Jalan Sri Hartamas 1,Sri Hartamas, Batu	10165681	316384	33	9
+Subway	468-1(1)-Block F, Ground Floor Rivercity, Jalan Sultan Azlan, Bandar Kuala Lumpur	10168343	318000	33	9
+Subway	Lot No. G-06, Ground Level Jalan Kepong, Batu	10166732	320447	33	9
+Subway	GSW .5A, Ground Floor, Batu Caves	10164420	323768	33	9
+Subway	Shell Petrol Station, Lot 5729, Jln Lingkaran Tengah 2, Gombak	10172346	323509	33	9
+Subway	Batu 6 1/2, Ulu Gombak PT 5729, Batu Caves	10170034	323822	33	9
+Subway	1 Jurong West Central 2  01-32A, Singapore	10370637	134009	3	9
+Subway	201 BOON LAY WAY  01-06, Singapore	10372055	134438	33	9
+Subway	01-503  01-22, Singapore	10372118	133465	3	4
+Subway	30 Yishun St 81  01-02, Singapore	10372476	132578	3	9
+Subway	40 Pasir Panjang Road Unit  02-34, Singapore	10380005	127493	33	9
+Subway	1 Bukit Batok Central Link  01-18/19 West Mall, Singapore	10374950	134976	3	9
+Subway	3155 Commonwealth Avenue West Unit  B1-24/25, Singapore	10376434	131498	33	9
+Subway	Alocassia Apartments, 383 Bukit Timah Rd, Singapore	10382758	131935	3	9
+Subway	1 Jelebu Road  02-11, Singapore	10376440	138001	3	9
+Subway	430 Upper Bukit Timah Road, Singapore	10376761	135917	33	9
+Subway	Kawasan Rehat dan rawat tapakB Laluan kedua (Arah selatan) JB, Skudai	10367104	151747	33	9
+Subway	L1,16, ARAS 1, Jalan Skudai Pusat Bandar Tampoi, Johor Bahru	10370553	149602	33	9
+Subway	No.4 Lebuh Medini Utara, Lot G32, Ground Floor, Iskandar Puteri	10363252	142786	33	9
+Subway	Lot R11, Ground Fl., E Ledang Persiaran Ledang Heights, Iskandar Puteri	10361678	142462	33	9
+Subway	AeroMall-Lot E9, Senai	10366593	163563	33	9
+Subway	21 Choa Chu Kang Ave 4  B1-34/35, Singapore	10374504	138539	33	9
+Subway	Jalan Nipah 2, Taman Daya Lot PTD 110500, Tebrau	10376252	154395	33	9
+Subway	133 New Bridge Road Unit  B1-37, Singapore	10384495	128558	33	9
+Subway	No. 12 Jalan Suria Bandar Seri ALam, Masai	10387121	149587	3	9
+Subway	No.2 Jalan Kuning,TamanPelangi Lot No. 1.01A, Level 1, Johor Bahru	10376494	147972	3	9
+Subway	9 Woodlands Ave 9  01-02/03, Singapore	10378549	144291	33	9
+Subway	Blk 548 Woodlands Dr 44  01-23, Singapore	10379382	143086	33	9
+Subway	No. 3 Jalan Masai Lama Lot R125, Mukim Plentong, Johor Bahru	10381458	152834	3	9
+Subway	311 New Upper Changi Road  01-96, Singapore	10392992	132481	33	9
+Subway	744 Bedok Reservoir Road  1-3031, Singapore	10392138	133770	3	9
+Subway	1 Pasir Ris Central Street 3 Provisional Unit  03-03, Singapore	10394962	137226	3	9
+Subway	Blk 735 Pasir Ris Street 72  01-304B, Singapore	10393655	138000	33	9
+Subway	50, TANAH MERAH FERRY ROAD,  01-02, Singapore	10398827	135442	33	9
+Subway	Blk 258 Pasir Ris Street 21  01-16, Singapore	10396468	136690	33	9
+Subway	5 Tampines Street 32  01-21, Singapore	10395971	135393	33	9
+Subway	83 punggol Central B1-16, Singapore	10390199	140674	3	9
+Subway	Lot 211, Jalan Ismail Tingkat Bawah, Kota Bharu	10223827	612883	33	9
+Subway Malaysia	41 Jalan Austin Heights 3, Tebrau	10378017	156060	3	9
+Subaru	LOT 393, BATU 3, Jln Klang Lama, Kuala Lumpur	10167861	311214	33	9
+The Substation	45 Armenian St, Singapore	10384932	129437		9
+Signature Subang	Ground 1st & 2nd Floor, 14, Jalan SS 15/4, Subang Jaya	10158685	307518	33	9
+Fitnacle Subang	3a, Jalan USJ 11/3, Subang Jaya	10157973	304781	24	9
+Puteh Subang	Jalan 1A Taman Orchid, Off, Jalan Lapangan Terbang Subang Lama, Shah Alam	10155140	314861		9
+C3 Subang	S00-08, Impian Meridien Commerz, Jalan Subang 1, Subang Jaya	10159476	306225	9	9
+Subaru Putrajaya	No. 74-G, Jalan Perak P15, Putrajaya	10172146	294599	33	9
+Sublime Telecom - Malaysia	3 Jalan Bangsar, Bandar Kuala Lumpur	10167462	312042		9
+Subaru Butterworth	7295, Jalan Bagan Jermal, Butterworth	10037923	543328	33	9
+Sri Subramaniar Temple	Jalan PJS 7/13, Subang Jaya	10161560	307106	9	9
+Taman Subang Mas	subang mas, Subang Jaya	10155822	305501	20	9
+Beaconhouse Preschool Subang	25, Jalan SS 19/2, Subang Jaya	10157922	307147	10	9
+Kelapa Oasis Subang	20, Jalan USJ 4/9g, Subang Jaya	10157561	304575	2	9
+Bokitta Subang Jaya	Block E-04-GF, Garden Shoppe, One City, Subang Jaya	10158138	302067	33	9
+Klinik Subang Perdana	Ground Floor, NO. 21-G, Jalan Dinar G U3/G, Shah Alam	10154447	314844	5	9
+Magica Subang Hall	No. 3 Jalan Zuhal U5/179 Level 4 Star Avenue Lifestyle Mall, Shah Alam	10155384	315535		9
+Subang Airport Masjid	Masjid Lapangan Terbang Sultan Abdul Aziz Shah Subang Airport Shah, Shah Alam	10156451	311993	8	9
+SMK Lembah Subang	SK and SMK Lembah Subang, Petaling Jaya	10158072	311460	10	9
+Subang ENT Clinic	29b Jalan SS 15/5A, Subang Jaya	10159268	307976	5	9
+The Grand Subang SS13	1, Jln SS 13/3A, Subang Jaya	10159666	307113	32	9
+Subaru Johor Bahru	No. 3, Jalan Johor Jaya, Taman Perindustrian Plentong, 81750 Masai, Johor Bahru	10381692	152976	33	9
+Your Physio Subang Jaya	14 Jalan SS 19/6M, Subang Jaya	10157958	306513		9
+Kueh Cafe Subang Jaya	11G, Jalan SS 18/1b, Subang Jaya	10158534	307275	2	9
+La Juiceria Superfoods • Subang SS18	No. 3, Ground Floor, Jalan SS 18/1b, Subang Jaya	10158567	307275	1	9
+Poliklinik dan Surgeri Subang Jaya	33, Jln SS19/6, Subang Jaya	10157903	306550	6	9
+Majlis Bandaraya Subang Jaya	Majlis Bandaraya Subang Jaya, Persiaran Perpaduan, USJ 5	10158229	305148		9
+Econsave Kampung Baru Subang	Lot 3761, Jalan 2D, Kampung Baru Subang, Shah Alam	10152976	313797	17	9
+Masjid Taman Subang Perdana	Seksyen 2, Jalan SP 2/6, Shah Alam	10154338	315268	8	9
+Bengkel Kita Subang Perdana	22g Jalan Dinar D U3/D, Shah Alam	10154333	314949	28	9
+Perodua Servis Subang Perdana	Industrial Park, 7, Subang Perdana, Jalan SP 4/2, Shah Alam	10154370	314882	27	9
+ARK Hotel Subang Airport	25, jalan U3/3, Seksyen U3, Shah Alam, Subang, Kuala Lumpur subang	10155274	315194	4	9
+M Dental Clinic Subang SS15	32G, Jalan SS15/4, Subang Jaya	10158759	307527	6	9
+Gereja Methodist Subang Jaya	W-1-13, Jalan SS 15/4g, Ss 15, Subang Jaya	10158939	307763	9	9
+Subang Jaya Medical Centre	Jalan SS 12/1, Subang Jaya	10159342	307924	5	9
+Super Sub Hotdogs & Coffee	3 Temasek Blvd,  B1-K8, Singapore	10385818	129436	1	9
+Proton Sianghin Auto Sdn Bhd - SS14 Subang	Lot 5493, Jalan SS 14/1, Subang Jaya	10158672	307263	33	9
+Desa Subang Permai,Shah Alam	Shah Alam	10152639	314594	4	4
+Mega Subang Chinese Methodist Church	C-31-G, Jalan Zuhal U5/178, Shah Alam	10155123	315493	9	9
+RapidKL Subang Jaya LRT Station	Jalan Kemajuan Ss16/1, Subang Jaya	10158781	308453	30	9
+Nasi Kandar Pelita Subang • SS15	2, Jalan SS 15/4c, Subang Jaya	10158646	307662	1	9
+Domino's Pizza SS15 Subang Jaya	18, Jalan SS 15/4d, Subang Jaya	10158834	307363	1	9
+Lim Fried Chicken • SS15 Subang	47 Jalan SS 15/4, Subang Jaya	10158965	307623	1	9
+Pasar Tani • Kg Melayu Subang	Jln Jati, Shah Alam	10153558	315891	33	9
+Subaru Leng Kee Service Center	25 Leng Kee Rd, Singapore	10381196	129047	33	9
+Bank of China North Sub-Branch	133 Middle Rd,  03-01 BOC Plaza, Singapore	10385292	129912	12	9
+Masjid Abu Bakar As-Siddiq SS19 Subang Jaya	Lot 12682, Jalan SS19/7A, Subang Jaya	10157841	306710	8	9
+Swirly and Friends - Pet Hotel and Pet Boarding in Subang Jaya	SS17, Subang Jaya	10158107	307354	33	4
+Subway	Beach Hotel Lot 2606 Jalan Pantai Cenang, Langkawi	9972737	629065	33	9
+Subway	No 3G, Jalan Pelapik U8/B Bukit Jelutong 40150 Shah Alam Selangor	10152721	311527	33	9
+Subway	Jalan Setia Dagang AL U13/AL Block E, E-15, Shah Alam	10146740	310551	33	9
+Subway	30g Jalan SS 15/8, Subang Jaya	10159048	307571	3	9
+Subway	2-27-1 (Grd) No 14, Persiaran Anggerik Vanilla, Shah Alam	10153259	299991	33	9
+Subway	D4-G-12, Atelier Centre, Jalan Atelier 2, Putrajaya	10171152	293871	33	9
+Subway	Lot No:G8, Lot 449 Jalan BK 5A/1, Bandar Kinrara, Puchong	10164695	304981	33	9
+Subway	18 Jln Persiaran Ground Floor, Petaling Jaya	10164730	310452	33	9
+Subway	SS6, Kelana Jaya, Petaling Jaya	10160004	310179	33	9
+Subway	11 Jalan Raja Laut Lower Ground Floor, Bandar Kuala Lumpur	10169511	315544	33	9
+Subway	Lot G3, Axis Atrium Jalan Cempaka, Taman Cempaka, Pandan Indah	10174738	313691	33	9
+Subway	Wisma Uoa Damansara 50 Jalan Dungun, 50490 Kuala Lumpur, Wilayah	10166609	315151	33	9
+Subway	No. 9 Ground Floor, Jalan PPMP Pusat Perniagaan Manjung, Lumut	10067039	421665	3	9
+Subway	Unit No. SH-15-G Bandar Baru Selayang, Batu Caves	10165388	325536	33	9
+Subway	100 Jalan Putra Unit 4-60 & 4-79A, 4th Floor, Bandar Kuala Lumpur	10169299	316655	33	9
+Subway	No.71-G, Jalan Melati Utama 4 Tama Melati Utama, Setapak	10173129	322281	33	9
+Subway	Lot No. S-23, Setapak Central Danau Kota, Second Floor	10172005	320496	3	9
+Subway	30 Tuas Bay Drive  01-1B, Singapore	10363221	131513	3	9
+Subway	76 Nanyang Drive The North Spine, N2, Singapore	10368024	134700	33	9
+Subway	21 Media Circle  01-02, Singapore	10379460	129240	33	9
+Subway	1 Maritime Square  02-81/82, Singapore	10381860	126210	33	9
+Subway	302 Tiong Bahru Road Unit 01-03, Level 1, Singapore	10382773	128619	33	9
+Subway	1 Vista Exchange Green Unit  01-22 The Star Vista, Singapore	10378808	130676	33	9
+Subway	271 Bukit Timah Road  01-06, Singapore	10383549	131662	33	9
+Subway	31 Woodlands Ave 6  01-02, Singapore	10380263	143915	33	9
+Subway	Level LG, LG 33,33A Lot PTB 18317 Jalan Trus, Johor Bahru	10376337	145966	33	9
+Subway	No. 14, Jalan Serangkai 18 Taman Bukit Dahlia, Pasir Gudang	10389435	147834	33	9
+Subway	Jalan Sudirman 2 No 19, Perak	10241561	344971	33	9
+Subway	No.23, G Fl. Jalan Rotan Utama Taman Sri Jaya, Batu Pahat	10295443	186345	33	9
+Subway	Kuching	11039314	151294	33	4
+Subway	Lot 110(SL7), Grd Floor, Section 6 KLTD,Jalan Kulas, Kuching	11033266	155442	33	9
+Subway	Lot 3529, Block 5 MCLD Jalan Miri Pujut	11401035	441281	33	9
+Subway	1 Jalan Tun Fuad Stephens B-11 & part of B10 lower groun, Kota Kinabalu	11607653	598713	33	9
+Subway Malaysia	5 Jalan 8/27A, Setapak	10174323	319580	33	9
+Subway Malaysia	J3-19, 106-108, Jalan Wong Ah Fook No 106-108 Jln Wong Ah Fook, Johor Bahru	10376382	146121	33	9
+Restoran Subur	No. 18G, Jalan Pahat G 15/G, Section 15, Shah Alam	10152586	306362	1	9
+SK Subang	3479, Jln Merbau, Shah Alam	10153224	315184	10	9
+Subsonique's Garage	16, Jln Astaka U8/84A, Shah Alam	10154634	310370	27	9
+Subaru Glenmarie	21, Jalan Pemberita U1/49, Shah Alam	10157731	308561	33	9
+Subang Parade	Lot A, Basement 5, Jalan SS16/1, Subang Jaya	10158456	308124	19	9
+LMC Subang	1 Jalan USJ 8/2D, Subang Jaya	10158990	304393	10	9
+Subang Avenue	Jalan Kemajuan Subang, Subang Jaya	10158904	308239	32	9
+Subang Ria	18 Jalan SS 5A/14, Petaling Jaya	10160575	309601	1	9
+Substract Barbershop	16 A, Jalan Barrack, Taiping	10074107	485434	33	9
+Subaru Kepong	6, Jalan Metro Perdana Barat 8, Batu	10164059	321661	33	9
+Subordinate Courts	1 Havelock Sq, Singapore	10384350	128599	26	9
+Subaru Kuantan	47 Jalan Teluk Sisek, Kuantan	10333064	380865	33	9
+The Greens at Subang West	G-13A, Grd Floor (Corner Unit), Jalan Budiman 22/3, Alam Sanjung, Shah Alam	10155384	306762	4	9
+SMK Subang Utama	Jalan SS18/1a, Subang Jaya	10158172	306849	11	9
+Thai Moment at Subang	15, Jalan USJ 10/1d, Subang Jaya	10158431	304844	1	9
+One Soho Subang	Jalan Kemajuan Subang, Subang Jaya	10157253	307909	32	9
+Toyota Subang Jaya	61717, Jalan SS 16/1, Subang Jaya	10158059	308064	33	9
+First Subang Mall	Jalan SS 15/4E,Subang Jaya - Seksyen SS 12 - 19	10158651	307787	19	9
+Petron Subang Indah	7, Jalan PJS 11/12, Subang Jaya	10160219	307243	14	9
+Subang Methodist Church	No. 5, Jalan PJS 10/32, Petaling Jaya	10160898	307737	9	9
+Subaru Botanic Klang	Klang selangor, Kalng bukittinggi, Bandar botanik Selangor Botanik	10145280	298644	33	9
+Subang Suria Apartment	jalan U5/33, Shah Alam	10153383	318640	32	9
+Restoran Nasi Kandar Subaidah	No. 3A, Jalan PJS 8/11, Petaling Jaya	10161053	307802	1	9
+Restoran Nasi Kandar Subaidah	Plot No. 3&4, Lot 1434, Jalan Sempilai, Seberang Jaya	10040797	540737	1	9
+Geriamed Subacute Hospital Care	473, Jalan Burma, George Town	10030360	543321	6	9
+Piccoli Lotti • Subang Jaya	9, Jalan SS 18/1b, Subang Jaya	10158543	307276	33	9
+USJ 9, Subang Jaya	Usj 9, Subang Jaya	10158672	304525	4	9
+Genius Aulad Subang Permai	48a, Jalan Alfa C U6/C, Shah Alam	10152609	313855	10	9
+Klinik Mediviron Subang Perdana	13 Jalan Dinar E U3/E, Shah Alam	10154584	314838		9
+Bank Rakyat Subang Perdana	No 39, Jalan Dinar GU 3/G, Seksyen U3, Shah Alam	10154351	315010	12	9
+SMK SS17 Subang Jaya	Sekolah Menengah Kebangsaan SS 17 Jalan SS 17/1 Subang Jaya Selangor	10158279	307688	10	9
+Pin Tea Subang Jaya	86g Jalan SS 15/4, Subang Jaya	10158923	307597	2	9
+INTI School of Hospitality Subang	1 jalan subang utama, Subang Jaya	10159217	307381	11	9
+Subang Jaya Buddhist Association	Lot PT12593, SS13 Exit, Persiaran Kewajipan, Subang Jaya	10159346	306412	9	9
+SEGi College Subang Jaya	7 Persiaran Subang Permai, Subang Jaya	10159382	306161	11	9
+Summit Hotel Subang USJ	Persiaran Kewajipan, Subang Jaya	10159273	305969	4	9
+Subaru PJ - Jonathan T.	10 Jalan 51A/223, Petaling Jaya	10163675	310278	33	9
+Sri Subramaniar Swamy Temple	Jln Klang - Teluk Intan, Kuala Selangor	10127390	331676	9	9
+Surau AlHakim Subang Bestari	17 Jalan Nova U5/N, Shah Alam	10154783	317832	9	9
+Pusat Dialisis Pertama Subang	27-G, 27-G, Jalan Bulan BS U5/BS, Shah Alam	10154812	316296	6	9
+Restorant Subaidah, Kota Damansara	35 Jalan Cecawi 6/33, Petaling Jaya	10158142	316217	1	9
+Messrs Haziq A Subhi & Co	28 Jalan SM 2, Batu Caves	10169116	323604		9
+Subang Orthodontic & Dental Specialist Centre	59, Jalan Snuker 13/28, Shah Alam	10154543	308987	6	9
+Pasar Moden MPSJ Subang Jaya	Jalan SS15/8A, Subang Jaya	10158767	307454	17	9
+RHB Bank Sungai Way Subang	157 & 159, Jalan SS 2/24, Petaling Jaya	10162202	311584	12	9
+Surau Al Hikmah Subang Bestari	Jalan Nova U5/74, Shah Alam	10154641	318173	9	9
+Klinik Pakar Kulit Dr. Subra, Melaka	47M Jalan ONG Kim Wee, Melaka	10224262	220108	6	9
+Klinik Pergigian Kami Dental, Subang Jaya (Family & Kids Dental Care)	No 59, Ground Floor, Jalan USJ 21/11, Subang Jaya	10158200	302373	6	9
+Warong Nasi Lemak Panas Warisan Sambal Opah Usj 9 Taipan Subang Jaya	2 Jalan USJ 9/5P, Subang Jaya	10158676	304574	1	9
+Subway	No 43 jalan flora 2/2, Persiaran Rimbayu, Jenjarom	10154802	293331	33	9
+Subway	No. 5 Jalan Lagoon Selatan Ground Floor, Subang Jaya	10160981	306589	33	9
+Subway	No 2, Jalan Taylor's G-5, Grd Floor The Boardwalk, Subang Jaya	10161597	306382	33	9
+Subway	G-13 Lot 1, Jalan Puteri 1/1 Bandar Puteri, Puchong	10161820	302619	33	9
+Subway	Plot A, Seksyen 15 Bandar Baru Bangi	10176834	293427	33	9
+Subway	No.110, Jalan BPS 7 G-01, Bandar Prima Senawang, Ampangan	10198030	270105	33	9
+Subway	NU Sentral Jln Tun Sambanthan L4.13, Kuala Lumpur	10168732	313370	33	9
+Subway	Kawasan Perusahaan Tandop Baru G-20, Ground Floor, Alor Setar	10036099	608191	33	9
+Subway	Jln Bendahara 1A,Tmn Bendahara No.G-2 (Ground Floor), Kuala Selangor	10126655	332216	33	9
+Subway	F-26, No. 1, Persiaran Anggun 1, Persiaran Anggun, Tmn An, Rawang	10153668	331635	33	9
+Subway	2390, Jalan 1A-1, Bdr Baru Sg Bulo, Seksyen U20, Sungai Buloh	10156471	321092	33	9
+Subway	Ruang Niaga Eco Grandeur Lot 19, Ijok	10145649	322690		9
+Subway	Blk 475 Choa Chu Kang Ave 3  01-22, Singapore	10373946	137788	33	9
+Subway	First Floor Lot C12, Kulai	10361732	164015	33	9
+Subway	PTB 17639 Johor Bahru Jalan Garuda Lot 5B-04B	10374284	149604	33	9
+Subway	1 Orchid Club Road Fun Pool Snack Bar  01-38 Recreation Clubhouse, Singapore	10384316	141063	33	9
+Subway	12 Kallang Ave  01-64, Singapore	10384769	136915	33	9
+Subway	55 Siglap Road Unit  01-13/14, Singapore	10392312	131270	3	9
+Subway	30 Tai Seng St,  02-02 BreadTalk IHQ Unit  02-02 2nd Story, Singapore	10388957	133438	33	9
+Subway	Lot KG5E Ground Floor Taman Sri Manja, Melaka	10225060	219021	1	9
+Subway	3 Simei Street 6, B1-10 Eastpoint Mall, Singapore	10395298	134257	33	9
+Subway	50 Tampines North Drive 2, Singapore	10393340	137347	33	9
+Subway	1, Jalan Inang 3, G07, Taman Paya Rumput Utama	10221595	228107	33	9
+Subway	No 115 Jalan Genuang Ground Floor, Segamat	10282162	250249	33	9
+Subway	No. 69, Shoplex TreeUnder, Kuantan	10337120	381211	33	9
+Subang Parkhomes	Jalan SS 19/1, Subang Jaya	10157182	307734	32	9
+SJK Subang	Jln. Pekan Subang, Shah Alam	10153522	314342	10	9
+IDP Subang	18 Jalan SS 15/8, Subang Jaya	10159024	307527	11	9
+Lembah Subang	Petaling Jaya	10158884	310962		3
+Klinik Suba	78, Jln Abu Bakar, Paloh	10319575	218987	6	9
+SMK Subis	Jalan Batu Niah, Miri	11375011	380303	10	9
+Vape Hero Subang	5, Jalan USJ 17/2, Subang Jaya	10157901	303368	33	9
+Perodua Subang Perdana	Jalan dinar e, subang perdana, Seksyen, Shah Alam	10154585	314816	33	9
+Mykōri Subang Perdana	Mykori Subang Perdana, 15 Jalan Dinar D U3/D, Shah Alam	10154560	314885	33	9
+Subway Citta Mall	46, Jalan PJU 1a/43e, Petaling Jaya	10157857	311130	33	9
+Subang Business Centre	34 Jalan USJ 9/5Q, Subang Jaya	10158774	304634		9
+Third Space Subang	Jalan SS 15/4c, Subang Jaya	10158855	307811	2	9
+Subang Jaya SS15	Petaling Jaya	10159116	308085	4	3
+WOS Subang Elite	604, Jalan Lagoon Selatan, Subang Jaya	10159522	306515	24	9
+Tasik Subang Jaya	Petaling Jaya	10159782	308243		3
+PETRONAS - Subang Bestari	1 (PT 46023, Persiaran Cakerawala, Shah Alam	10154930	317429	14	9
+Klinik Raja Subang	15-1, JALAN ZUHRAH BH , U5/BH, Shah Alam	10154436	316319	6	9
+Vempire Subang 2	27-2, Jalan J U5/J, Bandar Pinggiran Subang, Shah Alam	10154757	316514	33	9
+Subway Tanah Merah	Lot 3239, Jalan Ismail Petra, Tanah Merah	10213215	581174	33	9
+Restoran Nasi Kandar Subaidah	332G, Persiaran Pegaga, Klang	10143198	301609	1	9
+Restoran Nasi Kandar Subaidah	25-G,No 6, Taman Seksyen U8, Persiaran Pasak Bumi, Shah Alam	10155164	311126	1	9
+Restoran Nasi Kandar Subaidah	Lot 13590, Jalan Permatang Gedong, Sungai Pasir	10048298	560743	1	9
+Restoran Nasi Kandar Subaidah	36, Jln Parameswara, Melaka	10225366	219026	1	9
+Bintang Kemuning Subang Jaya	39 Jalan SS 18/1B, Subang Jaya	10158443	307270	1	9
+Prozone Aircond Shop Subang	5 Jalan Alfa D U6/D, Shah Alam	10152710	313869		9
+National Shooting Range Subang	Jalan Lapangan Terbang Subang, Shah Alam	10156702	313296		9
+Putien Restaurant @ Subang Courtyard	SS15 Courtyard, Subang Jaya	10158644	307779	1	9
+Subang Square Corporate Tower	Jln SS 15/4G, Subang Jaya	10158961	307787		9
+奇香肉骨茶ss14, Subang JAYA	50 Jalan SS 14/2C, Subang Jaya	10159076	307200	1	9
+Rinjin Shokudo @ Subang Jaya	3, Jalan SS 13/4, Subang Jaya	10159528	306963	1	9
+Gurdwara Sahib Subang Jaya	Subang Jaya	10159351	306457	9	3
+Subang Jaya Assembly Of God	14, Jln SS 13/3A, Subang Jaya	10159879	307147	9	9
+G-Mart Autocity (Subang)	Lot 2801, Seksyen U6, Shah Alam	10152834	315844	33	9
+Robertson Premier Suites by SubHome	Jalan Robertson, Kuala Lumpur	10170411	314461	4	9
+Subway Taiping Sentral Mall	Lot G-17, Ground Floor, Taiping Sentral Mall, 36, Jalan Istana Larut	10073119	486587	33	9
+Subang 2 Gospel Centre	U4, 3°10'43. 101°33'09, 23, Jln Tasik Raja Lumu K U4/K, Shah Alam	10155249	317884	9	9
+Pos Malaysia Kampung Melayu Subang	22, Jalan Pluto Ay U5/Ay, Seksyen U5, Bandar Pinggiran Subang, Shah Alam	10153661	316115	23	9
+Subway @ AEON Bukit Indah	LOT F12, AEON BUKIT INDAH SHOPPING CENTER, Jalan Indah 15/2, Iskandar Puteri	10365614	148186	33	9
+Madrasah Al-Hikmah (Subang Jaya)	59, Jalan SS 19/2, Subang Jaya	10158067	306934	9	9
+Subang Jaya Fire and Rescue Station	Lot 7345, Jalan SS 17/2, Subang Jaya	10158483	307375		9
+Jukie Barber Shop • Subang Jaya	A7-G, Jalan SS 15/8a, Subang Jaya	10158684	307413	33	9
+Masala Grill Cuisine • Subang Jaya	79, Jalan SS 14/1, Subang Jaya	10158640	306832	1	9
+Bank Islam Malaysia Berhad - Subang Jaya	56, Jalan USJ 10/1f, Subang Jaya	10158364	304719	12	9
+Balai Polis Kg Baru Subang	Balai Polis Kg. Baru SubangJalan Tudm, Pekan Subang, 40150 Shah Alam	10153649	314276	22	9
+RapidKL Subang Jaya LRT Station	Jalan Kemajuan Ss16/1, Subang Jaya	10158340	308175	30	9
+BIG Pharmacy SS15 Subang Jaya	No C5, G & 1st Floor, Jalan SS 15/4d, Subang Jaya	10158755	307363	7	9
+Lloyd's Pizza • SS15 Subang Jaya	73-1, Jalan SS 15/8a, Subang Jaya	10159029	307409	1	9
+Manbai ikan bakar pendang/subang	Manbai Ikan Bakar, \nno 19 A TAman gemilang 2, 06700 pendang kedah, Ayer Puteh	10046661	598733	1	9
+Surau Al-Muhajirin Mutiara Subang	Shah Alam	10153605	318115	8	3
+Bank of China Tampines Sub Branch	10 Tampines Central 1,  B1-21/22, Singapore	10394503	135432	12	9
+Crocker Range Park The Inobong SubStation	Jalan Inobong Terian, Penampang	11613706	585624	20	9
+The Bear Hug Restaurant & Cafe, Subang Jaya	10, Jalan USJ 11/3j, Subang Jaya	10158015	304757	2	9
+Bizmilla Wedding Centre, One City, Subang	Bizmilla Wedding Centre, Level 2 & 3 The Place @, Jalan USJ 25/1, Subang Jaya	10158041	302148		9
+Ibu Pejabat Balai Polis Subang Jaya	65，Jalan Usj 8/2B，47610 U.E.P Subang Jaya	10158882	304560	22	9
+Sub Caponi Cafe Sungai Besi (KL)	Residensi Bandar Razak, 1, Jln Razak Mansion, Kuala Lumpur	10170568	310714	2	9
+Kuil Sri Bala Subramaniam Paribalana Saba	Jalan Patin, Skudai	10366494	153450	9	9
+Sri Sithi Vinayagar Sri Bala Subramaniam Alayam	Jalan Keretapi Lama, Kelemak	10222208	237684	9	9
+Uncle Soon Fried Rice - HQ - Subang Square SS15	15 Jalan Mutiara Subang 7, Subang Jaya	10156096	307161	1	9
+Klinik Pergigian The Dental Co UOA Subang Jaya - Glenmarie Shah Alam	12 Jalan Pengaturcara U1/51A, Shah Alam	10158747	308569	6	9
+Subway	M-01, Mezzanine Floor, The Pinnacle, Persiaran Lagoon, Subang Jaya	10161045	307000	33	9
+Subway	No 12 Jalan Seri Putra 1/5, Bandar Seri Putra, Bangi	10179026	288579	33	9
+Subway	No 5A Ground Fl, Jalan Suarasa 8/3, Cheras	10176071	304689	33	9
+Subway	Mezzaine & 1st Floor, No. 17, Jalan Tun Tan Cheng Lock, Bandar Kuala Lumpur	10169836	314523	33	9
+Subway	G16-G18, Ground Level, Petronas Twin Tower, Jln Ampang, Bandar Kuala Lumpur	10171181	315782	33	9
+Subway	Scape, 2 Orchard Link, Singapore	10383622	130130	33	9
+Subway	105, Jalan Sultan Abdul Jalil F24 & F53C, 1st Flr, Greentown, Ipoh	10108999	459589	33	9
+Subway	802 Bukit Batok West Avenue 5  01-14, Singapore	10375186	135881	3	9
+Subway	01-11, Singapore	10395531	132142	3	3
+Subway	801-2B Jalan Tun Jugah Kampung Tabuan Dayak, Kuching	11035744	152724	33	9
+Subaidah	17, Jalan Universiti, Gelugor	10030420	535679	1	9
+Subway Malaysia	7 Jalan Kerinchi, Kuala Lumpur	10166534	310992	3	9
+Subaru Malaysia	Lot, Pusat Teknologi Sunsuria, 12F, Jalan Teknologi, Petaling Jaya	10156667	315335	33	9
+Subang Alam	Shah Alam	10157059	301290		3
+Sublime In Design	10050 Jalan Sri Bahari, George Town	10033186	542149		9
+SRITI Subang	U5, Seksyen, 15, Jalan Nova K U5/K, Shah Alam	10154568	317799	10	9
+Sri Subramaniar Temple	Kuala Terla, Hulu Telom	10141456	454840	9	9
+Sri Subramaniar Temple	11, Jalan Dato Esa, Johor Bahru	10370577	149890	9	9
+Pangsapuri Suria Subang	Persiaran Teknologi Subang, Subang Jaya	10155766	306613	32	9
+Kedai Kopi Subang	Kampung Baru Subang, Shah Alam	10153694	314350	2	9
+Subang Dental Surgery	17A, Jln SS 15/4E, Subang Jaya	10158698	307720	6	9
+SMK Subang Jaya	Jalan SS 14/6, Subang Jaya	10159020	306905	10	9
+Suba Beauty Care	No 3A, 1, Jalan Simfoni 1, Balakong	10175269	302656	33	9
+SK Subang Bestari	Jalan Nova U5/81, Shah Alam	10154787	317465	10	9
+SMK Subang Bestari	Jalan Nova U5/63, Shah Alam	10154396	317756	10	9
+Cuckoo Bukit Subang	27-4 Cuckoo Bukit Subang Agent, Shah Alam	10150729	316687	33	9
+Restoran Nasi Kandar Subaidah	No 2, 4, Lebuh Pekaka 1, Gelugor	10029598	534965	1	9
+Your Physio Subang Jaya	14 Jalan SS 19/6M, Subang Jaya	10157375	306419		9
+Armani SOHO Subang Jaya	3 Jalan Taman Perindustrian 6, Subang Jaya	10156828	304515		9
+USJ 13, Subang Jaya	Jalan, Subang Jaya	10158389	303855	4	9
+Sim Educare KB Subang	38, Jalan Bukit Badak, Shah Alam	10153484	314426	10	9
+Sekolah Kebangsaan Tudm Subang	Jalan Bendahara, Seksyen U7 Tentera Udara Diraja Malaysia Subang, Shah Alam	10154029	311893	10	9
+Japanese International School Subang	Petaling Jaya	10157841	310881	10	3
+Subang Racquet & Golf Center	9577, Jalan SS 16/1, Subang Jaya	10157781	308079	24	9
+Secret Recipe Subang Parade	LG29C, Lower Ground Floor, Subang Parade, Subang Jaya	10158695	308219	1	9
+Rojak Subang SS15 & Cendol	12A, Jalan USJ 9/5q, Subang Jaya	10158736	304608	1	9
+Dr Gadget Subang Jaya	86, Jalan SS 15/4b, Subang Jaya	10158906	307714	33	9
+Pejabat Pos Subang Jaya	Lot 2098, Jalan Subang Utama, Subang Jaya	10159122	307371	23	9
+Subang Ville Ehsan Apartment	Subang Ville Ehsan Apartment, Petaling Jaya	10160466	307910	32	9

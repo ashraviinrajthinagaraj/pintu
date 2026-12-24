@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_58_80 3_56_75 3_55_75 3_52_76 3_54_76 3_58_82 3_57_82 3_58_81 3_59_81 3_53_76 3_54_77 3_61_73 3_53_78 3_53_79 3_53_77 3_60_80 3_65_79 3_63_76 3_55_77 3_61_79 3_60_81 3_55_82 3_60_76 3_59_75 3_54_80 3_57_80 3_55_79 3_64_83 3_55_78 3_52_79 3_52_80 3_59_80 3_74_76 3_62_73 3_69_73 3_55_80 3_74_74 3_56_80 3_83_81 3_81_82 3_73_75 3_53_83 3_70_74 3_57_81 3_56_82 3_58_75 3_55_76 3_55_81 3_54_82 3_65_80 3_52_81 3_59_78 3_77_75 3_54_81 3_53_82 3_69_77 3_57_76 3_52_82 3_52_83 3_58_73 3_61_75 3_64_75 3_76_81 3_54_74 3_86_76 3_87_77 3_67_72 3_79_81 3_56_73 3_68_78 3_54_75 3_55_73 3_54_79 3_57_73 3_61_77 3_78_82 3_59_72 3_58_72 3_59_73 3_73_81 3_73_80 3_72_82 3_82_82 3_72_72 3_86_79 3_60_72 3_76_80 3_63_82 3_70_84 3_56_76 3_57_78 3_60_77 3_71_77 3_72_74 3_65_82 3_56_74 3_70_81 3_61_76 3_79_82 3_69_83 3_61_74 3_57_75 3_58_77 3_71_81 3_72_73 3_80_77 3_56_78 3_65_75 3_63_73 3_62_81 3_64_72 3_71_74 3_65_72 3_64_73 3_65_73 3_74_82 3_66_72 3_69_79 3_67_73 3_68_72 3_66_73 3_81_81 3_69_74 3_68_73 3_65_77 3_60_75 3_70_73 3_64_79 3_71_83 3_74_81 3_63_81 3_62_77 3_78_76 3_67_81 3_55_83 3_77_74 3_59_82 3_62_78 3_75_75 3_75_74 3_54_73 3_62_76 3_65_76 3_59_74 3_73_74 3_71_80 3_71_72 3_82_74 3_82_75 3_80_75 3_62_82 3_69_81 3_54_78 3_68_76 3_82_77 3_54_83 3_64_81 3_69_76 3_70_77 3_88_75 3_60_79 3_85_78 3_67_79 3_79_74 3_66_74 3_73_72 3_80_82 3_74_79 3_86_81 3_81_75 3_78_79 3_55_74 3_77_73 3_84_77 3_67_82 3_85_76 3_59_79 3_83_75 3_60_74 3_76_76 3_68_75 3_78_80 3_85_77 3_78_75 3_76_75 3_78_81 3_58_74 3_66_80 3_59_76 3_69_75 3_57_77 3_56_77 3_75_81 3_80_81 3_70_76 3_56_79 3_67_83 3_63_77 3_57_79 3_82_79 3_72_78 3_61_82 3_81_74 3_54_84 3_65_83 3_78_77 3_79_79 3_66_79 3_77_81 3_56_83 3_73_82 3_63_74 3_63_75 3_62_74 3_69_82 3_64_74 3_65_74 3_72_80 3_58_76 3_58_78 3_59_77 3_58_79 3_61_78 3_63_78 3_60_78 3_64_76 3_63_79 3_73_76 3_64_78 3_68_74 3_67_74 3_67_75 3_66_76 3_67_76 3_62_79 3_65_78 3_71_73 3_67_77 3_68_77 3_66_78 3_68_79 3_67_78 3_70_79 3_70_78 3_69_78 3_88_79 3_71_79 3_68_80 3_77_82 3_73_73 3_72_77 3_61_81 3_61_80 3_63_80 3_84_76 3_62_80 3_64_80 3_67_80 3_66_81 3_70_80 3_69_80 3_60_82 3_79_77 3_64_82 3_65_81 3_68_82 3_70_82 3_74_73 3_71_75 3_72_81 3_72_76 3_72_75 3_73_79 3_74_80 3_66_82 3_75_73 3_76_73 3_76_74 3_75_76 3_77_78 3_78_73 3_80_73 3_80_74 3_78_74 3_77_77 3_79_78 3_80_78 3_79_76 3_80_76 3_68_83 3_79_80 3_66_83 3_70_83 3_81_76 3_81_77 3_81_78 3_82_76 3_77_80 3_75_82 3_80_80 3_81_80 3_83_74 3_83_77 3_83_78 3_83_79 3_84_75 3_84_74 3_83_80 3_84_78 3_86_78 3_86_80 3_87_80 3_89_75 3_89_74 3_86_77 3_82_81 3_83_82 3_84_82 3_87_75 3_88_74
+Kirtil	44. Sk, Marmaris	2827300	3685228	1	4
+Kırçiçeği Restoran	Akçay Cd. No:328/A, Gaziemir	2714196	3831253	1	9
+Kırçiçeği Restoran	Kıbrıs Şehitleri Cd. No: 83, Konak	2714311	3843711	1	9
+Kırçiçeği Restoran	286/6. Sk. No:1, Bayraklı	2718348	3845298	1	4
+Ersan Kırtasiye	kırmızıgül cd No 3, Edirne	2656298	4166659	33	9
+Önal Kırtasiye	4075. Sk. No:5, Manavgat	3145136	3678836	33	4
+Kiremithane Restaurant	4308. Sk. No:5A, Akdeniz	3462192	3679306	1	4
+Kırkkaşık Bedesten	Şehit Kerim Mahallesi 3433 Sokak Kırkkaşık Bedesteni No:6, Tarsus	3489676	3691581	32	9
+Emek Kırtasiye	Mardin Caddesi 33/2, Savur	4088744	3753533	33	9
+Kır Sofrası	Çamlık Köyü Bodrum, Muğla	2754183	3707853	1	9
+Işık Kıraathanesi	Batı Gazi Blv. No:91, Efeler	2783432	3785365	2	9
+Kırçın Restaurant	Hermias Cd, Milas	2759523	3723734	1	9
+Yıldırım Kırtasiye	Ergenekon Cd. No:10 D:1, Şişli	2898689	4105159	33	9
+Kırıntı moda	Ferit Tek Sok. no21, Kadıköy	2902210	4098152	2	9
+Barker Kırtasiye	N:, Tütüncü Mehmetefendi Cd. No:73, Kadıköy	2906675	4097919	33	9
+Hece Kirtasiye	Emniyet Evleri, Akarsu Cd. No:10 4, Kağıthane	2900513	4108629	33	9
+Erdem Kıramer	İstinye Bayırı Cad. İstinyepark Alışveriş Merkezi No:11, Sarıyer	2903196	4111087	33	9
+Kireçburnu Fırını	no Sarıyer, Haydar Aliyev Cd. No:48	2904527	4114851	33	9
+ENYA Kırtasiye	Süleyman Demirel Cd. No:92, Isparta	3054758	3777943		9
+Coffeemania Kırşehir	Terme Cd. Birlik Apt No 11, Kırşehir	3415915	3914240	2	9
+Kırmak Fiat	Ankara Asfaltı Kurfalı Mevkii No:47, Yakacık Cad, Pendik	2922639	4089661	33	9
+Esinti Kirevi	Yakacık Ayazma Caddesi, Şekersuyu Sk. no:26, Kartal	2923480	4091259		9
+Kiryuukai Dojo	Değirmen Yolu Cd. No:23 Birman İş Merkezi K:1 D:5, Ataşehir	2910841	4096365		9
+Adıbahçe Kırkpınar	Bağdat Cd, Sapanca	3021176	4069779	1	9
+Şehrin Kırıntısı	Hacı Ali Ekinci Blv. No:1, Tekkeköy	3645285	4122051	2	9
+Aka Kırtasiye	İstiklal Caddesi 20, İlkadım	3633096	4129016	33	9
+Kirmizi Market	4 Cihad Sok Mustafa Kemal Paşa Mah Fatsa	3749839	4103116	17	9
+Kirlance Butik Otel	13010. Sk No: 6, Çeşme	2637705	3828284	4	4
+Kiraz Apart Otel	Akgül Sk, Ayvalık	2667349	3926862	4	9
+Kır Davet Bahcesi	Karaağaç Yolu Üzeri, Edirne	2654015	4165912	1	9
+Paşa Kır Bahçesi	Girne Cd. No:9, Konyaaltı	3053463	3685977	1	9
+Sönmez Kitap Kirtasiye	88. Sk. No:15, Muratpaşa	3069812	3689010	33	4
+Halkbank Kırcami Şubesi	Bal İş Merkezi No: 123/A, Avni Tolunay Cd, Muratpaşa	3073343	3687118	12	9
+İncekum Kır Restaurant	İncekum Mevki, Alanya / Antalya	3175553	3662614	1	9
+Sidera Kirman Premium	Alparslan Türkeş Bulvarı 273, Alanya	3165210	3666330	4	9
+Kirman Belazur Belek	31. Sk. No:8, Serik	3115602	3683411	4	4
+Laleli Meydan Kıraathanesi	5218. Sk. 1a, Yunusemre	2739256	3861798	1	4
+İstanbul Kır Pidesi	Yapı Kredi Karşısı, İstanbul Cd. No:23, Düzce	3115763	4083972	1	9
+İstanbul Kır Pidesi	Süleyman Felek Cd. No:94, Altınordu	3788133	4098355	1	9
+Kiraz Beach Otel	Zeytin Mahallesi Arif Kalıpsızoğlu caddesi no:80, Erdek	2784009	4039309	4	9
+Erdem Kıramer Caddebostan	Operatör Cemil Topuzlu Cd. Verda Park Residence No:65, Kadıköy	2905691	4096715	33	9
+Değirmen Kır Bahçesi	59. SOK PARK HAST. ARKASI NO : 1, Afyonkarahisar	3050899	3877185	2	9
+Garanti Kırklareli Şubesi	Dere Üstü Sk. No:11, Kırklareli	2722380	4173356	12	9
+Halkbank Kırklareli Şubesi	Fevzi Çakmak Blv. No:4 D:1, Kırklareli	2722385	4173352	12	9
+İda Kır Bahçesi	Seferi kır bahçesi, İstasyon Cd. No:93 D:94, Çatalca	2849637	4116571	1	9
+Doğa Kır Lokantası	Terkos Yolu Üzeri Tayakadın Piknik Alanı, Arnavutköy	2870059	4123304	1	9
+Kirpi Cafe Koşuyolu	Mehmet Akfan Sokağı No:31, Kadıköy	2904050	4100900	2	9
+SIXT Araç Kiralama	Cumhuriyet Cd. No:50C, Şişli	2898702	4104354		9
+Mer Balık Kireçburnu	Haydar Aliyev Cd. No:32, Sarıyer	2904052	4115282	1	9
+Yeni Merhaba Kırtasiye	356. Sokak 2/a, Merkezefendi	2908204	3778411		9
+Selcuk Kitap Kirtasiye	Yeşilçam Sk. 15/A, Selçuklu	3249030	3791145	33	9
+Doruk Kır Bahçesi	mh Keskin yolu no 277, Tepebaşı	3043513	3981366	1	9
+Alfa Toner Kırtasiye	Atatürk Bulvarı 42/c, Odunpazarı	3051813	3976835	33	9
+TEB Kırşehir Şubesi	Medrese Mah. Mustafa Kemal Hotamaroğlu Sok. No: 2, Kırşehir	3416208	3914521	12	9
+American LIFE Kırşehir	Nasuhdede Mahallesi, Nursultan Nazarbayev Bulvarı Bina:1, No:15, Kırşehir	3415347	3915458	10	9
+Rana Kitap Kirtasiye	Melikgazi	3550879	3872263	33	4
+Kırıkkale Acar Hotel	608. Sokak 1, Kırıkkale	3350594	3984244	4	9
+Kırıkkale Carmine Hotel	7. Sokak 3, Kırıkkale	3350205	3983916	4	9
+Aksoy Kırtasiye Pendik	Kavakpınar Mahallesi Abdi İpekçi Caddesi, Çağdaş Sk. No:6/A, Pendik	2928050	4087242	33	9
+Kıraça Balık Lokantası	Cumhuriyet Cd. No:74, Tuzla	2930484	4081503	1	9
+Panel Kırtasiye Mağaza	İnönü Cd. No:15, Kadıköy	2907986	4098013	33	9
+Sihirli Bahce Kirevi	34980 Otoyolu Üzeri No:164-3, İstanbul	2948038	4114151	1	9
+BahçeMis Kır Bahçesi	Çoğlu Mahallesi. necip fazıl Cad. No:38, Hava Alanı Yolu 2 km, Sincan	3254194	4002790		9
+Sapanca Villa Kırkpınar	Fevzi Çakmak Caddesi 10, Sapanca	3021952	4069290		9
+Kirmizi Çilek Anaokulu	Yedigün Sk. NO:6, Keçiören	3284417	3997221	10	9
+Su Değirmeni Kır Bahçesi	3464. Sk. No 8, Konyaaltı	3060470	3689232		4
+Oba Kırbaşı Kebab ve Baklava	Fabrika Cd. No:44/1, Alanya	3204412	3653717	1	9
+Kiraz Aile Çay Bahcesi	Birecik	3797532	3702441	2	4
+Kirazlı Bahçe Kahvaltı Evi	Çamlık Cd. No:12, Bornova	2728102	3850105	1	9
+Ceylan Kır Düğün Salonu	mugla karayayolu 3 km no 63, Efeler	2783937	3781307	1	9
+Kiraz Cayagzi Alabalık Restorant	Kiraz-alaşehir Yolu	2832168	3821441	1	9
+Beydağ Baraj Kır restoran	Baraj yolu, İzmir	2822086	3810391	1	9
+Kırcılar Ticaret Meslek Lisesi	Kestane Sk. No:50, Osmangazi	2907500	4021230	10	9
+Atapark Life Kır Düğünü	Tesisler Yolu Cd. No:7, Avcılar	2871046	4097403		9
+Türkiye İş Bankası Kıraç Şubesi	Hadımköy Yolu Cd No:57D, Büyükçekmece	2862666	4104211	12	9
+Özel Kıraç Dental Clinic	Cumhuriyet Cd No:39, Esenyurt	2865497	4103756	6	9
+Kırklareli Lüleburgaz Devlet Hastanesi	İstanbul Caddesi 172, Lüleburgaz	2737583	4139739	5	9
+Samakof Kir Restoran Ve Konaklama	Demirköy girişi jandarma karakolu yanı, Kırklareli caddesi no:71	2775699	4182128	1	9
+FTA Greenbox ve Stüdyo Kiralama	Ahi Evran Cad Rentas İş Merkezi Kat 1 No 77 Maslak, Sarıyer	2901719	4111338		9
+Gelen Kırma ve Eleme Tesisleri	Oğuz Cd. No: 31, Sincan	3253413	3996034		9
+Liza Garden Kır Düğünü	82002. Sk. 63-1, Çukurova	3529050	3706255		4
+Gönül Daği Kır Bahçesi	1462. Sk. No:59, Melikgazi	3551315	3867200	4	4
+Ziraat Bankası Kırşehir Şubesi	Aşıkpaşa Mahallesi Dr.İsmail Yağız Caddesi No: 1 / 2 40100 Kırşehir	3416229	3914642	12	9
+Gülpar Filo&Oto Kiralama	Kevser Caddesi 13, Melikgazi	3545366	3872544	33	9
+Akkaymak Kırtasiye Ziraat Şube	Zübeyde Hanım Mahallesi, 657. Sk. 11/A-B, Altındağ	3285497	3995587	10	9
+Senfoni Garden Kır Düğünü	Senfoni Garden Kır Düğünü, Polonezköy Yolu no:3, Beykoz	2918014	4110966		9
+Rota Kır Düğün Bahçesi	631. Sk. No:83, Düzce	3114695	4091068		4
+Rize Urpak Kitabevi ve Kırtasiye	Kıbrıs Cd. 11/A, Rize	4052112	4102522		9
+Ziraat Bankası Kırcami/Antalya Şubesi	Yeşilbahçe Mahallesi Avni Tolunay Caddesi No: 80 A 07160 Muratpaşa, Antalya	3073348	3687043	12	9
+Seydi Bahçe Kır Düğün Salonu	39/2 Sokak No:13, Gaziemir	2711988	3831964		9
+ÇINAR Restaurant Kahvalti & Kırdüğün Salonu	Kızılcaköy Mahallesi Kızılcaköy Sokak No:695, Efeler	2777150	3786000	1	9
+Türkiye İş Bankası Kırkağaç Manisa Şubesi	53. Sk. No:128, Kırkağaç	2767246	3910498	12	4
+Akhisar Mustafa Kirazoğlu Devlet Hastanesi	Kirazoğlu Sağlık Kompleksi, 213 Sk. No:2, Akhisar	2783048	3891423	5	9
+Bahcem Et Mangal Kir Bahcesi	Gaffaroğlu 2 Yedi Emin Karşısı, Selimpaşa Mahallesi 2087 Sk, 5 Üzeri, Silivri	2835562	4105970	1	9
+Ziraat Bankası Babaeski/Kırklareli Şubesi	Hacıhasan Mahallesi Fatih Caddesi No: 14 A 39200 Babaeski Kırklareli	2709567	4142838	12	9
+Ziraat Bankası Lüleburgaz Kırklareli Şubesi	İstanbul Cd. No: 1, Lüleburgaz	2735094	4140871	12	9
+Kirklareli Agiz ve Dis Sagligi Merkezi	Çamlık Sk. No:49/2, Kırklareli	2722562	4174324	6	9
+Volkan Et Mangal Kır Lokantası	Kavaklı Cd. No:63, Kırklareli	2721296	4171753	1	9
+Ziraat Bankası Pınarhisar/Kırklareli Şubesi	Beylik Mahallesi Salih Bilinmez Caddesi No: 1 A 39300 Pınarhisar, Kırklareli	2751832	4162434	12	9
+Bizim Ora Kir Dugun Bahcesi	Hatip Cd. D:No 273, Meram	3243351	3781224		9
+Arasta Kırım Tatar Çibörek Evi	Çürükhoca Sk No:18, Odunpazarı	3052624	3976372	1	9
+Çe Ontule Kır Düğünü Mekanı	Okan Saraçoğlu Sokak No:3, Yalova	2925131	4061379	1	9
+Kirimli Fazilet Olcay Anadolu Lisesi	Olimpiyat Cd. No:42, Pendik	2924485	4089872	10	9
+Gala Garden Kir Dugun Salonu	Orduzu Mahallesi Fuarcılık ve Tabiat Parkı Yolu, Battalgazi	3837358	3835043		9
+Alyans Garden Plus Kir Dügün Salonlari	7033. Sk. No:15, Bornova	2726099	3842812		4
+Yıldız Kır Düğün Bahçesi ve Davet Evi	Yılmazköy Mahallesi Yılmaz Köy Yolu Üzere, No:370, Efeler	2788642	3784628		9
+Doğa Restaurant Afrodisias & Kır Düğün Bahçesi	dandalaz mevki, Karacasu	2864359	3773006	1	9
+MM Migros - Kırıkkale Podium AVM Şubesi	Kırıkkale Kırşehir Yolu No:6, Yahşihan	3348257	3985623	17	9
+İzmir Lüks Araç Kiralama - Platin Oto Kiralama	Kemal Reis Cd. No:7/B, Gaziemir	2713321	3832268		9
+Natural Garden Kirkpinar Muhafazakar Alkolsuz Villa Oteli	İpek Yolu Cd. No: 154, Sapanca	3023107	4069580	4	9
+Selamet Kitap Kırtasiye Oyuncak Promosyon Dijital Baskı	Necip Bey Cd. No:55/A, İlkadım	3633117	4129642	33	9
+Enterprise Rent-A-Car - Eskişehir Merkez Araç Kiralama	Cumhuriye Mah Kirim Caddesi No 16C Tepebasi, Eskisehir	3051863	3977975		9
+Kırıntı	Carrefour No:6, Karşıyaka	2707417	3847726	1	9
+Kircicegi	Kubilay Alpugan Sk. 8/A, Marmaris	2827189	3685519	1	9
+Kırçiçeği	Mithatpaşa Cd. No : 741/A, Konak	2709540	3840189	1	9
+Kircicegi	Cumhuriyet Mahallesi İstiklal Caddesi :1/B, Söke	2738409	3770752	1	9
+Kırkmerdiven	Karataş, 305. Sk. no:59/A, Konak	2711904	3840923	2	9
+Kirpi	Çeçen Sokak 25, Üsküdar	2905459	4100093	1	9
+Kiriktabak	Abide-i Hürriyet Cd No:119 D:A, Şişli	2898684	4106012	1	9
+Kiraz otel	14067 Sokak No. 10, Çeşme	2636371	3830200	4	9
+Kırçiçeği Restoran	Celal Bayar Caddesi, 5065. Sk. No:35/B, Çeşme	2636479	3830532	1	9
+Kırçiçeği Restoran	Mithatpaşa Cd. 87/A, Narlıdere	2702465	3839246	1	9
+Çilli Kırtasiye	hacı isa mahallesi, bülent baratalı bulvarı, no 52:D, Urla	2676690	3832557	33	9
+Kırmızı Ocakbaşı	Kısmet Sk. No: 21/a, Urla	2676929	3832690	1	9
+Uzunköprü Kıraathanesi	Latif Bağmen Bulvarı 28, Uzunköprü	2667922	4124855	1	9
+Millet Kıraathanesi	Aksu Caddesi 33, Isparta	3055833	3776482	21	9
+Yildiz Kiraathanesi	Atatürk Blv. No:37, Efeler	2783376	3784696	1	9
+Atac Kirtasiye	48. Sk. Uysaler İş merkezi NO:1/E, Marmaris	2827138	3685541	33	9
+Ilkem Kirtasiye	Atatürk Cd. No:106 / A, Fethiye	2911743	3662192	33	9
+Eray Kirtasiye	Atatürk Cd. no:90, Fethiye	2911646	3662206	33	9
+Ogretmen Kirtasiye	Yıldız 512. Sokak No:7 D:B, Çankaya	3286348	3987312	33	9
+Kırlangıç restaurant	Aydın, Çine	2806263	3755098	1	9
+Yagmur Kirtasiye	Kanarya Cd. No:10, Güngören	2888316	4102027	33	9
+Kirac Tourism	Serik Cd. No:71, Aksu	3082025	3693995		9
+Kır Bahcesi	Takbaş Köyü Üniversite Karşısı, Tarsus	3485134	3695435	1	9
+Doruk Kırtasiye	Kurtuluş Cd. No:150/A, Şişli	2898050	4104827	33	9
+Bahar Kirtasiye	Tahsin Soylu Cd. No:97, Anamur	3283763	3608045	33	9
+Gölge Kirtasiye	D400, Gazipaşa	3231280	3626991	33	4
+Kıratlı Dondurma	Kushimoto Sokak 1, Yenişehir	3459645	3678033	33	9
+Kardeşler Kıraathanesi	159. Cd. No:31, Isparta	3055111	3777939	2	4
+Kırlıoğlu Bilgisayar	28/26. Sk. 7 B, Gaziemir	2713225	3832994	33	4
+Ersel Kirtasiye	Mithatpaşa Cd. 361 A, Narlıdere	2700270	3839483	33	9
+Akdogan Kirtasiye	Mahallesi 297/A, Karabağlar	2710993	3840154	33	9
+Sahin Kirtasiye	İstasyon Cd. No:26/B, Zile	3588689	4030057	33	9
+Kırmızı Doner	Fevzi Çakmak Caddesi 24, İskenderun	3616867	3659176	3	9
+Cafe Kırmızı	Alaplı Sahil	3138366	4118366	2	9
+Kır Restaurant	3577. Sokak 15, Torbalı	2735390	3815374	2	9
+Dünya Kırtasiye	Köşk Cd. 68 A, Melikgazi	3551474	3871999	33	9
+Kırkpınar Mağazaları	Alim Dağhan Caddesi, 6634. Sk No: 43, Karşıyaka	2709604	3848046	33	9
+Deniz Kıraathanesi	İnönü Caddesi 49, Çan	2705913	4002161	1	9
+Deniz Kırtasiye	Barbaros Cd. No:82/A, Küçükçekmece	2877833	4099139	33	9
+Kiracı Bodrum	Adliye Sk. No:7, Bodrum	2743496	3703381	1	9
+Kirmizi Degirmen	Torbalı Kavşağı No:1, Kemalpaşa	2743582	3842166		9
+İrem Kırtasiye	Gıdacılar 2. Cd. 2, Ata, 09010 Efeler, No:6/d	2786785	3784566	33	9
+Okul Kırtasiye	Saraylar Mahallesi 2.Ticari Yol, 466. Sk. No:5/b, Merkezefendi	2908555	3778452	33	9
+Kırkağaç Galeri	74. Sk. No:68, Kırkağaç	2768251	3910431		4
+Masal Kırtasiye	Volkan Cd. no: 53/B, Yıldırım	2908836	4018774	33	9
+Kiraz Bahçesi	Saldede Sokak No 26/A, Yıldırım	2917427	4017331	1	9
+Erol Kirtasiye	Sağlık Cd. No:32, Ödemiş	2798120	3823450	33	9
+Kırmızı Beyaz	Gönen	2765713	4011056	17	4
+Huzur Kıraathanesi	Ziya Gökalp Cd. No:70, Salihli	2814008	3847718	2	9
+Gözde Kirtasiye	Hacı Hasan Efendi Cd, Yahyalı	3535793	3809895	33	9
+Melek Kırtasiye	Barış Nilüfer Hatun Cad. Nilüfer Kent St. 1/A D:B Blok, Körfez Sk.	2896966	4021630	33	9
+Hakikat Kirtasiye	Hobyar, 28/1, Ankara Caddesi, Cağaloğlu Ykş. Saadet İş Hanı, Fatih	2897509	4101283	33	9
+Özer Kırtasiye	Hal Caddesi 26A, Bandırma	2797452	4035386	33	9
+Kıraça Restaurant	ali haydar sarı caddesi no:146, Erdek	2778190	4041087	1	9
+Kırmızı Pide	2. Tan Sk. Doğu Karadeniz Apt No:9 C, Mudanya	2892842	4035422	3	9
+Erbaa Kıraathanesi	4. Gazi Sk. No:3, Osmangazi	2894428	4027395	2	9
+Kırmızı Live	Gazi Caddesi 53, Nilüfer	2897153	4022363		9
+Yıldızlı Kırtasiye	Hancı Cd No:16 D:18, Osmangazi	2897370	4024231	33	9
+Kirpi Erenköy	Bağdat Caddesi No.325 A 1-2, Kadıköy	2907183	4096531	2	9
+Kircilar Anaokulu	Kestane Sk, Osmangazi	2907490	4021246	10	9
+Kıraç İlkokulu	Gazi Cd. No:40, Esenyurt	2864572	4103633	10	9
+Kirac Ortaokulu	Gazi Cd. No:40, Esenyurt	2864607	4103643	10	9
+Burcu Kiraathanesi	Rehber Cd. No:24, Bahçelievler	2886076	4101484		9
+Şentürk Kirtasiye	Kereviz Sk. No:9, Lüleburgaz	2735273	4140574	33	9
+Kircioglu Ayakkabi	İstasyon Cd. No:12, Lüleburgaz	2735558	4140589	33	9
+Kırklareli Öğretmenevi	Mehmet Akif Caddesi 01, Kırklareli	2722053	4173677	4	9
+Kırklareli Otogar	Kırklareli	2722415	4173112	30	4
+Kırklareli İtfaiye	Nüshet Somay Cd. No:6, Kırklareli	2722628	4173141		9
+KIRKLARELİ ÜNİVERSİTESİ	CUMHURIYET MAH. ÜNIVERSITE BULVARI KAYALI YERLEŞKESI ÇARŞI BÖLGESI, KIRKLARELİ	2716175	4179253	13	9
+Öztürk Kırtasiye	İsmet Paşa Mahallesi levent cd. Corner park avm, Kapaklı	2797918	4131954	33	9
+Maber Kirtasiye	27. Yol Sk. No:115, Bağcılar	2882191	4106973	10	9
+Kırkambar Sahaf	Hayrettin Çvş. Sok. No:8, Üsküdar	2901934	4102005	33	9
+kıral pilavcım	6063. Sk. No:20160, Pamukkale	2909541	3774434	3	4
+Meydan Kırtasiye	Zeytinoğlu Cd. No:1, Beşiktaş	2902707	4108181	33	9
+Kıraç Tantuni	Atatürk Cd. No:11, Burdur	3027980	3771804	1	9
+Kireçburnu Balıkçısı	Tarabya, Haydar Aliyev Cd. No:44, Sarıyer	2904474	4114912	1	9
+kireçport otopark	Mısır Cd. No:14, Sarıyer	2904802	4114808	16	9
+Bedir Kırtasiye	Ak Fatma Sevük Sk. No:14, Isparta	3055542	3776594	33	9
+Paşam Kıraathanesi	Uşak, Kemalöz Mh	2939347	3866735	2	9
+Tiryakizade Kıraathanesi	Kemal Zeytinoğlu Cd. No:36/A, Odunpazarı	3052398	3976456	2	9
+Şakir Kırtasiye	Erol Apt, mahallesi Gündüz sokak No:10/b, Yalvaç	3118094	3829738	33	9
+Kırım Çibörekçisi	Kırım Çibörekçisi No:2 Kentpark, Borsa Blv, Tepebaşı	3055604	3977201	1	9
+Adalı Kıraathanesi	Niksar	3695525	4058954	2	4
+Kiraz pastanesi	Turgut Özal Blv. arma apartmanı no 233, Çukurova	3526461	3705014	33	9
+Giriş Kırtasiye	Turhan Cemal Beriker Bulv, Seyhan	3532612	3699162	33	9
+Kiraz Köy	Bacı. Küme Evler 9, Sincan	3231732	3976610		9
+Reel Kırtasiye	Şehit Cengiz Karaca Kabil Caddesi No:107 D:A, Kabil Cd. No:107 D:A, Çankaya	3282713	3987793	33	9
+Prof.Dr.Sedat Kiraz	Cinnah Cd. No:76, Çankaya	3285509	3988991	6	9
+Özsüt Kırıkkale	Atatürk Blv. No:34/A, Kırıkkale	3350048	3984266	2	9
+Kırıkkale Belediyesi	Belediye Caddesi 4, Kırıkkale	3350640	3984431		9
+Kırıkkale Ogretmenevi	Fabrikalar Mah, Kırıkkale	3350266	3983994	20	9
+Gözde Kırbahçesi	Ahmet Türkel Çevre Yolu, İnegöl	2949099	4008545		9
+Kirit Cafe	Koyunpazarı Sk. No:60, Altındağ	3286384	3993702	2	9
+Kirik Oklava	Fakülteler, Cemal Gürsel Cad, Geçit Cd No:16/A, Çankaya	3287286	3993042	1	9
+Yaşam Kırtasiye	Adnan Kahveci Cd. No:24, Kartal	2922353	4091066	33	9
+Kiri Patisserie	Prof. Dr. Necmettin Erbakan Caddesi 65, Ataşehir	2912164	4097521	2	9
+Kirpi Cafe	Doğuşkent Cd. No:38/A, Maltepe	2914038	4094056	2	9
+Zorlu Kırtasiye	Cumhuriyet Blv. Dumankaya Cadde Sitesi No:115 No:12 A114, Pendik	2930508	4093090	33	9
+Edebali Kırtasiye	Tevfik Bey Cd. No:50/A, Bilecik	2998087	4014202	33	9
+Kırmızı Emlak	FAR BATIKENT, Yenibatı Mahallesi Necip Fazıl F NO: 13, Yenimahalle	3266319	3998065		9
+Kırkpınar Sahili	Sapanca Kırkpınar Sahil	3021763	4070276		9
+Kırktepe Mahallesi	SAKARYA / HENDEK	3067950	4078125		9
+Kaya Kırtasiye	İnönü Cd. no:1/2, Akçakoca	3112095	4108860	33	9
+Kirvem Kebap	40001. Sk. 14/A, Onikişubat	3691653	3758484	1	4
+Kirazlı Konak	Yeşilyurt	3826966	3826546	1	4
+Akoluk Kirtasiye	MEYDAN İŞ MERKEZİ, Kızılay Sk. NO:5, Ortahisar	3972976	4100468	33	9
+Pozitif Kırtasiye	Saray Bosna Cd. 37/B, Yakutiye	4126876	3990397		9
+Kırmızı Ardıç Kuşu	11005. Sokak No: 21, Çeşme	2637458	3828331	1	9
+Çam Kır Bahçesi	Behram Caddesi No:8 Küçükkuyu, Ayvacık	2658729	3954417		9
+Bayramiç ARTI Kırtasiye	CAMİCEDİT MAHALLESİ İSTİKLAL SOKAK NO:20/1, Bayramiç	2660835	3981073	33	9
+Kıranlar Balık Evi	Mithatpaşa Cd. 1. Sk. No:6, Edremit	2674411	3956778	1	9
+Zeytindalı Kır Bahçesi	Aliçetinkaya mah. Atatürk Bulvarı Lukoil petrol karşısı, Ayvalık	2672881	3933424	1	9
+Peçka Kır Lokantası	Yerlisu 96a, Keşan	2673201	4072622	1	9
+Kırkpınar Kasap Restoran	Binevler Sosyal Tesisleri No:31, Edirne	2658961	4165880	1	9
+Narçiçeği Kır Bahçesi	Yeniimaret Mahallesi Sarayakpınar Yolu üzeri No:53 EDİRNE/MERKEZ	2654133	4169400		9
+Kirkpinar Vergi Dairesi	Hükümet Cad./horozlu Yokuşu No:2, Edirne	2655158	4168057		9
+Fesleğen Kır Bahçesi	sarayiçi yerleşkesi yanı, 2. Beyazıd Cd, Edirne	2655169	4168848	1	9
+Eray Kitap Kırtasiye	Atatürk Blv. No:117/B, Ortaca	2876818	3683754	33	9
+ÇAkirlar YamaÇ KirbahÇEsİ	4200 Sk. No:3, Konyaaltı	3053268	3686062	1	4
+Konya6 Kitap Kırtasiye	1420. Sk. No:17/B, Konyaaltı	3062501	3689207	33	4
+UK Hotel Kiriş	Sahil Cd. No:30/1, Kemer	3057826	3657209	4	9
+Kircami AKD KIDS	Avni Tolunay Cd. No:79/B, Muratpaşa	3072724	3687652	10	9
+Turkuaz Kitap & Kirtasiye	Orman İşletme Sk. No:60, Mut	3343911	3664248	33	9
+Kırbıyık Resort Hotel	Kargıcak Mahallesi, Sahil Caddesi 37, On D400 Gazipaşa-Alanya Airport	3212378	3645811	4	9
+Efe Oto Kiralama	5007. Sk. 55/ b, Akdeniz	3462261	3680752		4
+Calyptus Kirman Premium	6501. Sokak 26, Manavgat	3137077	3679829	4	9
+Aktar Ahmet Kirat	Milli Egemenlik mahallesi hastane caddesi, 4 dağ plaza no:39 B D:z, Manavgat	3144109	3679085	33	9
+KALE Kır Düğünü	1368. Sokak 4, Didim	2725734	3737553		9
+Kirazli Sultan Konak	5890 sokak no 19, Kuşadası	2737125	3782769	4	9
+Kırçiçeği Event Hall	Atatürk Cd. No:227, Buca	2724425	3835352		9
+Eğitim Kırtasiye Selçuk	Tahsin Başaran Cd. 13 A, Selçuk	2737115	3794830	33	9
+Dinc Oto Kiralama	260. Sokak 1A, Aliağa	2697185	3880192		9
+Kırmızı Otobüs Anaokulu	372/10. Sk No:71, Bornova	2721472	3844629	10	4
+Kırkınca Şarap Evi	Çarşı Sokak 48, Selçuk	2743345	3794222		9
+Kılavuz Kırtasiye Bilgisayar	Güzelhisar, Güzelhisar Mahallesi Adnan Menderes Bulv, 37. Sk. No:12/B, Efeler	2784482	3784565	33	9
+Kırkağaç Devlet Hastanesi	No:1 58. Sokak, Kırkağaç	2767493	3911245	5	9
+Kırkağaç Belediye Başkanlığı	46. Sk. No:4/b, Kırkağaç	2767210	3910702		4
+Elpa Kitap Kırtasiye	Ortaç Sk. 6 / B iç kapı no 5, Ödemiş	2798567	3823198	33	9
+İstanbul kir pidesi	Kemal Güneş Cd. no 133, Karabük	3261632	4119627	1	9
+Istanbul Kir Pidesi	Fevzi Paşa Cd, Erzincan	3949318	3974651	1	9
+İstanbul Kır Pidesi	Uzun Sk. No:63, Ortahisar	3972709	4100548	1	9
+İStanbul Kir PİDesİ	İnönü Cd. No:115, Akçaabat	3956873	4102229	1	9
+Mehmet İkiz Kırtasiye	Abdulgafur Efendi Cd. 5 A, Karesi	2788250	3964661	33	9
+Onur Kır Bahçesi	KEPSUT CD. KÖSELER KÖYÜ GİRİŞİ BALIKESİR, Altıeylül	2795724	3965545		9
+Hedef Kitap Kırtasiye	Selçuklu Mah. Dr. Sait Bulvarı No : 40/A Tekzen İlerisi, Onikişubat	3689245	3759070	33	9
+DenizPark Kır Bahçesi	Toygar Mahallesi, Karesi	2788973	3966367	2	9
+Kırtay Otel Tatlısu	Tatlısu Mahallesi, Erdek	2793752	4041343	4	9
+Notet Kırtasiye & Kitap	Doğan Avcıoğlu Cd. 2A, Nilüfer	2892549	4021840	33	9
+Eylül Kitap Kırtasiye	Bilginler Cad. No:159, Nilüfer	2895908	4020385	33	9
+Kirmizi'dan Fırın Cafe	Petek Sk. 37/A, Nilüfer	2896893	4021684	33	9
+Minnoş Dükkan Kırtasiye	İhsaniye Mah. Fatih Sultan Mehmet Bulvarı Bulvar, 224, Sitesi No:38, Nilüfer	2897818	4021982	33	9
+Kırcalı Sigorta Ltd.Şti.	1. Hürriyet Cd. No:70 D:1, Osmangazi	2900697	4022002		9
+Balaban Kir Bahcesi	Tesisler Yolu Cd. No:24, Avcılar	2870682	4097495		9
+Kıraç Merkez Camii	Üst Sok Esenyurt	2864718	4103855	8	9
+Kıdemli Kırtasiye Kitabevi	İlhami Soysal Blv. No:5, Pendik	2923716	4087815	33	9
+Genc Ofis Kirtasiye	e5 yanyol üzeri, Küçükçekmece	2879509	4099239	33	9
+Kirazlı Koru Evleri	13. Sk. 61-1, Bağcılar	2883246	4103909	32	4
+Kirvem Et Lokantası	Namık Kemal Cd. 18/A, Bağcılar	2885046	4104407	1	9
+Aymira Kır Bahçesi	Karakoç Köyü Küme Evleri, Kırklareli	2723513	4177336	1	9
+Kırklareli State Hospital	3. Çamlık Sk. 49/1, Kırklareli	2722511	4174442	5	9
+Denizbank Kırklareli Şubesi	Kalender Apartmanı, Fevzi Çakmak Blv. No:30A, Kırklareli	2722116	4173403	12	9
+Şekerbank Kırklareli Şubesi	Kuyumcular Cd. No:16, Kırklareli	2722334	4173530	12	9
+Kırklareli Ticaret Borsası	Babaeski Yolu 42, Kırklareli	2721518	4171981		9
+Moda Hotel Kırklareli	Yeni Göçmen Evleri Sk. No:5, Kırklareli	2721819	4174041	4	9
+Rüya Kır Bahçesi	Yavuz Selim Cd. No:14, Silivri	2837260	4109743		9
+Kırıntı Unlu Mamüller	Kartal Cd. No:65	2921680	4091162	33	9
+Kırıntı Fırın Libadiye	Libadiye Cd. No:125, Ataşehir	2907415	4099616	33	9
+Volkan Kitap Kırtasiye	74. Sk. 55/B, Zeytinburnu	2889925	4099413	33	4
+Kirmizigul House of Flowers	Talatpaşa Cd. No:243, 34410, Kağıthane	2899293	4108068	33	9
+Doga Restaurant Kirazliyayla	Kirazliyayla mahallesi no 178 Kirazliyayla mah no 178, Çameli	2920368	3697746	1	9
+Hilal Kitap Kırtasiye	Cumhuriyet Cd. No:169, Gölhisar	2950937	3714649	33	9
+Anadolu Kitabevi Kırtasiye	185. Sk, Acıpayam	2935138	3742760		4
+Salon kırık tarak	Küçükpınar Cd. no 4A, Pamukkale	2915571	3773143	33	9
+Özer Kardeşler Kırtasiye	498. Sk. no:10/B, Merkezefendi	2908353	3778385	33	4
+DKM Kitap Kırtasiye	Merkezefendi	2908699	3777393	33	4
+Carmen Oto Kiralama	Lise Caddesi Atalar Mahallesi 962 Sk. NO:2/C DENİZLİ / TÜRKİYE, Pamukkale	2908691	3777195		9
+Teknik Kitap Kırtasiye	İstiklal Cd. No:128 D:C, Pamukkale	2909661	3776631	33	9
+Konrent Oto Kiralama	Ahmet Hilmi Nalçacı Cd. No:38/A, Selçuklu	3249000	3788202		9
+Kırdar Bilgiören Koleji	Zafertepe Mah.1.OSB yolu. 9.Sokak No:72, Kütahya	3006452	3938970	10	9
+KIRKER Emlak & Yapı	Yeşil Yol Cd, Afyonkarahisar	3054554	3875243		9
+Aybala Kir Düğünü	EFENDİBEY MAHALLESİ/AMAS BAĞLARI/NİĞDE-MERKEZ	3470487	3799567		9
+Seyfi Kıtabevi ve Kırtasiye	İlker 752.cd, Dikmen, Dikmen Cd NO:29, Çankaya	3284021	3987431	33	9
+Grand Kırşehir Otel	Terme Caddesi 74, Kırşehir	3415478	3913776	4	9
+Domino's Pizza Kırşehir	İpek Apt, Terme Cd. No:1, Kırşehir	3415471	3913761	1	9
+Gramafon Cafe Kırşehir	İsmet Paşa Cd. No:34, Kırşehir	3415704	3914243	2	9
+Soulmate Coffee Kırşehir	Gazi Osman Paşa Blv. no:6/A, Kırşehir	3416023	3913929	2	9
+Kırşehir Aydın Kurs	Atatürk Cd. No:31, Kırşehir	3416190	3914277	10	9
+Kayabaşı Mah Kırşehir	Kırşehir	3415381	3914497	32	4
+İstikbal-Arçelik Kırşehir	Kırşehir Ankara Yolu 3.km (Yeni Otogar ilerisi) Kırşehir / Merkez	3416443	3914791	33	9
+Kırşehir Sınav Koleji	2434. Sokak No:13, Kırşehir	3415325	3917589	10	9
+Özel Kırşehir Koleji	Ortaköy Yol Ayrımı, Kırşehir	3419468	3911452	10	9
+Erhan Kitap Kirtasiye	Kadir Has Cd. No:125, Kocasinan	3549244	3875766	33	9
+Kırıkkale Enar Otel	Millet Blv. No:127, Kırıkkale	3350723	3983974	4	9
+Kırıkkale Public Library	Ağabey Pehlivanlı Blv. No:20, Kırıkkale	3349746	3983870	26	9
+Kebapçı Halil Kırıkkale	Alparslan Türkeş Blv No:81/C, Kırıkkale	3349366	3985283	1	9
+Kırıkkale Otobüs Terminali	Samsun Bul, Yahşihan	3348434	3985609	30	9
+Kırmızıgüller Kebap Salonu	İnönü Cad, Osmangazi	2907874	4020327	1	9
+Dadaş Oto Kiralama	Yalova - Bursa Anayolu üzeri Sakinler Apt. No:101, Orhangazi	2931114	4049195		9
+Bersu Oto Kiralama	Yalıboyu Cd. No:23, Tuzla	2929628	4081896		9
+Emirhan Kır Bahçesi	Tigem 2. Kapı, Yalova	2923595	4065770		9
+Kirveli Yapi Market	Atatürk Blv. NO:87/B, Körfez	2977786	4076322	33	9
+Özgürlük Kitap Kırtasiye	619/2. Sk. 19/A, Gebze	2941356	4079271	33	4
+Eren Ofis Kırtasiye	Bayar Gold, Bağdat Caddesi 272, Kadıköy	2909820	4097160	33	9
+Layla Kır Bahçesi	Beykoz	2917583	4116564		4
+Aydemir Kırtasiye ve Kitap	Bosna Blv. No:117/A, Sultanbeyli	2926608	4098124	33	9
+Sapanca Villa Kırkpınar	Fatih Caddesi 10, Sapanca	3022747	4069861		9
+Sapanca Kirkpinar Konaklari	Fatih Caddesi no:78 , Hasanpaşa Mahallesi , Kırkpınar-SAPANCA	3023353	4069173	4	9
+Köydeyiz Kır Bahçesi	Köprübaşı Köyü İç Yolu, Düzce	3102923	4082626	1	9
+Değirmen Kır Lokantası	Düzce Organize Sanayi, 1. Bölge Sokak	3112916	4079003	1	9
+Olgun Kırmızı Beyaz	General Sami Sokak 50, Düzce	3115511	4083259	33	9
+Kırcalar Kuyu Kebabı	Kastamonu İnebolu Yolu	3377573	4147259	1	9
+Akbank Kırıkhan Şubesi	Barbaros Mahallesi Mareşal Çakmak Caddesi No:194, Hatay	3635556	3649916	33	9
+Kirazlık Tüp Su	atatürk bulvarı 111 /a örnek sanayi girişi tam köşede, Tekkeköy	3640633	4124061		9
+Velic Village Kirevleri	Burç Yolu Üzeri Durantaş Köyü Er Cad. No:23 Şahinbey	3734430	3705006	4	9
+Yenbu Kitap Kırtasiye	Kürşat Tüzmen Blv. No: 21, Şehitkamil	3733340	3707555	33	9
+Çilek Kitap Kırtasiye	Çetin Emeç Cd. No:104, Şehitkamil	3736625	3709129	33	9
+Mor Behnam - Kırklarkilisesi	Mardin, Cumhuriyet Caddesi 403, Artuklu	4073258	3731349	9	9
+Kiraz Çay Bahcesi	Ömerli	4103737	3745454	1	4
+Şenses Kırtasiye Batman	Turgut Özal Bulvarı 284/a, Batman	4113133	3790006	33	9
+Kırıklı Köyü - Gümüşhane	Gümüşhane Merkez Kırıklı Köyü	3955983	4035138	4	9
+Clup Kır Pidesi	güney apartmanı, Yukarı Mumcu Cd. 5/c, Yakutiye	4127087	3990622	1	9
+Denizkuşu Kır Düğün Salonu	Kore Kahramanlar Cd. No:125, Gelibolu	2665416	4041192		9
+Foça Kirke Otel ve Pizzeria	187. Sk. No:6, Foça	2675550	3866920	1	4
+Doğa Kır Lokantası Keşan	Bahçeköy köyü no : 7, Keşan	2667463	4078476	1	9
+Edirne Kırkpınar Spor Lisesi	Talat Paşa Caddesi 94, Edirne	2652777	4178743	10	9
+Aytaç Kitap Kırtasiye Oyuncak	Mahallesi, Şükrü Paşa, Hoca Ahmet Yesevi Cd. No:43, Edirne	2658567	4167144	33	9
+Kırin Dede Restaurant & Pansiyon	söğüt köyü saranda mahallesi, Marmaris	2809449	3664727	2	9
+Kirmizi Insaat Emlak Otomotiv	Mustafa Kemal Blv. No:65/B, Fethiye	2912391	3663151		9
+Kırmızı Beyaz Et Restaurant	Yanıklar Sok No:25, Seydikemer	2940572	3648843	1	9
+Durumcu Bedir Usta Kircami	Avni Tolunay Cd. 78 A, Muratpaşa	3073310	3687079	1	9
+Kirpi Grup Reklam&Medya	Zamanoğlu Cd. No:70 /D, Alanya	3198285	3655636		9
+EDE KIR DÜĞÜN Salonu	Çopurlu Mahallesi 33250, Toroslar	3458012	3685986		9
+Kırmızı Otobüs Anaokulu Gaziemir	Kemal Reis Cd. No:34, Gaziemir	2713173	3832645	10	9
+ÖZgÜN KİTap KirtasİYe Narlidere	Güngören Cd. 46/A, Narlıdere	2701356	3839354	33	9
+Kırım Çiğ Börek ve Manti	İnönü Cd. No:589 D:1c, Konak	2709213	3839507	1	9
+Yarmacı Kır Düğün Bahçesi	Adnan Menderes Blv. No:179, Didim	2725369	3737628		9
+Kum Kitabevi Cafe Kirtasiye	30 Ağustos Mh 7112 Sokak No:2/30 Egekent 2, Menemen	2704473	3855475	2	9
+Esinti Kır Düğün Salonu	2213. Sk, Buca	2723846	3835096		4
+Op. Dr. Seyithan Kırtay	1593/1 sok Mansuroğlu mah. Lider Centrio B blok No:4 K.2 D, D:20, Bayraklı	2718138	3845169		9
+Roza Garden Kır Bahçesi	Eski yazlık şen sineması, Yılanlı Sk. no:15, Bergama	2717895	3912303		9
+Kırım Çiğ Börek Mantı	Konak	2712708	3841196	1	4
+Köşdere Kırkgeçit Termal Otel	ılıcabaşı köyü köşdere kırkgeçit termal otel, Biga	2727630	4014528	4	9
+Köşdere Kırkgeçit Termal Otel	ılıcabaşı köyü köşdere kırkgeçit termal otel, Biga	2728181	4020093	4	9
+Özilkem KIR DÜĞÜN Bahçesi	hayıtlı mahallesi menteş köyü bulvarı, Milas	2780543	3730217		9
+Begonvil Cafe&Kır Bahçesi	Çakırbeyli, Aydın	2782869	3774701	2	9
+Green Love Kitap Kirtasiye	Aydın Cd. No:89/B, Söke	2741006	3775901	33	9
+Rasih Kirazoğlu İlköğretim Okulu	Fatih Mahalllesi No:14, Sadık Giz Cd, Tire	2771874	3809386	10	9
+Corek Otu Bayan Kirathanesi	Batı Aydın Blv. No:31, Efeler	2783937	3783489	2	9
+Esinti Kır Düğün Bahçesi	Menteş Mahallesi Merkez Sokak, Mrkez Sokak No 178 D:1, Milas	2781723	3729480		9
+Kirkağaş Belediyesi Katlı Otoparkı	53. Sk, Kırkağaç	2766994	3910461	16	4
+Manisa Kırkagac Gebeler Koyu	Gebeler Köyü Manisa/Kırkağaç	2781094	3916638		9
+Florya Kır Düğün Salonu	Yeşil mh. Arslanlı Yolu, Nazilli	2835831	3792194		9
+Saklıbahçe Kır Düğün Salonu	Karşıyaka, Gönen	2763674	4011350		9
+Rüya Kır Düğün Salonu	bandırma caddesi 3.km total benzin istasyonu karşısı, Gönen	2765326	4010536		9
+STS Kır Bahçesi & Restaurant	Hacı Yusuf, Bandırma, Balıkesir, Türkiye	2798679	4036381	1	9
+STS Kır Bahçesi & Restaurant	Hacı Yusuf, Bandırma, Balıkesir, Türkiye	2797648	4035785	1	9
+Anatolia Kır Düğün Bahçesi	1046. Sk, Bandırma	2795168	4033936		4
+BKM Kitap Kırtasiye Kafe	İnönü Caddesi 13, Osmangazi	2906808	4018261	33	9
+Harf Kırtasiye Kitap Teknoloji	Tuna Cd. 161E, Nilüfer	2898211	4022425	33	9
+Çetinkaya Elektronik Kırtasiye Oyuncak	İstoç Toptancılar Çarşısı 17. Ada No:149, Bağcılar	2882010	4106562	33	9
+Tarihi Saray Pide Kirazlı	Mahmutbey Cd. No:126, Bağcılar	2883395	4103306	1	9
+Fırat Kitabevi Kırtasiye Oyuncak	Hasan Ali Yücel Cd. NO:17, Çorlu	2781923	4114878	33	9
+Kırklareli Ticaret ve Sanayi Odası	Karakaş Bey Sk. Ticaret ve Sanayi Odası No:10, Kırklareli	2722271	4173476		9
+Ziraat Bankası Kırklareli Şubesi	Karakaş Mahallesi Fevzi Çakmak Bulvari No: 18 39100 Kırklareli	2722222	4173375	12	9
+Mektebim Koleji Kırklareli Anaokulu	Mahmut Ağa Çeşme Sk. No:11, Kırklareli	2722093	4173434	10	9
+Avrupa Dil Okulları Kırklareli	İstasyon Mahallesi, İstasyon Altı Caddesi, 1. Ray Sk. No:4, Kırklareli	2721458	4172918	10	9
+Sosyal Sigortalar Kurumu Kirklareli	Sungurbey CAD, Kırklareli	2721678	4173461		9
+Kırklareli Il Emniyet Mudurlugu	İstiklal Cd. No:2, Kırklareli	2721796	4173119	22	9
+Şevk Et Kır Lokantasi	Silviya Cd, Silivri	2827435	4107163	1	9
+Beşaltı Kirvem Tantuni & Künefe	Mumhane Cd. No:37, Beyoğlu	2897862	4102435	1	9
+Jokey Ambalaj Ve Kırtasiye Ürünleri	Şair Nigar Sk. Mustafa Saraç İşHanı No:44-46 Zemin Kat. Daire1, Şişli	2899018	4105344	33	9
+New Life Kirpik Merkezi	Dilek Psj, Büyükdere Cd. No:57, Şişli	2899763	4106684	33	9
+BNP Paribas Finansal Kiralama	Yener Sk. No:3 No: 1 Kat: 2, Beşiktaş	2901088	4106300	12	9
+Relax Kır Düğün Salonu	Kocakır Küme Evler 27, Pamukkale	2916039	3773864		9
+Yade Kir Düğün Organizasyonlari	cumhuriyet mah 1891 sokak, Pamukkale	2911694	3776713		9
+GenÇ Kirotular Av Market	Sahibiata Cd. No:39 a, Meram	3249856	3786766	33	9
+Kırlangıç Kır Düğün Salonları	212, Hisarkapı Uluyolu Sk, Uşak	2940102	3869332		9
+Toprak Ana Kır Sofrası	Afyon Uşak Yolu, Banaz	2975521	3874134	1	9
+Yamaç Restoran ve Kır Bahçesi	ankara	3208432	3955788	1	4
+Şehr-i Garden Kır Bahçesi	Bucakkışla Yolu No:57, Karaman	3318310	3717942		9
+Şahin Tepesi Kır Bahçesi	Kulaklı Sokak 23, Melikgazi	3543223	3871056		9
+Isilti Gardens Kir Bahcesi	Selvi Sk. No:13, Talas	3555215	3864103		9
+Arabica Coffee House Kırşehir	Terme Cd. No:62, Kırşehir	3415757	3914038	2	9
+Sahil Balık Restaurant Kırşehir	Polis evi karsisi, Prof. Dr. Mehmet Ali Altın Blv. No:25, Kırşehir	3415906	3914628	1	9
+Kuveyt Türk Kırşehir Şubesi	Atatürk Cd. No: 11, Kırşehir	3416101	3914384	12	9
+Kırşehir Bolu Et Mangal	Ankara Kayseri Cd. 86/A, Kırşehir	3415817	3916234	1	9
+Kırşehir İl Özel İdaresi	Şht. Fedekar Yiğit Cd. No:2, Kırşehir	3415238	3916891		9
+Tarhan Filo Araç Kiralama	Bekir Yıldız Blv No:106 D:C, Kocasinan	3549419	3875090		9

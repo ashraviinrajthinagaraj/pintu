@@ -1,0 +1,401 @@
+#3_53_81 3_58_81 3_52_76 3_53_80 3_72_82 3_55_83 3_55_80 3_56_79 3_61_73 3_56_74 3_82_79 3_72_80 3_59_81 3_58_77 3_67_76 3_57_81 3_71_77 3_54_76 3_54_77 3_67_83 3_65_79 3_69_77 3_53_78 3_54_75 3_54_79 3_58_80 3_53_77 3_55_73 3_71_81 3_54_81 3_53_76 3_52_79 3_52_80 3_79_77 3_63_81 3_56_75 3_72_72 3_84_82 3_58_75 3_86_81 3_76_81 3_75_75 3_57_82 3_74_74 3_68_73 3_72_73 3_51_80 3_53_79 3_65_72 3_70_73 3_82_74 3_59_80 3_70_74 3_56_82 3_62_82 3_86_79 3_73_74 3_58_82 3_53_83 3_55_76 3_78_81 3_55_81 3_82_82 3_66_79 3_63_76 3_65_80 3_55_78 3_75_81 3_63_80 3_73_75 3_61_77 3_67_82 3_74_79 3_79_74 3_54_80 3_80_75 3_83_74 3_78_77 3_60_75 3_65_82 3_64_75 3_67_81 3_76_75 3_79_82 3_78_75 3_55_74 3_57_80 3_54_83 3_61_75 3_59_78 3_61_79 3_70_76 3_73_80 3_77_74 3_81_74 3_79_76 3_78_80 3_74_82 3_84_75 3_84_74 3_59_75 3_70_81 3_60_80 3_65_75 3_88_75 3_66_83 3_69_79 3_70_82 3_60_81 3_52_81 3_54_78 3_76_80 3_62_73 3_79_81 3_60_76 3_57_76 3_54_82 3_64_83 3_69_82 3_53_82 3_68_72 3_77_82 3_60_78 3_76_78 3_56_73 3_57_73 3_80_81 3_65_76 3_81_82 3_61_74 3_59_73 3_60_72 3_59_74 3_62_77 3_66_81 3_58_72 3_77_75 3_59_72 3_60_74 3_64_72 3_64_79 3_73_81 3_55_75 3_58_73 3_55_82 3_67_79 3_69_81 3_54_74 3_57_74 3_73_82 3_82_75 3_59_79 3_62_81 3_75_74 3_86_76 3_65_77 3_57_78 3_72_77 3_55_77 3_70_79 3_69_83 3_74_76 3_66_78 3_71_74 3_64_82 3_62_80 3_72_74 3_56_76 3_84_77 3_69_78 3_61_72 3_69_73 3_83_77 3_89_74 3_63_82 3_67_75 3_73_76 3_88_79 3_57_77 3_80_80 3_61_82 3_66_74 3_62_78 3_70_84 3_67_72 3_63_73 3_70_77 3_55_79 3_64_73 3_65_73 3_62_76 3_76_73 3_68_78 3_78_82 3_68_76 3_66_73 3_66_72 3_60_79 3_71_79 3_69_75 3_64_81 3_88_74 3_63_74 3_68_81 3_81_77 3_58_76 3_85_80 3_74_73 3_83_75 3_82_76 3_59_77 3_71_73 3_75_73 3_69_74 3_85_83 3_58_74 3_72_78 3_56_77 3_80_73 3_73_79 3_68_83 3_58_78 3_85_79 3_74_81 3_71_80 3_67_77 3_64_74 3_74_78 3_59_76 3_86_78 3_57_75 3_68_77 3_57_79 3_66_80 3_56_78 3_83_81 3_68_75 3_75_82 3_82_80 3_56_80 3_71_72 3_63_75 3_64_76 3_73_73 3_58_79 3_71_83 3_86_77 3_64_78 3_56_83 3_75_79 3_61_80 3_61_81 3_66_84 3_85_77 3_79_78 3_77_81 3_67_78 3_61_76 3_63_78 3_60_77 3_65_74 3_68_74 3_66_76 3_83_82 3_69_76 3_71_76 3_68_79 3_70_78 3_81_75 3_59_82 3_72_76 3_65_81 3_64_80 3_60_82 3_80_82 3_66_82 3_68_82 3_69_80 3_70_80 3_76_76 3_73_72 3_72_75 3_72_81 3_89_79 3_70_83 3_65_83 3_76_74 3_74_75 3_74_77 3_75_77 3_75_76 3_78_76 3_80_74 3_80_77 3_80_76 3_80_79 3_77_80 3_78_79 3_79_79 3_81_81 3_81_80 3_81_79 3_82_77 3_82_78 3_84_76 3_83_79 3_83_80 3_84_78 3_86_80 3_84_81 3_85_81 3_87_77 3_85_82
+Paşafırını	Mahallesi, Mevlana Cd. 94/2, Zeytinburnu	2890821	4101053	33	9
+Pasto	Hancı Cd No:6, Osmangazi	2897501	4024138	33	9
+Pastalife	Kanuni Cad. No:48/D, Nilüfer	2898314	4022292	33	9
+Paşa Kahve	Osmanağa Söğütlü Çeşme Cd. &, Bestekar Dilhayat Sok, Kadıköy	2902829	4099037	2	9
+Ozlem Pastanesi	Kırcami Mah. Göller Cad. Oya 3 Apt. No : 4, Muratpaşa	3073465	3687004	33	9
+Alaköy Pastanesi	No:, 1020. Sk, Çeşme	2637406	3828327	33	4
+Karadeniz Pastanesi	Nevşehir, Yeni Mh	3471500	3862531	33	9
+Güneş Pastanesi	Abdi İpekçi Caddesi 93, Bornova	2720268	3843253	33	9
+Liva Pastanesi	İşçi Blokları Mahallesi, Mevlana Blv. Taurus AVM No:190 D:B-231, Çankaya	3281041	3988831	33	9
+Doğan pastanesi	Yeni Kordon Doğan Pastanesi, Melis Sokak 2, Çanakkale	2640617	4013226	33	9
+İmren Pastanesi	Talatpaşa Cd. No:45, Ayvalık	2669224	3931860	33	9
+Lale Pastanesi	Gümüş Pala Cd. no:126, Tire	2773866	3808898	33	9
+Deniz Pastanesi	İzzet Baysal Cd. 9/7, Bolu	3160142	4073058	33	9
+Çarşı Pastanesi	İsmet İnönü Cd. No:45, Keşan	2663172	4085294	33	9
+Şar Pastanesi	1 83, Hükümet Cd, Süleymanpaşa	2751160	4097805	33	9
+Çatı Pastanesi	İnönü Cd. No:154, Uzunköprü	2668227	4125360	2	9
+Kıbrıs Pastanesi	Ulusal Egemenlik Cd. No:56, Marmaris	2827087	3685858	33	9
+Nur Pastanesi	Uzhan Apt, Namık Kemal Bl. no:46/A, Kepez	3067944	3691035	33	9
+Nur Pastanesi	Cumhuriyet Cd. No:60, Bucak	3059098	3745658	33	9
+Nur Pastaneleri	Rüştü Reçber Cd. NO:6, Serik	3110123	3691306	33	9
+Başak Pastanesi	Sırrıpaşa Caddesi 1, Altınordu	3787585	4098745	33	9
+Filiz Pastanesi	Ankara Çankaya Meşrutiyet Cad, Karanfil Sk. 28/A	3285521	3991744	33	9
+Saray Pastanesi	Lise Caddesi 9B, Kemer	3055867	3659911	33	9
+Samanyolu Pastanesi	100 Yıl Blv no:53, Muratpaşa	3068920	3688974	33	9
+BÜYÜKent Pastanesİ	Güllük Cd. No:105/A, Muratpaşa	3069237	3689486	33	9
+Vanilya Pastanesi	Tekelioğlu Cd. No:76/B, Muratpaşa	3075520	3685199	33	9
+Damla Pastanesi	Gençlik Cd. 91/D, Çankaya	3284206	3992482	33	9
+Tufan Pastacılık	Yenigöl Caddesi 191, Muratpaşa	3078270	3691232		9
+Dolunay Pastanesi	Kurtuluş Cd. No:14, Sinop	3514963	4202448	33	9
+Çıtırım Pastanesi	Yunus Emre Cd. No:50, Alanya	3198859	3655063	33	9
+Birtat Pastanesi	Şht. Pilot Volkan Koçyiğit Blv, Karabağlar	2712845	3837831	33	9
+Petek Pastanesi	Mahallesi, Şehir Cd. No:5, Meram	3246120	3786567	33	9
+Petek Pastanesi	Mareşal Fevzi Çakmak Cd. No:16, İskenderun	3616946	3659139	33	9
+İstanbul Pastanesi	Belediye Cd. No:88, Salihli	2813640	3848531	33	9
+Sevinç Pastanesi	Ali Çetinkaya Blv No: 27 D:C, Konak	2714201	3843471	33	9
+Dilek Pastanesi	Adnan Menderes Blv, Çine	2805991	3760937	33	9
+Dilek Pastanesi	Atatürk Bulvarı No:64 D:A, Atatürk Blv. No:64, Başakşehir	2881050	4107444	33	9
+Dilek Pastanesi	İncirli Cd. No:41 D:41, Bakırköy	2887208	4098689	33	9
+Divan Pastanesi	Cumhuriyet Cd. No:6, İlkadım	3633509	4128970	33	9
+İnci Pastanesi	Mahallesi, Mis Sk. 18/A, Beyoğlu	2898167	4103603	33	9
+Marko Pasa	İnciraltı Cd, Balçova	2703503	3840845	1	9
+Marko Paşa	Adnan Menderes Caddesi, 45615 No:101/A, Alaşehir	2851570	3836051	33	9
+Ses Pastanesi	324. Sk. No:34, Konak	2711535	3840569	33	4
+İstanköy Pastaneleri	Avcı Sokak 3, Kuşadası	2726176	3785614	33	9
+Ada Pastanesi	Seval Cd. 25/A, Yenimahalle	3281597	3998360	33	9
+Pasanda Panorama	Eski Okul Sokak 66, Bodrum	2727727	3708754	1	9
+Venus Pastanesi	Çarşı Cd. No:12, Beşiktaş	2901563	4107587	33	9
+Seda Pastanesi	Forbes Sk. No:2/A, Buca	2715152	3839175	33	9
+Florya Pastanesi	Nuri Pamir Cd. 11/A, Keçiören	3286534	3999916	33	9
+Hale Pastaneleri	Gazeteci Hasan Tahsin Cd. 72/A, Karabağlar	2711220	3839971	33	9
+Koza Pastaneleri	Çevreli Cd. No:102 D:A, Altındağ	3288235	3996052	33	9
+Tuna Pastanesi	Girne Blv No:1/A, Karşıyaka	2710414	3845194	33	9
+Baris Pastanesi	Yel Değirmeni Cd. No:48, Küçükçekmece	2879851	4101108	33	9
+Sera Pastanesi	Direkli Çarşı Sk. No:4, Kadıköy	2903911	4101145	33	9
+Murat Pastanesi	İsmet İnönü Cd. No:46, İskenderun	3616549	3658582	33	9
+Ümit Pastanesi	Mithatpaşa Cd. No:48/B, Menemen	2706843	3860997	33	9
+Lozan Pastanesi	Konak Mahallesi, Plevne Blv. No:25/E	2714169	3843027	33	9
+Sahara Pastanesi	Çine Cd. No:58/A, Efeler	2783697	3783378	33	9
+Oba Pastaneleri	Merkez, Hasanefendi-ramazanpaşa Mahallesi No:25/E, Merkez, Efeler	2784231	3785078	33	9
+Vardar Pastanesi	Doğu Gazi Blv. No:100, Efeler	2785018	3784805	33	9
+Mennan Pastanesi	899. Sk. No:30/A, Konak	2713326	3842222	33	4
+Şehir Pastanesi	Şht. Teğmen Tahir Ün Cd. No:77, Akhisar	2783899	3892128	33	9
+Sehir Pastanesi	Osmancık Cd. No:16, Çorum	3495282	4055176	33	9
+Ankara Pastanesi	Gen. Asım Gündüz Caddesi No:1, Kadıköy	2902901	4098980	33	9
+Balkaya Pastanesi	Zağnos Paşa Cd. 12/a, Karesi	2788069	3964835	33	9
+Paşa Çiçekçilik	Anafartalar Cd. No:56/B, Altıeylül	2788005	3964443	33	9
+Abişoğlu Pastanesi	Atatürk Cd. No:86, Nilüfer	2884512	4022733	33	9
+Papirüs Pastanesi	Bursa Caddesi 34, Mustafakemalpaşa	2840953	4003686	33	9
+Çamlık Pastanesi	Mustafakemalpaşa	2839716	4003373	33	4
+Ülkü Pastanesi	Çilek Sk. No: 8, Nilüfer	2898139	4021273	33	9
+Ozlem Pastaneleri	Recai Güreli Cd. No:17, Menteşe	2836107	3721642	33	9
+Uğur Pastanesi	No:24/3, Kazım Orbay Cd, Şişli	2898233	4105605	33	9
+Cinar Pastanesi	Fatih Sultan Mehmet Blv. No:63, Nilüfer	2897794	4022221	33	9
+Nehir Pastanesi	Kızılay Bulvarı 16, Kartal	2918124	4088973	2	9
+Üsküp Pastanesi	Zekibey Sk. 6A D:2, Osmangazi	2907182	4019782	33	9
+Rıhtım Pastaneleri	Fatih Sultan Mehmet Blv. No:71, Nilüfer	2897832	4022351	33	9
+Kuğu Pastanesi	Galipbey Cad. No:12 D:2, Maltepe	2910131	4095269	33	9
+Kuğu Pastanesi	Kızkalesi Sokak & Çetin Caddesi Elit Plaza D:1, B Blok, Ümraniye	2913999	4099810	33	9
+Dibek Pastanesi	Kantarcı Rıza Sokak 13A, Kadıköy	2907364	4096666	33	9
+Ergun Pastanesi	Gezinti Caddesi 3, Adalar	2906944	4088117	1	9
+Karaca Pastanesi	Atatürk Cd. No:53, Pamukkale	2909199	3777514	33	9
+Asri Pastanesi	Erzurum Kongre Cd. 87/B, Esenyurt	2866412	4104413	33	9
+Asri Pastanesi	Fikri Sönmez Caddesi 3, Esenyurt	2867445	4104561	33	9
+Fırat Pastanesi	Mescit Sk, Çatalca	2846235	4114201	33	9
+Metropol Pastaneleri	Salih Tamcı Sk. No:1, Küçükçekmece	2877593	4099624	33	9
+Milka Pastanesi	100. Yıl Blv No:26, Bafra	3590316	4156619	33	9
+Milka Pastanesi	Osmaniye Cd. No:35, İlkadım	3633362	4128724	33	9
+Oklava Pastanesi	Yıldırım Beyazıt Cd. No:22/B, Bahçelievler	2883532	4099515	33	9
+Merhaba Pastaneleri	Başakşehir 1. Etap 131, Hürriyet Bulvari	2879126	4109815	33	9
+Ozdilek Pastanesi	Maslak Cd. 235 D, Küçükçekmece	2879619	4102872	33	9
+Seyran Pastanesi	İncirli Cd. No:45B, Bakırköy	2887201	4098722	33	9
+Seyran Pastanesi	Numunebağı Cd. No:78, Bayrampaşa	2891283	4103551	33	9
+Elvan Pastanesi	Firuzağa Camii Sok. No:2 D:A, Beyoğlu	2898246	4103146	2	9
+Güngör Pastaneleri	Başakşehir Vadi, Yeşilvadi Cd. No:8 A / 50	2880337	4110993	33	9
+Pasam Dondurma	58. Blv, Zeytinburnu	2890368	4099136	33	9
+Baltepe Pastanesi	Atikali Mahallesi Yavuz Selim Cd, Müstakimzade Sk. No:33/A, Fatih	2894672	4102344	33	9
+Kerem Pastanesi	Feneryolu Sokağı No:1, Kadıköy	2904836	4098550	33	9
+Pasifik Pastanesi	Moda Cd. No:76, Kadıköy	2902534	4098631	33	9
+Selanik Pasajı	Kemeraltı Cd, Beyoğlu	2897481	4102318	33	9
+Terkos Pasajı	Terkoz Çk. Sok. No:2, Beyoğlu	2897552	4103101	33	9
+Akasya Pastanesi	Selmani Pak Cd. No:13 D:B, Üsküdar	2901676	4102564	33	9
+Çengelköy Pastry	Ersin Güner cad 4/C, Beykoz	2908321	4110649	33	9
+Olimpia Pastanesi	Sıraselviler Cd. No:69, Beyoğlu	2898417	4103350	33	9
+Gorgulu Pastaneleri	Çavuşbaşı Cd. 14/A, Çekmeköy	2917282	4103100	33	9
+Polo Pastanesi	İnönü, Polo Patisserie & Cafe, Hilton Oteli Karşısı, Cumhuriyet Cd., Şişli	2898627	4104379	33	9
+Mimoza Pastanesi	Millet Cd. No:185, Bayrampaşa	2888540	4106923	33	9
+Zarafet Pastanesi	Taşcı Akif Sokak 2, Beyoğlu	2894499	4104525	33	9
+Elvan Pastaneleri	Darülaceze Cd. 31 A, Şişli	2897198	4106491	2	9
+Akyol Pastanesi	28 Nisan Cd. 1/A, Kağıthane	2897438	4106780	33	9
+Dere Pastanesi	Dereboyu Cd. No:93/A, Beşiktaş	2902452	4105121	33	9
+Dere Pastanesi	Bülbülderesi Cd. No:84, Çankaya	3286738	3991007	33	9
+Çevre Pastaneleri	Raşit Rıza Sokağı 9/A, Şişli	2899958	4106750	33	9
+Balbadem Pastanesi	Oya Sk. no :4, Şişli	2900343	4106778	33	9
+Seval Pastanesi	Çengelköy Cd. No: 9/a, Üsküdar	2905274	4105080	33	9
+Mevlam Pastanesi	Zeytinoğlu Cd. No7, Beşiktaş	2902723	4107851	33	9
+Tadal Pastaneleri	Çarşı Cd. No:23, Beşiktaş	2901604	4107615	33	9
+Ceylin Pastanesi	Süleyman Demirel Blv. No:114, Bucak	3057527	3745604	33	9
+Kandilli Pastanesi	Kandilli İskele Cd. No: 28, Üsküdar	2905865	4107337	33	9
+Bayram Pastanesi	Fatih Cd. No:114, Meram	3244927	3787520	33	9
+Şekerpare Pastaevi	44, Hilmi Çakmakçı Cd, Isparta	3054996	3775713	33	9
+Ceylan Pastanesi	Söğüt Ağacı Sk. No:94, Odunpazarı	3057251	3976457	33	9
+Guloglu Pastanesi	Eski Saray Mahallesi, Gölbaşı Caddesi No:104, Adıyaman	3827082	3776029	33	9
+Ayyıldız Pastaneleri	Tavşanlı Kütahya	2949179	3954203	2	9
+Eskişehir Pastane	Bahçelievler Mahallesi Profesör Doktor Orhan Oğuz Caddesi, No : 111, Tepebaşı	3051408	3979359	33	9
+Gülyurt Pastaneleri	Merkez Dumlupınar Mahallesi Baltacı Apt D:No: 20/C 03200, Afyonkarahisar	3054220	3875666	33	9
+Güven Pastanesi	Kemal Güneş Cd. No:161, Karabük	3261841	4119497	33	9
+Aksaray Pastanesi	44/ Mehmet Altınsoy Cd. No:48, Aksaray	3402789	3837236	33	9
+Verda Pastanesi	Prof. Dr. Necmettin Erbakan Caddesi 38B, Sincan	3260427	3995354	2	9
+Pastacılık Dünyası	Bağdat Cd. No:365, Yenimahalle	3275428	3996341	33	9
+Gençler Pastanesi	406. Cad. No:59, Yenimahalle	3279026	3996339	33	9
+Pilita Pastanesi	Turgut Reis Cd. No:16/B, Çankaya	3283665	3993342	33	9
+Pastırmacı Hayrullah	Cumhuriyet mah. Park bulvarı Kaytim iş mrk, D:17/A-B, Kocasinan	3548586	3872137	17	9
+Hatun Pastanesi	Nenehatun Cd No:28 D:B, Çankaya	3286738	3990268	33	9
+InPerla Pastanesi	Cumhuriyet Caddesi 20, Gemlik	2917036	4042593	33	9
+Maviş Pastanesi	Mamak Çarşı İçi Cd. No:1	3290886	3993365	33	9
+Ünlü Pastanesi	Ankara Cd. No:204, Pendik	2926548	4089819	33	9
+Ancera Pastahanesi	Burhan Toprak Cd. No:29/A, Pendik	2922811	4087636	33	9
+Aşiyan Pastanesi	Cemal Gürsel Caddesi, Süngübayırı Sk. No:3/a, Çankaya	3287692	3993124	33	9
+Dilim Pastaneleri	Adem Yavuz Cd. 1/4, Ümraniye	2910325	4103246	33	9
+Dilim Pastaneleri	Cumhuriyet Cd. No:10, Beykoz	2909852	4109491	1	9
+Ejder Pastaneleri	İnönü Cd. Çelik Apt. No:87, Maltepe	2913892	4092556	33	9
+Cetinkaya Pastaneleri	Sultanbeyli	2925990	4098234	33	4
+Köşk Pastanesi	Sultançiftliği Mah. Turgut Özal Bulvarı No: 96/A, Kovuk Yusuf Sk., Çekmeköy	2922687	4103109	33	9
+Kosk Pastanesi	Sakarya Caddesi 27, Sinop	3514903	4202623	33	9
+Pastannecim Metromall	Dumlupınar 30 Ağustos Cd. No:127 No:2/A, Etimesgut	3260960	3998306	33	9
+Zeyno Pasta	Kızlar Pınarı Caddesi 73B, Keçiören	3287527	3998774	33	9
+Piano Pastanesi	Fatih Cd. 92/B, Çorum	3496547	4055811	33	9
+Carmen Pastanesi	Bahabey Cd. No:23, Çorum	3496479	4054998	33	9
+Kitap Pastası	Karabaş mah Müneccim Arif Sokak Kısmet Ap D:No:1-1A, İzmit	2993705	4076445	2	9
+Cicim pastanesi	Atatürk Blv. No:41, Şahinbey	3737653	3706275	33	9
+Unpark Pastanesi	Şht. İlhanlar Cd. No:1/A, Elazığ	3922162	3867523	33	9
+Yavuzlar Pastanesi	Batman	4113056	3789892	33	4
+Algül Pastanesi	Boztekke Cd. No:38 Merkez, Giresun	3833350	4091388	33	9
+Karainci Pasta	Gazi Cd. No:61, Sinop	3515707	4202155	2	9
+Gulbadem Pastanesi	Adnan Menderes Bulvarı 25, Akçaabat	3959186	4101625	33	9
+Piyano Pastaneleri	Atatürk Cd. no:346/b, Rize	4051583	4102537	33	9
+Birleşim Pastaneleri	Murat Paşa Mah. Emniyet Müdürlüğü Karşısı, Yakutiye	4126769	3990491	33	9
+Meydani Cafe & Pastane	Cumhuriyet Blv. No:59, Çanakkale	2640293	4014962	33	9
+Grand Paşa Hotel	129. Sk, Marmaris	2824225	3683710	4	4
+Ekim Pastanesi Datça	Atatürk Cd. no:77 A, Datça	2768832	3672286	33	9
+Saliha Sultan Pastanesi	Çarşı Yolu Cd. No:6 D:1, Fethiye	2894265	3675344	33	9
+Fethiye Paşa Kebap	Çarşı Cd. No:42, Fethiye	2910921	3662048	1	9
+Pasteur Veteriner Kliniği	Ethemefendi Cad. No:78, Kadıköy	2907534	4097452	33	9
+Paşa Kır Bahçesi	Girne Cd. No:9, Konyaaltı	3053463	3685977	1	9
+Lara Nur pastanesi	Barınaklar Blv. 182a, Muratpaşa	3079193	3685846	33	9
+Hancı Pastanesi & Bistro	Şeyh Şamil Caddesi 8, Alanya	3197865	3655260	33	9
+Sutcu Imam Pastanesi	Bostancıpınarı Cd. No:34 D:C, Alanya	3199740	3654454	33	9
+Nil Pasta Salonu	Mithatpaşa Cd. gurbet apt 325/A, Narlıdere	2700497	3839436	33	9
+Gümüşlük Fırın Pastane	Bodrum	2723548	3705416	33	4
+Kandemir Kafe Pasaport	Atatürk Cd. No: 124/B, Konak	2713227	3842687	2	9
+La Pasion Restaurante Espanol	Çarşı Mahallesi Atatürk cd. Uslu sok. No:8, Bodrum	2743365	3703405	1	9
+Uzay Pastanesi Mudanya	Kumyaka Caddesi 11A, Mudanya	2887233	4038229	1	9
+Mysia pasta cafe	Mysia pasta cafe, Okul Cd. No:186 D:A, Karesi	2789039	3966849	33	9
+Nevale Pasta & Fırın	Uğur Mumcu Blv. No:56 D:C, Nilüfer	2892550	4022031	33	9
+Nevale Pasta & Fırın	Zafer Plaza AVM, Şehreküstü Mahallesi, Cemal Nadir Caddesi, No: 28, Osmangazi	2905938	4018729	33	9
+Nevale Pasta & Fırın	Akpınar Cd. No: 7H, Nilüfer	2899828	4020780	33	9
+Paşa Et Mangal	Nilüfer Cd	2889175	4017595	1	9
+Grit Pastane & Cafe	Mithatpaşa Cd. no:19/D, Nilüfer	2894256	4022160	2	9
+Yasinoğlu Pasta Cafe	Mustafa Kemal Paşa Cd. No:139, Bahçelievler	2885715	4101382	33	9
+Ünver Pasta ve Cafe	Ferit Selimpaşa Cd No:87/A D:34183, Bahçelievler	2885954	4101002	33	9
+Silivri Dilek Pastanesi	Hacı Pervane Cd. No:33/2, Silivri	2824685	4107484	1	9
+Dilek Pastanesi Aykosan	Ziyagökalp Mh İkitelli OSB, Aykosan San. Sit., Bedrettin Dalan, Başakşehir	2879953	4107385	1	9
+Cantat Pasta ve Baklava	Kaptan Sk. 2/A, Çerkezköy	2798933	4128784	33	9
+Nuri Paşa İlkokulu	65. Sk. No:10, Zeytinburnu	2890244	4098901	10	4
+Murat Pasa Camii	Adnan Menderes Vatan Blv. No:1, Fatih	2894889	4101019	8	9
+Murat Paşa Park	Adnan Menderes Vatan Blv, Fatih	2894813	4101091	20	9
+Tarihi Paşahan Konağı	kadınlar pazarı, İtfaiye Cd. No:7, Fatih	2895442	4101678	1	9
+DAY DAY Pastanesi	İskender Boğazı Sk. No:18, Fatih	2896805	4100958	33	9
+Aum Pasta&Cafe	Acıbadem Cd. No:144 D:A, Kadıköy	2904665	4100598	33	9
+Gorgulu Pastaneleri Kiziltoprak	Bağdat Cad. 46/A, Kadıköy	2904021	4098293	33	9
+Badem Tat Pastanesi	Zeamet Cad. No:2 D:1, Kadıköy	2904104	4100117	33	9
+Pasha Club İstanbul	Muallim Naci Cd. No:58/A, Beşiktaş	2903453	4105607		9
+Paşa Kokoreç ve İşkembe	Çengelköy Cd. No:53, Üsküdar	2905449	4104910	1	9
+Laleza and Pasta House	Atatürk Cd. Lalezar Pasta House No:467, Döşemealtı	3060101	3701955	2	9
+Pelit Pastanesi Etiler	Levent, Aytar Cd. Erdölen İş Merkezi D:38/5, Beşiktaş	2902102	4107623	33	9
+Yeni Damla Pastanesi	Köybaşı Cd. No:74/A, Sarıyer	2907033	4112208	33	9
+Fatih Sabri Pastaneleri	Sultan Cem Cd. 11/A, Selçuklu	3248487	3787191	33	9
+Feslegen Pastane and Cafe	Millet Cd. 4/A, Meram	3248073	3786737	33	9
+Fatih Sabri Pastanesi	Real No:22, Selçuklu	3249739	3795061	33	9
+Mega Müjde Pastanesi	Şakir Cenalp Sk. No:13, Banaz	2975419	3873874	33	9
+Pasha cafe bistro	hakkı paşa meydanı, Nevşehir	3482950	3864238	2	9
+Imamoglu Pasa Hotel	Kocasinan Blv. No:24	3547106	3872682	4	9
+Pastırmacı Hayrullah Gurme	Kocasinan Blv. No:116	3548211	3873010		9
+Pastannecim Turan Güneş	Turan Güneş Blv. No:36 D:19, Çankaya	3286205	3987358	33	9
+Tahıl Pasta Cafe	Hatboyu Cd. No:50 D:1, Tuzla	2930551	4084101	33	9
+Ümit Usta Pastanesi	Merkez Mahallesi Prof. M. Aksoy Caddesi No:2 Değirmendere/Gölcük	2978319	4072192	33	9
+Bekiroğlu Baklava Pasta	Cumhuriyet meydanı, Atatürk Cd. 12/A, Gebze	2943227	4079765	33	9
+Ulus Pasta Cafe	Bulgurlu mahallesi Sögütlücayır Caddesi, Milli Sk. No:29, Üsküdar	2908218	4101397	2	9
+Moonlight Pasta Cafe	Ali Fuat Başgil Cd. No: 4/B, Ataşehir	2908499	4100729	2	9
+Manolya pastanesi ataşehir	36 ada Ata 2/1 Blok no:20, 34758, Ataşehir	2911740	4099233	33	9
+Mihman Pasta & Cafe	Başıbüyük Cd. 7/A, Maltepe	2914442	4095557	33	9
+Hedef AVM Paşabahçe	Barbaros Cd. No:9, Beykoz	2909423	4111529	33	9
+Şıkamel Pasta Cafe	Kani Paşa Cd. No:2, Maltepe	2916645	4092137	33	9
+Tartolet Pasta Cafe	Baraj Yolu Cad. 36/A, Ataşehir	2913612	4099392	2	9
+Tosun Pasa Payitaht	Kayışdağı Cd. No:1/3, Ataşehir	2915023	4097629	2	9
+Pasha Palace Hotel	Ferhatpaşa Yolu Sk. No: 55, Ataşehir	2916920	4097867	4	9
+BİLİR pastry shop	Üsküdar Cd. No:174, Şile	2960873	4117417	33	9
+Paşazade Göynük Sofrası	Yenice Mh. Çaykenarı Sok, İstanbul Cd. 2/B, Göynük	3078430	4039892	1	9
+Lila Pasta ve Borek	Bahçelievler 1. Cd. No:7, Çorum	3496673	4055291	33	9
+Grand Pasha Otel	Grand Pasha Hotel, Harşena Sk. No:1, Amasya	3583153	4065267	4	9
+Altınoluk Cafe ve Pastane	Turan Güneş Cd. No : 230, İzmit	2995105	4077219	2	9
+Safranbolu İnci Pastanesi	Emek Mahallesi Muradiye Caddesi 31-27, Sefa Sk. NO:21, Safranbolu	3267500	4124770	33	9
+Fıstık Ağacı Pastanesi	Alparslan Türkeş Bulvarı, Şehitkamil	3732066	3706053	33	9
+Kastamonu Ala Pastirma	Cumhuriyet Cd. No:54, 37100, Kastamonu	3377609	4137672	1	9
+Cemil Pasha Mansion	Binici Sk, Sur	4023371	3790840	32	9
+Paşakonağı OTEL Restaurant	Bektaş ve Paşakonağı Yaylası Derneği, Bulancak Yolu 28, Giresun	3807391	4073729	4	9
+Gaxiantep Sudem Pastanesi	Fatih Cd. No:69, Sinop	3513063	4202036	33	9
+Palet Pastanesi Yıldızlı	Konakaltı Cd. No: 13A, Akçaabat	3961858	4100723	33	9
+Kılıçoğlu Pastaneleri Rize	Tevfik İleri Cd. no:12, Rize	4052021	4102514	2	9
+LÜKS Pastaneleri Havuzbaşı	Havuzbaşı Mevki, Etso Bina Yanı, Erzurum Merkez, Yakutiye	4126447	3990527	33	9
+Saklı Tatlar Cafe & Pastane	Adnan Kahveci Caddesi 40, Çanakkale	2641336	4016485	33	9
+Barbaros Hayrettin Paşa İlkokulu	Atatürk Cd. No:212, Çanakkale	2640829	4013788	10	9
+Ozlem Pastanesi Meltem Sube	3834. Sk. No:1A, Muratpaşa	3067109	3689301	33	4
+Böğürtlen Pasta evi ANTALYA	Tahılpazarı mah. Adnan menderes bulv. Halil altuniş işhanı no 21:1, Muratpaşa	3070498	3689421	33	9
+Alp Paşa Boutique Hotel	Hesapçı Sk. No: 30, Muratpaşa	3070689	3688379	4	9
+Çilek Pastanesi Karşıyaka Çarşı	1721. Sk. no:4/B, Karşıyaka	2711806	3845594	33	4
+Sevinc Pastanesi Gida Carsisi	1082. Sk. 12/A, Konak	2717284	3842844	33	4
+Dilek Pastanesi Sefaköy Subesi	Fevzi Çakmak Mahallesi 1, Fevzi Çakmak Cd. No:11, Küçükçekmece	2878739	4101347	33	9
+Dilek Pastanesi 5. Etap	Ertuğrul Gazi Cd No: 29 Block: A-2 No: 6, Başakşehir	2880356	4110282	2	9
+Cerrah Mehmet Paşa Türbesi	Cerrahpaşa Camii Sk, Fatih	2894515	4100772	8	9
+Nişancı Mehmet Paşa Mosque	Nişanca Cd. No:25, Fatih	2894481	4102420	8	9
+Koprulu Mehmet Pasa Mosque	Celal Bayar Cd. No:19, Safranbolu	3269299	4124476	8	9
+Sokullu Mehmet Paşa Medresesi	Şht. Mehmetpaşa Sok, Fatih	2897184	4100494	32	9
+Kuba Pasta Cafe Restaurant	Feneryolu Sokağı No:7/A, Kadıköy	2904793	4098502	33	9
+Kılıç Ali Paşa Hamam	Hamam Sk. No:1, Beyoğlu	2898065	4102618	33	9
+Çıtır Fırın Pasta Cafe	Libadiye Cd. No:7/1, Üsküdar	2907493	4101569	33	9
+Prava Pita Bosnian Pastry	Şht. Kamil Balkan Cd. No:12, Bayrampaşa	2889999	4106107	33	9
+Balkaya Pastanesi Erol Usta	Şht. Er Cihan Namlı Cd No:129, Şişli	2899251	4107637	33	9
+Sait Halim Pasha Mansion	Köybaşı Cd. No:83, Sarıyer	2906973	4112055	32	9
+Vural Pastanesi ve Unlu Mamulleri	Nakipoğlu mahallesi İstanbul Cd, Ahu Evren Sk. No:62 D:f, Karatay	3250147	3787464	33	9
+Akif Paşa Primary School	Bulgur İmam Cd. No:22, Karatay	3250265	3788042	10	9
+Paşam İşkembe ve Türk Mutfağı	Dikmen Cd No:259 D:f, Çankaya	3283895	3988016	1	9
+Rıhtım Pasta Simit Cafe	Sultan Fatih Cd. No:31, Mamak	3292773	3989482	33	9
+Fırın Safranbolu Pasta Cafe	İnönü Cd. No:36, Kartal	2918502	4089986	2	9
+Vatan Pasta Cafe & Ekmek	Vatan Cd. No:50, Tuzla	2930524	4082949	33	9
+Pelit Pastanesi Ataşehir Küçükbakkalköy	Ataşehir İş Merkezi, Vedat Günyol Cd. 26/A	2910661	4098404	33	9
+Ada Manolya Pastanesi (adatepe)	Bağdat Caddesi 254/e, Maltepe	2912436	4093501	33	9
+Meshi Pasta Cafe Restaurant	Atatürk Cd. No:24/1, Maltepe	2914314	4094078	1	9
+MACFit Maltepe Pasco Plaza	Altayçeşme Karayolu Üstü Çamlı Sokak Ofispark, Maltepe	2913511	4093818	24	9
+Köprülü Mehmet Paşa Camii	Vezirköprü	3545985	4114074	8	4
+Pasaoglu Mansion and Ethnography Museum	Taş Ocak Cd. No:22, Altınordu	3787526	4098289	21	9
+Murat Paşa Konağı ''Butik Otel''	Gülpınar Cd. No:90, Ortaca	2864240	3684185	4	9
+Afyonkarahisar Gedik Ahmet Paşa İlkokulu	Gedik Ahmet Paşa 2. Sk, Afyonkarahisar	3054254	3875392	10	9
+Istanbul Doyum Borek Pasta Cafe	Mücahitler Cd. No:246 D:G, Seyhan	3529332	3702182	2	9
+Ahmet Vefik Paşa İlk ve Ortaokulu	Çankaya	3285504	3989988	10	4
+Paşahan Çorba ( Eski Mersinli Usta Ciğerci)	Mithatpaşa Cd. No:167, Balçova	2704904	3839396	1	9
+Lüleburgaz Sokullu Mehmet Paşa İlçe Halk Kütüphanesi	Umurca Sk. No:4, Lüleburgaz	2735868	4140661	26	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Passage	Kızılcıklı Mahmut Pehlivan Sokak 15/B, Tepebaşı	3051276	3977805	2	9
+Paşafırını	Ahmediye Cd. No:50, 34080, Fatih	2894508	4101419	33	9
+Paşafırını	Köybaşı Cd. 158/ A, Sarıyer	2906414	4111753	33	9
+paspasçım	864. Sk. No:11 D:H, Konak	2713292	3842016	33	4
+Pastacım	Gazi Cd. No:78, Burdur	3028740	3771955	33	9
+Pastacım	Onur Sk. 17/C, Giresun	3835875	4090807	33	9
+Pasteria	Şht. Ömer Halisdemir Cd No:8/D, Selçuklu	3246324	3788403	33	9
+Pastacini	MEHMET KATIRCI APARTMANI, Gürdal Sk. No:2/A, Selçuklu	3248977	3788732		9
+Pastannecim	Meydan Avm 255/18, Yenimahalle	3271613	3996873	33	9
+Pastabahçesi	Cemalpaşa Mah. Ethem Ekin Sok. Yeni Gar Apt. Altı No: 27/A, Seyhan	3532363	3700253	33	9
+Passkal	Remzi Oğuz Arık Mahallesi Tunalı Hilmi Cad. No:114/J-1 Kuğulu Park, Çankaya	3286029	3990271		9
+Pastabika	Rasim Betir Paşa Blv. No:36, 81600, Düzce	3115908	4084493	33	9
+PastaHane	Cumhuriyet Atatürk Bulvarı, 3002. Sk. no:2, Atakum	3625946	4134163	33	9
+Pastabella	Yalçın Cd. No:18, Kastamonu	3377939	4138223	33	9
+Diar pastanesi	Atatürk Cd. No:7, Gelibolu	2667214	4040562	33	9
+Rumeli Pastanesi	Eylül Mahallesi no 3053, Çeşme	2630259	3832459	33	9
+Özlem Pastanesi	Hasan Ercan Cd. 11/b, Menteşe	2836049	3721270	33	9
+Özlem Pastanesi	Vali Akı Cd. No:127, Çınarcık	2910538	4064308	33	9
+Reyhan Pastanesi	Bahçelerarası Agora Alışveriş Merkezi, Mithatpaşa Cd. No:1446, Balçova	2705342	3839447	33	9
+Reyhan Pastanesi	Dr. Mustafa Enver Bey Cd. No:24, Konak	2714135	3843226	33	9
+Reyhan Pastanesi	İsfendiyar Cd. no:2/A, Devrekani	3383745	4160213	33	9
+Pasifik Restoran	tekke plajı mevkii no:16, Çeşme	2629803	3832801	1	9
+Karadeniz Pastanesi	Çarşı Cd. No:8, Ayvalık	2665868	3933181	33	9
+Karadeniz Pastanesi	Aydın Cd, Söke	2741312	3776087	33	9
+Paşam'ın Yeri	49. Sk 11/1, Çanakkale	2644701	4014706	2	4
+Güneş Pastanesi	4016. Sk. 23 C, Bornova	2720465	3844352	33	4
+Liva Pastanesi	Çukurambar, Muhsin Yazıcıoğlu Cd. 11/A, Çankaya	3280925	3990469	33	9
+Liva Pastanesi	Macun Mh 201. Caddesi Erciyes İşyerleri, Sitesi No:1, Yenimahalle	3276410	3994606	33	9
+Ikram Pastanesi	Turan Özdemir Cad, Gölbaşı	3763858	3778558	33	9
+Doğan Pastanesi	Kayserili Ahmet Paşa Caddesi 31, Çanakkale	2640445	4015141	33	9
+İmren Pastanesi	Halaskargazi Cd. No:20, Silivri	2836743	4105645	33	9
+Melis Pastanesi	Yahya Çavuş Sk. NO: 40, Çanakkale	2640590	4014040	33	9
+Lale Pastanesi	Altıparmak Sk. No:11, Osmangazi	2905178	4019070	33	9
+Lale Pastanesi	Tekirdağ İl Özel İdare, Süleymanpaşa	2751185	4097807	33	9
+Hatipoğlu Pastanesi	Atatürk Bulvarı 12, Ayvalık	2669068	3931563	33	9
+Pasaport Pizza	Yıldız Mahallesi Kazım Karabekir Caddesi, Defterdarlık Blv. :60/B, Muratpaşa	3068024	3689264	1	9
+Pasaport Pizza	Gazeteci Hasan Tahsin Cd. No:18, Karabağlar	2711537	3840192	1	9
+Pasaport Pizza	Liman AVM Eylül Mah, Gönen Yolu Cd. No:17 D:2, Bandırma	2798112	4034365	1	9
+Pasaport Pizza	Elazig Başağaç Mah Gündoğan Caddesi No:9, Beypazarı	3190725	4015104	1	9
+Pasaport Pizza	Şht. Pamir Cd. No:29 D:29, İskenderun	3617057	3658849	1	9
+Pasaport pizza	Haydar Aliyev Blv. no:3/224, Onikişubat	3692242	3757034	1	9
+Utku pastanesi	Köprülüler Cd. 59/b, Vezirköprü	3546022	4113960	33	9
+Paşaköy Köyü	Çanakkale/Ayvacık/Paşaköy	2632141	3952552		9
+Simge Pastanesi	Atatürk Blv. No:116/B, Menderes	2709507	3802144	33	9
+Deniz Pastanesi	Hastane Cd. NO:1, Keşan	2663217	4085147	33	9
+Deniz Pastanesi	103 Sk, Bolu	3157953	4074013	2	4
+Tadım Pastanesi	Hasan Ali Yücel Cd. No:81, İskenderun	3614832	3656340	33	9
+Tadım Pastanesi	İnönü Cd. No:63, Ortahisar	3971250	4100473	33	9
+Tadım Pastanesi	Mimar Sinan Cd. No:88, Ortahisar	3979455	4098566	33	9
+Seyidoğlu Pastanesi	Kurtuluş Cd. No:15, Keşan	2663033	4085665	33	9
+Mevlana Pastaneleri	İstasyon Cd, Lüleburgaz	2735512	4140184	33	9
+Konak Pastanesi	Muammer Aksoy Caddesi 25, Edirne	2659512	4165278	2	9
+Selvioğulları Pastaneleri	Gazi Cd. No:65, Uzunköprü	2668601	4126805	33	9
+Kardelen pastanesi	Yeniyol mahallesi Lütfi sönmez caddesi 31, İÇ KAPI No:301, Dazkırı	2986143	3791801	33	9
+Paşabey Hotel	83. Sk. No:15, Marmaris	2826858	3685854	4	4
+Karen Pastanesi	61. Sk, Marmaris	2827315	3685435	33	4
+Ekin Pastanesi	Ali Nadi Ünler Blv. No:76, Şehitkamil	3734961	3707552	33	9
+Pasa Kasap	Atatürk Cd. No:3/A, Honaz	2926979	3775270	33	9
+Bircan pastanesi	Cengiz Topel Cd. No:57, Eyüpsultan	2892826	4108418	33	9
+Nur Pastaneleri	eski, Pınarbaşı Mahallesi Pınarbaşı Caddesi, Pınarbaşı Cd No:6, Konyaaltı	3065011	3688039	33	9
+Nur Pastaneleri	Nur Pastanesi, Toroslar Cd. No:78, Muratpaşa	3067189	3689692	33	9
+Nur Pastaneleri	Gazi Mustafa Kemal Bulv. Villa Büyükküpçü D:77/A, Konyaaltı	3062885	3686989	33	9
+Nur Pastaneleri	Yıldız Cd. No:16, Muratpaşa	3068657	3689306	33	9
+Nur Pastaneleri	14 C, Muratpaşa Mahallesi Tahılpazarı Mahallesi, Fikri Melli İş	3070370	3689139	33	9
+Nur Pastaneleri	nur pastanesi etiler şubesi, Karacaoğlan Cd. no:52/A, Muratpaşa	3070610	3690379	33	9
+Nur Pastaneleri	Necip Fazıl Kısakürek Caddesi 44, Kepez	3072063	3691760	33	9
+Nur Pastaneleri	15 Sok 2/A, Serik	3100656	3688591	33	9
+Akdeniz Pastanesi	Hastane Cd. No:3/B, Gazipaşa	3230931	3627221	33	9
+Akdeniz Pastanesi	4019. Sokak 33, Karabağlar	2712574	3837929	33	9
+Akdeniz Pastanesi	Turan Cd. No:15, Polatlı	3214240	3958335	33	9
+Salman Pastanesi	3822. Sk. No:1, Kepez	3065881	3690145	33	4
+Nazar Pastanesi	Ulusoy Cd. Çavuşoğlu Apt. D:72/3, Kepez	3065248	3690915	33	9
+NAZAR Pastanesi	Murat Caddesi 1, Osmangazi	2901903	4020120	33	9
+Paşa Döner	Tonguç Baba Cd. No :94, Esenyurt	2868861	4101105	3	9
+Paşa Döner	Mahmutbey Cd. No:26, Bahçelievler	2884300	4099418	3	9
+Pasha Hotel	Bora Sk. No:2, Gemlik	2915547	4043089	4	9
+Paşa Cafe	Paşa Çadırı-Maxim Park, Konyaaltı Caddesi 80, Muratpaşa	3068342	3688419	2	9
+Pasa Sofrasi	Fevzi Paşa Cd. No:24, Beykoz	2909179	4113466	1	9
+Sultan Pastanesi	Bağdat Caddesi No:581, Gebze	2943158	4080080	33	9
+Prenses Pastanesi	Toroslar Caddesi, 2/1, 329. Sk, Muratpaşa	3067237	3689697	33	9
+Başak Pastanesi	Bosna Sk. No:1/1, Kumluca	3028718	3636629	33	9
+Gözde Pastanesi	Şafak Sk. No:20, İlkadım	3633045	4129153	33	9
+Gozde Pastanesi	Atatürk Blv. No:30, Nizip	3779236	3700975	33	9
+Filiz Pastanesi	Finike	3014303	3630539	33	4
+Charlotte Pastanesi	yeşilbahçe mah. metin kasapoğlu cad. hacı kezban sitesi B blok no:34A, Muratpaşa	3072041	3686934	33	9
+Karmen Pastanesi	459. Sk. No:9 D:1, Konyaaltı	3062933	3687087	33	4
+PAŞA KÖFTE	Mehmet Akif Kemalpaşa Caddesi, ikitelli No 89, Küçükçekmece	2880136	4106086	1	9
+Pasha Restaurant	Divanyolu Cd. No:58, Fatih	2897441	4100832	1	9
+Kemer Pastanesi	Lise Cd. No:4, Kemer	3056038	3659978	33	9
+Saray Pastanesi	Ord. Prof. Ekrem Akurgal Cd. No: 19/A, Bayraklı	2716481	3846416	33	9
+Saray pastanesi	Hükümet Cd. no:4, Saruhanlı	2756889	3873494	33	9
+Saray Pastanesi	Camikebir Mah, Orhangazi	2930943	4048571	2	9
+Pasa Kebap	Uluanak Mah. Ahmet Yesevi Cad. Tetiker Apt. K:Giriş, Sivas Merkez	3701509	3974743	1	9
+Pasha's Princess	Turizm Blv. No:7, Kemer	3056303	3655500	4	9
+Damak Pastanesi	General Ferhat Akat Cd, Lüleburgaz	2736155	4139850	33	9
+Damak pastanesi	Vatan Caddesi 5, Pendik	2928255	4086823	33	9
+Pelin Pastanesi	Balkan Sk. 5/a, Kadıköy	2910413	4096110	33	9
+Şölen Pastanesi	Ferit Paşa Cd. No:20/A, Meram	3248361	3786738	33	9
+Şölen Pastanesi	Cumhuriyet Cd. 32/D, Zonguldak	3178523	4145116	33	9
+Damla Pastanesi	Zerdalilik mahallesi Balıkçıoğlu caddesi no6:c, Muratpaşa	3071471	3688332	33	9
+Damla Pastanesi	Damla Pastanesi, Sinema Cad No:17, Avanos	3484738	3871845	33	9
+Damla Pastanesi	Hamamçimeni çarşısı, Atatürk Blv. no 75 / h, Akçaabat	3956531	4102514	33	9
+Pasam Pastanesi	Dr. Mehmet Hulusi Baybal Cd. No:42, Selçuklu	3248630	3788280	33	9
+Paşam Pastanesi	Eyyübiye	3879081	3715594	33	4
+Onur Pastanesi	İlhan Akgün Cd. No:208, Silifke	3393425	3639692	33	9
+Onur Pastanesi	Bekirde Mahallesi Cumhuriyet Caddesi no:9, Akdeniz	3465969	3687285	33	9
+Çilek Pastanesi	Cengiz Han Cd No:20/A, Bornova	2724614	3846468	33	9
+Nizamoğlu Pastanesi	Manolya Sk. No:4, Gazipaşa	3231602	3626836	2	9
+Tadin Pastanesi	Yılmaz Apt, Yakar Sk. D:9, Alanya	3199506	3655455	33	9
+Birtat Pastanesi	Cumhuriyet Cd. No:28, İlkadım	3633641	4128865	33	9
+Özkaymak Pastaneleri	Atatürk Caddesi 11, Silifke	3392751	3638036	33	9
+Kahramanmaras Pastanesi	Gölbaşı Cd. 52/A, Adıyaman	3827347	3776022	33	9
+Petek Pastanesi	Silifke	3387877	3631821	33	4
+Petek Pastanesi	Kışla Cd. No:1, Milas	2777998	3731668	33	9
+Petek Pastanesi	1. Vatan Cd. No:2, Osmangazi	2898743	4023323	33	9
+Petek Pastanesi	29, Vatan Cd, Kağıthane	2898082	4107405	33	9
+Petek Pastanesi	Vatan Caddesi 10, Selçuklu	3248384	3787339	33	9
+Petek Pastanesi	Başaran Sk. 1/D, Karapınar	3354620	3771475	33	9
+Petek Pastanesi	Vali Akı Cd. Şenkul Apt, Çınarcık	2911639	4064544	33	9
+Petek Pastanesi	Kurt İsmail Paşa 3. Sk. 8/A, Yenişehir	4022088	3791604	33	9
+Yetgin Pastanesi	Obagöl Mevki Mesut Cad. Şelale Sitesi Altı, Mesut Caddesi, Alanya	3203844	3653716	33	9
+Yildizoglu Pastanesi	Eski Gazipaşa Cd, Alanya	3204419	3653750	33	9
+Paşa Sitesi	23. Sk, Alanya	3204188	3653595		4
+Safak Pastanesi	Menderes Blv. No:16/D, Alanya	3209765	3648954	33	9
+Yosun Pastanesi	Ragıp Tüzün Cd. No:145 D:A, Yenimahalle	3280895	3996605	33	9
+Emirgan Pastaneleri	Akbelen mh, Akbelen Bulv. No:116, Toroslar	3459295	3682740	33	9
+Denizkizi Pastaneleri	Toros Pasajı, Akdeniz Caddesi No:18	3462854	3679592	33	9
+Paşaoğlu Mersin	İstemihan Talay Cd. no 66, Yenişehir	3457285	3678863	33	9
+Pasta Evi	İnönü Cd. No:23, Karamürsel	2961409	4069333	33	9
+Polatoğlu Pastanesi	Soğuksu Cd. No:308, Toroslar	3460874	3680066	33	9
+Sedef Pastanesi	Hasan Polatkan Cd. No:50, Kütahya	2996138	3942823	33	9
+Dilek Pastanesi	Fener Kalamış Caddesi 88, Kadıköy	2904208	4097382	33	9

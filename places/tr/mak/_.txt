@@ -1,0 +1,401 @@
+#3_53_80 3_52_76 3_53_76 3_53_77 3_52_80 3_53_79 3_53_78 3_52_79 3_57_82 3_63_74 3_67_72 3_55_76 3_55_75 3_68_78 3_65_79 3_54_79 3_64_83 3_56_78 3_69_77 3_72_72 3_54_76 3_65_75 3_58_81 3_52_81 3_53_81 3_59_78 3_58_82 3_53_83 3_53_82 3_58_75 3_56_73 3_57_73 3_59_72 3_59_73 3_61_73 3_58_73 3_54_77 3_54_75 3_64_72 3_55_80 3_62_73 3_58_72 3_60_72 3_71_77 3_66_74 3_62_81 3_61_81 3_57_75 3_58_80 3_59_81 3_81_74 3_60_73 3_58_77 3_80_79 3_62_77 3_73_81 3_69_81 3_65_80 3_69_76 3_69_73 3_62_80 3_59_76 3_74_79 3_57_80 3_72_73 3_72_74 3_80_75 3_86_76 3_72_82 3_64_75 3_70_77 3_63_73 3_65_72 3_64_73 3_66_73 3_68_73 3_70_73 3_74_74 3_54_73 3_54_74 3_76_81 3_70_74 3_54_81 3_54_80 3_54_78 3_56_76 3_55_79 3_55_73 3_55_74 3_77_74 3_57_81 3_77_73 3_55_82 3_55_77 3_56_75 3_55_78 3_56_74 3_57_76 3_78_82 3_63_82 3_60_74 3_82_74 3_57_77 3_57_78 3_58_78 3_56_80 3_56_79 3_59_80 3_63_81 3_85_82 3_82_82 3_60_75 3_57_79 3_61_79 3_55_81 3_73_80 3_79_82 3_57_74 3_56_82 3_62_76 3_54_82 3_55_83 3_54_83 3_67_81 3_65_82 3_78_80 3_70_82 3_59_74 3_58_74 3_59_75 3_61_74 3_63_75 3_62_74 3_74_82 3_81_82 3_61_75 3_60_76 3_60_77 3_65_76 3_59_77 3_58_79 3_60_79 3_61_77 3_79_81 3_63_78 3_60_78 3_63_76 3_63_79 3_64_79 3_65_78 3_64_76 3_67_77 3_61_76 3_65_74 3_68_75 3_67_75 3_65_77 3_66_76 3_68_76 3_67_76 3_69_75 3_71_73 3_86_79 3_70_76 3_71_76 3_71_74 3_67_79 3_66_78 3_69_79 3_70_79 3_70_78 3_69_78 3_66_79 3_78_77 3_60_80 3_59_82 3_60_81 3_63_80 3_73_82 3_66_80 3_68_80 3_69_80 3_71_81 3_60_82 3_61_82 3_62_82 3_64_81 3_69_82 3_67_82 3_71_72 3_74_73 3_71_80 3_72_80 3_72_75 3_72_78 3_71_83 3_73_75 3_74_78 3_70_81 3_73_79 3_74_81 3_74_76 3_67_83 3_68_83 3_75_74 3_75_73 3_76_74 3_76_73 3_76_76 3_76_75 3_75_76 3_77_75 3_78_74 3_78_73 3_79_74 3_78_79 3_79_79 3_81_75 3_79_76 3_80_76 3_75_81 3_82_75 3_84_76 3_66_83 3_70_83 3_80_77 3_77_81 3_78_81 3_79_80 3_77_82 3_75_82 3_80_80 3_80_81 3_82_80 3_83_77 3_82_77 3_82_79 3_84_77 3_84_74 3_85_78 3_86_77 3_86_81 3_87_77
+Makriköy	Kısım Çarşısı No 16/1, Cevat Dursunoğlu Cd No:4, Bakırköy	2886016	4098172	1	9
+Makaretti	Uygun Sk. No:5 D:C, Kütahya	2998877	3942261	1	9
+Balsüzen Makina	680. Sk. No:41, Muratpaşa	3069301	3690631		4
+Akyapak Makine	Hasanağa OSB Mah. HOSAB Sanayi Cad. No: 62, Nilüfer	2877267	4017616		9
+Maksat Ocakbaşı	Sahne Sk. no:23, Beyoğlu	2897717	4103462	1	9
+Makina Lokal	İpek Sk. No:9, Beyoğlu	2898320	4103524	1	9
+Afo Makina	18. Sk. No:6, Selçuklu	3262318	3798545		4
+I-MAK Reduktor	Sanayi Cd. No:1, Pendik	2928676	4090251		9
+Okur Makina	Ali Galip Kaya Cad No: 5, Akyurt	3305771	4011082		9
+Plenary Makina	Mehdi Efendi Sk. No:89, Şahinbey	3740545	3705496		9
+Ziraat Bankası Makam	Atatürk Cd No:2, Tarsus	3489378	3691663	12	9
+Espressolab Beylikduzu Makyol	Samsun Cd. No:14/2, Beylikdüzü	2865379	4100499	2	9
+Makass Bayan Kuaförü	Makascı Sk. NO:10/B, Çerkezköy	2799777	4128932	33	9
+Makromarket Alısveris Merkezi	Kemerli Caddesi 15, Selçuklu	3248546	3787838	19	9
+Sekizli Mak.& Vinç Aş.	Büsan Org. Sanayi, Kosgeb Caddesi 1, Karatay	3254992	3791435		9
+Ozdoken Tarim Makinalari	Fatih Bayram Paşa Cad, Güvençli Sk. No:5, Karatay	3252048	3792140		9
+Hkg SİMetrİ MakİNe	FEVZİ ÇAKMAK MAHALLESİ ŞEHİT İBRAHİM BETİN CADDESİ NO:4J, Karatay	3258202	3794614		9
+Ma'KARA Bungalow & Beach & Restaurant	Yalıdağ Cd No:3754, Bodrum	2753283	3699134	1	9
+Özstar Kuruyemiş Kavurma Makinaları	Bozburun Mah. 7050 Sok. No:19 Merkezefendi	2905704	3783460	33	9
+Havalim Hair Saloon and Makeup	Mehmet Akif Ersoy Mahallesi Albayrak Meydanı 10021 Sokak Meydan, Merkezefendi	2903903	3778639	33	9
+Grand Makel Hotel Topkapı	Serçekale Sk. No:11, Zeytinburnu	2890989	4101949	4	9
+Sultan Makamı Cafe and Restaurant	Yaka Cd. No:210/A, Meram	3242823	3785866	2	9
+Makrodil Universal Language Academy	Necatibey Sokak 2, Düzce	3116325	4084158	10	9
+Makdis Pırlanta-İstanbul Pırlanta Showroomu	Şerefefendi Sok. No:11, Fatih	2897387	4101053	33	9
+Şakalak Tarım Mak. A.Ş (Genel Merkez)	Kos Bölgesi Büyük Kayacık Mah. Evrenköy Cad No :1 Sokak no 4Selçuklu	3260917	3798185		9
+Wacker Neuson Makina Ltd.Şti. - Merkez	15 Katip Çelebi Caddesi, Tuzla	2936344	4090429		9
+Maksident Agiz ve Dis Sagligi Poliklinigi	Turgut Özal Cd. No:139/1, Çekmeköy	2922894	4103143	6	9
+DenİZlİ Modern İŞ MakİNelerİ OperatÖRlÜK Kursu	1546. Sk. No:5 D:1A, Merkezefendi	2907978	3777566	10	4
+Wacker Neuson Makina Ltd.Şti. - Ankara Şubesi	6 1266. Sokak, Yenimahalle	3275505	3997631		9
+Zeki Kuaför Hakan Hair & Make up Studio	İnönü Cd. No:807/d, Karabağlar	2707584	3839492	33	9
+Makü Eğitim Fakültesi B Blok Çay Ocağı	Burdur	3034071	3768984	11	4
+Makara	Atatürk Blv, Bergama	2717158	3910999		9
+Maku	Caddebostan mah. Ogün sok. No 302/2A, Kadıköy	2906675	4096725	3	9
+Makana	Akmaz Çeşme Sk. No:7A, Beşiktaş	2900614	4104355	1	9
+Makasim17cem	Camiikebir mahallesi ibni hasancık sokak no31/B alladin mahallesi, Gelibolu	2667083	4040739	33	9
+Dereli Makina	Şevketbey Sk. No: 19/A, Çanakkale	2641324	4014745		9
+Bay Makas	Bahçelievler Mah. Tepebağlar Cad. Koza Konutları A Blok No: 33/A, Talas	3554725	3868569	33	9
+Altin Makas	Şok Market, Turgut Reis Caddesi 66, Muratpaşa	3068715	3689523	33	9
+Altın Makas	Yeni 3. Sokak 2/a, Malkara	2690573	4089407	33	9
+Makara Cafe	Namık Kemal Cd. No:20, Güzelbahçe	2688748	3835855	2	9
+Makam Otel	3406. Sk. No:10, Tarsus	3489724	3691667	4	4
+Anadolu Makina	Organize Sanayi Sitesi 7. Sokak No : 21, Nilüfer	2892952	4017362	33	9
+Dirinler Makina	10036. Sk. No:7, Çiğli	2703390	3849940		4
+Usluoglu Makine	10042 Sokak No:14 Aosb, Çiğli	2703168	3847460		9
+HBZ Makina	KEMALPAŞA O. S. B MAHALLESİ İZMİR ANKARA YOLU (ANSIZCA MEVKİİ, NO: 288	2739104	3846086	33	9
+LMC Makina	Sarı Ceviz Mevkii Yolu, Kemalpaşa	2761047	3847707		9
+Polat Makina	Ata Mahallesi Astim Organize Sanayi Bölgesi 1. Cadde No:6, Efeler	2788323	3784288		9
+EYS Makina	2. Sokak 8, Efeler	2789494	3782183		9
+Makul İletişim	Pazar Cd. No:2/84, Buldan	2883198	3804548	33	9
+Erbend Makine	Kayapa Mah. Mavi Cad. No:39, Nilüfer	2883037	4017904	33	9
+MakMak Görükle	Filiz Sk. Uğur Plus D:9, Nilüfer	2884484	4022532	3	9
+Oncel Makina	Yalıntaş Mh.534 Sk. No:13, Mustafakemalpaşa	2838515	4002718		9
+Sariay Makina	76. Sk. Akva Sanayi Sitesi No:1 D:A, Nilüfer	2893906	4020332	33	9
+Ons Makina	Minareliçavuş Bursa OSB Mah, 290) Cad No: 19A, Nilüfer	2894168	4023714		9
+İğrek Makina	Ali Osman Sönmez Blv. No:10, Nilüfer	2896756	4023892		9
+MaRita Makarna	11. Okul Sk. No:9/A, Osmangazi	2900451	4022046	1	9
+Makyol Santral	1655. Sk, Esenyurt	2866928	4105569	32	4
+Mercan Makina	Selçuk Sk. no:1/A, Küçükçekmece	2880466	4104691	33	9
+Törk Makine	Uğur Caddesi 29, Kartal	2920007	4090283	33	9
+TESLA Makina	Eskoop Sanayi Sitesi C Blok 75, Başakşehir	2880205	4108474	33	9
+GCM Makina	Atatürk sanayi bölgesi, İbni Sina Cd. no:2, Arnavutköy	2863251	4114537		9
+Hidro-Mak	Hadımköy-İstanbul Cd. No:60, Arnavutköy	2861546	4115327		9
+makriköy kahvesi	Olgunlar Sokağı No:22, Bakırköy	2887427	4099682	2	9
+Kecoglu Makina	Merter Mehmet Nesih Özmen Mahallesi, Fatih Caddesi, Güldalı Sk No:7, Güngören	2888738	4101019		9
+Makass Kuaför	Prof. Muammer Aksoy Cad. No: 28, Zeytinburnu	2891137	4099469	33	9
+Tektaş Makina	Katip Çelebi Cd. 12/A, Fatih	2895870	4101726		9
+Akveren Makarna	Söğütlüçeşme Cad. 12/1, Kadıköy	2902512	4099101	3	9
+Şahin Makine	271. Sokak 4A, Gaziosmanpaşa	2889382	4107024	33	9
+Lider Makina	Yenidoğan Mahallesi Hekimoğlu Plaza No:67/10, Cicoz Yolu Cd, Bayrampaşa	2891710	4104280		9
+Mako Kilyos	Demirciköy Caddesi 9, Sarıyer	2903219	4124442	1	9
+Makas adamm	Zübeyde Hanım Cd. 130 /A, Pamukkale	2909200	3775904	33	9
+Maksimum Bilgisayar	MAKSİMUM BİLGİSAYAR DONANIM YAZILIM İLETİŞİM & REKLAM SAN. TİC. LTD., Isparta	3055373	3776641	33	9
+Sistem Makina	Köseler Mahallesi, İstanbul Mermerciler Sanayi Sitesi 1. Cad. 26., Dilovası	2956159	4087319		9
+Memet Makina	4. ORGANİZE SANAYİ BÖLGESİ, BÜYÜKKAYACIK CD 418. SOKAK NO 5, Selçuklu	3258820	3795649		9
+Akar MakİNa	organize sanayi bölgesi 14.cadde no:8, Tepebaşı	3065450	3974792		9
+Köklüce Makina	75. Yıl OSB 75. YIL Mah, 20. Cd. No:34, Odunpazarı	3068699	3975949		9
+Elmali Makina	Kuddusi Cd. Konya OSB 46/1, Selçuklu	3263341	3798610		9
+Emiroglu Makina	Osb) Mah, Kırım Hanlığı Cd. No:24, Sincan	3254392	3996033		9
+Sercan Makina	Cıngıllıoğlu Apt, Gülük Mah. İnönü Bulv, Karakuş Sk. No: 3A, Melikgazi	3548492	3871761		9
+Capar Makina	11. Sk. No:24, Melikgazi	3536012	3873396		4
+Makay İnşaat	Şht. Cüneyt Yıldız Cd. No:28, Gürsu	2918777	4021703		9
+Makina Hangar	Kartal Cd. No:90	2921383	4090874		9
+Maksutbey Borekcilik	Atatürk Cd. No:35, Gebze	2943230	4079654	33	9
+Semak Makina	Aşık Veysel Sokak 1, Gebze	2943549	4083526		9
+Goncay Makina	Okumuş Sokak 72A, Beykoz	2910601	4111445	33	9
+Demir Makas	Beyaz Erguvan Caddesi 1, Beykoz	2909549	4111545	33	9
+Reis Makina	Abdurrahmangazi Mah.Ebubekir Cad, İmamoğlu Sk. No:2, Sancaktepe	2923423	4099879		9
+Wenta Makina	Ankara Sincan 1. Organize Sanayi Bölgesi, Türkmenistan Cd	3255985	3998141		9
+Nurol Makina	Organize Sanayi Bölgesi Avrupa Hun Cad. No:6, Sincan	3254981	3997514		9
+Haldız Makina	Pirahmetler Caddesi 44, Erenler	3044672	4074197		9
+Bakay MakİNa	Mimar Sinan 5. Sokak, Çorum	3494601	4051947	33	9
+Mutlu Makarna	2.Org.San.Bölgesi, Vali Muammer Güler Blv No:44, Gaziantep	3730926	3717103		9
+Efecan Makina	47004. Sokak 19, Şahinbey	3740261	3705453		9
+Makmarin Kaş Marina	Uğur Mumcu Caddesi, Kaş	2962839	3620606		9
+Roth taze makarna	450. Sk. Sevindik sit No:1 B blok giriş dükkan, Konyaaltı	3062846	3687137	1	9
+MakiDent Dental Clinic	Yeşilbahçe Mahallesi, Portakal Çiçeği Bulvarı, Turunç Plaza, No:34/A, Muratpaşa	3072607	3687358	6	9
+Uğur Optik Makina	1074. Sk. No:1, Muratpaşa	3071768	3690422	33	4
+Maki Garden Centre	Oba Maki, Fabrika Cd. No:B/A B Blok, Alanya	3204468	3653746	33	9
+MAKSA Reklam Malzemeleri	5519. Sk. no.10, Akdeniz	3463191	3681253		4
+Aşina Makam Restaurant	Adnan Menderes Blv. 218/A, Mezitli	3455101	3676023	1	9
+Keskinler Tarım Makinaları	Karataş Cad, Yüreğir	3535526	3691850	33	9
+Makas Hair Palace	Buca	2715960	3839070	33	4
+M'ars Burger & Makarna	8914. Sk. 61/b, Çiğli	2704030	3850840	3	4
+Salonn hair&makeup	Ordu Blv No:157 D:b, Karşıyaka	2709845	3847161	33	9
+Makara Cafe and Bar	Can Yücel Sk. No:11/A, Konak	2714227	3843687	1	9
+Emas Makina Sanayi	Mustafa Kemal Blv. No:13, Yunusemre	2734052	3861774		9
+Makina Muhendisleri Odasi	Saltak Cd. No:83, Merkezefendi	2908215	3777792		9
+KÖYMAK Tarım Makineleri	KARATOPRAK MEVKİİ KARATOPRAK MEVKİİ No:94, Baldırma	2788168	4033065		9
+ÇElmak Tarim MakİNalari	İbirler Mah. Tavşan Tepe Sk. No:14 A-1, Balıkesir	2796660	3972785		9
+Maksem Sağlık Eczanesi	8. Murat Sk. No:1, Yıldırım	2906158	4017808	7	9
+Altın makas Engin	Avcı Sokak 2, Nilüfer	2898047	4022260	33	9
+Polteks Tekstil Makineleri	Kayapa Sanayi Bölgesi 11. Sokak No:4, Nilüfer	2881558	4017594		9
+kuaför mehmet makas	Koyuncu Sk. No:8, Silivri	2825049	4107521	33	9
+Aksu Tekstil Makine	Korkmaz Sk. Aksu İş Merkezi No:1/A, Bayrampaşa	2890450	4102969		9
+Mateks Ipekci Makine	Maltepe Cd. Emintaş Akel İş Merkezi No: 135, Eyüpsultan	2891861	4103218		9
+Makrobim Bilgisayar Kursu	Alaaddin Blv. İnce Minare Yanı No:17/101, Selçuklu	3249018	3787329		9
+Marca Hair Makeup	3154 Sk. Kardelen sitesi No:6 B/blok, Isparta	3055091	3777636	33	9
+Memak Fırın Makineleri	Büyükkayacık OSB Mah. 515. Sk. No:4 Selçuklu, Konya	3259880	3796360		9
+Özlem Makas Clinica	Hoşnudiye Mahallesi 732. Sokak Sembol Suits No :16 Kat :3 Daire :16, Tepebaşı	3050482	3978265	33	9
+Turan Tarım Makinaları	2. Cd. No:7, Odunpazarı	3062396	3974730		4
+Harmak Ziraat Makinalari	Büyük Kayacık Mh. Org. San. Bölg. 102. Cd. No:6, Selçuklu	3259200	3797428		9
+Deksan Hidrolik Makine	Osb Kırım Cad, Ulukavak Sk. D:3, Selçuklu	3259866	3798153		9
+Tarımöz Tarım Makinaları	Büyükkayacık Mahallesi, Vali İhsandede Caddesi 12 nolu sokak no : 18, Selçuklu	3261530	3798552		9
+Özduman Tarım Makinaları	512 Nolu Sk No:4, Konya	3263224	3799922		9
+HirdavatciyasİN MakİNa Hirdavat	682. Sk. no:1 No:1 No:3, Karaman	3323801	3718021	33	4
+Torunoglu Tarim Makine	2. Sk. No:3, Karaman	3329190	3720567		4
+Makina Espor Merkezi	2865. Sokak 29E, Çankaya	3268069	3987080	2	9
+Makaraci Suat Oto	Şakirpaşa Caddesi 55, Seyhan	3528252	3698812	3	9
+Oms Makine Imalat	BOĞAZ KÖYÜ NEVŞEHİR ORGANİZE SANAYİ BÖLGESİ 8. SK NO: 8 MERKEZ	3462206	3855642	33	9
+Maki Restoran Gazipaşa	Vali Yolu Caddesi, Ethem Ekin Sk. No:2/A, Seyhan	3532487	3699920	1	9
+Makbul Turizm Umre	Hacı Bayram Anafartalar Caddesi, Şehir Çarşısı No:3 kat No:3/149, Altındağ	3285559	3994210		9
+Parsan Makina Parcalari San. A.S.	Parsan Çıkmazı Sokak 2, Pendik	2928118	4086625		9
+Altın Makas Hasan	atalar çanakkale caddesi no:71 kartal ist	2917650	4090656	33	9
+Makliftsan İş Makinaları	Cumhuriyet Cd. E-5 Yanyol, Kartal	2921477	4090434		9
+Ritim Teknik Makine	Reşit Paşa Cd. No:14, Ümraniye	2910739	4102208		9
+Tekmak İstif Makinaları A.Ş.	Refahevler Sokak 4A, Maltepe	2914779	4092824		9
+anstella pizza ve makarna	İzzettinbey Sokağı No:22E, Üsküdar	2908162	4102062	1	9
+Dogan Is Makinalari	Yakacık Cad. No:19, Sancaktepe	2920553	4096215		9
+Yenilik Makina Putzmeister	İmam Rabbani Caddesi 34, Sancaktepe	2921399	4098233	33	9
+Teknik İstif Makinaları	Yunus Emre Mah. Yenidoğan Cad, Coşku Sk. No:11, Sancaktepe	2924161	4101906		9
+Sermak Tarım Makinaları	Karacaağaç Mah. Uluyol Sok. No:1/4B, 14100 BOLU - Merkez	3166745	4073857		9
+FD Grup Makina	1475. Sk. No: 24, Yenimahalle	3273979	3999118	27	4
+MAKAS Hair Coiffeur	Semerciler Çark caddesi Aldinç apartman Gez ayakkabı karsisi Aldinç, Adapazarı	3039695	4077761	33	9
+Özfen Makina Sanayi	Sit., Organize Sanayi Cd. No:44, Tekkeköy	3642498	4123952	33	9
+MAKAM Çorba & Köftecim	Sivas	3700296	3973095	1	4
+Gürkan Tarim Makinalari	E-90 Karayolu Ş.Urfa Yönü Sokak 72, Nizip	3780488	3699944		9
+Maksima Güre Konutları	Giresun	3832306	4091866	32	4
+Makara Kahvaltı Et ve Balık	Atatürk Caddesi No 76, Ezine	2615241	3976671	1	9
+Duru Makyaj & Güzellik Salonu	Altındağ Mah. 100 yıl bulvarı No:14 Polat Apt No:14 Daire:1/101, Muratpaşa	3068393	3689051	33	9
+Maya Hair and Make Up	İsmet Gökşen Cd. Carrefour Avm No: 5 D:1. Kat, Muratpaşa	3072902	3686390	33	9
+Öz kılıçsan tarım makinaları	merkez mahallesi türbe caddesi, Erdemli	3430811	3660855		9
+Uzermak Gıda End Mak San ve Tic A.Ş.	Fatma Tonkuş Caddesi 15/1, Torbalı	2732437	3822335		9
+ABRA VİNÇ Makina Ltd.şti.	2594. Sokak 7, Torbalı	2734855	3819269		9
+Grimas Folyo Kapatma Makinalari	Sanat Caddesi 17, Bornova	2718292	3842812		9
+Teknojet Makina Sanayi Ve Ticaret	5627/2. Sokak 32, Bornova	2718549	3842866	33	9
+HMS Makina Sanayi, Manisa	Ahmet Nazif Zorlu Bulvarı 7, Yunusemre	2730881	3862119		9
+Make Me Joi YeŞİLkÖY	Yeşilyalı Sk. No:15, Bakırköy	2882376	4095866	2	9
+Bay makas erkek kuaförü	Şemsi Ahmet Paşa Cd. 26/A, Bolu	3160000	4073384	33	9
+Team Makas Kuaför & Nailart	Mütevelli Çeşme Cd No:11 D:1, Kadıköy	2903790	4101193	33	9
+Tezmaksan Makina Sanayi ve Ticaret A.Ş.	Abdi İpekçi Caddesi 129, Bayrampaşa	2891153	4104268		9
+Maksem Yapı Sanayi Ticaret AŞ	İmrahor Cd. Kervansaray Sk. Maksem İş Mrk. No: 30 Sütlüce, Beyoğlu	2894962	4106242		9
+Prodigital Dijital Baskı Makineleri	Çınarlı Sk. No: 7, Kağıthane	2900000	4109869		9
+Çakıroğlu Makine İth İhr San Ve Tic Ltd Şti	505. Sokak 17A, Merkezefendi	2908630	3778749	33	9
+Meltem Seren Kalıcı Makyaj	Çaybaşı Cd. No:25, Merkezefendi	2908468	3777411	33	9
+Max-fit Maksimum Fitness	Fetih Cd. No:294 / B, Karatay	3252132	3785772	24	9
+Kılınç Makina Tarım San. Tic. Ltd.Şti.	Vatan Sanayi Hasmavi Sokak No. 43, Karatay	3256746	3787113		9
+Mehmet Makbule Erdem İlkokulu	Esentepe Sk. No:47, Banaz	2974038	3873519	10	9
+Demmak Demireller Makina Sanayi	Mermer Organize Sanayi Bölgesi, İscehisar	3077854	3886389	33	9
+Anil Yataganli Tarim Makinalari	Büyük Kayacık O.S.B.Mahallesi, 8. Sk. No: 12, Selçuklu	3261211	3798092		9
+How To Make Travel	Mahalle, Demirkapı Cd. 6b, Nevşehir	3471559	3864102	4	9
+Maki Restoran Uğur Mumcu	Bayram Apt, Uğur Mumcu Blv. 30/A, Çukurova	3529847	3705209	1	9
+Özdemirhan Döküm ve Tarım Makinaları	Adana Osmaniye Yolu, Ceyhan	3577913	3705241		9
+Makine Kimya Endustrisi Kurumu	Dögol Caddesi 6, Yenimahalle	3283610	3993546		9
+Twins Güzellik Kalıcı Makyaj	1. Cadde 26, Çankaya	3287870	3993357	33	9
+Aktem Endustriyel Temizlik Makineleri	Yeni Bağdat Cd. No:293/B, Gebze	2940339	4079583		9
+Makro Gayrimenkul Yatirim Ofisi	Ankara Cd. No:355 D:1, Pendik	2930339	4091531		9
+Taş Kağıt Makas Atölyesi	İstanbul Cd, Karacasu Sokağı No:2, Beykoz	2914099	4111212	10	9
+Uzer Makina ve Kalıp Sanayii	OSB 5.Sokak No:10, Kartepe	3004386	4071455		9
+Mercan Otomasyon Makina Mühendislik	7. Sokak 10, Arifiye	3040600	4074779	33	9
+Eskasan Makina Imalat Ve Sanayi A.ş	Üçyol Caddesi 10, Elmadağ	3316261	3996637	27	9
+Domak Pompa ve Makina Sanayi A.Ş	Organize Sanayi Bölgesi Adnan Kahveci Bulvarı No:46, Tekkeköy	3642527	4124050		9
+Samsun Yesildal Makina Hirdavat	Barbaros Cd. no:3, Canik	3635568	4127354	33	9
+Barbaros Motor Makina Sanayi	yeni mah.sinop cad.no 165, Gerze	3517433	4181209	33	9
+Pasta Punto Makarna Tatlı Kahve	10033 sokak No:7, Ayvalık	2669355	3931755	3	9
+Serap Saç Tasarım ve Makyaj Salonu	3876. Sk. No:51, Kepez	3065316	3690382	33	4
+Altin Makas Erkek Kuaför Salonu	Altın Makas Erkek Kuaför Salonu, özyurt Mah. Demirel Cad. şengöz, Gediz	2939544	3899083	33	9
+Gönen Makro Bilgisayar ve Güvenlik Sistemleri	70. Evler Cd. No:20/B, Gönen	2764915	4010591	33	9
+Matas Gida Makinalari Sanayi ve Ticaret AS	Eflatun Cd. No:14, Nilüfer	2892728	4017403		9
+Argen Kimya Makine ve Petrol Ürünleri	Kurdele Sk. No:2/B, Avcılar	2871054	4099005		9
+Şık Makas Erkek Kuaför Salonu	Kazımiye Mahallesi Unnamed Road, Çorlu	2782417	4115647	33	9
+Muberya Saglam Make Up Studio	Etiler İncesu Sokak No:11 Ergovan Apartmanı Kat 1 D 3, Beşiktaş	2903336	4108887	33	9
+ALP Demirhan Hair-Make Up	Kuşpınar mahallesi kıbrısşehitler caddesi no:54 kat/1 daire/1, Merkezefendi	2908483	3777486	33	9
+Burak Füzyon Elektrofüzyon Kaynak Makineleri	Dr. Sıddık Özmerzifonlu Cd. No:11/B, Selçuklu	3250705	3796469		9
+Hantaş Hidrolik Makine Sanayi Ticaret AŞ	Atabey Sk. No:9, Selçuklu	3251178	3792257		9
+Çayırova Römork ve Tarım Makine Ekipmanları	Büyükkayacık mahallesi 3. OSB 3. Sk No:3 Selçuklu/KONYA	3262012	3796449		9
+Genç Değirmen Makinaları Sanayi ve Ticaret AŞ	Ankara Cd. No:245, Selçuklu	3261587	3800997		9
+CESS Hair & Make Up Studio	Nevşehir	3473374	3864400	33	4
+Özel Gebze İş Makineleri Kursu	Atatürk Cd. No: 55/5, Gebze	2942981	4079420	10	9
+Aydan Bankoğlu Make-up Studio	Kazım Özalp Sk. No:17, Kadıköy	2907616	4096185	33	9
+Cengiz Makina An Impro Company	TOSB Organize Sanayi Bölgesi 3. Cadde No:22 41420 Şekerpınar, Çayırova	2940901	4085896	33	9
+Ezgi Şimşek Nail Bar and Makeup	2048. Sk. No:1/D, Yenimahalle	3270816	3997035	33	4
+Sem-Mak İnşaat & Yapı Malzemeleri	Bolu	3162933	4073643		4
+Elta Endüstriyel Elektronik Elektrik Makina	Belinay Sk. No: 9/A, İzmit	2995705	4076456	33	9
+Makass Bayan Kuaförü ve Güzellik Salonu	Abdullah Gül Blv no:47/A, Atakum	3628162	4132567	33	9
+Yildirim Surucu Kursu ve Is Makinalari	Peyas Mahallesi Selahattin Eyyubi Bulvarı Umut Sitesi A Blok Altı, Kayapınar	4017513	3794184	10	9
+Ayşegül Kaya Estetisyenlik ve Kalıcı Makyaj Kursu	Güllük Cd. Hüseyin Eren Apt No:83/5, Muratpaşa	3069373	3689234	33	9
+Izmir-Buca Makbule Suleyman Alkan Ortaokulu	135. Sk. No:32, Buca	2716745	3838828	10	4
+Dsi 25. Bölge Makina İkmal Müdürlüğü	Balıkesir - Uşak Yol Üzeri, Altıeylül	2791319	3959817		9
+Jenya Permanent Makeup Art Studio & Academy	Ok İş Merkezi, Demiryolu Caddesi 7, Bakırköy	2882280	4095940	33	9
+Titiz PVC, Alüminyum ve Metal İşleme Makinaları	Şeftali Cd, 106. Sk. Dökümcüler Sanayi Sitesi No: 22-24-26, Nilüfer	2892482	4023992	33	9
+Semih Makina Sanayi Takim Tezgahlari Ticareti	48/D, 637. Sk, Nilüfer	2893426	4020833		4
+Maktem Makina Sanayi ve Ticaret Limited Sirketi	Kıbrıs Şehitleri Cd. 63/A, Osmangazi	2906599	4019442	33	9
+Sezer Göksu Hair and Make-Up Studio	Beyaz Siteler Sk. 13-A, Lüleburgaz	2737080	4139874	33	9
+Canan Can Hair Design & Make Up	Canan Can Hair Design & Make Up, Yavuz Sk. No:23/B, Çorlu	2781666	4115687	33	9
+MAKÜ Prof. Dr. İlhan Varank Kütüphanesi	İstiklal Yerleşkesi, Burdur	3034531	3769323	26	9
+İskom Makine - Silaj Paketleme Makineleri ve Ambalaj	Sitesi, Fevzi Çakmak Mahallesi Konsan Sanayi, 10727. Sk. No:33/1, Karatay	3255225	3794045		9
+Ozel Garanti Is Makinalari Operatorluk Kursu	Atatürk Blv. Yanyolu No:142, Uşak	2938554	3867707	10	9
+TMMOB Makina Mühendisleri Odası Adana Şube	GÜZELYALI MAHALLESİ ADNAN KAHVECİ BULVARI, EMRE APARTMANI ALTI NO:37/A, Çukurova	3531832	3703342		9
+Doğan Buyruk Tarım Makineleri Otomotiv Petrol	Güldiken Mahallesi Ortaköy Caddesi No:82 Merkez Kırşehir	3416170	3908640	14	9
+Sevilay profesyonel makyaj,K.makyaj hizmet ve eğitim	Tahran Caddesi 7, Çankaya	3286330	3990210	33	9
+Can Yaman Hair Make Up Studio	Cumhuriyet Cd. Aslan-4 Pasajı No:39 Kat 1 Daire 12, Yalova	2927094	4065541	33	9
+Liebherr Makine Ticaret Servis Limited Şirketi	17 Katip Çelebi Caddesi, Tuzla	2926989	4087185		9
+AİMSAD - Ağaç İşleme Makine Sanayicileri Derneği	Esentepe Mah. Marmara Kule Kelebek Sok. No:2 Kat: 22 Büro No:, Kartal	2919749	4091048		9
+La Vita Bella Hair & Make-up Studio	Kurtköy mahallesi Akik Sokak No : 55 Dükkan 55/2 C, Pendik	2929332	4092042	33	9
+Fsm Mühendislik Doğalgaz Mak.İnş.Isı Sis.San. ve Tic.Ltd.Şti	Merkez Sk. No:20/A, Sancaktepe	2922621	4098502		9
+الغازي لتصنيع الآلات وتجهيز المصانع mavi-makine.com	Metal İş Sanayi Sitesi 2, Başakşehir	2880174	4106738		9
+ÜSkÜDar BeledİYesİ UlaŞIm HİZmetlerİ MÜDÜRlÜĞÜ MakİNa İKmal	Üsküdar Bld. Makina İkmal Bakım Md. 6-1	2902203	4100761		9
+Eskişehir Es Yalçın İş Makineleri Operatörlük Kursu	İki Eylül Cd. Kızılay İş Merkezi Kat: 4 No: 5 B, Odunpazarı	3051789	3977575	10	9
+Mercan Teknoloji Makina Sanayi ve Ticaret Anonim Şirketi	5.Organize Sanayi Bölgesi 83511 Nolu Cad. No:12, Şehitkamil	3733510	3715469	33	9
+Annaclar Gıda Tem Mad Mak Hizm Teks Limited Sti	Papatya Sokak 14, Osmangazi	2907273	4027191	1	9
+İfaş Tekstil Makina, Meto Etiketi ve Meto Etiket Makinası	Bağlar Mahallesi, 24. Sk. No : 13/A, Bağcılar	2882745	4102910		9
+makuafor	Atatürk Bulvarı 57, Konyaaltı	3064431	3687574	33	9
+Makco	Şehitler Blv 49B, Karşıyaka	2710094	3845980	1	9
+Makas	dilek apart, Aytar Cd. no:28 D:1ETİLER, Beşiktaş	2901953	4107544	33	9
+Makarizza	Esekapı Sokak 7A, Fatih	2893576	4100574	2	9
+Maki Boyabağı	Kösedere Küme Evler 33, Karaburun	2655317	3854732	4	9
+Maki Boyabağı	Kösedere Küme Evler 33, Karaburun	2656487	3857354	4	9
+Özkılıçlı Makina	Mescit Mahallesi Sanayi Sitesi Caddesi 6U6 19, BLOK 4-5-6, Uzunköprü	2668907	4124243		9
+Tost Makinası	hükümet caddesi,şişçi ömer karşısı, Elmalı	2991608	3674039	2	9
+Altin Makas	Atatürk Blv, Çay	3102241	3859359	33	9
+Üstün Makas	İnönü mh 1408 sk Gür sitesi no 11 B Yenişehir pozcu	3459165	3678101		9
+Küçükoğlu Makine	1187. Sokak 3, Gaziemir	2716631	3830777		9
+Uysal Makina	Çiğli	2703331	3850663		4
+Makarna Aşkı	İbrahim Yılmaz Sk. No:6/A, Karşıyaka	2711808	3845709	1	9
+Sever Makina	Harraf Sok, No: 53 / A, Burhaniye	2696852	3949494	33	9
+İzmir Makyaj	1390. Sk. No:8 D:B, Konak	2714289	3843251	33	4
+Mikrosan Makina	6. Cd. 62.Sokak No:4, Gebze	2945131	4083828		9
+Temsa Makina	Ankara Caddesi 369, Bornova	2727819	3845116	33	9
+Temsa Makina	10. Sokak 7, Gebze	2949262	4080727		9
+Egeli Makine	129/10. Sk. NO: 14, Bornova	2725341	3846234		4
+Kuafor Makbule	Şehit Cafer Sokak 17, Germencik	2760042	3786980	33	9
+Hizli Makas	Kıbrıs Cd. No:60, Efeler	2784513	3784313	33	9
+Temtaş Makina	Sanayi Cd. No:60, Ödemiş	2796950	3822106		9
+ÇAPA Makinaci	Hüseyin Tümer Caddesi 58, Gönen	2765310	4010994	33	9
+Osmanlı Makine	Yavuz Sk. No:48, Nilüfer	2897919	4020899	33	9
+Plusmak Makina	3125. Sokak 16, Merkezefendi	2903321	3783376	33	9
+Makbul Kurumsal	3125. Sokak 14-16, Esenyurt	2862830	4105236	17	9
+Cagri Makina	Mısır Sk. No:16, Arnavutköy	2863345	4112690	33	9
+Makine Center	Küçükçekmece	2879781	4102830	33	4
+çift makas	Erim Sk, Çorlu	2784200	4115781	33	9
+Ataç Makina	Veliköy Organize Sanayi Bölgesi, Sanayi Blv. No:108, Ergene	2792241	4122527		9
+Baskan Makine	2095. Sk. No:6/A, Sultangazi	2886589	4109182		4
+MAK-CAR	100. Yıl mah. Veysel Karani Cad, 2. Sk. Automall Galericiler Sitesi, Bağcılar	2885183	4106857	33	9
+Makam-ı Balat	Ayan Cd. No:76, Fatih	2894599	4103271	1	9
+Hermak Makina	Katip Çelebi Cd. No:16, Fatih	2895871	4101716		9
+Makas Cihangir	Sıraselviler Caddesi 70A, Beyoğlu	2898306	4103204	33	9
+Sark Makina	Fatih Sultan Cad./fındık Sok. 18/A, Beyoğlu	2895971	4105003		9
+Ekip Makina	1001. Sk. No:13, Bayrampaşa	2889257	4107085	33	4
+Bikap Makarna	Şht. Dursun Bakan Sk. No:23, Beşiktaş	2900377	4104408	3	9
+Makine Garaj	Kervan Geçmez Sk. No 16/A, Şişli	2899539	4106765	24	9
+Makro Tarım	Organize Sanayi Bölgesi 1. Kısım, Antalya Blv. No: 15, Döşemealtı	3060519	3708231		9
+MakkasS Kuaför	513. Cd. No:3, Yenimahalle	3279073	3996819	33	4
+Pamukkale Makina	Ankara Bulvarı 33/4, Honaz	2931408	3781254		9
+Makam-i Hunkar	Şht. Yusuf Ceran Cd 2 C, Selçuklu	3249976	3795109	33	9
+Inanlar Makina	10723. Sk. No:9/1, Karatay	3255272	3791921		4
+Adez Makina	75.Yıl, 11233.sokak no:71, Odunpazarı	3062264	3972790		9
+Albayrak Makine	27. Cd. No:10, Odunpazarı	3067640	3975148		4
+Akba Makina	29. SOKAK NO:17, Aksaray	3402410	3826114		9
+Niğmer Makina	Kayseri Yolu Caddesi 212, Niğde	3472850	3799505		9
+Makbim Teknoloji	Adalet Caddesi 35C, Seyhan	3532943	3699489	33	9
+Çözüm Makina	Özgür Sk. No:20 No:20, Ataşehir	2913660	4099635		9
+Kammak Makina	5. Sokak 17, Kestel	2925599	4020017	33	9
+Makro Kumaşçılık	Menekşe Sk. No:9, Osmangazi	2907584	4027047		9
+Makisan Makine	Şüheda Cd No:22, Pendik	2928395	4090272		9
+Makyap Elektronik	Akın İş Merkezi, 34956 Tuzla/Istanbul	2935505	4089631		9
+Acarlar Makine	Kanuni Cd. No:30, Tuzla	2935996	4090980	33	9
+Vermak Makina	Çerkeşli Caddesi 3, Dilovası	2956432	4081989	33	9
+Orbital Makina	3. Cd. No:33, Dilovası	2957189	4087335		4
+Makpa Mobilya	Natoyolu Caddesi 121A, Ümraniye	2915353	4101075	33	9
+Divan makina san ve tic ltd şti	Ümraniye	2916209	4100523	33	4
+Vatan Makina San Tic	C-308 Sk, Ümraniye	2916271	4099963	33	4
+Tezguller Makina	Erzincan Cd. No:1, Ümraniye	2917478	4100138		9
+Murmak Makina	İnönü Mah. İnönü Cad, Gülbahçe Sk. No:17/B, Sancaktepe	2920884	4101252		9
+PROFİMAK Mak.Oto.San.Tic.AŞ.	Saray Mah. Saraykent Sanayi Bölgesi 53 Cadde No:15, Kahramankazan	3259867	4004450		9
+Pres-San Makina	1. Cadde 7, Sincan	3254004	3996607		9
+STK MAKİNA	10. Cadde 5, Arifiye	3041099	4073031		9
+Mikron Makina	Orhan Gazi Cd, Erenler	3038634	4073988	33	9
+Zeka Makina	1183. Sk. no:52-56-58, Yenimahalle	3274246	3996666		4
+Sem-Mak	Çelebi Sk. No:80, Bolu	3164898	4076188		9
+Tasdemir Makina	Sanayi mah Gatem Fıstıkçılar Sitesi 60116, Nolu Cd No:68, Şehitkamil	3744421	3708815	33	9
+Akbayrak Makina	1472. Sk. No:82, Yenimahalle	3274102	3999368		4
+Tat Makarna	1. Organize Sanayi Bölgesi Başpınar/Gaziantep/TÜRKİYE, Şehitkamil	3729351	3714366	33	9
+Makinist makine	Sanayi Mah. 60425 Sokak Gatem toptancılar sitesi imam-ı azam cami, Şehitkamil	3744183	3708453	33	9
+Teknik Makine	Karapınar Mahallesi 1142 Sokak 2.San. Sitesi 9. Blok No:6/A, Altınordu	3792860	4097257		9
+Ceselsan Makina	Pazarsuyu Köyü Çardaktepe Mevkii, Piraziz	3816793	4094499		9
+Yılmazlar Makine	Adnan Kahveci Bulvarı 58, Akçaabat	3960345	4101360	33	9
+Makara Utopia Camping	Dalyan köyü yolu üzeri, Atatürk cad no 88, Ezine	2615294	3976748		9
+Gamze Basak Makeup	Halil İbrahim Gümülcineli İş Hanı, Keşan	2663073	4085077	33	9
+Makri otel kayaköy	gemiler caddesi no:84, Fethiye	2908540	3657917	4	9
+özyurt oto makas	sanayi sitesi, Finike	3013094	3635451	33	9
+Maki Port Antalya	8. Sokak 2, Konyaaltı	3062328	3685198	4	9
+Maki Restoran Marina	Adnan Menderes Bulvarı Eğriçam Mah. No33/LB, Yenişehir	3457043	3677157	1	9
+Mak Jizel Kuaför	206/25. Sk. 14/E, Buca	2718059	3837286	33	4
+Ada Kuaför Makasları	Mansuroğlu, 288/7 Sk. L1 Blok No: 30 Bayraklı, Karabağlar	2718169	3845352	33	9
+ASCONMAC Askon Makina	Konak	2717173	3842613		4
+Gala Hair Makeup	Ramsa Etap, 4030. Sk. No:20 C D:2, Bornova	2720221	3844212	33	9
+Parlayan Tarim Makinalari	10. Sk. No:42, Yunusemre	2734660	3864172		4
+Oz Sarginlar Makina	14. Blok, Akhisar	2783783	3890557		9
+Maksat Izgara Burger	Beşeylül Cd. no:28, Alaşehir	2851585	3835416	3	9
+MAKCO FOOD Salihli	Atatürk Cd. No:191, Salihli	2815528	3848138	1	9
+Yelda Kuaför Makeup	Çengel Cd. no:24/A, Karesi	2789995	3966351	33	9
+Son-Mak Makine	Kayapa Sanayi Bulvarı 4, Nilüfer	2881637	4017523		9
+Bursa Sevinçler Makina	50. Sokak 30, Nilüfer	2892199	4017413		9
+Ileri Teknik Makina	Gürgen Cd. No:4, Nilüfer	2893402	4023067	21	9
+Karabulut Makina Tarim	Kıbrıs Şehitleri Cd. NO:105, Osmangazi	2906365	4019522	33	9
+Penne Bardakta Makarna	4. Fener Sokak 2, Osmangazi	2906534	4018250	1	9
+Makyol Yaşam Beylikdüzü	Samsun Caddesi 14/1, Beylikdüzü	2865352	4100467	32	9
+Han Hobby Maket	Bahçelievler Merkez, Adnan Kahveci Bulvarı, İstanbul Şehitleri Cd.	2886709	4100314	33	9
+Özer Makina Tekstil	Kavak Sokak 30B, Bahçelievler	2881511	4101907	33	9
+Değişim Makina TekssanticltdŞti	Maslak Caddesi 74B, Bağcılar	2884495	4105598		9
+Akyuz Temizlik Makinalari	Osmanlı Cd. No:4-6A, Çerkezköy	2797656	4127273		9
+Hilal Makina Pls.ambl.ith.ihr.ltd.şti.	Ordu Caddesi 271, Sultangazi	2885629	4111041	33	9
+Özbilim Tekstil Makinalari	Gürpınar, Adnan Kahveci Mh., Harbiye Cad. (A-5-2 Blok) No:19/G, Beylikdüzü	2863754	4099364		9
+TuĞRa MakİNa Ltd.ŞTİ.	Abdi İpekçi Caddesi 35, Güngören	2887110	4101718	33	9
+Ugur Plastik Makara	DAVUTPASA CİFTE HAVUZLAR YOLU SOK ERCİYES SANAYİ SİTESİ, Esenler	2890329	4102699		9
+İTÜ Makina Fakültesi	İnönü Cd. No:65, Beyoğlu	2899180	4103724	11	9
+Makkas Kuaför İstanbul	Atıf Yılmaz Cd. NO:33 İÇ KAPI NO:2, Beyoğlu	2897978	4103624	33	9
+ROMDO Dondurma Makinesi	Altınordu Caddesi 69-71, Gaziosmanpaşa	2891969	4105805		9
+Farfalle Makarna & Mantı	6061. Sk. ayaz apt no:12/a, Pamukkale	2909564	3774333	2	9
+Seref Is Makinaları	Sümer Mah. 3. Sanayi Sitesi, Merkezefendi	2908633	3777643	27	9
+The Look Hair and Makeup	Çamlık Blv. no:19/A, Pamukkale	2908378	3775716	33	9
+CMS CNC Makine	Demir Cd. Büsan Sanayi Sitesi NO:15/B, Karatay	3254374	3791808		9
+Çakıroğulları Tarım Makinaları	Adana Çevre Yolu Caddesi 20F, Karatay	3252443	3791021		9
+Sürmak Tarım Makineleri	3 Org. San. Böl. 18 Sok, No: 4, Selçuklu	3262193	3798589		9
+Saygınoğlu Tarım Makinaları	hamm şehri bulvarı No:111/A, Afyonkarahisar	3053945	3878355		9
+Ekerler Makina Sanayi	737. Sk. No : 51, Karaman	3324048	3718275		4
+Makas Etlı Ekmek	Mahallesi, 2. Cd. No:52, Aksaray	3400196	3837477	1	9
+İmgo Makine Ltd.şti	Organize Sanayi Bölgesi 3. Cadde 20/1, Niğde	3461841	3794544	10	9
+Mak's Cave House	MAHALLE, KOLSUZ SOK NO. 5, Nevşehir	3480553	3862831	4	9
+Makass Erkek Kuaförü	İller Bankası kavşağı, 80001. Sk. No:20, Çukurova	3531520	3703101	33	9
+Uysal tekstil makina	Millet Caddesi 15, Osmangazi	2908445	4021753	33	9
+Delta İş Makinaları	1518. Sk. No:6, Yenimahalle	3276578	3999888	27	4
+Yalova İstif Makinaları	Havuzdere Köyü Altı, Üstü No:4 No:2, Altınova	2946285	4068887		9
+Bono Taze Makarna	Şemsettin Günaltay Cd. No:96/4, Kadıköy	2908783	4096566	1	9
+Makro Gayrimenkul NİDA	Çınar mahallesi Yeşiltepesokak, Küçükyalı Nidapark kınalı etap, Maltepe	2911759	4094826		9
+CVS MAKINA Ins. San. Tic A.Ş	Muallimkoy Cad, Gebze	2949306	4079725		9
+ASM Plasmak Makina	Barbaros Cd. No:55, Ümraniye	2914861	4099771		9
+Yaren Makeup studio	Çeşme Sk. No:7 D:A, Ümraniye	2909091	4102578	33	9
+Güriş İş Makinaları	Tugay Yolu Cd. No:8, Maltepe	2915603	4091609		9
+Yektamak Makina ve Mühendislik	Akçay Mahallesi Bilecik Yolu Üzeri MKS Sokak No: 60, Sapanca	3033720	4066811		9
+Yeni Balkan Makina	Dempa Sanayi Sitesi No:19-21, Yenimahalle	3263883	4002423	33	9
+Pınar Karo Makinaları	1201. Sk. No:108, Yenimahalle	3273710	3997007		4
+Özlider Hidrolik Makina San Tic Ltd Şti	Kuveyttürk-Ankara Ostim, 100. Yıl Bulvarı 51, Yenimahalle	3275011	3997352	33	9
+Örnek iş makinaları	Anadolu Organize Sanayi Bölgesi Müdürlüğü, Uzay Çağı Caddesi 12, Yenimahalle	3273590	3998734		9
+Karat Ankara Makina	1542. Sk. Aydın Plastikçiler Sanayi Sitesi No:5, Yenimahalle	3275522	3999579		9
+Set-A Makina	İvedik Organize Sanayi Bölgesi 1419.Sok. No:60 Ostim/Yenimahalle	3274430	3998827	33	9
+Maksimum Spor Merkezi	Gül Yaprağı Sokak 2A, Keçiören	3282072	3997348	24	9
+Fusilli Taze Makarna	Dağköy Sk. No:25, Serdivan	3036063	4076170	1	9
+Mak Shisha Lounge	Dr. Devlet Bahçeli Bulvarı 1, Osmaniye	3624384	3707183	2	9
+PRO FSM Makina	66055 Nolu Sokak 40, Şehitkamil	3730206	3715115		9
+Şıh Maksut Türbesi	3214. Sk. No:93, Eyyübiye	3878281	3714014	8	4
+Mollaoğlu tarım makinaları	M.k.paşa mah yeni kumru cad, Fatsa	3749418	4103097		9
+Robotik Maker “Oyna Kodla”	Altınözü Sokak 10-2, Urla	2677035	3833300	2	9
+Altın Makas Erkek Kuaförü	Ayazağa mah Atatürk cad, 204. Sk. no:2/b, Sarıyer	2899805	4111564	33	9
+Altin makas erkek kuaförü	Altin makas erkek kuaförü, Atatürk Blv. 64 A, Seydişehir	3184482	3742620	33	9
+ViP Hair & Makeup Saloon	Hatip Sk. 22/A, Alanya	3177489	3662220	33	9
+Hc Hair MakeUp Studio	İnönü Cd. 29-31 B, Güzelbahçe	2686630	3834205	33	9
+EGE Makina izmir/karabağlar	629. Sokak 45/1, Buca	2714019	3837855	33	9
+Makas Eller Bayan Kuaförü	Anadolu Cd. No:1198/B, Çiğli	2704087	3851842	33	9
+La Soie Makeup & Nail Boutique	Alsancak No:1/A, Meksika Sok, Konak	2714015	3843343	33	9
+Kirik Makas Erkek Kuaförü	1468. Sk. No: 12/B, Eyyübiye	3877462	3715895	33	4
+Kemal Aksezgin Tarım Makinaları	13. Sokak 9, Akhisar	2783702	3890434		9
+Yemmak Makina Sanayi ve Ticaret	No:96, 600 Evler Mh. Balıkesir Asf. Sol Taraf, Bandırma	2803786	4029944		9
+Sehnaz Ozturk Makeup Studio	Mütareke mah.Mustafa Kemal Paşa cad, Merdivenli Sk. No: 2 D:5, Mudanya	2888151	4037851	33	9
+Pay-Mak Makine Sanayi ve Tic Ltd Şti	Cansel Sokak 4, Nilüfer	2893831	4020396	33	9
+E-MAK Asfalt Plenti Ureticisi	1. Yunuseli Cd. No:75, Osmangazi	2901401	4024024		9
+Boheme Hair & Makeup Studio	Kardeşler Apt, Yeşilbahar Sok. No:4/A, Kadıköy	2905698	4097378	33	9
+TMMOB Makina Mühendisleri Odası	TMMOB Binası, 561. Sk. No:4 Kat:2, Pamukkale	2908556	3777884		9
+TMMOB Makina Mühendisleri Odası	KIZILCIKLI MAHMUT PEHLİVAN CD, Altın Sk. NO:1 KAT:3, Tepebaşı	3051110	3977755		9
+Şahinler Metal Makina Endustri	Mümin Gençoğlu Blv. Cad No:14, Nilüfer	2880934	4022013		9
+Vega Makina Sanayi ve Ticaret A.Ş.	2647. Sokak 15, Esenyurt	2863753	4104974		9
+Kader Erdem Makeup Studio	Bahçeşehir 1.kısım mahallesi kemal sunal caddesi, Dalgıçkuşu Sk., Başakşehir	2868898	4106323	33	9
+Irtem Tarım Makineleri Limited Sti	Kahya Mah, Hayrabolu	2711146	4120906		9
+İnan Plastik Makinaları San. Ve Ticaret A.Ş.	227. Sokak 17/3, Ergene	2787700	4121559		9
+Emiter Elektronik Otomasyon Makina	Atay Cd. Yeşilbahçe Sitesi :13/B B Blok, Çorlu	2779515	4114926		9
+Ustun Tel ve Civi Makinalari	Gazitepe Mahallesi, Fabrikalar Caddesi, Üstün Sk. No:3, Silivri	2833685	4113144		9
+Maksimumses Isitme Cihazlari Merkezi	Yüce Tarla Cd. No:63/A D:1, Bakırköy	2886975	4099138	6	9
+Deha Tech Makina Sanayi	Kemeraltı Cd. No:28, Beyoğlu	2897714	4102483	33	9
+Makina ve Kimya Endüstrisi Kurumu	İnönü Cd. No:44, Beyoğlu	2899251	4103713		9
+Petes Makina Sanayi ve Ticaret A.Ş.	Selanik Bulvarı 13, Eyüpsultan	2891883	4114920		9

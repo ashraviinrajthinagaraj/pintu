@@ -1,0 +1,401 @@
+#3_53_83 3_57_73 3_61_73 3_54_75 3_54_76 3_53_81 3_53_79 3_53_77 3_56_75 3_56_74 3_55_76 3_55_79 3_57_80 3_58_80 3_54_81 3_58_75 3_57_81 3_57_82 3_56_82 3_55_82 3_58_82 3_60_75 3_61_74 3_59_75 3_70_74 3_70_73 3_65_79 3_68_78 3_58_81 3_59_81 3_65_80 3_59_82 3_60_81 3_65_82 3_73_80 3_73_75 3_66_82 3_77_74 3_68_83 3_81_82 3_84_74 3_52_76 3_53_78 3_52_80 3_52_79 3_52_83 3_55_73 3_58_73 3_69_73 3_53_76 3_54_74 3_54_77 3_54_78 3_55_75 3_57_76 3_55_80 3_56_79 3_56_80 3_57_75 3_55_81 3_62_76 3_60_79 3_61_79 3_60_77 3_65_75 3_67_76 3_70_77 3_71_77 3_67_79 3_69_79 3_60_80 3_63_81 3_61_82 3_62_81 3_63_82 3_62_82 3_67_82 3_72_73 3_73_82 3_63_83 3_76_76 3_78_77 3_76_81 3_82_75 3_65_83 3_77_82 3_75_81 3_82_79 3_84_82 3_65_72 3_55_77 3_56_77 3_69_81 3_79_81 3_52_78 3_52_81 3_53_82 3_56_73 3_59_72 3_59_73 3_58_72 3_60_72 3_63_73 3_64_73 3_67_72 3_68_72 3_66_73 3_68_73 3_62_73 3_71_73 3_54_79 3_54_80 3_55_74 3_55_78 3_56_76 3_57_77 3_54_82 3_59_74 3_62_75 3_64_75 3_61_75 3_58_77 3_60_76 3_59_77 3_59_76 3_59_79 3_61_77 3_62_78 3_63_78 3_63_77 3_60_78 3_59_78 3_64_78 3_64_79 3_64_77 3_64_76 3_66_74 3_67_75 3_68_76 3_68_75 3_69_77 3_69_76 3_70_76 3_71_74 3_65_77 3_67_78 3_66_78 3_69_78 3_66_79 3_59_80 3_64_81 3_63_80 3_66_80 3_71_81 3_69_80 3_60_82 3_61_81 3_66_81 3_68_82 3_70_81 3_72_72 3_72_75 3_72_74 3_72_77 3_72_82 3_74_74 3_73_81 3_73_79 3_74_80 3_74_76 3_64_83 3_64_82 3_75_75 3_75_76 3_76_75 3_77_77 3_78_79 3_79_76 3_81_74 3_67_83 3_70_84 3_81_77 3_77_79 3_75_82 3_80_80 3_80_81 3_81_79 3_82_74 3_83_77 3_84_76 3_84_80 3_85_79 3_82_82 3_83_81 3_87_75 3_65_81 3_70_83 3_78_81 3_86_76 3_75_74 3_58_78 3_61_80 3_71_80 3_72_78 3_64_72 3_80_82 3_74_82 3_86_77 3_76_78 3_53_80 3_52_82 3_65_73 3_57_78 3_57_79 3_54_83 3_58_74 3_60_74 3_63_75 3_58_76 3_58_79 3_61_76 3_62_77 3_62_79 3_69_74 3_65_76 3_69_75 3_68_77 3_65_78 3_70_78 3_64_80 3_67_81 3_70_82 3_74_73 3_71_83 3_73_73 3_74_81 3_75_73 3_76_74 3_77_75 3_79_74 3_78_75 3_80_75 3_81_75 3_77_78 3_79_79 3_79_77 3_75_80 3_80_79 3_82_78 3_77_81 3_78_80 3_78_82 3_79_82 3_83_75 3_84_77 3_83_79 3_83_80 3_87_77 3_86_78 3_86_79 3_88_79 3_83_82 3_85_81 3_86_81 3_88_75 3_85_82 3_87_81 3_74_78 3_74_75 3_51_80 3_66_72 3_56_78 3_55_83 3_56_83 3_62_74 3_63_74 3_63_79 3_63_76 3_61_78 3_65_74 3_71_76 3_67_77 3_70_79 3_62_80 3_68_80 3_68_81 3_70_80 3_71_72 3_72_80 3_72_79 3_72_76 3_73_74 3_73_76 3_74_79 3_74_77 3_79_75 3_80_73 3_78_74 3_79_78 3_80_77 3_69_83 3_80_78 3_76_80 3_84_75 3_84_79 3_85_80 3_85_78 3_86_80 3_87_79 3_89_74 3_87_78 3_84_81 3_60_73 3_72_81 3_57_74 3_76_73 3_71_79 3_54_73 3_77_76 3_75_77 3_64_74 3_78_73 3_77_73 3_66_75 3_68_74 3_67_74 3_66_76 3_66_77 3_70_75 3_68_79 3_71_78 3_80_74 3_67_80 3_71_82 3_73_72 3_73_78 3_76_77 3_83_76 3_78_76 3_78_78 3_80_76 3_75_79 3_66_83 3_66_84 3_69_82 3_81_76 3_81_78 3_82_76 3_77_80 3_79_80 3_81_81 3_82_81 3_81_80 3_76_79 3_82_77 3_83_78 3_85_75 3_83_74 3_82_80 3_84_78 3_85_77 3_85_74 3_85_76 3_88_76 3_86_82
+Petrol Ofisi	Talat Paşa Cd. No:61, Edirne	2657100	4166779	14	9
+Petrol Ofisi	Atatürk Blv. No:36, Ortaca	2864675	3683563	14	9
+Petrol Ofisi	Sakarya Blv. No:221, Kepez	3069785	3691886	14	9
+Petrol Ofisi	Cumhuriyet Mah. Çevreyolu Altı Sok. No:59, Söke	2740480	3773796	14	9
+Petrol Ofisi	254. Sk. No:202, Buca	2716603	3837185	14	4
+Petrol Ofisi	İnönü Mah. İzmir Aydın Cad, 100. Sk. No:21-A, Torbalı	2728435	3823724	14	9
+Petrol Ofisi	Anadolu Cd. No:760, Çiğli	2707010	3848952	14	9
+Petrol Ofisi	Atatürk Caddesi 58, Selçuk	2737194	3795499	14	9
+Petrol Ofisi	Tekirdağ İpsala Yolu, Malkara	2691511	4088567	14	9
+Petrol Ofisi	Çanakkale Blv No:153, Edremit	2693534	3959282	14	9
+Petrol Ofisi	Hürriyet Cd. No.111, Aliağa	2697057	3879042	14	9
+Petrol Ofisi	DKY Cad No:16, Nazilli	2832052	3790965	14	9
+Petrol Ofisi	Şehit Yarbay Alim Yılmaz Blv, Menteşe	2835787	3720798	14	9
+Petrol Ofisi	Ömür Sk. No:1, Ödemiş	2795628	3822375	14	9
+Petrol Ofisi	Yeni İzmir Cd No:58, Altıeylül	2788242	3963363	14	9
+Petrol Ofisi	İzmir Yolu Cd No:381A, Nilüfer	2890014	4021459	14	9
+Petrol Ofisi	Mudanya Blv. No:33, Osmangazi	2904133	4019993	14	9
+Petrol Ofisi	Sanayi Cd. No:620, Osmangazi	2895271	4025789	14	9
+Petrol Ofisi	Sanayi Cd. No:135, Nilüfer	2899167	4022457	14	9
+Petrol Ofisi	Avrupa Konseyi Blv. No:277, Osmangazi	2905464	4022025	14	9
+Petrol Ofisi	Bekri Mustafa Paşa Cd. No:3, Süleymanpaşa	2749146	4098212	14	9
+Petrol Ofisi	Yenişehir Mah. 75 Sok. No:5/A, Merkezefendi	2903563	3776822	14	9
+Petrol Ofisi	Firuzköy Blv. No:17, Avcılar	2871865	4099087	14	9
+Petrol Ofisi	Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5, Yan Yol, Bahçelievler	2883810	4099173	14	9
+Petrol Ofisi	Ikitelli Cd. No:87/A, Küçükçekmece	2879967	4104892	14	9
+Petrol Ofisi	Mehmet Akif Blv. No:190, Bağcılar	2884959	4104187	14	9
+Petrol Ofisi	Matbaacılar Cd. No:34/A, Bağcılar	2885266	4105616	14	9
+Petrol Ofisi	Silviya Cd, Silivri	2827674	4107104	14	9
+Petrol Ofisi	Osb Mah, Sanayi Bulvarý No:221, Çerkezköy	2796496	4128383	14	9
+Petrol Ofisi	Giyimkent Caddesi 2A, Esenler	2886790	4107138	14	9
+Petrol Ofisi	Topkapı Maltepe Caddesi 5, Zeytinburnu	2891681	4102839	14	9
+Petrol Ofisi	Kasımpaşa Zincirlikuyu Cd. No:180, Beyoğlu	2896643	4104162	14	9
+Petrol Ofisi	Cebeci Cd. No:103, Gaziosmanpaşa	2889567	4107874	14	9
+Petrol Ofisi	İstanbul Cd. No:36, Eyüpsultan	2888391	4117920	14	9
+Petrol Ofisi	Okul Cd. No:18-20, Kağıthane	2898669	4108113	14	9
+Petrol Ofisi	Eski Büyükdere Cd. No:73, Kağıthane	2900452	4109357	14	9
+Petrol Ofisi	Armağan İlci Bulvarı 3, Burdur	3029367	3772685	14	9
+Petrol Ofisi	Akdeniz Blv. No:242, Döşemealtı	3062511	3703791	14	9
+Petrol Ofisi	Meserburnu Cd. No:73, Sarıyer	2905656	4116619	14	9
+Petrol Ofisi	İzmir Blv. No:37, Pamukkale	2909351	3778395	14	9
+Petrol Ofisi	Devlet Karayolu No:3, Çardak	2966156	3782588	14	9
+Petrol Ofisi	Dr. Sadık Ahmet Blv. No:69, Çukurova	3525565	3704150	14	9
+Petrol Ofisi	Ali Bozdoğanoğlu Blv No:2/A, Seyhan	3528908	3701138	14	9
+Petrol Ofisi	Turhan Cemal Beriker Blv. No:200, Seyhan	3529831	3699376	14	9
+Petrol Ofisi	Kazım Karabekir Cd. No:29, Altındağ	3284760	3994561	14	9
+Petrol Ofisi	Kayseri Kırşehir Yolu No:15	3418744	3913261	14	9
+Petrol Ofisi	Turan Güneş Blv. No:37, Çankaya	3286137	3987165	14	9
+Petrol Ofisi	Müjdat Köstendil Cd. No:135, Osmangazi	2909891	4026199	14	9
+Petrol Ofisi	Bursa Yalova Yolu No:312, Orhangazi	2929709	4046857	14	9
+Petrol Ofisi	Muhtar Ahmet Sugün Cd. No:41, Çınarcık	2912861	4064669	14	9
+Petrol Ofisi	Necmettin Erbakan Cd No: 1, Pendik	2929133	4085613	14	9
+Petrol Ofisi	Çavuşoğlu Mah, Sanayi Cd. No:9, Kartal	2920695	4088954	14	9
+Petrol Ofisi	Mimar Sinan Cd. No:21, Pendik	2926315	4089087	14	9
+Petrol Ofisi	Rıfkı Tongsir Cd. No:109, Maltepe	2912352	4094780	14	9
+Petrol Ofisi	Mithatpaşa Cd. No:88/1, Ümraniye	2910977	4102284	14	9
+Petrol Ofisi	Kireçfırını Sokağı No:25, Ümraniye	2908463	4101849	14	9
+Petrol Ofisi	Şerifali Mahallesi Tavukçuyolu Caddesi No:182, Ümraniye	2914653	4100570	14	9
+Petrol Ofisi	Alemdağ Cd. No:938, Ümraniye	2917773	4101657	14	9
+Petrol Ofisi	Orhan Gazi Cd. No:71, Maltepe	2915112	4092407	14	9
+Petrol Ofisi	Ömerli Mah. Kuzey Marmara Otoyolu, İstanbul	2929015	4110133	14	9
+Petrol Ofisi	Ayaş Ankara Yolu Blv. No:410, Sincan	3256093	3998479	14	9
+Petrol Ofisi	D130 No:1, Başiskele	2989892	4070861	14	4
+Petrol Ofisi	Bağdat Cd. No:396, Yenimahalle	3274879	3996482	14	9
+Petrol Ofisi	Fatih Cd. No:20/1, Keçiören	3286502	3996994	14	9
+Petrol Ofisi	Yozgat Blv. No:58, Keçiören	3282498	4000731	14	9
+Petrol Ofisi	Şile Cd. No:115-A	2985337	4112912	14	9
+Petrol Ofisi	Çevre Yolu Cad No:61/2, Söğütlü	3047253	4089501	14	9
+Petrol Ofisi	Adnan Menderes Cd. No:106, Adapazarı	3039676	4076634	14	9
+Petrol Ofisi	Zonguldak Cd. No:38, Karabük	3261032	4119382	14	9
+Petrol Ofisi	Vali Zekai Gümüşdiş Blv. No:18, Tokat	3653774	4033416	14	9
+Petrol Ofisi	Fatih Sultan Mehmet Cad No:22/A, Dulkadiroğlu	3698815	3752947	14	9
+Petrol Ofisi	Cumhuriyet Cd. No:76, Daday	3347696	4147915	14	9
+Petrol Ofisi	2351. Sk, Haliliye	3879458	3716804	14	4
+Petrol Ofisi	Kastamonu Cad No:2, Taşköprü	3420765	4151580	14	9
+Petrol Ofisi	Pazar Cd. No:65, Rize	4051751	4102008	14	9
+Petrol Ofisi	Menderes Blv. No:141/A, Rize	4057112	4104040	14	9
+Petrol Ofisi	Mem U Zin Blv No:277, Cizre	4218517	3732453	14	9
+Alper Petrol	Yalı Mah Ildır Yolu Üzeri Çeşme İzmir	2642251	3832925	14	9
+Petit Café	Çınar Çarşı Caddesi, Cumhuriyet Mahalleni No 42, Bozcaada	2607027	3983504	2	9
+Petek Pastanesi	Mahallesi, Şehir Cd. No:5, Meram	3246120	3786567	33	9
+Petek Pastanesi	Mareşal Fevzi Çakmak Cd. No:16, İskenderun	3616946	3659139	33	9
+Petkim İlkokulu	Site 2. Sk. No:66, Aliağa	2694492	3877837	10	9
+Petrov Coffee	Zafer Sk. No:19, Nilüfer	2897731	4022309	2	9
+Inci Petshop	Muratlı Cd. 51/A, Süleymanpaşa	2751189	4098039	33	9
+Petra Roasting Co.	Hoşsohbet Sokaği Selenium Residence Mağaza 1, Beşiktaş	2900940	4106218	2	9
+ÇAliŞKanlar Petrol	Çalışkanlar petrol tic ve san ltd şti, Bucak	3049643	3732839	14	9
+Oluç Petrol	Ankara Blv. Yanyolu No:88, Merkezefendi	2910242	3779242	14	9
+Erdemler Petrol	Vatan Cad No:69, Banaz	2974184	3873139	14	9
+Pet Clinic	Azerbaycan Cd. No:139, Çankaya	3282973	3992017	33	9
+Petkim Ortaokulu	Mimar Sinan Mah. M. Akif Ersoy Cad, Dalbastı Sk. No :4, Körfez	2974594	4077108	10	9
+Erenkoy Petshop	Erenköy Tuhafiye, Hatboyu Sokak 16, Kadıköy	2907714	4097128	33	9
+Petzz Kuaför	Bağdat Cad. Dostlar Apt No:313/A, Maltepe	2912600	4093410	33	9
+Paris Petshop	Şehit eyüp öksüz caddesi no:28/D, Altındağ	3297019	3997085	33	9
+Sardunya Petrol	M. Alipaşa Mahallesi, Bağdat Cd, İzmit	2994941	4076736	14	9
+ZOO Pet Shop	7513/3 Sk 3/A, Bornova	2722879	3843999	33	4
+ZOO Pet Shop	184. Sk. No:48/A, Bornova	2720836	3846179	33	4
+Cafe Le Petit	Gazinolar Cd. 9/4 C, Ayvalık	2669120	3931922	2	9
+Cunda Petrol Po	Atatürk Bulvarı 438, Ayvalık	2671470	3933172	14	9
+Peter's Pane Schnitzelhaus	Altınova Sinan Mahallesi Çağdaş Sokak No:5 Agora Antalya Avm Meydan, Kepez	3077090	3691396	1	9
+Petra Veteriner Kliniği	İnönü Cd. No:480-A, Konak	2708845	3839396	33	9
+Petiko Shop & Cafe	221. Sokak No:7, Bodrum	2729456	3710288	33	9
+Petek Çöp Şiş	Kuşadası Yol Kavşağı, Atatürk Cd, Selçuk	2736831	3794822	1	9
+Erkanlar Petrol Ofisi	Akpınar Yolu, Gölmarmara	2792073	3871474	14	9
+Opet Petrol CEMC	Sanayi Cd. No: 299, Nilüfer	2897790	4023466	14	9
+Petklinik Veteriner Kliniği	Aşıkveysel mah Hadımköy-Bahçeşehir Yolu Cad Parkcity, D BLOK no: 16, Esenyurt	2866835	4106463	33	9
+Petiada Veteriner Kliniği	Avrupa Cd. No:108, Beylikdüzü	2862528	4100891	33	9
+Le Petit Moulin	Yakut Sk. No:11/b, Bakırköy	2887197	4097889	2	9
+Petto Veterinary Clinic	Ali Nazime Sk. No:18, Kadıköy	2903883	4100861	33	9
+Loft Pet House	İsmailpaşa Sk. No:32, Kadıköy	2903972	4100977	33	9
+Petsmart Veterinary Clinic	Karanfil Sokağı 17/A, Beşiktaş	2900739	4105296	33	9
+Sevinç Petrol (TECO)	Antalya Denizli Yolu	2938352	3740298	14	9
+Nevşehir Göreme Petrol	Avanos yolu üzeri 2.km, Nevşehir	3478326	3867785	14	9
+Petra Inn Cappadocia	Gedik Sk. : 53, Nevşehir	3480659	3862896	4	9
+Evcilal Pet Shop	Turgut Özal Blv. İnci Evler Sitesi D:82 G A 1 Blok Zemin Kat, Çukurova	3530458	3704650	33	9
+PetPalace Veteriner Kliniği	Halef Hoca Caddesi 29, Talas	3555915	3869930	33	9
+Petcode Hayvan Hastanesi	Reşit Galip Caddesi 111, Çankaya	3287006	3988998	33	9
+Opet - Okurlar Petrol	Atatürk Cd. No:18, Sancaktepe	2920175	4100793	14	9
+San Petrol - Petrol Ofisi	Nurettin Cankurtaran Cd. No:3F, Akyurt	3308434	4013280	14	9
+Arslan Simsek Petrol	Gazi Mustafa Kemal Blv. no:165, İzmit	2996685	4076788	14	9
+Hizmetgaz-köroğlu Petrol	Samsun karayolu 9 km kayadüzü mevkii, Gökçebağ	3558097	4087632	14	9
+Petrino Gokceada Hotel and Kitchen	Kadri Üçok Cd. No 43, Gökçeada	2590413	4019249	4	9
+İlktan Petrol Dinlenme Tesisi	Kayapa Köyü Kayapa Küme Evleri No:85/1 Merkez/EDİRNE	2668673	4178786	14	9
+Petunya Konak Boutique Hotel	Orta Pınar Cd. No:3, Marmaris	2821860	3679330	4	9
+PetVet Veteriner Sağlık Merkezi	Fener Zümrütova Mah. Aygaz Bayi, 1946. Sokak 24/C, Muratpaşa	3075191	3685711	33	9
+Opet Sedat İlgi Petrol	ayrancılar caddesi, Torbalı	2728071	3823837		9
+Söke Pet Veteriner Kliniği	Abdi İpekçi Cd. No:24/A, Söke	2741035	3775745	33	9
+Bozarmut Vakıflar Opet Petrol	Yatağan	2817923	3729894	14	4
+OKCU Petrol Shell Alaşehir	Alaşehir Denizli karayolu araç muayene istasyonu yanı ALAŞEHİR/MANİSA	2853259	3836044	14	9
+Abla'nın Yeri - Öz Petrol	İzmir istanbul yolu gelenbe mevkii, Kırkağaç	2785106	3918371	1	9
+Pati Pet Veteriner Kliniği	Atatürk Mh. Turgut Reis Cd. Ada Apt. No:48/A Karesi	2789407	3965351	33	9
+Hachiko Tekirdağ Pet Kuaför	Güneş Sk. No:15, Süleymanpaşa	2751128	4097663	33	9
+Pet Dünyası Veteriner Kliniği	Cumhuriyet Caddesi 46, Avcılar	2871737	4097499	33	9
+Boza Akvaryum ( Boza Petshop )	Mehmet Alibey Sk. No:3 D:5B, Küçükçekmece	2879896	4100973	33	9
+Vethous Pet Health Center	Acıbadem Cd. No:94 D:96, Kadıköy	2903884	4099945	33	9
+Bağlıca Pethekim Veteriner Kliniği	1231. Sk. no: 3/C, Etimesgut	3264808	3989675	33	4
+Pet Stop Veteriner Kliniği	Konrad Adenauer Caddesi 23, Çankaya	3286352	3986699	33	9
+Lucky Pet Veterinary Clinic	Akdeniz apt, Atatürk Cd. 68/A, Kadıköy	2908857	4098098	33	9
+Michelin - Süreyyapaşa Petrol Euromaster	Zümrütevler M. Akkayalar Sk, İstanbul	2916268	4095047	28	9
+Petrol Ofisi Oto Yıkama	1408. Cadde No:24, Etimesgut	3264702	3996521		9
+Green Pet Veteriner Kliniği	Hürriyet Cd. No:227/A, Derince	2982483	4075589	33	9
+Petek Kuzine Fener Caddesi	İsmet İnönü Cd. no:151/A, İskenderun	3615797	3659204	33	9
+kobyalar group petrol ofisi	Çarşıbaşı	3938965	4109019	14	4
+Petite Boutique Apart Hotel Cesme	2026. Sk. No:3, Çeşme	2630661	3832495	4	4
+Ege Bahçesi Pet Bahçe Market	Yıldırım Kemal Cd. No:16, Narlıdere	2699623	3840091	20	9
+Milas Doga Petshop Av Bayii	Milas	2778014	3730291	33	4
+Rio's World Pet Kuaför ve Market	Akat Mah. Uğur Mumcu Cad. Mustafa Kemal Kültür Merkezi No: 8 K: Giriş, Beşiktaş	2902750	4109218	33	9
+Loulou Pete and Pete Barber Shop	Kotil Sitesi, Yenişehir Mahallesi Barajyolu Caddesi, Çağlayan Sk., Ataşehir	2914260	4099506	33	9
+Opet Seferoglu Petrol Ada Kafe Restorant	Aşağı Aziziye, Karasu	3072604	4109213	2	9
+ADB Yol Yapı A.Ş. Petrol Ofisi Tatvan	Şehit Cemal Ateş Caddesi 2/1, Tatvan	4228133	3850244	14	9
+Koc Av - Pet Shop, Aricilik, Kamp ve Avcilik Marketi	Cami Cd. No:47/B, Bozüyük	3004256	3990659	33	9
+Petlıne	Kamil Tunca Cd No:94, Bornova	2720981	3842767	14	9
+Petkampüs	Nilüfer	2885785	4020359	4	4
+petstylistcizi	Cumhuriyet mh, Tunç Sk. no:3 A, Nilüfer	2897116	4022377	33	9
+Petmix	30. Sk. No:2/B, Zeytinburnu	2889523	4098664	33	4
+Petcanlar	Zübeyde Hanım Cd. No:6, Üsküdar	2907673	4105080	33	9
+Petdurak	Bayar Caddesi 45A, Kadıköy	2908954	4097619	33	9
+Petrol Ofisi	Fahrettin Paşa Mahallesi 2234 Sokak No:8/A, Çeşme	2633390	3831830	14	9
+Petrol Ofisi	İnönü Cd. No:28, Bayramiç	2661181	3981187	14	9
+Petrol Ofisi	Atatürk Blv. No:249, Ayvalık	2669838	3932983	14	9
+Petrol Ofisi	Boğazkent Mahallesi Atatürk Caddesi No:59, Merkez	2640206	4010614	14	9
+Petrol Ofisi	Gazi Mahallesi Ali Saim Kayaalp Bulvari No:30, Ezine	2633771	3979684	14	9
+Petrol Ofisi	Merkez Mahallesi Cengiz Topel Caddesi No:15, Lalapaşa	2674253	4183847	14	9
+Petrol Ofisi	Kemal Mahallesi Edirne Kapıkule Yolu No:58/2-1, Merkez	2637542	4171172	14	9
+Petrol Ofisi	Reşadiye Mahallesi Kazım Yılmaz Bulvari No:160, Datça	2766478	3674876	14	9
+Petrol Ofisi	İnönü Blv. No:76, Fethiye	2913026	3662443	14	9
+Petrol Ofisi	Güzeloba Mahallesi Çağlayangil Bulvari No:30, Muratpaşa	3078661	3686148	14	9
+Petrol Ofisi	Karaduvar Mahallesi Cumhuriyet Bulvari No:125, Merkez	3468618	3683010	14	9
+Petrol Ofisi	Kahramandere Mahallesi Seferihisar Caddesi No:118, Güzelbahçe	2687093	3835762	14	9
+Petrol Ofisi	Bahçelievler Mahallesi Gümüşlük Caddesi No:50-C, Bodrum	2726811	3701523		9
+Petrol Ofisi	Atatürk Cad No:26/B, Bodrum	2734360	3704905	14	9
+Petrol Ofisi	Hürriyet Mahallesi 433. Sokak No:3, Buca	2714891	3840166	14	9
+Petrol Ofisi	Alpkent Mahallesi Aydın Caddesi No:128, Torbalı	2735879	3816991	14	9
+Petrol Ofisi	3141. Sk No:2, Aliağa	2706623	3888759	14	4
+Petrol Ofisi	Fatih Mahallesi İzmir Çanakkale Yolu Caddesi No:549, Bergama	2711680	3907203	14	9
+Petrol Ofisi	4174. Sk No:130, Bornova	2721186	3843065	14	4
+Petrol Ofisi	Halide Edip Adıvar Cd. No:164, Karabağlar	2713092	3839708	14	9
+Petrol Ofisi	Osmaniye Mahallesi Atatürk Caddesi No:48, Kinik	2737412	3908804	14	9
+Petrol Ofisi	İzmir Asfalt Cad No:40, Germencik	2756067	3787575	14	9
+Petrol Ofisi	Zeybek Mahallesi İzmir Bulvari No:122, Efeler	2781889	3784668	14	9
+Petrol Ofisi	Hükümet Mahallesi Esen Sokak No:1, Yenipazar	2819238	3782891	14	9
+Petrol Ofisi	İstasyon Mahallesi İzmir Salihli Yolu Caddesi No:116, Alaşehir	2850423	3837075	14	9
+Petrol Ofisi	Hüseyin Tümer Cd. No:77, Gönen	2765476	4011202	14	9
+Petrol Ofisi	Yeni İzmir Cd No:141/B, Altıeylül	2790290	3960764	14	9
+Petrol Ofisi	Bursa Karayolu Susurluk Merkez	2817026	3995433	14	9
+Petrol Ofisi	Cumhuriyet Blv No:2, Mustafakemalpaşa	2839972	4004191	14	9
+Petrol Ofisi	Yaylalı Mahallesi Mustafa Kemal Paşa Caddesi No:86, Karacasu	2861076	3773658	14	9
+Petrol Ofisi	Alaşarköy Mahallesi İstanbul Caddesi No:632, Osmangazi	2905590	4028816	14	9
+Petrol Ofisi	Değirmenaltı Mahallesi Değirmenaltı Caddesi No:2/2, Merkez	2757779	4098855	14	9
+Petrol Ofisi	Uluabat Mahallesi Balıkesir Bursa Yolu, Karacabey	2842238	4019901	14	9
+Petrol Ofisi	Bahçeşehir 1.Kısım Mahallesi Esenkent Bahçeşehir Bağlantı Yolu, Başakşehir	2869827	4106015	14	9
+Petrol Ofisi	Atakent Mahallesi Turgut Özal Bulvari No:24, Küçükçekmece	2876676	4103474	14	9
+Petrol Ofisi	Mahmutbey Cd. No:113, Bağcılar	2883333	4103460	14	9
+Petrol Ofisi	Kazımiye Mahallesi Salih Omurtak Caddesi No:56/A, Çorlu	2782330	4115439	14	9
+Petrol Ofisi	Hümayun Cd. No:1/4, Silivri	2837080	4108342	14	9
+Petrol Ofisi	Akçaburgaz Mahallesi Hadımköy Yolu Caddesi No:204, Esenyurt	2862564	4107941	14	9
+Petrol Ofisi	Hadımköy-İstanbul Cd. No:75, Arnavutköy	2862313	4113658	14	9
+Petrol Ofisi	Eski Edirne Asf. No:501/C, Sultangazi	2886336	4109478	14	9
+Petrol Ofisi	Arnavutköy Merkez Mahallesi Eski Edirne Caddesi No:1231/A	2874291	4118201	14	9
+Petrol Ofisi	Kayışdağı Cd. No:230, Kadıköy	2906861	4098152	14	9
+Petrol Ofisi	Çengelköy Mahallesi Kuleli Caddesi No:4, Üsküdar	2905204	4105194	14	9
+Petrol Ofisi	Haydar Aliyev Cd, Sarıyer	2904258	4115143	14	9
+Petrol Ofisi	Karşıyaka Mahallesi Ankara Bulvari No:190, Pamukkale	2910504	3779861	14	9
+Petrol Ofisi	Abacılar Mahallesi Turgut Özal Bulvari No:40, Yalvaç	3117776	3828824	14	9
+Petrol Ofisi	Uluönder Mahallesi Çevre Yolu No:535, Tepebaşı	3047542	3978679	14	9
+Petrol Ofisi	75. Yıl OSB Mahallesi Ankara Eskişehir Yolu Damar Sokak No:36, Odunpazarı	3060866	3974724	14	9
+Petrol Ofisi	Fevzi Çakmak Mahallesi Atatürk Bulvari No:31, Merkez	3048218	3878112	14	9
+Petrol Ofisi	Veysel Karani Cd. No:140-A, Selçuklu	3252251	3798238	14	9
+Petrol Ofisi	Erler Mahallesi Dumlupınar Bulvari No:344, Etimesgut	3270374	3990567	14	9
+Petrol Ofisi	Turgut Özal Bulvarı 249A, Çukurova	3526282	3705036	14	9
+Petrol Ofisi	Aratol Bahçeli Mahallesi Necmettin Erbakan Bulvari No:6/A, Merkez	3397110	3835427	14	9
+Petrol Ofisi	Mustafa Kemal Paşa Blv. No:91, Yüreğir	3535757	3700854	14	9
+Petrol Ofisi	Ankara Cd. No:21, Gölbaşı	3280596	3979976	14	9
+Petrol Ofisi	Naci Çakir Mahallesi Dikmen Caddesi No:271, Çankaya	3283753	3987792	14	9
+Petrol Ofisi	Ata Mahallesi Dikmen Caddesi No:376, Çankaya	3282732	3987012	14	9
+Petrol Ofisi	Taha Carım Blv No:13, Melikgazi	3539847	3873771	14	9
+Petrol Ofisi	Şeker Mahallesi Osman Kavuncu Bulvari No:386, Kocasinan	3539132	3875178	14	9
+Petrol Ofisi	Bahçelievler Mahallesi Gesi Caddesi No:116, Melikgazi	3559822	3878014	14	9
+Petrol Ofisi	Zübeyde Hanım Mahallesi Etlik Caddesi No:108, Altindağ	3285162	3995734	14	9
+Petrol Ofisi	Ovacık Mahallesi Hürriyet Caddesi No:124, Merkez	3350190	3985020	14	9
+Petrol Ofisi	Yunusemre Mahallesi Dikencik Caddesi No:1, Yıldırım	2910576	4020350	14	9
+Petrol Ofisi	Bayraktepe Mahallesi Yalova Bursa Yolu Caddesi, Merkez	2927908	4064069	14	9
+Petrol Ofisi	Adnan Menderes Blv. No:4, Yozgat	3478940	3981782	14	9
+Petrol Ofisi	Dürdane Mahallesi İstanbul Caddesi No:856, Osmangazi	2908700	4033195	14	9
+Petrol Ofisi	Ankara Yolu Cd No:520, Yıldırım	2914351	4019235	14	9
+Petrol Ofisi	Mercan Sk. No:4, Çankaya	3288179	3989404	14	9
+Petrol Ofisi	Diliskelesi Mahallesi 735. Sokak No:50, Dilovası	2952024	4077196	14	9
+Petrol Ofisi	Girne Mahallesi Başöğretmen Caddesi No:11, Maltepe	2914093	4093827	14	9
+Petrol Ofisi	Gümüşsuyu Mahallesi Kelle İbrahim Caddesi No:25/A, Beykoz	2909619	4112761	14	9
+Petrol Ofisi	Yeni Mahallesi Ali Haydar Efendi Caddesi No:52/A, Gebze	2936684	4081744	14	9
+Petrol Ofisi	Fatih Tüneli, Çayırova	2937225	4081480	14	9
+Petrol Ofisi	Akşemsettin Mahallesi Fatih Bulvari No:543, Sultanbeyli	2930177	4094293	14	9
+Petrol Ofisi	Meclis Mahallesi Ankara Caddesi No:16-18, Sancaktepe	2920740	4101256	14	9
+Petrol Ofisi	Camicedit Mahallesi İstanbul Caddesi No:12, Osmaneli	3001178	4035914	14	9
+Petrol Ofisi	Sanayi Mahallesi Fevzi Çakmak Caddesi No:112, İzmit	2995456	4074861	14	9
+Petrol Ofisi	D-100 Karayolu Cad No:95/B, Bolu	3159753	4073765	14	9
+Petrol Ofisi	Rüstempaşa Mahallesi Kemalettin Sami Paşa Caddesi Özdemir Sokak No:101, Sapanca	3027246	4068924	14	9
+Petrol Ofisi	Bağlum Blv No:82, Keçiören	3285050	4003660	14	9
+Petrol Ofisi	İbnisina Mahallesi İstiklal Caddesi No:316, Derince	2980506	4075756	14	9
+Petrol Ofisi	Yalı Mahallesi Ankara Caddesi No:13, Karasu	3069521	4110449	14	9
+Petrol Ofisi	Hacımehmet Mah. Anadolu Otoyolu Güney, Kaynaşlı	3124310	4078992	14	9
+Petrol Ofisi	Yeni Mahallesi Zonguldak Ankara Yolu No:6, Devrek	3195371	4120821	14	9
+Petrol Ofisi	Zübeyde Hanım Blv. No:5, Ereğli	3143571	4125980	14	9
+Petrol Ofisi	Atatürk Blv. No:186, Karabük	3264099	4120998	14	9
+Petrol Ofisi	57. Alay Cd. No:27, Kastamonu	3379064	4142003	14	9
+Petrol Ofisi	İsali Mahallesi Kurtuluş Caddesi No:87, Erzin	3620065	3696697	14	9
+Petrol Ofisi	Şazi Bey Mahallesi Batı Çevre Yolu No:2/A, Onikişubat	3692298	3756929	14	9
+Petrol Ofisi	Helvacalı Mahallesi Yeni Samsun Caddesi No:95/A, Çarşamba	3674714	4120819	14	9
+Petrol Ofisi	Doğancılar Mahallesi Ersoy Gülser Caddesi No 1/A, Kilimli	3188537	4150617	14	9
+Petrol Ofisi	Karakavak Mahallesi Turgut Özal Caddesi No:97/1A, Yeşilyurt	3826178	3834150	14	9
+Petrol Ofisi	Gümüş Kavak Mahallesi Cahit Dalokay Bulvari No:42, Merkez	3925716	3864502	14	9
+Petrol Ofisi	İhsaniye Mahallesi Züfer Eriş Sokak No:24, Bulancak	3822477	4093842	14	9
+Petrol Ofisi	Çamlıtepe Mahallesi Tpao Bulvari No:489, Merkez	4116860	3787953	14	9
+Petrol Ofisi	Liman Mahallesi Atatürk Caddesi No:48/A, Kurucaşile	3271598	4184497	14	9
+Petrol Ofisi	Körliman Mahallesi Amiral Şükrü Okan Caddesi No:19, Tirebolu	3883851	4100600	14	9
+Petrol Ofisi	Atatürk Blv. No: 227/A, Altınordu	3789460	4097965	14	9
+Petrol Ofisi	Yavuz Sultan Selim Blv. No:54/1, Palandöken	4126415	3988920	14	9
+Petrol Ofisi	Ofis Mahallesi İpekyol Caddesi No:40, Silopi	4247953	3723976	14	9
+Petrol Ofisi	Yeniköy Mahallesi Cumhuriyet Caddesi No:56, Şavşat	4234999	4125468	14	9
+Cesur Petshop	Sabri Turan Cd. No:19, Osmancık	3480049	4097559	33	9
+Liman Petshop	Sunset, 15. Sk. No:3 D:242, Konyaaltı	3061439	3685397	33	9
+Omama Petshop	Şirinyalı mah. 1497 sok. Oskar apt. No:36/A Muratpasa	3073336	3686661	33	9
+ŞAHİN Petrol	Bülent Ecevit Bulvarı 100, Menemen	2706279	3861599	14	9
+La Petite Patisserie	Türker Sk. No:4, Alanya	3198829	3654862	33	9
+Petek Pastanesi	Silifke	3387877	3631821	33	4
+Petek Pastanesi	Kışla Cd. No:1, Milas	2777998	3731668	33	9
+Petek Pastanesi	1. Vatan Cd. No:2, Osmangazi	2898743	4023323	33	9
+Petek Pastanesi	29, Vatan Cd, Kağıthane	2898082	4107405	33	9
+Petek Pastanesi	Vatan Caddesi 10, Selçuklu	3248384	3787339	33	9
+Petek Pastanesi	Başaran Sk. 1/D, Karapınar	3354620	3771475	33	9
+Petek Pastanesi	Vali Akı Cd. Şenkul Apt, Çınarcık	2911639	4064544	33	9
+Petek Pastanesi	Kurt İsmail Paşa 3. Sk. 8/A, Yenişehir	4022088	3791604	33	9
+Petunya Restaurant	Elvanlı Köyü Yolu, Erdemli	3437275	3670509	1	9
+Petrol İş	Aliağa	2696819	3880347		4
+Ender Petshop	97. Sk. No:9/B, Gaziemir	2712848	3832905	33	4
+Petunya Cafe	129. Sokak 12A, Konak	2710049	3840440	2	9
+Petshop center	Yüksel Yalova Cd, 15. Sk. 501 46, Kuşadası	2724709	3784169	33	9
+Kamacı Petrol	Atatürk Bulvarı 310A, Didim	2725632	3738590	14	9
+Özyıldız Petrol	Torbalı	2738543	3825436	14	4
+Petkim Ilkokulu	Site 2. Küme Evler 66, Aliağa	2695315	3877838	10	9
+Hera Petrol	Artvin Cad No: 170, Hopa	4144265	4138696	14	9
+Kanki Petshop	Yzb. Şerafettin Bey Sokak 82/A, Konak	2714641	3843782	33	9
+Petre Restaurant	1447. Sk, Konak	2714205	3843562	3	4
+Kürkçüler Petrol	Bornova	2721015	3842771	14	4
+Haçiko Petshop	617/10 Sokak No:1, Bayraklı	2718617	3846542	33	9
+Petek Döner	Anafartalar Cd. No:80, Konak	2713175	3841833	1	9
+Hekimoğlu Petshop	İnönü Cd. No:19, Milas	2778280	3731177	33	9
+Petek Şekerleme	878. Sk. no:25-A KEMERALTI, Konak	2713400	3842010	33	9
+Örge Petrol	15. Cadde 139, Akhisar	2783718	3890284	14	9
+metin petshop	Adalet Cd. no:9, Soma	2760252	3918313	33	9
+Akça PetShop	Nazım Usuloğlu Caddesi 41A, Soma	2760524	3918470	33	9
+Berke Petrol	Esen Evler 10, Simav	2897804	3909869	14	9
+Can Petshop	Yörük Hamza Sk. No:14, Uşak	2940784	3867212	33	9
+LilyCat Petshop	1026. Sk. No:1/A, Bandırma	2795790	4034147	33	4
+Petek Hotel	Cumhuriyet Cd. no:27, Menteşe	2836596	3721244	4	9
+Hotel Petek	BÜYÜK PASAJ KARŞISI, Eski Saray Cd. No:1/1, Şahinbey	3738328	3706338	4	9
+Bircan PET	Ataevler mahallesi eğitim (230) sokak bakgör residence F blok no:25, Nilüfer	2896060	4021965	33	9
+Sönmez Petshop	Albayrak Cd. No:55/57, Osmangazi	2897865	4025093	33	9
+Saygın Petshop	Tütüncü Mehmetefendi Cd. no23/d, Kadıköy	2906310	4097425	33	9
+Petit Pain	Bağdat Cad. No:350 D:F, Kadıköy	2907347	4096412	33	9
+Atakan Petshop	Çiğdem Cd. No: 46/A, Avcılar	2872039	4098234	33	9
+Vets & Pets	330. Sk. No:11, Küçükçekmece	2879649	4105289	33	4
+Papyon Petshop	Nazif Balkan Cd. No:11, Lüleburgaz	2735343	4139330	33	9
+Hür Petshop	Reşadiye Mahallesi Atatürk Bulvarı, Kahraman Sk. 8/B, Çorlu	2779981	4115591	33	9
+Petek Koleji	Şamlar Mah, Kayaşehir, 30 Ağustos Cd. no:13/A, Başakşehir	2875192	4112551	10	9
+Gökkuşağı Petshop	Mehtap Sk, Çerkezköy	2800050	4128497	33	9
+Cansever Petshop	Fabrikalar Geçidi Sok. 4B, Bakırköy	2888239	4099303	33	9
+Yılmaz Petrol	Adnan Menderes Bulvarı 23, Yozgat	3478638	3981744	14	9
+Petek Büfe	Büyük Hendek Caddesi 7A, Beyoğlu	2897392	4102591	1	9
+Petros Hotel	Büyük Bayram Sk. No:22, Beyoğlu	2897842	4103531	4	9
+Orsay Petrol	Piyalepaşa Bulvarı 65, Şişli	2896781	4104641	14	9
+Şans Petshop	Perpa Ticaret Merkezi A Blok K:8 No:1013 Okmeydanı, Şişli	2897070	4106009	33	9
+Petunya Pastanesi	Halide Edip Adıvar caddesi no:67/B, ilköğretim okulunun karşısı, Şişli	2897544	4106139	33	9
+Mantar Petshop	Eyüpsultan	2893674	4108136	33	4
+Petifür Teşvikiye	Hüsrev Gerede Cd. No:96/A, Şişli	2899504	4104837	33	9
+Candy Petmarket	Gayrettepe Mah. Yıldız Posta Cad. Süleymanbey Sok. Gülkar apt., Şişli	2900590	4106354	33	9
+Ata Petshop	Süleyman Demirel Blv. no:18 D:E, Bucak	3058635	3745648	33	9
+La Petite Ecole	Gülveren Sk. No:8, Sarıyer	2905207	4113370	10	9
+Paşa Petshop	Taşcami Uzunharmanlar Cd No:137 D:A, Meram	3249271	3785897	33	9
+Hizmet Petrol	Akçeşme Sokak 1, Karatay	3250820	3786672	14	9
+Petek Lokantası	Sanayi 3308 No:5, Isparta	3056520	3778727	1	9
+Tarhan Petrol	ESKİ KAYMAKAMLIK KARŞISI, Beş Temmuz Cd. no:16, İskenderun	3617290	3658981	14	9
+Akad Petrol	ЕНИДЖЕ МАХАЛЛЛЕСИ МАРЕШАЛ ФЕВЗИ ЧАКМАК БУЛЬВАРЫ, № 53, АФЬЁНКАРАХИСАР	3057480	3876379	14	9
+Petek Kebap	Yıldırım Cd, Çifteler	3103935	3937535	1	9
+KarİNa Petshop	3297. Sk, Çankaya	3264556	3985741	33	4
+DEDELER petrol	Sarayönü Yolu, Altınekin	3271874	3832888	14	9
+Dere Petrol	Konya Ankara Yol 72 Km	3281871	3843133	14	9
+Talaşlılar Petrol	Aksaray Yol	3330823	3818050	14	9
+Dinler Petrol	Esentepe Mahallesi Ürgüp Caddesi 72, Merkez	3474434	3863109		9
+Konuşan Petshop	Ordu Caddesi 32, Seyhan	3533085	3699560	33	9
+Petnak Lokanta	YEŞİLHİSAR, Kayseri	3510534	3828356	1	9
+Melis Petshop	Defne Sokak 15A, Talas	3554549	3869798	33	9
+Kumova PET	İnönü Cad. No:137, Osmangazi	2907900	4020383	33	9
+Tekir Petshop	Küçükbakkalköy Yolu Cd. 64/A, Ataşehir	2911313	4097634	33	9
+Orijin Pet	2036. Cadde No: 3, Kahramankazan	3262018	4008778	33	9
+Kakaclar Petrol	Akşemseddin Cd. No :6, Çorum	3494573	4054475	14	9
+Kayabaş Petrol	Kilis	3711127	3670437	14	4
+KADAS PETROL	Aslanlı Mahallesi Gaziantep Bulvarı No:99 3.km. 4/7, Nurdağı	3677180	3716393	14	9
+Surtaş Petrol A.Ş.	Sivas	3700079	3973254	14	4
+Hamarat Petrol		3719964	4107337	14	4
+Mavi Petshop	Topçu Konağı Cd. no:8, Bartın	3234211	4163261	33	9
+Firat Petrol	Kp Yolu Cd No:37, Nizip	3796555	3702908	14	9
+Öksüz Petrol	Eriklimanı mah, Derepazarı	4043920	4102829	14	9
+Adabağ Petrol	Cumhuriyet Caddesi 1, Tatvan	4228136	3850231	14	9
+Alaçatı King Petshop	Atatürk Bulvarı 33A, Çeşme	2637668	3828861	33	9
+Petite Veteriner Klinigi	Tenis kortları karşısı, Faruk Saylam Cd. No:3/1, Ayvalık	2666639	3929972	33	9
+Mon Petit Hotel	Gürsel Sk. no:36, Bozcaada	2606887	3983621	4	9
+Toy Pet Market	Atalar Cd. NO:24 D:E, Uzunköprü	2668638	4126721	33	9
+Petunya BEACH CLUB	çiftlik mah.142/1 13-AKOCAÇALIŞ/FETHİYE	2909739	3667604	31	9
+Kepezler Petrol Aytemiz	Çobanisa Sokak No:5/1, Antalya	3002729	3685830	14	9
+Petopya Veteriner Kliniği	17. Sokak No: 2/D, Serik	3105353	3686399	33	9
+Canatan Petshop Akvaryum	Canatan petshop akvaryum, Teoman Paşa Cd. Aktaş apt No:29/A, Muratpaşa	3069274	3688875	33	9
+Doğan Pet Shop	Petrol Ofisi, Altındağ Mah. Güllük Caddesi, karşısı No:89/A-B, Muratpaşa	3069347	3689292	33	9
+Mira Pet Shop	Avni Tolunay Cd. 64/B, Muratpaşa	3073120	3687284	33	9
+Lara Pet Center	Barınaklar Blv. 1A, Muratpaşa	3076433	3685154	33	9
+Luxy Pet Hotel	Yaşar Sobutay Bulv, Lara Cd. No:32, Muratpaşa	3085822	3685837	33	9
+Total Ozyigit Petrol	Ekmel Mah. D-400, Karayolu Üzeri, Gazipaşa	3233796	3625137	14	9
+Petical Hayvan Hastanesi	Güvenevler 2. Çevre yolu, H. Okan Merzeci Bulvarı No:532, Yenişehir	3458344	3678693	33	9
+Özışıklar Petrol Ofisi	Eski Side Yol Kavşağı Çakalderesi Mevki Petrol Ofisi Manavgat Antalya	3141575	3679239	14	9
+Petopia Veteriner Klinigi	Orhan Dengiz Blv. No:47 D:a, Uşak	2940599	3866281	33	9
+Like Petshop Menderes	Kavaklı Sk. No:15/17-B, Menderes	2713697	3825262	33	9
+PetKöşk Veteriner Kliniği	Polat Cd. 121/2, Karabağlar	2710315	3839610	33	9
+Petlife Veteriner Kliniği	Buharaevler Caddesi 4, Çorum	3490007	4053088	33	9
+Petlife Veteriner Klinigi	Gülaçtı Sk. 39/A, İlkadım	3632981	4126819	33	9
+Petrium Veteriner Kliniği	Gazi Mustafa Kemal Blv. No:143/F, Bodrum	2725739	3699044	33	9
+Petunya Beach Resort	Yalı Cd. No:72, Bodrum	2733826	3701838	4	9
+Pethane Veteriner Polikliniği	Tekzen Karşısı, Atatürk Blv. No:89, Bodrum	2739310	3704805	33	9
+Taç Petshop XL	Atatürk Blv. No:96, Bodrum	2739115	3704921	33	9
+Le Petitt Cafe	Kemal Arıkan Sk. No:9G, Kuşadası	2725969	3786150	2	9
+Amazon Petite Palace	1054. Sk. No:33, Selçuk	2736706	3795090	4	4
+Petishh Pet Kuaför	Yalı 6402. Sokak :15 D:A, Karşıyaka	2709189	3846729	33	9
+İzmir Petshop ve Yem	Şht. Hakan Uysal Cd. No 17-1, Bayraklı	2716884	3846650	33	9
+Chakie Pet Market	Ziya Gökalp Cd. No:6, Bornova	2720881	3847190	33	9
+Saygıogulları Petrol Tekirdag	İpsala Yol	2737602	4096681		9
+Söke Petek Evler	Eren Yıldırım Sokak 18, Söke	2741547	3775326	4	9
+Can Akvaryum Petshop	İzmir Cd. No:60/b, Şehzadeler	2742447	3860985	33	9
+Opet altay petrol	42. Sokak 2A, Kırkağaç	2771187	3908387	33	9
+Duygu Pet Shop	Namık Kemal Cd. No:15/a, Nazilli	2832850	3791668	33	9
+Cakir Akvaryum and Petshop	cakir petshop, Kenan Evrenpasa caddesi no=123, Alaşehir	2851927	3834812	33	9
+Körbeyoğlu Petrol BP	Adnan Menderes Blv, Buldan	2883439	3804382	14	9
+Zen Hotel Pet	Halkalı Cd. No:26, Bakırköy	2882286	4096246	33	9
+Bestefe Pet Shop	Stad Cd. No:56/A, Osmangazi	2900904	4020732	33	9
+Pet Queen PetShop	5. Çeyiz Sk. İpek Apartmanı No : 7/A, Osmangazi	2902011	4020691	33	9
+Betta Marketim Petshop	Kıbrıs Şehitleri Cd. No:89, Osmangazi	2906452	4019501	33	9
+Puppy Pet Evi	1. Yemeni Sk. No:11, Osmangazi	2904424	4025626	33	9
+CC Pet Akvarum	Fatih Sultan Mehmet Cd. 17 A, Beylikdüzü	2867195	4098513	33	9
+PetBurada PetShop Beylikdüzü	3. Cd. Birlik sanayi sitesi No:21, Beylikdüzü	2865948	4100364	33	9
+Pati Pet Market	Çamlı Cd. 7/A, Büyükçekmece	2843197	4104663	33	9
+Cikletist Akvaryum Petshop	Yıldırım Beyazıt Cd. No:36, Avcılar	2870220	4100418	33	9
+Petkatalog.com Esenyurt Petshop	Örnek Mahallesi Fikri Sönmez Caddesi No: 2/1-B, Esenyurt	2867409	4104565	33	9
+Pethome Veteriner Polikliniği	1. Değer Sokak 2, Küçükçekmece	2878570	4098629	33	9
+Tropikal Akvaryum petshop	Tropikal Petshop Gazi Osman Paşa Güveniş Caddesi, çınar sitesi No:19/F, Çerkezköy	2799673	4128520	33	9
+Sempatik Pet Shop	Başarı Sokak 23/a, Bakırköy	2887372	4099255	33	9
+VET to PET	İncirli Cd. No:104, Bakırköy	2887018	4099551	33	9
+Petmani Veterinary Clinic	Eğitim Vadisi Blv. No 21, Beylikdüzü	2864744	4098885	33	9
+Yeldegirmeni Pet Shop	Recaizade Sk. No:70/B, Kadıköy	2903007	4099416	33	9
+Gözde Petshop Akvaryum	Rasimpaşa Mahallesi ./Elmaliçesme Sokak, Elmalıçeşme Sok. 4/A, Kadıköy	2903127	4099346	33	9
+Pets Kuafor Sedat	Zühtüpaşa Mah. Rüştiye Sok, Kızıltoprak No:3, Kadıköy	2903988	4098328	33	9
+Veterinerim Pet Clinic	Selamiali mahallesi Cumhuriyet Caddesi 54/A Fıstıkağacı, Üsküdar	2903241	4102725	33	9
+Erka Pet Shop	Nuhkuyusu Cd 251/B, Üsküdar	2903547	4102187	33	9
+Petna Sports Academy	Ferit Meriçten Spor Salonu, İstanbul Caddesi 46, Eyüpsultan	2888156	4118394	24	9

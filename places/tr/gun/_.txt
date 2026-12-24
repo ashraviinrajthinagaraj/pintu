@@ -1,0 +1,401 @@
+#3_53_81 3_53_80 3_52_76 3_57_82 3_75_81 3_58_75 3_57_81 3_57_80 3_53_77 3_54_75 3_54_74 3_53_76 3_54_76 3_52_79 3_52_80 3_54_73 3_71_83 3_66_80 3_60_81 3_75_82 3_72_82 3_62_73 3_58_81 3_81_82 3_56_75 3_72_72 3_84_82 3_86_81 3_51_80 3_53_79 3_60_72 3_56_77 3_64_82 3_64_75 3_64_72 3_69_73 3_55_76 3_58_77 3_71_81 3_58_80 3_55_82 3_55_81 3_53_83 3_54_83 3_65_79 3_56_82 3_56_74 3_69_82 3_67_82 3_63_74 3_53_78 3_70_73 3_58_82 3_51_79 3_55_80 3_52_78 3_52_81 3_62_82 3_54_77 3_53_82 3_52_82 3_52_83 3_61_73 3_56_73 3_68_72 3_55_73 3_86_77 3_57_73 3_70_74 3_56_80 3_59_81 3_67_75 3_73_75 3_74_74 3_84_78 3_80_82 3_65_82 3_59_72 3_59_73 3_55_75 3_80_81 3_58_72 3_73_80 3_74_82 3_58_73 3_61_74 3_76_81 3_69_77 3_61_75 3_68_73 3_58_74 3_72_74 3_70_81 3_70_84 3_72_73 3_65_75 3_65_81 3_77_74 3_71_77 3_56_78 3_67_76 3_60_79 3_62_81 3_64_79 3_76_76 3_65_80 3_82_82 3_57_76 3_63_73 3_63_79 3_65_72 3_68_75 3_61_80 3_66_72 3_64_73 3_65_73 3_67_72 3_78_76 3_86_82 3_66_73 3_67_73 3_71_74 3_62_77 3_55_74 3_54_81 3_54_82 3_59_78 3_59_80 3_79_74 3_67_81 3_64_76 3_73_82 3_69_75 3_83_78 3_59_76 3_60_78 3_77_75 3_71_73 3_71_72 3_56_76 3_83_75 3_54_79 3_54_80 3_54_78 3_55_79 3_62_80 3_81_74 3_80_74 3_59_82 3_59_74 3_55_77 3_55_78 3_55_83 3_80_80 3_61_79 3_72_80 3_62_76 3_57_77 3_57_75 3_58_76 3_61_82 3_82_79 3_56_79 3_57_79 3_73_73 3_57_78 3_70_83 3_57_74 3_78_79 3_80_75 3_77_82 3_88_79 3_79_82 3_78_77 3_79_81 3_64_83 3_61_78 3_84_74 3_68_76 3_88_75 3_61_77 3_74_79 3_66_79 3_60_75 3_60_74 3_63_75 3_78_75 3_60_76 3_65_74 3_62_75 3_69_76 3_79_78 3_60_77 3_58_78 3_59_77 3_59_79 3_58_79 3_61_76 3_63_76 3_63_78 3_65_76 3_66_74 3_68_74 3_66_75 3_65_77 3_66_77 3_66_76 3_62_79 3_70_76 3_69_79 3_70_77 3_68_77 3_67_77 3_68_78 3_67_78 3_68_79 3_70_78 3_69_78 3_71_79 3_71_78 3_77_76 3_67_79 3_85_78 3_60_80 3_63_81 3_64_80 3_63_80 3_61_81 3_68_80 3_69_80 3_69_81 3_60_82 3_68_82 3_64_81 3_63_82 3_66_81 3_66_82 3_70_82 3_73_72 3_74_73 3_71_80 3_72_81 3_72_77 3_73_76 3_72_76 3_83_82 3_73_78 3_73_79 3_73_81 3_74_76 3_74_78 3_74_81 3_65_83 3_63_83 3_75_74 3_75_73 3_76_74 3_76_73 3_75_75 3_74_77 3_76_78 3_76_75 3_77_77 3_77_73 3_78_73 3_79_79 3_81_75 3_82_75 3_74_80 3_75_80 3_68_83 3_66_83 3_67_83 3_69_83 3_71_82 3_81_76 3_80_78 3_80_77 3_81_77 3_82_78 3_82_77 3_77_80 3_77_81 3_78_80 3_78_81 3_79_80 3_78_82 3_81_81 3_76_80 3_82_74 3_83_74 3_83_77 3_84_76 3_84_75 3_83_79 3_84_80 3_85_80 3_86_78 3_86_79 3_86_80 3_87_74 3_86_74 3_86_76 3_82_80 3_82_81 3_85_81 3_85_82
+Gunaydin	Pınar Mah. İstinye Bayırı Caddesi P 016, Sarıyer	2903467	4111110	1	9
+Güneş Pastanesi	Abdi İpekçi Caddesi 93, Bornova	2720268	3843253	33	9
+Güneş Optik	Uyanık Sk. 9/A, Çanakkale	2640624	4014713	33	9
+Güntepe Restaurant	Ali Saim Kayaalp Blv. No:137, Ezine	2635106	3977121	1	9
+Gunduz Hotel	642. Sk. No:22, Konyaaltı	3064967	3687483	4	4
+Guney Restaurant	Şahkapısı Sk. No:2 D:B, Beyoğlu	2897462	4102606	1	9
+Günay Restaurant	Büyükdere Cd. Beytem Plaza D:20/A, Şişli	2899083	4106296		9
+Gunaydin Hotel	Kültür Cd, Alanya	3199574	3654263	4	9
+Köşebaşı Gündoğan	sahil şeridi küme evleri no:36 A ve 36/A-1, Bodrum	2734291	3713095	1	9
+Güngör Boya	1202/2. Sk. No:66, Konak	2716929	3842662	33	4
+Güner Hotel	General, Gn. Şükrü Nailli Cd. No:10, Yıldırım	2907090	4017960	4	9
+Güneşlipark AVM	Fevzi Çakmak Cd No:2, Bağcılar	2882503	4103185	19	9
+Güngör Pastaneleri	Başakşehir Vadi, Yeşilvadi Cd. No:8 A / 50	2880337	4110993	33	9
+Güngören Belediyesi	Günpark, Marmara Caddesi 38, Güngören	2887426	4101072		9
+Gunay Konyali	Koşuyolu Cd. No:86, Kadıköy	2903685	4100935	1	9
+Güney Marina	Adnan Menderes Bulvarı, 82072. Sk. No:12, Çukurova	3529922	3706459	1	9
+Guniz Dental	Güniz Sk. No:29 D:11, Çankaya	3286233	3990259	6	9
+Güngör Company	Abdülhalik Renda Caddesi 32, Pendik	2922963	4088092	33	9
+Günebakan Anaokulu	316. Cadde 3/1, Çankaya	3288433	3988489	10	9
+Güneri Otomotiv	Yavuz Sk. No:12, Pendik	2926031	4088123	27	9
+Günbatımı Balık	Küçük Liman Cd. No:5, 74300, Amasra	3238549	4174890	1	9
+Gundonumu Turizm	Güven Apartmanı, Ticaret Mektep Sk. No:7 Kat:1, Ortahisar	3972787	4100539		9
+Günay Restaurant Çeşme	5232 Son No:1, Çeşme	2638350	3831224		9
+Güneş Apart Otel	Deniz Cd. No:19, Marmaris	2822711	3680405	4	9
+Güney Camp&Outdoor	Perge Bulvarı 74B, Muratpaşa	3073273	3687532	33	9
+Güney Gelişim Koleji	Gökçebelen Mahallesi, Yenişehir	3454690	3679932	11	9
+Günaydın Kebap Restaurant	Kazım Özalp Sk. 58/1, Kadıköy	2907275	4095943	1	9
+Güneş Veteriner Kliniği	Mithatpaşa Cd. No:249/B, Balçova	2704049	3839407	33	9
+Günaydın Kebap & Steakhouse	Münir Nurettin Selçuk Cd. 40/1, Kadıköy	2904096	4097754	1	9
+Güno Ocakbaşı Steakhouse	Gündoğan Mahallesi, Sahil Şeridi, Küme Evleri, No: 24/1, Bodrum	2734613	3713045	1	9
+Günce Sanat Tiyatrosu	Güven Mahallesi Menderes Cad. No:290 K:4 D:3 Şirinyer, Buca	2714893	3839353		9
+Güney Kebap Salonu	1700. Sokak 10A, Şehzadeler	2742798	3861591	1	9
+Sünnet Sarayı - Güneşli	1476. Sokak 21, Bağcılar	2881495	4103646	33	9
+Nizipli Ocakbaşı Güngören	Aydınlar Sk. No:5/C, Güngören	2887165	4102514	1	9
+Güngören Park AVM	Org. Eşref Bitlis Cd, Esenler	2888375	4103179	19	9
+Gunbilir Fish Restaurant	18 Eski Kulluk Sok Hacı, Fatih	2893232	4100004	1	9
+Güneşin Sofrası Meyhane	Nihal Sk. no:4, Kadıköy	2903010	4098960	1	9
+Güneş Hotel Merter	Günay Sk. No:1, Güngören	2889360	4100768	4	9
+Pastannecim Turan Güneş	Turan Güneş Blv. No:36 D:19, Çankaya	3286205	3987358	33	9
+Renault Günerler Ümraniye	Balkan Cd. No: 3, Ümraniye	2912180	4102143	33	9
+Gunce Kitabevi Cafe	Paşaköy Mahallesi D-100 Karayolu Üzeri 14 Burda AVM No:8, D:1, Bolu	3156312	4073172	33	9
+Güneşevler Merkez Camii	135. Sk. Güneşevler Cami, No:25, Altındağ	3288535	3997374	8	9
+Ağva Günışığı Otel	Yeke sokak No:5, Şile	2984930	4113594	4	9
+Kocaeli Güneş Okulları	Sevde Sk No:16 A D:B, İzmit	2998111	4079263	10	9
+Gece Gündüz Bistro	Atatürk Blv. No:23, Şahinbey	3737753	3706314	1	9
+Elazig Gunay Hotel	Çarşı Mahallesi Hürriyet Caddesi, Nalbant Sk. No: 17, Elazığ	3922570	3867437	4	9
+Günbatimi cafe Giresum	Hasan Ali Yücel Cd. no:60, Giresun	3838918	4092258	2	9
+Günbal Arıcılık ve Balcılık	Kazım Dirik Caddesi 80, Bitlis	4210781	3840086	33	9
+Özel Güneş Koleji	Adnan Menderes Mahallesi 89.Sokak No:57, Güneş Koleji, Palandöken	4124512	3988588	10	9
+Tablacı Güney-Doğu Mutfağı	Demir Lavida, Alkent 2000 Mah. Hadımköy Yolu, Doğa Evler No:149 D:1A, Büyükçekmece	2862247	4107359	1	9
+Günaydın Kebap and Steakhouse Mersin	Eğriçam Mah, Adnan Menderes Blv Marina Mersin No:128, Yenişehir	3456813	3676984	1	9
+Gün ışığı kahvaltı evi	Kahramanlar Cd, Söke	2730486	3766149	1	9
+Gunaltay Pazaryeri Sok Magazasi	4095. Sokak 151, Karabağlar	2711771	3838015	17	9
+Guneli Firin Ispartakule Subesi	Tahtakale Mah. Faruk Nafiz Çamlıbel Cd. No: 42, Bizim Evler No:6, Avcılar	2871343	4106409	33	9
+MediaMarkt Güneşli 212 AVM	5 Taşocağı Yolu, İstanbul	2881021	4104778	33	9
+Şehit Erol Güney Parkı	İstasyon Cd. No:108, 39200, Babaeski	2708920	4144038	20	9
+Cemil Gundogdu Hair Studio	Filiz Sokak 60A, Bakırköy	2887699	4098398	33	9
+Güngören Yahya Çavuş İlkokulu	Mustafa Yaşar Cd. No:11, Esenler	2887432	4102996	10	9
+Gunaydin Kebap and Steakhouse Macka	Bayıldım Cd. No:2, Beşiktaş	2899800	4104163	1	9
+Papatyam Kreş ve Gündüz Bakımevi	Üstad Sk. No:5 D:A, Selçuklu	3249082	3793722	10	9
+Adana Gündoğdu Koleji (AGK)	Turgut Özal Bulvarı 21/1, Çukurova	3527284	3704856	10	9
+Özel Günhan Eğitim Kurumları	Mareşal Fevzi Çakmak Cd. No:53, Maltepe	2914056	4091504	10	9
+Gunerler Grup Yapi Malzemeleri	Çiftlik Mahallesi, Aşık Veysel Cad. No:33, Beykoz	2913927	4107333	33	9
+Günaydın Kebap & Steakhouse Acarkent	Acarkent No:1, Beykoz	2914288	4112183	1	9
+Devrek Güneşi Yöresel Ürünler	Melekler Sokak 2, Devrek	3195669	4121856	1	9
+Gündüz Köymen Çocuk Kliniği	Bayır mah. Menderes cad. Çebioğlu Twin Towers Kat:5 No:504, Karabük	3261537	4119567	6	9
+Gunter Seher Hotel Amasra	Cide Yolu Cd. üzeri no:39, Amasra	3240037	4173930	4	9
+Renklinurlar Kres ve Gunduz Bakimevi	Dolunay Mahallesi Gökçem Sokak No:4, Fatsa	3747807	4105274	10	9
+Akşam Güneşi Gıda Turizm Otelcilik	Yalı Cd. NO:136/B, Aliağa	2706117	3888777	1	9
+Günaydın Kebap & Steakhouse Galataport İstanbul	Meclis-i Mebusan Cd. No: 12 D:2A, Beyoğlu	2898705	4102768	1	9
+Prof. Dr. Erol Güngör Ortaokulu	Bediüzzaman Cd No:13, Pendik	2926621	4087514	10	9
+Michelin - Azmi Güneysu Lastik Euromaster	Gedikkaya Mah. Sanayi Sit. 4. Sok, Giresun	3842519	4090762	28	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Cleopatra INK Tattoo & Piercing Gündoğdu Studio	110 Evler Sitesi, Blok/Kapı No: 104-105-106-107, Manavgat	3129193	3682174		9
+Yeni Gün Özel Eğitim ve Rehabilitasyon Merkezi	4. Aycan Sk. No:2, Osmangazi	2897771	4023987	10	9
+Özel Dilek Ağacı Gündüz Bakım Evi	429/1. Sk. no:57, Merkezefendi	2905572	3777521	10	4
+Vali Munir Raif Guney Ilkogretim Okulu	Odunpazarı	3051590	3975216	10	4
+Rhinoplasty Turkey I Assoc. Prof. Dr. Güncel Öztürk	Nişantaşı, Abdi İpekçi Cd. No: 45 Kat:1 Daire:1, Şişli	2899285	4104872		9
+Kickboks, Boks Özel Ders Etiler - Harun Gün	Bliss Hair Design Bayan Kuaförü, Peker Sokak 5, Beşiktaş	2902172	4107546	24	9
+Beypazarı Devlet Hastanesi Kreş ve Gündüz Bakım Evi	Dr. Hamdi Soysal Sokak 2, Beypazarı	3193055	4016266	5	9
+Ozel Duzce Gunes Ozel Egitim ve Rehabilitasyon Merkezi	İstanbul Cd. No:239, Düzce	3112965	4084120	10	9
+Gunet	Şht. Fethi Cd. No:13, Pendik	2923357	4088283	1	9
+Guneraypark	karatas mah 394 nolu cad no:17/A, Şahinbey	3733921	3701818		9
+Güneş Pastanesi	4016. Sk. 23 C, Bornova	2720465	3844352	33	4
+Güneş Optik	Güneş Optik, Hükümet Cd. No:56/A, Süleymanpaşa	2751188	4097814	33	9
+Günbatımı Cafe	Atatürk Blv. No:20, Ereğli	3142130	4127468	2	9
+Güneş Restaurant	Atatürk Bulvarı 156C, Konyaaltı	3063328	3686512	1	9
+Güneş Restaurant	Çanakkale Cd. No:7/a, Aliağa	2706325	3886959	1	9
+Güneş Lunapark	18. Sk. No:34, Marmaris	2827926	3685420	32	4
+GÜNEY OTEL	Belediye Caddesi 14, Ünye	3728685	4113002	4	9
+Güneş Hotel	Fabrikalar Mah. Dumlupınar Bulvarı No: 17 Yeni Otogar Karşısı, Kepez	3066718	3691713	4	9
+Gunes Hotel	Ölüdeniz Mah, Hastane Cd. No: 33, Fethiye	2915457	3658411	4	9
+Gunes Hotel	Hacıbektaşi Veli Bulvarı Kırşehir Cad	3455734	3894978	4	9
+Güneş Fırın	Meltem Mh Meltem Bulvarı C Blok altı, Güneş Sitesi No:24/A, Muratpaşa	3066719	3689274	33	9
+Güneşli Ortaokulu	Gaffar Okan Cad No:12, Kocasinan	3562346	3889770	10	9
+Güneş Pansiyon	Çıralı, Kemer	3047540	3640447	4	9
+Guneylim Restaurant	Kadıpaşa mahallesi kültür sokak, Alanya merkez, Hayate Hanım Cd	3199559	3654342	1	9
+Gündoğdu İskender	Gazi Mustafa Kemal Blv. 5 A, Mezitli	3452531	3674589	1	9
+Güneşler Sulama	Akbelen Bulvarı 22A, Toroslar	3461431	3680972	20	9
+Güneşler Ticaret	İhsaniye Mahallesi, Akdeniz	3462033	3680576	20	9
+Günaydın İskender	Bahçelerarası Mh Şehit Binbaşı Ali Resmi Tufan Sok. No:3, Balçova	2706781	3839848	3	9
+Gündoğan Suites	Naciye Şahin Sk. No:6, Bodrum	2734006	3712830	4	9
+Güneş Pide	1. Konyalı Sk, Osmangazi	2905668	4017886	33	9
+Güneş Pide	1. Pırlanta Sk. No:27, 64200, Uşak	2938850	3867069	1	9
+Güneş Eğitim	Yalı Mah, Sok, 6418, No:103A, Karşıyaka	2709100	3846749	10	9
+Güner Hırdavat	Gazi Osman Paşa Mh., 5478/1 Sokak no:13/A Çamdibi, Bornova	2719597	3843369	33	9
+Günaydın Et	Büyükdere Caddesi 22, Şişli	2899187	4106368	1	9
+Gün Deri	Kızlarağası Hanı Kemeraltı, 906. Sk. No:19, Konak	2713340	3842109	33	9
+Gündoğdu Sigorta	Arslan İş Merkezi, Meriç Sk No: 8, Bahçelievler	2884488	4099239		9
+Günaydın Höşmerimleri	Çelebi Sk, Karesi	2788311	3965614	33	9
+Güney Kokoreç	Balıkavdan Sk, Karesi	2788078	3964779	1	9
+Güneş Lokantası	Güneş Sokağı 26/A, Ümraniye	2909005	4102633	1	9
+Güneş Otel	İnebey Cd. NO : 75, Osmangazi	2906068	4018279	4	9
+Güneş Cafe	İbni Kemal Cd, Tokat	3653698	4034211	2	9
+Balance Güneşli	Mahmutbey Caddesi 19, Bağcılar	2881211	4105220	19	9
+Güneşli Garaj	Cumhuriyet Caddesi 23-25C, Bağcılar	2883167	4103193	33	9
+Gunes Kuyumculuk	Ziya Gökalp Cd. No:17, İlkadım	3633234	4129227	33	9
+Güneşlitepe İlkokulu	GÜNEŞLİTEPE İLKÖĞRETİM OKULU, Keşif Sk. BLOK NO 24, Güngören	2886285	4102835	10	9
+Gunaydın Restaurant	Oksijen O3, Dilovası	2951936	4077206	1	9
+Güneş Kokoreç	Balaban Cd. No:33, Üsküdar	2901424	4102533	3	9
+Gun Bakery	No:34, Şair Nedim Cd, Beşiktaş	2900159	4104405	33	9
+Günaydın Etiler	Seheryıldızı Sk No:6, Beşiktaş	2903362	4108202	1	9
+Gundogdu Koleji	Yeni Meram Cd. No:180	3244492	3786224	10	9
+Gunes Ozalit	Belediye Sk. 19/A, Kütahya	2998550	3941823		9
+Güncü Turizm	30.542433529599734 No:39/2, Afyonkarahisar	3054255	3875522		4
+Gundem Tekstil	Gazhane Cd. No:29 D:29, Nevşehir	3471453	3862367	33	9
+Güneş Anaokulu	Aliye, Aliya İzzet Begoviç Blv No:50 D:1, Seyhan	3526905	3702045	10	9
+Güneş Osgb	74076. Sk. No:2-A, Seyhan	3528578	3702780		4
+Kenan Güney	1024. Sk. No:1 D:A, Çankaya	3283970	3987453	33	4
+Selçuk Günal	Konur Sokak 13, Çankaya	3285616	3991863	33	9
+Gundogdu Avize	Osman Kavuncu Blv. No: 120/B, Kocasinan	3547041	3872378	33	9
+Gündoğdu Otağ	Dr. Sadık Ahmet Caddesi 1, Tuzla	2929173	4085560	1	9
+GÜNaŞ Et AŞ.	Hal Yolu Caddesi No:22, Tuzla	2932422	4086151	33	9
+Güntepe Pastanesi	Milli Egemenlik Cd. No:5, Kartepe	3013729	4070610	33	9
+Gunduz Kitabevi	413. Sk. 5/A, Yenimahalle	3279539	3996471	33	4
+Güneydoğu Reklam	Gazi Muhtar Paşa Bulvarı 8/a, Şehitkamil	3736681	3707641		9
+Güngör Moda	İncilipınar mahallesi kepkepzade park iş merkezi, Şht. Mehmet Öter Cd, Şehitkamil	3737028	3706739	33	9
+Gunaydin Cicekcilik	Edip Solmaz Blv. No:15 D:1C, Batman	4112700	3788465	33	9
+Gündüzoğlu Otomotiv	Karşıyaka Blv. No:207/A, Altınordu	3792768	4097433	33	9
+Güneysu Okulları	SAHİL CAD NO:5/101, Güneysu	4061335	4098544	10	9
+Güneyli Kal Pansiyon	ipay sit no 19/22, Gelibolu	2670226	4050603	4	9
+Günyeli Süt Ürünleri	Tekel Sk. 3/A, Uzunköprü	2668548	4126820	33	9
+Doğan Güneş Teknesi	Marmaris	2827146	3685281		4
+Favori Biray Gündoğan	Atatürk Cd. No:26, Datça	2768592	3672667	33	9
+Güney Adana Kebapçısı	Piri Reis Cd. 60/B, Muratpaşa	3068262	3689230	1	9
+Güneşli İlköğretim Okulu	"Güneşli İöo, Güneşli Kasabasi Yeni Mah Cumhuriyet Cad, No: 62"	2938832	3657581	10	9
+Adrasan Gündüz pide	Deniz Cd, Kumluca	3045413	3631663	1	9
+Gündoğmuş Devlet Hastanesi	15 Temmuz Demokrasi Caddesi No:15, Gündoğmuş	3199966	3680654	5	9
+Günbeyi Kahvaltı Salonu	Şevket Tokuş Cd. No:21, Alanya	3200228	3654699	1	9
+Günay Balık Restaurant	Yeşilovacık Mh. Kemer Mevkii, Silifke	3362418	3618795	1	9
+Guney Av Malzemeleri	Havuzlar Cd. No:119/A, Akdeniz	3462300	3680540	33	9
+Güney Açık Otopark	Akdeniz	3463054	3680065	16	4
+GÜNey MobİLya Dekorasyon	4294. Sk. No:48, Karabağlar	2713256	3836383	33	4
+Dt. Ozan Güner	331. Sk. No:7, Gaziemir	2713791	3832785	6	4
+Gün Batımı Kafe	nevzat biçer sokak, Kuşadası	2722164	3771854	2	9
+Gün Batımı Restoran	Kuşadası Söke Yolu	2730825	3778707	1	9
+Günaydın Kebap & Steakhouse	No:, Çökertme Cd. No:41, Bodrum	2728584	3710247	1	9
+Günaydın Kebap & Steakhouse	No:, Manastır Yolu No:24, Tuzla	2929525	4081672	1	9
+Gündoğan Gözleme Evi	Aşık Veysel Cd, Bodrum	2734382	3712656	1	9
+Günce Unlu Mamüller	1830/2. Sk. No:2/A, Karşıyaka	2711552	3846709	33	4
+Günışığı Unlu Mamülleri	1595. Sk. No:124, Karşıyaka	2710895	3847283	33	4
+Güneş Rot Balans	Kazımdirik Mah. 2. Sanayi Sitesi 302. Sok. No: 59 D:, D:61, Bornova	2718953	3844381	28	9
+Ege Gunes Hotel	Fatih Cd. No:69, Bornova	2718083	3843470	4	9
+Güneş Evi Park	Dr. Hüseyin Avni Topaloğlu Sokak 1, Menteşe	2835396	3721716	20	9
+Termal Güneş Otel	Banyolar Cd. No:24, Gönen	2764890	4011316	4	9
+Guney Entegre Hastanesi	20460 Güney Yeni Mahalle	2906496	3815912	6	9
+Günaydın Köfte & Döner	Capacity Shopping Center, 2, Fişekhane Cd. No:7, Bakırköy	2887175	4097789	1	9
+Günaydın Köfte & Döner	Meclis-i Mebusan Cd, Beyoğlu	2898388	4102691	1	9
+Özel Günışığım Anaokulu	Sümbül Sk. No:42, Karesi	2789126	3966972	10	9
+Villa Güney Restaurant	Uludağ Yolu Jandarma Kontrol Noktasından 200 m sonra, Osmangazi	2902275	4017987	1	9
+Özel Güneş Anaokulu	Mehmet Akif Ersoy Cd No:18/A-B, Altındağ	3289494	3997078	10	9
+Gündoğdu Köyü Emlak	7 Gündoğdu Köyü Atatürk Cad, Osmangazi	2902662	4033312		9
+Güneş Et Mangal	Sahil Yolu Caddesi 25, Gemlik	2903023	4036350	1	9
+Dr. Güneş Ertürk	Bağdat Caddesi İkar İş Mer. No:201 K:3 D:7, Çiftehavuzlar Sk, Kadıköy	2905547	4097408		9
+CansuKeser Gündüz Bakımevi	Azimli Sokak 1, Nilüfer	2896379	4019976	10	9
+Günaydın Kasap ve Steakhouse	Halkalı Cd 93/1 D:33, Bakırköy	2879701	4096590	1	9
+Günaydın Kasap ve Steakhouse	Koru Sk. No:2, Beşiktaş	2901615	4106629	1	9
+Güneş Düğün Salonu	452. Sk. 13/B, Merkezefendi	2908957	3778492		4
+Gunaydin Kofte ve Doner	Süleyman Demirel Blv No:7, Küçükçekmece	2880660	4106266	1	9
+Gunaydin Kofte ve Doner	735. Sk. No:30, Dilovası	2951924	4077207	1	4
+Günaydın Köfte ve Döner	B, Halk Cd. No:8, Ataşehir	2909961	4098611	1	9
+Referans güneşli rezidans	Üsküp Caddesi 142, Bağcılar	2882918	4104431		9
+Güneşli Doğa Koleji	Yalçın Koreş Cd, Bağcılar	2881430	4102372	10	9
+Gün Düğün Salonları	Acı Çeşme Sk. NO:50/A, Lüleburgaz	2734907	4140632		9
+Domino's Pizza Güngören	Abdi İpekçi Cd. No:54, Güngören	2886740	4102088	1	9
+Bahçeşehir Günışığı Villaları	Bahçeşehir 2 Kısım, Başakşehir	2867539	4108931		9
+Gunesler mobilya bellona	Topçular Sokak 7, Çerkezköy	2799858	4128718	33	9
+Güngör Et Lokantısı	Sahil Sk. No:16/1, Büyükçekmece	2859859	4100144	1	9
+Gümüş Bar Güngören	Eski Londra Asfaltı Caddesi 85, Güngören	2887782	4101429		9
+Gungoren Tramvay Istasyonu	Karadeniz Caddesi 712, Güngören	2887744	4101542		9
+Gundogdu Primary School	Malazgirt Cd. No:27, Güngören	2887841	4101937	10	9
+Güngören Kahve Park	Org. Eşref Bitlis Cd. No:8, Güngören	2888371	4103162	2	9
+Ozel Guney Hastanesi	1. Cadde, Esenler	2887959	4104377	5	9
+Guney Durum Evi	İmam Hatip Lisesi Cd. no23/b, Gaziosmanpaşa	2891202	4108418	1	9
+Guney Durum Evi	26, Atatürk Cd, Eyüpsultan	2894663	4107550	1	9
+Güner Hukuk & Danışmanlık	Vatan Cd. No:48 D:202, Kağıthane	2898096	4107449		9
+Mavi Güneş Anaokulu	Şehit karakuşlar cad no: 37/A, Kağıthane	2899722	4108670	10	9
+Gündüzler Nur Pastaneleri	Ece Sk, Karamanlı	2981609	3736318	33	9
+Gunaydin Dinlenme Tesisleri	Petrol Ofisi, Seydişehir	3186281	3745250	10	9
+Güneyli oto Servis	3230. Sk. No:4, Isparta	3055597	3777816	27	4
+Yalvaç Gündüz Optik	Gazi Paşa Cd. No:24/A, Yalvaç	3117969	3829600	33	9
+Günay Fırın Cafe	Yavuz Sultan Selim Blv. No:28, Karaman	3324146	3717611	33	9
+Günaydın Kebap and Steakhouse	Dora Park Villaları, Ahmet Taner Kışlalı Mah. Alacaatlı Cad, 2852. Sk, Çankaya	3268713	3987007	1	9
+Günay Ankara Wedding	İncek Mahallesi, Turgut Özal Bulvarı, Gölbaşı	3270049	3980736		9
+Ziyapaşa - Cem Güneş	Ziyapaşa Bulvarı 21, Seyhan	3532013	3699781	33	9
+Mutlu Günler Fırını	Şht. Mehmet Çavuş Sk. No:13, Etimesgut	3265350	3997166	2	9
+Yilmaz Guney Sahnesi	Müjde Sokak 14, Çankaya	3284368	3992489		9
+Yalova Güney Çiçekçilik	Fatih Mahallesi Atatürk caddesi Topcular, Altınova	2944380	4068750	33	9
+Gunyol Ahşap Mobilya	Mecidiye Cd. No:5A, Sultanbeyli	2930239	4095286	33	9
+Güngör Fitness Life	Elvan Bey Sk. NO:7/A, Geyve	3028849	4051027	24	9
+Güneş Gross Market	Gimat 7. Sk, Çorum	3492066	4053537	17	9
+Güneş Köfte Salonu	25 Mayıs Mahallesi Hükümet Konağı Arkası Şehit Jan.Uzm.Çvş.Kaşif, Havza	3566605	4096527	1	9
+ilkadım Gündüz Bakımevi	Kaşıyaka Mahallesi Yenişehir Caddesi, 6. Sokak No:24, Tokat	3654308	4033735		9
+FKK Güney Oto	Işık Sk. No:12 D:14, Tekkeköy	3643437	4122391		9
+Günbatımı Balık Restaurant	Murat Yenigün Cd. no: 73, Cide	3297593	4189217	1	9
+Güney Alabalık Tesisleri	Gümüşhane Yolu Üzeri 8. Km Ünlüpınar /kelkit	3943542	4022357	1	9
+Gunbatimi Cafe and Restaurant	Şht. Erol Çalık Cd. No:4/A, Eynesil	3913970	4106427	1	9
+Gelibolu Guneyli Marti Motel	Guneyli koyu sahili, Gelibolu	2669364	4050424	4	9
+Güneş Otel Edirne Uzunköprü	Uzunköprü	2668451	4126995		4
+Gunaydin Borek Saracilar Caddesi	No:, Saraçlar Cd. No:180, Edirne	2655332	4167327	33	9
+Tiriktrak Kreş ve Gündüz Bakımevi	231. Sokak, Marmaris	2826900	3686246	10	9
+Vestel Datça Güngörler Ticaret	Atatürk Caddesi 46, Datça	2768545	3672439	33	9
+Güneş Büfe Kahvaltı Evi	İskele Mahallesi Atatürk Caddesi No:13AD, Datça	2768640	3672654	1	9
+Belen Isı Güneş Enerjisi	Yıldırım Beyazıt Cd. no:108, Kepez	3069305	3692159		9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3458330	3680563	10	9
+Özel Güney Gelişim Okulları	Gökçebelen Caddesi 4, Yenişehir	3454257	3680414	10	9
+Mersin Gunes Ilkogretim Okulu	Mersin Akdeniz, Toroslar	3463847	3683301	10	9
+Çilek Gündüz Bakım Evi	Yalı Mah, Bostanlı, 6402. Sk. No:38/B, Karşıyaka	2709361	3846633	10	9
+Sukran Gungor Tiyatro Salonu	Çine Caddesi 4, Efeler	2783747	3783715		9
+T.C. Güney Belediye Başkanlığı	5 Nolu Sokak 8, Güney	2906425	3815360		9
+Güney Marmara Kalkınma Ajansı	A. Gaffar Okkan Caddesi 28/1, Karesi	2791183	3966272		9
+Side Kreş ve Gündüz Bakımevi	Muammer Aksoy Caddesi 6/1, Nilüfer	2892487	4022762	10	9
+Afacan Kreş ve Gündüz Bakımevi	4. Dar Sokak 3, Osmangazi	2905667	4018350	10	9
+Bosch Güneş Ticaret Emek	Turgut Özal Cd. No:52, Osmangazi	2896127	4025711	33	9
+Op Dr Gunes Gunduz	Tütüncü Mehmetefendi Cd. No:4/4, Kadıköy	2906090	4097142		9
+Güney Et Mangal Ocakbaşı	Gazi Cd. no:38/A, Esenyurt	2864648	4103500	1	9
+Güngör Gayri̇menkul Emlak & Danişmanlik	522. Sk. No:4, Esenyurt	2869155	4104263		4
+Özel Alya Gündüz Bakimevi	Yeni mahalle, Düz Sk. No:61/3, Küçükçekmece	2878117	4099868	10	9
+Kuveyt Türk Güneşli Şubesi	Gülbahar Cd. No: 110-112/A, Bağcılar	2881330	4104174	12	9
+Güneşler DÜĞÜN Salonu Çerkezköy	Atatürk Caddesi 51, Çerkezköy	2799893	4128733		9
+CHP Güngören İlçe Başkanlığı	İnönü Cd. No:36 Kat:5, Güngören	2887347	4101018		9
+Güngören İlçe Emniyet Müdürlüğü	34164, Uzun Sk. No:12, Güngören	2888276	4101697	22	9
+Güngören İlçe Sağlık Müdürlüğü	Ünlü Sok. No:8, Güngören	2887074	4102168	6	9
+Gungoren Ilce Halk Kutuphanesi	Fevzi Çakmak Cd. No:17 D:19, Güngören	2887080	4102361	26	9
+Özel Güngören Eksen Okulları	Şht. Er Engin Karagöz Sk. No:2, 34165, Güngören	2887910	4102560	10	9
+Selamet Dondurma 1997'den günümüze..	Darüşşafaka caddesi.No:66A Çarşamba (Eski Çarşamba Polis Karakolu, Fatih	2894836	4102588	33	9
+Vadistanbul Gunaydın Kofte Doner	Cendere Caddesi 109/c, Sarıyer	2898664	4110798	1	9
+Sakir Gungor Gayrimenkul Danismanligi	Şefik Can Cd. No: 19 a ,42000, Selçuklu	3247521	3788115		9
+Gunes Trafo Transformator San Ve Ticaret As	Kaymaklı Sokak 1, Selçuklu	3251768	3793011	33	9
+Güney Pide Lahmacun Salonu	Osmanlı Cd. no:155, Kütahya	2998059	3942390	1	9
+Orgeneral Asım Gündüz İlkokulu	Yeni Sk. No:1 No:7, Kütahya	2999591	3941622	10	9
+Güngör Otomobil Yan Sanayi	700. Sk. No:726/1, Gebze	2942469	4085731		4
+Kartal Hesna Gündeş İlkokulu	Mühürdar Caddesi 2, Kartal	2922199	4092273	10	9
+Çankırı Güneş İlköğretim Okulu	Adnan Menderes Caddesi 2, Çankırı	3361534	4059831	10	9
+Tasvire Hursit Gunes Ortaokulu	İzmit Cd, Kandıra	3014971	4106490	10	9
+Günesler Talat Tömekçe Ilkokulu	Hal Cd. No:3, Adapazarı	3042343	4078980	10	9
+Değişim Kuaför Murat Gün	Milli Egemenlik Blv. No:79, Şehitkamil	3734620	3706522	33	9
+Malatya Gunduzbey Yoruk Sofrasi	Malatya,yeşilyurt, 44910 Yesilyurt, Malatya, Turkey	3826419	3827527	1	9
+Şehit Salim Güneş İlkokulu	Çatalpınar Fatsa Yolu	3745011	4088054	10	9
+Gunes Kitap Kırtasiye Batman	Eflatun Caddesi 61, Batman	4113205	3791687	33	9
+Erol Günaydın Sanat Merkezi	Şahin Sokak 20, Akçaabat	3956808	4102417		9
+Doga Kreş ve Gündüz Bakım Evi	Ufuk Sk. no:14, Çanakkale	2640144	4010281	10	9
+Edirne Oto Ekspertiz / Günkut Arda	Sanayi Sitesi Sokak 20, Edirne	2657424	4166108		9
+Ulu Panorama Kreş ve Gündüz Bakımevi	Mazıdağı/6375 Sokak, Kepez	3067486	3693847	10	9
+Selin Günsev Eğitim ve Koçluk Merkezi	2052. Sk. Torun Apt No:6/4, Muratpaşa	3076748	3684887	10	9
+Doktor Güngör Özbek Anadolu Lisesi	807. Sk. No:2, Güzelbahçe	2687710	3836466	10	4
+Cici Melekler Kreş ve Gündüz Bakımevi	5/A Şahan Apt 24, 525. Sk, Edremit	2701453	3959237	10	9
+Ege Universitesi Gunes Enerjisi Enstitusu	119/1. Sk. No:1, Bornova	2723959	3846389	11	4
+Ozel Ilkem Kres ve Gunduz Bakimevi	Rüştiye Mektebi Sk. No:8, Mudanya	2888295	4037629	10	9
+Günçalı Lezzet Dünyası Çorba Ve Kebap	Şht. Mümin Mutlu Sk. No:7 A Blok, Nilüfer	2897720	4023743	1	9
+Özel Maşalacı Kreş ve Gündüz Bakımevi	Mehmet Maşalacı Sk, Silivri	2826868	4106452	10	9
+Tüyap Özyurtlar Günlük Kiralık Daireler	Özdemir Sk a blok 6 nolu ofis, Esenyurt	2862656	4102537	4	9
+Güneşli Birey Özel Öğretim kursu	Bağlar mahallesi, Atatürk Cd. No:6, Bağcılar	2882699	4103078	10	9
+Yapı Kredi - Güneşli Çarşı Şubesi	Bağlar Mahallesi Atatürk Caddesi No:4 İstanbul	2882685	4103119	12	9
+Yapı Kredi - Güneşli Metro Şubesi	15 Temmuz Mahallesi Gülbahar Caddesi No:9B Bağcılar/İst. İstanbul	2881487	4103121	12	9
+Güngören İlçe Milli Eğitim Müdürlüğü	Gaziosmanpaşa Caddesi Hükümet Konağı 34-36, Güngören	2887293	4102054		9
+Güngören Ağız Ve Diş Sağlığı Merkezi	Ünlü Sokak 6, Güngören	2887090	4102161	6	9
+Gungor Iskembe Kokorec Kelle Paca	Rami Kışla Cd. No:166, Gaziosmanpaşa	2891079	4105293	1	9
+Hatipoğlu Güneş Kiremit Ve Tuğla Sanayi AŞ	İnköy Mah. Eskişehir Karayolu Bulvarı Güneş Kiremit Sit. No:63, D:1, Kütahya	3001448	3945602	33	9
+Prof. Dr. Erol Güngör Kütüphanesi	Selçuklu	3251179	3802414	26	4
+Karapinar Ibrahim Gunduz Anadolu Lisesi	Yunus Emre Mah. 133814. Sk. Hacı Veyiszade Cad. No:4, Karapınar	3356372	3770803	10	9
+Günebakan Özel Eğitim ve Rehabilitasyon Merkezi	1948. Sk. No:3, Etimesgut	3263284	3995426	10	4
+Evren Güneş Sigorta Ve Aracılık Hizmetleri	1478. Cad. No:30 D:B, Etimesgut	3261202	3995387		9
+Günaydın Kasap & Steakhouse Armada AVM	Dumlupınar Blv. 26-29, Yenimahalle	3281001	3991292	1	9
+Harikalar Dünyası Kreş ve Gündüz Bakımevi	1726. Sk. No:14/A, Gebze	2942017	4081683	10	4
+Emre Gün Optik ve Lens Merkezi	Oğuzhanlı Cd. 4 A, Maltepe	2912544	4093409	33	9
+Özel BİRR Çocuk Gündüz Bakımevi	Zübeyde Hanım Cd. NO: 70, Başiskele	2989146	4070735	10	9
+Ozel Gunesevler Final Akademi Okullari	116. Sk. No:4, Altındağ	3288618	3997070	10	4
+Birleşmiş Emlakçilar AŞ Güneydoğu Bölge Acentesi	Kürşat Tüzmen Bulvarı 2A, Şehitkamil	3734034	3707322		9
+Akıl Küpü Kreş ve Gündüz Bakımevi	Atatürk Blv, Giresun	3834338	4091275	10	9
+Günays Garden Villa Accommodation, Kayakoy, Turkey	Gümrük sokak no:67, Fethiye	2908555	3657687	4	9
+Buca Günlük Kiralık - Elit Residence Plus	28/1. Sokak 14, Buca	2718381	3838874	4	9
+Ozel Kucuk Melekler Kres ve Gunduz Bakimevi	1461. Sk. No:1/11, Efeler	2782581	3783680	10	4
+Gülenyüz Kreş, Gündüz Bakımevi ve Eğitim Hizmetleri	Tepe Başı Caddesi 18, Süleymanpaşa	2756631	4098700	10	9
+NEX LİFE Spor Salonu Güneşli Bağcılar	Mahmutbey Caddesi 145, Bağcılar	2883438	4103749	24	9
+Neslim Güngen Bahçeşehir Güzellik ve Bakım Merkezi	Vaditepe Gölevleri, Vali Recep Yazıcıoǧlu Cd No: 50, Başakşehir	2869268	4107325	33	9
+Özel Güngören Özel Eğitim ve Rehabilitasyon Merkezi	Doğanbey Cd. 44/1, Esenler	2887249	4103102	10	9
+GÜLen GÜNeŞ ÖZel EĞİTİM Ve RehabİLİTasyon Merkezİ	1328. Sokak 30, Sultangazi	2890295	4109486	10	9
+Güner Akın Anadolu İmam Hatip Lisesi	Kumbarahane Cd. No:24, Beyoğlu	2894715	4104446	10	9
+Akseki Arçelik & Mondi Mağazası - Gündoğdu Grup	Demirciler Mahallesi Rasih Kaplan Caddesi Akseki / Antalya	3179131	3704788	33	9
+Faik Gungor Anadolu Imam Hatip School	Selimiye Cd. No:23/A, Çankaya	3284463	3989789	10	9
+4 Mevsim Çocuk Kreş ve Gündüz Bakımevi	Yalova Merkez, Kadı Cd. No:182	2923980	4064760	10	9
+Gebze Eliz Kreş ve Gündüz Bakım Evi	1205. Sk. no:4/A, Gebze	2943112	4079549	10	4
+Vitra Artema Intema Guneyliler Yapi Malzemeleri	Şemsettin Günaltay Cd. No:205, Kadıköy	2907865	4097736	33	9
+Studio Kuaför Eltes güneşi Eren Temel	Ağaoğlu eltes güneşi sitesi, Baraj Yolu no:17 sosyal tesis D:3 No:2, Ümraniye	2917824	4100871	33	9
+Başak Pınar Kreş Gündüz Bakım Evi	Billur Sk. NO:10/1, Çubuk	3303519	4023468	10	9
+Bilge Cocuk Kres ve Gunduz Bakim Evi	Bornova Cd. No:59, Atakum	3628679	4132191		9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3671389	4117756	10	9
+Masalevi Kreş Gündüz Bakım Evi ve Anaokulu	Çay Sokak 8, Çarşamba	3672698	4118964	10	9
+Güneşli Bahçe Restoran Ve Kır Düğün Salonu	Malatya	3835411	3846478		4
+Özel Köyceğiz Güney Özel Eğitim Ve Rehabilitasyon Merkezi	Güreli Cd. No:54, Köyceğiz	2869733	3696579	10	9
+Gulenyuz Kres ve Gunduz Bakimevi Ozel Egitim Hizmetleri	Tepebaşı Cd No:12, Süleymanpaşa	2756608	4098682	10	9
+Ito Gungoren Kiz Anadolu Imam Hatip Lisesi	Emine Pars Sokağı No:4, 34165, Güngören	2887384	4102791	9	9
+GÜNeŞ Kocaelİ Hayvan Hastanesİ(DeĞİRmendere) 7/24	Leyla Atakan Cd. NO:14/1, Gölcük	2977866	4071955	33	9
+Özel Sardunya Anaokulu-Kreş ve Gündüz Bakım Evi	Ravza Caddesi 15, Sancaktepe	2923021	4100179	10	9
+Özel Samsun Günışığım Özel Eğitim Ve Rehabilitasyon Merkezi	188. Sokak, Atakum	3627966	4132992	10	9
+Okul Türk Eğitim Kurumları Kreş ve Gündüz Bakımevi	50-5. Sk. No:4, Sivas	3703882	3974258	10	4
+Özel Beşirli Yeni Dünya Gündüz Bakımevi ve Anaokulu	Mah, Eşref Bitlis Cd. No:10/A, Ortahisar	3967377	4099472	10	9
+Konya Turkish Telecom Erol Güngör Lisesi Sosyal Bilgiler	Alaaddin Kap Cd. No:114, Karatay	3252806	3786633	10	9
+Uşak Günlük Haftalık Kiralık Apart & Rezidans Konaklama Evi	Şehit Ali Rıza Horasan Caddesi 80, Uşak	2940451	3868357	4	9
+Daxler Energy - Konya Güneş Paneli Üretimi ve Enerji Sistemleri	3/1 102. Cd, Selcuklu	3259048	3797403		4
+Liman Balıkçılık ,Manisa balık pişirici,Manisa günlük balık satıs	8 Eylül Cd. 172/ A, Yunusemre	2741523	3861305	1	9
+Gunsa	Kırım Cd. No:51 D:50, Çankaya	3281820	3992789	33	9
+Gunbatimi Restaurant	Gürsu Mahallesi, Yeşildere Cd, Söke	2731666	3766637	1	9
+Gündüz Reklam	Sahil Yolu Cd. 55 C, Çanakkale	2637976	4010080		9
+Günbatımı Cafe	Anafartalar 2. Sk. No:1 A/A, Keşan	2663188	4084655	2	9
+Gundogan Mahallesi	Yunus Emre Caddesi, Elmalı	2991903	3673961		9
+Gunduz Hotel	3804. Sk. no 2, Tokat	3655321	4032471	4	4
+Güneş Hotel	Çalış Plajı, 1080. Sk, Fethiye	2910761	3666456	4	9
+Gunisik Restaurant	998. Sk. No:3, Fethiye	2911082	3666051	1	4
+Güneşli ortaokulu	7, Koçman Cd, Bağcılar	2882489	4103148	10	9
+Güngör Kırtasiye	2460. Sk. No:52, Kepez	3070437	3692859	33	4
+Güneş Saat	Kazım Özalp Cd. Kuyumcular Çarşısı D:43/25, Muratpaşa	3070463	3688822	33	9
+Guney Koyu	Güney köyü, Çorum	3509981	4062786	33	9
+Gundogmus Belediyesi	Alparslan Türkeş Cd. No:1, Gündoğmuş	3200009	3680866		9
+Güneyce Gayrimenkul	Atatürk Blv. No:160 Daire:3, Didim	2726696	3737287		9
+Güneştepe sitesi	GÜNEŞTEPE SİTESİ, Onikişubat	3685446	3758584	32	9
+Gündoğan cami	Atatürk Cd. No:158, Bodrum	2734641	3712772	8	9
+Güneş Pide	Sebze pazari karsisi, İsmet İnönü Blv. 16a, Çivril	2973842	3830169	1	9
+Güney Süt	Yunusemre Mh. Nato Yolu Bulvarı No: 58, Tarsus	3486655	3690122	17	9
+Gündoğan Emlak	Fazil Bey Cd. 63/1, Karşıyaka	2711191	3845448		9
+Güngör Hotel	Başçeşme Sk. No:15, Malkara	2690411	4089314	4	9
+Guner Cicekcilik	Bostancı Köyü, Edremit	2701266	3956503	33	9
+Gündoğdu barber	Refik Tulga Cd. No:5 B, Bornova	2718318	3843526	33	9
+Güngör Optik	7. Eylül Yolu Sk. No:45, Turgutlu	2770755	3849723	33	9
+Güneş Tente	Ata Mah.őzaydin Gida Sitesi A Blok No:3/aydin, Efeler	2786447	3784467	33	9
+Güneş Tente	İkitelli, Başakşehir	2880209	4107905	2	9
+Gunyil Turizm	Hürriyet Cd. No:181, Nazilli	2832517	3791654		9
+Gündoğdu Sound	729. Sk, Salihli	2812842	3848882	33	4
+Güney Tribünü	Bursa Büyükşehir Stadyumu, Osmangazi	2900893	4021022	24	9
+Gündüz Otomotiv	Onur Sk. 10/E, Kadıköy	2903419	4100238	33	9
+Günlas Otomotiv	İstanbul Caddesi 574/11, Osmangazi	2906397	4025478	27	9
+Güneş Cocukları	Mısır Sokak 19, Merkezefendi	2905730	3776688	10	9
+Günvadi Evleri	Kuruçeşme Cd. No: No:22, Esenyurt	2864064	4103382		9
+Güneşli Psikoteknik	Güneşli Mahallesi Üsküp Caddesi, 1316. Sk. No:3/A, Bağcılar	2882779	4103876	10	9
+Ginza Güneşli	Yalçın Koreş Cad.Mercan Sok, Bağcılar	2882389	4102109	4	9
+Güngören Otoexper	Çukurova Sk. No:27 D:C, Güngören	2887283	4101620	27	9
+Gündüz Kürk	Mehmet Alpay Sok. No:17, Zeytinburnu	2890972	4099216		9
+Güngören Stadyumu	Güngören	2887983	4102375	24	4
+Güngören Kaymakamlığı	Gazi Osman Paşa Cd. No:34 D:36, Güngören	2887277	4102065		9
+Güngören BİREY	Fevzi Çakmak Caddesi 1, Güngören	2887221	4102674	10	9
+Cafe Gündoğdu	Beyoğlu	2897435	4102552	2	4
+Gündoğdu Kuyumculuk	Atışalanı Cd. No:224, Esenler	2887529	4105260	33	9
+Gündem Group	Dereiçi Sokağı No:1 D:1B, Eyüpsultan	2893652	4107711		9
+Güngör Metal	Mehmet Akif Mahallesi Fatih Bulvarı Özel Sokak No:18/a, Sultanbeyli	2927110	4096683		9
+Gün + Partners	Kore Şehitleri Cd. No:17, Şişli	2901338	4107224		9
+Gündoğdu Sarraf	Cumhuriyet Cd. 22/A, Bucak	3059420	3745683	33	9
+Güneş Tekstil	No:, Uğur Mumcu Cd. No:28, Kestel	2921282	4020602	33	9
+Gündüz Manav	8. Ray Sk. No:49/A, Uşak	2942112	3866767	17	9
+Güneş Hamamı	Savtekin Cd. No:2, Odunpazarı	3051965	3977330	33	9
+Gün Emlak	Dizginler Sk. 16/B, Tepebaşı	3052340	3979107		9
+Gündüzalp Ortaokulu	Ertaş Bulvarı 4, Odunpazarı	3057346	3974676	10	9
+Guneysinir Belediyesi	Mevlana Mah Mevlana Cad. No:98, Güneysınır	3271912	3728257		9
+Güney Enerji	Yeşiloba Mahallesi 3.Cadde Metal Sanayi Sitesi, Seyhan	3524573	3698688	33	9
+Güngör Pharmacy	Zafer Mahallesi, İnönü Caddesi No:68EB, Karapınar	3355510	3771500	7	9
+Güngör Elektronik	Lise Cd. No:36, İlkadım	3633734	4128111	33	9
+Güneş Çiçek	İbo Osman Cd. No:117B, Seyhan	3531392	3701939	33	9
+Günday Otel	738. Sk. No:9 D:1, Kırşehir	3416101	3914742	4	4
+Günyüzü Konakları	Beykoz	2911838	4111297	32	4
+Gundogdu Ozalit	Atatürk Mah.Alemdağ Cad. Karanfil Sk. No.8/D, Ümraniye	2909144	4102582		9
+Güneyli Otomotiv	Atatürk Cd. No:46, Sultanbeyli	2926480	4097015	28	9
+Gunlukcuoglu Et	Bosna Blv. no : 8, Sultanbeyli	2926230	4096919	33	9
+Gündoğan Köyü	Gündoğan Köyü, Hendek	3076157	4073661		9
+Günaydın Kahvaltı	Bağlar Cd. No:2, Serdivan	3036217	4077126	1	9
+Guney Konak	Okul Sk. No:4, Safranbolu	3268565	4124933	4	9
+Güneysu Pastanesi	Kazım Karabekir Cd. No:112, Osmaniye	3626224	3706474	33	9
+GÜNAY Besicilik	Kalafatli köyü, Çaycuma	3200731	4141243	33	9
+DOĞAN Güneşler	Avukat Sedat Özevin Caddesi, Batman	4113637	3789963		9
+Gungoren Otel	Halit Paşa Caddesi 2, Kars	4309332	4060904	4	9
+Gundogdu Optik	Halkevi Cd. No:58, Artvin	4181928	4118317	33	9
+Günebakan PET & BAHÇE	16 Eylül mahallesi 3001 sok, Çeşme	2630571	3832895	33	9
+Gunes'Te Fasıllı Meyhane	Eğlenhoca Küme Evler 511, Karaburun	2656049	3854220	1	9
+Park Günbatımı Restaurant	Bademli Köyü İç Yolu, Gökçeada	2590669	4022189	1	9
+Güneş Apart Otel	85. Sk. no:19, Datça	2768807	3673047	4	4
+Silkar Günlükbaşı Ortaokulu	1164. Sk. No:3, Fethiye	2913289	3665726	10	4
+Günübirlik Cerrahi Merkezi	Kepez	3066223	3689844		4
+Ulucay Gun Isi	682. Sk. No:14, Muratpaşa	3069219	3690560		4
+Kepez Gundogdu Mahallesi	2535 Sokak, Kepez	3071033	3692791	2	9
+Club Güneş Garden	Türkler Kasabası Alanya	3179697	3660338	4	9
+Gunsu Sahil Sitesi	Boğazkent Mah, Serik	3113785	3684424	4	9

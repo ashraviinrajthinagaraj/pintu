@@ -1,0 +1,401 @@
+#3_200_10 5_813_24 5_813_25 5_812_24 5_812_25 4_406_13 4_407_13 4_407_12 3_233_12 3_222_2 3_202_9 3_204_4 3_220_2 3_230_9 3_226_6 3_236_10 3_206_10 3_220_3 3_207_2 3_203_5 3_206_3 3_232_11 3_202_5 3_201_10 3_231_10 3_202_8 3_201_11 3_237_8 3_207_3 3_202_6 3_200_12 3_199_12 3_203_7 3_223_4 3_225_4 3_205_4 3_205_3 3_204_6 3_232_12 3_233_11 3_233_13 3_200_11 3_200_13 3_222_4 3_201_8 3_204_12 3_205_5 3_201_9 3_206_8 3_202_7 3_204_7 3_204_11 3_201_12 3_230_10 3_225_5 3_201_7 3_206_4 3_222_3 3_228_8 3_227_8 3_204_5 3_205_10 3_206_2 3_235_8 3_206_9 3_206_7 3_223_2 3_232_10 3_203_4 3_236_11 3_219_3 3_221_2 3_229_9 3_235_11 3_224_5 3_204_8 3_205_11 3_208_5 3_202_10 3_231_11 3_202_11 3_222_5 3_203_8 3_203_11 3_203_9 3_203_10 3_204_10 3_205_7 3_208_2 3_206_5 3_208_3 3_227_7 3_207_4 3_205_6 3_206_6 3_204_9 3_223_3 3_207_5 3_205_8 3_206_11 3_236_8 3_219_2 3_223_5 3_221_3 3_224_4 3_219_4 3_226_7 3_227_6 3_227_5 3_225_3 3_231_9 3_228_7 3_233_9 3_228_9 3_229_8 3_230_7 3_230_6 3_234_11 3_234_9 3_234_12 3_237_10 3_236_9 3_234_13
+Dayang Cafe	Island Karung Berkunci 200 Burau Bay, Berjaya Langkawi Beach & Spa, Padang Matsirat	9966731	636700	1	9
+The Hideout Cafe	1-G-03, D'Vida Business Centre, Jalan Bazar U8/101, Shah Alam	10153598	309738	2	9
+Helena Cafe	69 Jalan Batu Feringghi, Batu Feringgi	10024551	547075	1	9
+Sam's Caffe	NO A-G-10, Dataran Puchong, Jalan PU 7/1	10161739	299102	2	9
+JDV Cafe	8G, Jalan USJ 10/1e, Subang Jaya	10158369	304930	2	9
+Bukku Cafe	No.1, Jalan Singgahsana 4A/KU2, Kapar	10145555	309054	2	9
+Null Cafe	4C/K UO2, No. 2, Jln Astaka, Kapar	10144811	308960	2	9
+Signature Cafe	Lot 24, Jalan Teknologi Taman Sains Selangor 1, PJU 5, Petaling Jaya	10156896	315009	2	9
+Peppercorn Cafe	21, Jalan SS 15/4, Subang Jaya	10158902	307552	1	9
+Benjy Cafe	E-Tiara, Jalan Kemajuan Subang, Subang Jaya	10158956	308236	1	9
+Dplace Cafe	75, Jalan PJS 11/9, Subang Jaya	10160317	306595	1	9
+Craft Cafe	First Floor, 3-1, Jalan Menara Gading 1, Cheras (Kuala Lumpur)	10173333	308082	2	9
+Nanyang Cafe	MY Selangor Kajang Cheras Balakong, 20-G, Jalan Dataran Cheras 2	10176326	303400	1	9
+Nanyang Cafe	M-S03A & 03B, 2nd Floor, Eko Cheras Mall No.693, Batu, 5, Jln Cheras, Kuala Lumpur	10173927	309330	2	9
+Nanyang Cafe	Lot G-36, Sunway Velocity Mall, Kuala Lumpur	10172536	312706	1	9
+Shell Cafe	Jalan Taylors, Subang Jaya	10161620	306424	2	9
+Shell Cafe	Jalan Bangsar, Kuala Lumpur	10167288	311866	2	9
+Shell Cafe	1 Expo Dr, Singapore	10395540	133380	2	9
+Shell Cafe	Jalan Sri Dagang, Miri	11398441	439314	2	9
+Kafesta Cafe	No 1, Jalan BB 1/3, Banting	10145557	281753	1	9
+DO8 Café	A-01-07, Savanna Lifestyle Shop, Jln Southville 2, Dengkil	10176277	290330	2	9
+Lakeview Cafe	G09, The Heritage Serviced Residence Mines, South Lake, Seri Kembangan	10171846	302518	1	9
+The Mechanic Cafe	No 135-1A&B, Jalan Dataran Cheras 8, Dataran Perniagaan Cheras	10176476	303529	2	9
+Cawan Cafe	Industrial Park, 3G, Jln Tj 1/4A, Rantau	10198860	267924	2	9
+Lankan Cafe	First Floor, 388, Jalan 5/59, Petaling Jaya	10165868	308574	1	9
+Cafe Yamatatsu	30, Jln 2/131a, Petaling	10166695	308264	1	9
+Loving Cafe	23, Jalan 13/149l, Petaling	10168246	307142	1	9
+Bakeroni Cafe	9A, Jalan Desa Jaya, Kuala Lumpur	10168308	310254	2	9
+Jemi Cafe	17-1, Jalan 2/109f, Kuala Lumpur	10168647	309937	2	9
+Major Cafe	119, Jalan S2 B20, Pusat Dagangan Seremban, 2, Rasah	10190291	269293	1	9
+Chars Cafe	278, Jalan S2 B12, Jalan S2 B6, Rasah	10191151	269475	2	9
+Coco Cafe	1 Jalan Batu Bersurat, Bandar Seri Begawan	11491191	491718	2	9
+Huck's Cafe	22, Jalan Abdullah, Bandar Kuala Lumpur	10167877	313062	2	9
+Illy Caffe	P1.25.02, Level 1, Pavilion Kuala Lumpur, 168, Jln Bukit Bintang, Bandar Kuala Lumpur	10171339	314898	2	9
+Leaf & Co. Cafe	53, Jalan Sultan, Bandar Kuala Lumpur	10169882	314287	2	9
+Orkid Cafe	23, Jalan Mahkota Jalan Residence 1 Bandar Mahkota Cheras	10178120	305094	2	9
+Cafe ETC	198 Jalan Tun H.S. Lee, Bandar Kuala Lumpur	10169659	314306	2	9
+ARCH Cafe	Jalan Hang Kasturi, Lot G01 & G.03A, Ground Floor Pacific Express, Bandar Kuala Lumpur	10169335	314751	1	9
+Capitol Cafe	46, Jln Sultan Ismail, Bandar Kuala Lumpur	10171136	314762	1	9
+Piccadilly Cafe	62&64, Jalan Tun Perak, Bandar Kuala Lumpur	10169770	314818	2	9
+Café Kitsuné	13 Stamford Rd,  01-11, Singapore	10385103	129289	2	9
+Bestow Cafe	82, Lorong 1/77a, Bandar Kuala Lumpur	10171136	314110	2	9
+D'Roof Cafe	20 Jalan Pudu, Bandar Kuala Lumpur	10171183	313686	1	9
+Jaged Cafe	23A-1, Jln Muthu Palaniappan, Bukit Mertajam	10045704	536776	2	9
+Moccado Cafe	98, Jln Kota Permai, Bukit Mertajam	10045686	534240	2	9
+Kraffmen Cafe	80, Jln Zainul Abidin, George Town	10032517	541651	2	9
+Santorini Cafe	94, Jalan Burma, George Town	10032748	541904	2	9
+Wells Cafe	125, Jalan Timah, George Town	10032756	541181	2	9
+Matcho Cafe	99B, Lebuh Noordin, George Town	10033040	541222	2	9
+Mews Cafe	77, Muntri St, George Town	10033513	542002	2	9
+Edelweiss Cafe	38, Lbh Armenian, George Town	10033780	541507	2	9
+The Mugshot Cafe	302, Lbh Chulia, George Town	10033650	541828	2	9
+Cafe Lagenda	2 Lorong Carnarvon, George Town	10033570	541769	2	9
+Junk Cafe	1, Jalan Pintal Tali, George Town	10033533	541848		9
+Gudang Cafe	5 Gat Lebuh Armenian, George Town	10033873	541395	2	9
+Daddy's Cafe	No. 27/28, Coral Bay, Lumut	10054562	423641	1	9
+De Sundays Cafe	48G, Jalan Kampung Gajah, Butterworth	10037684	542744	2	9
+Antipodean Cafe	20, Jalan Telawi 2, Kuala Lumpur	10167181	313199	2	9
+The Ganga Cafe	19, Lorong Kurau, Kuala Lumpur	10167097	312260	1	9
+Cafe Cafe	24, Jln Rubber Selatan, Kuching	11033319	155091	1	9
+Aud's Cafe	97, Jln Sultan Yussof, Ipoh	10107738	459665	2	9
+Girlie's Cafe	26, Jalan Market, Ipoh	10107755	459595	2	9
+Refuel Cafe	744 Bedok Reservoir Rd,  01-3029 Reservoir Village, Singapore	10392123	133756	2	9
+De Sabai Cafe	4 th. fl. 24 - 26, CENTRE SQUARE, 23, Jalan Kampung Baru, Sungai Petani	10048825	563670	2	9
+Nenda Cafe	N0 57-A, Naga	10042047	624261	2	4
+Caffe Diem	44, Jalan Penjara Lama, Alor Setar	10036353	611769	2	9
+D' Cafe	9, Jalan Kelewang, Johor Bahru	10376974	148490	2	9
+Oliva Cafe	58-1, Jalan PJU 7/16, Petaling Jaya	10160316	316016	1	9
+Ayob Cafe	I-87-G, Jalan Teknologi 3/9, Petaling Jaya	10157509	316547	2	9
+ALLO Café	Lot G-07 & 08, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Batu	10166490	317578	2	9
+Madras Cafe	No. 343, Jalan Ipoh, 51200, Kuala Lumpur, Wilayah Persekutuan, 343, Bandar Kuala Lumpur	10168753	317699	1	9
+Cafe:In House	Unit 1-01, Mercu, 8, Jalan Cendana, Bandar Kuala Lumpur	10170502	315879	2	9
+Breda Cafe	22, Jalan Medan Ipoh 9	10112235	461590	2	9
+D'Timer Cafe	11-G, Blok B, Plaza Wangsa Maju, Seksyen 10, Jalan Maju Ria 2, Setapak	10173520	319136	2	9
+Scottage Cafe	1, Jalan Wangsa Melawati 4, Setapak	10174754	320278	2	9
+The Lord's Cafe	No 4, 1/F,Main Road, Tanah Rata, Cameron Highlands,Tanah Rata	10137897	447095	2	9
+Scott's Cafe	no 24, Jalan Besar, Tanah Rata	10137777	447055	2	9
+Cactissert Cafe	1-01, PEONY SQUARE, Hulu Telom	10142168	454551	2	9
+Crossroads Cafe	320 Orchard Rd, Singapore	10383259	130519	2	9
+Caffe Beviamo	163 Tanglin Rd,  02-127/128, Singapore	10382382	130514	2	9
+Cafe de Paris	313 Orchard Rd,  B1-37, Singapore	10383849	130087	33	9
+Jtown Cafe	220 Orchard Rd, B1-04/05 Midpoint Orchard, Singapore	10383871	130184	1	9
+The Book Cafe	20 Martin Rd,  01-02 Seng Kee Building, Singapore	10383886	129115	2	9
+Memo Cafe	3 Nanson Rd, Studio M Riverside Hotel Robertson Quay, Singapore	10383897	129092	2	9
+Phoon Cafe	7, Jalan Hussein, Ipoh	10108500	459073	1	9
+The Living Cafe	779 Bukit Timah Rd, Singapore	10379645	133108	1	9
+The Lawn Cafe	31 Biopolis Wy,  01-07 Nanos, Singapore	10379237	130447	1	9
+Wang Cafe	1 Jelebu Rd, Singapore	10376410	138011	2	9
+Nature Cafe	Aperia, 12 Kallang Ave, Singapore	10386355	131129	1	9
+Carrara Cafe	2 Jalan Bukit Merah,  01-5148, Singapore	10380697	128656	2	9
+Chopsuey Cafe	10 Dempsey Rd,  01-23, Singapore	10381032	130308	1	9
+Wildseed Cafe	10 Telok Blangah Green, Singapore	10381332	127886	2	9
+Vivavox Cafe	Icon, IBP, 3A International Business Pk, Singapore	10374928	132742	2	9
+Flock Cafe	01-25 Tiong Bahru Estate, 78 Moh Guan Terrace,  01-25 Block 78, Singapore	10383020	128362	2	9
+Jovis Cafe	104 Faber Dr, Singapore	10375667	132055	2	9
+The Coriander Cafe	301 Upper Thomson Rd,  02-08 Thomson Plaza, Singapore	10383083	135503	2	9
+Caffe Zeppin	26 Sin Ming Ln,  01-116 Midview City, Singapore	10383415	135940	1	9
+SOD Cafe	51 Hougang Ave 9,  01-03 Ci Yuan Community Centre, Singapore	10388282	137519	2	9
+Café Iguana	1 Tanglin Rd,  01-02 Rendezvous Hotel, Singapore	10382776	130680	1	9
+Cafe de Muse	350 Orchard Road, Shaw House,  01-K5/K6 Orchard, Singapore	10383121	130566	2	9
+Caffeine Xpress	Willyn Ville, 1 Holland Ave, Singapore	10379535	131026	1	9
+La Cafe & Bar	103 Irrawaddy Rd,  01-07 Royal Square at Novena and Royal Square, Singapore	10384303	132051	1	9
+Sorella Cafe	48, Jalan Indah 28/1, Iskandar Puteri	10364809	146853	2	9
+Curry Cafe	Admiralty Link,  01-13 Curry Café, Singapore	10381544	145519	1	9
+Soil Cafe	Lot A,Unit SL009, Spring Lab, Jalan Ekoflora Utama, Tebrau	10376057	158850	2	9
+The Founders Cafe	Tiong Nam Tebrau, 45, Jln Tiong Emas	10376991	154392	2	9
+Cafe 2000	81 Anson Rd, Singapore	10384503	127384	1	9
+The Mind Cafe	30 Prinsep St,  01-01, Singapore	10384954	129941	2	9
+S-City Cafe	11 Collyer Quay,  03-25 The Arcade, Singapore	10385239	128348	2	9
+Crossings Cafe	01-01 55 Waterloo St, Catholic Centre, Singapore	10385134	129837	2	9
+Cafe Mosaic	76 Bras Basah Rd, Singapore	10385285	129600	1	9
+Caffe Fernet	70 Collyer Quay,  01-05 Customs House, Singapore	10385343	128261	1	9
+Typhoon Cafe	68 Orchard Rd, Singapore	10384499	130066	1	9
+The Larder Cafe	Blk 177 Toa Payoh Central,  01-124, Singapore	10384831	133383	2	9
+The Countryside Cafe	71 Dunlop St, Singapore	10385346	130502	1	9
+Brunches Cafe	96 Rangoon Rd, Singapore	10385399	131464	2	9
+Boon Cafe	2, Blk F Ang Mo Kio Dr,  02-11/12, Singapore	10385734	137905	2	9
+Dahlia Cafe	390 Victoria St,  02-22 Golden Landmark, Singapore	10385780	130164	1	9
+Ai Cafe	74 Horne Rd, Singapore	10386079	131057	2	9
+Hangar66 Cafe	66 Seletar Aerospace View,  66 Level 1 WOA Aviation Hangar, Singapore	10386977	141279	2	9
+Banchong Cafe	1 Kallang Jct, Vanguard Campus, Singapore	10386445	131232	2	9
+Cafe Melba	90 Goodman Rd,  01-56 Block N Goodman Arts Centre, Singapore	10388516	130355	2	9
+Infusion Cafe	2/33, Jalan Seladang, Johor Bahru	10376219	148638	1	9
+Sapa Cafe	25, Jalan Badik 1, Johor Bahru	10376772	148610	1	9
+CC Cafe	Calvary Crown (Ground Floor), TB14846 Tmn Setia, Mile 3,, Jln Chong, Tawau	11790862	426031	2	9
+Bev Cafe	54, Jalan Tan Hiok Nee, Johor Bahru	10376364	145649	33	9
+Yeon Cafe	12, Jalan Perang, Johor Bahru	10377348	148154	2	9
+The Royals Cafe	19 Upper E Coast Rd, Singapore	10392613	131301	1	9
+Café Natsu	283 Joo Chiat Rd, Singapore	10390208	130999	1	9
+Lola's Cafe	5 Simon Rd, Singapore	10388589	136160	2	9
+SK Cafe	City Plaza  04-18/19, 810 Geylang Rd, Singapore	10389330	131510	2	9
+Eggxtra Cafe	30, Jalan Melaka Raya 15	10226010	218472	2	9
+membawang cafe	No. 166, Jln. Bunga Raya, Melaka	10225159	220135	1	9
+Richton Cafe Pte Ltd	476A Pasir Ris Drive 6,  01-600, Singapore	10395766	137526	1	9
+Jacob's Cafe	5 Changi Village Rd,  01-2049, Singapore	10398688	138940	1	9
+Mods Cafe	14, Jalan Tukang Emas, Melaka	10224728	219728	2	9
+The Bark Cafe	1000 Upper Changi Rd N, Singapore	10397374	136235	33	9
+Fika Cafe	25, Jalan Rotan Utama, Batu Pahat	10295439	186348	2	9
+Life Cafe	No. 62, Jalan Padungan, Kuching	11035426	155616	1	9
+Chefway Cafe	4-D, No. 18 & 20, Ground Floor, Lorong Dr. Wong Soon Kai, Sibu	11184344	230053	1	9
+Melt Cafe	Shoplot 212, Lot 7882 Assyakirin Commerce Square, Bintulu	11305503	319756	2	9
+The Bean Cafe	Lot 8-1, Lido Plaza, Jalan Kobusak, Kota Kinabalu	11608276	593671	2	9
+De Kapok Cafe	Simpang 405, Serasa	11503767	501817	1	9
+Brown Cafe Malaysia	Lot 3&4, Jalan Pantai, Kota Kinabalu	11607652	598508	2	9
+Nook Cafe	19, Lorong Dewan, Kota Kinabalu	11607792	598353	2	9
+The Marina Cafe	Near, Jalan Pantai UMS, Kota Kinabalu	11611307	603972	2	9
+Relau Bamboo Cafe	29-1-30, Golden Triangle, Jln Paya Terubung, Bayan Lepas	10027638	533055	1	9
+21 Fusion Cafe	Jalan Tun Dr Awang, Bayan Lepas	10026633	530058	1	9
+Lee Huat Cafe	377B, Jln Masjid Negeri, George Town	10030304	539291	2	9
+Brown Poodle Cafe	B-G, 8 Vantage, Jalan Seri Tanjung Pinang 1, Tanjong Tokong	10030770	545619	1	9
+cafe Acupaday @ i-Santorini	I-Santorini, 8-G-11, Tanjong Tokong Rd	10030857	545413	2	9
+Brussels Beer Cafe	Jalan SS20/27, Petaling Jaya	10162548	313102		9
+Melior Cafe Langkawi	33, Jalan Pandak Mayah 4, Kuah	9985001	632122	1	9
+Mykori Dessert Cafe	54, Jalan Bunga Raya, Tanjung Malim	10151926	368105	33	9
+Moya Cafe MY	70-G, Jalan BPU 1, Puchong	10162085	299517	1	9
+Golden Moon Cafe	LOT 16630, 3442, JLN MERU, BATU 2, Kapar	10144854	307564	2	9
+The Taste Vegetarian Cafe	3rd floor, 35, Lorong Tiara 1a, Kapar	10146906	306391	1	9
+Gallerie Gold Cafe	1, jalan empayar, off, persiaran sultan ibrahin ku 1, Kapar	10145800	305209	1	9
+The Peace Karaoke and Cafe	N 0, S 107-116, 2nd Floor Centro Mall, 8, Jalan Batu Tiga Lama, Kapar	10146296	305162		9
+Blackstone Bakery Cafe	28, Jalan Stesen 1, Klang	10144852	304261	2	9
+Fruity Bakery and Cafe	107, Lebuh Turi, Off, Persiaran Raja Muda Musa, Klang	10142797	302696	33	9
+Canai 15 Cafe	99, Jalan SS 14/1, Subang Jaya	10158637	306707	1	9
+The Foxhole Bakery Cafe	33 Jalan SS 18/1B, Subang Jaya	10158465	307276	2	9
+One Serambi Cafe	1-G, D'bayu Commercial Centre, Jalan Serambi U8/21, Shah Alam	10152820	310341	2	9
+Bucolic Cafe and Catering	Lot 33-1 Block 6, Setia Avenue,, Jalan Setia Prima S U13/S, Shah Alam	10144622	310659	1	9
+Yoohoo Dessert Cafe	282, Jalan Dusun Muda, Kota Bharu	10224718	612645	33	9
+D Apple Cafe	no. 20, Jalan Renang 13/26, Shah Alam	10154481	308832	1	9
+Thong Kee Cafe	35 Jalan 21/1, Petaling Jaya	10162274	310841	2	9
+Kuppi & Sekut Caffe	Lot G-13, I-Residence, Seksyen 4, Persiaran Surian, Petaling Jaya	10158241	315046	2	9
+Deli Cafe & Bakery	Jalan Sepah Puteri 5/1B, Petaling Jaya	10158356	315499	2	9
+Uncle Lim's Cafe	Subang Parade, Jalan Kemajuan Subang, Subang Jaya	10158656	308231	2	9
+Uncle Lim's Cafe	26, Jln 21/19, Petaling Jaya	10162203	310918	1	9
+Little Bally Cafe	58 Jalan SS 15/4, Subang Jaya	10158845	307523	1	9
+Toh Soon Cafe	Lebuh Campbell, George Town	10033207	541882	2	9
+Walnut Cafe & Bar	G-10, Ground Floor, Tower 4 & 5 PFCC, Jalan Puteri 1/2, Puchong	10161579	302738	2	9
+C'est La Vie Cafe	D-24-1, Aurora Walk, Jalan Tecoma 2, Bahau	10239661	280834	2	9
+3 Monkeys Cafe	Jalan Kasuarina 3, Klang	10144923	298958	1	9
+Ipoh Ipoh Cafe	133, Jalan SS 2/6, Petaling Jaya	10161683	311595	1	9
+Eat at J's Cafe	No.28, Jalan SS 23/11, Taman Sea, Petaling Jaya	10161355	311831	2	9
+Hainan Joy Cafe	53, Jln SS 24/8, Petaling Jaya	10161256	311445	1	9
+Molten Chocolate Cafe	100, Jalan SS 21/39, Petaling Jaya	10162146	313369	2	9
+Nota Cafe Restaurant	No. 1-1, First Floor, Jln Anggerik Vanilla BF 31/BF, Shah Alam	10153565	300397	1	9
+Cafe Bistrot David	135, Jln Aminuddin Baki, Kuala Lumpur	10162166	315316	1	9
+Blossom Deli Cafe	12, Jalan SS 2/103, Petaling Jaya	10162552	312659	2	9
+42 House Cafe	42, Jln Besar, Sepang	10171684	264252	2	9
+Little Salty Cafe	Lot 9270 Bukit Ampang Permai, Bukit Ampang, Off, Jalan Hulu Langat, Pandan Indah	10178381	312156	2	9
+Red Card Cafe	17 & 18, Jalan Medan Pusat Bandar 4A, Bandar Baru Bangi	10175600	295896	1	9
+Little White Cafe	11 Jalan Puteri 5A/2, Bangi	10175628	296009	2	9
+MJ Cafe & Restaurant	BG 07, 08, Casa Tropicana, Persiaran Tropicana, Petaling Jaya	10159465	313746	1	9
+Say Cheese Cafe	C-15-1 (Level 1), Shoplot, The Link 2, Jalan Jalil Perkasa, Petaling	10167972	305170	2	9
+Secret Loc Cafe	No.1-G, Jalan Tengah Cheras Selatan 118	10176874	303575	1	9
+Munching Mob Cafe	3-12A, Jalan Jalil Perkasa 14 Bukit Jalil, Petaling	10167606	306180	2	9
+February 18 Cafe	No.42, GF Jalan Lazat 2, Taman Gembira, Petaling	10167963	307742	1	9
+Mangga Vegetarian Cafe	24, Jalan SR 1/9, Seri Kembangan	10170477	304476	1	9
+Viet Pho Cafe	21-G, Jalan Kasturi 1, Cheras	10176922	303893	1	9
+Chars Cafe Ainsdale	28, Jalan Ainsdale 15/4, Seremban	10188618	272698	2	9
+Three Guys Cafe	Block B, Level 2, Unit 2, 14, Jalan Ilmu, Kuala Lumpur	10164948	311811	2	9
+Bubble pastry cafe	13-2, Jln Dataran Jade 1, Kajang	10175938	299350	2	9
+Milk Moustache Cafe	15G, Jalan Putra 2, Bandar Baru Bangi	10177371	297809	1	9
+Valenza Hotel & Cafe	LOT 118, BATU 3, Old Klang Rd, Kuala Lumpur	10167830	311318	4	9
+Charlie's Cafe & Bakery	29, Jalan Bukit Desa 5, Kuala Lumpur	10168552	311072	2	9
+Old China Cafe	11, Jalan Balai Polis, Bandar Kuala Lumpur	10169734	314135	2	9
+Bubble Bee Cafe	139, Jalan Petaling, Bandar Kuala Lumpur	10169791	314170	2	9
+Lim Kee Cafe	1st Floor, 66-68, Jalan Sultan, Bandar Kuala Lumpur	10169859	314381	2	9
+PC Studio Cafe	G-01, GROUND FLOOR, BLOCK A, Petaling Jaya	10162946	313037	2	9
+Q Cup Cafe	72, Jln Imbi, Bandar Kuala Lumpur	10171292	314408	2	9
+Cafe Pizza Sampan	24, Jalan Pandan 3/6a, Ampang	10174206	313550	2	9
+IKEA Restaurant & Cafe	IKEA , Jalan Cochrane, Bandar Kuala Lumpur	10172188	313509	1	9
+Firefly Jetty Cafe	Jeti Kelip-kelip, Jalan Pasar Lama, Nibong Tebal	10047633	516393	2	9
+Madinah Restaurant & Café	16L1, Jalan Putra Sulaiman, Ampang	10175034	315077	1	9
+Kissa Koyotei Cafe	148, Jalan Hutton, George Town	10032764	542175	1	9
+Caffeine Chemistry Coffee	No.27, Nagore Square, Jalan Nagor, George Town	10032629	542134	2	9
+Bricklin Cafe Bar	31A, Jalan Gurdwara, George Town	10032820	541222	2	9
+Bee Hwa Cafe	10, Lebuh Dickens, George Town	10033098	541888	2	9
+Roots Dessert Cafe	56A, Jalan Pintal Tali, George Town	10033419	541709	33	9
+Pinwheel Resto Cafe	461, Lbh Chulia, George Town	10033379	541944	2	9
+Kheng Pin Cafe	80, Jln Penang, George Town	10033286	542055	2	9
+The Daily Dose Cafe	36 Lorong Stewart, George Town	10033739	541940	1	9
+My Own Cafe	2, Cannon St, George Town	10033679	541516	2	9
+Bean Sprout Cafe	35, Jln Masjid Kapitan Keling, George Town	10033879	541816	2	9
+Life Story Cafe	34, Jalan Sejahtera 4, Sitiawan	10067993	420948	2	9
+Idli Only Cafe	64 Jalan Maarof, Kuala Lumpur	10167230	313244	1	9
+Citrus Cafe and Restaurant	Lot 2F-25A, 2nd Floor 2, No.2, Bangsar Village, Jalan Telawi 1, Kuala Lumpur	10167135	313043	2	9
+L's Fusion Cafe	117, Lengkok Desa Rishah 1, Ipoh	10104586	458478	1	9
+Ipoh Station Cafe	23, Medan Stesen 18/16, Ipoh	10106716	454712	1	9
+De Cafe & Rest House	35, Jalan Sultan Iskandar, Ipoh	10107802	459506	2	9
+Sojourn Beds & Cafe	54, Jalan Kota, Taiping	10074243	485279	4	9
+The Gate Cafe • Taiping	Jalan Kampung Maharaja Lela, Taiping	10074416	485035	2	9
+Ezy Delites Cafe	43, Lorong BLM 1/1, Sungai Petani	10049344	568354	2	9
+Country Road Cafe	116, Jalan Mawar 2/3, Sungai Petani	10048045	563950	2	9
+Omak Restaurant and Cafe	8-1, Jalan PJU 7/16a, Petaling Jaya	10160321	315971	1	9
+Pasta Boy Cafe	G18, Jalan PJU 8/3a, Petaling Jaya	10160786	316505	2	9
+Medal Mad Cafe	101G, Jln Rimbunan Raya 1, Batu	10164887	321162	2	9
+Kim & Savini Cafe	11A TKT, 1, Jalan Ambong Kiri 2, Batu	10164749	321036	2	9
+Popo Steamboat Cafe	No. 12, Jalan 7/32A, TSI Business Park, Off 6.5 Mile Jalan Kepong, Batu	10164847	320481	1	9
+Ra.Ft Cafe-Bistro	Lot G16 & G17, Ground Level, Arcoris Plaza, 10 Jalan Kiara, Kuala Lumpur	10165223	316895	1	9
+The Black Cat Cafe	Unit B-00-11, Viva Residency Jalan Suppiah Pillay, Off, Jln Sultan, Bandar Kuala Lumpur	10168499	317791	1	9
+Uncle Ron Cafe	41, Jalan Besar Selayang Baru, Batu Caves	10167308	324793	1	9
+ORCHID's Library CAFE	1 Jalan Gombak, Setapak	10170337	320404	2	9
+Dimsum Cafe Greentown	10 Persiaran Greentown 4, Ipoh	10109248	459885	2	9
+Maria's Steak Cafe	60, Persiaran Greentown 1, Ipoh	10109576	459874	1	9
+Damai Studio and Cafe	23, Jalan Damai, Bandar Kuala Lumpur	10171749	316506		9
+Butter Joe Cafe	25, Jalan Sri Ampang 1, Ipoh	10112754	458122	1	9
+Joya Onsen Cafe	511 Upper Jurong Rd,  01-06, Singapore	10368254	132962		9
+Drips Bakery Cafe	71 Seng Poh Rd,  01-37, Singapore	10383253	128440	33	9
+Cedele Bakery Cafe	290 Orchard Rd, B1-09 Singapore Paragon Shopping Centre	10383559	130385	33	9
+West Co'z Cafe	154 W Coast Rd  02-23 West Coast Plaza, Singapore	10376575	130351	1	9
+Cafe on the Ridge	9 Kent Ridge Dr, Singapore	10377274	129331	1	9
+ABOF Desserts Cafe	10, Jalan Raja Ekram, Ipoh	10108524	459544	2	9
+Hard Rock Cafe	Lot 2-B2 Lot2-B2, Residensi & Hotel Marina Resort, Pinetree Hotel, Iskandar Puteri	10365527	141235	1	9
+Time Table Cafe	Jurong West Street 41,  01-726, Singapore	10371977	135066	2	9
+Whiskit Bakery and Cafe	11 Biopolis Wy,  01-08, Singapore	10379194	130444	33	9
+Cafe Melba at Mediapolis	1 Stars Ave,  03-01 Mediacorp, Singapore	10379234	129594	2	9
+Gambateh Cafe 甘巴茶一號店	Brickworks Estate, 1 Jalan Bukit Merah, Singapore	10380778	128656	2	9
+Lucky Saigon Cafe	358 Tanglin Rd, Singapore	10381509	129451	1	9
+Saizeriya Ristorante E Caffe	190 Toa Payoh Central, Singapore	10384962	133310	1	9
+Sunset Railway Cafe	41 Sunset Wy, Singapore	10376751	132365	2	9
+Han Bing Cafe	10 Jln Serene,  01-08, Singapore	10381356	132238	2	9
+Korat Thai Cafe	400 Orchard Rd,  03-28 Orchard Tower, Singapore	10382915	130688	1	9
+5 The Moments Cafe	73 Tg Pagar Rd, Singapore	10384377	127807	2	9
+IT Roo Cafe	17, Jalan Dhoby, Johor Bahru	10376357	145684	2	9
+客家小食馆 KeJia Cafe	340 Jalan Kenanga 29/9, Kulai	10361701	164268	2	9
+George & Dragon Cafe	No. 1 & 3, Jalan Glasiar, Johor Bahru	10372601	148762	2	9
+Tiffany Cafe and Restaurant	60 Eu Tong Sen Street, Level 2 Furama City Centre, Singapore	10384449	128649	1	9
+Ellenborough Market Café	20 Merchant Rd, Singapore	10384550	128875	1	9
+Japan Rail Cafe	5 Wallich St,  01 - 20 Guoco Tower, Singapore	10384570	127669	1	9
+Lucky Cafe-Restaurant	17 N Canal Rd,  1st Floor, Singapore	10384838	128638	2	9
+Asian Market Cafe	80 Bras Basah Rd, Level 2 Fairmont, Singapore	10385378	129427	1	9
+Dallas Cafe & Bar	2 Bayfront Ave,  01 - 85 The Shoppes at Marina Bay Sands, Singapore	10385909	128488	2	9
+Twenty Eight Cafe	28 Wilkie Rd,  01-02,03,04, Singapore	10384879	130210	2	9
+Tims Restaurant & Cafe	95 Lor 4 Toa Payoh,  01-52, Singapore	10384899	133925	1	9
+Pine Tree Cafe	190 Middle Rd,  02-13/21 Fortune Centre, Singapore	10385216	130035	1	9
+The Living Room Cafe	4 Bishan St. 13, Singapore	10385467	134723	2	9
+Froz Bakery Cafe	443 Ang Mo Kio Ave 10,  01-1229, Singapore	10385508	136627	33	9
+Meomi Cat Cafe	668 N Bridge Rd, Singapore	10385829	130158	33	9
+Leva Leur Cafe	110, Jln Sierra Perdana 4/1, Masai	10386636	147608	1	9
+Sun Ray Cafe	79 Brighton Cres, Singapore	10387125	136315	2	9
+Hainan Street Café	5 Stadium Walk,  01-42 Leisure Park Kallang, Singapore	10387663	130215	2	9
+Knots Cafe and Living	160 Paya Lebar Rd,  01-07 Orion@Paya Lebar, Singapore	10389012	132934	2	9
+Golden Kim Cafe	33, Jalan Permas 9/5, Masai	10381972	149871	2	9
+Into The Woods Cafe	26 Jln Kelulut, Singapore	10387558	138335	2	9
+Vegetarian Express Cafe	205 Hougang St 21,  02-22 Heartland Mall, Singapore	10388513	135935	1	9
+Marie's Lapis Cafe	537 Bedok North Street 3,  01-575 Kaki Bukit Mall, Singapore	10392442	133190	1	9
+Botanist Veggie Cafe	41&43, Jalan Melaka Raya 8	10226099	218302	1	9
+Bica and Co Courtyard Cafe	212, Jln Parameswara, Melaka	10225858	218897	1	9
+Dutch Harbour Cafe	No. 14 A&B, Jalan Laksamana, Melaka	10225015	219537	1	9
+Ban Kheng Cafe	25, Jln. Bunga Raya, Melaka	10225074	219684	2	9
+Mondrian Restaurant Cafe	No. 6, Jalan Tun Abdul Razak-Ayer Keroh Taman Delima Raya Bandar, Bukit Baru	10227561	223030	2	9
+Forest4 Darts Cafe	1 Pasir Ris Cl,  01-313 E!Avenue Begonia, Singapore	10395492	137591	2	9
+The Old Mark Cafe	39, Jln KSB 11, Melaka	10223552	219524	2	9
+Saigon Ivy Cafe	15 Jalan KL 3/15, Seksyen 3, Melaka	10223692	219508	1	9
+Vspace Guesthouse and Cafe	94, Jalan Kampung Pantai, Melaka	10224836	219753	2	9
+Limau Limau Cafe	9, Jalan Hang Lekiu, Melaka	10224715	219663	2	9
+The Daily Fix Cafe	55, Jalan Hang Jebat, Melaka	10224680	219635	2	9
+Calanthe Art Cafe	11, Jalan Hang Kasturi, Melaka	10224731	219537	2	9
+Hub and Spoke Cafe	60 Airport Boulevard  01-T2S-02, Singapore Changi Airport	10398742	135105	2	9
+Mulut Cafe & Dessert	No66, jalan bunga tanjung, Tampin	10223335	247145	2	9
+林記 • Limteh Cafe	67A, Jln Besar, Rengit	10314465	168100	2	9
+Tosuto Bakery Cafe	27-1, Mentakab	10235051	348183	1	4
+Tuned Up Cafe	No 12, 8, Jalan Bukit Keramat, Mentakab	10235207	348042	1	9
+KOFEE BREW Cafe	Lot 2196-B kg kota, jalan masjid kota	10222713	608398	2	9
+D'Layaran Hotel and Cafe	kilometer 2, Jalan Sabak, Rompin	10347177	280024	4	9
+Micasa Cafe by the River	c/o, Mega View Hotel, Lot 567, Jalan Besar, Kuantan	10332922	380566	2	9
+Green Life Cafe	no 49a, Jalan Genuang, Segamat	10282568	250032	2	9
+Egg Toast Cafe	32, Jln Utama 3/3, Segamat	10282164	251388	2	9
+Baek Cafe Bistro	lot 408, Tenglu	10381917	247243	1	9
+The Brick Lane cafe	T 809, Seksyen 27, Tingkat Bawah, Jalan Sri Cemerlang, Kota Bharu	10224635	612954	2	9
+Witchery Ider Cafe	B-132, Lorong Galing 2, Jalan Beserah, Kuantan	10333168	382169	1	9
+Bayou Beach Cafe	Penarik Beach, 4074, Jalan, Caluk	10282411	559774	2	9
+b twelve Cafe	b12, Lrg Air Putih 2, Kuantan	10333739	382723	1	9
+Wok and Grill Cafe	Sebaris Dengan Tabung Haji, Kerteh	10344269	450397	1	9
+Old Mum Cafe	no22 pasar siburan batu 17 jalan kuching serian siburan	11040453	136115	2	9
+Choon Hui Cafe	34, Jalan Ban Hock, Kuching	11035431	155278	2	9
+Tok Janggut Cafe	Kuching	11035494	154531	1	4
+Chong Choon Cafe	275, Jalan Chan Chin Ann, Kuching	11035555	155714	2	9
+Foochow Estay Cafe	71, Jln Padungan, Kuching	11035484	155627	1	9
+Toast Bread Cafe	Kuching	11033780	152969	1	4
+Sunnydale 1928 Cafe	172, Rock Road, Kuching	11034135	153079	2	9
+Big Head Cafe	256, Lor Uplands 7, Kuching	11035368	153505	2	9
+Quan Yuan Cafe	Jalan Wan Alwi, &, Lor Wan Alwi 5, Kuching	11036743	153047	2	9
+One Roof Cafe	Jalan Tasik, Kota Kinabalu	11608070	595482	1	9
+Mas Corner Cafe	17, Ground Floor, Lorong Kampung Datu 3a, Sibu	11182218	229287	2	9
+C.C.S One Cafe	Lot 69 & 70, Jalan Canna, Tabuan Jaya, Tabuan Tranquility, 93350, Kuching	11038705	151520	2	9
+Sau Bao Cafe	1098, Jalan Permaisuri, Miri	11398856	439974	2	9
+Rise and Shine Cafe	Lot 955, Mayflower Commercial Building, Jalan Kwangtung, Miri	11398881	439381	2	9
+Chapter One Cafe	Lot 2288, Jalan Marina 2 1, Marina Square 2 Marina Parkcity, Miri	11398098	439227	2	9
+X.Street Cafe & Dine	A-G-01, MIRI TIMES SQUARE	11398427	439289	2	9
+Wind Meal Cafe	Ewe Hai St, Kuching	11034756	155774	2	9
+Fairland Hidden Cafe	No 64, Carpenter St, Kuching	11034676	155797	2	9
+Route 66 Cafe	Lot 1401 Of Parent Lot 991, Jalan Agama, Miri	11400793	447331	2	9
+Lupa Café Lounge	Lot 2, Ground Floor, Wisma HCS, Jalan Kolam, Kota Kinabalu	11608594	596160	2	9
+来客 Light Cafe	PHASE 11A, KK City, NO. G75, GROUND FLOOR, Kota Kinabalu	11607251	597561	1	9
+Cafe On Fifty5	1st Floor, 55, Jalan Gaya, Kota Kinabalu	11607865	598679	2	9
+Hanakoya Flower Café	5, Lor Metro 3, Kota Kinabalu	11611327	597626	2	9
+3 Leg Cat Cafe	The Golden Triangle, 29-1-62, 11900, Jln Paya Terubung, Bayan Lepas	10027563	533237	2	9
+Bark and Bean Pet Cafe	18, Jalan Pantai Jerjak, Bayan Lepas	10030215	534459	2	9
+Joies Sourdough Bakery Cafe	32 Jalan Moulmein, George Town	10031197	542959	2	9
+Sea Pearl Lagoon Cafe	"338, Jalan Tokong Thai Pak Koong", Tanjong Tokong	10030792	546390	1	9
+Doi Chaang Caffe Taipan	7-G, Jalan USJ 10/1c, Subang Jaya	10158524	304843	2	9
+Meeples - European Boardgame Cafe	64-1, Jalan SS 15/4d, Subang Jaya	10158988	307362	2	9
+Wake Me Up Cafe	117 Jalan SS 2/6, Petaling Jaya	10161644	311592	2	9
+Yin's Sourdough Bakery and Cafe	11 Pesara Claimant, George Town	10033486	541676	2	9
+Say Yes Express Cafe	97, Jalan SS 21/37, Petaling Jaya	10162379	313442	1	9
+Fluffed Cafe and Dessert Bar	55 Jalan 20/7, Petaling Jaya	10162691	311004	2	9
+BigCoffee Cafe Taman Seroja	No. 27, Jalan Seroja 4, Taman Seroja, Bandar Baru Salak Tinggi	10173039	282680	2	9
+Blackwood Cafe Petaling Jaya	A-01-05, Eve Suite, Jalan PJU 1A/41, Petaling Jaya	10159126	311297	2	9
+Cook For You Cafe	23, Jalan PSK 9, Seri Kembangan	10169794	301549	1	9
+Denali & Pinnacles the Wanderer's Cafe	Lot 1-4, Tingkat 1, Pusat Perniagaan Seksyen 3, off, Jalan 3/70, Bandar Baru Bangi	10177538	293782	2	9
+Brew N Bloom Cafe	Link Highway, Lot 37889, Puchong, Sungai Besi, Mukim, Petaling	10166828	305152	2	9
+New Chapter by The Owls Cafe	Calvary Convention Centre, 1, Jalan Jalil Perkasa 1, Petaling	10168053	305056	2	9
+Piu Piu Piu Cafe	80A, The ZhongShan Building, Jalan Rotan, Bandar Kuala Lumpur	10169701	313779	2	9
+Three Years Old Cafe	1, Jln Sin Chew Kee, Bandar Kuala Lumpur	10170509	314348	2	9
+Kohii Board Game Cafe	78-1, Lintang Sungai Pinang, Jelutong	10031943	540274		9
+Tong Lek 8 Cafe	156, Jln Macalister, George Town	10032403	541636	1	9
+Moody Cow Dessert Cafe	170, Jalan Transfer, George Town	10032999	541948	2	9
+Hanakoya Flower Café Penang	83 Jalan Muntri, George Town	10033504	542014	2	9
+20 Chulia Lane Cafe	20, Lorong Chulia, George Town	10033762	541890	2	9
+Jawi House Cafe Gallery	85, Lbh Armenian, George Town	10033660	541565	2	9
+Utoo Boho Cafe & Patisserie	156, Victoria St, George Town	10033881	541335	2	9
+Two Frenchies Cafe Bistro	36, Lebuh Bishop, George Town	10034173	541859	1	9
+Gridiron Sports Cafe and Lounge	11 & 15, Jalan Telawi 2, Kuala Lumpur	10167167	313225	24	9
+V-Nest Concept Cafe	27 & 29, Jalan Bandar Timah, Ipoh	10107706	459359	2	9
+Galaxy X Cafe & Bistro	No 38 Tingkat Bawah Jalan Seroja 1, Persiaran Amanjaya 2, Sungai Petani	10051823	569957	2	9
+Pesto Cafe Sungai Petani	40, Jalan Cempaka 1, Sungai Petani	10050827	567100	1	9
+Art Nature Gallery Cafe	Pekan Melayu, 46, Jalan Sultan Muhammad Jiwa, Alor Setar	10036434	611687	2	9
+Farm Ville Cafe and Homestay	11304, Jalan Tepi Sawah, Sekinchan	10111098	350088	4	9
+Metalcube 1008 Cafe & Bistro	62, Jalan 8/62A, Bandar Menjarala, Batu	10162997	319248	1	9
+文記冰室 Man Kee Cafe	5 Jalan Metro Perdana 7, Batu	10164338	321737	2	9
+AA Lucky 8 Cafe	8G, Jalan Bandar Rawang 12	10157588	331930	1	9
+Sausage KL Cafe and Deli	G5 Holiday Place Hotel, Jln Ampang, Bandar Kuala Lumpur	10172666	315959	1	9
+STG Tea House Cafe	2 Jalan Taman Kinta, Ipoh	10109391	458795	2	9
+Happy Lili Café 莉莉茶冰室	435 Orchard Rd,  01-42/49/50 Wisma Atria, Singapore	10383314	130372	2	9
+Little Part 1 Cafe	54 Blair Rd,  01-01, Singapore	10383576	127589	2	9
+Rod Dee Thai Cafe	5 Teo Hong Rd, Singapore	10384075	128038	1	9
+Tong Xin Yuan Cafe	990, Jalan Pasir Pinji 10, Ipoh	10108768	457595	1	9
+Victory Boat Noodle Cafe	144 Upper Bukit Timah Rd,  01-09 Beauty World Centre, Singapore	10377608	134237	1	9
+Menage Cafe - Pet Friendly	6 Sin Ming Rd,  01-01/02, Singapore	10383626	135298	33	9
+Good Morning Nanyang Cafe	14 Scotts Rd,  02-23 Far East Plaza, Singapore	10383378	130684	2	9
+Wala Wala Cafe Bar	31 Lor Mambong, Singapore	10379443	131164		9
+Cheval Cafe Bar Bistro	1 Equestrian Walk, Singapore Turf Club Riding Centre	10376749	142817	1	9
+Anglo Indian Cafe & Bar	1 Shenton Wy,  01-08, Singapore	10385038	127907	1	9
+Sofra Turkish Cafe & Restaurant	6 Raffles Boulevard  03-129A, Level 3 Marina Square, Singapore	10385760	129110	1	9
+New Green Pasture Cafe	190 Middle Rd,  04-22 Fortune Centre, Singapore	10385225	130031	1	9
+Hot Spot Cafe Restaurant	175 Bencoolen St, Singapore	10385244	130278	1	9
+Super Dario Lasagne Cafe	City Square Mall, 180 Kitchener Rd, Singapore	10385675	131134	1	9
+Fika Swedish Cafe and Bistro	257 Beach Rd, Singapore	10385993	130036	1	9
+Happy Daze Bistro Cafe	11 Maju Ave, Singapore	10386552	136533		9
+Chat and Chow Poolside Cafe	401 MacPherson Rd, Level 4, Singapore	10387945	133175	2	9
+Sama Restaurant and Cafe Dining	36, Jln Beringin, Johor Bahru	10376202	149016	1	9
+Next Door Spanish Cafe	699 E Coast Rd, Singapore	10392224	131194		9
+Different Taste Cafe and Restaurant	111 Frankel Ave, Singapore	10391942	131428	1	9
+Hard Rock Cafe Melaka	28, Lorong Hang Jebat, Melaka	10224863	219503	2	9
+Fullhouse Recipe Cafe Restaurant	No32, Jalan pegaga, Batu Berendam	10224129	226020	1	9
+7th Heaven KTV and Cafe	1/A Tampines Street 92,  03-02 SAFRA Tampines, Singapore	10394178	134453		9
+D Arts Extra Cafe	NO. 10, Jalan KSB 16, Melaka	10223419	219516	2	9
+Intan's Oven Bakery & Cafe	No. 3, Bangunan LKNP, Jalan Besar, Kuantan	10332870	380583	2	9
+D'Syaz Cafe Maggi Ketam	Jalan Pauh Belukar, Badang	10226363	618592	1	9
+James Brooke Bistro & Cafe	Waterfront, Jalan Tunku Abdul Rahman, Kuching	11034935	155751	2	9
+Crumb Artisan Bakery and Cafe	D-G-13A Miri Times Square	11398580	439320	2	9
+Victoria Beer House Lounge and Cafe	No 3&5, Lrg Batu Nilam 21C, Klang	10144206	299870		9

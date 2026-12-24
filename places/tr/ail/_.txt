@@ -1,0 +1,401 @@
+#3_65_83 3_58_81 3_67_72 3_54_77 3_53_80 3_54_76 3_53_79 3_61_82 3_52_76 3_53_76 3_52_80 3_57_82 3_51_80 3_56_82 3_54_75 3_54_81 3_52_79 3_69_79 3_82_78 3_53_78 3_72_82 3_55_79 3_79_82 3_61_73 3_52_78 3_52_81 3_53_81 3_53_83 3_53_82 3_52_82 3_58_80 3_56_73 3_55_73 3_57_73 3_59_72 3_59_73 3_58_73 3_73_75 3_80_75 3_61_77 3_82_79 3_76_76 3_59_81 3_54_83 3_57_81 3_65_79 3_55_76 3_64_75 3_65_75 3_60_75 3_56_75 3_58_72 3_60_72 3_62_73 3_71_83 3_63_73 3_64_72 3_65_72 3_65_73 3_66_73 3_54_74 3_62_81 3_68_72 3_66_72 3_68_73 3_64_73 3_69_73 3_58_82 3_73_81 3_70_73 3_71_77 3_85_75 3_84_80 3_80_81 3_68_78 3_55_75 3_71_73 3_75_74 3_71_72 3_53_77 3_58_75 3_54_79 3_56_80 3_57_80 3_54_80 3_61_79 3_54_78 3_67_82 3_60_81 3_60_79 3_57_78 3_73_72 3_71_81 3_55_74 3_55_80 3_74_74 3_61_75 3_55_77 3_59_80 3_55_78 3_54_82 3_57_76 3_56_74 3_56_76 3_56_77 3_68_77 3_74_81 3_57_75 3_69_82 3_58_76 3_56_78 3_56_79 3_55_81 3_57_79 3_57_74 3_70_74 3_75_81 3_68_75 3_55_82 3_55_83 3_56_83 3_62_76 3_73_74 3_59_74 3_58_74 3_59_75 3_69_83 3_61_74 3_60_74 3_63_75 3_62_75 3_63_82 3_63_74 3_79_78 3_59_78 3_64_74 3_58_77 3_60_76 3_60_77 3_58_78 3_59_77 3_59_76 3_59_79 3_58_79 3_86_79 3_62_82 3_61_76 3_62_77 3_62_78 3_62_79 3_75_82 3_64_79 3_60_78 3_65_77 3_64_76 3_66_74 3_68_74 3_69_74 3_66_76 3_68_76 3_86_77 3_67_76 3_67_75 3_69_75 3_69_77 3_70_77 3_70_76 3_71_76 3_71_75 3_71_74 3_70_75 3_67_77 3_67_78 3_67_79 3_69_78 3_68_79 3_70_79 3_66_79 3_72_72 3_74_73 3_82_76 3_65_82 3_60_80 3_59_82 3_65_80 3_61_81 3_61_80 3_64_80 3_63_80 3_62_80 3_63_81 3_66_80 3_67_80 3_67_81 3_69_81 3_60_82 3_83_75 3_88_79 3_64_81 3_64_82 3_65_81 3_66_81 3_66_82 3_68_82 3_70_82 3_70_81 3_72_73 3_72_74 3_71_80 3_71_82 3_72_78 3_72_80 3_72_81 3_73_80 3_72_76 3_73_73 3_73_79 3_73_82 3_74_78 3_74_82 3_74_79 3_74_76 3_74_77 3_64_83 3_75_75 3_75_76 3_76_75 3_76_77 3_77_76 3_77_75 3_77_74 3_78_76 3_78_77 3_77_73 3_78_73 3_79_74 3_81_74 3_77_78 3_78_79 3_79_79 3_80_77 3_81_75 3_79_77 3_79_76 3_82_75 3_75_79 3_76_81 3_67_83 3_68_83 3_70_84 3_70_83 3_81_77 3_77_81 3_78_81 3_79_81 3_77_82 3_78_82 3_80_79 3_80_80 3_80_82 3_81_82 3_81_81 3_82_81 3_81_79 3_76_80 3_76_79 3_82_82 3_82_74 3_82_77 3_83_77 3_84_76 3_84_77 3_84_75 3_84_74 3_83_80 3_85_80 3_85_79 3_85_77 3_86_80 3_87_78 3_87_77 3_86_76 3_83_81 3_86_81 3_83_82 3_84_82 3_85_82
+Emlakçı Aile	Yoğurthane Sk. No:10, Bandırma	2796919	4035181		9
+Koçman Aile Restaurant	Çitgöl kaplıcaları, Simav	2896772	3913368	1	9
+Değirmendere Aile Restoranı	Değirmendere Cd. No:40, Uşak	2936744	3867148	1	9
+Kaya Aile Çay Bahçesi	Barbaros, Kaya Aile Çay Bahçesi, Barbaros mah. Troya Cd, Kayalar Sk., Çanakkale	2641945	4014271	2	9
+Yancıkçışahin Aile Sağlığı Merkezi	Atatürk Blv No:10, Edirne	2656973	4166983	6	9
+Yakamoz Aile Balık Restaurant	SERİNEVLER MEVKİİ NO:3/1, Karataş	3537870	3655838	1	9
+Asmaaltı Aile Çay Bahçesi	Hacı Ali Obası Cd. No:92, İncirliova	2771505	3783892	2	9
+Teleferik Aile Çay Bahçesi	Sakarya Cd. No:135/1, Balçova	2704357	3838739	2	9
+Kiraz Aile Çay Bahcesi	Birecik	3797532	3702441	2	4
+Hacıoğlu Aile Çay Bahçesi	Ebru Çay Ocağı, Değirmen Caddesi 13, Söke	2800878	3768530	2	9
+Mega Yıldız Aile Lokantası	Cumalı Cd, Karesi	2788922	3964891	1	9
+Meshur Cardak Aile Koftecisi	Mahallesi, Başkomutan Cd No:50, Silivri	2824631	4107373	1	9
+Sarayburnu Aile Çay Bahçesi	Kennedy Cad. No:8, Fatih	2898568	4101746	2	9
+Pinar Aile Iskembe Salonu	Atatürk Cd. No:134 D:B, Kartal	2920359	4091496	1	9
+Samsun Aile Balik Restauranti	Fuar Caddesi 1, İlkadım	3633282	4130054	1	9
+Sırt Aile Dinlenme Tesisleri	Akpınar Mah. Sırt Mezraası, Düzköy	3953324	4089760	1	9
+Akyazı Aile Sağlık Mer.	817. Sk, Altınordu	3791046	4098187	6	4
+Tekirağaç Cafe ve Aile Çay Bahçesi	Tekirdağ Sahil Çocuk Parkı Yanı, Süleymanpaşa	2751731	4097562	2	9
+Özel Çukurova Aile Danışma Merkezi	G2 Göktekin Apartmanı, 79141. Sk. No:57, Çukurova	3530598	3704528		9
+Son Çare Deluxe Aile Restaurant	Yozgat Sorgun Bahadın	3529825	3967366	1	9
+Yeşil Çağlayan Aile Piknik Alanı	Der, Riva Cd, Beykoz	2917762	4117215	4	9
+Mavi Selvi Aile Çay Bahcesi	Bekir Bereket Sokak 15/1, Antakya	3621019	3636524	2	9
+ŞİMAL OTEL ( Alkolsüz Aile Oteli )	Karadeniz Cd. No:5/102, Rize	4052925	4102516	4	9
+Ardeşen Belediyesi Aile Çay Bahçesi	Deniz Mah. Karadeniz Sahil Yolu üzeri, Ardeşen	4097602	4119319	2	9
+Burdur Aile ve Sosyal Hizmetler İl Müdürlüğü	Stadyum Cd. No:27, Burdur	3027655	3772061		9
+Yıldız Tepe Hasbahçe Aile Çay Bahçesi	Benlioğlu Sk, Tokat	3656189	4029023	1	9
+Van Aile ve Sosyal Hizmetler İl Müdürlüğü	Halilağa Mahallesi Gölbaşı 1. Sk. No: 14 İpekyolu	4337272	3849795		9
+Akman Aile Kebap Salonu Öz Burdur Şiş	Sakarya Bulvarı 42, Kepez	3067513	3692117	1	9
+Ailem Lokantasi	Handan Sk. 16/A, Altıeylül	2788975	3963554	1	9
+Aile Ocakbaşı	Çınarlı cad, Salihli	2814709	3848250	1	9
+Aila İstanbul	Zes, 85, Şişli	2900047	4106528	1	9
+Ailem Köfte	Beyşehir Cd. No:211, Meram	3244428	3787986	1	9
+Yoruk Aile Evi	Yağcılar, Yolu, İzmir	2670911	3824417	1	9
+Irmak AİLe PansİYonu	İsmail Gül Sokak 13, Eceabat	2636083	4017662	4	9
+Kutlu Aile Pansiyon	İsmet paşa cd. 5. Sk No.13, Edremit	2675410	3956624	4	9
+Şalambar Aile Restoran	Şht. Polis Cemal Ilgaz Cd, Akhisar	2783668	3891882		9
+Etkin Aile Restoran	Kaplıcalar Cd. No:18, Gönen	2765275	4011305	1	9
+Buhara Aile Lokantası	Mahallesi, Mekik Sk. No:6, Karesi	2788243	3964648	1	9
+Aile Balık Sofrası	Gedikler Cd. No:32, Eşme	2895997	3839824	1	9
+Esinti Aile Pastaneleri	Söylemez Cd. 1a, Sarıgöl	2869246	3823982	33	9
+Zirve Aile Restaurant	Ovacık Yaylası, Kemalpaşa	2816459	3804976	1	9
+Filiz Aile Lokantası	Ekin Sk, Karesi	2788720	3965504	1	9
+Bağış Aile Kasabı	MAH 1 Cad No: 4 D:C, Çerkezköy	2800054	4128328	33	9
+Nişantaşı Aile Hekimliği	Poyracık Sok. 31a, Şişli	2899575	4105214	5	9
+Tadim Aile Lokantası	Cumhuriyet Cd, Gölhisar	2950897	3714538	1	9
+Gar Aile Parkı	Bent Sk. No:50, Dinar	3015759	3806569	20	9
+Konak Aile Lokantası	Beşçeşmeler Sk. No:14, Maltepe	2912902	4092187	3	9
+Subayevleri aile hekimliği	Sandalcı Sokak, Keçiören	3287534	3997150	6	9
+Aile Kasabı 2	Gençosman Mahallesi Toki Konutları, Bayburt	4022815	4025232	1	9
+Kulakkaya Aile Sofrası	Giresun Yavuzkemal Kulakkaya Yaylası, Dereli	3833929	4069954	1	9
+Çınaraltı Aile Çay Bahçesi	Abdipaşa Beldesi, Ulus	3255893	4151756	2	9
+Esentepe Aile Saglik Merkezi	Şevket Dağdeviren Sk. No:3, Edirne	2659528	4165945	6	9
+Binevler Aile Sağlık Mrk.	İlhami Ertem Cd. Pk:22030, Edirne	2658556	4166459	6	9
+Zehra Koz Aile Hekimligi	Sütçüler Caddesi 242, Kepez	3072305	3693917	5	9
+Mavi Sofra Aile Restaurant	Binali Yıldırım Caddesi 5, Erdemli	3431398	3660239	1	9
+Demirtas Aile Sagligi Merkezi	Demirtaş Yolu, Alanya	3219028	3642731	5	9
+ÇAmlibel AİLe SaĞLiĞI Merkezİ	4312. Sokak 4A, Akdeniz	3462187	3679197	6	9
+Serintepe Aile Balık Restoran	Karataş	3537794	3655762	1	4
+Bahçelievler Aile Sağlığı Merkezi	502/4. Sk. No:24, Konak	2712172	3840273	5	4
+Tire Toptepe Aile Gazinosu	Tire	2774522	3808295	1	4
+Nar Aile Cay Bahcesi	Kalfaköy, Efeler	2784807	3787228	2	9
+Kafkas Aile Çay Bahçesi	Ören Sk. No:8, İnegöl	2950841	4006938	2	9
+Çamlik Aile Çay Bahçesi	Onur Sk. No:17, Tekkeköy	3645509	4121956	2	9
+Sedir Aile Çay Bahcesi	Hisarönü 904. Sokak No: Z 21, Konak	2713399	3842190	2	9
+Etibank aile çay bahçesi	Mustafakemalpaşa	2839981	4004160	2	4
+Tatlısu Aile Çay Bahçesi	Erdek	2792132	4040854	2	4
+Santur Aile Cay Bahcesi	Uludağ Yol, Osmangazi	2902256	4018081	2	9
+Zirve Aile Çay Bahçesi	Eşrefiler Cd. No:7, Yıldırım	2906358	4017665	2	9
+Yenibağlar Aile Sağlığı Merkezi	Yakut Sk. NO:36, Osmangazi	2897273	4025595	6	9
+Baglarbası Aile Sagligi Merkezi	Köyiçi, Osmangazi	2899052	4023264		9
+Yeşilköy Aile Sağlığı Merkezi	553 Sk. No:1, Merkezefendi	2905555	3774440	5	4
+Moda Aile Çay Bahçesi	Park İçi Yolu, Kadıköy	2902098	4098064	2	9
+Korcan Aile Cay Bahcesi	Harem Sahil Yolu Cd. No:4, Üsküdar	2900855	4101977	2	9
+Koşuyolu Aile Sağlığı Merkezi	Cevat Paşa Sk. No:4, Kadıköy	2903979	4101112		9
+Ikinci Bahar Aile Lokantasi	sehitler parkı, Gölhisar	2951252	3715025	1	9
+Muhtarın yeri aile restorant	Burdur Fethiye Yolu	3017157	3767085	1	9
+FatİH AİLe SaĞLiĞI Merkezİ	1905. Sk, Pamukkale	2910252	3776504	6	4
+Bağlar Aile Sağlığı Merkezi	2742. Sk. Belediye Sosyal Tesisleri, Isparta	3054692	3776529	5	9
+Gökkuşağı Aile Dinlenme Tesisleri	Konya Caddesi 42, Sarayönü	3240038	3820345	1	9
+Yavuzlar Aile Sağlığı Merkezi	Kışla Cd. No:253, Yüreğir	3534249	3699961	5	9
+Selcuklu Aile Saglik Merkezi	Caymaz Sk. NO:24, Melikgazi	3547045	3869464		9
+Fatih Aile Çay Bahçesi	Mehmet Özhaseki Bulvarı, Tennuri Sk. No:9, Melikgazi	3551571	3863083	1	9
+Kestel Aile Çay Bahçesi	Aile Parkı, Kestel	2921317	4019986	2	9
+Aycan Aile Çay Bahçesi	Cümlekapı Cd. 2-1, Yıldırım	2908178	4018967	2	9
+Yenisehir Aile Saglik Merkezi	Kardelen Sk. No:4, Pendik	2929281	4092362		9
+Ekrem'in Aile Piknik Yeri	Paşa Mandıra Cd. No:25, Beykoz	2923013	4119225	1	9
+Ulutaş aile cay Bahcesi	Kuzuluk Belediyesi, Akyazı	3065705	4062710	2	9
+Atapark Aile Çay Bahçesi	Arda Büfe, Esentepe Caddesi 6, Çankırı	3362080	4059599	2	9
+Taşmescit Aile Çay Bahçesi	Taşmescit Caddesi 57, Çankırı	3360056	4060167	2	9
+Arsuz Deniz Aile Pansiyonu	31. Sk. No:15, Arsuz	3589741	3641522	4	4
+Yeşilkent Aile Sağlığı Merkezi	23 Nisan Cd. No:75, İlkadım	3628144	4129869	5	9
+Seyrantepe Aile Cay Bahcesi	Dik Sk. No:47, Erbaa	3655228	4066412	2	9
+Kale Aile Çay Bahçesi	Sivas Kalesi	3701358	3974415	2	9
+Tuzlugöl Aile Sağlığı Merkezi	Plevne Cd. No:42, Sivas	3698134	3974105	5	9
+Yalı Aile Sağlık Merkezi	Devlet Sahil Yolu 455/A, Ünye	3728790	4113467	6	9
+Köroğlu Aile Çay Bahçesi	Kelaynak Yolu Üzeri, Birecik	3798253	3704114	2	9
+Çavuşoğlu Aile Sağlık Merkezi	Çavuşoğlu Mh. Boztepe Cd. Pk:44070 Malatya Merkez, Yeşilyurt	3830652	3835254	6	9
+Çixindaş Aile Çay Bahçesi	BAĞIVAR YENİ KÖPRÜ YANI { Kadoil Petrol Karşısı }, Yenişehir	4022115	3792126	2	9
+Kadıralak Aile Çay Bahçesi	Büyük Liman Cd, Tonya	3929325	4088919	1	9
+Meşeiçi Aile Oteli & Restoran	Bakimli Koyü Köy Başi Sokak Mese İçi Konaklama ve Aile Tesisleri, Maçka	3957121	4073995	4	9
+Meşeiçi Butik Aile Otel	Köybaşı Sokak, Trabzon	3957121	4073995	4	9
+Salaj aile çay bahcesi	Yıldızlı Mahallesi, TOKİ Mevkii, Akçaabat	3960791	4098991	2	9
+Kalkınma Aile Sağlığı Merkezi	Kayabaşı Sk. No:6, Ortahisar	3975796	4099381	5	9
+Besirli Aile Saglik Merkezi	Mh, Efendi Sk. No:8a, Ortahisar	3967410	4099546		9
+Menessa Aile Çay Bahçesi	İshak Paşa Sk, Doğubayazıt	4409928	3953634	2	9
+Şehit ve Gazi Aileleri Misafirhanesi	askerlik şübesi yanı, Ordu Cd, İpekyolu	4340120	3849928	2	9
+1 No'lu Aile Sağlığı Merkezi	Turgut Reis Caddesi 2, Bodrum	2742823	3703853	6	9
+1 Nolu Aile Saglıgı Merkezi	Kültür Mah, Düzce	3114688	4084087	5	9
+Ugrak Sera Aile Cay Bahcesi	Ord. Prof. Sebastiana Logana Cd, Aliağa	2697287	3880512	2	9
+Aşçıoğlu Aile Kır Et Restaurant	Biga	2725349	4021135	1	4
+Poyraz Ege Aile Cay Bahcesi	Kavak Sokak No:116, Efeler	2779170	3783565	1	9
+Deniz Cafe Aile ve Çay Bahçesi	Şehzadeler	2742873	3861515	2	4
+Derya Kafe Aile Çay Bahçesi	12 Eylül Cd. No:4, Mudanya	2888267	4037909	2	9
+Muhtarın Yeri Aile Çay Bahçesi	Denizli-Muğla Karayolu Üzeri Ortatepe Köyü, Kale	2877304	3737941	1	9
+ATA Market & Aile Çay Bahçesi	Selçukbey Mh. 535 Sk, Merkezefendi	2901837	3778708	2	9
+Yesil Vadi Aile Cay Bahcesi	YAKA MAHALLESİ ATATÜRK BULVARI, 5018 SOKAK NO:33, Tavas	2905867	3758282	2	9
+Vefa Furkan Aile Çay Bahçesi	Fatih	2895905	4101625	2	4
+İskele Çınaraltı Aile Çay Bahçesi	Çengelköy Cd. No:4, Üsküdar	2905250	4105093	2	9
+Topalak Asmalı Aile Çay Bahçesi	Dörtler Mah. Topalak Sokak, Çukurova	3528052	3709554	1	9
+80. Yil Aile Saglik Merkezi	Gökkuşağı Kavşağı, Özyener Apt Altı 2/B ( Turgut Özal Blv, 79105. Sk, Çukurova	3531064	3704422	5	9
+T.C. Aile ve Sosyal Hizmetler Bakanlıgı	2177. Cadde 4, Çankaya	3279568	3991201		9
+Sahap Gurler Aile Saglik Merkezi	1229. Sk. No:12, Mamak	3295161	3990661		4
+Mehmet Oguz Aile Sagligi Merkezi	Nevbahar Sk No:12, Pendik	2924424	4088217	5	9
+İz Cafe Aile Çay Bahçesi	Fener Yolu Cd, Karamürsel	2956950	4068834	2	9
+Çayırova Menderes Aile Sağlığı Merkezi	Menderes Cd. No:110, Çayırova	2937014	4082586		9
+Kartal Soganlık Aile Saglıgı Merkezi	Çam Ağacı Sokak 3, Kartal	2920526	4091524	6	9
+Tarihi Çınaraltı Aile Çay Bahçesi	Belediye Meydanı, Göynük	3078527	4039809	2	9
+İpek Kafe Aile Çay Bahçesi	Atayurt Cd. No:14, Başiskele	2988493	4070679	2	9
+Ankara Kuşcağız Aile Yaşam Merkezi	Kuşcağız Mh. Sanatoryum Caddesi, Keçiören	3285722	3999573	24	9
+Aile ve Sosyal Hizmetler İl Müdürlüğü	Nebil Oktay Caddesi No:15, Siirt	4194383	3793243		9
+Aile Ve Sosyal Hizmetler Il Mudurlugu	Emek Mah, Iğdır	4403740	3991817		9
+Emekliler Parkı Aile Çay Bahçesi	Civan Sokak 7, Serdivan	3036833	4077419	20	9
+Yıldız Tepe Aile Çay Bahcesi	Karlısu Caddesi 2, Antakya	3612845	3624041	2	9
+Elbim Almanca Aile Birleşimi Kursu	Akyol Mh. Atatürk Blv. Güzelbey İş Mrk. Kat:5, Şahinbey	3737485	3706212	10	9
+Çarşı Cafe Aile Çay Bahcesi	İsmail Say Sk. No:5, Şahinbey	3738113	3706274	2	9
+Sinek Cayı Aile Cay Bahcesi	Çüngüş Caddesi 6, Çermik	3945486	3817267	2	9
+Türkeli demircan aile balık lokantası	ışıklı köyü, Türkeli	3429445	4194147	1	9
+Akçaabat Liman Aile Çay Bahçesi	Akçaabat Limanı	3956549	4102585	2	9
+Bigalı Canbaz Aile Izgara Köfte Salonu	ÇANAK OTEL KARŞISI, Dibek Sk. No:4/A, Çanakkale	2640330	4014914	1	9
+Antalya Aile ve Sosyal Hizmetler İl Müdürlüğü	3815. Sokak, Kepez	3066237	3690658		9
+Mersin Aile Ve Sosyal Politikalar Il Mudurlugu	4716. Sokak, Akdeniz	3462725	3679658		9
+İzmir Aile ve Sosyal Hizmetler İl Müdürlüğü	İsmet Kaptan Mahallesi Çankaya, Gazi Blv. No:97, 35260, Konak	2714169	3842411		9
+Kultur 23 No Lu Aile Saglıgı Merkezi	Akıl Sokak 3, Nilüfer	2895970	4020255	6	9
+Sisli 16 No'lu Aile Saglıgı Merkezi	Darülaceze Yolu Cd. Pk:34379, Şişli	2897156	4105271	6	9
+Konya İl Aile ve Sosyal Politikalar Müdürlüğü	Pirebi Sk. No:14, Meram	3248989	3786290		9
+Aksaray Aile Ve Sosyal Politikalar Il Mudurlugu	Zafer Mahallesi, Aksaray	3403435	3836485		9
+Demirtaş 37 Nolu Aile Sağlığı Merkezi	Osmangazi	2909379	4027015		4
+Kadıköy 3 No'lu Aile Sağlığı Merkezi	19 Mayıs Mah. Kaptan Arif Sok. No:70 Kat:2 Zilimiz Ayrı, Kaptan Arif, Kadıköy	2908336	4096931	6	9
+Adnan Yüksel ASM Aile Sağlığı Merkezi	No:, Adnan Yüksel Caddesi No:26, Keçiören	3282937	3997769	5	9
+Göl 54 Alkolsüz Aile Restoranı ve Kamp	Vatan (Göl) Caddesi No:45, Ferizli	3055906	4103115	1	9
+Galilee Refik Danış Aile Sağlık Merkezi	35153 nolu cadde no 15 35153, Şehitkamil	3732404	3709398		9
+Seyh yunus restorant ve aile cay bahcesi	Yunus Emre Cd. No: 134, Ünye	3724533	4112033	1	9
+Erzincan Aile ve Sosyal Hizmetler İl Müdürlüğü	Hacı Bektaşi Veli Caddesi 6, Erzincan	3951072	3974572		9
+Taş Konak Düğün Sarayı & Aile Çay Bahçesi	"Çamkıran, Akçay Caddesi 72", Bayraklı	2719165	3846167		9
+Kırklareli Merkez 7 No'lu Aile Sağlığı Merkezi	İstasyon 4. Sk. No:20, Kırklareli	2721268	4173034		9
+T.C. Sirkeci Sağlık Bakanlığı Aile Sağlığı Merkezi	3, Ebussuud Cd, Fatih	2897735	4101237		9
+Fevzi Çakmak Mustafa Kızıklı Aile Sağlık Merkezi	Murat Cd. No:10, Kocasinan	3551053	3873307	5	9
+Saklıkent Cihanın Yeri Alkolsüz Aile Restoranı ve Vitamin Bar	Yayla Aklar Mahallesi Kaş İlçesi, Seydikemer	2940151	3647131	1	9
+Gumbet 17 Nolu Aile Saglıgı merkezi Saglık ocagı	Zakkum Caddesi 16, Bodrum	2740695	3703691	6	9
+Ailem Ekomarket	Atatürk Cd. No:195, Çanakkale	2640911	4013218	17	9
+Aile Pastanesi	İhsan Özmen Blv. Aksaray cad no 23, Ortaköy	3403825	3873603	33	9
+Gilindire Aile Restoran	Aydıncık	3335842	3615461	1	4
+Küçük Aile Pansiyonu	Manolya Sokak 25, Yumurtalık	3578641	3676884	4	9
+Konak Aile Pansiyonu	Ayas Mah. Kaleiçi, Atatürk Cd. No:1, Yumurtalık	3579274	3676747	4	9
+Çukurbahçe AİLE Çaybahçesi	Cumartesi Pazarı Üstü, Yunusemre	2771626	3849653		9
+Aile Çay Bahçesi	263. Sk, Altıeylül	2787491	3961984	2	4
+Çerkezköy Ailekasabi mangalevi	Fatih Caddesi 6A, Çerkezköy	2799813	4128899	1	9
+İncirli Aile Restaurant	Yusuf Mercan Sk, Dinar	3017146	3805905	1	9
+Özcanlar Aile Restaurant	Çakıltepe Sok No:1, Ereğli	3410806	3748917	1	9
+Cigdem Aile Pension	Adnan Kahveci Cad. no:3, Termal	2917444	4060595	4	9
+Aile Kebap Salonu	Hoca Ahmet Yesevi Cd. No:310, Başiskele	2994805	4071897	1	9
+Aileena Hotel & Villas	Gazi Mustafa Kemal Atatürk Cd. No:145, Kartepe	3011237	4069707	4	9
+Balıkhan Aile Balıkçınız	Anavatan Cd, Keçiören	3287767	4000973	1	9
+Beşbinevler Aile Mezarlığı	Üniversite Mh. 78050 Karabük Merkez/Karabük Türkiye	3264989	4122424		9
+Ailem Doner Salonu	Devlet Bahçeli Blv. No:18/A	3657600	3719963	1	9
+Erbaa Aile Sineması	İsmet Paşa Mah, Erbaa	3656781	4067120	25	9
+İnci Aile Pansiyonu	Korucuk Mahallesi, Karayel Sokak No:192 Dsi Mevkii, Sinop	3511176	4200568	4	9
+Çınaraltı Aile Çay Bahçesi	Vali Akı Cd. No:16, Çınarcık	2911794	4064639	2	9
+Beymelek Aile Saglıgı Merkezi	Beymelek Mah. Kalemlik Cad, Demre	3002610	3625105		9
+Göksu Aile Sağlığı Merkezi	Farabi cad no:7, Kepez	3074740	3691179	5	9
+Duden Aile Saglik Merkezi	6752 Sk. No:17, Kepez	3072116	3692409		4
+Tuğçe Aile Çay Bahçesi	Berdan BARAJI, Tarsus	3489429	3695197	1	9
+Doğa Aile Çay Bahçesi	Çamlıbel Köyü Yolu, Edremit	2686252	3959749	2	9
+Bostancı Aile Çay Bahçesi	Şarköy	2711846	4061071	2	4
+Gulluk Aile Sagligi Merkezi	6. Şen Sk. No:57, Yıldırım	2912006	4018689	5	9
+İstasyon Aile Çay Bahçesi	Sultanhisar	2821252	3788314	2	4
+İstasyon Aile Çay Bahçesi	Isparta	3056240	3777185	2	4
+Ciftcınar Aile Cay Bahcesi	Ocaklar Sahili, Erdek	2775485	4044170	2	9
+Yeniceabat Aile Çay Bahçesi	Yeniceabat Cd. No:35, Osmangazi	2904055	4025867	2	9
+Nehir Aile Danışma Merkezi	Mihraplı Cd. No: 9, Nilüfer	2899327	4020689	6	9
+Kıraç Aile Sağlığı Merkezi	Atatürk Cad. 2663. Sokak, Esenyurt	2864499	4103761	6	9
+Zambak Aile Saglik Merkezi	Yavuz Sultan Selim Cd. Zambak So No:44, Küçükçekmece	2878184	4099263	5	9
+Mira Aile Kır Bahçesi	Gündoğu Mh. Sığıryolu sk. no:1 Ahmetbey Kasabası, Lüleburgaz	2758903	4145174	1	9
+Dolapdere Aile Sağlığı Merkezi	Kılburnu Sokak 1, Beyoğlu	2897915	4104013	5	9
+İslambey Aile Çay Bahçesi	İslambey Caddesi 111, Eyüpsultan	2892198	4105329	2	9
+Nurtepe Aile Saglıgı Merkezi	Artı Sokak 4, Kağıthane	2896242	4107599	5	9
+Dikilitas Aile Saglik Merkezi	Bestekar Aralığı Sokak No:4/1, Beşiktaş	2900611	4105715		9
+Tugcu Aile Cay Bahcesi	Oğuzhan mahallesi, inönü Caddesi No1/A, Bucak	3059643	3745736	2	9
+Karaman Aile Saglıgı Merkezi	Merkez Karaman, Zonguldak	3196339	4137406		9
+Atlıhan Aile Dinlenme Tesisi	Beyşehir Caddesi 1, Meram	3207611	3787352	1	9
+İstiklal Aile Sağlık Merkezi	1155. Sk. No:16, Pamukkale	2909505	3776635		4
+Aile Sahil Çay Bahçesi	D330 No:2, Eğirdir	3084845	3787564	2	4
+Yedişehitler Aile Sağlık Merkezi	Yedişehitler Mh. 2922. Sk. Pk:32200 Isparta Merkez/ısparta	3054050	3777653	6	9
+Derecine Aile Sagligi Merkezi	Atatürk Mahallesi Yeni Sokak NO:1:1, Sultandağı	3126024	3848960	5	9
+Toki Aile Sağlığı Merkezi	Kütahya	2998449	3945304	5	4
+Agustos Aile Saglik Merkezi	Şehitler Caddesi 43, Etimesgut	3265609	3994104	6	9
+Orhangazi Aile Sağlığı Merkezi	Kemal Sokak 17, Pendik	2928662	4086730	6	9
+Özdil Aile Birleşimi ve Vize	ÖzDİL KURSU, 1224. Sk. No:14 D:1, Aksaray	3403421	3837440	10	9
+Şölen Aile Çay Bahçesi	1810. Sk. No:16, Aksaray	3399906	3837033		4
+İsmetpaşa Aile Sağlığı Merkezi	51054. Sk. No:1, Seyhan	3529079	3700630		4
+Aslı Korur Aile Hekimliği	Ziyapaşa Bulvarı 36, Seyhan	3532057	3699845		9
+Lüks İstanbul Aile Çorbacısı	Zübeyde Hanım Cd. No:91, Nevşehir	3473692	3866577	1	9
+Planet Aile Yasam Merkezi	Atakent Su, 553. Sokak 7, Etimesgut	3260907	3995826	24	9
+Huzurevleri Aile Saglik Merkez	Alparslan Türkeş Blv, Çukurova	3528334	3704290	6	9
+Tellidere Aile Saglik Merkezi	72081. Sk. No:10, Seyhan	3529403	3702274	5	4
+Mutlukent Aile Sağlığı Merkezi	&, 1920. Cadde, 2008. Sk. No:28, Çankaya	3271761	3988880		9
+Cukurca Aile Sagligi Merkezi	393. Cd. Park Sitesi No:37/15 Giriş Kat, Çankaya	3287758	3988206	6	9
+Emek Aile Sağlığı Merkezi	Kırım Cd. No:11, Çankaya	3281588	3992421	6	9
+Derekızık Aile Çay Bahçesi	Derekızık Köyü Kestel	2921593	4016942	2	9
+Doğukent Aile Sağlığı Merkezi	Dulkadiroğlu	3697656	3758367	5	4
+Avcı Aile Çay Bahçesi	Atatürk Kordonu Bulvarı No:1, Gemlik	2915142	4043663	2	9
+Şeyhli Aile Sağlığı Merkezi	Akşemseddin Cd No:18, Pendik	2928432	4090682		9
+Özçay aile çay bahçesi	Faruk Demirer Cd. 13-1, Gölcük	2978079	4072204	2	9
+Güzelkent Aile Yaşam Merkezi	Güzelkent Mah., 408. Cad., No:2BD, Etimesgut	3260795	3998880		9
+Pamukova Aile Sağlığı Merkezi	Kılıç Arslan Sk. no:5, Pamukova	3016977	4050811		9
+Hacıoğlu Aile Sağlık Merkezi	Hacıoğlu Cd. No:98, Erenler	3040519	4076431	5	9
+Narlı Aile Sağlığı Merkezi	Zübeyde Hanım Cd. No:4, Pazarcık	3714114	3739513		9
+Güryol Aile Çay Bahçesi	Tersane Cd. 70 B, Bartın	3234215	4164013	2	9
+Keskin aile et lokantası	Eyyüp Peygamber Caddesi 387, Eyyübiye	3879711	3712558	1	9
+Şanlıurfa Asri Aile Mezarlığı	Unnamed Road, Kepirli, 63290 Haliliye, Sanlıurfa	3892609	3717430		9
+İsmet Paşa Aile Çaybahçesi	Cami Sk, Tunceli	3954677	3910654	1	9
+Gerze Aile Sağlığı Merkezi	Recai Kuruoğlu Blv. No: 52A, Gerze	3519822	4180671		9
+balıklı göl aile pansiyonu	Unnamed Road, Trabzon	3941872	4093075	4	9
+Meşeiçi Aile Oteli & Restoran	Bakimli Koyü Köy Başi Sokak Mese İçi Konaklama ve Aile Tesisleri, Maçka	3958768	4074110	4	9
+Çukurçayır Aile Saglik Merkezi	Hozonoğlu Caddesi No:5BA, Ortahisar	3972885	4099033	5	9
+Pelitdibi Aile Çay Bahçesi	perşembe yolu üzeri, Ordu	3760182	4104317	2	9
+Vona Aile Çay Bahçesi	Köprü Yani, Perşembe	3777329	4106708	2	9
+Araklı Aile Sağlığı Merkezi	Yılmaz Cebi Cd. No: 71, Araklı	4005871	4093863		9
+Kepez Sahil Aile Çay Bahçesi	Kepez, Çanakkale	2640016	4010697	1	9
+Aile Ve Sosyal Politikalar Il Mudurlugu	Mimarsinan Mah, Onikişubat	3687909	3758915		9
+Ikbalin Yeri Aile Çay Bahçesi	Çamaltı Sk. 12/A, Aliağa	2701926	3877337	2	9
+Aile Danışmanlığı Sertifika Eğitimi Programı	Mimar Sinan Caddesi 4, Konak	2714961	3843015	10	9
+Çınar Park Aile Çay Bahçesi	Kavak Sok No:89/A, Efeler	2778948	3783931	2	9
+Cumhuriyet Parkı Ve Aile Çay Bahçesi	Gürsel Cad, İncirliova	2772387	3785122	2	9
+100. Yil Aile Sagligi Merkezi	Hüseyin Muncuoğlu Cd, Süleymanpaşa	2749960	4097099	6	9
+BATE Birey ve Aile Terapileri Enstitüsü	Bağdat Caddesi 160, Kadıköy	2904910	4097639		9
+20 Nolu Aile Sağlığı Merkezi	İmren Sk. No:3, Bahçelievler	2883350	4100275		9
+Kemal Paşa Aile Sağlığı Merkezi	1972. Sk. No:25, Bağcılar	2885336	4105363	5	4
+Yalıköy Dolunay Aile Çay Bahçesi	Kumsal Sokak 1, Çatalca	2829587	4147739	2	9
+Yalıköy Dolunay Aile Çay Bahçesi	Kumsal Sokak 1, Çatalca	2830166	4148359	2	9
+Neslişah Sultan Aile Sağlığı Merkezi	Öztan Sk. No:3, Fatih	2893426	4102224		9
+Şişli No. 12 Aile Sağlığı Merkezi	Bozkurt Cd. 1/3, Şişli	2898354	4105259	6	9
+Atlıhan Binicilik ve Aile Dinlenme Tesisleri	Pekşenler Sk. no:1, Meram	3243571	3788147		9
+Emre Büfe Aile Yüzme Havuzu	Develi Sokak No: 15, Pamukkale	2909966	3792832	24	9
+Çal Çamlık Aile Çay Bahçesi	Denizli Caddesi, Çal	2940024	3807868	2	9
+Biz Bize Aile Çay Bahçesi	Şirinevler Mah. İnönü Cad. (Taş Cami Karşısı), ÇAY /	3102193	3859303	2	9
+Türkçe Parkı Aile Çay Bahçesi	İsmet Paşa Caddesi 2/z, Karaman	3321820	3718270	2	9
+Çamaltı Aile Restaurant ve Kahvaltı Salonu	Durmuşlu Mah . Merkez Sokak No:3 Dagilcak, Kozan	3583517	3755158	1	9
+Çamaltı Aile Restaurant ve Kahvaltı Salonu	Koza Sokak 3, Kozan	3583506	3751008	1	9
+Artı Psikoloji Aile Danışma Merkezi	30 Ağustos Cd. No:22/B, Kocasinan	3552229	3873605		9
+Recep Mamur Aile Sağlığı Merkezi	834. Sk, Kocasinan	3558781	3878372	5	4
+Huzurlu Bahce Aile Cay Bahcesi	915. Sk. No:15, 71400, Kırıkkale	3350159	3985976	2	4
+Buyukada Merkez Aile Saglik Merkezi	Çankaya Cd, Adalar	2912587	4087151		9
+İnegöl Diş Ailesi Özel Polikliniği	Ahmet Akyollu Cd. No: 26/3, İnegöl	2951018	4008179	6	9
+Maltepe Merkez Aile Sagligi Merkezi	Atatürk Cd. No:108, Maltepe	2913497	4093069		9
+Kuzuluk Atik Aile Çay Bahçesi	kaplica cad ihlas kaplica evleri, Akyazı	3065781	4062851	2	9
+Liman Restaurant Aile Kır Bahçesi	Alparslan Türkeş Caddesi 5/1, Nallıhan	3166282	4008725	2	9
+Çankırı Kızılırmak Aile Sağlığı Merkezi	Kızılırmak	3398510	4034364		4
+Ertuğrul Şimşek Aile Sağlığı Merkezi	320. Sk. No:7, Yenimahalle	3278016	3997101	5	4
+Söğütlü Gürses Aile Çay Bahçesi	Atatürk Cd. No:639, Söğütlü	3047391	4090622	2	9
+Eksioglu Ozlem Aile Alabalik Tesisleri	Kocaali	3084662	4106831	1	4
+Huzur Tepe Aile Çay Bahçesi	Samandağ yolu üzeri koyunoğlu beldesi çamlık yanı (koyunoğlu	3601847	3610465	2	9
+Cemalettin Dinçer Aile Sağlık Merkezi	Dinçerler Cad, Zile	3587168	4029359	6	9
+Cankaya Aile Cay Bahcesi Restaurant	Tokat Niksar Yolu	3687087	4053381	2	9
+Bostana Dere Aile Çay Bahçesi	Borçka Camili Yolu	4179389	4140694	1	9
+Ayvalık 2 Nolu Aile Sağlığı Merkezi	Vakıflar Yolu Pk:10400, Ayvalık	2670349	3933344	6	9
+Manavgat 3 Nolu Aile Sağlık Merkezi	3075. Sk, Manavgat	3146762	3679023		4
+Manavgat 5 Nolu Aile Saglik Merkezi	Manavgat	3144720	3678503	6	4
+Karabakh No. 16 Esentepe Aile Sağlığı Merkezi	46/9. Sk. No:2A, Karabağlar	2707418	3839008		4
+Akçay İzzet Ege Aile Sağlığı Merkezi	Leman Akpınar Cd. 4. Sk, Edremit	2693155	3958059		9
+Cakırbeyli Adnan Menderes Aile Cay Bahcesi	"Çakırbeyli,aydın", Koçarlı	2782347	3773487	2	9
+Aydın Aile Ve Sosyal Politikalar Il Mudurlugu	Hükümet Bulvarı 65, Efeler	2784384	3785217		9
+Altıeylül 18 Nolu Aile Saglik Merkezi	Soma Cd. No:64/3, Altıeylül	2787977	3962943		9
+Bursa Aile ve Sosyal Hizmetler Il Mudurlugu	Mudanya Cd. No:141, Osmangazi	2902587	4020810		9
+Yılmaz Restoran Market Aile Çay Bahçesi	Armutlu Gemlik Yolu, Kapaklı	2896469	4046199	1	9
+İrfan Sırdaş Aile Eğitim Vakfı Ortaokulu	Zakkum Sk. Pk:34570, Silivri	2813497	4107366	10	9
+Silivri Merkez 1 Aile Sağlığı Merkezi	Mumhane Sokak 18, Silivri	2824714	4107308	6	9
+Sisli 15 Nolu Aile Saglik Merkezi	Gediz Sk, Şişli	2897820	4104992	6	9
+Çağlayan 1 Nolu Aile Sağlık Merkezi	Neşe Sokak 10, Kağıthane	2898104	4107610	6	9
+Şişli 17 Nolu Aile Sağlık Merkezi	Mecidiyeköy Dereboyu Cd. 90 A, Şişli	2899439	4107300	6	9
+Aile, Çalışma Ve Sosyal Hizmetler İl Müdürlüğü	Bediüzzaman Bulvarı 41A, Onikişubat	3687702	3758954		9
+Kütahya Emet Yenice Tahtalı Aile Restaurant	İsmail Altınay Sulama Göletii Yanı Yenice / Emet	2918067	3930576	1	9
+Eskisehir Aile Ve Sosyal Politikalar Il Mudurlugu	Hamam Yolu Caddesi 59/b, Odunpazarı	3052081	3977146		9
+Kütahya Şirket ve Aileye Özel Emlakcım Apart	SARAY MAHALLESİ ŞEHİT SAMİ SARI Sokak NO16, Merkez	2998377	3941576		9
+Merkez 2 Nolu Aile Sagligi Merkezi	Ali İhsan Sabis Cd, Afyonkarahisar	3054274	3875671	5	9
+Maltepe 17 No'lu Aile Saglik Merkezi	Kani Paşa Cd. No:76, Maltepe	2916835	4092398		9
+Karabuk Aile Ve Sosyal Politikalar Il Mudurlugu	"Taşkent Cad, No: 3, Merkez", Karabük	3262626	4120101		9
+Kavak Güven Göleti Aile Piknik Alanı	Yaşar Dogu Mahallesi Ankara İstanbul mevkigi, Kavak	3597782	4106176	1	9
+Ayn Zeliha Golu Aile Cay Bahcesi	2804. Sk. 6 B, Eyyübiye	3878505	3714691	2	4
+Çermik Sinek Şelalesi Aile Çay Bahçesi	Çüngüş Yolu Üzeri Yukarı Şeyhler Yol Ayrımı Karşısı, Çermik	3950236	3825145	1	9
+Pidekoy Fatih Usta Aile Pide Salonu	Giresun espiye sahil yolu uzeri aridurak mevkii	3868737	4094633	1	9
+Keten Cukur Aile Çay Bahçesi Doğankent	Ketencukur Köyü	3886820	4087280	2	9
+Tirebolu 1 Nolu Aile Sağlığı Merkezi	Plaj Sk. No:4, Tirebolu	3881083	4100440	6	9
+Giresun Merkez Kumyali Aile Saglik Merkezi	Saraypatı Sk. No: 2, Giresun	3837894	4091306		9
+Narlıdere 3 Nolu Ilıca Aile Saglıgı Merkezi	Güvendik Sk. Pk:35320, Narlıdere	2702499	3839132	6	9
+Bergama Merkez 2 Nolu Aile Saglik Merkezi	Hasan Çelebi Cd. No:31, Bergama	2718496	3911143	6	9
+Karabağlar 29 Nolu Aydın Aile Sağlık Merkezi	4285. Sk. 28 B, Karabağlar	2713247	3836815	6	4
+Anemon's Kır Dugun Salonu ve Aile Cay Bahcesi	797. Sokak 2, Salihli	2811669	3847758		9
+Anemon's Kır Dugun Salonu ve Aile Cay Bahcesi	797. Sokak 2, Salihli	2810901	3847589		9
+Cumhuriyet Sultan Halil Yigit Aile Saglik Merkezi	Uğur Mumcu Cd, Uşak	2939543	3865506		9
+100. Yıl 1 Nolu Aile Saglıgı Merkezi	100. Yıl Mah, Çukurova	3524436	3705384	5	9
+T.C. Saglık Bakanlıgı IDEALTEPE AILE SAGLIGI MERKEZI	Maltepe	2912584	4094169	6	4
+Asya Park Aile Çay Bahçesi ve Piknik Alanı	Kuğulu yolu üzeri, Maltepe	2916956	4095930		9
+Arsuz Aile Çay Bahçesi Sahil Park Cafe	Shell benzin ist.karşısı, Gözcüler mahallesi cumhuriyet cad.no:196-1, Arsuz	3589573	3641507	2	9
+Kutudere Yeşil Vadi Restaurant ve Aile Çay Bahçesi	Gökçekköyü-Kutudere-Tunceli	3969224	3919274	2	9
+A B B Hasim Iscan Aile Egitim Merkezi	Real Alışveriş Merkezi Kuzeyi, Muratpaşa	3070276	3690037		9
+Buca 17 Nolu Erdal Kardeş Aile Sağlığı Merkezi	159/1. Sk. No:1, Buca	2716551	3838956	6	4
+Gölcük Elmas Aile Çay Bahçesi & Camping Ödemiş İzmir	Demirel Sokak 1/3, Ödemiş	2802749	3832221	2	9
+Hatay Reyhanlı Yenişehir Gölü Metinler Aile Çay Bahçesi	Yenişehir golü Abdurezzak Alkan Caddesi Göl içi, Reyhanlı	3656611	3623975	2	9
+Ateş Aile Kebap pide lahmacun iskender ve ciğer çorba Salonu	PTT karşısı sevgiyolu, No:74, Salihli	2813512	3848428	1	9
+Karabağlar 10 Nolu Şehit Başkomiser Adil Temizer Aile Sağlığı Merkezi	Devrim Mh. Muhtarlığı, Karabağlar	2710864	3837226	6	9
+Araklı Özcanlar Kız Öğrenci Apartı-Araklı Apart-Kiralık Apart-Aile Apartı	Barış Sk. No:21, Araklı	4005882	4093831	4	9
+Aila	Büyükdere Caddesi No. 76 Mecidiyekoy, Istanbul	2900033	4106542	1	9
+Aile Kokareç	Turgut Özal Blv. no:79/C, Fethiye	2913879	3666034	1	9
+Ailla Yalıkavak	Ömer Efendi Cd. No:48, Bodrum	2728357	3709512	4	9
+Aile Parkı	Manolya Sokak 30A, Kestel	2921058	4019755	20	9
+Ailem Kırtasiye	Şht. Bilal Temur Sk. No:56/c, Keçiören	3287171	3999451	33	9
+Paşa Aile Kasabı	48. Sk. No:12B, Marmaris	2827199	3685629	33	3
+Gürsoy Aile Moteli	Silifke Mersin Blv, Erdemli	3414419	3646278	4	9
+Ilhan Aile Pansiyonu	İlhan Aile Pansiyonu, 7. Sk. No:34, Didim	2727753	3735808	4	9
+Kardesler Aile Lokantasi	Keten Aldan Sok No:1, Karesi	2788044	3964782	1	9
+Ateş Aile Restoran	Süleymanpaşa	2748594	4093841	1	3
+Harran Aile Sofrası	Bosna Cd. No:26, Bağcılar	2883114	4105738	1	9
+Lider Aile Manavi	Şht. Arman Galata Sk. No:12, Çorlu	2781183	4115459	17	9
+Bakırkoy Aile Balıkcısı	Cevizlik Mah, Bakırköy	2887564	4097903	1	9
+KAÇUV Aile Evi	Hobyar Mektebi Sk. No:9, Fatih	2894309	4100644		9
+Cihan Aile Kasabı	Kemer Cd. No:94, Esenler	2888102	4104959	33	9
+Poyraz Aile Restoran	Eğirdir	3086699	3788351	1	3
+Aslan Aile Kasabı	Koza Mahallesi, Şehitler Cd No:84, Seyhan	3520686	3700183	33	9
+Döş Aile Manav	DSİ Lojmanlari, Çankaya	3278170	3991137	17	9
+Aile Dizimi Akademi	Tekstilciler Caddesi 33, Çankaya	3281504	3988802		9
+Berat AİLe Kasabi	Şıh Ahmet Caddesi 2B, Kilis	3711853	3671147	33	9
+Özçelik Aile Pansiyonu	Mezarlık Arkası Sk. No:8, Safranbolu	3269468	4124201	4	9
+Lodos Aile Pansiyonu	16. Sk. No:1, Bartın	3221374	4165895	4	3
+Can Aile Çay Bahçesi	Ayvalık	2666573	3927064	2	3
+Mersin Bereket Aile Kasabı	2894. Sokak 32, Yenişehir	3457285	3681582	33	9
+Mevlana Aile Sağlığı Merkezi	Malkoç Cd, Üsküdar	2906281	4103731	5	9
+İzmir Aile Sağlığı Hekimliği	3966 Sok No:15 Kibar, Karabağlar	2710569	3840602	6	9
+Asmaaltı Aile Çay Bahçesi	İnönü Cd. No: 341/E, Karabağlar	2710549	3840134	2	9
+Erenler Aile Saglıgı Merkezi	Malkara	2689013	4089630	6	3
+Ulu AİLe ÇAy BahÇEsİ	Atatürk Caddesi 2, Dikili	2688729	3906916	2	9
+Çamlaraltı Aile Çay Bahçesi	129. Sk, Dikili	2693345	3893584	2	3
+kardeşler aile çay bahçesi	İslam çupi parkı içi yenibosna, Gümüş Sk, Bahçelievler	2883779	4099908	2	9
+Kafkas Aile Çay Bahçesi	Bayındır	2749366	3818425	2	3
+Istasyon aile çay bahçesi	Ali Çetinkaya Mahallesi TCDD Gar Binası Önü İstasyon Çay Bahçesi, Afyonkarahisar	3055108	3876306	2	9
+Çamlık Aile Çay Bahçesi	214. Sk. no:17, Babaeski	2710015	4142662	2	3
+Gönen Gözde Aile Pansiyonu	120. Sokak 3, Gönen	2765215	4011072	4	9
+Yeni Yıldız Aile Lokantası	Yıldırım Mah, Karesi	2788455	3964854	1	9
+Balıkesir Sofrası Aile Lokantası	Tarlabaşı Cd. No:11, Karesi	2788609	3965382	1	9
+Vizara Aile Çay Bahçesi	Tevfik Kış Sk. no:37, Süleymanpaşa	2748966	4094639	2	9
+Erenler Aile Çay Bahçesi	Bursa Orhaneli Yolu	2889548	4004473	1	9
+Onder Aile Cay Bahcesi	Altınova Mah.sarıyer.cad..Osmangazi Parkı	2907357	4021156	2	9
+Aydoğdu Aile Sağlığı Merkezi	Süleymanpaşa	2750929	4098296	5	3
+Nilüfer Aile Çay Bahçesi	Yeniköy Cd, Bursa	2837696	4039694	2	9
+Tepeüstü Aile Sağlığı Merkezi	Küçükçekmece	2877657	4099707	5	3
+Muhabbet Aile Çay Bahçesi	467. Sokak 9, Bağcılar	2885613	4102851	2	9
+Kavaklı Aile Borek Salonu	Namazgah Caddesi 4, Kırklareli	2717183	4165494	33	9
+Çapa Aile Çay Bahçesi	Köprülü Mehmetpaşa Sok. No:28, Fatih	2893375	4101366	2	9
+Moda Aile Sağlığı Merkezi	Şair Nefi Sokak 26, Kadıköy	2902549	4098314		9
+Yeşiltepe Aile Sağlık Merkezi	56. Sk. NO:67, Zeytinburnu	2889793	4099130	6	3
+Yesiltepe Aile Saglik Merkezi	Tepebaşı	3049727	3980173		3
+Karayolları Aile Sağlığı Merkezi	Osman Bey Caddesi 1, Gaziosmanpaşa	2890069	4108602	5	9
+Sütlüce Aile Sağlığı Merkezi	Eğitimciler Cd. 31/A, Tepebaşı	3051192	3979595		9
+Rami Aile Sagligi Merkezi	Reşadiye Cd. No:1, Eyüpsultan	2892048	4104864		9
+Şelale Aile Çay Bahçesi	Güngören Cd. No:86, Eyüpsultan	2894447	4107926	2	9
+Örnek Aile Sağlığı Merkezi	Ercan Sokak 22, Odunpazarı	3051038	3977385		9
+Göktuğ Aile Danışma Merkezi	16. Sokak 3, Afyonkarahisar	3054627	3875760	10	9
+Er aile meyve Bahcesi	Mamasın, Aksaray	3413033	3839455	2	9
+Çamlıbel Aile Çay Bahçesi	Atatürk Blv. No:168/1, Talas	3556489	3869342	2	9
+Güneştepe Aile Sosyal Tesisleri	Güneştepe, Şereflikoçhisar	3354205	3894289	1	9
+Kırsehir Aile Yasam Merkezi	Kentpark İçi, Kırşehir	3415781	3915010		9
+Cakiltasi Aile Okey Salonu	Marifet Caddesi 5A, Kocasinan	3557547	3877555	1	9
+Uludağ Aile Çay Bahçesi	4. Pınar Sk. No:21, Yıldırım	2917156	4017505	2	9
+Cerrah aile çay bahcesi	86. Sk, İnegöl	2944331	4006659	2	3
+Değirmendere Aile Sağlığı Merkezi	3037. Sokak 4, Gölcük	2978458	4071367	6	9
+Inkilap Aile Sagligi Merkezi	İnkılap Mh. Haşim İşcan Sk. No:5 Pk:34768, Ümraniye	2910982	4103432	6	9
+Sarıgazi Aile Sağlık Merkezi	Özben Sk. No:17, Sancaktepe	2920558	4101196		9
+Görkem Aile Piknik Yeri	Paşa Mandıra Cd, Beykoz	2923296	4118839	1	9
+Greenblue Aile Cay Bahcesi	Kırkpınar Sahil, Sapanca	3020781	4070480	2	9
+Eroğlu Aile İşkembe Salonu	Gülhan Sk. No:4, Çekmeköy	2919012	4101558	1	9
+Kuruceşme Aile Saglik Merkezi	İzmit	2987241	4076505	6	3
+Karasu Aile Sağlığı Merkezi	Mevlana Caddesi 13, Karasu	3068847	4109434	6	9
+Kocaeli Aile Danisma Merkezi	Dönmez Sk. Sağlıkpark İş Merkezi No 8 Kat 1, İzmit	2996608	4076659		9
+Mehmetçik Aile Çay Bahçesi	Milli Egemenlik Parkı No:4, Turhal	3608501	4038508	2	9
+Kervansaray Aile Çay Bahçesi	Dr. Devlet Bahçeli Blv. No:77, Osmaniye	3625132	3706619	2	9
+Bizim Aile Çay Bahçesi	Cepnibey Mahalledi, Sevgi Bulvarı No:34, Niksar	3696003	4058881	2	9
+M.Erol Sorgulu Aile Mezarı	Aydınlar Mah. Eski Asri Mezarlık 6.Nolu Cadde, Şehitkamil	3739858	3708306		9
+Çaydeğirmeni Aile Çay Bahçesi	Cumhuriyet meydanı No:1/4, Devrek	3206942	4127953	2	9
+Girlevik Şelale Aile Restoranı	Girlevik Şelalesi önü, Erzincan	3973099	3958653	1	9
+Yomra Aile Çay Bahçesi	Sancak Mahallesi Sahil Yolu Kenarı, Yomra	3985606	4095759	2	9

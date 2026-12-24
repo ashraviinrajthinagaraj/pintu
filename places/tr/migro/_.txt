@@ -1,0 +1,401 @@
+#2_26_39 2_30_36 2_27_38 2_27_37 2_28_40 2_29_40 2_32_39 2_37_39 2_26_38 2_28_36 2_31_36 2_33_36 2_34_36 2_29_37 2_28_41 2_30_37 2_29_38 2_30_39 2_30_40 2_31_41 2_36_41 2_37_36 2_38_37 2_41_39 2_43_40 2_29_36 2_27_41 2_29_41 2_34_37 2_35_36 2_35_37 2_35_42 2_35_41 2_26_40 2_27_36 2_27_40 2_27_39 2_36_36 2_28_37 2_30_38 2_31_40 2_37_37 2_40_37 2_28_38 2_34_40 2_30_41 2_37_41 2_36_37 2_33_39 2_41_41 2_33_37 2_31_38 2_34_39 2_26_41 2_35_38 2_42_37 2_39_38 2_37_40 2_38_40 2_34_38 2_35_40 2_32_41 2_33_41 2_36_40 2_41_37 2_39_41 2_39_40 2_40_40 2_32_36 2_29_39 2_42_38 2_25_40 2_32_37 2_40_41 2_43_38 2_32_38 2_37_38 2_38_38 2_41_38 2_42_41 2_39_37 2_39_39 2_32_40 2_34_41 2_44_37 2_31_39 2_35_39 2_33_38 2_33_40 2_36_39 2_38_36 2_43_39 2_44_38 2_28_39 2_36_38 2_40_38 2_42_40 2_41_40 2_43_37 2_31_37 2_40_36 2_38_41 2_40_39 2_42_39 2_44_39
+Migros	Atatürk Blv. No:73-A/B, Çeşme	2638271	3828918	17	9
+Migros	İzmir Cd. No:17, Karaburun	2651333	3863752	17	9
+Migros	Nazır Çeşme Sokak 4B, Edirne	2656650	4166681	17	9
+Migros	1. Cd. No:120/10, Yenişehir	3458732	3678559	17	4
+Migros	Cumhuriyet Mah. Atatürk Cad. No: 35 K: Zemin, Şarköy	2711602	4061308	17	9
+Migros	Perla Vista AVM, Adnan Kahveci Mah, Büyükçekmece	2862765	4101577	17	9
+Migros	Ihlamurdere Cd. No: 178-179, Şişli	2900184	4104995	17	9
+Migros	Metro City AVM, Büyükdere Cd. NO:171, Şişli	2901198	4107592	17	9
+Migros	Atatürk Cd. No:276, Döşemealtı	3059764	3700366	17	9
+Migros	Gazi Mustafa Kemal Blv. No:99A, Çankaya	3284401	3993111	17	9
+Migros	Suadiye Camii Sk. No:31/B, Kadıköy	2908141	4096359	17	9
+Migros	İnönü Cd. No: 40/A-B, Kadıköy	2908733	4097960	17	9
+Migros	E-5 Yolu No:10/4, Ataşehir	2908591	4098859	17	9
+Migros	Göztepe Sk. No:4, Beykoz	2907917	4108113	17	9
+Migros	Metro İstasyonu, İstanbul Yolu, Yenimahalle	3266334	3998102	17	9
+Migros	Volkan Sk, Altındağ	3288406	3997574	17	9
+Migros	Dr. Kamil Sk. No:2/A, Adapazarı	3039750	4077901	17	9
+Migros	Milli Egemenlik Cd. No:130 D:001, Zonguldak	3176446	4145461	17	9
+Migros	İsmet İnönü Cd. 141 Sok No:24, İskenderun	3616216	3658828	17	9
+Migros	Haydar Aliyev Blv. No:3 B105, Onikişubat	3692264	3757084	17	9
+Migros	İbrahimli Yolu Cd. No:1, Şehitkamil	3734990	3707229	17	9
+Migros	Ulubey Sk. No:26, Elazığ	3916279	3865818	17	9
+Migros	Atatürk Blv. No:386A, Altınordu	3790661	4097591	17	9
+Migros	Fatih Cd. No:123, Bulancak	3822551	4093860	17	9
+M Migros	3202. Sk. No:2/A, Çeşme	2627856	3829362	17	4
+M Migros	Tuğsavul Cd. No:1-3, Gelibolu	2667281	4040518	17	9
+M Migros	Aşıklar Cd. No: 9/A, Foça	2675396	3866940	17	9
+M Migros	İskele Cd. No:18, Urla	2677179	3836353	17	9
+M Migros	Turunç Mah. Cumhuriyet Cad. 27. Sok. Meriç Apt. No: 1, Marmaris	2824809	3677146	17	9
+M Migros	Kayabal Cd. No: 12, Marmaris	2822621	3680151	17	9
+M Migros	Atatürk Blv. No: 12, Ortaca	2864370	3683445	17	9
+M Migros	Knidos Yolu NO:1 D:1, Datça	2766264	3675189	17	9
+M Migros	Noel Baba Cad. No: 132, Demre	2998589	3624210	17	9
+M Migros	Belediye Cd. No:22, Konyaaltı	3065289	3687473	17	9
+M Migros	Merkez Mah. Hakkı Ege Cad. Cumhuriyet Meydanı Karşısı Öztek İş Mrk., Dalaman	2880137	3676723	17	9
+M Migros	Gürsu Mah. Atatürk Bulv, Antalya Kemer Yolu No: 25, Konyaaltı	3063010	3686252	17	9
+M Migros	Dörtyol Blv. No: 15, Kemer	3055655	3660124	17	9
+M Migros	15. Sokak Çamyuva Mah Atatürk Caddesi No:, D:3, Kemer	3055654	3656841	17	9
+M Migros	Altındağ Mah. 100. Yıl Bulv, 167. Sk. No: 6/D, Muratpaşa	3069279	3688989	17	9
+M Migros	Karacaoğlan Cd. No:15/A-17/A, Muratpaşa	3070293	3690377	17	9
+M Migros	Çınarlı Cd. No:4, Muratpaşa	3072476	3686845	17	9
+M Migros	Bülent Ecevit Blv. No:142, Muratpaşa	3077531	3685811	17	9
+M Migros	Güzeloba Mah. 2116. Sok. Alp Paşa 1 İş Merkezi No: 1 D:, D:1, Muratpaşa	3078789	3685718	17	9
+M Migros	Sevim Mengi Apt, 1809. Sk. No:3 D:12, Kepez	3070818	3695025	17	9
+M Migros	Zafer Cd. No:7, Alanya	3176782	3662359	17	9
+M Migros	Saray Mah. İsmet Hilmi Balcı Cad, Köseoğlu Sk. No: 62, Alanya	3198891	3654496	17	9
+M Migros	Uray Cd. No:27, Akdeniz	3463106	3679884	17	9
+M Migros	Çiftlikköy Mh, Cumhuriyet Cd No:232, Yenişehir	3454705	3677731	17	9
+M Migros	İsmet İnönü Blv. No:72/A, Mezitli	3453160	3675899	17	9
+M Migros	Mimar Sinan Cd. No: 19, Manavgat	3144601	3679126	17	9
+M Migros	Menteş Cd. No: 93/A, Menderes	2709700	3802077	17	9
+M Migros	Mithatpaşa Cd. 790 B, Konak	2709875	3840515	17	9
+M Migros	İnönü Cd. 321/A, Karabağlar	2710715	3840141	17	9
+M Migros	40. Sk. No:66, Konak	2708193	3839392	17	4
+M Migros	175/3. Sk. No:1/A, Karabağlar	2709667	3839642	17	4
+M Migros	Sığacık Cd. No:202A, Seferihisar	2683371	3819467	17	9
+M Migros	Şht. Kemal Cd. No:118, Güzelbahçe	2688302	3836186	17	9
+M Migros	Abdi İpekçi Cd. No:7A, Kuşadası	2726747	3777250	17	9
+M Migros	Candan Tarhan Blv. No:21A, Kuşadası	2726410	3785748	17	9
+M Migros	Öğe Sk. No:3A, Kuşadası	2725999	3786077	17	9
+M Migros	Kubilay Cd. No: 1, Selçuk	2736999	3794750	17	9
+M Migros	7532. Sk. 100 A, Karşıyaka	2710658	3848640	17	4
+M Migros	6038. Sk. No: 5/A, Karşıyaka	2710892	3846697	17	4
+M Migros	Ordu Blv No: 114/1, Karşıyaka	2710487	3846969	17	9
+M Migros	1394. Sk. No:9, Konak	2714791	3843226	17	4
+M Migros	2108/13. Sk. No:1, Bayraklı	2717969	3846827	17	4
+M Migros	Boblingen Cd. 64/A, Bergama	2717797	3911349	17	9
+M Migros	Park Bornova Outlet, Ankara Cd. No:192	2724727	3845699	17	9
+M Migros	5855. Cd No:3A, Didim	2743310	3738821	17	4
+M Migros	Menderes Blv. No:138A, Bodrum	2765734	3711090	17	9
+M Migros	Konuk Cd. No:52, Şehzadeler	2742824	3861480	17	9
+M Migros	Kemalpaşa Stadı Cd. 13/A	2741620	3842902	17	9
+M Migros	Selvilitepe Mah Alphard AVM, İzmir Uşak Yolu No: 36/A, Turgutlu	2770697	3849085	17	9
+M Migros	Akdeniz Cd. No: 17-19/A, Ödemiş	2797184	3822900	17	9
+M Migros	Ethemefendi Cad. No: 61, Kadıköy	2907418	4097296	17	9
+M Migros	İstanbul Caddesi No:636A, Büyükçekmece	2845609	4103004	17	9
+M Migros	İlyas Mah, Malkara Cd. No:22 Zemin 1, Hayrabolu	2710643	4121304	17	9
+M Migros	Fatih Cd. No:12, Babaeski	2709056	4143052	17	9
+M Migros	Bağcılar Cd. No: 8 D:B	2885628	4103259	17	9
+M Migros	Bahçeşehir 2.Kısım Mah. Rumeli Cad. No:432/5 Verde Molino Avm, Başakşehir	2866782	4108417	17	9
+M Migros	Harem İskelesi Cd. No: 37, Üsküdar	2901453	4101210	17	9
+M Migros	Dr. Erkin Cd. No:32, Kadıköy	2906064	4098738	17	9
+M Migros	Altunizade Mah. Kalfa Çeşme Sok, Validebağ Sitesi No: 3/A, Üsküdar	2904156	4101025	17	9
+M Migros	Merkez Mah. Sıracevizler Cad, Okmeydanı No: 84/A, Şişli	2898423	4106020	17	9
+M Migros	Ergenekon Cd. 16/A, Şişli	2898659	4105171	17	9
+M Migros	Millet Cd. No:127, Bayrampaşa	2888930	4106724	17	9
+M Migros	Avasköy Yolu Cd. No: 43/A, Bayrampaşa	2889495	4106078	17	9
+M Migros	Cumhuriyet Cd. No:10, Eyüpsultan	2889156	4117914	17	9
+M Migros	Yıldız Posta Cd. No:30, Beşiktaş	2900734	4106607	17	9
+M Migros	Galatasaray Adası Karşısı, Kuruçeşme Cd. No: 5, Beşiktaş	2903600	4105964	17	9
+M Migros	Basın Şehitleri Cd. No:331, Odunpazarı	3048574	3977118	17	9
+M Migros	Karacabey Cd. No:2, Polatlı	3212225	3958077	17	9
+M Migros	Yeşil Yol Cd. No:33/A, Afyonkarahisar	3054559	3875515	17	9
+M Migros	Adnan Kahveci Cd. 1373. Sok No: 19/A-Z, Afyonkarahisar	3053812	3877035	17	9
+M Migros	İstasyon Cd. No: 51/A-B, Sandıklı	3027036	3846216	17	9
+M Migros	Yaşamkent Mah. 3061. Cad. No: 5 D: E-F, Eski 43. Cadde, Çankaya	3266476	3987082	17	9
+M Migros	Cemalpaşa Mah. Toros Cad. Gültekin Apt. No: 35/A, Seyhan	3532779	3700159	17	9
+M Migros	Şehitler Bulvarı 57 A, Çukurova	3530478	3703915	17	9
+M Migros	Turgut Özal Blv No: 109, Kozan	3581533	3745766	17	9
+M Migros	Eren Yıldırım Blv. No: 47, Melikgazi	3539830	3873730	17	9
+M Migros	Gesi Cd. No: 10/A, Melikgazi	3557764	3877727	17	9
+M Migros	Bişkek Cd. No: 137, Çankaya	3281767	3992173	17	9
+M Migros	Çamlıtepe Mah, Kıbrıs Cd. No: 11, Çankaya	3286836	3992529	17	9
+M Migros	Esat Cd. No: 76, Çankaya	3286419	3990883	17	9
+M Migros	Azerbaycan Cd. No:35A, Çankaya	3282656	3992844	17	9
+M Migros	Kültür Mah Ziya Gökalp Cad No: 40 D: A-B, Çankaya	3286066	3992253	17	9
+M Migros	Atatürk Blv. No:6, Kırıkkale	3350201	3983914	17	9
+M Migros	Demirlibahçe Mah. Talatpaşa Bulv, Uzgörenler Sk. No: 4, Mamak	3287986	3993422	17	9
+M Migros	Şht. Sadık Erişen Sk. No:54/A, Çankaya	3288089	3987963	17	9
+M Migros	Emin Ali Paşa Cd. No:30, Kadıköy	2908674	4096214	17	9
+M Migros	Büyükbakkalköy Yolu No:281B, Maltepe	2916740	4095480	17	9
+M Migros	111. Sk, Bolu	3157886	4074052	17	4
+M Migros	Kemal Nehrozoğlu Cd. No: 37, Amasya	3580046	4065133	17	9
+M Migros	Uzunkum Cd. No:5, Ereğli	3142545	4127468	17	9
+M Migros	Tayfur Sökmen Cd 17/A, İskenderun	3617543	3658735	17	9
+M Migros	Atatürk Bl. No:392, Atakum	3626032	4134135	17	9
+M Migros	İstiklal Cd. No: 5, Çaycuma	3207338	4142720	17	9
+M Migros	Atatürk Blv. No:50/A D:1, Karaköprü	3880513	3722140	17	9
+M Migros	Atatürk Mah. 15 Temmuz Şehitler Blv. No:23, Tunceli	3953882	3908626	17	9
+M Migros	Enver Bahadır Cd. 17/A-B, Sinop	3515899	4202082	17	9
+M Migros	Atatürk Blv. No:193A, Altınordu	3789190	4098110	17	9
+M Migros	Tekevler Cd. No:5, Erciş	4336583	3902563	17	9
+M Migros	Vali Konağı Yolu Cd. No:13, Iğdır	4404264	3992119	17	9
+Migros Türkiye	5131. Sokak 11A, Çeşme	2636271	3830591	17	9
+Migros Türkiye	Ölüdeniz Mahallesi Ata Caddesi No:23-A, Fethiye	2913682	3657399	17	9
+Migros Türkiye	Mustafa Kemal Bulvarı 8, Fethiye	2912561	3662456	17	9
+Migros Türkiye	Adnan Menderes Bulvarı 72, Fethiye	2913200	3663390	17	9
+Migros Türkiye	Adnan Menderes Bulvarı 20, Kemer	3055053	3666599	33	9
+Migros Türkiye	Akdeniz Caddesi 88, Kemer	3054420	3659467	17	9
+Migros Türkiye	Göksu Mah.Atatürk Cad.Özdil Apt.Zemin Kat, Silifke	3392905	3638047	17	9
+Migros Türkiye	Alparslan Türkeş Bulvarı 343, Silifke	3394183	3638158	17	9
+Migros Türkiye	Zeytinlik Caddesi 6, Mezitli	3451582	3673646	17	9
+Migros Türkiye	Hatipler Mah.Çakırderesi Mevkii Side Kavşağı, Manavgat	3141066	3679399	17	9
+Migros Türkiye	8096. Sokak 5, Manavgat	3142520	3678114	17	9
+Migros Türkiye	Bılsev Optımum Avm B, Akçay Caddesi 101, Gaziemir	2713462	3833855	17	9
+Migros Türkiye	Cumhuriyet Caddesi 261, Didim	2728917	3738183	17	9
+Migros Türkiye	Barbaros Caddesi 2, Didim	2726829	3735114	17	9
+Migros Türkiye	Adnan Menderes Caddesi 59A, Bodrum	2739466	3703137	17	9
+Migros Türkiye	Metropolis Bulvarı 143, Torbalı	2735170	3818309	17	9
+Migros Türkiye	GÜRE CUMHURİYET MH. ÇANAKKALE BLV. NO: 349, Edremit	2687127	3958360	17	9
+Migros Türkiye	Şanlı Kurtuluş Caddesi 111, Şarköy	2724614	4066895	17	9
+Migros Türkiye	Külcü Sokak 22, Bodrum	2743389	3703886	17	9
+Migros Türkiye	5210. Sokak 1A, Yunusemre	2738933	3861533	17	9
+Migros Türkiye	Ali Okan Caddesi 17, Tire	2773329	3809212	17	9
+Migros Türkiye	Muğla Bulvarı 35, Efeler	2784440	3782978	17	9
+Migros Türkiye	DKY Cd No:28, Nazilli	2832818	3790979	17	9
+Migros Türkiye	157. Sokak 1/2, Karesi	2784842	3965617	17	9
+Migros Türkiye	Atatürk Caddesi 144A, Salihli	2814729	3848241	17	9
+Migros Türkiye	Tren Yolu Sokak 2, Bandırma	2798123	4034373	17	9
+Migros Türkiye	Beyoğlu Caddesi 18, Altıeylül	2788740	3963160	17	9
+Migros Türkiye	Teknik Lise Caddesi 51A, Altıeylül	2789274	3963491	17	9
+Migros Türkiye	Uğur Mumcu Bulvarı 108D, Nilüfer	2889879	4022053	17	9
+Migros Türkiye	Uğur Mumcu Bulvarı 38, Menteşe	2836940	3719560	17	9
+Migros Türkiye	Değirmenbahçe Caddesi 2, Bahçelievler	2881615	4101159	17	9
+Migros Türkiye	Yıldırım Beyazıt Caddesi 1, Bahçelievler	2883369	4099402	17	9
+Migros Türkiye	Atakent Mah.Bosphorus City Sit.Menekşe Mevkii, Küçükçekmece	2876233	4104453	17	9
+Migros Türkiye	İkitelli Caddesi 42, Küçükçekmece	2879040	4104047	17	9
+Migros Türkiye	Zes, Salih Omurtak Caddesi 9, Çorlu	2783240	4115099	17	9
+Migros Türkiye	Kadife Sokak 1, Çerkezköy	2800066	4129628	17	9
+Migros Türkiye	Ortaköy Optik, Dereboyu Caddesi 100/A, Beşiktaş	2902313	4105580	17	9
+Migros Türkiye	Akasyalı Sokak 7, Beşiktaş	2901236	4108648	17	9
+Migros Türkiye	Namık Kemal Caddesi 3/z, Burdur	3028098	3771894	17	9
+Migros Türkiye	Çayır Caddesi 51, Sarıyer	2904940	4111610	17	9
+Migros Türkiye	Bursa Caddesi 64A, Pamukkale	2909816	3774895	17	9
+Migros Türkiye	Havzan Caddesi 26, Meram	3246856	3786012	17	9
+Migros Türkiye	1. Gümüş Sokak 14A, Uşak	2940633	3867743	17	9
+Migros Türkiye	Veysel Karani Caddesi 6, Selçuklu	3252472	3794877	17	9
+Migros Türkiye	Öğretmenler Caddesi 54, Odunpazarı	3050888	3976635	17	9
+Migros Türkiye	Geven Sokak 7, Tepebaşı	3045731	3979338	17	9
+Migros Türkiye	Karadağ Sokak 37, Odunpazarı	3049120	3975702	17	9
+Migros Türkiye	Eskişehir Karayolu Bulvarı 17, Kütahya	2999400	3943530	17	9
+Migros Türkiye	Nilüfer Caddesi 20A, Odunpazarı	3054013	3973878	17	9
+Migros Türkiye	Mehmet Rifat Börekçi No:29A, Çankaya	3264439	3986051	17	9
+Migros Türkiye	3381. Cadde 42B, Çankaya	3265669	3985395	17	9
+Migros Türkiye	Bağlıca Bulvarı 6, Etimesgut	3265924	3989635	17	9
+Migros Türkiye	Prof.Dr.Ahmet Taner Kışlalı Mah.No:36/B-C-D-E-F-G, Çankaya	3268240	3986399	17	9
+Migros Türkiye	Doğan Taşdelen Bulvar 179, Çankaya	3268620	3988181	17	9
+Migros Türkiye	Dumlupınar Bulvarı 363/1, Çankaya	3267911	3989404	17	9
+Migros Türkiye	Angora Cad. BEYSUPARK AVM Beysukent, Çankaya	3270597	3987723	17	9
+Migros Türkiye	Turgut Özal Bulvarı 33, Gölbaşı	3270001	3980583	17	9
+Migros Türkiye	Sefa Özler Caddesi 24, Seyhan	3532370	3698793	17	9
+Migros Türkiye	Kayseri Caddesi 70, Ürgüp	3472764	3862927	17	9
+Migros Türkiye	Galeria, Fuzuli Caddesi 71/4, Seyhan	3533470	3700246	17	9
+Migros Türkiye	Erciyes Bulvarı 10, Melikgazi	3549561	3871012	17	9
+Migros Türkiye	Seki Alışveriş Mrk Kızılcaşar Mah. No:51, Gölbaşı	3273161	3982888	17	9
+Migros Türkiye	Bağdat Caddesi 60/b, Yenimahalle	3276921	3996209	17	9
+Migros Türkiye	Gazi Mah. Konya Devlet Yolu Akköprü mevkii, Ankara	3283112	3995029	17	9
+Migros Türkiye	Yanıkoğlu Mah. Ahmet Yesevi Bulvarı, Kocasinan	3549680	3872308	17	9
+Migros Türkiye	365, 428. Cadde 41, Çankaya	3287031	3987592	17	9
+Migros Türkiye	Turgut Özal Bulvarı 65, Kartal	2917506	4089135	17	9
+Migros Türkiye	Altay Caddesi 27d, İnegöl	2950981	4008494	17	9
+Migros Türkiye	Dolayoba Caddesi 4, Pendik	2924064	4088198	17	9
+Migros Türkiye	Güney Yanyol Caddesi 310/a, Gebze	2944114	4079555	17	9
+Migros Türkiye	Ataşehir Bulvarı 18/1	2912982	4099027	17	9
+Migros Türkiye	Fuaye Sitesi, Ertuğrul Gazi Caddesi 8, Maltepe	2916544	4095015	17	9
+Migros Türkiye	19 Mayıs Caddesi 5, Keçiören	3262438	3997923	17	9
+Migros Türkiye	Kontaş Canberk Şant. Göksu Park Karşısı Eryaman, Etimesgut	3264627	3998653	17	9
+Migros Türkiye	Eski Gölcük Yolu Bakraktar İşmerkezi Outlet Center, İzmit	2994464	4075514	17	9
+Migros Türkiye	Anka Caddesi 12, Kartepe	3002344	4075683	17	9
+Migros Türkiye	Bahabey Caddesi 59A, Çorum	3496830	4054603	17	9
+Migros Türkiye	Sakarbaba Caddesi 119, Erenler	3039755	4076630	17	9
+Migros Türkiye	Eyüp Sultan Caddesi 1, İskenderun	3615934	3657374	17	9
+Migros Türkiye	Alparslan Bulvarı 33, Atakum	3627048	4133120	17	9
+Migros Türkiye	Ali Rıza Bey Bulvarı 2, Canik	3635136	4127055	17	9
+Migros Türkiye	Vali Zekai Gümüşdiş Caddesi 1, Tokat	3655203	4033032	17	9
+Migros Türkiye	Boyner, İstasyon Caddesi 76, Şehitkamil	3737944	3706916	17	9
+Migros Türkiye	İnönü Mah. Buhara Cad. No:247/Z-2, Yeşilyurt	3829660	3834914	17	9
+Migros Türkiye	11 Nisan Fuar Caddesi 42, Eyyübiye	3878007	3715801	17	9
+Migros Türkiye	Elazığ Bulvarı 154, Yenişehir	4018372	3795790	17	9
+Migros Türkiye	Diclekent Bulvarı 62, Kayapınar	4018678	3794289	17	9
+Migros Türkiye	Ordu Caddesi 53, Erzincan	3949174	3975484	17	9
+Migros Türkiye	Ömer Nasuhi Bilmen Caddesi 4, Yakutiye	4127058	3991465	17	9
+Migros Jet	52, Akçam Cd. No:50, Edremit	2675999	3956987	17	9
+Migros Jet	Dumlupınar Blv. No:48, Kepez	3066462	3690739	17	9
+Migros Jet	Ali Şir Nevai Cd. NO:2, Buca	2719270	3839918	17	9
+Migros Jet	Hürriyet Bulvarı 19, Efeler	2782986	3784621	17	9
+Migros Jet	Atatürk Cd. No: 81, Nilüfer	2884677	4022647	17	9
+Migros Jet	1. Değirmen Cd No:22/2, Osmangazi	2901691	4020665	17	9
+Migros Jet	Lefkoşe Cd. No:128 B-A, Nilüfer	2898792	4019440	17	9
+Migros Jet	Şefikbey Sok. NO:18, Kadıköy	2903496	4098796	17	9
+Migros Jet	Dikmen Cd No: 313/A, Çankaya	3283447	3987448	17	9
+Migros Jet	Veysel Karani Cd. No: 73, Çayırova	2941347	4082719	17	9
+Migros Jet	Fatih Sultan Mehmet Cd. No: 25, Kartal	2920945	4092875	17	9
+Migros Jet	Turgut Özal Cd. No:29/A, Sivas	3701669	3973975	17	9
+MM Migros	Aşağı Zaferiye Mah. Saray Cad. Bendis Alışveriş Merkezi İstek Sitesi, Keşan	2662523	4083828	17	9
+MM Migros	Kemal Seyfettin Elgin Blv. No:66, Marmaris	2825397	3684464	17	9
+MM Migros	Fehmi Yavuz Cad No:4/A, Datça	2768641	3672847	17	9
+MM Migros	Mustafa Kemal Blv. No:125, Fethiye	2912401	3664264	17	9
+MM Migros	Atatürk Blv. No: 240/A, Konyaaltı	3061270	3684863	17	9
+MM Migros	Laura Avm, Fener Mah. Bülent Ecevit Bulv, Lara Cd, Muratpaşa	3074614	3685812	17	9
+MM Migros	2314. Sk. No:2, Muratpaşa	3080559	3685164	17	4
+MM Migros	Ahmet Tokuş Blv. No:39/A, Alanya	3200724	3654393	17	9
+MM Migros	Gazi Mustafa Kemal Blv. No:792, Mezitli	3452789	3674809	17	9
+MM Migros	Antalya Cd. No:45, Manavgat	3143908	3678600	17	9
+MM Migros	Mustafa Kemal Cad No: 412, Menderes	2705546	3804785	17	9
+MM Migros	264. Sk. No: 1, Güzelbahçe	2688381	3837657	17	4
+MM Migros	4012. Sk. No:2, Bodrum	2725876	3700680	17	4
+MM Migros	7118. Sk, Menemen	2704617	3855364	17	4
+MM Migros	8831. Sk. No: 2/A, Çiğli	2706169	3850368	17	4
+MM Migros	Enver Güreli Cd. No:29, Burhaniye	2696463	3950303	17	9
+MM Migros	80. Sk. No:16, Bornova	2721974	3846535	17	4
+MM Migros	Hamit Kaplan Caddesi, 1018. Sk. No: 5, Bandırma	2796634	4034335	17	9
+MM Migros	103 Nolu Sokak 1/1, Menteşe	2836881	3720714	17	9
+MM Migros	Şehreküstü Mah, Cemal Nadir Cd. Zafer Plaza No: 22-28, Osmangazi	2905927	4018733	17	9
+MM Migros	Yahya Kemal Beyatlı Cd. No:2, Süleymanpaşa	2755519	4098319	17	9
+MM Migros	Hasan Gönüllü Blv. 62A D:62B, Merkezefendi	2901978	3777885	17	9
+MM Migros	Evliya Çelebi Caddesi 4, Esenyurt	2865476	4101166	17	9
+MM Migros	Cumhuriyet Mah, Hürriyet Cd. No: 13, Esenyurt	2865239	4101636	17	9
+MM Migros	Dündar Sk. Londra Asfaltı, Avcılar	2873268	4097913	17	9
+MM Migros	Dr.Ferit Nejat Eczacıbaşı Cd NO: 2A, Lüleburgaz	2737163	4140119	17	9
+MM Migros	Adnan Doğu Cd. No: 10/A-B, Çorlu	2784051	4115533	17	9
+MM Migros	Atatürk Blv White Corner AVM No: 28 Kat: Giriş, Beylikdüzü	2864515	4100000	17	9
+MM Migros	Acıpayam Blv. No:86/C, Pamukkale	2912980	3773220	17	9
+MM Migros	1. Cd. No:1, Sarıyer	2903272	4121883	17	4
+MM Migros	Parsana Mah. Kaletaş Cad. No:2An, Selçuklu	3249175	3794850	17	9
+MM Migros	Esentepe Mah, Adnan Menderes Blv. No:74 Merkez, Afyonkarahisar	3056312	3873223	17	9
+MM Migros	Kar Sk. No:13/1, Odunpazarı	3049287	3976286	17	9
+MM Migros	Kemal Kaynaş Cd. No: 57 D:C, Karaman	3321573	3718506	17	9
+MM Migros	Dr. Sami Yağız Cd. A No: 76, Niğde	3466765	3796347	17	9
+MM Migros	Turgut Özal Blv. No:186/A, Çukurova	3527760	3704899	17	9
+MM Migros	Ehlibeyt Mah. Çetin Emeç Bulv. Ftz İş Merkezi, No: 117, Çankaya	3281641	3989708	17	9
+MM Migros	Aziziye Mah Hoşdere Cad Portakal Çiçeği Sok Ansera İş Merkezi, Çankaya	3284972	3988934	17	9
+MM Migros	Adnan Menderes Blv. No:84 A D:4, Yozgat	3482199	3982389	17	9
+MM Migros	Buket Sk. No:14 PK:34742, Kadıköy	2909184	4096967	17	9
+MM Migros	Bosna Blv No: 152, Üsküdar	2907676	4104980	17	9
+MM Migros	Eşref Bitlis Blv. No:1, Pendik	2930212	4094180	17	9
+MM Migros	Beşkavaklar Mah, Behiye Baysal Cd. No: 30, Bolu	3159354	4074017	17	9
+MM Migros	Şht. Cevdet Koç Cd. No: 148, Sapanca	3022179	4069100	17	9
+MM Migros	Ragıp Tüzün Cd. No:134, Yenimahalle	3281263	3996581	17	9
+MM Migros	Fatih Cd. No:30, Keçiören	3286701	3997672	17	9
+MM Migros	Çarşı, Atatürk Blv. No: 51/A, Çankırı	3362607	4059945	17	9
+MM Migros	Mevlana Cd. B Blok No: 147, Körfez	2979907	4077565	17	9
+MM Migros	İbrahim Karaoğlanoğlu Cd. No:182A, İskenderun	3615578	3655974	17	9
+MM Migros	Musa Şahin Blv. No:329/A, Osmaniye	3625107	3707710	17	9
+MM Migros	Tekel Cd. No:1, Bafra	3590011	4156447	17	9
+MM Migros	Abdullah Gül Blv No:19 A-B, Atakum	3628603	4132510	17	9
+mm Migros	Atatürk Bl. No:156, Atakum	3629136	4133080	17	9
+Mm Migros	Şehit Abdullah Çavuş Mah. 46. Cad. 66023. Sok. Simay Apt, No: 1, Onikişubat	3688967	3758434	17	9
+MM Migros	Üniversite Blv. No:180, Şahinbey	3733331	3705060	17	9
+MM Migros	Gültepe Mah. Farabi Cad. Primemall Sivas No: 22	3699215	3972976	17	9
+MM Migros	Atatürk Blv. No: 131-133, Giresun	3836407	4090802	17	9
+Mm Migros	Orhan Yılmaz Cd. No:81 Z02, Giresun	3838362	4091358	17	9
+mm Migros	Cengiz Topel Cd. No:61/1, Siirt	4194330	3793847	17	9
+5M Migros	Talat Paşa Cad No: 23, Edirne	2658598	4165526	17	9
+5M Migros	Saray Beleni, Saray Beleni Mah, Hacıbaba Cd. No:4, Alanya	3202607	3654633	17	9
+5M Migros	Turgut Özal Cad No:40/1, Afyonkarahisar	3045909	3879278	17	9
+MMM Migros	Çağlayan Mah. Fener Cad, Lara Cd. No: 16, Muratpaşa	3076195	3685090	17	9
+MMM Migros	505. Sokak, Ali Rıza Avni Blv No: 22, Karabağlar	2711735	3840228	17	9
+MMM Migros	Hidayet Erzeybek Cd. No:28, Karşıyaka	2712040	3846111	17	9
+MMM Migros	Turgut Reis Cd. No:209, Bodrum	2741671	3703787	17	9
+MMM Migros	Operatör Cemil Topuzlu Cd. No: 138, Kadıköy	2906523	4096378	17	9
+MMM Migros	Turgut Özal Bulvari No: 48/A, Küçükçekmece	2875842	4105706	17	9
+MMM Migros	Bahçeşehir 2. Kısım Mah. Şelale Cad. Barış Sok. Hill Park Çarşı No: 1, Başakşehir	2868481	4107255	17	9
+MMM Migros	Ünalan Mah. Libadiye Cad, Soyak Göztepe Sitesi No: 84, İstanbul	2907292	4099989	17	9
+MMM Migros	Haymana Yolu Blv. 4/A, Gölbaşı	3280309	3980573	17	9
+MMM Migros	Mustafa Akyol Sokağı No:9, Pendik	2930724	4092813	17	9
+MMM Migros	Muhsin Yazıcıoğlu Blv. No:34A, Serdivan	3036935	4076294	17	9
+MMM Migros	Mert Sok, Serdivan AVM, Mehmet Akif Ersoy Cd. No:26 No: 25	3036522	4077860	17	9
+MMM Migros	Eski Hastane Cd No:2/1, Bartın	3232192	4162593	17	9
+MMM Migros	Halit Paşa Cd. No: 135, Erzincan	3947246	3974759	17	9
+MMM Migros	Devlet Karayolu Cd No:101, Ortahisar	3976013	4100000	17	9
+Migros MMM	Ahmet Piriştina Blv 1/A, Buca	2717887	3837026	17	9
+Migros MMM	Nisbetiye Mah. Aytar Cad, Başlık Sk. No: 1 D:1, Beşiktaş	2901917	4107513	17	9
+Migros E-Ticaret	Ahmet Kemal Baysak Bulvari No: 8/A, Karşıyaka	2708380	3847450	17	9
+Beylikdüzü Migros	Sakarya Caddesi 1 Barış Mahallesi, Beylikdüzü	2865698	4100864	19	9
+Migros Dinar	"Yeni Garaj Mevkii, No: 56, Dinaryum Avm"	3016581	3806581	33	9
+Migros Süpermarket	2209. Cd, Yenimahalle	3269363	3998455	17	4
+Edirne 3M Migros	1 Murat Mah Talatpaşa Cad No:52, Edirne	2658400	4165948	17	9
+Sephora Antalya Migros	Atatürk Blv. MIGROS AVM No:3, Antalya	3065964	3688284	33	9
+Antalya Migros Avm	Atatürk Blv. NO:249, Antalya	3065885	3688312	19	9
+Stad MMM Migros	Muratpaşa	3066751	3688980	17	4
+Akbuk Sahil Migros	Akbük Sahil Migros, Didim	2741374	3741727	33	9
+Migros - Eskiterminal Şubesi	Cumalı Cd. No:4B, Karesi	2788883	3964884	17	9
+Migros Galleria Avm	Sahil Yolu Ataköy 1. Kısım Mah.Ataköy, Bakırköy	2887078	4097371	17	9
+Bozüyük MM Migros	Yeni İsmet İnönü Caddesi No:136/6 No:136, D:6, Bozüyük	3004867	3990404	17	9
+Migros - Niğde Şubesi	Selçuklu Cd. No:20, Niğde	3467391	3796504	17	9
+Migros - Kolej Şubesi	Kültür, Libya Cd. No: 11/B, Çankaya	3286286	3992025	17	9
+MM Migros - Yeşilbahçe Şubesi	1446. Sk. No:34/A, Muratpaşa	3072596	3687224	17	4
+MMM Migros - Mahmutlar Şubesi	Cumhuriyet Mah. Barbaros Cad. No: 113/A-B-C-D, Alanya	3209956	3648528	17	9
+MMM Migros - İnciraltı Şubesi	Güldeste Sk. No:104, Narlıdere	2702474	3839721	17	9
+Migros - Çarşı Karşıyaka Şubesi	Ulvi Başman Sk. No:51/A, Karşıyaka	2711620	3845613	17	9
+Migros - İzmir Migros Toptan	Ankara Cd. No:81/A, Bayraklı	2718738	3845090	17	9
+TEFALSHOP İstanbul - Beylikdüzü Migros	Sakarya Caddesi, Beylikdüzü	2865743	4100740	33	9
+MMM Migros - Merter Şubesi	Sapağı Merter, Abdurrahman Nafız Gürman Mah.Gen.Alı Rıza Gürcan Cad, Güngören	2889388	4100585	17	9
+Kahve Dünyası-Merter Migros	General Ali Rıza Gürcan Cd, Zeytinburnu	2889420	4100630	2	9
+Migros - Teşvikiye 2 Şubesi	Nişantaşı Ihlamur Yolu Sok. No:40A, Şişli	2899463	4105078	17	9
+MM Migros - Bosna Konya	Osmanlı Cd. No:38A, Selçuklu	3252291	3801060	17	9
+MM Migros - Van Şubesi	İpek Yolu Cd. No:24, İpekyolu	4337269	3850207	17	9
+Migros AVM Nike Store I Sportinn	Yil Bulv No155/A D:14-15, Antalya	3065958	3688303	33	9
+MMM Migros - Forum Magnesia AVM Şubesi	Ali Rıza Efendi Cd. No:4 Z01, Yunusemre	2739958	3861657	17	9
+MM Migros - Kırıkkale Podium AVM Şubesi	Kırıkkale Kırşehir Yolu No:6, Yahşihan	3348257	3985623	17	9
+MMM Migros - Samsun Piazza AVM Şubesi	Çarşamba Cd. No:42, Canik	3635418	4127639	17	9
+MMM Migros - Sanko Park AVM Gazıantep Şubesi	61002 Nolu Cd No:3, Şahinbey	3736067	3706307	17	9
+Migros	Yalı Mah. 6000 Sokak No:158	2643107	3833664	17	9
+Migros	Sakarya Mah. Bozalan Mevkii Atatürk Bulv. NO:133	2631551	3832885	17	9
+Migros	ALTINOLUK Mah. TEKÇAM Cad. TANSAŞ MARKET Sit	2674318	3956857	17	9
+Migros	GAZİ KEMAL PAŞA MH. ATATÜRK BLV. NO 99/4	2668539	3931199	17	9
+Migros	ERİKLİ MH.AÇELYA CD.MAKBER SK.NO:3KEŞAN1378977647	2646828	4061682	17	9
+Migros	Uğur Mumcu Cd. No:5A, Kaş	2963823	3620170	17	9
+Migros	Arapsuyu Mah.Atatürk Bulv. 5M MİGROS Apt.No:3/Z18	3065941	3688262	17	9
+Migros	Atatürk Blv. NO:42/1, Konyaaltı	3064827	3687901	17	9
+Migros	Turgut Özal Cd. No:6A, Fethiye	2893957	3675562	17	9
+Migros	Riverside Residence, Emniyet Cd. 381. Sok Apt. No: 2/A D: 1, Konyaaltı	3062211	3687160	17	9
+Migros	Akdeniz Blv, Konyaaltı	3059473	3684116	17	9
+Migros	Zerdalilik Mah. Burhanettin Cad No:94 A/B	3071670	3687800	17	9
+Migros	Konaklı Beldesi, Telatiye Mah.İstiklal Cad.No:28	3185875	3659294	17	9
+Migros	Saray Mah. Atatürk Cad. NO:364	3197332	3655447	17	9
+Migros	Alata Mah. Alpaslan Türkeş Bulvarı NO: 71	3431557	3660961	17	9
+Migros	Merkez mah. Alparslan Türkeş Bulvarı No:541/2	3430854	3660506	17	9
+Migros	Limonluk Mah. 18.Cad. Bina No:77/A	3458579	3679621	17	9
+Migros	Çiftlikköy Mah Üniversite Cad Elit Plus 2 Sitesi	3454055	3677222	17	9
+Migros	Eğriçam Mah H. Okan Merzeci Bulvarı No: 759	3455300	3676790	17	9
+Migros	Yeni mah.GMK Bulvarı .Petek Apt.Altı No:69/AA	3454094	3675668	17	9
+Migros	Cüneyt Bey Mah.Kuvayi Milliye Cad.NO:19/A	2713135	3825069	17	9
+Migros	Akçay Cad. No: 253/3	2714327	3831261	17	9
+Migros	Göztepe Mah Mithatpaşa Cad 103 Sokak No:3	2709415	3840060	17	9
+Migros	Bahçelerarası Mahallesi Mithatpaşa Caddesi No:46	2704280	3839500	17	9
+Migros	Yenikent Mah Hakkı Ural Cad No 14/1	2677559	3833231	17	9
+Migros	Güzelçamlı Mah. Milli Park Cd No: 167/A	2722217	3771455	17	9
+Migros	Güzelçamlı Mah. Hürriyet Cad. No:34	2724026	3772658	17	9
+Migros	Koyunbaba Mh.Kazım Karabekir Cd. No:71 Gümüşlük	2724483	3707363	17	9
+Migros	Turgutreis-Bağla sahilyolu 10.km.Karaincir mevkii	2729695	3697278	17	9
+Migros	Merkez Mah.Şeyhilüslam Ö.Lütfi Cad.NO:26/B	2729205	3710381	17	9
+Migros	İsabey Mah. Atatürk Cad.NO:79/1	2737114	3795245	17	9
+Migros	Siteler Mah.444 Sk. No: 2A-2B-2C	2696569	3879104	17	9
+Migros	CENNETAYAĞI Mah. İSTASYON Cad. KOZA CENNET	2702329	3958767	17	9
+Migros	2148/9. Sk No:4, Bayraklı	2718000	3848076	17	4
+Migros	Bahar Mah.2904/1 Sok.NO:3/A	2712371	3840226	17	9
+Migros	Kazım Dirik Mah. Mustafa Kemal Cad. No:136	2720035	3846121	17	9
+Migros	Güzelyurt Mah.5737 Sok.No:3/Z01	2738751	3862932	17	9
+Migros	Hasan Efendi Mahallesi İstiklal Caddesi NO:35/A	2784626	3784773	17	9
+Migros	Gülük Mah. Adnan Menderes Cad No:12	2759779	3723732	17	9
+Migros	İsmet İnönü Cad No: 2-a, Kemalpaşa	2744022	3845925	17	9
+Migros	Bamboo Avm İsabeyli Mah. 4442 Cad. Fblok No:38/Z1	2827926	3789748	17	9
+Migros	Muslihittin Mahallesi Abdi İpekçi Cad. No:21/A-B	2835422	3721876	17	9
+Migros	Akyaka Mah Atatürk Cad.No:13	2832848	3705791	17	9
+Migros	Zeytinlik Mah. Halit Ziya Uşaklıgil Cad.NO:1 Kat 2	2887345	4097775	17	9
+Migros	Güzel Yalı Mah.Fatih Cad.No:16	2892459	4035355	17	9
+Migros	Fenerbahçe Mah. Münir Nurettin Selçuk Cad. NO:17/2	2903979	4097651	17	9
+Migros	Fenerbahçe Mah Operatör Cemil Topuzlu Cad. NO:6/1	2904671	4097387	17	9
+Migros	Selçukbey Mah. Ş.P.Kom.Er Mehmet Avcı Cad	2902798	3778896	17	9
+Migros	Fatih Mh.Cengiz Topel Cd.No:59	2859489	4101922	17	9
+Migros	Merkez Mah. Ahmet Taner Kışlalı Cad. NO:30	2871871	4097963	17	9
+Migros	9.-10.Kısım Atrium Alışveriş Merkezi Ataköy	2884604	4098879	17	9
+Migros	AIRPORT AVM, Londra Asfaltı Üzeri	2883064	4099143	17	9
+Migros	Turgut Özal Bulvari No:16, Küçükçekmece	2877721	4103502	17	9
+Migros	Terrace Tema Ve Dumankaya Residance No:24, Küçükçekmece	2876987	4104013	17	9
+Migros	Ataköy 2-5-6 Mah. 5.Kısım Çarşısı Atatköy	2885498	4097884	17	9
+Migros	Ataköy 3-4-11 Mah.Cevat Dursunoğlu Cad. No:28	2885961	4098219	17	9
+Migros	E5 Karayolu Sinekli Kavşağı Karaali Çeşme Mevkii	2820370	4108274	17	9
+Migros	Yenimahalle Mah.Yanık Ses Sok. Yenimahalle	2888081	4098021	17	9
+Migros	Orta Mah.Maltepe Caddesi No:6B İç Kapı No:41	2891736	4103027	17	9
+Migros	DENİZABDAL MAH. BAŞVEKİL CAD	2893204	4101339	17	9
+Migros	Feneryolu Mah. Feneryolu Sok. NO:4	2904791	4098545	17	9
+Migros	Caferağa Mah. Neşet Ömer Sok. NO:3/D	2902289	4098982	17	9
+Migros	Selman-ı Pak Cad. NO:27/ 2	2901652	4102589	17	9
+Migros	Mecidiyeköy Mh Trump Towers AVM Blok No:8	2899227	4106762	17	9
+Migros	Dikilitaş Mah.Saatçi Bayırı Cemil Aslan Güler Sok	2900425	4106229	17	9
+Migros	Yeni Mahalle Mah. Bayer Sok. No:6/Z	3028975	3772078	17	9
+Migros	Rumeli Fener Yolu Koç Üniversitesi Kampüsü	2907301	4120583	17	9

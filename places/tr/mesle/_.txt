@@ -1,0 +1,401 @@
+#2_26_40 2_28_40 2_29_37 2_32_39 2_29_40 2_39_41 2_27_38 2_36_39 2_38_40 2_27_41 2_33_39 2_43_37 2_39_39 2_36_41 2_30_36 2_40_37 2_37_40 2_41_39 2_38_38 2_34_39 2_26_38 2_25_40 2_26_39 2_27_37 2_36_40 2_37_41 2_32_41 2_35_41 2_34_36 2_34_40 2_31_40 2_36_37 2_35_37 2_44_39 2_31_41 2_29_36 2_30_37 2_35_40 2_38_41 2_28_36 2_36_36 2_27_40 2_26_41 2_29_41 2_27_36 2_32_38 2_33_38 2_37_36 2_29_38 2_33_40 2_44_37 2_31_36 2_32_36 2_30_39 2_39_38 2_33_36 2_27_39 2_28_38 2_28_39 2_29_39 2_30_40 2_38_37 2_36_35 2_40_39 2_35_38 2_37_37 2_42_38 2_34_41 2_41_38 2_35_39 2_39_37 2_35_36 2_41_37 2_42_40 2_30_38 2_28_37 2_38_36 2_34_37 2_37_38 2_31_37 2_39_40 2_28_41 2_32_37 2_31_38 2_31_39 2_33_37 2_34_38 2_32_40 2_30_41 2_33_41 2_36_38 2_37_39 2_38_39 2_39_36 2_40_36 2_40_38 2_35_42 2_40_40 2_40_41 2_41_40 2_41_41 2_42_37 2_42_39 2_43_39 2_43_40 2_43_38 2_44_38 2_42_41 2_43_41
+Didim Meslek Yüksekokulu	Didim	2737999	3740928	10	4
+Geyve Meslek Yüksekokulu	Yüksek Okul Sokak 12, Geyve	3028933	4051166		9
+Düzce Meslek Yüksekokulu	Uzun Mustafa Cd No:13, Düzce	3114866	4084476	10	9
+Kırcılar Ticaret Meslek Lisesi	Kestane Sk. No:50, Osmangazi	2907500	4021230	10	9
+Şişli Mesleki Eğitim Merkezi	Cemal Sururi Sokak 42, Şişli	2900245	4107247	10	9
+Nazar Meslek Edindirme Kursları	Tapınç Ünlü İşMerkezi, İstasyon Cd. No:5 Kat:4, Kocasinan	3548621	3872371	10	9
+Gökçe Mesleki Eğitim Kursları	Alemdağ Caddesi 212, Ümraniye	2910168	4102468	10	9
+Sultanbeyli Mesleki Eğitim Merkezi	Esra Sokak 1, Sultanbeyli	2929036	4094017	10	9
+Macka Ticaret Meslek Lisesi	Maçka Cad	3961794	4080493	10	9
+Melsa Anadolu Saglık Meslek Lisesi	Çatalarık, Fethiye	2916491	3667049	10	9
+Meziyet Köseoğlu Mesleki Eğitim Merkezi	Yaşar Doğu Cd. No:48, Alanya	3203078	3654118	10	9
+Edremit Teknik ve Endustri Meslek Lisesi	Akçay Cd. No:170, Edremit	2700632	3959858	10	9
+Nazilli Teknik Ve Endüstri Meslek Lisesi	Hürriyet Caddesi 399/2, Nazilli	2832187	3790001	11	9
+Yatağan Anadolu Sağlık Meslek Lisesi	128. Sk. No.57, Yatağan	2815474	3734603	10	4
+Ismet Inonu Endustri Meslek Lisesi	Ferit Celal Güven Cd. No:1, Seyhan	3530777	3698944	10	9
+Öztimurlar Mesleki ve Teknik Anadolu Lisesi	Hasan Öztimur Cd. No:1, Osmangazi	2896508	4025265	10	9
+Uskudar Anadolu Mesleki ve Teknik Lisesi	Selmani Pak Cd. No:65, Üsküdar	2902079	4102588	10	9
+Şişli Mesleki ve Teknik Anadolu Lisesi	Darülaceze Cd. No:2, Şişli	2898565	4106654	10	9
+Etiler Mesleki ve Teknik Anadolu Lisesi	Akat Mh. Nispetiye Cd. No:33, Nispetiye Metro Durağı Yanı, Beşiktaş	2902310	4107742	10	9
+Aksaray Üniversitesi Güzelyurt Meslek Yüksekokulu	Necdet Sağlam Cd, Güzelyurt	3437055	3827773	11	9
+Pendik Teknik Ve Endüstri Meslek Lisesi	Taş Ocağı Sokak 7, Pendik	2927544	4089939	10	9
+Ümraniye Teknik Ve Endüstri Meslek Lisesi	Alemdağ Caddesi 167, Ümraniye	2910428	4102477	10	9
+Samandıra Mesleki ve Teknik Anadolu Lisesi	Müslüm Caddesi 2, Sancaktepe	2923262	4098855	10	9
+Ereğli Teknik Ve Endüstri Meslek Lisesi	Atatürk Bulvarı 48, Ereğli	3141315	4128539	10	9
+Sinop Üniversitesi Gerze Meslek Yüksekokulu	Sinop Üniversitesi Gerze Meslek Yüksekokulu	3518382	4180783	11	9
+Bayburt Mesleki ve Teknik Anadolu Lisesi	Recep Tayyip Erdoğan Bul No:55/E, Bayburt	4025678	4023390	10	9
+Muğla Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu	Ulusal Egemenlik Cd. No:23, Marmaris	2827014	3685619	11	9
+Yahya Günsür Mesleki ve Teknik Anadolu Lisesi	Deniz Mh., İsmet İnönü Bulv. No: 225, İsmet İnönü Blv, Yenişehir	3456965	3681124	10	9
+Konak Mithatpaşa Mesleki ve Teknik Anadolu Lisesi	Mithatpaşa Cd. No:469, Konak	2710728	3840707	10	9
+Suzan Divrik Kız Teknik ve Meslek Lisesi	1737. Sk. No:68/A, Karşıyaka	2711276	3845592	10	4
+Dokuz Eylül Üniversitesi Bergama Meslek Yüksekokulu	eski sümerbank dokuma fabrikası, Dokuz Eylül Üniversitesi Bergama	2719030	3910927	11	9
+İbn-i Sina Mesleki ve Teknik Anadolu Lisesi	Beşiktaş, Şht. Erkan Alyanak Cd. No:52, Bilecik	2996111	4013724	10	9
+M. Kemal Coşkunöz Mesleki ve Teknik Anadolu Lisesi	Ahmet Vefik Paşa Cd. No:17, Nilüfer	2898468	4021560	10	9
+Bursa Fatih Mesleki ve Teknik Anadolu Lisesi	1. Fındıklı Sk. No:1, Osmangazi	2905820	4021513	10	9
+Hüseyin Özdilek Mesleki ve Teknik Anadolu Lisesi	Beşevler Mahallesi Beşevler Cad, Cenk Sk. No:22, Nilüfer	2896828	4020845	10	9
+Ozel Asama Mesleki ve Teknik Anadolu Lisesi	Yavuz Sultan Selim Cd. No :21, Ümraniye	2917991	4098854	10	9
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Cezeri Tuzla Mesleki ve Teknik Anadolu Lisesi	Şinasi Dural Cd. No:51, Tuzla	2930599	4083422	10	9
+Halide Edip Mesleki ve Teknik Anadolu Lisesi	Küçüksu Cd. No:67, Ümraniye	2910605	4103004	10	9
+Gebze Fatih Mesleki ve Teknik Anadolu Lisesi	Burak Reis Cd. No:4, Darıca	2936569	4080351	10	9
+Besikduzu Farabi Mesleki ve Teknik Anadolu Lisesi	Şehit Uzman Çavuş Harun Cihan Caddesi 2, Beşikdüzü	3923441	4105132	10	9
+Tekirdağ Namık Kemal Üniversitesi Malkara Meslek Yüksekokulu	Malkara	2689339	4088396	11	4
+İzmir Konak Çınarlı Mesleki ve Teknik Anadolu Lisesi	No:88, 1561. Sk, Konak	2717512	3844056	10	4
+Şehir Erol Olçok Mesleki ve Teknik Anadolu Lisesi	Mahmutbey Cd. No:200, Bahçelievler	2884161	4101219	10	9
+Kemerburgaz Halis Kutmangil Mesleki ve Teknik Anadolu Lisesi	Yasemin Sk. No:3, Eyüpsultan	2891755	4115757	10	9
+Selçuklu Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Akkonak Sk. No:1, Selçuklu	3249092	3795403	10	9
+Emir Murat Ozdilek Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv. No:6, Afyonkarahisar	3055339	3875809	10	9
+Necmiye Mehmet Yazıcı Mesleki ve Teknik Anadolu Lisesi	Mahallesi, 5719. Sk. 18-1, Aksaray	3399084	3835973	10	9
+Ataşehir Dilek Sabancı Mesleki ve Teknik Anadolu Lisesi	Dilek Sabancı Cd. No:9, Ataşehir	2911593	4098526	10	9
+Barbaros Hayrettin Paşa Mesleki ve Teknik Anadolu Lisesi	Kelle İbrahim Cd. No:47, Beykoz	2909915	4112524	10	9
+Düzköy Nazım Kayhan Meslekî ve Teknik Anadolu Lisesi	İstiklal Cd. No:4, Düzköy	3942752	4087451	10	9
+Giresun Üniversitesi Tirebolu Mehmet Bayrak Meslek Yüksekokulu	Mehmet Bayrak Meslek Yüksekokulu, Giresun Üniversitesi, Mevki, Tirebolu	3884411	4100675	11	9
+Rosvita Timur İmrağ Anadolu-Teknik Ve Endüstri Meslek Lisesi	Nazenin Sokak 8/1, Büyükçekmece	2854077	4101464	10	9
+Kocaeli Üniversitesi Hereke Asım Kocabıyık Meslek Yüksek Okulu	Hereke Asım Kocabıyık MYO, Cumhuriyet cad No:47, Körfez	2961993	4078443	10	9
+Golcuk Teknik Ve Endustri Meslek Lisesidenizcilik Anadolu Meslek Lisesi	Adnan Menderes Bulvarı 53, Gölcük	2983606	4071645	10	9
+Sehit Idari Atase Caglar Yucel Mesleki ve Teknik Anadolu Lisesi	Gaziler Cd No:187, Konak	2715454	3842272	10	9
+Mesleki Egitim Merkezi	Üniversite Cd. No:1, Bodrum	2735724	3705373	10	9
+Mesleki Egitim Merkezi	Izmir Mesleki Eğitim Merkezi - Bornova, Kemalpaşa Caddesi 147	2720868	3842626	10	9
+Mesleki Egitim Merkezi	No:, Mehmet Şahin Cd. No:28, Tokat	3654482	4033430	10	9
+Mesleki Eğitim Merkezi	Sanayi 10. Sk. No:1, Ünye	3726394	4111842	10	9
+Mesleki Egitim Merkezi	774. Sk. No:40, Altınordu	3792542	4096938	10	4
+Torbalı Meslek Yüksekokulu	5562. Sokak 9, Torbalı	2736549	3818306	11	9
+Çan Meslek Yüksekokulu	Çan	2705379	4001091		4
+Milas Meslek Yüksekokulu	Muğla Sıtkı Koçman Üniversitesi Milas Yerleşkesi	2777927	3728377	11	9
+Yenipazar Meslek Yüksekokulu	Yenipazar	2820477	3782545	11	4
+Orhaneli Meslek Yuksekokulu	Prf. Dr. Mustafa Yurtkuran Cd. No:24, Orhaneli	2899330	3990366	10	9
+Acıpayam Meslek Yüksekokulu	İnönü Bulvarı 24, Acıpayam	2935894	3741715	11	9
+Emet Meslek Yüksekokulu	Dumlupınar Üniversitesi, Emet	2926804	3933716		9
+Afyon Meslek Yüksekokulu	Ahmet Nejdet Sezer Yerleşkesi, Afyonkarahisar	3054158	3881305		9
+Senirkent Meslek Yüksekokulu	Ertuğrul Dokuzoğlu Blv, Senirkent	3056086	3810678	11	9
+Uluslararası Meslek Enstitüsü	MEŞRUTİYET KARANFİL SOK. NOK:4, Çankaya	3285487	3991988	10	9
+Sapanca Meslek Yüksekokulu	İstanbuldere Cd. No:85, Sapanca	3024941	4067857	10	9
+Akçadağ Meslek Yüksekokulu	Milli Egemenlik Caddesi 40, Akçadağ	3797980	3835869	11	9
+Beşikdüzü Meslek Yüksekokulu	Vardallı Mahallesi Aydın Dumanoğlu Bulvarı, Beşikdüzü	3924361	4104818		9
+Fatsa Meslek Yüksekokulu	Ordu Üniversitesi, Fatsa	3748587	4104468	11	9
+Lapseki Meslek Yuksek Okulu	Lapseki	2664126	4031498	11	4
+Mut Endüstri Meslek Lisesi	İkizler Cd. No:1, Mut	3343559	3665019	10	9
+Bodrum Denizcilik Meslek Yüksekokulu	Bodrum	2735477	3703191		4
+Söke Meslek Yüksek Okulu	Hilmi Meydan Caddesi 1, Söke	2739569	3776091	11	9
+Kız Teknik Ve Meslek Lisesi	Alan Sokak 24, Lüleburgaz	2734894	4140057	10	9
+Dikili Mesleki Eğitim Merkezi	27. Sk. No:22, Dikili	2688919	3906777	10	4
+Tepecik Motor Meslek Lisesi	Gaziler Caddesi 187, Konak	2715470	3842299	10	9
+Bahcelievler Ticaret Meslek Lisesi	Necati Üçler Cd. No:22 D:24, Bahçelievler	2885413	4101323	10	9
+Anadolu Ticaret Meslek Lisesi	Gazneliler Caddesi 85, Dulkadiroğlu	3693208	3759280	10	9
+Alibeyköy endüstri meslek lisesi	Vardar Bulvarı 42, Eyüpsultan	2894166	4107463	10	9
+Anadolu Endüstri Meslek Lisesi	Atatürk Cd. No:42, Burdur	3027701	3771803	10	9
+Fatih Endustri Meslek Lisesi	Fatih Işıklar, Selçuklu	3248650	3789811	10	9
+Aksaray Polis Meslek Yüksekokulu	Aratuğ Bahçeli Ahmet davutoğlu caddesi No:142, Aksaray	3395157	3834455	10	9
+Aksaray Endustri Meslek Lisesi	Bediüzzaman Cd. No:42, Aksaray	3403151	3836645	10	9
+3Bilgi Mesleki Eğitim Kursu	Gazi Mustafa Kemal Blv. NO:16 KAT: 6, Çankaya	3285041	3992284	10	9
+Bogazliyan Meslek Yuksek Okulu	Çandır Boğazlıyan Yolu No:86, Boğazlıyan Belediyesi	3526126	3920264	10	9
+Unvan Meslek Eğitim Kursları	Atatürk Blv No:61/13 Kat:7, Çankaya	3285521	3992533	10	9
+Kartal Ticaret Meslek Lisesi	Doğu Cd. No:31, Kartal	2917667	4090512	10	9
+Pendik Mesleki Eğitim Merkezi	Nazim Hikmet Cd No:20, Pendik	2923211	4088973	10	9
+Karamürsel Meslek Yüksek Okulu	Kocaeli Üniversitesi, Hereke Atatürk Caddesi 31, Körfez	2955771	4068073		9
+Merzifon Meslek Yüksek Okulu	Kolordu Sk. No:25, Merzifon	3546158	4088104	11	9
+Elazığ Mesleki Eğitim Merkezi	Sanayi Sitesi. 28. sokak karşısı, Elazığ	3924775	3866743	10	9
+Ortahisar Mesleki EÄŸitim Merkezi	Anadolu Blv. No: 101-D, Ortahisar	3975021	4098280	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Minareli çavuş mah Organize Sanayi Bölgesi, Sarı Cd. No:27, Nilüfer	2894818	4024276	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Üniversite Cd. No: 30, Pamukkale	2909895	3774430	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Çankırı Cd. No:39, Altındağ	3285463	3994550	10	9
+Ataturk Mesleki ve Teknik Anadolu Lisesi	Barış Cd. No: 78/2, İzmit	2986732	4076600	10	9
+Atatürk Mesleki ve Teknik Anadolu Lisesi	Yuva Sk. No: 6, Ortahisar	3970525	4100621	10	9
+Uzunköprü Teknik Ve Endüstri Meslek Lisesi	Ömer Seyfettin Cd. No:44, Uzunköprü	2669147	4127306	10	9
+Edirne Mesleki ve Teknik Anadolu Lisesi	Horozlu Bayır Sk. No:31, Edirne	2654951	4167941	10	9
+Kumluca Otelcilik Ve Turizm Meslek Lisesi	Palmiye Sokak 133A, Kumluca	3027504	3631825	10	9
+Antalya Mesleki ve Teknik Anadolu Lisesi	36, Konyaaltı Cd, Muratpaşa	3069215	3688559	10	9
+Baraj Teknik Ve Endüstri Meslek Lisesi	Baraj Mah, Kepez	3074854	3693396	10	9
+Gazi Mesleki ve Teknik Anadolu Lisesi	Müze Sk. No:2, Odunpazarı	3051384	3976552	10	9
+Gazi Mesleki ve Teknik Anadolu Lisesi	Milas Sk. no:88, Yenimahalle	3281834	3993830	10	9
+Mersin Mesleki Egitim Merkezi Mudurlugu	5788. Sk. No:2, Akdeniz	3463243	3681593	10	4
+Kuyuluk Özel Eğitim Meslek Okulu	Şahmurlu Caddesi 22, Mezitli	3450911	3675767	10	9
+Ada Mesleki ve Teknik Anadolu Lisesi	İsmet İnönü Blv No:69, Kuşadası	2726115	3785820	10	9
+Buyuksehir Belediyesi Meslek Edindirme Kurslari	Şehitler Cd. No: 138-140/1, Konak	2716406	3843564	10	9
+İçdaş Biga Endüstri Meslek Lisesi	Biga	2722947	4024007	10	4
+Mopak Teknik ve Endustri Meslek Lisesi	Kemalpaşa	2735552	3846084	10	4
+Söke Mesleki ve Teknik Anadolu Lisesi	Aydın Cd. No:151, Söke	2741484	3776300	10	9
+Nazilli Özel Eğitim Meslek Okulu	793. Sk. No:2 D:20, Nazilli	2834622	3791894	10	4
+Selendi Mesleki ve Teknik Anadolu Lisesi	Yaşar Öz Caddesi 131, Selendi	2885487	3873998	10	9
+Mudanya Mesleki ve Teknik Anadolu Lisesi	Mudanya	2885952	4038033	10	4
+İbrahim Bodur Mesleki Eğitim Merkezi	Tarihçi Cemal Kutay Cd. No:1, Karesi	2792850	3968061	10	9
+Uludag Universitesi Mustafakemalpasa Meslek Yuksekokulu	Cumhuriyet Caddesi No : 4 / 1, Mustafakemalpaşa	2839714	4004185	10	9
+Necatibey Kız Teknik Ve Meslek Lisesi	Rakım Sokak 8, Osmangazi	2906648	4018001	10	9
+Ergin Ağaç Ticaret Meslek Lisesi	İnönü Cad. No:11, Osmangazi	2907456	4019588	10	9
+Tekirdağ Mesleki ve Teknik Anadolu Lisesi	Hükümet Cd. No:239, Süleymanpaşa	2749973	4097547	10	9
+Karacabey Teknik ve Endüstri Meslek Lisesi	Bandırma Cd, Karacabey	2835731	4021441	10	9
+Avcılar Mesleki ve Teknik Anadolu Lisesi	E5 Karayolu üzeri Avcılar Yanyol Girişi Metrobüs Avcılar Durağı	2872385	4098410	10	9
+Kartaltepe Mesleki ve Teknik Anadolu Lisesi	34144, Alpullu Sk. No:1, Bakırköy	2887537	4098467	10	9
+Selcuk Mesleki ve Teknik Anadolu Lisesi	Turgut Özal Millet Cd. No:87 D:B, Fatih	2893658	4101255	10	9
+Beyoğlu Mesleki ve Teknik Anadolu Lisesi	Refik Saydam Cd. No:34, Beyoğlu	2896901	4102709	10	9
+Haydarpaşa Mesleki ve Teknik Anadolu Lisesi	Tıbbiye Caddesi 29/1, Üsküdar	2902271	4100294	10	9
+Sultangazi Mesleki ve Teknik Anadolu Lisesi	2038. Sk. No:1, Sultangazi	2887966	4109227	10	4
+Küçükköy Kız Teknik ve Meslek Lisesi	1181. Sokak 7, Gaziosmanpaşa	2889817	4107697	10	9
+Kağıthane Mesleki ve Teknik Anadolu Lisesi	Lise Sk. No:8, Kağıthane	2896557	4108282	10	9
+Şişli Meslek Yüksekokulu Maslak Binası	55 sk No:8, Sarıyer	2901943	4111402	11	4
+Acıpayam Mesleki ve Teknik Anadolu Lisesi	Okul Cd. No:2, Acıpayam	2933659	3742975	10	9
+Sariyer Ataturk Mesleki Egitim Merkezi	Turgut Reis Sok No:3, Sarıyer	2903088	4111448	10	9
+Anadolu University Porsuk Meslek Yuksekokulu	Basın Şehitleri Cd. No:152, Odunpazarı	3049008	3977304	11	9
+Polatli Teknik Ve Endüstri Meslek Lisesi	Polatlı	3212546	3957364	10	4
+İhsaniye Otelcilik Ve Turizm Meslek Lisesi	ihsaniye	3042009	3902763	10	4
+Karaman Özel Eğitim Meslek Okulu	1008. Sk. No:4, Karaman	3322195	3716537	10	4
+Fatih Mesleki ve Teknik Anadolu Lisesi	173. Sk, Düzce	3117404	4083182	10	4
+Karsiyaka Mesleki ve Teknik Anadolu Lisesi	Süleyman Vahit Cd. 324/A, Yüreğir	3535424	3697486	10	9
+Hürriyet Mesleki ve Teknik Anadolu Lisesi	Yunus Emre Cd. 89 B, Melikgazi	3547246	3871547	10	9
+Balgat Teknik ve Endustri Meslek Lisesi	Cevizlidere Cd. No13, Çankaya	3282000	3989264	10	9
+Dikmen Teknik Ve Endüstri Meslek Lisesi	752. Cadde 106, Çankaya	3284010	3986742	10	9
+Ayrancı Mesleki ve Teknik Anadolu Lisesi	Uçarlı Sok.(Emniyet Genel Md. YanıYukarı Ayrancı), Çankaya	3284608	3990095	10	9
+Ayşe Baldöktü Mesleki Eğitim Merkezi	Osman Kavuncu Cad, Ankara Yol 8 Km, Kocasinan	3543031	3873814	10	9
+Ulus Mesleki ve Teknik Anadolu Lisesi	Atatürk Blv No:9, Altındağ	3285513	3993919	10	9
+Yeşilyayla Mesleki ve Teknik Anadolu Lisesi	Yeşilyayla Mah Kurtbasan Cad, 4. Engin Sk. No:5, Yıldırım	2909769	4017748	10	9
+Yalova Universitesi Yalova Meslek Yuksekokulu	Mehmet Durmam Cad. Safran Yolu, Yalova	2926471	4064437	11	9
+Atalar Mesleki ve Teknik Anadolu Lisesi	Üsküdar Caddesi 72, Kartal	2917545	4089415	10	9
+Ankara Aydınlıkevler Ticaret Meslek Lisesi	Aydınlıkeler Irfanbaştuğ Cad, Keçiören	3286979	3996294	10	9
+Hezarfen Mesleki ve Teknik Anadolu Lisesi	Ankara Cd. No:411, Pendik	2931972	4092804	10	9
+Bilecik Polis Meslek Eğitim Merkezi	Necati Önen Caddesi 50, Bilecik	2995968	4013667	22	9
+Kahramankazan Mesleki ve Teknik Anadolu Lisesi	Söğüt Cd. NO:18, Kahramankazan	3267999	4020868	10	9
+Karadeniz Mesleki ve Teknik Anadolu Lisesi	304. Sk. No:8, Karasu	3070032	4109387	10	4
+Fatih Teknik Ve Endüstri Meslek Lisesi	Fevzi Paşa Bul No: 75, Erzincan	3951047	3974460	10	9
+Sakarya Teknik ve Endüstri Meslek Lisesi	Sakarya Cd. No:90, Adapazarı	3040904	4076868	10	9
+Duzce Universitesi Colyaka Meslek Yuksekokulu	Gölyaka	3098536	4079497	10	4
+Yenimahalle Mesleki ve Teknik Anadolu Lisesi	Hendek	3073356	4078483	10	4
+Düzce Üniversitesi Akçakoca Meslek Yüksekokulu	Akçakoca	3115640	4107249	11	4
+Karabük Polis Meslek Eğitim Merkezi	Akören Köy Yolu, Karabük	3263038	4113492	10	9
+Kastamonu Üniversitesi Tosya Meslek Yüksekokulu	H. Şht. Tğm. Y. Eracar Cd. No:9 D:9, Tosya	3406218	4100743	11	9
+Kdz Ereğli Meslek Yüksek Okulu	Hacı Eyüp Sk. 1 A, Ereğli	3148172	4126456		9
+Uzunmehmet Gogus ve Meslek Hastalıkları Hastanesi	Sağlık Sokak 35, Zonguldak	3179294	4145216	5	9
+Sepetcioğlu Mesleki ve Teknik Anadolu Lisesi	Seheryeli Sk. No:1, Kastamonu	3378106	4138461	10	9
+Gaziosmanpasa Universitesi Erbaa Meslek Yuksekokulu	Alişan Diktaş Cd. No:24, Erbaa	3657444	4067515	11	9
+Çarşamba Mesleki ve Teknik Anadolu Lisesi	İsmail Gaspralı Sk. No:4, Çarşamba	3670398	4120169	10	9
+Ulubey Meslek Yüksek Okulu Kantini	Ulubey	3775879	4087267	2	4
+Piraziz Mesleki ve Teknik Anadolu Lisesi	Lise Caddesi 29/1, Piraziz	3812532	4095256	10	9
+Kayalar Mesleki Ve Teknik Anadolu Lisesi	Atatürk Caddesi 50, Maçka	3961552	4080836	10	9
+Şiran Mustafa Beyaz Meslek Yüksekokulu	Numanağa Cd, Şiran	3913238	4019483		9
+Omer Nakkas Saglik Meslek Lisesi	Ömer Nakkaş Cd. No:84, Vakfıkebir	3931586	4105905	10	9
+Akcaabat Mesleki ve Teknik Anadolu Lisesi	Düzköy Yolu Üzeri No:14, Akçaabat	3959293	4101254	10	9
+Trabzon Mesleki ve Teknik Anadolu Lisesi	Mesleki ve Teknik Anadolu Lisesi, Trabzonspor Blv, Ortahisar	3970483	4100261	10	9
+Abdullah Kanca Meslek Yüksek Okulu	Sürmene	4020386	4092093	11	4
+İyidere Mesleki ve Teknik Anadolu Lisesi	Ziya Kalkavan Cad No:119, İyidere	4037711	4102128	10	9
+Mus Mesleki ve Teknik Anadolu Lisesi	Üst Geçit Yanı, İstasyon Cd, Muş	4149146	3873635	10	9
+Onsekiz Mart Universitesi Gokceada Meslek Yuksekokulu	Gökçeada	2590730	4020260	11	4
+Hızır Reis Mesleki ve Teknik Anadolu Lisesi	2416. Sk. No:4, Kepez	3071153	3692479	10	4
+Fatma Aliye Mesleki ve Teknik Anadolu Lisesi	40040 Sokak Davultepe No.6, Mezitli	3448886	3672331	10	9
+Fatma Aliye Mesleki ve Teknik Anadolu Lisesi	Rıfat Karaca Caddesi 94, Soma	2760356	3919292	10	9
+Sabiha Çiftçi Mesleki ve Teknik Anadolu Lisesi	4935. Sk. No:7, Akdeniz	3461775	3680320	10	4
+Serik Gülsün Süleyman Süral Meslek Yüksekokulu	Akdeniz Üniversitesi Serik Yerleşkesi	3109316	3691945		9
+Göztepe Anadolu Meslek ve Meslek Lisesi İzmir	107. Sokak 2, Konak	2709277	3839767	10	9
+Dokuz Eylül Üniversitesi İzmir Meslek Yüksekokulu	Uğur Mumcu Cd. 135. Sokak, Buca	2716685	3838808	11	9
+Zübeyde Hanım Mesleki ve Teknik Anadolu Lisesi	Dikkaldırım Mah Zübeyde Hanım Caddesi No:35 Acemler, Osmangazi	2901685	4021087	10	9
+Ege Üniversitesi Havacılık Meslek Yüksek Okulu	1099. Sk. No:114, Gaziemir	2716698	3830144	11	4
+Karabağlar Cumhuriyet Mesleki ve Teknik Anadolu Lisesi	Karabağlar Şehit, Gazeteci Hasan Tahsin Cd. 77/1	2711278	3839934	10	9
+Konak Mersinli Mesleki ve Teknik Anadolu Lisesi	2816. Sokak 19, Konak	2717876	3843745	10	9
+Mazhar Zorlu Mesleki ve Teknik Anadolu Lisesi	1776. Sk. 2/2, Bornova	2722046	3844975	10	4
+Uludağ Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Uludağ Üniversitesi Teknik Bilimler MYO, Nilüfer	2887718	4022540	11	9
+Mimar Sinan Mesleki ve Teknik Anadolu Lisesi	2. Meral Sk. No:3, Yıldırım	2912634	4018174	10	9
+Mudanya Dörtçelik Mesleki ve Teknik Eğitim Merkezi	Dörtçelik Cd. No:49 No:49, Mudanya	2891896	4035571	10	9
+Feriha Uyar Mesleki ve Teknik Anadolu Lisesi	Nene Hatun Cd. No:34, Nilüfer	2896300	4022253	10	9
+Hamitler Toki Mesleki ve Teknik Anadolu Lisesi	Hamitler Sk, Osmangazi	2898386	4026760	10	9
+Hürriyet Anadolu Mesleki ve Teknik Anadolu Lisesi	Lise Cd. No:3, Osmangazi	2900524	4022924	10	9
+Osmangazi IMKB Mesleki ve Teknik Anadolu Lisesi	Akyıldız Caddesi 41, Osmangazi	2901458	4026152	10	9
+Havva Aslanoba Mesleki ve Teknik Anadolu Lisesi	714. Sokak 8, Nilüfer	2899636	4019267	10	9
+Kemal Atay Mesleki ve Teknik Anadolu Lisesi	Tevfik Fikret Cd. No:14, 34325, Avcılar	2870424	4103109	10	9
+Zehra Mustafa Dalgic Ticaret Meslek Lisesi	Şht. Özcan Demirci Cd. No:40, Küçükçekmece	2879020	4099180	10	9
+Toki Atakent Anadolu Sağlık Meslek Lisesi	Atakent 3 Etap, Küçükçekmece	2877721	4105695	10	9
+Özel Başer Mesleki ve Teknik Anadolu Lisesi	Demirkapı, İnönü Cd. No:22, Bağcılar	2883049	4104839	10	9
+Esenler Tuna Mesleki Ve Teknik Anadolu Lisesi	738. Sk. No:4, Esenler	2886598	4104625	10	4
+Deri Sanayicileri Mesleki Ve Teknik Anadolu Lisesi	Mehmet Akif Ersoy Caddesi 50, Ergene	2777555	4118975	10	9
+Kırklareli Üniversitesi Teknik Bilimler Meslek Yüksekokulu	Kırklareli Teknik Bilimler MYO İç Yolu	2719269	4172040	11	9
+Abdullah Bilgingulluoglu Ozel Egitim Meslek Okulu	Gazi Yiğit Cd. No:56, Silivri	2816730	4116054	10	9
+Tuncay Azaphan Mesleki ve Teknik Anadolu Lisesi	A. Kutsi Tecer Caddesi, Sırpsındığı Sok. No:38, Güngören	2888606	4100823	10	9
+Zeytinburnu 100. Yıl Ticaret Meslek Lisesi	Balıklı Kazlıçeşme Yolu Sokak 61, Zeytinburnu	2891567	4099970	10	9
+Sultan Selim Mesleki ve Teknik Anadolu Lisesi	Sultan Selim Cd. No:20, Fatih	2895065	4102719	10	9
+Üsküdar Zeynep Kamil Sağlık Meslek Lisesi	Nuh Kuyusu Caddesi No:41, Üsküdar	2902706	4101462	10	9
+Sabit Buyukbayrak Mesleki Ve Teknik Anadolu Lisesi	Atlas Sk. No:10, Bayrampaşa	2889006	4106311	10	9
+Vali Hayri Kozakcioglu Ticaret Meslek Lisesi	Arife Sokağı No:2, Kağıthane	2897732	4109183	10	9
+Ahi Evran Mesleki ve Teknik Anadolu Lisesi	Fulya mah. Mehmetçik cad, Hüseyin Cahit Yalçın Sk. No:24, Şişli	2899635	4106201	10	9
+Ahi Evran Mesleki ve Teknik Anadolu Lisesi	Kıbrıs Şehitleri Cd. No:59, Odunpazarı	3051523	3976828	10	9
+Ahi Evran Mesleki ve Teknik Anadolu Lisesi	İvedik Caddesi, Arif Hikmet Sokak No5, Arif Hikmet Sk. No:5, Yenimahalle	3280812	3996178	10	9
+Mehmet Ali Büyükhanlı Ticaret Meslek Lisesi	İETT Blokları Yolu Sokak 36, Beşiktaş	2903244	4107624	10	9
+Ahi Evran Mesleki Teknik Anadolu Lisesi	Eski Zafer Lisesi, Afyonkarahisar	3058166	3877303	11	9
+Bahattin Çini Özel Eğitim Meslek Okulu	Mücellit Mehmet Hilmi Efendi Cd No: 4, Kütahya	2996035	3943571	10	9
+Türk Telekom Mesleki ve Teknik Anadolu Lisesi	Fırat, Şanlıurfa Blv. No:3, Yenişehir	4020380	3793577	10	9
+Selcuk Universitesi Sosyal Bilimler Meslek Yuksekokulu	Selçuk University, Sosyal Bilimler Meslek Yüksekokulu, Selçuklu	3250806	3802279	10	9
+Selcuklu Oztekinler Mesleki Ve Teknik Anadolu Lisesi	Şener Sk. No:2, Selçuklu	3251526	3798261	10	9
+Aksaray Uluırmak Mesleki ve Teknik Anadolu Lisesi	Şehit Polis Önder Güzel Caddesi 16/1, Aksaray	3402486	3835587	10	9
+Ihsan Sabancı Kız Teknik ve Meslek Lisesi	Turhan Cemal Beriker Blv. No:167, Seyhan	3531028	3699252	10	9
+Nene Hatun Mesleki ve Teknik Anadolu Lisesi	Yeni Kayseri Caddesi 24/2, Nevşehir	3471803	3862562	10	9
+Nene Hatun Mesleki ve Teknik Anadolu Lisesi	Abdülhakhamit Cd. No:167, Mamak	3290985	3993963	10	9
+Zeynep Salih Alp Anadolu ve Meslek Lisesi	İvedik Caddesi 19, Yenimahalle	3281532	3995926	10	9
+Kırıkkale Meslekî ve Teknik Anadolu Lisesi - KMTAL	Hürriyet Caddesi 13, Kırıkkale	3350447	3984065	10	9
+Latif Dörtçelik Mesleki ve Teknik Anadolu Lisesi	Gürsu	2917968	4019908	11	4
+TC Yigitler Mesleki ve Teknik Anadolu Lisesi	B342 Sk, Yıldırım	2915617	4018490	10	4
+Pendik Borsa Mesleki ve Teknik Anadolu Lisesi	Okul Sk. No:2, Pendik	2927878	4089898	10	9
+Pendik ITO Mesleki ve Teknik Anadolu Lisesi	Sahil Blv No:183, Pendik	2928569	4085593	10	9
+Süleyman Demirel Anadolu Mesleki ve Teknik Lisesi	Fedakar Sokağı No:1, Tuzla	2930069	4085468	10	9
+Special Eryetişir Reis Denizcilik Meslek Lisesi	E-5 Yanyolu No:10, Pendik	2924099	4088620	10	9
+Melek Aknil Mesleki ve Teknik Anadolu Lisesi	Millet Cd. No:2, Pendik	2929967	4092515	10	9
+30 Agustos Kız Teknik ve Meslek Lisesi	3001. Cadde, Ümraniye	2909930	4100959	10	9
+Kamer Öncel Anadolu Sağlık Meslek Lisesi	Kamer Öncel Anadolu Sağlık Meslek Lisesi, Kaman Sokak 10, Kartepe	3002130	4071110	10	9
+Izzet Baysal Otelcilik ve Turizm Meslek Lisesi	Cumhuriyet Caddesi 105, Bolu	3159632	4072686	10	9
+Nesrin Uçmaklıoğlu Mesleki ve Teknik Anadolu Lisesi	Yeşil Bahçe No:12699, Çekmeköy	2918311	4102883	10	9
+Nuh Çimento Mesleki ve Teknik Anadolu Lisesi	İsmail Ayyıldız Hoca Sk. No2/1, İzmit	2989041	4076402	10	9
+Özel Düzce Anadolu Sağlık Meslek Lisesi	Düzce Caddesi 69, Çilimli	3116274	4084442	10	9
+Özel Düziçi Anadolu Sağlık Meslek Lisesi	Düziçi Çevreyolu	3643605	3723643	10	9
+Atakum Zafer Özel Eğitim Meslek Okulu	İnönü Blv. No:30, Atakum	3614861	4143570	10	9
+Mukrime Hatun Mesleki ve Teknik Anadolu Lisesi	No:4, Onikişubat Merkez/, 48014. Sk	3688420	3759224	10	9
+Sevim Şirikçi Mesleki ve Teknik Anadolu Lisesi	Türkocağı Cad No:2, Dulkadiroğlu	3693021	3758878	10	9
+Servi Erdemoğlu Mesleki ve Teknik Anadolu Lisesi	29063. Sk. No:5, Şehitkamil	3733569	3709485	10	4
+Mehmet Rüştü Uzel Endüstri Meslek Lisesi	İnönü Caddesi 166, Şahinbey	3737926	3705650	10	9
+125. Yil Teknik ve Endustri Meslek Lisesi	Nihatbey Cad./95 Sok. No:33, Giresun	3841968	4090721	10	9
+Mehmet Akif Ersoy Teknik ve Endüstri Meslek Lisesi	Celal Nuri İleri Cd. No:1, Gelibolu	2667512	4041768	10	9
+Edirne Süheyl Ünver Mesleki ve Teknik Anadolu Lisesi	Şükrü Paşa Caddesi 26, Edirne	2656900	4166942	10	9
+Kalkan Mustafa Kocakaya Kiz Teknik Meslek Lisesi	Kaş	2941389	3626559		4
+Karşıyaka Zeki Şairoğlu Mesleki ve Teknik Anadolu Lisesi	6529. Sk. no:11, Karşıyaka	2707900	3847966	10	4
+Bayraklı Nuri Atik Mesleki ve Teknik Anadolu Lisesi	7168. Sk. No:22, Bayraklı	2713705	3847861	10	4
+Namık Kemal Üniversitesi Şarköy Meslek Yüksek Okulu	Şarköy	2710247	4061164	11	4
+Bornova Mimar Sinan Mesleki ve Teknik Anadolu Lisesi	Bornova Mimar Sinan Anadolu Teknik ve Endüstri Meslek Lisesi	2720711	3842573	10	9
+Milas Gürel Lök Anadolu Sağlık Meslek Lisesi	Cennet Caddesi 4, Milas	2777975	3729155		9
+Kadıköy Abdülhamid Han Mesleki ve Teknik Anadolu Lisesi	Efeler	2781183	3782284	10	4
+Adnan Menderes Universitesi Kosk Meslek Yuksek Okulu	Köşk	2805277	3786219	11	4
+Akhisar Aliya Izzetbegovic Mesleki ve Teknik Anadolu Lisesi	167. Sk, Akhisar	2780400	3891516	10	4
+Akhisar Kayhan Ergun Teknik ve Endustri Meslek Lisesi	İnönü, 150 4, Akhisar	2784009	3891716	10	9
+Zeynep Gülin Öngör Kız Teknik Ve Meslek Lisesi	Akhisar	2780404	3890258	10	4
+Simav Ibn-i Sina Mesleki ve Teknik Anadolu Lisesi	Hisarardı Mahallesi Hisarardı 1 Sokak No : 2 İç Kapı : 2, Simav	2896827	3908695	10	9
+Şehit Erol Olçok Mesleki Ve Teknik Anadolu Lisesi	Yeniceabat Cd. NO:116, Osmangazi	2904643	4025491	10	9
+Gürpınar Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi	Sayaca Cd. No:18, Beylikdüzü	2863272	4100761	10	9
+Bakırköy 70. Yıl Anadolu Sağlık Meslek Lisesi	Bakırköy	2887833	4099483	10	4
+Sultangazi Nene Hatun Mesleki ve Teknik Anadolu Lisesi	49/1, F Cd, Sultangazi	2887545	4109707	10	4
+Mehmet Rıfat Evyap Mesleki ve Teknik Anadolu Lisesi	4, 180. Sk, Sarıyer	2899342	4111769	10	4
+Gülay Kaynak Sarıkaya Teknik Ve Endüstri Meslek Lisesi	Hüseyin Yılmaz Caddesi 33, Pamukkale	2910058	3774535	10	9
+Emin Gülmez Meslek Yüksek Okulu Konferans Salonu	Oğuzhan Kampüsü, Bucak	3060416	3746221	11	9
+Vehbi Koç Vakfı Mesleki ve Teknik Anadolu Lisesi	Meserburnu Cd. No:45, Sarıyer	2905572	4116582	10	9
+Kayhan 75. Yil Mesleki ve Teknik Anadolu Lisesi	Fevzi Çakmak Caddesi, 2020 Sokak No:4, Pamukkale	2911824	3774792	10	9
+Eskisehir Ali Guven Otelcilik Ve Turizm Meslek Lisesi	Şehit Rüstem Demirbaş Sokak 2, Tepebaşı	3047971	3978820	10	9
+Mustafa Kemal Ataturk Mesleki ve Teknik Anadolu Lisesi	Mustafa Kemal Atatürk Cd No:55, Odunpazarı	3051582	3976982	10	9
+Konya Eregli Pmyo Polis Meslek Yuksek Okulu	"Yurt Sok, No: 15", Ereğli	3404219	3747153	10	9
+Şehit Fazıl Doğruöz Mesleki ve Teknik Anadolu Lisesi	Sanayi Bulvarı No:41, Niğde	3470679	3797041	10	9
+Ankara Elvanköy İMKB Mesleki ve Teknik Anadolu Lisesi	Prof. Dr. Necmettin Erbakan Cad. No:56, Etimesgut	3260623	3994412	10	9
+Dikmen Nevzat Ayaz Mesleki ve Teknik Anadolu Lisesi	Dikmen Cd No:112, Çankaya	3284142	3989585	10	9
+Türk Tekstil Vakfı Mesleki ve Teknik Anadolu Lisesi	Türk Tekstil Vakfı Caddesi 14, Sarıçam	3556868	3698343	10	9
+Suzan Mehmet Gönç Mesleki ve Teknik Anadolu Lisesi	Okullar Cd. NO:40, Mamak	3289934	3992947	10	9
+Şehit Öğretmen Kubilay Mesleki ve Teknik Anadolu Lisesi	Kervan Cd. No:4, Yıldırım	2912620	4019081	10	9
+Öğretmen Füsun Erdemir Mesleki ve Teknik Anadolu Lisesi	Sokullu Cd. No:154, Darıca	2938622	4077734	10	9
+Kartal Borsa Istanbul Mesleki ve Teknik Anadolu Lisesi	Esentepe Ankara Cd, Pamuk Sk. No:7, Kartal	2918226	4090495	10	9
+Darica Aslan Cimento Teknik ve Endustri Meslek Lisesi	Dr. Zeki Acar Cd. No:74, Darıca	2940869	4077259	10	9
+Fatma Yaşar Önen Mesleki ve Teknik Anadolu Lisesi	Münzeviler Cd. No:83, Çankaya	3288053	3992385	10	9
+Uludağ Üniversitesi Yenişehir İbrahim Orhan Meslek Yüksekokulu	İznik - Yenişehir Yolu No:57	2965680	4028378	10	9
+Atasehir Nuri Cingillioglu Mesleki Ve Teknik Anadolu Lisesi	Karslı Ahmet Cd. 70/A, Ataşehir	2911496	4097643	10	9
+Handan Hayrettin Yelkikanat Mesleki ve Teknik Anadolu Lisesi	Dörtler Sok. No:36 D:1, Maltepe	2913326	4094103	10	9
+Hacı Rahime Ulusoy Mesleki ve Teknik Anadolu Lisesi	Yeşiltepe Cd. No:22, Üsküdar	2907955	4105497	10	9
+Yakacik Ozel Egitim Mesleki Egitim Merkezi Okulu	34870, Yakakent Cd. No:1, Kartal	2922459	4091915	10	9
+Istanbul- Atasehir Ulubatli Hasan Mesleki Egitim Merkezi	Hüseyin Ağırman Sk. No:2/b, Ataşehir	2915674	4099037	10	9
+Taşdelen Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi	Sırrı Çelik Blv. No:1, Çekmeköy	2923287	4103060	10	9
+Akyazı Nilüfer Hatun Mesleki ve Teknik Anadolu Lisesi	MESLEKİ TEKNİK LİSE, BATAKKÖY CAD BLOK NO 196/1, Akyazı	3059589	4068106	10	9
+Özel Gönül Yılmaz Anadolu Sağlık Meslek Lisesi	30, Aksaray Cd, Keçiören	3285896	3999411	10	9
+OmÜ YeŞİLyurt DemİR ÇElİK Meslek YÜKsek Okulu	Tekkeköy	3643441	4123975		4
+Giresun Üniversitesi Sosyal Bilimler Meslek Yuksek Okulu	Gazi Paşa Sk, Giresun	3838924	4091491	11	9
+Bayramic Anadolu Teknik Lisesi Mesleki ve Teknik Egitim Lisesi	Subaşı Sk. No:41, Bayramiç	2662028	3980839	10	9
+Edirne Merkez Dr.Sadık Ahmet Mesleki Ve Teknik Anadolu Lisesi	Eski Tokı Konutları, Edirne	2657649	4169196	10	9
+Muğla Sıtkı Koçman Üniversitesi Ortaca Meslek Yüksek Okulu	Ortaca	2874360	3684793	11	4
+Özel İaosb Nedim Uysal Teknik Ve Meslek Anadolu Lisesi	10038. Sokak 12, Çiğli	2703717	3850680	11	9
+Manisa Organize Sanayi Bolgesi Mesleki ve Teknik Anadolu Lisesi	Organize Sanayi Bölgesi İsmail Tiryaki Cad.No:12 Manisa, Yunusemre	2733048	3862640	10	9
+Atça Şehit Ufuk Demirkıran Mesleki ve Teknik Anadolu Lisesi	Atça Mahallesi Batı Çevre Yolu Küme evleri No:18, Sultanhisar	2820844	3789259	10	9
+Otomotiv Endüstrisi İhracatçıları Birliği Mesleki ve Teknik Anadolu Lisesi	Gelibolu Cd. No:78, Nilüfer	2883028	4022262	10	9
+Nilufer Nur Hayati Kurtcan Mesleki ve Teknik Anadolu Lisesi	İpekçiler Sk. No:2, Nilüfer	2898022	4021902	10	9
+Bağcılar Mesleki ve Teknik Anadolu Lisesi Uçak Bakım Bölümü	201. Sk. No:11, Bağcılar	2883940	4102495	10	4
+Çerkezköy Türk Tekstil Vakfı Mesleki Ve Teknik Anadolu Lisesi	Mimar Sinan Caddesi 3, Çerkezköy	2800490	4129538	10	9
+Istanbul - Sisli Hamidiye Etfal Mesleki ve Teknik Anadolu Lisesi	Halaskargazi Caddesi/Etfal Hastanesi Sk D:12, Şişli	2898849	4105777	10	9
+Merkez Sultan Halil Yiğit Mesleki ve Teknik Anadolu Lisesi	6. Belgin Sokak No:5, Uşak	2941811	3865242	10	9
+Fizyoterapist Ali Işık Özel Sağlık Meslek Hizmet Birimi	Otlukbeli Sk. No: 49/a, Selçuklu	3248011	3788828		9
+Kız Teknik Ogretim Olgunlasma Enstitusu Anadolu Kız Meslek	Kıbrıs Şehitleri Caddesi 55, Odunpazarı	3051626	3976838	10	9
+Yenimahalle Sehit Mehmet Sengul Mesleki ve Teknik Anadolu Lisesi	İvedik Cd. No:21, Yenimahalle	3281266	3996140	10	9
+Yıldırım Beyazıt Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi	32. Cd. No:2, Yıldırım	2916789	4019222	10	4
+Şehit Öğretmen Hüseyin Ağırman Mesleki ve Teknik Anadolu Lisesi	Eski Üsküdar Cad, Kartal	2917633	4089324	10	9
+Kartal Fatma Aliye Mesleki Ve Anadolu Teknik Meslek Lisesi	Akmecit Sokak 2, Kartal	2919614	4089079	10	9
+Kartal Sehit Salih Aliskan Mesleki ve Teknik Anadolu Lisesi	Akşemseddin Cad, Akzambak Sk. No:9, Kartal	2921249	4093548	10	9
+ŞEhİT YÜZbaŞI Yusuf Kenan Meslekİ Ve TeknİK Anadolu LİSesİ	Namık Kemal Cd. No: 48, Sancaktepe	2920093	4100480	10	9
+Mehmet Hanifi ve Ökkes Cumbus Mesleki ve Teknik Anadolu Lisesi	Fatih Cd. No:42, Kilis	3713433	3671420	10	9
+Trabzon Sehit Meric Alemdar Polis Meslek Egitim Merkezi	Esiroğlu Mahallesi Öğütlü Küme Evleri No:70 Maçka TRABZON	3968108	4086712		9
+Turk Egitim Vakfi Hayri Tokaman Mesleki ve Teknik Anadolu Lisesi	Seyran Sk. No:6 D:1, Osmangazi	2901100	4020850	10	9
+Borusan Asım Kocabıyık Mesleki ve Teknik Anadolu Lisesi Etkinlik Sayfası	10 1999. Sok Barbaros Hayrettin Paşa Mah, Esenyurt	2863614	4101820	10	9
+Necmettin Erbakan Universitesi Konya Eregli Kemal Akman Meslek Yuksekokulu	Toros, Üniversite Cd. No:6, Ereğli	3405775	3746710	11	9
+Sehit Jandarma Komando Er Bahri Avci Mesleki Egitim Merkezi	Yıldırım	2916296	4019054	10	4
+İstanbul Beykoz Şehit Ömer Halisdemir Mesleki ve Teknik Anadolu Lisesi	Şahinkaya Cd, Beykoz	2909513	4113932	10	9
+Safranbolu Cemil Meriç Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli	Bağlarbaşı Mahallesi Hacıbey Sokak - Safranbolu	3266987	4126350	10	9
+Rize Recep Tayyip Erdogan Universitesi Teknik Bilimler Meslek Yuksekokulu	Rize	4051119	4101644	10	4
+Sehit Kara Pilot Üstegmen Tahsin Barutcu Mesleki ve Teknik Anadolu Lisesi	4459. Cadde No:9, Etimesgut	3255518	3984256	10	9
+Mesleki Egitim Merkezi	Küçük Sanayi Sitesi Sosyal Tesis Binası D:11, Çaycuma Merkez	3208817	4141559	10	9
+Anamur Meslek Yüksekokulu	Mersin Üniversitesi Anamur Meslek Yüksekokulu	3278857	3604520	11	9
+Aydın Meslek Yüksekokulu	Aydın Adnan Menderes Üniversitesi Merkez Kampüs, Efeler	2784997	3785623	10	9
+Ticaret Meslek Lisesi	Şht. Mehmet Yörük Sk. No:20, Süleymanpaşa	2756153	4098606	10	9
+Mesleğim Sağlık Lisesi	Ekin Cd. No:13, Esenyurt	2868671	4100813	10	9
+Mesleki Eğitim Mer.	Sanayi 6. Sk, Lüleburgaz	2734295	4140652	10	9
+Endüstri Meslek Lisesi	İstasyon Caddesi 124, Sandıklı	3026623	3846144	10	9
+Bolvadin Meslek Yuksekokulu	Bolvadin	3105000	3866958	11	4
+Karaisalı Meslek Ve Teknik	Turgut Özel Bulvarı Tatlıcı Köse Yanı, Karaisalı	3506670	3725116	10	9
+Çiçekdağı Meslek Yüksekokulu	Turan Sokak 20, Çiçekdağı	3441186	3960994	11	9
+Mucur Meslek Yüksekokulu	Sanayi Caddesi Mucur / KIRŞEHİR (PK: 40500)	3438744	3906190	11	9
+Arifiye Meslek Yüksekokulu	Fatih Cd, Arifiye	3036350	4071085	10	9
+Vezirköprü Meslek Yüksekokulu	Üniversite Caddesi 5, Vezirköprü	3545630	4113539		9
+Bafra Meslek Yüksekokulu	Bafra	3590090	4156541	11	4
+Nurdağı Meslek Yüksekokulu	Atatürk Mah. Eski Belediye Binası Nurdağı / Gaziantep	3673476	3718194		9
+Boyabat Meslek Yüksekokulu	Fakülte Cd. Esentepe Mah, Boyabat	3479612	4146099		9
+Torul Meslek Yüksekokulu	Torul	3928939	4056186		4
+Hopa Meslek Yüksekokulu	Hopa	4141691	4139025		4
+Keşan Sağlık Meslek Lisesi	Pırnallık Mevkii, Rasím Ergene Cd No:193, Keşan	2665052	4084850	10	9
+Edirne Mesleki Egitim Merkezi	Yeni Sanayi Sitesi, Edirne	2657888	4165893	10	9
+Sosyal Bilimler Meslek Yüksekokulu	Muratpaşa	3067991	3690436		4
+Sosyal Bilimler Meslek Yüksekokulu	Osmangazi	2906227	4025566		4
+Mersin Mesleki Eğitim Merkezi	5789. Sk. No:27, Akdeniz	3463356	3681602	10	4
+Kız Teknik Ve Meslek Lisesi	Simav	2896711	3909222	10	4
+Kız Teknik Ve Meslek Lisesi	Simav	2897691	3910376	10	4
+İzmir Konak Meslek Yüksekokulu	İzmir Konak Meslek Yüksekokulu, 1251/2. Sk. No:8	2715074	3842313	10	9
+Osmangazi Ticaret Meslek Lisesi	117. Sokak, Efeler	2784585	3785210	10	9
+Bakirkoy Mesleki Egitim Merkezi	Orhangazi Sk. No:19/2, Bakırköy	2882249	4096059	10	9
+Bakırkoy Mesleki Egitim Merkezi	Yeşilköy Mah.Orhan Gazi Sok, Kadıköy	2904956	4098109	10	9
+KLÜ Lüleburgaz Meslek Yüksekokulu	Kırklareli Üniversitesi Lüleburgaz Meslek Yüksekokulu	2739416	4138194	11	9
+Luleburgaz Mesleki Egitim Merkezi	Atatürk Mahallesi Yeni Sanayi Sitesi 14. Sokak No:6, Lüleburgaz	2738262	4139836	10	9
+NKÜ Saray Meslek Yüksekokulu	baglar mevkii yerleskesi, Saray	2791916	4142439	11	9
+Gungoren Mesleki Egitim Merkezi	Gür Sk. No:2, Güngören	2888325	4102146	10	9
+Tefenni Tarım Meslek Lisesi	Yokuş Mah., Kocatepe Cad, Tefenni	2977824	3730516	10	9
+Meram Mesleki Eğitim Mer.	Yazıcı Sk, Meram	3246367	3785672	10	9
+ISUBÜ Gönen Meslek Yüksekokulu	Gönen	3051432	3796128	11	4
+ISUBÜ Atabey Meslek Yüksekokulu	atabey, Isparta	3054532	3778334		9
+KTO Meslekî Eğitim Merkezi	10753. Sk. No:7, Karatay	3255743	3794477	10	4
+Bozüyük Ticaret Meslek Lisesi	516. Sokak 31, Bozüyük	3003397	3989850	10	9
+Karaman Meslek ve Teknik Lisesi	2. İstasyon Caddesi 66, Karaman	3321600	3719188	10	9
+Mobil AS Ticaret Meslek Lisesi	Firuza Cd. No: 29, Yüreğir	3534482	3700791	10	9
+Kayseri Ticaret Meslek Lisesi	Fevzi Çakmak Caddesi 1, Kocasinan	3550193	3872604	10	9
+Çiftlikköy Mesleki Eğitim Merkezi	Martı Sokak 1, Çiftlikköy	2933377	4066156		9
+Yenişehir Endüstri Meslek Lisesi	6. Sk. No:2, Yenişehir	2962617	4026801	10	4
+Umraniye Mesleki Egitim Merkezi	Esenşehir mahallesi İmes sanayi sitesi c blok İstanbul TR, 310. Sokak, Ümraniye	2915885	4099836	10	9
+Beykoz Mesleki Eğitim Merkezi	Çengeldere Caddesi 10, Beykoz	2913754	4108723	10	9
+Sakarya Mesleki Eğitim Merkezi	Erenler Caddesi 5	3041236	4075602	10	9
+Sungurlu Ticaret Meslek Lisesi	Stadyum Sk. No:2, Sungurlu	3437634	4016151	10	9
+Amasya Mesleki Egitim Merkez	Amasya	3579531	4056411	11	4
+Karasu Mesleki Eğitim Merkezi	Karasu Sanayi	3067500	4111008	10	9
+Salih Aydın Mesleki Koleji	Sanayi Caddesi 5, Safranbolu	3267606	4123930	10	9
+Ladik Sağlık Meslek Lisesi	Akpınar Mah No:3, Ladik	3589919	4093646	10	9
+Turizm ve Otelcilik Meslek Yüksekokulu	Gaziantep Üniversitesi, Şahinbey	3729184	3702557	11	9
+Sumer Ticaret Meslek Lisesi	İnönü Caddesi 20, Yeşilyurt	3829323	3834826	10	9
+Trabzon Ticaret Meslek Lisesi	İnönü Cad. No:145, Ortahisar	3970461	4100283	10	9
+Tatvan Endustri Meslek Lisesi	Cengiz Cd, Tatvan	4229118	3851872	10	9
+Antalya Muratpasa Ticaret Meslek Lisesi	Eğitim Ve Arastirma Hastanesi Karsisi Müze Arkası, Muratpaşa	3067857	3688717	10	9
+Farabi Mesleki ve Teknik Anadolu Lisesi	DEĞİRMENCİK MAH Atatürk Bulvarı D:BLOK NO 425, İslahiye	3661433	3698453	10	9
+Analiz Mesleki Gelişim ve Yeterlilik Kursu	Milli Egemenlik Cd. No:10/b, Muratpaşa	3069746	3688953	10	9
+Taşucu Mesleki ve Teknik Anadolu Lisesi	59 Nolu Sk, Silifke	3388164	3632611	10	9
+Zeytinlibahçe Mesleki ve Teknik Anadolu Lisesi	Zeytinlibahçe Cd. No:111, Akdeniz	3461850	3680587	10	9
+Söke Özel Eğitim Meslek Okulu	Mehmet Esin Sokak 2, Söke	2740037	3774599	10	9
+Rotary Mesleki ve Teknik Anadolu Lisesi	8221. Sk. No.25, Çiğli	2705169	3849261	10	4
+Aliağa Mesleki ve Teknik Anadolu Lisesi	Barış Manço Caddesi 14, Aliağa	2695996	3878623	10	9
+Bergama Teknik ve Endüstri Meslek Lisesi	Stadyum Sk. No:2, Bergama	2717551	3911156	10	9
+Biga Kız Teknik Ve Meslek Lisesi	Biga	2724561	4022783	10	4
+Bodrum Mesleki ve Teknik Anadolu Lisesi	Kumbahçe Paşa Tarlası Mevki, Bodrum	2744213	3702719	10	9
+Osmangazi Mesleki Ve Teknik Anadolu Lisesi	Öğreten Sokak 10, Osmangazi	2906244	4017975	10	9
+Faruk Arguden Mesleki Egitim Merkezi	262. Sokak 1, Kemalpaşa	2742951	3842234	10	9
+Ozel Hatem Saglık Meslek Lisesi	Devlet Karayolları No:10, Nazilli	2830875	3790773	10	9
+Ödemiş Mesleki ve Teknik Anadolu Lisesi	35750, Ulus Meydanı No:12, Ödemiş	2797807	3822980	10	9
+Ege Üniversitesi Ödemiş Meslek Yüksekokulu	Fakülte Cd. No:22, Ödemiş	2796496	3822053	10	9
+Dursunbey Mesleki ve Teknik Anadolu Lisesi	Zihni Özger Cd. No:48, Dursunbey	2863194	3957761	10	9
+Paü Kale Meslek Yüksek Okulu	Cumhuriyet Bulvarı 24, Kale	2884482	3744204	11	9

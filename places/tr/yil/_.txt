@@ -1,0 +1,401 @@
+#3_79_74 3_79_75 3_53_81 3_51_80 3_64_83 3_78_81 3_53_80 3_52_76 3_52_77 3_53_76 3_53_77 3_54_77 3_77_74 3_55_82 3_75_81 3_76_81 3_54_76 3_72_82 3_57_81 3_58_81 3_61_79 3_58_82 3_69_82 3_67_72 3_70_74 3_82_79 3_57_80 3_56_76 3_80_75 3_56_82 3_58_73 3_53_83 3_55_77 3_57_82 3_71_77 3_60_81 3_73_75 3_65_79 3_54_82 3_53_79 3_52_80 3_59_81 3_77_82 3_57_75 3_62_73 3_55_76 3_72_72 3_52_81 3_62_78 3_74_74 3_55_79 3_60_79 3_64_75 3_74_82 3_56_73 3_59_73 3_55_74 3_67_76 3_74_79 3_55_75 3_56_78 3_59_77 3_55_78 3_68_83 3_61_75 3_59_78 3_54_80 3_58_75 3_64_81 3_57_76 3_71_83 3_68_76 3_65_83 3_68_78 3_52_79 3_68_73 3_66_73 3_76_76 3_55_80 3_67_82 3_54_75 3_73_81 3_53_78 3_65_82 3_52_78 3_69_73 3_58_77 3_71_72 3_58_80 3_70_76 3_88_79 3_72_73 3_61_73 3_61_77 3_61_82 3_64_79 3_70_81 3_53_82 3_52_82 3_65_80 3_61_74 3_63_74 3_79_81 3_75_74 3_57_79 3_77_75 3_54_78 3_55_73 3_57_73 3_59_72 3_81_74 3_62_82 3_66_74 3_63_73 3_61_81 3_65_75 3_79_82 3_62_75 3_70_82 3_63_81 3_62_81 3_63_82 3_65_72 3_58_72 3_59_79 3_60_72 3_55_81 3_70_73 3_64_72 3_63_80 3_54_79 3_61_72 3_60_75 3_63_76 3_72_80 3_67_75 3_56_74 3_81_82 3_60_82 3_82_75 3_64_73 3_65_73 3_71_74 3_66_72 3_59_80 3_78_82 3_69_81 3_68_72 3_70_84 3_75_82 3_84_76 3_80_80 3_71_81 3_84_75 3_73_72 3_54_74 3_62_76 3_85_82 3_74_73 3_60_77 3_76_75 3_60_74 3_67_81 3_84_82 3_78_73 3_73_74 3_58_74 3_82_74 3_73_82 3_54_81 3_56_75 3_61_80 3_62_77 3_56_80 3_59_75 3_71_79 3_58_76 3_66_79 3_70_77 3_60_80 3_72_74 3_54_73 3_69_75 3_60_78 3_71_73 3_79_76 3_84_74 3_73_80 3_73_79 3_58_79 3_86_79 3_67_79 3_69_80 3_64_82 3_69_77 3_63_78 3_83_75 3_66_83 3_57_78 3_80_81 3_57_77 3_74_81 3_73_76 3_82_82 3_65_77 3_77_81 3_58_78 3_63_75 3_56_77 3_64_80 3_83_77 3_88_75 3_56_79 3_68_75 3_86_81 3_60_76 3_78_77 3_74_76 3_86_77 3_78_79 3_54_84 3_54_83 3_55_83 3_69_79 3_85_79 3_79_78 3_69_83 3_59_74 3_62_74 3_67_77 3_59_76 3_61_78 3_63_77 3_66_80 3_65_78 3_64_78 3_64_76 3_65_76 3_68_74 3_69_74 3_68_77 3_62_79 3_69_76 3_82_77 3_83_82 3_66_78 3_68_79 3_67_78 3_70_79 3_70_78 3_69_78 3_59_82 3_80_77 3_76_80 3_85_78 3_62_80 3_68_80 3_68_81 3_77_77 3_71_80 3_65_81 3_68_82 3_71_82 3_72_78 3_72_79 3_72_76 3_72_75 3_72_81 3_73_78 3_74_77 3_75_73 3_76_73 3_75_75 3_76_78 3_77_79 3_78_76 3_80_73 3_78_74 3_78_75 3_78_78 3_79_79 3_81_75 3_75_79 3_75_80 3_67_83 3_66_84 3_70_83 3_77_80 3_78_80 3_80_82 3_81_81 3_82_81 3_82_80 3_81_79 3_82_76 3_83_78 3_84_77 3_84_79 3_85_80 3_84_78 3_86_78 3_86_80 3_87_80 3_87_79 3_87_78 3_86_76 3_85_81 3_87_75 3_83_81 3_86_82 3_87_81
+Yılmaz Optik Official	Tekelioğlu Cd. No:55, Muratpaşa	3075705	3685254	33	9
+Yildiz Kitabevi	Şarampol Cd No:159 D:A, Muratpaşa	3069895	3689519	33	9
+Yıldız Pansiyon	Boynuinceli Mah. No:13, Erdemli	3413518	3646006	4	9
+Yıldırım İletişim	Yağhane Cd. NO:2C, Yalvaç	3117956	3829563		9
+Yılmaz Pide	Atatürk Bulvarı No:408, Sürmene	4011999	4091220	1	9
+Köfteci Yılmaz	İstanbul Cd. No:335/a, Osmangazi	2906180	4022468	1	9
+Yıldırım Kırtasiye	Ergenekon Cd. No:10 D:1, Şişli	2898689	4105159	33	9
+Yillar Otomotiv	İkitelli OSB Dolapdere Sanayi Sitesi 22.Ada No:46-48 Vergi Dairesi, Başakşehir	2880954	4107473	27	9
+Yıldız Konyalı	5/5 Galipbey Sokak &, Ortaklar Cd, Şişli	2899857	4106270	1	9
+Yıldırım Özdemir	İnşirah Caddesi 7, Beşiktaş	2904336	4107797	33	9
+Yıldız Köşkü	Yaka Mh. Huzurevi Yanı, Köyceğiz Cd, Meram	3242349	3786106	1	9
+Yıldızhan Hotel	Menderes Cd. 11/A, Pamukkale	2911760	3791871	4	9
+Yıldırım Belediyesi	Ahmet Taner Kışlalı Meydanı 2B, Yıldırım	2908581	4018974		9
+Yıldırım Davutdede	Yıldırım	2908747	4019160		4
+Yıldız Balıkçılık	Rezzan Has Sokağı No:1, Maltepe	2911250	4094539	1	9
+Balıkçı Yılmaz	İskele Cd. No:27, Sarıyer	2907521	4118313	1	9
+Yildirim Pen	Cengiz Ünal Plaza, Gökyıldız Sokak 2A, Safranbolu	3268122	4124766		9
+Yıldızlar Garden	Atatürk Blv. No. 281, Yakakent	3550412	4163685		9
+Antalya Yıldız Medstar	220. Sokak 19, Muratpaşa	3068482	3689423	6	9
+Yıldızses İşitme Cihazları	Güllük Cd. Vatan Apt No 137 Zemin, Muratpaşa	3069029	3689822	6	9
+Shell 50. Yıl	ADA:7413,PAF:20-K-IV PAR:2 24 50. Yil Mah, Mutlu Cd No:24, Yenişehir	3458066	3679983	14	9
+Deniz Yıldızı Restaurant	No:9, Kara Sk, Üsküdar	2905233	4105051	1	9
+Söke Yıldız Lokantası	Konak, Saraçlar Caddesi, Manavlariçi, No:21, Söke	2740439	3775225	1	9
+Yıldız Dugun Salonu	77. Sokak 10, Palandöken	4124658	3987691		9
+Yildiz Otel Termal	Selvinaz Sk. No:1, Osmangazi	2901766	4020039	4	9
+Bursa Yıldız Mobilya	karaman mahallesi mudanya, Sanayi Cd. No:37, Osmangazi	2900012	4021664	33	9
+İstanbul Yıldız Hotel	Kumsal cad no:19/1, Marmaraereğlisi	2792220	4097078	4	9
+Yılmaz Et Lokantası	İstanbul Cd. No:28, Küçükçekmece	2877190	4099015	1	9
+Baklavacı Mehmet Yıldırım	Atatürk Blv. No:74 E, Başakşehir	2880893	4107757	33	9
+YTU Yildiz Teknopark	Yıldız Teknopark, Yıldız Teknik Üniversitesi, Davutpaşa Kampüsü, Güngören	2888966	4101958	11	9
+Espressolab Bayrampaşa Yıldırım	Eski Edirne Asf. No: 289, Bayrampaşa	2889273	4107007	2	9
+Yılmazlar Düğün Sarayı	Doğanevler Cd. No:58, Sarıyer	2904129	4110990		9
+Yıldız Dinlenme Tesisleri	ANKARA KARAYOLU 10.KM AFYON, Afyonkarahisar	3063239	3880661	1	9
+Üç Yıldız Otel	Bankalar Cd. No: 57, Aksaray	3402799	3837387	4	9
+Yıldız Aspava Beşevler	Dögol Cd. 33/B, Çankaya	3283239	3993359	1	9
+Yıldırım Aspava Tandoğan	Anıt Cd. No:10 D:B, Çankaya	3283719	3993414	1	9
+Özlemce Döner Yıldız	Rabindranath Tagore Cd. No:40, Çankaya	3285905	3987092	1	9
+RE/MAX Yıldız	İnönü Cd. No:92 K:2, Kadıköy	2909672	4097733		9
+Güzi̇de Yılmaz İlkokulu	Öğretmenler Sk. No:26, Maltepe	2912463	4094405	10	9
+Pideci Yılmaz Çayırova	Fatih Cd. No:134, Çayırova	2937188	4082175	1	9
+Yıldız Hızır Balık	Ethem Sk. No:3, Çekmeköy	2917314	4103079	1	9
+Yildiz Sde ElektrİK A.Ş.	SDE Yıldız Plaza, Ferhatpaşa Yolu Sk. No:69, Ataşehir	2917105	4097845		9
+Yıldırım Motor Pamukova	Cihadiye Sk, Pamukova	3017401	4050663	24	9
+Yıldız Elektronik Bolu	Karaçayır Sk. no17, Bolu	3160739	4072856	33	9
+Yıldızlar Terme Pide	İsmet İnönü Blv. No:12, Atakum	3629743	4132598	1	9
+Yılmazoğlu Park Otel	Adnan İnanıcı Cd. No:36, Şehitkamil	3733242	3707915	4	9
+Akpınar Yıldızlı Restaurant	Yıldızlı Toki Konutları Yanı, Sahil Yolu Cad, Akçaabat	3960874	4099042	1	9
+Palet Pastanesi Yıldızlı	Konakaltı Cd. No: 13A, Akçaabat	3961858	4100723	33	9
+Ayvalık Deniz Yıldızı Restaurant	A, Karantina Sk. No:5, Ayvalık	2669221	3932063	1	9
+Kleopatra Beach Yildiz Hotel	Atatürk Blv. No:176, Alanya	3197961	3655025	4	9
+Salim Yılmaz Anadolu Lisesi	4203 Sok, Akdeniz	3462018	3679079	10	9
+Ege Ada Kokoreç Yıldız	206/5. Sk. No:111, Buca	2717907	3836890	1	4
+Mega Yıldız Aile Lokantası	Cumalı Cd, Karesi	2788922	3964891	1	9
+Prof. Dr. Yakup YILDIRIM	Bağdat Cad. No: 351/8, Kadıköy	2907440	4096386		9
+Şok İstanbul Yıldız Tepe	YILDIZ TEPE MAH.ŞEHİT YILMAZ KAAN CAD. NO:30/6 SOK.NO:2, Bağcılar	2885357	4102822	17	9
+Gürpınar Azime Yılmaz İlkokulu	Avrupa Cd. No:8, Beylikdüzü	2861459	4099287	10	9
+Yıldızlar Düğün & Davet Salonu	114. Sokak 2, Zeytinburnu	2890369	4099766		9
+Yıldız Dans ve Müzik Akademi	Koşuyolu mah. Dinlenç Cad, Arda Sk No 4/A, Kadıköy	2903128	4100179		9
+Yıldız Park Wedding Halls	Yerel Sk. No:11, Sincan	3256399	3995920		9
+Yildiz Aspava Esat Merkez	Esat Cd. No:110, Çankaya	3286666	3990652	1	9
+Yildirim Halk Egitim Merkezi	Prof. Tezok Cd. No:89, Yıldırım	2911019	4018702	10	9
+Ozel Medicabil Yildirim Hastanesi	Ankara Yolu Cd No: 324-1, Yıldırım	2911508	4019141	5	9
+Akbank Yıldırım Bursa Şubesi	Ankara Yolu Cd No:129 D:135A, Yıldırım	2909413	4019178	12	9
+Dr. Zafer Yılmaz Kliniği	Selim Sk. No:3, Ataşehir	2911088	4098279		9
+Antares Alışveriş ve Yaşam Yıldızı	Afra Cd 1/A, Keçiören	3282092	3996965	19	9
+Tan Yildiz Wedding Salon	Cumhuriyet Cd. Metropol iş merkezi, İzmit	2992056	4076231		9
+Boncuk Yılmaz Beauty Center	Alemdar Cd. No:5, İzmit	2992865	4076254	33	9
+Yilgin hotel plaj restaurant	yılgın köyü bük altı mevkii, Tirebolu	3878057	4099045	4	9
+Iğdır Gold Yıldırım Hotel	Mehmet Akif Ersoy Caddesi 28, Iğdır	4404432	3992434	4	9
+Michelin - Mücahit Yılmaz Şube Euromaster	Osman Serdengeçti Cd. No:30/B, Buca	2714277	3835339	28	9
+Çiğli Yıldız Tınas İzmiroğlu Lisesi	8927. Sk. No29, Çiğli	2704911	3851603	10	4
+Büyükşehir Hüseyin Yıldız Anadolu Lisesi	19 Mayıs Caddesi, Başak Sokağı, Beylikdüzü	2864641	4100651	10	9
+Beyzade Kebap 100. Yil Subesi	85112. Sk. No:87 A, Çukurova	3525217	3704162	1	4
+Devlet Tiyatroları 75. Yıl Sahnesi	Çankaya	3285662	3992414		4
+Gürsu Cüneyt Yıldız Devlet Hastanesi	Zafer Mehmet Müezzinoğlu Cad No:52, Mehmet Müezzinoğlu Cad No:52, Gürsu	2917330	4022531	5	9
+Ak Parti Yıldırım İlçe Başkanlığı	Ankara Yolu Caddesi 164, Yıldırım	2908890	4019142		9
+Michelin - Şevket Yılmaz Lastik Euromaster	Güllük Mah. Ankara Yolu Cad, Bursa	2912010	4019128	28	9
+Yıldız 2 Pide Kebap İskender	Yalova izmit karayolu No:72, Çiftlikköy	2931858	4066325	1	9
+75 Years Mesut Yılmaz İlkokulu	Millet Cd. No:6, Pendik	2929669	4092924	10	9
+Michelin Mücahit Yılmaz Otomotiv Şube - Euromaster	Çamlıkule Mahallesi 222/50 Sokak, Buca	2716612	3837233	28	9
+Yıldız Kır Düğün Bahçesi ve Davet Evi	Yılmazköy Mahallesi Yılmaz Köy Yolu Üzere, No:370, Efeler	2788642	3784628		9
+50. Yil Ahmet Merter Ilkogretim Okulu	Gündoğdu Sokak 44, Güngören	2888819	4100595	10	9
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Yıldız Köşk Meşhur Erzurum Cağ Kebap	Anadolu Cd. No:15, Çayırova	2939022	4086343	1	9
+Yıldız Tepe Hasbahçe Aile Çay Bahçesi	Benlioğlu Sk, Tokat	3656189	4029023	1	9
+TBMM 85. Yil Cok Programli Anadolu Lisesi	204. Sk. No: 8, Şehzadeler	2745793	3861924	10	4
+TÜVTÜRK İstanbul Yüzüncü Yıl Araç Muayene İstasyonu	Şehit Halil İbrahim Yıldırım Çıkmazı Sok No: 3/1, Esenyurt	2863304	4108505	27	9
+Şehit Muharrem Kerem Yıldız İmam Hatip Ortaokulu	Altın Ordu Cd. No:42, Sarıyer	2905234	4112453	10	9
+Yildiz Asya MİRa Bayan KuafÖRÜ Ve GÜZellİK Merkezİ	Hacıkara Mah. Tabaklar Cad Mevlevi Sokak Yasemen Apt, No:10-5/B, Beypazarı	3190929	4015169	33	9
+Yapı Kredi - Samsun 100. Yıl Bulvarı Şubesi	Ulugazi Mahallesi 100. Yıl Bulvari No:127 Samsun	3632916	4128822	12	9
+Istanbul Buyuksehir Belediyesi Sehir Tiyatrolari Uskudar Kerem Yilmazer Sahnesi	Dr. Fahri Atabey Cd. No:79, Üsküdar	2902365	4101698		9
+Mu Yıldızburnu	5253. Sokak 23/3, Çeşme	2635808	3831157	2	9
+Yıldız Cafe	Uludağ Ünv, Nilüfer	2887555	4022391	1	9
+Yılmaz Pansiyon	Cumhuriyet Cd. No:29/A, Marmaris	2804509	3669008	4	9
+Yildiz Kiraathanesi	Atatürk Blv. No:37, Efeler	2783376	3784696	1	9
+Yılmaz Elektronik	Kaş Caddesi No 6b Gömbe / Kaş / Antalya	2967012	3655108	33	9
+Yılmaz Optik Official	Hasan Subaşı Cd. 24/B, Muratpaşa	3070252	3689046	33	9
+Yıldız Sigorta	Cumhuriyet Cd, Serik	3110447	3691864		9
+Yildirim Motors	Kumluca	3028155	3635119	33	4
+Yıldız Optik	Zafer Mahallesi Ortaç sokak, Ödemiş	2798869	3823175		9
+Yıldız Optik	Zafer Mahallesi Ortaç sokak, Ödemiş	2797355	3822800		9
+Yildiz Optik	Fatih Sokağı No:15, Avcılar	2872283	4098007	33	9
+Yılmaz Motor	644. Sk. No:20, Muratpaşa	3069493	3690252	33	4
+Yilmaz Optik	Rize	4051532	4102605	33	4
+Yıldız Lokantası	Atatürk Blv, Alanya	3198932	3654629	1	9
+Yıldız Lokantası	Niyazi Çavuşoğlu Cd, Çayeli	4072426	4108831	1	9
+Otel Yıldırımoğlu	Şevket Tokuş Cd. No:18, Alanya	3200314	3654735	4	9
+Yildiz Beach	Yenilmez Cd. No:2 D:16, Alanya	3201179	3654339	1	9
+Yildizoglu Pastanesi	Eski Gazipaşa Cd, Alanya	3204419	3653750	33	9
+Yıldız Kebap	1. Bölüntü Sk, Osmangazi	2906000	4018903	1	9
+Yıldız Otel	6024. Sokak 18, Seferihisar	2695751	3807644	4	9
+Yıldız Elektronik	7. Sk, Akhisar	2784119	3892006		4
+Yılmaz Mobilya	londra asfaltı no:54, Malkara	2690856	4088582	33	9
+Ege Yıldız	Tujigg, 10003. Sk. No:6, Çiğli	2704981	3848380		9
+Op.Dr.Melih Yıldız	292. Sk. selvili 2 Apt no:16 Zemin Kat, Bayraklı	2718239	3845097	6	9
+Dr.Yasemin Yıldırım	M.efendi Mah. Izmir Cd. Aksüyek Sitesi C Blok Daire 3 no264, Yunusemre	2740970	3861189	6	9
+Yildiz Kuyumculuk	Hükümet Cd. No:54 D:1, Süleymanpaşa	2751188	4097813	33	9
+Yıldız Bebe	Çiviciler Sokak 22A, Karesi	2788504	3964767	2	9
+Yıldızlı Kırtasiye	Hancı Cd No:16 D:18, Osmangazi	2897370	4024231	33	9
+Yılmaz Bufe	Garanti Bankası, Dereboyu Caddesi 47, Sandıklı	3027296	3846492	17	9
+Yıldız Psikoteknik	3. Cd. No: 8, Beylikdüzü	2866435	4098991	10	4
+Yılmaz Pastanesi	Mahmudiye Cd. No:1, Eyüpsultan	2892079	4104861	33	9
+Yıldırım Emlak	Pazarbaşı Sk. No: 2B, Üsküdar	2903080	4101946		9
+Yılmaz Petrol	Adnan Menderes Bulvarı 23, Yozgat	3478638	3981744	14	9
+Yıldırım Mobile	Yavuztürk Sk. No:27-1, Kadıköy	2903156	4099213	33	9
+Yildiz Holding	Ferah Cd. No:6-1, Üsküdar	2907080	4102309		9
+Moto yıldızlar	Prof. Dr. Beynun Akyavaş Cd. No:17/A, Üsküdar	2906120	4105032	33	9
+Yıldırım Hotel	Ankara Cd. No:93, Şereflikoçhisar	3354263	3894038	4	9
+Yıldırım Şekerleme	Istanbul Cad. Toptancılar Sitesi 3. Blok No: 1 (IYAŞ Yanı, Isparta	3054561	3778482	33	9
+Yılet Selcuklu	Mahallesi, Doç. Dr. Halil Ürün Cd. No:21, Selçuklu	3249995	3794789	33	9
+YILTEL Telekom	Sıla Cd. No:1 D:G, Karatay	3254086	3792246	33	9
+Yılmazlar İletişim	Adliye Karşısı No:43, Dinar	3016505	3806787	33	9
+Yilmaz Promosyon	Hasan Polatkan Cd. No 35 A, Tepebaşı	3052492	3977982		9
+Yildiz Lokantalari	Alanur Sk. No:5 D:A, Tepebaşı	3052114	3977633	1	9
+Yılkar Döküm	15. Sk. No:11, Selçuklu	3261649	3798980		4
+Yildirim Kule	Mevlana Blv. No:221, Çankaya	3281264	3988214		9
+Nuray Yıldız	Kuveyt Caddesi 3A, Çankaya	3285655	3990023	33	9
+Kuzey Yıldızı	Turan Güneş Bulvarı 18, Çankaya	3286209	3987494	1	9
+Yıltaş Sigorta	Zübeyde Hanım Mahallesi Tuna Han Kat:2 No:101/47, Altındağ	3285390	3995125		9
+Hotel Yıldız	Rüzgarlı, Eşdost Sk. No:4, Altındağ	3285393	3994347	4	9
+MADO Yıldız	Turan Güneş Blv. No:44B, Çankaya	3286142	3987256	2	9
+Yıldız Dürüm	Gülbahar hatun mah, Tokat	3655193	4032020	3	9
+Yıldırım Kaymakamlığı	7. Mercan Sk. No:3, Yıldırım	2908691	4018966		9
+Yıldırım Anaokulu	Edebali Sk. No:32, Yıldırım	2914617	4019016	10	9
+Yildizlar Insaat	Tahıl Cd. No:23, Yenişehir	2964778	4026227	33	9
+Yıldız Orman	Şehit Arslan Kulaksız Caddesi 7, Gebze	2944050	4081769		9
+Yılbar Otomotiv	Uluyol Cd. No:142, Erenler	3039122	4073998	27	9
+Yıldız'ın Bahçesi	Abdulvahap Kocaman Cd. No:87, Kadirli	3609672	3737745	1	9
+Yılmazlar Tuhafiye	Pınarönü, Dar Çarşı Sk, Çarşı Sk. No:4, Şarkışla	3640961	3935064	33	9
+Yildizoglu Hotel	Talimhane Cd. No:13, İlkadım	3633663	4128689	4	9
+Yılmazlar Plaza	Bülbülzade mahallesi 93 nolu cadde, Yeşilvadi Blv no:105/G, Şahinbey	3734634	3703673		9
+Yılmazer Mobilya	Korucuk Mahallesi Tırkışlar Sokak No:76, Sinop	3508967	4199637	33	9
+Yilka Cay	Sahil Mahallesi, Doğancı Köyü Yolu No: 4, Tirebolu	3875709	4096765	2	9
+Erdoğan Yıldız Restaurant		2669226	4077534	1	4
+Yıldırım Düğün Salonu	3466 Sokak No.4, Konyaaltı	3060685	3688929		9
+Yilmaz Usta Kokoreç	Marmaris	2814216	3683276	1	4
+100. Yıl Ortaokulu	Ahmet Vefik Paşa Caddesi 19, Kepez	3066192	3693425	10	9
+Yildiz Berber Salonu	Güngören Cd. No:19/A, Narlıdere	2701525	3839350	33	9
+100. Yıl Optik	Yüzüncü Yıl Bulvarı 19, Muratpaşa	3069256	3689035	33	9
+Yıldız Gelişim Akademisi	Doğu Garajı Tahtakale yanı, Sinan Mahallesi 1257 sokak, PTT Arkası, Muratpaşa	3071099	3688694	10	9
+Yıldız Unlu Mamülleri	Pınar Cd. 28 A D:28 A, Bornova	2726430	3843018	2	9
+Merve Yılmaz Beauty	İsmaıl Ogan Cd No:31 D:5, Aksu	3084552	3695104	33	9
+Anamur Yıldız Gayrimenkul	Tahsin Soylu Cd, Anamur	3283580	3608056		9
+Yıldız Ekmek Fırını	Kerim Kaptanlar Cd, Alanya	3200544	3654694	33	9
+Yilmaz Water Sport	Ahmet Tokuş Blv. No:112, Alanya	3203607	3653334		9
+Saloon Umut Yıldırım	Barbaros Blv. Şah Apt D:91/A, Yenişehir	3458131	3678821	33	9
+Deniz Yildizi Restaurant	Serasker Cd. no:6, Kadıköy	2902500	4099013	1	9
+Deniz Yıldızı Restaurant	Sahil Parkı, sahil parkı D:9, Arsin	3993891	4095641	1	9
+Yıldız Erkek Kuaforu	Buğday Pazarı Mahallesi, Çankırı	3361013	4059954	33	9
+Yilmazin Yeri Restaurant	Kuşadası Söke Yolu	2732564	3777496	1	9
+Yıldızhan Yapı Market	Yalıkavak Mahallesi Şeyhülislam Ömer Lütfi Caddesi No:29, Bodrum	2729167	3710342	33	9
+Yıldırım Sürücü Kursu	60 AŞIK VEYSEL MAH, Hoşdere-Bahçeşehir Yolu, Esenyurt	2866994	4106522	10	9
+50. Yıl Parkı	50. Yıl Parkı, Çankaya	3287668	3992344	20	9
+Yildiz Veteriner Klinigi	Rabindranath Tagore Cd. No:29, Çankaya	3286009	3987391	33	9
+Yıl Park & Cafe	80. Yıl Park Cafe, Gün Sazak Bulvarı 54, Karşıyaka	2711072	3846765	2	9
+100. Yil Parki	Hüseyin Fehmi Fırat Blv, Kahta	3862537	3778495	20	9
+Eray Yılmaz Otomotiv	6108/1. Sokak 17E, Bornova	2724355	3843065	28	9
+Yıldırım Beyazıt Ortaokulu	1313. Sk. No:7, Gebze	2943517	4079380	10	4
+Erkan Yıldırım kuaför	156. Sk. No:5/B, Bornova	2721664	3846153	33	4
+Yılmaz Yapı Market	Karabağlar	2713545	3837257	33	4
+Yıldız Köy Kahvaltısı	Belevi İzmir-Aydın otoyolu Selkçuk gişeleri çıkışında, Kale, Selçuk	2743415	3801111	1	9
+Yilmaz Et Market	orta mah 218 sokak NO:8 EFELERAYDIN	2785069	3784497	33	9
+Yıldız Düğün Salonu	Ulu Sk. No.2/A, Köşk	2805169	3784623		9
+Yıldız Düğün Salonu	Ruşenler Sk. No:32, Çorlu	2779365	4115833		9
+Yıldız Düğün Salonu	Recep Yazıcıoğlu Sokak 4, Fatih	2894853	4100882		9
+Yildiz Oto Galeri	Kavaklıdere	2834436	3748151	33	4
+Cemil Yılmaz Mobilya	Yeşillik Cd. No: 294, Karabağlar	2713446	3838225	33	9
+Yıldız Katmer Akhisar	Mahallesi, 144. Sk. No:57, Akhisar	2784170	3892046	33	9
+Yılmaz Kofte Salonu	Irmak Sokak 6, Karesi	2788201	3964727	1	9
+100 Yıl İlkokulu	Çilek Cd. No: 16/C, Sincan	3257748	3996001	10	9
+Hotel Grand Yılmaz	Nedim Zeydan Cd Üzeri No:147/A, Yüksekova	4428525	3756952	4	9
+Yılmaz kardeşler mobilya	Nilüfer Cd. no:60	2894616	4020343	33	9
+Yıldız İnşaat - Bursa	Beşevler Mahallesi Yıldırım Caddesi Özkök Sokak No : 3, Nilüfer	2896004	4021274	33	9
+Sahin Yilmaz Ilkokulu	Yunuseli Mahallesi, 261. Sk No:18 No:18, D:18, Osmangazi	2901099	4025232	10	9
+Tanju Yıldırım Akademi	Bağdat Cad. No:129, Kadıköy	2904729	4097773		9
+Yıldız Emlak Kınalıada	İskele caddesi no 4/1, Adalar	2905469	4091043		9
+Mondi Yıltaş Avcılar	Üniversite Mahallesi e5 Yanyol Üzeir No, D:100, Avcılar	2870758	4099460	33	9
+Yıldızlar Fen Bilimleri	1371. Sokak 4a, Esenyurt	2867465	4104437	11	9
+Yiltan Cocuk Yuvasi	Turgut Reis Cd. No:9, Küçükçekmece	2877885	4098641	10	9
+Kuaför serdar Yılmaz	Ekşi Nar Sokak 37, Bakırköy	2878874	4098452	33	9
+Yılmazlar Banyo Merkezi	Bahar Caddesi 1, Bağcılar	2881135	4104504	33	9
+Yildizlar Otomotiv Mitsubishi	Bahariye Cd. No:25, Bağcılar	2880956	4103881	33	9
+Yıldızlar Çocuk Akademisi	Özgürlük Cad Özenlife Sitesi A-B Blok No:65-67, Lüleburgaz	2736742	4139076	10	9
+Yıldız Satranç Kulübü	Bahçeşehir 2. Kısım mahalle Mercedes Bulvarı 1.blok No: 24AG/07, Başakşehir	2864938	4108971	24	9
+Bakırköy Kavurmacısı by Yılmaz	Türkçü Sk. Acar İş Merkezi No:14/B, Bakırköy	2887244	4097941	1	9
+Yıldız Teknik Üniversitesi	Barbaros Blv, Beşiktaş	2901065	4105208	11	9
+Ünal Yılmaz Koleji	Osman Ağa Mahallesi Söğütlü Çeşme caddesi Bulvar İş Merkezi647113, Kadıköy	2902760	4099065	10	9
+Yildirim Bayezid camii	Bekardere Cd. No:44, Üsküdar	2906109	4104688	8	9
+Yılmaz Ulusoy Holding A.Ş	Levent Cd. No:53, Beşiktaş	2902152	4107953		9
+Ahmet Yildirim Studyo	Sedef Apt, Nispetiye Adnan Saygun Cad, Hakkı Şht. Han Sk. No:1, Beşiktaş	2902884	4107141	33	9
+Özel Yıldız Koleji	Akağaç Sokak 20, Beşiktaş	2901334	4108698	11	9
+Fatih Yıldırım Hairdresser	Şahbaz Sk. No:3 D:B, Meram	3246391	3786756	33	9
+Dr. Ibrahim Yilmaz	Erenköy Mahallesi Erenköy Caddesi, Huzur Sk. No: 26, Selçuklu	3245982	3791429		9
+Yıldırım Av Bayii	Cedit Mahallesi Cengiz Karataş Caddesi, Çay	3102824	3859266	33	9
+Yıldırım Av Bayii	Muzafferettin Gazi Cd. No:4/C, Taşköprü	3421644	4150982	33	9
+Yıldız Süt Ürünleri	Tepebaşı	3043548	3981321	17	4
+Ankara Deniz Yıldızı	2753. Cd. No:37, Çankaya	3269524	3987288	1	4
+Meşhur Yıldızeller Köftecisi	Mutlukent Mahallesi, 1943. Cd. Mutluköy Sitesi No:4, Çankaya	3270430	3989436	1	9
+Doktorum Yilmaz Salgami	Mısır Çarşısı, 28021. Sk. No:20, Seyhan	3532502	3698427	3	9
+Ürgüp Yıldız Hotel	Atatürk Bulvarı 61, Ürgüp	3491591	3863253	4	9
+Genç Yıldırım Süpermarket	Angora Blv. no:156, Çankaya	3271555	3988549	18	9
+Yıldızlar Sss Holding	Mevlana Blv. 174/A, Çankaya	3281230	3989296		9
+Dr. Buket Yildirim	Kızılırmak Mahallesi, Ufuk Üniversitesi Caddesi, Next Level Loft Ofis, Çankaya	3281191	3990965	6	9
+Yıldız Aspava Balgat	Ehlibeyt Mah, YILDIZ ASPAVA, Ceyhun Atuf Kansu Cd. No: 83/A, Çankaya	3281747	3989627	1	9
+Yıldırım Pide Fırını	Billur Cd. 11/b, Kocasinan	3549888	3872932	1	9
+Yilmaz Guney Sahnesi	Müjde Sokak 14, Çankaya	3284368	3992489		9
+Akbank Yıldız Şubesi	Turan Güneş Bulvarı 52B, Çankaya	3286071	3987148	12	9
+Jolt Coffee Yıldızevler	673. Sk. No: 2/F, Çankaya	3286023	3987099	2	4
+Guarda La Pizza Yıldız	Rabindranath Tagore Cd. 4 B, Çankaya	3286090	3987902	1	9
+Vodafone Yıldız İletişim	Dadaş Sk, Gürsu	2918078	4020648		9
+Doruk Yıldırım Hastanesi	Ankara Yolu Caddesi 237, Yıldırım	2910989	4019177		9
+Hacıseyfettin Yıldırım Bursa	Mücellettin Sokak 16, Yıldırım	2908147	4018438	2	9
+Yildiz Kebap Salonu	İstiklal Cd. 44/A, Yalova	2927459	4065726	1	9
+Şahinbey Döner Yıldırım	Hüma Hatun Evleri, Ulus Mahallesi, 11 Eylül Bulvarı, Türk Sokak, Yıldırım	2912164	4020585	1	9
+Yilmazer 77 Giyim	Belediye Evleri, Yalova	2927565	4065745	33	9
+Salon Eren Yılmaz	Üsküdar Caddesi 170A, Kartal	2916566	4090271	33	9
+Kuaför Emre Yıldırım	Cengiz Topel Caddesi 34, Kartal	2919020	4089452	33	9
+Binali Yıldırım Anaokulu	Binali Yıldırım Anaokulu, İnal Sk No:3, Tuzla	2931342	4087669	10	9
+Yılka Yapı İnşaat	Atabey Cd. 31A, Çekmeköy	2923509	4104078	33	9
+Mavi Yıldız Eczanesi	3770. Sokak 4E, Yenimahalle	3259950	3999984	7	9
+Beypazari Yildiz Tepesi	Beypazari Yildiz Tepesi, Ayaş	3216146	4006508		9
+Kocaeli Yılmazlar Otomotiv	13. Cd. No:75 D:309 Blok, İzmit	2995066	4074462	27	9
+Yıldız Kebap 71	Sanatoryum Cd. 57 A, Keçiören	3285985	3997768	1	9
+Yilmazer İnşaat Emlak	FERİDUN ÇELİK MAHALLESİ 1762 CADDE 1/A ALTINDAĞ-ANKARA	3293409	3997870		9
+Agva Sahil Yildizi	Ağva Merkez, Ağva Merkez mah., Akın Sok, Yakuplu Cd. No:3, Şile	2984864	4113627	4	9
+Yildizlar Yuzme Klubu	İlke Sk. No:9, İzmit	2986753	4076044	24	9
+Yıldırım Et Serdivan	Çark Cd. No:246 D:F, Serdivan	3037221	4077275	33	9
+Yildizeli Devlet Hastanesi	Nazmi Yaraş Cad No:31/3, Yıldızeli	3661578	3987088	5	9
+Viranşehir Yıldızlar Koleji	özal mah.120.cadd.No:250, Viranşehir	3977343	3722687	11	9
+Dereli Yıldız Köyü	Giresun Dereli Yıldız Köyü	3847973	4070671		9
+Trabzon Akçaabat Yıldızlı	Akçaabat Yıldızlı	3961954	4100755		9
+Yıldızlı Toki İlkokulu	Mavra Caddesi No:4/A, Akçaabat	3961974	4100623	10	9
+Yildız Elektirik Aydınlatma	Barış Cd. No:1, Ortahisar	3978298	4099284	33	9
+Yılmaz Çebi İlkokulu	Cumhuriyet Sk. Pk:61700, Araklı	4006443	4093140	10	9
+Hakkı Yılmaz Çayevi	Deniz Caddesi 10, Rize	4051810	4102586	2	9
+Yıldız Saray Pastanesi	Nucan sokak, Şırnak	4244358	3751730	2	9
+Yılmaz Usta Çamlık Restaurant	11500 sokak, çamlık yol no 150/A, Çeşme	2636612	3830171	1	9
+Yıldız Kumru Boyoz Fırını	3215. Sk. No:30, Çeşme	2634206	3831958	33	4
+Deniz Yıldızı Ada Evi	Uğurlu Küme Evler 203, Gökçeada	2570633	4012531	4	9
+Assos Yıldız Balık Restaurant	assos, Ayvacık	2634075	3948627	1	9
+Deniz Yıldızı Pansiyon Selimiye	Bük Sokak, Marmaris	2810080	3670521	4	9
+Yıldırım Oto Boya Antalya	3189/10. Sk. No:30, Kepez	3064673	3693390	27	4
+Ant Yilmazlar Unlu Mamulleri	Yıldız Cd. 51/A, Muratpaşa	3068187	3689233	33	9
+Antalya Yıldız Orman Ürünleri	Akdeniz Sanayi Sitesi, 5035. Sk. No: 52, Kepez	3063377	3692373	33	9
+Realty World Yıldız Gayrimenkul	Siteler Mahallesi Uncalı Caddesi 1360 sokak, Karaca Sitesi 45/A, Konyaaltı	3062608	3689047		9
+Dr. Clinical Sadık Yılmaz	İsmet Gökşen Cd. No: 92 D:1Bilir Apt, Muratpaşa	3074117	3685844		9
+100. Yıl Park Restaurant	Sakarya Blv. Sakarya Parkı İçi, Kepez	3071418	3691856		9
+100. Yil Akkent Ilkokulu	2359. Sk. Pk:33160, Yenişehir	3455281	3677469	10	4
+Kuaför Mert Deniz Yılmaz	Yenişehir	3457383	3677464	33	4
+Buğra Yılmaz Hair Design	Ordu Cd. no:90/A, Karabağlar	2711378	3839687	33	9
+Op. Dr. Hasan Yıldız	Şair Eşref Bulvarı, Lozan Meydanı Meydan Apt No:35/2, Konak	2714183	3843022		9
+Yildiz Pantograf Lazer Markalama	2826. Sokak 22A, Konak	2717605	3843072		9
+Milas Ay Yildiz Gayrimenkul	Barış Cd. No:19/1, Milas	2778505	3730990		9
+Bir Boyoz Yılmaz Usta	Leylak Sk. No: 3, Turgutlu	2770692	3849689	1	9
+Yildirim Beyazit Spor Salonu	212. Sk, Turgutlu	2768930	3850023	24	4
+Yıldırım Demirören Spor Tesisleri	523. Sk. No:1, Nazilli	2831691	3790107		4
+İsmail Yılmaz Sürücü Kursu	Yeşillik Cd. No:461/1, Karabağlar	2713618	3836979	10	9
+Deniz Yıldızı Balık Restoran	Şht. Birol Koç Cd. 109 A, Altıeylül	2788744	3962506	1	9
+Rıza Yıldız Türk Mutfağı	Ertuğrul Cd, Nilüfer	2894890	4020863	1	9
+Melek Melisa Yilmaz Güzellik	İhsaniye Mahallesi Fsm Bulvarı, Leylak Sk. 5A A Plaza 224, Nilüfer	2897777	4021424	33	9
+Parlayan Yildizlar Spor Kulubu	Bağdat Caddesi 238, Kadıköy	2905779	4097229	24	9
+Göztepe 60. Yıl Parkı	İstanbul Kavitasyon, Bağdat Caddesi 249, Kadıköy	2905865	4097049		9
+80. Yıl Cumhuriyet İlkokulu	Bolkar Sokak No:4, Süleymanpaşa	2756125	4098724	10	9
+80. Yil Cumhuriyet Ilkokulu	Kocayusuf Cd. No:5, Melikgazi	3547577	3868550	10	9
+Prof Dr Cem Yıldırım	Şht. Öğretmen Yusuf Batur Cd. No : 33 Kat : 1, Merkezefendi	2904795	3776531		9
+Diş Hekimi Yılmaz Yorulmaz	10103 Sk. No:10B, Merkezefendi	2902790	3778304	6	4
+5 Yildiz Kurs Merkezi	İstiklal Cd. No:11 İç Kapı No:1, İzmit	2992370	4076313	10	9
+Esenyurt 80. Yil Anaokulu	115. Sk, Esenyurt	2868991	4101463	10	4
+Özel Batı Yıldızı Anaokulu	Mahmutbey Caddesi 2, Küçükçekmece	2878979	4103519	10	9
+Sefakoy 100. Yil Ilkokulu	Maslak Çeşme Cd. No:82, Küçükçekmece	2879733	4102056	10	9
+Yildiztepe Alan Surucu Kursu	Bağcılar Cd. No:57/A	2885695	4102922	10	9
+Yıldıztepe İlköğretim Okulu (Bağcılar)	Bağcılar Caddesi 134	2885764	4102165	10	9
+75. Yıl Cumhuriyet Ortaokulu	Şah Cihan Cd No:42, Sancaktepe	2919543	4099141	10	9
+Elit Yıldız Düğün Salonu	50. Sk. No:42, Zeytinburnu	2890483	4098697		4
+Esenler 125 Yıl Ortaokulu	136. Sk. No:1, Esenler	2887846	4103299	10	4
+Yıldız Büfe Döner Kebap	Yıldız Büfe, Hacı Küçük Camii Sok, Fatih	2897059	4101403	3	9
+Yilmaz Soyak Primary School	Gazi Mustafa Şekip Birgöl Cd. No:52, İstanbul	2906989	4100047	10	9
+Erzincan Yilmaz Tandir Evi	Gediz Sk. No:24, Şişli	2897900	4105107	1	9
+Yusuf Yılmaz Hair Design	Konaklar Mah. Akçam Cad. No: 7 D: 2, Kağıthane	2900851	4108682	33	9
+Yıldız Kızılcan Güzellik Salonu	orkide Sok, Levazım Adnan Saygun Cad, Orkide Apt No:1 D:5, Beşiktaş	2902916	4107218	33	9
+Opet - Yılmaz Mayış Petrol	Adnan Menderes Blv. No:163, Çeltikçi	3052703	3751802	14	9
+Eskişehir Yıldız Sürücü Kursu	Birlik Cd. no:66/A, Tepebaşı	3046476	3977529	10	9
+Yıldırım Beyazıt İlkokulu Eskişehir	Balsu Bulvarı 33, Odunpazarı	3056796	3975633	10	9
+Yıldız Beyi Aspava Kebap	3158. Cd. 4/A, Çankaya	3265302	3986812	1	4
+Bes Yildiz Surucu Kursu	Dar Sk. No:2, Merzifon	3546424	4087103	10	9
+Yildirim Spor Tesisleri & Halısaha	D330 No:90, Ereğli	3404813	3752692	24	4
+Yıldız Vodafone Cep Merkezi	Emin Erişingil Blv. No:2/C, Niğde	3468031	3797238		9
+Yıldırım Beyazıt orta okulu	Gebi Cd No:296, İlkadım	3631204	4126849	10	9
+YILDIZ ASPAVA 100.yıl (RESMİ)	Hasan Celal Güzel Cd. no:16 D:k, Çankaya	3280508	3989408	1	9
+Meşhur Yılmaz Burmalı Kadayıf	Kabil Cd. No:64 D:C, Çankaya	3282862	3988527	33	9
+Oran Tek Yıldız Okulları	Medine Müdafii Caddesi 5, Çankaya	3285539	3985651	10	9
+Yildirim GayrİMenkul & Yatirim DaniŞManliĞI	YILDIRIM GAYRİMENKUL, Çarşı Camii 1. Sk. No:3, Kırşehir	3415920	3914446		9
+Yıldız Park Düğün Salonu	Samsun Yolu Bulvarı 44, Çorum	3502480	4057634		9
+Aygır Burger Yıldız Şubesi	Kahire Cd. No:24/A, Çankaya	3286609	3987348	3	9
+Yapı Kredi - Yıldız Şubesi	Hilal Mahallesi Turan Güneş Bulvari No:62/B Ankara	3286028	3987035	12	9
+Farro Artisan Bakery Yıldız	Rabindranath Tagore Cd. 6/B, Çankaya	3286111	3987874	33	9
+Kaplan Okulları Yıldırım Kampüsü	Derya Cd. No:109, Yıldırım	2909635	4021779	10	9
+Yıldırım İlçe Sağlık Müdürlüğü	Sağ. Müd. Ek Binası Ankara Asfaltı Arabayatağı Çevik Kuvvet Karşısı, Yıldırım	2910772	4019118		9
+QNB Finansbank Yildirim Subesi	Ankara Yolu Cd No:102 No: 102 16230, Yıldırım	2908416	4019136	12	9
+Yilmazlar Kebap lahmacun ve pide	İnegöl	2951546	4010101	1	4
+Ümit Yılmaz Academy Fight	İstasyon Cd. No:106, Tuzla	2930977	4082158	24	9
+Hacı Bekir Yıldırım Cami	İdil Sk, Tuzla	2931319	4087658	8	9
+Operatör doktor Cem Yılmaz	Bağdat Cad. 429/B, Kadıköy	2908142	4096008	6	9
+5 Yildiz Egitim Kurumlari	Yeşilvadi Sk. No:4, Ataşehir	2910471	4096707	10	9
+Osman Yıldız Orman Ürünleri A.Ş	Gençlik Caddesi 77A, Gebze	2943969	4081533	33	9
+Yıldız Yakamoz Balık Restaurant	Bostan Tariki Sk. No:1, Maltepe	2909575	4095389	1	9
+Mehmet Ali Yılmaz İlkokulu	Güneş Sokağı No:33, Ümraniye	2908730	4102817	10	9
+Dt. Merve Çevik Yılmaz	İnönü Cd. No:57/A, Tuzla	2935580	4082658	6	9
+Çayirova Yildiz PARK Konutlari	Cumhuriyet Mah. Yeni Bağdat Cad. 2239Sk. Gebze - Kocaeli	2937874	4081174		9
+Doç. Dr. Engin Yılmaz	Selçuklu Caddesi 24, Pendik	2929045	4092377	6	9
+Öğretmen Semiha Yıldırım İlkokulu	Köroğlu Cd. No.1, Çekmeköy	2917714	4104138	10	9
+Kemaliye Yıldırım Alabalık Tesisleri	kemaliye köyü pamukova sakarya	3001023	4053189	1	9
+Ata Yıldız Yasam Konutları	13 Cad No:2 Eryaman 3 Etap, Etimesgut	3263325	4000039	4	9
+KahramanKazan Yıldırım Beyazıt Ortaokulu	Atatürk Mahallesi. Asena Cad. No1 Toki Blokları Karşısı Kazan Ankara, Kahramankazan	3267326	4019336	10	9
+Ankara 75. Yıl Hipodromu	Fatih Sultan Mehmet Bulvarı 22, Yenimahalle	3267969	3997118		9
+Hasan Yılmaz Kültür Merkezi	Enver Paşa Cd. No:11, Kartepe	3003056	4069170		9
+Yıldız Entegre Kartepe Tesisi	Yıldız Entegre Fbr, Kartepe	3005020	4071516		9
+Bolu Yıldız Termal Otel	KARACASU, Bolu	3161631	4068398	4	9
+Akyurt Yıldırım Beyazıt İlkokulu	Dr. Neslihan Özenli Cd. No: 11/1, Akyurt	3308607	4012966	10	9
+Şehit Yılmaz Ergişi Parkı	Erdil Sk. No:33, Sungurlu	3438320	4016329	20	9
+Yildiz Hamak ve Bahce Mobilyalari	Cumhuriyet mah Atatürk cad, Dilek Sk No:421, Arifiye	3034336	4069870	33	9
+Özel Kocaeli Yıldız Anaokulu	Gazibaba bayırı no:5, İzmit	2992313	4076343	10	9
+Kuzey Yildizi Otel Pansiyon	Yalı Mah. Atatürk Cad. 249.Sokak, No:5, Kocaali	3085129	4107625	4	9
+YILDIRIMLAR MOBİLYA ( Alaplı & Kdz.Ereğli )	İlhami Soysal Sokak 5F, Ereğli	3143670	4127063	33	9
+Yildiz MobİLya KarabÜK Merkez	Bayır, Fevzi Çakmak Cd. No:31B, 78030, Karabük	3260981	4119761	33	9
+Mete Yıldız Fitness Center	Soyer Sk, Dörtyol	3622631	3683455	24	9
+CANİK KUZEY YILDIZI TOKİ	KARŞIYAKA MAH İLKBAHAR SOK. NO 1, SAMSUN	3634637	4126500	13	9
+Feyzullah Yıldırır Anadolu Lisesi	İslahiye yolu üzeri, Nurdağı	3673648	3717543	10	9
+Sevda Yıldırım Beauty Center	Hacı Yunuszade Ferhat Şensoy Sk No:7, Çarşamba	3672764	4119377	33	9
+Yılmaz Bilgisayar ve Güvenlik Sistemleri	95028. Cd. No:2, Şahinbey	3740665	3705266	33	4
+Yıldırım Arcelik Türkeli&Ayancık	Cumhuriyet Caddesi 12, Türkeli	3433696	4194627	33	9
+Akcaabat Yıldızlı Anadolu Lisesi	Toki konutları Üzeri, Akçaabat	3961023	4099283	10	9
+Bircan Yılmaz Güzellik Merkezi	Kahraman Sağra Cd. no:64, Altınordu	3788974	4097911	33	9
+100. Yıl Düğün Salonu	Sahil Cd. No:76, Sürmene	4011727	4091288		9
+Beş Yıldız Düğün Salonu	Cihangir Sk. No:2, 53400, Ardeşen	4099294	4118941		9
+Erzurum Yildiz Surucu Kursu	Murat Paşa Mahallesi Saray Bosna Caddesi Sarıca İş Merkezi, Kat:3, Yakutiye	4126857	3990417	10	9
+80. Yil Yuzme Havuzu	Artvin	4180494	4118805	24	4
+Yıldız Koy Arkadia Kamp Alanı	Gökçeada	2590356	4023418		4
+Yıldırım Beyazıt Anadolu Lisesi Edirne	Şht. Zikri Şahin Cd, Edirne	2653354	4168319	10	9
+Reşadiye Kazım Yılmaz İlköğretim Okulu	Kazım Yılmaz Cd. No:237, Datça	2766410	3675391	10	9
+Yilmaz Konak Kırdüğünü - Cafe and Restaurant	Belek Yunus Emre Caddesi, Turizm Cd. No:2, Serik	3104114	3686404	1	9
+Yildiz kardesler baklava&kadayif cesitleri	562. Sokak 26, Muratpaşa	3070365	3689658	2	9
+Laphetos Beach Side 5 Yıldız	Antalya, Manavgat	3162228	3668078	4	9
+Özel Erdemli Yıldızlar Kurs Merkezi	Şenoğlu Caddesi 21, Erdemli	3431476	3660963		9
+Op. Dr. Özgü Keskin Yılmaz	Güvenevler Mahallesi 1919 Sok. Medikal Plaza No:3 Kat:6, 1919. Sk., Yenişehir	3459312	3678639		9
+Aydın Japon AYHAN YILDIRTAN OTOMOTİV	677/30. Sk. D:18, Buca	2713941	3834862	33	4
+50.yıl yıl ilk öğretim okulu	Gümüşpala Hizmet, 7239. Sokak 27, Bayraklı	2712997	3846975	10	9
+Öz Yıldız Halı ve Mobilya Mağazaları	Güveçdede Caddesi 125, Milas	2777803	3731686	33	9
+Yıldızların Yeri Ortaklar Çöp Şiş	Tariş Küme Evleri	2752447	3783414	1	9
+75. Yıl Milas Devlet Hastanesi	Suçum Mevki, Milas	2776259	3733294	5	9
+75. Yıl Eti Holding İlkokulu	Kızan Sk. Pk:10440, Bigadiç	2813876	3939278	10	9
+Yılbaşı Oto Bosch Car Servis	44. Sk. No:26, Nilüfer	2893924	4020743	27	4
+Prof. Yücel Yılmaz Pediatric Dentist	EVKE ONYX Offices, 1. Sedir Sk. No:10, Osmangazi	2898629	4023044	6	9
+50. Yıl Tahran Anadolu Lisesi	Operatör Cemil Topuzlu Cd. No:63, Kadıköy	2905512	4096885	10	9
+Seramikci Zuccaciye Yuzuncu Yil Subesi	Ekrem Tantı Cd. No:17 D:1A, Süleymanpaşa	2749769	4097264	33	9
+Altan Yildiz Tarim Sanayi ve Ticaret A.S.	ÇINARLI MAH. HÜKÜMET CADDESİ NO:216 SÜLEYMANPAŞA/TEKİDAĞ	2749991	4097626		9
+Özel Yıldız Çocuklar Akademik Anaokulu	Peştemalcı Cd. No:103, Süleymanpaşa	2750862	4097444	10	9
+Gizem Yıldız Bale ve Dans Akademisi	Pınar Sk. 4-6B, Küçükçekmece	2878775	4103814		9
+Yilmaz Karate Ihtisas Spor Kulubu	Maslak Çeşme Cd. NO:92 kat 3, Küçükçekmece	2879703	4102137	24	9
+Op. Dr. Kemal Yildiz Muayenehanesi	Muhittin mahallesi. Tütün sokak. No: 19-21. Kat: 2, Daire 12, Çorlu	2781722	4115509		9
+Yıldız Saray Kebap Ve Tatlı Salonu	Fevzipaşa Cd. No:259, Fatih	2893943	4102636	1	9
+Yıldırım Bosna Spor Kulübü Tesisleri	Şehir Parkı Caddesı, Bayrampaşa	2889098	4105885	2	9
+Garanti BBVA Yıldırım Beşyüzevler Şubesi	Eski Edirne Asf. No:160/A, Gaziosmanpaşa	2889717	4106742	12	9
+50. Yil Suheyla Artam Ilkokulu	Prof. Dr. Alaeddin Yavaşça Sokak 1, Beşiktaş	2899940	4104117	10	9
+Kepez Şehit Fırat Yıldırım Ortaokulu	Varsak Şelale Mah., 7215.Sok. No:1, Kepez	3072651	3695668	10	9
+Yılmaz Büyükerşen Balmumu Heykeller Müzesi	Atatürk Bulvarı 43, Odunpazarı	3052216	3976525	21	9
+Eskişehir Avukat Eda Yıldırım İlhan	Nilgün Sk. Uzun Apt No:122 D:10 K:4, Odunpazarı	3053583	3976786		9
+Remide Yılmaz Atabek Anadolu Lisesi	Osmancık Sk, Niğde	3469141	3799017	10	9
+80. Yil Aile Saglik Merkezi	Gökkuşağı Kavşağı, Özyener Apt Altı 2/B ( Turgut Özal Blv, 79105. Sk, Çukurova	3531064	3704422	5	9
+Yilmaz Ve Mehmet Oztaskin Kalp Hastanesi	Fakülte İçi Küme Evleri, Melikgazi	3552583	3870446	5	9
+Oran Sevgi Yılı Halk Kütüphanesi	Rasih Kaplan Sk. No:19, Çankaya	3282111	3984955	26	9
+75. Yil Cumhuriyet Egitim Muzesi	Lale Sk. No:3, Çankaya	3284900	3992649	21	9
+Kuveyt Türk Yıldız Ankara Şubesi	Turan Güneş Blv. No: 58/B, Çankaya	3286048	3987090	12	9
+Yahşihan Şehit Osman Yıldırım İlkokulu	Cumhuriyet Caddesi 154, Yahşihan	3345262	3985677	10	9
+Yıldırım Belediyesi Fen İşleri Müdürlüğü	B14. Sokak 60, Yıldırım	2915977	4018941		9
+Bursa Yıldırım Ilcesi Vatan Mahallesi	Bahar Cami, 3. Bahar Sokak 1, Osmangazi	2908975	4020456	24	9
+Bursa Büyük Kolej Yıldırım Kampüsü	Selçuk Bey Cd. No: 129, Yıldırım	2912445	4017882	10	9
+Yildirim Belediyesi Erikli Yuzme Havuzu	Erikli, 3. Cd. No:30, Yıldırım	2913517	4018574	24	9
+Gebze Çoban Yıldızları Anaokulu ve İlkokulu	İstasyon Mahallesi, Plevne Caddesi 1420, 1. Sk. No:11, Gebze	2940757	4078571	10	9
+Op. Dr. Ali Cemal Yılmaz	Barbaros, Barbaros Mah Yenisahra Mah., Ak Zambak Sok. No:19, Ak, Ataşehir	2911126	4099587	6	9

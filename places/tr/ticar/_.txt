@@ -1,0 +1,401 @@
+#2_26_40 2_26_38 2_29_40 2_36_37 2_28_41 2_27_41 2_35_37 2_27_38 2_35_40 2_26_39 2_27_40 2_25_40 2_37_39 2_35_42 2_35_36 2_29_41 2_37_41 2_28_37 2_29_37 2_40_40 2_31_36 2_36_36 2_30_39 2_32_39 2_27_37 2_30_40 2_28_39 2_29_38 2_27_39 2_41_39 2_29_36 2_37_37 2_33_36 2_35_38 2_30_36 2_42_41 2_34_38 2_31_38 2_41_37 2_32_36 2_33_41 2_34_41 2_34_36 2_40_41 2_26_41 2_31_40 2_30_38 2_40_38 2_31_41 2_28_36 2_27_36 2_32_41 2_35_41 2_29_39 2_42_37 2_43_39 2_33_40 2_30_41 2_33_37 2_38_40 2_32_37 2_39_41 2_31_37 2_38_37 2_37_40 2_32_40 2_34_37 2_28_40 2_40_37 2_38_41 2_30_37 2_28_38 2_38_36 2_43_40 2_36_41 2_34_39 2_33_38 2_42_39 2_36_40 2_37_38 2_38_38 2_39_37 2_34_40 2_36_38 2_39_38 2_37_36 2_39_40 2_39_39 2_32_38 2_31_39 2_43_38 2_44_39 2_33_39 2_35_39 2_40_39 2_41_41 2_36_35 2_36_39 2_42_40 2_38_39 2_40_36 2_39_36 2_33_42 2_41_38 2_42_38 2_41_40 2_44_37 2_43_37
+Duman Ticaret	Kuvayi Milliye Cd. No:100A, Akdeniz	3462398	3680429	33	9
+Koçak Ticaret	Sait Polat Blv. No:77, Tarsus	3488157	3690674	28	9
+Migros E-Ticaret	Ahmet Kemal Baysak Bulvari No: 8/A, Karşıyaka	2708380	3847450	17	9
+Sermiogullari Ticaret	Süleyman Demirel Cd. No:8, Sivrihisar	3153767	3944815	33	9
+Evonik Ticaret Ltd. Şti.	14 İbiş Ağa Caddesi, Tuzla	2932385	4083107		9
+ADC Ticaret	Sultaniye Caddesi 73B, Beykoz	2910192	4112490	33	9
+KurtuluŞ TİCaret	Atatürk Bulvarı 22, Düzce	3116303	4083968		9
+MarmarİS TİCaret Odasi	350. Sokak, Marmaris	2824558	3685770		9
+Arikan Ticaret Seydikemer	İnönü Cd. No:67/A, Seydikemer	2936460	3664476	33	9
+Didim Ticaret Odası	19 Mayıs Cd. No:21, Didim	2727147	3737097		9
+İzmir Ticaret Odası	Atatürk Caddesi 190, Konak	2713663	3843163		9
+Nazilli Ticaret Odası	Şht. Naci Ülker Blv. No:6, Nazilli	2831639	3790674		9
+İstikbal Yüksek Ticaret	Kurtuluş Mah. Bahçeli Sok. No: 2/A, Alaşehir	2852056	3836123	33	9
+Istanbul Ticaret Borsası	Zahire Borsası Sokak 3, Fatih	2897352	4101560		9
+Kayseri Ticaret Odası	Kocasinan Bulvarı 155	3549553	3873487		9
+Samsun Ticaret Borsası	Yeni Mahalle 839.Sokak No:120/1 Canik/SAMSUN, İlkadım	3629312	4127498		9
+Nizip Ticaret Odası	İstasyon Cd. No:2, Nizip	3778903	3700584		9
+Aytac İnşaat Ticaret Bilişim	Atatürk Cd. No:36, Ezine	2634091	3978600	33	9
+Fethiye Ticaret ve Sanayi Odası	144. Sk. 119/1, Fethiye	2912157	3662106		4
+Antalya Ticaret ve Sanayi Odası	Gazi Bulvarı 481, Kepez	3075917	3690208		9
+Mersin Ticaret ve Sanayi Odası	Çankaya Mh. Atatürk Cd. MTSO Hizmet Binası Kat:3, Akdeniz	3462799	3679568	10	9
+Michelin - Servet Ticaret Euromaster	Çilek Mah. Tırmıl Sanayi Sitesi, 63125. Sok, Mersin	3466694	3683732	28	9
+Süperform Matbaacılık Sanayi ve Ticaret A.Ş.	8-12 5619. Sokak, Bornova	2718538	3842551		9
+Nazilli Ticaret Borsasi Otel	Hürriyet Cd No: 448, Nazilli	2832550	3788413	4	9
+Turgutlu Ticaret Ve Sanayi Odasi	Fatih Cd. No:2, Turgutlu	2772178	3849403		9
+Bursa Ticaret ve Sanayi Odası	Mavi Caddesi 5, Nilüfer	2896319	4024452		9
+Kırcılar Ticaret Meslek Lisesi	Kestane Sk. No:50, Osmangazi	2907500	4021230	10	9
+Pressan Madeni Eşya San. Ve Ticaret A.Ş.	16 Hadımköy Yolu Caddesi, Esenyurt	2862643	4103859		9
+Doğancam Mamulleri Sanayi ve Ticaret	Ali Gülmez Cd. No:6, Avcılar	2870119	4101225		9
+İstanbul Dünya Ticaret Merkezi	Atatürk Havalimanı 10, Bakırköy	2883067	4098562		9
+Istoc Oto ve Ticaret Merkezi	Göztepe Mh.İstoç 3.Cad.No:3d, İstanbul	2883378	4106628	33	9
+Öztaş Çorap Sanayi ve Ticaret A.Ş.	Mercedes Bulvarı 7, Esenyurt	2865226	4107908	33	9
+Türkiye İş Bankası Konya Ticari	Ankara Cd. No:226, Karatay	3252782	3792414	12	9
+Usak Ticaret ve Sanayi Odasi	No:1, Odalar Caddesi, Uşak	2944016	3867710		9
+Tavşanlı Ticaret ve Sanayi Odası	Arifağa Sokak No:2, Tavşanlı	2949360	3954281		9
+Eskişehir Ticaret ve Sanayi Müzesi	Işıklar Sk. No:7, Odunpazarı	3052321	3976490	21	9
+Michelin - Sivişoğlu Ticaret Euromaster	6140 Sok yeni sanayi sitesi No.1, Kocasinan	3543928	3873619	28	9
+Nelpa Demir Ticaret Sanayi	Vila Sk. No:4 D:9, Osmangazi	2908503	4021377		9
+İnegöl Ticaret ve Sanayi Odası	OSB 1. Cadde, İnegöl	2949857	4009243		9
+Namet Gıda Sanayi ve Ticaret A.Ş.	Fevzi Çakmak Cd. No:132, Çayırova	2940672	4083786		9
+Halkbank İmes Ticari Şubesi	Yukarı Dudullu Mah. Necip Fazıl Bulv. Keyap Çarşı Sit. No:44 Daire:20, Ümraniye	2915809	4100348	12	9
+Bilecik Ticaret İl Müdürlüğü	Dumlupınar Boulevard No:151, Bilecik	2997724	4015538		9
+Rüzgaras Metal Sanayi ve Ticaret	RÜZGARAS METAL SANAYİ, 1242 Sk No:7, Erenler	3041213	4074784		9
+Ankara Ticaret Odası İlkokulu	Adres :, 1105. Sk. No:2, Keçiören	3286739	4001070	10	9
+Michelin - Set Ticaret Euromaster	Küçük Sanayi Sitesi 1. Blok, Adıyaman	3821882	3773713	28	9
+Şanlıurfa Ticaret ve Sanayi Odası	Adalet Caddesi 9, Haliliye	3880092	3715770		9
+Michelin - Kıvanç Ticaret Euromaster	Sanayi Sitesi Gündoğdu Cad, Elazığ	3924585	3866718	28	9
+Elazığ Ticaret ve Sanayi Odası	Şht. Krgnrl. Hulusi Sayın Caddesi 117, Elazığ	3916738	3867412		9
+Macka Ticaret Meslek Lisesi	Maçka Cad	3961794	4080493	10	9
+Trabzon TİCaret Ve Sanayİ Odasi	Pazarkapı Mahallesi, Orhan Karakullukçu Bulvarı, No:85, Ortahisar	3971964	4100884		9
+Van Ticaret Ve Sanayi Odası	İskele Caddesi 83, İpekyolu	4338723	3850539		9
+Garanti BBVA Antalya Ticari Şubesi	Tarım Mah. Aspendos Bulv. B Blok No: 84/A, Muratpaşa	3074320	3688939	12	9
+Kuveyt Türk Antalya Ticari Şubesi	Aspendos Blv. No: 69/E, Muratpaşa	3074135	3688931		9
+Garanti BBVA Izmir Ticari Subesi	Fevzi Paşa Blv No:1, Konak	2713155	3842264	12	9
+Garanti BBVA Beykent Ticari Şubesi	Gürpınar Yolu Cd No:6, Büyükçekmece	2862770	4101799	12	9
+Garanti BBVA Gebze Ticari Şubesi	Gebze OSB Mah. 1600 Sok. Kat:2 No:1601/11, Gebze Organize Sanayi	2942507	4084709	12	9
+Gumruk Ve Ticaret Bakanlıgı Egitim Tesisleri	Balıkhisar Köy İçi Küme Evleri No:792 Akyurt	3298240	4009909		9
+Ziraat Bankası Karabağlar İzmir Ticari Şubesi	Yeşillik Cd. No:416, Karabağlar	2713449	3837571	12	9
+Acar Muhendislik Sanayi ve Ticaret Limited Sirketi	Nazif Balkan Cd. 57/1 A, Lüleburgaz	2736329	4139268		9
+Knorr-Bremse Ticari Araç Fren Sistemleri Ltd. Şti.	2 Dikyol Sokak, Kadıköy	2906853	4099270		9
+Murat Ticaret Madeni Yag ve Yedek Parca	Karakaş Sk. No:42, Selçuklu	3251950	3793074	33	9
+Yıldırım Ticaret ve Anadolu İletişim Meslek Lisesi	Mimar Sinan Caddesi 1, Yıldırım	2912790	4018255	10	9
+Ziraat Bankası Gebze/Kocaeli Ticari Şube	Hacıhalil Mahallesi Atatürk Caddesi, Kocaeli	2943207	4079730	12	9
+Başaran Otomotiv Otelcilik Turizm İnşaat Sanayi ve Ticaret A.Ş.	Keykubat Blv. No:111, Alanya	3198933	3655718	27	9
+Cakirlar Matbaacilik Ambalaj Sanayi ve Ticaret Limited Sirketi	İkitelli Organize Sanayi Bölgesi Suleyman Demirel Bulvarı kısım, Başakşehir	2879643	4107410		9
+Hilal Metalurji Demir Celik ve Madencilik Enerji Sanayi Ticaret	Resul Sk. No:10, Karatay	3254717	3789612		9
+Yasar Ticaret	Tarihi Cezaevi, Cumhuriyet Cad, Karşısı No:6, Sinop	3514387	4202568	33	9
+Cahit Ticaret	Küçük Hamam Sk. No:16, Çanakkale	2640342	4014671	33	9
+Koseoglu Ticaret	Bayramyeri Belediye İşhanı No:101, Merkezefendi	2908460	3778476	33	9
+Güldeniz Ticaret	100 Yıl Blv Yavuz Apartmanı no:7/b, Muratpaşa	3069379	3689065	33	9
+Çöl Ticaret	663. Sk. No:13, Muratpaşa	3069360	3690369	33	4
+Bayramoglu Ticaret	Mahallesi, Sanayi Cd. No:89, Bahçelievler	2882322	4101146	28	9
+Duman Ticaret	Elvanlı Cd. Merkez Cami Altı No:2/D, Erdemli	3436589	3667491	33	9
+Kahraman Ticaret	pişkin ap altı kahraman Ticaret, 4102. Sk. no 1, Akdeniz	3461882	3679159	33	9
+Güneşler Ticaret	İhsaniye Mahallesi, Akdeniz	3462033	3680576	20	9
+Erkanlar Ticaret	Karlıdağ Cd. No:26, Yıldırım	2908956	4019455	33	9
+Oz Ticaret	4110. Sk. no:4-c, Tarsus	3488920	3691772	33	4
+Filinta Ticaret	5520. Sk. No:8, Torbalı	2735482	3818303		4
+Lider Ticaret.	Bekir Sakarya Caddesi 54, Torbalı	2736925	3815214	33	9
+Baştak Ticaret	278. Sk. 30/D, Aliağa	2697392	3880119	33	4
+Taskın ticaret	Kazım Paşa Caddesi 60, Kars	4309679	4060706	33	9
+Ozgur Ticaret	Bülent Ecevit Cd. No:14, Çan	2704981	4002779	33	9
+Özgür Ticaret	Görkem Sokak 4a, Çerkezköy	2800152	4127798		9
+Mascan Ticaret	Menteşe Caddesi 80C, Milas	2778025	3730512	33	9
+Soyak Ticaret	Mahallesi, İzmir Blv. 17/A, Efeler	2784179	3783793	33	9
+Aydin Ticaret	Cumhuriyet Cd. No:33, İnebolu	3376071	4197795	33	9
+Anıl Ticaret	Kenzi Cd. No:48, Şehzadeler	2742048	3861663	33	9
+Denktaş Ticaret	Arda 3206. Sokak No:2 45020, Şehzadeler	2742064	3861774	33	9
+Kısmet Ticaret	Atatürk Blv. NO:79, Efeler	2795807	3784976	33	9
+Aran Ticaret	Mithatpaşa Cd. No:69/B, Ödemiş	2797087	3822787	33	9
+Yargici Ticaret	5698/2. Sokak 4, Karabağlar	2713309	3838913	33	9
+Dalbudak Ticaret	Hürriyet Cd. No:26, Ödemiş	2797321	3822919	33	9
+Atasoylar Ticaret	EYNAL YOLU ÜZERİ, Simav	2897679	3910262		9
+Dinç Ticaret	Zahire İçi Sk, Karesi	2788692	3965408	33	9
+Elif Ticaret	Sakarya mahallesi Kıbrıs şehitler caddesi no:51A, Uluyol, Uluyol, Osmangazi	2906690	4019406	33	9
+Erol Ticaret	Baba Yusuflar Sk. no:3, Tavas	2906980	3757234	33	9
+Halil Ticaret	İstoç İSTOÇ, 1. Yol Sk. No:37 Z Blok, İstanbul	2883105	4106670	1	9
+Ümit Ticaret	Reis Caddesi 20, Melikgazi	3547480	3867717	33	9
+Seven Ticaret	Muhammed İkbal Caddesi 97, Karatay	3253226	3791300	33	9
+Koksoy Ticaret	İstasyon Cd. No:64, Bolvadin	3104789	3870807	33	9
+Aslım Ticaret	İnönü Cd. No:46, Akşehir	3141859	3835958	33	9
+Kilic Ticaret	MERKEZ, Vatan Cd. NO:134/B, Tepebaşı	3052976	3977649	33	9
+ŞAHİN Ticaret	Şok Market Alaplı Alialp, Ali Alp Caddesi 9A	3138376	4117789	33	9
+Özgün Ticaret	Fatih Cd. no:73 D:e, Erbaa	3656892	4066875		9
+Ilknur Ticaret	Kız Bakkal, Mücahitler Caddesi 7.5 Durak, Karşısı No:241/A, Seyhan	3529635	3701955	33	9
+Molu Ticaret	Osman Kavuncu Blv. no:446, Melikgazi	3537816	3875562	14	9
+Aras Ticaret	"Tepe Mahallesi Otobüs Durağı, Dersaadet Caddesi 38E", Tuzla	2932340	4086138		9
+Aslan Ticaret	185. Cadde 24A, Sincan	3257370	3997102	33	9
+Ensar Ticaret	Cuma Camii, Poyraz Sk. No:6/A Altı, Sincan	3257958	3998929	33	9
+Memigüven Ticaret	Avcılar Sk. No:2/A, Sapanca	3026698	4069112	33	9
+Citak Ticaret	İvedik, HURDACILAR SİTESİ 381O, CADDE C8 BLOK NO 10, Yenimahalle	3276195	4001611	28	9
+Kadakoglu Ticaret	Tornacılar Sk. No:55, Sungurlu	3441063	4017650	33	9
+Ersevim Ticaret	sakarya/serdivan, Mehmetçik Sk. no:90	3037191	4076959	33	9
+Özçetin Ticaret	İNÖNÜ CADDESİ ALTINKEPÇE ÇARŞISI NO:10, Karabük	3261775	4119408	33	9
+Sahi Ticaret	çayırbaşı mahallesi 110, yıl caddesi, Vezirköprü	3544990	4114351	17	9
+Genç Ticaret	73082 Nolu Cad No:1, Şehitkamil	3740595	3706577	33	9
+İntexstar Ticaret	Ahmet Arif Bulvarı 42, Batman	4113283	3788788	33	9
+Ozcakirlar Ticaret	Leylak Sk. No:1, Giresun	3837580	4091190	33	9
+Çanakkale Ticaret Borsası	Atikhisar Cad. No:108, Çanakkale	2643579	4014970		9
+Oto Erdem Ticaret	Keşan	2663024	4085564	33	4
+Edirne Ticaret Borsası	Büyükdöllük Yolu Üzeri Sokak 7, Edirne	2656364	4171207		9
+Azim Ticaret Mağazaları	Mimarsinan Mah.Hasan Fehmi Boztepe Caddesi No: 155/Z Manavgat Antalya	3142233	3679119	33	9
+Mersin Ticaret Borsası	154. Cadde 12, Akdeniz	3465855	3681481		9
+Kuşadası Ticaret Odası	Kuşadası	2726151	3785189		4
+Tarsus Ticaret Borsası	3294 Sok No:1, Tarsus	3492834	3691969		9
+Edremit Ticaret Odası	Menderes Blv. No:45, Edremit	2702007	3958979		9
+Menemen Ticaret Odasi	Ertuğrul Caddesi 12, Menemen	2706920	3860928		9
+Ege Endüstri ve Ticaret AŞ	Ege Endüstri İç Yolu, Bornova	2724915	3843805		9
+Magmaweld Uluslararası Ticaret A.Ş.	Gaziler Cd. D:23, Yunusemre	2735388	3862527		9
+Manisa Ticaret Borsası	Borsa Caddesi 20, Şehzadeler	2743522	3861274		9
+Uslular Uygun Ticaret	Karasörcüler Sk. No:11, Menteşe	2837053	3721720	33	9
+Detay Kahve San Ticaret As	2685 Sok No:6, Esenyurt	2863618	4104082	2	9
+Hayrabolu Ticaret Borsası	Kahya Mah. Prof.Dr. Erhan Tabakoğlu Cad. No:1, Hayrabolu	2711119	4120955		9
+Kırklareli Ticaret Borsası	Babaeski Yolu 42, Kırklareli	2721518	4171981		9
+Bilgiyi Ticarileştirme Merkezi	Fulya, Yeşilçimen Sokağı Bağımsız Bölüm 12/430, Şişli	2899832	4105670		9
+Maslak Ticari/İstanbul	Maslak Mahallesi Eski Büyükdere Caddesi No:37/4 SARIYER, İSTANBUL	2902102	4110888	12	9
+Denizli Ticaret Borsasi	Kayalık Cd. Uluçarşı İş Merk D:3, Pamukkale	2908632	3778253		9
+Konya Ticaret Odası	Vatan Caddesi 1, Selçuklu	3248716	3787605		9
+Taspinar Tarim Ticaret	Yaş Meyve Sebzeciler Sitesi, 10515. Sk. No:4, Karatay	3252261	3791348		9
+Motor Sanayi Ticaret	10. Sokak 11, Kütahya	2997249	3942973	33	9
+EL-İŞ Ticaret	Gürman Sokak 44A, Odunpazarı	3052403	3977285	33	9
+Eskişehir Ticaret Borsası	Borsa Blv No:21, Odunpazarı	3055639	3976738		9
+Karaman Ticaret Borsası	Abdullah Sabri Ülgen Caddesi 2, Karaman	3322022	3719437		9
+Adana Ticaret Borsası	Atatürk Cad, Seyhan	3532498	3699349		9
+Golbası Ticaret Merkezi	Yıldız İletişim, Ankara Caddesi 112, Gölbaşı	3280568	3979247	33	9
+UZAY Elektronik - Ticaret	Cumhuriyet Caddesi 20A, Elmadağ	3322867	3992068	33	9
+Çelik Otomotiv Ticaret	Tamirciler 1. Sk. No:40, Beypazarı	3191602	4015827	33	9
+Erdoğan Öner Ticaret	Saray Bosna Caddesi 12, Adapazarı	3039322	4077552	33	9
+Şahin Ünsal Ticaret	Yeni Mahalle Sadri Artunç Caddesi, Konak Çarşısı No:107, Safranbolu	3267735	4125406	33	9
+Diyarbakır Ticaret Borsası	Bağlar	4013106	3791636		4
+Ordu Ticaret Borsası	Süleyman Felek Cd. No:101, Altınordu	3788186	4098333		9
+HCA ATAY Ticaret.	Atatürk Caddesi 468/g, Rize	4048997	4103711	33	9
+Zafer TİCaret Erzurum	Samih Kobal Caddesi 3, Yakutiye	4126985	3991132	33	9
+Van Ticaret Borsası	Erciş Yolu, Tuşba	4336859	3851741		9
+Edirne Ticaret ve Sanayi Odası	Atatürk Caddesi 1, Edirne	2657516	4166594		9
+Vestel Datça Güngörler Ticaret	Atatürk Caddesi 46, Datça	2768545	3672439	33	9
+Acarlar Ticaret Sanayi ve Turizm A.Ş.	Atakent Mah. Şehit İlbey Sok. No:3/A Dalaman, Muğla	2881070	3679794	33	9
+Çakırlar Can Durmaz Ticaret	Medrese Sokak 11A, Konyaaltı	3056779	3687090	33	9
+Simge Optik Malzemeleri Ticaret	Güllük Cd. No:57 A, Muratpaşa	3069548	3688956	33	9
+VakıfBank Antalya Ticari Şubesi	Muratpaşa/Antalya	3072781	3688694	12	9
+Alanya Ticaret Ve Sanayi Odasi	Atatürk Bulvarı 19, Alanya	3199944	3654350		9
+Serdal Ticaret Motosiklet&Bisiklet	Cengiz Topel Cd. No:128, Akdeniz	3461435	3679797	33	9
+ÖZ cengiz boya ticaret	Sanayi sitesi G32 blok no 15 159.cad 5674.sok dükkan no 15. H, Akdeniz	3464665	3681664	33	9
+Cimsa Cimento Sanayi Ve Ticaret	Tekke Cad, Akdeniz	3476309	3686964	33	9
+Tarsus Ticaret Ve Sanayi Odası	3416. Sokak 37, Tarsus	3489631	3691553		9
+Spot Tekstil Sanayi ve Ticaret AS	10002. Sokak, Aosb No: 10, Çiğli	2704780	3848633		9
+Ephesus Ticaret Beko Alaybey	Şehit Asım Aksoy Caddesi 21A, Karşıyaka	2712437	3846042	33	9
+Arçelik Burhaniye Korkut Ticaret	Hürriyet Cd. No:23B, Burhaniye	2697679	3950086	33	9
+Teknojet Makina Sanayi Ve Ticaret	5627/2. Sokak 32, Bornova	2718549	3842866	33	9
+Yapı Kredi - Dokuzeylül Ticari	Kemalpaşa Mahallesi Kemalpaşa Caddesi No:288A, İzmir	2725277	3843892	12	9
+Beser Balatacilik Sanayi ve Ticaret AS	Ankara Cd. No: 309, Bornova	2725250	3845755	2	9
+Aydın Ticaret Odası İlkokulu	İsmet Sezgin Blv No:11, Efeler	2782254	3785000	10	9
+Manisa Ticaret ve Sanayi Odası	Mimar Sinan Bulvarı 127, Yunusemre	2741002	3861638		9
+Jantsa Jant Sanayi ve Ticaret A.Ş.	Cadde No:, Organize Sanayi Bölgesi D:59-58/1, Efeler	2798499	3785601		9
+Muğla Ticaret ve Sanayi Odası	Zübeyde Hanım Caddesi 3, Menteşe	2835910	3720823		9
+Gönen Ticaret Odası MTAL	Kurtuluş Mahallesi Şehit Kaymakam Rahmi Bey Caddesi, Gönen	2766253	4010279	10	9
+Gönen Ticaret Odası MTAL	Kurtuluş Mahallesi Şehit Kaymakam Rahmi Bey Caddesi, Gönen	2766087	4010331	10	9
+Salihli Celik Ticaret Magazasi	Kurudere Cd. no:24, Salihli	2813905	3848439	33	9
+Bosch Güneş Ticaret Emek	Turgut Özal Cd. No:52, Osmangazi	2896127	4025711	33	9
+Medical Industry Set ve Ticaret AS	Mareşal Fevzi Çakmak Cd. No:18, Esenyurt	2863402	4104438	6	9
+Yapı Kredi - Sefaköy Ticari	Beşyol Mahallesi 1. İnönü Caddesi No:4, İstanbul	2879712	4099603	12	9
+Bahcelievler Ticaret Meslek Lisesi	Necati Üçler Cd. No:22 D:24, Bahçelievler	2885413	4101323	10	9
+NEKO OTOMOTİV Sanayi ve Ticaret A.Ş.	Çınar Cd. No:8, Bağcılar	2881252	4102261	33	9
+Elso Kimya Sanayi ve Ticaret	Doğu Sanayi Sitesi D:11 Blok No:9, Bahçelievler	2882077	4101963		9
+Aran Ticaret Arçelik Havsa	Fatih Caddesi 145, Havsa	2682330	4154850	33	9
+Anadolu Ticaret Meslek Lisesi	Gazneliler Caddesi 85, Dulkadiroğlu	3693208	3759280	10	9
+Kırklareli Ticaret ve Sanayi Odası	Karakaş Bey Sk. Ticaret ve Sanayi Odası No:10, Kırklareli	2722271	4173476		9
+Erax Sanayi Dış Ticaret	Numunebağı Caddesi 44, Bayrampaşa	2891617	4103497	33	9
+Topkapı Endüstri Malları Ticaret A.Ş.	Millet Caddesi 180, Fatih	2892846	4101796	10	9
+İstanbul Ticaret Odası - İTO	Şeyhülislam Hayriefendi Caddesi 12, Fatih	2897410	4101685		9
+Tekin Döviz ve Altın Ticaret A.Ş.	Nadide Sokak 20B, Güngören	2889079	4100955	12	9
+Tezmaksan Makina Sanayi ve Ticaret A.Ş.	Abdi İpekçi Caddesi 129, Bayrampaşa	2891153	4104268		9
+Sanka Ticaret Tekstil İnşaat	Oruçreis Mah. Ticaret Cad. Giyimkent Sit. B116A No:153/A, Esenler	2887346	4107087	33	9
+Maksem Yapı Sanayi Ticaret AŞ	İmrahor Cd. Kervansaray Sk. Maksem İş Mrk. No: 30 Sütlüce, Beyoğlu	2894962	4106242		9
+Eymenler Group Elektronik Ticaret	Şht. Er Cihan Namlı Cd No:7 D:B, Şişli	2899853	4106799		9
+Burdur Ticaret ve Sanayi Odası	Burdur Ticaret ve Sanayi Odası - Yeni Mah. Şehit Teğmen Halil	3029112	3772353		9
+VakıfBank Maslak Ticari Şubesi	Reşitpaşa Mahallesi Büyükdere Caddesi No:223/C Sarıyer/İstanbul	2901867	4110831	12	9
+Nesa Tekstil Sanayi ve Ticaret AS	Nevzat Koru Cd. No:6, Honaz	2924807	3781478		9
+Isparta Ticaret ve Sanayi Odası	Süleyman Demirel Bulvarı, 102. Cadde Isparta Ekonomi Kampüsü No:185	3053721	3780200		9
+Gunes Trafo Transformator San Ve Ticaret As	Kaymaklı Sokak 1, Selçuklu	3251768	3793011	33	9
+Tepe Asansör Sanayi ve Ticaret Ltd. Şti.	33. Cadde 12, Odunpazarı	3069225	3975823		9
+Kütahya Ticaret ve Sanayi Odası	Bekir Sıtkı Paşa Caddesi 37, Kütahya	3002217	3939864		9
+Afyonkarahisar Ticaret ve Sanayi Odası	2078. Sokak 10E, Afyonkarahisar	3045888	3878865		9
+Ankara Ticaret Merkezi Plazası	Ankara Ticaret Merkezi, 1450. Sokak 1E, Çankaya	3281192	3989913		9
+Halkbank Başkent Ticari Şubesi	Arjantin Cd. No:13/A Kat:1, Çankaya	3286535	3989839	12	9
+Orhangazi Ticaret ve Sanayi Odası	Bursa Yalova Yolu Caddesi 40, Orhangazi	2930334	4047615		9
+Kartal Ticaret Meslek Lisesi	Doğu Cd. No:31, Kartal	2917667	4090512	10	9
+İznik Ticaret Ve Sanayi Odasi	İznik Belediyesi, Kılıç Arslan Caddesi 97	2972061	4042928		9
+Arçelik Bayisi / Muzaffer Ticaret	Mehmet Yavuz Caddesi 57A, Beykoz	2909545	4113472	19	9
+ASAŞ Alüminyum Sanayi ve Ticaret A.Ş.	Asaş İş Merkezi, ASAŞ Alüminyum Sanayi ve Ticaret A.Ş. Rüzgarlı Bahçe, Beykoz	2909644	4109214		9
+Anadolu Mermer Sanayi Ticaret AŞ	Mermerciler Cd. No:6, Çekmeköy	2923743	4102050		9
+On TİCaret Yapi Dekorasyon	1453. Sk. NO : 18, Yenimahalle	3273051	3998925		4
+Ikiz Ticaret Mondi Home	şentepe kaletepe mah ünsal sok no:4/a, Yenimahalle	3279324	3998275	33	9
+Kocaeli Ticaret Il Mudurlugu	Gazi Mustafa Kemal Blv. No:114/3 D:4, İzmit	2996079	4076750		9
+VakıfBank İzmit Ticari Şubesi	Karabaş Mahallesi Ankara Karayolu Caddesi No:79/3 İzmit/Kocaeli	2993890	4076248	12	9
+Yapı Kredi - Kocaeli Ticari	Körfez Mahallesi Ahmet Ergüneş Sokak No:13, Kocaeli	2994719	4076396	12	9
+Obal Aluminyum Sanayi ve Ticaret AS	Obal Sokak No 5, Ereğli	3144912	4120636		9
+Devrek Elmacıksu Yeşilbaşlar Ticaret	Yeşil Başlar Sk, Devrek	3195839	4122044		9
+Karabük Ticaret ve Sanayi Odası	Kemal Güneş Caddesi 139, Karabük	3261731	4119576		9
+ŞAnverdİ TİCaret İNŞAat Yapi	Rıfat Bahadırlı Cd. No:58, 31500, Reyhanlı	3657630	3626886		9
+Osmaniye Ticaret ve Sanayi Odası	9546. Sk. No:70, Osmaniye	3623624	3706496		4
+Meray Yağ Sanayi ve Ticaret A.Ş.	Gümüşhacıköy Asfaltı 2. Km, Merzifon	3543309	4086393	4	9
+Altmisdortoglu Ticaret Bartın Siemens	155. Cadde 26, Bartın	3233747	4163025	33	9
+Çaycuma Ticaret ve Sanayi Odası	Atatürk Bulvarı 38, Çaycuma	3207709	4142689		9
+Malatya Ticaret ve Sanayi Odası	Buhara Bulvarı No:195, Battalgazi	3830830	3835069		9
+Batman Ticaret ve Sanayi Odası	İnsan Hakları Blv. No:3, Batman	4113142	3789639		9
+Rize Ticaret ve Sanayi Odası	Atatürk Cd. 474a, Rize	4052456	4102443		9
+Yaylaci Ticaret Bosch ve Vestel	Atatürk Cd, Ardeşen	4099015	4119200	33	9
+Cimenler Otomotiv Ticaret Ve Sanayi	Erzurum-Tortum Yolu NO:94, Yakutiye	4128569	3993778	33	9
+Sirnak Ticaret ve Sanayi Odasi	Şht. Üst Teğmen Mehmet Esin Cd. No:16, Şırnak	4245681	3751976		9
+Iğdır Ticaret ve Sanayi Odası	Nihat Polat Caddesi 14, Iğdır	4405217	3992614		9
+Abalioglu Yag Sanayi Ve Ticaret A S	Ögretmenler Mah, Akdeniz	3485873	3690205	33	9
+İmpo Motor Pompa Sanayi ve Ticaret A.Ş.	Zeki Öztaş Caddesi 58, Torbalı	2726806	3822576		9
+Ege Hazır Gıda Sanayi ve Ticaret A.Ş.	İzmir Aydın Karayolu, Kabakulak Mevkii, 2588. Sk. No:5 1, Torbalı	2734645	3819811		9
+Agro Servis Dis Ticaret A S	Karaköy Karanfil Sokak 2, Aliağa	2692392	3873438		9
+Matas Gida Makinalari Sanayi ve Ticaret AS	Eflatun Cd. No:14, Nilüfer	2892728	4017403		9
+Orfa Endustriyel Mamuller Sanayi ve Ticaret	Nilüfer Ticaret Merkezi, 64. Sk. No: 18/20	2893579	4020964		9
+ELMAS Ticaret / Bebe Çocuk Giyim	Agora Sk. No.:2G, Kuyucak	2846227	3791351	33	9
+Kükürtlü Ticaret ve Sanayi Odası İlkokulu	Kükürtlü Cd. No:25 D:1, Osmangazi	2902494	4020605	10	9
+Ergin Ağaç Ticaret Meslek Lisesi	İnönü Cad. No:11, Osmangazi	2907456	4019588	10	9
+Altan Yildiz Tarim Sanayi ve Ticaret A.S.	ÇINARLI MAH. HÜKÜMET CADDESİ NO:216 SÜLEYMANPAŞA/TEKİDAĞ	2749991	4097626		9
+Enkay Moda Konfeksiyon Sanayi ve Ticaret AS	Merkez Mah.29 Ekim Cad, Sedir Sk. No:8/1, Bahçelievler	2881835	4101823		9
+Çorlu Ticaret Borsası Ve Anadolu Lısesı	Esentepe Mah, Çorlu	2784021	4115344	10	9
+Halic Oto Ticaret Ve Sanayi A.S. Fiat	İstanbul Cd. No:10, Çorlu	2785142	4114597	33	9
+Mesan Metal Alüminyum Sanayi ve Ticaret A.Ş.	Metin Oktay Cd. NO:8/1, Arnavutköy	2863511	4115089		9
+Al Nalburiye Hırdavat Ticaret Ve Sanayi	Kürekçiler Caddesi No:11, Beyoğlu	2897388	4102243	33	9
+Simeks Medical Systems Sanayi ve Ticaret A.S.	Suna Sk. No:7, Beşiktaş	2903459	4107511		9
+Hantaş Hidrolik Makine Sanayi Ticaret AŞ	Atabey Sk. No:9, Selçuklu	3251178	3792257		9
+Ziraat Bankası Eskişehir Ticari Şube	75.yıl (sultandere) Mahallesi Teksan İdari Küme Evleri No:64B, Eskişehir	3062748	3973935	12	9
+Genç Değirmen Makinaları Sanayi ve Ticaret AŞ	Ankara Cd. No:245, Selçuklu	3261587	3800997		9
+DenizBank Adana Ticari Merkez Subesi	Atatürk Cad. Semih Rüstem İş Merkezi B Blok No:18/1 D:301, Seyhan	3532450	3699570	12	9
+Adana Ticaret Borsasi Anadolu Lisesi	82113. Sk. No:1, Çukurova	3528836	3705790	10	4
+Adana Ticaret Odası Anadolu Lisesi	"Mithat Özsan Bul Balcalı Kavşağı, Yüreğir Merkez"	3534968	3703252	10	9
+Ankara Aydınlıkevler Ticaret Meslek Lisesi	Aydınlıkeler Irfanbaştuğ Cad, Keçiören	3286979	3996294	10	9
+Istanbul Ticaret Universitesi Kucukyali Kampusu	İnönü Cd. No:4, 34854, Maltepe	2911945	4095290	11	9
+Akcelik Demir Celik Sanayi ve Ticaret AS	Taysad OSB, 4. Cd. No:10, Çayırova	2941047	4086164		9
+Elkar Dış Ticaret Motorlu Araçlar	İlham Sokak 68-70, Sultanbeyli	2927673	4098587	33	9
+Sakarya Ticaret ve Sanayi Odası - SATSO	Şehit Onbaşı Zekeriya Gözyuman Caddesi 27A, Arifiye	3041318	4073364		9
+Samsun Ticaret Ve Sanayi Odasi Ortaokulu	Gezi Cd. No:16, İlkadım	3633305	4130736	10	9
+Nizip Ticaret Borsasi Anadolu Lisesi	Cumhuriyet Cd. No:115, Nizip	3779179	3699724	10	9
+Ziraat Bankası Şanlıurfa Ticari Şube	Paşabağı Mahallesi Adalet Caddesi No: 9 A / 1 63040 Haliliye Şanlıurfa	3880084	3715785		9
+Mina Galvaniz Sanayi ve Ticaret AS Fabrika	Elazığ Yolu 22. KM, Organize Sanayi 2. Etap 15.Cadde 106 Ada No:11, Yenişehir	4006151	3807521		9
+Ziraat Bankası Trabzon Ticari Şube	Fatih Mahallesi Devlet Sahil Yolu Caddesi No: 317 B 61040 Ortahisar, Trabzon	3969214	4100203	12	9
+Cizre Sanayi ve Ticaret Odası Başkanlığı	Belediye Cd. No:25, Cizre	4219285	3732617		9
+Türkiye İş Bankası - Bornova Ticari/İzmir Şubesi	Mustafa Kemal Cd. No:95B, Bornova	2720637	3846174	12	9
+Parma Reklam Sanayi Ticaret Limited Sirketi	Belediye Cd. No:54, Salihli	2813464	3848463		9
+Oerlikon Balzers Kaplama Sanayi Ve Ticaret Limited Sti	NOSAB No16/A Ihlamur Caddesi, Nilüfer	2892751	4024376		9
+Semih Makina Sanayi Takim Tezgahlari Ticareti	48/D, 637. Sk, Nilüfer	2893426	4020833		4
+Maktem Makina Sanayi ve Ticaret Limited Sirketi	Kıbrıs Şehitleri Cd. 63/A, Osmangazi	2906599	4019442	33	9
+Bursa Uludag Gumruk Ve Ticaret Bolge Mudurlugu	"Organize Sanayi Bölgesi, Sarı Cadde, No: 1 / A", Nilüfer	2896877	4023608		9
+Elopar Elektrik ve Otomotiv Parçaları Sanayi Ticaret A.Ş.	Kavaklı Caddesi 13, Beylikdüzü	2865246	4098877		9
+Telsa İletişim Ticaret ve Sanayi Limited Şirketi	D100 karayolu Cumhuriyet mh İstanbul Qutlet Park İş merkezi Kat 4, Büyükçekmece	2863169	4101812	33	9
+Zehra Mustafa Dalgic Ticaret Meslek Lisesi	Şht. Özcan Demirci Cd. No:40, Küçükçekmece	2879020	4099180	10	9
+Garanti BBVA Dünya Ticaret Merkezi Şubesi	Yeşilköy Mah. Atatürk Cad. İDTM Blokları No: 10 D: 74-75, Bakırköy	2883208	4098551	12	9
+Klüber Lubrication Yağlama Ürünleri Sanayi ve Ticaret A.Ş. Türkiye	Organize Sanayi Bölgesi Karaağaç Mahallesi Atatürk Caddesi 10. Sokak, Kapaklı/Çerkezköy	2795548	4129951		9
+Ziraat Bankası İkitelli/İstanbul Ticari Şube	İkitelli Osb Atatürk Bulvari No: 68 34490 Başakşehir İstanbul	2881031	4107558	12	9
+Zeria Tekstil Sanayi ve Dİs Ticaret Limited Sti	M.nesih Özmen Mahallesi Fatih Caddesi Yildirim Sokak No 21/A, Gungoren - Merter	2888443	4101022		9
+Zeytinburnu 100. Yıl Ticaret Meslek Lisesi	Balıklı Kazlıçeşme Yolu Sokak 61, Zeytinburnu	2891567	4099970	10	9
+Vali Hayri Kozakcioglu Ticaret Meslek Lisesi	Arife Sokağı No:2, Kağıthane	2897732	4109183	10	9
+Mehmet Ali Büyükhanlı Ticaret Meslek Lisesi	İETT Blokları Yolu Sokak 36, Beşiktaş	2903244	4107624	10	9
+Çalışır Ayakkabi Sanayi ve Ticaret Limited Şirketi	Fevzi Çakmak Mahallesi Aykent Aykent, 10719. Sk. Ayakkabıcılar Sanayi, Karatay	3253831	3792611	33	9
+Ziraat Bankası Adana Osb Ticari Şube	Acıdereosb Turgut Özal Bulvari No: 9 01350 Sarıçam Adana	3559280	3697258	12	9
+Yaşar Ticaret Tüp Ve Atakaş Kömürleri Bayii	PTT Caddesi 46, Ceyhan	3580995	3702284	33	9
+Gumruk Ve Ticaret Bakanlıgı Ek Hizmet Binası	Gazi Mustafa Kemal Bulvarı 4, Çankaya	3285269	3992125		9
+Aydın Ticaret İdaş Yatak ve Halı Bayi	Şht. Cüneyt Yıldız Cd. No:44, 16580, Gürsu	2918761	4021634	33	9
+Liebherr Makine Ticaret Servis Limited Şirketi	17 Katip Çelebi Caddesi, Tuzla	2926989	4087185		9
+Kartal Bombe ve Basınçlı Kaplar Sanayi ve Ticaret A.Ş.	Ceyhan Caddesi 25, Gebze	2950483	4080235		9
+Nezih Kitap Kırtasiye Sanayi Ve Ticaret A S	Ahmet Tevfik İleri Caddesi 17, Ümraniye	2911241	4102864		9
+Çankaya Plastik Sanayi Ticaret Limited Şirketi	Ağrı Cd. No:114, Sultanbeyli	2930954	4095961		9
+Ziraat Bankası Ostim/Ankara Ticari Şube	Ostim Mahallesi 100.Yıl Bulvari No: 102 06374 Yenimahalle Ankara	3274721	3997126	12	9
+Harman Ticaret Av Bayii-Anahtarcı-Bıçakçı	cumhuriyet caddesi, Turhal	3608861	4038571	33	9
+ETS SÜZGÜNLER ELEKTRONİK EŞYA TİCARET LİMİTED ŞİRKETİ	YUKARI ZAFERİYE MAH. ÖNDER CAD. SARAÇOĞLU APT. SİT. NO:7A KEŞAN/EDİRNE	2663210	4085180	33	9
+KALE Yapı Ticaret A Plus Concept Mağaza	Hüseyin Okan Merzeci Bulvarı 138, Yenişehir	3457407	3678481		9
+Biga Mavi Cam Sanayi Ticaret Limited Şirketi	27 sokak no 18, Biga	2725202	4023763		9
+Reta Mühendislik Depo Raf Sistemleri Sanayi ve Ticaret AŞ	Muradiye Organize Sanayi Bölgesi 10 sokak No:30 Muradiye, Yunusemre	2733977	3864157		9
+Yapı Kredi - Manisa Organize Sanayi Ticari Şube	Keçiliköy OSB Cumhuriyet Bulvari No:18, Manisa	2736476	3861636	12	9
+Engin Ticaret Mutlu Akü & Oto Klima Servisi	601. Sk, Salihli	2813855	3849039	33	4
+Gümülcine Kuru Kahve Sanayi ve Ticaret A.Ş. Bursa Şubesi	Cumhuriyet Cd. No:192, Osmangazi	2906027	4018614	2	9
+Üçsan Plastik ve Kalıp Sanayi ve Ticaret Limited Şirketi	Millet Cd. No: 16, Silivri	2810418	4107294		9
+Sena Bant Ve Ambalaj Ticaret Sanayi Limited Sirketi	Revani Çelebi Sokak 2, Fatih	2895683	4101606	33	9
+Aydın Teknik Otomasyon ve Endüstri Malzemeleri Ticaret Ltd.Şti.	Perpa Tv, Yüzer Havuz Sokak 1/B, Şişli	2897030	4106067	33	9
+Knorr Bremse Rayli Sistemler Turkey Sanayi ve Ticaret Ltd.	28 Anadolu Bulvarı, Yenimahalle	3277222	3995995		9
+Ertaş Raf Sistemleri Sanayi Ticaret Limited Şirketi	Turgut Özal Caddesi 47, Çayırova	2937988	4085821		9
+VEGA Seviye ve Basınç Ölçüm Cihazları Ticaret Limited Şti.	Y. Dudullu Mahallesi Barbaros Caddesi Şerifali Çiftliği No:12, Ümraniye	2915133	4100216		9
+Tecer Metal Sac Sanayi Ticaret Limited Sirketi	SOK NO : 19 A BLOK 101, Ümraniye	2916190	4100620		9
+Ziraat Bankası Dudullu Osb/İstanbul Ticari Şube	yukari dudullu Mahallesi keyap Caddesi no: 19 34775 ümraniye istanbul	2915819	4100354	12	9
+BMS Mobilya Dekorasyon Sanayi ve Ticaret Limited Sirketi	Atatürk Cd. No:41/B, Sancaktepe	2919709	4100814	33	9
+HHS Otomatik Kapı Sanayi ve Ticaret Limited Şirketi	Erenler Merkez Mahallesi 1210 Sokak No:12	3040699	4074448		9
+Ziraat Bankası İvedik Osb/Ankara Ticari Şube	İvedikosb 1476 Caddesi No: 8 / 5 06378 Yenimahalle Ankara	3274326	3999074	12	9
+Basatli Boru Profil Sanayi Ve Ticaret A Sirketi	Ali İslam Caddesi 84, Başiskele	2998019	4073770	1	9
+Mercan Teknoloji Makina Sanayi ve Ticaret Anonim Şirketi	5.Organize Sanayi Bölgesi 83511 Nolu Cad. No:12, Şehitkamil	3733510	3715469	33	9
+Güleryüz Ev Gereçleri Mobilya Sanayi ve Ticaret Limited Şirketi	Gülpare Sk. No:30 59030, Süleymanpaşa	2755282	4098118	33	9
+Ozyolu Ticaret BMW Yedek Parca Mercedes Yedek Parca	Yıldız Sanayi Sitesi 2. Blok No, D:1, Yenimahalle	3275108	3996310	33	9
+Ziraat Bankası Kestel Organize Sanayi/Bursa Ticari Şube	Ahmet Vefik Paşa OSB Mahallesi Bursa Caddesi	2920253	4019767	12	9
+ByOguzFurniture Orkun Dekorasyon Mobilya Sanayi ve Ticaret Limited Şirketi	Şen Sk. No:3 / A, Ümraniye	2914852	4101319	33	9
+Ali Alevcan İnşaat Gıda Sanayi Ticaret Limited Şirketi	Mabet Sokak 15A, Sultanbeyli	2929806	4094051		9
+GENÇLER PET. ÜRÜ. VE OTO. SANAYİ TURZ. TAAH. TİCARET LİMİTED ŞİRKETİ	Dağbeli Beldesi Mahallesi ( Ada:-, Pafta:-, Parsel:2176 ), DÖŞEMEALTI	3050666	3721984	14	9
+Cinar Kardesler Petrol Turizm Insaat Gida Sanayi Ticaret Limited Sirketi	Atatürk Caddesi, Turhal	3611433	4041836	14	9
+Umut Ticaret	Maaşkuyu Cd. No: 319/E, Şehitkamil	3741980	3706895	33	9
+Tokgöz Ticaret	Atatürk Cd. No:109, Çanakkale	2640834	4013908	33	9
+Çelik Ticaret	Abdi İpekçi Caddesi 28, Bornova	2720400	3842637	33	9
+Manga Ticaret	Hayrabolu Cd. No:8, Uzunköprü	2668608	4126885	33	9
+ÇAĞLar TİCaret	Toptancılar Sİtesi--Edirne	2661302	4169510	33	9
+Özkan Ticaret	Tugayoğlu Caddesi 13, Manavgat	3144377	3678754	33	9
+Ak Ticaret	Edirne	2655552	4168375	33	4
+Enginar Ticaret	Zindan Altı Sk. No:246, Edirne	2655284	4167155	33	9
+Olgun Ticaret	Cengiz Topel Cd. No: 85, Ortaca	2876561	3683556	33	9
+AYAZ Ticaret	Muhtar Akbekir Caddesi 92, Dalaman	2880137	3675919	33	9
+Yilmaz Ticaret	Efeler Blv. No:44	2782179	3784299	33	9
+Yılmaz Ticaret	Soğukpınar Mahallesi Adnan Kahveci Caddesi, Bilim Sk. No:4, Çekmeköy	2923401	4102150	33	9
+Yılmaz Ticaret	Cumhuriyet Cd, Karasu	3069032	4109439	33	9
+Kayhan Ticaret	466, Hürriyet Cd, Kepez	3062976	3689998	33	9
+Sarikaya Ticaret	Yeni Mahalle Şerbetçi Bulvarı, 542. Sk. No:3/D, Finike	3014658	3630003		9
+Erba Ticaret	914. Sk. no 26/B, Muratpaşa	3072580	3689088	33	4
+Cigdem Ticaret	Gazi Blv. NO:282/A, Muratpaşa	3071717	3691308		9
+Sahinler Ticaret	Burhaniye Mh. Kızılay Cad.No:17 Ceyhan-Adana manmaraş, Kızılay Cd.	3581275	3702632	33	9
+Kılıçoğlu Ticaret	Köroğlu Sk, Bolu	3162059	4073018	33	9
+Özdemir Ticaret	1615/5. Sk. No:14, Bayraklı	2716988	3847054	33	4
+Ozdemir Ticaret	Alanya Cd. No:1, Hadim	3245120	3698424	33	9
+Ozdemir Ticaret	ŞEHİT JANDARMA ER MUSTAFA GÖKSAL CADDESİ NO: 178/A, Yüreğir	3537104	3701422	33	9
+Etkin Ticaret	Eğriköprü Cd, Alanya	3203419	3654377	33	9
+Sinan Ticaret	İmtaş park işhanı, Tekin Sk. no.4, Kocasinan	3548515	3872400	33	9
+Kaplan Ticaret	Atatürk Cd, Kuşadası	2729551	3773384	33	9
+Kaplan Ticaret	Tekke Camii Yani, Eskibuğday Pazarı Sokak No:40/F, Şahinbey	3738788	3706126	33	9
+Sivriler Ticaret	Konacık Sanayi Sitesi A blok No:10, Konacık mah, Bodrum	2738333	3705625		9
+Serhat Ticaret	490. Sk. 34a, Karabağlar	2712149	3840220	33	4
+Ilgaz Ticaret	Karşıyaka	2713297	3846945	33	4
+Kuloğlu Ticaret	Atatürk Cd. No:58, Çan	2705408	4003047		9
+E-ticaret eğitimi	Manas Blv. Folkart Towers A Kule No:47/B K:26 D:2601, Bayraklı	2717634	3845449	10	9
+Bahriler Ticaret	Yıldırım Beyazıt Cd. No:259, Bornova	2719655	3844195	33	9
+Sargın Ticaret	Sanayi Sitesi No:117, Yenice	2725286	3992916		9
+Kaya Ticaret	Haliçi Kümeevler Sk. No:37, Ereğli	3405105	3751550	33	9
+Seray Ticaret	İstasyon Cd. No:32, Tire	2773019	3809184	33	9
+Pekcan Ticaret	Adnan Menderes Blv. 52/G, Efeler	2784455	3784269	33	9
+Gençgül Ticaret	25. Sokak 8A, Efeler	2784443	3784883	33	9
+Uyanik Ticaret	Güzelhisar Albay Şefik Cad, 36. Sk. No:6, Efeler	2784663	3783939		9
+Aydın Ticaret	Osman Dirik Cd. No:158, Torbalı	2742967	3810812	1	9
+Aydın Ticaret	Mimar Sinan mah. Üsküdar cad. Yedpa Ticaret Merkezi D cad. No:34, Ataşehir	2916348	4098400	28	9
+Deniz Ticaret	Kurtuluş Cd. NO:233, Yıldırım	2908951	4019123	33	9
+Yonca Ticaret	Ahmetkaratoprak Caddesi No:5, Gönen	2765519	4010159		9
+Uluborlu Ticaret	Cami Sk. No:11, Kiraz	2820579	3823011	19	9
+Uygun Ticaret	Kara Muğla Cd. 8/A, Menteşe	2837009	3721759		9
+İmam ticaret	Tavas	2895572	3761097		4
+Alanyalilar Ticaret LTD ŞTİ	81. Sk. NO:3, Karacabey	2835757	4021594	33	4
+Kuzenler Ticaret	Salih Tamcı Sk. No:11/A, Küçükçekmece	2877684	4099557	1	9
+Ümit Ticaret	216. Cd. No:40, Şahinbey	3732516	3703056	33	4
+Köşeli Ticaret	İstanbul, Arnavutköy	2838331	4140337	33	9
+Ekici Ticaret	Davutpaşa 1. Cd. No:14, Güngören	2887658	4102630	33	9
+Erdogan Ticaret	Cebeci Cd. No:173/A, Gaziosmanpaşa	2888785	4108739		9
+Albeni Ticaret	Gazi Caddesi 32, Bucak	3059321	3745496	33	9
+Şahlan Ticaret	SARAYLAR MAH. 2.TİCARİ YOL NO:49, Merkezefendi	2908684	3778544	33	9
+Zeynep Ticaret	Barış Cd. No:34, Pamukkale	2909288	3777354	33	9
+Armağan Ticaret	Cumhuriyet Kebap, 1744. Sokak 14, Isparta	3055177	3776450	33	9
+Sahinoglu Ticaret	Halil Kaya Gedik Bulvarı Çivril cad.3.yapi sok.no:23, Gubreciler, Uşak	2944233	3865090	33	9
+Şahinoğlu Ticaret	Reyhanlı	3656927	3627113	33	4
+Uzun Ticaret	Gazi Osman Paşa Cd. No:12, Vakfıkebir	3927636	4104763	33	9
+Varol Ticaret	Zübeyde Hanım Cd. No:16/A, Günyüzü	3181012	3938465		9
+Kas Ticaret	Melikşah Sk. No:20, Sarayönü	3241613	3825836	33	9
+Karabıyıklar ticaret	namık kemal mahelles eski cahı caddesi no 78 B ereğli konya	3404006	3752060		9
+Alikli Ticaret	İnönü Cd, Pozantı	3487374	3743256	33	9
+Güzel Ticaret	Niğde Cd, Çiftlik	3448629	3817507		9
+ÖZGÜN Ticaret	Osmangazi Sokak 20, Nevşehir	3470727	3862468	33	9
+Aldanmaz Ticaret	Emin Ağa Cd. No:44, 01020, Seyhan	3532800	3697669	33	9
+Ada Ticaret	Obalar Cd No:149/A, Seyhan	3531991	3698161	33	9
+DOĞAN Ticaret LTD. ŞTİ.	İbo Osman Caddesi 145, Seyhan	3531371	3702126	17	9
+Cakmakci Ticaret	Yahyalı	3535822	3810211	33	4
+Eroğlu Ticaret	Cumhuriyet Caddesi 27, Sorgun	3519281	3980944		9
+Yemenli Ticaret	Hacı Bayram Caddesi & Eti Zafer Sokak 1/B, Altındağ	3285748	3994271	33	9
+iLTER TiCARET	Şehit Mustafa Baş Caddesi 11, Altındağ	3287172	3996254	33	9
+ADC Ticaret	Sultaniye Caddesi 73B, Beykoz	2910889	4112720	33	9
+Ekmen Ticaret	Karadenizliler Mahallesi Fakülte Caddesi, Fasıl Sk. No:7, Başiskele	2996049	4074919		9
+Ozdemirel Ticaret	12. Blok D:4, Bolu	3162747	4073870	33	9
+Cantürk Ticaret	Gülyaz Caddesi 17, Pursaklar	3289713	4004170	19	9
+Kader Ticaret	Atatürk Blv. özlem apartmanı NO:15/B, Çankırı	3362049	4059935	33	9
+Aysu Ticaret	Kubbeli Cd. No:25, Çorum	3495155	4054522	33	9
+Yılmazlar Ticaret	Zile Caddesi 75, Alaca	3485023	4016940	33	9
+Milas Ticaret	İSTİKLAL MAH. ASEM MOBLYACILAR ÇARŞISI NO:24/49, Serdivan	3037140	4076973	33	9
+Dumanoğlu Ticaret	Ankara Cd. No 182/A, Adapazarı	3041554	4078370		9
+Hazel Ticaret	Org. Safter Necioğlu Blv. :16/A, Kilis	3713871	3671033	33	9
+Ofluoğlu Ticaret	Eğercili Mahallesi, Atatürk Bulvarı, Ulaş Sapağı No:214, Çarşamba	3657265	4123238	33	9
