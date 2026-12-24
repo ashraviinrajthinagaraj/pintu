@@ -46,14 +46,21 @@ export function systemsAt(list, lat, lng, pad = 0.01) {
 }
 
 // Docks with what's at each now: [{ id, name, lat, lng, bikes, ebikes, scooters, docks, renting }].
-export function stationsOf(info, status, types = new Map()) {
+// The painted spots where dockless firms want their bikes left (thousands of
+// them in Paris) are listed as "virtual" stations. They aren't docks: the bikes
+// on them are counted as in the street. For a scheme that doesn't list its
+// bikes one by one, a spot counts only while something is on it.
+const isSpot = (st) => st.is_virtual_station === true || st.is_virtual_station === 1;
+export const spotsOf = (info) => new Set((info?.data?.stations || []).filter(isSpot).map((st) => String(st.station_id)));
+
+export function stationsOf(info, status, types = new Map(), { listsBikes = false } = {}) {
   const now = new Map((status?.data?.stations || []).map((s) => [String(s.station_id), s]));
   const out = [];
   for (const st of info?.data?.stations || []) {
     const lat = Number(st.lat), lng = Number(st.lon);
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
     const s = now.get(String(st.station_id));
-    if (!s) continue;
+    if (!s || (listsBikes && isSpot(st))) continue;
     const counts = { bike: 0, ebike: 0, scooter: 0, cargo: 0, moped: 0, car: 0 };
     let typed = 0;
     for (const v of s.vehicle_types_available || []) {
@@ -67,6 +74,7 @@ export function stationsOf(info, status, types = new Map()) {
       counts.ebike = e;
       counts.bike = Math.max(0, all - e);
     }
+    if (isSpot(st) && !all && !typed) continue;
     const renting = s.is_renting !== false && s.is_renting !== 0 && s.is_installed !== false && s.is_installed !== 0;
     out.push({
       id: `gbfs:${st.station_id}`, name: textOf(st.name) || '', lat, lng,
@@ -78,9 +86,9 @@ export function stationsOf(info, status, types = new Map()) {
 }
 
 // Bikes and scooters left in the street, free to take: [{ lat, lng, kind, range }].
-export function vehiclesOf(json, types = new Map()) {
+export function vehiclesOf(json, types = new Map(), spots = new Set()) {
   const list = json?.data?.vehicles || json?.data?.bikes || [];
-  return list.filter((v) => !v.is_reserved && !v.is_disabled && !v.station_id && Number.isFinite(Number(v.lat)) && Number.isFinite(Number(v.lon)))
+  return list.filter((v) => !v.is_reserved && !v.is_disabled && (!v.station_id || spots.has(String(v.station_id))) && Number.isFinite(Number(v.lat)) && Number.isFinite(Number(v.lon)))
     .map((v) => ({ lat: Number(v.lat), lng: Number(v.lon), kind: types.get(v.vehicle_type_id) || 'bike', ...(Number.isFinite(v.current_range_meters) ? { range: v.current_range_meters } : {}) }));
 }
 
@@ -167,14 +175,16 @@ export async function bikesNear(center, { signal, server, fetchImpl = (...a) => 
   await Promise.all(rankSchemes(systems).slice(0, 8).map(async (sys) => {
     try {
       const types = sys.types ? typesOf(await feed(sys, sys.types, INFO_MS, opts).catch(() => null)) : new Map();
+      let spots;
       if (sys.info && sys.status) {
         const [info, status] = await Promise.all([feed(sys, sys.info, INFO_MS, opts), feed(sys, sys.status, FRESH_MS, opts)]);
-        for (const st of stationsOf(info, status, types)) {
+        spots = spotsOf(info);
+        for (const st of stationsOf(info, status, types, { listsBikes: !!sys.vehicles })) {
           const distance = haversine([center.lng, center.lat], [st.lng, st.lat]);
           if (distance <= NEAR_M) stations.push({ ...st, id: `${sys.id}:${st.id}`, distance, system: sys.name, kind: 'bicycle_rental' });
         }
       }
-      if (sys.vehicles) groups.push({ system: sys.name, vehicles: vehiclesOf(await feed(sys, sys.vehicles, FRESH_MS, opts), types) });
+      if (sys.vehicles) groups.push({ system: sys.name, vehicles: vehiclesOf(await feed(sys, sys.vehicles, FRESH_MS, opts), types, spots) });
     } catch { /* this scheme didn't answer; the others may */ }
   }));
   return { stations: stations.sort((a, b) => a.distance - b.distance), floating: floatingNear(groups, center), schemes: systems.map((s) => s.name) };

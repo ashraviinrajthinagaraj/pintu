@@ -66,7 +66,7 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
-  '0.10.86': {
+  '0.10.87': {
     ms: 'Pintu kini juga dalam bahasa Turki, Sepanyol, Rusia dan Arab, termasuk arahan suara dan carian suara. Nama Arab dan Ibrani di peta kini ditulis dengan betul, dan basikal sewa meninggalkan syarikat kereta sewa.',
     en: 'Pintu now also speaks Turkish, Spanish, Russian and Arabic, spoken directions and voice search included. Arabic and Hebrew names on the map are now written properly, and hire bikes leave out car-sharing firms.',
     zh: 'Pintu 现在也有土耳其语、西班牙语、俄语和阿拉伯语，包括语音导航和语音搜索。地图上的阿拉伯文和希伯来文地名现在显示正确，共享单车不再混入租车公司。',

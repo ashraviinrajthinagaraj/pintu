@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bikesNear, floatingNear, forgetBikes, kindOf, mergeBikes, rankSchemes, stationsOf, systemsAt, textOf, vehiclesOf, GBFS_BASE } from '../js/bikes.js';
+import { spotsOf, bikesNear, floatingNear, forgetBikes, kindOf, mergeBikes, rankSchemes, stationsOf, systemsAt, textOf, vehiclesOf, GBFS_BASE } from '../js/bikes.js';
 import { boxOf, csvRow, feedsOf, kindsOf, tilesOf } from '../scripts/gbfs-data.mjs';
 import { gbfsAsk, gbfsRoute, forgetHosts, HOSTS_URL } from '../server/gbfs.js';
 
@@ -146,4 +146,17 @@ test('which schemes to ask: docks first, the most local next, never cars only', 
   assert.deepEqual(ranked.map((x) => x.id), ['velib', 'scooters', 'region']);
   assert.deepEqual(kindsOf({ data: { vehicle_types: [{ form_factor: 'car' }, { form_factor: 'bicycle' }, { form_factor: 'car' }] } }), ['bicycle', 'car']);
   assert.deepEqual(kindsOf(null), []);
+});
+
+test('painted parking spots are not docks: their bikes count as in the street', () => {
+  const info = { data: { stations: [
+    { station_id: 'dock', name: 'Lobau', lat: 48.856, lon: 2.353 },
+    { station_id: 'spot', name: 'id_40536', lat: 48.857, lon: 2.351, is_virtual_station: true },
+    { station_id: 'bare', name: 'id_46032', lat: 48.857, lon: 2.352, is_virtual_station: true },
+  ] } };
+  const status = { data: { stations: [{ station_id: 'dock', num_bikes_available: 0 }, { station_id: 'spot', num_bikes_available: 2 }, { station_id: 'bare', num_bikes_available: 0 }] } };
+  assert.deepEqual(stationsOf(info, status, new Map(), { listsBikes: true }).map((s) => s.name), ['Lobau']);
+  assert.deepEqual(stationsOf(info, status).map((s) => s.name), ['Lobau', 'id_40536'], 'no list of bikes: a spot with some on it');
+  const bikes = { data: { bikes: [{ lat: 48.857, lon: 2.351, station_id: 'spot' }, { lat: 48.856, lon: 2.353, station_id: 'dock' }, { lat: 48.858, lon: 2.35 }] } };
+  assert.equal(vehiclesOf(bikes, new Map(), spotsOf(info)).length, 2, 'not the one in a dock');
 });
