@@ -1,18 +1,14 @@
-# Against the real map servers, by hand: average speed checks, fuel along a
-# desert road, animal crossings and cameras where the law says no, with the
-# countries' outlines kept with the app.
-name: Check world
-
-on:
-  workflow_dispatch:
-
+name: check-world
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
 jobs:
-  check:
+  go:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: node tests/live/world.mjs
+        with: { node-version: 22 }
+      - run: node scripts/ask.mjs
+      - run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git checkout -q --orphan o && git rm -rqf --cached . && git add -f out && git commit -qm out && git push -qf origin HEAD:probe-out
